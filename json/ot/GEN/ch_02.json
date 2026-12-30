@@ -1,0 +1,254 @@
+{
+  "book_code": "GEN",
+  "book_name": "Genesis",
+  "chapter": 2,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "GEN-02-P1",
+      "title": "The Seventh Day: Completion, Rest, and Consecration",
+      "start_verse": 1,
+      "end_verse": 3
+    },
+    {
+      "id": "GEN-02-P2",
+      "title": "The Garden of Eden and the Formation of the Man",
+      "start_verse": 4,
+      "end_verse": 17
+    },
+    {
+      "id": "GEN-02-P3",
+      "title": "The Naming of the Creatures and the Building of Woman",
+      "start_verse": 18,
+      "end_verse": 25
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "GEN-02-P1",
+      "is_poetry": false,
+      "analytical": "And the heavens and the earth were completed, and all their host [ordered-array].",
+      "literary": "So the heavens and the earth were completed, and all their ordered host.",
+      "dynamic": "So the heavens and the earth, along with everything that inhabits them, were fully completed.",
+      "exegetical_note": "Pual wayyiqtol וַיְכֻלּוּ (from כָּלָה, H3615, BDB ‘be complete, at an end, finished’) brings the six-day creation sequence opened in 1:1 to a triumphant close, reprising the cosmic merism הַשָּׁמַיִם וְהָאָרֶץ (‘the heavens and the earth’). The noun צְבָאָם (צָבָא, H6635, BDB ‘army, host, organized service’) encompasses both the celestial bodies (cf. Deut 4:19; Ps 33:6) and all earthly creatures marshaled in orderly ranks—rendered πᾶς ὁ κόσμος αὐτῶν (‘all their ordered array’) in Swete LXX (printed from Codex Alexandrinus with brackets marking edge damage across 1:20–2:3 because Codex Vaticanus has a lacuna covering Gen 1:1–46:28a). WLC opens a petuḥah paragraph break here for the seventh-day capstone; among Qumran manuscripts, 4QGenᵏ (4Q10, DJD XII) preserves fragmentary remnants across 2:1–3."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "GEN-02-P1",
+      "is_poetry": false,
+      "analytical": "And God finished on the seventh day his work which he had made; and he ceased [rested] on the seventh day from all his work which he had made.",
+      "literary": "By the seventh day God had brought to completion the work he had made; and on the seventh day he rested from all the work he had made.",
+      "dynamic": "By the seventh day God had completed everything he had made, and on the seventh day he rested from all his work.",
+      "exegetical_note": "Major text-critical crux: MT (WLC) reads בַּיּוֹם הַשְּׁבִיעִי (‘on the seventh day’) in the first clause, whereas Swete LXX (ἐν τῇ ἡμέρᾳ τῇ ἕκτῃ), the Samaritan Pentateuch (ביום הששי), and the Peshitta read ‘on the sixth day’—a classic harmonizing correction eliminating any impression that God labored on the seventh day. Although 4QGenᵏ (4Q10) preserves scraps of 2:1–3, the day-number word in 2:2 falls in a lacuna, leaving no extant Qumran witness to this variant. MT stands as the harder original reading (lectio difficilior): Piel wayyiqtol וַיְכַל (כָּלָה, H3615) either carries pluperfect/declarative force (‘had finished / brought to completion by the seventh day’) or treats cessation itself as the culminating act of creation. The verb שָׁבַת (H7673, BDB ‘cease, desist, rest’; Swete LXX καταπαύω), cognate with שַׁבָּת (‘Sabbath’), denotes sovereign cessation upon finishing a work—never recovery from weariness (contrast נוּחַ and נָפַשׁ in Exod 20:11; 31:17). Notably, מְלָאכָה (H4399, ‘work, craftsmanship’) is the same term used in Exod 31–40 for crafting the Tabernacle, reinforcing the cosmos-as-sanctuary pattern."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "GEN-02-P1",
+      "is_poetry": false,
+      "analytical": "And God blessed the seventh day and set it apart as holy [consecrated it], because on it he ceased [rested] from all his work which God created to make [in making].",
+      "literary": "And God blessed the seventh day and made it holy, because on it he rested from all his work that God had created and made.",
+      "dynamic": "God blessed the seventh day and set it apart as sacred, because on that day he rested from all the work he had created and made.",
+      "exegetical_note": "This verse crowns the threefold creation blessing (בָּרַךְ, H1288: sea and sky life in 1:22, humanity in 1:28, and now the seventh day) and introduces the sole occurrence in Genesis of קָדַשׁ (H6942, Piel ‘consecrate, set apart as holy’; Swete LXX ἁγιάζω): Scripture’s very first declaration of holiness consecrates time itself rather than a mountain or shrine, grounding the Decalogue’s Sabbath ordinance (Exod 20:8–11). The closing infinitive construction אֲשֶׁר־בָּרָא אֱלֹהִים לַעֲשׂוֹת (literally ‘which God created to make’) pairs exclusively divine בָּרָא (H1254a ‘create,’ overriding automated OSHB homograph gloss H1254b ‘be fat’) with adverbial infinitive לַעֲשׂוֹת (H6213, ‘by making / in creating and making’; contrast Swete LXX ὧν ἤρξατο ὁ θεὸς ποιῆσαι, ‘which God began to make’). The conspicuous omission of the evening-and-morning colophon frames God’s seventh-day rest as an open-ended, abiding royal enthronement over the completed cosmos."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "GEN-02-P2",
+      "is_poetry": false,
+      "analytical": "These [are] the generations [account] of the heavens and the earth in their being created, in [the] day of YHWH God’s making earth and heavens:",
+      "literary": "These are the generations of the heavens and the earth when they were created—on the day Yahweh God made earth and heavens,",
+      "dynamic": "This is the account of the heavens and the earth when they were created. When Yahweh God made the earth and the heavens,",
+      "exegetical_note": "Structural pivot and debut of the divine covenant name: WLC opens a petuḥah break for the first of ten major toledot headings structuring Genesis—אֵלֶּה תוֹלְדוֹת (H8435, literally ‘generations, begettings,’ introducing what unfolds from the named subject; Swete LXX Αὕτη ἡ βίβλος γενέσεως, ‘This is the book of the origin,’ echoed in Matt 1:1). Verse 4 forms an elegant chiasm divided by the Masoretic atnaḥ: 4a looks back to הַשָּׁמַיִם וְהָאָרֶץ (‘the heavens and the earth’) with Niphal בָּרָא (H1254a ‘create’), while 4b reverses to anarthrous אֶרֶץ וְשָׁמָיִם (‘earth and heavens’; normalized by Swete LXX to τὸν οὐρανὸν καὶ τὴν γῆν) with Qal עָשָׂה (H6213 ‘make’), opening a single periodic temporal sentence (בְּיוֹם עֲשׂוֹת, ‘in the day of making’ = ‘when’) whose parenthetical conditions run through 2:5–6 to the main action in 2:7. Crucially, 2:4b introduces the personal covenant name of Israel’s God—the Tetragrammaton יהוה (H3068, traditionally vocalized Yahweh and linked to הָיָה ‘be, become, bring into being,’ BDB H3068; Exod 3:14–15)—united with אֱלֹהִים in the Eden compound יְהוָה אֱלֹהִים (20× across 2:4–3:23). Out of reverence, the Masoretes applied a Qere Perpetuum (‘perpetual reading’), vocalizing יהוה with the vowels of אֲדֹנָי (ʾădōnāy, ‘Lord’) so readers would pronounce ʾădōnāy aloud; this convention underlies both Swete LXX Κύριος (adopted throughout the NT as Κύριος, though Swete inconsistently prints Κύριος ὁ θεός 15× and bare ὁ θεός in 2:5, 7, 9, 19, 21) and the traditional English small-caps LORD convention. In accordance with the Open Bible Charter (§5.1), the Tetragrammaton is rendered transparently as YHWH in OAV and Yahweh in OLV and ODV."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "GEN-02-P2",
+      "is_poetry": false,
+      "analytical": "and every bush of the field [was] not yet in the earth, and every plant [herb] of the field had not yet sprouted—for YHWH God had not caused rain to fall upon the earth, and there was not a man [human] to work [till] the ground [soil],",
+      "literary": "no bush of the field was yet in the earth, and no plant of the field had yet sprouted—for Yahweh God had not sent rain upon the earth, and there was no one to work the ground,",
+      "dynamic": "no wild shrub was yet in the earth and no field plant had yet sprouted, for Yahweh God had not sent rain on the earth and there was no one to cultivate the soil,",
+      "exegetical_note": "Hebrew כֹּל ... טֶרֶם (‘every … not yet’) followed by Yiqtol verbs (יִהְיֶה, יִצְמָח) expresses past unfulfilled circumstances (‘no … was yet / had yet sprouted’) subordinate to the temporal opening of 2:4b. The two vegetation classes—שִׂיחַ הַשָּׂדֶה (‘bush/shrub of the open field,’ H7880, typically rain-fed steppe scrub; cf. Gen 21:15) and עֵשֶׂב הַשָּׂדֶה (‘herb/cultivated plant of the field,’ H6212, echoed in 3:18)—specifically describe arid open terrain awaiting rain (Hiphil Qatal הִמְטִיר, H4305) and human tillage rather than negating Day 3 globally. The closing clause introduces the defining wordplay of Genesis 2–3, pairing anarthrous אָדָם (ʾādām, ‘human/man,’ H120) with אֲדָמָה (ʾădāmâ, ‘arable ground,’ H127, distinct from cosmic אֶרֶץ H776 ‘earth’; Swete LXX collapses both nouns into γῆ and simplifies יְהוָה אֱלֹהִים to bare ὁ θεός) via the vocational verb עָבַד (‘work, till, serve,’ H5647, reprised in 2:15 and 3:23)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "GEN-02-P2",
+      "is_poetry": false,
+      "analytical": "and a mist [spring] would rise up from the earth and water the whole face of the ground—",
+      "literary": "though a mist would rise up from the earth and water the whole face of the ground—",
+      "dynamic": "though an underground spring would rise up from the earth and water the entire surface of the ground—",
+      "exegetical_note": "The rare noun אֵד (H108, occurring only here and Job 36:27) is a well-known lexical crux: BDB glosses ‘mist’ (retained in OLV and OAV’s primary term, aligned with Targum and Peshitta ‘cloud/mist’), whereas Swete LXX renders πηγή (‘spring, fountain’) and comparative Semitic philology links the noun to Akkadian edû (from Sumerian a-dé-a), denoting an upswelling subterranean freshwater surge that irrigates the soil (reflected in OAV’s bracketed option and ODV’s ‘underground spring’). The iterative sequence of Qal Yiqtol יַעֲלֶה (H5927) + Hiphil Weqatal וְהִשְׁקָה (H8248, ‘would water/irrigate’) completes the circumstantial background of 2:4b–6 just before the main action arrives in 2:7. Among Dead Sea Scrolls, 4QGenᵍ (4Q7, DJD XII, extant for 2:6–7) confirms the proto-Masoretic text."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "GEN-02-P2",
+      "is_poetry": false,
+      "analytical": "then YHWH God formed [fashioned] the man [out of] dust from the ground, and breathed into his nostrils [the] breath of life, and the man became a living being [soul].",
+      "literary": "then Yahweh God formed the man out of dust from the ground, breathed the breath of life into his nostrils, and the man became a living being.",
+      "dynamic": "then Yahweh God shaped the man from dust of the ground and breathed the breath of life into his nostrils, and the man became a living being.",
+      "exegetical_note": "Wayyiqtol וַיִּיצֶר delivers the main apodosis completing the periodic sentence opened in 2:4b. The tactile potter’s verb יָצַר (H3335, spelled plene with double yod here; Swete LXX πλάσσω) contrasts intimate, hands-on craftsmanship with Genesis 1’s transcendent royal speech (בָּרָא). The iconic Hebrew paronomasia binds הָאָדָם (hāʾādām, ‘the man,’ H120) directly to הָאֲדָמָה (hāʾădāmâ, ‘the ground,’ H127) through the accusative of material עָפָר (‘dust,’ H6083, foreshadowing 3:19). Yahweh God breathes נִשְׁמַת חַיִּים (‘breath of life,’ נְשָׁמָה H5397 + abstract plural חַיִּים H2416e, overriding automated OSHB gloss ‘kinsfolk’) directly into dual אַפָּיו (‘his nostrils,’ H639; Swete LXX εἰς τὸ πρόσωπον αὐτοῦ, ‘into his face,’ while simplifying יְהוָה אֱלֹהִים to bare ὁ θεός). Crucially, נֶפֶשׁ חַיָּה (H5315 + H2416a; Swete LXX ψυχὴν ζῶσαν, cited in 1 Cor 15:45) designates a unified, breath-animated ‘living being’—never a disembodied Platonic ‘immortal soul’—the identical phrase applied to aquatic and land animals in 1:20, 21, 24, 30 and 2:19. 4QGenᵍ (4Q7, DJD XII) is extant for 2:6–7 and confirms MT."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "GEN-02-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH God planted a garden in Eden, in [the] east, and he put there the man whom he had formed.",
+      "literary": "Then Yahweh God planted a garden in Eden, in the east, and placed there the man whom he had formed.",
+      "dynamic": "Yahweh God planted a garden in Eden, in the east, and placed the man he had shaped there.",
+      "exegetical_note": "In גַּן־בְעֵדֶן (‘a garden in Eden’), עֵדֶן (H5731b) designates the broader eastern region inside which the enclosed royal garden (גַּן, H1588; Swete LXX παράδεισον, a Persian loanword underlying English ‘paradise’) is planted. The name עֵדֶן resonates philologically with Hebrew עֵדֶן (‘delight, luxury,’ H5730; reflected in Swete LXX 3:23–24 παράδεισος τῆς τρυφῆς, ‘garden of delight’), the West Semitic root ʿdn (‘well-watered, luxuriant,’ attested in the Tell Fekheriye inscription), and Sumerian/Akkadian edinu (‘plain, steppe’). Prepositional מִקֶּדֶם (H6924; Swete LXX κατὰ ἀνατολάς) is geographical (‘in the east,’ anticipating the eastward orientation of 3:24 and later Israel’s Tabernacle and Temple) rather than temporal (‘from of old’). Pausal Qatal יָצָר (H3335) carries pluperfect force (‘whom he had formed’), linking directly back to 2:7."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "GEN-02-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH God caused to sprout from the ground every tree desirable to [the] sight and good for food, and the tree of life in [the] midst of the garden, and the tree of the knowledge [of] good and evil.",
+      "literary": "And from the ground Yahweh God caused every tree to spring up—delightful to behold and good for food—with the tree of life in the midst of the garden, and the tree of the knowledge of good and evil.",
+      "dynamic": "Yahweh God caused all kinds of trees to grow from the ground—trees lovely to see and good for food—along with the tree of life in the center of the garden and the tree of the knowledge of good and evil.",
+      "exegetical_note": "Hiphil wayyiqtol וַיַּצְמַח (‘caused to sprout,’ H6779) answers the unsprouted state (טֶרֶם יִצְמָח) of 2:5, while Niphal participle נֶחְמָד (‘desirable, delightful,’ H2530) paired with טוֹב לְמַאֲכָל (‘good for food,’ H2896 + H3978) prepares the vocabulary of the woman’s appraisal in 3:6. In עֵץ הַדַּעַת טוֹב וָרָע (literally ‘tree of the knowing good and evil’), articular feminine verbal noun הַדַּעַת (H1847) retains infinitival force governing the merism טוֹב וָרָע (‘good and evil,’ H2896 + H7451; Swete LXX τοῦ εἰδέναι γνωστὸν καλοῦ καὶ πονηροῦ). In Hebrew idiom, ‘knowing good and evil’ denotes either moral and judicial discernment—claiming autonomous authority to determine what is beneficial or harmful (cf. Deut 1:39; 2 Sam 14:17; 1 Kgs 3:9)—or comprehensive experiential wisdom. Swete LXX inserts ἔτι (‘furthermore,’ harmonizing with Day 3 in 1:11–12) and simplifies יְהוָה אֱלֹהִים to bare ὁ θεός."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "GEN-02-P2",
+      "is_poetry": false,
+      "analytical": "And a river [was] going out from Eden to water the garden, and from there it divided [parted] and became four heads [headwaters].",
+      "literary": "Now a river issued forth from Eden to water the garden, and from there it parted and became four headwaters.",
+      "dynamic": "A river flowed from Eden to irrigate the garden, and from there it split into four branches.",
+      "exegetical_note": "A vav-disjunctive circumstantial clause (וְנָהָר יֹצֵא, noun + Qal active participle) introduces a geographical excursus (2:10–14) depicting Eden as an elevated, life-giving sanctuary-source watering the earth (a temple-river motif echoed in Ezek 47:1–12, Joel 3:18, and Rev 22:1–2). WLC prints an unusual Leningrad Codex scribal dot inside the resh of וְנָהָרּ (a manuscript orthographic quirk with no lexical effect; read normal וְנָהָר, H5104). Niphal Yiqtol יִפָּרֵד (H6504, ‘would divide/part’) + Weqatal וְהָיָה describe habitual flow into לְאַרְבָּעָה רָאשִׁים (רֹאשׁ, H7218, literally ‘four heads’; Swete LXX τέσσαρας ἀρχάς, ‘four beginnings/sources,’ overriding automated OSHB gloss ‘Rôsh’)—either four downstream branches parting from the Eden stream or four great world headstreams radiating from one primeval source."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "GEN-02-P2",
+      "is_poetry": false,
+      "analytical": "[The] name of the first [one is] Pishon; it [is] the [one] going-around all [the] land of Havilah, where [there is] the gold;",
+      "literary": "The name of the first is Pishon; it is the one that winds around the whole land of Havilah, where there is gold.",
+      "dynamic": "The first branch is named Pishon; it winds through the entire land of Havilah, where gold is found.",
+      "exegetical_note": "Hebrew uses the articular cardinal הָאֶחָד (‘the one,’ matching Swete LXX τῷ ἑνί) idiomatically for ‘the first’ in a sequence. The river name פִּישׁוֹן (‘Pishon,’ H6376, unique to this verse) may relate to פּוּשׁ (‘spring, leap, gush forth’). The Qal participle הַסֹּבֵב (from סָבַב, H5437, BDB ‘go around, skirt, wind through’; Swete LXX ὁ κυκλῶν) traces the river’s winding course through הַחֲוִילָה (‘Havilah,’ H2341, retaining the definite article as a geographic descriptor, later linked to Arabian regions in Gen 10:7, 29; 25:18; 1 Sam 15:7). Notice אֶרֶץ (H776) shifts here from cosmic ‘earth’ to regional ‘land,’ while הַזָּהָב (‘the gold,’ H2091) uses the generic definite article for a known precious substance."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "GEN-02-P2",
+      "is_poetry": false,
+      "analytical": "and [the] gold of that land [is] good; there [are] the bdellium and [the] stone of the onyx.",
+      "literary": "And the gold of that land is good; bdellium and onyx stone are there.",
+      "dynamic": "The gold of that land is good; aromatic bdellium resin and onyx stone are also found there.",
+      "exegetical_note": "The pronoun הַהִוא illustrates the standard Pentateuchal archaic epicene spelling (consonants hwʾ pointed with ḥîreq as hîʾ) for the 3fs demonstrative agreeing with feminine הָאָרֶץ. Qualitative טוֹב (‘good,’ H2896, here signifying pure, fine quality) resonates with Genesis 1’s refrain. Rare בְּדֹלַח (‘bdellium,’ H916, occurring elsewhere only in Num 11:7 comparing manna’s appearance) denotes a prized translucent, fragrant gum resin (Swete LXX interprets it as a gemstone, ἄνθραξ, ‘carbuncle’). Crucially, אֶבֶן הַשֹּׁהַם (H68 + H7718, BDB ‘onyx, chrysoprasus, beryl, or malachite’; Swete LXX ὁ λίθος ὁ πράσινος, ‘the leek-green stone’) reappears alongside pure gold in Exodus (25:7; 28:9, 20; 35:9) on the high priest’s ephod and breastpiece—quietly reinforcing Eden’s sanctuary symbolism."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "GEN-02-P2",
+      "is_poetry": false,
+      "analytical": "And [the] name of the second river [is] Gihon; it [is] the [one] going-around all [the] land of Cush.",
+      "literary": "The name of the second river is Gihon; it is the one that winds around the whole land of Cush.",
+      "dynamic": "The second river is named Gihon; it winds through the entire land of Cush.",
+      "exegetical_note": "The river name גִּיחוֹן (‘Gihon,’ H1521, from גִּיחַ ‘burst forth, gush,’ BDB ‘a bursting forth’) strikingly shares its name with Jerusalem’s vital freshwater spring below Mount Zion (1 Kgs 1:33, 38, 45; 2 Chr 32:30). While כּוּשׁ (‘Cush,’ H3568) ordinarily denotes Nubia / the Upper Nile region in the Old Testament (reflected in Swete LXX Αἰθιοπίας, ‘Ethiopia’), several ancient Near Eastern proposals also connect the name here to the Kassites (Kaššu) inhabiting the Zagros foothills east of the Tigris."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "GEN-02-P2",
+      "is_poetry": false,
+      "analytical": "And [the] name of the third river [is] Tigris [Hiddekel]; it [is] the [one] going east of Asshur [Assyria]; and the fourth river, it [is] Euphrates.",
+      "literary": "The name of the third river is the Tigris; it is the one that flows east of Assyria. And the fourth river is the Euphrates.",
+      "dynamic": "The third river is the Tigris, which flows east of Assyria. And the fourth river is the Euphrates.",
+      "exegetical_note": "The final two rivers anchor the Eden geography in renowned Mesopotamian waterways: חִדֶּקֶל (Ḥiddeqel, H2313, reflecting Sumerian Idigna and Akkadian Idiglat; Swete LXX Τίγρις; recurring only in Dan 10:4) and פְּרָת (Pĕrāt, H6578, Akkadian Purattu; Swete LXX Εὐφράτης), so familiar to Israelite hearers that it requires no directional gloss. The construct phrase קִדְמַת אַשּׁוּר (קִדְמָה H6926 ‘front, east’; Swete LXX κατέναντι Ἀσσυρίων, ‘opposite the Assyrians’) locates the Tigris directly east of the ancient capital city of Asshur (on the river’s west bank) or east of Assyria. Among Qumran witnesses, 4QGenᵇ (4Q2, DJD XII) resumes extant text across 2:14–19 in close agreement with MT."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "GEN-02-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH God took the man and settled [placed] him in [the] garden of Eden to work [serve] it and to keep [guard] it.",
+      "literary": "Then Yahweh God took the man and settled him in the garden of Eden to work it and to keep it.",
+      "dynamic": "Yahweh God took the man and placed him in the garden of Eden to cultivate it and care for it.",
+      "exegetical_note": "Resuming the narrative after the river excursus (2:10–14), the text shifts from שׂוּם (‘put,’ 2:8) to Hiphil וַיַּנִּחֵהוּ (from נוּחַ/יָנַח, H3240, BDB ‘cause to rest, settle down, deposit’), conveying secure installation into Eden’s rest (Swete LXX adds ὃν ἔπλασεν, ‘whom he had formed,’ echoing 2:8). The feminine singular suffixes on לְעָבְדָהּ וּלְשָׁמְרָהּ refer to גַּן (‘garden,’ H1588, treated as grammatically common/feminine) or to אֲדָמָה (‘ground’). Theologically decisive is the verb pair עָבַד (‘work, till, serve,’ H5647) + שָׁמַר (‘keep, watch over, guard,’ H8104; Swete LXX ἐργάζεσθαι ... καὶ φυλάσσειν): elsewhere in the Torah these two verbs occur together exclusively for Levitical priestly duties serving and guarding the Tabernacle (Num 3:7–8; 8:26; 18:5–7), casting Eden as the primal earthly sanctuary and the man as its royal-priestly steward—forging a poignant inclusio with 3:24, where cherubim take over שָׁמַר (‘to guard’) after the man’s failure. 4QGenᵇ (4Q2) is extant across 2:14–19."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "GEN-02-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH God commanded [laid charge] upon the man, saying, “From every tree of the garden, eating you may eat;",
+      "literary": "And Yahweh God commanded the man, saying, “From every tree of the garden you may freely eat,",
+      "dynamic": "Yahweh God gave the man this command: “You are free to eat from every tree in the garden,",
+      "exegetical_note": "God’s inaugural charge (Piel צָוָה עַל, H6680) opens with sweeping generosity before setting a single limit. The infinitive absolute construction אָכֹל תֹּאכֵל (Qal InfAbs + Qal Yiqtol 2ms of אָכַל, H398, literally ‘eating you may eat’; mirrored by Swete LXX cognate dative βρώσει φάγῃ) intensifies the liberal grant (‘you may freely eat’), establishing a direct rhetorical counterweight to the matching infinitive absolute מוֹת תָּמוּת in 2:17. Notably, Swete LXX shifts here for the first time from generic ὁ ἄνθρωπος (‘the man’) to the proper name τῷ Ἀδάμ (‘to Adam’), whereas MT retains articular הָאָדָם. 4QGenᵇ (4Q2) is extant across 2:14–19."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "GEN-02-P2",
+      "is_poetry": false,
+      "analytical": "but from [the] tree of the knowledge [of] good and evil you shall not eat from it; for in [the] day of your eating from it, dying you shall die.”",
+      "literary": "but you shall not eat from the tree of the knowledge of good and evil; for on the day you eat from it, you shall surely die.”",
+      "dynamic": "except the tree of the knowledge of good and evil—you must not eat from it, for on the day you eat from it you will surely die.”",
+      "exegetical_note": "The emphatic infinitive absolute מוֹת תָּמוּת (Qal InfAbs + Qal Yiqtol 2ms of מוּת, H4191, literally ‘dying you shall die’; Swete LXX θανάτῳ ἀποθανεῖσθε) is a solemn legal death-sentence formula (cf. 1 Kgs 2:37, 42) pronouncing irrevocable judgment. Paired with the temporal infinitive idiom בְּיוֹם אֲכָלְךָ (‘in the day of your eating’ = ‘when you eat,’ matching בְּיוֹם עֲשׂוֹת in 2:4b), it declares immediate judicial condemnation, relational rupture, and inevitable subjection to mortality rather than necessarily instant physical collapse before sunset. Grammatical note: both occurrences of מִמֶּנּוּ here are 3ms (‘from it,’ referring to masculine singular עֵץ ‘tree,’ matching Swete LXX ἀπ᾽ αὐτοῦ; likewise in 3:3, 11, 17, overriding OSHB’s homonymous Sp1cp tag—contrast genuine 1cp ‘of us’ at 3:22). MT keeps 2ms verbs (תֹאכַל, תָּמוּת) because the woman has not yet been built, whereas Swete LXX pluralizes to φάγεσθε and ἀποθανεῖσθε to harmonize with the woman’s quotation in 3:3. Both 4QGenᵇ (4Q2, extant 2:14–19) and 4QGenʰ² (4Q8a, extant 2:17–18, DJD XII) preserve remnants of this verse."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "GEN-02-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH God said, “[It is] not good [for] the man to be by himself [alone]; I will make for him a helper corresponding-to-him [as opposite him].”",
+      "literary": "Then Yahweh God said, “It is not good for the man to be alone; I will make for him a helper corresponding to him.”",
+      "dynamic": "Then Yahweh God said, “It is not good for the man to be alone. I will make a helper suited to him.”",
+      "exegetical_note": "The jarring negation לֹא־טוֹב (‘not good,’ H2896) shatters the sevenfold ‘good’ refrain of ch. 1: even before transgression, human solitude (לְבַדּוֹ, H905, ‘in his separation’) leaves creation incomplete. The unique phrase עֵזֶר כְּנֶגְדּוֹ combines עֵזֶר (H5828, BDB ‘help, succor, one who helps’; Swete LXX βοηθὸν κατ᾽ αὐτόν) with כְּנֶגְדּוֹ (preposition כְּ + נֶגֶד H5048, ‘what stands in front of / opposite him’). Contrary to modern English overtones of subordinate assistance, עֵזֶר implies strength and indispensable alliance—16 of its 21 Old Testament uses describe God himself as Israel’s rescuing help (e.g., Exod 18:4; Deut 33:26, 29; Ps 33:20; 121:1–2)—while כְּנֶגְדּוֹ specifies an equal, face-to-face counterpart matching and complementing the man. MT reads 1cs אֶעֱשֶׂהּ (‘I will make,’ with mappiq in final he), whereas Swete LXX harmonizes to plural ποιήσωμεν (‘let us make,’ echoing 1:26). Both 4QGenᵇ (4Q2, extant 2:14–19) and 4QGenʰ² (4Q8a, extant 2:17–18) cover this verse."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "GEN-02-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH God formed from the ground every wild-animal of the field and every bird [flying-creature] of the heavens, and he brought [them] to the man to see what he would call it; and whatever the man called it—a living creature—that [was] its name.",
+      "literary": "Now Yahweh God formed out of the ground every wild beast of the field and every bird of the heavens, and brought them to the man to see what he would call them; and whatever the man called each living creature, that was its name.",
+      "dynamic": "So from the ground Yahweh God shaped every wild animal of the field and every bird of the sky, and brought them to the man to see what he would name them. Whatever the man called each living creature became its name.",
+      "exegetical_note": "Wayyiqtol וַיִּצֶר (יָצַר, H3335, defective single-yod spelling versus double-yod וַיִּיצֶר in 2:7) ordinarily advances sequential action within ch. 2’s distinct thematic narrative (‘formed’), though some interpreters take it as an anterior pluperfect (‘had formed’) to harmonize chronologically with Days 5–6 in ch. 1; both Swete LXX (inserting ἔτι ‘furthermore/again’ while reducing יְהוָה אֱלֹהִים to ὁ θεός) and the Samaritan Pentateuch (adding עוד ‘again’) smooth the sequence in a similar way. Sharing both origin from הָאֲדָמָה (‘the ground,’ H127) and the designation נֶפֶשׁ חַיָּה (‘living creature,’ H5315 + H2416, standing in apposition to distributive singular לוֹ ‘to it’), the animals share real kinship with the man of 2:7—heightening the discovery that none can serve as his personal counterpart. Naming exercises the wise dominion commissioned in 1:26–28. 4QGenᵇ (4Q2, extant 2:14–19) ends its Genesis 2 coverage here."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "GEN-02-P3",
+      "is_poetry": false,
+      "analytical": "And the man called [gave] names to all the livestock, and to [the] birds [flying-creatures] of the heavens, and to every wild-animal of the field; but for [the] man [Adam] he [or: one] did not find a helper corresponding-to-him.",
+      "literary": "So the man gave names to all the livestock, and to the birds of the heavens, and to every wild beast of the field; yet for the man there was not found a helper corresponding to him.",
+      "dynamic": "The man gave names to all the livestock, to the birds of the sky, and to every wild animal of the field. Yet for the man, no helper suited to him was found.",
+      "exegetical_note": "The naming list expands to include בְּהֵמָה (‘livestock, domestic animals,’ H929) alongside birds and wild beasts of the field. In the second clause, MT points וּלְאָדָם without the definite article (lĕʾādām rather than articular lāʾādām, contrasting with articular הָאָדָם in 2:20a)—the earliest Masoretic vocalization hint of the proper name ‘Adam’ (repeated at 3:17 and 3:21; Swete LXX already shifts to proper name Ἀδάμ from 2:16 onward). Qal Qatal לֹא־מָצָא (H4672) is formally active 3ms (‘he did not find’—either the man or God—or an indefinite active ‘one did not find,’ idiomatically equivalent to passive ‘there was not found,’ matching Swete LXX οὐχ εὑρέθη), confirming through lived discernment that no animal fulfills the עֵזֶר כְּנֶגְדּוֹ promise of 2:18."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "GEN-02-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH God caused a deep sleep [trance] to fall upon the man, and he slept; and he took one of his ribs [sides] and closed up flesh in its place.",
+      "literary": "Then Yahweh God brought a deep sleep upon the man, and he fell asleep; and he took one of his ribs and closed up flesh in its place.",
+      "dynamic": "Then Yahweh God cast a deep sleep over the man. As the man slept, he took one of his ribs and closed up the flesh in its place.",
+      "exegetical_note": "The noun תַּרְדֵּמָה (H8639, 7× OT, BDB ‘deep sleep’) consistently denotes a divinely induced stupor or visionary trance shielding a human recipient during a sovereign divine act (cf. Gen 15:12; 1 Sam 26:12; Job 4:13; Swete LXX ἔκστασιν, ‘trance,’ while again simplifying יְהוָה אֱלֹהִים to bare ὁ θεός). The noun צֵלָע (H6763, 41× OT, 21× Torah; Swete LXX πλευρά, ‘side/rib’) spans BDB’s range ‘rib; side’: while 2:21–22 is its sole anatomical occurrence in the Hebrew Bible (where plural מִצַּלְעֹתָיו, ‘one of his ribs,’ supports ‘rib’), its remaining 19 Torah occurrences in Exodus designate an architectural ‘side,’ ‘side-chamber,’ or ‘plank’ of the Tabernacle—preparing directly for the architectural verb בָּנָה (‘built’) in 2:22 and symbolizing shared bodily substance from the man’s side. Qal סָגַר (H5462, ‘close up, shut’) restores בָּשָׂר (‘flesh,’ H1320) תַּחְתֶּנָּה (‘in its place,’ 3fs suffix matching feminine צֵלָע)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "GEN-02-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH God built the rib [side] which he had taken from the man into a woman, and he brought her to the man.",
+      "literary": "And Yahweh God built the rib that he had taken from the man into a woman, and brought her to the man.",
+      "dynamic": "Then Yahweh God fashioned the rib he had taken from the man into a woman, and brought her to the man.",
+      "exegetical_note": "Instead of repeating the potter’s verb יָצַר (‘form,’ 2:7, 19), the narrator selects the master-architect’s verb בָּנָה (H1129, apocopated wayyiqtol וַיִּבֶן, ‘build, construct’; Swete LXX ᾠκοδόμησεν), regularly used for building houses, sanctuaries, and cities as well as founding a family household (cf. Gen 16:2; Ruth 4:11). Paired with צֵלָע (‘rib/side,’ H6763), בָּנָה elevates the creation of woman as crowning architectural artistry. The closing verb וַיְבִאֶהָ (‘and brought her,’ Hiphil בּוֹא H935) deliberately echoes 2:19—now Yahweh God personally presents the woman to the man, fulfilling the quest left open in 2:18 and 2:20."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "GEN-02-P3",
+      "is_poetry": true,
+      "analytical": "And the man said,\n“This [one] this time [at last] [is] bone from my bones\nand flesh from my flesh;\nto this [one] it shall be called Woman,\nfor from Man this [one] was taken.”",
+      "literary": "And the man said,\n“This one at last is bone from my bones\nand flesh from my flesh;\nthis one shall be called Woman,\nfor from Man this one was taken.”",
+      "dynamic": "Then the man exclaimed,\n“At last—bone from my bones\nand flesh from my flesh!\nShe will be called Woman,\nbecause from Man she was taken.”",
+      "exegetical_note": "Humanity’s first recorded words erupt in a four-colon poem (two parallel bicola) framed by an emphatic threefold feminine demonstrative זֹאת (‘this one,’ H2063: opening colon 1, opening colon 3, and closing colon 4). The exclamation זֹאת הַפַּעַם (פַּעַם, H6471, literally ‘this time,’ idiomatically ‘this one at last’) voices jubilant recognition after the parade of animals in 2:19–20. The pair עֶצֶם מֵעֲצָמַי וּבָשָׂר מִבְּשָׂרִי (‘bone of my bones and flesh of my flesh,’ H6106 + H1320) is a formal Hebrew covenant-kinship declaration affirming complete solidarity of identity and loyal belonging (cf. Gen 29:14; Judg 9:2; 2 Sam 5:1). The climactic bicolon turns on iconic Hebrew paronomasia linking אִשָּׁה (ʾiššâ, ‘woman,’ H802, governed by impersonal Niphal יִקָּרֵא + לְ) to אִישׁ (ʾîš, ‘man,’ H376, entering Genesis here for the first time as gendered partner alongside אָדָם): though comparative Semitics traces the two words to distinct historical roots, Hebrew poetic wordplay unites their sound—mirrored cleanly in English ‘Woman’ and ‘Man.’ Note the rare Pual Qatal vocalization לֻקֳחָה (luqŏḥâ, with ḥaṭef-qameṣ), and Swete LXX’s addition of a possessive pronoun (ἐκ τοῦ ἀνδρὸς αὐτῆς, ‘out of her husband’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "GEN-02-P3",
+      "is_poetry": false,
+      "analytical": "Therefore a man leaves [shall leave] his father and his mother, and clings [cleaves] to his wife, and they become [shall become] one flesh.",
+      "literary": "Therefore a man shall leave his father and his mother and cling to his wife, and they shall become one flesh.",
+      "dynamic": "For this reason a man leaves his father and mother and clings to his wife, and they become one flesh.",
+      "exegetical_note": "The narrator steps back with an etiological commentary (עַל־כֵּן, ‘therefore’), employing gnomic Qal Yiqtol יַעֲזָב (from עָזַב I, H5800a ‘leave, forsake,’ overriding automated OSHB homograph gloss H5800b ‘restore, repair’) followed by Weqatal וְדָבַק ... וְהָיוּ to articulate the enduring covenant design of marriage. Strikingly reversing patrilocal ancient Near Eastern custom, the man (אִישׁ) leaves parents to דָּבַק (‘cling, cleave, hold fast,’ H1692; Swete LXX προσκολληθήσεται)—the Deuteronomic verb of steadfast covenant loyalty (Deut 4:4; 10:20; 11:22; 30:20; Ruth 1:14)—uniting in total solidarity as ‘one flesh’ (לְבָשָׂר אֶחָד, H1320). Major text-critical variant: MT reads וְהָיוּ לְבָשָׂר אֶחָד (‘and they shall become one flesh’), whereas Swete LXX (καὶ ἔσονται οἱ δύο εἰς σάρκα μίαν, ‘and the two shall become one flesh’), the Samaritan Pentateuch (והיה משניהם לבשר אחד, ‘and from the two of them there shall be one flesh’), and the Peshitta explicitly specify ‘the two’—the fuller reading cited by Jesus and Paul in Matt 19:5, Mark 10:8, 1 Cor 6:16, and Eph 5:31. Primary tiers follow MT faithfully while noting the ancient versional and NT expansion."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "GEN-02-P3",
+      "is_poetry": false,
+      "analytical": "And both of them were naked, the man and his wife, and they were not ashamed [before one another].",
+      "literary": "Now both of them were naked, the man and his wife, and they were not ashamed before one another.",
+      "dynamic": "Both the man and his wife were naked, yet they had no shame before each other.",
+      "exegetical_note": "This closing verse forms a masterful auditory and thematic bridge into ch. 3: עֲרוּמִּים (ʿărummîm, ‘naked,’ H6174, pointed with dagesh in mem, its sole occurrence in the Torah) sets up an unmistakable pun on עָרוּם (ʿārûm, ‘shrewd, crafty,’ H6175) in the very next verse (3:1), contrasting the couple’s unguarded innocence with the serpent’s cunning—whereas after disobedience the narrator switches to the cognate עֵירֹם (H5903 in 3:7, 10, 11) to mark exposed shame. The Hithpolel Yiqtol וְלֹא יִתְבֹּשָׁשׁוּ (from בּוּשׁ, H954, BDB Hithpolel ‘ashamed before one another’) conveys habitual, reciprocal transparency and unclouded trust. Swete LXX versification note: although verse-indexed Swete data appears blank at 2:25, the Septuagint does NOT omit this verse—Swete (following Codex Alexandrinus) places it verbatim at the opening of 3:1 (καὶ ἦσαν οἱ δύο γυμνοί, ὅ τε Ἀδὰμ καὶ ἡ γυνὴ αὐτοῦ, καὶ οὐκ ᾐσχύνοντο, ‘And the two were naked, both Adam and his wife, and they were not ashamed’)."
+    }
+  ]
+}

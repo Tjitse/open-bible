@@ -1,0 +1,218 @@
+{
+  "book_code": "ISA",
+  "book_name": "Isaiah",
+  "chapter": 59,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "ISA-59-P1",
+      "title": "Your Iniquities Have Separated You from Your God",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "ISA-59-P2",
+      "title": "Communal Confession in Darkness and Yahweh’s Displeasure",
+      "start_verse": 9,
+      "end_verse": 15
+    },
+    {
+      "id": "ISA-59-P3",
+      "title": "The Divine Warrior, the Redeemer of Zion, and the Covenant of Spirit and Word",
+      "start_verse": 16,
+      "end_verse": 21
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "ISA-59-P1",
+      "is_poetry": true,
+      "analytical": "Behold, not is-too-short [the] hand of YHWH from saving,\nand not is-too-heavy his ear from hearing!",
+      "literary": "See here—Yahweh’s hand has not shrunk too short to rescue,\nnor has his ear grown too dull to listen!",
+      "dynamic": "Look—Yahweh’s arm is never too short to rescue,\nnor is his ear ever too dull to hear!",
+      "exegetical_note": "Answers Israel’s lingering complaint over delayed deliverance (58:3) with emphatic exoneration of Yahweh under H3068: neither is יַד־יְהוָה (‘the hand of Yahweh’, H3027) too short (קָצַר H7114, echoing Num 11:23 and Isa 50:2) to save (Hiphil מֵהוֹשִׁיעַ, יָשַׁע H3467), nor is his ear too heavy/dull (כָּבֵד H3513, echoing 6:10) to hear (שָׁמַע H8085; Swete LXX recasts both clauses as rhetorical questions, Μὴ οὐκ ἰσχύει ἡ χεὶρ Κυρίου τοῦ σῶσαι;)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "ISA-59-P1",
+      "is_poetry": true,
+      "analytical": "Rather, your iniquities have been separating\nbetween you and your God,\nand your sins have hidden [his] face from you,\nso as not to hear!",
+      "literary": "No—your own iniquities have carved a divider\nbetween yourselves and your God;\nyour sins have veiled his face from you,\nkeeping him from listening!",
+      "dynamic": "Instead, your own iniquities have driven a wedge\nbetween you and your God,\nand your sins have caused him to hide his face from you\nso that he will not listen!",
+      "exegetical_note": "Pinpoints the true barrier through strong adversative כִּי אִם (‘rather / on the contrary’) and a periphrastic participle expressing persistent estrangement: הָיוּ מַבְדִּלִים (‘have been separating’, Hiphil participle of בָּדַל H914—the cosmic and priestly verb of orderly separation in Gen 1:4–18 and Lev 10:10, tragically inverted here by עֲוֺנֹתֵיכֶם ‘your iniquities’, H5771). Parallel חַטֹּאותֵיכֶם (‘your sins’, H2403) cause Hiphil הִסְתִּירוּ פָנִים (‘to hide [his] face’, H5641 + H6440; Swete LXX reads τοῦ μὴ ἐλεῆσαι ‘so as not to show mercy’ for מִשְּׁמוֹעַ)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "ISA-59-P1",
+      "is_poetry": true,
+      "analytical": "For your palms are defiled with blood,\nand your fingers with iniquity;\nyour lips have spoken falsehood,\nyour tongue mutters injustice!",
+      "literary": "For your palms lie smeared with blood,\nand your fingers with guilt;\nyour lips have uttered falsehood,\nyour tongue murmurs injustice!",
+      "dynamic": "For your palms are stained crimson with bloodshed,\nand your fingers are fouled with guilt;\nyour lips pour out falsehood,\nand your tongues keep muttering injustice!",
+      "exegetical_note": "Catalogues moral corruption from hands to mouth, echoing 1:15: כַפֵּיכֶם (‘your palms’, H3709) are defiled (נְגֹאֲלוּ, a rare mixed Niphal/Pual vocalization of גָּאַל II H1351 ‘pollute/stain’, compare Lam 4:14; Swete LXX μεμολυσμέναι αἵματι) with blood (דָּם H1818) and fingers (אֶצְבְּעוֹתֵיכֶם, H676) with עָוֺן (‘iniquity’, H5771), while lips speak שֶׁקֶר (‘falsehood’, H8267) and tongue mutters (תֶהְגֶּה, הָגָה H1897) עַוְלָה (‘injustice’, H5766)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "ISA-59-P1",
+      "is_poetry": true,
+      "analytical": "None brings-suit in righteousness,\nand none enters-judgment in faithfulness;\ntrusting in emptiness [chaos] and speaking vanity,\nconceiving trouble and giving-birth-to iniquity!",
+      "literary": "No one summons a case in righteousness,\nnone litigates in good faith;\nthey lean on sheer emptiness and speak vanity,\npregnant with trouble, birthing harm!",
+      "dynamic": "No one files a lawsuit with integrity,\nand no one argues a case in court with honesty;\nthey put their trust in hollow schemes and utter empty lies;\nthey conceive mischief and give birth to sheer evil!",
+      "exegetical_note": "Exposes systemic judicial breakdown: קֹרֵא (‘one who summons/sues in court’, H7121) lacks צֶדֶק (‘righteousness’, H6664), and Niphal נִשְׁפָּט (‘one who pleads / litigates’, שָׁפַט H8199) lacks אֱמוּנָה (‘faithfulness/honesty’, H530). Four brisk infinitives absolute depict habitual corruption: trusting (בָּטוֹחַ, H982) in תֹּהוּ (‘formlessness / empty nothingness’, H8414, echoing Gen 1:2), speaking שָׁוְא (‘vanity/falsehood’, H7723), conceiving (הָרוֹ, H2029) עָמָל (‘trouble/mischief’, H5999), and begetting (וְהוֹלֵיד, יָלַד H3205) אָוֶן (‘iniquity’, H205; compare Job 15:35; Ps 7:15 [EV 7:14]; Swete LXX κύουσιν πόνον καὶ τίκτουσιν ἀνομίαν)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "ISA-59-P1",
+      "is_poetry": true,
+      "analytical": "Eggs of an adder they hatch,\nand webs of a spider they weave;\nthe one eating from their eggs will die,\nand the crushed-one breaks-open into a viper!",
+      "literary": "They hatch the brood of an adder\nand spin webs of a spider;\nwhoever eats their eggs meets death,\nand out of the crushed one springs a viper!",
+      "dynamic": "They hatch the eggs of deadly adders\nand spin fragile spider webs;\nanyone who eats their eggs drops dead,\nand if one gets crushed, out hatches a venomous viper!",
+      "exegetical_note": "Combines two biting zoological images for lethal plots and worthless self-justifications: Piel בִּקֵּעוּ (‘hatch/split open’, בָּקַע H1234) eggs of צִפְעוֹנִי (‘poisonous adder’, H6848; Swete LXX ὠὰ ἀσπίδων) and weave (יֶאֱרֹגוּ, אָרַג H707) קוּרֵי עַכָּבִישׁ (‘threads/webs of a spider’, H6980 + H5908). Even crushing an egg (Qal passive participle feminine הַזּוּרֶה, זוּר III H2116 ‘pressed/crushed’) releases an אֶפְעֶה (‘viper’, H660; Swete LXX βασιλίσκος)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "ISA-59-P1",
+      "is_poetry": true,
+      "analytical": "Their webs will not become a garment,\nand they will not cover-themselves with their works;\ntheir works [are] works of iniquity,\nand a deed of violence [is] in their palms!",
+      "literary": "Their cobwebs can never become a garment,\nnor can they drape themselves in what they craft;\nall their labor is labor of evil,\nand acts of brutality fill their palms!",
+      "dynamic": "Their flimsy webs can never serve as clothing,\nand they cannot cover their nakedness with anything they weave;\neverything they produce is rooted in evil,\nand their hands are full of violent deeds!",
+      "exegetical_note": "Unpacks the spider-web metaphor of v. 5: cobweb threads (קוּרֵיהֶם, H6980) cannot fashion a בֶגֶד (‘garment’, H899) to clothe them (Hithpael יִתְכַּסּוּ, כָּסָה H3680; contrast Yahweh’s true battle garments in v. 17). Their מַעֲשֵׂיהֶם (‘deeds/works’, H4639) are מַעֲשֵׂי־אָוֶן (‘works of iniquity’, H205), and פֹעַל חָמָס (‘a deed of violence’, H6467 + H2555) fills their palms (בְּכַפֵּיהֶם, H3709, echoing v. 3; Swete LXX omits the final colon)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "ISA-59-P1",
+      "is_poetry": true,
+      "analytical": "Their feet to evil run,\nand they hasten to shed innocent blood;\ntheir thoughts [are] thoughts of iniquity,\ndevastation and destruction [are] in their highways!",
+      "literary": "Their feet race headlong toward evil,\nhastening to pour out innocent blood;\ntheir schemes are schemes of iniquity;\nwreckage and ruin litter their roads!",
+      "dynamic": "Their feet race eagerly toward evil,\nand they rush to spill innocent blood;\ntheir minds hatch nothing but wicked schemes,\nand ruin and destruction trail down their highways!",
+      "exegetical_note": "Echoes Prov 1:16 as it indicts eager bloodshed (יָרֻצוּ, H7323 + מָהַר H4116 + דָּם נָקִי H1818 + H5355) and plots of iniquity (מַחְשְׁבוֹת אָוֶן, H4284 + H205), leaving the alliterative pair שֹׁד וָשֶׁבֶר (‘devastation and fracture/ruin’, H7701 + H7667, directly reversed in 60:18!) along their highways (בִּמְסִלּוֹתָם, H4546). Swete LXX (οἱ δὲ πόδες αὐτῶν ἐπὶ πονηρίαν τρέχουσιν, ταχινοὶ ἐκχέαι αἷμα … σύντριμμα καὶ ταλαιπωρία ἐν ταῖς ὁδοῖς αὐτῶν) is cited directly by Paul in his universal sin indictment in Rom 3:15–16 (Ὀξεῖς οἱ πόδες αὐτῶν, ἐκχέαι αἷμα… σύντριμμα καὶ ταλαιπωρία ἐν ταῖς ὁδοῖς αὐτῶν)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "ISA-59-P1",
+      "is_poetry": true,
+      "analytical": "[The] way of peace they have not known,\nand there is no justice in their tracks;\ntheir pathways they have twisted for themselves—\neveryone treading in it does not know peace!",
+      "literary": "To the path of peace they remain strangers,\nand justice is absent from their tracks;\nthey have bent their own trails crooked—\nnot one who treads there tastes peace!",
+      "dynamic": "They know nothing of the path of peace,\nand justice is nowhere to be found in their tracks;\nthey have twisted their own roads into crooked ways,\nand no one who walks them ever knows peace!",
+      "exegetical_note": "Closes the indictment of vv. 1–8 with an inclusio on שָׁלוֹם (‘peace’, H7965): ignorant of דֶּרֶךְ שָׁלוֹם (‘the way of peace’) and devoid of מִשְׁפָּט (‘justice’, H4941) in their tracks (מַעְגְּלוֹתָם, H4570), they actively twist their own paths (Piel עִקְּשׁוּ, עָקַשׁ H6140). Swete LXX’s opening clause (καὶ ὁδὸν εἰρήνης οὐκ οἴδασιν) is cited directly by Paul to complete his Isaiah 59 quotation in Rom 3:17 (καὶ ὁδὸν εἰρήνης οὐκ ἔγνωσαν)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "ISA-59-P2",
+      "is_poetry": true,
+      "analytical": "Therefore justice is-far from us,\nand righteousness does not overtake us;\nwe wait for light, and behold—darkness!\nFor brightness, [yet] in deep-gloom we walk!",
+      "literary": "So justice stays distant from us,\nand righteousness never catches up;\nwe watch for light, yet meet only nightfall—\nfor radiance, yet grope on in deep gloom!",
+      "dynamic": "That is why justice stays far out of our reach,\nand righteousness never catches up with us;\nwe hope for light, yet look—there is only darkness!\nWe look for brightness, yet we keep walking in thick gloom!",
+      "exegetical_note": "Pivots dramatically from second-person indictment (vv. 1–8) to first-person plural communal confession (vv. 9–15a), with the prophet identifying himself with repentant Israel (note Swete LXX maintains third-person ἀπ᾽ αὐτῶν ‘from them’ in vv. 9–10 before switching to first person in v. 11). Reversing 58:8–10’s dawn light, they wait eagerly (Piel נְקַוֶּה, קָוָה H6960) for אוֹר (‘light’, H216) and the biblical hapax נְגֹהוֹת (‘radiant brightness’, H5054), only to meet חֹשֶׁךְ (‘darkness’, H2822) and אֲפֵלוֹת (‘deep gloom’, H653)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "ISA-59-P2",
+      "is_poetry": true,
+      "analytical": "We grope like the blind [for a] wall,\nand like [those with] no eyes we grope;\nwe stumble at noonday as in the twilight;\nin desolate-places [or: among the vigorous] [we are] like the dead!",
+      "literary": "Like blind folk we feel along the wall,\nlike people without eyes we fumble our path;\nin broad noon we trip as if at dusk,\nand in bleak hollows we sit like the dead!",
+      "dynamic": "We grope along the wall like the blind,\nfeeling our way like people with no eyes at all;\nwe stumble in broad noon as though it were dusk,\nand in dreary shadows we are just like the dead!",
+      "exegetical_note": "Echoes the covenant curse of Deut 28:29 (‘groping at noon like a blind person’) using the doubled Piel נְגַשְׁשָׁה (גָּשַׁשׁ H1659 ‘grope/feel with the hand’, occurring only in this verse in the Hebrew Bible) and stumbling (כָּשַׁל H3782) בַצָּהֳרַיִם כַּנֶּשֶׁף (‘at noon as in twilight’, H6672 + H5399). The final phrase contains the famous biblical hapax בָּאַשְׁמַנִּים (H820), traditionally understood either from שָׁמֵן (‘among the stout/vigorous [or: fertile fields]’, highlighting tragic contrast) or via cognate sense ‘in dark/desolate places’ matching ‘like the dead’ (כַּמֵּתִים, compare Ps 143:3; Lam 3:6; Swete LXX paraphrases ὡς ἀποθνήσκοντες στενάξουσιν ‘like the dying they will groan’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "ISA-59-P2",
+      "is_poetry": true,
+      "analytical": "We growl like the bears, all of us,\nand like the doves moaning we moan;\nwe wait for justice, and there is none,\nfor salvation—it is far from us!",
+      "literary": "Every one of us grumbles like a bear,\nand like doves we coo in bitter lament;\nwe watch for justice, yet none appears—\nfor deliverance, yet it keeps its distance!",
+      "dynamic": "Every one of us growls in frustration like bears,\nand moans softly and sorrowfully like doves;\nwe wait for justice, yet none arrives;\nwe look for deliverance, yet it stays far away from us!",
+      "exegetical_note": "Expresses helpless grief through paired animal laments: growling/groaning like bears (נֶהֱמֶה כַדֻּבִּים, הָמָה H1993 + H1677) and intensifying infinitive absolute plus imperfect הָגֹה נֶהְגֶּה (‘moaning we moan’, הָגָה H1897, recalling Hezekiah’s lament in 38:14) like doves (יוֹנִים, H3123). Repeated נְקַוֶּה (‘we wait’, H6960) finds neither מִשְׁפָּט (‘justice’, H4941) nor יְשׁוּעָה (‘salvation’, H3444; Swete LXX σωτηρία μακρὰν ἀφέστηκεν ἀφ᾽ ἡμῶν)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "ISA-59-P2",
+      "is_poetry": true,
+      "analytical": "For multiplied are our transgressions before you,\nand our sins testify against us;\nfor our transgressions [are] with us,\nand our iniquities—we know them:",
+      "literary": "For our rebellions pile high before your eyes,\nand our own sins witness against us;\nour offenses cling close beside us,\nand our guilt we know full well:",
+      "dynamic": "For our acts of rebellion have piled high before you,\nand our own sins stand as witnesses against us;\nour offenses cling right beside us,\nand we know our own guilt all too well:",
+      "exegetical_note": "Turns from lament to unvarnished courtroom confession deploying all three foundational Old Testament sin terms (as in Exod 34:7 and Ps 51:3–7): פְשָׁעֵינוּ (‘our transgressions/rebellions’, H6588 ×2), חַטֹּאותֵינוּ (‘our sins’, H2403—construed collectively with singular feminine verb עָנְתָה ‘testify against’, עָנָה I H6030; Swete LXX ἀντέστησαν ἡμῖν ‘stood against us’), and עֲוֺנֹתֵינוּ (‘our iniquities’, H5771), honestly acknowledged (יְדַעֲנוּם ‘we know them’, H3045)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "ISA-59-P2",
+      "is_poetry": true,
+      "analytical": "rebelling and denying against YHWH,\nand turning-back from after our God;\nspeaking oppression and revolt,\nconceiving and muttering from [the] heart words of falsehood!",
+      "literary": "breaking faith and disowning Yahweh,\nwalking away from following our God;\nvoicing oppression and defiance,\nmulling and muttering falsehood straight from the heart!",
+      "dynamic": "rebelling openly and breaking faith with Yahweh,\nturning our backs on following our God;\nplotting oppression and defiance,\nconceiving and muttering deceitful words straight from our hearts!",
+      "exegetical_note": "Enumerates Israel’s confessed covenant treason through a stark cascade of infinitives absolute anchored by H3068: rebelling (פָּשֹׁעַ, H6586) and denying/acting falsely (Piel כַחֵשׁ, H3584) against Yahweh, turning away (Niphal נָסוֹג, סוּג H5253) from following our God, speaking עֹשֶׁק וְסָרָה (‘oppression and apostasy/revolt’, H6233 + H5627), and the rare paired infinitives הֹרוֹ וְהֹגוֹ (‘conceiving and muttering’, הָרָה H2029 + הָגָה H1897, echoing vv. 3–4) words of falsehood from the heart."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "ISA-59-P2",
+      "is_poetry": true,
+      "analytical": "And turned-back behind [is] justice,\nand righteousness from afar stands;\nfor truth has stumbled in the public-square,\nand uprightness is not able to enter!",
+      "literary": "So justice is shoved behind the line,\nand righteousness waits off at a distance;\nfaithfulness has tripped in the town plaza,\nand honesty is barred from stepping in!",
+      "dynamic": "So justice has been pushed to the rear,\nand righteousness stands off at a distance;\ntruth has stumbled and fallen in the town square,\nand honesty cannot even find a way inside!",
+      "exegetical_note": "Personifies four civic virtues expelled from the city gate and plaza: מִשְׁפָּט (‘justice’, H4941) is pushed back (Hophal וְהֻסַּג, סוּג H5253, echoing v. 13’s backsliding), צְדָקָה (‘righteousness’, H6666) stands aloof, אֱמֶת (‘truth/faithfulness’, H571) stumbles (כָּשְׁלָה, H3782) in the רְחוֹב (‘broad public square / court plaza’, H7339; Swete LXX ἐν ταῖς ὁδοῖς αὐτῶν), and נְכֹחָה (‘straightness/uprightness’, H5229) is barred from entering."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "ISA-59-P2",
+      "is_poetry": true,
+      "analytical": "And truth has become missing,\nand [the one] turning-aside from evil makes-himself-prey.\nAnd YHWH saw, and it was-evil in his eyes,\nthat there was no justice!",
+      "literary": "Truth has gone missing entirely,\nand whoever avoids evil makes himself easy plunder.\nYahweh looked on, and the sight offended him—\nnot a trace of justice left!",
+      "dynamic": "Truth has vanished completely,\nand anyone who walks away from evil becomes an easy target for plunder.\nYahweh looked on, and he was deeply displeased\nto see that justice was completely gone!",
+      "exegetical_note": "Forms the dramatic hinge of chapter 59 under H3068: אֱמֶת (‘truth’, H571) is missing (Niphal participle נֶעְדֶּרֶת, עָדַר III H5737 ‘be lacking’; Swete LXX ἦρται ‘is taken away’), and anyone rejecting evil (סָר מֵרָע, H5493 + H7451) becomes plundered prey (Hithpoel participle מִשְׁתּוֹלֵל, שָׁלַל II H7997 ‘be made spoil’). At that absolute nadir, וַיַּרְא יְהוָה וַיֵּרַע בְּעֵינָיו (‘Yahweh saw, and it was evil/displeasing in his eyes’, רָעַע H7489; Swete LXX οὐκ ἤρεσεν αὐτῷ) launches Yahweh’s unilateral saving intervention (vv. 16–21)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "ISA-59-P3",
+      "is_poetry": true,
+      "analytical": "And he saw that there was no man,\nand he was-appalled that there was no intercessor [intervener];\nso his own arm brought-salvation for him,\nand his righteousness—it upheld him!",
+      "literary": "He looked—and no champion stood there;\nastonished that none stepped forward to intercede,\nhis own arm worked the rescue,\nand his own righteousness steadied him!",
+      "dynamic": "He looked and saw that there was no one to step forward,\nand he was astounded that not a single person intervened;\nso his own mighty arm won the victory for him,\nand his own righteousness sustained him!",
+      "exegetical_note": "Depicts total human helplessness provoking unilateral divine rescue (closely parallel to 63:5): Yahweh sees there is no champion (אֵין אִישׁ) and is appalled/astonished (Hithpolel וַיִּשְׁתּוֹמֵם, שָׁמֵם H8074) that there is no מַפְגִּיעַ (‘intercessor / one who steps in to intervene’, Hiphil participle פָּגַע H6293—the exact verb applied to the sin-bearing Servant in 53:12; Swete LXX ὁ ἀντιλημψόμενος). Accordingly, זְרֹעוֹ (‘his own arm’, H2220, recalling 51:9; 52:10; 53:1) works salvation (וַתּוֹשַׁע, יָשַׁע H3467) upheld (סָמַךְ H5564) by his own צִדְקָתוֹ (‘righteousness’, H6666)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "ISA-59-P3",
+      "is_poetry": true,
+      "analytical": "And he put-on righteousness like the breastplate [coat-of-mail],\nand a helmet of salvation on his head;\nand he put-on garments of vengeance [for] clothing,\nand wrapped-himself like the cloak [in] zeal!",
+      "literary": "He strapped on righteousness like armor mail,\nand set salvation’s helmet on his head;\nvengeance became the garments he wore,\nand fierce zeal the cloak wrapped round his shoulders!",
+      "dynamic": "He put on righteousness like armor for his chest,\nand fastened salvation as a helmet upon his head;\nhe dressed himself in garments of vengeance\nand wrapped himself in burning zeal like a royal cloak!",
+      "exegetical_note": "Arrays Yahweh as the Divine Warrior in four striking moral armaments: righteousness (צְדָקָה H6666) as a שִׁרְיָן (‘coat of mail / breastplate’, H8302; Swete LXX ἐνεδύσατο δικαιοσύνην ὡς θώρακα), כּוֹבַע יְשׁוּעָה (‘helmet of salvation’, H3553 + H3444; Swete LXX περικεφαλαίαν σωτηρίου ἐπὶ τῆς κεφαλῆς), בִּגְדֵי נָקָם (‘garments of vengeance’, H899 + H5359) for תִּלְבֹּשֶׁת (‘clothing’, H8516, biblical hapax), and קִנְאָה (‘zeal’, H7068) wrapped (עָטָה H5844) like a מְעִיל (‘robe/cloak’, H4598). Paul directly draws his ‘armor of God’ imagery from Swete LXX here in Eph 6:14, 17 (ἐνδυσάμενοι τὸν θώρακα τῆς δικαιοσύνης … τὴν περικεφαλαίαν τοῦ σωτηρίου) and 1 Thess 5:8."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "ISA-59-P3",
+      "is_poetry": true,
+      "analytical": "According-to [their] deeds, accordingly he will repay:\nfury to his adversaries, recompense to his enemies;\nto the coastlands recompense he will repay!",
+      "literary": "Matching deed for deed, he will pay back in full:\nfierce rage for his foes, requital for his enemies;\neven far coastlands will receive their full due!",
+      "dynamic": "He will pay them back in exact proportion to what they have done:\nfierce fury for his foes, retribution for his enemies;\neven to the distant coastlands he will deliver full payback!",
+      "exegetical_note": "Balances exact retributive justice with emphatic repetition of the rare compound preposition כְּעַל (‘according to … so’, H5921) and Piel יְשַׁלֵּם (‘he will repay in full’, שָׁלֵם H7999 ×2) over גְּמֻלוֹת / גְּמוּל (‘deeds / recompense’, H1578 + H1576): חֵמָה (‘fury’, H2534) falls on adversaries (צָרָיו, H6862) and repayment on enemies (אֹיְבָיו, H341) all the way to הָאִיִּים (‘the coastlands’, H339; Swete LXX abbreviates the verse and omits the coastlands clause)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "ISA-59-P3",
+      "is_poetry": true,
+      "analytical": "And they will fear from [the] west the name of YHWH,\nand from [the] rising of [the] sun his glory;\nfor he will come like a pent-up [rushing] river,\n[which the] wind [Spirit] of YHWH drives-on!",
+      "literary": "Then out of the west people will revere Yahweh’s name,\nand from sunrise honor his glory;\nfor he surges like a pent-up river,\npropelled forward by Yahweh’s breath!",
+      "dynamic": "From the farthest west people will stand in awe of the name of Yahweh,\nand from the rising of the sun they will revere his glory;\nfor he will surge forward like a pent-up flood\ndriven relentlessly by the wind of Yahweh!",
+      "exegetical_note": "Expands Yahweh’s triumph across the entire horizon from west (מַעֲרָב, H4628) to sunrise (מִזְרַח־שֶׁמֶשׁ, H4217 + H8121) under two occurrences of H3068 (compare Mal 1:11). The closing couplet (כִּי־יָבוֹא כַנָּהָר צָר רוּחַ יְהוָה נֹסְסָה בוֹ) is a celebrated crux: following Masoretic accentuation (zaqep qaton uniting כַנָּהָר צָר) and Swete LXX (ὡς ποταμὸς βίαιος ‘like a violent river’), צָר (H6862) functions adjectivally (‘pent-up / constricted / rushing’) modifying ‘river’ (נָהָר H5104), driven onward by Polel נֹסְסָה (נוּס H5127 ‘impel / drive’) through רוּחַ יְהוָה (‘wind/Spirit of Yahweh’, H7307). An alternative reading takes צָר as noun ‘adversary’ (‘when the foe comes in like a flood, the Spirit of Yahweh raises a standard [or: puts him to flight] against him’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "ISA-59-P3",
+      "is_poetry": true,
+      "analytical": "“And a Redeemer will come to Zion,\nand to those turning from transgression in Jacob,”\ndeclaration of YHWH.",
+      "literary": "“Then a Redeemer will arrive in Zion,\nfor everyone in Jacob turning back from rebellion,”\nis Yahweh’s declaration.",
+      "dynamic": "“A Redeemer will surely come to Zion,\nto everyone in Jacob who turns away from rebellion,”\ndeclares Yahweh.",
+      "exegetical_note": "Climaxes the Divine Warrior theophany with the covenant title גּוֹאֵל (‘Redeemer / kinsman-redeemer’, גָּאַל H1350) sealed by נְאֻם יְהוָה (H5002 + H3068). Whereas MT reads ‘will come to Zion (לְצִיּוֹן) and to those turning from transgression (וּלְשָׁבֵי פֶשַׁע, שׁוּב H7725 + H6588) in Jacob’, Swete LXX renders καὶ ἥξει ἕνεκεν Σειὼν ὁ ῥυόμενος καὶ ἀποστρέψει ἀσεβείας ἀπὸ Ἰακώβ (‘and for Zion’s sake the Deliverer will come, and he will turn away ungodliness from Jacob’). Paul cites this Septuagint form in Rom 11:26 with a striking preposition shift to ‘out of Zion’ (Ἥξει ἐκ Σιὼν ὁ ῥυόμενος, ἀποστρέψει ἀσεβείας ἀπὸ Ἰακώβ)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "ISA-59-P3",
+      "is_poetry": true,
+      "analytical": "“And as for me, this [is] my covenant with them,” says YHWH:\n“My Spirit that [is] upon you,\nand my words that I have placed in your mouth,\nwill not depart from your mouth,\nand from [the] mouth of your seed,\nand from [the] mouth of [the] seed of your seed,” says YHWH,\n“from now and unto eternity!”",
+      "literary": "“As for me, here is the covenant I seal with them,” says Yahweh:\n“My Spirit resting upon you,\nand the words I have set inside your mouth,\nwill never leave your mouth,\nnor the mouth of your offspring,\nnor the mouth of your offspring’s offspring,” says Yahweh,\n“from now into eternity!”",
+      "dynamic": "“As for me, this is the covenant I am making with them,” says Yahweh:\n“My Spirit who rests upon you,\nand my words that I have placed in your mouth,\nwill never leave your lips—\nnot from your mouth,\nnor from your children’s mouths, nor from your descendants’ mouths,” says Yahweh,\n“from this moment on and forever!”",
+      "exegetical_note": "Seals chapter 59 with an unbreakable Spirit-and-Word covenant framed by two occurrences of אָמַר יְהוָה (H559 + H3068). Note the striking pronoun shift from third-person plural אוֹתָם (‘with them’, preposition אֵת H854, though pointed like the direct object marker H853) to second-person singular (‘upon you’, ‘in your mouth’—addressing the prophet, the Servant, and redeemed Israel collectively), guaranteeing that רוּחִי (‘my Spirit’, H7307, anticipating 61:1) and דְבָרַי (‘my words’, H1697) will never depart (לֹא־יָמוּשׁוּ, מוּשׁ H4185, echoing Josh 1:8) across all generations (זֶרַע, H2233). Paul quotes the opening clause directly from Swete LXX (καὶ αὕτη αὐτοῖς ἡ παρ᾽ ἐμοῦ διαθήκη) in Rom 11:27 (Καὶ αὕτη αὐτοῖς, ἡ παρʼ ἐμοῦ διαθήκη), joining it to Isa 27:9."
+    }
+  ]
+}

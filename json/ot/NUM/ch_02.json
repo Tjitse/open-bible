@@ -1,0 +1,359 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 2,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-02-P1",
+      "title": "The Order of the Camp Around the Tent of Meeting",
+      "start_verse": 1,
+      "end_verse": 2
+    },
+    {
+      "id": "NUM-02-P2",
+      "title": "The Eastern Camp: Judah, Issachar, and Zebulun",
+      "start_verse": 3,
+      "end_verse": 9
+    },
+    {
+      "id": "NUM-02-P3",
+      "title": "The Southern Camp: Reuben, Simeon, and Gad",
+      "start_verse": 10,
+      "end_verse": 16
+    },
+    {
+      "id": "NUM-02-P4",
+      "title": "The Central Camp: The Tent of Meeting and the Levites",
+      "start_verse": 17,
+      "end_verse": 17
+    },
+    {
+      "id": "NUM-02-P5",
+      "title": "The Western Camp: Ephraim, Manasseh, and Benjamin",
+      "start_verse": 18,
+      "end_verse": 24
+    },
+    {
+      "id": "NUM-02-P6",
+      "title": "The Northern Camp: Dan, Asher, and Naphtali",
+      "start_verse": 25,
+      "end_verse": 31
+    },
+    {
+      "id": "NUM-02-P7",
+      "title": "Total of the Encampments and Israel’s Obedience",
+      "start_verse": 32,
+      "end_verse": 34
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-02-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses and to Aaron, saying:",
+      "literary": "Yahweh spoke to Moses and Aaron, saying:",
+      "dynamic": "Then Yahweh spoke to Moses and Aaron and said:",
+      "exegetical_note": "WLC paragraph start opening the architectural plan of Israel’s wilderness camp and marching order. First of 3× H3068 tokens (יְהוָה) in Numbers 2 (vv. 1, 33, 34). Notice that Aaron is now explicitly co-addressed alongside Moses (אֶל־מֹשֶׁה וְאֶל־אַהֲרֹן; contrast 1:1, 48). CHAPTER AUDIT: Numbers 2 contains 34 prose verses (0 poetic), 341 WLC tokens, strictly 3× H3068, 0× H430, 0 Ketiv/Qere pairs, 7 WLC paragraph starts (vv. 1, 7, 10, 17, 18, 25, 32), and 34/34 Swete LXX alignment. VERIFIED QUMRAN DSS BOUNDS FOR NUMBERS 2: 4QLev-Numᵃ (4Q23, DJD XII, Proto-MT) is strictly extant ONLY at 2:18, 20, and 31–32; 4QNumᵇ (4Q27) is completely lacunose across Numbers 1–2 (beginning only at 11:31)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-02-P1",
+      "is_poetry": false,
+      "analytical": "“Each man by his standard [banner], with [the] emblems [signs] of [the] house of their fathers, shall [the] sons of Israel encamp; opposite [at a distance] all-around [the] tent of meeting they shall encamp.",
+      "literary": "“The people of Israel shall camp each by his own standard, with the emblems of their ancestral houses; they shall camp facing the tent of meeting on every side.",
+      "dynamic": "“The Israelites are to set up camp around the tent of meeting, facing it at a respectful distance, each person under his own division’s banner and beside the emblems of his ancestral family.",
+      "exegetical_note": "Opens Yahweh’s direct speech running through v. 31. Pairs two heraldic markers: locked דֶּגֶל (H1714, ‘standard / banner’ of each three-tribe corps, occurring 8× in ch. 2 [vv. 2, 3, 10, 17, 18, 25, 31, 34] and 1× at 1:52; Swete LXX τάγμα ‘division/corps’) and אוֹת (H226, plural בְאֹתֹת ‘emblems / ensigns / signs’ identifying individual ancestral houses; Swete LXX κατὰ σημείας). Prepositional compound מִנֶּגֶד סָבִיב לְאֹהֶל־מוֹעֵד (נֶגֶד H5048 + סָבִיב H5439 + locked ‘tent of meeting’ אֹהֶל מוֹעֵד) conveys both visual orientation toward the sanctuary and respectful separation across the inner Levitical buffer zone (cf. 1:53; Josh 3:4)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-02-P2",
+      "is_poetry": false,
+      "analytical": "And those encamping eastward, toward [the] sunrise, [shall be] [the] standard [banner] of [the] camp of Judah by their armies [divisions]; and [the] chieftain [leader] of [the] sons of Judah [shall be] Nahshon son of Amminadab,",
+      "literary": "Those who camp on the east side, toward the sunrise, shall be of the standard of the camp of Judah by their divisions; the leader of the people of Judah shall be Nahshon son of Amminadab,",
+      "dynamic": "On the east side, toward the sunrise, the divisions under the banner of the camp of Judah are to pitch their tents. The leader of the people of Judah is Nahshon son of Amminadab,",
+      "exegetical_note": "The four cardinal camps proceed clockwise beginning in the honored eastern quarter facing the Tabernacle entrance (Exod 27:13–16): doubled directional phrase קֵדְמָה מִזְרָחָה (קֶדֶם H6924 ‘eastward / in front’ + מִזְרָח H4217 ‘toward the place of sunrise’). SWETE LXX SCRIBAL SLIP: Codex Vaticanus B accidentally writes κατὰ νότον κατ᾽ ἀνατολάς (‘southward toward the east’), a conflation with southern geography not present in MT. Locked vocabulary: דֶּגֶל (‘standard / banner’), נָשִׂיא (‘chieftain / leader,’ overriding automated gloss ‘rising mist; vapour’), and ‘Nahshon son of Amminadab’ (overriding OSHB ‘Naashon’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-02-P2",
+      "is_poetry": false,
+      "analytical": "and his army [host], even their mustered-ones, [are] seventy-four thousand and six hundred.",
+      "literary": "his company, those listed of them, being seventy-four thousand, six hundred.",
+      "dynamic": "and his registered fighting force numbers seventy-four thousand, six hundred men.",
+      "exegetical_note": "Hendiadys-like pair וּצְבָאוֹ וּפְקֻדֵיהֶם (‘and his army, namely those mustered of them,’ with 3ms suffix on צָבָא referring to Nahshon and 3mp suffix on פְּקֻדִים referring to the men of Judah; note MT shifts to 3ms פְּקֻדָיו at vv. 6, 8, 11). Judah’s count of 74,600 matches 1:27 and Swete LXX verbatim."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-02-P2",
+      "is_poetry": false,
+      "analytical": "And those encamping next-to him [shall be] [the] tribe of Issachar; and [the] chieftain [leader] of [the] sons of Issachar [shall be] Nethanel son of Zuar,",
+      "literary": "And those camping next to him shall be the tribe of Issachar; the leader of the people of Issachar shall be Nethanel son of Zuar,",
+      "dynamic": "Camping next to Judah is the tribe of Issachar. The leader of the people of Issachar is Nethanel son of Zuar,",
+      "exegetical_note": "Participle וְהַחֹנִים עָלָיו (‘and those encamping beside/next to him,’ עַל H5921 spatial adjacency, overriding automated gloss ‘forasmuch as’; Swete LXX οἱ παρεμβάλλοντες ἐχόμενοι). Locked tribal term מַטֶּה (H4294 ‘tribe’) and locked leader spelling ‘Nethanel son of Zuar’ (overriding OSHB ‘Nethaneel’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-02-P2",
+      "is_poetry": false,
+      "analytical": "and his army [host], even his mustered-ones, [are] fifty-four thousand and four hundred.",
+      "literary": "his company, those listed under him, being fifty-four thousand, four hundred.",
+      "dynamic": "and his registered fighting force numbers fifty-four thousand, four hundred men.",
+      "exegetical_note": "MT uses the 3ms suffix on both nouns (וּצְבָאוֹ וּפְקֻדָיו ‘his army, even his mustered ones,’ preserved transparently in OAV; likewise at vv. 8 and 11, whereas all other nine tribes use 3mp וּפְקֻדֵיהֶם). Issachar’s 54,400 matches 1:29 and Swete LXX."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-02-P2",
+      "is_poetry": false,
+      "analytical": "[Then] [the] tribe of Zebulun; and [the] chieftain [leader] of [the] sons of Zebulun [shall be] Eliab son of Helon,",
+      "literary": "Then the tribe of Zebulun; the leader of the people of Zebulun shall be Eliab son of Helon,",
+      "dynamic": "Next is the tribe of Zebulun. The leader of the people of Zebulun is Eliab son of Helon,",
+      "exegetical_note": "WLC uniquely marks an unexpected paragraph start (setumah) at v. 7, where MT begins asyndetically with bare מַטֵּה זְבוּלֻן (omitting וְהַחֹנִים עָלָיו, just as the third tribe of each wing omits the participle in vv. 14, 22, and 29; Swete LXX harmonizes all four by supplying καὶ οἱ παρεμβάλλοντες/παρεμβαλόντες ἐχόμενοι). Zebulun completes the Eastern Leah triad under Eliab son of Helon."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-02-P2",
+      "is_poetry": false,
+      "analytical": "and his army [host], even his mustered-ones, [are] fifty-seven thousand and four hundred.",
+      "literary": "his company, those listed under him, being fifty-seven thousand, four hundred.",
+      "dynamic": "and his registered fighting force numbers fifty-seven thousand, four hundred men.",
+      "exegetical_note": "Second occurrence of 3ms suffix וּפְקֻדָיו (‘his mustered ones’; Swete LXX shifts to 3mp δύναμις αὐτῶν here). Zebulun’s 57,400 matches 1:31 and Swete LXX."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-02-P2",
+      "is_poetry": false,
+      "analytical": "All those-mustered of [the] camp of Judah [are] a hundred thousand and eighty thousand and six thousand and four hundred, by their armies [divisions]; first they shall set-out.",
+      "literary": "All those listed in the camp of Judah, by their divisions, are one hundred eighty-six thousand, four hundred. They shall set out first.",
+      "dynamic": "The total number of men registered in the divisions of Judah’s camp is one hundred eighty-six thousand, four hundred. They are to march out first.",
+      "exegetical_note": "Exact Eastern wing subtotal: 74,600 (Judah) + 54,400 (Issachar) + 57,400 (Zebulun) = 186,400—making Judah’s corps the largest of the four divisions. Adverbial feminine ordinal רִאשֹׁנָה (‘first,’ H7223) with Qal yiqtol יִסָּעוּ (נָסַע H5265, ‘pull up stakes / set out’) assigns Judah’s wing the vanguard position on the march (carried out in 10:14–16)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-02-P3",
+      "is_poetry": false,
+      "analytical": "[The] standard [banner] of [the] camp of Reuben [shall be] southward, by their armies [divisions]; and [the] chieftain [leader] of [the] sons of Reuben [shall be] Elizur son of Shedeur,",
+      "literary": "On the south side shall be the standard of the camp of Reuben by their divisions; the leader of the people of Reuben shall be Elizur son of Shedeur,",
+      "dynamic": "On the south side, the divisions under the banner of the camp of Reuben are to pitch their tents. The leader of the people of Reuben is Elizur son of Shedeur,",
+      "exegetical_note": "WLC paragraph start introducing the Southern camp (Reuben, Simeon, Gad—grouping Leah’s first two sons with Gad, explaining MT’s tribal ordering in 1:20–25). Directional noun תֵּימָנָה (תֵּימָן H8486 with locative-he, lit. ‘to the right hand’ when facing east, hence ‘southward’; Swete LXX πρὸς λίβα). Reuben’s leader is Elizur son of Shedeur (cf. 1:5)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-02-P3",
+      "is_poetry": false,
+      "analytical": "and his army [host], even his mustered-ones, [are] forty-six thousand and five hundred.",
+      "literary": "his company, those listed under him, being forty-six thousand, five hundred.",
+      "dynamic": "and his registered fighting force numbers forty-six thousand, five hundred men.",
+      "exegetical_note": "Third and final occurrence of 3ms suffix וּפְקֻדָיו (‘his mustered ones’; remaining tribes in vv. 13–30 all use 3mp וּפְקֻדֵיהֶם). Reuben’s 46,500 matches 1:21 and Swete LXX."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-02-P3",
+      "is_poetry": false,
+      "analytical": "And those encamping next-to him [shall be] [the] tribe of Simeon; and [the] chieftain [leader] of [the] sons of Simeon [shall be] Shelumiel son of Zurishaddai,",
+      "literary": "And those camping next to him shall be the tribe of Simeon; the leader of the people of Simeon shall be Shelumiel son of Zurishaddai,",
+      "dynamic": "Camping next to Reuben is the tribe of Simeon. The leader of the people of Simeon is Shelumiel son of Zurishaddai,",
+      "exegetical_note": "Note two minor WLC orthographic features: the participle is spelled וְהַחוֹנִם (plene vav, defective yod, vs. וְהַחֹנִים in vv. 3, 5, 27), and the patronymic צוּרִי־שַׁדָּי is hyphenated with a maqqef into two morphological tokens (solid צוּרִישַׁדָּי in 1:6; locked single-word English ‘Zurishaddai’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-02-P3",
+      "is_poetry": false,
+      "analytical": "and his army [host], even their mustered-ones, [are] fifty-nine thousand and three hundred.",
+      "literary": "his company, those listed of them, being fifty-nine thousand, three hundred.",
+      "dynamic": "and his registered fighting force numbers fifty-nine thousand, three hundred men.",
+      "exegetical_note": "Reverts to 3mp suffix וּפְקֻדֵיהֶם (‘their mustered ones’). Simeon’s 59,300 matches 1:23 and Swete LXX."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-02-P3",
+      "is_poetry": false,
+      "analytical": "And [the] tribe of Gad; and [the] chieftain [leader] of [the] sons of Gad [shall be] Eliasaph son of Reuel,",
+      "literary": "And the tribe of Gad; the leader of the people of Gad shall be Eliasaph son of Reuel,",
+      "dynamic": "Next is the tribe of Gad. The leader of the people of Gad is Eliasaph son of Reuel,",
+      "exegetical_note": "TEXT-CRITICAL LOCK (Reuel vs. Deuel): Here alone in MT, Gad’s father is spelled רְעוּאֵל (‘Reuel,’ H7467, overriding OSHB ‘Raguel’), whereas MT spells the exact same man דְּעוּאֵל (‘Deuel,’ H1845) in 1:14; 7:42, 47; and 10:20—a classic graphic dalet (ד) / resh (ר) interchange in Hebrew square script (and similarly confusing in Paleo-Hebrew). Swete LXX harmonizes all five occurrences to Ῥαγουήλ (‘Reuel’), while SP reads דעואל throughout; primary tiers translate MT faithfully (‘Reuel’ here, ‘Deuel’ at 1:14). Note also MT omits וְהַחֹנִים עָלָיו (supplied by Swete LXX)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-02-P3",
+      "is_poetry": false,
+      "analytical": "and his army [host], even their mustered-ones, [are] forty-five thousand and six hundred and fifty.",
+      "literary": "his company, those listed of them, being forty-five thousand, six hundred and fifty.",
+      "dynamic": "and his registered fighting force numbers forty-five thousand, six hundred and fifty men.",
+      "exegetical_note": "Gad’s count of 45,650 matches 1:25 (and Swete LXX at 1:37 and here), contributing the odd fifty to both the Southern wing subtotal (v. 16) and the national total (v. 32)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-02-P3",
+      "is_poetry": false,
+      "analytical": "All those-mustered of [the] camp of Reuben [are] a hundred thousand and fifty-one thousand and four hundred and fifty, by their armies [divisions]; and second they shall set-out.",
+      "literary": "All those listed in the camp of Reuben, by their divisions, are one hundred fifty-one thousand, four hundred and fifty. They shall set out second.",
+      "dynamic": "The total number of men registered in the divisions of Reuben’s camp is one hundred fifty-one thousand, four hundred and fifty. They are to march out second.",
+      "exegetical_note": "Exact Southern wing subtotal: 46,500 (Reuben) + 59,300 (Simeon) + 45,650 (Gad) = 151,450 (matching Swete LXX). Masculine plural ordinal וּשְׁנִיִּם (‘and second,’ H8145) places Reuben’s wing second in the line of march, immediately ahead of the central sanctuary."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-02-P4",
+      "is_poetry": false,
+      "analytical": "Then [the] tent of meeting shall set-out—[with] [the] camp of the Levites—in [the] midst of the camps; just as they encamp, so they shall set-out, each man in his place [lit. at his hand], by their standards [banners].",
+      "literary": "Then the tent of meeting shall set out, with the camp of the Levites in the midst of the camps; just as they camp, so they shall set out, each in his place, standard by standard.",
+      "dynamic": "Next, the tent of meeting is to move out with the camp of the Levites right in the middle of the other camps. They are to march in the same order in which they camp, each person in his assigned place under his banner.",
+      "exegetical_note": "WLC paragraph start highlighting the theological center of both camp and march: locked אֹהֶל־מוֹעֵד (‘tent of meeting’) flanked by מַחֲנֵה הַלְוִיִּם (‘the camp of the Levites,’ appositional in MT; Swete LXX inserts καί ‘and’) travels בְּתוֹךְ הַמַּחֲנֹת (‘in the midst of the camps’)—two wings ahead (East and South), two wings behind (West and North). When the march actually begins in 10:17–21, Gershon and Merari step forward after Judah so the Tabernacle frame can be erected before Kohath arrives with the sacred vessels behind Reuben. Idiom אִישׁ עַל־יָדוֹ (יָד H3027, lit. ‘each man at his hand/side,’ hence ‘each in his assigned place/station’; cf. Neh 3:2; Swete LXX ἕκαστος ἐχόμενος καθ᾽ ἡγεμονίαν)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-02-P5",
+      "is_poetry": false,
+      "analytical": "[The] standard [banner] of [the] camp of Ephraim by their armies [divisions] [shall be] westward [lit. seaward]; and [the] chieftain [leader] of [the] sons of Ephraim [shall be] Elishama son of Ammihud,",
+      "literary": "On the west side shall be the standard of the camp of Ephraim by their divisions; the leader of the people of Ephraim shall be Elishama son of Ammihud,",
+      "dynamic": "On the west side, the divisions under the banner of the camp of Ephraim are to pitch their tents. The leader of the people of Ephraim is Elishama son of Ammihud,",
+      "exegetical_note": "WLC paragraph start introducing the Western camp—all three tribes descended from Rachel (Ephraim, Manasseh, Benjamin; echoed in Ps 80:2 [MT 80:3] ‘Before Ephraim and Benjamin and Manasseh’). Directional noun יָמָּה (יָם H3220 + locative-he, lit. ‘seaward,’ i.e., toward the Mediterranean Sea = ‘westward’; Swete LXX παρὰ θάλασσαν). VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, DJD XII) is extant at 2:18, 20, and 31–32."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-02-P5",
+      "is_poetry": false,
+      "analytical": "and his army [host], even their mustered-ones, [are] forty thousand and five hundred.",
+      "literary": "his company, those listed of them, being forty thousand, five hundred.",
+      "dynamic": "and his registered fighting force numbers forty thousand, five hundred men.",
+      "exegetical_note": "Concise six-token Hebrew entry matching Ephraim’s census tally of 40,500 in 1:33 and Swete LXX here."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-02-P5",
+      "is_poetry": false,
+      "analytical": "And next-to him [shall be] [the] tribe of Manasseh; and [the] chieftain [leader] of [the] sons of Manasseh [shall be] Gamaliel son of Pedahzur,",
+      "literary": "And next to him shall be the tribe of Manasseh; the leader of the people of Manasseh shall be Gamaliel son of Pedahzur,",
+      "dynamic": "Camping next to Ephraim is the tribe of Manasseh. The leader of the people of Manasseh is Gamaliel son of Pedahzur,",
+      "exegetical_note": "Notice MT writes concise וְעָלָיו (‘And next to him,’ omitting the participle הַחֹנִים present in vv. 5, 12, and 27; Swete LXX supplies οἱ παρεμβάλλοντες). Locked leader spelling ‘Gamaliel son of Pedahzur’ (cf. 1:10). 4QLev-Numᵃ (4Q23, DJD XII) is extant at 2:20."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-02-P5",
+      "is_poetry": false,
+      "analytical": "and his army [host], even their mustered-ones, [are] thirty-two thousand and two hundred.",
+      "literary": "his company, those listed of them, being thirty-two thousand, two hundred.",
+      "dynamic": "and his registered fighting force numbers thirty-two thousand, two hundred men.",
+      "exegetical_note": "Six-token Hebrew entry using dual וּמָאתָיִם (‘and two hundred’) for Manasseh’s 32,200 (matching MT 1:35). SWETE LXX SCRIBAL SLIP: Codex Vaticanus B erroneously writes τετρακόσιοι (‘four hundred,’ yielding 32,400—distinct from its own slip of 32,300 at 1:33), yet still preserves the exact MT Western camp subtotal of 108,100 in v. 24 (proving 32,200 is original)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-02-P5",
+      "is_poetry": false,
+      "analytical": "And [the] tribe of Benjamin; and [the] chieftain [leader] of [the] sons of Benjamin [shall be] Abidan son of Gideoni,",
+      "literary": "And the tribe of Benjamin; the leader of the people of Benjamin shall be Abidan son of Gideoni,",
+      "dynamic": "Next is the tribe of Benjamin. The leader of the people of Benjamin is Abidan son of Gideoni,",
+      "exegetical_note": "Concludes Rachel’s Western triad with Benjamin under Abidan son of Gideoni (cf. 1:11). As in vv. 7, 14, and 29, MT omits וְהַחֹנִים עָלָיו, whereas Swete LXX supplies καὶ οἱ παρεμβαλόντες ἐχόμενοι."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NUM-02-P5",
+      "is_poetry": false,
+      "analytical": "and his army [host], even their mustered-ones, [are] thirty-five thousand and four hundred.",
+      "literary": "his company, those listed of them, being thirty-five thousand, four hundred.",
+      "dynamic": "and his registered fighting force numbers thirty-five thousand, four hundred men.",
+      "exegetical_note": "Benjamin’s 35,400 matches 1:37 and Swete LXX (πέντε καὶ τριάκοντα χιλιάδες καὶ τετρακόσιοι)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "NUM-02-P5",
+      "is_poetry": false,
+      "analytical": "All those-mustered of [the] camp of Ephraim [are] a hundred thousand and eight thousand and a hundred, by their armies [divisions]; and third they shall set-out.",
+      "literary": "All those listed in the camp of Ephraim, by their divisions, are one hundred eight thousand, one hundred. They shall set out third.",
+      "dynamic": "The total number of men registered in the divisions of Ephraim’s camp is one hundred eight thousand, one hundred. They are to march out third.",
+      "exegetical_note": "Exact Western wing subtotal: 40,500 (Ephraim) + 32,200 (Manasseh) + 35,400 (Benjamin) = 108,100—the smallest of the four divisions, marching immediately behind the sanctuary (masculine plural ordinal וּשְׁלִשִׁים ‘and third,’ H7992; cf. 10:21–24). Swete LXX preserves this exact 108,100 subtotal despite its Codex Vaticanus slip of 32,400 at v. 21."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "NUM-02-P6",
+      "is_poetry": false,
+      "analytical": "[The] standard [banner] of [the] camp of Dan [shall be] northward, by their armies [divisions]; and [the] chieftain [leader] of [the] sons of Dan [shall be] Ahiezer son of Ammishaddai,",
+      "literary": "On the north side shall be the standard of the camp of Dan by their divisions; the leader of the people of Dan shall be Ahiezer son of Ammishaddai,",
+      "dynamic": "On the north side, the divisions under the banner of the camp of Dan are to pitch their tents. The leader of the people of Dan is Ahiezer son of Ammishaddai,",
+      "exegetical_note": "WLC paragraph start introducing the fourth and final wing—the Northern camp grouping the remaining three tribes descended from Bilhah and Zilpah (Dan, Asher, Naphtali). Directional noun צָפֹנָה (צָפוֹן H6828 + locative-he, ‘northward’; Swete LXX πρὸς βορρᾶν). Override automated gloss ‘judge’ on דָּן (H1835). Dan’s leader is Ahiezer son of Ammishaddai (cf. 1:12)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "NUM-02-P6",
+      "is_poetry": false,
+      "analytical": "and his army [host], even their mustered-ones, [are] sixty-two thousand and seven hundred.",
+      "literary": "his company, those listed of them, being sixty-two thousand, seven hundred.",
+      "dynamic": "and his registered fighting force numbers sixty-two thousand, seven hundred men.",
+      "exegetical_note": "Dan’s count of 62,700 matches MT and Swete LXX at 1:39. SWETE LXX SCRIBAL SLIP: Codex Vaticanus B erroneously writes πεντακόσιοι (‘five hundred,’ yielding 62,500) here, yet preserves the exact MT Northern camp subtotal of 157,600 in v. 31 (proving 62,700 is original)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "NUM-02-P6",
+      "is_poetry": false,
+      "analytical": "And those encamping next-to him [shall be] [the] tribe of Asher; and [the] chieftain [leader] of [the] sons of Asher [shall be] Pagiel son of Ochran,",
+      "literary": "And those camping next to him shall be the tribe of Asher; the leader of the people of Asher shall be Pagiel son of Ochran,",
+      "dynamic": "Camping next to Dan is the tribe of Asher. The leader of the people of Asher is Pagiel son of Ochran,",
+      "exegetical_note": "Restores the participle phrase וְהַחֹנִים עָלָיו (‘and those encamping next to him,’ matching v. 5). Locked leader spelling ‘Pagiel son of Ochran’ (overriding OSHB ‘Ocran’; cf. 1:13)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "NUM-02-P6",
+      "is_poetry": false,
+      "analytical": "and his army [host], even their mustered-ones, [are] forty-one thousand and five hundred.",
+      "literary": "his company, those listed of them, being forty-one thousand, five hundred.",
+      "dynamic": "and his registered fighting force numbers forty-one thousand, five hundred men.",
+      "exegetical_note": "Asher’s 41,500 matches 1:41 and Swete LXX (μία καὶ τεσσεράκοντα χιλιάδες καὶ πεντακόσιοι)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "NUM-02-P6",
+      "is_poetry": false,
+      "analytical": "And [the] tribe of Naphtali; and [the] chieftain [leader] of [the] sons of Naphtali [shall be] Ahira son of Enan,",
+      "literary": "And the tribe of Naphtali; the leader of the people of Naphtali shall be Ahira son of Enan,",
+      "dynamic": "Next is the tribe of Naphtali. The leader of the people of Naphtali is Ahira son of Enan,",
+      "exegetical_note": "Completes the Northern triad and the full twelve-tribe circle around the Tabernacle with Naphtali under Ahira son of Enan (cf. 1:15). As in vv. 7, 14, and 22, MT omits וְהַחֹנִים עָלָיו while Swete LXX supplies καὶ οἱ παρεμβάλλοντες ἐχόμενοι."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "NUM-02-P6",
+      "is_poetry": false,
+      "analytical": "and his army [host], even their mustered-ones, [are] fifty-three thousand and four hundred.",
+      "literary": "his company, those listed of them, being fifty-three thousand, four hundred.",
+      "dynamic": "and his registered fighting force numbers fifty-three thousand, four hundred men.",
+      "exegetical_note": "Naphtali’s 53,400 matches 1:43 and Swete LXX (τρεῖς καὶ πεντήκοντα χιλιάδες καὶ τετρακόσιοι)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "NUM-02-P6",
+      "is_poetry": false,
+      "analytical": "All those-mustered of [the] camp of Dan [are] a hundred thousand and fifty-seven thousand and six hundred; last they shall set-out, by their standards [banners].”",
+      "literary": "All those listed in the camp of Dan are one hundred fifty-seven thousand, six hundred. They shall set out last, by their standards.”",
+      "dynamic": "The total number of men registered in Dan’s camp is one hundred fifty-seven thousand, six hundred. They are to march out last, under their banners.”",
+      "exegetical_note": "Concludes Yahweh’s camp-order speech (begun at v. 2). Exact Northern wing subtotal: 62,700 (Dan) + 41,500 (Asher) + 53,400 (Naphtali) = 157,600 (second-largest division, guarding the rear just as Judah’s largest division leads the van; cf. 10:25 מְאַסֵּף ‘rear guard’; Swete LXX preserves exact 157,600 using Greek numeral νʹ = 50 despite its slip at v. 26). Feminine adverbial adjective לָאַחֲרֹנָה (‘last / at the rear,’ H314; Swete LXX ἔσχατοι) with closing phrase לְדִגְלֵיהֶם (‘by their standards/banners’). 4QLev-Numᵃ (4Q23, DJD XII) is extant across 2:31–32."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "NUM-02-P7",
+      "is_poetry": false,
+      "analytical": "These [were] those-mustered of [the] sons of Israel, by [the] house of their fathers; all those-mustered of the camps by their armies [divisions] [were] six hundred thousand and three thousand and five hundred and fifty.",
+      "literary": "These were those listed of the people of Israel by their ancestral houses; all those listed in the camps by their divisions were six hundred and three thousand, five hundred and fifty.",
+      "dynamic": "These were the Israelites registered according to their ancestral families. The grand total of all those counted in the camps, by their military divisions, was six hundred and three thousand, five hundred and fifty.",
+      "exegetical_note": "WLC paragraph start returning to the narrator’s voice. The four divisional subtotals sum identically to the Sinai census total of 1:46 and Exod 38:26: 186,400 (East) + 151,450 (South) + 108,100 (West) + 157,600 (North) = 603,550 (confirmed verbatim by Swete LXX). 4QLev-Numᵃ (4Q23, DJD XII) reaches the end of its extant Numbers 2 text at 2:32."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "NUM-02-P7",
+      "is_poetry": false,
+      "analytical": "But the Levites were not mustered [registered] in [the] midst of [the] sons of Israel, just as YHWH had commanded Moses.",
+      "literary": "But the Levites were not listed among the people of Israel, just as Yahweh had commanded Moses.",
+      "dynamic": "The Levites, however, were not counted among the other Israelites, just as Yahweh had commanded Moses.",
+      "exegetical_note": "Second of 3× H3068 tokens (יְהוָה) in Numbers 2. Repeats the rare Hothpaal verb הָתְפָּקְדוּ (פָּקַד H6485, ‘were not mustered/registered’; cf. 1:47), reinforcing Levi’s exemption from the four military wings and preparing directly for Levi’s dedicated sacred census and sanctuary duties in chapters 3–4. Swete LXX condenses בְּתוֹךְ בְּנֵי יִשְׂרָאֵל to ἐν αὐτοῖς (‘among them’)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "NUM-02-P7",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel did according to all that YHWH had commanded Moses: so they encamped by their standards [banners], and so they set-out, each man by his families [clans], according to [the] house of his fathers.",
+      "literary": "Thus the people of Israel did; according to all that Yahweh had commanded Moses, so they camped by their standards, and so they set out, each one by his clans, according to his ancestral house.",
+      "dynamic": "So the Israelites did everything Yahweh had commanded Moses: that is how they set up camp under their banners, and that is how they set out on the march, each person with his clan and ancestral family.",
+      "exegetical_note": "Third and final H3068 token (יְהוָה) in Numbers 2. Grand compliance colophon closing the opening census and camp-order diptych (chs. 1–2; echoing 1:54). Paired Qal qatals כֵּן־חָנוּ ... וְכֵן נָסָעוּ (‘so they encamped ... and so they set out,’ כֵּן H3651 ‘so / thus,’ overriding automated gloss ‘forasmuch as’) summarize Israel’s entire future wilderness pattern of resting and journeying around Yahweh’s dwelling presence. Notice the singular distributive suffixes in the final clause (אִישׁ לְמִשְׁפְּחֹתָיו עַל־בֵּית אֲבֹתָיו ‘each man by his clans, by the house of his fathers’; Swete LXX pluralizes to κατὰ δήμους αὐτῶν, κατ᾽ οἴκους πατριῶν αὐτῶν)."
+    }
+  ]
+}

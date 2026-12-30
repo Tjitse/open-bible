@@ -1,0 +1,173 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 12,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-12-P1",
+      "title": "Miriam and Aaron Oppose Moses",
+      "start_verse": 1,
+      "end_verse": 3
+    },
+    {
+      "id": "NUM-12-P2",
+      "title": "Yahweh Vindicates Moses",
+      "start_verse": 4,
+      "end_verse": 8
+    },
+    {
+      "id": "NUM-12-P3",
+      "title": "Miriam Afflicted with Skin Disease and Restored",
+      "start_verse": 9,
+      "end_verse": 16
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-12-P1",
+      "is_poetry": false,
+      "analytical": "And Miriam spoke—and Aaron—against Moses on account of the Cushite woman whom he had taken, for a Cushite woman he had taken.",
+      "literary": "Miriam and Aaron spoke against Moses on account of the Cushite woman whom he had married—for he had indeed married a Cushite woman.",
+      "dynamic": "Miriam and Aaron began criticizing Moses because of the Cushite woman he had married, for he had married a Cushite woman.",
+      "exegetical_note": "WLC opens Numbers 12 with a paragraph start introducing a family challenge to Moses’s prophetic primacy at Hazeroth (11:35). GRAMMATICAL SPOTLIGHT: The opening verb וַתְּדַבֵּר (דָּבַר H1696, Piel wayyiqtol 3fs) is feminine singular and names Miriam before Aaron, marking Miriam as the primary instigator and explaining why she alone bears the visible judgment in v. 10. THE CUSHITE WOMAN (הָאִשָּׁה הַכֻּשִׁית, כּוּשִׁית H3571, 2× exclusively here): rendered faithfully ‘the Cushite woman’ across all three tiers without modern racial projection or substitution. Historically, two primary identifications have been proposed: (1) a Nubian/Ethiopian woman from Cush south of Egypt (the standard biblical sense of כּוּשׁ, explicitly reflected in Swete LXX τῆς Αἰθιοπίσσης ‘the Ethiopian woman,’ implying either a second wife or a remarriage after Zipporah’s death); or (2) a regional/poetic designation for Zipporah the Midianite (comparing Hab 3:7, where Cushan and Midian stand in poetic parallelism). Override ‘forasmuch as’ on עַל (H5921). CHAPTER AUDIT: Numbers 12 contains 16 verses (13 prose [vv. 1–5, 9–16] and strictly 3 poetic verses [vv. 6–8, Yahweh’s prophetic oracle]), 196 WLC tokens, strictly 9× H3068 (יְהוָה at vv. 2 [2×], 4, 5, 6, 8, 9, 13, 14), 1× human H113 (אֲדֹנִי at 12:11), 1× H410 (אֵל at 12:13, sole occurrence in Num 1–12), 0× H430, 1 Masoretic Ketiv/Qere pair (12:3 ענו / עָנָיו), 2× H6879 Skin-Disease Lock (12:10), 3 WLC paragraph starts (vv. 1, 4, 14), and 15/16 Swete LXX alignment (12:16 is empty in the Numbers 12 data file because Swete LXX shifts MT 12:16 to 13:1). VERIFIED QUMRAN DSS BOUNDS FOR NUMBERS 12: 4QNumᵇ (4Q27, DJD XII, Herodian) is strictly extant ONLY at 12:1–6 and 12:8–11 (lacunose at 12:7 and 12:12–16); 4QLev-Numᵃ (4Q23, DJD XII, Proto-MT) is strictly extant ONLY at 12:3–12 (lacunose at 12:1–2 and 12:13–16); zero Qumran scrolls survive at 12:13–16."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-12-P1",
+      "is_poetry": false,
+      "analytical": "And they said, “Has YHWH indeed spoken only through Moses? Has he not also spoken through us?” And YHWH heard.",
+      "literary": "They said, “Has Yahweh really spoken only through Moses? Has he not spoken through us as well?” And Yahweh heard.",
+      "dynamic": "They said, “Has Yahweh really spoken only through Moses? Has he not spoken through us as well?” And Yahweh heard what they said.",
+      "exegetical_note": "Exposes the real motive beneath v. 1: jealousy over Moses’s unrivaled prophetic office (Miriam is called ‘the prophetess’ in Exod 15:20 and Aaron serves as high priest and earlier spokesman in Exod 4:16; 7:1). Stacked restrictive adverbs הֲרַק אַךְ (רַק H7535 + אַךְ H389, ‘only indeed / solely’) intensify their challenge, while the abrupt two-word closing clause וַיִּשְׁמַע יְהוָה (‘And Yahweh heard’; Swete LXX καὶ ἤκουσεν Κύριος; echoing 11:1) introduces dramatic tension without a single word of self-defense from Moses. Double H3068 verified. 4QNumᵇ (4Q27) is extant here (12:1–6); 4QLev-Numᵃ (4Q23) is lacunose at 12:1–2."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-12-P1",
+      "is_poetry": false,
+      "analytical": "Now the man Moses [was] very humble, more than all the humankind that [were] upon [the] face of the ground [earth].",
+      "literary": "Now the man Moses was exceedingly humble, more than any person upon the face of the earth.",
+      "dynamic": "Now Moses was an extraordinarily humble man, more humble than anyone else on the face of the earth.",
+      "exegetical_note": "MASORETIC KETIV / QERE LOCK: Westminster Leningrad Codex (B19A) writes Ketiv ענו (defective singular adjective עָנָו, ‘humble / meek’) and reads Qere עָנָיו (plene orthographic spelling with internal yod, still pronounced ʿānāw, singular adjective H6035; note that some later printed Rabbinic editions invert the pair as Ketiv עניו / Qere עָנָו to prevent misreading it as a suffixed noun). All three tiers follow the Masoretic Qere sense (‘very humble’), which is the SOLE singular occurrence of H6035 in the entire Old Testament (all other twenty-one OT instances are plural עֲנָוִים). ANCIENT WITNESSES: 4QNumᵇ (4Q27, Col. I, DJD XII) explicitly writes defective ענו מואדה (‘humble exceedingly’), agreeing with Samaritan Pentateuch ענו; 4QLev-Numᵃ (4Q23) also begins its Numbers 12 extant range here (12:3–12); Swete LXX renders πραὺς σφόδρα (‘exceedingly gentle/meek,’ wording echoed in Matt 5:5; 11:29). Parenthetical v. 3 explains Moses’s silence after v. 2: עָנָו denotes selfless, non-retaliatory deference that leaves personal vindication wholly to Yahweh. Override ‘forasmuch as’ on עַל (H5921)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-12-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH said suddenly to Moses and to Aaron and to Miriam, “Come-out, the three of you, to [the] tent of meeting.” And the three of them came-out.",
+      "literary": "Suddenly Yahweh said to Moses, to Aaron, and to Miriam, “Go out, the three of you, to the tent of meeting.” So the three of them went out.",
+      "dynamic": "At once Yahweh spoke to Moses, Aaron, and Miriam: “Come out, all three of you, to the tent of meeting.” So the three of them went out.",
+      "exegetical_note": "Second WLC paragraph start in Numbers 12. Adverb פִּתְאֹם (H6597, ‘suddenly / immediately’; omitted by Swete LXX) underscores the swiftness of Yahweh’s personal defense of his silent servant. Notice MT lists ‘Moses and Aaron and Miriam’ (matching v. 5 ‘Aaron and Miriam’), whereas Swete LXX reverses the pair to Μωυσῆν καὶ Μαριὰμ καὶ Ἀαρών and repeats ‘to the tent of meeting’ at the close of the verse. Locked sanctuary title אֹהֶל מוֹעֵד (‘tent of meeting’). Both 4QLev-Numᵃ (4Q23) and 4QNumᵇ (4Q27) are extant here."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-12-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH came-down in a pillar of cloud and stood [at the] entrance of the tent, and called Aaron and Miriam; and the two of them came-forward.",
+      "literary": "Then Yahweh descended in a pillar of cloud and stood at the entrance of the tent; he summoned Aaron and Miriam, and the two of them stepped forward.",
+      "dynamic": "Then Yahweh descended in a pillar of cloud, stood at the entrance of the tent, and summoned Aaron and Miriam. When the two of them stepped forward,",
+      "exegetical_note": "Reprises the theophanic pillar of cloud at the tent doorway (Exod 33:9–10; cf. Num 11:25). Summoning Aaron and Miriam forward alone (שְׁנֵיהֶם, ‘the two of them,’ leaving Moses standing apart) visually enacts the distinction Yahweh is about to proclaim in vv. 6–8. Swete LXX expands ‘the tent’ to τῆς σκηνῆς τοῦ μαρτυρίου (‘the tent of testimony’) and renders וַיִּקְרָא passively (καὶ ἐκλήθησαν ‘and they were called’). Both 4QLev-Numᵃ (4Q23) and 4QNumᵇ (4Q27) are extant here."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-12-P2",
+      "is_poetry": true,
+      "analytical": "And he said, “Hear, I pray, my words:\nIf there is a prophet of yours—[I,] YHWH—\nin a vision to him I make-myself-known,\nin a dream I speak with him.",
+      "literary": "And he said, “Hear now my words:\nIf there is a prophet of Yahweh among you,\nI make myself known to him in a vision;\nin a dream I speak with him.",
+      "dynamic": "he said, “Listen closely to my words:\nWhen there is a prophet of Yahweh among you,\nI reveal myself to them in visions,\nand I speak with them in dreams.",
+      "exegetical_note": "POETIC PROPHETIC ORACLE (vv. 6–8, rhythmic elevated speech structured in parallel cola). SYNTACTIC CRUX (נְבִיאֲכֶם יְהוָה): MT places the Tetragrammaton יְהוָה unusually between נְבִיאֲכֶם (‘your prophet’) and בַּמַּרְאָה (‘in a vision’), yielding two grammatical readings: (1) construing יְהוָה with the preceding clause as ‘a prophet of Yahweh among you’ (supported by Swete LXX ἐὰν γένηται προφήτης ὑμῶν Κυρίῳ ‘if there is a prophet of yours for the Lord’; reflected in OLV/ODV); or (2) reading יְהוָה as an emphatic casus pendens / divine self-identification with the following Hithpael verb אֶתְוַדָּע (‘I, YHWH, make myself known to him in a vision’; reflected transparently in OAV). CRITICAL OSHB OVERRIDE: Token 9 בַּמַּרְאָה (מַרְאָה H4759a, ‘in a vision’; Swete LXX ἐν ὁράματι) prints erroneous homograph gloss ‘mirror’ (H4759b, Exod 38:8). VERIFIED QUMRAN DSS: Both 4QLev-Numᵃ (4Q23) and 4QNumᵇ (4Q27) are extant here; notably, 4Q27 preserves אליהם (‘to them’) after ויאמר, matching Swete LXX πρὸς αὐτούς."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-12-P2",
+      "is_poetry": true,
+      "analytical": "Not so [is] my servant Moses;\nin all my house he [is] faithful.",
+      "literary": "Not so with my servant Moses;\nthroughout all my house he is faithful.",
+      "dynamic": "That is not how it is with my servant Moses;\nhe is completely faithful throughout my entire household.",
+      "exegetical_note": "Second stanza of the prophetic oracle (vv. 6–8), exalting Moses with the royal-covenantal title עַבְדִּי (‘my servant,’ Swete LXX ὁ θεράπων μου) and Niphal participle נֶאֱמָן (אָמַן H539, ‘faithful / proven trustworthy’; LXX πιστός—contrast Qal participle הָאֹמֵן ‘nurse’ from the same root at 11:12). Directly quoted in Heb 3:2, 5 to establish Moses’s faithful stewardship over God’s entire house (בְּכָל־בֵּיתִי, denoting Israel as Yahweh’s covenant household; cf. Heb 3:6). TWO OSHB OVERRIDES: בֵּיתִי (בַּיִת H1004, ‘my house’) prints ‘between,’ and כֵן (H3651, ‘so / thus’) prints ‘forasmuch as.’ VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23) is extant at 12:7; 4QNumᵇ (4Q27) is LACUNOSE at 12:7."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-12-P2",
+      "is_poetry": true,
+      "analytical": "Mouth to mouth I speak with him,\neven [in] visible-sight and not in riddles,\nand [the] form [likeness] of YHWH he gazes-upon.\nWhy then did you [pl.] not fear to speak against my servant, against Moses?”",
+      "literary": "Mouth to mouth I speak with him,\nin plain sight and not in riddles,\nand he gazes upon the form of Yahweh.\nWhy then were you not afraid to speak against my servant Moses?”",
+      "dynamic": "With him I speak face to face—\nopenly and plainly, never in riddles—\nand he gazes upon the very form of Yahweh.\nWhy then were you not afraid to speak against my servant Moses?”",
+      "exegetical_note": "Climax of the prophetic oracle (vv. 6–8), setting Moses’s direct revelation apart from every ordinary prophet (cf. Deut 34:10): פֶּה אֶל־פֶּה (‘mouth to mouth,’ even more immediate than Exod 33:11 ‘face to face’); וּמַרְאֶה וְלֹא בְחִידֹת (‘clearly [in visible sight], and not in riddles,’ מַרְאֶה H4758 + sole Torah occurrence of חִידָה H2420 ‘riddle / enigmatic saying’; Swete LXX ἐν εἴδει καὶ οὐ δι᾽ αἰνιγμάτων); and the boldest clause in the stanza—וּתְמֻנַת יְהוָה יַבִּיט (תְּמוּנָה H8544 ‘form / likeness’ + Hiphil נָבַט H5027 ‘look intently / gaze upon,’ recalling the controlled theophany of Exod 33:18–23; cf. Ps 17:15). MAJOR SWETE LXX THEOLOGICAL SHIFT: Swete LXX softens the bold anthropomorphism ‘the form of Yahweh’ (תְּמֻנַת יְהוָה) to καὶ τὴν δόξαν Κυρίου εἶδεν (‘and the glory of the Lord he saw’). Repeated preposition בְּעַבְדִּי בְמֹשֶׁה adds solemn rhetorical weight to the closing indictment. VERIFIED QUMRAN DSS: 4QNumᵇ (4Q27) resumes here (12:8–11) alongside 4QLev-Numᵃ (4Q23)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-12-P3",
+      "is_poetry": false,
+      "analytical": "And [the] anger of YHWH burned against them, and he departed.",
+      "literary": "So the anger of Yahweh burned against them, and he departed.",
+      "dynamic": "Yahweh’s anger blazed against them, and he left.",
+      "exegetical_note": "Terse five-token narrative transition (וַיִּחַר אַף יְהוָה בָּם וַיֵּלַךְ; Swete LXX καὶ ὀργὴ θυμοῦ Κυρίου ἐπ᾽ αὐτοῖς, καὶ ἀπῆλθεν) conveying silent, severe divine withdrawal immediately before the cloud lifts in v. 10. Both 4QLev-Numᵃ (4Q23) and 4QNumᵇ (4Q27) are extant here."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-12-P3",
+      "is_poetry": false,
+      "analytical": "And the cloud turned-aside from over the tent, and behold, Miriam [was] afflicted-with-a-skin-disease like snow; and Aaron turned toward Miriam, and behold, [she was] afflicted-with-a-skin-disease.",
+      "literary": "When the cloud withdrew from over the tent, there was Miriam, afflicted with a skin disease, white as snow. And Aaron turned toward Miriam and saw that she had a skin disease.",
+      "dynamic": "As soon as the cloud lifted from above the tent, Miriam stood there afflicted with a skin disease, white as snow. When Aaron turned to look at Miriam, he saw that she was covered with a skin disease.",
+      "exegetical_note": "SKIN-DISEASE HARD LOCK (2× H6879): Both feminine singular Pual participles מְצֹרַעַת and pausal מְצֹרָעַת (צָרַע H6879) are strictly rendered ‘afflicted with a skin disease / had a skin disease’ across all three tiers (strictly overriding OSHB ‘leprous / leper’), aligning with Exod 4:6 (where Moses’s own hand briefly turned מְצֹרַעַת כַּשָּׁלֶג ‘afflicted with a skin disease, like snow’) and Lev 13–14. Biblical צָרַעַת encompasses ritual flaking, blanching, or scaling dermatological conditions rather than modern Hansen’s disease (Mycobacterium leprae); Swete LXX renders λεπρῶσα (whence the historical English convention ‘leprous’). Ironically, Aaron—the high priest charged with diagnosing skin diseases in Lev 13—turns and immediately recognizes Miriam’s condition. Override ‘forasmuch as’ on מֵעַל (H5921). Both 4QLev-Numᵃ (4Q23) and 4QNumᵇ (4Q27) are extant here."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-12-P3",
+      "is_poetry": false,
+      "analytical": "And Aaron said to Moses, “Please, my lord, do not, I pray, lay upon us [a] sin in-which we have acted-foolishly and in-which we have sinned.",
+      "literary": "Then Aaron said to Moses, “Oh, my lord, please do not hold against us the sin we have so foolishly committed.",
+      "dynamic": "Then Aaron pleaded with Moses, “Please, my lord, do not hold against us the sin we have so foolishly committed!",
+      "exegetical_note": "HUMAN HONORIFIC LOCK (H113): Particle of entreaty בִּי (H994, ‘O please / I beg you’) combined with אֲדֹנִי (אָדוֹן H113 + 1cs suffix, ‘my lord’; Swete LXX Δέομαι, Κύριε)—the second and final H113 occurrence in Num 1–12 (alongside Joshua at 11:28)—shows the humbled high priest instantly acknowledging Moses’s unique authority (lowercase ‘my lord’). Niphal נוֹאַלְנוּ (יָאַל H2973, ‘we have acted foolishly’; LXX ἠγνοήσαμεν ‘we acted in ignorance’) pairs with moral חַטָּאת / חָטָאנוּ (H2403/H2398, ‘sin / we have sinned,’ distinct from sacrificial ‘sin offering’). Override ‘forasmuch as’ on עָלֵינוּ (H5921). VERIFIED QUMRAN DSS: final verse of 4QNumᵇ (4Q27) in Numbers 12 (12:8–11); 4QLev-Numᵃ (4Q23) continues through 12:12."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-12-P3",
+      "is_poetry": false,
+      "analytical": "Let her not, I pray, be like the dead-one, who at its coming-out from [the] womb of its mother, half of its flesh is consumed!”",
+      "literary": "Please do not let her be like one dead, whose flesh is half consumed when it comes out of its mother’s womb!”",
+      "dynamic": "Please do not let her become like a stillborn infant, coming out of its mother’s womb with half its flesh already eaten away!”",
+      "exegetical_note": "Graphic simile comparing severe skin affliction to a stillborn fetus (כַּמֵּת ‘like one dead’; Swete LXX explicitly clarifies ὡσεὶ ἔκτρωμα ‘like a stillborn child’) whose flesh is already half deteriorated (Niphal וַיֵּאָכֵל חֲצִי בְשָׂרוֹ, literally ‘half its flesh is eaten away’). MASORETIC TIQQUNE SOPHERIM TRADITION: Classical rabbinic tradition lists אִמּוֹ (‘its mother’) and בְשָׂרוֹ (‘its flesh’) among the eighteen scribal euphemisms, suggesting an original ‘our mother’ (אִמֵּנוּ) and ‘our flesh’ (בְּשָׂרֵנוּ, referring directly to Aaron and Moses’s own mother Jochebed), altered out of reverence for Moses—though MT’s 3ms suffixes agree naturally with כַּמֵּת (‘one dead’). VERIFIED QUMRAN DSS: final verse of 4QLev-Numᵃ (4Q23) in Numbers 12 (12:3–12); 4QNumᵇ (4Q27) is lacunose at 12:12–16."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-12-P3",
+      "is_poetry": false,
+      "analytical": "And Moses cried-out to YHWH, saying, “O God, please, heal her, please!”",
+      "literary": "And Moses cried out to Yahweh, “O God, please heal her, please!”",
+      "dynamic": "So Moses cried out to Yahweh, “O God, please, I beg you, heal her!”",
+      "exegetical_note": "SOLE OCCURRENCE OF H410 (אֵל) IN NUMBERS 1–12: Moses immediately vindicates the narrator’s testimony to his humility (v. 3) with the shortest, most urgent intercessory prayer in Scripture—five Hebrew words (eleven consonants, six syllables), אֵל נָא רְפָא נָא לָהּ (‘O God, please heal her, please!’; doubled entreaty particle נָא H4994; Swete LXX Ὁ θεός, δέομαί σου, ἴασαι αὐτήν). Qal imperative רְפָא (רָפָא H7495, ‘heal’) invokes Yahweh as Israel’s healer (Exod 15:26). Zero Qumran scrolls survive at 12:13–16."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-12-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “And [if] her father spitting had spit in her face, would she not be humiliated seven days? Let her be shut-out seven days outside the camp, and afterward she may be brought-in [gathered-in].”",
+      "literary": "But Yahweh said to Moses, “If her father had indeed spit in her face, would she not bear her shame for seven days? Let her be shut outside the camp for seven days, and afterward she may be brought back in.”",
+      "dynamic": "Yahweh answered Moses, “If her own father had spit in her face, would she not remain in disgrace for seven days? Confine her outside the camp for seven days, and after that she may be welcomed back.”",
+      "exegetical_note": "Third and final WLC paragraph start in Numbers 12. Classic a fortiori (qal wa-chomer) legal analogy: if an earthly father’s gesture of public repudiation—emphatic infinitive absolute + qatal יָרֹק יָרַק בְּפָנֶיהָ (‘had indeed spit in her face,’ יָרָק H3417; cf. Deut 25:9; Job 30:10; Swete LXX πτύων ἐνέπτυσεν)—would entail seven days of social shame (Niphal תִכָּלֵם, כָּלַם H3637), how much more must public rebellion against Yahweh’s servant observe the seven-day quarantine outside the camp mandated for skin disease (Lev 13:4–5; Num 5:2–3). Niphal תֵּאָסֵף (אָסַף H622, ‘be gathered back in / restored’) implies that Moses’s healing prayer in v. 13 is granted, while the seven-day period completes her ritual and disciplinary restoration. Zero Qumran scrolls survive at 12:13–16."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-12-P3",
+      "is_poetry": false,
+      "analytical": "So Miriam was shut-out outside the camp seven days; and the people did not set-out until Miriam was brought-in [gathered-in].",
+      "literary": "So Miriam was shut outside the camp for seven days, and the people did not set out on the march until Miriam was brought back in.",
+      "dynamic": "So Miriam was confined outside the camp for seven days, and the people did not move on until she was brought back in.",
+      "exegetical_note": "Concludes the discipline with a touching mark of communal honor for Miriam (cf. Mic 6:4): the entire nation halts its march until Miriam is restored (עַד־הֵאָסֵף מִרְיָם, Niphal infinitive of אָסַף H622; note Swete LXX paraphrases ἕως ἐκαθαρίσθη Μαριάμ ‘until Miriam was cleansed,’ explicitly linking her restoration to ritual purification). Later Israel is exhorted to ‘remember what Yahweh your God did to Miriam on the way’ (Deut 24:9). Override ‘kinsman’ on וְהָעָם (H5971). Zero Qumran scrolls survive at 12:13–16."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-12-P3",
+      "is_poetry": false,
+      "analytical": "And afterward the people set-out from Hazeroth, and they encamped in [the] wilderness of Paran.",
+      "literary": "Afterward the people set out from Hazeroth and camped in the wilderness of Paran.",
+      "dynamic": "After that, the people broke camp at Hazeroth and made their camp in the wilderness of Paran.",
+      "exegetical_note": "Completes the itinerary bracket opened anticipatorily in 10:12 (‘the cloud settled in the wilderness of Paran’) and prepares for the reconnaissance of Canaan from Paran in ch. 13. CRITICAL SWETE LXX CHAPTER-BOUNDARY SHIFT: The Numbers 12 data file has an empty Swete LXX field here (15/16 aligned) because Swete’s Septuagint shifts MT 12:16 to the opening verse of chapter 13 as NUM 13:1 (καὶ μετὰ ταῦτα ἐξῆρεν ὁ λαὸς ἐξ Ἁσηρώθ, καὶ παρενέβαλον ἐν τῇ ἐρήμῳ Φαράν), offsetting all verse numbers in LXX Numbers 13 by one. TWO OSHB OVERRIDES: בְּמִדְבַּר (מִדְבָּר H4057a, ‘wilderness’) prints erroneous homograph gloss ‘mouth’ (H4057b), and הָעָם (H5971, ‘the people’) prints ‘kinsman.’ Zero Qumran scrolls survive at 12:13–16."
+    }
+  ]
+}

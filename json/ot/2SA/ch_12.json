@@ -1,0 +1,314 @@
+{
+  "book_code": "2SA",
+  "book_name": "2 Samuel",
+  "chapter": 12,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2SA-12-P1",
+      "title": "Nathan’s Parable and Yahweh’s Judgment on David",
+      "start_verse": 1,
+      "end_verse": 15
+    },
+    {
+      "id": "2SA-12-P2",
+      "title": "David’s Fasting and the Death of Bathsheba’s Child",
+      "start_verse": 16,
+      "end_verse": 23
+    },
+    {
+      "id": "2SA-12-P3",
+      "title": "The Birth of Solomon and His Name Jedidiah",
+      "start_verse": 24,
+      "end_verse": 25
+    },
+    {
+      "id": "2SA-12-P4",
+      "title": "The Capture of Rabbah of the Ammonites",
+      "start_verse": 26,
+      "end_verse": 31
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2SA-12-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH sent Nathan to David; and he came to him and said to him, “Two men were in one city, one rich and one poor.",
+      "literary": "And Yahweh sent Nathan to David. He came to him and said, “Two men lived in one city—one rich, and the other poor.",
+      "dynamic": "So Yahweh sent Nathan to David. When Nathan arrived, he told him this story: “There were two men living in the same town, one wealthy and the other poor.",
+      "exegetical_note": "WLC paragraph start (first of 5 in ch. 12: vv. 1, 11, 13, 14, 26), pivoting directly from Yahweh’s displeasure at the close of 11:27. CHAPTER 12 SUMMARY & VERIFIED QUMRAN BOUNDS: 31 prose verses, 527 WLC tokens, 13× H3068 (vv. 1, 5, 7, 9, 11, 13 [2×], 14, 15, 20, 22, 24, 25), 0× H3069, 2× H430 (vv. 7, 16), 5 Masoretic Ketiv/Qere pairs (vv. 9, 20, 22, 24, 31), and 31/31 Swete LXX (Codex Vaticanus [B], kaige βγ section) aligned. STRICT DSS BOUNDS: Only fragmentary remnants of 4QSamᵃ (4Q51, DJD XVII) survive across chs. 7–12 without verified verse-specific wording cited here; 1QSam (1Q7) and 4QSamᶜ (4Q53, extant only 14:7–15:15) have zero extant text in ch. 12. TEXTUAL & LEXICAL NOTES: Swete LXX (B) expands τὸν Ναθὰν τὸν προφήτην (‘Nathan the prophet’). Note orthographic spelling רָאשׁ (‘poor,’ Qal participle of רוּשׁ H7326 with medial aleph here and v. 4, contrasting with רָשׁ in v. 3). Nathan frames his indictment as a judicial petition (juridical parable; cf. 14:4–11; 1 Kgs 20:35–43) to bypass the king’s moral defenses."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2SA-12-P1",
+      "is_poetry": false,
+      "analytical": "To [the] rich-man there were flocks and herds exceedingly many.",
+      "literary": "The rich man had flocks and herds in great abundance;",
+      "dynamic": "The wealthy man owned vast flocks of sheep and herds of cattle,",
+      "exegetical_note": "Compact 6-token nominal-existential clause contrasting abundance with poverty. Collective nouns צֹאן (‘small livestock: sheep and goats,’ H6629) and בָקָר (‘cattle / herd,’ H1241) take singular verb הָיָה (‘there was’) modified by the intensifying Hiphil infinitive absolute הַרְבֵּה מְאֹד (‘exceedingly many / in very great abundance,’ H7235 + H3966; Swete LXX [B] πολλὰ σφόδρα)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2SA-12-P1",
+      "is_poetry": false,
+      "analytical": "But to the poor-man there was nothing at-all except one little ewe-lamb which he had bought; and he nourished [kept-alive] her, and she grew-up with him and with his sons together. From his morsel she would eat, and from his cup she would drink, and in his bosom she would lie-down, and she became to him like a daughter.",
+      "literary": "but the poor man had nothing at all except one little ewe lamb that he had bought. He nurtured her, and she grew up alongside him and his children; she ate from his own morsel, drank from his own cup, and nestled in his bosom—like a daughter to him.",
+      "dynamic": "while the poor man owned nothing at all except a single little ewe lamb that he had bought. He raised her himself, and she grew up alongside him and his children. She ate from his own plate, drank from his own cup, and slept in his arms—she was like a daughter to him.",
+      "exegetical_note": "CRITICAL OSHB HOMOGRAPH GLOSS OVERRIDE: וּמִכֹּסוֹ (‘and from his cup,’ כּוֹס I H3563a; Swete LXX [B] ἐκ τοῦ ποτηρίου αὐτοῦ) strictly overrides the erroneous automated gloss ‘owl’ (homograph כּוֹס II H3563b, Lev 11:17)! Three iterative imperfects (תֹאכַל ‘would eat,’ תִשְׁתֶּה ‘would drink,’ תִשְׁכָּב ‘would lie down’) evoke tender domestic intimacy—every word subtly shadowing Bathsheba’s life with Uriah (note בְחֵיקוֹ ‘in his bosom,’ echoed pointedly in v. 8 בְּחֵיקֶךָ, and בַת ‘daughter,’ alliteratively recalling בַּת־שֶׁבַע ‘Bathsheba’!). Swete LXX (B) renders Piel וַיְחַיֶּהָ (‘and he kept her alive / nourished her,’ חָיָה H2421) with a doublet καὶ περιεποιήσατο καὶ ἐξέθρεψεν (‘and he preserved and reared her’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2SA-12-P1",
+      "is_poetry": false,
+      "analytical": "And a traveler came to [the] rich man, and he spared to take from his flock and from his herd to prepare [make] for the wayfarer who had come to him; so he took [the] ewe-lamb of the poor man and prepared [made] her for the man who had come to him.”",
+      "literary": "Then a traveler arrived at the rich man’s home, and he spared his own flock and herd rather than prepare one for the wayfarer who had come to him; instead, he took the poor man’s ewe lamb and prepared her for the man who had come to him.”",
+      "dynamic": "One day a traveler arrived at the wealthy man’s home. Rather than taking an animal from his own flocks or herds to prepare a meal for the guest who had visited him, he seized the poor man’s little ewe lamb and prepared her for the traveler who had come to him.”",
+      "exegetical_note": "Rare noun הֵלֶךְ (‘traveler / wayfarer,’ H1982; Swete LXX [B] πάροδος) pairs with Qal participle לָאֹרֵחַ (‘the wayfarer,’ H732; Swete τῷ ξένῳ ὁδοιπόρῳ). Note the deliberate thematic wordplay on חָמַל (‘spare / have pity,’ H2550): here the rich man ‘spared’ (וַיַּחְמֹל) his own vast livestock, provoking David’s self-condemning indictment in v. 6 (‘because he had no pity [לֹא־חָמָל]’!). Verb עָשָׂה (‘make / prepare [a meal],’ locked H6213; cf. Gen 18:7–8) carries grim irony as the beloved lamb is butchered for a passing whim."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2SA-12-P1",
+      "is_poetry": false,
+      "analytical": "Then [the] anger of David burned against the man exceedingly, and he said to Nathan, “As YHWH lives, surely a son of death [is] the man who does this!",
+      "literary": "Then David’s anger flared fiercely against the man, and he said to Nathan, “As Yahweh lives, the man who did this deserves to die!",
+      "dynamic": "David’s anger blazed furiously against that man, and he exclaimed to Nathan, “As surely as Yahweh lives, the man who did this deserves to die!",
+      "exegetical_note": "Second of 13× H3068 in ch. 12. CRITICAL OSHB MORPHOLOGICAL MIS-TAG: אַף in וַיִּחַר־אַף דָּוִד (‘and David’s anger burned,’ idiom חָרָה אַף, Swete LXX [B] καὶ ἐθυμώθη ὀργῇ Δαυείδ) is the construct noun אַף (H639, ‘nostril / anger’)—strictly overriding the erroneous automated affirmation particle tag (compare identical mis-tags at 6:7 and 24:1!). Also strictly overrides the automated homograph gloss ‘kinsfolk’ on oath adjective חַי (חַי־יְהוָה, ‘As Yahweh lives,’ H2416a). Semitic idiom בֶן־מָוֶת (‘a son of death,’ H1121 + H4194; cf. 1 Sam 20:31; 26:16) pronounces capital liability—exceeding Mosaic property law (which required restitution, v. 6) in outrage, yet ironically pronouncing the exact capital penalty David himself incurred for adultery and murder (Lev 20:10; 24:17)!"
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2SA-12-P1",
+      "is_poetry": false,
+      "analytical": "And the ewe-lamb he shall repay fourfold, because he did this thing, and because he had-no-pity [did not spare].”",
+      "literary": "He shall repay the ewe lamb fourfold, because he carried out this deed and spared no pity.”",
+      "dynamic": "He must repay the lamb four times over, because he did such a ruthless thing and showed no pity.”",
+      "exegetical_note": "NOTABLE MT vs LXX NUMERICAL VARIANT: MT reads אַרְבַּעְתָּיִם (‘fourfold,’ H706)—matching the exact Torah restitution law for a stolen and slaughtered sheep in Exod 22:1 (MT 21:37: ‘four sheep for a sheep’)! Swete LXX (Codex Vaticanus [B]) reads ἑπταπλασίονα (‘sevenfold,’ cf. Prov 6:31; likewise attested in several ancient traditions). Primary tiers faithfully translate MT (‘fourfold’). Strictly overrides automated OSHB gloss ‘forasmuch as’ on וְעַל (H5921, ‘and because’). Closing לֹא־חָמָל (‘he did not spare / showed no pity,’ H2550) boomerangs the verb וַיַּחְמֹל of v. 4 directly back upon David’s own head, foreshadowing the tragic loss of four of David’s own sons (Bathsheba’s infant, Amnon, Absalom, and Adonijah)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2SA-12-P1",
+      "is_poetry": false,
+      "analytical": "Then Nathan said to David, “You [are] the man! Thus has YHWH, God of Israel, said: ‘I myself anointed you as king over Israel, and I myself delivered you from [the] hand of Saul.",
+      "literary": "Nathan said to David, “You are the man! Yahweh, the God of Israel, declares: ‘I myself anointed you king over Israel, and I myself rescued you from the grip of Saul.",
+      "dynamic": "Then Nathan looked at David and declared, “You are that man! This is what Yahweh, the God of Israel, says: ‘I anointed you king over Israel, and I rescued you from the grip of Saul.",
+      "exegetical_note": "Third of 13× H3068 and first of 2× H430 (אֱלֹהִים, ‘God’) in ch. 12. Nathan’s thunderbolt two-word Hebrew verdict אַתָּה הָאִישׁ (‘You are the man!’) strips away all royal immunity (Swete LXX [B] expands Σὺ εἶ ὁ ἀνὴρ ὁ ποιήσας τοῦτο ‘You are the man who did this,’ harmonizing with v. 5). Emphatic double first-person pronouns אָנֹכִי … וְאָנֹכִי (‘I myself … and I myself’) underscore Yahweh’s lavish prior grace before indicting David’s ingratitude. Strictly overrides automated OSHB glosses ‘rulers; judges’ on אֱלֹהֵי (H430), ‘forasmuch as’ on עַל (H5921), and ‘asked’ on שָׁאוּל (H7586, ‘Saul’). Locked מָשַׁח (‘anoint,’ H4886) and מֶלֶךְ (‘king,’ H4428)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2SA-12-P1",
+      "is_poetry": false,
+      "analytical": "And I gave to you [the] house of your master and [the] wives of your master into your bosom, and I gave to you [the] house of Israel and Judah; and if [that were] too-little, then I would have added to you like these and like these.",
+      "literary": "I gave you your master’s house and placed your master’s wives in your bosom; I gave you the house of Israel and Judah. And had that been too little, I would have added as much again and still more.",
+      "dynamic": "I handed over your master’s household to you and placed his wives into your care. I entrusted you with the house of Israel and Judah—and if all that had seemed too little, I would gladly have given you even more.",
+      "exegetical_note": "Strictly overrides the automated OSHB gloss trap ‘between’ on בֵּית twice (H1004, ‘house of’). Inheriting a predecessor’s royal harem (נְשֵׁי אֲדֹנֶיךָ בְּחֵיקֶךָ, ‘your master’s wives into your bosom’—deliberately echoing בְחֵיקוֹ in v. 3!) signified undisputed dynastic succession in the ancient Near East (cf. 3:7; 16:21–22; 1 Kgs 2:22). Idiomatic reduplication כָּהֵנָּה וְכָהֵנָּה (‘like these and like these,’ H2007; Swete LXX [B] κατὰ ταῦτα) expresses boundless divine generosity that strips David of any excuse for covetousness."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2SA-12-P1",
+      "is_poetry": false,
+      "analytical": "Why have you despised [the] word of YHWH, to do the evil in my eyes? Uriah the Hittite you struck-down with the sword, and his wife you took for yourself as a wife, and him you killed with [the] sword of [the] sons of Ammon.",
+      "literary": "Why have you scorned the word of Yahweh by doing what is evil in my sight? Uriah the Hittite you struck down with the sword; his wife you took for your own; and him you killed by the sword of the Ammonites.",
+      "dynamic": "Why then did you treat the word of Yahweh with contempt by doing what is evil in my sight? You struck down Uriah the Hittite with the sword, took his wife to be your own, and murdered him by the sword of the Ammonites.",
+      "exegetical_note": "Fourth of 13× H3068 in ch. 12. MASORETIC KETIV/QERE PAIR (#19 in 2 Sam): Ketiv reads בְּעֵינוֹ (‘in his eyes,’ 3ms suffix—matched by Swete LXX [B] ἐν ὀφθαλμοῖς αὐτοῦ, smoothly continuing third-person ‘word of Yahweh’), whereas Qere reads בְּעֵינַי (‘in my eyes,’ 1cs suffix—Yahweh speaking directly in first person, matching v. 10 ‘you despised me’). Primary tiers strictly follow Masoretic Qere (‘in my eyes / in my sight’). Strictly overrides automated OSHB gloss traps ‘spring; partridge-spring’ on בְּעֵינַי (H5869) and ‘flame of Yah’ on אוּרִיָּה (H223, ‘Uriah’). Notice the piercing forensic attribution: although Ammonite archers physically shot Uriah (11:17, 24), Yahweh holds David personally guilty of murder (הִכִּיתָ ‘you struck down,’ הָרַגְתָּ ‘you killed’)—directly violating the sixth, seventh, and tenth commandments (Exod 20:13–14, 17). Locked דָּבָר (‘word,’ H1697) and רַע (‘evil,’ H7451)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2SA-12-P1",
+      "is_poetry": false,
+      "analytical": "Now therefore, a sword shall not depart from your house unto forever, because you have despised me and have taken [the] wife of Uriah the Hittite to become for you a wife.’",
+      "literary": "Therefore the sword shall never leave your house, because you scorned me and took the wife of Uriah the Hittite as your own.’",
+      "dynamic": "From this day forward, the sword will never depart from your household, because you have shown contempt for me by taking the wife of Uriah the Hittite to be your own.’",
+      "exegetical_note": "Measure-for-measure prophetic sentence: David struck Uriah with the sword (בַחֶרֶב, v. 9), so the sword (חֶרֶב, H2719) will never depart from his house (מִבֵּיתְךָ)—a prophecy tragically fulfilled in Amnon’s assassination (13:28–29), Absalom’s death (18:14–15), and Adonijah’s execution (1 Kgs 2:25). Strictly overrides automated OSHB glosses ‘between’ on מִבֵּיתְךָ (H1004) and ‘flame of Yah’ on אוּרִיָּה (H223). Note how the charge of ‘despising the word of Yahweh’ in v. 9 intensifies here into personal direct object בְזִתָנִי (‘you have despised me,’ בָּזָה H959; Swete LXX [B] omits the pronoun ‘me’ and reads simply ὅτι ἐξουδένωσας). Closes the first embedded oracle segment before the renewed messenger formula of v. 11."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2SA-12-P1",
+      "is_poetry": false,
+      "analytical": "Thus has YHWH said: ‘Behold, I [am] raising-up against you evil [calamity] from your [own] house; and I will take your wives before your eyes and give [them] to your neighbor [companion], and he shall lie with your wives in [the] eyes [sight] of this sun.",
+      "literary": "Yahweh declares: ‘Look—I am raising up calamity against you from within your own house. Before your very eyes I will take your wives and give them to your companion, and he shall lie with your wives in full view of this very sun.",
+      "dynamic": "This is what Yahweh declares: ‘I am going to bring disaster upon you from within your own household. Right before your eyes I will take your wives and hand them over to someone close to you, and he will sleep with your wives in broad daylight beneath this very sun.",
+      "exegetical_note": "WLC paragraph start (second of 5 in ch. 12); fifth of 13× H3068 in ch. 12. CRITICAL OSHB GLOSS OVERRIDES: Hiphil participle מֵקִים (קוּם H6965, ‘raising up’; Swete LXX [B] ἐξεγείρω) strictly overrides the notorious automated gloss trap ‘Leb Qamay’ (Jer 51:1 atbash); also overrides ‘forasmuch as’ on עָלֶיךָ (H5921), ‘between’ on מִבֵּיתֶךָ (H1004), and ‘spring’ on לְעֵינֶיךָ / לְעֵינֵי (H5869). Locked רָעָה (H7451, ‘evil / calamity’). לְרֵעֶיךָ (‘to your companion / close associate,’ singular noun with archaic spelling or plural-of-intensity form matching singular verb וְשָׁכַב ‘and he shall lie’; Swete τῷ πλησίον σου) finds haunting literal fulfillment when David’s own son Absalom pitches a tent on the palace roof and lies with David’s ten concubines ‘in the sight of all Israel’ (16:21–22)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2SA-12-P1",
+      "is_poetry": false,
+      "analytical": "For you acted in the secret-place, but I will do this thing before all Israel and before the sun.’”",
+      "literary": "You acted in secret, but I will do this thing before all Israel and before the sun.’”",
+      "dynamic": "You committed your sin in secret, but I will carry out this judgment openly before all Israel and under the blazing sun.’”",
+      "exegetical_note": "Sharp antithetical parallelism between emphatic independent pronouns אַתָּה (‘you’) and וַאֲנִי (‘but I’), and between בַסָּתֶר (‘in secrecy / under cover,’ H5643; Swete LXX [B] κρυβῇ) and double נֶגֶד (‘in full view of all Israel and in full view of the sun,’ H5048). Locked עָשָׂה (H6213) and דָּבָר (H1697). Closes both the second embedded divine oracle and Nathan’s confrontation speech."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2SA-12-P1",
+      "is_poetry": false,
+      "analytical": "Then David said to Nathan, “I have sinned against YHWH.” And Nathan said to David, “YHWH also has caused your sin to pass-away; you shall not die.",
+      "literary": "Then David said to Nathan, “I have sinned against Yahweh.” Nathan answered him, “Yahweh too has lifted away your sin; you shall not die.",
+      "dynamic": "Then David confessed to Nathan, “I have sinned against Yahweh.” Nathan replied to David, “Yahweh has already taken away your sin; you will not die.",
+      "exegetical_note": "WLC paragraph start (third of 5 in ch. 12); sixth and seventh of 13× H3068 in ch. 12. Unlike Saul’s evasive self-justification before Samuel (1 Sam 15:15, 20–21), David offers an unvarnished two-word Hebrew confession: חָטָאתִי לַיהוָה (‘I have sinned against Yahweh,’ H2398; traditionally linked to the superscription of Ps 51). Equally startling is the immediacy of pardon: Hiphil perfect הֶעֱבִיר (‘has caused to pass over / put away,’ עָבַר H5674; Swete LXX [B] παρεβίβασεν) removes the capital penalty of locked חַטָּאת (‘sin,’ H2403)—yet Nathan’s sentence continues without a new speech marker into v. 14, separating divine forgiveness from temporal consequences."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2SA-12-P1",
+      "is_poetry": false,
+      "analytical": "Nevertheless, because spurning you have spurned [provoked-to-scorn] [the] enemies of YHWH by this thing, also the son who is born to you, dying he shall die.”",
+      "literary": "Nevertheless, because by this deed you have utterly provoked the enemies of Yahweh to scorn, even the son who is born to you shall surely die.”",
+      "dynamic": "Even so, because by this deed you have given the enemies of Yahweh grave cause to show contempt, the son born to you will certainly die.”",
+      "exegetical_note": "WLC paragraph start (fourth of 5 in ch. 12); eighth of 13× H3068 in ch. 12. FAMOUS TEXTUAL & EUPHEMISTIC CRUX (אֶת־אֹיְבֵי יְהוָה, ‘the enemies of Yahweh’): Piel infinitive absolute + perfect נִאֵץ נִאַצְתָּ (נָאַץ H5006, ‘utterly spurned / treated with contempt,’ or factitive ‘provoked to scorn / blasphemy’) governs direct object אֶת־אֹיְבֵי יְהוָה (‘the enemies of Yahweh’—rendered literally in OAV and factitively in OLV/ODV). Classical rabbinic tradition (Mekhilta, Sifre) and modern text critics recognize אֹיְבֵי (‘enemies of’) as a reverential scribal euphemism (akin to the Tiqqun Soferim) inserted so the text would not directly state ‘you have utterly spurned Yahweh’ (cf. 1 Sam 25:22; 2 Sam 12:9–10). Notice Swete LXX (Codex Vaticanus [B], kaige βγ section) already translates the euphemism τοὺς ἐχθροὺς Κυρίου—and exhibits the unmistakable kaige hallmark καί γε rendering גַּם! Closing infinitive absolute + imperfect מוֹת יָמוּת (‘dying he shall die’ = ‘shall surely die,’ H4191) seals the child’s fate."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2SA-12-P1",
+      "is_poetry": false,
+      "analytical": "And Nathan went to his house. Then YHWH struck the child whom [the] wife of Uriah had borne to David, and he became-gravely-ill.",
+      "literary": "Then Nathan went to his house. And Yahweh struck the child whom Uriah’s wife had borne to David, and he became critically ill.",
+      "dynamic": "Then Nathan returned to his home. Afterward, Yahweh struck the child that Uriah’s wife had borne to David, and the boy fell gravely ill.",
+      "exegetical_note": "Ninth of 13× H3068 in ch. 12. Strictly overrides automated OSHB glosses ‘between’ on בֵּיתוֹ (H1004, ‘his house’) and ‘flame of Yah’ on אוּרִיָּה (H223, ‘Uriah’). Telling narrative detail: even after David has formally married Bathsheba (11:27), the narrator still deliberately identifies her as אֵשֶׁת־אוּרִיָּה (‘the wife of Uriah’)—refusing to let the reader forget the blood-guilt shadowing this first infant (contrast v. 24, where after repentance and mourning she is finally called ‘Bathsheba his wife’!). Niphal wayyiqtol וַיֵּאָנַשׁ (אָנַשׁ H605, ‘became desperately / incurably ill’; Swete LXX [B] ἠρρώστησεν) underscores the severity of the affliction."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2SA-12-P2",
+      "is_poetry": false,
+      "analytical": "And David sought God on-behalf-of the boy; and David fasted a fast, and he went-in and spent-the-night and lay on-the-ground.",
+      "literary": "So David entreated God for the child. He kept a fast, went inside, and lay through the night upon the ground.",
+      "dynamic": "David pleaded earnestly with God on behalf of the child. He fasted strictly, withdrew inside, and spent the nights lying flat on the bare ground.",
+      "exegetical_note": "Second of 2× H430 (הָאֱלֹהִים, ‘God’) in ch. 12. CRITICAL OSHB HOMOGRAPH GLOSS OVERRIDE: Qal weqatal וְלָן is לוּן I (H3885a, ‘spent the night / lodged,’ Swete LXX [B] ηὐλίσθη)—strictly overriding the erroneous automated gloss ‘murmur; cause to murmur’ (homograph לוּן II H3885b)! Cognate accusative וַיָּצָם דָּוִד צוֹם (‘and David fasted a fast,’ H6684 + H6685) followed by frequentative weqatals וּבָא וְלָן וְשָׁכַב אָרְצָה (with directional he on אָרְצָה ‘to/upon the ground,’ locked אֶרֶץ H776) portrays sustained, nightly penitential intercession throughout the child’s seven-day illness."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2SA-12-P2",
+      "is_poetry": false,
+      "analytical": "And [the] elders of his house rose-up beside him to raise-him-up from the ground, but he was not willing, and he did not eat bread with them.",
+      "literary": "The elders of his household stood beside him to raise him up from the ground, but he refused, nor would he eat any food with them.",
+      "dynamic": "The senior officials of his household came and stood over him to lift him up from the ground, but he refused to get up and would not eat any food with them.",
+      "exegetical_note": "Strictly overrides FOUR automated OSHB gloss traps: וַיָּקֻמוּ and לַהֲקִימוֹ (‘Leb Qamay’ → rose up / to raise him up, H6965), בֵיתוֹ (‘between’ → his house/household, H1004), and עָלָיו (‘forasmuch as’ → beside/over him, H5921). Rare verb בָּרָא (H1262, ‘eat [especially food offered to a mourner or sick person]’; cf. 3:35; 13:5–6, 10) is a completely distinct homograph from creation verb בָּרָא (H1254). Swete LXX (B) renders וְלֹא־בָרָא אִתָּם לָחֶם smoothly as καὶ οὐ συνέφαγεν αὐτοῖς ἄρτον (‘and he did not eat bread with them’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2SA-12-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass on the seventh day that the child died. And [the] servants of David feared to tell him that the child was dead, for they said, “Behold, while the child was alive we spoke to him and he did not listen to our voice; so how can we say to him, ‘The child is dead’? Then he will do harm [evil]!”",
+      "literary": "On the seventh day the child died. David’s servants feared to tell him that the child was dead, saying, “Look—while the child still lived, we spoke to him and he would not heed our voice. How then can we tell him, ‘The child is dead’? He might do himself harm!”",
+      "dynamic": "On the seventh day the child died. David’s servants were afraid to tell him that the boy was dead, saying to one another, “Look, while the child was still alive we spoke to him and he would not listen to a word we said. How can we tell him now, ‘The child is dead’? He might do something desperate!”",
+      "exegetical_note": "Strictly overrides automated OSHB gloss ‘kinsfolk’ on חַי (H2416a, ‘alive’). The infant dies on the seventh day—the day immediately before circumcision (Gen 17:12; Lev 12:3), underscoring that the nameless child passes out of the world before covenant naming. Locked יָרֵא (‘feared,’ H3372), עֶבֶד (‘servants,’ H5650), שָׁמַע (‘listen,’ H8085), and רָעָה (‘harm / evil,’ H7451)—the servants fear David’s grief will collapse into self-destruction (וְעָשָׂה רָעָה; Swete LXX [B] καὶ ποιήσει κακά)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2SA-12-P2",
+      "is_poetry": false,
+      "analytical": "But David saw that his servants [were] whispering-together, and David perceived that the child was dead; so David said to his servants, “Is the child dead?” And they said, “He is dead.”",
+      "literary": "But when David saw his servants whispering to one another, David realized that the child was dead. So David asked his servants, “Is the child dead?” And they answered, “He is dead.”",
+      "dynamic": "When David noticed his servants whispering together, he realized that the child had died. He asked his servants, “Is the child dead?” “Yes, he is dead,” they replied.",
+      "exegetical_note": "Vivid Hithpael participle מִתְלַחֲשִׁים (לָחַשׁ H3907, ‘whispering among themselves,’ Swete LXX [B] ψιθυρίζουσιν; elsewhere of snake-charming or hushed murmuring, Ps 41:8 [Eng 41:7]). Notice the spare, austere dignity of the Hebrew dialogue: interrogative הֲמֵת הַיֶּלֶד (‘Is the child dead?’) answered by the single stark syllable מֵת (‘Dead’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2SA-12-P2",
+      "is_poetry": false,
+      "analytical": "Then David rose-up from the ground and washed and anointed-himself and changed his garments, and he went-into [the] house of YHWH and bowed-down [worshiped]; then he came to his [own] house, and he asked, and they set bread before him, and he ate.",
+      "literary": "Then David rose from the ground, washed, anointed himself, and changed his garments. He entered the house of Yahweh and bowed in worship; afterward he returned to his own house, and at his request they set food before him, and he ate.",
+      "dynamic": "Then David got up from the floor, washed himself, put on fragrant oil, and changed his clothes. He went into the house of Yahweh and worshiped. Afterward he returned to his palace, asked for food to be brought to him, and ate.",
+      "exegetical_note": "Tenth of 13× H3068 in ch. 12. MASORETIC KETIV/QERE PAIR (#20 in 2 Sam): Ketiv reads singular שִׂמְלָתוֹ (‘his garment’), whereas Qere reads plural שִׂמְלֹתָיו (‘his garments,’ matching Swete LXX [B] τὰ ἱμάτια αὐτοῦ). Primary tiers follow Masoretic Qere (‘his garments / clothes’). Strictly overrides automated OSHB glosses ‘Leb Qamay’ on וַיָּקָם (H6965) and ‘between’ on בֵית־יְהוָה / בֵּיתוֹ (H1004). Strikingly, David’s first act after the child’s death is not eating but entering בֵית־יְהוָה (‘the house of Yahweh’—the tent sanctuary housing the ark in Jerusalem, 6:17; Swete LXX [B] reads τὸν οἶκον τοῦ θεοῦ ‘the house of God’) and prostrating himself in worship (וַיִּשְׁתָּחוּ, Hishtaphel of חוה H7812), submitting wholly to Yahweh’s verdict. Note concise וַיִּשְׁאַל (‘and he asked,’ expanded in Swete as ᾔτησεν ἄρτον φαγεῖν ‘asked for bread to eat’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2SA-12-P2",
+      "is_poetry": false,
+      "analytical": "And his servants said to him, “What [is] this thing that you have done? On-account-of the living child you fasted and wept, yet as-soon-as the child died you rose-up and ate bread!”",
+      "literary": "Then his servants asked him, “Why have you acted this way? While the child lived you fasted and wept, yet as soon as the child died you rose and ate food!”",
+      "dynamic": "His servants asked him, “Why have you acted like this? While the child was still alive you fasted and wept, yet the moment the child died you got up and ate a meal!”",
+      "exegetical_note": "Strictly overrides automated OSHB gloss traps ‘kinsfolk’ on חַי (H2416a, ‘alive’) and ‘Leb Qamay’ on קַמְתָּ (H6965, ‘you rose up’). David completely inverts conventional ancient Near Eastern mourning customs (which abstained from food, washing, and oil AFTER a death, not before). Swete LXX (Codex Vaticanus [B]) adds two vivid expansions not in MT: καὶ ἠγρύπνεις (‘and kept vigil’) after ‘wept,’ and καὶ πέπωκας (‘and you have drunk’) at the end of the verse."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2SA-12-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “While the child [was] still alive I fasted and wept, for I said, ‘Who knows whether YHWH will be-gracious to me, and the child may live?’",
+      "literary": "He answered, “While the child was still alive, I fasted and wept; for I said, ‘Who knows? Yahweh may be gracious to me, so that the child may live.’",
+      "dynamic": "David explained, “While the child was still alive, I fasted and wept because I thought, ‘Who knows? Perhaps Yahweh will have mercy on me and let the child live.’",
+      "exegetical_note": "Eleventh of 13× H3068 in ch. 12. MASORETIC KETIV/QERE PAIR (#21 in 2 Sam): Ketiv reads asyndetic yiqtol יְחָנֵּנִי (‘he may be gracious to me,’ matching Swete LXX [B] εἰ ἐλεήσει με Κύριος), whereas Qere reads weqatal וְחַנַּנִי (‘and he may be gracious to me’). Primary tiers follow Masoretic Qere while preserving the conditional sense of the idiom מִי יוֹדֵעַ (‘Who knows?’—compare the identical penitential hope in Joel 2:14 and Jonah 3:9!). CRITICAL OSHB HOMOGRAPH GLOSS OVERRIDE: חָנַן I (H2603a, ‘be gracious / show favor’) strictly overrides the erroneous automated gloss ‘be loathsome’ (homograph חָנַן II H2603b, Job 19:17)! Also overrides ‘kinsfolk’ on both חַי (‘alive’) and וְחַי (‘and live,’ H2416)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2SA-12-P2",
+      "is_poetry": false,
+      "analytical": "And now he is dead; why [is] this [that] I [am] fasting? Am I able to bring-him-back again? I [am] going to him, but he will not return to me.”",
+      "literary": "Now that he is dead, why should I fast? Can I bring him back again? I am going to him, yet he will not return to me.”",
+      "dynamic": "Now that he is dead, why should I go on fasting? Can I bring him back to life? One day I will go to him, but he will never return to me.”",
+      "exegetical_note": "David’s sober realism contrasts the power of prayer before God’s decree executes with humble acceptance once death seals it. Note the Hebrew syntax of the celebrated closing clause: active Qal participle אֲנִי הֹלֵךְ אֵלָיו (‘I am going to him’—imminent/certain destiny, rendered future πορεύσομαι in Swete LXX [B]) contrasted with yiqtol וְהוּא לֹא־יָשׁוּב אֵלָי (‘but he will not return to me,’ שׁוּב H7725). In Old Testament anthropology, ‘going to him’ refers first to joining the child in the realm of the dead (Sheol, the common destination of mortality; cf. Gen 37:35; 2 Sam 14:14), while offering quiet comfort against futile mourning."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "2SA-12-P3",
+      "is_poetry": false,
+      "analytical": "Then David comforted Bathsheba his wife, and he went-in to her and lay with her; and she bore a son, and she called his name Solomon; and YHWH loved him.",
+      "literary": "Then David comforted Bathsheba his wife, and went in to her and lay with her; and she bore a son, and she called his name Solomon. And Yahweh loved him,",
+      "dynamic": "Then David comforted his wife Bathsheba, and he went to her and lay with her. She gave birth to a son, and she named him Solomon. Yahweh loved the boy,",
+      "exegetical_note": "Twelfth of 13× H3068 in ch. 12. MAJOR SEMANTIC MASORETIC KETIV/QERE PAIR (#22 in 2 Sam): Ketiv reads masculine וַיִּקְרָא (‘and he [David] called his name’), whereas Qere reads feminine וַתִּקְרָא (‘and she [Bathsheba] called his name,’ reflecting Israel’s widespread pattern of maternal naming; cf. Gen 29–30; 1 Sam 1:20; Swete LXX [B] ἐκάλεσεν is ambiguous 3sg and adds καὶ συνέλαβεν ‘and she conceived’). Primary tiers strictly follow Masoretic Qere (‘she called / named’). Strictly overrides automated OSHB gloss ‘daughter of oath’ on בַּת־שֶׁבַע (H1339, ‘Bathsheba’)—here finally dignified as ‘Bathsheba his wife’ rather than ‘the wife of Uriah’ (contrast v. 15!). Name שְׁלֹמֹה (‘Solomon,’ H8010) resonates with locked שָׁלוֹם (‘peace / wholeness,’ H7965; cf. 1 Chr 22:9) and שִׁלֵּם (‘repay / restore,’ v. 6)—crowned by the tender theological verdict וַיהוָה אֲהֵבוֹ (‘and Yahweh loved him,’ locked אָהַב H157), anticipating v. 25."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "2SA-12-P3",
+      "is_poetry": false,
+      "analytical": "and he sent by [the] hand of Nathan the prophet, and he called his name Jedidiah, for [the] sake of YHWH.",
+      "literary": "and he sent word by the hand of Nathan the prophet; so he called his name Jedidiah, because of Yahweh.",
+      "dynamic": "and sent word through the prophet Nathan to name him Jedidiah, for the sake of Yahweh.",
+      "exegetical_note": "Thirteenth and final H3068 in ch. 12. Explicit paronomasia on וַיהוָה אֲהֵבוֹ (‘and Yahweh loved him’) in v. 24: the prophetic throne-name יְדִידְיָהּ (‘Jedidiah,’ H3041; Swete LXX [B] Ἰδεδεί) literally means ‘Beloved of Yah / Yahweh’ (from יָדִיד ‘beloved’ + divine name element יָהּ), sealing Yahweh’s reconciling grace over the child of David and Bathsheba. Note the syntactic ambiguity of וַיִּשְׁלַח (‘and he sent’): either Yahweh (continuing the subject of v. 24b ‘and Yahweh loved him’) sent word through Nathan so Nathan called him Jedidiah, or David sent the child to Nathan; בַּעֲבוּר יְהוָה (‘because of / on account of Yahweh,’ H5668; Swete ἕνεκεν Κυρίου) favors Yahweh as the initiator whose love bestowed the name."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "2SA-12-P4",
+      "is_poetry": false,
+      "analytical": "Now Joab fought against Rabbah of [the] sons of Ammon, and he captured [the] city of the kingdom [royal city].",
+      "literary": "Now Joab fought against Rabbah of the Ammonites and captured the royal city.",
+      "dynamic": "Meanwhile, Joab continued fighting against Rabbah of the Ammonites and captured the royal citadel.",
+      "exegetical_note": "WLC paragraph start (fifth of 5 in ch. 12), resuming the Ammonite siege left suspended in 11:1 and 11:16–25 (paralleled in 1 Chr 20:1–3). Strictly overrides TWO automated OSHB gloss traps: Niphal wayyiqtol וַיִּלָּחֶם (‘use as food; eat’ → fought, H3898) and יוֹאָב (‘is father’ → Joab, H3097). רַבַּת בְּנֵי עַמּוֹן (‘Rabbah of the sons of Ammon,’ modern Amman, Jordan) comprised an upper acropolis and a lower fortified town; עִיר הַמְּלוּכָה (‘the royal city,’ H4410; Swete LXX [B] τὴν πόλιν τῆς βασιλείας) here denotes the lower royal quarter controlling the spring (called ‘the city of waters’ in v. 27), leaving the final stronghold for David himself to take (vv. 28–29)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "2SA-12-P4",
+      "is_poetry": false,
+      "analytical": "And Joab sent messengers to David and said, “I have fought against Rabbah; I have also captured [the] city of the waters.",
+      "literary": "And Joab sent messengers to David and said, “I have fought against Rabbah; moreover, I have captured the city of waters.",
+      "dynamic": "Joab sent messengers to David with this report: “I have fought against Rabbah and have already captured its water supply.",
+      "exegetical_note": "Strictly overrides automated OSHB gloss traps ‘is father’ on יוֹאָב (H3097) and ‘use as food; eat’ on נִלְחַמְתִּי (H3898, ‘I have fought’). עִיר הַמָּיִם (‘the city of waters,’ Swete LXX [B] τὴν πόλιν τῶν ὑδάτων) refers to the fortified lower water-works along the Wadi Amman spring; once Joab cut off Rabbah’s water supply, the fall of the remaining upper citadel was certain."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "2SA-12-P4",
+      "is_poetry": false,
+      "analytical": "Now therefore, gather [the] remainder of the people and encamp against the city and capture it, lest I myself capture the city and my name be called over it.”",
+      "literary": "Therefore gather the rest of the army, lay siege to the city, and take it, or else I shall capture it myself and it will bear my name.”",
+      "dynamic": "Now gather the rest of the army, lay siege to the city, and take it yourself—otherwise I will capture it, and the city will be named after me.”",
+      "exegetical_note": "Strictly overrides automated OSHB gloss traps ‘kinsman’ on הָעָם (H5971, ‘the people / troops’) and ‘forasmuch as’ on עַל / עָלֶיהָ (H5921, ‘against / over it’). Joab’s blunt, shrewd loyalty protects David’s royal prestige after David had stayed behind in Jerusalem (11:1): Niphal weqatal וְנִקְרָא שְׁמִי עָלֶיהָ (‘and my name be proclaimed over it,’ an ancient Near Eastern legal idiom signifying ownership or conquest honor; cf. Deut 28:10; Amos 9:12)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "2SA-12-P4",
+      "is_poetry": false,
+      "analytical": "So David gathered all the people and went to-Rabbah, and he fought against it and captured it.",
+      "literary": "So David gathered all the troops and marched to Rabbah, and he fought against it and captured it.",
+      "dynamic": "So David assembled the entire army, marched to Rabbah, attacked the city, and captured it.",
+      "exegetical_note": "Strictly overrides automated OSHB glosses ‘kinsman’ on הָעָם (H5971, ‘the people / army’) and ‘use as food; eat’ on וַיִּלָּחֶם (H3898, ‘fought’). Directional he on רַבָּתָה (‘to Rabbah,’ H7237) marks David’s belated return to the field where Israel’s kings belonged (11:1)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "2SA-12-P4",
+      "is_poetry": false,
+      "analytical": "And he took [the] crown of their king from upon his head—and its weight [was] a talent of gold, and [with it] a precious stone—and it was [placed] upon [the] head of David. And [the] plunder of the city he brought-out exceedingly much.",
+      "literary": "And he took the crown of their king from his head; its weight was a talent of gold, and in it was a precious stone, and it was placed upon David’s head. He also brought out spoil from the city in vast measure.",
+      "dynamic": "David took the crown from the head of their king—it weighed a full talent of gold and was set with a precious jewel—and it was placed on David’s head. He also carried off an immense amount of plunder from the city.",
+      "exegetical_note": "NOTABLE TEXTUAL & LEXICAL CRUX (מַלְכָּם, ‘their king’ vs ‘Milcom’): WLC vocalizes עֲטֶרֶת־מַלְכָּם as ‘the crown of their king’ (H4428 מֶלֶךְ + 3mp suffix; likewise 1 Chr 20:2), whereas identical consonants pointed מִלְכֹּם name the Ammonite national deity Milcom (1 Kgs 11:5, 33)—a reading reflected in the conflated rendering of Swete LXX (Codex Vaticanus [B]), Μελχὸλ τοῦ βασιλέως αὐτῶν (‘of Melchol their king’!). Because a talent (כִּכַּר, H3603) weighed roughly 34 kilograms (75 pounds), many scholars note that such a massive crown likely adorned the cult statue of Milcom (or was only ceremonially held over David’s head at investiture). Primary tiers translate WLC vocalization faithfully (‘their king’). Strictly overrides automated OSHB glosses ‘forasmuch as’ on מֵעַל / עַל (H5921) and ‘Rôsh’ on רֹאשׁוֹ / רֹאשׁ (H7218, ‘head’)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "2SA-12-P4",
+      "is_poetry": false,
+      "analytical": "And the people who [were] in it he brought-out and put [them] at the saw and at iron picks and at iron axes, and he made them pass-through the brick-kiln [brickworks]; and thus he did to all [the] cities of [the] sons of Ammon. Then David and all the people returned to Jerusalem.",
+      "literary": "And he brought out the people who were in it and set them to labor with saws and iron picks and iron axes, and made them toil at the brickworks; and so he treated all the cities of the Ammonites. Then David and all the people returned to Jerusalem.",
+      "dynamic": "He brought out the inhabitants of the city and assigned them to forced labor with saws, iron picks, and iron axes, and put them to work at the brick kilns. He did the same to all the Ammonite towns. Then David and the entire army returned to Jerusalem.",
+      "exegetical_note": "MASORETIC KETIV/QERE PAIR (#23 in 2 Sam) & FAMOUS LABOR-VS-TORTURE CRUX: Ketiv reads במלכן (obscure consonantal orthographic variant, sometimes conjectured ‘brick-mold’ or linked by critics to royal service), whereas Qere reads בַּמַּלְבֵּן (‘at the brick-kiln / brick-mold / brickworks,’ H4404; supported by Swete LXX [B] διὰ τοῦ πλινθείου ‘through the brickworks’). Primary tiers follow Masoretic Qere. Note also the iterative imperfect יַעֲשֶׂה (‘and thus he would do / kept doing’ to all Ammonite cities). LEXICAL CRUX (וַיָּשֶׂם בַּמְּגֵרָה … וְהֶעֱבִיר אוֹתָם בַּמַּלְבֵּן): In 2 Sam 12:31, MT uses שִׂים בְּ (‘set / put [people] to [work with] saws, iron picks/threshing-sledges, and iron axes’—matching Swete ἔθηκεν ἐν τῷ πρίονι, which omits וּבְמַגְזְרֹת הַבַּרְזֶל ‘and iron axes’) and Hiphil הֶעֱבִיר (‘made them pass over / assigned them to the brickworks,’ i.e., conscripted corvée labor in timber, quarrying, agriculture, and brickmaking, as in Josh 9:27; 1 Kgs 5:13–15). By contrast, parallel 1 Chr 20:3 reads וַיָּשַׂר (from שׂוּר/נָשַׂר ‘sawed them’ instead of וַיָּשֶׂם ‘set them’), a one-letter divergence that historically fueled the torture/execution interpretation. Strictly overrides automated OSHB glosses ‘kinsman’ on הָעָם (twice, H5971) and ‘forasmuch as’ on וְכֵן (H3651, ‘and thus’)."
+    }
+  ]
+}

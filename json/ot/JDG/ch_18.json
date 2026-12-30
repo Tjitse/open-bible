@@ -1,0 +1,308 @@
+{
+  "book_code": "JDG",
+  "book_name": "Judges",
+  "chapter": 18,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JDG-18-P1",
+      "title": "The Danites Send Five Scouts to Laish",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "JDG-18-P2",
+      "title": "The Danites Plunder Micah’s Shrine and Priest",
+      "start_verse": 11,
+      "end_verse": 26
+    },
+    {
+      "id": "JDG-18-P3",
+      "title": "The Capture of Laish and the Shrine at Dan",
+      "start_verse": 27,
+      "end_verse": 31
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JDG-18-P1",
+      "is_poetry": false,
+      "analytical": "In those days there [was] no king in Israel; and in those days [the] tribe of the Danite [was] seeking for itself an inheritance to dwell [in], for until that day [an allotment] had not fallen to it in [the] midst of [the] tribes of Israel as an inheritance.",
+      "literary": "In those days there was no king in Israel. And in those days the tribe of the Danites was seeking an inheritance for itself to dwell in, for until that day no territory had fallen to it as an inheritance among the tribes of Israel.",
+      "dynamic": "In those days Israel had no king. At that time the tribe of Dan was searching for an ancestral land to settle in, because up to that day they still had not come into possession of an inheritance among the tribes of Israel.",
+      "exegetical_note": "WLC paragraph start opening ch. 18 with the half-form editorial refrain (verbatim with 17:6a; echoed at 19:1a and in full at 21:25). CHAPTER 18 AUDIT & VERIFIED QUMRAN BOUNDS: 31 prose verses (all prose; zero poetic verses), 548 WLC tokens, strictly 1× H3068 (יְהוָה: v. 6), 0× H3069, 4× H430 (אֱלֹהִים: vv. 5, 10, 24, 31), 0 Ketiv/Qere pairs, 1 special WLC marking (suspended nun in מְנַשֶּׁה at 18:30—the sole special WLC marking in Judges!), 3 WLC paragraph starts (vv. 1, 2, 7), and 31/31 Swete LXX (Codex Vaticanus [B]) aligned (with major verse-boundary splits at 18:17–18 and 18:31–19:1). Zero confirmed Qumran Judges fragments survive for Judges 18. Uses locked מֶלֶךְ (H4428), שֵׁבֶט (H7626, ‘tribe,’ 2×), and נַחֲלָה (H5159, ‘inheritance,’ 2×; final בְּנַחֲלָה functions as beth essentiae ‘as an inheritance’; Swete LXX [B] nominative κληρονομία). Though Dan had received a coastal-foothill lot under Joshua (Josh 19:40–48), Amorite resistance pressed the Danites back into the hills (Judg 1:34), leaving them without secure possession of their inheritance."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JDG-18-P1",
+      "is_poetry": false,
+      "analytical": "So [the] sons of Dan sent from their clan five men from their whole-number [borders], men—sons of valor—from Zorah and from Eshtaol to spy-out the land and to explore it; and they said to them, “Go, explore the land.” And they came [to the] hill-country of Ephraim, as-far-as [the] house of Micah, and they spent-the-night [lodged] there.",
+      "literary": "So the sons of Dan sent five men from their clan—men of valor representing all their number—from Zorah and from Eshtaol to spy out the land and explore it; and they said to them, “Go, explore the land.” They came to the hill country of Ephraim, to the house of Micah, and lodged there.",
+      "dynamic": "So the Danites chose five valiant men from across their entire clan, from Zorah and Eshtaol, and sent them to scout and explore the land, instructing them, “Go and search out the land.” When they reached the hill country of Ephraim, they came to Micah’s house and spent the night there.",
+      "exegetical_note": "WLC paragraph start linking the Danite migration directly to Samson’s homeland of Zorah and Eshtaol (צָרְעָה וְאֶשְׁתָּאֹל, H6881 + H847; compare 13:2, 25; 16:31; overriding OSHB gloss ‘Zareah’). Idiom מִקְצוֹתָם (lit. ‘from their extremities/borders,’ omitted in Swete LXX [B]) means ‘representing their whole community’ (compare Gen 47:2; 1 Kgs 12:31), paired with locked חַיִל (H2428, בְּנֵי־חַיִל ‘men of valor’). CRITICAL OSHB GLOSS TRAP OVERRIDES: (1) Piel לְרַגֵּל (H7270) means ‘to spy out / scout’ (Swete LXX [B] κατασκέψασθαι; compare Josh 2:1), NOT automated OSHB ‘slander’; (2) Qal וַיָּלִינוּ (לוּן I H3885a) means ‘spent the night / lodged’ (Swete LXX [B] ηὐλίσθησαν), NOT homograph לוּן II (‘murmur’). VERSE-BOUNDARY NOTE: Swete LXX (B) appends pronoun αὐτοί to the end of v. 2 and opens v. 3 with ἐν οἴκῳ Μειχαία."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JDG-18-P1",
+      "is_poetry": false,
+      "analytical": "While they [were] beside [the] house of Micah, they recognized the voice of the young-man, the Levite; so they turned-aside there and said to him, “Who brought you here, and what [are] you doing in this [place], and what [is] to you here?”",
+      "literary": "While they were near the house of Micah, they recognized the voice of the young Levite; so they turned aside there and said to him, “Who brought you here? What are you doing in this place, and what is your business here?”",
+      "dynamic": "While they were near Micah’s house, they recognized the voice of the young Levite. They went over to him and asked, “Who brought you here? What are you doing in this place, and what keeps you here?”",
+      "exegetical_note": "Circumstantial nominal clause הֵמָּה עִם־בֵּית מִיכָה (‘While they were beside the house of Micah’; Swete LXX [B] links ἐν οἴκῳ Μειχαία to the closing verb of v. 2). Recognizing אֶת־קוֹל הַנַּעַר הַלֵּוִי (‘the voice of the young Levite,’ locked לֵוִי H3881) may indicate either personal familiarity from his earlier residence in nearby Bethlehem of Judah (just across the Judean ridge from Zorah and Eshtaol) or his distinctive southern Judahite accent among northern Ephraimites (compare the dialect test at 12:6). OSHB GLOSS TRAP OVERRIDE: Hiphil הִכִּירוּ (נָכַר I H5234) means ‘recognized / identified’ (Swete LXX [B] ἐπέγνωσαν), NOT automated OSHB ‘treat as foreign / disguise.’ Three rapid-fire questions expose the scouts’ surprise at finding a Judahite Levite officiating in Ephraim."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JDG-18-P1",
+      "is_poetry": false,
+      "analytical": "And he said to them, “Thus and thus Micah has done for me, and he hired me, and I became to him a priest.”",
+      "literary": "He answered them, “Micah has done thus and so for me; he has hired me, and I have become his priest.”",
+      "dynamic": "He told them, “Micah made this arrangement with me—he hired me, and I have become his priest.”",
+      "exegetical_note": "The summary idiom כָּזֹה וְכָזֶה (feminine + masculine demonstratives, lit. ‘like this and like that’; Swete LXX [B] Οὕτως καὶ οὕτως; compare 2 Sam 11:25; 1 Kgs 14:5) condenses Micah’s contract from 17:10 so the narrator avoids repeating details already known to the reader. The Levite’s candid verb וַיִּשְׂכְּרֵנִי (שָׂכַר H7936, ‘and he hired me’; Swete LXX [B] ἐμισθώσατό με) lays bare his mercenary availability—an invitation the Danites will exploit in v. 19. Contains locked עָשָׂה (H6213) and כֹּהֵן (H3548)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JDG-18-P1",
+      "is_poetry": false,
+      "analytical": "And they said to him, “Inquire, please, of God, so-that we may know whether our way [journey] on which we [are] going will succeed [prosper].”",
+      "literary": "Then they said to him, “Please inquire of God, that we may know whether the journey we are taking will succeed.”",
+      "dynamic": "Then they asked him, “Please consult God for us so we may know whether this journey we are on will succeed.”",
+      "exegetical_note": "Technical oracular formula שְׁאַל־נָא בֵאלֹהִים (‘Please inquire of God,’ locked אֱלֹהִים H430, 1st of 4× in ch. 18; Swete LXX [B] Ἐρώτησον δὴ ἐν τῷ θεῷ; compare 1:1; 20:18, 23, 27), presumably expecting consultation via Micah’s ephod and household idols (17:5). Paired with 1cp cohortative וְנֵדְעָה (‘so that we may know’) and interrogative Hiphil הֲתַצְלִיחַ (צָלַח H6743, ‘will succeed/prosper’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JDG-18-P1",
+      "is_poetry": false,
+      "analytical": "And the priest said to them, “Go in peace; directly-before YHWH [is] your way [journey] on which you are going.”",
+      "literary": "And the priest said to them, “Go in peace. The journey you are taking is directly before Yahweh.”",
+      "dynamic": "The priest told them, “Go in peace! Yahweh is watching closely over the journey you are taking.”",
+      "exegetical_note": "SOLE OCCURRENCE OF H3068 (יְהוָה) IN CHAPTER 18! Notably, the text never reports that the priest actually consulted Yahweh or received a divine answer; instead he offers a reassuring, yet deliciously ambiguous, oracle: לְכוּ לְשָׁלוֹם (‘Go in peace,’ locked שָׁלוֹם H7965) followed by נֹכַח יְהוָה דַּרְכְּכֶם (lit. ‘directly opposite / in front of YHWH is your way,’ נֹכַח H5227; Swete LXX [B] ἐνώπιον Κυρίου). While the scouts hear an endorsement of divine favor, the Hebrew spatial preposition נֹכַח equally conveys ominous scrutiny—their impending theft and unprovoked massacre lie directly under Yahweh’s all-seeing gaze (compare Prov 5:21)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JDG-18-P1",
+      "is_poetry": false,
+      "analytical": "So the five men went and came to-Laish, and they saw the people who [were] in its midst dwelling in security, after [the] custom of [the] Sidonians, quiet and trusting [unsuspecting]; and there [was] no one humiliating [them in] any matter in the land, [no] possessor of restraint [ruler]; and they [were] far from [the] Sidonians, and they had no dealings [word] with anyone [humankind].",
+      "literary": "So the five men departed and came to Laish, and they saw the people who were in it living in security, after the custom of the Sidonians, quiet and unsuspecting; and there was no one in the land possessing authority to humiliate them in anything. Moreover, they were far from the Sidonians and had no ties to anyone.",
+      "dynamic": "So the five men moved on and arrived at Laish. There they saw the people living securely after the manner of the Sidonians, peaceful and unsuspecting, with no domineering ruler in the land to oppress or trouble them in any way. They lived far from Sidon and had no alliances or dealings with anyone else.",
+      "exegetical_note": "WLC paragraph start arriving at Laish (לָיְשָׁה, H3919 + directional -â; called Leshem in Josh 19:47; modern Tel Dan at the northern Jordan headwaters). Grammatical shift: feminine participle יוֹשֶׁבֶת (‘dwelling,’ agreeing with the feminine city Laish) immediately pairs with masculine participles שֹׁקֵט וּבֹטֵחַ (‘quiet and trusting/unsuspecting,’ agreeing with הָעָם ‘the people’). Uses locked מִשְׁפָּט (H4941, ‘custom/manner’), דָּבָר (H1697, 2×), אֶרֶץ (H776), and אָדָם (H120). FAMOUS PHILOLOGICAL CRUX: וְאֵין־מַכְלִים דָּבָר בָּאָרֶץ יוֹרֵשׁ עֶצֶר (lit. ‘and there was no one humiliating [them in] any matter in the land, [no] possessor of restraint’). Hapax noun עֶצֶר (H6114, from עָצַר ‘restrain/govern’; compare 1 Sam 9:17) denotes coercive authority or a domineering overlord; Swete LXX (B) renders doublets διατρέπων ἢ καταισχύνων λόγον ἐν τῇ γῇ, κληρονόμος ἐκπιέζων θησαυροῦ (‘turning away or shaming a word in the land, an heir squeezing out treasure,’ reading עֶצֶר as אוֹצָר ‘treasure’). At verse end, MT and Swete LXX (B) (πρὸς ἄνθρωπον) agree on עִם־אָדָם (‘with anyone / humankind’), whereas Codex Alexandrinus (LXX-A) reads μετὰ Συρίας (‘with Aram/Syria’—classic dalet/resh confusion between אָדָם and אֲרָם)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JDG-18-P1",
+      "is_poetry": false,
+      "analytical": "And they came to their brothers [at] Zorah and Eshtaol, and their brothers said to them, “What [report bring] you?”",
+      "literary": "When they returned to their brothers at Zorah and Eshtaol, their brothers asked them, “What do you report?”",
+      "dynamic": "When the scouts returned to their kinsmen at Zorah and Eshtaol, their brothers asked them, “What news do you bring?”",
+      "exegetical_note": "Crisp idiomatic Hebrew ellipsis מָה אַתֶּם (lit. ‘What [are] you?’ = ‘What do you report? / What news have you?’). Swete LXX (B) reverses the speaker’s direction by adding οἱ πέντε ἄνδρες (‘the five men’) and rendering Τί ὑμεῖς κάθησθε; (‘Why are you sitting [idle]?’)—turning the question into a rebuke from the scouts to the stay-at-home brothers (anticipating v. 9). Primary tiers follow MT’s tighter dialogue cleanly."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JDG-18-P1",
+      "is_poetry": false,
+      "analytical": "And they said, “Arise [sg.] and let us go-up against them, for we have seen the land, and behold, [it is] very good! And you [are] keeping-silent [inactive]! Do not be sluggish to go, to enter, to possess the land.",
+      "literary": "And they replied, “Arise, let us march up against them! For we have seen the land, and behold, it is very good. And will you sit idle? Do not be slow to set out, to enter, and to take possession of the land.",
+      "dynamic": "They answered, “Get up, let us march against them! We have seen the land, and it is extraordinarily good. Why are you sitting here doing nothing? Do not hesitate to go in and take possession of the land!",
+      "exegetical_note": "The scouts deploy classic conquest rhetoric echoing Moses and Joshua (Deut 1:8; Josh 18:3)—chaining three consecutive infinitives לָלֶכֶת לָבֹא לָרֶשֶׁת (‘to go, to enter, to possess’) alongside locked טוֹב (H2896, טוֹבָה מְאֹד ‘very good’) and אֶרֶץ (H776, 2×)—ironically applying holy-war language to an unprovoked assault outside Dan’s allotted territory. Singular imperative with paragogic -â קוּמָה (H6965, overriding OSHB ‘Leb Qamay’ gloss; Swete LXX [B] pluralizes to Ἀνάστητε) functions as an urgent rally cry (‘Come on! Arise!’) before 1cp cohortative וְנַעֲלֶה (‘let us go up’). Niphal jussive אַל־תֵּעָצְלוּ (עָצַל H6101, ‘do not be sluggish/slow’) is the verb’s sole occurrence in the Hebrew Bible."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JDG-18-P1",
+      "is_poetry": false,
+      "analytical": "When you come, you will come to a trusting [unsuspecting] people, and the land [is] wide of [both] hands [spacious]; for God has given it into your hand—a place where there [is] no lack of anything [every word/thing] that [is] on the earth.”",
+      "literary": "When you go, you will come upon an unsuspecting people, and the land is broad and open, for God has given it into your hand—a place lacking nothing of all that is on earth.”",
+      "dynamic": "When you arrive, you will come upon an unsuspecting people in a broad, spacious territory, for God has handed it over to you—a place that lacks nothing on earth.”",
+      "exegetical_note": "Vivid Hebrew spatial idiom רַחֲבַת יָדַיִם (lit. ‘broad of two hands,’ H7342 + H3027; compare Gen 34:21; Ps 104:25; Swete LXX [B] πλατεῖα) describes a wide-open, fertile expanse. The scouts invoke God (locked אֱלֹהִים H430, 2nd of 4× in ch. 18) with classic conquest assurance (כִּי־נְתָנָהּ אֱלֹהִים בְּיֶדְכֶם, ‘for God has given it into your hand’) and echo Moses’ Edenic description of Canaan in Deut 8:9 (אֵין־שָׁם מַחְסוֹר כָּל־דָּבָר אֲשֶׁר בָּאָרֶץ, ‘no lack of anything that is on the earth,’ locked דָּבָר H1697 + אֶרֶץ H776 [2×])."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JDG-18-P2",
+      "is_poetry": false,
+      "analytical": "So there set-out from there, from [the] clan of the Danite, from Zorah and from Eshtaol, six hundred men, girded [armed] [with] weapons [articles] of war.",
+      "literary": "So six hundred men from the clan of the Danites, armed with weapons of war, set out from Zorah and Eshtaol.",
+      "dynamic": "So six hundred warriors from the clan of Dan, fully armed for battle, marched out from Zorah and Eshtaol.",
+      "exegetical_note": "Departure of the Danite war-band: collective singular אִישׁ חָגוּר כְּלֵי מִלְחָמָה (‘six hundred men, girded/armed with instruments of war’; Swete LXX [B] plural ἑξακόσιοι ἄνδρες ἐζωσμένοι σκεύη παρατάξεως). Notice the tiny size of this migrating fighting contingent compared with the Danite census totals in Num 1:39; 26:43, underscoring that either a single clan-contingent or a diminished remnant undertook the northward migration (note מִמִּשְׁפַּחַת הַדָּנִי ‘from the clan of the Danites’). Overrides automated OSHB gloss ‘Zareah’ on צָרְעָה (H6881)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JDG-18-P2",
+      "is_poetry": false,
+      "analytical": "And they went-up and encamped at Kiriath-jearim in Judah; therefore they called that place Mahaneh-dan [Camp of Dan] until this day—behold, [it is] behind [west of] Kiriath-jearim.",
+      "literary": "They went up and encamped at Kiriath-jearim in Judah; therefore that place is called Mahaneh-dan to this day—behold, it lies west of Kiriath-jearim.",
+      "dynamic": "They marched up and camped at Kiriath-jearim in Judah. That is why the site—located just west of Kiriath-jearim—is still called the Camp of Dan to this day.",
+      "exegetical_note": "Etiological wordplay linking וַיַּחֲנוּ (‘and they encamped,’ חָנָה H2583) with the toponym מַחֲנֵה־דָן (‘Mahaneh-dan / Camp of Dan,’ H4265; Swete LXX [B] Παρεμβολὴ Δάν)—echoing 13:25, where Samson was stirred by Yahweh’s Spirit in Mahaneh-dan between Zorah and Eshtaol (just west of Kiriath-jearim!). In Hebrew geographical orientation (facing sunrise in the east), אַחֲרֵי (‘behind,’ H310; Swete LXX [B] ὀπίσω) signifies ‘west of.’ Overrides automated OSHB ‘forasmuch as’ glosses on עַל־כֵּן (H5921 + H3651, ‘therefore’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JDG-18-P2",
+      "is_poetry": false,
+      "analytical": "And they passed-on from there [to the] hill-country of Ephraim, and they came as-far-as [the] house of Micah.",
+      "literary": "From there they passed into the hill country of Ephraim and arrived at the house of Micah.",
+      "dynamic": "From there they moved on into the hill country of Ephraim until they arrived at Micah’s house.",
+      "exegetical_note": "Moving northward along the central hill-country watershed road from Kiriath-jearim into Ephraim, the Danite column arrives directly at Micah’s compound (בֵּית מִיכָה, overriding automated OSHB gloss ‘between’ on בַּיִת H1004). Swete LXX (B) agrees closely."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JDG-18-P2",
+      "is_poetry": false,
+      "analytical": "Then the five men who had gone to spy-out the land [of] Laish answered [spoke-up] and said to their brothers, “Do you know that there is in these houses an ephod, and household-idols [teraphim], and a carved-image, and a cast-metal-image? Now therefore, know what you will do.”",
+      "literary": "Then the five men who had gone to spy out the territory of Laish spoke up and said to their brothers, “Do you know that inside these houses there are an ephod, household idols, a carved image, and a cast metal image? Now therefore, decide what you will do.”",
+      "dynamic": "Then the five men who had scouted the region of Laish spoke up to their kinsmen, “Do you realize that in one of these houses there is an ephod, household idols, a carved idol, and a cast metal image? Now decide what you want to do!”",
+      "exegetical_note": "The five scouts instigate sacrilegious plunder with a knowing nudge: וְעַתָּה דְּעוּ מַה־תַּעֲשׂוּ (‘Now therefore, know/consider what you should do!’). Plural בַּבָּתִּים הָאֵלֶּה (‘in these houses,’ Swete LXX [B] singularizes to ἐν τῷ οἴκῳ τούτῳ) portrays Micah’s estate as an extended family compound or small hamlet (compare v. 22). Enumerates all four locked cultic items from 17:3–5: אֵפוֹד (H646, ‘ephod’), תְּרָפִים (H8655, ‘household idols’), פֶּסֶל (H6459, ‘carved image’), and מַסֵּכָה (H4541, ‘cast metal image,’ overriding OSHB ‘woven stuff’). ADDITIONAL OSHB GLOSS TRAP OVERRIDES: וַיַּעֲנוּ (עָנָה I H6030a) means ‘answered / spoke up’ (Swete LXX [B] ἀπεκρίθησαν), NOT automated OSHB ‘dwell’; לְרַגֵּל (H7270) means ‘to spy out,’ NOT ‘slander.’ Notice appositional אֶת־הָאָרֶץ לַיִשׁ (‘the land, Laish’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JDG-18-P2",
+      "is_poetry": false,
+      "analytical": "So they turned-aside thither and came to [the] house of the young-man, the Levite—[the] house of Micah—and asked to him for peace [greeted him].",
+      "literary": "So they turned aside there and came to the house of the young Levite, the house of Micah, and greeted him.",
+      "dynamic": "So they turned off the road, went to the young Levite’s quarters at Micah’s house, and greeted him politely.",
+      "exegetical_note": "Classic Hebrew greeting idiom וַיִּשְׁאֲלוּ־לוֹ לְשָׁלוֹם (lit. ‘and they asked to him for peace/well-being,’ locked שָׁלוֹם H7965; Swete LXX [B] ἠρώτησαν αὐτὸν εἰς εἰρήνην; compare Gen 43:27; Exod 18:7; 1 Sam 10:4)—a smooth cover while six hundred armed Danites block the gate (v. 16). Apposition בֵּית־הַנַּעַר הַלֵּוִי בֵּית מִיכָה clarifies that the Levite’s residence was part of Micah’s household compound (locked לֵוִי H3881)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JDG-18-P2",
+      "is_poetry": false,
+      "analytical": "Now six hundred men, girded [armed] [with] their weapons of war, [were] stationed [at the] entrance of the gate—those who [were] from [the] sons of Dan.",
+      "literary": "Meanwhile, the six hundred men of the sons of Dan, armed with their weapons of war, stood stationed at the entrance of the gate.",
+      "dynamic": "Meanwhile, the six hundred armed warriors of Dan positioned themselves right outside the entrance to the gate.",
+      "exegetical_note": "Circumstantial clause staging the intimidating show of military force: Niphal participle נִצָּבִים (‘stationed / standing guard,’ נָצַב H5324) at פֶּתַח הַשָּׁעַר (‘the entrance of the gate’ to Micah’s compound). Notice MT places the relative clause אֲשֶׁר מִבְּנֵי־דָן (‘who were of the sons of Dan’) at the end of the verse, echoed closely in Swete LXX (B) (οἱ ἐκ τῶν υἱῶν Δάν)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JDG-18-P2",
+      "is_poetry": false,
+      "analytical": "And the five men who had gone to spy-out the land went-up; they entered there, they took the carved-image, and the ephod, and the household-idols [teraphim], and the cast-metal-image, while the priest [was] stationed [at the] entrance of the gate along-with the six hundred men, the [ones] girded [armed] [with] the weapons of war.",
+      "literary": "And the five men who had gone to spy out the land went up, entered the house, and took the carved image, the ephod, the household idols, and the cast metal image, while the priest stood at the entrance of the gate with the six hundred men armed with weapons of war.",
+      "dynamic": "Then the five men who had scouted the land slipped inside and seized the carved idol, the ephod, the household idols, and the cast metal image, while the priest stood at the entrance to the gate with the six hundred armed warriors.",
+      "exegetical_note": "MAJOR SWETE LXX (B) VERSE-BOUNDARY SPLIT (18:17–18): Swete LXX (Codex Vaticanus [B]) stops v. 17 mid-sentence right after κατασκέψασθαι τὴν γῆν, (‘to spy out the land,’) and shifts the entire remainder of MT v. 17 (the entry, seizure of the four cult objects, and the standing priest) into Swete v. 18, smoothing out MT’s deliberate resumptive repetition between vv. 17 and 18. Primary tiers follow MT’s exact verse boundary. MT creates breathless narrative speed via two asyndetic Qatal verbs בָּאוּ שָׁמָּה לָקְחוּ (‘they entered there, they took...’) while the priest (locked כֹּהֵן H3548) stands outside flanked by six hundred armed men. Note OSHB tags הַפֶּסֶל as H6456 (פְּסִיל) here versus H6459 (פֶּסֶל) in vv. 14, 18, 20, 30, 31—identical Hebrew surface form rendered consistently alongside locked אֵפוֹד (H646), תְּרָפִים (H8655), and מַסֵּכָה (H4541, overriding OSHB ‘woven stuff’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JDG-18-P2",
+      "is_poetry": false,
+      "analytical": "And when these entered [the] house of Micah and took the carved-image [and] the ephod, and the household-idols [teraphim], and the cast-metal-image, the priest said to them, “What [are] you doing?”",
+      "literary": "When these men went into Micah’s house and took the carved image, the ephod, the household idols, and the cast metal image, the priest said to them, “What are you doing?”",
+      "dynamic": "When the men went into Micah’s shrine and carried off the carved idol, the ephod, the household idols, and the cast metal image, the priest challenged them, “What are you doing?”",
+      "exegetical_note": "MAJOR SWETE LXX (B) VERSE-BOUNDARY SPLIT (continued from v. 17): Swete LXX (B) folds the end of MT v. 17 into v. 18 (καὶ εἰσῆλθον ἐκεῖ εἰς οἶκον Μειχαία, καὶ ὁ ἱερεὺς ἑστώς· καὶ ἔλαβον τὸ γλυπτὸν καὶ τὸ ἐφὼδ καὶ τὸ θεραφεὶν καὶ τὸ χωνευτόν...), collapsing MT’s resumptive repetition (וְאֵלֶּה בָּאוּ..., ‘And when these entered...’). NOTABLE MT SYNTAX CRUX: MT writes אֶת־פֶּסֶל הָאֵפוֹד (anarthrous פֶּסֶל directly before articular הָאֵפוֹד, lacking וְאֶת־ between them), which superficially reads like a construct chain (‘the carved image of the ephod’); however, the immediately preceding verse (v. 17 אֶת־הַפֶּסֶל וְאֶת־הָאֵפוֹד), v. 14, v. 20, and Swete LXX (B) (τὸ γλυπτὸν καὶ τὸ ἐφώδ) confirm they are two separate cult objects, indicating either asyndetic listing or early scribal haplography of הַ...וְאֶת. OAV marks the supplied conjunction [and] transparently while OLV/ODV render the fourfold list cleanly. Overrides automated OSHB ‘woven stuff’ on מַסֵּכָה (H4541)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JDG-18-P2",
+      "is_poetry": false,
+      "analytical": "And they said to him, “Keep-silent! Put your hand upon your mouth and go with us, and be to us a father and a priest. [Is] it good [better] for you to be a priest to [the] house of one man, or for you to be a priest to a tribe and to a clan in Israel?”",
+      "literary": "They answered him, “Be silent! Lay your hand on your mouth, go with us, and serve us as father and priest. Which is better for you—to serve as priest for a single man’s house, or for a tribe and a clan in Israel?”",
+      "dynamic": "They told him, “Be quiet! Put your hand over your mouth and come with us to serve as our spiritual father and priest. Which is better for you—to be priest for a single man’s household, or to be priest for an entire tribe and clan in Israel?”",
+      "exegetical_note": "Blending intimidation with shameless ambition, the Danites silence the priest—Hiphil imperative הַחֲרֵשׁ (חָרַשׁ II H2790b, ‘keep silent / hush,’ distinct from חָרַשׁ I ‘plow’) + gesture שִׂים־יָדְךָ עַל־פִּיךָ (‘put your hand over your mouth’; compare Job 21:5; 29:9; 40:4; Prov 30:32)—and repeat Micah’s exact recruitment title וֶהְיֵה־לָנוּ לְאָב וּלְכֹהֵן (‘and be to us a father and a priest,’ compare 17:10), dangling promotion from a private domestic shrine to an entire tribe and clan (locked שֵׁבֶט H7626 + מִשְׁפָּחָה H4940; Swete LXX [B] φυλῆς καὶ οἴκου εἰς δῆμον Ἰσραήλ). Uses locked טוֹב (H2896, comparative force in הֲטוֹב ... אוֹ ‘is it better ... or’) and כֹּהֵן (H3548, 3×), overriding automated OSHB gloss ‘desire’ on conjunction אוֹ (H176, ‘or’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JDG-18-P2",
+      "is_poetry": false,
+      "analytical": "And [the] heart of the priest was-glad [became-good]; and he took the ephod, and the household-idols [teraphim], and the carved-image, and went into [the] midst of the people.",
+      "literary": "The priest’s heart was glad, so he took the ephod, the household idols, and the carved image, and went into the midst of the people.",
+      "dynamic": "The priest was delighted with the offer. He took the ephod, the household idols, and the carved idol, and fell in line right in the middle of the Danites.",
+      "exegetical_note": "Biting verbal irony echoes Micah’s boast at 17:13: whereas Micah declared ‘Now I know that Yahweh will do good [יֵיטִיב, יָטַב H3190] to me,’ here the exact same root describes the mercenary priest’s delight at betraying him (וַיִּיטַב לֵב הַכֹּהֵן, lit. ‘the heart of the priest became good’; Swete LXX [B] ἠγαθύνθη ἡ καρδία τοῦ ἱερέως). TEXTUAL NOTE: MT lists only three objects here—locked אֵפוֹד (H646), תְּרָפִים (H8655), and פֶּסֶל (H6459)—omitting מַסֵּכָה (‘cast metal image’), whereas Swete LXX (B) harmonizes with vv. 14, 17–18 by adding καὶ τὸ χωνευτόν (‘and the cast metal image’); primary tiers strictly follow MT. Stepping ‘into the midst of the people’ (בְּקֶרֶב הָעָם) places the priest safely inside the armed column."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JDG-18-P2",
+      "is_poetry": false,
+      "analytical": "Then they turned and departed, and they set the little-ones [children], and the livestock, and the heavy-baggage [valuables] before them.",
+      "literary": "Then they turned and set out, placing the little ones, the livestock, and the heavy goods in front of them.",
+      "dynamic": "Then they turned and resumed their march, placing their children, livestock, and valuable possessions at the front of the column.",
+      "exegetical_note": "Shrewd tactical formation: expecting pursuit from Micah behind them, the Danite warriors place their non-combatant families (הַטַּף, H2945, ‘little ones / dependents’), herds (הַמִּקְנֶה, H4735), and baggage (הַכְּבוּדָּה, H3520) at the head of the march (לִפְנֵיהֶם, ‘before them’) while the armed men form a rear guard. OSHB GLOSS TRAP OVERRIDE: automated OSHB glosses mislabel כְּבוּדָּה (H3520, feminine substantive from כָּבֵד ‘heavy/valuable’) as adjective ‘glorious,’ whereas here it specifically denotes ‘heavy baggage / valuable household goods’ (Swete LXX [B] τὸ βάρος, ‘the heavy load/baggage’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JDG-18-P2",
+      "is_poetry": false,
+      "analytical": "When they had gone-far from [the] house of Micah, the men who [were] in the houses that [were] beside [the] house of Micah were called-out [mustered], and they overtook [the] sons of Dan.",
+      "literary": "When they had gone some distance from Micah’s house, the men who lived in the houses near Micah’s house were rallied together and overtook the sons of Dan.",
+      "dynamic": "They had already put some distance between themselves and Micah’s house when Micah’s neighbors from the surrounding houses rallied together and caught up with the Danites.",
+      "exegetical_note": "Circumstantial Hiphil הִרְחִיקוּ (‘they had gone far/put distance,’ רָחַק H7368) sets the chase: Niphal נִזְעֲקוּ (זָעַק H2199, ‘were called out / mustered’ for emergency defense; compare 6:34–35) + Hiphil וַיַּדְבִּיקוּ (locked דָּבַק H1692, ‘cling/cleave,’ in Hiphil ‘overtook / caught up with’; compare Gen 31:23). Swete LXX (B) explicitly inserts Micah at the head of the pursuers before ‘the men in the houses with Micah’s house,’ smoothing MT’s abrupt introduction of Micah in v. 23."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JDG-18-P2",
+      "is_poetry": false,
+      "analytical": "And they called-out to [the] sons of Dan; and they turned their faces around and said to Micah, “What [is] to you, that you have mustered [a company]?”",
+      "literary": "As they shouted after the sons of Dan, the Danites turned around and said to Micah, “What is the matter with you, that you have gathered such a company?”",
+      "dynamic": "When the pursuers shouted after them, the Danites turned around and asked Micah, “What is wrong with you, coming after us with a crowd like this?”",
+      "exegetical_note": "Mocking feigned innocence: turning their faces back toward their pursuers (Hiphil וַיַּסֵּבּוּ פְּנֵיהֶם), the Danites address Micah directly with standard 2ms מַה־לְּךָ כִּי נִזְעָקְתָּ (‘What is to you, that you have mustered/called out an alarm?’—Niphal 2ms of זָעַק H2199, echoing v. 22). Swete LXX (B) omits the opening clause וַיִּקְרְאוּ אֶל־בְּנֵי־דָן (‘and they called out to the sons of Dan’) and renders נִזְעָקְתָּ as ἐβόησας (‘you shouted/cried out’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JDG-18-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “My gods [or: my god] that I made you have taken, and the priest, and you have gone-away! And what [is] left to me anymore? And how [is] this that you say to me, ‘What [is] to you [ms.]?’”",
+      "literary": "He replied, “You have taken away my gods that I made, along with the priest, and have gone off! What do I have left? How then can you ask me, ‘What is the matter with you?’”",
+      "dynamic": "Micah answered, “You stole the gods I made and carried off my priest, and you are just walking away! What do I have left? How dare you ask me, ‘What is wrong with you?’”",
+      "exegetical_note": "CONFIRMED OSHB Sp2fs MIS-TAG LOCK: Token #18 לָּךְ in the closing quoted question מַה־לָּךְ is strictly pausal 2ms (lāk at sof-pasuq, echoing the Danites’ own 2ms question מַה־לְּךָ to Micah in v. 23)—mistakenly tagged HR/Sp2fs by OSHB! Translated strictly masculine singular. DEVASTATING SATIRE ON IDOLATRY: Micah’s fronted cry אֶת־אֱלֹהַי אֲשֶׁר־עָשִׂיתִי לְקַחְתֶּם (‘My gods that I made you have taken!’—locked אֱלֹהִים H430, 3rd of 4× in ch. 18, + locked עָשָׂה H6213) exposes the tragicomic absurdity of handmade deities powerless to rescue themselves from thieves (anticipating Isa 44:9–20; 46:1–7). Notably, Swete LXX (B) blunts the theological offense of calling idols θεοί by translating אֱלֹהַי as τὸ γλυπτόν μου (‘my carved image’) and ends Τί κράζεις; (‘Why are you crying out?’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JDG-18-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Dan said to him, “Do not let your voice be heard with us, lest men bitter of soul [fierce-tempered] fall-upon you [pl.], and you gather-away [forfeit] your life [soul] and [the] life [soul] of your house!”",
+      "literary": "And the sons of Dan said to him, “Let your voice not be heard among us, lest fierce-tempered men fall upon you, and you forfeit your own life and the lives of your household!”",
+      "dynamic": "The Danites warned him, “Do not let us hear another word out of you, or some hot-tempered men here may attack you, and both you and your entire household will lose your lives!”",
+      "exegetical_note": "Chilling intimidation backed by raw numerical force: Hiphil jussive אַל־תַּשְׁמַע (locked שָׁמַע H8085, ‘do not make [your voice] heard’) warns against אֲנָשִׁים מָרֵי נֶפֶשׁ (‘men bitter of soul’—i.e., fierce, hot-tempered fighters; compare 2 Sam 17:8 of a bear robbed of cubs) falling upon (פָּגַע בְּ, H6293, ‘attack/strike down’; compare 8:21; 15:12) Micah’s band (2mp בָכֶם). The vivid closing weqatal וְאָסַפְתָּה נַפְשְׁךָ (אָסַף H622, lit. ‘and you gather away / bring to an end your life’; uses locked נֶפֶשׁ H5315 3× in this verse!) darkly shifts responsibility onto Micah himself (‘you will get yourself and your household killed’). Swete LXX (B) alters the final verb to 3mp προσθήσουσιν (‘they will add,’ reading root יָסַף for אָסַף)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JDG-18-P2",
+      "is_poetry": false,
+      "analytical": "So [the] sons of Dan went on their way; and Micah saw that they [were] stronger than he, so he turned and returned to his house.",
+      "literary": "So the sons of Dan continued on their way; and Micah, seeing that they were stronger than he, turned around and returned to his house.",
+      "dynamic": "Then the Danites went on their way. Realizing that they were far too strong for him, Micah turned around and went back home.",
+      "exegetical_note": "OSHB MORPH TRAP CATCH: Token #10 מִמֶּנּוּ (mimmennû) is homographic in Hebrew between 3ms (‘than he/him’) and 1cp (‘than us’), and OSHB mistakenly tags it HR/Sp1cp! Context and Swete LXX (B) (ὑπὲρ αὐτόν, ‘stronger than he’) confirm it is strictly 3ms (‘stronger than he’). With grim poetic justice, the thief who stole from his mother (17:2) and built a private shrine to guarantee Yahweh’s blessing (17:13) is overpowered by stronger thieves and walks home empty-handed—might makes right in a kingless Israel."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JDG-18-P3",
+      "is_poetry": false,
+      "analytical": "And they themselves took what Micah had made and the priest who had belonged to him, and they came upon Laish, upon a quiet and trusting [unsuspecting] people, and struck them with [the] edge [mouth] of [the] sword, and the city they burned with fire.",
+      "literary": "Taking what Micah had made and the priest who had belonged to him, they marched against Laish—a people quiet and unsuspecting—struck them down by the edge of the sword, and burned the city with fire.",
+      "dynamic": "Carrying off what Micah had made along with his priest, the Danites marched against Laish, a peaceful and unsuspecting people. They put the inhabitants to the sword and burned the city to the ground.",
+      "exegetical_note": "Scornful narrator restraint: rather than repeating Micah’s phrase ‘his gods’ (v. 24), the narrator dismisses the plundered cult objects simply as אֵת אֲשֶׁר־עָשָׂה מִיכָה (‘that which Micah had made,’ locked עָשָׂה H6213). Repeating the poignant phrase עַם שֹׁקֵט וּבֹטֵחַ (‘a quiet and unsuspecting people,’ compare v. 7) sharpens the moral horror of an unprovoked slaughter לְפִי־חָרֶב (‘with the mouth/edge of the sword,’ compare Josh 19:47) and conflagration (שָׂרְפוּ בָאֵשׁ). Swete LXX (B) aligns closely (rendering subject explicitly as οἱ υἱοὶ Δάν)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JDG-18-P3",
+      "is_poetry": false,
+      "analytical": "And there [was] no deliverer, for it [was] far from Sidon, and they had no dealings [word] with anyone [humankind]; and it [lay] in the valley that [belongs] to Beth-rehob. Then they rebuilt [built] the city and dwelt in it.",
+      "literary": "There was no one to rescue them, for the city was far from Sidon and they had no ties to anyone. It lay in the valley belonging to Beth-rehob. Then they rebuilt the city and settled in it.",
+      "dynamic": "There was no one to come to their rescue, because the city lay far from Sidon in the valley near Beth-rehob, and its people had no alliances with anyone else. Then the Danites rebuilt the city and settled there.",
+      "exegetical_note": "Stark pathos: וְאֵין מַצִּיל (‘and there was no deliverer/rescuer,’ Hiphil participle of נָצַל H5337; Swete LXX [B] οὐκ ἦν ὁ ῥυόμενος). Locates Laish in the lush upper Huleh Valley belonging to Beth-rehob (בֵּית־רְחוֹב, H1050; compare Num 13:21; 2 Sam 10:6; Swete LXX [B] τοῦ οἴκου Ῥαάβ). As in v. 7, MT and Swete LXX (B) (μετὰ ἀνθρώπου) read עִם־אָדָם (‘with anyone / humankind,’ locked דָּבָר H1697 + אָדָם H120), whereas Codex Alexandrinus (LXX-A) reads Συρίας (reflecting dalet/resh confusion with אֲרָם, Aram). Uses locked בָּנָה (H1129, ‘rebuilt/built’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JDG-18-P3",
+      "is_poetry": false,
+      "analytical": "And they called [the] name of the city Dan, after [the] name of Dan their father, who was born to Israel; however, Laish [was the] name of the city at first [formerly].",
+      "literary": "They named the city Dan, after the name of their ancestor Dan, who was born to Israel; however, the name of the city had formerly been Laish.",
+      "dynamic": "They renamed the city Dan after their ancestor Dan, who had been born to Israel, though the city had originally been called Laish.",
+      "exegetical_note": "Establishes the northernmost landmark of Israel (‘from Dan to Beer-sheba,’ 20:1; compare Josh 19:47, which spells the earlier name Leshem). Passive verb יוּלַּד (יָלַד H3205, ‘was born’ to Israel/Jacob, Gen 30:5–6) is tagged Pual Yiqtol (HVPi3ms) in OSHB because of its initial yod, though classical Hebrew grammar recognizes יוּלַּד here as a Qal passive / Pual perfect with plene shureq (Swete LXX [B] aorist passive ἐτέχθη). CLASSIC LXX TRANSLATION CURIOSITY: Swete LXX (B) misreads Hebrew adversative וְאוּלָם (‘however,’ H199) fused with לַיִשׁ (‘Laish’) as a single phantom place-name Οὐλαμάις (‘Oulamais’—exact counterpart to Οὐλαμλούζ for אוּלָם לוּז in Gen 28:19!)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JDG-18-P3",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Dan set-up for themselves the carved-image; and Jonathan son of Gershom, son of Manasseh—he and his sons were priests to [the] tribe of the Danite until [the] day of [the] captivity [exile] of the land.",
+      "literary": "So the sons of Dan set up the carved image for themselves; and Jonathan son of Gershom, son of Manasseh—he and his sons—served as priests for the Danite tribe until the day of the land’s exile.",
+      "dynamic": "The Danites set up the carved idol for themselves, and Jonathan—son of Gershom and grandson of Manasseh—along with his descendants served as priests for the tribe of Dan until the day the people of the land were carried into exile.",
+      "exegetical_note": "SOLE SPECIAL WLC MARKING IN JUDGES — SUSPENDED NUN IN מְנַשֶּׁה! At the climax of chs. 17–18, the narrator finally unveils the anonymous Levite’s identity: Jonathan (יְהוֹנָתָן, H3129, overriding OSHB ‘hath given’) son of Gershom (גֵּרְשֹׁם, H1647), son of Manasseh (מְנַשֶּׁה, H4519). In the Westminster Leningrad Codex (WLC), this word explicitly raises the letter nun above the line as a suspended letter inside מְנַשֶּׁה—one of only four suspended letters (otiyot teluyot) in the entire Masoretic Bible (alongside Ps 80:14; Job 38:13, 15). Because Gershom was the firstborn son of Moses (Exod 2:22; 18:3), the original consonantal text unambiguously read מֹשֶׁה (‘Moses’), a reading directly preserved by the Latin Vulgate (Moysi) and Codex Alexandrinus (LXX-A Μωυσῆ), whereas Swete LXX (Codex Vaticanus [B]) agrees with MT’s altered reading Μανασσή (‘Manasseh’). As b. Bava Batra 109b explains, ancient scribes inserted a raised nun above משה to soften Moses into Manasseh (recalling the idolatrous king Manasseh) in order to shield Moses’ honor from the scandal of his own grandson officiating over Dan’s idolatrous shrine—yet suspended the nun above the line so attentive readers could still recover ‘Moses.’ Primary tiers strictly follow MT ‘Manasseh.’ The closing notice עַד־יוֹם גְּלוֹת הָאָרֶץ (‘until the day of the exile/captivity of the land,’ Swete LXX [B] ἕως ἡμέρας ἀποικίας τῆς γῆς) points most naturally to the Assyrian deportation of northern Galilee and Dan under Tiglath-pileser III in 732 BCE (2 Kgs 15:29) or the fall of the northern kingdom in 722 BCE (2 Kgs 17:6). Overrides automated OSHB ‘Leb Qamay’ on Hiphil וַיָּקִימוּ (H6965, ‘set up’); uses locked פֶּסֶל (H6459), כֹּהֵן (H3548), שֵׁבֶט (H7626), and אֶרֶץ (H776)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "JDG-18-P3",
+      "is_poetry": false,
+      "analytical": "So they set [maintained] for themselves [the] carved-image of Micah which he had made, all [the] days of [the] being of [the] house of God in Shiloh.",
+      "literary": "So they maintained for themselves the carved image that Micah had made, throughout all the days that the house of God stood in Shiloh.",
+      "dynamic": "Thus they continued to worship the carved idol that Micah had made during the entire time that the house of God stood at Shiloh.",
+      "exegetical_note": "MAJOR SWETE LXX (B) VERSE-BOUNDARY SHIFT (18:31–19:1): Swete LXX (Codex Vaticanus [B]) appends the opening refrain of MT 19:1a (καὶ ἐγένετο ἐν ταῖς ἡμέραις ἐκείναις καὶ οὐκ ἦν βασιλεὺς ἐν Ἰσραήλ, ‘And it came to pass in those days that there was no king in Israel’) directly onto the end of 18:31, leaving Swete 19:1 to begin immediately with the Ephraimite Levite. Primary tiers strictly follow MT’s verse boundary without adding 19:1a. The closing contrast delivers a solemn theological indictment: Dan maintained Micah’s homemade carved image (פֶּסֶל מִיכָה אֲשֶׁר עָשָׂה, locked H6459 + H6213) throughout the entire period when the legitimate articular בֵּית־הָאֱלֹהִים (‘the house of God,’ locked H430, 4th of 4× in ch. 18—pointedly contrasting with Micah’s anarthrous בֵּית אֱלֹהִים in 17:5!) stood at Shiloh (Josh 18:1; 1 Sam 1–4; Ps 78:60)."
+    }
+  ]
+}

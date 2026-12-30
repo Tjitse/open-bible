@@ -1,0 +1,236 @@
+{
+  "book_code": "1SA",
+  "book_name": "1 Samuel",
+  "chapter": 13,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1SA-13-P1",
+      "title": "Saul’s Reign and the Philistine Threat at Michmash",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "1SA-13-P2",
+      "title": "Saul’s Unlawful Offering and Samuel’s Rebuke",
+      "start_verse": 8,
+      "end_verse": 14
+    },
+    {
+      "id": "1SA-13-P3",
+      "title": "Philistine Raiders and the Monopoly on Smiths",
+      "start_verse": 15,
+      "end_verse": 23
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1SA-13-P1",
+      "is_poetry": false,
+      "analytical": "A son of [one] year [was] Saul when he became-king, and two years he reigned over Israel.",
+      "literary": "Saul was a year old when he began to reign, and he reigned two years over Israel.",
+      "dynamic": "Saul was one year old when he became king, and he ruled over Israel for two years.",
+      "exegetical_note": "WLC paragraph start (1st of 4 in ch. 13: vv. 1, 13, 15, 19). CHAPTER 13 AUDIT & VERIFIED QUMRAN BOUNDS: 23 verses (all prose), 355 WLC tokens, strictly 6× H3068 (יְהוָה: vv. 12, 13 [2×], 14 [3×]; YHWH in OAV, Yahweh in OLV/ODV), 1× H430 (אֱלֹהִים at v. 13), 2 Masoretic Ketiv/Qere verses totaling 2 pairs (vv. 8, 19), and 22/23 Swete LXX (Codex Vaticanus [B]) aligned (sole omission: v. 1). STRICT DSS BOUNDS: No Qumran manuscript (1Q7, 4Q51, 4Q52, or 4Q53) is extant anywhere in 1 Samuel 13; in particular, 4QSamᵃ (4Q51) is completely lacunose here. FAMOUS REGNAL FORMULA CRUX: MT reads literally בֶּן־שָׁנָה שָׁאוּל בְּמָלְכוֹ וּשְׁתֵּי שָׁנִים מָלַךְ עַל־יִשְׂרָאֵל (‘a son of a year [was] Saul when he became king, and two years he reigned over Israel’), displaying the standard Deuteronomistic accession formula (cf. 2 Sam 2:10; 5:4) with an evidently damaged numeral before שָׁנָה (missing a tens-digit, such as thirty or forty, given that Jonathan is already a grown warrior in vv. 2–3) and a terse ‘two years’ duration (either likewise missing a tens-digit—cf. Acts 13:21 and Josephus, Ant. 6.378, attributing a 40-year reign—or marking two years elapsed before the Michmash crisis). Primary tiers translate MT transparently without inventing unattested numbers; Swete LXX (Codex Vaticanus [B]) omits 13:1 entirely, leaping directly into v. 2. Overrides automated OSHB ‘forasmuch as’ on עַל (H5921)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1SA-13-P1",
+      "is_poetry": false,
+      "analytical": "And Saul chose for himself three thousand from Israel; and there were with Saul two-thousand in Michmash and in [the] hill-country of Bethel, and a thousand were with Jonathan in Gibeah of Benjamin; and [the] rest of the people he sent-away, each-man to his tents.",
+      "literary": "Saul chose three thousand men from Israel: two thousand were with Saul in Michmash and in the hill country of Bethel, and a thousand were with Jonathan in Gibeah of Benjamin. The rest of the people he dismissed, every man to his own tent.",
+      "dynamic": "Saul selected three thousand men from Israel to form a standing force. Two thousand stayed with him at Michmash and in the hill country of Bethel, while one thousand served under Jonathan at Gibeah in Benjamin. Saul sent the rest of the troops back to their homes.",
+      "exegetical_note": "Establishes Israel’s earliest standing royal guard (שְׁלֹשֶׁת אֲלָפִים ‘three thousand,’ literally three thousand/units without explicit אִישׁ ‘men,’ which Swete LXX [B] supplies as τρεῖς χιλιάδας ἀνδρῶν). Geographic triangle centers on the Benjaminites’ central ridge: Michmash (מִכְמָשׂ H4363, modern Mukhmas), the hill country of Bethel (הַר בֵּית־אֵל H1008), and Gibeah of Benjamin (גִּבְעַת בִּנְיָמִין H1390, Saul’s home capital, modern Tell el-Ful). Hebrew אִישׁ לְאֹהָלָיו (‘each man to his tents,’ plural אֹהָלִים H168) is the traditional Israelite demobilization idiom meaning ‘each to his own home’ (cf. Judg 7:8; 1 Sam 4:10; 2 Sam 20:1)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1SA-13-P1",
+      "is_poetry": false,
+      "analytical": "And Jonathan struck the garrison [prefect] of [the] Philistines which [was] in Geba, and [the] Philistines heard. And Saul blew on the ram’s-horn [shofar] throughout all the land, saying, “Let the Hebrews hear!”",
+      "literary": "Jonathan struck down the Philistine garrison stationed at Geba, and the Philistines heard of it. Then Saul sounded the ram’s horn throughout all the land, saying, “Let the Hebrews hear!”",
+      "dynamic": "Jonathan attacked the Philistine outpost at Geba, and word quickly reached the Philistines. Saul then had the ram’s horn sounded across the entire land, declaring, “Let the Hebrews hear!”",
+      "exegetical_note": "Hebrew נְצִיב (H5333, from נָצַב ‘stand/station’) can denote either a military ‘garrison/outpost,’ a resident ‘prefect/governor,’ or a commemorative ‘pillar’ asserting Philistine hegemony in Geba (גֶּבַע H1387, immediately south of the Michmash pass, modern Jaba; Swete LXX [B] transliterates τὸν Νασεὶβ and translates בְּגֶבַע as ἐν τῷ βουνῷ ‘on the hill’). Locked שׁוֹפָר (H7782, ‘ram’s horn’) sounds the national muster alarm. TEXTUAL VARIANT: MT’s rallying cry יִשְׁמְעוּ הָעִבְרִים (‘Let the Hebrews hear!’—Qal jussive 3mp, using the ethnonym עִבְרִים ‘Hebrews’ H5680 commonly employed in Philistine-conflict contexts in 1 Sam 4, 13–14) contrasts strikingly with Swete LXX (B) Ἠθετήκασιν οἱ δοῦλοι (‘The slaves have revolted!’—reflecting a Hebrew Vorlage reading פָּשְׁעוּ הָעֲבָדִים, spoken by the Philistines rather than Saul)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1SA-13-P1",
+      "is_poetry": false,
+      "analytical": "And all Israel heard, saying, “Saul has struck the garrison of [the] Philistines, and also Israel has become-odious [lit. has stunk] among the Philistines.” And the people were summoned after Saul to Gilgal.",
+      "literary": "All Israel heard the report: “Saul has struck down the Philistine garrison, and Israel has now become a stench to the Philistines.” So the people were summoned to join Saul at Gilgal.",
+      "dynamic": "Word spread throughout Israel that Saul had struck the Philistine outpost and that Israel had made itself detestable to the Philistines. So the troops were called out to rally behind Saul at Gilgal.",
+      "exegetical_note": "Credit for Jonathan’s bold raid is attributed publicly to King Saul as commander-in-chief. Vivid Niphal verb נִבְאַשׁ (בָּאַשׁ H887, literally ‘has come to stink / become foul-smelling,’ cf. Gen 34:30; Exod 5:21; 2 Sam 10:6) expresses irreparable political hostility—Israel has crossed the point of no return with its Philistine overlords (Swete LXX [B] softens to ᾐσχύνθησαν ‘were put to shame’). Niphal wayyiqtol וַיִּצָּעֲקוּ (צָעַק H6817, ‘were called out / mustered by war-cry,’ cf. Judg 7:23–24) brings the levy down to the Jordan-valley shrine of הַגִּלְגָּל (Gilgal, H1537, fulfilling Samuel’s earlier directive in 10:8)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1SA-13-P1",
+      "is_poetry": false,
+      "analytical": "And [the] Philistines assembled to fight with Israel: thirty thousand chariotry and six thousand horsemen, and people like the sand which [is] upon [the] shore [lit. lip] of the sea for multitude. And they came-up and encamped in Michmash, east of Beth-aven.",
+      "literary": "The Philistines mustered to fight against Israel with thirty thousand chariots, six thousand horsemen, and troops as numerous as the sand on the seashore. They marched up and encamped at Michmash, east of Beth-aven.",
+      "dynamic": "The Philistines assembled a massive force to fight Israel: thirty thousand chariots, six thousand horsemen, and foot soldiers as countless as grains of sand along the seashore. They marched up and set up camp at Michmash, east of Beth-aven.",
+      "exegetical_note": "Overrides automated OSHB gloss traps on לְהִלָּחֵם (לָחַם H3898, ‘to fight,’ NOT ‘use as food; eat’) and עַל (H5921, ‘upon/on,’ NOT ‘forasmuch as’). Collective singular רֶכֶב (H7393, ‘chariotry/chariots’) and פָּרָשִׁים (H6571, ‘horsemen / chariot-teams’) convey overwhelming military superiority. TEXTUAL NOTE: Both MT and Swete LXX (B) read ‘thirty thousand’ chariots (שְׁלֹשִׁים אֶלֶף / τριάκοντα χιλιάδες), though Peshitta and Lucianic Greek preserve ‘three thousand’ (שְׁלֹשֶׁת אֲלָפִים), likely an early scribal corruption in the tens-form (compare 3,000 Israelite soldiers in v. 2). Note also MT קִדְמַת בֵּית אָוֶן (‘east of Beth-aven,’ H1007, near Ai/Bethel) versus Swete LXX (B) ἐξ ἐναντίας Βαιθωρὼν κατὰ νώτου (‘opposite Beth-horon from the rear’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1SA-13-P1",
+      "is_poetry": false,
+      "analytical": "And [the] men [sg. collective] of Israel saw that it was straitened for them, for the people were hard-pressed; and the people hid themselves in the caves and in the thickets [rock-holes] and in the crags and in the vaults [underground-chambers] and in the cisterns.",
+      "literary": "When the men of Israel saw that they were in dire straits—for the troops were hard-pressed—the people hid themselves in caves, in thickets, among crags, in underground chambers, and in cisterns.",
+      "dynamic": "When the Israelite men realized the desperate danger they faced—for their forces were hard-pressed—they went into hiding in caves, thickets, rocky crevices, underground vaults, and pits.",
+      "exegetical_note": "Overrides automated OSHB homograph gloss (‘pebble; flint’) on צַר (verb צָרַר II / adjective צַר H6862, impersonal idiom צַר־לוֹ ‘it was narrow/distressing for him [collective Israel]’). Niphal נִגַּשׂ (נָגַשׂ H5065, ‘was hard-pressed/harried’) explains the panic-driven fivefold catalog of hiding places: מְעָרוֹת (‘caves,’ H4631), חֲוָחִים (H2337, ‘thickets/brambles’ or rocky ‘fissures/clefts,’ Swete LXX [B] μάνδραις ‘sheepfolds’), סְלָעִים (‘crags/cliffs,’ H5553), צְרִחִים (H6877, ‘underground chambers/vaults’ or rock-cut tombs, cf. Judg 9:46, 49; Swete βόθροις ‘trenches/pits’), and בֹּרוֹת (‘cisterns/pits,’ H953). Collective singular אִישׁ יִשְׂרָאֵל takes plural verb רָאוּ (‘saw’) yet singular suffix לוֹ (‘for them/it’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1SA-13-P1",
+      "is_poetry": false,
+      "analytical": "And [some] Hebrews crossed over the Jordan [to the] land of Gad and Gilead; and Saul—still he [was] in Gilgal, and all the people trembled behind him.",
+      "literary": "Some of the Hebrews even crossed the Jordan into the land of Gad and Gilead. As for Saul, he remained at Gilgal, and all the people followed him trembling.",
+      "dynamic": "Some Hebrews even fled across the Jordan River into the territory of Gad and Gilead. Meanwhile, Saul stayed at Gilgal, and every soldier remaining with him was shaking with fear.",
+      "exegetical_note": "Memorable Hebrew paronomasia opens the verse: וְעִבְרִים עָבְרוּ (‘and Hebrews crossed over,’ uniting gentilic עִבְרִי H5680 with verbal root עָבַר H5674 ‘cross over’; Swete LXX [B] flattens the proper noun into participle οἱ διαβαίνοντες ‘those crossing over’). The Transjordanian territory of Gad and Gilead offered refuge east of the Philistine reach. Closing clause וְכָל־הָעָם חָרְדוּ אַחֲרָיו (חָרַד H2729, ‘trembled/quaked behind him,’ pregnant construction meaning ‘followed him in terror’ or ‘deserted trembling from after him’; Swete ἐξέστη ὀπίσω αὐτοῦ) sets the tense psychological stage for Saul’s crisis of patience at Gilgal."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1SA-13-P2",
+      "is_poetry": false,
+      "analytical": "And he waited seven days according-to the appointed-time which Samuel [had set], and Samuel did not come to Gilgal; and the people began-to-scatter from upon him.",
+      "literary": "He waited seven days, according to the appointed time set by Samuel, yet Samuel did not arrive at Gilgal, and the troops were scattering away from him.",
+      "dynamic": "Saul waited seven days, the timeframe Samuel had appointed, yet Samuel still did not arrive at Gilgal, and Saul’s men began slipping away from him.",
+      "exegetical_note": "MASORETIC KETIV/QERE (#1 of 2 in ch. 13): Opening verb transmits Ketiv וייחל (defective/variant Piel or Qal spelling of יָחַל H3176) vs. Qere וַיּוֹחֶל (Hiphil wayyiqtol ‘and he waited’). Primary tiers strictly follow the Masoretic Qere. Elliptical relative clause לַמּוֹעֵד אֲשֶׁר שְׁמוּאֵל (‘to the appointed time [H4150] which Samuel [had fixed],’ recalling 10:8 ‘seven days you shall wait until I come to you’) omits the verb in MT; Swete LXX (B) supplies ὡς εἶπεν Σαμουήλ (‘as Samuel had said’). Note also intransitive Hiphil וַיָּפֶץ (פּוּץ H6327, ‘scattered/dispersed,’ overriding OSHB noun gloss ‘scatterer’) and prep. מֵעָלָיו (‘from upon/away from him,’ overriding OSHB ‘forasmuch as’ on עַל H5921)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1SA-13-P2",
+      "is_poetry": false,
+      "analytical": "And Saul said, “Bring-near to me the burnt-offering and the peace-offerings.” And he offered-up the burnt-offering.",
+      "literary": "So Saul said, “Bring the burnt offering and the peace offerings to me.” And he offered up the burnt offering.",
+      "dynamic": "So Saul gave the order, “Bring me the burnt offering and the fellowship offerings.” Then he offered the burnt offering himself.",
+      "exegetical_note": "Obeys locked Pentateuchal cultic terminology: הָעֹלָה (‘the burnt offering,’ H5930, wholly consumed on the altar) and הַשְּׁלָמִים (‘the peace offerings’ in OAV/OLV, ‘fellowship offerings’ in ODV, H8002), directly echoing Samuel’s explicit instruction at 10:8 (‘to offer burnt offerings and to sacrifice peace offerings’). Hiphil wayyiqtol וַיַּעַל (עָלָה H5927, ‘caused to go up / offered up’) indicates that Saul proceeded with the pre-battle sacrifice without waiting for Samuel’s prophetic authorization—completing the burnt offering before the peace offerings could follow. Swete LXX (B) expands Saul’s command to Προσαγάγετε ὅπως ποιήσω ὁλοκαύτωσιν καὶ εἰρηνικάς (‘Bring [them] so that I may offer a burnt offering and peace offerings’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1SA-13-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, as-soon-as he finished offering-up the burnt-offering, and behold, Samuel came; and Saul went-out to meet him to bless [greet] him.",
+      "literary": "No sooner had he finished offering the burnt offering than Samuel arrived; and Saul went out to meet him and greet him.",
+      "dynamic": "Just as Saul finished presenting the burnt offering, Samuel arrived. Saul walked out to meet him and offer his greeting.",
+      "exegetical_note": "Dramatic narrative timing marked by וַיְהִי כְּכַלֹּתוֹ ... וְהִנֵּה (‘and it happened, at his finishing… and behold!’—vividly staging Samuel’s entrance at the exact moment Saul’s impatience failed the test). Piel infinitive construct לְבָרֲכוֹ (בָּרַךְ H1288, literally ‘to bless him’) carries its well-established courtesy sense of offering a respectful greeting (‘welcome / wish peace upon,’ cf. 1 Sam 15:13; 25:14; 2 Kgs 4:29; Swete LXX [B] εὐλογῆσαι αὐτόν)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1SA-13-P2",
+      "is_poetry": false,
+      "analytical": "And Samuel said, “What have you done?” And Saul said, “Because I saw that the people were-scattering from upon me, and you had not come at [the] appointed-time of the days, and [the] Philistines [were] assembling [at] Michmash,",
+      "literary": "Samuel asked, “What have you done?” Saul replied, “When I saw that the troops were scattering from me, that you had not arrived within the appointed days, and that the Philistines were gathering at Michmash,",
+      "dynamic": "Samuel demanded, “What have you done?” Saul answered, “I saw my troops drifting away from me, you had not come within the appointed days, and the Philistines were massing at Michmash.",
+      "exegetical_note": "Samuel’s stark indictment מֶה עָשִׂיתָ (‘What have you done?’) echoes Yahweh’s classic covenant interrogation of Eve (Gen 3:13) and Cain (Gen 4:10). Saul answers with a three-part self-exculpation built on fear, blame-shifting (emphatic pronoun וְאַתָּה ‘and you,’ overriding OSHB archaic ‘thou’ on H859), and military pragmatism: (1) Qal נָפַץ (H5310, ‘scattered,’ paired with Hiphil וַיָּפֶץ in v. 8; overriding OSHB ‘forasmuch as’ on עַל H5921); (2) לְמוֹעֵד הַיָּמִים (‘at the appointed time of the days,’ H4150; Swete LXX [B] expands ὡς διετάξω ἐν τῷ μαρτυρίῳ τῶν ἡμερῶν ‘as you appointed at the testimony of the days’); and (3) Niphal participle נֶאֱסָפִים (‘were assembling’ at Michmash, without explicit preposition בְּ in MT)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1SA-13-P2",
+      "is_poetry": false,
+      "analytical": "so I said, ‘Now [the] Philistines will come-down to me [at] Gilgal, and [the] face of YHWH I have not entreated’; so I forced-myself and offered-up the burnt-offering.”",
+      "literary": "I thought, ‘Now the Philistines will come down against me at Gilgal, and I have not yet sought the favor of Yahweh.’ So I forced myself and offered the burnt offering.”",
+      "dynamic": "I told myself, ‘Any moment now the Philistines will sweep down on me here at Gilgal, and I have not yet sought Yahweh’s favor.’ So I compelled myself to go ahead and offer the burnt offering.”",
+      "exegetical_note": "Contains H3068 #1 of 6 in ch. 13 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Idiomatic Piel חִלִּיתִי with פְּנֵי יְהוָה (חָלָה II H2470, literally ‘soften/entreat the face of YHWH’ = ‘seek divine favor’ before battle, cf. Exod 32:11; 1 Kgs 13:6; Zech 7:2; Swete LXX [B] τοῦ προσώπου τοῦ κυρίου οὐκ ἐδεήθην). Hithpael wayyiqtol וָאֶתְאַפַּק (אָפַק H662, ‘I constrained/forced myself,’ Swete ἐνεκρατευσάμην—used elsewhere of Joseph restraining his tears in Gen 43:31; 45:1) reveals Saul framing disobedience as reluctant necessity—treating sacrifice as a protective ritual rather than covenantal obedience to Yahweh’s prophetic word."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1SA-13-P2",
+      "is_poetry": false,
+      "analytical": "And Samuel said to Saul, “You have acted-foolishly; you have not kept [the] command of YHWH your God which he commanded you; for now YHWH would have established your kingdom over Israel until forever.",
+      "literary": "Then Samuel said to Saul, “You have acted foolishly! You have not kept the command of Yahweh your God that he gave you. Otherwise, Yahweh would have made your kingdom firm over Israel forever.",
+      "dynamic": "Samuel said to Saul, “You have acted foolishly! You failed to obey the command that Yahweh your God gave you. If you had kept it, Yahweh would have made your dynasty secure over Israel forever.",
+      "exegetical_note": "WLC paragraph start (2nd of 4 in ch. 13). Contains 2× H3068 (#2–3 of 6) and the SOLE occurrence of H430 (אֱלֹהִים, ‘your God’) in ch. 13. MORPHOLOGICAL TRAP OVERRIDE: Pausal suffix on צִוָּךְ (‘he commanded you,’ Piel qatal of צָוָה H6680) is mis-tagged Sp2fs in OSHB (HVpp3ms/Sp2fs), but is unequivocally pausal 2ms addressed to King Saul! Niphal qatal נִסְכָּלְתָּ (סָכַל H5528, ‘you have acted foolishly,’ matching 2 Sam 24:10; 2 Chr 16:9) diagnoses religious pragmatism that overrides God’s word as covenant folly. Conditional-contrary-to-fact clause כִּי עַתָּה הֵכִין יְהוָה (‘for now Yahweh would have established [your kingdom],’ cf. Num 22:29; Job 3:13) contrasts with וְעַתָּה (‘but now’) in v. 14; preposition אֶל here functions as עַל (‘over Israel,’ cf. Swete LXX [B] ἐπὶ Ἰσραήλ). Note Swete LXX (B) reads τὴν ἐντολήν μου ἣν ἐνετείλατό σοι Κύριος (‘my command which the Lord commanded you’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1SA-13-P2",
+      "is_poetry": false,
+      "analytical": "And now your kingdom will not stand; YHWH has sought for himself a man according-to his heart, and YHWH has appointed [commanded] him as ruler [prince] over his people, because you have not kept that which YHWH commanded you.”",
+      "literary": "But now your kingdom will not endure. Yahweh has sought out for himself a man aligned with his own heart, and Yahweh has named him ruler over his people, because you failed to keep the command Yahweh gave you.”",
+      "dynamic": "Now, however, your royal line will not endure. Yahweh has already sought out a man whose heart matches his own, and Yahweh has chosen him to lead his people as ruler, because you failed to obey the command Yahweh gave you.”",
+      "exegetical_note": "Contains 3× H3068 (#4–6 of 6 in ch. 13, completing the chapter’s 6 occurrences). Overrides automated OSHB gloss traps on תָקוּם (קוּם H6965, ‘stand/endure,’ NOT ‘Leb Qamay’) and עַל (H5921, ‘over,’ NOT ‘forasmuch as’). PROGRAMMATIC ROYAL CRUX: Piel qatal בִּקֵּשׁ יְהוָה לוֹ אִישׁ כִּלְבָבוֹ (‘Yahweh has sought out for himself a man according to his own heart,’ anticipatory prophetic perfects rendered as futures ζητήσει / ἐντελεῖται in Swete LXX [B]) means both a man of Yahweh’s sovereign choice/purpose (כְּלֵב = ‘in accordance with one’s will/mind,’ cf. 1 Sam 14:7; Jer 3:15) and one whose disposition aligns with obedience to Yahweh’s command—foreshadowing David (cf. 16:7; Acts 13:22). Obeys locked H5057 נָגִיד (‘ruler [prince]’ in OAV, ‘ruler’ in OLV/ODV, distinct from מֶלֶךְ ‘king’), emphasizing that Israel’s monarch remains a vice-regent appointed under Yahweh’s authority."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1SA-13-P3",
+      "is_poetry": false,
+      "analytical": "And Samuel arose and went-up from Gilgal [to] Gibeah of Benjamin; and Saul mustered the people who were found with him, about six hundred men.",
+      "literary": "Then Samuel arose and went up from Gilgal to Gibeah of Benjamin. And Saul mustered the troops who remained with him, about six hundred men.",
+      "dynamic": "Then Samuel got up and left Gilgal for Gibeah in Benjamin. Saul counted the troops who were still with him—only about six hundred men.",
+      "exegetical_note": "WLC paragraph start (3rd of 4 in ch. 13). MAJOR TEXTUAL DIVERGENCE (MT HOMOIOTELEUTON VS. SWETE LXX [B]): MT moves abruptly from Samuel going up from Gilgal to Gibeah of Benjamin straight to Saul mustering 600 men—leaving it unclear how Saul also reached Gibeah (and why Samuel would go to Saul’s own capital!). Swete LXX (B) preserves a longer connecting clause apparently lost in MT by eye-skip (homoioteleuton between two occurrences of ‘from Gilgal’ / ‘Gibeah of Benjamin’): ‘And Samuel rose and departed from Gilgal on his way, and the rest of the people went up after Saul to meet the fighting men; when they came from Gilgal to Gibeah of Benjamin, Saul mustered the people found with him, about six hundred men.’ Primary tiers follow MT faithfully while documenting the Swete LXX (B) reconstruction. Overrides OSHB ‘Leb Qamay’ on וַיָּקָם (H6965). Saul’s original 3,000-man force (v. 2) has dwindled to 600."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1SA-13-P3",
+      "is_poetry": false,
+      "analytical": "And Saul and Jonathan his son and the people who were found with them [were] staying in Geba of Benjamin; and [the] Philistines had encamped in Michmash.",
+      "literary": "Saul, his son Jonathan, and the troops who were with them were staying in Geba of Benjamin, while the Philistines were encamped at Michmash.",
+      "dynamic": "Saul, his son Jonathan, and the men remaining with them stayed at Geba in Benjamin, while the Philistines camped across the pass at Michmash.",
+      "exegetical_note": "Positions the two opposing camps directly across the steep Wadi Suweinit ravine: Saul and Jonathan hold Geba of Benjamin (בְּגֶבַע בִּנְיָמִן H1387—note Geba and Gibeah are often interchanged in MT/LXX across chs. 13–14, with Swete LXX [B] reading Γαβεὲ Βενιαμείν and adding καὶ ἔκλαιον ‘and they were weeping’), facing the Philistine main camp at Michmash (מִכְמָשׂ H4363) immediately to the north."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1SA-13-P3",
+      "is_poetry": false,
+      "analytical": "And the raiding-party [lit. destroyer] went-out from [the] camp of [the] Philistines [in] three companies [lit. heads]: the one company turned toward [the] road of Ophrah, toward [the] land of Shual;",
+      "literary": "Then raiders went out from the Philistine camp in three columns: one column turned along the road to Ophrah, toward the land of Shual;",
+      "dynamic": "Raiding parties marched out from the Philistine camp in three detachments. One detachment headed down the road to Ophrah, toward the district of Shual;",
+      "exegetical_note": "Substantive Hiphil participle הַמַּשְׁחִית (שָׁחַת H7843, literally ‘the destroyer’ = ‘raiding/foraging party,’ Swete LXX [B] διαφθείρων) deploys in שְׁלֹשָׁה רָאשִׁים (‘three companies/columns,’ literally ‘heads,’ overriding automated OSHB ‘Rôsh’ on H7218; standard Israelite/ANE three-pronged tactical division, cf. Judg 7:16; 9:43; 1 Sam 11:11). The first column sweeps north/northeast toward Ophrah (עָפְרָה H6084, modern et-Tayibeh in northern Benjamin) and the land of Shual (אֶרֶץ שׁוּעָל H7777, literally ‘land of the fox/jackal’). Frequentative yiqtol יִפְנֶה (‘would turn / headed’) portrays ongoing raids devastating Israelite crops."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1SA-13-P3",
+      "is_poetry": false,
+      "analytical": "and the [second] one company turned [the] road of Beth-horon, and the [third] one company turned [the] road of the border that looks-down over [the] Valley of Zeboim toward the wilderness.",
+      "literary": "another column turned toward the road to Beth-horon; and the third column turned along the border road overlooking the Valley of Zeboim toward the wilderness.",
+      "dynamic": "the second detachment marched along the road to Beth-horon; and the third headed down the border road overlooking the Valley of Zeboim toward the wilderness.",
+      "exegetical_note": "Completes the three-directional Philistine pincer radiating from Michmash: west along the strategic Beth-horon descent (בֵּית חֹרוֹן H1032, leading to the Aijalon Valley and Philistine plain), and east along the ridge/border road (הַגְּבוּל H1366; Swete LXX [B] reads ὁδὸν Γαβεέ ‘road of Geba’) overlooking the Valley of Zeboim (גֵּי הַצְּבֹעִים H6650, literally ‘Valley of the Hyenas,’ modern Wadi Abu Dabaa) down into the Judean wilderness (directional-he הַמִּדְבָּרָה) toward the Jordan Rift. Overrides OSHB ‘Rôsh’ on רֹאשׁ (H7218) and ‘forasmuch as’ on עַל (H5921)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1SA-13-P3",
+      "is_poetry": false,
+      "analytical": "Now a smith could not be found in all [the] land of Israel, for [the] Philistines had said, “Lest the Hebrews make sword or spear!”",
+      "literary": "Now no blacksmith could be found anywhere in the land of Israel, for the Philistines had said, “Otherwise the Hebrews will make swords or spears.”",
+      "dynamic": "At that time, not a single blacksmith could be found anywhere in Israel, because the Philistines had decided, “We must not let the Hebrews forge swords or spears.”",
+      "exegetical_note": "WLC paragraph start (4th of 4 in ch. 13), opening a crucial historical parenthetical (vv. 19–22) documenting the Philistines’ Iron Age I technological monopoly over metallurgy. MASORETIC KETIV/QERE (#2 of 2 in ch. 13): Verb transmits Ketiv אמר (3ms singular) vs. Qere אָמְרוּ (3cp plural ‘for the Philistines said,’ matching Swete LXX [B] εἶπον οἱ ἀλλόφυλοι). Primary tiers strictly follow the Masoretic Qere. Noun חָרָשׁ (H2796, ‘artisan/metalworker/smith’; Swete explicitly specifies τέκτων σιδήρου ‘ironworker/blacksmith’) paired with Niphal imperfect לֹא יִמָּצֵא (‘was not to be found’) explains Israel’s severe disarmament in v. 22."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1SA-13-P3",
+      "is_poetry": false,
+      "analytical": "And all Israel used-to-go-down [to] the Philistines to sharpen each-man his plowshare and his mattock [hoe] and his axe and his sickle [or: plowpoint].",
+      "literary": "So all the Israelites had to go down to the Philistines to sharpen each man his plowshare, his mattock, his axe, or his sickle.",
+      "dynamic": "Consequently, every Israelite had to travel down to the Philistines just to have his plowshare, mattock, axe, or sickle sharpened.",
+      "exegetical_note": "Catalogs four essential iron agricultural tools whose maintenance kept Israelite hill-country farmers economically dependent on lowland Philistine workshops (verb לִלְטוֹשׁ ‘to hammer/sharpen,’ H3913): מַחֲרַשְׁתּוֹ (H4282, ‘plowshare,’ from חָרַשׁ ‘plow’), אֵתוֹ (H855, ‘mattock/hoe/colter,’ cf. Isa 2:4), קַרְדֻּמּוֹ (H7134, ‘axe’), and מַחֲרֵשָׁתוֹ (H4281, a distinct vocalization from the first tool—possibly a different cutting implement or ‘sickle,’ reflected in Swete LXX [B] δρέπανον ‘sickle,’ alongside θέριστρον ‘reaping-hook,’ σκεῦος ‘tool,’ and ἀξίνη ‘axe’). Note idiomatic adverbial accusative of direction הַפְּלִשְׁתִּים (‘[to] the Philistines’; Swete supplies εἰς γῆν ἀλλοφύλων ‘into the land of the Philistines’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1SA-13-P3",
+      "is_poetry": false,
+      "analytical": "And the charge [sharpening-fee] was a pim [two-thirds of a shekel] for the plowshares and for the mattocks, and for [the] three-pronged pitchfork [lit. third-part/three-tined fork] and for the axes, and for setting the ox-goad.",
+      "literary": "The charge was a pim for the plowshares and for the mattocks, and a third of a shekel for sharpening the axes and for setting the ox-goads.",
+      "dynamic": "The Philistines charged two-thirds of a shekel of silver to sharpen plowshares and mattocks, and one-third of a shekel to sharpen axes or reset an ox-goad.",
+      "exegetical_note": "FAMOUS ARCHAEOLOGICAL & LEXICAL CRUX: Hapax legomena הַפְּצִירָה (‘bluntness / sharpening-fee,’ H6477) and פִים (pim, H6310—historically misread as ‘a file’ before 20th-century excavations in Palestine uncovered stone weights explicitly inscribed פים, weighing roughly 7.6–7.8 grams, i.e., two-thirds of a silver shekel!). Because the term had already become obsolete by the Hellenistic period, Swete LXX (B) guessed radically (καὶ ἦν ὁ τρυγητὸς ἕτοιμος τοῦ θερίζειν· τὰ δὲ σκεύη ἦν τρεῖς σίκλοι εἰς τὸν ὀδόντα ‘and the vintage was ready for harvesting, and the tools were three shekels for a tooth’). Likewise, וְלִשְׁלֹשׁ קִלְּשׁוֹן (H7969 + hapax H7053) can be read either as ‘for a three-pronged fork/pitchfork’ (OAV; bundled with axes and setting the ox-goad הַדָּרְבָן H1861) or as ‘a third [of a shekel] for sharpening’ (repointing קִלְּשׁוֹן as a verb/noun parallel to פִים; adopted in OLV and ODV for consistent rate structure while OAV retains the traditional ‘three-pronged pitchfork’ rendering)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1SA-13-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass on [the] day of battle that neither sword nor spear was found in [the] hand of any of the people who [were] with Saul and with Jonathan; yet it was found for Saul and for Jonathan his son.",
+      "literary": "So on the day of the battle, not a sword or spear could be found in the hand of any of the troops with Saul and Jonathan; only Saul and his son Jonathan had them.",
+      "dynamic": "So when the day of battle arrived, not a single soldier with Saul and Jonathan had a sword or spear—only Saul and his son Jonathan possessed them.",
+      "exegetical_note": "Climaxes the Iron Age disarmament excursus (vv. 19–22), highlighting Israel’s extreme vulnerability entering the Battle of Michmash in ch. 14—leaving only slings, clubs, bows, and farm implements for the 600 men, while iron/bronze sword (חֶרֶב H2719) and spear (חֲנִית H2595) belonged solely to Saul and Jonathan. Unusual construct-form מִלְחֶמֶת without a following genitive in MT (‘day of battle’) corresponds to Swete LXX (B) ἐν ταῖς ἡμέραις τοῦ πολέμου Μαχεμάς (‘in the days of the battle of Michmash’—suggesting מִלְחֶמֶת מִכְמָשׂ may have stood in the Greek Vorlage). Singular feminine verb וַתִּמָּצֵא (‘and it was found’) refers collectively to weaponry (‘sword and spear’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1SA-13-P3",
+      "is_poetry": false,
+      "analytical": "And [the] garrison [outpost] of [the] Philistines went-out to [the] pass of Michmash.",
+      "literary": "Now a Philistine garrison marched out to the pass of Michmash.",
+      "dynamic": "Meanwhile, a Philistine forward detachment moved out to occupy the pass at Michmash.",
+      "exegetical_note": "Transitional verse bridging ch. 13 directly into Jonathan’s daring cliffside assault in ch. 14. Noun מַצַּב (H4673, ‘stationed post / garrison,’ cognate with נְצִיב in vv. 3–4; Swete LXX [B] ὑπόστασις) advances from the main Michmash plateau to guard the steep ravine crossing (מַעֲבַר מִכְמָשׂ, modern Wadi Suweinit). Note that Swete LXX (B) appends the closing clause of MT 14:1 (‘and he did not tell his father,’ καὶ τῷ πατρὶ αὐτοῦ οὐκ ἀπήγγειλεν) prematurely onto the end of 13:23."
+    }
+  ]
+}

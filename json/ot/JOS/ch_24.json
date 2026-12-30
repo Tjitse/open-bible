@@ -1,0 +1,320 @@
+{
+  "book_code": "JOS",
+  "book_name": "Joshua",
+  "chapter": 24,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JOS-24-P1",
+      "title": "Covenant Renewal at Shechem",
+      "start_verse": 1,
+      "end_verse": 28
+    },
+    {
+      "id": "JOS-24-P2",
+      "title": "Three Burials: Joshua, Joseph, and Eleazar",
+      "start_verse": 29,
+      "end_verse": 33
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "And Joshua gathered all [the] tribes of Israel to Shechem, and he summoned [the] elders of Israel, and its heads, and its judges, and its officers; and they presented-themselves before God.",
+      "literary": "Then Joshua assembled every tribe of Israel at Shechem; he called together Israel’s elders, heads, judges, and officers, and they stationed themselves before God.",
+      "dynamic": "Then Joshua assembled all the tribes of Israel at Shechem. He called together Israel’s elders, clan leaders, judges, and officials, and they took their stand in the presence of God.",
+      "exegetical_note": "WLC opens the first of 5 Masoretic paragraph breaks in Joshua 24 (vv. 1, 16, 19, 27, 29), convening Israel’s climactic covenant-renewal assembly in classic Ancient Near Eastern suzerainty-treaty form (historical prologue vv. 2–13, stipulations and oath vv. 14–24, written document and witness stone vv. 25–28). CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JOSHUA 24: 33 strictly prose verses (0 poetic verses, 0 line breaks), 574 WLC tokens, strictly 21× H3068 (יְהוָה: vv. 2, 7, 14 [2×], 15 [2×], 16, 17, 18 [2×], 19, 20, 21, 22, 23, 24, 26, 27, 29, 31 [2×]), 0× H3069/H136, 1× H410 (capitalized ‘God’ at v. 19#14), 16× H430 (9× capitalized ‘God’ + 7× lowercase ‘gods’ at vv. 2#22, 14#11, 15#15, 15#24, 16#10, 20#6, 23#4), 3 Ketiv/Qere pairs (vv. 3, 8, 15), 5 WLC paragraph starts, and 33/33 Swete LXX populated. Zero archaeologically provenanced Qumran biblical manuscripts survive for Joshua 24. Contains 1× H430 (הָאֱלֹהִים, ‘God,’ token #16). MAJOR SWETE LXX VARIANT: Whereas MT locates this assembly at Shechem (שְׁכֶמָה, H7927—sacred patriarchal ground of Gen 12:6–7; 35:2–4 and covenant valley of Josh 8:30–35), Swete LXX reads εἰς Σηλώ (‘to Shiloh,’ also in v. 25), harmonizing with Israel’s central tabernacle site established in 18:1! Swete LXX also omits וּלְרָאשָׁיו (‘and its heads’) and inverts officers/judges (γραμματεῖς ... δικαστάς) just as in 23:2. Hithpael וַיִּתְיַצְּבוּ (‘presented themselves / took their stand,’ יָצַב H3320) echoes Sinai’s covenant assembly (Exod 19:17; Deut 29:9). Locked שִׁבְטֵי (‘tribes,’ H7626) and שֹׁפְטָיו (‘judges,’ H8199); overrides ‘Rôsh’ on רָאשָׁיו (‘heads,’ H7218) and ‘is salvation’ on יְהוֹשֻׁעַ (H3091)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "And Joshua said to all the people, “Thus says YHWH, [the] God of Israel: ‘Beyond the River your fathers dwelt from antiquity [long ago]—Terah, [the] father of Abraham and [the] father of Nahor—and they served other gods.",
+      "literary": "Joshua addressed the entire people: “Thus declares Yahweh, Israel’s God: ‘From ancient times your fathers dwelt across the River—Terah, father of Abraham and Nahor—and they served other gods.",
+      "dynamic": "Joshua addressed all the people: “This is what Yahweh, the God of Israel, declares: ‘Long ago your ancestors lived on the far side of the Euphrates River—Terah, the father of Abraham and Nahor—and they worshiped other gods.",
+      "exegetical_note": "Contains 1× H3068 (יְהוָה, token #8) and 2× H430: token #9 אֱלֹהֵי יִשְׂרָאֵל (‘the God of Israel,’ capitalized) and token #22 אֱלֹהִים אֲחֵרִים (‘other gods,’ strictly lowercase for foreign deities!). Opens with the prophetic messenger formula כֹּה־אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל (‘Thus says Yahweh, the God of Israel’), introducing Yahweh’s unbroken first-person redemptive history running through v. 13. Explicitly discloses Israel’s idolatrous ancestral origins בְּעֵבֶר הַנָּהָר (‘beyond the River,’ i.e., east of the Euphrates in Ur and Haran, Gen 11:27–31; cf. Gen 31:19, 30), accentuating Yahweh’s sheer sovereign grace in calling Abraham. Overrides automated OSHB glosses ‘kinsman’ on הָעָם (‘the people,’ H5971) and ‘Tarah’ on תֶּרַח (‘Terah,’ H8646). Locked עָבַד (‘serve,’ H5647)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "Then I took your father Abraham from beyond the River and led him through all [the] land of Canaan, and I multiplied his seed [offspring] and gave to him Isaac.",
+      "literary": "Yet I drew your father Abraham out from across the River, guided him across the whole land of Canaan, multiplied his offspring, and gave Isaac to him.",
+      "dynamic": "But I took your ancestor Abraham from beyond the Euphrates and led him throughout the entire land of Canaan. I multiplied his offspring and gave him Isaac.",
+      "exegetical_note": "MASORETIC KETIV/QERE (24:3, #30 of 32 pairs in Joshua; #1 of 3 in ch. 24): Ketiv writes apocopated וארב while Qere reads full-heh וָאַרְבֶּה (Hiphil wayyiqtol 1cs of רָבָה H7235, ‘and I multiplied’); both mean ‘and I multiplied,’ and all primary tiers follow Qere. Recalls Abraham’s pilgrimage across Canaan (Gen 12–21) and the fulfillment of the offspring promise through Isaac (locked זַרְעוֹ, H2233, ‘seed / offspring’; Swete LXX σπέρμα). Overrides automated OSHB gloss ‘merchant’ on כְּנָעַן (‘Canaan,’ H3667)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "And to Isaac I gave Jacob and Esau; and to Esau I gave Mount Seir to possess it, while Jacob and his sons went-down [to] Egypt.",
+      "literary": "To Isaac I gave Jacob and Esau. I gave Esau the hill country of Seir to possess, while Jacob and his sons went down to Egypt.",
+      "dynamic": "To Isaac I gave Jacob and Esau. I gave Esau the hill country of Seir to occupy, while Jacob and his sons went down into Egypt.",
+      "exegetical_note": "Summarizes Gen 25–46 in a single sweeping stroke, noting Yahweh’s sovereign grant of Mount Seir (הַר שֵׂעִיר, H8165, Edom’s highland, cf. Deut 2:5) to Esau before Jacob’s descent to Egypt. NOTE ON SWETE LXX PLUS: At the close of v. 4, Swete LXX adds a Deuteronomic summary clause drawn from Deut 26:5–6 (‘and they became there a great, numerous, and mighty nation, and the Egyptians afflicted them’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "And I sent Moses and Aaron, and I plagued [struck] Egypt according-to what I did in its midst; and afterward I brought you [pl.] out.",
+      "literary": "Then I sent Moses and Aaron, and I struck Egypt with the deeds that I performed in its midst; and afterward I brought you out.",
+      "dynamic": "Then I sent Moses and Aaron, and I struck Egypt with all the plagues I brought upon it, and afterward I led you out.",
+      "exegetical_note": "Compresses the entire Exodus plague narrative into Qal wayyiqtol וָאֶגֹּף (נָגַף H5062, ‘I struck / plagued,’ cf. Exod 12:23, 27) and כַּאֲשֶׁר עָשִׂיתִי בְּקִרְבּוֹ (locked עָשָׂה H6213, ‘according to what I did in its midst’). Notice Swete LXX omits ‘I sent Moses and Aaron’ and shifts from divine first-person to third-person verbs (‘and they struck Egypt... he brought out’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "And when I brought your fathers out from Egypt and you came to the sea, [the] Egyptians pursued after your fathers with chariotry and with horsemen to [the] Sea of Reeds [Red Sea].",
+      "literary": "When I led your fathers forth from Egypt and you reached the sea, the Egyptians gave chase behind them with chariots and mounted warriors right up to the Red Sea.",
+      "dynamic": "When I brought your ancestors out of Egypt and you reached the sea, the Egyptians chased after your ancestors with chariots and horsemen all the way to the Red Sea.",
+      "exegetical_note": "Notice the deliberate liturgical fusion of generations: Yahweh speaks of bringing out ‘your fathers’ (אֲבוֹתֵיכֶם) yet immediately addresses the living Shechem assembly in the second person (‘you came to the sea,’ וַתָּבֹאוּ הַיָּמָּה; cf. Deut 5:3)! Preserves the Pentateuchal rendering of יַם־סוּף (H3220 + H5488, literally ‘Sea of Reeds’; Swete LXX τὴν θάλασσαν τὴν ἐρυθράν ‘Red Sea’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "Then they cried-out to YHWH, and he put thick-darkness between you [pl.] and between the Egyptians, and brought the sea upon them [it] and covered them [it]; and your eyes saw what I did in Egypt; and you dwelt in the wilderness many days.",
+      "literary": "They cried out to Yahweh, and he cast dense gloom between you and Egypt; he brought the sea surging over them and engulfed them. Your own eyes witnessed all I did in Egypt. Afterward you dwelt in the wilderness many days.",
+      "dynamic": "When they cried out to Yahweh, he placed dense darkness between you and the Egyptians, then brought the sea surging back over them and swallowed them up. Your own eyes saw what I did to Egypt. After that, you lived in the wilderness for many years.",
+      "exegetical_note": "Contains 1× H3068 (יְהוָה, token #3)—a characteristic Hebrew prophetic shift to third-person self-reference inside divine speech before returning to 1cs עָשִׂיתִי (‘I did’) in the very same verse! Hapax legomenon מַאֲפֵל (‘thick darkness / gloom,’ H3990; Swete LXX expands to νεφέλην καὶ γνόφον ‘cloud and darkness,’ recalling the protective pillar of cloud in Exod 14:20). Singular collective suffixes עָלָיו (‘upon it [the Egyptian host]’) and וַיְכַסֵּהוּ (‘and covered it’) refer collectively to the Egyptian army. Strictly overrides automated OSHB glosses ‘spring; partridge-spring’ on עֵינֵיכֶם (‘your eyes,’ H5869), ‘mouth’ on בַמִּדְבָּר (‘in the wilderness,’ H4057), and ‘chief’ on רַבִּים (‘many,’ H7227)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "Then I brought you [pl.] to [the] land of the Amorites, the one dwelling beyond the Jordan, and they fought with you; and I gave them into your hand, and you possessed their land, and I destroyed them from before your face.",
+      "literary": "Next I brought you into Amorite territory across the Jordan. They battled against you, yet I delivered them into your hand; you claimed their land, and I wiped them out ahead of you.",
+      "dynamic": "Then I brought you into the territory of the Amorites who lived east of the Jordan. They fought against you, but I handed them over to you so that you took over their land, and I destroyed them before you.",
+      "exegetical_note": "MASORETIC KETIV/QERE (24:8, #31 of 32 pairs in Joshua; #2 of 3 in ch. 24): Ketiv writes archaic/cohortative form ואבאה while Qere reads standard Hiphil wayyiqtol 1cs וָאָבִיא (בּוֹא H935, ‘and I brought’); all primary tiers follow Qere. Strictly overrides automated OSHB homograph gloss ‘use as food; eat’ on Niphal וַיִּלָּחֲמוּ (לָחַם H3898, ‘they fought’). Recalls Israel’s Transjordan victories over Sihon and Og (Num 21:21–35; Deut 2:24–3:11). Locked אֶרֶץ (‘land,’ H776, 2×)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "Then Balak son of Zippor, king of Moab, arose and fought against Israel, and he sent and called for Balaam son of Beor to curse you;",
+      "literary": "Then Balak son of Zippor, king of Moab, arose and made war against Israel; he sent and summoned Balaam son of Beor to curse you,",
+      "dynamic": "Then Balak son of Zippor, the king of Moab, rose up to oppose Israel in battle. He sent messengers to summon Balaam son of Beor to curse you,",
+      "exegetical_note": "CRITICAL OSHB AUTO-GLOSS OVERRIDES: Wayyiqtol וַיָּקָם (קוּם H6965, ‘arose / rose up’; Swete LXX ἀνέστη) strictly overrides the bizarre automated gloss ‘Leb Qamay’ (an atbash cipher entry from Jeremiah!); Niphal וַיִּלָּחֶם (לָחַם H3898, ‘fought / made war’) overrides ‘use as food; eat’; Piel לְקַלֵּל (קָלַל H7043, ‘to curse’) overrides ‘be slight; swift’; and proper names בָּלָק (‘Balak,’ H1111), צִפּוֹר (‘Zippor,’ H6834), and בְּעוֹר (‘Beor,’ H1160) override raw etymological glosses (‘devastator,’ ‘sparrow,’ ‘torch’). Note Balak ‘fought’ against Israel via hostile mobilization and spiritual warfare through Balaam (Num 22–24; Judg 11:25 notes he never succeeded in open combat). Locked מֶלֶךְ (‘king,’ H4428)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "but I was not willing to listen to Balaam; so blessing he blessed you, and I delivered you from his hand.",
+      "literary": "but I would not listen to Balaam; instead he continually blessed you, and I rescued you from his hand.",
+      "dynamic": "but I refused to listen to Balaam. Instead, he blessed you again and again, and I rescued you from his power.",
+      "exegetical_note": "Emphatic post-positive infinitive absolute וַיְבָרֶךְ בָּרוֹךְ (locked בָּרַךְ H1288, ‘blessing he blessed,’ overriding ‘kneel’—evoking Balaam’s four unstoppable oracles of blessing in Num 23–24; cf. Deut 23:5) followed by Hiphil וָאַצִּל (נָצַל H5337, ‘and I delivered/rescued,’ strictly overriding automated gloss ‘strip; plunder’). Note Swete LXX diverges in the opening clause, reading ‘the Lord your God was not willing to destroy you’ (ἀπολέσαι σε instead of MT לִשְׁמֹעַ לְבִלְעָם ‘to listen to Balaam’). Locked שָׁמַע (‘listen,’ H8085)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "And you crossed-over the Jordan and came to Jericho, and [the] citizens [lords] of Jericho fought against you—the Amorites, and the Perizzites, and the Canaanites, and the Hittites, and the Girgashites, the Hivites, and the Jebusites—and I gave them into your hand.",
+      "literary": "Then you crossed the Jordan and came to Jericho, and the citizens of Jericho fought against you, as well as the Amorites, the Perizzites, the Canaanites, the Hittites, the Girgashites, the Hivites, and the Jebusites; and I surrendered them into your hand.",
+      "dynamic": "Then you crossed the Jordan River and came to Jericho. The leaders of Jericho fought against you, along with the Amorites, Perizzites, Canaanites, Hittites, Girgashites, Hivites, and Jebusites, and I handed them all over to you.",
+      "exegetical_note": "Telescopes the Cisjordan conquest from Jericho (ch. 6) across the traditional seven Canaanite nations (cf. Deut 7:1; Josh 3:10; note Swete LXX reorders the seven names). Construct noun בַּעֲלֵי־יְרִיחוֹ (‘the citizens / ruling men / lords of Jericho,’ בַּעַל H1167, cf. Judg 9:2; 1 Sam 23:11) denotes the city’s freeborn citizenry and leadership. Strictly overrides automated OSHB glosses ‘use as food; eat’ on וַיִּלָּחֲמוּ (לָחַם H3898, ‘fought’), ‘Kenaanite’ on הַכְּנַעֲנִי (‘Canaanites’), and ‘villagers’ on הַחִוִּי (‘Hivites’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "And I sent before your face the hornet, and it drove them out from before your face—[the] two kings of the Amorites—not by your [sg.] sword and not by your [sg.] bow.",
+      "literary": "I dispatched the hornet ahead of you to expel them from your path—those two Amorite kings; neither your sword nor your bow achieved it.",
+      "dynamic": "I sent the hornet ahead of you to drive them out before you—just as with the two Amorite kings. You did not win by your own sword or by your own bow.",
+      "exegetical_note": "Fulfillment echo of Exod 23:28 and Deut 7:20: collective singular הַצִּרְעָה (‘the hornet,’ H6880; Swete LXX τὴν σφηκίαν ‘swarm of wasps’) signifies divinely dispatched panic, discouragement, or literal stinging plagues paralyzing Israel’s enemies before battle (cf. 2:9–11; 5:1). TEXT-CRITICAL NOTE: MT specifies שְׁנֵי מַלְכֵי הָאֱמֹרִי (‘the two kings of the Amorites,’ i.e., Sihon and Og, cf. 2:10; 9:10), whereas Swete LXX remarkably reads δώδεκα βασιλεῖς τῶν Ἀμορραίων (‘twelve kings of the Amorites’—likely expanding שְׁנֵי ‘two’ into שְׁנֵים עָשָׂר ‘twelve’ to cover Cisjordan’s kings as well!). Closing disclaimer לֹא בְחַרְבְּךָ וְלֹא בְקַשְׁתֶּךָ (‘not by your sword and not by your bow,’ echoed in Ps 44:4 [ET 44:3]) attributes every triumph solely to Yahweh’s grace. Locked מֶלֶךְ (‘king,’ H4428)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "And I gave to you [pl.] a land on which you [sg.] had not labored, and cities which you [pl.] had not built, and you dwelt in them; of vineyards and olive-groves which you had not planted, you [are] eating.’",
+      "literary": "I bestowed on you a land where you had never labored, and cities you had never built, yet there you dwell; you eat from vineyards and olive groves you never planted.’",
+      "dynamic": "I gave you a land you did not toil to clear and towns you did not build, yet you live in them; and you are eating from vineyards and olive groves you did not plant.’",
+      "exegetical_note": "Brings Yahweh’s first-person redemptive prologue (vv. 2–13) to its gracious climax by fulfilling Moses’s exact promise in Deut 6:10–11: unearned land (locked אֶרֶץ H776), ready-built cities (locked בָּנָה H1129), and thriving vineyards and olive groves (כְּרָמִים וְזֵיתִים, H3754 + H2132). Notice the swift grammatical shift from collective 2ms יָגַעְתָּ (‘you [sg.] labored,’ continuing the 2ms address of v. 12) back to 2mp בְנִיתֶם / נְטַעְתֶּם (‘you [pl.] built / planted’). Closes the inner divine oracle (‘...’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "Now therefore, fear YHWH and serve him in blamelessness [completeness] and in faithfulness [truth]; and put-away the gods which your fathers served beyond the River and in Egypt, and serve YHWH.",
+      "literary": "Now therefore, revere Yahweh and serve him with unblemished integrity and truth; rid yourselves of the gods your fathers worshiped across the River and inside Egypt, and render your service to Yahweh.",
+      "dynamic": "So now, revere Yahweh and serve him with undivided integrity and faithfulness. Cast aside the gods your ancestors worshiped beyond the Euphrates River and in Egypt, and give your service to Yahweh.",
+      "exegetical_note": "Contains 2× H3068 (יְהוָה, tokens #4 and #20) and 1× H430 (אֱלֹהִים, ‘the gods,’ token #11—strictly lowercase for foreign deities!). Transitional hinge וְעַתָּה (‘Now therefore’) shifts from Yahweh’s first-person prologue (vv. 2–13) to Joshua’s personal covenant appeal (vv. 14–15), anchoring Israel’s obligation in Yahweh’s prior grace. Pairs locked יְראוּ (יָרֵא H3372, ‘fear / revere’) and locked עִבְדוּ (עָבַד H5647, ‘serve’—the thematic keyword repeated 14× across vv. 14–24!) with locked בְּתָמִים (‘in blamelessness / integrity / completeness,’ H8549) and וּבֶאֱמֶת (‘and in faithfulness / truth,’ H571). Command וְהָסִירוּ (‘put away / remove,’ Hiphil of סוּר H5493, cf. v. 23; Gen 35:2) exposes that ancestral Mesopotamian and Egyptian idols still lingered in Israelite households (cf. Ezek 20:7–8; Amos 5:26)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "And if [it is] evil in your eyes to serve YHWH, choose for yourselves today whom you will serve—whether the gods which your fathers served who [were] from beyond the River, or the gods of the Amorites in whose land you [are] dwelling. But I and my house, we will serve YHWH.”",
+      "literary": "Yet if serving Yahweh seems objectionable in your sight, determine today whom you choose to serve—either the gods your fathers revered from beyond the River, or the Amorite gods whose land you now inhabit. But I and my house, we will serve Yahweh.”",
+      "dynamic": "If serving Yahweh strikes you as unwelcome, then choose right now whom you are going to serve—either the gods your ancestors worshiped from beyond the Euphrates, or the Amorite gods in whose territory you now live. For my part, my family and I will serve Yahweh.”",
+      "exegetical_note": "Contains 2× H3068 (יְהוָה, tokens #6 and #34) and 2× H430 (token #15 אֱלֹהִים ‘the gods’ and token #24 אֱלֹהֵי הָאֱמֹרִי ‘the gods of the Amorites’—both strictly lowercase for foreign deities!). MASORETIC KETIV/QERE (24:15, #32 of 32 pairs in Joshua; #3 of 3 in ch. 24): Ketiv writes בעבר (‘in/on the side beyond,’ matching v. 14) while Qere reads מֵעֵבֶר (‘from beyond,’ H5676, matching v. 3—the exact converse of 22:7!); all primary tiers follow Qere. Iconic covenant challenge deploys locked רַע (‘evil / grievous,’ H7451), בְּעֵינֵיכֶם (‘in your eyes/sight,’ H5869, overriding automated gloss ‘spring’), archaic paragogic-nun תַעֲבֹדוּן (locked עָבַד H5647, ‘serve,’ 4× in this verse!), and emphatic fronted pronouns וְאָנֹכִי וּבֵיתִי (‘but I and my house,’ overriding automated gloss ‘between’ on בֵּיתִי H1004). NOTE ON SWETE LXX PLUS: Swete LXX adds ὅτι ἅγιός ἐστιν (‘for he is holy’) at the end of Joshua’s declaration, anticipating v. 19. Closes Joshua’s address begun in v. 2."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "And the people answered and said, “Far-be-it from us to forsake YHWH to serve other gods!",
+      "literary": "Then the people answered and said, “Far be it from us to forsake Yahweh to serve other gods!",
+      "dynamic": "The people replied, “Far be it from us ever to abandon Yahweh and serve other gods!",
+      "exegetical_note": "WLC paragraph break (#2 of 5). Contains 1× H3068 (יְהוָה, token #8) and 1× H430 (אֱלֹהִים אֲחֵרִים, ‘other gods,’ token #10—strictly lowercase!). CRITICAL OSHB AUTO-GLOSS OVERRIDES: Wayyiqtol וַיַּעַן (עָנָה I H6030, ‘answered’) strictly overrides homograph ‘dwell’ (עָנָה IV), and infinitive מֵעֲזֹב (עָזַב I H5800, ‘from forsaking’) strictly overrides homograph ‘restore; repair’ (עָזַב II)! Repulsion formula חָלִילָה לָּנוּ (‘Far be it from us,’ H2486; Swete LXX Μὴ γένοιτο) echoes 22:29. Locked עָבַד (‘serve,’ H5647)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "For YHWH our God—he [is] the one bringing us and our fathers up from [the] land of Egypt, from [the] house of slaves [bondage], and who did before our eyes these great signs, and guarded [kept] us in all the way in which we walked, and among all the peoples through whose midst we passed.",
+      "literary": "Because Yahweh our God is the one who led us and our fathers upward out of Egypt’s land, out of the house of slavery; he worked these great signs before our very eyes and guarded us along every road we traveled and through the midst of every people we crossed.",
+      "dynamic": "For Yahweh our God is the one who brought us and our ancestors up out of the land of Egypt, out of that place of slavery. He performed those great miraculous signs right before our eyes, and he protected us all along the road we traveled and among every nation whose territory we passed through.",
+      "exegetical_note": "Contains 1× H3068 (יְהוָה, token #2) and 1× H430 (אֱלֹהֵינוּ, ‘our God,’ token #3). Israel’s creedal confession echoes the Decalogue preamble (Exod 20:2; Deut 5:6) with מִבֵּית עֲבָדִים (‘from the house of slaves/bondage,’ overriding automated gloss ‘between’ on בֵּית H1004; locked עֶבֶד H5650), הָאֹתוֹת הַגְּדֹלוֹת (‘the great signs,’ H226, cf. Deut 4:34; 6:22; note Swete LXX omits this clause while adding αὐτὸς θεός ἐστιν ‘he himself is God’ at the opening!), and locked וַיִּשְׁמְרֵנוּ (שָׁמַר H8104, ‘guarded/preserved us’). Overrides automated gloss ‘spring’ on לְעֵינֵינוּ (‘before our eyes,’ H5869) and ‘kinsman’ on הָעַמִּים (‘the peoples,’ H5971)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH drove-out all the peoples, even the Amorites dwelling in the land, from before our face; therefore we also will serve YHWH, for he [is] our God.”",
+      "literary": "Yahweh cleared out every people before our face—even the Amorites inhabiting this land. So we too will serve Yahweh, because he is our God.”",
+      "dynamic": "And Yahweh drove out ahead of us all the nations—including the Amorites who occupied the land. Therefore we too will serve Yahweh, because he is our God.”",
+      "exegetical_note": "Contains 2× H3068 (יְהוָה, tokens #2 and #15) and 1× H430 (אֱלֹהֵינוּ, ‘our God,’ token #18). Closes the assembly’s initial affirmation with emphatic גַּם־אֲנַחְנוּ נַעֲבֹד אֶת־יְהוָה (‘we also will serve Yahweh,’ locked עָבַד H5647, echoing Joshua’s pledge in v. 15) grounded in covenant relationship כִּי־הוּא אֱלֹהֵינוּ (‘for he is our God’). Locked הָאָרֶץ (‘the land,’ H776)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "And Joshua said to the people, “You [pl.] are not able to serve YHWH, for a holy God [plural adj.] [is] he; a jealous God [is] he; he will not forgive [lift-up] your transgression and your sins.",
+      "literary": "Joshua answered the people, “You cannot serve Yahweh, because he is a holy God, a jealous God; he will not pardon your transgression and your sins.",
+      "dynamic": "Yet Joshua warned the people, “You cannot serve Yahweh on your own—he is a holy God and a jealous God who will not overlook your rebellion and your sins.",
+      "exegetical_note": "WLC paragraph break (#3 of 5). Contains 1× H3068 (יְהוָה, token #9), 1× H430 (אֱלֹהִים, ‘God,’ token #11), and 1× H410 (אֵל, ‘God,’ token #14—sole H410 in ch. 24!). Startling rhetorical challenge (‘You cannot serve Yahweh!’) strips away superficial enthusiasm so Israel faces the demanding holiness of exclusive covenant fidelity (especially while foreign gods remain in their midst, v. 23!). RARE GRAMMATICAL FEATURE: Phrase אֱלֹהִים קְדֹשִׁים הוּא pairs the morphologically plural adjective קְדֹשִׁים (קָדוֹשׁ H6918, ‘holy’) in grammatical concord with plural-of-majesty אֱלֹהִים alongside singular pronoun הוּא (‘he’)—an intensive plural emphasizing God’s transcendent, awesome holiness (Swete LXX singular θεὸς ἅγιός ἐστιν; cf. Deut 5:26; 1 Sam 17:26). Rare plene adjective קַנּוֹא (H7072, ‘jealous,’ occurring elsewhere only in Nah 1:2) inside אֵל־קַנּוֹא (‘a jealous God’) echoes the Decalogue (Exod 20:5; 34:14; Deut 4:24). Idiom לֹא־יִשָּׂא לְפִשְׁעֲכֶם וּלְחַטֹּאותֵיכֶם (נָשָׂא H5375 ‘lift/carry away [forgive]’ + פֶּשַׁע H6588 ‘transgression/rebellion’ + locked חַטָּאת H2403 ‘sins,’ echoing Exod 23:21) warns that covenant breach cannot be treated lightly."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "If you forsake YHWH and serve foreign gods [gods of foreignness], then he will turn and do-evil to you and consume you, after he has done-good to you.”",
+      "literary": "If you abandon Yahweh to serve foreign gods, he will turn and bring harm upon you and consume you, even after he has dealt well with you.”",
+      "dynamic": "If you abandon Yahweh and serve foreign gods, he will turn against you, bring disaster upon you, and wipe you out—even after all the good he has done for you.”",
+      "exegetical_note": "Contains 1× H3068 (יְהוָה, token #4) and 1× H430 (אֱלֹהֵי נֵכָר, ‘foreign gods,’ token #6—strictly lowercase for foreign deities!). CRITICAL OSHB AUTO-GLOSS OVERRIDE: Imperfect תַעַזְבוּ (עָזַב I H5800, ‘forsake / abandon’) strictly overrides homograph ‘restore; repair’ (עָזַב II)! Stark antithesis pairs Hiphil וְהֵרַע (רָעַע H7489, ‘do evil/harm’) and Piel וְכִלָּה (כָּלָה H3615, ‘consume / bring to an end’) against Hiphil הֵיטִיב (יָטַב H3190, ‘done good’), summarizing the covenant-curse symmetry of 23:15. Locked עָבַד (‘serve,’ H5647)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "And the people said to Joshua, “No! Rather, YHWH we will serve.”",
+      "literary": "And the people said to Joshua, “No, but we will serve Yahweh!”",
+      "dynamic": "But the people insisted to Joshua, “No! We will serve Yahweh!”",
+      "exegetical_note": "Contains 1× H3068 (יְהוָה, token #8). Crisp, resolute rebuttal לֹא כִּי אֶת־יְהוָה נַעֲבֹד (‘No! Rather, Yahweh [fronted object for exclusive focus] we will serve’; Swete LXX Οὐχί, ἀλλὰ Κυρίῳ λατρεύσομεν) shows the assembly embracing the full weight of Joshua’s warning. Locked עָבַד (‘serve,’ H5647)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "And Joshua said to the people, “Witnesses [are] you [pl.] against yourselves that you yourselves have chosen for yourselves YHWH to serve him.” And they said, “Witnesses!”",
+      "literary": "Joshua declared to the people, “You bear witness against yourselves that it is Yahweh you have chosen for your service.” And they answered, “Witnesses!”",
+      "dynamic": "“Then you are your own witnesses,” Joshua told them, “that you freely chose to serve Yahweh.” And they answered, “We are witnesses!”",
+      "exegetical_note": "Contains 1× H3068 (יְהוָה, token #13). Enters Israel’s own oral pledge into the formal covenant record: עֵדִים אַתֶּם בָּכֶם (‘you are witnesses against yourselves,’ עֵד H5707, echoing the legal witness motif of ch. 22 and anticipating the witness stone in v. 27; cf. Ruth 4:9–11). Note Swete LXX omits the closing antiphonal response וַיֹּאמְרוּ עֵדִים (‘And they said, “We are witnesses!”’). Locked עָבַד (‘serve,’ H5647)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "“Now therefore, put-away the foreign gods [gods of foreignness] which [are] in your midst, and incline your heart to YHWH, [the] God of Israel.”",
+      "literary": "“Then discard now,” he said, “the foreign gods still in your midst, and bend your heart toward Yahweh, Israel’s God.”",
+      "dynamic": "“Now then,” Joshua told them, “get rid of the foreign gods that are still among you, and turn your hearts wholeheartedly toward Yahweh, the God of Israel.”",
+      "exegetical_note": "Contains 1× H3068 (יְהוָה, token #12) and 2× H430: token #4 אֱלֹהֵי הַנֵּכָר (‘the foreign gods,’ strictly lowercase!) and token #13 אֱלֹהֵי יִשְׂרָאֵל (‘the God of Israel,’ capitalized). Moves immediately from words to concrete repentance: הָסִירוּ אֶת־אֱלֹהֵי הַנֵּכָר אֲשֶׁר בְּקִרְבְּכֶם directly replays Jacob’s famous purification ritual at this exact site of Shechem in Gen 35:2–4! Hiphil וְהַטּוּ אֶת־לְבַבְכֶם (נָטָה H5186, ‘incline/bend your heart,’ cf. 1 Kgs 8:58; Ps 119:36) demands inward allegiance alongside outward renunciation of idols."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "And the people said to Joshua, “YHWH our God we will serve, and to his voice we will listen [obey].”",
+      "literary": "And the people said to Joshua, “Yahweh our God we will serve, and his voice we will obey.”",
+      "dynamic": "The people replied to Joshua, “We will serve Yahweh our God, and we will obey his voice.”",
+      "exegetical_note": "Contains 1× H3068 (יְהוָה, token #6) and 1× H430 (אֱלֹהֵינוּ, ‘our God,’ token #7). Seals the threefold covenant dialogue (vv. 16–18, 21, 24) with two fronted covenant commitments—locked עָבַד (‘serve,’ H5647) and locked שָׁמַע (‘listen / obey,’ H8085, idiom בְּקוֹלוֹ נִשְׁמָע ‘to his voice we will listen,’ echoing Exod 19:5; 24:7)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "So Joshua cut [made] a covenant for the people on that day, and he set for them [it] a statute and an ordinance [judgment] at Shechem.",
+      "literary": "That day Joshua enacted a covenant for the people, establishing statutes and ordinances for them there at Shechem.",
+      "dynamic": "On that day Joshua formally ratified a covenant with the people, establishing statutes and ordinances for them there at Shechem.",
+      "exegetical_note": "Formal treaty ratification uniting four locked glossary terms: וַיִּכְרֹת בְּרִית (כָּרַת H3772 + בְּרִית H1285, literally ‘cut a covenant’) and חֹק וּמִשְׁפָּט (חֹק H2706 ‘statute’ + מִשְׁפָּט H4941 ‘ordinance / judgment,’ echoing Exod 15:25). SWETE LXX LOCATION VARIANT: Just as in v. 1, Swete LXX replaces MT בִּשְׁכֶם (‘at Shechem’) with ἐν Σηλὼ ἐνώπιον τῆς σκηνῆς τοῦ θεοῦ Ἰσραήλ (‘at Shiloh before the tent of the God of Israel’), harmonizing the covenant venue with the Shiloh tabernacle."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "And Joshua wrote these words in [the] book of [the] instruction [law] of God; and he took a great stone and set-it-up there under the oak [terebinth] which [was] in [the] sanctuary of YHWH.",
+      "literary": "Joshua inscribed these words in the Book of God’s Law; he then lifted a great stone and erected it there beneath the oak standing by Yahweh’s sanctuary.",
+      "dynamic": "Joshua recorded these words in the Book of the Law of God. Then he took a massive stone and set it upright there beneath the oak tree beside the sanctuary of Yahweh.",
+      "exegetical_note": "Contains 1× H430 (אֱלֹהִים, ‘God,’ token #8) and 1× H3068 (יְהוָה, token #18). Documents both the written treaty deposit (בְּסֵפֶר תּוֹרַת אֱלֹהִים, locked דָּבָר H1697 + תּוֹרָה H8451, ‘in the book of the instruction/law of God’) and the standing covenant stele (אֶבֶן גְּדוֹלָה, H68) erected under the ancient sacred tree הָאַלָּה (‘the oak/terebinth,’ hapax legomenon H427, cognate with אֵלוֹן/אֵלָה; Swete LXX τερέμινθον ‘terebinth,’ recalling Gen 12:6; 35:4; Judg 9:6). CRITICAL OSHB OVERRIDE: Hiphil וַיְקִימֶהָ (קוּם H6965, ‘and he set it up’) strictly overrides automated gloss ‘Leb Qamay.’ Note MT’s striking phrase בְּמִקְדַּשׁ יְהוָה (‘in/by the sanctuary of Yahweh,’ H4720, indicating a consecrated open-air worship site at Shechem, possibly attended by the ark brought temporarily from Shiloh; Swete LXX softens this to ἀπέναντι Κυρίου ‘before the Lord’ to preserve Shiloh’s exclusive sanctuary status)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "And Joshua said to all the people, “Behold, this stone shall be against us as a witness, for it [she] has heard all [the] utterances of YHWH which he spoke with us; and it shall be against you [pl.] as a witness, lest you deal-falsely [deny] with your God.”",
+      "literary": "Joshua declared to all the people, “Look closely—this stone serves as a witness against us; it has heard every utterance Yahweh spoke with us. It will confront you as a witness, lest you act deceitfully toward your God.”",
+      "dynamic": "Joshua declared to all the people, “Look! This stone will stand as a witness against us, because it has heard every word that Yahweh has spoken to us. It will serve as a witness against you so that you will never prove false to your God.”",
+      "exegetical_note": "WLC paragraph break (#4 of 5). Contains 1× H3068 (יְהוָה, token #18) and 1× H430 (בֵּאלֹהֵיכֶם, ‘your God,’ token #27). Bold poetic personification casts the silent standing stone (feminine הָאֶבֶן) as a living covenant monitor using the feminine noun לְעֵדָה (עֵדָה H5713, ‘as a witness,’ echoing Gen 31:52; distinct from locked עֵדָה H5712 ‘congregation’!): ‘for she herself has heard [שָׁמְעָה, locked H8085] all the utterances of Yahweh [אִמְרֵי יְהוָה, H561]!’ Paragogic-nun Piel תְּכַחֲשׁוּן (כָּחַשׁ H3584, ‘deal falsely / act deceitfully / deny’) warns against covenant perjury. Note Swete LXX expands the end with ‘in the last days [ἐπ᾽ ἐσχάτων τῶν ἡμερῶν], whenever you prove false to the Lord my God.’"
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JOS-24-P1",
+      "is_poetry": false,
+      "analytical": "Then Joshua sent-away the people, each man to his inheritance.",
+      "literary": "So Joshua dismissed the people, each man to his own inheritance.",
+      "dynamic": "Then Joshua sent the people away, each to his own ancestral land.",
+      "exegetical_note": "Brings the Shechem covenant assembly—and Joshua’s entire public ministry—to a quiet, orderly close: Piel וַיְשַׁלַּח (‘sent away / dismissed,’ שָׁלַח H7971) sends every Israelite home אִישׁ לְנַחֲלָתוֹ (‘each man to his inheritance,’ locked נַחֲלָה H5159; echoed verbatim in Judg 2:6)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JOS-24-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass after these things [words] that Joshua son of Nun, [the] servant of YHWH, died, a son of one-hundred and ten years.",
+      "literary": "After these things Joshua son of Nun, the servant of Yahweh, died at the age of one hundred and ten years.",
+      "dynamic": "After these events, Joshua son of Nun, the servant of Yahweh, died at the age of one hundred and ten.",
+      "exegetical_note": "WLC final paragraph break (#5 of 5), opening the solemn triple-burial epilogue closing both Joshua and the entire Genesis–Joshua Hexateuch (vv. 29–33). Contains 1× H3068 (יְהוָה, token #10). MOMENTOUS TITLE SHIFT: Having entered the book in 1:1 merely as ‘Moses’s attendant’ (מְשָׁרֵת מֹשֶׁה) beneath ‘Moses the servant of Yahweh,’ Joshua at last receives in death Moses’s own supreme honorific עֶבֶד יְהוָה (locked עֶבֶד H5650, ‘the servant of Yahweh,’ parallel Judg 2:8)! His lifespan of 110 years (בֶּן־מֵאָה וָעֶשֶׂר שָׁנִים) matches the classic Egyptian ideal of a fully blessed life—and links him directly to his Ephraimite ancestor Joseph, who also died at 110 (Gen 50:22, 26) and whose burial follows in v. 32! Overrides automated OSHB glosses ‘is salvation’ on יְהוֹשֻׁעַ and ‘Non’ on נוּן."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JOS-24-P2",
+      "is_poetry": false,
+      "analytical": "And they buried him in [the] territory [border] of his inheritance, in Timnath-serah which [is] in [the] hill-country of Ephraim, north of Mount Gaash.",
+      "literary": "They buried him inside the borders of his inheritance at Timnath-serah in Ephraim’s hill country, north of Mount Gaash.",
+      "dynamic": "They buried him on the grounds of his own inheritance at Timnath-serah in the hill country of Ephraim, just north of Mount Gaash.",
+      "exegetical_note": "Records Joshua’s burial at his personal allotment Timnath-serah (תִּמְנַת־סֶרַח, H8556, cf. 19:50; spelled via metathesis as Timnath-heres in Judg 2:9, explaining the raw OSHB gloss ‘territory of the Sun’ which is strictly overridden here), north of Mount Gaash (הַר־גָּעַשׁ, H1608; Swete LXX Γαλαάδ). MAJOR SWETE LXX PLUS (24:30 [1]): Immediately after v. 30, Swete LXX (Codex Vaticanus) inserts a remarkable burial tradition directly paired with Swete LXX 21:42 [4]: ‘There they placed with him in the tomb in which they buried him the flint knives [τὰς μαχαίρας τὰς πετρίνας] with which he circumcised the Israelites at Gilgal when he brought them out of Egypt, just as the Lord commanded them; and there they are to this day’ (linking Joshua’s tomb back to 5:2–3!). Locked נַחֲלָתוֹ (‘his inheritance,’ H5159)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "JOS-24-P2",
+      "is_poetry": false,
+      "analytical": "And Israel served YHWH all [the] days of Joshua, and all [the] days of the elders who prolonged days after Joshua, and who knew all [the] work of YHWH which he had done for Israel.",
+      "literary": "Israel served Yahweh throughout all Joshua’s lifetime, and throughout the lifetime of the elders who survived him and knew firsthand every deed Yahweh performed for Israel.",
+      "dynamic": "Israel faithfully served Yahweh throughout Joshua’s lifetime and throughout the lifetimes of the elders who survived Joshua and had witnessed firsthand everything Yahweh had done for Israel.",
+      "exegetical_note": "Contains 2× H3068 (יְהוָה, tokens #4 and #21). Delivers the book’s glowing verdict on the conquest generation (paralleled almost verbatim in Judg 2:7): Israel faithfully served (locked עָבַד H5647) Yahweh across the entire lifespan of Joshua and the eyewitness elders who ‘prolonged days’ (הֶאֱרִיכוּ יָמִים, H748) after him—having known firsthand כָּל־מַעֲשֵׂה יְהוָה (‘all the work/deed of Yahweh,’ H4639 + locked עָשָׂה H6213)—quietly foreshadowing the tragic amnesia of the next generation in Judg 2:10."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "JOS-24-P2",
+      "is_poetry": false,
+      "analytical": "And [the] bones of Joseph, which [the] sons of Israel had brought-up from Egypt, they buried at Shechem, in [the] plot of the field which Jacob had bought from [the] sons of Hamor, [the] father of Shechem, for a hundred qesitah [silver-ingots]; and they became an inheritance for [the] sons of Joseph.",
+      "literary": "Joseph’s bones, carried up by the sons of Israel out of Egypt, were laid to rest at Shechem—in the field plot Jacob purchased from the sons of Hamor, Shechem’s father, for one hundred pieces of silver—so it became the inheritance belonging to Joseph’s descendants.",
+      "dynamic": "The Israelites also buried Joseph’s bones—which they had carried up out of Egypt—at Shechem, in the plot of land that Jacob had purchased from the sons of Hamor, the father of Shechem, for a hundred pieces of silver. That plot became part of the inheritance of Joseph’s descendants.",
+      "exegetical_note": "Brings the great four-century Hexateuchal narrative arc to full closure! Directly fulfills Joseph’s dying oath in Gen 50:24–25 (honored by Moses at the Exodus in Exod 13:19; echoed in Heb 11:22) by laying Joseph’s bones to rest in the exact parcel Jacob purchased in Gen 33:19 for 100 קְשִׂיטָה (‘qesitah,’ H7192—an ancient weighed monetary unit/ingot of silver, occurring elsewhere only in Gen 33:19 and Job 42:11; Swete LXX translates ἀμνάδων ἑκατόν ‘a hundred lambs’). Note Swete LXX replaces ‘the sons of Hamor, father of Shechem’ with ‘the Amorites who dwelt in Shechem’ (παρὰ τῶν Ἀμορραίων τῶν κατοικούντων ἐν Σικίμοις) and omits the closing inheritance clause, while MT uses 3mp וַיִּהְיוּ (‘and they became,’ preserved in OAV; smoothed to singular ‘it became’ in OLV/ODV). Strictly overrides automated OSHB gloss ‘he adds; increases’ on יוֹסֵף (‘Joseph,’ H3130). Locked לְנַחֲלָה (‘as an inheritance,’ H5159)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "JOS-24-P2",
+      "is_poetry": false,
+      "analytical": "And Eleazar son of Aaron died, and they buried him at [the] hill [Gibeah] of Phinehas his son, which had been given to him in [the] hill-country of Ephraim.",
+      "literary": "Eleazar son of Aaron also died; they buried him at Gibeah of his son Phinehas, which had been granted to him amid Ephraim’s hill country.",
+      "dynamic": "Eleazar son of Aaron also died, and they buried him at Gibeah in the hill country of Ephraim, which had been allotted to his son Phinehas.",
+      "exegetical_note": "Closes the Book of Joshua with the third burial in Ephraim’s highlands—Eleazar the high priest (co-administrator of the land allotment alongside Joshua from 14:1 onward), laid to rest at גִּבְעַת פִּינְחָס (‘Gibeah / the hill of Phinehas,’ H1389 + H6372, overriding archaic OSHB gloss on Phinehas). MAJOR SWETE LXX CLOSING BRIDGE TO JUDGES (24:33 [1]–[2]): Whereas MT ends cleanly here with three peaceful tombs in the Promised Land, Swete LXX (Codex Vaticanus) appends a two-part epilogue linking Joshua directly into the crisis of Judges: [1] ‘On that day the Israelites took the ark of God and carried it about among themselves, and Phinehas served as priest in place of his father Eleazar until he died and was buried in his own Gabaar’; [2] ‘Then the Israelites departed each to his own place and city; and the Israelites worshiped Astarte and Ashtaroth and the gods of the surrounding nations, and the Lord handed them over into the hands of Eglon king of Moab, and he ruled over them eighteen years’ (anticipating Judg 3:12–14)."
+    }
+  ]
+}

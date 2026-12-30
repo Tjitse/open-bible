@@ -1,0 +1,227 @@
+{
+  "book_code": "RUT",
+  "book_name": "Ruth",
+  "chapter": 4,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "RUT-04-P1",
+      "title": "Legal Redemption at the Bethlehem Gate",
+      "start_verse": 1,
+      "end_verse": 12
+    },
+    {
+      "id": "RUT-04-P2",
+      "title": "Marriage, the Birth of Obed, and Naomi’s Restoration",
+      "start_verse": 13,
+      "end_verse": 17
+    },
+    {
+      "id": "RUT-04-P3",
+      "title": "The Generations from Perez to David",
+      "start_verse": 18,
+      "end_verse": 22
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "RUT-04-P1",
+      "is_poetry": false,
+      "analytical": "Now Boaz went-up [to] the gate and sat there; and behold, the kinsman-redeemer of whom Boaz had spoken [was] passing-by! And he said, “Turn-aside, sit here, So-and-so [unnamed-one].” So he turned-aside and sat-down.",
+      "literary": "Meanwhile Boaz went up to the city gate and sat down there. Just then the kinsman-redeemer of whom Boaz had spoken was passing by. Boaz called to him, “Turn aside and sit down here, So-and-so.” So he turned aside and sat down.",
+      "dynamic": "Meanwhile, Boaz went up to the town gate and took a seat there. Just as the closer family redeemer he had mentioned was walking past, Boaz called out, “Step over here and sit down, my friend.” So the man turned aside and sat down.",
+      "exegetical_note": "WLC opens the first of two Masoretic paragraph breaks in Ruth 4 (vv. 1, 18), launching the decisive legal assembly at Bethlehem’s city gate (הַשַּׁעַר, seat of ancient civic courts; Boaz ‘went up’ עָלָה from the lower valley threshing floor!). CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR RUTH 4: 22 strictly prose verses (0 poetic verses, 0 line breaks), 335 WLC tokens, 4× H3068 (יְהוָה: vv. 11, 12, 13, 14), 0× H430, 0× H7706, 3 Ketiv/Qere verses / 3 Ketiv/Qere pairs (vv. 4, 5, 6), 2 WLC paragraph starts (vv. 1, 18), and 22/22 Swete LXX aligned. Completes Ruth’s exact book totals (4 chapters, 85 prose verses, 1,295 tokens, 18× H3068, 4× H430, 2× H7706, 1× H113, 11 K/Q verses / 13 K/Q pairs). Verified DSS bounds in ch. 4: strictly 2QRuthᵃ (2Q16, DJD III, c. 50 CE: 4:3–4) ONLY; zero Qumran manuscripts survive at 4:1–2 or across 4:5–22. FAMOUS LITERARY IRONY (פְּלֹנִי אַלְמֹנִי, H6423 + H492): While Boaz certainly addressed his relative by name, the narrator deliberately substitutes the rhyming Hebrew placeholder פְּלֹנִי אַלְמֹנִי (‘a certain unnamed one / So-and-so,’ cf. 1 Sam 21:3; 2 Kgs 6:8; Swete LXX κρύφιε ‘hidden/secret one’)—erasing from memory the name of the very man who refuses to raise up Mahlon’s name lest he impair his own inheritance (v. 6)! Overrides OSHB glosses on בֹּעַז (‘quickness’) and הַגֹּאֵל (‘redemption’). Zero Qumran manuscripts survive at 4:1–2."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "RUT-04-P1",
+      "is_poetry": false,
+      "analytical": "And he took ten men from [the] elders of the city and said, “Sit here.” And they sat-down.",
+      "literary": "Then Boaz took ten men from among the elders of the town and said, “Sit down here.” And they sat down.",
+      "dynamic": "Then Boaz gathered ten of the town’s elders and invited them, “Please sit down here.” So they took their seats.",
+      "exegetical_note": "Boaz convenes a formal judicial quorum of ten town elders (עֲשָׂרָה אֲנָשִׁים מִזִּקְנֵי הָעִיר) at the city gate so that the property transfer and marital redemption will stand beyond legal challenge (vv. 9–11; Swete LXX explicitly inserts subject Βόος). Zero Qumran manuscripts survive at 4:1–2."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "RUT-04-P1",
+      "is_poetry": false,
+      "analytical": "Then he said to the kinsman-redeemer, “[The] portion of the field which [belonged] to our brother Elimelech, Naomi—the one who returned from [the] field of Moab—is selling [has put up for sale].",
+      "literary": "He said to the kinsman-redeemer, “Naomi, who has returned from the country of Moab, is selling the parcel of land that belonged to our brother Elimelech.",
+      "dynamic": "Boaz then addressed the closer redeemer: “Naomi, who returned from Moab, is selling the piece of land that belonged to our kinsman Elimelech.",
+      "exegetical_note": "Boaz skillfully frames the case around property alone before mentioning Ruth in v. 5! Qal qatal מָכְרָה (מָכַר H4376) functions here as an inceptive/performative perfect (‘is selling / has resolved to sell’; Swete LXX curiously alters to passive ἣ δέδοται Νωεμείν ‘which has been given to Naomi’), referring to Naomi’s disposal of the usufruct or family land rights under Lev 25:25. Notice אָחִינוּ (‘our brother,’ meaning close clan kinsman), articular Qatal הַשָּׁבָה (‘who returned,’ echoing 1:22; 2:6), and OSHB gloss override on לַגֹּאֵל (‘kinsman-redeemer,’ not ‘redemption’). VERIFIED DSS BOUNDARY: Opens the final extant band of 2QRuthᵃ (2Q16, DJD III: 4:3–4)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "RUT-04-P1",
+      "is_poetry": false,
+      "analytical": "And I said [thought], I will uncover your [sg.] ear, saying, ‘Buy [it] before those sitting [here] and before [the] elders of my people.’ If you [sg.] will redeem [it], redeem [it]; but if he [one] will not redeem [it], tell me, so that I may know, for there-is no one besides you [sg.] to redeem [it], and I [am] after you [sg.].” And he said, “I will redeem [it].”",
+      "literary": "So I thought I would inform you and say, ‘Acquire it in the presence of those seated here and before the elders of my people.’ If you will redeem it, redeem it; but if you will not redeem it, tell me so that I may know, for there is no one ahead of you to redeem it, and I come after you.” And he replied, “I will redeem it.”",
+      "dynamic": "So I decided to bring this to your attention and say: ‘Buy it here in the presence of these witnesses and the elders of our people.’ If you are willing to redeem it, go ahead and redeem it. But if you choose not to redeem it, tell me so that I may know, because you hold the first right of redemption and I am next in line after you.” The man answered, “I will redeem it.”",
+      "exegetical_note": "MASORETIC KETIV/QERE #11 OF 13 (4:4): Ketiv writes standard yiqtol ואדע (‘and I will know’) while Qere reads cohortative וְאֵדְעָה (‘so that I may know,’ expressing purpose/resolve); all primary tiers follow Qere. Tactile idiom אֶגְלֶה אָזְנְךָ (‘I will uncover your ear,’ i.e., ‘disclose/inform you,’ cf. 1 Sam 9:15; 20:2) echoes the verb גָּלָה (‘uncover’) from 3:4, 7. Grammatical nuance: MT shifts unexpectedly from 2ms תִּגְאַל (‘if you will redeem’) to 3ms יִגְאַל (‘and if he/one will not redeem’—reflected transparently in OAV and smoothed to 2ms in OLV/ODV, matching Swete LXX εἰ δὲ μὴ ἀγχιστεύεις and several Hebrew MSS). SWETE LXX JSON ARTIFACT ALERT: The duplicated Greek clause in the Swete LXX source JSON (Ἐγώ εἰμι ἀγχιστεῦσαι, κἀγώ εἰμι μετὰ σέ. ὁ δὲ εἶπεν Ἐγώ εἰμι ἀγχιστεύσω) is a mechanical Swete/XML alignment dittography artifact, NOT a genuine ancient Septuagint variant! Overrides OSHB glosses on עַמִּי (‘my people’) and גָּאַל (‘redeem’). VERIFIED DSS BOUNDARY: Final extant verse of 2QRuthᵃ (2Q16, 4:3–4)—zero Qumran manuscripts of Ruth survive anywhere across 4:5–22."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "RUT-04-P1",
+      "is_poetry": false,
+      "analytical": "And Boaz said, “On [the] day of your [sg.] acquiring the field from [the] hand of Naomi, also from [with] Ruth the Moabitess, [the] wife of the dead [man], you [sg.] have acquired [her] to raise-up [the] name of the dead [man] upon his inheritance.”",
+      "literary": "Boaz responded, “The moment you purchase the field out of Naomi’s hand, you must take Ruth the Moabite as well—the widow of the departed man—so that the name of the deceased may stand raised upon his inheritance.”",
+      "dynamic": "Then Boaz added, “On the day you buy the field from Naomi, you must also marry Ruth the Moabite, the dead man’s widow, in order to preserve the deceased man’s name on his ancestral land.”",
+      "exegetical_note": "MASORETIC KETIV/QERE #12 OF 13 (4:5 — PRIMARY TEXTUAL CRUX OF RUTH): Ketiv writes 1cs קניתי (‘I acquire / I have acquired’), whereas Qere reads 2ms קָנִיתָה (qānîtā, spelled with rare paragogic he -āh in WLC, ‘you acquire / you must acquire’). All three primary tiers follow Masoretic Qere (2ms), supported by Swete LXX (καὶ αὐτὴν κτήσασθαί σε δεῖ ‘you must acquire her also’), Latin Vulgate (debes accipere ‘you must take’), and Syriac Peshitta, stating the legal condition binding Ruth’s marriage to the purchase of Elimelech’s field (harmonizing with Boaz’s summary in v. 10). Under the alternative Ketiv 1cs reading (favored by several modern commentators, though not the ancient versions), Boaz announces: ‘On the day you buy the field from Naomi and from Ruth the Moabite, I myself am acquiring the widow of the dead man to raise up his name on his inheritance’—explaining why the kinsman immediately balks in v. 6, realizing an heir born to Boaz and Ruth would reclaim the field he had just purchased! THREE CRITICAL OSHB OVERRIDES: (1) Token #8 וּמֵאֵת (tagged H853 ‘mark of the accusative’) is actually compound preposition מִן + אֵת (‘and from [with]’ Ruth, NOT the direct object marker, though often construed inclusively with Qere); (2) לְהָקִים (Hiphil inf. const. of קוּם H6965, ‘to raise up’) strictly overrides corrupted gloss ‘Leb Qamay’; (3) עַל (‘upon’) overrides ‘forasmuch as.’ Locked נַחֲלָה (H5159, ‘inheritance’) joins redemption (Lev 25:25) with levirate name-preservation (Deut 25:5–6). Zero Qumran manuscripts survive across 4:5–22."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "RUT-04-P1",
+      "is_poetry": false,
+      "analytical": "And the kinsman-redeemer said, “I am not able to redeem [it] for myself, lest I ruin my inheritance. Redeem for yourself—you [sg.]—my right-of-redemption, for I am not able to redeem [it].”",
+      "literary": "At that the kinsman-redeemer replied, “Then I cannot redeem it myself, lest I bring ruin upon my own inheritance. Claim my right of redemption as your own, for I am unable to redeem it.”",
+      "dynamic": "At that, the closer redeemer replied, “Then I cannot redeem it for myself, or I might jeopardize my own estate. You take my right of redemption for yourself, because I cannot redeem it.”",
+      "exegetical_note": "MASORETIC KETIV/QERE #13 OF 13 (4:6): Ketiv writes plene infinitive construct לגאול while Qere reads defective לִגְאָל (phonetically shortened with qamets-hatuf before maqqef in לִגְאָל־לִי); primary tiers follow Qere. The unnamed relative’s abrupt reversal exposes financial self-interest: purchasing land whose title would ultimately pass to a son credited to Mahlon’s line (v. 5) threatened to dilute his own patrimony (locked נַחֲלָה H5159, ‘inheritance’; Hiphil אַשְׁחִית, שָׁחַת H7843, ‘ruin/impair’). Introduces abstract noun גְּאֻלָּה (‘right of redemption,’ H1353; Swete LXX ἀγχιστείαν, recurring in v. 7) alongside four forms of locked גָּאַל (H1350). Zero Qumran manuscripts survive across 4:5–22."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "RUT-04-P1",
+      "is_poetry": false,
+      "analytical": "Now this [was the custom] formerly in Israel concerning the redemption and concerning the exchange, to confirm every matter: a man drew-off his sandal and gave [it] to his neighbor; and this [was] the attestation in Israel.",
+      "literary": "Now this was the custom in former times in Israel concerning redemption and exchange, to confirm any transaction: a man would pull off his sandal and hand it to the other party. This was the manner of attestation in Israel.",
+      "dynamic": "Now in earlier times in Israel, to make any transaction involving redemption or transfer of property legally binding, a man would take off his sandal and hand it to the other party. That served as a formal legal confirmation in Israel.",
+      "exegetical_note": "The narrator inserts an antiquarian footnote (לְפָנִים בְּיִשְׂרָאֵל ‘formerly in Israel,’ signaling historical distance from the Judges era, cf. 1 Sam 9:9) explaining the legal sandal custom. CRUCIAL LEGAL CONTRAST WITH DEUT 25:9: Whereas Deuteronomy prescribes a shaming ritual in which a widow pulls off a refusing brother-in-law’s sandal and spits in his face, here the renouncing kinsman peacefully removes his own sandal (שָׁלַף אִישׁ נַעֲלוֹ, נַעַל H5275) and hands it to Boaz as an amicable attestation (הַתְּעוּדָה, H8584; Swete LXX μαρτύριον) transferring land and redemption rights—closely paralleling ancient Near Eastern (Nuzi) property-transfer rites! TWO OSHB OVERRIDES: Late Biblical Hebrew Piel infinitive לְקַיֵּם (קוּם H6965, ‘to confirm/validate’) strictly overrides corrupted Athbash gloss ‘Leb Qamay,’ and עַל (2×) overrides ‘forasmuch as.’ Swete LXX expands ‘to his neighbor’ with τῷ ἀγχιστεύοντι τὴν ἀγχιστείαν αὐτοῦ (‘to the one redeeming his right of redemption’). Zero Qumran manuscripts survive across 4:5–22."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "RUT-04-P1",
+      "is_poetry": false,
+      "analytical": "So the kinsman-redeemer said to Boaz, “Buy [it] for yourself.” And he drew-off his sandal.",
+      "literary": "So the kinsman-redeemer said to Boaz, “Buy it for yourself,” and he pulled off his sandal.",
+      "dynamic": "So the closer redeemer told Boaz, “Buy it for yourself,” and he took off his sandal.",
+      "exegetical_note": "Executes the legal renunciation described in v. 7 with crisp economy: the kinsman utters the formal transfer imperative קְנֵה־לָךְ (‘Buy [it] for yourself!’) and draws off his sandal (וַיִּשְׁלֹף נַעֲלוֹ). MORPHOLOGICAL TRAP IN OSHB: Pausal 2ms preposition לָךְ (‘for yourself’) is identical in pointing to contextual 2fs לָךְ, causing OSHB’s automated parser to tag it erroneously as Sp2fs (2nd feminine singular) even though the speaker is unmistakably addressing Boaz! Swete LXX harmonizes explicitly with vv. 6–7 by adding τὴν ἀγχιστείαν μου (‘my right of redemption’) and καὶ ἔδωκεν αὐτῷ (‘and gave it to him’). Zero Qumran manuscripts survive across 4:5–22."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "RUT-04-P1",
+      "is_poetry": false,
+      "analytical": "Then Boaz said to the elders and all the people, “Witnesses [are] you [pl.] today that I have acquired all that [belonged] to Elimelech, and all that [belonged] to Chilion and Mahlon, from [the] hand of Naomi.",
+      "literary": "Then Boaz declared to the elders and all the people, “You are witnesses this day that I have bought from the hand of Naomi everything that belonged to Elimelech and everything that belonged to Chilion and Mahlon.",
+      "dynamic": "Then Boaz announced to the elders and all the townspeople gathered there, “Today you are witnesses that I have purchased from Naomi everything that belonged to Elimelech, as well as everything that belonged to Chilion and Mahlon.",
+      "exegetical_note": "Boaz solemnly calls the ten elders and the gathered townspeople (כָּל־הָעָם, overriding automated OSHB gloss ‘kinsman’ on הָעָם) as public legal witnesses (עֵדִים אַתֶּם הַיּוֹם, framed as an inclusio at the start of v. 9 and end of v. 10!). Notably, Boaz lists ‘Chilion and Mahlon’ in reverse order from 1:2, 5—perhaps saving Mahlon’s name for last so it links smoothly into v. 10, where Ruth is finally identified as Mahlon’s widow! Zero Qumran manuscripts survive across 4:5–22."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "RUT-04-P1",
+      "is_poetry": false,
+      "analytical": "And also Ruth the Moabitess, [the] wife of Mahlon, I have acquired for myself as a wife, to raise-up [the] name of the dead [man] upon his inheritance, so that [the] name of the dead [man] shall not be cut-off from among his brothers and from [the] gate of his place. Witnesses [are] you [pl.] today!”",
+      "literary": "Furthermore, Ruth the Moabite, Mahlon’s widow, I have taken to be my wife—to raise up the deceased man’s name upon his inheritance, so that his name will not be cut off from his brothers or from the gate of his homeland. Today you are witnesses!”",
+      "dynamic": "Furthermore, I have taken Ruth the Moabite, Mahlon’s widow, to be my wife, in order to preserve the deceased man’s name on his ancestral property, so that his name will never vanish from among his relatives or from the gate of his hometown. Today you are witnesses!”",
+      "exegetical_note": "For the first time in the entire book, Ruth is explicitly named as אֵשֶׁת מַחְלוֹן (‘the wife/widow of Mahlon’). Boaz’s lofty covenant purpose—to raise up (לְהָקִים, Hiphil inf. const. of קוּם H6965, strictly overriding OSHB gloss ‘Leb Qamay’) the dead man’s name on his inheritance (locked נַחֲלָה H5159) so that it is never cut off (locked Niphal יִכָּרֵת, כָּרַת H3772) from his kinsmen or the civic memory of Bethlehem’s gate (מִשַּׁעַר מְקוֹמוֹ)—contrasts sharply with the unnamed kinsman’s self-protective refusal in v. 6! Swete LXX renders ‘from the gate of his place’ as ἐκ τῆς φυλῆς λαοῦ αὐτοῦ (‘from the tribe of his people,’ echoing 3:11). Zero Qumran manuscripts survive across 4:5–22."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "RUT-04-P1",
+      "is_poetry": false,
+      "analytical": "And all the people who [were] in the gate and the elders said, “[We are] witnesses! May YHWH make the woman who [is] coming into your [sg.] house like Rachel and like Leah, the two of whom [mp.] built [the] house of Israel! And act-worthily [gain strength/standing] in Ephrathah, and proclaim [make] a name in Bethlehem!",
+      "literary": "Every one of the people in the gate, together with the elders, declared, “We stand as witnesses! May Yahweh grant that this woman entering your home become like Rachel and Leah—both of whom built the house of Israel. Act worthily in Ephrathah, and make a celebrated name in Bethlehem!",
+      "dynamic": "All the townspeople at the gate and the elders replied, “We are witnesses! May Yahweh make this woman who is entering your home like Rachel and Leah, the two who built the house of Israel. May you prosper with honor in Ephrathah and gain an enduring name in Bethlehem!",
+      "exegetical_note": "The Bethlehem community seals the legal witness with an exuberant nuptial blessing invoking יְהוָה (H3068, 1st of 4× in ch. 4; note Swete LXX splits the speech so the people declare Μάρτυρες and the elders pronounce the blessing). Remarkably, Israel’s elders welcome Ruth the Moabite into full equality with Jacob’s matriarchs Rachel and Leah (Gen 29–30, listing Rachel first, with locked בָּנָה H1129 ‘built’—and note masculine suffix שְׁתֵּיהֶם ‘the two of them,’ matching 1:19!). Completes the book’s triad of locked חַיִל (H2428): Boaz’s standing (2:1) and Ruth’s noble character (3:11) blossom into the imperative blessing עֲשֵׂה־חַיִל (‘act worthily / prosper in standing’) in Ephrathah and ‘proclaim/make a name’ (וּקְרָא־שֵׁם) in Bethlehem! Swete LXX alters 2ms imperative עֲשֵׂה into 3cp aorist καὶ ἐποίησαν δύναμιν (‘and they wrought strength,’ referring back to Rachel and Leah). Overrides OSHB glosses on הָעָם (‘people’) and בֵּית (‘house,’ 2×). Zero Qumran manuscripts survive across 4:5–22."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "RUT-04-P1",
+      "is_poetry": false,
+      "analytical": "And may your [sg.] house be like [the] house of Perez, whom Tamar bore to Judah, from the seed [offspring] which YHWH will give to you [sg.] from this young-woman.”",
+      "literary": "And out of the offspring Yahweh will bestow upon you through this young woman, may your household flourish like that of Perez, the son Tamar bore to Judah.”",
+      "dynamic": "And through the offspring Yahweh grants you by this young woman, may your household prosper just like Perez’s, the line Tamar gave to Judah.”",
+      "exegetical_note": "Second stanza of the elders’ blessing invokes יְהוָה (H3068, 2nd of 4× in ch. 4) and locked זֶרַע (H2233, ‘seed / offspring’; Swete LXX σπέρματος), daringly linking Ruth the Moabite widow to Tamar the Canaanite widow of Gen 38! Just as Tamar secured levirate justice to perpetuate Judah’s line through Perez—ancestral founder of Bethlehem’s clans—so Ruth will perpetuate that same Judahite line toward David (vv. 18–22) and ultimately the Messiah (Matt 1:3–6, where both Tamar and Ruth are explicitly named!). Overrides OSHB gloss ‘between’ on בֵיתְךָ and כְּבֵית. Zero Qumran manuscripts survive across 4:5–22."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "RUT-04-P2",
+      "is_poetry": false,
+      "analytical": "So Boaz took Ruth, and she became his wife, and he went-in to her; and YHWH gave her conception, and she bore a son.",
+      "literary": "So Boaz took Ruth, and she became his wife. When he went in to her, Yahweh granted her conception, and she bore a son.",
+      "dynamic": "So Boaz married Ruth, and they came together as husband and wife. Yahweh enabled her to conceive, and she gave birth to a son.",
+      "exegetical_note": "Only the second time in the entire book (matching 1:6, where Yahweh gave bread to his people) that the narrator directly attributes an event to יְהוָה (H3068, 3rd of 4× in ch. 4): after a decade of childless marriage in Moab (1:4), וַיִּתֵּן יְהוָה לָהּ הֵרָיוֹן (‘Yahweh gave her conception,’ הֵרָיוֹן H2032; Swete LXX κύησιν), echoing Yahweh’s sovereign opening of matriarchal wombs in Genesis (Gen 21:1–2; 25:21; 29:31; 30:22). Notably, Swete LXX abbreviates the opening clauses by omitting וַתְּהִי־לוֹ לְאִשָּׁה וַיָּבֹא אֵלֶיהָ (‘and she became his wife and he went in to her’). Zero Qumran manuscripts survive across 4:5–22."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "RUT-04-P2",
+      "is_poetry": false,
+      "analytical": "And the women said to Naomi, “Blessed [be] YHWH, who has not caused a kinsman-redeemer to cease for you [sg.] today! And may his name be proclaimed in Israel!",
+      "literary": "Then the women exclaimed to Naomi, “Praised be Yahweh, who has not left you bereft of a kinsman-redeemer today! May this child’s name win renown throughout Israel!",
+      "dynamic": "Then the women of Bethlehem said to Naomi, “Praise be to Yahweh, who today has not denied you a family redeemer! May his name be celebrated across all of Israel!",
+      "exegetical_note": "The women of Bethlehem—whose stunned cry ‘Is this Naomi?’ greeted her empty arrival in 1:19—now erupt in joyful praise of יְהוָה (H3068, 4th and final occurrence in ch. 4; 18th of 18× in Ruth!). STARTLING THEOLOGICAL CLIMAX: Locked גֹּאֵל (H1350, ‘kinsman-redeemer,’ 23rd and final occurrence of the root גָּאַל/גְּאֻלָּה in Ruth, overriding OSHB gloss ‘redemption’) is applied here not to Boaz, but to the newborn infant Obed himself (paired with Hiphil הִשְׁבִּית from locked שָׁבַת H7673, ‘has not caused to cease / left you without’)! Closing prayer וְיִקָּרֵא שְׁמוֹ בְּיִשְׂרָאֵל (‘may his name be proclaimed/renowned in Israel’) looks forward to Obed’s royal grandson David (Swete LXX alters ‘his name’ שְׁמוֹ to ‘your name’ τὸ ὄνομά σου). Zero Qumran manuscripts survive across 4:5–22."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "RUT-04-P2",
+      "is_poetry": false,
+      "analytical": "And he shall be to you [sg.] a restorer of life [soul] and a sustainer of your [sg.] old-age [gray-hair]; for your [sg.] daughter-in-law, who loves you [sg.], has borne him—she who [is] better to you [sg.] than seven sons.”",
+      "literary": "To you he will be a restorer of life, sustaining you in your gray years; for your own daughter-in-law has borne him—she who loves you, and proves better for you than seven sons.”",
+      "dynamic": "This little one will breathe fresh life into you and care for you through your later years. Your daughter-in-law, who loves you deeply, is his mother—and she is a greater blessing to you than seven sons!”",
+      "exegetical_note": "Gathers the book’s deepest thematic threads into one luminous tribute. First, לְמֵשִׁיב נֶפֶשׁ (Hiphil participle of Leitwort שׁוּב H7725 + locked נֶפֶשׁ H5315, literally ‘one who restores life/soul’; Swete LXX ἐπιστρέφοντα ψυχήν, echoing Ps 19:8 [Eng. 19:7]; 23:3) crowns the 15-fold שׁוּב motif of Ruth (12× in ch. 1!), paired with Pilpel infinitive וּלְכַלְכֵּל (‘to sustain/nourish,’ כּוּל H3557, recalling Joseph sustaining aged Jacob in Gen 45:11; 47:12; 50:21). Second, the women utter one of the most remarkable affirmations of womanhood in ancient literature: Ruth, ‘who loves you’ (locked אָהַב H157—the sole occurrence of ‘love’ in Ruth!), is ‘better to you than seven sons’ (locked טוֹב H2896, surpassing the biblical symbol of ideal filial completeness, cf. 1 Sam 1:8; 2:5; Job 1:2!). Zero Qumran manuscripts survive across 4:5–22."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "RUT-04-P2",
+      "is_poetry": false,
+      "analytical": "And Naomi took the child and laid him in her bosom [lap], and she became a nurse [guardian] to him.",
+      "literary": "So Naomi gathered the child into her arms, cradling him against her bosom, and tended him as his nurse.",
+      "dynamic": "Naomi took the child into her arms, held him close against her chest, and cared for him as his nurse.",
+      "exegetical_note": "Quiet, tender reversal of 1:5: the woman left bereft of her two children (יְלָדֶיהָ, 1:5) now cradles הַיֶּלֶד (‘the child,’ יֶלֶד H3206) against her bosom/lap (בְחֵיקָהּ, חֵיק H2436; Swete LXX εἰς τὸν κόλπον αὐτῆς—a gesture of both maternal affection and quasi-adoptive kinship recognition, cf. Gen 30:3; 48:12). Feminine Qal active participle לְאֹמֶנֶת (אָמַן H539, ‘nurse / foster caregiver / guardian’; Swete LXX εἰς τιθηνόν, cf. Num 11:12; 2 Sam 4:4) depicts Naomi’s renewed vitality and joyful purpose. Zero Qumran manuscripts survive across 4:5–22."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "RUT-04-P2",
+      "is_poetry": false,
+      "analytical": "And the neighbor-women called a name for him, saying, “A son has been born to Naomi!” And they called his name Obed; he [was] [the] father of Jesse, [the] father of David.",
+      "literary": "The women of the neighborhood bestowed a name upon the boy, crying, “A son is born for Naomi!” Obed is what they called him—he who became father to Jesse, father to David.",
+      "dynamic": "The neighbor women gave the boy a name, declaring, “To Naomi a son is born!” So they named him Obed. He became the father of Jesse, who was the father of David.",
+      "exegetical_note": "In the sole instance in the Hebrew Bible where neighbor women (הַשְּׁכֵנוֹת, H7934) confer a child’s name, they celebrate Naomi’s restored lineage—יֻלַּד־בֵּן לְנָעֳמִי (‘A son has been born to Naomi!’)—and name him עוֹבֵד (‘Obed,’ H5744, ‘Servant/Worshipper,’ strictly overriding automated OSHB gloss ‘worshipper’ as a proper name; spelled plene עוֹבֵד here and in v. 21, defective עֹבֵד in v. 22). The closing six words abruptly widen the village idyll onto Israel’s grand redemptive horizon: ‘he was the father of Jesse, the father of David’—revealing that a Moabite widow’s steadfast love helped shape Israel’s royal messianic dynasty! Zero Qumran manuscripts survive across 4:5–22."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "RUT-04-P3",
+      "is_poetry": false,
+      "analytical": "Now these [are the] generations [account] of Perez: Perez fathered [begot] Hezron,",
+      "literary": "Now these are the generations of Perez: Perez fathered Hezron,",
+      "dynamic": "This is the family line of Perez: Perez was the father of Hezron,",
+      "exegetical_note": "WLC opens the second Masoretic paragraph break of ch. 4 (matching 4:1), launching a symmetrical ten-generation genealogy from Perez to David (vv. 18–22; parallel in 1 Chr 2:5–15; Matt 1:3–6; Luke 3:31–33). Formula וְאֵלֶּה תּוֹלְדוֹת פָּרֶץ (‘Now these are the generations of Perez,’ locked תּוֹלְדוֹת H8435; Swete LXX Καὶ αὗται αἱ γενέσεις Φάρες) deliberately echoes the structural toledot headings of Genesis (Gen 2:4; 5:1; 11:10, 27; 37:2)—casting Ruth as a direct bridge between patriarchal promise and Davidic kingship! Zero Qumran manuscripts survive across 4:5–22."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "RUT-04-P3",
+      "is_poetry": false,
+      "analytical": "and Hezron fathered [begot] Ram, and Ram fathered [begot] Amminadab,",
+      "literary": "and Hezron fathered Ram, and Ram fathered Amminadab,",
+      "dynamic": "Hezron was the father of Ram, Ram was the father of Amminadab,",
+      "exegetical_note": "Continues the ten-name lineage (generations 2–4: Hezron, Ram, Amminadab). TEXT-CRITICAL NOTE: For MT רָם (‘Ram,’ H7410, overriding truncated automated OSHB gloss ‘Ram. See also’), Swete LXX reads Ἀρράν / Ἁρράν (cf. Matt 1:3–4 Ἀράμ; Luke 3:33 Ἀρνί/Ἀράμ). Proper name עַמִּינָדָב (‘Amminadab,’ H5992) strictly overrides automated etymology gloss ‘my kinsman is noble.’ Zero Qumran manuscripts survive across 4:5–22."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "RUT-04-P3",
+      "is_poetry": false,
+      "analytical": "and Amminadab fathered [begot] Nahshon, and Nahshon fathered [begot] Salmah [Salmon],",
+      "literary": "and Amminadab fathered Nahshon, and Nahshon fathered Salmon,",
+      "dynamic": "Amminadab was the father of Nahshon, Nahshon was the father of Salmon,",
+      "exegetical_note": "Records generations 5–6: Nahshon (נַחְשׁוֹן, H5177, tribal leader of Judah during the Sinai wilderness census, Num 1:7; 2:3; 7:12; Exod 6:23) and Salmah/Salmon. MT ORTHOGRAPHIC VARIATION: Right across consecutive verses, MT spells the exact same ancestor שַׂלְמָה (‘Salmah,’ H8009, cf. 1 Chr 2:11 ‘Salma’) here in v. 20 and שַׂלְמוֹן (‘Salmon,’ H8012) in v. 21, whereas Swete LXX harmonizes both occurrences to Σαλμάν (4:20–21; Matt 1:4–5 Σαλμών). OAV preserves exact MT spelling ‘Salmah [Salmon]’ while OLV and ODV harmonize smoothly to ‘Salmon.’ Zero Qumran manuscripts survive across 4:5–22."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "RUT-04-P3",
+      "is_poetry": false,
+      "analytical": "and Salmon fathered [begot] Boaz, and Boaz fathered [begot] Obed,",
+      "literary": "and Salmon fathered Boaz, and Boaz fathered Obed,",
+      "dynamic": "Salmon was the father of Boaz, Boaz was the father of Obed,",
+      "exegetical_note": "Links generations 7–8—placing Boaz in the honored seventh position of the ten-name schematic genealogy (mirroring Enoch as seventh in Gen 5)! In Matt 1:5, NT tradition names Rahab of Jericho as Salmon’s wife and Boaz’s mother, further accentuating Israel’s inclusion of faithful foreign women in the Davidic-Messianic lineage. Notice MT shifts from שַׂלְמָה (v. 20) to שַׂלְמוֹן (‘Salmon,’ H8012) here, and spells Obed plene עוֹבֵד (matching v. 17; contrast defective עֹבֵד in v. 22). Overrides OSHB glosses on בֹּעַז (‘quickness’) and עוֹבֵד (‘worshipper’). Zero Qumran manuscripts survive across 4:5–22."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "RUT-04-P3",
+      "is_poetry": false,
+      "analytical": "and Obed fathered [begot] Jesse, and Jesse fathered [begot] David.",
+      "literary": "and Obed fathered Jesse, and Jesse fathered David.",
+      "dynamic": "Obed was the father of Jesse, and Jesse was the father of David.",
+      "exegetical_note": "Seals the Book of Ruth with the tenth and climactic generation—King David (דָּוִד, H1732), completing a symmetrical ten-generation toledot (mirroring the ten-name structures of Gen 5 and Gen 11, where selective telescoping highlights theological continuity rather than exhaustive chronology). Note MT orthographic shifts here: defective עֹבֵד (vs. plene עוֹבֵד in vv. 17, 21) and pausal יִשָׁי before contextual יִשַׁי (‘Jesse’). From famine, exile, and barren widowhood in 1:1–5, Yahweh’s quiet providence working through everyday covenant loyalty (חֶסֶד) culminates in Israel’s royal shepherd-king and the messianic genealogy of Matt 1:3–6! Zero Qumran manuscripts survive across 4:5–22."
+    }
+  ]
+}

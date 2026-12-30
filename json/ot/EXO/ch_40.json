@@ -1,0 +1,371 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 40,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-40-P1",
+      "title": "Yahweh’s Command to Erect and Consecrate the Tabernacle",
+      "start_verse": 1,
+      "end_verse": 16
+    },
+    {
+      "id": "EXO-40-P2",
+      "title": "Moses Erects and Furnishes the Tabernacle",
+      "start_verse": 17,
+      "end_verse": 33
+    },
+    {
+      "id": "EXO-40-P3",
+      "title": "The Cloud and the Glory of Yahweh Fill the Tabernacle",
+      "start_verse": 34,
+      "end_verse": 38
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-40-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying,",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "WLC opens a major paragraph break launching the climactic final chapter of Exodus (vv. 1–16 divine command and compliance summary; vv. 17–33 sevenfold erection of the sanctuary; vv. 34–38 indwelling cloud and glory climax). DIVINE-NAME AUDIT FOR CH. 40: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 14× across Exodus 40 (vv. 1, 16, 19, 21, 23 [2×], 25 [2×], 27, 29, 32, 34, 35, 38—completing the exact canonical total of 397× H3068 in Exodus); neither H3069, H3050, H136, H430, H410, any Masoretic Ketiv/Qere pair, nor any poetic verse occurs in ch. 40. VERIFIED QUMRAN DSS BOUNDS FOR CH. 40: Archaic scroll 4QExod-Levᶠ (4Q17, DJD XII, c. 250 BCE) is extant strictly at 40:7–27 (confirming MT’s sequence including the bronze basin commands at vv. 7 and 11 against Swete LXX), and 4QpaleoGen-Exodˡ (4Q11, DJD IX) preserves tiny Paleo-Hebrew scraps strictly at 40:15–16; 4QpaleoExodᵐ (4Q22) breaks off at 37:16 and is wholly non-extant in ch. 40, as are all other Qumran Exodus scrolls. SWETE LXX STRUCTURAL OVERVIEW: Swete LXX 40:1–6a aligns with MT 40:1–6 (here Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων), after which Swete LXX omits the bronze basin (40:7, 11, 30–32), entrance screen (40:28), and courtyard offerings (40:29b), yielding 32 Greek verses vs. 38 MT verses—with the entire Cloud Climax of MT 40:34–38 fully preserved six verses earlier at Swete LXX 40:28–32."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-40-P1",
+      "is_poetry": false,
+      "analytical": "“On [the] day of the first month, on [the] first [day] of the month, you shall erect [the] dwelling-place [tabernacle] of [the] tent of meeting.",
+      "literary": "“On the first day of the first month you shall erect the tabernacle of the tent of meeting.",
+      "dynamic": "“On the first day of the first month, set up the tabernacle, the tent of meeting.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Hiphil yiqtol תָּקִים (קוּם H6965, ‘you shall erect / set up’) prints cipher gloss ‘Leb Qamay.’ Double calendrical specification בְּיוֹם־הַחֹדֶשׁ הָרִאשׁוֹן בְּאֶחָד לַחֹדֶשׁ (lit. ‘on the day of the first month, on the first of the month’—1 Abib/Nisan, the spring New Year inaugurated at the Exodus in 12:2 and echoing Noah’s unveiling of the ark in Gen 8:13; Swete LXX 40:2 adds νουμηνίᾳ ‘at the new moon’) marks the Tabernacle’s erection as a liturgical new creation exactly one year after deliverance from Egypt (v. 17). Triple construct מִשְׁכַּן אֹהֶל מוֹעֵד unites both locked sanctuary designations (מִשְׁכָּן H4908 ‘dwelling-place / tabernacle’ and אֹהֶל מוֹעֵד H168 + H4150 ‘tent of meeting’; Swete LXX simplifies to τὴν σκηνὴν τοῦ μαρτυρίου ‘the tent of testimony’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-40-P1",
+      "is_poetry": false,
+      "analytical": "And you shall put there the ark of the testimony [covenant-stipulation], and you shall screen over the ark with the curtain [inner-veil].",
+      "literary": "You shall place the ark of the testimony there and screen the ark with the curtain.",
+      "dynamic": "Place the ark of the covenant tablets inside it, and shield the ark behind the inner curtain.",
+      "exegetical_note": "OSHB OVERRIDE: Preposition עַל (H5921, ‘over / before’) prints ‘forasmuch as.’ Directs installation from the innermost zone of holiness outward: locked אֲרוֹן הָעֵדוּת (H727 + H5715, ‘ark of the testimony / covenant tablets’) is placed first inside the Most Holy Place and immediately shielded by locked הַפָּרֹכֶת (H6532, ‘curtain [inner-veil] / inner curtain,’ strictly distinct from outer entrance screen מָסָךְ in v. 5) through Qal weqatal וְסַכֹּתָ (סָכַךְ H5526, ‘screen / shield,’ cognate with מָסָךְ and echoing the cherubim’s shielding wings in 25:20; 37:9; token 9 אֶת־ H854 functions instrumentally ‘with the curtain’). SWETE LXX CONDENSATION: Swete LXX 40:3 omits וְשַׂמְתָּ שָׁם (‘and you shall put there’), condensing directly to καὶ σκεπάσεις τὴν κιβωτὸν τοῦ μαρτυρίου τῷ καταπετάσματι."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-40-P1",
+      "is_poetry": false,
+      "analytical": "And you shall bring in the table and arrange its arrangement [ordered-setting]; and you shall bring in the lampstand and cause its lamps to go up [set up and light its lamps].",
+      "literary": "Then you shall bring in the table and arrange its setting, and you shall bring in the lampstand and set up its lamps.",
+      "dynamic": "Next, bring in the table and arrange everything that belongs on it. Bring in the lampstand as well, and set up and light its lamps.",
+      "exegetical_note": "Moves outward into the Holy Place with the opposing north–south pair. Cognate accusative וְעָרַכְתָּ אֶת־עֶרְכּוֹ (Qal עָרַךְ H6186 ‘arrange in order’ + noun עֵרֶךְ H6187 ‘orderly row / arrangement’; mirrored by Swete LXX 40:4 cognate προθήσεις τὴν πρόθεσιν αὐτῆς) prescribes setting the twelve loaves of the bread of the Presence (specified in v. 23; Lev 24:6–8) and golden vessels upon הַשֻּׁלְחָן (‘the table’). Paired with locked הַמְּנֹרָה (H4501, ‘the lampstand,’ never anachronistic ‘candlestick’) and Hiphil weqatal וְהַעֲלֵיתָ (עָלָה H5927, lit. ‘cause to ascend,’ idiomatically mounting and kindling its seven olive-oil lamps נֵרֹתֶיהָ, H5216; cf. 25:37; 30:8; Swete LXX ἐπιθήσεις τοὺς λύχνους αὐτῆς)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-40-P1",
+      "is_poetry": false,
+      "analytical": "And you shall set the altar of gold for incense before [the face of] [the] ark of the testimony [covenant-stipulation], and you shall put [the] screen of the entrance for the dwelling-place [tabernacle].",
+      "literary": "You shall place the golden altar for incense before the ark of the testimony, and hang the screen for the entrance of the tabernacle.",
+      "dynamic": "Set the gold incense altar in front of the ark of the covenant tablets, and hang the screen at the entrance of the tabernacle.",
+      "exegetical_note": "Completes the interior Holy Place with locked מִזְבַּח הַזָּהָב לִקְטֹרֶת (‘the golden altar for incense,’ H4196 + H2091 + H7004; prescribed in 30:1–10) positioned along the central east–west liturgical axis לִפְנֵי אֲרוֹן הָעֵדֻת (‘before the ark of the testimony,’ i.e., directly outside the inner curtain as v. 26 confirms), sealed from the outer courtyard by locked מָסַךְ הַפֶּתַח (‘the screen for the entrance,’ מָסָךְ H4539, kept distinct from inner veil פָּרֹכֶת in v. 3). SIGNIFICANT SWETE LXX NOTE: Swete LXX 40:5 retains the golden incense altar command (τὸ θυσιαστήριον τὸ χρυσοῦν εἰς τὸ θυμιᾷν) and its installation at LXX 40:24–25 (= MT 40:26–27) even though Swete LXX completely omitted the incense altar’s manufacture across chs. 35–39. Note archaic plene Qal weqatal spelling וְנָתַתָּה (repeated in v. 6)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-40-P1",
+      "is_poetry": false,
+      "analytical": "And you shall set [the] altar of the burnt-offering before [the] entrance of [the] dwelling-place [tabernacle] of [the] tent of meeting.",
+      "literary": "You shall set the altar of burnt offering before the entrance of the tabernacle of the tent of meeting.",
+      "dynamic": "Place the altar for burnt offerings directly in front of the entrance to the tabernacle, the tent of meeting.",
+      "exegetical_note": "Steps outward into the open courtyard with locked מִזְבַּח הָעֹלָה (H4196 + H5930, ‘altar of burnt offering’—the bronze-overlaid courtyard altar of 27:1–8; 38:1–7) positioned directly before פֶּתַח מִשְׁכַּן אֹהֶל־מוֹעֵד (‘the entrance of the tabernacle of the tent of meeting,’ echoing the combined title of v. 2). SWETE LXX SHIFT BEGINS AT LXX 40:6b: While Swete LXX 40:6a renders MT 40:6 (καὶ τὸ θυσιαστήριον τῶν καρπωμάτων θήσεις παρὰ τὰς θύρας τῆς σκηνῆς τοῦ μαρτυρίου), Swete LXX then completely omits MT 40:7 (the bronze basin) and attaches a compressed rendering of MT 40:8a directly onto LXX 40:6b (καὶ περιθήσεις τὴν σκηνήν, καὶ πάντα τὰ αὐτῆς ἁγιάσεις κύκλῳ)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-40-P1",
+      "is_poetry": false,
+      "analytical": "And you shall set the basin [laver] between [the] tent of meeting and between the altar, and you shall put water there.",
+      "literary": "And you shall set the basin between the tent of meeting and the altar, and put water in it.",
+      "dynamic": "Set the bronze basin between the tent of meeting and the altar, and fill it with water.",
+      "exegetical_note": "MAJOR SWETE LXX OMISSION & VERIFIED QUMRAN WITNESS (4Q17): Swete LXX COMPLETELY OMITS MT 40:7 (the bronze washbasin, הַכִּיֹּר H3595, locked ‘basin [laver],’ cf. 30:18; 38:8)—along with its anointing in v. 11 and installation/washing in vv. 30–32—because Swete LXX relocated the basin-washing rubric earlier into its construction notice at LXX 38:27. Consequently, the Greek verse numbered LXX 40:7 already translates MT 40:9 (anointing the tabernacle), initiating a two-verse alignment shift across ch. 40. Crucially, the archaic Dead Sea Scroll 4QExod-Levᶠ (4Q17, DJD XII, c. 250 BCE) begins its extant ch. 40 coverage right here (40:7–27), proving that MT’s inclusion of the bronze basin commands in ch. 40 was already established by the third century BCE. Note pausal מָיִם (‘water,’ H4325)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-40-P1",
+      "is_poetry": false,
+      "analytical": "And you shall set up the courtyard all around, and you shall hang [put] [the] screen of [the] gate of the courtyard.",
+      "literary": "You shall set up the courtyard all around and hang the screen for the gate of the courtyard.",
+      "dynamic": "Set up the courtyard perimeter all around, and hang the screen at the entrance gate of the courtyard.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Both occurrences of הֶחָצֵר (חָצֵר H2691a, ‘the courtyard’) print erroneous homograph gloss H2691b (‘settled abode; village’). Completes the concentric assembly blueprint moving from the innermost Ark (v. 3) outward to the linen courtyard enclosure (סָבִיב H5439 ‘all around’) sealed by locked מָסַךְ שַׁעַר הֶחָצֵר (‘screen of the gate of the courtyard,’ H4539 + H8179; cf. 27:16; 38:18). SWETE LXX OFFSET: Swete LXX loosely condensed v. 8a into LXX 40:6b (omitting the gate screen entirely); the Greek verse numbered LXX 40:8 already renders MT 40:10a (anointing the burnt-offering altar). VERIFIED QUMRAN DSS: 4QExod-Levᶠ (4Q17) is extant across 40:7–27."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-40-P1",
+      "is_poetry": false,
+      "analytical": "And you shall take the oil of the anointing and anoint the dwelling-place [tabernacle] and all that [is] in it, and you shall consecrate it and all its furnishings [utensils]; and it shall be holy [holiness].",
+      "literary": "Then you shall take the anointing oil and anoint the tabernacle and all that is in it, and consecrate it and all its furnishings, so that it shall become holy.",
+      "dynamic": "Then take the anointing oil and anoint the tabernacle and everything inside it. Consecrate it along with all its furnishings, and it will become holy.",
+      "exegetical_note": "Transitions from physical assembly (vv. 2–8) to ritual consecration (vv. 9–15, echoing 30:26–30 and fulfilled in Lev 8:10–13) through the cognate pairing of שֶׁמֶן הַמִּשְׁחָה (‘the anointing oil,’ H8081 + H4888) with Qal weqatal וּמָשַׁחְתָּ (מָשַׁח H4886, ‘anoint’), coupled with locked Piel וְקִדַּשְׁתָּ (קָדַשׁ H6942, ‘consecrate / set apart as holy’) and abstract predicate noun קֹדֶשׁ (H6944, ‘holiness / holy’). Plural כֵּלָיו (כְּלִי H3627, ‘articles / furnishings / utensils’) encompasses all interior sanctuary equipment. SWETE LXX LOCATION: MT 40:9 stands two verses earlier at Swete LXX 40:7 (καὶ λήμψῃ τὸ ἔλαιον τοῦ χρίσματος, καὶ χρίσεις τὴν σκηνὴν... καὶ ἔσται ἁγία), whereas LXX 40:9 translates MT 40:10b. VERIFIED QUMRAN DSS: 4QExod-Levᶠ (4Q17) is extant here (40:7–27)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-40-P1",
+      "is_poetry": false,
+      "analytical": "And you shall anoint [the] altar of the burnt-offering and all its utensils, and you shall consecrate the altar; and the altar shall be [a] holiness of holies [most holy].",
+      "literary": "You shall also anoint the altar of burnt offering and all its utensils, and consecrate the altar, so that the altar shall become most holy.",
+      "dynamic": "Anoint the altar for burnt offerings and all its utensils, and consecrate the altar so that it becomes most holy.",
+      "exegetical_note": "Designates the outer bronze altar (מִזְבַּח הָעֹלָה, with its bronze pots, shovels, basins, forks, and firepans, כֵּלָיו) with the Hebrew superlative sanctity formula קֹדֶשׁ קָדָשִׁים (lit. ‘holiness of holies / most holy,’ H6944; echoing 29:37)—denoting contagious holiness (whatever touches the altar becomes holy, 29:37) and affirming that although the altar stands in the outer courtyard, its atoning sacrificial service demands the highest consecration. SWETE LXX LOCATION: MT 40:10 is split across Swete LXX 40:8–9 (καὶ χρίσεις τὸ θυσιαστήριον τῶν καρπωμάτων... καὶ ἔσται ἅγιον τῶν ἁγίων), while LXX 40:10 already jumps ahead to MT 40:12 (bringing Aaron and his sons). VERIFIED QUMRAN DSS: 4QExod-Levᶠ (4Q17) is extant here (40:7–27)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-40-P1",
+      "is_poetry": false,
+      "analytical": "And you shall anoint the basin [laver] and its stand [base], and you shall consecrate it.",
+      "literary": "You shall also anoint the basin and its stand, and consecrate it.",
+      "dynamic": "Anoint the bronze basin and its stand as well, and consecrate them.",
+      "exegetical_note": "MAJOR SWETE LXX OMISSION & VERIFIED QUMRAN WITNESS (4Q17): Consistent with its omission of the bronze basin at v. 7 and vv. 30–32, Swete LXX COMPLETELY OMITS MT 40:11 (LXX 40:11 already renders MT 40:13, vesting Aaron), whereas archaic scroll 4QExod-Levᶠ (4Q17, DJD XII, extant 40:7–27) supports MT’s anointing of locked הַכִּיֹּר (H3595, ‘the basin [laver]’) and כַּנּוֹ (כֵּן H3653, ‘its stand / base,’ strictly distinct from homograph H3651 ‘so / thus’ in v. 16), harmonizing with 30:28 and Lev 8:11. Singular suffix אֹתוֹ (‘it’) treats the basin and its stand as one unified consecrated fixture."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-40-P1",
+      "is_poetry": false,
+      "analytical": "And you shall bring-near Aaron and his sons to [the] entrance of [the] tent of meeting, and you shall wash them with the water.",
+      "literary": "Then you shall bring Aaron and his sons to the entrance of the tent of meeting and wash them with water.",
+      "dynamic": "Then bring Aaron and his sons to the entrance of the tent of meeting and wash them with water.",
+      "exegetical_note": "Pivots from sanctuary furnishings to priestly investiture and consecration (vv. 12–15, summarizing the seven-day ordination instructions of Exod 29:4–9, enacted narratively in Lev 8:6–13). Cultic Hiphil וְהִקְרַבְתָּ (קָרַב H7126, ‘bring near / present’) summons Aaron and his four sons to פֶּתַח אֹהֶל מוֹעֵד (locked ‘entrance of the tent of meeting’) for ceremonial full-body washing (וְרָחַצְתָּ, רָחַץ H7364; pausal בַּמָּיִם). SWETE LXX LOCATION: MT 40:12 stands two verses earlier at Swete LXX 40:10 (καὶ προσάξεις Ἀαρὼν καὶ τοὺς υἱοὺς αὐτοῦ... καὶ λούσεις αὐτοὺς ὕδατι), while LXX 40:12 renders MT 40:14. VERIFIED QUMRAN DSS: 4QExod-Levᶠ (4Q17) is extant here (40:7–27)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-40-P1",
+      "is_poetry": false,
+      "analytical": "And you shall clothe Aaron with the garments of holiness [sacred-garments], and you shall anoint him and consecrate him, so that he may serve-as-priest to me.",
+      "literary": "You shall clothe Aaron with the sacred garments, and anoint him and consecrate him, that he may serve me as priest.",
+      "dynamic": "Dress Aaron in the sacred garments, then anoint him and consecrate him so that he may serve me as priest.",
+      "exegetical_note": "Condenses Aaron’s high-priestly vesting and anointing (28:2–39; 29:5–7) into four crisp weqatal verbs: Hiphil וְהִלְבַּשְׁתָּ (לָבַשׁ H3847, ‘clothe,’ taking a double accusative—note OSHB tags token 4 אֵת as H854 Prep ‘with’ rather than H853 object marker), Qal וּמָשַׁחְתָּ (מָשַׁח H4886, ‘anoint’), Piel וְקִדַּשְׁתָּ (קָדַשׁ H6942, ‘consecrate’), and result/purpose Piel וְכִהֵן לִי (locked כָּהַן H3547, ‘serve me as priest,’ matching 28:1, 41). Honors locked בִּגְדֵי הַקֹּדֶשׁ (‘sacred garments,’ H899 + H6944). SWETE LXX LOCATION: MT 40:13 stands two verses earlier at Swete LXX 40:11 (καὶ ἐνδύσεις Ἀαρὼν τὰς στολὰς τὰς ἁγίας... ἱερατεύειν μοι), while LXX 40:13 renders MT 40:15. VERIFIED QUMRAN DSS: 4QExod-Levᶠ (4Q17) is extant here (40:7–27)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-40-P1",
+      "is_poetry": false,
+      "analytical": "And his sons you shall bring-near, and you shall clothe them [with] tunics;",
+      "literary": "You shall also bring his sons forward and clothe them with tunics,",
+      "dynamic": "Bring his sons forward as well and dress them in their tunics.",
+      "exegetical_note": "Concise 6-token command echoing 29:8 nearly verbatim: fronted direct object וְאֶת־בָּנָיו pairs Hiphil yiqtol תַּקְרִיב (קָרַב H7126, ‘bring near / forward’) with Hiphil weqatal וְהִלְבַּשְׁתָּ (לָבַשׁ H3847, ‘clothe’) and plural כֻּתֳּנֹת (locked כְּתֹנֶת H3801, ‘tunics’; functioning synecdochically for their full priestly attire including sashes and caps, 28:40; 29:9; Lev 8:13). SWETE LXX LOCATION: MT 40:14 stands two verses earlier at Swete LXX 40:12 (καὶ τοὺς υἱοὺς αὐτοῦ προσάξεις, καὶ ἐνδύσεις αὐτοὺς χιτῶνας), while LXX 40:14 renders MT 40:16. VERIFIED QUMRAN DSS: 4QExod-Levᶠ (4Q17) is extant here (40:7–27)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-40-P1",
+      "is_poetry": false,
+      "analytical": "and you shall anoint them just as you anointed their father, so that they may serve-as-priests to me; and their anointing shall serve to become for them a priesthood of perpetuity [forever] throughout their generations.”",
+      "literary": "and anoint them just as you anointed their father, that they may serve me as priests; and their anointing shall establish for them a perpetual priesthood through all their generations.”",
+      "dynamic": "Anoint them just as you anointed their father, so that they may serve me as priests. Their anointing will establish them in a lasting priesthood throughout all their generations.”",
+      "exegetical_note": "Closes Yahweh’s installation directive (vv. 2–15) with a distinctive emphatic Hebrew verbal construction: Qal weqatal 3fs וְהָיְתָה immediately followed by Qal infinitive construct לִהְיֹת (both הָיָה H1961, lit. ‘and it shall be to become for them, their anointing...’; mirrored closely by Swete LXX 40:13 καὶ ἔσται ὥστε εἶναι αὐτοῖς χρίσμα ἱερατίας εἰς τὸν αἰῶνα—note LXX shifts verb from χρίσεις for Aaron in v. 11 to ἀλείψεις here). Noun מָשְׁחָתָם (מִשְׁחָה H4888, ‘their anointing’) institutes כְּהֻנַּת עוֹלָם (H3550 + H5769, ‘perpetual / lasting priesthood’) across all future generations (לְדֹרֹתָם), establishing the hereditary Aaronic priesthood (29:9; Num 25:13). SWETE LXX LOCATION: MT 40:15 corresponds to Swete LXX 40:13, whereas LXX 40:15 renders MT 40:17. VERIFIED QUMRAN DSS: Both 4QExod-Levᶠ (4Q17, extant 40:7–27) and tiny Paleo-Hebrew scraps of 4QpaleoGen-Exodˡ (4Q11, DJD IX, extant strictly 40:15–16) overlap here."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-40-P1",
+      "is_poetry": false,
+      "analytical": "And Moses did according to all that YHWH commanded him; so he did.",
+      "literary": "Moses carried out all that Yahweh had commanded him; thus he did.",
+      "dynamic": "Moses carried out everything just as Yahweh had commanded him; that is exactly what he did.",
+      "exegetical_note": "SECOND OF 14× H3068 TOKENS IN CH. 40 (יְהוָה, ‘YHWH’ / ‘Yahweh’). OSHB OVERRIDE: Demonstrative כֵּן (H3651, ‘so / thus’) prints ‘forasmuch as.’ Framing compliance inclusio וַיַּעַשׂ ... כֵּן עָשָׂה (‘and he did ... so he did’) echoes Noah’s ark-building obedience verbatim (וַיַּעַשׂ נֹחַ כְּכֹל אֲשֶׁר צִוָּה אֹתוֹ אֱלֹהִים כֵּן עָשָׂה, Gen 6:22) and functions as a proleptic summary encompassing both the sanctuary erection narrated immediately in vv. 17–33 and the priestly ordination enacted in Lev 8 (following the sacrificial statutes of Lev 1–7). SWETE LXX LOCATION: MT 40:16 stands two verses earlier at Swete LXX 40:14 (καὶ ἐποίησεν Μωσῆς πάντα ὅσα ἐνετείλατο αὐτῷ Κύριος, οὕτως ἐποίησεν), while LXX 40:16 renders MT 40:18. VERIFIED QUMRAN DSS: Both 4QExod-Levᶠ (4Q17, 40:7–27) and 4QpaleoGen-Exodˡ (4Q11, concluding its extant ch. 40 scraps at 40:15–16) overlap here."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-40-P2",
+      "is_poetry": false,
+      "analytical": "And it came to pass in the first month, in the second year, on [the] first [day] of the month, the dwelling-place [tabernacle] was erected.",
+      "literary": "In the first month of the second year, on the first day of the month, the tabernacle was erected.",
+      "dynamic": "So on the first day of the first month in the second year, the tabernacle was set up.",
+      "exegetical_note": "WLC opens a major paragraph break launching Pericope 2 (vv. 17–33), recording the exact calendrical fulfillment of v. 2: Day 1, Month 1, Year 2 since the Exodus—nine months after reaching Sinai in the third month (19:1) and mirroring the New Year’s Day unveiling of Noah’s ark in Gen 8:13 (בְּרִאשׁוֹן בְּאֶחָד לַחֹדֶשׁ). CRITICAL OSHB OVERRIDE: Hophal passive qatal הוּקַם (קוּם H6965, ‘was erected / set up’) prints ‘Leb Qamay.’ The solemn passive notice (‘the tabernacle was erected’) is immediately unfolded in Moses’s active sevenfold assembly narrative across vv. 18–33. SWETE LXX EXPANSION AT LXX 40:15: Corresponding two verses earlier at Swete LXX 40:15, the Greek adds ἐκπορευομένων αὐτῶν ἐξ Αἰγύπτου (‘of their going out from Egypt,’ harmonizing explicitly with Num 1:1 and Exod 19:1) and νουμηνίᾳ (‘at the new moon’); LXX 40:17 renders MT 40:19. VERIFIED QUMRAN DSS: 4QExod-Levᶠ (4Q17) is extant here (40:7–27)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-40-P2",
+      "is_poetry": false,
+      "analytical": "And Moses erected the dwelling-place [tabernacle], and he set its bases, and he put its frames [upright-boards], and he put in its bars [crossbars], and he erected its pillars.",
+      "literary": "Moses erected the tabernacle: he laid its bases, set up its frames, inserted its crossbars, and erected its pillars.",
+      "dynamic": "Moses set up the tabernacle: he laid its bases, put its upright frames in place, inserted its crossbars, and set up its posts.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: Both Hiphil wayyiqtol tokens of וַיָּקֶם (קוּם H6965, ‘he erected / set up’) print ‘Leb Qamay.’ Five crisp sequential wayyiqtol verbs narrate the bottom-up structural assembly using locked chs. 26 and 36 terminology: the 100 cast silver אֲדָנָיו (H134, ‘bases’), the 48 gold-overlaid acacia קְרָשָׁיו (H7175, ‘frames / upright boards’), the 15 horizontal בְּרִיחָיו (H1280, ‘crossbars’), and the עַמּוּדָיו (H5982, ‘pillars’—the four inner-curtain and five entrance-screen posts). SWETE LXX COMPRESSION AT LXX 40:16: Standing two verses earlier at Swete LXX 40:16 (καὶ ἔστησεν Μωσῆς τὴν σκηνήν, καὶ ἐπέθηκεν τὰς κεφαλίδας καὶ διενέβαλεν τοὺς μοχλοὺς καὶ ἔστησεν τοὺς στύλους), the Greek omits the upright frames (קְרָשָׁיו) entirely and renders אֲדָנָיו (‘bases’) as τὰς κεφαλίδας (‘the capitals’); LXX 40:18 renders MT 40:20. VERIFIED QUMRAN DSS: 4QExod-Levᶠ (4Q17) is extant here (40:7–27)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-40-P2",
+      "is_poetry": false,
+      "analytical": "And he spread out the tent over the dwelling-place [tabernacle], and he put [the] covering of the tent over it from above, just as YHWH had commanded Moses.",
+      "literary": "Then he spread the tent over the tabernacle and placed the covering of the tent over it from above, just as Yahweh had commanded Moses.",
+      "dynamic": "Then he spread the outer tent over the tabernacle and laid the protective covering over the tent above it, just as Yahweh had commanded Moses.",
+      "exegetical_note": "THIRD OF 14× H3068 TOKENS IN CH. 40 (יְהוָה, ‘YHWH’ / ‘Yahweh’) AND FIRST OF SEVEN COMPLIANCE REFRAINS (כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה, ‘just as Yahweh had commanded Moses,’ vv. 19, 21, 23, 25, 27, 29, 32—structuring the Tabernacle erection into a deliberate sevenfold rhythm echoing the seven days of Creation in Gen 1:1–2:3). TWO OSHB OVERRIDES: Both עַל and עָלָיו (H5921, ‘over / upon’) print ‘forasmuch as.’ Strictly preserves the three concentric architectural layers of chs. 26 and 36: הַמִּשְׁכָּן (inner cherubim-woven linen chamber and frame), הָאֹהֶל (eleven-panel goat-hair tent spread over it, פָּרַשׂ H6566), and מִכְסֵה הָאֹהֶל (red-dyed ram-skin and fine-leather weatherproof covering laid מִלְמָעְלָה ‘above it,’ 26:14; 36:19). SWETE LXX LOCATION: Corresponds two verses earlier at Swete LXX 40:17 (καὶ ἐξέτεινεν τὰς αὐλαίας ἐπὶ τὴν σκηνήν... καθὰ συνέταξεν Κύριος τῷ Μωσῇ), rendering הָאֹהֶל as plural τὰς αὐλαίας (‘the curtains’); LXX 40:19 renders MT 40:21. VERIFIED QUMRAN DSS: 4QExod-Levᶠ (4Q17) is extant here (40:7–27)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-40-P2",
+      "is_poetry": false,
+      "analytical": "And he took and put the testimony [covenant-stipulation] into the ark, and he set the poles upon the ark, and he put the atonement-cover [propitiatory] upon the ark from above.",
+      "literary": "He took the testimony and put it into the ark, attached the poles to the ark, and set the atonement cover on top of the ark.",
+      "dynamic": "He took the covenant tablets and placed them inside the ark, attached the carrying poles to the ark, and set the atonement cover on top of it.",
+      "exegetical_note": "WLC opens a paragraph break launching the interior furnishing sequence (vv. 20–27) from the Most Holy Place outward. THREE OSHB OVERRIDES: (1) הַבַּדִּים (בַּד II H905b, ‘the poles’) prints erroneous homograph gloss H905a (‘separation; alone’); (2) both tokens of עַל (H5921, ‘upon / on’) print ‘forasmuch as.’ Serial verbs וַיִּקַּח וַיִּתֵּן (‘he took and put’) fulfill 25:16, 21 by depositing locked הָעֵדֻת (H5715, ‘the testimony / covenant tablets’—the two stone tablets of the Decalogue from 34:28–29) inside locked הָאָרֹן (H727, ‘the ark’), inserting its gold-overlaid carrying poles, and crowning it with locked הַכַּפֹּרֶת (H3727, ‘atonement-cover [propitiatory]’ / ‘atonement cover,’ avoiding traditional ‘mercy seat’ in main tiers). SWETE LXX OMISSION AT LXX 40:18: Standing two verses earlier at Swete LXX 40:18 (Καὶ λαβὼν τὰ μαρτύρια ἐνέβαλεν εἰς τὴν κιβωτόν, καὶ ὑπέθηκεν τοὺς διωστῆρας ὑπὸ τὴν κιβωτόν), the Greek reads plural τὰ μαρτύρια (‘the testimonies’) and OMITS the final clause placing the atonement cover (הַכַּפֹּרֶת) atop the ark; LXX 40:20 renders MT 40:22. VERIFIED QUMRAN DSS: 4QExod-Levᶠ (4Q17) is extant here (40:7–27)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-40-P2",
+      "is_poetry": false,
+      "analytical": "And he brought the ark into the dwelling-place [tabernacle], and he set [hung] [the] curtain [inner-veil] of the screen and screened over [the] ark of the testimony [covenant-stipulation], just as YHWH had commanded Moses.",
+      "literary": "Then he brought the ark into the tabernacle and hung the screening curtain, shielding the ark of the testimony, just as Yahweh had commanded Moses.",
+      "dynamic": "Then he brought the ark into the tabernacle and hung the shielding inner curtain to screen off the ark of the covenant tablets, just as Yahweh had commanded Moses.",
+      "exegetical_note": "FOURTH OF 14× H3068 TOKENS IN CH. 40 (יְהוָה, ‘YHWH’ / ‘Yahweh’) AND SECOND OF SEVEN COMPLIANCE REFRAINS (כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה). OSHB OVERRIDE: עַל (H5921, ‘over / before’) prints ‘forasmuch as.’ Directly fulfills v. 3 with deliberate Hebrew paronomasia pairing the locked sanctuary construct פָּרֹכֶת הַמָּסָךְ (H6532 + H4539, ‘curtain of the screen / screening curtain / shielding inner curtain,’ harmonized with 35:12; 39:34; Num 4:5) with cognate Hiphil wayyiqtol וַיָּסֶךְ (סָכַךְ H5526, ‘screened / shielded,’ echoing Qal וְסַכֹּתָ in v. 3). SWETE LXX LOCATION: Stands two verses earlier at Swete LXX 40:19 (καὶ εἰσήνεγκεν τὴν κιβωτὸν εἰς τὴν σκηνὴν καὶ ἐπέθηκεν τὸ κατακάλυμμα τοῦ καταπετάσματος...), while LXX 40:21 renders MT 40:23. VERIFIED QUMRAN DSS: 4QExod-Levᶠ (4Q17) is extant here (40:7–27)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-40-P2",
+      "is_poetry": false,
+      "analytical": "And he put the table in [the] tent of meeting, on [the] side [flank] of the dwelling-place [tabernacle] northward, outside the curtain [inner-veil].",
+      "literary": "And he put the table in the tent of meeting, on the north side of the tabernacle, outside the curtain.",
+      "dynamic": "He placed the table inside the tent of meeting, along the north side of the tabernacle outside the inner curtain,",
+      "exegetical_note": "WLC opens a paragraph break detailing the installation of the golden Bread Table (vv. 22–23, fulfilling 26:35 and 40:4a). OSHB OVERRIDE: עַל (H5921, ‘on / along’) prints ‘forasmuch as.’ Spatial idiom עַל יֶרֶךְ הַמִּשְׁכָּן צָפֹנָה (lit. ‘on the thigh/flank of the tabernacle northward,’ יָרֵךְ H3409 + צָפוֹן H6828 with directional -â) positions the table along the north (right-hand) wall of the Holy Place (מִחוּץ לַפָּרֹכֶת ‘outside the curtain,’ locked H6532) as one faces west toward the Ark. SWETE LXX LOCATION: Stands two verses earlier at Swete LXX 40:20 (Καὶ ἐπέθηκεν τὴν τράπεζαν εἰς τὴν σκηνὴν τοῦ μαρτυρίου ἐπὶ τὸ κλίτος... τὸ πρὸς βορρᾶν), while LXX 40:22 renders MT 40:24. VERIFIED QUMRAN DSS: 4QExod-Levᶠ (4Q17) is extant here (40:7–27)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EXO-40-P2",
+      "is_poetry": false,
+      "analytical": "And he arranged upon it an arrangement [row] of bread before [the face of] YHWH, just as YHWH had commanded Moses.",
+      "literary": "He arranged the row of bread upon it before Yahweh, just as Yahweh had commanded Moses.",
+      "dynamic": "and arranged the bread in order on it before Yahweh, just as Yahweh had commanded Moses.",
+      "exegetical_note": "FIFTH AND SIXTH OF 14× H3068 TOKENS IN CH. 40 (לִפְנֵי יְהוָה and צִוָּה יְהוָה, 2× ‘YHWH’ / ‘Yahweh’) AND THIRD OF SEVEN COMPLIANCE REFRAINS (כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה). OSHB OVERRIDE: עָלָיו (עַל H5921, ‘upon it’) prints ‘forasmuch as.’ Cognate phrase וַיַּעֲרֹךְ ... עֵרֶךְ לֶחֶם (עָרַךְ H6186 + עֵרֶךְ H6187 + לֶחֶם H3899, lit. ‘arranged an arrangement/row of bread’) fulfills v. 4 (וְעָרַכְתָּ אֶת־עֶרְכּוֹ) and 25:30—setting out the twelve loaves of the bread of the Presence in two ordered rows of six (Lev 24:6) as a sign of perpetual covenant fellowship before Yahweh. SWETE LXX LOCATION: Stands two verses earlier at Swete LXX 40:21 (καὶ προέθηκεν ἐπ᾽ αὐτῆς ἄρτους τῆς προθέσεως ἔναντι Κυρίου...), explicitly supplying ‘of the Presence’ (τῆς προθέσεως), while LXX 40:23 renders MT 40:25. VERIFIED QUMRAN DSS: 4QExod-Levᶠ (4Q17) is extant here (40:7–27)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EXO-40-P2",
+      "is_poetry": false,
+      "analytical": "And he put the lampstand in [the] tent of meeting, opposite the table, on [the] side [flank] of the dwelling-place [tabernacle] southward.",
+      "literary": "Then he placed the lampstand in the tent of meeting, opposite the table, on the south side of the tabernacle.",
+      "dynamic": "Next, he placed the lampstand inside the tent of meeting opposite the table, along the south side of the tabernacle,",
+      "exegetical_note": "WLC opens a paragraph break detailing the installation of the golden Lampstand (vv. 24–25, fulfilling 26:35 and 40:4b). OSHB OVERRIDE: עַל (H5921, ‘on / along’) prints ‘forasmuch as.’ Honors locked הַמְּנֹרָה (H4501, ‘the lampstand,’ never ‘candlestick’) stationed directly across (נֹכַח H5227, ‘opposite’) from the Bread Table along the southern flank (יֶרֶךְ הַמִּשְׁכָּן נֶגְבָּה, נֶגֶב H5045 + directional -â, varying תֵּימָנָה in 26:35) so its seven pure-gold lamps cast their light directly across the table. SWETE LXX LOCATION: Stands two verses earlier at Swete LXX 40:22 (Καὶ ἔθηκεν τὴν λυχνίαν εἰς τὴν σκηνὴν τοῦ μαρτυρίου, εἰς τὸ κλίτος τῆς σκηνῆς τὸ πρὸς νότον, omitting נֹכַח הַשֻּׁלְחָן ‘opposite the table’), while LXX 40:24 renders MT 40:26. VERIFIED QUMRAN DSS: 4QExod-Levᶠ (4Q17) is extant here (40:7–27)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EXO-40-P2",
+      "is_poetry": false,
+      "analytical": "And he caused the lamps to go up [set up and lit the lamps] before [the face of] YHWH, just as YHWH had commanded Moses.",
+      "literary": "And he set up the lamps before Yahweh, just as Yahweh had commanded Moses.",
+      "dynamic": "and set up and lit the lamps before Yahweh, just as Yahweh had commanded Moses.",
+      "exegetical_note": "SEVENTH AND EIGHTH OF 14× H3068 TOKENS IN CH. 40 (לִפְנֵי יְהוָה and צִוָּה יְהוָה, 2× ‘YHWH’ / ‘Yahweh’) AND FOURTH OF SEVEN COMPLIANCE REFRAINS (כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה). Apocopated Hiphil wayyiqtol וַיַּעַל (עָלָה H5927, lit. ‘caused to ascend,’ matching וְהַעֲלֵיתָ in v. 4 and וְהֶעֱלָה in 25:37) denotes mounting and kindling the seven olive-oil lamps (הַנֵּרֹת, H5216) on the pure-gold Menorah so light burns perpetually in Yahweh’s presence. SWETE LXX LOCATION: Stands two verses earlier at Swete LXX 40:23 (καὶ ἐπέθηκεν τοὺς λύχνους αὐτῆς ἔναντι Κυρίου, ὃν τρόπον συνέταξεν Κύριος τῷ Μωυσῇ), while LXX 40:25 renders MT 40:27. VERIFIED QUMRAN DSS: 4QExod-Levᶠ (4Q17) is extant here (40:7–27)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EXO-40-P2",
+      "is_poetry": false,
+      "analytical": "And he put the altar of gold in [the] tent of meeting, before the curtain [inner-veil].",
+      "literary": "Then he placed the golden altar in the tent of meeting in front of the curtain,",
+      "dynamic": "Next, he placed the gold altar inside the tent of meeting in front of the inner curtain,",
+      "exegetical_note": "WLC opens a paragraph break detailing the placement and inauguration of the golden Incense Altar (vv. 26–27, fulfilling 30:1–8 and 40:5a). Clarifies the spatial wording of v. 5 (‘before the ark of the testimony’) by specifying לִפְנֵי הַפָּרֹכֶת (‘in front of the inner curtain,’ locked H6532)—stationing the golden altar inside the Holy Place directly along the central axis with the Ark immediately behind the veil. SWETE LXX LOCATION: Stands two verses earlier at Swete LXX 40:24 (Καὶ ἔθηκεν τὸ θυσιαστήριον τὸ χρυσοῦν ἐν τῇ σκηνῇ τοῦ μαρτυρίου ἀπέναντι τοῦ καταπετάσματος, notably retaining the golden incense altar’s installation here despite omitting its construction across chs. 35–39), while LXX 40:26 jumps ahead to MT 40:29a (the bronze burnt-offering altar). VERIFIED QUMRAN DSS: 4QExod-Levᶠ (4Q17) is extant here (40:7–27)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EXO-40-P2",
+      "is_poetry": false,
+      "analytical": "And he turned-into-fragrant-smoke [burned] upon it incense of spices, just as YHWH had commanded Moses.",
+      "literary": "and burned fragrant incense on it, just as Yahweh had commanded Moses.",
+      "dynamic": "and burned fragrant incense on it, just as Yahweh had commanded Moses.",
+      "exegetical_note": "NINTH OF 14× H3068 TOKENS IN CH. 40 (יְהוָה, ‘YHWH’ / ‘Yahweh’) AND FIFTH OF SEVEN COMPLIANCE REFRAINS (כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה). OSHB OVERRIDE: עָלָיו (עַל H5921, ‘upon it’) prints ‘forasmuch as.’ Cognate pairing וַיַּקְטֵר ... קְטֹרֶת סַמִּים (Hiphil קָטַר H6999 ‘turn into rising smoke’ + locked קְטֹרֶת סַמִּים H7004 + H5561 ‘incense of spices / fragrant incense,’ 30:7, 34–38) inaugurates the sacred interior liturgy through Moses acting as founding covenant mediator prior to Aaron’s ordination (Lev 8). SWETE LXX LOCATION: Stands two verses earlier at Swete LXX 40:25 (καὶ ἐθυσίασεν ἐπ᾽ αὐτοῦ τὸ θυμίαμα τῆς συνθέσεως, καθάπερ συνέταξεν Κύριος τῷ Μωυσῇ), while LXX 40:27 jumps ahead to MT 40:33 (erecting the courtyard and finishing the work). VERIFIED QUMRAN DSS: 4QExod-Levᶠ (4Q17, DJD XII) CONCLUDES its extant ch. 40 coverage right here (40:7–27; zero verified Qumran scrolls are extant for 40:28–38)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EXO-40-P2",
+      "is_poetry": false,
+      "analytical": "And he put [the] screen of the entrance for the dwelling-place [tabernacle].",
+      "literary": "Then he put in place the screen for the entrance of the tabernacle.",
+      "dynamic": "Then he hung the screen at the entrance of the tabernacle.",
+      "exegetical_note": "WLC opens a paragraph break transitioning from the interior Holy Place outward to the threshold screen and courtyard altar (vv. 28–29). Concise 5-token verse fulfilling v. 5b with locked מָסַךְ הַפֶּתַח (‘screen of the entrance,’ מָסָךְ H4539 + פֶּתַח H6607, strictly distinct from inner veil פָּרֹכֶת in v. 21). MAJOR SWETE LXX OMISSION & VERSE-OFFSET NOTE: Swete LXX COMPLETELY OMITS MT 40:28 (along with v. 29b and vv. 30–32)—so the Greek verse numbered Swete LXX 40:28 (Καὶ ἐκάλυψεν ἡ νεφέλη τὴν σκηνὴν τοῦ μαρτυρίου...) is NOT MT 40:28 at all, but the opening of the Cloud Climax at MT 40:34. Zero verified Qumran manuscripts are extant for 40:28–38."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EXO-40-P2",
+      "is_poetry": false,
+      "analytical": "And the altar of the burnt-offering he put [at the] entrance of [the] dwelling-place [tabernacle] of [the] tent of meeting, and he caused to go up [offered] upon it the burnt-offering and the grain-offering, just as YHWH had commanded Moses.",
+      "literary": "And he set the altar of burnt offering at the entrance of the tabernacle of the tent of meeting, and offered on it the burnt offering and the grain offering, just as Yahweh had commanded Moses.",
+      "dynamic": "He placed the altar for burnt offerings outside the entrance of the tabernacle, the tent of meeting, and offered on it the burnt offering and the grain offering, just as Yahweh had commanded Moses.",
+      "exegetical_note": "TENTH OF 14× H3068 TOKENS IN CH. 40 (יְהוָה, ‘YHWH’ / ‘Yahweh’) AND SIXTH OF SEVEN COMPLIANCE REFRAINS (כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה). OSHB OVERRIDE: עָלָיו (עַל H5921, ‘upon it’) prints ‘forasmuch as.’ Fronted object with qatal שָׂם marks the transition to the outer courtyard altar (מִזְבַּח הָעֹלָה, fulfilling v. 6), followed by deliberate cognate pairing of Hiphil וַיַּעַל (עָלָה H5927, ‘caused to ascend / offered up’) with locked הָעֹלָה (H5930, ‘the burnt offering’) and הַמִּנְחָה (H4503, ‘the grain offering’)—inaugurating the daily tamid sacrifice prescribed in 29:38–42. SWETE LXX PARTIAL OMISSION: Swete LXX 40:26 preserves only MT 40:29a (Καὶ τὸ θυσιαστήριον τῶν καρπωμάτων ἔθηκεν παρὰ τὰς θύρας τῆς σκηνῆς) and OMITS the inaugural sacrifices and compliance refrain of v. 29b entirely (while Swete LXX 40:29 corresponds to MT 40:35)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "EXO-40-P2",
+      "is_poetry": false,
+      "analytical": "And he put the basin [laver] between [the] tent of meeting and between the altar, and he put water there for washing.",
+      "literary": "He set the basin between the tent of meeting and the altar, and put water in it for washing,",
+      "dynamic": "Next, he set the bronze basin between the tent of meeting and the altar and put water in it for washing.",
+      "exegetical_note": "WLC opens a paragraph break launching the bronze basin installation and priestly ablutions (vv. 30–32, fulfilling 30:18–21 and 40:7). Honors locked הַכִּיֹּר (H3595, ‘the basin [laver]’) positioned along the courtyard axis between אֹהֶל מוֹעֵד (‘tent of meeting’) and הַמִּזְבֵּחַ (‘the altar’), filled with water (שָׁמָּה directional ‘there / into it’) לְרָחְצָה (Qal infinitive construct of רָחַץ H7364 ‘for washing,’ matching 30:18). MAJOR SWETE LXX OMISSION: Swete LXX COMPLETELY OMITS MT 40:30–32 here because it absorbed the basin-washing instructions earlier into its bronze-basin construction verse at LXX 38:27 (note that Swete LXX 40:30 translates MT 40:36, Israel’s marches when the cloud lifts)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "EXO-40-P2",
+      "is_poetry": false,
+      "analytical": "And Moses and Aaron and his sons washed [used to wash] from it their hands and their feet;",
+      "literary": "with which Moses and Aaron and his sons washed their hands and their feet;",
+      "dynamic": "Moses, Aaron, and Aaron’s sons used it to wash their hands and their feet.",
+      "exegetical_note": "CRITICAL OSHB MORPHOLOGICAL CORRECTION: Token 2 מִמֶּנּוּ (H4480) is mis-tagged in OSHB as 1cp suffix (‘from us,’ HR/Sp1cp) instead of homographic 3ms suffix (‘from it,’ HR/Sp3ms, referring to the bronze basin הַכִּיֹּר—matching the identical mis-tag at 30:19). Qal weqatal וְרָחֲצוּ (paired with habitual yiqtol יִרְחָצוּ in v. 32) denotes ongoing iterative practice (‘used to wash / washed’): notably, MT explicitly includes Moses alongside Aaron and his sons (מֹשֶׁה וְאַהֲרֹן וּבָנָיו) in the sanctuary ablutions as Israel’s founding priestly mediator (cf. Ps 99:6). Omitted in Swete LXX ch. 40 (relocated to LXX 38:27; note Swete LXX 40:31 translates MT 40:37)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "EXO-40-P2",
+      "is_poetry": false,
+      "analytical": "when they went into [the] tent of meeting and when they drew near to the altar, they washed [would wash], just as YHWH had commanded Moses.",
+      "literary": "whenever they went into the tent of meeting and whenever they approached the altar, they washed, just as Yahweh had commanded Moses.",
+      "dynamic": "They washed whenever they entered the tent of meeting and whenever they approached the altar, just as Yahweh had commanded Moses.",
+      "exegetical_note": "ELEVENTH OF 14× H3068 TOKENS IN CH. 40 (יְהוָה, ‘YHWH’ / ‘Yahweh’) AND SEVENTH—COMPLETING—COMPLIANCE REFRAIN (כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה, crowning the sevenfold creation-echo cycle across vv. 19, 21, 23, 25, 27, 29, 32). Pairs temporal infinitive constructs בְּבֹאָם (‘when they entered,’ בּוֹא H935) and rare feminine-form וּבְקָרְבָתָם (‘when they approached,’ קָרַב H7126; cf. 36:2) with habitual Qal yiqtol יִרְחָצוּ (‘they would wash / washed’), fulfilling 30:20–21. Omitted in Swete LXX ch. 40 (relocated to LXX 38:27; note Swete LXX 40:32 translates MT 40:38, closing the Greek text of Exodus)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "EXO-40-P2",
+      "is_poetry": false,
+      "analytical": "And he erected the courtyard all around the dwelling-place [tabernacle] and the altar, and he put [hung] [the] screen of [the] gate of the courtyard. Thus Moses finished the work.",
+      "literary": "And he erected the courtyard all around the tabernacle and the altar, and hung the screen for the gate of the courtyard. So Moses finished the work.",
+      "dynamic": "Finally, Moses set up the courtyard surrounding the tabernacle and the altar, and hung the screen at the courtyard gate. And so Moses completed all the work.",
+      "exegetical_note": "WLC opens a paragraph break closing the Tabernacle assembly with a deliberate CANONICAL CREATION ECHO (Gen 2:1–2 → Exod 40:33): וַיְכַל מֹשֶׁה אֶת־הַמְּלָאכָה (Piel wayyiqtol כָּלָה H3615 ‘finished’ + מְלָאכָה H4399 ‘the work’) directly mirrors God’s completion of cosmic creation in Gen 2:2 (וַיְכַל אֱלֹהִים ... מְלַאכְתּוֹ), crowning the sevenfold obedience cycle (vv. 19–32) and joining Moses’s Gen 1:31 and 2:3 inspection and blessing in Exod 39:43 to present the Tabernacle as a portable Eden-sanctuary. THREE OSHB OVERRIDES: וַיָּקֶם (קוּם H6965, ‘he erected’) prints ‘Leb Qamay,’ and both tokens of הֶחָצֵר (חָצֵר H2691a, ‘courtyard’) print ‘village.’ SWETE LXX LOCATION (6-VERSE OFFSET): Although Swete LXX concludes ch. 40 at v. 32 due to its six-verse omission of the bronze basin and courtyard rubrics, MT 40:33 IS extant six verses earlier at Swete LXX 40:27 (καὶ ἔστησεν τὴν αὐλὴν κύκλῳ τῆς σκηνῆς καὶ τοῦ θυσιαστηρίου· καὶ συνετέλεσεν Μωυσῆς πάντα τὰ ἔργα, omitting the gate screen מָסַךְ שַׁעַר הֶחָצֵר and adding πάντα ‘all’)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "EXO-40-P3",
+      "is_poetry": false,
+      "analytical": "Then the cloud covered [the] tent of meeting, and [the] glory of YHWH filled the dwelling-place [tabernacle].",
+      "literary": "Then the cloud enveloped the tent of meeting, and the glory of Yahweh filled the tabernacle.",
+      "dynamic": "Just then the cloud covered the tent of meeting, and Yahweh’s glory filled the tabernacle.",
+      "exegetical_note": "TWELFTH OF 14× H3068 TOKENS IN CH. 40 (וּכְבוֹד יְהוָה, ‘glory of YHWH / Yahweh’). WLC opens a major paragraph break launching the sublime theological climax of Exodus (vv. 34–38), fulfilling Yahweh’s overarching Exodus promise (וְשָׁכַנְתִּי בְּתוֹכָם, 25:8; 29:43–46) and transferring the Sinai theophany into the center of Israel’s camp: Piel wayyiqtol וַיְכַס הֶעָנָן (כָּסָה H3680 + locked עָנָן H6051, ‘the cloud covered’) echoes וַיְכַס הֶעָנָן אֶת־הָהָר on Mount Sinai (24:15–16), while disjunctive וּכְבוֹד יְהוָה מָלֵא אֶת־הַמִּשְׁכָּן (locked כָּבוֹד H3519 ‘glory’ + Qal מָלֵא H4390 ‘filled’ + locked מִשְׁכָּן H4908 ‘dwelling-place / tabernacle’) crafts exact spatial parallelism—the protective cloud envelops the exterior Tent of Meeting while Yahweh’s radiant glory fills the interior Tabernacle (echoed at Solomon’s temple dedication in 1 Kgs 8:10–11; 2 Chr 7:1–2; Ezek 43:4–5; Rev 15:8). SWETE LXX LOCATION & JOHANNINE BRIDGE: Although Swete LXX ends ch. 40 at v. 32 because of its earlier omissions, MT 40:34–38 is fully preserved six verses earlier at Swete LXX 40:28–32. Here Swete LXX 40:28 reads Καὶ ἐκάλυψεν ἡ νεφέλη τὴν σκηνὴν τοῦ μαρτυρίου, καὶ δόξης Κυρίου ἐπλήσθη ἡ σκηνή, furnishing the exact σκηνή + δόξα (‘tent/tabernacle’ + ‘glory’) vocabulary that directly shapes the Incarnation climax of John 1:14 (ἐσκήνωσεν ἐν ἡμῖν, καὶ ἐθεασάμεθα τὴν δόξαν αὐτοῦ)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "EXO-40-P3",
+      "is_poetry": false,
+      "analytical": "And Moses was not able to enter into [the] tent of meeting, because the cloud had settled upon it, and [the] glory of YHWH filled the dwelling-place [tabernacle].",
+      "literary": "Moses was not able to enter the tent of meeting, for the cloud had settled upon it and the glory of Yahweh filled the tabernacle.",
+      "dynamic": "Moses could not step inside the tent of meeting, because the cloud had settled over it and Yahweh’s glory filled the tabernacle.",
+      "exegetical_note": "THIRTEENTH OF 14× H3068 TOKENS IN CH. 40 (וּכְבוֹד יְהוָה, ‘glory of YHWH / Yahweh’). OSHB OVERRIDE: עָלָיו (עַל H5921, ‘upon / over it’) prints ‘forasmuch as.’ Climactic triple convergence of locked presence keywords: עָנָן (H6051, ‘cloud’), כְּבוֹד יְהוָה (H3519, ‘glory of Yahweh’), and Qal qatal שָׁכַן (H7931, ‘settled / dwelt’—the exact verbal root of מִשְׁכָּן ‘tabernacle / dwelling-place’ closing the verse, and of later rabbinic Shekinah), echoing Sinai (וַיִּשְׁכֹּן כְּבוֹד־יְהוָה עַל־הַר סִינַי, 24:16). Because the consuming holiness of Yahweh’s glory fills the sanctuary so overwhelmingly that even Moses cannot enter (וְלֹא־יָכֹל מֹשֶׁה לָבוֹא, paralleled by the priests in 1 Kgs 8:11), Exodus ends with dramatic liturgical tension answered immediately in Lev 1:1, where Yahweh calls to Moses from the Tent of Meeting to reveal the way of sacrificial approach. CRUCIAL SWETE LXX & NEW TESTAMENT BRIDGE (LXX 40:29 → Luke 1:35 & John 1:14): Fully extant six verses earlier at Swete LXX 40:29 (καὶ οὐκ ἠδυνάσθη Μωσῆς εἰσελθεῖν εἰς τὴν σκηνὴν τοῦ μαρτυρίου, ὅτι ἐπεσκίαζεν ἐπ᾽ αὐτὴν ἡ νεφέλη, καὶ δόξης Κυρίου ἐπλήσθη ἡ σκηνή), the Greek renders Hebrew שָׁכַן (‘settled’) with the iconic imperfect ἐπεσκίαζεν (‘was overshadowing,’ ἐπισκιάζω)—the exact verb echoed in the Annunciation (δύναμις Ὑψίστου ἐπισκιάσει σοι, Luke 1:35) and the Transfiguration cloud (Matt 17:5; Mark 9:7; Luke 9:34), while שָׁכַן + מִשְׁכָּן + כָּבוֹד directly underlies John 1:14 (ἐσκήνωσεν ἐν ἡμῖν)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "EXO-40-P3",
+      "is_poetry": false,
+      "analytical": "And whenever the cloud was taken up from over the dwelling-place [tabernacle], [the] sons of Israel would set out in all their journeys [stages].",
+      "literary": "Whenever the cloud rose from above the tabernacle, the people of Israel would set out through every stage of their journey.",
+      "dynamic": "Whenever the cloud lifted from above the tabernacle, the Israelites would break camp and move on at every stage of their journey.",
+      "exegetical_note": "OSHB OVERRIDE: מֵעַל (עַל H5921, ‘from over / above’) prints ‘forasmuch as.’ Verses 36–38 shift from narrative wayyiqtol to habitual/frequentative yiqtol (יִסְעוּ vv. 36–37, תִּהְיֶה v. 38), projecting the Tabernacle’s abiding guidance across Israel’s entire forty-year wilderness pilgrimage (expanded in Num 9:15–23). Preserves the Hebrew cognate bond between Qal יִסְעוּ (נָסַע H5265, lit. ‘pull up tent pegs,’ hence ‘break camp / set out’) and plural noun מַסְעֵיהֶם (מַסַּע H4550, ‘their journeys / stages of march,’ framing vv. 36 and 38), governed by Niphal infinitive construct בְּהֵעָלוֹת (עָלָה H5927, ‘when [the cloud] was lifted up / taken up’). SWETE LXX LOCATION: Fully extant six verses earlier at Swete LXX 40:30 (ἡνίκα δ᾽ ἂν ἀνέβη ἀπὸ τῆς σκηνῆς ἡ νεφέλη, ἀνεζεύγνυσαν οἱ υἱοὶ Ἰσραὴλ σὺν τῇ ἀπαρτίᾳ αὐτῶν, rendering בְּכֹל מַסְעֵיהֶם freely as ‘with their baggage/equipment’)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "EXO-40-P3",
+      "is_poetry": false,
+      "analytical": "And if the cloud was not taken up, then they would not set out until [the] day of its being taken up.",
+      "literary": "If the cloud did not rise, they did not set out until the day it rose.",
+      "dynamic": "If the cloud stayed down, they remained in camp and did not move on until the day it rose.",
+      "exegetical_note": "Balances v. 36 with the negative counterpart condition (וְאִם־לֹא ... וְלֹא, employing Hebrew vav-apodosis before לֹא יִסְעוּ), framing the verse with Niphal עָלָה (H5927): yiqtol יֵעָלֶה (‘was lifted / taken up’) and suffixed infinitive construct הֵעָלֹתוֹ (‘its being taken up’). Israel’s departures and encampments depended entirely upon Yahweh’s visible guiding presence rather than human planning (cf. Num 9:18–23). SWETE LXX LOCATION: Fully extant six verses earlier at Swete LXX 40:31 (εἰ δὲ μὴ ἀνέβη ἡ νεφέλη, οὐκ ἀνεζεύγνυσαν ἕως ἡμέρας ἧς ἀνέβη ἡ νεφέλη)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "EXO-40-P3",
+      "is_poetry": false,
+      "analytical": "For [the] cloud of YHWH [was] upon the dwelling-place [tabernacle] by day, and fire would be in it by night, before [the] eyes of all [the] house of Israel throughout all their journeys [stages].",
+      "literary": "For the cloud of Yahweh rested over the tabernacle by day, and fire glowed within it by night, before the eyes of all the house of Israel through every stage of their journey.",
+      "dynamic": "For Yahweh’s cloud hovered over the tabernacle by day, and fire shone inside the cloud by night, clearly visible to the entire house of Israel at every stage of their journey.",
+      "exegetical_note": "FOURTEENTH AND FINAL OF 14× H3068 TOKENS IN CH. 40—AND 397TH AND FINAL H3068 IN THE BOOK OF EXODUS (עֲנַן יְהוָה, ‘cloud of YHWH / Yahweh’). THREE CRITICAL OSHB OVERRIDES: (1) עַל (H5921, ‘upon / over’) prints ‘forasmuch as’; (2) לְעֵינֵי (עַיִן H5869a, ‘before the eyes / in the sight of’) prints ‘spring; partridge-spring; dragon-spring’; (3) בֵּית (בַּיִת H1004a, ‘house of [Israel]’) prints ‘between.’ Closes the entire Book of Exodus in luminous covenant symmetry: the guiding pillar of cloud by day and fire by night that led Israel out of Egypt (13:21–22; 14:19–24) now abides continually over Yahweh’s earthly dwelling (הַמִּשְׁכָּן)—visible לְעֵינֵי כָל־בֵּית־יִשְׂרָאֵל (‘in the sight of all the house of Israel,’ cf. 16:31) across every stage of their wilderness pilgrimage (בְּכָל־מַסְעֵיהֶם). Prepositional suffix בּוֹ (‘in it,’ contrasting preceding עַל ‘upon’) refers primarily to fire glowing within the cloud by night (cf. Num 9:15–16), whereas Swete LXX 40:32 shifts to feminine ἐπ᾽ αὐτῆς (‘upon it,’ referring to the tent). SWETE LXX CONCLUSION (LXX 40:32): Fully extant six verses earlier at Swete LXX 40:32 (νεφέλη γὰρ ἦν ἐπὶ τῆς σκηνῆς ἡμέρας, καὶ πῦρ ἦν ἐπ᾽ αὐτῆς νυκτός, ἐναντίον παντὸς Ἰσραήλ, ἐν πάσαις ταῖς ἀναζυγαῖς αὐτῶν), omitting the divine name in עֲנַן יְהוָה (reading simply νεφέλη ‘a cloud’) and dropping בֵּית (‘house of’). Thus Exodus completes its redemptive arc from Egyptian slavery (1:1–14) to the dwelling glory of Yahweh in the midst of his redeemed people (40:34–38), pointing straight forward to Lev 1:1 and ultimately to the incarnate Word who tabernacled among us (John 1:14)."
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "book_code": "2SA",
+  "book_name": "2 Samuel",
+  "chapter": 11,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2SA-11-P1",
+      "title": "David’s Adultery with Bathsheba and Plot to Deceive Uriah",
+      "start_verse": 1,
+      "end_verse": 13
+    },
+    {
+      "id": "2SA-11-P2",
+      "title": "David Engineers the Death of Uriah",
+      "start_verse": 14,
+      "end_verse": 27
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2SA-11-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass at [the] return [turn] of the year, at [the] time of [the] going-out of the kings, that David sent Joab and his servants with him and all Israel; and they ravaged [the] sons of Ammon and besieged Rabbah. But David [was] remaining [sitting] in Jerusalem.",
+      "literary": "In the turn of the year, at the time when kings march out to battle, David sent Joab, and his officers with him, and all Israel; and they ravaged the Ammonites and besieged Rabbah. Meanwhile, David remained in Jerusalem.",
+      "dynamic": "In the spring, at the time of year when kings march out to war, David sent Joab, his royal officers, and the entire Israelite army into the field. They devastated Ammonite territory and laid siege to Rabbah, while David stayed behind in Jerusalem.",
+      "exegetical_note": "WLC paragraph start (first of 4 in ch. 11: vv. 1, 2, 16, 25) and FINAL verse of the Old Greek (ββ) section in Codex Vaticanus before the kaige (βγ) recensional shift at v. 2! CHAPTER 11 AUDIT & VERIFIED DSS BOUNDS: 27 prose verses, 442 WLC tokens, strictly 1× H3068 (v. 27, the solemn closing theological verdict!), 0× H430 (אֱלֹהִים), 1 Masoretic Ketiv/Qere verse with 2 pairs (v. 24) plus the celebrated aleph anomaly here in v. 1, and 27/27 Swete LXX (Codex Vaticanus [B]) aligned. STRICT QUMRAN BOUNDS: Only fragmentary remnants of 4QSamᵃ (4Q51, DJD XVII) survive across 2 Sam 7–12 (no other Qumran Samuel scroll is extant in ch. 11, and no unverified verse-specific wording is claimed here). ALEPH ANOMALY & KETIV/QERE TRADITION (הַמַּלְאֿכִים): WLC faithfully reproduces Leningrad Codex הַמַּלְאֿכִים with a quiescent aleph marked by raphe (tagged H4428 ‘kings’), noted in Masoretic marginal traditions as Ketiv הַמַּלְאָכִים (‘the messengers,’ H4397) vs Qere הַמְּלָכִים (‘the kings,’ H4428—confirmed by parallel 1 Chr 20:1 הַמְּלָכִים, Swete LXX τῶν βασιλέων, and numerous Hebrew MSS). Primary tiers render ‘kings,’ yet the aberrant aleph quietly foreshadows the relentless motif of ‘sending’ (שָׁלַח, 12× in ch. 11) and ‘messengers’ (מַלְאָכִים, vv. 4, 19, 22, 23, 25). CRITICAL OSHB OVERRIDE: וַיָּצֻרוּ is צוּר I (H6696a, ‘besieged,’ NOT automated homograph gloss ‘fashion; delineate’ צוּר II); also overrides ‘is father’ on יוֹאָב and ‘forasmuch as’ on עַל. Parallel 1 Chr 20:1–2 skips directly from v. 1 to the capture of Rabbah (2 Sam 12:30), omitting the Bathsheba–Uriah scandal. The ominous disjunctive closing clause וְדָוִד יוֹשֵׁב בִּירוּשָׁלִָם (‘while David stayed sitting in Jerusalem’) sets up the moral tragedy."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2SA-11-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass at [the] time of the evening that David arose from upon his couch and walked-about upon [the] roof of [the] house of the king; and he saw a woman bathing from upon the roof, and the woman [was] very good of appearance.",
+      "literary": "As evening drew on, David rose from his couch and walked along the roof of the king’s house. From that rooftop he saw a woman bathing, and she was remarkably beautiful.",
+      "dynamic": "Late one afternoon, David got up from his couch and strolled across the roof of the royal palace. From the rooftop he spotted a woman bathing, and she was strikingly beautiful.",
+      "exegetical_note": "WLC paragraph start (second of 4 in ch. 11: vv. 1, 2, 16, 25) and LANDMARK SEPTUAGINT BOUNDARY: Beginning around 2 Sam 11:2 (continuing through 1 Kgs 2:11), Codex Vaticanus (Swete LXX [B]) shifts from the Old Greek (ββ) translation into the kaige (βγ) recension—a formalizing early-Jewish revision toward proto-MT, signaled in ch. 11 by its trademark rendering καί γε for גַּם/וְגַם at vv. 12, 17, 21, and 24 (where older Old Greek readings often survive in Lucianic/Antiochian manuscripts LXX-L). CRITICAL OSHB GLOSS OVERRIDES: Strictly overrides the bizarre atbash automated gloss ‘Leb Qamay’ on Qal wayyiqtol וַיָּקָם (קוּם H6965, ‘arose’), ‘between’ on בֵּית (H1004, ‘house of’), and ‘forasmuch as’ on מֵעַל/עַל (3×, H5921). Prepositional phrase מֵעַל הַגָּג (‘from upon the roof’) modifies David’s vantage point from the elevated palace terrace overlooking lower residences (note WLC paseq divider). Idiom טוֹבַת מַרְאֶה מְאֹד (‘very good of appearance’) echoes the beauty formula of Gen 24:16 and 26:7."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2SA-11-P1",
+      "is_poetry": false,
+      "analytical": "And David sent and inquired concerning the woman; and [one] said, “Is not this Bathsheba, daughter of Eliam, wife of Uriah the Hittite?”",
+      "literary": "So David sent and inquired about the woman, and someone said, “Is this not Bathsheba, the daughter of Eliam, the wife of Uriah the Hittite?”",
+      "dynamic": "David sent someone to find out who she was, and the report came back, “That is Bathsheba, the daughter of Eliam and the wife of Uriah the Hittite.”",
+      "exegetical_note": "Strictly overrides automated OSHB etymological glosses on all three proper names: בַּת־שֶׁבַע (‘daughter of oath’ → Bathsheba, H1339; Swete LXX Βηρσάβεε; spelled בַּת־שׁוּעַ ‘Bath-shua’ in 1 Chr 3:5), אֱלִיעָם (‘God is kinsman’ → Eliam, H463; Swete Ἐλιάβ; spelled עַמִּיאֵל ‘Ammiel’ in 1 Chr 3:5), and אוּרִיָּה (‘flame of Yah’ → Uriah, H223). The unnamed informant’s rhetorical question הֲלוֹא־זֹאת (‘Is this not…?’) serves as an implicit moral warning: both Eliam (son of David’s counselor Ahithophel the Gilonite, 2 Sam 23:34) and Uriah the Hittite (2 Sam 23:39) belonged to David’s elite inner circle of Thirty Mighty Men!"
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2SA-11-P1",
+      "is_poetry": false,
+      "analytical": "Then David sent messengers and took her; and she came to him, and he lay with her—now she [was] purifying-herself [consecrating-herself] from her uncleanness—and she returned to her house.",
+      "literary": "David sent messengers and took her; she came to him, and he lay with her—now she was purifying herself from her uncleanness—and then she returned to her house.",
+      "dynamic": "Still, David sent messengers to bring her. When she came to him, he slept with her—she had just completed the purification rites after her monthly period—and then she returned home.",
+      "exegetical_note": "Rapid, stark sequence of wayyiqtol verbs (וַיִּשְׁלַח … וַיִּקָּחֶהָ … וַתָּבוֹא … וַיִּשְׁכַּב, ‘sent … took … came … lay’) highlights the abrupt, unchecked exercise of royal power. Crucial parenthetical circumstantial clause וְהִיא מִתְקַדֶּשֶׁת מִטֻּמְאָתָהּ (Hithpael participle of locked קָדַשׁ H6942 + טֻמְאָה H2932, ‘purifying/sanctifying herself from her menstrual impurity,’ cf. Lev 15:19–28; grammatically open to contemporaneous ‘was purifying herself’ or anterior ‘had just purified herself’) establishes two vital narrative facts: (1) she had just concluded her menstrual cycle, proving beyond any doubt that the child conceived in v. 5 was David’s and not Uriah’s; and (2) her evening bath in v. 2 was ritual purification rather than provocation. SWETE LXX (B) VARIANT: Reads καὶ εἰσῆλθεν πρὸς αὐτὴν (‘and he went in to her’) rather than MT וַתָּבוֹא אֵלָיו (‘and she came to him’). Overrides automated gloss ‘between’ on בֵּיתָהּ (H1004)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2SA-11-P1",
+      "is_poetry": false,
+      "analytical": "And the woman conceived, and she sent and told David, and she said, “Pregnant [am] I.”",
+      "literary": "And the woman conceived, and she sent word and told David, saying, “I am pregnant.”",
+      "dynamic": "The woman became pregnant and sent word to David, “I am pregnant.”",
+      "exegetical_note": "One of the briefest, starkest speeches in the Hebrew Bible: just two words, הָרָה אָנֹכִי (‘Pregnant am I,’ predicate adjective fronted for shock value; Swete LXX Ἐγώ εἰμι ἐν γαστρὶ ἔχω). Under Mosaic law (Lev 20:10; Deut 22:22), adultery carried the death penalty for both parties—explaining both Bathsheba’s urgent two-word summons and David’s desperate cover-up that follows."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2SA-11-P1",
+      "is_poetry": false,
+      "analytical": "So David sent to Joab, “Send to me Uriah the Hittite.” And Joab sent Uriah to David.",
+      "literary": "So David sent word to Joab, “Send me Uriah the Hittite.” And Joab sent Uriah to David.",
+      "dynamic": "So David sent an order to Joab: “Send Uriah the Hittite to me.” And Joab sent Uriah to David.",
+      "exegetical_note": "Triple repetition of the leitmotif verb שָׁלַח (‘sent … Send … sent,’ H7971) within a single verse drives the rapid bureaucratic machinery of David’s cover-up. Note Hebrew omits an explicit speech marker (‘saying’) before the imperative שְׁלַח (supplied in Swete LXX [B] λέγων). Strictly overrides automated OSHB etymological glosses on יוֹאָב (2×) and אוּרִיָּה (2×)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2SA-11-P1",
+      "is_poetry": false,
+      "analytical": "And Uriah came to him, and David asked concerning [the] peace [welfare] of Joab, and concerning [the] peace [welfare] of the people, and concerning [the] peace [progress] of the war.",
+      "literary": "When Uriah came to him, David asked how Joab was faring, how the troops were faring, and how the war was going.",
+      "dynamic": "When Uriah arrived, David asked him how Joab was doing, how the soldiers were holding up, and how the campaign was progressing.",
+      "exegetical_note": "Bitterly ironic threefold repetition of locked שָׁלוֹם (H7965, ‘peace / welfare’; Swete LXX εἰς εἰρήνην 3×): David casually asks about the ‘peace’ of Joab, the ‘peace’ of the troops, and even the ‘peace’ of the war (הַמִּלְחָמָה)—a glaring oxymoron masking his own violation of Uriah’s household peace! Strictly overrides automated OSHB gloss traps on אוּרִיָּה, יוֹאָב, and הָעָם (‘kinsman’ → the people/troops, H5971)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2SA-11-P1",
+      "is_poetry": false,
+      "analytical": "Then David said to Uriah, “Go-down to your house and wash your feet.” So Uriah went-out from [the] house of the king, and a gift [portion] of the king went-out after him.",
+      "literary": "Then David said to Uriah, “Go down to your house and wash your feet.” So Uriah went out of the king’s house, and a gift from the king followed him.",
+      "dynamic": "Then David told Uriah, “Go on down to your house and wash your feet.” Uriah left the royal palace, and a generous gift from the king’s table was sent after him.",
+      "exegetical_note": "David’s seemingly gracious invitation רֵד לְבֵיתְךָ וּרְחַץ רַגְלֶיךָ (‘Go down to your house and wash your feet’) functions both as standard hospitality for a road-weary soldier and as a transparent nudge toward marital intimacy (Hebrew ‘feet’ frequently serving as a delicate euphemism; cf. Judg 3:24; Ruth 3:4, 7). Feminine noun מַשְׂאַת (מַשְׂאֵת H4864, ‘portion / royal table-gift,’ cf. Gen 43:34; Swete LXX ἄρσις) shows David sending delicacies to encourage a festive evening at home. Strictly overrides automated OSHB gloss traps on אוּרִיָּה (2×) and בַּיִת (‘between,’ 2×, H1004)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2SA-11-P1",
+      "is_poetry": false,
+      "analytical": "But Uriah lay-down [at the] entrance of [the] house of the king with all [the] servants of his lord, and he did not go-down to his house.",
+      "literary": "But Uriah slept at the entrance of the king’s house with all his lord’s servants, and did not go down to his own house.",
+      "dynamic": "But Uriah did not go home; instead, he slept at the palace entrance alongside all his master’s guards.",
+      "exegetical_note": "Sharp verbal irony: the same verb שָׁכַב (‘lay down,’ H7901) used for David’s adultery in v. 4 now describes Uriah’s austere vigil on the ground at פֶּתַח בֵּית הַמֶּלֶךְ (‘the entrance of the king’s house’) with (אֵת H854) the palace guard. Notice the spatial motif of יָרַד (‘go down,’ vv. 8, 9, 10 [2×], 13), reflecting Jerusalem’s terraced topography where the royal acropolis stood above Uriah’s lower residence. Strictly overrides automated OSHB gloss traps on אוּרִיָּה and בַּיִת (2×)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2SA-11-P1",
+      "is_poetry": false,
+      "analytical": "And they told David, saying, “Uriah did not go-down to his house.” So David said to Uriah, “Have you not come from a journey? Why did you not go-down to your house?”",
+      "literary": "When they told David, “Uriah did not go down to his house,” David said to Uriah, “Have you not just come from a journey? Why did you not go down to your house?”",
+      "dynamic": "When David was informed that Uriah had not gone home, he asked Uriah, “Have you not just returned from a long journey? Why did you not go down to your house?”",
+      "exegetical_note": "David’s informants promptly report the collapse of his first scheme, prompting the king’s increasingly pointed double question (הֲלוֹא … מַדּוּעַ, ‘Have you not…? Why did you not…?’). Strictly overrides automated OSHB gloss traps on אוּרִיָּה (2×) and בַּיִת (2×, ‘between’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2SA-11-P1",
+      "is_poetry": false,
+      "analytical": "And Uriah said to David, “The ark and Israel and Judah [are] dwelling in booths [shelters], and my lord Joab and [the] servants of my lord [are] encamped upon [the] face of the open-field; and shall I go to my house to eat and to drink and to lie with my wife? By your life and by [the] life of your soul [being], if I will do [I will never do] this thing!”",
+      "literary": "Uriah said to David, “The ark and Israel and Judah are dwelling in booths, and my lord Joab and the servants of my lord are camping in the open field. Shall I then go to my house to eat and to drink and to lie with my wife? As you live, and as your soul lives, I will not do this thing!”",
+      "dynamic": "Uriah replied to David, “The ark, along with the armies of Israel and Judah, is staying in temporary shelters, and my commander Joab and my lord’s troops are camped out in the open field. How could I possibly go home to eat, drink, and sleep with my wife? As you live, and as your soul lives, I swear I will never do such a thing!”",
+      "exegetical_note": "Uriah’s magnificent speech serves as a devastating moral foil to David: this non-Israelite Hittite fiercely upholds the ritual consecration and solidarity of holy war (abstaining from sexual relations while Israel’s ark [locked אָרוֹן H727] and troops are in the field, cf. Deut 23:10–11; 1 Sam 21:5–6), whereas Israel’s anointed king remained comfortably behind in Jerusalem and violated his loyal soldier’s marriage! Notice the blistering contrast between ‘dwelling in booths’ (יֹשְׁבִים בַּסֻּכּוֹת) here and David ‘sitting/remaining in Jerusalem’ (יוֹשֵׁב בִּירוּשָׁלִָם) in v. 1. Emphatic doubled oath formula חַיֶּךָ וְחֵי נַפְשֶׁךָ + conditional אִם (‘By your life and the life of your soul [locked נֶפֶשׁ H5315], I will surely not do this thing!’; Swete LXX [B] omits חַיֶּךָ and inserts πῶς; ‘How?’). Strictly overrides OSHB gloss traps on אוּרִיָּה, יוֹאָב, עַל, and בֵּיתִי."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2SA-11-P1",
+      "is_poetry": false,
+      "analytical": "Then David said to Uriah, “Remain here today also, and tomorrow I will send you back.” So Uriah remained in Jerusalem on that day and on the next-day.",
+      "literary": "Then David said to Uriah, “Remain here today also, and tomorrow I will send you back.” So Uriah remained in Jerusalem that day and the next.",
+      "dynamic": "David then told Uriah, “Stay here one more day, and tomorrow I will send you back to the front.” So Uriah stayed in Jerusalem that day and the next.",
+      "exegetical_note": "KAIGE RECENSION MARKER: Swete LXX (Codex Vaticanus [B]) renders גַּם־הַיּוֹם (‘today also’) with the unmistakable kaige signature καί γε σήμερον—its first appearance in the βγ section (2 Sam 11:2–1 Kgs 2:11). Piel yiqtol with energic suffix אֲשַׁלְּחֶךָּ (שָׁלַח H7971, ‘I will send you away/back’) carries ominous irony in light of the death warrant Uriah will carry in v. 14. Note closing temporal phrase וּמִמָּחֳרָת (‘and from the next day’); some ancient versions (including Swete LXX τῇ ἐπαύριον, attached cleanly here) connect ‘on the next day’ either to v. 12 or as the opening of v. 13. Overrides OSHB gloss on אוּרִיָּה (2×)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2SA-11-P1",
+      "is_poetry": false,
+      "analytical": "And David invited [called] him, and he ate before him and drank, and he made him drunk; yet he went-out in the evening to lie-down on his mat [couch] with [the] servants of his lord, and to his house he did not go-down.",
+      "literary": "David invited him to dine; he ate and drank in his presence until David made him drunk. Even so, that evening he went out to lie on his couch beside his lord’s servants, and he did not go down to his house.",
+      "dynamic": "David invited Uriah to dine with him and got him drunk. Even so, that evening Uriah went out to sleep on his mat among his master’s guards and still did not go down to his own house.",
+      "exegetical_note": "Piel wayyiqtol וַיְשַׁכְּרֵהוּ (שָׁכַר H7937, ‘and he made him drunk’; Swete LXX ἐμέθυσεν αὐτόν) marks David’s second failed manipulation: even intoxicated, Uriah displays greater moral discipline and solidarity than sober David. The fronted final clause וְאֶל־בֵּיתוֹ לֹא יָרָד (‘and to his house he did not go down,’ with pausal qatal יָרָד) slams shut every avenue of concealment, sealing Uriah’s fate. Overrides OSHB gloss trap ‘between’ on בֵּיתוֹ (H1004)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2SA-11-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass in the morning that David wrote a letter [scroll] to Joab and sent [it] by [the] hand of Uriah.",
+      "literary": "In the morning David wrote a letter to Joab and sent it by the hand of Uriah.",
+      "dynamic": "The next morning, David wrote a letter to Joab and sent it with Uriah himself.",
+      "exegetical_note": "Chilling dramatic irony: Uriah’s very trustworthiness—his incorruptible refusal to break royal seal or betray his king—enables David to send the sealed death warrant (סֵפֶר H5612, ‘written document / letter’; Swete LXX βιβλίον) literally בְּיַד אוּרִיָּה (‘by the hand of Uriah’). Overrides automated OSHB glosses on יוֹאָב and אוּרִיָּה."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2SA-11-P2",
+      "is_poetry": false,
+      "analytical": "And he wrote in the letter, saying, “Set [pl.] Uriah directly-opposite [the] front of the fiercest [strong] battle, and draw-back [pl.] from behind him, that he may be struck-down and die.”",
+      "literary": "In the letter he wrote, “Station Uriah at the forefront of the fiercest fighting, and then pull back from behind him, so that he may be struck down and die.”",
+      "dynamic": "In the letter he wrote, “Place Uriah on the front line where the combat is fiercest, then pull back from him so that he is struck down and killed.”",
+      "exegetical_note": "Notice the plural imperative הָבוּ (יָהַב H3051, ‘set / place [ye],’ Swete LXX singular Εἰσάγαγε) and plural weqatal וְשַׁבְתֶּם (‘and draw back [ye]’), implicating not only Joab but the troops around Uriah in premeditated betrayal. Closing Niphal + Qal weqatal pair וְנִכָּה וָמֵת (‘so that he is struck down and dies’) conveys cold clinical finality. Overrides OSHB gloss on אוּרִיָּה."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2SA-11-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass while Joab [was] keeping-watch [besieging] upon the city, that he placed Uriah at the place where he knew that men of valor [strength] [were] there.",
+      "literary": "So as Joab was keeping watch over the city, he assigned Uriah to the sector where he knew valiant men were stationed.",
+      "dynamic": "So while Joab pressed the siege against the city, he stationed Uriah at the point where he knew the enemy’s strongest defenders were posted.",
+      "exegetical_note": "WLC paragraph start (third of 4 in ch. 11: vv. 1, 2, 16, 25). Infinitive construct בִּשְׁמוֹר (locked שָׁמַר H8104, ‘keeping watch / maintaining siege blockade’; Swete LXX ἐν τῷ φυλάσσειν) describes active siege investment. Notice Joab modifies David’s risky plan: rather than ordering an overt mid-combat desertion that might expose the conspiracy to the army, Joab simply sends an assault detachment—including Uriah—too close to the wall against Rabbah’s strongest defenders (אַנְשֵׁי־חַיִל, locked חַיִל H2428, ‘men of valor’), sacrificing extra Israelite lives as cover (v. 17). Overrides OSHB glosses on יוֹאָב and אוּרִיָּה."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2SA-11-P2",
+      "is_poetry": false,
+      "analytical": "And [the] men of the city came-out and fought with Joab; and [some] of the people, of [the] servants of David, fell, and Uriah the Hittite died also.",
+      "literary": "The men of the city came out and fought against Joab, and some of the troops among David’s officers fell; and Uriah the Hittite died also.",
+      "dynamic": "When the defenders of the city sallied out to fight Joab’s forces, several of David’s soldiers fell in battle, and Uriah the Hittite was killed as well.",
+      "exegetical_note": "KAIGE RECENSION MARKER: Swete LXX (Codex Vaticanus [B]) translates גַּם (‘also’) with its signature kaige phrase καί γε Οὐρείας ὁ Χετταῖος (and adds plural καὶ ἀπέθαναν ‘and died’ after ‘fell’). Crucially, David’s sin now multiplies into collateral bloodshed: ‘some of the people, of the servants of David’ die alongside Uriah to conceal the murder. Strictly overrides automated OSHB gloss traps on וַיִּלָּחֲמוּ (‘use as food’ → fought, H3898), הָעָם (‘kinsman’ → the people/troops, H5971), יוֹאָב, and אוּרִיָּה."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2SA-11-P2",
+      "is_poetry": false,
+      "analytical": "Then Joab sent and reported to David all [the] matters [words] of the battle.",
+      "literary": "Then Joab sent word and reported to David all the news of the battle.",
+      "dynamic": "Joab then sent a messenger to give David a full report of the battle.",
+      "exegetical_note": "Locked lemma דָּבָר (H1697, plural construct דִּבְרֵי ‘matters / affairs / news of the battle’; Swete LXX [B] adds ‘to King David … to speak to the king,’ anticipating v. 19). Overrides OSHB gloss ‘is father’ on יוֹאָב."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2SA-11-P2",
+      "is_poetry": false,
+      "analytical": "And he commanded the messenger, saying, “When you finish speaking all [the] matters of the battle to the king,",
+      "literary": "And he instructed the messenger, “When you have finished telling the king all the news of the battle,",
+      "dynamic": "He instructed the messenger, “Once you finish reporting all the details of the fighting to the king,",
+      "exegetical_note": "Joab carefully coaches the unwitting courier (הַמַּלְאָךְ H4397) on how to deliver the coded message that will instantly extinguish David’s expected anger over the tactical blunder. Joab’s speech spans vv. 19–21."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2SA-11-P2",
+      "is_poetry": false,
+      "analytical": "then it shall be, if [the] wrath of the king rises and he says to you, ‘Why did you [pl.] draw-near to the city to fight? Did you [pl.] not know that they would shoot from upon the wall?",
+      "literary": "if the king’s anger rises and he says to you, ‘Why did you go so near the city to fight? Did you not know that they would shoot from atop the wall?",
+      "dynamic": "the king may flare up in anger and ask you, ‘Why did you move so close to the city to fight? Did you not know they would shoot down from the wall?",
+      "exegetical_note": "Joab anticipates David’s sharp military instincts: approaching right beneath a fortified city wall violated basic siege doctrine because defenders enjoyed lethal elevation advantage. Strictly overrides automated OSHB gloss traps ‘use as food’ on לְהִלָּחֵם (H3898, ‘to fight’) and ‘forasmuch as’ on מֵעַל (‘from upon,’ H5921). Hiphil yiqtol יֹרוּ (יָרָה H3384, ‘they would shoot’; Swete LXX τοξεύσουσιν) previews the K/Q verb in v. 24."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2SA-11-P2",
+      "is_poetry": false,
+      "analytical": "Who struck Abimelech son of Jerubbesheth? Did not a woman cast upon him a slice [stone] of an upper-millstone from upon the wall, so that he died at Thebez? Why did you [pl.] draw-near to the wall?’—then you shall say, ‘Your servant Uriah the Hittite is dead also.’”",
+      "literary": "Who struck down Abimelech son of Jerubbesheth? Did not a woman hurl a piece of an upper millstone down upon him from the wall, so that he died at Thebez? Why did you go so near the wall?’—then answer him, ‘Your servant Uriah the Hittite is dead also.’”",
+      "dynamic": "Who killed Abimelech son of Jerubbesheth? Did a woman not drop a piece of an upper millstone on him from the wall so that he died at Thebez? Why did you approach the wall?’ If he says that, simply tell him, ‘Your servant Uriah the Hittite is dead as well.’”",
+      "exegetical_note": "EXACT INTERTEXTUAL ECHO OF JUDGES 9:53: Joab puts into David’s mouth the cautionary military tale of Abimelech’s humiliating death at Thebez (תֵּבֵץ H8405; Swete LXX [B] corrupts to Θαμασί), repeating verbatim the rare phrase פֶּלַח רֶכֶב (‘a piece of an upper millstone,’ literally ‘slice/stone of a riding-stone,’ H6400 + H7393) from Judg 9:53! DYSPHEMISM (יְרֻבֶּשֶׁת): Gideon’s Canaanite-theophoric nickname ‘Jerubbaal’ (Judg 6:32; 9:1–57) is here altered to ‘Jerubbesheth’ (H3380, substituting בֹּשֶׁת ‘shame’ for בַּעַל ‘Baal,’ just as Ish-bosheth and Mephibosheth; Swete LXX [B] doubly corrupts to Ἰεροβοὰμ υἱοῦ Νήρ, ‘Jeroboam son of Ner’). KAIGE RECENSION MARKER: Swete (B) renders גַּם (‘also’) with signature Καί γε Οὐρείας. Note the subtle psychological sting in Joab’s analogy: Abimelech was felled by a woman—and now David’s own downfall has been triggered by a woman too. Overrides OSHB glosses on עָלָיו, מֵעַל, and אוּרִיָּה."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2SA-11-P2",
+      "is_poetry": false,
+      "analytical": "So the messenger went, and he came and reported to David all that Joab had sent him [to tell].",
+      "literary": "So the messenger went, and came and told David all that Joab had sent him to report.",
+      "dynamic": "So the messenger set out, arrived in Jerusalem, and reported to David everything Joab had sent him to say.",
+      "exegetical_note": "MAJOR SWETE LXX (B) PLUS: Whereas MT compresses the entire dialogue briskly into this single transitional sentence before the messenger’s defense in v. 23, Swete LXX (Codex Vaticanus [B]) expands v. 22 dramatically—explicitly narrating David’s furious outburst against Joab and repeating the full Abimelech/Thebez rebuke verbatim: καὶ ἐθυμώθη Δαυεὶδ πρὸς Ἰωάβ, καὶ εἶπεν πρὸς τὸν ἄγγελον Ἵνα τί προσηγάγετε πρὸς τὴν πόλιν τοῦ πολεμῆσαι; οὐκ ᾔδειτε ὅτι πληγήσεσθε ἀπὸ τοῦ τείχους; τίς ἐπάταξεν τὸν Ἀβειμέλεχ υἱὸν Ἰεροβοάμ; οὐχὶ γυνὴ ἔρριψεν ἐπ᾽ αὐτὸν κλάσμα μύλου ἀπὸ τοῦ τείχους καὶ ἀπέθανεν ἐν Θαμασί; ἵνα τί προσηγάγετε πρὸς τὸ τεῖχος; (‘And David grew angry against Joab and said to the messenger, “Why did you approach the city to fight? Did you not know you would be struck from the wall? Who struck down Abimelech son of Jeroboam? Did not a woman hurl a piece of millstone on him from the wall so that he died in Thamasi? Why did you approach the wall?”’). Primary tiers strictly follow MT; in MT’s terse style, the messenger shrewdly preempts David’s anger by weaving Uriah’s death right into the battle report (vv. 23–24). Overrides OSHB gloss ‘is father’ on יוֹאָב."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2SA-11-P2",
+      "is_poetry": false,
+      "analytical": "And the messenger said to David, “Indeed the men prevailed against us and came-out against us [into] the open-field, and we pressed upon them up-to [the] entrance of the gate.",
+      "literary": "The messenger said to David, “The men gained an advantage over us and came out against us into the field, but we drove them back to the entrance of the gate.",
+      "dynamic": "The messenger told David, “The enemy gained the upper hand and sallied out against us into the open field, so we pushed them all the way back to the entrance of the city gate.",
+      "exegetical_note": "Opening כִּי functions either as recitative/emphatic ‘Indeed’ (in MT’s compressed report) or as causal ‘Because’ directly answering David’s angry question in Swete LXX’s expanded v. 22. Tactfully framing the ill-fated assault as a gallant counterattack to the city gate (פֶּתַח הַשָּׁעַר), the messenger leads straight into the fatal casualties of v. 24. Strictly overrides automated OSHB gloss ‘forasmuch as’ on עָלֵינוּ and עֲלֵיהֶם (H5921)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "2SA-11-P2",
+      "is_poetry": false,
+      "analytical": "Then the shooters [archers] shot at your servants from upon the wall, and [some] of [the] servants of the king died; and also your servant Uriah the Hittite is dead.”",
+      "literary": "Then the archers shot at your servants from atop the wall; some of the king’s servants are dead, and your servant Uriah the Hittite is dead also.”",
+      "dynamic": "Then the archers shot down at your men from the wall, and several of the king’s officers were killed—and your servant Uriah the Hittite is dead as well.”",
+      "exegetical_note": "DOUBLE MASORETIC KETIV/QERE (2 pairs in this verse): (1) Ketiv ויראו vs Qere וַיֹּרוּ (Hiphil wayyiqtol 3mp of יָרָה H3384, ‘and they shot’); (2) Ketiv המוראים vs Qere הַמּוֹרִים (Hiphil participle mp of יָרָה H3384, ‘the shooters / archers,’ matching 1 Sam 31:3). Both consonantal Ketiv forms insert an anomalous quiescent aleph (an orthographic confusion with יָרֵא ‘fear’ or רָאָה ‘see’); primary tiers strictly follow the Masoretic Qere (confirmed by Swete LXX [B] καὶ ἐτόξευσαν οἱ τοξεύοντες). KAIGE RECENSION MARKER: Swete (B) renders וְגַם with signature καί γε ὁ δοῦλός σου Οὐρείας. Overrides OSHB glosses on מֵעַל (‘forasmuch as’) and אוּרִיָּה."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "2SA-11-P2",
+      "is_poetry": false,
+      "analytical": "And David said to the messenger, “Thus shall you say to Joab: ‘Do not let this thing be-evil in your eyes, for like this and like that the sword devours; strengthen your battle against the city and overthrow it.’ And encourage him!”",
+      "literary": "David instructed the messenger, “Say this to Joab: ‘Do not let this matter appear evil in your eyes, for the sword consumes one man and then another. Press your assault against the city and overthrow it.’ And encourage him.”",
+      "dynamic": "David told the messenger, “Say this to Joab: ‘Do not let this trouble you, for the sword devours one man as readily as another. Intensify your assault on the city and tear it down.’ And be sure to encourage him.”",
+      "exegetical_note": "WLC paragraph start (fourth of 4 in ch. 11: vv. 1, 2, 16, 25). David’s chillingly callous cynicism reaches its nadir: אַל־יֵרַע בְּעֵינֶיךָ אֶת־הַדָּבָר הַזֶּה (‘Do not let this thing be evil in your eyes’—noting the rare grammatical use of אֶת before the subject of an impersonal/stative verb), dismissing the calculated murder of Uriah and his comrades with the fatalistic cliché כִּי־כָזֹה וְכָזֶה תֹּאכַל הֶחָרֶב (‘for the sword devours now one and now another’). This exact verbal phrase sets up the thunderous theological reversal of v. 27: what was ‘not evil’ in David’s eyes ‘was evil in the eyes of Yahweh’ (וַיֵּרַע הַדָּבָר … בְּעֵינֵי יְהוָה)! Note the closing Piel imperative with 3ms suffix וְחַזְּקֵהוּ (‘and encourage/strengthen him [Joab]’), spoken directly to the messenger after the quoted message to Joab closes. Overrides OSHB glosses on יוֹאָב and בְּעֵינֶיךָ (‘spring’ → in your eyes, H5869)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "2SA-11-P2",
+      "is_poetry": false,
+      "analytical": "And [the] wife of Uriah heard that Uriah her husband was dead, and she lamented over her husband.",
+      "literary": "When the wife of Uriah heard that Uriah her husband was dead, she made lamentation for her husband.",
+      "dynamic": "When Uriah’s wife heard that her husband was dead, she mourned deeply for him.",
+      "exegetical_note": "With quiet narrative poignancy, the narrator refuses to call her ‘Bathsheba’ here, referring to her exclusively as אֵשֶׁת אוּרִיָּה (‘the wife of Uriah’) and pairing two Hebrew terms for husband—אִישָׁהּ (‘her man/husband,’ H376) and בַּעְלָהּ (‘her husband/lord,’ H1167)—around the mourning verb וַתִּסְפֹּד (סָפַד H5594, ‘she wailed / beat her breast in lamentation’; Swete LXX ἐκόψατο). Overrides automated OSHB glosses on אוּרִיָּה (2×) and עַל (‘forasmuch as’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "2SA-11-P2",
+      "is_poetry": false,
+      "analytical": "And when the mourning passed, David sent and gathered her to his house, and she became to him for a wife and bore him a son. But the thing that David had done was evil in [the] eyes of YHWH.",
+      "literary": "When the time of mourning was over, David sent and brought her to his house, and she became his wife and bore him a son. But the thing that David had done was evil in the eyes of Yahweh.",
+      "dynamic": "Once the period of mourning had passed, David sent for her and brought her into his palace. She became his wife and bore him a son. But what David had done was evil in the eyes of Yahweh.",
+      "exegetical_note": "SOLE OCCURRENCE OF H3068 (יְהוָה, locked ‘YHWH’ in OAV and ‘Yahweh’ in OLV/ODV) IN ALL OF CHAPTER 11—breaking twenty-six verses of ominous divine silence with a thunderclap of moral judgment! Customary mourning (הָאֵבֶל, H60) lasted seven days (cf. Gen 50:10; 1 Sam 31:13), after which David smoothly ‘gathered’ (וַיַּאַסְפָהּ) Bathsheba into his palace as though his cover-up had succeeded completely. Yet the final clause וַיֵּרַע הַדָּבָר אֲשֶׁר־עָשָׂה דָוִד בְּעֵינֵי יְהוָה (‘But the thing that David had done was evil in the eyes of Yahweh’; Swete LXX πονηρὸν ἐφάνη τὸ ῥῆμα ὃ ἐποίησεν Δαυεὶδ ἐν ὀφθαλμοῖς Κυρίου) directly reverses David’s cynical dismissal in v. 25 (‘Do not let this thing be evil in your eyes’), pivoting immediately to Nathan’s prophetic confrontation in 12:1. Strictly overrides automated OSHB gloss traps ‘between’ on בֵּיתוֹ (H1004) and ‘spring’ on בְּעֵינֵי (H5869)."
+    }
+  ]
+}

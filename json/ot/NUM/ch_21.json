@@ -1,0 +1,362 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 21,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-21-P1",
+      "title": "Victory over the King of Arad at Hormah",
+      "start_verse": 1,
+      "end_verse": 3
+    },
+    {
+      "id": "NUM-21-P2",
+      "title": "The Fiery Serpents and the Bronze Serpent",
+      "start_verse": 4,
+      "end_verse": 9
+    },
+    {
+      "id": "NUM-21-P3",
+      "title": "The March to the Arnon and the Wars of Yahweh",
+      "start_verse": 10,
+      "end_verse": 15
+    },
+    {
+      "id": "NUM-21-P4",
+      "title": "The Song of the Well and the Journey to Pisgah",
+      "start_verse": 16,
+      "end_verse": 20
+    },
+    {
+      "id": "NUM-21-P5",
+      "title": "Defeat of Sihon King of the Amorites",
+      "start_verse": 21,
+      "end_verse": 30
+    },
+    {
+      "id": "NUM-21-P6",
+      "title": "Conquest of Jazer and Og King of Bashan",
+      "start_verse": 31,
+      "end_verse": 35
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-21-P1",
+      "is_poetry": false,
+      "analytical": "And the Canaanite, king of Arad, dwelling [in] the Negeb, heard that Israel had come [by the] way of Atharim; and he fought against Israel and took-captive [some] from it [as] captives.",
+      "literary": "When the Canaanite king of Arad, dwelling in the Negeb, heard that Israel was approaching by the way of Atharim, he fought against Israel and carried off some of them as captives.",
+      "dynamic": "When the Canaanite king of Arad, who lived in the Negeb, heard that Israel was approaching along the road to Atharim, he attacked Israel and captured some of them as prisoners.",
+      "exegetical_note": "WLC opens the first Masoretic paragraph break of Numbers 21 (v. 1), introducing the new generation’s first military victory (vv. 1–3). CHAPTER AUDIT: Numbers 21 comprises 35 verses (8 poetic at vv. 14–15, 17–18, 27–30; 27 prose), 472 WLC tokens, strictly 9× H3068 (יְהוָה at vv. 2, 3, 6, 7 [2×], 8, 14, 16, 34), 1× H430 (אֱלֹהִים at v. 5), 1 Masoretic Ketiv/Qere pair (v. 32), 1 Masoretic punctum extraordinarium (v. 30 אֲשֶׁרׄ), 2 Pentateuchal Qere Perpetuum הִוא tokens (vv. 16, 26), and 100% 1:1 Swete LXX alignment (35/35). VERIFIED QUMRAN DSS BOUNDS FOR NUMBERS 21: 4QNumᵇ (4Q27, DJD XII) is strictly extant ONLY at 21:1–2, 12–13, and 20–21; all other verses (vv. 3–11, 14–19, 22–35) lack extant biblical Qumran witnesses (4Q23 and all other scrolls are completely lacunose in ch. 21). CRITICAL MORPHOLOGICAL MIS-TAG & TWO OSHB OVERRIDES: (1) Token 15 מִמֶּנּוּ (מִן H4480) is mis-tagged Sp1cp (‘from us’) in OSHB, whereas context demands 3ms (‘from it,’ i.e., collective singular Israel; confirmed by Swete LXX ἐξ αὐτῶν ‘some of them’); (2) Niphal wayyiqtol וַיִּלָּחֶם (לָחַם I H3898a, ‘fought’) prints homograph ‘use as food; eat’ (H3898b); (3) הָאֲתָרִים (H871) prints ‘spies’—locked here as proper route name Atharim (matching Swete LXX ὁδὸν Ἀθαρείν), though early Targumic/rabbinic tradition derived it from תּוּר (‘way of the spies,’ recalling chs. 13–14). Locked regional name הַנֶּגֶב (‘the Negeb,’ H5045; Swete LXX κατὰ τὴν ἔρημον ‘toward the wilderness’). Arad (עֲרָד H6166) stood in the eastern Negeb (cf. Num 33:40; Josh 12:14). VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 1."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-21-P1",
+      "is_poetry": false,
+      "analytical": "And Israel vowed a vow to YHWH and said, “If giving you will give this people into my hand, then I will devote-to-destruction their cities.”",
+      "literary": "Then Israel swore a vow to Yahweh: “If you truly deliver this people into my hand, I will devote their cities to destruction.”",
+      "dynamic": "Then Israel made a solemn vow to Yahweh: “If you will surely hand these people over to us, we will completely destroy their cities and devote them to you.”",
+      "exegetical_note": "OSHB OVERRIDE: הָעָם (‘the people,’ עַם H5971) prints ‘kinsman.’ Cognate construction וַיִּדַּר יִשְׂרָאֵל נֶדֶר (‘and Israel vowed a vow,’ H5087 + H5088; Swete LXX ηὔξατο … εὐχήν) introduces a solemn wartime vow reinforced by infinitive absolute intensification אִם־נָתֹן תִּתֵּן (‘if giving you will give,’ נָתַן H5414). Locked covenant-war verb וְהַחֲרַמְתִּי (Hiphil weqatal 1cs of חָרַם H2763, ‘devote to destruction / place under the ban’; Swete LXX ἀναθεματιῶ, which adds αὐτόν ‘it’ before ‘and its cities,’ matching v. 3) signifies total consecration of enemy cities to Yahweh without taking plunder (cf. Lev 27:28–29; Deut 7:2; Josh 6:17). Notice collective 1cs diplomatic voice (בְּיָדִי ‘into my hand,’ וְהַחֲרַמְתִּי ‘I will devote’) throughout Israel’s prayer. First of 9× H3068 tokens in ch. 21. VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 2 (then lacunose across vv. 3–11)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-21-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH listened to [the] voice of Israel and gave-over the Canaanite; and he [Israel] devoted-to-destruction them and their cities, and [one] called [the] name of the place Hormah [Destruction].",
+      "literary": "Yahweh listened to the voice of Israel and handed over the Canaanites; they devoted them and their cities to destruction. That is why the place was named Hormah.",
+      "dynamic": "Yahweh listened to Israel’s plea and handed the Canaanites over to them. The Israelites completely destroyed both the people and their cities, so the place was named Hormah.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Place name חָרְמָה (H2767) prints erroneous gloss ‘asylum’—strictly overridden as Hormah (‘Destruction / Devoted Place,’ directly punning on Hiphil וַיַּחֲרֵם ‘devoted to destruction,’ חָרַם H2763; Swete LXX translates the etiological pun directly as Ἀνάθεμα ‘Devoted Thing’). This victory overturns the humiliating defeat Israel suffered at the same southern frontier thirty-eight years earlier (Num 14:45, where Hormah was named proleptically; cf. Judg 1:17). Grammatically, 3ms וַיַּחֲרֵם has collective singular Israel as subject (continuing Israel’s 1cs pledge from v. 2), while וַיִּקְרָא (‘and [one] called’; Swete LXX plural ἐπεκάλεσαν) functions impersonally; Swete LXX also adds ὑποχείριον αὐτοῦ (‘into his hand’) after παρέδωκεν. Second of 9× H3068 tokens in ch. 21. (4Q27 is lacunose at vv. 3–11.)"
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-21-P2",
+      "is_poetry": false,
+      "analytical": "And they set-out from Hor the mountain [by the] way of [the] Sea of Reeds [Red Sea] to go-around [the] land of Edom; and [the] soul of the people grew-short [impatient] on the way.",
+      "literary": "Setting out from Mount Hor along the road toward the Sea of Reeds to skirt the land of Edom, the people grew impatient along the journey.",
+      "dynamic": "They set out from Mount Hor along the road toward the Red Sea in order to go around the territory of Edom, but the people grew impatient along the journey.",
+      "exegetical_note": "WLC opens the second Masoretic paragraph break in ch. 21 (v. 4), launching the Bronze Serpent episode (vv. 4–9) directly from Aaron’s death-site at הֹר הָהָר (‘Mount Hor,’ lit. ‘Hor the mountain,’ H2023 + H2022; cf. 20:22–29). OSHB OVERRIDE: הָעָם (‘the people,’ H5971) prints ‘kinsman.’ Because Edom refused passage along the King’s Highway (20:14–21), Israel had to detour southward along דֶּרֶךְ יַם־סוּף (‘the way to the Sea of Reeds / Red Sea,’ H3220 + H5488; Swete LXX θάλασσαν ἐρυθράν—here specifically designating the Gulf of Aqaba, the northeastern arm of the Red Sea, harmonized with Num 14:25) in order לִסְבֹב (‘to skirt / go around,’ סָבַב H5437) Edom’s highland border. Vivid psychological idiom וַתִּקְצַר נֶפֶשׁ־הָעָם (lit. ‘and the soul/vitality of the people grew short,’ קָצַר H7114 + locked נֶפֶשׁ H5315; Swete LXX ὠλιγοψύχησεν ‘grew faint-spirited / discouraged’; cf. Exod 6:9; Judg 10:16; 16:16) captures acute exhaustion and exasperation."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-21-P2",
+      "is_poetry": false,
+      "analytical": "And the people spoke against God and against Moses, “Why have you [pl.] brought us up from Egypt to die in the wilderness? For there is no bread and there is no water, and our soul loathes this contemptible [worthless] bread.”",
+      "literary": "So the people protested against God and Moses: “Why did you bring us up from Egypt to die in the wilderness? There is no bread and no water, and our soul loathes this wretched bread!”",
+      "dynamic": "The people spoke out against God and against Moses: “Why did you bring us up out of Egypt just to die in the wilderness? There is no food and no water, and we are sick of this miserable food!”",
+      "exegetical_note": "TWO OSHB OVERRIDES: (1) בַּמִּדְבָּר (‘in the wilderness,’ מִדְבָּר I H4057a) prints homograph ‘mouth’ (H4057b); (2) הָעָם (‘the people,’ H5971) prints ‘kinsman.’ Unlike earlier complaints directed primarily at Moses and Aaron, here the people speak openly בֵּאלֹהִים וּבְמֹשֶׁה (‘against God and against Moses,’ sole H430 אֱלֹהִים token in ch. 21), addressing both with 2mp Hiphil qatal הֶעֱלִיתֻנוּ (‘you [pl.] brought us up’; Swete LXX smooths to 2ms ἐξήγαγες). Their self-contradictory complaint (‘no bread’ followed immediately by despising the manna) climaxes in Qal qatal קָצָה (קוּץ H6973, ‘feels loathing / disgust’; Swete LXX προσώχθισεν) aimed at the OT HAPAX adjective הַקְּלֹקֵל (קְלֹקֵל H7052, reduplicated Pilpel form from קָלַל ‘be light/trifling’ = ‘worthless / miserable / insubstantial’; Swete LXX τῷ διακένῳ ‘hollow/empty’), disparaging Yahweh’s daily gift of manna (cf. Num 11:6; Ps 78:24–25)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-21-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH sent among the people the fiery serpents, and they bit the people, so that many people from Israel died.",
+      "literary": "So Yahweh loosed fiery serpents among the people; they bit the people, and great numbers of Israel died.",
+      "dynamic": "So Yahweh sent fiery, venomous serpents among the people. They bit the people, and many Israelites died.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDES: (1) הַשְּׂרָפִים (שָׂרָף H8314) prints ‘seraphim’—strictly overridden here as ‘fiery [serpents]’ (modifying locked נָחָשׁ H5175 ‘serpent’; Swete LXX τοὺς ὄφεις τοὺς θανατοῦντας ‘the deadly serpents’); (2) עַם (3× H5971) prints ‘kinsman’; (3) רָב (H7227, ‘many / great’) prints ‘chief.’ Derived from שָׂרַף (‘burn’), שָׂרָף designates venomous desert vipers whose bite produces intense burning inflammation (cf. Deut 8:15; Isa 14:29; 30:6, sharing the same root as the burning celestial seraphim of Isa 6:2, 6). Piel wayyiqtol וַיְשַׁלַּח (‘let loose / sent forth,’ שָׁלַח H7971) paired with intensive Piel וַיְנַשְּׁכוּ (‘bit repeatedly / fatally,’ נָשַׁךְ H5391) underscores the severity of the plague (echoed in 1 Cor 10:9). Third of 9× H3068 tokens in ch. 21."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-21-P2",
+      "is_poetry": false,
+      "analytical": "And the people came to Moses and said, “We have sinned, for we have spoken against YHWH and against you; pray to YHWH that he may remove from upon us the serpent [collectively].” And Moses prayed on-behalf-of the people.",
+      "literary": "The people came to Moses and pleaded, “We have sinned by speaking against Yahweh and against you. Pray to Yahweh to remove the serpents from us.” So Moses prayed on behalf of the people.",
+      "dynamic": "Then the people came to Moses and confessed, “We have sinned by speaking against Yahweh and against you. Pray to Yahweh to take the serpents away from us.” So Moses interceded for the people.",
+      "exegetical_note": "MORPHOLOGICAL PAUSAL MIS-TAG & OSHB OVERRIDES: (1) Token 10 וָבָךְ (‘and against you,’ addressing Moses) is tagged Sp2fs in OSHB, but is strictly a pausal masculine singular 2ms form; (2) מֵעָלֵינוּ (‘from upon/away from us,’ עַל H5921) prints ‘forasmuch as’; (3) הָעָם (2× H5971) prints ‘kinsman.’ Collective singular הַנָּחָשׁ (‘the serpent,’ locked H5175; Swete LXX τὸν ὄφιν) represents the entire plague of serpents as a single affliction. Notably, the people’s confession חָטָאנוּ (‘we have sinned,’ חָטָא H2398) specifically names their sin against Yahweh and Moses and requests Moses’s Hithpael intercession (הִתְפַּלֵּל … וַיִּתְפַּלֵּל, פָּלַל H6419; Swete LXX εὖξαι … ηὔξατο, adding πρὸς Κύριον in the closing clause), followed by Hiphil jussive וְיָסֵר (‘that he may remove,’ סוּר H5493). Fourth and fifth of 9× H3068 tokens in ch. 21."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-21-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Make for yourself a fiery-serpent and set it upon a pole [standard]; and it shall be [that] everyone who is bitten and looks-at it shall live.”",
+      "literary": "Yahweh told Moses, “Fashion a fiery serpent and mount it on a pole; then anyone who is bitten and looks at it shall live.”",
+      "dynamic": "Yahweh told Moses, “Make a replica of a fiery serpent and mount it on a pole. Then anyone who is bitten can look at it and live.”",
+      "exegetical_note": "TWO OSHB OVERRIDES: (1) שָׂרָף (H8314, here standing alone as a substantive for the fiery serpent of v. 6; Swete LXX ὄφιν) prints ‘seraphim’; (2) עַל (H5921, ‘on / upon’) prints ‘forasmuch as.’ Noun נֵס (H5251, ‘pole / standard / ensign’; Swete LXX σημείου ‘sign / banner’) denotes a tall wooden shaft visible across the entire encampment. Rather than immediately removing the serpents as the people requested (v. 7), Yahweh provides a sign of healing requiring personal, obedient trust: כָּל־הַנָּשׁוּךְ וְרָאָה אֹתוֹ וָחָי (‘everyone who is bitten [Qal passive participle of נָשַׁךְ H5391] and looks at it shall live,’ Qal weqatal of חָיַי/חָיָה H2425). Swete LXX expands the conditional clause with ἐὰν δάκῃ ὄφις ἄνθρωπον (‘if a serpent bites a person’), harmonizing with v. 9. Sixth of 9× H3068 tokens in ch. 21."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-21-P2",
+      "is_poetry": false,
+      "analytical": "And Moses made a serpent of bronze and set it upon the pole [standard]; and it came-to-be [that] if the serpent bit a man, and he gazed-at [the] serpent of the bronze, then he lived.",
+      "literary": "Moses crafted a serpent of bronze and mounted it on the pole. Whenever a serpent bit someone, that person gazed at the bronze serpent and lived.",
+      "dynamic": "So Moses made a bronze serpent and mounted it on a pole. Whenever a serpent bit anyone, that person looked intently at the bronze serpent and lived.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (‘on / upon,’ H5921) prints ‘forasmuch as.’ TRIPLE PARONOMASIA & RECEPTION HISTORY: Twice in this verse Hebrew crafts an unforgettable consonant wordplay linking נָחָשׁ (‘serpent,’ locked H5175) with נְחֹשֶׁת (‘bronze / copper,’ H5178) in נְחַשׁ נְחֹשֶׁת / נְחַשׁ הַנְּחֹשֶׁת (‘a serpent of bronze’; Swete LXX ὄφιν χαλκοῦν). Because bronze gleamed reddish-gold in desert sunlight, the metal visually mirrored the ‘fiery’ serpents (vv. 6, 8). Notice the intensification from Qal רָאָה (‘see / look at’) in v. 8 to Hiphil weqatal וְהִבִּיט (נָבַט H5027, ‘look intently / gaze upon’; Swete LXX ἐπέβλεψεν) in v. 9, conveying deliberate faith rather than a casual glance. Centuries later, Israel idolatrously burned incense to this relic under the punning name Nehushtan until King Hezekiah shattered it (2 Kgs 18:4). Wisdom 16:5–7 interprets it as ‘a symbol of deliverance’ pointing to God as healer, and in the New Testament Jesus explicitly cites this episode as the supreme type of his crucifixion: ‘And as Moses lifted up the serpent in the wilderness, so must the Son of Man be lifted up, that whoever believes in him may have eternal life’ (John 3:14–15)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-21-P3",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel set-out and encamped at Oboth.",
+      "literary": "The Israelites then moved on and encamped at Oboth.",
+      "dynamic": "Then the Israelites moved on and set up camp at Oboth.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Place name בְּאֹבֹת (אֹבֹת H88; Swete LXX Ὠβώθ) prints erroneous etymological gloss ‘water-skins’—strictly overridden as proper toponym Oboth (exact site east/southeast of Edom uncertain; also recorded in the itinerary summary of Num 33:43–44). Compact five-token itinerary formula (וַיִּסְעוּ … וַיַּחֲנוּ, נָסַע H5265 + חָנָה H2583) marks Israel’s northward turn around Edom’s eastern flank toward Moab."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-21-P3",
+      "is_poetry": false,
+      "analytical": "And they set-out from Oboth and encamped at Iye-abarim, in the wilderness which [is] upon [the] face of Moab, toward [the] rising of the sun.",
+      "literary": "From Oboth they marched on and encamped at Iye-abarim, in the wilderness facing Moab toward the rising sun.",
+      "dynamic": "From Oboth they marched on and camped at Iye-abarim, in the wilderness facing Moab toward the east.",
+      "exegetical_note": "THREE OSHB OVERRIDES: (1) מֵאֹבֹת (‘from Oboth,’ H88) prints ‘water-skins’; (2) בַּמִּדְבָּר (‘in the wilderness,’ H4057a) prints ‘mouth’; (3) עַל (‘upon / facing,’ in עַל־פְּנֵי, H5921) prints ‘forasmuch as.’ Compound toponym עִיֵּי הָעֲבָרִים (Iye-abarim, H5863, literally ‘Ruins of the Regions Beyond / Ruins of Abarim’; Swete LXX Χαλγαεὶ ἐκ τοῦ πέραν; also Num 33:44–45) locates the encampment along the eastern desert fringe of Moab (מִמִּזְרַח הַשָּׁמֶשׁ, lit. ‘from the rising of the sun,’ H4217 + H8121, i.e., east of Moab’s settled plateau; cf. Deut 2:8–9)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-21-P3",
+      "is_poetry": false,
+      "analytical": "From there they set-out and encamped in [the] Wadi [Valley] of Zered.",
+      "literary": "From there they journeyed on and encamped in the Valley of Zered.",
+      "dynamic": "From there they set out and made camp in the Zered Valley.",
+      "exegetical_note": "Compact five-token itinerary verse marking Israel’s crossing of נַחַל זָרֶד (‘the Valley / Wadi of Zered,’ H5158 + H2218; Swete LXX φάραγγα Ζάρετ, commonly identified with Wadi el-Hesa emptying into the southeastern Dead Sea)—the natural canyon dividing Edom from Moab. In Deut 2:13–14, crossing the Wadi Zered formally concludes the thirty-eight years of wilderness wandering from Kadesh-barnea until the entire rebellious Exodus generation had perished. VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) resumes its extant text here (21:12–13)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-21-P3",
+      "is_poetry": false,
+      "analytical": "From there they set-out and encamped on [the] other-side of Arnon, which [is] in the wilderness that goes-out from [the] border of the Amorite; for Arnon [is the] border of Moab, between Moab and the Amorite.",
+      "literary": "Moving on from there, they encamped across the Arnon, in the wilderness reaching outward from Amorite territory—for the Arnon marks Moab’s border, dividing Moab from the Amorites.",
+      "dynamic": "From there they marched on and camped across the Arnon River, in the wilderness extending from Amorite territory. For the Arnon served as the border of Moab, dividing Moab from the Amorites.",
+      "exegetical_note": "OSHB OVERRIDE: בַּמִּדְבָּר (‘in the wilderness,’ H4057a) prints ‘mouth.’ Israel skirts eastern Moab (respecting the prohibition against seizing Moabite land, Deut 2:9) to encamp מֵעֵבֶר אַרְנוֹן (‘across / on the far side of the Arnon,’ H5676 + H769; modern Wadi Mujib, the dramatic gorge feeding the eastern Dead Sea). Syntactically, participle הַיֹּצֵא (‘that extends / issues forth,’ יָצָא H3318) modifies either the Arnon itself or the upper wilderness tableland jutting out from Amorite territory (גְּבוּל הָאֱמֹרִי, H1366 + H567), carefully explaining why Israel could battle Sihon north of the Arnon without encroaching on Moab (v. 26; Judg 11:18–22). VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 13 (then lacunose across vv. 14–19)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-21-P3",
+      "is_poetry": true,
+      "analytical": "Therefore it is said in [the] Book of [the] Wars of YHWH:\n“Waheb in Suphah,\nand the wadis [valleys], Arnon,",
+      "literary": "Thus it is said in the Book of the Wars of Yahweh:\n“Waheb in Suphah\nand the valleys of Arnon,",
+      "dynamic": "That is why it is written in the Book of the Wars of Yahweh:\n“Waheb in Suphah\nand the valleys of the Arnon,",
+      "exegetical_note": "POETIC FRAGMENT #1 OF CH. 21 (vv. 14–15, 3+3 cola): Cites a lost early Israelite anthology, סֵפֶר מִלְחֲמֹת יְהוָה (‘the Book of the Wars of Yahweh,’ H5612 + H4421 + H3068; cf. the Book of Jashar in Josh 10:13; 2 Sam 1:18), corroborating the Arnon border geography of v. 13. TWO OSHB OVERRIDES: עַל־כֵּן (‘therefore,’ H5921 + H3651) prints ‘forasmuch as’ twice; וָהֵב (H2052) prints ‘what he did.’ NOTORIOUS EXCERPT CRUX (אֶת־וָהֵב בְּסוּפָה): The quotation opens mid-sentence with untranslated object-marker אֶת־ (implying an unquoted preceding verb such as ‘we passed’ or ‘Yahweh took/marched through’), followed by OT hapax וָהֵב (H2052) and בְּסוּפָה (H5492). Three major readings exist: (1) following Masoretic pointing and BDB as Transjordanian border toponyms, ‘Waheb in Suphah’ (locked across main tiers, matching ‘the valleys of Arnon’); (2) construing וָהֵב as an Aramaizing verb (cognate with יְהַב ‘give’) paired with סוּפָה (‘whirlwind/storm’)—‘what he did/gave in the storm’ (reflected in Targums and Vulgate); or (3) Swete LXX Τὴν Ζωὸβ ἐφλόγισεν (‘He set Zoob aflame,’ reading a verb of burning for בְּסוּפָה). Seventh of 9× H3068 tokens in ch. 21. (4Q27 is lacunose at vv. 14–19.)"
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-21-P3",
+      "is_poetry": true,
+      "analytical": "and [the] slope of the wadis [valleys],\nwhich stretches toward [the] dwelling-site of Ar\nand leans to [the] border of Moab.”",
+      "literary": "and the slope of the valleys\nthat turns toward the dwelling of Ar\nand leans on the boundary of Moab.”",
+      "dynamic": "and the steep slopes of the valleys\nthat stretch toward the town of Ar\nand border the territory of Moab.”",
+      "exegetical_note": "Concluding tricolon of the Book of the Wars of Yahweh quotation (opened at v. 14). OT HAPAX: Masculine construct noun אֶשֶׁד (H793, ‘slope / outpouring / lower slopes,’ cognate with plural אַשְׁדֹּת ‘slopes’ in Deut 3:17; 4:49; Josh 10:40; Swete LXX paraphrases as verb κατέστησεν ‘he appointed’) describes the cascading canyon walls descending into the Arnon basin. Qal qatal נָטָה (‘stretches / inclines,’ H5186) + infinitive construct לְשֶׁבֶת עָר (‘toward the seat/settlement of Ar,’ יָשַׁב H3427 + עָר H6144, Moab’s principal northern frontier city; cf. v. 28; Deut 2:9, 18) and Niphal weqatal וְנִשְׁעַן (‘and leans against / abuts,’ שָׁעַן H8172; Swete LXX πρόσκειται) poetically personify the gorge as resting right against Moab’s northern boundary."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-21-P4",
+      "is_poetry": false,
+      "analytical": "And from there [they went] to Beer; that [is] the well of which YHWH said to Moses, “Gather the people, and I will give to them water.”",
+      "literary": "From there they moved on to Beer—the well where Yahweh spoke to Moses, “Assemble the people, and I will give them water.”",
+      "dynamic": "From there they traveled on to Beer—the very well where Yahweh had said to Moses, “Gather the people together, and I will give them water.”",
+      "exegetical_note": "OSHB OVERRIDE: הָעָם (‘the people,’ H5971) prints ‘kinsman.’ MORPHOLOGY: Token 3 הִוא is a Pentateuchal Qere Perpetuum (written הוא, pointed הִוא, feminine singular 3fs agreeing with feminine הַבְּאֵר ‘the well,’ H875). Directive-he toponym בְּאֵרָה (‘to Beer,’ lit. ‘to Well,’ H876; Swete LXX τὸ φρέαρ) introduces a striking contrast with the rebellious water crises of Exod 17:1–7 and Num 20:2–13: here, without a single murmur from the new generation, Yahweh freely volunteers water (1cs cohortative וְאֶתְּנָה, נָתַן H5414; Swete LXX adds πιεῖν ‘to drink’). Eighth of 9× H3068 tokens in ch. 21."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-21-P4",
+      "is_poetry": true,
+      "analytical": "Then Israel sang this song:\n“Spring-up, O well!\nSing [responsively] to it—",
+      "literary": "Then Israel sang this song:\n“Rise up, O well!\nAnswer it in song—",
+      "dynamic": "Then Israel sang this song:\n“Spring up, O well!\nSing out in answer to it!",
+      "exegetical_note": "WLC opens the third Masoretic paragraph break of Numbers 21 (v. 17), launching POETIC SONG #2 OF CH. 21: The Song of the Well (vv. 17–18, 3+4 cola). CRITICAL OSHB OVERRIDE: Qal imperative 2mp עֱנוּ־לָהּ (עָנָה IV H6030, ‘sing / chant responsively to it’; Swete LXX Ἐξάρχετε αὐτῷ ‘lead the song for it,’ echoing Miriam’s antiphonal עָנָה in Exod 15:21!) prints erroneous homograph gloss ‘dwell’ (H6030d). Archaic poetic formula אָז יָשִׁיר יִשְׂרָאֵל (‘Then Israel sang,’ אָז + Qal yiqtol functioning as narrative preterite, verbatim echo of אָז יָשִׁיר־מֹשֶׁה in Exod 15:1!) signals joyful thanksgiving by the new wilderness generation, addressing the feminine desert spring directly with 2fs imperative עֲלִי בְאֵר (‘Spring up, O well!,’ עָלָה H5927 + H875)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-21-P4",
+      "is_poetry": true,
+      "analytical": "the well [which] princes dug,\n[which] nobles of the people sank [bored],\nwith [the] scepter [commander’s staff], with their staffs.”\nAnd from [the] wilderness [they went to] Mattanah,",
+      "literary": "the well dug by princes,\nexcavated by nobles of the people,\nwith the commander’s staff, with their own staffs.”\nFrom the wilderness they proceeded to Mattanah,",
+      "dynamic": "the well that the leaders dug,\nthat the nobles of the people opened up\nwith the scepter and with their staffs.”\nFrom the wilderness they journeyed on to Mattanah,",
+      "exegetical_note": "Concluding tricolon of the Song of the Well (lines 1–3) followed immediately by the prose itinerary hinge (line 4). TWO OSHB OVERRIDES: (1) הָעָם (‘the people,’ H5971) prints ‘kinsman’; (2) וּמִמִּדְבָּר (‘and from the wilderness,’ מִדְבָּר I H4057a) prints ‘mouth.’ Synonymous poetic parallelism pairs חֲפָרוּהָ (חָפַר H2658, ‘dug it’) with כָּרוּהָ (כָּרָה H3738, ‘sank/excavated it’) and שָׂרִים (‘princes / leaders,’ H8269) with נְדִיבֵי הָעָם (‘nobles of the people,’ H5081). Ceremonial instruments בִּמְחֹקֵק בְּמִשְׁעֲנֹתָם (‘with the commander’s staff / scepter, with their staffs,’ Poel participle מְחֹקֵק H2710 echoing Judah’s royal ‘ruler’s staff’ in Gen 49:10, alongside מִשְׁעֵנָה H4938 ‘walking-staff / support’) evoke either the tribal elders ritually opening a shallow desert oasis or guiding the work (cf. CD VI, 3–10’s famous Damascus Document allegory identifying the ‘well’ with the Torah and the ‘commander’s staff’ with the Interpreter of the Law). MAJOR SWETE LXX VARIANT ON LINE 4: Instead of MT וּמִמִּדְבָּר (‘and from the wilderness’), Swete LXX reads καὶ ἀπὸ φρέατος εἰς Μανθαναείν (‘and from the well to Mattanah,’ reflecting Hebrew מִבְּאֵר, connecting smoothly back to Beer in v. 16!). Place name מַתָּנָה (Mattanah, H4980) literally means ‘Gift.’"
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-21-P4",
+      "is_poetry": false,
+      "analytical": "and from Mattanah [to] Nahaliel, and from Nahaliel [to] Bamoth,",
+      "literary": "and from Mattanah to Nahaliel, and from Nahaliel to Bamoth,",
+      "dynamic": "from Mattanah they went to Nahaliel, and from Nahaliel to Bamoth,",
+      "exegetical_note": "Ultra-compact four-token itinerary verse continuing the elliptical chain begun in v. 18b (omitting repeated movement verbs). Two Transjordanian station names appear only here in the Old Testament: נַחֲלִיאֵל (Nahaliel, H5160, etymologically ‘Wadi/Torrent of God’; Swete LXX Μαναήλ) and בָּמוֹת (Bamoth, H1120, ‘High Places,’ likely identical with Bamoth-baal in 22:41 and Josh 13:17)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-21-P4",
+      "is_poetry": false,
+      "analytical": "and from Bamoth [to] the valley which [is] in [the] region [field] of Moab, [at the] top of the Pisgah, which looks-down upon [the] face of the wasteland [Jeshimon].",
+      "literary": "and from Bamoth to the valley in the region of Moab, at the summit of Pisgah, which overlooks the wasteland.",
+      "dynamic": "and from Bamoth to the valley in the Moabite plateau, near the summit of Mount Pisgah overlooking the desert wasteland.",
+      "exegetical_note": "TWO OSHB OVERRIDES: (1) רֹאשׁ (‘top / summit,’ H7218) prints erroneous proper-name gloss ‘Rôsh’; (2) עַל (‘upon / over,’ in עַל־פְּנֵי, H5921) prints ‘forasmuch as.’ Concludes Israel’s march around Moab at הַגַּיְא (‘the valley,’ H1516; Swete LXX transliterates as proper name Ἰανήν) in the highland plateau of Moab (שְׂדֵה מוֹאָב, H7704) beneath רֹאשׁ הַפִּסְגָּה (‘the top/summit of Pisgah,’ H6449; Swete LXX translates literally κορυφῆς τοῦ λελαξευμένου ‘summit of the hewn-out [ridge],’ the ridge near Mount Nebo from which Balaam later views Israel in 23:14 and Moses views Canaan in Deut 3:27; 34:1). Feminine Niphal participle וְנִשְׁקָפָה (‘and overlooking / looking down,’ שָׁקַף H8259, agreeing with feminine הַפִּסְגָּה) gazes across הַיְשִׁימֹן (‘the wasteland / Jeshimon,’ H3452; Swete LXX τῆς ἐρήμου, the arid steppe northeast of the Dead Sea). VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) resumes its extant text at 21:20–21."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-21-P5",
+      "is_poetry": false,
+      "analytical": "And Israel sent messengers to Sihon king of the Amorite, saying:",
+      "literary": "Then Israel sent messengers to Sihon king of the Amorites:",
+      "dynamic": "Then Israel sent messengers to Sihon king of the Amorites with this request:",
+      "exegetical_note": "WLC opens the fourth and final Masoretic paragraph break in ch. 21 (v. 21), launching the Transjordan conquest narrative (vv. 21–35; cf. Deut 2:26–37; Judg 11:19–22). Paralleling the diplomatic appeal to Edom in 20:14, Israel dispatches envoys (מַלְאָכִים H4397) to סִיחֹן מֶלֶךְ־הָאֱמֹרִי (‘Sihon king of the Amorites,’ H5511 + H4428 + collective gentilic H567). SWETE LXX EXPANSION: Swete LXX replaces subject ‘Israel’ with Μωυσῆς (‘Moses’) and inserts λόγοις εἰρηνικοῖς (‘with words of peace’), harmonizing directly with Deut 2:26. VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) is extant at 21:20–21, marking its final surviving verses in Numbers 21 (4Q27 and all other Qumran biblical scrolls are lacunose across vv. 22–35)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-21-P5",
+      "is_poetry": false,
+      "analytical": "“Let me pass-through in your land; we will not turn-aside into field or into vineyard; we will not drink water of a well; on [the] King’s Highway we will travel, until we pass-through your border.”",
+      "literary": "“Allow me to pass through your land. We will not turn off into any field or vineyard, nor drink water from a well. We will travel along the King’s Highway until we have crossed your border.”",
+      "dynamic": "“Please allow us to pass through your land. We will not stray into any field or vineyard, nor will we drink water from any well. We will stay strictly on the King’s Highway until we have passed beyond your territory.”",
+      "exegetical_note": "Mirrors Israel’s courteous guarantee to Edom in 20:17, pledging non-encroachment along בְּדֶרֶךְ הַמֶּלֶךְ (‘the King’s Highway,’ H1870 + H4428; Swete LXX ὁδῷ βασιλικῇ), the great Transjordanian north–south thoroughfare traversing Sihon’s highland realm. Notice the vivid shift from collective singular 1cs cohortative אֶעְבְּרָה (‘let me pass through,’ עָבַר H5674; smoothed to 1pl Παρελευσόμεθα in Swete LXX, which also adds τῇ ὁδῷ πορευσόμεθα and possessive σου to ‘well’) to 1cp verbs throughout the remaining guarantees (לֹא נִטֶּה … לֹא נִשְׁתֶּה … נֵלֵךְ … נַעֲבֹר). (4Q27 is lacunose across vv. 22–35.)"
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NUM-21-P5",
+      "is_poetry": false,
+      "analytical": "But Sihon did not allow [give] Israel to pass-through his border; and Sihon gathered all his people and went-out to meet Israel toward the wilderness, and he came to Jahaz and fought against Israel.",
+      "literary": "But Sihon refused to grant Israel passage across his border. Gathering his entire force, Sihon marched out into the wilderness to confront Israel, arrived at Jahaz, and fought against them.",
+      "dynamic": "Sihon, however, refused to let Israel pass through his territory. Instead, he mobilized his entire army, marched out into the wilderness to confront Israel, and attacked them at Jahaz.",
+      "exegetical_note": "THREE OSHB OVERRIDES: (1) עַמּוֹ (‘his people / army,’ H5971) prints ‘kinsman’; (2) הַמִּדְבָּרָה (‘into the wilderness,’ directive-he on מִדְבָּר I H4057a) prints ‘mouth’; (3) Niphal wayyiqtol וַיִּלָּחֶם (‘and fought,’ לָחַם I H3898a) prints homograph ‘use as food; eat.’ Identical dual-verb syntax to 20:21 (לֹא־נָתַן … עֲבֹר ‘did not allow … to pass through’), yet unlike Edom—who merely defended its frontier—Sihon launches an aggressive preemptive campaign beyond his settled plateau into the eastern desert at directive-he יָהְצָה (‘to Jahaz,’ H3096; Swete LXX εἰς Εἴσσα, later a Levitical city in Reubenite territory, Josh 13:18; 21:36, and mentioned on the Mesha Stele)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "NUM-21-P5",
+      "is_poetry": false,
+      "analytical": "And Israel struck him with [the] edge [mouth] of [the] sword and took-possession of his land from Arnon as-far-as Jabbok, as-far-as [the] sons of Ammon; for strong [was the] border of [the] sons of Ammon.",
+      "literary": "Israel struck him down by the edge of the sword and seized his land from the Arnon to the Jabbok, extending to the Ammonites—for the border of the Ammonites was formidable.",
+      "dynamic": "Israel defeated Sihon by the sword and captured his territory from the Arnon River north to the Jabbok River, extending as far as the Ammonite frontier, because the Ammonite border was strongly fortified.",
+      "exegetical_note": "Idiom לְפִי־חָרֶב (‘to the mouth/edge of the sword,’ פֶּה H6310 + חֶרֶב H2719; Swete LXX φόνῳ μαχαίρης ‘with slaughter of the sword’) signals decisive military victory, followed by Qal wayyiqtol וַיִּירַשׁ (‘took possession of,’ יָרַשׁ H3423). Israel secures the entire central Transjordan tableland from the Arnon (southern border) northward to the Jabbok River (יַבֹּק H2999, modern Wadi Zarqa, where Jacob wrestled at Peniel in Gen 32:22[23]) and eastward up to the Ammonites (בְּנֵי עַמּוֹן). FAMOUS SWETE LXX VARIANT: For MT כִּי עַז גְּבוּל בְּנֵי עַמּוֹן (‘for strong [עַז H5794] was the border of the Ammonites’), Swete LXX reads ὅτι Ἰαζὴρ ὅρια υἱῶν Ἀμμών ἐστιν (‘for Jazer is the border of the sons of Ammon,’ reading place name יַעְזֵר instead of adjective עַז; cf. v. 32). Deut 2:19 adds the theological dimension that Yahweh forbade Israel from harassing Ammon."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "NUM-21-P5",
+      "is_poetry": false,
+      "analytical": "And Israel took all these cities; and Israel dwelt in all [the] cities of the Amorite, in Heshbon and in all its daughters [villages].",
+      "literary": "Israel captured all these cities and settled throughout the Amorite towns—in Heshbon and every surrounding village.",
+      "dynamic": "Israel captured all these cities and settled throughout the Amorite towns, including Heshbon and all its surrounding villages.",
+      "exegetical_note": "Standard Hebrew urban idiom בְּנֹתֶיהָ (lit. ‘its daughters,’ בַּת H1323; Swete LXX ταῖς συνκυρούσαις αὐτῇ ‘the [towns] adjoining it,’ recurring at v. 32) designates the unfortified satellite villages dependent on a walled mother-city—here חֶשְׁבּוֹן (Heshbon, H2809; Swete LXX Ἑσεβών, modern Tell Hesban, c. 20 km southwest of Amman), Sihon’s royal capital (v. 26). Taking possession of Sihon’s realm (Ps 135:11; 136:19) became a celebrated cornerstone of Israel’s historical memory."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "NUM-21-P5",
+      "is_poetry": false,
+      "analytical": "For Heshbon [was the] city of Sihon king of the Amorite; and he had fought against the former king of Moab and had taken all his land from his hand as-far-as Arnon.",
+      "literary": "Heshbon had belonged to Sihon king of the Amorites, who had fought the former king of Moab and wrested all his land from his grasp, south to the Arnon.",
+      "dynamic": "Heshbon had been the capital of Sihon king of the Amorites, who had earlier fought against the former king of Moab and seized all his territory as far south as the Arnon River.",
+      "exegetical_note": "OSHB OVERRIDE: Niphal qatal נִלְחַם (‘had fought,’ לָחַם I H3898a) prints homograph ‘use as food; eat.’ MORPHOLOGY: Token 7 הִוא is the second Pentateuchal Qere Perpetuum in ch. 21 (written הוא, pointed הִוא, feminine singular copula matching feminine city Heshbon). Parenthetical vv. 26–30 furnish a legal-historical justification (later invoked by Jephthah in Judg 11:19–26): Israel seized Heshbon not from Moab—whose territory was off-limits (Deut 2:9)—but from Sihon, who had previously conquered northern Moab down to the Arnon from מֶלֶךְ מוֹאָב הָרִאשׁוֹן (‘the former king of Moab,’ H7223). SWETE LXX VARIANT: For MT מִיָּדוֹ (‘from his hand’), Swete LXX reads ἀπὸ Ἀροήρ (‘from Aroer’ to the Arnon, and shifts ‘he took’ to plural ἔλαβον ‘they took’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "NUM-21-P5",
+      "is_poetry": true,
+      "analytical": "Therefore the ballad-singers [proverb-makers] say:\n“Come [to] Heshbon;\nlet it be built and let it be established—[the] city of Sihon!",
+      "literary": "That is why the proverb-singers chant:\n“Come to Heshbon;\nlet Sihon’s city be built and firmly raised!",
+      "dynamic": "That is why the poets sing:\n“Come to Heshbon!\nLet the city of Sihon be rebuilt and restored!",
+      "exegetical_note": "POETIC SONG #3 OF CH. 21: The Heshbon Taunt Song (vv. 27–30, 3+4+4+3 cola). TWO OSHB OVERRIDES: עַל־כֵּן (‘therefore,’ H5921 + H3651) prints ‘forasmuch as’ twice. Active participle הַמֹּשְׁלִים (מָשַׁל H4911, ‘the composers of מְשָׁלִים / ballad singers / proverb-makers’; Swete LXX οἱ αἰνιγματισταί ‘the riddle-singers’) introduces an archaic victory ballad originally celebrating Sihon’s devastating conquest of Moab, now cited with biting irony by Israel after toppling Sihon himself! Notice the poetic pairing of Niphal jussive תִּבָּנֶה (locked בָּנָה H1129, ‘let it be built’) and Hithpolel jussive וְתִכּוֹנֵן (כּוּן H3559, ‘let it be firmly established’; Swete LXX ἵνα οἰκοδομηθῇ καὶ κατασκευασθῇ). Centuries later, Jeremiah deliberately repurposed vv. 28–29 verbatim in his oracle against Moab (Jer 48:45–46)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "NUM-21-P5",
+      "is_poetry": true,
+      "analytical": "For a fire went-out from Heshbon,\na flame from [the] town of Sihon;\nit devoured Ar of Moab,\n[the] lords of [the] high-places of Arnon.",
+      "literary": "For fire broke out from Heshbon,\na flame from the citadel of Sihon;\nit consumed Ar of Moab,\nthe lords of Arnon’s high places.",
+      "dynamic": "For fire blazed out from Heshbon,\na raging flame from Sihon’s stronghold.\nIt consumed Ar of Moab\nand the rulers of the heights along the Arnon.",
+      "exegetical_note": "Second stanza of the Heshbon Taunt Song (4 cola), employing classic warrior-fire imagery (אֵשׁ H784 parallel to לֶהָבָה H3852 ‘flame’; חֶשְׁבּוֹן parallel to poetic קִרְיַת סִיחֹן ‘town/citadel of Sihon,’ H7151; echoed directly in Jer 48:45 and Amos 1:4–2:2). Qal qatal אָכְלָה (‘devoured / consumed,’ אָכַל H398) governs two Moabite targets: עָר מוֹאָב (‘Ar of Moab,’ H6144; Swete LXX misread עָר as preposition עַד, rendering ἕως Μωάβ ‘as far as Moab’!) and בַּעֲלֵי בָּמוֹת אַרְנֹן (‘the lords/citizens of the heights [high places] of the Arnon,’ בַּעַל H1167 + בָּמָה H1116; Swete LXX misread בַּעֲלֵי as verb בָּלַע ‘swallowed,’ rendering καὶ κατέπιεν στήλας Ἀρνών ‘and swallowed the pillars of Arnon’!)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "NUM-21-P5",
+      "is_poetry": true,
+      "analytical": "Woe to you, Moab!\nYou have perished, people of Chemosh!\nHe has given his sons [as] fugitives,\nand his daughters into the captivity to a king of [the] Amorite, Sihon.",
+      "literary": "Woe to you, Moab!\nYou are ruined, people of Chemosh!\nHe has given his sons as fugitives,\nand his daughters into captivity to Sihon, an Amorite king.",
+      "dynamic": "Woe to you, Moab!\nYou are ruined, people of Chemosh!\nYour god has turned his sons into fugitives\nand surrendered his daughters as captives to Sihon, king of the Amorites.",
+      "exegetical_note": "OSHB OVERRIDE: עַם (‘people,’ H5971) prints ‘kinsman.’ Third stanza of the Heshbon Taunt Song (4 cola), echoed almost verbatim in Jer 48:46. Interjection אוֹי־לְךָ (‘Woe to you!,’ H188) + prophetic Qal qatal אָבַדְתָּ (‘you have perished / are undone,’ אָבַד H6) mocks Moab’s impotence under its national patron deity כְּמוֹשׁ (Chemosh, H3645; Swete LXX Χαμώς)—independently corroborated by the mid-9th-century BCE Mesha Stele (Moabite Stone), where King Mesha calls Moab Chemosh’s land and attributes military defeats to Chemosh’s anger (cf. Judg 11:24; 1 Kgs 11:7, 33; 2 Kgs 23:13). Syntactically, the subject of נָתַן (‘he has given/made’) is Chemosh himself, who helplessly surrendered his own ‘sons’ (בָּנָיו) as fugitives (פְּלֵיטִם H6412) and his ‘daughters’ (וּבְנֹתָיו) into captivity (בַּשְּׁבִית H7628, rare feminine form) to Sihon."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "NUM-21-P5",
+      "is_poetry": true,
+      "analytical": "And we shot them down; Heshbon has perished as-far-as Dibon,\nand we laid [them] waste as-far-as Nophah,\nwhich [reaches] [or: fire] as-far-as Medeba.”",
+      "literary": "We shot them down—Heshbon is ruined even to Dibon;\nwe made the land desolate as far as Nophah,\nwhich stretches even to Medeba.”",
+      "dynamic": "Now we have crushed them—Heshbon lies in ruins all the way to Dibon!\nWe have devastated the land as far as Nophah,\nstretching all the way to Medeba.”",
+      "exegetical_note": "FAMOUS TRIPLE TEXT-CRITICAL CRUX & MASORETIC PUNCTUM EXTRAORDINARIUM (אֲשֶׁרׄ): Closing tricolon of the Heshbon Taunt Song (vv. 27–30), shifting abruptly into triumphant 1cp voice (Israel reversing Sihon’s conquest!). THREE MAJOR TEXTUAL PROBLEMS: (1) Token 1 וַנִּירָם is vocalized in MT as Qal wayyiqtol 1cp of יָרָה (H3384, ‘shoot arrows’) + 3mp suffix (‘and we shot them down / overthrew them’), but consonantal נירם has also been parsed as noun נִירָם (‘their dominion / lamp,’ cf. 1 Kgs 11:36) or emended via resh/nun interchange to נִינָם (‘their offspring,’ reflected directly in Swete LXX καὶ τὸ σπέρμα αὐτῶν ἀπολεῖται ‘and their seed shall perish’); (2) Token 6 וַנַּשִּׁים is Hiphil wayyiqtol 1cp of שָׁמֵם (H8074, ‘and we laid waste / devastated’), whereas Swete LXX misread it as noun נָשִׁים (‘women’), rendering καὶ αἱ γυναῖκες ἔτι προσεξέκαυσαν (‘and the women further kindled’); (3) Token 9 אֲשֶׁרׄ carries ONE OF THE FIFTEEN MASORETIC PUNCTA EXTRAORDINARIA (extraordinary scribal dots, U+05C4) in the entire Old Testament, placed directly above the letter resh (רׄ)! Removing the dotted resh transforms relative particle אֲשֶׁר (‘which’) into noun אֵשׁ (‘fire [spread] as far as Medeba’)—a reading explicitly attested by BOTH the Samaritan Pentateuch (אש) and Swete LXX (πῦρ, ‘fire against Moab,’ reading מוֹאָב for מֵידְבָא!). Primary tiers follow the consonantal MT אֲשֶׁר transparently (with ‘[or: fire]’ flagged in OAV), while honoring the ancient Masoretic dot and SP/LXX witness here. Cities: Dibon (דִּיבוֹן H1769, King Mesha’s capital north of Arnon), Nophah (נֹפַח H5302, OT hapax toponym), and Medeba (מֵידְבָא H4311, modern Madaba in Jordan). (4Q27 is lacunose here.)"
+    },
+    {
+      "verse": 31,
+      "pericope_id": "NUM-21-P6",
+      "is_poetry": false,
+      "analytical": "And Israel dwelt in [the] land of the Amorite.",
+      "literary": "In this way Israel made its home in the land of the Amorites.",
+      "dynamic": "So Israel settled in the land of the Amorites.",
+      "exegetical_note": "Ultra-compact four-token prose resumption (וַיֵּשֶׁב יִשְׂרָאֵל בְּאֶרֶץ הָאֱמֹרִי; יָשַׁב H3427 + locked אֶרֶץ H776) following the Heshbon Taunt Song, bridging Israel’s victory over Sihon (vv. 21–30) to the northern operations against Jazer (v. 32) and Og of Bashan (vv. 33–35). Swete LXX harmonizes to v. 25 by reading ἐν πάσαις ταῖς πόλεσιν τῶν Ἀμορραίων (‘in all the cities of the Amorites’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "NUM-21-P6",
+      "is_poetry": false,
+      "analytical": "And Moses sent to spy-out Jazer, and they captured its daughters [villages], and he dispossessed the Amorite who [was] there.",
+      "literary": "Then Moses dispatched scouts to spy out Jazer; they took its villages and dispossessed the Amorites living there.",
+      "dynamic": "Then Moses sent scouts to reconnoiter Jazer. They captured its surrounding villages and drove out the Amorites who lived there.",
+      "exegetical_note": "MASORETIC KETIV / QERE LOCK & OSHB OVERRIDE: (1) At token 8, WLC writes Ketiv ויירש (either Qal וַיִּירַשׁ ‘and he took possession of’ or an archaic uncontracted Hiphil וַיַּיְרֵשׁ of יָרַשׁ H3423) and reads Qere וַיּוֹרֶשׁ (normative contracted Hiphil wayyiqtol 3ms, ‘and he dispossessed / drove out,’ matching Num 14:12, 24). Primary tiers strictly follow the Masoretic Qere (‘dispossessed / drove out’). Both the Samaritan Pentateuch (ויורישו) and Swete LXX (καὶ ἐξέβαλον ‘and they drove out’) confirm the causative Hiphil Qere sense while smoothing MT’s singular collective verb to plural (matching plural וַיִּלְכְּדוּ ‘they captured,’ לָכַד H3920); Swete LXX also adds αὐτήν (‘it,’ i.e., Jazer itself) before ‘and its villages’ (בְּנֹתֶיהָ, lit. ‘its daughters,’ H1323). VERIFIED DSS STATUS: Both 4QNumᵇ (4Q27) and 4QLev-Numᵃ (4Q23) are completely lacunose at 21:32. (2) OSHB OVERRIDE: Piel infinitive construct לְרַגֵּל (רָגַל H7270, ‘to spy out / reconnoiter’; Swete LXX κατασκέψασθαι; cf. Gen 42:9; Josh 2:1) prints narrow secondary gloss ‘slander.’ Jazer (יַעְזֵר H3270) lay in fertile Gilead near the Ammonite border (Num 32:1, 3, 35)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "NUM-21-P6",
+      "is_poetry": false,
+      "analytical": "And they turned and went-up [by the] way of the Bashan; and Og king of the Bashan came-out to meet them, he and all his people, for battle [at] Edrei.",
+      "literary": "Next they turned and marched up the road to Bashan, and Og king of Bashan came out with his entire army to meet them in battle at Edrei.",
+      "dynamic": "Next they turned northward and marched up the road toward Bashan. Og king of Bashan marched out with his entire army to meet them in battle at Edrei.",
+      "exegetical_note": "TWO OSHB OVERRIDES: (1) הַבָּשָׁן (2× H1316, always with definite article in Hebrew, ‘the Bashan’ = fertile volcanic plateau north of the Yarmuk River east of the Sea of Galilee) prints etymological gloss ‘smooth’; (2) עַמּוֹ (‘his people / army,’ H5971) prints ‘kinsman.’ Parallels Deut 3:1 almost verbatim: Israel marches northward from Gilead, and עוֹג מֶלֶךְ־הַבָּשָׁן (‘Og king of Bashan,’ H5747—described in Deut 3:11 as the last remnant of the Rephaim) confronts them at אֶדְרֶעִי (Edrei, H154; Swete LXX εἰς Ἐδράειν, modern Deraa in southern Syria)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "NUM-21-P6",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Do not fear him, for into your hand I have given him and all his people and his land; and you shall do to him just as you did to Sihon king of the Amorite, who dwells [dwelt] in Heshbon.”",
+      "literary": "Yahweh reassured Moses, “Have no fear of him, for I have already delivered him into your hand—along with all his people and his land. Deal with him just as you dealt with Sihon king of the Amorites, who ruled in Heshbon.”",
+      "dynamic": "Yahweh told Moses, “Do not be afraid of him, for I have already handed him over to you, along with his entire army and his land. Treat him just as you treated Sihon king of the Amorites, who ruled in Heshbon.”",
+      "exegetical_note": "OSHB OVERRIDE: עַמּוֹ (‘his people / army,’ H5971) prints ‘kinsman.’ Classic holy-war oracle of reassurance (אַל־תִּירָא אֹתוֹ, locked יָרֵא H3372, ‘do not fear him,’ paralleling Deut 3:2; Josh 8:1; 10:8), reinforced by prophetic Qal qatal נָתַתִּי (‘I have given,’ guaranteeing victory before battle begins). Notice Swete LXX adds πᾶσαν (‘all’) before ‘his land.’ Because Og ruled sixty fortified cities and belonged to the giant Rephaim (Deut 3:4–11), Yahweh personally reassures Moses before this decisive battle. Ninth and final H3068 token in ch. 21."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "NUM-21-P6",
+      "is_poetry": false,
+      "analytical": "And they struck him and his sons and all his people, until [there was] no leaving to him a survivor; and they took-possession of his land.",
+      "literary": "So they struck down Og, his sons, and all his people, leaving him not a single survivor, and took possession of his land.",
+      "dynamic": "So the Israelites struck down Og, his sons, and his entire army, leaving not a single survivor, and they took possession of his territory.",
+      "exegetical_note": "OSHB OVERRIDE: עַמּוֹ (‘his people / army,’ H5971) prints ‘kinsman.’ Formulaic total-victory summary (paralleling Deut 3:3): plural וַיַּכּוּ (Hiphil of נָכָה H5221, ‘struck down / defeated’; Swete LXX shifts to singular ἐπάταξεν ‘he struck,’ i.e., Israel) + idiomatic negative-result clause עַד־בִּלְתִּי הִשְׁאִיר־לוֹ שָׂרִיד (lit. ‘until not [one] left to him a survivor,’ בִּלְתִּי H1115 + impersonal 3ms Hiphil qatal of שָׁאַר H7604 + שָׂרִיד H8300; Swete LXX ἕως τοῦ μὴ καταλιπεῖν αὐτοῦ ζωγρείαν ‘until not leaving a living captive of him’). Together, the victories over Sihon (v. 24) and Og (v. 35) secured the entire Transjordan from the Arnon to Mount Hermon (later allotted to Reuben, Gad, and half of Manasseh in Num 32 and celebrated across Ps 135:10–12; 136:19–22)."
+    }
+  ]
+}

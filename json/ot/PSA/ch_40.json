@@ -1,0 +1,191 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 40,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-40-P1",
+      "title": "Lifted From the Roaring Pit and Given a New Song",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "PSA-40-P2",
+      "title": "Opened Ears, Delight in God’s Will, and Proclamation in the Great Assembly",
+      "start_verse": 7,
+      "end_verse": 11
+    },
+    {
+      "id": "PSA-40-P3",
+      "title": "Overwhelmed by Evils: An Urgent Plea for Yahweh’s Swift Rescue",
+      "start_verse": 12,
+      "end_verse": 18
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-40-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster]. Of David. A psalm [melody].",
+      "literary": "For the choirmaster. A psalm of David.",
+      "dynamic": "For the choir director. A psalm of David.",
+      "exegetical_note": "Masoretic paragraph start; MT 40:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 40:2–18 = EV 40:1–17; Swete 39:1–18 aligns 1:1 with MT). Psalm 40 unites joyful thanksgiving (vv. 2–11) with urgent lament (vv. 12–18), containing 9 occurrences of יְהוָה (vv. 2, 4, 5, 6, 10, 12, 14 [2×], 17), 1 occurrence of אֲדֹנָי (v. 18), the celebrated sacrificial-obedience crux quoted in Heb 10:5–7 (vv. 7–9), and a closing lament (vv. 14–18) duplicated independently as Psalm 70 (vv. 2–6). Swete 39:1 (Εἰς τὸ τέλος· τῷ Δαυεὶδ ψαλμός.) mirrors MT’s exact word order (לְדָוִד before מִזְמוֹר, inverting the usual order of Ps 41:1)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-40-P1",
+      "is_poetry": true,
+      "analytical": "Waiting-eagerly I waited-for YHWH,\nand he inclined to me and heard my cry-for-help.",
+      "literary": "Long and eagerly I waited for Yahweh;\nhe leaned down toward me and heard my cry for aid.",
+      "dynamic": "I waited patiently and eagerly for Yahweh,\nand he leaned down to me and heard my cry for help.",
+      "exegetical_note": "MT 40:2 [EV 40:1]; Swete 39:2 (Ὑπομένων ὑπέμεινα τὸν κύριον, καὶ προσέσχεν μοι καὶ εἰσήκουσεν τῆς δεήσεώς μου·). 1st of 9× H3068 in ch. 40. Opens with an emphatic Piel infinitive absolute + Piel qatal intensification, קַוֺּה קִוִּיתִי (קָוָה, ‘waiting eagerly, I waited,’ H6960; closely reflected in Swete’s cognate participle Ὑπομένων ὑπέμεινα), answered by two swift wayyiqtols—וַיֵּט אֵלַי (‘and he leaned/inclined toward me,’ נָטָה H5186, with implied ‘his ear’) and וַיִּשְׁמַע שַׁוְעָתִי (‘and heard my cry for help,’ שַׁוְעָה H7775)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-40-P1",
+      "is_poetry": true,
+      "analytical": "And he brought-me-up from a pit of roaring,\nfrom [the] mud of the mire;\nand he set upon a rock my feet,\nhe established my steps.",
+      "literary": "He lifted me out of the roaring cistern,\nfree from the clinging mire;\nhe planted my feet on a towering crag\nand steadied every step I take.",
+      "dynamic": "He lifted me out of a roaring, perilous pit,\nout of the clinging mud and mire;\nhe planted my feet on solid rock\nand made my footing secure.",
+      "exegetical_note": "MT 40:3 [EV 40:2]; Swete 39:3 (καὶ ἀνήγαγέν με ἐκ λάκκου ταλαιπωρίας καὶ ἀπὸ πηλοῦ ἰλύος, καὶ ἔστησεν ἐπὶ πέτραν τοὺς πόδας μου, καὶ κατηύθυνεν τὰ διαβήματά μου·). Four-colon rescue imagery (with Masoretic paseq in WLC) contrasting the deadly subterranean cistern (בּוֹר, H953, cf. Jer 38:6) with solid bedrock (סֶלַע, ‘crag, rock cliff,’ H5553). Construct בּוֹר שָׁאוֹן (‘pit of roaring/tumult,’ שָׁאוֹן H7588, evoking crashing underworld waters; Swete renders λάκκου ταλαιπωρίας ‘pit of misery,’ linking to שׁוֹאָה ‘ruin’) parallels טִיט הַיָּוֵן (‘mud of the mire,’ using rare יָוֵן H3121, occurring only here and Ps 69:3). Polel כּוֹנֵן (‘established,’ כּוּן H3559) steadies אֲשֻׁרָי (‘my steps,’ אָשֻׁר H838, cf. Ps 37:31)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-40-P1",
+      "is_poetry": true,
+      "analytical": "And he put in my mouth a new song,\na song-of-praise to our God;\nmany will see and they will fear,\nand they will trust in YHWH.",
+      "literary": "Into my mouth he set a fresh song,\na hymn of praise to our God;\nmany will watch and tremble in awe,\nand anchor their trust in Yahweh.",
+      "dynamic": "He put a fresh song into my mouth,\na song of praise to our God;\nmany will witness this, feel deep awe,\nand put their trust in Yahweh.",
+      "exegetical_note": "MT 40:4 [EV 40:3]; Swete 39:4 (καὶ ἐνέβαλεν εἰς τὸ στόμα μου ᾆσμα καινόν, ὕμνον τῷ θεῷ ἡμῶν· ὄψονται πολλοὶ καὶ φοβηθήσονται, καὶ ἐλπιοῦσιν ἐπὶ Κύριον.). 2nd of 9× H3068 in ch. 40 (with Masoretic paseq in WLC). Reprises שִׁיר חָדָשׁ (‘a new song,’ H7892 + H2319, cf. Ps 33:3) in apposition to תְּהִלָּה לֵאלֹהֵינוּ (‘praise to our God,’ H8416, broadening individual deliverance into congregational worship). Colon 3 features striking Hebrew paronomasia between near-homophones יִרְאוּ (רָאָה, ‘they will see,’ H7200) and וְיִירָאוּ (יָרֵא, ‘and they will fear / stand in awe,’ H3372; cf. Ps 52:8)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-40-P1",
+      "is_poetry": true,
+      "analytical": "Blessed [is] the strong-man who has made YHWH his trust,\nand has not turned toward proud-ones and those-swerving-to falsehood.",
+      "literary": "Truly blessed is the person whose trust rests in Yahweh,\nwho refuses to turn to the arrogant or wander after falsehood.",
+      "dynamic": "How fortunate is the person who makes Yahweh their source of trust,\nnever turning to arrogant rivals or those who chase after false gods.",
+      "exegetical_note": "MT 40:5 [EV 40:4]; Swete 39:5 (μακάριος ἀνὴρ οὗ ἐστιν τὸ ὄνομα Κυρίου ἐλπὶς αὐτοῦ, καὶ οὐκ ἐνέβλεψεν εἰς ματαιότητας καὶ μανίας ψευδεῖς.). 3rd of 9× H3068 in ch. 40. Wisdom beatitude (אַשְׁרֵי הַגֶּבֶר, H835 + H1397, echoing Ps 1:1; 34:9) linking trust in Yahweh (מִבְטַחוֹ, H4009; Swete adds τὸ ὄνομα ‘the name of the Lord’) with rejection of two rare expressions: biblical hapax legomenon רְהָבִים (‘proud/defiant ones,’ H7295, cognate with chaos-monster רַהַב, here denoting arrogant powers or idols; Swete ματαιότητας ‘vanities’) and שָׂטֵי כָזָב (Qal participle of rare שׂוּט ‘swerve, fall away,’ H7750, 2× OT, + כָּזָב ‘lie, deception,’ H3577)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-40-P1",
+      "is_poetry": true,
+      "analytical": "Many-things you have done—you, YHWH my God—\nyour wondrous-deeds and your thoughts toward us;\nthere-is-no comparing [setting-in-order] to you!\nI would declare and I would speak—they are-too-many to recount.",
+      "literary": "Many are the wonders you have done, Yahweh my God,\nyour marvelous works and your plans toward us;\nnone can be set alongside you!\nShould I declare and recount them all, they outnumber every reckoning.",
+      "dynamic": "You have done so many remarkable things, Yahweh my God—\nyour astonishing works and your thoughtful plans for us!\nNo one can ever compare with you.\nIf I tried to speak and tell of them all, they would be far too numerous to count.",
+      "exegetical_note": "MT 40:6 [EV 40:5]; Swete 39:6 (πολλὰ ἐποίησας σύ, Κύριε ὁ θεός μου, τὰ θαυμάσιά σου, καὶ τοῖς διαλογισμοῖς σου οὐκ ἔστιν τίς ὁμοιωθήσεται· ἀπήγγειλα καὶ ἐλάλησα, ἐπληθύνθησαν ὑπὲρ ἀριθμόν.). 4th of 9× H3068 in ch. 40 (with 3 Masoretic paseqs in WLC!). Pairs Niphal participle נִפְלְאֹתֶיךָ (‘your wondrous deeds,’ פָּלָא H6381) with מַחְשְׁבֹתֶיךָ אֵלֵינוּ (‘your thoughts/plans toward us,’ H4284). Compressed colon 3, אֵין עֲרֹךְ אֵלֶיךָ (Qal infinitive construct of עָרַךְ, ‘arrange in order, compare,’ H6186), can be parsed either as an exclamation of divine incomparability (‘none can compare with you,’ matching Swete οὐκ ἔστιν τίς ὁμοιωθήσεται and Ps 89:7; primary tiers) or as impossibility of enumeration (‘there is no laying them out in order before you’). Two 1cs cohortatives (אַגִּידָה וַאֲדַבֵּרָה, conditional ‘should I declare and speak’) climax in עָצְמוּ מִסַּפֵּר (‘they are too mighty/numerous to recount,’ H6105 + Piel סָפַר H5608)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-40-P2",
+      "is_poetry": true,
+      "analytical": "Sacrifice and grain-offering you have not delighted-in;\nears you have dug for me;\nburnt-offering and sin-offering you have not asked-for.",
+      "literary": "Sacrifice and grain offering you took no pleasure in;\ninstead, ears you have dug open for me;\nburnt offering and sin offering you did not ask of me.",
+      "dynamic": "You did not delight in animal sacrifice or grain offering;\ninstead, you have opened ears for me to listen;\nyou did not ask for burnt offering or sin offering.",
+      "exegetical_note": "MT 40:7 [EV 40:6]; Swete 39:7 (θυσίαν καὶ προσφορὰν οὐκ ἠθέλησας, σῶμα δὲ κατηρτίσω μοι· ὁλοκαύτωμα καὶ περὶ ἁμαρτίας οὐκ ᾔτησας.). Celebrated textual and Christological crux (with Masoretic paseq in WLC). The verse names the four principal Levitical offerings—זֶבַח (‘peace/animal sacrifice,’ H2077), מִנְחָה (‘grain/tribute offering,’ H4503), עוֹלָה (‘whole burnt offering,’ H5930), and חֲטָאָה (‘sin offering,’ H2401, 8× OT)—in rhetorical contrast with wholehearted obedience (cf. 1 Sam 15:22; Ps 50:8–14; 51:18–19; Hos 6:6). At the exact center stands MT אָזְנַיִם כָּרִיתָ לִּי (‘ears you have dug/hollowed out for me,’ dual אֹזֶן H241 + BDB כָּרָה I ‘dig, bore open,’ H3738), picturing either God carving open receptive hearing (cf. Isa 50:4–5) or piercing the ear of a willing lifelong servant (Exod 21:6; Deut 15:17). Strikingly, Swete LXX 39:7 renders σῶμα δὲ κατηρτίσω μοι (‘but a body you have prepared/fashioned for me’), an interpretive synecdoche extending obedient ears to the whole embodied self (and possibly influenced by Greek sound/letter play from ὠτία to σῶμα)—wording quoted directly in Heb 10:5–7 to portray Christ’s incarnational self-offering (note Heb 10:6 reads plural ὁλοκαυτώματα and οὐκ εὐδόκησας vs. Swete 39:7 singular ὁλοκαύτωμα and οὐκ ᾔτησας). Primary tiers translate MT faithfully while documenting Swete 39:7 and Heb 10:5 in full."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-40-P2",
+      "is_poetry": true,
+      "analytical": "Then I said, “See [Look], I have come;\nin [the] scroll of [the] book it is written concerning me:",
+      "literary": "Then I said, “Look, I have come;\nwithin the scroll of the book it stands written of me:",
+      "dynamic": "Then I declared, “Look, here I am;\nin the written scroll it is prescribed for me:",
+      "exegetical_note": "MT 40:8 [EV 40:7]; Swete 39:8 (τότε εἶπον Ἰδοὺ ἥκω, ἐν κεφαλίδι βιβλίου γέγραπται περὶ ἐμοῦ·). Continues the passage quoted via Swete LXX in Heb 10:7. Rare construct מְגִלַּת־סֵפֶר (‘scroll of a book / written scroll,’ מְגִלָּה H4039, 21× OT, sole Psalms occurrence; cf. Jer 36:2; Ezek 2:9; Swete ἐν κεφαλίδι βιβλίου ‘in the roll/heading of the book’) with passive participle כָּתוּב עָלָי (‘it is written concerning/prescribed for me,’ H3789) recalls the copy of the Torah scroll mandated for Israel’s king in Deut 17:18–20 (cf. 2 Kgs 11:12)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-40-P2",
+      "is_poetry": true,
+      "analytical": "To do your will, my God, I have delighted;\nand your instruction [Torah] [is] in [the] midst of my inward-parts.”",
+      "literary": "My God, to carry out your will is my delight;\nyour instruction lies deep within my inward being.”",
+      "dynamic": "I take deep joy in doing your will, my God,\nand your law is treasured deep inside my heart.”",
+      "exegetical_note": "MT 40:9 [EV 40:8]; Swete 39:9 (τοῦ ποιῆσαι τὸ θέλημά σου ὁ θεός μου ἐβουλήθην, καὶ τὸν νόμον σου ἐν μέσῳ τῆς καρδίας μου.). Closes the direct vow begun in v. 8 with a deliberate Leitwort reprise of חָפֵץ (‘delight, desire,’ H2654): what Yahweh did not delight in (v. 7, לֹא־חָפַצְתָּ) is answered by what the worshiper delights in (חָפָצְתִּי)—doing God’s רָצוֹן (‘good pleasure, will,’ H7522; cf. Heb 10:7, 9). Concrete noun מֵעָי (‘my inward parts, belly, viscera,’ מֵעֶה H4578; Swete abstracts to τῆς καρδίας μου ‘my heart’) locates God’s תּוֹרָה (‘instruction, Torah,’ H8451; cf. Ps 37:31; Jer 31:33) in the deepest seat of life and affection. WLC records a minor accent difference between Codex L and BHS on this verse."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-40-P2",
+      "is_poetry": true,
+      "analytical": "I have heralded-good-news [of] righteousness in a great assembly;\nlook, my lips I do not restrain,\nYHWH, you—you know!",
+      "literary": "I have proclaimed the glad news of righteousness in the great assembly;\nsee, I never hold back my lips;\nyou yourself know it, Yahweh!",
+      "dynamic": "I have announced the good news of your righteousness in the great assembly;\nsee, I never hold back my lips from speaking—\nyou yourself know this, Yahweh!",
+      "exegetical_note": "MT 40:10 [EV 40:9]; Swete 39:10 (εὐηγγελισάμην δικαιοσύνην ἐν ἐκκλησίᾳ μεγάλῃ· ἰδοὺ τὰ χείλη μου οὐ μὴ κωλύσω. Κύριε, σὺ ἔγνως). 5th of 9× H3068 in ch. 40 (with Masoretic paseq in WLC). Piel בִּשַּׂרְתִּי (בָּשַׂר, ‘herald glad tidings, announce victory,’ H1319; rendered in Swete by εὐηγγελισάμην, the Greek verb behind ‘gospel’) proclaims צֶדֶק (‘righteousness, saving vindication,’ H6664) in קָהָל רָב (‘a great assembly,’ H6951, echoing Ps 22:26; 35:18 and repeated in v. 11). Notice Swete 39:10 carries v. 11’s opening noun צִדְקָתְךָ onto the end of v. 10 as object of ἔγνως (reading ‘my righteousness’). Verb אֶכְלָא (כָּלָא, ‘restrain, withhold,’ H3607) sets up the direct verbal appeal to Yahweh in v. 12 (לֹא־תִכְלָא)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-40-P2",
+      "is_poetry": true,
+      "analytical": "Your righteousness I have not hidden in [the] midst of my heart;\nyour faithfulness and your salvation I have spoken;\nI have not concealed your steadfast-love and your truth [faithfulness] from a great assembly.",
+      "literary": "Your righteousness I have not kept hidden inside my heart;\nof your faithfulness and deliverance I have spoken openly;\nfrom the great assembly I have not veiled your steadfast love and truth.",
+      "dynamic": "I have never kept your saving justice locked inside my heart;\nI have spoken openly of your faithfulness and deliverance;\nI have not concealed your unfailing love and truth from the great congregation.",
+      "exegetical_note": "MT 40:11 [EV 40:10]; Swete 39:11 (τὴν δικαιοσύνην μου· οὐκ ἔκρυψα ἐν τῇ καρδίᾳ μου τὴν ἀλήθειάν σου, καὶ τὸ σωτήριόν σου εἶπα· οὐκ ἔκρυψα τὸ ἔλεός σου καὶ τὴν ἀλήθειάν σου ἀπὸ συναγωγῆς πολλῆς.). Tricolon (with Masoretic paseq in WLC) crowning the thanksgiving half of the psalm with five covenant attributes of Yahweh: צִדְקָתְךָ (‘your righteousness,’ H6666), אֱמוּנָתְךָ (‘your faithfulness,’ H530), תְּשׁוּעָתְךָ (‘your salvation,’ H8668), and the classic covenantal hendiadys חַסְדְּךָ וַאֲמִתְּךָ (BDB חֶסֶד I ‘steadfast love,’ H2617a + אֱמֶת ‘faithfulness/truth,’ H571; echoed immediately in v. 12). Piel verbs כִסִּיתִי (‘covered/hid,’ H3680) and כִחַדְתִּי (‘concealed,’ H3582) frame public witness before קָהָל רָב (forming an inclusio with v. 10)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-40-P3",
+      "is_poetry": true,
+      "analytical": "You, YHWH, will not restrain [withhold] your compassions from me;\nmay your steadfast-love and your truth [faithfulness] continually guard me!",
+      "literary": "Yet you, Yahweh, will not hold back your tender mercies from me;\nlet your steadfast love and truth keep watch over me always!",
+      "dynamic": "Now you, Yahweh, do not hold back your tender mercies from me;\nlet your unfailing love and faithfulness protect me every day!",
+      "exegetical_note": "MT 40:12 [EV 40:11]; Swete 39:12 (σὺ δέ, Κύριε, μὴ μακρύνῃς τοὺς οἰκτιρμούς σου ἀπ᾽ ἐμοῦ· τὸ ἔλεός σου καὶ ἡ ἀλήθειά σου διὰ παντὸς ἀντελάβοντό μου.). 6th of 9× H3068 in ch. 40. Bridges seamlessly from thanksgiving (vv. 2–11) into lament (vv. 12–18) through two precise lexical links: לֹא־תִכְלָא (כָּלָא, ‘will not/do not restrain/withhold,’ H3607, echoing v. 10’s ‘my lips I do not restrain’) and חַסְדְּךָ וַאֲמִתְּךָ (‘your steadfast love and faithfulness,’ echoing v. 11) paired with intensive plural רַחֲמֶיךָ (‘your compassions, tender mercies,’ H7356) and Qal יִצְּרוּנִי (נָצַר, ‘guard, preserve,’ H5341)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-40-P3",
+      "is_poetry": true,
+      "analytical": "For evils have encompassed upon me until there-is-no number;\nmy iniquities have overtaken me, and I am not able to see;\nthey are more-numerous than [the] hairs of my head,\nand my heart has forsaken me.",
+      "literary": "For evils beyond counting have closed in around me;\nmy iniquities have overtaken me so that I cannot see;\nthey are more numerous than my head’s very hairs,\nand my courage has failed me.",
+      "dynamic": "For troubles beyond number have closed in all around me;\nmy own sins have caught up with me until I cannot see my way;\nthey outnumber the very hairs on my head,\nand my heart has lost all its strength.",
+      "exegetical_note": "MT 40:13 [EV 40:12]; Swete 39:13 (ὅτι περιέσχον με κακὰ ὧν οὐκ ἔστιν ἀριθμός, κατέλαβόν με αἱ ἀνομίαι μου, καὶ οὐκ ἠδυνάσθην τοῦ βλέπειν· ἐπληθύνθησαν ὑπὲρ τὰς τρίχας τῆς κεφαλῆς μου, καὶ ἡ καρδία μου ἐνκατέλιπέν με.). Four-colon distress cry (with Masoretic paseq in WLC) mirroring the language of v. 6 in stark tragic reversal: just as Yahweh’s wonders were ‘too many to recount’ (עָצְמוּ, v. 6), now troubles (רָעוֹת, H7451) ‘without number’ (עַד־אֵין מִסְפָּר, H4557) encircle (אָפַף, ‘encompass like surging waters,’ H661, 5× OT, cf. Ps 18:5) and personal עֲוֺנֹתַי (‘my iniquities/guilts,’ H5771, cf. Ps 38:5) overtake (Hiphil הִשִּׂיגוּנִי, נָשַׂג H5381), outnumbering שַׂעֲרוֹת רֹאשִׁי (‘the hairs of my head,’ H8185, cf. Ps 69:5) until לִבִּי עֲזָבָנִי (‘my heart/courage has forsaken me,’ BDB עָזַב I, H5800)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-40-P3",
+      "is_poetry": true,
+      "analytical": "Be-pleased, YHWH, to deliver me;\nYHWH, to my help hasten!",
+      "literary": "Show favor, Yahweh, and rescue me;\nYahweh, rush to help me!",
+      "dynamic": "Please, Yahweh, step in and rescue me;\nYahweh, hurry to my aid!",
+      "exegetical_note": "MT 40:14 [EV 40:13]; Swete 39:14 (εὐδόκησον, Κύριε, τοῦ ῥύσασθαί με· Κύριε, εἰς τὸ βοηθῆσαί μοι πρόσχες.). 7th and 8th of 9× H3068 in ch. 40 (double Tetragrammaton verse!). Launches the five-verse internal Psalter doublet (Ps 40:14–18 = Ps 70:2–6 in the Elohistic Psalter). Here MT opens with imperative רְצֵה יְהוָה (‘Be pleased, Yahweh,’ רָצָה H7521, echoing רְצוֹנְךָ ‘your will/pleasure’ in v. 9!), whereas Ps 70:2 omits רְצֵה and substitutes Elohistic אֱלֹהִים (‘God’) while keeping יְהוָה in colon 2. Closing חוּשָׁה (BDB חוּשׁ I, ‘hasten,’ H2363) also echoes Ps 38:23."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-40-P3",
+      "is_poetry": true,
+      "analytical": "May they be ashamed and be-confounded together,\nthose-seeking my life to sweep-it-away;\nmay they be turned backward and be-humiliated,\nthose-delighting-in my harm.",
+      "literary": "May shame and confusion seize them together,\nall who hunt my life to snatch it away;\nmay they be turned back in disgrace,\nthose who delight in my harm.",
+      "dynamic": "Let all who hunt for my life to destroy it\nbe thoroughly shamed and humiliated together;\nlet everyone who takes pleasure in my harm\nbe forced back in utter disgrace.",
+      "exegetical_note": "MT 40:15 [EV 40:14]; Swete 39:15 (καταισχυνθείησαν καὶ ἐντραπείησαν ἅμα οἱ ζητοῦντες τὴν ψυχήν μου τοῦ ἐξᾶραι αὐτήν· ἀποστραφείησαν εἰς τὰ ὀπίσω καὶ ἐντραπείησαν οἱ θέλοντές μοι κακά.). Second verse of the Ps 40:14–18 // Ps 70:2–6 doublet (with Masoretic paseq in WLC; also echoing Ps 35:4, 26). Compared with Ps 70:3, MT 40:15 includes two extra words in cola 1–2: adverb יַחַד (‘together,’ H3162) and infinitive לִסְפּוֹתָהּ (סָפָה, ‘to sweep/snatch it away,’ H5595, with 3fs suffix referring to feminine נַפְשִׁי ‘my life’). Paired verbs בּוּשׁ (‘be ashamed,’ H954), חָפֵר (‘be confounded/blush,’ H2659), Niphal סוּג אָחוֹר (‘be turned back,’ H5472), and Niphal כָּלַם (‘be humiliated,’ H3637) invoke total defeat of hostile schemers."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-40-P3",
+      "is_poetry": true,
+      "analytical": "May they be appalled because-of [the] consequence of their shame,\nthe ones-saying to me, “Aha! Aha!”",
+      "literary": "May horror strike them for the wages of their shame—\nall who taunt me, “Aha! Aha!”",
+      "dynamic": "Let horror seize them over their own disgrace—\nthose who taunt me, shouting, “Aha! Aha!”",
+      "exegetical_note": "MT 40:16 [EV 40:15]; Swete 39:16 (κομισάσθωσαν παραχρῆμα αἰσχύνην αὐτῶν οἱ λέγοντές μοι Εὖγε εὖγε.). Third verse of the doublet with Ps 70:4 (with Masoretic paseq in WLC and a minor L-vs-BHS accent notation). Whereas MT 40:16 reads Qal יָשֹׁמּוּ (שָׁמֵם, ‘be appalled, desolate,’ H8074) and includes indirect object לִי (‘to me’), Ps 70:4 reads יָשׁוּבוּ (‘may they turn back’) and omits לִי (reflecting graphic similarity between שׁמם and שׁוב). Prepositional phrase עַל־עֵקֶב בָּשְׁתָּם (עֵקֶב, ‘consequence, recompense,’ H6118, distinct from עָקֵב ‘heel’ H6119 in Ps 41:10) calls down shock upon those gloating with doubled interjection הֶאָח הֶאָח (‘Aha! Aha!’ H1889, cf. Ps 35:21, 25)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-40-P3",
+      "is_poetry": true,
+      "analytical": "May they exult and rejoice in you,\nall those-seeking you;\nmay they say continually, “May YHWH be magnified!”—\nthose-loving your salvation.",
+      "literary": "May all who seek you\nexult and grow glad in you;\nmay those who prize your salvation always say,\n“Magnified be Yahweh!”",
+      "dynamic": "May everyone who seeks you\noverflow with joy and gladness in you;\nmay all who love your saving power always say,\n“How great is Yahweh!”",
+      "exegetical_note": "MT 40:17 [EV 40:16]; Swete 39:17 (ἀγαλλιάσαιντο καὶ εὐφρανθείησαν ἐπὶ σοὶ πάντες οἱ ζητοῦντές σε, Κύριε, καὶ εἰπάτωσαν διὰ παντός Μεγαλυνθήτω ὁ κύριος, οἱ ἀγαπῶντες τὸ σωτήριόν σου διὰ παντός.). 9th of 9× H3068 in ch. 40 (with Masoretic paseq in WLC). Fourth verse of the doublet with Ps 70:5, where Ps 70:5 replaces יְהוָה with Elohistic אֱלֹהִים (‘God’) and תְּשׁוּעָתֶךָ (H8668) with יְשׁוּעָתֶךָ (H3444). Contrasts ‘those seeking you’ (מְבַקְשֶׁיךָ) directly against ‘those seeking my life’ (מְבַקְשֵׁי נַפְשִׁי, v. 15) and ‘those saying, “Aha! Aha!”’ (v. 16) against the worshipers’ doxology יִגְדַּל יְהוָה (‘May Yahweh be magnified / Great is Yahweh!’ גָּדַל H1431, cf. Ps 35:27)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-40-P3",
+      "is_poetry": true,
+      "analytical": "As-for me, [I am] afflicted and needy;\n[the] Lord takes-thought for me.\nMy help and my deliverer [are] you;\nmy God, do not delay!",
+      "literary": "As for me, I am afflicted and needy,\nyet the Lord holds me in his thoughts.\nMy help and my rescuer are you;\nmy God, delay no longer!",
+      "dynamic": "As for me, I am poor and helpless,\nyet the Lord keeps me in his thoughts.\nYou yourself are my helper and my rescuer—\nmy God, come without delay!",
+      "exegetical_note": "MT 40:18 [EV 40:17]; Swete 39:18 (ἐγὼ δὲ πτωχὸς καὶ πένης εἰμί, Κύριος φροντιεῖ μου· βοηθός μου καὶ ὑπερασπιστής μου σὺ εἶ, ὁ θεός μου, μὴ χρονίσῃς.). Fifth and final verse of the doublet with Ps 70:6 (with Masoretic paseq in WLC), containing the sole occurrence of אֲדֹנָי (‘Lord,’ H136) in Psalm 40. Here MT reads אֲדֹנָי יַחֲשָׁב לִי (‘the Lord takes thought / plans for me,’ חָשַׁב H2803, echoing מַחְשְׁבֹתֶיךָ ‘your thoughts’ in v. 6!) and ends with אֱלֹהַי (‘my God’), whereas Ps 70:6 reads אֱלֹהִים חוּשָׁה־לִּי (‘God, hasten to me!’) and closes with יְהוָה (‘Yahweh’)—a classic illustration of subtle liturgical adaptation between Book I and Book II. Piel jussive אַל־תְּאַחַר (אָחַר, ‘do not delay/tarry,’ H309) leaves the psalm poised in urgent expectancy."
+    }
+  ]
+}

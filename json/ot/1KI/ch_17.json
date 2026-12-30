@@ -1,0 +1,245 @@
+{
+  "book_code": "1KI",
+  "book_name": "1 Kings",
+  "chapter": 17,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1KI-17-P1",
+      "title": "Elijah Proclaims the Drought and Hides at the Wadi Cherith",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "1KI-17-P2",
+      "title": "Elijah and the Widow of Zarephath",
+      "start_verse": 8,
+      "end_verse": 16
+    },
+    {
+      "id": "1KI-17-P3",
+      "title": "Elijah Raises the Widow’s Son",
+      "start_verse": 17,
+      "end_verse": 24
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1KI-17-P1",
+      "is_poetry": false,
+      "analytical": "And Elijah the Tishbite, from [the] resident-sojourners of Gilead, said to Ahab, “As YHWH, God of Israel, lives—before whose face I stand—if there shall be these years dew or rain, except according-to [the] mouth of my word!”",
+      "literary": "Now Elijah the Tishbite, from the settlers of Gilead, said to Ahab, “As Yahweh, the God of Israel, lives, before whom I stand, there shall be neither dew nor rain these years, except by my word.”",
+      "dynamic": "Then Elijah the Tishbite, from among the settlers in Gilead, declared to Ahab, “As Yahweh, the God of Israel, lives—the one whom I serve—there will be neither dew nor rain during these years, except at my word.”",
+      "exegetical_note": "WLC paragraph start (first of 5 in ch. 17: vv. 1, 2, 8, 14, 17). Chapter 17 overview: 24 prose verses (all prose with 0 poetic lines), 356 WLC tokens, 14× H3068 (vv. 1, 2, 5, 8, 12, 14 [2×], 16, 20 [2×], 21 [2×], 22, 24), 7× H430 (vv. 1, 12, 14, 18, 20, 21, 24), 2 Masoretic Ketiv/Qere pairs (vv. 14, 15), and 24/24 Swete LXX (3 Kingdoms, Codex Vaticanus [B]) aligned. No Qumran Dead Sea Scrolls fragments are extant for 1 Kings 17. Contains H3068 #1 of 14 (יְהוָה). Elijah enters abruptly without patronymic; his name אֵלִיָּהוּ (H452, ‘My God is Yah[weh]’) directly challenges Ahab’s Baal cult (16:31–33). MT pairs הַתִּשְׁבִּי (‘the Tishbite,’ H8664) with מִתֹּשָׁבֵי גִלְעָד (‘from the resident-sojourners/settlers of Gilead,’ תּוֹשָׁב H8453), creating a consonantal pun; Swete LXX vocalizes the same consonants as a place name, ἐκ Θεσβὼν τῆς Γαλαάδ (‘from Tishbe of Gilead’), while adding ὁ προφήτης (‘the prophet’) and ὁ θεὸς τῶν δυνάμεων (‘God of Hosts’). Overrides automated gloss ‘kinsfolk’ on חַי (H2416, ‘living/lives’) in the oath formula חַי־יְהוָה ... אִם (‘As Yahweh lives, surely not...’), where אִם introduces an emphatic negative oath. Both dew (טַל, H2919) and rain (מָטָר, H4306) strike at the core claim of Canaanite Baal as storm and fertility deity. Cf. Luke 4:25; Jas 5:17."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1KI-17-P1",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to him, saying,",
+      "literary": "And the word of Yahweh came to him, saying,",
+      "dynamic": "Then the word of Yahweh came to Elijah, saying,",
+      "exegetical_note": "WLC paragraph start (second of 5 in ch. 17). Contains H3068 #2 of 14 (יְהוָה). Classic prophetic revelation formula וַיְהִי דְבַר־יְהוָה אֵלָיו (‘and the word of Yahweh came to him,’ locked דָּבָר H1697), framing the chapter’s two major movements (vv. 2 and 8). Swete LXX specifies the name Ἠλειού (‘to Elijah’) and omits לֵאמֹר (‘saying’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1KI-17-P1",
+      "is_poetry": false,
+      "analytical": "“Go from here, and turn for yourself eastward, and hide-yourself in [the] wadi [brook] of Cherith, which [is] upon [the] face of [east of] the Jordan.",
+      "literary": "“Depart from here and turn eastward, and hide yourself by the Brook Cherith, which is east of the Jordan.",
+      "dynamic": "“Leave this place, head eastward, and hide by the Wadi Cherith, east of the Jordan River.",
+      "exegetical_note": "Reflexive ethic dative לְּךָ with וּפָנִיתָ (‘turn for yourself’) and directional suffix on קֵדְמָה (‘eastward,’ H6924) lead Elijah back toward his Transjordanian homeland. נַחַל (H5158; Swete χείμαρρος) denotes a seasonal torrent-valley or wadi that flows after winter rains and dries up during prolonged drought (v. 7). The geographical idiom עַל־פְּנֵי הַיַּרְדֵּן (‘upon the face of the Jordan’) signifies ‘facing/east of the Jordan’ in Hebrew orientation."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1KI-17-P1",
+      "is_poetry": false,
+      "analytical": "And it shall be [that] from the wadi [brook] you shall drink; and the ravens I have commanded to sustain you there.”",
+      "literary": "And you shall drink from the brook, and I have commanded the ravens to sustain you there.”",
+      "dynamic": "You will drink from the stream, and I have commanded the ravens to bring you food there.”",
+      "exegetical_note": "Fronted object וְאֶת־הָעֹרְבִים (‘and the ravens,’ H6158; Swete τοῖς κόραξιν, who uses future ἐντελοῦμαι ‘I will command’ vs. MT perfect צִוִּיתִי ‘I have commanded’) stresses Yahweh’s sovereign control over creation: even ravens—ritually unclean scavengers under Torah (Lev 11:15; Deut 14:14)—obey his charge. Pilpel infinitive construct לְכַלְכֶּלְךָ (כּוּל H3557, ‘to sustain/provide for you’) strictly overrides the automated gloss ‘comprehend; contain.’"
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1KI-17-P1",
+      "is_poetry": false,
+      "analytical": "So he went and did according-to [the] word of YHWH; and he went and dwelt in [the] wadi [brook] of Cherith, which [is] upon [the] face of [east of] the Jordan.",
+      "literary": "So he went and did according to the word of Yahweh; he went and lived by the Brook Cherith, which is east of the Jordan.",
+      "dynamic": "So Elijah went and did just as Yahweh had told him. He went and stayed by the Wadi Cherith, east of the Jordan.",
+      "exegetical_note": "Contains H3068 #3 of 14 (יְהוָה). Unqualified obedience expressed through four rapid wayyiqtol verbs (וַיֵּלֶךְ וַיַּעַשׂ ... וַיֵּלֶךְ וַיֵּשֶׁב ‘and he went and did ... and he went and dwelt’), echoing locked עָשָׂה (H6213) and דָּבָר (H1697). Swete LXX streamlines by omitting both occurrences of וַיֵּלֶךְ and inserting the subject Ἠλειού."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1KI-17-P1",
+      "is_poetry": false,
+      "analytical": "And the ravens [were] bringing to him bread and flesh [meat] in the morning, and bread and flesh [meat] in the evening; and from the wadi [brook] he would drink.",
+      "literary": "And the ravens brought him bread and meat in the morning, and bread and meat in the evening, and he drank from the brook.",
+      "dynamic": "The ravens brought him bread and meat every morning and bread and meat every evening, and he drank water from the stream.",
+      "exegetical_note": "Hiphil plural participle מְבִיאִים (בּוֹא H935, ‘were bringing’) paired with iterative Qal imperfect יִשְׁתֶּה (‘would drink’) conveys continuous, daily provision throughout the stay. MT repeats לֶחֶם וּבָשָׂר (‘bread and meat/flesh,’ locked בָּשָׂר H1320) for both morning and evening, recalling Yahweh’s wilderness provision of bread and meat to Israel (Exod 16:8, 12); Swete LXX condenses the doublet to ἄρτους τὸ πρωὶ καὶ κρέα τὸ δείλης (‘bread in the morning and meat in the evening’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1KI-17-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass at [the] end of days that the wadi [brook] dried-up, because there was no rain in the land.",
+      "literary": "And after a while the brook dried up, because there had been no rain in the land.",
+      "dynamic": "After some time, however, the stream dried up because no rain had fallen anywhere in the land.",
+      "exegetical_note": "The temporal idiom מִקֵּץ יָמִים (‘at the end of days,’ i.e., ‘after some time’ or ‘after a year,’ cf. Exod 13:10; Lev 25:29) marks the deepening severity of the drought. Uses גֶּשֶׁם (H1653, heavy seasonal rain/shower) alongside locked אֶרֶץ (H776, ‘land’). Swete LXX renders μετὰ ἡμέρας (‘after days’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1KI-17-P2",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to him, saying,",
+      "literary": "Then the word of Yahweh came to him, saying,",
+      "dynamic": "Then the word of Yahweh came to Elijah:",
+      "exegetical_note": "WLC paragraph start (third of 5 in ch. 17). Contains H3068 #4 of 14 (יְהוָה). Verbatim repetition of v. 2, opening the second narrative movement as Yahweh sends his prophet outside Israel’s borders into Phoenicia."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1KI-17-P2",
+      "is_poetry": false,
+      "analytical": "“Arise, go to-Zarephath, which [belongs] to Sidon, and dwell there. Behold, I have commanded there a woman, a widow, to sustain you.”",
+      "literary": "“Rise and go to Zarephath, which belongs to Sidon, and dwell there; see, I have commanded a widow there to sustain you.”",
+      "dynamic": "“Get up and go to Zarephath, a town belonging to Sidon, and stay there. I have instructed a widow in that place to provide for you.”",
+      "exegetical_note": "Overrides two corrupted automated glosses: קוּם (H6965, ‘arise,’ glossed ‘Leb Qamay’) and צָרְפַתָה (H6886 with directional suffix, ‘to Zarephath,’ glossed ‘smelting’). Zarephath (Swete Σάρεπτα, modern Sarafand) lies on the Phoenician coast between Tyre and Sidon—in the very heartland of Jezebel’s father Ethbaal and Baal worship (16:31; Luke 4:25–26)—dramatically demonstrating that Yahweh’s sovereignty extends beyond Israel. Repeats Pilpel לְכַלְכְּלֶךָ (‘to sustain you,’ כּוּל H3557) from v. 4: just as Yahweh commanded unclean ravens, he now commands a destitute Sidonian widow (אִשָּׁה אַלְמָנָה, appositional idiom)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1KI-17-P2",
+      "is_poetry": false,
+      "analytical": "So he arose and went to-Zarephath, and he came to [the] entrance of the city, and behold, there [was] a woman, a widow, gathering sticks; and he called to her and said, “Take, please, for me a little water in the vessel, that I may drink.”",
+      "literary": "So he set out and went to Zarephath. As he reached the city gate, there was a widow gathering sticks. He called to her and said, “Please bring me a little water in a vessel, that I may drink.”",
+      "dynamic": "So he set out and went to Zarephath. When he arrived at the town gate, he saw a widow gathering firewood. He called out to her, “Please bring me a little water in a jar so I can have a drink.”",
+      "exegetical_note": "Overrides automated glosses on וַיָּקָם (קוּם H6965, ‘arose’) and צָרְפַתָה (H6886, ‘to Zarephath’). Poel feminine participle מְקֹשֶׁשֶׁת (קָשַׁשׁ H7197, ‘gathering sticks/stubble,’ cf. Num 15:32) depicts extreme poverty. Final cohortative וְאֶשְׁתֶּה (‘that I may drink,’ שָׁתָה H8354) expresses purpose after the polite imperative קְחִי־נָא (‘take, please’). Swete LXX renders פֶּתַח הָעִיר (‘entrance of the city’) as τὸν πυλῶνα τῆς πόλεως (‘the gatehouse of the city’) and adds ὀπίσω αὐτῆς Ἠλειού (‘Elijah called after her’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1KI-17-P2",
+      "is_poetry": false,
+      "analytical": "And as she went to take [it], he called to her and said, “Take, please, for me a morsel of bread in your hand.”",
+      "literary": "And as she was going to bring it, he called to her and said, “Please bring me a morsel of bread in your hand.”",
+      "dynamic": "As she went to get it, he called after her, “And please bring me a piece of bread as well.”",
+      "exegetical_note": "The widow’s immediate compliance with the request for water in a severe famine already signals extraordinary hospitality. Elijah’s second request—פַּת־לֶחֶם (‘a morsel/piece of bread,’ H6595 + H3899)—tests her to the limit. Note the fuller imperative form לִקְחִי (retaining initial lamed, contrast קְחִי in v. 10) and genuine 2fs suffix on בְּיָדֵךְ (‘in your hand,’ addressed to the widow)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1KI-17-P2",
+      "is_poetry": false,
+      "analytical": "And she said, “As YHWH your God lives, if there is to me a baked-cake, except [the] fullness of a palm of flour in the jar and a little oil in the jug! And behold me gathering two sticks, and I will go-in and prepare it for myself and for my son, that we may eat it and die.”",
+      "literary": "She answered, “As Yahweh your God lives, I have no baked bread—only a palmful of flour in the jar and a little oil in the jug. Here I am gathering a couple of sticks to go home and prepare it for myself and my son, so that we may eat it and die.”",
+      "dynamic": "She answered, “As surely as Yahweh your God lives, I do not have a single piece of baked bread—only a handful of flour in a jar and a little olive oil in a jug. Right now I am gathering a couple of sticks to take home and make a meal for myself and my son, so we can eat it and then die.”",
+      "exegetical_note": "Contains H3068 #5 of 14 (יְהוָה). Overrides automated gloss ‘kinsfolk’ on חַי (H2416) in the negative oath formula חַי־יְהוָה אֱלֹהֶיךָ אִם־יֶשׁ־לִי (‘As Yahweh your God lives, I surely do not have...’). Remarkably, the Sidonian widow recognizes Elijah’s Israelite God by name (‘Yahweh your God’), mirroring Elijah’s own oath in v. 1. מָעוֹג (H4580; Swete ἐνκρυφίας, a flat hearth-cake baked in hot ashes) occurs only here and Ps 35:16. שְׁנַיִם עֵצִים (‘two sticks’) is idiomatic for ‘a couple of sticks.’ Notice MT singular וְלִבְנִי (‘and for my son’) vs. Swete LXX plural τοῖς τέκνοις μου (‘my children,’ also in vv. 13 and 15). Honors locked עָשָׂה (H6213, ‘prepare/make’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1KI-17-P2",
+      "is_poetry": false,
+      "analytical": "And Elijah said to her, “Do not fear; go-in, do according-to your word. Only make for me from there a small bread-cake first and bring [it] out to me, and for yourself and for your son you shall make afterward.",
+      "literary": "And Elijah said to her, “Do not fear; go and do as you have said. Only make me a little cake from it first and bring it out to me, and afterward make something for yourself and your son.",
+      "dynamic": "Elijah told her, “Do not be afraid. Go home and do just as you have said. Only make a small cake of bread for me first and bring it out to me, and afterward make some for yourself and your son.",
+      "exegetical_note": "Opens with the reassuring oracle formula אַל־תִּירְאִי (‘do not fear,’ locked יָרֵא H3372; Swete θάρσει ‘take courage’). All three 2fs suffixes in this verse—כִדְבָרֵךְ (‘your word’), וְלָךְ (‘for yourself’), and וְלִבְנֵךְ (‘for your son’)—are genuine feminine singular forms addressed to the widow. Note the Hiphil perfect 2fs with archaic ending וְהוֹצֵאתְ (‘and bring out,’ יָצָא H3318) and the emphatic contrast between בָרִאשֹׁנָה (‘first’) and בָּאַחֲרֹנָה (‘afterward’). Honors locked דָּבָר (H1697) and עָשָׂה (H6213)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1KI-17-P2",
+      "is_poetry": false,
+      "analytical": "For thus says YHWH, God of Israel: ‘[The] jar of the flour shall not be-spent, and [the] jug of the oil shall not fail, until [the] day of YHWH’s giving rain upon [the] face of the ground.’”",
+      "literary": "For thus says Yahweh, the God of Israel: ‘The jar of flour shall not be spent, and the jug of oil shall not run dry, until the day that Yahweh sends rain upon the face of the ground.’”",
+      "dynamic": "For this is what Yahweh, the God of Israel, says: ‘The jar of flour will never run out, and the jug of oil will never go dry, until the day Yahweh sends rain upon the ground again.’”",
+      "exegetical_note": "WLC paragraph start (fourth of 5 in ch. 17). Contains H3068 #6 and #7 of 14 (יְהוָה). Masoretic Ketiv/Qere #1 of 2 in ch. 17: Ketiv reads תתן (an unassimilated or expanded spelling of the infinitive construct of נָתַן) while Qere reads the standard Qal infinitive construct תֵּת (‘giving,’ H5414); primary tiers follow Qere (Swete τοῦ δοῦναι). Swete LXX omits אֱלֹהֵי יִשְׂרָאֵל (‘God of Israel’). The promise uses parallel feminine imperfects תִכְלָה (כָּלָה H3615, ‘be finished/spent’) and תֶחְסָר (חָסֵר H2637, ‘lack/diminish’) and locked אֲדָמָה (H127, ‘ground/soil’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1KI-17-P2",
+      "is_poetry": false,
+      "analytical": "And she went and did according-to [the] word of Elijah; and she ate—she and he and her household—[for] days.",
+      "literary": "So she went and did according to the word of Elijah, and she and he and her household ate for many days.",
+      "dynamic": "She went and did just as Elijah had instructed, and she, Elijah, and her family had food to eat for many days.",
+      "exegetical_note": "Masoretic Ketiv/Qere #2 of 2 in ch. 17: WLC Ketiv writes הוא־והיא (second element והיא; ‘he and she,’ transposed pronoun order) while Qere reads הִיא וָהוּא (‘she and he,’ aligning the initial subject pronoun with the 3fs verb וַתֹּאכַל and matching Swete LXX αὐτὴ καὶ αὐτός); primary tiers strictly follow Qere. Overrides automated gloss ‘between’ on וּבֵיתָהּ (בַּיִת H1004, ‘her house/household’; Swete τὰ τέκνα αὐτῆς ‘her children’). Bare plural יָמִים (‘days’) idiomatically signifies an extended period (‘many days’ or ‘a full year’; omitted in Swete). Honors locked דָּבָר (H1697) and עָשָׂה (H6213)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1KI-17-P2",
+      "is_poetry": false,
+      "analytical": "[The] jar of the flour was not spent, and [the] jug of the oil did not fail, according-to [the] word of YHWH which he spoke by [the] hand of Elijah.",
+      "literary": "The jar of flour was not spent, nor did the jug of oil run dry, according to the word of Yahweh that he spoke through Elijah.",
+      "dynamic": "The jar of flour never ran out and the jug of oil never went dry, fulfilling the word that Yahweh had spoken through Elijah.",
+      "exegetical_note": "Contains H3068 #8 of 14 (יְהוָה). Exact fulfillment of the promise in v. 14: feminine Qal perfect כָלָתָה (‘was spent,’ כָּלָה H3615) pairs with masculine stative חָסֵר (‘lacked/failed,’ H2638/H2637, agreeing with masculine שֶׁמֶן ‘oil’ rather than feminine צַפַּחַת ‘jug,’ contrast 3fs תֶחְסָר in v. 14). The covenant fulfillment formula כִּדְבַר יְהוָה אֲשֶׁר דִּבֶּר בְּיַד (‘according to the word of Yahweh which he spoke by the hand of,’ locked דָּבָר H1697) recurs throughout Kings to validate prophetic authority."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1KI-17-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass after these things [words] [that the] son of the woman, [the] mistress of the house, fell-sick; and his sickness was exceedingly severe, until there was not left in him breath.",
+      "literary": "After this, the son of the woman, mistress of the house, fell sick, and his sickness grew so grave that no breath remained in him.",
+      "dynamic": "Some time later, the son of the woman who owned the house became sick. His illness grew so severe that he finally stopped breathing.",
+      "exegetical_note": "WLC paragraph start (fifth of 5 in ch. 17). Overrides automated gloss ‘between’ on הַבָּיִת (בַּיִת H1004, ‘house’). The title בַּעֲלַת הַבָּיִת (‘mistress/owner of the house,’ בַּעֲלָה H1172; Swete κυρίας τοῦ οἴκου) indicates she owned her dwelling despite famine poverty. Locked נְשָׁמָה (H5397, ‘breath,’ echoing the breath of life in Gen 2:7; Swete πνεῦμα) makes clear that the child had genuinely died (confirmed by לְהָמִית ‘to put to death’ in vv. 18, 20 and וַיֶּחִי ‘and he lived/revived’ in v. 22)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1KI-17-P3",
+      "is_poetry": false,
+      "analytical": "And she said to Elijah, “What [is there] to me and to you, man of the God? Have you come to me to bring-to-remembrance my iniquity and to put-to-death my son?”",
+      "literary": "And she said to Elijah, “What is between me and you, man of God? Have you come to call my guilt to mind and to put my son to death?”",
+      "dynamic": "She cried out to Elijah, “What have you got against me, man of God? Did you come here to remind God of my sins and kill my son?”",
+      "exegetical_note": "Critical morphological note: וָלָךְ (‘and to you’) is a pausal 2ms pronominal suffix addressed by the widow to Elijah (sometimes mis-tagged as 2fs in digital morphology), matching 2ms בָּאתָ (‘you have come’). The sharp idiom מַה־לִּי וָלָךְ (‘what is there to me and to you?’; Swete Τί ἐμοὶ καὶ σοί, echoed in John 2:4) expresses anguished distancing (cf. Judg 11:12; 2 Sam 16:10). Hiphil לְהַזְכִּיר (זָכַר H2142, ‘to bring to remembrance/call to account’) reflects the ancient conviction that the near presence of a holy man of God (אִישׁ הָאֱלֹהִים, H430) exposes hidden עָוֺן (‘iniquity/guilt,’ H5771; Swete plural ἀδικίας μου)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1KI-17-P3",
+      "is_poetry": false,
+      "analytical": "And he said to her, “Give to me your son.” And he took him from her bosom and brought him up to the upper-chamber where he [was] dwelling, and laid him down upon his bed.",
+      "literary": "And he said to her, “Give me your son.” And he took him from her bosom and carried him up into the upper chamber where he was staying, and laid him on his own bed.",
+      "dynamic": "Elijah said to her, “Give me your son.” Taking him from her arms, he carried him up to the roof room where he was staying and laid him on his bed.",
+      "exegetical_note": "Elijah does not argue with the grieving mother’s accusation; he responds with tender, decisive action. Genuine 2fs suffix on בְּנֵךְ (‘your son’). הָעֲלִיָּה (H5944; Swete ὑπερῷον) denotes a rooftop guest chamber typical of Levantine domestic architecture (cf. 2 Kgs 4:10). Notice the two Hiphil wayyiqtols וַיַּעֲלֵהוּ (‘brought him up,’ עָלָה H5927) and וַיַּשְׁכִּבֵהוּ (‘laid him down,’ שָׁכַב H7901)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1KI-17-P3",
+      "is_poetry": false,
+      "analytical": "And he called to YHWH and said, “YHWH my God, also upon the widow with whom I [am] sojourning have you brought-evil, to put-to-death her son?”",
+      "literary": "And he cried out to Yahweh, “Yahweh my God, have you brought calamity even upon the widow with whom I am lodging, by killing her son?”",
+      "dynamic": "Then he cried out to Yahweh, “Yahweh my God, have you brought tragedy even on this widow who has welcomed me into her home, by killing her son?”",
+      "exegetical_note": "Contains H3068 #9 and #10 of 14 (יְהוָה). Hitpolel participle מִתְגּוֹרֵר (גּוּר I H1481, ‘sojourning / staying as a guest’) strictly overrides the automated homograph gloss ‘dread; be afraid’ (גּוּר III). Hiphil הֲרֵעוֹתָ (רָעַע H7489, ‘have you brought evil/calamity,’ cf. Exod 5:22) voices bold prophetic lament. Notably, Swete LXX reads Οἴμοι Κύριε, ὁ μάρτυς τῆς χήρας (‘Alas, Lord, the witness of the widow’), apparently reading עֵד (‘witness’) where MT has הֲגַם עַל (‘even upon’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1KI-17-P3",
+      "is_poetry": false,
+      "analytical": "And he stretched-himself-out [measured himself] upon the child three times, and he called to YHWH and said, “YHWH my God, let return, please, [the] life [soul] of this child into his inward-part!”",
+      "literary": "Then he stretched himself out over the child three times and cried out to Yahweh, “Yahweh my God, please let this child’s life return to him!”",
+      "dynamic": "Then Elijah stretched himself out over the boy three times and cried out to Yahweh, “Yahweh my God, please let this child’s life return to him!”",
+      "exegetical_note": "Contains H3068 #11 and #12 of 14 (יְהוָה). Hitpolel וַיִּתְמֹדֵד (מָדַד H4058, lit. ‘measured/stretched himself out full length’) occurs only here in the Hebrew Bible (foreshadowing Elisha’s similar action in 2 Kgs 4:34); Swete LXX diverges strikingly with ἐνεφύσησεν (‘he breathed upon the child three times’). Jussive תָּשָׁב נָא (‘let return, please,’ שׁוּב H7725) takes locked נֶפֶשׁ (H5315, ‘life / vital self [soul]’; Swete ψυχή) as feminine subject returning עַל־קִרְבּוֹ (‘into his inward part / body,’ H7130). This is the first recorded resurrection from death in Scripture."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1KI-17-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH heard [listened to] [the] voice of Elijah, and [the] life [soul] of the child returned into his inward-part, and he lived.",
+      "literary": "And Yahweh listened to the voice of Elijah; and the life of the child returned to him, and he revived.",
+      "dynamic": "Yahweh answered Elijah’s cry; the boy’s life returned to him, and he came back to life.",
+      "exegetical_note": "Contains H3068 #13 of 14 (יְהוָה). Honors locked שָׁמַע (H8085, ‘heard/listened to,’ idiomatic with בְּקוֹל ‘to the voice of’) and נֶפֶשׁ (H5315, ‘life [soul]’). Concise climax וַיֶּחִי (חָיָה H2421, ‘and he lived/revived’) echoes the initial oath חַי־יְהוָה (v. 1), proving Yahweh—not Baal, whom Canaanite myth portrayed as dying and rising—is the true Lord of life and death. Swete LXX abbreviates the entire verse to καὶ ἐγένετο οὕτως, καὶ ἀνεβόησεν τὸ παιδάριον (‘and it happened so, and the child cried out’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1KI-17-P3",
+      "is_poetry": false,
+      "analytical": "And Elijah took the child and brought him down from the upper-chamber into the house, and gave him to his mother; and Elijah said, “See, your son [is] alive!”",
+      "literary": "And Elijah took the child and brought him down from the upper chamber into the house and gave him to his mother. And Elijah said, “See, your son lives!”",
+      "dynamic": "Elijah picked up the boy, carried him down from the roof room into the house, and handed him to his mother. “Look,” Elijah said, “your son is alive!”",
+      "exegetical_note": "Overrides two automated gloss traps: הַבַּיְתָה (בַּיִת H1004 with directional suffix, ‘into the house,’ glossed ‘between’) and חַי (H2416, ‘alive/living,’ glossed ‘kinsfolk’). Genuine 2fs forms appear on imperative רְאִי (‘see/look,’ H7200) and suffix בְּנֵךְ (‘your son’). Swete LXX omits the first occurrence of Ἠλειού."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1KI-17-P3",
+      "is_poetry": false,
+      "analytical": "And the woman said to Elijah, “Now this I know, that a man of God [are] you, and [the] word of YHWH in your mouth [is] truth.”",
+      "literary": "And the woman said to Elijah, “Now by this I know that you are a man of God, and that the word of Yahweh in your mouth is truth.”",
+      "dynamic": "Then the woman said to Elijah, “Now I know for sure that you are truly a man of God, and that the word of Yahweh you speak is completely true.”",
+      "exegetical_note": "Contains H3068 #14 of 14 (יְהוָה). Emphatic demonstrative עַתָּה זֶה (‘now by this / right now,’ Swete Ἰδοὺ ἔγνωκα ‘behold I know’) seals the chapter’s arc: the Sidonian widow’s bitter title in v. 18 (‘man of God,’ אִישׁ אֱלֹהִים, H430) becomes a radiant confession of faith, affirming that locked דְּבַר־יְהוָה (‘word of Yahweh,’ H1697) in Elijah’s mouth is אֱמֶת (H571, ‘truth / reliability / faithfulness,’ Swete ἀληθινόν)."
+    }
+  ]
+}

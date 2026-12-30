@@ -1,0 +1,323 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 18,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-18-P1",
+      "title": "Priestly and Levitical Duties Guarding the Sanctuary",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "NUM-18-P2",
+      "title": "Sacred Portions, Firstborn Redemption, and the Covenant of Salt",
+      "start_verse": 8,
+      "end_verse": 20
+    },
+    {
+      "id": "NUM-18-P3",
+      "title": "The Tithe as the Levites’ Inheritance",
+      "start_verse": 21,
+      "end_verse": 24
+    },
+    {
+      "id": "NUM-18-P4",
+      "title": "The Levites’ Tithe of the Tithe for the Priests",
+      "start_verse": 25,
+      "end_verse": 32
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-18-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Aaron, “You and your sons and [the] house of your father with you shall bear the iniquity [guilt] of the sanctuary; and you and your sons with you shall bear the iniquity [guilt] of your priesthood.",
+      "literary": "Then Yahweh said to Aaron, “You and your sons and your ancestral house with you shall bear the guilt connected with the sanctuary; and you and your sons with you shall bear the guilt connected with your priesthood.",
+      "dynamic": "Then Yahweh spoke to Aaron: “You, your sons, and your ancestral family are responsible for any offenses committed against the sanctuary, and you and your sons alone are responsible for any offenses connected with your priesthood.",
+      "exegetical_note": "WLC opens a major paragraph break answering Israel’s terrified cry in 17:27–28 with a rare direct divine address to Aaron alone (vv. 1, 8, 20; cf. Lev 10:8). CHAPTER AUDIT: Numbers 18 contains 32 prose verses (0 poetic), 521 WLC tokens, strictly 16× H3068 (יְהוָה at vv. 1, 6, 8, 12, 13, 15, 17, 19 bis, 20, 24, 25, 26, 28 bis, and 29), 0× H430, 0× H136, 0 Masoretic Ketiv/Qere pairs, exact 1:1 Swete LXX alignment (32/32), and 4 WLC paragraph starts (vv. 1, 8, 21, and 25). VERIFIED QUMRAN DSS BOUNDS FOR NUMBERS 18: 4QNumᵇ (4Q27, DJD XII) is strictly extant ONLY at 18:25–32 (lacunose at 18:1–24); 2QNumᵈ? (2Q9, DJD III) is a tiny fragment tentatively assigned to 18:8–9 only; 4QLev-Numᵃ (4Q23) has zero extant text in Numbers 18. MORPHOLOGICAL & GLOSS OVERRIDES: Both אִתָּךְ (#9, #16) are pausal 2ms forms (‘with you’ [Aaron]), NOT feminine singular despite OSHB’s Sp2fs tag (recurring 8× across vv. 1, 2, 10, 15, 18, and 19); בֵּית (H1004) prints erroneous gloss ‘between’ instead of ‘house.’ SWETE LXX DIVERGENCE: Swete LXX 18:1 strikingly softens the first clause (עֲוֺן הַמִּקְדָּשׁ, ‘iniquity/guilt of the sanctuary’) to λήμψεσθε τὰς ἀπαρχὰς τῶν ἁγίων (‘you shall receive the firstfruits of the holy things’), while retaining τὰς ἁμαρτίας (‘the sins’) for the second עֲוֺן. The dual accountability assigns the whole tribe of Levi (‘house of your father’) to guard against sanctuary encroachment, while Aaron and his sons alone bear liability for priestly ritual."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-18-P1",
+      "is_poetry": false,
+      "analytical": "And also your brothers, [the] tribe of Levi, [the] tribe of your father, bring-near with you, that they may be-joined to you and minister-to you, while you and your sons with you [serve] before [the face of] [the] tent of the testimony.",
+      "literary": "Bring your brothers also, the tribe of Levi, the tribe of your father, near with you, so that they may be joined to you and assist you while you and your sons with you minister before the tent of the testimony.",
+      "dynamic": "Bring your relatives from the tribe of Levi—your ancestral tribe—to join you and assist you while you and your sons serve before the tent of the testimony.",
+      "exegetical_note": "CRITICAL GLOSS & MORPHOLOGICAL OVERRIDES: (1) Niphal וְיִלָּווּ (לָוָה I, H3867a, ‘be joined/attached’; echoed in v. 4) prints OSHB’s erroneous homograph gloss ‘borrow; lend’ (H3867b)—this deliberate wordplay on לֵוִי (‘Levi,’ H3878) directly recalls Leah’s naming etymology in Gen 29:34 (‘now my husband will be joined [יִלָּוֶה] to me’); (2) both אִתָּךְ (#9, #15) are pausal 2ms (‘with you’), NOT Sp2fs. Notice the rare synonymous apposition pairing both locked tribe nouns מַטֵּה לֵוִי (H4294) and שֵׁבֶט אָבִיךָ (H7626; Swete LXX φυλὴν Λευεί, δῆμον τοῦ πατρός σου), underscoring tribal solidarity after Korah’s Levite revolt (cf. Num 3:6). The closing verbless clause places Aaron and his sons specifically before אֹהֶל הָעֵדֻת (‘the tent of the testimony,’ cf. 17:22–23)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-18-P1",
+      "is_poetry": false,
+      "analytical": "And they shall keep your guard-duty [charge] and [the] guard-duty [charge] of all the tent; only to [the] vessels [furnishings] of the sanctuary [holiness] and to the altar they shall not draw-near, so that they shall not die—both they and you [pl.]!",
+      "literary": "They shall perform duties for you and duties for the whole tent; only they shall not come near to the sacred furnishings or to the altar, so that neither they nor you may die.",
+      "dynamic": "They are to carry out duties for you and take care of the entire tent, but they must never come near the sacred furnishings or the altar; otherwise both they and you will die.",
+      "exegetical_note": "Harmonizes שָׁמַר מִשְׁמֶרֶת (‘keep guard duty/charge,’ H8104 + H4931) with Num 3:7–8. Restrictive אַךְ (‘only/however,’ H389) draws the lethal boundary around כְּלֵי הַקֹּדֶשׁ (‘the sacred furnishings/vessels,’ cf. Num 4:15) and the altar. The emphatic final pairing גַם־הֵם גַּם־אַתֶּם (‘both they and you’) illustrates the principle of priestly accountability in v. 1: if Aaron fails to prevent Levitical encroachment, both the transgressing Levites and the negligent priests share capital liability."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-18-P1",
+      "is_poetry": false,
+      "analytical": "And they shall be-joined to you and shall keep the guard-duty [charge] of [the] tent of meeting for all [the] service of the tent; and an outsider [unauthorized-person] shall not draw-near to you [pl.].",
+      "literary": "They shall be joined to you and keep the guard duty of the tent of meeting, for all the service of the tent; and no outsider shall come near to you.",
+      "dynamic": "They must join you and take charge of the tent of meeting for all its work, and no unauthorized person may come near you.",
+      "exegetical_note": "CRITICAL GLOSS OVERRIDE: Niphal weqatal וְנִלְווּ (H3867a, ‘they shall be joined’) again overrides OSHB homograph ‘borrow’ (H3867b), reinforcing the Levi wordplay from v. 2. Together with Aaron’s priests, the Levites guard the perimeter of אֹהֶל מוֹעֵד (‘tent of meeting’) so that no זָר (‘outsider / unauthorized non-Levite,’ H2114; Swete LXX ὁ ἀλλογενής) encroaches on sacred work. Note Swete LXX 18:4 renders MT plural אֲלֵיכֶם (‘to you [pl.]’) as singular πρὸς σέ (‘to you [Aaron]’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-18-P1",
+      "is_poetry": false,
+      "analytical": "And you [pl.] shall keep the guard-duty [charge] of the sanctuary [holiness] and the guard-duty [charge] of the altar, so that there shall no longer be wrath upon [the] sons of Israel.",
+      "literary": "And you shall keep the guard duty of the sanctuary and the guard duty of the altar, so that wrath may never again come upon the people of Israel.",
+      "dynamic": "You are to take full charge of the sanctuary and the altar, so that wrath will never again break out against the Israelites.",
+      "exegetical_note": "Directly resolves the terror of 17:11 and 17:27–28: faithful priestly vigilance over the sanctuary (הַקֹּדֶשׁ, H6944) and altar ensures that divine wrath (קֶצֶף, H7110; cf. 1:53; 17:11) will never again strike Israel (וְלֹא־יִהְיֶה עוֹד קֶצֶף, Swete LXX καὶ οὐκ ἔσται θυμὸς ἐν τοῖς υἱοῖς Ἰσραήλ, omitting עוֹד ‘again’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-18-P1",
+      "is_poetry": false,
+      "analytical": "And I—behold, I have taken your [pl.] brothers the Levites from [the] midst of [the] sons of Israel; [as] a gift to you [pl.] they are given [dedicated] to YHWH, to perform [serve] the service of [the] tent of meeting.",
+      "literary": "I myself have taken your brothers the Levites from among the people of Israel; they are a gift to you, given to Yahweh, to perform the service of the tent of meeting.",
+      "dynamic": "I myself have selected your fellow Levites from among the Israelites as a gift to you, dedicated to Yahweh to perform the work of the tent of meeting.",
+      "exegetical_note": "Emphatic וַאֲנִי הִנֵּה (‘And I—behold, I myself,’ matched in v. 8) grounds the Levitical office in Yahweh’s own sovereign choice (cf. Num 3:9, 12; 8:16, 19). The cognate juxtaposition מַתָּנָה נְתֻנִים (‘a gift [H4979], given [Qal pass. ptc. of נָתַן H5414]’) balances dual allegiance: the Levites are given to Aaron’s priests as a gift (לָכֶם מַתָּנָה) yet belong ultimately to Yahweh (נְתֻנִים לַיהוָה). Swete LXX 18:6 omits לָכֶם (‘to you’), reading simply δόμα δεδομένον Κυρίῳ (‘a gift given to the Lord’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-18-P1",
+      "is_poetry": false,
+      "analytical": "And you and your sons with you shall keep [guard] your priesthood for every matter of the altar and for [what is] inside the curtain [inner-veil], and you shall serve; [as] a service of gift I give your priesthood, and the outsider [unauthorized-person] who draws-near shall be put-to-death.”",
+      "literary": "But you and your sons with you shall guard your priesthood in everything pertaining to the altar and to what is inside the curtain, and you shall serve. I give your priesthood as a gift of service, and any outsider who comes near shall be put to death.”",
+      "dynamic": "You and your sons, however, must carry out your priestly duties in everything concerning the altar and the area behind the inner curtain. I am giving you the service of the priesthood as a gift, and any unauthorized person who encroaches on it must be put to death.”",
+      "exegetical_note": "OSHB OVERRIDE: Compound preposition וּלְמִבֵּית לַפָּרֹכֶת (‘and for what is inside the curtain,’ cf. Exod 26:33; Lev 16:2) prints ‘between’ on בַּיִת (H1004) instead of locative ‘inside/within’ (lit. ‘houseward of’); locked פָּרֹכֶת (H6532) denotes the inner veil screening the ark. Yahweh reframes the demanding sanctuary charge as עֲבֹדַת מַתָּנָה (‘a service of gift / gift of service,’ H5656 + H4979), echoing the gift language of v. 6. The closing legal sanction וְהַזָּר הַקָּרֵב יוּמָת (Hophal of מוּת, ‘shall be put to death’) harmonizes verbatim with Num 1:51; 3:10, 38."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-18-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Aaron, “And I—behold, I have given to you the keeping [charge] of my contributions [lifted-portions]; regarding all [the] holy-gifts of [the] sons of Israel, to you I have given them as a consecrated-portion [share] and to your sons as a statute [due] of perpetuity [forever].",
+      "literary": "Then Yahweh spoke to Aaron: “I myself have given you charge of the contributions made to me; all the consecrated gifts of the people of Israel I have given to you as a portion, and to your sons as a perpetual due.",
+      "dynamic": "Then Yahweh spoke again to Aaron: “I have placed you in charge of all the sacred offerings brought to me. All the consecrated gifts of the Israelites I assign to you as your rightful share, and to your sons as a permanent allotment.",
+      "exegetical_note": "WLC opens a major paragraph break detailing the priests’ economic support (vv. 8–20), directly offsetting their lack of landed inheritance (v. 20). Notice the opening speech formula omits לֵּאמֹר and leads immediately into emphatic וַאֲנִי הִנֵּה (as in v. 6). Locked תְּרוּמֹתָי (תְּרוּמָה H8641, ‘my contributions / lifted-portions’) introduces the umbrella term for sacred dues set apart for Yahweh and reassigned to Aaron. The noun לְמָשְׁחָה (מִשְׁחָה II, H4888, cf. Lev 7:35) signifies ‘a consecrated portion / allotted share’ (whether derived from ‘anointing’ or cognate with Aramaic מְשַׁח ‘measure out’; Swete LXX εἰς γέρας ‘as a privilege of honor’), paired with לְחָק־עוֹלָם (‘as a perpetual due/statute,’ H2706 + H5769). VERIFIED QUMRAN NOTE: Tiny fragment 2QNumᵈ? (2Q9, DJD III) is tentatively identified as covering 18:8–9 only."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-18-P2",
+      "is_poetry": false,
+      "analytical": "This shall be yours from [the] holiness of the holies [most-holy offerings], [reserved] from the fire: every offering of theirs—namely all their grain-offerings, and all their sin-offerings [purification-offerings], and all their guilt-offerings [reparation-offerings] which they render [restore] to me—[it is] holiness of holies [most-holy]; for you it [is], and for your sons.",
+      "literary": "This shall be yours of the most holy offerings, reserved from the fire: every offering of theirs—every grain offering, every sin offering, and every guilt offering that they render to me—shall be most holy to you and to your sons.",
+      "dynamic": "This is your share of the most holy offerings, the portion kept back from the altar fire: every gift they bring me—every grain offering, purification offering, and reparation offering they present to me—is most holy and belongs to you and your sons.",
+      "exegetical_note": "Enumerates the ‘most holy’ (קֹדֶשׁ הַקֳּדָשִׁים, H6944 superlative) category of priestly perquisites. The phrase מִן־הָאֵשׁ (‘from the fire’) denotes what is withheld/reserved from being consumed on the altar fire (contrast the whole burnt offering of Lev 1; Swete LXX renders τῶν καρπωμάτων ‘of the fire-offerings,’ apparently reading or interpreting אִשֶּׁה). The locked sacrificial triad comprises מִנְחָה (‘grain offering,’ H4503; Lev 2:3), חַטָּאת (‘sin/purification offering,’ H2403; Lev 6:26), and אָשָׁם (‘guilt/reparation offering,’ H817; Lev 7:6; Swete LXX reverses guilt and sin offerings). Hiphil יָשִׁיבוּ (שׁוּב H7725, ‘render/restore,’ cf. Num 5:7–8) is legal terminology for repaying sacred restitution."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-18-P2",
+      "is_poetry": false,
+      "analytical": "In a most-holy [place] you shall eat it; every male shall eat it; holy [sacred] it shall be to you.",
+      "literary": "You shall eat it in a most holy place; every male may eat of it; it shall be holy to you.",
+      "dynamic": "You must eat it in a most holy place; only the males in your family may eat it, because it is sacred to you.",
+      "exegetical_note": "MORPHOLOGICAL OVERRIDE: Final לָּךְ (#10) is pausal 2ms (‘to you’ [Aaron]), NOT feminine singular despite OSHB’s Sp2fs tag. The opening phrase בְּקֹדֶשׁ הַקֳּדָשִׁים does NOT mean inside the inner Holy of Holies behind the veil (entered only by the high priest on the Day of Atonement, Lev 16:2), but either locatively ‘in a most holy precinct’ (the sanctuary courtyard designated ‘a holy place’ in Lev 6:16, 26; 7:6; so Swete LXX ἐν τῷ ἁγίῳ τῶν ἁγίων, which also adds σὺ καὶ οἱ υἱοί σου ‘you and your sons’) or as beth essentiae ‘as a most holy offering’ (treating it with the highest grade of holiness). Consumption of most-holy offerings is restricted strictly to Aaronide males (כָּל־זָכָר, H2145; contrast v. 11)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-18-P2",
+      "is_poetry": false,
+      "analytical": "And this [is] yours: [the] contribution [lifted-portion] of their gift, together with all [the] wave-offerings [elevation-offerings] of [the] sons of Israel; to you I have given them, and to your sons and to your daughters with you, as a statute [due] of perpetuity [forever]; everyone clean [pure] in your house shall eat it.",
+      "literary": "This also is yours: the contribution of their gifts, with all the wave offerings of the people of Israel. I have given them to you, and to your sons and daughters with you, as a perpetual due; everyone who is clean in your household may eat of it.",
+      "dynamic": "This also belongs to you: whatever is set aside from the gifts of the Israelites, along with all their special offerings. I have given these to you and to your sons and daughters with you as a permanent allotment. Anyone in your household who is ceremonially clean may eat them.",
+      "exegetical_note": "Transitions from ‘most holy’ dues (vv. 9–10) to the ‘lesser holy’ tier of priestly revenue, pairing locked תְּרוּמָה (H8641, ‘contribution/lifted-portion’) with locked תְּנוּפָה (H8573, ‘wave/elevation offering’; Swete LXX ἐπιθεμάτων, cf. Exod 29:24–28; Lev 7:30–34; 10:14). Unlike the most-holy portions, these gifts sustain the entire priestly household—sons, daughters, and every ritually clean member (כָּל־טָהוֹר בְּבֵיתְךָ, cf. Lev 22:10–13). OSHB OVERRIDE: בְּבֵיתְךָ (H1004) prints ‘between’ instead of ‘in your house/household.’"
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-18-P2",
+      "is_poetry": false,
+      "analytical": "All [the] choicest [lit. fat] of fresh-oil, and all [the] choicest [lit. fat] of new-wine and grain—their firstfruits [first-part], which they give to YHWH—to you I have given them.",
+      "literary": "All the finest of the oil and all the finest of the new wine and of the grain, the firstfruits of what they give to Yahweh, I have given to you.",
+      "dynamic": "I also give you all the finest olive oil and all the finest new wine and grain—the firstfruits that the Israelites present to Yahweh.",
+      "exegetical_note": "Metaphorical חֵלֶב (H2459, literally ‘fat,’ recurring in vv. 29, 30, and 32; cf. Gen 45:18; Ps 81:16) denotes ‘the finest / choicest part’ of Israel’s classic Mediterranean agricultural triad: fresh olive oil (יִצְהָר, H3323), new wine (תִּירוֹשׁ, H8492), and grain (דָּגָן, H1715; cf. Deut 7:13; 18:4). These processed offerings constitute their רֵאשִׁית (H7225, ‘first-part/firstfruits,’ distinct from raw ripe produce בִּכּוּרִים in v. 13); Swete LXX collapses both חֵלֶב and רֵאשִׁית into the single Greek noun ἀπαρχή (‘firstfruits’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-18-P2",
+      "is_poetry": false,
+      "analytical": "[The] first-ripe-fruits of all that [is] in their land, which they bring to YHWH, shall be yours; everyone clean [pure] in your house shall eat it.",
+      "literary": "The first ripe produce of all that is in their land, which they bring to Yahweh, shall be yours; everyone who is clean in your household may eat of it.",
+      "dynamic": "All the first ripe produce from their land that they bring to Yahweh will belong to you, and anyone in your household who is ceremonially clean may eat it.",
+      "exegetical_note": "Distinct from processed רֵאשִׁית (oil, wine, and grain in v. 12), בִּכּוּרִים (H1061, ‘first-ripe fruits/produce’; Swete LXX τὰ πρωτογενήματα) denotes the earliest harvested crops brought directly to Yahweh’s sanctuary (cf. Exod 23:19; 34:26; Deut 26:2). Notice singular verbs יִהְיֶה and יֹאכֲלֶנּוּ treating the collective produce as a single mass. OSHB OVERRIDE: בְּבֵיתְךָ (H1004) prints ‘between’ instead of ‘in your house/household.’"
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-18-P2",
+      "is_poetry": false,
+      "analytical": "Every devoted-thing [ban] in Israel shall be yours.",
+      "literary": "Every devoted thing in Israel shall be yours.",
+      "dynamic": "Everything in Israel that is irrevocably devoted to God belongs to you.",
+      "exegetical_note": "Five-token legal statute harmonizing directly with Lev 27:28 (and Ezek 44:29). Locked חֵרֶם (H2764; Swete LXX ἀνατεθεματισμένον) here refers not to wartime destruction of Canaanite cities (as verbal חָרַם in 21:2–3), but to property, fields, or livestock irrevocably vowed and transferred to Yahweh’s sanctuary with zero right of redemption—passing permanently into priestly ownership."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-18-P2",
+      "is_poetry": false,
+      "analytical": "Every first-opener of [the] womb of all flesh, which they present to YHWH, both of humankind and of livestock [animal], shall be yours; only ransoming [redeeming] you shall ransom [redeem] the firstborn of humankind, and the firstborn of the unclean animal you shall ransom [redeem].",
+      "literary": "Everything that first opens the womb of all flesh, which they offer to Yahweh, whether human or animal, shall be yours; yet you shall surely redeem the firstborn of humankind, and the firstborn of unclean animals you shall redeem.",
+      "dynamic": "The first offspring of every womb, both human and animal, that is offered to Yahweh belongs to you. However, you must certainly redeem every human firstborn and the firstborn of every ceremonially unclean animal.",
+      "exegetical_note": "MORPHOLOGICAL OVERRIDE: לָּךְ (#12) is pausal 2ms (‘yours’ [Aaron]), NOT Sp2fs. ALL SIX OCCURRENCES OF פָּדָה (‘ransom/redeem,’ H6299) IN NUMBERS APPEAR IN 18:15–17 (3× here, 2× in v. 16, and 1× in v. 17). The idiom פֶּטֶר רֶחֶם (‘first-opener of the womb,’ H6363 + H7358) directly echoes the Passover firstborn law of Exod 13:2, 12–15 and 34:19–20 (cf. Num 3:12–13). Infinitive absolute intensification פָּדֹה תִפְדֶּה (‘you shall surely redeem’) unconditionally forbids human sacrifice and improper altar offering of unclean beasts; second-person address to Aaron means ‘accept redemption for / let be redeemed’ (Swete LXX shifts the first verb to passive λυτρωθήσεται ‘shall be redeemed,’ and renders בָּאָדָם וּבַבְּהֵמָה as ἀπὸ ἀνθρώπου ἕως κτήνους ‘from man to beast’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-18-P2",
+      "is_poetry": false,
+      "analytical": "And its redemption-price [those to be ransomed], from a son of a month [a month old] you shall ransom [redeem] at your valuation: silver of five shekels by [the] shekel of the sanctuary—twenty gerahs it [is].",
+      "literary": "And their redemption price—from a month old you shall redeem them—shall be at your valuation of five shekels of silver, according to the shekel of the sanctuary, which is twenty gerahs.",
+      "dynamic": "When they are a month old, you are to redeem them at the fixed valuation of five shekels of silver, measured by the sanctuary shekel, which equals twenty gerahs.",
+      "exegetical_note": "Contains occurrences 4 and 5 of פָּדָה (H6299) in Numbers: Qal passive participle plural construct וּפְדוּיָו (‘its redemption price / those of them to be redeemed,’ cf. Num 3:46–51) and finite תִּפְדֶּה (‘you shall redeem’). The one-month threshold (מִבֶּן־חֹדֶשׁ, lit. ‘from a son of a month’) and fixed redemption fee of five sanctuary shekels (each 20 gerahs, ~11.4 g silver per shekel) harmonize verbatim with Num 3:47 and Lev 27:6, 25 (establishing the later Jewish pidyon ha-ben rite; cf. Luke 2:22–24). Note Swete LXX 18:16 omits תִּפְדֶּה and כֶּסֶף and translates גֵּרָה (H1626) as Greek ὀβολοί (‘obols’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-18-P2",
+      "is_poetry": false,
+      "analytical": "Only [the] firstborn of an ox, or [the] firstborn of a sheep, or [the] firstborn of a goat, you shall not ransom [redeem]; holy [are] they. Their blood you shall dash [splash] upon the altar, and their fat you shall turn-into-smoke [as] a food-offering [gift-offering] for a soothing aroma to YHWH.",
+      "literary": "But the firstborn of an ox, or the firstborn of a sheep, or the firstborn of a goat, you shall not redeem; they are holy. You shall dash their blood against the altar and offer their fat up in smoke as a food offering, a pleasing aroma to Yahweh.",
+      "dynamic": "However, you must not redeem the firstborn of an ox, a sheep, or a goat, because they are holy. You are to splash their blood against the altar and burn their fat as a food offering, a pleasing aroma to Yahweh.",
+      "exegetical_note": "Contains the 6th and final occurrence of פָּדָה (H6299) in Numbers (לֹא תִפְדֶּה, ‘you shall not redeem’): unblemished firstborn of clean sacrificial livestock—ox (שׁוֹר), sheep (כֶּשֶׂב, dialectical variant of כֶּבֶשׂ), and goat (עֵז)—belong directly to the altar as sacred sacrifices (קֹדֶשׁ הֵם; cf. Exod 22:30; Deut 15:19–22). THREE CRITICAL OSHB OVERRIDES: (1) אוֹ (H176, bis) prints ‘desire’ instead of ‘or’; (2) Hiphil תַּקְטִיר (קָטַר H6999) prints noun gloss ‘incense’ instead of ‘burn / turn into smoke [on the altar]’ (of sacrificial fat, contrasting with incense burning at 17:5); (3) CHARTER LOCK: אִשֶּׁה (H801, mis-lemmatized as אִשָּׁה in OSHB) renders ‘food offering’ across all tiers rather than OSHB’s obsolete ‘offering made by fire.’ Verb תִּזְרֹק (זָרַק H2236, ‘dash/splash’ blood) and רֵיחַ נִיחֹחַ (‘soothing/pleasing aroma’) match Lev 1:5; 3:2–5."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-18-P2",
+      "is_poetry": false,
+      "analytical": "And their flesh shall be yours; like [the] breast of the wave-offering [elevation-offering] and like [the] right thigh, yours it shall be.",
+      "literary": "And their flesh shall be yours, just as the breast of the wave offering and the right thigh are yours.",
+      "dynamic": "Their meat belongs to you, just as the breast of the special offering and the right thigh belong to you.",
+      "exegetical_note": "MORPHOLOGICAL OVERRIDE: לָּךְ (#3) is pausal 2ms (‘yours’ [Aaron]), NOT Sp2fs. Unlike peace offerings, where only the breast of the wave offering (חֲזֵה הַתְּנוּפָה, H2373 + H8573) and right thigh (שׁוֹק הַיָּמִין, H7785 + H3225; harmonized verbatim with Lev 7:30–34) go to the priests while the offerer eats the rest, the entire edible meat of clean firstborn animals belongs to the priesthood—subject to the same household-eating rules as the wave breast and thigh (cf. v. 11)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-18-P2",
+      "is_poetry": false,
+      "analytical": "All [the] contributions [lifted-portions] of the holy-gifts which [the] sons of Israel lift-up [contribute] to YHWH, I have given to you and to your sons and to your daughters with you as a statute [due] of perpetuity [forever]; a covenant of salt forever it [is] before [the face of] YHWH, for you and for your seed [offspring] with you.”",
+      "literary": "All the contributions of the holy gifts that the people of Israel present to Yahweh I have given to you, and to your sons and daughters with you, as a perpetual due. It is an everlasting covenant of salt before Yahweh for you and for your offspring with you.”",
+      "dynamic": "Every sacred contribution that the Israelites set apart for Yahweh I give to you and to your sons and daughters with you as a permanent allotment. This is an everlasting covenant of salt before Yahweh for you and your descendants.”",
+      "exegetical_note": "Solemnly seals the priestly endowment as בְּרִית מֶלַח עוֹלָם (‘an everlasting covenant of salt,’ H1285 + H4417 + H5769; Swete LXX διαθήκη ἁλὸς αἰωνίου). In the ancient Near East, salt’s incorruptible preservative quality and role in covenant meals symbolized an unbreakable, permanent pledge of loyalty (cf. Lev 2:13 ‘the salt of the covenant of your God,’ and 2 Chr 13:5 of the Davidic covenant). TWO MORPHOLOGICAL NOTES: (1) הִוא (#19) is the Pentateuchal Qere Perpetuum (written הוא, vocalized 3fs הִוא, agreeing with feminine בְּרִית); (2) final אִתָּךְ (#24) is the 8th and final pausal 2ms form (‘with you’ [Aaron]) mis-tagged as Sp2fs in Numbers 18."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-18-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Aaron, “In their land you shall not inherit, and a portion [share] shall not be to you in their midst: I [am] your portion [share] and your inheritance in [the] midst of [the] sons of Israel.",
+      "literary": "And Yahweh said to Aaron, “You shall have no inheritance in their land, neither shall you have any portion among them; I am your portion and your inheritance among the people of Israel.",
+      "dynamic": "Then Yahweh said to Aaron, “You will have no land inheritance in their territory and no share of property among them. I myself am your share and your inheritance among the Israelites.",
+      "exegetical_note": "THEOLOGICAL CLIMAX OF CHAPTER 18: CRITICAL GLOSS OVERRIDE (2×): Both וְחֵלֶק (#8) and חֶלְקְךָ (#14) are חֵלֶק I (H2506a, ‘portion/share’)—overriding OSHB’s bizarre homograph gloss ‘smoothness; seductiveness’ (H2506b)! Freed from tribal landholding in Canaan (בְּאַרְצָם לֹא תִנְחָל), Aaron’s priesthood receives an incomparably greater grant: אֲנִי חֶלְקְךָ וְנַחֲלָתְךָ (‘I am your portion and your inheritance,’ H2506 + H5159; Swete LXX adds explanatory ὅτι ‘because I am your portion and inheritance’). This supreme priestly charter reverberates across the canon (Deut 10:9; 18:2; Josh 13:33; Ezek 44:28) and is spiritually generalized to every faithful worshiper in Pss 16:5; 73:26; 119:57; and Lam 3:24."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-18-P3",
+      "is_poetry": false,
+      "analytical": "And to [the] sons of Levi, behold, I have given every tithe in Israel for an inheritance, in-exchange-for their service which they [are] serving—the service of [the] tent of meeting.",
+      "literary": "To the Levites I have given every tithe in Israel for an inheritance, in return for their service that they perform, the service of the tent of meeting.",
+      "dynamic": "As for the Levites, I have given them every tithe in Israel as their inheritance in return for the work they perform in serving at the tent of meeting.",
+      "exegetical_note": "WLC opens a paragraph break continuing Yahweh’s speech to Aaron (vv. 20–24) and establishing the economic provision for non-priestly Levites. Every tithe (כָּל־מַעֲשֵׂר, H4643, ‘tenth part’; Swete LXX πᾶν ἐπιδέκατον; cf. Lev 27:30–33) in Israel becomes the Levites’ inheritance (לְנַחֲלָה) in return for (חֵלֶף, H2500, occurring only here and v. 31 in the entire OT) their ongoing service (cognate עֲבֹדָתָם אֲשֶׁר־הֵם עֹבְדִים) at the tent of meeting."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-18-P3",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel shall not draw-near again to [the] tent of meeting, to bear sin [and] to die.",
+      "literary": "From now on the people of Israel shall not come near the tent of meeting, or they will bear sin and die.",
+      "dynamic": "From now on the other Israelites must never approach the tent of meeting, or they will incur guilt and die.",
+      "exegetical_note": "Explicitly answers the panicked fear of 17:28 (‘Everyone who comes near to the tabernacle of Yahweh dies!’): lay Israelites will no longer approach the restricted sanctuary perimeter, sparing them from incurring mortal guilt (לָשֵׂאת חֵטְא לָמוּת, two consecutive infinitives of result; Swete LXX condenses the pair into λαβεῖν ἁμαρτίαν θανατηφόρον ‘to incur death-bringing sin’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NUM-18-P3",
+      "is_poetry": false,
+      "analytical": "Rather, the Levite—he [himself]—shall perform [serve] the service of [the] tent of meeting, and they shall bear their iniquity [responsibility]; [it is] a statute of perpetuity [forever] throughout your [pl.] generations, and in [the] midst of [the] sons of Israel they shall not inherit an inheritance.",
+      "literary": "Instead, the Levites themselves shall perform the service of the tent of meeting, and they shall bear responsibility for their offenses. It shall be a perpetual statute throughout your generations, and among the people of Israel they shall have no inheritance.",
+      "dynamic": "Instead, the Levites alone are to perform the work of the tent of meeting, and they will bear responsibility for any offenses against it. This is a lasting regulation for all your generations: the Levites will receive no land inheritance among the Israelites.",
+      "exegetical_note": "Emphatic collective singular הַלֵּוִי הוּא (‘the Levite—he himself’) sharply contrasts with lay Israelites in v. 22, immediately shifting to plural וְהֵם יִשְׂאוּ עֲוֺנָם (‘and they shall bear their iniquity/responsibility,’ echoing v. 1). Whether the suffix on עֲוֺנָם denotes the Levites’ own sanctuary liabilities or the encroaching guilt of the Israelites absorbed by the Levitical buffer, their protective duty is enshrined as חֻקַּת עוֹלָם (‘a perpetual statute,’ H2708). Note Swete LXX 18:23 reads 3mp εἰς τὰς γενεὰς αὐτῶν (‘for their generations’) against MT 2mp לְדֹרֹתֵיכֶם (‘throughout your generations’). The cognate verb-object phrase לֹא יִנְחֲלוּ נַחֲלָה (‘shall not inherit an inheritance’) is repeated for solemn emphasis in v. 24."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "NUM-18-P3",
+      "is_poetry": false,
+      "analytical": "For the tithe of [the] sons of Israel, which they lift-up [present] to YHWH [as] a contribution [lifted-portion], I have given to the Levites for an inheritance; therefore I have said to them, ‘In [the] midst of [the] sons of Israel they shall not inherit an inheritance.’”",
+      "literary": "For the tithe of the people of Israel, which they present as a contribution to Yahweh, I have given to the Levites for an inheritance. Therefore I have said of them, ‘They shall have no inheritance among the people of Israel.’”",
+      "dynamic": "For I have given the Levites the Israelites’ tithe—the sacred contribution they present to Yahweh—as their inheritance. That is why I have declared concerning them, ‘They will receive no land inheritance among the Israelites.’”",
+      "exegetical_note": "Closes Yahweh’s speech to Aaron (vv. 20–24) by underscoring the theological chain of ownership: Israel’s tithe is lifted up first to Yahweh as a sacred contribution (יָרִימוּ לַיהוָה תְּרוּמָה, H7311 + H8641), and Yahweh then transfers it to the Levites as their inheritance—explaining why they receive no landed territory (עַל־כֵּן ‘therefore’; override OSHB gloss ‘forasmuch as’ on כֵּן H3651). Note the idiomatic use of לָהֶם (‘concerning them’ / ‘to them’) introducing a third-person proclamation."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "NUM-18-P4",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "WLC opens the chapter’s final paragraph break, shifting the addressee from Aaron (vv. 1–24) back to Moses so that the law requiring Levites to tithe to Aaron’s priesthood comes through Moses rather than appearing self-serving from Aaron. Five-token speech formula וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹר. VERIFIED QUMRAN WITNESS: 4QNumᵇ (4Q27, DJD XII) becomes physically extant here and survives across 18:25–32."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "NUM-18-P4",
+      "is_poetry": false,
+      "analytical": "“And to the Levites you shall speak, and you shall say to them, ‘When you [pl.] take from [the] sons of Israel the tithe which I have given to you from them as your inheritance, then you shall lift-up [present] from it [the] contribution [lifted-portion] of YHWH—a tithe from the tithe.",
+      "literary": "“Speak to the Levites and say to them, ‘When you receive from the people of Israel the tithe that I have given you from them as your inheritance, then you shall present from it a contribution to Yahweh, a tithe of the tithe.",
+      "dynamic": "“Speak to the Levites and tell them, ‘When you receive from the Israelites the tithe I have assigned to you as your inheritance, you must set apart from it a sacred contribution to Yahweh—a tenth of that tithe.",
+      "exegetical_note": "CRITICAL MORPHOLOGICAL OVERRIDE (#1 of 4 in ch. 18): Token #19 מִמֶּנּוּ is mis-tagged in OSHB as 1cp (H4480 HR/Sp1cp, ‘from us’), whereas Hebrew מִמֶּנּוּ is homonymous between 1cp and 3ms and here unmistakably means 3ms ‘from it’ (referring back to singular הַמַּעֲשֵׂר ‘the tithe,’ confirmed by Swete LXX ἀπ᾽ αὐτοῦ; identical 3ms mis-tag recurs in vv. 28, 30, and 32!). Establishes the ‘tithe from the tithe’ (מַעֲשֵׂר מִן־הַמַּעֲשֵׂר, later rabbinic terumat maʿaser—one percent of Israel’s produce, echoed in Neh 10:38), ensuring that even the recipients of Israel’s tithe acknowledge Yahweh as supreme giver. Extant in 4QNumᵇ (4Q27)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "NUM-18-P4",
+      "is_poetry": false,
+      "analytical": "And your [pl.] contribution [lifted-portion] shall be reckoned [credited] to you as the grain from the threshing-floor and as the full-produce from the winepress.",
+      "literary": "Your contribution shall be credited to you as though it were grain from the threshing floor and the full yield from the winepress.",
+      "dynamic": "Your contribution will be credited to you just as if it were grain from your own threshing floor or wine from your own winepress.",
+      "exegetical_note": "Locked Niphal weqatal וְנֶחְשַׁב (‘shall be reckoned/credited,’ חָשַׁב H2803; cf. Gen 15:6; Lev 7:18; v. 30) dignifies the Levites’ tithe-of-the-tithe as fully equivalent before Yahweh to the harvest offerings of landed tribes—grain from the threshing floor (גֹּרֶן, H1637) and full liquid yield (מְלֵאָה, H4395; cf. Exod 22:28; Deut 22:9) from the winepress (יֶקֶב, H3342). Swete LXX 18:27 renders כַמְלֵאָה as ἀφαίρεμα (‘contribution from the winepress’). Extant in 4QNumᵇ (4Q27)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "NUM-18-P4",
+      "is_poetry": false,
+      "analytical": "So you [pl.] also shall lift-up [present] [the] contribution [lifted-portion] of YHWH from all your tithes which you take from [the] sons of Israel, and you shall give from it the contribution [lifted-portion] of YHWH to Aaron the priest.",
+      "literary": "So you also shall present a contribution to Yahweh from all your tithes that you receive from the people of Israel, and from it you shall give Yahweh’s contribution to Aaron the priest.",
+      "dynamic": "In this way you too will present a sacred contribution to Yahweh from all the tithes you receive from the Israelites, and from those tithes you must give Yahweh’s contribution to Aaron the priest.",
+      "exegetical_note": "TWO CRITICAL OVERRIDES: (1) Opening כֵּן (H3651) prints OSHB’s erroneous gloss ‘forasmuch as’ instead of ‘so/thus’; (2) token #15 מִמֶּנּוּ (#2 of 4 in ch. 18) is mis-tagged in OSHB as 1cp (HR/Sp1cp) instead of collective 3ms ‘from it’ (referring back to the collected tithes; Swete LXX renders plural ἀπ᾽ αὐτῶν ‘from them’). Note the double occurrence of תְּרוּמַת יְהוָה (‘contribution of Yahweh’): the Levites set it apart to Yahweh and deliver it to Aaron the priest as Yahweh’s earthly representative (cf. Neh 10:38; Heb 7:5–9). Extant in 4QNumᵇ (4Q27)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "NUM-18-P4",
+      "is_poetry": false,
+      "analytical": "From all your [pl.] gifts you shall lift-up [present] every contribution [lifted-portion] of YHWH—from all its choicest [lit. fat], its consecrated-part out of it.’",
+      "literary": "Out of all the gifts given to you, you shall present every contribution due to Yahweh; from all the finest of them, you shall present the sacred part.’",
+      "dynamic": "From all the gifts you receive, you must set apart every contribution that belongs to Yahweh—giving the very best of them, the sacred portion.’",
+      "exegetical_note": "Closes the first embedded speech to the Levites (vv. 26–29; a second directive opens in v. 30). Parallels חֶלְבּוֹ (‘its choicest/finest part,’ lit. ‘its fat,’ H2459, as in v. 12) with אֶת־מִקְדְּשׁוֹ (‘its consecrated/sacred part,’ H4720—the sole OT occurrence where מִקְדָּשׁ denotes a consecrated portion rather than the physical sanctuary, confirmed by Swete LXX τὸ ἡγιασμένον ἀπ᾽ αὐτοῦ ‘the consecrated part from it’). Notably, OSHB correctly tags final מִמֶּנּוּ (#12) as 3ms (HR/Sp3ms) here, confirming by contrast the four Sp1cp mis-tags at vv. 26, 28, 30, and 32. Extant in 4QNumᵇ (4Q27)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "NUM-18-P4",
+      "is_poetry": false,
+      "analytical": "And you shall say to them, ‘When you [pl.] lift-up [present] its choicest [lit. fat] from it, then [the rest] shall be reckoned [credited] to the Levites as [the] yield of a threshing-floor and as [the] yield of a winepress.",
+      "literary": "Then you shall say to them, ‘When you have lifted off the finest part from it, then the rest shall be credited to the Levites as the yield of the threshing floor and as the yield of the winepress.",
+      "dynamic": "Then tell them, ‘Once you have set apart the finest portion from it, the remainder will be regarded for the Levites just like the produce of a threshing floor or a winepress.",
+      "exegetical_note": "CRITICAL MORPHOLOGICAL OVERRIDE (#3 of 4 in ch. 18): Token #6 מִמֶּנּוּ is mis-tagged in OSHB as 1cp (HR/Sp1cp) instead of 3ms ‘from it’ (Swete LXX ἀπ᾽ αὐτοῦ). Once the Levites have separated the consecrated tenth (חֶלְבּוֹ, ‘its finest part’), the remaining ninety percent is legally deconsecrated and credited to them (וְנֶחְשַׁב לַלְוִיִּם, shifting to generalized third person) like ordinary agricultural produce (תְּבוּאָה, H8393, ‘yield/produce’) from a farmer’s threshing floor and winepress—permitting unrestricted household consumption (v. 31). Extant in 4QNumᵇ (4Q27)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "NUM-18-P4",
+      "is_poetry": false,
+      "analytical": "And you [pl.] may eat it in every place, you and your household, for wages [compensation] it [is] to you in-exchange-for your service in [the] tent of meeting.",
+      "literary": "And you may eat it in any place, you and your households, for it is your wages in return for your service in the tent of meeting.",
+      "dynamic": "You and your households may eat it anywhere, because it is your payment in return for your work at the tent of meeting.",
+      "exegetical_note": "OSHB OVERRIDE: וּבֵיתְכֶם (H1004) prints ‘between’ instead of ‘and your household.’ Contrasts sharply with the sanctuary-bound ‘most holy’ priestly portions (v. 10): the untithed ninety percent may be eaten בְּכָל־מָקוֹם (‘in any place’) by the entire Levitical family, explicitly designated שָׂכָר (‘wages/compensation,’ H7939; Swete LXX μισθός) in exchange for (חֵלֶף, H2500, echoing v. 21) their Tabernacle service—a principle echoed in the NT (‘the worker is worthy of his wages,’ Luke 10:7; 1 Tim 5:18; cf. 1 Cor 9:13–14). Extant in 4QNumᵇ (4Q27)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "NUM-18-P4",
+      "is_poetry": false,
+      "analytical": "And you [pl.] shall not bear sin because-of it, when you lift-up [present] its choicest [lit. fat] from it; and the holy-gifts of [the] sons of Israel you shall not profane, and you shall not die.’”",
+      "literary": "You shall bear no sin because of it once you have lifted off the finest part from it; but you shall not profane the holy gifts of the people of Israel, so that you may not die.’”",
+      "dynamic": "You will incur no guilt in eating it, as long as you have set apart the finest portion from it. Yet you must never desecrate the sacred gifts of the Israelites, or you will die.’”",
+      "exegetical_note": "TWO CRITICAL OVERRIDES: (1) Token #8 מִמֶּנּוּ (#4 of 4 in ch. 18) is mis-tagged in OSHB as 1cp (HR/Sp1cp) instead of 3ms ‘from it’ (Swete LXX ἀπ᾽ αὐτοῦ); (2) Piel תְחַלְּלוּ (H2490) here carries its true חָלַל III meaning ‘profane/desecrate’ (contrast homograph חָלַל IV ‘begin’ at 17:11–12!)—withholding the finest tithe-of-the-tithe would treat Yahweh’s consecrated gifts (קָדְשֵׁי בְנֵי־יִשְׂרָאֵל) as common property and invite mortal judgment. The closing reassurance וְלֹא תָמוּתוּ (‘and you shall not die’; Swete LXX ἵνα μὴ ἀποθάνητε ‘so that you may not die’) brings the entire crisis arc from Korah’s death (16:31–35) and Israel’s panic (17:27–28) to an orderly covenant resolution. Extant in 4QNumᵇ (4Q27)."
+    }
+  ]
+}

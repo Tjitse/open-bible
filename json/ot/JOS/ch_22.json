@@ -1,0 +1,329 @@
+{
+  "book_code": "JOS",
+  "book_name": "Joshua",
+  "chapter": 22,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JOS-22-P1",
+      "title": "The Eastern Tribes Sent Home with Blessing",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "JOS-22-P2",
+      "title": "The Altar of Witness Beside the Jordan",
+      "start_verse": 9,
+      "end_verse": 34
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JOS-22-P1",
+      "is_poetry": false,
+      "analytical": "At-that-time Joshua called to the Reubenites, and to the Gadites, and to [the] half tribe of Manasseh,",
+      "literary": "Then Joshua summoned the Reubenites, the Gadites, and the half-tribe of Manasseh,",
+      "dynamic": "Then Joshua summoned the tribes of Reuben and Gad and the half-tribe of Manasseh,",
+      "exegetical_note": "WLC opens the first of 6 Masoretic paragraph breaks in Joshua 22 (vv. 1, 7, 9, 13, 21, 30), turning from the completed land allotment (chs. 13–21) to the honorable discharge of the Transjordanian vanguard who fulfilled their pledge from Num 32 and Josh 1:12–18. CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JOSHUA 22: 34 strictly prose verses (0 poetic verses, 0 line breaks), 688 WLC tokens, strictly 36× H3068 (יְהוָה: vv. 2, 3, 4 [2×], 5 [2×], 9, 16 [3×], 17, 18 [2×], 19 [4×], 22 [3×], 23 [2×], 24, 25 [3×], 27 [2×], 28, 29 [3×], 31 [3×], 34), 0× H3069/H136, 11× H430 (all 11 capitalized ‘God’: vv. 3, 4, 5, 16, 19, 22 [2×], 24, 29, 33, 34), 2× H410 (both capitalized for Yahweh in v. 22), 1 Ketiv/Qere pair (v. 7), 6 WLC paragraph starts, and 34/34 Swete LXX populated. Zero archaeologically provenanced Qumran biblical manuscripts survive for Joshua 22. Archaic past-narrative syntax אָז יִקְרָא (adverb אָז + Qal imperfect יִקְרָא, matching 8:30; 10:12) marks a decisive historical turn. Overrides automated OSHB gloss ‘is salvation; is opulence’ on יְהוֹשֻׁעַ (H3091); locked מַטֵּה (‘tribe,’ H4294)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JOS-22-P1",
+      "is_poetry": false,
+      "analytical": "and he said to them, “You [pl.] have kept all that Moses [the] servant of YHWH commanded you [pl.], and you have listened to [obeyed] my voice in all that I commanded you.",
+      "literary": "and said to them, “You have kept all that Moses the servant of Yahweh commanded you, and you have heeded my voice in all I commanded you.",
+      "dynamic": "and told them, “You have faithfully carried out everything that Moses the servant of Yahweh commanded you, and you have obeyed me in every order I gave you.",
+      "exegetical_note": "Contains 1× H3068 (יְהוָה, token #12). Fronted emphatic subject pronoun אַתֶּם (‘You [pl.]’) commends the Transjordanian warriors for honoring both Moses’s original covenant arrangement (Num 32:20–27) and their oath of loyalty to Joshua in 1:16–18. Locked glossary terms: שְׁמַרְתֶּם (‘kept,’ H8104), עֶבֶד יְהוָה (‘servant of Yahweh,’ H5650—Moses’s signature honorific from 1:1 onward), and וַתִּשְׁמְעוּ בְקוֹלִי (‘obeyed my voice,’ literally ‘heard in my voice,’ H8085). Note Swete LXX reads 3ms ἐνετείλατο (‘he [Moses] commanded’) in the second clause instead of MT 1cs צִוִּיתִי (‘I commanded’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JOS-22-P1",
+      "is_poetry": false,
+      "analytical": "You have not forsaken your brothers these many days until this day, but you have kept [the] charge [obligation] of [the] commandment of YHWH your God.",
+      "literary": "You have not abandoned your brothers these many days, right up to this day, but have faithfully kept the charge of the commandment of Yahweh your God.",
+      "dynamic": "Throughout all this long time, right up to today, you have not deserted your fellow Israelites, but have carefully fulfilled the duty commanded by Yahweh your God.",
+      "exegetical_note": "Contains 1× H3068 (יְהוָה, token #15) and 1× H430 (אֱלֹהֵיכֶם, ‘your God,’ token #16). CRITICAL OSHB AUTO-GLOSS OVERRIDE: Qal perfect עֲזַבְתֶּם (עָזַב I H5800, ‘forsake / abandon / desert’; Swete LXX οὐκ ἐνκαταλελοίπατε) strictly overrides the homograph automated gloss ‘restore; repair’ (עָזַב II), and רַבִּים (H7227, ‘many’) overrides ‘chief.’ Cognate phrase וּשְׁמַרְתֶּם אֶת־מִשְׁמֶרֶת (locked שָׁמַר H8104 + מִשְׁמֶרֶת H4931, ‘kept the charge/obligation’) paired with locked מִצְוַת (‘commandment,’ H4687) highlights covenant faithfulness across years of campaigning."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JOS-22-P1",
+      "is_poetry": false,
+      "analytical": "And now YHWH your God has given-rest to your brothers, just-as he spoke to them; and now turn and go for yourselves to your tents, to [the] land of your possession which Moses [the] servant of YHWH gave to you beyond the Jordan.",
+      "literary": "And now Yahweh your God has granted rest to your brothers, just as he promised them. Turn now, therefore, and return to your tents, to your own land of possession that Moses the servant of Yahweh bestowed on you beyond the Jordan.",
+      "dynamic": "Now Yahweh your God has given rest to your fellow Israelites, just as he promised them. So now you may turn around and return to your own homes, to the territory that belongs to you on the east side of the Jordan, which Moses the servant of Yahweh gave you.",
+      "exegetical_note": "Contains 2× H3068 (יְהוָה, tokens #3 and #22) and 1× H430 (אֱלֹהֵיכֶם, ‘your God,’ token #4). Directly links the conquest-rest fulfillment of 21:44 (הֵנִיחַ, Hiphil of נוּחַ H5117, ‘has given rest’) back to Joshua’s initial release condition in 1:15. Idiom לְאָהֳלֵיכֶם (locked אֹהֶל H168, ‘to your tents’) is a classic ancient Israelite expression for ‘to your homes’ (rendered εἰς τοὺς οἴκους ὑμῶν ‘to your houses’ in Swete LXX; cf. 1 Kgs 12:16). Geographic expression בְּעֵבֶר הַיַּרְדֵּן (‘beyond the Jordan,’ H5676) here refers from the western vantage point of Shiloh to Transjordan (east of the river). Locked אֶרֶץ (‘land,’ H776) and עֶבֶד (‘servant,’ H5650)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JOS-22-P1",
+      "is_poetry": false,
+      "analytical": "Only be-very-careful [keep exceedingly] to do the commandment and the instruction [law] which Moses [the] servant of YHWH commanded you: to love YHWH your God, and to walk in all his ways, and to keep his commandments, and to cling to him, and to serve him with all your heart and with all your soul [life].”",
+      "literary": "Only be vigilant to fulfill both the commandment and law Moses, Yahweh’s servant, gave you: loving Yahweh your God, walking in all his paths, keeping his commandments, clinging closely to him, and serving him with your whole heart and your whole soul.”",
+      "dynamic": "Above all, stay deeply careful to put into practice the commands and teaching Moses, Yahweh’s servant, gave you. Love Yahweh your God, follow all his ways, keep his commands, hold tightly to him, and serve him with your whole heart and your whole being.”",
+      "exegetical_note": "Contains 2× H3068 (יְהוָה, tokens #14 and #17) and 1× H430 (אֱלֹהֵיכֶם, ‘your God,’ token #18). Closes Joshua’s parting charge with a concentrated fivefold Deuteronomic catena of covenant devotion echoing Deut 6:5, 10:12, and 11:22—locking seven glossary terms in one verse: שִׁמְרוּ / לִשְׁמֹר (‘keep / be careful,’ H8104), הַמִּצְוָה / מִצְוֺתָיו (‘commandment[s],’ H4687), הַתּוֹרָה (‘instruction / law,’ H8451), לְאַהֲבָה (‘to love,’ H157), לְדָבְקָה־בוֹ (‘to cling / hold fast to him,’ H1692), לְעָבְדוֹ (‘to serve him,’ H5647), and נַפְשְׁכֶם (‘your soul / being,’ H5315). Strictly overrides automated OSHB gloss ‘thin’ on restrictive particle רַק (‘Only,’ H7535). Note Swete LXX shifts the suffixes to 1cp (‘us / our God’) in the opening clauses before reverting to 2mp at the end."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JOS-22-P1",
+      "is_poetry": false,
+      "analytical": "So Joshua blessed them and sent-them-away, and they went to their tents.",
+      "literary": "Then Joshua blessed them and sent them away, and they departed to their tents.",
+      "dynamic": "Then Joshua blessed them and sent them on their way, and they headed back to their homes.",
+      "exegetical_note": "Marks the formal dismissal of the eastern warriors with Joshua’s benediction (locked וַיְבָרְכֵם, Piel of בָּרַךְ H1288, ‘blessed them,’ overriding automated gloss ‘kneel’) and discharge (וַיְשַׁלְּחֵם, Piel of שָׁלַח H7971). Swete LXX again interprets אָהֳלֵיהֶם (‘their tents,’ H168) idiomatically as τοὺς οἴκους αὐτῶν (‘their houses’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JOS-22-P1",
+      "is_poetry": false,
+      "analytical": "Now to [the] half tribe of Manasseh Moses had given [an inheritance] in Bashan, and to its [other] half Joshua gave [an inheritance] with their brothers across the Jordan westward; and moreover, when Joshua sent-them-away to their tents, he blessed them,",
+      "literary": "Now to the one half-tribe of Manasseh Moses had given an allotment in Bashan, whereas to the other half Joshua had given an allotment among their brothers on the west side of the Jordan. And when Joshua sent them away to their tents, he blessed them",
+      "dynamic": "Now Moses had given territory in Bashan to one half of the tribe of Manasseh, while Joshua had given territory on the west side of the Jordan to the other half among their fellow Israelites. When Joshua dismissed the eastern warriors to their homes, he blessed them",
+      "exegetical_note": "WLC paragraph break (#2 of 6). MASORETIC KETIV/QERE (22:7, #29 of 32 pairs in Joshua; sole K/Q in ch. 22): Ketiv writes מעבר (‘from across / from beyond’) while Qere reads בְּעֵבֶר (‘across / on the side of,’ H5676; matching Swete LXX ἐν τῷ πέραν); all primary tiers follow Qere (‘across / on the west side of the Jordan’). Parenthetically clarifies Manasseh’s unique trans-Jordanian split (eastern Bashan via Moses vs. Cisjordanian west via Joshua; יָמָּה literally ‘seaward,’ i.e., ‘westward,’ H3220) before resuming Joshua’s parting blessing (וַיְבָרֲכֵם, H1288) and rich speech in v. 8. Locked שֵׁבֶט (‘tribe,’ H7626); overrides automated gloss ‘smooth’ on בַּבָּשָׁן (‘in Bashan,’ H1316)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JOS-22-P1",
+      "is_poetry": false,
+      "analytical": "and he spoke to them, saying, “With much riches return to your tents, and with very much livestock, with silver and with gold, and with bronze and with iron, and with exceedingly many garments; divide [the] spoil of your enemies with your brothers.”",
+      "literary": "and said to them, “Return to your tents with great wealth, with very abundant livestock, with silver, gold, bronze, and iron, and with a vast supply of clothing; share the spoil of your enemies with your brothers.”",
+      "dynamic": "and told them, “Return to your homes with all your great wealth—with enormous herds of livestock, with silver, gold, bronze, and iron, and with huge quantities of clothing—and share the plunder taken from your enemies with your relatives back home.”",
+      "exegetical_note": "CRITICAL OSHB AUTO-GLOSS OVERRIDE: Imperative חִלְקוּ (חָלַק I H2505, ‘divide / share / apportion,’ Swete LXX διείλαντο) strictly overrides the homograph automated gloss ‘be smooth; slippery’ (חָלַק II)! Rare noun נְכָסִים (‘riches / wealth,’ H5233, occurring elsewhere in Hebrew only in 2 Chr 1:11–12; Eccl 5:18; 6:2) catalogs the war booty won across Canaan: livestock (מִקְנֶה, H4735), precious and utilitarian metals (silver, gold, bronze, iron), and garments (שְׂלָמוֹת, H8008). Joshua’s command to divide the plunder with their kinsmen who stayed east to guard the families and herds reflects Israel’s equitable war-spoil ethic (Num 31:27; later formalized by David in 1 Sam 30:24–25). Note Swete LXX converts Joshua’s direct speech into third-person narrative (‘and with much wealth they departed... and they divided’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "So [the] sons of Reuben and [the] sons of Gad and [the] half tribe of Manasseh returned and went from [the] sons of Israel, from Shiloh which [is] in [the] land of Canaan, to go to [the] land of Gilead, to [the] land of their possession in which they had taken-possession according-to [the] mouth [command] of YHWH by [the] hand of Moses.",
+      "literary": "So the sons of Reuben, the sons of Gad, and the half-tribe of Manasseh turned back and departed from the sons of Israel at Shiloh, which is in the land of Canaan, to go to the land of Gilead, to their own land of possession, which they had acquired at the command of Yahweh through Moses.",
+      "dynamic": "So the Reubenites, the Gadites, and the eastern half-tribe of Manasseh left the rest of the Israelites at Shiloh in the land of Canaan and set out for the land of Gilead—their own territory, which they had received just as Yahweh had commanded through Moses.",
+      "exegetical_note": "WLC paragraph break (#3 of 6), opening the dramatic Altar of Witness crisis (vv. 9–34). Contains 1× H3068 (יְהוָה, token #29). Note the stark geographic contrast drawn throughout this chapter between ‘the land of Canaan’ (אֶרֶץ־כְּנָעַן, Cisjordan, where Shiloh stands) and ‘the land of Gilead’ (אֶרֶץ הַגִּלְעָד, used here broadly for all of Transjordan). Niphal נֹאחֲזוּ (אָחַז H270, cognate with אֲחֻזָּתָם ‘their possession,’ H272) underscores that their Transjordanian holding was legally established עַל־פִּי יְהוָה בְּיַד־מֹשֶׁה (‘at the mouth/command of Yahweh through Moses’). Locked שֵׁבֶט (‘tribe,’ H7626) and אֶרֶץ (‘land,’ H776, 3×); overrides ‘fortunatus’ on גָד and ‘merchant’ on כְּנָעַן."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "And when they came to [the] districts [region] of the Jordan which [are] in [the] land of Canaan, [the] sons of Reuben and [the] sons of Gad and [the] half tribe of Manasseh built there an altar beside the Jordan—an altar great to look-upon [in appearance].",
+      "literary": "When they came to the region of the Jordan that is in the land of Canaan, the sons of Reuben, the sons of Gad, and the half-tribe of Manasseh built an altar there by the Jordan—an altar of imposing size.",
+      "dynamic": "When they reached the Jordan River valley on the Canaan side, the Reubenites, the Gadites, and the half-tribe of Manasseh built a massive, eye-catching altar there beside the Jordan.",
+      "exegetical_note": "Introduces the flashpoint monument: מִזְבֵּחַ גָּדוֹל לְמַרְאֶה (‘an altar great to look upon / visually imposing,’ locked מִזְבֵּחַ H4196 + מַרְאֶה H4758, ‘sight / appearance’), erected at גְּלִילוֹת הַיַּרְדֵּן (‘the districts/circuits of the Jordan,’ H1552; Swete LXX reads Γάλγαλα ‘Gilgal’ here and Γαλαάδ ‘Gilead’ in v. 11). Notably, MT explicitly locates the monument בְּאֶרֶץ כְּנָעַן (‘in the land of Canaan,’ i.e., on the western side before crossing—an intentional sign of belonging to Israel’s west-bank covenant community; cf. v. 11). SEPTUAGINT TRANSLATION-TECHNIQUE NOTE: Throughout ch. 22, Swete LXX deliberately translates the Transjordanian memorial altar with Greek βωμός (normally a pagan/unofficial altar; vv. 10, 11, 16, 19a, 23, 26, 34) while reserving θυσιαστήριον for sacrificial altars (Yahweh’s legitimate tabernacle altar in vv. 19b, 28, 29b, and the hypothetical sacrificial altar disavowed in v. 29a), even though Hebrew uses the single noun מִזְבֵּחַ for both! Locked בָּנָה (‘build,’ H1129)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel heard [a report], saying, “Behold, [the] sons of Reuben and [the] sons of Gad and [the] half tribe of Manasseh have built the altar in-front-of [the] land of Canaan, in [the] districts of the Jordan, on [the] side of [the] sons of Israel.”",
+      "literary": "And the sons of Israel heard a report: “Behold, the sons of Reuben, the sons of Gad, and the half-tribe of Manasseh have built an altar at the frontier of the land of Canaan, in the region of the Jordan, on the side belonging to the sons of Israel.”",
+      "dynamic": "Word soon reached the rest of the Israelites: “Look! The Reubenites, the Gadites, and the half-tribe of Manasseh have built an altar at the border of the land of Canaan, in the Jordan region, on the Israelite side of the river.”",
+      "exegetical_note": "Reports the alarming rumor spreading through Cisjordan. Prepositional phrase אֶל־מוּל אֶרֶץ כְּנַעַן (‘in front of / at the frontier of the land of Canaan,’ H4136; Swete LXX ἐπὶ τῶν ὁρίων γῆς Χανάαν ‘on the borders of the land of Canaan’) paired with אֶל־עֵבֶר בְּנֵי יִשְׂרָאֵל (‘on the side of the sons of Israel,’ H5676) reinforces the placement in v. 10 on the western/Cisjordanian edge of the river valley (though some interpreters read אֶל־מוּל as ‘opposite,’ placing it on the eastern bank facing Canaan). Locked שָׁמַע (‘hear,’ H8085), בָּנָה (‘build,’ H1129), and מִזְבֵּחַ (‘altar,’ H4196)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "And when [the] sons of Israel heard, the whole congregation of [the] sons of Israel assembled at Shiloh to go-up against them for war [the host].",
+      "literary": "When the sons of Israel heard this, the whole congregation of the sons of Israel gathered at Shiloh to go up against them in war.",
+      "dynamic": "When the Israelites heard this, the entire assembly gathered at Shiloh to march out to war against them.",
+      "exegetical_note": "Demonstrates Cisjordan’s fierce covenant zeal to enforce the Deuteronomic law of a single central altar (Deut 12:5–14; 13:12–18): Niphal וַיִּקָּהֲלוּ (‘assembled,’ קָהַל H6950) convenes כָּל־עֲדַת בְּנֵי־יִשְׂרָאֵל (locked עֵדָה H5712, ‘congregation / assembly’) at the Shiloh sanctuary to launch a punitive campaign (לַצָּבָא, locked צָבָא H6635, ‘for war / military expedition’). Overrides automated OSHB gloss ‘forasmuch as’ on עֲלֵיהֶם (‘against them,’ H5921)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "Then [the] sons of Israel sent to [the] sons of Reuben and to [the] sons of Gad and to [the] half tribe of Manasseh, to [the] land of Gilead, Phinehas son of Eleazar the priest,",
+      "literary": "Then the sons of Israel sent Phinehas son of Eleazar the priest to the sons of Reuben, the sons of Gad, and the half-tribe of Manasseh, in the land of Gilead,",
+      "dynamic": "Before attacking, the Israelites sent Phinehas son of Eleazar the priest to the land of Gilead to meet with the Reubenites, the Gadites, and the half-tribe of Manasseh,",
+      "exegetical_note": "WLC paragraph break (#4 of 6). Wisely following the investigative mandate of Deut 13:14 before shedding kin blood, Israel dispatches a high-level diplomatic embassy led by Phinehas son of Eleazar the priest (פִּינְחָס, H6372, an Egyptian loan-name meaning ‘the Nubian / dark-skinned one’; strictly overrides archaic OSHB gloss; Swete LXX adds ‘son of Aaron the high priest’). Phinehas’s selection is dramatically charged: his fierce zeal had stayed the deadly Baal-peor plague in Num 25:7–13, the very episode he cites in v. 17! Locked כֹּהֵן (‘priest,’ H3548) and שֵׁבֶט (‘tribe,’ H7626)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "and ten chieftains with him—one chieftain, one chieftain for a father’s house for all [the] tribes of Israel—and each [was] head of their fathers’ house among [the] thousands [clans] of Israel.",
+      "literary": "and with him ten leaders—one leader for each ancestral house from every tribe of Israel; each of them was the head of his ancestral house among the clans of Israel.",
+      "dynamic": "along with ten tribal leaders—one from each ancestral house across all the western tribes of Israel, each serving as the head of his ancestral house among the clans of Israel.",
+      "exegetical_note": "CRITICAL OSHB AUTO-GLOSS OVERRIDE: Locked glossary term נָשִׂיא / נְשִׂאִים (‘chieftain / tribal leader,’ H5387, 3× here) strictly overrides the homograph automated gloss ‘rising mist; vapour’! Also overrides ‘between’ on בֵּית (‘house,’ H1004, 2×) and ‘Rôsh’ on רֹאשׁ (‘head,’ H7218). The ten leaders represent each of the nine full Cisjordan tribes plus the western half-tribe of Manasseh (counted as a full delegation unit). Term אַלְפֵי יִשְׂרָאֵל (‘the thousands/clans of Israel,’ H505; Swete LXX χιλίαρχοι ‘commanders of thousands’) denotes Israel’s traditional clan-military subdivisions (cf. Num 1:16; Mic 5:1 [ET 5:2]). Distributive repetition נָשִׂיא אֶחָד נָשִׂיא אֶחָד (‘one chieftain each’) emphasizes full inter-tribal representation."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "And they came to [the] sons of Reuben and to [the] sons of Gad and to [the] half tribe of Manasseh, to [the] land of Gilead, and they spoke with them, saying,",
+      "literary": "They came to the sons of Reuben, the sons of Gad, and the half-tribe of Manasseh in the land of Gilead, and spoke with them, saying,",
+      "dynamic": "When they arrived in the land of Gilead to meet with the Reubenites, the Gadites, and the half-tribe of Manasseh, they addressed them and said,",
+      "exegetical_note": "Sets the diplomatic confrontation in Gilead across the Jordan. Note Swete LXX inverts the first two tribal names here (and in vv. 10–11) to ‘sons of Gad and sons of Reuben,’ whereas MT consistently places firstborn Reuben before Gad. Locked שֵׁבֶט (‘tribe,’ H7626) and אֶרֶץ (‘land,’ H776)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "“Thus says [the] whole congregation of YHWH: ‘What [is] this unfaithful-act which you [pl.] have committed-unfaithfully against [the] God of Israel, to turn-back today from after YHWH by your building for yourselves an altar, for your rebelling today against YHWH?",
+      "literary": "“Thus declares the whole congregation of Yahweh: ‘What is this unfaithful treachery you have committed against Israel’s God, turning back today from following Yahweh by erecting an altar for yourselves, rebelling this very day against Yahweh?",
+      "dynamic": "“This is the message from the entire assembly of Yahweh: ‘What is this act of treachery you have committed against the God of Israel? How could you turn away from following Yahweh today by building your own altar and rebelling against Yahweh?",
+      "exegetical_note": "Contains 3× H3068 (יְהוָה, tokens #5, #16, #22) and 1× H430 (בֵּאלֹהֵי, ‘against the God of,’ token #11). Opens with the solemn prophetic-style messenger formula כֹּה אָמְרוּ כֹּל עֲדַת יְהוָה (‘Thus says the whole congregation of Yahweh,’ locked עֵדָה H5712). Cognate accusation מָה־הַמַּעַל הַזֶּה אֲשֶׁר מְעַלְתֶּם (noun מַעַל H4604 + verb מָעַל H4603, ‘treachery / sacrilegious breach of covenant faith’; Swete LXX πλημμελία / ἐπλημμελήσατε) invokes the exact Priestly crime committed by Achan in 7:1 (recalled explicitly in v. 20!). Infinitive construct לִמְרָדְכֶם (מָרַד H4775, ‘for your rebelling’) frames a rival sacrificial altar as high treason against Yahweh’s exclusive sanctuary (Deut 12:13–14). Locked בָּנָה (‘build,’ H1129) and מִזְבֵּחַ (‘altar,’ H4196)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "Was [the] iniquity of Peor too-little for us—from which we have not cleansed-ourselves until this day, though there was the plague upon [the] congregation of YHWH—",
+      "literary": "Was the iniquity of Peor not enough for us, from which we have not cleansed ourselves even to this day, although a plague fell upon the congregation of Yahweh,",
+      "dynamic": "Was the sin at Peor not bad enough for us? Even today we have not fully cleansed ourselves from its stain, though a devastating plague struck the community of Yahweh because of it!",
+      "exegetical_note": "Contains 1× H3068 (יְהוָה, token #16). Phinehas invokes the traumatic memory of Israel’s apostasy at Baal-peor (עֲוֺן פְּעוֹר, H5771 + H6465; Num 25:1–9), where 24,000 Israelites died in הַנֶּגֶף (‘the plague/blow,’ H5063; Swete LXX πληγή) before Phinehas’s own spear intervened. Hithpael לֹא־הִטַּהַרְנוּ (טָהֵר H2891, ‘we have not cleansed ourselves’) acknowledges the lingering spiritual and communal scars of Peor’s idolatry. Locked עֵדָה (‘congregation,’ H5712). MORPHOLOGICAL NOTE: Token #9 מִמֶּנּוּ is unambiguously 3ms (‘from it,’ referring to the iniquity of Peor; Swete LXX ἀπ᾽ αὐτοῦ), NOT 1cp (‘from us,’ an automated homographic OSHB suffix tag)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "that you [pl.] should turn-back today from after YHWH? And it shall be [that] you rebel today against YHWH, and tomorrow against [the] whole congregation of Israel he will be-wroth!",
+      "literary": "that you must turn away today from following Yahweh? If you rebel against Yahweh today, tomorrow he will be angry with the whole congregation of Israel!",
+      "dynamic": "And now you are turning away from following Yahweh today? If you rebel against Yahweh today, tomorrow his fierce wrath will break out against the entire assembly of Israel!",
+      "exegetical_note": "Contains 2× H3068 (יְהוָה, tokens #5 and #10). Articulates Israel’s core theology of corporate covenant solidarity: rebellion (תִּמְרְדוּ, H4775) by two-and-a-half tribes today triggers divine wrath (יִקְצֹף, קָצַף H7107, ‘be wroth / furious’) against the entire twelve-tribe community tomorrow (מָחָר, H4279). Locked עֵדָה (‘congregation,’ H5712)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "And surely if [the] land of your possession [is] unclean, cross-over for yourselves to [the] land of [the] possession of YHWH, where [the] dwelling-place [tabernacle] of YHWH dwells, and take-possession in our midst; but against YHWH do not rebel, and against us do not rebel, by your building for yourselves an altar apart-from [the] altar of YHWH our God.",
+      "literary": "Yet if the territory you possess is unclean, cross over into the land belonging to Yahweh—where Yahweh’s tabernacle dwells—and settle in possession among us. Only do not rebel against Yahweh, nor pull us into rebellion, by constructing an altar of your own aside from the altar of Yahweh our God.",
+      "dynamic": "If you think the territory you own is ceremonially unclean, then come across the Jordan into Yahweh’s own territory, where the tabernacle of Yahweh stands, and share the land with us! Just do not rebel against Yahweh—and do not draw us into rebellion—by building another altar for yourselves besides the altar of Yahweh our God.",
+      "exegetical_note": "Contains 4× H3068 (יְהוָה, tokens #11, #16, #19, #30) and 1× H430 (אֱלֹהֵינוּ, ‘our God,’ token #31). Makes a remarkably generous fraternal offer: rather than splinter Israel’s worship, the western tribes will carve out Cisjordanian land for their eastern brothers if Transjordan feels ritually ‘unclean’ (locked טְמֵאָה, H2931, because it lacks Yahweh’s sanctuary; cf. Hos 9:3; Amos 7:17). TEXT-CRITICAL NOTE: Swete LXX softens טְמֵאָה (‘unclean’) to μικρά (‘small’—perhaps reading Hebrew מְעַטָּה or avoiding implying Transjordan was impure) and again marks the contrast between the rival altar (βωμόν) and Yahweh’s sanctuary altar (τοῦ θυσιαστηρίου Κυρίου). Cognate wordplay שָׁכַן־שָׁם מִשְׁכַּן יְהוָה unites locked שָׁכַן (H7931, ‘dwell’) and locked מִשְׁכָּן (H4908, ‘tabernacle / dwelling place’). Note WLC’s orthographic variant אֶל־תִּמְרֹדוּ (token #23, H408 negative particle אַל spelled with segol before maqqef) with direct object וְאֹתָנוּ (‘against us,’ or ‘do not involve us in rebellion’). Locked אֶרֶץ (‘land,’ H776, 2×), בָּנָה (‘build,’ H1129), and מִזְבֵּחַ (‘altar,’ H4196, 2×)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "Did not Achan son of Zerah commit an unfaithful-act concerning the devoted-thing [ban], and upon [the] whole congregation of Israel there was wrath? And he, one man, did not perish [alone] in his iniquity.’ ”",
+      "literary": "Did not Achan son of Zerah act treacherously concerning the devoted things, so that wrath fell upon the whole congregation of Israel? And he was not the only man to perish for his iniquity.’ ”",
+      "dynamic": "Did not Achan son of Zerah break faith over the things irrevocably devoted to God, bringing wrath down upon the entire assembly of Israel? And he was not the only one who died because of his sin.’ ”",
+      "exegetical_note": "Cites Israel’s second cautionary precedent—Achan’s violation of Jericho’s חֵרֶם in ch. 7 (note exact verbal reprise of 7:1: מָעַל מַעַל בַּחֵרֶם, cognate H4603 + H4604 + locked חֵרֶם H2764 ‘devoted thing / irrevocably devoted to God’). Closing clause וְהוּא אִישׁ אֶחָד לֹא גָוַע בַּעֲוֺנוֹ (‘and he, one single man, did not perish [alone] in his iniquity,’ גָּוַע H1478) recalls both the 36 soldiers killed at Ai (7:5) and Achan’s entire household (7:24–25). Note Swete LXX omits the negative לֹא, reading ‘and he alone died in his own sin’ (εἷς μόνος αὐτὸς ἀπέθανεν)—blunting the very point of collective guilt! Locked עֵדָה (‘congregation,’ H5712). Closes both the inner message of the congregation and the embassy’s speech."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "Then [the] sons of Reuben and [the] sons of Gad and [the] half tribe of Manasseh answered and spoke with [the] heads of [the] thousands [clans] of Israel,",
+      "literary": "Then the sons of Reuben, the sons of Gad, and the half-tribe of Manasseh answered and spoke to the heads of the clans of Israel:",
+      "dynamic": "Then the Reubenites, the Gadites, and the half-tribe of Manasseh answered the clan leaders of Israel:",
+      "exegetical_note": "WLC paragraph break (#5 of 6), opening the solemn, passionate self-defense of the eastern tribes (vv. 21–29). CRITICAL OSHB AUTO-GLOSS OVERRIDE: Wayyiqtol וַיַּעֲנוּ (עָנָה I H6030, ‘answered / responded’; Swete LXX ἀπεκρίθησαν) strictly overrides the homograph automated gloss ‘dwell’ (עָנָה IV)! Also overrides ‘Rôsh’ on רָאשֵׁי (‘heads,’ H7218) and ‘fortunatus’ on גָד (‘Gad,’ H1410). Locked שֵׁבֶט (‘tribe,’ H7626)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "“God [El], God [Elohim], YHWH! God [El], God [Elohim], YHWH! He knows, and Israel—let him know! If in rebellion, or if in unfaithfulness against YHWH, do not save [spare] us this day,",
+      "literary": "“The Mighty One, God, Yahweh! The Mighty One, God, Yahweh! He knows it, and Israel too shall know it! If we acted in rebellion or treachery against Yahweh, do not save us this day—",
+      "dynamic": "“The Mighty One, God, Yahweh! The Mighty One, God, Yahweh! He knows the truth, and Israel will know it as well! If we acted in defiance or unfaithfulness against Yahweh, do not rescue us today!",
+      "exegetical_note": "Contains 3× H3068 (יְהוָה, tokens #3, #6, #16), 2× H410 (אֵל, ‘God / Mighty One,’ tokens #1, #4), and 2× H430 (אֱלֹהִים, ‘God,’ tokens #2, #5). Opens with one of the most solemn oaths in the entire Old Testament: the doubled triple divine invocation אֵל אֱלֹהִים יְהוָה (combining El + Elohim + Yahweh verbatim as in Ps 50:1, repeated twice for overwhelming liturgical emphasis—also interpretable syntactically as superlative ‘God of gods, Yahweh,’ cf. Deut 10:17; Swete LXX Ὁ θεὸς θεός ἐστιν Κύριος, καὶ ὁ θεὸς θεὸς αὐτὸς οἶδεν). Strictly preserves all three distinct Hebrew divine designations without adding any extra ‘Yahweh.’ Notice the sudden emotional apostrophe in the jussive self-imprecation אַל־תּוֹשִׁיעֵנוּ (‘do not save/spare us,’ Hiphil jussive 2ms of יָשַׁע H3467, directly addressing God himself as witness and judge; Swete LXX smooths to 3ms μὴ ῥύσαιτο ἡμᾶς ‘may he not rescue us’). Strictly overrides automated OSHB glosses on אֵל and אֱלֹהִים."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "for building for ourselves an altar to turn-back from after YHWH; and if to offer-up upon it burnt-offering and grain-offering [offering], or if to make upon it sacrifices of peace-offerings—let YHWH himself require [call-to-account]!",
+      "literary": "if we built ourselves an altar to turn away from following Yahweh, or to offer burnt offerings or grain offerings upon it, or to present sacrifices of peace offerings upon it, may Yahweh himself call us to account!",
+      "dynamic": "If we built this altar for ourselves to turn away from following Yahweh, or to offer burnt offerings and grain offerings on it, or to present fellowship offerings on it, may Yahweh himself hold us accountable!",
+      "exegetical_note": "Contains 2× H3068 (יְהוָה, tokens #6 and #17). Extends the self-imprecatory oath by explicitly disavowing every category of Levitical altar worship, deploying four locked cultic terms: מִזְבֵּחַ (‘altar,’ H4196), עוֹלָה (‘burnt offering,’ H5930), מִנְחָה (‘grain offering,’ H4503—Levitical cultic sense alongside burnt offerings), and זִבְחֵי שְׁלָמִים (‘sacrifices of peace/fellowship offerings,’ H2077 + H8002). Emphatic concluding jussive יְהוָה הוּא יְבַקֵּשׁ (Piel of בָּקַשׁ H1245, literally ‘YHWH, he shall seek/require [it],’ Swete LXX Κύριος ἐκζητήσει) invokes divine forensic accountability (cf. 1 Sam 20:16; 2 Sam 4:11). Locked בָּנָה (‘build,’ H1129) and עָשָׂה (‘make / present,’ H6213)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "Rather [and if not], out-of anxiety for a matter we did this, saying [thinking]: in-time-to-come [tomorrow] your [pl.] sons might say to our sons, saying, ‘What [is] to you [pl.] and to YHWH, [the] God of Israel?",
+      "literary": "No, indeed! We acted out of anxious dread over what might happen, thinking that in days ahead your sons might speak to our sons, asking, ‘What claim do you have upon Yahweh, the God of Israel?",
+      "dynamic": "No! The truth is that we did this out of deep concern for the future. We thought that someday your descendants might say to our descendants, ‘What connection do you have with Yahweh, the God of Israel?",
+      "exegetical_note": "Contains 1× H3068 (וְלַיהוָה, token #16) and 1× H430 (אֱלֹהֵי, ‘God of,’ token #17). Oath-affirmation idiom וְאִם־לֹא (literally ‘and if not,’ i.e., ‘No, indeed! / Rather!’) pivots sharply from denial to their true motive: מִדְּאָגָה מִדָּבָר (‘out of anxiety over a matter,’ דְּאָגָה H1674 + locked דָּבָר H1697; Swete LXX ἕνεκεν εὐλαβείας ῥήματος ‘for the sake of cautious concern about a matter’). Temporal noun מָחָר (literally ‘tomorrow,’ H4279) means ‘in future generations’ (cf. Exod 13:14; Josh 4:6, 21). Rhetorical exclusion idiom מַה־לָּכֶם וְלַיהוָה (‘What is there between you and Yahweh?’ = ‘What claim do you have on Yahweh?’, cf. Judg 11:12; 2 Sam 16:10) voices the eastern tribes’ deepest dread—spiritual ostracism across the Jordan."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "For YHWH has set a border between us and you, O sons of Reuben and sons of Gad—the Jordan! You have no portion in YHWH.’ And so your sons might make our sons cease from fearing YHWH.",
+      "literary": "For Yahweh has set the Jordan as a border between us and you, O sons of Reuben and sons of Gad; you hold no portion in Yahweh.’ Thus your children could make our children stop fearing Yahweh.",
+      "dynamic": "Yahweh has placed the Jordan River as a boundary between us and you Reubenites and Gadites! You have no share in Yahweh.’ In that way, your descendants could stop our descendants from revering Yahweh.",
+      "exegetical_note": "Contains 3× H3068 (יְהוָה, tokens #3, #15, #23). CRITICAL OSHB AUTO-GLOSS OVERRIDE: Noun חֵלֶק (חֵלֶק I H2506, ‘portion / share / heritage,’ Swete LXX μερίς) strictly overrides the homograph automated gloss ‘smoothness; seductiveness’ (חֵלֶק II)! Note the dramatic address narrowing to ‘sons of Reuben and sons of Gad’ (leaving half-Manasseh implicitly represented, as also in vv. 32–34; Manasseh’s trans-Jordanian kinship with western Manasseh made Reuben and Gad even more vulnerable to exclusion). Hiphil וְהִשְׁבִּיתוּ (locked שָׁבַת H7673, ‘cause to cease / stop’) with locked יְרֹא (יָרֵא H3372, ‘fear / revere’) reveals that their concern was not territorial politics but preserving covenant worship of Yahweh for future generations."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "So we said, ‘Let us now take-action [do] for ourselves to build the altar—not for burnt-offering and not for sacrifice,",
+      "literary": "Therefore we said, ‘Let us now take action to build an altar—not for burnt offering and not for sacrifice,",
+      "dynamic": "So we said to one another, ‘Let us go ahead and build an altar for ourselves—not for burnt offerings and not for sacrifices,",
+      "exegetical_note": "Cohortative נַעֲשֶׂה־נָּא (locked עָשָׂה H6213 + particle of entreaty נָּא H4994, ‘Let us now act/make provision’) explains the deliberate, non-cultic purpose of the monument, explicitly disavowing both locked עוֹלָה (‘burnt offering,’ H5930) and locked זֶבַח (‘sacrifice,’ H2077). Locked בָּנָה (‘build,’ H1129) and מִזְבֵּחַ (‘altar,’ H4196)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "rather, it [shall be] a witness between us and you, and between our generations after us, that we may serve [the] service of YHWH before his face with our burnt-offerings and with our sacrifices and with our peace-offerings; and your sons shall not say in-time-to-come [tomorrow] to our sons, “You have no portion in YHWH.” ’",
+      "literary": "but instead to stand as a witness between us and you, and for every generation following us, that we truly bring our service to Yahweh before him with our burnt offerings, our sacrifices, and our peace offerings—so your descendants will never tell our descendants in days ahead, “You hold no portion in Yahweh.” ’",
+      "dynamic": "but instead to serve as a witness between us and you, and for the generations after us, affirming our right to worship Yahweh in his presence with our burnt offerings, sacrifices, and fellowship offerings. That way your descendants will never be able to tell our descendants in the future, “You have no share in Yahweh.” ’",
+      "exegetical_note": "Contains 2× H3068 (יְהוָה, tokens #12 and #25). Unveils the altar’s true function as a silent covenant monument (עֵד, H5707, ‘witness,’ Swete LXX μαρτύριον)—testifying NOT to independent eastern sacrifices, but to the eastern tribes’ continuing right to travel west to Shiloh ‘to perform the service of Yahweh before his face’ (לַעֲבֹד אֶת־עֲבֹדַת יְהוָה לְפָנָיו, cognate verb locked עָבַד H5647 + noun עֲבֹדָה H5656)! Again strictly overrides automated gloss ‘smoothness; seductiveness’ on חֵלֶק (‘portion / share,’ H2506) and preserves all three locked offering terms: עֹלוֹתֵינוּ (‘burnt offerings,’ H5930), זְבָחֵינוּ (‘sacrifices,’ H2077), and שְׁלָמֵינוּ (‘peace/fellowship offerings,’ H8002)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "And we thought [said], it shall be when they speak [so] to us and to our generations in-time-to-come [tomorrow], then we will say, ‘See [the] pattern [replica] of [the] altar of YHWH which our fathers made—not for burnt-offering and not for sacrifice, for it [is] a witness between us and you.’",
+      "literary": "And we reasoned: should they ever speak like that to us or to our posterity in days ahead, we can reply, ‘Look upon the replica of Yahweh’s altar fashioned by our fathers—not for burnt offering and not for sacrifice, but solely as a witness between us and you.’",
+      "dynamic": "We told ourselves that if they ever say this to us or our descendants in the future, we can answer, ‘Look at this replica of Yahweh’s altar that our ancestors built—not for burnt offerings or sacrifices, but as a standing witness between us and you.’",
+      "exegetical_note": "Contains 1× H3068 (יְהוָה, token #14). Crucial architectural noun תַּבְנִית (‘pattern / model / replica,’ H8403; Swete LXX ὁμοίωμα ‘likeness’) is the same term used for the heavenly blueprint of the Tabernacle shown to Moses on Sinai (Exod 25:9, 40)—making clear that the Jordan monument was an exact visual facsimile of Shiloh’s bronze altar (note Swete LXX uses θυσιαστήριον here because it names Yahweh’s authentic altar!), never a functional altar. Locked מִזְבֵּחַ (‘altar,’ H4196), עָשָׂה (‘make,’ H6213), עוֹלָה (‘burnt offering,’ H5930), and זֶבַח (‘sacrifice,’ H2077)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "Far-be-it from us, away-from him [us], to rebel against YHWH and to turn-back today from after YHWH, to build an altar for burnt-offering, for grain-offering [offering], or for sacrifice, besides [the] altar of YHWH our God which [is] before his dwelling-place [tabernacle].”",
+      "literary": "Far be it from us to defy Yahweh and turn back today from walking after Yahweh, raising up an altar for burnt offering, for grain offering, or for sacrifice, apart from the altar of Yahweh our God set before his tabernacle.”",
+      "dynamic": "Far be it from us ever to rebel against Yahweh or turn away from following Yahweh today by building another altar for burnt offerings, grain offerings, or sacrifices besides Yahweh our God’s own altar in front of his tabernacle.”",
+      "exegetical_note": "Contains 3× H3068 (יְהוָה, tokens #5, #9, #17) and 1× H430 (אֱלֹהֵינוּ, ‘our God,’ token #18). Closes the eastern tribes’ eloquent defense with the intense Hebrew formula of moral abhorrence חָלִילָה לָּנוּ מִמֶּנּוּ (literally ‘profane [be it] to us from us/him,’ H2486, cf. 24:16; note OSHB parses token #3 מִמֶּנּוּ as 1cp ‘from us,’ though Hebrew syntax also allows 3ms ‘away from him [Yahweh]’ or ‘from it,’ cf. 1 Sam 24:7; 26:11; Swete LXX μὴ γένοιτο ‘may it never be!’), explicitly affirming exclusive sacrificial worship at the single central altar before Yahweh’s tabernacle (locked מִשְׁכָּנוֹ, H4908; Swete LXX uses θυσιαστήριον twice here—both for the disavowed sacrificial altar and for Yahweh’s tabernacle altar—and, instead of MT’s grain offering and sacrifice, renders a transliterated doublet θυσίαις σαλαμεὶν καὶ τῇ θυσίᾳ τοῦ σωτηρίου (‘peace/fellowship offerings’)). Locked מִזְבֵּחַ (H4196, 2×), עֹלָה (H5930), מִנְחָה (H4503), זֶבַח (H2077), and בָּנָה (H1129)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "And Phinehas the priest, and [the] chieftains of the congregation, and [the] heads of [the] thousands [clans] of Israel who [were] with him heard the words which [the] sons of Reuben and [the] sons of Gad and [the] sons of Manasseh spoke, and it was-good in their eyes.",
+      "literary": "When Phinehas the priest, the leaders of the congregation, and the heads of the clans of Israel who were with him heard the words that the sons of Reuben, the sons of Gad, and the sons of Manasseh spoke, it was pleasing in their sight.",
+      "dynamic": "When Phinehas the priest, the community leaders, and the clan heads of Israel who accompanied him heard what the Reubenites, the Gadites, and the Manassites had to say, they were completely satisfied.",
+      "exegetical_note": "WLC final paragraph break (#6 of 6), turning from near civil war to joyous reconciliation. Strictly overrides automated OSHB glosses ‘rising mist; vapour’ on locked נְשִׂיאֵי (‘chieftains / leaders,’ H5387), ‘Rôsh’ on רָאשֵׁי (‘heads,’ H7218), and ‘spring; partridge-spring’ on בְּעֵינֵיהֶם (‘in their eyes/sight,’ H5869). Notice MT abbreviates ‘half-tribe of Manasseh’ to בְּנֵי מְנַשֶּׁה (‘sons of Manasseh,’ also in v. 31), whereas Swete LXX harmonizes back to τὸ ἥμισυ φυλῆς Μανασσή (‘half-tribe of Manasseh’). Locked הַכֹּהֵן (H3548), הָעֵדָה (H5712), הַדְּבָרִים (H1697), and שָׁמַע (H8085)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "And Phinehas son of Eleazar the priest said to [the] sons of Reuben and to [the] sons of Gad and to [the] sons of Manasseh, “Today we know that YHWH [is] in our midst, because you [pl.] have not committed this unfaithful-act against YHWH; now [then] you have delivered [the] sons of Israel from [the] hand of YHWH.”",
+      "literary": "And Phinehas son of Eleazar the priest said to the sons of Reuben, the sons of Gad, and the sons of Manasseh, “Today we know that Yahweh is in our midst, because you have not committed this treachery against Yahweh; thus you have rescued the sons of Israel from the hand of Yahweh.”",
+      "dynamic": "Then Phinehas son of Eleazar the priest declared to the Reubenites, the Gadites, and the Manassites, “Today we know for certain that Yahweh is present among us, because you have not been unfaithful to Yahweh in this matter. By your faithfulness you have spared the Israelites from Yahweh’s judgment.”",
+      "exegetical_note": "Contains 3× H3068 (יְהוָה, tokens #19, #23, #32). Phinehas’s exoneration reverses the grave charge of v. 16 verbatim (לֹא־מְעַלְתֶּם בַּיהוָה הַמַּעַל הַזֶּה, ‘you have not committed this treachery against Yahweh,’ H4603 + H4604) and hails the eastern tribes as Israel’s deliverers! CRITICAL OSHB AUTO-GLOSS OVERRIDE: Hiphil perfect הִצַּלְתֶּם (נָצַל H5337, ‘you have delivered / rescued / spared’; Swete LXX ἐρύσασθε) strictly overrides the automated gloss ‘strip; plunder’ (a minor Piel sense). Covenant presence formula בְתוֹכֵנוּ יְהוָה (‘Yahweh is in our midst,’ cf. Exod 17:7; Num 14:14; Josh 3:10) celebrates restored twelve-tribe unity."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "Then Phinehas son of Eleazar the priest and the chieftains returned from [the] sons of Reuben and from [the] sons of Gad, from [the] land of Gilead to [the] land of Canaan, to [the] sons of Israel, and brought-back to them word.",
+      "literary": "Then Phinehas son of Eleazar the priest and the leaders returned from the sons of Reuben and the sons of Gad in the land of Gilead to the land of Canaan, to the sons of Israel, and brought back a report to them.",
+      "dynamic": "Then Phinehas son of Eleazar the priest and the tribal leaders left the Reubenites and Gadites in the land of Gilead, returned to the Israelites in the land of Canaan, and reported everything to them.",
+      "exegetical_note": "Concludes the diplomatic mission: idiom וַיָּשִׁבוּ אוֹתָם דָּבָר (Hiphil of שׁוּב H7725 + locked דָּבָר H1697, literally ‘returned to them word,’ cf. Num 13:26; Deut 1:22) means ‘brought back an official report.’ Notice MT mentions only Reuben and Gad here and in vv. 33–34 (treating eastern Manasseh as subsumed under the Transjordanian delegation, matching v. 25), whereas Swete LXX consistently supplies ‘and the half-tribe of Manasseh’ across vv. 32–34. Locked הַכֹּהֵן (H3548), הַנְּשִׂיאִים (H5387, overriding ‘rising mist’), and אֶרֶץ (H776, 2×)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "And the word [report] was-good in [the] eyes of [the] sons of Israel, and [the] sons of Israel blessed God, and spoke no [more] of going-up against them for war [the host] to destroy the land in which [the] sons of Reuben and [the] sons of Gad [were] dwelling.",
+      "literary": "The report was pleasing in the sight of the sons of Israel, and the sons of Israel blessed God and spoke no more of going up to war against them to lay waste the land in which the sons of Reuben and the sons of Gad were living.",
+      "dynamic": "The Israelites were overjoyed with the report. They praised God and abandoned all talk of marching to war against them to devastate the territory where the Reubenites and Gadites lived.",
+      "exegetical_note": "Contains 1× H430 (אֱלֹהִים, ‘God,’ token #7). Peace is sealed in doxology: וַיְבָרֲכוּ אֱלֹהִים (locked בָּרַךְ H1288, ‘they blessed God,’ overriding ‘kneel’). Overrides automated OSHB gloss ‘spring; partridge-spring’ on בְּעֵינֵי (‘in the eyes/sight of,’ H5869) and ‘forasmuch as’ on עֲלֵיהֶם (‘against them,’ H5921). Piel infinitive לְשַׁחֵת (שָׁחַת H7843, ‘to destroy / lay waste’) and locked לַצָּבָא (‘for war,’ H6635) emphasize how narrowly fraternal bloodshed was averted. Locked הַדָּבָר (‘word / report,’ H1697) and הָאָרֶץ (‘the land,’ H776)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "JOS-22-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Reuben and [the] sons of Gad named the altar [Witness], “For a witness [is] it between us that YHWH [is] the God.”",
+      "literary": "So the sons of Reuben and the sons of Gad named that altar Witness, saying, “Indeed, it stands as a witness between us that Yahweh is God.”",
+      "dynamic": "So the Reubenites and Gadites named the altar Witness, declaring, “It stands as a witness between us that Yahweh is God.”",
+      "exegetical_note": "Contains 1× H3068 (יְהוָה, token #12) and 1× H430 (הָאֱלֹהִים, ‘God / the true God,’ token #13). MAJOR TEXT-CRITICAL NOTE: Immediately after לַמִּזְבֵּחַ (‘the altar,’ locked H4196), MT ellipses the explicit proper name and moves straight into the etiological rationale כִּי עֵד הוּא בֵּינֹתֵינוּ (‘For it is a witness between us,’ עֵד H5707), from which several medieval Hebrew manuscripts and the Syriac Peshitta explicitly supply עֵד (‘Witness’)—marked in brackets in OAV and rendered naturally without brackets in OLV/ODV. Swete LXX diverges notably in subject and person, reading καὶ ἐπωνόμασεν Ἰησοῦς τὸν βωμὸν τῶν Ῥουβὴν καὶ τῶν Γὰδ καὶ τοῦ ἡμίσους φυλῆς Μανασσή (‘And Joshua named the altar of Reuben, Gad, and the half-tribe of Manasseh’) and shifting to third-person ‘between them, that the Lord is their God.’ The chapter culminates in Israel’s core monotheistic confession כִּי יְהוָה הָאֱלֹהִים (articular הָאֱלֹהִים, ‘that Yahweh is God [the one true God],’ echoing Deut 4:35, 39 and anticipating Elijah on Mount Carmel in 1 Kgs 18:39)."
+    }
+  ]
+}

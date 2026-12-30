@@ -1,0 +1,215 @@
+{
+  "book_code": "DEU",
+  "book_name": "Deuteronomy",
+  "chapter": 8,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DEU-08-P1",
+      "title": "Remembering Yahweh’s Wilderness Discipline and Manna",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "DEU-08-P2",
+      "title": "The Abundant Good Land and Blessing Yahweh",
+      "start_verse": 7,
+      "end_verse": 10
+    },
+    {
+      "id": "DEU-08-P3",
+      "title": "Warning Against Prosperity-Induced Pride and Forgetfulness",
+      "start_verse": 11,
+      "end_verse": 18
+    },
+    {
+      "id": "DEU-08-P4",
+      "title": "Solemn Warning Against Idolatry and Perishing",
+      "start_verse": 19,
+      "end_verse": 20
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DEU-08-P1",
+      "is_poetry": false,
+      "analytical": "All the commandment which I [am] commanding you [sg.] today, you [pl.] shall keep to do, so that you [pl.] may live and multiply and go-in and take-possession-of the land which YHWH swore to your [pl.] fathers.",
+      "literary": "Take care to carry out every part of the commandment I give you today, so that you live, multiply, and enter to possess the land Yahweh swore to your fathers.",
+      "dynamic": "Be careful to obey every command I am giving you today, so that you may live and grow numerous, and enter and take possession of the land that Yahweh promised on oath to your ancestors.",
+      "exegetical_note": "WLC opens chapter 8 with a paragraph start and the collective singular phrase כָּל־הַמִּצְוָה (‘all the commandment,’ locked מִצְוָה H4687; Swete LXX pluralizes to Πάσας τὰς ἐντολάς ‘all the commandments’ and adds ὁ θεὸς ὑμῶν after Κύριος), presenting the entire covenant demand as a unified whole. Notice immediate Deuteronomic Numeruswechsel: 2ms suffix in מְצַוְּךָ (‘commanding you [sg.]’) shifts directly to 2mp תִּשְׁמְרוּן (‘you [pl.] shall keep’), תִּחְיוּן (‘you [pl.] may live’—both bearing archaic paragogic nun -ûn), and three chained 2mp weqatals (וּרְבִיתֶם וּבָאתֶם וִירִשְׁתֶּם; locked יָרַשׁ H3423 ‘take possession of’). Contains H3068 #1 of 13 Tetragrammaton occurrences in chapter 8 (rendered YHWH in OAV and Yahweh in OLV/ODV per Charter §5.1). CHAPTER AUDIT: Deuteronomy 8 comprises 20 prose verses (0 poetic), 293 WLC tokens, strictly 13× H3068 (יְהוָה, 0× H3069), 11× H430 (אֱלֹהִים: 10× ‘God’ + 1× ‘gods’ at 8:19), 1 Ketiv/Qere pair (8:2), 2 pausal 2ms forms mis-tagged Sp2fs (8:10, 13), 2 WLC paragraph starts (vv. 1, 19), and 20/20 Swete LXX verse alignment. VERIFIED QUMRAN DSS BOUNDS FOR DEUTERONOMY 8 (DJD I, III, XIV): 4QDeutᶜ (4Q30) at 8:1–5; 4QDeutᵉ (4Q32) at 8:1–7, 10–11, 15–16, 19; 4QDeutᶠ (4Q33) at 8:2–14; 4QDeutʲ (4Q37) at 8:5–10; 4QDeutⁿ (4Q41, All Souls Deuteronomy) at 8:5–10; 5QDeut (5Q1) at 8:5–20 (part of 8:5–9:2); 1QDeutᵇ (1Q5) at 8:8–9; and 1QDeutᵃ (1Q4) at 8:18–19. Extant here in 4QDeutᶜ (4Q30) and 4QDeutᵉ (4Q32)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DEU-08-P1",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall remember all the way which YHWH your [sg.] God led you [sg.] these forty years in the wilderness, in order to humble you [sg.], to test you [sg.], to know what [was] in your [sg.] heart—whether you [sg.] would keep his commandments or not.",
+      "literary": "Remember the whole journey along which Yahweh your God led you these forty years in the wilderness—humbling and testing you to reveal what lay in your heart, whether you would keep his commandments or not.",
+      "dynamic": "Remember the entire journey along which Yahweh your God led you for these forty years in the wilderness, humbling and testing you to uncover what was truly in your heart—whether or not you would keep his commands.",
+      "exegetical_note": "KETIV/QERE PAIR & THREE OSHB OVERRIDES: (1) Token #21 carries chapter 8’s sole Masoretic Ketiv/Qere pair: Ketiv מצותו (consonantal singular מִצְוָתוֹ ‘his commandment,’ or archaic defective plural lacking internal yod) vs. Qere מִצְוֺתָיו (explicit plural ‘his commandments,’ matching 7:9). Per Charter §5.2, primary tiers follow Qere ‘his commandments,’ directly supported by Swete LXX (τὰς ἐντολὰς αὐτοῦ) and SP (מצותיו). (2) CRITICAL OSHB OVERRIDES: Token #14 עַנֹּתְךָ (Piel inf. const. of עָנָה II H6031b, ‘to humble / afflict you’; Swete LXX κακώσῃ) prints erroneous homograph ‘be occupied; busied with’ (H6031c); Token #12 בַּמִּדְבָּר (מִדְבָּר H4057a, ‘wilderness’) prints ‘mouth’ (H4057b); Token #8 אֱלֹהֶיךָ (‘your God,’ H430) prints ‘rulers; judges.’ Notice Swete LXX omits MT זֶה אַרְבָּעִים שָׁנָה (‘these forty years’) in v. 2. Three purpose infinitives—עַנֹּתְךָ (‘humble’), לְנַסֹּתְךָ (‘test,’ נָסָה H5254), and לָדַעַת (‘know,’ יָדַע H3045)—reframe the forty-year wilderness trek as covenantal character formation probing the inner heart (לֵבָב H3824). Contains H3068 #2 of 13. VERIFIED DSS: Extant in 4QDeutᶜ (4Q30, 8:1–5), 4QDeutᵉ (4Q32, 8:1–7), and 4QDeutᶠ (4Q33, 8:2–14)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DEU-08-P1",
+      "is_poetry": false,
+      "analytical": "And he humbled you [sg.] and let you [sg.] hunger and fed you [sg.] the manna, which you [sg.] did not know and your [sg.] fathers did not know, in order to make you [sg.] know that not by bread alone does humankind [the man] live, but by every utterance [going-forth] of [the] mouth of YHWH does humankind live.",
+      "literary": "He humbled you, let you hunger, and fed you with the manna that neither you nor your fathers had known, to make you understand that humankind does not live by bread alone, but by everything that goes forth from the mouth of Yahweh humankind lives.",
+      "dynamic": "He humbled you by letting you go hungry and then feeding you manna, a food neither you nor your ancestors had ever known, to teach you that people do not live by bread alone, but by every word that comes from the mouth of Yahweh.",
+      "exegetical_note": "CANONICAL CRUX (MATT 4:4; LUKE 4:4) & OSHB OVERRIDES: (1) Overrides automated glosses on וַיְעַנְּךָ (Piel עָנָה II H6031b ‘he humbled you,’ not ‘be occupied’), הַמָּן (מָן H4478 ‘the manna,’ not folk-etymology ‘What’), and עַל (H5921 ‘by/upon,’ not ‘forasmuch as’). יָדְעוּן (‘knew,’ 3cp) carries paragogic nun (-ûn); Swete LXX omits לֹא־יָדַעְתָּ (‘you did not know’). (2) PHILOLOGICAL DETAIL: In the celebrated maxim כִּי לֹא עַל־הַלֶּחֶם לְבַדּוֹ יִחְיֶה הָאָדָם כִּי עַל־כָּל־מוֹצָא פִי־יְהוָה יִחְיֶה הָאָדָם (locked אָדָם H120 ‘humankind’), Hebrew contains NO noun דָּבָר (‘word’): literally ‘by every going-forth [utterance/decree] of the mouth of YHWH’ (מוֹצָא H4161, denoting God’s creative, life-sustaining command, vividly exemplified by the daily manna of Exod 16). Swete LXX explicitly supplies ῥήματι (‘word’) and renders יְהוָה as θεοῦ (οὐκ ἐπ᾽ ἄρτῳ μόνῳ ζήσεται ὁ ἄνθρωπος, ἀλλ᾽ ἐπὶ παντὶ ῥήματι τῷ ἐκπορευομένῳ διὰ στόματος θεοῦ ζήσεται ὁ ἄνθρωπος), which Jesus cites directly in Matt 4:4 (and in shortened form in Luke 4:4) during his wilderness temptation. OAV and OLV mirror MT מוֹצָא closely, while ODV reflects the clear communicative sense bridged by LXX and the Gospels. Contains H3068 #3 of 13. VERIFIED DSS: Extant in 4QDeutᶜ (4Q30), 4QDeutᵉ (4Q32), and 4QDeutᶠ (4Q33)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DEU-08-P1",
+      "is_poetry": false,
+      "analytical": "Your [sg.] garment did not wear-out from upon you [sg.], and your [sg.] foot did not swell these forty years.",
+      "literary": "Your garment did not wear out upon you, nor did your foot swell, throughout these forty years.",
+      "dynamic": "Throughout these forty years, the clothes on your back never wore out, and your feet did not swell.",
+      "exegetical_note": "Highlights Yahweh’s providential sustenance across four decades in the desert. Collective singular שִׂמְלָתְךָ (‘your outer garment/clothing,’ שִׂמְלָה H8071) pairs with Qal qatal בָלְתָה (בָּלָה H1086, ‘wear out’) and rare verb בָצֵקָה (בָּצֵק H1216, ‘swell / blister,’ attested elsewhere in the OT only in Neh 9:21, which directly echoes this verse). SWETE LXX PLUS: Swete LXX inserts an entire extra clause—τὰ ὑποδήματά σου οὐ κατετρίβη ἀπὸ σοῦ (‘your sandals did not wear out from off you,’ harmonistically imported from Deut 29:4 [Eng 29:5])—and renders בָצֵקָה as ἐτυλώθησαν (‘did not become calloused’). VERIFIED DSS: Extant in 4QDeutᶜ (4Q30), 4QDeutᵉ (4Q32), and 4QDeutᶠ (4Q33)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DEU-08-P1",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall know with your [sg.] heart that just as a man disciplines his son, YHWH your [sg.] God [is] disciplining you [sg.].",
+      "literary": "Recognize then in your heart that just as a man disciplines his son, Yahweh your God disciplines you.",
+      "dynamic": "Therefore take it to heart that just as a father disciplines his son, Yahweh your God has been disciplining you.",
+      "exegetical_note": "Reframes wilderness hardship through the tender wisdom metaphor of paternal formation: Piel יָסַר (H3256, ‘discipline / instruct / train’—first yiqtol יְיַסֵּר for habitual parental care, then active participle מְיַסְּרֶךָּ for Yahweh’s ongoing guidance; Swete LXX παιδεύσαι ... παιδεύσει), directly anticipating Prov 3:11–12 and Heb 12:5–11 and complementing the father-carrying-son simile of Deut 1:31. The idiom וְיָדַעְתָּ עִם־לְבָבֶךָ (lit. ‘know with your heart,’ לֵבָב H3824) calls for deep internal reflection. Contains H3068 #4 of 13 and H430 (‘God,’ overriding ‘rulers; judges’). VERIFIED DSS: Extant in 4QDeutᶜ (4Q30, reaching the end of its ch. 8 text at 8:5), 4QDeutᵉ (4Q32), 4QDeutᶠ (4Q33), 4QDeutʲ (4Q37, 8:5–10), 4QDeutⁿ (4Q41, All Souls Deuteronomy, opening Col. I with 8:5–10 as a liturgical Grace-After-Meals excerpt), and 5QDeut (5Q1, beginning its 8:5–9:2 stretch here)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DEU-08-P1",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall keep the commandments of YHWH your [sg.] God, to walk in his ways and to fear him.",
+      "literary": "Therefore you shall keep the commandments of Yahweh your God, walking in his ways and fearing him.",
+      "dynamic": "Obey the commands of Yahweh your God, walking in his ways and revering him.",
+      "exegetical_note": "Draws the ethical conclusion from vv. 1–5 with Deuteronomy’s classic covenant triad: keeping commandments (שָׁמַר H8104 + locked מִצְוָה H4687), walking in Yahweh’s ways (לָלֶכֶת בִּדְרָכָיו, echoing 5:33; 10:12), and reverent fear of Yahweh (לְיִרְאָה אֹתוֹ, locked יָרֵא H3372; Swete LXX φοβεῖσθαι αὐτόν). Contains H3068 #5 of 13 and H430 (‘God’). VERIFIED DSS: Extant in 4QDeutᵉ (4Q32), 4QDeutᶠ (4Q33), 4QDeutʲ (4Q37), 4QDeutⁿ (4Q41), and 5QDeut (5Q1)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DEU-08-P2",
+      "is_poetry": false,
+      "analytical": "For YHWH your [sg.] God [is] bringing you [sg.] into a good land—a land of streams [wadis] of water, springs and deeps [subterranean-waters] coming-forth in the valley and in the hill-country;",
+      "literary": "For Yahweh your God is bringing you into a good land—a land of flowing streams, of springs and subterranean deeps issuing forth in valley and hill;",
+      "dynamic": "For Yahweh your God is bringing you into a rich, good land—a land filled with flowing streams, natural springs, and deep underground waters gushing out in the valleys and hills;",
+      "exegetical_note": "Launches the famous lyrical praise of the Promised Land (vv. 7–10, strictly prose per the Pentateuchal poetry gate). Contrasts the arid wilderness with three rich hydrological sources: נַחֲלֵי מָיִם (‘streams/wadis of water,’ נַחַל H5158), עֲיָנֹת (feminine plural of עַיִן H5869, here genuinely denoting natural ‘springs’ rather than ‘eyes’), and locked cosmic noun תְּהֹמֹת (plural of תְּהוֹם H8415, ‘subterranean deeps / deep underground waters,’ sole occurrence in Deut 1–11; Swete LXX πηγαὶ ἀβύσσων ‘springs of the abysses’). Notice Swete LXX expands אֶרֶץ טוֹבָה (‘a good land,’ locked טוֹב H2896) to γῆν ἀγαθὴν καὶ πολλήν (‘a good and spacious land’). Contains H3068 #6 of 13 and H430 (‘God’). VERIFIED DSS: Extant in 4QDeutᵉ (4Q32, ending its first ch. 8 stretch at 8:7), 4QDeutᶠ (4Q33), 4QDeutʲ (4Q37), 4QDeutⁿ (4Q41), and 5QDeut (5Q1)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DEU-08-P2",
+      "is_poetry": false,
+      "analytical": "a land of wheat and barley, and vine and fig-tree and pomegranate; a land of olive-tree of oil and honey;",
+      "literary": "a land of wheat and barley, of vines, fig trees, and pomegranates; a land of oil-yielding olives and honey;",
+      "dynamic": "a land of wheat and barley, grapevines, fig trees, and pomegranates; a land rich in olive oil and honey;",
+      "exegetical_note": "Enumerates the celebrated Seven Species (Shivat HaMinim) of the Land of Israel, grouped rhythmically under two construct headings (אֶרֶץ ... אֶרֶץ־): (1) חִטָּה (‘wheat,’ H2406), (2) שְׂעֹרָה (‘barley,’ H8184), (3) גֶּפֶן (‘vine,’ H1612), (4) תְּאֵנָה (‘fig tree,’ H8384), (5) רִמּוֹן (‘pomegranate,’ H7416), (6) זֵית שֶׁמֶן (lit. ‘olive tree of oil,’ H2132 + H8081, specifying oil-producing olive orchards rather than wild olives; Swete LXX ἐλαίας ἐλαίου), and (7) דְּבָשׁ (‘honey,’ H1706—encompassing both sweet date syrup, whence traditional Jewish identification of the seventh species as dates, and wild bee honey). VERIFIED DSS: Extant in 4QDeutᶠ (4Q33), 4QDeutʲ (4Q37), 4QDeutⁿ (4Q41), 5QDeut (5Q1), and 1QDeutᵇ (1Q5, extant in ch. 8 strictly at 8:8–9)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DEU-08-P2",
+      "is_poetry": false,
+      "analytical": "a land in which not in scarcity you [sg.] shall eat bread in it—you [sg.] shall not lack anything in it—a land whose stones [are] iron, and from whose hills you [sg.] shall dig [hew] copper [bronze].",
+      "literary": "a land where you will eat bread unrationed and want for nothing—whose stones are iron, and from whose hills you will dig copper.",
+      "dynamic": "a land where you will never have to ration your food and will lack nothing at all—a land whose rocks contain iron and where you can mine copper from the hills.",
+      "exegetical_note": "Pairs agricultural abundance with mineral wealth. בְמִסְכֵּנֻת (‘in scarcity / poverty,’ מִסְכֵּנֻת H4544; Swete LXX μετὰ πτωχίας) is an OT hapax legomenon cognate with Akkadian muškēnu (‘impoverished dependent’). The metallurgical climax cites iron-bearing ore (אֲבָנֶיהָ בַרְזֶל ‘whose stones are iron,’ known in the Ajlun highlands of Gilead and northern Canaan) and copper ore (וּמֵהֲרָרֶיהָ תַּחְצֹב נְחֹשֶׁת ‘and out of whose hills you shall dig/mine copper’; poetic plural הָרָר H2042; נְחֹשֶׁת H5178 = copper/bronze; Swete LXX μεταλλεύσεις χαλκόν), reflecting the celebrated ancient copper-mining belt of the Arabah (Timna and Faynan). VERIFIED DSS: Extant in 4QDeutᶠ (4Q33), 4QDeutʲ (4Q37), 4QDeutⁿ (4Q41), 5QDeut (5Q1), and 1QDeutᵇ (1Q5, 8:8–9)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DEU-08-P2",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall eat and be satisfied, and you [sg.] shall bless YHWH your [sg.] God for the good land which he has given to you [sg.].",
+      "literary": "Once you eat and are full, bless Yahweh your God for the good land he has given you.",
+      "dynamic": "When you have eaten and are satisfied, bless Yahweh your God for the good land he has given you.",
+      "exegetical_note": "Three chained 2ms weqatals (וְאָכַלְתָּ וְשָׂבָעְתָּ וּבֵרַכְתָּ; locked בָּרַךְ H1288 ‘bless’ across all tiers) form the biblical foundation of the Jewish Birkat HaMazon (Grace After Meals)—explaining why 4QDeutⁿ (4Q41) and 4QDeutʲ (4Q37) excerpt vv. 5–10 as a standalone liturgical unit! MORPHOLOGY NOTE: Token #12 לָךְ (‘to you’) is a standard masculine singular pausal form (2ms) automatedly mis-tagged Sp2fs in OSHB; it addresses corporate masculine Israel. Contains H3068 #7 of 13 and H430 (‘God’). VERIFIED DSS: Extant in 4QDeutᵉ (4Q32, 8:10–11), 4QDeutᶠ (4Q33), 4QDeutʲ (4Q37, ending its 8:5–10 excerpt here), 4QDeutⁿ (4Q41, ending its 8:5–10 excerpt here), and 5QDeut (5Q1)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DEU-08-P3",
+      "is_poetry": false,
+      "analytical": "Guard yourself [sg.] lest you [sg.] forget YHWH your [sg.] God by not keeping his commandments and his judgments [ordinances] and his statutes which I [am] commanding you [sg.] today,",
+      "literary": "Watch yourself, that you do not forget Yahweh your God by failing to keep his commandments, his ordinances, and his statutes that I charge you today;",
+      "dynamic": "Be careful never to forget Yahweh your God by failing to obey his commands, his ordinances, and his regulations that I am giving you today.",
+      "exegetical_note": "Pivots sharply from the promise of plenty (vv. 7–10) to the peril of prosperity-induced amnesia (vv. 11–18). Niphal imperative + ethical dative הִשָּׁמֶר לְךָ (‘guard yourself / watch yourself,’ שָׁמַר H8104) introduces the negative conjunction פֶּן (‘lest,’ resumed in v. 12) and the Deuteronomic warning verb שָׁכַח (‘forget,’ H7911—operationalized practically as failing to keep [לְבִלְתִּי שְׁמֹר] the threefold legal triad: locked מִצְוֺתָיו ‘commandments’ H4687, מִשְׁפָּטָיו ‘ordinances/judgments’ H4941, and חֻקֹּתָיו ‘statutes’ H2708). Contains H3068 #8 of 13 and H430 (‘God’). Swete LXX aligns closely with MT. VERIFIED DSS: Extant in 4QDeutᵉ (4Q32, 8:10–11), 4QDeutᶠ (4Q33), and 5QDeut (5Q1)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DEU-08-P3",
+      "is_poetry": false,
+      "analytical": "lest you [sg.] eat and are satisfied, and good houses you [sg.] build and dwell [in them],",
+      "literary": "otherwise, when you have eaten and are satisfied, and have built fine houses and settled in them,",
+      "dynamic": "Otherwise, when you have eaten your fill, built comfortable houses, and settled into them,",
+      "exegetical_note": "OSHB OVERRIDE: Token #4 וּבָתִּים (‘and houses,’ בַּיִת H1004a) prints erroneous homograph ‘between’ (H1004b). Repeats the exact satisfaction pair from v. 10 (תֹּאכַל וְשָׂבָעְתָּ ‘eat and be satisfied’) under the ominous warning particle פֶּן (‘lest / otherwise’), launching a suspended conditional chain across vv. 12–13 whose climax lands in v. 14 (‘then your heart will grow lofty and you will forget Yahweh’). Swete LXX renders vv. 12–13 via participial clauses and supplies ἐν αὐταῖς (‘in them’) after κατοικήσας. Locked verbs בָּנָה (H1129 ‘build’) and טוֹב (H2896 ‘good/fine’). VERIFIED DSS: Extant in 4QDeutᶠ (4Q33) and 5QDeut (5Q1)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DEU-08-P3",
+      "is_poetry": false,
+      "analytical": "and your [sg.] herds and your [sg.] flocks multiply, and silver and gold increase for you [sg.], and all that [belongs] to you [sg.] increases,",
+      "literary": "and your herds and your flocks multiply, and your silver and gold increase, and everything you possess multiplies,",
+      "dynamic": "and when your cattle and flocks grow large, your silver and gold pile up, and everything you own multiplies,",
+      "exegetical_note": "Employs a triple hammer-beat of the verb רָבָה (H7235, ‘multiply / increase’—first in archaic third-yod 3mp with paragogic nun יִרְבְּיֻן, then twice 3ms יִרְבֶּה) to evoke compounding material abundance across livestock (בָּקָר ‘herds/cattle’ + צֹאן ‘flocks’), precious metals (כֶּסֶף וְזָהָב ‘silver and gold’), and total possessions. MORPHOLOGY NOTE: Token #7 לָּךְ (‘for you’) is a standard masculine singular pausal form (2ms) automatedly mis-tagged Sp2fs in OSHB, sitting right beside non-pausal 2ms לְךָ at token #10! Swete LXX chains four genitive absolutes using πληθυνθέντων/πληθυνθέντος. VERIFIED DSS: Extant in 4QDeutᶠ (4Q33) and 5QDeut (5Q1)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DEU-08-P3",
+      "is_poetry": false,
+      "analytical": "then your [sg.] heart be lifted-up, and you [sg.] forget YHWH your [sg.] God, the one bringing you [sg.] out from [the] land of Egypt, from [the] house of slaves,",
+      "literary": "your heart will grow lofty, and you will forget Yahweh your God, who brought you out of the land of Egypt, out of the house of slavery;",
+      "dynamic": "your heart may grow proud, and you may forget Yahweh your God, who rescued you from the land of Egypt, where you were slaves,",
+      "exegetical_note": "OSHB OVERRIDES: Token #10 מִבֵּית (‘from the house of,’ בַּיִת H1004a) prints erroneous homograph ‘between’ (H1004b), and Token #6 אֱלֹהֶיךָ (‘your God,’ H430) prints ‘rulers; judges.’ Brings the suspended vv. 12–13 clause to its psychological climax: וְרָם לְבָבֶךָ (רוּם H7311 + לֵבָב H3824, ‘your heart be lifted up / grow proud,’ echoed in Deut 17:20 of a wealthy king; Swete LXX ὑψωθῇς τῇ καρδίᾳ). Launches a sweeping fourfold participial creed of Yahweh’s Exodus and wilderness salvation across vv. 14–16 (הַמּוֹצִיאֲךָ ‘who brought you out,’ harmonized with Exod 20:2 / Deut 5:6 ‘out of the house of slavery’; locked עֶבֶד H5650). Contains H3068 #9 of 13. VERIFIED DSS: Extant in 4QDeutᶠ (4Q33, reaching the end of its ch. 8 text at 8:14) and 5QDeut (5Q1)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DEU-08-P3",
+      "is_poetry": false,
+      "analytical": "the one leading you [sg.] in the great and awesome [terrifying] wilderness—fiery serpent and scorpion and thirsty-ground where there [was] no water—the one bringing-forth for you [sg.] water from [the] rock of flint,",
+      "literary": "who guided you through the great and terrifying wilderness—fiery serpents, scorpions, and waterless desert waste—and drew water for you from the flinty rock;",
+      "dynamic": "who guided you through that vast and terrifying wilderness filled with venomous serpents, scorpions, and parched ground without a drop of water—the one who brought water flowing out of solid flint rock for you,",
+      "exegetical_note": "CRITICAL OSHB OVERRIDES: (1) Token #6 שָׂרָף (H8314, ‘fiery / venomous’—paired with locked נָחָשׁ H5175 ‘serpent’ in נָחָשׁ שָׂרָף, directly recalling the fiery serpents of Num 21:6; Swete LXX ὄφις δάκνων ‘biting serpent’) prints misleading gloss ‘seraphim’! (2) Token #2 בַּמִּדְבָּר (מִדְבָּר H4057a, ‘wilderness’) prints ‘mouth’ (H4057b). The wilderness hazards are stacked asyndetically as collective singulars—fiery serpent, scorpion (עַקְרָב H6137), and rare noun צִמָּאוֹן (‘thirsty/parched ground,’ H6774, occurring elsewhere only at Isa 35:7 and Ps 107:33). Two Hiphil participles (הַמּוֹלִיכֲךָ ‘who led you’ and הַמּוֹצִיא ‘who brought forth’) celebrate water drawn from צוּר הַחַלָּמִישׁ (‘the rock of flint / flinty rock,’ חַלָּמִישׁ H2496, recalling Exod 17:6 and Num 20:11 and echoed in Deut 32:13; Ps 114:8; Swete LXX supplies πηγὴν ὕδατος ‘a spring of water’). VERIFIED DSS: Extant in 4QDeutᵉ (4Q32, 8:15–16) and 5QDeut (5Q1)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DEU-08-P3",
+      "is_poetry": false,
+      "analytical": "the one feeding you [sg.] manna in the wilderness, which your [sg.] fathers did not know, in order to humble you [sg.] and in order to test you [sg.], to do-good to you [sg.] in your [sg.] end [future].",
+      "literary": "who fed you manna in the wilderness—food your fathers never knew—to humble and test you, that in the end he might do you good.",
+      "dynamic": "and who fed you in the wilderness with manna that your ancestors had never known, humbling and testing you so that in the end it would go well with you.",
+      "exegetical_note": "THREE OSHB OVERRIDES: (1) Token #9 עַנֹּתְךָ (Piel עָנָה II H6031b, ‘to humble you’) prints erroneous homograph ‘be occupied; busied with’; (2) Token #2 מָן (H4478, ‘manna’) prints ‘What’; (3) Token #3 בַּמִּדְבָּר (H4057a, ‘wilderness’) prints ‘mouth.’ Completes the four-part participial creed (vv. 14–16) with הַמַּאֲכִלְךָ (‘who fed you’) and archaic paragogic nun יָדְעוּן (echoing v. 3). Crucially discloses the benevolent teleology of Yahweh’s humbling and testing: Hiphil לְהֵיטִבְךָ (יָטַב H3190, ‘to do good to you’) בְּאַחֲרִיתֶךָ (‘in your end / future / latter days,’ אַחֲרִית H319; Swete LXX ἐπ᾽ ἐσχάτων τῶν ἡμερῶν σου). VERIFIED DSS: Extant in 4QDeutᵉ (4Q32, 8:15–16) and 5QDeut (5Q1)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DEU-08-P3",
+      "is_poetry": false,
+      "analytical": "And [beware lest] you [sg.] say in your [sg.] heart, “My power and [the] might of my hand has made [gotten] for me this wealth.”",
+      "literary": "Do not then say in your heart, “My own power and the might of my hand have produced this wealth for me.”",
+      "dynamic": "Do not say to yourself, “My own strength and the power of my hands have produced all this wealth for me.”",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Token #3 כֹּחִי (‘my power / strength,’ כֹּחַ H3581a) prints erroneous homograph ‘chameleon’ (H3581b)! Syntactically, 2ms weqatal וְאָמַרְתָּ continues the warning sequence governed by פֶּן (‘lest’) from vv. 11–14, which Swete LXX renders as a fresh negative jussive (μὴ εἴπῃς ἐν τῇ καρδίᾳ σου ‘do not say in your heart’) and expands הַחַיִל הַזֶּה (‘this wealth / prosperity,’ חַיִל H2428) with τὴν μεγάλην (‘this great power/wealth’). Singular Qal qatal עָשָׂה (‘has made/produced,’ locked עָשָׂה H6213) agrees with the compound boast כֹּחִי וְעֹצֶם יָדִי (‘my power and the might of my hand’; עֹצֶם H6108). VERIFIED DSS: Extant in 5QDeut (5Q1, 8:5–9:2)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DEU-08-P3",
+      "is_poetry": false,
+      "analytical": "Instead, you [sg.] shall remember YHWH your [sg.] God, for he [is] the one giving to you [sg.] power to make [produce] wealth, in order to confirm [establish] his covenant which he swore to your [sg.] fathers, as [it is] this day.",
+      "literary": "Remember instead Yahweh your God, for he is the one granting you strength to gain wealth, confirming the covenant he swore to your fathers, as stands true today.",
+      "dynamic": "Instead, remember Yahweh your God, because he is the one who gives you the ability to produce wealth, so that he may confirm the covenant he swore to your ancestors, just as he is doing today.",
+      "exegetical_note": "THREE OSHB OVERRIDES: (1) Token #9 כֹּחַ (‘power / strength,’ H3581a) prints ‘chameleon’; (2) Token #13 הָקִים (Hiphil inf. const. of קוּם H6965, ‘to confirm / establish’) prints corrupted gloss ‘Leb Qamay’; (3) Token #4 אֱלֹהֶיךָ (‘your God,’ H430) prints ‘rulers; judges.’ Directly answers the boast of v. 17 by echoing its exact nouns and verb: emphatic pronoun + articular participle הוּא הַנֹּתֵן לְךָ כֹּחַ לַעֲשׂוֹת חָיִל (‘it is he who gives you power to produce wealth’). Grounds Israel’s economic capacity squarely in Yahweh’s faithfulness to his sworn patriarchal covenant (locked בְּרִית H1285), evidenced כַּיּוֹם הַזֶּה (‘as it is this day’). Contains H3068 #10 of 13. Swete LXX supplies Κύριος as subject of ὤμοσεν. VERIFIED DSS: Extant in 1QDeutᵃ (1Q4, extant in ch. 8 strictly at 8:18–19) and 5QDeut (5Q1)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DEU-08-P4",
+      "is_poetry": false,
+      "analytical": "And it shall come to pass, if forgetting you [sg.] forget YHWH your [sg.] God and walk after other gods and serve them and bow-down to them, I testify against you [pl.] today that perishing you [pl.] shall perish.",
+      "literary": "And if you ever indeed forget Yahweh your God, and walk after other gods and serve them and bow down to them, I solemnly testify against you today that you shall surely perish.",
+      "dynamic": "If you ever do forget Yahweh your God and follow other gods, serving and worshiping them, I solemnly testify against you today that you will surely perish.",
+      "exegetical_note": "WLC opens its second chapter 8 paragraph start here, closing the discourse with a covenantal warning framed by TWO emphatic infinitive absolute constructions (Charter §5.3): שָׁכֹחַ תִּשְׁכַּח (‘forgetting you forget / ever indeed forget,’ שָׁכַח H7911) and אָבֹד תֹּאבֵדוּן (‘perishing you shall perish / surely perish,’ אָבַד H6, carrying archaic paragogic nun -ûn). Notice Deuteronomic Numeruswechsel at the judicial pivot: corporate 2ms protasis (תִּשְׁכַּח ... וְהָלַכְתָּ ... וַעֲבַדְתָּם וְהִשְׁתַּחֲוִיתָ) switches to distributive 2mp in Moses’s formal courtroom indictment הַעִדֹתִי בָכֶם הַיּוֹם (‘I testify/bear witness against you today,’ Hiphil עוּד H5749; cf. 4:26; 30:19). Contains H3068 #11 of 13 and TWO tokens of H430 (אֱלֹהִים): #7 ‘your God’ vs. #10 אֱלֹהִים אֲחֵרִים (‘other gods,’ sole lowercase ‘gods’ in ch. 8). Swete LXX omits וְהִשְׁתַּחֲוִיתָ לָהֶם (‘and bow down to them’). VERIFIED DSS: Extant in 1QDeutᵃ (1Q4, 8:18–19), 4QDeutᵉ (4Q32, extant here at 8:19), and 5QDeut (5Q1)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "DEU-08-P4",
+      "is_poetry": false,
+      "analytical": "Like the nations which YHWH [is] causing-to-perish from before your [pl.] faces, so you [pl.] shall perish, because you [pl.] would not listen to [the] voice of YHWH your [pl.] God.",
+      "literary": "Like the nations that Yahweh causes to perish before you, so shall you perish, because you would not listen to the voice of Yahweh your God.",
+      "dynamic": "Just like the nations Yahweh is wiping out ahead of you, you too will perish because you refused to obey the voice of Yahweh your God.",
+      "exegetical_note": "OSHB OVERRIDES: Token #6 כֵּן (‘so / likewise,’ H3651) prints erroneous gloss ‘forasmuch as,’ and Token #13 אֱלֹהֵיכֶם (‘your God,’ H430) prints ‘rulers; judges.’ Concludes chapter 8 with stark moral symmetry: Hiphil participle מַאֲבִיד (‘causing to perish / destroying,’ אָבַד H6) applied to the Canaanite nations (locked גּוֹי H1471) mirrors Qal תֹאבֵדוּן (‘you shall perish,’ paragogic nun -ûn) applied to an apostate Israel—eliminating any notion of ethnic immunity. The causal conjunction עֵקֶב (H6118, ‘as a consequence of / because’) forms a deliberate lexical inclusio with 7:12 (וְהָיָה עֵקֶב תִּשְׁמְעוּן), the opening verse of the traditional Torah portion Ekev (Deut 7:12–11:25). Contains H3068 #12–13 of 13 Tetragrammaton occurrences in chapter 8. Swete LXX adds λοιπά (‘the remaining nations’). VERIFIED DSS: Extant in 5QDeut (5Q1, 8:5–9:2)."
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "book_code": "EZR",
+  "book_name": "Ezra",
+  "chapter": 7,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EZR-07-P1",
+      "title": "Ezra’s Priestly Lineage and Ascent to Jerusalem",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "EZR-07-P2",
+      "title": "The Royal Rescript of King Artaxerxes",
+      "start_verse": 11,
+      "end_verse": 26
+    },
+    {
+      "id": "EZR-07-P3",
+      "title": "Ezra’s Doxology and Gathering of Leaders",
+      "start_verse": 27,
+      "end_verse": 28
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EZR-07-P1",
+      "is_poetry": false,
+      "analytical": "And after these words [events], in [the] reign of Artaxerxes king of Persia, Ezra son of Seraiah, son of Azariah, son of Hilkiah,",
+      "literary": "After these events, during the reign of Artaxerxes king of Persia, Ezra son of Seraiah, son of Azariah, son of Hilkiah,",
+      "dynamic": "Following those events, during the reign of King Artaxerxes of Persia, Ezra—son of Seraiah, son of Azariah, son of Hilkiah,",
+      "exegetical_note": "Masoretic paragraph start (1st of 5 in ch. 7: vv. 1, 7, 11, 12, 27). Chapter 7 overview: 28 prose verses (436 words), including 15 Imperial Aramaic verses (vv. 12–26, the second Aramaic block in Ezra); 7 occurrences of the Tetragrammaton (H3068: vv. 6 [2×], 10, 11, 27 [2×], 28), 5 occurrences of Hebrew אֱלֹהִים (H430: vv. 6 [2×], 9, 27, 28), 16 occurrences of Imperial Aramaic אֱלָהּ (H426: vv. 12, 14, 15, 16, 17, 18, 19 [2×], 20, 21, 23 [2×], 24, 25 [2×], 26), zero occurrences of H3069, H3050, or H136, 3 Masoretic Ketiv/Qere verses comprising 4 pairs (vv. 18 [2×], 25, 26), and full 28/28 alignment in Swete’s Septuagint (2 Esdras 7:1–28). Opening formula וְאַחַר הַדְּבָרִים הָאֵלֶּה bridges nearly six decades from the temple dedication in 515 BCE (6:15) to the seventh regnal year of Artaxerxes I Longimanus (458 BCE; vv. 7–8), with מַלְכוּת (H4438, ‘reign / kingdom’). Hebrew leaves Ezra’s pedigree grammatically suspended until v. 6 supplies the main verb עָלָה (‘went up’), whereas Swete LXX inserts ἀνέβη early before Ἔσρας. Seraiah was the chief priest executed by Nebuchadnezzar in 586 BCE (2 Kgs 25:18–21), so בֶּן (‘son’) functions here as lineal descendant."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EZR-07-P1",
+      "is_poetry": false,
+      "analytical": "son of Shallum, son of Zadok, son of Ahitub,",
+      "literary": "son of Shallum, son of Zadok, son of Ahitub,",
+      "dynamic": "son of Shallum, son of Zadok, son of Ahitub,",
+      "exegetical_note": "Continues Ezra’s Zadokite high-priestly genealogy backward through the pre-exilic Jerusalem priesthood (compare 1 Chr 5:38–39 [EV 6:12–13], where Shallum is Meshullam, father of Hilkiah who found the Book of the Law under Josiah in 2 Kgs 22:8)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EZR-07-P1",
+      "is_poetry": false,
+      "analytical": "son of Amariah, son of Azariah, son of Meraioth,",
+      "literary": "son of Amariah, son of Azariah, son of Meraioth,",
+      "dynamic": "son of Amariah, son of Azariah, son of Meraioth,",
+      "exegetical_note": "Telescopes six intermediate generations recorded in 1 Chr 5:33–36 (EV 6:7–10) between Azariah and Meraioth, a standard selective convention in ancient Hebrew genealogies emphasizing legitimate priestly succession rather than exhaustive generational enumeration. Swete LXX (2 Esdras 7:3) spells the three names Σαμαρειά, Ἐσρειά, and Μαρερώθ."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EZR-07-P1",
+      "is_poetry": false,
+      "analytical": "son of Zerahiah, son of Uzzi, son of Bukki,",
+      "literary": "son of Zerahiah, son of Uzzi, son of Bukki,",
+      "dynamic": "son of Zerahiah, son of Uzzi, son of Bukki,",
+      "exegetical_note": "Matches the pre-monarchic Aaronic line in 1 Chr 5:31–32 (EV 6:5–6) and 1 Chr 6:36 (EV 6:51). Swete LXX (2 Esdras 7:4) renders Uzzi as Σαουιά."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EZR-07-P1",
+      "is_poetry": false,
+      "analytical": "son of Abishua, son of Phinehas, son of Eleazar, son of Aaron the priest, the chief [priest]—",
+      "literary": "son of Abishua, son of Phinehas, son of Eleazar, son of Aaron the chief priest—",
+      "dynamic": "son of Abishua, son of Phinehas, son of Eleazar, son of Aaron the chief priest—",
+      "exegetical_note": "Anchors Ezra’s authority directly in the primal high-priestly lineage through Phinehas (covenant of perpetual priesthood, Num 25:10–13) and Eleazar back to Aaron. The appositional title הַכֹּהֵן הָרֹאשׁ (כֹּהֵן H3548 + רֹאשׁ H7218, lit. ‘the priest, the head/chief’) designates Aaron as the foundational chief priest (compare 2 Kgs 25:18; 2 Chr 19:11); Swete LXX (2 Esdras 7:5) renders τοῦ ἱερέως τοῦ πατρῴου (‘the ancestral priest’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EZR-07-P1",
+      "is_poetry": false,
+      "analytical": "this Ezra went-up from Babylon; and he [was] a skilled scribe in [the] instruction [law] of Moses, which YHWH, God of Israel, had given; and the king gave to him—according-to [the] hand of YHWH his God upon him—all his request.",
+      "literary": "this Ezra ascended from Babylon. He was a scribe well versed in the Law of Moses, which Yahweh, the God of Israel, had given; and the king granted him his entire request, because the hand of Yahweh his God was upon him.",
+      "dynamic": "this same Ezra traveled up from Babylon. He was a skilled scholar of the Law of Moses, which Yahweh, the God of Israel, had given. Because the hand of Yahweh his God rested on him, the king granted every request he presented.",
+      "exegetical_note": "Contains two occurrences of H3068 (#1–2 of 7 in ch. 7) and two of H430 (#1–2 of 5). Resumptive demonstrative הוּא עֶזְרָא (‘this Ezra’) completes the sentence begun in v. 1 with Qal qatal עָלָה (H5927, ‘went up / ascended,’ the classic pilgrimage verb for journeying to Jerusalem). Title סֹפֵר מָהִיר (סֹפֵר H5608, ‘scribe / scholar,’ + מָהִיר H4106, ‘swift / expert / skilled,’ compare Ps 45:2 [EV 45:1]; Prov 22:29; Swete LXX γραμματεὺς ταχύς) pairs scribal mastery of תּוֹרַת מֹשֶׁה (תּוֹרָה H8451, ‘instruction / law of Moses’) with high administrative standing. The distinctive theological refrain כְּיַד־יְהוָה אֱלֹהָיו עָלָיו (‘according to the hand of Yahweh his God upon him,’ יָד H3027) echoes throughout Ezra–Nehemiah (7:9, 28; 8:18, 22, 31; Neh 2:8, 18) to ascribe imperial favor directly to divine providence; Swete LXX omits Κυρίου in the second occurrence (χεὶρ θεοῦ αὐτοῦ). Late Biblical Hebrew noun בַּקָּשָׁה (H1246, ‘request / petition’) recurs seven times in Esther."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EZR-07-P1",
+      "is_poetry": false,
+      "analytical": "And [some] of [the] sons of Israel, and of the priests and the Levites and the singers and the gatekeepers and the temple-servants [Nethinim], went-up to Jerusalem in [the] seventh year of Artaxerxes the king.",
+      "literary": "Some of the Israelites also went up to Jerusalem, along with priests, Levites, singers, gatekeepers, and temple servants, in the seventh year of King Artaxerxes.",
+      "dynamic": "A company of Israelites—including priests, Levites, singers, gatekeepers, and temple servants—journeyed up with him to Jerusalem during the seventh year of King Artaxerxes.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 5 in ch. 7). Partitive מִן (‘some of’) introduces the six representative classes of the returning community: lay Israelites, priests (כֹּהֲנִים H3548), Levites (לְוִיִּם H3881), singers (מְשֹׁרְרִים, Polel participle of שִׁיר H7891), gatekeepers (שֹׁעֲרִים H7778), and temple servants (נְתִינִים H5411, lit. ‘the given ones / Nethinim,’ transliterated Ναθινεὶμ in Swete LXX; compare 2:43; 8:20). The seventh year of Artaxerxes I Longimanus corresponds to 458 BCE."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EZR-07-P1",
+      "is_poetry": false,
+      "analytical": "And he came [to] Jerusalem in the fifth month—that [was] the seventh year of the king.",
+      "literary": "He arrived in Jerusalem in the fifth month, which was the seventh year of the king.",
+      "dynamic": "Ezra reached Jerusalem in the fifth month of the king’s seventh regnal year.",
+      "exegetical_note": "MT uses the singular wayyiqtol וַיָּבֹא (בּוֹא H935, ‘and he came’), centering on Ezra as expedition leader, whereas Swete LXX (2 Esdras 7:8) pluralizes to καὶ ἤλθοσαν (‘and they came’). The fifth month (Ab, July–August 458 BCE) marks the arrival date after the four-month overland caravan trek detailed in v. 9."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EZR-07-P1",
+      "is_poetry": false,
+      "analytical": "For on [the] first [day] of the first month was [the] beginning of the ascent from Babylon, and on [the] first [day] of the fifth month he came to Jerusalem, according-to [the] good hand of his God upon him.",
+      "literary": "For on the first day of the first month the journey up from Babylon began, and on the first day of the fifth month he entered Jerusalem, because the good hand of his God was upon him.",
+      "dynamic": "He had begun his journey up from Babylon on the first day of the first month and reached Jerusalem on the first day of the fifth month, for the kind hand of his God was watching over him.",
+      "exegetical_note": "Contains H430 (#3 of 5 in ch. 7). Rare noun יְסֻד (H3246, hapax legomenon from יָסַד, ‘foundation / beginning / inauguration’) combines with הַמַּעֲלָה (H4609, ‘the ascent / going up’) to date the formal outset of the expedition to Nisan 1 (March–April 458 BCE; final departure from the Ahava assembly occurred on Nisan 12, 8:31), arriving on Ab 1 after an exact four-month journey of roughly nine hundred miles along the Fertile Crescent. Swete LXX (2 Esdras 7:9) omits the entire first-month departure clause through scribal eye-skip (homoeoteleuton between בְּאֶחָד לַחֹדֶשׁ הָרִאשׁוֹן and וּבְאֶחָד לַחֹדֶשׁ הַחֲמִישִׁי), jumping straight to ὅτι ἐν μιᾷ τοῦ μηνὸς τοῦ πέμπτου ἤλθοσαν εἰς Ἰερουσαλήμ."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EZR-07-P1",
+      "is_poetry": false,
+      "analytical": "For Ezra had set [established] his heart to seek [study] the instruction [law] of YHWH, and to do [it], and to teach in Israel statute and ordinance.",
+      "literary": "For Ezra had set his heart to study the Law of Yahweh, to do it, and to teach statute and ordinance in Israel.",
+      "dynamic": "For Ezra had devoted his heart to studying the Law of Yahweh, to doing what it says, and to teaching its statutes and ordinances across Israel.",
+      "exegetical_note": "Contains H3068 (#3 of 7 in ch. 7). Summarizes Ezra’s lifelong vocation in a celebrated threefold cadence governed by Hiphil qatal הֵכִין לְבָבוֹ (כּוּן H3559 + לֵבָב H3824, ‘set / steadfastly directed his heart,’ compare 2 Chr 12:14; 19:3; 30:19): first לִדְרוֹשׁ (דָּרַשׁ H1875, ‘to seek / study / investigate,’ marking a pivotal shift from prophetic oracle inquiry to disciplined study of written Scripture—the lexical root of later midrash), second וְלַעֲשֹׂת (עָשָׂה H6213, ‘and to do / practice’), and third וּלְלַמֵּד (Piel of לָמַד H3925, ‘and to teach’). The covenantal pair חֹק וּמִשְׁפָּט (H2706 + H4941, ‘statute and ordinance’) echoes Moses’ mandate in Deut 4:1, 5, 14. Swete LXX (2 Esdras 7:10) omits Κυρίου after τὸν νόμον, reading simply ζητῆσαι τὸν νόμον."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EZR-07-P2",
+      "is_poetry": false,
+      "analytical": "And this [is the] copy of the letter which the king Artaxerxes gave to Ezra the priest, the scribe—a scribe of [the] words of [the] commandments of YHWH and his statutes over Israel:",
+      "literary": "This is the copy of the official letter that King Artaxerxes gave to Ezra the priest and scribe, a scribe learned in the words of the commandments of Yahweh and his statutes for Israel:",
+      "dynamic": "Here is a copy of the royal letter that King Artaxerxes gave to Ezra the priest and scribe—an expert in the commandments of Yahweh and his statutes for Israel:",
+      "exegetical_note": "Masoretic paragraph start (3rd of 5 in ch. 7). Contains H3068 (#4 of 7 in ch. 7). Final Hebrew verse before Imperial Aramaic resumes in v. 12. Employs two Old Persian administrative loanwords absorbed into Late Biblical Hebrew: פַּרְשֶׁגֶן (H6572, ‘copy / transcript,’ Old Persian patičagna; compare 4:11, 23; 5:6) and הַנִּשְׁתְּוָן (H5406, ‘the official letter / rescript,’ Old Persian ništāvana; compare 4:7, 18, 23). Repeats סֹפֵר (H5608, ‘scribe’) both as an official title (‘the priest, the scribe’) and as a construct qualifier (‘scribe of the words of the commandments of Yahweh’). A Masoretic paseq stands immediately after opening וְזֶה. Swete LXX (2 Esdras 7:11) omits ὁ βασιλεὺς before Artaxerxes and adds βιβλίου (‘of the book’) before λόγων ἐντολῶν Κυρίου."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EZR-07-P2",
+      "is_poetry": false,
+      "analytical": "“Artaxerxes, king of kings, to Ezra the priest, scribe of [the] law [decree] of [the] God of the heavens: complete [greetings]; and now—",
+      "literary": "“Artaxerxes, king of kings, to Ezra the priest, scribe of the law of the God of heaven: complete peace. And now,",
+      "dynamic": "“Artaxerxes, king of kings, to Ezra the priest, scholar of the law of the God of heaven: Greetings. Now,",
+      "exegetical_note": "Masoretic paragraph start (4th of 5 in ch. 7). IMPERIAL ARAMAIC RESUMES HERE (vv. 12–26, 15 verses—the second Imperial Aramaic section in Ezra after 4:8–6:18, preserving Artaxerxes’ official chancery rescript verbatim until Hebrew resumes at v. 27). Contains Imperial Aramaic אֱלָהּ (H426, #1 of 16 in ch. 7, rendered ‘God,’ never Yahweh) in the imperial formula אֱלָהּ שְׁמַיָּא (‘God of the heavens / God of heaven’), along with מֶלֶךְ (H4430, ‘king,’ 2×) and Old Persian loanword דָּת (H1882, ‘law / decree’). Royal titulary מֶלֶךְ מַלְכַיָּא (‘king of kings’) reproduces the standard Achaemenid formula xšāyaθiya xšāyaθiyānām (compare Ezek 26:7; Dan 2:37). Ezra’s title סָפַר דָּתָא דִּי־אֱלָהּ שְׁמַיָּא likely reflects a recognized Persian court post advising on Judean religious law. Peil passive participle גְּמִיר (גְּמַר H1585, ‘complete / perfect’) is a celebrated textual crux—understood either as a clipped chancery greeting (‘complete [peace/greetings],’ parallel to שְׁלָם in 4:17), as a title praising Ezra (‘accomplished / learned’), or as a scribal marker of the address; Swete LXX (2 Esdras 7:12) translates τετέλεστο λόγος καὶ ἡ ἀπόκρισις (‘the word and the reply were completed’). Adverb וּכְעֶנֶת (H3706, ‘and now’) is the standard Imperial Aramaic epistolary pivot from prescript to body (compare 4:10, 11, 17)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EZR-07-P2",
+      "is_poetry": false,
+      "analytical": "By me a decree [order] is issued, that everyone volunteering in my kingdom from the people Israel and its priests and the Levites to go to Jerusalem with you may go.",
+      "literary": "A decree is hereby issued by me that any member of the people of Israel in my realm, including its priests and Levites, who freely chooses to go to Jerusalem may accompany you.",
+      "dynamic": "I hereby issue a decree permitting any of the Israelites in my kingdom—including their priests and Levites—who volunteers to travel to Jerusalem to go with you.",
+      "exegetical_note": "Imperial Aramaic. Opens the royal rescript with the official Achaemenid formula מִנִּי שִׂים טְעֵם (Peil passive of שׂוּם H7761 + Aramaic טְעֵם H2942, ‘decree / order’; compare 4:19; 6:8, 11). Hithpaal participle מִתְנַדַּב (נְדַב H5069, ‘volunteering / offering oneself freely’) emphasizes uncoerced participation; Aramaic verb הוּךְ (H1946, infinitive לִמְהָךְ and imperfect יְהָךְ, ‘to go ... may go’) frames the permission. Swete LXX (2 Esdras 7:13) translates the concluding finite verb with an infinitive (μετὰ σοῦ πορευθῆναι)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EZR-07-P2",
+      "is_poetry": false,
+      "analytical": "Forasmuch as from before the king and his seven counselors [you are] sent to inquire concerning Judah and concerning Jerusalem according-to [the] law [decree] of your God which [is] in your hand,",
+      "literary": "For you are commissioned by the king and his seven counselors to examine conditions in Judah and Jerusalem in accordance with the law of your God that is in your hand,",
+      "dynamic": "You are being dispatched by the king and his seven royal counselors to inspect the affairs of Judah and Jerusalem according to the law of your God, which is in your hand,",
+      "exegetical_note": "Imperial Aramaic. Contains H426 (#2 of 16), מֶלֶךְ (H4430), and דָּת (H1882, ‘law / decree’). Conjunction כָּל־קֳבֵל דִּי (‘inasmuch as / because’) opens the mandate. Mention of שִׁבְעַת יָעֲטֹהִי (‘his seven counselors,’ יְעַט H3272) reflects the historical Achaemenid royal council drawn from the seven leading Persian noble houses (compare Esth 1:14). Peil passive participle שְׁלִיחַ (שְׁלַח H7972, ‘sent’) leaves its subject implicit, clarified as second-person Ezra by the suffixes in אֱלָהָךְ (‘your God’) and בִידָךְ (‘in your hand’; Swete LXX reads third-person ἀπεστάλη and θεοῦ αὐτῶν). Pael infinitive לְבַקָּרָא (בְּקַר H1240, ‘to inquire / inspect’) authorizes an official judicial and religious inspection based on the written scroll of Torah (‘which is in your hand’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EZR-07-P2",
+      "is_poetry": false,
+      "analytical": "and to convey silver and gold which the king and his counselors have freely-offered to [the] God of Israel, whose dwelling-place [is] in Jerusalem,",
+      "literary": "and to transport the silver and gold that the king and his counselors have freely contributed to the God of Israel, whose dwelling is in Jerusalem,",
+      "dynamic": "and to deliver the silver and gold that the king and his counselors have willingly contributed to the God of Israel, whose dwelling place is in Jerusalem,",
+      "exegetical_note": "Imperial Aramaic. Contains H426 (#3 of 16) and מֶלֶךְ (H4430). Haphel infinitive וּלְהֵיבָלָה (יְבַל H2987, ‘to carry / convey,’ compare 5:14; 6:5) is coupled with Hithpaal qatal הִתְנַדַּבוּ (נְדַב H5069, ‘have freely offered’). Noun מִשְׁכְּנֵהּ (מִשְׁכַּן H4907, ‘his dwelling place,’ Aramaic cognate of Hebrew מִשְׁכָּן, ‘tabernacle’) reflects both Israelite sanctuary theology and Persian respect for local deities. Swete LXX (2 Esdras 7:15) diverges sharply at the opening, rendering καὶ εἰς οἶκον Κυρίου instead of וּלְהֵיבָלָה and translating לֶאֱלָהּ יִשְׂרָאֵל as τῷ κυρίῳ τοῦ Ἰσραήλ."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EZR-07-P2",
+      "is_poetry": false,
+      "analytical": "together-with all silver and gold that you shall find in all [the] province of Babylon, along-with [the] freewill-offering of the people and the priests, freely-offering for [the] house of their God which [is] in Jerusalem.",
+      "literary": "together with all the silver and gold you may collect throughout the province of Babylon, as well as the freewill offerings that the people and the priests willingly contribute for the house of their God in Jerusalem.",
+      "dynamic": "along with all the silver and gold you gather across the entire province of Babylon, plus the voluntary offerings given by the people and the priests for the temple of their God in Jerusalem.",
+      "exegetical_note": "Imperial Aramaic. Contains H426 (#4 of 16). Haphel yiqtol תְהַשְׁכַּח (שְׁכַח H7912, ‘you find / obtain’) authorizes Ezra to collect donations across the entire administrative district מְדִינַת בָּבֶל (מְדִינָה H4083, ‘province of Babylon’). Cognate pairing הִתְנַדָּבוּת ... מִתְנַדְּבִין (both from נְדַב H5069) underscores the voluntary generosity of the Babylonian diaspora community and its priests."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EZR-07-P2",
+      "is_poetry": false,
+      "analytical": "Therefore, diligently you shall buy with this silver: bulls, rams, lambs, and their grain-offerings and their drink-offerings; and you shall offer them upon the altar of [the] house of your God which [is] in Jerusalem.",
+      "literary": "With this money, therefore, be diligent to purchase bulls, rams, and lambs, together with their grain offerings and drink offerings, and present them upon the altar of the house of your God in Jerusalem.",
+      "dynamic": "With this silver, then, promptly buy bulls, rams, and lambs, along with their accompanying grain offerings and drink offerings, and offer them on the altar of the temple of your God in Jerusalem.",
+      "exegetical_note": "Imperial Aramaic. Contains H426 (#5 of 16). Old Persian loanword אָסְפַּרְנָא (H629, ‘diligently / thoroughly / in full,’ recurring in 5:8; 6:8, 12, 13; 7:21, 26) reinforces prompt royal compliance. The fivefold sacrificial list—תּוֹרִין (H8450, ‘bulls’), דִּכְרִין (H1798, ‘rams’), אִמְּרִין (H563, ‘lambs’), מִנְחָתְהוֹן (H4504, ‘their grain offerings’), and נִסְכֵּיהוֹן (H5261, ‘their drink offerings’)—matches the Pentateuchal prescriptions of Num 15:1–12 and 28–29. A Masoretic paseq separates תּוֹרִין and דִּכְרִין. Swete LXX (2 Esdras 7:17) notably misreads בְּכַסְפָּא (‘with this silver’) as בְּסִפְרָא (‘in this book’), rendering ἔνταξον ἐν βιβλίῳ τούτῳ (‘enter in this book’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EZR-07-P2",
+      "is_poetry": false,
+      "analytical": "And whatever seems-good to you and to your brothers to do with [the] remainder of the silver and the gold, according-to [the] will of your God you may do.",
+      "literary": "And whatever seems fitting to you and your kinsmen to do with the remainder of the silver and the gold, you may do in accordance with the will of your God.",
+      "dynamic": "As for whatever silver and gold remains, you and your colleagues may use it however seems best to you, in keeping with the will of your God.",
+      "exegetical_note": "Imperial Aramaic. Contains H426 (#6 of 16) and TWO Masoretic Ketiv/Qere pairs (both Yathir Qere orthographic variants in the Westminster Leningrad Codex): (1) Ketiv עליך vs. Qere עֲלָךְ (‘to you,’ 2ms Aramaic suffix without yod); (2) Ketiv אחיך vs. Qere אֶחָךְ (‘your brothers / kinsmen,’ אַח H252 with 2ms suffix without medial yod, understood plurally in alignment with 2mp verb תַּעַבְדוּן, 2mp אֱלָהֲכֹם, and Swete LXX τοὺς ἀδελφούς σου). The translation follows the Qere. Noun רְעוּת (H7470, ‘good pleasure / will,’ compare 5:17) grants Ezra wide discretionary authority guided by God’s revealed will."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EZR-07-P2",
+      "is_poetry": false,
+      "analytical": "And the vessels that are being given to you for [the] service of [the] house of your God, deliver-in-full before [the] God of Jerusalem.",
+      "literary": "The vessels entrusted to you for the service of the house of your God, deliver in full before the God of Jerusalem.",
+      "dynamic": "Deliver in full before the God of Jerusalem all the sacred vessels handed over to you for worship in the temple of your God.",
+      "exegetical_note": "Imperial Aramaic. Contains two occurrences of H426 (#7–8 of 16). Noun מָאנַיָּא (מָאן H3984, ‘vessels / utensils,’ compare 5:14–15; 6:5) and פָלְחָן (H6402, ‘service / cultic worship’) pair with Haphel imperative הַשְׁלֵם (שְׁלַם H8000, ‘deliver in full / hand over completely’), anticipating Ezra’s meticulous weighing and delivery accounting in 8:25–34. The distinctly Persian local title אֱלָהּ יְרוּשְׁלֶם (‘God of Jerusalem’) is smoothed in Swete LXX (2 Esdras 7:19) to θεοῦ ἐν Ἰερουσαλήμ (‘God in Jerusalem’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EZR-07-P2",
+      "is_poetry": false,
+      "analytical": "And [the] remainder of [the] requirements of [the] house of your God, which it falls to you to give, you may give from [the] house of [the] treasures of the king.",
+      "literary": "Whatever further supplies the house of your God requires, which fall to you to furnish, you may disburse from the royal treasury.",
+      "dynamic": "And any additional supplies needed for the temple of your God that you must provide may be drawn directly from the royal treasury.",
+      "exegetical_note": "Imperial Aramaic. Contains H426 (#9 of 16) and מֶלֶךְ (H4430). Rare noun חַשְׁחוּת (H2819, hapax legomenon, ‘requirements / needs’) combines with idiomatic Peal imperfect יִפֶּל־לָךְ (נְפַל H5308, lit. ‘falls to you,’ meaning ‘devolves upon you as an obligation’; Swete LXX ὃ ἂν φανῇ σοι). Phrase בֵּית גִּנְזֵי מַלְכָּא (‘house of the treasures of the king,’ employing Old Persian loanword גְּנַז H1596, ganza, reflected in Greek γάζα) opens the imperial exchequer to temple maintenance."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EZR-07-P2",
+      "is_poetry": false,
+      "analytical": "And by me, even I, Artaxerxes the king, a decree [order] is issued to all the treasurers who [are] in Beyond the River: that whatever Ezra the priest, scribe of [the] law [decree] of [the] God of the heavens, asks of you, diligently let it be done,",
+      "literary": "Furthermore, by me—Artaxerxes the king—a decree is issued to every treasurer across the province Beyond the River: everything that Ezra the priest, scribe of the law of the God of heaven, requests of you must be carried out promptly,",
+      "dynamic": "Moreover, I, King Artaxerxes, issue a decree to all the royal treasurers in the province Beyond the River: whatever Ezra the priest, scholar of the law of the God of heaven, requests from you must be supplied without delay,",
+      "exegetical_note": "Imperial Aramaic. Contains H426 (#10 of 16) alongside מֶלֶךְ (H4430), טְעֵם (H2942, ‘decree / order’), and דָּת (H1882, ‘law / decree’). Emphatic royal self-reference וּמִנִּי אֲנָה אַרְתַּחְשַׁסְתְּא מַלְכָּא (‘and by me, even I, King Artaxerxes’) directs Old Persian loanword גִּזַּבְרַיָּא (גִּזְבָּר H1490, ganzabara, ‘treasurers’; Swete LXX translates ταῖς γάζαις, ‘to the treasuries’) throughout עֲבַר נַהֲרָה (‘Beyond the River,’ the Achaemenid satrapy Eber-Nari west of the Euphrates). Adverb אָסְפַּרְנָא (H629, ‘diligently / promptly’) governs passive Hithpeel yiqtol יִתְעֲבִד (עֲבַד H5648)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EZR-07-P2",
+      "is_poetry": false,
+      "analytical": "up to one hundred talents of silver, and up to one hundred kors of wheat, and up to one hundred baths of wine, and up to one hundred baths of oil, and salt without written-limit.",
+      "literary": "up to one hundred talents of silver, one hundred kors of wheat, one hundred baths of wine, one hundred baths of oil, and salt without written limit.",
+      "dynamic": "up to one hundred talents of silver, one hundred kors of wheat, one hundred baths of wine, one hundred baths of olive oil, and salt without any fixed limit.",
+      "exegetical_note": "Imperial Aramaic. Sets generous upper ceilings on provincial treasury requisitions: one hundred talents (כַּכְּרִין, כִּכֵּר H3604) of silver (roughly 3.4 metric tons or 7,500 pounds), one hundred kors (כֹּרִין, כֹּר H3734) of wheat (roughly 22,000 liters or 600 bushels), one hundred baths (בַּתִּין, בַּת H1325) of wine and one hundred baths of olive oil (each roughly 2,200 liters or 580 gallons), plus unlimited salt (מְלַח H4416, דִּי־לָא כְתָב, lit. ‘that is without writing/prescription’), an essential covenantal ingredient in every temple grain offering (Lev 2:13; Ezek 43:24). Swete LXX (2 Esdras 7:22) omits ἑκατόν after ταλάντων and omits the entire hundred baths of oil clause."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EZR-07-P2",
+      "is_poetry": false,
+      "analytical": "Whatever [is] by [the] decree [command] of [the] God of the heavens, let it be done thoroughly [exactly] for [the] house of [the] God of the heavens; for why should there be wrath upon [the] kingdom of the king and his sons?",
+      "literary": "Whatever the God of heaven has decreed, let it be executed scrupulously for the house of the God of heaven; for why should wrath come upon the realm of the king and his sons?",
+      "dynamic": "Everything commanded by the God of heaven must be carried out in full for the temple of the God of heaven—for why should divine wrath fall upon the kingdom of the king and his sons?",
+      "exegetical_note": "Imperial Aramaic. Contains two occurrences of H426 (#11–12 of 16) and מֶלֶךְ (H4430). Noun טַעַם (H2941, ‘decree / command,’ distinct from culinary ‘taste’) parallels טְעֵם (H2942) in vv. 13, 21. Rare Old Persian loanword אַדְרַזְדָּא (H149, hapax legomenon, ‘exactly / scrupulously / diligently’) is misconstrued in Swete LXX (2 Esdras 7:23) as a warning clause (προσέχετε ἐπιχειρῆσαι μήτι). The concluding rhetorical question—averting divine wrath (קְצַף H7109) from the dynasty (מַלְכוּת מַלְכָּא וּבְנוֹהִי)—reflects well-attested Achaemenid imperial theology seeking the favor and prayers of subject sanctuaries (compare 6:10)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EZR-07-P2",
+      "is_poetry": false,
+      "analytical": "And to you [we] are making-known that [as for] all the priests and the Levites, the singers, the gatekeepers, the temple-servants [Nethinim], and [the] attendants of this house of God, tribute, tax, or toll it is not lawful to impose upon them.",
+      "literary": "Be informed as well that no authority exists to levy tribute, tax, or road toll upon any of the priests, Levites, singers, gatekeepers, temple servants, or other attendants of this house of God.",
+      "dynamic": "Take note also that no one is authorized to impose tribute, customs tax, or road toll on any of the priests, Levites, singers, gatekeepers, temple servants, or other workers at this temple of God.",
+      "exegetical_note": "Imperial Aramaic. Contains H426 (#13 of 16) and נְתִינַיָּא (נְתִין H5412, ‘temple servants / Nethinim’). Impersonal Haphel plural participle מְהוֹדְעִין (יְדַע H3046, ‘making known’; passive ἐγνώρισται in Swete LXX) announces imperial tax immunity for six classes of temple personnel: priests, Levites, singers (זַמָּרַיָּא H2171), gatekeepers (תָרָעַיָּא H8652), temple servants, and temple attendants (פָלְחֵי, Peal participle of פְּלַח H6399). The three Akkadian-derived fiscal terms—מִנְדָּה (H4061, ‘tribute,’ mandattu), בְלוֹ (H1093, ‘tax / custom,’ biltu), and הֲלָךְ (H1983, ‘toll / land or road tax,’ ilku)—reappear from 4:13, 20; Swete LXX condenses all three to φόρος. Predicate adjective שַׁלִּיט (H7990, ‘authorized / lawful’) with Peal infinitive לְמִרְמֵא (רְמָה H7412, ‘to cast / levy’) parallels documented Achaemenid tax exemptions granted to temple sanctuaries."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EZR-07-P2",
+      "is_poetry": false,
+      "analytical": "And you, Ezra, according-to [the] wisdom of your God which [is] in your hand, appoint magistrates and judges who shall be judging all the people who [are] in Beyond the River—all who know [the] laws [decrees] of your God; and whoever does not know, you shall make-known [to them].",
+      "literary": "And you, Ezra, by the wisdom of your God that is in your hand, appoint magistrates and judges to administer justice for the entire population throughout the province Beyond the River—all who are acquainted with the laws of your God—and instruct anyone who does not know them.",
+      "dynamic": "As for you, Ezra, using the wisdom of your God that is in your hand, appoint magistrates and judges to oversee justice for all the people in the province Beyond the River who know the laws of your God, and teach those who do not know them.",
+      "exegetical_note": "Imperial Aramaic. Contains two occurrences of H426 (#14–15 of 16), דָּת (H1882, plural ‘laws’), and a Masoretic Ketiv/Qere pair: Ketiv דאנין vs. Qere דָּאיְנִין (Peal active participle plural of דִּין H1778, ‘judging,’ orthographic medial vowel variant; the translation follows the Qere). Parallelism between ‘the wisdom of your God which is in your hand’ (חָכְמַת אֱלָהָךְ דִּי־בִידָךְ, חׇכְמָה H2452) and ‘the law of your God which is in your hand’ (v. 14) equates the Torah scroll directly with divine wisdom (compare Deut 4:6). Pael imperative מֶנִּי (מְנָא H4483, ‘appoint’) pairs West-Semitic שָׁפְטִין (שְׁפַט H8200, ‘magistrates / judges’) with Aramaic דַיָּנִין (H1782, ‘judges’; Swete LXX renders γραμματεῖς καὶ κριτάς, ‘scribes and judges’). Jurisdiction covers Judeans/Israelites throughout the entire Trans-Euphrates satrapy (‘all who know the laws of your God’), combined with an educational mandate in plural Haphel imperfect תְּהוֹדְעוּן (יְדַע H3046, ‘you shall make known / teach’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EZR-07-P2",
+      "is_poetry": false,
+      "analytical": "And whoever will not be doing [the] law [decree] of your God and [the] law [decree] of the king, diligently let judgment be executed upon him, whether to death, or to banishment [uprooting], or to confiscation of property, or to imprisonment [bonds].”",
+      "literary": "Upon anyone who fails to observe the law of your God and the law of the king, let sentence be strictly executed without delay—whether death, or banishment, or confiscation of estate, or imprisonment.”",
+      "dynamic": "Anyone who refuses to obey the law of your God and the law of the king must face swift punishment—whether execution, banishment, seizure of property, or imprisonment.”",
+      "exegetical_note": "Imperial Aramaic (CLOSING VERSE of the 15-verse Aramaic section 7:12–26; Hebrew resumes in v. 27). Contains H426 (#16 of 16), מֶלֶךְ (H4430), דָּת (H1882, 2×), and a Masoretic Ketiv/Qere pair: Ketiv לשרשו vs. Qere לִשְׁרֹשִׁי (H8332, hapax legomenon, traditionally ‘to uprooting / banishment,’ linked to שֹׁרֶשׁ ‘root,’ though some philologists connect it to Old Persian sraošyā, ‘corporal punishment / flogging,’ mirrored by Swete LXX εἰς παιδείαν, ‘to chastisement’). The translation follows the Qere sense ‘banishment.’ Placing דָּתָא דִי־אֱלָהָךְ (‘the law of your God’) beside דָּתָא דִּי מַלְכָּא (‘the law of the king’) invests Mosaic Torah with enforceable imperial sanction in Yehud, backed by four graduated penalties: מוֹת (H4193, ‘death’), שְׁרֹשִׁי (H8332, ‘banishment’), עֲנָשׁ נִכְסִין (H6065 + H5232, ‘confiscation of property’), and אֱסוּרִין (H613, ‘bonds / imprisonment’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EZR-07-P3",
+      "is_poetry": false,
+      "analytical": "Blessed [be] YHWH, God of our fathers, who has put such-a-thing as this in [the] heart of the king, to beautify [glorify] the house of YHWH which [is] in Jerusalem,",
+      "literary": "Blessed be Yahweh, the God of our fathers, who put such a purpose as this into the heart of the king, to adorn the house of Yahweh in Jerusalem,",
+      "dynamic": "Praise be to Yahweh, the God of our ancestors, who moved the king’s heart in this way to honor and adorn the temple of Yahweh in Jerusalem,",
+      "exegetical_note": "Masoretic paragraph start (5th of 5 in ch. 7). HEBREW RESUMES HERE (continuing in Hebrew through the end of the book, 10:44), simultaneously shifting from third-person narrative (7:1–11) into Ezra’s first-person memoir (7:27–9:15). Contains two occurrences of H3068 (#5–6 of 7 in ch. 7) and one of H430 (#4 of 5). Opens with a classic Israelite doxology (Qal passive participle בָּרוּךְ, בָּרַךְ H1288, ‘blessed’; compare 1 Chr 29:10). Piel infinitive לְפָאֵר derives from פָּאַר I (H6286, ‘beautify / adorn / glorify,’ compare Isa 60:7, 13; Swete LXX τοῦ δοξάσαντος), distinct from homograph פָּאַר II (‘go over boughs’ in Deut 24:20). Swete LXX (2 Esdras 7:27) omits the second Κυρίου before οἶκον τὸν ἐν Ἰερουσαλήμ."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EZR-07-P3",
+      "is_poetry": false,
+      "analytical": "and to me he has extended steadfast-love before the king and his counselors and before all [the] king’s mighty officials. And I strengthened-myself as [the] hand of YHWH my God [was] upon me, and I gathered from Israel heads [leaders] to go-up with me.",
+      "literary": "and who extended steadfast love to me in the sight of the king, his counselors, and all the king’s mighty officials. Because the hand of Yahweh my God was upon me, I took courage and gathered leading men from Israel to go up with me.",
+      "dynamic": "and who showed me his faithful love before the king, his counselors, and all the king’s influential officials. Strengthened by the hand of Yahweh my God upon me, I took heart and assembled leaders from Israel to journey up with me.",
+      "exegetical_note": "Contains H3068 (#7 of 7 in ch. 7) and H430 (#5 of 5). Idiom הִטָּה־חֶסֶד (Hiphil qatal of נָטָה H5186 + חֶסֶד H2617, ‘extended steadfast love / loyal kindness’; compare Gen 39:21; Ezra 9:9) derives from חֶסֶד I (‘covenant loyalty / kindness,’ Swete LXX ἔλεος), distinct from rare homograph חֶסֶד II (‘reproach’). Note שַׂר (H8269, ‘official’) and גִּבּוֹר (H1368, ‘mighty’; Swete LXX τῶν ἐπηρμένων, ‘exalted’). Hithpael qatal הִתְחַזַּקְתִּי (חָזַק H2388, ‘I strengthened myself / took courage’) responds directly to the motif ‘the hand of Yahweh my God upon me’ (Swete LXX omits Κυρίου and adds ἡ ἀγαθή, ‘the good hand of God’). First-person wayyiqtol with paragogic he וָאֶקְבְּצָה (קָבַץ H6908, ‘and I gathered’) introduces a signature Late Biblical Hebrew stylistic feature recurring throughout ch. 8, transitioning seamlessly into the roster of family heads in 8:1–14."
+    }
+  ]
+}

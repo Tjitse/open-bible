@@ -1,0 +1,131 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 57,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-57-P1",
+      "title": "Shelter Beneath Your Wings Amid Fierce Predators",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "PSA-57-P2",
+      "title": "My Heart Is Steadfast: Awakening the Dawn With Praise",
+      "start_verse": 8,
+      "end_verse": 12
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-57-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster], “Do Not Destroy.” Of David. A Miktam, in his fleeing from before Saul, in the cave.",
+      "literary": "For the choirmaster, to the tune of “Do Not Destroy.” A Miktam of David, when he fled from Saul into the cave.",
+      "dynamic": "For the choir director, to the tune of “Do Not Destroy.” A Miktam of David, written when he fled from Saul into the cave.",
+      "exegetical_note": "Masoretic paragraph start; MT 57:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 57:2–12 = EV 57:1–11; Swete 56:1–12 aligns 1:1 with MT). Purely Elohistic psalm (0 occurrences of יְהוָה; 6 occurrences of אֱלֹהִים [vv. 2, 3, 4, 6, 8, 12], 1 occurrence of אֵל at v. 3, and 1 occurrence of אֲדֹנָי at v. 10), featuring 2 occurrences of סֶלָה (v. 4 mid-verse and v. 7 verse-final) and a major internal Psalter doublet: Ps 57:8–12 reappears (with minor Book V adaptations) as Ps 108:2–6. Melodic rubric אַל־תַּשְׁחֵת (‘Do Not Destroy,’ H516, shared by Ps 57, 58, 59, and 75; cf. Deut 9:26; Isa 65:8) precedes Davidic מִכְתָּם (H4387) and the historical cave setting recalling 1 Sam 22:1 (Adullam) or 1 Sam 24:4 (En-gedi). Swete 56:1: Εἰς τὸ τέλος· μὴ διαφθείρῃς· τῷ Δαυεὶδ εἰς στηλογραφίαν, ἐν τῷ αὐτὸν ἀποδιδράσκειν ἀπὸ προσώπου Σαοὺλ εἰς τὸ σπήλαιον."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-57-P1",
+      "is_poetry": true,
+      "analytical": "Be-gracious-to me, God, be-gracious-to me,\nfor in you my soul has taken-refuge;\nand in [the] shadow of your wings I will take-refuge\nuntil storms-of-destruction pass-by.",
+      "literary": "Show me grace, God, show me grace,\nfor my soul takes shelter in you;\nbeneath your wings’ shadow I will shelter\nuntil destruction’s storms pass over.",
+      "dynamic": "Have mercy on me, God, have mercy on me,\nfor my soul takes refuge in you;\nI will shelter in the shadow of your wings\nuntil the threat of disaster passes by.",
+      "exegetical_note": "MT 57:2 [EV 57:1]; Swete 56:2 (Ἐλέησόν με, ὁ θεός, ἐλέησόν με· ὅτι ἐπὶ σοὶ πέποιθεν ἡ ψυχή μου, καὶ ἐν τῇ σκιᾷ τῶν πτερύγων σου ἐλπιῶ ἕως οὗ παρέλθῃ ἡ ἀνομία.). With Masoretic paseq in WLC. Urgent doubled imperative חָנֵּנִי אֱלֹהִים חָנֵּנִי (חָנַן I, ‘be gracious,’ H2603) leads into a doubled trust verb חָסָה (‘take refuge,’ H2620): archaic 3fs qatal חָסָיָה (preserving root yod) and 1cs yiqtol אֶחְסֶה beneath בְּצֵל־כְּנָפֶיךָ (‘in the shadow of your wings,’ cf. Deut 32:11; Ps 17:8; 36:8; 61:5; 91:4). Singular verb יַעֲבֹר governs plural subject הַוּוֹת (‘destructive storms, calamities,’ H1942)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-57-P1",
+      "is_poetry": true,
+      "analytical": "I call to God Most-High,\nto the God [who] accomplishes [his purpose] for me.",
+      "literary": "I raise my call to God Most High,\nto the God who brings his plan to completion for me.",
+      "dynamic": "I call out to God Most High,\nto the God who carries out his purpose for me.",
+      "exegetical_note": "MT 57:3 [EV 57:2]; Swete 56:3 (κεκράξομαι πρὸς τὸν θεὸν τὸν ὕψιστον, τὸν θεὸν τὸν εὐεργετήσαντά με. διάψαλμα.). Pairs exalted title אֱלֹהִים עֶלְיוֹן (‘God Most High,’ H430 + H5945, echoing Gen 14:18–22) with intimate participle לָאֵל גֹּמֵר עָלָי (גָּמַר, ‘bring to completion, accomplish, fulfill on my behalf,’ H1584; cf. Ps 138:8; Swete paraphrases τὸν εὐεργετήσαντά με ‘who shows kindness to me’). Note that Swete 56:3 places διάψαλμα at the end of v. 3 rather than mid-verse inside v. 4 as in MT."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-57-P1",
+      "is_poetry": true,
+      "analytical": "He will send from heaven and save me;\nhe puts-to-reproach the-one-trampling me.\nSelah\nGod will send his steadfast-love and his faithfulness.",
+      "literary": "Out of heaven he will reach and rescue me,\nheaping reproach on him who treads me down.\nSelah\nGod will dispatch his steadfast love and his faithfulness.",
+      "dynamic": "He will reach down from heaven and rescue me,\nputting to shame the enemy who tramples me.\nSelah\nGod will send out his unfailing love and faithfulness.",
+      "exegetical_note": "MT 57:4 [EV 57:3]; Swete 56:4 (ἐξαπέστειλεν ἐξ οὐρανοῦ καὶ ἔσωσέν με, ἔδωκεν εἰς ὄνειδος τοὺς καταπατοῦντάς με· ἐξαπέστειλεν ὁ θεὸς τὸ ἔλεος αὐτοῦ καὶ τὴν ἀλήθειαν αὐτοῦ,). With Masoretic paseq in WLC and the 2nd of only two mid-verse occurrences of סֶלָה (H5542) in the entire Psalter (tok 6/10, set on its own dedicated line mid-verse; cf. Ps 55:20; Swete shifts διάψαλμα back to v. 3). Compressed clause חֵרֵף שֹׁאֲפִי (Piel חָרַף ‘reproach, put to shame,’ H2778 + Qal ptc. שָׁאַף II ‘trample/crush,’ H7602) is taken with God as subject (‘he puts to shame the one who tramples me,’ corroborated by Swete ἔδωκεν εἰς ὄνειδος τοὺς καταπατοῦντάς με), though some read it parenthetically (‘though my pursuer taunts’). Following Selah, repeated יִשְׁלַח (‘will send’) personifies covenant attributes חַסְדּוֹ וַאֲמִתּוֹ (‘his steadfast love and his faithfulness,’ H2617 + H571) as God’s heavenly envoys."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-57-P1",
+      "is_poetry": true,
+      "analytical": "My soul [is] in [the] midst of lions;\nI lie-down [among] blazing-ones—\nsons of humankind, whose teeth [are] spear and arrows,\nand their tongue [is] a sharp sword.",
+      "literary": "My life lies surrounded by fierce lions;\nI lie down among blazing foes—\nchildren of earth whose teeth are spear and arrows,\nwhose tongue is a honed sword.",
+      "dynamic": "My life is surrounded by fierce lions;\nI must lie down among ravenous foes—\npeople whose teeth are like spears and arrows,\nand whose tongues cut like sharpened swords.",
+      "exegetical_note": "MT 57:5 [EV 57:4]; Swete 56:5 (καὶ ἐρύσατο τὴν ψυχήν μου ἐκ μέσου σκύμνων. ἐκοιμήθην τεταραγμένος· υἱοὶ ἀνθρώπων, οἱ ὀδόντες αὐτῶν ὅπλον καὶ βέλη, καὶ ἡ γλῶσσα αὐτῶν μάχαιρα ὀξεῖα.). With Masoretic paseq in WLC. Vivid beast-and-weapon imagery portrays the psalmist’s peril amid לְבָאִם (‘lions,’ H3833) and Qal active participle לֹהֲטִים (לָהַט, ‘blazing, flaming, greedily devouring,’ H3857; Swete joins v. 5a to v. 4 with added ἐρύσατο ‘rescued’ and reads τεταραγμένος ‘troubled’). Colon 3–4 unmask these predators as בְּנֵי־אָדָם (‘children of humankind’) whose slanderous speech strikes like spear (חֲנִית), arrows (חִצִּים), and a sharp sword (חֶרֶב חַדָּה)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-57-P1",
+      "is_poetry": true,
+      "analytical": "Be-exalted above the heavens, God;\nabove all the earth [let] your glory [be]!",
+      "literary": "Rise high above the heavens, God;\nlet your glory span the whole earth!",
+      "dynamic": "Stand high above the heavens, God;\nlet your glory blaze over all the earth!",
+      "exegetical_note": "MT 57:6 [EV 57:5]; Swete 56:6 (ὑψώθητι ἐπὶ τοὺς οὐρανούς, ὁ θεός, καὶ ἐπὶ πᾶσαν τὴν γῆν ἡ δόξα σου.). First occurrence of the psalm’s soaring doxological refrain (reappearing in v. 12 with anarthrous שָׁמַיִם and repeated verbatim in Ps 108:6). Qal imperative with paragogic he רוּמָה (רוּם, ‘be high, be exalted,’ H7311) summons God to display his sovereign כָּבוֹד (‘glory,’ H3519) across heaven and earth."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-57-P1",
+      "is_poetry": true,
+      "analytical": "A net they prepared for my steps;\nmy soul was bowed-down;\nthey dug before me a pit;\nthey fell into its midst.\nSelah",
+      "literary": "They laid a snare to catch my stride;\nmy spirit sank down low;\nthey carved a pitfall across my path,\nyet headlong into it they fell.\nSelah",
+      "dynamic": "They spread a net to trap my feet,\nand my spirit sank low;\nthey dug a pit right in my path,\nbut they fell straight into it themselves.\nSelah",
+      "exegetical_note": "MT 57:7 [EV 57:6]; Swete 56:7 (παγίδας ἡτοίμασαν τοῖς ποσίν μου, καὶ κατέκαμψαν τὴν ψυχήν μου· ὤρυξαν πρὸ προσώπου μου βόθρον, καὶ ἐνέπεσαν εἰς αὐτόν. διάψαλμα.). With Masoretic paseq and 2nd of 2× סֶלָה (H5542) in ch. 57. Qal qatal כָּפַף (H3721) is construed intransitively with feminine subject נַפְשִׁי (‘my soul was bowed down,’ BDB; cf. Ps 145:14; 146:8; Swete renders plural transitive κατέκαμψαν ‘they bent down my soul’). Closing colon invokes the wisdom motif of poetic justice—the trappers plunging into their own שִׁיחָה (‘pitfall,’ H7882; cf. Ps 7:16; 9:16; Prov 26:27)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-57-P2",
+      "is_poetry": true,
+      "analytical": "Steadfast [is] my heart, God, steadfast [is] my heart;\nI will sing and I will make-melody!",
+      "literary": "Firm is my heart, God, firm is my heart;\nI will sing out and raise a melody!",
+      "dynamic": "My heart is steady and resolute, God, yes, completely steady;\nI will sing and make music in praise!",
+      "exegetical_note": "MT 57:8 [EV 57:7]; Swete 56:8 (ἑτοίμη ἡ καρδία μου, ὁ θεός, ἑτοίμη ἡ καρδία μου, ᾄσομαι καὶ ψαλῶ.). Opens the exultant hymn (vv. 8–12) that forms an internal Psalter doublet with Ps 108:2–6 (where Book V combines Ps 57:8–12 + Ps 60:7–14 into a composite victory psalm). Whereas MT 57:8 doubles Niphal participle נָכוֹן לִבִּי (‘steadfast/firm is my heart,’ כּוּן H3559) before paired cohortatives אָשִׁירָה וַאֲזַמֵּרָה (‘I will sing and make melody,’ H7891 + H2167), parallel Ps 108:2 states נָכוֹן לִבִּי once and pulls אַף־כְּבוֹדִי (‘even my glory’) up from 57:9."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-57-P2",
+      "is_poetry": true,
+      "analytical": "Awake, my glory!\nAwake, harp and lyre!\nI will awaken [the] dawn!",
+      "literary": "Rouse yourself, my glory!\nRouse yourselves, harp and lyre!\nI will rouse the coming dawn!",
+      "dynamic": "Wake up, my whole being!\nWake up, harp and lyre!\nI myself will wake the dawn!",
+      "exegetical_note": "MT 57:9 [EV 57:8]; Swete 56:9 (ἐξεγέρθητι ἡ δόξα μου, ἐξεγέρθητι, ψαλτήριον καὶ κιθάρα· ἐξεγερθήσομαι ὄρθρου.). Triple play on root עוּר (‘awake, rouse,’ H5782): two Qal imperatives (עוּרָה) summon כְבוֹדִי (‘my glory’ = poetic term for one’s whole inner being/soul, cf. Gen 49:6; Ps 16:9; 30:13) and the stringed instruments הַנֵּבֶל וְכִנּוֹר (‘harp and lyre,’ נֵבֶל II H5035, NOT ‘skin-bottle,’ + H3658), culminating in daring Hiphil cohortative אָעִירָה שָּׁחַר (‘I will awaken the dawn!’—rousing morning itself with praise; Swete softens to passive ‘I will wake at dawn’). Parallel Ps 108:3 omits עוּרָה כְבוֹדִי (absorbed at the end of 108:2)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-57-P2",
+      "is_poetry": true,
+      "analytical": "I will give-thanks-to you among the peoples, Lord;\nI will sing-praise-to you among [the] nations.",
+      "literary": "Among the peoples I will give you thanks, Lord;\namong the nations I will sound your praise.",
+      "dynamic": "I will thank you openly among the peoples, Lord;\nI will celebrate you in song among the nations.",
+      "exegetical_note": "MT 57:10 [EV 57:9]; Swete 56:10 (ἐξομολογήσομαί σοι ἐν λαοῖς, κύριε, ψαλῶ σοι ἐν ἔθνεσιν·). With Masoretic paseq in WLC and sole occurrence of אֲדֹנָי (H136) in ch. 57. Parallel Ps 108:4 replaces Elohistic אֲדֹנָי with יְהוָה and adds conjunction וְ before אֲזַמֶּרְךָ. Textual/morphological note: WLC/Codex L writes the final word with an anomalous maqqef split בַּל־אֻמִּים (causing automated OSHB parsers to mis-tag בַּל as negative particle H1077!), whereas grammar, context, and Swete ἐν ἔθνεσιν confirm a single prepositional noun בַּלְאֻמִּים (‘among the nations/peoples,’ בְּ + לְאֹם H3816; same Codex L spacing recurs at Ps 108:4)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-57-P2",
+      "is_poetry": true,
+      "analytical": "For great to [the] heavens [is] your steadfast-love,\nand to [the] clouds your faithfulness.",
+      "literary": "For your steadfast love rises great to the heavens,\nyour faithfulness stretches high to the clouds.",
+      "dynamic": "For your unfailing love towers to the heavens,\nand your faithfulness reaches up to the skies.",
+      "exegetical_note": "MT 57:11 [EV 57:10]; Swete 56:11 (ὅτι ἐμεγαλύνθη ἕως τῶν οὐρανῶν τὸ ἔλεός σου, καὶ ἕως τῶν νεφελῶν ἡ ἀλήθειά σου.). Reprises the covenant pair חֶסֶד (‘steadfast love,’ H2617) and אֱמֶת (‘faithfulness,’ H571) from v. 4 on a cosmic scale (echoing Ps 36:6), spanning שָׁמַיִם (‘heavens’) and שְׁחָקִים (‘high clouds, skies,’ H7834). Parallel Ps 108:5 intensifies עַד־שָׁמַיִם (‘to the heavens’) to מֵעַל־שָׁמַיִם (‘above the heavens’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-57-P2",
+      "is_poetry": true,
+      "analytical": "Be-exalted above [the] heavens, God;\nabove all the earth [let] your glory [be]!",
+      "literary": "Rise high above the heavens, God;\nlet your glory span the whole earth!",
+      "dynamic": "Stand high above the heavens, God;\nlet your glory blaze over all the earth!",
+      "exegetical_note": "MT 57:12 [EV 57:11]; Swete 56:12 (ὑψώθητι ἐπὶ τοὺς οὐρανούς, ὁ θεός, καὶ ἐπὶ πᾶσαν τὴν γῆν ἡ δόξα σου.). Closes the psalm by repeating the refrain of v. 6 (here with anarthrous שָׁמַיִם rather than articular הַשָּׁמַיִם) and matches parallel Ps 108:6 word for word."
+    }
+  ]
+}

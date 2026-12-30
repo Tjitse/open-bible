@@ -1,0 +1,263 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 8,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-08-P1",
+      "title": "Setting Up the Seven Lamps",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "NUM-08-P2",
+      "title": "Purification and Consecration of the Levites",
+      "start_verse": 5,
+      "end_verse": 22
+    },
+    {
+      "id": "NUM-08-P3",
+      "title": "Age Limits for Levitical Service",
+      "start_verse": 23,
+      "end_verse": 26
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-08-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Yahweh spoke to Moses, saying:",
+      "dynamic": "Then Yahweh spoke to Moses and said:",
+      "exegetical_note": "WLC opens Numbers 8 with a paragraph start introducing the brief lampstand directive (vv. 1–4) immediately after Yahweh’s voice speaks from above the atonement cover in 7:89. Standard five-token speech formula (וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹר; Swete LXX Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων). CHAPTER AUDIT: Numbers 8 contains 26 prose verses (0 poetic), 361 WLC tokens, strictly 13× H3068 (יְהוָה at vv. 1, 3, 4, 5, 10, 11 [2×], 12, 13, 20, 21, 22, 23), 0× H430 (אֱלֹהִים), 0 Masoretic Ketiv/Qere pairs, and 3 WLC paragraph starts (vv. 1, 5, 23). VERIFIED QUMRAN DSS BOUNDS FOR NUMBERS 8: 4QLev-Numᵃ (4Q23, DJD XII, Proto-MT) is strictly extant ONLY at 8:7–12 and 8:21–22; 4QNumᵇ (4Q27) is completely lacunose across Numbers 8–9 (beginning only at 11:31); zero Qumran scrolls survive at 8:1–6, 13–20, or 23–26."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-08-P1",
+      "is_poetry": false,
+      "analytical": "“Speak to Aaron and say to him, ‘When you cause the lamps to go up [set up and light the lamps], toward [the] front of [the] face of the lampstand the seven lamps shall give-light.’”",
+      "literary": "“Speak to Aaron and tell him, ‘When you mount the lamps, the seven lamps shall cast their light toward the front of the lampstand.’”",
+      "dynamic": "“Speak to Aaron and tell him, ‘When you set up and light the seven lamps, position them so that they cast their light on the area in front of the lampstand.’”",
+      "exegetical_note": "Directly echoes the Exodus Menorah instructions (Exod 25:37; 40:4, 25): Hiphil infinitive construct בְּהַעֲלֹתְךָ (עָלָה H5927, literally ‘in your causing to ascend,’ idiomatically mounting and kindling the seven pinched-spout olive-oil lamps; Swete LXX Ὅταν ἐπιτιθῇς ‘when you set on’) governs locked הַמְּנוֹרָה (H4501, ‘the lampstand,’ never anachronistic ‘candlestick’) and Hiphil יָאִירוּ (אוֹר H215, ‘shall give light,’ recalling the Day 4 luminaries of Gen 1:15, 17). Spatial phrase אֶל־מוּל פְּנֵי הַמְּנוֹרָה (מוּל H4136 + פָּנִים H6440, literally ‘toward the front of the face of the lampstand’; Swete LXX ἐκ μέρους κατὰ πρόσωπον τῆς λυχνίας) ensures that the wicks of all seven lamps illuminate the forward space of the Holy Place opposite the bread table (Exod 26:35). Note MT’s orthographic variation within the same verse: defective הַנֵּרֹת (token 8) and plene הַנֵּרוֹת (token 15)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-08-P1",
+      "is_poetry": false,
+      "analytical": "And Aaron did so; toward [the] front of [the] face of the lampstand he caused its lamps to go up [set up and lit its lamps], just as YHWH had commanded Moses.",
+      "literary": "Aaron did so; he mounted its lamps to shine toward the front of the lampstand, just as Yahweh had commanded Moses.",
+      "dynamic": "Aaron did just that; he set up and lit the lamps so that they shone in front of the lampstand, just as Yahweh had commanded Moses.",
+      "exegetical_note": "OSHB OVERRIDE: Demonstrative כֵּן (H3651, ‘so / thus’) prints erroneous gloss ‘forasmuch as.’ Aaron’s immediate compliance echoes Moses’s inaugural lighting in Exod 40:25, transferring ongoing care of the sanctuary light to the Aaronic priesthood (Exod 27:20–21; Lev 24:2–4). SWETE LXX VARIANT: Swete LXX translates הֶעֱלָה as ἐξῆψεν (‘kindled / lit,’ confirming that Hebrew ‘causing the lamps to ascend’ includes lighting them) and omits the closing compliance clause כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה (‘just as Yahweh had commanded Moses’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-08-P1",
+      "is_poetry": false,
+      "analytical": "And this [was] the workmanship of the lampstand: hammered work of gold; from its base even to its blossom [blossoms], hammered work it [was]; according to the pattern [appearance] that YHWH had shown Moses, so he made the lampstand.",
+      "literary": "This was how the lampstand was fashioned: hammered gold work; from its base to its blossoms it was hammered out. Following the pattern Yahweh had shown Moses, so he made the lampstand.",
+      "dynamic": "This is how the lampstand was crafted: it was hammered work of gold—from its base all the way to its blossoms, it was hammered from one piece. Moses had the lampstand made according to the exact pattern Yahweh had shown him.",
+      "exegetical_note": "OSHB OVERRIDE: Demonstrative כֵּן (H3651, ‘so / thus’) prints ‘forasmuch as.’ Summarizes the Exodus blueprint and craftsmanship of the pure-gold Menorah (Exod 25:31–40; 37:17–24): locked מִקְשָׁה זָהָב (H4749 + H2091, ‘hammered work of gold,’ cold-forged from a single ingot; Swete LXX στερεὰ χρυσῆ ... στερεὰ ὅλη ‘solid gold ... solid throughout’) spans the merism עַד־יְרֵכָהּ עַד־פִּרְחָהּ (literally ‘unto its thigh/base, unto its blossom,’ יָרֵךְ H3409 + collective singular פֶּרַח H6525; Swete LXX plural τὰ κρίνα αὐτῆς ‘its lilies’). Token 11 הִוא exhibits the Pentateuchal Qere Perpetuum (consonantal הוא pointed as 3fs הִוא matching feminine מְנֹרָה). Cognate phrase כַּמַּרְאֶה אֲשֶׁר הֶרְאָה יְהוָה אֶת־מֹשֶׁה (מַרְאֶה H4758 ‘appearance / visual pattern’ + Hiphil רָאָה H7200 ‘showed’; Swete LXX κατὰ τὸ εἶδος ὃ ἔδειξεν Κύριος) directly echoes Exod 25:9, 40; singular Qal עָשָׂה credits Moses as overall covenant supervisor of Bezalel’s work (Exod 37:17)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-08-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Yahweh spoke to Moses, saying:",
+      "dynamic": "Then Yahweh spoke to Moses and said:",
+      "exegetical_note": "Second WLC paragraph start in Numbers 8, opening the comprehensive purification and dedication ceremony of the Levites (vv. 5–22). Whereas Aaron and his sons were anointed with sacred oil, vested in priestly garments, and consecrated (קִדֵּשׁ) through seven days of blood-daubing ordination (Exod 29; Lev 8), the Levites undergo cleansing (טִהֵר) and presentation as a living wave offering (תְּנוּפָה), establishing both their honored sacred vocation and their distinct subordinate rank beneath the Aaronic priesthood."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-08-P2",
+      "is_poetry": false,
+      "analytical": "“Take the Levites from [the] midst of [the] sons of Israel, and cleanse [purify] them.",
+      "literary": "“Take the Levites from among the people of Israel and cleanse them.",
+      "dynamic": "“Select the Levites from among the Israelites and ceremonially cleanse them.",
+      "exegetical_note": "Qal imperative קַח (לָקַח H3947, ‘take / select’) paired with Piel weqatal וְטִהַרְתָּ (טָהֵר H2891, ‘cleanse / purify’; Swete LXX ἀφαγνιεῖς) inaugurates the ceremonial enactment of the Levitical substitution decreed earlier in Num 3:5–13, 40–51. Phrase מִתּוֹךְ בְּנֵי יִשְׂרָאֵל (‘from the midst of the sons of Israel,’ repeated in vv. 14, 16, 19) marks the Levites as drawn directly out of the covenant nation to serve as Israel’s sacred representatives."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-08-P2",
+      "is_poetry": false,
+      "analytical": "And thus you shall do to them to cleanse them: sprinkle upon them water of purification [sin-removal], and they shall cause a razor to pass over all their flesh, and they shall wash their garments, and cleanse-themselves.",
+      "literary": "This is what you shall do to cleanse them: sprinkle the water of purification over them, have them run a razor over their entire body and wash their clothes, and thus make themselves clean.",
+      "dynamic": "This is how you are to cleanse them: sprinkle the water of purification over them, have them shave their entire bodies with a razor and wash their clothes, and in this way they will make themselves ceremonially clean.",
+      "exegetical_note": "THREE CRITICAL OSHB OVERRIDES: (1) Hiphil imperative הַזֵּה (נָזָה H5137, ‘sprinkle’; Swete LXX περιρανεῖς) prints erroneous homograph gloss ‘spring; leap’; (2) both עֲלֵיהֶם and עַל (H5921, ‘upon / over’) print ‘forasmuch as’; (3) מֵי חַטָּאת (מַיִם H4325 + חַטָּאת H2403, locked ‘water of purification,’ literally ‘water of de-sinning / impurity removal’; Swete LXX ὕδωρ ἁγνισμοῦ) denotes specialized sanctuary cleansing water (cf. the red-heifer water in Num 19:9), not ‘water of sinful thing.’ Full-body shaving (תַּעַר H8593 + בָּשָׂר H1320, ‘pass a razor over all their flesh’; Swete LXX ἐπελεύσεται ξυρὸν ἐπὶ πᾶν τὸ σῶμα αὐτῶν) parallels the skin-disease restoration ritual of Lev 14:8–9 and ancient Egyptian priestly purification, symbolizing complete renewal before entering sanctuary service, completed by textile laundering (Piel כָּבַס H3526) and reflexive Hithpael וְהִטֶּהָרוּ (טָהֵר H2891 with assimilated ת). VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23, DJD XII) begins its first extant Numbers 8 range here (8:7–12)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-08-P2",
+      "is_poetry": false,
+      "analytical": "Then they shall take a young bull of [the] herd and its grain-offering of fine flour mixed with oil, and a second young bull of [the] herd you shall take for a sin-offering.",
+      "literary": "Then let them take a young bull from the herd and its grain offering of fine flour mixed with oil, and you shall take a second young bull from the herd for a sin offering.",
+      "dynamic": "Next, have them take a young bull from the herd along with its grain offering of fine flour mixed with olive oil, and you are to take a second young bull from the herd for a purification offering.",
+      "exegetical_note": "OSHB OVERRIDE: Qal passive participle בְּלוּלָה (בָּלַל H1101, ‘mixed [with oil]’) prints erroneous gloss ‘to give provender.’ Honors locked sacrificial terminology: מִנְחָה (H4503, ‘grain offering’), סֹלֶת (H5560, ‘fine flour’), and חַטָּאת (H2403, ‘sin offering’ in OAV/OLV, ‘purification offering’ in ODV). The first bull and its grain offering serve as the burnt offering (specified in v. 12), while the second serves as the purification offering; note MT’s shift from 3cp וְלָקְחוּ (‘they [the Levites] shall take’) to 2ms תִּקַּח (‘you [Moses] shall take’). SWETE LXX VARIANT: Swete LXX renders וּפַר־שֵׁנִי (‘and a second bull’) as καὶ μόσχον ἐνιαύσιον (‘and a year-old calf’), apparently reading or harmonizing with בֶּן־שָׁנָה. 4QLev-Numᵃ (4Q23) is extant here (8:7–12)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-08-P2",
+      "is_poetry": false,
+      "analytical": "And you shall bring-near the Levites before [the] tent of meeting, and you shall assemble all [the] congregation of [the] sons of Israel.",
+      "literary": "You shall bring the Levites before the tent of meeting and assemble the whole congregation of the people of Israel.",
+      "dynamic": "Bring the Levites forward in front of the tent of meeting and gather the entire community of Israel together.",
+      "exegetical_note": "Hiphil weqatal וְהִקְרַבְתָּ (קָרַב H7126, ‘bring near / present’—sacrificial presentation vocabulary echoing 3:6) brings the Levites before locked אֹהֶל מוֹעֵד (‘tent of meeting’; Swete LXX σκηνῆς τοῦ μαρτυρίου), while Hiphil וְהִקְהַלְתָּ (קָהַל H6950, ‘assemble / summon,’ one of three verbal occurrences in Num 1–12) convenes locked כָּל־עֲדַת בְּנֵי יִשְׂרָאֵל (‘the whole congregation/community of the people of Israel,’ H5712) as covenant witnesses and active participants in transferring Israel’s firstborn obligation (v. 10). 4QLev-Numᵃ (4Q23) is extant here (8:7–12)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-08-P2",
+      "is_poetry": false,
+      "analytical": "And you shall bring-near the Levites before YHWH, and [the] sons of Israel shall lay their hands upon the Levites.",
+      "literary": "When you bring the Levites before Yahweh, the people of Israel shall lay their hands upon the Levites,",
+      "dynamic": "You are to present the Levites before Yahweh, and the Israelites will lay their hands on them.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (H5921, ‘upon / on’) prints ‘forasmuch as.’ The laying on of hands (סָמַךְ אֶת־יְדֵיהֶם, H5564 + H3027; Swete LXX ἐπιθήσουσιν τὰς χεῖρας αὐτῶν) replicates the sacrificial dedication gesture of Lev 1:4; 3:2, enacted practically through Israel’s tribal elders or representatives on behalf of the entire nation. Just as a worshiper’s hand-laying designates an animal as their personal offering to God, Israel’s hand-laying formally designates the Levites as the nation’s living substitutionary gift to Yahweh in place of Israel’s firstborn (vv. 16–18). 4QLev-Numᵃ (4Q23) is extant here (8:7–12)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-08-P2",
+      "is_poetry": false,
+      "analytical": "And Aaron shall wave [present] the Levites [as] a wave-offering before YHWH from [the] sons of Israel, so that they may be [appointed] to serve the service [work] of YHWH.",
+      "literary": "and Aaron shall present the Levites before Yahweh as a wave offering from the people of Israel, that they may perform the service of Yahweh.",
+      "dynamic": "Then Aaron will present the Levites before Yahweh as a special offering from the Israelites, so that they will be qualified to carry out the service of Yahweh.",
+      "exegetical_note": "DOUBLE DIVINE NAME: Contains two occurrences of H3068 (לִפְנֵי יְהוָה and עֲבֹדַת יְהוָה, both ‘YHWH’ / ‘Yahweh’). Cognate sacrificial idiom וְהֵנִיף ... תְּנוּפָה (Hiphil נוּף H5130 + locked תְּנוּפָה H8573, ‘wave offering’ in OAV/OLV, ‘special offering’ in ODV, matching 6:20; repeated in vv. 13, 15, 21) applies the priestly elevation-presentation rite metaphorically to living people: rather than physically lifting thousands of Levites, Aaron ceremonially gestures or leads them forward toward the sanctuary and back to signify their formal transfer from Israel to Yahweh and back to Aaron for sanctuary duty (captured lucidly by Swete LXX ἀφοριεῖ ... ἀπόδομα ‘shall set apart as a dedicated gift’). Cognate לַעֲבֹד אֶת־עֲבֹדַת יְהוָה (עָבַד H5647 + עֲבֹדָה H5656) states their vocation as sacred service to Yahweh. 4QLev-Numᵃ (4Q23) is extant here (8:7–12)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-08-P2",
+      "is_poetry": false,
+      "analytical": "Then the Levites shall lay their hands upon [the] head of the bulls, and offer [make] the one [as] a sin-offering and the other [lit. the one] [as] a burnt-offering to YHWH, to make-atonement for the Levites.",
+      "literary": "Then the Levites shall lay their hands on the heads of the bulls, and you shall offer the one as a sin offering and the other as a burnt offering to Yahweh, to make atonement for the Levites.",
+      "dynamic": "After that, the Levites will lay their hands on the heads of the two bulls, and you are to offer one as a purification offering and the other as a burnt offering to Yahweh, to make atonement for the Levites.",
+      "exegetical_note": "THREE OSHB OVERRIDES: Both tokens of עַל (H5921, ‘on / for’) print ‘forasmuch as,’ and רֹאשׁ (H7218, collective singular ‘head[s]’; Swete LXX plural τὰς κεφαλάς) prints ‘Rôsh.’ Mirrors the ritual chain of substitution: just as Israel laid hands on the Levites (v. 10), the Levites now lay hands on the two bulls of v. 8—one for locked חַטָּאת (‘sin offering’ / ‘purification offering’) and one for locked עֹלָה (‘burnt offering’)—לְכַפֵּר עַל־הַלְוִיִּם (locked Piel כָּפַר H3722, ‘to make atonement for the Levites’). Note MT’s 2ms imperative וַעֲשֵׂה (‘and you [Moses] offer’; contrast Swete LXX 3ms future καὶ ποιήσει ‘and he [Aaron] shall offer,’ aligning with v. 21 where Aaron performs the atonement). 4QLev-Numᵃ (4Q23) concludes its first extant Numbers 8 range here (8:7–12; lacunose across 8:13–20)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-08-P2",
+      "is_poetry": false,
+      "analytical": "And you shall make the Levites stand before Aaron and before his sons, and you shall wave [present] them [as] a wave-offering to YHWH.",
+      "literary": "And you shall present the Levites before Aaron and his sons, and offer them as a wave offering to Yahweh.",
+      "dynamic": "Have the Levites stand before Aaron and his sons, and present them to Yahweh as a special offering.",
+      "exegetical_note": "Hiphil weqatal וְהַעֲמַדְתָּ (עָמַד H5975, ‘cause to stand / present,’ echoing 3:6) places the Levites visibly before Aaron and his priestly sons, reaffirming both their donation to Yahweh (locked תְּנוּפָה, H8573) and their operational placement under the Aaronic priesthood. Notice Moses is addressed as 2ms subject of וְהֵנַפְתָּ here and in v. 15 (overseeing the ceremony), while Aaron executes the liturgical presentation in vv. 11 and 21. SWETE LXX PLUS: Swete LXX inserts ἔναντι Κυρίου (‘before the Lord’) before ‘before Aaron and his sons,’ harmonizing with v. 10."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-08-P2",
+      "is_poetry": false,
+      "analytical": "Thus you shall separate the Levites from [the] midst of [the] sons of Israel, and the Levites shall be mine.",
+      "literary": "Thus you shall separate the Levites from among the people of Israel, and the Levites shall be mine.",
+      "dynamic": "In this way you will set the Levites apart from the rest of the Israelites, and the Levites will belong to me.",
+      "exegetical_note": "Locked priestly holiness verb בָּדַל (Hiphil weqatal וְהִבְדַּלְתָּ, H914, ‘separate / set apart’; Swete LXX διαστελεῖς) forges an explicit Pentateuchal bridge across Creation (Gen 1:4, 6, 7, 14, 18), the Tabernacle curtain separating sacred space (Exod 26:33), Israel’s separation from the nations (Lev 20:24–26), and now Levi’s separation from Israel to belong exclusively to Yahweh (וְהָיוּ לִי הַלְוִיִּם, echoing 3:12, 45)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-08-P2",
+      "is_poetry": false,
+      "analytical": "And afterward the Levites shall come-in to serve [the] tent of meeting, when you have cleansed them and waved [presented] them [as] a wave-offering.",
+      "literary": "And afterward the Levites shall come in to serve at the tent of meeting, when you have cleansed them and presented them as a wave offering.",
+      "dynamic": "After you have cleansed them and presented them as a special offering, the Levites may enter to perform their service at the tent of meeting.",
+      "exegetical_note": "OSHB OVERRIDE: כֵּן (H3651) prints ‘forasmuch as’; compound וְאַחֲרֵי־כֵן denotes ‘and afterward’ (also v. 22). The closing weqatal pair וְטִהַרְתָּ ... וְהֵנַפְתָּ functions resumptively (‘once you have cleansed them and presented them as a wave offering’), summarizing the prerequisite steps of vv. 7–13 before unlocking Levitical entry into locked אֹהֶל מוֹעֵד (‘tent of meeting’). Swete LXX expands לַעֲבֹד אֶת־אֹהֶל מוֹעֵד to ἐργάζεσθαι τὰ ἔργα τῆς σκηνῆς τοῦ μαρτυρίου (‘to perform the works of the tent of testimony’) and renders תְּנוּפָה simply as ἔναντι Κυρίου (‘before the Lord’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-08-P2",
+      "is_poetry": false,
+      "analytical": "For wholly given [lit. given, given] [are] they to me from [the] midst of [the] sons of Israel; instead-of [the] first-opener of every womb, [the] firstborn of all from [the] sons of Israel, I have taken them for myself.",
+      "literary": "For they are wholly given to me from among the people of Israel. Instead of all who open the womb, the firstborn of all the people of Israel, I have taken them for myself.",
+      "dynamic": "For they have been completely dedicated to me from among the Israelites. I have taken them for myself in place of every firstborn son—the first to open the womb—among all the Israelites.",
+      "exegetical_note": "Provides the theological warrant (vv. 16–19, echoing 3:9–13, 40–51) for the entire dedication ceremony. Emphatic reduplicated Qal passive participle נְתֻנִים נְתֻנִים (נָתַן H5414, literally ‘given, given,’ i.e., ‘wholly given / completely dedicated’; Swete LXX ἀπόδομα ἀποδεδομένοι) repeats the exact construction of 3:9 (anticipating the post-exilic Nethinim temple servants of Ezra–Nehemiah). Rare feminine construct פִּטְרַת (פֶּטֶר H6363, sole feminine instance in the OT vs. masculine פֶּטֶר in Exod 13:2; Num 3:12) stands in apposition with locked בְּכוֹר (H1060, ‘firstborn’), underscoring substitution (תַּחַת H8478, ‘instead of’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-08-P2",
+      "is_poetry": false,
+      "analytical": "For mine [is] every firstborn among [the] sons of Israel, both among humankind and among livestock; on [the] day of my striking every firstborn in [the] land of Egypt, I consecrated [set-apart] them to myself.",
+      "literary": "For all the firstborn among the people of Israel are mine, both human and animal. On the day that I struck down every firstborn in the land of Egypt, I consecrated them for myself,",
+      "dynamic": "Every firstborn among the Israelites belongs to me, both human and animal. On the day I struck down all the firstborn in the land of Egypt, I set them apart as holy for myself,",
+      "exegetical_note": "Echoes Exod 13:2 and Num 3:13 closely, grounding Yahweh’s legal claim over Israel’s firstborn in the Passover deliverance of Exod 12:29 (Hiphil infinitive construct הַכֹּתִי of נָכָה H5221, ‘my striking down’). Merism בָּאָדָם וּבַבְּהֵמָה (‘both human and animal,’ H120 + H929; Swete LXX ἀπὸ ἀνθρώπων ἕως κτήνους) encompasses all spared firstborn life, consecrated by Hiphil qatal הִקְדַּשְׁתִּי (locked קָדַשׁ H6942, ‘I consecrated / set apart as holy’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-08-P2",
+      "is_poetry": false,
+      "analytical": "and I took the Levites instead-of every firstborn among [the] sons of Israel.",
+      "literary": "and I have taken the Levites instead of all the firstborn among the people of Israel.",
+      "dynamic": "and now I have taken the Levites in place of every firstborn among the Israelites.",
+      "exegetical_note": "Concise eight-token transition (וָאֶקַּח Qal wayyiqtol 1cs of לָקַח H3947 + תַּחַת H8478 ‘instead of’; Swete LXX καὶ ἔλαβον τοὺς Λευείτας ἀντὶ παντὸς πρωτοτόκου) summarizing the national substitution enacted in 3:40–51 before specifying the Levites’ ongoing protective ministry in v. 19."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-08-P2",
+      "is_poetry": false,
+      "analytical": "And I have given the Levites [as] given-ones [gifts] to Aaron and to his sons from [the] midst of [the] sons of Israel, to serve the service [work] of [the] sons of Israel in [the] tent of meeting and to make-atonement for [the] sons of Israel, so that there shall not be among [the] sons of Israel a plague [blow] when [the] sons of Israel draw-near to the sanctuary [holy-place].”",
+      "literary": "I have given the Levites as a gift to Aaron and his sons from among the people of Israel, to carry out the service for the people of Israel in the tent of meeting and to make atonement for the people of Israel, so that no plague breaks out among the people of Israel when the people of Israel draw near to the sanctuary.”",
+      "dynamic": "I have given the Levites as a gift to Aaron and his sons from among the Israelites, to perform the work of the tent of meeting on behalf of the Israelites and to make atonement for them, so that no deadly plague will break out among the Israelites if they approach the sanctuary.”",
+      "exegetical_note": "OSHB OVERRIDE: עַל (H5921, ‘for’) prints ‘forasmuch as.’ Climactic conclusion to Yahweh’s consecration address (vv. 6–19), striking for its fivefold solemn repetition of בְּנֵי יִשְׂרָאֵל (‘the sons/people of Israel’) and cognate wordplay וָאֶתְּנָה ... נְתֻנִים (paragogic 1cs wayyiqtol + Qal passive participle of נָתַן H5414, ‘I have given ... as given-ones/gifts’). Remarkably, the verse applies locked Piel כָּפַר (H3722, ‘to make atonement / ransom-protection’) directly to the Levites’ ministry: by standing as a consecrated liturgical buffer around locked הַקֹּדֶשׁ (H6944, ‘the sanctuary / holy place’), the Levites absorb the peril of encroaching upon consuming holiness and prevent a deadly נֶגֶף (H5063, ‘plague / lethal blow,’ cf. 1:53; 17:11; Exod 30:12). SWETE LXX OMISSION: Swete LXX renders the final clause as καὶ οὐκ ἔσται τοῖς υἱοῖς Ἰσραὴλ προσεγγίζων πρὸς τὰ ἅγια (‘and there shall not be among the sons of Israel anyone approaching the holy things’), omitting נֶגֶף (‘plague’) and reading infinitive בְּגֶשֶׁת as a participle."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-08-P2",
+      "is_poetry": false,
+      "analytical": "And Moses and Aaron and all [the] congregation of [the] sons of Israel did to the Levites according to all that YHWH had commanded Moses concerning the Levites; so [the] sons of Israel did to them.",
+      "literary": "Thus Moses and Aaron and all the congregation of the people of Israel did to the Levites; just as Yahweh had commanded Moses concerning the Levites, so the people of Israel did to them.",
+      "dynamic": "So Moses, Aaron, and the entire community of Israel carried out everything Yahweh had commanded Moses regarding the Levites; that is exactly what the Israelites did for them.",
+      "exegetical_note": "OSHB OVERRIDE: כֵּן (H3651, ‘so / thus’) prints ‘forasmuch as.’ Narrative compliance summary matching Exod 40:16 and Num 1:54: singular Qal wayyiqtol וַיַּעַשׂ precedes the compound subject ‘Moses and Aaron and all the congregation [עֵדָה H5712] of the sons of Israel’ (standard Hebrew agreement with the first member of a compound subject), answered by plural Qal qatal עָשׂוּ at the close. Swete LXX slightly abbreviates עֲדַת בְּנֵי־יִשְׂרָאֵל to πᾶσα συναγωγὴ Ἰσραήλ (‘all the congregation of Israel’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-08-P2",
+      "is_poetry": false,
+      "analytical": "And the Levites purified-themselves and washed their garments, and Aaron waved [presented] them [as] a wave-offering before YHWH, and Aaron made-atonement for them to cleanse them.",
+      "literary": "The Levites purified themselves and washed their clothes, and Aaron presented them as a wave offering before Yahweh; and Aaron made atonement for them to cleanse them.",
+      "dynamic": "The Levites purified themselves and washed their clothes. Then Aaron presented them before Yahweh as a special offering and made atonement for them to cleanse them.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) Hithpael wayyiqtol וַיִּתְחַטְּאוּ (חָטָא H2398) prints Qal gloss ‘miss; go wrong; sin,’ whereas in Piel and Hithpael throughout Numbers (8:21; 19:12, 13, 20; 31:19–23) it carries privative cultic force: ‘purify oneself from sin/impurity’ (Swete LXX ἡγνίσαντο); (2) עֲלֵיהֶם (עַל H5921, ‘for them’) prints ‘forasmuch as.’ Summarizes the concrete execution of vv. 7–13, showing Aaron personally officiating both the locked תְּנוּפָה (‘wave offering / special offering’) and the atoning purification sacrifices (וַיְכַפֵּר ... לְטַהֲרָם). VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23, DJD XII) resumes its second extant Numbers 8 range here (8:21–22)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-08-P2",
+      "is_poetry": false,
+      "analytical": "And afterward the Levites came-in to serve their service [work] in [the] tent of meeting before Aaron and before his sons; just as YHWH had commanded Moses concerning the Levites, so they did to them.",
+      "literary": "And afterward the Levites went in to perform their service in the tent of meeting before Aaron and his sons; just as Yahweh had commanded Moses concerning the Levites, so they did to them.",
+      "dynamic": "After that, the Levites entered the tent of meeting to carry out their duties under the supervision of Aaron and his sons. Everything was done for the Levites just as Yahweh had commanded Moses.",
+      "exegetical_note": "THREE OSHB OVERRIDES: Both occurrences of כֵּן (H3651, ‘afterward’ and ‘so’) and עַל (H5921, ‘concerning’) print ‘forasmuch as.’ Fulfills v. 15 verbatim, inaugurating the Levites’ official ministry (לַעֲבֹד אֶת־עֲבֹדָתָם; Swete LXX λειτουργεῖν τὴν λειτουργίαν αὐτῶν ‘to perform their liturgical ministry’) inside the sanctuary complex under the oversight of Aaron and his priestly sons (לִפְנֵי אַהֲרֹן וְלִפְנֵי בָנָיו). 4QLev-Numᵃ (4Q23) concludes its extant Numbers 8 coverage here (lacunose across 8:23–26)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NUM-08-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Yahweh spoke to Moses, saying:",
+      "dynamic": "Yahweh spoke again to Moses and said:",
+      "exegetical_note": "Third and final WLC paragraph start in Numbers 8, introducing the statutory age regulations for Levitical active duty and retirement (vv. 23–26). Standard five-token speech formula (Swete LXX Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "NUM-08-P3",
+      "is_poetry": false,
+      "analytical": "“This [is] what [applies] to the Levites: from a son of twenty-five years and upward, he shall come-in to serve a tour-of-duty [military-service] in [the] service [work] of [the] tent of meeting.",
+      "literary": "“This is what applies to the Levites: from twenty-five years old and upward, a man shall come in to serve his tour of duty in the work of the tent of meeting;",
+      "dynamic": "“This rule applies to the Levites: men twenty-five years old and older are to enter active duty in the work of the tent of meeting.",
+      "exegetical_note": "KEY AGE-RANGE CRUX (25–50 vs. 30–50 IN NUM 4): MT here sets entry into general Levitical sanctuary duty at age twenty-five (מִבֶּן חָמֵשׁ וְעֶשְׂרִים שָׁנָה וָמַעְלָה), whereas MT Num 4:3, 23, 30, 35, 39, 43, 47 specifies thirty to fifty for heavy sanctuary transport duties. Swete LXX harmonizes all seven occurrences in ch. 4 downward to twenty-five (matching ἀπὸ πέντε καὶ εἰκοσαετοῦς καὶ ἐπάνω here; also pluralizing MT’s distributive 3ms יָבוֹא to εἰσελεύσονται). Classical Jewish and historical exegesis (e.g., b. Hullin 24a) reconciles MT’s two thresholds by viewing age 25 as the start of a five-year training apprenticeship at the Tent of Meeting and age 30 as qualification for full heavy-transport duty (later lowered to age 20 under David when the stationary Jerusalem temple ended wilderness carrying, 1 Chr 23:24–27). Cognate cultic-military phrase לִצְבֹא צָבָא (H6633 + H6635, ‘serve a tour of duty’; cf. 4:23) frames Levitical ministry as disciplined sacred service."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "NUM-08-P3",
+      "is_poetry": false,
+      "analytical": "And from a son of fifty years he shall turn-back [retire] from [the] duty-service of the work, and he shall not serve [work] any-more.",
+      "literary": "and from fifty years old he shall retire from the duty of the service and work no more.",
+      "dynamic": "At the age of fifty, however, they must retire from their regular tour of duty and perform no more heavy labor.",
+      "exegetical_note": "Establishes mandatory retirement at age fifty from strenuous sanctuary labor: Qal yiqtol יָשׁוּב (שׁוּב H7725, literally ‘turn back / withdraw’; Swete LXX ἀποστήσεται τῆς λειτουργίας) from צְבָא הָעֲבֹדָה (‘the active tour of duty of the work,’ H6635 + H5656). This compassionate statutory cap—matching the upper limit of 50 across Num 4—protects older Levites from the heavy physical demands of dismantling, transporting, and erecting the Tabernacle while preserving their dignity in advisory guard service (v. 26)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "NUM-08-P3",
+      "is_poetry": false,
+      "analytical": "But he may minister-to [assist] his brothers in [the] tent of meeting to keep guard-duty [charge], yet work [service] he shall not perform. Thus you shall do for the Levites concerning their guard-duties [charges].”",
+      "literary": "He may assist his brothers in the tent of meeting to keep guard duty, but he shall perform no service. Thus you shall do with the Levites regarding their duties.”",
+      "dynamic": "They may still assist their fellow Levites at the tent of meeting in keeping guard duty, but they must not perform the heavy work. This is how you are to assign the Levites to their responsibilities.”",
+      "exegetical_note": "Draws a precise lexical distinction between two Levitical roles: retired Levites over fifty may still ‘assist / minister to’ (Piel weqatal וְשֵׁרֵת, שָׁרַת H8334) their younger brothers in ‘keeping guard duty’ (locked לִשְׁמֹר מִשְׁמֶרֶת, H8104 + H4931—supervising access, security, and mentoring), while being exempted from heavy physical ‘work / service’ (וַעֲבֹדָה לֹא יַעֲבֹד, H5656 + H5647). SWETE LXX VARIANT: Swete LXX misreads MT’s direct-object phrase אֶת־אֶחָיו (‘assist his brothers’) as a nominative singular subject, rendering καὶ λειτουργήσει ὁ ἀδελφὸς αὐτοῦ (‘and his brother shall minister’)."
+    }
+  ]
+}

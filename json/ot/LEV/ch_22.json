@@ -1,0 +1,332 @@
+{
+  "book_code": "LEV",
+  "book_name": "Leviticus",
+  "chapter": 22,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "LEV-22-P1",
+      "title": "Ritual Purity Required for Priests Eating Sacred Offerings",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "LEV-22-P2",
+      "title": "Household Boundaries and Restitution for Sacred Food",
+      "start_verse": 10,
+      "end_verse": 16
+    },
+    {
+      "id": "LEV-22-P3",
+      "title": "Unblemished Animals Required for Vows and Freewill Offerings",
+      "start_verse": 17,
+      "end_verse": 25
+    },
+    {
+      "id": "LEV-22-P4",
+      "title": "Newborns, Parent-Offspring, Thanksgiving Timing, and Sanctifying Yahweh’s Name",
+      "start_verse": 26,
+      "end_verse": 33
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LEV-22-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "WLC opens a major paragraph break inaugurating Leviticus 22, which extends the priestly holiness statutes of ch. 21 from the priests’ persons and marriages to the sacred food they eat (vv. 1–16) and the unblemished sacrificial animals presented at Yahweh’s altar (vv. 17–33). DIVINE-NAME & CHAPTER AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 21× across Leviticus 22 (vv. 1, 2, 3 [2×], 8, 9, 15, 16, 17, 18, 21, 22 [2×], 24, 26, 27, 29, 30, 31, 32, 33), including 9× in the Holiness Code signature refrain אֲנִי יְהוָה (‘I am Yahweh’ / ‘I am Yahweh who makes them/you holy’); H430 (אֱלֹהִים, ‘God’) occurs 2× (vv. 25, 33); Ketiv/Qere pairs occur 0×; Pentateuchal Qere Perpetuum הִוא occurs 2× (vv. 3, 12); two OSHB H4480 Sp1cp morphological mis-tags occur at 22:4#23 and 22:30#6 (both strictly 3ms מִמֶּנּוּ); all 33 verses are prose (0 poetic verses); and Swete LXX aligns 1:1 across all 33 verses. VERIFIED QUMRAN DSS BOUNDS FOR LEVITICUS 22: 4QLevᵇ (4Q24, DJD XII) is fragmentary across 22:2–6, 8–33; 1QpaleoLev-Num (1Q3, DJD I) is strictly extant at 22:2–6; 4QLevᵉ (4Q26a, DJD XII) is strictly extant at 22:4–6, 11–17; and 11QpaleoLevᵃ (11Q1, Paleo-Hebrew) is strictly extant only at 22:21–27. Zero extant Qumran fragments survive at 22:1 or 22:7. First of 21× H3068 tokens in ch. 22."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LEV-22-P1",
+      "is_poetry": false,
+      "analytical": "“Speak to Aaron and to his sons, that they separate-themselves [keep-aloof] from [the] holy-things of [the] sons of Israel—which they set-apart [consecrate] to me—and not profane [the] name of my holiness; I [am] YHWH.",
+      "literary": "“Speak to Aaron and to his sons, that they keep themselves separate from the holy things of the people of Israel, which they dedicate to me, so that they do not profane my holy name. I am Yahweh.",
+      "dynamic": "“Tell Aaron and his sons to keep themselves reverently separate from the sacred offerings that the Israelites dedicate to me, so that they do not profane my holy name. I am Yahweh.",
+      "exegetical_note": "Opens Yahweh’s direct speech to Moses (vv. 2–16) with Niphal yiqtol וְיִנָּזְרוּ (נָזַר H5144, ‘separate themselves / keep reverently aloof’—the same root as Nazirite consecration, here denoting scrupulous abstention from eating sacred portions while ritually unclean; Swete LXX προσεχέτωσαν ‘let them take heed / keep away from’). Hebrew syntax displays hyperbaton: the relative clause אֲשֶׁר הֵם מַקְדִּשִׁים לִי (‘which they [the Israelites] dedicate to me,’ Hiphil participle of locked קָדַשׁ H6942) stands after וְלֹא יְחַלְּלוּ אֶת־שֵׁם קָדְשִׁי (‘and not profane my holy name,’ locked חָלַל III H2490 ‘profane / desecrate’; Swete LXX οὐ βεβηλώσουσιν), though semantically it modifies מִקָּדְשֵׁי בְנֵי־יִשְׂרָאֵל (‘from the holy offerings of the Israelites’). Second of 21× H3068 tokens and first of 9× אֲנִי יְהוָה refrains in ch. 22. DSS WITNESSES: 4Q24 (4QLevᵇ) and 1Q3 (1QpaleoLev-Num) are extant here."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LEV-22-P1",
+      "is_poetry": false,
+      "analytical": "Say to them, ‘Throughout your generations, any man from all your offspring who draws-near to the holy-things that [the] sons of Israel set-apart [consecrate] to YHWH, while his uncleanness [is] upon him—that living-being [person] shall be cut-off from before my face; I [am] YHWH.",
+      "literary": "Say to them, ‘Throughout your generations, if any man among all your offspring approaches the holy things that the people of Israel dedicate to Yahweh while he has an uncleanness on him, that person shall be cut off from my presence. I am Yahweh.",
+      "dynamic": "Tell them, ‘For all generations to come, if any of your descendants approaches the sacred offerings that the Israelites dedicate to Yahweh while he is ceremonially unclean, that person must be cut off from my presence. I am Yahweh.",
+      "exegetical_note": "OSHB OVERRIDE & QERE PERPETUUM: Token 18 עָלָיו (עַל H5921, ‘upon him’) prints erroneous gloss ‘forasmuch as’; token 21 הַהִוא is the standard Pentateuchal Qere Perpetuum (written הוא, pointed הִוא, feminine singular agreeing with הַנֶּפֶשׁ ‘that person’). Opens the nested direct address Moses is to deliver to the priests (vv. 3–16). Circumstantial clause וְטֻמְאָתוֹ עָלָיו (‘while his uncleanness is upon him,’ טֻמְאָה H2932) triggers the priestly karet excision penalty (Niphal weqatal וְנִכְרְתָה, locked כָּרַת H3772) uniquely phrased מִלְּפָנַי (‘from before my face / from my presence’; Swete LXX ἀπ᾽ ἐμοῦ ‘from me’), denoting permanent exclusion from priestly ministry before Yahweh or divine execution. SWETE LXX PLUS: Swete LXX expands final אֲנִי יְהוָה to ἐγὼ Κύριος ὁ θεὸς ὑμῶν (‘I am the Lord your God’). Double H3068 verse (third and fourth of 21×) and second of 9× אֲנִי יְהוָה refrains. DSS WITNESSES: 4Q24 (4QLevᵇ) and 1Q3 (1QpaleoLev-Num) are extant here."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LEV-22-P1",
+      "is_poetry": false,
+      "analytical": "Any man [man by man] from [the] offspring of Aaron who [is] afflicted-with-skin-disease or having-a-discharge shall not eat of the holy-things until he is clean; and the one who touches anyone made-unclean by a corpse [dead-body], or a man from whom an emission [lying] of seed goes-out,",
+      "literary": "No man of the offspring of Aaron who has a skin disease or a discharge may eat of the holy things until he is clean. Whoever touches anything made unclean by a dead body, or a man who has an emission of semen,",
+      "dynamic": "No descendant of Aaron who has an infectious skin disease or a bodily discharge may eat any of the sacred offerings until he is ceremonially clean. The same applies to anyone who touches something defiled by a corpse, or any man who has an emission of semen,",
+      "exegetical_note": "CRITICAL OSHB MORPHOLOGICAL MIS-TAG & GLOSS OVERRIDES: Token 23 מִמֶּנּוּ (H4480 מִן + 3ms suffix ‘from him,’ matching Swete LXX ἐξ αὐτοῦ and the exact parallel in Lev 15:16) is erroneously tagged ‘Prep + Suff-Pron-1cp’ (‘from us’) in OSHB—because 3ms and 1cp share identical consonantal/pointed form מִמֶּנּוּ—and MUST be translated 3ms ‘from him’ (compare 22:30#6 and 27:9#11); additionally, both tokens of אוֹ (#7, #19, H176 ‘or’) print erroneous gloss ‘desire.’ Summarizes the major purity categories from Lev 13–15 and Num 19: Qal passive participle צָרוּעַ (צָרַע H6879, ‘afflicted with a skin disease,’ consistent with Lev 13–14), Qal active participle זָב (זוּב H2100, ‘having a bodily discharge,’ Lev 15:2–15), טְמֵא־נֶפֶשׁ (‘made unclean by a corpse,’ where נֶפֶשׁ H5315 denotes a dead body as in 19:28; 21:1, 11), and שִׁכְבַת־זָרַע (‘emission of semen,’ Lev 15:16). SWETE LXX PLUS: Swete LXX adds τοῦ ἱερέως (‘the priest’) after Ἀαρών. TRIPLE DSS WITNESS: 4Q24 (4QLevᵇ), 1Q3 (1QpaleoLev-Num), and 4Q26a (4QLevᵉ) are all extant here."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LEV-22-P1",
+      "is_poetry": false,
+      "analytical": "or a man who touches any swarming-thing by which he becomes-unclean, or a human by whom he becomes-unclean, with-respect-to any of his uncleanness—",
+      "literary": "or a man who touches any swarming creature by which he may become unclean, or a person from whom he may contract any kind of uncleanness—",
+      "dynamic": "or anyone who touches a swarming creature that makes him unclean, or touches any person who makes him unclean, whatever the uncleanness may be—",
+      "exegetical_note": "TWO OSHB OVERRIDES: Both tokens of אוֹ (#1, #10, H176 ‘or’) print erroneous gloss ‘desire.’ Continues the casuistic list from v. 4b (completed in v. 6), covering carcasses of unclean swarming creatures (שֶׁרֶץ H8318, cf. Lev 11:29–31; Swete LXX explicitly inserts ἀκαθάρτου ‘unclean’ before ἑρπετοῦ) and physical contact with any impure human (אָדָם H120) regardless of the source of that person’s defilement (לְכֹל טֻמְאָתוֹ, e.g., childbirth, skin disease, or bodily discharge). Notice Hebrew Qal yiqtol יִטְמָא־לוֹ (‘becomes unclean by it/him,’ with dative-instrumental preposition לְ), whereas Swete LXX converts the creature and person into active causative subjects (ὃ μιανεῖ αὐτόν ‘which will defile him’). TRIPLE DSS WITNESS: 4Q24 (4QLevᵇ), 1Q3 (1QpaleoLev-Num), and 4Q26a (4QLevᵉ) are all extant here."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LEV-22-P1",
+      "is_poetry": false,
+      "analytical": "a living-being [person] who touches it [such a one] shall be unclean until the evening, and he shall not eat from the holy-things unless he has bathed his flesh in the water.",
+      "literary": "the person who touches any such thing shall be unclean until the evening and shall not eat of the holy things unless he has bathed his body in water.",
+      "dynamic": "anyone who touches any of these will be ceremonially unclean until evening and must not eat any of the sacred offerings unless he has bathed his body in water.",
+      "exegetical_note": "Supplies the main apodosis to vv. 4b–5: masculine singular suffix בּוֹ (‘it / such a one’) gathers up the entire preceding series of defiling contacts (Swete LXX renders plural αὐτῶν ‘them’). Shifts naturally from feminine noun נֶפֶשׁ (‘person,’ with 3fs verbs תִּגַּע and וְטָמְאָה) to masculine singular priest subject (יֹאכַל ... רָחַץ בְּשָׂרוֹ). Compound conditional כִּי אִם (‘unless / except if’) followed by Qal qatal רָחַץ (H7364, ‘has bathed’) establishes full ritual immersion of the body (בְּשָׂרוֹ, locked בָּשָׂר H1320; Swete LXX τὸ σῶμα αὐτοῦ) as the prerequisite to sunset restoration (v. 7). TRIPLE DSS WITNESS: 4Q24 (4QLevᵇ), 1Q3 (1QpaleoLev-Num), and 4Q26a (4QLevᵉ) all reach the end of their shared overlap here."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LEV-22-P1",
+      "is_poetry": false,
+      "analytical": "And when the sun has gone-down, then he shall be clean; and afterward he may eat from the holy-things, for his bread [food] [is] it.",
+      "literary": "When the sun has set, he shall be clean, and afterward he may eat of the holy things, because they are his food.",
+      "dynamic": "When the sun sets, he will be clean, and after that he may eat from the sacred offerings, because they are his food.",
+      "exegetical_note": "Dual temporal weqatal idiom וּבָא הַשֶּׁמֶשׁ וְטָהֵר (‘and the sun goes down [sets] and he shall be clean,’ בּוֹא H935 + טָהֵר H2891; Swete LXX καὶ δύῃ ὁ ἥλιος, καὶ καθαρὸς ἔσται) confirms that minor ritual impurity ends only after BOTH bathing (v. 6) and sunset (the close of the liturgical day). Concluding motive clause כִּי לַחְמוֹ הוּא (‘for it is his bread/food,’ לֶחֶם H3899) underscores the practical grace of the purity system: because Levitical priests received no tribal land inheritance (Num 18:20), their family sustenance depended directly on eating the sacred portions. (Zero extant Qumran fragments survive at 22:7; 4Q24 resumes at 22:8.)"
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LEV-22-P1",
+      "is_poetry": false,
+      "analytical": "A carcass [of what dies naturally] or a torn-animal he shall not eat, so as to defile-himself by it; I [am] YHWH.",
+      "literary": "He shall not eat what dies naturally or is torn by wild beasts, and make himself unclean by it. I am Yahweh.",
+      "dynamic": "He must not eat anything that dies naturally or is torn by wild animals, making himself unclean by it. I am Yahweh.",
+      "exegetical_note": "Pairs נְבֵלָה (H5038, ‘carcass of an animal that died of itself,’ Swete LXX θνησιμαῖον) and טְרֵפָה (H2966, ‘animal torn by wild beasts,’ Swete LXX θηριάλωτον) in a strict absolute prohibition for priests (cf. Ezek 44:31)—sharper than Lev 17:15, which outlines purification procedures for laypeople who eat such meat. Final Qal infinitive construct לְטָמְאָה־בָהּ (‘so as to become unclean by it,’ with 3fs suffix בָהּ treating the pair as a single collective unit; Swete LXX plural ἐν αὐτοῖς) explains why priests cannot risk preventable defilement. Fifth of 21× H3068 tokens and third of 9× אֲנִי יְהוָה refrains. DSS WITNESS: 4Q24 (4QLevᵇ) resumes here (22:8–33)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LEV-22-P1",
+      "is_poetry": false,
+      "analytical": "And they shall keep my charge, and not bear sin upon [because of] it and die in [by] it when they profane it; I [am] YHWH who sets-them-apart [makes-them-holy].",
+      "literary": "They shall keep my charge, so that they do not incur sin on account of it and die for profaning it. I am Yahweh who sanctifies them.",
+      "dynamic": "The priests must keep my requirements so that they do not incur guilt and die for profaning the sacred offerings. I am Yahweh, who makes them holy.",
+      "exegetical_note": "OSHB OVERRIDE: Token 6 עָלָיו (עַל H5921, ‘because of it / on account of it’) prints erroneous gloss ‘forasmuch as.’ Closes the first pericope (vv. 1–9) with solemn cognate wording וְשָׁמְרוּ אֶת־מִשְׁמַרְתִּי (‘and they shall keep my charge/obligation,’ locked שָׁמַר H8104 + מִשְׁמֶרֶת H4931; Swete LXX φυλάξονται τὰ φυλάγματά μου). The three 3ms suffixes (עָלָיו, בוֹ, יְחַלְּלֻהוּ—using locked חָלַל III H2490 ‘profane’) refer collectively to the sacred offering or Yahweh’s holy charge (Swete LXX renders plural αὐτά in the first and third clauses, and adds ὁ θεός inside the closing self-identification formula). Bearing sin (נָשָׂא חֵטְא, H5375 + H2399) carries mortal peril (וּמֵתוּ בוֹ, recalling Nadab and Abihu in Lev 10:1–2). Sixth of 21× H3068 tokens and fourth of 9× אֲנִי יְהוָה refrains (with Piel participle מְקַדְּשָׁם ‘who makes them holy,’ locked קָדַשׁ H6942). DSS WITNESS: 4Q24 (4QLevᵇ)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LEV-22-P2",
+      "is_poetry": false,
+      "analytical": "And no unauthorized-person [outsider] shall eat a holy-thing; a temporary-resident of a priest or a hired-worker shall not eat a holy-thing.",
+      "literary": "No layperson shall eat of a holy thing; neither a temporary resident of a priest nor a hired worker shall eat of a holy thing.",
+      "dynamic": "No one outside a priest’s household may eat any sacred offering—neither a temporary resident living with a priest nor a hired worker may eat it.",
+      "exegetical_note": "Shifts from priestly purity (vv. 1–9) to household boundaries governing who may eat the lesser sacred portions (‘holy things,’ קֹדֶשׁ H6944, as distinct from ‘most holy’ portions reserved strictly for male priests inside the sanctuary courtyard, Num 18:9–13). Crucial lexical nuance: זָר (H2114, ‘stranger / outsider / unauthorized person’) here denotes ANY non-priest—including lay Israelites outside the Aaronic line—not merely a foreigner (though Swete LXX renders ἀλλογενής ‘foreigner’). Both temporary household guests/boarders (תּוֹשָׁב H8453; Swete LXX πάροικος) and wage-earning day-laborers (שָׂכִיר H7916; Swete LXX μισθωτός) are excluded because they do not legally belong to the priest’s family unit. DSS WITNESS: 4Q24 (4QLevᵇ)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LEV-22-P2",
+      "is_poetry": false,
+      "analytical": "But a priest, if he buys a living-being [person], a purchase of his silver, he may eat of it; and one-born in his house—they may eat of his bread [food].",
+      "literary": "But if a priest buys a person with his money, that person may eat of it; and those born in his household may eat of his food.",
+      "dynamic": "However, if a priest purchases a slave with his own money, that slave may eat it, and those born in his household may also share his food.",
+      "exegetical_note": "OSHB OVERRIDE: Token 11 בֵּיתוֹ (בַּיִת H1004, ‘his house / household’) prints erroneous gloss ‘between.’ Contrasts directly with v. 10: permanent dependents incorporated into the priestly household—whether purchased with silver (cognate יִקְנֶה ... קִנְיַן כַּסְפּוֹ, קָנָה H7069 + קִנְיָן H7075 + כֶּסֶף H3701) or born within the estate (יְלִיד בֵּיתוֹ, יָלִיד H3211, matching the exact twin covenant-household categories of Gen 17:12–13 and Exod 12:44)—participate in the priest’s table and eat his sacred food (בּוֹ ‘of it’ and בְלַחְמוֹ ‘of his food’; Swete LXX renders both as ἐκ τῶν ἄρτων αὐτοῦ). Notice collective singular יְלִיד בֵּיתוֹ followed by resumptive plural pronoun הֵם and plural verb יֹאכְלוּ (‘they may eat’). DOUBLE DSS WITNESS: Both 4Q24 (4QLevᵇ) and 4Q26a (4QLevᵉ, extant 22:11–17) attest vv. 11–17."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LEV-22-P2",
+      "is_poetry": false,
+      "analytical": "And a daughter of a priest, if she becomes [married] to an unauthorized [lay] man, she shall not eat of [the] contribution [sacred-offering] of the holy-things.",
+      "literary": "If a priest’s daughter marries a layperson, she shall not eat of the contribution of the holy things.",
+      "dynamic": "If a priest’s daughter marries a man outside the priesthood, she may no longer eat any of the sacred contributions.",
+      "exegetical_note": "PENTATEUCHAL QERE PERPETUUM: Token 7 הִוא (written הוא, pointed הִוא, 3fs) marks the priest’s daughter. Classic Hebrew marriage idiom תִהְיֶה לְאִישׁ זָר (‘becomes [wife] to a lay man,’ i.e., marries outside the Aaronic priestly line; Swete LXX adds ἀνθρώπου before ἱερέως and renders זָר as ἀλλογενεῖ) transfers her household affiliation to her husband’s family. Contains the SOLE occurrence in Lev 16–27 of locked תְּרוּמָה (H8641, OAV ‘contribution [sacred-offering],’ OLV ‘contribution,’ ODV ‘sacred contributions’; Swete LXX τῶν ἀπαρχῶν ‘the firstfruits’), denoting the priestly portions lifted off from Israel’s sacrifices and produce (cf. Exod 29:27; Lev 7:14, 32; Num 18:8–19). DOUBLE DSS WITNESS: 4Q24 (4QLevᵇ) and 4Q26a (4QLevᵉ)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LEV-22-P2",
+      "is_poetry": false,
+      "analytical": "But a daughter of a priest, if she becomes a widow or divorced, and offspring [seed] there is not to her, and she returns to [the] house of her father as in her youth, from [the] bread [food] of her father she may eat; yet no unauthorized-person [outsider] shall eat of it.",
+      "literary": "But if a priest’s daughter is widowed or divorced and has no offspring, and she returns to her father’s house as in her youth, she may eat of her father’s food; yet no layperson shall eat of it.",
+      "dynamic": "But if a priest’s daughter is widowed or divorced, has no children, and returns to live in her father’s household as in her youth, she may eat her father’s food again. Still, no outsider may eat any of it.",
+      "exegetical_note": "OSHB OVERRIDE: Token 12 בֵּית (בַּיִת H1004, ‘house / household’) prints erroneous gloss ‘between.’ Provides a compassionate social safety net for a vulnerable priest’s daughter: if she becomes widowed (אַלְמָנָה H490) or divorced (Qal passive participle גְּרוּשָׁה, גָּרַשׁ H1644—conjunction וְ functions disjunctively as ‘or’; note Swete LXX omits ‘or’ and reads χήρα ἐκβεβλημένη ‘a divorced widow’!) and has no children (וְזֶרַע אֵין לָהּ, locked זֶרַע H2233) to tie her legally to her late or former husband’s household, returning to her father’s home restores her former right (כִּנְעוּרֶיהָ ‘as in her youth,’ H5271) to eat the priestly food—while reiterating the strict boundary against any layperson (כָל־זָר). DOUBLE DSS WITNESS: 4Q24 (4QLevᵇ) and 4Q26a (4QLevᵉ)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LEV-22-P2",
+      "is_poetry": false,
+      "analytical": "And a man, if he eats a holy-thing in inadvertence, then he shall add its fifth upon it, and he shall give to the priest the holy-thing.",
+      "literary": "And if anyone eats a holy thing unintentionally, he shall add one-fifth to its value and give the holy thing to the priest.",
+      "dynamic": "If anyone eats a sacred offering by mistake, he must repay the priest for the sacred offering and add one-fifth to its value.",
+      "exegetical_note": "WLC opens a minor paragraph break (petuchah/setumah) for the concluding restitution and warning clauses (vv. 14–16). OSHB OVERRIDE: Token 8 עָלָיו (עַל H5921, ‘to it / upon it’) prints erroneous gloss ‘forasmuch as.’ Directly echoes the reparation-offering principle of Lev 5:15–16: inadvertent misappropriation (בִּשְׁגָגָה, שְׁגָגָה H7684; Swete LXX κατὰ ἄγνοιαν ‘in ignorance’) of sacred food requires full replacement of the consecrated item (אֶת־הַקֹּדֶשׁ) plus a twenty-percent surcharge (חֲמִשִׁיתוֹ ‘its fifth,’ H2549, matching Lev 5:16; 6:5 [MT 5:24]; 27:13–31). DOUBLE DSS WITNESS: 4Q24 (4QLevᵇ) and 4Q26a (4QLevᵉ)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LEV-22-P2",
+      "is_poetry": false,
+      "analytical": "And they shall not profane [the] holy-things of [the] sons of Israel—that which they lift-up [contribute] to YHWH—",
+      "literary": "The priests shall not profane the holy things of the people of Israel, which they offer as a contribution to Yahweh,",
+      "dynamic": "The priests must not profane the sacred offerings that the Israelites present as a contribution to Yahweh,",
+      "exegetical_note": "Unites locked חָלַל III (H2490, Piel יְחַלְּלוּ ‘profane’; Swete LXX βεβηλώσουσιν) with Hiphil יָרִימוּ (רוּם H7311, ‘lift up / set apart as a contribution,’ verbal cognate of תְּרוּמָה in v. 12; Swete LXX ἀφαιροῦσιν). The 3mp subject of לֹא יְחַלְּלוּ refers to the priests, who bear stewardship responsibility for guarding the sanctity of the offerings contributed by the Israelites (בְּנֵי יִשְׂרָאֵל, subject of יָרִימוּ) against unauthorized consumption. Seventh of 21× H3068 tokens in ch. 22. DOUBLE DSS WITNESS: 4Q24 (4QLevᵇ) and 4Q26a (4QLevᵉ)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LEV-22-P2",
+      "is_poetry": false,
+      "analytical": "and [so] cause them to bear iniquity of guilt in their eating their holy-things; for I [am] YHWH who sets-them-apart [makes-them-holy].’”",
+      "literary": "and so cause them to bear iniquity bringing guilt by eating their holy things; for I am Yahweh who sanctifies them.’”",
+      "dynamic": "causing them to incur guilt and punishment by eating their sacred offerings unlawfully; for I am Yahweh, who makes them holy.’”",
+      "exegetical_note": "NOTABLE SYNTAX & SWETE LXX DIVERGENCE: Causative Hiphil weqatal וְהִשִּׂיאוּ (נָשָׂא H5375, ‘and so cause [them] to bear’) with direct object אוֹתָם (‘them’) admits two classic parses: (1) the priests, by careless laxity, would cause the lay Israelites to incur ‘iniquity of guilt’ (עֲוֺן אַשְׁמָה, H5771 + H819) when eating consecrated offerings unlawfully; OR (2) reflexive—the Israelites (or offending priests) would bring guilt upon themselves, the reading explicitly chosen by Swete LXX (ἐπάξουσιν ἐφ᾽ ἑαυτοὺς ἀνομίαν πλημμελίας ‘they shall bring upon themselves lawlessness of trespass’). Closes both the inner address to the priests (opened in v. 3) and Yahweh’s first speech block (opened in v. 2) with the solemn covenantal seal כִּי אֲנִי יְהוָה מְקַדְּשָׁם (eighth of 21× H3068 tokens and fifth of 9× אֲנִי יְהוָה refrains). DOUBLE DSS WITNESS: 4Q24 (4QLevᵇ) and 4Q26a (4QLevᵉ)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LEV-22-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "WLC opens a major paragraph break introducing Yahweh’s second speech block in ch. 22 (vv. 17–25), transitioning from priestly consumption of sacred portions to the physical perfection required of every sacrificial animal brought by Israelites, resident aliens, or foreigners—forming a deliberate structural mirror to the priestly physical-defect regulations in Lev 21:16–24. Ninth of 21× H3068 tokens in ch. 22. DOUBLE DSS WITNESS: 4Q24 (4QLevᵇ) and 4Q26a (4QLevᵉ, reaching its final extant verse in Lev 22 here)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LEV-22-P3",
+      "is_poetry": false,
+      "analytical": "“Speak to Aaron and to his sons and to all [the] sons of Israel, and you shall say to them, ‘Any man [man by man] from [the] house of Israel or from the sojourner [resident-alien] in Israel who brings-near his offering for any of their vows or for any of their freewill-offerings that they bring-near to YHWH for a burnt-offering—",
+      "literary": "“Speak to Aaron and to his sons and to all the people of Israel and say to them, ‘When any man of the house of Israel or of the resident aliens in Israel presents his offering, whether for any of their vows or for any of their freewill offerings that they present to Yahweh as a burnt offering,",
+      "dynamic": "“Speak to Aaron, his sons, and all the Israelites, and tell them, ‘When anyone from the house of Israel or any resident alien living in Israel presents an offering to Yahweh as a burnt offering—whether to fulfill a vow or as a freewill offering—",
+      "exegetical_note": "OSHB OVERRIDE: Token 14 מִבֵּית (בַּיִת H1004, ‘from the house of’) prints erroneous gloss ‘between.’ Unlike v. 2 (addressed only to Aaron and his sons), this command encompasses ALL Israel AND resident aliens (locked גֵּר H1616; Swete LXX expands to ‘the sons of the proselytes who attach themselves to them in Israel’ and renders כָּל־בְּנֵי יִשְׂרָאֵל as πάσῃ συναγωγῇ Ἰσραήλ ‘all the congregation of Israel’). Covers both obligatory vows (נֶדֶר H5088) and spontaneous freewill offerings (נְדָבָה H5071) presented as locked burnt offerings (עֹלָה H5930; קָרְבָּן H7133). SWETE LXX VARIANT: Swete LXX renders לַיהוָה as τῷ θεῷ (‘to God’). Tenth of 21× H3068 tokens in ch. 22. DSS WITNESS: 4Q24 (4QLevᵇ)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LEV-22-P3",
+      "is_poetry": false,
+      "analytical": "for your acceptance, an unblemished [complete] male from the cattle, from the sheep, or from the goats [it shall be].",
+      "literary": "to be accepted on your behalf, it shall be an unblemished male from the cattle, from the sheep, or from the goats.",
+      "dynamic": "to be accepted on your behalf, you must offer a male without defect from the cattle, the sheep, or the goats.",
+      "exegetical_note": "Compact 6-token verbless apodosis to v. 18 establishing the baseline standard for burnt offerings (cf. Lev 1:3, 10): לִרְצֹנְכֶם (‘for your acceptance / to be accepted on your behalf,’ רָצוֹן H7522; Swete LXX δεκτὰ ὑμῖν), it must be locked תָּמִים (H8549, ‘unblemished / without defect’; Swete LXX ἄμωμα) and male (זָכָר H2145) across all three clean herd/flock species—cattle (בָּקָר H1241), sheep (using the metathesized variant כֶּשֶׂב H3775 for כֶּבֶשׂ, also in v. 27), or goats (עֵז H5795). DSS WITNESS: 4Q24 (4QLevᵇ)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LEV-22-P3",
+      "is_poetry": false,
+      "analytical": "Anything in which [there is] a defect [blemish] you shall not bring-near, for not for acceptance shall it be for you.",
+      "literary": "You shall not present anything that has a defect, for it will not be acceptable on your behalf.",
+      "dynamic": "Do not present any animal that has a defect, because it will not be accepted on your behalf.",
+      "exegetical_note": "States the categorical principle behind the defect catalogue that follows (vv. 22–24): any animal bearing locked מוּם (H3971, ‘defect / blemish’; Swete LXX μῶμον) fails to achieve לְרָצוֹן (‘acceptance / divine favor,’ H7522)—a standard later invoked by Malachi to rebuke contemptuous worship (Mal 1:8, 13–14) and echoed in New Testament Christology (1 Pet 1:19). Swete LXX shifts 2mp תַקְרִיבוּ to 3mp προσάξουσιν and adds Κυρίῳ (‘to the Lord’). DSS WITNESS: 4Q24 (4QLevᵇ)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LEV-22-P3",
+      "is_poetry": false,
+      "analytical": "And a man, when he brings-near a sacrifice of peace-offerings to YHWH to fulfill [make-special] a vow or for a freewill-offering, from the herd [cattle] or from the flock, unblemished [complete] it shall be for acceptance; no defect [blemish] at all shall be in it.",
+      "literary": "And when anyone presents a sacrifice of peace offerings to Yahweh to fulfill a special vow or as a freewill offering, from the herd or from the flock, it must be unblemished to be accepted; there shall be no defect in it.",
+      "dynamic": "When anyone presents a fellowship offering to Yahweh from the herd or the flock, either to fulfill a special vow or as a freewill offering, it must be without defect in order to be accepted; it must have no blemish of any kind.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Both tokens of אוֹ (#9, #12, H176 ‘or’) print erroneous gloss ‘desire.’ Extends the unblemished standard (locked תָּמִים H8549; מוּם H3971) from burnt offerings (v. 18) to locked זֶבַח־שְׁלָמִים (OAV ‘sacrifice of peace-offerings,’ OLV ‘sacrifice of peace offerings,’ ODV ‘fellowship offering,’ H2077 + H8002; Swete LXX θυσίαν σωτηρίου), where females as well as males were permitted (Lev 3:1, 6), hence זָכָר (‘male’) is omitted here. Technical Piel infinitive idiom לְפַלֵּא־נֶדֶר (פָּלָא H6381, literally ‘make extraordinary/distinct a vow’ = ‘fulfill a special vow,’ cf. Num 15:3, 8; Lev 27:2). SWETE LXX PLUS: Swete LXX adds ἢ ἐν ταῖς ἑορταῖς ὑμῶν (‘or at your festivals’) after κατὰ αἵρεσιν. Eleventh of 21× H3068 tokens in ch. 22. DOUBLE DSS WITNESS: 11QpaleoLevᵃ (11Q1, Paleo-Hebrew) begins its sole extant band in Lev 22 here (22:21–27), overlapping with 4Q24 (4QLevᵇ)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LEV-22-P3",
+      "is_poetry": false,
+      "analytical": "Blind, or broken, or mutilated, or having-a-running-sore, or itching-disease, or scabs—you shall not bring-near these to YHWH, and a food-offering [gift-offering] you shall not put from them upon the altar to YHWH.",
+      "literary": "Animals that are blind or injured or maimed or have a running sore or an itching disease or scabs—you shall not present these to Yahweh or make any of them a food offering on the altar to Yahweh.",
+      "dynamic": "You must not present to Yahweh any animal that is blind, injured, or maimed, or that has a running sore, an itching disease, or scabs, nor may you place any of them on the altar as a food offering to Yahweh.",
+      "exegetical_note": "SEVEN OSHB OVERRIDES & CHARTER LOCK: All five tokens of אוֹ (#2, #4, #6, #8, #10, H176 ‘or’) print ‘desire’; token 20 עַל (H5921, ‘upon / on’) prints ‘forasmuch as’; and token 16 אִשֶּׁה (H801, glossed ‘an offering made by fire’) follows the CHARTER LOCK ‘food offering’ (OAV ‘food-offering [gift-offering]’). Catalogues six disqualifying animal pathologies paralleling the priestly defect list of Lev 21:18–20: (1) עַוֶּרֶת (H5788, ‘blind / blindness’), (2) שָׁבוּר (H7665, ‘broken / fractured limb’), (3) חָרוּץ (H2782 Qal passive participle, ‘cut / maimed / mutilated’; Swete LXX specifies γλωσσότμητον ‘with a cut tongue’), (4) OT hapax יַבֶּלֶת (H2990, ‘running / discharging sore / ulcer’; Swete LXX μυρμηκιῶντα ‘covered with warts’), (5) גָּרָב (H1618, ‘itching disease / mange,’ cf. 21:20), and (6) יַלֶּפֶת (H3217, ‘scabs / scaly skin eruption,’ cf. 21:20; Swete LXX λιχῆνας). Double H3068 verse (twelfth and thirteenth of 21×). DOUBLE DSS WITNESS: 11Q1 (11QpaleoLevᵃ) and 4Q24 (4QLevᵇ)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LEV-22-P3",
+      "is_poetry": false,
+      "analytical": "As for a bull [ox] or a sheep [or goat] with-a-limb-too-long or stunted, as a freewill-offering you [sg.] may make [offer] it, but for a vow it shall not be accepted.",
+      "literary": "You may present as a freewill offering an ox or a sheep that has a limb too long or too short, but for a vow it shall not be accepted.",
+      "dynamic": "You may present as a freewill offering a bull or a sheep with a limb that is too long or stunted, but it will not be accepted for a vow.",
+      "exegetical_note": "Permits a single narrow concession for minor congenital disproportion (non-pathological asymmetry): Qal passive participles שָׂרוּעַ (שָׂרַע H8311, ‘over-extended / limb too long,’ also in 21:18) and OT hapax קָלוּט (קָלַט H7038, ‘drawn in / stunted / limb too short’—Swete LXX translates the pair ὠτότμητον ἢ κολοβόκερκον ‘ear-clipped or dock-tailed’!). Such an animal may serve as a spontaneous freewill offering (נְדָבָה H5071; note Swete LXX paraphrases σφάγια ποιήσεις αὐτὰ σεαυτῷ ‘you shall slaughter them for yourself’ as domestic meat!), yet for a solemn binding vow (נֵדֶר H5088) it לֹא יֵרָצֶה (Niphal yiqtol of רָצָה I H7521, ‘shall not be accepted favorably,’ contrasting with homograph רָצָה II ‘pay off / make amends’ in Lev 26:34, 41, 43). Note שֶׂה (H7716) covers a single head of the flock (either sheep or goat). DOUBLE DSS WITNESS: 11Q1 (11QpaleoLevᵃ) and 4Q24 (4QLevᵇ)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "LEV-22-P3",
+      "is_poetry": false,
+      "analytical": "And what-is-bruised, or crushed, or torn, or cut you shall not bring-near to YHWH, and in your land you shall not do [this].",
+      "literary": "Any animal whose testicles are bruised or crushed or torn or cut you shall not present to Yahweh; you shall not do such things in your land.",
+      "dynamic": "You must not present to Yahweh any animal whose testicles are bruised, crushed, torn, or cut; you must not practice this in your land.",
+      "exegetical_note": "Lists four Qal passive participles describing ancient methods of castration or genital injury: מָעוּךְ (מָעַךְ H4600, ‘pressed / bruised’), כָּתוּת (כָּתַת H3807, ‘beaten / crushed’), נָתוּק (נָתַק H5423, ‘pulled away / torn’), and כָּרוּת (כָּרַת H3772, ‘cut off’; Swete LXX θλαδίαν καὶ ἐκτεθλιμμένον καὶ ἐκτομίαν καὶ ἀπεσπασμένον), echoing the priestly bodily-wholeness rule in Lev 21:20 (and Deut 23:1 [MT 23:2]). Concluding clause וּבְאַרְצְכֶם לֹא תַעֲשׂוּ (‘and in your land you shall not do [this]’) was understood in classical Jewish halakhah as a broad prohibition against castrating livestock anywhere in the land of Israel (though some interpreters read ‘do’ in its sacrificial sense ‘offer,’ cf. v. 23). Fourteenth of 21× H3068 tokens in ch. 22. DOUBLE DSS WITNESS: 11Q1 (11QpaleoLevᵃ) and 4Q24 (4QLevᵇ)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "LEV-22-P3",
+      "is_poetry": false,
+      "analytical": "And from [the] hand of a son of foreignness [a foreigner] you shall not bring-near [the] bread [food] of your God from any of these, for their disfigurement [is] in them, a defect [blemish] [is] in them; they shall not be accepted for you.’”",
+      "literary": "Nor shall you present as the food of your God any such animals from the hand of a foreigner, since their mutilation is in them and there is a defect in them; they shall not be accepted on your behalf.’”",
+      "dynamic": "Nor may you accept any such animals from a foreigner to present as the food of your God, because their deformity and defect are in them; they will not be accepted on your behalf.’”",
+      "exegetical_note": "OSHB OVERRIDE: Token 8 אֱלֹהֵיכֶם (H430, ‘your God,’ first of 2× H430 tokens in ch. 22) prints erroneous gloss ‘rulers; judges; divine ones; angels.’ Remarkably presupposes that foreigners (בֶּן־נֵכָר, literally ‘son of foreignness,’ H1121 + H5236; Swete LXX ἀλλογενοῦς) WERE permitted to bring unblemished offerings to Yahweh’s sanctuary (cf. 1 Kgs 8:41–43)—only defective animals from their hand are barred, lest Israel lower the standard of ‘the food of your God’ (לֶחֶם אֱלֹהֵיכֶם, echoing 21:6, 8, 17, 21–22; Swete LXX softens ‘food/bread’ to τὰ δῶρα ‘the gifts’). Features rare noun מָשְׁחָת (H4893, Torah hapax; 2× in OT: here and Isa 52:14 [construct מִשְׁחַת], from שָׁחַת ‘mar / ruin / corrupt,’ meaning ‘mutilation / disfigurement / corruption’; Swete LXX φθαρτά) paired with locked מוּם (‘defect’) and Niphal רָצָה I (לֹא יֵרָצוּ ‘shall not be accepted’). Closes both the inner address and Yahweh’s second speech block (opened in v. 18). DOUBLE DSS WITNESS: 11Q1 (11QpaleoLevᵃ) and 4Q24 (4QLevᵇ)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "LEV-22-P4",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "WLC opens the final major paragraph break of Leviticus 22 (vv. 26–33), gathering three humane and temporal sacrifice statutes (newborn seven-day rule, parent-and-offspring ban, same-day thanksgiving consumption) before cresting in the theological summit of sanctifying Yahweh’s holy name (vv. 31–33). Fifteenth of 21× H3068 tokens in ch. 22. DOUBLE DSS WITNESS: 11Q1 (11QpaleoLevᵃ) and 4Q24 (4QLevᵇ)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "LEV-22-P4",
+      "is_poetry": false,
+      "analytical": "“When an ox [bull] or a sheep or a goat is born, then it shall be seven days under [with] its mother; and from the eighth day and onward it shall be accepted for an offering of a food-offering to YHWH.",
+      "literary": "“When an ox or a sheep or a goat is born, it shall remain seven days with its mother, and from the eighth day onward it shall be acceptable as a food offering to Yahweh.",
+      "dynamic": "“When a calf, a lamb, or a kid is born, it must remain with its mother for seven days; from the eighth day onward, it will be accepted as a food offering to Yahweh.",
+      "exegetical_note": "THREE OSHB OVERRIDES & CHARTER LOCK: Both tokens of אוֹ (#2, #4, H176 ‘or’) print ‘desire’; token 18 אִשֶּׁה (H801, glossed ‘an offering made by fire’) follows the CHARTER LOCK ‘food offering’ (paired here in construct קָרְבַּן אִשֶּׁה ‘an offering of a food offering,’ Swete LXX εἰς δῶρα, κάρπωμα Κυρίῳ). Opens Yahweh’s final direct speech of the chapter (vv. 27–33). Directly parallels Exod 22:30 (MT 22:29) and mirrors the eighth-day circumcision of human infants (Lev 12:3): seven full days ‘under its mother’ (תַּחַת אִמּוֹ, vivid pastoral idiom for nursing beneath the dam) honors both maternal instinct and the infant animal’s viability before it may be accepted (Niphal יֵרָצֶה, רָצָה I H7521) at the altar. Sixteenth of 21× H3068 tokens in ch. 22. DOUBLE DSS WITNESS: 11Q1 (11QpaleoLevᵃ, reaching its final extant verse in ch. 22 here) and 4Q24 (4QLevᵇ)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "LEV-22-P4",
+      "is_poetry": false,
+      "analytical": "And an ox [cow] or a sheep [or goat], it and its young you shall not slaughter on one [the same] day.",
+      "literary": "And whether an ox or a sheep, you shall not slaughter both it and its young on the same day.",
+      "dynamic": "You must not slaughter a cow or a sheep or a goat and its young on the same day.",
+      "exegetical_note": "OSHB OVERRIDE: Token 2 אוֹ (H176, ‘or’) prints erroneous gloss ‘desire.’ Stands alongside Exod 23:19 (not boiling a young goat in its mother’s milk) and Deut 22:6–7 (not taking a mother bird with her fledglings) as one of the Torah’s signature statutes of creaturely compassion, forbidding the simultaneous slaughter of parent and offspring (אֹתוֹ וְאֶת־בְּנוֹ) on a single day. Grammatically masculine Hebrew nouns שׁוֹר (‘ox/cow,’ H7794) and שֶׂה (‘sheep/goat,’ H7716) with 3ms suffixes function epicenely (applying especially to the mother, which Swete LXX makes explicit by shifting to feminine singular: αὐτὴν καὶ τὰ παιδία αὐτῆς ‘her and her young’). DSS WITNESS: 4Q24 (4QLevᵇ)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "LEV-22-P4",
+      "is_poetry": false,
+      "analytical": "And when you sacrifice a sacrifice of thanksgiving to YHWH, for your acceptance you shall sacrifice [it].",
+      "literary": "And when you sacrifice a thanksgiving sacrifice to Yahweh, you shall sacrifice it so that you may be accepted.",
+      "dynamic": "When you offer a thanksgiving sacrifice to Yahweh, you must offer it in a way that will be accepted on your behalf.",
+      "exegetical_note": "Reaffirms the timing regulation for the thanksgiving peace offering (זֶבַח־תּוֹדָה, H2077 + H8426, consistent with Lev 7:12–15), using the exact acceptance idiom לִרְצֹנְכֶם (‘for your acceptance,’ H7522) established in 19:5 and 22:19. Notice Swete LXX renders תּוֹדָה expressively as εὐχὴν χαρμοσύνης (‘a vow of gladness’) and shifts the opening verb to 2ms θύσῃς before returning to 2mp θύσετε. Seventeenth of 21× H3068 tokens in ch. 22. DSS WITNESS: 4Q24 (4QLevᵇ)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "LEV-22-P4",
+      "is_poetry": false,
+      "analytical": "On that day it shall be eaten; you shall not leave [any] of it until morning; I [am] YHWH.",
+      "literary": "It shall be eaten on that same day; you shall leave none of it until morning. I am Yahweh.",
+      "dynamic": "It must be eaten on that same day; you must leave none of it until morning. I am Yahweh.",
+      "exegetical_note": "CRITICAL OSHB MORPHOLOGICAL MIS-TAG: Token 6 מִמֶּנּוּ (H4480 מִן + 3ms suffix ‘of it / from it,’ referring to the thanksgiving sacrifice) is erroneously tagged ‘Prep + Suff-Pron-1cp’ (‘from us’) in OSHB—the second of three such mis-tags in Lev 16–27 (alongside 22:4#23 and 27:9#11)—and MUST be rendered 3ms ‘of it’ (explicitly confirmed by Swete LXX ἀπὸ τῶν κρεῶν ‘from the meats’!). Whereas vow and freewill peace offerings could be eaten across two days (7:16; 19:6), the thanksgiving sacrifice had to be consumed on the very same day (cf. 7:15), naturally encouraging generous hospitality and communal feasting with neighbors, Levites, and the poor. Eighteenth of 21× H3068 tokens and sixth of 9× אֲנִי יְהוָה refrains. DSS WITNESS: 4Q24 (4QLevᵇ)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "LEV-22-P4",
+      "is_poetry": false,
+      "analytical": "So you shall keep my commandments and do them; I [am] YHWH.",
+      "literary": "So you shall keep my commandments and do them. I am Yahweh.",
+      "dynamic": "Therefore you must keep my commands and put them into practice. I am Yahweh.",
+      "exegetical_note": "Compact 6-token covenantal summation bridging the specific priestly and sacrificial regulations of chs. 21–22 to the supreme theological principle of vv. 32–33: locked שָׁמַר (H8104, ‘keep / guard’) + מִצְוֺתַי (‘my commandments,’ H4687) + active obedience וַעֲשִׂיתֶם אֹתָם (‘and do them,’ echoing 19:37; 20:8). SWETE LXX MINUS: Codex Vaticanus (Swete LXX base) omits the closing refrain אֲנִי יְהוָה here. Nineteenth of 21× H3068 tokens and seventh of 9× אֲנִי יְהוָה refrains in ch. 22. DSS WITNESS: 4Q24 (4QLevᵇ)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "LEV-22-P4",
+      "is_poetry": false,
+      "analytical": "And you shall not profane [the] name of my holiness, and I will be sanctified [treated-as-holy] in [the] midst of [the] sons of Israel; I [am] YHWH who sets-you-apart [makes-you-holy],",
+      "literary": "You shall not profane my holy name, that I may be treated as holy among the people of Israel. I am Yahweh who sanctifies you,",
+      "dynamic": "You must not profane my holy name, for I must be acknowledged as holy among the Israelites. I am Yahweh, who makes you holy,",
+      "exegetical_note": "THEOLOGICAL SUMMIT OF LEVITICUS 22 — PROFANATION vs. SANCTIFICATION OF THE NAME: Sets the negative command וְלֹא תְחַלְּלוּ אֶת־שֵׁם קָדְשִׁי (locked חָלַל III H2490, ‘profane / desecrate’; Swete LXX οὐ βεβηλώσετε τὸ ὄνομα τοῦ ἁγίου, dropping the 1cs suffix!) in direct antithesis to Niphal weqatal וְנִקְדַּשְׁתִּי (locked קָדַשׁ H6942, ‘I will be sanctified / treated as holy / show myself holy’; Swete LXX ἁγιασθήσομαι). Became the foundational biblical text for the twin Jewish ethical pillars of Hillul HaShem (‘profaning the Name’) and Qiddush HaShem (‘sanctifying the Name’), echoed in Ezek 36:23 and in the opening petition of the Lord’s Prayer (Matt 6:9; Luke 11:2, ἁγιασθήτω τὸ ὄνομά σου). Twentieth of 21× H3068 tokens and eighth of 9× אֲנִי יְהוָה refrains (with Piel participle מְקַדִּשְׁכֶם ‘who makes you holy’). DSS WITNESS: 4Q24 (4QLevᵇ)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "LEV-22-P4",
+      "is_poetry": false,
+      "analytical": "the one who brings you out from [the] land of Egypt to be to you for God; I [am] YHWH.”",
+      "literary": "who brought you out of the land of Egypt to be your God. I am Yahweh.”",
+      "dynamic": "who brought you out of the land of Egypt to be your God. I am Yahweh.”",
+      "exegetical_note": "OSHB OVERRIDE: Token 7 לֵאלֹהִים (H430, ‘as/for God,’ second and final H430 token in ch. 22) prints erroneous gloss ‘rulers; judges; divine ones; angels.’ Continues directly from v. 32 with articular Hiphil participle הַמּוֹצִיא (יָצָא H3318, ‘who brought you out’; Swete LXX ὁ ἐξαγαγὼν ὑμᾶς), grounding all cultic, priestly, and ethical holiness in Yahweh’s prior redemptive grace in the Exodus (echoing Exod 20:2; 29:46; Lev 11:45; 19:36; 25:38; 26:13, 45). Twenty-first and final H3068 token and ninth אֲנִי יְהוָה refrain in Leviticus 22, closing Yahweh’s direct speech opened in v. 27. DSS WITNESS: 4Q24 (4QLevᵇ)."
+    }
+  ]
+}

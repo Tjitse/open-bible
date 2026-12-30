@@ -1,0 +1,209 @@
+{
+  "book_code": "2KI",
+  "book_name": "2 Kings",
+  "chapter": 11,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2KI-11-P1",
+      "title": "Athaliah Seizes the Throne and Joash Is Hidden",
+      "start_verse": 1,
+      "end_verse": 3
+    },
+    {
+      "id": "2KI-11-P2",
+      "title": "Jehoiada’s Coup and the Crowning of Joash",
+      "start_verse": 4,
+      "end_verse": 16
+    },
+    {
+      "id": "2KI-11-P3",
+      "title": "Jehoiada’s Covenant Renewal and Restoration",
+      "start_verse": 17,
+      "end_verse": 20
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2KI-11-P1",
+      "is_poetry": false,
+      "analytical": "Now Athaliah, mother of Ahaziah, saw that her son was-dead, and she arose and destroyed all [the] seed [offspring] of the kingdom.",
+      "literary": "When Athaliah, mother of Ahaziah, saw that her son was dead, she rose up and wiped out all the royal offspring.",
+      "dynamic": "When Athaliah, the mother of King Ahaziah, saw that her son was dead, she acted to destroy the entire royal line.",
+      "exegetical_note": "WLC paragraph start (first of 5 in ch. 11: vv. 1, 4, 13, 15, 17). Chapter 11 overview: 20 prose verses (0 poetic lines), 358 WLC tokens, 11× H3068 (vv. 3, 4 [2×], 7, 10, 13, 15, 17 [2×], 18, 19), 0× H430, 0× H136, and 8 Masoretic Ketiv/Qere pairs across 8 verses (vv. 1, 2, 4, 9, 10, 15, 18, 20). Strict Qumran DSS witness bounds: no Qumran manuscript preserves any verse of 2 Kings 11. Versification note: MT chapter 11 ends at 11:20, whereas English versions and Swete LXX (4 Kingdoms 11:21) attach MT 12:1 to the end of chapter 11. Masoretic Ketiv/Qere: Ketiv writes וראתה (with prefixed conjunction waw), whereas Qere reads רָאֲתָה (‘saw’, omitting the redundant waw after the fronted subject); primary tiers follow Qere (compare Swete LXX 4 Kingdoms 11:1 εἶδεν). Overrides automated gloss traps on עֲתַלְיָה (‘Athaliah’, H6271), אֲחַזְיָהוּ (‘Ahaziah’, H274), and וַתָּקָם (קוּם H6965, ‘arose’). Honors locked זֶרַע (H2233, ‘seed/offspring’) and מַמְלָכָה (H4467, ‘kingdom/royal’): daughter of the Omride dynasty (8:18, 26), Athaliah came within a single hidden infant of extinguishing the Davidic promise (2 Sam 7:16)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2KI-11-P1",
+      "is_poetry": false,
+      "analytical": "But Jehosheba, daughter of King Joram, sister of Ahaziah, took Joash son of Ahaziah and stole him from [the] midst of [the] sons of the king who were being-put-to-death—him and his nurse—in [the] chamber of the beds; and they hid him from [the] face of Athaliah, and he was not put-to-death.",
+      "literary": "But Jehosheba, daughter of King Joram and sister of Ahaziah, seized Joash son of Ahaziah and spirited him away from the king’s sons who were being put to death—him and his nurse—into a bedchamber. So they kept him hidden from Athaliah, and he was not put to death.",
+      "dynamic": "But Jehosheba, the daughter of King Joram and sister of Ahaziah, secretly rescued Ahaziah’s infant son Joash from among the royal princes who were about to be killed. She placed him and his nurse in a bedroom storeroom, and they kept him hidden from Athaliah so that he was not killed.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv writes Polel passive participle הממותתים (‘those being slain’, מוּת H4191), whereas Qere vocalizes Hophal passive participle הַמּוּמָתִים (‘those being put to death’); primary tiers follow Qere (matching Hophal הוּמָת at the end of the verse). Overrides automated gloss traps on יְהוֹשֶׁבַע (‘Jehosheba’, H3089; named Jehoshabeath and identified as wife of Jehoiada the priest in 2 Chr 22:11) and יוֹאָשׁ (‘Joash’, H3101). Phrase חֲדַר הַמִּטּוֹת (‘chamber of the beds / bedchamber’, Swete LXX 4 Kingdoms 11:2 ἐν τῷ ταμείῳ τῶν κλινῶν) likely designates a storeroom for mattresses and bedding inside the palace or temple precinct. Note MT plural וַיַּסְתִּרוּ (‘and they hid him’, i.e., Jehosheba and the nurse or Jehoiada) vs. Swete LXX singular ἔκρυψεν (‘and she hid him’). Honors locked מֶלֶךְ (H4428, twice)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2KI-11-P1",
+      "is_poetry": false,
+      "analytical": "And he was with her [in the] house of YHWH hiding-himself six years, while Athaliah [was] reigning over the land.",
+      "literary": "And he remained with her six years, hidden in the house of Yahweh, while Athaliah reigned over the land.",
+      "dynamic": "Joash remained hidden with her in the temple of Yahweh for six years, while Athaliah ruled over the land.",
+      "exegetical_note": "Contains H3068 #1 of 11 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV; note Swete LXX 4 Kingdoms 11:3 omits Κυρίου, reading simply ἐν οἴκῳ ‘in the house’). Overrides automated gloss trap ‘between’ on בֵּית (H1004, ‘house/temple’). Honors locked מָלַךְ (H4427, feminine active participle מֹלֶכֶת ‘reigning’) and אֶרֶץ (H776, ‘land’). Athaliah stands as the sole woman to reign over Judah, a six-year Omride interregnum (c. 841–835 BCE) during which Yahweh’s temple literally sheltered the surviving Davidic heir."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2KI-11-P2",
+      "is_poetry": false,
+      "analytical": "And in the seventh year Jehoiada sent and took [the] commanders of the hundreds of the Carites and of the runners [guards], and he brought them to him [into the] house of YHWH; and he cut [made] for them a covenant and made them swear in [the] house of YHWH, and he showed them [the] son of the king.",
+      "literary": "In the seventh year Jehoiada sent word and summoned the commanders of hundreds over the Carites and the guards, bringing them into the house of Yahweh. There he forged a covenant with them, bound them by oath in the house of Yahweh, and revealed the king’s son to them.",
+      "dynamic": "In the seventh year, Jehoiada sent for the commanders of hundreds over the Carite bodyguard and the palace guards, and brought them to himself in the temple of Yahweh. There he made a covenant with them, placed them under a solemn oath in the temple of Yahweh, and showed them the king’s son.",
+      "exegetical_note": "WLC paragraph start (second of 5 in ch. 11). Contains H3068 #2 and #3 of 11 (2× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Masoretic Ketiv/Qere: Ketiv writes archaic plural spelling המאיות (with consonantal yod), whereas Qere vocalizes standard הַמֵּאוֹת (‘the hundreds’, מֵאָה H3967; same K/Q recurs in vv. 9, 10, and metathesized in v. 15); primary tiers follow Qere. Overrides automated gloss traps on יְהוֹיָדָע (‘Jehoiada’, H3077) and בֵּית (H1004, twice). Military designation הַכָּרִי (H3746, ‘the Carites’, Swete LXX 4 Kingdoms 11:4 τὸν Χορρεί) names an elite foreign mercenary bodyguard (often connected to Carians from southwest Anatolia or David’s Cherethites, 2 Sam 20:23), paired with הָרָצִים (‘the runners / royal escort guards’, Swete τὸν Ῥασείν). Note Swete LXX adds Κυρίου (‘a covenant of the Lord’) and omits ‘in the house of Yahweh’ after ὥρκωσεν. Honors locked שַׂר (H8269), כָּרַת + בְּרִית (H3772 + H1285, ‘cut/make a covenant’), and מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2KI-11-P2",
+      "is_poetry": false,
+      "analytical": "And he commanded them, saying, “This [is] the thing which you shall do: the third of you who come-in [on] the Sabbath and keep [the] watch of [the] house of the king,",
+      "literary": "He gave them their orders: “This is what you shall carry out: one third of you who enter Sabbath duty shall stand watch over the king’s palace,",
+      "dynamic": "He gave them these orders: “Here is what you are to do. One third of you who come on duty on the Sabbath will keep watch over the royal palace,",
+      "exegetical_note": "Opens Jehoiada’s tactical four-verse operational order (vv. 5–8), coordinating the weekly Sabbath changing of the royal guard so double manpower surrounds the temple without arousing Athaliah’s suspicion. Honors locked דָּבָר (H1697), עָשָׂה (H6213, retaining archaic paragogic nun in תַּעֲשׂוּן), שַׁבָּת (H7676, ‘Sabbath’), שָׁמַר (H8104), and מֶלֶךְ (H4428). Note that בָּאֵי הַשַּׁבָּת (‘those coming in [on] the Sabbath’) denotes the incoming weekly watch, contrasting with יֹצְאֵי הַשַּׁבָּת (‘those going out [off duty on] the Sabbath’) in v. 7; Swete LXX 4 Kingdoms 11:5 adds ἐν τῷ πυλῶνι (‘in the gateway’) at the end of the verse."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2KI-11-P2",
+      "is_poetry": false,
+      "analytical": "and the [second] third [shall be] at [the] Gate of Sur, and the [final] third at the gate behind the runners [guards]; and you shall keep [the] watch of the house as-a-defense.",
+      "literary": "a second third shall hold the Gate of Sur, and the final third the gate behind the guards; so shall you keep defensive watch over the house.",
+      "dynamic": "another third will guard the Gate of Sur, and the final third will guard the gate behind the royal guards. You must keep strict defensive watch over the palace.",
+      "exegetical_note": "Continues Jehoiada’s deployment of the incoming Sabbath watch across three royal palace stations to block any counterattack from Athaliah’s quarters: the palace proper (v. 5), שַׁעַר סוּר (‘Gate of Sur’, H5495; Swete LXX 4 Kingdoms 11:6 πύλῃ τῶν ὁδῶν ‘Gate of the Roads’; parallel 2 Chr 23:5 calls it שַׁעַר הַיְסוֹד ‘Gate of the Foundation’), and the gate behind the guards. Enigmatic closing hapax legomenon מַסָּח (H4535, derived from נָסַח ‘keep back / ward off’, hence ‘as a defense / alternately / against breach’; omitted in Swete LXX) reinforces the defensive cordon. Honors locked שָׁמַר (H8104) and overrides ‘between’ on הַבַּיִת (H1004)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2KI-11-P2",
+      "is_poetry": false,
+      "analytical": "And the two divisions [lit. hands] among you—all who go-out [on] the Sabbath—they shall keep [the] watch of [the] house of YHWH about the king.",
+      "literary": "Your remaining two divisions—all who come off Sabbath duty—shall keep watch over the house of Yahweh around the king.",
+      "dynamic": "Meanwhile, your other two divisions—all those going off duty on the Sabbath—are to guard the temple of Yahweh around the king.",
+      "exegetical_note": "Contains H3068 #4 of 11 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Idiom שְׁתֵּי הַיָּדוֹת (literally ‘the two hands’, i.e., ‘the two divisions / two parts’, compare Gen 47:24; 2 Sam 19:44; Swete LXX 4 Kingdoms 11:7 δύο χεῖρες) retains the off-duty Sabbath guard units inside the temple rather than dismissing them home, creating an overwhelming armed ring around seven-year-old Joash. Honors locked שַׁבָּת (H7676), שָׁמַר (H8104), and מֶלֶךְ (H4428), overriding ‘between’ on בֵּית (H1004)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2KI-11-P2",
+      "is_poetry": false,
+      "analytical": "And you shall surround about the king all-around, each-man with his weapons in his hand; and the one who enters into the ranks shall be-put-to-death; and be with the king in his going-out and in his coming-in.”",
+      "literary": "Ring the king on every side, each man holding his weapons ready; whoever forces his way into the ranks shall be put to death. Stay beside the king in his going out and his coming in.”",
+      "dynamic": "Form a ring all around the king, every man with his weapons in hand. Anyone who tries to break through the ranks must be put to death. Stay right beside the king wherever he goes.”",
+      "exegetical_note": "Closes Jehoiada’s military orders (begun in v. 5). Architectural/military plural הַשְּׂדֵרוֹת (שְׂדֵרָה H7713, ‘the ranks / armed lines’, compare v. 15; transliterated εἰς ἀηδώθ in Swete LXX 4 Kingdoms 11:8) establishes a lethal perimeter around the boy king during the coronation. Merism בְּצֵאתוֹ וּבְבֹאוֹ (‘in his going out and in his coming in’) denotes constant protection across every movement of the public ceremony. Note Swete LXX reads singular indicative καὶ ἐγένετο (‘and he was’) for MT plural imperative וִהְיוּ (‘and be’). Honors locked מֶלֶךְ (H4428, twice)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2KI-11-P2",
+      "is_poetry": false,
+      "analytical": "And [the] commanders of the hundreds did according-to all that Jehoiada the priest commanded; and they took, each-man his men—those coming-in [on] the Sabbath together-with those going-out [on] the Sabbath—and they came to Jehoiada the priest.",
+      "literary": "The commanders of hundreds did everything that Jehoiada the priest had commanded; each commander took his men—both those coming on duty on the Sabbath and those going off duty on the Sabbath—and came to Jehoiada the priest.",
+      "dynamic": "The commanders of hundreds carried out everything Jehoiada the priest had ordered. Each commander assembled his men—both those coming on duty for the Sabbath and those going off duty—and reported to Jehoiada the priest.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv writes archaic plural המאיות, whereas Qere vocalizes standard הַמֵּאוֹת (‘the hundreds’, H3967; same pair as vv. 4, 10, 15); primary tiers follow Qere. Honors locked עָשָׂה (H6213), שַׂר (H8269), כֹּהֵן (H3548, twice), and שַׁבָּת (H7676, twice). Curious textual variant in Swete LXX 4 Kingdoms 11:9: Codex Vaticanus renders the first הַכֹּהֵן (‘the priest’) as ὁ συνετός (‘the discerning/prudent one’, possibly misreading החכם/המבין or paraphrasing), adds καί before τοὺς εἰσπορευομένους, and omits ‘those going off duty on the Sabbath’ by parablepsis."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2KI-11-P2",
+      "is_poetry": false,
+      "analytical": "And the priest gave to [the] commanders of the hundreds the spear[s] and the shields which [belonged] to King David, which [were] in [the] house of YHWH.",
+      "literary": "And the priest distributed to the commanders of hundreds the spears and shields that had belonged to King David, stored within the house of Yahweh.",
+      "dynamic": "Then the priest handed out to the commanders the spears and shields that had belonged to King David and were kept in the temple of Yahweh.",
+      "exegetical_note": "Contains H3068 #5 of 11 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Masoretic Ketiv/Qere: Ketiv writes archaic plural המאיות, whereas Qere vocalizes standard הַמֵּאוֹת (‘the hundreds’, H3967); primary tiers follow Qere. Collective singular הַחֲנִית (‘the spear[s]’, H2595; pluralized τοὺς σειρομάστας in Swete LXX 4 Kingdoms 11:10 and in 2 Chr 23:9) pairs with הַשְּׁלָטִים (‘the shields / quivers’, שֶׁלֶט H7982, recalling David’s dedicated war trophies in 2 Sam 8:7; Swete LXX renders τοὺς τρισσούς). Arming the guard with King David’s own historic weapons stored in Yahweh’s temple infuses the coup with unmistakable Davidic symbolism. Honors locked כֹּהֵן (H3548), שַׂר (H8269), and מֶלֶךְ (H4428), overriding ‘between’ on בֵּית (H1004)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2KI-11-P2",
+      "is_poetry": false,
+      "analytical": "And the runners [guards] stood, each-man with his weapons in his hand, from [the] south shoulder [side] of the house as-far-as [the] north shoulder [side] of the house, by the altar and by the house, about the king all-around.",
+      "literary": "The guards took their stand, each man with his weapons in his hand, from the south side of the house to the north side of the house, around the altar and the house, surrounding the king on every side.",
+      "dynamic": "The guards took their positions with weapons in hand, forming a continuous line from the south side of the temple to the north side, around the altar and the sanctuary, protecting the king on every side.",
+      "exegetical_note": "Architectural Hebrew uses human anatomy for cardinal orientation facing east: כֶּתֶף הַבַּיִת הַיְמָנִית (‘the right shoulder/side of the house’ = south side) to כֶּתֶף הַבַּיִת הַשְּׂמָאלִית (‘the left shoulder/side of the house’ = north side; Swete LXX 4 Kingdoms 11:11 preserves anatomical ὠμίας ‘shoulder’). Standing around the bronze altar (locked מִזְבֵּחַ H4196) and the temple façade (overriding ‘between’ on בַּיִת H1004 three times), the armed guards seal the inner courtyard before Joash emerges. Honors locked מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2KI-11-P2",
+      "is_poetry": false,
+      "analytical": "Then he brought-out [the] son of the king and placed upon him the crown and the testimony [covenant-stipulation]; and they made him king and anointed him, and they clapped [their] hands and said, “May the king live!”",
+      "literary": "Then he led out the king’s son, set the crown upon him, and bestowed the testimony on him. They proclaimed him king and anointed him; clapping their hands, they shouted, “Long live the king!”",
+      "dynamic": "Then Jehoiada brought out the king’s son, placed the crown on his head, and presented him with the covenant testimony. They proclaimed him king and anointed him, and the people clapped their hands and shouted, “Long live the king!”",
+      "exegetical_note": "Climactic coronation liturgy of Judah’s monarchy! Jehoiada invests seven-year-old Joash with two sacred emblems: הַנֵּזֶר (‘the crown / royal diadem’, H5145, Swete LXX 4 Kingdoms 11:12 transliterates ἰέζερ) and הָעֵדוּת (locked עֵדוּת H5715, ‘the testimony / covenant stipulations’, Swete τὸ μαρτύριον)—widely understood as the written copy of Yahweh’s covenant law or Davidic royal decree placed upon/entrusted to the monarch at accession (compare Deut 17:18–19; Ps 2:7; 89:3–4; a minority scholarly proposal connects the form to royal armbands/insignia עֲדִי, 2 Sam 1:10, though MT vocalization and LXX unequivocally attest ‘testimony’). Clapping hands (וַיַּכּוּ־כָף ‘struck palm’, compare Ps 47:2) and the acclamation יְחִי הַמֶּלֶךְ (‘May the king live! / Long live the king!’, compare 1 Sam 10:24; 1 Kgs 1:25, 39) seal the enthronement. Note Swete LXX shifts all four plural verbs (made him king, anointed him, clapped, said) to third-person singular (ἐβασίλευσεν … ἔχρισεν … ἐκράτησεν τῇ χειρὶ καὶ εἶπεν). Honors locked מֶלֶךְ (H4428, twice) and מָלַךְ (H4427)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2KI-11-P2",
+      "is_poetry": false,
+      "analytical": "And Athaliah heard [the] sound of the runners [guards] [and] the people, and she came to the people [in the] house of YHWH.",
+      "literary": "When Athaliah heard the noise of the guard and of the people, she went into the house of Yahweh to the people.",
+      "dynamic": "When Athaliah heard the uproar of the guards and the crowd, she rushed over to the people in the temple of Yahweh.",
+      "exegetical_note": "WLC paragraph start (third of 5 in ch. 11). Contains H3068 #6 of 11 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Grammatical note on קוֹל הָרָצִין הָעָם: הָרָצִין exhibits the rare Aramaizing masculine plural ending ־ִין instead of standard ־ִים (compare vv. 4, 6, 11, 19), standing in terse asyndetic apposition with הָעָם (‘the guards [and] the people’; Swete LXX 4 Kingdoms 11:13 τῶν τρεχόντων τοῦ λαοῦ ‘of the people running together’, compare 2 Chr 23:12). Honors locked שָׁמַע (H8085) and overrides ‘between’ on בֵּית (H1004) and ‘kinsman’ on הָעָם (twice)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2KI-11-P2",
+      "is_poetry": false,
+      "analytical": "And she looked, and behold, the king [was] standing by the pillar according-to the custom, and the commanders and the trumpets [trumpeters] [were] beside the king, and all [the] people of the land [were] rejoicing and blowing on the trumpets. Then Athaliah tore her garments and cried-out, “Conspiracy! Conspiracy!”",
+      "literary": "As she looked, there stood the king beside the pillar, as custom prescribed, with the commanders and trumpeters around him, while all the people of the land rejoiced and sounded the trumpets. Athaliah tore her robes and shrieked, “Treason! Treason!”",
+      "dynamic": "She looked and saw the new king standing beside the royal pillar, just as custom required, with the commanders and trumpeters around him, while all the people of the land were celebrating and blowing trumpets. Athaliah tore her robes in fury and screamed, “Treason! Treason!”",
+      "exegetical_note": "Honors locked מֶלֶךְ (H4428, twice), מִשְׁפָּט (H4941, ‘custom / ordinance / protocol’, כַּמִּשְׁפָּט referring to the king’s ceremonial station beside הָעַמּוּד ‘the pillar’ in the temple court, compare 23:3), שַׂר (H8269, ‘commanders/captains’—note Swete LXX 4 Kingdoms 11:14 reads οἱ ᾠδοί ‘the singers’, vocalizing הַשָּׁרִים instead of הַשָּׂרִים!), and אֶרֶץ (H776). Phrase עַם הָאָרֶץ (‘the people of the land’, recurring in vv. 18–20) designates the free landed citizenry of Judah who decisively backed the legitimate Davidic line. Notice priestly trumpets חֲצֹצְרוֹת (H2689, fashioned of silver per Num 10:2; distinct from ram’s horn שׁוֹפָר H7782; overriding automated gloss ‘clarion’). Athaliah’s furious cry קֶשֶׁר קָשֶׁר (‘Conspiracy! Conspiracy! / Treason! Treason!’, קֶשֶׁר H7195; Swete Σύνδεσμος, σύνδεσμος) drips with historical irony from a usurper who had seized the throne by murdering her own grandchildren."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2KI-11-P2",
+      "is_poetry": false,
+      "analytical": "Then Jehoiada the priest commanded [the] commanders of the hundreds, those appointed-over the army, and he said to them, “Bring her out between the ranks, and whoever comes after her, put-to-death with the sword!” For the priest had said, “Let her not be-put-to-death [in the] house of YHWH.”",
+      "literary": "Then Jehoiada the priest commanded the commanders of hundreds who were set over the army, “Lead her out between the ranks, and put to death with the sword anyone who follows her.” For the priest had said, “Let her not be put to death in the house of Yahweh.”",
+      "dynamic": "Then Jehoiada the priest ordered the commanders who led the troops, “March her out between the ranks, and strike down with the sword anyone who tries to follow her.” For the priest had directed, “She must not be put to death inside the temple of Yahweh.”",
+      "exegetical_note": "WLC paragraph start (fourth of 5 in ch. 11). Contains H3068 #7 of 11 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Masoretic Ketiv/Qere: Ketiv writes metathesized archaic spelling המיאות, whereas Qere vocalizes standard הַמֵּאוֹת (‘the hundreds’, H3967; fourth occurrence of this K/Q in ch. 11); primary tiers follow Qere. Complex preposition אֶל־מִבֵּית לַשְּׂדֵרֹת (‘out between/through the ranks’, overriding automated gloss ‘between’ on בֵּית in the second occurrence ‘house of Yahweh’; Swete LXX 4 Kingdoms 11:15 renders plural αὐτοὺς ἔσωθεν τὸν ἀσηρώθ) directs the guards to escort Athaliah outside the sacred temple precincts so blood will not defile Yahweh’s sanctuary. Hiphil infinitive absolute הָמֵת (מוּת H4191) carries emphatic imperative force (‘put to death!’, Swete LXX 4 Kingdoms 11:15 θανάτῳ θανατωθήσεται ‘shall surely be put to death’). Honors locked כֹּהֵן (H3548, twice), שַׂר (H8269), and חַיִל (H2428)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2KI-11-P2",
+      "is_poetry": false,
+      "analytical": "So they laid hands on her, and she went [by the] way of [the] horses’ entrance [to the] house of the king, and she was-put-to-death there.",
+      "literary": "So they seized her, and as she went by way of the horses’ entrance to the king’s palace, there she was put to death.",
+      "dynamic": "So they seized her, and as she reached the horses’ entrance to the royal palace, she was put to death there.",
+      "exegetical_note": "Hebrew idiom וַיָּשִׂמוּ לָהּ יָדַיִם (literally ‘they placed hands to/for her’) can mean either ‘they seized / laid hands on her’ (matching Swete LXX 4 Kingdoms 11:16 ἐπέθηκαν αὐτῇ χεῖρας and 2 Chr 23:15) or ‘they made room / opened a way for her’ (compare Gen 34:21); primary tiers follow the established judicial arrest sense supported by the Septuagint. Athaliah meets her end at מְבוֹא הַסּוּסִים (‘the entrance of the horses’ leading into the palace complex), safely outside the sacred temple grounds. Honors locked מֶלֶךְ (H4428) and overrides ‘between’ on בֵּית (H1004)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2KI-11-P3",
+      "is_poetry": false,
+      "analytical": "And Jehoiada cut [made] the covenant between YHWH and between the king and between the people, to be a people for YHWH, and also between the king and between the people.",
+      "literary": "Jehoiada established a covenant between Yahweh, the king, and the people—that they would be Yahweh’s people—and likewise between the king and the people.",
+      "dynamic": "Then Jehoiada mediated a covenant between Yahweh, the king, and the people, pledging that they would be Yahweh’s people; he also established a covenant between the king and the people.",
+      "exegetical_note": "WLC paragraph start (fifth of 5 in ch. 11). Contains H3068 #8 and #9 of 11 (2× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Strictly honors locked כָּרַת + בְּרִית (H3772 + H1285, ‘cut/make a covenant’) and מֶלֶךְ (H4428, twice), overriding ‘kinsman’ on הָעָם (three times). A remarkable twofold constitutional renewal: first, a theological covenant binding both monarch and citizenry jointly to Yahweh (‘to be a people for Yahweh’, echoing Exod 19:5–6; Deut 27:9; 29:12); second, a civic royal covenant defining the mutual obligations between the Davidic king and his people (compare 2 Sam 5:3; 1 Sam 10:25). Note that 2 Chr 23:16 condenses this to a single covenant, whereas MT and Swete LXX 4 Kingdoms 11:17 preserve both clauses intact."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2KI-11-P3",
+      "is_poetry": false,
+      "analytical": "Then all [the] people of the land went [into the] house of Baal and tore it down; his altars and his images they shattered thoroughly, and Mattan, priest of Baal, they killed before the altars. And the priest appointed watchmen [oversight] over [the] house of YHWH.",
+      "literary": "Then all the people of the land went to the house of Baal and tore it down; they smashed his altars and images to pieces, and slew Mattan, priest of Baal, before the altars. Then the priest posted watchmen over the house of Yahweh.",
+      "dynamic": "Then all the people of the land went to the temple of Baal and tore it down. They completely smashed its altars and idols, and killed Mattan, the priest of Baal, right in front of the altars. After that, Jehoiada the priest stationed guards over the temple of Yahweh.",
+      "exegetical_note": "Contains H3068 #10 of 11 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Masoretic Ketiv/Qere: Ketiv writes defective plural suffix מזבחתו, whereas Qere vocalizes standard plural מִזְבְּחֹתָיו (‘his altars’, locked מִזְבֵּחַ H4196; Swete LXX 4 Kingdoms 11:18 τὰ θυσιαστήρια αὐτοῦ); primary tiers follow Qere. Strictly honors locked בַּעַל (H1168, twice), צֶלֶם (H6754, ‘images’), כֹּהֵן (H3548, twice), and אֶרֶץ (H776), overriding ‘between’ on בֵּית (H1004, twice). Athaliah had transplanted Samaria’s Tyrian Baal worship into Jerusalem; now Judah’s covenant renewal immediately mirrors Jehu’s northern purge by demolishing Baal’s sanctuary and slaying his priest Mattan (a classic Phoenician name, rendered Μαγθάν in Swete LXX). Abstract plural פְּקֻדּוֹת (‘oversight / guard posts / officers’, H6486; Swete ἐπισκόπους ‘overseers’) restores disciplined watch over Yahweh’s sanctuary."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2KI-11-P3",
+      "is_poetry": false,
+      "analytical": "And he took [the] commanders of the hundreds, and the Carites, and the runners [guards], and all [the] people of the land; and they brought-down the king from [the] house of YHWH, and they came [by the] way of [the] Gate of the Runners [Guards] [into the] house of the king, and he sat upon [the] throne of the kings.",
+      "literary": "Then he took the commanders of hundreds, the Carites, the guards, and all the people of the land; they brought the king down from the house of Yahweh, entering the king’s house by way of the Gate of the Guards, and he took his seat upon the throne of the kings.",
+      "dynamic": "Then Jehoiada gathered the commanders of hundreds, the Carite bodyguard, the palace guards, and all the people of the land, and together they escorted the king down from the temple of Yahweh, passing through the Gate of the Guards into the royal palace. There Joash took his seat on the royal throne.",
+      "exegetical_note": "Contains H3068 #11 of 11 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Honors locked שַׂר (H8269), מֶלֶךְ (H4428, three times), אֶרֶץ (H776), and כִּסֵּא (H3678, ‘throne’), while rendering הַכָּרִי (H3746) consistently as ‘the Carites’ (compare v. 4; Swete LXX 4 Kingdoms 11:19 τὸν Χορρεί) and overriding ‘between’ on בֵּית (H1004, twice). Topographically exact Hiphil וַיֹּרִידוּ (‘they brought down’) reflects descending from the elevated Temple Mount down into the royal palace complex, culminating in Joash taking his rightful seat on כִּסֵּא הַמְּלָכִים (‘the throne of the kings’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2KI-11-P3",
+      "is_poetry": false,
+      "analytical": "So all [the] people of the land rejoiced, and the city was-quiet; and Athaliah they had put-to-death with the sword [at the] house of the king.",
+      "literary": "All the people of the land rejoiced, and the city settled into quiet after Athaliah had been put to death by the sword at the king’s palace.",
+      "dynamic": "All the people of the land rejoiced, and the city was at peace, because Athaliah had been executed by the sword at the royal palace.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv writes anarthrous מלך (‘a king’), whereas Qere reads articular הַמֶּלֶךְ (‘the king’, locked H4428; matching Swete LXX 4 Kingdoms 11:20 τοῦ βασιλέως); primary tiers follow Qere. Overrides ‘between’ on בֵּית (H1004) and ‘kinsman’ on עַם. Verb שָׁקָטָה (‘was quiet / rested undisturbed’, שָׁקַט H8252) marks the peaceful transition back to the Davidic line without civil bloodshed in Jerusalem. Versification: MT chapter 11 concludes here at v. 20, whereas English versions and Swete LXX (4 Kingdoms 11:21) include the opening accession age notice of Joash (MT 12:1) as 11:21."
+    }
+  ]
+}

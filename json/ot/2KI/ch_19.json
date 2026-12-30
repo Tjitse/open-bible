@@ -1,0 +1,368 @@
+{
+  "book_code": "2KI",
+  "book_name": "2 Kings",
+  "chapter": 19,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2KI-19-P1",
+      "title": "Hezekiah Turns to Isaiah and Receives Sennacherib’s Letter",
+      "start_verse": 1,
+      "end_verse": 14
+    },
+    {
+      "id": "2KI-19-P2",
+      "title": "Hezekiah’s Prayer in the Temple",
+      "start_verse": 15,
+      "end_verse": 19
+    },
+    {
+      "id": "2KI-19-P3",
+      "title": "Isaiah’s Oracle Against Sennacherib and Sign for Judah",
+      "start_verse": 20,
+      "end_verse": 31
+    },
+    {
+      "id": "2KI-19-P4",
+      "title": "Jerusalem Delivered and Sennacherib Slain",
+      "start_verse": 32,
+      "end_verse": 37
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2KI-19-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when King Hezekiah heard, that he tore his garments and covered-himself with sackcloth and went into [the] house of YHWH.",
+      "literary": "The moment King Hezekiah heard their report, he rent his garments, wrapped himself in sackcloth, and entered the house of Yahweh.",
+      "dynamic": "When King Hezekiah heard their report, he tore his clothes, put on sackcloth, and went into the temple of Yahweh.",
+      "exegetical_note": "WLC paragraph start (first of 4 in ch. 19: vv. 1, 15, 20, 32). Chapter 19 overview: 37 verses (29 prose verses + 8 locked poetic verses in vv. 21–28 totaling 26 lines across all three tiers), 571 WLC tokens, 19× H3068 (vv. 1, 4 [2×], 6, 14 [2×], 15 [2×], 16 [2×], 17, 19 [2×], 20, 21, 31, 32, 33, 35), 14× H430 (vv. 4 [3×], 10, 12, 15 [2×], 16, 18 [2×], 19 [2×], 20, 37), 1× standalone H136 אֲדֹנָי (v. 23, rendered ‘Lord’ across all three tiers), 3 Masoretic Ketiv/Qere verses containing 3 K/Q pairs (v. 23, plus two qĕrê wĕlōʾ kĕtîb entries at vv. 31 and 37), 1 pausal 2ms suffix mis-tagged as 2fs in some parses (v. 9 אִתָּךְ), and 37/37 Swete LXX (4 Kingdoms 19, Codex Vaticanus [B], kaige recension) aligned. No Qumran Dead Sea Scrolls fragments are extant for 2 Kings 19. Contains H3068 #1 of 19 (יְהוָה). Overrides automated gloss ‘between’ on בֵּית (H1004, ‘house/temple of Yahweh’). Parallels Isa 37:1."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2KI-19-P1",
+      "is_poetry": false,
+      "analytical": "And he sent Eliakim, who [was] over the house, and Shebna the secretary, and [the] elders of the priests, covering-themselves with sackcloth, to Isaiah the prophet, son of Amoz.",
+      "literary": "He dispatched Eliakim, steward over the household, Shebna the secretary, and the elders of the priests—all clad in sackcloth—to the prophet Isaiah son of Amoz.",
+      "dynamic": "He also sent Eliakim the palace administrator, Shebna the royal secretary, and the leading priests—all dressed in sackcloth—to the prophet Isaiah son of Amoz.",
+      "exegetical_note": "Overrides automated gloss ‘between’ on הַבַּיִת (H1004). This is the first appearance in 2 Kings of the eighth-century Judean prophet Isaiah son of Amoz (יְשַׁעְיָהוּ H3470, ‘Yahweh has saved,’ Swete Ἠσαίαν), bridging the Books of Kings and Isaiah (parallel Isa 37:2)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2KI-19-P1",
+      "is_poetry": false,
+      "analytical": "And they said to him, “Thus says Hezekiah: A day of distress and rebuke and contempt [is] this day; for children have come up-to [the] mouth-of-the-womb, and there is no strength to bring-forth.",
+      "literary": "They said to him, “Thus says Hezekiah: Today is a day of anguish, rebuke, and contempt; children have come to the brink of birth, yet there is no strength left to bring them forth.",
+      "dynamic": "They told him, “This is what Hezekiah says: Today is a day of anguish, rebuke, and disgrace. We are like a mother whose child is about to be born, yet she has no strength left to deliver it.",
+      "exegetical_note": "Overrides automated homograph gloss ‘chameleon’ on וְכֹחַ (כֹּחַ I H3581, ‘strength, vigor,’ Swete ἰσχὺς). Hezekiah’s somber triad צָרָה (‘distress’), תּוֹכֵחָה (‘rebuke/chastisement’), and נְאָצָה (‘contempt/disgrace’) culminates in a stark proverbial childbirth metaphor: מַשְׁבֵּר (H4866, ‘place of breaking forth,’ the birth-opening or birth-stool, Swete ὠδίνων ‘birth pangs’) portrays Jerusalem at the threshold of survival yet utterly exhausted of human power. Swete reads singular εἶπεν (‘he said’) for MT plural וַיֹּאמְרוּ (‘they said’) and τῇ τικτούσῃ (‘for the woman giving birth’) for MT לְלֵדָה (‘to bring forth’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2KI-19-P1",
+      "is_poetry": false,
+      "analytical": "Perhaps YHWH your God will hear all [the] words of [the] Rabshakeh, whom [the] king of Assyria his master sent to reproach [the] living God, and will rebuke the words that YHWH your God has heard. Therefore lift-up a prayer on-behalf-of the remnant that is found.”",
+      "literary": "Perhaps Yahweh your God will hear every word of the Rabshakeh, whom his master the king of Assyria sent to taunt the living God, and will pass rebuke upon the words Yahweh your God has heard. Lift up a prayer, then, for the remnant that survives.”",
+      "dynamic": "Perhaps Yahweh your God has heard all the words of the Rabshakeh, whom his master the king of Assyria sent to mock the living God, and will punish him for the words Yahweh your God has heard. Please pray for the remnant of us who still survive.”",
+      "exegetical_note": "Contains H3068 #2–3 of 19 (יְהוָה, 2×) and H430 #1–3 of 14 (אֱלֹהֶיךָ 2× + אֱלֹהִים חַי). Overrides automated homograph gloss ‘kinsfolk’ on חַי (H2416a, ‘living,’ Swete θεὸν ζῶντα—contrasting Yahweh with dead wood-and-stone idols, v. 18). Hiphil weqatal וְהוֹכִיחַ (יָכַח H3198, ‘rebuke, adjudge, punish’) deliberately answers Hezekiah’s noun תּוֹכֵחָה (‘rebuke’) in v. 3, begging Yahweh to turn rebuke away from Judah onto Assyria (Swete curiously reads βλασφημεῖν, treating it as a second infinitive of the Rabshakeh’s blasphemy). The phrase הַשְּׁאֵרִית הַנִּמְצָאָה (literally ‘the remnant that is found,’ i.e., remaining survivors after forty-six cities fell in 18:13) prepares for the remnant oracle of vv. 30–31."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2KI-19-P1",
+      "is_poetry": false,
+      "analytical": "So [the] servants of King Hezekiah came to Isaiah.",
+      "literary": "So King Hezekiah’s officials came to Isaiah,",
+      "dynamic": "So the officials of King Hezekiah came and delivered this message to Isaiah,",
+      "exegetical_note": "Honors glossary עֶבֶד (H5650, ‘servant / royal official’). Serves as a brief resumptive narrative hinge before Isaiah’s immediate oracle of assurance in vv. 6–7 (parallel Isa 37:5)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2KI-19-P1",
+      "is_poetry": false,
+      "analytical": "And Isaiah said to them, “Thus shall you say to your master: ‘Thus says YHWH: Do not fear from before the words that you have heard, with which [the] lads of [the] king of Assyria have reviled me.",
+      "literary": "and Isaiah answered them, “Tell your master, ‘Thus declares Yahweh: Have no fear of the words you have heard, with which the underlings of the king of Assyria have reviled me.",
+      "dynamic": "and Isaiah answered them, “Tell your master, ‘This is what Yahweh says: Do not be afraid of the words you have heard—the insults with which the king of Assyria’s underlings have blasphemed me.",
+      "exegetical_note": "Contains H3068 #4 of 19 (יְהוָה). The yiqtol תֹאמְרוּן carries paragogic nun for prophetic solemnity. Strikingly, Yahweh dismisses the grand imperial ambassadors (the Tartan, Rab-saris, and Rabshakeh of 18:17) as mere נַעֲרֵי (‘lads, boys, lackeys, underlings,’ H5288; Swete τὰ παιδάρια), puncturing Assyrian pomp. Piel גִּדְּפוּ (גָּדַף H1442, ‘revile, blaspheme,’ Swete ἐβλασφήμησαν) confirms that Sennacherib’s insult was aimed directly at Yahweh himself. Swete omits final אֹתִי (‘me’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2KI-19-P1",
+      "is_poetry": false,
+      "analytical": "Behold, I [am] putting in him a spirit, and he shall hear a report and return to his land; and I will cause him to fall by the sword in his own land.’”",
+      "literary": "Hear this: I am putting a spirit in him; he will hear a report and turn back to his own land, and there in his own land I will bring him down by the sword.’”",
+      "dynamic": "Watch! I am going to put a spirit in him so that he will hear a disturbing report and retreat to his own land, and there in his own land I will cause him to fall by the sword.’”",
+      "exegetical_note": "Honors glossary רוּחַ (H7307, ‘spirit,’ here an unsettling impulse or panic sent by Yahweh; compare 1 Kgs 22:21–23; Swete πνεῦμα). The three-stage prophecy—hearing a report (שְׁמוּעָה H8052, fulfilled immediately in v. 9), returning to his own land (v. 36), and falling by the sword there (v. 37)—structures the entire remainder of the chapter."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2KI-19-P1",
+      "is_poetry": false,
+      "analytical": "Then [the] Rabshakeh returned and found [the] king of Assyria fighting against Libnah, for he had heard that he had departed from Lachish.",
+      "literary": "Meanwhile the Rabshakeh turned back and found the king of Assyria warring against Libnah, for word had reached him that the king had marched away from Lachish.",
+      "dynamic": "Meanwhile, the Rabshakeh returned and found the king of Assyria attacking Libnah, for he had heard that the king had already moved on from Lachish.",
+      "exegetical_note": "Overrides automated homograph gloss ‘use as food; eat’ on Niphal participle נִלְחָם (לָחַם I H3898, ‘fight, wage war,’ Swete πολεμοῦντα). Libnah (לִבְנָה H3841; Swete Λομνά) was a fortified Shephelah town north of Lachish along the coastal approach toward Egypt."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2KI-19-P1",
+      "is_poetry": false,
+      "analytical": "And he heard concerning Tirhakah king of Cush, saying, “Behold, he has come-out to fight with you.” So he returned and sent messengers to Hezekiah, saying,",
+      "literary": "Now Sennacherib received news concerning Tirhakah king of Cush: “Look, he has marched out to do battle against you.” So he once more sent messengers to Hezekiah with this message:",
+      "dynamic": "Now Sennacherib received a report about King Tirhakah of Cush: “He is marching out to fight against you!” So Sennacherib sent messengers back to Hezekiah once again with this message:",
+      "exegetical_note": "Grammatical note: אִתָּךְ (‘with/against you’) is a pausal 2ms pronominal suffix addressing Sennacherib (masculine singular, matched by Swete μετὰ σοῦ), NOT feminine singular despite superficial similarity to 2fs vocalization. Overrides automated gloss ‘eat’ on לְהִלָּחֵם (Niphal לָחַם I H3898, ‘to fight’). Tirhakah (תִּרְהָקָה H8640; Swete Θαρὰ) is the Nubian/Cushite prince Taharqa of Egypt’s Twenty-Fifth Dynasty, who served as field commander in 701 BCE and later reigned as Pharaoh (690–664 BCE), here titled prospectively by his later royal title. Auxiliary וַיָּשָׁב וַיִּשְׁלַח (literally ‘and he returned and sent,’ Swete literal καὶ ἐπέστρεψεν καὶ ἀπέστειλεν) is standard Hebrew idiom for ‘he sent again’ (parallel Isa 37:9 reads וַיִּשְׁמַע ‘and when he heard’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2KI-19-P1",
+      "is_poetry": false,
+      "analytical": "“Thus shall you say to Hezekiah king of Judah, saying: ‘Do not let your God in whom you [are] trusting deceive you, saying, “Jerusalem will not be given into [the] hand of [the] king of Assyria.”",
+      "literary": "“Say this to Hezekiah king of Judah: ‘Do not let your God, in whom you trust, deceive you with the promise that Jerusalem will not be given into the hand of the king of Assyria.",
+      "dynamic": "“Give this message to King Hezekiah of Judah: ‘Do not let the God in whom you trust deceive you by promising, “Jerusalem will never be handed over to the king of Assyria.”",
+      "exegetical_note": "Contains H430 #4 of 14 (אֱלֹהֶיךָ). Here Sennacherib escalates the blasphemy of 18:29–30: whereas the Rabshakeh warned the people not to let Hezekiah deceive them, the king’s written dispatch now accuses Israel’s God himself of deceiving (Hiphil jussive אַל־יַשִּׁאֲךָ, נָשָׁא H5377) Hezekiah. Swete LXX omits the opening speech formula כֹּה תֹאמְרוּן אֶל־חִזְקִיָּהוּ מֶלֶךְ־יְהוּדָה לֵאמֹר."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2KI-19-P1",
+      "is_poetry": false,
+      "analytical": "Behold, you yourself have heard what [the] kings of Assyria have done to all the lands, devoting them to destruction; and shall you be delivered?",
+      "literary": "Surely you have heard what the kings of Assyria have done to every land, devoting them to complete destruction. And shall you be delivered?",
+      "dynamic": "Surely you have heard what the kings of Assyria have done to all the other countries, destroying them completely. Do you really think you will be rescued?",
+      "exegetical_note": "Honors glossary חָרַם (H2763, Hiphil infinitive construct לְהַחֲרִימָם ‘devoting them to destruction,’ Swete τοῦ ἀναθεματίσαι αὐτάς)—ironically placing Israel’s own holy-war vocabulary of total annihilation into the mouth of the Assyrian emperor. Fronted emphatic pronouns אַתָּה ... וְאַתָּה (‘you yourself... and shall you...?’) convey contemptuous incredulity. Swete adds πάντα (‘all’) before ὅσα ἐποίησαν."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2KI-19-P1",
+      "is_poetry": false,
+      "analytical": "Did [the] gods of the nations whom my fathers destroyed deliver them—Gozan and Haran and Rezeph and [the] sons of Eden who [were] in Telassar?",
+      "literary": "Did the gods of the nations whom my fathers destroyed ever deliver them—Gozan, Haran, Rezeph, and the people of Eden in Telassar?",
+      "dynamic": "Did the gods of the nations that my ancestors destroyed ever rescue them—nations like Gozan, Haran, Rezeph, and the people of Eden who lived in Telassar?",
+      "exegetical_note": "Contains H430 #5 of 14 (אֱלֹהֵי, plural ‘gods of’). Lists northern Mesopotamian and Aramean territories subdued by earlier Assyrian kings: Gozan (Tell Halaf, where northern Israelites had been exiled, 17:6), Haran (major lunar-cult center on the Balikh River), Rezeph (Rasappa in northern Syria), and the people of Eden (Akkadian Bīt-Adini on the Euphrates bend) settled in Telassar (בִּתְלַאשָּׂר H8515, Akkadian Til-Aššuri; Swete Θαεσθέν). Swete turns the relative clause אֲשֶׁר שִׁחֲתוּ אֲבוֹתַי into a separate rhetorical question (οὐ διέφθειραν οἱ πατέρες μου ‘Did my fathers not destroy…?’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2KI-19-P1",
+      "is_poetry": false,
+      "analytical": "Where [is] he—[the] king of Hamath, and [the] king of Arpad, and [the] king of [the] city of Sepharvaim, of Hena, and of Ivvah?’”",
+      "literary": "Where is the king of Hamath, or the king of Arpad? Where is the king of the city of Sepharvaim, of Hena, and of Ivvah?’”",
+      "dynamic": "Where is the king of Hamath or Arpad? Where is the king of the city of Sepharvaim, or of Hena and Ivvah?’”",
+      "exegetical_note": "Interrogative אַיּוֹ (‘where is he?’, H335 + 3ms suffix) repeats the geographic roll call of 18:34, now mocking not only the conquered cities’ gods but their vanished monarchs as well. Note the unusual construct-plus-preposition idiom מֶלֶךְ לָעִיר סְפַרְוָיִם (‘king belonging to the city of Sepharvaim’; Swete drops ‘king of the city’ before Σεφφαρουάιν)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2KI-19-P1",
+      "is_poetry": false,
+      "analytical": "And Hezekiah took the letters from [the] hand of the messengers and read them; and he went-up [to the] house of YHWH, and Hezekiah spread it out before YHWH.",
+      "literary": "Hezekiah took the letter from the messengers’ hands and read it; then he went up into the house of Yahweh and spread it open before Yahweh.",
+      "dynamic": "Hezekiah took the letter from the messengers and read it. Then he went up to the temple of Yahweh and spread it out before Yahweh.",
+      "exegetical_note": "Contains H3068 #5–6 of 19 (יְהוָה, 2×). Overrides automated gloss ‘between’ on בֵּית (H1004). MT uses plural הַסְּפָרִים (‘the letters/scrolls,’ referring to a multi-column royal dispatch, followed by plural וַיִּקְרָאֵם ‘and read them’) before shifting naturally to singular וַיִּפְרְשֵׂהוּ (‘and spread it out,’ Swete plural ἀνέπτυξεν αὐτὰ). Spreading Sennacherib’s written ultimatum physically before Yahweh in the temple visually submits the enemy’s blasphemy directly to the heavenly Judge."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2KI-19-P2",
+      "is_poetry": false,
+      "analytical": "And Hezekiah prayed before YHWH and said, “O YHWH, God of Israel, enthroned [above] the cherubim, you [are] he—the God—by yourself, for all [the] kingdoms of the earth; you made the heavens and the earth.",
+      "literary": "Then Hezekiah prayed before Yahweh: “O Yahweh, God of Israel, enthroned above the cherubim, you—you alone—are God over every kingdom of the earth; you made the heavens and the earth.",
+      "dynamic": "And Hezekiah prayed before Yahweh: “O Yahweh, God of Israel, enthroned above the cherubim, you alone are God over all the kingdoms of the earth. You are the one who made the heavens and the earth.",
+      "exegetical_note": "WLC paragraph start (second of 4 in ch. 19). Contains H3068 #7–8 of 19 (יְהוָה, 2×) and H430 #6–7 of 14 (אֱלֹהֵי + הָאֱלֹהִים). Honors glossary כְּרוּב (H3742, ‘cherubim,’ in the archaic liturgical title יֹשֵׁב הַכְּרֻבִים ‘enthroned above the cherubim’ of the Ark, 1 Sam 4:4; 2 Sam 6:2; Ps 80:2; 99:1) and מַמְלָכָה (H4467, ‘kingdom’). Swete LXX omits the opening clause וַיִּתְפַּלֵּל חִזְקִיָּהוּ לִפְנֵי יְהוָה, jumping straight to καὶ εἶπεν. Emphatic אַתָּה־הוּא הָאֱלֹהִים לְבַדְּךָ (‘you are he—the God—alone’) stands as one of the clearest monotheistic confessions in the historical books, refuting Assyrian territorial polytheism by appealing to Yahweh as Creator of heaven and earth."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2KI-19-P2",
+      "is_poetry": false,
+      "analytical": "Incline, O YHWH, your ear and hear; open, O YHWH, your eyes and see; and hear [the] words of Sennacherib which he has sent to reproach [the] living God.",
+      "literary": "Lean down your ear, O Yahweh, and hear; open your eyes, O Yahweh, and see! Hear the words Sennacherib has sent to mock the living God.",
+      "dynamic": "Bend down your ear, O Yahweh, and listen! Open your eyes, O Yahweh, and look! Hear the words Sennacherib has sent to mock the living God.",
+      "exegetical_note": "Contains H3068 #9–10 of 19 (יְהוָה, 2×) and H430 #8 of 14 (אֱלֹהִים חָי). Overrides automated glosses ‘spring’ on עֵינֶיךָ (עַיִן H5869, ‘your eyes’) and ‘kinsfolk’ on חָי (H2416a, ‘living,’ Swete θεὸν ζῶντα). Note the resumptive 3ms suffix on שְׁלָחוֹ (literally ‘which he sent it/him,’ parallel Isa 37:17 ‘all the words... which he sent’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2KI-19-P2",
+      "is_poetry": false,
+      "analytical": "Truly, O YHWH, [the] kings of Assyria have laid-waste the nations and their land,",
+      "literary": "It is true, O Yahweh: the kings of Assyria have laid waste those nations and their lands,",
+      "dynamic": "It is true, O Yahweh, that the kings of Assyria have devastated those nations and their lands,",
+      "exegetical_note": "Contains H3068 #11 of 19 (יְהוָה). Rather than denying Assyria’s formidable military record, Hezekiah begins with candid concession (אָמְנָם H551, ‘truly, indeed’; Swete ὅτι ἀληθείᾳ) in order to expose its true theological reason in v. 18. Swete omits וְאֶת־אַרְצָם (‘and their land’; parallel Isa 37:18 reads אֶת־כָּל־הָאֲרָצוֹת וְאֶת־אַרְצָם)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2KI-19-P2",
+      "is_poetry": false,
+      "analytical": "and they have cast their gods into the fire; for not gods [were] they, but [the] work of [the] hands of man—wood and stone—and so they destroyed them.",
+      "literary": "and cast their gods into the flames—for those were no gods at all, merely the craft of human hands, wood and stone. So they destroyed them.",
+      "dynamic": "and have thrown their gods into the fire. Yet they could destroy them only because those were not gods at all—just objects made by human hands out of wood and stone.",
+      "exegetical_note": "Contains H430 #9–10 of 14 (אֱלֹהֵיהֶם + אֱלֹהִים, both plural ‘gods’). Hezekiah pierces the fallacy of Sennacherib’s boast (18:33–35; 19:12): the Assyrian kings did not overpower rival deities; they merely burned inert wood and stone crafted by human hands (מַעֲשֵׂה יְדֵי־אָדָם, echoing Deut 4:28; Ps 115:4–8; Isa 44:9–20)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2KI-19-P2",
+      "is_poetry": false,
+      "analytical": "And now, O YHWH our God, save us, please, from his hand, that all [the] kingdoms of the earth may know that you, O YHWH, [are] God by yourself.”",
+      "literary": "Now, O Yahweh our God, save us, I pray, from his hand, that all the kingdoms of the earth may know that you alone, O Yahweh, are God.”",
+      "dynamic": "Now, O Yahweh our God, rescue us from his power, so that all the kingdoms of the earth will know that you alone, O Yahweh, are God.”",
+      "exegetical_note": "Contains H3068 #12–13 of 19 (יְהוָה, 2×) and H430 #11–12 of 14 (אֱלֹהֵינוּ + אֱלֹהִים). Echoes Solomon’s temple-dedication petition (1 Kgs 8:43, 60) and Elijah’s Mount Carmel prayer (1 Kgs 18:36–37): Hezekiah appeals not merely for Judah’s survival, but for Yahweh’s global renown among all kingdoms of the earth. Note that parallel Isa 37:20 omits אֱלֹהִים at the end (‘that you alone are Yahweh’), whereas both MT 2 Kgs 19:19 and Swete (Κύριος ὁ θεὸς μόνος, omitting נָא ‘please’) retain it."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2KI-19-P3",
+      "is_poetry": false,
+      "analytical": "Then Isaiah son of Amoz sent to Hezekiah, saying, “Thus says YHWH, [the] God of Israel: That which you have prayed to me concerning Sennacherib king of Assyria I have heard.”",
+      "literary": "Then Isaiah son of Amoz sent word to Hezekiah: “Thus declares Yahweh, the God of Israel: What you have prayed to me concerning Sennacherib king of Assyria, I have heard.”",
+      "dynamic": "Then Isaiah son of Amoz sent this message to Hezekiah: “This is what Yahweh, the God of Israel, says: I have heard the prayer you prayed to me concerning King Sennacherib of Assyria.”",
+      "exegetical_note": "WLC paragraph start (third of 4 in ch. 19). Contains H3068 #14 of 19 (יְהוָה) and H430 #13 of 14 (אֱלֹהֵי). Parallel Isa 37:21 omits the final verb שָׁמָעְתִּי (‘I have heard’), which is preserved in both MT 2 Kgs 19:20 and Swete (ἤκουσα). Swete LXX expands the divine title with the kaige rendering τῶν δυνάμεων (‘Lord God of Hosts, God of Israel’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2KI-19-P3",
+      "is_poetry": true,
+      "analytical": "This [is] the word that YHWH has spoken concerning him:\n“She despises you, she mocks you—[the] virgin daughter of Zion;\nbehind you she shakes [her] head—[the] daughter of Jerusalem.",
+      "literary": "This is the word Yahweh has spoken against him:\n“She despises you, she mocks you—virgin daughter Zion;\nbehind you she tosses her head—daughter Jerusalem.",
+      "dynamic": "This is the message that Yahweh has spoken against him:\n“The virgin daughter of Zion despises you and laughs you to scorn;\nthe daughter of Jerusalem shakes her head in derision behind your back.",
+      "exegetical_note": "Contains H3068 #15 of 19 (יְהוָה). Opens the sole locked poetic passage in 2 Kings (vv. 21–28, 8 poetic verses / 26 lines; parallel Isa 37:22–29), with line 1 carrying the brief prose introduction followed by a fierce taunt-song (māšāl) in qînâ-like cadence. Verbatim identical in Hebrew to Isa 37:22. The personification בְּתוּלַת בַּת־צִיּוֹן (‘the virgin daughter of Zion,’ paralleled by ‘daughter of Jerusalem’) depicts Jerusalem as an inviolate, unconquered city mocking the retreating invader behind his back (אַחֲרֶיךָ, 2ms addressing Sennacherib); shaking/wagging the head (הֵנִיעָה רֹאשׁ) is a classic gesture of scorn (Ps 22:8 [EV 22:7]; Lam 2:15). Swete renders אַחֲרֶיךָ (‘behind you’) as ἐπὶ σοὶ (‘over/against you’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2KI-19-P3",
+      "is_poetry": true,
+      "analytical": "Whom have you reproached and reviled,\nand against whom have you raised [your] voice\nand lifted-up on-high your eyes? Against [the] Holy-One of Israel!",
+      "literary": "Whom have you taunted, whom blasphemed?\nAgainst whom did you raise your voice\nand lift your eyes on high? Against the Holy One of Israel!",
+      "dynamic": "Whom have you mocked and blasphemed?\nAgainst whom have you raised your voice\nand lifted your arrogant eyes on high? Against the Holy One of Israel!",
+      "exegetical_note": "Three poetic lines (parallel Isa 37:23, which has plene הֲרִימוֹתָה and אֶל־קְדוֹשׁ for MT 2 Kgs עַל־קְדוֹשׁ). Overrides automated gloss ‘spring’ on עֵינֶיךָ (עַיִן H5869, ‘your eyes’). The distinctively Isaianic divine epithet קְדוֹשׁ יִשְׂרָאֵל (‘the Holy One of Israel,’ occurring 25× in Isaiah and only here in the Books of Kings) sharply rebukes Sennacherib’s hubris."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2KI-19-P3",
+      "is_poetry": true,
+      "analytical": "By [the] hand of your messengers you have reproached [the] Lord, and you said,\n‘With [the] multitude of my chariots I have ascended [the] height of [the] mountains,\n[the] farthest-recesses of Lebanon;\nand I will cut-down [the] height of its cedars, [the] choicest of its cypresses,\nand I will enter [the] lodging-place of its farthest-limit, [the] forest of its lush-orchard.",
+      "literary": "By the hand of your envoys you have taunted the Lord, and said,\n‘With my throng of chariots I have scaled the mountain heights,\nthe remotest flanks of Lebanon.\nI will fell its towering cedars, the finest of its cypresses;\nI will reach its farthest lodging, its lush forest.",
+      "dynamic": "Through your messengers you have insulted the Lord, boasting,\n‘With my vast fleet of chariots I have climbed to the highest mountain peaks,\nto the remotest reaches of Lebanon.\nI will cut down its tallest cedars and its finest cypress trees;\nI will push into its remotest lodge, into its lush forest.",
+      "exegetical_note": "Five poetic lines. Contains standalone H136 אֲדֹנָי (‘Lord,’ second of only 2 occurrences in 2 Kings alongside 7:6), locked as ‘Lord’ across all three tiers (Swete LXX reads κύριόν σου ‘your lord’). Masoretic Ketiv/Qere pair: Ketiv ברכב (‘with my chariot,’ possibly dittography before רִכְבִּי) vs Qere בְּרֹב (‘with the multitude/abundance of [my chariots],’ matching Swete ἐν τῷ πλήθει and parallel Isa 37:24); all three primary tiers follow Qere. Overrides automated homograph gloss ‘honeycomb’ on יַעַר (יַעַר I H3293, ‘forest, thicket,’ Swete δρυμοῦ). Parallel Isa 37:24 exhibits three small lexical variants: עֲבָדֶיךָ (‘your servants’) for מַלְאָכֶיךָ (‘your messengers’), מִבְחַר for מִבְחוֹר, and וְאָבוֹא מְרוֹם קִצּוֹ (‘and I will enter the height of its border’) for MT 2 Kgs וְאָבוֹאָה מְלוֹן קִצֹּה (‘the lodging-place of its farthest limit’). Assyrian royal inscriptions frequently boasted of driving chariots across impenetrable mountains and harvesting Lebanon’s prized cedars and cypresses. Swete shifts tenses and person across the boast: future ἀναβήσομαι (‘I will ascend’) for MT qatal עָלִיתִי, aorist ἔκοψα (‘I cut down’) for MT וְאֶכְרֹת, 3ms aorist ἦλθεν (‘he came’) for MT 1cs וְאָבוֹאָה, and δρυμοῦ καὶ Καρμήλου (‘forest and Carmel’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "2KI-19-P3",
+      "is_poetry": true,
+      "analytical": "I have dug [wells] and drunk foreign waters,\nand I will dry-up with [the] sole of my feet all [the] Nile-streams of Egypt.’",
+      "literary": "I dug wells and drank strange waters;\nwith the soles of my feet I will parch every stream of Egypt.’",
+      "dynamic": "I have dug wells and drunk water in foreign lands,\nand with the soles of my feet I will dry up every stream of Egypt.’",
+      "exegetical_note": "Two poetic lines completing Sennacherib’s quoted boast. Qal קַרְתִּי (קוּר I H6979, ‘bore, dig [wells]’) is misunderstood by Swete LXX as ἔψυξα (‘I cooled,’ confusing it with קָרַר ‘be cool’). Parallel Isa 37:25 omits זָרִים (‘foreign,’ present in MT 2 Kgs and Swete ἀλλότρια). The poetic name מָצוֹר (H4693, singular counterpart of מִצְרַיִם ‘Egypt,’ playing on מָצוֹר ‘fortress/siege,’ hence Swete περιοχῆς) pairs with יְאֹרֵי (‘Nile-streams/canals,’ H2975) to depict the emperor boasting of godlike mastery over Egypt’s waters. Swete reads aorist ἐξηρήμωσα (‘I dried up’) for MT yiqtol וְאַחְרִב and singular τοῦ ποδός μου (‘my foot’) for MT plural פְּעָמַי."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "2KI-19-P3",
+      "is_poetry": true,
+      "analytical": "Have you not heard? From afar\nI did it; from days of old I formed it.\nNow I have brought it [to pass], that you should be to crash-into-ruins\nfortified cities [into] ruined heaps.",
+      "literary": "Have you not heard? From afar\nI wrought it; from days of old I fashioned it.\nNow I have brought it to pass, that you might crush\nfortified cities into mounds of ruin.",
+      "dynamic": "Have you not heard? Long ago\nI ordained this; from ancient times I planned it.\nNow I have brought it to pass, using you to reduce\nfortified cities into piles of rubble.",
+      "exegetical_note": "Four poetic lines marking Yahweh’s devastating counter-answer to Sennacherib: Assyria is no autonomous world-conqueror, but a tool foreordained from ancient days (לְמֵרָחוֹק ... לְמִימֵי קֶדֶם) by the God of Israel (honoring glossary עָשָׂה H6213 and יָצַר H3335 ‘form/fashion/plan’). Parallel Isa 37:26 displays minor orthographic variants (הֲלוֹא, אוֹתָהּ, מִימֵי, הֲבֵאתִיהָ, and uncontracted Hiphil infinitive לְהַשְׁאוֹת for MT 2 Kgs contracted לַהְשׁוֹת from שָׁאָה H7582 ‘crash into ruins’). Swete LXX lacks the opening clause הֲלֹא־שָׁמַעְתָּ לְמֵרָחוֹק אֹתָהּ עָשִׂיתִי לְמִימֵי קֶדֶם, beginning abruptly at ἔπλασα αὐτήν (‘I formed it’), then reading συνήγαγον αὐτήν (‘I gathered it’) and ἐπάρσεις ἀπὸ οἰκεσιῶν μαχίμων (‘risings from warlike dwellings’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "2KI-19-P3",
+      "is_poetry": true,
+      "analytical": "And their inhabitants, short of hand, were dismayed and put-to-shame;\nthey became vegetation of [the] field and green-growth of tender-grass,\ngrass of [the] rooftops and a blighted-thing before standing-grain.",
+      "literary": "Their inhabitants, feeble of hand, were dismayed and shamed;\nthey became wild herbage of the field and tender green shoots,\nrooftop grass, blighted before the standing grain.",
+      "dynamic": "Their helpless inhabitants were terrified and put to shame;\nthey became as frail as wild plants and tender green shoots,\nlike grass sprouting on rooftops, scorched before it can grow.",
+      "exegetical_note": "Three poetic lines explaining why conquered peoples fell so easily before Assyria: Yahweh himself sapped their strength. The concrete idiom קִצְרֵי־יָד (literally ‘short of hand,’ Swete ἠσθένησαν τῇ χειρί) means powerless/helpless. Crucially, line 3 in MT 2 Kgs reads וּשְׁדֵפָה (‘and a blighted/scorched thing,’ H7711, struck by the hot east wind before maturing into standing grain קָמָה H7054), whereas parallel Isa 37:27 reads וּשְׁדֵמָה (‘and a field/terrace’) and וָבֹשׁוּ for MT 2 Kgs וַיֵּבֹשׁוּ; Swete renders πάτημα (‘trampling’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "2KI-19-P3",
+      "is_poetry": true,
+      "analytical": "Yet your sitting-down and your going-out and your coming-in I know,\nand your raging against me.",
+      "literary": "Your sitting, your going forth, and your coming in—I know them,\nand all your raging against me.",
+      "dynamic": "Yet I know when you sit down, when you go out, and when you come in,\nand how fiercely you rage against me.",
+      "exegetical_note": "Two poetic lines (parallel Isa 37:28, plene וּבוֹאֲךָ). The threefold merism of infinitives—‘your sitting down, your going out, and your coming in’ (echoing Ps 139:2–3; Deut 28:6)—declares Yahweh’s total omniscience over every campaign and movement of the Assyrian king, culminating in Hithpael infinitive הִתְרַגֶּזְךָ (רָגַז H7264, ‘your raging/blustering’ against Yahweh). Swete reads aorist ἔγνων (‘I knew’) for stative יָדָעְתִּי (‘I know’)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "2KI-19-P3",
+      "is_poetry": true,
+      "analytical": "Because of your raging against me\nand [because] your arrogance has come-up into my ears,\nI will put my hook in your nose and my bridle in your lips,\nand I will turn you back on the way by which you came.”",
+      "literary": "Because you have raged against me\nand your complacent pride has risen to my ears,\nI will set my hook in your nose and my bridle on your lips,\nand drive you back along the path by which you came.”",
+      "dynamic": "Because you have raged against me\nand your arrogant boasts have reached my ears,\nI will put my hook in your nose and my bit between your lips,\nand I will drag you back down the very road by which you came.”",
+      "exegetical_note": "Four poetic lines closing the locked poetic oracle (vv. 21–28, 26 lines total; parallel Isa 37:29 plene וַהֲשִׁיבֹתִיךָ). The noun שַׁאֲנַנְךָ (שַׁאֲנָן H7600, ‘complacent arrogance, insolence’; Swete τὸ στρῆνός σου) pairs with bitter poetic justice: Assyrian kings notoriously depicted themselves on reliefs leading defeated monarchs by nose-rings (חַח H2397, Swete τὰ ἄγκιστρά μου) and lip-bridles (מֶתֶג H4964, Swete χαλινὸν, omitting ‘my’)—the exact humiliation Yahweh now decrees for Sennacherib."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "2KI-19-P3",
+      "is_poetry": false,
+      "analytical": "“And this [shall be] the sign for you: eat this year [what] grows-of-itself, and in the second year [what] springs-from-the-same; and in the third year sow and reap, and plant vineyards and eat their fruit.",
+      "literary": "“This shall be your sign: this year eat what grows of itself, and in the second year what springs up from that; then in the third year sow and reap, plant vineyards, and eat their fruit.",
+      "dynamic": "“And this will be the sign for you, Hezekiah: This year you will eat what grows by itself, and in the second year what springs up from that. Then in the third year, sow your crops and harvest them, plant vineyards and eat their fruit.",
+      "exegetical_note": "Shifts from poetry back to prose as Isaiah addresses Hezekiah directly (2ms לְּךָ ‘for you’) with a covenant sign (אוֹת H226) spanning three agricultural years after Assyria’s devastation of the Judean countryside. Overrides automated homograph gloss ‘be short’ on וְקִצְרוּ (קָצַר II H7114, ‘reap, harvest’). Infinitive absolute אָכוֹל serves as an imperative/jussive (‘eat’). Two rare agricultural nouns denote volunteer crops: סָפִיחַ (H5599, growth from spilled grain, Lev 25:5) and סָחִישׁ (H7823, second-year aftergrowth—spelled by metathesis as שָׁחִיס in parallel Isa 37:30). Swete turns the imperatives זִרְעוּ וְקִצְרוּ וְנִטְעוּ into nouns (σπορὰ καὶ ἄμητος καὶ φυτεία, ‘sowing and reaping and planting’)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "2KI-19-P3",
+      "is_poetry": false,
+      "analytical": "And [the] surviving-remnant of [the] house of Judah that remains shall again [take] root downward and produce fruit upward.",
+      "literary": "Once more the surviving remnant of the house of Judah shall strike root downward and bear fruit upward.",
+      "dynamic": "Once again the surviving remnant of the house of Judah will strike deep roots downward and bear abundant fruit upward.",
+      "exegetical_note": "Overrides automated gloss ‘between’ on בֵּית (H1004, ‘house of Judah’). The agricultural promise of v. 29 blossoms into an organic metaphor for national renewal: the ‘escaped remnant’ (פְּלֵיטָה H6413 + Niphal participle הַנִּשְׁאָרָה ‘that remains’) will send roots deep into the soil and flourish above ground once more (parallel Isa 37:31 verbatim)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "2KI-19-P3",
+      "is_poetry": false,
+      "analytical": "For from Jerusalem shall go-forth a remnant, and a band-of-survivors from Mount Zion; [the] zeal of YHWH of Hosts shall do this.”",
+      "literary": "For from Jerusalem a remnant shall go forth, and survivors from Mount Zion. The zeal of Yahweh of Hosts will bring this to pass.”",
+      "dynamic": "For a remnant will go out from Jerusalem, and survivors from Mount Zion. The passionate zeal of Yahweh of Hosts will make this happen.”",
+      "exegetical_note": "Contains H3068 #16 of 19 (יְהוָה). Masoretic Ketiv/Qere (qĕrê wĕlōʾ kĕtîb — ‘read but not written’): Ketiv omits צְבָאוֹת (not written in the consonantal text of 2 Kings), while Qere supplies צְבָאוֹת (‘of Hosts,’ H6635); all three primary tiers follow Qere (‘YHWH of Hosts’ / ‘Yahweh of Hosts,’ matching glossary צָבָא). Both parallel Isa 37:32 (which writes צְבָאוֹת directly in the consonantal text) and Swete LXX 2 Kgs 19:31 (Κυρίου τῶν δυνάμεων, kaige rendering) confirm the full divine title. Echoes the messianic promise of Isa 9:6 [EV 9:7] (‘the zeal of Yahweh of Hosts will do this’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "2KI-19-P4",
+      "is_poetry": false,
+      "analytical": "“Therefore thus says YHWH concerning [the] king of Assyria: ‘He shall not come into this city, nor shoot an arrow there, nor come-before it [with] a shield, nor pour-out a siege-mound against it.",
+      "literary": "“Therefore thus declares Yahweh concerning the king of Assyria: ‘He shall not enter this city, nor loose an arrow there, nor confront it with a shield, nor heap up a siege ramp against it.",
+      "dynamic": "“Therefore this is what Yahweh says concerning the king of Assyria: ‘He will not enter this city or shoot a single arrow into it. He will not march up to it with shields or build a siege ramp against it.",
+      "exegetical_note": "WLC paragraph start (fourth of 4 in ch. 19). Contains H3068 #17 of 19 (יְהוָה). Four rapid negations (לֹא ... וְלֹא ... וְלֹא ... וְלֹא) forbid every hallmark of Assyrian siege warfare known from the Lachish reliefs: entry, archer volleys (Hiphil יוֹרֶה, יָרָה I H3384 ‘shoot’), heavy shield-walls (מָגֵן H4043), and earthen siege ramps (סֹלְלָה H5550). Curiously, Swete LXX misreads opening לָכֵן (‘therefore’) as לֹא־כֵן (οὐχ οὕτως ‘not so’) and reads masculine αὐτὸν (‘him’) for MT feminine יְקַדְּמֶנָּה (‘it,’ referring to the city)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "2KI-19-P4",
+      "is_poetry": false,
+      "analytical": "By the way that he came, by it he shall return; and into this city he shall not come,’ [is the] utterance of YHWH.",
+      "literary": "By the road he came on, by that same road he shall return; he shall not enter this city,’ declares Yahweh.",
+      "dynamic": "By the very road he came on, he will return; he will never set foot inside this city,’ declares Yahweh.",
+      "exegetical_note": "Contains H3068 #18 of 19 (יְהוָה). MT reads yiqtol יָבֹא (past/customary force ‘that he came’ here; parallel Isa 37:34 and Swete ἦλθεν read qatal/aorist בָּא). Concludes with the solemn prophetic oracle formula נְאֻם־יְהוָה (‘utterance/declaration of Yahweh,’ H5002)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "2KI-19-P4",
+      "is_poetry": false,
+      "analytical": "‘For I will defend this city to save it, for my own sake and for [the] sake of David my servant.’”",
+      "literary": "‘For I will shield this city to save it—for my own sake and for the sake of my servant David.’”",
+      "dynamic": "‘For I will shield this city and save it—for the sake of my own honor and for the sake of my servant David.’”",
+      "exegetical_note": "Honors glossary עֶבֶד (H5650, ‘servant’). Qal weqatal וְגַנּוֹתִי (גָּנַן H1598, ‘cover over, shield, defend’; Swete ὑπερασπιῶ, omitting לְהוֹשִׁיעָהּ ‘to save it’) grounds Jerusalem’s miraculous preservation in two ultimate theological anchors: Yahweh’s own vindicated honor (לְמַעֲנִי) and his everlasting covenant oath to David (2 Sam 7:12–16; 1 Kgs 11:36; 15:4). Parallel Isa 37:35 reads עַל־הָעִיר for MT 2 Kgs אֶל־הָעִיר."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "2KI-19-P4",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass on that night that [the] angel of YHWH went-out and struck-down in [the] camp of Assyria one hundred eighty-five thousand; and when they rose-early in the morning, behold, all of them [were] dead corpses.",
+      "literary": "That very night the angel of Yahweh went forth and struck down one hundred and eighty-five thousand in the camp of Assyria. When they rose early in the morning, there they all lay—dead corpses.",
+      "dynamic": "That very night the angel of Yahweh went out and struck down 185,000 soldiers in the Assyrian camp. When the survivors got up early the next morning, all around them were dead bodies.",
+      "exegetical_note": "Contains H3068 #19 of 19 (יְהוָה). Honors glossary מַלְאַךְ יְהוָה (H4397 + H3068, ‘angel of Yahweh’) and מַחֲנֶה (H4264, ‘camp’). The opening temporal clause וַיְהִי בַּלַּיְלָה הַהוּא (‘And it came to pass on that night,’ evocative of Passover deliverance in Exod 12:29) is distinctive to 2 Kings (omitted in parallel Isa 37:36). Impersonal 3mp וַיַּשְׁכִּימוּ (‘and they arose early’) refers to surviving soldiers or Judean onlookers discovering the scene, expressed with stark Hebrew pleonasm: פְּגָרִים מֵתִים (‘dead corpses,’ Swete σώματα νεκρά)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "2KI-19-P4",
+      "is_poetry": false,
+      "analytical": "So Sennacherib king of Assyria broke-camp and departed and returned, and he dwelt in Nineveh.",
+      "literary": "So Sennacherib king of Assyria broke camp, departed, and returned to dwell in Nineveh.",
+      "dynamic": "So King Sennacherib of Assyria broke camp, withdrew, and returned home to Nineveh, where he remained.",
+      "exegetical_note": "Three rapid sequential wayyiqtol verbs (וַיִּסַּע וַיֵּלֶךְ וַיָּשָׁב ‘pulled up tent-pegs, went, and returned,’ matching Swete καὶ ἀπῆρεν καὶ ἐπορεύθη καὶ ἀπέστρεψεν) highlight the haste of Sennacherib’s withdrawal from Judah back to his grand imperial capital Nineveh (נִינְוֵה H5210) on the Tigris. Notably, Sennacherib’s own prism annals claim heavy tribute from Hezekiah yet never claim the capture of Jerusalem."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "2KI-19-P4",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, while he [was] bowing-down [in the] house of Nisroch his god, that Adrammelech and Sharezer his sons struck him down with the sword; and they themselves escaped [to the] land of Ararat. And Esarhaddon his son became-king in his place.",
+      "literary": "And while he was bowing in worship inside the house of Nisroch his god, Adrammelech and Sharezer, his sons, struck him down with the sword and fled to the land of Ararat. Then Esarhaddon his son took the throne in his place.",
+      "dynamic": "One day, while Sennacherib was worshiping in the temple of his god Nisroch, his sons Adrammelech and Sharezer struck him down with the sword and fled to the land of Ararat. Then his son Esarhaddon became king in his place.",
+      "exegetical_note": "Contains H430 #14 of 14 (אֱלֹהָיו, singular ‘his god’). Masoretic Ketiv/Qere (qĕrê wĕlōʾ kĕtîb — ‘read but not written’): Ketiv omits בָּנָיו (not written in the consonantal text of 2 Kings), while Qere supplies בָּנָיו (‘his sons,’ H1121); all three primary tiers follow Qere. Both parallel Isa 37:38 (which writes בָּנָיו in the consonantal text) and Swete LXX 2 Kgs 19:37 (οἱ υἱοὶ αὐτοῦ) confirm the reading. Overrides automated gloss ‘between’ on בֵּית (H1004, ‘house/temple’). Historically, Sennacherib’s assassination took place twenty years after the 701 BCE campaign, in January 681 BCE (corroborated by the Babylonian Chronicle and Esarhaddon’s Nineveh prism naming Arda-Mulissi, corresponding to biblical Adrammelech), compressed telescopically by the narrator to showcase the exact fulfillment of Isaiah’s sword-oracle in v. 7—and the ultimate irony that Sennacherib’s own god Nisroch (נִסְרֹךְ H5268; Swete Ἐσδρὰχ, possibly a distortion of Ninurta or Nusku) could not save him inside his own temple. Ararat (אֲרָרָט H780) is ancient Urartu (eastern Anatolia/Armenia); Esarhaddon (אֵסַר־חַדֹּן H634, Akkadian Aššur-aḫa-iddina) reigned over Assyria 681–669 BCE."
+    }
+  ]
+}

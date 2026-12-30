@@ -1,0 +1,287 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 17,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-17-P1",
+      "title": "The Bronze Censers Hammered into Altar Plating",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "NUM-17-P2",
+      "title": "The Congregation’s Revolt and Aaron’s Atonement in the Plague",
+      "start_verse": 6,
+      "end_verse": 15
+    },
+    {
+      "id": "NUM-17-P3",
+      "title": "Aaron’s Budding Almond Staff",
+      "start_verse": 16,
+      "end_verse": 26
+    },
+    {
+      "id": "NUM-17-P4",
+      "title": "Israel’s Terrified Cry Before the Tabernacle",
+      "start_verse": 27,
+      "end_verse": 28
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-17-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "WLC opens a major paragraph break immediately following the fiery destruction of the two hundred fifty censer-bearers (16:35). CHAPTER AUDIT: Numbers 17 (MT) contains 28 prose verses (0 poetic), 395 WLC tokens, strictly 14× H3068 (יְהוָה at vv. 1, 3, 5 bis, 6, 7, 9, 11, 16, 22, 24, 25, 26, and 28), 0× H430, 0× H136, 0 Masoretic Ketiv/Qere pairs, and 5 WLC paragraph starts (vv. 1, 9, 16, 25, and 27). CRITICAL 15-VERSE MT vs. ENGLISH/SWETE LXX CHAPTER-BOUNDARY SHIFT ALERT: Masoretic Numbers 17:1–15 corresponds to English and Swete LXX 16:36–50 (completing the aftermath of Korah’s rebellion), while MT 17:16–28 corresponds to English and Swete LXX 17:1–13 (Aaron’s budding staff). Consequently, Swete LXX readings for MT 17:1–15 are absent from the chapter 17 source file, whereas the 13 Swete LXX strings stored at vv. 1–13 of the chapter 17 source file actually translate MT 17:16–28 (shifted by -15). VERIFIED QUMRAN DSS BOUNDS FOR NUMBERS 17: Only 4QNumᵇ (4Q27, DJD XII, pre-Samaritan) survives in this chapter, strictly at MT 17:12–15 (= Eng 16:47–50) and MT 17:16–17 (= Eng 17:1–2); 4Q27 is completely lacunose at MT 17:1–11 and 17:18–28, and 4QLev-Numᵃ (4Q23) has zero extant text in Numbers 17."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-17-P1",
+      "is_poetry": false,
+      "analytical": "“Speak to Eleazar son of Aaron the priest, and let him lift-up the censers [firepans] from among the burning, and the fire scatter out-yonder, for they have-become-holy—",
+      "literary": "“Tell Eleazar son of Aaron the priest to take up the censers out of the charred remains, and scatter the coals at a distance, for the censers have become holy.",
+      "dynamic": "“Tell Eleazar son of Aaron the priest to pull the censers out of the smoldering ashes and scatter the coals far away, because the censers have become sacred.",
+      "exegetical_note": "MT 17:2 (= Eng/LXX 16:37; note that the Swete LXX string aligned at v. 2 in the chapter 17 source file actually translates MT 17:17). Eleazar—rather than high priest Aaron, who must avoid all corpse contamination (Lev 21:10–12; cf. Num 19:3)—is commissioned to retrieve the bronze censers (מַחְתֹּת, H4289, ‘firepans/censers’) from the charred scene (הַשְּׂרֵפָה, H8316, ‘the burning’). Hebrew shifts smoothly from 3ms Hiphil jussive וְיָרֵם (‘let him lift up/remove,’ רוּם H7311) to direct 2ms imperative זְרֵה (‘scatter,’ זָרָה H2219) with הָלְאָה (‘farther out / at a distance,’ H1973), ordering the unauthorized fire to be dispersed outside sacred bounds. The Qal stative qatal כִּי קָדֵשׁוּ (‘for they have become holy,’ קָדַשׁ H6942) expresses contagious holiness (cf. Exod 29:37; Lev 6:27): although offered by rebels, the metal vessels were presented before Yahweh and therefore can never revert to profane use."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-17-P1",
+      "is_poetry": false,
+      "analytical": "[as for] the censers [firepans] of these sinners at-the-cost-of their lives [souls], let them make them [into] hammered-out plates [sheets], a plating for the altar, for they presented them before [the face of] YHWH and they became-holy; and they shall be for a sign to [the] sons of Israel.”",
+      "literary": "As for the censers of these men who sinned at the cost of their lives, let them be hammered into thin plates as a plating for the altar, for they offered them before Yahweh, and so they became holy. Thus they shall serve as a sign to the people of Israel.”",
+      "dynamic": "Take the censers of those men who sinned at the cost of their lives, and have them hammered into thin sheets to overlay the altar. Because those censers were presented before Yahweh, they have become holy, and they will serve as a warning sign to the Israelites.”",
+      "exegetical_note": "MT 17:3 (= Eng/LXX 16:38). Opening אֵת מַחְתּוֹת stands either in apposition to הַמַּחְתֹּת in v. 2 or as an emphatic casus pendens resumed by אֹתָם (‘them’). The phrase הַחַטָּאִים הָאֵלֶּה בְּנַפְשֹׁתָם employs beth pretii (‘at the cost of their lives,’ BDB בְּ III.3; cf. 1 Kgs 2:23; Prov 7:23). OSHB parses וְעָשׂוּ as 2mp imperative (Vqv2mp), though its vocalization (qamets under ayin) is morphologically Qal weqatal 3cp (‘and they shall make,’ impersonal ‘let them make’). CRITICAL OSHB OVERRIDE: רִקֻּעֵי פַחִים pairs the OT hapax רִקֻּעַ (H7555, ‘hammered-out sheet,’ from רָקַע ‘beat out’) with פַּח II (H6341b, ‘thin metal plate/sheet,’ cf. Exod 39:3)—overriding OSHB’s erroneous homograph gloss ‘bird-trap’ (H6341a). The hammered plating (צִפּוּי, H6826) turns the rebels’ instruments into a permanent visual sign (אוֹת, H226) on the bronze altar."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-17-P1",
+      "is_poetry": false,
+      "analytical": "And Eleazar the priest took the bronze censers [firepans] which those-who-were-burned had presented, and they hammered-them-out [as] a plating for the altar,",
+      "literary": "So Eleazar the priest took the bronze censers that those who were burned had presented, and they hammered them out as a plating for the altar,",
+      "dynamic": "So Eleazar the priest collected the bronze censers that the burned men had brought, and they hammered them into sheets to overlay the altar,",
+      "exegetical_note": "MT 17:4 (= Eng/LXX 16:39). Specifies for the first time that the rebels’ censers were made of bronze (נְחֹשֶׁת, H5178), matching the bronze altar of burnt offering in the courtyard (Exod 27:1–2). The substantivized Qal passive participle הַשְּׂרֻפִים (‘those who had been burned,’ שָׂרַף H8313) recalls the fire from Yahweh in 16:35. Plural Piel wayyiqtol וַיְרַקְּעוּם (‘and they hammered them out,’ רָקַע H7554, cognate with רִקֻּעֵי in v. 3 and רָקִיעַ ‘expanse’ in Gen 1:6) is an indefinite plural denoting skilled metalworkers acting under Eleazar’s supervision."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-17-P1",
+      "is_poetry": false,
+      "analytical": "[as] a memorial [reminder] to [the] sons of Israel, in-order that no outsider [unauthorized] man who [is] not from [the] seed [offspring] of Aaron may draw-near to turn-into-smoke incense before [the face of] YHWH, and [so that] he may not become like Korah and like his congregation—just as YHWH had spoken by [the] hand of Moses to him.",
+      "literary": "to be a reminder to the people of Israel, so that no outsider who is not of the offspring of Aaron should draw near to burn incense before Yahweh, and so become like Korah and his company—just as Yahweh had spoken to him through Moses.",
+      "dynamic": "as a lasting reminder to the Israelites. No unauthorized person—no one outside the descendants of Aaron—is ever to approach to burn incense before Yahweh, or he will suffer the fate of Korah and his followers. All this was done just as Yahweh had instructed Eleazar through Moses.",
+      "exegetical_note": "MT 17:5 (= Eng/LXX 16:40). Syntactically continues v. 4 in apposition (זִכָּרוֹן, H2146, ‘memorial/reminder’), defining the legal boundary: no אִישׁ זָר (‘outsider / unauthorized person,’ זוּר H2114)—explicitly glossed as anyone not of Aaron’s lineage (זֶרַע אַהֲרֹן)—may approach to offer incense. OSHB OVERRIDES: לְהַקְטִיר (H6999, Hiphil infinitive construct of קָטַר) prints noun gloss ‘incense’ instead of the verb ‘burn incense / turn into smoke’ (contrast H6999 of sacrificial fat in 18:17); קֹרַח (H7141) prints ‘baldness’ instead of proper name ‘Korah.’ The closing indirect object לוֹ (‘to him’) refers back to Eleazar (v. 2), who received Yahweh’s directive through Moses (בְּיַד־מֹשֶׁה, lit. ‘by the hand of Moses’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-17-P2",
+      "is_poetry": false,
+      "analytical": "And all [the] congregation of [the] sons of Israel grumbled [murmured] on the next-day against Moses and against Aaron, saying, “You [pl.] have put-to-death the people of YHWH!”",
+      "literary": "The next day, the entire congregation of the people of Israel grumbled against Moses and Aaron: “You have killed Yahweh’s people!”",
+      "dynamic": "The very next day, the entire Israelite community grumbled against Moses and Aaron, shouting, “You have killed Yahweh’s people!”",
+      "exegetical_note": "MT 17:6 (= Eng/LXX 16:41). Despite witnessing the earth open and divine fire fall (16:31–35), the whole congregation (כָּל־עֲדַת בְּנֵי־יִשְׂרָאֵל) erupts in mass mutiny the very next morning (מִמָּחֳרָת, H4283). Niphal וַיִּלֹּנוּ employs לוּן II (H3885, ‘grumble/murmur,’ distinct from homograph לוּן I ‘spend the night’ in 22:8). The explicit subject pronoun אַתֶּם (‘you yourselves’) before Hiphil הֲמִתֶּם (‘have put to death,’ מוּת H4191) charges Moses and Aaron personally with slaying ‘the people of Yahweh’ (עַם יְהוָה; override OSHB gloss ‘kinsman’ on H5971)—ironically blaming the mediators for a judgment executed directly by Yahweh."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-17-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when the congregation assembled against Moses and against Aaron, that they turned toward [the] tent of meeting; and behold, the cloud covered it, and [the] glory of YHWH appeared.",
+      "literary": "When the congregation had assembled against Moses and Aaron, they turned toward the tent of meeting, and suddenly the cloud covered it, and the glory of Yahweh appeared.",
+      "dynamic": "As the community gathered in opposition against Moses and Aaron, they looked toward the tent of meeting. Suddenly the cloud covered it, and the glory of Yahweh appeared.",
+      "exegetical_note": "MT 17:7 (= Eng/LXX 16:42). Temporal בְּהִקָּהֵל הָעֵדָה pairs the verb קָהַל (H6950, Niphal ‘assemble [hostilely]’) with locked עֵדָה (H5712, ‘congregation’), echoing the rebellious gatherings of Exod 32:1 and Num 16:3, 19. Plural וַיִּפְנוּ (‘and they turned,’ פָּנָה H6437) can refer either to Moses and Aaron turning toward Yahweh’s sanctuary for refuge or to the entire crowd turning as the theophanic cloud (הֶעָנָן, H6051) suddenly enveloped the tent of meeting (אֹהֶל מוֹעֵד) and the glory of Yahweh (כְּבוֹד יְהוָה, H3519) blazed forth in judgment (cf. 14:10; 16:19; 20:6)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-17-P2",
+      "is_poetry": false,
+      "analytical": "And Moses and Aaron came to [the] front [face] of [the] tent of meeting.",
+      "literary": "Then Moses and Aaron came to the front of the tent of meeting.",
+      "dynamic": "Moses and Aaron went up to the front of the tent of meeting.",
+      "exegetical_note": "MT 17:8 (= Eng/LXX 16:43). Singular Qal wayyiqtol וַיָּבֹא agrees grammatically with the first element of the compound subject ‘Moses and Aaron’ (standard Hebrew syntax; cf. Exod 15:1; Num 12:1). Approaching אֶל־פְּנֵי אֹהֶל מוֹעֵד (‘to the front of the tent of meeting’) places the two leaders directly before the manifesting glory of Yahweh to receive his verdict and intercede."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-17-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "MT 17:9 (= Eng/LXX 16:44). WLC opens a paragraph break introducing Yahweh’s brief, urgent command to withdraw before imminent destruction (v. 10). Five-token formula וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹר; notice Yahweh addresses Moses alone even though both Moses and Aaron stand before the tent (v. 8), yet v. 10 immediately uses a 2mp imperative (הֵרֹמּוּ) encompassing both brothers."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-17-P2",
+      "is_poetry": false,
+      "analytical": "“Get-yourselves-up [withdraw] from [the] midst of this congregation, that I may consume them in a moment!” And they fell upon their faces.",
+      "literary": "“Get away from among this congregation, that I may consume them in an instant!” And they fell on their faces.",
+      "dynamic": "“Step back from this community so that I can destroy them in an instant!” At once Moses and Aaron fell facedown.",
+      "exegetical_note": "MT 17:10 (= Eng/LXX 16:45). CRITICAL OSHB OVERRIDE: Niphal imperative 2mp הֵרֹמּוּ (רָמַם H7426, cognate with רוּם; cf. Ezek 10:15, 17, 19) prints automated gloss ‘be exalted,’ whereas in context with מִתּוֹךְ (‘from the midst of’) it means ‘lift yourselves up and get away / withdraw,’ closely paralleling הִבָּדְלוּ (‘separate yourselves’) in 16:21. Piel cohortative וַאֲכַלֶּה (‘that I may consume/destroy,’ כָּלָה H3615) with כְּרָגַע (‘in an instant/moment,’ H7281) repeats the exact threat of 16:21, and Moses and Aaron respond immediately with silent prostration (וַיִּפְּלוּ עַל־פְּנֵיהֶם, cf. 14:5; 16:22) before acting swiftly in v. 11."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-17-P2",
+      "is_poetry": false,
+      "analytical": "And Moses said to Aaron, “Take the censer [firepan] and put upon it fire from upon the altar, and place incense [on it], and carry [it] quickly to the congregation and make-atonement for them; for the wrath has gone-forth from before [the face of] YHWH—the plague [blow] has begun!”",
+      "literary": "Then Moses said to Aaron, “Take the censer, put fire on it from the altar, lay incense on it, and carry it quickly to the congregation and make atonement for them; for wrath has gone out from before Yahweh—the plague has begun!”",
+      "dynamic": "Moses told Aaron, “Grab your censer, fill it with burning coals from the altar, put incense on them, and hurry out to the community to make atonement for them! Wrath has already broken out from Yahweh, and the plague has begun!”",
+      "exegetical_note": "MT 17:11 (= Eng/LXX 16:46). CRITICAL SPLIT-HOMOGRAPH OVERRIDE: Hiphil qatal הֵחֵל (H2490) prints automated gloss ‘pollute; defile; profane,’ but here and in v. 12 it is חָלַל IV (‘has begun,’ BDB H2490d)—contrast חָלַל III (‘profane’) at 18:32! Five rapid imperatives propel Aaron into action: קַח (‘take’), תֶן (‘put’), שִׂים (‘place’), הוֹלֵךְ (Hiphil of הָלַךְ, ‘carry/bring’; SP reads Qal ולך ‘and go’), and כַּפֵּר (‘make atonement,’ כָּפַר H3722). Strikingly, the very ritual medium of censer and incense that brought death to unauthorized Korahites (16:17–18, 35) becomes the instrument of life in the hands of the legitimate high priest. Both הַקֶּצֶף (‘the wrath,’ H7110; cf. 1:53; 18:5) and הַנָּגֶף (‘the plague/blow,’ H5063) carry the definite article, marking the well-known divine outbreak already underway."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-17-P2",
+      "is_poetry": false,
+      "analytical": "And Aaron took [it] just as Moses had spoken, and he ran into [the] midst of the assembly; and behold, the plague [blow] had begun among the people! And he put the incense [on the fire] and made-atonement for the people.",
+      "literary": "So Aaron took it just as Moses had said, and ran right into the assembly; and indeed, the plague had already begun among the people. He put on the incense and made atonement for the people.",
+      "dynamic": "Aaron did just as Moses instructed and ran straight into the middle of the assembly, where the plague had already started striking the people. He placed the incense on the coals and made atonement for the people.",
+      "exegetical_note": "MT 17:12 (= Eng/LXX 16:47). CRITICAL SPLIT-HOMOGRAPH OVERRIDE: הֵחֵל (H2490) again means ‘had begun’ (חָלַל IV), NOT ‘profane’; also override OSHB gloss ‘kinsman’ on הָעָם (H5971, ‘the people,’ bis). The verb וַיָּרָץ (‘and he ran,’ רוּץ H7323) vividly depicts the aged high priest sprinting without regard for personal danger into the stricken assembly (הַקָּהָל, H6951) to shield the very people who had just accused him of murder (v. 6). VERIFIED QUMRAN WITNESS: 4QNumᵇ (4Q27, DJD XII, pre-Samaritan) becomes physically extant at MT 17:12–15 (= Eng 16:47–50), continuing into MT 17:16–17."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-17-P2",
+      "is_poetry": false,
+      "analytical": "And he stood between the dead and between the living, and the plague was restrained [checked].",
+      "literary": "He stood between the dead and the living, and the plague was stopped.",
+      "dynamic": "He stood between the dead and the living, and the plague came to a halt.",
+      "exegetical_note": "MT 17:13 (= Eng/LXX 16:48; note that the Swete LXX string aligned at v. 13 in the chapter 17 source file actually translates MT 17:28). OSHB OVERRIDE: הַחַיִּים (H2416) prints automated gloss ‘kinsfolk’ instead of ‘the living.’ One of the most dramatic tableaus of priestly mediation in the Hebrew Bible: Aaron physically stations himself (וַיַּעֲמֹד, עָמַד H5975) at the advancing front of death—between the fallen corpses (הַמֵּתִים) and the survivors (הַחַיִּים)—and Niphal וַתֵּעָצַר (עָצַר H6113, ‘was restrained/checked/stopped,’ echoed in Ps 106:30 of Phinehas) halts the plague (הַמַּגֵּפָה, H4046). Extant in 4QNumᵇ (4Q27)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-17-P2",
+      "is_poetry": false,
+      "analytical": "And those who died by the plague were fourteen thousand and seven hundred, besides those who died on-account-of [the] matter of Korah.",
+      "literary": "Now those who died in the plague numbered fourteen thousand seven hundred, besides those who died in the affair of Korah.",
+      "dynamic": "Yet fourteen thousand seven hundred people died in that plague, in addition to those who had died because of Korah’s rebellion.",
+      "exegetical_note": "MT 17:14 (= Eng/LXX 16:49). Records the staggering toll of 14,700 dead (אַרְבָּעָה עָשָׂר אֶלֶף וּשְׁבַע מֵאוֹת) from the brief interval before Aaron’s incense halted the plague, explicitly distinguishing them from the casualties of Korah’s uprising (עַל־דְּבַר־קֹרַח, lit. ‘on account of the matter of Korah,’ 16:31–35; override OSHB gloss ‘baldness’ on H7141). Extant in 4QNumᵇ (4Q27); note that from v. 14 through v. 28 the chapter 17 source file has no aligned Swete LXX text because of the -15 chapter shift."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-17-P2",
+      "is_poetry": false,
+      "analytical": "And Aaron returned to Moses, to [the] entrance of [the] tent of meeting, and the plague had been restrained [checked].",
+      "literary": "Then Aaron returned to Moses at the entrance of the tent of meeting, for the plague had been stopped.",
+      "dynamic": "Then Aaron returned to Moses at the entrance of the tent of meeting, after the plague had stopped.",
+      "exegetical_note": "MT 17:15 (= Eng/LXX 16:50, closing chapter 16 in English and Septuagint versification). The disjunctive vav-plus-noun circumstantial clause וְהַמַּגֵּפָה נֶעֱצָרָה (Niphal qatal 3fs in pause, ‘and the plague had been stopped/checked’) seals the episode and prepares for Yahweh’s constructive, bloodless vindication of Aaron’s priesthood in vv. 16–26. Extant in 4QNumᵇ (4Q27)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-17-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "MT 17:16 = English and Swete LXX 17:1! WLC opens a major paragraph break introducing the sign of the twelve staffs. SWETE LXX ALIGNMENT ALERT: Swete LXX 17:1 (Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων) corresponds to MT 17:16 (shifted to v. 1 in the chapter 17 source file due to the 15-verse MT vs. LXX boundary shift); likewise every subsequent verse MT 17:v (v = 16..28) corresponds to Swete LXX 17:(v-15). VERIFIED QUMRAN WITNESS: 4QNumᵇ (4Q27, DJD XII) preserves MT 17:16–17 (= Eng 17:1–2), then is completely lacunose for MT 17:18–28."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-17-P3",
+      "is_poetry": false,
+      "analytical": "“Speak to [the] sons of Israel and take from them a staff, a staff for [each] house of a father, from all their chieftains [leaders] according to [the] house of their fathers—twelve staffs; each man’s name you shall write upon his staff.",
+      "literary": "“Speak to the people of Israel, and collect from them twelve staffs—one staff for each ancestral house, from all their leaders according to their ancestral houses. Write each man’s name on his staff,",
+      "dynamic": "“Speak to the Israelites and collect twelve staffs from them—one from the leader of each ancestral tribe. Write each leader’s name on his own staff,",
+      "exegetical_note": "MT 17:17 = Eng/Swete LXX 17:2 (shifted -15: Λάλησον τοῖς υἱοῖς Ἰσραήλ, καὶ λάβε παρ᾽ αὐτῶν ῥάβδον, ῥάβδον κατ᾽ οἴκους πατριῶν παρὰ πάντων τῶν ἀρχόντων αὐτῶν, κατ᾽ οἴκους πατριῶν αὐτῶν, δώδεκα ῥάβδους· καὶ ἑκάστου τὸ ὄνομα αὐτοῦ ἐπίγραψον ἐπὶ τῆς ῥάβδου). THEMATIC WORDPLAY: Hebrew מַטֶּה (H4294, 4× here) denotes both a chieftain’s ‘staff/rod’ of authority and a ‘tribe’ (as a branch of Israel; cf. Num 1–2, 13; 18:2), so each leader’s inscribed staff physically embodies his entire tribe. Distributive repetition מַטֶּה מַטֶּה means ‘one staff apiece.’ OSHB OVERRIDES: בֵּית (H1004, bis) prints ‘between’ instead of ‘house,’ and נְשִׂיאֵהֶם (H5387) prints ‘rising mist; vapour’ instead of ‘their leaders/chieftains.’ Final extant verse of 4QNumᵇ (4Q27) in chapter 17."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-17-P3",
+      "is_poetry": false,
+      "analytical": "And the name of Aaron you shall write upon [the] staff of Levi, for [there shall be] one staff for [the] head of [the] house of their fathers.",
+      "literary": "and write Aaron’s name on the staff of Levi; for there shall be one staff for the head of each of their ancestral houses.",
+      "dynamic": "and write Aaron’s name on the staff of Levi, because there must be one staff for the head of each ancestral tribe.",
+      "exegetical_note": "MT 17:18 = Eng/Swete LXX 17:3 (shifted -15: καὶ τὸ ὄνομα Ἀαρὼν ἐπίγραψον ἐπὶ τῆς ῥάβδου Λευεί· ἔστιν γὰρ ῥάβδος μία, κατὰ φυλὴν οἴκου πατριῶν αὐτῶν δώσουσιν, supplying δώσουσιν ‘they shall give’ and rendering לְרֹאשׁ as κατὰ φυλήν ‘by tribe’). The phrase עַל־מַטֵּה לֵוִי brilliantly exploits both senses of מַטֶּה (‘upon the staff of [the tribe of] Levi’). Placing Aaron’s name alone on the single staff of Levi settles not only inter-tribal rivalry (Dathan and Abiram of Reuben) but also intra-Levitical rivalry (Korah’s claim to priesthood), confirming Aaron as head of Levi’s ancestral house. OSHB OVERRIDES: לְרֹאשׁ (H7218) prints proper name ‘Rôsh’ instead of ‘head,’ and בֵּית (H1004) prints ‘between’ instead of ‘house.’"
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-17-P3",
+      "is_poetry": false,
+      "analytical": "And you shall deposit [place] them in [the] tent of meeting before [the face of] the testimony, where I meet-by-appointment with you [pl.] there.",
+      "literary": "Then deposit them in the tent of meeting before the testimony, where I meet with you.",
+      "dynamic": "Then place them inside the tent of meeting in front of the covenant tablets, where I meet with you.",
+      "exegetical_note": "MT 17:19 = Eng/Swete LXX 17:4 (shifted -15: καὶ θήσεις αὐτὰς ἐν τῇ σκηνῇ τοῦ μαρτυρίου κατέναντι τοῦ μαρτυρίου, ἐν οἷς γνωσθήσομαί σοι ἐκεῖ, rendering אִוָּעֵד as passive ‘I will be made known to you [sg.],’ echoing Exod 25:22 LXX). Hiphil weqatal וְהִנַּחְתָּם (נוּחַ/יָנַח H3240, ‘deposit/place [for safekeeping]’) designates placement before הָעֵדוּת (‘the testimony,’ H5715—the covenant tablets inside the ark). Notice the cognate paronomasia uniting אֹהֶל מוֹעֵד (‘tent of meeting,’ H4150) with Niphal אִוָּעֵד (‘I meet by appointment,’ יָעַד H3259; cf. Exod 25:22; 29:42; 30:6, 36)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-17-P3",
+      "is_poetry": false,
+      "analytical": "And it shall be [that] the man whom I choose—his staff shall sprout [bud]; and I will cause-to-subside from upon me the grumblings [murmurings] of [the] sons of Israel, which they [are] grumbling against you [pl.].”",
+      "literary": "And the staff of the man whom I choose shall sprout. Thus I will silence from before me the grumblings of the people of Israel, that they keep grumbling against you.”",
+      "dynamic": "The staff belonging to the man I choose will sprout! In this way I will put an end to the constant grumbling of the Israelites against you.”",
+      "exegetical_note": "MT 17:20 = Eng/Swete LXX 17:5 (shifted -15: καὶ ἔσται ὁ ἄνθρωπος ὃν ἐὰν ἐκλέξωμαι αὐτόν, ἡ ῥάβδος αὐτοῦ ἐκβλαστήσει· καὶ περιελῶ ἀπ᾽ ἐμοῦ τὸν γογγυσμὸν τῶν υἱῶν Ἰσραήλ, ἃ αὐτοὶ γογγύζουσιν ἐφ᾽ ὑμῖν). Fronted casus pendens הָאִישׁ אֲשֶׁר אֶבְחַר־בּוֹ (‘the man whom I choose,’ echoing בָּחַר in 16:5, 7) is resumed by מַטֵּהוּ יִפְרָח (‘his staff shall sprout,’ פָּרַח H6524). The rare Hiphil weqatal וַהֲשִׁכֹּתִי (שָׁכַךְ H7918, sole Hiphil in OT; Qal denotes subsiding floodwaters in Gen 8:1 and abating royal fury in Esth 2:1; 7:10) vividly portrays Yahweh causing Israel’s surging complaints (תְּלֻנּוֹת, H8519, paired with continuous Hiphil participle מַלִּינִם from לוּן II H3885) to subside and die down off his presence (מֵעָלַי)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-17-P3",
+      "is_poetry": false,
+      "analytical": "And Moses spoke to [the] sons of Israel, and all their chieftains [leaders] gave to him a staff for one chieftain, a staff for [each] one chieftain, according to [the] house of their fathers—twelve staffs; and [the] staff of Aaron [was] in [the] midst of their staffs.",
+      "literary": "So Moses spoke to the people of Israel, and all their leaders gave him staffs, one for each leader according to their ancestral houses—twelve staffs in all; and the staff of Aaron was among their staffs.",
+      "dynamic": "Moses relayed this to the Israelites, and each of their tribal leaders handed him a staff—one for each ancestral tribe, twelve staffs in all—and Aaron’s staff was placed right among theirs.",
+      "exegetical_note": "MT 17:21 = Eng/Swete LXX 17:6 (shifted -15: καὶ ἐλάλησεν Μωυσῆς τοῖς υἱοῖς Ἰσραήλ· καὶ ἔδωκαν αὐτῷ πάντες οἱ ἄρχοντες αὐτῶν ῥάβδον, τῷ ἄρχοντι τῷ ἑνὶ ῥάβδον κατὰ ἄρχοντα, κατ᾽ οἴκους πατριῶν αὐτῶν, ιβ᾽ ῥάβδους· Καὶ ἡ ῥάβδος Ἀαρὼν ἀνὰ μέσον τῶν ῥάβδων αὐτῶν). Distributive repetition מַטֶּה לְנָשִׂיא אֶחָד מַטֶּה לְנָשִׂיא אֶחָד (‘a staff for each single leader’) emphasizes full tribal participation. Interpreters debate whether Aaron’s staff was counted within the twelve (treating Joseph as one ancestral house) or added as a thirteenth alongside Ephraim and Manasseh; the phrasing בְּתוֹךְ מַטּוֹתָם (‘in the midst of their staffs’) stresses equal, impartial placement before Yahweh. OSHB OVERRIDES: נָשִׂיא (H5387, 3×) prints ‘rising mist; vapour,’ and בֵּית (H1004) prints ‘between.’"
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-17-P3",
+      "is_poetry": false,
+      "analytical": "And Moses deposited [placed] the staffs before [the face of] YHWH in [the] tent of the testimony.",
+      "literary": "And Moses deposited the staffs before Yahweh in the tent of the testimony.",
+      "dynamic": "Moses placed all the staffs before Yahweh inside the tent of the testimony.",
+      "exegetical_note": "MT 17:22 = Eng/Swete LXX 17:7 (shifted -15: καὶ ἀπέθηκεν Μωυσῆς τὰς ῥάβδους ἔναντι Κυρίου ἐν τῇ σκηνῇ τοῦ μαρτυρίου). Uses the specific sanctuary designation אֹהֶל הָעֵדֻת (‘tent of the testimony,’ cf. 9:15; 17:23; 18:2), highlighting the presence of the covenant tablets before which Yahweh’s verdict will be rendered overnight."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NUM-17-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass on the next-day that Moses came into [the] tent of the testimony, and behold, [the] staff of Aaron for [the] house of Levi had sprouted—and it brought-forth a bud, and blossomed a blossom, and ripened almonds!",
+      "literary": "On the next day Moses went into the tent of the testimony, and there the staff of Aaron for the house of Levi had sprouted: it had sent out buds, broken into blossom, and yielded ripe almonds.",
+      "dynamic": "The next day, when Moses entered the tent of the testimony, he saw that Aaron’s staff for the house of Levi had sprouted! It had put out buds, burst into blossoms, and produced ripe almonds.",
+      "exegetical_note": "MT 17:23 = Eng/Swete LXX 17:8 (shifted -15: καὶ ἐγένετο τῇ ἐπαύριον καὶ εἰσῆλθεν Μωυσῆς καὶ Ἀαρὼν εἰς τὴν σκηνὴν τοῦ μαρτυρίου, καὶ ἰδοὺ ἐβλάστησεν ἡ ῥάβδος Ἀαρὼν εἰς οἶκον Λευεί, καὶ ἐξήνεγκεν βλαστὸν καὶ ἐξήνθησεν ἄνθη καὶ ἐβλάστησεν κάρυα). Notice two Swete LXX divergences: LXX adds ‘and Aaron’ (καὶ Ἀαρών) entering with Moses and translates שְׁקֵדִים (‘almonds,’ H8247) as generic κάρυα (‘nuts’). In MT, Aaron’s dead wooden staff displays the entire botanical life cycle overnight in four escalating clauses: Qal פָּרַח (‘sprouted,’ H6524), Hiphil וַיֹּצֵא פֶרַח (‘put forth buds,’ H6525), Hiphil וַיָּצֵץ צִיץ (‘produced blossoms,’ H6692 + H6731—notably צִיץ also names the high priest’s golden diadem plate in Exod 28:36; 39:30), and Qal וַיִּגְמֹל שְׁקֵדִים (‘ripened/bore almonds,’ גָּמַל H1580 ‘bring to maturity/ripen,’ cf. Isa 18:5). Almond blossoms adorn the sanctuary lampstand (Exod 25:33–34), symbolize Yahweh’s watchfulness (שָׁקֵד/שֹׁקֵד, Jer 1:11–12), and are recalled in Heb 9:4. Override OSHB gloss ‘between’ on לְבֵית (H1004)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "NUM-17-P3",
+      "is_poetry": false,
+      "analytical": "And Moses brought-out all the staffs from before [the face of] YHWH to all [the] sons of Israel; and they looked [saw], and each man took his staff.",
+      "literary": "Then Moses brought out all the staffs from before Yahweh to all the people of Israel; and they looked, and each man took his own staff.",
+      "dynamic": "Moses brought all the staffs out from Yahweh’s presence to all the Israelites. They saw what had happened, and each leader took back his own staff.",
+      "exegetical_note": "MT 17:24 = Eng/Swete LXX 17:9 (shifted -15: καὶ ἐξήνεγκεν Μωυσῆς πάσας τὰς ῥάβδους ἀπὸ προσώπου Κυρίου πρὸς πάντας υἱοὺς Ἰσραήλ· καὶ εἶδον, καὶ ἔλαβεν ἕκαστος τὴν ῥάβδον αὐτοῦ). The public inspection (וַיִּרְאוּ, ‘and they saw’) leaves zero ambiguity: eleven dry staffs return barren to their tribal chieftains, while Aaron’s alone teems with spring life, vindicating his exclusive priestly calling before the entire nation."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "NUM-17-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Put-back [return] [the] staff of Aaron before [the face of] the testimony for a keeping [safekeeping], as a sign to [the] sons of rebellion, so that you may bring-to-an-end their grumblings [murmurings] from upon me, and they shall not die.”",
+      "literary": "And Yahweh said to Moses, “Put back the staff of Aaron before the testimony, to be kept as a sign for the rebels, so that you may make an end of their grumblings against me, and they may not die.”",
+      "dynamic": "Then Yahweh said to Moses, “Place Aaron’s staff back in front of the covenant tablets to be preserved as a warning sign for these rebels. This will put an end to their grumbling against me, so that they will not die.”",
+      "exegetical_note": "MT 17:25 = Eng/Swete LXX 17:10 (shifted -15: καὶ εἶπεν Κύριος πρὸς Μωυσῆν Ἀπόθες τὴν ῥάβδον Ἀαρὼν ἐνώπιον τῶν μαρτυρίων εἰς διατήρησιν, σημεῖον τοῖς υἱοῖς τῶν ἀνηκόων· καὶ παυσάσθω ὁ γογγυσμὸς αὐτῶν ἀπ᾽ ἐμοῦ, καὶ οὐ μὴ ἀποθάνωσιν). WLC opens a paragraph break. Aaron’s staff is placed permanently לְמִשְׁמֶרֶת (‘for safekeeping,’ H4931, matching the jar of manna in Exod 16:32–34; cf. Heb 9:4) as a sign (אוֹת, matching 17:3) for בְּנֵי־מֶרִי (‘sons of rebellion,’ i.e., ‘rebels,’ H4805; cf. Ezek 2:5–8). While MT vocalizes וּתְכַל as 2ms Piel of כָּלָה (‘that you may end their grumblings’), Swete LXX (καὶ παυσάσθω ὁ γογγυσμὸς αὐτῶν) and Samaritan vocalization reflect intransitive Qal 3fs (‘and let their grumbling cease from me’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "NUM-17-P3",
+      "is_poetry": false,
+      "analytical": "And Moses did [so]; just as YHWH commanded him, so he did.",
+      "literary": "Thus Moses did; just as Yahweh commanded him, so he did.",
+      "dynamic": "Moses did exactly as Yahweh had commanded him.",
+      "exegetical_note": "MT 17:26 = Eng/Swete LXX 17:11 (shifted -15: καὶ ἐποίησεν Μωυσῆς καὶ Ἀαρὼν καθὰ συνέταξεν κύριος τῷ Μωυσῇ, οὕτως ἐποίησαν—once again adding ‘and Aaron’ and pluralizing the verbs, as in MT 17:23 / LXX 17:8). Standard Priestly compliance formula framing the execution of Yahweh’s command (cf. Exod 40:16; Num 1:54). OSHB OVERRIDE: כֵּן (H3651) prints erroneous gloss ‘forasmuch as’ instead of ‘so/thus.’"
+    },
+    {
+      "verse": 27,
+      "pericope_id": "NUM-17-P4",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel spoke to Moses, saying, “Behold, we have expired! We have perished! All of us, we have perished!",
+      "literary": "Then the people of Israel said to Moses, “Look, we are perishing! We are undone—all of us are undone!",
+      "dynamic": "Then the Israelites cried out to Moses, “Look, we are dying! We are doomed—every last one of us is doomed!",
+      "exegetical_note": "MT 17:27 = Eng/Swete LXX 17:12 (shifted -15: Καὶ εἶπαν οἱ υἱοὶ Ἰσραὴλ πρὸς Μωυσῆν λέγοντες Ἰδοὺ ἐξανηλώμεθα, ἀπολώλαμεν, παρανηλώμεθα). WLC opens a paragraph break for Israel’s terrified outcry, which swings from brazen egalitarian presumption (16:3) to despairing dread of God’s lethal holiness. Three rapid, asyndetic Qal qatal 1cp verbs—גָּוַעְנוּ (‘we have expired,’ גָּוַע H1478), אָבַדְנוּ (‘we have perished,’ אָבַד H6), and pausal כֻּלָּנוּ אָבָדְנוּ (‘all of us have perished’)—use the perfect of imminent certainty to express overwhelming panic."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "NUM-17-P4",
+      "is_poetry": false,
+      "analytical": "Everyone who approaches—who comes-near at all—to [the] dwelling-place [tabernacle] of YHWH dies! Are we to be finished-off [completely] to expire?”",
+      "literary": "Everyone who comes near, who comes near at all to the tabernacle of Yahweh, dies! Are we all to perish completely?”",
+      "dynamic": "Anyone who even comes near the tabernacle of Yahweh will die! Are we all going to be wiped out?”",
+      "exegetical_note": "MT 17:28 = Eng/Swete LXX 17:13 (shifted -15: πᾶς ὁ ἁπτόμενος τῆς σκηνῆς Κυρίου ἀποθνήσκει· ἕως εἰς τέλος ἀποθάνωμεν; simplifying doubled הַקָּרֵב הַקָּרֵב to singular ὁ ἁπτόμενος ‘everyone who touches’). Emphatic repetition of verbal adjective הַקָּרֵב הַקָּרֵב (קָרֵב H7131, ‘who approaches, who comes at all near’) conveys breathless terror over approaching מִשְׁכַּן יְהוָה (‘the tabernacle of Yahweh,’ H4908). The rhetorical question הַאִם תַּמְנוּ לִגְוֺעַ (תָּמַם H8552 ‘be completely finished’ + infinitive לִגְוֺעַ H1478 ‘to expire’) asks whether Israel is doomed to die out to the last person—forming the direct narrative catalyst for Numbers 18, where Yahweh appoints priests and Levites as a protective buffer shielding the nation from lethal encroachment."
+    }
+  ]
+}

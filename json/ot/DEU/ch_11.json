@@ -1,0 +1,329 @@
+{
+  "book_code": "DEU",
+  "book_name": "Deuteronomy",
+  "chapter": 11,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DEU-11-P1",
+      "title": "Love Yahweh and Remember His Mighty Deeds",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "DEU-11-P2",
+      "title": "Foot-Irrigated Egypt and Rain-Watered Canaan",
+      "start_verse": 10,
+      "end_verse": 12
+    },
+    {
+      "id": "DEU-11-P3",
+      "title": "The Second Shema: Rain in Season and Diligent Instruction",
+      "start_verse": 13,
+      "end_verse": 21
+    },
+    {
+      "id": "DEU-11-P4",
+      "title": "Promise of Territorial Expansion and Victory",
+      "start_verse": 22,
+      "end_verse": 25
+    },
+    {
+      "id": "DEU-11-P5",
+      "title": "The Choice of Blessing and Curse at Mount Gerizim and Mount Ebal",
+      "start_verse": 26,
+      "end_verse": 32
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DEU-11-P1",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall love YHWH your [sg.] God, and you [sg.] shall keep his charge [requirement], and his statutes, and his judgments [ordinances], and his commandments, all the days.",
+      "literary": "Therefore you shall love Yahweh your God, and keep his charge, his statutes, his ordinances, and his commandments at all times.",
+      "dynamic": "Therefore love Yahweh your God, and always keep his charge, his statutes, his ordinances, and his commands.",
+      "exegetical_note": "WLC paragraph start drawing the covenant imperative directly from Yahweh’s mighty deeds celebrated in 10:21–22. Qal weqatal וְאָהַבְתָּ (locked אָהַב H157, ‘love,’ echoing 6:5) joins the cognate figura etymologica וְשָׁמַרְתָּ מִשְׁמַרְתּוֹ (locked שָׁמַר H8104 + מִשְׁמֶרֶת H4931, ‘keep his charge/requirement,’ echoing Gen 26:5; Lev 8:35) and a comprehensive fourfold Deuteronomic legal catalog (charge, statutes חֻקָּה H2708, ordinances מִשְׁפָּט H4941, commandments מִצְוָה H4687). Notice Swete LXX omits the fourth noun וּמִצְוֺתָיו (‘and his commandments’). Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). CHAPTER AUDIT: Deuteronomy 11 comprises 32 prose verses (0 poetic throughout), 508 WLC tokens, strictly 18× H3068 (יְהוָה), 0× H3069/H136/H410, 13× H430 (אֱלֹהִים: 11× ‘God’ + 2× ‘gods’ at 11:16#8 and 11:28#19), 0 Ketiv/Qere pairs, 6 WLC paragraph starts (vv. 1, 10, 13, 22, 26, 29), and 32/32 Swete LXX verse alignment (with one localized clause-boundary shift at 11:15–16). VERIFIED QUMRAN DSS BOUNDS FOR DEUTERONOMY 11 (DJD I, VI, IX, XIV): biblical scrolls 4QDeutᶜ (4Q30) strictly at 11:2–4, 9–13, 18–19; 4QDeutʲ (4Q37) at 11:6–10, 12–13 (with a tentative fragment at 11:21); 4QDeutᵏ¹ (4Q38) at 11:6–13; 4QpaleoDeutʳ (4Q45, Paleo-Hebrew script) at 11:28, 30; Greek parchment fragment 4QLXXDeut (4Q122) strictly at 11:4 ONLY; and 1QDeutᵃ (1Q4) at 11:27–30; liturgical phylacteries 4QPhyl A (4Q128) across 11:1–21, 4QPhyl C (4Q130) across 11:13–21, and mezuzah 4QMez B (4Q150) at 11:1–2."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DEU-11-P1",
+      "is_poetry": false,
+      "analytical": "And know today—for not with your [pl.] sons [am I speaking], who have not known and who have not seen—the discipline of YHWH your [pl.] God, his greatness, his strong [mighty] hand, and his outstretched arm,",
+      "literary": "Acknowledge today—since I am not addressing your children, who neither knew nor witnessed it—the discipline of Yahweh your God, his greatness, his mighty hand, and his outstretched arm,",
+      "dynamic": "Recognize today—I am not speaking to your children, who never knew or witnessed it—the discipline of Yahweh your God, his greatness, his mighty hand, and his outstretched arm,",
+      "exegetical_note": "Shifts via Numeruswechsel from 2ms (v. 1) to 2mp across vv. 2–9 and launches an extended periodic sentence (vv. 2–7) whose parenthetical ellipsis כִּי לֹא אֶת־בְּנֵיכֶם (preposition אֵת H854 ‘with [your children],’ supplying ‘am I speaking’) resolves dramatically in v. 7 (‘for it is your own eyes that have seen’). Noun מוּסַר (מוּסָר H4148, ‘discipline / instructive correction,’ cognate with יָסַר in 8:5; Swete LXX παιδίαν) frames Israel’s Exodus and wilderness history as formative divine pedagogy, paired with the classic liberation refrain (גָּדְלוֹ, יָדוֹ הַחֲזָקָה, וּזְרֹעוֹ הַנְּטוּיָה). Swete LXX shifts אֱלֹהֵיכֶם to 2ms τοῦ θεοῦ σου. Contains H3068 and H430. Extant in biblical scroll 4QDeutᶜ (4Q30, 11:2–4) and liturgical witnesses 4QPhyl A (4Q128) and 4QMez B (4Q150, ending at 11:2)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DEU-11-P1",
+      "is_poetry": false,
+      "analytical": "and his signs and his deeds which he did in [the] midst of Egypt to Pharaoh king of Egypt and to all his land,",
+      "literary": "his signs and the deeds he performed within Egypt against Pharaoh, king of Egypt, and his entire land;",
+      "dynamic": "his signs and the deeds he performed in Egypt against Pharaoh king of Egypt and his entire land,",
+      "exegetical_note": "Continues the direct-object catalog begun in v. 2, pairing אֹתֹתָיו (‘his signs,’ אוֹת H226) with מַעֲשָׂיו (‘his deeds,’ מַעֲשֶׂה H4639)—whereas Swete LXX harmonizes the second noun to the familiar pairing τὰ σημεῖα ... καὶ τὰ τέρατα (‘his signs and his wonders,’ cf. 4:34; 6:22). Extant in biblical scroll 4QDeutᶜ (4Q30, 11:2–4) and phylactery 4QPhyl A (4Q128)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DEU-11-P1",
+      "is_poetry": false,
+      "analytical": "and what he did to [the] army of Egypt, to its horses and to its chariots, when he caused [the] waters of [the] Sea of Reeds [Red Sea] to overflow upon their faces in their pursuing after you [pl.], and YHWH destroyed them until this day;",
+      "literary": "what he did to Egypt’s army, its horses and its chariots—how he sent the waters of the Red Sea surging over them as they chased after you, so that Yahweh destroyed them to this day;",
+      "dynamic": "and what he did to the Egyptian army, its horses, and its chariots—how he swept the waters of the Red Sea over them as they pursued you, so that Yahweh destroyed them to this very day;",
+      "exegetical_note": "Recalls the deliverance at Exod 14:26–28 with the vivid Hiphil qatal הֵצִיף (צוּף H6687, ‘caused to overflow / flooded over,’ occurring in Hiphil only here and 2 Kgs 6:6; Swete LXX ἐπέκλυσεν) and יַם־סוּף (lit. ‘Sea of Reeds,’ traditionally ‘Red Sea,’ Swete LXX τῆς θαλάσσης τῆς ἐρυθρᾶς). Swete LXX reverses the order to ‘chariots and horses’ and repeats τὴν δύναμιν αὐτῶν (‘their force’). Contains H3068 (יְהוָה). VERIFIED QUMRAN WITNESSES: Extant in Hebrew scroll 4QDeutᶜ (4Q30, ending this segment at 11:4), phylactery 4QPhyl A (4Q128), AND as the SOLE surviving verse of the early 2nd-century BCE Greek parchment manuscript 4QLXXDeut (4Q122, DJD IX)!"
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DEU-11-P1",
+      "is_poetry": false,
+      "analytical": "and what he did for you [pl.] in the wilderness until your [pl.] coming as far as this place;",
+      "literary": "and what he did for you in the wilderness until you came to this place;",
+      "dynamic": "and what he did for you in the wilderness until you arrived at this place;",
+      "exegetical_note": "Encapsulates forty years of wilderness sustenance, protection, and discipline (cf. 1:31; 8:2–4) culminating at ‘this place’ (the Plains of Moab, 1:5; 29:1). Overrides automated OSHB homograph gloss ‘mouth’ on בַּמִּדְבָּר (H4057a, ‘in the wilderness’). Swete LXX shifts לָכֶם (‘for you’) to 1cp ἡμῖν (‘for us’). Extant in liturgical phylactery 4QPhyl A (4Q128); all biblical Qumran scrolls are lacunose at 11:5."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DEU-11-P1",
+      "is_poetry": false,
+      "analytical": "and what he did to Dathan and to Abiram, [the] sons of Eliab son of Reuben—how the earth opened its mouth and swallowed them, and their households, and their tents, and every living-thing [substance] that [was] at their feet, in [the] midst of all Israel.",
+      "literary": "and what he did to Dathan and Abiram, sons of Eliab, son of Reuben—when the earth parted its mouth and swallowed them, along with their households, their tents, and every living creature in their train, in the middle of all Israel.",
+      "dynamic": "and what he did to Dathan and Abiram, the sons of Eliab from the tribe of Reuben, when the earth split open its mouth right in the middle of all Israel and swallowed them along with their households, their tents, and every living creature that followed them.",
+      "exegetical_note": "Recalls the terrifying judgment of Num 16, naming strictly the Reubenite rebels Dathan and Abiram while omitting the Levite Korah—closely paralleling Ps 106:17 and reflecting Num 16:31–35 (where the earth specifically swallowed the Reubenite tents while fire consumed Korah’s censer-bearers, and Korah’s line survived per Num 26:11). RARE LEXEME: Masculine noun הַיְקוּם (יְקוּם H3351, ‘living thing / subsisting creature / substance,’ occurring ONLY 3× in the entire OT: Gen 7:4, 23 of every living creature erased in the Flood, and here; Swete LXX ὑπόστασιν) pairs with the idiom אֲשֶׁר בְּרַגְלֵיהֶם (lit. ‘that was at their feet,’ i.e., ‘that followed in their train / belonged to them’). Overrides automated OSHB gloss ‘between’ on בָּתֵּיהֶם (בַּיִת H1004a, ‘their households’) and etymologies on אֲבִירָם (H48), אֱלִיאָב (H446), and יִשְׂרָאֵל (H3478). Extant in biblical scrolls 4QDeutʲ (4Q37, 11:6–10) and 4QDeutᵏ¹ (4Q38, 11:6–13), plus phylactery 4QPhyl A (4Q128)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DEU-11-P1",
+      "is_poetry": false,
+      "analytical": "For your [pl.] eyes [are] the ones seeing [that have seen] all the great work of YHWH which he has done.",
+      "literary": "For your very own eyes are the ones that have witnessed every great deed Yahweh performed.",
+      "dynamic": "Yes, it was your own eyes that saw every great deed Yahweh performed!",
+      "exegetical_note": "Delivers the emphatic resolution to the suspended sentence begun in v. 2: כִּי עֵינֵיכֶם הָרֹאֹת (‘for your own eyes are the ones that have seen,’ overriding automated gloss ‘spring’ on עֵינֵיכֶם, עַיִן H5869), addressing those alive on the Plains of Moab who experienced the Exodus as youths and witnessed the wilderness years firsthand (cf. 1:39; 5:3). Swete LXX pluralizes מַעֲשֵׂה to πάντα τὰ ἔργα (‘all the works’), omits הַגָּדֹל (‘great’), and adds ὑμῖν σήμερον (‘for you today’). Contains H3068 (יְהוָה). Extant in 4QDeutʲ (4Q37), 4QDeutᵏ¹ (4Q38), and 4QPhyl A (4Q128)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DEU-11-P1",
+      "is_poetry": false,
+      "analytical": "Therefore you [pl.] shall keep all the commandment which I [am] commanding you [sg.] today, so that you [pl.] may be strong, and go-in and take-possession-of the land into which you [pl.] [are] crossing-over there to possess it,",
+      "literary": "Therefore keep the entire commandment that I command you today, so that you may be strong, enter, and take possession of the land you are crossing over to possess,",
+      "dynamic": "Therefore carefully obey the entire command that I am giving you today, so that you will have the strength to enter and take possession of the land you are crossing over to claim,",
+      "exegetical_note": "Applies the eyewitness appeal of vv. 2–7 directly to present obedience via collective singular כָּל־הַמִּצְוָה (‘all the commandment,’ cf. 6:1, 25; 8:1), exhibiting brief mid-verse Numeruswechsel (2ms מְצַוְּךָ inside 2mp clauses) and double locked verb יָרַשׁ (H3423, ‘take possession of’). SWETE LXX HARMONIZATION: Swete LXX replaces MT לְמַעַן תֶּחֶזְקוּ (‘so that you may be strong,’ חָזַק H2388) with ἵνα ζῆτε καὶ πολυπλασιασθῆτε (‘so that you may live and be multiplied,’ harmonized from 8:1), pluralizes ‘all his commandments,’ and explicitly supplies τὸν Ἰορδάνην (‘crossing over the Jordan’). Extant in 4QDeutʲ (4Q37), 4QDeutᵏ¹ (4Q38), and 4QPhyl A (4Q128)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DEU-11-P1",
+      "is_poetry": false,
+      "analytical": "and so that you [pl.] may prolong days upon the ground which YHWH swore to your [pl.] fathers to give to them and to their seed [offspring]—a land flowing with milk and honey.",
+      "literary": "and so that you may prolong your days upon the land that Yahweh swore to give your fathers and their offspring—a land flowing with milk and honey.",
+      "dynamic": "and so that you may live long in the land that Yahweh swore to give your ancestors and their descendants—a land flowing with milk and honey.",
+      "exegetical_note": "Links covenant fidelity to enduring tenure upon the promised soil: Hiphil תַּאֲרִיכוּ יָמִים (‘prolong days,’ אָרַךְ H748, echoing 4:40; 5:16; 6:2) on locked אֲדָמָה (H127, ‘ground/land’), grounded in the patriarchal oath to Abraham, Isaac, and Jacob and their locked זֶרַע (H2233, ‘seed/offspring’) and crowned with the classic fertility refrain אֶרֶץ זָבַת חָלָב וּדְבָשׁ (‘a land flowing with milk and honey,’ Exod 3:8; Deut 6:3). Swete LXX adds μετ᾽ αὐτούς (‘after them’). Contains H3068 (יְהוָה). Extant in 4QDeutᶜ (4Q30, 11:9–13), 4QDeutʲ (4Q37), 4QDeutᵏ¹ (4Q38), and 4QPhyl A (4Q128)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DEU-11-P2",
+      "is_poetry": false,
+      "analytical": "For the land into which you [sg.] [are] entering there to possess it [is] not like [the] land of Egypt from which you [pl.] came-out, where you [sg.] would sow your [sg.] seed and water [irrigate] [it] with your [sg.] foot like a garden of herbs [vegetables].",
+      "literary": "For the land you are entering to possess is not like the land of Egypt from which you came out, where you would sow your seed and irrigate it with your foot like a vegetable garden.",
+      "dynamic": "For the land you are entering to possess is not like the land of Egypt that you left behind, where you planted your seed and had to irrigate it with your foot like a vegetable garden.",
+      "exegetical_note": "WLC paragraph start opening a celebrated ecological theology (vv. 10–12) contrasting Egypt’s predictable river-canal labor with Canaan’s direct reliance on rain from heaven. Preserves Pentateuchal Qere Perpetuum 3fs הִוא (referring to feminine הָאָרֶץ) and mid-verse Numeruswechsel (2ms אַתָּה ... זַרְעֲךָ ... בְרַגְלְךָ alongside 2mp יְצָאתֶם). The vivid agricultural idiom וְהִשְׁקִיתָ בְרַגְלְךָ כְּגַן הַיָּרָק (Hiphil שָׁקָה H8248 ‘irrigate’ + רֶגֶל H7272 ‘foot’; גַּן הַיָּרָק H1588 + H3419 ‘garden of herbs/vegetables,’ cf. 1 Kgs 21:2) describes Egyptian farmers channeling Nile basin water into field furrows by kicking open and stamping shut small mud sluices with their feet (or working foot-powered water-lifting devices). Swete LXX shifts the farming clauses to impersonal 3mp (σπείρωσιν ... ποτίζωσιν τοῖς ποσὶν αὐτῶν). Extant in 4QDeutᶜ (4Q30), 4QDeutʲ (4Q37, ending this segment at 11:10), 4QDeutᵏ¹ (4Q38), and 4QPhyl A (4Q128)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DEU-11-P2",
+      "is_poetry": false,
+      "analytical": "Rather, the land into which you [pl.] [are] crossing-over there to possess it [is] a land of hills [mountains] and valleys; from [the] rain of the heavens it drinks water—",
+      "literary": "Rather, the land you are crossing over to possess is a land of hills and valleys, drinking water from heaven’s rain—",
+      "dynamic": "No, the land you are crossing over to possess is a land of mountains and valleys that drinks its water from the rain of heaven.",
+      "exegetical_note": "Sets Canaan’s varied highland topography (הָרִים וּבְקָעֹת, הַר H2022 + בִּקְעָה H1237) in sharp relief against Egypt’s flat Nile delta (v. 10), vividly personifying the land as drinking water directly from heaven’s rain (לִמְטַר הַשָּׁמַיִם תִּשְׁתֶּה־מָּיִם, מָטָר H4306 + שָׁתָה H8354; Swete LXX πίεται ὕδωρ). Because Canaan has no Nile river system, its daily agricultural survival depends transparently on Yahweh’s rain—making seasonal weather a direct gauge of covenant faithfulness (vv. 13–17). Extant in 4QDeutᶜ (4Q30), 4QDeutᵏ¹ (4Q38), and 4QPhyl A (4Q128)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DEU-11-P2",
+      "is_poetry": false,
+      "analytical": "a land which YHWH your [sg.] God seeks-after [cares for]; continually [the] eyes of YHWH your [sg.] God [are] upon it, from [the] beginning of the year even to [the] end of [the] year.",
+      "literary": "a land that Yahweh your God looks after; continually the eyes of Yahweh your God rest upon it, from the beginning of the year until the end of the year.",
+      "dynamic": "It is a land that Yahweh your God personally cares for; the eyes of Yahweh your God watch over it continually, from the beginning of the year to its very end.",
+      "exegetical_note": "Active Qal participle דֹּרֵשׁ (דָּרַשׁ H1875, ‘seeks after / attends to / cares for’; Swete LXX ἐπισκοπεῖται ‘watches over’) depicts Yahweh as the unceasing guardian of the Promised Land. Masoretic cantillation groups adverb תָּמִיד (H8548, ‘continually/always’) with the second clause (‘continually the eyes of Yahweh your God are upon it,’ overriding automated gloss ‘spring’ on עֵינֵי, עַיִן H5869), whereas Swete LXX attaches διὰ παντός to the first clause. Locked noun רֵאשִׁית (H7225, ‘beginning,’ here written defectively without quiescent aleph as מֵרֵשִׁית) pairs with אַחֲרִית (H319, ‘end’) in a merism encompassing the entire annual cycle. Contains 2× H3068 (יְהוָה) and 2× H430 (אֱלֹהֶיךָ). Extant in 4QDeutᶜ (4Q30), 4QDeutʲ (4Q37, 11:12–13), 4QDeutᵏ¹ (4Q38), and 4QPhyl A (4Q128)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DEU-11-P3",
+      "is_poetry": false,
+      "analytical": "And it shall come-to-pass, if hearing you [pl.] listen to my commandments which I [am] commanding you [pl.] today—to love YHWH your [pl.] God and to serve him with all your [pl.] heart and with all your [pl.] soul [life/being]—",
+      "literary": "So if you earnestly heed my commandments that I am commanding you today—loving Yahweh your God and serving him with your whole heart and your whole soul—",
+      "dynamic": "So if you faithfully obey my commands that I am giving you today—to love Yahweh your God and to serve him with your whole heart and soul—",
+      "exegetical_note": "WLC paragraph start opening the Second Paragraph of the daily Jewish Shema liturgy (11:13–21, Vehayah im shamoa—physically paired alongside 6:4–9 in Qumran phylactery 4QPhyl C [4Q130] and 4QPhyl A [4Q128]). Emphatic Qal infinitive absolute + yiqtol שָׁמֹעַ תִּשְׁמְעוּ (locked שָׁמַע H8085, ‘if hearing you listen / indeed obey’) summarizes obedience as loving and serving Yahweh with all heart and soul (echoing 6:5 and 10:12 in plural 2mp; Swete LXX levels pronouns in vv. 13–15 to 2ms, adds ‘all’ (πάσας), and omits the 1cs suffix on מִצְוֺתַי). Notice how Moses’s 1cs מִצְוֺתַי (‘my commandments’) transitions seamlessly into Yahweh’s direct first-person speech in vv. 14–15. Contains H3068 and H430. Extant in biblical scrolls 4QDeutᶜ (4Q30), 4QDeutʲ (4Q37), and 4QDeutᵏ¹ (4Q38, all three reaching the end of this segment at 11:13), plus phylacteries 4QPhyl A (4Q128) and 4QPhyl C (4Q130, 11:13–21)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DEU-11-P3",
+      "is_poetry": false,
+      "analytical": "then I will give [the] rain of your [pl.] land in its season, [the] early-rain and [the] latter-rain, and you [sg.] shall gather in your [sg.] grain and your [sg.] new-wine and your [sg.] fresh-oil.",
+      "literary": "then I will give your land its rain in season—autumn rain and spring rain—and you shall gather in your grain, your new wine, and your fresh oil.",
+      "dynamic": "then I will send rain on your land at the right seasons, both the autumn rain and the spring rain, so that you may gather in your grain, new wine, and olive oil.",
+      "exegetical_note": "MT FIRST-PERSON VOICE vs. SWETE LXX 3MS: In MT vv. 14–15, Yahweh speaks directly in the first person (וְנָתַתִּי ‘and I will give,’ Qal weqatal 1cs, continuing the prophetic blending begun with מִצְוֺתַי in v. 13 and echoed in דְּבָרַי in v. 18), whereas Swete LXX smooths both vv. 14 and 15 to third-person καὶ δώσει (‘and he will give’) to match the third-person mention of Yahweh in v. 13. Specifies Canaan’s two decisive rain seasons—יוֹרֶה (H3138, autumn/early rain in October–November softening the baked soil for plowing and sowing) and מַלְקוֹשׁ (H4456, spring/latter rain in March–April swelling the grain just before harvest; cf. Jer 5:24; Hos 6:3; Joel 2:23; Jas 5:7)—producing the classic covenant harvest triad of grain, new wine, and fresh oil (harmonized with 7:13). Exhibits mid-verse Numeruswechsel (2mp אַרְצְכֶם → 2ms וְאָסַפְתָּ). Extant in phylacteries 4QPhyl A (4Q128) and 4QPhyl C (4Q130)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DEU-11-P3",
+      "is_poetry": false,
+      "analytical": "And I will give grass [herbage] in your [sg.] field for your [sg.] livestock, and you [sg.] shall eat and be satisfied.",
+      "literary": "And I will give grass in your field for your livestock; you shall eat and be satisfied.",
+      "dynamic": "I will also provide grass in your fields for your livestock, and you will eat and be completely satisfied.",
+      "exegetical_note": "Six-token verse calibrated cleanly across tiers. TWO MAJOR SWETE LXX DIVERGENCES: (1) Just as in v. 14, Swete LXX smooths MT 1cs וְנָתַתִּי (‘I will give’) to 3ms καὶ δώσει (‘he will give’); (2) LOCALIZED CLAUSE-BOUNDARY SHIFT: Swete LXX detaches the closing pair וְאָכַלְתָּ וְשָׂבָעְתָּ (‘and you shall eat and be satisfied,’ אָכַל H398 + שָׂבַע H7646) from v. 15 and transfers it to the opening of v. 16 as cautionary participles (καὶ φαγὼν καὶ ἐμπλησθεὶς πρόσεχε σεαυτῷ ‘and having eaten and been filled, watch yourself,’ echoing 6:11–12 and 8:10–14). Extant in phylacteries 4QPhyl A (4Q128) and 4QPhyl C (4Q130)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DEU-11-P3",
+      "is_poetry": false,
+      "analytical": "Guard yourselves [take care] lest your [pl.] heart be enticed [deceived], and you [pl.] turn-aside and serve other gods and bow-down to them;",
+      "literary": "Guard yourselves, lest your heart be deceived, so that you turn aside, serve other gods, and bow down to them;",
+      "dynamic": "Be careful not to let your hearts be deceived, causing you to turn away, serve other gods, and bow down to them;",
+      "exegetical_note": "Niphal imperative הִשָּׁמְרוּ לָכֶם (‘guard yourselves / take care,’ locked שָׁמַר H8104, cf. 4:15; 6:12) warns Israel against seduction by Canaanite fertility cults (such as Baal, hailed by Canaanites as rider of the clouds and giver of rain). CRITICAL GLOSS OVERRIDE: Qal yiqtol יִפְתֶּה (פָּתָה H6601b, ‘be enticed / deceived / seduced,’ cf. Job 31:27) MUST override the automated OSHB homograph gloss ‘be spacious; wide; open’ (from H6601a)—though remarkably Swete LXX translates μὴ πλατυνθῇ ἡ καρδία σου (‘lest your heart be widened/puffed up’), deriving the verb from H6601a! SWETE LXX CLAUSE-BOUNDARY SHIFT: Swete LXX begins v. 16 with καὶ φαγὼν καὶ ἐμπλησθεὶς (‘and when you have eaten and been filled’), transferred from MT v. 15b. Overrides automated gloss ‘rulers; judges’ on אֱלֹהִים אֲחֵרִים (H430, lowercase foreign ‘other gods’). Extant in phylacteries 4QPhyl A (4Q128) and 4QPhyl C (4Q130)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DEU-11-P3",
+      "is_poetry": false,
+      "analytical": "then [the] anger of YHWH will burn against you [pl.], and he will shut-up [restrain] the heavens so that there will not be rain, and the ground will not yield its produce, and you [pl.] will perish quickly from upon the good land which YHWH [is] giving to you [pl.].",
+      "literary": "for then Yahweh’s anger will burn against you; he will shut the heavens so that no rain falls, the ground will yield no produce, and swiftly you will perish from the good land Yahweh is giving you.",
+      "dynamic": "for then the anger of Yahweh will blaze against you, and he will shut up the sky so that no rain falls and the soil yields no harvest. Then you will quickly perish from the good land that Yahweh is giving you.",
+      "exegetical_note": "Reverses the rainfall blessing of vv. 14–15, declaring that Yahweh alone controls the skies: וְעָצַר אֶת־הַשָּׁמַיִם (‘and he will shut up/restrain the heavens,’ עָצַר H6113, echoed in Solomon’s prayer in 1 Kgs 8:35; 2 Chr 7:13 and enacted literally in Elijah’s three-year drought in 1 Kgs 17:1; Luke 4:25; Jas 5:17). OSHB mis-parses noun אַף (H639, ‘anger/nose’) as an affirmative particle (HTa). Pairs locked אֲדָמָה (H127, ‘ground/soil’) with יְבוּלָהּ (‘its produce,’ H2981) and locked טוֹב (H2896, ‘good’). Swete LXX converts final active participle נֹתֵן (‘is giving’) to past aorist ἔδωκεν (‘gave’). Contains 2× H3068 (יְהוָה). Extant in phylacteries 4QPhyl A (4Q128) and 4QPhyl C (4Q130)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DEU-11-P3",
+      "is_poetry": false,
+      "analytical": "Therefore you [pl.] shall lay these words of mine upon your [pl.] heart and upon your [pl.] soul [life/being], and you [pl.] shall bind them for a sign upon your [pl.] hand, and they shall be for frontlets [bands] between your [pl.] eyes.",
+      "literary": "Therefore place these words of mine upon your heart and upon your soul; and you shall bind them as a sign upon your hand, and they shall serve as frontlets between your eyes.",
+      "dynamic": "Set these words of mine firmly upon your hearts and souls. Tie them as a reminder sign on your hands, and wear them as frontlets on your foreheads between your eyes.",
+      "exegetical_note": "Harmonizes closely with 6:6 and 6:8 while shifting to 2mp address, pairing לְבַבְכֶם (‘your heart’) with וְעַל־נַפְשְׁכֶם (‘and upon your soul’—a doublet Swete LXX imported backward into 6:6), and writing plene לְטוֹטָפֹת (‘frontlets / bands,’ H2903, its third and final OT occurrence alongside Exod 13:16 and Deut 6:8; Swete LXX ἀσάλευτον ‘immovable [emblem]’). Notice 1cs דְּבָרַי (‘these words of mine,’ omitted by Swete LXX τὰ ῥήματα ταῦτα ‘these words’). Overrides automated gloss traps ‘spring’ on עֵינֵיכֶם (עַיִן H5869) and ‘forasmuch as’ on עַל (H5921). Extant in biblical scroll 4QDeutᶜ (4Q30, 11:18–19) and phylacteries 4QPhyl A (4Q128) and 4QPhyl C (4Q130)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DEU-11-P3",
+      "is_poetry": false,
+      "analytical": "And you [pl.] shall teach them to your [pl.] sons, speaking of them in your [sg.] sitting in your [sg.] house, and in your [sg.] walking on the way, and in your [sg.] lying-down, and in your [sg.] rising-up.",
+      "literary": "Teach them to your children, speaking of them while you sit in your house and walk on the road, when you lie down and when you rise.",
+      "dynamic": "Teach them to your children, talking about them whenever you sit at home, whenever you travel along the road, when you lie down at night, and when you get up in the morning.",
+      "exegetical_note": "Harmonizes directly with 6:7 while substituting Deuteronomy’s signature didactic verb Piel וְלִמַּדְתֶּם (לָמַד H3925, ‘teach’—all 17 Torah occurrences appear exclusively in Deuteronomy) for the verb וְשִׁנַּנְתָּם (‘sharpen / impress diligently’) used in 6:7. Displays striking mid-verse Numeruswechsel from 2mp (וְלִמַּדְתֶּם ... בְּנֵיכֶם) back to 2ms across all four spatial and temporal merism infinitives (בְּשִׁבְתְּךָ ... וּבְקוּמֶךָ, preserved faithfully by Swete LXX ὑμῶν ... σου). Overrides automated OSHB gloss traps ‘between’ on בְּבֵיתֶךָ (בַּיִת H1004a) and ‘Leb Qamay’ on וּבְקוּמֶךָ (קוּם H6965). Extant in biblical scroll 4QDeutᶜ (4Q30, 11:18–19) and phylacteries 4QPhyl A (4Q128) and 4QPhyl C (4Q130)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "DEU-11-P3",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall write them upon [the] doorposts of your [sg.] house and on your [sg.] gates,",
+      "literary": "You shall write them upon the doorposts of your house and upon your gates,",
+      "dynamic": "Write them on the doorframes of your house and on your gates,",
+      "exegetical_note": "Five-token verse harmonized verbatim with 6:9 (differing in WLC solely by plene spelling מְזוּזוֹת, H4201, vs. defective מְזוּזֹת in 6:9), grounding the Jewish mezuzah tradition alongside civic gate remembrance (וּבִשְׁעָרֶיךָ, H8179) and flowing directly into the longevity promise of v. 21. Overrides automated glosses ‘between’ on בֵּיתֶךָ (בַּיִת H1004a) and ‘forasmuch as’ on עַל. Swete LXX levels the verb and pronouns to 2mp (γράψετε ... ὑμῶν). Extant in phylacteries 4QPhyl A (4Q128) and 4QPhyl C (4Q130)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "DEU-11-P3",
+      "is_poetry": false,
+      "analytical": "so that your [pl.] days and [the] days of your [pl.] sons may be multiplied upon the ground which YHWH swore to your [pl.] fathers to give to them, like [the] days of the heavens above the earth.",
+      "literary": "so that your days and your children’s days may be many upon the land that Yahweh swore to give your fathers—like the days of the heavens above the earth.",
+      "dynamic": "so that your days and the days of your children may be many in the land that Yahweh swore to give your ancestors—for as long as the heavens remain above the earth.",
+      "exegetical_note": "Crowns the second Shema paragraph (vv. 13–21) with the soaring cosmic comparison כִּימֵי הַשָּׁמַיִם עַל־הָאָרֶץ (lit. ‘like the days of the heavens above the earth,’ i.e., enduring as long as heaven spans earth—echoed in the Davidic covenant promise of Ps 89:29 [MT 89:30] and rendered literally in Swete LXX καθὼς αἱ ἡμέραι τοῦ οὐρανοῦ ἐπὶ τῆς γῆς). Preserves the distinction between arable/territorial אֲדָמָה (locked H127, ‘ground/land’) and cosmic הָאָרֶץ (locked H776, ‘the earth’). Contains H3068 (יְהוָה). Extant in phylacteries 4QPhyl A (4Q128, ending at 11:21) and 4QPhyl C (4Q130, ending at 11:21), and tentatively attested in a small fragment of 4QDeutʲ (4Q37)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "DEU-11-P4",
+      "is_poetry": false,
+      "analytical": "For if keeping you [pl.] keep all this commandment which I [am] commanding you [pl.] to do it—to love YHWH your [pl.] God, to walk in all his ways, and to cling [hold-fast] to him—",
+      "literary": "For if you will carefully keep all this commandment that I command you to do, loving Yahweh your God, walking in all his ways, and holding fast to him,",
+      "dynamic": "For if you carefully obey this entire command that I am giving you to follow—loving Yahweh your God, walking in all his ways, and clinging closely to him—",
+      "exegetical_note": "WLC paragraph start introducing the conquest and boundary promise (vv. 22–25). Emphatic Qal infinitive absolute + paragogic-nun yiqtol שָׁמֹר תִּשְׁמְרוּן (locked שָׁמַר H8104) governs collective singular כָּל־הַמִּצְוָה הַזֹּאת (‘all this commandment,’ echoing 6:25; 11:8) and summarizes covenant fidelity with three Qal infinitives construct: loving Yahweh (לְאַהֲבָה), walking in all his ways (לָלֶכֶת בְּכָל־דְּרָכָיו), and holding fast to him (rare feminine-ending infinitive וּלְדָבְקָה, locked דָּבַק H1692; cf. 10:20; 30:20). Swete LXX harmonizes the opening verb to ἀκοῇ ἀκούσητε (‘if hearing you listen,’ matching v. 13), pluralizes ‘all these commandments,’ inserts σήμερον (‘today’), and shifts ‘your God’ to 1cp τὸν θεὸν ἡμῶν (‘our God’). Contains H3068 and H430."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "DEU-11-P4",
+      "is_poetry": false,
+      "analytical": "then YHWH will dispossess all these nations from before your [pl.] face, and you [pl.] will dispossess nations greater and mightier than you [pl.].",
+      "literary": "then Yahweh will drive out every one of these nations from before you, and you shall dispossess nations greater and stronger than you.",
+      "dynamic": "then Yahweh will drive out all these nations ahead of you, and you will dispossess nations larger and stronger than you are.",
+      "exegetical_note": "Plays purposefully on two stems of Deuteronomy’s core conquest verb יָרַשׁ (H3423): Hiphil וְהוֹרִישׁ (‘Yahweh will drive out / dispossess’; Swete LXX ἐκβαλεῖ) followed by Qal וִירִשְׁתֶּם (‘you will dispossess / take possession of,’ taking ‘nations’ directly as object, cf. 9:1; Swete LXX κληρονομήσετε). Echoes 4:38; 7:1; and 9:1 regarding Canaanite nations ‘greater and mightier than you’ (גְּדֹלִים וַעֲצֻמִים מִכֶּם). Contains H3068 (יְהוָה)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "DEU-11-P4",
+      "is_poetry": false,
+      "analytical": "Every place upon which [the] sole of your [pl.] foot treads shall be yours: from the wilderness and the Lebanon, from the river—[the] river Euphrates—even to the hinder [western] sea shall be your [pl.] border.",
+      "literary": "Every place where the sole of your foot treads shall belong to you: from the wilderness and Lebanon, and from the River—the Euphrates—as far as the western sea shall be your border.",
+      "dynamic": "Every place where you set your foot will be yours. Your territory will stretch from the southern wilderness to Lebanon, and from the Euphrates River all the way to the Mediterranean Sea in the west.",
+      "exegetical_note": "Echoed virtually verbatim in Yahweh’s commission to Joshua (Josh 1:3–4) and grounded in the idealized Abrahamic grant (Gen 15:18; Exod 23:31; Deut 1:7). ‘Treading the sole of the foot’ (תִּדְרֹךְ כַּף־רַגְלְכֶם, דָּרַךְ H1869 + כַּף H3709) reflects a legal gesture of claiming territorial ownership. Overrides automated OSHB homograph gloss ‘mouth’ on הַמִּדְבָּר (H4057a, ‘the wilderness,’ marking the southern frontier). Because Hebrew geographic orientation faces east toward sunrise (קֶדֶם), הַיָּם הָאַחֲרוֹן (lit. ‘the hinder/back sea,’ אַחֲרוֹן H314) designates the ‘western sea,’ namely the Mediterranean (Swete LXX τῆς θαλάσσης τῆς ἐπὶ δυσμῶν ‘the sea toward the sunset’; LXX also renders Lebanon as Ἀντιλιβάνου, inserts τοῦ μεγάλου ‘the great [river],’ and shifts final גְּבֻלְכֶם to 2ms σου)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "DEU-11-P4",
+      "is_poetry": false,
+      "analytical": "No man shall take-his-stand before your [pl.] face; [the] dread of you [pl.] and [the] fear of you [pl.] YHWH your [pl.] God will put upon [the] face of all the land on which you [pl.] tread, just as he spoke [promised] to you [pl.].",
+      "literary": "No one will withstand you; Yahweh your God will lay the dread of you and the fear of you upon all the land you tread, just as he promised you.",
+      "dynamic": "No one will be able to stand against you. Yahweh your God will spread dread and fear of you across the entire land wherever you set foot, just as he promised you.",
+      "exegetical_note": "Hithpael לֹא־יִתְיַצֵּב אִישׁ בִּפְנֵיכֶם (‘no one shall stand his ground before you,’ יָצַב H3320, echoing 7:24 and directly reiterated to Joshua in Josh 1:5) pairs with the objective-genitive holy-war terror formula פַּחְדְּכֶם וּמוֹרַאֲכֶם (‘the dread of you and the fear of you,’ פַּחַד H6343 + מוֹרָא H4172, echoing Exod 23:27; Deut 2:25; and later confirmed verbatim by Rahab in Josh 2:9). Concludes the traditional weekly Torah portion Parashat Ekev (7:12–11:25). Contains H3068 and H430."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "DEU-11-P5",
+      "is_poetry": false,
+      "analytical": "See, I [am] setting before your [pl.] face today a blessing and a curse:",
+      "literary": "See, I am setting before you today a blessing and a curse:",
+      "dynamic": "Look! Today I am placing before you a choice between a blessing and a curse:",
+      "exegetical_note": "WLC paragraph start opening the climactic Two-Ways peroration of Moses’s Second Address introduction (vv. 26–32; also the opening of traditional Jewish Parashat Re’eh, 11:26–16:17). Singular Qal imperative רְאֵה (‘See!’ H7200; Swete LXX Ἰδού) functions as an arresting attention marker before 2mp לִפְנֵיכֶם (‘before you,’ cf. 1:8), laying anarthrous בְּרָכָה וּקְלָלָה (‘a blessing and a curse,’ H1293 + H7045, anticipating Deut 27–28 and 30:15, 19) directly before the assembly today. Swete LXX supplies definite articles on both nouns already in v. 26 (τὴν εὐλογίαν καὶ τὴν κατάραν)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "DEU-11-P5",
+      "is_poetry": false,
+      "analytical": "the blessing, if you [pl.] listen to [the] commandments of YHWH your [pl.] God which I [am] commanding you [pl.] today;",
+      "literary": "the blessing, if you obey the commandments of Yahweh your God, which I command you today,",
+      "dynamic": "you will receive a blessing if you obey the commands of Yahweh your God that I am giving you today,",
+      "exegetical_note": "Articular אֶת־הַבְּרָכָה stands in apposition to בְּרָכָה in v. 26 and employs the relatively rare conditional sense of relative particle אֲשֶׁר (H834, ‘if,’ confirmed by parallel אִם־לֹא in v. 28 and Swete LXX ἐάν; cf. Lev 4:22). Contains H3068 (יְהוָה) and H430 (אֱלֹהֵיכֶם). Extant in 1QDeutᵃ (1Q4, 11:27–30)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "DEU-11-P5",
+      "is_poetry": false,
+      "analytical": "and the curse, if you [pl.] do not listen to [the] commandments of YHWH your [pl.] God, but turn-aside from the way which I [am] commanding you [pl.] today, to walk after other gods which you [pl.] have not known.",
+      "literary": "and the curse, if you do not heed the commandments of Yahweh your God, turning aside from the way I am commanding you today to walk after other gods whom you have not known.",
+      "dynamic": "but you will receive a curse if you refuse to obey the commands of Yahweh your God and turn away from the path I am commanding you today by following other gods that you have never known.",
+      "exegetical_note": "Balances v. 27 with וְהַקְּלָלָה אִם־לֹא (‘and the curse, if you do not’; Swete LXX pluralizes αἱ κατάραι ‘the curses,’ repeats ὅσα ἐγὼ ἐντέλλομαι ὑμῖν σήμερον right after ‘your God,’ shifts the second relative clause to past aorist ἧς ἐνετειλάμην ὑμῖν [‘which I commanded you,’ omitting σήμερον], and inserts λατρεύειν [‘to serve’] before ‘other gods’). Contains two contrasting tokens of אֱלֹהִים (H430): token #8 ‘your God’ (Yahweh) vs. token #19 lowercase ‘other gods’ (overriding automated gloss ‘rulers; judges’). The closing clause אֲשֶׁר לֹא־יְדַעְתֶּם (‘whom you have not known,’ יָדַע H3045) invokes covenantal knowledge: Israel has no saving relationship with foreign deities (cf. 13:2; 28:64; 32:17). Contains H3068 (יְהוָה). Extant in 1QDeutᵃ (1Q4, 11:27–30) and 4QpaleoDeutʳ (4Q45, Paleo-Hebrew script, 11:28, 30)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "DEU-11-P5",
+      "is_poetry": false,
+      "analytical": "And it shall come-to-pass, when YHWH your [sg.] God brings you [sg.] into the land which you [sg.] [are] entering there to possess it, that you [sg.] shall set [pronounce] the blessing upon Mount Gerizim and the curse upon Mount Ebal.",
+      "literary": "When Yahweh your God brings you into the land you are entering to possess, you shall place the blessing upon Mount Gerizim and the curse upon Mount Ebal.",
+      "dynamic": "When Yahweh your God brings you into the land you are entering to possess, you must proclaim the blessing on Mount Gerizim and the curse on Mount Ebal.",
+      "exegetical_note": "WLC paragraph start mandating the dramatic covenant ratification ceremony upon the twin central-highland peaks flanking Shechem—Mount Gerizim (הַר גְּרִזִים H1630, the southern mountain facing the sunlit side, assigned the blessing) and Mount Ebal (הַר עֵיבָל H5858, the northern mountain, assigned the curse)—later prescribed in full in Deut 27:11–26 and enacted under Joshua in Josh 8:30–35. Plene-he Qal weqatal 2ms וְנָתַתָּה (נָתַן H5414, lit. ‘set/deliver’) expresses formal ritual proclamation (Swete LXX δώσεις ... Γαριζεὶν ... Γαιβάλ). Shifts via Numeruswechsel back to corporate 2ms throughout v. 29 before returning to 2mp in v. 31. Contains H3068 and H430. Extant in 1QDeutᵃ (1Q4, 11:27–30)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "DEU-11-P5",
+      "is_poetry": false,
+      "analytical": "Are they not across [beyond] the Jordan, behind [west of] [the] way of [the] going-down of the sun, in [the] land of the Canaanites who dwell in the Arabah, opposite Gilgal, beside [the] oaks [terebinths] of Moreh?",
+      "literary": "Do they not lie across the Jordan, west of the sunset road, in the land of the Canaanites dwelling in the Arabah, opposite Gilgal, beside the oaks of Moreh?",
+      "dynamic": "As you know, those mountains lie across the Jordan, west of the highway toward the setting sun, in the territory of the Canaanites who live in the Arabah Valley, opposite Gilgal and beside the oaks of Moreh.",
+      "exegetical_note": "Orients Israel from Moses’s Transjordanian vantage point on the Plains of Moab: בְּעֵבֶר הַיַּרְדֵּן (‘beyond/across the Jordan’) here designates west of the Jordan (Cisjordan, reversing the editorial standpoint of 1:1, 5), reinforced by אַחֲרֵי דֶּרֶךְ מְבוֹא הַשֶּׁמֶשׁ (‘west of the road, toward the sunset’). CRITICAL GLOSS OVERRIDES: הַגִּלְגָּל (H1537, ‘Gilgal,’ overriding automated etymology gloss ‘circle’; Swete LXX τοῦ Γολγόλ, alongside τὸ κατοικοῦν ἐπὶ δυσμῶν ‘who dwells toward the west’ for MT בָּעֲרָבָה—likely a highland Gilgal near Shechem such as modern Juleijil, distinct from Joshua’s Jordan-valley camp near Jericho) and אֵלוֹנֵי מֹרֶה (H436 + H4176, ‘oaks/terebinths of Moreh,’ overriding automated gloss ‘teacher’ on מֹרֶה; directly recalling Abraham’s very first altar in Canaan at Shechem in Gen 12:6; Swete LXX renders singular τῆς δρυὸς τῆς ὑψηλῆς ‘the lofty oak’). SAMARITAN PENTATEUCH VARIANT: SP appends מול שכם (‘opposite Shechem’) at the very end of 11:30 (absent from MT and Swete LXX, alongside singular אלון) to anchor Mount Gerizim explicitly at Shechem in support of Samaritan sanctuary claims. Extant in 1QDeutᵃ (1Q4, 11:27–30) and 4QpaleoDeutʳ (4Q45, Paleo-Hebrew script, 11:28, 30)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "DEU-11-P5",
+      "is_poetry": false,
+      "analytical": "For you [pl.] [are] crossing-over the Jordan to go-in to take-possession-of the land which YHWH your [pl.] God [is] giving to you [pl.]; and you [pl.] shall take-possession-of it and dwell in it.",
+      "literary": "For you are about to cross the Jordan, entering to take possession of the land that Yahweh your God is giving you; once you have possessed it and settled there,",
+      "dynamic": "For you are about to cross the Jordan River to enter and take possession of the land that Yahweh your God is giving you. Once you have taken possession of it and settled there,",
+      "exegetical_note": "Imminent active participle אַתֶּם עֹבְרִים (‘you are about to cross over,’ עָבַר H5674) pairs with ongoing gift participle נֹתֵן (‘is giving,’ נָתַן H5414) and double locked verb יָרַשׁ (H3423, ‘take possession of’) to place the audience on the very brink of the Jordan crossing. Swete LXX expands δίδωσιν ὑμῖν with ἐν κλήρῳ πάσας τὰς ἡμέρας (‘as an inheritance all the days’) and omits וִירִשְׁתֶּם אֹתָהּ (‘and you shall possess it’). Contains H3068 (יְהוָה) and H430 (אֱלֹהֵיכֶם)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "DEU-11-P5",
+      "is_poetry": false,
+      "analytical": "And you [pl.] shall keep [be-careful] to do all the statutes and the judgments [ordinances] which I [am] setting before your [pl.] face today.",
+      "literary": "you shall be careful to carry out all the statutes and ordinances that I place before you today.",
+      "dynamic": "be careful to obey all the statutes and ordinances that I am placing before you today.",
+      "exegetical_note": "Forms the structural capstone closing the entire homiletical introduction of Moses’s Second Address (4:44–11:32) and handing off directly to the Deuteronomic Law Code (12:1–26:19), which opens verbatim in 12:1 with ‘These are the statutes and the ordinances that you shall be careful to do.’ Pairs locked terms שָׁמַר (H8104), חֹק (H2706, ‘statutes’), and מִשְׁפָּט (H4941, ‘ordinances’), echoing נֹתֵן לִפְנֵיכֶם הַיּוֹם from v. 26. Swete LXX expands to πάντα τὰ προστάγματα αὐτοῦ καὶ τὰς κρίσεις ταύτας (‘all his commands and these judgments’)."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "book_code": "JOS",
+  "book_name": "Joshua",
+  "chapter": 16,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JOS-16-P1",
+      "title": "The Allotment of Joseph and the Borders of Ephraim",
+      "start_verse": 1,
+      "end_verse": 10
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JOS-16-P1",
+      "is_poetry": false,
+      "analytical": "And the lot went-forth for [the] sons of Joseph from [the] Jordan [at] Jericho, at [the] waters of Jericho eastward, [into] the wilderness going-up from Jericho into the hill-country [to] Bethel.",
+      "literary": "Now the lot for the sons of Joseph ran out from the Jordan near Jericho, east of Jericho’s waters, through the wilderness that climbs from Jericho up to Bethel in the hill country.",
+      "dynamic": "The allotted share for the descendants of Joseph began at the Jordan River near Jericho, east of the waters of Jericho, and ran through the wilderness climbing up from Jericho into the hill country toward Bethel.",
+      "exegetical_note": "WLC opens the sole Masoretic paragraph break of Joshua 16, launching the territorial allotment of the two Joseph tribes (Ephraim in ch. 16; Manasseh in ch. 17) immediately after Judah (ch. 15). CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JOSHUA 16: 10 strictly prose verses (0 poetic verses, 0 line breaks), 123 WLC tokens, 0× H3068 (יְהוָה), 0× H3069/H430/H136/H410, 1× H5945 (עֶלְיוֹן at 16:5 as geographic adjective ‘Upper,’ NOT divine title ‘Most High’), 1 Ketiv/Qere pair (16:3), 1 WLC paragraph start (16:1), and 10/10 Swete LXX 1:1 verse alignment. Zero archaeologically provenanced Qumran biblical manuscripts survive for Joshua 16. Opening verb וַיֵּצֵא הַגּוֹרָל (‘and the lot went forth,’ locked גּוֹרָל H1486) traces the shared southern boundary of Joseph’s central-hill inheritance from the Jordan near Jericho (יְרִיחוֹ) and its spring waters (לְמֵי יְרִיחוֹ, likely the oasis springs of Ein es-Sultan) westward through the desert escarpment up to Bethel. CRITICAL OSHB OVERRIDES: הַמִּדְבָּר (‘the wilderness,’ H4057) strictly overrides the corrupted automated gloss ‘mouth,’ and יוֹסֵף (H3130) renders proper name ‘Joseph.’ Swete LXX renders הַגּוֹרָל as τὰ ὅρια (‘the borders’), omits לְמֵי יְרִיחוֹ, and joins לוּזָה from v. 2 directly to the end of v. 1 (εἰς Βαιθὴλ Λοῦζα)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JOS-16-P1",
+      "is_poetry": false,
+      "analytical": "And it went-forth from Bethel to Luz, and passed-over to [the] border of the Archites [at] Ataroth.",
+      "literary": "Then it proceeded from Bethel to Luz and crossed over to the Archite border at Ataroth.",
+      "dynamic": "From Bethel it extended to Luz and crossed over into Archite territory at Ataroth.",
+      "exegetical_note": "Traces the southern boundary westward from Bethel to Luz (לוּזָה, with directive הָ) and onward to the clan territory of הָאַרְכִּי (‘the Archites,’ H757—an Ephraimite-Benjaminite clan later famous through David’s counselor Hushai the Archite in 2 Sam 15:32, distinct from the Phoenician Arkites הָעַרְקִי of Gen 10:17) at Ataroth (עֲטָרוֹת, H5852). Although Gen 28:19 and Josh 18:13 equate Bethel with earlier Luz, MT’s phrasing מִבֵּית־אֵל לוּזָה (‘from Bethel to Luz’) distinguishes the sacred cult site on the ridge from the adjacent town, or preserves an older topographical compound; Swete LXX already absorbed Λοῦζα into v. 1 and reads simply εἰς Βαιθήλ here, merging ‘Archites’ and ‘Ataroth’ into τοῦ Χαταρωθεί."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JOS-16-P1",
+      "is_poetry": false,
+      "analytical": "And it went-down seaward [westward] to [the] border of the Japhletites, as-far-as [the] border of Lower Beth-horon and as-far-as Gezer; and its outgoings [limits] were at-the-sea.",
+      "literary": "It descended westward to the Japhletite border, stretching to the boundary of Lower Beth-horon and onward to Gezer, where its limits lay at the sea.",
+      "dynamic": "From there it went down westward to the border of the Japhletites, continuing to the region of Lower Beth-horon and onward to Gezer, before terminating at the Mediterranean Sea.",
+      "exegetical_note": "MASORETIC KETIV/QERE (16:3, #19 of 32 pairs in Joshua): Ketiv writes singular תצאתו (‘its outgoing/extremity’) while Qere reads plural תֹצְאֹתָיו (‘its outgoings/limits,’ H8444), agreeing grammatically with plural verb וְהָיוּ (‘and they were’); primary tiers follow Qere (note Swete LXX renders singular καὶ ἔσται ἡ διέξοδος αὐτῶν). Geographic compass: יָמָּה (literally ‘seaward,’ H3220 with directive הָ) denotes ‘westward’ at the opening and ‘at the sea’ (the Mediterranean) at the close. Overrides automated OSHB etymological glosses on בֵּית־חוֹרֹן (‘Beth-horon,’ H1032, glossed ‘place of a hole’) and גָּזֶר (‘Gezer,’ H1507, glossed ‘portion’). Lower Beth-horon (תַּחְתּוֹן, H8481) pairs with Upper Beth-horon (עֶלְיוֹן) in 16:5 along the strategic ridge pass descending toward the coastal plain; Swete LXX omits ‘and as far as Gezer’ here (moving Γαζαρά to 16:5)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JOS-16-P1",
+      "is_poetry": false,
+      "analytical": "So [the] sons of Joseph, Manasseh and Ephraim, received-[their]-inheritance.",
+      "literary": "In this manner the sons of Joseph, Manasseh and Ephraim, acquired their inheritance.",
+      "dynamic": "In this way the descendants of Joseph—both Manasseh and Ephraim—took possession of their inheritance.",
+      "exegetical_note": "Concise transitional summary using Qal wayyiqtol וַיִּנְחֲלוּ (נָחַל H5157, ‘took possession / received an inheritance,’ cognate with locked נַחֲלָה H5159) before detailing Ephraim (16:5–10) and Manasseh (17:1–13) individually. MT preserves birth order ‘Manasseh and Ephraim’ (cf. Gen 41:51–52; Josh 17:1), whereas Swete LXX reverses the pair to Ἐφράιμ καὶ Μανασσή (‘Ephraim and Manasseh’) to match the immediate sequence of chs. 16–17 and Jacob’s blessing in Gen 48:14–20."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JOS-16-P1",
+      "is_poetry": false,
+      "analytical": "And [the] border of [the] sons of Ephraim according-to their clans was [as follows]: and [the] border of their inheritance on-the-east was [from] Ataroth-addar as-far-as Upper Beth-horon.",
+      "literary": "Now the territory of Ephraim’s sons by their clans was this: on the east, their inherited border ran from Ataroth-addar up to Upper Beth-horon,",
+      "dynamic": "The territory assigned to the tribe of Ephraim by its clans was outlined as follows: on the east, their inheritance border ran from Ataroth-addar up to Upper Beth-horon,",
+      "exegetical_note": "CRITICAL H5945 LEXICAL NOTE: The sole occurrence of עֶלְיוֹן (H5945) in Joshua stands here strictly as a geographic adjective modifying Beth-horon—בֵּית חוֹרֹן עֶלְיוֹן (‘Upper Beth-horon’; Swete LXX Βαιθωρὼν τὴν ἄνω), contrasting with Lower Beth-horon (תַּחְתּוֹן) in 16:3—and NEVER carries the divine title ‘Most High’ (contrast Gen 14:18–22 אֵל עֶלְיוֹן). This verse reflects a compressed archival boundary list: מִזְרָחָה (‘on the east / eastward’) introduces the east-to-west southern leg from Ataroth-addar (עַטְרוֹת אַדָּר, H5853, cf. 18:13) to Upper Beth-horon, overriding automated OSHB gloss ‘place of a hole’ on H1032. Swete LXX appends καὶ Γαζαρά (‘and Gezer’) at the close of v. 5."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JOS-16-P1",
+      "is_poetry": false,
+      "analytical": "And the border went-forth seaward [westward]; Michmethath [was] on-the-north, and the border turned eastward [to] Taanath-shiloh, and passed-by it on-the-east of Janoah.",
+      "literary": "and extended westward to the sea. Starting from Michmethath on the north, the line swung eastward toward Taanath-shiloh, passing just east of it to Janoah.",
+      "dynamic": "and from there the border continued westward to the sea. On the north it began at Michmethath, turned eastward toward Taanath-shiloh, and ran past it on the east toward Janoah.",
+      "exegetical_note": "Compressed topographical transition: the opening clause (‘and the border went forth westward’) completes the southern line to the Mediterranean, then pivots abruptly to the northern boundary starting at הַמִּכְמְתָת (‘Michmethath,’ H4366, bearing the definite article and located facing Shechem in 17:7). Niphal weqatal וְנָסַב (‘and turned/curved around,’ סָבַב H5437) traces the line southeast to Taanath-shiloh (תַּאֲנַת שִׁלֹה, H8387, about seven miles southeast of Shechem) and then east past it (וְעָבַר אוֹתוֹ, rare direct object marker אֵת after עָבַר meaning ‘passed along/by it’) toward Janoah (יָנוֹחָה, H3239 with directive הָ; Swete LXX renders Ἰανῶκα and reads Ἱκασμὼν ἀπὸ βορρᾶ Θερμά for Michmethath)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JOS-16-P1",
+      "is_poetry": false,
+      "analytical": "And it went-down from Janoah [to] Ataroth and to Naarah, and touched [reached] Jericho, and went-forth [at] the Jordan.",
+      "literary": "Then it went down from Janoah to Ataroth and to Naarah, reached Jericho, and ended at the Jordan.",
+      "dynamic": "From Janoah it descended to Ataroth and Naarah, touched the region of Jericho, and ended at the Jordan River.",
+      "exegetical_note": "Follows the steep descent (וְיָרַד, יָרַד H3381) down the eastern slopes of the hill country from Janoah (מִיָּנוֹחָה, retaining the petrified directive הָ even after preposition מִן, ‘from’) past eastern Ataroth (distinct from western Archite Ataroth in v. 2) and Naarah (נַעֲרָתָה, H5292, in the Jordan Valley north of Jericho), touching (וּפָגַע, פָּגַע H6293) the territory of Jericho and terminating at the Jordan. Swete LXX reads ‘to Macho and Ataroth and their villages’ (apparently reading נַעֲרָתָה as a village term or corruption)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JOS-16-P1",
+      "is_poetry": false,
+      "analytical": "From Tappuah the border went seaward [westward] [to the] torrent-valley [wadi] of Kanah, and its outgoings [limits] were at-the-sea. This [is the] inheritance of [the] tribe of [the] sons of Ephraim according-to their clans,",
+      "literary": "From Tappuah the boundary proceeded westward to the brook of Kanah, reaching its terminus at the sea. Such was the inheritance of the tribe of Ephraim’s sons by their clans,",
+      "dynamic": "Going west from Tappuah, the border followed the Kanah Wadi until it reached the Mediterranean Sea. This was the ancestral land of the tribe of Ephraim, allotted according to its clans,",
+      "exegetical_note": "Supplies the western half of Ephraim’s northern frontier (complementing the eastern half in vv. 6b–7): starting from Tappuah (תַּפּוּחַ, H8599, a border town held by Ephraim though its surrounding district belonged to Manasseh, 17:8), the line follows נַחַל קָנָה (‘the brook/wadi of Kanah,’ H5158 + H7071, modern Wadi Qanah draining into the Yarkon toward the Mediterranean; Swete LXX transcribes ἐπὶ Χελκανά). Locked glossary terms: נַחֲלַת (‘inheritance,’ H5159) and מַטֵּה (‘tribe,’ H4294, overriding the automated OSHB gloss ‘staff; rod’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JOS-16-P1",
+      "is_poetry": false,
+      "analytical": "along-with the cities set-apart for [the] sons of Ephraim in [the] midst of [the] inheritance of [the] sons of Manasseh—all the cities and their villages.",
+      "literary": "along with the cities marked off for Ephraim’s sons within Manasseh’s inheritance—every city and its villages.",
+      "dynamic": "along with all the towns and their surrounding villages that were set aside for the Ephraimites inside the territory of Manasseh.",
+      "exegetical_note": "Adds a crucial administrative addendum linking ch. 16 directly to 17:9: Ephraim held enclave towns inside Manasseh’s borders. Hapax legomenon הַמִּבְדָּלוֹת (מִבְדָּלָה H3995, ‘set-apart places / separated towns’; Swete LXX αἱ ἀφορισθεῖσαι) derives from the locked priestly root בָּדַל (‘separate,’ H914). Closing phrase כָּל־הֶעָרִים וְחַצְרֵיהֶן (‘all the cities and their villages/settlements,’ חָצֵר H2691) reflects unfortified satellite hamlets surrounding walled towns."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JOS-16-P1",
+      "is_poetry": false,
+      "analytical": "Yet they did not dispossess the Canaanites dwelling in Gezer; so the Canaanites have dwelt in [the] midst of Ephraim until this day, and became [subject] to forced-labor [a serving labor-band].",
+      "literary": "Yet they failed to expel the Canaanites dwelling in Gezer; consequently, Canaanites remained in the midst of Ephraim right down to this day, pressed into forced labor.",
+      "dynamic": "However, the Ephraimites failed to expel the Canaanites living in Gezer; as a result, the Canaanites have remained among the Ephraimites to this day, serving as forced laborers.",
+      "exegetical_note": "Parallel to Judah’s failure at Jerusalem (15:63), Manasseh’s enclaves (17:12–13), and Judg 1:29, this realistic notice tempers idealized conquest summaries: Ephraim did not dispossess (לֹא הוֹרִישׁוּ, Hiphil of יָרַשׁ H3423) the Canaanites (collective singular הַכְּנַעֲנִי) of Gezer (גָּזֶר H1507, overriding automated OSHB gloss ‘portion’), instead subjecting them to מַס־עֹבֵד (‘forced labor / serving labor-gang,’ H4522 + locked עָבַד H5647, cf. Gen 49:15; 1 Kgs 9:21). MAJOR SWETE LXX PLUS: Whereas MT ends with forced labor, Swete LXX appends a lengthy historical notice borrowed from 1 Kgs 9:16 reporting that Pharaoh king of Egypt later marched up, captured and burned Gezer, killed its Canaanite and Perizzite inhabitants, and gave the city as a dowry to his daughter (Solomon’s wife); primary tiers strictly follow MT."
+    }
+  ]
+}

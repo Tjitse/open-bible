@@ -1,0 +1,182 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 81,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-81-P1",
+      "title": "Festival Summons to Celebrate the God of Jacob",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "PSA-81-P2",
+      "title": "Divine Recall of Exodus Deliverance and Sinai’s Command",
+      "start_verse": 7,
+      "end_verse": 11
+    },
+    {
+      "id": "PSA-81-P3",
+      "title": "Lament Over Israel’s Stubbornness and Promise of Abundance",
+      "start_verse": 12,
+      "end_verse": 17
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-81-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster], upon the Gittith. Of Asaph.",
+      "literary": "For the choirmaster, according to the Gittith. Of Asaph.",
+      "dynamic": "For the choir director, according to the Gittith. Of Asaph.",
+      "exegetical_note": "Masoretic paragraph start; MT 81:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 81:2–17 = EV 81:1–16; Swete 80:1–17 aligns 1:1 with MT). WLC marks a paseq after לַמְנַצֵּחַ. Festival covenant-renewal psalm of the Elohistic Asaph collection (4× אֱלֹהִים in vv. 2 [2×], 5, 11; 2× יְהוָה H3068 in vv. 11, 16; 1× סֶלָה in v. 8). The rubric עַל־הַגִּתִּית (‘according to the Gittith,’ H1665; also Ps 8:1; 84:1) denotes either a musical instrument/melody associated with Gath or a vintage harvest tune linked to גַּת (‘winepress’)—confirmed by Swete 80:1 (Εἰς τὸ τέλος, ὑπὲρ τῶν ληνῶν· τῷ Ἀσὰφ ψαλμός., ‘concerning the winepresses’), suiting the autumn Feast of Booths."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-81-P1",
+      "is_poetry": true,
+      "analytical": "Sing-aloud-for-joy to God our strength;\nraise-a-shout to [the] God of Jacob!",
+      "literary": "Ring out with joy to God our stronghold;\nraise a festival shout to the God of Jacob!",
+      "dynamic": "Sing aloud with joy to God our strength;\nshout in celebration to the God of Jacob!",
+      "exegetical_note": "MT 81:2 [EV 81:1]; Swete 80:2 (Ἀγαλλιᾶσθε τῷ θεῷ τῷ βοηθῷ ἡμῶν, ἀλαλάξατε τῷ θεῷ Ἰακώβ·). Parallel Hiphil imperatives launch the festival summons: הַרְנִינוּ (רָנַן ‘ring out with joy, sing aloud,’ H7442—never the erroneous automated OSHB gloss ‘overcome’!) to אֱלֹהִים עוּזֵּנוּ (‘God our strength,’ H5797; Swete τῷ βοηθῷ ἡμῶν ‘our helper’), paired with הָרִיעוּ (רוּעַ ‘shout in triumph / raise a festival blast,’ H7321) to אֱלֹהֵי יַעֲקֹב (‘the God of Jacob’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-81-P1",
+      "is_poetry": true,
+      "analytical": "Lift-up a melody and sound [give] a tambourine,\n[the] pleasant lyre together-with [the] harp.",
+      "literary": "Strike up the melody and beat the tambourine,\nthe sweet-sounding lyre together with the harp.",
+      "dynamic": "Start the music and beat the tambourine;\nplay the melodious lyre alongside the harp.",
+      "exegetical_note": "MT 81:3 [EV 81:2]; Swete 80:3 (λάβετε ψαλμὸν καὶ δότε τύμπανον, ψαλτήριον τερπνὸν μετὰ κιθάρας·). Combines vocal song (זִמְרָה, H2172) with percussion (תֹף ‘tambourine, hand-drum,’ H8596) and twin stringed instruments: כִּנּוֹר נָעִים (‘pleasant/melodious lyre,’ H3658 + H5273) and נָבֶל (BDB נֵבֶל II ‘harp, lute,’ H5035—never homograph נֵבֶל I ‘skin-bottle/jar’ printed in automated OSHB glosses!)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-81-P1",
+      "is_poetry": true,
+      "analytical": "Blow at the new-moon [the] ram’s-horn,\nat the full-moon, for [the] day of our pilgrim-festival!",
+      "literary": "Blow the ram’s horn at the new moon,\nand at the full moon, on our appointed festival day!",
+      "dynamic": "Sound the ram’s horn at the new moon,\nand again at the full moon on the day of our festival!",
+      "exegetical_note": "MT 81:4 [EV 81:3]; Swete 80:4 (σαλπίσατε ἐν νεομηνίᾳ σάλπιγγι, ἐν εὐσήμῳ ἡμέρᾳ ἑορτῆς ἡμῶν,). Pairs the two great lunar markers of the seventh month (Tishri): בַחֹדֶשׁ (‘at the new moon,’ H2320—the 1st of Tishri, Feast of Trumpets, Lev 23:24; Num 29:1) and rare בַּכֵּסֶה (כֶּסֶא/כֶּסֶה ‘full moon,’ H3677; only here and Prov 7:20; Swete ἐν εὐσήμῳ ἡμέρᾳ ‘on the conspicuous/high day’—marking the 15th of Tishri, Feast of Booths/Tabernacles, Lev 23:34, or 15th of Nisan, Passover) with שׁוֹפָר (‘ram’s horn,’ H7782) and חַג (‘pilgrim-festival,’ H2282)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-81-P1",
+      "is_poetry": true,
+      "analytical": "For a statute for Israel it [is],\na justice [ordinance] of [belonging-to] [the] God of Jacob.",
+      "literary": "For this stands as a fixed decree for Israel,\na ruling belonging to the God of Jacob.",
+      "dynamic": "For this is a binding decree for Israel,\nan ordinance established by the God of Jacob.",
+      "exegetical_note": "MT 81:5 [EV 81:4]; Swete 80:5 (ὅτι πρόσταγμα τῷ Ἰσραήλ ἐστιν, καὶ κρίμα τῷ θεῷ Ἰακώβ·). Grounds festival worship in divine Torah appointment, pairing חֹק (‘statute, prescribed decree,’ H2706) with מִשְׁפָּט (‘ordinance, legal decision,’ H4941). The prefixed לְ in לֵאלֹהֵי יַעֲקֹב functions as a lamed of authorship/possession (‘belonging to / ordained by the God of Jacob’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-81-P1",
+      "is_poetry": true,
+      "analytical": "A testimony in Joseph he set it,\nat his going-out against [over] [the] land of Egypt;\na speech [lip] I had not known I hear:",
+      "literary": "He laid it down as a witness within Joseph\nwhen he marched forth against the land of Egypt.\nA speech I never knew now reaches my ears:",
+      "dynamic": "He established it as a covenant testimony in Joseph\nwhen he marched out against the land of Egypt.\nThen I heard an unfamiliar voice speaking:",
+      "exegetical_note": "MT 81:6 [EV 81:5]; Swete 80:6 (μαρτύριον ἐν τῷ Ἰωσὴφ ἔθετο αὐτόν, ἐν τῷ ἐξελθεῖν αὐτὸν ἐκ γῆς Αἰγύπτου. γλῶσσαν ἣν οὐκ ἔγνω ἤκουσεν,). WLC marks a paseq after עֵדוּת. Unique biblical spelling בִּיהוֹסֵף (‘in Joseph,’ H3084—with inserted he, occurring nowhere else in the OT). בְּצֵאתוֹ עַל־אֶרֶץ מִצְרָיִם (‘when he [God] went forth over/against the land of Egypt’) echoes Exod 11:4 (whereas Swete renders ἐκ γῆς Αἰγύπτου ‘out of the land of Egypt,’ making Joseph the subject). Colon 3 (שְׂפַת לֹא־יָדַעְתִּי אֶשְׁמָע, 1cs verbs) dramatically introduces the prophetic divine oracle of vv. 7–17 as an unfamiliar, awe-inspiring voice heard by the cultic prophet (contrast Swete 3ms ἤκουσεν ‘he heard a tongue he did not know,’ construing it of Joseph/Israel hearing Egyptian; cf. Ps 114:1)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-81-P2",
+      "is_poetry": true,
+      "analytical": "“I removed from [the] burden his shoulder;\nhis palms from [the] basket passed-away [were-freed].",
+      "literary": "“I lifted the forced load off his shoulder;\nhis hands were released from the clay basket.",
+      "dynamic": "“I took the crushing load off his shoulders;\nI freed his hands from carrying the laborer’s basket.",
+      "exegetical_note": "MT 81:7 [EV 81:6]; Swete 80:7 (ἀπέστησεν ἀπὸ ἄρσεων τὸν νῶτον αὐτοῦ, αἱ χεῖρες αὐτοῦ ἐν τῷ κοφίνῳ ἐδούλευσαν.). Opens the divine first-person oracle spanning vv. 7–17 (note Swete converts Hiphil 1cs הֲסִירוֹתִי to 3ms ἀπέστησεν and reads colon 2 as ‘his hands slaved in the basket’). סֵבֶל (‘burden, forced load,’ H5447; cf. Exod 1:11; 6:6–7) pairs with דּוּד (‘basket’ for hauling clay and bricks in Egyptian corvée labor, BDB H1731; Swete κοφίνῳ) and Qal תַּעֲבֹרְנָה (עָבַר + מִן ‘pass away from, be relieved from,’ H5674)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-81-P2",
+      "is_poetry": true,
+      "analytical": "In distress you called, and I rescued you;\nI answered you in [the] hiding-place of thunder;\nI tested you at [the] waters of Meribah.\nSelah",
+      "literary": "When trouble struck you cried out, and I pulled you free;\nfrom the hidden shroud of thunder I answered you;\nat the waters of Meribah I put you to the proof.\nSelah",
+      "dynamic": "When you were in distress you cried out, and I delivered you;\nI answered you from the hidden place of thunder;\nI put you to the test at the waters of Meribah.\nSelah",
+      "exegetical_note": "MT 81:8 [EV 81:7]; Swete 80:8 (ἐν θλίψει ἐπεκαλέσω με καὶ ἐρυσάμην σε· ἐπήκουσά σου ἐν ἀποκρύφῳ καταιγίδος, ἐδοκίμασά σε ἐπὶ ὕδατος Ἀντιλογίας. διάψαλμα.). Shifts from 3ms to direct 2ms covenant address. Pairs Piel וָאֲחַלְּצֶךָּ (חָלַץ ‘deliver, pull out,’ H2502), Qal אֶעֶנְךָ (עָנָה I ‘answer,’ H6030—never the erroneous automated OSHB gloss ‘dwell’!), and Qal אֶבְחָנְךָ (בָּחַן ‘test, assay,’ H974). בְּסֵתֶר רַעַם (‘in the secret/hiding place of thunder,’ H5643 + H7482) evokes the storm-cloud theophany at Sinai (Exod 19:16–19; Ps 18:12), followed by מֵי מְרִיבָה (‘waters of Meribah [Strife],’ Exod 17:7; Num 20:13). Sole סֶלָה (H5542; Swete διάψαλμα) in Psalm 81."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-81-P2",
+      "is_poetry": true,
+      "analytical": "Hear, my people, and let me admonish [testify-against] you;\nIsrael, if-only you would listen to me!",
+      "literary": "Listen, my people, while I bring my charge against you;\nIsrael, if only you would heed my voice!",
+      "dynamic": "Listen, my people, while I give you a solemn warning:\nIsrael, if only you would listen to me!",
+      "exegetical_note": "MT 81:9 [EV 81:8]; Swete 80:9 (ἄκουσον, λαός μου, καὶ λαλήσω σοι· Ἰσραήλ, καὶ διαμαρτύρομαί σοι. ἐὰν ἀκούσῃς μου,). Pausal 2ms suffix בָּךְ (‘against/to you,’ addressing masculine עַמִּי / יִשְׂרָאֵל) is mis-tagged Sp2fs in OSHB—translate strictly masculine! Hiphil cohortative וְאָעִידָה (עוּד ‘bear witness against, solemnly admonish,’ H5749; cf. Ps 50:7) introduces the covenant stipulation. In colon 2, אִם־תִּשְׁמַע־לִי functions as an optative exclamation (‘if only you would heed me!’; or protasis linked into v. 10 as in Swete)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-81-P2",
+      "is_poetry": true,
+      "analytical": "There shall not be in you a strange god,\nand you shall not bow-down to a foreign god.",
+      "literary": "No alien god is to stand among you,\nnor may you bow low before any foreign god.",
+      "dynamic": "You must have no strange god among you,\nand you must never bow down to a foreign god.",
+      "exegetical_note": "MT 81:10 [EV 81:9]; Swete 80:10 (οὐκ ἔσται ἐν σοὶ θεὸς πρόσφατος, οὐδὲ προσκυνήσεις θεῷ ἀλλοτρίῳ.). Poetic restatement of the opening commands of the Decalogue (Exod 20:3, 5; Deut 5:7, 9), pairing אֵל זָר (‘strange/alien god,’ H410 + H2114; Swete θεὸς πρόσφατος ‘a recent/new god,’ cf. Deut 32:17) with Hishtaphel תִשְׁתַּחֲוֶה (שָׁחָה ‘bow down, prostrate oneself,’ H7812) before אֵל נֵכָר (‘foreign god,’ H5236; Swete θεῷ ἀλλοτρίῳ)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-81-P2",
+      "is_poetry": true,
+      "analytical": "I [am] YHWH your God,\nthe one-bringing-you-up from [the] land of Egypt;\nopen-wide your mouth, and I will fill it!",
+      "literary": "I am Yahweh your God,\nthe one who led you up from the land of Egypt.\nPart your lips wide, and I will fill your mouth!",
+      "dynamic": "I am Yahweh, your own God,\nwho brought you out of Egypt.\nOpen wide your mouth, and I will fill it to overflowing!",
+      "exegetical_note": "MT 81:11 [EV 81:10]; Swete 80:11 (ἐγὼ γάρ εἰμι Κύριος ὁ θεός σου, ὁ ἀναγαγών σε ἐκ γῆς Αἰγύπτου· πλάτυνον τὸ στόμα σου καὶ πληρώσω αὐτό.). WLC marks a paseq after אָנֹכִי. First of 2 occurrences of יְהוָה (H3068) in Psalm 81 (alongside v. 16). Directly quotes the Decalogue prologue (Exod 20:2; Deut 5:6), substituting Hiphil participle הַמַּעַלְךָ (עָלָה ‘bring up,’ H5927) for הוֹצֵאתִיךָ. Colon 3 pairs Hiphil imperative הַרְחֶב־פִּיךָ (רָחַב ‘widen, open wide,’ H7337) with Piel וַאֲמַלְאֵהוּ (‘and I will fill it,’ H4390)—a vivid image of generous covenant provision like a parent bird feeding a nestling."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-81-P3",
+      "is_poetry": true,
+      "analytical": "But my people did not listen to my voice,\nand Israel did not consent [submit] to me.",
+      "literary": "Still my people refused to heed my voice;\nIsrael would not bend its will to me.",
+      "dynamic": "Yet my people ignored my voice,\nand Israel refused to yield to me.",
+      "exegetical_note": "MT 81:12 [EV 81:11]; Swete 80:12 (καὶ οὐκ ἤκουσεν ὁ λαός μου τῆς φωνῆς μου, καὶ Ἰσραὴλ οὐ προσέσχεν μοι·). Tragic covenant breach contrasting with vv. 9–11: Qal לֹא־שָׁמַע לְקוֹלִי (‘did not listen to/obey my voice’) parallels idiomatic לֹא־אָבָה לִי (אָבָה ‘be willing, consent, yield,’ H14; cf. Deut 13:9; Isa 1:19)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-81-P3",
+      "is_poetry": true,
+      "analytical": "So I sent-him-off in [the] stubbornness of their heart,\n[that] they might walk in their own counsels.",
+      "literary": "So I let them go to follow their hardened hearts,\nto tread the path of their own devising.",
+      "dynamic": "So I handed them over to their own stubborn hearts,\nto follow whatever schemes they pleased.",
+      "exegetical_note": "MT 81:13 [EV 81:12]; Swete 80:13 (καὶ ἐξαπέστειλα αὐτοὺς κατὰ τὰ ἐπιτηδεύματα τῶν καρδιῶν αὐτῶν, πορεύσονται ἐν τοῖς ἐπιτηδεύμασιν αὐτῶν.). Solemn divine judicial handover (echoed conceptually in Rom 1:24–28): Piel וָאֲשַׁלְּחֵהוּ (שָׁלַח ‘send away, let loose,’ H7971, collective 3ms suffix referring to עַמִּי ‘my people,’ shifting to 3mp in לִבָּם and יֵלְכוּ) consigns Israel to שְׁרִירוּת לִבָּם (‘stubbornness/hardness of their heart,’ H8307—signature phrase of Deut 29:18 and Jeremiah [8×], appearing only here in Psalms!) and מוֹעֲצוֹתֵיהֶם (‘their own counsels/devices,’ H4156)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-81-P3",
+      "is_poetry": true,
+      "analytical": "Oh-that my people [were] listening to me,\n[that] Israel in my ways would walk!",
+      "literary": "If only my people would give heed to me,\nand Israel would journey in my ways!",
+      "dynamic": "If only my people would listen to me!\nIf only Israel would walk in my ways!",
+      "exegetical_note": "MT 81:14 [EV 81:13]; Swete 80:14 (εἰ ὁ λαὸς ἤκουσέν μου Ἰσραήλ, ταῖς ὁδοῖς μου εἰ ἐπορεύθη,). Tender counterfactual longing introduced by particle לוּ (‘if only, oh that,’ H3863; cf. Deut 32:29; Isa 48:18), combining durative Qal participle שֹׁמֵעַ (‘listening’) with frequentative Piel יְהַלֵּכוּ (‘habitually walk,’ H1980)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-81-P3",
+      "is_poetry": true,
+      "analytical": "In-a-little [soon] their enemies I would subdue,\nand against their adversaries I would turn-back my hand!",
+      "literary": "Swiftly would I humble their enemies,\nand swing my hand back against their oppressors!",
+      "dynamic": "How swiftly I would subdue their enemies,\nand turn my mighty hand against their foes!",
+      "exegetical_note": "MT 81:15 [EV 81:14]; Swete 80:15 (ἐν τῷ μηδενὶ τοὺς ἐχθροὺς αὐτῶν ἐταπείνωσα, καὶ ἐπὶ τοὺς θλίβοντας αὐτοὺς ἐπέβαλον τὴν χεῖρά μου.). Apodosis of the wish in v. 14: כִּמְעַט (‘in a little while, quickly, soon,’ H4592; Swete ἐν τῷ μηδενί ‘in nothing/an instant’) pairs Hiphil אַכְנִיעַ (כָּנַע ‘humble, subdue,’ H3665) with Hiphil אָשִׁיב יָדִי (‘I would turn my hand [in judgment],’ cf. Isa 1:25; Amos 1:8) against צָרֵיהֶם (BDB צַר III ‘adversaries, foes,’ H6862—never homograph ‘pebble/flint’ printed in automated OSHB glosses!)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-81-P3",
+      "is_poetry": true,
+      "analytical": "Those-hating YHWH would cringe [feign-submission] to him,\nand their time would be forever.",
+      "literary": "Those who despise Yahweh would cower before him,\nand their time would never end.",
+      "dynamic": "All who hate Yahweh would cringe in submission before him,\nand their doom would last forever.",
+      "exegetical_note": "MT 81:16 [EV 81:15]; Swete 80:16 (οἱ ἐχθροὶ Κυρίου ἐψεύσαντο αὐτῷ, καὶ ἔσται ὁ καιρὸς αὐτῶν εἰς τὸν αἰῶνα·). Second of 2 occurrences of יְהוָה (H3068) in Psalm 81, exhibiting the classic prophetic shift in which God speaks of himself in majestic third person inside a divine oracle (continuing into v. 17a before reverting to 1cs in v. 17b). Piel יְכַחֲשׁוּ־לוֹ (כָּחַשׁ ‘cringe, yield grudging/feigned homage,’ H3584; cf. Deut 33:29; Ps 18:45; 66:3; Swete ἐψεύσαντο αὐτῷ ‘lied to him’). עִתָּם (‘their time,’ H6256) denotes either the enemies’ permanent season of doom (most immediately from the subject of colon 1) or Israel’s enduring season of prosperity."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-81-P3",
+      "is_poetry": true,
+      "analytical": "And he would feed him from [the] fat [finest] of wheat,\nand from [the] rock, [with] honey I would satisfy you.”",
+      "literary": "He would nourish him on the choicest wheat,\nand with wild honey from the crag I would satisfy you.”",
+      "dynamic": "He would feed Israel with the finest wheat,\nand with honey straight from the rock I would satisfy you completely.”",
+      "exegetical_note": "MT 81:17 [EV 81:16]; Swete 80:17 (καὶ ἐψώμισεν αὐτοὺς ἐκ στέατος πυροῦ, καὶ ἐκ πέτρας μέλι ἐχόρτασεν αὐτούς.). Closes the divine oracle (begun at v. 7) with an unmistakable echo of the Song of Moses (Deut 32:13–14, honey from the crag and finest wheat). חֵלֶב חִטָּה (‘fat/choicest of wheat,’ H2459 + H2406; cf. Ps 147:14) pairs with וּמִצּוּר דְּבַשׁ (‘honey from the rock,’ H6697 + H1706—wild bees’ honey in rocky clefts). Notice MT’s poignant shift from 3ms וַיַּאֲכִילֵהוּ (‘he would feed him [Israel],’ continuing the third-person frame of v. 16) right back to intimate 1cs → 2ms אַשְׂבִּיעֶךָ (‘I would satisfy you,’ שָׂבַע H7646; Swete smooths both cola into 3ms → 3mp)."
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "book_code": "1KI",
+  "book_name": "1 Kings",
+  "chapter": 21,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1KI-21-P1",
+      "title": "Naboth’s Vineyard and Jezebel’s Conspiracy",
+      "start_verse": 1,
+      "end_verse": 16
+    },
+    {
+      "id": "1KI-21-P2",
+      "title": "Elijah’s Oracle Against Ahab and Jezebel",
+      "start_verse": 17,
+      "end_verse": 26
+    },
+    {
+      "id": "1KI-21-P3",
+      "title": "Ahab’s Humbling and the Reprieve of Judgment",
+      "start_verse": 27,
+      "end_verse": 29
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1KI-21-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass after these things [that] a vineyard belonged to Naboth the Jezreelite, which [was] in Jezreel, beside [the] palace of Ahab king of Samaria.",
+      "literary": "Now after these things, Naboth the Jezreelite had a vineyard in Jezreel, beside the palace of Ahab king of Samaria.",
+      "dynamic": "Some time after these events, Naboth the Jezreelite owned a vineyard in Jezreel, right next to the palace of King Ahab of Samaria.",
+      "exegetical_note": "WLC paragraph start (first of 4 in ch. 21: vv. 1, 17, 27, 28). Chapter 21 overview: 29 prose verses (all prose with 0 poetic lines), 480 WLC tokens, 9× H3068 (vv. 3, 17, 19 [2×], 20, 23, 25, 26, 28), 2× H430 (vv. 10, 13 God), and 3 Masoretic Ketiv/Qere pairs (vv. 8, 21, 29). No Qumran Dead Sea Scrolls fragments are extant for 1 Kings 21. Major Swete LXX (3 Kingdoms, Codex Vaticanus [B]) structural swap: Swete places this entire Naboth narrative first as 3 Kingdoms 20 (before the Ben-hadad wars in 3 Kingdoms 21) and omits the chronological link ‘after these things’ (opening simply Καὶ ἀμπελὼν εἷς ἦν τῷ Ναβουθαί) as well as MT vv. 11–12. Swete also reads τῷ Ἰσραηλείτῃ (‘the Israelite’) instead of MT הַיִּזְרְעֵאלִי (‘the Jezreelite’) and omits ‘which was in Jezreel.’ Honors locked lemmas דָּבָר (H1697, ‘things/events’), מֶלֶךְ (H4428, ‘king’), and הֵיכָל (H1964, here secular royal ‘palace’ at Ahab’s winter residence in Jezreel, distinct from the Temple ‘main hall’ of chs. 6–7; Swete 3 Kingdoms 20:1 notably reads παρὰ τῷ ἅλῳ ‘beside the threshing floor’ instead of ‘palace’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1KI-21-P1",
+      "is_poetry": false,
+      "analytical": "And Ahab spoke to Naboth, saying, “Give to me your vineyard, and let it be to me for a garden of herbs [vegetables], because it [is] near beside my house; and I will give to you in its place a vineyard better than it; [or] if [it is] good in your eyes, I will give to you silver [as the] price of this-one.”",
+      "literary": "And Ahab spoke to Naboth, saying, “Let me have your vineyard to make a vegetable garden of it, for it borders my house; in its place I will give you a finer vineyard, or, if you judge it good, I will pay you its price in silver.”",
+      "dynamic": "Ahab said to Naboth, “Let me have your vineyard to use as a vegetable garden, since it is right next to my palace. In exchange, I will give you a better vineyard, or if you prefer, I will pay you whatever it is worth in silver.”",
+      "exegetical_note": "Grammatical note: מִמֶּנּוּ (‘than it’) is syntactically 3rd masculine singular comparative modifying כֶּרֶם (‘a vineyard better than it’; sometimes mis-tagged as 1st common plural in digital morphology; matching Swete 3 Kingdoms 20:2 ὑπὲρ αὐτόν). Overrides automated gloss traps ‘between’ on בֵּיתִי (בַּיִת H1004, ‘my house/palace’) and ‘spring; partridge-spring’ on בְּעֵינֶיךָ (עַיִן H5869, ‘in your eyes’). Notice how reasonable Ahab’s commercial offer appears by Canaanite market norms—offering either a superior vineyard or full silver compensation (כֶסֶף מְחִיר זֶה, מְחִיר H4242, ‘price’)—setting up the sharp clash with Israelite covenantal land law in v. 3. Honors locked טוֹב (H2896, ‘better / good,’ twice)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1KI-21-P1",
+      "is_poetry": false,
+      "analytical": "But Naboth said to Ahab, “Far-be-it from me before YHWH from my giving [the] inheritance of my fathers to you!”",
+      "literary": "But Naboth said to Ahab, “Yahweh forbid that I should give you the inheritance of my fathers!”",
+      "dynamic": "But Naboth replied to Ahab, “Yahweh forbid that I should give up my ancestral inheritance to you!”",
+      "exegetical_note": "Contains H3068 #1 of 9 (מֵיהוָה: YHWH in OAV, Yahweh in OLV/ODV; contrast Swete 3 Kingdoms 20:3 παρὰ θεοῦ μου ‘from my God’). Critical morphological note: לָךְ (‘to you’) is unambiguously a pausal 2nd masculine singular suffix addressed by Naboth to King Ahab (sometimes mis-tagged as 2nd feminine singular in digital morphology). Anchor verse for locked lemma נַחֲלָה (H5159, ‘inheritance / ancestral inheritance’; Swete 3 Kingdoms 20:3 κληρονομίαν πατέρων μου). Naboth’s horrified exclamation חָלִילָה לִּי מֵיהוָה (literally ‘profanation/desecration to me from Yahweh!’; חָלִילָה H2486) is not stubborn sentimentality but direct fidelity to Torah land-inalienability (Lev 25:23–28; Num 36:7): the land belongs to Yahweh, held in perpetual family trust rather than as a liquid royal commodity."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1KI-21-P1",
+      "is_poetry": false,
+      "analytical": "And Ahab came to his house, sullen and vexed because-of the word which Naboth the Jezreelite had spoken to him, when he said, “I will not give to you [the] inheritance of my fathers.” And he lay-down upon his bed and turned his face away and did not eat bread.",
+      "literary": "So Ahab went to his house sullen and resentful because of the word that Naboth the Jezreelite had spoken to him, for he had said, “I will not give you the inheritance of my fathers.” And he lay down on his bed, turned his face away, and would eat no food.",
+      "dynamic": "So Ahab went back to his palace sullen and bitter over what Naboth the Jezreelite had told him, because Naboth had said, “I will not give you my ancestral inheritance.” He lay down on his bed, turned his face to the wall, and refused to eat.",
+      "exegetical_note": "Echoes 20:43 verbatim with paired adjectives סַר וְזָעֵף (‘sullen and vexed,’ סַר H5620 + זָעֵף H2198; Swete 3 Kingdoms 20:4 compresses this to ‘Ahab’s spirit became troubled’ and omits the repetition of Naboth’s speech). Honors locked lemmas דָּבָר (H1697, ‘word’) and נַחֲלָה (H5159, ‘inheritance’), and overrides automated gloss ‘between’ on בֵּיתוֹ (בַּיִת H1004, ‘his house/palace’). Notice Ahab’s childish sulking—lying on his couch (מִטָּתוֹ H4296), turning his face away (וַיַּסֵּב אֶת־פָּנָיו), and refusing food—reveals that even Ahab still dimly recognized Israelite covenant boundaries that he dared not violate openly."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1KI-21-P1",
+      "is_poetry": false,
+      "analytical": "Then Jezebel his wife came to him and spoke to him, “Why [is] this [that] your spirit [is] sullen, and you [are] not eating bread?”",
+      "literary": "Then Jezebel his wife came in to him and said to him, “Why is your spirit so sullen that you will eat no food?”",
+      "dynamic": "His wife Jezebel came in and asked him, “Why are you in such a dark mood that you refuse to eat?”",
+      "exegetical_note": "Enclitic interrogative מַה־זֶּה (‘Why on earth...?’) pairs with locked lemma רוּחַ (H7307, feminine רוּחֲךָ ‘your spirit/disposition,’ modified by feminine adjective סָרָה ‘sullen/stubborn,’ matching masculine סַר in v. 4). Matches Swete LXX 3 Kingdoms 20:5 (Τί τὸ πνεῦμά σου τεταραγμένον)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1KI-21-P1",
+      "is_poetry": false,
+      "analytical": "And he spoke to her, “Because I spoke to Naboth the Jezreelite and said to him, ‘Give to me your vineyard for silver, or if you [are] willing, I will give to you a vineyard in its place’; and he said, ‘I will not give to you my vineyard.’”",
+      "literary": "And he said to her, “Because I spoke to Naboth the Jezreelite and said to him, ‘Give me your vineyard for silver, or else, if you prefer, I will give you another vineyard in its place.’ And he answered, ‘I will not give you my vineyard.’”",
+      "dynamic": "He told her, “Because I spoke to Naboth the Jezreelite and said, ‘Sell me your vineyard for silver, or if you prefer, I will give you another vineyard in exchange.’ And he replied, ‘I will not give you my vineyard!’”",
+      "exegetical_note": "Masterpiece of narrative characterization: in retelling v. 3 to his Tyrian wife, Ahab subtly alters Naboth’s reply—completely omitting both Yahweh’s name (‘Far be it from me before Yahweh’) and the Torah principle (‘the inheritance of my fathers’), reducing Naboth’s covenant fidelity to a rude personal refusal (‘I will not give you my vineyard’)! Contrast Swete LXX 3 Kingdoms 20:6, which harmonizes Ahab’s quote back to ‘I will not give you the inheritance of my fathers.’ Note modal Yiqtol אֲדַבֵּר (‘because I spoke’) has past-iterative/vivid narrative force, and conjunction אוֹ (H176, ‘or’) overrides automated gloss ‘desire.’"
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1KI-21-P1",
+      "is_poetry": false,
+      "analytical": "Then Jezebel his wife said to him, “You now exercise kingship over Israel? Arise, eat bread, and let your heart be-glad! I myself will give to you [the] vineyard of Naboth the Jezreelite.”",
+      "literary": "And Jezebel his wife said to him, “Do you now exercise kingship over Israel? Rise, eat bread, and take heart; I myself will give you the vineyard of Naboth the Jezreelite.”",
+      "dynamic": "His wife Jezebel said to him, “Is this how you govern the kingdom of Israel? Get up, eat something, and cheer up! I will get you the vineyard of Naboth the Jezreelite.”",
+      "exegetical_note": "Biting rhetorical question without interrogative prefix: אַתָּה עַתָּה תַּעֲשֶׂה מְלוּכָה עַל־יִשְׂרָאֵל (literally ‘You now do/exercise kingship over Israel?’; Swete 3 Kingdoms 20:7 Σὺ νῦν οὕτως ποιεῖς βασιλέα ἐπὶ Ἰσραήλ). Raised in the autocratic Phoenician court of Tyre (16:31), Jezebel mocks Israel’s constitutional limits on royal power (Deut 17:14–20; 1 Sam 8:14) and emphatically shifts subject with fronted pronoun אֲנִי (‘I myself will give it to you’). Strictly overrides corrupted automated gloss ‘Leb Qamay’ on imperative קוּם (H6965, ‘arise’). Honors locked עָשָׂה (H6213)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1KI-21-P1",
+      "is_poetry": false,
+      "analytical": "So she wrote letters in [the] name of Ahab and sealed [them] with his seal, and she sent letters to the elders and to the nobles who [were] in his city, the ones dwelling with Naboth.",
+      "literary": "So she wrote letters in Ahab’s name and sealed them with his seal, and she sent the letters to the elders and the nobles who lived in Naboth’s city with him.",
+      "dynamic": "So she wrote letters in Ahab’s name, stamped them with his royal seal, and sent them to the elders and nobles who lived in Naboth’s city.",
+      "exegetical_note": "Masoretic Ketiv/Qere: at the second occurrence Ketiv writes articular הספרים (‘the letters’), whereas Qere reads anarthrous סְפָרִים (‘letters,’ matching the first occurrence); primary tiers follow Qere (OAV preserving bare ‘letters,’ while OLV/ODV use natural English back-reference to the letters just written; compare Swete 3 Kingdoms 20:8 singular βιβλίον ‘a document’). By forging decrees בְּשֵׁם אַחְאָב (‘in Ahab’s name’) and affixing his signet seal (חֹתָמוֹ H2368), Jezebel weaponizes royal authority; the civic elite are paired as הַזְקֵנִים (‘the elders’) and הַחֹרִים (חֹר H2715, ‘the nobles / freeborn citizens,’ Swete τοὺς ἐλευθέρους)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1KI-21-P1",
+      "is_poetry": false,
+      "analytical": "And she wrote in the letters, saying, “Proclaim a fast, and seat Naboth at [the] head of the people;",
+      "literary": "And she wrote in the letters, “Proclaim a fast, and seat Naboth in a place of honor among the people;",
+      "dynamic": "In the letters she wrote: “Proclaim a day of fasting, and seat Naboth in a prominent place before the people.",
+      "exegetical_note": "Opens Jezebel’s written conspiracy (vv. 9–10). A public fast (צוֹם H6685) was summoned in Israel when a town feared communal guilt or divine displeasure (compare 1 Sam 7:6; Joel 1:14), creating a solemn religious assembly where Naboth—seated prominently בְּרֹאשׁ הָעָם (‘at the head of the people,’ overriding automated glosses ‘Rôsh’ on רֹאשׁ H7218 and ‘kinsman’ on הָעָם H5971)—would appear unsuspecting until ambushed by perjured charges. Matches Swete LXX 3 Kingdoms 20:9."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1KI-21-P1",
+      "is_poetry": false,
+      "analytical": "and seat two men, sons of worthlessness, opposite him, and let them testify against him, saying, ‘You have cursed [lit., blessed] God and king.’ Then bring-him-out and stone him, that he may die.”",
+      "literary": "and seat two worthless men opposite him, and let them bring a charge against him, saying, ‘You have cursed God and the king.’ Then take him out and stone him to death.”",
+      "dynamic": "Seat two scoundrels facing him, and have them testify against him, ‘You have cursed God and the king!’ Then march him outside and stone him to death.”",
+      "exegetical_note": "Contains H430 #1 of 2 (אֱלֹהִים ‘God’). Concludes Jezebel’s written plot (begun in v. 9), grotesquely parodying Mosaic legal procedure: she meticulously observes Torah’s requirement of two witnesses in capital cases (Deut 17:6; 19:15) and execution outside the town by stoning (Lev 24:14), while suborning שְׁנַיִם אֲנָשִׁים בְּנֵי־בְלִיַּעַל (honoring locked בְּלִיַּעַל H1100, ‘sons of worthlessness / worthless men / scoundrels’; Swete 3 Kingdoms 20:10 υἱοὺς παρανόμων ‘sons of lawbreakers’). Celebrated reverential euphemism: Piel בֵּרַכְתָּ (locked בָּרַךְ H1288, literally ‘you have blessed,’ echoed in v. 13 and Job 1:5, 11; 2:5, 9) is an established antiphrastic substitute avoiding the sacrilege of writing or pronouncing ‘curse God’ aloud! Primary tiers render the true contextual sense ‘cursed’ (OAV marking ‘[lit., blessed]’ transparently), noting the dual charge of blasphemy and treason directly invokes Exod 22:27 [EV 22:28] and Lev 24:15–16. Note Swete 3 Kingdoms 20:10 breaks off after ‘sons of lawbreakers,’ omitting the rest of v. 10 and all of vv. 11–12. Honors locked מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1KI-21-P1",
+      "is_poetry": false,
+      "analytical": "And [the] men of his city—the elders and the nobles who [were] the ones dwelling in his city—did just-as Jezebel had sent to them, just-as [it was] written in the letters which she had sent to them:",
+      "literary": "And the men of his city, the elders and the nobles who lived in his city, did as Jezebel had sent word to them, just as it was written in the letters that she had sent to them.",
+      "dynamic": "So the elders and nobles who lived in Naboth’s city carried out Jezebel’s instructions, doing exactly what was written in the letters she had sent them.",
+      "exegetical_note": "Double comparison clause כַּאֲשֶׁר שָׁלְחָה ... כַּאֲשֶׁר כָּתוּב (‘just as she had sent ... just as it was written’) underscores the spineless complicity of Jezreel’s civic leadership in judicial murder. Grammatical rarity: relative אֲשֶׁר stands directly before articular participle הַיֹּשְׁבִים (‘who [were] the ones dwelling’). Honors locked עָשָׂה (H6213, ‘did’). Textual note: MT vv. 11–12 are entirely omitted in Swete LXX (3 Kingdoms 20:11–12 are absent in Codex Vaticanus, jumping straight from Jezebel’s command in v. 10 to the scoundrels’ false testimony in v. 13)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1KI-21-P1",
+      "is_poetry": false,
+      "analytical": "they proclaimed a fast and seated Naboth at [the] head of the people.",
+      "literary": "They proclaimed a fast and seated Naboth in a place of honor among the people.",
+      "dynamic": "They proclaimed a fast and gave Naboth a prominent seat before the people.",
+      "exegetical_note": "Point-by-point execution of Jezebel’s order from v. 9, again overriding automated gloss traps ‘Rôsh’ on בְּרֹאשׁ (רֹאשׁ H7218) and ‘kinsman’ on הָעָם (עַם H5971). Absent from Swete LXX (3 Kingdoms 20:11–12 omitted in Codex Vaticanus)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1KI-21-P1",
+      "is_poetry": false,
+      "analytical": "And the two men, sons of worthlessness, came-in and sat opposite him; and the men of worthlessness testified against him—against Naboth—before the people, saying, “Naboth has cursed [lit., blessed] God and king.” So they brought-him-out outside the city and stoned him with stones, and he died.",
+      "literary": "And the two worthless men came in and sat opposite him. And those worthless men brought a charge against Naboth in the presence of the people, saying, “Naboth has cursed God and the king.” So they led him outside the city and stoned him with stones, and he died.",
+      "dynamic": "Then the two scoundrels came in and sat facing him, and they accused Naboth publicly before the people, saying, “Naboth has cursed God and the king!” So they marched him outside the city and stoned him to death.",
+      "exegetical_note": "Contains H430 #2 of 2 (אֱלֹהִים ‘God’). Reprises both locked בְּלִיַּעַל (H1100, twice: בְּנֵי־בְלִיַּעַל ‘sons of worthlessness’ and articular אַנְשֵׁי הַבְּלִיַּעַל ‘the men of worthlessness’) and the reverential antiphrastic euphemism בֵּרַךְ (H1288, literally ‘blessed,’ meaning ‘cursed,’ exactly as in v. 10 and Job 1:5, 11; 2:5, 9; Swete LXX 3 Kingdoms 20:13 preserves the literal euphemism Ηὐλόγηκας θεὸν καὶ βασιλέα ‘You have blessed God and king’ in second person!). Notice the double direct-object construction וַיְעִדֻהוּ ... אֶת־נָבוֹת (‘testified against him—against Naboth’) emphasizes the targeted frame-up. Execution by stoning outside the town (מִחוּץ לָעִיר) fulfilled Lev 24:14 outwardly while violating every fiber of covenant justice; 2 Kgs 9:26 later reveals that Naboth’s sons were also killed, clearing any surviving heir’s claim so the crown could confiscate the estate. Honors locked מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1KI-21-P1",
+      "is_poetry": false,
+      "analytical": "Then they sent [word] to Jezebel, saying, “Naboth has been-stoned, and he is-dead.”",
+      "literary": "Then they sent word to Jezebel, saying, “Naboth has been stoned; he is dead.”",
+      "dynamic": "Then they sent word back to Jezebel: “Naboth has been stoned to death.”",
+      "exegetical_note": "Chillingly terse seven-word report using Pual Qatal סֻקַּל (סָקַל H5619, ‘has been stoned’) + wayyiqtol וַיָּמֹת (‘and he died’): the elders report not to King Ahab, whose seal was on the letters (v. 8), but straight to Queen Jezebel—confirming who truly wields the terror of the throne. Matches Swete LXX 3 Kingdoms 20:14."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1KI-21-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when Jezebel heard that Naboth had been-stoned and was-dead, that Jezebel said to Ahab, “Arise, take-possession-of [the] vineyard of Naboth the Jezreelite, which he refused to give to you for silver; for Naboth [is] not alive, for he is-dead.”",
+      "literary": "As soon as Jezebel heard that Naboth had been stoned and was dead, Jezebel said to Ahab, “Arise, take possession of the vineyard of Naboth the Jezreelite, which he refused to sell you for silver; for Naboth is not alive, but dead.”",
+      "dynamic": "As soon as Jezebel heard that Naboth had been stoned to death, she said to Ahab, “Get up and take possession of the vineyard of Naboth the Jezreelite that he refused to sell you for silver. Naboth is no longer alive—he is dead!”",
+      "exegetical_note": "Strictly overrides automated gloss traps ‘Leb Qamay’ on imperative קוּם (H6965, ‘arise’) and ‘kinsfolk’ on adjective חַי (locked H2416, ‘alive’). Qal imperative רֵשׁ (יָרַשׁ H3423, ‘take possession of / inherit / seize’) invokes the apparent royal prerogative to escheat property of an executed traitor without heirs—echoed with searing irony by Yahweh’s indictment in v. 19 (‘Have you murdered and also taken possession?’). Notice Jezebel’s cold triumphant redundancy: אֵין נָבוֹת חַי כִּי־מֵת (‘Naboth is not alive, for he is dead’). Honors locked שָׁמַע (H8085). Matches Swete LXX 3 Kingdoms 20:15."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1KI-21-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when Ahab heard that Naboth was-dead, that Ahab arose to go-down to [the] vineyard of Naboth the Jezreelite, to take-possession-of it.",
+      "literary": "And when Ahab heard that Naboth was dead, Ahab arose to go down to the vineyard of Naboth the Jezreelite, to take possession of it.",
+      "dynamic": "When Ahab heard that Naboth was dead, he immediately got up and went down to take possession of Naboth the Jezreelite’s vineyard.",
+      "exegetical_note": "Overrides automated gloss trap ‘Leb Qamay’ on וַיָּקָם (קוּם H6965, ‘arose’). Ahab asks not a single question about how Naboth died; his silent haste to claim the bloodstained plot makes him fully culpable before Yahweh (v. 19). Striking expansion in Swete LXX 3 Kingdoms 20:16: Codex Vaticanus inserts that upon hearing of Naboth’s death Ahab ‘tore his garments and put on sackcloth’ before going down—anticipating v. 27, whereas MT portrays Ahab going down completely unrepentant until Elijah confronts him!"
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1KI-21-P2",
+      "is_poetry": false,
+      "analytical": "Then [the] word of YHWH came to Elijah the Tishbite, saying,",
+      "literary": "Then the word of Yahweh came to Elijah the Tishbite, saying,",
+      "dynamic": "Then the word of Yahweh came to Elijah the Tishbite:",
+      "exegetical_note": "WLC paragraph start (second of 4 in ch. 21). Contains H3068 #2 of 9 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Reintroduces Elijah the Tishbite (אֵלִיָּהוּ הַתִּשְׁבִּי, absent since 19:21, overriding corrupted automated gloss ‘Yah; u; is God’) with the classic prophetic commission formula דְּבַר־יְהוָה (locked דָּבָר H1697). Swete LXX 3 Kingdoms 20:17 condenses slightly to Καὶ εἶπεν Κύριος πρὸς Ἠλειοὺ τὸν Θεσβείτην (‘And the Lord said to Elijah the Tishbite’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1KI-21-P2",
+      "is_poetry": false,
+      "analytical": "“Arise, go-down to meet Ahab king of Israel, who [is] in Samaria; behold, [he is] in [the] vineyard of Naboth, where he has gone-down there to take-possession-of it.",
+      "literary": "“Arise, go down to meet Ahab king of Israel, who reigns in Samaria. Even now he is in the vineyard of Naboth, where he has gone down to take possession of it.",
+      "dynamic": "“Get up and go down to confront King Ahab of Israel, who rules in Samaria. Right now he is in Naboth’s vineyard, where he has gone to take possession of it.",
+      "exegetical_note": "Opens Yahweh’s direct commission to Elijah (vv. 18–19). Strictly overrides corrupted automated gloss ‘Leb Qamay’ on imperative קוּם (H6965, ‘arise’). Relative clause אֲשֶׁר בְּשֹׁמְרוֹן (‘who [is/reigns] in Samaria,’ Swete 3 Kingdoms 20:18 τοῦ ἐν Σαμαρείᾳ) identifies Ahab by his royal capital (as in v. 1 ‘king of Samaria’) even while he is physically present at the Jezreel vineyard—hence OLV/ODV clarify ‘who reigns/rules in Samaria.’ Honors locked מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1KI-21-P2",
+      "is_poetry": false,
+      "analytical": "And you shall speak to him, saying, ‘Thus says YHWH: Have you murdered and also taken-possession?’ And you shall speak to him, saying, ‘Thus says YHWH: In [the] place where the dogs licked-up [the] blood of Naboth, the dogs shall lick-up your blood—even yours!’”",
+      "literary": "And you shall say to him, ‘Thus says Yahweh: Have you murdered and also taken possession?’ And you shall say to him, ‘Thus says Yahweh: In the place where dogs licked up the blood of Naboth, dogs shall lick up your own blood.’”",
+      "dynamic": "Tell him, ‘This is what Yahweh says: Have you murdered a man and seized his property as well?’ Then tell him, ‘This is what Yahweh says: In the very place where dogs licked up Naboth’s blood, dogs will lick up your own blood!’”",
+      "exegetical_note": "Contains H3068 #3 and #4 of 9 (2× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV—both strictly preserved across all three tiers). Concludes Yahweh’s commission (begun in v. 18) with two thunderous messenger formulas. First comes the unforgettable five-syllable moral indictment הֲרָצַחְתָּ וְגַם־יָרָשְׁתָּ (‘Have you murdered and also taken possession?’, using רָצַח H7523—the precise Sixth Commandment verb of Exod 20:13—paired with יָרַשׁ H3423 from vv. 15–16, stripping away every pretext of royal legality!). Second comes the measure-for-measure blood sentence (לָקַק H3952 ‘lick/lap up,’ with emphatic closing pronoun גַּם־אָתָּה ‘even you!’), fulfilled in Samaria’s pool after Ahab’s death (22:38) and ultimately on Naboth’s Jezreel plot in the person of Ahab’s son Joram (2 Kgs 9:25–26) after Ahab’s partial reprieve (v. 29). Major textual expansion in Swete LXX 3 Kingdoms 20:19: Codex Vaticanus adds αἱ ὕες (‘the swine and the dogs’) and appends ‘and the prostitutes shall bathe in your blood’ (harmonizing forward with 22:38!)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1KI-21-P2",
+      "is_poetry": false,
+      "analytical": "And Ahab said to Elijah, “Have you found me, O my enemy?” And he said, “I have found [you], because you have sold-yourself to do the evil in [the] eyes of YHWH.",
+      "literary": "And Ahab said to Elijah, “Have you found me, O my enemy?” He answered, “I have found you, because you have sold yourself to do what is evil in the sight of Yahweh.",
+      "dynamic": "When Ahab saw him, he said to Elijah, “So you have found me, my enemy!” “I have found you,” Elijah replied, “because you have sold yourself to do what is evil in the sight of Yahweh.",
+      "exegetical_note": "Contains H3068 #5 of 9 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). The narrator leaps directly to the dramatic confrontation in the vineyard, opening Elijah’s extended judgment oracle (vv. 20b–24). Ahab’s bitter greeting הַמְצָאתַנִי אֹיְבִי (‘Have you found me, O my enemy?’) reveals that he views Yahweh’s prophet not as his covenant conscience but as a hostile foe (compare 18:17 ‘troubler of Israel’). Striking metaphor in Hithpael infinitive הִתְמַכֶּרְךָ (מָכַר H4376, ‘your selling yourself’ into total slavery to evil; repeated in v. 25 and 2 Kgs 17:17; Swete 3 Kingdoms 20:20 adds μάτην ‘in vain’ and παροργίσαι αὐτόν ‘to provoke him to anger’). Honors locked עָשָׂה (H6213) and רַע (H7451), overriding automated gloss ‘spring; partridge-spring’ on בְּעֵינֵי."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1KI-21-P2",
+      "is_poetry": false,
+      "analytical": "Behold, I [am] bringing evil [disaster] upon you, and I will sweep-away [consume] after you, and I will cut-off from Ahab one urinating against a wall, both bond and free [restrained and released] in Israel.",
+      "literary": "See—I am bringing calamity upon you, and I will utterly sweep away your descendants, and I will cut off from Ahab every male, both bond and free in Israel.",
+      "dynamic": "Watch—I am going to bring disaster on you. I will sweep your descendants away completely and cut off every male belonging to Ahab, whether slave or free in Israel.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv writes defective Hiphil participle מבי (omitting the quiescent aleph), whereas Qere vocalizes plene מֵבִיא (‘bringing,’ בּוֹא H935); primary tiers follow Qere (identical in meaning). Strictly harmonized with Ahijah’s dynastic oracle in 1 Kgs 14:10 (compare 1 Sam 25:22, 34; 1 Kgs 16:11; 2 Kgs 9:8): (1) Piel וּבִעַרְתִּי אַחֲרֶיךָ (בָּעַר H1197, ‘sweep away / burn up after you,’ strictly overriding corrupted automated gloss ‘be brutish’; Swete 3 Kingdoms 20:21 ἐκκαύσω ὀπίσω σου ‘I will burn after you’); (2) graphic idiom מַשְׁתִּין בְּקִיר (‘one urinating against a wall,’ preserved transparently in OAV and rendered ‘every male’ in OLV/ODV; Swete οὐροῦντα πρὸς τοῖχον); and (3) alliterative totality merism עָצוּר וְעָזוּב (‘both bond and free / restrained and released,’ overriding automated gloss ‘restore; repair’ on עָזוּב H5800, echoing Deut 32:36). Honors locked רָעָה (H7451) and כָּרַת (H3772)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1KI-21-P2",
+      "is_poetry": false,
+      "analytical": "And I will make your house like [the] house of Jeroboam son of Nebat, and like [the] house of Baasha son of Ahijah, on-account-of the provocation with-which you have provoked-[me]-to-anger and caused Israel to-sin.",
+      "literary": "And I will make your house like the house of Jeroboam the son of Nebat, and like the house of Baasha the son of Ahijah, because of the provocation by which you have provoked me to anger, and because you have caused Israel to sin.",
+      "dynamic": "I will make your dynasty end just like the house of Jeroboam son of Nebat and the house of Baasha son of Ahijah, because you have provoked my anger and led Israel into sin.",
+      "exegetical_note": "Links the Omride dynasty directly to the two already-exterminated Northern royal houses (Jeroboam in 14:10; 15:29 and Baasha in 16:3, 11–12), overriding automated gloss ‘between’ on בֵּית (H1004, ‘house/dynasty,’ three times). Preposition אֶל carries causal sense עַל (‘on account of / because of,’ compare 16:13) before cognate pair הַכַּעַס אֲשֶׁר הִכְעַסְתָּ (כַּעַס H3708 + Hiphil כָּעַס H3707, ‘the provocation with which you have provoked [me] to anger’; Swete 3 Kingdoms 20:22 περὶ τῶν παροργισμάτων ὧν παρώργισας) and Hiphil וַתַּחֲטִא (‘and caused Israel to sin’). Notice Elijah’s speech shifts from Naboth’s private murder to Ahab’s national covenant betrayal."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1KI-21-P2",
+      "is_poetry": false,
+      "analytical": "And also concerning Jezebel YHWH has spoken, saying, ‘The dogs shall eat Jezebel within [the] rampart of Jezreel.’",
+      "literary": "And concerning Jezebel also Yahweh has spoken: ‘The dogs shall devour Jezebel within the rampart of Jezreel.’",
+      "dynamic": "And Yahweh has also pronounced judgment on Jezebel: ‘The dogs will devour Jezebel by the wall of Jezreel.’",
+      "exegetical_note": "Contains H3068 #6 of 9 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Singled out by name as the mastermind of Naboth’s judicial murder and Baal’s royal patroness, Jezebel receives her own ghastly unburied sentence (fulfilled in gruesome detail by Jehu at 2 Kgs 9:30–37). Architectural noun בְּחֵל יִזְרְעֶאל (חֵיל/חֵל H2426, ‘within the rampart / outer wall of Jezreel’; Swete 3 Kingdoms 20:23 ἐν τῷ προτειχίσματι τοῦ Ἰσραήλ ‘within the outwork/fore-wall of Israel,’ reading Ἰσραήλ instead of Jezreel; compare the phonetic parallel בְּחֵלֶק יִזְרְעֶאל ‘in the territory/plot of Jezreel’ in 2 Kgs 9:10, 36)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1KI-21-P2",
+      "is_poetry": false,
+      "analytical": "The one dying [belonging] to Ahab in the city the dogs shall eat, and the one dying in the field [the] birds of the heavens shall eat.”",
+      "literary": "Whoever of Ahab’s line dies in the city, the dogs shall devour; and whoever dies in the open field, the birds of the heavens shall devour.”",
+      "dynamic": "Anyone from Ahab’s family who dies in the city will be eaten by dogs, and anyone who dies in the open country will be eaten by the birds of the sky.”",
+      "exegetical_note": "Formatted strictly as prose (0 line breaks), closing Elijah’s oracle (begun in v. 20) with the exact formulaic dynastic curse previously spoken against Jeroboam (14:11) and Baasha (16:4), rooted in the covenant burial-denial threat of Deut 28:26. Collective עוֹף הַשָּׁמָיִם (honoring locked שָׁמַיִם H8064, ‘birds of the heavens/sky’) takes plural verb יֹאכְלוּ (‘shall eat’). Matches Swete LXX 3 Kingdoms 20:24."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1KI-21-P2",
+      "is_poetry": false,
+      "analytical": "Indeed, there was none like Ahab, who sold-himself to do the evil in [the] eyes of YHWH, whom Jezebel his wife incited;",
+      "literary": "Indeed, none was like Ahab, who sold himself to do evil in the sight of Yahweh, incited by Jezebel his wife.",
+      "dynamic": "Truly, there was never anyone like Ahab, who sold himself to do evil in the sight of Yahweh, urged on by his wife Jezebel.",
+      "exegetical_note": "Contains H3068 #7 of 9 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Editorial narrator commentary (vv. 25–26) pauses the drama to deliver the ultimate Deuteronomistic verdict on Ahab, echoing Elijah’s exact verb הִתְמַכֵּר (‘sold himself,’ v. 20; Swete 3 Kingdoms 20:25 again adds ματαίως ‘vainly’). Hiphil הֵסַתָּה (סוּת H5496, ‘incited / urged on / instigated’) explicitly names Jezebel’s corrosive influence without absolving Ahab’s own voluntary self-enslavement to evil. Honors locked עָשָׂה (H6213) and רַע (H7451), overriding automated gloss ‘spring; partridge-spring’ on בְּעֵינֵי."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1KI-21-P2",
+      "is_poetry": false,
+      "analytical": "and he acted very abominably in going after the idols, according-to all that the Amorite[s] had done, whom YHWH had dispossessed from before [the] sons of Israel.",
+      "literary": "He acted most abominably by going after detestable idols, just as the Amorites had done, whom Yahweh drove out before the people of Israel.",
+      "dynamic": "He acted in the most detestable way by going after filthy idols, doing everything the Amorites had done—the very people Yahweh had driven out before the Israelites.",
+      "exegetical_note": "Contains H3068 #8 of 9 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Hiphil וַיַּתְעֵב מְאֹד (תָּעַב H8581, ‘acted very abominably,’ related to locked תּוֹעֵבָה H8441; Swete 3 Kingdoms 20:26 ἐβδελύχθη σφόδρα) is paired with contemptuous cultic noun הַגִּלֻּלִים (H1544, harmonized with 15:12 as ‘idols’ in OAV and ‘detestable/filthy idols’ in OLV/ODV, strictly overriding automated gloss ‘logs; blocks’—etymologically a derisive pun linking ‘rolled stones/logs’ with גֶּלֶל ‘dung-pellets,’ Swete τῶν βδελυγμάτων ‘abominations’). Collective הָאֱמֹרִי (‘the Amorites,’ overarching term for the pre-Israelite inhabitants of Canaan, Gen 15:16; Deut 20:17) + Hiphil הוֹרִישׁ (יָרַשׁ H3423, ‘dispossessed / drove out’) frames Ahab’s sin as the exact covenant forfeiture that caused Canaan’s expulsion."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1KI-21-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when Ahab heard these words, that he tore his garments and put sackcloth upon his flesh, and he fasted and lay-down in the sackcloth and walked-about softly [subdued].",
+      "literary": "When Ahab heard these words, he tore his garments and put sackcloth upon his flesh, and fasted and lay in sackcloth and walked about subdued.",
+      "dynamic": "When Ahab heard these words, he tore his clothes, put sackcloth directly on his body, and fasted. He slept in sackcloth and walked around humbly in quiet grief.",
+      "exegetical_note": "WLC paragraph start (third of 4 in ch. 21). Startling psychological and theological turn immediately following the narrator’s darkest indictment (vv. 25–26): Ahab responds to Elijah’s doom oracle with five outward gestures of genuine humiliation—tearing his garments (וַיִּקְרַע בְּגָדָיו), placing coarse sackcloth directly against his bare body (שַׂק עַל־בְּשָׂרוֹ, locked בָּשָׂר H1320), fasting (וַיָּצוֹם), sleeping in sackcloth (וַיִּשְׁכַּב בַּשָּׂק), and pacing about softly/subdued (Piel וַיְהַלֵּךְ אַט, אַט H328, ‘gently / quietly / subdued’). Notice Swete LXX 3 Kingdoms 20:27 renders this as ‘he went weeping’ and adds an unusual gloss tying his sackcloth to ‘the day he struck down Naboth the Jezreelite.’ Honors locked שָׁמַע (H8085) and דָּבָר (H1697)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1KI-21-P3",
+      "is_poetry": false,
+      "analytical": "Then [the] word of YHWH came to Elijah the Tishbite, saying,",
+      "literary": "Then the word of Yahweh came to Elijah the Tishbite, saying,",
+      "dynamic": "Then the word of Yahweh came to Elijah the Tishbite:",
+      "exegetical_note": "WLC paragraph start (fourth and final in ch. 21). Contains H3068 #9 of 9 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Exact verbal match to v. 17 (honoring locked דָּבָר H1697 and overriding automated gloss ‘Yah; u; is God’ on אֵלִיָּהוּ), signaling a fresh divine response to Ahab’s unexpected penitence. Swete LXX 3 Kingdoms 20:28 renders ‘by the hand of his servant Elijah concerning Ahab.’"
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1KI-21-P3",
+      "is_poetry": false,
+      "analytical": "“Have you seen how Ahab has humbled-himself from before me? Because he has humbled-himself before me, I will not bring the evil [disaster] in his days; in [the] days of his son I will bring the evil [disaster] upon his house.”",
+      "literary": "“Have you seen how Ahab has humbled himself before me? Because he has humbled himself before me, I will not bring the calamity in his days; but in his son’s days I will bring the calamity upon his house.”",
+      "dynamic": "“Have you seen how Ahab has humbled himself before me? Because he has humbled himself before me, I will not bring this disaster during his lifetime, but in the days of his son I will bring the disaster on his household.”",
+      "exegetical_note": "Masoretic Ketiv/Qere: at the first occurrence Ketiv writes defective Hiphil imperfect אבי (omitting quiescent aleph), whereas Qere vocalizes plene אָבִיא (‘I will bring,’ matching the second occurrence אָבִיא within the same verse; compare v. 21 מבי/מֵבִיא); primary tiers follow Qere. Twice-repeated Niphal נִכְנַע (כָּנַע H3665, ‘humbled himself / bowed low’; Swete 3 Kingdoms 20:29 κατενύγη ‘was pierced to the heart / contrite,’ omitting the repeated clause ‘because he has humbled himself before me’ and the closing phrase ‘upon his house’) showcases Yahweh’s startling mercy even toward Israel’s worst king (echoing Exod 34:6–7 and anticipating Jonah 3:10!): Ahab’s personal death at Ramoth-gilead still arrives (ch. 22), yet the dynastic extermination (הָרָעָה ‘the disaster,’ locked רַע H7451) is stayed until the reign of his son Joram (2 Kgs 9–10). Overrides automated gloss ‘between’ on בֵּיתוֹ (בַּיִת H1004, ‘his house/dynasty’)."
+    }
+  ]
+}

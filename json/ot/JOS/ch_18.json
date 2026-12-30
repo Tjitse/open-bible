@@ -1,0 +1,275 @@
+{
+  "book_code": "JOS",
+  "book_name": "Joshua",
+  "chapter": 18,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JOS-18-P1",
+      "title": "The Tent of Meeting at Shiloh and the Survey of the Remaining Land",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "JOS-18-P2",
+      "title": "The Allotment of Benjamin",
+      "start_verse": 11,
+      "end_verse": 28
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JOS-18-P1",
+      "is_poetry": false,
+      "analytical": "And all [the] congregation of [the] sons of Israel assembled at Shiloh, and set-up [caused-to-dwell] there the tent of meeting; and the land was subdued before them.",
+      "literary": "Then the entire congregation of Israel’s sons gathered at Shiloh and pitched the tent of meeting there; the land now lay subdued beneath them.",
+      "dynamic": "Then the entire assembly of the Israelites gathered at Shiloh and set up the tent of meeting there, for the land had been brought under their control.",
+      "exegetical_note": "WLC opens the first of two Masoretic paragraph breaks in Joshua 18 (vv. 1, 11), marking a decisive cultic milestone: Israel transfers the central sanctuary from the Gilgal military camp (14:6) into the heartland of Ephraim at Shiloh (שִׁלֹה, H7887, modern Khirbet Seilun), where the sanctuary remained throughout the Judges era until Eli’s day (1 Sam 1–4; Jer 7:12). CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JOSHUA 18: 28 strictly prose verses (0 poetic verses, 0 line breaks), 405 WLC tokens, strictly 6× H3068 (יְהוָה: vv. 3, 6, 7 [2×], 8, 10), 2× H430 (אֱלֹהִים: both capitalized ‘God’ at vv. 3, 6), 0× H3069/H136/H410, 4 Ketiv/Qere verses / 5 pairs (vv. 12, 14, 19 [2 pairs!], 24), 2 WLC paragraph starts (vv. 1, 11), and 28/28 Swete LXX 1:1 verse alignment. Zero archaeologically provenanced Qumran biblical manuscripts survive for Joshua 18. Packed with locked Pentateuchal vocabulary: עֲדַת (‘congregation,’ H5712), Hiphil וַיַּשְׁכִּינוּ (שָׁכַן H7931, literally ‘caused to dwell / settled,’ cognate with מִשְׁכָּן ‘tabernacle’), אֹהֶל מוֹעֵד (‘tent of meeting,’ H168 + H4150; Swete LXX τὴν σκηνὴν τοῦ μαρτυρίου ‘tent of the testimony’), and Niphal נִכְבְּשָׁה (כָּבַשׁ H3533, ‘was subdued,’ echoing Gen 1:28 and Num 32:22, 29)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JOS-18-P1",
+      "is_poetry": false,
+      "analytical": "Yet there remained among [the] sons of Israel seven tribes who had not [yet] apportioned [received] their inheritance.",
+      "literary": "Yet seven tribes among Israel’s sons still remained without their inheritance apportioned.",
+      "dynamic": "Seven Israelite tribes, however, had still not received their allotted inheritance.",
+      "exegetical_note": "Introduces the seven remaining Cisjordan tribes whose allotments follow in 18:11–19:48 (Benjamin, Simeon, Zebulun, Issachar, Asher, Naphtali, and Dan), after the Transjordan allotments of Reuben, Gad, and half-Manasseh (ch. 13) and the Cisjordan allotments of Judah, Ephraim, and half-Manasseh (chs. 15–17). CRITICAL OSHB OVERRIDE: Qal perfect חָלְקוּ (חָלַק I H2505, ‘divide / apportion / share out’) strictly overrides the homograph automated gloss ‘be smooth; slippery’ (חָלַק II). Locked glossary terms: נַחֲלָה (‘inheritance,’ H5159) and שְׁבָטִים (‘tribes,’ H7626, overriding ‘rod; staff’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JOS-18-P1",
+      "is_poetry": false,
+      "analytical": "So Joshua said to [the] sons of Israel, “Until when [how long] [are] you [pl.] slack [hesitating] to go-in to possess the land which YHWH, [the] God of your [pl.] fathers, has given to you [pl.]?",
+      "literary": "Joshua therefore asked the sons of Israel, “How long will you linger in hesitation before entering to claim the land that Yahweh, God of your fathers, has granted to you?",
+      "dynamic": "So Joshua asked the Israelites, “How much longer will you hesitate before going in to claim the land that Yahweh, the God of your ancestors, has already given you?",
+      "exegetical_note": "Joshua rebukes the seven tribes’ inertia with the incisive question עַד־אָנָה אַתֶּם מִתְרַפִּים (‘how long are you being slack/sluggish?,’ Hithpael participle of רָפָה H7503; Swete LXX Ἕως τίνος ἐκλυθήσεσθε). Contains 1× H3068 (יְהוָה, #1 of 6 in ch. 18, token #17) and 1× H430 (אֱלֹהִים, #1 of 2 in ch. 18, token #18, capitalized ‘God,’ overriding automated gloss ‘rulers; judges; divine ones’). Swete LXX shortens אֱלֹהֵי אֲבוֹתֵיכֶם (‘God of your fathers’) to ὁ θεὸς ἡμῶν (‘our God’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JOS-18-P1",
+      "is_poetry": false,
+      "analytical": "Provide for yourselves three men per tribe, and I will send them; and let them arise and walk-through the land, and write-down [describe] it according-to their inheritance, and come [back] to me.",
+      "literary": "Select three men from every tribe for me to dispatch. Let them arise, traverse the land, chart it in writing for their inheritance, and come back to me.",
+      "dynamic": "Select three men from each tribe, and I will send them out. They are to travel throughout the land, map out a written description suited to each tribal inheritance, and report back to me.",
+      "exegetical_note": "Commissioning of a twenty-one-man survey team (three men per remaining tribe, לַשָּׁבֶט locked שֵׁבֶט H7626). CRITICAL OSHB OVERRIDE: Qal yiqtol/jussive וְיָקֻמוּ (קוּם H6965, ‘and let them arise’) strictly overrides the corrupted Athbash automated gloss ‘Leb Qamay.’ Hithpael וְיִתְהַלְּכוּ (‘walk up and down / traverse,’ הָלַךְ H1980, recalling Gen 13:17) paired with וְיִכְתְּבוּ (‘describe in writing / chart,’ כָּתַב H3789; Swete LXX διαγραψάτωσαν ‘draw up / map out’) indicates a formal administrative land survey cataloged by towns (v. 9). Idiom לְפִי נַחֲלָתָם (‘according to the measure of their inheritance’) instructs them to proportionate districts to tribal needs."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JOS-18-P1",
+      "is_poetry": false,
+      "analytical": "And they shall divide it into seven portions: Judah shall remain upon its border on-the-south, and [the] house of Joseph shall remain upon their border on-the-north.",
+      "literary": "They shall partition it into seven shares: Judah shall keep to its border on the south, and Joseph’s house shall keep to its border on the north.",
+      "dynamic": "They will divide the remaining territory into seven shares, while Judah stays within its southern borders and the house of Joseph stays within its northern borders.",
+      "exegetical_note": "Establishes the fixed geographic anchors between which the remaining seven portions are mapped: Judah in the south and the house of Joseph in the north. MULTIPLE CRITICAL OSHB OVERRIDES: (1) Hithpael weqatal וְהִתְחַלְּקוּ (חָלַק I H2505, ‘divide among themselves’) overrides ‘be smooth; slippery’; (2) חֲלָקִים (חֵלֶק II H2506, ‘portions/shares’) strictly overrides ‘smoothness; seductiveness’ (חֵלֶק I); (3) בֵּית (H1004, ‘house’) overrides ‘between’; (4) עַל (H5921) overrides ‘forasmuch as.’ Note that Swete LXX shifts the opening verb to past singular narrative (καὶ διεῖλεν αὐτοῖς ‘and he divided for them’), prematurely anticipating v. 10."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JOS-18-P1",
+      "is_poetry": false,
+      "analytical": "And you [pl.] shall write-down [describe] the land [in] seven portions and bring [the description] to me here; then I will cast a lot for you [pl.] here before YHWH our God.",
+      "literary": "Once you have mapped the land into seven shares, deliver the record to me here, and here I shall cast lots for you in Yahweh our God’s presence.",
+      "dynamic": "Once you have written out the seven shares of the land and brought the record back to me here, I will cast lots for you here in the presence of Yahweh our God.",
+      "exegetical_note": "Contains 1× H3068 (יְהוָה, #2 of 6 in ch. 18, token #15) and 1× H430 (אֱלֹהִים, #2 of 2 in ch. 18, token #16, capitalized ‘God,’ overriding ‘rulers; judges; divine ones’). Overrides automated OSHB gloss ‘smoothness; seductiveness’ on חֲלָקִים (‘portions,’ H2506). Verb וְיָרִיתִי (Qal weqatal 1cs of יָרָה H3384, ‘throw/cast [a lot],’ paired with locked גּוֹרָל H1486) is a synonym for Hiphil הִשְׁלִיךְ used in vv. 8 and 10, underscoring that territorial allocation rests ultimately on divine sovereignty before the Shiloh sanctuary (cf. Prov 16:33)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JOS-18-P1",
+      "is_poetry": false,
+      "analytical": "For there is no portion for the Levites in your [pl.] midst, because [the] priesthood of YHWH [is] their [lit. his] inheritance; and Gad and Reuben and half [the] tribe of Manasseh have received their inheritance beyond the Jordan eastward, which Moses [the] servant of YHWH gave to them.”",
+      "literary": "The Levites hold no share among you, because Yahweh’s priesthood is their inheritance. As for Gad, Reuben, and half of Manasseh’s tribe, they already took hold of their inheritance across the Jordan to the east—the portion Moses, Yahweh’s servant, assigned to them.”",
+      "dynamic": "The Levites have no land portion among you, because serving in the priesthood of Yahweh is their inheritance; and Gad, Reuben, and the half-tribe of Manasseh have already received their ancestral land east of the Jordan from Moses, the servant of Yahweh.”",
+      "exegetical_note": "Explains the arithmetic of twelve tribes yielding seven remaining Cisjordan lots: two already allotted west of Jordan (Judah, Joseph [Ephraim + half-Manasseh]), two and a half east of Jordan (Gad, Reuben, half-Manasseh), and Levi holding no territorial tract because כְהֻנַּת יְהוָה נַחֲלָתוֹ (‘the priesthood of Yahweh is their [literally ‘his,’ collective singular] inheritance,’ echoing Num 18:20; Deut 10:9; 18:1–2; Josh 13:14, 33). Contains 2× H3068 (יְהוָה, #3–4 of 6 in ch. 18, tokens #8 and #25). Locked glossary terms: לַלְוִיִּם (‘Levites,’ H3881), נַחֲלָה (‘inheritance,’ H5159), שֵׁבֶט (‘tribe,’ H7626), and עֶבֶד (‘servant,’ H5650). Overrides automated OSHB glosses ‘smoothness’ on חֵלֶק (H2506) and ‘fortunatus’ on גָד (‘Gad,’ H1410)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JOS-18-P1",
+      "is_poetry": false,
+      "analytical": "So the men arose and went; and Joshua commanded those going to write-down [describe] the land, saying, “Go and walk-through the land, and write-down [describe] it, and return to me; and here I will cast a lot for you [pl.] before YHWH in Shiloh.”",
+      "literary": "So the men arose and set out, and Joshua instructed those departing to chart the land: “Go, traverse the country, record it in writing, and come back to me; then I shall cast lots for you right here before Yahweh in Shiloh.”",
+      "dynamic": "So the men got up and prepared to leave. As they set out to survey the land, Joshua instructed them, “Go and walk through the entire region, record a written description of it, and bring it back to me. Then I will cast lots for you here before Yahweh at Shiloh.”",
+      "exegetical_note": "Contains 1× H3068 (יְהוָה, #5 of 6 in ch. 18, token #24). CRITICAL OSHB OVERRIDE: Qal wayyiqtol וַיָּקֻמוּ (קוּם H6965, ‘arose’) strictly overrides the corrupted Athbash gloss ‘Leb Qamay.’ Notice Joshua’s four rapid imperatives (לְכוּ וְהִתְהַלְּכוּ… וְכִתְבוּ… וְשׁוּבוּ, ‘go, walk through, write down, return’) paired with Hiphil אַשְׁלִיךְ (‘I will cast,’ שָׁלַךְ H7993) and locked גּוֹרָל (‘lot,’ H1486) in Shiloh. Swete LXX condenses the instructions with the rare Greek technical surveying verb χωροβατέω (‘pace out / survey land’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JOS-18-P1",
+      "is_poetry": false,
+      "analytical": "So the men went and passed-through the land, and wrote-down [described] it by cities into seven portions in a scroll [book]; and they came to Joshua, to the camp [at] Shiloh.",
+      "literary": "So the men traveled across the land, registering it city by city in seven shares in a scroll, and returned to Joshua at the Shiloh camp.",
+      "dynamic": "The men went out, traveled across the land, and recorded it town by town in seven sections on a scroll. Then they came back to Joshua at the camp in Shiloh.",
+      "exegetical_note": "Records the execution of Israel’s systematic territorial register: the surveyors listed the territory לֶעָרִים לְשִׁבְעָה חֲלָקִים עַל־סֵפֶר (‘by towns into seven portions on a scroll/document,’ overriding ‘smoothness; seductiveness’ on H2506 and ‘forasmuch as’ on עַל H5921; Swete LXX εἰς βιβλίον ‘in a book’). Locked הַמַּחֲנֶה (‘the camp,’ H4264) shows Shiloh functioning as both sanctuary site and national headquarters; Swete LXX omits ‘to the camp at Shiloh’ at the end of v. 9."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JOS-18-P1",
+      "is_poetry": false,
+      "analytical": "And Joshua cast a lot for them in Shiloh before YHWH; and there Joshua divided the land to [the] sons of Israel according-to their divisions.",
+      "literary": "Then Joshua cast lots for them before Yahweh at Shiloh, and there he apportioned the land to Israel’s sons according to their tribal divisions.",
+      "dynamic": "There at Shiloh, Joshua cast lots for them in the presence of Yahweh, and he divided the land among the Israelites according to their tribal shares.",
+      "exegetical_note": "Contains 1× H3068 (יְהוָה, #6 of 6 in ch. 18, token #7). CRITICAL OSHB OVERRIDE: Piel wayyiqtol וַיְחַלֶּק (חָלַק I H2505, ‘divided/apportioned’) strictly overrides the homograph automated gloss ‘be smooth; slippery.’ Concluding noun מַחְלְקֹתָם (‘their divisions/shares,’ מַחֲלֹקֶת H4256, derived from the same root חָלַק) echoes 11:23 and 12:7, tying the conquest directly to the completed distribution. Text-critical note: Swete LXX omits the entire second clause (‘and there Joshua divided the land to the sons of Israel according to their divisions’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JOS-18-P2",
+      "is_poetry": false,
+      "analytical": "And [the] lot of [the] tribe of [the] sons of Benjamin came-up according-to their clans; and [the] border of their lot went-forth between [the] sons of Judah and [the] sons of Joseph.",
+      "literary": "Then the lot of the tribe of Benjamin’s sons came up according to their clans, and the territory of their lot fell between Judah’s sons and Joseph’s sons.",
+      "dynamic": "The first lot came up for the tribe of Benjamin, by its clans. The territory allotted to them lay right between the descendants of Judah and the descendants of Joseph.",
+      "exegetical_note": "WLC opens the second Masoretic paragraph break of ch. 18, beginning the seven Shiloh allotments with Benjamin (first of seven, followed by ‘second’ Simeon in 19:1; note Swete LXX explicitly inserts πρῶτος ‘first’ here). Verb וַיַּעַל (‘and came up,’ עָלָה H5927) depicts drawing a lot stone/tablet upward from an urn or pouch (cf. 19:10). Geopolitically, placing Benjamin—Rachel’s younger son and full brother of Joseph—as a narrow strategic buffer strip between the two rival powerhouses Judah (south) and Joseph/Ephraim (north) proved momentous throughout Israel’s monarchy. Overrides automated OSHB etymological gloss ‘son of; the; right hand’ on בִנְיָמִן (‘Benjamin,’ H1144), and uses locked גּוֹרָל (H1486) and מַטֵּה (‘tribe,’ H4294)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JOS-18-P2",
+      "is_poetry": false,
+      "analytical": "And their border on [the] north side was from the Jordan; and the border went-up to [the] shoulder [slope] of Jericho on-the-north, and went-up into the hill-country seaward [westward]; and its outgoings [limits] were at [the] wilderness of Beth-aven.",
+      "literary": "On the north side their border began at the Jordan, went up to the slope north of Jericho, ascended westward into the hill country, and ended at the wilderness of Beth-aven.",
+      "dynamic": "On the north side, their border started at the Jordan River, climbed up to the ridge just north of Jericho, continued westward into the hill country, and reached the wilderness of Beth-aven.",
+      "exegetical_note": "MASORETIC KETIV/QERE (18:12, #20 of 32 pairs in Joshua): Ketiv writes singular והיה (‘and it was’) while Qere reads plural וְהָיוּ (‘and they were,’ H1961) to agree with plural תֹּצְאֹתָיו (‘its outgoings/limits,’ H8444; identical boundary-formula K/Q to 15:4; 18:14, 19); primary tiers follow Qere. CRITICAL OSHB OVERRIDES: מִדְבַּרָה (‘to the wilderness of,’ מִדְבָּר H4057 with directive הָ) strictly overrides automated gloss ‘mouth’ (note Swete LXX transliterates Μαβδαρεῖτις as a proper name!), and בֵּית אָוֶן (‘Beth-aven,’ H1007, near Ai and east of Bethel, cf. 7:2) overrides ‘house of iniquity.’ Concrete anatomical topography: כֶּתֶף (‘shoulder,’ H3802; Swete LXX νῶτος ‘back/ridge’) designates a mountain slope or ridge flank."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JOS-18-P2",
+      "is_poetry": false,
+      "analytical": "And from there the border passed-over to Luz, to [the] shoulder [slope] of Luz southward—that [is] Bethel; and the border went-down [to] Ataroth-addar, upon the mountain which [is] south of Lower Beth-horon.",
+      "literary": "From there the line crossed to Luz, along the southern flank of Luz (that is, Bethel), and descended to Ataroth-addar on the mountain lying south of Lower Beth-horon.",
+      "dynamic": "From there the border crossed over to Luz, running along the southern slope of Luz (that is, Bethel), and then went down to Ataroth-addar on the mountain just south of Lower Beth-horon.",
+      "exegetical_note": "Traces Benjamin’s northern boundary along Ephraim’s southern frontier (cf. 16:1–3, 5), keeping Bethel just north of the line (though 18:22 lists Bethel among Benjamin’s towns, illustrating overlapping frontier claims along this ridge). Explicit editorial gloss הִיא בֵּית־אֵל (‘that is, Bethel,’ echoing Gen 28:19; 35:6; Judg 1:23) identifies ancient Luz. Overrides automated OSHB glosses ‘forasmuch as’ on עַל (H5921) and ‘place of a hole’ on בֵּית־חֹרוֹן (‘Beth-horon,’ H1032)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JOS-18-P2",
+      "is_poetry": false,
+      "analytical": "And the border curved [inclined] and turned-around on [the] west [sea] side southward from the mountain which [is] before [facing] Beth-horon southward; and its outgoings [limits] were at Kiriath-baal—that [is] Kiriath-jearim—a city of [the] sons of Judah. This [is the] west [sea] side.",
+      "literary": "Then the border curved and turned southward on the west side, from the mountain facing Beth-horon on the south, and ended at Kiriath-baal (that is, Kiriath-jearim), a town of the sons of Judah. This formed the western side.",
+      "dynamic": "There the border turned southward to form the western boundary, running from the mountain facing Beth-horon on the south until it ended at Kiriath-baal (that is, Kiriath-jearim), a town belonging to Judah. This was the western border.",
+      "exegetical_note": "MASORETIC KETIV/QERE (18:14, #21 of 32 pairs in Joshua): Ketiv writes singular והיה while Qere reads plural וְהָיוּ (‘and they were,’ H1961) matching plural תֹצְאֹתָיו (‘its limits,’ H8444); primary tiers follow Qere. Opening verbs וְתָאַר… וְנָסַב (‘curved/inclined and turned around,’ תָּאַר H8388 + Niphal סָבַב H5437) trace Benjamin’s short western border down the Shephelah ridge to the Judahite border town Kiriath-baal / Kiriath-jearim (cf. 15:9, 60; overriding automated OSHB gloss ‘city of forests’ on both H7154 and H7157, as well as ‘forasmuch as’ on H5921 and ‘place of a hole’ on H1032)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JOS-18-P2",
+      "is_poetry": false,
+      "analytical": "And [the] south side [was] from [the] edge [outskirts] of Kiriath-jearim; and the border went-forth westward [seaward], and went-forth to [the] spring of [the] waters of Nephtoah.",
+      "literary": "The south side began at the outskirts of Kiriath-jearim, and the border extended westward and went out to the spring of the waters of Nephtoah.",
+      "dynamic": "The southern border began at the edge of Kiriath-jearim, running outward toward the spring of the waters of Nephtoah.",
+      "exegetical_note": "Reverses the route of Judah’s northern boundary (15:9) from Kiriath-jearim to מַעְיַן מֵי נֶפְתּוֹחַ (‘the spring of the waters of Nephtoah,’ H4599 + H4325 + H5318, modern Lifta northwest of Jerusalem, whose name derives from Egyptian Merneptah). Topographical crux: MT writes יָמָּה (‘westward/seaward’) even though Nephtoah lies east-southeast of Kiriath-jearim (perhaps reflecting an initial slight westerly loop around the outskirts of Kiriath-jearim or a textual corruption of a place name, cf. Swete LXX εἰς Γασείν ‘to Gasin’ and the parallel mention of ‘cities of Mount Ephron’ in 15:9); OAV/OLV retain MT’s ‘westward’ faithfully while ODV smooths the directional flow."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JOS-18-P2",
+      "is_poetry": false,
+      "analytical": "And the border went-down to [the] end of the mountain which [is] before [overlooking] [the] Valley of [the] Son of Hinnom, which [is] at [the] northern [end] of [the] Valley of Rephaim; and it went-down [the] Valley of Hinnom to [the] shoulder [slope] of the Jebusites southward, and went-down [to] En-rogel.",
+      "literary": "Then the border went down to the edge of the mountain overlooking the Valley of Ben-hinnom, at the northern end of the Valley of Rephaim; it descended through the Valley of Hinnom to the southern slope of the Jebusites and went down to En-rogel.",
+      "dynamic": "From there the border descended to the foot of the mountain overlooking the Valley of Ben-hinnom, at the north end of the Valley of Rephaim. It continued down through the Hinnom Valley along the southern slope of the Jebusite ridge and went down to En-rogel.",
+      "exegetical_note": "Traces the dramatic Jerusalem border (mirroring 15:7–8 in reverse): the boundary skirts immediately SOUTH of the Jebusite city (הַיְבוּסִי, H2983, Jerusalem), placing Jerusalem technically inside Benjamin’s territory (confirmed in 18:28; Judg 1:21, alongside Judah’s adjacent claim in 15:63). Notably, Swete LXX transliterates גֵּי הִנֹּם (‘Valley of Hinnom’) as Γαίεννα—the exact Greek form behind New Testament ‘Gehenna.’ Overrides automated OSHB glosses ‘forasmuch as’ on עַל (H5921) and ‘spring; partridge-spring; dragon-spring’ on עֵין רֹגֵל (‘En-rogel,’ H5883, the spring at the junction of the Kidron and Hinnom valleys south of Jerusalem)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JOS-18-P2",
+      "is_poetry": false,
+      "analytical": "And it curved [inclined] from-the-north [northward] and went-forth [to] En-shemesh, and went-forth to Geliloth, which [is] opposite [the] Ascent of Adummim, and went-down [to the] Stone of Bohan son of Reuben.",
+      "literary": "Then it curved northward and went out to En-shemesh, continued to Geliloth opposite the Ascent of Adummim, and went down to the Stone of Bohan son of Reuben.",
+      "dynamic": "Then it bent northward and ran to En-shemesh, continuing to Geliloth opposite the Ascent of Adummim, and descended to the Stone of Bohan son of Reuben.",
+      "exegetical_note": "Follows the steep wilderness road descending from Jerusalem toward the Jordan Valley (cf. 15:6–7). CRITICAL OSHB OVERRIDES: (1) מַעֲלֵה אֲדֻמִּים (‘the Ascent of Adummim,’ H4608 + H131, the reddish limestone pass on the Jerusalem–Jericho road) strictly overrides the mis-glossed automated entry ‘Scorpion-pass’ (which confuses Adummim with Maaleh-akrabbim in 15:3!); (2) בֹּהַן (‘Bohan,’ H932, a landmark boulder linked to a Reubenite figure) overrides ‘closing; covering’; (3) גְּלִילוֹת (‘Geliloth,’ H1553, corresponding to ‘Gilgal’ in 15:7—both from root גלל ‘circle/stone circle’) overrides the multi-clause gloss. Swete LXX renders En-shemesh as πηγὴν Βαιθσάμυς."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JOS-18-P2",
+      "is_poetry": false,
+      "analytical": "And it passed-over to [the] shoulder [slope] opposite the Arabah northward, and went-down to the Arabah.",
+      "literary": "It passed along to the northern slope facing the Arabah and went down into the Arabah.",
+      "dynamic": "It crossed over to the northern ridge overlooking the Jordan Rift Valley and went down into the valley floor.",
+      "exegetical_note": "Completes the descent from the Judean wilderness into הָעֲרָבָה (‘the Arabah,’ H6160, the arid Jordan Rift Valley floor north of the Dead Sea; directive הָ in הָעֲרָבָתָה). Compare 15:6, where the parallel town is Beth-arabah—reflected here in Swete LXX’s reading Βαιθαραβά (which also drops the final noun הָעֲרָבָתָה, joining the verb directly into v. 19)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JOS-18-P2",
+      "is_poetry": false,
+      "analytical": "And the border passed-over to [the] shoulder [slope] of Beth-hoglah northward; and [the] outgoings [limits] of the border were at [the] northern tongue [bay] of the Salt Sea, at [the] southern end of the Jordan. This [is the] southern border.",
+      "literary": "Then the border passed on to the northern slope of Beth-hoglah, and the border ended at the northern bay of the Salt Sea, at the southern mouth of the Jordan. This was the southern border.",
+      "dynamic": "From there the border continued along the northern ridge of Beth-hoglah and ended at the northern bay of the Dead Sea, at the southern end of the Jordan River. That formed the southern border.",
+      "exegetical_note": "DOUBLE MASORETIC KETIV/QERE (18:19, #22 and #23 of 32 pairs in Joshua — TWO pairs in one verse!): (1) First K/Q: Ketiv writes singular והיה while Qere reads plural וְהָיוּ (‘and they were,’ H1961) matching plural תֹּצְאוֹת; (2) Second K/Q: Ketiv writes suffixed תצאותיו (‘its outgoings’) before הַגְּבוּל, whereas Qere removes the redundant 3ms suffix to read construct תֹּצְאוֹת (‘the outgoings/limits of [the border],’ H8444, mirrored by Swete LXX ἡ διέξοδος τῶν ὁρίων); all primary tiers strictly follow both Qere readings. Concrete geographic imagery: לְשׁוֹן יָם־הַמֶּלַח (literally ‘the tongue of the Salt Sea,’ H3956 + H3220 + H4417) vividly pictures the northern inlet/bay of the Dead Sea where the Jordan terminates (קְצֵה הַיַּרְדֵּן נֶגְבָּה). Overrides automated OSHB gloss ‘place of partridge’ on בֵּית־חָגְלָה (‘Beth-hoglah,’ H1031; Swete LXX misreads θάλασσαν ‘sea’ here)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JOS-18-P2",
+      "is_poetry": false,
+      "analytical": "And the Jordan bordered [formed-the-border-of] it on [the] east side. This [is the] inheritance of [the] sons of Benjamin, by its borders round-about, according-to their clans.",
+      "literary": "The Jordan itself marked the eastern boundary. Such was the inheritance of Benjamin’s sons, framed by its borders on every side, clan by clan.",
+      "dynamic": "The Jordan River formed the eastern border. This was the ancestral land of the tribe of Benjamin, bounded on every side and allotted by its clans.",
+      "exegetical_note": "Closes Benjamin’s four-sided boundary outline with the rare denominative verb יִגְבֹּל (גָּבַל H1379, ‘bounded / formed the border of,’ cognate with גְּבוּל ‘border’) designating the Jordan as the eastern boundary (לִפְאַת־קֵדְמָה, H6285 + H6924). Locked נַחֲלַת (‘inheritance,’ H5159); overrides automated gloss ‘son of; the; right hand’ on בִנְיָמִן (‘Benjamin,’ H1144)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JOS-18-P2",
+      "is_poetry": false,
+      "analytical": "Now the cities belonging-to [the] tribe of [the] sons of Benjamin according-to their clans were: Jericho, and Beth-hoglah, and Emek-keziz,",
+      "literary": "Now the towns belonging to the tribe of the sons of Benjamin according to their clans were Jericho, Beth-hoglah, Emek-keziz,",
+      "dynamic": "The towns assigned to the tribe of Benjamin by its clans were Jericho, Beth-hoglah, Emek-keziz,",
+      "exegetical_note": "Opens Benjamin’s two-part town register (26 cities total: 12 eastern Jordan-Valley and ridge towns in vv. 21–24; 14 western highland towns in vv. 25–28). Locked מַטֵּה (‘tribe,’ H4294); overrides ‘place of partridge’ on בֵּית־חָגְלָה (‘Beth-hoglah,’ H1031). עֵמֶק קְצִיץ (‘Emek-keziz,’ literally ‘Valley of Keziz,’ H6010 + H7104; Swete LXX Ἀμεκασείς) was a settlement in the Jericho plain."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JOS-18-P2",
+      "is_poetry": false,
+      "analytical": "and Beth-arabah, and Zemaraim, and Bethel,",
+      "literary": "and Beth-arabah, Zemaraim, and Bethel,",
+      "dynamic": "along with Beth-arabah, Zemaraim, and Bethel,",
+      "exegetical_note": "Continues Benjamin’s eastern group from the Jordan plain up onto the central ridge: Beth-arabah (בֵּית הָעֲרָבָה, H1026, overriding automated OSHB gloss ‘place of the depression’; also listed along Judah’s wilderness border in 15:6, 61; Swete LXX Βαιθαβαρά), Zemaraim (צְמָרַיִם, H6787, near Mount Zemaraim of 2 Chr 13:4), and Bethel (בֵּית־אֵל, H1008, an overlapping frontier site shared with Ephraim, cf. 16:1–2; 18:13)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JOS-18-P2",
+      "is_poetry": false,
+      "analytical": "and Avvim, and Parah, and Ophrah,",
+      "literary": "Avvim, Parah, and Ophrah,",
+      "dynamic": "Avvim, Parah, and Ophrah,",
+      "exegetical_note": "Lists three northern/eastern Benjaminite towns: הָעַוִּים (Avvim, H5761, with definite article, distinct from the southwestern Avvim of Deut 2:23), הַפָּרָה (Parah, H6511, modern Ein Farah northeast of Jerusalem), and עָפְרָה (Ophrah, H6084, modern et-Taiyibeh northeast of Bethel, cf. 1 Sam 13:17; distinct from Manassite Ophrah of Gideon in Judg 6:11)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JOS-18-P2",
+      "is_poetry": false,
+      "analytical": "and Chephar-ammonah, and Ophni, and Geba—twelve cities and their villages.",
+      "literary": "Chephar-ammonah, Ophni, and Geba—twelve towns with their villages.",
+      "dynamic": "Chephar-ammonah, Ophni, and Geba—twelve towns in all, together with their surrounding villages.",
+      "exegetical_note": "MASORETIC KETIV/QERE (18:24, #24 of 32 pairs in Joshua): In the compound town name כְּפַר הָעַמֹּנָה (‘Chephar-ammonah,’ H3726, literally ‘Village of the Ammonites’), Ketiv writes gentilic העמני (‘the Ammonite’ / Chephar-ammoni) while Qere reads feminine/toponymic הָעַמֹּנָה (‘Chephar-ammonah’); primary tiers follow Qere (note Swete LXX splits the consonants into Καραφὰ καὶ Κεφειρὰ καὶ Μονεί). Closes the first group of twelve Benjaminite cities (vv. 21–24: Jericho, Beth-hoglah, Emek-keziz, Beth-arabah, Zemaraim, Bethel, Avvim, Parah, Ophrah, Chephar-ammonah, Ophni, and Geba [גָּבַע, H1387, later a Levitical city in 21:17]) and their satellite villages (וְחַצְרֵיהֶן, H2691)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JOS-18-P2",
+      "is_poetry": false,
+      "analytical": "Gibeon, and Ramah, and Beeroth,",
+      "literary": "Gibeon, Ramah, and Beeroth,",
+      "dynamic": "Gibeon, Ramah, and Beeroth,",
+      "exegetical_note": "Opens Benjamin’s second (western highland) district with three prominent plateau towns: Gibeon (גִּבְעוֹן, H1391, chief city of the Gibeonite tetrapolis from ch. 9 and later Levitical city in 21:17), Ramah (הָרָמָה, H7414, overriding automated gloss ‘the Height,’ modern er-Ram five miles north of Jerusalem), and Beeroth (בְּאֵרוֹת, H881, another member of the Gibeonite confederacy, 9:17)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JOS-18-P2",
+      "is_poetry": false,
+      "analytical": "and Mizpah, and Chephirah, and Mozah,",
+      "literary": "Mizpah, Chephirah, and Mozah,",
+      "dynamic": "Mizpah, Chephirah, and Mozah,",
+      "exegetical_note": "Continues the western highland list: Mizpah (הַמִּצְפֶּה, H4708, likely Tell en-Nasbeh, later a major assembly center under Samuel and seat of Gedaliah in 2 Kgs 25:23), Chephirah (הַכְּפִירָה, H3716, the third Gibeonite city from 9:17), and Mozah (הַמֹּצָה, H4681, modern Qaluniya/Tel Moza just west of Jerusalem). Swete LXX diverges considerably in transliteration (Μασσημὰ καὶ Μειρὼν καὶ Ἁμωκή)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JOS-18-P2",
+      "is_poetry": false,
+      "analytical": "and Rekem, and Irpeel, and Taralah,",
+      "literary": "Rekem, Irpeel, and Taralah,",
+      "dynamic": "Rekem, Irpeel, and Taralah,",
+      "exegetical_note": "Three otherwise unattested Benjaminite settlements (רֶקֶם H7552, יִרְפְּאֵל H3416 ‘May God heal,’ and תַּרְאֲלָה H8634), located in the western hill country northwest of Jerusalem. Swete LXX expands this verse to five names (Φειρὰ καὶ Καφὰν καὶ Νακὰν καὶ Σεληκὰν καὶ Θαρεηλά), evidently through duplicate transliterations."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JOS-18-P2",
+      "is_poetry": false,
+      "analytical": "and Zelah, Haeleph, and the Jebusite [city]—that [is] Jerusalem—Gibeah, Kiriath: fourteen cities and their villages. This [is the] inheritance of [the] sons of Benjamin according-to their clans.",
+      "literary": "Zelah, Haeleph, the Jebusite city (that is, Jerusalem), Gibeah, and Kiriath—fourteen towns with their villages. Such was the inheritance of Benjamin’s sons, organized by their clans.",
+      "dynamic": "Zelah, Haeleph, the Jebusite city (that is, Jerusalem), Gibeah, and Kiriath—fourteen towns in all, with their surrounding villages. This was the ancestral land of the tribe of Benjamin, allotted by its clans.",
+      "exegetical_note": "Completes Benjamin’s second district of fourteen cities (vv. 25–28: Gibeon, Ramah, Beeroth, Mizpah, Chephirah, Mozah, Rekem, Irpeel, Taralah, Zelah [burial site of Saul’s family, 2 Sam 21:14], Haeleph [הָאֶלֶף, H507], the Jebusite city—explicitly glossed הִיא יְרוּשָׁלִַם ‘that is, Jerusalem,’ H3389—Gibeah [גִּבְעַת, H1394, overriding automated gloss ‘hill’], and Kiriath [קִרְיַת, H7157, overriding ‘city of forests,’ likely shortened from Kiriath-jearim, the fourth Gibeonite town from 9:17!]). Text-critical note: MT omits conjunction וְ between Zelah and Haeleph and between Gibeah and Kiriath, yet the tally of fourteen requires counting them as separate towns (whereas Swete LXX drops Zelah and Haeleph and merges the last two into Γαβαωθιαρείμ, omitting the total ‘fourteen’). Locked נַחֲלַת (‘inheritance,’ H5159); overrides automated gloss on בִנְיָמִן (‘Benjamin,’ H1144)."
+    }
+  ]
+}

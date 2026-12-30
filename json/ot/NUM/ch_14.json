@@ -1,0 +1,440 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 14,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-14-P1",
+      "title": "The People Rebel Against Yahweh",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "NUM-14-P2",
+      "title": "Moses Intercedes for the People",
+      "start_verse": 11,
+      "end_verse": 25
+    },
+    {
+      "id": "NUM-14-P3",
+      "title": "Yahweh Pronounces the Forty-Year Wilderness Sentence",
+      "start_verse": 26,
+      "end_verse": 38
+    },
+    {
+      "id": "NUM-14-P4",
+      "title": "Israel’s Presumptuous Assault and Defeat at Hormah",
+      "start_verse": 39,
+      "end_verse": 45
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-14-P1",
+      "is_poetry": false,
+      "analytical": "Then all the congregation lifted-up and gave [raised] their voice, and the people wept in that night.",
+      "literary": "Then the whole congregation raised a loud cry, and the people wept that night.",
+      "dynamic": "Then the entire community broke out into loud wailing, and the people wept all through that night.",
+      "exegetical_note": "WLC opens a paragraph break launching the Kadesh rebellion—the structural turning point of the book of Numbers. CHAPTER AUDIT: Numbers 14 contains 45 prose verses (0 poetic), 635 WLC tokens, strictly 23× H3068 (יְהוָה at vv. 3, 8, 9 [2×], 10, 11, 13, 14 [2×], 16, 18, 20, 21, 26, 28, 35, 37, 40, 41, 42, 43 [2×], 44), 1× H136 (אֲדֹנָי at v. 17, the SOLE occurrence of H136 in the entire book of Numbers), 0× H430, 1 Masoretic Ketiv/Qere pair (v. 36), 3 WLC paragraph starts (vv. 1, 11, 26), and 100% 1:1 Swete LXX alignment (45/45). VERIFIED QUMRAN DSS BOUNDS FOR NUMBERS 14: ZERO biblical Qumran manuscripts survive anywhere in Numbers 14 (both 4QNumᵇ [4Q27] and 4QLev-Numᵃ [4Q23] are completely lacunose throughout this chapter). Idiomatic וַתִּשָּׂא כָּל־הָעֵדָה וַיִּתְּנוּ אֶת־קוֹלָם (3fs verb agreeing with feminine עֵדָה shifting to 3mp ‘gave their voice’) portrays an outburst of panicked lament; Swete LXX expands with ὅλην (‘all that night’). Locked עֵדָה (H5712, ‘congregation / community’). OSHB OVERRIDE: הָעָם (H5971a, ‘the people’) prints ‘kinsman.’"
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-14-P1",
+      "is_poetry": false,
+      "analytical": "And all [the] sons of Israel grumbled against Moses and against Aaron, and all the congregation said to them, “If-only we had died in [the] land of Egypt! Or in this wilderness, if-only we had died!",
+      "literary": "All the people of Israel grumbled against Moses and against Aaron. The whole congregation said to them, “If only we had died in the land of Egypt! Or if only we had died in this wilderness!",
+      "dynamic": "All the Israelites grumbled against Moses and Aaron, and the whole community said to them, “If only we had died in the land of Egypt, or even died right here in this wilderness!",
+      "exegetical_note": "Introduces the chapter’s recurring rebellion verb לוּן II (H3885, Niphal וַיִּלֹּנוּ ‘grumbled/murmured,’ occurring 5× across ch. 14 at vv. 2, 27 bis, 29, 36; strictly distinct from homograph לוּן I ‘spend the night’ at 22:8). Tragic irony frames their repeated counterfactual wish לוּ־מַתְנוּ (‘if only we had died [in this wilderness]!’; Swete LXX Ὄφελον ἀπεθάνομεν): Yahweh will grant their exact wish as judicial sentence in vv. 28–29. THREE OSHB OVERRIDES: עַל (H5921, bis) prints ‘forasmuch as,’ אוֹ (H176, ‘or’) prints ‘desire,’ and בַּמִּדְבָּר (H4057a, ‘in the wilderness’) prints ‘mouth.’"
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-14-P1",
+      "is_poetry": false,
+      "analytical": "And why [is] YHWH bringing us to this land to fall by the sword? Our wives and our little-ones will become for plunder [spoil]! [Is it] not better [good] for us to return to Egypt?”",
+      "literary": "Why is Yahweh bringing us into this land only to fall by the sword? Our wives and our little ones will become plunder! Would we not be better off returning to Egypt?”",
+      "dynamic": "Why is Yahweh leading us into this land just to be cut down by the sword? Our wives and children will be carried off as plunder! Would it not be better for us to go back to Egypt?”",
+      "exegetical_note": "First of 23 H3068 (יְהוָה) occurrences in Numbers 14. The crowd escalates from murmuring against Moses and Aaron (v. 2) to charging Yahweh directly with leading them into a death trap (recalled in Deut 1:27). Notice טַפֵּנוּ (‘our little ones / children,’ טַף H2945) and לָבַז (‘for plunder / spoil,’ בַּז H957)—Yahweh will invert these exact words with tender irony in v. 31. Directional-he מִצְרָיְמָה (‘back to Egypt’) expresses a total repudiation of the Exodus. Swete LXX translates בַּחֶרֶב (‘by the sword’) as ἐν πολέμῳ (‘in war’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-14-P1",
+      "is_poetry": false,
+      "analytical": "And they said, each man to his brother, “Let us appoint [give] a head [leader], and let us return to Egypt.”",
+      "literary": "And they said to one another, “Let us choose a leader and go back to Egypt.”",
+      "dynamic": "Then they said to one another, “Let us pick a new leader and go back to Egypt!”",
+      "exegetical_note": "Twin first-person plural cohortatives נִתְּנָה (נָתַן H5414, ‘let us appoint/set’) and וְנָשׁוּבָה (שׁוּב H7725, ‘and let us return’) formalize an open coup to depose Moses and undo the Exodus (cited directly in Neh 9:17, which recalls that they appointed a leader to return to their slavery in Egypt). Idiomatic אִישׁ אֶל־אָחִיו (‘a man to his brother’) means ‘to one another.’ OSHB OVERRIDE: רֹאשׁ (H7218, ‘head / leader’; Swete LXX ἀρχηγόν) prints erroneous proper-noun gloss ‘Rôsh.’"
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-14-P1",
+      "is_poetry": false,
+      "analytical": "Then Moses and Aaron fell upon their faces before all [the] assembly of [the] congregation of [the] sons of Israel.",
+      "literary": "Then Moses and Aaron fell on their faces before the entire assembly of the congregation of the people of Israel.",
+      "dynamic": "Then Moses and Aaron fell facedown in front of the entire assembled community of the Israelites.",
+      "exegetical_note": "Stacks both locked community nouns in solemn construct apposition: כָּל־קְהַל עֲדַת בְּנֵי יִשְׂרָאֵל (קָהָל H6951 ‘assembly’ + עֵדָה H5712 ‘congregation’; Swete LXX compresses both into πάσης συναγωγῆς). Opening singular verb וַיִּפֹּל agrees with the first named subject before compound ‘Moses and Aaron.’ Falling facedown (עַל־פְּנֵיהֶם; OSHB OVERRIDE: עַל H5921 prints ‘forasmuch as’) marks Moses and Aaron’s characteristic posture of intercessory grief and appeal to Yahweh during camp rebellions (cf. 16:4, 22; 17:10 [Eng 16:45]; 20:6)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-14-P1",
+      "is_poetry": false,
+      "analytical": "And Joshua son of Nun and Caleb son of Jephunneh, [who were] from those who spied-out the land, tore their garments,",
+      "literary": "And Joshua son of Nun and Caleb son of Jephunneh, who were among those who had explored the land, tore their clothes",
+      "dynamic": "Joshua son of Nun and Caleb son of Jephunneh, two of the men who had scouted out the land, tore their clothes in grief",
+      "exegetical_note": "Joshua now steps forward publicly beside Caleb (both named with full patronymics; OSHB OVERRIDE: נוּן H5126 prints ‘Non’). Tearing one’s garments (קָרְעוּ בִּגְדֵיהֶם, קָרַע H7167 + בֶּגֶד H899; Swete LXX διέρρηξαν τὰ ἱμάτια αὐτῶν) is the visceral ancient Israelite sign of horror at blasphemy and imminent disaster (cf. Gen 37:29, 34; 2 Kgs 18:37; Matt 26:65). Participle הַתָּרִים (‘those who explored’) reuses locked תּוּר (H8446)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-14-P1",
+      "is_poetry": false,
+      "analytical": "and they said to all [the] congregation of [the] sons of Israel, saying, “The land through which we passed to spy it out—good [is] the land, exceedingly, exceedingly!",
+      "literary": "and spoke to the whole congregation of the people of Israel: “The land we passed through to explore is a very, very good land!",
+      "dynamic": "and appealed to the entire Israelite community: “The land we traveled through and explored is an extraordinarily good land!",
+      "exegetical_note": "Deliberately echoes and refutes the ten scouts’ exact opening relative clause in 13:32 (הָאָרֶץ אֲשֶׁר עָבַרְנוּ בָהּ לָתוּר אֹתָהּ): far from devouring its inhabitants, the land is טוֹבָה … מְאֹד מְאֹד (superlative doubled adverb מְאֹד מְאֹד, H3966, mirrored in Swete LXX σφόδρα σφόδρα—evoking creation’s appraisal טוֹב מְאֹד in Gen 1:31). Locked עֵדָה (H5712) and טוֹב (H2896)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-14-P1",
+      "is_poetry": false,
+      "analytical": "If YHWH delights in us, then he will bring us into this land and give it to us—a land which [is] flowing [with] milk and honey.",
+      "literary": "If Yahweh delights in us, he will bring us into this land and give it to us, a land that flows with milk and honey.",
+      "dynamic": "If Yahweh is pleased with us, he will safely bring us into that land and give it to us—a rich land flowing with milk and honey.",
+      "exegetical_note": "Second H3068 (יְהוָה) occurrence in Numbers 14. Conditional stative verb חָפֵץ בָּנוּ (H2654, ‘delights in / is pleased with us’; Swete LXX αἱρετίζει ἡμᾶς ‘chooses us’) anchors victory entirely in Yahweh’s covenant pleasure rather than human strength. Directly reverses the crowd’s bitter complaint in v. 3 (מֵבִיא אֹתָנוּ ‘bringing us to fall by the sword’ vs. וְהֵבִיא אֹתָנוּ … וּנְתָנָהּ לָנוּ ‘he will bring us in and give it to us’). Pentateuchal Qere Perpetuum הִוא (3fs)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-14-P1",
+      "is_poetry": false,
+      "analytical": "Only against YHWH do not rebel! And you, do not fear [the] people of the land, for our bread [are] they; their shade [protection] has departed from upon them, and YHWH [is] with us—do not fear them!”",
+      "literary": "Only do not rebel against Yahweh; and do not fear the people of the land, for they are bread for us! Their protection has departed from them, and Yahweh is with us; do not fear them.”",
+      "dynamic": "Just do not rebel against Yahweh, and do not be afraid of the people of the land, because we will swallow them up like bread! Their protection has left them, and Yahweh is with us. Do not be afraid of them!”",
+      "exegetical_note": "Contains 2× H3068 (יְהוָה, third and fourth occurrences in ch. 14). Joshua and Caleb frame their call to courage with two striking Hebrew metaphors: (1) כִּי לַחְמֵנוּ הֵם (‘for they are our bread,’ לֶחֶם H3899; Swete LXX κατάβρωμα ἡμῖν ἐστίν ‘they are food for us to devour’—directly inverting the ten scouts’ claim in 13:32 that the land ‘devours its inhabitants’); (2) סָר צִלָּם מֵעֲלֵיהֶם (‘their shade/protection has departed from over them,’ צֵל H6738, denoting sheltering defense or protective covering; compare Ps 91:1; 121:5; Isa 30:2–3). MAJOR SWETE LXX VARIANT: Swete LXX renders צִלָּם (‘their shade’) as ὁ καιρός (‘the opportune time [has departed from them]’). TWO OSHB OVERRIDES: עַם (H5971a, ‘people’) prints ‘kinsman,’ and מֵעֲלֵיהֶם (עַל H5921) prints ‘forasmuch as.’ Locked יָרֵא (H3372, bis)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-14-P1",
+      "is_poetry": false,
+      "analytical": "And all the congregation spoke of stoning them with stones. Then [the] glory of YHWH appeared at [the] tent of meeting to all [the] sons of Israel.",
+      "literary": "Then the whole congregation threatened to stone them. But the glory of Yahweh appeared at the tent of meeting to all the people of Israel.",
+      "dynamic": "But the entire community began talking about stoning them to death! Just then the glory of Yahweh appeared at the tent of meeting before all the Israelites.",
+      "exegetical_note": "Fifth H3068 (יְהוָה) occurrence in Numbers 14. Idiomatic אָמַר + לְ + infinitive construct (וַיֹּאמְרוּ … לִרְגּוֹם, רָגַם H7275 ‘stone’) conveys ‘spoke of / threatened to stone’ (cf. Exod 17:4). Yahweh intervenes immediately at the brink of mob violence through the manifest theophany כְּבוֹד יְהוָה (locked כָּבוֹד H3519 ‘glory’) at locked אֹהֶל מוֹעֵד (‘tent of meeting,’ H168 + H4150; Swete LXX expands with ἐν νεφέλῃ ‘in a cloud’ at τῆς σκηνῆς τοῦ μαρτυρίου ‘the tent of testimony’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-14-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Until when [How long] will this people spurn [despise] me? And until when will they not believe [trust] in me, in [spite of] all the signs which I have done in its midst?",
+      "literary": "And Yahweh said to Moses, “How long will this people despise me? And how long will they refuse to believe in me, in spite of all the signs I have performed among them?",
+      "dynamic": "Yahweh said to Moses, “How long will these people treat me with contempt? How long will they refuse to trust in me, in spite of all the miraculous signs I have performed among them?",
+      "exegetical_note": "Second WLC paragraph start in Numbers 14 (sixth H3068). Paired rhetorical laments עַד־אָנָה … וְעַד־אָנָה (‘How long … and how long’; Swete LXX Ἕως τίνος) expose Israel’s root sin through two decisive verbs: Piel יְנַאֲצֻנִי (נָאַץ H5006, ‘spurn / despise / treat with contempt,’ recurring in v. 23; LXX παροξύνει ‘provoke’) and locked Hiphil לֹא־יַאֲמִינוּ בִי (אָמַן H539, ‘will not believe/trust in me,’ contrasting sharply with Abraham’s faith in Gen 15:6 and Israel’s belief at the Sea in Exod 14:31). Preposition בְּכֹל הָאֹתוֹת carries concessive force (‘in spite of all the signs’). OSHB OVERRIDE: הָעָם (H5971a, ‘the people’) prints ‘kinsman.’"
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-14-P2",
+      "is_poetry": false,
+      "analytical": "I will strike it with the pestilence and dispossess it, and I will make you into a nation greater and mightier than it.”",
+      "literary": "I will strike them with pestilence and disinherit them, and I will make of you a nation greater and mightier than they.”",
+      "dynamic": "I will strike them down with a plague and wipe them out, and I will make you into a nation greater and stronger than they are.”",
+      "exegetical_note": "Directly echoes Yahweh’s Golden Calf test of Moses in Exod 32:10 (וְאֶעֱשֶׂה אוֹתְךָ לְגוֹי גָּדוֹל), here sharpened with בַדֶּבֶר (‘with pestilence,’ H1698; Swete LXX θανάτῳ ‘death’), Hiphil וְאוֹרִשֶׁנּוּ (יָרַשׁ H3423, ‘dispossess / disinherit / destroy’; LXX ἀπολῶ), and comparative גָּדוֹל וְעָצוּם מִמֶּנּוּ (‘greater and mightier than it [this people],’ with 3ms מִמֶּנּוּ). Swete LXX expands אֹתְךָ (‘you’) to σὲ καὶ τὸν οἶκον τοῦ πατρός σου (‘you and your father’s house’). Locked גּוֹי (H1471, ‘nation’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-14-P2",
+      "is_poetry": false,
+      "analytical": "And Moses said to YHWH, “Then [the] Egyptians will hear—for you brought-up by your power this people from its midst—",
+      "literary": "But Moses said to Yahweh, “Then the Egyptians will hear of it—for you brought up this people in your might from among them—",
+      "dynamic": "But Moses pleaded with Yahweh, “Then the Egyptians will hear about it! By your mighty power you brought these people up from among them,",
+      "exegetical_note": "Launches Moses’s celebrated seven-verse intercession (vv. 13–19; seventh H3068), echoing Exod 32:11–13 by appealing first to Yahweh’s honor among Egypt and Canaan (vv. 13–16) and then to Yahweh’s own Sinai self-revelation (vv. 17–19). Plural verb וְשָׁמְעוּ takes collective מִצְרַיִם (‘the Egyptians’), paired with 3ms suffix מִקִּרְבּוֹ (‘from its midst,’ referring to Egypt; Swete LXX smooths to singular ἀκούσεται Αἴγυπτος and plural ἐξ αὐτῶν). TWO OSHB OVERRIDES: בְכֹחֲךָ (כֹּחַ H3581, ‘power / might’) prints erroneous homograph gloss ‘chameleon’ (also v. 17), and הָעָם (H5971a, ‘the people’) prints ‘kinsman.’"
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-14-P2",
+      "is_poetry": false,
+      "analytical": "and they will tell [it] to [the] inhabitant of this land. They have heard that you, YHWH, [are] in [the] midst of this people; that eye to eye you are seen, O YHWH, and your cloud stands over them, and in a pillar of cloud you go before them by-day and in a pillar of fire [by] night.",
+      "literary": "and they will tell the inhabitants of this land. They have heard that you, O Yahweh, are among this people; for you, O Yahweh, are seen eye to eye, and your cloud stands over them, and you go before them in a pillar of cloud by day and in a pillar of fire by night.",
+      "dynamic": "and they will tell the inhabitants of this land. They have already heard that you, Yahweh, are right among these people, that you, Yahweh, are seen face to face, that your cloud hovers over them, and that you go ahead of them in a pillar of cloud by day and in a pillar of fire by night.",
+      "exegetical_note": "Contains 2× H3068 (יְהוָה, eighth and ninth occurrences in ch. 14). Arresting idiom עַיִן בְּעַיִן (‘eye to eye’ = plainly, openly, face to face; occurring with this relational sense elsewhere in the OT only at Isa 52:8; compare the legal lex talionis formula in Deut 19:21; Swete LXX ὀφθαλμοῖς κατ᾽ ὀφθαλμούς) highlights how visibly Yahweh’s guiding cloud and fire (עַמֻּד עָנָן … עַמּוּד אֵשׁ, recalling Exod 13:21–22; locked עָנָן H6051 ‘cloud’) have staked his reputation on Israel before the watching nations. THREE OSHB OVERRIDES: הָעָם (H5971a, ‘people’) prints ‘kinsman,’ both occurrences of עַיִן (H5869a, ‘eye’) print ‘spring; partridge-spring,’ and עֲלֵהֶם (עַל H5921, ‘over them’) prints ‘forasmuch as.’ Swete LXX compresses the opening clause into ἀλλὰ καὶ πάντες οἱ κατοικοῦντες … ἀκηκόασιν (‘indeed all the inhabitants … have heard’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-14-P2",
+      "is_poetry": false,
+      "analytical": "Now [if] you put-to-death this people as one man, then the nations who have heard the report [fame] of you will speak, saying:",
+      "literary": "Now if you kill this people as one man, then the nations who have heard of your fame will say:",
+      "dynamic": "Now if you put all these people to death at a single blow, the nations that have heard of your fame will say:",
+      "exegetical_note": "Unmarked conditional protasis via weqatal וְהֵמַתָּה (Hiphil מוּת H4191, ‘Now if you kill / put to death’; Swete LXX ἐκτρίψεις ‘wipe out’) + כְּאִישׁ אֶחָד (‘as one man’ = all at once, cf. Judg 6:16). Cognate pairing שָׁמְעוּ אֶת־שִׁמְעֲךָ (‘have heard your report/fame,’ שָׁמַע H8085 + שֵׁמַע H8088; Swete LXX reads τὸ ὄνομά σου ‘your name’). Locked גּוֹי (H1471, ‘nations’). OSHB OVERRIDE: הָעָם (H5971a, ‘the people’) prints ‘kinsman.’"
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-14-P2",
+      "is_poetry": false,
+      "analytical": "‘Because of [the] inability [not-being-able] of YHWH to bring this people into the land which he swore to them, therefore he slaughtered them in the wilderness.’",
+      "literary": "‘Because Yahweh was not able to bring this people into the land that he swore to give them, he has slaughtered them in the wilderness.’",
+      "dynamic": "‘Yahweh was not able to bring these people into the land he swore to give them, so he slaughtered them in the wilderness.’",
+      "exegetical_note": "Tenth H3068 (יְהוָה) occurrence in Numbers 14. Moses puts the nations’ scornful verdict in direct speech (nested single curly quotes inside his prayer), choosing the stark sacrificial verb וַיִּשְׁחָטֵם (שָׁחַט H7819, ‘slaughtered them,’ ordinarily applied to livestock; Swete LXX softens to κατέστρωσεν ‘laid them low / strewed them,’ echoed in 1 Cor 10:5). Causal negative compound מִבִּלְתִּי יְכֹלֶת (H1115 + feminine Qal infinitive construct of יָכֹל H3201, ‘because of the inability of’) contends that annihilating Israel would be misread abroad as divine weakness (cf. Deut 9:28). TWO OSHB OVERRIDES: הָעָם (H5971a, ‘the people’) prints ‘kinsman,’ and בַּמִּדְבָּר (H4057a, ‘in the wilderness’) prints ‘mouth.’"
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-14-P2",
+      "is_poetry": false,
+      "analytical": "And now, let [the] power of [the] Lord please be-great, just as you spoke, saying:",
+      "literary": "And now, please let the power of the Lord be great, just as you have spoken:",
+      "dynamic": "Now, please let the power of the Lord be shown as great, just as you declared when you said:",
+      "exegetical_note": "DIVINE-TITLE LOCK (SOLE H136 IN NUMBERS): Token 5 אֲדֹנָי (H136, ʾădōnāy) is the ONLY occurrence of the reverential divine title אֲדֹנָי in the entire book of Numbers, strictly locked as ‘Lord’ across all three tiers per Pentateuch glossary (Swete LXX shifts to vocative ἡ ἰσχύς σου, Κύριε ‘your strength, O Lord’). Profound theological pivot: whereas the nations equate divine power (כֹּחַ) with brute force, Moses prays that the Lord’s power will be magnified (יִגְדַּל־נָא, Qal jussive of גָּדַל H1431 + precative נָא) through sovereign forbearance and pardoning mercy—directly introducing his citation of Yahweh’s Sinai proclamation (Exod 34:6–7) in v. 18. OSHB OVERRIDE: כֹּחַ (H3581, ‘power / strength’) prints ‘chameleon.’"
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-14-P2",
+      "is_poetry": false,
+      "analytical": "‘YHWH [is] long of nostrils [slow to anger] and abounding in steadfast-love, lifting [forgiving] iniquity and transgression; yet clearing he will not clear [the guilty], visiting [the] iniquity of fathers upon children, to [the] third and to [the] fourth [generation].’",
+      "literary": "‘Yahweh is slow to anger and abounding in steadfast love, forgiving iniquity and transgression, yet he will by no means clear the guilty, visiting the iniquity of the fathers on the children, to the third and the fourth generation.’",
+      "dynamic": "‘Yahweh is slow to anger and rich in unfailing love, forgiving iniquity and rebellion. Yet he will never leave the guilty unpunished, bringing the consequences of the iniquity of parents upon their children, to the third and fourth generation.’",
+      "exegetical_note": "CANONICAL HARMONIZATION WITH EXODUS 34:6–7 (THE THIRTEEN ATTRIBUTES): Moses appeals directly to Yahweh’s Sinai self-revelation from Exod 34:6–7 (eleventh H3068 in ch. 14), harmonized word-for-word across all three tiers with our Exodus 34:6–7 translation. Crucially, MT selectively quotes the attributes most urgent for Israel’s pardon—patience (אֶרֶךְ אַפַּיִם, literally ‘long of nostrils’ = ‘slow to anger,’ H750 + dual H639), covenant love (וְרַב־חֶסֶד, locked H2617a ‘steadfast love / unfailing love’), forgiving (נֹשֵׂא, literally ‘lifting/bearing away’) iniquity and transgression (עָוֺן וָפָשַׁע, H5771 + H6588), and upholding moral accountability (וְנַקֵּה לֹא יְנַקֶּה, Piel infinitive absolute + yiqtol of נָקָה H5352; פֹּקֵד ‘visiting / calling to account,’ H6485)—while intentionally omitting from Exod 34:6–7 the doubled יְהוָה, אֵל רַחוּם וְחַנּוּן (‘a God compassionate and gracious’), וֶאֱמֶת (‘and faithfulness’), נֹצֵר חֶסֶד לָאֲלָפִים (‘maintaining steadfast love for thousands’), וְחַטָּאָה (‘and sin’), and וְעַל־בְּנֵי בָנִים (‘and the children’s children’). SWETE LXX HARMONIZATION: Swete LXX restores two of those Exodus phrases—καὶ ἀληθινός (וֶאֱמֶת, ‘and truthful/faithful’) and καὶ ἁμαρτίας (וְחַטָּאָה, ‘and sins’)—and explicitly supplies τὸν ἔνοχον (‘the guilty’) after οὐ καθαριεῖ. THREE OSHB OVERRIDES: רַב (H7227a, ‘abounding in’) prints ‘chief,’ חֶסֶד (H2617a, ‘steadfast love’) prints homograph ‘shame; reproach’ (H2617b), and עַל (H5921, 3×) prints ‘forasmuch as.’"
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-14-P2",
+      "is_poetry": false,
+      "analytical": "Forgive [pardon], I pray, [the] iniquity of this people according to [the] greatness of your steadfast-love, and just as you have lifted [forgiven] this people from Egypt even until here [now].”",
+      "literary": "Please forgive the iniquity of this people, according to the greatness of your steadfast love, just as you have forgiven this people from Egypt even until now.”",
+      "dynamic": "Please forgive the iniquity of these people, in keeping with the greatness of your unfailing love, just as you have forgiven them from Egypt all the way until now.”",
+      "exegetical_note": "Climax of Moses’s intercession, turning Yahweh’s creedal self-proclamation (v. 18) into an urgent petition using locked God-only verb סְלַח־נָא (סָלַח H5545, ‘forgive / pardon,’ directly echoing Moses’s Sinai plea in Exod 34:9; Swete LXX ἄφες) and picking up the participle נֹשֵׂא of v. 18 with נָשָׂאתָה (‘you have borne/forgiven’; Swete LXX ἵλεως αὐτοῖς ἐγένου). Phrase כְּגֹדֶל חַסְדֶּךָ (‘according to the greatness of your steadfast love’) deliberately links v. 17 (יִגְדַּל ‘be great’) to v. 18 (חֶסֶד ‘steadfast love’). TWO OSHB OVERRIDES: חַסְדֶּךָ (H2617a, ‘your steadfast love’) prints ‘shame; reproach,’ and both occurrences of עַם (H5971a, ‘people’) print ‘kinsman.’"
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-14-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH said, “I have forgiven, according to your word.",
+      "literary": "Then Yahweh said, “I have forgiven, according to your word.",
+      "dynamic": "Then Yahweh replied, “I have forgiven them, just as you asked.",
+      "exegetical_note": "Terse four-token theological climax (twelfth H3068 in ch. 14). Performative Qal qatal סָלַחְתִּי (locked exclusively divine סָלַח H5545, ‘I have forgiven / I hereby pardon’; Swete LXX expands addressee and object: εἶπεν Κύριος πρὸς Μωυσῆν Ἵλεως αὐτοῖς εἰμὶ κατὰ τὸ ῥῆμά σου) answers Moses’s imperative סְלַח־נָא (v. 19) immediately: Yahweh spares Israel from total destruction (v. 12), while vv. 21–35 demonstrate that pardoning the nation from extinction does not erase temporal covenant discipline (embodying the exact balance of v. 18)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-14-P2",
+      "is_poetry": false,
+      "analytical": "Yet indeed, living [am] I [as I live], and [the] glory of YHWH shall fill all the earth:",
+      "literary": "Yet as I live, and as all the earth shall be filled with the glory of Yahweh,",
+      "dynamic": "Yet as surely as I live, and as surely as the glory of Yahweh will fill the entire earth,",
+      "exegetical_note": "Thirteenth H3068 (יְהוָה) occurrence in Numbers 14. Strong adversative וְאוּלָם (H199, ‘yet indeed / nevertheless’) introduces the canon’s FIRST occurrence of Yahweh’s solemn self-oath חַי־אָנִי (‘as I live,’ recurring in v. 28 and Deut 32:40; OSHB OVERRIDE: חַי H2416a prints ‘kinsfolk’), joined to the universal doxological pledge וְיִמָּלֵא כְבוֹד־יְהוָה אֶת־כָּל־הָאָרֶץ (Niphal yiqtol with object marker אֶת, ‘all the earth shall be filled with the glory of Yahweh,’ echoed in Ps 72:19; Isa 6:3; Hab 2:14; locked כָּבוֹד H3519). Swete LXX expands the oath with καὶ ζῶν τὸ ὄνομά μου (‘and as my name lives’) and shifts the verb to active ἐμπλήσει (‘the glory of the Lord shall fill’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-14-P2",
+      "is_poetry": false,
+      "analytical": "none of [lit. that] all the men who have seen my glory and my signs which I did in Egypt and in the wilderness, and yet have tested me these ten times and have not listened to my voice,",
+      "literary": "none of the men who have seen my glory and my signs that I performed in Egypt and in the wilderness, and yet have put me to the test these ten times and have not obeyed my voice,",
+      "dynamic": "not one of the people who saw my glory and the signs I performed in Egypt and in the wilderness—and yet tested me these ten times and refused to obey my voice—",
+      "exegetical_note": "Continues the oath sentence opened in v. 21 (כִּי introducing the oath content completed by negative oath particle אִם in v. 23). Phrase זֶה עֶשֶׂר פְּעָמִים (‘these ten times,’ cf. Gen 31:7, 41; Job 19:3; Swete LXX τοῦτο δέκατον) signifies a full, culminating measure of repeated provocation (recalled in Ps 95:8–11; Heb 3:7–19). Locked כָּבוֹד (H3519, ‘glory’) and שָׁמַע בְּקוֹל (H8085, ‘listen to the voice of / obey’). OSHB OVERRIDE: וּבַמִּדְבָּר (H4057a, ‘wilderness’) prints ‘mouth.’"
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NUM-14-P2",
+      "is_poetry": false,
+      "analytical": "shall surely not [lit. if they shall] see the land which I swore to their fathers; and none of those who spurn [despise] me shall see it.",
+      "literary": "shall see the land that I swore to give to their fathers. None of those who despised me shall see it.",
+      "dynamic": "will ever see the land I swore to give to their ancestors. Not one of those who treated me with contempt will see it.",
+      "exegetical_note": "Classical Hebrew emphatic negative oath formula אִם־יִרְאוּ (literally ‘if they shall see’ = ‘they shall never see!’; mirrored in Swete LXX εἰ μὴν οὐκ ὄψονται and echoed in Ps 95:11; Heb 3:11). Participle מְנַאֲצַי (‘those who spurn/despise me,’ נָאַץ H5006) directly resumes Yahweh’s indictment in v. 11. MAJOR SWETE LXX PLUS: Immediately after ‘their fathers,’ Swete LXX inserts a twenty-two-word exception harmonized from v. 31 and Deut 1:39 (ἀλλ᾽ ἢ τὰ τέκνα αὐτῶν ἅ ἐστιν μετ᾽ ἐμοῦ ὧδε, ὅσοι οὐκ οἴδασιν ἀγαθὸν οὐδὲ κακόν, πᾶς νεώτερος ἄπειρος, τούτοις δώσω τὴν γῆν — ‘except their children who are with me here, as many as do not know good or evil, every inexperienced young person, to them I will give the land’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "NUM-14-P2",
+      "is_poetry": false,
+      "analytical": "But my servant Caleb, because a different spirit has been with him and he has followed fully after me, I will bring him into the land into which he went, and his seed [offspring] shall possess it.",
+      "literary": "But my servant Caleb, because he has a different spirit and has followed me fully, I will bring into the land into which he went, and his offspring shall possess it.",
+      "dynamic": "But my servant Caleb has a different spirit and has followed me wholeheartedly. I will bring him into the land he went to explore, and his descendants will take possession of it.",
+      "exegetical_note": "Honors Caleb with the exalted covenantal title עַבְדִּי (‘my servant,’ locked H5650, shared with Moses at 12:7; Swete LXX ὁ παῖς μου). Causal conjunction עֵקֶב (H6118, ‘because / as a consequence of’) singles out two hallmarks: רוּחַ אַחֶרֶת (‘a different spirit,’ locked רוּחַ H7307—courageous trust standing apart from the camp’s panic) and the vivid Piel idiom וַיְמַלֵּא אַחֲרָי (מָלֵא H4390, literally ‘filled [the way] after me’ = ‘followed me fully / wholeheartedly,’ recurring in 32:11–12; Deut 1:36; Josh 14:8–9, 14). Caleb is highlighted here for his solitary public stand in 13:30 (and his future Hebron grant, אֲשֶׁר־בָּא שָׁמָּה, echoing the singular וַיָּבֹא of 13:22), while Joshua is formally named alongside him in v. 30. Locked זֶרַע (H2233, ‘seed / offspring / descendants’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "NUM-14-P2",
+      "is_poetry": false,
+      "analytical": "Now the Amalekite and the Canaanite [are] dwelling in the valley; tomorrow turn and set-out for yourselves [toward] the wilderness, [by the] way of [the] Sea of Reeds [Red Sea].”",
+      "literary": "Now the Amalekites and the Canaanites live in the valley. Tomorrow turn back and set out for the wilderness by the way to the Sea of Reeds.”",
+      "dynamic": "Since the Amalekites and the Canaanites are living in the valley, turn back tomorrow and head out into the wilderness along the road toward the Red Sea.”",
+      "exegetical_note": "Closes Yahweh’s speech to Moses (vv. 20–25) with an immediate order reversing Israel’s northward advance: they must turn back south into the wilderness toward יַם־סוּף (harmonized geographical lock with Exod 13:18: ‘Sea of Reeds’ in OAV/OLV and ‘Red Sea’ in ODV following Swete LXX θάλασσαν ἐρυθράν, here referring to the Gulf of Aqaba arm; cf. Num 21:4; Deut 1:40). Collective singular יוֹשֵׁב בָּעֵמֶק (‘dwell in the valley[s]’) prepares directly for the fatal clash in vv. 43–45. OSHB OVERRIDE: הַמִּדְבָּר (H4057a, ‘the wilderness’) prints ‘mouth.’"
+    },
+    {
+      "verse": 26,
+      "pericope_id": "NUM-14-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses and to Aaron, saying:",
+      "literary": "Then Yahweh spoke to Moses and Aaron:",
+      "dynamic": "Then Yahweh spoke to Moses and Aaron:",
+      "exegetical_note": "Third and final WLC paragraph start in Numbers 14 (fourteenth H3068), formally launching the public sentence (vv. 26–35) delivered jointly to Moses and Aaron. Swete LXX renders וַיְדַבֵּר (‘spoke’) with εἶπεν (‘said’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "NUM-14-P3",
+      "is_poetry": false,
+      "analytical": "“Until when [How long] [shall I bear] with this evil congregation, who [are] grumbling against me? The grumblings of [the] sons of Israel, which they [are] grumbling against me, I have heard.",
+      "literary": "“How long shall this wicked congregation grumble against me? I have heard the grumblings of the people of Israel, which they grumble against me.",
+      "dynamic": "“How long must I put up with this wicked community that keeps grumbling against me? I have heard the complaints the Israelites are making against me.",
+      "exegetical_note": "Elliptical opening עַד־מָתַי לָעֵדָה הָרָעָה הַזֹּאת (‘How long [shall I bear] with this evil congregation?’; locked עֵדָה H5712 + רַע H7451) pairs twice with internal/intensive Hiphil participle מַלִּינִים (לוּן II H3885, ‘keep grumbling,’ echoing v. 2) and cognate feminine plural noun תְּלֻנּוֹת (H8519, ‘grumblings / complaints,’ cf. Exod 16:7–12). Object-fronted syntax (אֶת־תְּלֻנּוֹת … שָׁמָעְתִּי) stresses that nothing escaped Yahweh’s ear. SWETE LXX VARIANT: Swete LXX softens the second עָלַי (‘against me’) to περὶ ὑμῶν (‘about you [Moses and Aaron]’). OSHB OVERRIDE: both occurrences of עָלָי / עָלַי (עַל H5921) print ‘forasmuch as.’"
+    },
+    {
+      "verse": 28,
+      "pericope_id": "NUM-14-P3",
+      "is_poetry": false,
+      "analytical": "Say to them: ‘Living [am] I [As I live]—an utterance of YHWH—surely [lit. if not] just as you have spoken in my ears, so I will do to you:",
+      "literary": "Say to them, ‘As I live, declares Yahweh, what you have spoken in my hearing I will surely do to you:",
+      "dynamic": "Tell them, ‘As surely as I live, declares Yahweh, I will do to you the very thing I heard you say:",
+      "exegetical_note": "Fifteenth H3068 (יְהוָה) occurrence in Numbers 14. Opens the formal oracle to the people (enclosed in nested single curly quotes across vv. 28–34, followed by third-person divine ratification in v. 35) with the solemn divine oath חַי־אָנִי (‘as I live,’ echoing v. 21) and prophetic oracle formula נְאֻם־יְהוָה (‘utterance/declaration of Yahweh,’ H5002—its SOLE occurrence in Numbers outside Balaam’s oracles in ch. 24, and first canonical appearance since Gen 22:16; Swete LXX λέγει Κύριος). Positive oath particle אִם־לֹא (‘if not’ = ‘surely’) decrees exact ironic justice: they wished to die in the wilderness (v. 2), and Yahweh takes them at their word. TWO OSHB OVERRIDES: חַי (H2416a, ‘living / live’) prints ‘kinsfolk,’ and כֵּן (H3651, ‘so / thus’) prints ‘forasmuch as.’"
+    },
+    {
+      "verse": 29,
+      "pericope_id": "NUM-14-P3",
+      "is_poetry": false,
+      "analytical": "in this wilderness your corpses shall fall—even all your mustered-ones, according to your whole number, from a son of twenty years and upward, who have grumbled against me.",
+      "literary": "your dead bodies shall fall in this wilderness, and of all your number, listed in the census from twenty years old and upward, who have grumbled against me,",
+      "dynamic": "your dead bodies will fall in this wilderness—every single one of you twenty years old and older who was registered in the census and grumbled against me.",
+      "exegetical_note": "Ties the exclusion boundary directly to the Sinai military census threshold of Num 1:3 (מִבֶּן עֶשְׂרִים שָׁנָה וָמָעְלָה, literally ‘from a son of twenty years and upward’; פְּקֻדֵיכֶם Qal passive participle of פָּקַד H6485 ‘your mustered/registered ones’). Stark noun פִגְרֵיכֶם (פֶּגֶר H6297, ‘corpses / dead bodies,’ recurring in vv. 32–33; Swete LXX τὰ κῶλα ὑμῶν ‘your limbs/bodies,’ echoed verbatim in Heb 3:17) answers their dread of ‘falling’ (לִנְפֹּל, v. 3) by the sword. Internal Hiphil הֲלִינֹתֶם (לוּן II H3885, ‘you grumbled’). TWO OSHB OVERRIDES: בַּמִּדְבָּר (H4057a, ‘wilderness’) prints ‘mouth,’ and עָלָי (עַל H5921) prints ‘forasmuch as.’"
+    },
+    {
+      "verse": 30,
+      "pericope_id": "NUM-14-P3",
+      "is_poetry": false,
+      "analytical": "Surely you shall not [lit. If you shall] come into the land concerning which I lifted-up my hand [swore] to cause you to dwell in it, except Caleb son of Jephunneh and Joshua son of Nun.",
+      "literary": "not one of you shall come into the land where I swore to settle you, except Caleb son of Jephunneh and Joshua son of Nun.",
+      "dynamic": "Not one of you will enter the land I solemnly swore to make your home, except Caleb son of Jephunneh and Joshua son of Nun.",
+      "exegetical_note": "Emphatic negative oath אִם־אַתֶּם תָּבֹאוּ (‘not one of you shall enter,’ mirroring v. 23) paired with anthropomorphic oath gesture נָשָׂאתִי אֶת־יָדִי (‘I lifted up my hand’ = ‘I swore,’ echoing Exod 6:8; Swete LXX ἐξέτεινα τὴν χεῖρά μου ‘I stretched out my hand’) and Piel infinitive לְשַׁכֵּן (locked שָׁכַן H7931, ‘to cause to dwell / settle’). Both faithful scouts—Caleb and Joshua—are formally named as the sole exceptions from the numbered generation. OSHB OVERRIDE: נוּן (H5126, ‘Nun’) prints ‘Non.’"
+    },
+    {
+      "verse": 31,
+      "pericope_id": "NUM-14-P3",
+      "is_poetry": false,
+      "analytical": "But your little-ones, of whom you said, ‘For plunder they [lit. it] will become,’ I will bring them in, and they shall know the land which you have despised [rejected].",
+      "literary": "But your little ones, who you said would become plunder, I will bring in, and they shall know the land that you have rejected.",
+      "dynamic": "As for your children, whom you said would be carried off as plunder, I will bring them in, and they will come to enjoy the very land you rejected.",
+      "exegetical_note": "Poignant generational reversal quoting the crowd’s exact panicked phrase from v. 3 (טַפֵּנוּ … לָבַז ‘our little ones … for plunder’; collective singular טַפְּכֶם takes singular יִהְיֶה followed by plural suffix אֹתָם and verb וְיָדְעוּ). Relational verb וְיָדְעוּ (יָדַע H3045, ‘they shall know’ = experientially enjoy and inhabit; Swete LXX paraphrases as κληρονομήσουσιν ‘they shall inherit’) contrasts starkly with מְאַסְתֶּם בָּהּ (‘you have despised/rejected it,’ echoed in Ps 106:24; Swete LXX ἀπέστητε ἀπ᾽ αὐτῆς). CRITICAL OSHB OVERRIDE: מְאַסְתֶּם (מָאַס H3988a, ‘despise / reject’) prints erroneous homograph gloss ‘flow; run’ (H3988b)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "NUM-14-P3",
+      "is_poetry": false,
+      "analytical": "And your corpses—[as for] you—they shall fall in this wilderness.",
+      "literary": "But as for you, your dead bodies shall fall in this wilderness.",
+      "dynamic": "But as for you, your dead bodies will fall in this wilderness.",
+      "exegetical_note": "Stark five-token antithesis to v. 31, deploying emphatic appositive pronoun וּפִגְרֵיכֶם אַתֶּם (literally ‘and your corpses—you yourselves!’; compare Swete LXX καὶ τὰ κῶλα ὑμῶν πεσεῖται ἐν τῇ ἐρήμῳ ταύτῃ) to sharpen the contrast between the unbelieving parents and their spared children. OSHB OVERRIDE: בַּמִּדְבָּר (H4057a, ‘wilderness’) prints ‘mouth.’"
+    },
+    {
+      "verse": 33,
+      "pericope_id": "NUM-14-P3",
+      "is_poetry": false,
+      "analytical": "And your sons [children] shall be shepherds [wandering-herdsmen] in the wilderness forty years, and they shall bear your unfaithfulness [prostitutions], until [the] finishing [consumption] of your corpses in the wilderness.",
+      "literary": "And your children shall be shepherds in the wilderness for forty years and shall bear the burden of your faithlessness, until the last of your dead bodies lies in the wilderness.",
+      "dynamic": "Your children will wander as shepherds in the wilderness for forty years, suffering the consequences of your unfaithfulness until the last of your dead bodies lies in the wilderness.",
+      "exegetical_note": "Pronounces the famous forty-year wilderness sentence (אַרְבָּעִים שָׁנָה). CRITICAL OSHB OVERRIDES: (1) Qal active participle רֹעִים (רָעָה H7462, ‘shepherds / wandering herdsmen’; Swete LXX νεμόμενοι ‘grazing/pasturing’) prints garbled place-name gloss ‘binding-house of the shepherds’ (from 2 Kgs 10:12); (2) both occurrences of בַּמִּדְבָּר (H4057a, ‘wilderness’) print ‘mouth.’ Abstract plural זְנוּתֵיכֶם (זְנוּת H2184, ‘your faithlessness / spiritual prostitution’; Swete LXX τὴν πορνείαν ὑμῶν) brands Israel’s unbelief as covenant infidelity (echoing Exod 34:15 and anticipating Num 15:39). Clause וְנָשְׂאוּ אֶת־זְנוּתֵיכֶם concretely illustrates the generational consequence principle of v. 18: though the children will inherit Canaan, they must share nomadic hardship until the rebellious generation passes away (עַד־תֹּם, Qal infinitive construct of תָּמַם H8552)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "NUM-14-P3",
+      "is_poetry": false,
+      "analytical": "According to [the] number of the days in which you spied-out the land—forty days, a day for a year, a day for a year—you shall bear your iniquities forty years, and you shall know my opposition [alienation].’",
+      "literary": "According to the number of the days in which you explored the land, forty days—a year for each day—you shall bear your iniquities forty years, and you shall know my displeasure.’",
+      "dynamic": "For forty years—one year for each of the forty days you scouted out the land—you will bear the guilt of your sins, and you will learn what it means to have me oppose you.’",
+      "exegetical_note": "Establishes exact measure-for-measure lex talionis arithmetic (יוֹם לַשָּׁנָה יוֹם לַשָּׁנָה ‘a day for a year, a day for a year,’ directly matching the forty-day scouting mission of 13:25; cf. Ezek 4:6). Idiom תִּשְׂאוּ אֶת־עֲוֺנֹתֵיכֶם (‘you shall bear your iniquities / guilt,’ נָשָׂא + עָוֺן H5771) stands in sobering counterpoint to Yahweh’s pardoning נֹשֵׂא עָוֺן in v. 18. RARE LEXICAL CRUX (תְּנוּאָתִי, H8569): occurs ONLY 2× in the entire Old Testament (here and Job 33:10), derived from נוּא (‘thwart / oppose / alienate’), denoting Yahweh’s ‘opposition / displeasure / alienation’ (rendered freely in Swete LXX as τὸν θυμὸν τῆς ὀργῆς μου ‘the fury of my wrath’). Closes the direct second-person message to the congregation before the third-person divine ratification in v. 35."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "NUM-14-P3",
+      "is_poetry": false,
+      "analytical": "I, YHWH, have spoken! Surely [lit. If not] this I will do to all this evil congregation who have assembled-themselves against me: in this wilderness they shall be finished [consumed], and there they shall die.”",
+      "literary": "I, Yahweh, have spoken. Surely this I will do to all this wicked congregation that has gathered together against me: in this wilderness they shall come to an end, and there they shall die.”",
+      "dynamic": "I, Yahweh, have spoken! I will certainly do this to this entire wicked community that has banded together against me: in this wilderness they will meet their end, and here they will die.”",
+      "exegetical_note": "Sixteenth H3068 (יְהוָה) occurrence in Numbers 14, sealing Yahweh’s verdict (vv. 26–35) with the sovereign validation formula אֲנִי יְהוָה דִּבַּרְתִּי (‘I, Yahweh, have spoken’) and positive oath particle אִם־לֹא (‘surely’). Sharp Hebrew paronomasia pairs locked עֵדָה (‘congregation,’ from root יָעַד ‘meet by appointment’) with Niphal participle הַנּוֹעָדִים עָלָי (‘who have gathered/banded together against me,’ from the same root יָעַד H3259—subverting the sacred assembly against its God, cf. 16:11; 27:3). Shifts from second person (vv. 28–34) to third person (יִתַּמּוּ ‘they shall come to a full end,’ תָּמַם H8552, ‘and there they shall die’). TWO OSHB OVERRIDES: עָלָי (עַל H5921) prints ‘forasmuch as,’ and בַּמִּדְבָּר (H4057a, ‘wilderness’) prints ‘mouth.’"
+    },
+    {
+      "verse": 36,
+      "pericope_id": "NUM-14-P3",
+      "is_poetry": false,
+      "analytical": "Now the men whom Moses sent to spy-out [explore] the land, who returned and caused all the congregation to grumble against him by bringing-out a bad-report [slander] against the land—",
+      "literary": "Now the men whom Moses sent to explore the land, who returned and made all the congregation grumble against him by bringing up a bad report about the land—",
+      "dynamic": "So the men Moses had sent to scout out the land, who returned and incited the entire community to grumble against him by spreading a discouraging report about the land—",
+      "exegetical_note": "MASORETIC KETIV / QERE HARD LOCK: Westminster Leningrad Codex writes Ketiv וילונו (Niphal wayyiqtol 3mp וַיִּלֹּנוּ ‘and they grumbled’) and reads Qere וַיַּלִּינוּ (causative Hiphil wayyiqtol 3mp of לוּן II H3885, ‘and they caused [all the congregation] to grumble’). Because the verb is followed directly by explicit definite object אֶת־כָּל־הָעֵדָה (‘the whole congregation’), the causative Hiphil Qere—followed across all three tiers and confirmed by Samaritan Pentateuch (וילינו)—resolves the syntax cleanly and identifies the ten scouts’ ringleader guilt: they incited the entire congregation to grumble against Moses (עָלָיו). By contrast, Swete LXX (διεγόγγυσαν κατ᾽ αὐτῆς πρὸς τὴν συναγωγήν ‘they grumbled against it [the land] to the congregation’) reflects the intransitive Niphal Ketiv. VERIFIED QUMRAN BOUNDS: Both 4QNumᵇ (4Q27) and 4QLev-Numᵃ (4Q23) are completely lacunose throughout Numbers 14. Locked terms תּוּר (H8446), עֵדָה (H5712), and דִּבָּה (H1681, ‘bad report / slander’). OSHB OVERRIDE: both occurrences of עַל (H5921) print ‘forasmuch as.’ Syntactically, v. 36 is a casus pendens subject completed by main verb וַיָּמֻתוּ (‘died’) in v. 37."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "NUM-14-P3",
+      "is_poetry": false,
+      "analytical": "the men who brought-out an evil bad-report of the land died by the plague before YHWH.",
+      "literary": "those men who brought up an evil report of the land died by a plague before Yahweh.",
+      "dynamic": "those very men who spread the false report about the land died from a sudden plague before Yahweh.",
+      "exegetical_note": "Seventeenth H3068 (יְהוָה) occurrence in Numbers 14. Completes the sentence launched in v. 36 with immediate divine judgment upon the ten faithless scouts by מַגֵּפָה (locked H4046, ‘plague / fatal blow’; Swete LXX ἐν τῇ πληγῇ, anticipating the plagues of 17:13–15 [Eng 16:48–50] and 25:8–9) לִפְנֵי יְהוָה (‘before Yahweh,’ i.e., directly from his sanctuary presence, cf. Lev 10:2). Articular הָאֲנָשִׁים resumes the subject of v. 36 and intensifies דִּבַּת־הָאָרֶץ (‘bad report of the land’) with adjective רָעָה (‘evil / wicked’)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "NUM-14-P3",
+      "is_poetry": false,
+      "analytical": "But Joshua son of Nun and Caleb son of Jephunneh remained-alive from those men who had gone to spy-out [explore] the land.",
+      "literary": "But of those men who went to explore the land, only Joshua son of Nun and Caleb son of Jephunneh remained alive.",
+      "dynamic": "Of all the men who had gone to scout out the land, only Joshua son of Nun and Caleb son of Jephunneh remained alive.",
+      "exegetical_note": "Vav-disjunctive contrast closing the judgment pericope: Joshua and Caleb alone (חָיוּ, Qal qatal of חָיָה H2421, ‘lived / remained alive’; Swete LXX ἔζησαν) survive the plague that struck down their ten fellow scouts—offering immediate confirmation of Yahweh’s promise in vv. 24, 30. OSHB OVERRIDE: נוּן (H5126, ‘Nun’) prints ‘Non.’"
+    },
+    {
+      "verse": 39,
+      "pericope_id": "NUM-14-P4",
+      "is_poetry": false,
+      "analytical": "And Moses spoke these words to all [the] sons of Israel, and the people mourned exceedingly.",
+      "literary": "When Moses told these words to all the people of Israel, the people mourned greatly.",
+      "dynamic": "When Moses reported all these words to the Israelites, the people mourned bitterly.",
+      "exegetical_note": "Opens the tragic epilogue of Numbers 14 (vv. 39–45), distinguishing bitter remorse over consequences (וַיִּתְאַבְּלוּ, Hithpael of אָבַל H56, ‘mourned greatly’; Swete LXX ἐπένθησεν … σφόδρα) from genuine submission to Yahweh’s word (vv. 40–44). OSHB OVERRIDE: הָעָם (H5971a, ‘the people’) prints ‘kinsman.’"
+    },
+    {
+      "verse": 40,
+      "pericope_id": "NUM-14-P4",
+      "is_poetry": false,
+      "analytical": "And they rose-early in the morning and went-up to [the] top of the hill-country [mountain], saying, “Behold us [Here we are], and we will go-up to the place which YHWH has spoken [of], for we have sinned!”",
+      "literary": "Early in the morning they started up toward the heights of the hill country and said, “Here we are! We will go up to the place that Yahweh spoke of, for we have sinned.”",
+      "dynamic": "Early the next morning they started up toward the high hill country and said, “Here we are! We are ready to go up to the place Yahweh spoke of, because we realize we have sinned.”",
+      "exegetical_note": "Eighteenth H3068 (יְהוָה) occurrence in Numbers 14. Rather than obeying Yahweh’s clear command to turn back south ‘tomorrow’ (v. 25), the camp lurches from faithless panic to reckless defiance—rising early (וַיַּשְׁכִּמוּ, Hiphil שָׁכַם H7925) and climbing toward the highland ridge (רֹאשׁ־הָהָר; OSHB OVERRIDE: רֹאשׁ H7218 prints ‘Rôsh’; Swete LXX τὴν κορυφὴν τοῦ ὄρους). Declarative הִנֶּנּוּ וְעָלִינוּ (‘Here we are, and we will go up’) pairs resolute self-assertion with belated confession כִּי חָטָאנוּ (‘for we have sinned’)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "NUM-14-P4",
+      "is_poetry": false,
+      "analytical": "But Moses said, “Why now [is] this [that] you [are] transgressing [crossing-over] the mouth [command] of YHWH? And it will not succeed!",
+      "literary": "But Moses said, “Why now are you transgressing the command of Yahweh? This will not succeed!",
+      "dynamic": "But Moses warned them, “Why are you now disobeying Yahweh’s command? This will not succeed!",
+      "exegetical_note": "Nineteenth H3068 (יְהוָה) occurrence in Numbers 14. Idiomatic עֹבְרִים אֶת־פִּי יְהוָה (Qal participle of עָבַר H5674 + פֶּה H6310, literally ‘crossing over the mouth of YHWH’ = ‘transgressing Yahweh’s command’; Swete LXX παραβαίνετε τὸ ῥῆμα Κυρίου) unmasks their belated zeal as fresh disobedience against v. 25. Pentateuchal Qere Perpetuum וְהִוא (3fs neuter ‘and it [this venture]’) pairs with לֹא תִצְלָח (צָלַח H6743, ‘will not prosper/succeed’)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "NUM-14-P4",
+      "is_poetry": false,
+      "analytical": "Do not go-up, for YHWH [is] not in your midst, so that you may not be struck-down before your enemies.",
+      "literary": "Do not go up, for Yahweh is not among you, or you will be struck down before your enemies.",
+      "dynamic": "Do not go up, because Yahweh is not among you, and you will be defeated by your enemies.",
+      "exegetical_note": "Twentieth H3068 (יְהוָה) occurrence in Numbers 14. Negated existential clause אֵין יְהוָה בְּקִרְבְּכֶם (‘Yahweh is not in your midst’) reverses both Joshua and Caleb’s assurance (‘Yahweh is with us,’ v. 9) and Moses’s intercession (v. 14). Negative purpose/result clause וְלֹא תִּנָּגְפוּ (Niphal yiqtol of נָגַף H5062, ‘that you may not be struck down / defeated’; Swete LXX renders positively καὶ πεσεῖσθε ‘and you will fall’)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "NUM-14-P4",
+      "is_poetry": false,
+      "analytical": "For the Amalekite and the Canaanite [are] there before you, and you shall fall by the sword; because you have turned-back from following YHWH, YHWH will not be with you.”",
+      "literary": "For the Amalekites and the Canaanites are there facing you, and you shall fall by the sword. Because you have turned back from following Yahweh, Yahweh will not be with you.”",
+      "dynamic": "The Amalekites and the Canaanites are waiting there ahead of you, and you will fall by the sword. Because you have turned away from following Yahweh, Yahweh will not be with you.”",
+      "exegetical_note": "Contains 2× H3068 (יְהוָה, twenty-first and twenty-second occurrences in ch. 14). Devastating verbal irony turns the crowd’s earlier faithless dread (לִנְפֹּל בַּחֶרֶב ‘to fall by the sword,’ v. 3) into a self-inflicted doom (וּנְפַלְתֶּם בֶּחָרֶב) because they turned back from following Yahweh (שַׁבְתֶּם מֵאַחֲרֵי יְהוָה, diametrically opposite Caleb’s wholehearted devotion in v. 24). Compound causal conjunction כִּי־עַל־כֵּן (‘because / forasmuch as,’ cf. Gen 18:5; 19:8; Num 10:31; Swete LXX οὗ εἵνεκεν). TWO OSHB OVERRIDES: עַל (H5921) and כֵּן (H3651) both print ‘forasmuch as.’"
+    },
+    {
+      "verse": 44,
+      "pericope_id": "NUM-14-P4",
+      "is_poetry": false,
+      "analytical": "Yet they acted-presumptuously [dared-defiantly] to go-up to [the] top of the hill-country, though [the] ark of [the] covenant of YHWH and Moses did not depart from [the] midst of the camp.",
+      "literary": "Yet they presumed to go up to the heights of the hill country, although neither the ark of the covenant of Yahweh nor Moses departed out of the camp.",
+      "dynamic": "Nevertheless, in their presumption they marched up toward the high hill country, even though neither Moses nor the ark of the covenant of Yahweh moved from the camp.",
+      "exegetical_note": "Twenty-third and final H3068 (יְהוָה) occurrence in Numbers 14. Rare Hiphil verb וַיַּעְפִּלוּ (עָפַל H6075, occurring only 2× OT: here and Pual ‘puffed up / arrogant’ in Hab 2:4; Swete LXX διαβιασάμενοι ‘forcing their way recklessly’) captures stubborn, swelled-up presumption (paralleled by Deut 1:43 וַתָּזִדוּ ‘you acted presumptuously’). Vav-disjunctive circumstantial clause underlines their fatal isolation: locked אֲרוֹן בְּרִית־יְהוָה (‘ark of the covenant of Yahweh,’ H727 + H1285 + H3068, echoing 10:33) and Moses did not budge (לֹא־מָשׁוּ, מוּשׁ H4185) from locked הַמַּחֲנֶה (‘the camp,’ H4264). OSHB OVERRIDE: רֹאשׁ (H7218, ‘top / heights’) prints ‘Rôsh.’"
+    },
+    {
+      "verse": 45,
+      "pericope_id": "NUM-14-P4",
+      "is_poetry": false,
+      "analytical": "Then the Amalekite and the Canaanite who dwelt in that hill-country came-down, and they struck them and beat-them-down [crushed them] as-far-as Hormah.",
+      "literary": "Then the Amalekites and the Canaanites who lived in that hill country came down and struck them and crushed them all the way to Hormah.",
+      "dynamic": "Then the Amalekites and the Canaanites who lived in that hill country came down, attacked them, and crushed them all the way back to Hormah.",
+      "exegetical_note": "Closes Numbers 14 in complete military rout: paired Hiphil verbs וַיַּכּוּם (נָכָה H5221, ‘struck/defeated them’) and וַיַּכְּתוּם (כָּתַת H3807, ‘beat them down / crushed them’; Swete LXX ἐτρέψαντο … καὶ κατέκοψαν ‘routed … and cut them down’) drive the presumptuous attackers back to הַחָרְמָה (‘Hormah,’ H2767, with definite article literally ‘the Devoted Place / Destruction’—named proleptically here in anticipation of the next generation’s redeeming victory over the Canaanites of Arad at the very same site in 21:1–3). OSHB OVERRIDE: הַחָרְמָה (H2767, proper place name ‘Hormah’) prints erroneous gloss ‘asylum.’ SWETE LXX PLUS: Swete LXX adds a closing clause καὶ ἀπεστράφησαν εἰς τὴν παρεμβολήν (‘and they returned to the camp,’ harmonized from Deut 1:45)."
+    }
+  ]
+}

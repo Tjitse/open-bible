@@ -1,0 +1,287 @@
+{
+  "book_code": "2CH",
+  "book_name": "2 Chronicles",
+  "chapter": 25,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2CH-25-P1",
+      "title": "Amaziah’s Accession and Campaign Against Edom",
+      "start_verse": 1,
+      "end_verse": 13
+    },
+    {
+      "id": "2CH-25-P2",
+      "title": "Amaziah’s Idolatry and a Prophet’s Rebuke",
+      "start_verse": 14,
+      "end_verse": 16
+    },
+    {
+      "id": "2CH-25-P3",
+      "title": "Amaziah’s War Against Joash of Israel",
+      "start_verse": 17,
+      "end_verse": 24
+    },
+    {
+      "id": "2CH-25-P4",
+      "title": "Amaziah’s Final Years and Assassination",
+      "start_verse": 25,
+      "end_verse": 28
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2CH-25-P1",
+      "is_poetry": false,
+      "analytical": "[A] son of twenty and five years [was] Amaziah [when] he became-king, and twenty and nine years he reigned in Jerusalem; and [the] name of his mother [was] Jehoaddan from Jerusalem.",
+      "literary": "Amaziah was twenty-five years old when he began to reign, and he reigned twenty-nine years in Jerusalem. His mother’s name was Jehoaddan of Jerusalem.",
+      "dynamic": "Amaziah was twenty-five years old when he became king, and he reigned in Jerusalem for twenty-nine years. His mother was Jehoaddan from Jerusalem.",
+      "exegetical_note": "Masoretic paragraph start (1st of 7 in ch. 25: vv. 1, 5, 11, 13, 14, 17, 25). Chapter 25 overview: 28 prose verses (493 Hebrew words), 6 occurrences of the Tetragrammaton (H3068: vv. 2, 4, 7, 9, 15, 27), 12 occurrences of Elohim (H430: vv. 7, 8 [2×], 9 [2×], 14 [2×], 15, 16, 20 [2×], 24), zero occurrences of H3069, H3050, or H136, 1 Ketiv/Qere pair (v. 17), and full 28/28 coverage in Swete’s Septuagint. Parallels 2 Kgs 14:2. The idiom בֶּן־עֶשְׂרִים וְחָמֵשׁ שָׁנָה (literally ‘son of twenty-five years’) is standard Hebrew age notation. The queen mother’s name יְהוֹעַדָּן (‘Jehoaddan’, H3086) matches the Qere of 2 Kgs 14:2; Swete’s Septuagint transcribes it Ἰωναὰ."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2CH-25-P1",
+      "is_poetry": false,
+      "analytical": "And he did the right [thing] in [the] eyes of YHWH, only not with [a] whole heart.",
+      "literary": "And he did what was right in the eyes of Yahweh, yet not with an undivided heart.",
+      "dynamic": "He did what was right in the sight of Yahweh, though not with complete devotion.",
+      "exegetical_note": "Parallels 2 Kgs 14:3, where the qualification reads ‘yet not like David his father.’ The Chronicler recasts that verdict into his signature theological theme: רַק לֹא בְּלֵבָב שָׁלֵם (‘only not with a whole/undivided heart’, H3824 + H8003; Swete ἀλλ᾽ οὐκ ἐν καρδίᾳ πλήρει, cf. 16:9; 19:9), foreshadowing Amaziah’s later apostasy in vv. 14–16."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2CH-25-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-be, as-soon-as the kingdom grew-strong upon him, that he killed his servants who had struck the king his father.",
+      "literary": "Now as soon as the royal power was firmly secured to him, he killed the servants who had struck down the king his father.",
+      "dynamic": "Once Amaziah had firmly consolidated his rule over the kingdom, he executed the officials who had assassinated his father the king.",
+      "exegetical_note": "Parallels 2 Kgs 14:5. Hebrew חָזְקָה הַמַּמְלָכָה עָלָיו (literally ‘the kingdom became strong upon him’, H2388 + H4467) corresponds to ‘in his hand’ (בְּיָדוֹ) in 2 Kgs 14:5 and Swete’s Septuagint (ἐν χειρὶ αὐτοῦ). The conspirators who had murdered King Joash were introduced in 24:25–26."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2CH-25-P1",
+      "is_poetry": false,
+      "analytical": "But their sons he did not put-to-death, for [he acted] according-to what-is-written in the instruction, in [the] book of Moses, which YHWH commanded, saying, “Fathers shall not die on-account-of sons, and sons shall not die on-account-of fathers; rather, each-man shall die for his [own] sin.”",
+      "literary": "But he did not put their children to death, acting according to what is written in the law, in the book of Moses, where Yahweh commanded, “Fathers will not die for their children, nor will children die for their fathers; rather, each one will die for his own sin.”",
+      "dynamic": "However, he did not execute their children, obeying what is written in the law, in the book of Moses, where Yahweh commanded: “Parents must not be put to death for their children, nor children for their parents; each person will die only for his own sin.”",
+      "exegetical_note": "Parallels 2 Kgs 14:6, citing the Mosaic principle of individual judicial accountability from Deut 24:16. Elliptical כִּי כַכָּתוּב (‘for [it was] according to what is written’) pairs בַּתּוֹרָה (‘in the law/instruction’, H8451) with בְּסֵפֶר מֹשֶׁה (‘in the book of Moses’, H5612). Notice the three active Qal forms of מוּת (‘die’, H4191: יָמוּתוּ; contrast the passive Hophal in Deut 24:16), with plural יָמוּתוּ (‘they shall die’; Swete ἀποθανοῦνται) agreeing ad sensum with distributive singular אִישׁ (‘each man’, matching the Ketiv of 2 Kgs 14:6)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2CH-25-P1",
+      "is_poetry": false,
+      "analytical": "And Amaziah assembled Judah and stationed them by ancestral houses, under commanders of thousands and commanders of hundreds, for all Judah and Benjamin; and he mustered them from twenty years old and upward, and found them [to be] three hundred thousand chosen [men] going-forth [to] war, grasping spear and large-shield.",
+      "literary": "Then Amaziah assembled Judah and organized them by ancestral houses under commanders of thousands and commanders of hundreds for all Judah and Benjamin. He mustered those twenty years old and upward and found them to be three hundred thousand chosen men, fit to go out to war, able to handle spear and large shield.",
+      "dynamic": "Amaziah then gathered the people of Judah and organized them by ancestral clans under commanders of thousands and commanders of hundreds across all Judah and Benjamin. He registered everyone twenty years old and older and counted three hundred thousand elite troops ready for military service, skilled with spear and large shield.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 7 in ch. 25). Verses 5–10 are unique to Chronicles, expanding the brief Edom campaign notice of 2 Kgs 14:7 into a theological test of trust in Yahweh. Hebrew לְבֵית־אָבוֹת (‘by ancestral houses’, literally ‘houses of fathers’) reflects Israel’s clan-based military levy from age twenty upward (cf. Num 1:3; 2 Chr 17:14–19). The paired weapons רֹמַח (‘spear/lance’, H7420) and צִנָּה (‘large body-shield’, H6793, distinct from homograph ‘coolness’; Swete δόρυ καὶ θυρεόν) signify heavy infantry. Swete’s Septuagint reads ‘Judah and Jerusalem’ (Ἰούδᾳ καὶ Ἰερουσαλήμ) in place of MT ‘Judah and Benjamin.’"
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2CH-25-P1",
+      "is_poetry": false,
+      "analytical": "And he hired from Israel one hundred thousand mighty-men of valor for one hundred talents of silver.",
+      "literary": "He also hired from Israel one hundred thousand mighty warriors of valor for one hundred talents of silver.",
+      "dynamic": "He also hired one hundred thousand seasoned warriors from Israel for one hundred talents of silver.",
+      "exegetical_note": "Hebrew שָׂכַר (H7936, ‘hire’) introduces mercenaries from the northern kingdom of Israel (specified as Ephraim in v. 7). One hundred talents (כִּכַּר, H3603) of silver weighed roughly 3,400 kilograms (about 3.75 tons). In Chronicles, buying northern military aid repeats the same compromised policy for which Asa (16:7) and Jehoshaphat (19:2; 20:37) were rebuked."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2CH-25-P1",
+      "is_poetry": false,
+      "analytical": "But [a] man of God came to him, saying, “O king, let not [the] army of Israel go with you, for YHWH is not with Israel—[with] all [the] sons of Ephraim.",
+      "literary": "But a man of God came to him and said, “O king, do not let the army of Israel go with you, for Yahweh is not with Israel—not with any of the people of Ephraim.",
+      "dynamic": "But a man of God came to him and warned, “Your Majesty, do not let the army of Israel march with you, because Yahweh is not with Israel—not with any of the Ephraimites.",
+      "exegetical_note": "Opens the unnamed prophet’s warning (vv. 7–8). The title אִישׁ הָאֱלֹהִים (‘man of God’, H376 + H430) is an established prophetic designation (cf. 11:2; 1 Kgs 13:1). Vocative הַמֶּלֶךְ (‘O king’) uses the definite article. The closing appositive כֹּל בְּנֵי אֶפְרָיִם (‘all the sons of Ephraim’) defines ‘Israel’ specifically as the idolatrous northern kingdom."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2CH-25-P1",
+      "is_poetry": false,
+      "analytical": "Rather, go [by] yourself, act, be-strong for the battle; [otherwise] God will cause-you-to-stumble before [an] enemy, for there-is power in God to help and to cause-to-stumble.”",
+      "literary": "Even if you go, act boldly, and be strong for battle, God will still cast you down before the enemy; for God has power to help and to cast down.”",
+      "dynamic": "Even if you march out with them and fight courageously in battle, God will bring you down before your enemies, for God has the power both to help and to overthrow.”",
+      "exegetical_note": "Concludes the prophet’s warning (begun in v. 7). The terse Hebrew syntax כִּי אִם־בֹּא אַתָּה עֲשֵׂה חֲזַק לַמִּלְחָמָה יַכְשִׁילְךָ הָאֱלֹהִים poses a well-known interpretive crux. Taken ironically and concessively (‘Even if you go [with them], act, and be strong for battle, God will make you stumble,’ matching Swete’s Septuagint ὅτι ἐὰν ὑπολάβῃς κατισχῦσαι ἐν τούτοις, καὶ τροπώσεταί σε Κύριος, ‘for if you suppose you will prevail with these, the Lord will rout you’), it underscores the futility of northern mercenaries. Alternatively, taking כִּי אִם as strongly adversative (‘Rather, go alone, act, be strong for battle; [otherwise] God will make you stumble’) yields a positive command to fight without Israel. Noun כֹּחַ (H3581) means ‘power/strength.’ Hiphil כָּשַׁל (H3782, ‘cause to stumble / bring down’) anticipates the spiritual downfall theme of 28:23."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2CH-25-P1",
+      "is_poetry": false,
+      "analytical": "And Amaziah said to [the] man of God, “And what [is] to-be-done concerning the hundred talents which I have given to [the] troop of Israel?” And [the] man of God said, “YHWH has [it in his power] to give to you much more than this.”",
+      "literary": "And Amaziah said to the man of God, “But what are we to do about the hundred talents that I have given to the army of Israel?” The man of God answered, “Yahweh is able to give you much more than this.”",
+      "dynamic": "Amaziah asked the man of God, “What about the hundred talents of silver I already paid to the Israelite troops?” The man of God replied, “Yahweh is able to give you far more than that.”",
+      "exegetical_note": "Amaziah’s pragmatic objection וּמַה־לַּעֲשׂוֹת (literally ‘and what [is there] to do?’) focuses on the sunk financial cost of the mercenaries (לִגְדוּד יִשְׂרָאֵל, ‘to the troop of Israel’, H1416). The prophet’s concise reply יֵשׁ לַיהוָה לָתֶת (existential particle יֵשׁ H3426 + לְ + infinitive construct, literally ‘there is to Yahweh to give’ = ‘Yahweh has it within his power/resources to give’) employs Hiphil infinitive absolute הַרְבֵּה (רָבָה H7235) adverbially for ‘much more.’"
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2CH-25-P1",
+      "is_poetry": false,
+      "analytical": "So Amaziah separated them—[namely] the troop that had come to him from Ephraim—to go to their [own] place; and their anger burned exceedingly against Judah, and they returned to their [own] place in fierceness of anger.",
+      "literary": "Then Amaziah dismissed the troop that had come to him from Ephraim, sending them home. Their anger burned fiercely against Judah, and they returned home in blazing wrath.",
+      "dynamic": "So Amaziah dismissed the troops who had come to him from Ephraim and sent them home. They became furious with Judah and marched back home in a blazing rage.",
+      "exegetical_note": "Hiphil וַיַּבְדִּילֵם (בָּדַל H914, ‘separated/dismissed them’) is followed by a Late Biblical Hebrew uncontracted definite article after a preposition, לְהַגְּדוּד (‘namely, the troop’), marking the appositional direct object. The double wrath expression וַיִּחַר אַפָּם מְאֹד (‘their anger burned exceedingly’, H2734 + H639) and בָּחֳרִי־אָף (‘in burning anger’, H2750 + H639) explains their vengeful raid in v. 13."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2CH-25-P1",
+      "is_poetry": false,
+      "analytical": "And Amaziah strengthened-himself and led his people, and he went [to the] Valley of Salt and struck [the] sons of Seir, ten thousand.",
+      "literary": "Then Amaziah took courage and led out his people, and he went to the Valley of Salt and struck down ten thousand men of Seir.",
+      "dynamic": "Amaziah then gathered his courage and led his own troops to the Valley of Salt, where he struck down ten thousand men of Seir.",
+      "exegetical_note": "Masoretic paragraph start (3rd of 7 in ch. 25). Parallels 2 Kgs 14:7a, substituting בְּנֵי־שֵׂעִיר (‘sons/people of Seir’, H8165, the mountainous Edomite heartland) for ‘Edom’ in Kings. Hithpael הִתְחַזַּק (חָזַק H2388, ‘strengthened himself / took courage’) shows Amaziah obeying the prophet’s charge to trust Yahweh without northern aid. The Valley of Salt (גֵּיא הַמֶּלַח, H1516 + H4417) lies south of the Salt Sea along the northern edge of the Arabah."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2CH-25-P1",
+      "is_poetry": false,
+      "analytical": "And ten thousand alive [the] sons of Judah took-captive, and they brought them to [the] top of the crag and cast them down from [the] top of the crag, so that all of them were dashed-open.",
+      "literary": "The people of Judah also captured ten thousand alive, brought them to the top of the cliff, and hurled them down from the top of the cliff, so that all of them were dashed to pieces.",
+      "dynamic": "The Judeans captured another ten thousand men alive, marched them to the top of a steep cliff, and threw them off so that every one of them was dashed to pieces.",
+      "exegetical_note": "Unique to Chronicles, elaborating the notice in 2 Kgs 14:7 that Amaziah captured Sela (הַסֶּלַע, ‘the rock/crag’, H5553; here treated as a cliff-top precipice, Swete τοῦ κρημνοῦ). Adjective חַיִּים (חַי H2416) means ‘alive’ (Swete ἐζώγρησαν, ‘captured alive’). Niphal נִבְקָעוּ (בָּקַע H1234, ‘split/burst open’) vividly depicts the fatal impact."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2CH-25-P1",
+      "is_poetry": false,
+      "analytical": "Now [the] men of the troop whom Amaziah had sent-back from going with him to the battle raided against [the] cities of Judah, from Samaria even to Beth-horon, and struck of them three thousand and plundered great spoil.",
+      "literary": "Meanwhile, the men of the troop whom Amaziah had sent back from going with him to battle raided the cities of Judah, from Samaria to Beth-horon; they struck down three thousand people and carried off much plunder.",
+      "dynamic": "Meanwhile, the Israelite troops whom Amaziah had dismissed from joining him in battle raided the towns of Judah from Samaria to Beth-horon, killing three thousand people and carrying off huge amounts of plunder.",
+      "exegetical_note": "Masoretic paragraph start (4th of 7 in ch. 25). Unique to Chronicles. While Amaziah’s army campaigned far to the south in Edom, the furious dismissed northern mercenaries (בְנֵי הַגְּדוּד, literally ‘sons of the troop’) swept from Samaria down to Beth-horon (בֵּית חוֹרוֹן, H1032, guarding the strategic ascent toward Jerusalem along the Ephraim–Benjamin border). Verb פָּשַׁט (H6584) denotes a sudden military raid."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2CH-25-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-be, after Amaziah’s coming from striking the Edomites, that he brought the gods of [the] sons of Seir and set them up for himself as gods, and before them he would bow-down, and to them he would burn-incense.",
+      "literary": "After Amaziah came back from slaughtering the Edomites, he brought the gods of the people of Seir, set them up as his own gods, bowed down before them, and made offerings to them.",
+      "dynamic": "When Amaziah returned from defeating the Edomites, he brought back the gods of the people of Seir and set them up as his own gods, bowing down before them and burning offerings to them.",
+      "exegetical_note": "Masoretic paragraph start (5th of 7 in ch. 25). Verses 14–16 are unique to Chronicles, supplying the theological cause behind Amaziah’s subsequent disastrous war with Joash (2 Kgs 14:8–14). Although conquering kings in the ancient Near East routinely carried off defeated nations’ divine statues as trophies of triumph, Amaziah absurdly enthrones them as his own deities. The closing yiqtol verbs יִשְׁתַּחֲוֶה (שָׁחָה H7812, ‘bow down’) and יְקַטֵּר (קָטַר H6999, ‘make offerings / burn incense’) convey ongoing, habitual veneration."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2CH-25-P2",
+      "is_poetry": false,
+      "analytical": "Therefore [the] anger of YHWH burned against Amaziah, and he sent to him [a] prophet, who said to him, “Why have you sought the gods of the people who did not deliver their [own] people from your hand?”",
+      "literary": "Therefore the anger of Yahweh burned against Amaziah, and he sent him a prophet, who said, “Why have you sought the gods of a people who could not deliver their own people from your hand?”",
+      "dynamic": "Therefore the anger of Yahweh burned against Amaziah, and he sent a prophet to ask him, “Why have you turned to the gods of a people who could not even rescue their own people from your hand?”",
+      "exegetical_note": "Hebrew וַיִּחַר־אַף יְהוָה (חָרָה H2734 + noun אַף H639, ‘anger/nostril’) is the classic covenant idiom ‘the anger of Yahweh burned’ (corroborated by Swete ἐγένετο ὀργὴ Κυρίου). The prophet’s incisive irony exposes the folly of seeking (דָּרַשׁ H1875, Chronicles’ key verb of religious allegiance) conquered deities unable to rescue (הִצִּילוּ, Hiphil נָצַל H5337) their own worshipers. Swete’s Septuagint reads plural ‘prophets’ (προφήτας) in place of MT singular נָבִיא."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2CH-25-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-be, as he was speaking to him, that he said to him, “Have we appointed you as [a] counselor to the king? Cease for yourself! Why should they strike you down?” So the prophet ceased and said, “I know that God has counseled to destroy you, because you have done this and have not listened to my counsel.”",
+      "literary": "As he was speaking to him, the king said to him, “Have we made you a royal counselor? Stop! Why should you be put to death?” So the prophet stopped, saying, “I know that God has determined to destroy you, because you have done this and have not listened to my counsel.”",
+      "dynamic": "While the prophet was still speaking, the king interrupted him: “Have we appointed you as a royal adviser? Stop talking, or you will be struck down!” So the prophet stopped, adding, “I know that God has decided to destroy you, because you have done this and refused to listen to my advice.”",
+      "exegetical_note": "Constructed around an incisive three-part Hebrew wordplay on the root יָעַץ (‘counsel/advise/determine’, H3289/H6098): Amaziah sarcastically asks whether the court made the prophet a יוֹעֵץ (‘counselor’), and the silenced prophet replies that God himself has יָעַץ (‘counseled/determined’) to destroy him because he rejected the prophet’s עֵצָה (‘counsel’)—a pun extending into v. 17 when Amaziah ‘took counsel’ (וַיִּוָּעַץ) with human advisers instead. Verb חָדַל (H2308, ‘cease/stop’) is likewise echoed from the king’s threat (‘Stop!’) to the prophet’s response (‘So the prophet stopped’). First-person plural נְתַנּוּךָ (‘have we appointed you’) reflects royal speech (Swete singular δέδωκά σε), and indefinite plural יַכּוּךָ (‘why should they strike you down?’) threatens immediate execution by the royal guard. A Masoretic paseq vertical divider highlights the pause in this confrontation."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2CH-25-P3",
+      "is_poetry": false,
+      "analytical": "Then Amaziah king of Judah took-counsel and sent to Joash son of Jehoahaz, son of Jehu, king of Israel, saying, “Come, let us look [one another in the] face.”",
+      "literary": "Then Amaziah king of Judah took counsel and sent word to Joash son of Jehoahaz, son of Jehu, king of Israel, saying, “Come, let us face one another in battle.”",
+      "dynamic": "After consulting his advisers, Amaziah king of Judah sent a message to Joash son of Jehoahaz, grandson of Jehu, king of Israel: “Come out, and let us meet face to face in battle.”",
+      "exegetical_note": "Masoretic paragraph start (6th of 7 in ch. 25). Parallels 2 Kgs 14:8, adding the ironic Niphal opening וַיִּוָּעַץ (‘took counsel’, יָעַץ H3289) right after Amaziah spurned God’s counsel in v. 16. Masoretic Ketiv/Qere: Ketiv לך (‘come’, standard imperative) vs. Qere לְכָה (lengthened emphatic imperative with paragogic he, matching 2 Kgs 14:8; the translation follows the Qere). The reciprocal Hithpael idiom נִתְרָאֶה פָנִים (literally ‘let us look at one another’s faces’, רָאָה H7200) is a formal military challenge. Notably, Codex Vaticanus (Swete’s Septuagint) preserves only the opening clause Καὶ ἐβουλεύσατο Ἀμασείας (‘And Amaziah took counsel’), omitting the rest of the verse."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2CH-25-P3",
+      "is_poetry": false,
+      "analytical": "And Joash king of Israel sent to Amaziah king of Judah, saying, “The thistle that [was] in Lebanon sent to the cedar that [was] in Lebanon, saying, ‘Give your daughter to my son as [a] wife’; and [a] wild-beast of the field that [was] in Lebanon passed-by and trampled the thistle.",
+      "literary": "Then Joash king of Israel replied to Amaziah king of Judah: “A thistle in Lebanon sent a message to a cedar in Lebanon, ‘Give your daughter to my son as a wife.’ Just then a wild beast of Lebanon came through and trampled the thistle.",
+      "dynamic": "Joash king of Israel sent this reply to Amaziah king of Judah: “A thistle growing in Lebanon once sent a message to a cedar in Lebanon: ‘Give your daughter to my son in marriage.’ Right then a wild animal in Lebanon came past and crushed the thistle underfoot.",
+      "exegetical_note": "Parallels 2 Kgs 14:9, opening Joash’s scornful reply (vv. 18–19) with a prose political fable contrasting Judah as a lowly thistle (הַחוֹחַ, H2336, ‘thistle/bramble’; Swete transliterates it twice as χοζεὶ and ἁχούχ) with northern Israel as a towering cedar of Lebanon (הָאֶרֶז, H730). Construct חַיַּת הַשָּׂדֶה (H2416 + H7704) denotes a ‘wild beast of the field’ (Swete plural τὰ θηρία τοῦ ἀγροῦ)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2CH-25-P3",
+      "is_poetry": false,
+      "analytical": "You have said, ‘Behold, you have struck Edom,’ and your heart has lifted you up to boast. Now stay in your house! Why should you stir-up-strife with disaster, so that you fall—you and Judah with you?”",
+      "literary": "You say, ‘See, you have struck down Edom,’ and your heart has lifted you up in pride to boast. Now stay at home! Why provoke disaster so that you fall, both you and Judah with you?”",
+      "dynamic": "You keep telling yourself that you defeated Edom, and your pride has carried you away to boast. Stay at home! Why invite disaster that will bring down both you and Judah with you?”",
+      "exegetical_note": "Concludes Joash’s reply (begun in v. 18), paralleling 2 Kgs 14:10. Hebrew אָמַרְתָּ הִנֵּה הִכִּיתָ אֶת־אֱדוֹם blends direct and indirect quotation by keeping second-person הִכִּיתָ (‘you have struck’) inside Amaziah’s imagined boast (contrast the infinitive absolute הַכֵּה הִכִּיתָ in 2 Kgs 14:10). Hiphil infinitive לְהַכְבִּיד (כָּבַד H3513, ‘to boast / seek glory’, replacing Kings’ Niphal imperative ‘enjoy your glory’) is rendered by Swete as ἡ καρδία ἡ βαρεῖα (‘the heavy/arrogant heart’). Hithpael תִתְגָּרֶה (גָּרָה H1624) means ‘provoke/engage in strife.’ Final עִמָּךְ (‘with you’) carries pausal second-person masculine singular vocalization addressed to King Amaziah."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2CH-25-P3",
+      "is_poetry": false,
+      "analytical": "But Amaziah would not listen, for it [was] from God, in-order to give them into [the enemy’s] hand, because they had sought the gods of Edom.",
+      "literary": "But Amaziah would not listen, for it was of God’s doing, in order to hand them over to their enemies, because they had sought the gods of Edom.",
+      "dynamic": "Yet Amaziah refused to listen, because God had ordained this turn of events to hand them over to defeat, since they had turned to the gods of Edom.",
+      "exegetical_note": "Parallels 2 Kgs 14:11a, adding the Chronicler’s explicit theological explanation: כִּי מֵהָאֱלֹהִים הִיא (‘for it was from God’, feminine pronoun הִיא referring to the turn of events, echoing 10:15). The elliptical phrase לְמַעַן תִּתָּם בְּיָד (literally ‘in order to give them into [a] hand’, Swete εἰς χεῖρας) implies delivery into the enemy’s power as covenant judgment for seeking (דָרְשׁוּ, H1875) Edom’s deities."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2CH-25-P3",
+      "is_poetry": false,
+      "analytical": "So Joash king of Israel went-up, and they looked [one another in the] face, he and Amaziah king of Judah, at Beth-shemesh, which belongs to Judah.",
+      "literary": "So Joash king of Israel marched up, and he and Amaziah king of Judah faced one another in battle at Beth-shemesh, which belongs to Judah.",
+      "dynamic": "So Joash king of Israel marched out, and he and Amaziah king of Judah met in battle at Beth-shemesh in Judah.",
+      "exegetical_note": "Parallels 2 Kgs 14:11b. Beth-shemesh (בֵּית שֶׁמֶשׁ, H1053, modern Tel Beit Shemesh) stood in the Sorek Valley of the Judean Shephelah about twenty miles west of Jerusalem, showing that Joash took the offensive deep inside Judean territory."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2CH-25-P3",
+      "is_poetry": false,
+      "analytical": "And Judah was struck-down before Israel, and they fled, each-man to his tents.",
+      "literary": "And Judah was defeated before Israel, and every man fled to his home.",
+      "dynamic": "Judah was routed by Israel, and every soldier fled back to his home.",
+      "exegetical_note": "Parallels 2 Kgs 14:12. Niphal וַיִּנָּגֶף (נָגַף H5062, ‘was struck down / routed’) and the archaic military idiom אִישׁ לְאֹהָלָיו (‘each man to his tents’, H168; Swete εἰς τὸ σκήνωμα) express total battlefield collapse and dispersion to their homes."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2CH-25-P3",
+      "is_poetry": false,
+      "analytical": "And Amaziah king of Judah, son of Joash, son of Jehoahaz, Joash king of Israel captured at Beth-shemesh; and he brought him [to] Jerusalem and broke-down [a section] in [the] wall of Jerusalem from [the] Gate of Ephraim to [the] Turning Gate, four hundred cubits.",
+      "literary": "And Joash king of Israel captured Amaziah king of Judah, son of Joash, son of Jehoahaz, at Beth-shemesh. He brought him to Jerusalem and broke down the wall of Jerusalem from the Ephraim Gate to the Corner Gate, four hundred cubits.",
+      "dynamic": "Joash king of Israel captured Amaziah king of Judah, son of Joash and grandson of Jehoahaz, at Beth-shemesh. He brought him to Jerusalem and tore down a four-hundred-cubit section of Jerusalem’s wall, stretching from the Ephraim Gate to the Corner Gate.",
+      "exegetical_note": "Parallels 2 Kgs 14:13 with two distinctive textual details: (1) Amaziah’s grandfather Ahaziah (אֲחַזְיָהוּ in 2 Kgs 14:13) is called by the Chronicler’s inverted synonymous name יְהוֹאָחָז (‘Jehoahaz’, cf. 21:17; 22:1; Swete omits the grandfather’s name here); (2) the northwest gate is written שַׁעַר הַפּוֹנֶה (‘the Turning Gate’, Qal participle of פָּנָה H6437), a variant of שַׁעַר הַפִּנָּה (‘the Corner Gate’, 2 Kgs 14:13; 2 Chr 26:9; Swete πύλης γωνίας). Four hundred cubits (אַמָּה, H520) equals roughly 180 meters (600 feet), leaving Jerusalem’s vulnerable northern wall breached."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "2CH-25-P3",
+      "is_poetry": false,
+      "analytical": "And [he took] all the gold and the silver and all the vessels found in [the] house of God with Obed-edom, and [the] treasuries of [the] house of the king, and [the] sons of the pledges; and he returned [to] Samaria.",
+      "literary": "And he took all the gold and silver and all the vessels found in the house of God in the care of Obed-edom, along with the treasuries of the king’s house and hostages as well, and returned to Samaria.",
+      "dynamic": "He seized all the gold and silver, all the vessels found in the temple of God under the care of Obed-edom, and the royal palace treasuries, along with hostages, and then returned to Samaria.",
+      "exegetical_note": "Parallels 2 Kgs 14:14, where the finite verb וְלָקַח (‘and he took’) explicitly governs the list of direct objects (implied here in MT and Swete). Chronicles uniquely adds עִם־עֹבֵד אֱדוֹם (‘in the custody of Obed-edom’, Swete παρὰ τῷ Ἰαβδεδὸμ), referring to the Levitical gatekeeper family assigned to guard the temple storehouses (1 Chr 26:15). The idiom בְּנֵי הַתַּעֲרֻבוֹת (literally ‘sons of the pledges’, H8594) denotes royal or noble hostages taken as security for Judah’s submission."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "2CH-25-P4",
+      "is_poetry": false,
+      "analytical": "And Amaziah son of Joash, king of Judah, lived after [the] death of Joash son of Jehoahaz, king of Israel, fifteen years.",
+      "literary": "Amaziah son of Joash, king of Judah, lived fifteen years after the death of Joash son of Jehoahaz, king of Israel.",
+      "dynamic": "Amaziah son of Joash, king of Judah, outlived Joash son of Jehoahaz, king of Israel, by fifteen years.",
+      "exegetical_note": "Masoretic paragraph start (7th of 7 in ch. 25). Parallels 2 Kgs 14:17. Swete’s Septuagint inadvertently writes ‘Joash son of Joash’ (Ἰωὰς τὸν τοῦ Ἰωὰς) in place of MT ‘Joash son of Jehoahaz.’"
+    },
+    {
+      "verse": 26,
+      "pericope_id": "2CH-25-P4",
+      "is_poetry": false,
+      "analytical": "Now [the] rest of [the] acts of Amaziah, the first and the last, behold, are they not written upon [the] Book of [the] Kings of Judah and Israel?",
+      "literary": "Now the rest of the acts of Amaziah, from first to last, are they not written in the Book of the Kings of Judah and Israel?",
+      "dynamic": "The rest of the events of Amaziah’s reign, from beginning to end, are recorded in the Book of the Kings of Judah and Israel.",
+      "exegetical_note": "Standard Chronicler regnal source citation (סֵפֶר מַלְכֵי־יְהוּדָה וְיִשְׂרָאֵל, cf. 16:11; 28:26), replacing ‘the Book of the Chronicles of the Kings of Judah’ in 2 Kgs 14:18. Swete omits ‘Kings’ (βασιλέων), reading ‘the book of Judah and Israel.’"
+    },
+    {
+      "verse": 27,
+      "pericope_id": "2CH-25-P4",
+      "is_poetry": false,
+      "analytical": "And from [the] time that Amaziah turned-aside from after YHWH, they conspired against him [a] conspiracy in Jerusalem, and he fled to Lachish; and they sent after him to Lachish and put him to death there.",
+      "literary": "From the time that Amaziah turned away from following Yahweh, they formed a conspiracy against him in Jerusalem, and he fled to Lachish. But they sent men after him to Lachish and put him to death there.",
+      "dynamic": "From the time Amaziah turned away from following Yahweh, conspirators plotted against him in Jerusalem. He fled to Lachish, but they sent men after him to Lachish and assassinated him there.",
+      "exegetical_note": "Parallels 2 Kgs 14:19, introducing the conspiracy with the Chronicler’s distinctive theological temporal clause וּמֵעֵת אֲשֶׁר־סָר אֲמַצְיָהוּ מֵאַחֲרֵי יְהוָה (‘from the time that Amaziah turned aside from following Yahweh’, סוּר H5493), linking his eventual murder directly to his idolatry after the Edom campaign. Lachish (לָכִישׁ, H3923, modern Tel Lachish) was Judah’s chief fortified stronghold in the Shephelah."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "2CH-25-P4",
+      "is_poetry": false,
+      "analytical": "And they carried him upon the horses and buried him with his fathers in [the] city of Judah.",
+      "literary": "They brought him back on horses and buried him with his fathers in the city of Judah.",
+      "dynamic": "They brought his body back on horses and buried him with his ancestors in the city of Judah.",
+      "exegetical_note": "Parallels 2 Kgs 14:20. Whereas 2 Kgs 14:20 and Swete’s Septuagint here read ‘in the City of David’ (בְּעִיר דָּוִיד / ἐν πόλει Δαυείδ), the Masoretic Text of Chronicles reads בְּעִיר יְהוּדָה (‘in the city of Judah’), designating Jerusalem as the royal capital of Judah (whether an original variant or an early scribal substitution of יְהוּדָה for דָּוִיד)."
+    }
+  ]
+}

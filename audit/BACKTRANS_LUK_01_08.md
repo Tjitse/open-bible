@@ -1,7 +1,7 @@
 # Wave C: Two-Stage Blind Back-Translation Audit — Gospel of Luke (`LUK 1–8`)
 
 - **Scope:** `LUK 1–8` (8 chapters, **408 verses**: 80, 52, 38, 44, 39, 49, 50, 56)
-- **Files Audited & Updated:** `json/nt\LUK\ch_01.json` through `ch_08.json`
+- **Files Audited & Updated:** `json/nt/LUK/ch_01.json` through `ch_08.json`
 - **Verification Authorities:** SR-GNT (`data/nt/LUK/ch_{01..08}.json`), `CHARTER.md`, `data/nt/glossary_synoptics_acts.json`
 - **Total Surgical Edits Applied:** **20 field edits across 18 verses** (`OLV`: 5 edits; `ODV`: 15 edits; `OAV`: 0 edits)
 - **Post-Edit Gate Status:** `export_nt.audit_chapter` = **0 errors, 0 warnings** across all 8 chapters; typography/lock checks = **0 issues**.

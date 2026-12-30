@@ -1,0 +1,500 @@
+{
+  "book_code": "2SA",
+  "book_name": "2 Samuel",
+  "chapter": 22,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2SA-22-P1",
+      "title": "David’s Song of Deliverance: Praise to the Rock and Cry in Mortal Peril",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "2SA-22-P2",
+      "title": "Yahweh’s Storm Theophany and Rescue from Deep Waters",
+      "start_verse": 8,
+      "end_verse": 20
+    },
+    {
+      "id": "2SA-22-P3",
+      "title": "Covenant Integrity and Yahweh’s Just Recompense",
+      "start_verse": 21,
+      "end_verse": 31
+    },
+    {
+      "id": "2SA-22-P4",
+      "title": "The Incomparable God Who Equips His Warrior for Victory",
+      "start_verse": 32,
+      "end_verse": 46
+    },
+    {
+      "id": "2SA-22-P5",
+      "title": "Final Doxology to the Living Rock and Covenant Promise to David’s House",
+      "start_verse": 47,
+      "end_verse": 51
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2SA-22-P1",
+      "is_poetry": false,
+      "analytical": "And David spoke to YHWH the words of this song on [the] day YHWH delivered him from [the] palm [grasp] of all his enemies and from [the] palm [grasp] of Saul,",
+      "literary": "Then David spoke to Yahweh the words of this song on the day Yahweh rescued him from the grasp of all his foes and from the grasp of Saul.",
+      "dynamic": "David sang this song to Yahweh on the day Yahweh rescued him from the power of all his enemies and from the grip of Saul.",
+      "exegetical_note": "WLC paragraph start (sole petuchah/setumah start in ch. 22) introducing David’s Song of Deliverance, a royal victory hymn transmitted in parallel recension as Psalm 18. TEXTUAL & POETIC SUMMARY: 51 verses (1 prose superscription at v. 1 + 50 poetic verses at vv. 2–51 totaling strictly 112 cola across all three tiers [4 lines on vv. 3, 7, 16; 3 lines on vv. 8, 9, 31, 44, 49, 51; 2 lines on all remaining 41 verses; zero monocola]), 382 WLC tokens, 18× H3068 (יְהוָה at vv. 1 [2×], 2, 4, 7, 14, 16, 19, 21, 22, 25, 29 [2×], 31, 32, 42, 47, 50: YHWH in OAV, Yahweh in OLV/ODV), 0× H3069, 6× H430 (אֱלֹהִים at vv. 3, 7, 22, 30, 32, 47), 4× H410 (אֵל at vv. 31, 32, 33, 48), 1× H5945 (עֶלְיוֹן at v. 14), 1× H7585 (שְׁאוֹל ‘Sheol’ at v. 6), 6 Masoretic Ketiv/Qere pairs (vv. 8, 15, 23, 33, 34, 51), and 51/51 Swete LXX (Codex Vaticanus [B], kaige βγ section) aligned. STRICT DSS BOUNDS: 4QSamᵃ (4Q51, DJD XVII) is the sole Qumran scroll extant in ch. 22, preserved strictly at 22:17, 19, 21, 24, 26–28, 30–31, and 33–51 ONLY (22:1–16 and 22:18, 20, 22–23, 25, 29, 32 are completely lacunose). Strictly overrides automated OSHB gloss traps on הִצִּיל (H5337 ‘delivered/rescued,’ NOT ‘strip; plunder’) and שָׁאוּל (H7586 ‘Saul,’ NOT ‘asked’). Notice construct בְּיוֹם governing finite Hiphil qatal הִצִּיל (‘on the day Yahweh delivered him’) and the doubled concrete noun כַּף (‘palm/grasp,’ H3709), whereas parallel Ps 18:1 prepends liturgical title לַמְנַצֵּחַ לְעֶבֶד יְהוָה לְדָוִד אֲשֶׁר דִּבֶּר and varies the second phrase to וּמִיַּד שָׁאוּל (‘and from the hand of Saul’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2SA-22-P1",
+      "is_poetry": true,
+      "analytical": "And he said:\n“YHWH [is] my crag and my fortress and my deliverer for me,",
+      "literary": "He declared:\n“Yahweh is my crag, my stronghold, and my own deliverer,",
+      "dynamic": "He sang:\n“Yahweh is my towering crag, my stronghold, and the one who rescues me—",
+      "exegetical_note": "Opens the 50-verse poetic hymn (2 locked lines: prose frame וַיֹּאמַר on line 1, opening colon on line 2; 3rd of 18× H3068). OSHB HOMOGRAPH OVERRIDE: Token #4 וּמְצֻדָתִי derives from מְצוּדָה (H4686b, ‘stronghold/fortress,’ matching Swete LXX [B] ὀχύρωμά μου), NOT OSHB homograph מָצוֹד (H4686a, ‘net; prey’)! Pairs rugged cliff imagery סֶלַע (‘crag,’ H5553—recalling David’s wilderness hideouts such as Sela-hammahlekoth in 1 Sam 23:28 and kept distinct from צוּר ‘rock’ in v. 3) with Piel participle וּמְפַלְטִי־לִי (‘and my deliverer for myself,’ פָּלַט H6403 + dativus commodi לִי). PSALM 18 PARALLEL: Ps 18:2 inserts an opening confession absent from 2 Sam 22 (אֶרְחָמְךָ יְהוָה חִזְקִי ‘I love you, Yahweh, my strength’) and moves יְהוָה סַלְעִי וּמְצוּדָתִי וּמְפַלְטִי (without לִי) into Ps 18:3. Swete LXX (B) prefixes the heading ᾨδή (‘A Song’) and renders יְהוָה in the vocative (Κύριε)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2SA-22-P1",
+      "is_poetry": true,
+      "analytical": "God of my rock—I take-refuge in him—\nmy shield and [the] horn of my salvation,\nmy high-stronghold and my place-of-flight,\nmy savior: from violence you save me.",
+      "literary": "God, my rock in whom I shelter,\nmy shield and the horn of my salvation,\nmy lofty citadel and place of flight,\nmy savior—you rescue me from violence.",
+      "dynamic": "my God, the solid rock in whom I find shelter,\nmy shield and the triumphant power that saves me,\nmy high fortress and safe haven,\nmy rescuer—you free me from violence.",
+      "exegetical_note": "Double bicolon (4 locked cola) piling up eight royal-military epithets of divine protection (1st of 6× H430 אֱלֹהִים, overriding OSHB ‘rulers; judges; divine ones’). Opening construct אֱלֹהֵי צוּרִי (‘God of my rock’ = appositional ‘God, my rock,’ צוּר H6697; compare Ps 18:3 אֵלִי צוּרִי ‘my God, my rock’) links directly to Qal yiqtol אֶחֱסֶה־בּוֹ (חָסָה H2620, ‘take refuge in him,’ recurring in v. 31). SWETE LXX THEOLOGICAL ABSTRACTION: Swete LXX (B) characteristically avoids calling God a ‘rock,’ rendering צוּרִי as φύλαξ ἔσται μου (‘shall be my guardian’; compare vv. 32, 47 and Deut 32:4). Concrete metaphor קֶרֶן יִשְׁעִי (‘horn of my salvation,’ H7161 + H3468, evoking the unstoppable power of a wild ox’s horn, echoed in Luke 1:69) pairs with מָגִנִּי (‘my shield,’ H4043). PSALM 18 PARALLEL: Ps 18:3 ends after מִשְׂגַּבִּי (‘my high stronghold,’ H4869), whereas 2 Sam 22:3 uniquely adds וּמְנוּסִי מֹשִׁעִי מֵחָמָס תֹּשִׁעֵנִי, creating an emphatic Hiphil wordplay on יָשַׁע (H3467, ‘my savior … you save me’) alongside locked חָמָס (H2555, ‘violence’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2SA-22-P1",
+      "is_poetry": true,
+      "analytical": "[The one] to-be-praised I call-upon—YHWH—\nand from my enemies I am saved.",
+      "literary": "I call on Yahweh, the one to be praised,\nand from my foes I am delivered.",
+      "dynamic": "I cry out to Yahweh, who deserves all praise,\nand he delivers me from my enemies.",
+      "exegetical_note": "Programmatic summary bicolon (2 locked cola; 4th of 18× H3068) stating the song’s thesis before recounting the crisis (vv. 5–7) and deliverance (vv. 8–20). OSHB HOMOGRAPH OVERRIDE: Fronted Pual passive participle מְהֻלָּל belongs to הָלַל II (H1984b, ‘be praised / worthy of praise’; Swete LXX [B] αἰνετόν), NOT OSHB homograph הָלַל I (‘shine’)! Pairs Qal yiqtol אֶקְרָא (‘I call upon,’ H7121) with Niphal yiqtol אִוָּשֵׁעַ (יָשַׁע H3467, ‘I am saved/delivered’), expressing habitual and assured divine deliverance (virtually identical to Ps 18:4, which writes uncontracted וּמִן־אֹיְבַי)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2SA-22-P1",
+      "is_poetry": true,
+      "analytical": "For [the] breakers of death encompassed me,\n[the] torrents of worthlessness [destruction] terrified me;",
+      "literary": "For the surging breakers of death closed around me;\nthe flood-torrents of destruction struck me with dread.",
+      "dynamic": "The crashing waves of death engulfed me;\nraging torrents of destruction filled me with terror.",
+      "exegetical_note": "Opens the peril section (2 locked cola) with cosmic chaos-water imagery depicting mortal danger as drowning in subterranean floods. PSALM 18 PARALLEL: 2 Sam 22:5 opens with explanatory כִּי and preserves vivid מִשְׁבְּרֵי־מָוֶת (‘breakers/surging waves of death,’ מִשְׁבָּר H4867; compare Jonah 2:4 [Eng 2:3]; Ps 42:8), whereas Ps 18:5 omits כִּי and reads חֶבְלֵי־מָוֶת (‘cords of death,’ duplicating v. 6!). Swete LXX (B) etymologizes מִשְׁבְּרֵי from שָׁבַר (‘break’) as συντριμμοὶ θανάτου (‘shatterings of death’). Construct phrase נַחֲלֵי בְלִיַּעַל (נַחַל H5158 ‘flash-flood wadi torrent’ + locked בְּלִיַּעַל H1100 ‘worthlessness/ruin/destruction’; Swete LXX χείμαρροι ἀνομίας ‘torrents of lawlessness’) renders ‘flood-torrents of destruction’ (OLV) and ‘torrents of destruction’ (ODV), paired with Piel yiqtol יְבַעֲתֻנִי (בָּעַת H1204, ‘terrified/assailed me’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2SA-22-P1",
+      "is_poetry": true,
+      "analytical": "[The] cords of Sheol surrounded me;\n[the] snares of death confronted me.",
+      "literary": "The cords of Sheol coiled tight around me;\nthe traps of death cut across my path.",
+      "dynamic": "The ropes of Sheol entangled me,\nand the snares of death closed right across my path.",
+      "exegetical_note": "SHEOL (H7585): שְׁאוֹל (sole occurrence in 2 Samuel) renders strictly ‘Sheol’ across all three tiers—never ‘hell’ or ‘grave.’ Notice the tight poetic chiasm (subject–verb / verb–subject: חֶבְלֵי שְׁאוֹל סַבֻּנִי // קִדְּמֻנִי מֹקְשֵׁי־מָוֶת), shifting from v. 5’s drowning floods to a hunter’s cords and baited traps (מוֹקֵשׁ H4170). OSHB HOMOGRAPH OVERRIDE: Token #1 חֶבְלֵי derives from חֶבֶל I (H2256a, ‘cord/rope,’ parallel to ‘snares’), NOT automated OSHB homograph חֵבֶל (H2256b, ‘pain; pang; pains of travail’)! Interestingly, Swete LXX (B) follows the homograph reading with ὠδῖνες θανάτου (‘birth-pangs of death’—also substituting θανάτου for Sheol, echoed in Acts 2:24!) and translates מֹקְשֵׁי as σκληρότητες (‘harshnesses’). Virtually identical to Ps 18:6 (which writes uncontracted סְבָבוּנִי)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2SA-22-P1",
+      "is_poetry": true,
+      "analytical": "In my distress I called-upon YHWH,\nand to my God I called;\nand he heard from his temple my voice,\nand my cry-for-help [was] in his ears.",
+      "literary": "In my anguish I called aloud to Yahweh,\nand to my God I raised my call;\nout of his temple he heard my voice,\nand my cry for help entered his ears.",
+      "dynamic": "In my distress I cried out to Yahweh;\nI called urgently to my God.\nHe listened to my voice from his temple,\nand my desperate plea entered his ears.",
+      "exegetical_note": "Pivotal hinge of the hymn (4 locked cola; 5th of 18× H3068; 2nd of 6× H430 אֱלֹהִים), turning from death’s encirclement to Yahweh’s cosmic answer. OSHB HOMOGRAPH OVERRIDE: Opening בַּצַּר־לִי derives from צַר II (H6862, ‘straitness/distress,’ contrasting directly with מֶרְחָב ‘broad place’ in v. 20), NOT automated OSHB gloss ‘pebble; flint’! Locked הֵיכָלוֹ (H1964, ‘his temple/palace’; Swete LXX [B] ναοῦ αὐτοῦ) denotes Yahweh’s heavenly royal sanctuary (compare Ps 11:4; Isa 6:1) from which he descends in vv. 8–16. PSALM 18 PARALLEL: 2 Sam 22:7 repeats אֶקְרָא (‘I called’) in cola 1–2 and ends with crisp verbless וְשַׁוְעָתִי בְּאָזְנָיו (‘and my cry for help [was] in his ears’), whereas Ps 18:7 varies colon 2 to אֲשַׁוֵּעַ (‘I cried for help’) and expands colon 4 to וְשַׁוְעָתִי לְפָנָיו תָּבוֹא בְאָזְנָיו (‘came before him into his ears’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2SA-22-P2",
+      "is_poetry": true,
+      "analytical": "Then the earth convulsed and quaked;\n[the] foundations of the heavens trembled,\nand they shook-violently, for anger-burned in him.",
+      "literary": "Then the earth heaved and quaked;\nthe foundations of the heavens shuddered,\nheaving because his wrath blazed hot.",
+      "dynamic": "The earth lurched and shuddered;\nthe foundations of the heavens trembled,\nshaking violently because his anger flared.",
+      "exegetical_note": "Launches the dramatic Sinai-like storm theophany (vv. 8–16; 3 locked cola). MASORETIC KETIV/QERE (#1 of 6 in ch. 22): Opening verb displays Ketiv ותגעש (Qal 3fs וַתִּגְעַשׁ ‘and it [the earth] shook,’ matching Ps 18:8) vs. Qere וַיִּתְגָּעַשׁ (Hithpael 3ms ‘and it convulsed/rocked,’ using masculine default verb before feminine subject הָאָרֶץ, echoing Hithpael וַיִּתְגָּעֲשׁוּ in colon 3). Primary tiers strictly follow the Masoretic Qere. MAJOR PSALM 18 DIVERGENCE: 2 Sam 22:8 reads מוֹסְדוֹת הַשָּׁמַיִם (‘foundations of the heavens,’ confirmed directly by Swete LXX [B] τὰ θεμέλια τοῦ οὐρανοῦ), whereas Ps 18:8 reads וּמוֹסְדֵי הָרִים (‘and the foundations of the mountains’). Notice emphatic wordplay on גָּעַשׁ (H1607) framing the tricolon and impersonal idiom כִּי־חָרָה לוֹ (‘for it burned to him,’ i.e., his anger blazed; Swete LXX [B] expands to ὅτι ἐθυμώθη Κύριος αὐτοῖς ‘because the Lord grew angry with them’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2SA-22-P2",
+      "is_poetry": true,
+      "analytical": "Smoke went-up from his nostrils,\nand fire from his mouth devoured;\ncoals blazed-forth from him.",
+      "literary": "Smoke billowed upward from his nostrils,\nand devouring fire poured from his mouth;\nglowing coals blazed out from him.",
+      "dynamic": "Smoke rose from his nostrils,\nand a consuming fire leaped from his mouth;\nblazing coals burst out from him.",
+      "exegetical_note": "Volcanic-theophanic tricolon (3 locked cola, identical to Ps 18:9) echoing Sinai’s smoke and fire (Exod 19:18; Deut 4:11, 24). CRITICAL OSHB HOMOGRAPH OVERRIDE: Token #8 Qal qatal בָּעֲרוּ belongs to בָּעַר I (H1197a, ‘burn/blaze’; Swete LXX [B] ἐξεκαύθησαν), NOT automated OSHB homograph בָּעַר II (‘be brutish; be stupid; dull-hearted’)! Concrete anatomical noun בְּאַפּוֹ (אַף H639, ‘in/from his nostrils’—preposition בְּ carrying poetic ablative sense ‘from,’ parallel to מִפִּיו ‘from his mouth’) preserves vivid anthropomorphic imagery that Swete LXX (B) softens to ἐν τῇ ὀργῇ αὐτοῦ (‘in his wrath’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2SA-22-P2",
+      "is_poetry": true,
+      "analytical": "And he bowed [the] heavens and came-down,\nand thick-darkness [was] beneath his feet.",
+      "literary": "He bent the heavens low and descended,\nwith brooding storm-gloom beneath his feet.",
+      "dynamic": "He bent down the skies and descended,\nwith a thick, dark storm cloud beneath his feet.",
+      "exegetical_note": "Majestic bicolon (2 locked cola, verbatim with Ps 18:10) picturing the storm-sky sagging low like heavy tent-curtains under Yahweh’s royal descent (וַיֵּט, Qal wayyiqtol of נָטָה H5186 ‘stretch down/bow/incline,’ + וַיֵּרַד ‘and came down’). Noun עֲרָפֶל (H6205, ‘thick storm-cloud / heavy darkness’; Swete LXX [B] γνόφος) is the classic Sinai theophany term (Exod 20:21; Deut 4:11; 5:22; 1 Kgs 8:12), casting Yahweh’s intervention for David as a renewal of the Sinai covenant appearance."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2SA-22-P2",
+      "is_poetry": true,
+      "analytical": "And he rode upon a cherub and flew,\nand he appeared [was seen] upon [the] wings of [the] wind.",
+      "literary": "Mounted upon a cherub he took flight,\nand appeared above the wings of the wind.",
+      "dynamic": "He mounted a cherub and flew,\nappearing high above the wind’s wings.",
+      "exegetical_note": "FAMOUS GRAPHIC DIVERGENCE (ד/ר) WITH PSALM 18:11: Colon 2 of 2 Sam 22:11 reads Niphal wayyiqtol וַיֵּרָא (רָאָה H7200, ‘and he appeared / was seen,’ directly confirmed by Swete LXX [B] καὶ ὤφθη!), whereas Ps 18:11 reads וַיֵּדֶא (דָּאָה H1675, ‘and he soared/swooped swiftly,’ like an eagle in Deut 28:49—a classic ancient scribal dalet/resh interchange). Primary tiers faithfully translate 2 Sam 22:11 MT (‘appeared’). Singular כְּרוּב (locked H3742 ‘cherub’; Swete LXX pluralizes to χερουβείν) depicts a winged heavenly throne-bearer serving as Yahweh’s living storm-chariot (compare 1 Sam 4:4; 2 Sam 6:2; Ezek 1, 10). Strictly overrides automated OSHB gloss ‘forasmuch as’ on both occurrences of עַל (H5921)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2SA-22-P2",
+      "is_poetry": true,
+      "analytical": "And he set darkness all-around him [as] canopies,\na gathering of waters, dense-clouds of [the] skies.",
+      "literary": "He wrapped darkness round himself as pavilions—\na gathered mass of waters, thick clouds of the upper skies.",
+      "dynamic": "He surrounded himself with darkness as a canopy—\nheavy masses of rain-laden clouds across the sky.",
+      "exegetical_note": "OT HAPAX LEGOMENON & PSALM 18 PARALLEL: Colon 2 opens with חַשְׁרַת־מַיִם (חַשְׁרָה H2841, occurring ONLY here in the Hebrew Bible—meaning ‘mass, gathering, or sifting downpour of waters’!), whereas Ps 18:12 reads חֶשְׁכַת־מַיִם (‘darkness of waters,’ echoed by Swete LXX [B] σκότος ὑδάτων). In colon 1, 2 Sam 22:12 writes plural סֻכּוֹת (‘canopies/booths/pavilions,’ סֻכָּה H5521) without סִתְרוֹ (‘his hiding place’), whereas Ps 18:12 expands יָשֶׁת חֹשֶׁךְ סִתְרוֹ סְבִיבוֹתָיו סֻכָּתוֹ (with which Swete LXX [B] harmonizes: σκότος ἀποκρυφῆς αὐτοῦ … ἡ σκηνὴ αὐτοῦ). Locked חֹשֶׁךְ (H2822, ‘darkness’) pairs with storm-cloud synonyms עָבֵי (H5645) and שְׁחָקִים (H7834)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2SA-22-P2",
+      "is_poetry": true,
+      "analytical": "From [the] brightness before him,\ncoals of fire blazed-forth.",
+      "literary": "Out of the dazzling radiance before him,\ncoals of fire burst into flame.",
+      "dynamic": "Out of the brilliant light shining before him,\nfiery coals erupted into flame.",
+      "exegetical_note": "Compact lightning-flash bicolon (2 locked cola) piercing the dark cloud-canopy of v. 12 with sudden blinding radiance (מִנֹּגַהּ נֶגְדּוֹ, נֹגַהּ H5051 + נֶגֶד H5048, creating crisp Hebrew alliteration!). CRITICAL OSHB HOMOGRAPH OVERRIDE: Token #3 בָּעֲרוּ belongs to בָּעַר I (H1197a, ‘burned/blazed’; Swete LXX [B] ἐξεκαύθησαν), NOT automated OSHB homograph ‘be brutish; be stupid’! PSALM 18 PARALLEL: Ps 18:13 diverges markedly with עָבָיו עָבְרוּ בָּרָד וְגַחֲלֵי־אֵשׁ (‘his thick clouds passed through—hail and coals of fire’), whereas 2 Sam 22:13 (supported by Swete LXX [B]) preserves the shorter, taut bicolon echoing v. 9c."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2SA-22-P2",
+      "is_poetry": true,
+      "analytical": "YHWH thundered from [the] heavens,\nand [the] Most High gave-forth his voice.",
+      "literary": "Yahweh thundered out of the heavens;\nthe Most High made his voice resound.",
+      "dynamic": "Yahweh thundered from the heavens;\nthe Most High let his mighty voice roar.",
+      "exegetical_note": "Acoustic climax of the storm theophany (2 locked cola; 6th of 18× H3068; sole occurrence of divine title עֶלְיוֹן H5945 ‘Most High’ in 2 Samuel, rendered ὁ ὕψιστος in Swete LXX [B]). Hiphil yiqtol יַרְעֵם (רָעַם H7481, ‘thundered,’ echoing Hannah’s Song in 1 Sam 2:10 and Yahweh’s battle thunder at Mizpah in 1 Sam 7:10!) parallels classic storm idiom יִתֵּן קוֹלוֹ (‘gave forth his voice,’ i.e., thunder; compare Ps 29:3–9; Amos 1:2). PSALM 18 PARALLEL: 2 Sam 22:14 reads מִן־שָׁמַיִם (‘from the heavens,’ matching Swete LXX [B] ἐξ οὐρανοῦ) and stops after קוֹלוֹ, whereas Ps 18:14 reads בַּשָּׁמַיִם (‘in the heavens’) and appends a refrain בָּרָד וְגַחֲלֵי־אֵשׁ (‘hail and coals of fire’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2SA-22-P2",
+      "is_poetry": true,
+      "analytical": "And he sent-out arrows and scattered them,\nlightning, and he threw-[them]-into-rout.",
+      "literary": "He loosed arrows and scattered them wide;\nhe flashed lightning and struck with panic.",
+      "dynamic": "He shot arrows and scattered his foes;\nhe hurled bolts of lightning and threw them into panic.",
+      "exegetical_note": "MASORETIC KETIV/QERE (#2 of 6 in ch. 22): Final verb displays Ketiv ויהמם (3mp object suffix ‘and he routed/threw them into confusion,’ matching Ps 18:15 וַיְהֻמֵּם and Swete LXX [B] καὶ ἐξέστησεν αὐτούς) vs. Qere וַיָּהֹם (suffixless wayyiqtol of הָמַם H2000 ‘and he threw [them] into holy-war panic/rout,’ the signature verb of Yahweh’s terrorizing of Israel’s foes in Exod 14:24; Josh 10:10; 1 Sam 7:10!). Primary tiers follow the Masoretic Qere (with implied object clarified contextually from preceding וַיְפִיצֵם ‘scattered them’). PSALM 18 PARALLEL: 2 Sam 22:15 reads absolute חִצִּים (‘arrows’) and singular בָּרָק (‘lightning,’ matching Swete LXX [B] βέλη … ἀστραπήν), whereas Ps 18:15 reads חִצָּיו (‘his arrows’) and expands וּבְרָקִים רָב (‘and multiplied/shot lightning bolts’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2SA-22-P2",
+      "is_poetry": true,
+      "analytical": "Then [the] channels of [the] sea became-visible,\n[the] foundations of [the] world were laid-bare,\nat [the] rebuke of YHWH,\nfrom [the] breath of [the] wind of his nostrils.",
+      "literary": "Then the channels of the sea were exposed,\nand the foundations of the world laid bare,\nat the rebuke of Yahweh,\nby the surging breath of wind from his nostrils.",
+      "dynamic": "The ocean floor was laid bare,\nand the foundations of the world stood uncovered\nat the rebuke of Yahweh,\nby the fierce gust of breath from his nostrils.",
+      "exegetical_note": "Cosmic Red Sea-style climax of the theophany (4 locked cola; 7th of 18× H3068; note that 22:1–16 is completely lacunose in 4QSamᵃ [4Q51]). Directly echoes the Song of the Sea (Exod 15:8, 10: ‘at the blast of your nostrils the waters piled up’) using locked נְשָׁמָה (H5397 ‘breath’), locked רוּחַ (H7307 ‘wind/blast’), and אַפּוֹ (‘his nostrils,’ H639—which Swete LXX [B] again abstracts as θυμοῦ αὐτοῦ ‘his wrath’). Pairs אֲפִקֵי יָם (‘channels/streambeds of the sea,’ H650 + H3220) with מֹסְדוֹת תֵּבֵל (‘foundations of the habitable world,’ H4146 + H8398). PSALM 18 PARALLEL: 2 Sam 22:16 preserves concrete יָם (‘sea,’ confirmed by Swete LXX [B] θαλάσσης) and stays in 3rd-person narration (בְּגַעֲרַת יְהוָה … אַפּוֹ), whereas Ps 18:16 reads מַיִם (‘waters’) and shifts to 2nd-person direct address (מִגַּעֲרָתְךָ יְהוָה … אַפֶּךָ)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2SA-22-P2",
+      "is_poetry": true,
+      "analytical": "He reached-down from on-high, he took-hold-of me;\nhe drew me out of many waters.",
+      "literary": "He reached down from the heights and grasped me;\nhe drew me up out of mighty waters.",
+      "dynamic": "He reached down from heaven above and seized me;\nhe pulled me out of deep, surging waters.",
+      "exegetical_note": "FIRST EXTANT VERSE OF 4QSamᵃ (4Q51, DJD XVII) IN CHAPTER 22 (strictly extant at 22:17, 19, 21, 24, 26–28, 30–31, 33–51; identical in wording to Ps 18:17). EXTRAORDINARY MOSES-EXODUS ALLUSION: Hiphil yiqtol יַמְשֵׁנִי (מָשָׁה H4871, ‘he drew me out’; Swete LXX [B] εἵλκυσέν με) occurs ONLY THREE TIMES in the entire Old Testament—at Exod 2:10 (where Pharaoh’s daughter explains the name מֹשֶׁה ‘Moses’ because ‘out of the water I drew him,’ מְשִׁיתִהוּ), here, and in parallel Ps 18:17! David portrays his rescue from chaos-floods (מַיִם רַבִּים, overriding OSHB gloss ‘chief’ on רַב H7227!) as a new Exodus deliverance answering the deadly breakers of v. 5."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2SA-22-P2",
+      "is_poetry": true,
+      "analytical": "He delivered me from my strong enemy,\nfrom those-hating me, for they were stronger than I.",
+      "literary": "He rescued me from my fierce foe,\nfrom those who hated me, for they were too strong for me.",
+      "dynamic": "He rescued me from my powerful enemy\nand from those who hated me, because they were far too strong for me.",
+      "exegetical_note": "Translates the cosmic storm metaphor of vv. 8–17 into historical military deliverance (2 locked cola; 4QSamᵃ [4Q51] is lacunose at 22:18). Strictly overrides automated OSHB gloss ‘strip; plunder’ on Hiphil יַצִּילֵנִי (נָצַל H5337, ‘delivered/rescued me,’ echoing v. 1). Singular collective מֵאֹיְבִי עָז (‘from my strong/fierce enemy,’ hinting at Saul or any chief adversary; Swete LXX [B] pluralizes to ἐξ ἐχθρῶν μου ἰσχύος) parallels plural מִשֹּׂנְאַי (‘from those who hated me,’ Qal ptc. of שָׂנֵא H8130) and comparative מִן clause כִּי אָמְצוּ מִמֶּנִּי (‘for they were too mighty for me’). Virtually identical to Ps 18:18 (which prefixes conjunction וּ to מִשֹּׂנְאַי)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2SA-22-P2",
+      "is_poetry": true,
+      "analytical": "They confronted me on [the] day of my calamity,\nbut YHWH became a support to me.",
+      "literary": "They came upon me on my day of ruin,\nbut Yahweh proved my sure support.",
+      "dynamic": "They struck when disaster hit me,\nbut Yahweh stood firm as my support.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Eighth of 18× H3068 (יְהוָה). Piel yiqtol יְקַדְּמֻנִי (קָדַם H6923, ‘confronted/ambushed me’) deliberately echoes death’s snares in v. 6 (קִדְּמֻנִי), showing that the hostile armies of v. 18 were the historical face of Sheol’s assault! Concrete noun מִשְׁעָן (H4937, ‘support/staff/stay’; Swete LXX [B] ἐπιστήριγμά μου; parallel Ps 18:19 prefixes לְ as לְמִשְׁעָן) contrasts with אֵידִי (‘my calamity/ruin,’ H343; Swete LXX [B] reads plural ἡμέραι θλίψεώς μου ‘days of my affliction’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2SA-22-P2",
+      "is_poetry": true,
+      "analytical": "And he brought me out to the broad-place;\nhe rescued me, because he delighted in me.",
+      "literary": "He led me out into an open expanse;\nhe delivered me, for he took delight in me.",
+      "dynamic": "He brought me out into open safety;\nhe set me free because he took delight in me.",
+      "exegetical_note": "Closes the theophany-and-rescue movement (2 locked cola; 4QSamᵃ [4Q51] is lacunose at 22:20) with a purposeful spatial reversal of v. 7: from בַּצַּר־לִי (‘in my narrow straits’) to לַמֶּרְחָב (‘into the broad/open place,’ מֶרְחָב H4800; Swete LXX [B] εἰς πλατυσμόν). Notice 2 Sam 22:20 writes separate object marker אֹתִי after וַיֹּצֵא לַמֶּרְחָב, whereas Ps 18:20 attaches the suffix directly to the verb (וַיּוֹצִיאֵנִי לַמֶּרְחָב). Piel יְחַלְּצֵנִי (חָלַץ H2502, ‘rescued/pulled free’) is grounded in Yahweh’s free covenant pleasure כִּי־חָפֵץ בִּי (חָפֵץ H2654, ‘because he delighted in me’; Swete LXX [B] εὐδόκησεν ἐν ἐμοί, compare 2 Sam 15:26)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2SA-22-P3",
+      "is_poetry": true,
+      "analytical": "YHWH rewarded me according-to my righteousness;\naccording-to [the] cleanness of my hands he repaid me.",
+      "literary": "Yahweh rewarded me in measure with my righteousness;\nby the cleanness of my hands he repaid me.",
+      "dynamic": "Yahweh rewarded me for my righteousness;\nbecause my hands were clean, he repaid me.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Ninth of 18× H3068 (יְהוָה). Opens the covenant-integrity stanza (vv. 21–25, framed by a tight inclusio with v. 25) in chiastic parallelism (verb–subject–prepositional phrase // prepositional phrase–verb). Rather than claiming absolute sinlessness (contrast 2 Sam 12:13; Ps 51), David asserts covenant loyalty and innocent hands in his conflict against Saul and his enemies (compare 1 Sam 24:11–17; 26:18–23; locked צְדָקָה H6666 ‘righteousness’). PSALM 18 PARALLEL: 2 Sam 22:21 uses feminine צִדְקָתִי (‘my righteousness,’ as in v. 25), whereas Ps 18:21 uses masculine צִדְקִי."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2SA-22-P3",
+      "is_poetry": true,
+      "analytical": "For I have kept [the] ways of YHWH,\nand I have not acted-wickedly [departing] from my God.",
+      "literary": "For I have guarded the ways of Yahweh,\nand have not wickedly turned away from my God.",
+      "dynamic": "For I have stayed faithful to Yahweh’s ways\nand have not turned wickedly away from my God.",
+      "exegetical_note": "Tenth of 18× H3068 (יְהוָה) and 3rd of 6× H430 (אֱלֹהִים, overriding OSHB ‘rulers; judges; divine ones’; 4QSamᵃ [4Q51] is lacunose at 22:22). Identical in wording to Ps 18:22. Pairs locked שָׁמַרְתִּי (שָׁמַר H8104, ‘I have kept/guarded’) with the pregnant Hebrew construction וְלֹא רָשַׁעְתִּי מֵאֱלֹהָי (רָשַׁע H7561 + מִן, literally ‘I did not act wickedly [so as to depart] from my God,’ rendered faithfully by Swete LXX [B] καὶ οὐκ ἠσέβησα ἀπὸ τοῦ θεοῦ μου), defining covenant fidelity primarily as refusal to apostatize to rival deities."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2SA-22-P3",
+      "is_poetry": true,
+      "analytical": "For all his judgments [were] before me,\nand [as for] his statutes, I did not turn-aside from them.",
+      "literary": "For all his judgments stood before me,\nand from his statutes I did not turn aside.",
+      "dynamic": "All his judgments were constantly before my eyes,\nand I never turned away from his statutes.",
+      "exegetical_note": "MASORETIC KETIV/QERE (#3 of 6 in ch. 22; 4QSamᵃ [4Q51] is lacunose at 22:23): Token #3 displays Ketiv משפטו (singular ‘his judgment/ordinance’) vs. Qere מִשְׁפָּטָיו (plural ‘his judgments/ordinances,’ locked H4941, confirmed by כָל ‘all,’ Ps 18:23, and Swete LXX [B] πάντα τὰ κρίματα αὐτοῦ). Primary tiers strictly follow the Masoretic Qere. PSALM 18 PARALLEL: In colon 2, 2 Sam 22:23 reads Qal לֹא־אָסוּר מִמֶּנָּה (סוּר H5493, ‘I did not turn aside from them,’ using collective 3fs suffix referring to locked plural חֻקֹּתָיו H2708 ‘his statutes’; confirmed by Swete LXX [B] οὐκ ἀπέστην ἀπ᾽ αὐτῶν), whereas Ps 18:23 reads Hiphil לֹא־אָסִיר מֶנִּי (‘I did not put away from myself’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "2SA-22-P3",
+      "is_poetry": true,
+      "analytical": "And I was blameless toward him,\nand I kept-myself-guarded from my iniquity.",
+      "literary": "I remained blameless toward him,\nand guarded myself from my iniquity.",
+      "dynamic": "I stayed blameless before him\nand kept myself on guard against my own wrongdoing.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Features locked תָּמִים (H8549, ‘blameless / wholehearted,’ echoing Gen 17:1; Deut 18:13; Swete LXX [B] ἄμωμος) and reflexive Hithpael wayyiqtol with paragogic he וָאֶשְׁתַּמְּרָה (שָׁמַר H8104, ‘I guarded myself’—showing metathesis of שׁ and ת in the Hithpael stem!) paired with מֵעֲוֺנִי (‘from my iniquity/guilt,’ H5771). PSALM 18 PARALLEL: 2 Sam 22:24 reads לוֹ (‘toward him,’ matching Swete LXX [B] αὐτῷ, which translates the verbs as futures ἔσομαι … προφυλάξομαι!) and full וָאֶהְיֶה … וָאֶשְׁתַּמְּרָה, whereas Ps 18:24 reads עִמּוֹ (‘with him’) and apocopated וָאֱהִי … וָאֶשְׁתַּמֵּר."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "2SA-22-P3",
+      "is_poetry": true,
+      "analytical": "So YHWH repaid to me according-to my righteousness,\naccording-to my cleanness in-front-of his eyes.",
+      "literary": "Therefore Yahweh recompensed me in measure with my righteousness,\nby my cleanness before his eyes.",
+      "dynamic": "So Yahweh repaid me in keeping with my righteousness,\nfor my purity before his eyes.",
+      "exegetical_note": "Eleventh of 18× H3068 (יְהוָה; 4QSamᵃ [4Q51] is lacunose at 22:25). Seals the inclusio opened in v. 21 using Hiphil wayyiqtol וַיָּשֶׁב (שׁוּב H7725, ‘repaid/restored’) and locked צְדָקָה (H6666, ‘righteousness’). Strictly overrides automated OSHB homograph gloss ‘spring; partridge-spring’ on עֵינָיו (H5869, ‘his eyes’). PSALM 18 PARALLEL: 2 Sam 22:25 writes concise כְּבֹרִי (‘according to my cleanness,’ בֹּר H1252), whereas Ps 18:25 and Swete LXX (B) (τὴν καθαριότητα τῶν χειρῶν μου, harmonizing with v. 21) read כְּבֹר יָדַי (‘according to the cleanness of my hands’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "2SA-22-P3",
+      "is_poetry": true,
+      "analytical": "With [the] loyal-one you show-yourself-loyal;\nwith [the] blameless mighty-man you show-yourself-blameless;",
+      "literary": "Toward the steadfast you act in steadfast loyalty;\ntoward the blameless warrior you deal blamelessly.",
+      "dynamic": "When people keep covenant loyalty, you respond with loyalty;\nwhen a warrior walks blamelessly, you treat him blamelessly.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Launches a brilliant moral-reciprocity quatrain (vv. 26–27) turning into direct 2ms address to Yahweh through four matching Hithpael/reflexive puns! CRITICAL OSHB HOMOGRAPH OVERRIDE: Token #3 תִּתְחַסָּד derives from חָסַד I (H2616a, ‘show oneself loyal/kind,’ cognate to locked חֶסֶד H2617 and paired with חָסִיד H2623; Swete LXX [B] μετὰ ὁσίου ὁσιωθήσῃ), NOT automated OSHB homograph חָסַד II (H2616b, ‘be reproached; ashamed’)! PSALM 18 PARALLEL: 2 Sam 22:26 reads locked גִּבּוֹר (H1368, ‘mighty man / warrior’) with locked תָּמִים (‘blameless’) + Hithpael תִּתַּמָּם (תָּמַם H8552), whereas Ps 18:26 reads rarer poetic גְּבַר (‘man,’ matching Swete LXX [B] ἀνδρός)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "2SA-22-P3",
+      "is_poetry": true,
+      "analytical": "with [the] purified-one you show-yourself-pure,\nand with [the] crooked-one you show-yourself-shrewd [twisted].",
+      "literary": "Toward the pure you reveal yourself pure,\nbut toward the crooked you prove yourself astute.",
+      "dynamic": "When someone is pure, you meet him with purity;\nbut with the devious, you outsmart every twisted scheme.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Completes the reciprocal wordplay of v. 26 with two compressed verbal forms unique to 2 Sam 22:27: (1) תִּתָּבָר (from בָּרַר H1305 ‘be pure,’ Hithpael with assimilated tav—tagged Niphal in OSHB—matching Niphal participle נָבָר; contrast Ps 18:27 full Hithpael תִּתְבָּרָר, and note Swete LXX [B] renders the secondary sense ‘chosen/elect’ ἐκλεκτός); (2) תִּתַּפָּל (contracted/metathesized Hithpael of פָּתַל H6617 ‘twist/wrestle/show oneself shrewd,’ answering עִקֵּשׁ H6141 ‘crooked/perverted’; contrast Ps 18:27 regular Hithpael תִּתְפַּתָּל and Swete LXX [B] στρεβλωθήσῃ). The stark irony affirms not moral crookedness in God, but that God outmaneuvers and turns perverse schemes back upon the schemer."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "2SA-22-P3",
+      "is_poetry": true,
+      "analytical": "And a humble [afflicted] people you save,\nand your eyes [are] upon [the] haughty—you bring-[them]-low.",
+      "literary": "You deliver a humble people,\nbut your eyes rest on the haughty, laying them low.",
+      "dynamic": "You rescue humble, afflicted people,\nwhile your eyes watch the arrogant and bring them down.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Echoes the great reversal theme of Hannah’s Song (1 Sam 2:7–8). Strictly overrides THREE automated OSHB gloss traps: עַם (H5971 ‘people,’ NOT ‘kinsman’), וְעֵינֶיךָ (H5869 ‘your eyes,’ NOT ‘spring’), and עַל (H5921 ‘upon,’ NOT ‘forasmuch as’). PSALM 18 PARALLEL: 2 Sam 22:28 reads וְעֵינֶיךָ עַל־רָמִים תַּשְׁפִּיל (‘and your eyes [are] upon the lofty/haughty—you humble [them]’; Swete LXX [B] ὀφθαλμοὺς ἐπὶ μετεώρων ταπεινώσεις), whereas Ps 18:28 opens with כִּי־אַתָּה and simplifies colon 2 to וְעֵינַיִם רָמוֹת תַּשְׁפִּיל (‘and haughty eyes you bring low’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "2SA-22-P3",
+      "is_poetry": true,
+      "analytical": "For you [are] my lamp, O YHWH,\nand YHWH causes my darkness to shine.",
+      "literary": "For you yourself are my lamp, O Yahweh,\nand Yahweh illuminates my darkness.",
+      "dynamic": "Indeed, you are my lamp, Yahweh;\nYahweh turns my darkness into radiant light.",
+      "exegetical_note": "Twelfth and 13th of 18× H3068 (יְהוָה appears twice in this verse; 4QSamᵃ [4Q51] is lacunose at 22:29). PSALM 18 PARALLEL: 2 Sam 22:29 delivers a bold direct metaphor כִּי־אַתָּה נֵירִי יְהוָה (‘For you [are] my lamp, O Yahweh,’ using plene spelling נֵירִי H5216 and repeating וַיהוָה in colon 2; confirmed by Swete LXX [B] ὅτι σὺ ὁ λύχνος μου, Κύριε, καὶ Κύριος), whereas Ps 18:29 softens the identification into כִּי־אַתָּה תָּאִיר נֵרִי יְהוָה אֱלֹהַי (‘For you light my lamp; Yahweh my God...’). Notice the rich Davidic resonance of ‘lamp’ (compare 2 Sam 21:17, where David himself was called ‘the lamp of Israel’!) paired with Hiphil יַגִּיהַּ (נָגַהּ H5050, ‘make shine/brighten’) and locked חָשְׁכִּי (H2822, ‘my darkness’)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "2SA-22-P3",
+      "is_poetry": true,
+      "analytical": "For by you I can run-against a troop;\nby my God I can leap-over a wall.",
+      "literary": "With you I can charge a hostile band;\nwith my God I can leap a wall.",
+      "dynamic": "With your help I can charge straight through an enemy troop;\nwith my God I can scale any wall.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Fourth of 6× H430 (אֱלֹהִים, overriding OSHB ‘rulers; judges; divine ones’). Archaic full spelling בְכָה (‘by/with you,’ vs. Ps 18:30 בְךָ) introduces energetic military yiqtol verbs אָרוּץ (רוּץ H7323, ‘run/charge against,’ though some derive it from רָצַץ ‘crush/smash’) with גְּדוּד (‘raiding band/troop,’ H1416) and Piel אֲדַלֶּג (‘leap over,’ דָּלַג H1801) with poetic שׁוּר (‘wall,’ H7791, recalling the capture of Jerusalem or fortified strongholds). Swete LXX (B) translates גְּדוּד as μονόζωνος (‘girded/lightly armed’)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "2SA-22-P3",
+      "is_poetry": true,
+      "analytical": "This God—blameless [is] his way;\n[the] utterance of YHWH [is] refined;\na shield [is] he to all the-ones-taking-refuge in him.",
+      "literary": "This God—his way is blameless;\nthe utterance of Yahweh is fire-refined;\nhe stands as a shield for all who shelter in him.",
+      "dynamic": "God’s way is completely blameless;\nthe word of Yahweh has been tested and refined in fire.\nHe is a shield for everyone who seeks shelter in him.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Climactic confessional tricolon (3 locked cola, identical to Ps 18:31 and echoed verbatim in Prov 30:5; 14th of 18× H3068; 1st of 4× H410 articular הָאֵל ‘This God,’ overriding OSHB ‘god; men of might’). Pairs locked תָּמִים (H8549, ‘blameless’) with poetic אִמְרַת יְהוָה צְרוּפָה (‘the utterance of Yahweh is refined’): note carefully that Qal passive participle צְרוּפָה derives from צָרַף (H6884, ‘smelt/refine metal in fire,’ NOT H6879 צָרַע ‘skin disease’!), portraying Yahweh’s promise as pure gold proved in the crucible (Swete LXX [B] renders with a doublet κραταιόν, πεπυρωμένον ‘mighty, fire-tested’). Colon 3 reprises the shield-and-refuge motif of v. 3 (מָגֵן … הַחֹסִים בּוֹ), extending David’s personal testimony to every faithful worshiper."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "2SA-22-P4",
+      "is_poetry": true,
+      "analytical": "For who [is] God apart-from YHWH?\nAnd who [is] a rock apart-from our God?",
+      "literary": "For who is God apart from Yahweh?\nAnd who is a rock apart from our God?",
+      "dynamic": "Who indeed is God except Yahweh?\nAnd who is a solid rock apart from our God?",
+      "exegetical_note": "Fifteenth of 18× H3068 (יְהוָה), 2nd of 4× H410 (אֵל), and 5th of 6× H430 (אֱלֹהֵינוּ ‘our God’—expanding suddenly from David’s personal ‘my God’ to communal Israelite confession; 4QSamᵃ [4Q51] is lacunose at 22:32). Echoes Hannah’s incomparable-Rock confession in 1 Sam 2:2 and Deut 32:31, 39! SWETE LXX THEOLOGICAL ABSTRACTION: Swete LXX (B) again avoids calling God a ‘rock,’ translating צוּר (H6697) as κτίστης (‘creator’) and אֵל as ἰσχυρός (‘mighty one’). PSALM 18 PARALLEL: 2 Sam 22:32 uses אֵל and repeats מִבַּלְעֲדֵי (‘apart from/besides,’ H1107), whereas Ps 18:32 reads אֱלוֹהַּ and varies colon 2 to זוּלָתִי."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "2SA-22-P4",
+      "is_poetry": true,
+      "analytical": "This God [is] my stronghold of strength,\nand he clears [sets-free] my way [as] blameless.",
+      "literary": "God is my mighty stronghold,\nand he clears my path to be blameless.",
+      "dynamic": "God is my mighty fortress,\nand he opens up a clear, blameless path before me.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Third of 4× H410 (articular הָאֵל). MASORETIC KETIV/QERE (#4 of 6 in ch. 22): Final word displays Ketiv דרכו (3ms ‘his way,’ echoing v. 31) vs. Qere דַּרְכִּי (1cs ‘my way,’ confirmed by Ps 18:33 and Swete LXX [B] τὴν ὁδόν μου). Primary tiers strictly follow the Masoretic Qere. PSALM 18 PARALLEL: 2 Sam 22:33 reads nominal מָעוּזִּי חָיִל (‘my stronghold of strength,’ מָעוֹז H4581 + locked חַיִל H2428) and Hiphil wayyiqtol וַיַּתֵּר (נָתַר H5425, ‘sets free/looses/clears’; Swete LXX [B] ἐξετίναξεν ‘shook out/cleared,’ while rendering colon 1 ὁ κραταιῶν με δυνάμει ‘who strengthens me with power’), whereas Ps 18:33 reads הַמְאַזְּרֵנִי חָיִל (‘who girds me with strength’) and וַיִּתֵּן (‘and makes’)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "2SA-22-P4",
+      "is_poetry": true,
+      "analytical": "He makes my feet like the does,\nand upon my heights he sets me to stand.",
+      "literary": "He fashions my feet like those of wild does,\nand plants me firmly upon my heights.",
+      "dynamic": "He makes my feet as nimble as a deer’s,\nand sets me standing steady upon my mountain heights.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). MASORETIC KETIV/QERE (#5 of 6 in ch. 22): Token #2 displays Ketiv רגליו (3ms ‘his feet,’ parallel to Ketiv דרכו in v. 33) vs. Qere רַגְלַי (1cs ‘my feet,’ matching Ps 18:34 and Swete LXX [B] τοὺς πόδας μου). Primary tiers strictly follow the Masoretic Qere. POETIC בָּמָה (H1116): Construct plural בָּמוֹתַי here carries its elevated poetic topographical sense ‘my heights / mountain ridges’ (matching 2 Sam 1:19, 25; Deut 32:13; Hab 3:19; Swete LXX [B] ἐπὶ τὰ ὕψη), NOT cultic ‘high places.’ Strictly overrides OSHB gloss ‘forasmuch as’ on וְעַל (H5921). Piel participle מְשַׁוֶּה (שָׁוָה H7737, ‘making equal/like’) celebrates the sure-footed agility of mountain does (אַיָּלוֹת H355) navigating rocky crags in warfare."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "2SA-22-P4",
+      "is_poetry": true,
+      "analytical": "He trains my hands for the battle,\nso-that my arms bend a bow of bronze.",
+      "literary": "He trains my hands for warfare,\nand fits my arms to draw a bow of bronze.",
+      "dynamic": "He teaches my hands how to fight,\ngiving my arms strength to draw a bronze bow.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Piel participle מְלַמֵּד (לָמַד H3925, ‘teaching/training’) depicts Yahweh personally instructing his anointed warrior. Verb וְנִחַת (Piel of נָחַת H5181, ‘press down / bend [a bow]’—3ms form in 2 Sam 22:35 vs. 3fs וְנִחֲתָה agreeing with feminine זְרוֹעֹתָי ‘my arms’ in Ps 18:35; contrast Swete LXX [B] κατάξας ‘breaking/shattering,’ reading root חָתַת!) pictures drawing a heavy bronze-plated composite war-bow (קֶשֶׁת־נְחוּשָׁה, H7198 + H5154, compare Job 20:24)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "2SA-22-P4",
+      "is_poetry": true,
+      "analytical": "And you gave to me [the] shield of your salvation,\nand your condescension [gentleness] made me great.",
+      "literary": "You have bestowed on me the shield of your salvation,\nand your gracious stooping has made me great.",
+      "dynamic": "You gave me your saving shield,\nand your gentle care has lifted me to greatness.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). PSALM 18 PARALLEL & LEXICAL CRUX: 2 Sam 22:36 is a tight bicolon, whereas Ps 18:36 inserts a middle colon וִימִינְךָ תִסְעָדֵנִי (‘and your right hand upholds me’). Token #5 וַעֲנֹתְךָ (tagged Qal infinitive construct of עָנָה H6031 in OSHB, overriding automated gloss ‘be occupied; busied with’) corresponds to Ps 18:36 noun וְעַנְוַתְךָ (‘your humility / condescension / gentleness,’ H6037), marveling that the sovereign Creator stoops down to lift David to greatness (Hiphil תַּרְבֵּנִי, רָבָה H7235)! Alternatively, Swete LXX (B) links וַעֲנֹתְךָ to עָנָה I (‘answer’) and renders καὶ ἡ ὑπακοή σου ἐπλήθυνέν με (‘and your attentive answering multiplied me’)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "2SA-22-P4",
+      "is_poetry": true,
+      "analytical": "You widened my stride beneath me,\nand my ankles did not slip.",
+      "literary": "You broadened the ground beneath my stride,\nand my ankles never gave way.",
+      "dynamic": "You cleared a wide space for every step I took,\nso that my ankles never slipped.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Pairs Hiphil תַּרְחִיב (רָחַב H7337, ‘widen/make broad,’ echoing מֶרְחָב in v. 20) with rare anatomical dual קַרְסֻלָּי (‘my ankles,’ קַרְסֹל H7166—attested ONLY here and parallel Ps 18:37; Swete LXX [B] τὰ σκέλη μου ‘my legs’) and Qal qatal מָעֲדוּ (מָעַד H4571, ‘slipped/wobbled’). Notice the distinctive poetic/archaic preposition form תַּחְתֵּנִי (‘beneath me,’ also in vv. 40, 48), where Ps 18:37 writes standard תַחְתָּי."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "2SA-22-P4",
+      "is_poetry": true,
+      "analytical": "I pursued my enemies and destroyed them,\nand I did not turn-back until consuming them.",
+      "literary": "I pursued my foes and destroyed them all,\nnever turning back until they were consumed.",
+      "dynamic": "I hunted down my enemies and destroyed them,\nnever turning back until they were utterly defeated.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Launches David’s battlefield triumph (vv. 38–43) with emphatic cohortative-form Qal אֶרְדְּפָה (‘I pursued,’ רָדַף H7291) and Piel infinitive construct עַד־כַּלּוֹתָם (כָּלָה H3615, ‘until finishing/consuming them’). PSALM 18 PARALLEL: 2 Sam 22:38 reads Hiphil וָאַשְׁמִידֵם (שָׁמַד H8045, ‘and I destroyed/exterminated them,’ matching Swete LXX [B] καὶ ἀφανιῶ αὐτούς), whereas Ps 18:38 reads וְאַשִּׂיגֵם (נָשַׂג ‘and I overtook them’)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "2SA-22-P4",
+      "is_poetry": true,
+      "analytical": "And I consumed them and shattered them, and they did not rise,\nand they fell beneath my feet.",
+      "literary": "I consumed them and struck them down, never to rise again;\nthey sank down beneath my feet.",
+      "dynamic": "I finished them off and crushed them, and they never got back up;\nthey collapsed beneath my feet.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). DOUBLE OSHB DATA OVERRIDES: (1) Opening verb וָאֲכַלֵּם is Piel wayyiqtol 1cs + 3mp suffix of כָּלָה (H3615, ‘I finished off / consumed them,’ directly echoing כַּלּוֹתָם at the end of v. 38!), mistakenly lemmatized under אָכַל (H398, ‘eat’) in OSHB; (2) token #4 יְקוּמוּן (Qal yiqtol 3mp of קוּם H6965 with archaic paragogic nun, ‘they rise’) prints the notorious automated OSHB gloss trap ‘Leb Qamay’! PSALM 18 PARALLEL: Both Ps 18:39 and Swete LXX (B) omit וָאֲכַלֵּם, and Ps 18:39 expands וְלֹא־יֻכְלוּ קוּם (‘and they could not rise’)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "2SA-22-P4",
+      "is_poetry": true,
+      "analytical": "And you girded me [with] strength for the battle;\nyou made those-rising-against-me bow-down beneath me.",
+      "literary": "You strapped strength about me for the fight;\nyou forced my assailants to kneel beneath me.",
+      "dynamic": "You armed me with strength for battle\nand forced my attackers to bow down under me.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Immediately credits Yahweh for the triumph of vv. 38–39! Features syncopated Piel wayyiqtol וַתַּזְרֵנִי (אָזַר H247, ‘you girded me,’ eliding initial aleph—contrast Ps 18:40 full וַתְּאַזְּרֵנִי), locked חַיִל (H2428, ‘strength/valor’), Hiphil תַּכְרִיעַ (כָּרַע H3766, ‘made bow down/kneel’), and poetic תַּחְתֵּנִי (vs. Ps 18:40 תַּחְתָּי). Strictly overrides automated OSHB gloss trap ‘Leb Qamay’ on participle קָמַי (קוּם H6965, ‘those rising against me’)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "2SA-22-P4",
+      "is_poetry": true,
+      "analytical": "And [as for] my enemies, you gave to me [their] back-of-the-neck;\n[as for] those-hating me, I silenced them [cut them off].",
+      "literary": "You made my foes show me their backs in flight;\nthose who hated me I cut off completely.",
+      "dynamic": "You made my enemies turn their backs and flee,\nand I put an end to those who hated me.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). MORPHOLOGICAL RARITY: Token #2 תַּתָּה is a rare aphaeretic Qal qatal 2ms of נָתַן (H5414, dropping initial nun—contrast Ps 18:41 standard נָתַתָּה!) in the classic Israelite military idiom נָתַן עֹרֶף (‘give [the] back of the neck’ = turn in headlong rout, echoing Exod 23:27; Josh 7:8, 12; Swete LXX [B] ἔδωκάς μοι νῶτον). Colon 2 pairs Piel participle מְשַׂנְאַי (‘those hating me’) with Hiphil wayyiqtol וָאַצְמִיתֵם (צָמַת H6789, ‘I silenced / exterminated them’; Swete LXX [B] shifts to 2nd-person ἐθανάτωσας αὐτούς ‘you put them to death’)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "2SA-22-P4",
+      "is_poetry": true,
+      "analytical": "They looked-[for-help], but there-was no savior—\nto YHWH, but he did not answer them.",
+      "literary": "They looked around, yet there was none to save—\neven to Yahweh, yet he gave them no answer.",
+      "dynamic": "They looked desperately for help, but no one came to rescue them;\nthey turned even to Yahweh, but he did not answer.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Sixteenth of 18× H3068 (יְהוָה). CRITICAL OSHB HOMOGRAPH OVERRIDE: Final verb עָנָם belongs to עָנָה I (H6030a, ‘he answered them’; Swete LXX [B] οὐχ ὑπήκουσεν αὐτῶν), NOT automated OSHB gloss ‘dwell’! PSALM 18 PARALLEL: 2 Sam 22:42 opens with Qal יִשְׁעוּ (שָׁעָה H8159, ‘they looked/gazed around [for help]’) and uses אֶל־יְהוָה (‘to Yahweh’), whereas Ps 18:42 reads Piel יְשַׁוְּעוּ (שָׁוַע H7768, ‘they cried out for help,’ echoed by Swete LXX [B] βοήσονται) and עַל־יְהוָה. Forms a stark ironic foil to David’s answered cry in v. 7."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "2SA-22-P4",
+      "is_poetry": true,
+      "analytical": "And I beat-them-fine like [the] dust of [the] earth;\nlike [the] mire of [the] streets I crushed them, I stamped-them-flat.",
+      "literary": "I ground them fine as the dust of the earth;\nlike mud in the streets I crushed and trampled them down.",
+      "dynamic": "I beat them as fine as dust upon the ground;\nlike street mud I crushed them and trampled them underfoot.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Vivid battlefield imagery combining locked עָפָר (H6083, ‘dust’) and locked אֶרֶץ (H776, ‘earth’) with טִיט־חוּצוֹת (‘mud/mire of the streets,’ H2916 + H2351). PSALM 18 PARALLEL: 2 Sam 22:43 reads כַּעֲפַר־אָרֶץ (‘like dust of the earth,’ matching Swete LXX [B] ὡς χνοῦν γῆς) and closes colon 2 with a forceful asyndetic verb pair אֲדִקֵּם אֶרְקָעֵם (Hiphil דָּקַק H1854 ‘I pulverized/crushed them’ + Qal רָקַע H7554 ‘I stamped/trampled them flat’; Swete LXX renders only a single verb ἐλέπτυνα αὐτούς), whereas Ps 18:43 reads כְּעָפָר עַל־פְּנֵי־רוּחַ (‘like dust before the wind’) and ends with single verb אֲרִיקֵם (‘I poured/emptied them out’)."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "2SA-22-P4",
+      "is_poetry": true,
+      "analytical": "And you delivered me from [the] strifes of my people;\nyou kept me as [the] head of nations;\na people I did not know served me.",
+      "literary": "You rescued me from the strife of my own people;\nyou kept me safe to rule as head of nations;\na people I had not known became my servants.",
+      "dynamic": "You delivered me from conflicts among my own people\nand preserved me to be the ruler of nations;\na people I had never known serves me.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Royal-dominion tricolon (3 locked cola) tracing Yahweh’s preservation of David through internal Israelite strife (מֵרִיבֵי עַמִּי, recalling the civil wars of 2 Sam 2–4, 15–20) to international sovereignty over locked גּוֹיִם (H1471, ‘nations’). Strictly overrides automated OSHB gloss traps on עַמִּי and עַם (H5971 ‘people,’ NOT ‘kinsman’) and לְרֹאשׁ (H7218 ‘head,’ NOT ‘Rôsh’). PSALM 18 PARALLEL: 2 Sam 22:44 reads עַמִּי (‘my people’; Swete LXX [B] plural λαῶν ‘peoples’) and תִּשְׁמְרֵנִי (‘you kept/preserved me,’ locked H8104, confirmed by Swete LXX [B] φυλάξεις με), whereas Ps 18:44 reads absolute עָם (‘a people’) and תְּשִׂימֵנִי (‘you appointed/made me’)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "2SA-22-P4",
+      "is_poetry": true,
+      "analytical": "Sons of [the] foreigner came-cringing to me;\nat [the] hearing of [the] ear they obeyed me.",
+      "literary": "Foreigners came cringing before me;\nthe moment their ears caught word, they obeyed.",
+      "dynamic": "People from foreign lands bowed low in forced submission;\nthe moment they heard about me, they obeyed.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Hithpael יִתְכַּחֲשׁוּ־לִי (כָּחַשׁ H3584, literally ‘feign/cringe in forced submission,’ echoing Deut 33:29; Swete LXX [B] renders literally ἐψεύσαντό μοι ‘deceived/flattered me’) pairs with paronomastic colon 2 לִשְׁמוֹעַ אֹזֶן יִשָּׁמְעוּ לִי (locked שָׁמַע H8085 Qal infinitive construct + Niphal yiqtol: ‘at the very hearing of the ear they submit/obey me’). PSALM 18 PARALLEL: Ps 18:45 reverses the exact order of the two cola, uses noun לְשֵׁמַע instead of infinitive לִשְׁמוֹעַ, and substitutes Piel יְכַחֲשׁוּ for Hithpael יִתְכַּחֲשׁוּ."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "2SA-22-P4",
+      "is_poetry": true,
+      "analytical": "Sons of [the] foreigner withered-away,\nand came-limping [faltering] from their strongholds.",
+      "literary": "Foreigners lost heart and withered,\nand came faltering out of their strongholds.",
+      "dynamic": "Foreigners lost all their courage\nand came stumbling out of their fortresses.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). FAMOUS METATHESIS CRUX WITH PSALM 18:46 (חגר vs. חרג): 2 Sam 22:46 MT reads Qal yiqtol וְיַחְגְּרוּ (lemmatized under חָגַר H2296 ‘gird’ in OSHB, here widely understood via Aramaic cognate חגר ‘limp/halt’ as ‘come limping/faltering out,’ matching Swete LXX [B] καὶ σφαλοῦσιν ‘and they shall stumble/falter’!), whereas parallel Ps 18:46 reads metathesized hapax וְיַחְרְגוּ (חָרַג H2727, ‘come trembling/quaking out’ of their enclosed fortresses מִסְגְּרוֹתָם H4526, compare Mic 7:17). Primary tiers honor 2 Sam 22:46 MT (‘limping/faltering/stumbling’) alongside botanical-vitality metaphor יִבֹּלוּ (נָבֵל H5034, ‘withered away / lost heart’)."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "2SA-22-P5",
+      "is_poetry": true,
+      "analytical": "YHWH lives, and blessed [be] my rock,\nand let God, [the] rock of my salvation, be-exalted—",
+      "literary": "Yahweh lives—blessed be my Rock!\nMay God, the Rock of my deliverance, be lifted high—",
+      "dynamic": "Yahweh is alive! Praise be to my Rock!\nMay God, the solid Rock who saves me, be exalted—",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Opens the grand concluding doxology (vv. 47–51; 17th of 18× H3068; 6th of 6× H430 אֱלֹהִים). CRITICAL OSHB HOMOGRAPH OVERRIDE: Opening exclamation חַי־יְהוָה (‘YHWH lives!’—a jubilant living-God acclamation akin to the Israelite oath formula) prints erroneous automated OSHB homograph gloss ‘kinsfolk’ on חַי (H2416a, locked ‘living’)! Pairs locked בָּרוּךְ (H1288, ‘blessed’) with jussive וְיָרֻם (רוּם H7311, ‘let be exalted’). PSALM 18 PARALLEL & SWETE LXX: 2 Sam 22:47 uniquely doubles צוּר (‘Rock,’ H6697) in colon 2 as אֱלֹהֵי צוּר יִשְׁעִי (‘God, the Rock of my salvation’—confirmed by Swete LXX [B] ὁ θεός μου, ὁ φύλαξ τῆς σωτηρίας μου, which again avoids ‘rock’ by substituting φύλαξ ‘guardian’ twice!), whereas Ps 18:47 reads simply אֱלוֹהֵי יִשְׁעִי."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "2SA-22-P5",
+      "is_poetry": true,
+      "analytical": "the God who gives deeds-of-vengeance for me,\nand brings-down peoples beneath me,",
+      "literary": "the God who renders vengeance for my sake,\nand brings down peoples beneath me,",
+      "dynamic": "the God who avenges me\nand brings whole peoples down under my rule.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Fourth of 4× H410 (articular הָאֵל, continuing in apposition to v. 47). Strictly overrides automated OSHB gloss ‘kinsman’ on עַמִּים (H5971, ‘peoples’). Intensive plural נְקָמֹת (נְקָמָה H5360, ‘deeds of vengeance / vindication,’ echoing David’s refusal to avenge himself against Saul in 1 Sam 24:12; 25:33) underscores that righteous retribution belongs solely to God (Deut 32:35). PSALM 18 PARALLEL: 2 Sam 22:48 reads Hiphil participle וּמוֹרִיד (יָרַד H3381, ‘bringing down’; contrast Swete LXX [B] παιδεύων ‘disciplining’!) and poetic תַּחְתֵּנִי, whereas Ps 18:48 reads wayyiqtol וַיַּדְבֵּר (דָּבַר II ‘subdued’) and תַּחְתָּי."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "2SA-22-P5",
+      "is_poetry": true,
+      "analytical": "and who brings me out from my enemies;\nand above those-rising-against-me you lift-me-high;\nfrom a man of acts-of-violence you deliver me.",
+      "literary": "who brings me out clear of my foes;\nand above my adversaries you raise me up—\nfrom the man of violence you rescue me.",
+      "dynamic": "You lead me clear of my enemies;\nyou lift me high above those who attack me,\nand you rescue me from the man of violence.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Tricolon (3 locked cola) pivoting smoothly from 3rd-person participle וּמוֹצִיאִי (Hiphil יָצָא H3318, ‘bringing me out’; confirmed by Swete LXX [B] καὶ ἐξάγων με, whereas Ps 18:49 reads מְפַלְּטִי ‘my deliverer’ and adds אַף) into direct 2ms praise (Polel תְּרוֹמְמֵנִי ‘you exalt me’ and Hiphil תַּצִּילֵנִי ‘you deliver me,’ overriding OSHB ‘strip; plunder’). Strictly overrides OSHB gloss trap ‘Leb Qamay’ on וּמִקָּמַי (קוּם H6965, ‘above those rising against me’). Intensive plural אִישׁ חֲמָסִים (locked חָמָס H2555 ‘violence’; Ps 18:49 singular חָמָס) echoes מֵחָמָס in v. 3, framing the song and glancing back at Saul (v. 1) as the archetype of violent persecution."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "2SA-22-P5",
+      "is_poetry": true,
+      "analytical": "Therefore I will give-thanks-to you, O YHWH, among the nations,\nand to your name I will make-melody.",
+      "literary": "Therefore I will acclaim you, O Yahweh, among the nations,\nand make music to your name.",
+      "dynamic": "Because of this, Yahweh, I will thank you openly among the nations,\nand make joyful music to honor your name.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Eighteenth and final occurrence of H3068 (יְהוָה) in ch. 22. DOUBLE OSHB OVERRIDES: (1) עַל־כֵּן (‘therefore,’ H5921 + H3651) prints erroneous automated gloss ‘forasmuch as’ on both words; (2) Hiphil אוֹדְךָ derives from יָדָה II (H3034, ‘give thanks / confess / praise’), NOT Qal homograph ‘throw; cast; shoot’! Pairs with Piel אֲזַמֵּר (זָמַר H2167, ‘make music / sing praises’; Ps 18:50 shifts word order to אוֹדְךָ בַגּוֹיִם יְהוָה and uses cohortative אֲזַמֵּרָה). NEW TESTAMENT CITATION (ROM 15:9): Paul quotes the Greek text of this verse (Swete LXX [B] διὰ τοῦτο ἐξομολογήσομαί σοι, Κύριε, ἐν τοῖς ἔθνεσιν, καὶ ἐν τῷ ὀνόματί σου ψαλῶ—Paul omitting Κύριε) to demonstrate that the Davidic Messiah’s praise of Yahweh extends the mercy of God to all the nations (locked גּוֹיִם H1471)."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "2SA-22-P5",
+      "is_poetry": true,
+      "analytical": "[He is] a tower of salvations [for] his king,\nand showing steadfast-love to his anointed-one,\nto David and to his seed [offspring] until eternity.”",
+      "literary": "He is a tower of deliverance for his king,\nextending steadfast love to his anointed one,\nfor David and for his offspring forever.”",
+      "dynamic": "He is a mighty tower of deliverance for his king,\nshowing unfailing love to his anointed one,\nfor David and all his offspring forever.”",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII). Climactic messianic-covenantal tricolon (3 locked cola) sealing the Song of Deliverance by fusing it with the eternal Davidic Covenant of 2 Sam 7:12–16! MASORETIC KETIV/QERE (#6 of 6 in ch. 22): Opening word displays Ketiv מגדיל (Hiphil participle מַגְדִּיל of גָּדַל, ‘magnifying / making great the salvations of his king,’ agreeing verbatim with Ps 18:51 מַגְדִּיל and Swete LXX [B] μεγαλύνων!) vs. Qere מִגְדּוֹל (noun H4024, ‘a tower of salvations for his king,’ forming a majestic architectural inclusio with ‘crag,’ ‘fortress,’ and ‘high stronghold’ in vv. 2–3!). Primary tiers strictly follow the Masoretic Qere. CRITICAL OSHB HOMOGRAPH OVERRIDE & KEY TERMS: Token #5 חֶסֶד (H2617, ‘steadfast love / unfailing love’; Swete LXX [B] ἔλεος) prints erroneous automated homograph gloss ‘shame; reproach’ (חֶסֶד II)! Stacks four dynastic nouns: יְשׁוּעוֹת (intensive plural H3444, ‘salvations/deliverance’), מַלְכּוֹ (H4428, ‘his king’), לִמְשִׁיחוֹ (H4899, ‘to his anointed one’; Swete LXX [B] τῷ χριστῷ αὐτοῦ, linking directly back to Hannah’s prophecy in 1 Sam 2:10!), and וּלְזַרְעוֹ עַד־עוֹלָם (locked זֶרַע H2233 ‘offspring’ + עוֹלָם ‘forever’)."
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 5,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-05-P1",
+      "title": "Purity of the Camp",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "NUM-05-P2",
+      "title": "Confession and Restitution",
+      "start_verse": 5,
+      "end_verse": 10
+    },
+    {
+      "id": "NUM-05-P3",
+      "title": "The Ordeal for Suspected Unfaithfulness",
+      "start_verse": 11,
+      "end_verse": 31
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-05-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Yahweh spoke to Moses, saying:",
+      "dynamic": "Then Yahweh spoke to Moses and said:",
+      "exegetical_note": "WLC opens Numbers 5 with a paragraph start transitioning from the spatial organization and Levitical service of the camp (chs. 1–4) to its ritual and moral purity (chs. 5–6). CHAPTER AUDIT: Numbers 5 contains 31 prose verses (0 poetic), 462 WLC tokens, strictly 12× H3068 (יְהוָה at vv. 1, 4, 5, 6, 8, 11, 16, 18, 21 [2×], 25, 30), 0× H430 (אֱלֹהִים), 0 Masoretic Ketiv/Qere pairs, 3 WLC paragraph starts (vv. 1, 5, 11), 10 genuine feminine singular Sp2fs suffixes addressing the suspected wife (vv. 19–22), and 6 Pentateuchal Qere Perpetuum הִוא forms (vv. 6, 13, 14, 18, 28, 31). VERIFIED QUMRAN DSS BOUNDS FOR NUMBERS 5: 4QLev-Numᵃ (4Q23, DJD XII, Proto-MT) is strictly extant ONLY at 5:1–9 and is lacunose across the entire jealousy ordeal (5:10–31); 4QNumᵇ (4Q27) is completely lacunose across Numbers 5 (beginning only at 11:31)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-05-P1",
+      "is_poetry": false,
+      "analytical": "“Command [the] sons of Israel that they send-away from the camp everyone stricken-with-skin-disease, and everyone having-a-discharge, and everyone unclean by a corpse [dead-person].",
+      "literary": "“Command the people of Israel to put out of the camp everyone with a skin disease, everyone who has a bodily discharge, and everyone who is unclean through contact with a dead body.",
+      "dynamic": "“Command the Israelites to send outside the camp everyone who has a skin disease, everyone who has a bodily discharge, and everyone who has become ceremonially unclean by touching a dead body.",
+      "exegetical_note": "Three categories of severe ritual impurity require temporary exclusion from the consecrated camp, summarizing Lev 13–15 and 21–22. SKIN-DISEASE LOCK: Qal passive participle צָרוּעַ (from צָרַע H6879) denotes someone afflicted with a ritual scaling or discoloring skin condition—not modern Hansen’s disease (Mycobacterium leprae); primary tiers therefore strictly render ‘skin disease’ (aligning with Exod 4:6; Lev 13–14; Num 12:10), while noting Swete LXX λεπρόν and the historical English ‘leper’ tradition. זָב (Qal active participle of זוּב H2100; LXX γονορρυῆ) denotes abnormal genital discharges (Lev 15), and טָמֵא לָנָפֶשׁ uses נֶפֶשׁ (H5315; LXX ἐπὶ ψυχῇ) in its specialized priestly sense of ‘corpse / dead body’ (cf. Lev 21:1; Num 6:6; 9:6)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-05-P1",
+      "is_poetry": false,
+      "analytical": "From male to female you shall send-away; to outside the camp you shall send-them-away, that they may not defile their camps, in [the] midst of which I [am] dwelling.”",
+      "literary": "Both male and female you shall put out; outside the camp you shall put them, so that they may not defile their camps, in the midst of which I dwell.”",
+      "dynamic": "You must send both men and women outside the camp so that they do not defile their camps, where I dwell among them.”",
+      "exegetical_note": "The inclusive merism מִזָּכָר עַד־נְקֵבָה (‘from male to female’) applies camp purity equally to men and women (paralleling 5:6 and 6:2). Plural מַחֲנֵיהֶם (‘their camps’; Swete LXX τὰς παρεμβολὰς αὐτῶν) reflects the four tribal divisions arranged around the sanctuary in chapter 2. The theological foundation of camp holiness is Yahweh’s real presence: אֲשֶׁר אֲנִי שֹׁכֵן בְּתוֹכָם (Qal active participle of שָׁכַן H7931, ‘dwell,’ cognate with מִשְׁכָּן ‘tabernacle’; LXX καταγίνομαι; cf. Exod 25:8; 29:45)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-05-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel did so, and they sent them away to outside the camp; just-as YHWH spoke to Moses, so [the] sons of Israel did.",
+      "literary": "The people of Israel did so and put them outside the camp; just as Yahweh had spoken to Moses, so the people of Israel did.",
+      "dynamic": "The Israelites obeyed and sent them outside the camp. They did everything just as Yahweh had instructed Moses.",
+      "exegetical_note": "Priestly compliance framing (וַיַּעֲשׂוּ־כֵן ... כַּאֲשֶׁר דִּבֶּר יְהוָה ... כֵּן עָשׂוּ; cf. 1:54; 2:34) highlights Israel’s complete obedience at Sinai before the wilderness murmurings begin in chapter 11. Both occurrences of כֵּן (H3651, ‘so/thus’) override the automated OSHB gloss ‘forasmuch as.’ Swete LXX aligns closely with MT."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-05-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Yahweh spoke to Moses, saying:",
+      "dynamic": "Then Yahweh spoke to Moses and said:",
+      "exegetical_note": "Second WLC paragraph start in Numbers 5, shifting from ritual purity (vv. 1–4) to moral restitution (vv. 5–10), supplementing the guilt-offering legislation of Lev 5:20–26 (Eng. 6:1–7) for cases where the wronged victim has died without a surviving legal heir."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-05-P2",
+      "is_poetry": false,
+      "analytical": "“Speak to [the] sons of Israel: A man or a woman, when they do any of [the] sins of humankind, to act-unfaithfully [with] an unfaithful-act against YHWH, and that living-being [person] becomes-guilty,",
+      "literary": "“Speak to the people of Israel: When a man or a woman commits any of the sins that people commit by breaking faith with Yahweh, and that person incurs guilt,",
+      "dynamic": "“Tell the Israelites: When a man or woman commits any wrong against another person and in doing so breaks faith with Yahweh, that person is guilty",
+      "exegetical_note": "Gender-inclusive אִישׁ אוֹ־אִשָּׁה (‘a man or a woman’; override automated gloss ‘desire’ on אוֹ H176) extends moral accountability equally across the community. The cognate accusative לִמְעֹל מַעַל בַּיהוָה (H4603 + H4604, ‘commit a breach of faith against Yahweh’; cf. Lev 5:21 [6:2]) teaches that defrauding a fellow human being simultaneously violates covenant fidelity to Yahweh himself. Note the first Pentateuchal Qere Perpetuum הַהִוא in chapter 5 (written ההוא, pointed 3fs agreeing with feminine נֶפֶשׁ H5315 ‘person’). Swete LXX omits ‘against Yahweh,’ rendering καὶ παριδὼν παρίδῃ (‘altogether overlooks/disregards’), and adds introductory λέγων."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-05-P2",
+      "is_poetry": false,
+      "analytical": "then they shall confess their sin which they have done; and he shall restore his restitution [guilt-repayment] in its full-principal, and its fifth-part he shall add upon it, and give [it] to the-one to whom he has become-guilty.",
+      "literary": "they shall confess the sin that they have committed. He shall make full restitution for his wrong, adding a fifth to it, and give it to the one whom he has wronged.",
+      "dynamic": "and must confess the sin they have committed. That person must make full restitution for the wrong, add one-fifth to its value, and pay it to the one who was wronged.",
+      "exegetical_note": "Hithpael וְהִתְוַדּוּ (from יָדָה H3034, ‘confess,’ overriding automated gloss ‘throw’; Swete LXX ἐξαγορεύσει) makes explicit verbal repentance an indispensable prerequisite for restitution (cf. Lev 5:5; 16:21). Financial idiom בְּרֹאשׁוֹ (lit. ‘in its head,’ i.e., the full principal sum; רֹאשׁ H7218 overriding ‘Rôsh’; LXX τὸ κεφάλαιον) pairs with concrete monetary אָשָׁם (H817, ‘restitution / guilt-repayment,’ distinct from sacrificial ‘guilt offering’ in 6:12) plus a 20 percent surcharge (חֲמִישִׁתוֹ, cf. Lev 5:24 [6:5]). MT shifts naturally from plural (וְהִתְוַדּוּ ... עָשׂוּ, echoing ‘a man or a woman’ in v. 6) to generic singular (וְהֵשִׁיב ... וְנָתַן), whereas Swete LXX levels the entire verse to singular. Override ‘forasmuch as’ on עָלָיו (H5921)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-05-P2",
+      "is_poetry": false,
+      "analytical": "And if the man has no kinsman-redeemer to restore the restitution to him, the restitution that-is-restored [belongs] to YHWH, to the priest—besides [the] ram of the atonements, by which he shall make-atonement for him.",
+      "literary": "But if the man has no close kinsman-redeemer to whom restitution may be made, the restitution shall go to Yahweh for the priest, in addition to the ram of atonement with which atonement is made for him.",
+      "dynamic": "If the wronged person has died and left no close relative to receive the restitution, the payment belongs to Yahweh and must be given to the priest, in addition to the ram of atonement with which the priest makes atonement for the offender.",
+      "exegetical_note": "Addresses the case unmentioned in Lev 5:20–26 (6:1–7): if the injured party has died without a surviving גֹּאֵל (Qal active participle of גָּאַל H1350, ‘kinsman-redeemer / nearest legal relative,’ overriding automated gloss ‘redemption’; Swete LXX ὁ ἀγχιστεύων; cf. Lev 25:25, 48–49), the wrongdoer still cannot keep ill-gotten gain. The double lamed לַיהוָה לַכֹּהֵן (‘to Yahweh, [specifically] to the priest’) designates the priest as Yahweh’s legal custodian. Note מִלְּבַד (H905, ‘besides / in addition to’) and אֵיל הַכִּפֻּרִים (‘ram of atonement,’ אַיִל H352 overriding automated gloss ‘leader; chief’; כָּפַר H3722 ‘make atonement’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-05-P2",
+      "is_poetry": false,
+      "analytical": "And every contribution of all [the] holy-things of [the] sons of Israel which they bring-near to the priest shall be his.",
+      "literary": "Every contribution among all the sacred donations of the people of Israel that they bring to the priest shall be his.",
+      "dynamic": "Every sacred contribution that the Israelites bring to the priest will belong to him.",
+      "exegetical_note": "Locked cultic term תְּרוּמָה (H8641, ‘contribution / lifted-portion’; Swete LXX ἀπαρχή, ‘firstfruits/offering’) combined with plural קָדְשֵׁי (‘holy things / sacred donations,’ H6944) establishes a general principle of priestly entitlement (expanded in Num 18:8–19). Swete LXX inserts τῷ κυρίῳ (‘to the Lord’) before τῷ ἱερεῖ (‘to the priest’), which is absent from MT (0× H3068 in v. 9). VERIFIED QUMRAN DSS BOUND: 4QLev-Numᵃ (4Q23, DJD XII) ends its extant Numbers 5 coverage here (5:1–9); all Qumran manuscripts are lacunose across 5:10–31."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-05-P2",
+      "is_poetry": false,
+      "analytical": "And a man—his holy-things shall be his; a man, whatever he gives to the priest, it shall be his.”",
+      "literary": "Each person’s sacred donations shall be his own; whatever anyone gives to the priest shall belong to the priest.”",
+      "dynamic": "Each person’s sacred gifts belong to that person until presented, and whatever anyone gives to a priest will belong to that priest.”",
+      "exegetical_note": "Opens with an emphatic casus pendens (וְאִישׁ אֶת־קֳדָשָׁיו לוֹ יִהְיוּ, where אֶת highlights the grammatical subject before a nominal predicate; Swete LXX καὶ ἑκάστῳ τὰ ἡγιασμένα αὐτοῦ ἔσται). Two complementary property rules are balanced: donors retain control over their consecrated offerings until presentation (determining which priest receives them), and once delivered to an officiating priest, those gifts become that priest’s personal perquisite."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-05-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Yahweh spoke to Moses, saying:",
+      "dynamic": "Then Yahweh spoke to Moses and said:",
+      "exegetical_note": "Third and final WLC paragraph start in Numbers 5, introducing the sanctuary ordeal for suspected marital unfaithfulness (תּוֹרַת הַקְּנָאֹת, vv. 11–31; known in rabbinic tradition as Sotah from שָׂטָה in v. 12). Unlike ancient Near Eastern river-immersion ordeals (e.g., Code of Hammurabi §132), this rite uses physically harmless sanctuary water and dust, removing hidden domestic disputes from private male vengeance and entrusting final judgment solely to Yahweh. All Qumran manuscripts are lacunose across 5:10–31."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-05-P3",
+      "is_poetry": false,
+      "analytical": "“Speak to [the] sons of Israel, and you shall say to them: Any man, if his wife goes-astray and acts-unfaithfully [with] an unfaithful-act against him,",
+      "literary": "“Speak to the people of Israel and say to them: If any man’s wife goes astray and breaks faith with him,",
+      "dynamic": "“Speak to the Israelites and tell them: Suppose a man’s wife goes astray and is unfaithful to him,",
+      "exegetical_note": "Distributive repetition אִישׁ אִישׁ (‘any man,’ mirrored literally in Swete LXX Ἀνδρὸς ἀνδρὸς) introduces the legal case. The verb שָׂטָה (H7847, ‘turn aside, go astray’; 4× in this chapter at vv. 12, 19, 20, 29; LXX παραβῇ) supplies the rabbinic name Sotah. Repeating the cognate phrase מָעַל מַעַל (‘break faith / act unfaithfully,’ H4603 + H4604; cf. v. 6 against Yahweh) frames marital betrayal in the same covenantal vocabulary as sacrilege against God."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-05-P3",
+      "is_poetry": false,
+      "analytical": "and a man lies [with] her [with] a lying of seed, and it is hidden from [the] eyes of her husband, and she is concealed, though she has defiled-herself, and there is no witness against her, and she was not caught;",
+      "literary": "if a man lies sexually with her, and it is hidden from the eyes of her husband, and it is kept secret though she has defiled herself, and there is no witness against her, nor was she caught in the act;",
+      "dynamic": "and another man has sexual relations with her without her husband’s knowledge, keeping it hidden even though she has defiled herself, and there is no witness against her and she was not caught in the act;",
+      "exegetical_note": "שִׁכְבַת־זֶרַע (lit. ‘lying of seed,’ H7902 + H2233; Swete LXX κοίτην σπέρματος) is the standard Priestly legal idiom for sexual intercourse (cf. Lev 18:20; 19:20). Override automated gloss ‘spring’ on מֵעֵינֵי (עַיִן H5869, ‘from the eyes of’). The evidentiary impasse—וְעֵד אֵין בָּהּ (‘no witness against her,’ preventing prosecution under Deut 17:6; 19:15) and לֹא נִתְפָּשָׂה (‘not caught in the act,’ Niphal of תָּפַשׂ H8610; LXX συνειλημμένη)—explains why the dispute cannot be settled in a human court. Note within one verse both plene 3fs וְהִיא (#10) and Pentateuchal Qere Perpetuum וְהִוא (#15)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-05-P3",
+      "is_poetry": false,
+      "analytical": "and a spirit of jealousy passes over him, and he is jealous of his wife, and she has defiled-herself—or a spirit of jealousy passes over him, and he is jealous of his wife, and she has not defiled-herself—",
+      "literary": "and a spirit of jealousy comes over him and he becomes jealous of his wife who has defiled herself—or if a spirit of jealousy comes over him and he becomes jealous of his wife though she has not defiled herself—",
+      "dynamic": "and a spirit of jealousy comes over her husband so that he suspects his wife when she actually has defiled herself—or even if a spirit of jealousy comes over him and he suspects his wife when she has not defiled herself—",
+      "exegetical_note": "רוּחַ־קִנְאָה (‘a spirit of jealousy,’ רוּחַ H7307 lowercase for an overwhelming human impulse/mood; Swete LXX πνεῦμα ζηλώσεως) takes masculine verb עָבַר here (contrast feminine תַּעֲבֹר in v. 30, illustrating the dual grammatical gender of רוּחַ). Crucially, the balanced second clause places groundless suspicion (וְהִיא לֹא נִטְמָאָה) under the same sanctuary procedure, providing a falsely accused wife with public divine vindication (v. 28). Note Pentateuchal Qere Perpetuum וְהִוא (#8) alongside plene וְהִיא (#18), and override of automated gloss ‘desire’ on אוֹ (H176, ‘or’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-05-P3",
+      "is_poetry": false,
+      "analytical": "then the man shall bring his wife to the priest, and he shall bring her offering for her: a tenth of the ephah of barley flour; he shall not pour oil upon it, and he shall not put frankincense upon it, for it [is] a grain-offering of jealousies, a grain-offering of remembrance, bringing-to-remembrance iniquity.",
+      "literary": "then the man shall bring his wife to the priest and bring the offering required for her: a tenth of an ephah of barley flour. He shall pour no oil on it and put no frankincense on it, for it is a grain offering of jealousy, a grain offering of remembrance, bringing iniquity to remembrance.",
+      "dynamic": "then the man must bring his wife to the priest. He must also bring the required offering on her behalf: a tenth of an ephah of barley flour. He must not pour olive oil on it or put frankincense on it, because it is a grain offering for jealousy, a reminder offering meant to bring any guilt to light.",
+      "exegetical_note": "Whereas standard grain offerings used fine wheat flour (סֹלֶת) enriched with joyful oil and fragrant frankincense (Lev 2:1–2), this solemn judicial offering uses coarse קֶמַח שְׂעֹרִים (‘barley flour,’ one-tenth of an ephah, roughly 2.2 liters) stripped of oil and frankincense (matching the poor person’s sin offering in Lev 5:11). Note the wordplay of זִכָּרוֹן (H2146, ‘remembrance’) with Hiphil participle מַזְכֶּרֶת (זָכַר H2142, ‘bringing to remembrance’; Swete LXX μνημοσύνου ἀναμιμνήσκουσα), and masculine הוּא (#26, agreeing with קָרְבָּן/קֶמַח, contrast feminine Qere Perpetuum הִוא in v. 18)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-05-P3",
+      "is_poetry": false,
+      "analytical": "And the priest shall bring her near and set her standing before YHWH.",
+      "literary": "And the priest shall bring her near and set her before Yahweh.",
+      "dynamic": "The priest will bring her forward and have her stand before Yahweh.",
+      "exegetical_note": "Both Hiphil verbs—וְהִקְרִיב (‘bring near,’ H7126, standard sacrificial presentation verb) and וְהֶעֱמִדָהּ (‘cause her to stand,’ H5975)—formally place the accused woman in Yahweh’s sanctuary presence (לִפְנֵי יְהוָה; Swete LXX ἔναντι Κυρίου), transferring the case from human suspicion to divine omniscience."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-05-P3",
+      "is_poetry": false,
+      "analytical": "And the priest shall take holy water in a vessel of earthenware; and from the dust that is on [the] floor of the dwelling-place [tabernacle] the priest shall take and put [it] into the water.",
+      "literary": "The priest shall take holy water in an earthenware vessel, and take some of the dust that is on the floor of the tabernacle and put it into the water.",
+      "dynamic": "Then the priest will take some holy water in a clay jar, gather some dust from the floor of the tabernacle, and put it into the water.",
+      "exegetical_note": "מַיִם קְדֹשִׁים (‘holy water,’ likely drawn from the bronze sanctuary basin of Exod 30:18; Swete LXX renders ὕδωρ καθαρὸν ζῶν, ‘pure living/running water’) is poured into an ordinary clay jar (כְּלִי־חָרֶשׂ) with dust (עָפָר H6083) from the tabernacle floor (קַרְקַע H7172; Swete LXX expands הַמִּשְׁכָּן to τῆς σκηνῆς τοῦ μαρτυρίου, ‘tent of testimony’). Physically innocuous in itself, the sanctuary dust associates the potion with Yahweh’s holy dwelling so that any punitive effect must come solely from God."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-05-P3",
+      "is_poetry": false,
+      "analytical": "And the priest shall set the woman standing before YHWH, and unbind [the hair of] [the] head of the woman, and put upon her palms the grain-offering of the remembrance—a grain-offering of jealousies it [is]—and in [the] hand of the priest shall be [the] water of the bitternesses, the curse-bringing [waters].",
+      "literary": "And the priest shall set the woman before Yahweh and unbind the hair of the woman’s head, and place in her hands the grain offering of remembrance, which is the grain offering of jealousy. And in his hand the priest shall have the water of bitterness that brings the curse.",
+      "dynamic": "After positioning the woman before Yahweh, the priest will let down her hair and place the reminder grain offering—the grain offering for jealousy—into her hands, while he himself holds the bitter water that brings a curse.",
+      "exegetical_note": "וּפָרַע אֶת־רֹאשׁ הָאִשָּׁה (Qal of פָּרַע H6544, ‘unbind / let loose [the hair],’ overriding automated gloss ‘act as leader; lead,’ and רֹאשׁ H7218 overriding ‘Rôsh’; Swete LXX ἀποκαλύψει τὴν κεφαλήν, ‘uncover the head’; cf. Lev 10:6; 13:45; 21:10) signifies solemn vulnerability and exposure before God. Note כַּפֶּיהָ (כַּף H3709 dual, ‘palms/hands,’ contrast gold ‘dishes’ in ch. 7), Pentateuchal Qere Perpetuum הִוא (#19, feminine agreeing with מִנְחָה), and the key phrase מֵי הַמָּרִים הַמְאָרֲרִים (‘water of bitterness that brings the curse’; מַר H4751 + Piel participle of אָרַר H779), which Swete LXX consistently interprets judicially across vv. 18–27 as τὸ ὕδωρ τοῦ ἐλεγμοῦ (‘water of testing/conviction’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-05-P3",
+      "is_poetry": false,
+      "analytical": "Then the priest shall put her under oath, and he shall say to the woman, ‘If no man has lain [with] you, and if you have not gone-astray [into] uncleanness under your husband, be-free [immune] from this water of the bitternesses, the curse-bringing [water].",
+      "literary": "Then the priest shall make her take an oath, saying to the woman, ‘If no man has lain with you, and if you have not turned aside to uncleanness while under your husband’s authority, be free from this water of bitterness that brings the curse.",
+      "dynamic": "Then the priest will place her under oath and say to her, ‘If no other man has slept with you and you have not gone astray and defiled yourself while married to your husband, may you remain unharmed by this bitter water that brings a curse.",
+      "exegetical_note": "Begins the ten genuine feminine singular (Sp2fs) pronominal suffixes directly addressing the woman across vv. 19–22: here #11 אֹתָךְ (‘with you’) and #17 אִישֵׁךְ (‘your husband’), paired with 2fs verbs שָׂטִית and Niphal imperative הִנָּקִי (from נָקָה H5352, ‘be free/immune’; Swete LXX ἀθῴα ἴσθι). The idiom תַּחַת אִישֵׁךְ (lit. ‘under your husband’; cf. Ezek 23:5; LXX ὑπὸ τὸν ἄνδρα τὸν σεαυτῆς, echoed in Rom 7:2 ὕπανδρος) denotes being married to / under the marital bond of her husband."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-05-P3",
+      "is_poetry": false,
+      "analytical": "But you, if you have gone-astray under your husband, and if you have defiled-yourself, and a man other than your husband has given his lying [intercourse] in you’—",
+      "literary": "But if you have gone astray while under your husband’s authority, and if you have defiled yourself, and some man other than your husband has lain with you’—",
+      "dynamic": "But if you have gone astray while married to your husband and have defiled yourself by sleeping with another man’—",
+      "exegetical_note": "Contains three genuine 2fs pronominal suffixes (#5 אִישֵׁךְ, #10 בָּךְ, #14 אִישֵׁךְ) alongside emphatic 2fs pronoun וְאַתְּ and 2fs verbs שָׂטִית and נִטְמֵאת. The legal euphemism וַיִּתֵּן אִישׁ בָּךְ אֶת־שְׁכָבְתּוֹ (שְׁכֹבֶת H7903, ‘intercourse/copulation’; cf. Lev 18:20, 23) states the conditional protasis, which Hebrew syntax dramatically suspends for the priestly oath rubric of v. 21a before delivering the curse apodosis in v. 21b."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-05-P3",
+      "is_poetry": false,
+      "analytical": "then the priest shall put the woman under oath with the oath of the curse, and the priest shall say to the woman, ‘May YHWH make you a curse and an oath in [the] midst of your people, when YHWH makes your thigh fall [waste-away] and your belly swell;",
+      "literary": "then the priest shall make the woman take the oath of the curse, and say to the woman, ‘May Yahweh make you a curse and an oath among your people, when Yahweh makes your thigh waste away and your abdomen swell;",
+      "dynamic": "then the priest must place the woman under the oath of the curse and say to her, ‘May Yahweh make your name an example of a curse and an oath among your people, when Yahweh makes your womb waste away and your abdomen swell.",
+      "exegetical_note": "Contains 2× H3068 (יְהוָה, #11 and #18) and four true Sp2fs suffixes (#12 אוֹתָךְ, #16 עַמֵּךְ [override automated gloss ‘kinsman’ on עַם H5971], #20 יְרֵכֵךְ, #23 בִּטְנֵךְ). Becoming לְאָלָה וְלִשְׁבֻעָה (‘a curse and an oath’) means serving as a public byword invoked in imprecations (cf. Jer 29:22). The anatomical formula יְרֵכֵךְ נֹפֶלֶת וְאֶת־בִּטְנֵךְ צָבָה pairs יָרֵךְ (H3409, lit. ‘thigh,’ a standard Hebrew euphemism for the reproductive organs/loin, cf. Gen 46:26) and Qal participle נֹפֶלֶת (‘falling / wasting away,’ H5307) with בֶּטֶן (‘belly/abdomen/womb,’ H990) and the OT hapax adjective צָבָה (H6639, ‘swollen’; Swete LXX τὸν μηρόν σου διαπεπτωκότα καὶ τὴν κοιλίαν σου πεπρησμένην). Primary tiers preserve exact anatomical fidelity; interpreters understand the affliction either as painful abdominal swelling with uterine prolapse and chronic barrenness (directly contrasting with the fertility promise of v. 28, since vv. 12–31 never mention pregnancy) or as a divinely induced miscarriage if the guilty wife happened to be pregnant."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-05-P3",
+      "is_poetry": false,
+      "analytical": "and may this curse-bringing water enter into your inward-parts, to cause [the] belly to swell and to cause [the] thigh to fall [waste-away].’ And the woman shall say, ‘Amen, Amen.’",
+      "literary": "may this water that brings the curse enter your inward parts, to make the abdomen swell and the thigh waste away.’ And the woman shall say, ‘Amen, Amen.’",
+      "dynamic": "May this water that brings a curse enter your body, causing your abdomen to swell and your womb to waste away.’ And the woman must respond, ‘Amen, Amen.’",
+      "exegetical_note": "Marks the tenth and final genuine Sp2fs suffix in vv. 19–22 (#5 בְּמֵעַיִךְ, ‘into your inward parts,’ מֵעֶה H4578). Two rare syncopated Hiphil infinitives construct (eliding prefixed ה) appear here: לַצְבּוֹת (from צָבָה H6638, ‘cause to swell’) and וְלַנְפִּל (from נָפַל H5307, preserving unassimilated נ, ‘cause to fall/waste away’), arranged chiastically by reversing the thigh-then-belly order of v. 21. אָמֵן אָמֵן (H543, from אָמַן ‘be firm/true’; Swete LXX Γένοιτο, γένοιτο, ‘May it be so, may it be so’) is the earliest canonical occurrence of ‘Amen,’ legally binding the woman to the conditional self-oath (cf. Deut 27:15–26)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NUM-05-P3",
+      "is_poetry": false,
+      "analytical": "And the priest shall write these curses on the scroll, and he shall wash-[them]-off into [the] water of the bitternesses.",
+      "literary": "Then the priest shall write these curses on a scroll and wash them off into the water of bitterness.",
+      "dynamic": "Then the priest must write these curses on a scroll and wash the ink off into the bitter water.",
+      "exegetical_note": "CRITICAL LEXICAL OVERRIDE: Qal weqatal וּמָחָה derives from מָחָה I (H4229a, ‘wipe out, wash off’; Swete LXX ἐξαλείψει; cf. Gen 6:7; Exod 32:32), strictly overriding the automated OSHB homograph gloss ‘full of marrow’ (H4229b). Ancient water-soluble carbon/soot ink written on parchment or papyrus (סֵפֶר H5612, ‘scroll/document’; LXX βιβλίον) washed off easily into the sanctuary water, concretely uniting the sworn words with the draught. Swete LXX expands ‘water of bitterness’ to τὸ ὕδωρ τοῦ ἐλεγμοῦ τοῦ ἐπικαταρωμένου (‘water of testing that brings the curse’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "NUM-05-P3",
+      "is_poetry": false,
+      "analytical": "And he shall make the woman drink [the] water of the bitternesses, the curse-bringing [water]; and the curse-bringing water shall enter into her for bitternesses [bitter-pain].",
+      "literary": "And he shall make the woman drink the water of bitterness that brings the curse, and the water that brings the curse shall enter into her and cause bitter pain.",
+      "dynamic": "He will have the woman drink the bitter water that brings a curse, and this curse-bearing water will enter her and cause bitter suffering.",
+      "exegetical_note": "Verse 24 states the drinking and its effect (לְמָרִים, ‘causing bitterness / bitter pain’; Swete LXX τοῦ ἐλεγμοῦ) in summary anticipation before vv. 25–26 detail the prerequisite grain-offering presentation (‘and afterward he shall make the woman drink,’ v. 26) and v. 27 resumes the drinking—a standard Hebrew resumptive-narrative pattern (Wiederaufnahme) rather than two separate draughts."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "NUM-05-P3",
+      "is_poetry": false,
+      "analytical": "And the priest shall take from [the] hand of the woman the grain-offering of the jealousies, and he shall wave the grain-offering before YHWH, and he shall bring it near to the altar.",
+      "literary": "And the priest shall take the grain offering of jealousy out of the woman’s hand, and shall wave the grain offering before Yahweh and bring it to the altar.",
+      "dynamic": "The priest will take the grain offering for jealousy from the woman’s hands, present it before Yahweh by waving it, and bring it to the altar.",
+      "exegetical_note": "Hiphil וְהֵנִיף (נוּף H5130, ‘wave/elevate’; Swete LXX ἐπιθήσει, ‘present/set before’) formally submits the barley offering—and the hidden domestic dispute it represents—to Yahweh’s sovereign adjudication before carrying it to the bronze altar (הַמִּזְבֵּחַ H4196)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "NUM-05-P3",
+      "is_poetry": false,
+      "analytical": "And the priest shall take-a-handful from the grain-offering, its memorial-portion, and turn-[it]-into-smoke on the altar; and afterward he shall make the woman drink the water.",
+      "literary": "And the priest shall take a handful of the grain offering as its memorial portion and burn it on the altar, and afterward he shall make the woman drink the water.",
+      "dynamic": "He will take a handful of the grain offering as a memorial portion and burn it on the altar; after that, he will have the woman drink the water.",
+      "exegetical_note": "וְקָמַץ (קָמַץ H7061, ‘grasp a handful’) and אַזְכָּרָתָהּ (אַזְכָּרָה H234, ‘its memorial portion’; Swete LXX τὸ μνημόσυνον αὐτῆς) replicate standard grain-offering ritual (Lev 2:2; 5:12). Override automated gloss ‘incense’ on Hiphil וְהִקְטִיר (קָטַר H6999, ‘turn into smoke / burn on the altar’; LXX ἀνοίσει), since v. 15 explicitly forbade frankincense. The temporal adverb וְאַחַר (‘and afterward’) clarifies the exact liturgical order relative to the summary in v. 24."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "NUM-05-P3",
+      "is_poetry": false,
+      "analytical": "And when he has made her drink the water, then it shall come to pass: if she has defiled-herself and acted-unfaithfully [with] an unfaithful-act against her husband, then the curse-bringing water shall enter into her for bitternesses [bitter-pain], and her belly shall swell, and her thigh shall fall [waste-away], and the woman shall become a curse in [the] midst of her people.",
+      "literary": "And when he has made her drink the water, then, if she has defiled herself and has broken faith with her husband, the water that brings the curse shall enter into her and cause bitter pain, and her abdomen shall swell, and her thigh shall waste away, and the woman shall become a curse among her people.",
+      "dynamic": "Once he has made her drink the water, if she has indeed defiled herself and been unfaithful to her husband, the curse-bearing water will enter her and cause bitter suffering; her abdomen will swell, her womb will waste away, and she will become an example of a curse among her people.",
+      "exegetical_note": "Swete LXX omits the resumptive opening clause וְהִשְׁקָהּ אֶת־הַמַּיִם (‘when he has made her drink the water’) and translates וַתִּמְעֹל מַעַל (‘broken faith,’ H4603 + H4604) as καὶ λήθῃ λάθῃ (‘escaped the notice of’), apparently reflecting graphic confusion with עָלַם (‘be hidden,’ v. 13). Note the exact fulfillment of the belly-then-thigh sequence in v. 22 (וְצָבְתָה בִטְנָהּ וְנָפְלָה יְרֵכָהּ) and override of automated gloss ‘kinsman’ on עַמָּהּ (עַם H5971, ‘her people’)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "NUM-05-P3",
+      "is_poetry": false,
+      "analytical": "And if the woman has not defiled-herself and she [is] clean, then she shall be free [cleared], and she shall be sown [with] seed [conceive offspring].",
+      "literary": "But if the woman has not defiled herself and is clean, then she shall be free and shall be able to conceive offspring.",
+      "dynamic": "But if the woman has not defiled herself and is innocent, she will remain completely unharmed and will be able to have children.",
+      "exegetical_note": "Pentateuchal Qere Perpetuum הִוא (#6, written הוא, pointed 3fs). The Niphal cognate idiom וְנִזְרְעָה זָרַע (lit. ‘she shall be sown with seed,’ זָרַע H2232 + זֶרַע H2233; Swete LXX ἐκσπερματιεῖ σπέρμα) promises vindicated fertility—directly balancing the reproductive affliction of vv. 21 and 27 and confirming that the ordeal’s core contrast is fertility versus barrenness."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "NUM-05-P3",
+      "is_poetry": false,
+      "analytical": "This [is] the instruction [law] of the jealousies, when a wife goes-astray under her husband and defiles-herself,",
+      "literary": "This is the law in cases of jealousy, when a wife, while under her husband’s authority, goes astray and defiles herself,",
+      "dynamic": "This is the law concerning jealousy when a wife goes astray and defiles herself while married to her husband,",
+      "exegetical_note": "Standard Priestly closing colophon זֹאת תּוֹרַת (‘This is the instruction/law of,’ תּוֹרָה H8451; Swete LXX Οὗτος ὁ νόμος; cf. 6:13, 21; Lev 7:37; 14:54). Plural הַקְּנָאֹת (‘jealousies,’ H7068) acts as an abstract intensive plural encompassing all instances of marital suspicion."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "NUM-05-P3",
+      "is_poetry": false,
+      "analytical": "or [when] a man—a spirit of jealousy passes over him, and he is jealous of his wife—then he shall set the woman standing before YHWH, and the priest shall do to her all this instruction [law].",
+      "literary": "or when a spirit of jealousy comes over a man and he becomes jealous of his wife; then he shall set the woman before Yahweh, and the priest shall carry out upon her all this law.",
+      "dynamic": "or when a spirit of jealousy comes over a husband and he suspects his wife. He must bring her to stand before Yahweh, and the priest must carry out this entire procedure for her.",
+      "exegetical_note": "Override automated gloss ‘desire’ on אוֹ (H176, ‘or’). Here רוּחַ קִנְאָה (‘spirit of jealousy’) takes a feminine verb תַּעֲבֹר (contrast masculine עָבַר in v. 14). Swete LXX specifies τὴν γυναῖκα αὐτοῦ (‘his wife’) where MT reads articular הָאִשָּׁה (‘the woman’)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "NUM-05-P3",
+      "is_poetry": false,
+      "analytical": "And the man shall be free from iniquity, and that woman shall bear her iniquity.”",
+      "literary": "The man shall be free from iniquity, but that woman shall bear her iniquity.”",
+      "dynamic": "The husband will be free from any guilt, while that woman, if guilty, will bear the consequences of her own sin.”",
+      "exegetical_note": "Sixth and final Pentateuchal Qere Perpetuum הַהִוא in chapter 5 (#5, written ההוא, pointed 3fs). The closing clause frees the husband from liability for false accusation (וְנִקָּה ... מֵעָוֺן; Swete LXX ἀθῷος ... ἀπὸ ἁμαρτίας) when he submits an honest, unproven suspicion to Yahweh’s court rather than resorting to private retaliation, while תִּשָּׂא אֶת־עֲוֺנָהּ (‘shall bear her iniquity’; cf. Lev 5:1; 19:8; Num 9:13) applies the standard Priestly culpability formula solely in the event of guilt."
+    }
+  ]
+}

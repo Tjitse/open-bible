@@ -1,0 +1,194 @@
+{
+  "book_code": "NEH",
+  "book_name": "Nehemiah",
+  "chapter": 5,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NEH-05-P1",
+      "title": "The Outcry Against Oppressive Debt and Nehemiah’s Reform",
+      "start_verse": 1,
+      "end_verse": 13
+    },
+    {
+      "id": "NEH-05-P2",
+      "title": "Nehemiah’s Unselfish Governorship",
+      "start_verse": 14,
+      "end_verse": 19
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NEH-05-P1",
+      "is_poetry": false,
+      "analytical": "Now there was a great outcry of the people and their wives against their brothers, the Jews.",
+      "literary": "Now there arose a great outcry from the people and their wives against their Jewish brothers.",
+      "dynamic": "Then the people and their wives raised a loud outcry against their fellow Jews.",
+      "exegetical_note": "Masoretic paragraph start (1st of 2 in ch. 5: vv. 1, 9). Chapter 5 overview: 19 prose verses (328 Hebrew words), 1 occurrence of the Tetragrammaton (H3068: v. 13), 4 occurrences of אֱלֹהִים (H430: vv. 9, 13, 15, 19), and 2 Masoretic Ketiv/Qere pairs across 2 verses (vv. 7, 9), with full 19/19 alignment in Swete’s Septuagint (2 Esdras 15:1–19). Noun צַעֲקַת (צְעָקָה H6818, ‘outcry’; Swete LXX κραυγή) carries deep covenantal resonance, recalling the cry of the oppressed in Egypt and the Torah’s warning against exploiting vulnerable neighbors (Exod 3:7, 9; 22:22–26). The explicit inclusion of וּנְשֵׁיהֶם (‘and their wives,’ H802) underscores how famine, imperial taxation, and debt crisis struck household survival directly, while אֶל־אֲחֵיהֶם הַיְּהוּדִים (‘against their brothers, the Jews,’ H251 + H3064) frames the conflict as a painful breach of covenant kinship within Yehud."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NEH-05-P1",
+      "is_poetry": false,
+      "analytical": "And there were [some] who [were] saying, “Our sons and our daughters—we [are] many; so let us get grain, that we may eat and live!”",
+      "literary": "For there were some who said, “With our sons and our daughters, we are many; let us obtain grain, that we may eat and stay alive.”",
+      "dynamic": "Some of them were saying, “Between our sons and our daughters, there are so many of us; we must get grain so that we can eat and stay alive.”",
+      "exegetical_note": "Introduces the first of three distinct complaints (vv. 2, 3, 4) with existential formula וְיֵשׁ אֲשֶׁר אֹמְרִים (‘and there were some saying,’ H3426 + H834 + H559). Both MT and Swete LXX (πολλοί) read adjective רַבִּים (רַב H7227, ‘many’), depicting landless or subsistence families overwhelmed by the cost of feeding many mouths during scarcity (though some commentators have proposed emending רַבִּים to עֹרְבִים ‘pledging’ from v. 3). Cohortatives וְנִקְחָה (‘let us get,’ לָקַח H3947) and וְנֹאכְלָה (‘that we may eat,’ אָכַל H398), followed by וְנִחְיֶה (‘and live,’ חָיָה H2421), convey urgent survival desperation."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NEH-05-P1",
+      "is_poetry": false,
+      "analytical": "And there were [some] who [were] saying, “Our fields and our vineyards and our houses we [are] pledging, that we may get grain during the famine!”",
+      "literary": "There were also some who said, “We are pledging our fields, our vineyards, and our houses to secure grain in this famine.”",
+      "dynamic": "Others were saying, “We are having to mortgage our fields, our vineyards, and our homes just to get grain during this famine.”",
+      "exegetical_note": "The second group consists of smallholders forced to mortgage ancestral holdings to survive a crop failure. Qal active participle עֹרְבִים (עָרַב I H6148, ‘giving in pledge / mortgaging’; Swete LXX διεγγυῶμεν) governs the three fronted direct objects—שְׂדֹתֵינוּ וּכְרָמֵינוּ וּבָתֵּינוּ (‘our fields, our vineyards, and our houses,’ H7704 + H3754 + H1004). Closing prepositional phrase בָּרָעָב (‘in/because of the famine,’ רָעָב H7458) explains the immediate agricultural crisis; Swete LXX (2 Esdras 15:3) replaces בָּרָעָב with καὶ φαγόμεθα (‘and we shall eat’), harmonizing with v. 2."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NEH-05-P1",
+      "is_poetry": false,
+      "analytical": "And there were [some] who [were] saying, “We have borrowed silver for [the] tribute of the king [upon] our fields and our vineyards.",
+      "literary": "And still others said, “We have borrowed silver to pay the king’s tribute, against our fields and our vineyards.",
+      "dynamic": "Still others were saying, “We have had to borrow money against our fields and vineyards to pay the king’s tax.",
+      "exegetical_note": "The third group borrowed silver (Qal qatal לָוִינוּ, לָוָה H3867; כֶּסֶף H3701) to meet imperial Persian taxation: לְמִדַּת הַמֶּלֶךְ (‘for the tribute/tax of the king,’ מִדָּה II H4060, cognate with imperial Aramaic מִנְדָּה in Ezra 4:13, 20; 7:24; Swete LXX εἰς φόρους τοῦ βασιλέως). The final nouns שְׂדֹתֵינוּ וּכְרָמֵינוּ stand elliptically as collateral pledged against the cash loans (Swete LXX expands with καὶ οἰκίαι ἡμῶν from v. 3). Because Persian tribute had to be paid in weighed silver rather than agricultural produce, famine drove farmers straight into high-interest debt."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NEH-05-P1",
+      "is_poetry": false,
+      "analytical": "Now like [the] flesh of our brothers [is] our flesh; like their sons [are] our sons; yet behold, we [are] subduing our sons and our daughters for bondservants, and there are [some] of our daughters [already] subdued! And it is not in [the] power of our hand, while our fields and our vineyards belong-to others.”",
+      "literary": "Now our flesh is like the flesh of our brothers, and our children are like their children; yet now we are forcing our sons and our daughters into servitude, and some of our daughters have already been reduced to bondage. We are powerless to stop it, for our fields and our vineyards belong to others.”",
+      "dynamic": "Even though we share the same flesh and blood as our fellow countrymen, and our children are just like theirs, we are being forced to yield our sons and daughters into servitude, and some of our daughters are already held in bondage. We are completely powerless to stop it, because others now hold our fields and vineyards.”",
+      "exegetical_note": "Continues and climaxes the people’s direct speech from v. 4 with an appeal to covenant solidarity: כִּבְשַׂר אַחֵינוּ בְּשָׂרֵנוּ (‘like the flesh of our brothers is our flesh,’ בָּשָׂר H1320, echoing Gen 29:14; Isa 58:7). Both Qal active participle כֹבְשִׁים and Niphal passive participle נִכְבָּשׁוֹת derive from כָּבַשׁ (H3533, ‘subdue / force into bondage’; Swete LXX καταδυναστεύω), exposing the severe plight of indebted families whose daughters were especially vulnerable in creditors’ households (compare Exod 21:7–11; Lev 25:39–43). Idiom וְאֵין לְאֵל יָדֵנוּ (literally ‘and there is nothing to the power of our hand,’ אֵל H410 ‘strength/might’ + יָד H3027 ‘hand’; cf. Gen 31:29; Deut 28:32; Prov 3:27) denotes utter helplessness to redeem their children or land. At the end of the verse, Swete LXX (2 Esdras 15:5) reads τοῖς ἐντίμοις (‘to the nobles,’ reflecting Hebrew לַחֹרִים) where MT reads לַאֲחֵרִים (‘to others,’ אַחֵר H312)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NEH-05-P1",
+      "is_poetry": false,
+      "analytical": "And it burned [with anger] to me exceedingly when I heard their outcry and these words.",
+      "literary": "I was greatly angered when I heard their outcry and these words.",
+      "dynamic": "I became fiercely angry when I heard their outcry and these complaints.",
+      "exegetical_note": "Impersonal Qal wayyiqtol וַיִּחַר לִי מְאֹד (חָרָה H2734, literally ‘and it burned to me exceedingly’) expresses righteous indignation over covenant injustice (compare Gen 4:5; 1 Sam 15:11). Swete LXX (2 Esdras 15:6) softens the idiom to καὶ ἐλυπήθην σφόδρα (‘and I was exceedingly grieved’). Noun זַעֲקָתָם (זַעַק / זְעָקָה H2201) is an orthographic phonetic variant of צַעֲקַת (‘outcry,’ H6818) in v. 1."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NEH-05-P1",
+      "is_poetry": false,
+      "analytical": "And my heart took-counsel within me, and I contended with the nobles and with the deputies, and I said to them, “An exaction [of interest] each-man against his brother you [are] exacting!” And I set a great assembly against them,",
+      "literary": "After deliberating within myself, I confronted the nobles and the officials with a formal charge, saying to them, “Every one of you is charging interest to his own brother!” So I convened a great assembly against them",
+      "dynamic": "After thinking the matter over carefully, I confronted the nobles and officials and said to them, “Each of you is charging interest to your own fellow Jews!” Then I called a large public assembly to deal with them",
+      "exegetical_note": "Masoretic Ketiv/Qere pair: Ketiv נשאים (spelled with medial aleph as if from נָשָׂא H5375 ‘lift / impose a burden,’ echoing noun מַשָּׁא H4855) vs. Qere נֹשִׁים (Qal active participle of נָשָׁה H5383, ‘acting as creditors / exacting interest or pledge,’ violating Exod 22:24; Lev 25:35–37; Deut 23:20); the translation follows the Qere. Opening Niphal wayyiqtol וַיִּמָּלֵךְ לִבִּי עָלַי uses Late Biblical Hebrew / Aramaic מָלַךְ II (‘take counsel / deliberate,’ attested in Dan 4:24 and confirmed by Swete LXX ἐβουλεύσατο καρδία μου ἐπ᾽ ἐμέ), distinct from homograph מָלַךְ I (‘reign as king,’ H4427). Verb וָאָרִיבָה (רִיב H7378, ‘contend / bring legal charges’) confronts Nehemiah’s signature civic pair: הַחֹרִים (‘the nobles,’ H2715) and הַסְּגָנִים (‘the deputies/officials,’ H5461, an Akkadian loanword). Rare feminine noun קְהִלָּה (H6952, ‘assembly’; Swete LXX ἐκκλησία) occurs elsewhere in the Hebrew Bible only in Deut 33:4."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NEH-05-P1",
+      "is_poetry": false,
+      "analytical": "and I said to them, “We ourselves have bought-back our brothers the Jews who were sold to the nations according-to [the] sufficiency in us; yet will you even sell your brothers, so that they be sold to us?” And they kept-silent and did not find a word.",
+      "literary": "and said to them, “As far as our means allowed, we have redeemed our Jewish brothers who were sold to the nations; yet will you even sell your own brothers, so that they must be sold back to us?” They fell silent and could not find a word to say.",
+      "dynamic": "and said to them, “As far as we were able, we have redeemed our fellow Jews who had been sold to the surrounding nations. Now you are selling your own kindred, forcing us to buy them back again!” They kept silent, unable to find a single word in reply.",
+      "exegetical_note": "Emphatic independent pronouns אֲנַחְנוּ (‘we ourselves’) and וְגַם־אַתֶּם (‘and even you yourselves’) sharpen the moral contrast between redeeming kinsmen from foreign masters (Qal qatal קָנִינוּ, קָנָה H7069, ‘bought back’) and driving fellow Judeans into debt bondage (Qal yiqtol תִּמְכְּרוּ, מָכַר H4376). Prepositional phrase כְּדֵי בָנוּ (דַּי H1767, literally ‘according to the sufficiency in us,’ meaning ‘to the best of our means’; Swete LXX ἐν ἑκουσίῳ ἡμῶν ‘of our own free will’) underscores personal financial sacrifice. Niphal weqatal וְנִמְכְּרוּ־לָנוּ (‘so that they are sold to us’—omitted in Swete LXX) highlights the bitter irony that Nehemiah and his associates must repeatedly buy back kin whom Judean creditors force into servitude. Hiphil wayyiqtol וַיַּחֲרִישׁוּ (חָרַשׁ II H2790, ‘kept silent’) signals complete moral defeat."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NEH-05-P1",
+      "is_poetry": false,
+      "analytical": "And I said, “Not good [is] the thing which you [are] doing! Should you not walk in [the] fear of our God, on-account-of [the] reproach of the nations, our enemies?",
+      "literary": "Then I said, “What you are doing is not good. Ought you not to walk in the fear of our God, to avoid the reproach of the nations who are our enemies?",
+      "dynamic": "So I continued, “What you are doing is wrong. Should you not live in reverence for our God, so that we do not invite the scorn of our enemies among the nations?",
+      "exegetical_note": "Masoretic paragraph start (2nd of 2 in ch. 5). Masoretic Ketiv/Qere pair: Ketiv ויאמר (3ms ‘and he said’) vs. Qere וָאוֹמַר (1cs ‘and I said,’ matching Nehemiah’s first-person memoir and Swete LXX καὶ εἶπα; compare the identical K/Q pair at 7:3); the translation follows the Qere. Understated litotes לֹא־טוֹב הַדָּבָר (‘not good is the thing,’ H2896 + H1697) carries emphatic moral condemnation (cf. Exod 18:17; 1 Sam 26:16). Interrogative הֲלוֹא (‘ought you not?’) links inward piety—walking in יִרְאַת אֱלֹהֵינוּ (‘the fear of our God,’ H3374 + H430, echoing Lev 25:36, 43)—with public witness before hostile neighbors, where preposition מִן in מֵחֶרְפַּת הַגּוֹיִם (‘because of / to prevent the reproach of the nations,’ H2781 + H1471; Swete LXX omits הַגּוֹיִם) expresses preventive cause."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NEH-05-P1",
+      "is_poetry": false,
+      "analytical": "Moreover, I, my brothers, and my retainers [are] lending to them silver and grain; let us abandon, please, this exaction!",
+      "literary": "I too, along with my brothers and my retainers, have been lending them silver and grain. Let us abandon this practice of exacting interest.",
+      "dynamic": "I myself, along with my brothers and my attendants, have also been lending them money and grain. Let us put an end to this charging of interest!",
+      "exegetical_note": "Nehemiah includes himself, his kinsmen (אַחַי H251), and his household attendants (נְעָרַי, נַעַר H5288, ‘retainers / young men / servants’; Swete LXX οἱ γνωστοί μου ‘my acquaintances’) among those who had extended silver and grain on credit (Qal active participle נֹשִׁים, נָשָׁה H5383), setting a personal example of voluntary remission. Cohortative נַעַזְבָה־נָּא derives strictly from עָזַב I (H5800, ‘leave off / abandon / remit’; compare Swete LXX ἐνκατελίπομεν), distinct from homograph עָזַב II (‘restore / repair,’ used in 3:8, 34). Noun הַמַּשָּׁא (H4855, ‘this exaction / interest / debt claim’) reprises the accusation of v. 7."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NEH-05-P1",
+      "is_poetry": false,
+      "analytical": "Restore, please, to them as-of this-day their fields, their vineyards, their olive-groves, and their houses, and [the] hundredth [part] of the silver and the grain, the new-wine and the fresh-oil, which you [are] exacting from them.”",
+      "literary": "Restore to them this very day their fields, their vineyards, their olive groves, and their houses, along with the hundredth part of the silver, the grain, the new wine, and the fresh oil that you have been exacting from them.”",
+      "dynamic": "Give back to them this very day their fields, their vineyards, their olive groves, and their homes, as well as the percentage you have been charging them—the hundredth part of their silver, grain, new wine, and fresh oil.”",
+      "exegetical_note": "Hiphil imperative הָשִׁיבוּ נָא (שׁוּב H7725, ‘restore, please’) demands immediate restitution כְּהַיּוֹם (‘this very day’). The fourfold agricultural estate (fields, vineyards, olive groves, houses) is paired with the classic Deuteronomic triad of produce—דָּגָן (‘grain,’ H1715), תִּירוֹשׁ (‘new wine,’ H8492), and יִצְהָר (‘fresh oil,’ H3323; compare Deut 7:13; 11:14)—plus silver (כֶּסֶף H3701). Construct numeral וּמְאַת (‘and the hundredth [part] of,’ מֵאָה H3967) is widely understood as a 1 percent monthly interest charge (12 percent annually, well attested in Persian-period Mesopotamian and Aramaic loan contracts); some scholars compare Swete LXX καὶ ἀπὸ τοῦ ἀργυρίου (‘and from the silver’), suggesting an original or alternate reading וּמַשַּׁאת (‘and the exaction of’). Note that Swete LXX also omits הַיִּצְהָר (‘the fresh oil’) and renders the final clause as an imperative ἐξενέγκατε ἑαυτοῖς (‘bring out for yourselves’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NEH-05-P1",
+      "is_poetry": false,
+      "analytical": "And they said, “We will restore [them], and from them we will not seek [anything]; thus we will do, just-as you [are] saying.” Then I summoned the priests and made-them-swear to do according-to this word.",
+      "literary": "And they said, “We will restore these things and require nothing more from them; we will do just as you say.” Then I summoned the priests and placed the nobles and officials under oath to carry out this promise.",
+      "dynamic": "They answered, “We will give everything back and demand nothing further from them. We will do exactly as you say.” Then I called in the priests and made the nobles and officials swear an oath to keep this promise.",
+      "exegetical_note": "The creditors’ unconditional capitulation echoes Nehemiah’s imperative directly (Hiphil yiqtol נָשִׁיב ‘we will restore,’ שׁוּב H7725; Piel לֹא נְבַקֵּשׁ ‘we will not seek/demand,’ בָּקַשׁ H1245). Not content with verbal assent, Nehemiah summons the priests (הַכֹּהֲנִים H3548) to witness a binding sacred oath: Hiphil wayyiqtol וָאַשְׁבִּיעֵם (שָׁבַע H7650, ‘I made them swear’; Swete LXX ὥρκισα αὐτούς), where the 3mp object suffix refers to the nobles and officials who had just spoken (compare Ezra 10:5)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NEH-05-P1",
+      "is_poetry": false,
+      "analytical": "Also I shook-out the fold-of-my-garment and said, “Thus may God shake-out every man who does not establish this word from his house and from his labor; and thus may he be shaken-out and empty!” And all the assembly said, “Amen!” and praised YHWH. And the people did according-to this word.",
+      "literary": "I also shook out the fold of my garment and said, “In this same way may God shake out from his house and from his earnings every man who fails to uphold this pledge; so may he be shaken out and left empty!” Then all the assembly said, “Amen,” and praised Yahweh, and the people fulfilled what they had pledged.",
+      "dynamic": "I also shook out the fold of my robe and declared, “In the same way, may God shake out of his home and property everyone who fails to keep this promise! May that person be shaken out and left completely empty!” The entire assembly responded, “Amen!” and praised Yahweh. And the people carried out their promise.",
+      "exegetical_note": "Contains the sole occurrence of the Tetragrammaton (יְהוָה H3068, rendered ‘YHWH’ in the analytical version and ‘Yahweh’ in the literary and dynamic versions; Swete LXX τὸν κύριον) in Nehemiah 5–7. Nehemiah seals the oath with a vivid prophetic sign-act built on a threefold repetition of נָעַר (H5287, ‘shake out’; Swete LXX ἐκτινάσσω): Qal נָעַרְתִּי (‘I shook out’), Piel jussive יְנַעֵר (‘may God shake out’), and Qal passive participle נָעוּר (‘shaken out’). Rare noun חָצְנִי (חֹצֶן H2684, ‘fold of garment / bosom-pocket’; Swete LXX ἀναβολήν ‘mantle’) refers to the gathered fold above the sash used as a carrying pouch (compare Ps 129:7; Isa 49:22; and Paul’s parallel gesture in Acts 18:6). Hiphil יָקִים derives from קוּם (H6965, ‘establish / fulfill / keep [a promise]’), and יְגִיעוֹ (H3018, ‘his labor / earnings / property’) pairs with בֵּיתוֹ (‘his house’). Uses קָהָל (H6951, ‘assembly’; Swete LXX ἐκκλησία), whose liturgical response אָמֵן (‘Amen,’ H543, confirming a covenant self-curse as in Deut 27:15–26) leads into Piel וַיְהַלְלוּ (הָלַל II H1984, ‘praised’) and concrete obedience."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NEH-05-P2",
+      "is_poetry": false,
+      "analytical": "Moreover, from [the] day that he appointed me to be their governor in [the] land of Judah, from [the] twentieth year even until [the] thirty-second year of Artaxerxes the king—twelve years—I and my brothers did not eat [the] bread of the governor.",
+      "literary": "Moreover, from the day that I was appointed to be their governor in the land of Judah, from the twentieth year to the thirty-second year of King Artaxerxes—twelve years—neither I nor my brothers ate the food allowance of the governor.",
+      "dynamic": "Furthermore, from the day the king appointed me to serve as governor in the land of Judah—from the twentieth year until the thirty-second year of King Artaxerxes, twelve years in all—neither I nor my relatives ever claimed the governor’s food allowance.",
+      "exegetical_note": "Opens Nehemiah’s retrospective summary of his entire twelve-year first term as Persian-appointed governor of Yehud—from the twentieth to the thirty-second year of King Artaxerxes I (445–433 BCE; compare 2:1; 13:6)—demonstrating that this memoir entry was composed or finalized at or after the close of his first governorship. Singular Piel qatal צִוָּה (‘he appointed/commanded,’ H6680) has the king as implied subject, and singular Qal qatal אָכַלְתִּי (‘I ate,’ H398) agrees with the lead pronoun אֲנִי in אֲנִי וְאַחַי (‘I and my brothers’). Noun פֶּחָה (H6346, Akkadian loanword pāḫatu, ‘governor’) appears twice: פֶּחָם (‘their governor’) and לֶחֶם הַפֶּחָה (‘the bread/food allowance of the governor,’ H3899, denoting the provincial tax-in-kind supporting the governor’s household). Curiously, Swete LXX (2 Esdras 15:14) renders לֶחֶם הַפֶּחָה as βίαν αὐτῶν (‘their extortion/force,’ echoed in vv. 15 and 18) and transcribes Artaxerxes as Ἀρσεναθά."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NEH-05-P2",
+      "is_poetry": false,
+      "analytical": "Now the former governors who [were] before me laid-heavy-burdens upon the people and took from them for bread and wine, besides forty shekels of silver; even their retainers domineered over the people. Yet I did not do thus, because-of [the] fear of God.",
+      "literary": "The former governors who preceded me laid heavy burdens upon the people and took from them food and wine, besides forty shekels of silver; even their servants lorded it over the people. But I did not act in that way, out of fear of God.",
+      "dynamic": "The earlier governors who preceded me had placed heavy burdens on the people, demanding forty shekels of silver from them in addition to food and wine; even their attendants oppressed the people. Out of reverence for God, however, I refused to act that way.",
+      "exegetical_note": "Contrasts Nehemiah’s restraint with הַפַּחוֹת הָרִאשֹׁנִים (‘the former governors,’ H6346 + H7223, referring to his predecessors in Yehud), who Hiphil הִכְבִּידוּ (כָּבַד H3513, ‘laid heavy burdens’) upon the population. Preposition אַחַר (H310, literally ‘after / besides’) before כֶּסֶף־שְׁקָלִים אַרְבָּעִים (‘forty shekels of silver,’ roughly 450 grams, likely a daily levy) is widely read as ‘besides / in addition to’ (some commentators suggest an original reading אֶחָד ‘each [day],’ whereas Swete LXX renders ἔσχατον ἀργύριον, δίδραχμα τεσσεράκοντα ‘lastly silver, forty didrachmas’). Notably, Swete LXX (2 Esdras 15:15) misreads הַפַּחוֹת as τὰς βίας (‘the extortions’) and confuses נַעֲרֵיהֶם (‘their retainers/servants,’ H5288) with the verb נָעַר (‘shake out’) from v. 13, rendering οἱ ἐκτετιναγμένοι αὐτῶν (‘their shaken-out ones’). Verb שָׁלְטוּ (שָׁלַט H7980, ‘domineered / lorded it over’) is a Late Biblical Hebrew / Aramaic verb of harsh authority. Nehemiah anchors his civic ethics explicitly in יִרְאַת אֱלֹהִים (‘the fear of God,’ H3374 + H430)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NEH-05-P2",
+      "is_poetry": false,
+      "analytical": "And also in [the] work of this wall I held-fast, and a field we did not buy; and all my retainers [were] gathered there over the work.",
+      "literary": "I also applied myself steadfastly to the work on this wall, and we bought no field; all my retainers as well were assembled there at the task.",
+      "dynamic": "Instead, I devoted myself to the work on this wall, and we did not buy up any land. All my attendants were stationed there to help with the construction.",
+      "exegetical_note": "Hiphil qatal הֶחֱזַקְתִּי (חָזַק H2388, ‘I held fast / persevered / applied myself firmly’—the exact verb used throughout ch. 3 for repairing the wall!) highlights Nehemiah’s hands-on commitment (Swete LXX 2 Esdras 15:16 surprisingly inserts a negative, οὐκ ἐκράτησα ‘I did not take hold,’ and omits נְעָרַי ‘my retainers’). Clause וְשָׂדֶה לֹא קָנִינוּ (‘and a field we did not buy,’ H7704 + H7069) underscores that Nehemiah and his entourage refused to exploit the economic crisis by purchasing distressed land from indebted Judeans (compare vv. 3–5)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NEH-05-P2",
+      "is_poetry": false,
+      "analytical": "And the Jews and the deputies—one hundred and fifty men—and those coming to us from the nations which [were] around us, [were] at my table.",
+      "literary": "At my table sat one hundred fifty Jews and officials, in addition to those who came to us from the surrounding nations.",
+      "dynamic": "In addition, one hundred fifty Jews and local officials regularly ate at my table, besides visitors who came to us from the surrounding nations.",
+      "exegetical_note": "Details the scale of Nehemiah’s daily gubernatorial hospitality: 150 Judean elders and officials (הַיְּהוּדִים וְהַסְּגָנִים, H3064 + H5461; Swete LXX omits וְהַסְּגָנִים) plus envoys and visitors arriving from neighboring provinces (הַבָּאִים אֵלֵינוּ מִן־הַגּוֹיִם אֲשֶׁר־סְבִיבֹתֵינוּ), all provisioned עַל־שֻׁלְחָנִי (‘at my table,’ שֻׁלְחָן H7979) out of Nehemiah’s private resources rather than provincial levies."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NEH-05-P2",
+      "is_poetry": false,
+      "analytical": "And what was prepared for one day—one ox, six choice sheep, and birds—were prepared for me, and between ten days [every ten days] all-kinds-of wine in abundance; yet with this, [the] bread of the governor I did not seek, because the service was heavy upon this people.",
+      "literary": "Each day’s provision included one ox, six choice sheep, and fowl, and every ten days an abundant supply of wine of every kind. Yet despite all this, I did not claim the governor’s food allowance, for the burden of service lay heavy upon this people.",
+      "dynamic": "Each day one ox, six choice sheep, and poultry were prepared at my expense, and every ten days an abundant supply of all kinds of wine was brought in. Despite all this, I never demanded the governor’s food allowance, because the burden of labor already weighed so heavily on this people.",
+      "exegetical_note": "Periphrastic Niphal participle הָיָה נַעֲשֶׂה (‘was habitually prepared,’ H1961 + H6213) and Niphal qatal נַעֲשׂוּ־לִי (‘were prepared for me’) describe the daily banquet rations: one ox (שׁוֹר H7794), six select sheep (צֹאן שֵׁשׁ־בְּרֻרוֹת, Qal passive participle of בָּרַר H1305 ‘selected/choice’), and fowl (צִפֳּרִים H6833; Swete LXX 2 Esdras 15:18 omits the numeral six and replaces birds with καὶ χίμαρος ‘and a he-goat’). Temporal idiom וּבֵין עֲשֶׂרֶת יָמִים (‘at intervals of ten days,’ בֵּין H996) records periodic restocking of wine in abundance (Hiphil infinitive absolute לְהַרְבֵּה, רָבָה H7235). Closing rationale כִּי־כָבְדָה הָעֲבֹדָה עַל־הָעָם הַזֶּה (‘because the service/labor was heavy upon this people,’ כָּבַד H3513 + עֲבֹדָה H5656; Swete LXX βαρεῖα ἡ δουλία) connects Nehemiah’s self-denial to the exhausting wall construction and imperial tax load."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NEH-05-P2",
+      "is_poetry": false,
+      "analytical": "Remember for me, O my God, for good, all that I have done for this people.",
+      "literary": "Remember me for good, O my God, for all that I have done for this people.",
+      "dynamic": "Remember me with favor, O my God, for all that I have done on behalf of this people.",
+      "exegetical_note": "Introduces Nehemiah’s signature memoir prayer refrain: lengthened Qal imperative זָכְרָה־לִּי אֱלֹהַי לְטוֹבָה (‘remember for me, O my God, for good,’ זָכַר H2142 + אֱלֹהִים H430 + טוֹבָה H2896; Swete LXX μνήσθητί μου ὁ θεὸς εἰς ἀγαθόν), which recurs in 13:14, 22, 31 (and in inverted judgment form against his adversaries in 6:14; 13:29). In biblical usage, divine ‘remembrance’ denotes active covenantal regard and gracious recompense rather than mere mental recall."
+    }
+  ]
+}

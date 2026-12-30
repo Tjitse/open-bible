@@ -1,0 +1,149 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 140,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-140-P1",
+      "title": "Plea for Rescue From Violent Plotters and Viper-Like Slander",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "PSA-140-P2",
+      "title": "Appeal to Yahweh the Warrior-Shield and Assurance of Justice for the Poor",
+      "start_verse": 7,
+      "end_verse": 14
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-140-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster]. A psalm [melody] of David.",
+      "literary": "For the choirmaster. A psalm of David.",
+      "dynamic": "For the choir director. A psalm of David.",
+      "exegetical_note": "Masoretic paragraph start; MT 140:1 [EV heading] (Category A1 standalone prose superscription: non-poetic prose, 0 newlines; EV verse numbers shift by −1 across vv. 2–14 [EV 140:1–13], while Swete 139:1–14 shifts chapter numbering by −1 with 1:1 verse alignment!). Chapter 140 overview: 14 MT verses (1 prose heading + 13 poetic verses, 116 WLC tokens), 6 occurrences of H3068 יְהוָה (vv. 2, 5, 7 [2×], 9, 13) + 1 INVERTED H3069 יְהֹוִה אֲדֹנָי (v. 8 [EV 140:7]), 3 occurrences of H5542 סֶלָה (‘Selah,’ vv. 4, 6, 9), and 3 Masoretic Ketiv/Qere pairs (vv. 10 [WLC n=k], 11, 13). Standard Davidic liturgical heading לַמְנַצֵּחַ מִזְמוֹר לְדָוִד (H5329 + H4210 + H1732); Swete 139:1 reads (Εἰς τὸ τέλος· τῷ Δαυεὶδ ψαλμός.)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-140-P1",
+      "is_poetry": true,
+      "analytical": "Deliver me, YHWH, from an evil man;\nfrom a man of violences preserve me—",
+      "literary": "Deliver me, Yahweh, from evil people;\npreserve me from men of violence—",
+      "dynamic": "Rescue me, Yahweh, from evil people;\nkeep me safe from violent predators—",
+      "exegetical_note": "MT 140:2 [EV 140:1]; Swete 139:2 (Ἐξελοῦ με, Κύριε, ἐξ ἀνθρώπου πονηροῦ, ἀπὸ ἀνδρὸς ἀδίκου ῥῦσαί με,). First of 6 occurrences of H3068 יְהוָה in ch. 140. Opens a Davidic protective lament framing vv. 2 and 5 with near-identical pleas: Piel imperative חַלְּצֵנִי (חָלַץ ‘pull out, rescue, deliver,’ H2502) and Qal yiqtol תִּנְצְרֵנִי (נָצַר ‘watch over, guard, preserve,’ H5341). Collective singular אָדָם רָע (‘evil man/people,’ H120 + H7451) parallels intensive plural construct אִישׁ חֲמָסִים (‘man of violent deeds,’ H376 + H2555; cf. 2 Sam 22:49; Ps 18:49), immediately resumed with plural verbs in v. 3."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-140-P1",
+      "is_poetry": true,
+      "analytical": "who have devised evils in [the] heart;\nall [the] day they stir-up wars.",
+      "literary": "those who plot evil schemes in their hearts\nand continually stir up strife and war.",
+      "dynamic": "who spend their time plotting evil in their hearts\nand stirring up conflict day after day.",
+      "exegetical_note": "MT 140:3 [EV 140:2]; Swete 139:3 (οἵτινες ἐλογίσαντο ἀδικίας ἐν καρδίᾳ, ὅλην τὴν ἡμέραν παρετάσσοντο πολέμους·). Override erroneous automated OSHB gloss ‘dread’ (homograph גּוּר III) on Qal yiqtol יָגוּרוּ (BDB גּוּר II ‘stir up strife, attack, band together for war,’ H1481; cf. Ps 56:7; 59:4; Isa 54:15; corroborated by Swete παρετάσσοντο πολέμους ‘drew up battle-lines for wars’!). Relative אֲשֶׁר + plural חָשְׁבוּ (‘they devised,’ H2803) confirms the collective plural sense of the singular nouns in v. 2."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-140-P1",
+      "is_poetry": true,
+      "analytical": "They have sharpened their tongue like a serpent;\n[the] venom of a viper [is] under their lips.\nSelah",
+      "literary": "They sharpen their tongues like a serpent;\nthe venom of vipers lies beneath their lips.\nSelah",
+      "dynamic": "They sharpen their tongues like a deadly serpent;\nviper venom drips from beneath their lips.\nSelah",
+      "exegetical_note": "MT 140:4 [EV 140:3]; Swete 139:4 (ἠκόνησαν γλῶσσαν αὐτῶν ὡσεὶ ὄφεως, ἰὸς ἀσπίδων ὑπὸ τὰ χείλη αὐτῶν. διάψαλμα.). First of 3 occurrences of H5542 סֶלָה (‘Selah,’ musical/liturgical pause, Swete διάψαλμα) in ch. 140, placed on its own dedicated final line across all three tiers. VERIFIED NT CITATION: The Swete Greek rendering of colon 2 (ἰὸς ἀσπίδων ὑπὸ τὰ χείλη αὐτῶν) is quoted verbatim by Paul in Romans 3:13 (SR: “Ἰὸς ἀσπίδων ὑπὸ τὰ χείλη αὐτῶν”, drawn from the composite LXX catena appended to Swete Ps 13:3!). Hapax legomenon עַכְשׁוּב (H5919, BDB ‘asp, viper’; Swete ἀσπίδων) pairs with חֲמַת (חֵמָה ‘burning venom,’ H2534; cf. Deut 32:33; Ps 58:5) and archaic poetic 3mp suffix -mô on שְׂפָתֵימוֹ (‘their lips,’ H8193, echoed in v. 10)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-140-P1",
+      "is_poetry": true,
+      "analytical": "Keep me, YHWH, from [the] hands of [the] wicked-one;\nfrom a man of violences preserve me—\nwho have devised to thrust-aside my footsteps.",
+      "literary": "Guard me, Yahweh, from the hands of the wicked;\npreserve me from men of violence,\nwho have planned to trip up my feet.",
+      "dynamic": "Protect me, Yahweh, from the grip of the wicked;\nkeep me safe from violent people,\nwho have plotted to knock me off my feet.",
+      "exegetical_note": "MT 140:5 [EV 140:4]; Swete 139:5 (φύλαξόν με, Κύριε, ἐκ χειρὸς ἁμαρτωλοῦ, ἀπὸ ἀνθρώπων ἀδίκων ἐξελοῦ με, οἵτινες ἐλογίσαντο ὑποσκελίσαι τὰ διαβήματά μου·). Second of 6 occurrences of H3068 יְהוָה in ch. 140; WLC marks a paseq divider after יְהוָה. Echoes the protective refrain of v. 2 while escalating from verbal venom (v. 4) to covert ambushes (vv. 5–6): Qal infinitive לִדְחוֹת (דָּחָה ‘push, thrust down, trip up,’ H1760; Swete ὑποσκελίσαι) targets פְּעָמָי (‘my steps/footsteps,’ H6471)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-140-P1",
+      "is_poetry": true,
+      "analytical": "[The] proud have hidden a trap for me, and cords;\nthey have spread a net by [the] side of [the] path;\nsnares they have set for me.\nSelah",
+      "literary": "The arrogant have concealed a trap and cords for me;\nthey have spread a net beside the path;\nthey have set snares along my way.\nSelah",
+      "dynamic": "Arrogant enemies have hidden a trap and ropes for me;\nthey have stretched a net right beside the trail\nand planted snares to catch me.\nSelah",
+      "exegetical_note": "MT 140:6 [EV 140:5]; Swete 139:6 (ἔκρυψαν ὑπερήφανοι παγίδα μοι, καὶ σχοινία διέτειναν, παγίδας τοῖς ποσίν μου· ἐχόμενα τρίβου σκάνδαλον ἔθεντό μοι. διάψαλμα.). Second of 3 occurrences of H5542 סֶלָה (‘Selah’) in ch. 140, placed on its own dedicated final line across all three tiers; WLC marks a paseq divider after גֵאִים. Override erroneous automated OSHB gloss ‘pain; pang’ (homograph חֵבֶל) on token 5 וַחֲבָלִים (BDB חֶבֶל I ‘cord, rope,’ H2256; confirmed directly by Swete σχοινία and parallel hunting terms פַּח ‘bird-trap,’ H6341, רֶשֶׁת ‘net,’ H7568, and מֹקְשִׁים ‘snares,’ H4170!). Idiom לְיַד־מַעְגָּל (‘at the hand/edge of the track/path,’ H3027 + H4570; cf. Ps 141:9; 142:4) depicts a hunter’s roadside ambush."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-140-P2",
+      "is_poetry": true,
+      "analytical": "I have said to YHWH, “My God [are] you”;\ngive-ear, YHWH, [to the] voice of my supplications!",
+      "literary": "I say to Yahweh, “You are my God”;\ngive ear, Yahweh, to the voice of my pleas for mercy!",
+      "dynamic": "I declare to Yahweh, “You are my God!”\nListen closely, Yahweh, to the sound of my desperate pleas!",
+      "exegetical_note": "MT 140:7 [EV 140:6]; Swete 139:7 (εἶπα τῷ κυρίῳ Θεός μου εἶ σύ· ἐνώτισαι, Κύριε, τὴν φωνὴν τῆς δεήσεώς μου.). Third and fourth of 6 occurrences of H3068 יְהוָה in ch. 140—both preserved explicitly across all three tiers. Pivots the psalm from complaint (vv. 2–6) to personal covenant trust (cf. Ps 16:2; 31:15): אֵלִי אָתָּה (‘You are my God,’ H410) + lengthened Hiphil imperative הַאֲזִינָה (אָזַן ‘give ear, listen attentively,’ H238) to קוֹל תַּחֲנוּנָי (‘the voice of my supplications for grace,’ H6963 + H8469; cf. Ps 28:2, 6)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-140-P2",
+      "is_poetry": true,
+      "analytical": "YHWH my Lord, [the] strength of my salvation,\nyou have covered [shielded] my head in [the] day of weapons [battle].",
+      "literary": "Yahweh my Lord, the strength of my salvation,\nyou have shielded my head on the day of battle.",
+      "dynamic": "Yahweh my Sovereign, the mighty strength who saves me,\nyou protected my head on the day weapons clashed.",
+      "exegetical_note": "MT 140:8 [EV 140:7]; Swete 139:8 (Κύριε κύριε, δύναμις τῆς σωτηρίας μου, ἐπεσκίασας ἐπὶ τὴν κεφαλήν μου ἐν ἡμέρᾳ πολέμου.). INVERTED COMPOUND DIVINE TITLE H3069 + H136 (3rd of only 4 inverted יְהוִה אֲדֹנָי pairs in the Psalter, alongside Ps 68:21; 109:21; 141:8!): WLC points יְהֹוִה (H3069) with the vowels of אֱלֹהִים immediately before אֲדֹנָי (H136; Swete Κύριε κύριε), locked as ‘YHWH my Lord’ (OAV), ‘Yahweh my Lord’ (OLV), and ‘Yahweh my Sovereign’ (ODV). Override OSHB ‘Rôsh’ on לְרֹאשִׁי (‘my head,’ H7218). Qal סַכֹּתָה is BDB סָכַךְ I (‘overshadow, screen, cover protectively,’ H5526; Swete ἐπεσκίασας—contrast homograph סָכַךְ II ‘weave’ in Ps 139:13!), picturing Yahweh as a warrior’s helmet/shield בְּיוֹם נָשֶׁק (‘in the day of weapons/armed battle,’ H5402; cf. Eph 6:17)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-140-P2",
+      "is_poetry": true,
+      "analytical": "Do not grant, YHWH, [the] desires of [the] wicked-one;\nhis scheme do not promote, [so that] they may not be-exalted.\nSelah",
+      "literary": "Do not grant, Yahweh, the desires of the wicked;\ndo not advance his evil plot, so they are not exalted.\nSelah",
+      "dynamic": "Yahweh, do not grant the desires of the wicked;\ndo not let their schemes succeed, or they will grow proud.\nSelah",
+      "exegetical_note": "MT 140:9 [EV 140:8]; Swete 139:9 (μὴ παραδῷς με, Κύριε, ἀπὸ τῆς ἐπιθυμίας μου ἁμαρτωλῷ· διελογίσαντο κατ᾽ ἐμοῦ, μὴ ἐγκαταλίπῃς με, μή ποτε ὑψωθῶσιν. διάψαλμα.). Fifth of 6 occurrences of H3068 יְהוָה and third/final occurrence of H5542 סֶלָה (‘Selah’) in ch. 140, placed on its own dedicated final line across all three tiers. Hapax plural construct מַאֲוַיֵּי (מַאֲוַי ‘desire, craving,’ H3970) parallels hapax זְמָמוֹ (זָמָם ‘evil device, plot,’ H2162) governed by Hiphil jussive אַל־תָּפֵק (BDB פּוּק II ‘bring out, promote, let succeed,’ H6329). Terse asyndetic Qal yiqtol יָרוּמוּ (רוּם ‘be lifted up, grow arrogant,’ H7311) functions as a compressed negative result clause (‘lest they exalt themselves,’ confirmed by Swete μή ποτε ὑψωθῶσιν; note Swete read colon 1 quite differently as ‘do not hand me over to a sinner’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-140-P2",
+      "is_poetry": true,
+      "analytical": "[As for the] head of those-surrounding me,\n[the] mischief of their lips—let it cover them!",
+      "literary": "As for the heads of those who surround me,\nmay the mischief of their own lips overwhelm them!",
+      "dynamic": "As for the heads of the enemies surrounding me,\nmay the destructive lies of their own lips bury them!",
+      "exegetical_note": "MT 140:10 [EV 140:9]; Swete 139:10 (ἡ κεφαλὴ τοῦ κυκλώματος αὐτῶν, κόπος τῶν χειλέων αὐτῶν καλύψει αὐτούς.). MASORETIC KETIV/QERE (#3 of 5 in Batch B24): Token 5 prints Ketiv יכסומו (plural Piel ‘let them cover them,’ with WLC consonantal note n=k noting Codex L vs. BHS) vs. Qere יְכַסֵּמוֹ (singular Piel jussive of כָּסָה H3680 + archaic poetic 3mp suffix -mô, ‘let [the mischief of their lips] cover them,’ corroborated by Swete singular καλύψει αὐτούς!). Primary tiers strictly follow Qere יְכַסֵּמוֹ. Override OSHB ‘Rôsh’ on רֹאשׁ (‘head,’ H7218; note some construe רֹאשׁ with יָרוּמוּ in v. 9 as ‘let not those who surround me lift up the head,’ while MT cantillation places the verse division before רֹאשׁ as casus pendens). Hiphil participle מְסִבָּי (‘those surrounding me,’ H4524) + עֲמַל שְׂפָתֵימוֹ (‘trouble/mischief of their lips,’ H5999 + H8193) invokes talionic reversal of the poisonous speech in v. 4."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-140-P2",
+      "is_poetry": true,
+      "analytical": "Let burning-coals fall upon them;\ninto the fire let him cast them,\ninto watery-pits, [that] they may not rise!",
+      "literary": "May burning coals rain down upon them;\nmay they be cast into the fire,\ninto deep watery pits, never to rise again!",
+      "dynamic": "May burning coals pour down upon them;\nmay they be hurled into the fire,\ninto deep miry pits from which they can never rise!",
+      "exegetical_note": "MT 140:11 [EV 140:10]; Swete 139:11 (πεσοῦνται ἐπ᾽ αὐτοὺς ἄνθρακες πυρὸς ἐπὶ τῆς γῆς, καὶ καταβαλεῖς αὐτούς. ἐν ταλαιπωρίαις οὐ μὴ ὑποστῶσιν·). MASORETIC KETIV/QERE (#4 of 5 in Batch B24): Token 1 prints Ketiv ימיטו (Hiphil ‘let them drop/cause to fall’) vs. Qere יִמּוֹטוּ (Niphal yiqtol/jussive of מוֹט H4131, ‘let [burning coals] fall/be shaken down,’ corroborated by Swete intransitive πεσοῦνται!). Primary tiers strictly follow Qere יִמּוֹטוּ. Override OSHB ‘forasmuch as’ on עֲלֵיהֶם (H5921) and ‘Leb Qamay’ on יָקוּמוּ (קוּם ‘rise,’ H6965). Pairs גֶּחָלִים (‘burning coals,’ H1513; cf. Ps 18:13; 120:4) and אֵשׁ (‘fire,’ H784, recalling Sodom’s judgment in Gen 19:24) with hapax legomenon בְּמַהֲמֹרוֹת (BDB מַהֲמֹרָה ‘flood, watery pit,’ H4113; Swete ἐν ταλαιπωρίαις ‘in miseries’) + poetic negative בַּל (H1077)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-140-P2",
+      "is_poetry": true,
+      "analytical": "A man of tongue—let him not be-established in the earth;\na man of violence—let evil hunt him with blow-upon-blow!",
+      "literary": "Let not the slanderer be established in the land;\nmay evil hunt down the violent man to sudden ruin!",
+      "dynamic": "Do not let the slanderer gain a foothold in the land;\nlet disaster hunt the violent person relentlessly until he collapses!",
+      "exegetical_note": "MT 140:12 [EV 140:11]; Swete 139:12 (ἄνδρα ἄδικον κακὰ θηρεύσει εἰς καταφθοράν.). Override erroneous automated OSHB gloss ‘supply oneself with provisions’ (denominative צִיד) on Qal jussive יְצוּדֶנּוּ (BDB צוּד I ‘hunt, pursue as prey,’ H6679; confirmed directly by Swete θηρεύσει!). Idiom אִישׁ לָשׁוֹן (‘man of tongue,’ i.e., malicious slanderer, H376 + H3956; note Swete 139:12 omits the entire first colon!) contrasts with אִישׁ־חָמָס (‘man of violence,’ echoing vv. 2, 5). Hapax plural לְמַדְחֵפֹת (BDB מַדְחֵפָה ‘thrust, push, blow upon blow,’ H4073, from דָּחַף ‘drive headlong’; Swete εἰς καταφθοράν ‘to destruction’) depicts relentless pursuit by evil itself (רָע, H7451)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-140-P2",
+      "is_poetry": true,
+      "analytical": "I know that YHWH will execute [the] cause of [the] afflicted,\n[the] justice of [the] needy.",
+      "literary": "I know that Yahweh defends the cause of the oppressed\nand renders justice for the needy.",
+      "dynamic": "I know for certain that Yahweh upholds the cause of the oppressed\nand secures justice for the needy.",
+      "exegetical_note": "MT 140:13 [EV 140:12]; Swete 139:13 (ἔγνων ὅτι ποιήσει Κύριος τὴν κρίσιν τοῦ πτωχοῦ καὶ τὴν δίκην τῶν πενήτων.). Sixth and final occurrence of H3068 יְהוָה in ch. 140. MASORETIC KETIV/QERE (#5 of 5 in Batch B24): Token 1 prints defective Ketiv ידעת (lacking final yod, graphically resembling 2ms) vs. Qere יָדַעְתִּי (standard 1cs Qal qatal ‘I know,’ corroborated by Swete ἔγνων and echoing Ps 135:5!). Primary tiers strictly follow Qere יָדַעְתִּי. Confident forensic idiom יַעֲשֶׂה ... דִּין ... מִשְׁפַּט (‘execute the legal cause ... justice,’ H6213 + H1779 + H4941; cf. Deut 10:18; Ps 9:5) vindicates עָנִי (‘afflicted/poor,’ H6041) and אֶבְיֹנִים (‘the needy,’ H34)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-140-P2",
+      "is_poetry": true,
+      "analytical": "Surely [the] righteous will give-thanks to your name;\n[the] upright will dwell before your face [presence].",
+      "literary": "Surely the righteous will thank your name;\nthe upright will abide in your presence.",
+      "dynamic": "Surely the righteous will give thanks to your name,\nand the upright will live in your presence.",
+      "exegetical_note": "MT 140:14 [EV 140:13]; Swete 139:14 (πλὴν δίκαιοι ἐξομολογήσονται τῷ ὀνόματί σου, καὶ κατοικήσουσιν εὐθεῖς ἐν τῷ προσώπῳ σου.). Override OSHB ‘throw’ on Hiphil יוֹדוּ (יָדָה H3034, ‘give thanks’). Affirmative particle אַךְ (‘surely, indeed,’ H389; cf. Ps 73:1) seals the lament with serene eschatological and temple confidence: צַדִּיקִים (‘the righteous,’ H6662) and יְשָׁרִים (‘the upright,’ H3477) will not merely survive their enemies’ traps, but dwell (יֵשְׁבוּ, יָשַׁב H3427) אֶת־פָּנֶיךָ (‘with/before your face [presence],’ preposition אֵת H854 + פָּנִים H6440; cf. Ps 16:11; 23:6)."
+    }
+  ]
+}

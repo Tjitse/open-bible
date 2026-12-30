@@ -1,0 +1,107 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 112,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-112-P1",
+      "title": "The Flourishing and Steadfastness of the One Who Fears Yahweh",
+      "start_verse": 1,
+      "end_verse": 10
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-112-P1",
+      "is_poetry": true,
+      "analytical": "Praise Yah!\nBlessed [How-happy] [is the] man fearing YHWH,\nin his commandments he delights exceedingly.",
+      "literary": "Praise Yah!\nHow blessed is the one who fears Yahweh,\ndelighting deeply in his commandments.",
+      "dynamic": "Hallelujah!\nHow fortunate is the person who reveres Yahweh\nand finds deep joy in keeping his commands.",
+      "exegetical_note": "Masoretic paragraph start; MT 112:1 = EV 112:1 (Category C untitled acrostic psalm, 1:1 MT=EV throughout; Swete 111:1–10 shifts chapter numbering by −1). Chapter 112 overview: 10 poetic verses (79 WLC tokens), 2 occurrences of H3068 יְהוָה (vv. 1, 7), and 1 occurrence of H3050 יָהּ (liturgical imperative הַלְלוּ יָהּ here). Twin colon-by-colon 22-letter alphabetic acrostic paired directly with Psalm 111: following the opening invocation הַלְלוּ יָהּ (Line 1), eight bicola (vv. 1–8) and two tricola (vv. 9–10) yield exactly 22 poetic cola beginning sequentially from Aleph (אַשְׁרֵי, v. 1b) through Taw (תַּאֲוַת, v. 10c). Where Psalm 111 extols Yahweh’s works and character, Psalm 112 mirrors that vocabulary to depict the faithful person conformed to Yahweh’s likeness. Override automated OSHB gloss ‘shine’ on Piel impv. הַלְלוּ (BDB הָלַל II ‘praise,’ H1984); per governance lock, imperative הַלְלוּ יָהּ (H1984 + H3050) renders ‘Praise Yah!’ in OAV/OLV and ‘Hallelujah!’ in ODV. Beatitude אַשְׁרֵי (H835, ‘blessed/how happy,’ echoing Ps 1:1) introduces generic אִישׁ (‘man/person,’ H376) described by Qal participle יָרֵא (H3372, ‘fearing/revering’) and stative qatal חָפֵץ (H2654, ‘delights in,’ colon Bet בְּמִצְוֺתָיו, H4687). WLC marks a paseq divider after יָהּ. Swete 111:1 reads Ἁλληλουιά. Μακάριος ἀνὴρ ὁ φοβούμενος τὸν κύριον, ἐν ταῖς ἐντολαῖς αὐτοῦ θέλει σφόδρα·."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-112-P1",
+      "is_poetry": true,
+      "analytical": "Mighty in the land will be his seed [offspring];\n[the] generation of [the] upright will be blessed.",
+      "literary": "Mighty in the land will his offspring be;\nblessing will crown the generation of the upright.",
+      "dynamic": "His descendants will stand strong and influential in the land;\nthe generation of upright people will receive blessing.",
+      "exegetical_note": "MT 112:2 = EV 112:2; Swete 111:2 (δυνατὸν ἐν τῇ γῇ ἔσται τὸ σπέρμα αὐτοῦ, γενεὰ εὐθέων εὐλογηθήσεται·). Acrostic cola Gimel (גִּבּוֹר, ‘mighty/person of standing,’ H1368) and Daleth (דּוֹר, ‘generation,’ H1755). Collective זַרְעוֹ (‘his seed/offspring,’ H2233) inherits covenantal strength in the land (בָּאָרֶץ, H776), paired with Pual yiqtol יְבֹרָךְ (‘will be blessed,’ בָּרַךְ H1288) upon יְשָׁרִים (‘the upright,’ H3477, echoing Ps 111:1)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-112-P1",
+      "is_poetry": true,
+      "analytical": "Wealth and riches [are] in his house,\nand his righteousness [is] standing forever.",
+      "literary": "Wealth and abundance fill his house,\nand his righteousness stands firm forever.",
+      "dynamic": "Prosperity and wealth fill his household,\nand his righteousness never fails.",
+      "exegetical_note": "MT 112:3 = EV 112:3; Swete 111:3 (δόξα καὶ πλοῦτος ἐν τῷ οἴκῳ αὐτοῦ, καὶ ἡ δικαιοσύνη αὐτοῦ μένει εἰς τὸν αἰῶνα τοῦ αἰῶνος.). Acrostic cola He (הוֹן, ‘wealth/sufficiency,’ H1952) and Waw (וְצִדְקָתוֹ, H6666). Override erroneous automated OSHB gloss ‘between’ on בְּבֵיתוֹ (בַּיִת ‘house/household,’ H1004). Notably, Swete 111:3 renders הוֹן (‘wealth’) as δόξα (‘glory’), whereas MT pairs הוֹן־וָעֹשֶׁר (‘wealth and riches,’ H1952 + H6239) as the material resource behind the generous giving of vv. 5 and 9. Colon 2 (וְצִדְקָתוֹ עֹמֶדֶת לָעַד, Qal ptc. עָמַד H5975 + עַד H5703) transfers to the faithful believer the exact refrain applied to Yahweh in Ps 111:3 and reprises it at 112:9."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-112-P1",
+      "is_poetry": true,
+      "analytical": "Light has dawned in the darkness for the upright—\ngracious and compassionate and righteous.",
+      "literary": "Out of darkness light breaks for the upright—\ngracious, compassionate, and righteous.",
+      "dynamic": "Even in the darkest times, light shines forth for the upright—\nfor the one who is gracious, compassionate, and righteous.",
+      "exegetical_note": "MT 112:4 = EV 112:4; Swete 111:4 (ἐξανέτειλεν ἐν σκότει φῶς τοῖς εὐθέσι· ἐλεήμων καὶ οἰκτίρμων καὶ δίκαιος.). Acrostic cola Zayin (זָרַח, Qal gnomic qatal ‘rises/dawns,’ H2224) and Heth (חַנּוּן, ‘gracious,’ H2587). Striking theological mirror of Ps 111:4 and Exod 34:6: the triad of singular masculine adjectives חַנּוּן וְרַחוּם וְצַדִּיק (‘gracious, compassionate, and righteous,’ H2587 + H7349 + H6662) belongs elsewhere in Scripture to Yahweh alone (cf. Ps 111:4; 116:5), yet here it either characterizes the upright individual portrayed in the singular throughout the psalm (as one reflecting God’s own merciful character, immediately illustrated in v. 5) or stands in apposition to Yahweh himself as the light that dawns for the upright. WLC notes an accentuation difference between Codex Leningradensis and BHS in this verse."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-112-P1",
+      "is_poetry": true,
+      "analytical": "Good [It is well with the] man showing-favor and lending;\nhe conducts [sustains] his affairs with justice.",
+      "literary": "It goes well with the one who deals graciously and lends,\nwho conducts all his affairs with justice.",
+      "dynamic": "Good fortune rests on the generous person who lends freely\nand handles every matter with fairness and justice.",
+      "exegetical_note": "MT 112:5 = EV 112:5; Swete 111:5 (χρηστὸς ἀνὴρ ὁ οἰκτίρμων καὶ κιχρῶν, οἰκονομήσει τοὺς λόγους αὐτοῦ ἐν κρίσει·). Acrostic cola Teth (טוֹב, H2896) and Yod (יְכַלְכֵּל, H3557). CRITICAL OSHB HOMOGRAPH OVERRIDE: Token 3 חוֹנֵן (Qal active participle of BDB חָנַן I ‘show favor, be gracious,’ H2603) prints absurd automated homograph gloss ‘be loathsome’ (BDB חָנַן II, occurring only in Job 19:17)! Paired with Hiphil participle וּמַלְוֶה (לָוָה H3867, ‘lending’ without exploitative interest, cf. Exod 22:24; Ps 37:26). Predicate adjective טוֹב־אִישׁ may be read either as ‘It is well with the man...’ or ‘Good is the man...’ (so Swete χρηστὸς ἀνήρ). Pilpel yiqtol יְכַלְכֵּל (כּוּל H3557, ‘sustain, maintain, order’) governs דְּבָרָיו (‘his affairs/words,’ H1697) בְּמִשְׁפָּט (‘with justice/fairness,’ H4941)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-112-P1",
+      "is_poetry": true,
+      "analytical": "For to everlasting he will not be shaken;\nfor an everlasting remembrance will be [the] righteous-one.",
+      "literary": "Truly, he will never be shaken;\nthe righteous will live on in lasting memory.",
+      "dynamic": "Such a person will never be shaken;\nthe righteous will be remembered forever.",
+      "exegetical_note": "MT 112:6 = EV 112:6; Swete 111:6 (ὅτι εἰς τὸν αἰῶνα οὐ σαλευθήσεται· εἰς μνημόσυνον αἰώνιον ἔσται δίκαιος.). Acrostic cola Kaph (כִּי, causal/asseverative ‘for/surely,’ H3588) and Lamedh (לְזֵכֶר, H2143). Niphal yiqtol לֹא־יִמּוֹט (מוֹט H4131, ‘will not totter/be shaken’) pairs with לְזֵכֶר עוֹלָם (‘for an everlasting remembrance/memorial,’ H2143 + H5769, echoing Ps 111:4 זֵכֶר and Prov 10:7) for anarthrous צַדִּיק (‘a righteous person,’ H6662)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-112-P1",
+      "is_poetry": true,
+      "analytical": "From an evil report he does not fear;\nfirm [is] his heart, trusting in YHWH.",
+      "literary": "He has no dread of bad tidings;\nhis heart stands firm, trusting in Yahweh.",
+      "dynamic": "He is not afraid when bad news arrives;\nhis heart remains steady, anchored in trust in Yahweh.",
+      "exegetical_note": "MT 112:7 = EV 112:7; Swete 111:7 (ἀπὸ ἀκοῆς πονηρᾶς οὐ φοβηθήσεται· ἑτοίμη ἡ καρδία αὐτοῦ ἐλπίζειν ἐπὶ τὸν κύριον.). Acrostic cola Mem (מִשְּׁמוּעָה, H8052) and Nun (נָכוֹן, H3559). Second and final occurrence of H3068 יְהוָה in Psalm 112. Notice the quiet thematic wordplay across the poem: the person who ‘fears’ (יָרֵא) Yahweh in v. 1 ‘does not fear’ (לֹא יִירָא, vv. 7–8) calamity or evil tidings (שְׁמוּעָה רָעָה, H8052 + H7451). Niphal participle נָכוֹן (כּוּן H3559, ‘firm, steadfast, established’) and Qal passive participle בָּטֻחַ (בָּטַח H982, ‘confident, trusting’) describe inner stability grounded בַּיהוָה (‘in Yahweh’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-112-P1",
+      "is_poetry": true,
+      "analytical": "Sustained [is] his heart; he does not fear,\nuntil he looks [in triumph] upon his foes.",
+      "literary": "Steady is his heart; he knows no fear,\nuntil he gazes victorious over his foes.",
+      "dynamic": "His heart is secure and unafraid;\nin the end he will look in triumph over his enemies.",
+      "exegetical_note": "MT 112:8 = EV 112:8; Swete 111:8 (ἐστήρικται ἡ καρδία αὐτοῦ, οὐ φοβηθήσεται, ἕως οὗ ἐφίδῃ τοὺς ἐχθροὺς αὐτοῦ.). Acrostic cola Samekh (סָמוּךְ, Qal pass. ptc. of סָמַךְ ‘upheld, supported, steady,’ H5564, echoing Ps 111:8) and Ayin (עַד, H5704). CRITICAL OSHB HOMOGRAPH OVERRIDE: Token 8 בְצָרָיו (‘upon his adversaries/foes,’ BDB צַר III ‘adversary, foe,’ H6862; confirmed by Swete τοὺς ἐχθροὺς αὐτοῦ) prints erroneous automated homograph gloss ‘pebble; flint’ (BDB צַר IV, Isa 5:28)! Idiom רָאָה בְּ (H7200 + prep. בְּ) denotes looking upon defeated enemies in vindication and triumph (cf. Ps 54:9; 118:7)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-112-P1",
+      "is_poetry": true,
+      "analytical": "He has scattered-abroad, he has given to the needy;\nhis righteousness [is] standing forever;\nhis horn will be exalted in honor.",
+      "literary": "Freely he scatters gifts to the needy;\nhis righteousness stands firm forever;\nhis horn is lifted high in honor.",
+      "dynamic": "He scatters his generosity freely among the poor;\nhis righteousness never fails,\nand his strength will be lifted high in honor.",
+      "exegetical_note": "MT 112:9 = EV 112:9; Swete 111:9 (ἐσκόρπισεν, ἔδωκεν τοῖς πένησιν, ἡ δικαιοσύνη αὐτοῦ μένει εἰς τὸν αἰῶνα τοῦ αἰῶνος· τὸ κέρας αὐτοῦ ὑψωθήσεται ἐν δόξῃ.). First of two closing acrostic tricola covering cola Pe (פִּזַּר, Piel ‘scatter abroad generously,’ H6340), Tsade (צִדְקָתוֹ, H6666), and Qoph (קַרְנוֹ, H7161). Asyndetic verb pair פִּזַּר נָתַן (‘he scattered, he gave’) depicts open-handed charity to הָאֶבְיוֹנִים (‘the needy/poor,’ H34, echoed in Ps 113:7). NT CITATION: Paul quotes the first two cola directly from Swete 111:9 in 2 Cor 9:9 (Καθὼς γέγραπται, “Ἐσκόρπισεν, ἔδωκεν τοῖς πένησιν, ἡ δικαιοσύνη αὐτοῦ μένει εἰς τὸν αἰῶνα.”) to celebrate cheerful generosity. Concrete metaphor קַרְנוֹ תָּרוּם בְּכָבוֹד (‘his horn will rise high in honor/glory,’ H7161 + H7311 + H3519) invokes the raised horn of a strong bull as a biblical emblem of vigor, vindication, and dignity (cf. 1 Sam 2:1, 10; Ps 89:18). WLC marks a paseq divider after פִּזַּר."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-112-P1",
+      "is_poetry": true,
+      "analytical": "[The] wicked-one sees and is vexed;\nhis teeth he gnashes and melts-away;\n[the] desire of [the] wicked will perish.",
+      "literary": "The wicked person sees it and burns with vexation,\ngnashes his teeth, and melts away;\nthe longing of the wicked comes to ruin.",
+      "dynamic": "The wicked watch all this and fume with anger;\nthey grind their teeth in frustration and waste away,\nfor everything the wicked crave comes to nothing.",
+      "exegetical_note": "MT 112:10 = EV 112:10; Swete 111:10 (ἁμαρτωλὸς ὄψεται καὶ ὀργισθήσεται, τοὺς ὀδόντας αὐτοῦ βρύξει καὶ τακήσεται· ἐπιθυμία ἁμαρτωλῶν ἀπολεῖται.). Final acrostic tricolon completing the 22-letter alphabet with Resh (רָשָׁע, H7563), Shin (שִׁנָּיו, H8127), and Taw (תַּאֲוַת, H8378). Vivid psychological vignette of envious frustration: seeing the upright person’s vindication (v. 9), the wicked grows indignant (וְכָעָס, Qal weqatal of כָּעַס H3707), grinds his teeth (יַחֲרֹק, חָרַק H2786), and dissolves into impotence (וְנָמָס, Niphal weqatal of מָסַס H4549). The closing clause תַּאֲוַת רְשָׁעִים תֹּאבֵד (‘the desire of the wicked will perish,’ H8378 + H7563 + H6) deliberately echoes the conclusion of Psalm 1 (1:6 וְדֶרֶךְ רְשָׁעִים תֹּאבֵד), tying the two wisdom frames together. WLC marks a paseq divider after יִרְאֶה."
+    }
+  ]
+}

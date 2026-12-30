@@ -1,0 +1,176 @@
+{
+  "book_code": "ZEC",
+  "book_name": "Zechariah",
+  "chapter": 1,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "ZEC-01-P1",
+      "title": "Superscription and the Call to Return to Yahweh",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "ZEC-01-P2",
+      "title": "First Night Vision: The Riders Among the Myrtle Trees",
+      "start_verse": 7,
+      "end_verse": 17
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "ZEC-01-P1",
+      "is_poetry": false,
+      "analytical": "In the eighth month, in [the] year two of Darius, [the] word of YHWH came to Zechariah son of Berechiah son of Iddo, the prophet, saying:",
+      "literary": "In the eighth month of the second year of Darius, the word of Yahweh came to the prophet Zechariah son of Berechiah, son of Iddo, saying:",
+      "dynamic": "During the eighth month of the second year of Darius’s reign, Yahweh’s message came to the prophet Zechariah son of Berechiah and grandson of Iddo:",
+      "exegetical_note": "Opens the Book of Zechariah with a Masoretic paragraph break and a Persian regnal date: the eighth month (Marheshvan) of the second year of Darius I Hystaspes corresponds to October/November 520 BCE, falling directly between Haggai’s second oracle (Hag 2:1, seventh month) and third oracle (Hag 2:10, ninth month). The prophet’s three-generation genealogy links זְכַרְיָה (‘Yahweh remembers,’ H2148), בֶּרֶכְיָה (‘Yahweh blesses,’ H1296), and עִדּוֹ (H5714, a priestly family head who returned from Babylon in Neh 12:4, 16; Ezra 5:1 and 6:14 telescope the line to ‘son of Iddo’). Swete Septuagint Zec.1:1 renders ΕΝ τῷ ὀγδόῳ μηνὶ ἔτους δευτέρου ἐπὶ Δαρείου ἐγένετο λόγος Κυρίου πρὸς Ζαχαρίαν τὸν τοῦ Βαραχίου υἱὸν Ἀδδὼ τὸν προφήτην λέγων."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "ZEC-01-P1",
+      "is_poetry": false,
+      "analytical": "“YHWH was-enraged against your fathers [with] wrath.",
+      "literary": "“Yahweh raged against your ancestors in fierce wrath.",
+      "dynamic": "“Yahweh burned with anger against your ancestors.",
+      "exegetical_note": "Employs an emphatic cognate accusative construction—Qal perfect קָצַף (H7107, ‘be enraged / wroth’) paired with its cognate noun קָצֶף (H7110, ‘wrath’)—to underscore the severity of the divine judgment that culminated in the 586 BCE exile. Swete Septuagint Zec.1:2 makes the intensification explicit by adding an adjective: Ὠργίσθη Κύριος ἐπὶ τοὺς πατέρας ὑμῶν ὀργὴν μεγάλην (‘was angry ... with great anger’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "ZEC-01-P1",
+      "is_poetry": false,
+      "analytical": "And you shall say to them, ‘Thus has YHWH of Hosts spoken: Return to me—declaration-of YHWH of Hosts—and I will return to you, says YHWH of Hosts.",
+      "literary": "So tell them, ‘Thus says Yahweh of Hosts: Return to me—declares Yahweh of Hosts—and I will return to you, says Yahweh of Hosts.",
+      "dynamic": "So tell the people, ‘Yahweh of Hosts announces: Come back to me—declares Yahweh of Hosts—and I will come back to you, says Yahweh of Hosts.",
+      "exegetical_note": "Crammed with solemn authority, this single verse sounds the book’s signature epithet יְהוָה צְבָאוֹת (‘Yahweh of Hosts,’ H3068 + H6635) three times (appearing fifty-three times across Zechariah, the highest count among the Twelve). Notably, Swete Septuagint Zec.1:3 renders the first occurrence Κύριος Παντοκράτωρ (‘Lord Almighty’) and the second and third Κύριος τῶν δυνάμεων (‘Lord of the powers’). The reciprocal covenant summons balances Qal imperative שׁוּבוּ (‘return / turn back,’ H7725) with cohortative-like apodosis וְאָשׁוּב (‘and I will return,’ echoing Mal 3:7; 2 Chr 30:9), framing repentance as relational restoration rather than bare ritual."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "ZEC-01-P1",
+      "is_poetry": false,
+      "analytical": "Do not be like your fathers, to whom the former prophets called, saying, “Thus has YHWH of Hosts spoken: Turn-back, pray, from your evil ways and [from] your evil deeds!” Yet they did not listen and did not give-attention to me—declaration-of YHWH.",
+      "literary": "Do not become like your ancestors, to whom the earlier prophets called out, saying, “Thus says Yahweh of Hosts: Turn away now from your wicked paths and from your evil practices!” Yet they would not listen and refused to heed me, declares Yahweh.",
+      "dynamic": "Do not imitate your ancestors. The earlier prophets called out to them, “This is what Yahweh of Hosts says: Turn away right now from your wicked paths and your evil actions!” Yet they refused to listen or pay any heed to me, declares Yahweh.",
+      "exegetical_note": "Contains the first Masoretic Ketiv/Qere pair in Zechariah: the Ketiv reads ומעליליכם (plene with an extra yod) while the Qere reads וּמַעֲלְלֵיכֶם (‘and your deeds / practices,’ H4611, from עָלַל). Both readings carry the same sense, and the preposition מִן on מִדַּרְכֵיכֶם (‘from your ways’) does double duty over ‘your deeds’ (Swete Septuagint Zec.1:4 supplies the repeated preposition: ἀπὸ τῶν ὁδῶν ὑμῶν τῶν πονηρῶν καὶ ἀπὸ τῶν ἐπιτηδευμάτων ὑμῶν τῶν πονηρῶν). The designation הַנְּבִיאִים הָרִאשֹׁנִים (‘the former prophets,’ H5030 + H7223, recurring in 7:7, 12) refers to the pre-exilic prophetic messengers such as Isaiah, Jeremiah, and Ezekiel, whose unheeded warnings stand as a living caution to the returned community."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "ZEC-01-P1",
+      "is_poetry": false,
+      "analytical": "Your fathers—where [are] they? And the prophets—forever will they live?",
+      "literary": "Your ancestors—where are they? And the prophets—do they live forever?",
+      "dynamic": "Where are your ancestors now? And do the prophets themselves live forever?",
+      "exegetical_note": "Contrasts human mortality with the enduring efficacy of the divine word in verse 6 through two stark, casus-pendens rhetorical questions: אֲבוֹתֵיכֶם אַיֵּה־הֵם (‘Your fathers—where are they?’) and וְהַנְּבִאִים הַלְעוֹלָם יִחְיוּ (‘And the prophets—do they live forever?,’ H5769 + H2421; Swete Septuagint Zec.1:5 οἱ πατέρες ὑμῶν, ποῦ εἰσιν; καὶ οἱ προφῆται, μὴ τὸν αἰῶνα ζήσονται;). Both rebellious listeners and faithful messengers pass from the scene, yet the covenant word outlives every generation."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "ZEC-01-P1",
+      "is_poetry": false,
+      "analytical": "Surely my words and my statutes, which I commanded my servants the prophets—did they not overtake your fathers? So they turned-back and said, “Just as YHWH of Hosts purposed to do to us according to our ways and according to our deeds, so he has dealt with us.”’”",
+      "literary": "Yet did not my words and my decrees, with which I charged my servants the prophets, overtake your ancestors? Then they turned back and confessed, “Just as Yahweh of Hosts resolved to act toward us in keeping with our ways and our practices, so he has done with us.”’”",
+      "dynamic": "Yet my words and decrees, which I entrusted to my servants the prophets—did they not catch up with your ancestors? Then they turned back and confessed, “Yahweh of Hosts has treated us exactly as he determined to do, repaying us for our ways and our deeds.”’”",
+      "exegetical_note": "The Hiphil verb הִשִּׂיגוּ (from נָשַׂג, H5381, ‘reach / overtake’) echoes the covenant-curse language of Deuteronomy 28:15, 45, portraying Yahweh’s prophetic word as a relentless pursuer that outlives both speaker and hearer. The exilic confession uses Qal זָמַם (H2161, ‘purpose / resolve,’ echoed in Lam 2:17 and reversed into mercy in Zec 8:14–15). Note that Swete Septuagint Zec.1:6 turns the opening into an exhortation and adds ‘by my Spirit’: πλὴν τοὺς λόγους μου καὶ τὰ νόμιμά μου δέχεσθε, ὅσα ἐγὼ ἐντέλλομαι ἐν πνεύματί μου τοῖς δούλοις μου τοῖς προφήταις (‘Yet receive my words and my ordinances, all that I command by my Spirit to my servants the prophets’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "ZEC-01-P2",
+      "is_poetry": false,
+      "analytical": "On [the] twenty-fourth day of [the] eleventh month—that [is the] month of Shebat—in [the] year two of Darius, [the] word of YHWH came to Zechariah son of Berechiah son of Iddo, the prophet, saying:",
+      "literary": "On the twenty-fourth day of the eleventh month, which is the month of Shebat, in the second year of Darius, the word of Yahweh came to the prophet Zechariah son of Berechiah, son of Iddo, saying:",
+      "dynamic": "On the twenty-fourth day of the eleventh month—the month of Shebat—in the second year of Darius’s reign, Yahweh’s message came to the prophet Zechariah son of Berechiah and grandson of Iddo:",
+      "exegetical_note": "Marks a major Masoretic paragraph break introducing the unified cycle of eight night visions (1:7–6:8). The date—24 Shebat, year 2 of Darius I—corresponds to February 15, 519 BCE, exactly two months after the temple foundation re-dedication in Haggai 2:10, 18, 20. The Babylonian month name שְׁבָט (H7627, Akkadian Šabāṭu; Swete Septuagint Zec.1:7 Σαβάτ) occurs only here in the Hebrew Bible. Compare the fuller orthographic forms בֶּרֶכְיָהוּ (long theophoric ending) and עִדּוֹא (final aleph) with the shorter spellings בֶּרֶכְיָה and עִדּוֹ in 1:1."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "ZEC-01-P2",
+      "is_poetry": false,
+      "analytical": "I saw in the night, and behold, a man riding upon a red horse, and he [was] standing among the myrtle-trees that [were] in the hollow, and behind him [were] horses: red, sorrel, and white.",
+      "literary": "I looked during the night, and there was a man mounted on a red horse, standing among the myrtle trees down in the hollow; and behind him stood horses—red, sorrel, and white.",
+      "dynamic": "During the night I had a vision: there was a man mounted on a red horse, standing among the myrtle trees down in a deep ravine. Behind him were other horses—red, chestnut, and white.",
+      "exegetical_note": "Opens the first night vision with two rare Hebrew hapax legomena: בַּמְּצֻלָה (H4699, ‘in the hollow / ravine / basin,’ distinct from מְצוֹלָה ‘ocean depth’ though evoking cosmic watery depths in some interpretations) and the horse-color adjective שְׂרֻקִּים (H8320, ‘sorrel / reddish-brown / bay / chestnut,’ cognate with שֹׂרֵק ‘choice red grapevine’). The myrtle trees (הַהֲדַסִּים, H1918) are fragrant evergreen shrubs associated with festival joy and restoration (Isa 41:19; 55:13; Neh 8:15). Remarkably, Swete Septuagint Zec.1:8 misreads הַהֲדַסִּים as הֶהָרִים (‘mountains’)—rendering ἀνὰ μέσον τῶν ὀρέων τῶν κατασκίων (‘in the midst of the shady mountains’)—and expands the troop behind the rider from three colors to four: πυρροὶ καὶ ψαροὶ καὶ ποικίλοι καὶ λευκοί (‘red, dappled-gray, speckled, and white’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "ZEC-01-P2",
+      "is_poetry": false,
+      "analytical": "And I said, “What [are] these, my lord?” And the angel who spoke with me said to me, “I will show you what these [are].”",
+      "literary": "Then I said, “What are these, my lord?” And the angel who spoke with me answered, “I will show you what these are.”",
+      "dynamic": "I asked, “What do these mean, my lord?” The angel who was speaking with me replied, “I will show you what they are.”",
+      "exegetical_note": "Introduces the distinctive angelic mediator of Zechariah’s night visions: הַמַּלְאָךְ הַדֹּבֵר בִּי (H4397 + H1696, literally ‘the angel speaking in/with me’; Swete Septuagint Zec.1:9 ὁ ἄγγελος ὁ λαλῶν ἐν ἐμοί), who interprets the symbols throughout chapters 1–6 (1:9, 13, 14; 2:2, 7; 4:1, 4, 5; 5:5, 10; 6:4). Zechariah addresses him respectfully as אֲדֹנִי (‘my lord,’ H113 with 1cs suffix—distinct from the divine title אֲדֹנָי, H136)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "ZEC-01-P2",
+      "is_poetry": false,
+      "analytical": "Then the man standing among the myrtle-trees answered and said, “These [are the ones] whom YHWH has sent to walk-about in the earth.”",
+      "literary": "Then the man standing among the myrtle trees answered and said, “These are the ones whom Yahweh has sent to patrol the earth.”",
+      "dynamic": "Then the man standing among the myrtle trees spoke up: “These are the scouts Yahweh has sent out to patrol the earth.”",
+      "exegetical_note": "Before the interpreting angel can explain, the mounted figure among the myrtle trees speaks directly—identified in the very next verse as the Angel of Yahweh (1:11). The Hithpael infinitive construct לְהִתְהַלֵּךְ (from הָלַךְ, H1980, ‘walk to and fro / patrol’; Swete Septuagint Zec.1:10 περιοδεῦσαι τὴν γῆν) describes royal reconnaissance, recalling Persian imperial riders and heavenly patrols (cf. Job 1:7; Zec 6:7). Note the Masoretic textual anomaly in WLC where הַהַדַסִּים carries a full patah under the second he instead of the hataf-patah in 1:8 and 1:11 (הַהֲדַסִּים); Swete Septuagint again reads τῶν ὀρέων (‘the mountains’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "ZEC-01-P2",
+      "is_poetry": false,
+      "analytical": "And they answered [the] angel [messenger] of YHWH standing among the myrtle-trees and said, “We have walked-about in the earth, and behold, all the earth [is] sitting and being-quiet.”",
+      "literary": "And they answered the angel of Yahweh who stood among the myrtle trees, saying, “We have patrolled the earth, and look, the whole earth sits tranquil and at rest.”",
+      "dynamic": "The riders reported back to the angel of Yahweh standing among the myrtle trees: “We have patrolled the entire earth, and right now the whole world is calm and completely undisturbed.”",
+      "exegetical_note": "Identifies the rider among the myrtles explicitly as מַלְאַךְ יְהוָה (‘the angel of Yahweh,’ H4397 + H3068; Swete Septuagint Zec.1:11 τῷ ἀγγέλῳ Κυρίου), the supreme heavenly commander to whom the patrol squad reports. Their finding—כָל־הָאָרֶץ יֹשֶׁבֶת וְשֹׁקָטֶת (‘the whole earth sits and is quiet,’ H3427 + H8252)—is deeply troubling rather than reassuring: in 519 BCE Darius I had crushed the widespread rebellions of 522–520 BCE and pacified the Persian Empire, leaving the promised cosmic shaking of the nations (Hag 2:6–7, 21–22) seemingly stalled while Jerusalem still lay impoverished."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "ZEC-01-P2",
+      "is_poetry": false,
+      "analytical": "Then [the] angel [messenger] of YHWH answered and said, “YHWH of Hosts, until when [will] you not have-compassion [on] Jerusalem and the cities of Judah, [with] which you have been-indignant these seventy years?”",
+      "literary": "Then the angel of Yahweh spoke and said, “Yahweh of Hosts, how long will you withhold compassion from Jerusalem and the cities of Judah, with which you have been indignant these seventy years?”",
+      "dynamic": "Then the angel of Yahweh interceded: “Yahweh of Hosts, how much longer will you hold back your compassion from Jerusalem and the towns of Judah? You have been furious with them for these seventy years!”",
+      "exegetical_note": "The Angel of Yahweh takes up the classic Israelite lament cry עַד־מָתַי (‘How long?,’ H5704 + H4970; cf. Ps 79:5; 80:5) as priestly intercessor before Yahweh of Hosts. The Piel verb תְרַחֵם (H7355, ‘have deep compassion,’ cognate with רֶחֶם ‘womb’) contrasts starkly with Qal זָעַמְתָּה (H2194, ‘be indignant / denounce,’ here displaying the fuller final -â suffix; Swete Septuagint Zec.1:12 softens it to ὑπερεῖδες ‘you have overlooked’). The ‘seventy years’ (זֶה שִׁבְעִים שָׁנָה) recalls Jeremiah’s appointed span of Babylonian desolation (Jer 25:11–12; 29:10), nearly seventy years after Jerusalem’s fall in 586 BCE (586–519 BCE = 67 years, with temple completion in 515 BCE marking a full seventy-year cycle)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "ZEC-01-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH answered the angel who spoke with me [with] good words, words of comfort.",
+      "literary": "And Yahweh answered the angel who spoke with me with good words—words of comfort.",
+      "dynamic": "Yahweh replied to the angel who was speaking with me with kind and comforting words.",
+      "exegetical_note": "The response flows from Yahweh directly to the interpreting angel, described through emphatic appositional parallelism: דְּבָרִים טוֹבִים דְּבָרִים נִחֻמִים (‘good words, comforting words,’ H1697 + H2896 + H5150, intensive plural abstract ‘comforts / consolations,’ echoing Isa 40:1). Swete Septuagint Zec.1:13 adds the title Παντοκράτωρ after Κύριος and translates ῥήματα καλὰ καὶ λόγους παρακλητικούς (‘good sayings and encouraging words’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "ZEC-01-P2",
+      "is_poetry": false,
+      "analytical": "So the angel who spoke with me said to me, “Proclaim, saying: ‘Thus has YHWH of Hosts spoken: I am-zealous for Jerusalem and for Zion [with] great zeal,",
+      "literary": "So the angel who spoke with me said to me, “Proclaim, saying: ‘Thus says Yahweh of Hosts: I am intensely zealous for Jerusalem and for Zion with a great zeal,",
+      "dynamic": "Then the angel speaking with me instructed me, “Announce this message: ‘This is what Yahweh of Hosts says: I burn with intense, passionate devotion for Jerusalem and for Zion,",
+      "exegetical_note": "Unpacks the ‘words of comfort’ through a passionate cognate-accusative construction: Piel perfect קִנֵּאתִי (H7065, ‘be intensely zealous / jealous,’ stative/present force) paired with קִנְאָה גְדוֹלָה (H7068 + H1419, ‘great zeal / jealousy’; Swete Septuagint Zec.1:14 Ἐζήλωκα τὴν Ἰερουσαλὴμ καὶ τὴν Σειὼν ζῆλον μέγαν). In covenant theology, divine קִנְאָה signifies ardent, protective covenant loyalty that will no longer tolerate the humiliation of Zion (repeated in 8:2)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "ZEC-01-P2",
+      "is_poetry": false,
+      "analytical": "and [with] great wrath I [am] enraged against the nations [that are] at-ease; for I was-enraged a little, yet they helped toward evil.",
+      "literary": "and I rage with fierce wrath against the complacent nations; for I was only slightly angry, yet they gave their aid to ruin.",
+      "dynamic": "and I am furious with the complacent nations resting in comfort. I was only mildly angry with my people, yet those nations went far beyond and multiplied the ruin.",
+      "exegetical_note": "Directly answers the patrol’s troubling report of imperial tranquility in 1:11: the complacent nations are called הַגּוֹיִם הַשַּׁאֲנַנִּים (‘the nations at ease / carefree / complacent,’ H1471 + H7600; Swete Septuagint Zec.1:15 interprets militarily as τὰ ἔθνη τὰ συνεπιτιθέμενα ‘the nations that joined in attacking’). Fronting the cognate accusative וְקֶצֶף גָּדוֹל אֲנִי קֹצֵף (‘and with great wrath I am enraged,’ H7110 + H7107) contrasts Yahweh’s measured discipline (קָצַפְתִּי מְּעָט, ‘I was angry a little’) with the imperial agents’ cruel excess (עָזְרוּ לְרָעָה, literally ‘they helped toward evil/calamity,’ echoing Isa 10:5–7; 47:6)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "ZEC-01-P2",
+      "is_poetry": false,
+      "analytical": "Therefore, thus has YHWH spoken: I have returned to Jerusalem with compassions; my house will be built in her—declaration-of YHWH of Hosts—and a measuring-line will be stretched-out over Jerusalem.’",
+      "literary": "So thus says Yahweh: I have returned to Jerusalem in compassion; my house will be built within her, declares Yahweh of Hosts, and a measuring line will be drawn across Jerusalem.’",
+      "dynamic": "Therefore, this is what Yahweh says: I have come back to Jerusalem in compassion. My temple will be rebuilt inside her, declares Yahweh of Hosts, and the builder’s measuring line will once again be stretched across Jerusalem.’",
+      "exegetical_note": "Contains Zechariah’s second Masoretic Ketiv/Qere pair: the Ketiv reads וקוה (preserving the fuller archaic form קָוֶה, cf. 1 Kgs 7:23; Jer 31:39), whereas the Qere reads the standard noun וְקָו (‘and a measuring line / cord,’ H6957; Swete Septuagint Zec.1:16 μέτρον), followed in the translation. Whereas a measuring line could symbolize demolition (2 Kgs 21:13; Lam 2:8), here Niphal יִנָּטֶה (‘will be stretched out,’ H5186) signals urban reconstruction alongside the rebuilding of Yahweh’s house (בֵּיתִי יִבָּנֶה בָּהּ). Note that Qal perfect שַׁבְתִּי (‘I have returned,’ H7725, fulfilling 1:3) is rendered as a future glance in Swete Septuagint: Ἐπιβλέψω ἐπὶ Ἰερουσαλὴμ ἐν οἰκτιρμῷ (‘I will look upon Jerusalem in mercy’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "ZEC-01-P2",
+      "is_poetry": false,
+      "analytical": "Again proclaim, saying: ‘Thus has YHWH of Hosts spoken: Again my cities will overflow from good, and YHWH will again comfort Zion and will again choose Jerusalem.’”",
+      "literary": "Announce once more: ‘Thus says Yahweh of Hosts: Once again my towns will brim over with goodness; Yahweh will again console Zion and again set his choice upon Jerusalem.’”",
+      "dynamic": "Announce one more message: ‘This is what Yahweh of Hosts says: My towns will once again overflow with abundance, and Yahweh will again bring comfort to Zion and again claim Jerusalem as his chosen city.’”",
+      "exegetical_note": "Climaxing the first vision with a fourfold cadence of עוֹד (‘again / yet again,’ H5750), Yahweh promises complete covenant reversal. The Qal imperfect feminine plural תְּפוּצֶינָה (from פּוּץ, H6327, ‘spread out / disperse / overflow’; Swete Septuagint Zec.1:17 διαχυθήσονται) combined with מִטּוֹב (‘from/with good / prosperity,’ H2896) vividly portrays Judah’s ruined towns brimming over with renewed population and wealth. Swete Septuagint adds an introductory clause (‘And the angel who spoke with me said to me’) and drops the possessive pronoun on עָרַי (‘my cities’ → πόλεις ‘cities’). The paired Piel וְנִחַם (‘will comfort,’ H5162) and Qal וּבָחַר (‘will choose,’ H977, echoed in 2:16 and 3:2) reaffirm the Davidic-Zion election (cf. 1 Kgs 11:13; Ps 132:13)."
+    }
+  ]
+}

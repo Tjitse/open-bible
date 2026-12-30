@@ -1,0 +1,155 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 65,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-65-P1",
+      "title": "Atonement and the Joy of Dwelling in God’s Courts",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "PSA-65-P2",
+      "title": "Awesome Deeds of the Creator Who Stills Seas and Nations",
+      "start_verse": 6,
+      "end_verse": 9
+    },
+    {
+      "id": "PSA-65-P3",
+      "title": "God’s Abundant Rain and the Singing Harvest of the Earth",
+      "start_verse": 10,
+      "end_verse": 14
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-65-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster]. A psalm [melody] of David. A song.",
+      "literary": "For the choirmaster. A psalm of David. A song.",
+      "dynamic": "For the choir director. A psalm of David. A song.",
+      "exegetical_note": "Masoretic paragraph start; MT 65:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 65:2–14 = EV 65:1–13; Swete 64:1–14 aligns 1:1 with MT). Swete 64:1 reads Εἰς τὸ τέλος· ψαλμὸς τῷ Δαυείδ, ᾠδή. Opens a joyful cluster of four thanksgiving and liturgical ‘songs’ (שִׁיר, H7892) in Ps 65–68. Book II Elohistic psalm: 3 occurrences of אֱלֹהִים (vv. 2, 6, 10) and 0 of יְהוָה."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-65-P1",
+      "is_poetry": true,
+      "analytical": "To you silence [still-waiting] [is] praise, God, in Zion,\nand to you a vow shall be-fulfilled.",
+      "literary": "Praise awaits you in stillness, O God, in Zion,\nand to you vows shall be paid.",
+      "dynamic": "In Zion, God, praise waits for you in reverent silence,\nand our vows to you will be fulfilled.",
+      "exegetical_note": "MT 65:2 [EV 65:1]; Swete 64:2 (Σοὶ πρέπει ὕμνος, ὁ θεός, ἐν Σιών, καὶ σοὶ ἀποδοθήσεται εὐχή.). Celebrated opening crux: MT לְךָ דֻמִיָּה תְהִלָּה uses defective spelling of דּוּמִיָּה (‘silence, still waiting,’ H1747; cf. Ps 62:2)—either ‘to you silence itself is praise’ or ‘praise waits in hushed expectancy for you.’ Swete Σοὶ πρέπει ὕμνος (‘to you a hymn is fitting’) vocalized the consonants as a participle from דָּמָה (‘be fitting/like,’ דֹּמִיָּה). Pual יְשֻׁלַּם־נֶדֶר (‘a vow shall be paid/fulfilled,’ שָׁלַם H7999 + נֶדֶר H5088) anchors the psalm in a Zion thanksgiving festival."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-65-P1",
+      "is_poetry": true,
+      "analytical": "Hearer of prayer,\nunto you all flesh shall come.",
+      "literary": "Hearer of every prayer,\nto you all mortal flesh shall come.",
+      "dynamic": "You are the God who answers prayer;\nto you all people everywhere will come.",
+      "exegetical_note": "MT 65:3 [EV 65:2]; Swete 64:3 (εἰσάκουσον προσευχῆς μου, πρὸς σὲ πᾶσα σὰρξ ἥξει.). Construct participle שֹׁמֵעַ תְּפִלָּה (‘Hearer of prayer,’ שָׁמַע H8085 + תְּפִלָּה H8605; Swete shifts to imperative εἰσάκουσον προσευχῆς μου ‘hear my prayer’) celebrates a defining divine attribute that draws כָּל־בָּשָׂר (‘all flesh / all mortal humanity,’ H1320) to Zion in universal pilgrimage."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-65-P1",
+      "is_poetry": true,
+      "analytical": "Matters [Words] of iniquities have prevailed over me;\nour transgressions—you, you atone-for [cover] them.",
+      "literary": "When deeds of iniquity overwhelm me,\nyou yourself atone for our transgressions.",
+      "dynamic": "Though a weight of guilt overwhelms me,\nyou yourself forgive and blot out our rebellions.",
+      "exegetical_note": "MT 65:4 [EV 65:3]; Swete 64:4 (λόγοι ἀνόμων ὑπερηδυνάμωσαν ἡμᾶς, καὶ τὰς ἀσεβείας ἡμῶν σὺ ἱλάσῃ.). Idiomatic construct דִּבְרֵי עֲוֺנֹת (‘matters/records/charges of iniquities,’ H1697 + H5771) pairs with poetic 1cs מֶנִּי (‘over me’) before expanding to communal 1cp פְּשָׁעֵינוּ (‘our transgressions,’ H6588; Swete harmonizes colon 1 to plural ἡμᾶς). Emphatic pronoun אַתָּה highlights God alone as the agent of priestly Piel תְכַפְּרֵם (כָּפַר ‘atone for, cover over, purge,’ H3722; Swete ἱλάσῃ; cf. Ps 78:38; 79:9)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-65-P1",
+      "is_poetry": true,
+      "analytical": "Blessed [is the one] you choose and bring-near,\n[that] he may dwell [in] your courts!\nMay we be-satisfied with [the] goodness of your house,\n[the] holiness of your temple.",
+      "literary": "How favored is the one you elect and summon near\nto abide within your courts!\nMay we feast to the full on the bounty of your house,\nthe sanctity of your temple.",
+      "dynamic": "How blessed is the one you choose and invite near\nto dwell in your courts!\nMay we be deeply satisfied with the rich goodness of your house,\nthe holiness of your temple.",
+      "exegetical_note": "MT 65:5 [EV 65:4]; Swete 64:5 (μακάριος ὃν ἐξελέξω καὶ προσελάβου, κατασκηνώσει ἐν ταῖς αὐλαῖς σου. πλησθησόμεθα ἐν τοῖς ἀγαθοῖς τοῦ οἴκου σου· ἅγιος ὁ ναός σου,). WLC marks a paseq after אַשְׁרֵי. Priestly election verbs בָּחַר (‘choose,’ H977) and Piel קָרַב (‘bring near’ to the sanctuary, H7126; cf. Num 16:5) are democratized to worshipers feasting in God’s חֲצֵרִים (‘courts,’ H2691) and הֵיכָל (‘temple/palace,’ H1964). Construct קְדֹשׁ הֵיכָלֶךָ (‘the holiness of your temple,’ H6918) stands in apposition to טוּב בֵּיתֶךָ (‘the goodness of your house,’ H2898); note Swete repunctuates as a nominal clause ‘holy is your temple’ joined to v. 6."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-65-P2",
+      "is_poetry": true,
+      "analytical": "[By] awesome-deeds in righteousness you answer us, God of our salvation,\n[the] confidence of all ends of [the] earth\nand of [the] sea of far-off-places,",
+      "literary": "With awe-inspiring justice you answer us, O God of our deliverance,\nthe trust of earth’s remotest bounds\nand of the farthest-flung seas,",
+      "dynamic": "You answer us with awesome acts of justice, God our Savior,\nthe sure hope of all the farthest corners of the earth\nand of the most distant seas.",
+      "exegetical_note": "MT 65:6 [EV 65:5]; Swete 64:6 (θαυμαστὸς ἐν δικαιοσύνῃ. ἐπάκουσον ἡμῶν, ὁ θεὸς ὁ σωτὴρ ἡμῶν, ἡ ἐλπὶς πάντων τῶν περάτων τῆς γῆς·). WLC marks a paseq after נוֹרָאוֹת. Adverbial Niphal feminine plural נוֹרָאוֹת (‘with awesome deeds,’ יָרֵא H3372) modifies Qal תַּעֲנֵנוּ (BDB עָנָה I ‘answer us,’ H6030—never automated gloss ‘dwell’). Closing phrase וְיָם רְחֹקִים (‘and the sea of distant [shores/peoples],’ H3220 + H7350; note Swete omits this clause in B, though other Greek MSS add καὶ τῶν ἐν θαλάσσῃ μακράν) extends God’s rule to the remotest maritime horizons."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-65-P2",
+      "is_poetry": true,
+      "analytical": "establishing mountains by his strength,\ngirded with might;",
+      "literary": "who sets the mountains firm by his strength,\ngirded round with mighty power;",
+      "dynamic": "By his strength he anchored the mountains in place,\nclothed with unstoppable might.",
+      "exegetical_note": "MT 65:7 [EV 65:6]; Swete 64:7 (ἑτοιμάζων ὄρη ἐν τῇ ἰσχύι σου, περιεζωσμένος ἐν δυναστίᾳ·). Hymnic participles מֵכִין (Hiphil כּוּן ‘establishing firmly,’ H3559) and נֶאְזָר (Niphal אָזַר ‘girded,’ H247—as a warrior buckling on armor) shift gracefully to 3ms בְּכֹחוֹ (‘by his strength,’ BDB כֹּחַ II H3581—never automated homograph כֹּחַ I ‘chameleon’; Swete harmonizes to 2ms ἐν τῇ ἰσχύι σου)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-65-P2",
+      "is_poetry": true,
+      "analytical": "stilling [the] roar of seas, [the] roar of their waves,\nand [the] tumult of peoples.",
+      "literary": "who quiets the thunder of the seas and the thunder of their waves,\nand hushes the uproar of the nations.",
+      "dynamic": "He calms the roaring seas and their crashing waves,\nand quiets the uproar of the nations.",
+      "exegetical_note": "MT 65:8 [EV 65:7]; Swete 64:8 (ὁ συνταράσσων τὸ ὕδωρ τῆς θαλάσσης, ἤχους κυμάτων αὐτῆς. ταραχθήσονται τὰ ἔθνη). WLC marks a paseq after מַשְׁבִּיחַ. Hiphil participle מַשְׁבִּיחַ is BDB שָׁבַח I (‘soothe, still,’ H7623; cf. Ps 89:10—contrast homograph שָׁבַח II ‘praise’ in Ps 63:4; note Swete συνταράσσων ‘stirring up’ reverses the sense!). Equates chaotic marine waters (שְׁאוֹן יַמִּים ... שְׁאוֹן גַּלֵּיהֶם, H7588 + H3220 + H1530) with raging human empires (הֲמוֹן לְאֻמִּים, H1995 + H3816; cf. Ps 46:3–7; Isa 17:12–13)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-65-P2",
+      "is_poetry": true,
+      "analytical": "And dwellers of [the] ends [of the earth] stand-in-awe at your signs;\n[the] goings-forth of morning and evening you cause-to-shout-for-joy.",
+      "literary": "Those who dwell at earth’s farthest bounds stand in awe of your signs;\nyou make the gateways of morning and evening shout for joy.",
+      "dynamic": "People living at the farthest borders of the earth stand in awe of your wonders;\nfrom where dawn breaks to where evening falls, you make the world ring with joy.",
+      "exegetical_note": "MT 65:9 [EV 65:8]; Swete 64:9 (καὶ φοβηθήσονται οἱ κατοικοῦντες τὰ πέρατα ἀπὸ τῶν σημείων σου· ἐξόδους πρωίας καὶ ἑσπέρας τέρψεις.). WLC marks a paseq after וַיִּירְאוּ. Returns to direct 2ms address (אוֹתֹתֶיךָ ‘your signs/wonders,’ H226; Hiphil תַּרְנִין ‘you cause to shout for joy,’ רָנַן H7442). Poetic merism מוֹצָאֵי־בֹקֶר וָעֶרֶב (‘the places of going forth of morning and evening,’ H4161 + H1242 + H6153) spans the eastern sunrise and western sunset horizons—every corner of the inhabited globe."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-65-P3",
+      "is_poetry": true,
+      "analytical": "You have visited the earth and watered-it-abundantly;\ngreatly you enrich it;\n[the] stream [channel] of God is-full of waters;\nyou prepare their grain, for thus you have prepared it.",
+      "literary": "You visit the earth and water it richly;\nyou make it overflow with abundance.\nThe river of God is brimming with water;\nyou provide the people’s grain, for so you have ordained the land.",
+      "dynamic": "You tend the earth and drench it with rain,\nmaking it extraordinarily fertile.\nGod’s own stream overflows with water;\nyou provide grain for everyone, for that is how you have prepared the land.",
+      "exegetical_note": "MT 65:10 [EV 65:9]; Swete 64:10 (ἐπεσκέψω τὴν γῆν καὶ ἐμέθυσας αὐτήν, ἐπλήθυνας τοῦ πλουτίσαι αὐτήν· ὁ ποταμὸς τοῦ θεοῦ ἐπληρώθη ὑδάτων· ἡτοίμασας τὴν τροφὴν αὐτῶν, ὅτι οὕτως ἡ ἑτοιμασία σου.). WLC marks a paseq after הָאָרֶץ. Launches a radiant agricultural harvest hymn. Rare Polel וַתְּשֹׁקְקֶהָ (BDB שׁוּק II ‘give abundance / water copiously,’ H7783; Swete ἐμέθυσας ‘drenched/intoxicated’) connects with פֶּלֶג אֱלֹהִים (‘the channel/stream of God,’ H6388—the heavenly rain-canal watering the earth from above; cf. Job 38:25). Double Hiphil כּוּן (תָּכִין ... תְּכִינֶהָ, H3559) frames colon 4: God prepares humanity’s grain (דְּגָנָם, H1715) by preparing the earth itself (3fs suffix)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-65-P3",
+      "is_poetry": true,
+      "analytical": "Its furrows drenching, settling its ridges;\nwith copious-showers you soften it; its sprouting you bless.",
+      "literary": "You drench its furrows abundantly and level its ridges;\nyou soften it with gentle showers and bless its sprouting growth.",
+      "dynamic": "You soak the plowed furrows and settle the clods of earth;\nyou soften the soil with steady showers and bless the tender shoots.",
+      "exegetical_note": "MT 65:11 [EV 65:10]; Swete 64:11 (τοὺς αὔλακας αὐτῆς μέθυσον, πλήθυνον τὰ γενήματα αὐτῆς, ἐν ταῖς σταγόσιν αὐτῆς εὐφρανθήσεται ἀνατέλλουσα.). Paired Piel infinitives absolute רַוֵּה (רָוָה ‘saturate, drench,’ H7301) and נַחֵת (נָחַת ‘press down, settle/level,’ H5181; note Swete read imperatives μέθυσον ... πλήθυνον) carry forward the 2ms finite action of v. 10 (cf. תְּמֹגְגֶנָּה Polel מוּג ‘soften, dissolve’ H4127 and תְּבָרֵךְ ‘you bless’). Rare plural גְּדוּדֶיהָ (BDB גְּדוּדָה II ‘cuttings, plowed ridges/clods,’ H1418) pairs with תְּלָמֶיהָ (‘its furrows,’ H8525) and רְבִיבִים (‘copious showers,’ H7241)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-65-P3",
+      "is_poetry": true,
+      "analytical": "You have crowned [the] year of your goodness,\nand your wagon-tracks drip fatness [rich-abundance].",
+      "literary": "You wreathe the year with your generous bounty,\nand your wheel-tracks drip with rich abundance.",
+      "dynamic": "You crown the whole year with your generosity,\nand wherever your path passes, rich abundance overflows.",
+      "exegetical_note": "MT 65:12 [EV 65:11]; Swete 64:12 (εὐλογήσεις τὸν στέφανον τοῦ ἐνιαυτοῦ τῆς χρηστότητός σου, καὶ τὰ πεδία σου πλησθήσονται πιότητος·). Piel עִטַּרְתָּ (BDB עָטַר denominative ‘crown,’ H5849; Swete εὐλογήσεις τὸν στέφανον) envisions the harvest wreathing the agricultural year. Concrete noun מַעְגָּלֶיךָ (‘your wagon-tracks / wheel-paths,’ H4570—evoking God’s cloud-chariot traversing the sky; cf. Ps 68:5, 34; 104:3; Swete τὰ πεδία σου ‘your plains’) drips (יִרְעֲפוּן, רָעַף H7491 with archaic paragogic -ûn) with דָּשֶׁן (‘fatness, fertile richness,’ H1880)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-65-P3",
+      "is_poetry": true,
+      "analytical": "[The] pastures of [the] wilderness drip,\nand [with] rejoicing [the] hills gird-themselves.",
+      "literary": "The wilderness pastures drip with plenty,\nand the hills wrap themselves in gladness.",
+      "dynamic": "The open meadows of the wilderness overflow with lush green,\nand the hillsides dress themselves in joy.",
+      "exegetical_note": "MT 65:13 [EV 65:12]; Swete 64:13 (πιανθήσεται τὰ ὄρη τῆς ἐρήμου, καὶ ἀγαλλίασιν οἱ βουνοὶ περιζώσονται.). Repeats יִרְעֲפוּ (‘drip,’ H7491) from v. 12: even arid נְאוֹת מִדְבָּר (‘pastures of the steppe/wilderness,’ H4999 + H4057) turn verdant, while personified גְּבָעוֹת (‘hills,’ H1389) belt on גִּיל (‘rejoicing,’ H1524—matching the divine warrior’s girding in v. 7!)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-65-P3",
+      "is_poetry": true,
+      "analytical": "[The] meadows have clothed-themselves [with] the flock,\nand [the] valleys wrap-themselves [in] grain;\nthey shout-in-triumph—indeed, they sing!",
+      "literary": "The meadows are robed with flocks,\nand the valleys cloak themselves in grain;\nthey shout aloud for joy and burst into song!",
+      "dynamic": "The pastures are blanketed with flocks of sheep,\nand the valleys wear a thick mantle of grain;\nall creation shouts in triumph and breaks out in song!",
+      "exegetical_note": "MT 65:14 [EV 65:13]; Swete 64:14 (ἐνεδύσαντο οἱ κριοὶ τῶν προβάτων, καὶ αἱ κοιλάδες πληθυνοῦσι σῖτον· κεκράξονται, καὶ γὰρ ὑμνήσουσιν.). WLC marks a paseq after כָרִים. Sustains the festive garment imagery of v. 13: כָרִים (BDB כַּר II ‘pastures, meadows,’ H3733; note Swete οἱ κριοί ‘the rams’ read the homograph כַּר ‘ram/lamb’!) are clothed with הַצֹּאן (‘the flock,’ H6629), while עֲמָקִים (‘valleys,’ H6010) wrap themselves (BDB עָטַף II ‘envelop/cloak oneself,’ H5848—distinct from homograph עָטַף III ‘grow faint’) in בָּר (BDB בַּר III ‘grain,’ H1250). Climactic Hithpolel יִתְרוֹעֲעוּ (רוּעַ ‘shout in triumph,’ H7321) + יָשִׁירוּ (‘sing,’ H7891) turns the whole landscape into a choir praising its Creator."
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 6,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-06-P1",
+      "title": "The Law of the Nazirite Vow",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "NUM-06-P2",
+      "title": "Purification After Accidental Defilement",
+      "start_verse": 9,
+      "end_verse": 12
+    },
+    {
+      "id": "NUM-06-P3",
+      "title": "Completion of the Nazirite Vow",
+      "start_verse": 13,
+      "end_verse": 21
+    },
+    {
+      "id": "NUM-06-P4",
+      "title": "The Aaronic Blessing",
+      "start_verse": 22,
+      "end_verse": 27
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-06-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Yahweh spoke to Moses, saying:",
+      "dynamic": "Then Yahweh spoke to Moses and said:",
+      "exegetical_note": "WLC opens Numbers 6 with a paragraph start introducing the voluntary Nazirite vow (vv. 1–21), followed by the Aaronic Blessing (vv. 22–27), bringing the camp-organization and sanctification block of Numbers 1–6 to a liturgical climax. CHAPTER AUDIT: Numbers 6 contains 27 verses (24 prose [vv. 1–23, 27] and strictly 3 poetic verses [vv. 24–26, the Aaronic Blessing]), 360 WLC tokens, strictly 15× H3068 (יְהוָה at vv. 1, 2, 5, 6, 8, 12, 14, 16, 17, 20, 21, 22, 24, 25, 26; note 0× in v. 27 despite Swete LXX’s added Κύριος), 1× H430 (אֱלֹהִים at v. 7), 0 Masoretic Ketiv/Qere pairs, and 6 WLC paragraph starts (vv. 1, 22, 24, 25, 26, 27). VERIFIED EPIGRAPHIC & QUMRAN WITNESS BOUNDS FOR NUMBERS 6: The pre-exilic Paleo-Hebrew Ketef Hinnom silver amulets KH1 and KH2 (Jerusalem, c. 650–587 BCE) preserve variants of the Aaronic Blessing (6:24–26); all Qumran manuscripts—including 4QLev-Numᵃ (4Q23) and 4QNumᵇ (4Q27)—are completely lacunose across Numbers 6."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-06-P1",
+      "is_poetry": false,
+      "analytical": "“Speak to [the] sons of Israel, and you shall say to them: A man or a woman, when he makes-a-special [extraordinary] vow, a vow of a Nazirite [consecrated-one], to separate-himself to YHWH,",
+      "literary": "“Speak to the people of Israel and say to them: When either a man or a woman makes a special vow, the vow of a Nazirite, to separate themselves to Yahweh,",
+      "dynamic": "“Speak to the Israelites and tell them: If a man or a woman makes a special vow—the vow of a Nazirite—to dedicate themselves to Yahweh,",
+      "exegetical_note": "Explicit gender parity אִישׁ אוֹ־אִשָּׁה (‘a man or a woman’; override automated gloss ‘desire’ on אוֹ H176) opens voluntary temporary priestly-like consecration equally to lay men and women (contrast lifelong divinely appointed Nazirites such as Samson in Judg 13:5 and Samuel in 1 Sam 1:11). Hiphil יַפְלִא (פָּלָא H6381, ‘make an extraordinary/special vow’; cf. Lev 27:2; Swete LXX μεγάλως εὔξηται) combines with root wordplay נָזִיר (H5139, ‘Nazirite, consecrated one’) and Hiphil לְהַזִּיר (נָזַר H5144, ‘to separate/dedicate oneself’; LXX ἀφαγνίσασθαι ἁγνείαν, ‘consecrate a vow of purity’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-06-P1",
+      "is_poetry": false,
+      "analytical": "from wine and strong-drink he shall separate-himself; vinegar of wine and vinegar of strong-drink he shall not drink; and any steeped-juice of grapes he shall not drink; and grapes, fresh or dried, he shall not eat.",
+      "literary": "he shall separate himself from wine and strong drink; he shall drink no vinegar made from wine or strong drink, and he shall not drink any juice of grapes or eat grapes, fresh or dried.",
+      "dynamic": "they must abstain from wine and other fermented drink. They must not drink vinegar made from wine or from fermented drink, nor may they drink any grape juice or eat fresh grapes or raisins.",
+      "exegetical_note": "First of three Nazirite abstentions (vv. 3–8): total renunciation of intoxicants and every product of the grapevine. Pairing יַיִן (‘wine’) and שֵׁכָר (‘strong drink / fermented beverage’ brewed from grain, dates, or fruit; Swete LXX transliterates σίκερα) mirrors the priestly prohibition while on sanctuary duty (Lev 10:9), yet extends further to non-intoxicating products: vinegar (חֹמֶץ H2558), the OT hapax legomenon מִשְׁרַת עֲנָבִים (מִשְׁרָה H4952, from שָׁרָה ‘steep/soak,’ denoting grape juice or steeped raisin infusion; LXX ὅσα κατεργάζεται ἐκ σταφυλῆς), fresh grapes, and raisins (יְבֵשִׁים)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-06-P1",
+      "is_poetry": false,
+      "analytical": "All [the] days of his separation [consecration], of anything that is made from [the] vine of the wine, from grape-seeds even to grape-skin, he shall not eat.",
+      "literary": "All the days of his separation he shall eat nothing that is produced by the grapevine, not even the seeds or the skins.",
+      "dynamic": "Throughout the entire period of their Nazirite vow, they must not eat anything that comes from the grapevine, not even the seeds or the skins.",
+      "exegetical_note": "Two OT hapax legomena form a totalizing merism covering the whole grape: חַרְצַנִּים (H2785, ‘grape seeds/kernels’) and זָג (H2085, ‘grape skin/husk’; Swete LXX reverses the pair as ἀπὸ στεμφύλλων ἕως γιγάρτου, ‘from pressed skins to grape-stone,’ and adds οἶνον ‘wine,’ while rabbinic tradition in m. Nazir 6:2 similarly debates which term refers to the inner seed versus the outer skin). Together they prohibit every conceivable product of גֶּפֶן הַיַּיִן (‘the grapevine’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-06-P1",
+      "is_poetry": false,
+      "analytical": "All [the] days of [the] vow of his separation [consecration], a razor shall not pass over his head; until [the] fulfillment of the days for which he separates-himself to YHWH, holy he shall be, letting-grow [the] long-locks of [the] hair of his head.",
+      "literary": "All the days of his vow of separation, no razor shall touch his head. Until the time is completed for which he separates himself to Yahweh, he shall be holy; he shall let the locks of hair of his head grow long.",
+      "dynamic": "Throughout the entire period of their vow of dedication, no razor may touch their head. Until the period of their dedication to Yahweh is complete, they are holy and must let the hair of their head grow long.",
+      "exegetical_note": "Second Nazirite abstention: uncut hair as the visible outward emblem of dedication (cf. Samson in Judg 13:5; 16:17; Samuel in 1 Sam 1:11). The rare noun פֶּרַע (H6545, ‘long locks/tresses,’ elsewhere only Ezek 44:20; Swete LXX τρέφων κόμην τρίχα κεφαλῆς, ‘letting the long hair of the head grow’) is governed by Piel גַּדֵּל (‘let grow long,’ H1431). Override automated glosses ‘Rôsh’ on רֹאשׁוֹ (H7218, 2×) and ‘forasmuch as’ on עַל (H5921)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-06-P1",
+      "is_poetry": false,
+      "analytical": "All [the] days of his separating-himself to YHWH, near a dead person [corpse] he shall not come.",
+      "literary": "All the days that he separates himself to Yahweh, he shall not go near a dead body.",
+      "dynamic": "Throughout the period of their dedication to Yahweh, they must not go near a dead body.",
+      "exegetical_note": "Third Nazirite abstention: absolute corpse avoidance. The exact expression עַל־נֶפֶשׁ מֵת לֹא יָבֹא (‘shall not go near a dead body’; עַל H5921 overriding ‘forasmuch as’; נֶפֶשׁ H5315 ‘person/corpse’; Swete LXX adds πάσῃ, ‘any dead soul’) reproduces the high-priestly holiness statute of Lev 21:11, temporarily raising the lay Nazirite to the highest degree of ritual sanctity."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-06-P1",
+      "is_poetry": false,
+      "analytical": "For his father, or for his mother, for his brother, or for his sister, he shall not defile-himself for them at their death, because [the] consecration [crown] of his God [is] upon his head.",
+      "literary": "Not even for his father or his mother, for his brother or his sister, if they die, shall he make himself unclean, because his separation to God is upon his head.",
+      "dynamic": "Even if their own father, mother, brother, or sister dies, they must not make themselves ceremonially unclean on their account, because the sign of their dedication to God is on their head.",
+      "exegetical_note": "Whereas ordinary priests were permitted to bury close blood relatives (Lev 21:1–3), the Nazirite observes the stricter prohibition of the High Priest (Lev 21:11–12). The theological rationale כִּי נֵזֶר אֱלֹהָיו עַל־רֹאשׁוֹ (‘because the consecration/crown of his God is upon his head’; אֱלֹהִים H430, sole occurrence in chapter 6, overriding automated gloss ‘rulers; judges; divine ones,’ and רֹאשׁ H7218 overriding ‘Rôsh’) directly links the Nazirite’s uncut hair (נֵזֶר H5145) to the High Priest’s consecrated gold diadem (נֵזֶר, Exod 29:6; Lev 21:12; Swete LXX renders εὐχὴ θεοῦ αὐτοῦ, ‘vow of his God’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-06-P1",
+      "is_poetry": false,
+      "analytical": "All [the] days of his separation [consecration], holy he [is] to YHWH.",
+      "literary": "All the days of his separation he is holy to Yahweh.",
+      "dynamic": "Throughout the entire period of their dedication, they are holy to Yahweh.",
+      "exegetical_note": "Verbless summary clause (קָדֹשׁ הוּא לַיהוָה, ‘holy is he to Yahweh’; Swete LXX supplies future ἔσται) echoing the inscription engraved upon the High Priest’s golden diadem (קֹדֶשׁ לַיהוָה, Exod 28:36) and concluding the three Nazirite abstentions (vv. 2–8)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-06-P2",
+      "is_poetry": false,
+      "analytical": "And if someone dying dies beside him in suddenness, suddenly, and defiles [the] head of his separation [consecration], then he shall shave his head on [the] day of his cleansing; on the seventh day he shall shave it.",
+      "literary": "And if anyone dies very suddenly beside him and defiles his consecrated head, then he shall shave his head on the day of his cleansing; on the seventh day he shall shave it.",
+      "dynamic": "If someone dies very suddenly right beside them, defiling their consecrated hair, they must shave their head on the day of their ceremonial cleansing—that is, on the seventh day.",
+      "exegetical_note": "The alliterative adverbial pair בְּפֶתַע פִּתְאֹם (פֶּתַע H6621 + פִּתְאֹם H6597, ‘very suddenly / unexpectedly’; cf. Isa 29:5; 30:13) legislates for unavoidable accidental corpse defilement; Swete LXX divides the pair across clauses, rendering ἐξάπινα with ‘dies’ and παραχρῆμα (‘immediately’) with ‘shall be defiled.’ The seven-day purification interval (בַּיּוֹם הַשְּׁבִיעִי) corresponds to standard corpse-impurity cleansing (Num 19:11–19). Override automated gloss ‘Rôsh’ on רֹאשׁ (H7218, 2×)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-06-P2",
+      "is_poetry": false,
+      "analytical": "And on the eighth day he shall bring two turtledoves or two young of a pigeon to the priest, to [the] entrance of [the] tent of meeting.",
+      "literary": "On the eighth day he shall bring two turtledoves or two young pigeons to the priest at the entrance of the tent of meeting,",
+      "dynamic": "On the eighth day, they must bring two turtledoves or two young pigeons to the priest at the entrance of the tent of meeting.",
+      "exegetical_note": "The eighth-day bird offering (שְׁתֵּי תֹרִים אוֹ שְׁנֵי בְּנֵי יוֹנָה, ‘two turtledoves or two young pigeons’; override automated gloss ‘desire’ on אוֹ H176) matches the eighth-day restoration rites for skin disease and severe bodily discharges (Lev 14:22–23; 15:14, 29). Locked sanctuary designation אֹהֶל מוֹעֵד (‘tent of meeting’; Swete LXX τῆς σκηνῆς τοῦ μαρτυρίου)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-06-P2",
+      "is_poetry": false,
+      "analytical": "and the priest shall offer one for a sin-offering and one for a burnt-offering, and make-atonement for him because he sinned concerning the corpse [dead-person]; and he shall consecrate his head on that day.",
+      "literary": "and the priest shall offer one for a sin offering and the other for a burnt offering, and make atonement for him, because he sinned on account of the dead body. And he shall consecrate his head that same day",
+      "dynamic": "The priest will offer one bird as a purification offering and the other as a burnt offering, making atonement for them because they incurred guilt through contact with the dead body. That same day they must reconsecrate their head",
+      "exegetical_note": "Sacrificial חַטָּאת (H2403, ‘sin offering’ in OAV/OLV, ‘purification offering’ in ODV; Swete LXX περὶ ἁμαρτίας) paired with חָטָא עַל־הַנָּפֶשׁ (‘sinned on account of the dead body’) illustrates the Priestly sense of חָטָא as an objective ritual breach—even when involuntary—requiring atonement (כָּפַר H3722) to purge defilement from sacred status. The subject of וְקִדַּשׁ (‘shall consecrate his head’; רֹאשׁ H7218 overriding ‘Rôsh’) shifts smoothly to the Nazirite restarting the vow (continuing into v. 12; Swete LXX inserts explicit ὁ ἱερεὺς with ἐξιλάσεται and joins v. 11 directly into v. 12)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-06-P2",
+      "is_poetry": false,
+      "analytical": "And he shall separate-again to YHWH [the] days of his separation [consecration], and he shall bring a male-lamb a year old for a guilt-offering [reparation-offering]; and the former days shall fall [be-void], because his separation [consecration] became-defiled.",
+      "literary": "and separate himself to Yahweh for the days of his separation, and bring a male lamb a year old for a guilt offering. But the previous days shall be void, because his separation was defiled.",
+      "dynamic": "and rededicate to Yahweh the full period of their Nazirite vow, bringing a year-old male lamb as a reparation offering. The previous days will not count, because their dedication became defiled.",
+      "exegetical_note": "Sacrificial אָשָׁם (H817, ‘guilt offering’ in OAV/OLV, ‘reparation offering’ in ODV; Swete LXX εἰς πλημμελίαν) compensates for the inadvertent infringement upon time consecrated to Yahweh (cf. Lev 5:14–16; contrast monetary restitution אָשָׁם in 5:7–8). The legal idiom וְהַיָּמִים הָרִאשֹׁנִים יִפְּלוּ (lit. ‘the former days shall fall,’ i.e., lapse/be forfeited; LXX ἄλογοι ἔσονται, ‘shall not be reckoned’) resets the vow period to day one; Swete LXX adds κεφαλὴ (‘head’) before εὐχῆς αὐτοῦ (‘his vow’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-06-P3",
+      "is_poetry": false,
+      "analytical": "And this [is] the instruction [law] of the Nazirite: on [the] day of [the] fulfillment of [the] days of his separation [consecration], one shall bring him [he shall be brought] to [the] entrance of [the] tent of meeting;",
+      "literary": "And this is the law for the Nazirite, when the time of his separation has been completed: he shall be brought to the entrance of the tent of meeting,",
+      "dynamic": "Now this is the law for the Nazirite when the period of their dedication is complete: they are to be brought to the entrance of the tent of meeting,",
+      "exegetical_note": "Introduces the vow-completion liturgy with the Priestly formula וְזֹאת תּוֹרַת הַנָּזִיר (‘And this is the law/instruction of the Nazirite’; cf. v. 21; 5:29). The active 3ms verb with object pronoun יָבִיא אֹתוֹ (lit. ‘one shall bring him’) functions either as an impersonal passive (‘he shall be brought’) or as a reflexive (‘he shall present himself’; Swete LXX reads nominative προσοίσει αὐτός, ‘he himself shall bring [his offering]’). Locked sanctuary designation אֹהֶל מוֹעֵד (‘tent of meeting’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-06-P3",
+      "is_poetry": false,
+      "analytical": "and he shall bring-near his offering to YHWH: one unblemished male-lamb a year old for a burnt-offering, and one unblemished ewe-lamb a year old for a sin-offering, and one unblemished ram for peace-offerings,",
+      "literary": "and he shall present his offering to Yahweh: one unblemished male lamb a year old for a burnt offering, one unblemished ewe lamb a year old for a sin offering, one unblemished ram for peace offerings,",
+      "dynamic": "where they must present their offering to Yahweh: one year-old male lamb without defect for a burnt offering, one year-old female lamb without defect for a purification offering, one ram without defect for a fellowship offering,",
+      "exegetical_note": "The completion triad brings together all three major Levitical animal sacrifices (Lev 1, 3, 4), each marked תָּמִים (H8549, ‘unblemished / without defect,’ 3×; Swete LXX ἄμωμον): burnt offering (עֹלָה, whole devotion), sin/purification offering (חַטָּאת, purging any unwitting impurity incurred during the vow), and peace/fellowship offering (שְׁלָמִים, joyous communal meal celebrating return to ordinary life). Override automated gloss ‘leader; chief’ on אַיִל (H352, ‘ram’). This exact completion ceremony underlies Paul’s sponsorship of four men under a vow in Acts 21:23–26."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-06-P3",
+      "is_poetry": false,
+      "analytical": "and a basket of unleavened-bread: cakes of fine-flour mixed with oil, and unleavened wafers anointed with oil, together with their grain-offering and their drink-offerings.",
+      "literary": "and a basket of unleavened bread, cakes of fine flour mixed with oil and unleavened wafers brushed with oil, along with their grain offering and their drink offerings.",
+      "dynamic": "along with a basket of unleavened bread made from fine flour—loaves mixed with olive oil and unleavened wafers brushed with olive oil—together with the accompanying grain offering and drink offerings.",
+      "exegetical_note": "The basket of unleavened cakes (חַלֹּת H2471) mixed with oil (בְּלוּלֹת, Qal passive participle of בָּלַל H1101, overriding automated gloss ‘to give provender’) and unleavened wafers (רְקִיקֵי H7550) brushed/anointed with oil (מְשֻׁחִים, מָשַׁח H4886) mirrors the priestly ordination basket of Exod 29:2 and Lev 8:2. וּמִנְחָתָם וְנִסְכֵּיהֶם (‘their grain offering and their drink offerings,’ נֶסֶךְ H5262; Swete LXX singular θυσία ... καὶ σπονδή) are the standard cereal and wine libations accompanying animal sacrifices (Num 15:4–10)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-06-P3",
+      "is_poetry": false,
+      "analytical": "And the priest shall bring-[them]-near before YHWH, and he shall offer his sin-offering and his burnt-offering;",
+      "literary": "And the priest shall present them before Yahweh and offer his sin offering and his burnt offering;",
+      "dynamic": "The priest will present these before Yahweh and offer the purification offering and the burnt offering.",
+      "exegetical_note": "Follows the regular Levitical sacrificial order: first the חַטָּאת (sin/purification offering) to clear any inadvertent ritual stain, then the עֹלָה (burnt offering) of devotion, preparing for the celebratory peace offering in v. 17 (cf. Lev 9:7–18). Swete LXX aligns closely (τὸ περὶ ἁμαρτίας αὐτοῦ καὶ τὸ ὁλοκαύτωμα αὐτοῦ)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-06-P3",
+      "is_poetry": false,
+      "analytical": "and the ram he shall offer [as] a sacrifice of peace-offerings to YHWH, together-with [upon] [the] basket of the unleavened-bread; and the priest shall offer its grain-offering and its drink-offering.",
+      "literary": "and he shall offer the ram as a sacrifice of peace offerings to Yahweh, with the basket of unleavened bread; the priest shall also offer its grain offering and its drink offering.",
+      "dynamic": "He will also offer the ram as a fellowship sacrifice to Yahweh, together with the basket of unleavened bread, and then present the accompanying grain offering and drink offering.",
+      "exegetical_note": "Override automated glosses ‘leader; chief’ on הָאַיִל (אַיִל H352, ‘the ram’) and ‘forasmuch as’ on עַל (H5921, here associative ‘together with’ the basket of unleavened bread; cf. Exod 12:8; Swete LXX ἐπὶ τῷ κανῷ τῶν ἀζύμων). The 3ms suffixes on מִנְחָתוֹ and נִסְכּוֹ refer either to the ram’s or the Nazirite’s grain and drink offerings."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-06-P3",
+      "is_poetry": false,
+      "analytical": "And the Nazirite shall shave at [the] entrance of [the] tent of meeting [the] head of his separation [consecration], and he shall take [the] hair of [the] head of his separation [consecration] and put [it] upon the fire that [is] under [the] sacrifice of the peace-offerings.",
+      "literary": "And the Nazirite shall shave his consecrated head at the entrance of the tent of meeting, and shall take the hair from his consecrated head and put it on the fire under the sacrifice of the peace offerings.",
+      "dynamic": "Then at the entrance of the tent of meeting, the Nazirite must shave off the hair they grew during their dedication, take that consecrated hair, and place it on the fire beneath the fellowship sacrifice.",
+      "exegetical_note": "Because the Nazirite’s uncut hair was dedicated to Yahweh (נֵזֶר, v. 7), it cannot be discarded casually when the vow expires; instead, it is consumed in the cooking fire beneath the cauldron boiling the peace-offering meat (v. 19), keeping human hair off the bronze altar itself while returning the holy emblem to God. This ritual background illuminates Acts 18:18 and 21:24. Swete LXX condenses וְלָקַח אֶת־שְׂעַר רֹאשׁ נִזְרוֹ וְנָתַן to καὶ ἐπιθήσει τὰς τρίχας (‘and shall place the hair’). Override automated gloss ‘Rôsh’ on רֹאשׁ (H7218, 2×)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-06-P3",
+      "is_poetry": false,
+      "analytical": "And the priest shall take the shoulder, boiled, from the ram, and one cake of unleavened-bread from the basket, and one wafer of unleavened-bread, and he shall put [them] upon [the] palms of the Nazirite after his shaving-himself [of] his consecrated-hair.",
+      "literary": "And the priest shall take the shoulder of the ram, when it is boiled, and one unleavened cake from the basket and one unleavened wafer, and shall put them on the palms of the Nazirite, after he has shaved the hair of his consecration.",
+      "dynamic": "After the Nazirite has shaved off their consecrated hair, the priest will take the boiled shoulder of the ram, along with one unleavened loaf and one unleavened wafer from the basket, and place them into the Nazirite’s hands.",
+      "exegetical_note": "הַזְּרֹעַ בְּשֵׁלָה (‘the boiled shoulder/foreleg,’ זְרוֹעַ H2220 + בָּשֵׁל H1311; Swete LXX τὸν βραχίονα ἑφθόν) is an extra priestly portion distinctive to the Nazirite peace offering (cf. Deut 18:3), added in v. 20 to the standard breast and right thigh. Placing meat, cake, and wafer עַל־כַּפֵּי הַנָּזִיר (כַּף H3709 dual, ‘palms/hands’) echoes the priestly ordination filling of the hands (Exod 29:24; Lev 8:27), while נִזְרוֹ (נֵזֶר H5145) functions metonymically for the consecrated hair itself (after Hithpael infinitive הִתְגַּלְּחוֹ, ‘his shaving himself’). Override ‘leader; chief’ on הָאַיִל (H352, ‘the ram’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-06-P3",
+      "is_poetry": false,
+      "analytical": "And the priest shall wave them [as] a wave-offering before YHWH; a holy-thing it [is] for the priest, in-addition-to [the] breast of the wave-offering and in-addition-to [the] thigh of the contribution; and afterward the Nazirite may drink wine.",
+      "literary": "And the priest shall wave them as a wave offering before Yahweh; they are a holy portion for the priest, together with the breast of the wave offering and the thigh of the contribution. And afterward the Nazirite may drink wine.",
+      "dynamic": "The priest will then wave them before Yahweh as a special offering; they are a sacred portion belonging to the priest, in addition to the breast that was waved and the thigh that was contributed. After that, the Nazirite may drink wine again.",
+      "exegetical_note": "Double occurrence of locked תְּנוּפָה (H8573, ‘wave offering’ in OAV/OLV, ‘special offering’ in ODV; Swete LXX ἐπίθεμα) paired with תְּרוּמָה (H8641, ‘contribution’; LXX ἀφαίρεμα). Both occurrences of עַל (H5921, overriding ‘forasmuch as’) carry associative force (‘in addition to’), adding the boiled shoulder and breads to the regular priestly portions of Lev 7:34 (חֲזֵה הַתְּנוּפָה and שׁוֹק הַתְּרוּמָה; note Swete LXX renders שׁוֹק ‘leg/thigh’ as βραχίονος ‘shoulder’). Permissive yiqtol יִשְׁתֶּה (‘may drink wine’) marks formal desacralization and re-entry into ordinary life."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-06-P3",
+      "is_poetry": false,
+      "analytical": "This [is] the instruction [law] of the Nazirite who makes-a-vow—his offering to YHWH for his separation [consecration], besides what his hand can attain [afford]; according-to [the] measure of his vow which he vows, so he shall do in-addition-to [the] instruction [law] of his separation [consecration].”",
+      "literary": "This is the law for the Nazirite who takes a vow: his offering to Yahweh shall be according to his separation, in addition to whatever else he can afford. In accordance with the vow that he takes, so shall he do, in addition to the law of his separation.”",
+      "dynamic": "This is the law for the Nazirite who takes a vow: this is their required offering to Yahweh for their dedication, in addition to anything else they can afford. Whatever additional vow they make, they must fulfill it, over and above the law of their Nazirite dedication.”",
+      "exegetical_note": "Closes the Nazirite code (זֹאת תּוֹרַת הַנָּזִיר, framing v. 13 and mirroring 5:29) by clarifying that vv. 14–20 establish the minimum statutory requirement, מִלְּבַד אֲשֶׁר־תַּשִּׂיג יָדוֹ (‘besides whatever his hand can afford,’ מִלְּבַד H905; idiom of financial means as in Lev 14:21–22) and עַל תּוֹרַת נִזְרוֹ (‘in addition to / in accordance with the law of his separation,’ עַל H5921 and כֵּן H3651 both overriding automated ‘forasmuch as’). Swete LXX doubles Κυρίῳ (εὔξηται Κυρίῳ δῶρον αὐτοῦ Κυρίῳ) where MT has a single לַיהוָה."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-06-P4",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Yahweh spoke to Moses, saying:",
+      "dynamic": "Then Yahweh spoke to Moses and said:",
+      "exegetical_note": "Second WLC paragraph start in Numbers 6, introducing the Priestly or Aaronic Blessing (vv. 22–27)—the liturgical crown of the entire camp-ordering and consecration section (chs. 1–6). Notably, WLC marks each subsequent verse of the blessing and its epilogue (vv. 24, 25, 26, 27) with its own setumah paragraph start."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NUM-06-P4",
+      "is_poetry": false,
+      "analytical": "“Speak to Aaron and to his sons, saying, ‘Thus you shall bless [the] sons of Israel, saying to them:",
+      "literary": "“Speak to Aaron and his sons, saying, ‘Thus you shall bless the people of Israel; you shall say to them:",
+      "dynamic": "“Tell Aaron and his sons, ‘This is how you are to bless the Israelites. Say to them:",
+      "exegetical_note": "Rare Qal infinitive absolute אָמוֹר (אָמַר H559, ‘saying / you shall say’; Swete LXX participle λέγοντες) introduces the fixed liturgical formula. Although Aaron and his sons bless the plural בְּנֵי יִשְׂרָאֵל (‘sons/people of Israel’), all six jussive verbs and pronominal suffixes in vv. 24–26 switch to the intimate masculine singular (-ךָ, ‘you’), uniting the whole nation as one covenant person while addressing every individual worshiper directly."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "NUM-06-P4",
+      "is_poetry": true,
+      "analytical": "“May YHWH bless you\nand keep you;",
+      "literary": "“May Yahweh bless you\nand keep you;",
+      "dynamic": "“May Yahweh bless you\nand protect you;",
+      "exegetical_note": "POETIC ARCHITECTURE & EPIGRAPHIC WITNESS: WLC marks vv. 24, 25, 26, and 27 each as a separate setumah paragraph start. The Aaronic Blessing (vv. 24–26) forms an expanding pyramidal triad of jussive bicola—3 words / 15 consonants (v. 24) → 5 words / 20 consonants (v. 25) → 7 words / 25 consonants (v. 26)—with the Tetragrammaton יְהוָה anchored in the second position of every opening colon. Piel jussive יְבָרֶכְךָ (בָּרַךְ H1288, ‘bless’) pairs with Qal jussive וְיִשְׁמְרֶךָ (שָׁמַר H8104, ‘keep/guard/protect’; cf. Gen 28:15; Ps 121:7–8; Swete LXX optative Εὐλογήσαι σε Κύριος καὶ φυλάξαι, with Codex Vaticanus omitting a second σε). KETEF HINNOM SILVER AMULETS (KH1 & KH2, c. 650–587 BCE): Discovered in Jerusalem by Gabriel Barkay and published definitively by Barkay, Vaughn, Lundberg, and Zuckerman (BASOR 334 [2004]: 41–71), these two pre-exilic Paleo-Hebrew silver scrolls are the oldest surviving artifacts bearing biblical text—roughly four centuries older than Qumran. KH1 (lines 14–18, combining Deut 7:9 with Num 6:24–26) and KH2 (lines 5–12, reading יבר[כ] יהוה וישמרך / יאר יהוה פניו אליך וישם לך שלום, omitting 6:25b and 6:26a) confirm the liturgical currency of the Priestly Blessing in First Temple Judah. (All Qumran manuscripts are lacunose across Numbers 6.)"
+    },
+    {
+      "verse": 25,
+      "pericope_id": "NUM-06-P4",
+      "is_poetry": true,
+      "analytical": "may YHWH make his face shine toward you\nand be-gracious to you;",
+      "literary": "may Yahweh make his face shine toward you\nand be gracious to you;",
+      "dynamic": "may Yahweh smile on you\nand show his grace to you;",
+      "exegetical_note": "Second bicolon of the Aaronic Blessing (5 Hebrew words, 20 consonants; WLC setumah paragraph start). Hiphil jussive יָאֵר (אוֹר H215, ‘cause to shine’) with פָּנָיו (‘his face/presence’) evokes radiant royal goodwill and smiling favor (cf. Ps 31:16 [MT 17]; 67:1 [MT 2]; 80:3 [MT 4]; Prov 16:15; Swete LXX ἐπιφάναι Κύριος τὸ πρόσωπον αὐτοῦ ἐπὶ σέ). CRITICAL LEXICAL OVERRIDE: Qal jussive וִיחֻנֶּךָּ derives from חָנַן I (H2603a, ‘be gracious to, show favor to’; Swete LXX ἐλεήσαι σε), strictly overriding the automated OSHB homograph gloss ‘be loathsome’ (H2603b, Job 19:17). Both pre-exilic Ketef Hinnom silver amulets (KH1 and KH2, c. 650–587 BCE) preserve the opening colon יאר יהוה פניו אליך (with KH2 passing directly from 6:25a to 6:26b)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "NUM-06-P4",
+      "is_poetry": true,
+      "analytical": "may YHWH lift-up his face toward you\nand establish for you peace [wholeness].”’",
+      "literary": "may Yahweh lift up his face toward you\nand establish peace for you.”’",
+      "dynamic": "may Yahweh look on you with favor\nand grant you his peace.”’",
+      "exegetical_note": "Climactic third bicolon of the Aaronic Blessing (7 Hebrew words, 25 consonants; WLC setumah paragraph start). The idiom יִשָּׂא ... פָּנָיו אֵלֶיךָ (Qal jussive of נָשָׂא H5375, ‘lift up his face toward you’; Swete LXX ἐπάραι ... τὸ πρόσωπον αὐτοῦ ἐπὶ σέ) expresses attentive, benevolent regard—the opposite of turning away or hiding the face in displeasure (cf. Gen 19:21; Ps 4:6 [MT 7]). The entire blessing culminates in the final word שָׁלוֹם (H7965, ‘peace, wholeness, flourishing well-being’; LXX εἰρήνην), governed by Qal jussive וְיָשֵׂם (שׂוּם H7760, ‘set, place, establish’; LXX δῴη, ‘grant’)—echoed in both Ketef Hinnom silver amulets (KH1 and KH2: וישם לך שלום) and linked verbally to וְשָׂמוּ (‘they shall put/place’) in v. 27."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "NUM-06-P4",
+      "is_poetry": false,
+      "analytical": "So they shall put my name upon [the] sons of Israel, and I [myself] will bless them.”",
+      "literary": "So shall they put my name upon the people of Israel, and I will bless them.”",
+      "dynamic": "In this way they will place my name upon the Israelites, and I myself will bless them.”",
+      "exegetical_note": "Final WLC setumah paragraph start in Numbers 6 (prose epilogue, not poetry). The verb וְשָׂמוּ (שׂוּם H7760, ‘put/place’) deliberately echoes וְיָשֵׂם (‘establish/place [peace]’) in v. 26: by pronouncing the threefold Tetragrammaton over Israel, the priests place Yahweh’s covenant שֵׁם (‘name,’ signifying ownership and protection; cf. Deut 28:10) upon the people, while the emphatic pronoun וַאֲנִי (‘and I myself’) underscores that Yahweh alone—never autonomous priestly power—confers the blessing. Note that MT has 0× H3068 in v. 27, whereas Swete LXX inserts Κύριος after ἐγώ (καὶ ἐγὼ Κύριος εὐλογήσω αὐτούς, ‘and I, the Lord, will bless them’)."
+    }
+  ]
+}

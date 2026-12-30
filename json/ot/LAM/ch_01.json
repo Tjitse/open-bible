@@ -1,0 +1,227 @@
+{
+  "book_code": "LAM",
+  "book_name": "Lamentations",
+  "chapter": 1,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "LAM-01-P1",
+      "title": "Desolation of the Solitary City",
+      "start_verse": 1,
+      "end_verse": 11
+    },
+    {
+      "id": "LAM-01-P2",
+      "title": "Zion’s Lament Over Unmatched Sorrow",
+      "start_verse": 12,
+      "end_verse": 17
+    },
+    {
+      "id": "LAM-01-P3",
+      "title": "Zion’s Confession and Cry for Reckoning",
+      "start_verse": 18,
+      "end_verse": 22
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LAM-01-P1",
+      "is_poetry": true,
+      "analytical": "How she sits alone,\nthe city abundant-in people!\nShe has become like a widow,\n[she who was] great among the nations;\nprincess among the provinces,\nshe has become [subject] to forced-labor.",
+      "literary": "How solitary sits the city\nthat once was teeming with people!\nShe has become like a widow,\nshe who was great among the nations;\nprincess among the provinces,\nshe has been reduced to forced labor.",
+      "dynamic": "How deserted the city sits,\nonce crowded with people!\nShe has become like a widow,\nthough once she stood great among the nations;\nonce a princess among the provinces,\nshe has now been driven into forced labor.",
+      "exegetical_note": "Aleph stanza (1 of 22) of an alphabetic acrostic poem following the standard Hebrew sequence (including Ayin before Pe at vv. 16–17) in three limping qinah (3+2) lament lines per stanza. Opens with the iconic funeral cry אֵיכָה (‘How!’, H349), which gives the book its traditional Hebrew title and recurs at 2:1 and 4:1; a Masoretic paseq follows אֵיכָה to mark a solemn pause. The archaic poetic ending -î (hireq compaginis) links the three honorific titles רַבָּתִי עָם (‘abundant in people’, with עַם H5971 ‘people’), רַּבָּתִי בַגּוֹיִם (‘great among the nations’), and שָׂרָתִי בַּמְּדִינוֹת (‘princess among the provinces’). Codex Leningradensis preserves a rare anomalous dagesh in the initial resh of the second רַּבָּתִי. Final לָמַס (מַס H4522, ‘forced labor / corvée’; Septuagint εἰς φόρον ‘for tribute’) sharpens the reversal from royal sovereignty to subjugation. Textual note on the Septuagint: Codex Vaticanus prefixes a secondary Greek prose superscription before the Hebrew letter heading Ἄλεφ attributing the dirge to Jeremiah weeping after Israel’s captivity and Jerusalem’s devastation (‘And it came to pass after Israel was taken captive and Jerusalem was laid waste, Jeremiah sat weeping and lamented this lament over Jerusalem and said…’). Because this attribution is absent from the anonymous Masoretic text, it is documented here rather than inserted into the verse translation."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LAM-01-P1",
+      "is_poetry": true,
+      "analytical": "Weeping she weeps in the night,\nand her tear [is] on her cheek;\nthere is not for her a comforter\nfrom all her lovers.\nAll her companions have dealt-treacherously with her;\nthey have become enemies to her.",
+      "literary": "Bitterly she weeps through the night,\nand tears run down her cheeks;\nshe has no comforter\namong all her lovers.\nAll her friends have betrayed her;\nthey have turned into her enemies.",
+      "dynamic": "She weeps relentlessly through the night,\nwith tears streaming down her cheeks.\nAmong all her former lovers,\nnot one steps forward to comfort her.\nAll her allies have betrayed her\nand turned into her enemies.",
+      "exegetical_note": "Bet stanza. Opens with an emphatic infinitive absolute plus Qal imperfect בָּכוֹ תִבְכֶּה (‘weeping she weeps’, בָּכָה H1058), portraying continual nocturnal grief. Both דִּמְעָתָהּ (‘her tear’, collective singular, H1832) and לֶחֱיָהּ (‘her cheek’, H3895) are singular in Hebrew, whereas the Septuagint pluralizes both (τὰ δάκρυα … τῶν σιαγόνων). Introduces the chapter’s haunting refrain אֵין־לָהּ מְנַחֵם (‘there is no comforter for her’, Piel participle of נָחַם H5162; echoed at vv. 9, 16, 17, 21). Both אֹהֲבֶיהָ (‘her lovers’, Qal participle of אָהַב H157) and רֵעֶיהָ (‘her companions/friends’, H7453) personify Judah’s political treaty partners, who broke faith (בָּגְדוּ, בָּגַד H898) when Babylon closed in."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LAM-01-P1",
+      "is_poetry": true,
+      "analytical": "Judah has gone-into-exile from affliction\nand from abundance of hard-service;\nshe dwells among the nations,\nshe has not found a resting-place.\nAll her pursuers have overtaken her\nbetween the straits.",
+      "literary": "Judah has gone into exile after affliction\nand harsh servitude;\nshe dwells now among the nations\nand finds no resting place.\nAll her pursuers have overtaken her\nin the narrow straits.",
+      "dynamic": "Judah has been driven into exile\nafter suffering and grueling servitude.\nNow she lives among the nations\nand finds no place of rest.\nAll who hunted her down caught her\ntrapped in the narrow passes.",
+      "exegetical_note": "Gimel stanza. Qal perfect גָּלְתָה (גָּלָה H1540, ‘go into exile’) pairs with causal or sequential מִן in מֵעֹנִי וּמֵרֹב עֲבֹדָה (‘because of / after affliction and abundant harsh service’, H6040 + H5656), evoking Israel’s bondage in Egypt (Exod 1:14). The second bicolon, הִיא יָשְׁבָה בַגּוֹיִם לֹא מָצְאָה מָנוֹחַ (‘she sits/dwells among the nations; she finds no resting place’, מָנוֹחַ H4494), directly echoes the covenant warning of Deut 28:65. Final בֵּין הַמְּצָרִים (‘between the straits’, מֵצַר H4712) pictures a hunted victim hemmed into a narrow mountain pass with no escape; the Septuagint reads ἀνὰ μέσον τῶν θλιβόντων (‘in the midst of the oppressors’), linking the consonants to צָרַר (‘oppress’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LAM-01-P1",
+      "is_poetry": true,
+      "analytical": "[The] roads of Zion [are] mourning\nfor lack of those-coming to [the] appointed-festival;\nall her gates [are] desolate,\nher priests [are] groaning.\nHer virgins [are] grieved,\nand she—[it is] bitter for her.",
+      "literary": "The roads to Zion mourn,\nfor no one comes to the appointed feasts;\nall her gates lie desolate,\nher priests groan in anguish.\nHer young women are stricken with grief,\nand she herself suffers bitterly.",
+      "dynamic": "The roads leading to Zion are in mourning,\nbecause no pilgrims arrive for the sacred festivals.\nAll her city gates stand empty and ruined,\nand her priests sigh in misery.\nHer young women are weighed down with grief,\nand Zion herself is consumed with bitterness.",
+      "exegetical_note": "Dalet stanza. Poetic personification extends grief to Zion’s pilgrim highways (דַּרְכֵי צִיּוֹן אֲבֵלוֹת), deserted without worshipers arriving for the מוֹעֵד (‘appointed festival’, H4150). Plural participle שׁוֹמֵמִין (שָׁמֵם H8074, ‘desolate’) uses the archaic or Aramaizing masculine plural ending -în. In the third line, Niphal participle נּוּגוֹת (יָגָה H3013, ‘grieved / afflicted’, initiating a verbal link with Hiphil הוֹגָהּ in v. 5 and הוֹגָה in v. 12) carries a rare conjunctive dagesh in its initial nun in Codex Leningradensis; the Septuagint renders ἀγόμεναι (‘being led away’), reflecting a reading from נָהַג (‘lead’). Final impersonal מַר־לָהּ (מַר H4751, ‘it is bitter to her’) echoes Naomi’s lament in Ruth 1:13, 20."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LAM-01-P1",
+      "is_poetry": true,
+      "analytical": "Her adversaries have become [the] head,\nher enemies are-at-ease;\nfor YHWH has afflicted her with-grief\nfor [the] multitude of her transgressions.\nHer little-children have gone [into] captivity\nbefore [the] adversary.",
+      "literary": "Her adversaries have become her masters,\nher enemies prosper at ease;\nfor Yahweh has afflicted her with grief\nbecause of her many transgressions.\nHer little children have walked into captivity\nbefore the foe.",
+      "dynamic": "Her adversaries have risen to rule over her,\nand her enemies live in comfort;\nfor Yahweh has plunged her into sorrow\nbecause of her many rebellions.\nHer young children have been marched off as captives\nahead of the enemy.",
+      "exegetical_note": "He stanza. First appearance of the covenant name יְהוָה (H3068) in Lamentations (7 occurrences in chapter 1: vv. 5, 9, 11, 12, 17, 18, 20). The opening clause הָיוּ צָרֶיהָ לְרֹאשׁ (‘her adversaries have become the head’, צַר H6862 ‘adversary’ and רֹאשׁ H7218 ‘head’) signals the exact covenant reversal foretold in Deut 28:13, 44. Verb שָׁלוּ (שָׁלָה H7951, ‘be quiet / at ease / prosperous’) contrasts enemy serenity with Zion’s ruin. Hiphil הוֹגָהּ (יָגָה H3013, ‘has caused her grief’) explicitly attributes the catastrophe to Yahweh acting over the multitude of her transgressions (פֶּשַׁע H6588, ‘transgression / rebellion’), naming the moral root of judgment for the first time in the book."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LAM-01-P1",
+      "is_poetry": true,
+      "analytical": "And gone-forth from Daughter Zion\n[is] all her splendor.\nHer princes have become like deer\n[that] have not found pasture,\nand they walked without strength\nbefore [the] pursuer.",
+      "literary": "From Daughter Zion has departed\nall her splendor.\nHer princes have become like stags\nthat find no pasture;\nthey stagger on without strength\nbefore the pursuer.",
+      "dynamic": "All the majesty that once belonged to Daughter Zion\nhas vanished from her.\nHer leaders have become like starving deer\nunable to find any pasture;\ncompletely drained of strength, they flee\nahead of the hunter.",
+      "exegetical_note": "Vav stanza. Masoretic Ketiv/Qere pair: the Ketiv writes the unassimilated preposition separate from the noun as מן־בת (with בת standing separately), whereas the Qere assimilates the nun into מִבַּת (‘from Daughter’, בַּת H1323); the translation follows the Qere. The feminine construct בַּת־צִיּוֹן (‘Daughter Zion’) is a genitive of apposition personifying the city and its inhabitants. הֲדָרָהּ (הָדָר H1926) denotes royal ornament, majesty, and liturgical splendor. The Septuagint renders כְּאַיָּלִים (‘like deer/stags’, אַיָּל H354) as ὡς κριοί (‘like rams’), vocalizing the consonants as אֵילִים. Note כֹּחַ (H3581) denotes physical strength and vitality (not its rare homograph)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LAM-01-P1",
+      "is_poetry": true,
+      "analytical": "Jerusalem remembers\n[in the] days of her affliction and her wanderings\nall her precious-things\nthat were from days of old.\nWhen her people fell into [the] hand of [the] adversary,\nand there was no helper for her,\nadversaries saw her;\nthey laughed at her downfall.",
+      "literary": "Jerusalem remembers\nin these days of affliction and roaming\nall her cherished treasures\nthat were hers from ancient times.\nWhen her people fell into the enemy’s grip\nand no helper came to her aid,\nadversaries looked on\nand laughed at her ruin.",
+      "dynamic": "In these days of misery and homelessness,\nJerusalem remembers\nall the precious treasures\nshe possessed in ancient times.\nWhen her people fell into the grip of the enemy\nwith no one left to rescue her,\nher foes looked on\nand laughed at her ruin.",
+      "exegetical_note": "Zayin stanza, uniquely expanded to four qinah bicola (eight lines; compare the only other four-bicolon stanza in chapters 1–2 at 2:19). The verb זָכְרָה (זָכַר H2142) governs an adverbial phrase of time יְמֵי עָנְיָהּ וּמְרוּדֶיהָ (‘in the days of her affliction and her restless wanderings’, מָרוּד H4788) followed by the direct object כֹּל מַחֲמֻדֶיהָ (‘all her precious things’, H4262), though the Septuagint coordinates both as objects of remembrance. Both קֶדֶם (H6924, ‘days of old / antiquity’) and עַם (H5971, ‘people’) carry their temporal and communal senses. Final מִשְׁבַּתֶּהָ (מִשְׁבָּת H4868) is a biblical hapax legomenon from שָׁבַת (‘cease’), denoting utter cessation or ruin with bitter wordplay against Zion’s silenced Sabbaths; the Septuagint reads ἐπὶ κατοικεσίᾳ αὐτῆς (‘at her dwelling’), connecting the consonants to יָשַׁב (‘dwell’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LAM-01-P1",
+      "is_poetry": true,
+      "analytical": "A sin Jerusalem has sinned;\ntherefore she has become an object-of-scorn.\nAll who-honored her have treated-her-lightly,\nfor they have seen her nakedness;\nshe herself also groans\nand turns backward.",
+      "literary": "Jerusalem has sinned grievously;\ntherefore she has become an object of derision.\nAll who once honored her now hold her in contempt,\nfor they have looked upon her nakedness;\nshe herself groans\nand turns back in shame.",
+      "dynamic": "Jerusalem has sinned terribly,\nand so she has become an object of disgust.\nEveryone who once respected her now treats her with contempt,\nbecause they have seen her stripped bare.\nShe herself can only groan\nand turn away in shame.",
+      "exegetical_note": "Chet stanza. Opens with the intensive cognate accusative חֵטְא חָטְאָה (‘a sin she has sinned’, H2399 + H2398). The hapax noun נִידָה (H5206) derives from נוּד (‘shake / wag the head in derision’; Septuagint εἰς σάλον ‘for tossing/agitation’) while punning starkly on נִדָּה (H5079, ‘menstrual impurity / shunned defilement’), which appears explicitly in v. 17. The second bicolon deploys sharp lexical antithesis between Piel מְכַבְּדֶיהָ (כָּבַד H3513, literally ‘those making her heavy/weighty with honor’) and Hiphil הִזִּילוּהָ (זוּל H2107, ‘treated her as light/cheap/despised’, anticipating זוֹלֵלָה in v. 11). Exposure of עֶרְוָה (‘nakedness’, H6172) represents total public humiliation in wartime captivity (compare Isa 47:3; Ezek 16:37)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LAM-01-P1",
+      "is_poetry": true,
+      "analytical": "Her uncleanness [was] in her skirts;\nshe did not remember her end.\nSo she went-down astonishingly;\nthere is no comforter for her.\n“Look, YHWH, at my affliction,\nfor [the] enemy has magnified [himself]!”",
+      "literary": "Her defilement clung to her skirts;\nshe did not remember what her end would be.\nSo her fall was appalling,\nand she has no comforter.\n“Look, Yahweh, at my affliction,\nfor the enemy exalts himself!”",
+      "dynamic": "Her ritual stain was visible on her skirts,\nyet she never thought about where it would lead.\nHer collapse was shocking,\nwith no one left to comfort her.\n“Look, Yahweh, at my suffering,\nfor the enemy boasts in triumph!”",
+      "exegetical_note": "Tet stanza. Moral and ritual defilement (טֻמְאָה H2932) clings openly to her skirts (בְּשׁוּלֶיהָ, שׁוּל H7757; Septuagint πρὸς ποδῶν αὐτῆς ‘at her feet’, compare Jer 13:22, 26). The adverbial plural accusative פְּלָאִים (פֶּלֶא H6382, ‘wonders / extraordinary things’) after וַתֵּרֶד (‘and she descended’) expresses an astonishing, horrific downfall. After repeating the refrain אֵין מְנַחֵם לָהּ (‘no comforter for her’), the speaker abruptly shifts from third-person narration to Lady Zion’s own first-person cry (רְאֵה יְהוָה אֶת־עָנְיִי, ‘Look, Yahweh, upon my affliction!’), breaking into the poem with raw urgency. Hiphil הִגְדִּיל (גָּדַל H1431) conveys an enemy magnifying himself in arrogant triumph."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LAM-01-P1",
+      "is_poetry": true,
+      "analytical": "His hand [the] adversary stretched-out\nover all her precious-things;\nfor she saw nations\nenter her sanctuary,\nwhom you commanded, they must not enter\ninto [the] assembly belonging-to-you.",
+      "literary": "The adversary stretched out his hand\nover all her cherished treasures;\nfor she watched foreign nations\nenter her sanctuary—\nthose whom you commanded never to enter\nyour assembly.",
+      "dynamic": "The enemy laid greedy hands\non all her treasured possessions;\nshe had to watch foreign nations\ninvade her holy sanctuary—\nthe very peoples you forbade to enter\nyour gathered assembly.",
+      "exegetical_note": "Yod stanza. Fronted object יָדוֹ (‘his hand’) highlights the invader’s violation of Zion’s treasures (מַחֲמַדֶּיהָ, H4261, linking vv. 7, 10, 11) and sanctuary (מִקְדָּשָׁהּ, H4720). The final bicolon directly invokes the Torah exclusion statute of Deut 23:2–4 [EV 23:1–3], where certain foreign peoples are barred from entering the קָהָל (‘assembly’, H6951) of Yahweh. The poet switches abruptly to second-person address toward Yahweh (צִוִּיתָה, Piel 2ms of צָוָה H6680, ‘you commanded’); final לָךְ represents the Masoretic pausal vocalization of the masculine singular preposition לְךָ (‘to/belonging to you’, mirrored by Septuagint εἰς ἐκκλησίαν σου ‘into your assembly’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LAM-01-P1",
+      "is_poetry": true,
+      "analytical": "All her people [are] groaning,\nseeking bread;\nthey have given their precious-things for food\nto restore life.\n“Look, YHWH, and gaze,\nfor I have become despised!”",
+      "literary": "All her people groan\nas they search for bread;\nthey trade their cherished goods for food\njust to keep life within them.\n“Look, Yahweh, and see,\nfor I have become despised!”",
+      "dynamic": "All her people groan in hunger\nas they desperately search for bread;\nthey hand over their prized possessions for food\njust to stay alive.\n“Look, Yahweh, and pay attention,\nfor I am treated as worthless!”",
+      "exegetical_note": "Kaf stanza. Masoretic Ketiv/Qere pair (a Yathir Qere marked in Codex Leningradensis for a superfluous consonantal vav): the Ketiv writes מחמודיהם (from מַחְמֻד H4262, matching v. 7), while the Qere reads מַחֲמַדֵּיהֶם (from מַחְמָד H4261, matching v. 10); the translation follows the Qere (Septuagint τὰ ἐπιθυμήματα αὐτῆς adjusts the suffix to ‘her treasures’). The idiom לְהָשִׁיב נָפֶשׁ (Hiphil of שׁוּב H7725 + נֶפֶשׁ H5315, ‘to bring back life / revive vitality’) recurs in vv. 16 and 19. In the third bicolon Lady Zion breaks in a second time before assuming full command of the monologue in v. 12. Feminine active participle זוֹלֵלָה derives from זָלַל I (H2151, ‘be light / worthless / despised’, echoing הִזִּילוּהָ in v. 8, not the homograph ‘shake’); the Septuagint shifts the verb to third person (ὅτι ἐγενήθη ἠτιμωμένη, ‘for she became dishonored’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LAM-01-P2",
+      "is_poetry": true,
+      "analytical": "[Is it] nothing to you, all passers-by of [the] road?\nLook and see\nif there is [any] pain like my pain\nthat was dealt-severely to me,\nwith which YHWH afflicted-with-grief [me]\nin [the] day of [the] burning of his anger.",
+      "literary": "Is it nothing to you, all who walk this road?\nLook carefully and see\nif there is any pain like my pain,\nthat was dealt to me so harshly,\nwith which Yahweh caused me grief\non the day of his burning anger.",
+      "dynamic": "Does it mean nothing to you, all you who pass by?\nStop and look closely:\nis there any suffering like the suffering\nthat has been poured out on me,\nthe grief Yahweh inflicted on me\non the day his anger blazed?",
+      "exegetical_note": "Lamed stanza, launching Lady Zion’s sustained first-person lament. The opening phrase לוֹא אֲלֵיכֶם is a celebrated Hebrew crux: pointed as the negative particle לֹא (H3808) in an elliptical, unmarked rhetorical question, it means ‘Is it nothing to you?’; alternatively, many philologists compare the vocative/asseverative particle לוּ (‘O you!’, matching the Septuagint relative/vocative rendering Οἱ πρὸς ὑμᾶς). Poal perfect עוֹלַל derives from עָלַל I (H5953, ‘deal severely with / glean thoroughly’, recurring in v. 22 and 2:20), paired with Hiphil הוֹגָה (יָגָה H3013, ‘caused grief’, echoing vv. 4–5). The phrase יוֹם חֲרוֹן אַפּוֹ (‘day of the burning of his anger’) links Jerusalem’s fall to the prophetic Day of Yahweh."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LAM-01-P2",
+      "is_poetry": true,
+      "analytical": "From on-high he sent fire\ninto my bones, and he subdued them.\nHe spread a net for my feet;\nhe turned me backward.\nHe has made me desolate,\nfaint all the day.",
+      "literary": "From on high he sent fire\ninto my bones, and he overpowered them.\nHe spread a net for my feet\nand drove me back.\nHe has left me desolate,\nill and faint all day long.",
+      "dynamic": "From heaven above he sent fire\ndeep into my bones and overwhelmed them.\nHe stretched a trap across my path\nand forced me to stumble backward.\nHe has left me ruined and abandoned,\nweak and sick all day long.",
+      "exegetical_note": "Mem stanza. The Masoretic verb וַיִּרְדֶּנָּה parses as Qal wayyiqtol 3ms with 3fs suffix from רָדָה I (H7287, ‘rule over / subdue / overpower’, taking collective feminine עַצְמֹתַי ‘my bones’ or Zion herself as object, distinct from homograph רָדָה II ‘scrape out’). By contrast, the Septuagint (κατήγαγεν αὐτό, ‘he brought it down’) vocalizes Hiphil וַיּוֹרִדֶנָּה from יָרַד (‘send down’), reading ‘he sent fire from on high and brought it down into my bones’. The hunting metaphor פָּרַשׂ רֶשֶׁת (‘spread a net’, compare Ezek 12:13; 17:20) pairs with Qal נְתָנַנִי (‘made/set me’) and the adjective דָּוָה (דָּוֶה H1739, ‘faint / sick / languishing’, echoed by דַוָּי at the close of the chapter in v. 22)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LAM-01-P2",
+      "is_poetry": true,
+      "analytical": "Bound-on [is the] yoke of my transgressions;\nby his hand they are-intertwined.\nThey have gone-up upon my neck;\nhe has made my strength stumble.\nThe Lord has given me into [the] hands\n[of those against whom] I am not able to rise.",
+      "literary": "My transgressions are bound into a yoke;\nby his hand they are braided together.\nThey weigh heavy upon my neck;\nhe has made my strength falter.\nThe Lord has handed me over to those\nagainst whom I cannot stand.",
+      "dynamic": "My rebellions have been fastened together like a yoke,\nknotted tight by his own hand.\nThey press down upon my neck,\nand he has sapped all my strength.\nThe Lord has delivered me into the grip\nof enemies I cannot resist.",
+      "exegetical_note": "Nun stanza. Features two rare Hebrew verbs: Niphal נִשְׂקַד (שָׂקַד H8244, biblical hapax meaning ‘be bound on / fastened’; the Septuagint Ἐγρηγορήθη ‘watch was kept’ reads shin שָׁקַד ‘keep watch’) and Hithpael יִשְׂתָּרְגוּ (שָׂרַג H8276, ‘be intertwined / braided together’, attested elsewhere only in Job 40:17). Together they depict Zion’s transgressions (פֶּשַׁע H6588) woven into an inescapable harness laid upon her neck (עַל־צַוָּארִי). Note כֹּחִי (כֹּחַ H3581, ‘my strength’) and קוּם (H6965, ‘rise / stand’). First occurrence of standalone אֲדֹנָי (‘Lord’, H136) in Lamentations (3 occurrences in chapter 1: vv. 14, 15 bis). The construct chain בִּידֵי לֹא־אוּכַל קוּם employs poetic ellipsis (‘into the hands [of those before whom] I cannot rise’); the Septuagint renders ἐν χερσίν μου ὀδύνας (‘pains into my hands’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LAM-01-P2",
+      "is_poetry": true,
+      "analytical": "The Lord has flung-aside all my mighty-ones\nin my midst;\nhe summoned an appointed-assembly against me\nto shatter my young-men.\nA winepress the Lord has trodden\nfor Virgin Daughter Judah.",
+      "literary": "The Lord has spurned all my mighty warriors\nin my midst;\nhe summoned an appointed assembly against me\nto crush my young men.\nAs in a winepress the Lord has trampled\nVirgin Daughter Judah.",
+      "dynamic": "The Lord has discarded all my valiant soldiers\nright inside my walls;\nhe called an appointed gathering against me\nto shatter my young men.\nThe Lord has trampled Virgin Daughter Judah\nlike grapes in a winepress.",
+      "exegetical_note": "Samekh stanza. Piel perfect סִלָּה derives from סָלָה I (H5541, ‘reject / spurn / fling aside’, parallel to Ps 119:118; Septuagint Ἐξῆρεν ‘swept away’, distinct from homograph סָלָה II ‘weigh’). Standalone אֲדֹנָי (‘Lord’, H136) appears twice in this stanza, with a Masoretic paseq setting off the first occurrence. Bitter liturgical irony governs קָרָא עָלַי מוֹעֵד (‘he summoned an appointed assembly/festival against me’, מוֹעֵד H4150): the sacred feasts lamented as empty in v. 4 are inverted into a summoned festival of slaughter. The concluding winepress metaphor (גַּת דָּרַךְ, compare Isa 63:2–3; Joel 4:13 [EV 3:13]) portrays terrible bloodshed. Notably, the Septuagint appends the opening clause of v. 16 (ἐπὶ τούτοις ἐγὼ κλαίω) to the end of v. 15."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LAM-01-P2",
+      "is_poetry": true,
+      "analytical": "Over these-things I am weeping;\nmy eye, my eye flows-down [with] water,\nfor far from me [is] a comforter,\none-restoring my life.\nMy children have become desolate,\nfor [the] enemy has prevailed.",
+      "literary": "For these things I weep;\nmy eye, my very eye streams with water,\nfor far from me is any comforter,\nanyone to restore my life.\nMy children are left desolate,\nbecause the enemy has prevailed.",
+      "dynamic": "Over all these horrors I weep;\nmy eyes overflow with constant tears,\nbecause no comforter is anywhere near me,\nno one to restore my failing spirit.\nMy children are devastated,\nfor the enemy has prevailed.",
+      "exegetical_note": "Ayin stanza, standing before Pe (v. 17) in the standard Hebrew alphabetic sequence (contrast the transposed Pe–Ayin order in chapters 2, 3, and 4). Two Masoretic paseq dividers punctuate the first bicolon—after עַל־אֵלֶּה and between the doubled cry עֵינִי עֵינִי (‘my eye, my eye’, עַיִן H5869)—heightening the weeping cadence of archaic feminine participle בוֹכִיָּה (בָּכָה H1058). The Septuagint moves the opening clause (‘over these things I weep’) to the close of v. 15 and translates only a single Ὁ ὀφθαλμός μου (‘my eye’). The pair מְנַחֵם מֵשִׁיב נַפְשִׁי (‘a comforter, one restoring my life’, H5162 + H7725 + H5315) echoes both the refrain of vv. 2, 9 and the life-restoration idiom of v. 11 (and Ps 23:3)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LAM-01-P2",
+      "is_poetry": true,
+      "analytical": "Zion spreads-out her hands;\nthere is no comforter for her.\nYHWH has commanded concerning Jacob\n[that] his neighbors [be] his adversaries;\nJerusalem has become an impure-thing\nin their midst.",
+      "literary": "Zion stretches out her hands,\nyet she has no comforter.\nYahweh has decreed against Jacob\nthat his neighbors should be his foes;\nJerusalem has become a thing of impurity\namong them.",
+      "dynamic": "Zion reaches out her hands for help,\nbut no one comes to comfort her.\nYahweh has ordered that the nations around Jacob\nbecome his adversaries;\nJerusalem has become something unclean and shunned\namong them.",
+      "exegetical_note": "Pe stanza, following Ayin (v. 16) in the Masoretic text of chapter 1 (notably, the Qumran manuscript 4QLam arranges chapter 1 in the transposed Pe–Ayin order found in Masoretic chapters 2–4, reflecting early fluidity in Hebrew alphabetic sequence). The narrator’s third-person voice briefly returns to frame Zion’s gesture of supplication (Piel פֵּרְשָׂה בְּיָדֶיהָ, ‘spreads out with her hands’) and the repeated lament אֵין מְנַחֵם לָהּ (‘there is no comforter for her’). The stark nominal clause סְבִיבָיו צָרָיו (‘his surrounding neighbors [are] his adversaries’, צַר H6862) expresses Yahweh’s sovereign decree (צִוָּה יְהוָה). Final לְנִדָּה (נִדָּה H5079, ‘menstrual separation / ritual impurity’; Septuagint εἰς ἀποκαθημένην) echoes and intensifies the pun on נִידָה in v. 8."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LAM-01-P3",
+      "is_poetry": true,
+      "analytical": "Righteous [is] he, YHWH,\nfor against his mouth I have rebelled.\nHear, please, all the peoples,\nand see my pain:\nmy virgins and my young-men\nhave gone into captivity.",
+      "literary": "Righteous is Yahweh,\nfor I have rebelled against his word.\nListen, I plead, all you peoples,\nand look upon my pain:\nmy young women and my young men\nhave gone into captivity.",
+      "dynamic": "Yahweh is completely in the right,\nfor I rebelled against his command.\nListen now, all you nations,\nand look at my anguish:\nmy young women and young men\nhave been marched off into exile.",
+      "exegetical_note": "Tsade stanza, marking the theological climax of chapter 1 as Lady Zion resumes first-person speech to vindicate God’s justice: צַדִּיק הוּא יְהוָה (‘Righteous is he, Yahweh’, צַדִּיק H6662). The idiom פִיהוּ מָרִיתִי (‘I have rebelled against his mouth’, פֶּה H6310 + מָרָה H4784; compare Num 20:24; 1 Sam 12:15) confesses willful covenant defiance. Masoretic Ketiv/Qere pair: the Ketiv writes anarthrous עמים (‘peoples’, עַם H5971), while the Qere reads articular הָעַמִּים (‘the peoples’, matching Septuagint πάντες οἱ λαοί); the translation follows the Qere. The closing fate of Zion’s youth in exile (בְּתוּלֹתַי וּבַחוּרַי הָלְכוּ בַשֶּׁבִי) darkens further in 2:21, where they fall by the sword."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LAM-01-P3",
+      "is_poetry": true,
+      "analytical": "I called to my lovers;\nthey deceived me.\nMy priests and my elders\nexpired in the city\nwhile they sought food for themselves,\nthat they might restore their life.",
+      "literary": "I cried out to my lovers,\nbut they deceived me.\nMy priests and my elders\nperished inside the city\nas they searched for food\nto restore their lives.",
+      "dynamic": "I called out to my allies for help,\nbut they only deceived me.\nMy priests and elders\nstarved to death in the city\nwhile searching for scraps of food\nto keep themselves alive.",
+      "exegetical_note": "Qof stanza. Piel participle לַמְאַהֲבַי (אָהַב H157, ‘my paramours / lovers’, stronger than Qal אֹהֲבֶיהָ in v. 2; frequent in Hosea, Jeremiah, and Ezekiel for foreign political alliances) pairs with Piel רִמּוּנִי (רָמָה H7411, ‘deceived / betrayed me’). Qal perfect גָּוָעוּ (גָּוַע H1478, ‘expired / breathed their last’) describes the silent starvation of religious and civic leaders within besieged Jerusalem. Poetic preposition לָמוֹ (‘for themselves’) and purpose jussive וְיָשִׁיבוּ אֶת־נַפְשָׁם (‘so that they might restore their life’) echo v. 11. At the close of the verse the Septuagint adds καὶ οὐχ εὗρον (‘and they did not find [any]’), making the tragic outcome explicit."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LAM-01-P3",
+      "is_poetry": true,
+      "analytical": "Look, YHWH, for distress [is] to me;\nmy inward-parts churn.\nMy heart is overturned within me,\nfor rebelling I have rebelled.\nOutside [the] sword bereaves;\nin the house, [it is] like death.",
+      "literary": "Look, Yahweh, how great is my distress!\nMy inward parts are churning;\nmy heart is wrung within me,\nfor I have bitterly rebelled.\nIn the street the sword bereaves;\ninside the house sits death itself.",
+      "dynamic": "Look at my agony, Yahweh!\nMy stomach churns in torment;\nmy heart twists inside my chest,\nfor I have rebelled so grievously.\nOut in the streets the sword takes my children;\ninside the house, death itself reigns.",
+      "exegetical_note": "Resh stanza. Opens with Zion’s third direct appeal רְאֵה יְהוָה (‘Look, Yahweh!’, compare vv. 9, 11). The rare Pealal reduplicated verb חֳמַרְמָרוּ (חָמַר H2560, ‘ferment / boil / churn violently’, recurring at 2:11) expresses visceral agony in her inward parts (מֵעַי, H4578), paired with Niphal נֶהְפַּךְ (‘is overturned’, הָפַךְ H2015). Infinitive absolute plus finite verb מָרוֹ מָרִיתִי (מָרָה H4784, ‘rebelling I have rebelled’) intensifies her confession from v. 18. The closing bicolon directly echoes the Song of Moses in Deut 32:25: Piel שִׁכְּלָה (שָׁכֹל H7921, ‘bereaves of children’) describes the sword outside (מִחוּץ), while inside the house (בַּבַּיִת, בַּיִת H1004) famine and plague bring כַּמָּוֶת (kaph veritatis, ‘veritable death / death itself’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LAM-01-P3",
+      "is_poetry": true,
+      "analytical": "They have heard that I am groaning;\nthere is no comforter for me.\nAll my enemies have heard of my calamity;\nthey exult that you have done [it].\nBring [the] day you proclaimed,\nand let them become like me!",
+      "literary": "They have heard how I groan,\nyet I have no comforter.\nAll my enemies have heard of my ruin;\nthey gloat that it was your doing.\nBring the day you have announced,\nand let them become like me!",
+      "dynamic": "People have heard my groaning,\nyet no one comes to comfort me.\nAll my enemies have heard of my disaster\nand celebrate that you brought it upon me.\nNow bring the day of judgment you promised,\nso that they suffer just as I do!",
+      "exegetical_note": "Shin stanza. Masoretic Qal perfect שָׁמְעוּ (‘they have heard’) opens the verse, whereas the Septuagint reads imperative Ἀκούσατε δή (‘Hear now!’, assimilating to v. 18). The refrain אֵין מְנַחֵם לִי (‘there is no comforter for me’) makes its fifth and final appearance in chapter 1 (vv. 2, 9, 16, 17, 21). Emphatic pronoun אַתָּה (‘you’) underscores the enemies’ gloating recognition that Yahweh himself struck Zion. The final bicolon presents a well-known verbal crux: Hiphil perfect הֵבֵאתָ (בּוֹא H935) functions either as a precative perfect expressing urgent petition (‘Bring the day you proclaimed!’, harmonizing with the following jussive וְיִהְיוּ כָמוֹנִי ‘and let them become like me’ and the imperatives of v. 22) or as an indicative past (‘You have brought the day you proclaimed’, as rendered in the Septuagint ἐπήγαγες ἡμέραν)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LAM-01-P3",
+      "is_poetry": true,
+      "analytical": "Let all their wickedness come before your face,\nand deal-severely with them\njust-as you dealt-severely with me\nfor all my transgressions;\nfor many [are] my groans,\nand my heart [is] faint.",
+      "literary": "Let all their wickedness come before you,\nand deal severely with them\njust as you dealt severely with me\nfor all my transgressions;\nfor my groans are many,\nand my heart grows faint.",
+      "dynamic": "Bring all their evil before your sight,\nand treat them as severely\nas you have treated me\nfor all my rebellions;\nfor my groaning never ends,\nand my heart is sick and faint.",
+      "exegetical_note": "Tav stanza, completing the 22-letter acrostic of chapter 1. Opens with jussive תָּבֹא (‘let come’) and Poel imperative וְעוֹלֵל (עָלַל I H5953, ‘deal severely with / glean thoroughly’), pairing directly with Poel perfect עוֹלַלְתָּ (‘you dealt severely’) and forming an inclusio with Zion’s opening cry in v. 12. The Septuagint renders עָלַל literally through its vineyard-gleaning metaphor (ἐπιφύλλισον … ὃν τρόπον ἐποίησαν ἐπιφυλλίδα) and shifts the second verb to third person plural (‘as they gleaned’). Zion does not ask for vindication based on innocence—she again confesses כָּל־פְּשָׁעָי (‘all my transgressions’, H6588)—but asks for impartial covenant justice against gloating oppressors. The chapter closes on a quiet qinah dying fall with דַוָּי (‘faint / sick’, H1742, echoing דָּוָה in v. 13)."
+    }
+  ]
+}

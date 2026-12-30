@@ -1,0 +1,260 @@
+{
+  "book_code": "2SA",
+  "book_name": "2 Samuel",
+  "chapter": 5,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2SA-05-P1",
+      "title": "David Anointed King over All Israel",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "2SA-05-P2",
+      "title": "David Captures Jerusalem",
+      "start_verse": 6,
+      "end_verse": 10
+    },
+    {
+      "id": "2SA-05-P3",
+      "title": "David’s Palace and Family in Jerusalem",
+      "start_verse": 11,
+      "end_verse": 16
+    },
+    {
+      "id": "2SA-05-P4",
+      "title": "David Defeats the Philistines in the Valley of Rephaim",
+      "start_verse": 17,
+      "end_verse": 25
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2SA-05-P1",
+      "is_poetry": false,
+      "analytical": "And all [the] tribes of Israel came to David to-Hebron and spoke, saying, “Behold us! Your bone and your flesh [are] we.",
+      "literary": "Then all the tribes of Israel came to David at Hebron and said, “Here we are—we are your bone and your flesh.",
+      "dynamic": "Then all the tribes of Israel gathered to David at Hebron and declared, “Look, we are your own flesh and bone.",
+      "exegetical_note": "WLC paragraph start (first of 6 in ch. 5: vv. 1, 4, 11, 13, 17, 22), closely paralleled in 1 Chr 11:1–9. CHAPTER 5 AUDIT & VERIFIED QUMRAN BOUNDS: 25 verses (all prose), 351 WLC tokens, 10× H3068 (vv. 2, 3, 10, 12, 19 [2×], 20, 23, 24, 25), 0× H3069, 1× H430 (v. 10), 0× H136, 3 Masoretic Ketiv/Qere verses / 5 K/Q pairs (5:2 [3×], 5:8, 5:24), and 25/25 Swete LXX (Codex Vaticanus [B]) aligned. STRICT DSS BOUNDS: Only 4QSamᵃ (4Q51, DJD XVII) survives in ch. 5, strictly at vv. 1–3 and 16–19 (lacunae at vv. 4–15 and 20–25; no other Qumran Samuel manuscripts survive in ch. 5). LEXICAL NOTE: The kinship declaration עַצְמְךָ וּבְשָׂרְךָ אֲנָחְנוּ (‘your bone and your flesh are we’, H6106 + locked בָּשָׂר H1320) echoes covenant solidarity formulas (Gen 2:23; 29:14; Judg 9:2), uniting the northern tribes with Judah’s king."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2SA-05-P1",
+      "is_poetry": false,
+      "analytical": "Both yesterday and [the] day-before, when Saul was king over us, you were the one leading-out and bringing-in Israel. And YHWH said to you, ‘You shall shepherd my people Israel, and you shall become ruler [prince] over Israel.’”",
+      "literary": "In earlier days, even while Saul was king over us, it was you who led Israel out and brought them in. And Yahweh said to you, ‘You shall shepherd my people Israel, and you shall become ruler over Israel.’”",
+      "dynamic": "Even in earlier days when Saul was still our king, you were the one who led Israel out to battle and brought them safely home. Moreover, Yahweh told you, ‘You will shepherd my people Israel, and you will be ruler over Israel.’”",
+      "exegetical_note": "MASORETIC KETIV/QERE (3 pairs in v. 2): (1) Ketiv הייתה (plene -tâ) / Qere הָיִיתָ (‘you were’); (2) Ketiv מוציא (anarthrous) / Qere הַמּוֹצִיא (‘the one leading out’); (3) Ketiv והמבי (defective without final aleph) / Qere וְהַמֵּבִיא (‘and the one bringing in’). Primary tiers follow Qere. First of 10× H3068 in ch. 5. גַּם־אֶתְמוֹל גַּם־שִׁלְשׁוֹם (‘both yesterday and three days ago’) is standard Hebrew idiom for ‘in times past’. הַמּוֹצִיא וְהַמֵּבִיא denotes military command (cf. Num 27:17; 1 Sam 18:13, 16). Strictly overrides the OSHB automated gloss trap on תִרְעֶה (‘binding-house of the shepherds’ → ‘shepherd’, Qal yiqtol of רָעָה H7462)—notably the first passage in the Old Testament designating an Israelite king as the shepherd of Yahweh’s people! Locked נָגִיד (H5057, ‘ruler [prince]’, distinct from מֶלֶךְ ‘king’); Swete LXX renders εἰσηγούμενος. 4QSamᵃ (4Q51) is extant at vv. 1–3."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2SA-05-P1",
+      "is_poetry": false,
+      "analytical": "So all [the] elders of Israel came to the king to-Hebron, and the king David cut [made] a covenant with them in Hebron before YHWH; and they anointed David as king over Israel.",
+      "literary": "So all the elders of Israel gathered to the king at Hebron, and King David made a covenant with them at Hebron before Yahweh, and they anointed David as king over Israel.",
+      "dynamic": "So all the elders of Israel came to King David at Hebron. There King David entered into a solemn covenant with them before Yahweh, and they anointed David king over Israel.",
+      "exegetical_note": "Second of 10× H3068 in ch. 5. Locked כָּרַת + בְּרִית (H3772 + H1285, ‘cut [make] a covenant’; Swete διέθετο… διαθήκην)—a constitutional royal pact sworn לִפְנֵי יְהוָה (‘before Yahweh’). This marks David’s third anointing (privately by Samuel in 1 Sam 16:13, by Judah in 2 Sam 2:4, and now by all Israel’s elders). Swete LXX expands ἐπὶ πάντα Ἰσραήλ (‘over all Israel’) against MT עַל־יִשְׂרָאֵל. 4QSamᵃ (4Q51) concludes its first extant span in ch. 5 at v. 3 (lacuna vv. 4–15). WLC marks a Masoretic petuchah (פ) at the end of v. 3."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2SA-05-P1",
+      "is_poetry": false,
+      "analytical": "A son of thirty years [was] David at his becoming-king; forty years he reigned.",
+      "literary": "David was thirty years old when he began to reign, and he reigned forty years.",
+      "dynamic": "David was thirty years old when he became king, and he reigned for forty years.",
+      "exegetical_note": "WLC paragraph start (second of 6 in ch. 5). Formal annalistic regnal summary (vv. 4–5, omitted in the parallel 1 Chr 11:3–4): בֶּן־שְׁלֹשִׁים שָׁנָה (‘a son of thirty years’ = thirty years old) followed by Qal infinitive construct בְּמָלְכוֹ (locked מָלַךְ H4427, ‘when he began to reign’). The forty-year total is a round regnal figure summing the two periods itemized in v. 5 (compare 1 Kgs 2:11)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2SA-05-P1",
+      "is_poetry": false,
+      "analytical": "In Hebron he reigned over Judah seven years and six months, and in Jerusalem he reigned thirty and three years over all Israel and Judah.",
+      "literary": "At Hebron he reigned over Judah seven years and six months, and at Jerusalem he reigned thirty-three years over all Israel and Judah.",
+      "dynamic": "He ruled over Judah from Hebron for seven years and six months, and then he ruled over all Israel and Judah from Jerusalem for thirty-three years.",
+      "exegetical_note": "Itemizes David’s forty-year reign: seven years and six months in Hebron (cf. 2:11) plus thirty-three years in Jerusalem (yielding forty years and six months, rounded to forty in v. 4 and 1 Kgs 2:11). Notice the distinctive idiom שְׁלֹשִׁים וְשָׁלֹשׁ שָׁנָה (singular noun שָׁנָה after compound numerals above ten). Note the political phrasing כָּל־יִשְׂרָאֵל וִיהוּדָה (‘all Israel and Judah’), reflecting the dual-monarchy structure already felt in David’s reign."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2SA-05-P2",
+      "is_poetry": false,
+      "analytical": "And the king and his men went [to] Jerusalem against the Jebusite, [the] inhabitant of the land; and they spoke to David, saying, “You shall not enter here, but [even] the blind and the lame will turn you away!”—saying, “David will not enter here.”",
+      "literary": "Then the king and his men marched to Jerusalem against the Jebusites, the inhabitants of the land, who told David, “You shall not enter here; even the blind and the lame will turn you away!”—thinking, “David will not come in here.”",
+      "dynamic": "Then the king and his fighting men marched to Jerusalem against the Jebusites who lived in that region. The Jebusites taunted David, “You will never get inside here! Even the blind and the lame can drive you away!” For they were convinced that David could not break in.",
+      "exegetical_note": "הַיְבֻסִי יוֹשֵׁב הָאָרֶץ is collective singular (‘the Jebusite, inhabitant of the land’), matching singular verb וַיֹּאמֶר (‘and he/they said’; Swete LXX passive καὶ ἐρρέθη ‘and it was said’). FAMOUS CRUX IN THE JEBUSITE TAUNT: כִּי אִם־הֱסִירְךָ הַעִוְרִים וְהַפִּסְחִים (after negative לֹא, כִּי אִם normally carries adversative force—‘but rather / even’—avoiding the inverted English logic of ‘unless’; literally ‘except/but the blind and the lame will turn you aside’, Hiphil qatal 3ms of סוּר H5493 with 2ms suffix preceding plural subjects—expressing either boastful confidence that the citadel’s defenses are so impregnable that disabled defenders alone could repel David, or a cursing oath invoking infirmity on any attacker; compare Swete LXX ὅτι ἀντέστησαν οἱ τυφλοὶ καὶ οἱ χωλοί ‘because the blind and the lame resisted’). Strictly overrides the OSHB gloss trap on הַפִּסְחִים (‘pass; spring over’ → ‘the lame’, adjective פִּסֵּחַ H6455, tagged H6452 in OSHB here). Final לֵאמֹר introduces the Jebusites’ inner assumption (‘thinking, “David will not come in here”’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2SA-05-P2",
+      "is_poetry": false,
+      "analytical": "Nevertheless David captured [the] stronghold of Zion—that [is], [the] City of David.",
+      "literary": "Yet David captured the stronghold of Zion—the City of David.",
+      "dynamic": "Yet David captured the fortress of Zion, which became known as the City of David.",
+      "exegetical_note": "First appearance of the name צִיּוֹן (‘Zion’, H6726; Swete Σειών) in the entire Bible, designating the fortified southeastern hill (Ophel ridge) of Jerusalem, henceforth renamed עִיר דָּוִד (‘the City of David’). Strictly overrides the OSHB automated gloss trap on מְצֻדַת (‘net; prey’ from homograph מָצוֹד I H4686a): here feminine construct of מְצוּדָה (H4686b, ‘stronghold, mountain fortress’; Swete τὴν περιοχήν). Capturing this neutral Jebusite enclave sitting on the border between Judah and Benjamin gave David a unifying national capital unaffiliated with any single tribe."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2SA-05-P2",
+      "is_poetry": false,
+      "analytical": "And David said on that day, “Whoever strikes a Jebusite—let him reach by the water-shaft, and [strike] both the lame and the blind, [who are] hated by [the] soul of David!” Therefore they say, “A blind [man] and a lame [man] shall not enter into the house.”",
+      "literary": "Now David had said on that day, “Whoever strikes down a Jebusite, let him climb up by the water shaft to reach the lame and the blind, who are despised by David’s soul!” That is why people say, “Neither the blind nor the lame shall enter the house.”",
+      "dynamic": "On that day David declared, “Anyone who attacks the Jebusites must climb up through the water shaft to strike those ‘lame and blind’ defenders whom David’s soul detests!” That is the origin of the saying, “The blind and the lame may not enter the house.”",
+      "exegetical_note": "FAMOUS DOUBLE CRUX + MASORETIC KETIV/QERE: (1) צִנּוֹר (H6794, occurring elsewhere only in Ps 42:8 ‘waterfalls/cataracts’): בַּצִּנּוֹר is widely understood as ‘through the water shaft / conduit’ (the vertical rock-cut karstic shaft linked to the Gihon Spring inside the Ophel ridge), though alternative proposals render ‘windpipe/throat’ or ‘grappling hook/weapon’ (compare Swete LXX B ἐν παραξιφίδι ‘with a dagger’!). (2) Elliptical syntax: MT breaks off without stating the promised reward preserved in 1 Chr 11:6 (‘he shall be chief and commander’, which Joab wins); וְיִגַּע (Qal yiqtol/jussive of נָגַע H5060) means ‘let him reach/strike’. (3) KETIV/QERE: Qere reads שְׂנֻאֵי (Qal passive participle construct, ‘hated by the soul of David’—followed by primary tiers), whereas Ketiv reads שנאו (Qal active qatal 3cp, ‘who hate the soul of David’, echoed by Swete LXX τοὺς μισοῦντας τὴν ψυχὴν Δαυείδ). (4) Etiological proverb: MT ends with אֶל־הַבָּיִת (‘into the house’—royal palace or sanctuary), which Swete LXX explicitly expands to εἰς οἶκον Κυρίου (‘into the house of the Lord’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2SA-05-P2",
+      "is_poetry": false,
+      "analytical": "And David dwelt in the stronghold and called it [the] City of David. And David built all-around from the Millo and inward.",
+      "literary": "So David took up residence in the stronghold and named it the City of David; and David built the city all around from the Millo inward.",
+      "dynamic": "David made his home in the fortress and named it the City of David. He then built up the surrounding city from the supporting terraces of the Millo inward.",
+      "exegetical_note": "הַמִּלּוֹא (H4407, from מָלֵא ‘fill’; Swete ἀπὸ τῆς ἄκρας ‘from the citadel’) refers to the massive stepped stone-fill retaining terraces shoring up the steep eastern slope of the City of David above the Kidron Valley (later strengthened by Solomon and Hezekiah, 1 Kgs 9:15; 2 Chr 32:5). וָבָיְתָה (בַּיִת H1004 + directive -āh) functions adverbially as ‘inward / toward the interior’ (compare Swete LXX καὶ τὸν οἶκον αὐτοῦ ‘and his own house’, reading בַּיִת as David’s palace)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2SA-05-P2",
+      "is_poetry": false,
+      "analytical": "And David went going and growing-great, and YHWH, God of Hosts, [was] with him.",
+      "literary": "And David grew greater and greater, for Yahweh, the God of Hosts, was with him.",
+      "dynamic": "David grew steadily more powerful, because Yahweh, the God of Hosts, was with him.",
+      "exegetical_note": "Third of 10× H3068 and sole H430 (אֱלֹהִים) in ch. 5. The idiomatic infinitive-absolute progression וַיֵּלֶךְ דָּוִד הָלוֹךְ וְגָדוֹל (‘went going and growing great’, H3212 + H1980 + H1419) expresses steady, continuous rise to greatness (cf. Gen 26:13; 1 Sam 2:26). MT reads the fuller sovereign title יְהוָה אֱלֹהֵי צְבָאוֹת (‘Yahweh, the God of Hosts’, preserving both H430 אֱלֹהֵי and locked H6635 צְבָאוֹת ‘Hosts’), whereas 1 Chr 11:9 reads יְהוָה צְבָאוֹת and Swete LXX (B) renders Κύριος Παντοκράτωρ (first of 4× Παντοκράτωρ in 2 Sam 1–10; cf. 7:8, 25, 27). WLC marks a Masoretic petuchah (פ) at the end of v. 10."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2SA-05-P3",
+      "is_poetry": false,
+      "analytical": "And Hiram king of Tyre sent messengers to David, and cedar timbers, and artisans of wood, and artisans of wall stone; and they built a house for David.",
+      "literary": "Then Hiram king of Tyre sent envoys to David along with cedar timber, carpenters, and stonemasons, and they built a house for David.",
+      "dynamic": "King Hiram of Tyre sent envoys to David along with cedar logs, carpenters, and stonemasons, and they built a royal palace for David.",
+      "exegetical_note": "WLC paragraph start (third of 6 in ch. 5; parallel 1 Chr 14:1). Hiram (חִירָם H2438; Swete Χειράμ) of Phoenician Tyre initiates diplomatic trade, supplying prized Lebanon cedars (עֲצֵי אֲרָזִים) and skilled woodworkers (חָרָשֵׁי עֵץ) and wall-stonemasons (חָרָשֵׁי אֶבֶן קִיר). Crucially, the phrase וַיִּבְנוּ־בַיִת לְדָוִד (‘and they built a house for David’, H1129 + H1004) prepares directly for the great cedar-house / dynasty reversal of 2 Sam 7:2, 5, 11."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2SA-05-P3",
+      "is_poetry": false,
+      "analytical": "And David knew that YHWH had established him as king over Israel, and that he had lifted-high his kingdom on-account-of his people Israel.",
+      "literary": "David understood that Yahweh had established him as king over Israel and lifted up his kingdom for the sake of his people Israel.",
+      "dynamic": "Then David recognized that Yahweh had firmly established him as king over Israel and had exalted his royal reign for the sake of his people Israel.",
+      "exegetical_note": "Fourth of 10× H3068 in ch. 5. Two royal-consolidation verbs describe Yahweh’s action: הֱכִינוֹ (Hiphil qatal of כּוּן H3559, ‘established him’, anticipating the dynastic verb of 7:12, 13, 16) and נִשֵּׂא (Piel qatal of נָשָׂא H5375, ‘exalted / lifted high’; contrast Swete LXX passive ἐπήρθη and 1 Chr 14:2 Niphal נִשֵּׂאת). Crucially, David understands his kingship theocentrically and altruistically: not for royal vanity, but בַּעֲבוּר עַמּוֹ יִשְׂרָאֵל (‘for the sake of his people Israel’). WLC marks a Masoretic setumah (ס) at the end of v. 12."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2SA-05-P3",
+      "is_poetry": false,
+      "analytical": "And David took still-more concubines and wives from Jerusalem after his coming from Hebron, and still-more sons and daughters were born to David.",
+      "literary": "David took additional concubines and wives from Jerusalem after arriving from Hebron, and further sons and daughters were born to him.",
+      "dynamic": "After moving from Hebron to Jerusalem, David took additional concubines and wives from Jerusalem, and more sons and daughters were born to him.",
+      "exegetical_note": "WLC paragraph start (fourth of 6 in ch. 5). WLC ANOMALOUS FORM: Codex Leningradensis marks וַיִּוָּלְדּוּ (Niphal wayyiqtol 3mp of יָלַד H3205) with an anomalous dagesh forte in the daleth (דּ), likely reflecting a hybrid pointing influenced by the passive Qal/Pual stem (יֻלְּדוּ), alongside a minor punctuation variant in Leningradensis. Notice MT’s unusual order פִּלַגְשִׁים וְנָשִׁים (‘concubines and wives’), which Swete LXX reverses to γυναῖκας καὶ παλλακάς (‘wives and concubines’); Swete also reads εἰς Χεβρών (‘to Hebron’) for MT מֵחֶבְרוֹן (‘from Hebron’). Expanding the royal harem followed ancient Near Eastern statecraft, though standing in tension with Deut 17:17."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2SA-05-P3",
+      "is_poetry": false,
+      "analytical": "And these [are] [the] names of those born to him in Jerusalem: Shammua, and Shobab, and Nathan, and Solomon,",
+      "literary": "These are the names of those who were born to him in Jerusalem: Shammua, Shobab, Nathan, Solomon,",
+      "dynamic": "These are the names of the sons born to him in Jerusalem: Shammua, Shobab, Nathan, Solomon,",
+      "exegetical_note": "Lists eleven Jerusalem-born sons across vv. 14–16 (supplementing the six Hebron-born sons of 3:2–5). הַיִּלֹּדִים (H3209, articular verbal adjective ‘those born’). The first four—Shammua (Shimea in 1 Chr 3:5), Shobab, Nathan (ancestor of Mary/Joseph in Luke 3:31), and Solomon (שְׁלֹמֹה H8010)—are identified in 1 Chr 3:5 as sons of Bathsheba (Bathshua), placed first because of Solomon’s succession even though the Bathsheba narrative appears later in chs. 11–12."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2SA-05-P3",
+      "is_poetry": false,
+      "analytical": "and Ibhar, and Elishua, and Nepheg, and Japhia,",
+      "literary": "Ibhar, Elishua, Nepheg, Japhia,",
+      "dynamic": "Ibhar, Elishua, Nepheg, Japhia,",
+      "exegetical_note": "Continuation of the Jerusalem roster (four Hebrew tokens: וְיִבְחָר וֶאֱלִישׁוּעַ וְנֶפֶג וְיָפִיעַ). Elishua (אֱלִישׁוּעַ H474, ‘my God is salvation’; Swete Ἐλεισοῦς) appears as Elishama in 1 Chr 3:6 but Elishua in 1 Chr 14:5. The parallel rosters in 1 Chr 3:6–7 and 14:5–6 insert two additional names (Elpelet and Nogah) between Elishua and Nepheg."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2SA-05-P3",
+      "is_poetry": false,
+      "analytical": "and Elishama, and Eliada, and Eliphelet.",
+      "literary": "Elishama, Eliada, and Eliphelet.",
+      "dynamic": "Elishama, Eliada, and Eliphelet.",
+      "exegetical_note": "Concludes MT’s eleven-name list (three Hebrew tokens: וֶאֱלִישָׁמָע וְאֶלְיָדָע וֶאֱלִיפָלֶט). MAJOR SWETE LXX (B) DOUBLET: Codex Vaticanus appends a 13-name duplicate roster immediately after Ἐλειφάαθ (Σαμαέ, Ἰεσσειβάθ, Ναθάν, Γαλαμαάν, Ἰεβαάρ, Θεησοῦς, Ἐλφάλατ, Ναγέδ, Νάφεκ, Ἰαναθά, Λεασαμύς, Βααλειμάθ, Ἐλειφάαθ), conflating a parallel Chronicles-type recension with vv. 14–16! Note Eliada (אֶלְיָדָע H450, ‘God knows’) appears as Beeliada (‘Baal knows’) in 1 Chr 14:7 (reflected in the LXX doublet’s Βααλειμάθ). 4QSamᵃ (4Q51, DJD XVII) resumes at vv. 16–19. WLC marks a Masoretic petuchah (פ) at the end of v. 16."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2SA-05-P4",
+      "is_poetry": false,
+      "analytical": "And [the] Philistines heard that they had anointed David as king over Israel, and all [the] Philistines went-up to seek David; and David heard and went-down to the stronghold.",
+      "literary": "When the Philistines heard that David had been anointed king over Israel, all the Philistines marched up in search of David; but David heard of it and went down to the stronghold.",
+      "dynamic": "When the Philistines learned that David had been anointed king over Israel, their entire army marched up to hunt David down. Hearing of their advance, David went down to the stronghold.",
+      "exegetical_note": "WLC paragraph start (fifth of 6 in ch. 5; parallel 1 Chr 14:8–16). As long as David ruled only Judah as a former Philistine vassal at Hebron, the Philistines tolerated him; his anointing over a united Israel threatened their hegemony, prompting immediate war. וַיֵּרֶד אֶל־הַמְּצוּדָה (‘went down to the stronghold’, overriding the OSHB gloss trap ‘net; prey’ on מְצוּדָה H4686b; Swete τὴν περιοχήν) likely refers either to a fortified lower defense or to David’s earlier Judean base (such as Adullam, 1 Sam 22:1; cf. 2 Sam 23:13–14) before Jerusalem’s fortifications were complete. Swete LXX renders Philistines uniformly ἀλλόφυλοι across 2 Samuel."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2SA-05-P4",
+      "is_poetry": false,
+      "analytical": "Now [the] Philistines had come and spread-out in [the] Valley of Rephaim.",
+      "literary": "Now the Philistines had arrived and spread out across the Valley of Rephaim.",
+      "dynamic": "The Philistines had already arrived and fanned out across the Valley of Rephaim.",
+      "exegetical_note": "Circumstantial clause (subject-first + Qal qatal בָּאוּ) setting the battleground. וַיִּנָּטְשׁוּ (Niphal wayyiqtol of נָטַשׁ H5203, ‘spread out / deployed in raiding formation’; Swete συνέπεσαν). עֵמֶק רְפָאִים (‘Valley of Rephaim’, H6010 + H7497) is the fertile broad basin immediately southwest of Jerusalem along the road to Bethlehem; Swete LXX translates mythologically as τὴν κοιλάδα τῶν Τιτάνων (‘the Valley of the Titans’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2SA-05-P4",
+      "is_poetry": false,
+      "analytical": "And David inquired of YHWH, saying, “Shall I go-up against [the] Philistines? Will you give them into my hand?” And YHWH said to David, “Go-up, for giving I will give the Philistines into your hand.”",
+      "literary": "So David inquired of Yahweh, “Shall I go up against the Philistines? Will you give them into my hand?” And Yahweh answered David, “Go up, for I will surely give the Philistines into your hand.”",
+      "dynamic": "So David consulted Yahweh, asking, “Should I march up against the Philistines? Will you hand them over to me?” Yahweh answered David, “Go up, because I will certainly hand the Philistines over to you.”",
+      "exegetical_note": "Fifth and sixth of 10× H3068 in ch. 5. וַיִּשְׁאַל דָּוִד בַּיהוָה (‘inquired of Yahweh’, standard pre-battle oracular consultation via the priestly ephod/Urim, matching 1 Sam 23:2; 30:8; 2 Sam 2:1). Infinitive absolute + yiqtol נָתֹן אֶתֵּן (‘giving I will give’ = ‘I will surely give’; Swete παραδιδοὺς παραδώσω) provides emphatic divine assurance. 4QSamᵃ (4Q51, DJD XVII) ends its extant coverage of ch. 5 at v. 19 (lacuna vv. 20–25)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2SA-05-P4",
+      "is_poetry": false,
+      "analytical": "So David came to Baal-perazim, and David struck them there, and he said, “YHWH has broken-through my enemies before me like a breakthrough of waters!” Therefore he called [the] name of that place Baal-perazim.",
+      "literary": "So David came to Baal-perazim, and David defeated them there. And he declared, “Yahweh has broken through my enemies before me like water bursting through!” Therefore he named that place Baal-perazim.",
+      "dynamic": "David marched to Baal-perazim and routed them there. He declared, “Yahweh has burst through my enemies before me like a flood breaking through its banks!” So he named that place Baal-perazim.",
+      "exegetical_note": "Seventh of 10× H3068 in ch. 5. Vivid Hebrew paronomasia on the root פָּרַץ (‘break through, burst out’, H6555/H6556): פָּרַץ יְהוָה… כְּפֶרֶץ מָיִם (‘Yahweh has broken through… like a breakthrough of waters’) gives rise to the place-name בַּעַל פְּרָצִים (‘Baal-perazim’, literally ‘Lord/Master of Breakthroughs’, H1188—using בַּעַל as a common title ‘master/owner’ rather than the Canaanite deity; Swete LXX avoids the element Baal and translates Ἐπάνω διακοπῶν ‘Upper Breaches’). The exact same verb-noun root פָּרַץ/פֶּרֶץ will turn ominously tragic in 6:8 (Perez-uzzah)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2SA-05-P4",
+      "is_poetry": false,
+      "analytical": "And they abandoned there their idols, and David and his men carried them off.",
+      "literary": "The Philistines left their idols behind there, and David and his men carried them away.",
+      "dynamic": "The Philistines abandoned their idols on the battlefield, and David and his men hauled them away.",
+      "exegetical_note": "In bitter reversal of 1 Sam 4–5 (where the Philistines captured Israel’s ark), the fleeing Philistines abandon their battlefield cult images (עֲצַבֵּיהֶם, H6091 ‘idols/shaped images’; Swete τοὺς θεοὺς αὐτῶν ‘their gods’, agreeing with 1 Chr 14:12 אֱלֹהֵיהֶם). Whereas MT simply notes וַיִּשָּׂאֵם (‘carried them off’, Qal wayyiqtol 3ms agreeing with the nearest subject David), 1 Chr 14:12 clarifies that David ordered them burned in obedience to Deut 7:5, 25. WLC marks a Masoretic petuchah (פ) at the end of v. 21."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2SA-05-P4",
+      "is_poetry": false,
+      "analytical": "And [the] Philistines again came-up once-more, and they spread-out in [the] Valley of Rephaim.",
+      "literary": "Once again the Philistines marched up and spread out across the Valley of Rephaim.",
+      "dynamic": "The Philistines marched up a second time and spread out across the Valley of Rephaim.",
+      "exegetical_note": "WLC paragraph start (sixth and final in ch. 5). Pleonastic idiom וַיֹּסִפוּ עוֹד… לַעֲלוֹת (‘and they added still to go up’ = ‘came up once more’). Again the Philistines deploy in the Valley of Rephaim (וַיִּנָּטְשׁוּ, Niphal of נָטַשׁ H5203; Swete κοιλάδι τῶν Τιτάνων)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2SA-05-P4",
+      "is_poetry": false,
+      "analytical": "And David inquired of YHWH, and he said, “You shall not go-up; circle-around to their rear, and you shall come upon them from opposite [the] balsam-trees.",
+      "literary": "So David inquired of Yahweh, and he answered, “Do not go straight up; circle around behind them and come against them opposite the balsam trees.",
+      "dynamic": "When David consulted Yahweh, he answered, “Do not attack them head-on. Circle around behind them and come at them opposite the balsam trees.",
+      "exegetical_note": "Eighth of 10× H3068 in ch. 5. David refuses to presume on his earlier victory and seeks fresh guidance; this time Yahweh forbids a frontal assault (לֹא תַעֲלֶה, Swete expands εἰς συνάντησιν αὐτῶν ‘to meet them’) and orders a flanking maneuver (הָסֵב, Hiphil imperative of סָבַב H5437). בְּכָאִים (H1057, plural of בָּכָא) designates a resin-exuding shrub or tree traditionally rendered ‘balsam trees’ (or ‘mulberry/poplar trees’); Swete LXX renders πλησίον τοῦ κλαυθμῶνος (‘near the place of weeping’), etymologizing בָּכָא from בָּכָה (‘weep’, H1058)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "2SA-05-P4",
+      "is_poetry": false,
+      "analytical": "And let-it-be, as-soon-as you hear [the] sound of marching in [the] tops of the balsam-trees, then you shall act-decisively; for then YHWH has gone-out before you to strike in [the] camp of [the] Philistines.”",
+      "literary": "And when you hear the sound of marching in the tops of the balsam trees, then move decisively, for at that moment Yahweh has gone out before you to strike down the camp of the Philistines.”",
+      "dynamic": "As soon as you hear the sound of marching in the tops of the balsam trees, launch your attack without delay, because Yahweh will have marched out ahead of you to strike the Philistine camp.”",
+      "exegetical_note": "Ninth of 10× H3068 in ch. 5. MASORETIC KETIV/QERE: Ketiv reads בשמעך (‘in/at your hearing’, preposition בְּ), whereas Qere reads כְּשָׁמְעֲךָ (‘as soon as you hear’, preposition כְּ—followed by primary tiers; Swete ἐν τῷ ἀκοῦσαί σε). קוֹל צְעָדָה (‘the sound of marching/footsteps’, H6963 + H6807; Swete τὴν φωνὴν τοῦ συνκλεισμοῦ ‘the sound of rustling/enclosing’) in the treetops (בְּרָאשֵׁי הַבְּכָאִים, overriding the OSHB gloss trap ‘Rôsh’ on רֹאשׁ H7218) evokes the wind-borne advance of Yahweh’s heavenly host (cf. 5:10). תֶּחֱרָץ (Qal yiqtol of חָרַץ H2782) means ‘move sharply / act decisively’. Locked מַחֲנֶה (H4264, ‘camp’; Swete τῷ πολέμῳ ‘battle’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "2SA-05-P4",
+      "is_poetry": false,
+      "analytical": "And David did so, just-as YHWH commanded him, and he struck [the] Philistines from Geba until your coming [to] Gezer.",
+      "literary": "David did exactly as Yahweh had commanded him, and he struck down the Philistines all the way from Geba to Gezer.",
+      "dynamic": "David carried out everything Yahweh had commanded him, and he routed the Philistines all the way from Geba to Gezer.",
+      "exegetical_note": "Tenth and final H3068 in ch. 5. מִגֶּבַע (‘from Geba’, H1387, north of Jerusalem in Benjamin; contrast Swete LXX ἀπὸ Γαβαών and 1 Chr 14:16 מִגִּבְעוֹן ‘from Gibeon’, slightly west of Geba on the Beth-horon descent toward Gezer). עַד־בֹּאֲךָ גָזֶר (‘until your coming to Gezer’, H1507; Swete ἕως τῆς γῆς Γαζηρά) uses the idiomatic impersonal second-person directional phrase (‘as far as the approach to Gezer’), pushing the Philistines completely out of Israel’s central hill country back to the coastal Shephelah. WLC closes ch. 5 with a Masoretic petuchah (פ)."
+    }
+  ]
+}

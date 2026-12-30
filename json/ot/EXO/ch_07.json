@@ -1,0 +1,296 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 7,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-07-P1",
+      "title": "Moses as God to Pharaoh",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "EXO-07-P2",
+      "title": "Aaron’s Staff Swallows the Magicians’ Staffs",
+      "start_verse": 8,
+      "end_verse": 13
+    },
+    {
+      "id": "EXO-07-P3",
+      "title": "First Plague: The Nile Turned to Blood",
+      "start_verse": 14,
+      "end_verse": 25
+    },
+    {
+      "id": "EXO-07-P4",
+      "title": "Warning of the Second Plague: Frogs",
+      "start_verse": 26,
+      "end_verse": 29
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-07-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “See, I have made [lit. given] you [as] God to Pharaoh, and Aaron your brother shall be your prophet.",
+      "literary": "Yahweh said to Moses, “See, I have made you as God to Pharaoh, and your brother Aaron shall be your prophet.",
+      "dynamic": "Yahweh said to Moses, “See, I have placed you in the role of God before Pharaoh, and your brother Aaron will serve as your prophet.",
+      "exegetical_note": "WLC opens a paragraph break launching Exodus 7 and answering Moses’s renewed objection in 6:30. DIVINE-NAME AUDIT FOR EXODUS 7: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs 16× (vv. 1, 5, 6, 8, 10, 13, 14, 16, 17 bis, 19, 20, 22, 25, 26 bis); H430 (אֱלֹהִים, ‘God’) occurs 2× (vv. 1, 16); zero H3069, H3050, or H136 tokens. VERIFIED QUMRAN DSS BOUNDS FOR EXODUS 7: 4QpaleoExodᵐ (4Q22, DJD IX) is strictly extant at 7:1–19 and 7:29 (pre-Samaritan harmonistic scroll; lacunose at 7:20–28); 4QGen-Exodᵃ (4Q1, DJD XII) is strictly extant at 7:5–13 and 7:15–20 (lacunose at 7:1–4, 14, 21–29); 4QExodᶜ (4Q14, DJD XII) begins at 7:17; 4QpaleoGen-Exodˡ (4Q11) and 4QExodᵇ (4Q13) are completely lacunose in ch. 7. VERSIFICATION NOTE: MT 7:26–29 corresponds to Swete LXX and standard English 8:1–4. First of 16× H3068 tokens in ch. 7. Override OSHB gloss ‘rulers; judges; divine ones; angels’ on אֱלֹהִים (H430, 1st of 2× in ch. 7). Double-accusative idiom נְתַתִּיךָ אֱלֹהִים לְפַרְעֹה (‘I have made/appointed you as God to Pharaoh’; Swete LXX δέδωκά σε θεὸν Φαραώ) escalates 4:16 (where Moses was ‘as God’ to Aaron) into sovereign diplomatic authority over Egypt’s deified king, while giving Scripture’s classic functional definition of נָבִיא (H5030, ‘prophet’—first appearance in Exodus, following Gen 20:7): an authorized spokesman who declares another’s message (v. 2)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-07-P1",
+      "is_poetry": false,
+      "analytical": "You shall speak all that I command you, and Aaron your brother shall speak to Pharaoh, that he may send away [the] sons of Israel from his land.",
+      "literary": "You shall speak all that I command you, and your brother Aaron shall speak to Pharaoh, that he may let the people of Israel go out of his land.",
+      "dynamic": "You are to speak everything I command you, and your brother Aaron will tell Pharaoh to let the Israelites leave his land.",
+      "exegetical_note": "Fronted independent pronoun אַתָּה (‘You’) marks clear role division between Moses (receiving Yahweh’s commands and relaying them to Aaron; Swete LXX explicitly supplies αὐτῷ ‘to him’) and Aaron (delivering the demand to Pharaoh). Piel weqatal וְשִׁלַּח (שָׁלַח H7971, ‘send away / release’) shifts subject to Pharaoh with final/purpose force (‘that he may send away,’ rendered ὥστε ἐξαποστεῖλαι by Swete LXX). Locked glossary אֶרֶץ (H776, ‘land’). Extant in 4QpaleoExodᵐ (4Q22, 7:1–19)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-07-P1",
+      "is_poetry": false,
+      "analytical": "And I will make-stiff [hard] the heart of Pharaoh, and I will multiply my signs and my wonders in [the] land of Egypt.",
+      "literary": "But I will make Pharaoh’s heart obstinate, and I will multiply my signs and my wonders in the land of Egypt.",
+      "dynamic": "Yet I will make Pharaoh’s heart stubborn, and I will multiply my miraculous signs and wonders across the land of Egypt.",
+      "exegetical_note": "HARDNESS-OF-HEART MATRIX (#2 of 20 clauses in Exod 4–14; ROOT 3 of 3): Hiphil Yiqtol 1cs אַקְשֶׁה from קָשָׁה (H7185, ‘be hard, stiff, fierce, obstinate’—occurring only twice in the heart-hardening sequence alongside 13:15, and deliberately cognate with Israel’s עֲבֹדָה קָשָׁה ‘harsh/hard labor’ in 1:14 and 6:9!). Rendered distinctly from חָזַק (‘grow firm/hard,’ vv. 13, 22) and כָּבֵד (‘heavy/dull,’ v. 14) as ‘make-stiff [hard]’ (OAV), ‘make obstinate’ (OLV), and ‘make stubborn’ (ODV), whereas Swete LXX levels both 4:21 (חָזַק) and 7:3 (קָשָׁה) to σκληρυνῶ. Canonical pairing אֹתֹתַי וְאֶת־מוֹפְתַי (‘my signs and my wonders,’ אוֹת H226 + מוֹפֵת H4159; LXX τὰ σημεῖά μου καὶ τὰ τέρατα) sets the programmatic formula for the Exodus plagues (cf. Deut 4:34; 6:22; Ps 78:43). Extant in 4Q22."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-07-P1",
+      "is_poetry": false,
+      "analytical": "And Pharaoh will not listen to you, and I will lay [lit. give] my hand upon Egypt and bring out my hosts, my people [the] sons of Israel, from [the] land of Egypt by great acts-of-judgment.",
+      "literary": "Pharaoh will not listen to you. Then I will lay my hand upon Egypt and bring out my hosts, my people the Israelites, from the land of Egypt by great acts of judgment.",
+      "dynamic": "Pharaoh will refuse to listen to you. Then I will bring down my hand against Egypt and lead out my organized ranks—my own people, the Israelites—from the land of Egypt through mighty acts of judgment.",
+      "exegetical_note": "Override OSHB homograph gloss ‘kinsman’ on עַמִּי (עַם H5971a, ‘my people’). Locked glossary שָׁמַע (H8085, ‘listen/heed’) and אֶרֶץ (H776, ‘land’). Idiom וְנָתַתִּי אֶת־יָדִי בְּמִצְרָיִם (‘and I will lay/set my hand against Egypt,’ Swete LXX ἐπιβαλῶ τὴν χεῖρά μου ἐπ᾽ Αἴγυπτον) depicts judicial intervention. Military-order noun צִבְאֹתַי (צָבָא H6635, ‘my hosts / armies / divisions,’ echoing 6:26 and anticipating 12:41, 51) portrays Israel marching out not as fugitive slaves but as Yahweh’s mustered companies; Swete LXX instead reads σὺν δυνάμει μου (‘with my power’), transferring the noun from Israel’s ranks to divine might. Plural שְׁפָטִים גְּדֹלִים (שֶׁפֶט H8201, ‘great acts of judgment’; LXX σὺν ἐκδικήσει μεγάλῃ ‘with great vengeance’) echoes 6:6 and anticipates 12:12 against Egypt’s gods. Extant in 4Q22."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-07-P1",
+      "is_poetry": false,
+      "analytical": "And [the] Egyptians shall know that I [am] YHWH when I stretch out my hand over Egypt and bring out [the] sons of Israel from their midst.”",
+      "literary": "And the Egyptians shall know that I am Yahweh, when I stretch out my hand against Egypt and bring the people of Israel out from among them.”",
+      "dynamic": "Then the Egyptians will know that I am Yahweh, when I stretch out my hand against Egypt and bring the Israelites out from among them.”",
+      "exegetical_note": "2nd of 16× H3068 tokens in ch. 7 (יְהוָה). Override automated gloss ‘forasmuch as’ on preposition עַל (H5921, ‘over/against’). Thematic recognition formula וְיָדְעוּ מִצְרַיִם כִּי־אֲנִי יְהוָה (‘and the Egyptians shall know that I am Yahweh’; Swete LXX adds πάντες ‘all the Egyptians’) directly answers Pharaoh’s defiant taunt in 5:2 (‘Who is Yahweh? I do not know Yahweh’) and broadens the promise given to Israel in 6:7 into international revelation. Temporal infinitive construct בִּנְטֹתִי (נָטָה H5186, ‘when I stretch out’) introduces the recurring outstretched-hand gesture of the plagues and Sea crossing. Both 4QGen-Exodᵃ (4Q1, beginning its ch. 7 coverage at 7:5–13) and 4QpaleoExodᵐ (4Q22) are extant here."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-07-P1",
+      "is_poetry": false,
+      "analytical": "And Moses and Aaron did [sg.] just as YHWH commanded them; so they did.",
+      "literary": "Just as Yahweh had commanded them, so Moses and Aaron did.",
+      "dynamic": "Moses and Aaron carried out everything exactly as Yahweh had commanded them.",
+      "exegetical_note": "3rd of 16× H3068 tokens in ch. 7 (יְהוָה). Override automated gloss ‘forasmuch as’ on demonstrative adverb כֵּן (H3651, ‘so/thus’). Classic Hebrew syntax places 3ms singular verb וַיַּעַשׂ before compound subject ‘Moses and Aaron’ (agreeing with the nearest subject Moses, mirrored by Swete LXX ἐποίησεν δὲ Μωυσῆς καὶ Ἀαρών), then closes the emphatic obedience frame with 3cp plural כֵּן עָשׂוּ (‘so they did,’ echoing Gen 6:22 and Exod 12:28, 50). Locked glossary עָשָׂה (H6213, ‘do’). Extant in 4Q1 and 4Q22."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-07-P1",
+      "is_poetry": false,
+      "analytical": "Now Moses [was] a son of eighty years, and Aaron [was] a son of three and eighty years, at their speaking to Pharaoh.",
+      "literary": "Now Moses was eighty years old, and Aaron was eighty-three years old, when they spoke to Pharaoh.",
+      "dynamic": "Moses was eighty years old and Aaron was eighty-three years old when they spoke to Pharaoh.",
+      "exegetical_note": "Vav-disjunctive background notice closing Pericope 1 with the exact ages of Israel’s two elders using the idiomatic Hebrew construct בֶּן־שְׁמֹנִים שָׁנָה (‘a son of eighty years’) and בֶּן־שָׁלֹשׁ וּשְׁמֹנִים שָׁנָה (‘a son of eighty-three years’), placing Moses at the midpoint of his 120-year lifespan (Deut 34:7; Acts 7:23, 30) and confirming Aaron as three years his senior. Temporal infinitive construct בְּדַבְּרָם (‘at their speaking,’ 3mp suffix) confirms their joint mission, whereas Swete LXX adds ὁ ἀδελφὸς αὐτοῦ (‘his brother’) after Aaron and shifts the verb to singular ἐλάλησεν (‘when he spoke’). Extant in 4Q1 and 4Q22."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-07-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke [said] to Moses and to Aaron, saying:",
+      "literary": "Then Yahweh said to Moses and Aaron,",
+      "dynamic": "Then Yahweh said to Moses and Aaron,",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 2 (vv. 8–13), the opening court duel before the ten plagues. 4th of 16× H3068 tokens in ch. 7 (יְהוָה). First narrative verse in Exodus where Yahweh addresses both Moses and Aaron jointly (אֶל־מֹשֶׁה וְאֶל־אַהֲרֹן; compare 6:13 and 12:1), signaling Aaron’s full commissioning into the court confrontation. Extant in 4Q1 and 4Q22."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-07-P2",
+      "is_poetry": false,
+      "analytical": "“When Pharaoh speaks to you, saying, ‘Give for yourselves a wonder,’ then you shall say to Aaron, ‘Take your staff and throw [it] before Pharaoh; let it become a sea-monster [great-serpent].’”",
+      "literary": "“When Pharaoh tells you, ‘Show a wonder to prove yourselves,’ say to Aaron, ‘Take your staff and cast it down before Pharaoh, and it shall become a great serpent.’”",
+      "dynamic": "“When Pharaoh tells you, ‘Perform a miraculous sign to prove yourselves,’ tell Aaron, ‘Take your staff and throw it down in front of Pharaoh, and it will turn into a great serpent.’”",
+      "exegetical_note": "CRITICAL OSHB HOMOGRAPH OVERRIDE & LEXICAL DISTINCTION: לְתַנִּין (תַּנִּין H8577b, locked Pentateuch glossary; 1st of 3× in ch. 7 alongside vv. 10, 12) prints automated homograph gloss ‘jackal’ (H8577a תַּן)! In reality, תַּנִּין denotes a great reptile, serpent, crocodile, or cosmic sea-monster (Gen 1:21; Ezek 29:3; Ps 74:13; Swete LXX δράκων)—deliberately distinct from נָחָשׁ (H5175, ‘serpent,’ LXX ὄφις) used for Moses’s desert sign in 4:3 and recalled in 7:15! In Pharaoh’s throne room, תַּנִּין evokes both the royal cobra uraeus on Pharaoh’s crown and the Nile crocodile symbolizing chaotic Egyptian imperial power. Locked glossary מַטֶּה (H4294, ‘staff’). Ethical dative תְּנוּ לָכֶם מוֹפֵת (‘give for yourselves a wonder’ = ‘perform a wonder to authenticate yourselves’); Swete LXX shifts לָכֶם to 1cp ἡμῖν (‘give us’), expands מוֹפֵת to σημεῖον ἢ τέρας (‘a sign or a wonder’), and inserts τῷ ἀδελφῷ σου (‘your brother’), ἐπὶ τὴν γῆν (‘to the ground’), and καὶ ἐναντίον τῶν θεραπόντων αὐτοῦ (‘and before his servants,’ harmonizing to v. 10). Jussive יְהִי (‘let it become / it shall become’). Extant in 4Q1 and 4Q22."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-07-P2",
+      "is_poetry": false,
+      "analytical": "So Moses and Aaron went [sg.] in to Pharaoh, and they did so, just as YHWH had commanded; and Aaron threw his staff before Pharaoh and before his servants, and it became a sea-monster [great-serpent].",
+      "literary": "So Moses and Aaron went in to Pharaoh and did just as Yahweh had commanded. Aaron cast down his staff before Pharaoh and his officials, and it became a great serpent.",
+      "dynamic": "So Moses and Aaron went before Pharaoh and did just as Yahweh had commanded. Aaron threw his staff down in front of Pharaoh and his court officials, and it turned into a great serpent.",
+      "exegetical_note": "5th of 16× H3068 tokens in ch. 7 (יְהוָה). Override automated glosses ‘forasmuch as’ on כֵּן (H3651, ‘so’) and ‘jackal’ on לְתַנִּין (H8577b, ‘sea-monster / great serpent’; Swete LXX δράκων). Locked glossary מַטֶּה (H4294, ‘staff’), עָשָׂה (H6213, ‘do’), and עֶבֶד (H5650, ‘servants / royal officials,’ here referring to Pharaoh’s courtiers, LXX τῶν θεραπόντων αὐτοῦ). As in v. 6, singular verb וַיָּבֹא precedes the compound subject ‘Moses and Aaron,’ followed by plural וַיַּעַשׂוּ (‘and they did’). Extant in 4Q1 and 4Q22."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-07-P2",
+      "is_poetry": false,
+      "analytical": "Then Pharaoh also summoned the wise men and the sorcerers; and they also, [the] magicians [lector-priests] of Egypt, did likewise by their secret-arts.",
+      "literary": "Then Pharaoh also summoned the wise men and the sorcerers; and the magicians of Egypt also did the same by their secret arts.",
+      "dynamic": "Pharaoh then summoned his wise men and sorcerers, and these Egyptian court magicians did the same thing using their secret arts.",
+      "exegetical_note": "Override automated glosses ‘forasmuch as’ on כֵּן (H3651, ‘likewise/so’) and ‘flame’ on בְּלַהֲטֵיהֶם (H3858, here ‘by their secret arts / dazzling incantations,’ a spelling variant of בְּלָטֵיהֶם H3909 in 7:22; 8:3, 14, though some lexicons note a subtle root resonance with לַהַט ‘flashing/dazzling illusion’). Three court-specialist titles appear: חֲכָמִים (‘wise men,’ H2450), מְכַשְּׁפִים (‘sorcerers,’ Piel participle of כָּשַׁף H3784), and the Egyptian loanword חַרְטֻמֵּי מִצְרַיִם (H2748, from Egyptian ẖry-ḥb ‘chief lector-priests / ritual magicians,’ previously seen in Gen 41:8, 24; Swete LXX renders the three groups σοφιστάς, φαρμακούς, and ἐπαοιδούς). Locked glossary עָשָׂה (H6213, ‘do’). Extant in 4Q1 and 4Q22."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-07-P2",
+      "is_poetry": false,
+      "analytical": "For each man threw down his staff, and they became sea-monsters [great-serpents]; but [the] staff of Aaron swallowed up their staffs.",
+      "literary": "Each man cast down his staff, and they became great serpents; yet Aaron’s staff swallowed up their staffs.",
+      "dynamic": "Every one of them threw down his staff, and their staffs turned into great serpents. Yet Aaron’s staff swallowed up all of theirs.",
+      "exegetical_note": "Override OSHB homograph gloss ‘jackal’ on plural לְתַנִּינִם (H8577b, ‘sea-monsters / great serpents’; Swete LXX δράκοντες). Locked glossary מַטֶּה (H4294, ‘staff,’ 3× in this verse). Crucially, MT states that ‘Aaron’s staff swallowed up their staffs’ (וַיִּבְלַע מַטֵּה־אַהֲרֹן אֶת־מַטֹּתָם, echoed literally by LXX ἡ ῥάβδος ἡ Ἀαρὼν τὰς ἐκείνων ῥάβδους)—keeping the focus on the emblems of competing royal-divine authority and foreshadowing the verb בָּלַע (‘swallow up,’ H1104) at the Sea of Reeds, where the earth swallows Pharaoh’s forces (15:12). Distributive idiom אִישׁ מַטֵּהוּ (‘each man his staff’). Extant in 4Q1 and 4Q22."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-07-P2",
+      "is_poetry": false,
+      "analytical": "And [the] heart of Pharaoh grew-firm [hard], and he did not listen to them, just as YHWH had spoken.",
+      "literary": "Yet Pharaoh’s heart grew hard, and he would not listen to them, just as Yahweh had spoken.",
+      "dynamic": "Still, Pharaoh’s heart remained hard, and he refused to listen to them, just as Yahweh had foretold.",
+      "exegetical_note": "6th of 16× H3068 tokens in ch. 7 (יְהוָה). HARDNESS-OF-HEART MATRIX (#3 of 20 clauses in Exod 4–14; ROOT 1 of 3): Qal intransitive wayyiqtol וַיֶּחֱזַק from חָזַק (H2388, ‘be/grow firm, strong, hard’), with Pharaoh’s own heart (לֵב פַּרְעֹה) as grammatical subject—NOT Yahweh actively executing the foretold hardening (which does not begin until Plague 6 in 9:12)! Rendered ‘grew-firm [hard]’ (OAV), ‘grew hard’ (OLV), and ‘remained hard’ (ODV), preserving contrast with קָשָׁה (v. 3) and כָּבֵד (v. 14). Swete LXX uniquely renders חָזַק here as κατίσχυσεν (‘grew strong/prevailed’) and reads ἐνετείλατο αὐτοῖς (‘commanded them’) for MT דִּבֶּר (‘had spoken’). Locked glossary שָׁמַע (H8085, ‘listen’). Final verse of the first ch. 7 fragment of 4QGen-Exodᵃ (4Q1, extant 7:5–13; lacunose at v. 14); also extant in 4Q22."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-07-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “[The] heart of Pharaoh [is] heavy [dull]; he has refused to send away the people.",
+      "literary": "Then Yahweh said to Moses, “Pharaoh’s heart is heavy; he refuses to let the people go.",
+      "dynamic": "Then Yahweh said to Moses, “Pharaoh’s heart is stubbornly unresponsive; he refuses to let the people go.",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 3 (vv. 14–25) and the First Plague (Water Turned to Blood). 7th of 16× H3068 tokens in ch. 7 (יְהוָה). Override homograph gloss ‘kinsman’ on הָעָם (H5971a, ‘the people’). HARDNESS-OF-HEART MATRIX (#4 of 20 clauses in Exod 4–14; ROOT 2 of 3): predicate adjective כָּבֵד (H3515, ‘heavy, weighty, dull, unresponsive’; Swete LXX perfect passive Βεβάρηται ‘has been weighed down’). This root carries profound cultural and literary resonance: (1) in Egyptian funerary theology (the Weighing of the Heart), a ‘heavy’ heart weighed down by guilt fails the balance against the feather of Maʿat; (2) it echoes Moses’s self-description כְבַד־פֶּה (‘heavy of mouth,’ 4:10); (3) it links directly to the ‘heavy/severe’ plagues (8:20; 9:3, 18, 24; 10:14) and culminates in Yahweh’s ironic reversal at the Sea, where Yahweh wins weighty glory/honor (וְאִכָּבְדָה, Niphal כָּבַד, 14:4, 17–18) over Pharaoh! Rendered ‘heavy [dull]’ (OAV), ‘heavy’ (OLV), and ‘stubbornly unresponsive’ (ODV). Extant in 4QpaleoExodᵐ (4Q22; 4Q1 is lacunose at v. 14)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-07-P3",
+      "is_poetry": false,
+      "analytical": "Go to Pharaoh in the morning—behold, he [is] going out to the water—and station yourself to meet him on [the] bank [lit. lip] of the Nile; and the staff that was turned into a serpent you shall take in your hand.",
+      "literary": "Go to Pharaoh in the morning as he goes out to the water, and wait to meet him on the bank of the Nile; and take in your hand the staff that was turned into a serpent.",
+      "dynamic": "Go to Pharaoh in the morning as he heads out to the water, and position yourself to meet him on the bank of the Nile. Take with you the staff that turned into a serpent.",
+      "exegetical_note": "Override automated gloss ‘forasmuch as’ on עַל (H5921, ‘on/upon’). Directional-he הַמַּיְמָה (‘to/toward the water’) and concrete idiom עַל־שְׂפַת הַיְאֹר (‘on the lip/bank of the Nile,’ שָׂפָה H8193 + Egyptian loanword יְאֹר H2975, Eg. ʾitrw ‘river’; Swete LXX ἐπὶ τὸ χεῖλος τοῦ ποταμοῦ) place the confrontation beside Egypt’s sacred lifeline, likely during Pharaoh’s morning ritual ablutions or nilometer inspection (repeated in Plague 4 at 8:16). DELIBERATE LEXICAL SHIFT: MT switches from תַּנִּין (‘sea-monster / great serpent,’ H8577b, vv. 9–12) back to locked glossary נָחָשׁ (‘serpent,’ H5175; Swete LXX ὄφις), explicitly recalling Moses’s commissioning staff from 4:3 (locked מַטֶּה H4294). Both 4Q1 (resuming at 7:15–20) and 4Q22 are extant here."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-07-P3",
+      "is_poetry": false,
+      "analytical": "And you shall say to him, ‘YHWH, [the] God of the Hebrews, has sent me to you, saying, “Send away my people, that they may serve me in the wilderness.” And behold, you have not listened until now.",
+      "literary": "And you shall say to him, ‘Yahweh, the God of the Hebrews, sent me to you with these words: “Let my people go, that they may serve me in the wilderness.” Yet until now you have not listened.",
+      "dynamic": "Tell him, ‘Yahweh, the God of the Hebrews, has sent me to you with this command: “Let my people go so that they may worship me in the wilderness.” Until now, however, you have refused to listen.",
+      "exegetical_note": "8th of 16× H3068 tokens in ch. 7 (יְהוָה), paired with 2nd of 2× H430 tokens (אֱלֹהֵי ‘God of,’ overriding OSHB gloss). Override homograph glosses ‘kinsman’ on עַמִּי (H5971a, ‘my people’) and ‘mouth’ on בַּמִּדְבָּר (H4057a, ‘in the wilderness’). Thematic Exodus wordplay on locked glossary עָבַד (H5647, וְיַעַבְדֻנִי ‘that they may serve/worship me’; Swete LXX λατρεύσῃ): Israel is claimed out of Pharaoh’s forced service to serve Yahweh in covenant worship. Locked glossary שָׁמַע (H8085, ‘listened’). Temporal idiom עַד־כֹּה (‘until now / thus far,’ LXX ἕως τούτου). Extant in 4Q1 and 4Q22."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-07-P3",
+      "is_poetry": false,
+      "analytical": "Thus says YHWH: “By this you shall know that I [am] YHWH: behold, I [am] striking with the staff that [is] in my hand upon the waters that [are] in the Nile, and they shall be turned to blood.",
+      "literary": "Thus says Yahweh: “By this you shall know that I am Yahweh: with the staff that is in my hand I am about to strike the water of the Nile, and it will be turned into blood.",
+      "dynamic": "This is what Yahweh says: “By this you will know that I am Yahweh: I am about to strike the water of the Nile with the staff in my hand, and the river will turn into blood.",
+      "exegetical_note": "TWO H3068 TOKENS (9th and 10th of 16× in ch. 7: יְהוָה bis). Override automated gloss ‘forasmuch as’ on עַל (H5921, ‘upon’). Royal messenger formula כֹּה אָמַר יְהוָה (‘Thus says Yahweh’) launches the recognition formula בְּזֹאת תֵּדַע כִּי אֲנִי יְהוָה (‘By this you shall know that I am Yahweh,’ echoing 5:2 and 7:5). Note the remarkable prophetic fusion of voice: Yahweh’s oracle passes directly into Moses’s first-person gesture (‘I am striking with the staff that is in my hand,’ מַכֶּה Hiphil participle of נָכָה H5221 + locked מַטֶּה H4294), identifying Moses’s (and in vv. 19–20 Aaron’s) hand as Yahweh’s own instrument (compare v. 25 ‘after Yahweh struck the Nile’). Predictive weqatal וְנֶהֶפְכוּ (‘and they shall be turned,’ Niphal הָפַךְ H2015). Verified Qumran witnesses: 4QExodᶜ (4Q14, DJD XII) begins its surviving Exodus coverage here at 7:17, alongside extant 4Q1 and 4Q22."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-07-P3",
+      "is_poetry": false,
+      "analytical": "And the fish that [are] in the Nile will die, and the Nile will stink, and [the] Egyptians will grow weary of drinking water from the Nile.”’”",
+      "literary": "The fish in the Nile will die, and the Nile will stink, and the Egyptians will loathe to drink water from the Nile.”’”",
+      "dynamic": "The fish in the Nile will die, the river will reek, and the Egyptians will find it impossible to drink water from the Nile.”’”",
+      "exegetical_note": "Collective feminine singular הַדָּגָה (‘the fish,’ H1710) takes singular verb תָּמוּת (‘will die’). Verb וְנִלְאוּ (Niphal weqatal of לָאָה H3811, ‘grow weary / exhaust oneself / loathe trying’) vividly portrays the Egyptians striving in vain to find drinkable river water, subtly distinct from the fulfillment report’s וְלֹא־יָכְלוּ (‘and they could not,’ v. 21), whereas Swete LXX harmonizes v. 18 to οὐ δυνήσονται (‘will not be able’). Verb וּבָאַשׁ (‘will stink,’ בָּאַשׁ H887) echoes the foremen’s idiom in 5:21 and anticipates the rotting frogs of 8:10. PRE-SAMARITAN TEXTUAL NOTE: Both Samaritan Pentateuch (SP) and extant Qumran Paleo-Hebrew scroll 4QpaleoExodᵐ (4Q22, DJD IX) insert an explicit speech-fulfillment report after 7:18 (‘And Moses and Aaron went to Pharaoh and said to him…’) echoing vv. 16–18 verbatim; MT (with Swete LXX and 4Q1) omits the repetitive fulfillment block. Extant in 4Q1 and 4Q22."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-07-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Say to Aaron, ‘Take your staff and stretch out your hand over [the] waters of Egypt—over their rivers, over their canals, and over their ponds, and over every gathering [reservoir] of their waters—that they may become blood.’ And there shall be blood in all [the] land of Egypt, both in [vessels of] wood and in [vessels of] stone.”",
+      "literary": "And Yahweh said to Moses, “Say to Aaron, ‘Take your staff and stretch out your hand over the waters of Egypt—over their rivers, their canals, their ponds, and all their reservoirs of water—so that they may become blood.’ And there shall be blood throughout the whole land of Egypt, even in vessels of wood and in vessels of stone.”",
+      "dynamic": "Then Yahweh instructed Moses, “Tell Aaron, ‘Take your staff and stretch out your hand over all the waters of Egypt—its rivers, its canals, its marshes, and every pool and reservoir—so that they turn into blood.’ Blood will be everywhere throughout the land of Egypt, even inside wooden containers and stone jars.”",
+      "exegetical_note": "WLC opens a paragraph break marking the shift from warning to execution. 11th of 16× H3068 tokens in ch. 7 (יְהוָה). CRITICAL OSHB HOMOGRAPH OVERRIDE: Token 23 מִקְוֵה (‘gathering / reservoir / pool,’ מִקְוֶה H4723c, echoing Gen 1:10!) prints automated homograph gloss ‘hope’ (H4723b)! Also override ‘forasmuch as’ on all 5× עַל (H5921, ‘over’). Comprehensive fourfold Egyptian hydrological catalog: נַהֲרֹתָם (‘their rivers / Delta branches,’ H5104), יְאֹרֵיהֶם (‘their canals / Nile streams,’ H2975), אַגְמֵיהֶם (‘their ponds / reed-marshes,’ H98), and כָּל־מִקְוֵה מֵימֵיהֶם (‘every reservoir of their waters’)—extending even to domestic water storage וּבָעֵצִים וּבָאֲבָנִים (‘both in [vessels of] wood and in [vessels of] stone’). Locked glossary מַטֶּה (H4294) and אֶרֶץ (H776). Note Swete LXX renders predictive weqatal וְהָיָה דָם as past aorist καὶ ἐγένετο αἷμα (‘and there was blood’). Final verse of the opening ch. 7 block of 4QpaleoExodᵐ (4Q22, lacunose 7:20–28); also extant in 4Q1."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-07-P3",
+      "is_poetry": false,
+      "analytical": "And Moses and Aaron did so, just as YHWH had commanded; and he lifted up the staff and struck the waters that [were] in the Nile before [the] eyes of Pharaoh and before [the] eyes of his servants, and all the waters that [were] in the Nile were turned to blood.",
+      "literary": "Moses and Aaron did just as Yahweh had commanded. Before Pharaoh and his officials, he raised the staff and struck the water of the Nile, and all the water in the Nile turned into blood.",
+      "dynamic": "Moses and Aaron carried out Yahweh’s command. Right before the eyes of Pharaoh and his court officials, Aaron raised the staff and struck the water of the Nile, and all the water in the river turned into blood.",
+      "exegetical_note": "12th of 16× H3068 tokens in ch. 7 (יְהוָה). TWO OSHB HOMOGRAPH OVERRIDES: (1) both tokens of לְעֵינֵי (עַיִן H5869a, ‘before the eyes / in the sight of’) print homograph gloss ‘spring; partridge-spring; dragon-spring’ (H5869b); (2) כֵּן (H3651, ‘so’) prints ‘forasmuch as.’ Locked glossary עָשָׂה (H6213), מַטֶּה (H4294), and עֶבֶד (H5650). Hebrew leaves the 3ms subject of וַיָּרֶם ... וַיַּךְ (‘and he lifted up [with] the staff and struck’; prepositional בַּמַּטֶּה marks the instrument) implicit—referring to Aaron per v. 19 (clarified in ODV while kept syntactically open as ‘he’ in OAV/OLV; Swete LXX similarly keeps implicit singular subject ἐπάρας … ἐπάταξεν and active μετέβαλεν ‘changed’ for MT Niphal וַיֵּהָפְכוּ ‘were turned’). Final extant ch. 7 verse of 4QGen-Exodᵃ (4Q1, extant 7:15–20); 4Q1 and 4Q22 are both lacunose across 7:21–28."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-07-P3",
+      "is_poetry": false,
+      "analytical": "And the fish that [were] in the Nile died, and the Nile stank, and [the] Egyptians could not drink water from the Nile; and the blood was in all [the] land of Egypt.",
+      "literary": "The fish in the Nile died, and the Nile stank, so that the Egyptians could not drink water from the Nile; and there was blood throughout the whole land of Egypt.",
+      "dynamic": "The fish in the Nile died, and the river reeked so badly that the Egyptians could not drink its water. Blood was everywhere throughout the land of Egypt.",
+      "exegetical_note": "Exact point-for-point fulfillment of the threat in v. 18 (using Qatal מֵתָה ‘died,’ wayyiqtol וַיִּבְאַשׁ ‘stank,’ and Qatal לֹא־יָכְלוּ ‘could not’ in place of וְנִלְאוּ ‘will grow weary’ in v. 18) combined with the nationwide extent of v. 19 (וַיְהִי הַדָּם בְּכָל־אֶרֶץ מִצְרָיִם; Swete LXX matches closely). Locked glossary אֶרֶץ (H776, ‘land’). The Nile’s fish—a staple protein of Egypt’s economy—perish, exposing the helplessness of Egypt’s river deities (Hapi and Khnum)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-07-P3",
+      "is_poetry": false,
+      "analytical": "And [the] magicians [lector-priests] of Egypt did so by their secret-arts; and [the] heart of Pharaoh grew-firm [hard], and he did not listen to them, just as YHWH had spoken.",
+      "literary": "But the magicians of Egypt did the same by their secret arts; so Pharaoh’s heart remained hard, and he would not listen to them, just as Yahweh had spoken.",
+      "dynamic": "Yet the Egyptian magicians replicated the feat with their secret arts. So Pharaoh’s heart stayed unyielding, and he refused to listen to Moses and Aaron, just as Yahweh had foretold.",
+      "exegetical_note": "13th of 16× H3068 tokens in ch. 7 (יְהוָה). Override automated gloss ‘forasmuch as’ on כֵּן (H3651, ‘so’). Notice orthographic shift from בְּלַהֲטֵיהֶם (H3858, v. 11) to בְּלָטֵיהֶם (לָט H3909, ‘by their secret arts / mysteries,’ recurring in 8:3, 14). Ironically, Pharaoh’s magicians can only intensify the blood plague, never reverse it. HARDNESS-OF-HEART MATRIX (#5 of 20 clauses in Exod 4–14; ROOT 1 of 3): Qal intransitive וַיֶּחֱזַק (חָזַק H2388, ‘grew firm/hard,’ identical to v. 13, with Pharaoh’s heart as subject; Swete LXX shifts from κατίσχυσεν in v. 13 to ἐσκλήρυνεν). Locked glossary עָשָׂה (H6213) and שָׁמַע (H8085)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EXO-07-P3",
+      "is_poetry": false,
+      "analytical": "And Pharaoh turned and went into his house, and he did not set his heart even to this.",
+      "literary": "Pharaoh turned and went into his house, and he did not take even this to heart.",
+      "dynamic": "Pharaoh simply turned around and returned to his palace, refusing to give even this disaster a second thought.",
+      "exegetical_note": "Override OSHB homograph gloss ‘between’ on בֵּיתוֹ (בַּיִת H1004a, ‘his house / palace’). Vivid Hebrew idiom וְלֹא־שָׁת לִבּוֹ גַּם־לָזֹאת (‘and he did not set his heart even to this,’ שִׁית H7896 + לֵב H3820; Swete LXX οὐκ ἐπέστησεν τὸν νοῦν αὐτοῦ οὐδὲ ἐπὶ τούτῳ ‘did not apply his mind even to this’) portrays cold royal indifference to his subjects’ distress in v. 24."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EXO-07-P3",
+      "is_poetry": false,
+      "analytical": "And all [the] Egyptians dug round about the Nile [for] water to drink, because they could not drink from [the] waters of the Nile.",
+      "literary": "And all the Egyptians dug along the banks of the Nile for water to drink, for they could not drink of the water of the Nile.",
+      "dynamic": "Meanwhile, Egyptians everywhere dug along the banks of the Nile searching for drinking water, because they could not drink the water from the river.",
+      "exegetical_note": "Graphic contrast with Pharaoh’s royal withdrawal in v. 23: כָל־מִצְרַיִם (‘all the Egyptians’) desperately dig seepage wells around the riverbanks (סְבִיבֹת הַיְאֹר, חָפַר H2658) seeking naturally filtered groundwater. Note Swete LXX expands לִשְׁתּוֹת with ἀπὸ τοῦ ποταμοῦ and renders causal כִּי (‘because’) as paratactic καί (‘and’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EXO-07-P3",
+      "is_poetry": false,
+      "analytical": "And seven days were fulfilled [sg.] after YHWH’s striking the Nile.",
+      "literary": "Seven full days passed after Yahweh had struck the Nile.",
+      "dynamic": "Seven full days went by after Yahweh struck the Nile.",
+      "exegetical_note": "14th of 16× H3068 tokens in ch. 7 (יְהוָה). Singular Niphal wayyiqtol וַיִּמָּלֵא (מָלֵא H4390, ‘was filled/fulfilled,’ used collectively before the numeral phrase שִׁבְעַת יָמִים ‘seven days’; Swete LXX plural ἀνεπληρώθησαν ἑπτὰ ἡμέραι) marks the duration of the First Plague or the interval before the Second. Crucially, the Hiphil infinitive construct הַכּוֹת־יְהוָה אֶת־הַיְאֹר (‘Yahweh’s striking the Nile’) attributes Aaron’s physical blow (v. 20) directly to Yahweh himself. Swete LXX closes chapter 7 here, numbering MT 7:26–29 as LXX 8:1–4."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EXO-07-P4",
+      "is_poetry": false,
+      "analytical": "Then YHWH said to Moses, “Go in to Pharaoh and say to him, ‘Thus says YHWH: “Send away my people, that they may serve me.",
+      "literary": "Then Yahweh said to Moses, “Go in to Pharaoh and say to him, ‘Thus says Yahweh: “Let my people go, that they may serve me.",
+      "dynamic": "Then Yahweh said to Moses, “Go back to Pharaoh and tell him, ‘This is what Yahweh says: “Let my people go so that they may worship me.",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 4 (vv. 26–29), the warning of the Second Plague (Frogs). CRITICAL VERSIFICATION ALERT: MT (WLC) includes this warning at the end of chapter 7 (7:26–29), whereas Swete LXX and standard English chapter divisions place these exact four verses at the start of chapter 8 (LXX 8:1–4), causing a chapter-wide -4 offset across Exodus 8 (MT 8:1–28 = Swete LXX 8:5–32). Swete LXX 8:1 matches MT 7:26 closely (Εἶπεν δὲ Κύριος πρὸς Μωυσῆν Εἴσελθε πρὸς Φαραὼ καὶ ἐρεῖς πρὸς αὐτόν Τάδε λέγει Κύριος Ἐξαπόστειλον τὸν λαόν μου ἵνα μοι λατρεύσωσιν). TWO H3068 TOKENS (15th and 16th of 16× in ch. 7: יְהוָה bis). Override homograph gloss ‘kinsman’ on עַמִּי (H5971a, ‘my people’). Locked glossary עָבַד (H5647, ‘serve/worship’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EXO-07-P4",
+      "is_poetry": false,
+      "analytical": "And if you [are] refusing to send [them] away, behold, I [am] plaguing [striking] all your territory with the frogs.",
+      "literary": "If you refuse to let them go, I am about to strike all your territory with frogs.",
+      "dynamic": "If you refuse to release them, I will plague your entire territory with frogs.",
+      "exegetical_note": "MT 7:27 = Swete LXX 8:2 (εἰ δὲ μὴ βούλει σὺ ἐξαποστεῖλαι, ἰδοὺ ἐγὼ τύπτω πάντα τὰ ὅριά σου τοῖς βατράχοις). Participial conditional וְאִם־מָאֵן אַתָּה (‘and if refusing [are] you,’ H3986) pairs with imminent Qal active participle נֹגֵף (נָגַף H5062, ‘striking/plaguing’—the root behind מַגֵּפָה ‘plague,’ 9:14). Collective noun גְּבוּלְךָ (‘your border/territory,’ H1366) marks nationwide scope, while צְפַרְדְּעִים (‘frogs,’ H6854) directly mocks the Egyptian frog-headed fertility goddess Heqet, who assisted in childbirth and the annual Nile renewal."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EXO-07-P4",
+      "is_poetry": false,
+      "analytical": "And the Nile shall swarm [with] frogs, and they shall come up and enter into your house and into [the] chamber of your bed and upon your couch, and into [the] house of your servants and among your people, and into your ovens and into your kneading-troughs.",
+      "literary": "The Nile shall swarm with frogs; they shall come up and enter your house, your bedchamber, and your bed, and the houses of your officials and among your people, and into your ovens and your kneading bowls.",
+      "dynamic": "The Nile will teem with frogs. They will come pouring into your palace, into your bedroom, and onto your very bed, into the homes of your officials and all your people, and even into your ovens and kneading bowls.",
+      "exegetical_note": "MT 7:28 = Swete LXX 8:3 (which reverses the final pair to φυράμασιν … κλιβάνοις ‘kneading-doughs … ovens’ and renders וְשָׁרַץ vividly as ἐξερεύξεται ‘will belch forth’). Override OSHB homograph glosses ‘between’ on both בֵּית tokens (H1004a, ‘house’), ‘forasmuch as’ on עַל (H5921, ‘upon’), and ‘kinsman’ on עַמֶּךָ (H5971a, ‘your people’). Locked glossary עֶבֶד (H5650, ‘servants/officials’). CREATION-REVERSAL ECHO: Verb וְשָׁרַץ (שָׁרַץ H8317, ‘swarm/teem’) deliberately recalls Gen 1:20–21 (waters swarming with living creatures) and Exod 1:7 (Israel swarming in Egypt), turning Egypt’s Nile into chaotic un-creation! Domestic nouns תַּנּוּרֶיךָ (‘your clay baking ovens,’ H8574) and מִשְׁאֲרוֹתֶיךָ (‘your kneading-troughs/bowls,’ H4863, recurring at the Passover departure in 12:34) show total invasion from royal bedchamber to daily bread."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EXO-07-P4",
+      "is_poetry": false,
+      "analytical": "And upon you and upon your people and upon all your servants the frogs shall come up.”’”",
+      "literary": "The frogs shall come up even upon you, upon your people, and upon all your officials.”’”",
+      "dynamic": "The frogs will climb right up onto you, onto your people, and onto every one of your officials.”’”",
+      "exegetical_note": "MT 7:29 = Swete LXX 8:4 (which reorders the triad to ‘upon you, your servants, and your people,’ matching v. 28). Override homograph gloss ‘kinsman’ on עַמְּךָ (H5971a, ‘your people’); locked glossary עֶבֶד (H5650, ‘servants/officials’). Archaic full spelling וּבְכָה (‘and upon you,’ with mater lectionis -h for standard וּבְךָ). PRE-SAMARITAN TEXTUAL NOTE: Verified Qumran Paleo-Hebrew scroll 4QpaleoExodᵐ (4Q22, DJD IX, resuming at 7:29) and SP both insert a full execution speech after 7:29 reporting Moses and Aaron delivering vv. 26–29 word-for-word to Pharaoh; MT and Swete LXX omit this harmonistic repetition and proceed directly to Yahweh’s command in 8:1 (LXX 8:5)."
+    }
+  ]
+}

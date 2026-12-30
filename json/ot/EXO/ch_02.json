@@ -1,0 +1,254 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 2,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-02-P1",
+      "title": "The Birth and Rescue of Moses",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "EXO-02-P2",
+      "title": "Moses Flees to Midian",
+      "start_verse": 11,
+      "end_verse": 22
+    },
+    {
+      "id": "EXO-02-P3",
+      "title": "God Hears Israel’s Groaning and Remembers His Covenant",
+      "start_verse": 23,
+      "end_verse": 25
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-02-P1",
+      "is_poetry": false,
+      "analytical": "Now a man from [the] house of Levi went and took [in marriage] a daughter of Levi.",
+      "literary": "Now a man from the house of Levi went and married a daughter of Levi.",
+      "dynamic": "Now a man from the tribe of Levi married a Levite woman.",
+      "exegetical_note": "WLC opens a paragraph break launching the birth narrative of Moses. DIVINE-NAME AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) remains absent throughout ch. 2 (0×, entering at 3:2), while H430 (אֱלֹהִים, ‘God’) appears 5× in the closing climax (vv. 23, 24 bis, 25 bis). VERIFIED QUMRAN DSS BOUNDS FOR EXODUS 2: 4QGen-Exodᵃ (4Q1) is strictly extant at 2:1–5; 4QExodᵇ (4Q13) at 2:2–9, 11–18; 4QpaleoGen-Exodˡ (4Q11) at 2:10, 22–25; ZERO biblical Qumran scrolls survive at 2:19–21 (4Q14 and 4Q22 are lacunose throughout ch. 2). Override OSHB H1004 (‘house of,’ not ‘between’). Both parents remain unnamed here (later identified as Amram and Jochebed in 6:20); בַּת־לֵוִי (‘a daughter of Levi,’ Swete LXX τῶν θυγατέρων Λευεί ‘one of the daughters of Levi’) denotes a woman of Levitical descent, and לָקַח (‘took’) is the standard Hebrew marriage idiom."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-02-P1",
+      "is_poetry": false,
+      "analytical": "And the woman conceived and bore a son; and she saw him, that he [was] good [fine], and she hid him three months.",
+      "literary": "The woman conceived and bore a son; and when she saw that he was a fine child, she hid him for three months.",
+      "dynamic": "She became pregnant and gave birth to a son. Seeing that he was a fine, healthy baby, she hid him for three months.",
+      "exegetical_note": "Clause וַתֵּרֶא אֹתוֹ כִּי־טוֹב הוּא (‘and she saw him, that he was good’) directly echoes God’s creation appraisal in Gen 1:4 (וַיַּרְא אֱלֹהִים אֶת־הָאוֹר כִּי־טוֹב), framing Moses’s birth as a new-creation event; Hebrew טוֹב (H2896) encompasses vitality, wholeness, and beauty. Swete LXX translates טוֹב as ἀστεῖον (‘handsome/beautiful,’ directly echoed in Acts 7:20 and Heb 11:23) and pluralizes both verbs (ἰδόντες ... ἐσκέπασαν ‘seeing ... they hid,’ attributing the act to both parents—the exact tradition echoed in Heb 11:23). Noun יֶרַח (H3391, ‘lunar month’) is the archaic poetic synonym of חֹדֶשׁ. Both 4QGen-Exodᵃ (4Q1) and 4QExodᵇ (4Q13) are extant at vv. 2–5."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-02-P1",
+      "is_poetry": false,
+      "analytical": "When she was no longer able to hide him, she took for him an ark [basket] of papyrus and coated it with bitumen and with pitch; and she placed the child in it, and placed [it] among the reeds at [the] lip [bank] of the Nile.",
+      "literary": "When she could hide him no longer, she took for him an ark of papyrus and daubed it with bitumen and pitch. She placed the child in it and set it among the reeds along the bank of the Nile.",
+      "dynamic": "When she could no longer hide him, she got a papyrus basket for him and waterproofed it with tar and pitch. Then she placed the child inside and set the basket among the reeds along the bank of the Nile.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: וַתַּחְמְרָה (H2560c, denominative from חֵמָר ‘bitumen,’ meaning ‘daubed/coated with bitumen’) prints homograph gloss H2560a (‘ferment; boil; foam up’); override H5921 (‘at/along’). Four authentic Egyptian loanwords cluster in this verse: תֵּבָה (H8392, Eg. ḏbꜣt ‘chest/box/coffin’), גֹּמֶא (H1573, Eg. qmꜣ ‘papyrus’), סוּף (H5488, Eg. ṯwf ‘reeds’—the exact word in יַם־סוּף ‘Sea of Reeds,’ 10:19; 13:18; 15:4), and יְאֹר (H2975, Eg. ʾitrw ‘river/Nile’). Crucially, תֵּבָה occurs nowhere else in the entire Old Testament outside Noah’s ark (Gen 6–9, 26×) and baby Moses’s vessel (Exod 2:3, 5): waterproofed with bitumen and pitch (בַחֵמָר וּבַזָּפֶת, echoing Gen 6:14 and Gen 11:3), the papyrus ark links Israel’s deliverer typologically to Noah’s deliverance through deadly waters. Swete LXX retains plural ‘they could not hide him’ (οὐκ ἠδύναντο), supplies ἡ μήτηρ αὐτοῦ (‘his mother’), and renders תֵּבָה with the Egyptian Greek loanword θῖβιν (breaking the lexical echo with Gen 6:14 κιβωτός). Both 4Q1 and 4Q13 are extant here."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-02-P1",
+      "is_poetry": false,
+      "analytical": "And his sister stationed herself at a distance, to know what would be done to him.",
+      "literary": "His sister kept watch from a distance to learn what would be done to him.",
+      "dynamic": "Meanwhile, his sister stood at a distance, watching to see what would happen to him.",
+      "exegetical_note": "Moses’s sister (anonymous here, later identified as Miriam in 15:20; Num 26:59) posts herself on watch (וַתֵּתַצַּב, Hithpael of יָצַב, H3320, ‘stationed herself,’ Swete LXX κατεσκόπευεν ‘kept watch’). Note the rare infinitive construct form לְדֵעָה (with feminine -â ending on יָדַע rather than standard לָדַעַת, ‘to know’). Both 4Q1 and 4Q13 are extant here."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-02-P1",
+      "is_poetry": false,
+      "analytical": "And [the] daughter of Pharaoh came down to bathe at the Nile, while her young-women [attendants] were walking along [the] side [lit. hand] of the Nile; and she saw the ark in [the] midst of the reeds, and she sent her maidservant and took it.",
+      "literary": "Now Pharaoh’s daughter came down to bathe at the Nile, while her attendants walked along the riverbank. She saw the ark among the reeds, sent her maidservant, and had it brought to her.",
+      "dynamic": "Soon Pharaoh’s daughter came down to bathe in the Nile, while her attendants walked along the riverbank. Spotting the basket among the reeds, she sent her servant girl to fetch it.",
+      "exegetical_note": "Override OSHB H5921 (עַל bis, ‘at/along’). Vav-disjunctive participial clause (וְנַעֲרֹתֶיהָ הֹלְכֹת) sets simultaneous background beside the riverbank (עַל־יַד הַיְאֹר, lit. ‘by the hand/side of the Nile’). Second and final OT occurrence of תֵּבָה (‘ark,’ H8392, Swete LXX θῖβιν) outside Noah’s flood story (Gen 6–9). MT vocalizes אֲמָתָהּ (H519, ‘her maidservant,’ Swete LXX τὴν ἅβραν), distinct from homographic אַמָּה (‘forearm/cubit,’ H520, which inspired classical rabbinic wordplay). וַתִּקָּחֶהָ (‘and she took it’) presents either the maidservant fetching it or the princess acting through her servant. Both 4Q1 (its final extant verse in ch. 2) and 4Q13 are extant here."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-02-P1",
+      "is_poetry": false,
+      "analytical": "And she opened [it] and saw him—the child—and behold, a baby-boy [lad] was weeping! And she had compassion on him and said, “This [is] one of [the] children of the Hebrews.”",
+      "literary": "When she opened it, she saw the child—a baby boy weeping! She took pity on him and said, “This is one of the Hebrew children.”",
+      "dynamic": "When she opened it, she saw the baby boy crying. Her heart went out to him, and she said, “This must be one of the Hebrew children.”",
+      "exegetical_note": "Override OSHB H5921 (‘on him’). Proleptic suffix construction וַתִּרְאֵהוּ אֶת־הַיֶּלֶד (lit. ‘she saw him, the child’) heightens sudden discovery, while וְהִנֵּה shifts perspective into the princess’s own eyes as she hears the infant (נַעַר, H5288, here used of a newborn boy) crying. Verb חָמַל (H2550, ‘had compassion on / spared,’ Swete LXX ἐφείσατο) seals the dramatic irony that Pharaoh’s own daughter defies his murderous decree out of pity (Swete LXX simplifies the proleptic clause to ὁρᾷ παιδίον κλαῖον ἐν τῇ θίβει and names ἡ θυγάτηρ Φαραώ explicitly). 4QExodᵇ (4Q13) is extant at vv. 6–9 (4Q1 and 4Q11 are lacunose here)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-02-P1",
+      "is_poetry": false,
+      "analytical": "Then his sister said to [the] daughter of Pharaoh, “Shall I go and call for you a nursing woman from the Hebrew women, that she may nurse the child for you?”",
+      "literary": "Then his sister said to Pharaoh’s daughter, “Shall I go and call for you a nurse from the Hebrew women to nurse the child for you?”",
+      "dynamic": "Then the baby’s sister asked Pharaoh’s daughter, “Should I go and find one of the Hebrew women to nurse the baby for you?”",
+      "exegetical_note": "Both occurrences of לָךְ (‘for you’) are genuine 2fs suffixes addressing Pharaoh’s daughter (contrasting with the pausal 2ms forms mis-tagged Sp2fs later in Exodus). אִשָּׁה מֵינֶקֶת (Hiphil fem. sg. participle of יָנַק, H3243, ‘a nursing woman / wet nurse,’ Swete LXX γυναῖκα τροφεύουσαν) sets in motion the masterful irony by which Moses’s own mother is hired to raise him. 4QExodᵇ (4Q13) is extant here."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-02-P1",
+      "is_poetry": false,
+      "analytical": "And [the] daughter of Pharaoh said to her, “Go.” So the young-woman went and called [the] mother of the child.",
+      "literary": "Pharaoh’s daughter said to her, “Go.” So the girl went and called the child’s mother.",
+      "dynamic": "“Yes, go,” Pharaoh’s daughter replied. So the girl went and called the baby’s own mother.",
+      "exegetical_note": "Noun הָעַלְמָה (H5959, ‘the young woman / unmarried girl,’ Swete LXX ἡ νεᾶνις; cf. Gen 24:43; Isa 7:14) portrays Moses’s sister as a resourceful adolescent or young woman old enough to keep watch and negotiate with Egyptian royalty. 4QExodᵇ (4Q13) is extant here."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-02-P1",
+      "is_poetry": false,
+      "analytical": "And [the] daughter of Pharaoh said to her, “Take this child away and nurse him for me, and I myself will give your wages.” So the woman took the child and nursed him.",
+      "literary": "Pharaoh’s daughter said to her, “Take this child away and nurse him for me, and I will pay your wages.” So the woman took the child and nursed him.",
+      "dynamic": "Pharaoh’s daughter told her, “Take this baby and nurse him for me, and I will pay you for your work.” So the woman took the child and nursed him.",
+      "exegetical_note": "Rare Hiphil imperative הֵילִיכִי (‘take away,’ from הָלַךְ/יָלַךְ with medial yod instead of standard הוֹלִיכִי) pairs alliteratively with וְהֵינִקִהוּ (‘and nurse him’; Swete LXX paraphrases Διατήρησόν μοι ‘keep safely for me’). שְׂכָרֵךְ (‘your wages,’ H7939) carries a genuine 2fs suffix, while emphatic וַאֲנִי (‘and I myself’) underscores the poetic justice of Egypt’s royal purse funding a Hebrew mother to raise her outlawed son. וַתְּנִיקֵהוּ (tagged H5134 נוּק in OSHB) is a defective orthographic variant of Hiphil יָנַק (‘she nursed him’). 4QExodᵇ (4Q13) is extant here (lacunose at v. 10)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-02-P1",
+      "is_poetry": false,
+      "analytical": "And the child grew [older], and she brought him to [the] daughter of Pharaoh, and he became a son to her. And she called his name Moses, and said, “Because out of the water I drew him.”",
+      "literary": "When the child grew older, she brought him to Pharaoh’s daughter, and he became her son. She named him Moses, for she said, “I drew him out of the water.”",
+      "dynamic": "When the boy was old enough, she brought him to Pharaoh’s daughter, who adopted him as her own son. She named him Moses, explaining, “Because I drew him out of the water.”",
+      "exegetical_note": "BILINGUAL ETYMOLOGY OF MOSES: מֹשֶׁה (H4872, Moses, Swete LXX Μωυσῆς) reflects an authentic Egyptian personal name, ms(w)/mōse (‘is born / child,’ a common short form of royal theophoric names such as Ramesses and Thutmose), which the Hebrew narrator links via wordplay to the rare Hebrew verb מָשָׁה (H4871, ‘draw out,’ occurring elsewhere only in 2 Sam 22:17 // Ps 18:17): כִּי מִן־הַמַּיִם מְשִׁיתִהוּ (‘Because out of the water I drew him,’ LXX Ἐκ τοῦ ὕδατος αὐτὸν ἀνειλόμην). Subtly, the vocalization מֹשֶׁה takes the form of a Hebrew Qal active participle (‘the one who draws out’) rather than a passive participle (‘drawn out’), prophetically anticipating Moses drawing Israel out of the waters of the Sea. וַיְהִי־לָהּ לְבֵן (‘he became a son to her’) reflects formal ancient Near Eastern adoption after weaning (typically age two to three). 4QpaleoGen-Exodˡ (4Q11) is extant at v. 10 (4Q1 and 4Q13 are lacunose here)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-02-P2",
+      "is_poetry": false,
+      "analytical": "And it came to pass in those days, when Moses had grown up, that he went out to his brothers and looked upon their burdens; and he saw an Egyptian man striking a Hebrew man, one of his brothers.",
+      "literary": "One day, after Moses had grown up, he went out to his kinsmen and looked upon their heavy burdens; and he saw an Egyptian beating a Hebrew, one of his own kinsmen.",
+      "dynamic": "Years later, after Moses had grown up, he went out to see his own people and witnessed their forced labor. There he saw an Egyptian beating a Hebrew, one of his fellow Israelites.",
+      "exegetical_note": "וַיִּגְדַּל מֹשֶׁה repeats the verb of v. 10 to mark full adulthood. Idiomatic רָאָה בְּ (‘looked upon with sympathetic involvement’) fixes Moses’s eyes on סְבָלֹתָם (‘their heavy burdens,’ H5450, echoing 1:11), while the twofold repetition of אֶחָיו (‘his brothers/kinsmen’) highlights his chosen solidarity with the enslaved Hebrews over royal privilege. Hiphil participle מַכֶּה (H5221, ‘striking/beating’) opens a rapid sequence of נָכָה verbs across vv. 11–13. Swete LXX expands בַּיָּמִים הָהֵם to ἐν ταῖς ἡμέραις ταῖς πολλαῖς ἐκείναις (‘in those many days,’ harmonizing with v. 23) and glosses אֶחָיו twice with τοὺς υἱοὺς Ἰσραήλ (‘the sons of Israel’). 4QExodᵇ (4Q13) resumes at vv. 11–18 (4Q1 and 4Q11 are lacunose here)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-02-P2",
+      "is_poetry": false,
+      "analytical": "And he turned this way and that, and saw that there [was] no man, so he struck down the Egyptian and hid him in the sand.",
+      "literary": "He looked this way and that, and seeing no one, he struck down the Egyptian and hid him in the sand.",
+      "dynamic": "Glancing around to make sure no one was watching, Moses killed the Egyptian and buried his body in the sand.",
+      "exegetical_note": "Tight lexical artistry links אִישׁ (‘man’) from v. 11 (אִישׁ מִצְרִי, אִישׁ־עִבְרִי) into אֵין אִישׁ (‘there was no one’), while Hiphil וַיַּךְ (H5221, ‘struck down [fatally],’ Swete LXX πατάξας) answers the Egyptian’s beating (מַכֶּה, v. 11) with lethal force (explicitly called הָרַג ‘killed’ in v. 14). וַיִּטְמְנֵהוּ (H2934, ‘hid/concealed [by burying]’). 4QExodᵇ (4Q13) is extant here."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-02-P2",
+      "is_poetry": false,
+      "analytical": "And he went out on the second day, and behold, two Hebrew men [were] fighting [struggling together]! And he said to the one-in-the-wrong [wicked one], “Why are you striking your companion?”",
+      "literary": "When he went out the next day, two Hebrew men were fighting with each other. He said to the one in the wrong, “Why are you striking your companion?”",
+      "dynamic": "The next day he went out again and saw two Hebrew men fighting. He confronted the aggressor, “Why are you hitting your fellow Hebrew?”",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: נִצִּים (H5327a, Niphal participle of נָצָה ‘fighting/struggling together,’ Swete LXX διαπληκτιζομένους) prints homograph gloss H5327b (‘fall in ruins; ruined heaps’). Adjective רָשָׁע (H7563) carries its forensic legal sense here—‘the one in the wrong / the aggressor’ (Swete LXX τῷ ἀδικοῦντι, echoed in Acts 7:27)—while תַכֶּה (‘are you striking,’ H5221) reprises the striking verb of vv. 11–12. 4QExodᵇ (4Q13) is extant here."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-02-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “Who appointed you [to be] a man—a prince [ruler] and a judge—over us? Do you mean [lit. say] to kill me as you killed the Egyptian?” Then Moses was afraid and said, “Surely the matter has become known.”",
+      "literary": "The man replied, “Who appointed you ruler and judge over us? Do you intend to kill me just as you killed the Egyptian?” Then Moses was afraid and thought, “Surely the matter is known.”",
+      "dynamic": "The man retorted, “Who put you in charge as a ruler and judge over us? Are you planning to kill me the way you killed that Egyptian?” Terrified, Moses thought to himself, “What I did is certainly known!”",
+      "exegetical_note": "Override OSHB H5921 (‘over us’). The aggressor’s challenge מִי שָׂמְךָ לְאִישׁ שַׂר וְשֹׁפֵט עָלֵינוּ (‘Who appointed you a ruler and judge over us?’) is cited directly in Acts 7:27, 35 via Swete LXX Τίς σε κατέστησεν ἄρχοντα καὶ δικαστὴν ἐφ᾽ ἡμῶν;, ironically prefiguring the exact authority God will later confer on Moses (Exod 18:13–26). Idiom אָמַר + לְ + infinitive (הַלְהָרְגֵנִי אַתָּה אֹמֵר) denotes intent (‘do you mean/plan to kill me?’; Swete LXX θέλεις, also adding ἐχθὲς ‘yesterday’). וַיֹּאמַר (‘said’) marks Moses’s unspoken realization, intensified by אָכֵן (H403, ‘Surely!’; Swete LXX turns the exclamation into a startled question). 4QExodᵇ (4Q13) is extant here."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-02-P2",
+      "is_poetry": false,
+      "analytical": "When Pharaoh heard this matter, he sought to kill Moses. But Moses fled from [the] face [presence] of Pharaoh and settled [dwelt] in [the] land of Midian; and he sat down by the well.",
+      "literary": "When Pharaoh heard of this matter, he sought to kill Moses. But Moses fled from Pharaoh and settled in the land of Midian, and he sat down beside the well.",
+      "dynamic": "When Pharaoh heard what had happened, he tried to have Moses killed. But Moses fled from Pharaoh to the land of Midian, where he sat down beside a well.",
+      "exegetical_note": "Override OSHB H5921 (‘by/beside’). Hebrew crafts a crisp wordplay on the identical form וַיֵּשֶׁב (H3427, Qal of יָשַׁב): first ‘settled/dwelt’ in Midian (the region of Sinai and northwestern Arabia, linked to Abraham’s son by Keturah, Gen 25:2), then ‘sat down’ beside the well (עַל־הַבְּאֵר, definite article pointing to the local oasis well; Swete LXX separates the senses as ᾤκησεν ‘dwelt’ and ἐκάθισεν ‘sat down’). Arriving at a well immediately invokes the Pentateuch’s betrothal type-scene (cf. Gen 24:11–20; 29:1–12). 4QExodᵇ (4Q13) is extant here."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-02-P2",
+      "is_poetry": false,
+      "analytical": "Now [the] priest of Midian had seven daughters; and they came and drew [water] and filled the watering-troughs to water [the] flock of their father.",
+      "literary": "Now the priest of Midian had seven daughters, and they came and drew water and filled the troughs to water their father’s flock.",
+      "dynamic": "Now the priest of Midian had seven daughters, who came to draw water and fill the troughs for their father’s flock.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: הָרְהָטִים (H7298a, ‘the watering troughs,’ cf. Gen 30:38, 41) prints homograph gloss H7298b (‘lock; flowing’ [of hair], Song 7:6). כֹּהֵן (H3548, ‘priest’) introduces the Midianite priest whose household shelters Moses in exile. Swete LXX harmonizes proactively with 3:1 by adding ποιμαίνουσαι τὰ πρόβατα (‘tending the sheep’) and inserting the name Ἰοθόρ (‘Jethro’) twice in v. 16—even though v. 18 names him Ῥαγουήλ (‘Reuel’). 4QExodᵇ (4Q13) is extant here."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-02-P2",
+      "is_poetry": false,
+      "analytical": "Then the shepherds came and drove them away; but Moses rose up and delivered [saved] them, and watered their flock.",
+      "literary": "The shepherds came and drove them away, but Moses stepped forward, rescued them, and watered their flock.",
+      "dynamic": "But some shepherds came along and drove the young women away. Moses stepped in, defended them, and watered their flock.",
+      "exegetical_note": "Override OSHB gloss traps on הָרֹעִים (H7462, ‘the shepherds,’ not ‘binding-house of the shepherds’) and וַיָּקָם (H6965, ‘rose up,’ not ‘Leb Qamay’). Hiphil וַיּוֹשִׁעָן (H3467, ‘saved/delivered/rescued them’) marks the first appearance in Exodus of the salvation root יָשַׁע, foreshadowing Yahweh’s rescue of Israel at the Sea (14:13, 30; 15:2). Notice the masculine plural suffixes on וַיְגָרְשׁוּם (‘drove them away’) and צֹאנָם (‘their flock’) referring to the seven daughters—standard Hebrew gender neutralization (as in 1:21) flanking the feminine suffix of וַיּוֹשִׁעָן. Swete LXX inserts καὶ ἤντλησεν αὐταῖς (‘and drew water for them’) to harmonize with v. 19. 4QExodᵇ (4Q13) is extant here."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-02-P2",
+      "is_poetry": false,
+      "analytical": "When they came to Reuel their father, he said, “Why have you hastened to come [home] today?”",
+      "literary": "When they returned to their father Reuel, he asked, “How is it that you have come home so soon today?”",
+      "dynamic": "When the daughters returned to their father Reuel, he asked, “How did you get back so early today?”",
+      "exegetical_note": "First naming of the Midianite priest as רְעוּאֵל (Reuel, H7467, ‘Friend of God’ or ‘God is shepherd’; Swete LXX Ῥαγουήλ, echoed in Num 10:29), whereas 3:1, 4:18b, and ch. 18 call Moses’s father-in-law יִתְרוֹ (Jethro; shortened to יֶתֶר Jether in 4:18a)—a well-known Pentateuchal variation plausibly reflecting either a clan-patriarch/grandfather designation (Hebrew אָב covers both father and grandfather, cf. Hobab son of Reuel in Num 10:29) or a personal name alongside an honorific title (יִתְרוֹ ‘His Excellency’). Idiomatic Piel מִהַרְתֶּן בֹּא (‘hastened to come’) means ‘returned so early.’ 4QExodᵇ (4Q13) is extant here (its final extant verse in ch. 2)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-02-P2",
+      "is_poetry": false,
+      "analytical": "And they said, “An Egyptian man delivered us from [the] hand of the shepherds; and moreover, drawing he drew [water] for us and watered the flock.”",
+      "literary": "They answered, “An Egyptian rescued us from the hand of the shepherds; he even drew water for us and watered the flock.”",
+      "dynamic": "They replied, “An Egyptian rescued us from the shepherds! He even drew the water for us and watered the flock.”",
+      "exegetical_note": "Override OSHB glosses on הָרֹעִים (H7462, ‘the shepherds’) and הִצִּילָנוּ (H5337, Hiphil of נָצַל ‘delivered/rescued us,’ contrasting with Piel ‘plunder’ at 3:22; 12:36—another signature Exodus deliverance verb appearing first in Moses’s Midian intervention). Rich identity irony: raised in Pharaoh’s palace, Moses’s dress and bearing cause the women to take him for ‘an Egyptian.’ Emphatic infinitive absolute דָּלֹה דָלָה (‘drawing he drew,’ H1802, flattened in Swete LXX καὶ ἤντλησεν) underscores his exceptional generosity in doing the heavy drawing himself. Zero biblical Qumran scrolls survive at 2:19–21."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-02-P2",
+      "is_poetry": false,
+      "analytical": "And he said to his daughters, “And where [is] he? Why [is] this [that] you left the man? Call him, that he may eat bread.”",
+      "literary": "He said to his daughters, “Then where is he? Why have you left the man behind? Invite him in to share bread with us.”",
+      "dynamic": "“Well, where is he?” he asked his daughters. “Why did you leave the man out there? Invite him in to share a meal with us.”",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: עֲזַבְתֶּן (H5800a, Qal of עָזַב ‘left/abandoned,’ Swete LXX καταλελοίπατε) prints homograph gloss H5800b (‘restore; repair’). Enclitic demonstrative זֶּה after לָמָּה intensifies Reuel’s shock over neglected desert hospitality (‘Why on earth did you leave the man?’). וְיֹאכַל לָחֶם (‘that he may eat bread’) is the classic Hebrew idiom for full table fellowship (cf. Gen 31:54; 43:25). Zero biblical Qumran scrolls survive at 2:19–21."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-02-P2",
+      "is_poetry": false,
+      "analytical": "And Moses was willing [content] to dwell with the man; and he gave Zipporah his daughter to Moses.",
+      "literary": "Moses agreed to stay with the man, and he gave his daughter Zipporah to Moses.",
+      "dynamic": "Moses agreed to stay with him, and Reuel gave his daughter Zipporah to Moses in marriage.",
+      "exegetical_note": "Hiphil וַיּוֹאֶל (H2974, יָאַל, ‘agreed / was content,’ Swete LXX κατῳκίσθη ‘was settled’) begins Moses’s extended sojourn in Midian (אֶת here is preposition H854 ‘with,’ not direct object marker H853). צִפֹּרָה (H6855, Zipporah, meaning ‘bird/sparrow’) completes the betrothal-at-the-well type-scene (cf. Gen 24; 29); Swete LXX explicitly appends γυναῖκα (‘as wife’). Zero biblical Qumran scrolls survive at 2:19–21."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-02-P2",
+      "is_poetry": false,
+      "analytical": "And she bore a son, and he called his name Gershom, for he said, “A sojourner [resident-alien] I have been in a foreign land.”",
+      "literary": "She bore a son, and he named him Gershom, for he said, “I have been a sojourner in a foreign land.”",
+      "dynamic": "Zipporah gave birth to a son, and Moses named him Gershom, explaining, “I have become a resident alien in a foreign land.”",
+      "exegetical_note": "Naming wordplay: גֵּרְשֹׁם (H1647, Gershom) plays on גֵּר (H1616, ‘sojourner/resident alien’) plus שָׁם (‘there’—‘a sojourner there,’ while also echoing גָּרַשׁ ‘drive out,’ v. 17), directly recalling God’s word to Abram in Gen 15:13 (גֵּר ... בְּאֶרֶץ לֹא לָהֶם). Qatal הָיִיתִי (‘I have been / have become’) captures Moses’s continuing displacement (rendered present πάροικός εἰμι in Swete LXX, which also adds ἐν γαστρὶ δὲ λαβοῦσα ἡ γυνὴ ‘having conceived, the woman’ and explicitly names Μωυσῆς; note that Swete’s Vaticanus B base agrees with MT in mentioning Gershom alone, without the later harmonistic insertion of Eliezer from 18:4). 4QpaleoGen-Exodˡ (4Q11) resumes at vv. 22–25."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EXO-02-P3",
+      "is_poetry": false,
+      "analytical": "And it came to pass during those many days that [the] king of Egypt died. And [the] sons of Israel groaned because of [from] the bondage [service] and cried out; and their cry-for-help went up to God because of [from] the bondage.",
+      "literary": "During those many days the king of Egypt died. And the people of Israel groaned because of their bondage and cried out for help; their cry for rescue from bondage rose up to God.",
+      "dynamic": "After many years passed, the king of Egypt died. Still the Israelites groaned under their slavery and cried out, and their plea for help from their bondage rose up to God.",
+      "exegetical_note": "WLC opens a decisive paragraph break pivoting the book from long silence to divine intervention. Override OSHB gloss traps on הָרַבִּים (H7227, ‘many,’ not ‘chief’) and הָאֱלֹהִים (H430, ‘God,’ not ‘rulers/judges’). Repeating מִן־הָעֲבֹדָה (‘from/because of the bondage,’ H5656, echoing 1:14) frames three intense agony terms: Niphal וַיֵּאָנְחוּ (H584, ‘groaned/sighed’), וַיִּזְעָקוּ (H2199, ‘cried out’), and שַׁוְעָתָם (H7775, ‘their cry for help,’ ascending וַתַּעַל to God). 4QpaleoGen-Exodˡ (4Q11) is extant at vv. 22–25."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EXO-02-P3",
+      "is_poetry": false,
+      "analytical": "And God heard their groaning, and God remembered his covenant with Abraham, with Isaac, and with Jacob.",
+      "literary": "And God heard their groaning, and God remembered his covenant with Abraham, with Isaac, and with Jacob.",
+      "dynamic": "God heard their groaning, and God remembered his covenant with Abraham, Isaac, and Jacob.",
+      "exegetical_note": "Override OSHB H430 (‘God’ bis). Launches a majestic four-verb divine crescendo across vv. 24–25 in which אֱלֹהִים (‘God’) is explicitly repeated as subject of every single verb: God heard (שָׁמַע), God remembered (זָכַר), God saw (רָאָה), and God knew (יָדַע). נְאָקָה (H5009, ‘groaning,’ cf. 6:5; Ezek 30:24) denotes deep anguish, while biblical ‘remembering’ (זָכַר, H2142, echoing Gen 8:1) signifies active covenant faithfulness moving toward deliverance rather than mere mental recall. Preposition אֶת (H854, ‘with’) repeats three times before the Pentateuch’s first occurrence of the canonical triad ‘with Abraham, with Isaac, and with Jacob’ (covenant בְּרִית, H1285, Swete LXX διαθήκης). 4QpaleoGen-Exodˡ (4Q11) is extant here."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EXO-02-P3",
+      "is_poetry": false,
+      "analytical": "And God saw [the] sons of Israel, and God knew [took notice].",
+      "literary": "God looked upon the people of Israel, and God knew.",
+      "dynamic": "God looked upon the Israelites, and God knew—he took deep notice of them.",
+      "exegetical_note": "Override OSHB H430 (‘God’ bis). Completes the fourfold divine crescendo (vv. 24–25) with a breathtaking, grammatically objectless climax: וַיֵּדַע אֱלֹהִים (Qal, lit. ‘and God knew’). Leaving the verb absolute conveys God’s intimate covenantal awareness, compassion, and resolve to intervene—deliberately reversing the new king who ‘did not know Joseph’ (1:8) and setting the stage for the burning-bush revelation (3:1–15). Swete LXX smooths the stark objectless clause by reading a Niphal verb plus indirect object, καὶ ἐγνώσθη αὐτοῖς (‘and he made himself known to them,’ reflecting וַיִּוָּדַע לָהֶם). 4QpaleoGen-Exodˡ (4Q11) is extant here."
+    }
+  ]
+}

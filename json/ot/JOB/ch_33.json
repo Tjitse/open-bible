@@ -1,0 +1,332 @@
+{
+  "book_code": "JOB",
+  "book_name": "Job",
+  "chapter": 33,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JOB-33-P1",
+      "title": "Elihu Addresses Job Directly as a Fellow Creature of Clay",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "JOB-33-P2",
+      "title": "God Speaks Through Dreams and Nocturnal Visions",
+      "start_verse": 8,
+      "end_verse": 18
+    },
+    {
+      "id": "JOB-33-P3",
+      "title": "Redemptive Suffering, the Mediating Angel, and the Ransom",
+      "start_verse": 19,
+      "end_verse": 28
+    },
+    {
+      "id": "JOB-33-P4",
+      "title": "God’s Saving Purpose and Elihu’s Appeal to Job",
+      "start_verse": 29,
+      "end_verse": 33
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JOB-33-P1",
+      "is_poetry": true,
+      "analytical": "And yet, hear, pray, Job, my words,\nand to all my speeches give-ear!",
+      "literary": "Yet now, Job, please hear my words,\nand give ear to everything I say.",
+      "dynamic": "Now, Job, please listen carefully to my words,\nand pay close attention to everything I have to say.",
+      "exegetical_note": "Masoretic paragraph start (sole paragraph break in ch. 33; closed by a samekh break at the end of v. 33). Chapter 33 overview: 33 poetic verses (0 prose verses) continuing Elihu’s first speech (32:6–33:33), turning directly to Job to present redemptive discipline through dreams (vv. 14–18) and illness plus angelic mediation (vv. 19–28). Contains 0 occurrences of יְהוָה or אֱלֹהִים, 2 occurrences of אֱלוֹהַּ (vv. 12, 26), 4 occurrences of אֵל (vv. 4, 6, 14, 29), 1 occurrence of שַׁדַּי (v. 4), and 3 Ketiv/Qere verses totaling 4 pairs (vv. 19, 21, and a double pair at v. 28). Among Qumran Dead Sea Scrolls, Hebrew fragments 4Q99 (4QJobᵃ, vv. 10–11, 23–30) and 2Q15 (2QJob, vv. 28–30) survive within this chapter, alongside the fragmentary Aramaic Targum 11Q10 (11QtgJob, spanning portions of 17:14–42:11). Notably, Elihu is the only human interlocutor in the entire book who addresses Job personally by name (אִיּוֹב, here, v. 31, and 37:14)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JOB-33-P1",
+      "is_poetry": true,
+      "analytical": "Behold, pray, I have opened my mouth;\nhas spoken my tongue within my palate.",
+      "literary": "Look now, I have opened my mouth;\nmy tongue speaks from my palate.",
+      "dynamic": "I have opened my mouth to speak at last,\nand the words are already on my tongue.",
+      "exegetical_note": "Employs concrete anatomical parallelism—פִּי (‘my mouth,’ H6310) with לְשׁוֹנִי בְחִכִּי (‘my tongue within my palate/roof of the mouth,’ לָשׁוֹן H3956 + חֵךְ H2441; Swete LXX-B condenses line 2 to καὶ ἐλάλησεν ἡ γλῶσσά μου)—to signal deliberate, measured utterance."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JOB-33-P1",
+      "is_poetry": true,
+      "analytical": "[From the] uprightness of my heart [are] my utterances,\nand [the] knowledge of my lips—purely they have spoken.",
+      "literary": "My words carry the uprightness of my heart,\nand my lips utter pure, clear knowledge.",
+      "dynamic": "My words rise from an honest heart,\nand my lips speak what they know with pure sincerity.",
+      "exegetical_note": "Claims transparent candor: יֹשֶׁר־לִבִּי (‘the uprightness of my heart,’ יֹשֶׁר H3476 + לֵב H3820) governs אֲמָרָי (‘my utterances,’ H561), while דַּעַת שְׂפָתַי (‘the knowledge of my lips,’ דַּעַת H1847 + שָׂפָה H8193) speaks adverbially בָּרוּר (‘purely, clearly,’ adjective from בָּרַר H1305). The poetic Aramaizing Piel verb מִלֵּלוּ derives from מָלַל I (‘speak, utter,’ H4448, distinct from homograph מָלַל II ‘rub, scrape’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JOB-33-P1",
+      "is_poetry": true,
+      "analytical": "[The] Spirit of God [El] has made me,\nand [the] breath of [the] Almighty [Shaddai] gives-me-life.",
+      "literary": "It is the Spirit of God who made me;\nthe Almighty’s own breath keeps me alive.",
+      "dynamic": "God’s own Spirit brought me into being,\nand the Almighty’s breath fills me with life.",
+      "exegetical_note": "A celebrated creation confession echoing Gen 1:2, Gen 2:7, and Job 32:8: feminine רוּחַ־אֵל (‘the Spirit/breath of God [El],’ רוּחַ H7307 + אֵל H410) governs Qal 3fs עָשָׂתְנִי (עָשָׂה H6213, ‘made me’), standing in synonymous parallelism with נִשְׁמַת שַׁדַּי (‘the breath of the Almighty [Shaddai],’ נְשָׁמָה H5397 + שַׁדַּי H7706) governing Piel תְּחַיֵּנִי (חָיָה H2421, ‘gives me life, keeps me alive’). Swete LXX-B assimilates line 2 to 32:8 by rendering ‘the breath of the Almighty that teaches me’: πνεῦμα θεῖον τὸ ποιῆσάν με, πνοὴ δὲ Παντοκράτορος ἡ διδάσκουσά με."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JOB-33-P1",
+      "is_poetry": true,
+      "analytical": "If you are-able, answer me;\narrange [your case] before me, take-your-stand!",
+      "literary": "Reply to me, if you are able;\nmarshal your case before me—stand your ground!",
+      "dynamic": "Reply to me if you are able;\nprepare your arguments before me and take your stand.",
+      "exegetical_note": "Three brisk imperatives summon Job to a fair forensic hearing: Hiphil הֲשִׁיבֵנִי (שׁוּב H7725, ‘return an answer to me’), Qal עֶרְכָה (עָרַךְ H6186, ‘arrange, draw up legal arguments,’ echoing 32:14), and Hithpael הִתְיַצָּבָה (יָצַב H3320, ‘station oneself, take one’s stand in court,’ both carrying emphatic paragogic ה)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JOB-33-P1",
+      "is_poetry": true,
+      "analytical": "Behold, I [am] according-to your mouth [wish] toward God [El];\nfrom clay was pinched-off also I.",
+      "literary": "Look, I am just what you wished for before God;\nI too was pinched off from clay.",
+      "dynamic": "Look, before God I am no different from you;\nI too was pinched from a lump of clay.",
+      "exegetical_note": "Answers Job’s earlier longing for an equal mortal interlocutor (9:32–35; 13:20–22). The idiomatic phrase כְפִיךָ לָאֵל (lit. ‘according to your mouth toward God [El, H410]’) spans two complementary nuances: ‘just as you requested before God’ or ‘just like you before God’ (cf. Swete LXX-B ἐκ πηλοῦ διήρτισαι σὺ ὡς καὶ ἐγώ·, ‘from clay you were shaped just as I also’). Line 2’s vivid potter image pairs חֹמֶר I (‘clay,’ H2563, distinct from homograph חֹמֶר II ‘heap, homer-measure’) with Pual קֹרַצְתִּי (קָרַץ H7169, ‘be pinched off’—cognate with Akkadian karāṣu, the standard Mesopotamian verb for pinching off clay to sculpt humanity in the Atrahasis and Gilgamesh epics)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JOB-33-P1",
+      "is_poetry": true,
+      "analytical": "Behold, terror of me will not frighten you,\nand my pressure upon you will not be-heavy.",
+      "literary": "No dread of me will terrify you,\nnor will my pressure weigh heavily upon you.",
+      "dynamic": "No terror from me will overwhelm you,\nand my hand will not press heavily upon you.",
+      "exegetical_note": "Deliberately echoes Job’s two conditions for a fair trial in 9:34 and 13:21 (that God withdraw his terror, אֵמָתוֹ, and lift his heavy hand, כַּפְּךָ): אֵמָתִי (‘my terror,’ אֵימָה H367; Piel בָּעַת H1204, ‘terrify’) stands beside hapax אַכְפִּי (‘my pressure, weight,’ אֶכֶף H405, related to אָכַף ‘press/urge’ in Prov 16:26). Swete LXX-B aligns directly with 13:21 by rendering אַכְפִּי as ἡ χείρ μου (‘my hand’): οὐδὲ ἡ χείρ μου βαρεῖα ἔσται ἐπὶ σοί."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JOB-33-P2",
+      "is_poetry": true,
+      "analytical": "Surely you have spoken in my ears,\nand [the] sound of [your] words I kept-hearing:",
+      "literary": "Surely you spoke right into my ears,\nand the sound of your words I kept hearing:",
+      "dynamic": "Yet I heard you speak with my own ears,\nand the sound of your claims stayed with me:",
+      "exegetical_note": "Introduces Elihu’s verbatim and paraphrased citations of Job’s courtroom protests (vv. 9–11): asseverative אַךְ (‘surely, indeed,’ H389) + Qal אָמַרְתָּ בְאָזְנָי (‘you spoke in my ears,’ H559 + H241) + iterative yiqtol אֶשְׁמָע (‘I kept hearing,’ שָׁמַע H8085) governing קוֹל מִלִּין (‘the sound of words,’ H6963 + H4405)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JOB-33-P2",
+      "is_poetry": true,
+      "analytical": "“Pure [am] I, without transgression;\nclean [am] I, and there-is no iniquity in me.",
+      "literary": "“I am pure, free of transgression;\nI am clean, with no guilt against me.",
+      "dynamic": "“I am pure and have committed no rebellion;\nI am completely clean, with no guilt in me.",
+      "exegetical_note": "Opens Elihu’s direct quotation summarizing Job’s self-defense (vv. 9–11, distilling Job’s protests in 9:21; 10:7; 16:17; 23:10–12). Pairs זַךְ (‘pure, clean,’ H2134) + בְּלִי פָשַׁע (‘without transgression,’ H1097 + H6588) with hapax adjective חַף (‘clean, innocent,’ H2643) + לֹא עָוֺן לִי (‘no iniquity/guilt belongs to me,’ H5771). Notably, while Job had earlier acknowledged youthful faults (7:21; 13:26), Elihu sharpens Job’s innocence claim to its starkest pitch."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JOB-33-P2",
+      "is_poetry": true,
+      "analytical": "Behold, pretexts-of-hostility against me he finds;\nhe reckons me as an enemy to himself.",
+      "literary": "Yet look—he finds pretexts of hostility;\nhe treats me as an enemy.",
+      "dynamic": "Yet God hunts for grievances against me\nand treats me as if I were his enemy.",
+      "exegetical_note": "Echoes Job 13:24 and 19:11 directly. Rare plural noun תְּנוּאוֹת (‘occasions of hostility, pretexts for alienation,’ תְּנוּאָה H8569, occurring elsewhere only at Num 14:34; Swete LXX-B μέμψιν, ‘fault/blame’) pairs with Qal יַחְשְׁבֵנִי (חָשַׁב H2803, ‘reckon, count’) לְאוֹיֵב לוֹ (‘as an enemy to himself,’ אֹיֵב H341). Fragmentary Hebrew Qumran scroll 4Q99 (4QJobᵃ) survives for portions of vv. 10–11."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JOB-33-P2",
+      "is_poetry": true,
+      "analytical": "He puts in the stocks my feet;\nhe watches all my paths.”",
+      "literary": "He fastens my feet in the stocks;\nhe keeps watch over all my paths.”",
+      "dynamic": "He locks my feet into wooden stocks\nand scrutinizes every path I walk.”",
+      "exegetical_note": "Closes Elihu’s quotation of Job (vv. 9–11) by repeating Job 13:27a–b nearly verbatim (substituting third-person יָשֵׂם and יִשְׁמֹר for Job’s second-person address to God): סַד (‘wooden stocks,’ H5465; Swete LXX-B ἐν ξύλῳ, ‘in wood’) and שָׁמַר (‘watch, guard closely,’ H8104) over כָּל־אָרְחֹתָי (‘all my paths,’ אֹרַח H734). Fragmentary 4Q99 (4QJobᵃ) covers portions of vv. 10–11."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JOB-33-P2",
+      "is_poetry": true,
+      "analytical": "Behold, [in] this you are not in-the-right—I will answer you—\nfor greater is God [Eloah] than a mortal.",
+      "literary": "Look, on this point you are not in the right—hear my reply—\nfor God towers higher than any mortal.",
+      "dynamic": "Listen—let me tell you where you are wrong in this:\nGod is far greater than any human being.",
+      "exegetical_note": "Opens Elihu’s formal rebuttal with emphatic הֶן־זֹאת (‘Look, in this [very point]’) + לֹא־צָדַקְתָּ (‘you are not in the right,’ Qal צָדַק H6663) + parenthetic אֶעֱנֶךָּ (‘I will answer you,’ עָנָה I H6030). Grounded in line 2’s concise theological axiom: Qal יִרְבֶּה (רָבָה H7235, ‘is greater’) sets אֱלוֹהַ (‘God [Eloah],’ H433) infinitely above אֱנוֹשׁ (‘frail mortal,’ H582). Swete LXX-B paraphrases אֱלוֹהַ as αἰώνιος γάρ ἐστιν ὁ ἐπάνω βροτῶν (‘for eternal is the One above mortals’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JOB-33-P2",
+      "is_poetry": true,
+      "analytical": "Why against him have you contended,\nthat all his [or: one’s] words [matters] he does not answer?",
+      "literary": "Why do you contend against him,\nsaying he answers none of a mortal’s words?",
+      "dynamic": "Why do you keep bringing charges against him,\ncomplaining that he refuses to answer anyone’s plea?",
+      "exegetical_note": "Presses Job’s lawsuit metaphor (Qal רִיבוֹתָ, רִיב H7378, ‘contend, bring a legal dispute’). The 3ms suffix on דְּבָרָיו (‘his words/matters,’ דָּבָר H1697) permits two classical interpretations: (1) referring back to ‘a mortal’ (אֱנוֹשׁ in v. 12b) as Elihu’s summary of Job’s complaint (‘saying that he answers none of a person’s words,’ aligning with Swete LXX-B λέγεις δέ Διὰ τί τῆς δίκης μου οὐκ ἐπακήκοέν μου πᾶν ῥῆμα; and answered directly by v. 14’s assertion that God does indeed speak); or (2) referring to God himself (‘for he gives no account of any of his own deeds/matters’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JOB-33-P2",
+      "is_poetry": true,
+      "analytical": "For in one [way] speaks God [El],\nand in two—[yet] one does not perceive it.",
+      "literary": "For God speaks through one means, and a second,\nyet no one catches sight of it.",
+      "dynamic": "In fact, God speaks in one way after another,\neven when people completely miss what he is saying.",
+      "exegetical_note": "Counters Job’s grievance of divine silence using the graded numerical wisdom idiom בְאַחַת ... וּבִשְׁתַּיִם (‘in one [way] ... and in two,’ i.e., repeatedly and by multiple channels, cf. 40:5; Ps 62:12). אֵל (‘God [El],’ H410) speaks (Piel יְדַבֶּר), yet human listeners fail to notice (indefinite subject on Qal יְשׁוּרֶנָּה, שׁוּר H7789, ‘behold, perceive,’ with feminine neuter suffix referring to God’s communication; Swete LXX-B abbreviates the end of the verse, omitting the verb)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JOB-33-P2",
+      "is_poetry": true,
+      "analytical": "In a dream, a vision of [the] night,\nwhen falls deep-sleep upon people,\nin slumbers upon a bed,",
+      "literary": "In a dream, a night vision,\nwhen deep sleep descends upon mortals,\nin drowsy slumber on their beds,",
+      "dynamic": "In a dream, a vivid vision in the night,\nwhen heavy sleep settles over people\nand they lie slumbering on their beds,",
+      "exegetical_note": "Describes God’s first channel of warning in a hushed nocturnal tricolon (with a Masoretic paseq after בַּחֲלוֹם). Echoes Eliphaz’s night-vision language in 4:13 verbatim (בִּנְפֹל תַּרְדֵּמָה עַל־אֲנָשִׁים, ‘when deep sleep falls upon people,’ תַּרְדֵּמָה H8639—also the divinely induced trance of Gen 2:21 and 15:12), framed by חֲלוֹם (‘dream,’ H2472), חֶזְיוֹן לַיְלָה (‘vision of the night,’ H2384 + H3915), and תְּנוּמוֹת עֲלֵי מִשְׁכָּב (‘slumbers upon a bed,’ H8572 + H4904)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JOB-33-P2",
+      "is_poetry": true,
+      "analytical": "then he uncovers [opens the] ear of people,\nand upon their discipline [warning] he sets-a-seal,",
+      "literary": "then he opens the ears of mortals\nand seals his warning deep within them,",
+      "dynamic": "then God opens their ears to listen\nand seals his warning firmly upon their minds,",
+      "exegetical_note": "Pairs the vivid Hebrew idiom גָּלָה אֹזֶן (‘uncover the ear = disclose privately,’ H1540 + H241, cf. 1 Sam 9:15; Job 36:10, 15) with Qal יַחְתֹּם (חָתַם H2856, ‘seal, affix a binding seal’) upon מֹסָרָם (‘their discipline, correction, warning,’ מֹסָר H4561, variant spelling of מוּסָר). Swete LXX-B translates line 2 via the verb חָתַת (‘terrify,’ reflecting an alternate vocalization יְחִתֵּם): ἐν εἴδεσιν φόβου τοιούτοις αὐτοὺς ἐξεφόβησεν (‘with such visions of terror he frightened them’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JOB-33-P2",
+      "is_poetry": true,
+      "analytical": "to turn-aside a human [from his] deed,\nand pride from a man he conceals [cuts-off];",
+      "literary": "to turn a person aside from wrongdoing,\nand shut pride away from a mortal,",
+      "dynamic": "to steer a person away from a ruinous course\nand strip arrogant pride away from him,",
+      "exegetical_note": "States the preventive moral aim of nocturnal warnings: Hiphil infinitive לְהָסִיר (סוּר H5493, ‘turn aside, remove’) draws אָדָם (‘a human,’ H120) back from a reckless מַעֲשֶׂה (‘deed, enterprise,’ H4639—construed elliptically as ‘from his deed,’ cf. Swete LXX-B ἀπὸ ἀδικίας, ‘from wrongdoing’), while Piel יְכַסֶּה (כָּסָה H3680, ‘cover, conceal, put out of reach’) keeps גֵּוָה (‘pride, arrogance,’ H1466) away from a גֶּבֶר (‘strong man,’ H1397). Swete LXX-B’s τὸ δὲ σῶμα αὐτοῦ (‘and his body’) reads גֵּוָה via homonymous גֵּו (‘body, back’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JOB-33-P2",
+      "is_poetry": true,
+      "analytical": "he holds-back his soul from [the] Pit,\nand his life from passing-over by the weapon [sword].",
+      "literary": "holding his soul back from the Pit,\nhis life from crossing over by the sword.",
+      "dynamic": "holding his soul back from the Pit\nand sparing his life from falling by the sword.",
+      "exegetical_note": "Qal יַחְשֹׂךְ (חָשַׂךְ H2820, ‘withhold, spare’) rescues נַפְשׁוֹ (‘his soul/life,’ H5315) from שַׁחַת (‘the Pit,’ H7845—poetic underworld grave, recurring in vv. 22, 24, 28, 30) and חַיָּתוֹ (‘his life,’ H2416) from passing over (עָבַר H5674) בַּשָּׁלַח (שֶׁלַח H7973, ‘missile, javelin, sword’; Swete LXX-B ἐν πολέμῳ, ‘in war’). Comparative Semitic philology also notes a possible underworld resonance for שֶׁלַח (‘water-channel, subterranean river of death,’ cf. Ugaritic šlḥ), which pairs strikingly with the verb ‘cross over’ (עָבַר)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JOB-33-P3",
+      "is_poetry": true,
+      "analytical": "And he is reproved with pain upon his bed,\nand [the] multitude of his bones [is] unremitting;",
+      "literary": "Or a mortal is chastened with pain upon his bed,\nwhile the multitude of his bones endures relentless ache,",
+      "dynamic": "Or God disciplines a person through sickness on his bed,\nwith relentless pain racking all his bones,",
+      "exegetical_note": "Introduces God’s second channel of redemptive warning—severe physical affliction (Hophal וְהוּכַח, יָכַח H3198, ‘be reproved, disciplined’ with מַכְאוֹב ‘pain,’ H4341, on מִשְׁכָּבוֹ ‘his bed,’ H4904). Carries a substantive Masoretic Ketiv/Qere pair: the Qere reads וְרוֹב (‘and the multitude [of his bones],’ רֹב H7230 + עֲצָמָיו H6106 + אֵיתָן H386, ‘perennial, constant, strong’—supported by Swete LXX-B καὶ πλῆθος ὀστῶν αὐτοῦ ἐνάρκησεν, ‘and the multitude of his bones grew numb’), while the Ketiv reads וריב (‘and continual strife/throbbing [in his bones],’ רִיב H7379). The translation follows the Masoretic Qere."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JOB-33-P3",
+      "is_poetry": true,
+      "analytical": "so-that loathes his life [appetite] bread,\nand his soul [loathes] food of desire;",
+      "literary": "so that his very life loathes bread,\nand his appetite turns from choice food.",
+      "dynamic": "until his whole being feels sick at the sight of bread\nand his appetite recoils from the finest delicacies.",
+      "exegetical_note": "Features hapax Piel וְזִהֲמַתּוּ (זָהַם H2092, ‘make loathsome, loathe’) governing both cola: the sufferer’s חַיָּה (‘life, vital appetite,’ H2416) and נֶפֶשׁ (‘soul, appetite,’ H5315) recoil equally from daily לֶחֶם (‘bread,’ H3899) and מַאֲכַל תַּאֲוָה (‘food of desire / choice delicacies,’ H3978 + H8378; cf. Ps 107:18). Strikingly, Swete LXX-B negates line 1 yet drops the ellipsis of negation in line 2, turning תַּאֲוָה into a positive verb: καὶ ἡ ψυχὴ αὐτοῦ βρῶσιν ἐπιθυμήσει· (‘and his soul will desire food’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JOB-33-P3",
+      "is_poetry": true,
+      "analytical": "wastes-away his flesh from sight,\nand are laid-bare his bones [that] were not seen;",
+      "literary": "His flesh wastes away from view,\nand his bones, once unseen, protrude bare.",
+      "dynamic": "His flesh wastes away until nothing is left to see,\nand bones once hidden beneath his skin stick out bare.",
+      "exegetical_note": "Qal jussive-form יִכֶל (כָּלָה H3615, ‘waste away, be consumed’) depicts בְּשָׂרוֹ (‘his flesh,’ H1320) vanishing מֵרֹאִי (‘from sight,’ רֳאִי H7210). Line 2 carries a Masoretic Ketiv/Qere pair: the Qere vocalizes Pual verb וְשֻׁפּוּ (שָׁפָה H8192, ‘be swept bare, laid bare, protrude’), whereas the Ketiv writes the noun ושפי (‘bareness,’ שֶׁפִי). The translation follows the Qere verb, paired with Qal passive רֻאּוּ (רָאָה H7200, ‘were [previously] not seen’—bones once covered by healthy flesh now starkly exposed)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JOB-33-P3",
+      "is_poetry": true,
+      "analytical": "and draws-near to the Pit his soul,\nand his life to those-who-put-to-death.",
+      "literary": "His soul draws close to the Pit,\nand his life nears the agents of death.",
+      "dynamic": "His soul draws close to the Pit,\nand his life nears the messengers of death.",
+      "exegetical_note": "Brings the sufferer to the threshold of death: Qal וַתִּקְרַב (קָרַב H7126, ‘draw near’) moves נַפְשׁוֹ (‘his soul,’ H5315) to הַשַּׁחַת (‘the Pit,’ H7845) and חַיָּתוֹ (‘his life,’ H2416) to הַמְמִתִים (Hiphil masculine plural participle of מוּת H4191, ‘those who put to death’—heavenly or underworld agents of death, cf. Exod 12:23; 2 Sam 24:16; Swete LXX-B renders ἐν ᾅδῃ, ‘in Hades’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JOB-33-P3",
+      "is_poetry": true,
+      "analytical": "If there-is beside him an angel [messenger], a mediator [interpreter],\none out-of a thousand,\nto declare to a human his uprightness [what-is-right],",
+      "literary": "Yet if an angel stands for him as mediator,\none chosen out of a thousand,\nto tell that mortal what is right,",
+      "dynamic": "Yet if an angel stands beside him as a mediator,\none chosen from a thousand,\nto show that person the right path,",
+      "exegetical_note": "The dramatic theological hinge of Elihu’s speech (with a Masoretic paseq after עָלָיו). Answering Job’s yearning for a heavenly arbiter (9:33; 16:19), Elihu evokes a מַלְאָךְ מֵלִיץ (‘mediating angel / spokesman-messenger,’ מַלְאָךְ H4397 + Hiphil participle of לוּץ H3887, ‘interpreter, mediator,’ distinct from the noun לֵץ ‘scoffer,’ cf. Gen 42:23; Isa 43:27), rare as אֶחָד מִנִּי־אָלֶף (‘one out of a thousand’). The object יָשְׁרוֹ (יֹשֶׁר H3476 + 3ms suffix) permits two complementary senses: ‘what is right for him’ (moral duty and repentance) or ‘his uprightness’ (vouching for the sufferer’s restored integrity). Swete LXX-B paraphrases freely, linking the thousand angels to the destroyers of v. 22: ἐὰν ὦσιν χίλιοι ἄγγελοι θανατηφόροι, εἷς αὐτῶν οὐ μὴ τρώσῃ αὐτόν (‘even if there be a thousand death-bearing angels, not one of them will wound him’). Fragmentary Hebrew scroll 4Q99 (4QJobᵃ) survives across vv. 23–30."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JOB-33-P3",
+      "is_poetry": true,
+      "analytical": "and he is-gracious to him and says,\n“Deliver him from going-down [to the] Pit;\nI have found a ransom!”",
+      "literary": "and grants him favor, declaring,\n“Release him from going down to the Pit;\nI have found a ransom!”",
+      "dynamic": "then God shows mercy to him and commands,\n“Spare him from descending into the Pit;\nI have found a ransom for him!”",
+      "exegetical_note": "A climactic three-clause deliverance decree (lacking a Masoretic athnach, divided cleanly by the narrative lead-in and two spoken cola). Qal וַיְחֻנֶּנּוּ derives from חָנַן I (‘be gracious to, show favor,’ H2603, distinct from homograph חָנַן II ‘be loathsome’); its unspecified third-person subject is understood either as God responding in mercy to the mediator’s intercession or as the mediating angel pronouncing God’s verdict. Hapax imperative פְּדָעֵהוּ (פָּדַע H6308, ‘deliver/spare him,’ phonetic cousin of פָּדָה ‘ransom’ in v. 28) rescues the sufferer from שָׁחַת (‘the Pit,’ H7845) on the ground of כֹפֶר (‘ransom, atonement price,’ כֹּפֶר I H3724, distinct from homograph כֹּפֶר II ‘pitch/bitumen’—pointing to divine grace rather than human merit, while leaving the exact ransom mysterious). Fragmentary 4Q99 (4QJobᵃ) spans vv. 23–30."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JOB-33-P3",
+      "is_poetry": true,
+      "analytical": "Becomes-fresh his flesh more-than youth;\nhe returns to [the] days of his youthful-vigor.",
+      "literary": "Then his flesh grows fresher than youth itself;\nhe is restored to the days of his young strength.",
+      "dynamic": "Then his body becomes fresher and stronger than in youth;\nhe returns to the full vigor of his prime.",
+      "exegetical_note": "Directly reverses the wasting flesh of v. 21 using the unique quadriliteral passive verb רֻטֲפַשׁ (H7375, ‘grow fresh, plump, renewed’—widely analyzed as a poetic blend of רָטֹב ‘moist, fresh’ and טָפַשׁ ‘plump, vigorous’; syntactically a passive perfect read either as resultative/gnomic indicative or as a precative continuation of v. 24’s decree, ‘Let his flesh grow fresh’) with comparative מִנֹּעַר (‘more than youth,’ נֹעַר H5290; Swete LXX-B ὥσπερ νηπίου, ‘like an infant’s’) and plural abstract עֲלוּמָיו (‘his youthful vigor,’ עָלוּם H5934). Fragmentary 4Q99 (4QJobᵃ) spans vv. 23–30."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JOB-33-P3",
+      "is_poetry": true,
+      "analytical": "He prays to God [Eloah], and he accepts-him-favorably,\nand he sees his face with a shout-of-joy;\nand he restores to [that] mortal his righteousness.",
+      "literary": "He entreats God, who welcomes him in favor;\nhe sees his face amid joyful shouting,\nand God restores that mortal’s righteous standing.",
+      "dynamic": "He prays to God and is welcomed back in favor;\nhe enters God’s presence with shouts of joy,\nand God restores him to a right standing.",
+      "exegetical_note": "A joyful tricolon of liturgical restoration (with a Masoretic paseq after אֱלוֹהַּ): Qal יֶעְתַּר (עָתַר H6279, ‘pray, entreat’) to אֱלוֹהַּ (‘God [Eloah],’ H433) meets gracious acceptance (Qal וַיִּרְצֵהוּ, רָצָה H7521, ‘accept favorably’). Seeing God’s face (וַיַּרְא פָּנָיו) בִּתְרוּעָה (‘with a shout of joy,’ תְּרוּעָה H8643, festive temple acclamation; Swete LXX-B προσώπῳ ἱλαρῷ σὺν ἐξηγορίᾳ) culminates in Hiphil וַיָּשֶׁב (שׁוּב H7725) restoring to אֱנוֹשׁ (‘a mortal,’ H582) his צִדְקָה (‘righteousness, vindicated standing,’ H6666). Fragmentary 4Q99 (4QJobᵃ) spans vv. 23–30."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JOB-33-P3",
+      "is_poetry": true,
+      "analytical": "He sings [or: looks-out] before people and says,\n“I have sinned, and [what is] upright I have perverted,\nand it was not requited [or: of profit] to me.”",
+      "literary": "He sings out before the people and declares,\n“I sinned and twisted what was straight,\nyet it was not repaid to me in full measure.”",
+      "dynamic": "He testifies openly before everyone and declares,\n“I sinned and twisted what was right,\nyet God did not punish me as I deserved.”",
+      "exegetical_note": "A three-clause public testimony (lacking a Masoretic athnach, with a paseq after יָשֹׁר). The opening jussive-form יָשֹׁר is lexically ambiguous between שׁוּר (‘look out upon, face [people],’ H7789) and שִׁיר (‘sing out publicly before [people],’ H7891—a thanksgiving psalm in the congregation). Inside the confession—חָטָאתִי (‘I sinned,’ H2398) and Hiphil הֶעֱוֵיתִי (‘I twisted/perverted,’ עָוָה H5753) what was יָשָׁר (‘straight, right,’ H3477)—the closing clause וְלֹא־שָׁוָה לִי (Qal שָׁוָה H7737, ‘be equal, equivalent, worth’) carries two classic nuances: ‘it was not requited to me in full measure’ (matching Swete LXX-B καὶ οὐκ ἄξια ἤτασέν με ὧν ἥμαρτον, ‘and he did not examine/punish me as my sins deserved’) or ‘it brought me no profit.’ Following the Masoretic Qere in v. 28 (3ms suffixes), the direct quotation closes at the end of v. 27. Fragmentary 4Q99 (4QJobᵃ) spans vv. 23–30."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JOB-33-P3",
+      "is_poetry": true,
+      "analytical": "He has ransomed his soul from passing into the Pit,\nand his life on the light will look.",
+      "literary": "He has ransomed his soul from passing into the Pit,\nand his life will look upon the light.",
+      "dynamic": "He has redeemed his soul from descending into the Pit,\nand his life will once more gaze upon the light.",
+      "exegetical_note": "Carries a famous Masoretic double Ketiv/Qere pair that directly shifts speaker perspective between vv. 27 and 28. Both Qere readings use third-person masculine singular suffixes—נַפְשׁוֹ (‘his soul,’ H5315) and וְחַיָּתוֹ (‘and his life,’ H2416)—marking a shift back to Elihu’s third-person narration after v. 27’s confession. By contrast, both Ketiv readings preserve first-person singular suffixes—נפשי (‘my soul’) and וחיתי (‘and my life’)—continuing the restored penitent’s direct song of thanksgiving from v. 27 (‘He has ransomed my soul ... and my life will look upon the light’; cf. Swete LXX-B, which also carries first-person suffixes yet renders MT perfect פָּדָה as imperative σῶσον, ‘save’: σῶσον ψυχήν μου τοῦ μὴ ἐλθεῖν εἰς διαφθοράν, καὶ ἡ ζωή μου φῶς ὄψεται). The translation follows the Masoretic Qere (פָּדָה H6299, ‘ransom, redeem’; שַׁחַת H7845, ‘the Pit’; אוֹר H216, ‘light’). Fragmentary Hebrew Dead Sea Scrolls 2Q15 (2QJob, vv. 28–30) and 4Q99 (4QJobᵃ, vv. 23–30) both survive in this closing section."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JOB-33-P4",
+      "is_poetry": true,
+      "analytical": "Behold, all these-things works God [El],\ntwice, three-times with a man,",
+      "literary": "See, God works all of this,\ntwice over, even three times, for a mortal,",
+      "dynamic": "Indeed, God does all these things for a person,\nagain and again—twice, even three times—",
+      "exegetical_note": "Sums up both redemptive pathways (vv. 15–18 and vv. 19–28) under Qal יִפְעַל־אֵל (‘God [El, H410] works/does,’ פָּעַל H6466) with the graded numerical idiom פַּעֲמַיִם שָׁלוֹשׁ (‘twice, three times = repeatedly, patiently,’ H6471 + H7969; Swete LXX-B ὁδοὺς τρεῖς, ‘three ways’) on behalf of a גָּבֶר (‘mortal man,’ H1397). Both 2Q15 (2QJob) and 4Q99 (4QJobᵃ) preserve fragmentary portions across vv. 28–30."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JOB-33-P4",
+      "is_poetry": true,
+      "analytical": "to bring-back his soul from [the] Pit,\nto be-enlightened with [the] light of the living.",
+      "literary": "to turn his soul back from the Pit,\nso he may glow in the light of the living.",
+      "dynamic": "to pull his soul back from the edge of the Pit,\nso that he may be filled with the light of the living.",
+      "exegetical_note": "Articulates the overarching purpose of Elihu’s theology of suffering: Hiphil infinitive לְהָשִׁיב (שׁוּב H7725, ‘bring back, restore’) draws נַפְשׁוֹ (‘his soul,’ H5315) from שָׁחַת (‘the Pit,’ H7845) to shine with life—pairing rare Niphal infinitive construct לֵאוֹר (אוֹר H215, ‘be illuminated, light up,’ with syncopated ה) with בְּאוֹר הַחַיִּים (‘with the light of the living / of life,’ אוֹר H216 + חַיִּים H2416, echoing Ps 56:14). Swete LXX-B continues first-person suffixes from v. 28 (τὴν ψυχήν μου ... ἡ ζωή μου). Surviving coverage of both 2Q15 (vv. 28–30) and 4Q99 (vv. 23–30) in ch. 33 concludes here."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "JOB-33-P4",
+      "is_poetry": true,
+      "analytical": "Pay-attention, Job, listen to me;\nkeep-silent, and I will speak.",
+      "literary": "Take heed, Job, and hear me out;\nstay quiet, for now I will speak.",
+      "dynamic": "Pay close attention, Job, and listen to me;\nstay quiet while I continue speaking.",
+      "exegetical_note": "Reaches back to v. 1 by naming Job (אִיּוֹב) a second time, linking three crisp imperatives—Hiphil הַקְשֵׁב (קָשַׁב H7181, ‘attend’), Qal שְׁמַע (‘hear,’ H8085), and Hiphil הַחֲרֵשׁ (חָרַשׁ II H2790, ‘keep silent’)—before emphatic אָנֹכִי אֲדַבֵּר (‘I myself will speak’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "JOB-33-P4",
+      "is_poetry": true,
+      "analytical": "If there-are words, answer me;\nspeak, for I delight [desire] to justify you.",
+      "literary": "If you have anything to say, answer me;\nspeak up, for I desire to see you vindicated.",
+      "dynamic": "If you have a reply to offer, answer me now;\nspeak out, for I genuinely want to see you vindicated.",
+      "exegetical_note": "Offers Job an explicit floor for rebuttal (אִם־יֵשׁ־מִלִּין הֲשִׁיבֵנִי, ‘if there are words, answer me’) backed by Elihu’s striking pledge חָפַצְתִּי צַדְּקֶךָּ (‘I delight/desire to justify/vindicate you,’ Qal חָפֵץ H2654 + Piel infinitive construct צָדַק H6663 + 2ms suffix; Swete LXX-B θέλω γὰρ δικαιωθῆναί σε)—setting up a brief dramatic pause in which Job chooses not to reply before ch. 34 opens."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "JOB-33-P4",
+      "is_poetry": true,
+      "analytical": "If not, you listen to me;\nkeep-silent, and I will teach you wisdom.",
+      "literary": "If not, then hear what I say;\nstay silent, and I will instruct you in wisdom.",
+      "dynamic": "If you have nothing to say, then listen to me;\nkeep quiet, and I will teach you wisdom.",
+      "exegetical_note": "Closes Elihu’s first speech (32:6–33:33) with a Masoretic samekh section break. Emphatic pronoun אַתָּה (‘you’) contrasts with אָנֹכִי in v. 31, and the rare poetic Piel verb וַאֲאַלֶּפְךָ (אָלַף H502, ‘teach, instruct’—occurring three times in Job [15:5; 33:33; 35:11] and elsewhere in the Hebrew Bible only at Prov 22:25) crowns Elihu’s claim to impart חָכְמָה (‘wisdom,’ H2451; Swete LXX-B omits the final noun, reading simply καὶ διδάξω σε)."
+    }
+  ]
+}

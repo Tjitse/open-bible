@@ -1,0 +1,191 @@
+{
+  "book_code": "ECC",
+  "book_name": "Ecclesiastes",
+  "chapter": 9,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "ECC-09-P1",
+      "title": "One Fate for All Under the Sun",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "ECC-09-P2",
+      "title": "Rejoice in Life Before Sheol",
+      "start_verse": 7,
+      "end_verse": 10
+    },
+    {
+      "id": "ECC-09-P3",
+      "title": "Time, Chance, and Forgotten Wisdom",
+      "start_verse": 11,
+      "end_verse": 18
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "ECC-09-P1",
+      "is_poetry": false,
+      "analytical": "For all this I gave [set] to my heart, even to examine [clarify] all this: that the righteous and the wise and their deeds [are] in [the] hand of God; whether love or hatred, humankind does not know—the whole [lies] before them.",
+      "literary": "All this I took to heart, to sift and examine it thoroughly: the righteous, the wise, and all their works lie in the hand of God. Whether love or hatred, humankind does not know—all stands before them.",
+      "dynamic": "I took all of this to heart and carefully examined it: the righteous, the wise, and everything they do rest in God’s hand. Yet no one knows whether love or hatred awaits them; everything still lies ahead of them.",
+      "exegetical_note": "Masoretic paragraph start (1st of 2 in ch. 9: vv. 1, 11). Chapter 9 overview: 18 prose verses, 309 WLC tokens, 1 Masoretic Ketiv/Qere pair (9:4), 2 occurrences of articular הָאֱלֹהִים (H430: vv. 1, 7), 2 occurrences of הֶבֶל (H1892, both in v. 9), the book’s sole occurrence of שְׁאוֹל (Sheol, H7585, at 9:10), zero occurrences of the Tetragrammaton, and zero extant Qumran manuscripts. Rare Qal infinitive construct וְלָבוּר (בּוּר H952, hapax, cognate with בָּרַר ‘sift, examine, clarify’) continues נָתַתִּי אֶל־לִבִּי, paired with Aramaizing hapax עֲבָדֵיהֶם (עֲבָד H5652, ‘their works/deeds,’ Swete LXX ἐργασίαι αὐτῶν). Swete LXX versification note: Swete Ecc.8:17 already incorporates MT 9:1a (ὅτι σύμπαν τοῦτο ἔδωκα εἰς καρδίαν μου, καὶ καρδίᾳ μου σύμπαν ἴδον τοῦτο·, reflecting a Vorlage with וְלִבִּי רָאָה instead of וְלָבוּר), so Swete Ecc.9:1 opens at MT 9:1b (ὡς οἱ δίκαιοι καὶ οἱ σοφοὶ καὶ ἐργασίαι αὐτῶν ἐν χειρὶ τοῦ θεοῦ) and appends ματαιότης ἐν τοῖς πᾶσιν at its close, reading MT 9:2a הַכֹּל as הֶבֶל (‘vapor/vanity’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "ECC-09-P1",
+      "is_poetry": false,
+      "analytical": "All [is] just-as for all: one fate [belongs] to the righteous and to the wicked, to the good and to the clean and to the unclean, and to the one-sacrificing and to the one who is not sacrificing; like the good [is] the sinner, the one-swearing just-as [the one who] fears an oath.",
+      "literary": "Everything falls out alike for everyone: a single fate meets the righteous and the wicked, the good, the clean and the unclean, the one who offers sacrifice and the one who withholds it. As with the good, so with the sinner; the one who swears matches the one who fears an oath.",
+      "dynamic": "Everyone shares the very same destiny: one fate overtakes the righteous and the wicked alike, the good person, the ritually clean and the unclean, the one who offers sacrifices and the one who does not. The good person fares no differently from the sinner, and the one who swears an oath meets the same end as the one who fears to take an oath.",
+      "exegetical_note": "Recapitulates Qoheleth’s motif of מִקְרֶה אֶחָד (‘one fate,’ מִקְרֶה H4745; cf. 2:14–15; 3:19), leveling moral, ritual, and cultic distinctions in death. Opening הַכֹּל כַּאֲשֶׁר לַכֹּל (‘all is just as for all’) is omitted at the start of Swete LXX Ecc.9:2 because Swete shifted it to the end of 9:1 as ματαιότης ἐν τοῖς πᾶσιν (reading הֶבֶל for הַכֹּל). In the series לַטּוֹב וְלַטָּהוֹר וְלַטָּמֵא (‘to the good and to the clean and to the unclean’), MT intentionally leaves ‘the good’ unpaired, whereas Swete LXX supplies the missing antonym καὶ τῷ κακῷ (‘and to the bad/evil’: τῷ ἀγαθῷ καὶ τῷ κακῷ, καὶ τῷ καθαρῷ καὶ τῷ ἀκαθάρτῳ). The final clause pairs Niphal participle הַנִּשְׁבָּע (שָׁבַע H7650, ‘the one who swears’) with Qal participle יָרֵא (H3372, ‘one who fears/shuns an oath,’ שְׁבוּעָה H7621)—neither bold oath-taking nor scrupulous reverence alters mortality."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "ECC-09-P1",
+      "is_poetry": false,
+      "analytical": "This [is] an evil in all that has-been-done under the sun, that one fate [belongs] to all; and also [the] heart of [the] sons of humanity is-full of evil, and madness [is] in their heart in their life—and after it, to the dead!",
+      "literary": "Here is an evil in everything carried out under the sun: a single fate awaits everyone. Worse still, the heart of humanity’s children brims with evil, and madness fills their minds all their lives—and after that, to the dead.",
+      "dynamic": "This is the bitter evil in everything that happens under the sun: the very same fate awaits everyone. Even worse, human hearts are filled with evil, and reckless madness governs their minds throughout their lives—and then afterward, off to the dead!",
+      "exegetical_note": "WLC places a paseq after opening demonstrative זֶה (זֶה ׀ רָע), throwing stark emphasis on the predicate (‘this is an evil’—carrying superlative force, ‘the worst evil in everything done under the sun’). Pairs the synonym couplet לֵב (H3820) and לְבָבָם (H3824, ‘their heart’) with הוֹלֵלוֹת (H1947, ‘madness/folly,’ cf. 1:17; 2:12; 7:25; Swete LXX περιφέρεια). Note the abrupt, clipped syntactic finish וְאַחֲרָיו אֶל־הַמֵּתִים (literally ‘and after it [3ms suffix referring back to life/this course]—to the dead!’, matching Swete καὶ ὀπίσω αὐτῶν πρὸς τοὺς νεκρούς with plural pronoun), dramatically enacting how abruptly death cuts life short."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "ECC-09-P1",
+      "is_poetry": false,
+      "analytical": "For whoever is-joined to all the living—there-is hope [confidence]; for as-for [a] living dog, he [is] better [good] than the dead lion!",
+      "literary": "For anyone joined to the company of the living has hope; better a live dog than a dead lion.",
+      "dynamic": "Yet as long as anyone remains among the living, there is still hope—for a live dog is better off than a dead lion.",
+      "exegetical_note": "Major Masoretic Ketiv/Qere pair (sole K/Q in ch. 9; 8th of 12 in Ecclesiastes): Ketiv reads יבחר (root בָּחַר ‘who chooses’ or ‘who is chosen’), whereas Qere reads Pual yiqtol יְחֻבַּר (root חָבַר H2266, ‘whoever is joined/linked’ to all the living—a consonantal metathesis of ב and ח). Primary text follows Masoretic Qere, strongly corroborated by Swete LXX (ὅτι τίς ὃς κοινωνεῖ πρὸς πάντας τοὺς ζῶντας; ἔστιν ἐλπίς·). Noun בִּטָּחוֹן (H986, ‘confidence, security, hope’) occurs elsewhere in the Old Testament only in 2 Kgs 18:19 / Isa 36:4. In the biting proverb כִּי־לְכֶלֶב חַי הוּא טוֹב מִן־הָאַרְיֵה הַמֵּת, prefixed לְ on לְכֶלֶב functions as an emphatic casus pendens (‘as for a living dog, it is better...’), contrasting the despised ancient Near Eastern street scavenger (כֶּלֶב H3611) with the noble royal predator (אַרְיֵה H738) stripped of all power by death."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "ECC-09-P1",
+      "is_poetry": false,
+      "analytical": "For the living know that they will-die, but the dead—they do not know anything, and there-is no more for them [a] reward [wage], for their memory [remembrance] has-been-forgotten.",
+      "literary": "The living at least know they must die, whereas the dead know nothing at all; no further wage awaits them, since even remembrance of them has been forgotten.",
+      "dynamic": "For the living at least know that they will die, whereas the dead know nothing at all. They receive no further reward, and even the memory of them fades into oblivion.",
+      "exegetical_note": "Explains v. 4 with mordant realism: the sole cognitive advantage of the living is knowing their own mortality (Qal participle יוֹדְעִים + Late Hebrew relative שֶׁיָּמֻתוּ, מוּת H4191; Swete LXX γνώσονται ὅτι ἀποθανοῦνται). By contrast, the dead possess zero awareness of earthly affairs (אֵינָם יוֹדְעִים מְאוּמָה, מְאוּמָה H3972 ‘anything at all’), receive no further earthly wages (שָׂכָר H7939, Swete μισθός; cf. 4:9), and suffer complete erasure of remembrance (נִשְׁכַּח זִכְרָם, זֵכֶר H2143, echoing 1:11; 2:16)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "ECC-09-P1",
+      "is_poetry": false,
+      "analytical": "Also their love, also their hatred, also their envy [jealousy] has already perished, and [a] portion there-is-not for them any-more forever in all that is-done under the sun.",
+      "literary": "Alike their love, their hatred, and their envy have perished already; no portion remains to them ever again in anything carried out under the sun.",
+      "dynamic": "Their love, their hatred, and their jealousies have already faded away, and forevermore they hold no share in anything that happens under the sun.",
+      "exegetical_note": "Triple emphatic גַּם links the full range of human passions—אַהֲבָתָם (‘their love,’ H160), שִׂנְאָתָם (‘their hatred,’ H8135, echoing 9:1), and קִנְאָתָם (‘their envy/zeal/jealousy,’ H7068; cf. 4:4)—beneath a single 3fs Qal qatal אָבָדָה (אָבַד H6, ‘has perished’) intensified by Qoheleth’s signature adverb כְּבָר (‘already,’ H3528). Noun חֵלֶק (H2506, ‘portion, allotted share,’ Swete LXX μερίς) is strictly kept distinct from the homograph ‘smoothness’ and sets up the urgent turn in vv. 7–9: because the dead have no share forever (לְעוֹלָם, עוֹלָם H5769, 6th of 7 occurrences in Ecclesiastes) under the sun, the living must seize their God-given portion now."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "ECC-09-P2",
+      "is_poetry": false,
+      "analytical": "Go, eat in joy your bread, and drink with [a] good [glad] heart your wine, for already God has-been-pleased-with [approved] your deeds.",
+      "literary": "Go then—eat your bread in gladness, and drink your wine with a cheerful heart, for God has already taken pleasure in your works.",
+      "dynamic": "So go and enjoy your food with gladness, and drink your wine with a cheerful heart, because God has already looked favorably on what you do.",
+      "exegetical_note": "Inaugurates the sixth and most passionate of Qoheleth’s seven joy refrains (9:7–10; cf. 2:24–26; 3:12–13, 22; 5:17–19; 8:15; 11:7–10), shifting for the first time from reflective observation to urgent second-person imperatives: לֵךְ אֱכֹל ... וּשֲׁתֵה (‘Go, eat ... and drink!’, Swete LXX Δεῦρο φάγε ... καὶ πίε). The theological warrant כִּי כְבָר רָצָה הָאֱלֹהִים אֶת־מַעֲשֶׂיךָ (‘for already God has favored/approved your works,’ Qal qatal רָצָה H7521 + articular הָאֱלֹהִים H430, 2nd of 2 divine references in ch. 9) grounds earthly joy not in desperate hedonism but in divine permission and gift (cf. 2:24–25; 5:18–19), echoing ancient Near Eastern banquet counsels (such as Siduri’s speech in Gilgamesh) while reframing them under the Creator’s sovereign favor."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "ECC-09-P2",
+      "is_poetry": false,
+      "analytical": "At every time let your garments be white, and oil upon your head let it not be-lacking.",
+      "literary": "At every season let your clothes be white, and let your head never lack oil.",
+      "dynamic": "Wear festive white clothes at all times, and never let fragrant oil be missing from your head.",
+      "exegetical_note": "Continues the festive imperatives of v. 7 with jussive-force yiqtol יִהְיוּ (‘let them be’) and negated Qal jussive אַל־יֶחְסָר (חָסֵר H2637, ‘let it not lack,’ Swete LXX μὴ ὑστερησάτω). In the ancient Near East, freshly laundered white garments (בְגָדֶיךָ לְבָנִים, לָבָן H3836) and anointing oil upon the head (שֶׁמֶן עַל־רֹאשְׁךָ, רֹאשׁ H7218 ‘head’) symbolized celebration, vitality, and gladness—the direct antithesis of mourning sackcloth and unanointed grief (cf. 2 Sam 14:2; Ps 23:5; 45:8; Matt 6:17)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "ECC-09-P2",
+      "is_poetry": false,
+      "analytical": "See [enjoy] life with [a] woman [wife] whom you love all [the] days of [the] life of your vapor which he has-given to you under the sun—all [the] days of your vapor; for that [is] your portion in the life and in your toil at which you [are] toiling under the sun.",
+      "literary": "Taste life fully with a wife you love, throughout all the days of your vaporous existence granted to you under the sun—every vaporous day—for this is your portion in life and in the labor you endure under the sun.",
+      "dynamic": "Savor life with the wife you love through all the fleeting, vapor-like days God has granted you under the sun—every single fleeting day—because that is your allotted share in life and in all the hard labor you endure under the sun.",
+      "exegetical_note": "Idiomatic Qal imperative רְאֵה חַיִּים (literally ‘see life,’ i.e., ‘experience/enjoy life,’ cf. 2:1, 24) commends faithful marital intimacy with ‘a wife whom you love’ (אִשָּׁה אֲשֶׁר־אָהַבְתָּ, אִשָּׁה H802—anarthrous noun made definite by its relative clause). Contains both occurrences of הֶבֶל (‘vapor,’ H1892) in ch. 9 (32nd and 33rd of 38 in Ecclesiastes): כָּל־יְמֵי חַיֵּי הֶבְלֶךָ (‘all the days of your vaporous/fleeting life’) and the solemn echo כֹּל יְמֵי הֶבְלֶךָ (‘all your vaporous days’). Remarkably, Swete LXX translates the first הֶבֶל with its standard ματαιότητός σου (‘your vanity’) but renders the second with ἀτμοῦ σου (‘your vapor/mist’: πᾶσαι ἡμέραι ἡμέραι ἀτμοῦ σου), directly confirming the concrete Hebrew breath-and-vapor metaphor! The implied subject of נָתַן (‘he has given’) is God from v. 7. Note the doubled frame תַּחַת הַשָּׁמֶשׁ (‘under the sun’) and core Leitwort pairing חֶלְקְךָ (‘your portion,’ H2506) with עֲמָלְךָ (‘your toil,’ H5999) + verbal adjective עָמֵל (H6001)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "ECC-09-P2",
+      "is_poetry": false,
+      "analytical": "All that your hand finds to do, with your strength do [it], for there-is-not work or reckoning or knowledge or wisdom in Sheol, where you [are] going thither.",
+      "literary": "All that your hand encounters to do, accomplish with full strength; for neither work nor reckoning nor knowledge nor wisdom exists in Sheol, where you are bound.",
+      "dynamic": "Whatever your hand finds to do, put all your strength into doing it, for there is no work, no planning, no knowledge, and no wisdom in Sheol, the realm toward which you are heading.",
+      "exegetical_note": "Climax of the joy-and-vigor appeal (9:7–10), closed by a Masoretic closed paragraph marker (setumah / samekh, one of only three in Ecclesiastes alongside 3:1 and 3:8). Masoretic atnah beneath לַעֲשׂוֹת links בְּכֹחֲךָ (כֹּחַ H3581, ‘your strength/might,’ distinct from homograph ‘chameleon’) tightly with Qal imperative עֲשֵׂה (‘do with your might!’, matching Swete LXX ὡς ἡ δύναμίς σου ποίησον), though the Hebrew syntax also permits ‘whatever your hand finds within your power to do, do it.’ Fourfold negation lists מַעֲשֶׂה (‘work/deed,’ H4639), חֶשְׁבּוֹן (‘reckoning/planning/thought,’ H2808, cf. 7:25, 27; Swete λογισμός), דַּעַת (‘knowledge,’ H1847), and חָכְמָה (‘wisdom,’ H2451)—all absent in שְׁאוֹל (Sheol, H7585; Swete ἐν ᾅδῃ), its sole appearance in Ecclesiastes. Transliterated consistently as ‘Sheol’ across all three tiers for the shadowy underworld realm of the dead, without anachronistic later connotations."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "ECC-09-P3",
+      "is_poetry": false,
+      "analytical": "I returned and saw under the sun that not to the swift [belongs] the race, and not to the mighty [belongs] the battle, and also not to the wise [belongs] bread, and also not to the discerning [belongs] wealth, and also not to the knowledgeable [belongs] favor—for time and chance befall all of them.",
+      "literary": "Once more I observed under the sun: the swift do not claim the race, nor the mighty the battle; neither does bread belong to the wise, nor wealth to the discerning, nor favor to the skilled—for time and mishap overtake them all.",
+      "dynamic": "Once more I looked under the sun and saw this: the fastest runners do not always win the race, nor do the mightiest warriors always win the battle; food does not always come to the wise, nor wealth to the brilliant, nor favor to the skilled—because time and unforeseen chance overtake them all.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 2 in ch. 9, following the setumah after v. 10). Opens with Qoheleth’s Late Hebrew idiom שַׁבְתִּי וְרָאֹה (Qal qatal + infinitive absolute continuing a finite verb, ‘Again I saw,’ cf. 4:1, 7; 8:9; Swete LXX Ἐπέστρεψα καὶ ἴδον). Five parallel negated nominal clauses overturn conventional meritocratic expectations—featuring Old Testament hapax הַמֵּרוֹץ (‘the race,’ H4793) alongside גִּבּוֹרִים (‘mighty warriors,’ H1368), חֲכָמִים (‘wise,’ H2450), Niphal participle נְבֹנִים (‘discerning,’ בִּין H995), and יֹדְעִים (‘those who know/the skilled,’ יָדַע H3045). The famous summarizing clause כִּי־עֵת וָפֶגַע יִקְרֶה אֶת־כֻּלָּם pairs עֵת (‘time,’ H6256) with rare noun פֶּגַע (H6294, ‘chance, unforeseen occurrence, mishap’; elsewhere only 1 Kgs 5:18; Swete καιρὸς καὶ ἀπάντημα) governing Qal yiqtol יִקְרֶה (קָרָה H7136, ‘befall, meet,’ cognate with מִקְרֶה ‘fate’ in vv. 2–3)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "ECC-09-P3",
+      "is_poetry": false,
+      "analytical": "For moreover humankind does not know his time: like the fish that are-caught in an evil [deadly] net, and like the birds caught in the snare, like them are-ensnared [the] sons of humanity at an evil time, when it falls upon them suddenly.",
+      "literary": "Indeed, no mortal knows his hour. Like fish taken in a deadly net and birds seized in a trap, human children are ensnared by an evil hour when it drops upon them unawares.",
+      "dynamic": "Indeed, no human being knows when their moment will strike: just as fish are caught in a deadly net and birds are seized in a trap, so human beings are ensnared by a sudden time of disaster when it drops upon them without warning.",
+      "exegetical_note": "Develops v. 11’s ‘time and chance’ through hunting imagery: humankind does not know אֶת־עִתּוֹ (‘his time’ of crisis or death, עֵת H6256). Feminine noun מְצוֹדָה (מָצוֹד H4685, ‘hunting/fishing net’ here—contrasting with plural מְצוֹדִים ‘siege-works’ in v. 14) is modified by רָעָה (‘evil/cruel/deadly,’ H7451), which echoes immediately in לְעֵת רָעָה (‘for/at an evil time’). Curiously, Swete LXX reads ἐν ἀμφιβλήστρῳ καλῷ (‘in a good/fine net’), inverting רָעָה into an epithet of the net’s effectiveness (or misreading טוֹבָה). Pual passive participle יוּקָשִׁים (יָקֹשׁ H3369, ‘ensnared,’ lacking prefix מְ־) pairs with adverb פִּתְאֹם (‘suddenly,’ H6597; Swete ἄφνω)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "ECC-09-P3",
+      "is_poetry": false,
+      "analytical": "Also this I saw [as] wisdom under the sun, and great [was] it to me:",
+      "literary": "I saw this piece of wisdom under the sun as well, and it struck me as profound:",
+      "dynamic": "I also noticed this example of wisdom under the sun, and it made a deep impression on me:",
+      "exegetical_note": "Introduces the miniature parable of vv. 14–16 using Qoheleth’s distinctive feminine demonstrative זֹה (H2090; cf. 2:2, 24; 5:15, 18; 7:23; Swete LXX Καί γε τοῦτο ἴδον σοφίαν ὑπὸ τὸν ἥλιον). The closing appraisal וּגְדוֹלָה הִיא אֵלָי (‘and great is it to me,’ i.e., ‘it struck me as momentous/profound’) highlights the ironic poignancy of wisdom that saves a whole city yet receives zero recognition."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "ECC-09-P3",
+      "is_poetry": false,
+      "analytical": "[There was a] small city, and men in it [were] few; and there came against it [a] great king, and he surrounded it and built against it great siege-works.",
+      "literary": "A small town stood with few citizens inside; a mighty king marched against it, encircled it, and raised towering siege-works around it.",
+      "dynamic": "There was a small town with only a handful of inhabitants. A powerful king marched against it, surrounded it, and built huge siege-works to crush it.",
+      "exegetical_note": "Sets the stark contrast of scale—עִיר קְטַנָּה (‘small city’) with מְעָט (‘few’) defenders versus מֶלֶךְ גָּדוֹל (‘great king’) raising מְצוֹדִים גְּדֹלִים (‘great siege-works,’ H4685, Swete LXX χάρακας μεγάλους ‘great palisades/ramparts’; note wordplay with ‘net’ מְצוֹדָה from the same root in v. 12). The verbless opening and sequence of perfects (וּבָא ... וְסָבַב ... וּבָנָה) work either as a historical anecdote or a vivid hypothetical exemplar (note Swete translates with aorist subjunctives ἔλθῃ ... κυκλώσῃ ... οἰκοδομήσῃ, ‘suppose a great king should come...’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "ECC-09-P3",
+      "is_poetry": false,
+      "analytical": "And there-was-found in it [a] poor wise man, and he delivered the city by his wisdom; yet [no] human remembered that poor man.",
+      "literary": "Inside turned up a poor man who was wise, and by his wisdom he rescued the town—yet nobody remembered that poor man.",
+      "dynamic": "Inside that town lived a poor but wise man, and by his wisdom he rescued the whole city—yet afterward, not a single person remembered that poor man.",
+      "exegetical_note": "Opens with impersonal 3ms Qal qatal וּמָצָא (‘and one found / there was found’—or active ‘he [the king] encountered’; Swete LXX καὶ εὕρῃ) introducing אִישׁ מִסְכֵּן חָכָם (‘a poor wise man,’ מִסְכֵּן H4542, Akkadian loanword muškēnu occurring in the Old Testament solely in Eccl 4:13 and 9:15–16). Piel qatal וּמִלַּט־הוּא (מָלַט H4422, ‘and he delivered/rescued,’ matching Swete καὶ διασώσῃ αὐτὸς) is usually rendered indicatively (‘he saved the city’), though some scholars read it modally (‘he could have delivered the city, yet no one gave thought to that poor man’). WLC preserves an anomalous Leningrad Codex orthography at the verse’s final word הַהּוּא (with a dagesh/mappiq inside the second he). Note also Swete’s Aquilanic σὺν τοῦ ἀνδρὸς for אֶת־הָאִישׁ."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "ECC-09-P3",
+      "is_poetry": false,
+      "analytical": "So I said—I—“Better [is] wisdom than might [strength], yet [the] wisdom of the poor-man [is] despised, and his words are not heard [heeded].”",
+      "literary": "Then I declared, “Wisdom outstrips might—yet a poor man’s wisdom is scorned, and his words go unheeded.”",
+      "dynamic": "So I concluded, “Wisdom is indeed better than military strength—yet a poor man’s wisdom is looked down upon, and nobody pays attention to his words.”",
+      "exegetical_note": "Draws the sober moral from vv. 14–15 with emphatic first-person וְאָמַרְתִּי אָנִי (‘and I said—I’). Contrasts traditional proverbial praise—טוֹבָה חָכְמָה מִגְּבוּרָה (‘wisdom is better than might,’ גְּבוּרָה H1369, echoing 7:19; Prov 21:22; 24:5)—with cynical social reality: Qal passive participle בְּזוּיָה (בָּזָה H959, ‘despised,’ Swete LXX ἐξουδενωμένη) and negated Niphal participle אֵינָם נִשְׁמָעִים (שָׁמַע H8085, ‘not heard/heeded,’ bridging directly to v. 17)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "ECC-09-P3",
+      "is_poetry": false,
+      "analytical": "[The] words of wise-ones in quietness [are] heard [more] than [the] shouting of [a] ruler among fools.",
+      "literary": "Calm words from the wise merit a hearing more than a ruler’s shouting among fools.",
+      "dynamic": "The quiet words of wise people carry more weight than the loud shouting of a ruler over fools.",
+      "exegetical_note": "Compact gnomic proverb balancing 9:16: though ignored by the crowd, quiet wisdom truly merits a hearing over blustering authority. Noun נַחַת (H5183, here ‘quietness, calm,’ from נוּחַ—confirmed by Swete LXX ἐν ἀναπαύσει ‘in quiet/rest’—distinct from homograph ‘descent’) contrasts sharply with זַעֲקַת (‘outcry, shouting,’ זַעַק H2201, Swete κραυγήν) of a מוֹשֵׁל (‘ruler,’ מָשַׁל H4910) among כְּסִילִים (‘fools,’ H3684). Comparative מִן (‘more than’) implies ‘[more worthy to be] heard than.’"
+    },
+    {
+      "verse": 18,
+      "pericope_id": "ECC-09-P3",
+      "is_poetry": false,
+      "analytical": "Better [is] wisdom than weapons of battle, yet one sinner [blunderer] destroys much good.",
+      "literary": "Wisdom outweighs the gear of battle, yet one blunderer ruins a wealth of good.",
+      "dynamic": "Wisdom is more powerful than weapons of war, yet a single reckless wrongdoer can ruin a great deal of good.",
+      "exegetical_note": "Bridges chapter 9’s siege-parable directly into chapter 10’s dead-flies maxim (10:1). Pairs כְּלֵי קְרָב (‘weapons/implements of battle,’ כְּלִי H3627 + Aramaizing noun קְרָב H7128 ‘war/battle,’ Swete LXX σκεύη πολέμου) with the sobering fragility of wisdom: Qal participle חוֹטֶא (חָטָא H2398, literally ‘one who misses the mark’—encompassing both ethical ‘sinner’ and practical ‘blunderer/bungler,’ Swete ἁμαρτάνων) + Piel yiqtol יְאַבֵּד (אָבַד H6, ‘destroys/ruins’) טוֹבָה הַרְבֵּה (‘much good,’ H2896 + H7235)."
+    }
+  ]
+}

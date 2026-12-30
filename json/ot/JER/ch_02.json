@@ -1,0 +1,374 @@
+{
+  "book_code": "JER",
+  "book_name": "Jeremiah",
+  "chapter": 2,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JER-02-P1",
+      "title": "Israel’s Bridal Devotion in the Wilderness",
+      "start_verse": 1,
+      "end_verse": 3
+    },
+    {
+      "id": "JER-02-P2",
+      "title": "Covenant Lawsuit: Forsaking the Spring of Living Water",
+      "start_verse": 4,
+      "end_verse": 13
+    },
+    {
+      "id": "JER-02-P3",
+      "title": "Israel’s Self-Inflicted Ruin and Foreign Alliances",
+      "start_verse": 14,
+      "end_verse": 19
+    },
+    {
+      "id": "JER-02-P4",
+      "title": "Shameless Idolatry and Uncontrollable Lust",
+      "start_verse": 20,
+      "end_verse": 28
+    },
+    {
+      "id": "JER-02-P5",
+      "title": "Rejected Discipline, Bloodguilt, and Futile Trusts",
+      "start_verse": 29,
+      "end_verse": 37
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JER-02-P1",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to me, saying:",
+      "literary": "The word of Yahweh came to me, saying:",
+      "dynamic": "The word of Yahweh came to me:",
+      "exegetical_note": "Standard prose word-reception formula introducing Jeremiah’s first major poetic indictment cycle (2:2–4:4). Notably, Swete LXX (Codex Vaticanus) omits v. 1 entirely—a genuine Septuagint minus—opening v. 2 directly with Καὶ εἶπεν Τάδε λέγει Κύριος (‘And he said, “Thus says the Lord”’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JER-02-P1",
+      "is_poetry": true,
+      "analytical": "“Go and proclaim in [the] ears of Jerusalem, saying,\n‘Thus says YHWH:\nI remember for you [the] steadfast-love of your youth,\n[the] love of your betrothal,\nyour walking after me in the wilderness,\nin a land not sown.",
+      "literary": "“Go and proclaim in the hearing of Jerusalem,\n‘Thus says Yahweh:\nI remember the steadfast love of your youth,\nthe devotion of your bridal days,\nhow you walked after me through the desert,\nin an unsown land.",
+      "dynamic": "“Go and announce publicly in Jerusalem,\n‘This is what Yahweh says:\nI remember the faithful devotion of your youth,\nyour love as a bride,\nhow you followed me through the desert,\nthrough an uncultivated land.",
+      "exegetical_note": "Opens with an infinitive absolute functioning imperatively (הָלֹךְ וְקָרָאתָ, ‘go and proclaim’), followed by the prophetic messenger formula כֹּה אָמַר יְהוָה. Swete LXX lacks the commissioning frame ‘Go and proclaim in the ears of Jerusalem’ and diverges markedly in the final line, reading ἐξακολουθῆσαί σε τῷ ἁγίῳ Ἰσραήλ, λέγει Κύριος (‘your following the Holy One of Israel, says the Lord’) instead of MT’s wilderness motif. Hebrew חֶסֶד (‘steadfast love / covenant loyalty’, H2617 I) pairs with hapax legomenon כְּלוּלֹתָיִךְ (‘your betrothal / bridal period’, H3623, from the root of כַּלָּה ‘bride’), evoking the Sinai covenant as a marriage (cf. Hos 2:16–17)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JER-02-P1",
+      "is_poetry": true,
+      "analytical": "Holiness [was] Israel to YHWH,\n[the] firstfruits of his yield;\nall who devoured him became-guilty,\ndisaster came upon them—declaration of YHWH.’”",
+      "literary": "Holy to Yahweh was Israel,\nthe firstfruits of his crop;\nall who devoured him incurred guilt,\ndisaster came upon them—declares Yahweh.’”",
+      "dynamic": "Israel was set apart as holy to Yahweh,\nthe first share of his harvest;\neveryone who devoured him incurred guilt,\nand disaster fell upon them—declares Yahweh.’”",
+      "exegetical_note": "Applies priestly firstfruits law (Lev 22:14–16; Exod 23:19) to Israel’s sacred status: Israel was קֹדֶשׁ לַיהוָה (‘holiness / holy to Yahweh’, H6944) and רֵאשִׁית תְּבוּאָתֹה (‘firstfruits of his yield’, H7225 + H8393, preserving archaic third-person masculine singular suffix -ōh in the Leningrad Codex without a Ketiv/Qere note). Just as an unauthorized eater of consecrated firstfruits incurs cultic guilt (אָשַׁם, H816), foreign nations who ‘devoured’ Israel brought judgment upon themselves. A Masoretic petuchah closes the brief bridal prologue."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JER-02-P2",
+      "is_poetry": true,
+      "analytical": "Hear [the] word of YHWH, O house of Jacob,\nand all [the] clans of [the] house of Israel.",
+      "literary": "Hear the word of Yahweh, house of Jacob,\nand all you clans of the house of Israel.",
+      "dynamic": "Listen to Yahweh’s message, house of Jacob,\nall you families of Israel.",
+      "exegetical_note": "Courtroom summons opening the covenant lawsuit (rîb) of vv. 4–13. Addressing both בֵּית יַעֲקֹב (‘house of Jacob’) and כָּל־מִשְׁפְּחוֹת בֵּית יִשְׂרָאֵל (‘all the clans of the house of Israel’) encompasses the entire twelve-tribe covenant people—North and South alike—just as in Isaiah’s opening summons (Isa 1:2)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JER-02-P2",
+      "is_poetry": true,
+      "analytical": "Thus says YHWH:\n“What injustice did your fathers find in me,\nthat they went-far from me,\nand walked after the vapor [emptiness] and became-empty?",
+      "literary": "Thus says Yahweh:\n“What wrong did your ancestors find in me,\nthat they wandered far from me,\nand went after emptiness and became empty?",
+      "dynamic": "This is what Yahweh says:\n“What fault did your ancestors ever find in me,\nthat they strayed so far from me,\nchasing after worthless nothingness and becoming worthless themselves?",
+      "exegetical_note": "Yahweh opens his legal defense by challenging Israel to name any עָוֶל (‘injustice / wrong’, H5766; cf. Deut 32:4; Mic 6:3) on his part. The closing line delivers a biting cognate paronomasia: וַיֵּלְכוּ אַחֲרֵי הַהֶבֶל וַיֶּהְבָּלוּ (‘they walked after the vapor/emptiness and became empty/worthless’, noun הֶבֶל H1892 + verb הָבַל H1891; Swete LXX τῶν ματαίων καὶ ἐματαιώθησαν, echoing 2 Kgs 17:15)—worshipers inevitably take on the emptiness of the idols they serve (cf. Ps 115:8). A Masoretic paseq stands within the verse."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JER-02-P2",
+      "is_poetry": true,
+      "analytical": "And they did not say, ‘Where [is] YHWH,\nthe one bringing us up from [the] land of Egypt,\nthe one leading us in the wilderness,\nin a land of desert-plain and pit,\nin a land of drought and deep-darkness [death-shadow],\nin a land no man passed through,\nand no human dwelt there?’",
+      "literary": "They did not ask, ‘Where is Yahweh,\nwho drew us up from Egypt’s land,\nwho guided us across the wilderness,\nthrough a land of steppe and ravine,\nthrough a land of drought and deep shadow,\nthrough a land where no one passed,\nand where no human dwelt?’",
+      "dynamic": "They never asked, ‘Where is Yahweh,\nwho brought us up out of Egypt,\nwho guided us through the wilderness,\nthrough a land of parched plains and deep pits,\na land of drought and deathly gloom,\na land where no traveler passed\nand no human being lived?’",
+      "exegetical_note": "Recalls Israel’s foundational exodus confession (Deut 8:15) through two articular Hiphil participles—הַמַּעֲלֶה (‘the one bringing up’, עָלָה H5927) and הַמּוֹלִיךְ (‘the one leading’, הָלַךְ H3212)—paired with a threefold poetic crescendo of בְּאֶרֶץ (‘in a land of’). Key wilderness descriptors include עֲרָבָה (‘desert plain / steppe’, H6160), שׁוּחָה (‘pit / ravine’, H7745), צִיָּה (‘drought’, H6723), and צַלְמָוֶת (‘deep darkness’, H6757, traditionally vocalized as a compound ‘shadow of death’; Swete LXX paraphrases ἀκάρπῳ ‘barren’). Note the pairing of אִישׁ (‘man / anyone’, H376) and אָדָם (‘human’, H120)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JER-02-P2",
+      "is_poetry": true,
+      "analytical": "And I brought you into [the] land of the orchard-ground\nto eat its fruit and its goodness;\nbut you came and defiled my land,\nand my inheritance you made into an abomination.",
+      "literary": "I brought you into a plentiful garden land\nto eat its fruit and its good things;\nyet you entered and defiled my land,\nand turned my inheritance into an abomination.",
+      "dynamic": "I brought you into a fertile, fruitful land\nto enjoy its rich produce and bounty;\nyet you came in and defiled my land,\nand turned my treasured heritage into something detestable.",
+      "exegetical_note": "Sharp contrast between the forbidding desert of v. 6 and אֶרֶץ הַכַּרְמֶל (‘the land of the orchard / garden-land’, H3759)—here a common noun for lush, cultivated territory rather than Mount Carmel (though Swete LXX renders εἰς τὸν Κάρμηλον ‘into Carmel’). The land belongs to Yahweh himself (אַרְצִי ‘my land’, נַחֲלָתִי ‘my inheritance’, H5159), so idolatry and injustice ritually defile it (Piel טָמֵא H2930; Lev 18:24–28) and render it a תּוֹעֵבָה (‘abomination / detestable thing’, H8441)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JER-02-P2",
+      "is_poetry": true,
+      "analytical": "The priests did not say, ‘Where [is] YHWH?’\nand those-wielding the instruction [Torah] did not know me;\nand the shepherds rebelled against me,\nand the prophets prophesied by Baal,\nand after things-that-do-not-profit they walked.",
+      "literary": "The priests did not ask, ‘Where is Yahweh?’\nand those who handle the law did not know me;\nthe shepherds rebelled against me,\nand the prophets prophesied by Baal\nand went after things that cannot profit.",
+      "dynamic": "The priests never asked, ‘Where is Yahweh?’\nand the experts in the law did not truly know me;\nthe rulers rebelled against me,\nand the prophets spoke in the name of Baal,\nchasing after useless idols that cannot help.",
+      "exegetical_note": "Four institutional pillars of Judah are indicted in sequence: priests (הַכֹּהֲנִים, H3548), guardians/wielders of instruction (תֹפְשֵׂי הַתּוֹרָה, תָּפַשׂ H8610 + תּוֹרָה H8451), shepherds (הָרֹעִים, H7462—the standard ancient Near Eastern metaphor for kings and civic rulers), and prophets (הַנְּבִיאִים, H5030). Notice the caustic phonetic wordplay between בַּעַל (‘Baal’, H1168) and לֹא־יוֹעִלוּ (‘things that do not profit / avail’, Hiphil of יָעַל H3276; echoed in v. 11)—exposing the storm-fertility god as utterly profitless (Swete LXX ἀνωφελοῦς)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JER-02-P2",
+      "is_poetry": true,
+      "analytical": "Therefore still I will contend with you—declaration of YHWH—\nand with [the] sons of your sons I will contend.",
+      "literary": "Therefore I still bring my case against you—declares Yahweh—\nand against your children’s children I will contend.",
+      "dynamic": "Therefore I am still bringing charges against you—declares Yahweh—\nand I will press my case even against your grandchildren.",
+      "exegetical_note": "Formal courtroom language: Qal imperfect אָרִיב (רִיב H7378, ‘contend / prosecute a lawsuit’; Swete LXX κριθήσομαι) frames Yahweh as covenant plaintiff pressing a multigenerational indictment (בְּנֵי בְנֵיכֶם, ‘your children’s children’). Swete LXX omits the divine formula נְאֻם־יְהוָה here."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JER-02-P2",
+      "is_poetry": true,
+      "analytical": "For cross-over [to the] coastlands of Kittim and see,\nand [to] Kedar send and consider exceedingly,\nand see whether there has been [anything] like this:",
+      "literary": "Cross over to the coastlands of Kittim and look,\nsend to Kedar and examine closely;\nsee whether such a thing has ever happened:",
+      "dynamic": "Sail west to the coasts of Cyprus and look around,\nsend messengers east to Kedar and investigate closely;\nsee if anything like this has ever happened before:",
+      "exegetical_note": "Geographic merism spanning the known horizon from west to east: אִיֵּי כִתִּיִּים (‘coastlands / islands of Kittim’, H339 + H3794, Cyprus and the western Mediterranean) and קֵדָר (‘Kedar’, H6938, nomadic Arab tribes of the Syrian-Arabian desert to the east). Hithpolel imperative הִתְבּוֹנְנוּ (‘consider closely / discern’, בִּין H995) challenges Israel to conduct an empirical survey of pagan religious loyalty. Note the conditional/interrogative use of הֵן (‘whether / if’, H2005; Swete LXX εἰ)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JER-02-P2",
+      "is_poetry": true,
+      "analytical": "Has a nation exchanged gods—\nthough they [are] not gods?\nYet my people has exchanged its glory\nfor what does not profit.",
+      "literary": "Has any nation ever changed its gods,\nthough they are no gods at all?\nYet my people have exchanged their glory\nfor that which does not profit.",
+      "dynamic": "Has any other nation ever traded away its gods,\neven though they are not gods at all?\nYet my own people have traded away their glorious God\nfor useless idols that bring no benefit.",
+      "exegetical_note": "Pinpoints the absurdity of Judah’s apostasy: even pagan nations remain fiercely loyal to deities that are לֹא אֱלֹהִים (‘not gods’, H430), yet Israel exchanged (Hiphil הֵמִיר, מוּר H4171) its כָּבוֹד (‘glory’, H3519—Yahweh himself; cf. Ps 106:20) for לֹא יוֹעִיל (‘what does not profit’, echoing v. 8). Ancient rabbinic tradition lists כְּבוֹדוֹ (‘its glory’) among the Tiqqun Soferim (‘scribal corrections’) for an original כְּבוֹדִי (‘my glory’), though both the Masoretic Text and Swete LXX (τὴν δόξαν αὐτοῦ) unanimously attest the third-person suffix."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JER-02-P2",
+      "is_poetry": true,
+      "analytical": "Be-appalled, O heavens, at this,\nand shudder, be-utterly desolate—declaration of YHWH!",
+      "literary": "Be appalled, O heavens, at this;\nshudder and be utterly stunned—declares Yahweh!",
+      "dynamic": "Be appalled at this, O heavens;\nshudder in horror and stand aghast—declares Yahweh!",
+      "exegetical_note": "Summons the heavens (שָׁמַיִם, H8064) as stunned cosmic witnesses to Israel’s covenant breach (cf. Deut 32:1; Isa 1:2). Three stacked imperatives heighten the shock: שֹׁמּוּ (שָׁמֵם H8074, ‘be appalled / desolate’), שַׂעֲרוּ (שָׂעַר II H8175, ‘bristle / shudder in horror’), and חָרְבוּ (חָרַב H2717, ‘be dry / desolate / stunned’). Swete LXX renders ἔφριξεν ἐπὶ πλεῖον σφόδρα (‘shuddered all the more exceedingly’), apparently reading adverbial הַרְבֵּה (‘greatly’) for MT חָרְבוּ."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JER-02-P2",
+      "is_poetry": true,
+      "analytical": "For two evils my people has done:\nme they have forsaken, [the] spring of living waters,\nto hew-out for themselves cisterns,\nbroken cisterns that cannot hold the waters.",
+      "literary": "For two wrongs my people have done:\nthey have abandoned me, the wellspring of living water,\nto carve out cisterns for themselves—\ncracked cisterns unable to hold water.",
+      "dynamic": "My people have committed two terrible sins:\nthey turned away from me, the flowing wellspring of living water,\nand carved storage cisterns for themselves—\nfractured pits that cannot keep water inside.",
+      "exegetical_note": "Iconic indictment contrasting Yahweh as מְקוֹר מַיִם חַיִּים (‘spring / fountain of living [running, fresh] water’, H4726 + H4325 + H2416; echoed in 17:13) with laboriously rock-cut בֹּארוֹת (‘cisterns’, H877) dug to trap stagnant rainwater—and cracked (Niphal participle נִשְׁבָּרִים, שָׁבַר H7665) so they cannot even contain water (Hiphil יָכִלוּ, כּוּל H3557). Notice the emphatic epizeuxis בֹּארוֹת בֹּארֹת (‘cisterns, broken cisterns’), punctuated by a Masoretic paseq in the Leningrad Codex (Swete LXX reads a single λάκκους συντετριμμένους)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JER-02-P3",
+      "is_poetry": true,
+      "analytical": "Is Israel a slave,\nor a homeborn [servant] [is] he?\nWhy has he become plunder?",
+      "literary": "Is Israel a slave?\nIs he a servant born in the household?\nWhy then has he become plunder?",
+      "dynamic": "Is Israel a slave?\nWas he born into bondage?\nThen why has he been carried off as plunder?",
+      "exegetical_note": "Shifts from religious infidelity to political disaster, likely reflecting the devastation of northern Israel by Assyria and rising threats against Judah. Interrogative הַ … אִם contrasts Israel’s covenant dignity as Yahweh’s firstborn son (Exod 4:22) with the status of an עֶבֶד (‘slave’, H5650) or יְלִיד בַּיִת (‘one born in the house’, i.e., a hereditary household slave; cf. Gen 14:14; Swete LXX οἰκογενής). Plunder (בַּז, H957) is not Yahweh’s failure to protect, as vv. 17–19 immediately prove, but Israel’s self-inflicted collapse."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JER-02-P3",
+      "is_poetry": true,
+      "analytical": "Against him young-lions roar,\nthey have given-forth their voice;\nand they have made his land a horror [waste],\nhis cities are burned-down without an inhabitant.",
+      "literary": "Young lions have roared against him,\nthey have lifted up their voice;\nthey have turned his land into a waste,\nhis cities lie burned and uninhabited.",
+      "dynamic": "Fierce lions roar against him,\nraising a terrifying growl;\nthey have turned his country into a ruin,\nand his towns lie charred and empty.",
+      "exegetical_note": "Imperial predators (Assyria, Egypt, and later Babylon) are cast as roaring כְפִרִים (‘young lions’, H3715; cf. 25:38; 51:38, and parallel אַרְיֵה ‘lion’ imagery in 4:7; 5:6). Masoretic Ketiv נצתה (feminine singular Niphal of יָצַת H3341, ‘be kindled / burned’, agreeing collectively with plural עָרָיו ‘his cities’) vs. Qere נִצְּתוּ (third-person plural Niphal, followed here). Scholars also note possible wordplay with נָצָה (‘fall in ruins’, H5327, as in 4:7), reflected in Swete LXX κατεσκάφησαν (‘were razed’). Hebrew שַׁמָּה (H8047) conveys both physical devastation and the horror it evokes."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JER-02-P3",
+      "is_poetry": true,
+      "analytical": "Moreover, [the] sons of Noph and Tahpanhes\ngraze-bare [shatter] the crown of your head.",
+      "literary": "Even the men of Memphis and Tahpanhes\nhave shaved bare the crown of your head.",
+      "dynamic": "Even the armies of Memphis and Tahpanhes\nhave stripped the crown of your head bare.",
+      "exegetical_note": "Names two strategic Egyptian cities: נֹף (‘Noph’ = Memphis, H5297, Lower Egypt’s capital) and תַּחְפַּנְחֵס (‘Tahpanhes’, H8471, the northeastern Delta frontier fortress of Daphnae, where Judean refugees later fled in 43:7–9)—likely recalling Egyptian domination after Josiah’s death at Megiddo in 609 BCE (2 Kgs 23:29–35). Masoretic Ketiv ותחפנס vs. Qere וְתַחְפַּנְחֵס (followed here) preserves the fuller Egyptian-derived spelling. The verb יִרְעוּךְ (רָעָה H7462, ‘graze / crop bare’) paired with קָדְקֹד (‘crown of the head’, H6936) vividly pictures humiliation like shaving a captive’s scalp (some link it to Aramaic-colored רָעַע II ‘break / shatter’). Swete LXX reads ἔγνωσάν σε καὶ κατέπαιζόν σου (‘knew you and mocked you’, reading ד for ר as יָדְעוּךְ) and attaches the opening clause of MT v. 17 onto the end of v. 16."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JER-02-P3",
+      "is_poetry": true,
+      "analytical": "Has not this done [it] to you:\nyour forsaking YHWH your God\nat [the] time of his leading you in the way?",
+      "literary": "Have you not brought this upon yourself\nby forsaking Yahweh your God\nwhile he led you along the way?",
+      "dynamic": "Have you not brought all this on yourself\nby abandoning Yahweh your God\nwhile he was leading you along the path?",
+      "exegetical_note": "Directly answers the ‘why?’ of v. 14: Judah’s disaster flows from עָזְבֵךְ אֶת־יְהוָה אֱלֹהַיִךְ (‘your forsaking Yahweh your God’, עָזַב I H5800). The final temporal clause בְּעֵת מוֹלִיכֵךְ בַּדָּרֶךְ (‘at the time of his leading you in the way’, Hiphil participle of הָלַךְ H3212) recalls Yahweh’s faithful guidance from v. 6. Swete LXX is dramatically shorter here: having already incorporated v. 17a into the end of v. 16 (οὐχὶ ταῦτα ἐποίησέν σοι τὸ καταλιπεῖν σε ἐμέ;), it omits ‘while he led you in the way’ and contains only λέγει Κύριος ὁ θεός σου (‘says the Lord your God’) in v. 17."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JER-02-P3",
+      "is_poetry": true,
+      "analytical": "And now, what [is it] to you on [the] road of Egypt,\nto drink [the] waters of Shihor?\nAnd what [is it] to you on [the] road of Assyria,\nto drink [the] waters of [the] River?",
+      "literary": "And now, what do you gain by going to Egypt,\nto drink the Nile’s waters?\nOr what do you gain by going to Assyria,\nto drink the Euphrates’ waters?",
+      "dynamic": "So why do you hurry off to Egypt\nto drink water from the Nile?\nAnd why do you run to Assyria\nto drink water from the Euphrates?",
+      "exegetical_note": "Connects political diplomacy back to the water metaphor of v. 13: forsaking Yahweh’s living spring, Judah scurries between superpowers to drink foreign rivers. Hebrew שִׁחוֹר (‘Shihor’, H7883; Josh 13:3; Isa 23:3) denotes the eastern branch of the Nile (rendered Γηών ‘Gihon’ in Swete LXX, echoing Gen 2:13), while הַנָּהָר / נָהָר (‘the River’, H5104) is the classic Hebrew title for the Euphrates, lifeline of Assyria (אַשּׁוּר, H804; cf. Isa 8:6–7)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JER-02-P3",
+      "is_poetry": true,
+      "analytical": "Your wickedness will discipline you,\nand your turnings-back will reprove you;\nso know and see that evil and bitter\n[is] your forsaking YHWH your God,\nand [that] dread of me [is] not in you—\ndeclaration of Lord YHWH of hosts.",
+      "literary": "Your own wickedness will discipline you,\nand your backslidings will call you to account;\nrecognize and see how bitter an evil it is\nto abandon Yahweh your God,\nwith no dread of me left in you—\ndeclares the Lord Yahweh of hosts.",
+      "dynamic": "Your own evil will punish you,\nand your faithless turnings will bring their own rebuke;\nrealize and see how evil and bitter it is\nfor you to abandon Yahweh your God,\nand to live without reverence for me—\ndeclares Sovereign Yahweh of armies.",
+      "exegetical_note": "Introduces Jeremiah’s signature noun מְשׁוּבָה (‘turning back / backsliding / apostasy’, H4878, from the book’s Leitwort שׁוּב ‘turn / return’, H7725). Also notable for pairing the Tetragrammaton יְהוָה (H3068) with the majestic compound seal נְאֻם־אֲדֹנָי יְהוִה צְבָאוֹת (H136 + H3069 + H6635), the second of Jeremiah’s fourteen occurrences of H3069. The hapax noun פַחְדָּתִי (‘dread / awe of me’, H6345) has an objective suffix (‘fear toward me’); Swete LXX renders the clause καὶ οὐκ εὐδόκησα ἐπὶ σοί (‘and I took no pleasure in you’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JER-02-P4",
+      "is_poetry": true,
+      "analytical": "For from of-old I broke your yoke,\nI tore-off your bonds,\nyet you said, ‘I will not transgress’—\nfor upon every high hill\nand under every luxuriant tree\nyou [are] sprawling, playing-the-prostitute.",
+      "literary": "For long ago I broke your yoke\nand tore off your bonds,\nyet you said, ‘I will not transgress’—\nwhile upon every high hill\nand under every leafy green tree\nyou lay sprawling as a prostitute.",
+      "dynamic": "Long ago I shattered your yoke\nand snapped the chains that bound you,\nyet even as you claimed, ‘I will not cross the line,’\non every high hill\nand under every lush green tree\nyou sprawled out like a prostitute.",
+      "exegetical_note": "A famous text-critical and grammatical crux. Masoretic Ketiv אעבד (‘I will not serve’, עָבַד H5647, supported by Swete LXX Οὐ δουλεύσω σοι ‘I will not serve you’) differs by a single graphic stroke (ד vs. ר) from Masoretic Qere אֶעֱבוֹר (‘I will not transgress / pass over’, עָבַר H5674, followed here)—yielding a biting contrast between Judah’s pious protestation (‘I will not transgress’) and her shameless cultic prostitution at high-place shrines (Deut 12:2; 1 Kgs 14:23). Additionally, the opening verbs שָׁבַרְתִּי (‘I broke’) and נִתַּקְתִּי (‘I tore off’) are vocalized first-person singular in MT (Yahweh breaking Israel’s Egyptian yoke; cf. Lev 26:13), yet conform to Jeremiah’s archaic second-person feminine singular ending -tî, which Swete LXX follows (συνέτριψας … διέσπασας, ‘you broke … you tore off’). The participle צֹעָה (צָעָה H6808) depicts bending, reclining, or sprawling."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JER-02-P4",
+      "is_poetry": true,
+      "analytical": "Yet I myself planted you a choice-vine,\nall of it a seed of faithfulness;\nso how have you turned-against me\n[into] degenerate-shoots of a foreign vine?",
+      "literary": "Yet I planted you as a noble red vine,\nwholly of dependable, pure stock;\nhow then did you mutate before me\ninto the rank shoots of an alien vine?",
+      "dynamic": "I planted you as a choice vine,\nfrom the very purest seed;\nhow could you degenerate before my eyes\ninto a corrupt, wild vine?",
+      "exegetical_note": "Echoes Isaiah’s Song of the Vineyard (Isa 5:1–7): Yahweh planted Israel as a שֹׂרֵק (‘choice red vine’, H8321) of זֶרַע אֱמֶת (‘seed of truth / pure, reliable stock’, H2233 + H571), yet she mutated (Niphal הָפַךְ H2015) into סוּרֵי הַגֶּפֶן נָכְרִיָּה (‘degenerate shoots of an alien/wild vine’, סוּר H5494 + גֶּפֶן H1612 + נָכְרִי H5237). Swete LXX renders εἰς πικρίαν (‘into bitterness’), linking סוּרֵי to sourness or wild bitter growth."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JER-02-P4",
+      "is_poetry": true,
+      "analytical": "Though you wash with natron\nand multiply for yourself lye-soap,\ndeeply-stained [is] your iniquity before me—\ndeclaration of Lord YHWH.",
+      "literary": "Though you scrub yourself with natron\nand heap up an abundance of lye,\nyour iniquity remains stained before me—\ndeclares the Lord Yahweh.",
+      "dynamic": "Even if you scrub yourself with harsh soda\nand pile on heaps of strong soap,\nyour guilt remains ingrained before me—\ndeclares Sovereign Yahweh.",
+      "exegetical_note": "Two ancient Near Eastern industrial cleansers—mineral נֶתֶר (‘natron / sodium carbonate’, H5427; Prov 25:20; Swete LXX νίτρῳ) and plant-ash בֹּרִית (‘lye / vegetable alkali soap’, H1287; Mal 3:2)—cannot erase Judah’s ingrained guilt. The hapax Niphal participle נִכְתָּם (כָּתַם H3799, ‘deeply stained / marked’) underscores indelible moral guilt (עָוֺן, H5771). Contains the third of Jeremiah’s fourteen occurrences of compound אֲדֹנָי יְהוִה (H136 + H3069), rendered simply Κύριος in Swete LXX."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JER-02-P4",
+      "is_poetry": true,
+      "analytical": "How can you say, ‘I have not been-defiled;\nafter the Baals I have not walked’?\nLook at your way in the valley,\nknow what you have done—\na swift young-she-camel crisscrossing her tracks,",
+      "literary": "How can you say, ‘I am not defiled;\nI have not gone after the Baals’?\nLook at your path in the valley;\nacknowledge what you have done—\na swift young she-camel interlacing her tracks,",
+      "dynamic": "How dare you say, ‘I am not defiled;\nI have never chased after the Baals’?\nLook at your trail down in the valley,\nand face what you have done—\nyou are like a restless young camel darting wildly back and forth,",
+      "exegetical_note": "Confronts Judah’s denial with geographic proof: בַּגַּיְא (‘in the Valley’, H1516) points specifically to the Valley of Ben-Hinnom south of Jerusalem, notorious for Baal worship and child sacrifice at Topheth (7:31–32; 19:2–6)—hence Swete LXX renders ἐν τῷ πολυανδρίῳ (‘in the common burial-ground’). The closing metaphor (carried into v. 24) compares Judah’s frantic pursuit of shrines to a בִּכְרָה קַלָּה (‘swift young female camel’, H1072 + H7031) tangling or interlacing (hapax Piel participle מְשָׂרֶכֶת, שָׂרַךְ H8308) her own tracks. Swete LXX read the rare Hebrew animal terms quite differently as ὀψὲ φωνὴ αὐτῆς ὠλόλυξεν (‘at evening her voice howled’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JER-02-P4",
+      "is_poetry": true,
+      "analytical": "a wild-donkey accustomed-to [the] wilderness,\nin [the] craving of her soul sniffing [the] wind;\nher heat—who can turn her back?\nAll who seek her need not grow-weary;\nin her month they will find her.",
+      "literary": "a wild donkey accustomed to the wilderness,\nsniffing the wind in the craving of her appetite;\nin her heat, who can restrain her?\nNone who seek her need grow weary;\nin her season they will surely find her.",
+      "dynamic": "like a wild donkey used to the open desert,\nsniffing the wind in the frenzy of her lust.\nWho can hold her back when she is in heat?\nNo male chasing her needs to tire himself out;\nin her mating season, she is easy to find.",
+      "exegetical_note": "Raw desert-ecology portrait of Judah’s insatiable lust for foreign gods and alliances. A פֶּרֶה (‘wild donkey’, H6501) in heat (תַּאֲנָתָהּ, H8385, ‘her mating-occasion’) pants and sniffs the wind (שָׁאֲפָה רוּחַ, שָׁאַף I H7602) to catch a mate’s scent. Masoretic Ketiv נפשו (‘his soul/desire’, grammatical masculine matching פֶּרֶה) vs. Qere נַפְשָׁהּ (‘her soul/desire’, followed here, harmonizing with the feminine imagery of Israel and all surrounding feminine suffixes). Note the ironic echo of Leitwort שׁוּב in Hiphil יְשִׁיבֶנָּה (‘turn her back’, H7725): no one can turn her back from her lust. Swete LXX renders בְּחָדְשָׁהּ (‘in her month / mating season’) as ἐν τῇ ταπεινώσει αὐτῆς (‘in her humiliation’). A Masoretic paseq appears in the verse."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JER-02-P4",
+      "is_poetry": true,
+      "analytical": "Hold-back your foot from going-barefoot,\nand your throat from parching-thirst!\nYet you said, ‘It-is-hopeless! No,\nfor I love strangers, and after them I will walk.’",
+      "literary": "Keep your foot from going unshod,\nand your throat from parching thirst!\nYet you said, ‘It is hopeless! No,\nfor I love strangers, and after them I will go.’",
+      "dynamic": "Stop running until your sandals wear out\nand your throat goes parched with thirst!\nYet you answered, ‘Save your breath! It is no use,\nfor I love these foreign gods, and I am going after them.’",
+      "exegetical_note": "Pleads with Judah to halt her exhausting chase after foreign shrines and political patrons before her sandals wear off (יָחֵף, ‘barefoot’, H3182) and her throat dries out (צִמְאָה, ‘parched thirst’, H6773). Masoretic Ketiv וגורנך (metathesis of ר/ו, literally resembling גֹּרֶן ‘threshing floor’) vs. Qere וּגְרוֹנֵךְ (‘and your throat’, גָּרוֹן H1627, followed here and confirmed by Swete LXX τὸν φάρυγγά σου). Judah’s defiant answer begins with Niphal participle נוֹאָשׁ (יָאַשׁ H2976, ‘it is hopeless / beyond cure’; cf. 18:12; Swete LXX Ἀνδριοῦμαι ‘I will act boldly’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JER-02-P4",
+      "is_poetry": true,
+      "analytical": "Like [the] shame of a thief when he is caught,\nso [the] house of Israel is put-to-shame—\nthey, their kings, their officials,\nand their priests and their prophets—",
+      "literary": "As a thief bears shame when seized,\nso Israel’s house stands humbled in shame—\nthey, their kings, their officials,\ntheir priests, and their prophets—",
+      "dynamic": "Like a thief caught red-handed in disgrace,\nthe whole house of Israel is put to shame—\nthe people along with their kings, their officials,\ntheir priests, and their prophets—",
+      "exegetical_note": "Introduces the shame motif (בֹּשֶׁת H1322 + Hiphil הֹבִישׁוּ, בּוּשׁ H954) that culminates in 3:24–25. As in 1:18 and 2:8, the fourfold roster of national leadership—kings, officials (שָׂרִים), priests, and prophets—stands exposed together with the entire people."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JER-02-P4",
+      "is_poetry": true,
+      "analytical": "saying to the wood [tree], ‘My father [are] you,’\nand to the stone, ‘You gave-birth to us.’\nFor they have turned to me [the] back-of-the-neck and not [the] face;\nyet in [the] time of their disaster they say,\n‘Arise and save us!’",
+      "literary": "who say to a tree, ‘You are my father,’\nand to a stone, ‘You gave birth to us.’\nFor they have turned their backs to me and not their faces,\nyet in their hour of calamity they cry,\n‘Rise up and save us!’",
+      "dynamic": "who say to a wooden pole, ‘You are my father,’\nand to a standing stone, ‘You gave birth to us.’\nThey have turned their backs on me instead of their faces,\nyet when disaster strikes they cry out,\n‘Get up and save us!’",
+      "exegetical_note": "Biting satire on Canaanite fertility symbols—the wooden Asherah pole (עֵץ, masculine, hailed as ‘my father’) and the sacred standing pillar (אֶבֶן, feminine, addressed with feminine אַתְּ ‘you’ as mother). Masoretic Ketiv ילדתני (‘you gave birth to me’, first-person singular suffix matching אָבִי ‘my father’ and supported by Swete LXX Σὺ ἐγέννησάς με) vs. Qere יְלִדְתָּנוּ (‘you gave birth to us’, first-person plural suffix, followed here, aligning with closing הוֹשִׁיעֵנוּ ‘save us’). Note the stark physical idiom פָנוּ אֵלַי עֹרֶף וְלֹא פָנִים (‘they turned to me the nape of the neck and not the face’, H6203 + H6440; echoed in 18:17; 32:33)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JER-02-P4",
+      "is_poetry": true,
+      "analytical": "But where [are] your gods that you made for yourself?\nLet them arise, if they can save you\nin [the] time of your disaster!\nFor [as] the number of your cities\nhave your gods become, O Judah.”",
+      "literary": "Where then are the gods you made for yourself?\nLet them rise up, if they can save you\nin your hour of calamity!\nFor as many as your cities\nare your gods, O Judah.”",
+      "dynamic": "Where are those gods you made for yourself now?\nLet them get up and rescue you if they can\nwhen disaster strikes!\nFor you have as many gods\nas you have towns, O Judah.”",
+      "exegetical_note": "Echoes Deut 32:37–38 (‘Where are their gods? … Let them rise up and help you!’) in cutting irony against the plea of v. 27 (‘Arise and save us!’). The closing indictment—מִסְפַּר עָרֶיךָ הָיוּ אֱלֹהֶיךָ יְהוּדָה (‘your gods equal the number of your cities, O Judah’)—recurs verbatim in 11:13; Swete LXX expands v. 28 here by borrowing the second half of 11:13 (καὶ κατ᾽ ἀριθμὸν διόδων τῆς Ἰερουσαλὴμ ἔθυον τῇ Βάαλ, ‘and according to the number of streets of Jerusalem they sacrificed to Baal’). Note pausal לָּךְ here is masculine singular matching surrounding masculine suffixes addressing Judah. A Masoretic setumah closes this unit."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JER-02-P5",
+      "is_poetry": true,
+      "analytical": "“Why do you contend against me?\nAll of you have rebelled against me—declaration of YHWH.",
+      "literary": "“Why do you bring a complaint against me?\nEvery one of you has rebelled against me—declares Yahweh.",
+      "dynamic": "“Why do you dare argue your case against me?\nEvery single one of you has rebelled against me—declares Yahweh.",
+      "exegetical_note": "Reverses the courtroom verb רִיב (‘contend / argue a case’, H7378) from v. 9: Judah presumes to lodge grievances against Yahweh even though every stratum of the nation has rebelled (פָּשַׁע, H6586). Swete LXX renders תָרִיבוּ broadly as λαλεῖτε (‘speak’) and expands the second line into a doubled indictment (πάντες ὑμεῖς ἠσεβήσατε, καὶ πάντες ὑμεῖς ἠνομήσατε εἰς ἐμέ)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JER-02-P5",
+      "is_poetry": true,
+      "analytical": "In vain I struck your sons;\ndiscipline they did not accept.\nYour sword has devoured your prophets\nlike a destroying lion.”",
+      "literary": "In vain have I struck your children;\nthey accepted no discipline.\nYour own sword has devoured your prophets\nlike a ravaging lion.”",
+      "dynamic": "I struck your children in discipline, all in vain;\nthey refused to learn correction.\nYour own sword has devoured your prophets\nlike a ravenous lion.”",
+      "exegetical_note": "Laments the failure of corrective chastisement (מוּסָר, H4148; cf. 5:3; Amos 4:6–11) and indicts Judah’s violent persecution of Yahweh’s true messengers (cf. 26:20–23; 2 Kgs 21:16). Hebrew חַרְבְּכֶם (‘your sword’, H2719) is the explicit subject of אָכְלָה (‘devoured’), underscoring Judah’s direct culpability; Swete LXX drops the possessive (‘a sword’) and adds καὶ οὐκ ἐφοβήθητε (‘and you did not fear’) at the end."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "JER-02-P5",
+      "is_poetry": true,
+      "analytical": "O [this] generation, you yourselves, see [the] word of YHWH:\n“Have I been a wilderness to Israel,\nor a land of thick-darkness?\nWhy have my people said, ‘We roam-free;\nwe will not come again to you’?",
+      "literary": "O generation, consider for yourselves the word of Yahweh:\n“Have I been a wilderness to Israel,\nor a land of deep gloom?\nWhy do my people say, ‘We are free to roam;\nwe will come to you no more’?",
+      "dynamic": "You people of this generation, pay attention to the word of Yahweh:\n“Have I been a barren desert to Israel,\nor a land of utter darkness?\nWhy do my people say, ‘We roam wherever we please;\nwe will never come back to you’?",
+      "exegetical_note": "Opens with a striking vocative address הַדּוֹר אַתֶּם רְאוּ דְבַר־יְהוָה (‘O generation, you yourselves, see the word of Yahweh!’—a rare synesthetic imperative ‘see the word’, which Swete LXX smoothes to ἀκούσατε λόγον Κυρίου Τάδε λέγει Κύριος ‘Hear the word of the Lord: Thus says the Lord’). The hapax compound מַאְפֵּלְיָה (‘deep / thick darkness’, H3991) combines מַאְפֵּל (‘darkness’) with an intensive suffix -yāh (often analyzed as a shortened divine superlative, ‘darkness of Yah’). The rare verb רַדְנוּ (רוּד H7300, ‘roam restlessly / break loose’) pictures throwing off covenant restraint; Swete LXX renders Οὐ κυριευθησόμεθα (‘We will not be ruled over’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "JER-02-P5",
+      "is_poetry": true,
+      "analytical": "Does a virgin forget her ornaments,\na bride her sashes?\nYet my people have forgotten me\ndays without number.",
+      "literary": "Can a maiden forget her jewelry,\nor a bride her wedding sashes?\nYet my people have forgotten me\nfor uncounted days.",
+      "dynamic": "Does a young woman ever forget her jewelry,\nor a bride her wedding sash?\nYet my people have forgotten me\nfor days beyond counting.",
+      "exegetical_note": "Returns to the bridal imagery of v. 2 with tender pathos. Neither a בְּתוּלָה (‘virgin / maiden’, H1330) nor a כַּלָּה (‘bride’, H3618) would misplace her treasured bridal adornment—עֶדְיָהּ (‘her jewelry / ornaments’, H5716) and קִשֻּׁרֶיהָ (‘her sashes / decorative bands’, H7196, occurring elsewhere only in Isa 3:20; Swete LXX στηθοδεσμίδα ‘breastband’). Yet Israel has forgotten Yahweh himself for unnumbered days."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "JER-02-P5",
+      "is_poetry": true,
+      "analytical": "How well you direct your way\nto seek love!\nTherefore even the wicked-women\nyou have taught your ways.",
+      "literary": "How skillfully you plot your course\nin pursuit of love!\nTherefore you have schooled\neven wicked women in your ways.",
+      "dynamic": "How cleverly you scheme your path\nto chase after lovers!\nYou have grown so expert that you could teach\neven the most wicked women your ways.",
+      "exegetical_note": "Sarcastic rebuke of Judah’s diplomatic and cultic seductions: Hiphil תֵּיטִבִי דַּרְכֵּךְ (‘how well you make good / direct your way’, יָטַב H3190). Masoretic Ketiv למדתי (preserving Jeremiah’s archaic second-person feminine singular ending -tî) vs. Qere לִמַּדְתְּ (standard second-person feminine singular Piel of לָמַד H3925, followed here). Taking double-accusative לִמֵּד with feminine plural הָרָעוֹת (‘wicked women’ or ‘evil practices’) yields either ‘you have taught even wicked women your ways’ or ‘you have trained your ways to evil deeds’ (cf. Swete LXX ἐπονηρεύσω τοῦ μιᾶναι τὰς ὁδούς σου ‘you acted wickedly to defile your ways’)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "JER-02-P5",
+      "is_poetry": true,
+      "analytical": "Also on your skirts is found\n[the] blood of [the] lives of [the] needy, [the] innocent;\nnot in [the] act-of-breaking-in did you catch them,\nyet in-spite-of all these,",
+      "literary": "More than this, the hems of your robe bear\nthe blood of innocent, needy lives;\nyou did not catch them digging through a wall,\nyet in spite of all these things,",
+      "dynamic": "Even on the hems of your garments is found\nthe blood of helpless, innocent people—\nnot burglars caught breaking into a house,\nyet despite all this evidence,",
+      "exegetical_note": "Indicts social violence and judicial murder alongside idolatry: blood stains Judah’s כְנָפַיִךְ (‘skirts / garment hems’, H3671; Swete LXX ἐν ταῖς χερσίν σου ‘on your hands’). The clause לֹא־בַמַּחְתֶּרֶת מְצָאתִים alludes directly to Exod 22:1 [EV 22:2], where killing a nocturnal burglar caught בַּמַּחְתֶּרֶת (‘breaking in / digging through a wall’, H4290) carries no bloodguilt; Judah’s victims were innocent poor (אֶבְיוֹנִים נְקִיִּים, H34 + H5355). Note that מְצָאתִים preserves the archaic second-person feminine singular suffix -tî + object suffix -m (‘you caught them’; Swete LXX reads first-person εὗρον). The closing Hebrew phrase כִּי עַל־כָּל־אֵלֶּה (‘yet despite all these things’) leads directly into v. 35; remarkably, Swete LXX reads ἀλλ᾽ ἐπὶ πάσῃ δρυί (‘but upon every oak’), vocalizing the consonants אלה as אֵלָה (‘terebinth / oak’) rather than demonstrative אֵלֶּה (‘these’)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "JER-02-P5",
+      "is_poetry": true,
+      "analytical": "you say, ‘Because I am-innocent,\nsurely his anger has turned-back from me.’\nBehold, I [am] entering-into-judgment with you\nbecause of your saying, ‘I have not sinned.’",
+      "literary": "you still say, ‘I am innocent;\nsurely his anger has turned away from me.’\nSee, I am bringing you to judgment\nbecause you say, ‘I have not sinned.’",
+      "dynamic": "you still insist, ‘I am innocent;\nsurely his anger has turned away from me.’\nLook, I am putting you on trial\nbecause you claim, ‘I have not sinned.’",
+      "exegetical_note": "Exposes Judah’s hardened self-justification: Niphal נִקֵּיתִי (‘I am acquitted / innocent’, נָקָה H5352) echoes נְקִיִּים (‘innocent’) of v. 34 with bitter irony, claiming Yahweh’s wrath has already turned back (שָׁב, H7725). Yahweh responds with Niphal participle נִשְׁפָּט (שָׁפַט H8199, ‘enter into litigation / bring to judgment’; cf. 25:31; Ezek 20:35) specifically because of Judah’s brazen denial לֹא חָטָאתִי (‘I have not sinned’)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "JER-02-P5",
+      "is_poetry": true,
+      "analytical": "How much you gad-about\nto change your way!\nAlso by Egypt you will be-put-to-shame,\njust as you were put-to-shame by Assyria.",
+      "literary": "How lightly you go about\nchanging your course!\nYou will be put to shame by Egypt as well,\njust as you were put to shame by Assyria.",
+      "dynamic": "How cheaply you flit back and forth,\nconstantly shifting your alliances!\nEgypt will disappoint and shame you,\njust as Assyria shamed you before.",
+      "exegetical_note": "Rebukes Judah’s fickle foreign policy of oscillating between Assyrian and Egyptian patrons (cf. v. 18; Hos 7:11). The verb תֵּזְלִי (Qal imperfect of אָזַל H235, ‘go about / gad about’, an Aramaic-colored verb; some connect it to זָלַל ‘be cheap / make light of’, matching Swete LXX κατεφρόνησας ‘you despised’) pairs with Piel לְשַׁנּוֹת (‘to change / alter’, שָׁנָה H8138; Swete LXX δευτερῶσαι ‘repeat’). Note that Swete LXX merges the entirety of MT v. 37 into the end of v. 36 (ending the Greek chapter at 2:36)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "JER-02-P5",
+      "is_poetry": true,
+      "analytical": "Also from this-one you will go-out\nwith your hands upon your head,\nfor YHWH has rejected those-in-whom-you-trust,\nand you will not succeed through them.”",
+      "literary": "From there too you will come out\nwith your hands laid on your head,\nfor Yahweh has rejected those in whom you trust,\nand you will not prosper by them.”",
+      "dynamic": "From Egypt too you will come away\nwith your hands clasped over your head in grief,\nfor Yahweh has rejected the allies you rely on,\nand you will gain no success through them.”",
+      "exegetical_note": "Closes the chapter’s indictment with an image of humiliated defeat: walking out with יָדַיִךְ עַל־רֹאשֵׁךְ (‘your hands upon your head’), the ancient gesture of acute grief and captivity (cf. 2 Sam 13:19). The verb מָאַס (‘reject / spurn’, H3988 I) pronounces Yahweh’s verdict on Judah’s מִבְטַחַיִךְ (‘objects of confidence / trusted allies’, H4009). While v. 37 is empty as a separate numbered row in Swete LXX, its complete Greek text stands attached to the end of LXX 2:36 (ὅτι καὶ ἐντεῦθεν ἐξελεύσῃ, καὶ αἱ χεῖρές σου ἐπὶ τῆς κεφαλῆς σου· ὅτι ἀπώσατο Κύριος τὴν ἐλπίδα σου, καὶ οὐκ εὐοδωθήσῃ ἐν αὐτῇ)."
+    }
+  ]
+}

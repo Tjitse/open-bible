@@ -1,0 +1,200 @@
+{
+  "book_code": "DEU",
+  "book_name": "Deuteronomy",
+  "chapter": 13,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DEU-13-P1",
+      "title": "The Unalterable Word and the Miracle-Working False Prophet",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "DEU-13-P2",
+      "title": "Secret Enticement by Closest Kin or Friend",
+      "start_verse": 7,
+      "end_verse": 12
+    },
+    {
+      "id": "DEU-13-P3",
+      "title": "The Apostate Israelite City Devoted to Destruction",
+      "start_verse": 13,
+      "end_verse": 19
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DEU-13-P1",
+      "is_poetry": false,
+      "analytical": "Every word [thing] which I [am] commanding you [pl.], it you [pl.] shall keep to do; you [sg.] shall not add to it, and you [sg.] shall not diminish [take away] from it.",
+      "literary": "Every word I command you, take care to observe; do not add to it, and do not take away from it.",
+      "dynamic": "Be careful to obey everything I am commanding you. Do not add anything to it, and do not take anything away from it.",
+      "exegetical_note": "WLC paragraph start opening chapter 13 with the solemn canon-integrity safeguard echoing 4:2 verbatim (Hiphil תֹסֵף from יָסַף H3254 ‘add’ + Qal תִגְרַע from גָּרַע H1639 ‘diminish/take away’; echoed in Prov 30:6; Rev 22:18–19). Token #16 מִמֶּנּוּ is accurately 3ms (‘from it,’ referring back to singular כָּל־הַדָּבָר, locked H1697), unlike the mis-tagged identical form at 4:2. Displays Numeruswechsel from 2mp אֶתְכֶם / תִשְׁמְרוּ to 2ms תֹסֵף / תִגְרַע. CRITICAL WHOLE-CHAPTER SWETE LXX OFFSET (-1): Because English Bibles and Swete LXX number MT 13:1 as 12:32, every verse in MT chapter 13 corresponds to English/LXX verse (n - 1)—so MT 13:1 = Eng/LXX 12:32, MT 13:2 = Eng/LXX 13:1, through MT 13:19 = Eng/LXX 13:18! Consequently, in the ingested Swete LXX dataset for Deuteronomy 13, every Greek verse entry at slot 13:n (n = 1..18) holds Swete LXX 13:n (= MT 13:n+1), leaving slot 13:19 unpopulated. All apparatus citations in this chapter align strictly to the true MT-matched Swete LXX verse! CHAPTER AUDIT: Deuteronomy 13 comprises 19 prose verses (0 poetic), 328 WLC tokens, strictly 11× H3068 (יְהוָה), 14× H430 (אֱלֹהִים: 10× ‘God’ + 4× foreign ‘gods’ in vv. 3, 7, 8, 14), 1 Masoretic Ketiv/Qere pair (13:16), 3 WLC paragraph starts (vv. 1, 2, 13), and 18/19 Swete LXX entries shifted by -1. VERIFIED QUMRAN DSS BOUNDS FOR DEUTERONOMY 13 (DJD I, IX, XIV, MT numbering): 1QDeutᵃ (1Q4) is extant strictly at 13:1–6, 13–14; 4QDeutᶜ (4Q30) strictly at 13:5–7, 11–12, 16; and 4QpaleoDeutʳ (4Q45, Paleo-Hebrew) strictly at 13:19 (Eng 13:18). All Qumran manuscripts are lacunose at 13:8–10, 15, 17–18."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DEU-13-P1",
+      "is_poetry": false,
+      "analytical": "If a prophet or a dreamer of a dream arises in your [sg.] midst and gives to you [sg.] a sign or a wonder,",
+      "literary": "Should a prophet or a dreamer of dreams arise in your midst and present you with a sign or a wonder,",
+      "dynamic": "Suppose a prophet or a dreamer of dreams arises among you and gives you a sign or wonder,",
+      "exegetical_note": "WLC paragraph start launching the first of three escalating tests of covenant loyalty (Eng 13:1): the religious charismatic (vv. 2–6), the intimate family member or friend (vv. 7–12), and the entire apostate Israelite city (vv. 13–19). CRITICAL GLOSS OVERRIDES: Qal participle חֹלֵם comes from חָלַם II (locked H2492a, ‘dream / dreamer’), overriding automated OSHB homograph gloss ‘be healthy; strong’ (from H2492b); Qal יָקוּם (קוּם H6965, ‘arises’) overrides ‘Leb Qamay’; and both tokens of אוֹ (H176, ‘or’) override ‘desire.’ Pairs אוֹת (‘sign,’ H226) and מוֹפֵת (‘wonder/portent,’ H4159; cf. 4:34; 6:22; 7:19). Matches Swete LXX 13:1 (aligned to MT 13:2 under the -1 chapter offset: Ἐὰν δὲ ἀναστῇ ἐν σοὶ προφήτης ἢ ἐνυπνιαζόμενος τὸ ἐνύπνιον καὶ δῷ σοι σημεῖον ἢ τέρας). Extant in 1QDeutᵃ (1Q4, 13:1–6)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DEU-13-P1",
+      "is_poetry": false,
+      "analytical": "and the sign or the wonder comes-to-pass which he spoke to you [sg.], saying, “Let us go after other gods”—whom you [sg.] have not known—“and let us serve them,”",
+      "literary": "and that sign or wonder he spoke of comes to pass, and he says, “Let us go after other gods”—whom you have not known—“and let us serve them,”",
+      "dynamic": "and even if the sign or wonder he predicted actually comes true, and he urges you, “Let us follow other gods”—gods you have never known—“and worship them,”",
+      "exegetical_note": "Establishes the decisive Deuteronomic principle that theological fidelity to Yahweh always overrides raw supernatural phenomena: even an empirically verified miracle cannot validate apostasy (Eng 13:2; anticipating Matt 24:24; 2 Thess 2:9; 1 John 4:1; compare the empirical fulfillment test for Yahweh-claimants in 18:21–22). Moses inserts the parenthetical covenant reminder אֲשֶׁר לֹא־יְדַעְתָּם (‘whom you have not known,’ i.e., with whom Israel has no covenant history) directly inside the seducer’s cohortative summons (נֵלְכָה ... וְנָעָבְדֵם). MORPHOLOGICAL NOTE: Token #15 וְנָעָבְדֵם is tagged Hophal in OSHB (following the unusual Masoretic vocalization with qamets hatuf under the prefix consonant), yet syntactically functions as an active Qal cohortative/jussive (‘and let us serve them,’ with vowel assimilation before the guttural and object suffix; confirmed by Swete LXX active λατρεύσωμεν). Overrides automated gloss ‘rulers; judges’ on אֱלֹהִים אֲחֵרִים (H430, lowercase foreign ‘other gods’). Swete LXX 13:2 (at slot 13:2 under the -1 offset) shifts 2ms יְדַעְתָּם to 2mp οἴδατε and omits אַחֲרֵי. Extant in 1QDeutᵃ (1Q4)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DEU-13-P1",
+      "is_poetry": false,
+      "analytical": "you [sg.] shall not listen to [the] words of that prophet or to that dreamer of the dream, for YHWH your [pl.] God [is] testing you [pl.] to know whether you [pl.] [are] loving YHWH your [pl.] God with all your [pl.] heart and with all your [pl.] soul.",
+      "literary": "you shall not heed the words of that prophet or that dreamer of dreams; Yahweh your God is testing you, to learn whether you love Yahweh your God with all your heart and all your soul.",
+      "dynamic": "you must not listen to the words of that prophet or dreamer. Yahweh your God is testing you to find out whether you truly love Yahweh your God with all your heart and with all your soul.",
+      "exegetical_note": "Interprets the deceptive wonder within Yahweh’s sovereign providence (Eng 13:3): Piel participle מְנַסֶּה (נָסָה H5254, ‘is testing,’ cf. Gen 22:1; Deut 8:2, 16) reveals whether Israel truly loves Yahweh with the wholehearted devotion of the Shema (בְּכָל־לְבַבְכֶם וּבְכָל־נַפְשְׁכֶם, echoing 6:5 in plural 2mp after opening 2ms תִשְׁמַע!). Interrogative construction הֲיִשְׁכֶם אֹהֲבִים (יֵשׁ H3426 + locked Qal ptc. אָהַב H157) probes genuine, present allegiance. Overrides automated glosses ‘be healthy; strong’ on חוֹלֵם (H2492a, ‘dreamer’) and ‘desire’ on אוֹ (H176, ‘or’). Contains 2× H3068 and 2× H430. Swete LXX 13:3 (at slot 13:3 under the -1 offset) shifts תִשְׁמַע to 2mp ἀκούσεσθε, shifts the first ‘your God’ and ‘your heart’ from 2mp to 2ms σου, and omits Κύριον before the second ‘your God’ (τὸν θεὸν ὑμῶν). Extant in 1QDeutᵃ (1Q4)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DEU-13-P1",
+      "is_poetry": false,
+      "analytical": "After YHWH your [pl.] God you [pl.] shall walk, and him you [pl.] shall fear, and his commandments you [pl.] shall keep, and to his voice you [pl.] shall listen, and him you [pl.] shall serve, and to him you [pl.] shall cling [hold-fast].",
+      "literary": "Follow after Yahweh your God and revere him; keep his commandments and listen to his voice; serve him and cling to him.",
+      "dynamic": "You must follow Yahweh your God and revere him; keep his commands and obey his voice; serve him and hold fast to him.",
+      "exegetical_note": "A sixfold staccato confession of exclusive covenant devotion (Eng 13:4), fronting the divine object before every single verb for relentless rhetorical emphasis: walk after Yahweh, fear him (locked יָרֵא H3372), keep his commandments (locked מִצְוָה H4687 + שָׁמַר H8104), listen to his voice (שָׁמַע H8085), serve him (עָבַד H5647), and cling to him (locked דָּבַק H1692 with archaic paragogic nun תִדְבָּקוּן; cf. 4:4; 10:20; 11:22). Swete LXX 13:4 (at slot 13:4 under the -1 offset) condenses the six clauses to four, omitting ‘keep his commandments’ and ‘serve him.’ Contains H3068 and H430. Extant in both 1QDeutᵃ (1Q4) and 4QDeutᶜ (4Q30, 13:5–7)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DEU-13-P1",
+      "is_poetry": false,
+      "analytical": "And that prophet or that dreamer of the dream shall be put-to-death, for he spoke rebellion [apostasy] against YHWH your [pl.] God—the one bringing you [pl.] out from [the] land of Egypt and the one ransoming [redeeming] you [sg.] from [the] house of slaves—to thrust [drive] you [sg.] from the way in which YHWH your [sg.] God commanded you [sg.] to walk. So you [sg.] shall purge [sweep-away] the evil from your [sg.] midst.",
+      "literary": "And that prophet or dreamer of dreams shall be put to death, for he spoke rebellion against Yahweh your God—who led you out of the land of Egypt and redeemed you from the house of slavery—trying to thrust you from the path Yahweh your God commanded you to walk. Thus you shall purge the evil from your midst.",
+      "dynamic": "That prophet or dreamer must be put to death, because he preached rebellion against Yahweh your God—who rescued you from the land of Egypt and redeemed you from the house of slavery—trying to push you off the path Yahweh your God commanded you to walk. You must purge this evil from among you.",
+      "exegetical_note": "Pronounces the capital sentence for treason against Israel’s divine Redeemer (Eng 13:5): דִבֶּר־סָרָה (‘spoke rebellion/apostasy,’ סָרָה H5627, recurring in 19:16; Jer 28:16; 29:32), aimed at thrusting Israel off the covenant path (Hiphil לְהַדִּיחֲךָ from נָדַח H5080). Combines Exodus deliverance (הַמּוֹצִיא, 2mp) with locked redemption language (וְהַפֹּדְךָ, פָּדָה H6299, shifting instantaneously to 2ms!) from the ‘house of slavery’ (מִבֵּית עֲבָדִים, overriding automated gloss ‘between’ on בַּיִת H1004a). CRITICAL GLOSS OVERRIDES: Piel weqatal וּבִעַרְתָּ (בָּעַר I H1197a, ‘purge / sweep away’) MUST override automated OSHB homograph gloss ‘be brutish; be stupid’ (from H1197b); חֹלֵם (H2492a, ‘dreamer’) overrides ‘be healthy’; and אוֹ (H176, ‘or’) overrides ‘desire.’ Introduces the first of 9 occurrences in chapters 12–26 of the iconic purge refrain וּבִעַרְתָּ הָרָע מִקִּרְבֶּךָ (Swete LXX 13:5, at slot 13:5 under the -1 offset: καὶ ἀφανιεῖς τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν; compare Paul’s citation of the same personal rendering τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν in 1 Cor 5:13, using ἐξάρατε from the parallel LXX verses such as 17:7; 21:21; 22:21!). Contains 2× H3068 and 2× H430. Extant in 1QDeutᵃ (1Q4, ending its 13:1–6 segment) and 4QDeutᶜ (4Q30)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DEU-13-P2",
+      "is_poetry": false,
+      "analytical": "If your [sg.] brother, [the] son of your [sg.] mother, or your [sg.] son, or your [sg.] daughter, or [the] wife of your [sg.] bosom, or your [sg.] friend who [is] as your [sg.] [own] soul, entices you [sg.] in secret, saying, “Let us go and serve other gods”—whom you [sg.] have not known, you [sg.] nor your [sg.] fathers,",
+      "literary": "Should your brother, your mother’s own son, or your son or daughter, or the wife of your embrace, or your friend who is like your own soul entice you in secret, urging, “Let us go and serve other gods”—gods neither you nor your fathers have known,",
+      "dynamic": "Suppose your own brother, your mother’s son, or your son or daughter, or the wife you hold in your embrace, or your closest friend who is like your own self secretly tries to entice you, urging, “Let us go and worship other gods”—gods that neither you nor your ancestors have ever known,",
+      "exegetical_note": "Escalates from a public prophet to Israel’s most cherished private bonds (Eng 13:6): a full uterine brother (אָחִיךָ בֶן־אִמֶּךָ, the closest sibling tie in a polygynous household), son, daughter, ‘wife of your bosom/embrace’ (אֵשֶׁת חֵיקֶךָ, חֵיק H2436; cf. 28:54, 56), or bosom friend ‘who is as your own soul’ (רֵעֲךָ אֲשֶׁר כְּנַפְשְׁךָ, locked נֶפֶשׁ H5315; cf. 1 Sam 18:1, 3), enticing secretly (Hiphil יְסִיתְךָ from סוּת H5496 + בַּסֵּתֶר H5643). SIGNIFICANT TEXT-CRITICAL VARIANT: Whereas MT reads simply ‘your brother, the son of your mother,’ Swete LXX 13:6 (at slot 13:6 under the -1 offset: ἐκ πατρός σου ἢ ἐκ μητρός σου), SP (בן אביך או בן אמך), and 4QDeutᶜ (4Q30) expand to ‘son of your father or son of your mother,’ broadening coverage to paternal half-brothers. Overrides automated glosses ‘desire’ on all four tokens of אוֹ (H176, ‘or’) and ‘rulers; judges’ on אֱלֹהִים אֲחֵרִים (H430, lowercase foreign ‘other gods’). 4QDeutᶜ (4Q30) reaches the end of its 13:5–7 segment at 13:7."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DEU-13-P2",
+      "is_poetry": false,
+      "analytical": "from [the] gods of the peoples who [are] around you [pl.], the ones near to you [sg.] or the ones far from you [sg.], from [one] end of the earth even to [the other] end of the earth—",
+      "literary": "among the gods of the surrounding peoples, near you or distant from you, from one end of the earth to the other—",
+      "dynamic": "any of the gods of the surrounding peoples, whether near you or far away, from one end of the earth to the other—",
+      "exegetical_note": "Excludes every foreign pantheon without geographic exception—both neighboring Canaanite and Transjordanian deities (‘near to you’) and distant imperial cults (‘far from you,’ framed by the cosmic merism מִקְצֵה הָאָרֶץ וְעַד־קְצֵה הָאָרֶץ ‘from one end of the earth to the other,’ echoing 4:32; 28:64; Eng 13:7). Overrides automated glosses ‘rulers; judges’ on מֵאֱלֹהֵי (H430, lowercase foreign ‘gods’), ‘kinsman’ on הָעַמִּים (H5971, ‘the peoples’), and ‘desire’ on אוֹ (H176, ‘or’). Displays rapid Numeruswechsel from 2mp סְבִיבֹתֵיכֶם to 2ms אֵלֶיךָ / מִמֶּךָּ. Matches Swete LXX 13:7 (stored at slot 13:7 under the -1 offset). All Qumran scrolls are lacunose across 13:8–10."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DEU-13-P2",
+      "is_poetry": false,
+      "analytical": "you [sg.] shall not consent to him, and you [sg.] shall not listen to him, and your [sg.] eye shall not pity him, and you [sg.] shall not spare [him], and you [sg.] shall not conceal [cover over] him.",
+      "literary": "do not consent to him or listen to him; let your eye show him no pity, and do not spare or conceal him.",
+      "dynamic": "do not consent to him or listen to him. Show no pity; neither spare him nor cover for him.",
+      "exegetical_note": "Stacks five forceful negative commands (5× לֹא) to foreclose any sentimental loyalty that would shelter treason against Yahweh (Eng 13:8): never consent (אָבָה H14), never listen (שָׁמַע H8085), let your eye show no pity (חוּס H2347 + עַיִן H5869, overriding automated gloss ‘spring’), never spare (חָמַל H2550), and never cover up or shield him (Piel כָּסָה H3680). Swete LXX 13:8 (stored at slot 13:8 under the -1 offset) translates תַחְמֹל unusually as οὐκ ἐπιποθήσεις (‘you shall not yearn for’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DEU-13-P2",
+      "is_poetry": false,
+      "analytical": "Rather, killing you [sg.] shall surely kill him; your [sg.] hand shall be against him first to put him to death, and [the] hand of all the people afterward.",
+      "literary": "Instead, you shall surely put him to death. Your own hand shall strike against him first to execute him, and then the hand of all the people.",
+      "dynamic": "Instead, you must surely put him to death. Your own hand must be the first raised against him to execute him, and then the hands of all the people.",
+      "exegetical_note": "MAJOR TEXT-CRITICAL VARIANT (Eng 13:9): MT reads the emphatic Qal infinitive absolute + finite verb כִּי הָרֹג תַּהַרְגֶנּוּ (הָרַג H2026, ‘Rather, killing you shall surely kill him’), whereas Swete LXX 13:9 (aligned to MT 13:10 under the -1 chapter offset!) reads ἀναγγέλλων ἀναγγελεῖς περὶ αὐτοῦ (‘reporting you shall surely report concerning him’), reflecting Hebrew הַגֵּד תַּגִּיד עָלָיו—either a graphic ר/ד interchange or an intentional legal clarification guarding against private vigilantism by requiring formal judicial denunciation before communal stoning! Consistent with Charter §5.2, all three primary tiers translate MT faithfully while flagging the major LXX variant here. Note also that Swete LXX pluralizes ‘hand’ (יָדְךָ / יַד) to αἱ χεῖρές (‘hands’). Requiring the accuser’s hand first (בָרִאשׁוֹנָה) and all the people’s hand afterward (בָּאַחֲרֹנָה, overriding automated gloss ‘kinsman’ on הָעָם H5971) anticipates the capital-witness accountability rule of 17:7 (echoed in John 8:7). All Qumran scrolls are lacunose at 13:10."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DEU-13-P2",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall stone him with stones so that he dies, because he sought to thrust [drive] you [sg.] away from YHWH your [sg.] God, the one bringing you [sg.] out from [the] land of Egypt, from [the] house of slaves.",
+      "literary": "You shall stone him with stones so that he dies, for he tried to drive you away from Yahweh your God, who led you out of the land of Egypt, from the house of slavery.",
+      "dynamic": "Stone him to death, because he tried to turn you away from Yahweh your God, who rescued you from the land of Egypt, out of the house of slavery.",
+      "exegetical_note": "Specifies communal execution by stoning (Qal סָקַל H5619 + אֶבֶן H68, Eng 13:10; cf. 17:5; 21:21; 22:21, 24) and anchors the gravity of the offense once again in Yahweh’s Exodus liberation from the ‘house of slavery’ (מִבֵּית עֲבָדִים, overriding automated glosses ‘between’ on בַּיִת H1004a and ‘forasmuch as’ on מֵעַל H5921). Swete LXX 13:10 (stored at slot 13:10 under the -1 offset) shifts 2ms וּסְקַלְתּוֹ (‘you shall stone him’) to 3pl λιθοβολήσουσιν (‘they shall stone him’), underscoring collective judicial execution. Contains H3068 and H430. Extant in 4QDeutᶜ (4Q30, 13:11–12)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DEU-13-P2",
+      "is_poetry": false,
+      "analytical": "And all Israel shall hear and fear, and they shall not add [again] to do according to this evil thing in your [sg.] midst.",
+      "literary": "Then all Israel shall hear and fear, and never again commit an evil deed like this in your midst.",
+      "dynamic": "Then all Israel will hear of it and be filled with fear, and no one among you will ever commit such an evil act again.",
+      "exegetical_note": "Introduces Deuteronomy’s first occurrence of the fourfold public-deterrence refrain (Eng 13:11; recurring at 17:13; 19:20; 21:21): ‘all Israel shall hear and fear’ (יִשְׁמְעוּ וְיִרָאוּן, locked שָׁמַע H8085 + יָרֵא H3372 with archaic paragogic nun -ûn). Idiom לֹא־יוֹסִפוּ לַעֲשׂוֹת (Hiphil יָסַף H3254 + עָשָׂה H6213, lit. ‘shall not add to do’) means ‘shall never again do.’ Overrides automated gloss ‘Ēl persisteth’ on יִשְׂרָאֵל (H3478). Swete LXX 13:11 (at slot 13:11 under the -1 offset) adds ἔτι (‘any longer’) and shifts 2ms בְּקִרְבֶּךָ to 2mp ἐν ὑμῖν. 4QDeutᶜ (4Q30) reaches the end of its 13:11–12 segment here."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DEU-13-P3",
+      "is_poetry": false,
+      "analytical": "If you [sg.] hear concerning one of your [sg.] cities which YHWH your [sg.] God [is] giving to you [sg.] to dwell there, saying,",
+      "literary": "If word reaches you about one of the cities Yahweh your God is giving you to inhabit,",
+      "dynamic": "Suppose you hear a report about one of the towns Yahweh your God is giving you to live in,",
+      "exegetical_note": "WLC paragraph start opening the third and most severe apostasy scenario (Eng 13:12): the defection of an entire Israelite town (vv. 13–19). Preposition בְּ on בְּאַחַת עָרֶיךָ functions either locatively (‘in one of your cities’) or topically (‘concerning/about one of your cities’), introducing the circulating report quoted in v. 14 via infinitive לֵאמֹר (rendered naturally as indirect speech in OLV/ODV while OAV preserves the nested Hebrew speech frame). Matches Swete LXX 13:12 (stored at slot 13:12 under the -1 offset). Contains H3068 and H430. Extant in 1QDeutᵃ (1Q4, 13:13–14)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DEU-13-P3",
+      "is_poetry": false,
+      "analytical": "“Men, sons of worthlessness, have gone-out from your [sg.] midst and have thrust [led] astray [the] inhabitants of their city, saying, ‘Let us go and serve other gods’”—whom you [pl.] have not known—",
+      "literary": "that worthless men have gone out from your midst and led the inhabitants of their city astray, urging, “Let us go and serve other gods”—gods you have not known—",
+      "dynamic": "that worthless scoundrels have emerged from among you and led the residents of their town astray by urging, “Let us go and worship other gods”—gods you have never known—",
+      "exegetical_note": "First canonical appearance of the famous Hebrew idiom בְּנֵי־בְלִיַּעַל (בֵּן H1121 + בְּלִיַּעַל H1100, lit. ‘sons of worthlessness / ruin,’ i.e., ‘worthless scoundrels’; Eng 13:13; recurring in Judg 19:22; 1 Sam 2:12; 1 Kgs 21:10, and later personified as the demonic adversary Belial/Beliar in Qumran literature and 2 Cor 6:15). Swete LXX 13:13 (stored at slot 13:13 under the -1 offset) translates בְּנֵי־בְלִיַּעַל as ἄνδρες παράνομοι (‘lawless men’), shifts 2ms מִקִּרְבֶּךָ to 2mp ἐξ ὑμῶν, inserts πάντας (‘all’), and reads τὴν γῆν αὐτῶν (‘their land’) instead of MT עִירָם (‘their city’). Overrides automated gloss ‘rulers; judges’ on אֱלֹהִים אֲחֵרִים (H430, lowercase foreign ‘other gods’). 1QDeutᵃ (1Q4) reaches the end of its ch. 13 extant text at 13:14."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DEU-13-P3",
+      "is_poetry": false,
+      "analytical": "then you [sg.] shall inquire and search-out and ask thoroughly; and behold, [if it is] truth, established [is] the matter, this abomination [detestable-thing] has been done in your [sg.] midst,",
+      "literary": "then you shall inquire, search out, and question thoroughly. If indeed it proves true and established that this abomination has been committed in your midst,",
+      "dynamic": "then you must investigate, search carefully, and question thoroughly. If the report proves true and certain—that this detestable act has actually been committed among you—",
+      "exegetical_note": "Requires rigorous, methodical judicial verification before any action may be taken against an accused town (Eng 13:14; cf. Josh 22:11–34, where a careful fact-finding delegation averted civil war!). Three synonymous investigative weqatal verbs—וְדָרַשְׁתָּ (דָּרַשׁ H1875), וְחָקַרְתָּ (חָקַר H2713), and וְשָׁאַלְתָּ (שָׁאַל H7592)—are intensified by adverbial Hiphil infinitive absolute הֵיטֵב (יָטַב H3190, ‘thoroughly/well’), followed by double evidentiary confirmation אֱמֶת נָכוֹן הַדָּבָר (‘truth, established is the matter’; cf. 17:4). Locked noun הַתּוֹעֵבָה (H8441) designates corporate idolatry as an abomination. Swete LXX 13:14 (at slot 13:14 under the -1 offset) condenses the three inquiry verbs into two (ἐρωτήσεις καὶ ἐραυνήσεις σφόδρα) and pluralizes בְּקִרְבֶּךָ to ἐν ὑμῖν. All Qumran scrolls are lacunose at 13:15."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DEU-13-P3",
+      "is_poetry": false,
+      "analytical": "striking you [sg.] shall surely strike [the] inhabitants of that city by [the] mouth [edge] of [the] sword, devoting-to-destruction [placing-under-the-ban] it and all that [is] in it, and its livestock, by [the] mouth [edge] of [the] sword.",
+      "literary": "you shall surely strike down the inhabitants of that city with the edge of the sword, devoting it to complete destruction—everything that is in it and its livestock—with the edge of the sword.",
+      "dynamic": "you must surely put the residents of that town to the sword, completely destroying the town, everything in it, and even its livestock with the sword.",
+      "exegetical_note": "Startlingly applies the exact same חֵרֶם (‘complete destruction / sacred ban,’ locked Hiphil inf. abs. הַחֲרֵם from חָרַם H2763, acting imperativally) mandated against Canaanite cities (7:2; 20:16–17) to an apostate Israelite city (Eng 13:15), proving that covenant fidelity—not ethnic privilege—defines Israel’s moral standing before Yahweh. Opens with emphatic Hiphil inf. abs. + yiqtol הַכֵּה תַכֶּה (נָכָה H5221) framed by repeated לְפִי־חָרֶב (lit. ‘to the mouth [edge] of the sword’). MASORETIC KETIV/QERE (sole K/Q pair in ch. 13): Ketiv writes masculine demonstrative orthography ההוא (reflecting the archaic Pentateuchal epicene pronoun הוא), whereas Qere vocalizes and writes explicit feminine הַהִיא (‘that [city],’ agreeing grammatically with feminine הָעִיר). Per Charter §5.2, all three primary tiers follow Qere הַהִיא, supported by SP (ההיא) and Swete LXX 13:15 (aligned to MT 13:16 under the -1 offset: ἐν τῇ γῇ ἐκείνῃ ‘in that land,’ mirroring ‘land’ from LXX v. 13 and omitting the final clause וְאֶת־בְּהֶמְתָּהּ לְפִי־חָרֶב ‘and its livestock by the edge of the sword’!). Extant in 4QDeutᶜ (4Q30, 13:16)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DEU-13-P3",
+      "is_poetry": false,
+      "analytical": "And all its plunder you [sg.] shall gather into [the] midst of its open-square, and you [sg.] shall burn with fire the city and all its plunder as a whole-burnt-offering to YHWH your [sg.] God; and it shall be a mound of eternity [everlasting-ruin]—it shall not be built again.",
+      "literary": "You shall gather all its plunder into the middle of its public square and burn the city and all its plunder with fire as a whole burnt offering to Yahweh your God. It shall remain a ruin mound forever; it shall never be rebuilt.",
+      "dynamic": "Gather all its plunder into the middle of the town square and completely burn the town and all its plunder with fire as a whole burnt offering to Yahweh your God. It must remain a mound of ruins forever and never be rebuilt.",
+      "exegetical_note": "Removes every economic incentive for false accusation against a rival town by ordering all spoils (שָׁלָל H7998) piled in the public square (רְחֹב H7339) and consumed by fire as כָּלִיל לַיהוָה אֱלֹהֶיךָ (Eng 13:16; כָּלִיל H3632, technical sacrificial noun ‘whole burnt offering,’ cf. Lev 6:15–16 [Eng 6:22–23]; 1 Sam 7:9; Ps 51:21—Swete LXX 13:16, at slot 13:16 under the -1 offset, renders πανδημεὶ ‘wholly/with all its people’). The incinerated town becomes תֵּל עוֹלָם (‘an everlasting mound/ruin,’ תֵּל H8510 + עוֹלָם H5769, the ancient Near Eastern tel of ruined layers, echoed of Ai in Josh 8:28; Swete LXX renders ἀοίκητος εἰς τὸν αἰῶνα ‘uninhabited forever’). Contains H3068 and H430. All Qumran scrolls are lacunose at 13:17–18."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DEU-13-P3",
+      "is_poetry": false,
+      "analytical": "And nothing of the devoted-thing [ban] shall cling to your [sg.] hand, so that YHWH may turn from [the] burning of his anger and give to you [sg.] compassion [mercy], and have-compassion on you [sg.], and multiply you [sg.], just as he swore to your [sg.] fathers,",
+      "literary": "Nothing devoted to destruction shall cling to your hand, so that Yahweh may turn back from his burning anger, grant you mercy, show you compassion, and multiply you as he swore to your fathers,",
+      "dynamic": "Nothing set apart for destruction may cling to your hands, so that Yahweh will turn away from his fierce anger, show you mercy, have compassion on you, and multiply your numbers, just as he swore to your ancestors—",
+      "exegetical_note": "Creates a sharp lexical antithesis with v. 5 (Eng 13:17): Israel must cling (דָּבַק locked H1692) to Yahweh alone, never allowing anything from the devoted things (הַחֵרֶם, locked H2764; cf. 7:26 and Achan’s sin in Josh 6:18; 7:1) to cling to its hand (לֹא־יִדְבַּק בְּיָדְךָ מְאוּמָה). CRITICAL GLOSS OVERRIDE: Plural noun רַחֲמִים (H7356, ‘compassion / mercy,’ cognate with Piel verb וְרִחַמְךָ ‘and have compassion on you,’ H7355; Swete LXX 13:17, at slot 13:17 under the -1 offset: δώσει σοι ἔλεος καὶ ἐλεήσει σε) MUST override the automated OSHB literal root gloss ‘womb.’ Covenant faithfulness averts divine wrath (חֲרוֹן אַפּוֹ, H2740 + H639) and preserves the patriarchal promise of multiplication (Hiphil וְהִרְבֶּךָ, רָבָה H7235). Contains H3068."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DEU-13-P3",
+      "is_poetry": false,
+      "analytical": "when you [sg.] listen to [the] voice of YHWH your [sg.] God, to keep all his commandments which I [am] commanding you [sg.] today, to do what [is] right in [the] eyes of YHWH your [sg.] God.",
+      "literary": "when you listen to the voice of Yahweh your God, observing all his commandments that I command you today, and doing what is right in the eyes of Yahweh your God.",
+      "dynamic": "provided you obey the voice of Yahweh your God, keeping all the commands I am commanding you today and doing what is right in the sight of Yahweh your God.",
+      "exegetical_note": "Closes the chapter’s three loyalty laws (Eng 13:18) by circling back to the concluding refrain of 12:25, 28: listening to Yahweh’s voice (locked שָׁמַע H8085), keeping all his commandments (שָׁמַר H8104 + מִצְוָה H4687), and doing הַיָּשָׁר בְּעֵינֵי יְהוָה אֱלֹהֶיךָ (‘what is right in the eyes of Yahweh your God’; overriding automated gloss ‘spring’ on עֵינֵי H5869). Contains 2× H3068 and 2× H430. SWETE LXX -1 OFFSET TAIL: Because Swete LXX numbers MT 13:1 as 12:32, slot 13:19 in the Swete LXX dataset is unpopulated, while the Greek text corresponding to MT 13:19 stands at Swete LXX 13:18, where LXX expands ‘what is right’ to τὸ ἀρεστὸν καὶ τὸ καλὸν (‘what is pleasing and good,’ harmonizing with 12:28). Extant in 4QpaleoDeutʳ (4Q45, DJD IX, Paleo-Hebrew—its sole extant verse in ch. 13)."
+    }
+  ]
+}

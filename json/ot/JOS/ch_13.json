@@ -1,0 +1,320 @@
+{
+  "book_code": "JOS",
+  "book_name": "Joshua",
+  "chapter": 13,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JOS-13-P1",
+      "title": "The Land Still Remaining to Be Possessed",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "JOS-13-P2",
+      "title": "Transjordan Allotments: Reuben, Gad, and Half-Manasseh",
+      "start_verse": 8,
+      "end_verse": 33
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JOS-13-P1",
+      "is_poetry": false,
+      "analytical": "Now Joshua was old, advanced [gone] in days; and YHWH said to him, “You [sg.] have grown-old, you [sg.] have advanced [gone] in days, yet the land remains very much to possess it.",
+      "literary": "Joshua had grown old, far along in years, and Yahweh spoke to him: “You are old and far along in years, yet a great deal of the land remains to be possessed.",
+      "dynamic": "By this time Joshua had grown old and advanced in years. Yahweh said to him, “You are now advanced in age, yet a vast amount of land still remains to be conquered and settled.",
+      "exegetical_note": "WLC opens the first Masoretic paragraph break of Joshua 13, launching the entire second half of the book: the tribal division of Canaan (chs. 13–21). CHAPTER AUDIT, MISSING-LXX MAP & VERIFIED QUMRAN BOUNDS FOR JOSHUA 13: 33 strictly prose verses (0 poetic verses, 0 line breaks), 439 WLC tokens, strictly 4× H3068 (יְהוָה: vv. 1, 8, 14, 33), 0× H3069, 2× H430 (both capitalized ‘God’: vv. 14, 33), 0 Masoretic Ketiv/Qere pairs, 4 WLC paragraph starts (vv. 1, 15, 24, 33), and 32/33 Swete LXX aligned (1 missing-LXX verse: v. 33 is omitted in Swete LXX [Codex Vaticanus], having already absorbed its substance into v. 14). Verified Qumran DSS bounds (DJD XIV): zero Qumran biblical fragments survive in Joshua 13 (4QJoshᵃ [4Q47] and 4QJoshᵇ [4Q48] preserve no verses from ch. 13). Idiom זָקֵן בָּא בַּיָּמִים (literally ‘old, gone into the days,’ cf. Gen 18:11; 24:1; Josh 23:1) contrasts Joshua’s advancing age with the unfinished territorial mandate (Niphal נִשְׁאֲרָה from שָׁאַר H7604 + adverbial infinitive הַרְבֵּה־מְאֹד ‘exceedingly much’). Opens Yahweh’s direct speech running continuously from v. 1 through v. 7. Contains 1× H3068 (יְהוָה, 1st of 4× in ch. 13) and locked אֶרֶץ (H776)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JOS-13-P1",
+      "is_poetry": false,
+      "analytical": "This [is] the land that remains: all [the] regions [circuits] of the Philistines and all the Geshurites;",
+      "literary": "This is the land still left: every region of the Philistines and the whole domain of the Geshurites,",
+      "dynamic": "This is the territory that still remains: all the districts of the Philistines and all the land of the Geshurites—",
+      "exegetical_note": "Begins the geographic inventory of unconquered coastal and northern enclaves (vv. 2–6), using locked אֶרֶץ (H776) and Niphal participle הַנִּשְׁאָרֶת (‘that remains,’ H7604). Plural construct גְּלִילוֹת (גְּלִילָה H1552, ‘circuits / districts / regions’; Swete LXX ὅρια) designates the Philistine coastal plain. Collective singular הַגְּשׁוּרִי (‘the Geshurites,’ H1651) here denotes the southern Geshurites bordering Philistia and the Negeb toward Egypt (cf. 1 Sam 27:8), distinct from the northern Aramean Geshurites of Bashan in 12:5 and 13:11, 13. Note Swete LXX adds καὶ ὁ Χαναναῖος (‘and the Canaanite’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JOS-13-P1",
+      "is_poetry": false,
+      "analytical": "from the Shihor, which [is] before [east of] Egypt, even to [the] border of Ekron northward—to the Canaanites it is reckoned—five lords [rulers] of [the] Philistines: the Gazites, and the Ashdodites, the Ashkelonites, the Gittites, and the Ekronites; also the Avvim,",
+      "literary": "from the Shihor east of Egypt northward to the border of Ekron (reckoned as Canaanite territory), held by the five lords of the Philistines—Gazites, Ashdodites, Ashkelonites, Gittites, and Ekronites—as well as the Avvim,",
+      "dynamic": "stretching from the Shihor River east of Egypt northward to the border of Ekron, territory counted as belonging to the Canaanites. This area includes the five rulers of the Philistines—those of Gaza, Ashdod, Ashkelon, Gath, and Ekron—as well as the Avvim",
+      "exegetical_note": "Defines the Philistine pentapolis along the southwestern coastal strip. Toponym הַשִּׁיחוֹר (‘the Shihor,’ H7883, situated עַל־פְּנֵי מִצְרַיִם ‘in front of / east of Egypt’) designates either the easternmost Pelusiac branch of the Nile or the Brook of Egypt (Wadi el-Arish; note Swete LXX misreads ἀπὸ τῆς ἀοικήτου ‘from the uninhabited [wilderness]’). LOCKED GLOSSARY COMPLIANCE: (1) Niphal תֵּחָשֵׁב (locked חָשַׁב H2803, ‘reckon / count’) clarifies that the Philistine coast fell legally within Israel’s Canaanite land grant; (2) חֲמֵשֶׁת סַרְנֵי פְלִשְׁתִּים (locked סֶרֶן H5633, ‘lord / ruler [of the Philistines]’; Swete LXX πέντε σατραπίαις ‘five satrapies’) introduces the distinctive Aegean/Philistine loanword seren (cognate with Greek tyrannos) reserved exclusively for the five rulers of Gaza, Ashdod, Ashkelon, Gath, and Ekron (cf. Judg 3:3; 16:5; 1 Sam 5–6). Final gentilic וְהָעַוִּים (‘the Avvim,’ H5757) recalls the pre-Philistine southern coastal population displaced by the Caphtorites (Deut 2:23)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JOS-13-P1",
+      "is_poetry": false,
+      "analytical": "in [from] the south; all [the] land of the Canaanites, and Mearah which [belongs] to the Sidonians, as-far-as Aphek, to [the] border of the Amorites;",
+      "literary": "to the south; all the land of the Canaanites, plus Mearah belonging to the Sidonians, as far as Aphek and the Amorite frontier;",
+      "dynamic": "in the south. Also remaining is all the land of the Canaanites, together with Mearah belonging to the Sidonians, extending north to Aphek and the border of the Amorites,",
+      "exegetical_note": "Opening adverbial מִתֵּימָן (‘from/in the south,’ H8486) stands in MT at the start of v. 4, though many interpreters read it syntactically with the Avvim at the end of v. 3 (‘the Avvim in the south,’ cf. Swete LXX ἐκ Θαιμάν). Moves northward to Phoenician/Lebanese territory using locked אֶרֶץ (H776): מְעָרָה (‘Mearah,’ H4632, overriding raw gloss ‘cave’—a Phoenician stronghold near Sidon; Swete LXX reads ἐναντίον Γάζης ‘opposite Gaza’) up to northern Aphek (אֲפֵקָה, H663 with directional הָ, modern Afqa in Lebanon) and the Amorite frontier (Amurru in northern Syria/Lebanon)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JOS-13-P1",
+      "is_poetry": false,
+      "analytical": "and the land of the Gebalites, and all Lebanon toward [the] rising of the sun, from Baal-gad beneath Mount Hermon to Lebo-hamath [the entrance of Hamath].",
+      "literary": "along with the land of the Gebalites and all of Lebanon toward the rising sun, from Baal-gad beneath Mount Hermon up to Lebo-hamath.",
+      "dynamic": "along with the territory of the Gebalites and all of eastern Lebanon, stretching from Baal-gad at the foot of Mount Hermon all the way to Lebo-hamath.",
+      "exegetical_note": "Reaches the ideal northern limit of the promised land (cf. Num 34:8; Judg 3:3). Phrase וְהָאָרֶץ הַגִּבְלִי (‘and the land of the Gebalites,’ locked אֶרֶץ H776 + gentilic הַגִּבְלִי H1382, people of Gebal/Byblos on the Phoenician coast) exhibits the rare syntactic pattern of an articular head noun followed by a gentilic (note Swete LXX garbles it into Γαλιὰθ Φυλιστιείμ ‘Goliath of the Philistines’!). Toponym לְבוֹא חֲמָת (‘Lebo-hamath,’ H935 + H2574, literally ‘entrance of Hamath’ or proper name Lebo near Hamath in the Beqa Valley; Swete LXX τῆς εἰσόδου Ἑμάθ) marks Israel’s classic northernmost boundary marker."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JOS-13-P1",
+      "is_poetry": false,
+      "analytical": "All [the] inhabitants of the hill-country from Lebanon to Misrephoth-mayim—all [the] Sidonians—I myself will drive them out from before [the] sons of Israel; only allot [cause-to-fall] it to Israel as an inheritance, just-as I have commanded you [sg.].",
+      "literary": "Every inhabitant of the hill country from Lebanon to Misrephoth-mayim—all the Sidonians—I myself will dispossess ahead of the people of Israel. Your part is only to assign it by lot to Israel as an inheritance, just as I commanded you.",
+      "dynamic": "As for all the people living in the highlands from Lebanon to Misrephoth-mayim—all the Sidonians—I myself will drive them out ahead of the Israelites. Your task is simply to apportion the land by lot to Israel as their inheritance, just as I commanded you.",
+      "exegetical_note": "Combines divine promise with administrative command. Emphatic independent pronoun אָנֹכִי (‘I myself’) before Hiphil yiqtol אוֹרִישֵׁם (יָרַשׁ H3423, ‘dispossess / drive out’; Swete LXX ἐξολεθρεύσω) pledges Yahweh’s ongoing action beyond Joshua’s lifetime. Imperative הַפִּלֶהָ (Hiphil of נָפַל H5307 with 3fs suffix referring to ‘the land,’ literally ‘cause it to fall [by lot],’ cf. 23:4; Ezek 45:1; Swete LXX διάδος αὐτὴν ἐν κλήρῳ) uses technical allotment vocabulary paired with locked נַחֲלָה (H5159, ‘inheritance’). Misrephoth-mayim (H4956, cf. 11:8) lies on the northern coastal plain near Tyre/Achzib."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JOS-13-P1",
+      "is_poetry": false,
+      "analytical": "And now, divide this land as an inheritance to the nine tribes and [the] half-tribe of Manasseh.”",
+      "literary": "So now divide this land as an inheritance among the nine tribes and half the tribe of Manasseh.”",
+      "dynamic": "Now go ahead and divide this land as an inheritance among the nine tribes and the remaining half-tribe of Manasseh.”",
+      "exegetical_note": "Closes Yahweh’s speech opened in v. 1. CRITICAL OSHB OVERRIDE: Piel imperative חַלֵּק (חָלַק I H2505, ‘divide / apportion’; Swete LXX μέρισον) strictly overrides the homograph auto-gloss ‘be smooth; slippery’ (חָלַק II). Uses locked אֶרֶץ (H776), נַחֲלָה (H5159), and שֵׁבֶט (H7626, 2×), noting the rare definite article on הַמְנַשֶּׁה (‘the Manasseh,’ as in 12:6). MAJOR SWETE LXX PLUS: Immediately after ‘half-tribe of Manasseh,’ Swete LXX appends a territorial boundary clause absent from MT (‘from the Jordan to the Great Sea toward the setting of the sun you shall give it; the Great Sea shall mark its boundary,’ ἀπὸ τοῦ Ἰορδάνου ἕως τῆς θαλάσσης τῆς μεγάλης κατὰ δυσμὰς ἡλίου δώσεις αὐτήν· ἡ θάλασσα ἡ μεγάλη ὁριεῖ)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "With it [the other half] the Reubenites and the Gadites had received [taken] their inheritance, which Moses gave to them beyond [on the side of] the Jordan eastward, just-as Moses, [the] servant of YHWH, gave to them:",
+      "literary": "Alongside the other half-tribe, the Reubenites and the Gadites had received their inheritance—given to them by Moses beyond the Jordan to the east, just as Moses, the servant of Yahweh, granted them:",
+      "dynamic": "Together with the other half-tribe of Manasseh, the Reubenites and the Gadites had already received their allotted inheritance east of the Jordan, just as Moses, the servant of Yahweh, had granted them:",
+      "exegetical_note": "Notable syntactic crux at the transition from Yahweh’s speech (vv. 1–7) to the narrator’s detailed Transjordan survey (vv. 8–33): MT opens abruptly with עִמּוֹ (‘with him/it,’ 3ms suffix referring back to the tribe of Manasseh—specifically the eastern half-tribe of Manasseh paired with Reuben and Gad), whereas Swete LXX smooths the seam by repeating ταῖς φυλαῖς καὶ τῷ ἡμίσει φυλῆς Μανασσὴ (‘to the tribes and the half-tribe of Manasseh’). Contains 1× H3068 (יְהוָה, 2nd of 4× in ch. 13), locked עֶבֶד (H5650, ‘servant’), and locked נַחֲלָה (H5159, ‘inheritance’). Note OSHB leaves pronominal preposition לָהֶם (‘to them,’ 2×) without Strong’s tags, parsed directly from morphology HR/Sp3mp."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "from Aroer, which [is] upon [the] lip [edge] of [the] Wadi of Arnon, and the city which [is] in [the] midst of the wadi, and all the tableland [plain] of Medeba as-far-as Dibon;",
+      "literary": "stretching from Aroer on the rim of the Arnon Valley—with the city standing inside the valley—across the whole Medeba tableland up to Dibon;",
+      "dynamic": "from Aroer on the rim of the Arnon Gorge, including the town in the middle of the gorge, across the entire high plateau of Medeba as far as Dibon;",
+      "exegetical_note": "Restates the southern Transjordan plateau (echoing 12:2 and Deut 3:10, 12), here spelling out fully ‘the city that is in the middle of the valley’ (וְהָעִיר אֲשֶׁר בְּתוֹךְ־הַנַּחַל, elliptical in 12:2). Geographical term הַמִּישֹׁר (מִישׁוֹר H4334, ‘level plain / tableland’; Swete LXX transliterates Μεισώρ) designates the fertile Moabite/Reubenite high plateau between the Arnon and Heshbon. Strictly overrides OSHB auto-gloss ‘forasmuch as’ on עַל (H5921). Note Swete LXX omits ‘as far as Dibon’ (reading simply ἀπὸ Δαιδαβάν)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "and all [the] cities of Sihon, king of the Amorites, who reigned in Heshbon, as-far-as [the] border of [the] sons of Ammon;",
+      "literary": "together with every city of Sihon, king of the Amorites, who reigned in Heshbon, extending to the Ammonite border;",
+      "dynamic": "all the towns of Sihon, king of the Amorites, who had reigned in Heshbon, extending to the border of the Ammonites;",
+      "exegetical_note": "Uses locked מֶלֶךְ (H4428, ‘king’) and locked Qal qatal מָלַךְ (H4427, ‘reigned’; Swete LXX ἐβασίλευσεν). Summarizes Sihon’s former heartland extending northward and eastward to the Ammonite frontier along the upper Jabbok (cf. 12:2; Deut 3:16)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "and Gilead, and [the] territory [border] of the Geshurites and the Maacathites, and all Mount Hermon, and all Bashan as-far-as Salecah;",
+      "literary": "along with Gilead, the territory of the Geshurites and Maacathites, Mount Hermon in its entirety, and all of Bashan as far as Salecah—",
+      "dynamic": "along with Gilead, the borderland of the Geshurites and Maacathites, all of Mount Hermon, and all of Bashan as far east as Salecah—",
+      "exegetical_note": "Completes the north-south Transjordan arc across Gilead, the northern Aramean frontier of Geshur and Maacath (H1651 + H4602, here northern Transjordan kingdoms, distinct from southern Geshur in v. 2), Mount Hermon, and Bashan to Salecah (סַלְכָה, H5548; Swete LXX Ἀχά; aligned with Deut 3:10; Josh 12:5)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "all [the] kingdom of Og in Bashan, who reigned in Ashtaroth and in Edrei—he remained from [the] remnant of the Rephaim—and Moses struck them down and dispossessed them.",
+      "literary": "the entire realm of Og in Bashan, who reigned at Ashtaroth and Edrei—he remained of the remnant of the Rephaim—yet Moses struck them down and drove them out.",
+      "dynamic": "in short, the entire kingdom of Og in Bashan, who had ruled from Ashtaroth and Edrei. He was one of the last surviving Rephaim, and Moses defeated and drove them out.",
+      "exegetical_note": "Reprises Og’s Bashan kingdom (cf. 12:4–5; Deut 3:10–11) with locked מָלַךְ (H4427, ‘reigned’), noun מַמְלְכוּת (H4468, ‘kingdom / dominion’), and the pair of Hiphil wayyiqtols וַיַּכֵּם (‘struck them down,’ H5221) and וַיֹּרִשֵׁם (‘dispossessed them,’ H3423)—both bearing plural 3mp suffixes referring collectively to Sihon and Og (and their peoples), whereas Swete LXX singularizes αὐτόν (‘him,’ focusing solely on Og) and reverses Ashtaroth and Edrei to Ἐδράειν καὶ Ἀσταρώθ."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "Yet [the] sons of Israel did not dispossess the Geshurites and the Maacathites; so Geshur and Maacath dwell in [the] midst of Israel until this day.",
+      "literary": "Still, the people of Israel failed to dispossess the Geshurites and the Maacathites; thus Geshur and Maacath continue living among Israel to this day.",
+      "dynamic": "However, the Israelites did not drive out the Geshurites or the Maacathites, so Geshur and Maacath continue to live among Israel to this day.",
+      "exegetical_note": "First explicit ‘incomplete dispossession’ notice in Joshua (inaugurating a recurring refrain alongside 15:63; 16:10; 17:12–13; cf. Judg 1:21–36). Hiphil לֹא הוֹרִישׁוּ (יָרַשׁ H3423, ‘did not dispossess / drive out’) contrasts pointedly with Moses’s וַיֹּרִשֵׁם in v. 12. Historical note: Geshur remained an independent Aramean kingdom well into David’s reign (2 Sam 3:3; 13:37). Swete LXX expands the verse by adding ‘and the Canaanite’ and ‘king of Geshur’ (βασιλεὺς Γεσειρεί). Temporal marker עַד הַיּוֹם הַזֶּה (‘until this day’) signals the narrator’s post-conquest vantage point."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "Only to [the] tribe of Levi he gave no inheritance: [the] food-offerings [gift-offerings] of YHWH, [the] God of Israel—he [that] [is] his inheritance, just-as he spoke to him.",
+      "literary": "Only to the tribe of Levi did Moses assign no inheritance; the food offerings of Yahweh, God of Israel, are their inheritance, just as he promised them.",
+      "dynamic": "Only to the tribe of Levi did Moses give no territorial inheritance, because the food offerings presented to Yahweh, the God of Israel, are their inheritance, just as he promised them.",
+      "exegetical_note": "Contains 1× H3068 (יְהוָה, 3rd of 4× in ch. 13) and 1× H430 (אֱלֹהֵי, 1st of 2× in ch. 13, capitalized ‘God’), together with locked שֵׁבֶט (H7626, ‘tribe’) and locked נַחֲלָה (H5159, ‘inheritance,’ 2×). CRITICAL LOCKED GLOSSARY COMPLIANCE: Plural construct אִשֵּׁי (locked אִשֶּׁה H801, ‘food-offering / gift-offering’; traditionally rendered ‘offerings by fire’) strictly aligns with the Pentateuchal glossary (cf. Deut 18:1, where the Levites’ portion is identically אִשֵּׁי יְהוָה וְנַחֲלָתוֹ). Striking grammatical and text-critical nexus: MT pairs plural אִשֵּׁי with masculine singular pronoun הוּא (‘he/it is his [Levi’s] inheritance’), bridging conceptually to v. 33 where Yahweh himself is Levi’s inheritance; Swete LXX renders active לֹא נָתַן as passive οὐκ ἐδόθη κληρονομία (‘no inheritance was given’), drops אִשֵּׁי entirely (reading simply Κύριος ὁ θεὸς Ἰσραήλ, οὗτος αὐτῶν κληρονομία ‘the Lord God of Israel, he is their inheritance,’ and explicitly repeating Κύριος as subject of εἶπεν), and appends a summary sentence matching MT 13:32, which explains why Swete LXX omits v. 33 completely! Note OSHB leaves pronominal preposition לוֹ (‘to him’) untagged, parsed from HR/Sp3ms."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "And Moses gave [an inheritance] to [the] tribe of [the] sons of Reuben according-to their clans.",
+      "literary": "To the tribe of the Reubenites, Moses allotted an inheritance by their clans.",
+      "dynamic": "Moses allotted land to the tribe of Reuben, divided according to its clans.",
+      "exegetical_note": "WLC opens the second Masoretic paragraph break of Joshua 13, detailing Reuben’s Transjordan allotment (vv. 15–23; cf. Num 32:37–38). Introduces locked מַטֶּה (H4294, ‘tribe,’ alternating with שֵׁבֶט H7626 throughout chs. 13–21) and administrative refrain לְמִשְׁפְּחֹתָם (‘according to their clans,’ מִשְׁפָּחָה H4940; Swete LXX κατὰ δήμους αὐτῶν)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "And the territory [border] was theirs from Aroer, which [is] upon [the] lip [edge] of [the] Wadi of Arnon, and the city which [is] in [the] midst of the wadi, and all the tableland by Medeba:",
+      "literary": "Their holdings ran from Aroer on the rim of the Arnon Valley—together with the city in the valley’s midst—and across the entire tableland around Medeba:",
+      "dynamic": "Their territory stretched from Aroer on the rim of the Arnon Gorge, including the town in the middle of the gorge, across the entire plateau around Medeba,",
+      "exegetical_note": "Defines Reuben’s core plateau territory from the Arnon canyon northward to Medeba (מֵידְבָא, H4311; Swete LXX drops Medeba here and continues directly to Heshbon in v. 17). Strictly overrides OSHB auto-gloss ‘forasmuch as’ on עַל (H5921, 2×: ‘on [the edge]’ and ‘by [Medeba]’). Note untagged pronominal preposition לָהֶם (‘to them,’ HR/Sp3mp)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "Heshbon, and all its cities which [are] in the tableland: Dibon, and Bamoth-baal, and Beth-baal-meon,",
+      "literary": "Heshbon with all its cities on the tableland: Dibon, Bamoth-baal, Beth-baal-meon,",
+      "dynamic": "taking in Heshbon and all its surrounding towns on the plateau: Dibon, Bamoth-baal, Beth-baal-meon,",
+      "exegetical_note": "Lists Reuben’s central plateau cities (הַמִּישֹׁר, H4334). Proper names בָּמוֹת בַּעַל (‘Bamoth-baal,’ H1120, literally ‘high places of Baal,’ cf. Num 22:41) and בֵּית בַּעַל מְעוֹן (‘Beth-baal-meon,’ H1010, shortened to Baal-meon in Num 32:38) preserve pre-Israelite Moabite/Amorite cultic toponymy; Dibon (H1769) later became famous as King Mesha’s capital on the Moabite Stone."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "and Jahaz, and Kedemoth, and Mephaath,",
+      "literary": "Jahaz, Kedemoth, and Mephaath,",
+      "dynamic": "Jahaz, Kedemoth, and Mephaath,",
+      "exegetical_note": "Names three eastern Reubenite tableland towns later designated as Levitical cities of the Merarites (21:36–37, where Bezer joins this exact trio). MT יַהְצָה (‘Jahaz,’ H3096, carrying a fossilized directional הָ ending, sometimes transcribed Jahzah; Swete LXX corrupts it to Βάσαν) was the site of Israel’s decisive battle against Sihon (Num 21:23; Deut 2:32)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "and Kiriathaim, and Sibmah, and Zereth-shahar on [the] hill of the valley,",
+      "literary": "Kiriathaim, Sibmah, and Zereth-shahar on the hill of the valley,",
+      "dynamic": "Kiriathaim, Sibmah, and Zereth-shahar on the hill overlooking the valley,",
+      "exegetical_note": "Continues Reuben’s western escarpment towns overlooking the Dead Sea rift valley (בְּהַר הָעֵמֶק, ‘on the hill of the valley,’ H2022 + H6010; Swete LXX treats it as a proper name Ἔναβ and splits Zereth-shahar into two towns Σεραδὰ καὶ Σείων). Kiriathaim (H7156, aligned with Num 32:37, overriding raw gloss ‘double city’) and Sibmah (H7643, famed for its vineyards in Isa 16:8–9) lay west of Medeba and Heshbon."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "and Beth-peor, and [the] slopes of Pisgah, and Beth-jeshimoth,",
+      "literary": "Beth-peor, the slopes of Pisgah, and Beth-jeshimoth,",
+      "dynamic": "as well as Beth-peor, the slopes of Pisgah, and Beth-jeshimoth—",
+      "exegetical_note": "Marks the northwestern edge of Reuben descending to the northeastern corner of the Dead Sea: Beth-peor (H1047, near Moses’s burial valley, Deut 3:29; 34:6), אַשְׁדּוֹת הַפִּסְגָּה (‘the slopes of Pisgah,’ H794 + H6449; cf. 12:3; Deut 3:17), and Beth-jeshimoth (H1020, overriding raw gloss ‘place of the desert’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "and all [the] cities of the tableland, and all [the] kingdom of Sihon, king of the Amorites, who reigned in Heshbon, whom Moses struck-down—him and [the] chieftains [princes] of Midian: Evi, and Rekem, and Zur, and Hur, and Reba, [the] vassal-princes of Sihon dwelling in the land.",
+      "literary": "every city across the tableland and the whole realm of Sihon, king of the Amorites, who reigned in Heshbon—whom Moses struck down alongside the leaders of Midian, Evi, Rekem, Zur, Hur, and Reba, vassal princes of Sihon inhabiting the land.",
+      "dynamic": "including every town on the plateau and the whole kingdom of Sihon, king of the Amorites, who had reigned in Heshbon. Moses had defeated him together with the tribal leaders of Midian—Evi, Rekem, Zur, Hur, and Reba, Sihon’s vassal rulers who lived in that region.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE & LOCKED GLOSSARY COMPLIANCE: Plural construct נְשִׂיאֵי (locked נָשִׂיא H5387, ‘chieftain / prince / leader’; Swete LXX τοὺς ἡγουμένους) strictly overrides the corrupted homograph auto-gloss ‘rising mist; vapour’ (נָשִׂיא II)! Uses locked מֶלֶךְ (H4428), מָלַךְ (H4427), and אֶרֶץ (H776). Lists the exact five Midianite rulers slain in Num 31:8—Evi, Rekem, Zur, Hur, and Reba (overriding raw etymological glosses ‘desire’ on אֱוִי H189 and ‘Rock’ on צוּר H6698)—here designated נְסִיכֵי סִיחוֹן (‘vassal-princes / anointed sub-rulers of Sihon,’ נָסִיךְ H5257; cf. Ps 83:12; Mic 5:4), illuminating their political alliance with the Amorite king."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "And Balaam, son of Beor, the diviner, [the] sons of Israel killed with the sword among their slain.",
+      "literary": "Moreover, the people of Israel slew Balaam son of Beor, the diviner, by the sword among their slain.",
+      "dynamic": "In addition, the Israelites put Balaam son of Beor, the diviner, to the sword along with the others they killed.",
+      "exegetical_note": "Echoes Num 31:8 by pairing Balaam’s death with the five Midianite chieftains of v. 21. CRITICAL OSHB OVERRIDE: Construct plural חַלְלֵיהֶם (חָלָל I H2491, ‘slain / pierced ones’) strictly overrides the homograph auto-gloss ‘profaned’ (חָלָל II)! Overrides raw gloss ‘a burning; torch’ on proper name בְּעוֹר (‘Beor,’ H1160). Notably, Joshua characterizes Balaam starkly as הַקּוֹסֵם (‘the diviner,’ Qal active participle of קָסַם H7080; Swete LXX τὸν μάντιν)—never as a true prophet (נָבִיא)—highlighting the Deuteronomic condemnation of divination (Deut 18:10, 14). Note Swete LXX misreads אֶל־חַלְלֵיהֶם as ἐν τῇ ῥοπῇ (‘in the rout / turn of battle’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "And [the] border of [the] sons of Reuben was the Jordan and [its] border [bank]. This [was] [the] inheritance of [the] sons of Reuben according-to their clans—the cities and their villages.",
+      "literary": "The Jordan and its bank formed the border of the Reubenites. Such was the inheritance of the Reubenites by their clans, with their towns and villages.",
+      "dynamic": "The western boundary of the Reubenites was the Jordan River itself. This entire region, with its towns and surrounding villages, was the inheritance assigned to the tribe of Reuben by its clans.",
+      "exegetical_note": "Closes Reuben’s allotment with the standard western boundary formula הַיַּרְדֵּן וּגְבוּל (literally ‘the Jordan and border,’ meaning ‘the Jordan as its boundary / shoreline,’ cf. v. 27; 15:12; Deut 3:16; Swete LXX Ἰορδάνης ὅριον). Uses locked נַחֲלָה (H5159, ‘inheritance’) and pairs fortified/walled towns (הֶעָרִים, H5892) with unwalled satellite settlements (וְחַצְרֵיהֶן, חָצֵר H2691, ‘villages / settlements’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "And Moses gave [an inheritance] to [the] tribe of Gad, to [the] sons of Gad, according-to their clans.",
+      "literary": "To the tribe of Gad—to the Gadites—Moses likewise allotted an inheritance by their clans.",
+      "dynamic": "Moses also allotted land to the tribe of Gad, divided according to its clans.",
+      "exegetical_note": "WLC opens the third Masoretic paragraph break of Joshua 13, introducing Gad’s central Transjordan allotment (vv. 24–28; cf. Num 32:34–36). Uses locked מַטֶּה (H4294, ‘tribe’) and overrides OSHB Latinized etymological gloss ‘fortunatus’ on proper name גָד (‘Gad,’ H1410, 2×). Notice MT’s double apposition לְמַטֵּה־גָד לִבְנֵי־גָד (‘to the tribe of Gad, to the sons of Gad’), streamlined in Swete LXX to τοῖς υἱοῖς Γάδ."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "And their territory [border] was Jazer, and all [the] cities of Gilead, and half [the] land of [the] sons of Ammon, as-far-as Aroer which [is] before [east of] Rabbah;",
+      "literary": "Their domain took in Jazer, every city of Gilead, and half the Ammonite land up to Aroer, facing Rabbah on the east,",
+      "dynamic": "Their territory included Jazer, all the towns of Gilead, and half the land of the Ammonites as far as Aroer, just east of Rabbah,",
+      "exegetical_note": "Describes Gad’s highland and eastern plateau holdings using locked אֶרֶץ (H776). ‘Half the land of the Ammonites’ refers to former Ammonite territory previously conquered by Sihon (cf. Judg 11:13–22), NOT direct Israelite aggression against Ammon (which Deut 2:19 forbade). Toponym עֲרוֹעֵר אֲשֶׁר עַל־פְּנֵי רַבָּה (‘Aroer which is before/east of Rabbah,’ modern Amman; overriding OSHB gloss ‘forasmuch as’ on עַל H5921) is a northern Aroer near Rabbath-ammon, distinct from Arnon Aroer (vv. 9, 16; note Swete LXX misreads Ἀραβά ... Ἀράδ)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "and from Heshbon to Ramath-mizpeh and Betonim, and from Mahanaim to [the] border of Lidebir;",
+      "literary": "stretching from Heshbon to Ramath-mizpeh and Betonim, and from Mahanaim to the border of Lidebir;",
+      "dynamic": "and extended from Heshbon north to Ramath-mizpeh and Betonim, and from Mahanaim to the territory of Lo-debar.",
+      "exegetical_note": "Traces Gad’s north-south ridge corridor in Gilead. Overrides OSHB raw etymological gloss ‘two camps’ on מַחֲנַיִם (‘Mahanaim,’ H4266, Jacob’s campsite in Gen 32:2 and later Ish-bosheth’s capital). Notable toponym crux: MT points לִדְבִר (H1688, either proper name ‘Lidebir,’ a variant spelling of Transjordan ‘Lo-debar’ [לֹא דְבָר, 2 Sam 9:4; 17:27], or preposition לְ + ‘Debir’; Swete LXX reads τῶν ὁρίων Δαιβών ‘borders of Dibon’). Note that Heshbon lay on the Reuben–Gad border (assigned to Reuben in v. 17, yet counted among Gad’s Levitical cities in 21:39)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "and in the valley: Beth-haram, and Beth-nimrah, and Succoth, and Zaphon, [the] rest of [the] kingdom of Sihon, king of Heshbon—the Jordan and [its] border as-far-as [the] end of [the] Sea of Chinnereth, beyond the Jordan eastward.",
+      "literary": "and down in the valley, Beth-haram, Beth-nimrah, Succoth, and Zaphon—what remained of the realm of Sihon, king of Heshbon—bounded by the Jordan to the edge of the Sea of Chinnereth, east of the Jordan.",
+      "dynamic": "Down in the Jordan Valley, they received Beth-haram, Beth-nimrah, Succoth, and Zaphon—the rest of the kingdom of Sihon, king of Heshbon—with the Jordan River forming their western border all the way north to the southern tip of the Sea of Chinnereth, east of the Jordan.",
+      "exegetical_note": "Maps Gad’s fertile eastern Jordan Valley corridor (בָעֵמֶק, H6010) running all the way up to the southern tip (קְצֵה, ‘end’) of the Sea of Chinnereth (singular כִּנֶּרֶת H3672, aligned with Deut 3:17; contrast plural כִּנְרוֹת in 12:3). Overrides raw etymological glosses on בֵּית נִמְרָה (‘Beth-nimrah,’ H1039, not ‘place of leopard’) and סֻכּוֹת (‘Succoth,’ H5523, not ‘booths’). Uses locked מֶלֶךְ (H4428) and repeats the standard Jordan shoreline idiom הַיַּרְדֵּן וּגְבֻל (as in v. 23)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "This [is] [the] inheritance of [the] sons of Gad according-to their clans—the cities and their villages.",
+      "literary": "Such was the inheritance of the Gadites by their clans, with their towns and villages.",
+      "dynamic": "This territory, with its towns and surrounding villages, was the inheritance assigned to the tribe of Gad by its clans.",
+      "exegetical_note": "Standard Gadite colophon using locked נַחֲלָה (H5159, ‘inheritance’) and overriding Latinized gloss ‘fortunatus’ on גָד (H1410). Note an unusual masculine plural suffix on וְחַצְרֵיהֶם (‘their villages,’ referring to the Gadites rather than feminine הֶעָרִים as in v. 23 וְחַצְרֵיהֶן). Striking Swete LXX plus: Vaticanus inserts a martial blessing absent from MT—αὐχένα ἐπιστρέψουσιν ἐναντίον τῶν ἐχθρῶν αὐτῶν (‘they shall turn their neck against their enemies’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "And Moses gave [an inheritance] to [the] half-tribe [shevet] of Manasseh; and it belonged to [the] half-tribe [matteh] of [the] sons of Manasseh according-to their clans.",
+      "literary": "Moses also allotted an inheritance to the half-tribe of Manasseh; it belonged to half the tribe of the Manassites by their clans.",
+      "dynamic": "Moses also granted an inheritance to half the tribe of Manasseh, apportioned among the clans of that half-tribe.",
+      "exegetical_note": "Introduces the third Transjordan recipient—eastern half-Manasseh (vv. 29–31). Notably employs BOTH locked tribal synonyms inside a single verse: שֵׁבֶט (H7626, first clause) and מַטֵּה (H4294, second clause), confirming their functional interchangeability in Joshua’s administrative register. Swete LXX streamlines the repeated half-tribe clause into a single sentence."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "And their territory [border] was from Mahanaim: all Bashan, all [the] kingdom of Og, king of Bashan, and all Havvoth-jair [tent-villages of Jair] which [are] in Bashan—sixty cities;",
+      "literary": "Their holdings ran from Mahanaim across all of Bashan (the entire realm of Og, king of Bashan), together with every village of Havvoth-jair in Bashan—sixty cities in all;",
+      "dynamic": "Their territory stretched north from Mahanaim to include all of Bashan—the entire realm of Og, king of Bashan—together with all sixty settlements of Havvoth-jair in Bashan,",
+      "exegetical_note": "Uses locked מֶלֶךְ (H4428) and aligns directly with Deut 3:4, 14 on חַוֺּת יָאִיר (‘Havvoth-jair,’ H2333 + H2971, literally ‘tent-villages of Jair,’ overriding OSHB raw gloss ‘he enlightens; one giving light’ on יָאִיר) and the sixty fortified towns of Argob/Bashan. Overrides raw glosses ‘two camps’ on מַחֲנַיִם (H4266) and ‘smooth’ on בָּשָׁן (H1316, 3×)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "and half of Gilead, and Ashtaroth, and Edrei, [the] cities of [the] kingdom of Og in Bashan, [belonged] to [the] sons of Machir, son of Manasseh—to half of [the] sons of Machir according-to their clans.",
+      "literary": "plus half of Gilead, with Ashtaroth and Edrei, royal cities of Og in Bashan. These fell to the sons of Machir, son of Manasseh—to half of Machir’s sons by their clans.",
+      "dynamic": "plus half of Gilead and Og’s royal cities of Ashtaroth and Edrei in Bashan. All of this went to half the descendants of Manasseh’s son Machir, divided according to their clans.",
+      "exegetical_note": "Clarifies that the Transjordan half of Manasseh specifically comprised half the descendants of Machir (Manasseh’s firstborn son, Num 32:39–40; Deut 3:15; cf. Josh 17:1–6, where the remaining clans of Manasseh settle west of the Jordan). Names Og’s twin capitals Ashtaroth (H6252) and Edrei (H154; cf. 12:4; 13:12)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "These [are the inheritances] which Moses apportioned-as-inheritance in [the] plains of Moab, beyond [the] Jordan [opposite] Jericho eastward.",
+      "literary": "These were the inheritances Moses apportioned on the plains of Moab, beyond the Jordan at Jericho, eastward.",
+      "dynamic": "These were the territories that Moses distributed as inheritances on the plains of Moab, east of the Jordan across from Jericho.",
+      "exegetical_note": "Formal colophon closing Moses’s Transjordan land distribution (cf. Num 22:1; 32:33; 33:50). Piel qatal נִחַל (נָחַל H5157, ‘apportioned as inheritance / distributed’; Swete LXX κατεκληρονόμησεν) recurs in 14:1 for Eleazar and Joshua’s Cisjordan allotment. Geographic phrase בְּעַרְבוֹת מוֹאָב (‘in the plains/steppes of Moab,’ עֲרָבָה H6160) locates the final Mosaic encampment across the Jordan from Jericho."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "JOS-13-P2",
+      "is_poetry": false,
+      "analytical": "But to [the] tribe of Levi Moses did not give an inheritance: YHWH, [the] God of Israel—he [is] their inheritance, just-as he spoke to them.",
+      "literary": "Yet to the tribe of Levi, Moses assigned no inheritance; Yahweh, the God of Israel, is their inheritance, as he had pledged to them.",
+      "dynamic": "To the tribe of Levi, however, Moses gave no territorial inheritance, because Yahweh, the God of Israel, is himself their inheritance, just as he promised them.",
+      "exegetical_note": "WLC opens the fourth and final Masoretic paragraph break of Joshua 13, delivering the book’s profoundest theological refrain on Levitical privilege (cf. Num 18:20; Deut 10:9; 18:2). MISSING-LXX VERSE IN SWETE LXX (absent in Codex Vaticanus): Swete LXX (Codex Vaticanus) omits v. 33 completely, having already combined Yahweh-as-inheritance with the summary of v. 32 inside Swete LXX v. 14! Contains 1× H3068 (יְהוָה, 4th of 4× in ch. 13) and 1× H430 (אֱלֹהֵי, 2nd of 2× in ch. 13, capitalized ‘God’), together with locked שֵׁבֶט (H7626, ‘tribe’) and locked נַחֲלָה (H5159, ‘inheritance,’ 2×). Climaxes the Levitical note in v. 14 by naming not merely the food offerings of Yahweh, but Yahweh himself (יְהוָה אֱלֹהֵי יִשְׂרָאֵל הוּא נַחֲלָתָם) as Levi’s portion. Note untagged pronominal preposition לָהֶם (‘to them,’ HR/Sp3mp)."
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 9,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-09-P1",
+      "title": "Fifth Plague: Pestilence on Egypt’s Livestock",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "EXO-09-P2",
+      "title": "Sixth Plague: Boils on People and Animals",
+      "start_verse": 8,
+      "end_verse": 12
+    },
+    {
+      "id": "EXO-09-P3",
+      "title": "Seventh Plague: Devastating Hail and Fire",
+      "start_verse": 13,
+      "end_verse": 35
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-09-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Go in to Pharaoh and speak to him, ‘Thus says YHWH, [the] God of the Hebrews: “Send away my people, that they may serve me.",
+      "literary": "Then Yahweh said to Moses, “Go in to Pharaoh and speak to him, ‘Thus says Yahweh, the God of the Hebrews: “Let my people go, that they may serve me.",
+      "dynamic": "Then Yahweh said to Moses, “Go to Pharaoh and tell him, ‘This is what Yahweh, the God of the Hebrews, says: “Let my people go so that they may worship me.",
+      "exegetical_note": "WLC opens a paragraph break launching the fifth plague (middle plague of the second triad, delivered inside the palace without prior riverside encounter, paralleling 8:1). DIVINE-NAME AUDIT FOR EXODUS 9: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs 24× (vv. 1 bis, 3, 4, 5 bis, 6, 8, 12 bis, 13 bis, 20, 21, 22, 23 bis, 27, 28, 29 bis, 30, 33, 35), and H430 (אֱלֹהִים, ‘God’) occurs 4× (vv. 1, 13, 28, 30); standalone H136 and H3050 occur 0×. VERIFIED QUMRAN DSS BOUNDS FOR EXODUS 9: 4QGen-Exodᵃ (4Q1, DJD XII) is strictly extant at 9:8 only; 4QpaleoGen-Exodˡ (4Q11, DJD IX) is strictly extant at 9:25–35; 4QpaleoExodᵐ (4Q22, DJD IX) is strictly extant at 9:5–16, 19–21, and 35; 4QExodᶜ (4Q14) preserves scattered fragments in chs. 7–11; 4QExodᵇ (4Q13) is wholly lacunose after 5:14. Override OSHB gloss traps on אֱלֹהֵי (H430, ‘God of,’ not ‘rulers’) and עַמִּי (H5971, ‘my people,’ not ‘kinsman’). Locked verb עָבַד (H5647, ‘serve/worship’) drives Exodus’s central contrast: Israel is freed from serving Pharaoh in forced labor to serve Yahweh in worship. Swete LXX simplifies וְדִבַּרְתָּ (‘and speak’) to ἐρεῖς (‘and you shall say’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-09-P1",
+      "is_poetry": false,
+      "analytical": "For if you [are] refusing to send [them] away and [are] still holding-fast to them,",
+      "literary": "For if you refuse to let them go and still hold on to them,",
+      "dynamic": "If you refuse to release them and continue to hold them back,",
+      "exegetical_note": "Compound conditional כִּי אִם (‘for if’) governs two present-continuous participles: Piel מָאֵן (H3986, ‘refusing’) and Hiphil מַחֲזִיק בָּם (from חָזַק H2388, ‘holding fast to / gripping them,’ subtly pre-echoing the חָזַק heart-hardening verb in vv. 12 and 35!). Swete LXX supplies the explicit direct object τὸν λαόν μου (‘my people’) after ἐξαποστεῖλαι (‘send away’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-09-P1",
+      "is_poetry": false,
+      "analytical": "behold, [the] hand of YHWH [is] coming upon your livestock that [are] in the field—upon the horses, upon the donkeys, upon the camels, upon the cattle, and upon the flocks—a very heavy [severe] pestilence!",
+      "literary": "indeed, the hand of Yahweh is coming upon your livestock in the field—upon the horses, donkeys, camels, cattle, and flocks—with a very severe pestilence.",
+      "dynamic": "then the hand of Yahweh will strike your livestock out in the fields—your horses, donkeys, camels, cattle, and sheep and goats—with a devastating plague.",
+      "exegetical_note": "UNIQUE MORPHOLOGICAL GEM: הוֹיָה (hōyâ) is the SOLE occurrence in the entire Hebrew Bible of the Qal active feminine singular participle of הָיָה (H1961, agreeing with feminine יַד ‘hand,’ expressing imminent action: ‘is coming / will be upon’), creating a striking phonetic chime beside the Tetragrammaton (יַד־יְהוָה הוֹיָה). Note the explicit scope qualifier אֲשֶׁר בַּשָּׂדֶה (‘that are in the field’), explaining how stabled or newly acquired Egyptian animals survive to face plagues 6 and 7 (vv. 9–10, 19–25). Five livestock classes span Egypt’s military, transport, and pastoral economy (horses, donkeys, camels, cattle, and צֹאן ‘flocks of sheep and goats’). דֶּבֶר כָּבֵד מְאֹד (‘a very heavy/severe pestilence,’ Swete LXX θάνατος μέγας σφόδρα ‘a very great death’) links the adjective כָּבֵד (H3515, ‘heavy’) directly to Pharaoh’s heavy heart in v. 7."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-09-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH will make-a-distinction between [the] livestock of Israel and [the] livestock of Egypt, and nothing will die of all that belongs to [the] sons of Israel.”’”",
+      "literary": "Yet Yahweh will make a distinction between the livestock of Israel and the livestock of Egypt, so that nothing of all that belongs to the Israelites will die.”’”",
+      "dynamic": "Yet Yahweh will set apart the livestock of Israel from the livestock of Egypt, so that not a single animal belonging to the Israelites will die.”’”",
+      "exegetical_note": "Hiphil weqatal וְהִפְלָה (from פָּלָה H6395, ‘set apart / make a distinction,’ echoing 8:18 [Eng. 8:22] and anticipating 11:7) demonstrates targeted divine sovereignty rather than natural epizootic contagion. Closing indefinite דָּבָר (H1697, ‘a thing / anything’) with negative לֹא yields emphatic totality (‘not a single thing/animal’). Swete LXX shifts to first-person παραδοξάσω ἐγὼ ἐν τῷ καιρῷ ἐκείνῳ (‘I will make a marvelous distinction at that time’) and places Egyptian livestock before Israel’s."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-09-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH set an appointed-time, saying, “Tomorrow YHWH will do this thing in the land.”",
+      "literary": "Yahweh set an appointed time: “Tomorrow Yahweh will do this in the land.”",
+      "dynamic": "Yahweh set an exact time for this, declaring, “Tomorrow Yahweh will carry this out in the land.”",
+      "exegetical_note": "Locked Pentateuch glossary term מוֹעֵד (H4150, ‘appointed time’; Swete LXX ὅρον ‘fixed limit’) underscores that the pestilence strikes on Yahweh’s precise schedule, ruling out coincidence. TEXT-CRITICAL WITNESSES: 4QpaleoExodᵐ (4Q22, DJD IX, extant at 9:5–16) and the Samaritan Pentateuch (SP) insert a full harmonistic execution report (9:5b) recording Moses and Aaron delivering vv. 1–5 verbatim to Pharaoh, whereas MT and Swete LXX pass directly to execution in v. 6 (Swete LXX also substitutes ὁ θεός ‘God’ for the first יְהוָה)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-09-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH did this thing on the next-day, and all [the] livestock of Egypt died; but from [the] livestock of [the] sons of Israel not one died.",
+      "literary": "The next day Yahweh did this thing, and all the livestock of the Egyptians died; yet of the livestock of the Israelites not one died.",
+      "dynamic": "The next day Yahweh did exactly that: all the livestock of the Egyptians died, while not a single animal from the Israelites’ herds and flocks died.",
+      "exegetical_note": "Noun מִמָּחֳרָת (H4283, ‘on the morrow / next day’) confirms exact fulfillment of the appointed time in v. 5. The phrase כֹּל מִקְנֵה מִצְרָיִם (‘all the livestock of the Egyptians,’ where OSHB tags מִצְרָיִם as gentilic H4713, matching Swete LXX τῶν Αἰγυπτίων) employs idiomatic totality qualified by the stated scope of v. 3 (‘that are in the field’), explaining why stabled or surviving Egyptian animals remain vulnerable in vv. 9–10, 19–25 and 11:5. 4QpaleoExodᵐ (4Q22) is extant here."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-09-P1",
+      "is_poetry": false,
+      "analytical": "And Pharaoh sent [to inquire], and behold, not even one from [the] livestock of Israel had died. And [the] heart of Pharaoh became-heavy [dull], and he did not send away the people.",
+      "literary": "Pharaoh sent to investigate, and indeed not even one of the livestock of Israel had died. Yet Pharaoh’s heart grew heavy, and he would not let the people go.",
+      "dynamic": "Pharaoh sent men to check, and found that not even one animal belonging to Israel had died. Still, Pharaoh’s heart stayed stubbornly unresponsive, and he refused to let the people go.",
+      "exegetical_note": "HARDNESS-OF-HEART ROOT LOCK: Qal wayyiqtol וַיִּכְבַּד (כָּבַד H3513, ‘became heavy/dull’; Swete LXX ἐβαρύνθη) preserves the distinctive weight/unresponsiveness root (never flattened to plain ‘hardened’ in OAV/OLV), echoing the ‘heavy’ pestilence of v. 3 and evoking Egypt’s own Weighing-of-the-Heart imagery in which a heavy heart fails the feather of Maʿat. Across plagues 1–5 (7:13–9:7), Pharaoh’s heart hardens/grows heavy or Pharaoh makes it heavy himself; the judicial turning point arrives at v. 12. Override OSHB H5971 (‘kinsman’) on הָעָם (‘the people’). Swete LXX replaces וַיִּשְׁלַח ... וְהִנֵּה with ἰδὼν δὲ Φαραὼ ὅτι (‘When Pharaoh saw that...’). 4Q22 is extant here."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-09-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses and to Aaron, “Take for yourselves [the] fullness of your cupped-hands of soot of a kiln, and let Moses toss it toward the heavens before [the] eyes of Pharaoh.",
+      "literary": "Then Yahweh said to Moses and Aaron, “Take double handfuls of soot from a kiln, and let Moses toss it into the air in the sight of Pharaoh.",
+      "dynamic": "Then Yahweh instructed Moses and Aaron, “Each of you take double handfuls of soot from a kiln, and have Moses toss it up into the air right in front of Pharaoh.",
+      "exegetical_note": "WLC opens a paragraph break for the sixth plague, striking without prior warning as the climax of the second triad (paralleling plagues 3 and 9). VERIFIED DSS: Both 4QGen-Exodᵃ (4Q1, DJD XII — its sole extant verse in Exodus 9) and 4QpaleoExodᵐ (4Q22, DJD IX) are extant at 9:8. Lexical notes: dual חָפְנֵיכֶם (חֹפֶן H2651, ‘cupped palms / double handfuls’); פִּיחַ (H6368, ‘soot/fine ash,’ attested only in 9:8, 10) taken from a כִּבְשָׁן (H3536, ‘brick-kiln / smelting furnace,’ turning the very instrument of Israel’s bondage into an emblem of judgment!); override OSHB homograph H5869b (‘spring’) on לְעֵינֵי (עַיִן H5869a, ‘before the eyes / in the sight of’). Swete LXX adds καὶ ἐναντίον τῶν θεραπόντων αὐτοῦ (‘and before his officials’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-09-P2",
+      "is_poetry": false,
+      "analytical": "And it shall become fine-dust over all [the] land of Egypt, and it shall become upon humankind and upon beast a boil breaking-out [in] blisters throughout all [the] land of Egypt.”",
+      "literary": "It will become fine dust over all the land of Egypt, and will produce boils breaking out in blisters on people and on animals throughout all the land of Egypt.”",
+      "dynamic": "It will turn into fine dust spreading over the whole land of Egypt, causing painful boils that break out in open blisters on people and animals everywhere in Egypt.”",
+      "exegetical_note": "Airborne powder אָבָק (H80, ‘fine dust’) becomes שְׁחִין (H7822, ‘boil/inflamed eruption,’ later recalled as ‘the boils of Egypt’ in Deut 28:27) פֹּרֵחַ (Qal participle of פָּרַח H6524, ‘sprouting/breaking out’) אֲבַעְבֻּעֹת (H76, ‘blisters/pustules,’ occurring only in 9:9–10 across the OT; Swete LXX ἕλκη, φλυκτίδες ἀναζέουσαι ‘ulcers, seething blisters’). Override OSHB H5921 (‘forasmuch as’) on עַל (‘over/upon’). Swete LXX doubles the human/animal phrase at the end of the verse. 4Q22 is extant here."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-09-P2",
+      "is_poetry": false,
+      "analytical": "And they took the soot of the kiln and stood before Pharaoh, and Moses tossed it toward the heavens; and it became boils [of] blisters breaking-out on humankind and on beast.",
+      "literary": "So they took soot from the kiln and stood before Pharaoh; Moses tossed it into the air, and boils breaking out in blisters appeared on people and on animals.",
+      "dynamic": "So they gathered soot from a kiln and stood before Pharaoh. Moses threw it up into the air, and boils erupted in blisters on both people and animals.",
+      "exegetical_note": "MT varies the word order slightly from v. 9 (שְׁחִין אֲבַעְבֻּעֹת פֹּרֵחַ, keeping masculine singular participle פֹּרֵחַ aligned with collective שְׁחִין). Notice the narrative contrast between Moses and Aaron standing firmly before Pharaoh (וַיַּעַמְדוּ לִפְנֵי פַרְעֹה) and the Egyptian magicians unable to stand in v. 11. Swete LXX reduces plural וַיִּקְחוּ to singular ἔλαβεν (‘he took’) and omits וַיַּעַמְדוּ (‘and they stood’). 4Q22 is extant here."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-09-P2",
+      "is_poetry": false,
+      "analytical": "And the magicians [lector-priests] were not able to stand before Moses because of the boils, for the boils were on the magicians and on all [the] Egyptians.",
+      "literary": "And the magicians could not stand before Moses because of the boils, for the boils were on the magicians and on all the Egyptians.",
+      "dynamic": "The magicians could not even stand in front of Moses because of the boils, for the boils afflicted the magicians just as they did all the other Egyptians.",
+      "exegetical_note": "Decisive humiliation of Egypt’s court חַרְטֻמִּים (H2748, Egyptian loanword ẖry-ḥb ‘lector-priests / ritual magicians’; Swete LXX οἱ φαρμακοί): after mimicking plagues 1–2 and failing at plague 3 (8:14–15), they are now physically incapacitated—unable even to stand (לַעֲמֹד) before Moses—and disappear permanently from the Exodus narrative (cf. 2 Tim 3:8–9). Notice the crisp Hebrew wordplay לִפְנֵי מֹשֶׁה מִפְּנֵי הַשְּׁחִין (‘before the face of Moses because of the face of the boils’). Swete LXX renders בְכָל־מִצְרָיִם as ἐν πάσῃ γῇ Αἰγύπτου (‘in all the land of Egypt’). 4Q22 is extant here."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-09-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH strengthened [hardened] the heart of Pharaoh, and he did not listen to them, just as YHWH had spoken to Moses.",
+      "literary": "But Yahweh hardened Pharaoh’s heart, and he would not listen to them, just as Yahweh had spoken to Moses.",
+      "dynamic": "But Yahweh hardened Pharaoh’s heart, and he refused to listen to them, just as Yahweh had told Moses.",
+      "exegetical_note": "THEOLOGICAL PIVOT OF THE PLAGUE NARRATIVE: For the very first time in the executed plagues (following five plagues where Pharaoh’s heart hardened/grew heavy or Pharaoh made his own heart heavy: 7:13, 22; 8:11, 15, 28; 9:7), Yahweh explicitly acts as grammatical subject of Piel וַיְחַזֵּק (חָזַק H2388, ‘strengthened/fortified/hardened’; Swete LXX ἐσκλήρυνεν), executing the foretold judicial hardening of 4:21 and 7:3. Locked glossary שָׁמַע (H8085, ‘listen/heed’). Swete LXX renders כַּאֲשֶׁר דִּבֶּר יְהוָה אֶל־מֹשֶׁה as καθὰ συνέταξεν Κύριος (‘just as the Lord commanded,’ omitting ‘to Moses’). 4Q22 is extant here."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Rise-early in the morning and station-yourself before Pharaoh, and say to him, ‘Thus says YHWH, [the] God of the Hebrews: “Send away my people, that they may serve me.",
+      "literary": "Then Yahweh said to Moses, “Rise early in the morning and take your stand before Pharaoh, and say to him, ‘Thus says Yahweh, the God of the Hebrews: “Let my people go, that they may serve me.",
+      "dynamic": "Then Yahweh told Moses, “Get up early in the morning, present yourself before Pharaoh, and tell him, ‘This is what Yahweh, the God of the Hebrews, says: “Let my people go so that they may worship me.",
+      "exegetical_note": "WLC opens a paragraph break initiating the seventh plague—the opening blow of the third and climactic triad (plagues 7–9: hail, locusts, darkness), mirroring the early-morning confrontation motif that opened triads 1 and 2 (7:15; 8:16 [Eng. 8:20]). Hiphil imperative הַשְׁכֵּם (H7925, ‘rise early’) pairs with Hithpael imperative הִתְיַצֵּב (H3320, ‘station oneself firmly’). Override OSHB gloss traps on אֱלֹהֵי (H430) and עַמִּי (H5971). 4Q22 is extant here."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "For at this time I [am] sending all my plagues [blows] against your heart and against your servants and against your people, in order that you may know that there is none like me in all the earth.",
+      "literary": "For this time I am sending all my plagues against your heart, and upon your officials and your people, so that you may know that no one is like me in all the earth.",
+      "dynamic": "This time I am about to unleash the full force of my plagues against you personally, as well as against your officials and your people, so that you will know that there is no one like me in all the earth.",
+      "exegetical_note": "First appearance of מַגֵּפָה (H4046, ‘blow/strike/plague,’ from נָגַף ‘strike’) in Exodus; the emphatic plural כָּל־מַגֵּפֹתַי (‘all my plagues’; Swete LXX πάντα τὰ συναντήματά μου ‘all my visitations’) aimed directly אֶל־לִבְּךָ (‘against your heart’—Pharaoh’s very self and stubborn will) signals the devastating final phase of judgment. The purpose clause בַּעֲבוּר תֵּדַע כִּי אֵין כָּמֹנִי בְּכָל־הָאָרֶץ (‘so that you may know that there is none like me in all the earth’) answers Pharaoh’s taunt in 5:2, broadens 8:6 [Eng. 8:10] to universal scope, and anticipates the incomparability hymn of 15:11. 4Q22 is extant here."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "For by now I could have stretched out my hand and struck you and your people with the pestilence, and you would have been effaced [wiped out] from the earth.",
+      "literary": "For by now I could have stretched out my hand and struck you and your people with pestilence, and you would have been wiped off the earth.",
+      "dynamic": "By now I could have stretched out my hand and struck both you and your people with a deadly plague that would have wiped you off the face of the earth.",
+      "exegetical_note": "Classic Hebrew counterfactual conditional: כִּי עַתָּה (‘for by now’) + Qatal שָׁלַחְתִּי (‘I could/would have stretched out,’ cf. Num 22:29; 1 Sam 13:13) followed by two wayyiqtol apodoses—וָאַךְ (Hiphil of נָכָה H5221, ‘and struck’) and Niphal וַתִּכָּחֵד (כָּחַד H3582, ‘and you would have been effaced/blotted out’). Contrast Swete LXX, which misreads the counterfactual as an imminent future threat (νῦν γὰρ ἀποστείλας τὴν χεῖρα πατάξω σε, καὶ τὸν λαόν σου θανατώσω, καὶ ἐκτριβήσῃ ‘for now stretching out my hand I will strike you, and put your people to death, and you will be wiped out’), creating tension with v. 16. 4Q22 is extant here."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "But indeed for the sake of this I have caused you to stand [kept you standing], in order to show you my power and in order to recount [proclaim] my name in all the earth.",
+      "literary": "Yet for this very purpose I have kept you standing: to show you my power, and so that my name may be proclaimed in all the earth.",
+      "dynamic": "Yet I have spared you and kept you standing for this very purpose: to show you my power, and so that my name will be proclaimed throughout all the earth.",
+      "exegetical_note": "OSHB GLOSS TRAP OVERRIDE & ROM 9:17 CROSS-CHECK: Automated OSHB glosses mis-tag כֹּחִי (כֹּחַ H3581a, ‘my power/might/strength’) with homograph H3581b (‘chameleon,’ Lev 11:30)! Strong adversative וְאוּלָם (‘But indeed / Yet’) resolves the counterfactual of v. 15: Hiphil Qatal הֶעֱמַדְתִּיךָ (from עָמַד H5975, ‘I have caused you to stand / kept you standing / raised you up’ on history’s stage) reveals Yahweh’s redemptive-historical aim—to show Pharaoh his power (הַרְאֹתְךָ אֶת־כֹּחִי) and cause his name to be proclaimed globally (Piel infinitive construct סַפֵּר with indefinite subject functioning passively, fulfilled in Josh 2:9–11; 1 Sam 4:8). LXX & NT WITNESSES: Swete LXX translates הֶעֱמַדְתִּיךָ passively as διετηρήθης (‘you were preserved’) and shifts הַרְאֹתְךָ to ἐνδείξωμαι ἐν σοὶ τὴν ἰσχύν μου (‘display my strength in you’). In Rom 9:17, Paul quotes this verse with active transitive ἐξήγειρά σε (‘I raised you up,’ closer to MT’s active Hiphil) and δύναμίν μου (‘my power’), while retaining LXX ἐν σοί (‘in/through you’) and διαγγελῇ τὸ ὄνομά μου ἐν πάσῃ τῇ γῇ. 4Q22 is extant here."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "Still you [are] exalting-yourself against my people, so-as-not to send them away.",
+      "literary": "You are still exalting yourself against my people by refusing to let them go.",
+      "dynamic": "You are still setting yourself up against my people and refusing to let them go.",
+      "exegetical_note": "Crisp 5-token Hebrew indictment anchored by the rare Hithpolel participle מִסְתּוֹלֵל from סָלַל (H5549, ‘heap up a mound/rampart/highway’; unique in this stem, denoting ‘exalting oneself / setting oneself up as a barrier against’; Swete LXX ἐνποιῇ ‘lay claim to / hold back’). Override OSHB H5971 (‘kinsman’) on בְּעַמִּי (‘against my people’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "Behold, I [am] causing-to-rain at this time tomorrow a very heavy [severe] hail, such as has not been like it in Egypt from the day of its being-founded even until now.",
+      "literary": "Tomorrow at this time I am about to rain down a very heavy hail, such as has never been in Egypt from the day it was founded until now.",
+      "dynamic": "Therefore, at this time tomorrow I will rain down the most devastating hailstorm Egypt has ever seen, from the day the nation was founded until now.",
+      "exegetical_note": "Hiphil active participle מַמְטִיר (מָטַר H4305) signals imminent divine action; בָּרָד כָּבֵד מְאֹד (‘a very heavy hail’) repeats the כָּבֵד (H3515) leitmotif from v. 3 (Swete LXX χάλαζαν πολλὴν σφόδρα ‘very abundant hail’). Niphal infinitive construct with 3fs suffix הִוָּסְדָה (יָסַד H3245, ‘its being founded’) treats Egypt grammatically as a feminine nation/land (cf. v. 24). Destructive hailstorms are exceedingly rare in arid Egypt, underscoring the unnatural severity of this sign."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "And now send, bring-to-shelter your livestock and all that [belongs] to you in the field; every human and beast that is found in the field and is not gathered into the house—the hail shall come down upon them, and they shall die.”’”",
+      "literary": "So now send word and bring your livestock and everything you have in the field into shelter; for every person and animal found in the field and not brought home—the hail will come down on them, and they will die.”’”",
+      "dynamic": "So give orders now to bring your livestock and everything else you have out in the fields to safety. Every person or animal left in the open field and not brought under shelter will be struck down by the hail and die.”’”",
+      "exegetical_note": "A striking display of mercy inside judgment: two consecutive imperatives שְׁלַח הָעֵז (‘send, bring into refuge,’ Hiphil imperative of עוּז H5756) give Egyptians an explicit opportunity to heed Yahweh’s word and preserve life. Override OSHB H1004 (‘between’) on הַבַּיְתָה (‘into the house / indoors,’ with directional he) and H5921 (‘forasmuch as’) on עֲלֵהֶם (‘upon them’). TEXT-CRITICAL WITNESSES: 4QpaleoExodᵐ (4Q22, DJD IX, extant at 9:19–21) and SP insert a full harmonistic execution report (9:19b) recording Moses and Aaron delivering vv. 13–19 verbatim to Pharaoh, whereas MT and Swete LXX move immediately to the Egyptians’ divided response in v. 20."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "The one fearing the word of YHWH among [the] servants of Pharaoh caused his servants and his livestock to flee into the houses;",
+      "literary": "Whoever among Pharaoh’s officials feared the word of Yahweh hurried his servants and his livestock into the houses,",
+      "dynamic": "Those among Pharaoh’s officials who respected Yahweh’s warning hurried their servants and livestock indoors,",
+      "exegetical_note": "Milestone response among Egypt’s elite: for the first time in Exodus, Pharaoh’s own officials fear the word of Yahweh (הַיָּרֵא אֶת־דְּבַר יְהוָה, locked glossary יָרֵא H3372 and דָּבָר H1697), anticipating the ‘mixed multitude’ that later leaves Egypt with Israel (12:38). Hiphil Qatal הֵנִיס (נוּס H5127, ‘caused to flee / hurried to safety’). Override OSHB H1004 (‘between’) on הַבָּתִּים (‘the houses’). Swete LXX omits אֶת־עֲבָדָיו (‘his servants’), mentioning only livestock (τὰ κτήνη αὐτοῦ). 4Q22 is extant here."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "but whoever did not set his heart to [the] word of YHWH left his servants and his livestock in the field.",
+      "literary": "but whoever did not pay regard to the word of Yahweh left his servants and his livestock in the field.",
+      "dynamic": "but those who ignored Yahweh’s warning left their servants and livestock out in the fields.",
+      "exegetical_note": "OSHB GLOSS TRAP OVERRIDE: Automated OSHB glosses mis-tag וַיַּעֲזֹב (עָזַב H5800a, ‘left/abandoned’) with homograph H5800b (‘restore; repair’)! Hebrew idiom לֹא־שָׂם לִבּוֹ אֶל (‘did not set his heart to,’ echoing 7:23; Swete LXX μὴ προσέσχεν τῇ διανοίᾳ) denotes willful disregard, followed by an apodotic wayyiqtol (וַיַּעֲזֹב). As in v. 20, Swete LXX omits אֶת־עֲבָדָיו (‘his servants’). 4Q22 is extant here."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Stretch out your hand toward the heavens, that there may be hail in all [the] land of Egypt—upon humankind and upon beast and upon every plant of the field in [the] land of Egypt.”",
+      "literary": "Then Yahweh said to Moses, “Stretch out your hand toward the heavens, so that hail may fall in all the land of Egypt, on people and animals and on every plant of the field in the land of Egypt.”",
+      "dynamic": "Then Yahweh told Moses, “Stretch out your hand toward the sky so that hail will fall throughout all Egypt—on people, on animals, and on every plant growing in the fields of Egypt.”",
+      "exegetical_note": "WLC opens a paragraph break for the execution of the seventh plague. Override OSHB H5921 (‘forasmuch as’) on all four occurrences of עַל (‘toward’ the heavens, ‘upon’ people, animals, and plants). Locked glossary שָׁמַיִם (H8064, ‘heavens/sky’). The triple earthly target (הָאָדָם, הַבְּהֵמָה, עֵשֶׂב הַשָּׂדֶה) reverses the ordered vitality of Genesis 1. Swete LXX omits the closing phrase בְּאֶרֶץ מִצְרָיִם (‘in the land of Egypt’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "And Moses stretched out his staff toward the heavens, and YHWH gave thunders [lit. voices] and hail, and fire ran-down toward [the] earth; and YHWH caused hail to rain upon [the] land of Egypt.",
+      "literary": "So Moses stretched out his staff toward the heavens, and Yahweh sent thunder and hail, and lightning ran down to the earth; and Yahweh rained hail upon the land of Egypt.",
+      "dynamic": "When Moses stretched out his staff toward the sky, Yahweh unleashed thunder and hail, with lightning flashing down to the ground. Yahweh rained hail across the land of Egypt.",
+      "exegetical_note": "Moses stretches out his מַטֶּה (locked glossary H4294, ‘staff’), whereas Swete LXX harmonizes to τὴν χεῖρα (‘his hand’) to match v. 22. Storm-theophany imagery combines נָתַן קֹלֹת (‘gave voices/thunders,’ plural of קוֹל H6963, Swete LXX ἔδωκεν φωνάς, anticipating Sinai in 19:16 and Ps 29) with rare Qal וַתִּהֲלַךְ אֵשׁ אָרְצָה (‘and fire ran/walked down toward the earth,’ vividly describing cloud-to-ground lightning; Swete LXX διέτρεχεν τὸ πῦρ ‘fire raced across’). Swete LXX also adds πᾶσαν (‘all’) before γῆν Αἰγύπτου."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "So there was hail, and fire flashing-continually [taking-hold-of-itself] in [the] midst of the hail—very heavy [severe], such as had not been like it in all [the] land of Egypt since it became a nation.",
+      "literary": "Hail fell with fire flashing continually inside the hail—a storm of extreme severity, unlike any in Egypt since it became a nation.",
+      "dynamic": "Hail pounded down with continuous lightning flashing right inside the storm—so severe that nothing like it had ever struck Egypt since it became a nation.",
+      "exegetical_note": "Rare Hithpael feminine participle מִתְלַקַּחַת from לָקַח (H3947, literally ‘catching/taking hold of itself,’ depicting continuous darting fire interwoven with falling ice; attested elsewhere only in Ezekiel’s storm-theophany at Ezek 1:4; Swete LXX φλογίζον ‘blazing’). Masculine singular כָּבֵד מְאֹד (‘very heavy/severe’) qualifies בָרָד (‘hail’) and continues the כָּבֵד leitmotif. Locked glossary גּוֹי (H1471, ‘nation’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "And the hail struck in all [the] land of Egypt all that [was] in the field, from humankind even to beast; and every plant of the field the hail struck, and every tree of the field it shattered.",
+      "literary": "Across the entire land of Egypt the hail struck down everything out in the open field, from people to animals; it also battered every field plant and shattered every tree in the countryside.",
+      "dynamic": "Across the entire land of Egypt, the hail struck down everything out in the fields—both people and animals alike. It battered down every plant in the fields and shattered every tree.",
+      "exegetical_note": "VERIFIED DSS: 4QpaleoGen-Exodˡ (4Q11, DJD IX) resumes extant attestation from 9:25 through 9:35. Escalating verbs of devastation pair doubled Hiphil נָכָה (וַיַּךְ and הִכָּה, ‘struck’) with intensive Piel שִׁבֵּר (שָׁבַר H7665, ‘shattered/splintered to pieces,’ recalled in Ps 78:47; 105:33). Swete LXX omits אֵת כָּל־אֲשֶׁר בַּשָּׂדֶה (‘all that was in the field’) and repeats ἡ χάλαζα (‘the hail’) a third time as explicit subject of συνέτριψεν."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "Only in [the] land of Goshen, where [the] sons of Israel [were], there was no hail.",
+      "literary": "Only in the land of Goshen, where the Israelites lived, was there no hail.",
+      "dynamic": "The only place where no hail fell was the region of Goshen, where the Israelites lived.",
+      "exegetical_note": "Override OSHB gloss trap H7535 (‘thin’) on restrictive particle רַק (‘only’). Goshen (Israel’s eastern Delta region, cf. Gen 45:10; Exod 8:18 [Eng. 8:22]) again stands visibly exempt amid nationwide devastation, confirming Yahweh’s discriminating covenant protection. 4Q11 is extant here."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "And Pharaoh sent and summoned Moses and Aaron, and he said to them, “I have sinned this time; YHWH [is] the righteous [one], and I and my people [are] the wicked [ones].",
+      "literary": "Then Pharaoh sent and summoned Moses and Aaron, and said to them, “This time I have sinned; Yahweh is righteous, and I and my people are wicked.",
+      "dynamic": "Then Pharaoh sent for Moses and Aaron and admitted to them, “This time I have sinned. Yahweh is righteous, while I and my people are guilty.",
+      "exegetical_note": "Forensic courtroom confession pairing Qal חָטָאתִי (חָטָא H2398, ‘I have sinned’) with the antithetical legal designations הַצַּדִּיק (locked glossary H6662, ‘the righteous one / in the right’) and הָרְשָׁעִים (H7563, ‘the wicked/guilty ones’; Swete LXX δίκαιος vs. ἀσεβεῖς, cf. Deut 25:1). Yet the telling limiter הַפָּעַם (‘this time’; Swete LXX τὸ νῦν ‘now’) betrays crisis-driven attrition rather than genuine repentance—a hollowness Moses immediately exposes in v. 30 and Pharaoh confirms in v. 34. 4Q11 is extant here."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "Entreat YHWH, for [it is] enough of there being thunders of God [mighty thunderings] and hail! And I will send you away, and you shall not continue to stay.”",
+      "literary": "Plead with Yahweh, for there has been enough of God’s mighty thunder and hail! I will let you go, and you shall stay no longer.”",
+      "dynamic": "Plead with Yahweh, for we have had enough of this mighty thunder from God and this hail! I will let you go, and you will not have to stay any longer.”",
+      "exegetical_note": "OSHB GLOSS TRAP OVERRIDE: Automated OSHB glosses mis-tag וְרַב (רַב H7227, ‘enough / too much’) as ‘chief,’ and אֱלֹהִים (H430) as ‘rulers.’ Idiom רַב מִן + infinitive construct (מִהְיֹת) expresses ‘it is enough / too much of there being.’ Construct קֹלֹת אֱלֹהִים carries double resonance as both literal ‘thunders of God’ (Swete LXX φωνὰς θεοῦ) and Hebrew divine superlative ‘mighty/terrifying thunder.’ Cohortative וַאֲשַׁלְּחָה (‘I will surely let you go’) pairs with archaic paragogic nun תֹסִפוּן (יָסַף H3254, ‘continue’). Swete LXX expands with περὶ ἐμοῦ (‘for me’) and καὶ πῦρ (‘and fire’). 4Q11 is extant here."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "And Moses said to him, “As soon as I go out from the city, I will spread out my palms to YHWH; the thunders will cease, and the hail will be no more, in order that you may know that to YHWH [belongs] the earth.",
+      "literary": "Moses said to him, “As soon as I have gone out of the city, I will spread out my hands to Yahweh; the thunder will cease and the hail will end, so that you may know that the earth belongs to Yahweh.",
+      "dynamic": "Moses answered him, “As soon as I leave the city, I will lift my outstretched hands in prayer to Yahweh. The thunder will stop and the hail will end, so that you will know that the earth belongs to Yahweh.",
+      "exegetical_note": "Infinitive construct כְּצֵאתִי אֶת־הָעִיר takes direct-object marker אֵת with a verb of departure (cf. Gen 44:4; Swete LXX ἐξέλθω τὴν πόλιν); Moses calmly walks out into the open hailstorm away from the royal precinct to intercede. Spreading out the open palms (פָּרַשׂ כַּפַּיִם, H6566 + H3709, cf. 1 Kgs 8:22; Ps 143:6) is the classic biblical posture of prayer. Archaic paragogic nun marks יֶחְדָּלוּן (‘will cease’). The theological climax כִּי לַיהוָה הָאָרֶץ (‘that to Yahweh belongs the earth,’ echoed in Ps 24:1; 1 Cor 10:26) refutes Pharaoh’s pretension of territorial lordship. Swete LXX omits אֶל־יְהוָה and adds καὶ ὁ ὑετός (‘and the rain’). 4Q11 is extant here."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "Yet [as for] you and your servants, I know that you do not yet fear before [the] face of YHWH God.”",
+      "literary": "But as for you and your officials, I know that you do not yet fear Yahweh God.”",
+      "dynamic": "Yet as for you and your officials, I know that you still do not truly fear Yahweh God.”",
+      "exegetical_note": "Fronted casus pendens (וְאַתָּה וַעֲבָדֶיךָ, ‘As for you and your officials’) and a third consecutive paragogic nun (תִּירְאוּן, vv. 28–30; locked glossary יָרֵא H3372 ‘fear/revere’) sharpen Moses’s candid verdict on Pharaoh’s superficial confession. RARE DIVINE COMPOUND: יְהוָה אֱלֹהִים (‘YHWH God’ / ‘Yahweh God,’ echoing Genesis 2:4–3:23!) occurs ONLY here in the entire book of Exodus; Swete LXX simplifies it to τὸν θεόν (‘God’). 4Q11 is extant here."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "(Now the flax and the barley were struck, for the barley [was in] fresh-ear and the flax [was in] bud;",
+      "literary": "(Now the flax and the barley were ruined, for the barley was in the ear and the flax was in bud.",
+      "dynamic": "(Now the flax and the barley crops had been destroyed, because the barley was already in the ear and the flax was in bloom.",
+      "exegetical_note": "Parenthetical agricultural note (vv. 31–32) anchors the seventh plague precisely in Egypt’s late winter / early spring season (late January–February) and explains what vegetation survives for the locusts of ch. 10 (10:5, 12, 15). Singular Pual Qatal נֻכָּתָה (נָכָה H5221, ‘was struck/ruined’) agrees with the nearest feminine noun הַשְּׂעֹרָה (‘the barley’). Lexical gems: אָבִיב (H24, ‘fresh/young grain-ears,’ giving its name to the Passover month Abib in 13:4!) and hapax legomenon גִּבְעֹל (H1392, ‘bud/seed-boll/blossom’; Swete LXX σπερματίζον ‘forming seed’). 4Q11 is extant here."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "but the wheat and the spelt were not struck, for they [are] late-ripening.)",
+      "literary": "But the wheat and the spelt were not ruined, for they ripen later.)",
+      "dynamic": "The wheat and the spelt, however, were not destroyed, because they ripen later in the season.)",
+      "exegetical_note": "כֻּסֶּמֶת (H3698, ‘spelt / emmer wheat,’ ancient Egyptian hulled wheat Triticum dicoccum; Swete LXX ὄλυρα) and חִטָּה (H2406, ‘wheat’) survived because they were still tender, low shoots—אֲפִילֹת (hapax feminine plural adjective from אָפִיל H648, ‘late-ripening’; Swete LXX ὄψιμα), closing the narrator’s agricultural parenthesis (vv. 31–32). 4Q11 is extant here."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "And Moses went out from with Pharaoh [out of] the city and spread out his palms to YHWH; and the thunders and the hail ceased, and rain did not pour-down toward [the] earth.",
+      "literary": "So Moses went out from Pharaoh, out of the city, and spread out his hands to Yahweh; then the thunder and the hail ceased, and the rain no longer poured down upon the earth.",
+      "dynamic": "So Moses left Pharaoh, went outside the city, and lifted his outstretched hands to Yahweh. Immediately the thunder and hail stopped, and rain stopped pouring down on the ground.",
+      "exegetical_note": "Immediate fulfillment of the pledge in v. 29, adding מָטָר (H4306, ‘rain’) alongside thunder and hail with Niphal Qatal נִתַּךְ (נָתַךְ H5413, ‘be poured out,’ depicting a torrential downpour; Swete LXX ἔσταξεν ‘fell/dripped’). 4Q11 is extant here."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "And Pharaoh saw that the rain and the hail and the thunders had ceased, and he added [continued] to sin, and he made-heavy [dull] his heart—he and his servants.",
+      "literary": "When Pharaoh saw that the rain and the hail and the thunder had ceased, he sinned yet again and made his heart heavy—both he and his officials.",
+      "dynamic": "When Pharaoh saw that the rain, hail, and thunder had stopped, he sinned yet again and made his heart unresponsive—both he and his officials.",
+      "exegetical_note": "HARDNESS-OF-HEART ROOT LOCK: Hiphil wayyiqtol וַיַּכְבֵּד (כָּבַד H3513, ‘made heavy/dull’; Swete LXX ἐβάρυνεν) directly underscores Pharaoh’s moral agency—he ‘added to sin’ (וַיֹּסֶף לַחֲטֹא, exposing the confession of v. 27 as empty) and deliberately made his own heart heavy, joined by his officials (הוּא וַעֲבָדָיו, setting up Yahweh’s direct answer in 10:1!). Notice the exact chiastic reversal of the storm elements in v. 33 (thunders, hail, rain → rain, hail, thunders). 4Q11 is extant here."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "EXO-09-P3",
+      "is_poetry": false,
+      "analytical": "And [the] heart of Pharaoh grew-firm [hard], and he did not send away [the] sons of Israel, just as YHWH had spoken by [the] hand of Moses.",
+      "literary": "So Pharaoh’s heart remained hard, and he would not let the Israelites go, just as Yahweh had spoken through Moses.",
+      "dynamic": "So Pharaoh’s heart stayed unyielding, and he refused to let the Israelites go, just as Yahweh had foretold through Moses.",
+      "exegetical_note": "HARDNESS-OF-HEART ROOT LOCK: Paired immediately with v. 34’s Hiphil כָּבַד, v. 35 closes the chapter with Qal intransitive וַיֶּחֱזַק (חָזַק H2388, ‘grew firm/hard’; Swete LXX ἐσκληρύνθη), highlighting the interplay between Pharaoh’s willful self-hardening and settled obstinacy. Idiom בְּיַד־מֹשֶׁה (‘by the hand of / through Moses’; Swete LXX τῷ Μωυσῇ ‘to Moses’) frames Moses as Yahweh’s prophetic instrument. Both 4QpaleoGen-Exodˡ (4Q11) and 4QpaleoExodᵐ (4Q22) are extant at 9:35."
+    }
+  ]
+}

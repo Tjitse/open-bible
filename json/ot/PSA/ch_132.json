@@ -1,0 +1,185 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 132,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-132-P1",
+      "title": "David’s Oath to Find a Dwelling for the Ark and the Procession to Zion",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "PSA-132-P2",
+      "title": "Yahweh’s Unbreakable Oath to David and Eternal Choice of Zion",
+      "start_verse": 11,
+      "end_verse": 18
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-132-P1",
+      "is_poetry": true,
+      "analytical": "A song of the ascents.\nRemember, YHWH, for David\nall his affliction [hardship],",
+      "literary": "A song of ascents.\nRemember, Yahweh, in David’s favor\nall the hardships he endured,",
+      "dynamic": "A pilgrim song of ascent.\nYahweh, remember for David’s sake\nall the hardships he willingly endured,",
+      "exegetical_note": "Masoretic paragraph start; MT 132:1 = EV 132:1 (Category B inline heading + opening poetry; MT=EV 1:1 throughout, Swete 131:1–18 shifts by −1: ᾨδὴ τῶν ἀναβαθμῶν. Μνήσθητι, Κύριε, τοῦ Δαυεὶδ καὶ πάσης τῆς πρᾳύτητος αὐτοῦ·). Chapter 132 overview: 18 poetic verses (131 WLC tokens—by far the longest Song of Ascents!), 6 occurrences of H3068 יְהוָה (vv. 1, 2, 5, 8, 11, 13), parallel to locked 2 Chr 6:41–42 at vv. 8–10, and 2 false Sp2fs pausal 2ms suffixes (vv. 11, 12). Royal Zion liturgy structured in two symmetric halves: David’s oath for Yahweh’s dwelling (vv. 1–10) answered by Yahweh’s oath for David’s dynasty and Zion (vv. 11–18). CRITICAL HOMOGRAPH OVERRIDE: Pual infinitive construct עֻנּוֹתוֹ derives from BDB עָנָה III (‘be bowed down, afflicted, humbled,’ H6031—‘all his affliction / anxious hardship,’ referring to David’s self-denial and trials in establishing the ark in Zion, cf. 1 Chr 22:14; Swete πρᾳύτητος ‘meekness/humility’), NOT automated OSHB homograph עָנָה II (‘be occupied’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-132-P1",
+      "is_poetry": true,
+      "analytical": "how he swore to YHWH,\n[and] vowed to [the] Mighty-One of Jacob:",
+      "literary": "how he swore an oath to Yahweh\nand made a vow to the Mighty One of Jacob:",
+      "dynamic": "how he swore a solemn oath to Yahweh\nand pledged a vow to the Mighty One of Jacob:",
+      "exegetical_note": "MT 132:2 = EV 132:2; Swete 131:2 (ὡς ὤμοσεν τῷ κυρίῳ, ηὔξατο τῷ θεῷ Ἰακώβ). Second of 6 occurrences of H3068 יְהוָה in ch. 132. Pairs Niphal נִשְׁבַּע (‘swore,’ H7650—answered symmetrically by Yahweh’s נִשְׁבַּע in v. 11!) with Qal נָדַר (‘vowed,’ H5087). Archaic patriarchal divine title אֲבִיר יַעֲקֹב (‘the Mighty One of Jacob,’ H46 + H3290, recurring in v. 5; derived from Jacob’s blessing in Gen 49:24 and echoed in Isa 49:26; 60:16; note Swete flattens the title to τῷ θεῷ Ἰακώβ, ‘the God of Jacob’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-132-P1",
+      "is_poetry": true,
+      "analytical": "“If I enter [I will surely not enter] into [the] tent of my house,\nif I go-up upon [the] couch of my bed,",
+      "literary": "“I will not enter the tent of my house,\nnor climb into the bed spread for my rest;",
+      "dynamic": "“I will not step inside the shelter of my own home,\nnor climb onto my comfortable bed;",
+      "exegetical_note": "MT 132:3 = EV 132:3; Swete 131:3 (Εἰ εἰσελεύσομαι εἰς σκήνωμα οἴκου μου, εἰ ἀναβήσομαι ἐπὶ κλίνης στρωμνῆς μου,). Opens David’s solemn oath (vv. 3–5) using the classic Hebrew elliptical self-imprecatory oath particle אִם (‘If I enter... [may God judge me]’ = emphatic ‘I will surely not enter!,’ H518, echoed three times across vv. 3–4). Archaizing poetic constructs בְּאֹהֶל בֵּיתִי (‘the tent of my house,’ H168 + H1004—override OSHB ‘between’!) and עֶרֶשׂ יְצוּעָי (‘the couch of my bed,’ H6210 + H3326) reflect David’s resolve not to enjoy royal comfort while the ark lacked a permanent home (cf. 2 Sam 7:2)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-132-P1",
+      "is_poetry": true,
+      "analytical": "if I give sleep to my eyes,\nto my eyelids slumber,",
+      "literary": "I will not grant sleep to my eyes,\nnor slumber to my eyelids,",
+      "dynamic": "I will not allow sleep to close my eyes,\nnor let slumber touch my eyelids,",
+      "exegetical_note": "MT 132:4 = EV 132:4; Swete 131:4 (εἰ δώσω ὕπνον τοῖς ὀφθαλμοῖς μου καὶ τοῖς βλεφάροις μου νυσταγμὸν καὶ ἀνάπαυσιν τοῖς κροτάφοις μου,). Continues the oath with a chiastic bicolon paralleling Prov 6:4 verbatim: שְׁנַת (rare poetic form of שֵׁנָה ‘sleep,’ H8153) לְעֵינָי (‘to my eyes,’ H5869—override OSHB ‘spring’!) / לְעַפְעַפַּי (‘to my eyelids,’ H6079) תְּנוּמָה (‘slumber,’ H8572). Notably, Swete 131:4 appends a third colon (καὶ ἀνάπαυσιν τοῖς κροτάφοις μου, ‘and rest to my temples’) absent from MT."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-132-P1",
+      "is_poetry": true,
+      "analytical": "until I find a place for YHWH,\na dwelling-place [lit. dwellings] for [the] Mighty-One of Jacob.”",
+      "literary": "until I find a place for Yahweh,\na dwelling for the Mighty One of Jacob.”",
+      "dynamic": "until I find a fitting place for Yahweh,\na permanent dwelling for the Mighty One of Jacob.”",
+      "exegetical_note": "MT 132:5 = EV 132:5; Swete 131:5 (ἕως οὗ εὕρω τόπον τῷ κυρίῳ, σκήνωμα τῷ θεῷ Ἰακώβ.). Third of 6 occurrences of H3068 יְהוָה in ch. 132, closing David’s oath (vv. 3–5). Pairs מָקוֹם (‘sanctuary place,’ H4725, echoing Deuteronomy’s chosen-place theology, Deut 12:5) with plural-of-majesty מִשְׁכָּנוֹת (‘dwelling place / tabernacle,’ H4908; Swete singular σκήνωμα) for אֲבִיר יַעֲקֹב (‘the Mighty One of Jacob,’ H46 + H3290, v. 2). Echoed in Stephen’s speech in Acts 7:46 (SR: ὃς εὗρεν χάριν ἐνώπιον τοῦ Θεοῦ, καὶ ᾐτήσατο εὑρεῖν σκήνωμα τῷ οἴκῳ Ἰακώβ, reflecting the Greek manuscript tradition ‘for the house of Jacob’ alongside ‘for the God of Jacob’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-132-P1",
+      "is_poetry": true,
+      "analytical": "Behold, we heard of it in Ephrathah;\nwe found it in [the] fields of Jaar [Woodland].",
+      "literary": "Look, we heard of it in Ephrathah;\nwe found it in the fields of Jaar.",
+      "dynamic": "Listen—we heard news of the ark in Ephrathah;\nwe located it out in the wooded fields of Jaar.",
+      "exegetical_note": "MT 132:6 = EV 132:6; Swete 131:6 (ἰδοὺ ἠκούσαμεν αὐτὴν ἐν Ἐφραθά, εὕρομεν αὐτὴν ἐν ταῖς δασέσι τοῦ δρυμοῦ·). Dramatic liturgical voice of the festival procession recalling the recovery of the ark of the covenant (feminine object suffix -hâ on שְׁמַעֲנוּהָ and מְצָאנוּהָ refers to the ark, אֲרוֹן, which takes feminine agreement in 1 Sam 4:17; 2 Chr 8:11, and is named explicitly in v. 8). בְאֶפְרָתָה (‘in Ephrathah,’ H672) evokes either David’s native Bethlehem district (Gen 35:19; Ruth 4:11; Mic 5:1 [EV 5:2]) or ancient Ephraimite territory near Shiloh where the ark once stood, while בִּשְׂדֵי־יָעַר (‘in the fields of Jaar [Woodland],’ H7704 + BDB יַעַר I ‘wood, forest,’ H3293—override automated OSHB homograph gloss ‘honeycomb’ [יַעַר II]!) is a poetic designation for Kiriath-jearim (‘City of Woods’), where the ark rested for twenty years before David brought it to Jerusalem (1 Sam 7:1–2; 2 Sam 6:2; 1 Chr 13:5–6; Swete translates literally ἐν ταῖς δασέσι τοῦ δρυμοῦ, ‘in the thickets of the wood’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-132-P1",
+      "is_poetry": true,
+      "analytical": "Let us enter into his dwelling-places;\nlet us bow-down at [the] footstool of his feet!",
+      "literary": "Let us go into his dwelling place;\nlet us bow down in worship at his footstool!",
+      "dynamic": "Come, let us enter his dwelling place\nand bow low in worship before his footstool!",
+      "exegetical_note": "MT 132:7 = EV 132:7; Swete 131:7 (εἰσελεύσομαι εἰς τὰ σκηνώματα αὐτοῦ, προσκυνήσομεν εἰς τὸν τόπον οὗ ἔστησαν οἱ πόδες αὐτοῦ.). Twin cohortatives נָבוֹאָה (‘let us enter,’ H935; Swete 1cs εἰσελεύσομαι) and נִשְׁתַּחֲוֶה (‘let us bow down in worship,’ Hishtaphel חָוָה H7812) invite the pilgrims into לְמִשְׁכְּנוֹתָיו (‘his dwelling place,’ H4908, echoing v. 5) before לַהֲדֹם רַגְלָיו (‘the footstool of his feet,’ H1916 + H7272—ancient temple designation for the Ark of the Covenant beneath the cherubim throne, cf. 1 Chr 28:2; Ps 99:5; Swete paraphrases ‘to the place where his feet stood’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-132-P1",
+      "is_poetry": true,
+      "analytical": "Arise, YHWH, to your resting-place,\nyou and [the] ark of your might!",
+      "literary": "Rise up, Yahweh, to your resting place,\nyou and the ark of your strength!",
+      "dynamic": "Rise up, Yahweh, and enter your place of rest,\nyou together with your mighty ark!",
+      "exegetical_note": "MT 132:8 = EV 132:8; Swete 131:8 (ἀνάστηθι, Κύριε, εἰς τὴν ἀνάπαυσίν σου, σὺ καὶ ἡ κιβωτὸς τοῦ ἁγιάσματός σου·). Fourth of 6 occurrences of H3068 יְהוָה in ch. 132. Launches the famous three-verse liturgical invocation (vv. 8–10) adapted by Solomon at the temple dedication in locked 2 Chr 6:41–42! Real MT differences faithfully honored: whereas 2 Chr 6:41 prepends וְעַתָּה (‘And now’), expands bare יְהוָה to יְהוָה אֱלֹהִים (‘Yahweh God’), and writes לְנוּחֶךָ (H5118), MT Ps 132:8 opens straight with paragogic imperative קוּמָה יְהוָה (‘Arise, O Yahweh!,’ קוּם H6965—override OSHB ‘Leb Qamay’!; transforming the wilderness marching cry of Num 10:35 into an enthronement summons) and uses feminine לִמְנוּחָתֶךָ (‘to your resting place,’ H4496, answered verbatim by Yahweh’s מְנוּחָתִי in v. 14!). Note Swete 131:8 renders וַאֲרוֹן עֻזֶּךָ (‘and the ark of your might,’ H727 + H5797) as ἡ κιβωτὸς τοῦ ἁγιάσματός σου (‘the ark of your holiness/sanctuary’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-132-P1",
+      "is_poetry": true,
+      "analytical": "Let your priests be-clothed [with] righteousness,\nand let your faithful-ones shout-for-joy!",
+      "literary": "May your priests be robed in righteousness,\nand may your faithful ones shout for joy!",
+      "dynamic": "Let your priests be dressed in righteousness,\nand let your loyal people ring out with shouts of joy!",
+      "exegetical_note": "MT 132:9 = EV 132:9; Swete 131:9 (οἱ ἱερεῖς σου ἐνεδύσαντο δικαιοσύνην, καὶ οἱ ὅσιοί σου ἀγαλλιάσονται.). Second verse of the 2 Chr 6:41–42 parallel, preserving exact MT variants: whereas 2 Chr 6:41 inserts יְהוָה אֱלֹהִים, substitutes תְשׁוּעָה (‘salvation,’ resonating with Ps 132:16!) for צֶדֶק (‘righteousness,’ H6664), and replaces יְרַנֵּנוּ with יִשְׂמְחוּ בַטּוֹב (‘rejoice in goodness’), MT Ps 132:9 concisely prays that כֹּהֲנֶיךָ (‘your priests,’ H3548) be clothed in צֶדֶק (‘righteousness,’ H6664—cf. Rev 19:8) and וַחֲסִידֶיךָ (‘your faithful/loyal ones,’ H2623; Swete οἱ ὅσιοί σου) ring out in praise. CRITICAL HOMOGRAPH OVERRIDE: Piel יְרַנֵּנוּ derives from BDB רָנַן (‘give a ringing cry of joy,’ H7442, echoed in v. 16), NEVER automated OSHB homograph רוּן (‘overcome’)! Answered directly by Yahweh’s promise in v. 16."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-132-P1",
+      "is_poetry": true,
+      "analytical": "For [the] sake of David your servant,\ndo not turn-back [the] face of your anointed-one.",
+      "literary": "For the sake of your servant David,\ndo not turn back the face of your anointed one.",
+      "dynamic": "For your servant David’s sake,\ndo not reject the plea of your anointed king.",
+      "exegetical_note": "MT 132:10 = EV 132:10; Swete 131:10 (ἕνεκεν Δαυεὶδ τοῦ δούλου σου, μὴ ἀποστρέψῃς τὸ πρόσωπον τοῦ χριστοῦ σου.). Third and final verse of the locked 2 Chr 6:41–42 parallel, honoring the exact structure of MT Ps 132:10: reversed clause order relative to 2 Chr 6:42, causal בַּעֲבוּר דָּוִד עַבְדֶּךָ (‘for the sake of David your servant,’ H5668 + H1732 + H5650, without Chronicles’ זָכְרָה לְחַסְדֵי), and unambiguous singular מְשִׁיחֶךָ (‘your anointed one,’ H4899, vs. plural-looking מְשִׁיחֶיךָ in 2 Chr 6:42, which Swete omits; Swete 131:10 τοῦ χριστοῦ σου—referring to the reigning Davidic king interceding before Yahweh, with ultimate messianic trajectory). Idiom אַל־תָּשֵׁב פְּנֵי (Hiphil jussive שׁוּב H7725 + פָּנִים H6440, literally ‘do not turn back the face of,’ i.e., do not refuse the petition of, cf. 1 Kgs 2:16–17)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-132-P2",
+      "is_poetry": true,
+      "analytical": "YHWH has sworn to David [in] truth;\nhe will not turn-back from it:\n“From [the] fruit of your body\nI will set [one] upon [a] throne for you.",
+      "literary": "Yahweh swore to David a sure oath\nfrom which he will never turn back:\n“One of the fruit of your own body\nI will place upon your throne.",
+      "dynamic": "Yahweh swore a steadfast oath to David,\na promise he will never take back:\n“One of your own descendants\nI will place upon your royal throne.",
+      "exegetical_note": "MT 132:11 = EV 132:11; Swete 131:11 (ὤμοσεν Κύριος τῷ Δαυεὶδ ἀλήθειαν, καὶ οὐ μὴ ἀθετήσει αὐτήν Ἐκ καρποῦ τῆς κοιλίας σου θήσομαι ἐπὶ τὸν θρόνον σου.). WLC marks a Masoretic paseq after יְהוָה (5th of 6 occurrences of H3068 in ch. 132). Pivots into Part 2 (vv. 11–18): David’s oath to Yahweh (v. 2) is answered by Yahweh’s irrevocable oath to David (נִשְׁבַּע־יְהוָה ... אֱמֶת ‘swore truth/faithfulness,’ H7650 + H571; לֹא־יָשׁוּב מִמֶּנָּה ‘will not turn back from it,’ echoing 2 Sam 7:12–16 and Ps 89:4, 36 [EV 89:3, 35]). Grammar note: OSHB tags final לָךְ (‘for you / your [throne]’) as Sp2fs, yet it is a classic pausal second-person masculine singular form matching masculine 2ms בִטְנְךָ (‘your body/loins,’ H990) addressing King David! Directly echoed by Peter at Pentecost in Acts 2:30 (SR: Προφήτης οὖν ὑπάρχων, καὶ εἰδὼς ὅτι ‘ὅρκῳ ὤμοσεν αὐτῷ ὁ Θεὸς’, ‘ἐκ καρποῦ τῆς ὀσφύος αὐτοῦ, καθίσαι ἐπὶ τὸν θρόνον αὐτοῦ’; cf. Luke 1:32)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-132-P2",
+      "is_poetry": true,
+      "analytical": "If your sons keep my covenant\nand my testimonies which I will teach them,\ntheir sons also forever-and-ever\nwill sit upon [a] throne for you.”",
+      "literary": "If your sons observe my covenant\nand the decrees that I teach them,\nthen their sons too forevermore\nwill sit upon your throne.”",
+      "dynamic": "If your sons remain faithful to my covenant\nand obey the decrees I teach them,\nthen their descendants also, generation after generation,\nwill sit upon your royal throne forever.”",
+      "exegetical_note": "MT 132:12 = EV 132:12; Swete 131:12 (ἐὰν φυλάξωνται οἱ υἱοί σου τὴν διαθήκην μου, καὶ τὰ μαρτύριά μου ταῦτα ἃ διδάξω αὐτούς, καὶ οἱ υἱοὶ αὐτῶν ἕως αἰῶνος καθιοῦνται ἐπὶ τὸν θρόνον σου.). WLC marks a Masoretic paseq after בָנֶיךָ. Closes Yahweh’s dynastic oath to David (vv. 11–12), articulating the covenantal stipulation attached to individual royal heirs (בְּרִיתִי וְעֵדֹתִי ‘my covenant and my testimonies/decrees,’ H1285 + H5713, cf. 1 Kgs 2:4; 8:25; 9:4–5; Ps 89:31–38 [EV 89:30–37]). Poetic demonstrative זוֹ (H2090) functions as an archaic relative pronoun (‘which I will teach them,’ Piel לָמַד H3925). Grammar note: OSHB tags final לָךְ (‘your [throne]’) as Sp2fs, yet as in v. 11 it is a pausal second-person masculine singular form matching masculine 2ms בָנֶיךָ (‘your sons’) addressing David!"
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-132-P2",
+      "is_poetry": true,
+      "analytical": "For YHWH has chosen Zion;\nhe has desired her for a dwelling-place for himself:",
+      "literary": "For Yahweh has chosen Zion;\nhe has desired her as his own dwelling place:",
+      "dynamic": "For Yahweh has chosen Zion for himself;\nhe has eagerly desired her as his own home:",
+      "exegetical_note": "MT 132:13 = EV 132:13; Swete 131:13 (ὅτι ἐξελέξατο Κύριος τὴν Σιών, ᾑρετίσατο αὐτὴν εἰς κατοικίαν ἑαυτῷ·). Sixth and final occurrence of H3068 יְהוָה in ch. 132, uniting the election of David (vv. 11–12) with the election of Zion (vv. 13–18): Qal בָחַר (‘has chosen,’ H977, cf. Ps 78:68) pairs with tender Piel אִוָּהּ (אָוָה ‘desire, long for,’ H183, echoed in v. 14) לְמוֹשָׁב לוֹ (‘for a dwelling place / royal seat for himself,’ H4186)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-132-P2",
+      "is_poetry": true,
+      "analytical": "“This [is] my resting-place forever-and-ever;\nhere I will dwell [sit-enthroned], for I have desired her.",
+      "literary": "“This is my resting place forevermore;\nhere I will dwell enthroned, for I have desired her.",
+      "dynamic": "“This is my place of rest forever and ever;\nhere I will live enthroned, because this is the home I longed for.",
+      "exegetical_note": "MT 132:14 = EV 132:14; Swete 131:14 (αὕτη ἡ κατάπαυσίς μου εἰς αἰῶνα αἰῶνος· ὧδε κατοικήσω, ὅτι ᾑρετισάμην αὐτήν.). Opens Yahweh’s direct first-person oracle over Zion (vv. 14–18), directly answering the congregation’s summons in v. 8 (‘Arise to your resting place’): זֹאת־מְנוּחָתִי עֲדֵי־עַד (‘This is my resting place forevermore,’ H2063 + H4496 + H5703 ×2), sealing Zion’s permanence with פֹּה־אֵשֵׁב (‘here I will dwell / sit enthroned,’ H6311 + H3427) כִּי אִוִּתִיהָ (‘for I have desired her,’ H183, echoing v. 13)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-132-P2",
+      "is_poetry": true,
+      "analytical": "Her provisions blessing I will bless;\nher needy-ones I will satisfy [with] bread.",
+      "literary": "Her provisions I will richly bless;\nher needy ones I will satisfy with bread.",
+      "dynamic": "I will bless her with abundant food and supplies;\nI will give her needy people plenty of bread to eat.",
+      "exegetical_note": "MT 132:15 = EV 132:15; Swete 131:15 (τὴν χήραν αὐτῆς εὐλογῶν εὐλογήσω, τοὺς πτωχοὺς αὐτῆς χορτάσω ἄρτων·). CRITICAL HOMOGRAPH OVERRIDE: צֵידָהּ derives from BDB צַיִד II (‘provision, food, sustenance,’ H6718), NOT automated OSHB homograph צַיִד I (‘hunting, game’)! Intriguing Swete LXX divergence: Swete 131:15 translates צֵידָהּ as τὴν χήραν αὐτῆς (‘her widow,’ pairing ‘her widow’ with ‘her poor’—perhaps reflecting an ancient contextual gloss or textual variant). Emphatic Piel infinitive absolute בָּרֵךְ אֲבָרֵךְ (‘blessing I will bless,’ H1288) pairs with Hiphil אַשְׂבִּיעַ לָחֶם (‘I will satisfy with bread,’ H7646 + H3899) for אֶבְיוֹנֶיהָ (‘her needy ones,’ H34)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-132-P2",
+      "is_poetry": true,
+      "analytical": "And her priests I will clothe [with] salvation,\nand her faithful-ones shouting will shout-for-joy.",
+      "literary": "Her priests I will robe in salvation,\nand her faithful ones will ring out with shouts of joy.",
+      "dynamic": "I will dress her priests in salvation,\nand her loyal people will burst out in exuberant shouts of joy.",
+      "exegetical_note": "MT 132:16 = EV 132:16; Swete 131:16 (τοὺς ἱερεῖς αὐτῆς ἐνδύσω σωτηρίαν, καὶ οἱ ὅσιοι αὐτῆς ἀγαλλιάσει ἀγαλλιάσονται.). Directly answers and surpasses the petition of v. 9: Yahweh himself actively clothes (Hiphil אַלְבִּישׁ, H3847) Zion’s priests with יֶשַׁע (‘salvation/deliverance,’ H3468—from the same root ישׁע as תְשׁוּעָה, H8668, which 2 Chr 6:41 weaves into Solomon’s adaptation of v. 9!), and intensifies יְרַנֵּנוּ from v. 9 with emphatic Piel infinitive absolute רַנֵּן יְרַנֵּנוּ (BDB רָנַן ‘shout aloud for joy,’ H7444 + H7442—override OSHB homograph ‘overcome’!)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-132-P2",
+      "is_poetry": true,
+      "analytical": "There I will cause-to-sprout a horn for David;\nI have arranged [prepared] a lamp for my anointed-one.",
+      "literary": "There I will make a horn sprout forth for David;\nI have set a glowing lamp in place for my anointed one.",
+      "dynamic": "There I will make a mighty horn of strength rise up for David;\nI have prepared an enduring lamp for my anointed king.",
+      "exegetical_note": "MT 132:17 = EV 132:17; Swete 131:17 (ἐκεῖ ἐξανατελῶ κέρας τῷ Δαυείδ, ἡτοίμασα λύχνον τῷ χριστῷ σου·). Directly answers the royal plea of v. 10 with two potent Davidic-messianic emblems: (1) Hiphil אַצְמִיחַ קֶרֶן לְדָוִד (‘I will make a horn sprout for David,’ צָמַח H6779 + קֶרֶן H7161), fusing the royal-strength ‘horn’ motif (1 Sam 2:10; Ezek 29:21) with the prophetic messianic ‘Branch/Sprout’ verb צָמַח (Jer 23:5; 33:15; Zech 3:8; 6:12)—echoed in Zechariah’s Benedictus in Luke 1:69 (SR: καὶ ἤγειρεν κέρας σωτηρίας ἡμῖν, ἐν οἴκῳ Δαυὶδ, παιδὸς αὐτοῦ); (2) עָרַכְתִּי נֵר לִמְשִׁיחִי (‘I have arranged/prepared a lamp for my anointed one,’ H6186 + H5216 + H4899), recalling Yahweh’s pledge to preserve a burning lamp for David’s line in Jerusalem (1 Kgs 11:36; 15:4; 2 Kgs 8:19). Notice Swete 131:17 reads 2ms τῷ χριστῷ σου (‘for your anointed’) vs. MT 1cs לִמְשִׁיחִי (‘for my anointed’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-132-P2",
+      "is_poetry": true,
+      "analytical": "His enemies I will clothe [with] shame,\nbut upon him will sparkle [bloom] his crown.”",
+      "literary": "His enemies I will robe in shame,\nbut upon his head his royal crown will gleam.”",
+      "dynamic": "I will cover his enemies in utter disgrace,\nwhile the royal crown upon his brow shines in splendor.”",
+      "exegetical_note": "MT 132:18 = EV 132:18; Swete 131:18 (τοὺς ἐχθροὺς αὐτοῦ ἐνδύσω αἰσχύνην, ἐπὶ δὲ αὐτὸν ἐξανθήσει τὸ ἁγίασμά μου.). Closes Yahweh’s Zion oracle (vv. 14–18) with stark antithetical clothing imagery contrasting v. 16: while Zion’s priests wear salvation, the anointed king’s enemies are clothed (אַלְבִּישׁ, H3847) with בֹּשֶׁת (‘shame/disgrace,’ H1322). Climactic colon וְעָלָיו יָצִיץ נִזְרוֹ pairs Hiphil יָצִיץ (צוּץ ‘shine, sparkle, blossom,’ H6692—echoing the shining gold frontlet צִיץ of the high priest in Exod 28:36 and matching Swete ἐξανθήσει ‘will bloom’) with נִזְרוֹ (‘his crown / diadem of consecration,’ H5145, cf. 2 Sam 1:10; 2 Kgs 11:12; Swete reads 1cs τὸ ἁγίασμά μου ‘my holiness/consecration’)."
+    }
+  ]
+}

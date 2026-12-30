@@ -1,0 +1,197 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 45,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-45-P1",
+      "title": "Prologue: A Royal Wedding Song Overflows the Heart",
+      "start_verse": 1,
+      "end_verse": 2
+    },
+    {
+      "id": "PSA-45-P2",
+      "title": "Praise of the Warrior King, His Eternal Throne, and Royal Splendor",
+      "start_verse": 3,
+      "end_verse": 10
+    },
+    {
+      "id": "PSA-45-P3",
+      "title": "Counsel to the Royal Bride and Her Joyful Procession",
+      "start_verse": 11,
+      "end_verse": 16
+    },
+    {
+      "id": "PSA-45-P4",
+      "title": "Dynastic Blessing and Everlasting Renown",
+      "start_verse": 17,
+      "end_verse": 18
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-45-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster]. According-to Lilies [Shoshannim]. Of the sons of Korah. A Maskil [contemplative-poem]. A song of love.",
+      "literary": "For the choirmaster. According to Lilies. Of the sons of Korah. A Maskil. A song of love.",
+      "dynamic": "For the choir director. Set to the tune of Lilies. Of the sons of Korah. A Maskil. A wedding love song.",
+      "exegetical_note": "Masoretic paragraph start; MT 45:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 45:2–18 = EV 45:1–17; Swete 44:1–18 aligns 1:1 with MT). The sole royal wedding hymn (epithalamium) in the Psalter (4× אֱלֹהִים, 0× יְהוָה), revered in Jewish and Christian messianic tradition (vv. 7–8 quoted in Heb 1:8–9). Musical tune title עַל־שֹׁשַׁנִּים (‘according to Lilies / Shoshannim,’ H7799, also Ps 69:1; cf. Ps 60:1; 80:1) is misconstrued in Swete 44:1 (Εἰς τὸ τέλος, ὑπὲρ τῶν ἀλλοιωθησομένων· τοῖς υἱοῖς Κόρε εἰς σύνεσιν· ᾠδὴ ὑπὲρ τοῦ ἀγαπητοῦ.) as ὑπὲρ τῶν ἀλλοιωθησομένων (‘for those who will be changed,’ connecting to שָׁנָה ‘change’). Unique genre label שִׁיר יְדִידֹת (‘a song of love/beloved ones,’ abstract feminine plural of יָדִיד H3039) signals a royal wedding celebration."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-45-P1",
+      "is_poetry": true,
+      "analytical": "My heart has stirred [overflowed] with a good word;\nI [am] reciting my compositions to a king;\nmy tongue [is the] stylus of a skilled scribe.",
+      "literary": "My heart stirs deeply with a noble theme;\nI recite my crafted lines for the king;\nmy tongue moves like the stylus of a swift scribe.",
+      "dynamic": "My heart brims over with a gracious theme\nas I recite the poem I have crafted for the king;\nmy tongue flows swiftly like the pen of a master scribe.",
+      "exegetical_note": "MT 45:2 [EV 45:1]; Swete 44:2 (Ἐξηρεύξατο ἡ καρδία μου λόγον ἀγαθόν, λέγω ἐγὼ τὰ ἔργα μου τῷ βασιλεῖ· ἡ γλῶσσά μου κάλαμος γραμματέως ὀξυγράφου.). Contains 2 Masoretic paseqs in WLC. Opens with biblical hapax legomenon רָחַשׁ (‘stir, bubble up, overflow,’ H7370; Swete ἐξηρεύξατο ‘poured forth’), paired with דָּבָר טוֹב (‘a good word / noble theme’). Plural מַעֲשַׂי (‘my works/compositions,’ מַעֲשֶׂה H4639) denotes the court poet’s crafted verses, delivered with rapid eloquence likened to עֵט סוֹפֵר מָהִיר (‘the stylus of a swift/skilled scribe,’ H5842 + H5608 + H4106, cf. Ezra 7:6)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-45-P2",
+      "is_poetry": true,
+      "analytical": "You are most-handsome beyond [the] sons of humankind;\ngrace has been poured upon your lips;\ntherefore God has blessed you forever.",
+      "literary": "You surpass all humankind in beauty;\ngrace flows freely over your lips;\nthus God’s blessing rests on you forever.",
+      "dynamic": "You are more handsome than anyone else among humankind,\nand gracious speech flows from your lips;\nand so God has blessed you forever.",
+      "exegetical_note": "MT 45:3 [EV 45:2]; Swete 44:3 (ὡραῖος κάλλει παρὰ τοὺς υἱοὺς τῶν ἀνθρώπων, ἐξεχύθη ἡ χάρις ἐν χείλεσίν σου· διὰ τοῦτο εὐλόγησέν σε ὁ θεὸς εἰς τὸν αἰῶνα.). Unique Pealal reduplicated form יָפְיָפִיתָ (יָפָה, ‘be extraordinarily fair/handsome,’ H3302) pairs royal beauty with Hophal הוּצַק חֵן בְּשְׂפְתוֹתֶיךָ (‘grace has been poured onto your lips,’ יָצַק H3332 + חֵן H2580), interpreted as visible evidence of God’s perpetual covenant blessing (עַל־כֵּן בֵּרַכְךָ אֱלֹהִים לְעוֹלָם)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-45-P2",
+      "is_poetry": true,
+      "analytical": "Gird your sword upon [your] thigh, mighty-warrior,\n[in] your splendor and your majesty!",
+      "literary": "Buckle your sword at your thigh, mighty warrior,\narrayed in splendor and majesty!",
+      "dynamic": "Strap your sword to your side, mighty warrior,\nclothed in royal splendor and majesty!",
+      "exegetical_note": "MT 45:4 [EV 45:3]; Swete 44:4 (περιζώσαι τὴν ῥομφαίαν σου ἐπὶ τὸν μηρόν σου, Δυνατέ, τῇ ὡραιότητί σου καὶ τῷ κάλλει σου,). Summons the royal bridegroom as גִּבּוֹר (‘mighty warrior,’ H1368; cf. Isa 9:5) to strap on his sword (חֲגוֹר־חַרְבְּךָ עַל־יָרֵךְ) arrayed in the royal pair הוֹדְךָ וַהֲדָרֶךָ (‘your splendor and your majesty,’ H1935 + H1926—frequently paired of Yahweh’s own kingship, cf. Ps 96:6; 104:1). Morphology note: final וַהֲדָרֶךָ is pausal 2ms (-ekā, matching הוֹדְךָ and singular גִּבּוֹר; automated OSHB parsers contain a typographical Sp2mp tag)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-45-P2",
+      "is_poetry": true,
+      "analytical": "And [in] your majesty press-on, ride-forth\nfor [the] cause of truth and humility-of righteousness;\nand let your right-hand teach [direct] you awesome-deeds!",
+      "literary": "Ride out in your majesty and prosper\nin defense of truth, humility, and right;\nlet your right hand show you awe-inspiring deeds!",
+      "dynamic": "In all your majesty, ride forth victoriously\nin defense of truth, humility, and justice;\nlet your right hand lead you into awe-inspiring feats!",
+      "exegetical_note": "MT 45:5 [EV 45:4]; Swete 44:5 (καὶ ἔντεινον, καὶ κατευοδοῦ καὶ βασίλευε ἕνεκεν ἀληθείας καὶ πραύτητος καὶ δικαιοσύνης, καὶ ὁδηγήσει σε θαυμαστῶς ἡ δεξιά σου.). With Masoretic paseq in WLC. Resumes וַהֲדָרְךָ (‘and in your majesty,’ echoed from v. 4; Swete 44:5 read verbal imperative καὶ ἔντεινον ‘and bend [the bow],’ i.e. וְדָרֹךְ) before asyndetic imperatives צְלַח רְכַב (‘advance victoriously, ride forth,’ צָלַח H6743 + רָכַב H7392). The king’s warfare serves moral ideals: עַל־דְּבַר־אֱמֶת וְעַנְוָה־צֶדֶק (‘for the cause of truth and humility [and] righteousness,’ unusual compressed compound עַנְוָה־צֶדֶק H6037 + H6664, unpacked as a triad in Swete). Colon 3 uses Hiphil וְתוֹרְךָ (BDB יָרָה ‘direct, teach, show,’ H3384; feminine subject יְמִינֶךָ ‘your right hand’) with Niphal participle נוֹרָאוֹת (‘awesome/fearsome deeds,’ יָרֵא H3372)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-45-P2",
+      "is_poetry": true,
+      "analytical": "Your arrows [are] sharpened—\npeoples beneath you fall—\nin [the] heart of [the] enemies of the king!",
+      "literary": "Your arrows are razor-sharp—\npeoples fall beneath your feet—\nthey pierce the heart of the king’s enemies!",
+      "dynamic": "Your arrows are freshly sharpened—\nhostile peoples collapse beneath you—\nstriking deep into the hearts of the king’s enemies!",
+      "exegetical_note": "MT 45:6 [EV 45:5]; Swete 44:6 (τὰ βέλη σου ἠκονημένα, Δυνατέ· λαοὶ ὑποκάτω σου πεσοῦνται ἐν καρδίᾳ τῶν ἐχθρῶν τοῦ βασιλέως.). Dramatic interlocking syntax: colon 1 (חִצֶּיךָ שְׁנוּנִים, Qal passive participle of שָׁנַן ‘sharpen, whet,’ H8150) connects directly across parenthetical colon 2 (עַמִּים תַּחְתֶּיךָ יִפְּלוּ, ‘peoples fall beneath you’) to colon 3’s target (בְּלֵב אוֹיְבֵי הַמֶּלֶךְ, ‘in the heart of the king’s enemies’). Swete 44:6 adds vocative Δυνατέ (‘O Mighty One’) after ἠκονημένα."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-45-P2",
+      "is_poetry": true,
+      "analytical": "Your throne, O God, [is] forever and ever;\na scepter of uprightness [is the] scepter of your kingdom.",
+      "literary": "Your throne, O God, is forever and ever;\nthe scepter of your kingdom is an upright scepter.",
+      "dynamic": "Your throne, O God, is forever and ever;\na scepter of fairness marks your royal reign.",
+      "exegetical_note": "MT 45:7 [EV 45:6]; Swete 44:7 (ὁ θρόνος σου, ὁ θεός, εἰς αἰῶνα αἰῶνος, ῥάβδος εὐθύτητος ἡ ῥάβδος τῆς βασιλείας σου.). Celebrated royal and Messianic crux: כִּסְאֲךָ אֱלֹהִים עוֹלָם וָעֶד. The most direct grammatical construal—attested unanimously across the ancient versions (Swete ὁ θρόνος σου, ὁ θεός, Symmachus, Vulgate, Peshitta) and cited verbatim as Messianic address to the Son in Heb 1:8 (πρὸς δὲ τὸν Υἱόν, “Ὁ θρόνος σου, ὁ Θεὸς, εἰς τὸν αἰῶνα τοῦ αἰῶνος, καὶ ἡ ῥάβδος τῆς εὐθύτητος ῥάβδος τῆς βασιλείας αὐτοῦ.” [SR; Swete reads σου])—takes אֱלֹהִים as vocative: ‘Your throne, O God, is forever and ever’ (an astonishingly elevated courtly address to the Davidic king as God’s living vicegerent and anointed representative, cf. Isa 9:5; Ps 82:6, immediately distinguished from the Creator in v. 8’s אֱלֹהִים אֱלֹהֶיךָ ‘God, your God’). Alternative grammatical proposals include taking אֱלֹהִים as an attributive/possessive predicate (‘Your throne is of God / is a divine throne forever and ever’) or as subject (‘God is your throne’), though both require strained Hebrew syntax for suffixed כִּסְאֲךָ. Colon 2 pairs שֵׁבֶט מִישֹׁר (‘scepter of uprightness/equity,’ H7626 + H4334) with שֵׁבֶט מַלְכוּתֶךָ (‘the scepter of your kingdom,’ H4438)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-45-P2",
+      "is_poetry": true,
+      "analytical": "You have loved righteousness and hated wickedness;\ntherefore God, your God, has anointed you\n[with] oil of gladness beyond your companions.",
+      "literary": "Because you love righteousness and detest wickedness,\nGod—your own God—has anointed you\nwith oil of joy above all your fellows.",
+      "dynamic": "You love righteousness and despise wickedness;\nthat is why God, your God, has anointed you\nwith the oil of joy above all your peers.",
+      "exegetical_note": "MT 45:8 [EV 45:7]; Swete 44:8 (ἠγάπησας δικαιοσύνην καὶ ἐμίσησας ἀνομίαν· διὰ τοῦτο ἔχρισέν σε ὁ θεός, ὁ θεός σου, ἔλαιον ἀγαλλιάσεως παρὰ τοὺς μετόχους σου.). With Masoretic paseq in WLC. Directly continues the citation in Heb 1:9 (Ἠγάπησας δικαιοσύνην καὶ ἐμίσησας ἀνομίαν· διὰ τοῦτο, ἔχρισέν σε ὁ Θεός, ὁ Θεός σου, ἔλαιον ἀγαλλιάσεως παρὰ τοὺς μετόχους σου. [SR]). Ethical kingship (אָהַבְתָּ צֶּדֶק וַתִּשְׂנָא רֶשַׁע) is rewarded by coronation/festal anointing (מְשָׁחֲךָ, מָשַׁח H4886, root of מָשִׁיחַ ‘Messiah / Anointed One’) with שֶׁמֶן שָׂשׂוֹן (‘oil of gladness/exultation,’ H8081 + H8342) above his peers (מֵחֲבֵרֶיךָ, חָבֵר H2270). Notice the Elohistic Psalter double formula אֱלֹהִים אֱלֹהֶיךָ (‘God, your God,’ replacing יְהוָה אֱלֹהֶיךָ; cf. Ps 43:4; 48:15; 50:7)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-45-P2",
+      "is_poetry": true,
+      "analytical": "Myrrh and aloes [and] cassia [are] all your garments;\nfrom palaces of ivory, stringed-instruments have gladdened you.",
+      "literary": "All your robes are fragrant with myrrh, aloes, and cassia;\nout of ivory palaces, stringed music makes you glad.",
+      "dynamic": "All your royal robes carry the rich perfume of myrrh, aloes, and cassia;\nfrom ivory-inlaid palaces, the music of strings fills you with joy.",
+      "exegetical_note": "MT 45:9 [EV 45:8]; Swete 44:9 (σμύρνα καὶ στακτὴ καὶ κασία ἀπὸ τῶν ἱματίων σου, ἀπὸ βάρεων ἐλεφαντίνων, ἐξ ὧν ηὔφρανάν σε.). Luxurious sensory portrait of the royal wedding court: three exotic aromatics—מֹר (‘myrrh,’ H4753), אֲהָלוֹת (‘aloes / aromatic eaglewood,’ H174), and biblical hapax legomenon קְצִיעוֹת (‘cassia,’ fragrant cinnamon-like bark, H7102)—scent the king’s garments, while music rises from הֵיכְלֵי שֵׁן (‘ivory palaces,’ i.e. chambers inlaid with ivory panels, cf. 1 Kgs 22:39; Amos 3:15). Rare plural מִנִּי (BDB מֵן I ‘stringed instruments,’ H4482, cf. Ps 150:4) is interpreted in primary tiers as the subject of Piel שִׂמְּחוּךָ (‘gladden you’); Swete 44:9 parses מִנִּי instead as the poetic preposition ‘from which’ (ἐξ ὧν)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-45-P2",
+      "is_poetry": true,
+      "analytical": "Daughters of kings [are] among your honored-women;\n[the] queen-consort has taken-her-stand at your right-hand in fine-gold of Ophir.",
+      "literary": "Daughters of kings wait among your honored ladies;\nat your right hand stands the queen consort, arrayed in Ophir’s gold.",
+      "dynamic": "Princesses from royal houses serve among your honored court ladies;\nat your right hand stands the queen consort, radiant in fine gold from Ophir.",
+      "exegetical_note": "MT 45:10 [EV 45:9]; Swete 44:10 (θυγατέρες βασιλέων ἐν τῇ τιμῇ σου· παρέστη ἡ βασίλισσα ἐκ δεξιῶν σου, ἐν ἱματισμῷ διαχρύσῳ περιβεβλημένη πεποικιλμένη.). Feminine plural בְּיִקְּרוֹתֶיךָ (יָקָר ‘precious, noble, honored,’ H3368; Swete reads singular abstract ‘in your honor’) depicts royal ladies of the court, while rare Akkadian loanword שֵׁגָל (‘queen consort,’ Hebrew H7694, occurring only here and Neh 2:6; Aramaic cognate H7695 in Dan 5:2, 3, 23) stands stationed (נִצְּבָה, H5324) at the place of supreme honor (לִימִינְךָ ‘at your right hand’) decked in כֶּתֶם אוֹפִיר (‘fine gold of Ophir,’ H3800 + H211; cf. 1 Kgs 9:28; Job 28:16). Swete 44:10 expands colon 2 by duplicating the gilded-embroidery phrasing of v. 14."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-45-P3",
+      "is_poetry": true,
+      "analytical": "Listen, daughter, and look, and incline your ear;\nand forget your people and [the] house of your father!",
+      "literary": "Listen, daughter, look closely, and lend your ear;\nforget your own people and your father’s house!",
+      "dynamic": "Listen closely, royal daughter, pay attention and give ear:\nleave behind your former people and your father’s household!",
+      "exegetical_note": "MT 45:11 [EV 45:10]; Swete 44:11 (ἄκουσον, θύγατερ, καὶ ἴδε καὶ κλῖνον τὸ οὖς σου, καὶ ἐπιλάθου τοῦ λαοῦ σου καὶ τοῦ οἴκου τοῦ πατρός σου·). Turns directly to address the foreign royal bride using genuine 2fs verbs and suffixes across vv. 11–13 (4× 2fs imperatives שִׁמְעִי, רְאִי, הַטִּי, שִׁכְחִי and 3× genuine Sp2fs suffixes אָזְנֵךְ, עַמֵּךְ, אָבִיךְ here; 6× genuine Sp2fs total across vv. 11–13). Echoes Abraham’s covenant call to leave homeland and father’s house (Gen 12:1), inviting wholehearted loyalty to her new royal household."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-45-P3",
+      "is_poetry": true,
+      "analytical": "Then the king will desire your beauty;\nfor he [is] your lord—so bow-down to him!",
+      "literary": "Then the king will delight in your beauty;\nsince he is your lord, bow down in honor before him.",
+      "dynamic": "Then the king will be captivated by your beauty;\nbecause he is your lord, show him reverent honor.",
+      "exegetical_note": "MT 45:12 [EV 45:11]; Swete 44:12 (ὅτι ἐπεθύμησεν ὁ βασιλεὺς τοῦ κάλλους σου, ὅτι αὐτός ἐστιν ὁ κύριός σου.). Continues genuine 2fs address to the bride (2× genuine Sp2fs suffixes יָפְיֵךְ ‘your beauty’ and אֲדֹנַיִךְ ‘your lord,’ plural of majesty from human אָדוֹן H113, lowercase ‘lord’; plus 2fs Hishtaphel imperative וְהִשְׁתַּחֲוִי־לוֹ ‘and bow down to him,’ שָׁחָה H7812). Note that Swete 44:12–13 moves the final verb onto v. 13 as 3mp καὶ προσκυνήσουσιν αὐτῷ (‘and the daughters of Tyre will bow down to him’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-45-P3",
+      "is_poetry": true,
+      "analytical": "And [the] daughter of Tyre [comes] with a gift;\nyour face they will entreat—[the] rich-ones of [the] people.",
+      "literary": "The daughter of Tyre comes bearing a gift;\nthe wealthiest of the people will seek your favor.",
+      "dynamic": "The people of Tyre will bring you lavish gifts;\nthe wealthiest among the people will seek your favor.",
+      "exegetical_note": "MT 45:13 [EV 45:12]; Swete 44:13 (καὶ προσκυνήσουσιν αὐτῷ θυγατέρες Τύρου ἐν δώροις, τὸ πρόσωπόν σου λιτανεύσουσιν οἱ πλούσιοι τοῦ λαοῦ τῆς γῆς.). With Masoretic paseq in WLC; contains the 6th of 6 genuine Sp2fs suffixes in vv. 11–13 (פָּנַיִךְ ‘your face’). Personified בַת־צֹר (‘daughter of Tyre,’ i.e. the famed Phoenician trading city) brings diplomatic tribute (מִנְחָה ‘gift, tribute,’ H4503). Idiomatic פָּנַיִךְ יְחַלּוּ uses BDB חָלָה II (Piel ‘entreat the favor of, appease,’ H2470—distinct from homonym חָלָה I ‘be weak/sick’) with עֲשִׁירֵי עָם (‘the wealthy among the people’; Swete expands with τῆς γῆς ‘of the earth’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-45-P3",
+      "is_poetry": true,
+      "analytical": "All glorious [is the] daughter of a king within;\nof woven-settings of gold [is] her garment.",
+      "literary": "All glorious is the princess within her chamber;\nher gown is interwoven with settings of gold.",
+      "dynamic": "The royal princess waits inside her chamber in radiant splendor,\ndressed in a gown richly woven with threads of gold.",
+      "exegetical_note": "MT 45:14 [EV 45:13]; Swete 44:14 (πᾶσα ἡ δόξα αὐτῆς θυγατρὸς βασιλέως Ἑσεβών· ἐν κροσωτοῖς χρυσοῖς περιβεβλημένη πεποικιλμένη.). Shifts to third-person bridal description: כָּל־כְּבוּדָּה (‘all-glorious,’ H3520) portrays בַת־מֶלֶךְ (‘a king’s daughter / princess’) פְּנִימָה (‘within [the inner chamber],’ H6441; Codex Vaticanus Swete 44:14 anomalously reads Ἑσεβών ‘Heshbon,’ an inner-Greek corruption of ἔσωθεν ‘within’ preserved in other LXX witnesses). Rare plural מִשְׁבְּצוֹת זָהָב (‘woven/chequered settings of gold,’ H4865, used of the high priest’s ephod in Exod 28:11–25) describes her sumptuous wedding garment (לְבוּשָׁהּ, H3830)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-45-P3",
+      "is_poetry": true,
+      "analytical": "In embroidered-robes she is led to the king;\nvirgins after her, her companions, [are] being-brought to you.",
+      "literary": "In embroidered robes she is led to the king,\nwith her virgin companions following behind her, brought to you.",
+      "dynamic": "Wearing colorful embroidered robes, she is escorted to the king,\nwhile her virgin attendants follow behind her and are presented to you.",
+      "exegetical_note": "MT 45:15 [EV 45:14]; Swete 44:15 (ἀπενεχθήσονται τῷ βασιλεῖ παρθένοι ὀπίσω αὐτῆς, αἱ πλησίον αὐτῆς ἀπενεχθήσονταί σοι·). Vivid wedding procession: plural לִרְקָמוֹת (‘in multicolored embroidered fabrics,’ H7553) precedes Hophal תּוּבַל (יָבַל ‘be conducted/led in procession,’ H2986) and Hophal participle מוּבָאוֹת (בּוֹא ‘be brought’). CRITICAL MORPHOLOGY NOTE: final לָךְ (‘to you’) is a pausal 2ms suffix (-āk) addressing the KING—pivoting directly back to the royal bridegroom addressed throughout vv. 17–18 (automated OSHB parsers mis-tag לָךְ as Sp2fs, confusing it with the genuine 2fs suffixes addressing the bride in vv. 11–13!)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-45-P3",
+      "is_poetry": true,
+      "analytical": "They are led with gladnesses and exultation;\nthey enter into [the] palace of [the] king.",
+      "literary": "Amid jubilant gladness they are conducted in,\nentering the palace of the king.",
+      "dynamic": "Escorted amid joyful celebration and gladness,\nthey enter the royal palace of the king.",
+      "exegetical_note": "MT 45:16 [EV 45:15]; Swete 44:16 (ἀπενεχθήσονται ἐν εὐφροσύνῃ καὶ ἀγαλλιάσει, ἀχθήσονται εἰς ναὸν βασιλέως.). With minor WLC n=c L-vs-BHS accent notation. Feminine plural Hophal תּוּבַלְנָה (‘they are led along,’ repeating יָבַל from v. 15) and Qal תְּבֹאֶינָה (‘they enter’) escort the bride and her attendants בִּשְׂמָחֹת וָגִיל (‘with joys and exultation,’ BDB גִּיל I ‘rejoicing,’ H1524, not ‘circle/age’) into הֵיכַל מֶלֶךְ (‘the palace of the king,’ H1964; Swete ναὸν βασιλέως ‘temple of the king’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-45-P4",
+      "is_poetry": true,
+      "analytical": "In-place-of your fathers will be your sons;\nyou will appoint them as princes in all the earth.",
+      "literary": "Your sons will succeed your ancestors;\nyou will set them as princes across the whole earth.",
+      "dynamic": "Your sons will take the place of your royal ancestors,\nand you will appoint them as princes across the whole earth.",
+      "exegetical_note": "MT 45:17 [EV 45:16]; Swete 44:17 (ἀντὶ τῶν πατέρων σου ἐγεννήθησάν σοι υἱοί· καταστήσεις αὐτοὺς ἄρχοντας ἐπὶ πᾶσαν τὴν γῆν.). Unambiguous 2ms forms (אֲבֹתֶיךָ ‘your fathers,’ בָנֶיךָ ‘your sons,’ תְּשִׁיתֵמוֹ ‘you will appoint them’ with poetic 3mp suffix -ēmô) confirm the address to the king begun at לָךְ in v. 15, pronouncing a dynastic blessing of global governance (לְשָׂרִים בְּכָל־הָאָרֶץ, שַׂר H8269)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-45-P4",
+      "is_poetry": true,
+      "analytical": "I will cause your name to-be-remembered in every generation and generation;\ntherefore peoples will give-thanks-to you forever and ever.",
+      "literary": "I will preserve your name’s memory from generation to generation;\nfor this the peoples will thank you forever and ever.",
+      "dynamic": "I will keep your name remembered through every coming generation;\ntherefore the nations will praise you forever and ever.",
+      "exegetical_note": "MT 45:18 [EV 45:17]; Swete 44:18 (μνησθήσονται τοῦ ὀνόματός σου ἐν πάσῃ γενεᾷ καὶ γενεᾷ· διὰ τοῦτο λαοὶ ἐξομολογήσονταὶ σοι εἰς τὸν αἰῶνα καὶ εἰς τὸν αἰῶνα τοῦ αἰῶνος·). Closes the epithalamium by returning to the poet’s first-person voice from v. 2: Hiphil cohortative אַזְכִּירָה (‘I will cause to be remembered,’ זָכַר H2142; Swete reads 3mp μνησθήσονται ‘they will remember’) pledges that this song will perpetuate the king’s fame across כָּל־דֹּר וָדֹר (‘every generation’), prompting universal acclaim (uncontracted poetic Hiphil יְהוֹדֻךָ, יָדָה H3034) לְעֹלָם וָעֶד (‘forever and ever,’ echoing v. 7’s eternal throne)."
+    }
+  ]
+}

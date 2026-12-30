@@ -1,0 +1,311 @@
+{
+  "book_code": "JER",
+  "book_name": "Jeremiah",
+  "chapter": 22,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JER-22-P1",
+      "title": "Warning to the Throne of David",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "JER-22-P2",
+      "title": "Lament for Shallum, the Exiled King",
+      "start_verse": 10,
+      "end_verse": 12
+    },
+    {
+      "id": "JER-22-P3",
+      "title": "Woe to Jehoiakim and His Cedar Palace",
+      "start_verse": 13,
+      "end_verse": 19
+    },
+    {
+      "id": "JER-22-P4",
+      "title": "Jerusalem’s Grief from the Mountain Heights",
+      "start_verse": 20,
+      "end_verse": 23
+    },
+    {
+      "id": "JER-22-P5",
+      "title": "The Rejected Signet Ring: Judgment on Coniah",
+      "start_verse": 24,
+      "end_verse": 30
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JER-22-P1",
+      "is_poetry": false,
+      "analytical": "Thus says YHWH: “Go-down [to the] house of [the] king of Judah, and speak there this word,",
+      "literary": "Thus says Yahweh: “Go down to the house of the king of Judah, and speak this word there,",
+      "dynamic": "This is what Yahweh says: “Go down to the palace of the king of Judah and deliver this message there.",
+      "exegetical_note": "Preceded by the Masoretic setumah closing ch. 21, dispatches Jeremiah from the higher Temple Mount down (רֵד, Qal imperative יָרַד H3381; Swete LXX expands to Πορεύου καὶ κατάβηθι ‘go and descend’) to בֵּית־מֶלֶךְ יְהוּדָה (‘the palace/house of the king of Judah’) standing immediately south on the lower slope of Mount Zion. Introduces the programmatic royal charge of vv. 1–9 governing the dynasty’s fate before moving through individual Davidic kings in chronological order (Shallum/Jehoahaz, Jehoiakim, Coniah/Jehoiachin)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JER-22-P1",
+      "is_poetry": false,
+      "analytical": "and say, ‘Hear [the] word of YHWH, O king of Judah who-sits upon [the] throne of David—you and your servants and your people who-enter through these gates:",
+      "literary": "and say, ‘Hear the word of Yahweh, O king of Judah who sits on the throne of David—you, your servants, and your people who enter through these gates.",
+      "dynamic": "Tell them, ‘Listen to the word of Yahweh, you king of Judah sitting on David’s throne—you, your court officials, and your people who pass through these palace gates!",
+      "exegetical_note": "Closes before a Masoretic setumah and closely mirrors the Sabbath-gate address of 17:20. Addresses the reigning monarch as הַיֹּשֵׁב עַל־כִּסֵּא דָוִד (‘the one sitting on the throne of David’, H3427 + H3678 + H1732), encompassing king, court officials (וַעֲבָדֶיךָ, H5650; Swete LXX reads καὶ ὁ οἶκός σου ‘and your household’), and citizens passing through the palace gates (בַּשְּׁעָרִים הָאֵלֶּה, H8179)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JER-22-P1",
+      "is_poetry": false,
+      "analytical": "Thus says YHWH: Do justice and righteousness, and rescue [the] robbed from [the] hand of [the] oppressor; and sojourner, orphan, and widow do not mistreat, do not treat-violently; and innocent blood do not shed in this place.",
+      "literary": "Thus says Yahweh: Uphold justice and righteousness, and rescue the robbed from the oppressor’s hand. Do not oppress or brutalize the sojourner, the orphan, or the widow, and spill no innocent blood in this place.",
+      "dynamic": "This is what Yahweh says: Uphold justice and righteousness! Rescue the exploited from the grip of their oppressors. Do not mistreat or brutalize the foreigner living among you, the orphan, or the widow, and never shed innocent blood in this place.",
+      "exegetical_note": "Preceded by a Masoretic setumah and punctuated by a WLC paseq, defines the core royal duty in classic covenant terms (compare 7:6; 21:12): עֲשׂוּ מִשְׁפָּט וּצְדָקָה (‘do justice and righteousness’, H4941 + H6666), protect the vulnerable triad גֵּר יָתוֹם וְאַלְמָנָה (‘sojourner, orphan, and widow’, H1616 + H3490 + H490; cf. Exod 22:20–21 [EV 22:21–22]; Deut 24:17), and refrain from shedding דָּם נָקִי (‘innocent blood’, H1818 + H5355). Features the WLC hapax legomenon עָשׁוֹק (‘oppressor / extortioner’, H6216, intensive qāṭôl noun occurring 1× in OT, paired with 21:12’s Qal participle עוֹשֵׁק) and rare Qal jussive תַּחְמֹסוּ (‘treat violently’, חָמַס H2554, 8× OT; Swete LXX weakens to μὴ ἀσεβεῖτε ‘do not act impiously’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JER-22-P1",
+      "is_poetry": false,
+      "analytical": "For if doing you do this word, then kings sitting for David upon his throne will enter through [the] gates of this house, riding in chariots and on horses—he and his servants and his people.",
+      "literary": "For if you truly carry out this word, then kings who sit on David’s throne will enter through the gates of this house, drawn in chariots and mounted on horses—they, their servants, and their people.",
+      "dynamic": "If you faithfully obey this command, then kings seated on David’s throne will continue to enter through the gates of this palace, riding in chariots and on horses—each king together with his officials and his people.",
+      "exegetical_note": "Sets forth the conditional blessing with emphatic Qal infinitive absolute + yiqtol אִם־עָשׂוֹ תַּעֲשׂוּ (‘if doing you do’, עָשָׂה I H6213a; Swete LXX ἐὰν ποιοῦντες ποιήσητε), echoing 17:25 closely. Contains a Masoretic Ketiv/Qere pair: Ketiv ועבדו (wĕʿabdô, singular ‘and his servant’) vs. Qere וַעֲבָדָיו (waʿăbādāyw, plural ‘and his servants’, followed here, matching 22:2 and Swete LXX οἱ παῖδες αὐτῶν). Note distributive singular pronouns הוּא … וַעֲבָדָיו וְעַמּוֹ (‘he … his servants … his people’) following plural מְלָכִים (‘kings’), and סוּס II (‘horse’, H5483b, distinct from homograph סוּס I ‘swallow/swift’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JER-22-P1",
+      "is_poetry": false,
+      "analytical": "But if you do not hear these words, by myself I have sworn—declaration of YHWH—that this house will become for a ruin.’ ”",
+      "literary": "But if you do not heed these words, I swear by myself—declares Yahweh—that this house will become a ruin.’ ”",
+      "dynamic": "Yet if you refuse to obey these words, I solemnly swear by my own name, declares Yahweh, that this palace will be reduced to a pile of ruins.’ ”",
+      "exegetical_note": "Closes the prose gate charge before a Masoretic setumah with the awesome divine self-oath בִּי נִשְׁבַּעְתִּי (‘by myself I have sworn’, Niphal שָׁבַע H7650; compare Gen 22:16; Jer 49:13), sealing the royal palace’s destiny to become לְחָרְבָּה (‘a ruin / desolation’, H2723; Swete LXX εἰς ἐρήμωσιν). Notice Swete LXX harmonizes תִשְׁמְעוּ (‘hear/obey’) to μὴ ποιήσητε (‘do not do’) to echo v. 4."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JER-22-P1",
+      "is_poetry": true,
+      "analytical": "For thus says YHWH concerning [the] house of [the] king of Judah:\n“Gilead [are] you to me,\n[the] summit of the Lebanon!\nSurely I will make you a wilderness,\ncities [that] are not inhabited!",
+      "literary": "For thus says Yahweh concerning the house of the king of Judah:\n“You are Gilead to me,\nthe lofty crest of Lebanon;\nyet I swear I will reduce you to a wilderness,\nto cities without inhabitant.",
+      "dynamic": "For this is what Yahweh says concerning the royal palace of Judah:\n“Though you are as prized to me as Gilead,\nas lofty as the summit of Lebanon,\nI will surely turn you into a barren wilderness,\ninto completely deserted towns!",
+      "exegetical_note": "Preceded by a Masoretic setumah and punctuated by a WLC paseq, shifts into vivid poetry (vv. 6–7) comparing the cedar-built royal complex to Gilead’s wooded heights and רֹאשׁ הַלְּבָנוֹן (‘the summit of Lebanon’, רֹאשׁ I H7218a + H3844; Swete LXX ἀρχὴ τοῦ Λιβάνου). Emphatic oath particle אִם־לֹא (‘if not’ = ‘surely!’) introduces Qal אֲשִׁיתְךָ מִדְבָּר (‘I will make you a wilderness’, שִׁית H7896 + מִדְבָּר II H4057b ‘wilderness’, distinct from מִדְבָּר I ‘mouth’). Contains a Masoretic Ketiv/Qere pair: Ketiv נושבה (nôšābâ, Niphal qatal 3fs agreeing with feminine collective עָרִים) vs. Qere נוֹשָׁבוּ (nôšābû, Niphal qatal 3cp ‘are inhabited’, followed here; Swete LXX μὴ κατοικηθησομένας)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JER-22-P1",
+      "is_poetry": true,
+      "analytical": "And I will consecrate against you destroyers,\neach-man and his weapons;\nand they will cut-down [the] choicest of your cedars\nand cast [them] onto the fire.",
+      "literary": "I will consecrate destroyers against you,\neach with his weapons;\nthey will fell the choicest of your cedars\nand hurl them into the fire.",
+      "dynamic": "I will commission destroyers against you,\neach armed with his own axes and weapons;\nthey will chop down your finest cedar beams\nand throw them straight into the fire.",
+      "exegetical_note": "Deploys stark holy-war vocabulary—Piel וְקִדַּשְׁתִּי (‘I will consecrate / dedicate for sacred battle’, קָדַשׁ H6942; cf. 6:4; 51:27–28; Swete LXX flattens to ἐπάξω ‘I will bring’ and turns plural destroyers/weapons into singular ἄνδρα ὀλεθρεύοντα καὶ τὸν πέλεκυν αὐτοῦ ‘a destroying man and his axe’). The destroyers will fell מִבְחַר אֲרָזֶיךָ (‘the choicest of your cedars’, H4005 [13× OT] + H730)—continuing the double imagery of Lebanon’s forest and Solomon’s cedar-lined palace (‘House of the Forest of Lebanon’, 21:14)—and cast them onto the fire."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JER-22-P1",
+      "is_poetry": false,
+      "analytical": "And many nations will pass by this city, and they will say, each-man to his neighbor, ‘For what [reason] has YHWH done thus to this great city?’",
+      "literary": "And many nations will pass by this city, and each person will say to his neighbor, ‘Why has Yahweh done such a thing to this great city?’",
+      "dynamic": "People from many nations will pass by this city and ask one another, ‘Why has Yahweh done something so terrible to this great city?’",
+      "exegetical_note": "Shifts back to classic Deuteronomistic prose (vv. 8–9), directly echoing the covenant-curse astonishment formula of Deut 29:23 [EV 29:24] and 1 Kgs 9:8–9 (cf. 2 Chr 7:21). Note how pagan passersby themselves recognize Jerusalem as הָעִיר הַגְּדוֹלָה הַזֹּאת (‘this great city’) and attribute its fall explicitly to Yahweh (Swete LXX omits רַבִּים ‘many’ and renders עַל ‘by’ as διά ‘through’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JER-22-P1",
+      "is_poetry": false,
+      "analytical": "And they will say, ‘Because they forsook [the] covenant of YHWH their God, and bowed-down to other gods and served them.’ ”",
+      "literary": "And they will reply, ‘Because they forsook the covenant of Yahweh their God, bowed in homage to other gods, and served them.’ ”",
+      "dynamic": "And the answer will be, ‘Because they abandoned the covenant of Yahweh their God, bowed down to other gods, and served them.’ ”",
+      "exegetical_note": "Closes the opening royal warning before a Masoretic setumah with the exact covenantal verdict of Deut 29:24–25 [EV 29:25–26] and 1 Kgs 9:9: they forsook (עָזְבוּ, עָזַב I H5800a ‘leave, forsake’, distinct from homograph עָזַב II ‘restore’) בְּרִית יְהוָה אֱלֹהֵיהֶם (‘the covenant of Yahweh their God’, H1285) to prostrate themselves before (וַיִּשְׁתַּחֲווּ, Hishtaphel/Hithpael שָׁחָה H7812) and serve other gods."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JER-22-P2",
+      "is_poetry": true,
+      "analytical": "Do not weep for [the] dead,\nand do not shake-[the-head in grief] for him;\nweeping, weep for the one-going-away,\nfor he will not return again\nand see [the] land of his birth!",
+      "literary": "Shed no tears for the dead,\nnor nod in sorrow over him;\nweep aloud and bitterly for the one who departs,\nfor he will not return again\nor look upon the soil of his birth.",
+      "dynamic": "Do not weep for the dead king\nor mourn his passing;\ninstead, weep bitterly for the one led away into exile,\nfor he will never return\nto see his homeland again!",
+      "exegetical_note": "Bounded by Masoretic setumah before and after, this haunting poetic lament contrasts two tragic royal fates of 609 BCE: ‘the dead’ (לְמֵת, H4191) is the righteous reformer King Josiah, slain at Megiddo (2 Kgs 23:29–30), whom Jeremiah himself mourned (2 Chr 35:25), whereas ‘the one going away’ (לַהֹלֵךְ, H1980) is his son Jehoahaz/Shallum (v. 11), deported in chains to Egypt by Pharaoh Neco II. Notice intensive Qal imperative + infinitive absolute בְּכוּ בָכוֹ (‘weep bitterly / weeping, weep’, בָּכָה H1058; Swete LXX κλαύσατε κλαυθμῷ) paired with וְאַל־תָּנֻדוּ (‘do not shake the head in condolence/grief’, נוּד H5110)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JER-22-P2",
+      "is_poetry": true,
+      "analytical": "For thus says YHWH concerning Shallum son of Josiah, king of Judah,\nwho-reigned in-place-of Josiah his father,\nwho went-out from this place:\n“He will not return there again,",
+      "literary": "For thus says Yahweh concerning Shallum son of Josiah, king of Judah,\nwho reigned in place of his father Josiah\nand went away from this place:\n“He will never return here again,",
+      "dynamic": "For this is what Yahweh says about Shallum son of Josiah, king of Judah,\nwho succeeded his father Josiah on the throne\nbut was marched away from this place:\n“He will never return here again;",
+      "exegetical_note": "Preceded by a Masoretic setumah, identifies the exiled prince of v. 10 by his personal birth name שַׁלֻּם (‘Shallum’, H7967; 1 Chr 3:15; Swete LXX Σελλήμ), known by his throne name Jehoahaz in 2 Kgs 23:31–34, who reigned only three months before Pharaoh Neco II deposed him at Riblah and deported him to Egypt. Note Qal participle הַמֹּלֵךְ from מָלַךְ I (‘be/become king’, H4427a, distinct from homograph מָלַךְ II ‘counsel’; Swete LXX omits מֶלֶךְ יְהוּדָה)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JER-22-P2",
+      "is_poetry": true,
+      "analytical": "for in [the] place where they exiled him, there he will die,\nand this land he will not see again.”",
+      "literary": "but in the place where they have exiled him, there he will die;\nthis land he will never look on again.”",
+      "dynamic": "instead, he will die in the very place where they carried him into exile,\nand he will never set eyes on this land again.”",
+      "exegetical_note": "Closes the Shallum oracle before a Masoretic setumah, directly fulfilling 2 Kgs 23:34 (‘and there he died’ in Egypt). Note MT’s impersonal 3cp Hiphil הִגְלוּ (‘they exiled him’, גָּלָה H1540), which Swete LXX turns into first-person singular divine agency οὗ μετῴκισα αὐτόν (‘where I deported him’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JER-22-P3",
+      "is_poetry": true,
+      "analytical": "Woe [to him] who-builds his house without righteousness\nand his upper-chambers without justice,\nwho-makes his neighbor work for-nothing\nand his wages does not give to him,",
+      "literary": "Woe to the one who raises his house without righteousness\nand his upper rooms without justice,\nwho drives his fellow to work unpaid\nand withholds from him his wages;",
+      "dynamic": "Woe to the ruler who builds his palace apart from righteousness\nand adds its upper stories without justice,\nwho forces his fellow citizens to toil for free\nand refuses to hand over their wages—",
+      "exegetical_note": "Preceded by a Masoretic setumah, launches Jeremiah’s scorching poetic indictment (vv. 13–19) against King Jehoiakim (named in v. 18; reigned 609–598 BCE), who squeezed a heavily taxed populace with forced corvée labor to erect a lavish new palace (likely at Ramat Rahel or Jerusalem) even while paying heavy tribute to Egypt (2 Kgs 23:35). Opening הוֹי (‘Woe’, H1945; omitted in Swete LXX) invokes Torah’s strict prohibition against withholding a worker’s wages (Lev 19:13; Deut 24:14–15): בְּרֵעֵהוּ יַעֲבֹד חִנָּם (idiomatic Qal עָבַד + בְּ ‘use as a slave / exact forced labor from one’s neighbor for nothing’, H5647 + H2600; וּפֹעֲלוֹ ‘his wages/recompense’, H6467)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JER-22-P3",
+      "is_poetry": true,
+      "analytical": "who-says, “I will build for myself a house of dimensions\nand spacious upper-chambers,”\nand cuts-out for himself wide-windows,\nand [it is] paneled with cedar and painted with vermilion!",
+      "literary": "who says, “I will build myself a vast house\nwith broad upper chambers,”\ncarving out wide windows for it,\npaneling it in cedar and tinting it vermilion!",
+      "dynamic": "who boasts, “I will build myself a sprawling palace\nwith airy, wide-open upper chambers!”\nSo he cuts grand windows into its walls,\npanels it in imported cedar, and paints it bright vermilion!",
+      "exegetical_note": "Brilliantly captures Jehoiakim’s ostentatious architecture with rare technical vocabulary: בֵּית מִדּוֹת (‘house of [great] dimensions’, מִדָּה I H4060a ‘measure’, distinct from מִדָּה II ‘tribute’); Pual participle מְרֻוָּחִים (‘spacious/airy’, רָוַח H7304, only 3× OT, sole occurrence in Jeremiah); חַלּוֹנָי (plural/dual with archaic ending -āy, ‘wide/double windows’, H2474; Swete LXX διεσταλμένα θυρίσιν); Qal passive participle סָפוּן (‘paneled/ceiled’, סָפַן H5603, 6× OT, sole occurrence in Jeremiah); and infinitive absolute וּמָשׁוֹחַ (‘painting/smearing’, מָשַׁח H4886) בַּשָּׁשַׁר (‘with vermilion / bright red ochre’, שָׁשַׁר H8350, only 2× OT: here and Ezek 23:14; Swete LXX ἐν μίλτῳ)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JER-22-P3",
+      "is_poetry": true,
+      "analytical": "Do you reign because you [are] competing in cedar?\nYour father—did he not eat and drink\nand do justice and righteousness?\nThen [it was] well for him!",
+      "literary": "Are you truly a king because you rival others in cedar?\nDid your father not eat and drink\nwhile upholding justice and righteousness?\nThen things went well for him.",
+      "dynamic": "Does competing to have the finest cedar palace make you a real king?\nDid not your own father enjoy life—eating and drinking—\nwhile upholding justice and righteousness?\nAnd because of that, things went well for him!",
+      "exegetical_note": "Exposes Jehoiakim’s hollow vanity through a rare Tiphel participle מְתַחֲרֶה (‘competing / vying fiercely’, from חָרָה / תַּחָרָה H8474, occurring only 2× in OT, both in Jeremiah: 12:5 and here). Contrasts Jehoiakim’s compulsive extravagance directly with his father Josiah (אָבִיךָ), who enjoyed ordinary royal prosperity (אָכַל וְשָׁתָה, ‘ate and drank’) without opulence because his rule centered on מִשְׁפָּט וּצְדָקָה (‘justice and righteousness’). Remarkably, Swete LXX misread consonantally similar בָּאָרֶז (‘in cedar’) as בְּאָחָז (‘in Ahaz’, reading ἐν Ἀχὰζ τῷ πατρί σου)!"
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JER-22-P3",
+      "is_poetry": true,
+      "analytical": "He judged [the] cause of [the] poor and needy;\nthen [it was] well!\nIs that not the knowing of me?—\ndeclaration of YHWH.",
+      "literary": "He upheld the cause of the poor and the needy;\nthen all was well.\nIs that not the true knowing of me?—\ndeclares Yahweh.",
+      "dynamic": "He championed the rights of the poor and the needy,\nand everything went well.\nIs that not the real meaning of knowing me?—\ndeclares Yahweh.",
+      "exegetical_note": "Contains one of the supreme ethical-theological definitions in the Hebrew Bible: cognate verb + noun דָּן דִּין־עָנִי וְאֶבְיוֹן (‘he judged the legal cause of the poor and needy’, דִּין H1777 + H1779 + H6041 + H34) is equated outright with הֲלוֹא־הִיא הַדַּעַת אֹתִי (‘Is not that the knowing of me?’, articular verbal noun דַּעַת H1847 governing direct object אֹתִי; compare Hos 4:1; 6:6; Jer 9:23 [EV 9:24]). True covenant knowledge of Yahweh is inseparable from social justice. Notice Swete LXX turns the verse negative (οὐκ ἔγνωσαν, οὐκ ἔκριναν … τὸ μὴ γνῶναί σε ἐμέ), shifting from Josiah’s praise directly to Jehoiakim’s indictment."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JER-22-P3",
+      "is_poetry": true,
+      "analytical": "For your eyes and your heart [are] not [set] except upon your unjust-gain,\nand upon [the] blood of the innocent to shed [it],\nand upon the oppression and upon the crushing to do [it]!",
+      "literary": "Yet your eyes and your heart look only to unjust profit,\nto spilling innocent blood,\nand to carrying out oppression and crushing violence.",
+      "dynamic": "Yet your eyes and your heart are fixed on nothing except greedy gain,\non shedding innocent blood,\nand on inflicting oppression and ruthless violence!",
+      "exegetical_note": "Closes the indictment of Jehoiakim before a Masoretic setumah with a stark contrast to Josiah (vv. 15–16). Note בִּצְעֶךָ (‘your dishonest/unjust gain’, H1215), דַּם־הַנָּקִי לִשְׁפּוֹךְ (‘shedding innocent blood’, recalling Jehoiakim’s execution of the prophet Uriah in 26:20–23 and 2 Kgs 24:4), and the WLC hapax legomenon הַמְּרוּצָה (‘crushing / brutal oppression’, מְרֻצָה II H4835, 1× OT, derived from רָצַץ ‘crush’—distinct from homograph מְרוּצָה I H4794 ‘running, course’ in 23:10; Swete LXX renders εἰς φόνον ‘for murder’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JER-22-P3",
+      "is_poetry": true,
+      "analytical": "Therefore thus says YHWH concerning Jehoiakim son of Josiah, king of Judah:\n“They will not lament for him,\n‘Woe [Alas], my brother!’ and ‘Woe [Alas], sister!’\nThey will not lament for him,\n‘Woe [Alas], lord!’ and ‘Woe [Alas], his majesty!’",
+      "literary": "Therefore thus says Yahweh concerning Jehoiakim son of Josiah, king of Judah:\n“They will not lament for him,\n‘Alas, my brother!’ or ‘Alas, sister!’\nThey will not lament for him,\n‘Alas, lord!’ or ‘Alas, his majesty!’",
+      "dynamic": "Therefore, this is what Yahweh says about Jehoiakim son of Josiah, king of Judah:\n“No one will mourn for him, crying,\n‘Alas, my brother!’ or ‘Alas, my sister!’\nNo one will grieve for him, wailing,\n‘Alas, my master!’ or ‘Alas, his royal splendor!’",
+      "exegetical_note": "Preceded by a Masoretic setumah, finally names יְהוֹיָקִים בֶּן־יֹאשִׁיָּהוּ (‘Jehoiakim son of Josiah’, H3079) and denies him traditional royal funeral dirges (סָפַד H5594; compare 1 Kgs 13:30; Jer 34:5): neither family cries (הוֹי אָחִי וְהוֹי אָחוֹת, ‘Alas, my brother! Alas, sister!’) nor courtly acclamations (הוֹי אָדוֹן וְהוֹי הֹדֹה, ‘Alas, lord! Alas, his majesty!’, הוֹד H1935 with archaic 3ms suffix -ōh, where WLC notes n=‘q’ that Codex Leningradensis L diverges from BHS regarding a Ketiv/Qere marking). Swete LXX shortens both pairs to single cries (Ὢ ἀδελφέ and Οἴμοι κύριε)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JER-22-P3",
+      "is_poetry": true,
+      "analytical": "[With the] burial of a donkey he will be-buried—\ndragged and cast-out\nfrom beyond [the] gates of Jerusalem.”",
+      "literary": "A donkey’s burial will be his—\nhauled away and flung out\npast the gates of Jerusalem.”",
+      "dynamic": "He will receive the burial of a donkey—\ndragged off and dumped\noutside the gates of Jerusalem!”",
+      "exegetical_note": "Closes the Jehoiakim oracle before a Masoretic setumah with devastating contempt: קְבוּרַת חֲמוֹר יִקָּבֵר (‘with a donkey’s burial he will be buried’, H6900 [14× OT] + H2543 + H6912)—meaning no tomb at all, merely a carcass hauled outside the walls via twin infinitives absolute סָחוֹב וְהַשְׁלֵךְ (‘dragging and casting out’, סָחַב H5498 [5× OT, 4× in Jeremiah] + Hiphil שָׁלַךְ H7993; cf. 36:30). While 2 Kgs 24:6 uses the standard royal death notice (‘slept with his fathers’), 2 Chr 36:6 and Josephus preserve traditions of his humiliating end during Nebuchadnezzar’s 598 BCE advance."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JER-22-P4",
+      "is_poetry": true,
+      "analytical": "Go-up [to] the Lebanon and cry-out,\nand in the Bashan lift-up your voice,\nand cry-out from Abarim,\nfor all your lovers have been shattered!",
+      "literary": "Ascend Lebanon and wail,\nlift your voice across Bashan,\nand cry aloud from Abarim,\nfor every lover of yours lies shattered.",
+      "dynamic": "Climb up to Lebanon and wail,\nraise your voice in Bashan,\nand cry out from the heights of Abarim,\nfor every one of your allies and lovers has been crushed!",
+      "exegetical_note": "Preceded by a Masoretic setumah, shifts to feminine singular imperatives (2fs) addressing Lady Jerusalem (or the royal house personified) across Israel’s northern and eastern mountain rim: הַלְּבָנוֹן (‘Lebanon’), הַבָּשָׁן (‘Bashan’, Transjordan plateau), and עֲבָרִים (‘Abarim’, H5682, 5× OT, the Moabite mountain ridge east of the Dead Sea where Moses viewed the Promised Land, Num 27:12; Deut 32:49; Swete LXX translates etymologically as εἰς τὸ πέραν τῆς θαλάσσης ‘to the region beyond the sea’). Her מְאַהֲבָיִךְ (‘lovers’, Piel participle אָהַב H157; cf. 4:30; 30:14) are Judah’s political allies—above all Egypt—broken by Babylon."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JER-22-P4",
+      "is_poetry": true,
+      "analytical": "I spoke to you in your times-of-ease;\nyou said, “I will not hear!”\nThis [has been] your way from your youth,\nfor you have not listened to my voice.",
+      "literary": "I spoke to you when you lived at ease,\nyet you replied, “I will not listen.”\nSuch has been your course since youth—\nyou have never obeyed my voice.",
+      "dynamic": "I warned you when you felt secure and prosperous,\nyet you replied, “I refuse to listen!”\nThis has been your habit ever since your youth—\nyou have never obeyed my voice!",
+      "exegetical_note": "Exposes Jerusalem’s deep-rooted habit of complacency during בְּשַׁלְוֺתַיִךְ (‘your times of ease / prosperity’, plural of שַׁלְוָה H7962, 8× OT, sole occurrence in Jeremiah; Swete LXX unexpectedly reads ἐν τῇ παραπτώσει σου ‘in your transgression/fall’). Echoes Jeremiah’s indictment of covenant stubbornness מִנְּעוּרַיִךְ (‘from your youth’, H5271; cf. 2:2; 3:25; 32:30)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JER-22-P4",
+      "is_poetry": true,
+      "analytical": "All your shepherds [the] wind will shepherd,\nand your lovers into the captivity will go;\nfor then you will be-ashamed and be-humiliated\nbecause of all your wickedness!",
+      "literary": "The wind itself will shepherd all your shepherds,\nand your lovers will march into captivity;\nthen you will stand shamed and disgraced\nbecause of all your wickedness.",
+      "dynamic": "The wind itself will blow away all your shepherds,\nand your foreign allies will march into captivity!\nThen you will be covered in shame and disgrace\nbecause of all your wickedness.",
+      "exegetical_note": "Opens with a stinging Hebrew pun pairing Qal participle and yiqtol of the same root רָעָה I (‘pasture, tend, shepherd’, H7462b, distinct from homograph רָעָה II ‘associate with’): כָּל־רֹעַיִךְ תִּרְעֶה־רוּחַ (‘all your shepherds [rulers] the wind will shepherd/drive away’, mirrored in Swete LXX πάντας τοὺς ποιμένας σου ποιμανεῖ ἄνεμος)—preparing directly for the shepherd indictment of 23:1–4! Note that Swete LXX renders מִכֹּל רָעָתֵךְ (‘because of all your wickedness’) as ἀπὸ πάντων τῶν φιλούντων σε (‘because of all those who love you’, reading from רֵעַ ‘friends’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JER-22-P4",
+      "is_poetry": true,
+      "analytical": "O inhabitant in the Lebanon,\nnested among the cedars,\nhow pitied [groaning] you will be when pangs come upon you,\nwrithing like [one] giving-birth!",
+      "literary": "O dweller high in Lebanon,\nnested among the cedars,\nhow loudly you will groan when pangs overtake you,\nwrithing like one in labor!",
+      "dynamic": "You who sit high in your Lebanon palace,\nnesting comfortably among cedar beams,\nhow you will groan when labor pains seize you—\nwrithing in agony like a woman giving birth!",
+      "exegetical_note": "Features a double Masoretic Ketiv/Qere pair preserving archaic feminine singular participles with ḥîreq compaginis: (1) Ketiv ישבתי (yōšabtî) vs. Qere יֹשַׁבְתְּ (yōšabt, Qal active participle fs ‘O dweller/enthroned one’, יָשַׁב H3427); (2) Ketiv מקננתי (mĕqunnantî) vs. Qere מְקֻנַּנְתְּ (mĕqunnant, Pual passive participle fs ‘nested’, קָנַן H7077, 5× OT, 2× in Jeremiah [22:23; 48:28])—both Qere forms followed here. Also presents a famous verbal crux in מַה־נֵּחַנְתְּ: MT vocalizes as Niphal qatal 2fs of חָנַן I (‘be pitied / shown compassion’, H2603a, distinct from חָנַן II ‘be loathsome’), yielding ironic ‘how pitied you will be!’, whereas Swete LXX (καταστενάξεις ‘you will groan aloud’) and Syriac/Vulgate point the same consonants as Niphal of אָנַח (‘groan’, nēʾănaḥt, adopted in OLV/ODV while preserving MT’s literal sense in OAV). Note rare חִיל (‘writhing/anguish’, H2427, 7× OT) paired with חֲבָלִים (‘birth pangs’, H2256)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JER-22-P5",
+      "is_poetry": false,
+      "analytical": "“As I live—declaration of YHWH—even if Coniah son of Jehoiakim, king of Judah, were [the] signet-ring upon my right hand, surely from there I would tear you off!",
+      "literary": "“As I live—declares Yahweh—even though Coniah son of Jehoiakim, king of Judah, were the signet ring on my right hand, still I would wrench you off from there!",
+      "dynamic": "“As surely as I live, declares Yahweh, even if Coniah son of Jehoiakim, king of Judah, were the royal signet ring on my right hand, I would still rip you right off it!",
+      "exegetical_note": "Returns to solemn prose (vv. 24–27) opening with Yahweh’s divine life-oath חַי־אָנִי (‘As I live!’, H2416a) directed at כָּנְיָהוּ (‘Coniah’, H3659, occurring 3× in OT—all 3 in Jeremiah: 22:24, 28; 37:1), a deliberately shortened form of Jeconiah/Jehoiachin (יְכָנְיָהוּ 24:1; יְהוֹיָכִין 2 Kgs 24:6) that drops the initial theophoric prefix in prophetic irony (Swete LXX standardizes to Ἰεχονίας). Notice the dramatic mid-sentence shift from third-person ‘Coniah’ to direct second-person אֶתְּקֶנְךָּ (‘I would tear you off’, Qal נָתַק H5423)! Casting away the royal חוֹתָם (‘signet ring’, H2368, 14× OT, symbol of delegated royal authority) is deliberately reversed two generations later when Yahweh makes Coniah’s grandson Zerubbabel his signet ring again in Hag 2:23."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JER-22-P5",
+      "is_poetry": false,
+      "analytical": "And I will give you into [the] hand of those-seeking your life, and into [the] hand of those whom you [are] dreading from before their face, and into [the] hand of Nebuchadrezzar king of Babylon, and into [the] hand of the Chaldeans.",
+      "literary": "I will hand you over to those who seek your life, to those whom you dread—into the hand of Nebuchadnezzar king of Babylon and into the hand of the Chaldeans.",
+      "dynamic": "I will hand you over to those who want to take your life, the very enemies you dread—into the hands of King Nebuchadnezzar of Babylon and the Babylonians.",
+      "exegetical_note": "Pronounces Coniah’s 597 BCE surrender and deportation (2 Kgs 24:10–15). Features the rare verbal adjective יָגוֹר (‘dreading / fearing’, H3016, occurring only 2× in OT, both in Jeremiah: here and 39:17; Swete LXX εὐλαβῇ). Notice Swete LXX omits וּבְיַד נְבוּכַדְרֶאצַּר מֶלֶךְ־בָּבֶל, retaining only εἰς χεῖρας τῶν Χαλδαίων (‘into the hands of the Chaldeans’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JER-22-P5",
+      "is_poetry": false,
+      "analytical": "And I will hurl you and your mother who bore you onto another land where you were not born, and there you will die.",
+      "literary": "I will fling both you and the mother who gave you birth into another land, a place where you were not born, and there you will die.",
+      "dynamic": "I will hurl both you and the mother who gave birth to you into a foreign land where neither of you was born, and there you will both die!",
+      "exegetical_note": "Employs the forceful verb Hiphil וְהֵטַלְתִּי (‘I will hurl/fling’, טוּל H2904, 14× OT, 3× in Jeremiah, famously used of hurling Jonah into the sea in Jonah 1:4–5, 12, 15). Singling out Coniah’s mother (וְאֶת־אִמְּךָ)—Nehushta daughter of Elnathan of Jerusalem, who held the powerful office of Queen Mother (גְּבִירָה, 13:18; 29:2) during her eighteen-year-old son’s three-month reign—matches 2 Kgs 24:12, 15 verbatim, where both king and queen mother were deported together to Babylon in 597 BCE."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JER-22-P5",
+      "is_poetry": false,
+      "analytical": "And to the land to which they [are] lifting-up their soul to return there—thither they will not return.”",
+      "literary": "As for the land to which their souls ache to return, back there they will never return.”",
+      "dynamic": "They will never return to the homeland they long with all their hearts to see again.”",
+      "exegetical_note": "Closes the prose signet-ring oracle before a Masoretic setumah with the poignant Hebrew idiom מְנַשְּׂאִים אֶת־נַפְשָׁם (‘lifting up their soul / yearning deeply’, Piel נָשָׂא H5375 + נֶפֶשׁ H5315; compare Deut 24:15; Ps 25:1; Jer 44:14; Swete LXX εὔχονται ταῖς ψυχαῖς αὐτῶν ‘pray/long in their souls’), underscored by emphatic directional adverb שָׁמָּה (‘thither / there’). Historical corroboration appears in 52:31–34 (2 Kgs 25:27–30) and Babylonian ration tablets: though Evil-Merodach later released Jehoiachin from prison in 561 BCE, he died in Babylon and never saw Judah again."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JER-22-P5",
+      "is_poetry": true,
+      "analytical": "Is this man Coniah a despised, shattered vessel,\nor a pot [in which] there-is no delight?\nWhy have they been hurled-out—he and his seed—\nand cast upon the land which they did not know?",
+      "literary": "Is this man Coniah a scorned, broken jar,\na vessel in which no one takes pleasure?\nWhy are he and his lineage flung away,\ncast off into a land unknown to them?",
+      "dynamic": "Is this man Coniah nothing more than a despised, smashed clay pot,\na worthless jar that nobody wants?\nWhy have he and his children been hurled out\nand flung into a foreign land they never knew?",
+      "exegetical_note": "Preceded by a Masoretic setumah, erupts into a poignant poetic elegy (vv. 28–30) echoing the bewildered shock of Judah’s citizens over their young king’s sudden deportation. Features the sole OT occurrence of BDB homonym עֶצֶב II (‘earthen vessel / pot’, H6089b, 1× OT; distinct from עֶצֶב I H6089a ‘pain, toil’, 6× OT), modified by Niphal נִבְזֶה (‘despised’, H959) and Qal passive נָפוּץ (‘shattered’, נָפַץ I H5310a, distinct from נָפַץ II ‘dispersed’), parallel to כְּלִי אֵין חֵפֶץ בּוֹ (‘a vessel in which there is no delight’, H3627 + H2656; compare Hos 8:8; Jer 48:38). Swete LXX shortens dramatically to a declarative statement ἠτιμώθη Ἰεχονίας ὡς σκεῦος οὗ οὐκ ἔστιν χρεία αὐτοῦ and omits וְזַרְעוֹ (‘and his offspring’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JER-22-P5",
+      "is_poetry": true,
+      "analytical": "O land, land, land,\nhear [the] word of YHWH!",
+      "literary": "Land, land, land—\nhear Yahweh’s word!",
+      "dynamic": "Land, land, land,\nlisten to Yahweh’s message!",
+      "exegetical_note": "Closes before a Masoretic setumah with a thunderous threefold invocation—אֶרֶץ אֶרֶץ אָרֶץ (‘O land, land, land!’, H776, echoing the triple temple cry of 7:4 and Isa 6:3’s triple ‘Holy’, though Swete LXX reduces it to a double γῆ γῆ)—summoning the entire land of Judah (and the earth itself) as courtroom witness to the solemn dynastic decree of v. 30."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JER-22-P5",
+      "is_poetry": true,
+      "analytical": "Thus says YHWH:\n“Write this man [down as] childless,\na man [who] will not prosper in his days;\nfor not a man from his seed will prosper,\nsitting upon [the] throne of David\nand ruling anymore in Judah.”",
+      "literary": "Thus says Yahweh:\n“Record this man as childless,\na man who will not prosper in his days;\nfor none of his line will prosper\nto take David’s throne\nor rule in Judah ever again.”",
+      "dynamic": "This is what Yahweh says:\n“Register this man in the royal records as childless,\na king who will never succeed in his lifetime;\nfor none of his descendants will ever succeed\nin taking David’s throne\nor ruling over Judah again.”",
+      "exegetical_note": "Preceded by a Masoretic setumah and punctuated by a WLC paseq, delivers one of the most consequential royal decrees in Scripture. Commands the heavenly or royal scribes to register Coniah as עֲרִירִי (‘childless / stripped’, H6185, 4× OT: Gen 15:2; Lev 20:20–21; here; Swete LXX renders politically as ἐκκήρυκτον ‘proscribed / disowned’). Crucially, the second half of the verse defines עֲרִירִי dynastically rather than biologically: Coniah did father seven sons in Babylonian exile (1 Chr 3:17–18, or eight if אַסִּיר is read as a proper name ‘Assir’ rather than ‘the captive’; Babylonian ration tablets; and Matthew’s genealogy in Matt 1:11–12, SR-GNT Ἰεχονίας ἐγέννησεν τὸν Σαλαθιήλ), yet no son or descendant of his ever succeeded (יִצְלַח, צָלַח II H6743b ‘advance, prosper’, 55× OT, distinct from צָלַח I ‘rush’, 10× OT) in reigning as king on David’s throne in Judah—even his grandson Zerubbabel served only as Persian provincial governor (Hag 1:1; 2:23)—setting up the breathtaking messianic reversal immediately ahead in 23:5–6!"
+    }
+  ]
+}

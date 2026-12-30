@@ -1,0 +1,194 @@
+{
+  "book_code": "2SA",
+  "book_name": "2 Samuel",
+  "chapter": 10,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2SA-10-P1",
+      "title": "Hanun Humiliates David’s Envoys",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "2SA-10-P2",
+      "title": "The Ammonite and Aramean War",
+      "start_verse": 6,
+      "end_verse": 19
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2SA-10-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass after this that [the] king of [the] sons of Ammon died, and Hanun his son reigned in his place.",
+      "literary": "Later on, the king of the Ammonites died, and his son Hanun succeeded him as king.",
+      "dynamic": "Some time later, the king of the Ammonites died, and his son Hanun succeeded him on the throne.",
+      "exegetical_note": "WLC paragraph start (first of 2 in ch. 10: vv. 1, 18) opening the Ammonite–Aramean war cycle (closely paralleled in 1 Chr 19:1–19), which forms the military backdrop for David’s sin in ch. 11. CHAPTER 10 AUDIT & VERIFIED DSS BOUNDS: 19 prose verses, 314 WLC tokens, strictly 1× H3068 (v. 12), 1× H430 (אֱלֹהֵינוּ at v. 12), 1 Masoretic Ketiv/Qere pair (v. 9), and 19/19 Swete LXX (Codex Vaticanus [B], final chapter of the Old Greek ββ section) aligned. STRICT QUMRAN BOUNDS: Only fragmentary remnants of 4QSamᵃ (4Q51, DJD XVII) survive across 2 Sam 7–12 (no other Qumran Samuel scroll is extant in ch. 10, and no unverified verse-specific wording is claimed here). Strictly overrides automated OSHB gloss traps ‘forasmuch as’ on כֵן (H3651) and ‘favoured’ on proper name חָנוּן (‘Hanun,’ H2586; Swete Ἁννών). Parallel 1 Chr 19:1 immediately names the deceased king as Nahash (introduced here in v. 2)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2SA-10-P1",
+      "is_poetry": false,
+      "analytical": "And David said, “I will show [do] steadfast-love [kindness] with Hanun son of Nahash, just-as his father showed steadfast-love [kindness] with me.” So David sent to comfort him by [the] hand of his servants concerning his father; and [the] servants of David came [into the] land of [the] sons of Ammon.",
+      "literary": "David said, “I will show steadfast kindness to Hanun son of Nahash, as his father once showed to me.” So David sent a mission by his servants to console him over his father; and David’s servants entered the land of the Ammonites.",
+      "dynamic": "David said, “I will show covenant kindness to Hanun son of Nahash, just as his father showed kindness to me.” So David sent a delegation of his officials to offer condolences to Hanun over his father’s death. When David’s envoys arrived in the land of the Ammonites,",
+      "exegetical_note": "Directly extends the covenant חֶסֶד (‘steadfast love / kindness,’ 2× here, locked H2617; Swete LXX ἔλεος) theme of ch. 9 into international treaty diplomacy—strictly overriding the erroneous automated OSHB homograph gloss ‘shame; reproach’ on both tokens! Also overrides ‘favoured’ on חָנוּן. Though Nahash had once been Saul’s fierce adversary at Jabesh-gilead (1 Sam 11:1–11), he had evidently formed an alliance or extended favor to David during David’s exile from Saul; diplomatic mourning delegations regularly renewed inter-kingdom treaties upon a ruler’s death. Note WLC paseq divider in this verse and parallel 1 Chr 19:2 (which explicitly adds מַלְאָכִים ‘messengers’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2SA-10-P1",
+      "is_poetry": false,
+      "analytical": "And [the] officials [princes] of [the] sons of Ammon said to Hanun their lord, “Is David honoring your father in your eyes because he has sent comforters to you? Has not David sent his servants to you in-order to search-out the city and to spy it out and to overthrow it?”",
+      "literary": "But the officials of the Ammonites said to Hanun their lord, “Is David truly honoring your father by sending comforters to you? Has he not sent his servants to inspect the city, to spy on it, and to overthrow it?”",
+      "dynamic": "the Ammonite officials warned their master Hanun, “Do you really believe David is honoring your father by sending men to console you? Has David not sent his officials to you to inspect the city, spy on it, and overthrow it?”",
+      "exegetical_note": "Locked lemma שַׂר (H8269, ‘officials / commanders / princes’; Swete LXX οἱ ἄρχοντες). Strictly overrides automated OSHB gloss traps ‘favoured’ on חָנוּן, ‘spring; partridge-spring’ on בְּעֵינֶיךָ (‘in your eyes,’ H5869), and ‘foot it; slander’ on Piel infinitive וּלְרַגְּלָהּ (רָגַל H7270, ‘to spy it out’; Swete κατασκοπήσωσιν). The rhetorical question introduced by הֲלוֹא (‘Has not…?’) stacks three escalating infinitives (חֲקוֹר ‘search out,’ וּלְרַגְּלָהּ ‘spy it out,’ וּלְהָפְכָהּ ‘overthrow it’—parallel 1 Chr 19:3 reverses the order and reads ‘the land’ instead of ‘the city’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2SA-10-P1",
+      "is_poetry": false,
+      "analytical": "So Hanun seized [took] [the] servants of David and shaved-off half of their beard, and he cut-off their garments in the middle up-to their buttocks, and he sent them away.",
+      "literary": "So Hanun seized David’s servants, shaved away half of each man’s beard, sheared off their robes midway at the buttocks, and dismissed them.",
+      "dynamic": "So Hanun seized David’s envoys, shaved off half of each man’s beard, cut off their robes at the waist to expose their buttocks, and sent them away.",
+      "exegetical_note": "In ancient Near Eastern diplomacy, mistreating royal envoys constituted an open declaration of war, and forcibly shaving half a man’s beard (זְקָנָם, H2206; collective singular) and exposing the naked lower body (עַד שְׁתוֹתֵיהֶם, H8357, ‘up to their buttocks’; Swete LXX ἕως τῶν ἰσχίων ‘as far as their hips’) inflicted extreme public disgrace—mirroring the treatment of humiliated captives (cf. Isa 20:4). Parallel 1 Chr 19:4 simplifies to וַיְגַלְּחֵם (‘shaved them,’ without ‘half,’ matching Swete’s omission of ‘half’) and substitutes הַמִּפְשָׂעָה (‘the hips/buttocks’). Overrides automated gloss ‘favoured’ on חָנוּן."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2SA-10-P1",
+      "is_poetry": false,
+      "analytical": "And they told David, and he sent to meet them, for the men were humiliated exceedingly; and the king said, “Stay [sit] in Jericho until your beard sprouts-back [grows], and then you shall return.”",
+      "literary": "When word was brought to David, he sent an escort to meet them, for the men were thoroughly disgraced. The king told them, “Remain at Jericho until your beards have filled out, and only then return.”",
+      "dynamic": "When word reached David, he sent messengers to meet them, because the men were deeply humiliated. The king instructed them, “Stay in Jericho until your beards grow back, and then return.”",
+      "exegetical_note": "Deliberate Hebrew paronomasia frames David’s compassionate directive: Qal imperative שְׁבוּ (יָשַׁב H3427, ‘stay / sit’) at the start paired with Qal weqatal וְשַׁבְתֶּם (שׁוּב H7725, ‘and you shall return’) at the close. Jericho (יְרִיחוֹ, H3405), situated directly along the Jordan ford route returning from Ammonite Transjordan toward Jerusalem, offered a quiet border refuge until their beards regrew (Piel יְצַמַּח, צָמַח H6779, ‘grow out’). Niphal participle נִכְלָמִים (כָּלַם H3637; Swete LXX ἠτιμασμένοι ‘dishonored’) conveys intense social shame."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2SA-10-P2",
+      "is_poetry": false,
+      "analytical": "Now [the] sons of Ammon saw that they had become-a-stench [odious] to David; so [the] sons of Ammon sent and hired Aram of Beth-rehob and Aram of Zobah—twenty thousand foot-soldiers—and [the] king of Maacah—a thousand men—and [the] men of Tob—twelve thousand men.",
+      "literary": "When the Ammonites saw that they had become a stench to David, the Ammonites sent and hired the Arameans of Beth-rehob and the Arameans of Zobah, twenty thousand foot soldiers, and the king of Maacah with one thousand men, and the men of Tob, twelve thousand men.",
+      "dynamic": "Realizing that they had made themselves utterly detestable to David, the Ammonites sent out and hired Aramean mercenaries from Beth-rehob and Zobah—twenty thousand foot soldiers—along with the king of Maacah with a thousand men, and twelve thousand men from Tob.",
+      "exegetical_note": "Vivid Niphal idiom נִבְאֲשׁוּ בְּדָוִד (בָּאַשׁ H887, literally ‘had made themselves stink / become a stench to David,’ echoed in 1 Sam 13:4; 27:12; parallel 1 Chr 19:6 Hithpael הִתְבָּאֲשׁוּ; Swete LXX [B] misconstrues as κατῃσχύνθησαν ὁ λαὸς Δαυείδ, ‘the people of David were put to shame’). Mercenary coalition total in MT is 33,000 troops (20,000 from Beth-rehob and Zobah + 1,000 from Maacah + 12,000 from Tob, the northern Transjordan district where Jephthah had fled in Judg 11:3). ANCIENT WITNESSES: Swete LXX (B) corrupts Maacah to Ἀμαλήκ (‘Amalek’) and transliterates אִישׁ טוֹב (‘men of Tob’) as a single proper name Εἰστώβ; parallel 1 Chr 19:6–7 records 1,000 talents of silver paid to hire 32,000 chariots/charioteers plus the king of Maacah and his people, encamping before Medeba."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2SA-10-P2",
+      "is_poetry": false,
+      "analytical": "And David heard, and he sent Joab and all the army [host], the mighty-warriors.",
+      "literary": "When David heard of it, he sent out Joab and all the army of mighty warriors.",
+      "dynamic": "When David heard about this, he dispatched Joab with the entire army of seasoned warriors.",
+      "exegetical_note": "Appositional collocation כָּל־הַצָּבָא הַגִּבֹּרִים unites two locked military lemmas—צָבָא (H6635, ‘army / host’) and גִּבּוֹר (H1368, ‘mighty warriors’; Swete LXX πᾶσαν τὴν δύναμιν, τοὺς δυνατούς)—denoting Israel’s standing professional army of veteran fighters rather than a general tribal levy (contrast ‘all Israel’ mobilized by David in v. 17). Strictly overrides automated OSHB gloss ‘is father’ on יוֹאָב (H3097)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2SA-10-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Ammon came-out and drew-up battle-lines [at the] entrance of the gate, while Aram of Zobah and Rehob, and [the] men of Tob and Maacah, [were] by themselves in the open-field.",
+      "literary": "The Ammonites marched out and formed their battle line before the city gate, while the Arameans of Zobah and Rehob, along with the men of Tob and Maacah, held their own ground in the open field.",
+      "dynamic": "The Ammonites marched out and took up battle positions at the entrance of their city gate, while the Arameans of Zobah and Rehob, along with the men of Tob and Maacah, positioned themselves separately in the open field.",
+      "exegetical_note": "Tactical deployment setting a classic two-front pincer trap: the Ammonites hold the fortified approaches at פֶּתַח הַשָּׁעַר (‘the entrance of the gate,’ of Rabbah or Medeba per 1 Chr 19:7), while the hired Aramean forces wait לְבַדָּם בַּשָּׂדֶה (‘by themselves in the open field’) to strike Joab’s rear once he commits to the gate assault. Swete LXX (B) again renders Maacah as Ἀμαλήκ and אִישׁ־טוֹב as Εἰστώβ."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2SA-10-P2",
+      "is_poetry": false,
+      "analytical": "When Joab saw that [the] battle front was against him from in-front and from behind, he chose from all [the] chosen-men of Israel and drew-up [his line] to meet Aram.",
+      "literary": "When Joab saw that the battle line was set against him both in front and behind, he selected from all the finest men of Israel and arrayed them against the Arameans.",
+      "dynamic": "Seeing that he faced battle lines both in front of him and behind him, Joab picked the very best troops in Israel and deployed them against the Arameans.",
+      "exegetical_note": "MASORETIC KETIV/QERE: Ketiv בישׂראל (‘in Israel,’ reading מִכֹּל בְּחוּרֵי בְיִשְׂרָאֵל, compare parallel 1 Chr 19:10 מִכָּל־בָּחוּר בְּיִשְׂרָאֵל) vs Qere יִשְׂרָאֵל (‘of Israel,’ forming the smooth construct chain מִכֹּל בְּחוּרֵי יִשְׂרָאֵל, ‘from all the chosen men of Israel,’ confirmed by Swete LXX ἐκ πάντων τῶν νεανίσκων Ἰσραήλ). Primary tiers follow the Masoretic Qere. Notice the crisp root repetition וַיִּבְחַר מִכֹּל בְּחוּרֵי (‘chose from all the chosen-men,’ בָּחַר H977) and the double spatial idiom פְּנֵי הַמִּלְחָמָה מִפָּנִים וּמֵאָחוֹר (‘the face/front of the battle from in front and from behind’). Overrides OSHB gloss ‘is father’ on יוֹאָב."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2SA-10-P2",
+      "is_poetry": false,
+      "analytical": "And the remainder of the people he placed in [the] hand of Abishai his brother, and he arrayed [them] to meet [the] sons of Ammon.",
+      "literary": "The remainder of the army he entrusted to his brother Abishai to array against the Ammonites.",
+      "dynamic": "He put the rest of the army under the command of his brother Abishai and positioned them facing the Ammonites.",
+      "exegetical_note": "Strictly overrides automated OSHB gloss traps ‘kinsman’ on הָעָם (עַם H5971, ‘the people / troops’) and ‘my father is Jesse’ on אַבְשַׁי (H52, contracted spelling here for אֲבִישַׁי ‘Abishai,’ spelled fully in v. 14). Splitting the Israelite force back-to-back allowed Joab’s elite shock troops to break the more mobile Aramean mercenary wing while Abishai pinned the Ammonites at the city gate."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2SA-10-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “If Aram proves-too-strong for me, then you [ms.] shall become to me for deliverance; and if [the] sons of Ammon prove-too-strong for you [ms.], then I will come to deliver you [ms.].",
+      "literary": "He said, “If the Arameans prove too strong for me, you will come to my aid; if the Ammonites prove too strong for you, I will come to your aid.",
+      "dynamic": "Joab told him, “If the Arameans prove too strong for me, come to my rescue; and if the Ammonites prove too strong for you, I will come to rescue you.",
+      "exegetical_note": "CRITICAL DOUBLE MORPHOLOGICAL OVERRIDE: Joab addresses his brother Abishai (masculine singular, matching 2ms מִמְּךָ ‘than you’ in this very verse and 2ms imperative חֲזַק in v. 12). However, automated morphological tagging mis-labels two 2ms forms here as feminine: (1) וְהָיִתָה is mis-tagged as 3fs weqatal when it is a 2ms weqatal with plene final mater -â (‘and you [ms.] shall become,’ parallel 1 Chr 19:12 וְהָיִיתָ); (2) לָךְ is a pausal 2ms form mis-tagged as feminine singular (pausal pointing of 2ms לְךָ under silluq, ‘to deliver you [ms.]’). Both are rendered strictly masculine singular here. Swete LXX (B) renders both clauses plural (ἔσεσθέ … ἐσόμεθα). Joab’s speech continues directly into v. 12."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2SA-10-P2",
+      "is_poetry": false,
+      "analytical": "Be-strong, and let us strengthen-ourselves [show-ourselves-courageous] on-behalf-of our people and on-behalf-of [the] cities of our God; and YHWH will do what [is] good in his eyes.”",
+      "literary": "Be strong, and let us show ourselves courageous for our people and for the cities of our God, and may Yahweh do what is good in his sight.”",
+      "dynamic": "Be strong, and let us fight courageously for our people and for the cities of our God. And may Yahweh do whatever seems right to him.”",
+      "exegetical_note": "Contains BOTH the sole occurrence of H3068 (יְהוָה, locked ‘YHWH’ in OAV and ‘Yahweh’ in OLV/ODV) AND the sole occurrence of H430 (אֱלֹהֵינוּ, ‘our God’) in ch. 10. Joab’s memorable battle charge builds directly on the verb חָזַק (H2388) from v. 11 (תֶּחֱזַק / יֶחֱזְקוּ ‘grow too strong’): Qal imperative 2ms חֲזַק (‘Be strong!’) + Hithpael cohortative 1cp וְנִתְחַזַּק (‘and let us show ourselves courageous!’; Swete LXX ἀνδρίζου καὶ κραταιωθῶμεν). Remarkably, the ruthlessly pragmatic commander Joab here voices Israel’s purest theology of humble submission to divine sovereignty (וַיהוָה יַעֲשֶׂה הַטּוֹב בְּעֵינָיו, compare Eli in 1 Sam 3:18 and David in 2 Sam 15:26). Strictly overrides automated OSHB gloss traps ‘kinsman’ on עַמֵּנוּ (H5971) and ‘spring’ on בְּעֵינָיו (H5869)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2SA-10-P2",
+      "is_poetry": false,
+      "analytical": "Then Joab and the people who [were] with him drew-near to the battle against Aram, and they fled from before him.",
+      "literary": "So Joab and the troops with him pressed forward to engage the Arameans, who fled before him.",
+      "dynamic": "Then Joab and his troops advanced to attack the Arameans, who broke ranks and fled before him.",
+      "exegetical_note": "Strictly overrides automated OSHB gloss traps ‘is father’ on יוֹאָב (H3097) and ‘kinsman’ on וְהָעָם (‘and the people / troops,’ H5971). The rapid sequence וַיִּגַּשׁ … וַיָּנֻסוּ (‘drew near … and they fled’) depicts the sudden collapse of the hired Aramean mercenaries under Joab’s decisive shock attack."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2SA-10-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Ammon saw that Aram had fled, so they fled from before Abishai and entered the city. Then Joab turned-back from against [the] sons of Ammon and came [to] Jerusalem.",
+      "literary": "When the Ammonites saw that the Arameans had fled, they likewise fled before Abishai and retreated into the city. Then Joab turned back from fighting against the Ammonites and returned to Jerusalem.",
+      "dynamic": "When the Ammonites saw the Arameans fleeing, they also retreated before Abishai and pulled back inside their city walls. Joab then broke off the campaign against the Ammonites and returned to Jerusalem.",
+      "exegetical_note": "Strictly overrides automated OSHB gloss traps ‘my father is Jesse’ on אֲבִישַׁי (H52, full spelling here vs אַבְשַׁי in v. 10), ‘is father’ on יוֹאָב, and ‘forasmuch as’ on מֵעַל (‘from against,’ H5921). With the Aramean relief force routed and the Ammonites bottled up behind their fortifications—likely near the end of the dry campaigning season—Joab withdrew to Jerusalem rather than launching an immediate winter siege (resumed the next spring at 11:1)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2SA-10-P2",
+      "is_poetry": false,
+      "analytical": "And Aram saw that it had been struck-down [routed] before Israel, so they gathered-themselves together.",
+      "literary": "When the Arameans saw that they had been routed before Israel, they gathered their forces together.",
+      "dynamic": "Realizing they had been routed by Israel, the Arameans rallied their forces together.",
+      "exegetical_note": "Niphal qatal נִגַּף (נָגַף H5062, ‘was struck down / routed’; Swete LXX ἔπταισεν ‘stumbled/suffered defeat’) shifts seamlessly from collective singular subject (אֲרָם) to plural Niphal wayyiqtol וַיֵּאָסְפוּ (‘and they assembled themselves together’). Parallel 1 Chr 19:16 condenses vv. 15–16 into a single verse."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2SA-10-P2",
+      "is_poetry": false,
+      "analytical": "And Hadadezer sent and brought-out Aram who [were] from beyond the River, and they came [to] Helam, with Shobach, commander of [the] army of Hadadezer, before them.",
+      "literary": "Hadadezer sent and brought out the Arameans who were beyond the River, and they came to Helam, with Shobach the commander of Hadadezer’s army at their head.",
+      "dynamic": "Hadadezer sent word and mobilized the Arameans from beyond the Euphrates River. They marched to Helam under the command of Shobach, the general of Hadadezer’s army.",
+      "exegetical_note": "Geographical phrase מֵעֵבֶר הַנָּהָר (‘from beyond the River,’ i.e., east of the Euphrates in upper Mesopotamia) signals a massive imperial mobilization by Hadadezer of Zobah. Toponym חֵילָם (‘Helam,’ H2431; spelled חֵלָאמָה with directive -â in v. 17; Swete LXX Αἱλάμ, plus a doublet transliteration Χαλαμάκ attached to ‘the River’) lay in northern Transjordan/Bashan (often linked to modern Alma in the Hauran). Locked title שַׂר־צְבָא (‘commander of the army,’ H8269 + H6635); general שׁוֹבַךְ (‘Shobach,’ H7731) is spelled שׁוֹפַךְ (‘Shophach’) in parallel 1 Chr 19:16, 18."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2SA-10-P2",
+      "is_poetry": false,
+      "analytical": "And it was told to David, so he gathered all Israel and crossed over the Jordan and came to Helam; and Aram arrayed [for battle] to meet David, and they fought with him.",
+      "literary": "When it was reported to David, he gathered all Israel together, crossed the Jordan, and came to Helam. The Arameans arrayed themselves against David and engaged him in battle.",
+      "dynamic": "When this was reported to David, he mobilized all Israel, crossed the Jordan River, and marched to Helam. There the Arameans formed their battle lines against David and engaged him in combat.",
+      "exegetical_note": "Strictly overrides automated OSHB gloss trap ‘use as food; eat’ on Niphal wayyiqtol וַיִּלָּחֲמוּ (לָחַם H3898, ‘and they fought’). Facing an Aramean imperial coalition led by Hadadezer’s general, David personally leads ‘all Israel’ (full national levy) across the Jordan—making his decision to stay behind in Jerusalem during the next campaign (11:1) all the more striking. Note parallel 1 Chr 19:17 omits toponym חֵלָאמָה (‘to Helam’) and reads אֲלֵהֶם (‘to them’); Swete LXX (B) reverses subject/object in the penultimate clause (παρετάξατο Δαυεὶδ ἀπέναντι Συρίας, ‘David drew up opposite Syria’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2SA-10-P2",
+      "is_poetry": false,
+      "analytical": "And Aram fled from before Israel; and David killed of Aram seven hundred chariotry [charioteers] and forty thousand horsemen, and Shobach commander of his army he struck-down, and he died there.",
+      "literary": "But the Arameans fled before Israel, and David killed seven hundred charioteers and forty thousand horsemen of the Arameans; he also struck down Shobach, the commander of their army, so that he died there.",
+      "dynamic": "Once again the Arameans fled before Israel, and David destroyed seven hundred of their charioteers and forty thousand horsemen. He also struck down Shobach, their army commander, who died on the battlefield.",
+      "exegetical_note": "WLC paragraph start (second of 2 in ch. 10: vv. 1, 18). TEXTUAL COMPARISON WITH CHRONICLES: MT reads שְׁבַע מֵאוֹת רֶכֶב וְאַרְבָּעִים אֶלֶף פָּרָשִׁים (‘seven hundred chariots/charioteers and forty thousand horsemen,’ confirmed verbatim by Swete LXX [B] ἑπτακόσια ἅρματα καὶ τεσσεράκοντα χιλιάδας ἱππέων), rendered faithfully here. Parallel 1 Chr 19:18 reads שִׁבְעַת אֲלָפִים רֶכֶב וְאַרְבָּעִים אֶלֶף אִישׁ רַגְלִי (‘seven thousand charioteers and forty thousand foot soldiers,’ multiplying 700 by ten and replacing ‘horsemen’ with ‘footmen’). Note collective noun רֶכֶב (H7393) as object of הָרַג (‘killed’) denotes chariot crews (‘charioteers’). Locked title שַׂר־צְבָאוֹ (‘commander of his [Hadadezer’s] army’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2SA-10-P2",
+      "is_poetry": false,
+      "analytical": "And all the kings, servants [vassals] of Hadadezer, saw that they were struck-down [routed] before Israel, so they made-peace with Israel and served them; and Aram feared to deliver [help] [the] sons of Ammon anymore.",
+      "literary": "When all the kings who were vassals of Hadadezer saw that they had been defeated before Israel, they made peace with Israel and became subject to them. So the Arameans were afraid to come to the aid of the Ammonites any longer.",
+      "dynamic": "When all the kings who were vassals of Hadadezer saw that they had been crushed by Israel, they made peace with the Israelites and submitted to them. From then on, the Arameans were too afraid to help the Ammonites again.",
+      "exegetical_note": "Subtle Hebrew homograph wordplay frames the verse: the opening וַיִּרְאוּ derives from רָאָה (H7200, ‘and they saw’; Swete LXX εἶδαν), while the closing identically spelled וַיִּרְאוּ derives from יָרֵא (H3372, locked ‘fear / be afraid’; Swete ἐφοβήθη; parallel 1 Chr 19:19 replaces with וְלֹא־אָבָה ‘was not willing’). Hiphil וַיַּשְׁלִמוּ (שָׁלַם H7999, ‘made peace / entered into vassal treaty’) with preposition אֶת (H854, ‘with’) marks the complete collapse of Hadadezer’s Aramean coalition, leaving the Ammonites isolated for the siege of Rabbah in ch. 11."
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 38,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-38-P1",
+      "title": "A Penitential Cry Under the Crushing Weight of Wrath and Sin",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "PSA-38-P2",
+      "title": "Abandoned by Friends and Silent Before Plotting Foes",
+      "start_verse": 10,
+      "end_verse": 17
+    },
+    {
+      "id": "PSA-38-P3",
+      "title": "Confession of Guilt and Urgent Plea for Yahweh’s Rescue",
+      "start_verse": 18,
+      "end_verse": 23
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-38-P1",
+      "is_poetry": false,
+      "analytical": "A psalm [melody] of David, to bring-to-remembrance [for the memorial-offering].",
+      "literary": "A psalm of David, for the memorial offering.",
+      "dynamic": "A psalm of David, to bring one’s petition before God.",
+      "exegetical_note": "Masoretic paragraph start; MT 38:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 38:2–23 = EV 38:1–22; Swete 37:1–23 aligns 1:1 with MT). Psalm 38 is the third of the seven traditional penitential psalms (structured in 22 poetic body verses matching the Hebrew alphabet count), containing 3 occurrences of יְהוָה (vv. 2, 16, 22), 3 occurrences of אֲדֹנָי (vv. 10, 16, 23), and 1 Masoretic Ketiv/Qere pair (v. 21). Hiphil infinitive לְהַזְכִּיר (זָכַר, ‘to bring to remembrance,’ H2142; found only here and Ps 70:1 in Psalm headings) evokes either the Levitical אַזְכָּרָה (‘memorial portion’ of the grain offering, Lev 2:2) or liturgical invocation bringing the sufferer’s plight to God’s memory. Swete 37:1 (Ψαλμὸς τῷ Δαυείδ· εἰς ἀνάμνησιν περὶ σαββάτου.) adds περὶ σαββάτου (‘concerning the Sabbath’), reflecting liturgical use in Second Temple worship."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-38-P1",
+      "is_poetry": true,
+      "analytical": "YHWH, do not in your anger rebuke me,\nand [do not] in your wrath discipline me.",
+      "literary": "Yahweh, do not reprove me in your anger,\nnor chastise me in your fierce indignation.",
+      "dynamic": "Yahweh, do not reprimand me in your anger,\nand do not discipline me in your blazing fury.",
+      "exegetical_note": "MT 38:2 [EV 38:1]; Swete 37:2 (Κύριε, μὴ τῷ θυμῷ σου ἐλέγξῃς με, μηδὲ τῇ ὀργῇ σου παιδεύσῃς με.). 1st of 3× H3068 in ch. 38. Closely mirrors the opening plea of Ps 6:2, substituting קֶצֶף (‘indignation, wrath,’ H7110) for אַף while preserving Hiphil תוֹכִיחֵנִי (יָכַח, ‘rebuke, reprove,’ H3198) and Piel תְיַסְּרֵנִי (יָסַר, ‘discipline, chasten,’ H3256) under a shared initial negator אַל extending across both cola."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-38-P1",
+      "is_poetry": true,
+      "analytical": "For your arrows have sunk-deep into me,\nand your hand has come-down upon me.",
+      "literary": "Your arrows have driven deep into me,\nand your hand weighs heavy upon me.",
+      "dynamic": "For your arrows have pierced deep inside me,\nand your heavy hand bears down upon me.",
+      "exegetical_note": "MT 38:3 [EV 38:2]; Swete 37:3 (ὅτι τὰ βέλη σου ἐνεπάγησάν μοι, καὶ ἐπεστήρισας ἐπ᾽ ἐμὲ τὴν χεῖρά σου·). Striking paronomasia repeats poetic root נָחַת (‘descend, sink down,’ H5181, 10× OT) in both cola: Niphal qatal נִחֲתוּ (‘have penetrated/sunk deep,’ of חִצֶּיךָ ‘your arrows,’ H2671; cf. Job 6:4) followed by Qal wayyiqtol וַתִּנְחַת (‘and has come down heavily,’ of יָדֶךָ ‘your hand,’ H3027; cf. Ps 32:4)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-38-P1",
+      "is_poetry": true,
+      "analytical": "There-is-no soundness in my flesh because-of your indignation;\nthere-is-no peace [health] in my bones because-of my sin.",
+      "literary": "No soundness remains in my flesh beneath your wrath;\nno wholeness is left in my bones because of my sin.",
+      "dynamic": "No part of my body is healthy because of your fury;\nthere is no relief in my bones because of my sin.",
+      "exegetical_note": "MT 38:4 [EV 38:3]; Swete 37:4 (καὶ οὐκ ἔστιν ἴασις ἐν τῇ σαρκί μου ἀπὸ προσώπου τῆς ὀργῆς σου, οὐκ ἔστιν εἰρήνη τοῖς ὀστέοις μου ἀπὸ προσώπου τῶν ἁμαρτιῶν μου.). Parallel negative existential clauses (אֵין ... מִפְּנֵי) link physical torment directly to moral guilt: rare noun מְתֹם (‘soundness, intact health,’ H4974, 4× OT; recurring in v. 8 and Isa 1:6) pairs with שָׁלוֹם (‘wholeness, well-being, health,’ H7965) across בְּשָׂרִי (‘my flesh’) and עֲצָמַי (‘my bones’). Notice the explicit pairing of divine indignation (זַעְמֶךָ, H2195) with personal sin (חַטָּאתִי, H2403; Swete plural τῶν ἁμαρτιῶν μου)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-38-P1",
+      "is_poetry": true,
+      "analytical": "For my iniquities have passed-over my head;\nlike a heavy burden they are-too-heavy for me.",
+      "literary": "My iniquities have flooded above my head;\nlike a heavy load, they weigh too heavily for me.",
+      "dynamic": "My guilt has surged completely over my head;\nlike a crushing load, it is far too heavy for me to bear.",
+      "exegetical_note": "MT 38:5 [EV 38:4]; Swete 37:5 (ὅτι αἱ ἀνομίαι μου ὑπερῆραν τὴν κεφαλήν μου, ὡσεὶ φορτίον βαρὺ ἐβαρύνθησαν ἐπ᾽ ἐμέ.). Shifts from arrows to flood and crushing-load metaphors: plural עֲוֺנֹתַי (‘my iniquities/guilts,’ H5771) surge over the psalmist’s head like floodwaters (עָבְרוּ רֹאשִׁי, H5674) and press down through an emphatic cognate pair—adjective כָבֵד (‘heavy,’ H3515) on מַשָּׂא (‘burden, load,’ H4853) plus verb יִכְבְּדוּ מִמֶּנִּי (כָּבַד, H3513, with comparative מִן: ‘are too heavy for me’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-38-P1",
+      "is_poetry": true,
+      "analytical": "My wounds have grown-foul [and] have festered,\nbecause-of my foolishness.",
+      "literary": "Foul and festering are my wounds\nbecause of my own folly.",
+      "dynamic": "My open sores stink and fester\nbecause of my foolish sin.",
+      "exegetical_note": "MT 38:6 [EV 38:5]; Swete 37:6 (προσώζεσαν καὶ ἐσάπησαν οἱ μώλωπές μου ἀπὸ προσώπου τῆς ἀφροσύνης μου·). Asyndetic verb pair Hiphil הִבְאִישׁוּ (בָּאַשׁ, ‘emit stench, grow foul,’ H887) and Niphal נָמַקּוּ (מָקַק, ‘rot, fester, dissolve,’ H4743, 10× OT) vividly describes infected welts or bruises (חַבּוּרֹתָי, חַבּוּרָה H2250, 7× OT; cf. Isa 1:6; 53:5), attributed candidly to personal אִוַּלְתִּי (‘my folly,’ H200—moral stupidity in wisdom theology)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-38-P1",
+      "is_poetry": true,
+      "analytical": "I am bent-over, I am bowed-down exceedingly;\nall the day mourning I walk-about.",
+      "literary": "I am bent double, bowed down to the extreme;\nthe whole day through I walk in dark mourning.",
+      "dynamic": "I am doubled over and completely crushed;\nall day long I walk around dressed in gloom.",
+      "exegetical_note": "MT 38:7 [EV 38:6]; Swete 37:7 (ἐταλαιπώρησα καὶ κατεκάμφθην ἕως τέλους, ὅλην τὴν ἡμέραν σκυθρωπάζων ἐπορευόμην·). Niphal נַעֲוֵיתִי (עָוָה, ‘be bent, twisted in pain,’ H5753) and Qal שַׁחֹתִי (שָׁחַח, ‘be bowed low,’ H7817) with עַד־מְאֹד (‘exceedingly,’ H3966; repeated in v. 9) depict physical collapse, while Qal participle קֹדֵר (קָדַר, ‘dark, gloomy, dressed in mourning garb,’ H6937; cf. Ps 35:14; 42:10; Job 30:28) accompanies frequentative Piel הִלָּכְתִּי (‘I go about continuously,’ H1980)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-38-P1",
+      "is_poetry": true,
+      "analytical": "For my loins are-full of burning,\nand there-is-no soundness in my flesh.",
+      "literary": "My loins burn full of searing fever,\nand no soundness remains in my flesh.",
+      "dynamic": "My lower body burns with relentless fever,\nand there is no healthy place left in my flesh.",
+      "exegetical_note": "MT 38:8 [EV 38:7]; Swete 37:8 (ὅτι ἡ ψυχή μου ἐπλήσθη ἐνπαιγμῶν, καὶ οὐκ ἔστιν ἴασις ἐν τῇ σαρκί μου.). Echoes v. 4a verbatim in colon 2 (אֵין מְתֹם בִּבְשָׂרִי). In colon 1, כְסָלַי (‘my loins/flanks,’ BDB כֶּסֶל H3689, 13× OT) are filled with Niphal participle נִקְלֶה from BDB קָלָה I (‘roast, parch,’ H7033—hence ‘burning inflammation, searing fever’). Notably, Swete 37:8 reads ἡ ψυχή μου ἐπλήσθη ἐνπαιγμῶν (‘my soul is filled with mockeries’), construing נִקְלֶה instead from homograph BDB קָלָה II (‘be lightly esteemed, dishonored, mocked’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-38-P1",
+      "is_poetry": true,
+      "analytical": "I am grown-numb and crushed exceedingly;\nI have roared from [the] groaning of my heart.",
+      "literary": "I grow numb and am crushed past measure;\nI roar out from the turmoil of my heart.",
+      "dynamic": "I feel completely numb and shattered;\nI cry out in anguish from the turmoil inside my heart.",
+      "exegetical_note": "MT 38:9 [EV 38:8]; Swete 37:9 (ἐκακώθην καὶ ἐταπεινώθην ἕως σφόδρα, ὠρυόμην ἀπὸ στεναγμοῦ τῆς καρδίας μου.). Rare Niphal נְפוּגוֹתִי (פּוּג, ‘grow numb, cold, feeble,’ H6313, 4× OT) and Niphal נִדְכֵּיתִי (דָּכָה, ‘be crushed,’ H1794) close the opening lament strophe with עַד־מְאֹד (echoing v. 7). Colon 2 pairs Qal שָׁאַגְתִּי (‘I roared/groaned like a lion,’ H7580; cf. Ps 22:2; 32:3) with rare noun נַהֲמַת (נְהָמָה, ‘growling, roaring, groaning,’ H5100, occurring only here and Isa 5:30)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-38-P2",
+      "is_poetry": true,
+      "analytical": "Lord, before you [is] all my longing,\nand my sighing from you is not hidden.",
+      "literary": "Lord, before your gaze lies every longing of mine;\nmy sighing cannot hide from you.",
+      "dynamic": "Lord, you already see every longing within me,\nand none of my groaning is hidden from you.",
+      "exegetical_note": "MT 38:10 [EV 38:9]; Swete 37:10 (καὶ ἐναντίον σου πᾶσα ἡ ἐπιθυμία μου, καὶ ὁ στεναγμός μου οὐκ ἐκρύβη ἀπὸ σοῦ.). Pivots to the second section (vv. 10–17) with direct address to אֲדֹנָי (‘Lord,’ H136; 1st of 3× in ch. 38—notice Swete 37:10 omits vocative Κύριε, beginning simply with καί). Pairs תַּאֲוָתִי (‘my longing/desire,’ H8378) and אַנְחָתִי (‘my sighing/groaning,’ H585) before God’s all-seeing gaze (נֶגְדְּךָ ... מִמְּךָ לֹא־נִסְתָּרָה)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-38-P2",
+      "is_poetry": true,
+      "analytical": "My heart throbs, my strength has forsaken me,\nand [the] light of my eyes—even they are not with me.",
+      "literary": "My heart pounds; my vigor has deserted me;\neven the light of my eyes has left me.",
+      "dynamic": "My heart races wildly, my strength has drained away,\nand even the light in my eyes has gone out.",
+      "exegetical_note": "MT 38:11 [EV 38:10]; Swete 37:11 (ἡ καρδία μου ἐταράχθη, ἐνκατέλιπέν με ἡ ἰσχύς μου, καὶ τὸ φῶς τῶν ὀφθαλμῶν μου οὐκ ἔστιν μετ᾽ ἐμοῦ.). Features the unique reduplicated Pealal verb סְחַרְחַר (סָחַר, ‘go round rapidly, palpitate, throb,’ H5503, sole Pealal of סָחַר, one of only 4 non-Ketiv Pealal occurrences in the OT alongside Lam 1:20; 2:11 and Ps 45:3, plus Job 16:16 Ketiv) depicting a racing heart. In colon 2, plural resumptive pronoun גַּם־הֵם (‘even they,’ referring grammatically to dual עֵינַי ‘my eyes’ alongside אוֹר ‘light,’ emblem of vitality, cf. 1 Sam 14:27; Ps 13:4) intensifies utter physical exhaustion."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-38-P2",
+      "is_poetry": true,
+      "analytical": "My loved-ones and my companions stand-aloof from-opposite my plague,\nand my near-ones stand from afar.",
+      "literary": "Loved ones and companions hold back from my plague,\nand my own kindred linger far off.",
+      "dynamic": "My friends and companions stay clear of my affliction,\nand my own relatives stand far off.",
+      "exegetical_note": "MT 38:12 [EV 38:11]; Swete 37:12 (οἱ φίλοι μου καὶ οἱ πλησίον μου ἐξ ἐναντίας μου ἤγγισαν καὶ ἔστησαν, καὶ οἱ ἔγγιστά μου μακρόθεν ἔστησαν·). Social isolation compounds bodily suffering (cf. Job 19:13–19; Ps 31:12; 88:9, 19). Note the stark spatial antithesis between קְרוֹבַי (‘my near ones / kin,’ H7138) and מֵרָחֹק (‘from afar,’ H7350), as well as the chilling noun נִגְעִי (‘my stroke, plague, affliction,’ נֶגַע H5061, often used of skin afflictions requiring quarantine, Lev 13–14). Swete 37:12 misreads נִגְעִי as a verb from נָגַע (‘approach’: ἤγγισαν). WLC marks a paseq in this verse."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-38-P2",
+      "is_poetry": true,
+      "analytical": "And those-seeking my life lay-snares,\nand those-searching-for my harm speak ruinous-things,\nand deceits all the day they mutter.",
+      "literary": "Hunters of my life set their snares;\nthose bent on my harm talk of destruction,\nand murmur deceit the whole day through.",
+      "dynamic": "Meanwhile, those who want me dead set traps for me;\nthose hoping for my downfall talk of destruction,\nand all day long they scheme deceitful plots.",
+      "exegetical_note": "MT 38:13 [EV 38:12]; Swete 37:13 (καὶ ἐξεβιάσαντο οἱ ζητοῦντες τὴν ψυχήν μου, καὶ οἱ ζητοῦντες τὰ κακά μοι ἐλάλησαν ματαιότητας, καὶ δολιότητας ὅλην τὴν ἡμέραν ἐμελέτησαν.). Tricolon (with Masoretic paseq in WLC) turning from distant friends to predatory foes. Piel wayyiqtol וַיְנַקְשׁוּ (נָקַשׁ, ‘lay snares, strike at,’ H5367, 5× OT; Swete ἐξεβιάσαντο ‘pressed hard’) accompanies a vivid trio of hostile speech terms: דִּבְּרוּ הַוּוֹת (‘speak ruin/destruction,’ הַוָּה H1942, 15× OT) and מִרְמוֹת ... יֶהְגּוּ (‘mutter/meditate deceits,’ H4820 + הָגָה H1897, perverting the righteous meditation of Ps 1:2; 37:30)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-38-P2",
+      "is_poetry": true,
+      "analytical": "But I, like a deaf-man, do not hear,\nand like a mute-man [who] does not open his mouth.",
+      "literary": "Yet like someone deaf, I do not listen;\nlike one who is mute, I keep my mouth closed.",
+      "dynamic": "Yet I act like someone deaf who cannot hear,\nand like someone mute who never opens his mouth.",
+      "exegetical_note": "MT 38:14 [EV 38:13]; Swete 37:14 (ἐγὼ δὲ ὡσεὶ κωφὸς οὐκ ἤκουον, καὶ ὡσεὶ ἄλαλος οὐκ ἀνοίγων τὸ στόμα αὐτοῦ·). Emphatic disjunctive וַאֲנִי (‘But I’) introduces resolute silence under accusation (paralleled in Ps 39:10 and Isa 53:7). Pairs adjectives חֵרֵשׁ (‘deaf,’ from BDB חָרֵשׁ II, H2795) and אִלֵּם (‘mute, unable to speak,’ H483), shifting from 1cs אֶשְׁמָע (‘I hear’) to 3ms relative-elliptical יִפְתַּח־פִּיו (‘[who] opens his mouth’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-38-P2",
+      "is_poetry": true,
+      "analytical": "And I have become like a man who does not hear,\nand there-are-no rebukes [counter-arguments] in his mouth.",
+      "literary": "I have become like one who hears nothing,\nand in whose mouth there are no retorts.",
+      "dynamic": "I have become like a person who hears nothing at all,\nwith no rebuttal left on his lips.",
+      "exegetical_note": "MT 38:15 [EV 38:14]; Swete 37:15 (καὶ ἐγενόμην ὡσεὶ ἄνθρωπος οὐκ ἀκούων καὶ οὐκ ἔχων ἐν στόματι αὐτοῦ ἐλεγμούς.). Reinforces v. 14 with legal imagery: plural תּוֹכָחוֹת (תּוֹכֵחָה, ‘reproofs, legal counter-arguments, rebuttals,’ H8433, cognate with verb יָכַח in v. 2; cf. Job 23:4). Conscious of personal sin (vv. 4–6, 19), the sufferer refuses to trade angry rebuttals with human accusers, leaving his defense entirely to Yahweh (v. 16)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-38-P2",
+      "is_poetry": true,
+      "analytical": "Because for you, YHWH, I have waited;\nyou—you will answer, Lord my God.",
+      "literary": "For toward you, Yahweh, I wait in hope;\nyou yourself will answer, Lord my God.",
+      "dynamic": "For I am waiting in hope for you, Yahweh;\nyou yourself will answer for me, Lord my God.",
+      "exegetical_note": "MT 38:16 [EV 38:15]; Swete 37:16 (ὅτι ἐπὶ σὲ ἤλπισα, Κύριε· σὺ εἰσακούσῃ, κύριε ὁ θεός μου.). 2nd of 3× H3068 in ch. 38, and 2nd of 3× אֲדֹנָי (H136). Theological pivot of the psalm: fronted כִּי־לְךָ (‘For toward you alone’) with Hiphil qatal הוֹחָלְתִּי (יָחַל, ‘wait expectantly, hope,’ H3176) explains the silence of vv. 14–15, grounded in emphatic אַתָּה תַעֲנֶה (‘you yourself will answer,’ BDB עָנָה I, H6030), uniting three covenant titles in a single verse (יְהוָה ... אֲדֹנָי אֱלֹהָי)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-38-P2",
+      "is_poetry": true,
+      "analytical": "For I said, “[So that] they do not rejoice over me;\nwhen my foot slips, against me they magnify-themselves.”",
+      "literary": "For I said, “Do not let them gloat over me—\nthose who boast against me whenever my foot slips.”",
+      "dynamic": "For I prayed, “Do not let them gloat over my ruin,\nthose who boast arrogantly the moment my foot slips.”",
+      "exegetical_note": "MT 38:17 [EV 38:16]; Swete 37:17 (ὅτι εἶπα Μή ποτε ἐπιχαρῶσίν μοι οἱ ἐχθροί μου, καὶ ἐν τῷ σαλευθῆναι πόδας μου ἐπ᾽ ἐμὲ ἐμεγαλορημόνησαν.). Opens with elliptical negative wish פֶּן־יִשְׂמְחוּ־לִי (‘lest they rejoice/gloat over me,’ H6435 + H8055; Swete supplies explicit subject οἱ ἐχθροί μου ‘my enemies’). Idiomatic Hiphil הִגְדִּילוּ עָלַי (‘magnify themselves / boast arrogantly against me,’ גָּדַל H1431; cf. Ps 35:26; 55:13) describes foes waiting for בְּמוֹט רַגְלִי (‘when my foot slips/totters,’ מוֹט H4131)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-38-P3",
+      "is_poetry": true,
+      "analytical": "For I [am] ready for stumbling,\nand my pain [is] before me continually.",
+      "literary": "For I am on the verge of falling,\nand my pain never leaves my presence.",
+      "dynamic": "For I am about to collapse,\nand my pain never leaves my sight.",
+      "exegetical_note": "MT 38:18 [EV 38:17]; Swete 37:18 (ὅτι ἐγὼ εἰς μάστιγας ἕτοιμος, καὶ ἡ ἀλγηδών μου ἐνώπιόν μου διὰ παντός.). Opens the concluding section (vv. 18–23) with rare noun לְצֶלַע (צֶלַע, ‘limping, stumbling, downfall,’ H6761, 3× OT: here, Ps 35:15, and Jer 20:10; distinct from homograph צֵלָע ‘rib/side,’ H6763) governed by Niphal participle נָכוֹן (‘ready, poised for,’ כּוּן H3559). Swete 37:18 renders εἰς μάστιγας (‘for scourges/lashes’), echoing the wound imagery of vv. 4–6. מַכְאוֹבִי (‘my pain, sorrow,’ H4341) remains נֶגְדִּי תָמִיד (‘before me continually,’ H8548)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PSA-38-P3",
+      "is_poetry": true,
+      "analytical": "Indeed, my iniquity I declare;\nI am anxious because-of my sin.",
+      "literary": "Indeed, I confess my iniquity;\nI am deeply troubled over my sin.",
+      "dynamic": "Yes, I openly confess my guilt;\nI am weighed down with sorrow over my sin.",
+      "exegetical_note": "MT 38:19 [EV 38:18]; Swete 37:19 (ὅτι τὴν ἀνομίαν μου ἀναγγελῶ, καὶ μεριμνήσω ὑπὲρ τῆς ἁμαρτίας μου.). Concise five-token penitential climax echoing vv. 4–5 (עֲוֺנִי ‘my iniquity,’ H5771; חַטָּאתִי ‘my sin,’ H2403). Hiphil אַגִּיד (נָגַד, ‘declare openly, confess,’ H5046; cf. Ps 32:5) pairs with Qal אֶדְאַג (דָּאַג, ‘be anxious, sorrowfully troubled,’ H1672), voicing heartfelt repentance rather than mere dread of pain."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PSA-38-P3",
+      "is_poetry": true,
+      "analytical": "Yet my enemies [are] living [vigorous], they have grown-mighty;\nand those-hating me [with] falsehood have multiplied.",
+      "literary": "Yet my adversaries thrive in living strength;\nmany are the ones who hate me through falsehood.",
+      "dynamic": "Meanwhile, my enemies are full of vigor and power,\nand crowds of people hate me for no honest reason.",
+      "exegetical_note": "MT 38:20 [EV 38:19]; Swete 37:20 (οἱ δὲ ἐχθροί μου ζῶσιν καὶ κεκραταίωνται ὑπὲρ ἐμέ, καὶ ἐπληθύνθησαν οἱ μισοῦντές με ἀδίκως·). Contrasts the psalmist’s failing vitality (vv. 11, 18) with MT’s striking predicate חַיִּים (‘living, vigorous, full of life,’ H2416; matched by Swete ζῶσιν) alongside עָצֵמוּ (‘have grown mighty/numerous,’ H6105) and רַבּוּ (‘have multiplied,’ H7231). Some modern scholars conjecture חִנָּם (‘without cause,’ H2600) in place of חַיִּים to match adverbial שָׁקֶר (‘wrongfully, with falsehood,’ H8267, cf. Ps 35:19; 69:5), but MT חַיִּים is unanimously supported by ancient witnesses and sharpens the contrast with the dying psalmist."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PSA-38-P3",
+      "is_poetry": true,
+      "analytical": "And those-repaying evil in-place-of good\nact-as-adversaries-against me in-return-for my pursuing good.",
+      "literary": "Those who trade evil in place of good\nturn hostile because I pursue the good.",
+      "dynamic": "Those who pay back evil in return for kindness\nturn fiercely against me simply because I pursue what is good.",
+      "exegetical_note": "MT 38:21 [EV 38:20]; Swete 37:21 (οἱ ἀνταποδιδόντες κακὰ ἀντὶ ἀγαθῶν ἐνδιέβαλλόν με, ἐπεὶ κατεδίωκον δικαιοσύνην.). Contains the sole Masoretic Ketiv/Qere pair in Psalm 38: Ketiv רדופי (plene Qal infinitive construct spelling) vs. Qere רָדְפִי (standard vocalized Qal infinitive construct with 1cs suffix of רָדַף, ‘my pursuing [good],’ H7291; primary tiers follow Qere). Denominative verb יִשְׂטְנוּנִי (שָׂטַן, ‘act as adversary, accuse, oppose,’ H7853, 6× OT, cognate with שָׂטָן; Swete ἐνδιέβαλλόν με ‘slandered me’) underscores the malice of those returning רָעָה תַּחַת טוֹבָה (‘evil in place of good,’ cf. Ps 35:12)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "PSA-38-P3",
+      "is_poetry": true,
+      "analytical": "Do not forsake me, YHWH;\nmy God, do not be-far from me!",
+      "literary": "Do not leave me abandoned, Yahweh;\nmy God, do not stand far from me!",
+      "dynamic": "Do not abandon me, Yahweh;\nmy God, do not keep your distance from me!",
+      "exegetical_note": "MT 38:22 [EV 38:21]; Swete 37:22 (μὴ ἐνκαταλίπῃς με, Κύριε· ὁ θεός μου, μὴ ἀποστῇς ἀπ᾽ ἐμοῦ·). 3rd of 3× H3068 in ch. 38. Urgent paired negative jussives (אַל־תַּעַזְבֵנִי, BDB עָזַב I ‘forsake,’ H5800, answering v. 11’s ‘my strength has forsaken me’; אַל־תִּרְחַק מִמֶּנִּי, רָחַק ‘be far,’ H7368, answering v. 12’s kin standing ‘from afar’—echoing Ps 22:2, 12, 20 and 35:22)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "PSA-38-P3",
+      "is_poetry": true,
+      "analytical": "Hasten to my help,\nLord, my salvation!",
+      "literary": "Hurry to my aid,\nLord, my deliverance!",
+      "dynamic": "Hurry to my rescue,\nLord, the one who saves me!",
+      "exegetical_note": "MT 38:23 [EV 38:22]; Swete 37:23 (πρόσχες εἰς τὴν βοήθειάν μου, κύριε τῆς σωτηρίας μου.). Compact four-token closing plea (kept concise across all three tiers), pairing cohortative-form imperative חוּשָׁה (BDB חוּשׁ I, ‘make haste, hurry,’ H2363, with emphatic paragogic -â; cf. Ps 40:14; 70:2) and לְעֶזְרָתִי (‘to my help,’ H5833) with the psalm’s 3rd occurrence of אֲדֹנָי (‘Lord,’ H136) in apposition to תְּשׁוּעָתִי (‘my salvation/deliverance,’ H8668). Swete 37:23 renders חוּשָׁה as πρόσχες (‘pay heed, attend,’ matching its handling of Ps 40:14)."
+    }
+  ]
+}

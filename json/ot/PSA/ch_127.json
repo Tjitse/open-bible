@@ -1,0 +1,62 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 127,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-127-P1",
+      "title": "Vain Human Labor Versus Yahweh’s Gift of Home and Children",
+      "start_verse": 1,
+      "end_verse": 5
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-127-P1",
+      "is_poetry": true,
+      "analytical": "A song of the ascents. Of Solomon.\nIf YHWH does not build a house,\n[in] emptiness [vain] its builders toil on it;\nif YHWH does not keep a city,\n[in] emptiness [vain] a watchman stays-awake.",
+      "literary": "A song of ascents, of Solomon.\nUnless Yahweh builds a house,\nits builders exhaust themselves to no avail;\nunless Yahweh guards a city,\nthe sentinel keeps vigil to no avail.",
+      "dynamic": "A pilgrim song of ascent, of Solomon.\nUnless Yahweh himself builds a house,\nall the labor of its builders comes to nothing;\nunless Yahweh himself guards a city,\nthe watchman stays awake for nothing.",
+      "exegetical_note": "Masoretic paragraph start; MT 127:1 = EV 127:1 (Category B inline heading + opening poetry; MT=EV 1:1 throughout, Swete 126:1–5 shifts by −1: ᾨδὴ τῶν ἀναβαθμῶν. Ἐὰν μὴ Κύριος οἰκοδομήσῃ οἶκον, εἰς μάτην ἐκοπίασαν οἱ οἰκοδομοῦντες αὐτόν· ἐὰν μὴ Κύριος φυλάξῃ πόλιν, εἰς μάτην ἠγρύπνησεν ὁ φυλάσσων.). WLC marks three Masoretic paseqs (after the first יְהוָה and both occurrences of שָׁוְא). Chapter 127 overview: 5 poetic verses (60 WLC tokens), 3 occurrences of H3068 יְהוָה (vv. 1 [2×], 3). Stands at the exact center (8th of 15) of the Songs of Ascents and is the sole Ascent psalm attributed לִשְׁלֹמֹה (‘Of Solomon,’ H8010; alongside Ps 72:1—notice Swete 126:1 omits the Solomonic attribution!). Structural wordplay on בַיִת (‘house,’ H1004—override OSHB ‘between’!), meaning both a physical dwelling/temple and a family/dynasty (cf. 2 Sam 7:11), bridges the civic/architectural sphere (vv. 1–2) to household children (vv. 3–5). Adverbial שָׁוְא (‘emptiness, futility, in vain,’ H7723, recurring 3× across vv. 1–2) highlights human insufficiency apart from Yahweh’s building (בָּנָה H1129) and guarding (שָׁמַר H8104, echoing the Leitwort of Ps 121; paired with שָׁקַד ‘stay wakeful,’ H8245)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-127-P1",
+      "is_poetry": true,
+      "analytical": "Emptiness [Vain] [is it] for you, early-risers to get-up, late-stayers to sit-down,\neaters of [the] bread of painful-toils;\nfor so he gives to his beloved sleep.",
+      "literary": "It is futile for you to rise before dawn and stay up late into the night,\neating the bread earned by anxious toil,\nfor surely he grants sleep to his beloved.",
+      "dynamic": "It gains you nothing to get up before sunrise and stay awake late at night,\nworking anxiously just to put food on the table,\nfor he freely gives peaceful sleep to those he loves.",
+      "exegetical_note": "MT 127:2 = EV 127:2; Swete 126:2 (εἰς μάτην ἐστὶν ὑμῖν τοῦ ὀρθρίζειν, ἐγείρεσθαι μετὰ τὸ καθῆσθαι, οἱ ἔσθοντες ἄρτον ὀδύνης, ὅταν δῷ τοῖς ἀγαπητοῖς αὐτοῦ ὕπνον.). WLC marks a Masoretic paseq after לָכֶם. Third occurrence of שָׁוְא (‘vain, futile,’ H7723) governs a cascade of three construct participles: מַשְׁכִּימֵי קוּם (‘early-risers to get up,’ H7925 + H6965—override OSHB ‘Leb Qamay’!), מְאַחֲרֵי־שֶׁבֶת (‘late-stayers to sit down [to rest],’ H309 + H3427), and אֹכְלֵי לֶחֶם הָעֲצָבִים (‘eaters of the bread of painful toils,’ H398 + H3899 + H6089, echoing the Edenic toil vocabulary of Gen 3:16–19). Celebrated grammatical crux in Colon 3, כֵּן יִתֵּן לִידִידוֹ שֵׁנָא: (1) לִידִידוֹ (‘to his beloved,’ singular collective H3039; Swete plural τοῖς ἀγαπητοῖς αὐτοῦ) plays unmistakably on Solomon’s God-given covenant name יְדִידְיָהּ (‘Jedidiah, beloved of Yah,’ 2 Sam 12:25); (2) שֵׁנָא (Aramaizing final-aleph spelling of שֵׁנָה ‘sleep,’ H8142) can be construed either as direct object of יִתֵּן (‘surely/so he grants sleep to his beloved,’ matching Swete’s accusative ὕπνον) or as an adverbial accusative of state (‘for he provides for his beloved even in sleep / while they sleep,’ with כֵּן H3651 [not OSHB ‘forasmuch as’!] meaning ‘just so / surely’). Both readings reinforce the same wisdom theology: anxious self-reliance achieves nothing compared with trusting Yahweh’s gift."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-127-P1",
+      "is_poetry": true,
+      "analytical": "Behold, an inheritance of YHWH [are] sons [children];\na reward [is] [the] fruit of the womb.",
+      "literary": "Look: children are an inheritance from Yahweh;\nthe fruit of the womb is a gracious reward.",
+      "dynamic": "Indeed, children are a heritage bestowed by Yahweh;\noffspring from the womb are his generous reward.",
+      "exegetical_note": "MT 127:3 = EV 127:3; Swete 126:3 (ἰδοὺ ἡ κληρονομία Κυρίου υἱοί, ὁ μισθὸς τοῦ καρποῦ τῆς γαστρὸς αὐτῆς.). Third and final occurrence of H3068 יְהוָה in ch. 127. Emphatic הִנֵּה (‘Behold,’ H2009) introduces the second half of the psalm (vv. 3–5), illustrating Yahweh’s ‘building of a house’ through children: נַחֲלַת יְהוָה (‘an inheritance/heritage bestowed by Yahweh,’ H5159 + H3068) parallels שָׂכָר (‘reward, recompense,’ H7939), while plural בָּנִים (‘sons/children,’ H1121) pairs with gender-inclusive פְּרִי הַבָּטֶן (‘fruit of the womb,’ H6529 + H990; cf. Gen 30:2; Deut 7:13; Ps 132:11)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-127-P1",
+      "is_poetry": true,
+      "analytical": "Like arrows in [the] hand of a mighty-warrior,\nso [are] [the] sons of youth.",
+      "literary": "Like arrows in the grip of a mighty warrior,\nso are the children of one’s youth.",
+      "dynamic": "Like sharp arrows held in a skilled warrior’s hand,\nso are the children born while a parent is still young.",
+      "exegetical_note": "MT 127:4 = EV 127:4; Swete 126:4 (ὡσεὶ βέλη ἐν χειρὶ δυνατοῦ, οὕτως οἱ υἱοὶ τῶν ἐκτετιναγμένων.). Vivid martial simile comparing בְּנֵי הַנְּעוּרִים (‘sons/children of one’s youth,’ H1121 + H5271—children born early in life who reach vigorous adulthood while their father still needs defense and support, contrasting with ‘a son of old age’ in Gen 37:3) to חִצִּים בְּיַד־גִּבּוֹר (‘arrows in the hand of a mighty warrior,’ H2671 + H3027 + H1368; override OSHB ‘forasmuch as’ on כֵּן H3651). Striking Swete LXX reading: οἱ υἱοὶ τῶν ἐκτετιναγμένων (‘the sons of those who were shaken out/exiled’) derived the consonants of הַנְּעוּרִים from the verb נָעַר (‘shake out’) instead of the noun נְעוּרִים (‘youth’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-127-P1",
+      "is_poetry": true,
+      "analytical": "Blessed [is] the strong-man who has filled his quiver from them!\nThey will not be-put-to-shame when they speak with enemies in the gate.",
+      "literary": "Blessed is the man whose quiver is filled with them!\nThey will not be put to shame when they contend with adversaries at the city gate.",
+      "dynamic": "How fortunate is the man whose quiver is full of them!\nHe and his family will never be humiliated when they confront opponents in the public court at the city gate.",
+      "exegetical_note": "MT 127:5 = EV 127:5; Swete 126:5 (μακάριος ὃς πληρώσει τὴν ἐπιθυμίαν αὐτοῦ ἐξ αὐτῶν· οὐ καταισχυνθήσεται, ὅταν λαλῶσι τοῖς ἐχθροῖς αὐτῶν ἐν πύλῃ.). Beatitude אַשְׁרֵי הַגֶּבֶר (‘Blessed is the man,’ H835 + H1397; linking directly to Ps 128:1, 4!) extends the archery image of v. 4 with אַשְׁפָּתוֹ (‘his quiver,’ H827; contrast Swete τὴν ἐπιθυμίαν αὐτοῦ ‘his desire’ and singular verb οὐ καταισχυνθήσεται). Plural verbs לֹא־יֵבֹשׁוּ (‘they will not be put to shame,’ H954) and יְדַבְּרוּ אֶת־אוֹיְבִים בַּשָּׁעַר (‘when they speak/contend with enemies in the gate,’ H1696 + preposition אֵת H854 + H341 + H8179) picture father and grown sons standing united at the city gate—ancient Israel’s civic courtroom and assembly plaza (cf. Ruth 4:1–11; Prov 31:23)—ensuring justice and protection against predatory litigants."
+    }
+  ]
+}

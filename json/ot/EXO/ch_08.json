@@ -1,0 +1,281 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 8,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-08-P1",
+      "title": "Second Plague: Frogs Cover Egypt",
+      "start_verse": 1,
+      "end_verse": 11
+    },
+    {
+      "id": "EXO-08-P2",
+      "title": "Third Plague: Gnats and the Finger of God",
+      "start_verse": 12,
+      "end_verse": 15
+    },
+    {
+      "id": "EXO-08-P3",
+      "title": "Fourth Plague: Swarms of Insects and Goshen Spared",
+      "start_verse": 16,
+      "end_verse": 28
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-08-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Say to Aaron, ‘Stretch out your hand with your staff over the rivers, over the canals, and over the ponds, and bring up the frogs over [the] land of Egypt.’”",
+      "literary": "Then Yahweh said to Moses, “Say to Aaron, ‘Stretch out your hand with your staff over the rivers, over the canals, and over the ponds, and bring up frogs over the land of Egypt.’”",
+      "dynamic": "Then Yahweh said to Moses, “Tell Aaron, ‘Stretch out your hand with your staff over the rivers, canals, and marshes, and cause frogs to come up over the land of Egypt.’”",
+      "exegetical_note": "WLC opens a paragraph break launching Exodus 8 and the execution of the Second Plague (Frogs). CRITICAL VERSIFICATION & SWETE LXX OFFSET ALERT: Because Swete LXX and standard English Bibles place MT 7:26–29 at 8:1–4, EVERY verse in MT Exodus 8 (8:1–28) corresponds to Swete LXX 8:(v+4) (8:5–32)—so MT 8:1 = Swete LXX 8:5 (which adds τῷ ἀδελφῷ σου ‘your brother’ after Aaron and omits ‘over the land of Egypt’). All LXX citations throughout ch. 8 below reflect true aligned Swete LXX 8:5–32. DIVINE-NAME AUDIT FOR EXODUS 8: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs 20× (vv. 1, 4 bis, 6, 8, 9, 11, 12, 15, 16 bis, 18, 20, 22, 23, 24, 25 bis, 26, 27); H430 (אֱלֹהִים, ‘God’) occurs 6× (vv. 6, 15, 21, 22, 23, 24); zero H3069, H3050, or H136 tokens. VERIFIED QUMRAN DSS BOUNDS FOR EXODUS 8: 4QpaleoExodᵐ (4Q22, DJD IX) is strictly extant at MT 8:1 and 8:12–27 (lacunose at 8:2–11, 28); 4QpaleoGen-Exodˡ (4Q11, DJD IX) is strictly extant at MT 8:17–19 and 8:23–25; 4QGen-Exodᵃ (4Q1, DJD XII) is strictly extant at MT 8:20–22; 4QExodᵇ (4Q13) is completely lacunose in ch. 8. 1st of 20× H3068 tokens in ch. 8. Override automated gloss ‘forasmuch as’ on all 4× עַל (H5921, ‘over’). Locked glossary מַטֶּה (H4294, ‘staff’) and אֶרֶץ (H776, ‘land’). Hiphil imperative וְהַעַל (עָלָה H5927, ‘cause to come up / bring up’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-08-P1",
+      "is_poetry": false,
+      "analytical": "So Aaron stretched out his hand over [the] waters of Egypt, and the frog [collective: frogs] came up and covered [the] land of Egypt.",
+      "literary": "So Aaron stretched out his hand over the waters of Egypt, and the frogs came up and covered the land of Egypt.",
+      "dynamic": "So Aaron stretched out his hand over the waters of Egypt, and countless frogs came up and blanketed the land.",
+      "exegetical_note": "MT 8:2 = Swete LXX 8:6. Override automated gloss ‘forasmuch as’ on עַל (H5921, ‘over’). Locked glossary אֶרֶץ (H776, ‘land’). GRAMMATICAL NOTE: MT switches from plural הַצְפַרְדְּעִים (v. 1) to collective feminine singular הַצְּפַרְדֵּעַ (‘the frog [horde]’) with feminine singular verbs וַתַּעַל … וַתְּכַס (‘came up and covered’—giving the vivid impression of one unbroken, undulating carpet of amphibians, echoed in Ps 78:45). Swete LXX 8:6 preserves a doublet reflecting both Aaron’s action and MT’s collective singular: καὶ ἀνήγαγεν τοὺς βατράχους· καὶ ἀνεβιβάσθη ὁ βάτραχος (‘and he brought up the frogs; and the frog was brought up’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-08-P1",
+      "is_poetry": false,
+      "analytical": "And the magicians [lector-priests] did so by their secret-arts, and they brought up the frogs over [the] land of Egypt.",
+      "literary": "But the magicians did the same by their secret arts and brought up frogs upon the land of Egypt.",
+      "dynamic": "Yet the Egyptian magicians did the same thing through their secret arts, bringing up still more frogs onto the land of Egypt.",
+      "exegetical_note": "MT 8:3 = Swete LXX 8:7 (which expands הַחַרְטֻמִּים to οἱ ἐπαοιδοὶ τῶν Αἰγυπτίων ‘the enchanters of the Egyptians’). Override automated glosses ‘forasmuch as’ on כֵּן (H3651, ‘so’) and עַל (H5921, ‘over/upon’). Locked glossary עָשָׂה (H6213) and אֶרֶץ (H776). Uses בְּלָטֵיהֶם (לָט H3909, ‘by their secret arts,’ matching 7:22 and 8:14). As in the First Plague (7:22), Pharaoh’s court magicians can only worsen Egypt’s misery—they prove powerless to reverse the plague, forcing Pharaoh to turn to Yahweh in v. 4."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-08-P1",
+      "is_poetry": false,
+      "analytical": "Then Pharaoh summoned Moses and Aaron and said, “Entreat YHWH that he may remove the frogs from me and from my people, and I will send away the people that they may sacrifice to YHWH.”",
+      "literary": "Then Pharaoh summoned Moses and Aaron and said, “Plead with Yahweh to take away the frogs from me and from my people, and I will let the people go to sacrifice to Yahweh.”",
+      "dynamic": "Then Pharaoh summoned Moses and Aaron and said, “Plead with Yahweh to remove these frogs from me and my people, and I will let the people go to offer sacrifices to Yahweh.”",
+      "exegetical_note": "MT 8:4 = Swete LXX 8:8 (which inserts περὶ ἐμοῦ ‘for me’ and replaces the first ‘the people’ with αὐτούς ‘them’). TWO H3068 TOKENS (2nd and 3rd of 20× in ch. 8: יְהוָה bis). Override homograph gloss ‘kinsman’ on both tokens of עַם (H5971a, ‘people’). FIRST OCCURRENCE OF עָתַר IN EXODUS: Hiphil imperative הַעְתִּירוּ (H6279, ‘entreat / plead / intercede,’ occurring 8× across Exod 8–10—6× Hiphil at 8:4, 5, 24, 25; 9:28; 10:17 and 2× Qal at 8:26; 10:18—exclusively in Pharaoh’s plague negotiations). Pharaoh’s cohortative וַאֲשַׁלְּחָה (‘and I will surely let go’) marks his very first verbal concession—now acknowledging Yahweh by name after asking ‘Who is Yahweh?’ in 5:2!"
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-08-P1",
+      "is_poetry": false,
+      "analytical": "And Moses said to Pharaoh, “Have-the-honor over me: for when shall I entreat for you and for your servants and for your people, to cut off the frogs from you and from your houses? Only in the Nile shall they remain.”",
+      "literary": "Moses said to Pharaoh, “Be pleased to tell me when I should plead for you, for your officials, and for your people, so that the frogs may be cut off from you and from your houses and remain only in the Nile.”",
+      "dynamic": "Moses replied to Pharaoh, “I give you the honor of setting the time: when would you like me to pray for you, your officials, and your people, so that the frogs are cleared away from you and your homes and left only in the Nile?”",
+      "exegetical_note": "MT 8:5 = Swete LXX 8:9. CRITICAL OSHB HOMOGRAPH OVERRIDE: Token 4 הִתְפָּאֵר (Hithpael imperative of פָּאַר I H6286a, ‘glorify yourself / have the honor over me’) prints automated homograph gloss ‘go over the boughs’ (H6286b)! Paired with עָלַי (‘over me’), this courtly Hebrew idiom means ‘Take the honor over me / Be pleased to appoint for me’ (rendered Τάξαι πρὸς μέ ‘Appoint to me’ in Swete LXX 8:9): Moses cedes the choice of timing to Pharaoh so the plague’s exact, on-schedule cessation proves Yahweh’s sovereign control rather than natural coincidence. Also override OSHB glosses on עָלַי (H5921), עַמְּךָ (H5971a, ‘your people’), בָּתֶּיךָ (H1004a, ‘your houses’), and רַק (H7535, ‘only’). Locked glossary כָּרַת (H3772, Hiphil לְהַכְרִית ‘to cut off / destroy’) and עֶבֶד (H5650, ‘servants/officials’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-08-P1",
+      "is_poetry": false,
+      "analytical": "And he said, “For tomorrow.” And he said, “According to your word, in order that you may know that there is none like YHWH our God.",
+      "literary": "He said, “Tomorrow.” Moses said, “Be it as you say, so that you may know that there is no one like Yahweh our God.",
+      "dynamic": "“Tomorrow,” Pharaoh answered. Moses said, “It will happen just as you say, so that you may know there is no one like Yahweh our God.",
+      "exegetical_note": "MT 8:6 = Swete LXX 8:10 (which omits אֱלֹהֵינוּ ‘our God,’ reading οὐκ ἔστιν ἄλλος πλὴν Κυρίου ‘there is no other besides the Lord’). 4th of 20× H3068 tokens in ch. 8 (יְהוָה), paired with 1st of 6× H430 tokens (אֱלֹהֵינוּ ‘our God,’ overriding OSHB gloss). Locked glossary דָּבָר (H1697, כִּדְבָרְךָ ‘according to your word’). Pharaoh’s startling choice לְמָחָר (‘For tomorrow’)—enduring one more night of frogs, perhaps hoping they might subside naturally before Moses acts—sets up Moses’s confession of divine incomparability כִּי־אֵין כַּיהוָה אֱלֹהֵינוּ (‘that there is no one like Yahweh our God,’ anticipating 9:14 and 15:11)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-08-P1",
+      "is_poetry": false,
+      "analytical": "And the frogs shall depart from you and from your houses and from your servants and from your people; only in the Nile shall they remain.”",
+      "literary": "The frogs shall depart from you, from your houses, from your officials, and from your people; only in the Nile shall they remain.”",
+      "dynamic": "The frogs will leave you, your houses, your officials, and your people; they will remain only in the Nile.”",
+      "exegetical_note": "MT 8:7 = Swete LXX 8:11 (which adds καὶ ἐκ τῶν ἐπαύλεων ‘and from the courtyards,’ harmonizing forward to v. 9). Override automated glosses on בָּתֶּיךָ (H1004a, ‘your houses’), עַמֶּךָ (H5971a, ‘your people’), and רַק (H7535, ‘only’). Locked glossary עֶבֶד (H5650, ‘servants/officials’). Qal weqatal וְסָרוּ (סוּר H5493, ‘depart / turn aside’) and feminine plural Niphal תִּשָּׁאַרְנָה (שָׁאַר H7604, ‘remain,’ matching v. 5) close Moses’s pledge."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-08-P1",
+      "is_poetry": false,
+      "analytical": "So Moses and Aaron went out [sg.] from Pharaoh’s presence, and Moses cried out to YHWH concerning [the] matter of the frogs that he had set upon Pharaoh.",
+      "literary": "So Moses and Aaron went out from Pharaoh’s presence, and Moses cried out to Yahweh concerning the frogs that he had brought upon Pharaoh.",
+      "dynamic": "After Moses and Aaron left Pharaoh’s presence, Moses cried out to Yahweh about the frogs he had sent upon Pharaoh.",
+      "exegetical_note": "MT 8:8 = Swete LXX 8:12 (which reads περὶ τοῦ ὁρισμοῦ τῶν βατράχων, ὡς ἐτάξατο Φαραώ ‘concerning the appointed time of the frogs, as Pharaoh had appointed,’ taking דְּבַר as ‘appointment’ and Pharaoh as subject of שָׂם). 5th of 20× H3068 tokens in ch. 8 (יְהוָה). Override automated gloss ‘forasmuch as’ on עַל (H5921, ‘concerning’); locked glossary דָּבָר (H1697, עַל־דְּבַר ‘concerning the matter of’). Singular verb וַיֵּצֵא precedes compound subject ‘Moses and Aaron’ (as in 7:6, 10), then narrows to Moses alone crying out earnestly (וַיִּצְעַק, צָעַק H6817, stronger than עָתַר ‘entreat’ in vv. 4–5). In MT, the subject of אֲשֶׁר־שָׂם לְפַרְעֹה (‘that he had brought/set upon Pharaoh’) is Yahweh (or Moses’s appointed agreement with Pharaoh, as LXX interprets)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-08-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH did according to [the] word of Moses; and the frogs died out of the houses, out of the courtyards, and out of the fields.",
+      "literary": "And Yahweh did according to the word of Moses; the frogs died in the houses, in the courtyards, and in the fields.",
+      "dynamic": "Yahweh did just as Moses asked. The frogs died everywhere—inside the houses, in the courtyards, and across the open fields.",
+      "exegetical_note": "MT 8:9 = Swete LXX 8:13 (matching MT closely). 6th of 20× H3068 tokens in ch. 8 (יְהוָה). Override homograph gloss ‘between’ on הַבָּתִּים (H1004a, ‘the houses’). Locked glossary עָשָׂה (H6213, ‘did’) and דָּבָר (H1697, כִּדְבַר ‘according to the word of’). Striking phrase וַיַּעַשׂ יְהוָה כִּדְבַר מֹשֶׁה (‘Yahweh did according to the word of Moses,’ repeated in v. 27) reverses the usual ‘Moses did as Yahweh commanded’ (7:6, 10, 20), vindicating Moses’s prophetic authority before Pharaoh. Constructive preposition מִן (‘out of / from’) with וַיָּמֻתוּ (‘died’) expresses pregnant sense: the frogs died and were cleared out of houses, courtyards (חֲצֵרֹת H2691), and open fields (שָׂדֹת H7704)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-08-P1",
+      "is_poetry": false,
+      "analytical": "And they piled them up [in] heaps [upon] heaps, and the land stank.",
+      "literary": "They piled them in heaps upon heaps, and the land stank.",
+      "dynamic": "The Egyptians piled the dead frogs into countless heaps, and the entire land reeked.",
+      "exegetical_note": "MT 8:10 = Swete LXX 8:14 (καὶ συνήγαγον αὐτοὺς θιμωνιὰς θιμωνιάς, καὶ ὤζεσεν ἡ γῆ). Locked glossary אֶרֶץ (H776, ‘land’). Distributive repetition חֳמָרִם חֳמָרִם (‘heaps upon heaps / countless heaps,’ חֹמֶר III H2563c ‘heap’—genuinely ‘heaps’ here, contrasting with homograph חֹמֶר I H2563a ‘mortar/clay’ in 1:14!). Verb וַתִּבְאַשׁ (בָּאַשׁ H887, ‘stank’) echoes the rotting Nile of Plague 1 (7:18, 21), underlining the graphic physical reality of the amphibians’ sudden mass death."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-08-P1",
+      "is_poetry": false,
+      "analytical": "But Pharaoh saw that there was relief [respite], and he made-heavy [dull] his heart and did not listen to them, just as YHWH had spoken.",
+      "literary": "But when Pharaoh saw that there was relief, he made his heart heavy and would not listen to them, just as Yahweh had spoken.",
+      "dynamic": "Yet as soon as Pharaoh saw that relief had come, he made his heart unresponsive and refused to listen to Moses and Aaron, just as Yahweh had foretold.",
+      "exegetical_note": "MT 8:11 = Swete LXX 8:15 (which softens the active verb into passive ἐβαρύνθη ἡ καρδία αὐτοῦ ‘his heart was weighed down’). 7th of 20× H3068 tokens in ch. 8 (יְהוָה). Rare noun הָרְוָחָה (רְוָחָה H7309, ‘relief / respite / breathing space,’ occurring elsewhere in the OT only at Lam 3:56; cognate with masculine רֶוַח H7305 at Esth 4:14; LXX ἀνάψυξις). HARDNESS-OF-HEART MATRIX (#6 of 20 clauses in Exod 4–14; ROOT 2 of 3): Hiphil infinitive absolute וְהַכְבֵּד (כָּבַד H3513, ‘making heavy/dull’) functions syntactically as a finite verb continuing the preceding wayyiqtol וַיַּרְא (‘and he made heavy his heart’—classic Hebrew infinitive-absolute narrative continuation). Crucially, this is the first clause where PHARAOH himself is explicitly the active agent hardening/weighing down his own heart (repeated at 8:28; 9:34)! Locked glossary שָׁמַע (H8085, ‘listen’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-08-P2",
+      "is_poetry": false,
+      "analytical": "Then YHWH said to Moses, “Say to Aaron, ‘Stretch out your staff and strike [the] dust of the earth, and it shall become gnats in all [the] land of Egypt.’”",
+      "literary": "Then Yahweh said to Moses, “Say to Aaron, ‘Stretch out your staff and strike the dust of the earth, so that it may become gnats throughout the whole land of Egypt.’”",
+      "dynamic": "Then Yahweh said to Moses, “Tell Aaron, ‘Stretch out your staff and strike the dust on the ground, and throughout the entire land of Egypt the dust will turn into gnats.’”",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 2 (vv. 12–15) and the Third Plague (Gnats). MT 8:12 = Swete LXX 8:16 (which adds τῇ χειρί ‘with your hand’ and expands the final clause to ‘upon both humans and four-footed beasts and in all the land of Egypt,’ harmonizing with v. 13). 8th of 20× H3068 tokens in ch. 8 (יְהוָה). STRUCTURAL PATTERN: Like Plagues 6 (9:8) and 9 (10:21), every third plague in the nine-plague cycle strikes WITHOUT advance warning to Pharaoh! Locked glossary מַטֶּה (H4294, ‘staff’), עָפָר (H6083, ‘dust’), and אֶרֶץ (H776, ‘earth/land’). Noun כִּנִּם (H3654, ‘gnats / biting midges’; Swete LXX σκνῖφες, Egyptian biting sand-flies/mosquitoes, rather than later rabbinic/KJV ‘lice’). Verified Qumran Paleo-Hebrew scroll 4QpaleoExodᵐ (4Q22, DJD IX) resumes its ch. 8 coverage here (extant MT 8:12–27)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-08-P2",
+      "is_poetry": false,
+      "analytical": "And they did so; and Aaron stretched out his hand with his staff and struck [the] dust of the earth, and the gnat-swarm [sg.] came upon humankind and upon beast; all [the] dust of the earth became gnats in all [the] land of Egypt.",
+      "literary": "And they did so: Aaron stretched out his hand with his staff and struck the dust of the earth, and gnats came upon both people and animals. All the dust of the earth became gnats throughout the whole land of Egypt.",
+      "dynamic": "They carried out his command. Aaron stretched out his hand with his staff and struck the dust of the ground, and gnats swarmed over both people and livestock. All the dust across the entire land of Egypt turned into gnats.",
+      "exegetical_note": "MT 8:13 = Swete LXX 8:17 (which omits opening וַיַּעֲשׂוּ־כֵן ‘And they did so’). Override automated gloss ‘forasmuch as’ on כֵּן (H3651, ‘so’). Locked glossary עָשָׂה (H6213), מַטֶּה (H4294), עָפָר (H6083, ‘dust’ bis), אָדָם (H120, ‘humankind / people’), and אֶרֶץ (H776, ‘earth/land’ 3×). Notice MT alternates collective singular הַכִּנָּם (taking feminine singular verb וַתְּהִי, as in v. 14) with full plural כִנִּים (‘gnats’). Turning Egypt’s very soil (the domain of the earth-god Geb) into tormenting insects deepens the assault on creation’s order. Extant in 4QpaleoExodᵐ (4Q22)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-08-P2",
+      "is_poetry": false,
+      "analytical": "And the magicians [lector-priests] did so by their secret-arts to bring forth the gnats, but they were not able; and the gnat-swarm [sg.] was upon humankind and upon beast.",
+      "literary": "The magicians tried by their secret arts to bring forth gnats, but they could not; and the gnats remained upon both people and animals.",
+      "dynamic": "The Egyptian magicians tried to produce gnats with their secret arts, but they failed completely, and the gnats stayed on both people and livestock.",
+      "exegetical_note": "MT 8:14 = Swete LXX 8:18 (matching MT closely). Override automated gloss ‘forasmuch as’ on כֵּן (H3651, ‘so’). Locked glossary עָשָׂה (H6213) and אָדָם (H120). Conative wayyiqtol וַיַּעֲשׂוּ־כֵן … לְהוֹצִיא (‘did so [i.e., attempted the same] to bring forth’) meets its abrupt limit in וְלֹא יָכֹלוּ (‘but they were not able’): Egypt’s ritual experts reach the boundary of their craft, never again able to replicate a single plague (and themselves struck down by boils in Plague 6, 9:11). Extant in 4Q22."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-08-P2",
+      "is_poetry": false,
+      "analytical": "Then the magicians [lector-priests] said to Pharaoh, “This [is] [the] finger of God!” Yet [the] heart of Pharaoh grew-firm [hard], and he did not listen to them, just as YHWH had spoken.",
+      "literary": "Then the magicians said to Pharaoh, “This is the finger of God!” Yet Pharaoh’s heart grew hard, and he would not listen to them, just as Yahweh had spoken.",
+      "dynamic": "Then the magicians told Pharaoh, “This is the finger of God!” Even so, Pharaoh’s heart stayed unyielding, and he refused to listen to Moses and Aaron, just as Yahweh had foretold.",
+      "exegetical_note": "MT 8:15 = Swete LXX 8:19 (Δάκτυλος θεοῦ ἐστὶν τοῦτο· καὶ ἐσκληρύνθη ἡ καρδία Φαραώ). 9th of 20× H3068 tokens in ch. 8 (יְהוָה); 2nd of 6× H430 tokens (אֱלֹהִים ‘God,’ overriding OSHB gloss). PENTATEUCHAL QERE PERPETUUM: Token 7 הִוא (epicene consonantal הוא pointed feminine hîʾ to agree with feminine אֶצְבַּע ‘finger’; 2nd of 4× in Exod 1–15 alongside 3:8; 12:15, 19). Famous confession אֶצְבַּע אֱלֹהִים הִוא (‘This is the finger of God!’—speaking from the Egyptian priests’ perspective, anarthrous אֱלֹהִים can mean ‘God’ or ‘divine power/a god,’ later applied directly to Yahweh’s Sinai tablets in 31:18 and echoed by Jesus in Luke 11:20 ἐν δακτύλῳ θεοῦ). HARDNESS-OF-HEART MATRIX (#7 of 20 clauses in Exod 4–14; ROOT 1 of 3): Qal intransitive וַיֶּחֱזַק (חָזַק H2388, ‘grew firm/hard,’ with Pharaoh’s heart as subject, matching 7:13, 22). Locked glossary שָׁמַע (H8085). Extant in 4Q22."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-08-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Rise early in the morning and station yourself before Pharaoh—behold, he [is] going out to the water—and say to him, ‘Thus says YHWH: “Send away my people, that they may serve me.",
+      "literary": "Then Yahweh said to Moses, “Rise early in the morning and stand before Pharaoh as he goes out to the water, and say to him, ‘Thus says Yahweh: “Let my people go, that they may serve me.",
+      "dynamic": "Then Yahweh instructed Moses, “Get up early in the morning and confront Pharaoh as he heads out to the water. Tell him, ‘This is what Yahweh says: “Let my people go so that they may worship me.",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 3 (vv. 16–28) and the second triad of plagues (Plagues 4–6), opening just like Plague 1 (7:15) with a dawn confrontation by the Nile. MT 8:16 = Swete LXX 8:20 (which adds ἐν τῇ ἐρήμῳ ‘in the wilderness’ after ‘serve me,’ harmonizing to 7:16). TWO H3068 TOKENS (10th and 11th of 20× in ch. 8: יְהוָה bis). Override homograph gloss ‘kinsman’ on עַמִּי (H5971a, ‘my people’). Locked glossary עָבַד (H5647, ‘serve/worship’). Paired imperatives הַשְׁכֵּם בַּבֹּקֶר וְהִתְיַצֵּב (‘rise early in the morning and station yourself,’ שָׁכַם H7925 + Hithpael יָצַב H3320) recur identically to open Plague 7 (9:13), establishing the symmetrical 3×3 architecture of Plagues 1–9. Extant in 4Q22."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-08-P3",
+      "is_poetry": false,
+      "analytical": "For if you [are] not sending away my people, behold, I [am] sending loose upon you and upon your servants and upon your people and into your houses the swarm [of insects]; and [the] houses of [the] Egyptians shall be full of the swarm [of insects], and also the ground upon which they [are].",
+      "literary": "For if you do not send my people away, I am about to send swarms of insects upon you, upon your officials, upon your people, and into your houses; the houses of the Egyptians shall be filled with swarms of insects, and even the ground on which they stand.",
+      "dynamic": "If you refuse to send my people away, I will send dense swarms of insects upon you, your officials, your people, and your homes. The houses of the Egyptians will be packed with swarms of insects, and even the ground beneath their feet will be covered with them.",
+      "exegetical_note": "MT 8:17 = Swete LXX 8:21. Override automated glosses on עַמִּי/עַמְּךָ (H5971a, ‘people’), בָתֶּיךָ/בָּתֵּי (H1004a, ‘houses’), and עָלֶיהָ (H5921, ‘upon it’). Locked glossary עֶבֶד (H5650, ‘servants/officials’) and אֲדָמָה (H127, ‘ground/soil,’ distinct from אֶרֶץ ‘land’ in v. 18). MEASURE-FOR-MEASURE WORDPLAY ON שָׁלַח (H7971): Piel participle מְשַׁלֵּחַ (‘sending away / releasing’ Israel) is answered directly by Hiphil participle מַשְׁלִיחַ (‘sending loose / unleashing’ the swarm)—because Pharaoh will not send Israel out, Yahweh sends the swarm in! Collective noun עָרֹב (H6157, ‘swarm / mixture [of biting insects]’; Swete LXX κυνόμυια ‘dog-fly / biting gadfly’; Ps 78:45 notes it devoured them). Both 4QpaleoGen-Exodˡ (4Q11, beginning its ch. 8 coverage at MT 8:17–19) and 4QpaleoExodᵐ (4Q22) are extant here."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-08-P3",
+      "is_poetry": false,
+      "analytical": "Yet I will set apart on that day [the] land of Goshen, upon which my people [are] standing [dwelling], so that there shall not be a swarm [of insects] there, in order that you may know that I [am] YHWH in [the] midst of the land [earth].",
+      "literary": "But on that day I will set apart the land of Goshen, where my people dwell, so that no swarms of insects shall be there, that you may know that I, Yahweh, am in the midst of the land.",
+      "dynamic": "On that day, however, I will set apart the region of Goshen, where my people live, so that no swarms of insects will enter there. In this way you will know that I am Yahweh, present right in the heart of this land.",
+      "exegetical_note": "MT 8:18 = Swete LXX 8:22 (which renders וְהִפְלֵיתִי as παραδοξάσω ‘I will deal wondrously with,’ linking פָּלָה to פָּלָא, and expands בְּקֶרֶב הָאָרֶץ to ὁ κύριος πάσης τῆς γῆς ‘the Lord of all the earth’). 12th of 20× H3068 tokens in ch. 8 (יְהוָה). Override automated glosses on עַמִּי (H5971a, ‘my people’) and עָלֶיהָ (H5921, ‘upon it’). Locked glossary אֶרֶץ (H776, ‘land/earth’ bis). Hiphil weqatal וְהִפְלֵיתִי (פָּלָה H6395, ‘set apart / make wonderfully distinct,’ recurring at 9:4; 11:7) marks a pivotal escalation: from Plague 4 onward, Yahweh explicitly shields Israel’s settlement in Goshen (Gen 45:10; 47:27) from the plagues, demonstrating that Yahweh is not a distant desert deity but sovereign ruler בְּקֶרֶב הָאָרֶץ (‘in the very midst of the land/earth’). Extant in 4Q11 and 4Q22."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-08-P3",
+      "is_poetry": false,
+      "analytical": "And I will put a separation [lit. redemption/deliverance] between my people and between your people; tomorrow this sign shall be.”’”",
+      "literary": "I will set a distinction between my people and your people. Tomorrow this sign shall take place.”’”",
+      "dynamic": "I will make a clear separation between my people and your people. This sign will take place tomorrow.”’”",
+      "exegetical_note": "MT 8:19 = Swete LXX 8:23 (καὶ δώσω διαστολὴν ἀνὰ μέσον τοῦ ἐμοῦ λαοῦ καὶ ἀνὰ μέσον τοῦ σοῦ λαοῦ· ἐν δὲ τῇ αὔριον ἔσται τοῦτο ἐπὶ τῆς γῆς, omitting ‘sign’ and adding ‘upon the earth’). Override homograph gloss ‘kinsman’ on both tokens of עַם (H5971a, ‘people’). TEXTUAL & LEXICAL CRUX: MT reads פְדֻת (פְּדוּת H6304, normally ‘ransom / redemption / deliverance’ as in Ps 111:9; 130:7; Isa 50:2), whereas Swete LXX translates διαστολήν (‘distinction / division,’ likely reading פְּלֻת from פָּלָה in v. 18 or פְּרֻת ‘division’). Because Hebrew pairs פְדֻת with בֵּין … וּבֵין (‘between my people and your people’), MT itself conveys a ‘redeeming separation / protective distinction’ setting Israel apart as Yahweh’s ransomed people (preserved transparently in OAV and rendered idiomatically in OLV/ODV). PRE-SAMARITAN TEXTUAL NOTE: Both SP and extant Qumran scroll 4QpaleoExodᵐ (4Q22, DJD IX) insert an execution report after 8:19 recounting Moses and Aaron delivering vv. 16–19 to Pharaoh; MT, Swete LXX, and 4Q11 omit this harmonistic expansion. Extant in 4Q11 (8:17–19) and 4Q22."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-08-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH did so; and a heavy [grievous] swarm [of insects] came into [the] house of Pharaoh and [the] house of his servants, and throughout all [the] land of Egypt the land was being ruined because of the swarm [of insects].",
+      "literary": "Yahweh did so: a heavy swarm of insects poured into Pharaoh’s house and into the houses of his officials, and the whole land of Egypt was ruined by the swarms of insects.",
+      "dynamic": "Yahweh did exactly as he had said. Thick, oppressive swarms of insects invaded Pharaoh’s palace and the homes of his officials, and throughout Egypt the land was devastated by the insects.",
+      "exegetical_note": "MT 8:20 = Swete LXX 8:24 (which renders עָרֹב כָּבֵד as ἡ κυνόμυια πλῆθος ‘the dog-fly in multitude’). 13th of 20× H3068 tokens in ch. 8 (יְהוָה). Override automated glosses on כֵּן (H3651, ‘so’) and both בַּיִת tokens (H1004a, ‘house’). Locked glossary עָשָׂה (H6213), עֶבֶד (H5650), and אֶרֶץ (H776 bis). THEMATIC WORDPLAY: Adjective כָּבֵד (H3515, ‘heavy / grievous’) directly echoes Pharaoh’s ‘heavy’ heart (7:14; 8:11, 28)—Pharaoh’s heavy obstinacy brings heavy devastation upon Egypt! Rare directional-he on a construct noun בֵּיתָה פַרְעֹה (‘into the house of Pharaoh’). Niphal Yiqtol תִּשָּׁחֵת (שָׁחַת H7843, ‘was being ruined/devastated’) portrays ongoing, relentless destruction (anticipating הַמַּשְׁחִית ‘the destroyer’ in 12:23). Both 4QGen-Exodᵃ (4Q1, extant MT 8:20–22) and 4QpaleoExodᵐ (4Q22) are extant here."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-08-P3",
+      "is_poetry": false,
+      "analytical": "Then Pharaoh called to Moses and to Aaron and said, “Go, sacrifice to your God in the land.”",
+      "literary": "Then Pharaoh summoned Moses and Aaron and said, “Go, sacrifice to your God within the land.”",
+      "dynamic": "Then Pharaoh summoned Moses and Aaron and said, “Go ahead and offer sacrifices to your God, right here in this land.”",
+      "exegetical_note": "MT 8:21 = Swete LXX 8:25 (matching MT closely). 3rd of 6× H430 tokens in ch. 8 (לֵאלֹהֵיכֶם ‘to your God,’ overriding OSHB gloss); locked glossary אֶרֶץ (H776, ‘land’). First of Pharaoh’s four escalating bargaining compromises across Plagues 4–9 (compare 8:24 ‘not very far,’ 10:11 ‘men only,’ 10:24 ‘leave your flocks and herds’): Pharaoh tries to keep Israel under Egyptian surveillance by confining their worship בָּאָרֶץ (‘within the land’ of Egypt). Extant in 4Q1 and 4Q22."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-08-P3",
+      "is_poetry": false,
+      "analytical": "And Moses said, “It [is] not right [established] to do so, for [what is] an abomination [detestable-thing] of [the] Egyptians we would sacrifice to YHWH our God! If we sacrifice [the] abomination [detestable-thing] of [the] Egyptians before their eyes, will they not stone us?",
+      "literary": "But Moses said, “It would not be right to do so, for the offerings we sacrifice to Yahweh our God are detestable to the Egyptians. If we sacrifice what is detestable to the Egyptians before their very eyes, will they not stone us?",
+      "dynamic": "Moses answered, “That would not be right, because the sacrifices we offer to Yahweh our God are deeply detestable to the Egyptians. If we offer sacrifices that the Egyptians consider offensive right before their eyes, will they not stone us to death?",
+      "exegetical_note": "MT 8:22 = Swete LXX 8:26 (which turns MT’s rhetorical question וְלֹא יִסְקְלֻנוּ into a declarative statement λιθοβοληθησόμεθα ‘we will be stoned’). 14th of 20× H3068 tokens in ch. 8 (יְהוָה); 4th of 6× H430 tokens (אֱלֹהֵינוּ ‘our God,’ overriding OSHB gloss). TWO OSHB OVERRIDES: (1) token 18 לְעֵינֵיהֶם (עַיִן H5869a, ‘before their eyes’) prints homograph gloss ‘spring; partridge-spring; dragon-spring’; (2) כֵּן (H3651, ‘so’) prints ‘forasmuch as.’ Locked Pentateuch glossary תּוֹעֵבָה (H8441, 2× here: ‘abomination / detestable thing’; Swete LXX βδελύγματα) echoes Gen 43:32 and 46:34, referring to Egyptian religious taboos against slaughtering animals sacred to Egyptian cults (such as bulls, rams, and goats, venerated as manifestations of Apis, Amun, and Khnum). Conditional particle הֵן (‘If’) + unmarked negative rhetorical question וְלֹא יִסְקְלֻנוּ (‘will they not stone us?,’ סָקַל H5619) expects an emphatic ‘Yes!’ Final extant ch. 8 verse of 4QGen-Exodᵃ (4Q1, 8:20–22); also extant in 4Q22."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EXO-08-P3",
+      "is_poetry": false,
+      "analytical": "A journey of three days we must go into the wilderness, and we will sacrifice to YHWH our God just as he says to us.”",
+      "literary": "We must go a three days’ journey into the wilderness and sacrifice to Yahweh our God, just as he commands us.”",
+      "dynamic": "We must travel a three-day journey into the wilderness to sacrifice to Yahweh our God, just as he instructs us.”",
+      "exegetical_note": "MT 8:23 = Swete LXX 8:27 (which moves Κύριος into the closing clause, reading τῷ θεῷ ἡμῶν καθάπερ εἶπεν Κύριος ἡμῖν ‘to our God just as the Lord told us’). 15th of 20× H3068 tokens in ch. 8 (יְהוָה); 5th of 6× H430 tokens (אֱלֹהֵינוּ ‘our God,’ overriding OSHB gloss). Override OSHB homograph gloss ‘mouth’ on בַּמִּדְבָּר (H4057a, ‘into the wilderness’). Fronted adverbial accusative דֶּרֶךְ שְׁלֹשֶׁת יָמִים (‘a journey of three days,’ repeating Yahweh’s exact original mandate from 3:18 and 5:3) leaves no room for Pharaoh’s compromise; closing Yiqtol כַּאֲשֶׁר יֹאמַר אֵלֵינוּ (‘just as he says/directs to us’) underlines Israel’s ongoing, open-ended submission to Yahweh’s instructions. Both 4QpaleoGen-Exodˡ (4Q11, resuming at MT 8:23–25) and 4QpaleoExodᵐ (4Q22) are extant here."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EXO-08-P3",
+      "is_poetry": false,
+      "analytical": "And Pharaoh said, “I will send you away, and you may sacrifice to YHWH your God in the wilderness; only going-far you shall not go-far to walk [go]. Entreat on my behalf.”",
+      "literary": "Pharaoh said, “I will let you go to sacrifice to Yahweh your God in the wilderness; only do not go very far away. Plead for me.”",
+      "dynamic": "Pharaoh replied, “I will let you go into the wilderness to sacrifice to Yahweh your God, as long as you do not go very far away. Now pray for me.”",
+      "exegetical_note": "MT 8:24 = Swete LXX 8:28 (which adds πρὸς Κύριον ‘to the Lord’ after הַעְתִּירוּ בַּעֲדִי ‘plead for me’). 16th of 20× H3068 tokens in ch. 8 (יְהוָה); 6th of 6× H430 tokens (אֱלֹהֵיכֶם ‘your God,’ overriding OSHB gloss). Override automated glosses ‘mouth’ on בַּמִּדְבָּר (H4057a, ‘in the wilderness’) and ‘thin’ on רַק (H7535, ‘only’). Emphatic Hiphil infinitive absolute + Yiqtol construction הַרְחֵק לֹא־תַרְחִיקוּ לָלֶכֶת (רָחַק H7368, ‘going-far you shall not go-far to walk’ = ‘you must not go very far away’) reveals Pharaoh’s second reluctant concession—still desperately clinging to control. Extant in 4Q11 and 4Q22."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EXO-08-P3",
+      "is_poetry": false,
+      "analytical": "And Moses said, “Behold, I [am] going out from your presence, and I will entreat YHWH, and the swarm [of insects] will depart from Pharaoh, from his servants, and from his people tomorrow; only let Pharaoh not add [again] to deceive, so as not to send away the people to sacrifice to YHWH.”",
+      "literary": "Moses said, “As soon as I go out from your presence, I will plead with Yahweh that the swarms of insects may depart from Pharaoh, from his officials, and from his people tomorrow; only Pharaoh must not act deceitfully again by refusing to let the people go to sacrifice to Yahweh.”",
+      "dynamic": "Moses answered, “As soon as I leave your presence, I will pray to Yahweh, and tomorrow the swarms of insects will leave Pharaoh, his officials, and his people. Just make sure Pharaoh does not resort to deceit again by refusing to let the people go to sacrifice to Yahweh.”",
+      "exegetical_note": "MT 8:25 = Swete LXX 8:29 (beyond the end of the unshifted source chapter file; LXX reads πρὸς τὸν θεόν ‘to God’ for the first אֶל־יְהוָה while keeping Κυρίῳ for the second לַיהוָה, and shifts ‘from Pharaoh’ to 2ms ἀπὸ σοῦ ‘from you’). TWO H3068 TOKENS (17th and 18th of 20× in ch. 8: יְהוָה bis). CRITICAL OSHB PAUSAL MIS-TAG: Token 6 מֵעִמָּךְ is tagged HR/R/Sp2fs in automated OSHB morphology, but is NOT feminine singular; it is a standard Tiberian masculine singular pausal form (mēʿimmāk) addressing Pharaoh (‘from your presence / from you’)! Also override automated glosses on עַמּוֹ/הָעָם (H5971a, ‘people’) and רַק (H7535, ‘only’); locked glossary עֶבֶד (H5650, ‘servants/officials’). Notice Moses’s courtly shift from 2ms ‘from your presence’ to 3rd-person royal address (‘from Pharaoh … let Pharaoh not deal deceitfully again’). Prohibitive jussive אַל־יֹסֵף … הָתֵל (יָסַף H3254 + Hiphil infinitive construct of הָתַל H2048, ‘deceive / mock / deal falsely’; LXX ἐξαπατῆσαι) pointedly rebukes Pharaoh’s broken promise from Plague 2 (vv. 4, 11). Final extant ch. 8 verse of 4QpaleoGen-Exodˡ (4Q11, 8:23–25); also extant in 4Q22."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EXO-08-P3",
+      "is_poetry": false,
+      "analytical": "So Moses went out from Pharaoh’s presence and entreated YHWH.",
+      "literary": "So Moses went out from Pharaoh’s presence and pleaded with Yahweh.",
+      "dynamic": "So Moses left Pharaoh’s presence and prayed to Yahweh.",
+      "exegetical_note": "MT 8:26 = Swete LXX 8:30 (ἐξῆλθεν δὲ Μωυσῆς ἀπὸ Φαραὼ καὶ ηὔξατο πρὸς τὸν θεόν, again substituting ‘God’ for MT יְהוָה). 19th of 20× H3068 tokens in ch. 8 (יְהוָה). Unlike vv. 4, 5, 24, and 25 (all Hiphil of עָתַר H6279), Moses’s actual intercession here uses Qal wayyiqtol וַיֶּעְתַּר (‘and he entreated/prayed,’ recurring in 10:18; Gen 25:21) with identical intercessory meaning. Extant in 4QpaleoExodᵐ (4Q22, 8:12–27)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EXO-08-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH did according to [the] word of Moses, and the swarm [of insects] departed from Pharaoh, from his servants, and from his people; not one remained.",
+      "literary": "And Yahweh did according to the word of Moses: the swarms of insects departed from Pharaoh, from his officials, and from his people; not a single one remained.",
+      "dynamic": "Yahweh did just as Moses asked. The swarms of insects withdrew from Pharaoh, his officials, and his people; not a single insect was left behind.",
+      "exegetical_note": "MT 8:27 = Swete LXX 8:31 (ἐποίησεν δὲ Κύριος καθάπερ εἶπεν Μωυσῆς, καὶ περιεῖλεν τὴν κυνόμυιαν ἀπὸ Φαραὼ … καὶ οὐ κατελείφθη οὐδεμία). 20th of 20× H3068 tokens in ch. 8 (יְהוָה). Override homograph gloss ‘kinsman’ on עַמּוֹ (H5971a, ‘his people’). Locked glossary עָשָׂה (H6213), דָּבָר (H1697, כִּדְבַר ‘according to the word of’), and עֶבֶד (H5650). GRAMMATICAL NOTE: WLC/OSHB parses וַיָּסַר (סוּר H5493) as Qal wayyiqtol 3ms (‘and the swarm departed,’ matching Moses’s Qal prediction וְסָר in v. 25), whereas Swete LXX 8:31 περιεῖλεν reads it transitively as Hiphil with Yahweh as subject (‘and he removed the dog-fly’). Total removal לֹא נִשְׁאַר אֶחָד (‘not one remained’) contrasts sharply with Plague 2, where rotting frogs remained piled across the land (v. 10) and living frogs remained in the Nile (vv. 5, 7). Final extant ch. 8 verse of 4QpaleoExodᵐ (4Q22; lacunose at v. 28)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EXO-08-P3",
+      "is_poetry": false,
+      "analytical": "Yet Pharaoh made-heavy [dull] his heart also at this time, and he did not send away the people.",
+      "literary": "Yet Pharaoh made his heart heavy this time also, and he would not let the people go.",
+      "dynamic": "Yet Pharaoh once again made his heart unresponsive and refused to let the people go.",
+      "exegetical_note": "MT 8:28 = Swete LXX 8:32 (καὶ ἐβάρυνεν Φαραὼ τὴν καρδίαν αὐτοῦ καὶ ἐπὶ τοῦ καιροῦ τούτου, καὶ οὐκ ἠθέλησεν ἐξαποστεῖλαι τὸν λαόν—matching MT’s active verb and expanding ‘he did not send away’ to ‘he was unwilling to send away’). Override homograph gloss ‘kinsman’ on הָעָם (H5971a, ‘the people’). HARDNESS-OF-HEART MATRIX (#8 of 20 clauses in Exod 4–14; ROOT 2 of 3): Hiphil wayyiqtol וַיַּכְבֵּד (כָּבַד H3513, ‘made heavy/dull’), once again casting Pharaoh himself as active moral agent weighing down his own heart (matching 8:11 and anticipating 9:34), directly fulfilling Moses’s warning against renewed deceit in v. 25. Zero verified biblical Qumran scrolls survive at MT 8:28."
+    }
+  ]
+}

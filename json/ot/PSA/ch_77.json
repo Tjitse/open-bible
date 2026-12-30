@@ -1,0 +1,218 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 77,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-77-P1",
+      "title": "Sleepless Anguish and Six Piercing Questions of Abandonment",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "PSA-77-P2",
+      "title": "Turning to Remember the Ancient Wonders of Yah",
+      "start_verse": 11,
+      "end_verse": 16
+    },
+    {
+      "id": "PSA-77-P3",
+      "title": "Storm-Theophany at the Red Sea and the Shepherd’s Unseen Path",
+      "start_verse": 17,
+      "end_verse": 21
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-77-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster], according-to Jeduthun. Of Asaph. A psalm [melody].",
+      "literary": "For the choirmaster, according to Jeduthun. Of Asaph. A psalm.",
+      "dynamic": "For the choir director, according to Jeduthun. Of Asaph. A psalm.",
+      "exegetical_note": "Masoretic paragraph start; MT 77:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 77:2–21 = EV 77:1–20; Swete 76:1–21 aligns 1:1 with MT; Swete 76:1 Εἰς τὸ τέλος, ὑπὲρ Ἰδιθούμ· τῷ Ἀσὰφ ψαλμός.). Superscription Masoretic Ketiv/Qere: Ketiv ידיתון (‘Jedithun,’ reflected in Swete Ἰδιθούμ) vs. Qere יְדוּתוּן (‘Jeduthun,’ H3038—the Davidic Levitical music leader alongside Asaph and Heman in 1 Chr 16:41–42; 25:1–6; cf. identical K/Q in Ps 39:1; Ps 62:1 reads עַל־יְדוּתוּן without K/Q). Primary tiers follow Qere ‘Jeduthun.’ Fifth psalm of the Book III Asaph Elohistic collection (אֱלֹהִים 6×, אֵל 3×, אֲדֹנָי 2×, 0× H3068, and 1× poetic divine name יָהּ at v. 12)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-77-P1",
+      "is_poetry": true,
+      "analytical": "My voice [goes] to God, and I cry-aloud;\nmy voice [goes] to God, that he may give-ear to me.",
+      "literary": "I lift my voice to God and cry aloud;\nI lift my voice to God, that he may give ear to me.",
+      "dynamic": "I raise my voice to God and cry out for help;\nI call aloud to God, pleading for him to listen to me.",
+      "exegetical_note": "MT 77:2 [EV 77:1]; Swete 76:2 (Φωνῇ μου πρὸς Κύριον ἐκέκραξα, καὶ ἡ φωνή μου πρὸς τὸν θεόν, καὶ προσέσχεν μοι.). Urgent staircase repetition קוֹלִי אֶל־אֱלֹהִים (‘My voice to God!’ cf. Ps 3:5; 142:2) pairs cohortative וְאֶצְעָקָה (צָעַק, ‘cry aloud,’ H6817) with Hiphil וְהַאֲזִין (אָזַן, ‘give ear, listen,’ H238, here bearing jussive/purpose force ‘that he may give ear,’ though some read confident past ‘and he gave ear,’ as in Swete aorist προσέσχεν μοι; note Swete also renders πρὸς Κύριον in colon 1)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-77-P1",
+      "is_poetry": true,
+      "analytical": "In [the] day of my distress I sought [the] Lord;\nmy hand by night was stretched-out [poured-out] and did not grow-numb;\nmy soul refused to be comforted.",
+      "literary": "In the day of my distress I sought the Lord;\nthrough the night my hand stayed stretched out without growing numb,\nyet my soul declined all comfort.",
+      "dynamic": "In my time of trouble I searched desperately for the Lord;\nall night long I held out my hands in prayer without growing weary,\nyet my grieving heart refused all comfort.",
+      "exegetical_note": "MT 77:3 [EV 77:2]; Swete 76:3 (ἐν ἡμέρᾳ θλίψεώς μου τὸν θεὸν ἐξεζήτησα, ταῖς χερσίν μου νυκτὸς ἐναντίον αὐτοῦ, καὶ οὐκ ἠπατήθην· ἀπηνήνατο παρακληθῆναι ἡ ψυχή μου.). WLC marks a Masoretic paseq in this verse. Pairs אֲדֹנָי (‘the Lord,’ H136; Swete τὸν θεόν) with vivid night-prayer imagery: Niphal נִגְּרָה (נָגַר, ‘poured out / stretched out unceasingly,’ H5064) + וְלֹא תָפוּג (פּוּג, ‘and did not grow numb/slack,’ H6313), picturing hands held up in tireless supplication (note Swete ἐναντίον αὐτοῦ read נֶגְדּוֹ ‘before him’ instead of נִגְּרָה). Colon 3 (מֵאֲנָה הִנָּחֵם נַפְשִׁי) echoes Jacob’s exact words of inconsolable grief over Joseph in Gen 37:35 (anticipating ‘Jacob and Joseph’ in v. 16!)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-77-P1",
+      "is_poetry": true,
+      "analytical": "I remember God, and I groan;\nI muse [meditate], and my spirit grows-faint.\nSelah",
+      "literary": "When I remember God, I groan aloud;\nwhen I meditate, my spirit grows faint.\nSelah",
+      "dynamic": "When I think of God, I can only groan;\nwhen I ponder my plight, my spirit sinks within me.\nSelah",
+      "exegetical_note": "MT 77:4 [EV 77:3]; Swete 76:4 (ἐμνήσθην τοῦ θεοῦ καὶ εὐφράνθην· ἠδολέσχησα καὶ ὠλιγοψύχησεν τὸ πνεῦμά μου. διάψαλμα.). WLC marks a Masoretic paseq in this verse. Pairs key cohortatives אֶזְכְּרָה (‘when I remember,’ זָכַר H2142—later transformed in v. 12!) and אָשִׂיחָה (‘when I muse/complain,’ שִׂיחַ H7878—later transformed in v. 13!) with deep inward collapse: וְאֶהֱמָיָה (הָמָה, ‘groan, be in turmoil,’ H1993; contrast Swete εὐφράνθην ‘I rejoiced’) and Hithpael וְתִתְעַטֵּף, which is BDB עָטַף III (‘grow feeble, faint,’ H5848—distinct from homograph עָטַף II ‘envelop’ in Ps 73:6!). 1st of 3× סֶלָה (H5542; Swete διάψαλμα) in Psalm 77."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-77-P1",
+      "is_poetry": true,
+      "analytical": "You have held-open [the] eyelids [guards] of my eyes;\nI am deeply-troubled and cannot speak.",
+      "literary": "You hold my eyelids open through the night;\nI am too shaken even to speak.",
+      "dynamic": "You keep my eyes propped wide awake;\nI am so overwhelmed that words fail me.",
+      "exegetical_note": "MT 77:5 [EV 77:4]; Swete 76:5 (προκατελάβοντο φυλακὰς οἱ ἐχθροί μου· ἐταράχθην καὶ οὐκ ἐλάλησα.). Arresting insomnia metaphor: Qal אָחַזְתָּ (‘you have grasped/held fast,’ H270) governs biblical hapax שְׁמֻרוֹת (‘eyelids [lit. guards] of my eyes,’ H8109; also construed as ‘the night watches before my eyes’—note Swete οἱ ἐχθροί μου ‘my enemies’ misread עֵינָי ‘my eyes’ as עוֹיְנָי!). Niphal נִפְעַמְתִּי (פָּעַם, ‘be deeply disturbed/shaken,’ H6470; cf. Gen 41:8; Dan 2:1) leaves the sufferer speechless."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-77-P1",
+      "is_poetry": true,
+      "analytical": "I considered days from of-old,\nyears of ancient-ages.",
+      "literary": "I ponder the days of long ago,\nthe years of ages past.",
+      "dynamic": "My mind turns back to days long gone,\nto years from ages past.",
+      "exegetical_note": "MT 77:6 [EV 77:5]; Swete 76:6 (διελογισάμην ἡμέρας ἀρχαίας, καὶ ἔτη αἰώνια). Piel חִשַּׁבְתִּי (‘I considered, reckoned,’ H2803) introduces the temporal refrain מִקֶּדֶם (‘from of old,’ H6924, recurring in v. 12) and שְׁנוֹת עוֹלָמִים (‘years of ancient ages,’ H8141 + H5769)—here initially sharpening the painful contrast between Israel’s glorious past and present abandonment."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-77-P1",
+      "is_poetry": true,
+      "analytical": "I remember my song in the night;\nwith my heart I meditate,\nand my spirit searches-diligently:",
+      "literary": "I call to mind my song in the night;\nI commune with my own heart,\nand my spirit searches diligently:",
+      "dynamic": "I recall the songs I once sang in the night;\nI hold a quiet conversation with my heart,\nand my spirit probes for answers:",
+      "exegetical_note": "MT 77:7 [EV 77:6]; Swete 76:7 (ἐμνήσθην καὶ ἐμελέτησα· νυκτὸς μετὰ τῆς καρδίας μου ἠδολέσχουν, καὶ ἔσκαλεν τὸ πνεῦμά μου.). Recalls נְגִינָתִי (‘my song / stringed music,’ H5058, linking to 76:1; Swete ἐμελέτησα ‘I meditated’ read verbal הָגִיתִי) before returning to v. 4’s inward verbs אֶזְכְּרָה (‘I remember’) and אָשִׂיחָה (‘I meditate/commune’) with Piel וַיְחַפֵּשׂ רוּחִי (חָפַשׂ, ‘and my spirit searches diligently,’ H2664), directly introducing the six anguished questions of vv. 8–10."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-77-P1",
+      "is_poetry": true,
+      "analytical": "“Will [the] Lord cast-off for ages-to-come,\nand not add [continue] to show-favor again?",
+      "literary": "“Will the Lord cast us off forever,\nand never again look on us with favor?",
+      "dynamic": "“Will the Lord reject us for all eternity?\nWill he never show us his favor again?",
+      "exegetical_note": "MT 77:8 [EV 77:7]; Swete 76:8 (μὴ εἰς τοὺς αἰῶνας ἀπώσεται Κύριος, καὶ οὐ προσθήσει τοῦ εὐδοκῆσαι ἔτι;). WLC marks a Masoretic paseq in this verse. Opens a relentless six-question interrogation of God’s covenant character (vv. 8–10). Interrogative הַלְעוֹלָמִים (‘for ages to come?’ inverting עוֹלָמִים ‘ages past’ in v. 6) pairs יִזְנַח (זָנַח, ‘cast off, reject,’ H2186; echoing Ps 74:1) with אֲדֹנָי (‘the Lord,’ H136) and Hiphil יֹסִיף לִרְצוֹת (‘continue to be favorable,’ יָסַף H3254 + רָצָה H7521)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-77-P1",
+      "is_poetry": true,
+      "analytical": "Has his steadfast-love ceased forever?\nHas [his] promise come-to-an-end for generation and generation?",
+      "literary": "Has his steadfast love vanished forever?\nHas his promise failed for all generations to come?",
+      "dynamic": "Has his unfailing love completely run dry?\nHave his promises ended for every generation to come?",
+      "exegetical_note": "MT 77:9 [EV 77:8]; Swete 76:9 (ἢ εἰς τέλος ἀποκόψει τὸ ἔλεος ἀπὸ γενεᾶς καὶ γενεᾶς;). Rare verb אָפֵס (‘cease, come to an end,’ H656) questions the permanence of חַסְדּוֹ (‘his steadfast love / covenant loyalty,’ חֶסֶד H2617), while גָּמַר (‘end, fail,’ H1584) probes whether אֹמֶר (‘his word/promise,’ H562) has expired לְדֹר וָדֹר (‘from generation to generation’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-77-P1",
+      "is_poetry": true,
+      "analytical": "Has God forgotten to be-gracious?\nOr has he shut-up in anger his compassions?”\nSelah",
+      "literary": "Has God forgotten to extend grace?\nHas anger locked away his tender mercy?”\nSelah",
+      "dynamic": "Has God forgotten how to show grace?\nHas his anger slammed the door on his compassion?”\nSelah",
+      "exegetical_note": "MT 77:10 [EV 77:9]; Swete 76:10 (ἢ ἐπιλήσεται τοῦ οἰκτειρῆσαι ὁ θεός, ἢ συνέξει τοὺς οἰκτειρμοὺς αὐτοῦ ἐν τῇ ὀργῇ αὐτοῦ; διάψαλμα.). Directly challenges the foundational Sinai self-revelation of Exod 34:6 (‘a God compassionate and gracious,’ אֵל רַחוּם וְחַנּוּן): rare infinitive חַנּוֹת (חָנַן, ‘to be gracious,’ H2589) pairs with Qal קָפַץ (‘draw shut, close up,’ H7092) restraining רַחֲמָיו (‘his compassions/mercies,’ H7356) בְּאַף (‘in anger,’ H639). 2nd of 3× סֶלָה (H5542; Swete διάψαλμα) in Psalm 77, holding a heavy silence at the bottom of despair."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-77-P2",
+      "is_poetry": true,
+      "analytical": "And I said, “My grief [wounding] [is] this:\n[the] changing of [the] right-hand of [the] Most-High.”",
+      "literary": "Then I said, “This is what pierces me:\nthat the right hand of the Most High has changed.”",
+      "dynamic": "Then I told myself, “This is my deepest ache:\nit seems the right hand of the Most High no longer acts as before.”",
+      "exegetical_note": "MT 77:11 [EV 77:10]; Swete 76:11 (καὶ εἶπα Νῦν ἠρξάμην, αὕτη ἡ ἀλλοίωσις τῆς δεξιᾶς τοῦ ὑψίστου.). Celebrated philological crux pivoting from lament to remembrance. Following WLC morphological parsing and Swete (ἡ ἀλλοίωσις ‘the changing’), חַלּוֹתִי is Qal/Piel infinitive of BDB חָלָה I (‘my being wounded/sick, my grief,’ H2470) and שְׁנוֹת is Qal infinitive construct of BDB שָׁנָה I (‘changing,’ tagged HVqc in WLC): ‘This is my grief—that the right hand of the Most High (יְמִין עֶלְיוֹן) has changed!’ Two major alternative readings also merit note: (1) reading שְׁנוֹת as plural noun ‘years’ (matching v. 6) and חַלּוֹתִי from חָלָה II (‘my appeal/entreaty’): ‘To this I will appeal: the years of the right hand of the Most High’; (2) Swete Νῦν ἠρξάμην (‘Now I have begun’) derived חַלּוֹתִי from Hiphil חָלַל (‘begin’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-77-P2",
+      "is_poetry": true,
+      "analytical": "I will remember [the] deeds of Yah;\nsurely I will remember from of-old your wonder.",
+      "literary": "I will recall the deeds of Yah;\nindeed, I will bring to mind your wonder of old.",
+      "dynamic": "Yet I will remember the deeds of Yah;\nyes, I will recall the wonders you performed long ago.",
+      "exegetical_note": "MT 77:12 [EV 77:11]; Swete 76:12 (ἐμνήσθην τῶν ἔργων Κυρίου, ὅτι μνησθήσομαι ἀπὸ τῆς ἀρχῆς τῶν θαυμασίων σου,). Masoretic Ketiv/Qere: Ketiv אזכיר (Hiphil אַזְכִּיר ‘I will call to mind / proclaim’) vs. Qere אֶזְכּוֹר (Qal ‘I will remember,’ זָכַר H2142, matching cohortative אֶזְכְּרָה in colon 2 and transforming v. 4’s anguished remembering into deliberate faith). Primary tiers follow Qere ‘I will remember.’ Contains the sole occurrence of poetic covenant name יָהּ (‘Yah,’ H3050; locked as ‘Yah’ across all three tiers!) in Psalms 73–77, consciously evoking the Song of the Sea (Exod 15:2) alongside collective singular פִּלְאֶךָ (‘your wonder[s],’ פֶּלֶא H6382, echoing Exod 15:11) מִקֶּדֶם (‘from of old’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-77-P2",
+      "is_poetry": true,
+      "analytical": "And I will meditate on all your work,\nand on your mighty-deeds I will muse.",
+      "literary": "I will meditate on all your work,\nand ponder all your mighty exploits.",
+      "dynamic": "I will reflect deeply on everything you have done\nand dwell on your great deeds.",
+      "exegetical_note": "MT 77:13 [EV 77:12]; Swete 76:13 (καὶ μελετήσω ἐν πᾶσιν τοῖς ἔργοις σου, καὶ ἐν τοῖς ἐπιτηδεύμασίν σου ἀδολεσχήσω.). Pairs Qal weqatal וְהָגִיתִי (הָגָה, ‘meditate, murmur reflectively,’ H1897; cf. Ps 1:2) over בְכָל־פָּעֳלֶךָ (‘all your work,’ פֹּעַל H6467) with cohortative אָשִׂיחָה (שִׂיחַ, ‘muse, ponder,’ H7878—reclaiming the very verb that signaled spiritual exhaustion in vv. 4 and 7!) over עֲלִילוֹתֶיךָ (‘your mighty deeds/exploits,’ עֲלִילָה H5949)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-77-P2",
+      "is_poetry": true,
+      "analytical": "O God, in holiness [the sanctuary] [is] your way!\nWho [is a] god great like God?",
+      "literary": "God, your way is marked by holiness!\nWhat god is as great as God?",
+      "dynamic": "God, every path you take is holy!\nWhat other god can compare in greatness with God?",
+      "exegetical_note": "MT 77:14 [EV 77:13]; Swete 76:14 (ὁ θεός, ἐν τῇ ἁγίῳ ἡ ὁδός σου· τίς θεὸς μέγας ὡς ὁ θεὸς ἡμῶν;). Echoes the incomparability hymn of the Song of the Sea (Exod 15:11: ‘Who is like you among the gods... majestic in holiness?’). Phrase בַּקֹּדֶשׁ (‘in holiness,’ or locatively ‘in the sanctuary,’ H6944, resonating with Ps 73:17) characterizes דַּרְכֶּךָ (‘your way,’ anticipating the path through the sea in v. 20). Notice Swete adds possessive ἡμῶν (‘our God’) at the end."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-77-P2",
+      "is_poetry": true,
+      "analytical": "You [are] the God doing wonder;\nyou have made-known among the peoples your strength.",
+      "literary": "You are the God who accomplishes wonders;\nyou have revealed your strength among the peoples.",
+      "dynamic": "You are the God who performs astonishing deeds;\nyou have displayed your power before all the nations.",
+      "exegetical_note": "MT 77:15 [EV 77:14]; Swete 76:15 (σὺ εἶ ὁ θεὸς ἡμῶν ὁ ποιῶν θαυμάσια, ἐγνώρισας ἐν τοῖς λαοῖς σου τὴν δύναμίν σου·). Directly cites the Song of the Sea title עֹשֵׂה פֶלֶא (‘worker of wonders,’ Exod 15:11; פֶּלֶא H6382) and recalls how God’s redemptive עֹז (‘strength, might,’ H5797; Exod 15:2, 13) was broadcast (Hiphil הוֹדַעְתָּ, יָדַע H3045) among the surrounding peoples (Exod 15:14–16)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-77-P2",
+      "is_poetry": true,
+      "analytical": "You redeemed with [your] arm your people,\n[the] sons of Jacob and Joseph.\nSelah",
+      "literary": "With your mighty arm you redeemed your people,\nthe descendants of Jacob and Joseph.\nSelah",
+      "dynamic": "With your strong arm you rescued your people,\nthe descendants of Jacob and Joseph.\nSelah",
+      "exegetical_note": "MT 77:16 [EV 77:15]; Swete 76:16 (ἐλυτρώσω ἐν τῷ βραχίονί σου τὸν λαόν σου, τοὺς υἱοὺς Ἰακὼβ καὶ Ἰωσήφ. διάψαλμα.). Exodus kinsman-redeemer verb גָּאַלְתָּ (גָּאַל, H1350; Exod 6:6; 15:13; Ps 74:2) + בִּזְרוֹעַ (‘with [outstretched] arm,’ H2220; Exod 6:6). Highlighting בְּנֵי־יַעֲקֹב וְיוֹסֵף (‘the sons/descendants of Jacob and Joseph’) is a cherished signature of the Asaphite tradition embracing both southern and northern tribes (cf. Ps 80:2; 81:6). 3rd of 3× סֶלָה (H5542; Swete διάψαλμα) in Psalm 77, pausing right before the archaic storm-theophany."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-77-P3",
+      "is_poetry": true,
+      "analytical": "[The] waters saw you, O God;\n[the] waters saw you—they writhed;\nindeed, [the] deeps quaked.",
+      "literary": "The waters saw you, God;\nthe waters saw you and writhed in dread;\nthe very depths convulsed.",
+      "dynamic": "When the waters caught sight of you, God—\nwhen the waters saw you, they twisted in terror,\nand the deepest ocean abysses trembled.",
+      "exegetical_note": "MT 77:17 [EV 77:16]; Swete 76:17 (εἴδοσάν σε ὕδατα, ὁ θεός, εἴδοσάν σε ὕδατα καὶ ἐφοβήθησαν, καὶ ἐταράχθησαν ἄβυσσοι·). WLC marks a Masoretic paseq in this verse. Launches four archaic Ugaritic-style climactic tricola (vv. 17–20; cf. Hab 3:8–15; Ps 29) portraying the Red Sea crossing as a cosmic theophany. Personified מַּיִם (‘waters’) and תְהֹמוֹת (‘the watery deeps/abysses,’ תְּהוֹם H8415; Exod 15:5, 8) writhe as if in labor pain (יָחִילוּ, חוּל H2342) and quake violently (יִרְגְּזוּ, רָגַז H7264) at the mere sight of Israel’s God."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-77-P3",
+      "is_poetry": true,
+      "analytical": "[The] thick-clouds poured-down water;\n[the] skies gave voice;\nindeed, your arrows [bolts] darted-to-and-fro.",
+      "literary": "The storm clouds poured down torrents of rain;\nthe skies pealed forth with thunder;\nyour fiery arrows flashed back and forth.",
+      "dynamic": "Dark clouds unleashed sheets of rain;\nthe skies boomed with rolling thunder,\nand your bolts of lightning streaked in every direction.",
+      "exegetical_note": "MT 77:18 [EV 77:17]; Swete 76:18 (πλῆθος ἠχοῦς ὕδατος· φωνὴν ἔδωκαν αἱ νεφέλαι, καὶ γὰρ τὰ βέλη σου διαπορεύονται·). WLC marks a Masoretic paseq and note n=c recording an accent difference between Codex Leningradensis and BHS. Rare Poel זֹרְמוּ (זָרַם, ‘poured down in floods,’ H2229; Swete πλῆθος ἠχοῦς ὕδατος read a noun phrase) governs מַיִם עָבוֹת (‘water, the dark clouds,’ H5645). Rare noun חֲצָצֶיךָ (BDB חָצָץ, lit. ‘gravel/splinters,’ H2687) serves poetically as a variant of חֵץ (‘arrows,’ confirmed by Swete τὰ βέλη σου ‘your arrows’; cf. Hab 3:11) for flashing lightning bolts darting to and fro (Hithpael יִתְהַלָּכוּ)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PSA-77-P3",
+      "is_poetry": true,
+      "analytical": "[The] voice of your thunder [was] in the whirlwind;\nlightnings lit-up [the] world;\nthe earth trembled and quaked.",
+      "literary": "Your thunder’s roar boomed in the whirlwind;\nlightnings blazed across the world;\nthe earth quaked and reeled.",
+      "dynamic": "Your thunder roared inside the whirling storm;\nbolts of lightning lit up the entire world,\nand the earth shuddered and heaved.",
+      "exegetical_note": "MT 77:19 [EV 77:18]; Swete 76:19 (φωνὴ τῆς βροντῆς σου ἐν τῷ τροχῷ, ἐσαλεύθη καὶ ἔντρομος ἐγενήθη ἡ γῆ.). WLC marks a Masoretic paseq in this verse. Noun בַּגַּלְגַּל (‘in the whirlwind / wheeling storm,’ גַּלְגַּל H1534; Swete ἐν τῷ τροχῷ ‘in the wheel,’ evoking God’s fiery storm-chariot wheels, cf. Ezek 10:2, 13) frames God’s rolling thunder (רַעַמְךָ, H7482). Colon 2 (הֵאִירוּ בְרָקִים תֵּבֵל ‘lightnings lit up the world,’ recurring verbatim in Ps 97:4) is omitted in Swete Codex Vaticanus. Closes with twin seismic verbs רָגְזָה וַתִּרְעַשׁ (‘trembled and quaked,’ H7264 + H7493)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PSA-77-P3",
+      "is_poetry": true,
+      "analytical": "Through the sea [was] your way,\nand your path through mighty [many] waters;\nyet your footprints were not known.",
+      "literary": "Your way led straight through the sea,\nand your path through the surging waters,\nyet your footprints remained unseen.",
+      "dynamic": "Your road ran right through the sea,\nand your path cut across the surging waters,\nyet no trace of your footprints could be seen.",
+      "exegetical_note": "MT 77:20 [EV 77:19]; Swete 76:20 (ἐν τῇ θαλάσσῃ ἡ ὁδός σου, καὶ αἱ τρίβοι σου ἐν ὕδασι πολλοῖς, καὶ τὰ ἴχνη σου οὐ γνωσθήσονται.). Masoretic Ketiv/Qere: Ketiv ושביליך (plural ‘and your paths,’ reflected in Swete καὶ αἱ τρίβοι σου) vs. Qere וּשְׁבִילְךָ (singular ‘and your path,’ שָׁבִיל H7635, only here and Jer 18:15, matching singular דַּרְכֶּךָ ‘your way’). Primary tiers follow Qere singular ‘your path.’ Poignant theological synthesis answering vv. 8–10: the God whose holy way (v. 14) marches through מַיִם רַבִּים (‘mighty/surging waters’) leaves עִקְּבוֹתֶיךָ (‘your footprints,’ עָקֵב H6119) unseen (לֹא נֹדָעוּ)—invisible providence still leads even when faith cannot trace his steps."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PSA-77-P3",
+      "is_poetry": true,
+      "analytical": "You led like a flock your people,\nby [the] hand of Moses and Aaron.",
+      "literary": "Like a flock you guided your people,\nthrough the hand of Moses and Aaron.",
+      "dynamic": "Like a shepherd guiding a flock, you led your people safely\nthrough the leadership of Moses and Aaron.",
+      "exegetical_note": "MT 77:21 [EV 77:20]; Swete 76:21 (ὡδήγησας ὡς πρόβατα τὸν λαόν σου ἐν χειρὶ Μωυσῆ καὶ Ἀαρών.). Breathtakingly serene close: after thunder, lightning, and convulsing abysses (vv. 17–20), the Storm-Warrior proves to be the gentle Shepherd (נָחִיתָ כַצֹּאן, נָחָה H5148 + צֹאן H6629, echoing Exod 15:13 and Ps 74:1; 78:52; 80:2), guiding his people בְּיַד־מֹשֶׁה וְאַהֲרֹן (‘by the hand of Moses and Aaron’). Without explicitly circling back to resolve the personal crisis of vv. 2–10, the psalm rests quietly inside Israel’s redemptive memory."
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "book_code": "HAG",
+  "book_name": "Haggai",
+  "chapter": 1,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "HAG-01-P1",
+      "title": "Superscription and the People’s Excuse",
+      "start_verse": 1,
+      "end_verse": 2
+    },
+    {
+      "id": "HAG-01-P2",
+      "title": "Paneled Houses and Empty Harvests",
+      "start_verse": 3,
+      "end_verse": 6
+    },
+    {
+      "id": "HAG-01-P3",
+      "title": "The Call to Rebuild Yahweh’s House",
+      "start_verse": 7,
+      "end_verse": 11
+    },
+    {
+      "id": "HAG-01-P4",
+      "title": "The Remnant Obeys and Begins the Work",
+      "start_verse": 12,
+      "end_verse": 15
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "HAG-01-P1",
+      "is_poetry": false,
+      "analytical": "In [the] year two of Darius the king, in the sixth month, on day one of the month, [the] word of YHWH came by [the] hand of Haggai the prophet to Zerubbabel son of Shealtiel, governor of Judah, and to Joshua son of Jehozadak, the great priest, saying:",
+      "literary": "In the second year of King Darius, in the sixth month, on the first day of the month, the word of Yahweh came by the hand of Haggai the prophet to Zerubbabel son of Shealtiel, governor of Judah, and to Joshua son of Jehozadak, the high priest, saying:",
+      "dynamic": "On the first day of the sixth month, during the second year of King Darius’s reign, Yahweh sent a message through the prophet Haggai to Zerubbabel son of Shealtiel, the governor of Judah, and to Joshua son of Jehozadak, the high priest:",
+      "exegetical_note": "Opens the Book of Haggai with a precise Persian-era regnal date formula and an initial Masoretic paragraph break. The second year of Darius I Hystaspes (522–486 BCE), sixth month (Elul), first day corresponds to August 29, 520 BCE—the festival of the New Moon (חֹדֶשׁ, H2320), when Judeans gathered at the ruined temple site. The phrase בְּיַד־חַגַּי (‘by the hand of Haggai,’ H3027 + H2292, from חַג ‘festival,’ perhaps ‘Festal’) presents the prophet as Yahweh’s authorized instrument. Two post-exilic leaders receive the oracle: Zerubbabel (זְרֻבָּבֶל, H2216, Akkadian Zēr-Bābili ‘offspring of Babylon’), grandson of King Jehoiachin and Persian-appointed פֶּחָה (‘governor,’ H6346; Swete Septuagint softens the imperial title to ἐκ φυλῆς Ἰούδα ‘from the tribe of Judah’), and Joshua (יְהוֹשֻׁעַ, H3091, spelled Jeshua in Ezra–Nehemiah), bearing the post-exilic title הַכֹּהֵן הַגָּדוֹל (‘the high priest,’ literally ‘the great priest,’ H3548 + H1419)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "HAG-01-P1",
+      "is_poetry": false,
+      "analytical": "Thus has YHWH of Hosts spoken, saying: “This people have said, ‘Not [the] time of coming, [the] time of [the] house of YHWH to be built.’”",
+      "literary": "Thus says Yahweh of Hosts: “This people say, ‘The time has not yet come—the time for the house of Yahweh to be rebuilt.’”",
+      "dynamic": "This is what Yahweh of Hosts says: “These people keep saying, ‘The right time has not arrived yet—it is not time to rebuild the house of Yahweh.’”",
+      "exegetical_note": "Introduces the book’s dominant divine epithet יְהוָה צְבָאוֹת (‘Yahweh of Hosts,’ H3068 + H6635; Swete Septuagint Κύριος Παντοκράτωρ), which appears fourteen times across Haggai’s thirty-eight verses to underscore cosmic sovereignty amid Judah’s fragile Persian-province status. Referring to Judah coolly as הָעָם הַזֶּה (‘this people,’ H5971 + H2088) rather than ‘my people’ signals covenant estrangement (cf. Isa 6:9; Jer 14:10). The quoted excuse לֹא עֶת־בֹּא עֶת־בֵּית יְהוָה לְהִבָּנוֹת is syntactically compressed—literally ‘not time-of coming, time-of the house of Yahweh to be built’ (Qal infinitive construct בֹּא from בּוֹא H935 + Niphal infinitive construct לְהִבָּנוֹת from בָּנָה H1129; Swete Septuagint smooths the repetition to Οὐχ ἥκει ὁ καιρὸς τοῦ οἰκοδομῆσαι τὸν οἶκον Κυρίου). Perhaps citing Jeremiah’s seventy-year prophecy (Jer 25:11; 29:10; cf. 586–520 BCE = 66 years) alongside crop failures and regional opposition (Ezra 4), the returnees excused eighteen years of delay since Cyrus’s decree."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "HAG-01-P2",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came by [the] hand of Haggai the prophet, saying:",
+      "literary": "Then the word of Yahweh came by the hand of Haggai the prophet, saying:",
+      "dynamic": "Then Yahweh spoke again through the prophet Haggai:",
+      "exegetical_note": "Opens a second Masoretic paragraph with the classic prophetic reception formula וַיְהִי דְּבַר־יְהוָה בְּיַד־חַגַּי הַנָּבִיא (‘And the word of Yahweh came by the hand of Haggai the prophet,’ H1961 + H1697 + H3068 + H3027 + H2292 + H5030), pivoting from Yahweh’s citation of the people’s excuse in verse 2 directly into his sharp courtroom interrogation of the community in verses 4–6."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "HAG-01-P2",
+      "is_poetry": false,
+      "analytical": "“Is [it] time for you, [even] you, to dwell in your houses [that are] paneled, while this house [is] in-ruins?”",
+      "literary": "“Is it time for you—you yourselves—to live in your paneled houses, while this house stands in ruins?”",
+      "dynamic": "“Is it really the right time for you to settle comfortably in your timber-paneled homes while this house still stands in ruins?”",
+      "exegetical_note": "Turns the people’s own catchword עֵת (‘time,’ H6256, from 1:2) back upon them with biting irony, reinforced by the doubled second-person pronoun לָכֶם אַתֶּם (‘for you yourselves’). The Qal passive participle סְפוּנִים (from סָפַן, H5603, ‘cover, roof, panel with timber’; Swete Septuagint κοιλοστάθμοις ‘with coffered ceilings’) is vocabulary associated with royal palaces and Solomon’s temple (1 Kgs 6:9; 7:3, 7; Jer 22:14), highlighting either luxury finishes or at minimum completed, well-roofed dwellings in stark contrast to Yahweh’s temple, which remains חָרֵב (‘in ruins / waste / parched,’ H2720)—a keyword that prepares the devastating wordplay on חֹרֶב (‘drought’) in 1:11. Note Swete Septuagint reads ὁ δὲ οἶκος ὑμῶν (‘your house’) rather than the Masoretic Text’s הַבַּיִת הַזֶּה (‘this house’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "HAG-01-P2",
+      "is_poetry": false,
+      "analytical": "And now, thus has YHWH of Hosts spoken: “Set your heart upon your ways!",
+      "literary": "Now then, thus says Yahweh of Hosts: “Set your heart upon your ways!",
+      "dynamic": "Now listen to what Yahweh of Hosts says: “Take a careful look at how things are going for you!",
+      "exegetical_note": "Introduces Haggai’s signature refrain שִׂימוּ לְבַבְכֶם עַל־דַּרְכֵיכֶם (‘set your heart upon your ways,’ H7760 + H3824 + H1870; Swete Septuagint Τάξατε δὴ τὰς καρδίας ὑμῶν εἰς τὰς ὁδοὺς ὑμῶν), recurring five times across the book (1:5, 7; 2:15, 18 bis). In Hebrew anthropology, לֵבָב denotes the seat of reflection, moral discernment, and resolve, so ‘setting one’s heart upon one’s ways’ summons the people to examine both their misplaced priorities and the baffling economic futility Yahweh is about to recount in verse 6."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "HAG-01-P2",
+      "is_poetry": false,
+      "analytical": "You have sown much, and bringing-in [is] little; eating, and there is not to fullness; drinking, and there is not to being-satisfied; clothing, and there is not to warmth for him; and the one earning-wages earns-wages into a pierced pouch.”",
+      "literary": "You have sown much, yet gathered little; you eat, yet never to fullness; you drink, yet never to satisfaction; you put on clothes, yet none of you gets warm; and the one who earns wages earns them into a pierced pouch.”",
+      "dynamic": "You have planted plenty of seed, yet you harvest very little. You eat, yet you are never full; you drink, yet your thirst is never quenched. You bundle up in clothes, yet you still cannot get warm. And the laborer who earns wages drops them straight into a punctured purse.”",
+      "exegetical_note": "Conveys relentless frustration through a rapid-fire rhythmic prose sequence of four staccato infinitives absolute following the initial finite verb זְרַעְתֶּם (‘you have sown,’ H2232): וְהָבֵא (‘and bringing in,’ H935), אָכוֹל (‘eating,’ H398), שָׁתוֹ (‘drinking,’ H8354), and לָבוֹשׁ (‘clothing,’ H3847). Each effort meets negation (וְאֵין): never reaching שָׂבְעָה (‘satiety,’ H7654), שָׁכְרָה (‘drinking one’s fill,’ H7937, here abundance rather than debauchery; cf. Gen 43:34), or חֹם (‘warmth,’ H2527). The closing image pairs a doubled Hithpael participle of שָׂכַר (‘earn wages,’ H7936) with צְרוֹר נָקוּב (‘a pierced pouch / bag with holes,’ H6872 + Qal passive participle of נָקַב, H5344; Swete Septuagint εἰς δεσμὸν τετρυπημένον), echoing the futility curses of the Mosaic covenant (Deut 28:38–40; Lev 26:26; Mic 6:14–15)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "HAG-01-P3",
+      "is_poetry": false,
+      "analytical": "Thus has YHWH of Hosts spoken: “Set your heart upon your ways!",
+      "literary": "Thus says Yahweh of Hosts: “Set your heart upon your ways!",
+      "dynamic": "This is what Yahweh of Hosts says: “Think hard about the path you are on!",
+      "exegetical_note": "Opens a third Masoretic paragraph by repeating the messenger formula and solemn admonition of verse 5 almost verbatim (omitting only וְעַתָּה, ‘and now’). The repetition signals a decisive pivot from diagnosing Judah’s economic distress (1:5–6) to issuing the direct command to rebuild the temple and revealing the theological cause of the drought (1:8–11)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "HAG-01-P3",
+      "is_poetry": false,
+      "analytical": "Go up [to] the mountain, and bring timber, and build the house, and I will be pleased with it and let me be honored,” says YHWH.",
+      "literary": "Go up into the hill country, haul timber, and build the house, so that I may delight in it and be honored,” says Yahweh.",
+      "dynamic": "Go up into the hill country, bring down timber, and rebuild the temple! Then I will take delight in it and receive the honor due to me,” says Yahweh.",
+      "exegetical_note": "Issues three concrete commands—עֲלוּ (‘go up,’ H5927) to הָהָר (‘the hill country / mountain,’ H2022, referring to the forested Judean highlands rather than distant Lebanon), וַהֲבֵאתֶם עֵץ (‘and bring timber,’ H935 + H6086; Swete Septuagint reads κόψατε ξύλα ‘cut wood’), and וּבְנוּ הַבָּיִת (‘and build the house,’ H1129 + H1004)—linked to two divine promises: Qal וְאֶרְצֶה־בּוֹ (‘and I will take pleasure in it,’ H7521, cultic acceptance terminology) and Niphal וְאֶכָּבְדָה (from כָּבַד, H3513, ‘be honored / glorified,’ cognate with כָּבוֹד ‘glory’). This verb is the sole Masoretic Ketiv/Qere pair in the Book of Haggai: the Ketiv reads ואכבד (standard Niphal yiqtol, ‘and I will be glorified’), whereas the Qere adds the cohortative paragogic he, וְאֶכָּבְדָה (‘and let me be honored / that I may be glorified,’ followed in the translation; Swete Septuagint renders future passive καὶ ἐνδοξασθήσομαι)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "HAG-01-P3",
+      "is_poetry": false,
+      "analytical": "“Turning toward much, and behold, [it came] to little! And you brought [it] home, and I blew upon it. On-account-of what?” declaration-of YHWH of Hosts. “On-account-of my house, which [is] in-ruins, while you [are] running, each man to his own house.",
+      "literary": "“You turned toward much, yet look—it shrank to little! When you carried it home, I blew upon it. For what reason?” declares Yahweh of Hosts. “Because my house stands in ruins, while each of you hurries to his own house.",
+      "dynamic": "“You expected a rich harvest, yet it amounted to almost nothing; and what little you brought home, I blew away with a puff of breath! Why did I do that?” declares Yahweh of Hosts. “Because my own house still stands in ruins, while every one of you hurries off to look after his own house.",
+      "exegetical_note": "Exposes the spiritual root of Judah’s material scarcity. Opening with the infinitive absolute פָּנֹה (‘turning / looking expectantly,’ H6437), Yahweh describes their meager harvest vanishing as though he blew chaff away with a single breath (וְנָפַחְתִּי בוֹ, Qal of נָפַח, H5301). The sharp rhetorical interrogation יַעַן מֶה (‘Because of what? / Why?,’ H3282 + H4100; Swete Septuagint misses the question and renders διὰ τοῦτο ‘therefore’) drives home the indictment: Yahweh’s house (בֵּיתִי) stands חָרֵב (‘in ruins,’ H2720), while the people are ‘running’ (Qal participle רָצִים from רוּץ, H7323, depicting eager absorption) each to his own house (אִישׁ לְבֵיתוֹ)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "HAG-01-P3",
+      "is_poetry": false,
+      "analytical": "Therefore, on-account-of you, [the] heavens have withheld from dew, and the earth has withheld its produce.",
+      "literary": "Therefore, on your account, the heavens have held back their dew, and the earth has held back its yield.",
+      "dynamic": "That is why the skies above you have held back their dew and the earth has refused to yield its crops.",
+      "exegetical_note": "Personifies heaven and earth—the two classic covenant witnesses (Deut 30:19; 32:1)—enforcing the Deuteronomic rain curse (Deut 11:17; 28:23–24; Lev 26:19–20). The double use of the verb כָּלָא (‘shut up / restrain / withhold,’ H3607) stresses total ecological shutdown: the prepositional phrase עֲלֵיכֶם (H5921) carries a double resonance, meaning both ‘above you’ spatially and ‘because of you / on your account’ causally. Without summer night-mist (טַל, H2919), Judean vineyards and summer crops perish. Swete Septuagint shifts both verbs into the future tense (ἀνέξει ... ὑποστελεῖται)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "HAG-01-P3",
+      "is_poetry": false,
+      "analytical": "And I called-for a drought upon the land and upon the mountains, and upon the grain and upon the new-wine and upon the fresh-oil, and upon what the ground brings-forth, and upon the humankind and upon the livestock, and upon all [the] toil of hands.”",
+      "literary": "And I called for a drought across the land and the hills, upon the grain, the new wine, and the fresh oil, upon everything the ground yields, upon humankind and livestock, and upon all the toil of your hands.”",
+      "dynamic": "I myself summoned a drought across the land and the hills—parching the grain, the new wine, and the fresh olive oil, everything the soil produces, along with people, livestock, and every result of your hard labor.”",
+      "exegetical_note": "Delivers a striking Hebrew paronomasia linking sin and judgment: because Yahweh’s house lies חָרֵב (‘in ruins / desolate,’ 1:4, 9), Yahweh summons חֹרֶב (‘drought / parching heat,’ H2721)—built from the exact same three consonants (חרב)—with the royal decree verb וָאֶקְרָא (‘and I called / summoned,’ H7121; cf. 2 Kgs 8:1). Strikingly, Swete Septuagint misreads the unpointed consonants חרב as חֶרֶב (‘sword’), translating καὶ ἐπάξω ῥομφαίαν (‘and I will bring a sword’). The ninefold repetition of עַל (‘upon’) sweeps across the full covenant triad of agricultural blessing—דָּגָן (‘grain,’ H1715), תִּירוֹשׁ (‘new wine,’ H8492), and יִצְהָר (‘fresh oil,’ H3323; cf. Deut 7:13; 11:14; Hos 2:10 [EV 2:8])—all produce of the ground (אֲדָמָה, H127), people, livestock (בְּהֵמָה, H929), and all יְגִיעַ כַּפָּיִם (‘toil of hands,’ H3018 + H3709)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "HAG-01-P4",
+      "is_poetry": false,
+      "analytical": "Then Zerubbabel son of Shealtiel and Joshua son of Jehozadak, the great priest, and all [the] remnant of the people listened to [the] voice of YHWH their God and to [the] words of Haggai the prophet, as YHWH their God had sent him; and the people feared from-before YHWH.",
+      "literary": "Then Zerubbabel son of Shealtiel, Joshua son of Jehozadak the high priest, and all the remnant of the people heeded the voice of Yahweh their God and the words of Haggai the prophet, just as Yahweh their God had sent him; and the people stood in awe before Yahweh.",
+      "dynamic": "Then Zerubbabel son of Shealtiel, Joshua son of Jehozadak the high priest, and all the remnant of the people obeyed the voice of Yahweh their God and heeded the words of the prophet Haggai, whom Yahweh their God had sent to them. And the people were filled with deep reverence before Yahweh.",
+      "exegetical_note": "Opens a fourth Masoretic paragraph recording an extraordinarily rare prophetic outcome: immediate, wholehearted obedience from civil leader, high priest, and community alike (compare Jeremiah’s rejected ministry in Jer 42–43). The verb שָׁמַע בְּקוֹל (‘listen to / obey the voice of,’ H8085 + H6963) is paired with וַיִּירְאוּ הָעָם מִפְּנֵי יְהוָה (‘and the people feared/stood in awe before Yahweh,’ H3372 + H6440), demonstrating authentic covenant repentance. Notably, ‘this people’ (1:2) is now dignified with the theological title שְׁאֵרִית הָעָם (‘the remnant of the people,’ H7611; repeated in 1:14 and 2:2; Swete Septuagint οἱ κατάλοιποι τοῦ λαοῦ), identifying the returned exiles as the preserved covenant core promised by the pre-exilic prophets. Here Shealtiel appears in the contracted spelling שַׁלְתִּיאֵל (without aleph, as also in 1:14; 2:2, versus שְׁאַלְתִּיאֵל in 1:1; 2:23)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "HAG-01-P4",
+      "is_poetry": false,
+      "analytical": "And Haggai, [the] messenger of YHWH, spoke in [the] commission of YHWH to the people, saying: “I [am] with you,” declaration-of YHWH.",
+      "literary": "Then Haggai, the messenger of Yahweh, spoke to the people with Yahweh’s commission, saying: “I am with you,” declares Yahweh.",
+      "dynamic": "Then Haggai, acting as Yahweh’s messenger, delivered Yahweh’s reassuring word to the people: “I am with you,” declares Yahweh.",
+      "exegetical_note": "Contains two unique lexical features: Haggai is the only human prophet in the Hebrew Bible explicitly titled מַלְאַךְ יְהוָה (‘messenger of Yahweh,’ H4397 + H3068, a title elsewhere reserved for the heavenly angel of Yahweh; compare the priestly title in Mal 2:7 and the name Malachi in Mal 1:1), and he speaks בְּמַלְאֲכוּת יְהוָה (‘by the message / commission of Yahweh,’ H4400, an Old Testament hapax legomenon; Swete Septuagint reads ἐν ἀγγέλοις Κυρίου ‘among the messengers of the Lord,’ apparently reading a plural form). The entire oracle consists of a single covenantal promise of presence—אֲנִי אִתְּכֶם (‘I am with you,’ cf. Gen 26:24; Exod 3:12; Isa 41:10)—underscoring that Yahweh’s gracious presence precedes and empowers the rebuilding work."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "HAG-01-P4",
+      "is_poetry": false,
+      "analytical": "And YHWH stirred-up the spirit of Zerubbabel son of Shealtiel, governor of Judah, and the spirit of Joshua son of Jehozadak, the great priest, and the spirit of all [the] remnant of the people; and they came and did work in [the] house of YHWH of Hosts, their God,",
+      "literary": "So Yahweh awakened the spirit of Zerubbabel son of Shealtiel, governor of Judah, and the spirit of Joshua son of Jehozadak, the high priest, and the spirit of all the remnant of the people. They came and set to work on the house of Yahweh of Hosts, their God,",
+      "dynamic": "Yahweh roused the spirit of Zerubbabel son of Shealtiel, the governor of Judah, the spirit of Joshua son of Jehozadak, the high priest, and the spirit of all the remnant of the people. So they came together and went to work on the temple of Yahweh of Hosts, their God,",
+      "exegetical_note": "Attributes the resumption of temple construction directly to divine initiative using the Hiphil verb וַיָּעַר (from עוּר, H5782, ‘stir up, awaken, rouse’) with רוּחַ (‘spirit,’ H7307)—the exact theological idiom Ezra uses for Yahweh stirring up King Cyrus and the returning Judeans (Ezra 1:1, 5; cf. 2 Chr 36:22). Notably, the divine epithet expands to יְהוָה צְבָאוֹת אֱלֹהֵיהֶם (‘Yahweh of Hosts, their God,’ H3068 + H6635 + H430), sealing the covenant reconciliation begun in 1:12–13. The noun מְלָאכָה (‘work / craftsmanship,’ H4399) echoes the sacred construction labor of the Tabernacle and First Temple (Exod 35:35; 1 Kgs 7:14)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "HAG-01-P4",
+      "is_poetry": false,
+      "analytical": "on day twenty and four of the sixth month, in [the] year two of Darius the king.",
+      "literary": "on the twenty-fourth day of the sixth month, in the second year of King Darius.",
+      "dynamic": "on the twenty-fourth day of the sixth month, in the second year of King Darius’s reign.",
+      "exegetical_note": "[EV 1:15] Completes the sentence of verse 14 with the precise date construction resumed: the twenty-fourth day of the sixth month (Elul), year two of Darius I—September 21, 520 BCE, twenty-three days after Haggai’s inaugural oracle (1:1), allowing time to organize labor and haul timber from the hills. Although the Masoretic Text places an open paragraph break before 1:15 (grouping it structurally alongside the date headings of chapter 2) while keeping the verse numbered 1:15 (matching English versification), the Swete Septuagint omits a separate verse 1:15 and attaches this entire date clause directly to the beginning of Hag.2:1 (τῇ τετράδι καὶ εἰκάδι τοῦ μηνὸς τοῦ ἕκτου τῷ δευτέρῳ ἔτει ἐπὶ Δαρίου τοῦ βασιλέως)."
+    }
+  ]
+}

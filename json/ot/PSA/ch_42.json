@@ -1,0 +1,131 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 42,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-42-P1",
+      "title": "Thirsting for the Living God in Exile",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "PSA-42-P2",
+      "title": "Overwhelmed by Deep Waters Yet Hoping in God",
+      "start_verse": 7,
+      "end_verse": 12
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-42-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster]. A Maskil [contemplative-poem] of the sons of Korah.",
+      "literary": "For the choirmaster. A Maskil of the sons of Korah.",
+      "dynamic": "For the choir director. A Maskil of the sons of Korah.",
+      "exegetical_note": "Masoretic paragraph start; MT 42:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 42:2–12 = EV 42:1–11; Swete 41:1–12 aligns 1:1 with MT). Psalm 42 inaugurates Book II of the Hebrew Psalter (Psalms 42–72), the Elohistic Psalter (Psalms 42–83, where אֱלֹהִים heavily predominates over יְהוָה—here 10× אֱלֹהִים vs. a single יְהוָה in v. 9), and the Korahite collection (לִבְנֵי־קֹרַח, the Levitical temple-singer guild descended from Korah, cf. Num 26:11; 1 Chr 6:18–22; 2 Chr 20:19; Psalms 42, 44–49, 84–85, 87–88). Technical term מַשְׂכִּיל (‘Maskil,’ H4905, 13× OT, linked to שָׂכַל ‘craft skillfully / impart insight’) is rendered εἰς σύνεσιν (‘for understanding’) in Swete 41:1 (Εἰς τὸ τέλος· εἰς σύνεσιν τοῖς υἱοῖς Κόρε.). Originally composed as a unified three-stanza lament with untitled Psalm 43 (sharing the exact refrain of vv. 6, 12; 43:5 and the identical mourning question of v. 10; 43:2)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-42-P1",
+      "is_poetry": true,
+      "analytical": "As a deer longs [pants] over channels of waters,\nso my soul longs [pants] toward you, God.",
+      "literary": "As a deer craves the running brooks,\nso my soul craves you, God.",
+      "dynamic": "Just as a parched deer desperately seeks running water,\nso my entire being longs for you, God.",
+      "exegetical_note": "MT 42:2 [EV 42:1]; Swete 41:2 (Ὃν τρόπον ἐπιποθεῖ ἡ ἔλαφος ἐπὶ τὰς πηγὰς τῶν ὑδάτων, οὕτως ἐπιποθεῖ ἡ ψυχή μου πρὸς σέ, ὁ θεός.). Striking opening simile pairing masculine-form noun אַיָּל (‘deer, stag,’ H354) with feminine singular imperfect תַּעֲרֹג (rare verb עָרַג, ‘long intensely, cry out in thirst,’ H6165, occurring only here [2×] and Joel 1:20)—epicene poetic usage depicting a doe (matching Swete feminine ἡ ἔλαφος) seeking drought-parched אֲפִיקֵי־מָיִם (‘channels/streams of water,’ אָפִיק H650). Repeats תַּעֲרֹג in colon 2 to bind animal thirst directly to the psalmist’s נַפְשִׁי (‘my soul / vital being,’ H5315)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-42-P1",
+      "is_poetry": true,
+      "analytical": "My soul has thirsted for God, for [the] living God!\nWhen shall I come and appear-before [the] face of God?",
+      "literary": "For God, the living God, my soul thirsts!\nWhen shall I enter and appear before God’s face?",
+      "dynamic": "My whole being thirsts for God—yes, for the God who truly lives!\nWhen can I come back and stand in God’s presence?",
+      "exegetical_note": "MT 42:3 [EV 42:2]; Swete 41:3 (ἐδίψησεν ἡ ψυχή μου πρὸς τὸν θεὸν τὸν ζῶντα· πότε ἥξω καὶ ὀφθήσομαι τῷ προσώπῳ τοῦ θεοῦ;). With Masoretic paseq in WLC. Deepens v. 2’s simile with stative qatal צָמְאָה (צָמֵא, ‘be thirsty,’ H6770) directed toward אֵל חָי (‘the living God,’ H410 + H2416, contrasting Israel’s vibrant God with lifeless foreign deities, cf. Josh 3:10; Ps 84:3). Colon 2 employs the standard festival-pilgrimage idiom וְאֵרָאֶה פְּנֵי אֱלֹהִים (Niphal רָאָה ‘appear before’ with adverbial accusative פְּנֵי, H7200 + H6440, matching Swete ὀφθήσομαι τῷ προσώπῳ τοῦ θεοῦ; cf. Exod 23:17; 34:23; Deut 16:16; vocalization likely reflects reverential Masoretic repointing of original Qal אֶרְאֶה ‘see the face of God’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-42-P1",
+      "is_poetry": true,
+      "analytical": "My tears have been to me bread by-day and by-night,\nwhile [they] say to me all the day, “Where [is] your God?”",
+      "literary": "Tears have served as my bread by day and by night,\nwhile all day long they say to me, “Where is your God?”",
+      "dynamic": "Tears have been my only food day and night,\nwhile people taunt me continually, “Where is your God?”",
+      "exegetical_note": "MT 42:4 [EV 42:3]; Swete 41:4 (ἐγενήθη τὰ δάκρυά μου ἄρτος ἡμέρας καὶ νυκτός, ἐν τῷ λέγεσθαί μοι καθ᾽ ἑκάστην ἡμέραν Ποῦ ἐστιν ὁ θεός σου;). Collective feminine singular דִמְעָתִי (‘my tears,’ H1832) replaces daily לֶחֶם (‘bread, food,’ H3899, cf. Ps 80:6; 102:10) across the merism יוֹמָם וָלָיְלָה (‘by day and by night’). Impersonal infinitive construct בֶּאֱמֹר אֵלַי (‘at the saying to me,’ rendered passive in Swete ἐν τῷ λέγεσθαί μοι) introduces the enemies’ stinging taunt אַיֵּה אֱלֹהֶיךָ (‘Where is your God?’, repeated in v. 11; cf. Ps 79:10; 115:2; Joel 2:17)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-42-P1",
+      "is_poetry": true,
+      "analytical": "These-things I remember, and I pour-out upon myself my soul:\nhow I used-to-pass-along in the throng, walking-in-procession [with] them up-to [the] house of God,\nwith a voice of ringing-cry and thanksgiving—a multitude keeping-festival.",
+      "literary": "These memories I recall, pouring my soul out within me:\nhow I moved among the dense crowd, walking slowly with them to God’s house,\namid ringing cries and songs of thanks—a multitude keeping festival.",
+      "dynamic": "My heart spills out within me as I remember those days—\nhow I used to walk along in the solemn procession to God’s house,\namid ringing shouts of joy and songs of thanksgiving from a celebrating pilgrim throng.",
+      "exegetical_note": "MT 42:5 [EV 42:4]; Swete 41:5 (ταῦτα ἐμνήσθην, καὶ ἐξέχεα ἐπ᾽ ἐμὲ τὴν ψυχήν μου· ὅτι διελεύσομαι ἐν τόπῳ σκηνῆς θαυμαστῆς ἕως τοῦ οἴκου τοῦ θεοῦ, ἐν φωνῇ ἀγαλλιάσεως καὶ ἐξομολογήσεως, ἤχου ἑορταζόντων.). Contains 3 Masoretic paseqs in WLC. Paired 1cs cohortatives אֶזְכְּרָה וְאֶשְׁפְּכָה עָלַי נַפְשִׁי (‘I remember and pour out my soul upon/within myself,’ H2142 + H8210, cf. 1 Sam 1:15; Lam 2:19) introduce vivid habitual imperfects recalling temple pilgrimage. Colon 2 preserves two rare lexical forms: biblical hapax legomenon סָךְ (‘throng, interwoven crowd,’ H5519) and Hithpael אֶדַּדֵּם (דָּדָה, ‘walk slowly, lead deliberately in solemn procession,’ H1718, only here and Isa 38:15, with assimilated taw and 3mp suffix ‘with/leading them’). Swete 41:5 read בַּסָּךְ אֶדַּדֵּם instead as בְּסֻכָּה אַדִּירָה (‘in the place of a wondrous tent/tabernacle’). Closes with the resonant picture of הָמוֹן חוֹגֵג (‘a festival-keeping crowd,’ H1995 + חָגַג H2287)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-42-P1",
+      "is_poetry": true,
+      "analytical": "Why are you bowed-down, my soul,\nand [why] do you murmur-in-turmoil upon me?\nWait-in-hope for God, for yet I will give-thanks-to him—[the] salvations of his face!",
+      "literary": "Why are you sunken low, my soul,\nand churning restlessly within me?\nWait expectantly on God, for I shall yet give him thanks—the deliverance of his face!",
+      "dynamic": "Why are you weighed down in despair, my soul,\nand churning with turmoil inside me?\nHold on to hope in God, for I will thank him yet again—the deliverance his presence brings!",
+      "exegetical_note": "MT 42:6 [EV 42:5]; Swete 41:6 (ἵνα τί περίλυπος εἶ, ἡ ψυχή, καὶ ἵνα τί συνταράσσεις με; ἔλπισον ἐπὶ τὸν θεόν, ὅτι ἐξομολογήσομαι αὐτῷ· σωτήριον τοῦ προσώπου μου ὁ θεός μου.). First occurrence of the triple refrain structuring Psalms 42–43 (vv. 6, 12; 43:5; with Masoretic paseq in WLC). Addresses feminine נַפְשִׁי (‘my soul’) with 2fs Hithpolel תִּשְׁתּוֹחֲחִי (שָׁחַח, ‘be bowed down, sunken,’ H7817), 2fs wayyiqtol וַתֶּהֱמִי (הָמָה, ‘murmur, groan, churn in turmoil,’ H1993), and 2fs Hiphil imperative הוֹחִילִי (יָחַל, ‘wait in expectant hope,’ H3176). Notice the slight MT variation from vv. 12 and 43:5: here colon 3 closes with יְשׁוּעוֹת פָּנָיו (‘the salvations/deliverances of his face/presence,’ intensive plural יְשׁוּעוֹת H3444), while אֱלֹהַי (‘My God’) opens v. 7—whereas Swete 41:6 pulls אֱלֹהַי back onto v. 6 and reads 1cs ‘my face’ (σωτήριον τοῦ προσώπου μου ὁ θεός μου) to harmonize all three refrains. Swete’s περίλυπος (‘deeply sorrowful’) and ταράσσω (‘trouble’) echo in Jesus’ Gethsemane and passion anguish (Matt 26:38; Mark 14:34; John 12:27)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-42-P2",
+      "is_poetry": true,
+      "analytical": "My God, upon me my soul is bowed-down;\ntherefore I remember you from [the] land of Jordan and [the] Hermons, from Mount Mizar.",
+      "literary": "My God, deep within me my soul has sunk low;\nso I call you to mind from the Jordan’s land, from Hermon’s ridges and Mount Mizar.",
+      "dynamic": "My God, my soul sinks low within me;\nso I remember you from the Jordan region, from Hermon’s peaks and Mount Mizar.",
+      "exegetical_note": "MT 42:7 [EV 42:6]; Swete 41:7 (πρὸς ἐμαυτὸν ἡ ψυχή μου ἐταράχθη· διὰ τοῦτο μνησθήσομαί σου ἐκ γῆς Ἰορδάνου καὶ Ἑρμωνιείμ, ἀπὸ ὄρους μικροῦ.). Opens stanza 2 with vocative אֱלֹהַי (‘My God,’ moved into v. 6 by Swete 41:6) and locates the exile far north at the mountainous headwaters of the upper Jordan: אֶרֶץ יַרְדֵּן (‘the land of the Jordan,’ H3383), plural חֶרְמוֹנִים (‘the peaks/ridges of Hermon,’ H2769, massive triple-peaked massif on Israel’s northern frontier), and הַר מִצְעָר (‘Mount Mizar,’ H4706—literally ‘little mountain,’ so Swete ἀπὸ ὄρους μικροῦ, either a local spur of the Hermon range or a wistful reference to humble Mount Zion contrasted with lofty Hermon)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-42-P2",
+      "is_poetry": true,
+      "analytical": "Deep unto deep [is] calling at [the] sound of your waterfalls [water-spouts];\nall your breakers and your waves over me have passed.",
+      "literary": "Deep answers deep at the thunder of your cataracts;\nall your surging waves and breakers have rolled over me.",
+      "dynamic": "One watery abyss roars out to another at the crash of your cataracts;\nall your pounding breakers and waves have swept right over me.",
+      "exegetical_note": "MT 42:8 [EV 42:7]; Swete 41:8 (ἄβυσσος ἄβυσσον ἐπικαλεῖται εἰς φωνὴν τῶν καταρακτῶν σου· πάντες οἱ μετεωρισμοί σου καὶ τὰ κύματά σου ἐπ᾽ ἐμὲ διῆλθον.). Cosmic chaos-waters imagery blending the cascading torrents of the Hermon springs with the primordial subterranean תְּהוֹם (‘deep,’ H8415; Swete ἄβυσσος). Rare noun צִנּוֹרֶיךָ (צִנּוּר, ‘water-channel, cataract, waterfall,’ H6794, only here and 2 Sam 5:8 ‘water-shaft’; Swete καταρακτῶν) pairs with מִשְׁבָּרֶיךָ וְגַלֶּיךָ (‘your breakers and your waves,’ H4867 + H1530)—colon 2 is echoed verbatim in Jonah’s psalm from the depths of the sea (Jonah 2:4)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-42-P2",
+      "is_poetry": true,
+      "analytical": "By-day YHWH commands his steadfast-love,\nand in the night his song [is] with me—a prayer to [the] God of my life.",
+      "literary": "By day Yahweh sends forth his steadfast love;\nthrough the night his song abides with me—a prayer to the God of my life.",
+      "dynamic": "By day Yahweh dispatches his unfailing love,\nand through the night his song stays with me—a prayer to the God who gives me life.",
+      "exegetical_note": "MT 42:9 [EV 42:8]; Swete 41:9 (ἡμέρας ἐντελεῖται Κύριος τὸ ἔλεος αὐτοῦ, καὶ νυκτὸς δηλώσει· παρ᾽ ἐμοὶ προσευχὴ τῷ θεῷ τῆς ζωῆς μου.). Sole occurrence of H3068 (יְהוָה) in Psalm 42 (with 2 Masoretic paseqs in WLC)—a striking preservation of the personal covenant name at the emotional pivot of an otherwise Elohistic psalm! Contains the sole Masoretic Ketiv/Qere pair in Psalms 42–48: Ketiv שירה (archaic 3ms suffix -h ‘his song,’ or feminine noun ‘a song’) vs. Qere שִׁירוֹ (‘his song,’ H7892; primary tiers follow Qere; contrast Swete 41:9 verb δηλώσει ‘he will declare’). Piel יְצַוֶּה (‘commands, dispatches,’ צָוָה H6680) personifies חַסְדּוֹ (‘his steadfast love,’ H2617, never ‘shame’) as a royal envoy guarding the psalmist by day while his song and תְּפִלָּה (‘prayer,’ H8605) sustain him through the night before אֵל חַיָּי (‘the God of my life,’ H410 + H2416)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-42-P2",
+      "is_poetry": true,
+      "analytical": "I say to God, my crag [rock], “Why have you forgotten me?\nWhy mourning [darkened] do I walk\nin [the] oppression of [an] enemy?”",
+      "literary": "I speak to God, my Rock, “Why have you forgotten me?\nWhy do I walk along in dark mourning\nbeneath an enemy’s oppression?”",
+      "dynamic": "I cry out to God, my Rock, “Why have you forgotten me?\nWhy must I go around dressed in grief,\nweighed down by the oppression of my foe?”",
+      "exegetical_note": "MT 42:10 [EV 42:9]; Swete 41:10 (ἐρῶ τῷ θεῷ Ἀντιλήμπτωρ μου εἶ, διὰ τὶ μου ἐπελάθου; ἵνα τὶ σκυθρωπάζων πορεύομαι ἐν τῷ ἐκθλίβειν τὸν ἐχθρόν μου;). With Masoretic paseq in WLC. Cohortative אוֹמְרָה (‘I say / let me say’) appeals to אֵל סַלְעִי (‘God, my crag/Rock,’ סֶלַע H5553; Swete replaces the rock metaphor with abstract Ἀντιλήμπτωρ μου ‘my helper/protector’). Qal participle קֹדֵר (קָדַר, ‘be dark, go about in dark mourning garments,’ H6937, cf. Ps 35:14; 38:7) coupled with בְּלַחַץ אוֹיֵב (‘under the oppression of an enemy,’ H3906 + H341) recurs almost verbatim in Ps 43:2 (with Hithpael אֶתְהַלֵּךְ)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-42-P2",
+      "is_poetry": true,
+      "analytical": "With a shattering in my bones my adversaries have taunted me,\nin their saying to me all the day, “Where [is] your God?”",
+      "literary": "Like a shattering blow in my bones, my foes taunt me,\nsaying to me all day long, “Where is your God?”",
+      "dynamic": "My enemies wound me as if shattering my very bones,\nmocking me all day long, “Where is your God?”",
+      "exegetical_note": "MT 42:11 [EV 42:10]; Swete 41:11 (ἐν τῷ καταθλάσαι τὰ ὀστᾶ μου ὠνείδισάν με οἱ θλίβοντές με, ἐν τῷ λέγειν αὐτούς μοι καθ᾽ ἑκάστην ἡμέραν Ποῦ ἐστιν ὁ θεός σου;). With Masoretic paseq in WLC. Rare noun רֶצַח (‘shattering, murderous blow,’ H7524, occurring only here and Ezek 21:27; preceded by beth of comparison/accompaniment) captures the physical agony caused by the foes’ taunts (Piel חֵרְפוּנִי, חָרַף H2778; צוֹרְרָי H6887) as they repeat the stinging question of v. 4: אַיֵּה אֱלֹהֶיךָ (‘Where is your God?’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-42-P2",
+      "is_poetry": true,
+      "analytical": "Why are you bowed-down, my soul,\nand why do you murmur-in-turmoil upon me?\nWait-in-hope for God, for yet I will give-thanks-to him—[the] salvations of my face and my God!",
+      "literary": "Why are you sunken low, my soul,\nand why are you churning restlessly within me?\nWait expectantly on God, for I shall yet give him thanks—the deliverance of my face and my God!",
+      "dynamic": "Why are you weighed down in despair, my soul,\nand why are you churning with turmoil inside me?\nHold on to hope in God, for I will thank him yet again—the one who rescues me, my God!",
+      "exegetical_note": "MT 42:12 [EV 42:11]; Swete 41:12 (ἵνα τί περίλυπος εἶ, ἡ ψυχή, καὶ ἵνα τί συνταράσσεις με; ἔλπισον ἐπὶ τὸν θεόν, ὅτι ἐξομολογήσομαι αὐτῷ· ἡ σωτηρία τοῦ προσώπου μου ὁ θεός μου.). Second occurrence of the refrain (with Masoretic paseq in WLC), identical word-for-word to Ps 43:5 and varying slightly from v. 6 by repeating interrogative וּמַה (‘and why’) before תֶּהֱמִי and closing with יְשׁוּעֹת פָּנַי וֵאלֹהָי (‘the salvations/saving help of my face/countenance and my God’—the One who lifts up the psalmist’s downcast face)."
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "book_code": "LEV",
+  "book_name": "Leviticus",
+  "chapter": 20,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "LEV-20-P1",
+      "title": "Penalties for Molech Child Sacrifice, Necromancy, and the Call to Holiness",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "LEV-20-P2",
+      "title": "Capital Penalties for Cursing Parents and Severe Sexual Crimes",
+      "start_verse": 9,
+      "end_verse": 16
+    },
+    {
+      "id": "LEV-20-P3",
+      "title": "Excision and Childlessness Penalties for Prohibited Kinship Unions",
+      "start_verse": 17,
+      "end_verse": 21
+    },
+    {
+      "id": "LEV-20-P4",
+      "title": "Covenant Separation from the Nations and Penalty for Mediums",
+      "start_verse": 22,
+      "end_verse": 27
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LEV-20-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "WLC opens the sole Masoretic paragraph break of Leviticus 20, introducing the casuistic judicial penalties paired with the apodictic moral prohibitions of Leviticus 18 and 19. DIVINE-NAME & CHAPTER AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 5× across Leviticus 20 (vv. 1, 7, 8, 24, 26), including 4× in the Holiness Code self-predication refrain אֲנִי יְהוָה (vv. 7, 8, 24, 26); H430 (אֱלֹהִים, ‘God’) occurs 2× (vv. 7, 24); Masoretic Ketiv/Qere pairs occur 0×; Pentateuchal Qere Perpetuum הִוא / הַהִוא occurs 3× (vv. 6, 14, 21); all 27 verses are prose (0 poetic verses); and Swete LXX aligns 1:1 across all 27 verses. VERIFIED QUMRAN DSS BOUNDS FOR LEVITICUS 20: 11QpaleoLevᵃ (11Q1, Paleo-Hebrew, late 2nd–1st c. BCE) is strictly extant only at 20:1–6; 4QLevᵉ (4Q26a, DJD XII) is strictly extant only at 20:1–3 and 20:27; 1QpaleoLev-Num (1Q3, DJD I) is strictly extant only at 20:20–24; ZERO extant Qumran manuscripts survive at 20:7–19 or 20:25–26. Standard 5-token speech formula (first of 5× H3068 tokens; Swete LXX Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LEV-20-P1",
+      "is_poetry": false,
+      "analytical": "“And to [the] sons of Israel you shall say: ‘Any man [man by man] from [the] sons of Israel or [and] from the sojourner [resident-alien] who sojourns in Israel who gives from his seed [offspring] to Molech—dying he shall be put-to-death; [the] people of the land shall stone him with stone[s].",
+      "literary": "“Say also to the people of Israel: ‘Any one of the people of Israel, or of the resident aliens who live in Israel, who gives any of his offspring to Molech shall surely be put to death; the people of the land shall stone him to death.",
+      "dynamic": "“Give this message to the Israelites: ‘Any Israelite or any resident alien living in Israel who sacrifices any of his children to Molech must surely be put to death; the people of the land must stone him to death.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Token 11 הַגָּר (Qal active participle of גּוּר H1481a, ‘who sojourns / resides as a resident alien’) prints erroneous homograph gloss ‘dread; be afraid’ (H1481c); and token 19 עַם (H5971, ‘[the] people [of the land]’) prints ‘kinsman.’ VERIFIED QUMRAN DSS: Both 11Q1 (11QpaleoLevᵃ, extant 20:1–6) and 4Q26a (4QLevᵉ, extant 20:1–3, 27) attest this verse. Opens Yahweh’s nested speech through Moses to Israel (running uninterrupted through v. 27). Distributive doubling אִישׁ אִישׁ (‘man by man / anyone,’ H376) explicitly binds both native Israelites and locked הַגֵּר הַגָּר בְּיִשְׂרָאֵל (‘the resident alien who sojourns in Israel,’ H1616; Swete LXX τῶν γεγενημένων προσηλύτων ‘proselytes’). Locked proper name לַמֹּלֶךְ (H4432, ‘Molech,’ matching 18:21) pairs the consonants of מֶלֶךְ (‘king,’ Canaanite/Ammonite underworld deity) with the vowels of בֹּשֶׁת (‘shame’), though epigraphic Punic mlk (‘molk,’ a votive child-sacrifice term) is also debated; Swete LXX translates ἄρχοντι (‘to a ruler’). Emphatic Qal infinitive absolute + Hophal yiqtol מוֹת יוּמָת (‘dying he shall be put to death / shall surely be put to death,’ מוּת H4191) is executed corporately by עַם הָאָרֶץ (‘the people of the land,’ collective citizenry; Swete LXX τὸ ἔθνος τὸ ἐπὶ τῆς γῆς) using collective singular בָאָבֶן (‘with stones,’ אֶבֶן H68; Swete LXX plural ἐν λίθοις)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LEV-20-P1",
+      "is_poetry": false,
+      "analytical": "And I myself will set my face against that man, and I will cut him off from [the] midst of his people, because from his seed [offspring] he gave to Molech, so-as to defile my sanctuary and to profane [the] name of my holiness [my holy name].",
+      "literary": "I myself will set my face against that man and will cut him off from among his people, because he has given of his offspring to Molech, defiling my sanctuary and profaning my holy name.",
+      "dynamic": "I myself will set my face against that man and cut him off from his people, because by sacrificing his children to Molech he has defiled my sanctuary and profaned my holy name.",
+      "exegetical_note": "OSHB OVERRIDE: Token 10 עַמּוֹ (עַם H5971, ‘his people’) prints ‘kinsman.’ VERIFIED QUMRAN DSS: Both 11Q1 (11QpaleoLevᵃ, extant 20:1–6) and 4Q26a (4QLevᵉ, extant 20:1–3) attest this verse. Emphatic independent pronoun וַאֲנִי (‘And I myself’) intensifies the covenant-curse idiom אֶתֵּן אֶת־פָּנַי בָּאִישׁ הַהוּא (‘I will set my face against that man,’ cf. 17:10; 20:5, 6; 26:17), followed by active divine excision (karet) via Hiphil weqatal וְהִכְרַתִּי (locked כָּרַת H3772, ‘cut off’; Swete LXX ἀπολῶ ‘destroy’). Preposition לְמַעַן (H4616) carries consequential force (‘so as to / resulting in’) governing two Piel infinitives: טַמֵּא אֶת־מִקְדָּשִׁי (‘defile my sanctuary,’ מִקְדָּשׁ H4720, showing that abominable idolatry pollutes Yahweh’s sanctuary even from afar!) and locked חָלַל III וּלְחַלֵּל אֶת־שֵׁם קָדְשִׁי (‘profane my holy name,’ H2490 + H8034 + H6944; Swete LXX ἄρχοντι for Molech and τὸ ὄνομα τῶν ἡγιασμένων μοι ‘the name of the things consecrated to me’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LEV-20-P1",
+      "is_poetry": false,
+      "analytical": "And if hiding they hide—[the] people of the land—their eyes from that man when he gives from his seed [offspring] to Molech, so-as not to put him to death,",
+      "literary": "And if the people of the land ever close their eyes to that man when he gives any of his offspring to Molech, and do not put him to death,",
+      "dynamic": "And if the people of the land deliberately look the other way when that man sacrifices any of his children to Molech and fail to put him to death,",
+      "exegetical_note": "TWO OSHB OVERRIDES: Token 4 עַם (H5971, ‘people [of the land]’) prints ‘kinsman,’ and token 7 עֵינֵיהֶם (עַיִן H5869, ‘their eyes’) prints erroneous homograph gloss ‘spring; partridge-spring; dragon-spring.’ VERIFIED QUMRAN DSS: 11Q1 (11QpaleoLevᵃ, extant 20:1–6) attests this verse (note 4Q26a is lacunose across vv. 4–26). Intensive Hiphil infinitive absolute + Hiphil yiqtol הַעְלֵם יַעְלִימוּ (עָלַם H5956, ‘hiding they hide / deliberately close [their eyes]’; Swete LXX ὑπερόψει ὑπερίδωσιν ‘overlooking they overlook’) indicts willful judicial negligence—refusing to execute capital justice via Hiphil infinitive construct לְבִלְתִּי הָמִית אֹתוֹ (‘so as not to put him to death’). Note Swete LXX renders עַם הָאָרֶץ as οἱ αὐτόχθονες τῆς γῆς (‘the native-born of the land’) and לַמֹּלֶךְ as ἄρχοντι."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LEV-20-P1",
+      "is_poetry": false,
+      "analytical": "then I myself will set my face against that man and against his clan [family], and I will cut-off him and all those-prostituting-themselves after him, to prostitute-themselves after Molech, from [the] midst of their people.",
+      "literary": "then I myself will set my face against that man and against his clan, and I will cut off from among their people both him and all who follow him in prostituting themselves after Molech.",
+      "dynamic": "then I myself will set my face against that man and his entire family, and I will cut off from their people both him and everyone who follows him in unfaithful worship of Molech.",
+      "exegetical_note": "OSHB OVERRIDE: Token 18 עַמָּם (עַם H5971, ‘their people’) prints ‘kinsman.’ VERIFIED QUMRAN DSS: 11Q1 (11QpaleoLevᵃ, extant 20:1–6) attests this verse. Apodosis of v. 4: Qal weqatal וְשַׂמְתִּי (שׂוּם H7760, varying נָתַן of v. 3) followed by emphatic pronoun אֲנִי (‘I myself’) widens Yahweh’s direct excision (כָּרַת H3772) beyond the offender to his complicit clan (מִשְׁפַּחְתּוֹ, מִשְׁפָּחָה H4940) and all who join his idolatry—described by the vivid covenant-infidelity verb זָנָה (H2181, participle הַזֹּנִים + infinitive לִזְנוֹת ‘prostitute oneself / act unfaithfully,’ cf. Exod 34:15–16; Lev 17:7; 20:6). NOTABLE SWETE LXX DIVERGENCE: Swete LXX blunts the first זָנָה to τοὺς ὁμονοοῦντας αὐτῷ (‘those who are of one mind / conspire with him’) and pluralizes articular הַמֹּלֶךְ to εἰς τοὺς ἄρχοντας (‘after the rulers’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LEV-20-P1",
+      "is_poetry": false,
+      "analytical": "And the soul [person] who turns to the mediums [necromancers] and to the spiritists [familiar-spirits] to prostitute-himself after them—I will set my face against that soul [person] and will cut him off from [the] midst of his people.",
+      "literary": "If a person turns to mediums and spiritists, prostituting himself after them, I will set my face against that person and will cut him off from among his people.",
+      "dynamic": "If anyone turns to mediums and spiritists and acts unfaithfully by following them, I will set my face against that person and cut him off from his people.",
+      "exegetical_note": "OSHB OVERRIDE: Token 18 עַמּוֹ (עַם H5971, ‘his people’) prints ‘kinsman.’ VERIFIED QUMRAN DSS: 11Q1 (11QpaleoLevᵃ, extant 20:1–6) concludes its extant Leviticus 20 attestation here. PENTATEUCHAL QERE PERPETUUM: Token 14 הַהִוא (written ההוא, pointed הַהִוא, 3fs) agrees with grammatically feminine הַנֶּפֶשׁ (locked נֶפֶשׁ H5315, ‘soul / person’), before the closing clause shifts to generic masculine אֹתוֹ ... עַמּוֹ (‘him ... his people’; Swete LXX levels to feminine αὐτὴν ... αὐτῆς). Pairs two occult practitioners also banned in 19:31 and condemned to stoning in 20:27 (framing the chapter): הָאֹבֹת (אוֹב H178, ‘mediums / ghosts of the dead’; Swete LXX ἐνγαστριμύθοις ‘ventriloquists,’ reflecting the muffled voice associated with consulting the dead, Isa 29:4) and הַיִּדְּעֹנִים (יִדְּעֹנִי H3049, from יָדַע ‘know’: ‘necromancers / spiritists / familiar spirits’; Swete LXX ἐπαοιδοῖς ‘enchanters’). Consulting the dead is branded spiritual prostitution (לִזְנוֹת אַחֲרֵיהֶם, linking directly to the Molech idolatry of v. 5)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LEV-20-P1",
+      "is_poetry": false,
+      "analytical": "Therefore consecrate yourselves [set yourselves apart] and be holy, for I [am] YHWH your God.",
+      "literary": "Consecrate yourselves, therefore, and be holy, for I am Yahweh your God.",
+      "dynamic": "So set yourselves apart as holy and live holy lives, because I am Yahweh your God.",
+      "exegetical_note": "OSHB OVERRIDE: Token 7 אֱלֹהֵיכֶם (H430, ‘your God,’ first of 2× in ch. 20) prints ‘rulers; judges; divine ones; angels.’ Second of 5× H3068 tokens and first of 4× אֲנִי יְהוָה refrains in ch. 20 (vv. 7, 8, 24, 26). Hithpael weqatal וְהִתְקַדִּשְׁתֶּם (locked קָדַשׁ H6942, ‘consecrate yourselves / set yourselves apart as holy’) paired with Qal weqatal וִהְיִיתֶם קְדֹשִׁים (‘and be holy,’ קָדוֹשׁ H6918) directly echoes the Holiness Code banner of 11:44 and 19:2, anchoring vv. 1–6 and bridging into vv. 9–21. SWETE LXX DIVERGENCE: Swete LXX omits וְהִתְקַדִּשְׁתֶּם and adds ἅγιος (‘holy’) into the motive clause (καὶ ἔσεσθε ἅγιοι, ὅτι ἅγιος ἐγὼ Κύριος ὁ θεὸς ὑμῶν), harmonizing toward 19:2 and 20:26. Note ZERO verified Qumran manuscripts are extant at 20:7–19."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LEV-20-P1",
+      "is_poetry": false,
+      "analytical": "And you shall keep my statutes and do them; I [am] YHWH who sanctifies [makes-holy] you.",
+      "literary": "You shall keep my statutes and do them; I am Yahweh who makes you holy.",
+      "dynamic": "Carefully obey my statutes and put them into practice, for I am Yahweh who sets you apart as holy.",
+      "exegetical_note": "Third of 5× H3068 tokens and second of 4× אֲנִי יְהוָה refrains in ch. 20. Balances Israel’s active covenant obedience—וּשְׁמַרְתֶּם אֶת־חֻקֹּתַי וַעֲשִׂיתֶם אֹתָם (locked שָׁמַר H8104 + חֻקָּה H2708 + עָשָׂה H6213)—with Yahweh’s foundational sanctifying initiative in the first Leviticus appearance of the Holiness Code’s participial seal אֲנִי יְהוָה מְקַדִּשְׁכֶם (Piel active participle of קָדַשׁ H6942 + 2mp suffix, ‘I am Yahweh who sanctifies / makes you holy,’ recurring in 21:8, 15, 23; 22:9, 16, 32; cf. Exod 31:13). Swete LXX mirrors MT 1:1 (ἐγὼ Κύριος ὁ ἁγιάζων ὑμᾶς)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LEV-20-P2",
+      "is_poetry": false,
+      "analytical": "For any man [man by man] who curses his father and [or] his mother—dying he shall be put-to-death; his father and [or] his mother he has cursed; his bloodguilt [bloods] [is] upon him.",
+      "literary": "For anyone who curses his father or his mother shall surely be put to death; he has cursed his father or his mother—his bloodguilt is upon him.",
+      "dynamic": "Anyone who curses his father or his mother must surely be put to death. Because he has cursed his father or his mother, he is responsible for his own death.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Both tokens of Piel קָלַל (H7043, yiqtol יְקַלֵּל at #5 and qatal קִלֵּל at #14, ‘curse / revile / treat with contempt’) print the unrelated Qal gloss ‘be slight; swift; trifling; be abated.’ Launches the family and sexual penalty code (vv. 9–21) with the severe violation of the Fifth Commandment (Exod 20:12; 21:17; Lev 19:3; quoted directly by Jesus in Matt 15:4 and Mark 7:10). Hebrew conjunction וְ in אָבִיו וְאֶת־אִמּוֹ carries disjunctive legal scope (‘father or mother,’ explicitly rendered ἢ τὴν μητέρα αὐτοῦ in Swete LXX). FIRST OF 6× BLOODGUILT FORMULAS IN LEVITICUS 20 (vv. 9, 11, 12, 13, 16, 27): Plural construct דָּמָיו בּוֹ (lit. ‘his bloods [are] upon him,’ דָּם H1818; Swete LXX ἔνοχος ἔσται ‘he shall be liable/guilty’) declares that the offender alone bears legal liability for his execution, exonerating the community of innocent bloodshed (cf. Josh 2:19; 2 Sam 1:16; Ezek 18:13)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LEV-20-P2",
+      "is_poetry": false,
+      "analytical": "And a man who commits-adultery with [the] wife of a man—who commits-adultery with [the] wife of his neighbor—dying shall be put-to-death the adulterer and the adulteress.",
+      "literary": "If a man commits adultery with another man’s wife—commits adultery with the wife of his neighbor—both the adulterer and the adulteress shall surely be put to death.",
+      "dynamic": "If a man commits adultery with another man’s wife—with the wife of his neighbor—both the man and the woman who committed adultery must surely be put to death.",
+      "exegetical_note": "Casuistic penalty corresponding to 18:20 and the Seventh Commandment (Exod 20:14; cf. Deut 22:22; John 8:5). MT preserves an emphatic double relative clause (אֲשֶׁר יִנְאַף אֶת־אֵשֶׁת אִישׁ אֲשֶׁר יִנְאַף אֶת־אֵשֶׁת רֵעֵהוּ, clarifying ‘a man’s wife’ specifically as ‘the wife of his neighbor,’ רֵעַ H7453; Swete LXX inserts disjunctive ἤ ‘or’ between them). Crucially, MT employs two symmetrical Qal active participles of נָאַף (H5003)—masculine הַנֹּאֵף (‘the adulterer’) and feminine הַנֹּאָפֶת (‘the adulteress’)—holding both consenting parties equally responsible under the singular-leading verb מוֹת־יוּמַת (Swete LXX pluralizes θανατούσθωσαν and shifts the woman to passive participle ἡ μοιχευομένη)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LEV-20-P2",
+      "is_poetry": false,
+      "analytical": "And a man who lies with [the] wife of his father—[the] nakedness of his father he has uncovered; dying they shall be put-to-death, [the] two of them; their bloodguilt [bloods] [is] upon them.",
+      "literary": "If a man lies with his father’s wife, he has uncovered his father’s nakedness; both of them shall surely be put to death—their bloodguilt is upon them.",
+      "dynamic": "If a man has sexual relations with his father’s wife, he has dishonored his father. Both of them must surely be put to death; they are responsible for their own deaths.",
+      "exegetical_note": "Capital penalty corresponding to the apodictic prohibition of 18:8 (sexual union with a stepmother or other wife of one’s father, cf. Gen 35:22; 1 Cor 5:1). Retains the locked legal euphemism עֶרְוַת אָבִיו גִּלָּה (‘uncovered his father’s nakedness,’ עֶרְוָה H6172 + Piel גָּלָה H1540) in OAV and OLV while unpacking the honor-violation idiom in ODV, matching 18:8. Both consenting partners (שְׁנֵיהֶם, dual ‘the two of them’) receive capital sentence with the second of 6× bloodguilt formulas in ch. 20 (דְּמֵיהֶם בָּם; Swete LXX ἔνοχοί εἰσιν, with singular verb θανατούσθω before ἀμφότεροι)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LEV-20-P2",
+      "is_poetry": false,
+      "analytical": "And a man who lies with his daughter-in-law—dying they shall be put-to-death, [the] two of them; a perversion [unnatural-confusion] they have done; their bloodguilt [bloods] [is] upon them.",
+      "literary": "If a man lies with his daughter-in-law, both of them shall surely be put to death; they have committed a perversion—their bloodguilt is upon them.",
+      "dynamic": "If a man has sexual relations with his daughter-in-law, both of them must surely be put to death. What they have done is a perversion; they are responsible for their own deaths.",
+      "exegetical_note": "Capital penalty corresponding to 18:15 (union with a son’s wife, כַּלָּתוֹ H3618; Swete LXX νύμφης αὐτοῦ). Features the second and final occurrence in the entire Old Testament of locked rare noun תֶּבֶל (H8397, ‘perversion [unnatural-confusion],’ linked to בָּלַל ‘confuse / mix’ and used elsewhere only of bestiality in 18:23; Swete LXX paraphrases ἠσεβήκασιν γάρ ‘for they have acted impiously’). Closes with the third of 6× bloodguilt formulas in ch. 20 (דְּמֵיהֶם בָּם)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LEV-20-P2",
+      "is_poetry": false,
+      "analytical": "And a man who lies with a male [the] lyings of a woman—an abomination [detestable-thing] they have done, [the] two of them; dying they shall be put-to-death; their bloodguilt [bloods] [is] upon them.",
+      "literary": "If a man lies with a male as with a woman, both of them have committed an abomination; they shall surely be put to death—their bloodguilt is upon them.",
+      "dynamic": "If a man lies with a man as one lies with a woman, both of them have committed a detestable thing. They must surely be put to death; they are responsible for their own deaths.",
+      "exegetical_note": "Capital penalty corresponding to 18:22, repeating the exact Hebrew construction יִשְׁכַּב אֶת־זָכָר מִשְׁכְּבֵי אִשָּׁה (lit. ‘lies with a male [the] lyings of a woman,’ זָכָר H2145 + plural construct מִשְׁכָּב H4904; Swete LXX κοιμηθῇ μετὰ ἄρσενος κοίτην γυναικός). Marks the sixth and final occurrence in Leviticus (18:22, 26, 27, 29, 30; 20:13) of locked noun תּוֹעֵבָה (H8441, ‘abomination [detestable-thing]’ in OAV, ‘abomination’ in OLV, ‘detestable thing’ in ODV; Swete LXX βδέλυγμα), alongside the fourth of 6× bloodguilt formulas in ch. 20 (דְּמֵיהֶם בָּם)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LEV-20-P2",
+      "is_poetry": false,
+      "analytical": "And a man who takes a woman and her mother—depravity [wickedness] [is] it; with fire they shall burn him and them, so-that there shall not be depravity in your midst.",
+      "literary": "If a man takes both a woman and her mother, it is depravity; he and they shall be burned with fire, so that there may be no depravity among you.",
+      "dynamic": "If a man marries both a woman and her mother, it is depravity. Both he and they must be burned with fire, so that no such depravity exists among you.",
+      "exegetical_note": "Capital penalty corresponding to 18:17 (taking both a woman and her mother/daughter in marriage or sexual union). Twice employs locked moral noun זִמָּה (H2154, ‘depravity / wicked scheme,’ matching 18:17; Swete LXX ἀνόμημα / ἀνομία ‘lawlessness’), paired with Pentateuchal Qere Perpetuum הִוא (token 9, written הוא, pointed הִוא, agreeing with feminine זִמָּה). Specifies burning with fire (בָּאֵשׁ יִשְׂרְפוּ אֹתוֹ וְאֶתְהֶן, indefinite 3mp active Qal of שָׂרַף H8313 with 3ms ‘him’ and 3fp ‘them [fem.]’)—one of only two offenses in Leviticus penalized by fire (here and the priest’s daughter in 21:9; cf. Gen 38:24; Josh 7:15, 25)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LEV-20-P2",
+      "is_poetry": false,
+      "analytical": "And a man who gives his lying [emission] to a beast [animal]—dying he shall be put-to-death; and the beast [animal] you [pl.] shall kill.",
+      "literary": "If a man lies with an animal, he shall surely be put to death, and you shall kill the animal.",
+      "dynamic": "If a man has sexual relations with an animal, he must surely be put to death, and you must also kill the animal.",
+      "exegetical_note": "Capital penalty corresponding to 18:23a and Exod 22:19 (MT 22:18), repeating the legal idiom יִתֵּן שְׁכָבְתּוֹ בִּבְהֵמָה (שְׁכֹבֶת H7903 ‘lying / emission’ + בְּהֵמָה H929 ‘animal / beast’; Swete LXX δῷ κοιτασίαν αὐτοῦ ἐν τετράποδι). Shifts smoothly from 3ms passive execution (מוֹת יוּמָת) to corporate 2mp Qal yiqtol תַּהֲרֹגוּ (הָרַג H2026, ‘you shall kill’) for the animal so that no living reminder of the defiling violation remains in the community."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LEV-20-P2",
+      "is_poetry": false,
+      "analytical": "And a woman who approaches any beast [animal] to mate with it—then you [ms.] shall kill the woman and the beast [animal]; dying they shall be put-to-death; their bloodguilt [bloods] [is] upon them.",
+      "literary": "If a woman approaches any animal to mate with it, you shall kill the woman and the animal; they shall surely be put to death—their bloodguilt is upon them.",
+      "dynamic": "If a woman approaches any animal to mate with it, you must kill both the woman and the animal. They must surely be put to death; they are responsible for their own deaths.",
+      "exegetical_note": "Capital penalty corresponding to 18:23b, pairing Qal yiqtol תִּקְרַב (‘approaches,’ קָרַב H7126) with Qal infinitive construct לְרִבְעָה אֹתָהּ (רָבַע H7250 ‘mate / copulate’ + preposition אֵת H854 ‘with it’; Swete LXX renders passively βιβασθῆναι αὐτὴν ὑπ᾽ αὐτοῦ ‘to be mounted by it’). Notice MT shifts to 2ms weqatal וְהָרַגְתָּ (‘you [sg.] shall kill,’ addressing corporate Israel as a single body, whereas Swete LXX harmonizes to 2mp ἀποκτενεῖτε matching v. 15) followed by plural מוֹת יוּמָתוּ (Swete LXX singular θανατούσθω) and the fifth of 6× bloodguilt formulas in ch. 20 (דְּמֵיהֶם בָּם)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LEV-20-P3",
+      "is_poetry": false,
+      "analytical": "And a man who takes his sister, [the] daughter of his father or [the] daughter of his mother, and sees her nakedness, and she sees his nakedness—a disgrace [reproach] [is] it, and they shall be cut-off before [the] eyes of [the] sons of their people; [the] nakedness of his sister he has uncovered; his iniquity he shall bear.",
+      "literary": "If a man takes his sister, a daughter of his father or a daughter of his mother, and sees her nakedness and she sees his nakedness, it is a disgrace, and they shall be cut off in the sight of their own people. He has uncovered his sister’s nakedness; he shall bear his iniquity.",
+      "dynamic": "If a man marries his sister, whether his father’s daughter or his mother’s daughter, and they have sexual relations with each other, it is a shameful act. They must be cut off publicly in the sight of their people. He has dishonored his sister; he will bear his guilt.",
+      "exegetical_note": "CRITICAL HOMOGRAPH ALERT — H2617 חֶסֶד II (‘DISGRACE / SHAMEFUL ACT,’ NOT ‘STEADFAST LOVE’!): Token 18 חֶסֶד (חֶסֶד הוּא) is the SOLE occurrence of H2617 in the entire book of Leviticus and belongs strictly to rare homograph חֶסֶד II (BDB H2617b, ‘disgrace, reproach, shameful deed,’ cognate with Aramaic חִסּוּדָא and attested again in Prov 14:34)—the exact semantic opposite of Torah’s locked covenant noun חֶסֶד I (‘steadfast love,’ 20× in Gen–Deut)! Confirmed unequivocally by Swete LXX ὄνειδός ἐστιν (‘it is a reproach/disgrace’). THREE OSHB OVERRIDES: Token 8 אוֹ (H176, ‘or’) prints ‘desire’; token 21 לְעֵינֵי (עַיִן H5869, ‘before the eyes / in the sight of’) prints ‘spring; partridge-spring’; and token 23 עַמָּם (עַם H5971, ‘their people’) prints ‘kinsman.’ Launches Pericope 3 (excision and childlessness sanctions, vv. 17–21), corresponding to 18:9, 11. Mutual seeing of nakedness (וְרָאָה ... וְהִיא־תִרְאֶה) establishes consenting sexual intercourse, penalized by public excision (locked כָּרַת H3772, לְעֵינֵי בְּנֵי עַמָּם) and bearing iniquity (עֲוֺנוֹ יִשָּׂא, singular in MT; Swete LXX pluralizes ἁμαρτίαν κομιοῦνται ‘they shall bear sin’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LEV-20-P3",
+      "is_poetry": false,
+      "analytical": "And a man who lies with a menstruating [unwell] woman and uncovers her nakedness—her fountain [source] he has laid-bare, and she has uncovered [the] fountain [source] of her blood; and they shall be cut-off, [the] two of them, from [the] midst of their people.",
+      "literary": "If a man lies with a menstruating woman and uncovers her nakedness, he has laid bare her flow, and she has uncovered the flow of her blood; both of them shall be cut off from among their people.",
+      "dynamic": "If a man has sexual relations with a woman during her menstrual period, both he and she have exposed the source of her bleeding; both of them must be cut off from their people.",
+      "exegetical_note": "OSHB OVERRIDE: Token 21 עַמָּם (עַם H5971, ‘their people’) prints ‘kinsman.’ Excision (karet) penalty corresponding to intentional intercourse during menstruation in 18:19 (contrasting sharply with the seven-day ritual uncleanness for inadvertent menstrual onset during intercourse in 15:24). Adjective דָּוָה (דָּוֶה H1739, ‘unwell / menstruating,’ cf. 12:2; 15:33; Swete LXX ἀποκαθημένης) is paired with the concrete bodily metaphor מְקֹרָהּ / מְקוֹר דָּמֶיהָ (מָקוֹר H4726, ‘spring / fountain / source [of her blood]’; Swete LXX πηγήν / ῥύσιν τοῦ αἵματος) and parallel verbs Hiphil הֶעֱרָה (עָרָה H6168, ‘laid bare,’ cf. v. 19) and Piel גִּלְּתָה (‘uncovered,’ holding both parties jointly responsible for locked כָּרַת excision)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LEV-20-P3",
+      "is_poetry": false,
+      "analytical": "And [the] nakedness of [the] sister of your mother or [and] [the] sister of your father you shall not uncover, for his close-relative [flesh] he has laid-bare; their iniquity they shall bear.",
+      "literary": "You shall not uncover the nakedness of your mother’s sister or of your father’s sister, for that is to lay bare one’s own close relative; they shall bear their iniquity.",
+      "dynamic": "You must not have sexual relations with your mother’s sister or your father’s sister, for that would violate a close blood relative; both of them will bear their guilt.",
+      "exegetical_note": "Sanction corresponding to 18:12–13 (paternal and maternal aunts). Notably reverses the order of 18:12–13 by placing ‘mother’s sister’ before ‘father’s sister’ (Swete LXX harmonizes back to ἀδελφῆς πατρός σου καὶ ἀδελφῆς μητρός σου ‘your father’s sister and your mother’s sister’). Grammatically displays a striking stylistic switch inside a single verse: shifting from 3ms casuistic laws to 2ms apodictic prohibition (לֹא תְגַלֵּה, ‘you shall not uncover’), then immediately resuming 3ms/3mp casuistic diction (כִּי אֶת־שְׁאֵרוֹ הֶעֱרָה עֲוֺנָם יִשָּׂאוּ, שְׁאֵר H7607 ‘close blood relative / flesh’ + Hiphil עָרָה H6168 ‘laid bare’). The penalty ‘they shall bear their iniquity’ leaves direct retribution in Yahweh’s hands rather than prescribing human execution."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LEV-20-P3",
+      "is_poetry": false,
+      "analytical": "And a man who lies with his aunt—[the] nakedness of his uncle he has uncovered; their sin they shall bear; childless they shall die.",
+      "literary": "If a man lies with his aunt, he has uncovered his uncle’s nakedness; they shall bear their sin—they shall die childless.",
+      "dynamic": "If a man has sexual relations with his uncle’s wife, he has dishonored his uncle. Both of them will bear their sin, and they will die childless.",
+      "exegetical_note": "VERIFIED QUMRAN DSS: 1QpaleoLev-Num (1Q3, DJD I, strictly extant at 20:20–24) begins its Leviticus 20 attestation here. Corresponds to 18:14, explicitly pairing דֹּדָתוֹ (דּוֹדָה H1733, ‘his aunt,’ here paternal uncle’s wife) with דֹּדוֹ (דּוֹד H1730, ‘his paternal uncle’; Swete LXX generalizes both to τῆς συγγενοῦς αὐτοῦ ‘his kinswoman’ and omits the clause חֶטְאָם יִשָּׂאוּ ‘they shall bear their sin’!). Introduces the rare divine sanction עֲרִירִים יָמֻתוּ (עֲרִירִי H6185, ‘stripped / childless,’ occurring only 4× in the OT: Gen 15:2; Lev 20:20, 21; Jer 22:30; Swete LXX ἄτεκνοι ἀποθανοῦνται)—signifying either divinely imposed barrenness or the legal exclusion of any offspring from inheriting the offender’s family line."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LEV-20-P3",
+      "is_poetry": false,
+      "analytical": "And a man who takes [the] wife of his brother—an impurity [abhorrent-defilement] [is] it; [the] nakedness of his brother he has uncovered; childless they shall be.",
+      "literary": "If a man takes his brother’s wife, it is an impurity; he has uncovered his brother’s nakedness—they shall be childless.",
+      "dynamic": "If a man marries his brother’s wife, it is an impure act; he has dishonored his brother, and they will remain childless.",
+      "exegetical_note": "VERIFIED QUMRAN DSS: 1Q3 (1QpaleoLev-Num, extant 20:20–24) attests this verse. Corresponds to 18:16 (taking a brother’s wife; the sole Pentateuchal statutory exception is levirate marriage when a brother dies leaving no son, Deut 25:5–10). Locked noun נִדָּה (H5079)—used for ritual menstrual separation in 15:19–33 and 18:19—is here extended to denote severe moral ‘impurity / indecency’ (Swete LXX ἀκαθαρσία αὐτοῦ ἐστίν), paired with the third and final Pentateuchal Qere Perpetuum הִוא in ch. 20 (token 8, written הוא, pointed הִוא). Notice MT varies the clause ‘they shall die childless’ of v. 20 to עֲרִירִים יִהְיוּ (‘they shall be childless’), whereas Swete LXX harmonizes back to ἄτεκνοι ἀποθανοῦνται (‘they shall die childless’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LEV-20-P4",
+      "is_poetry": false,
+      "analytical": "Therefore you shall keep all my statutes and all my judgments [ordinances] and do them, so-that the land to which I [am] bringing you there to dwell in it shall not vomit you out.",
+      "literary": "You shall therefore keep all my statutes and all my judgments and do them, so that the land to which I am bringing you to live may not vomit you out.",
+      "dynamic": "You must therefore obey all my statutes and all my rulings and put them into practice, so that the land to which I am bringing you to live will not vomit you out.",
+      "exegetical_note": "VERIFIED QUMRAN DSS: 1Q3 (1QpaleoLev-Num, extant 20:20–24) attests this verse. Launches the concluding holiness exhortation (vv. 22–26), closely mirroring 18:26–28. Pairs locked covenant terms חֻקֹּתַי (חֻקָּה H2708, ‘my statutes’) and מִשְׁפָּטַי (מִשְׁפָּט H4941, ‘my judgments / rulings’) with the visceral Priestly personification וְלֹא־תָקִיא אֶתְכֶם הָאָרֶץ (Hiphil yiqtol 3fs of קוֹא H6958, ‘may not vomit you out,’ preserved concretely across all three tiers just as in 18:25, 28; Swete LXX again softens to οὐ μὴ προσοχθίσῃ ὑμῖν ‘shall not be disgusted with you’). Note the redundant Hebrew locative reinforcement שָׁמָּה ... בָּהּ (‘there ... in it’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LEV-20-P4",
+      "is_poetry": false,
+      "analytical": "And you shall not walk in [the] statutes [customs] of the nation which I [am] sending-away [driving-out] from before your face; for all these [things] they did, and I loathed [abhorred] them.",
+      "literary": "And you shall not walk in the customs of the nation that I am driving out before you, for they did all these things, and therefore I abhorred them.",
+      "dynamic": "You must not follow the customs of the nation I am driving out ahead of you. Because they committed all these practices, I came to abhor them.",
+      "exegetical_note": "VERIFIED QUMRAN DSS: 1Q3 (1QpaleoLev-Num, extant 20:20–24) attests this verse. Directly echoes 18:3, 24, 28: locked חֻקֹּת (H2708) ironically designates pagan cultural ‘customs,’ and MT uses collective singular הַגּוֹי (‘the nation,’ locked גּוֹי H1471, matching 18:28; Swete LXX harmonizes to plural τῶν ἐθνῶν ‘the nations’). Expresses Yahweh’s visceral moral revulsion through Qal wayyiqtol 1cs וָאָקֻץ בָּם (קוּץ H6973, ‘feel a sickening loathing / abhor’; Swete LXX ἐβδελυξάμην αὐτούς ‘I detested them’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "LEV-20-P4",
+      "is_poetry": false,
+      "analytical": "And I said to you, “You yourselves shall possess their ground [land], and I myself will give it to you to possess it, a land flowing-with milk and honey.” I [am] YHWH your God, who has separated you from the peoples.",
+      "literary": "But I have said to you, “You shall inherit their land, and I will give it to you to possess, a land flowing with milk and honey.” I am Yahweh your God, who has separated you from the peoples.",
+      "dynamic": "But I told you, “You will take possession of their land; I myself will give it to you as your own—a land flowing with milk and honey.” I am Yahweh your God, who has set you apart from the other peoples.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Token 18 אֱלֹהֵיכֶם (H430, ‘your God,’ second of 2× in ch. 20) prints ‘rulers; judges; divine ones; angels,’ and token 23 הָעַמִּים (עַם H5971, ‘the peoples’) prints ‘kinsman.’ VERIFIED QUMRAN DSS: 1Q3 (1QpaleoLev-Num, extant 20:20–24) concludes its Leviticus 20 attestation here. Fourth of 5× H3068 tokens and third of 4× אֲנִי יְהוָה refrains in ch. 20. Recalls Yahweh’s Exodus promise (Exod 3:8, 17; 13:5; 33:3) with emphatic pronouns אַתֶּם (‘you yourselves’) and וַאֲנִי (‘and I myself’), contrasting locked אֲדָמָה (H127, ‘ground / arable land,’ אַדְמָתָם) with אֶרֶץ זָבַת חָלָב וּדְבָשׁ (‘a land flowing with milk and honey,’ H776 + H2100 + H2461 + H1706; Swete LXX renders תִּירְשׁוּ as imperative κληρονομήσατε and adds πάντων ‘all’ before τῶν ἐθνῶν). CREATION-SEPARATION BRIDGE (FIRST OF 4× בָּדַל IN vv. 24–26): Hiphil qatal הִבְדַּלְתִּי (locked בָּדַל H914, ‘separated / set apart’; Swete LXX διώρισα) deliberately links Israel’s covenant election to God’s creational separations in Gen 1:4–18."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "LEV-20-P4",
+      "is_poetry": false,
+      "analytical": "Therefore you shall separate [distinguish] between the clean beast [animal] and the unclean, and between the unclean bird [flying-creature] and the clean; and you shall not make your souls [yourselves] detestable by beast [animal] or by bird [flying-creature] or by anything that creeps-on the ground, which I have separated for you to treat-as-unclean.",
+      "literary": "You shall therefore separate the clean animal from the unclean, and the unclean bird from the clean. You shall not make yourselves detestable by animal or by bird or by anything that moves along the ground, which I have set apart for you to treat as unclean.",
+      "dynamic": "Therefore you must distinguish between clean and unclean animals and between unclean and clean birds. Do not make yourselves detestable through any animal, bird, or creature that moves along the ground, which I have separated for you as unclean.",
+      "exegetical_note": "CREATION-SEPARATION BRIDGE (SECOND AND THIRD OF 4× בָּדַל IN vv. 24–26): Directly grounds Israel’s daily dietary distinctions (Lev 11) in Yahweh’s election of Israel (v. 24)—because Yahweh separated (הִבְדַּלְתִּי, locked בָּדַל H914) Israel from the nations, Israel must visibly enact that separation (וְהִבְדַּלְתֶּם) at every meal! Notice MT’s deliberate chiastic alternation of locked טָהוֹר (H2889, ‘clean’) and טָמֵא (H2931, ‘unclean’)—‘clean animal → unclean,’ then ‘unclean bird → clean’ (Swete LXX smooths the second pair to ‘clean → unclean’ and adds αὐτούς after ἀφοριεῖτε). Piel yiqtol וְלֹא־תְשַׁקְּצוּ אֶת־נַפְשֹׁתֵיכֶם (שָׁקַץ H8262, ‘make yourselves detestable,’ echoing Lev 11:43) is paired with Qal yiqtol תִּרְמֹשׂ הָאֲדָמָה (‘creeps/moves on the ground,’ רָמַשׂ H7430 + locked אֲדָמָה H127, echoing Gen 1:25; Lev 11:44) and declarative Piel infinitive construct לְטַמֵּא (‘to regard/hold as unclean’; Swete LXX ἐν ἀκαθαρσίᾳ ‘in uncleanness’). Note ZERO verified Qumran scrolls are extant at 20:25–26."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "LEV-20-P4",
+      "is_poetry": false,
+      "analytical": "And you shall be to me holy, for holy [am] I, YHWH; and I have separated you from the peoples to be to me [mine].",
+      "literary": "You shall be holy to me, for I Yahweh am holy and have separated you from the peoples, so that you may be mine.",
+      "dynamic": "You must be holy to me, because I, Yahweh, am holy, and I have set you apart from the other peoples to belong to me.",
+      "exegetical_note": "OSHB OVERRIDE: Token 11 הָעַמִּים (עַם H5971, ‘the peoples’) prints ‘kinsman.’ Fifth and final H3068 token and fourth of 4× אֲנִי יְהוָה refrains in ch. 20. Crowns the entire chapter with a double relational frame לִי ... לִהְיוֹת לִי (‘to me ... to be mine’), combining the holiness imperative (וִהְיִיתֶם לִי קְדֹשִׁים כִּי קָדוֹשׁ אֲנִי יְהוָה, echoing 11:44–45; 19:2; 20:7) with the fourth and climactic occurrence of locked בָּדַל (H914, Hiphil wayyiqtol וָאַבְדִּל ‘and I have separated you’) in vv. 24–26: Israel’s separation is never mere isolation, but consecration for belonging exclusively to Yahweh (cf. Exod 19:5–6). SWETE LXX EXPANSION: Swete LXX expands יְהוָה to Κύριος ὁ θεὸς ὑμῶν (‘the Lord your God’) and inserts πάντων (‘all’) before τῶν ἐθνῶν."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "LEV-20-P4",
+      "is_poetry": false,
+      "analytical": "And a man or a woman—when there is in them a medium-spirit [ghost] or a necromancer-spirit [familiar-spirit]—dying they shall be put-to-death; with stone[s] they shall stone them; their bloodguilt [bloods] [is] upon them.’”",
+      "literary": "A man or a woman who is a medium or a spiritist shall surely be put to death. They shall be stoned to death; their bloodguilt is upon them.’”",
+      "dynamic": "Any man or woman who practices as a medium or a spiritist must surely be put to death. They must be stoned to death; they are responsible for their own deaths.’”",
+      "exegetical_note": "TWO OSHB OVERRIDES: Both tokens of conjunction אוֹ (H176, ‘or,’ tokens 2 and 8) print erroneous homograph gloss ‘desire.’ VERIFIED QUMRAN DSS: 4Q26a (4QLevᵉ, DJD XII, strictly extant at 20:1–3 and 20:27) attests this closing verse. Forms a deliberate structural inclusio with v. 6 (and links back to 19:31): whereas v. 6 assigned divine excision (karet) to lay Israelites who consult mediums, v. 27 assigns community capital stoning (בָּאֶבֶן יִרְגְּמוּ אֹתָם, matching Molech execution in v. 2) to any male or female practitioner ‘in whom there is an ʾōb or a yiddĕʿōnî’ (H178 + H3049, indicating claimed possession or mediumship; cf. 1 Sam 28:7–9; Acts 16:16). Concludes the chapter with the sixth and final bloodguilt formula (דְּמֵיהֶם בָּם) and closes Yahweh’s nested speech opened in v. 2. SWETE LXX DIVERGENCE: Swete LXX inserts ἀμφότεροι (‘both’) and renders indefinite 3mp יִרְגְּמוּ as 2mp imperative λίθοις λιθοβολήσατε αὐτούς (‘stone them with stones’)."
+    }
+  ]
+}

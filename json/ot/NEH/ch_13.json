@@ -1,0 +1,314 @@
+{
+  "book_code": "NEH",
+  "book_name": "Nehemiah",
+  "chapter": 13,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NEH-13-P1",
+      "title": "Exclusion of Foreigners and Expulsion of Tobiah from the Temple",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "NEH-13-P2",
+      "title": "Restoration of the Levites’ Portions and Tithes",
+      "start_verse": 10,
+      "end_verse": 14
+    },
+    {
+      "id": "NEH-13-P3",
+      "title": "Enforcement of Sabbath Holiness at the Gates",
+      "start_verse": 15,
+      "end_verse": 22
+    },
+    {
+      "id": "NEH-13-P4",
+      "title": "Reforms Against Intermarriage and Nehemiah’s Final Prayer",
+      "start_verse": 23,
+      "end_verse": 31
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NEH-13-P1",
+      "is_poetry": false,
+      "analytical": "On that day it was read in [the] book of Moses in [the] ears of the people; and it was found written in it that an Ammonite and a Moabite should not enter into [the] assembly of God until forever,",
+      "literary": "On that day they read from the Book of Moses in the hearing of the people, and in it was found written that no Ammonite or Moabite should ever enter the assembly of God,",
+      "dynamic": "On that day the Book of Moses was read aloud in the hearing of the people, and they found it written there that no Ammonite or Moabite was ever to enter the assembly of God,",
+      "exegetical_note": "Masoretic paragraph start (1st of 6 in ch. 13: vv. 1, 10, 14, 19, 22, 23). Chapter 13 overview: 31 prose verses (473 Hebrew words), zero occurrences of the Tetragrammaton (H3068 or H3069) or standalone אֲדֹנָי (H136), 16 occurrences of אֱלֹהִים (H430—the highest concentration in the book: vv. 1, 2, 4, 7, 9, 11, 14 [2×], 18, 22, 25, 26 [2×], 27, 29, 31), 1 double Masoretic Ketiv/Qere verse (v. 23, two pairs), and full alignment across all 31 verses in Swete’s Septuagint (2 Esdras 23:1–31, zero blanks). Impersonal Niphal verbs נִקְרָא (‘it was read,’ קָרָא H7121) and וְנִמְצָא כָּתוּב (‘and it was found written,’ מָצָא H4672 + כָּתַב H3789) report the public reading of סֵפֶר מֹשֶׁה (‘the Book of Moses’), specifically citing Deut 23:4–6 (EV 23:3–5). Notably, the post-exilic narrator adapts Deuteronomy’s ‘assembly of Yahweh’ into קְהַל הָאֱלֹהִים (‘the assembly of God,’ קָהָל H6951 + אֱלֹהִים H430; Swete LXX ἐκκλησίᾳ θεοῦ), preparing directly for the expulsion of Tobiah the Ammonite (vv. 4–9)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NEH-13-P1",
+      "is_poetry": false,
+      "analytical": "because they did not meet [the] sons of Israel with bread and with water, and he hired against him Balaam to curse him—yet our God turned the curse into a blessing.",
+      "literary": "because they had not met the Israelites with food and water, but had hired Balaam against them to curse them—yet our God turned the curse into a blessing.",
+      "dynamic": "because they had not met the Israelites with food and water, and instead had hired Balaam to curse them—though our God turned that curse into a blessing.",
+      "exegetical_note": "Second of 16 occurrences of אֱלֹהִים (H430) in ch. 13. Summarizes the historical rationale of Deut 23:5–6 (EV 23:4–5; Num 22–24): Piel קִדְּמוּ (קָדַם H6923, ‘they went out to meet [with hospitality],’ compare Isa 21:14) is negated, followed by singular וַיִּשְׂכֹּר עָלָיו (‘and he hired against him,’ שָׂכַר H7936—referring collectively to the Ammonite-Moabite coalition or specifically to King Balak of Moab against collective Israel, rendered plural ἐμισθώσαντο in Swete LXX) to engage Balaam (בִּלְעָם H1109) to curse them (Piel infinitive לְקַלְלוֹ, קָלַל H7043). The closing reversal—וַיַּהֲפֹךְ אֱלֹהֵינוּ הַקְּלָלָה לִבְרָכָה (‘and our God turned the curse into a blessing,’ הָפַךְ H2015 + קְלָלָה H7045 + בְּרָכָה H1293)—echoes Deut 23:6 (EV 23:5) word for word."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NEH-13-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when they heard the law, that they separated all [the] mixed-multitude from Israel.",
+      "literary": "So when they heard the law, they separated from Israel all those of mixed descent.",
+      "dynamic": "As soon as the people heard the law, they excluded from Israel everyone of foreign descent.",
+      "exegetical_note": "Immediate obedience follows the public Torah reading: Hiphil wayyiqtol וַיַּבְדִּילוּ (בָּדַל H914, ‘they separated / set apart,’ Swete LXX passive ἐχωρίσθησαν; compare 9:2; 10:29 [EV 10:28]; Ezra 6:21) removes כָל־עֵרֶב (‘all mixed company / people of mixed descent,’ עֵרֶב H6154, the exact noun used in Exod 12:38 for the ‘mixed multitude’ that left Egypt; Swete LXX πᾶς ἐπίμικτος) from the covenant worship assembly."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NEH-13-P1",
+      "is_poetry": false,
+      "analytical": "Now before this, Eliashib the priest, [who had been] appointed over [the] chamber[s] of [the] house of our God, [was] closely-related to Tobiah;",
+      "literary": "Now prior to this, Eliashib the priest, who had been placed in charge of the chambers of the house of our God, was closely connected to Tobiah,",
+      "dynamic": "Before this had happened, Eliashib the priest, who had been put in charge of the storerooms of the house of our God, was closely related to Tobiah.",
+      "exegetical_note": "Third of 16 occurrences of אֱלֹהִים (H430) in ch. 13. Late Hebrew temporal transition וְלִפְנֵי מִזֶּה (‘now before this,’ double preposition לִפְנֵי + מִן) introduces the abuses that developed during Nehemiah’s return to the Persian court (v. 6). Eliashib the priest (almost certainly the high priest Eliashib of 3:1; 12:10; 13:28) was נָתוּן בְּלִשְׁכַּת בֵּית־אֱלֹהֵינוּ (‘placed/appointed over the chamber[s] of the house of our God,’ Qal passive participle of נָתַן H5414 + collective singular לִשְׁכָּה H3957, compare plural in v. 9; Swete LXX οἰκῶν ἐν γαζοφυλακίῳ ‘dwelling in the treasury’) and קָרוֹב לְטוֹבִיָּה (‘near/related/allied to Tobiah,’ קָרוֹב H7138 denoting kinship by marriage, compare 6:17–18 and 13:28)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NEH-13-P1",
+      "is_poetry": false,
+      "analytical": "and he prepared for him a great chamber, where formerly they had been putting the grain-offering, the frankincense, and the vessels, and [the] tithe of the grain, the new-wine, and the fresh-oil—[the] prescribed-portion of the Levites and the singers and the gatekeepers—and [the] contribution of the priests.",
+      "literary": "and he had prepared for him a large chamber where formerly they had stored the grain offering, the frankincense, the temple vessels, and the tithes of grain, new wine, and fresh oil prescribed for the Levites, the singers, and the gatekeepers, together with the contributions for the priests.",
+      "dynamic": "He had set up a large room for Tobiah’s use—a room formerly used to store the grain offerings, frankincense, temple utensils, and the tithes of grain, new wine, and olive oil mandated for the Levites, singers, and gatekeepers, along with the contributions for the priests.",
+      "exegetical_note": "Exposes the gravity of Eliashib’s sacrilege: converting a central temple storeroom (לִשְׁכָּה גְדוֹלָה, H3957 + H1419; Swete LXX γαζοφυλάκιον μέγα, reflexively reading ἑαυτῷ ‘for himself’ for לוֹ ‘for him’) into private quarters for Tobiah the Ammonite (2:10, 19) displaced the entire sacred inventory—הַמִּנְחָה (‘the grain offering,’ H4503, transliterated μαναάμ in Swete LXX), הַלְּבוֹנָה (‘the frankincense,’ H3828), הַכֵּלִים (‘the vessels,’ H3627), the classic Deuteronomic agricultural triad of grain, new wine, and fresh oil (הַדָּגָן הַתִּירוֹשׁ וְהַיִּצְהָר, H1715 + H8492 + H3323; compare 10:38, 40 [EV 10:37, 39]; Deut 7:13), here termed מִצְוַת הַלְוִיִּם וְהַמְשֹׁרְרִים וְהַשֹּׁעֲרִים (‘the commanded/prescribed portion of the Levites, the singers, and the gatekeepers,’ H4687), and תְּרוּמַת הַכֹּהֲנִים (‘the contribution for the priests,’ H8641)—directly triggering the collapse of Levitical support in v. 10."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NEH-13-P1",
+      "is_poetry": false,
+      "analytical": "Now during all this I was not in Jerusalem, for in [the] thirty-second year of Artaxerxes, king of Babylon, I had come to the king; and at [the] end of [some] days I asked-leave from the king,",
+      "literary": "During all this time I was not in Jerusalem, for in the thirty-second year of Artaxerxes king of Babylon I had gone to the king. After some time, however, I requested leave from the king",
+      "dynamic": "While all this was happening, I was not in Jerusalem, because in the thirty-second year of King Artaxerxes of Babylon I had returned to the king. Some time later, I asked the king for permission to return,",
+      "exegetical_note": "Provides the crucial chronological anchor for Nehemiah’s second governorship: after twelve years in Jerusalem (from the 20th to the 32nd year of Artaxerxes I, 445–433 BCE; compare 2:1; 5:14), Nehemiah reported back to the imperial court before obtaining leave (Niphal נִשְׁאַלְתִּי, שָׁאַל H7592 ‘asked leave / requested permission,’ compare 1 Sam 20:6, 28) וּלְקֵץ יָמִים (‘at the end of days / after some time,’ H7093 + H3117, possibly one or more years). Calling Artaxerxes מֶלֶךְ־בָּבֶל (‘king of Babylon,’ compare Cyrus in Ezra 5:13) reflects authentic Achaemenid imperial titulature adopted after Cyrus’s conquest of Babylon in 539 BCE (Swete LXX transcribes Artaxerxes as Ἀρσασαθά)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NEH-13-P1",
+      "is_poetry": false,
+      "analytical": "and I came to Jerusalem, and I discerned the evil that Eliashib had done for Tobiah, in preparing for him a chamber in [the] courts of [the] house of God.",
+      "literary": "and came back to Jerusalem. There I discovered the evil that Eliashib had done for Tobiah by preparing a chamber for him in the courts of the house of God.",
+      "dynamic": "and I came back to Jerusalem. There I learned about the wicked thing Eliashib had done for Tobiah by giving him a room right inside the courtyards of the house of God.",
+      "exegetical_note": "Fourth of 16 occurrences of אֱלֹהִים (H430) in ch. 13. Lengthened Qal wayyiqtol וָאָבִינָה (בִּין H995, ‘and I discerned / became aware of,’ construed with בְּ) introduces Nehemiah’s shock upon inspecting the temple courts (בְּחַצְרֵי, חָצֵר H2691 here ‘temple courtyards,’ NOT rural ‘villages’ as in ch. 11). Notice the phonetic shift from לִשְׁכָּה in vv. 4–5 to Late Biblical Hebrew נִשְׁכָּה (‘chamber,’ H5393, compare 3:30; 12:44) before reverting to לִשְׁכָּה in vv. 8–9. Swete’s Septuagint omits ‘that Eliashib had done for Tobiah,’ jumping straight from ‘in evil’ to ‘to make for him a storeroom.’"
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NEH-13-P1",
+      "is_poetry": false,
+      "analytical": "And it was exceedingly evil [displeasing] to me; so I threw all [the] household-goods of [the] house of Tobiah outside from the chamber.",
+      "literary": "And I was deeply displeased, so I threw all of Tobiah’s household goods out of the chamber.",
+      "dynamic": "I was furious about this, so I threw all of Tobiah’s household belongings out of the room.",
+      "exegetical_note": "Idiomatic וַיֵּרַע לִי מְאֹד (literally ‘and it was exceedingly bad/evil to me,’ רָעַע H7489 + מְאֹד H3966; compare 2:10; Jonah 4:1) expresses vehement indignation. Acting decisively as governor, Nehemiah physically clears the sanctuary precinct with lengthened Hiphil וָאַשְׁלִיכָה (שָׁלַךְ H7993, ‘and I flung/threw,’ Swete LXX ἔρριψα), pitching כָּל־כְּלֵי בֵית־טוֹבִיָּה (‘all the furniture / household articles of Tobiah’s house,’ כְּלִי H3627, contrasting sharply with the sacred temple vessels כְּלֵי בֵּית הָאֱלֹהִים restored in v. 9!) הַחוּץ (‘outside,’ H2351)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NEH-13-P1",
+      "is_poetry": false,
+      "analytical": "Then I gave-command, and they purified the chambers; and I brought-back there [the] vessels of [the] house of God, with the grain-offering and the frankincense.",
+      "literary": "Then I gave orders, and they purified the chambers; and I brought back there the vessels of the house of God, along with the grain offering and the frankincense.",
+      "dynamic": "Then I gave orders for the rooms to be ritually purified, and I returned the utensils of the house of God to them, together with the grain offerings and the frankincense.",
+      "exegetical_note": "Fifth of 16 occurrences of אֱלֹהִים (H430) in ch. 13. Lengthened וָאֹמְרָה (אָמַר H559, ‘and I spoke/commanded,’ a recurring Late Biblical Hebrew idiom for issuing executive orders, compare vv. 19, 22; 1 Chr 21:17) triggers Piel וַיְטַהֲרוּ (טָהֵר H2891, ‘and they ritually cleansed,’ Swete LXX first-person singular ἐκαθάρισα ‘I cleansed’) of the defiled chambers (plural הַלְּשָׁכוֹת, suggesting Tobiah’s suite spanned adjacent rooms), followed by Hiphil וָאָשִׁיבָה (שׁוּב H7725, ‘and I brought back / restored’) returning the sacred temple vessels, grain offering, and frankincense (v. 5) to their proper sanctuary home."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NEH-13-P2",
+      "is_poetry": false,
+      "analytical": "And I learned that [the] portions of the Levites had not been given, so-that the Levites and the singers, doers of the work, had fled, each man to his field.",
+      "literary": "I also discovered that the portions of the Levites had not been given to them, so that the Levites and the singers who performed the service had fled, each to his own field.",
+      "dynamic": "I also learned that the Levites had not been given their assigned portions, so the Levites and the singers who carried out the temple service had each gone back to work his own farm.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 6 in ch. 13). Opens Nehemiah’s second major reform (vv. 10–14): discovering (lengthened וָאֵדְעָה, יָדַע H3045) that the tithes solemnly pledged in 10:38–40 (EV 10:37–39) and collected in 12:44, 47 had dried up during his absence. Note the unusual grammatical agreement of feminine singular Niphal נִתָּנָה (‘was given,’ נָתַן H5414) with feminine plural subject מְנָיוֹת הַלְוִיִּם (‘the portions of the Levites,’ מְנָת H4521; Swete LXX plural ἐδόθησαν). Without their livelihood, the Levites and singers (עֹשֵׂי הַמְּלָאכָה ‘those doing the sanctuary work’) had fled (וַיִּבְרְחוּ, בָּרַח H1272) back to subsistence farming on their rural plots (אִישׁ־לְשָׂדֵהוּ, compare 12:28–29)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NEH-13-P2",
+      "is_poetry": false,
+      "analytical": "So I contended with the deputies and said, “Why is [the] house of God forsaken?” And I gathered them and stationed them at their post.",
+      "literary": "So I called the officials to account and asked, “Why is the house of God forsaken?” Then I gathered the Levites together and restored them to their stations.",
+      "dynamic": "So I rebuked the officials and demanded, “Why has the house of God been neglected?” Then I gathered the Levites together and put them back at their posts.",
+      "exegetical_note": "Sixth of 16 occurrences of אֱלֹהִים (H430) in ch. 13. Introduces Nehemiah’s signature reform verb—lengthened Qal wayyiqtol וָאָרִיבָה (רִיב H7378, ‘and I contended with / rebuked / brought legal indictment against,’ recurring in vv. 17, 25; compare 5:7; Swete LXX ἐμαχεσάμην, omitting אֶת־הַסְּגָנִים ‘with the deputies/officials’). Crucial lexical distinction: Niphal נֶעֱזַב derives from עָזַב I (H5800, ‘be forsaken / abandoned / neglected,’ confirmed by Swete LXX ἐγκατελείφθη and echoing the exact vow of 10:40 [EV 10:39], ‘We will not forsake the house of our God’!), NOT homograph עָזַב II (‘restore/repair’ as in 3:8). Nehemiah immediately reassembles (וָאֶקְבְּצֵם, קָבַץ H6908) the dispersed Levites and singers and stations them (וָאַעֲמִדֵם, עָמַד H5975) עַל־עָמְדָם (‘at their post / standing-place,’ עֹמֶד H5977, cognate accusative; compare 8:7; 9:3)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NEH-13-P2",
+      "is_poetry": false,
+      "analytical": "Then all Judah brought [the] tithe of the grain and the new-wine and the fresh-oil to the storehouses.",
+      "literary": "Then all Judah brought the tithe of the grain, the new wine, and the fresh oil into the storehouses.",
+      "dynamic": "Then all the people of Judah brought the tithes of grain, new wine, and olive oil into the storerooms.",
+      "exegetical_note": "Records the community’s immediate compliance: collective subject כָּל־יְהוּדָה (‘all Judah’) takes plural Hiphil הֵבִיאוּ (‘brought,’ בּוֹא H935), refilling the cleansed temple storehouses (לָאוֹצָרוֹת, אוֹצָר H214; Swete LXX εἰς τοὺς θησαυρούς) with the Torah tithe triad of grain, new wine, and fresh oil (v. 5; Num 18:12, 21; Deut 14:23)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NEH-13-P2",
+      "is_poetry": false,
+      "analytical": "And I appointed-as-treasurers over [the] storehouses Shelemiah the priest and Zadok the scribe and Pedaiah from the Levites, and at their hand [as assistant] Hanan son of Zaccur, son of Mattaniah; for they were accounted faithful, and upon them [was the duty] to distribute to their brothers.",
+      "literary": "And I appointed as treasurers over the storehouses Shelemiah the priest, Zadok the scribe, and Pedaiah of the Levites, and as their assistant Hanan son of Zaccur, son of Mattaniah; for they were considered trustworthy, and their responsibility was to distribute the portions to their kinsmen.",
+      "dynamic": "I put trustworthy men in charge of the storerooms: Shelemiah the priest, Zadok the scribe, and a Levite named Pedaiah, with Hanan son of Zaccur and grandson of Mattaniah as their assistant. Because they were regarded as honest and reliable, they were entrusted with distributing the supplies to their fellow workers.",
+      "exegetical_note": "To prevent future corruption, Nehemiah establishes a balanced four-member oversight committee representing priests (Shelemiah), scribes/laity (Zadok), Levites (Pedaiah), and an Asaphite Levitical deputy (Hanan son of Zaccur son of Mattaniah, compare 12:35) עַל־יָדָם (‘at their hand / as their assistant’). Rare denominative Hiphil וָאוֹצְרָה (אָצַר H686, ‘and I appointed as treasurers,’ derived directly from אוֹצָר ‘storehouse,’ occurring in Hiphil only here; Swete LXX misreads it as a preposition, ἐπὶ χεῖρα ‘into the hand of’). Their qualification is Niphal נֶאֱמָנִים נֶחְשָׁבוּ (‘they were reckoned faithful/trustworthy,’ אָמַן H539 + חָשַׁב H2803; Swete LXX πιστοὶ ἐλογίσθησαν), and their duty is לַחֲלֹק (חָלַק I H2505, ‘to distribute / apportion,’ NOT homograph חָלַק II ‘be smooth/slippery’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NEH-13-P2",
+      "is_poetry": false,
+      "analytical": "Remember for me, O my God, concerning this, and do not blot-out my loyal-deeds that I have done in [the] house of my God and in its services!",
+      "literary": "Remember me, O my God, concerning this, and do not wipe out the loyal deeds I have done for the house of my God and for its services!",
+      "dynamic": "Remember me for this, O my God, and do not erase the faithful deeds I have done for the house of my God and its ministry!",
+      "exegetical_note": "Masoretic paragraph start (3rd of 6 in ch. 13); 7th and 8th occurrences of אֱלֹהִים (H430) in ch. 13. First of four concluding memoir prayers in ch. 13 (vv. 14, 22, 29, 31; echoing 5:19), opening with Nehemiah’s heartfelt plea זָכְרָה־לִּי אֱלֹהַי עַל־זֹאת (‘Remember me, O my God, concerning this,’ זָכַר H2142). Two vital lexical checks: Hiphil jussive אַל־תֶּמַח derives from מָחָה I (H4229, ‘wipe out / blot out [from a heavenly record],’ compare Exod 32:32; Ps 51:3 [EV 51:1]; Swete LXX μὴ ἐξαλειφθήτω, NOT homograph ‘full of marrow’), and plural חֲסָדַי derives from חֶסֶד I (H2617, ‘loyal deeds / acts of covenant devotion,’ compare 2 Chr 32:32; 35:26, NOT homograph חֶסֶד II ‘shame/reproach’). Final plural וּבְמִשְׁמָרָיו (‘and in its services / watches / ordinances,’ מִשְׁמָר H4929) is omitted by Swete LXX, which reads ‘in the house of the Lord God’ (Κυρίου τοῦ θεοῦ)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NEH-13-P3",
+      "is_poetry": false,
+      "analytical": "In those days I saw in Judah [people] treading winepresses on the Sabbath, and bringing-in the heaps [of grain], and loading [them] upon the donkeys—and also wine, grapes, and figs, and every [kind of] burden—and bringing [them into] Jerusalem on [the] day of the Sabbath. And I warned [them] on [the] day they sold provisions.",
+      "literary": "In those days I saw people in Judah treading winepresses on the Sabbath, bringing in heaps of grain and loading them on donkeys, along with wine, grapes, figs, and every kind of burden, and bringing them into Jerusalem on the Sabbath day. And I solemnly warned them on the day they sold food.",
+      "dynamic": "In those days I saw people in Judah treading winepresses on the Sabbath, bringing in sheaves of grain and loading them onto donkeys, along with wine, grapes, figs, and all kinds of burdens, and hauling them into Jerusalem on the Sabbath day. So I solemnly warned them when they sold food on that day.",
+      "exegetical_note": "Opens Nehemiah’s third major reform—rescuing Sabbath holiness (vv. 15–22, enforcing the covenant pledge of 10:32 [EV 10:31] and Jer 17:19–27). A vivid series of five active participles paints bustling agricultural commerce violating the fourth commandment: דֹּרְכִים־גִּתּוֹת (‘treading winepresses,’ דָּרַךְ H1869 + גַּת H1660), מְבִיאִים הָעֲרֵמוֹת (‘bringing in heaps/sheaves of grain,’ עֲרֵמָה H6194; Swete LXX δράγματα ‘sheaves’), עֹמְסִים (‘loading,’ עָמַס H6006) onto donkeys (הַחֲמֹרִים), along with wine, grapes, figs, and every burden (כָל־מַשָּׂא, H4853, directly echoing Jer 17:21–22!). Hiphil wayyiqtol וָאָעִיד (עוּד H5749, ‘and I bore witness / solemnly warned,’ compare v. 21) confronts them on the day they sold צָיִד (צַיִד II H6718, ‘provisions / food,’ compare Josh 9:5, 14; Ps 132:15—NOT homograph צַיִד I ‘hunting / wild game’; omitted by Swete LXX)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NEH-13-P3",
+      "is_poetry": false,
+      "analytical": "And the Tyrians dwelt in it, bringing-in fish and every [kind of] merchandise, and selling on the Sabbath to [the] sons of Judah and in Jerusalem.",
+      "literary": "Men of Tyre also lived there, bringing in fish and all kinds of merchandise and selling them on the Sabbath to the people of Judah, right in Jerusalem.",
+      "dynamic": "Tyrian merchants who lived in the city were also bringing in fish and all sorts of goods and selling them on the Sabbath to the people of Judah right inside Jerusalem.",
+      "exegetical_note": "Highlights Phoenician maritime commerce inside Jerusalem itself: הַצֹּרִים (‘the Tyrians,’ H6876, residents of the coastal trade hub Tyre; omitted by Swete LXX, which begins simply καὶ ἐκάθισαν ἐν αὐτῇ ‘and they dwelt in it’) imported dried or salted Mediterranean fish (spelled uniquely here with internal aleph as דָּאג, standard דָּג H1709; compare the Fish Gate in 3:3; 12:39) and all kinds of wares (כָל־מֶכֶר, H4377), trading openly on the Sabbath with Judean buyers inside the holy city (וּבִירוּשָׁלִָם, emphatic vav ‘even in Jerusalem’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NEH-13-P3",
+      "is_poetry": false,
+      "analytical": "Then I contended with [the] nobles of Judah and said to them, “What [is] this evil thing that you [are] doing, and profaning [the] day of the Sabbath?",
+      "literary": "Then I called the nobles of Judah to account and said to them, “What is this evil thing that you are doing, profaning the Sabbath day?",
+      "dynamic": "So I rebuked the nobles of Judah and said to them, “What is this wicked thing you are doing, profaning the Sabbath day?",
+      "exegetical_note": "Nehemiah holds Jerusalem’s civic aristocracy directly accountable for tolerating and profiting from Sabbath commerce: וָאָרִיבָה אֵת חֹרֵי יְהוּדָה (‘and I contended with the nobles of Judah,’ רִיב H7378 + חֹר H2715; Swete LXX τοῖς υἱοῖς Ἰούδα τοῖς ἐλευθέροις ‘the freeborn sons of Judah’). Piel participle וּמְחַלְּלִים (חָלַל I H2490, ‘profaning / treating as common / desecrating,’ Swete LXX βεβηλοῦτε) invokes the grave covenant charge of Exod 31:14 and Ezek 20:13–24."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NEH-13-P3",
+      "is_poetry": false,
+      "analytical": "Did not your fathers do thus, so-that our God brought upon us all this evil [disaster], and upon this city? Yet you [are] adding fierce-wrath upon Israel by profaning the Sabbath!”",
+      "literary": "Did not your ancestors act in this very way, so that our God brought all this disaster upon us and upon this city? Yet you are adding fierce wrath upon Israel by profaning the Sabbath!”",
+      "dynamic": "Did your ancestors not do the very same thing, causing our God to bring all this disaster upon us and upon this city? Now you are bringing even more fierce wrath upon Israel by profaning the Sabbath!”",
+      "exegetical_note": "Ninth of 16 occurrences of אֱלֹהִים (H430) in ch. 13. Explicitly interprets the Babylonian destruction of Jerusalem (כָּל־הָרָעָה הַזֹּאת ‘all this disaster/calamity,’ echoing Jer 17:27 and 2 Chr 36:21) as divine judgment for ancestral Sabbath profanation. Grammatical note: Hiphil participle מוֹסִיפִים derives from the root יָסַף (‘add / increase / bring yet more,’ H3254; Swete LXX προστίθετε ὀργήν ‘you are adding wrath,’ compare Num 32:14; Ezra 10:10), warning that repeated violation piles fresh חָרוֹן (‘burning wrath,’ H2740) upon the fragile restored community."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NEH-13-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when [the] gates of Jerusalem grew-dark before the Sabbath, that I gave-command and the doors were shut; and I gave-command that they should not open them until after the Sabbath. And [some] of my retainers I stationed over the gates, [so that] no burden should enter on [the] day of the Sabbath.",
+      "literary": "As shadows deepened across the gates of Jerusalem before the Sabbath, I ordered the doors shut and commanded that they remain closed until the Sabbath was over. And I stationed some of my own servants at the gates so that no load could be brought in on the Sabbath day.",
+      "dynamic": "As twilight darkened the gates of Jerusalem just before the Sabbath, I gave orders to shut the doors and keep them closed until the Sabbath had ended. I also stationed some of my own attendants at the gates to make sure no merchandise was brought in on the Sabbath day.",
+      "exegetical_note": "Masoretic paragraph start (4th of 6 in ch. 13). Pairs architectural security with Torah observance: as Friday evening twilight approached—כַּאֲשֶׁר צָלֲלוּ שַׁעֲרֵי יְרוּשָׁלִַם (‘when the gates of Jerusalem grew shadowed/dark,’ Qal qatal of צָלַל III H6751 ‘grow dark / cast long shadows,’ related to צֵל ‘shadow’; Swete LXX reads ἡνίκα κατέστησαν ‘when they were set up’)—marking the sunset onset of the Sabbath (Gen 1:5; Lev 23:32), Nehemiah orders the gate doors shut (Niphal וַיִּסָּגְרוּ, סָגַר H5462) until Saturday sunset and deploys his own trusted personal retainers (וּמִנְּעָרַי, נַעַר H5288, compare 4:10, 17; 5:15–16) to enforce the ban on loads (מַשָּׂא H4853) entering the city."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NEH-13-P3",
+      "is_poetry": false,
+      "analytical": "So the traders and sellers of all merchandise spent-the-night outside Jerusalem once and twice.",
+      "literary": "Once or twice, traders and sellers of every kind of merchandise lodged outside Jerusalem.",
+      "dynamic": "Once or twice the merchants and traders of all kinds of goods camped outside Jerusalem overnight.",
+      "exegetical_note": "Shut out of the city, הָרֹכְלִים וּמֹכְרֵי כָל־מִמְכָּר (‘the traders and sellers of all merchandise,’ רָכַל H7402 + מָכַר H4376 + מִמְכָּר H4465) attempted to lure Judean buyers outside the walls by camping overnight right beside the gates: Qal wayyiqtol וַיָּלִינוּ derives from לוּן I (H3885, ‘spend the night / lodge,’ confirmed by Swete LXX ηὐλίσθησαν, NOT homograph לוּן II ‘murmur/grumble’). Idiom פַּעַם וּשְׁתָּיִם (literally ‘once and twice,’ פַּעַם H6471 + שְׁנַיִם H8147) means ‘once or twice.’"
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NEH-13-P3",
+      "is_poetry": false,
+      "analytical": "Then I warned them and said to them, “Why [are] you spending-the-night in-front-of the wall? If you do-[it]-again, a hand I will stretch-out against you!” From that time they did not come on the Sabbath.",
+      "literary": "But I warned them and said to them, “Why are you spending the night in front of the wall? If you do this again, I will lay hands on you!” From that time on they did not come on the Sabbath.",
+      "dynamic": "But I warned them, “Why are you camping in front of the wall? If you do this again, I will use force against you!” From that time on, they stopped coming on the Sabbath.",
+      "exegetical_note": "Nehemiah backs his solemn warning (וָאָעִידָה בָהֶם, Hiphil עוּד H5749) with unmistakable gubernatorial authority: Qal participle לֵנִים (‘lodging / spending the night,’ לוּן I H3885; Swete LXX αὐλίζεσθε) and Qal yiqtol אִם־תִּשְׁנוּ (‘if you repeat / do it a second time,’ שָׁנָה II H8138; Swete LXX ἐὰν δευτερώσητε) are met with the emphatic fronted idiom יָד אֶשְׁלַח בָּכֶם (‘a hand I will stretch out against you,’ יָד H3027 + שָׁלַח H7971, i.e., ‘I will lay hands on you / use force against you,’ compare Gen 37:22; Esth 2:21; 6:2). The deterrent worked permanently."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NEH-13-P3",
+      "is_poetry": false,
+      "analytical": "And I gave-command to the Levites that they should be purifying-themselves and coming [as] guards of the gates, to sanctify [the] day of the Sabbath. This also remember for me, O my God, and have-compassion upon me according-to [the] greatness of your steadfast-love!",
+      "literary": "Then I commanded the Levites to purify themselves and come and guard the gates, so as to keep the Sabbath day holy. Remember me for this as well, O my God, and have mercy on me according to the abundance of your steadfast love!",
+      "dynamic": "Then I instructed the Levites to purify themselves and take charge of guarding the gates to keep the Sabbath day holy. Remember me for this too, O my God, and show me compassion in the richness of your unfailing love!",
+      "exegetical_note": "Masoretic paragraph start (5th of 6 in ch. 13); 10th occurrence of אֱלֹהִים (H430) in ch. 13. Institutionalizes Sabbath gatekeeping permanently by transferring guard duty from Nehemiah’s personal retainers (v. 19) to ritually purified Levites (periphrastic יִהְיוּ מִטַּהֲרִים, Hithpael participle of טָהֵר H2891) tasked with לְקַדֵּשׁ אֶת־יוֹם הַשַּׁבָּת (‘sanctifying / keeping holy the Sabbath day,’ Piel קָדַשׁ H6942, echoing Exod 20:8; Deut 5:12). Closes the Sabbath episode with Nehemiah’s second memoir prayer in ch. 13—גַּם־זֹאת זָכְרָה־לִּי אֱלֹהַי (‘this also remember for me, O my God!’)—paired with a humble appeal to divine mercy rather than mere merit: וְחוּסָה עָלַי כְּרֹב חַסְדֶּךָ (‘and spare / have compassion upon me according to the abundance of your steadfast love,’ חוּס H2347 + רֹב H7230 + חֶסֶד I H2617, echoing Ps 5:8 [EV 5:7]; 69:14 [EV 69:13]; 106:7, 45; Swete LXX φεῖσαί μου κατὰ τὸ πλῆθος τοῦ ἐλέους σου)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NEH-13-P4",
+      "is_poetry": false,
+      "analytical": "Also in those days I saw the Jews [who] had married Ashdodite, Ammonite, [and] Moabite women.",
+      "literary": "In those days also I saw Jews who had married women of Ashdod, Ammon, and Moab.",
+      "dynamic": "In those same days I also saw Jews who had married women from Ashdod, Ammon, and Moab.",
+      "exegetical_note": "Masoretic paragraph start (6th of 6 in ch. 13). Double Masoretic Ketiv/Qere verse (two orthographic pairs): first, Ketiv אשדודיות (plene with vav) vs. Qere אַשְׁדֳּדִיּוֹת (‘Ashdodite [women],’ H796); second, Ketiv עמוניות (plene with vav) vs. Qere עַמֳּנִיּוֹת (‘Ammonite [women],’ H5984); the main text follows the Qere in both pairs (rendered Ἀζωτίας, Ἀμμανείτιδας, Μωαβείτιδας in Swete LXX). Opens Nehemiah’s fourth and final reform (vv. 23–31), addressing breaches of the marriage oath of 10:31 (EV 10:30) and the Deuteronomic law of vv. 1–3. Late Biblical Hebrew Hiphil הֹשִׁיבוּ (יָשַׁב H3427, literally ‘caused to dwell [in their house],’ compare v. 27; Ezra 10:2, 10, 14, 17–18) is the idiomatic post-exilic expression for taking foreign wives."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "NEH-13-P4",
+      "is_poetry": false,
+      "analytical": "And [as for] their children, half [were] speaking Ashdodite, and they did not know how to speak Judahite, but according-to [the] tongue of each people.",
+      "literary": "And half of their children spoke the language of Ashdod and could not speak the language of Judah, but spoke the language of each of those peoples.",
+      "dynamic": "Half of their children spoke the language of Ashdod or the language of one of the other peoples, and did not know how to speak the language of Judah.",
+      "exegetical_note": "Highlights the existential cultural and religious crisis threatening the next generation: half of the children (חֲצִי מְדַבֵּר) spoke אַשְׁדּוֹדִית (‘Ashdodite / the Philistine dialect of Ashdod,’ H797, occurring only here; Swete LXX Ἀζωτιστί) or the dialects of the other neighboring peoples (וְכִלְשׁוֹן עַם וָעָם ‘and according to the tongue of each people,’ omitted by Swete LXX), and אֵינָם מַכִּירִים לְדַבֵּר יְהוּדִית (‘they did not know how to speak Judahite [Hebrew],’ Hiphil participle of נָכַר I H5234 ‘recognize / know how to’—NOT homograph ‘treat as foreign’—+ יְהוּדִית H3066, the Judean Hebrew dialect, compare 2 Kgs 18:26, 28; Isa 36:11, 13; 2 Chr 32:18). Loss of Hebrew meant inability to understand the Torah, temple liturgy, and covenant identity."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "NEH-13-P4",
+      "is_poetry": false,
+      "analytical": "So I contended with them and cursed them, and struck [some] men among them and pulled-out-their-hair; and I made-them-swear by God: “[May God judge you] if you give your daughters to their sons, or if you take from their daughters for your sons or for yourselves!",
+      "literary": "So I challenged them and pronounced curses upon them; I beat some of the men and pulled out their hair. And I made them swear by God, saying, “You will not give your daughters to their sons, nor take any of their daughters for your sons or for yourselves.",
+      "dynamic": "So I rebuked them and called curses down on them; I beat some of the men and pulled out their hair. Then I made them swear an oath in the name of God: “You must not give your daughters in marriage to their sons, nor take any of their daughters as wives for your sons or for yourselves.",
+      "exegetical_note": "Eleventh of 16 occurrences of אֱלֹהִים (H430) in ch. 13. Nehemiah’s fierce physical and judicial response unfolds in five rapid first-person verbs: וָאָרִיב (‘I contended / rebuked,’ H7378), וָאֲקַלְלֵם (‘I called curses down upon them,’ Piel קָלַל H7043, invoking covenant sanctions of Deut 27–28), וָאַכֶּה (‘I struck/beat,’ Hiphil נָכָה H5221, judicial corporal punishment under Deut 25:2–3), וָאֶמְרְטֵם (‘I plucked/pulled out their hair,’ מָרַט H4803, a severe act of public shaming, compare Isa 50:6; Ezra 9:3; omitted by Swete LXX), and וָאַשְׁבִּיעֵם בֵּאלֹהִים (‘I placed them under oath by God,’ Hiphil שָׁבַע H7650). The quotation employs the classic Hebrew self-imprecatory oath syntax introduced by אִם (‘if...’ = emphatic negative vow, ‘You shall surely not...,’ directly recalling Deut 7:3 and Neh 10:31 [EV 10:30]; the analytical rendering preserves the conditional oath structure transparently, while the literary and dynamic renderings convey its full prohibitive force)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "NEH-13-P4",
+      "is_poetry": false,
+      "analytical": "Was it not on-account-of these [things] that Solomon, king of Israel, sinned? Yet among the many nations there was not a king like him, and he was beloved by his God, and God gave [made] him king over all Israel; even him the foreign women caused-to-sin!",
+      "literary": "Did not Solomon king of Israel sin on account of such women? Among the many nations there was no king like him; he was beloved by his God, and God made him king over all Israel. Nevertheless, foreign women led even him into sin!",
+      "dynamic": "Was it not because of marriages like these that King Solomon of Israel sinned? Among the many nations there was no king like him. He was loved by his God, and God made him king over all Israel—yet even he was led into sin by foreign women!",
+      "exegetical_note": "Twelfth and 13th occurrences of אֱלֹהִים (H430) in ch. 13. Nehemiah grounds his urgent warning in Israel’s most famous cautionary precedent—King Solomon’s apostasy through foreign marriages (1 Kgs 11:1–8). Note the tender allusion in וְאָהוּב לֵאלֹהָיו הָיָה (‘and beloved by his God he was,’ Qal passive participle of אָהַב H157) to Solomon’s prophetic birth-name Jedidiah (‘beloved of Yahweh,’ 2 Sam 12:24–25), as well as plural adjective הָרַבִּים (‘the many [nations],’ רַב H7227, NOT ‘chief’). The climactic Hiphil גַּם־אוֹתוֹ הֶחֱטִיאוּ הַנָּשִׁים הַנָּכְרִיּוֹת (‘even him the foreign women caused to sin,’ חָטָא H2398 + נָכְרִי H5237; Swete LXX ἐξέκλιναν ‘turned aside’) presses an a fortiori argument: if even the wisest, most favored king in Israel’s history fell to syncretism through foreign wives, the tiny post-exilic community cannot survive it."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "NEH-13-P4",
+      "is_poetry": false,
+      "analytical": "And concerning you—shall we listen [to you] to do all this great evil, to act-unfaithfully against our God by marrying foreign women?”",
+      "literary": "Will we then listen to you and commit all this great evil, acting unfaithfully against our God by marrying foreign women?”",
+      "dynamic": "Must we then hear of you committing all this terrible wickedness and being unfaithful to our God by marrying foreign women?”",
+      "exegetical_note": "Fourteenth of 16 occurrences of אֱלֹהִים (H430) in ch. 13. Closes Nehemiah’s rebuke with a sharp rhetorical question: וְלָכֶם הֲנִשְׁמַע can be parsed either as Qal 1cp imperfect (‘Shall we then listen to you / yield to you?’, supported by Swete LXX καὶ ὑμῶν μὴ ἀκουσόμεθα, reflected in the analytical and literary renderings) or as Niphal 3ms perfect with Masoretic pointing (‘Is it to be heard of you / must we hear of you?’, reflected in the dynamic rendering). Infinitive לִמְעֹל בֵּאלֹהֵינוּ (מָעַל H4603, ‘to act unfaithfully / commit covenant treachery,’ compare Ezra 9:2; 10:2, 10; Swete LXX ἀσυνθετῆσαι) brands religious intermarriage as sacred breach of faith against God."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "NEH-13-P4",
+      "is_poetry": false,
+      "analytical": "And [one] of [the] sons of Joiada son of Eliashib the high priest [was] a son-in-law to Sanballat the Horonite; so I chased-him-away from me.",
+      "literary": "Now one of the sons of Joiada son of Eliashib the high priest was the son-in-law of Sanballat the Horonite; therefore I drove him away from me.",
+      "dynamic": "One of the sons of Joiada, the son of Eliashib the high priest, had become the son-in-law of Sanballat the Horonite, so I drove him out of my presence.",
+      "exegetical_note": "Reveals that foreign marital alliances had compromised the very summit of the Jerusalem priesthood: a grandson of high priest Eliashib (son of Joiada, compare 12:10, 22—later linked by Josephus with the founding of the Samaritan temple on Mount Gerizim) had become חָתָן (‘son-in-law,’ H2860) to Nehemiah’s chief adversary, Sanballat הַחֹרֹנִי (‘the Horonite,’ H2772, of Beth-horon; compare 2:10, 19; 3:33; 4:1; 6:1). Hiphil wayyiqtol וָאַבְרִיחֵהוּ (בָּרַח H1272, ‘and I drove him into flight / chased him away,’ Swete LXX ἐξέβρασα ‘I cast out’) records Nehemiah’s uncompromising expulsion of the compromised priest from Jerusalem."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "NEH-13-P4",
+      "is_poetry": false,
+      "analytical": "Remember [it] against them, O my God, because-of [the] defilements of the priesthood and [the] covenant of the priesthood and the Levites!",
+      "literary": "Remember them, O my God, because they have defiled the priesthood and the covenant of the priesthood and of the Levites!",
+      "dynamic": "Remember them, O my God, because they have defiled the priesthood and violated the covenant of the priests and Levites!",
+      "exegetical_note": "Fifteenth of 16 occurrences of אֱלֹהִים (H430) in ch. 13. Third prayer refrain in ch. 13—here turned in solemn judgment (זָכְרָה לָהֶם אֱלֹהָי ‘remember against them, O my God,’ matching 6:14) over the priestly house’s infidelity. Rare plural construct גָּאֳלֵי (גֹּאֶל H1352, ‘defilements / pollutions,’ biblical hapax cognate with Mal 1:7, 12; Neh 7:64; Swete LXX reads ἀγχιστείᾳ ‘close kinship / next-of-kin,’ confusing גֹּאֶל ‘defilement’ with גֹּאֵל ‘kinsman-redeemer’!) indicts their violation of בְּרִית הַכְּהֻנָּה וְהַלְוִיִּם (‘the covenant of the priesthood and the Levites,’ echoing Num 25:12–13 and Mal 2:4–8)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "NEH-13-P4",
+      "is_poetry": false,
+      "analytical": "Thus I purified them from everything foreign, and I established watches for the priests and for the Levites, each man in his work,",
+      "literary": "Thus I cleansed them from everything foreign, and I established the duties of the priests and the Levites, each in his appointed task,",
+      "dynamic": "So I purified them from everything foreign and assigned specific duties to the priests and the Levites, each to his own task.",
+      "exegetical_note": "Summarizes the comprehensive outcome of Nehemiah’s second-term reforms (vv. 30–31): Piel וְטִהַרְתִּים (טָהֵר H2891, ‘and I purified them’) removes מִכָּל־נֵכָר (‘from everything foreign / all foreign defilement,’ נֵכָר H5236; Swete LXX ἀπὸ πάσης ἀλλοτριώσεως), and lengthened Hiphil וָאַעֲמִידָה (עָמַד H5975) restores structured מִשְׁמָרוֹת (‘duties / service watches,’ מִשְׁמֶרֶת H4931; Swete LXX ἐφημερίας) for both priests and Levites, אִישׁ בִּמְלַאכְתּוֹ (‘each man in his work’)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "NEH-13-P4",
+      "is_poetry": false,
+      "analytical": "and for [the] wood offering at appointed times, and for the firstfruits. Remember for me, O my God, for good!",
+      "literary": "and I provided for the wood offering at appointed times, and for the firstfruits. Remember me, O my God, for good!",
+      "dynamic": "I also made provision for the wood offerings at the appointed times and for the firstfruits. Remember me, O my God, with favor!",
+      "exegetical_note": "Sixteenth and final occurrence of אֱלֹהִים (H430) in ch. 13. Closes Nehemiah’s memoir—and the entire Book of Nehemiah—by confirming provision for two signature covenant obligations from ch. 10: קֻרְבַּן הָעֵצִים (‘the wood offering,’ קָרְבָּן H7133 + עֵץ H6086, supplying altar fuel, compare 10:35 [EV 10:34]) בְּעִתִּים מְזֻמָּנוֹת (‘at appointed times,’ Pual participle of late Hebrew/Aramaic verb זָמַן H2163, compare 10:35 [EV 10:34]; Ezra 10:14) and הַבִּכּוּרִים (‘the firstfruits,’ H1061, transliterated βακχουρίοις in Swete LXX; compare 10:36 [EV 10:35]). The book concludes on Nehemiah’s unforgettable final prayer—זָכְרָה־לִּי אֱלֹהַי לְטוֹבָה (‘Remember me, O my God, for good!’ matching 5:19 and completing the fourfold prayer cadence of ch. 13: vv. 14, 22, 29, 31)—leaving his entire life’s labor humbly before the covenant remembrance of God."
+    }
+  ]
+}

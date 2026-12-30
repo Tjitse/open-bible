@@ -1,0 +1,71 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 70,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-70-P1",
+      "title": "An Urgent Memorial Cry for God’s Swift Rescue",
+      "start_verse": 1,
+      "end_verse": 6
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-70-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster]. Of David. For the memorial-offering.",
+      "literary": "For the choirmaster. Of David. For the memorial offering.",
+      "dynamic": "For the choir director. Of David. To bring a petition to remembrance.",
+      "exegetical_note": "Masoretic paragraph start; MT 70:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 70:2–6 = EV 70:1–5; Swete 69:1–6 aligns 1:1 with MT). Psalm 70 is an independent Elohistic liturgical doublet of Ps 40:14–18, featuring 3 occurrences of אֱלֹהִים (vv. 2, 5, 6) and 2 occurrences of יְהוָה (H3068: vv. 2, 6). Hiphil infinitive לְהַזְכִּיר (זָכַר, ‘to bring to remembrance,’ H2142; shared solely with Ps 38:1 among Psalm headings) evokes either the Levitical memorial portion (אַזְכָּרָה, Lev 2:2) or urgent invocation recalling the sufferer’s plight before God. Notice Swete 69:1 (Εἰς τὸ τέλος· τῷ Δαυεὶδ εἰς ἀνάμνησιν, εἰς τὸ Σῶσαί με Κύριον.) pulls v. 2’s opening לְהַצִּילֵנִי יְהוָה into the superscription itself."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-70-P1",
+      "is_poetry": true,
+      "analytical": "O God, [hasten] to deliver me!\nYHWH, to my help hasten!",
+      "literary": "God, hasten to rescue me!\nYahweh, rush to my aid!",
+      "dynamic": "God, hurry and rescue me!\nYahweh, rush quickly to my aid!",
+      "exegetical_note": "MT 70:2 [EV 70:1]; Swete 69:2 (Ὁ θεός, εἰς τὴν βοήθειάν μου πρόσχες·, having attached εἰς τὸ Σῶσαί με Κύριον to v. 1). 1st of 2× H3068 in ch. 70. Compared with its Book I doublet Ps 40:14 (רְצֵה יְהוָה לְהַצִּילֵנִי יְהוָה לְעֶזְרָתִי חוּשָׁה), MT 70:2 omits initial imperative רְצֵה (‘Be pleased’) and substitutes Elohistic אֱלֹהִים (‘God’) in colon 1 while keeping יְהוָה (‘Yahweh’) in colon 2, allowing closing imperative חוּשָׁה (BDB חוּשׁ I ‘hasten,’ H2363a; recurring in v. 6 to form an inclusio!) to carry across both urgent cola by poetic ellipsis."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-70-P1",
+      "is_poetry": true,
+      "analytical": "May they be ashamed and be-confounded,\nthose-seeking my life;\nmay they be turned backward and be-humiliated,\nthose-delighting-in my harm.",
+      "literary": "May shame and confusion overtake them,\nall who hunt for my life;\nmay they be forced backward in disgrace,\nthose who delight in my harm.",
+      "dynamic": "Let all who hunt for my life\nbe thoroughly shamed and humiliated;\nlet everyone who takes pleasure in my harm\nbe forced back in utter disgrace.",
+      "exegetical_note": "MT 70:3 [EV 70:2]; Swete 69:3 (αἰσχυνθείησαν καὶ ἐντραπείησαν οἱ ζητοῦντές μου τὴν ψυχήν, ἀποστραφείησαν εἰς τὰ ὀπίσω καὶ καταισχυνθείησαν οἱ βουλόμενοί μοι κακά·). Second verse of the Ps 70:2–6 // Ps 40:14–18 doublet (also echoing Ps 35:4, 26). Compared with Ps 40:15, MT 70:3 tightens cola 1–2 by omitting adverb יַחַד (‘together’) and infinitive לִסְפּוֹתָהּ (‘to sweep it away’), sharpening the four-verb parallel imprecation: Qal בּוּשׁ (‘be ashamed,’ H954), Qal חָפֵר (‘be confounded,’ H2659), Niphal סוּג אָחוֹר (‘be turned backward,’ H5472), and Niphal כָּלַם (‘be humiliated,’ H3637)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-70-P1",
+      "is_poetry": true,
+      "analytical": "May they turn-back because-of [the] consequence of their shame,\nthe ones-saying, “Aha! Aha!”",
+      "literary": "May they turn back at the wages of their shame—\nall who mock, “Aha! Aha!”",
+      "dynamic": "Let them retreat, paid back with their own shame,\nthose who taunt, “Aha! Aha!”",
+      "exegetical_note": "MT 70:4 [EV 70:3]; Swete 69:4 (ἀποστραφείησαν παραυτίκα αἰσχυνόμενοι οἱ λέγοντές μοι Εὖγε εὖγε.). Third verse of the doublet (with Masoretic paseq in WLC). Exhibits two real MT variants against Ps 40:16: Qal יָשׁוּבוּ (שׁוּב, ‘may they turn back/retreat,’ H7725; matching Swete ἀποστραφείησαν) replaces graphically similar יָשֹׁמּוּ (‘may they be appalled,’ שָׁמֵם), and MT omits indirect object לִי (‘to me,’ though Swete retains μοι). Prepositional phrase עַל־עֵקֶב בָּשְׁתָּם (עֵקֶב, ‘consequence, recompense,’ H6118) silences the gloating doubled interjection הֶאָח הֶאָח (‘Aha! Aha!’ H1889)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-70-P1",
+      "is_poetry": true,
+      "analytical": "May they exult and rejoice in you,\nall those-seeking you;\nand may they say continually, “May God be magnified!”—\nthose-loving your salvation.",
+      "literary": "May all who seek you\nexult and grow glad in you;\nand may those who prize your salvation always say,\n“Magnified be God!”",
+      "dynamic": "May everyone who seeks you\noverflow with joy and gladness in you;\nand may all who love your saving power always say,\n“May God be honored as great!”",
+      "exegetical_note": "MT 70:5 [EV 70:4]; Swete 69:5 (ἀγαλλιάσθωσαν καὶ εὐφρανθήτωσαν ἐπὶ σοὶ πάντες οἱ ζητοῦντές σε, καὶ λεγέτωσαν διὰ παντός Μεγαλυνθήτω ὁ θεός, οἱ ἀγαπῶντες τὸ σωτήριόν σου.). Fourth verse of the doublet (with Masoretic paseq in WLC). Exhibits three real MT variants against Ps 40:17: Elohistic אֱלֹהִים (‘God,’ matching Swete ὁ θεός) replaces יְהוָה inside the worshipers’ acclamation יִגְדַּל אֱלֹהִים (‘May God be magnified / Great is God!’ גָּדַל H1431), conjunction וְ prefixes וְיֹאמְרוּ, and synonymous יְשׁוּעָתֶךָ (H3444) replaces תְּשׁוּעָתֶךָ (H8668). Contrasts ‘those seeking you’ (מְבַקְשֶׁיךָ) against ‘those seeking my life’ (v. 3) and joyful praise against the scornful ‘Aha! Aha!’ (v. 4)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-70-P1",
+      "is_poetry": true,
+      "analytical": "As-for me, [I am] afflicted and needy;\nO God, hasten to me!\nMy help and my deliverer [are] you;\nYHWH, do not delay!",
+      "literary": "As for me, I am afflicted and needy;\nGod, hasten to my side!\nMy help and my rescuer are you;\nYahweh, delay no longer!",
+      "dynamic": "As for me, I am poor and helpless;\nhurry to me, God!\nYou alone are my helper and my rescuer—\nYahweh, do not delay!",
+      "exegetical_note": "MT 70:6 [EV 70:5]; Swete 69:6 (ἐγὼ δὲ πτωχὸς καὶ πένης· ὁ θεός, βοήθησόν μοι· βοηθός μου καὶ ῥύστης μου εἶ σύ· Κύριε, μὴ χρονίσῃς.). 2nd of 2× H3068 in ch. 70 (with Masoretic paseq in WLC). Closes the doublet with two deliberate liturgical adaptations compared to Ps 40:18: colon 2 replaces אֲדֹנָי יַחֲשָׁב לִי (‘the Lord takes thought for me’) with the urgent cry אֱלֹהִים חוּשָׁה־לִּי (‘God, hasten to me!’—forming a crisp inclusio with חוּשָׁה in v. 2; Swete renders βοήθησόν μοι ‘help me’), and colon 4 replaces אֱלֹהַי (‘my God’) with covenant name יְהוָה (‘Yahweh’) before Piel jussive אַל־תְּאַחַר (אָחַר, ‘do not delay,’ H309)."
+    }
+  ]
+}

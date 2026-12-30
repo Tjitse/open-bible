@@ -1,0 +1,164 @@
+{
+  "book_code": "JER",
+  "book_name": "Jeremiah",
+  "chapter": 19,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JER-19-P1",
+      "title": "The Earthenware Flask and the Indictment at Ben-Hinnom",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "JER-19-P2",
+      "title": "The Shattered Flask: Irreparable Ruin",
+      "start_verse": 10,
+      "end_verse": 13
+    },
+    {
+      "id": "JER-19-P3",
+      "title": "Jeremiah’s Proclamation in the Temple Court",
+      "start_verse": 14,
+      "end_verse": 15
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JER-19-P1",
+      "is_poetry": false,
+      "analytical": "Thus says YHWH: “Go and buy a flask of a potter of earthenware, and [take some] from [the] elders of the people and from [the] elders of the priests,",
+      "literary": "Thus says Yahweh: “Go, purchase a fired earthenware decanter from a potter, bringing along certain elders from the people and senior elders from the priests;",
+      "dynamic": "This is what Yahweh says: “Go buy a clay jar from a potter, and bring along several elders of the people and senior priests.",
+      "exegetical_note": "Preceded by the Masoretic setumah closing ch. 18, launches the dramatic counterpart to ch. 18’s wet-clay parable: whereas moist clay could still be reshaped, a kiln-fired earthenware flask (בַקְבֻּק יוֹצֵר חָרֶשׂ, H1228 + H3335 + H2789) can only shatter beyond repair (v. 11). Rare onomatopoeic בַּקְבֻּק (‘flask/decanter’, imitating the gurgling sound of liquid poured from a narrow neck; elsewhere only v. 10 and 1 Kgs 14:3) prepares for the blistering wordplay וּבַקֹּתִי in v. 7. Note MT’s elliptical syntax before וּמִזִּקְנֵי (‘and [take some] of the elders’), where Swete LXX supplies the verb καὶ ἄξεις (‘and you shall bring’) and omits the second occurrence of ‘elders’."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JER-19-P1",
+      "is_poetry": false,
+      "analytical": "and go-out to [the] Valley of Ben-Hinnom, which [is at the] entrance of [the] Gate of the Potsherds, and proclaim there the words which I will speak to you.",
+      "literary": "then step out into the Valley of Ben-Hinnom, right at the doorway of the Potsherd Gate, and announce there every word I speak to you.",
+      "dynamic": "Go out to the Valley of Ben-Hinnom, right by the entrance to the Potsherd Gate, and proclaim there the message I will give you.",
+      "exegetical_note": "Leads the civic and priestly witnesses out to גֵּיא בֶן־הִנֹּם (‘Valley of Ben-Hinnom’, H1516 + H1121 + H2011, immediately south of Jerusalem; cf. 7:31–32) by the gate where broken kiln waste was dumped. Contains a Masoretic Ketiv/Qere pair: Ketiv החרסות (haḥarsût) vs. Qere הַחַרְסִית (haḥarsît, ‘Potsherd Gate’, H2777, derived from חֶרֶשׂ/חֶרֶס ‘potsherd/earthenware’, followed here). Swete LXX intriguingly renders Ben-Hinnom as τὸ πολυάνδριον υἱῶν τῶν τέκνων αὐτῶν (‘the burial ground of the sons of their children’) and transliterates the gate name as πύλης τῆς θαρσείς (‘the gate of Tharseis’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JER-19-P1",
+      "is_poetry": false,
+      "analytical": "And you will say, ‘Hear [the] word of YHWH, O kings of Judah and inhabitants of Jerusalem! Thus says YHWH of hosts, God of Israel: Behold me bringing disaster upon this place, such-that [of] everyone hearing it, his ears will tingle!",
+      "literary": "Tell them: ‘Listen to Yahweh’s word, you kings of Judah and citizens of Jerusalem! Thus says Yahweh of hosts, God of Israel: Look—I am about to bring disaster upon this site so shocking that everyone who hears it will feel their ears tingle.",
+      "dynamic": "Tell them, ‘Listen to the word of Yahweh, you kings of Judah and residents of Jerusalem! This is what Yahweh of armies, the God of Israel, says: Watch! I am about to bring such a catastrophe on this place that the ears of everyone who hears about it will ring!",
+      "exegetical_note": "Contains two occurrences of H3068 (יְהוָה), including the solemn military-covenant title יְהוָה צְבָאוֹת אֱלֹהֵי יִשְׂרָאֵל (Swete LXX omits צְבָאוֹת while expanding the audience with καὶ ἄνδρες Ἰούδα and καὶ οἱ εἰσπορευόμενοι ἐν ταῖς πύλαις ταύταις from 17:20). The visceral idiom תִּצַּלְנָה אָזְנָיו (‘his ears will tingle/ring’, Qal צָלַל I H6750 + dual אֹזֶן H241) directly echoes Yahweh’s verdicts against Eli’s house (1 Sam 3:11) and Manasseh’s Jerusalem (2 Kgs 21:12)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JER-19-P1",
+      "is_poetry": false,
+      "analytical": "Because they have forsaken me and have alienated [profaned] this place, and have burned-incense in it to other gods whom they did not know—they and their fathers and [the] kings of Judah—and have filled this place [with the] blood of innocents,",
+      "literary": "For they abandoned me and turned this site into alien ground, burning offerings here to foreign gods unknown to themselves, their ancestors, and Judah’s kings alike—and they have filled this site with innocent blood,",
+      "dynamic": "This will happen because they have abandoned me and turned this place into foreign, pagan ground by burning incense here to other gods—gods that neither they, nor their ancestors, nor the kings of Judah ever knew—and because they have filled this place with the blood of the innocent.",
+      "exegetical_note": "Catalogues four escalating covenant crimes (punctuated by a Masoretic paseq): forsaking Yahweh (עָזַב I H5800a, distinct from עָזַב II ‘restore’), treating Yahweh’s own holy site as alien/pagan via Piel וַיְנַכְּרוּ (‘they made foreign / alienated’, נָכַר H5234b; Swete LXX ἀπηλλοτρίωσαν), burning offerings to foreign gods, and filling the place with דַּם נְקִיִּם (‘blood of innocents’, H1818 + H5355—recalling Manasseh’s bloodshed in 2 Kgs 21:16; 24:4 and preparing for v. 5). Note Swete LXX splits the syntax at וּמַלְכֵי יְהוּדָה, making the kings of Judah the subject of ἔπλησαν (‘filled’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JER-19-P1",
+      "is_poetry": false,
+      "analytical": "and have built the high-places of the Baal to burn their sons in the fire [as] burnt-offerings to the Baal—which I did not command, and did not speak, and it did not come-up upon my heart.",
+      "literary": "even erecting elevated shrines to Baal where they consume their own sons in flame as whole burnt offerings to Baal—something I never ordered, never uttered, and that never rose within my heart—",
+      "dynamic": "They have even built pagan high places for Baal to burn their own sons in the fire as burnt offerings to Baal—something I never commanded, never spoke of, and that never even entered my mind!",
+      "exegetical_note": "Closes the indictment before a Masoretic petuchah, expanding the double repudiation of 7:31 and 32:35 (both of which omit וְלֹא דִבַּרְתִּי, with 32:35 reading צִוִּיתִים) into a horrified triple denial of child sacrifice (אֲשֶׁר לֹא־צִוִּיתִי וְלֹא דִבַּרְתִּי וְלֹא עָלְתָה עַל־לִבִּי, ‘which I did not command, nor speak, nor did it come up upon my heart’). Here the valley shrines are named בָּמוֹת הַבַּעַל (‘high places of Baal’, H1116 + H1168), where children were immolated as עֹלוֹת (‘whole burnt offerings’, H5930; Swete LXX omits עֹלוֹת לַבָּעַל and וְלֹא דִבַּרְתִּי)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JER-19-P1",
+      "is_poetry": false,
+      "analytical": "Therefore, behold, days [are] coming—declaration of YHWH—when it will no longer be called to this place the Topheth or [the] Valley of Ben-Hinnom, but rather [the] Valley of the Slaughter!",
+      "literary": "therefore—look, the days are approaching, declares Yahweh—when this site will cease to bear the name Topheth or Valley of Ben-Hinnom, and instead be named Valley of Slaughter.",
+      "dynamic": "Therefore, watch—the days are coming, declares Yahweh, when this place will no longer be called Topheth or the Valley of Ben-Hinnom, but the Valley of Slaughter!",
+      "exegetical_note": "Preceded by a Masoretic petuchah, reprises the renaming oracle of 7:32 almost word for word: the hearth-shrine הַתֹּפֶת (‘Topheth’, H8612) and גֵּיא בֶן־הִנֹּם will become גֵּיא הַהֲרֵגָה (‘Valley of Slaughter’, H2028). Notably, Swete LXX here translates הַתֹּפֶת etymologically as Διάπτωσις (‘Collapse / Ruin’; cf. vv. 12–14) and גֵּיא as Πολυάνδριον (‘common burial-ground / cemetery’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JER-19-P1",
+      "is_poetry": false,
+      "analytical": "And I will empty-out [the] counsel of Judah and Jerusalem in this place, and I will cause them to fall by the sword before their enemies and by [the] hand of those-seeking their life; and I will give their carcass for food to [the] birds of the heavens and to [the] beasts of the earth.",
+      "literary": "Right in this site I will drain dry the counsel of Judah and Jerusalem, cutting them down by the sword in front of their foes and under the hand of those hunting their lives; their dead bodies I will leave as food for the sky’s birds and the earth’s beasts.",
+      "dynamic": "Right here in this place I will pour out and ruin the plans of Judah and Jerusalem! I will make them fall by the sword before their enemies and at the hands of those who seek their lives, and I will leave their corpses to be devoured by birds overhead and wild animals roaming the earth.",
+      "exegetical_note": "Opens with a piercing Hebrew pun linking the verbal prophecy directly to the physical prop in Jeremiah’s hand: Qal weqatal וּבַקֹּתִי (‘I will empty out / pour out / lay waste’, בָּקַק II H1238b, distinct from homograph בָּקַק I ‘be luxuriant’) mirrors the sound of בַּקְבֻּק (‘flask’, vv. 1, 10)—Yahweh will uncork and drain dry Judah’s political עֵצָה (‘counsel/plans’, H6098)! Swete LXX instead reads καὶ σφάξω (‘and I will slaughter’), harmonizing with v. 6’s σφαγῆς. The closing unburied-corpse curse echoes Deut 28:26 and Jer 7:33; 16:4."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JER-19-P1",
+      "is_poetry": false,
+      "analytical": "And I will make this city for a horror and for a hissing; everyone passing by it will be-appalled and will hiss over all its blows [wounds].",
+      "literary": "I will reduce this city to an appalling waste and a target of derisive hissing; every traveler walking past will recoil in dismay and hiss aloud at every blow it has suffered.",
+      "dynamic": "I will turn this city into an appalling ruin and an object of derision; every passerby will gasp in horror and whistle in shock at all its devastating blows.",
+      "exegetical_note": "Applies the covenant-ruin formula of 1 Kgs 9:8 and Jer 18:16 directly to Jerusalem: לְשַׁמָּה וְלִשְׁרֵקָה (‘for a horror and a hissing’, H8047 + H8322), answered by the matching verbs יִשֹּׁם (‘will be appalled’, שָׁמֵם H8074) and וְיִשְׁרֹק (‘and will hiss/whistle’, שָׁרַק H8319) at all its מַכֹּתֶהָ (‘blows / wounds / plagues’, H4347)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JER-19-P1",
+      "is_poetry": false,
+      "analytical": "And I will cause them to eat [the] flesh of their sons and [the] flesh of their daughters, and each-man [the] flesh of his companion they will eat, in [the] siege and in [the] distress with which their enemies and those-seeking their life will hem-them-in.’",
+      "literary": "I will drive them to consume the flesh of their own sons and daughters, each eating a neighbor’s flesh, under the chokehold of siege and the crushing misery forced upon them by their foes and by all who hunt their lives.’",
+      "dynamic": "I will drive them to eat their own children’s flesh—both sons and daughters—and to feed on the flesh of their neighbors, during the terrible siege and desperation inflicted on them by their enemies and by those who hunt for their lives.’",
+      "exegetical_note": "Invokes the most horrific covenant curse of Torah—siege cannibalism (Lev 26:29; Deut 28:53–57, tragically realized in Lam 2:20; 4:10)—reproducing Deuteronomy’s exact alliterative triad בְּמָצוֹר וּבְמָצוֹק אֲשֶׁר יָצִיקוּ לָהֶם (‘in the siege and in the distress with which they hem them in’, H4692 + H4689 + Hiphil צוּק H6693). Notice MT’s stark causative Hiphil וְהַאֲכַלְתִּים (‘I will cause them to eat’), which Swete LXX softens to active καὶ ἔδονται (‘and they will eat’) while omitting וּמְבַקְשֵׁי נַפְשָׁם."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JER-19-P2",
+      "is_poetry": false,
+      "analytical": "Then you will shatter the flask before [the] eyes of the men who go with you,",
+      "literary": "Then smash that decanter right where the men accompanying you are watching,",
+      "dynamic": "Then shatter the clay jar right before the eyes of the men who went with you,",
+      "exegetical_note": "Executes the dramatic symbolic climax: Qal וְשָׁבַרְתָּ הַבַּקְבֻּק (‘shatter the flask’, שָׁבַר H7665 + H1228; Swete LXX συντρίψεις τὸν βικόν) right before the civic and priestly witnesses (v. 1). Notice idiomatic pausal אוֹתָךְ (‘with you’, preposition אֵת ‘with’ pointed like the accusative marker; cf. Swete LXX μετὰ σοῦ)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JER-19-P2",
+      "is_poetry": false,
+      "analytical": "and you will say to them, ‘Thus says YHWH of hosts: So I will shatter this people and this city, just-as one shatters [the] vessel of the potter, which is not able to be-healed [mended] anymore; and in Topheth they will bury, because there is no place to bury.",
+      "literary": "and announce to them, ‘Thus says Yahweh of hosts: Just so will I smash this people and this city, as a potter’s vessel is broken past any mending. In Topheth they will have to bury the dead until no burial ground remains.",
+      "dynamic": "and tell them, ‘This is what Yahweh of armies says: In the very same way I will smash this people and this city, like a potter’s jar shattered beyond all repair! They will bury the dead in Topheth until there is no room left to bury anyone.",
+      "exegetical_note": "Delivers the devastating antithesis to ch. 18’s potter scene (punctuated by a Masoretic paseq and WLC note c on accents): Judah is no longer soft clay on the wheel (18:4), but a hardened fired pot smashed beyond repair—Niphal infinitive construct לְהֵרָפֵה (‘to be healed/mended’, רָפָא H7495 spelled with final he for aleph, ironically echoing Jeremiah’s prayer for healing in 17:14!). Swete LXX omits צְבָאוֹת and omits the entire closing sentence וּבְתֹפֶת יִקְבְּרוּ מֵאֵין מָקוֹם לִקְבּוֹר (which echoes 7:32b)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JER-19-P2",
+      "is_poetry": false,
+      "analytical": "Thus I will do to this place—declaration of YHWH—and to its inhabitants, even to make this city like Topheth.",
+      "literary": "So will I deal with this site—declares Yahweh—and with all who dwell here, turning this very city into another Topheth.",
+      "dynamic": "This is what I will do to this place and its residents, declares Yahweh: I will turn this entire city into another Topheth!",
+      "exegetical_note": "Extends the ritual contamination of Topheth to Jerusalem as a whole: infinitive construct וְלָתֵת (‘even to make/render’, נָתַן H5414) continues finite אֶעֱשֶׂה (‘I will do’), equating the holy city with the defiled corpse-choked valley shrine (Swete LXX renders כְּתֹפֶת as ὡς τὴν διαπίπτουσαν ‘like the ruined/falling place’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JER-19-P2",
+      "is_poetry": false,
+      "analytical": "And [the] houses of Jerusalem and [the] houses of [the] kings of Judah will become like [the] place of the Topheth—the unclean [ones]—even all the houses upon whose roofs they burned-incense to all [the] host of the heavens and poured-out drink-offerings to other gods.’”",
+      "literary": "Jerusalem’s dwellings and the residences of Judah’s kings will become as ritually defiled as Topheth itself—every house on whose rooftop incense rose to all the host of the heavens and libations were poured out to other gods.’”",
+      "dynamic": "The homes of Jerusalem and the palaces of the kings of Judah will become just as ceremonially unclean as Topheth—every single house where they burned incense on their rooftops to the entire starry host of heaven and poured out drink offerings to other gods.’”",
+      "exegetical_note": "Closes the Topheth commission before a Masoretic petuchah by pronouncing royal palaces and private dwellings alike הַטְּמֵאִים (‘ritually unclean / defiled’, H2931) because of rooftop astral worship to צְבָא הַשָּׁמַיִם (‘the host of the heavens’, i.e., sun, moon, and stars; cf. 2 Kgs 23:12; Zeph 1:5; Jer 7:18; 8:2) and pouring libations (Hiphil infinitive absolute וְהַסֵּךְ from נָסַךְ I H5258a continuing finite קִטְּרוּ, + נְסָכִים ‘drink offerings’, H5262). Note Swete LXX renders הַטְּמֵאִים as ἀπὸ τῶν ἀκαθαρσιῶν αὐτῶν (‘because of their impurities’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JER-19-P3",
+      "is_poetry": false,
+      "analytical": "Then Jeremiah came from the Topheth, where YHWH had sent him there to prophesy, and he stood in [the] court of [the] house of YHWH and said to all the people:",
+      "literary": "Jeremiah then came back from Topheth, where Yahweh had sent him to deliver the prophecy, stood inside the court of Yahweh’s house, and spoke out to all the people:",
+      "dynamic": "Then Jeremiah returned from Topheth, where Yahweh had sent him to prophesy, took his stand in the courtyard of Yahweh’s temple, and spoke to all the people:",
+      "exegetical_note": "Preceded by a Masoretic petuchah and followed by a Masoretic setumah (containing two occurrences of H3068 יְהוָה), shifts the scene directly from the valley outside the walls into the sacred heart of Jerusalem: בַּחֲצַר בֵּית־יְהוָה (‘in the court/courtyard of the house of Yahweh’, חָצֵר I H2691a ‘enclosure/court’, distinct from homograph חָצֵר II ‘village’), setting up the immediate confrontation with temple supervisor Pashhur in 20:1–2."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JER-19-P3",
+      "is_poetry": false,
+      "analytical": "“Thus says YHWH of hosts, God of Israel: Behold me bringing upon this city and upon all its towns all the disaster which I have spoken against it, because they have stiffened their neck so-as-not to hear my words.”",
+      "literary": "“Thus says Yahweh of hosts, God of Israel: Look—I am about to bring down upon this city and every town belonging to it all the calamity I announced against it, for they kept their necks stiffened, unwilling to listen to my words.”",
+      "dynamic": "“This is what Yahweh of armies, the God of Israel, says: Watch! I am about to bring on this city and all its surrounding towns every disaster I have pronounced against it, because they have stiffened their necks and refused to listen to my words.”",
+      "exegetical_note": "Preceded by a Masoretic setumah, summarizes the Topheth oracle for the gathered temple crowd. Contains a Masoretic Ketiv/Qere pair: Ketiv מבי (defective orthography dropping quiescent aleph, as in 39:16; 1 Kgs 21:21) vs. Qere מֵבִיא (Hiphil masculine singular active participle of בּוֹא H935 ‘bringing’, followed here). Swete LXX omits צְבָאוֹת אֱלֹהֵי יִשְׂרָאֵל, expands the targets with καὶ ἐπὶ τὰς κώμας αὐτῆς (‘and upon its villages’), and translates דְּבָרָי (‘my words’) as τῶν ἐντολῶν μου (‘my commandments’)."
+    }
+  ]
+}

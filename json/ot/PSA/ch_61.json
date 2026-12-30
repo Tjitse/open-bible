@@ -1,0 +1,104 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 61,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-61-P1",
+      "title": "Lead Me to the Rock That Is Higher Than I",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "PSA-61-P2",
+      "title": "Royal Prayer for Long Life and Vows Fulfilled Day by Day",
+      "start_verse": 6,
+      "end_verse": 9
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-61-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster], with stringed-music. Of David.",
+      "literary": "For the choirmaster, with stringed instruments. Of David.",
+      "dynamic": "For the choir director, to be accompanied by stringed music. By David.",
+      "exegetical_note": "Masoretic paragraph start with Masoretic paseq in WLC; MT 61:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 61:2–9 = EV 61:1–8; Swete 60:1–9 aligns 1:1 with MT). Purely Elohistic royal lament (0 occurrences of יְהוָה; 3 occurrences of אֱלֹהִים at vv. 2, 6, 8), with 1 occurrence of סֶלָה (v. 5) and 0 Masoretic Ketiv/Qere pairs. Prepositional phrase עַל־נְגִינַת (‘upon/with stringed music,’ H5058) uses singular construct נְגִינַת before לְדָוִד (contrast plural בִּנְגִינֹת in Ps 4:1; 55:1; Swete 60:1: Εἰς τὸ τέλος, ἐν ὕμνοις· ⸂⸆⸃ τῷ Δαυείδ.)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-61-P1",
+      "is_poetry": true,
+      "analytical": "Hear, God, my ringing-cry;\npay-attention-to my prayer.",
+      "literary": "Give ear to my ringing cry, God;\nheed the words of my prayer.",
+      "dynamic": "Hear my urgent cry, God;\nlisten closely to my prayer.",
+      "exegetical_note": "MT 61:2 [EV 61:1]; Swete 60:2 (Εἰσάκουσον τῆς δεήσεώς μου, πρόσχες τῆς προσευχῆς μου.). Balanced bicolon pairing paragogic-he imperatives שִׁמְעָה (‘hear,’ H8085) and הַקְשִׁיבָה (‘attend closely,’ H7181) over רִנָּתִי (‘my ringing cry,’ H7440; cf. Ps 17:1) and תְּפִלָּתִי (‘my prayer,’ H8605). Notice Swete 60:2 omits vocative ὁ θεός."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-61-P1",
+      "is_poetry": true,
+      "analytical": "From [the] end of the earth to you I call when my heart grows-faint;\nto a rock [that] is-higher than I, lead me!",
+      "literary": "From earth’s farthest border I cry to you as my heart grows weak;\nguide me to a rock that rises high above me!",
+      "dynamic": "From the farthest reaches of the earth I cry out to you as my heart grows faint;\nlead me up onto the towering rock beyond my reach!",
+      "exegetical_note": "MT 61:3 [EV 61:2]; Swete 60:3 (ἀπὸ τῶν περάτων τῆς γῆς πρὸς σὲ ἐκέκραξα, ἐν τῷ ἀκηδιάσαι τὴν καρδίαν μου. ἐν πέτρᾳ ὕψωσάς με, ὡδήγησάς με,). With Masoretic paseq in WLC. מִקְצֵה הָאָרֶץ (‘from the end of the earth/land,’ H7097 + H776) expresses acute geographic or spiritual exile from the sanctuary. Infinitive בַּעֲטֹף derives from BDB עָטַף III (‘be feeble, grow faint,’ H5848; Swete ἐν τῷ ἀκηδιάσαι ‘in growing despondent’—distinct from homograph עָטַף II ‘envelop oneself’ mis-glossed in OSHB). Concrete noun צוּר (‘rock, crag,’ H6697, preserved across all tiers) images an inaccessible cliff of refuge beyond the fainting suppliant’s own strength (יָרוּם מִמֶּנִּי ‘is too high for me’; notice Swete converts both yiqtol verbs into past aorists ὕψωσάς με, ὡδήγησάς με)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-61-P1",
+      "is_poetry": true,
+      "analytical": "For you have been a refuge for me,\na tower of strength from before [the] enemy.",
+      "literary": "For you have stood as my shelter,\na fortified tower before the foe.",
+      "dynamic": "For you have always been my refuge,\na strong tower shielding me from the enemy.",
+      "exegetical_note": "MT 61:4 [EV 61:3]; Swete 60:4 (ὅτι ἐγενήθης ἐλπίς μου, πύργος ἰσχύος ἀπὸ προσώπου ἐχθροῦ.). Grounds the plea of v. 3 in past experience (כִּי־הָיִיתָ, ‘for you have been’), combining Psalter trust noun מַחְסֶה (‘refuge, shelter,’ H4268; Swete ἐλπίς ‘hope’) with military fortification imagery מִגְדַּל־עֹז (‘a tower of strength,’ H4026 + H5797; cf. Judg 9:51; Prov 18:10)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-61-P1",
+      "is_poetry": true,
+      "analytical": "Let me sojourn in your tent forever;\nlet me take-refuge in [the] shelter of your wings.\nSelah",
+      "literary": "Let me lodge within your tent for all time;\nlet me seek refuge in the hiding place of your wings.\nSelah",
+      "dynamic": "Let me live in your tent forever;\nlet me find shelter beneath the cover of your wings.\nSelah",
+      "exegetical_note": "MT 61:5 [EV 61:4]; Swete 60:5 (παροικήσω ἐν τῷ σκηνώματί σου εἰς τοὺς αἰῶνας, διάψαλμα. σκεπασθήσομαι ἐν σκέπῃ τῶν πτερύγων σου.). Sole occurrence of סֶּלָה (H5542, pointed with dagesh forte conjunctivum in WLC; note Swete 60:5 shifts διάψαλμα to mid-verse after αἰῶνας). Cohortative אָגוּרָה derives from BDB גּוּר I (‘sojourn, dwell as a protected guest,’ H1481; cf. Ps 15:1—distinct from homographs גּוּר II ‘stir up strife’ and גּוּר III ‘dread’ mis-glossed in OSHB) in אָהָלְךָ (‘your tent/sanctuary,’ H168), paired with חָסָה (‘take refuge,’ H2620) beneath סֵתֶר כְּנָפֶיךָ (‘the shelter/hiding-place of your wings,’ H5643 + H3671, echoing both the cherubim wings over the ark and protective bird imagery; cf. Ps 57:2)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-61-P2",
+      "is_poetry": true,
+      "analytical": "For you, God, have heard my vows;\nyou have given [me the] heritage of those-fearing your name.",
+      "literary": "For you, God, have listened to my vows;\nyou have entrusted me with the heritage of those who revere your name.",
+      "dynamic": "For you, God, have heard the vows I made;\nyou have given me the inheritance promised to those who revere your name.",
+      "exegetical_note": "MT 61:6 [EV 61:5]; Swete 60:6 (ὅτι σύ, ὁ θεός, εἰσήκουσας τῶν προσευχῶν μου, ἔδωκας κληρονομίαν τοῖς φοβουμένοις τὸ ὄνομά σου.). Shifts from lament to assured thanksgiving (two 2ms Qal qatals: שָׁמַעְתָּ ‘you have heard’ and נָתַתָּ ‘you have given’). נְדָרָי (‘my vows,’ H5088; Swete τῶν προσευχῶν μου ‘my prayers’) anticipates v. 9, while יְרֻשַּׁת יִרְאֵי שְׁמֶךָ (‘the possession/heritage of those who fear your name,’ H3425 + H3373 + H8034) invokes covenantal land and blessing."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-61-P2",
+      "is_poetry": true,
+      "analytical": "Days upon [the] days of [the] king you will add;\n[may] his years [be] like generation and generation.",
+      "literary": "Add days upon the days of the king;\nmay his years endure through generation after generation.",
+      "dynamic": "Prolong the life of the king day upon day;\nmay his years stretch across many generations.",
+      "exegetical_note": "MT 61:7 [EV 61:6]; Swete 60:7 (ἡμέρας ἐφ᾽ ἡμέρας βασιλέως προσθήσεις ἔτη αὐτοῦ, ἕως ἡμέρας γενεᾶς καὶ γενεᾶς.). Reveals the royal identity of the psalm (third-person courtly intercession for מֶלֶךְ ‘the king,’ H4428; cf. Ps 21:5; 72:5). Hiphil תּוֹסִיף (יָסַף, ‘add, prolong,’ H3254) prays for dynastic endurance כְּמוֹ־דֹר וָדֹר (‘like generation and generation,’ H1755), resonating with the Davidic covenant promise of 2 Sam 7:13–16."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-61-P2",
+      "is_poetry": true,
+      "analytical": "May he sit-enthroned forever before God;\nsteadfast-love and faithfulness appoint [that] they may guard him.",
+      "literary": "May he keep his throne forever in God’s presence;\nassign steadfast love and faithfulness as his guards.",
+      "dynamic": "May he reign forever in the presence of God;\nappoint unfailing love and faithfulness to guard him.",
+      "exegetical_note": "MT 61:8 [EV 61:7]; Swete 60:8 (διαμενεῖ εἰς τὸν αἰῶνα ἐνώπιον τοῦ θεοῦ· ἔλεος καὶ ἀλήθειαν αὐτοῦ τίς ἐκζητήσει αὐτῶν;). Qal יֵשֵׁב עוֹלָם לִפְנֵי אֱלֹהִים (‘may he sit enthroned / abide forever before God,’ יָשַׁב H3427) invokes enduring royal reign under divine favor. Colon 2 personifies covenant attributes חֶסֶד וֶאֱמֶת (‘steadfast love and faithfulness,’ H2617 + H571; cf. Prov 20:28) as royal bodyguards summoned by rare apocopated Piel imperative מַן (מָנָה, ‘assign, appoint,’ H4487; cf. Jonah 2:1; note Swete τίς ἐκζητήσει ‘who will seek out?’ misread מַן as Aramaic interrogative pronoun ‘who?’) to watch over him (יִנְצְרֻהוּ, נָצַר H5341)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-61-P2",
+      "is_poetry": true,
+      "analytical": "So I will sing-praise-to your name forever,\nfor my paying my vows day [by] day.",
+      "literary": "Thus I will lift praise to your name for all time,\npaying my vows with every passing day.",
+      "dynamic": "Then I will sing praises to your name forever,\nfulfilling my vows to you day after day.",
+      "exegetical_note": "MT 61:9 [EV 61:8]; Swete 60:9 (οὕτως ψαλῶ τῷ ὀνόματί σου εἰς τὸν αἰῶνα τοῦ αἰῶνος, τοῦ ἀποδοῦναί με τὰς εὐχάς μου ἡμέραν ἐξ ἡμέρας.). With Masoretic paseq in WLC. Closing pledge (כֵּן ‘so, thus,’ H3651 + Piel cohortative אֲזַמְּרָה ‘I will sing praise,’ H2167) binds perpetual worship of God’s name (לָעַד ‘forever,’ H5703) to faithful daily devotion via Piel infinitive construct לְשַׁלְּמִי נְדָרַי (‘for my paying/fulfilling my vows,’ שָׁלַם H7999 + H5088, framing an inclusio with v. 6) and distributive idiom יוֹם יוֹם (‘day by day,’ Swete ἡμέραν ἐξ ἡμέρας)."
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 72,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-72-P1",
+      "title": "Prayer for the King’s Righteous Reign and Abundant Peace",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "PSA-72-P2",
+      "title": "Universal Dominion and Tribute of the Nations",
+      "start_verse": 8,
+      "end_verse": 11
+    },
+    {
+      "id": "PSA-72-P3",
+      "title": "Compassion for the Needy, Abundance, and Abrahamic Blessing",
+      "start_verse": 12,
+      "end_verse": 17
+    },
+    {
+      "id": "PSA-72-P4",
+      "title": "Book II Closing Doxology and Colophon of David’s Prayers",
+      "start_verse": 18,
+      "end_verse": 20
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-72-P1",
+      "is_poetry": true,
+      "analytical": "Of [or: For] Solomon.\nO God, your judgments [justice] to [the] king give,\nand your righteousness to [the] son of [the] king!",
+      "literary": "Of Solomon.\nBestow your justice upon the king, O God,\nand your righteousness upon the king’s son!",
+      "dynamic": "For Solomon.\nGod, grant your justice to the king,\nand give your righteousness to the king’s son!",
+      "exegetical_note": "Masoretic paragraph start; Category B inline-heading poetic verse (MT 72:1–20 = EV 72:1–20 1:1, with English versions placing the opening rubric above v. 1; Swete 71:1–20 aligns 1:1 with MT). Royal coronation/intercession psalm crowning Book II of the Psalter (3× אֱלֹהִים in vv. 1, 18 [2×]; 1× יְהוָה H3068 in the Book II doxology v. 18). Opening rubric לִשְׁלֹמֹה (with Masoretic paseq in WLC; one of only two Solomon psalms alongside Ps 127) permits both ‘Of Solomon’ (authorship) and ‘For Solomon’ (dedication—especially alongside David’s prayer-colophon in v. 20; Swete 71:1 Εἰς Σαλομών. Ὁ θεός, τὸ κρίμα σου τῷ βασιλεῖ δός, καὶ τὴν δικαιοσύνην σου τῷ υἱῷ τοῦ βασιλέως, chooses dedicatory Εἰς Σαλομών). Plural מִשְׁפָּטֶיךָ (‘your judgments/justice,’ H4941) and צִדְקָתְךָ (‘your righteousness,’ H6666) ground Davidic kingship as a delegated stewardship of God’s own justice."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-72-P1",
+      "is_poetry": true,
+      "analytical": "May he judge your people with righteousness,\nand your afflicted-ones with justice!",
+      "literary": "May he govern your people in righteousness,\nand plead for your afflicted in justice!",
+      "dynamic": "May he govern your people with righteousness,\nand judge your oppressed people with true justice!",
+      "exegetical_note": "MT 72:2 = EV 72:2; Swete 71:2 (κρίνειν τὸν λαόν σου ἐν δικαιοσύνῃ καὶ τοὺς πτωχούς σου ἐν κρίσει.). Reverses v. 1’s word order chiastically (צֶדֶק ‘righteousness’ H6664 before מִשְׁפָּט ‘justice’ H4941) under Qal yiqtol/jussive יָדִין (דִּין, ‘judge, plead the cause of,’ H1777). Crucially, the subjects belong to God—עַמְּךָ (‘your people’) and עֲנִיֶּיךָ (‘your afflicted/poor ones,’ עָנִי H6041)—underscoring that Israel’s monarch rules as God’s accountable vicegerent (cf. 1 Kgs 3:9; Isa 11:3–5)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-72-P1",
+      "is_poetry": true,
+      "analytical": "May [the] mountains bear peace to the people,\nand [the] hills, through righteousness.",
+      "literary": "May the mountains bring forth peace for the people,\nand the hills also, by righteousness.",
+      "dynamic": "May the mountains yield prosperity and peace for the people,\nand the hills bring it forth through righteousness.",
+      "exegetical_note": "MT 72:3 = EV 72:3; Swete 71:3 (ἀναλαβέτω τὰ ὄρη εἰρήνην τῷ λαῷ σου καὶ οἱ βουνοί.). Poetic personification of the land itself responding to righteous rule: Qal יִשְׂאוּ (נָשָׂא, ‘bear, produce [as fruit],’ H5375; cf. Joel 2:22) pictures הָרִים (‘mountains,’ H2022) and גְבָעוֹת (‘hills,’ H1389) yielding שָׁלוֹם (‘peace, wholeness, prosperity,’ H7965) בִּצְדָקָה (‘in/through righteousness,’ H6666). Notice Swete 71:3–4 moves בִּצְדָקָה across the verse boundary to open v. 4 (ἐν δικαιοσύνῃ κρινεῖ...)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-72-P1",
+      "is_poetry": true,
+      "analytical": "May he vindicate [judge] [the] afflicted of [the] people,\nmay he save [the] children of [the] needy,\nand may he crush [the] oppressor!",
+      "literary": "May he uphold the poor among the people,\nrescue the children of the needy,\nand shatter every oppressor!",
+      "dynamic": "May he defend the oppressed among the people,\nrescue the children of the needy,\nand crush every ruthless oppressor!",
+      "exegetical_note": "MT 72:4 = EV 72:4; Swete 71:4 (ἐν δικαιοσύνῃ κρινεῖ τοὺς πτωχοὺς τοῦ λαοῦ· καὶ σώσεις τοὺς υἱοὺς τῶν πενήτων, καὶ ταπεινώσει συκοφάντην·). Classic tricolon of righteous kingship (with Masoretic paseq in WLC): Qal יִשְׁפֹּט (שָׁפַט, ‘judge, defend the rights of,’ H8199) for עֲנִיֵּי־עָם (‘the afflicted of the people’), Hiphil יוֹשִׁיעַ (‘deliver, save,’ H3467) for בְנֵי אֶבְיוֹן (‘children of the needy,’ H34), and forceful Piel וִידַכֵּא (דָּכָא, ‘crush,’ H1792) against עוֹשֵׁק (Qal participle עָשַׁק ‘oppressor, extortioner,’ H6231)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-72-P1",
+      "is_poetry": true,
+      "analytical": "May they fear you with [the] sun,\nand before [the] moon, [through] generation of generations!",
+      "literary": "May they revere you so long as the sun abides,\nand before the moon for generations without end!",
+      "dynamic": "May people revere you as long as the sun endures,\nand while the moon shines, from generation to generation!",
+      "exegetical_note": "MT 72:5 = EV 72:5; Swete 71:5 (καὶ συνπαραμενεῖ τῷ ἡλίῳ, καὶ πρὸ τῆς σελήνης γενεὰς γενεῶν.). Notable MT/LXX textual divergence. MT opens with 3mp Qal יִירָאוּךָ (יָרֵא, ‘may they fear/revere you,’ H3372—directing reverence to God as the fruit of righteous rule, or to the king as God’s anointed), paired with cosmic durability phrases עִם־שָׁמֶשׁ (‘with the sun,’ H8121), לִפְנֵי יָרֵחַ (‘in the presence of / while the moon endures,’ H3394), and superlative דּוֹר דּוֹרִים (‘generation of generations,’ H1755). Swete 71:5 reads καὶ συνπαραμενεῖ τῷ ἡλίῳ (‘and he shall endure with the sun’), reflecting a Hebrew Vorlage וְיַאֲרִיךְ (‘may he live long / prolong days,’ אָרַךְ). Primary tiers translate MT faithfully while recording the Swete reading."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-72-P1",
+      "is_poetry": true,
+      "analytical": "May he come-down like rain upon mown-grass,\nlike copious-showers, a drenching of [the] earth.",
+      "literary": "May he descend like rain upon fresh-mown fields,\nlike brimming showers drenching the soil.",
+      "dynamic": "May his reign be like gentle rain falling on newly mown fields,\nlike abundant showers soaking the earth.",
+      "exegetical_note": "MT 72:6 = EV 72:6; Swete 71:6 (καὶ καταβήσεται ὡς ὑετὸς ἐπὶ πόκον, καὶ ὡσεὶ σταγόνες στάζουσαι ἐπὶ τὴν γῆν.). Refreshing agrarian simile echoing 2 Sam 23:4 and Deut 32:2: Qal יֵרֵד (‘may he descend,’ H3381) like מָטָר (‘rain,’ H4306) on גֵּז (‘mown meadow / newly shorn grass,’ H1488, cf. Amos 7:1; Swete renders ἐπὶ πόκον ‘upon a fleece,’ taking the alternative sense of גֵּז as in Deut 18:4 and Judg 6:37). Colon 2 pairs poetic רְבִיבִים (‘copious showers,’ H7241) with biblical hapax legomenon זַרְזִיף (‘drenching/watering downpour,’ H2222)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-72-P1",
+      "is_poetry": true,
+      "analytical": "May [the] righteous flourish in his days,\nand abundance of peace until [there is] no moon!",
+      "literary": "Through his days may the righteous bloom,\nand deep peace multiply until the moon shines no more!",
+      "dynamic": "May the righteous flourish throughout his reign,\nand may deep peace abound until the moon ceases to shine!",
+      "exegetical_note": "MT 72:7 = EV 72:7; Swete 71:7 (ἀνατελεῖ ἐν ταῖς ἡμέραις αὐτοῦ δικαιοσύνη, καὶ πλῆθος εἰρήνης ἕως οὗ ἀνταναιρεθῇ ἡ σελήνη.). Pairs botanical verb יִפְרַח (פָּרַח, ‘bud, sprout, flourish,’ H6524, echoing v. 6’s rain) with MT singular collective צַדִּיק (‘the righteous,’ H6662; contrast Swete δικαιοσύνη ‘righteousness,’ reading צֶדֶק with some medieval Hebrew MSS and Syriac) and רֹב שָׁלוֹם (‘abundance of peace,’ H7230 + H7965) stretching עַד־בְּלִי יָרֵחַ (‘until there is no moon,’ poetic negation בְּלִי H1097)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-72-P2",
+      "is_poetry": true,
+      "analytical": "And may he have-dominion from sea unto sea,\nand from [the] River unto [the] ends of [the] earth!",
+      "literary": "May his sway extend from sea to sea,\nand from the River to the earth’s remotest borders!",
+      "dynamic": "May he rule from sea to sea,\nand from the Euphrates River to the farthest ends of the earth!",
+      "exegetical_note": "MT 72:8 = EV 72:8; Swete 71:8 (καὶ κατακυριεύσει ἀπὸ θαλάσσης ἕως θαλάσσης, καὶ ἀπὸ ποταμοῦ ἕως περάτων τῆς οἰκουμένης.). Expands the Abrahamic-Solomonic boundaries (Gen 15:18; Exod 23:31; 1 Kgs 5:1) to universal horizons (later quoted directly in Zech 9:10!). Qal jussive וְיֵרְדְּ is BDB רָדָה I (‘have dominion, rule,’ H7287a, echoing Gen 1:26, 28, never homograph ‘scrape out’). מִנָּהָר (‘from the River,’ H5104) designates the Euphrates in Israelite royal geography, extending to אַפְסֵי־אָרֶץ (‘the ends of the earth,’ H657 + H776, echoing Ps 2:8)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-72-P2",
+      "is_poetry": true,
+      "analytical": "Before him may desert-dwellers bow-down,\nand his enemies—dust may they lick!",
+      "literary": "May the desert dwellers kneel before him,\nand his adversaries lick the dust!",
+      "dynamic": "May the nomads of the desert kneel before him,\nand may his enemies lick the dust in surrender!",
+      "exegetical_note": "MT 72:9 = EV 72:9; Swete 71:9 (ἐνώπιον αὐτοῦ προπεσοῦνται Αἰθίοπες, καὶ οἱ ἐχθροὶ αὐτοῦ χοῦν λίξουσιν·). Noun צִיִּים (H6728, elsewhere desert creatures in Isa 13:21; Ps 74:14) here designates wild ‘desert-dwellers / nomadic tribes’ (rendered Αἰθίοπες ‘Ethiopians’ in Swete 71:9) kneeling (כָּרַע H3766) before the king, while vanquished foes lick the dust (עָפָר יְלַחֵכוּ, Piel לָחַךְ H3897, a vivid ancient Near Eastern idiom of total vassal prostration; cf. Isa 49:23; Mic 7:17)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-72-P2",
+      "is_poetry": true,
+      "analytical": "[The] kings of Tarshish and [the] coastlands—tribute may they render;\n[the] kings of Sheba and Seba—a gift may they bring-near!",
+      "literary": "Let the kings of Tarshish and the far islands pay him tribute;\nlet the monarchs of Sheba and Seba present their gifts!",
+      "dynamic": "May the kings of Tarshish and the distant coastlands pay him tribute;\nmay the kings of Sheba and Seba present him with royal gifts!",
+      "exegetical_note": "MT 72:10 = EV 72:10; Swete 71:10 (βασιλεῖς Θαρσεὶς καὶ αἱ νῆσοι δῶρα προσοίσουσιν, βασιλεῖς Ἀράβων καὶ Σαβὰ δῶρα προσάξουσιν·). Spans the farthest known western Mediterranean ports—תַרְשִׁישׁ וְאִיִּים (‘Tarshish and the coastlands/islands,’ H8659 + H339; cf. 1 Kgs 10:22)—to the wealthy southern Arabian and Nubian spice kingdoms of שְׁבָא וּסְבָא (‘Sheba and Seba,’ H7614 + H5434; cf. Gen 10:7; 1 Kgs 10:1–13; Isa 43:3). Pairs Hiphil יָשִׁיבוּ (שׁוּב, ‘render/pay regular tribute,’ H7725, cf. 2 Kgs 3:4) of מִנְחָה (‘tribute,’ H4503) with rare noun אֶשְׁכָּר (‘gift, tribute,’ H814, occurring only here and Ezek 27:15) brought near (Hiphil קָרַב H7126)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-72-P2",
+      "is_poetry": true,
+      "analytical": "And may all kings bow-down to him;\nmay all nations serve him!",
+      "literary": "Let every king prostrate himself before him,\nand every nation render him service!",
+      "dynamic": "May every king bow down in homage before him,\nand every nation on earth serve him!",
+      "exegetical_note": "MT 72:11 = EV 72:11; Swete 71:11 (καὶ προσκυνήσουσιν αὐτῷ πάντες οἱ βασιλεῖς, πάντα τὰ ἔθνη δουλεύσουσιν αὐτῷ.). Universalizes the regional homage of vv. 9–10 with Hishtaphel יִשְׁתַּחֲווּ (שָׁחָה, ‘bow down, prostrate oneself,’ H7812) by כָל־מְלָכִים (‘all kings’) and Qal יַעַבְדוּהוּ (עָבַד, ‘serve,’ H5647) by כָּל־גּוֹיִם (‘all nations,’ echoed in v. 17)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-72-P3",
+      "is_poetry": true,
+      "analytical": "For he will deliver [the] needy [who is] crying-out,\nand [the] afflicted when there-is-no helper for him.",
+      "literary": "For he rescues the destitute who cries aloud,\nthe afflicted left without a helper.",
+      "dynamic": "For he rescues the needy when they cry out for help,\nand the poor who have no one else to stand up for them.",
+      "exegetical_note": "MT 72:12 = EV 72:12; Swete 71:12 (ὅτι ἐρύσατο πτωχὸν ἐκ χειρὸς δυνάστου, καὶ πένητα ᾧ οὐχ ὑπῆρχεν βοηθός·). Striking causal hinge כִּי (‘For’): universal dominion (vv. 8–11) is grounded not in imperial brutality but in compassionate rescue of the defenseless! MT reads Piel participle מְשַׁוֵּעַ (שָׁוַע, ‘crying out for help,’ H7768, cf. Job 29:12), whereas Swete 71:12 reads ἐκ χειρὸς δυνάστου (‘from the hand of a tyrant’), vocalizing מִשּׁוֹעַ (‘from a noble/powerful one’). Circumstantial וְאֵין־עֹזֵר לוֹ (‘with no helper for him,’ H5826) intensifies total vulnerability."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-72-P3",
+      "is_poetry": true,
+      "analytical": "He will have-pity upon [the] weak and needy,\nand [the] lives [souls] of [the] needy he will save.",
+      "literary": "He spares the frail and the needy,\nand saves the lives of the needy.",
+      "dynamic": "He takes pity on the weak and the poor,\nand he saves the lives of those in need.",
+      "exegetical_note": "MT 72:13 = EV 72:13; Swete 71:13 (φείσεται πτωχοῦ καὶ πένητος, καὶ ψυχὰς πενήτων σώσει·). Qal יָחֹס (חוּס, ‘look upon with compassion, spare, pity,’ H2347) pairs דַּל (‘weak, low, poor,’ H1800) with repeated Leitwort אֶבְיוֹן (‘needy,’ H34—appearing 4× in vv. 4, 12, 13 [2×]!), underscoring the king’s protective advocacy for נַפְשׁוֹת אֶבְיוֹנִים (‘the lives/souls of the needy’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-72-P3",
+      "is_poetry": true,
+      "analytical": "From oppression and from violence he will redeem their life,\nand precious will be their blood in his eyes.",
+      "literary": "Out of extortion and violence he redeems their souls;\ntheir lifeblood is held precious in his eyes.",
+      "dynamic": "He redeems their lives from oppression and violence,\nfor their blood is deeply precious in his sight.",
+      "exegetical_note": "MT 72:14 = EV 72:14; Swete 71:14 (ἐκ τόκου καὶ ἐξ ἀδικίας λυτρώσεται τὰς ψυχὰς αὐτῶν, καὶ ἔντιμον τὸ ὄνομα αὐτῶν ἐνώπιον αὐτοῦ.). Pairs rare noun תֹּךְ (‘oppression, extortion,’ H8496, cf. Ps 10:7; 55:12; Swete ἐκ τόκου ‘from usury’) with חָמָס (‘violence,’ H2555) under kinsman-redeemer verb יִגְאַל (גָּאַל H1350). Colon 2’s וְיֵיקַר דָּמָם בְּעֵינָיו (יָקַר ‘be precious, prized,’ H3365 + דָּם ‘blood,’ H1818; cf. 1 Sam 26:21; Ps 116:15) highlights the sanctity of every poor citizen’s life (notice Swete renders τὸ ὄνομα αὐτῶν ‘their name’ instead of MT ‘their blood’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-72-P3",
+      "is_poetry": true,
+      "analytical": "And may he live, and may [one] give to him from [the] gold of Sheba,\nand may [one] pray on-his-behalf continually;\nall the day may [one] bless him!",
+      "literary": "May he live long, and receive of Sheba’s gold!\nMay prayers rise up for him unceasingly,\nand blessings greet him the whole day through!",
+      "dynamic": "Long live the king! May the finest gold of Sheba be given to him!\nMay people pray for him continually\nand invoke blessings upon him all day long!",
+      "exegetical_note": "MT 72:15 = EV 72:15; Swete 71:15 (καὶ ζήσεται καὶ δοθήσεται αὐτῷ ἐκ τοῦ χρυσίου τῆς Ἀραβίας, καὶ προσεύξονται περὶ αὐτοῦ διὰ παντός, ὅλην τὴν ἡμέραν εὐλογήσουσιν αὐτόν.). Opens with the classic royal acclamation וִיחִי (‘May he live / Long live the king!’ חָיָה H2421, cf. 1 Sam 10:24; 1 Kgs 1:31). The three subsequent 3ms jussives—וְיִתֶּן־לוֹ (‘may [one] give to him’), וְיִתְפַּלֵּל בַּעֲדוֹ (‘may [one] pray on his behalf,’ Hithpael פָּלַל H6419), and יְבָרֲכֶנְהוּ (‘may [one] bless him,’ Piel בָּרַךְ H1288 with archaic energic suffix)—function idiomatically with an indefinite subject (matched by passive/plural verbs in Swete 71:15), or with the rescued poor person of vv. 12–14 praying gratefully for the king."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-72-P3",
+      "is_poetry": true,
+      "analytical": "May there be an abundance of grain in the land on [the] top of [the] mountains;\nmay its fruit rustle like Lebanon,\nand may [they] blossom from [the] city like [the] grass of the earth!",
+      "literary": "May rich grain blanket the land to the crests of the mountains;\nmay its crop sway like Lebanon,\nand may the city’s people spring up like grass of the earth!",
+      "dynamic": "May grain grow abundantly across the land, waving even on the mountaintops;\nmay its rich crops sway like the cedars of Lebanon,\nand may the people in the cities thrive like lush grass across the earth!",
+      "exegetical_note": "MT 72:16 = EV 72:16; Swete 71:16 (ἔσται στήριγμα ἐν τῇ γῇ ἐπ᾽ ἄκρων τῶν ὀρέων· ὑπεραρθήσεται ὑπὲρ τὸν Λίβανον ὁ καρπὸς αὐτοῦ, καὶ ἐξανθήσουσιν ἐκ πόλεως ὡσεὶ χόρτος τῆς γῆς.). Hyperbolic covenant fertility vision (with Masoretic paseq in WLC): construct פִּסַּת־בַּר pairs biblical hapax legomenon פִּסָּה (‘abundance, spread-out expanse,’ H6451; Swete στήριγμα ‘firm support’) with בָּר (‘grain,’ H1250)—grain growing lushly even בְּרֹאשׁ הָרִים (‘on the top of mountains’). Verb יִרְעַשׁ (‘shake, rustle, wave,’ H7493) likens swaying wheat-heads (פִּרְיוֹ ‘its fruit/crop’) to the towering cedar forests of Lebanon (כַּלְּבָנוֹן H3844), while Hiphil וְיָצִיצוּ (צוּץ, ‘blossom, flourish,’ H6692) portrays urban vitality (מֵעִיר ‘from the city’) multiplying like עֵשֶׂב הָאָרֶץ (‘grass/herbage of the earth,’ H6212)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-72-P3",
+      "is_poetry": true,
+      "analytical": "May his name be forever;\nbefore [the] sun may his name be-propagated [continue];\nand may [they] bless-themselves in him;\nmay all nations call-him-blessed!",
+      "literary": "May his name stand fast forever;\nwhile the sun shines on, may his renown flourish!\nMay the peoples find blessing through him,\nand may every nation acclaim him blessed!",
+      "dynamic": "May his name last forever,\nand may his fame remain as long as the sun still shines!\nMay all peoples be blessed through him,\nand may every nation on earth honor him as blessed!",
+      "exegetical_note": "MT 72:17 = EV 72:17; Swete 71:17 (ἔστω τὸ ὄνομα αὐτοῦ εὐλογημένον εἰς τοὺς αἰῶνας, πρὸ τοῦ ἡλίου διαμενεῖ τὸ ὄνομα αὐτοῦ· καὶ εὐλογηθήσονται ἐν αὐτῷ πᾶσαι αἱ φυλαὶ τῆς γῆς, πάντα τὰ ἔθνη μακαριοῦσιν αὐτόν.). Climactic royal and messianic finale of the psalm itself, containing the 4th and final Masoretic Ketiv/Qere pair of Batch B12: Ketiv ינין (Hiphil jussive in OSHB) vs Qere יִנּוֹן (Niphal jussive of biblical hapax legomenon נוּן, ‘be propagated, increase, continue,’ H5125, cognate with נִין ‘offspring’; Swete renders διαμενεῖ ‘abide’; later rabbinic tradition even took Yinnon as a messianic title in b. Sanh. 98b). Primary tiers follow Qere. Colon 3’s Hithpael וְיִתְבָּרְכוּ בוֹ (‘may they bless themselves / be blessed in him,’ בָּרַךְ H1288) directly fulfills the Abrahamic promise of Gen 22:18; 26:4 (Swete 71:17 explicitly supplies πᾶσαι αἱ φυλαὶ τῆς γῆς ‘all the tribes of the earth’ from Gen 12:3; 28:14), answered by Piel יְאַשְּׁרוּהוּ (אָשַׁר, ‘call him blessed/happy,’ H833)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-72-P4",
+      "is_poetry": true,
+      "analytical": "Blessed [be] YHWH God, [the] God of Israel,\ndoing wondrous-deeds alone!",
+      "literary": "Blessed be Yahweh God, the God of Israel,\nwho alone works wondrous deeds!",
+      "dynamic": "Praise be to Yahweh God, the God of Israel,\nthe only one who performs marvelous wonders!",
+      "exegetical_note": "MT 72:18 = EV 72:18; Swete 71:18 (εὐλογητὸς Κύριος ὁ θεὸς Ἰσραήλ, ὁ ποιῶν θαυμάσια μόνος,). Sole occurrence of H3068 יְהוָה in Psalm 72 (with Masoretic paseq in WLC). Together with v. 19, forms the formal Book II Closing Doxology concluding Psalms 42–72 (the second of the Psalter’s five book-ending doxologies mirroring the five books of the Torah: cf. Book I at Ps 41:14; Book III at Ps 89:53; Book IV at Ps 106:48; Book V at Ps 150:1–6). Notice MT’s extraordinary double divine title יְהוָה אֱלֹהִים אֱלֹהֵי יִשְׂרָאֵל (‘Yahweh God, the God of Israel’—uniting the Yahwistic covenant name with the Elohistic Psalter’s signature title; Swete collapses the double אֱלֹהִים into Κύριος ὁ θεὸς Ἰσραήλ), praising him as עֹשֵׂה נִפְלָאוֹת לְבַדּוֹ (‘the one doing wondrous deeds alone,’ פָּלָא H6381 + לְבַדּוֹ H905, cf. Ps 86:10; 136:4)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PSA-72-P4",
+      "is_poetry": true,
+      "analytical": "And blessed [be the] name of his glory forever,\nand may his glory fill [acc.] all the earth!\nAmen and Amen!",
+      "literary": "And blessed be his glorious name to all eternity;\nmay his glory fill the compass of the earth!\nAmen and Amen!",
+      "dynamic": "Praise his glorious name forever!\nMay his glory fill the entire earth!\nAmen and Amen!",
+      "exegetical_note": "MT 72:19 = EV 72:19; Swete 71:19 (καὶ εὐλογητὸν τὸ ὄνομα τῆς δόξης αὐτοῦ εἰς τὸν αἰῶνα καὶ εἰς τὸν αἰῶνα τοῦ αἰῶνος· καὶ πληρωθήσεται τῆς δόξης αὐτοῦ πᾶσα ἡ γῆ. γένοιτο, γένοιτο.). Second and final verse of the Book II Closing Doxology (with 2 Masoretic paseqs in WLC). Echoes Num 14:21 and Isa 6:3 in its rare Hebrew syntax where Niphal וְיִמָּלֵא (‘may it be filled,’ מָלֵא H4390) takes subject כְבוֹדוֹ (‘his glory,’ H3519) alongside accusative marker אֶת־כֹּל הָאָרֶץ (‘all the earth,’ a classic passive-with-accusative idiom; cf. Num 14:21). Sealed with the doubled liturgical affirmation אָמֵן וְאָמֵן (‘Amen and Amen!’ H543; Swete γένοιτο, γένοιτο), matching Book I’s closing seal in Ps 41:14 (and Book III in Ps 89:53)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PSA-72-P4",
+      "is_poetry": false,
+      "analytical": "[The] prayers of David, son of Jesse, are ended [completed].",
+      "literary": "Here close the prayers of David, son of Jesse.",
+      "dynamic": "This concludes the prayers of David, son of Jesse.",
+      "exegetical_note": "MT 72:20 = EV 72:20; Swete 71:20 (Ἐξέλιπον οἱ ὕμνοι Δαυεὶδ τοῦ υἱοῦ Ἰεσσαί.). Editorial prose colophon (the sole non-superscription prose verse in the entire Book of Psalms), marking the close of the Books I–II Davidic prayer collection (Psalms 1–72; Davidic psalms appear again later in Books III–V at Ps 86; 101; 103; 108–110; 122; 124; 131; 133; 138–145, showing how smaller earlier collections were gathered into the five-book Psalter). Pual qatal כָּלּוּ (כָּלָה, ‘are finished, completed, ended,’ H3615) summarizes the entire corpus as תְפִלּוֹת (‘prayers,’ H8605; Swete renders οἱ ὕμνοι ‘the hymns’) of דָּוִד בֶּן־יִשָׁי (‘David, son of Jesse,’ recalling 2 Sam 23:1)."
+    }
+  ]
+}

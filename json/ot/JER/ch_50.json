@@ -1,0 +1,449 @@
+{
+  "book_code": "JER",
+  "book_name": "Jeremiah",
+  "chapter": 50,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JER-50-P1",
+      "title": "Babylon Captured, Bel Shamed, and Israel’s Repentant Return",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "JER-50-P2",
+      "title": "The Plunderers Plundered and Israel’s Sins Forgiven",
+      "start_verse": 11,
+      "end_verse": 20
+    },
+    {
+      "id": "JER-50-P3",
+      "title": "The Hammer of the Earth Shattered and the Reckoning of Pride",
+      "start_verse": 21,
+      "end_verse": 32
+    },
+    {
+      "id": "JER-50-P4",
+      "title": "Israel’s Mighty Redeemer, the Sword Against Chaldea, and the Northern Foe",
+      "start_verse": 33,
+      "end_verse": 46
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JER-50-P1",
+      "is_poetry": false,
+      "analytical": "The word which YHWH spoke concerning Babylon, concerning [the] land of [the] Chaldeans, by [the] hand of Jeremiah the prophet:",
+      "literary": "The word that Yahweh spoke concerning Babylon, concerning the land of the Chaldeans, through Jeremiah the prophet:",
+      "dynamic": "This is the message that Yahweh spoke concerning Babylon and the land of the Chaldeans through Jeremiah the prophet:",
+      "exegetical_note": "Preceded by a Masoretic setumah closing ch. 49, opens Jeremiah’s monumental two-chapter oracle against Babylon (50:1–51:58 = 104 poetic verses, climax of the entire OAN collection in MT!). CRITICAL SWETE LXX ALIGNMENT: MT 50:1–46 maps 1-to-1 to Swete LXX Jer.27:1–46 (placed immediately after Egypt and before Philistines in Swete LXX!). Swete LXX Jer.27:1 condenses the superscription to Λόγος Κυρίου ὃν ἐλάλησεν ἐπὶ Βαβυλῶνα, omitting אֶל־אֶרֶץ כַּשְׂדִּים and בְּיַד יִרְמְיָהוּ הַנָּבִיא."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JER-50-P1",
+      "is_poetry": true,
+      "analytical": "Declare among the nations and cause-to-be-heard,\nand lift-up a signal-banner! Cause-to-be-heard, do not conceal!\nSay, “Captured [is] Babylon!\nPut-to-shame [is] Bel, shattered [is] Merodach!\nPut-to-shame [are] her images, shattered [are] her detestable-idols [dung-idols]!”",
+      "literary": "Announce it among the nations; spread the word!\nLift a signal banner! Make it heard; keep nothing hidden!\nCry out, “Babylon has fallen captive!\nBel stands disgraced, Merodach is broken to pieces!\nHer statues stand disgraced, her loathsome idols are broken to pieces!”",
+      "dynamic": "Announce it among the nations and shout it aloud!\nRaise a signal banner! Proclaim the news and hold nothing back!\nSay, “Babylon has been captured!\nBel is disgraced, and Marduk is shattered!\nHer carved images are put to shame, and her detestable idols are smashed to pieces!”",
+      "exegetical_note": "Opens with a fivefold heraldic call announcing Babylon’s fall (compare Isa 21:9 and Rev 18:2!) and mocking her supreme patron god under both his title בֵּל (‘Bel’, H1078, Akkadian Bēlu ‘Lord’, ONLY 3× OT: Isa 46:1; here; 51:44!) and personal name מְרֹדָךְ (‘Merodach/Marduk’, H4781, hapax legomenon, 1× OT!; OAV/OLV retain Hebrew Merodach while ODV uses familiar Marduk). Twice uses הֹבִישׁ/הֹבִישׁוּ (Hiphil of בּוּשׁ ‘put to shame’, tagged H3001 יָבֵשׁ I in WLC/OSHB as in 48:1) alongside Ezekiel/Jeremiah’s polemical term גִּלּוּלֶיהָ (‘detestable idols / dung-idols’, H1544). Swete LXX Jer.27:2 omits the banner clause and final doublet, rendering κατῃσχύνθη Βῆλος ἡ ἀπτόητος, ἡ τρυφερὰ παρεδόθη Μαιωδάκ."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JER-50-P1",
+      "is_poetry": true,
+      "analytical": "For a nation has come-up against her from [the] north;\nit will make her land a horror,\nand there will not be an inhabitant in her—\nfrom human even to beast, they have fled, they have gone!",
+      "literary": "For a nation has marched against her out of the north;\nit will turn her land into a horror,\nso that no one will dwell in her—\nboth human and beast will flee and be gone.",
+      "dynamic": "For an invading nation is advancing against her from the north;\nit will reduce her land to a horrifying wasteland,\nleaving not a single inhabitant behind—\nboth people and animals alike will flee and disappear!",
+      "exegetical_note": "Reverses Jeremiah’s iconic ‘foe from the north’ (1:14–15; 4:6; 6:1, 22)—once Babylon invading Judah, now the Medo-Persian coalition descending from the north upon Babylon itself! Employs Jeremiah’s total-depopulation merism מֵאָדָם וְעַד־בְּהֵמָה (‘from human to beast’, cf. 7:20; 9:9; 21:6; 32:43) and asyndetic staccato pair נָדוּ הָלָכוּ (‘they have fled, they have gone’, cf. 9:9—omitted by Swete LXX Jer.27:3, which ends at ἕως κτήνους)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JER-50-P1",
+      "is_poetry": true,
+      "analytical": "In those days and in that time—declaration of YHWH—\n[the] sons of Israel will come, they and [the] sons of Judah together;\ngoing and weeping they will walk,\nand YHWH their God they will seek!",
+      "literary": "In those days, at that appointed hour—declares Yahweh—\nIsrael’s people will return side by side with Judah’s people;\nshedding tears along the road as they travel,\nthey will search for Yahweh their God.",
+      "dynamic": "In those days, at that appointed time, declares Yahweh,\nthe people of Israel and the people of Judah will return together!\nWeeping openly as they travel the road,\nthey will eagerly seek Yahweh their God.",
+      "exegetical_note": "Pairs Babylon’s downfall immediately with the reunited exodus of northern Israel and southern Judah (בְנֵי־יִשְׂרָאֵל הֵמָּה וּבְנֵי־יְהוּדָה יַחְדָּו, echoing 3:18; 31:9; Hos 2:2 [EV 1:11])! Uses paired infinitives absolute הָלוֹךְ וּבָכוֹ יֵלֵכוּ (‘going and weeping they will walk’, cf. 31:9; Ps 126:6) for sustained, penitent pilgrimage. Swete LXX Jer.27:4 omits נְאֻם־יְהוָה and renders the participial march vividly as βαδίζοντες καὶ κλαίοντες πορεύσονται."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JER-50-P1",
+      "is_poetry": true,
+      "analytical": "Zion they will ask-for, [the] way—hither [are] their faces:\n“Come, and let us join-ourselves to YHWH\n[in] an everlasting covenant [that] will not be-forgotten!”",
+      "literary": "They will inquire after the road to Zion, setting their faces toward it:\n“Come, let us bind ourselves to Yahweh\nin a perpetual covenant that will never pass from memory!”",
+      "dynamic": "They will ask directions on the road to Zion, facing squarely toward home:\n“Come, let us unite ourselves with Yahweh\nin a permanent covenant that will never fade from memory!”",
+      "exegetical_note": "Closed by a Masoretic setumah, fuses the pilgrim resolve of returned exiles (דֶּרֶךְ הֵנָּה פְנֵיהֶם ‘hitherward their faces’—spoken from the prophet’s vantage in Jerusalem!) with Jeremiah’s New Covenant climax בְּרִית עוֹלָם לֹא תִשָּׁכֵחַ (‘an everlasting covenant that will not be forgotten’, cf. 31:31–34; 32:40!). Note וְנִלְווּ is Niphal of BDB לָוָה I (H3867a ‘join/attach oneself’, cf. Isa 56:3, 6; Zech 2:15; NOT automated OSHB’s לָוָה II ‘borrow’); pointing allows 3cp weqatal ‘they will come and join themselves’ (Swete LXX Jer.27:5 καὶ ἥξουσιν καὶ καταφεύξονται) or cohortative/imperative invitation following בֹּאוּ (‘Come, let us join ourselves!’, reflected in primary tiers)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JER-50-P1",
+      "is_poetry": true,
+      "analytical": "Lost sheep have my people been;\ntheir shepherds have led-them-astray,\n[on the] mountains they have turned-them-roaming;\nfrom mountain to hill they have walked,\nthey have forgotten their resting-place!",
+      "literary": "My people have wandered like straying sheep;\ntheir own shepherds drove them off course,\nleaving them to roam across the mountains.\nOver ridge and hill they have drifted,\nforgetting the place where they rest.",
+      "dynamic": "My people have been like lost, wandering sheep!\nTheir own shepherds led them astray\nand turned them loose to roam across the mountains.\nThey wandered aimlessly from mountain to hill,\nforgetting the place where they could safely rest.",
+      "exegetical_note": "Preceded by a Masoretic setumah, contains TWO Masoretic Ketiv/Qere pairs: (1) Ketiv היה (3ms singular agreeing with collective עַמִּי) vs. Qere הָיוּ (3cp plural agreeing with צֹאן אֹבְדוֹת ‘lost sheep’); (2) Ketiv שובבים (adjective ‘wayward/backturning’) vs. Qere שׁוֹבְבוּם (Polel of שׁוּב + 3mp suffix ‘turned them astray/roaming [on the mountains]’, confirmed by Swete LXX Jer.27:6 ἐπὶ τὰ ὄρη ἀπεπλάνησαν αὐτούς); all primary tiers follow Qere on both. Indicts Israel’s corrupt leaders (רֹעֵיהֶם, cf. 23:1–2; Ezek 34) and uses rare רִבְצָם (רֵבֶץ H7258 ‘resting/lying-down place of a flock’, ONLY 4× OT: Isa 35:7; 65:10; Prov 24:15; here!)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JER-50-P1",
+      "is_poetry": true,
+      "analytical": "All those-finding them devoured them,\nand their adversaries said, “We are not guilty,\nbecause they have sinned against YHWH, [the] pasture [habitation] of righteousness,\neven [the] hope of their fathers—YHWH!”",
+      "literary": "Everyone who came upon them devoured them,\nand their foes said, “We bear no guilt,\nbecause they sinned against Yahweh, the true pasture of righteousness,\nYahweh, the hope of their ancestors.”",
+      "dynamic": "Everyone who came across them devoured them,\nand their enemies boasted, “We are not to blame,\nfor they sinned against Yahweh—the true pasture of righteousness,\nYahweh, the very hope of their ancestors!”",
+      "exegetical_note": "Closed by a Masoretic setumah, exposes the cynical self-exoneration of Babylon’s conquerors (לֹא נֶאְשָׁם ‘we incur no guilt’, H816 אָשַׁם—Swete LXX Jer.27:7 reads Μὴ ἀνῶμεν αὐτούς ‘let us not spare them’!) while honoring Yahweh with two exquisite covenant titles: נְוֵה־צֶדֶק (‘pasture/habitation of righteousness’, BDB נָוֶה I H5116 + צֶדֶק H6664, cf. 31:23) and מִקְוֵה אֲבוֹתֵיהֶם (‘hope of their fathers’, BDB מִקְוֶה I H4723, 12× OT, 3× in Jeremiah [14:8; 17:13; here!]; Swete LXX misreads מִקְוֶה II ‘gathering’, rendering τῷ συναγαγόντι τοὺς πατέρας αὐτῶν ‘who gathered their fathers’). Note וְצָרֵיהֶם is BDB צַר III (H6862c ‘adversaries/foes’, NOT OSHB’s צַר IV ‘flint’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JER-50-P1",
+      "is_poetry": true,
+      "analytical": "Flee from [the] midst of Babylon,\nand from [the] land of [the] Chaldeans go-forth!\nAnd be like male-goats before [a] flock!",
+      "literary": "Escape from the heart of Babylon,\ndepart from the land of the Chaldeans!\nStep out like lead goats ahead of the flock!",
+      "dynamic": "Flee out of the heart of Babylon,\nand leave the land of the Chaldeans behind!\nLead the way like bold male goats at the front of the flock!",
+      "exegetical_note": "Preceded by a Masoretic setumah, contains a Masoretic Ketiv/Qere: Ketiv יצאו (3cp ‘they will go out’) vs. Qere צֵאוּ (2mp imperative ‘go out!’, matching parallel imperatives נֻדוּ and וִהְיוּ and Swete LXX Jer.27:8 ἐξέλθατε; all primary tiers follow Qere). Alongside 51:6 and 51:45, directly inspires the heavenly summons of Rev 18:4 (SR-GNT: Ἐξέλθατε ὁ λαός μου ἐξ αὐτῆς ‘Come out of her, my people!’). Picturing courageous leadership out of exile, compares returning Judeans to כְּעַתּוּדִים (‘male goats [leading the flock]’, H6260; Swete LXX Jer.27:8 startlingly renders ὥσπερ δράκοντες ‘like dragons/serpents’!)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JER-50-P1",
+      "is_poetry": true,
+      "analytical": "For behold, I [am] rousing and bringing-up against Babylon\nan assembly of great nations from [the] land of [the] north;\nand they will array-themselves against her—from there she will be-captured!\nHis arrows [are] like a skilled warrior;\nhe will not return empty-handed!",
+      "literary": "Look, I am rousing and marching against Babylon\nan assembly of mighty nations from the land of the north.\nThey will form ranks against her; from that quarter she will be taken.\nTheir arrows strike like a seasoned warrior\nwho never comes back empty-handed.",
+      "dynamic": "For watch! I am stirring up and mobilizing against Babylon\na coalition of mighty nations from the land of the north.\nThey will form battle lines against her, and from the north she will be captured!\nTheir arrows fly like the shafts of an expert warrior\nwho never comes back empty-handed.",
+      "exegetical_note": "Introduces the northern coalition (קְהַל־גּוֹיִם גְּדֹלִים, Swete LXX Jer.27:9 συναγωγὰς ἐθνῶν) mobilized by Yahweh himself (אָנֹכִי מֵעִיר וּמַעֲלֶה, cf. Isa 13:17; 41:25 of Cyrus and the Medes). Note the interpretive crux on מַשְׁכִּיל: WLC points שׂכִיל (BDB שָׂכַל I H7919a ‘skilled/expert/successful’, confirmed by Swete LXX μαχητοῦ συνετοῦ ‘of a prudent warrior’, echoing 2 Sam 1:22’s ‘bow of Jonathan never turned back empty’), though some Hebrew manuscripts read מַשְׁכִּיל from שָׁכַל (‘bereaving/childless-making’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JER-50-P1",
+      "is_poetry": true,
+      "analytical": "And Chaldea will become plunder;\nall her plunderers will be-sated—declaration of YHWH!",
+      "literary": "Chaldea will be stripped as spoil;\neveryone who loots her will leave satisfied—declares Yahweh.",
+      "dynamic": "Chaldea will be stripped as plunder,\nand everyone who loots her will take their fill, declares Yahweh!",
+      "exegetical_note": "Treats כַשְׂדִּים (‘Chaldea’, H3778) as feminine singular (וְהָיְתָה … שֹׁלְלֶיהָ, denoting the land/nation) with crisp root play לְשָׁלָל כָּל־שֹׁלְלֶיהָ (BDB שָׁלָל H7998 ‘plunder’ + שָׁלַל I H7997 ‘plunder’, NOT OSHB’s שָׁלַל II ‘draw out’). Swete LXX Jer.27:10 matches MT closely while omitting נְאֻם־יְהוָה."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JER-50-P2",
+      "is_poetry": true,
+      "analytical": "Though you rejoice, though you exult,\nO plunderers of my inheritance,\nthough you frisk like a threshing heifer [or: heifer in grass]\nand neigh like stallions,",
+      "literary": "Though you rejoice and exult,\nyou plunderers of my heritage,\nthough you gambol like a heifer threshing grain\nand neigh like stallions,",
+      "dynamic": "Even though you celebrate and gloat,\nyou looters of my cherished heritage,\neven though you frisk like a well-fed heifer on the threshing floor\nand neigh proudly like stallions,",
+      "exegetical_note": "Contains FOUR consecutive Masoretic Ketiv/Qere pairs (accompanied by a WLC n=1 note affirming BHS fidelity to Codex Leningradensis!): Ketiv 2fs verbs תשמחי / תעלזי / תפושי / ותצהלי (addressing feminine Babylon) vs. Qere 2mp verbs תִשְׂמְחוּ / תַעֲלְזוּ / תָפוּשׁוּ / וְתִצְהֲלוּ (harmonizing with plural שֹׁסֵי נַחֲלָתִי ‘plunderers of my heritage’, H8154 שָׁסָה, 11× OT, sole occurrence in Jeremiah, and Swete LXX Jer.27:11 2mp verbs; all primary tiers follow Qere on all four!). Pairs two vivid farmyard verbs—תָפוּשׁוּ (BDB פּוּשׁ I H6335 ‘frisk/spring about’, 4× OT: Hab 1:8; Mal 3:20; here; plus Nah 3:18 פּוּשׁ II) and וְתִצְהֲלוּ (BDB צָהַל I H6670a ‘neigh’, 9× OT, 3× in Jeremiah, NOT OSHB’s צָהַל II ‘make shining’; Swete LXX reads ἐκερατίζετε ὡς ταῦροι ‘butted like bulls’)—with the crux כְּעֶגְלָה דָשָׁה: pointed as Qal fs participle of דּוּשׁ (‘a threshing heifer’, unmuzzled per Deut 25:4), yet tagged H1877 דֶּשֶׁא (‘tender grass’) in OSHB, matching Swete LXX ὡς βοίδια ἐν βοτάνῃ (‘like calves in grass’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JER-50-P2",
+      "is_poetry": true,
+      "analytical": "your mother will be-put-to-shame exceedingly,\nshe-who-bore you will be-disgraced!\nBehold, [the] hindmost of nations—\na wilderness, a dry-land, and a desert-plain!",
+      "literary": "your mother will be utterly shamed,\nand she who bore you will be disgraced.\nLook, she will be the very least of the nations—\na wilderness, a parched land, and a desert plain.",
+      "dynamic": "your motherland will be utterly humiliated,\nand the nation that gave you birth will be put to shame!\nLook, she will sink to the very bottom of the nations—\na barren wilderness, a parched land, a desolate desert!",
+      "exegetical_note": "Reverses Babylon’s proud status as queen of empires into אַחֲרִית גּוֹיִם (‘the hindmost/least of the nations’, H319; Swete LXX Jer.27:12 ἐσχάτη ἐθνῶν, while misreading חָפְרָה יוֹלַדְתְּכֶם as μήτηρ ἐπ᾽ ἀγαθά and shortening the desert triad to ἔρημος). Note חָפְרָה is BDB חָפֵר II (H2659 ‘be abashed/disgraced’) and מִדְבָּר is BDB מִדְבָּר I (H4057a ‘wilderness’, NOT OSHB’s מִדְבָּר II ‘mouth/speech’), stacked in a scorching triad with צִיָּה (‘dry land’) and עֲרָבָה I (‘steppe/desert plain’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JER-50-P2",
+      "is_poetry": true,
+      "analytical": "Because-of [the] wrath of YHWH she will not be-inhabited,\nand she will become a desolation—all of her!\nEveryone passing by Babylon will be-appalled\nand will hiss over all her wounds [blows]!",
+      "literary": "Because of Yahweh’s wrath she will not be inhabited,\nbut will become wholly desolate;\nevery traveler passing by Babylon will shudder in dismay\nand whistle sharply over all her wounds.",
+      "dynamic": "Because of Yahweh’s fierce anger, she will never be inhabited again,\nbut will become a total wasteland;\neveryone who passes by Babylon will gasp in shock\nand whistle in horror at all the blows she has suffered!",
+      "exegetical_note": "Applies the exact covenant-desolation refrain used for Judah (19:8) and Edom (49:17) directly to Babylon (cf. BDB קֶצֶף I H7110a ‘wrath’; וְיִשְׁרֹק H8319 ‘hiss/whistle’, 12× OT, 3× in Jeremiah [19:8; 49:17; here!]). Swete LXX Jer.27:13 matches MT closely (rendering יִשֹּׁם as σκυθρωπάσει ‘will look grim/gloom-faced’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JER-50-P2",
+      "is_poetry": true,
+      "analytical": "Array-yourselves against Babylon all-around,\nall you-who-bend [tread] [the] bow!\nShoot at her, do not spare an arrow,\nfor against YHWH she has sinned!",
+      "literary": "Form your battle ring around Babylon,\nall you archers who draw the bow!\nLoose your volleys; hold back no arrow,\nfor she has sinned against Yahweh!",
+      "dynamic": "Draw up your battle lines all around Babylon,\nall you archers who bend the bow!\nLoose your volleys at her and hold back not a single arrow,\nfor she has sinned against Yahweh!",
+      "exegetical_note": "Marked by an internal WLC paseq, uses the technical archery idiom דֹּרְכֵי קֶשֶׁת (‘treaders/benders of the bow’, H1869 + H7198, referring to bracing a heavy composite bow with the foot to string it) and the rare Qal imperative יְדוּ (יָדָה H3034 ‘shoot/cast’, cf. Lam 3:53; Zech 2:4). Crucially, Swete LXX Jer.27:14 omits MT’s theological climax כִּי לַיהוָה חָטָאָה (‘for against Yahweh she has sinned’)!"
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JER-50-P2",
+      "is_poetry": true,
+      "analytical": "Raise-a-war-shout against her all-around!\nShe has given her hand [surrendered]!\nHer buttresses have fallen, her walls are torn-down!\nFor [the] vengeance of YHWH it [is]—take-vengeance on her!\nJust-as she has done, do to her!",
+      "literary": "Sound the war cry against her from every side!\nShe has thrown up her hands in surrender!\nHer bastions have toppled; her walls lie demolished!\nFor this is Yahweh’s reckoning—exact vengeance upon her;\ntreat her just as she treated others!",
+      "dynamic": "Raise a thunderous war cry around her from every side!\nShe has thrown up her hands in surrender!\nHer mighty bastions have collapsed, and her walls are demolished!\nFor this is Yahweh’s vengeance—exact vengeance upon her!\nPay her back just as she has done to others!",
+      "exegetical_note": "Contains a Masoretic Ketiv/Qere on an OT hapax legomenon: Ketiv אשויתיה vs. Qere אָשְׁיוֹתֶיהָ (אָשְׁיָה H803, 1× OT! ‘her buttresses/bastions/foundations’, Aramaic/Akkadian loanword; Swete LXX Jer.27:15 αἱ ἐπάλξεις αὐτῆς ‘her battlements’; all primary tiers follow Qere). Employs the vivid surrender idiom נָתְנָה יָדָהּ (‘she has given her hand’, cf. 2 Chr 30:8; Lam 5:6; Ezek 17:18; Swete LXX reads παρελύθησαν αἱ χεῖρες αὐτῆς ‘her hands grew limp’). Crucially, the lex talionis decree כַּאֲשֶׁר עָשְׂתָה עֲשׂוּ־לָהּ (‘as she has done, do to her!’) echoes directly into Rev 18:6 (SR-GNT: Ἀπόδοτε αὐτῇ ὡς καὶ αὐτὴ ἀπέδωκεν… κατὰ τὰ ἔργα αὐτῆς)!"
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JER-50-P2",
+      "is_poetry": true,
+      "analytical": "Cut-off [the] sower from Babylon,\nand [the] one-wielding [a] sickle in [the] time of harvest!\nFrom before [the] sword of the oppressor,\neach-man to his people they will turn,\nand each-man to his land they will flee!",
+      "literary": "Sweep away the sower from Babylon,\nand the reaper grasping the sickle in harvest season!\nBefore the blade of the oppressor,\nevery stranger will turn back to his people,\nand every one will run home to his own land.",
+      "dynamic": "Wipe out the farmer who sows seed in Babylon,\nand the reaper who swings the sickle at harvest time!\nFleeing before the ruthless sword,\nevery foreigner will turn back to his own people,\nand every one will run home to his own land!",
+      "exegetical_note": "Closed by a Masoretic setumah, disrupts Babylon’s legendary Euphrates breadbasket by striking sower and reaper (מַגָּל H4038 ‘sickle’, ONLY 2× OT: Joel 4:13 [EV 3:13]; here!). Sends Babylon’s cosmopolitan expatriates and mercenaries fleeing home (echoing Isa 13:14 verbatim!) מִפְּנֵי חֶרֶב הַיּוֹנָה (‘from before the oppressing sword’, Qal fs participle of יָנָה H3238, matching 25:38; 46:16). Famously, Swete LXX Jer.27:16 vocalized הַיּוֹנָה as ‘Greek’ (יָוָן), translating ἀπὸ προσώπου μαχαίρας Ἑλληνικῆς (‘from the face of the Greek sword’)—a vivid witness to Hellenistic-era translation!"
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JER-50-P2",
+      "is_poetry": true,
+      "analytical": "A scattered sheep [is] Israel;\nlions have driven-[him]-away!\nThe first devoured him—[the] king of Assyria;\nand this [is] the last—he has crunched his bones,\nNebuchadrezzar king of Babylon!",
+      "literary": "Israel is a hunted, scattered sheep,\ndriven off by lions.\nFirst the king of Assyria devoured him,\nand now at last Nebuchadnezzar king of Babylon\nhas crunched his bones.",
+      "dynamic": "Israel is like a lone sheep scattered from the flock,\nhunted down and chased away by lions!\nFirst the king of Assyria tore into him and devoured him,\nand then last of all, King Nebuchadnezzar of Babylon\ncrunched his very bones!",
+      "exegetical_note": "Bounded on both sides by Masoretic setumot, summarizes two centuries of imperial catastrophe (722 BCE Assyria + 586 BCE Babylon) in a stark pastoral vignette: שֶׂה פְזוּרָה (‘a scattered sheep’, H6340 פָּזַר, 10× OT, 2× in Jeremiah [3:13; here]). Crucially, Piel עִצְּמוֹ is denominative from עֶצֶם (‘crunched/gnawed his bones’, H6105/H6106, confirmed by Swete LXX Jer.27:17 τὰ ὀστᾶ αὐτοῦ—NOT automated OSHB’s mis-gloss עָצַם II ‘shut the eyes’!)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JER-50-P2",
+      "is_poetry": true,
+      "analytical": "Therefore, thus says YHWH of hosts, God of Israel:\n“Behold, I [am] visiting [punishing] [the] king of Babylon and his land,\njust-as I visited [punished] [the] king of Assyria!",
+      "literary": "Therefore, thus says Yahweh of hosts, the God of Israel:\n“Look, I am bringing punishment upon the king of Babylon and his land,\njust as I punished the king of Assyria.",
+      "dynamic": "Therefore, this is what Yahweh of armies, the God of Israel, says:\n“Watch! I am going to punish the king of Babylon and his land,\njust as I punished the king of Assyria!",
+      "exegetical_note": "Preceded by a Masoretic setumah, invokes the historical precedent of Nineveh’s fall in 612 BCE (כַּאֲשֶׁר פָּקַדְתִּי אֶל־מֶלֶךְ אַשּׁוּר, H6485 פָּקַד ‘visit in judgment’) as the ironclad guarantee of Babylon’s coming downfall. Swete LXX Jer.27:18 condenses the divine title to τάδε λέγει Κύριος (omitting צְבָאוֹת אֱלֹהֵי יִשְׂרָאֵל) and drops βασιλέα before Βαβυλῶνος."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JER-50-P2",
+      "is_poetry": true,
+      "analytical": "And I will bring-back Israel to his pasture,\nand he will graze [on] Carmel and Bashan,\nand in [the] hill-country of Ephraim and Gilead\nhis soul [appetite] will be-sated!",
+      "literary": "I will bring Israel back to his own pasture,\nand he will graze on Carmel and Bashan;\non the hills of Ephraim and in Gilead\nhis appetite will be satisfied.",
+      "dynamic": "I will lead Israel safely back to his own green pastureland,\nand he will graze across fertile Carmel and Bashan;\non the hills of Ephraim and throughout Gilead,\nhis hunger will be completely satisfied!",
+      "exegetical_note": "Reverses the scattering of v. 17 with Polel וְשֹׁבַבְתִּי (‘I will bring back/restore’, H7725—countering v. 6’s Qere שׁוֹבְבוּם ‘turned them roaming’!) and maps the lush northern grazing regions on both sides of the Jordan: Mount Carmel (כַּרְמֶל II H3760), Bashan (omitted in Swete LXX Jer.27:19!), the hill country of Ephraim, and Gilead (cf. Mic 7:14)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JER-50-P2",
+      "is_poetry": true,
+      "analytical": "In those days and in that time—declaration of YHWH—\n[the] iniquity of Israel will be-sought, and it [will be] no-more,\nand [the] sins of Judah, and they will not be-found;\nfor I will forgive those-whom I leave-as-a-remnant!”",
+      "literary": "In those days, at that appointed hour—declares Yahweh—\nsearch will be made for Israel’s guilt, yet nothing will exist,\nand for Judah’s sins, yet not one will come to light;\nfor I will forgive the remnant I preserve.”",
+      "dynamic": "In those days, at that appointed time, declares Yahweh,\npeople will search for Israel’s guilt and find none,\nand hunt for Judah’s sins without finding a single trace;\nfor I will completely forgive the remnant I spare!”",
+      "exegetical_note": "Forms a luminous grace-climax alongside the New Covenant promise of 31:34 and 33:8: Pual יְבֻקַּשׁ (‘will be searched for’, taking accusative marker אֶת with passive verb) finds neither עֲוֺן יִשְׂרָאֵל (‘iniquity of Israel’, H5771) nor חַטֹּאת יְהוּדָה (‘sins of Judah’, H2403), grounded in Yahweh’s royal pardon אֶסְלַח (סָלַח H5545—used exclusively of divine forgiveness in the OT!) for the preserved remnant (לַאֲשֶׁר אַשְׁאִיר, Hiphil of שָׁאַר I; Swete LXX Jer.27:20 expands to τοῖς ὑπολελιμμένοις ἐπὶ τῆς γῆς ‘those left on the earth’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JER-50-P3",
+      "is_poetry": true,
+      "analytical": "Against the land of Merathaim [Double Rebellion]—\ngo-up against her, and against [the] inhabitants of Pekod [Punishment]!\nLay-waste and devote-to-destruction after them—declaration of YHWH—\nand do according-to all which I have commanded you!",
+      "literary": "March up against the land of Merathaim,\nand against the inhabitants of Pekod!\nSlay and utterly destroy all behind them—declares Yahweh—\nand execute every order I have given you!",
+      "dynamic": "Advance against the land of Merathaim—Double Rebellion—\nand march against the people of Pekod—Appointed Punishment!\nCut them down and wipe them out completely, declares Yahweh,\nand carry out every single order I have given you!",
+      "exegetical_note": "Closed by a Masoretic setumah, deploys a dazzling double pun on real southern Babylonian territories! (1) מְרָתַיִם (‘Merathaim’, H4850, hapax legomenon, 1× OT!) echoes Akkadian Māt Marrāti (‘Land of the Bitter Lagoons’ at the head of the Persian Gulf) while dualizing Hebrew מָרָה into ‘Double Rebellion’ (Swete LXX Jer.27:21 translates adverbially Πικρῶς ‘Bitterly!’); (2) פְּקוֹד (‘Pekod’, H6489, ONLY 2× OT: Ezek 23:23; here!) names the eastern Babylonian Puqūdu tribe while punning on Hebrew פָּקַד (‘Punishment/Visitation’, Swete LXX ἐκδίκησον ‘avenge!’). Pairs the assonant imperatives חֲרֹב וְהַחֲרֵם (‘lay waste [with the sword] and devote to total destruction [ḥērem]’, BDB חָרַב + חָרַם I H2763)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JER-50-P3",
+      "is_poetry": true,
+      "analytical": "[The] sound of war in the land,\nand great shattering!",
+      "literary": "The roar of battle echoes in the land,\nand a great crashing ruin!",
+      "dynamic": "The thunder of war roars across the land,\nwith catastrophic destruction!",
+      "exegetical_note": "Preceded by a Masoretic setumah, interrupts the imperatives with a terse five-word acoustic flash (קוֹל מִלְחָמָה בָּאָרֶץ וְשֶׁבֶר גָּדוֹל, BDB שֶׁבֶר I H7667). Swete LXX Jer.27:22 expands בָּאָרֶץ explicitly to ἐν γῇ Χαλδαίων (‘in the land of the Chaldeans’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JER-50-P3",
+      "is_poetry": true,
+      "analytical": "How hewn-down and shattered [is]\n[the] forge-hammer of all the earth!\nHow Babylon has become a horror\namong the nations!",
+      "literary": "How cut down and shattered lies\nthe forge-hammer of all the earth!\nHow Babylon has turned into a horror\namong the nations!",
+      "dynamic": "How completely broken and shattered is\nthe mighty sledgehammer of the entire earth!\nHow Babylon has become an object of horror\namong all the nations!",
+      "exegetical_note": "Opens with a double ironic dirge-cry (אֵיךְ … אֵיךְ ‘How…!’, cf. Isa 14:4, 12; Jer 48:17, 39) mocking Babylon as פַּטִּישׁ כָּל־הָאָרֶץ (‘the forge-hammer of the whole earth’, H6360 פַּטִּישׁ, ONLY 3× OT: Isa 41:7; Jer 23:29 [of Yahweh’s own word!]; here! Swete LXX Jer.27:23 ἡ σφῦρα πάσης τῆς γῆς)—the empire that battered every nation now lies snapped in two (Niphal נִגְדַּע וַיִּשָּׁבֵר)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JER-50-P3",
+      "is_poetry": true,
+      "analytical": "I set-a-snare for you, and indeed you were captured, O Babylon,\nand you—you did not know!\nYou were found and indeed seized,\nbecause against YHWH you contended-in-strife!",
+      "literary": "I laid a snare for you, and you were caught, O Babylon,\nwithout even knowing it!\nYou were found and seized,\nbecause you provoked Yahweh to conflict.",
+      "dynamic": "I set a trap for you, Babylon, and you walked right into it\nwithout even realizing it!\nYou were hunted down and captured,\nbecause you dared to pick a fight with Yahweh!",
+      "exegetical_note": "Dramatizes Babylon’s sudden, unsuspecting fall (historically fulfilled when Cyrus’s forces entered the city in October 539 BCE!) via fowler imagery יָקֹשְׁתִּי לָךְ (יָקֹשׁ H3369 ‘lay a snare’, 8× OT, sole occurrence in Jeremiah; Swete LXX Jer.27:24 shifts to third-person ἐπιβήσονταί σοι ‘they will come upon you’) and indicts her hubris with Hithpael הִתְגָּרִית (גָּרָה H1624 ‘provoke strife / challenge to war’, 14× OT, sole occurrence in Jeremiah; Swete LXX τῷ κυρίῳ ἀντέστης ‘you stood against the Lord’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JER-50-P3",
+      "is_poetry": true,
+      "analytical": "YHWH has opened his armory [treasury],\nand brought-forth [the] weapons of his indignation;\nfor a work it [is] for Lord YHWH of hosts\nin [the] land of [the] Chaldeans!",
+      "literary": "Yahweh has thrown open his armory\nand drawn forth the weapons of his indignation;\nfor the Lord Yahweh of hosts has work to execute\nin the land of the Chaldeans.",
+      "dynamic": "Yahweh has unlocked his armory\nand brought out the weapons of his fierce indignation;\nfor Sovereign Yahweh of armies has decisive work to carry out\nin the land of the Chaldeans!",
+      "exegetical_note": "Features #13 of Jeremiah’s 14 occurrences of the solemn sovereign compound אֲדֹנָי יְהוִה (H136 + H3069), here in לַאדֹנָי יְהוִה צְבָאוֹת (‘for Lord YHWH of hosts’ / ‘the Lord Yahweh of hosts’ / ‘Sovereign Yahweh of armies’; Swete LXX Jer.27:25 omits צְבָאוֹת, reading τῷ κυρίῳ θεῷ). Echoes Isa 13:5 (כְּלֵי זַעְמוֹ ‘weapons/instruments of his indignation’, H3627 + H2195) as Yahweh unlocks his cosmic אוֹצָר (‘armory/storehouse’, H214) to execute his decreed מְלָאכָה (‘work/task’, H4399, cf. 48:10)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JER-50-P3",
+      "is_poetry": true,
+      "analytical": "Come against her from [the] furthest-end!\nOpen her granaries!\nPile her up like heaps [of grain] and devote-her-to-destruction!\nLet there not be for her a remnant!",
+      "literary": "Come against her from the farthest border!\nBreak open her granaries!\nPile her up like heaps of grain and utterly destroy her;\nleave no remnant standing for her!",
+      "dynamic": "Advance against her from the farthest horizons!\nBreak open all her granaries!\nStack her ruins like heaps of threshed grain and destroy her completely;\nleave not a single survivor behind!",
+      "exegetical_note": "Showcases the sole OT hapax legomenon מַאֲבֻסֶיהָ (מַאֲבוּס H3965, 1× OT! ‘her granaries/storehouses’, Swete LXX Jer.27:26 τὰς ἀποθήκας αὐτῆς) alongside harvest-ruin imagery סָלּוּהָ כְמוֹ־עֲרֵמִים (‘pile her up like heaps [of grain/rubble]’, BDB סָלַל I H5549, 12× OT, 2× in Jeremiah + עֲרֵמָה H6194, 11× OT, sole occurrence in Jeremiah; Swete LXX paraphrases ἐραυνήσατε αὐτὴν ὡς σπήλαιον ‘search her like a cave’) and holy-war ban וְהַחֲרִימוּהָ (חָרַם I H2763). Note מִקֵּץ (‘from the utmost border / from every quarter’; Swete LXX reads temporal ὅτι ἐληλύθασιν οἱ καιροὶ αὐτῆς ‘for her appointed times have come’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JER-50-P3",
+      "is_poetry": true,
+      "analytical": "Put-to-the-sword all her young-bulls;\nlet them go-down to the slaughter!\nWoe to them, for their day has come—\n[the] time of their reckoning!",
+      "literary": "Put all her young bulls to the sword;\nlet them go down to the slaughter!\nWoe to them, for their day has come,\nthe hour of their reckoning!",
+      "dynamic": "Put all her proud young bulls—her warriors—to the sword!\nSend them down to the slaughter!\nWoe to them, for their day of doom has arrived,\nthe appointed hour of their punishment!",
+      "exegetical_note": "Closed by a Masoretic setumah, metaphorically calls Babylon’s proud princes and soldiers כָּל־פָּרֶיהָ (‘all her young bulls’, H6499, cf. 46:21; Ps 22:13; Isa 34:7) led to לַטָּבַח (BDB טֶבַח I H2874 ‘slaughter’, 12× OT, 2× in Jeremiah [here; 51:40]). Interestingly, Swete LXX Jer.27:27 misreads חִרְבוּ (‘slay with the sword’, denominative of חֶרֶב / BDB חָרַב III) as ‘dry up’ (חָרֵב I) and פָּרֶיהָ as ‘her fruits’ (פֶּרִי), rendering ἀναξηράνατε αὐτῆς πάντας τοὺς καρπούς!"
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JER-50-P3",
+      "is_poetry": true,
+      "analytical": "[The] voice of fugitives and escaped-ones from [the] land of Babylon,\nto declare in Zion [the] vengeance of YHWH our God—\n[the] vengeance of his temple!",
+      "literary": "Listen! The voice of fugitives and survivors fleeing the land of Babylon,\nto proclaim in Zion the vengeance of Yahweh our God,\nthe vengeance for his temple!",
+      "dynamic": "Listen to the voices of refugees escaping from the land of Babylon,\nrushing to proclaim in Zion the vengeance of Yahweh our God—\nvengeance for the destruction of his temple!",
+      "exegetical_note": "Preceded by a Masoretic setumah, unveils the theological heart of Babylon’s judgment: נִקְמַת יְהוָה אֱלֹהֵינוּ נִקְמַת הֵיכָלוֹ (‘the vengeance of Yahweh our God, the vengeance for his temple!’, H5360 + H1964, echoed at 51:11, answering the arson of Solomon’s temple recorded in 52:13!). Note Swete LXX Jer.27:28 omits the climactic phrase נִקְמַת הֵיכָלוֹ."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JER-50-P3",
+      "is_poetry": true,
+      "analytical": "Summon against Babylon [the] archers, all those-bending [the] bow!\nEncamp against her all-around; let there not be for her an escape!\nRepay to her according-to her deed;\naccording-to all which she has done, do to her!\nFor against YHWH she has acted-arrogantly—\nagainst [the] Holy-One of Israel!",
+      "literary": "Call out the archers against Babylon, every warrior drawing the bow!\nRing her with siege camps; let none get away!\nPay her back for what she has done;\ntreat her according to all her deeds!\nFor against Yahweh she has lifted herself in insolence—\nagainst the Holy One of Israel!",
+      "dynamic": "Call out the archers against Babylon, everyone who bends a bow!\nSurround her with siege camps on every side; let no one get away!\nPay her back for everything she has done;\ntreat her exactly as she treated others!\nFor she acted with insolent defiance against Yahweh,\nthe Holy One of Israel!",
+      "exegetical_note": "Contains #2 of Jeremiah’s 2 rare Masoretic qere wela ketiv (‘read though not written’, paired with 31:38 and accompanied by WLC note a and an internal paseq): Ketiv (absent) vs. Qere לָהּ (‘for her’ in אַל־יְהִי־לָהּ פְּלֵטָה; all primary tiers follow Qere, matching Swete LXX Jer.27:29 μὴ ἔστω αὐτῆς ἀνασωζόμενος). Features rare BDB רַב III (H7228 ‘archers’, ONLY 2× OT: Job 16:13; here! Swete LXX reads רַב I ‘many’, πολλοῖς), זָדָה (זִיד H2102 ‘act insolently’, 10× OT, sole occurrence in Jeremiah), and Isaiah’s signature divine title קְדוֹשׁ יִשְׂרָאֵל (‘Holy One of Israel’, ONLY 2× in Jeremiah: here and 51:5!). Directly echoed in Rev 18:6 (SR-GNT: Ἀπόδοτε αὐτῇ ὡς καὶ αὐτὴ ἀπέδωκεν… κατὰ τὰ ἔργα αὐτῆς)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JER-50-P3",
+      "is_poetry": true,
+      "analytical": "Therefore her young-men will fall in her plazas,\nand all [the] men of her war will be-silenced in that day—\ndeclaration of YHWH!",
+      "literary": "Therefore her young men will collapse in her plazas,\nand all her fighting men will be struck silent on that day—\ndeclares Yahweh.",
+      "dynamic": "Therefore, her young men will fall dead in her city squares,\nand all her soldiers will be silenced on that day,\ndeclares Yahweh!",
+      "exegetical_note": "Closed by a Masoretic setumah, repeats 49:26 (Damascus) almost verbatim, transferring the identical doom onto Babylon’s plazas and fighting men (Niphal יִדַּמּוּ from BDB דָּמַם I H1826a ‘be silenced/perish’, NOT OSHB’s דָּמַם II ‘wail’; Swete LXX Jer.27:30 renders ῥιφήσονται ‘will be cast down’ and omits בַּיּוֹם הַהוּא)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "JER-50-P3",
+      "is_poetry": true,
+      "analytical": "“Behold, I [am] against you, O Arrogance—\ndeclaration of Lord YHWH of hosts!\nFor your day has come—\n[the] time I reckon-with you!",
+      "literary": "“Look, I am against you, O Arrogant One—\ndeclares the Lord Yahweh of hosts!\nFor your day has come,\nthe hour when I will punish you.",
+      "dynamic": "“Watch! I am standing against you, you Embodiment of Arrogance,\ndeclares Sovereign Yahweh of armies!\nFor your day of judgment has arrived,\nthe appointed hour for me to punish you!",
+      "exegetical_note": "Preceded by a Masoretic setumah, contains #14—the FINAL occurrence in the entire book of Jeremiah!—of the solemn sovereign compound אֲדֹנָי יְהוִה (H136 + H3069), here in נְאֻם־אֲדֹנָי יְהוִה צְבָאוֹת (‘declaration of Lord YHWH of hosts’ / ‘declares the Lord Yahweh of hosts’ / ‘declares Sovereign Yahweh of armies’; Swete LXX Jer.27:31 condenses to λέγει Κύριος). Personifies Babylon directly by the abstract noun זָדוֹן (‘Arrogance/Insolence’, H2087, 11× OT, 3× in Jeremiah [49:16; here; v. 32]; Swete LXX τὴν ὑβρίστριαν ‘O insolent woman’) using Jeremiah’s duel-challenge formula הִנְנִי אֵלֶיךָ (cf. 21:13; 51:25)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "JER-50-P3",
+      "is_poetry": true,
+      "analytical": "And Arrogance will stumble and fall,\nand there will be no one raising him up;\nand I will kindle a fire in his cities,\nand it will devour all his surroundings!”",
+      "literary": "The Arrogant One will stumble and fall,\nwith no one to lift him up;\nI will ignite a blaze inside his towns,\nand it will devour everything around him.”",
+      "dynamic": "Arrogance itself will stumble and crash to the ground,\nwith no one left to help him up!\nI will set fire to his cities,\nand the flames will consume everything all around him!”",
+      "exegetical_note": "Closed by a Masoretic setumah, pairs the collapse of personified זָדוֹן (v. 31) with Jeremiah’s recurring fire-judgment clause וְהִצַּתִּי אֵשׁ בְּעָרָיו וְאָכְלָה כָּל־סְבִיבֹתָיו (cf. 21:14, where ‘forest’ appears instead of ‘cities’—remarkably, Swete LXX Jer.27:32 harmonizes back to 21:14 with ἐν τῷ δρυμῷ αὐτῆς ‘in her forest’, reading יְעָרֶיהָ for בְּעָרָיו!)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "JER-50-P4",
+      "is_poetry": true,
+      "analytical": "Thus says YHWH of hosts:\n“Oppressed [are the] sons of Israel and [the] sons of Judah together;\nand all their captors have held-fast to them—\nthey have refused to let them go!”",
+      "literary": "Thus says Yahweh of hosts:\n“The people of Israel and the people of Judah are oppressed together;\nall their captors keep a firm grip on them\nand refuse to set them free.”",
+      "dynamic": "This is what Yahweh of armies says:\n“The people of Israel and the people of Judah are oppressed together;\nall their captors keep an iron grip on them\nand refuse to set them free.”",
+      "exegetical_note": "Preceded by a Masoretic setumah, deliberately evokes the Exodus narrative (Exod 7:14; 8:2; 9:2—מֵאֲנוּ שַׁלְּחָם ‘refused to let them go’, the exact verbs of Pharaoh’s stubbornness!), casting Babylon as the new Egypt holding both Israel and Judah captive. Swete LXX Jer.27:33 omits צְבָאוֹת."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "JER-50-P4",
+      "is_poetry": true,
+      "analytical": "Their Redeemer [is] strong—YHWH of hosts [is] his name!\nPleading he will plead their legal-case,\nin-order to give-rest to the earth,\nand to bring-turmoil to [the] inhabitants of Babylon!",
+      "literary": "Yet strong is their Redeemer—Yahweh of hosts is his name!\nRelentlessly he will argue their legal case,\nto grant quiet rest to the earth\nwhile bringing turmoil upon Babylon’s dwellers.",
+      "dynamic": "Yet their Redeemer is mighty—Yahweh of armies is his name!\nHe will vigorously defend their legal cause,\nbringing lasting rest to the whole earth\nwhile throwing the people of Babylon into turmoil!",
+      "exegetical_note": "Marked by an internal WLC paseq, celebrates Yahweh as Israel’s invincible גֹּאֵל (BDB גָּאַל I H1350 ‘kinsman-redeemer’, cf. Isa 41:14; 44:6; Prov 23:11) who prosecutes Israel’s covenant lawsuit with emphatic cognate triad רִיב יָרִיב אֶת־רִיבָם (‘pleading he will plead their case’, H7378 + H7379). Closes with an unforgettable phonetic pun contrasting BDB רָגַע III (H7280c Hiphil הִרְגִּיעַ ‘give rest to the earth’) against רָגַז (H7264 Hiphil וְהִרְגִּיז ‘bring trembling/turmoil to Babylon’s dwellers’—hirgîaʿ vs. hirgîz!; note Swete LXX Jer.27:34 renders הִרְגִּיעַ negatively as ἐξάρῃ ‘remove/uproot’ and confirms Κύριος Παντοκράτωρ ὄνομα αὐτῷ)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "JER-50-P4",
+      "is_poetry": true,
+      "analytical": "A sword against [the] Chaldeans—declaration of YHWH—\nand against [the] inhabitants of Babylon,\nand against her officials, and against her wise-men!",
+      "literary": "A sword against the Chaldeans—declares Yahweh—\nagainst the inhabitants of Babylon,\nagainst her officials, and against her sages!",
+      "dynamic": "A sword strikes the Chaldeans, declares Yahweh—\nstrikes the people of Babylon,\nher royal officials, and her famed sages!",
+      "exegetical_note": "Launches an electrifying fivefold anaphora of חֶרֶב (‘A sword!’, vv. 35–37) systematically dismantling every pillar of Babylonian statecraft, climaxing in v. 38’s punning sixth strike חֹרֶב (‘A drought!’). Swete LXX Jer.27:35 omits נְאֻם־יְהוָה and preserves accusative exclamation μάχαιραν (‘[Summon] a sword!’)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "JER-50-P4",
+      "is_poetry": true,
+      "analytical": "A sword against the diviners [empty-talkers], and they will become-fools!\nA sword against her mighty-men, and they will be-shattered!",
+      "literary": "A sword against the false diviners, that they may turn to fools!\nA sword against her warriors, that they may be shattered!",
+      "dynamic": "A sword strikes her boasting diviners, turning them into fools!\nA sword strikes her elite warriors, leaving them shattered in terror!",
+      "exegetical_note": "Mocks Babylon’s celebrated omen-priests and astrologers as הַבַּדִּים (BDB בַּד III H907 ‘empty talkers / boasting diviners’, ONLY 6× OT, 2× in Jeremiah [48:30; here!]; cf. Isa 44:25) struck down with Niphal וְנֹאָלוּ (BDB יָאַל I H2973 ‘become/act foolishly’, ONLY 4× OT: Num 12:11; Isa 19:13; Jer 5:4; here!). Notice Swete LXX Jer.27:36 omits the entire first clause (‘diviners’) and pulls v. 37’s ‘horses and chariots’ up into v. 36!"
+    },
+    {
+      "verse": 37,
+      "pericope_id": "JER-50-P4",
+      "is_poetry": true,
+      "analytical": "A sword against his horses and against his chariotry,\nand against all the mixed-company which [is] in her midst—\nand they will become like women!\nA sword against her treasuries, and they will be-plundered!",
+      "literary": "A sword against her horses and her chariots,\nand against all the foreign mercenaries in her midst—\nthey will become weak as women!\nA sword against her treasuries, that they may be looted!",
+      "dynamic": "A sword strikes her warhorses and her chariots,\nand all the foreign mercenaries stationed within her—\ntheir courage will fail, and they will become helpless!\nA sword strikes her vast treasuries, leaving them stripped bare!",
+      "exegetical_note": "Targets Babylon’s imperial cavalry (note masculine singular suffixes סוּסָיו / רִכְבּוֹ referring to the king/people before shifting back to feminine Babylon), foreign auxiliary troops הָעֶרֶב (BDB עֵרֶב I H6154 ‘mixed foreign mercenaries’, 15× OT, 3× in Jeremiah [25:20, 24; here!]; Swete LXX Jer.27:37 τὸν σύμμικτον), and legendary vaults (אוֹצְרֹתֶיהָ, Pual וּבֻזָּזוּ). The ancient Near Eastern battlefield idiom וְהָיוּ לְנָשִׁים (‘become like women’ = stripped of martial vigor, cf. 51:30; Nah 3:13) is rendered literally in OAV/OLV and clarified idiomatically in ODV."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "JER-50-P4",
+      "is_poetry": true,
+      "analytical": "A drought against her waters, and they will dry-up!\nFor a land of carved-images it [is],\nand over the terrors [dreadful idols] they act-madly!",
+      "literary": "A drought upon her waters, that they may dry up!\nFor it is a land of carved images,\nand they go mad over their hideous idols!",
+      "dynamic": "A scorching drought strikes her waterways, drying them completely up!\nFor Babylon is a land overrun with carved images,\nand its people go mad over their terrifying idols!",
+      "exegetical_note": "Unleashes the masterstroke paronomasia of vv. 35–38: after five strikes of חֶרֶב (ḥereb ‘sword’), the sixth blow shifts a single vowel to חֹרֶב (BDB חֹרֶב I H2721a ḥōreb ‘drought’) drying up Babylon’s vital Euphrates canals and moats (cf. 51:36; Isa 44:27—strikingly echoing Herodotus’s and Xenophon’s reports of Cyrus diverting the Euphrates to enter Babylon!). Note Swete LXX Jer.27:38 joins ἐπὶ τῷ ὕδατι αὐτῆς to v. 37 and reads καταισχυνθήσονται (‘will be shamed’, reading יֵבֹשׁוּ from בּוּשׁ for וְיָבֵשׁוּ from יָבֵשׁ!). Exposes Babylon’s cultic frenzy: בָּאֵימִים (‘over terrors/horrific idols’, H367 אֵימָה; Swete LXX misreads בָּאִיִּים ‘in the islands’!) + Hithpolel יִתְהֹלָלוּ (BDB הָלַל II H1984 ‘act madly / rave’)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "JER-50-P4",
+      "is_poetry": true,
+      "analytical": "Therefore desert-beasts will dwell with jackals [howlers],\nand ostriches will dwell in her;\nand she will not be-inhabited again forever,\nnor will she be-dwelt-in until generation and generation!",
+      "literary": "Therefore wild desert beasts will dwell there with jackals,\nand ostriches will make their home in her;\nshe will never again be inhabited,\nnor lived in from generation to generation.",
+      "dynamic": "Therefore, wild desert creatures and howling jackals will live there together,\nand ostriches will settle in her ruins;\nshe will never again be inhabited,\nnever lived in from generation to generation!",
+      "exegetical_note": "Directly echoes Isa 13:20–22 (and foreshadows Rev 18:2’s haunt of unclean birds!) with a trio of desert fauna: צִיִּים (צִי H6728 ‘wild desert beasts’, 6× OT, sole occurrence in Jeremiah), אִיִּים (BDB אִי II H338 ‘jackals/howlers’, ONLY 3× OT: Isa 13:22; 34:14; here!), and בְּנוֹת יַעֲנָה (‘ostriches’, lit. ‘daughters of greed/owl-ostrich’, H3284, 8× OT, sole occurrence in Jeremiah). Swete LXX Jer.27:39 renders colorfully ἰνδάλματα ἐν ταῖς νήσοις … θυγατέρες σειρήνων (‘phantoms in the islands … daughters of sirens’) and omits the final clause וְלֹא תִשְׁכּוֹן עַד־דּוֹר וָדוֹר."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "JER-50-P4",
+      "is_poetry": true,
+      "analytical": "Like [the] overthrow by God of Sodom and Gomorrah and her neighbors—\ndeclaration of YHWH—\nno man will dwell there,\nand no son of man [mortal] will sojourn in her!",
+      "literary": "As when God overthrew Sodom and Gomorrah and their neighboring towns—\ndeclares Yahweh—\nno one will dwell there,\nno mortal will settle in it.",
+      "dynamic": "Just as when God overthrew Sodom, Gomorrah, and their neighboring towns,\ndeclares Yahweh,\nno one will ever live there again,\nand no human being will settle in that land.",
+      "exegetical_note": "Adapts 49:18 (Edom) and Isa 13:19 (Babylon) with the explicit subject אֱלֹהִים (‘God’, matching Isa 13:19 and Swete LXX Jer.27:40 ὁ θεός) governing the verbal noun מַהְפֵּכַת (H4114, 6× OT, 2× in Jeremiah [49:18; here!]). Contains #4 of Jeremiah’s 5 non-titular uses of בֶּן־אָדָם (‘son of man / mortal’, H1121 + H120; cf. 32:19; 49:18, 33; 51:43), with יָגוּר = BDB גּוּר I (H1481a ‘sojourn/settle’)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "JER-50-P4",
+      "is_poetry": true,
+      "analytical": "Behold, a people comes from [the] north,\nand a great nation and many kings\nare roused from [the] remote-parts of [the] earth!",
+      "literary": "Look! A people advances out of the north,\nand a great nation and many kings\nare stirring from the farthest rims of the earth.",
+      "dynamic": "Watch! An army is marching down from the north,\nand a mighty nation along with many kings\nis rising up from the farthest corners of the earth!",
+      "exegetical_note": "Recycles Jeremiah’s famous northern-foe poem from 6:22–24 (vv. 41–43)—with chilling poetic justice turning the exact invasion oracle once hurled against Judah back onto Babylon! Expands 6:22’s ‘a great nation’ by adding וּמְלָכִים רַבִּים (‘and many kings’, matching Swete LXX Jer.27:41 καὶ βασιλεῖς πολλοί—anticipating the multinational coalition of 51:27–28)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "JER-50-P4",
+      "is_poetry": true,
+      "analytical": "Bow and javelin they grasp;\ncruel [are] they, and they will not show-mercy!\nTheir sound roars like the sea, and upon horses they ride,\narrayed like a man for the battle—\nagainst you, O Daughter of Babylon!",
+      "literary": "They grasp bow and javelin;\nthey are cruel and show no mercy.\nTheir sound roars like the sea as they ride on horses,\narrayed like a single warrior for battle\nagainst you, O Daughter Babylon!",
+      "dynamic": "They grip bow and javelin;\nthey are ruthless and show no mercy.\nTheir battle roar thunders like the sea as they charge on warhorses,\ndrawn up like a single disciplined warrior for war\nagainst you, O Daughter Babylon!",
+      "exegetical_note": "Replicates 6:23 almost word for word—with the single electrifying substitution of בַּת־בָּבֶל (‘O Daughter Babylon!’) in place of 6:23’s בַּת־צִיּוֹן (‘O Daughter Zion!’)—sealing divine reversal! Employs rare כִידֹן (BDB כִּידוֹן I H3591 ‘javelin/scimitar’, 9× OT, 2× in Jeremiah [6:23; here]) and אַכְזָרִי (H394 ‘cruel’, 8× OT, 3× in Jeremiah). Note Swete LXX Jer.27:42 misreads כְּאִישׁ (‘like a man’) as כְּאֵשׁ (‘like fire’, ὥσπερ πῦρ)!"
+    },
+    {
+      "verse": 43,
+      "pericope_id": "JER-50-P4",
+      "is_poetry": true,
+      "analytical": "[The] king of Babylon has heard the report of them,\nand his hands have sunk-limp;\nanguish has seized him,\nwrithing-pain like a woman-giving-birth!",
+      "literary": "The king of Babylon has heard the report of them,\nand his hands fall helpless;\nanguish has gripped him,\npain like that of a woman in labor.",
+      "dynamic": "The king of Babylon has heard the news of their advance,\nand his hands drop in helplessness;\nterror has gripped him,\nagonizing pain like a woman in childbirth!",
+      "exegetical_note": "Completes the exact inversion of 6:24: the first-person dread once felt by Zion’s people (‘we have heard… our hands fall helpless’) now paralyzes מֶלֶךְ־בָּבֶל (‘the king of Babylon’, anticipating Belshazzar’s terror in Dan 5:6!). Pairs צָרָה (BDB צָרָה I H6869a ‘anguish’) with חִיל (H2427 ‘writhing labor-pain’, 7× OT, 3× in Jeremiah [6:24; 22:23; here!]). Swete LXX Jer.27:43 matches MT closely."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "JER-50-P4",
+      "is_poetry": true,
+      "analytical": "“Behold, like a lion he goes-up from [the] pride [thicket] of the Jordan\nto a perennial pasture;\nfor in a moment I will make them run away from her,\nand whoever [is] chosen I will appoint over her!\nFor who [is] like me, and who will summon me?\nAnd who [is] this shepherd who can stand before me?”",
+      "literary": "“Look! Like a lion striding up from the Jordan’s dense thicket\ntoward an ever-green pasture,\nin an instant I will drive them off her land,\nand set over her the one I choose.\nFor who compares to me? Who dares summon me to answer?\nWhat shepherd can hold his ground before me?”",
+      "dynamic": "“Watch! Like a lion surging up from the wild thickets of the Jordan\ntoward a lush, well-watered pasture,\nin a flash I will drive them off her land\nand put whomever I choose in charge of it!\nFor who compares to me? Who dares summon me to account?\nWhat human shepherd can possibly stand up to me?”",
+      "exegetical_note": "Recycles 49:19 (Edom) almost verbatim against Babylon and contains a Masoretic Ketiv/Qere: Ketiv ארוצם vs. Qere אֲרִיצֵם (Hiphil of רוּץ H7323 + 3mp suffix ‘I will make them run away’, pluralizing 49:19’s singular אֲרִיצֶנּוּ; all primary tiers follow Qere, matching Swete LXX Jer.27:44 ἐκδιώξω αὐτούς). Notice Swete LXX again transliterates אֵיתָן as a place name (εἰς Γαιθάν) and reads בָחוּר as ‘young man’ (πάντα νεανίσκον, matching OSHB’s H970 tag here vs. H977 ‘chosen’ in 49:19)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "JER-50-P4",
+      "is_poetry": true,
+      "analytical": "Therefore hear [the] counsel of YHWH which he has counseled against Babylon,\nand his plans which he has planned against [the] land of [the] Chaldeans:\nSurely they will drag them away, [the] little-ones of the flock!\nSurely he will make-appalled over them [their] pasture!",
+      "literary": "Therefore hear the counsel Yahweh has laid against Babylon,\nthe designs he has shaped against the land of the Chaldeans:\nSurely even the frailest lambs of the flock will be dragged off;\nsurely their own meadow will shudder over them.",
+      "dynamic": "Therefore, listen to the plan Yahweh has drawn up against Babylon,\nand the designs he has charted against the land of the Chaldeans:\nEven the youngest lambs of the flock will certainly be dragged away,\nand their own pastureland will shudder in horror over their fate!",
+      "exegetical_note": "Parallels 49:20 closely, transferring Yahweh’s inexorable plan (עֲצַת־יְהוָה … וּמַחְשְׁבוֹתָיו) from Edom and Teman onto Babylon and the land of the Chaldeans (Swete LXX Jer.27:45 τοὺς κατοικοῦντας Χαλδαίους), retaining the rare verb יִסְחָבוּם (סָחַב H5498 ‘drag away’, 5× OT, 4× in Jeremiah) and the twin oath formulas אִם־לֹא (‘surely!’)."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "JER-50-P4",
+      "is_poetry": true,
+      "analytical": "At [the] sound of “Babylon is seized!” the earth quakes,\nand an outcry among the nations is heard!",
+      "literary": "Beneath the shout, “Babylon is taken!” the earth quakes,\nand an outcry echoes among the nations.",
+      "dynamic": "At the shout, “Babylon has been captured!” the whole earth shakes,\nand her cry of anguish echoes out among all the nations!",
+      "exegetical_note": "Closed by a Masoretic setumah, adapts 49:21 (where Edom’s cry carried to the Red Sea) to global scale: the shouted headline נִתְפְּשָׂה בָבֶל (‘Babylon is seized!’, Niphal of תָּפַשׂ H8610, functioning as a quoted exclamation after מִקּוֹל; Swete LXX Jer.27:46 condenses to nominal ἀπὸ φωνῆς ἁλώσεως Βαβυλῶνος ‘at the sound of Babylon’s capture’) shakes the earth with Niphal נִרְעֲשָׁה (רָעַשׁ H7493) and sends her outcry echoing across every nation."
+    }
+  ]
+}

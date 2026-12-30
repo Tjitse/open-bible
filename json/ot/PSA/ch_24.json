@@ -1,0 +1,119 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 24,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-24-P1",
+      "title": "Yahweh’s Universal Ownership of the Created World",
+      "start_verse": 1,
+      "end_verse": 2
+    },
+    {
+      "id": "PSA-24-P2",
+      "title": "Qualifications for Ascending Yahweh’s Holy Mountain",
+      "start_verse": 3,
+      "end_verse": 6
+    },
+    {
+      "id": "PSA-24-P3",
+      "title": "Antiphonal Entrance of the King of Glory",
+      "start_verse": 7,
+      "end_verse": 10
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-24-P1",
+      "is_poetry": true,
+      "analytical": "Of David. A psalm.\nTo YHWH [belongs] the earth and its fullness,\n[the] world and those-dwelling in it.",
+      "literary": "A psalm of David.\nTo Yahweh belongs the earth and all its fullness,\nthe inhabited world and all its dwellers.",
+      "dynamic": "A psalm of David.\nThe whole earth and everything in it belong to Yahweh—\nthe world and all who live upon it.",
+      "exegetical_note": "Masoretic paragraph start; inline-heading poetic verse (MT 24:1–10 = EV 24:1–10 1:1, with English versions placing the heading above v. 1; Swete 23:1–10). Processional temple liturgy containing 6 occurrences of יְהוָה (vv. 1, 3, 5, 8 [2×], 10), 2 occurrences of סֶלָה (vv. 6, 10), and 1 Masoretic Ketiv/Qere pair (v. 6). Swete 23:1 expands the heading with τῆς μιᾶς σαββάτων (‘for the first day of the week’), reflecting Second Temple liturgy (cf. m. Tamid 7:4). Opening declaration of cosmic sovereignty (לַיהוָה הָאָרֶץ וּמְלוֹאָהּ, H776 + H4393, paired with תֵּבֵל, ‘inhabited world,’ H8398; Swete Τοῦ κυρίου ἡ γῆ καὶ τὸ πλήρωμα αὐτῆς) is quoted directly by Paul in 1 Cor 10:26 (Τοῦ Κυρίου γὰρ ἡ γῆ, καὶ τὸ πλήρωμα αὐτῆς)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-24-P1",
+      "is_poetry": true,
+      "analytical": "For he upon [the] seas founded it,\nand upon [the] rivers he establishes it.",
+      "literary": "For he laid its foundation over the seas,\nand set it firm above the rivers.",
+      "dynamic": "For he himself laid its foundations over the seas\nand anchored it firmly above the rushing rivers.",
+      "exegetical_note": "Swete 23:2 (αὐτὸς ἐπὶ θαλασσῶν ἐθεμελίωσεν αὐτήν, καὶ ἐπὶ ποταμῶν ἡτοίμασεν αὐτήν.). Grounds Yahweh’s ownership in creation: Qal qatal יְסָדָהּ (‘he founded it,’ H3245) pairs with Polel yiqtol יְכוֹנְנֶהָ (‘he establishes/fixes it,’ H3559), portraying the habitable earth securely anchored over יַמִּים (‘seas,’ H3220) and נְהָרוֹת (‘rivers, flood-streams,’ H5104—a classic West Semitic poetic pair representing cosmic waters subdued by the Creator, cf. Ps 93:3; 136:6)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-24-P2",
+      "is_poetry": true,
+      "analytical": "Who will ascend into [the] mountain of YHWH?\nAnd who will stand in [the] place of his holiness?",
+      "literary": "Who is fit to ascend Yahweh’s mountain?\nAnd who may stand inside his sacred place?",
+      "dynamic": "Who is worthy to climb the mountain of Yahweh?\nWho may stand before him in his holy sanctuary?",
+      "exegetical_note": "Swete 23:3 (τίς ἀναβήσεται εἰς τὸ ὄρος τοῦ κυρίου, καὶ τίς στήσεται ἐν τόπῳ ἁγίῳ αὐτοῦ;). Launches the sanctuary entrance liturgy (vv. 3–6, paralleling Ps 15 and Isa 33:14–16; 2nd of 6× H3068 in ch. 24). Modal yiqtols יַעֲלֶה (‘ascend,’ H5927) and יָקוּם (‘stand, endure,’ H6965) inquire who is ethically fit to approach הַר־יְהוָה (‘the mountain of Yahweh,’ Zion, H2022) and מְקוֹם קָדְשׁוֹ (‘his holy place/sanctuary,’ H4725 + H6944)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-24-P2",
+      "is_poetry": true,
+      "analytical": "[The] clean of palms [hands] and pure of heart,\nwho has not lifted-up my soul [or: his soul] to emptiness [falsehood],\nand has not sworn to deceit.",
+      "literary": "Whoever keeps guiltless hands and a clear heart,\nwho has not lifted his soul toward emptiness,\nand has sworn no oath of deceit.",
+      "dynamic": "Only those with clean hands and pure hearts,\nwho never devote themselves to what is false\nand never take a deceitful oath.",
+      "exegetical_note": "Swete 23:4 (ἀθῷος χερσὶν καὶ καθαρὸς τῇ καρδίᾳ, ὃς οὐκ ἔλαβεν ἐπὶ ματαίῳ τὴν ψυχὴν αὐτοῦ, καὶ οὐκ ὤμοσεν ἐπὶ δόλῳ τῷ πλησίον αὐτοῦ.). Tricolon marked by ole-weyored and athnach (Masoretic paseq after אֲשֶׁר), summarizing outward conduct (נְקִי כַפַּיִם, ‘clean of hands,’ H5355 + H3709) and inward integrity (בַר־לֵבָב, BDB בַּר II ‘pure,’ H1249 + H3824). Introduces the Leitwort נָשָׂא (‘lift up,’ H5375, recurring in vv. 5, 7, 9). Notable textual detail at נַפְשִׁי: Codex Leningradensis prints 1cs ‘my soul’ (as if Yahweh speaks directly, ‘has not lifted up my being/name to falsehood,’ echoing Exod 20:7 and Amos 6:8), whereas other Masoretic traditions record Qere נַפְשׁוֹ (‘his soul’), matching Swete 23:4 τὴν ψυχὴν αὐτοῦ (Swete also adds τῷ πλησίον αὐτοῦ, ‘to his neighbor,’ at the end of colon 3)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-24-P2",
+      "is_poetry": true,
+      "analytical": "He will lift-up [receive] blessing from YHWH,\nand righteousness from [the] God of his salvation.",
+      "literary": "This one will bear away blessing from Yahweh,\nand righteousness from the God who brings his salvation.",
+      "dynamic": "Such a person will receive Yahweh’s blessing\nand vindicating righteousness from the God who saves him.",
+      "exegetical_note": "Swete 23:5 (οὗτος λήμψεται εὐλογίαν παρὰ Κυρίου, καὶ ἐλεημοσύνην παρὰ θεοῦ σωτῆρος αὐτοῦ.). Continues the unifying Leitwort נָשָׂא (‘lift up, carry away, receive,’ H5375; 3rd of 6× H3068 in ch. 24). Pairs בְרָכָה (‘blessing,’ H1293) with צְדָקָה (‘righteousness, covenantal vindication,’ H6666; Swete renders ἐλεημοσύνην, ‘mercy/benevolence’) bestowed by אֱלֹהֵי יִשְׁעוֹ (‘the God of his salvation,’ H430 + H3468, echoed in Ps 25:5)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-24-P2",
+      "is_poetry": true,
+      "analytical": "This [is the] generation of those-seeking him,\nthose-seeking your face, [O] Jacob.\nSelah",
+      "literary": "Here stands the generation of his seekers,\nthose searching for your face, O Jacob.\nSelah",
+      "dynamic": "This is the generation of those who truly seek him—\nthose who long for your presence, Jacob.\nSelah",
+      "exegetical_note": "Swete 23:6 (αὕτη ἡ γενεὰ ζητούντων αὐτόν, ζητούντων τὸ πρόσωπον τοῦ θεοῦ Ἰακώβ. διάψαλμα.). Sole Masoretic Ketiv/Qere in ch. 24: token 3 preserves Ketiv דרשו (defective plural or singular dōrĕšô, ‘the one seeking him’) vs. Qere דֹּרְשָׁיו (plural construct participle dōrĕšāyw, ‘those who seek him,’ H1875, matching parallel plural מְבַקְשֵׁי H1245 and Swete ζητούντων αὐτόν); primary renderings follow the Masoretic Qere. Compressed MT wording מְבַקְשֵׁי פָנֶיךָ יַעֲקֹב (‘who seek your face, O Jacob,’ H3290) identifies authentic seekers as true Israel (‘Jacob’ in vocative/apposition), whereas Swete 23:6 (with Peshitta) reads ‘the face of the God of Jacob’ (τοῦ θεοῦ Ἰακώβ). Closes the entrance liturgy with סֶלָה (‘Selah,’ H5542, 11th of 71 occurrences in Psalms; Swete διάψαλμα)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-24-P3",
+      "is_poetry": true,
+      "analytical": "Lift-up, O gates, your heads,\nand be-lifted-up, O doorways of antiquity [ancient-portals],\nthat [the] King of Glory may come-in!",
+      "literary": "Raise your heads high, gates!\nRise aloft, you age-old portals,\nso the King of Glory may enter!",
+      "dynamic": "Lift high your lintels, gates!\nRise up tall, ancient doorways,\nso the King of Glory may come inside!",
+      "exegetical_note": "Swete 23:7 (ἄρατε πύλας, οἱ ἄρχοντες ὑμῶν, καὶ ἐπάρθητε, πύλαι αἰώνιοι, καὶ εἰσελεύσεται ὁ βασιλεὺς τῆς δόξης.). Launches the antiphonal processional liturgy (vv. 7–10), evoking the Ark’s triumphal entry into Jerusalem (cf. 2 Sam 6; Masoretic paseq after שְׁעָרִים). Resumes Leitwort נָשָׂא (Qal שְׂאוּ // Niphal וְהִנָּשְׂאוּ, H5375), personifying שְׁעָרִים (‘gates,’ H8179) and פִּתְחֵי עוֹלָם (‘ancient/everlasting doorways,’ H6607 + H5769, recalling Zion’s venerable portals) to raise their lintels (‘heads,’ H7218) before מֶלֶךְ הַכָּבוֹד (‘the King of Glory,’ H4428 + H3519). Swete reinterprets רָאשֵׁיכֶם as human leaders (οἱ ἄρχοντες ὑμῶν, ‘your rulers’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-24-P3",
+      "is_poetry": true,
+      "analytical": "Who [is] this King of Glory?\nYHWH, strong and mighty;\nYHWH, mighty-warrior of battle!",
+      "literary": "Who is this King of Glory?\nYahweh, fierce and mighty;\nYahweh, champion in war!",
+      "dynamic": "Who is this glorious King?\nYahweh, strong and valiant—\nYahweh, the mighty warrior in battle!",
+      "exegetical_note": "Swete 23:8 (τίς ἐστιν οὗτος ὁ βασιλεὺς τῆς δόξης; Κύριος κραταιὸς καὶ δυνατός, Κύριος δυνατὸς ἐν πολέμῳ.). Gatekeepers’ antiphonal challenge and processional answer (4th and 5th of 6× H3068 in ch. 24), structured as a tricolon by ole-weyored and athnach. Rare adjective עִזּוּז (‘strong, fierce,’ H5808, only 2× OT: here and Isa 43:17; distinct from cognate noun עֱזוּז ‘might, strength,’ H5807, e.g., Ps 78:4; Isa 42:25) pairs with גִּבּוֹר (‘mighty warrior,’ H1368) and גִּבּוֹר מִלְחָמָה (‘mighty in battle,’ H1368 + H4421), echoing the Song of the Sea’s confession of Yahweh as Divine Warrior (Exod 15:3)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-24-P3",
+      "is_poetry": true,
+      "analytical": "Lift-up, O gates, your heads,\nand lift-up, O doorways of antiquity [ancient-portals],\nthat [the] King of Glory may come-in!",
+      "literary": "Raise your heads high, gates!\nYes, heave them high, you age-old portals,\nso the King of Glory may enter!",
+      "dynamic": "Lift high your lintels, gates!\nRaise yourselves up, ancient doorways,\nso the King of Glory may come inside!",
+      "exegetical_note": "Swete 23:9 (ἄρατε πύλας, οἱ ἄρχοντες ὑμῶν, καὶ ἐπάρθητε, πύλαι αἰώνιοι, καὶ εἰσελεύσεται ὁ βασιλεὺς τῆς δόξης.). Repeats the royal summons of v. 7 (Masoretic paseq after שְׁעָרִים) with a subtle Hebrew intensification: where v. 7 employed passive/reflexive Niphal וְהִנָּשְׂאוּ (‘be lifted up’), MT v. 9 intensifies to active Qal imperative וּשְׂאוּ (‘lift [them] up!’ H5375), whereas Swete harmonizes both verses with passive ἐπάρθητε."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-24-P3",
+      "is_poetry": true,
+      "analytical": "Who [is] he—this King of Glory?\nYHWH of Hosts—\nhe [is the] King of Glory!\nSelah",
+      "literary": "Who is he—this King of Glory?\nYahweh of Hosts,\nhe himself is the King of Glory!\nSelah",
+      "dynamic": "Who then is this glorious King?\nYahweh of Hosts—\nhe is the King of Glory!\nSelah",
+      "exegetical_note": "Swete 23:10 (τίς ἐστιν οὗτος ὁ βασιλεὺς τῆς δόξης; Κύριος τῶν δυνάμεων, αὐτός ἐστιν οὗτος ὁ βασιλεὺς τῆς δόξης.). Climactic antiphonal crescendo (6th of 6× H3068 in ch. 24), heightening v. 8 with doubled emphatic pronoun הוּא and unveiling the supreme Ark/Zion military-cosmic title יְהוָה צְבָאוֹת (‘Yahweh of Hosts,’ H6635; Swete Κύριος τῶν δυνάμεων, ‘Lord of powers,’ cf. 1 Sam 4:4; 2 Sam 6:2), commanding both Israel’s armies and the heavenly host. Closes with סֶלָה (‘Selah,’ H5542, 12th of 71 occurrences in Psalms; omitted in Swete 23:10)."
+    }
+  ]
+}

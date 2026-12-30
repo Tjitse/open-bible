@@ -1,0 +1,131 @@
+{
+  "book_code": "2SA",
+  "book_name": "2 Samuel",
+  "chapter": 4,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2SA-04-P1",
+      "title": "The Assassination of Ish-bosheth",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "2SA-04-P2",
+      "title": "David Executes Rechab and Baanah",
+      "start_verse": 9,
+      "end_verse": 12
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2SA-04-P1",
+      "is_poetry": false,
+      "analytical": "And [the] son of Saul heard that Abner had died in Hebron, and his hands sank-slack, and all Israel were dismayed.",
+      "literary": "When the son of Saul heard that Abner had died at Hebron, his hands grew limp, and all Israel was gripped with dismay.",
+      "dynamic": "When Saul’s son heard that Abner had been killed in Hebron, his courage collapsed, and panic swept through all Israel.",
+      "exegetical_note": "WLC paragraph start (first of 3 in ch. 4: vv. 1, 4, 9). CHAPTER 4 AUDIT & VERIFIED QUMRAN BOUNDS: 12 verses (all prose), 237 WLC tokens, 2× H3068 (vv. 8, 9), 0× H3069, 0× H430, 0× H136, 0 Masoretic Ketiv/Qere pairs, and 12/12 Swete LXX (Codex Vaticanus [B]) aligned. STRICT DSS BOUNDS: Only 4QSamᵃ (4Q51, DJD XVII) survives in ch. 4, strictly at vv. 1–4 and 9–12 (lacuna at vv. 5–8; no other Qumran Samuel manuscripts survive in ch. 4). TEXTUAL & LEXICAL NOTES: MT leaves Ish-bosheth unnamed here as simply בֶּן־שָׁאוּל (‘the son of Saul’; named in vv. 5, 8, 12), whereas Swete LXX (B) inserts Μεμφιβόσθε υἱὸς Σαούλ, confusing Ish-bosheth with Jonathan’s son Mephibosheth throughout vv. 1, 2, 5, 7, 8, and 12. The concrete Hebrew idiom וַיִּרְפּוּ יָדָיו (‘his hands went slack/limp’, Qal wayyiqtol of רָפָה H7503; Swete ἐξελύθησαν αἱ χεῖρες αὐτοῦ) expresses sudden loss of resolve and political nerve; נִבְהָלוּ (Niphal qatal of בָּהַל H926) conveys stunned alarm across the northern kingdom."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2SA-04-P1",
+      "is_poetry": false,
+      "analytical": "And two men, commanders [officials] of raiding-bands, belonged to [the] son of Saul: [the] name of the one [was] Baanah, and [the] name of the second [was] Rechab, sons of Rimmon the Beerothite, from [the] sons of Benjamin—for Beeroth also is reckoned [counted] to Benjamin,",
+      "literary": "Now the son of Saul had two men who were commanders of raiding bands; the name of the one was Baanah, and the name of the other was Rechab, sons of Rimmon the Beerothite, of the Benjaminites—for Beeroth too is reckoned as belonging to Benjamin,",
+      "dynamic": "Saul’s son had two commanders of raiding bands—one named Baanah and the other Rechab. They were sons of Rimmon from Beeroth, of the tribe of Benjamin, since Beeroth was counted as Benjaminite territory.",
+      "exegetical_note": "MT lacks preposition לְ before בֶן־שָׁאוּל (הָיוּ בֶן־שָׁאוּל, ‘belonged to the son of Saul’; Swete LXX supplies the dative τῷ Μεμφιβόσθε υἱῷ Σαούλ). שָׂרֵי־גְדוּדִים combines locked שַׂר (H8269, ‘commander/official’) with גְּדוּד (H1416, ‘marauding/raiding band’; Swete ἡγούμενοι συστρεμμάτων). The narrator’s parenthetical remark explains the tribal affiliation: Beeroth was originally one of the four Hivite/Gibeonite treaty cities (Josh 9:17) allotted within Benjamin’s border (Josh 18:25), hence תֵּחָשֵׁב עַל־בִּנְיָמִן (Niphal yiqtol of locked חָשַׁב H2803, ‘is reckoned to Benjamin’, overriding the OSHB automated gloss trap ‘forasmuch as’ on עַל H5921)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2SA-04-P1",
+      "is_poetry": false,
+      "analytical": "and the Beerothites fled to-Gittaim, and they have been there sojourning until this day.",
+      "literary": "though the Beerothites had fled to Gittaim and have lived there as resident aliens to this day.",
+      "dynamic": "The people of Beeroth had fled to Gittaim, where they have remained as resident outsiders down to the present day.",
+      "exegetical_note": "Directive-he locative גִּתָּיְמָה (‘to Gittaim’, H1664; Swete εἰς Γεθθάι, a town in Benjamin/the Shephelah mentioned later in Neh 11:33). Strictly overrides the OSHB automated gloss trap on גָּרִים (‘dread; be afraid’ from homograph גּוּר III): here Qal active participle of גּוּר I (H1481a, ‘sojourn, dwell as a resident alien’; Swete παροικοῦντες). The narrator likely alludes to an earlier displacement of Beeroth’s Canaanite/Gibeonite inhabitants during Saul’s zeal against the Gibeonites (cf. 2 Sam 21:1–2). WLC marks a Masoretic setumah (ס) at the end of v. 3."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2SA-04-P1",
+      "is_poetry": false,
+      "analytical": "Now Jonathan son of Saul had a son stricken of both-feet; a son of five years he was at [the] coming of [the] report of Saul and Jonathan from Jezreel, and his nurse lifted him up and fled; and it came-to-pass in her hurrying to flee that he fell and became-lame. And his name [was] Mephibosheth.",
+      "literary": "Now Jonathan son of Saul had a son who was crippled in both feet. He was five years old when the news about Saul and Jonathan came from Jezreel; his nurse picked him up and fled, and as she rushed to flee, he fell and became lame. His name was Mephibosheth.",
+      "dynamic": "Jonathan son of Saul had a son whose feet were crippled. The boy was five years old when word arrived from Jezreel about the deaths of Saul and Jonathan. His nurse scooped him up and fled, and in her panic to escape, he fell and was left lame. His name was Mephibosheth.",
+      "exegetical_note": "WLC paragraph start (parenthetical note introducing Jonathan’s sole surviving heir—explaining why no adult Saulide remained to contest David’s throne after Ish-bosheth’s murder and preparing for ch. 9). נְכֵה רַגְלָיִם combines construct adjective נָכֶה (H5223, ‘stricken/crippled’) with dual רַגְלָיִם (‘both feet’). אֹמַנְתּוֹ is the feminine Qal active participle of אָמַן (H539, ‘foster-mother/nurse’; Swete LXX reads masculine ὁ τιθηνὸς αὐτοῦ). Strictly overrides the OSHB automated gloss trap on וַיִּפָּסֵחַ (‘pass; spring over’ from homograph פָּסַח I): here Niphal wayyiqtol of פָּסַח II (H6452b, ‘become lame’; Swete ἐχωλάνθη). Swete LXX reads ἐξ Ἰσραήλ (‘from Israel’) for MT מִיִּזְרְעֶאל (‘from Jezreel’, H3157). The name מְפִיבֹשֶׁת (‘Mephibosheth’) substitutes בֹּשֶׁת (‘shame’) for בַּעַל (‘Baal’) in his original name Merib-baal (1 Chr 8:34; 9:40). 4QSamᵃ (4Q51, DJD XVII) is extant through v. 4 before a lacuna across vv. 5–8."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2SA-04-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Rimmon the Beerothite, Rechab and Baanah, went and came about [the] heat of the day to [the] house of Ish-bosheth, while he [was] lying-down [for] the midday rest.",
+      "literary": "So the sons of Rimmon the Beerothite, Rechab and Baanah, set out and came in the heat of the day to the house of Ish-bosheth, while he was taking his midday rest.",
+      "dynamic": "Rechab and Baanah, the sons of Rimmon the Beerothite, set out and arrived at Ish-bosheth’s house during the heat of the day, while he was lying down for his afternoon rest.",
+      "exegetical_note": "The cognate accusative construction שֹׁכֵב אֵת מִשְׁכַּב הַצָּהֳרָיִם (‘lying the lying-down of midday’, with definite-object marker אֵת H853) depicts the customary Near Eastern siesta during כְּחֹם הַיּוֹם (‘about the heat of the day’; cf. Gen 18:1). MT here names Saul’s son אִישׁ בֹּשֶׁת (Ish-bosheth, dysphemistic substitution for Eshbaal in 1 Chr 8:33; 9:39), while Swete LXX (B) continues to read Μεμφιβόσθε."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2SA-04-P1",
+      "is_poetry": false,
+      "analytical": "And thither [they] came as-far-as [the] midst of the house [as] takers of wheat, and they struck him in the belly; and Rechab and Baanah his brother escaped.",
+      "literary": "They entered the interior of the house as though to fetch wheat, and struck him in the belly; then Rechab and his brother Baanah slipped away.",
+      "dynamic": "They went straight into the middle of the house on the pretext of fetching wheat, stabbed him in the stomach, and slipped away.",
+      "exegetical_note": "MAJOR MT vs SWETE LXX TEXTUAL CRUX: MT reads וְהֵנָּה בָּאוּ עַד־תּוֹךְ הַבַּיִת לֹקְחֵי חִטִּים וַיַּכֻּהוּ אֶל־הַחֹמֶשׁ וְרֵכָב וּבַעֲנָה אָחִיו נִמְלָטוּ (‘And thither/they came into the midst of the house as wheat-fetchers, and struck him in the belly; and Rechab and Baanah his brother slipped away’). Note OSHB tags initial וְהֵנָּה as 3fp pronoun (H2007), though in MT it functions adverbially (‘hither/there’, H2008) or as a difficult resumptive pronoun, and the assassination is then narrated again in v. 7. By contrast, Swete LXX (B) reads a smoother, widely noted alternative Vorlage: καὶ ἰδοὺ ἡ θυρωρὸς τοῦ οἴκου ἐκάθαιρεν πυροὺς καὶ ἐνύσταξεν καὶ ἐκάθευδεν, καὶ Ῥεκχὰ καὶ Βαμμὰ οἱ ἀδελφοὶ διέλαθον (‘And behold, the female doorkeeper of the house was sifting wheat, and she grew drowsy and fell asleep, so Rechab and Baanah the brothers slipped past’), reflecting a Hebrew parent text with הִנֵּה שֹׁעֶרֶת הַבַּיִת (‘behold, the doorkeeper of the house’) and removing the duplication between vv. 6 and 7. Primary tiers translate MT faithfully; אֶל־הַחֹמֶשׁ (‘in the belly/abdomen’, H2570) echoes the fatal abdominal wounds in 2:23 and 3:27."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2SA-04-P1",
+      "is_poetry": false,
+      "analytical": "And they came [into] the house while he [was] lying on his bed in his bedchamber, and they struck him and put-him-to-death and removed his head; and they took his head and walked [the] way of the Arabah all the night.",
+      "literary": "For when they entered the house, he was lying on his bed in his bedchamber; they struck him, killed him, and cut off his head. Then they took his head and traveled by the way of the Arabah all through the night.",
+      "dynamic": "Having entered the house while he lay asleep on his bed in his bedroom, they struck him dead and severed his head. Carrying his head with them, they marched all night along the road through the Jordan Valley.",
+      "exegetical_note": "Resumptive narrative elaboration of v. 6 (under MT’s structure; under Swete LXX’s v. 6, this is the sole account of the killing itself). בַּחֲדַר מִשְׁכָּבוֹ (‘in the chamber of his lying-down’, H2315 + H4904) stresses the treachery of killing a helpless man in his private sleeping quarters. דֶּרֶךְ הָעֲרָבָה (‘the way of the Arabah’, H6160) designates the Jordan rift valley road leading south from Mahanaim toward Hebron; Swete LXX renders ὁδὸν τὴν κατὰ δυσμάς (‘the westward road’), apparently misreading עֲרָבָה as עֶרֶב (‘evening/west’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2SA-04-P1",
+      "is_poetry": false,
+      "analytical": "And they brought [the] head of Ish-bosheth to David [at] Hebron, and said to the king, “Behold, [the] head of Ish-bosheth son of Saul, your enemy who sought your life [soul]! Thus YHWH has given to my lord the king acts-of-vengeance this day from Saul and from his seed [offspring].”",
+      "literary": "They brought the head of Ish-bosheth to David at Hebron and said to the king, “Here is the head of Ish-bosheth son of Saul, your enemy who sought your life! Today Yahweh has granted my lord the king vengeance upon Saul and his offspring.”",
+      "dynamic": "They brought Ish-bosheth’s head to David in Hebron and declared to the king, “Here is the head of Ish-bosheth son of Saul, your enemy who tried to take your life! Today Yahweh has avenged my lord the king against Saul and his offspring.”",
+      "exegetical_note": "First of 2× H3068 in ch. 4 (vv. 8, 9). Grammatically, אֹיִבְךָ אֲשֶׁר בִּקֵּשׁ אֶת־נַפְשֶׁךָ (‘your enemy who sought your life’, locked נֶפֶשׁ H5315) modifies Saul (who hunted David in 1 Sam 19–26), though the assassins cunningly smear Ish-bosheth with his father’s hostility and clothe their murder in pious theology by crediting YHWH with נְקָמוֹת (‘acts of vengeance’, feminine plural of intensity, H5360) against Saul and his זֶרַע (locked H2233, ‘seed/offspring’). לַאדֹנִי (H113, human royal address ‘my lord’, distinct from divine H136). WLC marks a Masoretic setumah (ס) at the end of v. 8."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2SA-04-P2",
+      "is_poetry": false,
+      "analytical": "And David answered Rechab and Baanah his brother, sons of Rimmon the Beerothite, and said to them, “[As] YHWH lives, who has ransomed [redeemed] my life [soul] from all distress,",
+      "literary": "But David answered Rechab and his brother Baanah, sons of Rimmon the Beerothite, and said to them, “As Yahweh lives, who has redeemed my life out of every distress,",
+      "dynamic": "David answered Rechab and his brother Baanah, the sons of Rimmon the Beerothite, “As surely as Yahweh lives—the one who has rescued my life from every trouble—",
+      "exegetical_note": "WLC paragraph start (third of 3 in ch. 4) with a Masoretic paseq between רֵכָב ׀ וְאֶת־בַּעֲנָה; second of 2× H3068 in ch. 4. Strictly overrides TWO automated OSHB gloss traps: וַיַּעַן (‘dwell’ → ‘answered’, עָנָה I H6030a) and חַי (‘kinsfolk’ → ‘lives’, חַי H2416a in the solemn oath formula חַי־יְהוָה). David’s confessional relative clause אֲשֶׁר־פָּדָה אֶת־נַפְשִׁי מִכָּל־צָרָה (locked פָּדָה H6299 ‘ransom/redeem’, locked נֶפֶשׁ H5315 ‘life/soul’; echoed verbatim by the aged David in 1 Kgs 1:29; Swete ὃς ἐλυτρώσατο τὴν ψυχήν μου ἐκ πάσης θλίψεως) rejects the assassins’ premise: Yahweh alone delivers David without needing treacherous bloodshed. 4QSamᵃ (4Q51, DJD XVII) resumes at vv. 9–12."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2SA-04-P2",
+      "is_poetry": false,
+      "analytical": "when the one telling me, saying, ‘Behold, Saul has died,’—and he was like a bearer-of-good-tidings in his [own] eyes—I seized hold of him and slew him in Ziklag, which [was] my giving to him a reward-for-tidings.",
+      "literary": "when the one who reported to me, ‘Look, Saul is dead,’ thought himself a bearer of good news, I seized him and put him to death at Ziklag—that was the reward I gave him for his tidings!",
+      "dynamic": "when someone brought me word saying, ‘Saul is dead,’ thinking he was delivering welcome news, I had him seized and executed at Ziklag. That was the reward I gave him for his news!",
+      "exegetical_note": "Recalls the execution of the Amalekite messenger at Ziklag (2 Sam 1:1–16). Notice the ironic paronomasia between כִמְבַשֵּׂר (‘like a bringer of good news’, Piel participle of בָּשַׂר H1319; Swete ὡς εὐαγγελιζόμενος) and final בְּשֹׂרָה (H1309, which bears the double sense ‘good tidings’ and ‘messenger’s reward for good tidings’; Swete εὐαγγέλια). David’s elliptical irony אֲשֶׁר לְתִתִּי־לוֹ בְּשֹׂרָה (‘which [was] for my giving him a tidings-reward’) means execution was the only payment that messenger received. Note Swete LXX reads ἐνώπιόν μου (‘in my eyes’) for MT בְּעֵינָיו (‘in his own eyes’). וָאֹחֲזָה exhibits the cohortative-ending wayyiqtol (Vqw1cs/Sh)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2SA-04-P2",
+      "is_poetry": false,
+      "analytical": "How-much-more when wicked men have slain a righteous man in his house upon his bed! And now, shall I not require his blood from your hand and purge you from the earth?”",
+      "literary": "How much more, when wicked men have murdered a righteous man in his own house upon his bed! Now then, shall I not demand his blood from your hand and purge you from the earth?”",
+      "dynamic": "How much more now, when wicked men have murdered a righteous man on his own bed in his own home! Will I not hold you accountable for his blood and wipe you off the face of the earth?”",
+      "exegetical_note": "אַף כִּי (genuine H637 HTa particle, ‘how much more when’, framing a classic a fortiori [qal wa-ḥomer] legal argument; contrast the H639 noun אַף ‘anger’ mis-tagged HTa at 6:7). David honors his murdered rival as אִישׁ־צַדִּיק (‘a righteous/innocent man’, locked צַדִּיק H6662). Two covenantal legal formulas conclude the sentence: (1) אֲבַקֵּשׁ אֶת־דָּמוֹ מִיֶּדְכֶם (‘require his blood from your hand’, cf. Gen 9:5; Ezek 3:18) and (2) וּבִעַרְתִּי אֶתְכֶם מִן־הָאָרֶץ (Piel weqatal of בָּעַר II H1197, ‘purge/sweep away from the land/earth’, echoing the Deuteronomic bloodguilt-purging statute of Deut 19:13; 21:9)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2SA-04-P2",
+      "is_poetry": false,
+      "analytical": "And David commanded the young-men, and they slew them, and they cut-off their hands and their feet and hung [them] beside the pool in Hebron. And [the] head of Ish-bosheth they took and buried in [the] tomb of Abner in Hebron.",
+      "literary": "So David gave orders to his young men, and they killed them, cut off their hands and feet, and hung their bodies beside the pool at Hebron. But they took the head of Ish-bosheth and buried it in the tomb of Abner at Hebron.",
+      "dynamic": "David gave the order to his guards, and they executed them, severed their hands and feet, and hung their bodies beside the pool in Hebron. Then they took Ish-bosheth’s head and buried it in Abner’s tomb at Hebron.",
+      "exegetical_note": "MT omits the explicit object pronoun on וַיִּתְלוּ (‘and they hung’), leaving open whether their corpses (OLV/ODV, matching Swete LXX αὐτούς) or the severed hands and feet were displayed beside the public pool (הַבְּרֵכָה H1295; Swete κρήνης ‘spring’); either way, poetic justice falls on the limbs that murdered Ish-bosheth and carried his head to Hebron, while Ish-bosheth’s head receives honorable burial in Abner’s tomb (קֶבֶר H6913, strictly ‘tomb’, distinct from Sheol; Swete LXX adds υἱοῦ Νήρ ‘son of Ner’ and again reads Μεμφιβόσθε). As with the Amalekite (ch. 1) and Joab’s murder of Abner (ch. 3), the narrative publicly vindicates David from any complicity in the downfall of Saul’s house. WLC closes ch. 4 with a Masoretic petuchah (פ)."
+    }
+  ]
+}

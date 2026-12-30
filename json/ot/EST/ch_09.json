@@ -1,0 +1,323 @@
+{
+  "book_code": "EST",
+  "book_name": "Esther",
+  "chapter": 9,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EST-09-P1",
+      "title": "The Reversal on the Thirteenth of Adar and the Ten Sons of Haman",
+      "start_verse": 1,
+      "end_verse": 11
+    },
+    {
+      "id": "EST-09-P2",
+      "title": "A Second Day in Susa and Rest Throughout the Provinces",
+      "start_verse": 12,
+      "end_verse": 19
+    },
+    {
+      "id": "EST-09-P3",
+      "title": "Mordecai Institutes the Festival of Purim",
+      "start_verse": 20,
+      "end_verse": 28
+    },
+    {
+      "id": "EST-09-P4",
+      "title": "Esther and Mordecai’s Second Letter Confirming Purim",
+      "start_verse": 29,
+      "end_verse": 32
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EST-09-P1",
+      "is_poetry": false,
+      "analytical": "Now in the twelfth month—that is, the month of Adar—on the thirteenth day of it, when the word of the king and his decree arrived to be executed, on the day when the enemies of the Jews had hoped to gain-mastery over them, yet it was overturned, so that the Jews themselves gained-mastery over those who hated them,",
+      "literary": "Now in the twelfth month, which is the month of Adar, on the thirteenth day of the month, when the king’s command and his decree drew near to be carried out—on the very day when the enemies of the Jews had hoped to overpower them, yet the opposite happened, and the Jews themselves gained mastery over those who hated them,",
+      "dynamic": "On the thirteenth day of the twelfth month, the month of Adar, the day arrived for the king’s command and decree to be carried out. That was the very day the enemies of the Jews had expected to overpower them—yet the tables were completely turned, and the Jews themselves gained the upper hand over those who hated them.",
+      "exegetical_note": "Masoretic paragraph start (1st of 5 in ch. 9: vv. 1, 5, 12, 20, 29). Chapter 9 overview: 32 prose verses (544 Hebrew words), zero occurrences of any divine name or title (H3068, H3069, H136, H430), 4 Masoretic Ketiv/Qere verses (vv. 15, 18, 19, 27), 10 Masoretic paseq dividers in vv. 7–9, and 30 of 32 verses aligned in Swete’s Septuagint (Codex Vaticanus genuinely omits MT v. 5 and MT v. 30, causing a one-verse numbering shift across vv. 30–32). Syntactically, v. 1 forms a sweeping temporal frame whose main predicate stands at the opening of v. 2 (‘the Jews assembled’). Its dramatic centerpiece—וְנַהֲפוֹךְ הוּא (‘yet it was overturned / yet the very opposite happened,’ Niphal infinitive absolute of הָפַךְ H2015 + resumptive pronoun הוּא)—encapsulates the entire chiastic peripeteia (reversal of fortune) of the book of Esther and conveys the theology of hidden providence through a divine passive without naming the Deity. Notice the sharp contrast between the enemies who hoped (שִׂבְּרוּ, שָׂבַר H7663) to gain mastery (שָׁלַט H7980, a Late Biblical Hebrew verb) and the emphatic pronoun הֵמָּה (‘the Jews themselves’) who gained mastery over their foes (בְּשֹׂנְאֵיהֶם, literally ‘those hating them’). Swete’s Septuagint severely abridges v. 1, omitting the entire reversal clause."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EST-09-P1",
+      "is_poetry": false,
+      "analytical": "the Jews assembled in their cities in all the provinces of King Ahasuerus to lay a hand on those seeking their harm; and no man stood before them, for the dread of them had fallen upon all the peoples.",
+      "literary": "the Jews assembled in their cities throughout all the provinces of King Ahasuerus to lay hands on those who sought their harm. And no one could withstand them, for the dread of them had fallen upon all the peoples.",
+      "dynamic": "The Jews assembled in their cities throughout all the provinces of King Ahasuerus to strike back against those seeking their ruin. No one could stand against them, because terror of them had fallen on all the peoples.",
+      "exegetical_note": "Completes the temporal sentence launched in v. 1: Niphal Qatal נִקְהֲלוּ (קָהַל H6950, ‘assembled,’ fulfilling the royal authorization of 8:11) explicitly restricts Jewish force to ‘those seeking their harm’ (בִּמְבַקְשֵׁי רָעָתָם)—turning the idiom שָׁלַח יָד (‘stretch out a hand against,’ compare 2:21; 3:6; 8:7) solely against active aggressors. The clauses וְאִישׁ לֹא־עָמַד לִפְנֵיהֶם (‘and no man stood before them’) and כִּי־נָפַל פַּחְדָּם עַל־כָּל־הָעַמִּים (‘for the dread of them had fallen upon all the peoples,’ עַם H5971; פַּחַד H6343) deliberately resonate with Israel’s classic deliverance language in Deuteronomy and Joshua (Deut 7:24; 11:25; Josh 1:5; 21:44; 23:9) while preserving MT Esther’s strict silence regarding divine titles. Note the minor Masoretic vocalization variant אֳחַשְׁוֵרוֹשׁ (with initial hateph-qamets) for Ahasuerus here."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EST-09-P1",
+      "is_poetry": false,
+      "analytical": "And all the officials of the provinces, and the satraps, and the governors, and those doing the king’s business were supporting the Jews, for the dread of Mordecai had fallen upon them.",
+      "literary": "Moreover, all the officials of the provinces, the satraps, the governors, and the royal administrators supported the Jews, because the dread of Mordecai had fallen upon them.",
+      "dynamic": "Even all the provincial officials, the satraps, the governors, and the king’s administrators backed the Jews, because fear of Mordecai had come over them.",
+      "exegetical_note": "Lists four imperial administrative tiers across the Persian provinces: שָׂרֵי הַמְּדִינוֹת (‘officials of the provinces,’ שַׂר H8269), הָאֲחַשְׁדַּרְפְּנִים (‘satraps,’ H323), הַפַּחוֹת (‘governors,’ H6346), and עֹשֵׂי הַמְּלָאכָה אֲשֶׁר לַמֶּלֶךְ (‘those doing the king’s business / royal administrators,’ compare 3:9). The Piel active participle מְנַשְּׂאִים (נָשָׂא H5375, literally ‘lifting up’) carries the Late Biblical Hebrew sense ‘assisting, supporting’ (compare 1 Kgs 9:11; Ezra 1:4; 8:36; Swete LXX renders ἐτίμων, ‘honored’). Their active backing arises because פַּחַד־מָרְדֳּכַי (‘the dread of Mordecai’) has fallen upon them, complementing the empire-wide dread of the Jews in 8:17 and 9:2."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EST-09-P1",
+      "is_poetry": false,
+      "analytical": "For Mordecai [was] great in the house of the king, and his fame was going-forth throughout all the provinces; for the man Mordecai was growing ever greater.",
+      "literary": "For Mordecai was great in the king’s palace, and his fame spread through all the provinces; for the man Mordecai grew more and more powerful.",
+      "dynamic": "Indeed, Mordecai held immense authority in the royal palace, and his reputation spread through every province as he grew steadily more powerful.",
+      "exegetical_note": "Explains the provincial officials’ deference in v. 3: Mordecai stands high in בֵּית הַמֶּלֶךְ (‘the house/palace of the king,’ בַּיִת H1004), his report or fame (שָׁמְעוֹ, שֹׁמַע H8089, compare Josh 6:27; 9:9) travels through all the provinces, and the classic progressive idiom הוֹלֵךְ וְגָדוֹל (literally ‘going and great’) portrays steady ascent in stature—directly echoing the narrator’s tribute to Moses in Egypt (Exod 11:3, גַּם הָאִישׁ מֹשֶׁה גָּדוֹל מְאֹד), Isaac (Gen 26:13), Samuel (1 Sam 2:26), and David (2 Sam 5:10). Swete’s Septuagint departs sharply from MT here, reading instead that ‘the decree of the king fell to be proclaimed throughout the whole kingdom’ and omitting the portrait of Mordecai’s growing greatness."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EST-09-P1",
+      "is_poetry": false,
+      "analytical": "So the Jews struck all their enemies with a blow of the sword, and slaughter, and destruction, and did to those who hated them according to their will.",
+      "literary": "So the Jews struck down all their enemies with the sword, with slaughter and destruction, and did as they pleased to those who hated them.",
+      "dynamic": "Thus the Jews struck down all their enemies with the sword, inflicting slaughter and destruction, and dealt with those who hated them as they saw fit.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 5 in ch. 9). Genuine Septuagint omission: Swete’s Codex Vaticanus omits v. 5 altogether, jumping directly from v. 4 to v. 6 (the five hundred slain in Susa), either by narrative compression or to soften the stark summary of armed retaliation prior to v. 16. In MT, Hiphil wayyiqtol וַיַּכּוּ (נָכָה H5221, ‘struck down’) takes the cognate phrase מַכַּת־חֶרֶב (‘a blow of the sword,’ מַכָּה H4347 + חֶרֶב H2719) paired with הֶרֶג (‘slaughter,’ H2027) and אַבְדָן (‘destruction,’ H12, unique absolute form matching construct אָבְדַן in 8:6). The closing phrase כִּרְצוֹנָם (‘according to their will,’ רָצוֹן H7522) echoes 1:8 (‘according to each man’s wish’) with ironic force."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EST-09-P1",
+      "is_poetry": false,
+      "analytical": "And in Susa the citadel the Jews killed and destroyed five hundred men,",
+      "literary": "In Susa the citadel the Jews killed and destroyed five hundred men,",
+      "dynamic": "In Susa the citadel alone, the Jews killed and destroyed five hundred men,",
+      "exegetical_note": "Distinguishes שׁוּשַׁן הַבִּירָה (‘Susa the citadel,’ בִּירָה H1002—the fortified royal acropolis where Haman’s faction held influence; Swete LXX renders ἐν αὐτῇ τῇ πόλει, ‘in the city itself’) from the wider city of Susa (compare v. 15). Grammatically, the finite Qatal הָרְגוּ (‘killed,’ הָרַג H2026) is continued by the Piel infinitive absolute וְאַבֵּד (‘and destroyed,’ אָבַד H6), a distinctive Late Biblical Hebrew syntactic feature recurring in vv. 12, 16–18. Notably, MT specifies חֲמֵשׁ מֵאוֹת אִישׁ (‘five hundred men’)—armed male combatants, not women or children, despite the mirror wording of 8:11."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EST-09-P1",
+      "is_poetry": false,
+      "analytical": "and Parshandatha, and Dalphon, and Aspatha,",
+      "literary": "and Parshandatha, and Dalphon, and Aspatha,",
+      "dynamic": "along with Parshandatha, Dalphon, and Aspatha,",
+      "exegetical_note": "Opens the solemn polysyndetic roll call (vv. 7–9) of Haman’s ten sons—bearing Iranian/Persian personal names—linked as direct objects to the closing verb ‘they killed’ in v. 10. All ten names are separated by Masoretic paseq vertical dividers (three in v. 7, three in v. 8, four in v. 9). Strictly prose rather than poetic verse; in traditional Megillat Esther scroll calligraphy (ariach al gabei ariach, ‘half-brick over half-brick’), the ten names are laid out in two justified columns—the names on the right and וְאֵת on the left—visually evoking the pole of execution, and synagogues traditionally recite all ten names in a single breath. Scribal reception tradition (not encoded as special letter markers in the Leningrad Codex) also writes the ת of פַּרְשַׁנְדָּתָא (Parshandatha, H6577) in diminutive script. Swete’s Septuagint divides Parshandatha into two names (Φαρσὰν καὶ Νεσταίν), inadvertently listing eleven Greek names across vv. 7–9 before summarizing them as ‘ten sons’ in v. 10."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EST-09-P1",
+      "is_poetry": false,
+      "analytical": "and Poratha, and Adalia, and Aridatha,",
+      "literary": "and Poratha, and Adalia, and Aridatha,",
+      "dynamic": "as well as Poratha, Adalia, and Aridatha,",
+      "exegetical_note": "Continues the prose catalogue of Haman’s ten sons (names four through six: פּוֹרָתָא Poratha H6334, אֲדַלְיָא Adalia H118, and אֲרִידָתָא Aridatha H743), each marked by a Masoretic paseq vertical divider in the Masoretic Text and arranged vertically in traditional Esther scroll layout (see note on v. 7). Swete’s Septuagint transcribes the three names as Φαραδάθα, Βαρσά, and Σαρβαχά."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EST-09-P1",
+      "is_poetry": false,
+      "analytical": "and Parmashta, and Arisai, and Aridai, and Vaizatha—",
+      "literary": "and Parmashta, and Arisai, and Aridai, and Vaizatha—",
+      "dynamic": "and also Parmashta, Arisai, Aridai, and Vaizatha—",
+      "exegetical_note": "Completes the prose roll call of Haman’s ten sons (names seven through ten: פַּרְמַשְׁתָּא Parmashta H6534, אֲרִיסַי Arisai H747, אֲרִדַי Aridai H742, and וַיְזָתָא Vaizatha H2055, traditionally also spelled Vajezatha), with four Masoretic paseq dividers in the Masoretic Text (bringing the total in vv. 7–9 to ten). In traditional Megillat Esther scribal reception (not tagged in the Leningrad Codex), three letters across vv. 7 and 9 appear diminutive—ת in Parshandatha (v. 7), ש in Parmashta (v. 9), and ז in Vaizatha (v. 9)—while the initial ו of Vaizatha is written enlarged (majuscule), traditionally interpreted as symbolizing the tall stake on which Haman’s sons were later impaled (vv. 13–14). Swete’s Septuagint renders the four names Μαρμασιμά, Ῥουφαῖον, Ἀρσαῖον, and Ζαβουθαῖον."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EST-09-P1",
+      "is_poetry": false,
+      "analytical": "the ten sons of Haman son of Hammedatha, the adversary of the Jews, they killed; yet on the plunder they did not stretch-out their hand.",
+      "literary": "the ten sons of Haman son of Hammedatha, the enemy of the Jews, they killed; yet they did not lay their hand on the plunder.",
+      "dynamic": "the ten sons of Haman son of Hammedatha, the enemy of the Jews—yet they did not lay a hand on any of the plunder.",
+      "exegetical_note": "Supplies the main verb הָרָגוּ (‘they killed/slew’) for the ten-name object chain of vv. 7–9 and introduces the first of three emphatic refrains (vv. 10, 15, 16): וּבַבִּזָּה לֹא שָׁלְחוּ אֶת־יָדָם (‘yet on the plunder they did not lay their hand,’ בִּזָּה H961). Although the royal counter-edict explicitly permitted taking spoil (8:11), the Jews’ scrupulous restraint demonstrates pure self-defense rather than avarice—and powerfully reverses the historic sin of Mordecai’s Benjaminite ancestor King Saul, who spared Agag and seized Amalekite plunder in 1 Sam 15:9, 19 (compare Mordecai’s Kishite lineage in 2:5 and Haman’s Agagite lineage in 3:1). Remarkable Septuagint divergence: Codex Vaticanus omits the negation here, reading καὶ διήρπασαν (‘and they plundered,’ contrasting sharply with its own retaining of καὶ οὐδὲν διήρπασαν, ‘and they plundered nothing,’ in vv. 15 and 16!), and again titles Haman Βουγαίου (‘the Bougaean,’ as in 3:1)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EST-09-P1",
+      "is_poetry": false,
+      "analytical": "On that day the number of those killed in Susa the citadel came before the king.",
+      "literary": "On that same day the number of those killed in Susa the citadel was reported to the king.",
+      "dynamic": "That very day the total count of those killed in Susa the citadel was brought before the king.",
+      "exegetical_note": "Idiomatic Qal Qatal בָּא (‘came’) with subject מִסְפַּר הַהֲרוּגִים (‘the number of those slain,’ Qal passive participle הָרַג H2026) and לִפְנֵי הַמֶּלֶךְ (‘before the king’) conveys official administrative reporting (Swete LXX passive ἐπεδόθη, ‘was delivered’). Again specifies שׁוּשַׁן הַבִּירָה (‘Susa the citadel,’ H1002), preparing for Ahasuerus’s stunned reaction in v. 12."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EST-09-P2",
+      "is_poetry": false,
+      "analytical": "And the king said to Queen Esther, “In Susa the citadel the Jews have killed and destroyed five hundred men and the ten sons of Haman. In the rest of the provinces of the king, what have they done! Now what [is] your petition? And it will be granted to you. And what [is] your request further? And it will be done.”",
+      "literary": "And the king said to Queen Esther, “In Susa the citadel the Jews have killed and destroyed five hundred men and also the ten sons of Haman. What must they have done in the rest of the king’s provinces! Now what is your petition? It will be granted to you. And what further is your request? It will be fulfilled.”",
+      "dynamic": "The king said to Queen Esther, “In Susa the citadel alone the Jews have killed and destroyed five hundred men along with Haman’s ten sons! Imagine what they have done in the rest of the royal provinces! Now tell me, what is your petition? It will be granted to you. What else do you request? It will be done.”",
+      "exegetical_note": "Masoretic paragraph start (3rd of 5 in ch. 9). Repeats the Late Biblical Hebrew finite-plus-infinitive construction הָרְגוּ ... וְאַבֵּד (‘have killed and destroyed,’ compare v. 6) in שׁוּשַׁן הַבִּירָה (‘Susa the citadel,’ H1002). The king’s exclamation בִּשְׁאָר מְדִינוֹת הַמֶּלֶךְ מֶה עָשׂוּ (‘In the rest of the king’s provinces, what have they done!’) conveys astonishment rather than anger, immediately followed by his fourth and final iteration of the royal offer formula to Queen Esther (compare 5:3, 6; 7:2—here omitting ‘up to half the kingdom’ and adding עוֹד, ‘further’). All three second-person suffixes are genuine feminine singular forms addressing Esther: שְּׁאֵלָתֵךְ (‘your petition,’ H7596), לָךְ (‘to you’), and בַּקָּשָׁתֵךְ (‘your request,’ H1246). Note impersonal masculine Niphal וְיִנָּתֵן (‘it shall be granted’) with feminine שְּׁאֵלָתֵךְ, balanced by feminine Niphal jussive וְתֵעָשׂ (‘it shall be done’) with feminine בַּקָּשָׁתֵךְ. Swete’s Septuagint omits Haman’s ten sons here and condenses the twofold offer into a single question."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EST-09-P2",
+      "is_poetry": false,
+      "analytical": "And Esther said, “If [it is] good to the king, let it be granted also tomorrow to the Jews who [are] in Susa to act according to the decree of today, and let them hang the ten sons of Haman on the pole.”",
+      "literary": "Then Esther said, “If it pleases the king, let it be granted tomorrow also to the Jews who are in Susa to act according to today’s decree, and let the ten sons of Haman be hanged on the pole.”",
+      "dynamic": "Esther replied, “If it pleases the king, grant the Jews in Susa permission tomorrow as well to carry out today’s decree, and let Haman’s ten sons be publicly impaled on the pole.”",
+      "exegetical_note": "Esther speaks with brief, authoritative precision, requesting two decisive security measures for the imperial capital (שׁוּשָׁן, encompassing the wider city beyond the citadel): (1) an extension of the self-defense decree (דָּת H1881) for one more day (‘tomorrow,’ the fourteenth of Adar) so hostile remnants in Susa can be neutralized, and (2) public display of Haman’s ten sons—already killed in combat on the thirteenth (vv. 7–10)—by impalement on the wooden stake (יִתְלוּ עַל־הָעֵץ, תָּלָה H8518 + עֵץ H6086; traditionally ‘gallows,’ historically Achaemenid impalement). Posthumous public exposure of slain rebels’ corpses (explicitly clarified in Swete LXX v. 14 as τὰ σώματα τῶν υἱῶν Ἁμὰν κρεμάσαι, ‘to hang the bodies of Haman’s sons’) was a standard ancient Near Eastern and Persian royal deterrent intended to extinguish dynastic reprisals (compare Josh 10:26; 2 Sam 4:12)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EST-09-P2",
+      "is_poetry": false,
+      "analytical": "So the king commanded [it] to be done thus; and a decree was issued in Susa, and the ten sons of Haman they hanged.",
+      "literary": "So the king commanded that this be done. A decree was issued in Susa, and the ten sons of Haman were hanged.",
+      "dynamic": "The king ordered that it be done. A decree was proclaimed in Susa, and Haman’s ten sons were impaled.",
+      "exegetical_note": "Terse imperial execution of Esther’s petition: וַיֹּאמֶר הַמֶּלֶךְ לְהֵעָשׂוֹת כֵּן (‘the king commanded [literally said] it to be done thus,’ Niphal infinitive of עָשָׂה H6213 + adverb כֵּן H3651), followed by Niphal wayyiqtol וַתִּנָּתֵן דָּת (‘and a decree was issued,’ דָּת H1881) in Susa and indefinite plural Qatal תָּלוּ (‘they hanged/impaled,’ תָּלָה H8518, omitting the already stated עַל־הָעֵץ from v. 13). Swete’s Septuagint specifies that the king ‘handed over to the Jews of the city the bodies of Haman’s sons to hang.’"
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EST-09-P2",
+      "is_poetry": false,
+      "analytical": "And the Jews who [were] in Susa assembled also on the fourteenth day of the month of Adar, and they killed in Susa three hundred men; yet on the plunder they did not stretch-out their hand.",
+      "literary": "The Jews who were in Susa gathered again on the fourteenth day of the month of Adar and killed three hundred men in Susa; yet they did not lay their hand on the plunder.",
+      "dynamic": "So the Jews in Susa gathered once more on the fourteenth day of the month of Adar and killed three hundred more men in Susa, though again they did not touch the plunder.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv היהודיים (double-yod gentilic plural) vs. Qere הַיְּהוּדִים (standard plural, ‘the Jews,’ H3064); this translation follows the Qere. Reports the second day of defensive action in the capital (fourteenth of Adar, three hundred hostile men slain, bringing the two-day total in Susa to eight hundred men plus Haman’s ten sons) and repeats the crucial restraint refrain (2nd of 3×, compare vv. 10, 16): וּבַבִּזָּה לֹא שָׁלְחוּ אֶת־יָדָם (‘yet on the plunder they did not stretch out their hand’; here Swete LXX agrees, καὶ οὐδὲν διήρπασαν, ‘and they plundered nothing’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EST-09-P2",
+      "is_poetry": false,
+      "analytical": "Now the rest of the Jews who [were] in the provinces of the king assembled and stood for their lives, and had rest from their enemies, and killed among those who hated them seventy-five thousand; yet on the plunder they did not stretch-out their hand.",
+      "literary": "Meanwhile, the rest of the Jews in the king’s provinces assembled to defend their lives and gained rest from their enemies; they killed seventy-five thousand of those who hated them, yet they did not lay their hand on the plunder.",
+      "dynamic": "Meanwhile, the rest of the Jews throughout the king’s provinces banded together to defend their lives and gain relief from their enemies. They killed seventy-five thousand of those who hated them, yet they did not lay a hand on any plunder.",
+      "exegetical_note": "Resumes the narrative of the provincial Jews outside Susa (compare v. 2), stringing three consecutive Qal infinitives absolute after the finite Niphal Qatal נִקְהֲלוּ (‘assembled’): וְעָמֹד עַל־נַפְשָׁם (‘and stood for their lives,’ עָמַד H5975 + נֶפֶשׁ H5315, echoing 8:11), וְנוֹחַ מֵאֹיְבֵיהֶם (‘and gained rest/relief from their enemies,’ נוּחַ H5118/H5117—deliberately echoing the command of Deut 25:19 concerning Amalek once Israel is given ‘rest from all your enemies’!), and וְהָרֹג בְּשֹׂנְאֵיהֶם (‘and killed among those who hated them’). Notable numeric variant: MT gives חֲמִשָּׁה וְשִׁבְעִים אָלֶף (75,000 across 127 provinces, roughly 590 per province), whereas Swete’s Septuagint reads μυρίους πεντακισχιλίους (15,000) and appends ‘on the thirteenth of Adar’ to the end of v. 16 rather than opening v. 17. Closes with the third and final refrain attesting that the Jews refused to touch any plunder (וּבַבִּזָּה לֹא שָׁלְחוּ אֶת־יָדָם)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EST-09-P2",
+      "is_poetry": false,
+      "analytical": "[This was] on the thirteenth day of the month of Adar; and [they] rested on the fourteenth [day] of it, and made it a day of feasting and gladness.",
+      "literary": "This took place on the thirteenth day of the month of Adar, and on the fourteenth day they rested and made it a day of feasting and gladness.",
+      "dynamic": "All this happened on the thirteenth day of the month of Adar; then on the fourteenth day they rested and turned it into a day of feasting and joy.",
+      "exegetical_note": "Anchors the provincial deliverance of v. 16 to the thirteenth of Adar and accounts for the origin of the provincial festival date on the fourteenth of Adar. Two more Late Biblical Hebrew Qal infinitives absolute—וְנוֹחַ (‘and rested,’ נוּחַ H5117) and וְעָשֹׂה (‘and made,’ עָשָׂה H6213)—function as finite narrative predicates describing the spontaneous day of rest, feasting (מִשְׁתֶּה H4960), and gladness (שִׂמְחָה H8057). Because Swete’s Septuagint attaches ‘on the thirteenth of Adar’ to v. 16, it begins v. 17 directly with ‘and they rested on the fourteenth of the same month.’"
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EST-09-P2",
+      "is_poetry": false,
+      "analytical": "But the Jews who [were] in Susa assembled on the thirteenth [day] of it and on the fourteenth [day] of it; and [they] rested on the fifteenth [day] of it, and made it a day of feasting and gladness.",
+      "literary": "But the Jews who were in Susa assembled on the thirteenth day and on the fourteenth day of the month, and rested on the fifteenth day, making it a day of feasting and gladness.",
+      "dynamic": "The Jews in Susa, however, had assembled to fight on both the thirteenth and fourteenth days of the month, so they rested on the fifteenth day and made that a day of feasting and joy.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv והיהודיים (double-yod gentilic plural) vs. Qere וְהַיְּהוּדִים (‘and the Jews,’ H3064); this translation follows the Qere. Explains the historical etiology of Shushan Purim (celebrated on the fifteenth of Adar): because the Jews in Susa engaged enemies on both the thirteenth and fourteenth (vv. 6, 15), their day of rest (וְנוֹחַ) and celebratory feasting (וְעָשֹׂה אֹתוֹ יוֹם מִשְׁתֶּה וְשִׂמְחָה) fell one day later than in the provinces. Swete’s Septuagint explicitly adds καὶ οὐκ ἀνεπαύσαντο (‘and did not rest’) after mentioning their gathering on the fourteenth."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EST-09-P2",
+      "is_poetry": false,
+      "analytical": "Therefore the rural Jews, those dwelling in the unwalled towns, make the fourteenth day of the month of Adar [a day of] gladness and feasting and a good day, and of sending portions each-man to his neighbor.",
+      "literary": "Therefore the Jews of the villages, who live in the unwalled towns, observe the fourteenth day of the month of Adar as a day of gladness and feasting, a festive day, and a day for sending portions of food to one another.",
+      "dynamic": "That is why Jews living in rural areas and unwalled towns observe the fourteenth day of the month of Adar as a joyful holiday of feasting and celebration, sending gifts of food to one another.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv הפרוזים (plene spelling with waw) vs. Qere הַפְּרָזִים (defective spelling, פְּרָזִי H6521, ‘rural dwellers / inhabitants of unwalled villages,’ reinforced by appositional בְּעָרֵי הַפְּרָזוֹת, ‘in the unwalled towns,’ פְּרָזָה H6519, compare Deut 3:5; 1 Sam 6:18; Ezek 38:11; Zech 2:8 [EV 2:4]); this translation follows the Qere. Shifts from past narrative to present customary participle עֹשִׂים (‘observe/keep’), introducing the enduring Purim custom of מִשְׁלוֹחַ מָנוֹת אִישׁ לְרֵעֵהוּ (‘sending portions [of food] each person to his neighbor/friend,’ מִשְׁלוֹחַ H4916 + מָנָה H4490, compare Neh 8:10, 12). Notable Septuagint expansion: Swete’s Codex Vaticanus appends a balancing second sentence explicitly stating that ‘those living in the major cities also keep the fifteenth of Adar as a good day of gladness, sending portions to their neighbors,’ supplying the walled-city counterpart that MT leaves implicit until vv. 21–22."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EST-09-P3",
+      "is_poetry": false,
+      "analytical": "And Mordecai wrote down these events, and sent letters to all the Jews who [were] in all the provinces of King Ahasuerus, both the near and the far,",
+      "literary": "And Mordecai recorded these events and sent letters to all the Jews throughout all the provinces of King Ahasuerus, both near and far,",
+      "dynamic": "Mordecai recorded all these events in writing and sent letters to all the Jews in every province of King Ahasuerus, both near and far,",
+      "exegetical_note": "Masoretic paragraph start (4th of 5 in ch. 9). Marks the transition from spontaneous local celebrations (vv. 17–19) to formal, empire-wide institutionalization of the festival. Mordecai records אֶת־הַדְּבָרִים הָאֵלֶּה (‘these events/things,’ דָּבָר H1697; Swete LXX adds εἰς βιβλίον, ‘in a book’) and dispatches circular letters (סְפָרִים, סֵפֶר H5612) uniting every Diaspora community under the inclusive merism הַקְּרוֹבִים וְהָרְחוֹקִים (‘both the near and the far’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EST-09-P3",
+      "is_poetry": false,
+      "analytical": "to establish upon them to be observing the fourteenth day of the month of Adar and the fifteenth day of it, every single year,",
+      "literary": "charging them to keep the fourteenth day of the month of Adar and the fifteenth day of the same month, year by year,",
+      "dynamic": "establishing for them an annual observance of both the fourteenth and fifteenth days of the month of Adar every single year,",
+      "exegetical_note": "Introduces the key Late Biblical Hebrew legal verb קִיֵּם (Piel of קוּם H6965, ‘establish, confirm, enact, enjoin’—attested seven times in Esther 9:21, 27, 29, 31 [3×], 32, and elsewhere in Ruth 4:7; Ezek 13:6; Ps 119:28, 106). Mordecai’s circular harmonizes the differing provincial (fourteenth) and Susa (fifteenth) dates into a unified two-day annual observance (בְּכָל־שָׁנָה וְשָׁנָה, ‘every single year’). The periphrastic construction לִהְיוֹת עֹשִׂים (‘to be continually observing’) stresses ongoing yearly repetition."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EST-09-P3",
+      "is_poetry": false,
+      "analytical": "as the days on which the Jews had rest from their enemies, and the month that was turned for them from sorrow to gladness and from mourning to a good day—to make them days of feasting and gladness, and of sending portions each-man to his neighbor, and gifts to the needy.",
+      "literary": "as the days on which the Jews gained relief from their enemies, and as the month that was turned for them from sorrow into gladness and from mourning into a festive day—to observe them as days of feasting and gladness, of sending portions of food to one another, and of giving gifts to the poor.",
+      "dynamic": "as the days when the Jews won relief from their enemies, and as the month when their grief was turned into joy and their mourning into a holiday. He instructed them to celebrate these as days of feasting and gladness, exchanging gifts of food with one another and giving generously to the poor.",
+      "exegetical_note": "Articulates the spiritual heart of Purim through a pair of defining motifs: rest from enemies (נָחוּ ... מֵאוֹיְבֵיהֶם, נוּחַ H5117, echoing v. 16 and Deut 25:19) and total reversal (Niphal נֶהְפַּךְ, הָפַךְ H2015, echoing וְנַהֲפוֹךְ הוּא in v. 1—turning יָגוֹן ‘sorrow’ H3015 into שִׂמְחָה ‘gladness’ H8057, and אֵבֶל ‘mourning’ H60 into יוֹם טוֹב ‘a festive holiday,’ compare Ps 30:12 [EV 30:11]; Jer 31:13). To the three spontaneous elements of v. 19 (feasting, gladness, and sending portions of food to friends), Mordecai adds a fourth lasting pillar of covenantal ethics: מַתָּנוֹת לָאֶבְיוֹנִים (‘gifts to the needy/poor,’ מַתָּנָה H4979 + אֶבְיוֹן H34), ensuring the vulnerable share in the communal deliverance (compare Deut 16:11, 14; Neh 8:10). Swete’s Septuagint inserts ‘which was Adar’ and renders מִשְׁתֶּה (‘feasting’) as γάμων (‘wedding-feasts’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EST-09-P3",
+      "is_poetry": false,
+      "analytical": "So the Jews accepted what they had begun to do and what Mordecai had written to them.",
+      "literary": "So the Jews accepted as a lasting custom what they had already begun to do and what Mordecai had written to them.",
+      "dynamic": "So the Jews adopted as a permanent tradition what they had already begun to celebrate and what Mordecai had written to them.",
+      "exegetical_note": "Two crucial grammatical features: (1) Piel Qatal וְקִבֵּל (קָבַל H6901, Late Biblical Hebrew ‘accept/undertake’) stands in the third-person masculine singular with the collective plural subject הַיְּהוּדִים (‘the Jews’)—providing an exact syntactic parallel to the singular Ketiv וקבל in v. 27; (2) Hiphil Qatal הֵחֵלּוּ derives from חָלַל III (H2490, ‘began’), NOT homograph חָלַל I (‘profane/defile’). Thus the community formally ratified both their own spontaneous practice (vv. 17–19) and Mordecai’s unifying directive (vv. 20–22). Swete’s Septuagint condenses the verse by omitting ‘what they had begun to do.’"
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EST-09-P3",
+      "is_poetry": false,
+      "analytical": "For Haman son of Hammedatha the Agagite, the adversary of all the Jews, had plotted against the Jews to destroy them, and had cast Pur—that is, the lot—to crush them and to destroy them;",
+      "literary": "For Haman son of Hammedatha the Agagite, the enemy of all the Jews, had plotted against the Jews to destroy them and had cast Pur—that is, the lot—to crush and annihilate them;",
+      "dynamic": "For Haman son of Hammedatha the Agagite, the adversary of all the Jews, had schemed to wipe out the Jews and had cast Pur—that is, the lot—to shatter and destroy them.",
+      "exegetical_note": "Begins a compact three-verse historical summary (vv. 24–26) giving the etiology of the festival’s name. Recalls 3:7 verbatim by translating the Akkadian loanword פּוּר (Pur, H6332, Akkadian pūru, ‘stone/die/lot’) with the Hebrew gloss הוּא הַגּוֹרָל (‘that is, the lot,’ גּוֹרָל H1486). The infinitive לְהֻמָּם (from הָמַם H2000, ‘to throw into confusion, discomfit, crush’) creates a pungent phonetic wordplay on Haman’s own name (הָמָן, Hāmān / lĕhummām). Swete’s Septuagint again substitutes ὁ Μακεδών (‘the Macedonian,’ matching Addition E at 8:12) for MT’s ‘the Agagite’ (הָאֲגָגִי H91)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EST-09-P3",
+      "is_poetry": false,
+      "analytical": "but when she came before the king, he commanded with the written-decree that his wicked scheme which he had devised against the Jews should return upon his own head, and they hanged him and his sons on the pole.",
+      "literary": "but when Esther came before the king, he gave orders in writing that the wicked plot Haman had devised against the Jews should recoil upon his own head, and that he and his sons should be hanged on the pole.",
+      "dynamic": "Yet when Esther appeared before the king, he issued written orders that the evil scheme Haman had plotted against the Jews would rebound on his own head, and both he and his sons were impaled on the pole.",
+      "exegetical_note": "Compresses chs. 7–9 into one dense sentence with several grammatical cruces. The third-person feminine singular suffix in וּבְבֹאָהּ (‘and when she/it came,’ בּוֹא H935) most naturally refers to Esther appearing before the king (chs. 7–8), though some grammatically refer it to the feminine noun מַחֲשַׁבְתּוֹ (‘his scheme,’ i.e., ‘when it came to the king’s notice’); Swete’s Septuagint takes a different route altogether, reading a masculine subject for Haman (‘when he came in to the king saying to hang Mordecai’). The phrase אָמַר עִם־הַסֵּפֶר (literally ‘spoke with the letter/document,’ עִם H5973) idiomatically signifies issuing a written royal decree. The retribution clause יָשׁוּב מַחֲשַׁבְתּוֹ הָרָעָה ... עַל־רֹאשׁוֹ (‘his wicked scheme should return upon his own head,’ רֹאשׁ H7218; note masculine verb preceding feminine subject) echoes classic biblical poetic justice (Ps 7:17 [EV 7:16]; Obad 15; Neh 3:36 [EV 4:4]). The weqatal וְתָלוּ (תָּלָה H8518 + עֵץ H6086, ‘pole/stake,’ Achaemenid impalement) may either continue the royal order (‘that they should hang’) or summarize the fulfilled execution (‘and they hanged’; compare Swete LXX aorist passive ἐκρεμάσθη)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EST-09-P3",
+      "is_poetry": false,
+      "analytical": "Therefore they called these days Purim, after the name of Pur. Therefore, because of all the words of this letter, and what they had seen concerning this matter, and what had reached them,",
+      "literary": "Therefore they called these days Purim, after the name Pur. And because of all that was written in this letter, and what they had witnessed concerning this matter, and what had come upon them,",
+      "dynamic": "Therefore these days were named Purim, from the word Pur. Because of everything written in this letter, and because of all they had witnessed and experienced,",
+      "exegetical_note": "Gives the explicit etymology of the festival name פוּרִים (Purim, H6332), the Hebrew masculine plural of the Akkadian loanword פּוּר (‘lot,’ compare v. 24). Swete’s Septuagint uniquely transliterates the festival name as Φρουραί (Phrourai, possibly reflecting metathesis or folk-etymological attraction to Greek φρουρά, ‘guard/watch’). The second עַל־כֵּן (‘therefore’) opens a lengthy causal sentence—citing ‘all the words of this letter’ (הָאִגֶּרֶת H107, a Late Biblical Hebrew loanword from Akkadian egertu, compare v. 29; Neh 2:7–9), eyewitness experience (‘what they had seen’), and lived deliverance (‘what had reached them,’ Hiphil נָגַע H5060)—whose main verbs stand at the beginning of v. 27."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EST-09-P3",
+      "is_poetry": false,
+      "analytical": "the Jews established and accepted upon themselves and upon their seed and upon all those joining themselves to them, without fail, to be observing these two days according to their writing and according to their appointed-time every single year,",
+      "literary": "the Jews established and accepted as a binding custom for themselves, for their descendants, and for all who joined them, that without fail they would keep these two days according to what was written and at their appointed time every year,",
+      "dynamic": "the Jews bound themselves, their descendants, and all who joined their community to a lasting commitment—never to lapse—to observe these two days every single year just as prescribed and at the appointed time.",
+      "exegetical_note": "Key grammatical Masoretic Ketiv/Qere: Ketiv וקבל (third-person masculine singular, ‘and [the people] accepted,’ matching the collective singular verb וְקִבֵּל in v. 23 despite standing right after plural קִיְּמוּ) vs. Qere וְקִבְּלוּ (third-person plural, ‘and they accepted,’ harmonizing with plural קִיְּמוּ ‘established’ [Piel קוּם H6965] and plural subject הַיְּהוּדִים); this translation follows the Qere. The Niphal participle הַנִּלְוִים (from לָוָה I H3867, ‘join oneself to,’ distinct from homograph לָוָה II ‘borrow’) denotes Gentile converts and adherents joining the Jewish community (compare Isa 14:1; 56:3, 6; Zech 2:15 [EV 2:11], echoing 8:17). Strikingly, the irrevocability clause וְלֹא יַעֲבוֹר (‘so that it should not pass away / without fail’) appropriates the exact legal formula once reserved for unalterable Persian royal decrees (1:19)—transferring permanence from imperial law to Jewish remembrance. Note Late Biblical Hebrew זְמָן (H2165, ‘appointed time,’ compare v. 31; Neh 2:6; Eccl 3:1). Swete’s Septuagint opens v. 27 with singular καὶ ἔστησεν followed by plural προσεδέχοντο and pulls part of the universal formula of v. 28 forward into the end of v. 27."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EST-09-P3",
+      "is_poetry": false,
+      "analytical": "and [that] these days [are] remembered and observed in every single generation, every family, every province, and every city; and these days of Purim will not pass-away from the midst of the Jews, nor will their remembrance cease from their seed.",
+      "literary": "and that these days should be remembered and kept throughout every generation, in every family, every province, and every city, so that these days of Purim should never fall into neglect among the Jews, nor their remembrance perish among their descendants.",
+      "dynamic": "These days were to be remembered and celebrated in every generation, by every family, in every province and city; these days of Purim must never disappear from among the Jews, nor may their memory ever fade from their descendants.",
+      "exegetical_note": "Pairs two Niphal participles—נִזְכָּרִים וְנַעֲשִׂים (‘remembered and kept/observed,’ זָכַר H2142 + עָשָׂה H6213)—with gerundive force across a sweeping fourfold distributive totality: every generation (דּוֹר וָדוֹר), every clan or family (מִשְׁפָּחָה וּמִשְׁפָּחָה), every province (מְדִינָה וּמְדִינָה), and every city (וְעִיר וָעִיר). The closing pledge binds Purim’s permanence with two resonant verbs: לֹא יַעַבְרוּ (‘shall not pass away,’ עָבַר H5674, echoing v. 27 and 1:19) and לֹא־יָסוּף (‘shall not come to an end/cease,’ סוּף H5486, contrasting the permanence of Israel’s memory with the blotting out of Amalek’s memory in Exod 17:14; Deut 25:19!). Swete’s Septuagint condenses the distributive list (having placed part of it at the close of v. 27) and states simply that these days of Phrourai ‘will be observed for all time.’"
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EST-09-P4",
+      "is_poetry": false,
+      "analytical": "Then Queen Esther daughter of Abihail, and Mordecai the Jew, wrote with all authority to confirm this second letter of Purim.",
+      "literary": "Then Queen Esther daughter of Abihail, together with Mordecai the Jew, wrote with full authority to confirm this second letter concerning Purim.",
+      "dynamic": "Then Queen Esther daughter of Abihail, along with Mordecai the Jew, wrote with full royal authority to confirm this second letter about Purim.",
+      "exegetical_note": "Masoretic paragraph start (5th of 5 in ch. 9). Queen Esther takes first place—accompanied by her full patronymic בַת־אֲבִיחַיִל (‘daughter of Abihail,’ H32, recalling 2:15; Swete LXX reads Ἀμιναδάβ, ‘Aminadab’)—governing the feminine singular verb וַתִּכְתֹּב (‘and she wrote’), with Mordecai the Jew co-signing alongside her. In traditional Megillat Esther scroll scribal reception (not marked as a special letter tag in the Leningrad Codex), the initial ת of וַתִּכְתֹּב is written enlarged (majuscule), highlighting Esther’s royal act of writing. The phrase אֶת־כָּל־תֹּקֶף (‘with all authority/force,’ preposition אֵת H854 + rare Late Biblical Hebrew noun תֹּקֶף H8633, ‘power/authority,’ compare 10:2; Dan 11:17) confers full legal ratification (לְקַיֵּם, Piel קוּם H6965) upon ‘this second letter of Purim’ (אִגֶּרֶת H107, reinforcing Mordecai’s first circular in v. 20)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "EST-09-P4",
+      "is_poetry": false,
+      "analytical": "And he sent letters to all the Jews, to the one hundred twenty-seven provinces of the kingdom of Ahasuerus—words of peace and truth—",
+      "literary": "And letters were sent to all the Jews across the one hundred twenty-seven provinces of the kingdom of Ahasuerus, with words of peace and truth,",
+      "dynamic": "Mordecai sent letters to all the Jews throughout the one hundred twenty-seven provinces of King Ahasuerus’s empire—letters offering words of peace and assurance—",
+      "exegetical_note": "Genuine Septuagint omission causing a one-verse numbering shift across vv. 30–32: Swete’s Codex Vaticanus omits MT v. 30 completely, jumping straight from v. 29 to MT v. 31 (numbered v. 30 in Swete) and ending ch. 9 at Swete v. 31 (= MT v. 32). In MT, masculine singular וַיִּשְׁלַח (‘and he sent’—referring to Mordecai, or used impersonally as ‘letters were sent’) dispatches copies across all 127 provinces of Ahasuerus (echoing 1:1; 8:9) accompanied by דִּבְרֵי שָׁלוֹם וֶאֱמֶת (‘words of peace and truth/assurance,’ שָׁלוֹם H7965 + אֶמֶת H571, echoing the post-exilic exhortation of Zech 8:19 to love ‘truth and peace’ when fasts turn into joyful feasts!)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "EST-09-P4",
+      "is_poetry": false,
+      "analytical": "to confirm these days of Purim at their appointed-times, just as Mordecai the Jew and Queen Esther had established for them, and just as they had established for themselves and for their seed regarding the matters of the fasts and their outcry.",
+      "literary": "to confirm these days of Purim at their appointed times, just as Mordecai the Jew and Queen Esther had established for them, and just as they had established for themselves and for their descendants regarding the regulations of the fasts and their lamentation.",
+      "dynamic": "confirming that these days of Purim should be observed at their appointed times, just as Mordecai the Jew and Queen Esther had ordained for them, and just as the Jews had committed themselves and their descendants to observe the practices of fasting and lamentation.",
+      "exegetical_note": "Employs the legal verb קִיֵּם (Piel קוּם H6965, ‘confirm/establish’) three times in one verse—infinitive לְקַיֵּם, singular Qatal קִיַּם (agreeing with lead subject Mordecai), and plural Qatal קִיְּמוּ (referring to the Jewish community’s own binding commitment)—alongside זְמָן (H2165, ‘appointed time’). The closing phrase דִּבְרֵי הַצֹּמוֹת וְזַעֲקָתָם (‘the matters/regulations of the fasts and their outcry/lamentation,’ צוֹם H6685 + זַעַק H2201) recalls both Mordecai’s bitter cry and fasting (4:1–3) and Esther’s three-day fast (4:16), placing the joyous observance of Purim on the same voluntary, communal footing as post-exilic fast days (compare Zech 7:3–5; 8:19) and anticipating the later liturgical Fast of Esther on Adar 13. Septuagint alignment (shifted by one verse because Codex Vaticanus omits MT v. 30): MT v. 31 corresponds to Swete Est 9:30 (καὶ Μαρδοχαῖος καὶ Ἐσθὴρ ἡ βασίλισσα ἔστησαν ἑαυτοῖς καθ᾽ ἑαυτῶν, καὶ τότε στήσαντες κατὰ τῆς ὑγιείας ἑαυτῶν καὶ τὴν βουλὴν αὐτῶν, ‘and Mordecai and Queen Esther established for themselves on their own behalf, and then establishing regarding their well-being and their counsel’), which paraphrases freely and omits fasting and lamentation."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "EST-09-P4",
+      "is_poetry": false,
+      "analytical": "And the command of Esther confirmed these matters of Purim, and it was written in the scroll.",
+      "literary": "And the command of Esther confirmed these ordinances of Purim, and it was recorded in the scroll.",
+      "dynamic": "Esther’s decree gave final confirmation to these regulations for Purim, and it was entered into the official record.",
+      "exegetical_note": "Culminates Esther’s remarkable narrative arc: the rare Late Biblical Hebrew/Aramaic noun מַאֲמַר (‘command/decree,’ H3982, attested in the Hebrew Bible only in Esther) first described King Ahasuerus’s imperial command (1:15), then Mordecai’s guardian instruction to young Esther (2:20), and here designates Queen Esther’s own authoritative decree confirming (קִיַּם, Piel קוּם H6965) the regulations of Purim. The Niphal participle וְנִכְתָּב בַּסֵּפֶר (‘and it was written in the scroll/book,’ סֵפֶר H5612) testifies that the ordinance was preserved in permanent written archive (and in Jewish reception, in the Megillah scroll itself). Septuagint alignment (one-verse shift due to Codex Vaticanus omitting MT v. 30): MT v. 32 corresponds to Swete Est 9:31, the closing verse of chapter 9 in Swete (καὶ Ἐσθὴρ λόγῳ ἔστησεν εἰς τὸν αἰῶνα, καὶ ἐγράφη εἰς μνημόσυνον, ‘and Esther established it by word forever, and it was written as a memorial’)."
+    }
+  ]
+}

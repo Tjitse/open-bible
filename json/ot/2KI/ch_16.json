@@ -1,0 +1,203 @@
+{
+  "book_code": "2KI",
+  "book_name": "2 Kings",
+  "chapter": 16,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2KI-16-P1",
+      "title": "Ahaz’s Apostasy and the Syro-Ephraimite Crisis",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "2KI-16-P2",
+      "title": "Ahaz’s Damascus-Pattern Altar and Temple Alterations",
+      "start_verse": 10,
+      "end_verse": 20
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2KI-16-P1",
+      "is_poetry": false,
+      "analytical": "In [the] seventeenth year of Pekah son of Remaliah, Ahaz son of Jotham, king of Judah, became-king.",
+      "literary": "In the seventeenth year of Pekah son of Remaliah, Ahaz son of Jotham assumed the throne of Judah.",
+      "dynamic": "In the seventeenth year of the reign of Pekah son of Remaliah, Ahaz son of Jotham became king of Judah.",
+      "exegetical_note": "WLC paragraph start (first of 2 in ch. 16: vv. 1, 7). Chapter 16 overview: 20 prose verses (all prose with 0 poetic lines), 363 WLC tokens, 6× H3068 (vv. 2, 3, 8, 14 [2×], 18), 1× H430 (v. 2 ‘his God’), 0× H136, 4 Masoretic Ketiv/Qere pairs (vv. 6, 15, 17, 18), and 20/20 Swete LXX (4 Kingdoms 16, Codex Vaticanus [B], kaige recension) aligned. No Qumran Dead Sea Scrolls fragments are extant for 2 Kings 16. Ahaz (אָחָז H271) is a hypocoristic shortening of Jehoahaz (‘Yahweh has grasped’)—attested in full form as Ia-ú-ha-zi of Judah in Tiglath-pileser III’s Nimrud Summary Inscription 7 recording Judean tribute (c. 734–732 BCE). Compare the parallel account in 2 Chr 28 and the prophetic setting of Isaiah 7–8."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2KI-16-P1",
+      "is_poetry": false,
+      "analytical": "A son of twenty years [was] Ahaz at his becoming-king, and sixteen years he reigned in Jerusalem; and he did not do the right in [the] eyes of YHWH his God, like David his father.",
+      "literary": "Ahaz was twenty years old when he took the throne, and he ruled in Jerusalem sixteen years. Unlike his father David, he did not do what was upright in the sight of Yahweh his God;",
+      "dynamic": "Ahaz was twenty years old when he became king, and he reigned in Jerusalem for sixteen years. Unlike his ancestor David, he did not do what was right in the sight of Yahweh his God.",
+      "exegetical_note": "Contains H3068 #1 of 6 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV) and H430 #1 of 1 in ch. 16 (אֱלֹהָיו ‘his God’). Marks a stark moral turning point in Judah: unlike Amaziah, Azariah, and Jotham—who each received qualified commendation—Ahaz earns the unequivocal negative verdict לֹא־עָשָׂה הַיָּשָׁר בְּעֵינֵי יְהוָה אֱלֹהָיו (‘he did not do what was right in the eyes of Yahweh his God,’ H5869, overriding automated gloss ‘spring’). Note that Swete LXX substitutes the adverb πιστῶς (‘faithfully’) for the possessive suffix on אֱלֹהָיו (‘his God,’ reading Κυρίου θεοῦ πιστῶς). Ahaz’s sixteen-year reign spans c. 735–715 BCE (including early coregency with Jotham)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2KI-16-P1",
+      "is_poetry": false,
+      "analytical": "And he walked in [the] way of [the] kings of Israel, and even his son he caused-to-pass through the fire, according-to [the] abominations of the nations whom YHWH dispossessed from before [the] sons of Israel.",
+      "literary": "instead he walked in the way of the kings of Israel. He even passed his own son through the fire, mimicking the abominations of the nations whom Yahweh had driven out before the sons of Israel.",
+      "dynamic": "Instead, he followed the ways of the kings of Israel. He even sacrificed his own son in the fire, imitating the detestable practices of the nations whom Yahweh had driven out before the Israelites.",
+      "exegetical_note": "Contains H3068 #2 of 6 (יְהוָה). Notice Swete LXX’s signature kaige recension rendering καί γε for וְגַם (‘and even’). The shocking indictment אֶת־בְּנוֹ הֶעֱבִיר בָּאֵשׁ (Hiphil עָבַר H5674 + בָּאֵשׁ, literally ‘caused his son to pass through the fire,’ Swete διῆγεν πυρί) denotes Canaanite-Phoenician child sacrifice (2 Chr 28:3 makes it plural and explicit: ‘burned his sons in the fire in the Valley of Ben-hinnom’), an abomination (locked תּוֹעֵבָה H8441) expressly forbidden in Torah (Lev 18:21; Deut 12:31; 18:10) and later repeated by Manasseh (21:6) before Josiah abolished Topheth (23:10). Hiphil הוֹרִישׁ (יָרַשׁ H3423, ‘dispossessed/drove out’) frames Ahaz as undoing the moral basis of Israel’s inheritance of the land."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2KI-16-P1",
+      "is_poetry": false,
+      "analytical": "And he sacrificed and burned-incense on the high-places and upon the hills and under every luxuriant tree.",
+      "literary": "He offered sacrifices and sent up incense at the high places, upon the hills, and beneath every leafy green tree.",
+      "dynamic": "He offered sacrifices and burned incense at the high places, on the hilltops, and under every spreading green tree.",
+      "exegetical_note": "Unlike previous Judean kings who merely tolerated popular high-place worship (14:4; 15:4, 35), Ahaz personally led it (Piel וַיְזַבֵּחַ וַיְקַטֵּר, H2076/H6999). Honors locked בָּמָה (H1116, ‘high-place / high place,’ overriding automated gloss ‘battle-fields’). The triad ‘high places, hills, and under every luxuriant/leafy tree’ (עֵץ רַעֲנָן H7488, Swete ξύλου ἀλσώδους) echoes the Deuteronomic prohibition of Canaanite fertility shrines (Deut 12:2; compare 1 Kgs 14:23; Jer 2:20)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2KI-16-P1",
+      "is_poetry": false,
+      "analytical": "At-that-time Rezin king of Aram and Pekah son of Remaliah, king of Israel, came-up to Jerusalem for the war; and they besieged Ahaz, but they were not able to prevail-in-battle.",
+      "literary": "Then Rezin king of Aram and Pekah son of Remaliah, king of Israel, marched up against Jerusalem for battle. They laid siege to Ahaz, yet could not prevail against him.",
+      "dynamic": "At that time Rezin king of Aram and Pekah son of Remaliah, king of Israel, marched against Jerusalem to attack it. They laid siege to Ahaz, but they could not overcome him.",
+      "exegetical_note": "Adverb אָז + Qal yiqtol יַעֲלֶה marks narrative past time (‘at that time ... came up’), recounting the Syro-Ephraimite invasion of c. 734–733 BCE (compare Isa 7:1, nearly verbatim!). Seeking to coerce Judah into an anti-Assyrian coalition and depose the Davidic house in favor of ‘the son of Tabeel’ (Isa 7:6), Rezin and Pekah besieged Jerusalem (וַיָּצֻרוּ, צוּר H6696). Niphal infinitive לְהִלָּחֵם (לָחַם H3898, literally ‘to fight’) here has resultative force (‘to fight successfully / conquer / breach the city’; compare Isa 7:1)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2KI-16-P1",
+      "is_poetry": false,
+      "analytical": "At that time Rezin king of Aram restored Elath to Aram and drove-out the Judeans from Eloth; and Edomites came to Elath and dwelt there until this day.",
+      "literary": "At that time Rezin king of Aram won back Elath for Aram and expelled the Judeans from Eloth. Then the Edomites entered Elath, and there they live to this day.",
+      "dynamic": "At that time Rezin king of Aram recovered Elath for Aram and drove the people of Judah out of Eloth. Then the Edomites moved into Elath and have lived there to this day.",
+      "exegetical_note": "MASORETIC KETIV/QERE & DALET/RESH CRUX: Ketiv וארמים (‘and Arameans,’ with resh, where WLC carries a manuscript note recording that the Leningrad Codex reads these consonants differently from the printed BHS Ketiv וארומים) vs. Qere וַאֲדוֹמִים (‘and Edomites,’ with dalet, agreeing with Swete καὶ Ἰδουμαῖοι). Primary tiers follow the Masoretic Qere. Because Elath/Eloth (אֵילַת / אֵילוֹת H359, 3× here—strictly overriding the erroneous automated gloss ‘grove of lofty trees’) lay far south on the Red Sea border of Edom rather than Damascus, many textual scholars note that the same graphic dalet/resh (ד/ר) confusion likely affected the first half of the verse as well (MT ‘Rezin king of Aram ... to Aram,’ Swete Συρίας ... τῇ Συρίᾳ, vs. an original Edomite recovery during the Syro-Ephraimite crisis, compare 2 Chr 28:17). Notably, הַיְהוּדִים (‘the Judeans / men of Judah,’ H3064) makes its chronologically earliest canonical appearance here. Piel וַיְנַשֵּׁל (נָשַׁל H5394) vividly means ‘cleared out / expelled.’"
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2KI-16-P1",
+      "is_poetry": false,
+      "analytical": "And Ahaz sent messengers to Tiglath-pileser king of Assyria, saying, “Your servant and your son [am] I! Come-up and save me from [the] palm [grasp] of [the] king of Aram and from [the] palm [grasp] of [the] king of Israel, who [are] rising-up against me.”",
+      "literary": "So Ahaz dispatched messengers to Tiglath-pileser king of Assyria, declaring, “I am your servant and your son. Come up and deliver me from the grasp of the king of Aram and from the grasp of the king of Israel, who have risen against me.”",
+      "dynamic": "So Ahaz sent messengers to Tiglath-pileser king of Assyria with this plea: “I am your servant and your son. Come up and rescue me from the grasp of the king of Aram and the king of Israel, who are attacking me.”",
+      "exegetical_note": "WLC paragraph start (second of 2 in ch. 16). Rejecting Isaiah’s call to trust Yahweh alone (Isa 7:4–12), Ahaz formally submits Judah to Assyrian imperial suzerainty using the exact diplomatic treaty idiom of ancient Near Eastern vassalage: עַבְדְּךָ וּבִנְךָ אָנִי (‘Your servant and your son am I,’ Swete Δοῦλός σου καὶ υἱός σου ἐγώ)—a tragic theological reversal of the Davidic covenant, in which Judah’s king was Yahweh’s adopted ‘son’ and ‘servant’ (2 Sam 7:14; Ps 2:7). Notice MT spells the Assyrian king’s name defectively here as תִּגְלַת פְּלֶסֶר (without aleph, versus תִּגְלַת פִּלְאֶסֶר in 15:29 and 16:10). Hiphil imperative וְהוֹשִׁעֵנִי (‘and save/deliver me,’ יָשַׁע H3467) appeals to Assyria as savior in place of Yahweh."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2KI-16-P1",
+      "is_poetry": false,
+      "analytical": "And Ahaz took the silver and the gold found in [the] house of YHWH and in [the] treasuries of [the] house of the king, and sent to [the] king of Assyria a bribe [present].",
+      "literary": "Ahaz took the silver and gold found in the house of Yahweh and in the royal palace treasuries, and sent it as a bribe to the king of Assyria.",
+      "dynamic": "Ahaz took the silver and gold found in the temple of Yahweh and in the treasuries of the royal palace and sent it as a bribe to the king of Assyria.",
+      "exegetical_note": "Contains H3068 #3 of 6 (יְהוָה). Stripping the temple and palace treasuries follows the desperate pattern of Asa (1 Kgs 15:18) and Joash (2 Kgs 12:18 [MT 12:19]). The narrator’s barbed word choice שֹׁחַד (H7810, ‘bribe / political inducement,’ softened by Swete to δῶρα ‘gifts’ and attested independently in Tiglath-pileser III’s Nimrud tribute list of gold and silver from Jehoahaz of Judah) underscores the moral bankruptcy of buying foreign imperial protection with Yahweh’s own sacred treasures."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2KI-16-P1",
+      "is_poetry": false,
+      "analytical": "And [the] king of Assyria listened to him; and [the] king of Assyria went-up to Damascus and captured it, and exiled it to Kir, and Rezin he put-to-death.",
+      "literary": "The king of Assyria complied. He marched against Damascus, captured the city, exiled its people to Kir, and executed Rezin.",
+      "dynamic": "The king of Assyria agreed. He marched against Damascus, captured the city, deported its people to Kir, and executed Rezin.",
+      "exegetical_note": "Records the fall of Aram-Damascus to Tiglath-pileser III in 732 BCE, ending the Aramean kingdom as an independent power and fulfilling the prophecy of Amos 1:5 that the people of Aram would go into exile to Kir (קִירָה with directional he, H7024—the Arameans’ ancestral homeland according to Amos 9:7; omitted by Swete LXX). Although Damascus fell and Rezin was executed (fronted object וְאֶת־רְצִין הֵמִית), 2 Chr 28:20–21 notes that Tiglath-pileser ultimately afflicted Ahaz rather than helping him, permanently entangling Judah in Assyrian vassalage."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2KI-16-P2",
+      "is_poetry": false,
+      "analytical": "And King Ahaz went to meet Tiglath-pileser king of Assyria at Damascus, and he saw the altar which [was] in Damascus; and King Ahaz sent to Uriah the priest [the] likeness of the altar and its pattern according-to all its workmanship.",
+      "literary": "When King Ahaz traveled to Damascus to meet Tiglath-pileser king of Assyria, he noticed the altar standing there and sent Uriah the priest a likeness of the altar, along with a pattern for every part of its craftsmanship.",
+      "dynamic": "Then King Ahaz went to Damascus to meet Tiglath-pileser king of Assyria. While there, he saw an altar in Damascus and sent Uriah the priest a likeness of the altar along with detailed plans for every part of its construction.",
+      "exegetical_note": "Summoned to conquered Damascus as a vassal to swear fealty before Tiglath-pileser III (732 BCE), Ahaz saw an impressive Syrian or Assyrian-style altar (הַמִּזְבֵּחַ, locked H4196; note the rare MT spelling דּוּמֶּשֶׂק alongside standard דַּמָּשֶׂק within the same verse!). He dispatched to Uriah the priest (אוּרִיָּה הַכֹּהֵן, likely the high priest cited as a reliable witness in Isa 8:2) both its visual likeness (דְּמוּת, locked H1823, Swete τὸ ὁμοίωμα) and its technical architectural blueprint (תַּבְנִיתוֹ H8403, the exact Sinai word used for Yahweh’s divinely revealed tabernacle pattern in Exod 25:9, 40—a biting theological irony that Ahaz replaces God’s תַּבְנִית with a foreign prototype!)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2KI-16-P2",
+      "is_poetry": false,
+      "analytical": "And Uriah the priest built the altar according-to all that King Ahaz had sent from Damascus; thus Uriah the priest did before [the] coming of King Ahaz from Damascus.",
+      "literary": "So Uriah the priest constructed the altar, following every directive King Ahaz had sent from Damascus; thus Uriah the priest had it built before King Ahaz returned from Damascus.",
+      "dynamic": "Uriah the priest built the altar strictly following every instruction King Ahaz had sent from Damascus, finishing it before King Ahaz returned from Damascus.",
+      "exegetical_note": "Highlights the compliant speed of the Jerusalem priesthood under royal pressure: עַד־בּוֹא (‘until the coming of’ = ‘before the arrival of’) emphasizes that the new altar stood completely ready upon Ahaz’s return. Swete LXX (Codex Vaticanus) omits the entire second clause כֵּן עָשָׂה אוּרִיָּה הַכֹּהֵן עַד־בּוֹא הַמֶּלֶךְ־אָחָז מִדַּמָּשֶׂק through classic scribal homoioteleuton jumping from the first מִדַּמֶּשֶׂק (‘from Damascus’) to the second."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2KI-16-P2",
+      "is_poetry": false,
+      "analytical": "And the king came from Damascus, and the king saw the altar; and the king drew-near to the altar and went-up upon [offered-up upon] it.",
+      "literary": "When the king returned from Damascus, the king inspected the altar; the king then drew near to it and ascended upon it.",
+      "dynamic": "When the king returned from Damascus and inspected the altar, he approached it and went up onto it.",
+      "exegetical_note": "Notice the deliberate triple repetition of הַמֶּלֶךְ (‘the king’) in MT (truncated in Swete LXX), spotlighting Ahaz’s royal usurpation of priestly cultic initiative—closely paralleling Jeroboam I’s illicit ascent onto the Bethel altar in 1 Kgs 12:32–33! Cultic verb וַיִּקְרַב (קָרַב H7126, ‘drew near’ to officiate) is followed by וַיַּעַל עָלָיו (עָלָה H5927), which the morphological database tags as Hiphil (‘offered up [offerings] upon it,’ anticipating the sacrifices in v. 13), whereas its identical unpointed/pointed form without direct object matches Qal ‘ascended upon it’ (agreeing directly with Swete καὶ ἀνέβη ἐπ᾽ αὐτό and 1 Kgs 12:32–33, depicting Ahaz mounting the stepped altar platform)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2KI-16-P2",
+      "is_poetry": false,
+      "analytical": "And he sent-up-in-smoke [burned] his burnt-offering and his grain-offering, and he poured-out his drink-offering, and he dashed [the] blood of the peace-offerings which [were] his upon the altar.",
+      "literary": "He sent up his burnt offering and his grain offering in smoke, poured out his drink offering, and dashed the blood of his peace offerings upon the altar.",
+      "dynamic": "He burned his burnt offering and his grain offering, poured out his drink offering, and splashed the blood of his fellowship offerings on the altar.",
+      "exegetical_note": "Inaugurates the new Damascus-pattern altar with the full quartet of orthodox Israelite Levitical sacrifices (honoring locked עֹלָה H5930 ‘burnt offering,’ מִנְחָה H4503 ‘grain offering,’ נֶסֶךְ H5262 ‘drink offering,’ and שֶׁלֶם H8002 ‘peace/fellowship offering’). Ironically, Ahaz did not abolish Yahwistic temple ritual altogether (yet compare 2 Chr 28:24 on later closures); instead he syncretistically subordinated Solomon’s sacred architecture to a grander foreign altar design."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2KI-16-P2",
+      "is_poetry": false,
+      "analytical": "And the bronze altar which [was] before YHWH he moved from before [the] face of the house, from between the [new] altar and between [the] house of YHWH, and he placed it on [the] north side of the [new] altar.",
+      "literary": "As for the bronze altar that stood before Yahweh, he shifted it away from the front of the house—from between the new altar and the house of Yahweh—and set it on the north side of the new altar.",
+      "dynamic": "As for the bronze altar that stood before Yahweh, he moved it from the front of the temple—from between his new altar and the temple of Yahweh—and placed it on the north side of his new altar.",
+      "exegetical_note": "Contains H3068 #4–5 of 6 (2× יְהוָה). Syntax anomaly: הַמִּזְבַּח הַנְּחֹשֶׁת (‘the bronze altar,’ Solomon’s great altar of 1 Kgs 8:64; 2 Chr 4:1) attaches the definite article to both construct noun and nomen rectum. Hiphil וַיַּקְרֵב (קָרַב H7126, normally ‘brought near,’ here idiomatic ‘moved/shifted [aside]’ from before the temple facade; Swete προσήγαγεν) explains the spatial rearrangement: the new Damascus altar had initially been erected slightly east of Solomon’s bronze altar, so Ahaz displaced Solomon’s altar laterally to the north flank (עַל־יֶרֶךְ הַמִּזְבֵּחַ צָפוֹנָה, literally ‘on the thigh/side northward,’ compare Lev 1:11), leaving his own replica directly on the central axis before Yahweh’s sanctuary."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2KI-16-P2",
+      "is_poetry": false,
+      "analytical": "And King Ahaz commanded Uriah the priest, saying, “Upon the great altar burn the morning burnt-offering and the evening grain-offering, and [the] burnt-offering of the king and his grain-offering, and [the] burnt-offering of all [the] people of the land and their grain-offering and their drink-offerings; and all [the] blood of burnt-offering and all [the] blood of sacrifice upon it you shall dash. And [the] bronze altar shall be for me to inquire.”",
+      "literary": "King Ahaz then gave orders to Uriah the priest: “Upon the great altar offer up in smoke the morning burnt offering and the evening grain offering, the king’s burnt offering and grain offering, and the burnt offering of all the people of the land, with their grain offering and their drink offerings. Dash against it all the blood of every burnt offering and all the blood of every sacrifice. As for the bronze altar, it shall be mine for inquiry.”",
+      "dynamic": "Then King Ahaz gave these orders to Uriah the priest: “On the great new altar, burn the morning burnt offering and the evening grain offering, the king’s burnt offering and grain offering, and the burnt offering, grain offering, and drink offerings of all the people of the land. Splash all the blood of the burnt offerings and sacrifices against it. As for the bronze altar, it will be reserved for my personal inquiry.”",
+      "exegetical_note": "MASORETIC KETIV/QERE: Ketiv ויצוהו (‘and he commanded him,’ with redundant 3ms pronominal suffix before explicit direct object אֶת־אוּרִיָּה) vs. Qere וַיְצַוֶּה (‘and he commanded,’ without suffix, agreeing with Swete καὶ ἐνετείλατο). Primary tiers follow the Masoretic Qere. By designating the Damascus replica ‘the great altar’ (הַמִּזְבֵּחַ הַגָּדוֹל) for all daily continual sacrifices (Tamid, Exod 29:38–42; Num 28:3–8) and public offerings, Ahaz permanently marginalized Solomon’s bronze altar. Final crux: Piel infinitive construct לְבַקֵּר (בָּקַר H1239, ‘to examine/inquire/seek an oracle,’ compare Ps 27:4) indicates Ahaz kept Solomon’s demoted bronze altar either for royal divination (such as extispicy—inspecting sacrificial entrails) or for his personal deliberation on its disposal; Swete misreads the consonants as בֹּקֶר (‘morning,’ εἰς τὸ πρωί)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2KI-16-P2",
+      "is_poetry": false,
+      "analytical": "And Uriah the priest did according-to all that King Ahaz commanded.",
+      "literary": "So Uriah the priest carried out everything King Ahaz had commanded.",
+      "dynamic": "So Uriah the priest carried out everything King Ahaz had ordered.",
+      "exegetical_note": "Terse compliance notice highlighting Uriah’s unquestioning submission to royal authority—a stark contrast to High Priest Azariah’s courageous resistance to King Uzziah’s temple encroachment in 2 Chr 26:17–18."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2KI-16-P2",
+      "is_poetry": false,
+      "analytical": "And King Ahaz cut-off the side-panels of the stands and removed from upon them the basin; and the Sea he brought-down from upon the bronze oxen which [were] beneath it, and he put it upon a pavement of stones.",
+      "literary": "King Ahaz then severed the side panels from the stands and lifted the basin from them. He lowered the Sea from the bronze oxen beneath it and set it upon a stone pavement.",
+      "dynamic": "King Ahaz also cut off the side panels from the bronze stands and removed the basin from them. He took the bronze Sea down from the bronze oxen that supported it and set it on a stone pavement.",
+      "exegetical_note": "MASORETIC KETIV/QERE: Ketiv ואת (‘and [the basin],’ with superfluous prefixed waw) vs. Qere אֶת (direct object marker without waw before הַכִּיֹּר ‘the basin,’ agreeing with Swete τὸν λουτῆρα). Primary tiers follow the Masoretic Qere. Records Ahaz’s dismantling of Solomon’s celebrated bronze temple furnishings (1 Kgs 7:23–39)—stripping the ornamental side-panels (הַמִּסְגְּרוֹת H4526) from the ten wheeled stands (הַמְּכֹנוֹת H4350, transliterated by Swete as τῶν μεχωνώθ), lifting off the collective laver/basin (הַכִּיֹּר H3595), and removing the twelve bronze oxen supporting the massive molten Sea (הַיָּם H3220; notice feminine suffix תַּחְתֶּיהָ treating the Sea or bronze structure as feminine), setting it instead on a stone pavement (hapax מַרְצֶפֶת אֲבָנִים H4837)—almost certainly to melt down precious temple bronze for ongoing Assyrian tribute (v. 18)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2KI-16-P2",
+      "is_poetry": false,
+      "analytical": "And [the] covered-way [canopy] of the Sabbath which they had built in the house, and [the] outer entrance of the king, he removed [turned-away] from [the] house of YHWH because-of [the] king of Assyria.",
+      "literary": "He also dismantled from the house of Yahweh the Sabbath canopy that had been built inside the house, along with the king’s outer entrance, on account of the king of Assyria.",
+      "dynamic": "Because of the king of Assyria, he also removed from the temple of Yahweh the Sabbath canopy that had been built inside the temple and the king’s private outer entrance.",
+      "exegetical_note": "Contains H3068 #6 of 6 (יְהוָה). MASORETIC KETIV/QERE: Ketiv מיסך (orthographic yod spelling, perhaps linked to יָסַד ‘foundation,’ reflected in Swete τὸν θεμέλιον τῆς καθέδρας ‘the foundation of the seat,’ where Swete also shifts to singular ᾠκοδόμησεν ‘he built’ and ἐν οἴκῳ Κυρίου ‘in the house of the Lord’ against MT בָּנוּ בַבַּיִת ‘they had built in the house’) vs. Qere מוּסַךְ (H4329, hapax noun from סָכַךְ ‘cover/screen,’ denoting a ‘covered portico / royal canopy’ used on the Sabbath, locked שַׁבָּת H7676). Primary tiers follow the Masoretic Qere. Both the Sabbath canopy and the king’s outer ceremonial entrance (מְבוֹא הַמֶּלֶךְ הַחִיצוֹנָה) were altered or dismantled (Hiphil הֵסֵב, סָבַב H5437, ‘turned around / removed,’ Swete ἐπέστρεψεν) מִפְּנֵי מֶלֶךְ אַשּׁוּר (‘from before / because of the king of Assyria,’ Swete kaige literalism ἀπὸ προσώπου)—either to strip their precious metal cladding for Assyrian tribute or to signal visibly the diminished prestige of Judah’s vassal monarchy."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2KI-16-P2",
+      "is_poetry": false,
+      "analytical": "And [the] rest of [the] acts [words] of Ahaz which he did, [are] they not written upon [the] book of [the] chronicles [acts of the days] of [the] kings of Judah?",
+      "literary": "As for the remaining acts of Ahaz that he did, are they not written in the Book of the Chronicles of the Kings of Judah?",
+      "dynamic": "The rest of what Ahaz did during his reign is recorded in the Book of the Chronicles of the Kings of Judah.",
+      "exegetical_note": "Standard southern regnal source citation closing Ahaz’s reign, referring to the lost Judean royal annals (compare 2 Chr 28:26, which widens the archive to ‘the Book of the Kings of Judah and Israel’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2KI-16-P2",
+      "is_poetry": false,
+      "analytical": "And Ahaz lay-down with his fathers and was buried with his fathers in [the] City of David; and Hezekiah his son became-king in his place.",
+      "literary": "So Ahaz rested with his fathers and was buried beside them in the City of David; his son Hezekiah succeeded him as king.",
+      "dynamic": "Ahaz rested with his ancestors and was buried with them in the City of David, and his son Hezekiah became king in his place.",
+      "exegetical_note": "Closes Ahaz’s dark reign (c. 715 BCE) and introduces his reforming son Hezekiah (חִזְקִיָּהוּ H2396, ‘Yahweh has strengthened’; Swete Ἑζεκίας, omitting the second עִם־אֲבֹתָיו ‘with his fathers’), whose faithful reign dominates chs. 18–20 right after the tragic account of Samaria’s fall in ch. 17. Note that 2 Chr 28:27 adds that because of Ahaz’s apostasy he was buried in Jerusalem rather than inside the tombs of the kings of Israel."
+    }
+  ]
+}

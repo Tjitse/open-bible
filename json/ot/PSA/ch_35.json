@@ -1,0 +1,281 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 35,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-35-P1",
+      "title": "Summons to the Divine Warrior and Vow of Exultation",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "PSA-35-P2",
+      "title": "False Witnesses, Unrequited Compassion, and Vow of Public Praise",
+      "start_verse": 11,
+      "end_verse": 18
+    },
+    {
+      "id": "PSA-35-P3",
+      "title": "Plea Against Malicious Gloating and Final Vow of Constant Praise",
+      "start_verse": 19,
+      "end_verse": 28
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-35-P1",
+      "is_poetry": true,
+      "analytical": "Of David.\nContend, YHWH, with my contenders;\nfight against those-fighting me.",
+      "literary": "Of David.\nOppose, Yahweh, all who oppose my cause;\nmake war on those who war against me.",
+      "dynamic": "By David.\nTake up my case, Yahweh, against those who oppose me;\nfight against everyone who attacks me.",
+      "exegetical_note": "Masoretic paragraph start; inline-heading poetic verse (MT 35:1–28 = EV 35:1–28, 1:1, with English versions placing the heading above v. 1; Swete 34:1–28). Three-part forensic and warrior lament (vv. 1–10, 11–18, 19–28, each closing in a vow of praise) containing 8 occurrences of יְהוָה (vv. 1, 5, 6, 9, 10, 22, 24, 27; 1st of 8× here) and 3 of אֲדֹנָי (vv. 17, 22, 23; Masoretic paseq after לְדָוִד). Opens with two cognate legal-military wordplays: imperative רִיבָה (רִיב, ‘contend, plead a legal cause,’ H7378, forming an inclusio with לְרִיבִי in v. 23) over rare noun יְרִיבַי (‘my adversaries/contenders,’ H3401, 3× OT: here, Isa 49:25, and Jer 18:19), paired with Qal imperative לְחַם and participle לֹחֲמָי from BDB לָחַם I (‘fight, wage battle,’ H3898a, 171× OT, distinct from לָחַם II ‘eat’). Swete 34:1 (Τῷ Δαυείδ. Δίκασον, Κύριε, τοὺς ἀδικοῦντάς με, πολέμησον τοὺς πολεμοῦντάς με·)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-35-P1",
+      "is_poetry": true,
+      "analytical": "Grasp [small-]shield and large-shield,\nand rise-up in my help!",
+      "literary": "Seize both small shield and tall shield,\nand rise in my defense!",
+      "dynamic": "Grasp your hand-shield and body-shield,\nand stand up to come to my rescue!",
+      "exegetical_note": "Swete 34:2 (ἐπιλαβοῦ ὅπλου καὶ θυρεοῦ, καὶ ἀνάστηθι εἰς βοήθειάν μοι·). Summons Yahweh as Divine Warrior (Exod 15:3) with Hiphil imperative הַחֲזֵק (חָזַק, ‘grasp firmly, seize,’ H2388) over both defensive shields—the round hand-shield מָגֵן (‘buckler/shield,’ H4043) and the full-body shield צִנָּה (BDB צִנָּה III, ‘large body-shield,’ H6793c, 20× OT, distinct from צִנָּה I ‘hook’ and צִנָּה II ‘coolness’)—paired with paragogic imperative וְקוּמָה (קוּם, ‘arise, stand up,’ H6965) בְּעֶזְרָתִי (‘in/as my help,’ beth essentiae, H5833)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-35-P1",
+      "is_poetry": true,
+      "analytical": "And draw [bare] [a] spear and bar [the way] to meet my pursuers;\nsay to my soul, “Your salvation [am] I.”",
+      "literary": "Bare your spear and block the path of my pursuers;\ntell my soul, “I am your deliverance.”",
+      "dynamic": "Draw your spear and block the path of those hunting me down;\nspeak to my heart and assure me, “I am your Savior.”",
+      "exegetical_note": "Swete 34:3 (ἔκχεον ῥομφαίαν καὶ σύνκλεισον ἐξ ἐναντίας τῶν καταδιωκόντων με· εἰπὸν τῇ ψυχῇ μου Σωτηρία σου ἐγώ εἰμι.). Hiphil imperative וְהָרֵק (רִיק, ‘empty out, unsheathe, bare,’ H7324, 19× OT) governs חֲנִית (‘spear,’ H2595), followed by MT Qal imperative וּסְגֹר (BDB סָגַר I, ‘shut, close, bar the way,’ H5462, matching Swete σύνκλεισον; several modern Hebraists alternatively read a rare weapon noun ‘javelin/battle-axe,’ comparing Greek sagaris, to balance the two shields of v. 2). Colon 2 features a genuine 2fs pronominal suffix on יְשֻׁעָתֵךְ (‘your salvation,’ H3444), because Yahweh is entreated to address the psalmist’s grammatically feminine נֶפֶשׁ (‘soul,’ H5315) directly."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-35-P1",
+      "is_poetry": true,
+      "analytical": "Let them be-ashamed and humiliated—those-seeking my life [soul];\nlet them be-turned backward and abashed—those-plotting my harm.",
+      "literary": "May shame and disgrace overtake those hunting my life;\nmay those who scheme my harm recoil in humiliation.",
+      "dynamic": "May everyone trying to take my life be disgraced and humiliated;\nmay those plotting my downfall be forced back in utter shame.",
+      "exegetical_note": "Swete 34:4 (αἰσχυνθείησαν καὶ ἐντραπείησαν οἱ ζητοῦντες τὴν ψυχήν μου, ἀποστραφείησαν εἰς τὰ ὀπίσω καὶ καταισχυνθείησαν οἱ λογιζόμενοί μοι κακά.). Imprecatory prayer closely paralleling Ps 40:15 (and Ps 70:3) and echoed in v. 26: pairs יֵבֹשׁוּ וְיִכָּלְמוּ (בּוּשׁ ‘be ashamed,’ H954 + Niphal כָּלַם ‘be humiliated,’ H3637) against מְבַקְשֵׁי נַפְשִׁי (‘those seeking my life’) with Niphal יִסֹּגוּ אָחוֹר (סוּג, ‘be turned back,’ H5472) and וְיַחְפְּרוּ (BDB חָפֵר II, ‘be abashed, disgraced,’ H2659) against חֹשְׁבֵי רָעָתִי (‘those devising my harm/ruin,’ H2803 + H7451)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-35-P1",
+      "is_poetry": true,
+      "analytical": "Let them be like chaff before [the] wind,\nwith [the] angel of YHWH thrusting [them away].",
+      "literary": "Let them blow like chaff in the rushing wind,\nwith Yahweh’s angel thrusting them headlong.",
+      "dynamic": "Scatter them like dry chaff before the wind,\nwhile Yahweh’s angel drives them far away.",
+      "exegetical_note": "Swete 34:5 (γενηθήτωσαν ὡσεὶ χνοῦς κατὰ πρόσωπον ἀνέμου, καὶ ἄγγελος Κυρίου ἐκθλίβων αὐτούς·). 2nd of 8× H3068 in ch. 35. Recalls the threshing-floor image of Ps 1:4 (כְּמֹץ, ‘like chaff,’ H4671, 8× OT + לִפְנֵי־רוּחַ, ‘before the wind’) while dramatically inverting Ps 34:8: the same מַלְאַךְ יְהוָה (‘angel of Yahweh,’ H4397 + H3068) who encamps to guard the righteous becomes an active pursuer thrusting the wicked away (Qal participle דּוֹחֶה, דָּחָה ‘push, thrust down,’ H1760a, recurring in Pual at Ps 36:13)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-35-P1",
+      "is_poetry": true,
+      "analytical": "Let their way be darkness and slipperiness,\nwith [the] angel of YHWH pursuing them.",
+      "literary": "May their road turn dark and slick beneath them,\nwith Yahweh’s angel pressing in pursuit.",
+      "dynamic": "Make their escape route pitch-dark and treacherous underfoot,\nwhile the angel of Yahweh chases them down.",
+      "exegetical_note": "Swete 34:6 (γενηθήτω ἡ ὁδὸς αὐτῶν σκότος καὶ ὀλίσθημα, καὶ ἄγγελος Κυρίου καταδιώκων αὐτούς.). 3rd of 8× H3068 in ch. 35. Reverses the hunt of v. 3: those who were רֹדְפָי (‘my pursuers’) now find מַלְאַךְ יְהוָה רֹדְפָם (‘the angel of Yahweh pursuing them,’ רָדַף H7291) along a path of חֹשֶׁךְ וַחֲלַקְלַקּוֹת (‘darkness and slippery places,’ H2822 + rare abstract plural חֲלַקְלַקָּה H2519, 4× OT: here, Jer 23:12, Dan 11:21, and Dan 11:34)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-35-P1",
+      "is_poetry": true,
+      "analytical": "For without-cause they hid for me [the] pit of their net;\nwithout-cause they dug [it] for my life [soul].",
+      "literary": "For without cause they hid their net over a pit for me;\nwithout cause they dug a snare for my life.",
+      "dynamic": "For they had no reason to conceal a pit and net to trap me;\nthey had no cause to dig a deadly trap for my life.",
+      "exegetical_note": "Swete 34:7 (ὅτι δωρεὰν ἔκρυψάν μοι διαφθορὰν παγίδος αὐτῶν, μάτην ὠνείδισαν τὴν ψυχήν μου.). Emphatic doubled adverb חִנָּם (‘without cause, gratuitously,’ H2600, recurring at v. 19) asserts total innocence against hunters’ traps (cf. Ps 7:16; 9:16). In MT, שַׁחַת (‘pit,’ H7845; rendered διαφθορὰν ‘destruction’ by Swete) stands in construct with רִשְׁתָּם (‘their net,’ H7568) in colon 1 while Qal חָפְרוּ (BDB חָפַר I, ‘dig,’ H2658, distinct from חָפֵר II ‘be ashamed’ in v. 4; Swete ὠνείδισαν ‘reproached’ reflects חֵרְפוּ) leaves ‘pit’ poetically implied in colon 2."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-35-P1",
+      "is_poetry": true,
+      "analytical": "Let ruin come-upon him [which] he does not know,\nand let his net which he hid capture him;\ninto ruin let him fall into it!",
+      "literary": "Let unforeseen ruin overtake him;\nlet the net he concealed ensnare him—\ninto ruin let him fall!",
+      "dynamic": "May sudden disaster ambush him without warning;\nmay the very net he hid spring shut around him—\nmay he plunge headlong into his own ruin!",
+      "exegetical_note": "Swete 34:8 (ἐλθέτω αὐτοῖς παγὶς ἣν οὐ γινώσκουσιν, καὶ ἡ θήρα ἣν ἔκρυψαν συλλαβέτω αὐτούς, καὶ ἐν τῇ παγίδι πεσοῦνται ἐν αὐτῇ.). Tricolon marked by ole-weyored and athnach shifting abruptly from plural foes (v. 7) to a distributive singular representative (3ms suffixes throughout MT, pluralized in Swete). Framed by doubled שׁוֹאָה (‘ruin, sudden devastation,’ H7722b, 11× OT; cf. masculine plural מִשֹּׁאֵיהֶם in v. 17) around the talionic reversal of v. 7: the very רֶשֶׁת (‘net’) he concealed (טָמַן) seizes him (תִּלְכְּדוֹ, לָכַד H3920)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-35-P1",
+      "is_poetry": true,
+      "analytical": "And my soul will exult in YHWH;\nit will rejoice in his salvation.",
+      "literary": "Then my whole soul will exult in Yahweh,\ntaking glad delight in his salvation.",
+      "dynamic": "Then my whole being will burst with joy in Yahweh\nand celebrate the deliverance he brings.",
+      "exegetical_note": "Swete 34:9 (ἡ δὲ ψυχή μου ἀγαλλιάσεται ἐπὶ τῷ κυρίῳ, τερφθήσεται ἐπὶ τῷ σωτηρίῳ αὐτοῦ.). 4th of 8× H3068 in ch. 35. Compact five-word vow of joy concluding the first movement (vv. 1–10) by echoing the exact keywords of v. 3 (נַפְשִׁי ‘my soul’ + יְשׁוּעָתוֹ ‘his salvation,’ H3444) with synonymous feminine yiqtols תָּגִיל (גִּיל, ‘exult,’ H1523) and תָּשִׂישׂ (שׂוּשׂ, ‘rejoice,’ H7797)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-35-P1",
+      "is_poetry": true,
+      "analytical": "All my bones will say, “YHWH, who [is] like you—\ndelivering [the] afflicted-one from [one] stronger than he,\nand [the] afflicted and needy from the one-robbing him?”",
+      "literary": "All my bones will declare, “Yahweh, who is like you,\nrescuing the afflicted from one too strong for him,\nthe afflicted and needy from the one who plunders him?”",
+      "dynamic": "Every bone in my body will cry out, “Yahweh, who can compare with you?\nYou rescue the helpless from oppressors far stronger than they are,\nand save the poor and needy from those who rob them!”",
+      "exegetical_note": "Swete 34:10 (πάντα τὰ ὀστᾶ μου ἐροῦσιν Κύριε, τίς ὅμοιός σοι; ῥυόμενος πτωχὸν ἐκ χειρὸς στερεωτέρων αὐτοῦ, καὶ πτωχὸν καὶ πένητα ἀπὸ τῶν διαρπαζόντων αὐτόν.). 5th of 8× H3068 in ch. 35 (Masoretic paseq after עַצְמוֹתַי; ole-weyored after כָמוֹךָ, athnach after מִמֶּנּוּ). Personifies the psalmist’s whole physical frame (כָּל עַצְמוֹתַי, ‘all my bones,’ H6106) to sing the incomparable cry of the Song of the Sea (יְהוָה מִי כָמוֹךָ, cf. Exod 15:11), praising Yahweh as Hiphil מַצִּיל (‘deliverer,’ נָצַל H5337) of the עָנִי (‘afflicted/poor,’ H6041) and אֶבְיוֹן (‘needy,’ H34) from גֹּזְלוֹ (‘the one robbing him,’ גָּזַל H1497). Ambiguous מִמֶּנּוּ is unambiguously 3ms (‘than he,’ matching Swete αὐτοῦ), not 1cp."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-35-P2",
+      "is_poetry": true,
+      "analytical": "Witnesses of violence rise-up;\n[things] which I did not know they ask me.",
+      "literary": "Witnesses of malice take the stand;\nthey question me on matters wholly unknown to me.",
+      "dynamic": "Ruthless false witnesses step forward to testify;\nthey interrogate me about crimes I know nothing about.",
+      "exegetical_note": "Swete 34:11 (ἀναστάντες μάρτυρες ἄδικοι ἃ οὐκ ἐγίνωσκον ἐπηρώτων με·). Opens the second lament movement (vv. 11–18) in a courtroom scene where perjurers—עֵדֵי חָמָס (‘witnesses of violence/malice,’ H5707 + H2555, exact technical phrase from Exod 23:1 and Deut 19:16)—rise up (יְקוּמוּן with archaic paragogic nun, קוּם H6965) and cross-examine (יִשְׁאָלוּנִי, שָׁאַל H7592) the innocent defendant over fabricated accusations."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-35-P2",
+      "is_poetry": true,
+      "analytical": "They repay me evil in-place-of good—\nbereavement to my soul.",
+      "literary": "They pay me back evil in return for good,\nleaving my soul utterly bereft.",
+      "dynamic": "They pay me back with cruelty for every kindness I showed,\nleaving my life empty and desolate.",
+      "exegetical_note": "Swete 34:12 (ἀνταπεδίδοσάν μοι πονηρὰ ἀντὶ καλῶν, καὶ ἀτεκνίαν τῇ ψυχῇ μου·). Piel יְשַׁלְּמוּנִי (שָׁלַם, ‘repay, requite,’ H7999) exposes stark ingratitude (רָעָה תַּחַת טוֹבָה, ‘evil in place of good,’ cf. 1 Sam 25:21; Ps 38:21), summed up in the poignant rare noun שְׁכוֹל (‘bereavement, childless desolation,’ H7908, occurring only 3× OT: here, Isa 47:8, and Isa 47:9; Swete ἀτεκνίαν)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-35-P2",
+      "is_poetry": true,
+      "analytical": "Yet I—in their being-sick, my garment [was] sackcloth;\nI afflicted [humbled] with fasting my soul,\nand my prayer upon my bosom kept-returning.",
+      "literary": "Yet when they were sick, I put on sackcloth;\nI humbled my soul with fasting,\nand my prayer returned upon my own bosom.",
+      "dynamic": "Yet whenever they fell ill, I dressed in rough mourning cloth;\nI humbled myself with fasting,\nand prayed with my head bowed deep upon my chest.",
+      "exegetical_note": "Swete 34:13 (ἐγὼ δὲ ἐν τῷ αὐτοὺς παρενοχλεῖν μοι ἐνεδυόμην σάκκον, καὶ ἐταπείνουν ἐν νηστίᾳ τὴν ψυχήν μου, καὶ ἡ προσευχή μου εἰς κόλπον μου ἀποστραφήσεται.). Emphatic contrast וַאֲנִי (‘Yet as for me,’ marked with Masoretic paseq) recalls past solidarity during their illness (בַּחֲלוֹתָם, חָלָה ‘be sick,’ H2470; Swete reads παρενοχλεῖν ‘harass/trouble’) through שָׂק (‘sackcloth,’ H8242) and Piel עִנֵּיתִי בַצּוֹם נַפְשִׁי (BDB עָנָה III, ‘humble, afflict oneself,’ H6031b, technical idiom for penitential fasting in Lev 16:29; Isa 58:3, distinct from עָנָה II ‘be occupied’). Closing clause וּתְפִלָּתִי עַל־חֵיקִי תָשׁוּב (‘my prayer kept returning upon my bosom,’ H8605 + H2436) evokes either humble prayer whispered with head bowed onto the chest or an unrequited blessing returning to rest on the intercessor (cf. Matt 10:13)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-35-P2",
+      "is_poetry": true,
+      "analytical": "Like [for] a friend, like [for] a brother to me, I walked-about;\nlike [one] mourning [a] mother, darkened [in-grief] I bowed-low.",
+      "literary": "I went about as though mourning a friend or a brother;\nbowed low in dark grief like one mourning a mother.",
+      "dynamic": "I paced about grieving as I would for a dear friend or brother;\nI bowed low in dark sorrow, like a child mourning a mother.",
+      "exegetical_note": "Swete 34:14 (ὡς πλησίον, ὡς ἀδελφὸν ἡμέτερον, οὕτως εὐηρέστουν· ὡς πενθῶν καὶ σκυθρωπάζων οὕτως ἐταπεινούμην.). Continues the poignant retrospective with Hithpael הִתְהַלָּכְתִּי (‘I paced/walked about,’ H1980) as for a רֵעַ (‘close friend,’ H7453) or אָח (‘brother,’ H251), climaxing in כַּאֲבֶל־אֵם (‘like one mourning a mother,’ H57 + H517), participle קֹדֵר (‘darkened, dressed in somber mourning,’ קָדַר H6937; cf. Ps 38:7), and Qal שַׁחוֹתִי (שָׁחַח, ‘bow down low,’ H7817)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-35-P2",
+      "is_poetry": true,
+      "analytical": "Yet at my stumbling they rejoiced and gathered-together;\nthere gathered against me smitten-ones [smiters]—and I did not know [them];\nthey tore [at me] and did not keep-silent.",
+      "literary": "Yet when I stumbled, they rejoiced and gathered in glee;\nassailants I did not even know gathered against me,\ntearing at me without ceasing.",
+      "dynamic": "Yet the moment I stumbled, they cheered and crowded together;\nattackers I did not even recognize mobbed me,\nslashing at me relentlessly without stopping.",
+      "exegetical_note": "Swete 34:15 (καὶ κατ᾽ ἐμοῦ ηὐφράνθησαν καὶ συνήχθησαν, συνήχθησαν ἐπ᾽ ἐμὲ μάστιγες καὶ οὐκ ἔγνων, διεσχίσθησαν καὶ οὐ κατενύγησαν·). Tricolon (ole-weyored and athnach) contrasting v. 14’s loyalty with cruel betrayal at בְּצַלְעִי (צֶלַע, ‘limping, stumbling,’ H6761, 3× OT: here, Ps 38:18, and Jer 20:10, distinct from צֵלָע ‘rib’ H6763). Rare OT hapax legomenon נֵכִים (נֵכֶה, BDB H5222, 1× OT, lit. ‘smitten ones’ or ‘smiters/assailants’ from נָכָה; Swete μάστιγες, ‘scourges’) crowd in (doubled Niphal נֶאֶסְפוּ, H622) and tear slanderously (קָרְעוּ, H7167) without ceasing (לֹא־דָמּוּ, BDB דָּמַם I ‘be silent, still, cease,’ H1826a, distinct from דָּמַם II ‘wail’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-35-P2",
+      "is_poetry": true,
+      "analytical": "Like godless-ones, mockers for [a] cake,\ngnashing against me [with] their teeth.",
+      "literary": "Like godless buffoons who mock for a cake,\nthey gnash their teeth against me.",
+      "dynamic": "Like shameless parasites who jeer for a free meal,\nthey bare and grind their teeth at me.",
+      "exegetical_note": "Swete 34:16 (ἐπείρασάν με, ἐξεμυκτήρισάν με μυκτηρισμόν, ἔβρυξαν ἐπ᾽ ἐμὲ τοὺς ὀδόντας αὐτῶν.). Notorious lexical crux combining חַנְפֵי (חָנֵף, ‘profane, godless,’ H2611, 13× OT and sole occurrence in Psalms) with rare לַעֲגֵי (לָעֵג, ‘mocking,’ H3934, 2× OT: here and Isa 28:11) and מָעוֹג (‘cake, flat loaf,’ H4580, 2× OT: here and 1 Kgs 17:12)—literally ‘godless cake-mockers,’ vividly depicting sycophantic table-parasites or court buffoons mocking for a free meal (Swete reads a variant verbal sequence: ‘they tested me, they sneered at me with sneering’). Colon 2 uses Qal infinitive absolute חָרֹק (חָרַק, ‘gnash/grind teeth,’ H2786, 5× OT) with finite verbal force and archaic poetic 3mp suffix שִׁנֵּימוֹ (‘their teeth,’ H8127)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-35-P2",
+      "is_poetry": true,
+      "analytical": "Lord, how-long will you look-on?\nBring-back my soul from their ravages,\nfrom young-lions my only-one [precious life]!",
+      "literary": "Lord, how long will you simply watch?\nPull my soul back from their ravages,\nmy one precious life from these young lions!",
+      "dynamic": "Lord, how much longer will you just watch?\nRescue my life from their savage attacks;\nsave my one precious life from these prowling lions!",
+      "exegetical_note": "Swete 34:17 (Κύριε, πότε ἐπόψῃ; ἀποκατάστησον τὴν ψυχήν μου ἀπὸ τῆς κακουργίας αὐτῶν, ἀπὸ λεόντων τὴν μονογενῆ μου.). Tricolon (ole-weyored and athnach) opening with reverential divine title אֲדֹנָי (‘Lord,’ H136, 1st of 3× in ch. 35) and urgent lament כַּמָּה תִּרְאֶה (‘how long will you watch?’). Hiphil imperative הָשִׁיבָה (שׁוּב, ‘bring back, rescue,’ H7725) parallels נַפְשִׁי (‘my soul’) with feminine יְחִידָתִי (‘my only/precious life,’ יָחִיד H3173; Swete τὴν μονογενῆ μου, echoing Ps 22:21), threatened by rare masculine plural מִשֹּׁאֵיהֶם (שׁוֹא, ‘ravages, destructions,’ H7722a, 1× OT, cognate with שׁוֹאָה in v. 8) and כְּפִירִים (‘young lions,’ H3715)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-35-P2",
+      "is_poetry": true,
+      "analytical": "I will give-thanks to you in [a] great assembly;\namong [a] mighty people I will praise you.",
+      "literary": "Before the great assembly I will offer you thanks;\namong a mighty people I will lift your praise.",
+      "dynamic": "Then I will thank you aloud before the great congregation;\nI will praise you in the midst of a vast crowd.",
+      "exegetical_note": "Swete 34:18 (ἐξομολογήσομαί σοι, Κύριε, ἐν ἐκκλησίᾳ πολλῇ, ἐν λαῷ βαρεῖ αἰνέσω σε.). Chiastic vow of public thanksgiving concluding the second movement (vv. 11–18; closely paralleling Ps 22:23, 26), framing בְּקָהָל רָב (‘in a great assembly,’ H6951 + H7227) and בְּעַם עָצוּם (‘among a mighty/numerous people,’ H5971 + H6099) between Hiphil אוֹדְךָ (יָדָה, ‘give thanks,’ H3034) and Piel אֲהַלְלֶךָּ (BDB הָלַל II, ‘praise,’ H1984b)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PSA-35-P3",
+      "is_poetry": true,
+      "analytical": "Let not my enemies of falsehood rejoice over me,\n[nor let] those-hating me without-cause pinch [wink] [the] eye.",
+      "literary": "Let not my treacherous foes gloat over me,\nnor let those who hate me without cause wink maliciously.",
+      "dynamic": "Do not let my deceitful enemies gloat over my pain,\nor let those who hate me for no reason exchange sly winks.",
+      "exegetical_note": "Swete 34:19 (μὴ ἐπιχαρείησάν μοι οἱ ἐχθραίνοντές μοι ματαίως, οἱ μισοῦντές με δωρεὰν καὶ διανεύοντες ὀφθαλμοῖς.). Opens the third movement (vv. 19–28) with negative jussive אַל extending across both cola: against אֹיְבַי שֶׁקֶר (‘my deceitful/wrongful foes,’ H341 + H8267) and שֹׂנְאַי חִנָּם (‘those who hate me without cause,’ H8130 + H2600, echoing v. 7), forbidding them to wink maliciously (יִקְרְצוּ־עָיִן, קָרַץ ‘pinch/wink,’ H7169, 5× OT; cf. Prov 6:13; 10:10). Quoted by Jesus in John 15:25 (‘Ἐμίσησάν με δωρεάν.’, shared with Ps 69:5) as fulfilled in the groundless hostility directed against him."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PSA-35-P3",
+      "is_poetry": true,
+      "analytical": "For not peace do they speak,\nbut against [the] quiet-ones of [the] land words of deceits they devise.",
+      "literary": "For they do not speak words of peace,\nbut against the quiet ones of the land they frame deceitful words.",
+      "dynamic": "They never speak words that promote peace;\ninstead, they hatch deceitful schemes against quiet, law-abiding people in the land.",
+      "exegetical_note": "Swete 34:20 (ὅτι ἐμοὶ μὲν εἰρηνικὰ ἐλάλουν, καὶ ἐπ᾽ ὀργῇ δόλους διελογίζοντο·). Exposes the adversaries’ hostility toward שָׁלוֹם (‘peace,’ H7965) and toward רִגְעֵי־אֶרֶץ (‘the quiet/peaceful ones of the land,’ containing OT hapax legomenon רָגֵעַ, H7282, 1× OT; Swete misreads ἐπ᾽ ὀργῇ ‘in anger,’ linking it to רֹגֶז/רָגַז, and omits MT’s negative לֹא in colon 1). Closes with archaic paragogic nun on יַחֲשֹׁבוּן (חָשַׁב, ‘devise, plot,’ H2803) over דִּבְרֵי מִרְמוֹת (‘words of deceits,’ H1697 + H4820)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PSA-35-P3",
+      "is_poetry": true,
+      "analytical": "And they opened-wide against me their mouth;\nthey said, “Aha, aha!\nOur eye has seen [it]!”",
+      "literary": "Wide they open their mouths against me;\nthey crow, “Aha, aha!\nOur own eyes have seen it!”",
+      "dynamic": "They gape wide-mouthed with sneers against me,\njeering, “Aha, aha!\nWe saw it with our very own eyes!”",
+      "exegetical_note": "Swete 34:21 (καὶ ἐπλάτυναν ἐπ᾽ ἐμὲ τὸ στόμα αὐτῶν, εἶπαν Εὖγε εὖγε, εἶδαν οἱ ὀφθαλμοὶ ἡμῶν.). Tricolon (ole-weyored after פִּיהֶם, Masoretic paseq between doubled הֶאָח, athnach after the second הֶאָח) dramatizing derisive triumph: Hiphil וַיַּרְחִיבוּ עָלַי פִּיהֶם (‘they widened their mouth against me,’ רָחַב H7337; cf. Ps 22:14) culminates in the gloating interjection הֶאָח הֶאָח (‘Aha, aha!’ H1889, 12× OT, 7× in Psalms, recurring in v. 25) and boastful claim רָאֲתָה עֵינֵינוּ (‘our eye has seen it,’ 3fs Qal agreeing with collective/dual עֵינֵינוּ, setting up the immediate counter-appeal רָאִיתָה יְהוָה in v. 22)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "PSA-35-P3",
+      "is_poetry": true,
+      "analytical": "You have seen [it], YHWH—do not keep-silent!\nLord, do not be-far from me!",
+      "literary": "You have seen it, Yahweh—do not keep silent!\nLord, do not stay far from me!",
+      "dynamic": "You have seen all of this, Yahweh—do not stay silent!\nLord, do not stand far away from me!",
+      "exegetical_note": "Swete 34:22 (εἶδες, Κύριε, μὴ παρασιωπήσῃς· Κύριε, μὴ ἀποστῇς ἀπ᾽ ἐμοῦ.). 6th of 8× H3068 and 2nd of 3× H136 (אֲדֹנָי) in ch. 35. Directly counters the enemies’ claim ‘our eyes have seen’ (v. 21) with emphatic plene Qal רָאִיתָה יְהוָה (‘You yourself have seen it, Yahweh,’ H7200), followed by urgent twin negative jussives אַל־תֶּחֱרַשׁ (BDB חָרֵשׁ II, ‘be silent, deaf,’ H2790b, distinct from חָרַשׁ I ‘plow/engrave’) and אֲל־תִּרְחַק (רָחַק, ‘be far off,’ H7368; Codex L points אֲל with hatef-patah before the maqqef)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "PSA-35-P3",
+      "is_poetry": true,
+      "analytical": "Rouse-yourself and awake for my justice,\nmy God and my Lord, for my cause [dispute]!",
+      "literary": "Stir yourself and awake to bring me justice,\nmy God and my Lord, to plead my cause!",
+      "dynamic": "Rouse yourself and rise up to defend my right,\nmy God and my Lord—take up my legal case!",
+      "exegetical_note": "Swete 34:23 (ἐξεγέρθητι, Κύριε, καὶ πρόσχες τῇ κρίσει μου, ὁ θεός μου καὶ ὁ κύριός μου, εἰς τὴν δίκην μου.). Twin paragogic Hiphil imperatives הָעִירָה וְהָקִיצָה (עוּר ‘rouse oneself,’ H5782 + קוּץ ‘awake,’ H6974; cf. Ps 7:7; 44:24) summon the heavenly Judge to intervene לְמִשְׁפָּטִי (‘for my justice/judgment,’ H4941) and לְרִיבִי (‘for my legal case/cause,’ H7379, closing the forensic inclusio with רִיבָה in v. 1). Intimate paired confession אֱלֹהַי וַאדֹנָי (‘my God and my Lord,’ H430 + 3rd of 3× H136 in ch. 35; Swete ὁ θεός μου καὶ ὁ κύριός μου) later echoes in Thomas’s climactic confession in John 20:28."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "PSA-35-P3",
+      "is_poetry": true,
+      "analytical": "Vindicate [Judge] me according-to your righteousness, YHWH my God,\nand let them not rejoice over me!",
+      "literary": "Vindicate me by your own righteousness, Yahweh my God,\nand do not let them gloat over me!",
+      "dynamic": "Declare me in the right according to your own justice, Yahweh my God,\nand never let my enemies gloat over me!",
+      "exegetical_note": "Swete 34:24 (κρῖνόν με, Κύριε, κατὰ τὴν δικαιοσύνην σου, Κύριε ὁ θεός μου, καὶ μὴ ἐπιχαρείησάν μοι.). 7th of 8× H3068 in ch. 35. Forensic plea שָׁפְטֵנִי (שָׁפַט, ‘judge, vindicate,’ H8199; cf. Ps 7:9; 26:1) appeals directly to Yahweh’s own covenant integrity (כְצִדְקְךָ, צֶדֶק ‘righteousness,’ H6664, recurring in vv. 27–28) and repeats the prohibition וְאַל־יִשְׂמְחוּ־לִי from v. 19."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "PSA-35-P3",
+      "is_poetry": true,
+      "analytical": "Let them not say in their heart, “Aha, our desire [soul]!”\nLet them not say, “We have swallowed him up!”",
+      "literary": "Let them not say in their hearts, “Aha, just as our soul desired!”\nLet them not say, “We have swallowed him whole!”",
+      "dynamic": "Do not let them boast to themselves, “Aha, we got just what we wanted!”\nNever let them brag, “We have swallowed him up completely!”",
+      "exegetical_note": "Swete 34:25 (μὴ εἴπαισαν ἐν καρδίαις αὐτῶν Εὖγε εὖγε τῇ ψυχῇ ἡμῶν· μηδὲ εἴπαισαν Κατεπίομεν αὐτόν.). Anaphoric negative jussives אַל־יֹאמְרוּ ... אַל־יֹאמְרוּ (‘let them not say ... let them not say’) silence two inner boasts: the terse idiomatic triumph-cry הֶאָח נַפְשֵׁנוּ (lit. ‘Aha, our soul/appetite!’ H1889 + H5315, meaning ‘just what we longed for!’) and the predatory Piel boast בִּלַּעֲנוּהוּ (בָּלַע, ‘swallow down/engulf completely,’ H1104; cf. Lam 2:16)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "PSA-35-P3",
+      "is_poetry": true,
+      "analytical": "Let them be-ashamed and abashed together, those-rejoicing at my harm;\nlet them be-clothed [with] shame and dishonor, those-magnifying [themselves] against me.",
+      "literary": "May all who rejoice at my ruin be shamed and confounded;\nmay those who magnify themselves over me be robed in shame and dishonor.",
+      "dynamic": "May everyone who celebrates my misfortune be put to shame and utter confusion;\nmay those who swagger arrogantly over me be wrapped in disgrace and humiliation.",
+      "exegetical_note": "Swete 34:26 (αἰσχυνθείησαν καὶ ἐντραπείησαν ἅμα οἱ ἐπιχαίροντες τοῖς κακοῖς μου· ἐνδυσάσθωσαν αἰσχύνην καὶ ἐντροπὴν οἱ μεγαλορημονοῦντες ἐπ᾽ ἐμέ.). Masoretic paseq after וְיַחְפְּרוּ; ole-weyored and athnach. Echoes and intensifies v. 4 (בּוּשׁ + חָפֵר + רָעָתִי) with the vivid garment metaphor יִלְבְּשׁוּ־בֹשֶׁת וּכְלִמָּה (‘be clothed with shame and dishonor,’ לָבַשׁ H3847 + H1322 + H3639; cf. Ps 109:29; 132:18). Hiphil participle הַמַּגְדִּילִים עָלָי (גָּדַל, ‘magnify oneself arrogantly against,’ H1431; Swete μεγαλορημονοῦντες, ‘talking big’) prepares the direct lexical reversal יִגְדַּל יְהוָה (‘May Yahweh be magnified!’) in v. 27."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "PSA-35-P3",
+      "is_poetry": true,
+      "analytical": "Let them ring-out-for-joy and rejoice, those-delighting-in my vindication [righteousness],\nand let them say continually, “May YHWH be-great,\nthe one-delighting-in [the] peace of his servant!”",
+      "literary": "May those who desire my vindication ring out with gladness,\nand declare without ceasing, “Magnified be Yahweh,\nwho delights in the peace of his servant!”",
+      "dynamic": "May everyone who longs to see me vindicated sing out and celebrate,\nand keep declaring, “How great is Yahweh,\nwho takes delight in the well-being of his servant!”",
+      "exegetical_note": "Swete 34:27 (ἀγαλλιάσαιντο καὶ εὐφρανθείησαν οἱ θέλοντες τὴν δικαιοσύνην μου, καὶ εἰπάτωσαν διὰ παντός Μεγαλυνθείη ὁ κύριος, οἱ θέλοντες τὴν εἰρήνην τοῦ δούλου αὐτοῦ.). 8th and final occurrence of H3068 in ch. 35 (ole-weyored and athnach). Joyful mirror-reversal of vv. 25–26: instead of enemies boasting ‘Aha!’ and magnifying themselves (v. 26), friends who delight in the psalmist’s vindication (חֲפֵצֵי צִדְקִי, H2655 + H6664) ring out in praise (יָרֹנּוּ, BDB רָנַן H7442b) and cry תָמִיד (‘continually’) יִגְדַּל יְהוָה (‘Great be Yahweh!’ H1431, echoed in Ps 40:17; 70:5), who himself delights (הֶחָפֵץ) in the שְׁלוֹם עַבְדּוֹ (‘peace/well-being of his servant,’ H7965 + H5650)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "PSA-35-P3",
+      "is_poetry": true,
+      "analytical": "And my tongue will recite [murmur] your righteousness,\nall the day your praise.",
+      "literary": "My tongue will recount your righteousness aloud,\nrepeating your praise the whole day through.",
+      "dynamic": "My tongue will speak aloud of your righteousness,\nfilling every hour of the day with your praise.",
+      "exegetical_note": "Swete 34:28 (καὶ ἡ γλῶσσά μου μελετήσει τὴν δικαιοσύνην σου, ὅλην τὴν ἡμέραν τὸν ἔπαινόν σου.). Concludes the third and final movement with a quiet, ceaseless vow of testimony (cf. Ps 71:24): Qal תֶּהְגֶּה (הָגָה, ‘murmur, meditate aloud, recite,’ H1897, 25× OT, 10× in Psalms; echoing Ps 1:2) governs both צִדְקֶךָ (‘your righteousness,’ H6664, linking vv. 24, 27, 28) and כָּל־הַיּוֹם תְּהִלָּתֶךָ (‘all the day your praise,’ H8416)."
+    }
+  ]
+}

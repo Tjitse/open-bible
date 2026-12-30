@@ -1,0 +1,242 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 33,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-33-P1",
+      "title": "The Command to Depart and Israel’s Mourning",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "EXO-33-P2",
+      "title": "The Tent of Meeting Outside the Camp",
+      "start_verse": 7,
+      "end_verse": 11
+    },
+    {
+      "id": "EXO-33-P3",
+      "title": "Moses’s Intercession for Yahweh’s Presence",
+      "start_verse": 12,
+      "end_verse": 16
+    },
+    {
+      "id": "EXO-33-P4",
+      "title": "The Promise of Yahweh’s Glory and Sovereign Grace",
+      "start_verse": 17,
+      "end_verse": 23
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-33-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, “Go, go up from here, you and the people whom you brought up from [the] land of Egypt, to the land which I swore to Abraham, to Isaac, and to Jacob, saying, ‘To your seed I will give it.’",
+      "literary": "Yahweh spoke to Moses, “Depart; go up from here, you and the people whom you have brought up out of the land of Egypt, to the land I swore to Abraham, Isaac, and Jacob, promising, ‘To your offspring I will give it.’",
+      "dynamic": "Then Yahweh told Moses, “Leave this place and lead the people you brought up from the land of Egypt toward the land I promised on oath to Abraham, Isaac, and Jacob: ‘I will give it to your offspring.’",
+      "exegetical_note": "WLC opens a paragraph break launching the crisis of divine presence that dominates Exodus 33. DIVINE-NAME AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 8× across Exodus 33 (vv. 1, 5, 7, 11, 12, 17, 19, 21); zero H430 (אֱלֹהִים), H410 (אֵל), H136 (אֲדֹנָי), H3069, or H3050 occur in ch. 33. Zero Masoretic K/Q pairs and zero poetic verses occur in ch. 33. VERIFIED QUMRAN DSS BOUNDS FOR EXODUS 33: Strictly 4QpaleoExodᵐ (4Q22, DJD IX) spans ch. 33 within its 6:25–37:16 extent; no other verified Qumran Exodus manuscript is extant in ch. 33. OSHB OVERRIDE: הָעָם (‘the people,’ H5971a) prints ‘kinsman.’ Notice that Yahweh still distances himself rhetorically from Israel—calling them ‘the people whom you brought up’ (mirroring 32:7)—while remaining completely faithful to his patriarchal oath (נִשְׁבַּעְתִּי ‘I swore,’ שָׁבַע H7650) with locked H2233 זֶרַע (‘seed’ in OAV, ‘offspring’ in OLV/ODV) and locked H776 אֶרֶץ (‘land’). Notice MT’s singular suffix לְזַרְעֲךָ (‘to your [sg.] offspring,’ recalling the promise spoken to each patriarch individually), whereas Swete LXX pluralizes to Τῷ σπέρματι ὑμῶν (‘to your [pl.] offspring’) and expands הָעָם to ὁ λαός σου (‘your people’). Yahweh’s speech continues through v. 3."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-33-P1",
+      "is_poetry": false,
+      "analytical": "And I will send before your face an angel, and I will drive out the Canaanite, the Amorite, and the Hittite, and the Perizzite, the Hivite, and the Jebusite—",
+      "literary": "I will send an angel before you, and I will drive out the Canaanites, the Amorites, the Hittites, the Perizzites, the Hivites, and the Jebusites.",
+      "dynamic": "I will send an angel ahead of you, and I will drive out the Canaanites, Amorites, Hittites, Perizzites, Hivites, and Jebusites.",
+      "exegetical_note": "OSHB OVERRIDE: הַחִוִּי (‘the Hivite,’ H2340) prints ‘villagers’ instead of the proper gentilic ethnonym. Anarthrous מַלְאָךְ (‘an angel / a messenger,’ H4397—a subordinate celestial guide contrasting with Yahweh’s own immediate presence in v. 3!) signals the terrifying concession at the heart of ch. 33: Israel will still receive the Promised Land and military victory (Piel weqatal וְגֵרַשְׁתִּי ‘and I will drive out,’ גָּרַשׁ H1644), yet without Yahweh dwelling in their midst! SWETE LXX DIVERGENCES: Swete LXX adds possessive μου (‘my angel,’ harmonizing with 32:34), shifts first-person וְגֵרַשְׁתִּי (‘I will drive out’) to second-person ἐκβαλεῖς (‘you will drive out’), and modifies the traditional six-nation list by omitting the Canaanite and inserting the Girgashite (Γεργεσαῖον)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-33-P1",
+      "is_poetry": false,
+      "analytical": "to a land flowing [with] milk and honey; for I will not go up in your midst, because a stiff-necked people [are] you, lest I consume you on the way.”",
+      "literary": "Go up to a land flowing with milk and honey; yet I will not go up in your midst, for you are a stiff-necked people, or else I might consume you along the way.”",
+      "dynamic": "Go up to a land flowing with milk and honey. However, I will not travel among you, because you are a stubborn, stiff-necked people, and I might destroy you along the way.”",
+      "exegetical_note": "OSHB OVERRIDE: עַם (‘people,’ H5971a) prints ‘kinsman.’ Syntactically, אֶל־אֶרֶץ זָבַת חָלָב וּדְבָשׁ (‘to a land flowing with milk and honey,’ echoing 3:8, 17; 13:5) resumes the destination clause of v. 1 after the parenthetical angel promise of v. 2 (Swete LXX smooths the break by supplying καὶ εἰσάξω σε ‘and I will bring you in’). Yahweh’s refusal כִּי לֹא אֶעֱלֶה בְּקִרְבְּךָ (‘for I will not go up in your midst’) exposes a devastating paradox of holiness: if the holy God dwells directly amid a stiff-necked people (עַם־קְשֵׁה־עֹרֶף, echoing 32:9), his consuming holiness will annihilate them (Piel yiqtol אֲכֶלְךָ, unusual apocopated form of כָּלָה H3615 ‘consume / make an end of’). Thus Yahweh’s threatened withdrawal is simultaneously a severe judgment and a terrible mercy. Closes Yahweh’s speech begun in v. 1."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-33-P1",
+      "is_poetry": false,
+      "analytical": "And the people heard this evil [harsh] word and mourned, and no man put his ornaments upon himself.",
+      "literary": "When the people heard this grim word, they mourned, and no one put on his ornaments.",
+      "dynamic": "When the people heard this heartbreaking news, they went into mourning, and no one wore any jewelry or finery.",
+      "exegetical_note": "TWO OSHB OVERRIDES: הָעָם (‘the people,’ H5971a) prints ‘kinsman,’ and עָלָיו (‘upon himself,’ H5921) prints ‘forasmuch as.’ Locked glossary terms שָׁמַע (‘heard,’ H8085), דָּבָר (‘word,’ H1697), and רַע (‘evil / harsh / disastrous,’ H7451) underscore Israel’s genuine shock: the Promised Land of milk and honey means nothing without Yahweh’s presence! Hithpael wayyiqtol וַיִּתְאַבָּלוּ (‘and they mourned,’ אָבַל H56) pairs with laying aside עֶדְיוֹ (‘his ornaments / finery,’ עֲדִי H5716)—the very kind of jewelry that had fueled the Golden Calf in 32:2–4! Swete LXX condenses the final clause to κατεπένθησεν ἐν πενθικοῖς (‘mourned in mourning garments’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-33-P1",
+      "is_poetry": false,
+      "analytical": "For YHWH had said to Moses, “Say to [the] sons of Israel, ‘You [pl.] [are] a stiff-necked people; [for] one moment should I go up in your [sg.] midst, I would consume you. And now, take down your ornaments from upon you, so that I may know what I shall do to you.’”",
+      "literary": "For Yahweh had said to Moses, “Say to the people of Israel, ‘You are a stiff-necked people; if for a single moment I should go up in your midst, I would consume you. So now take off your ornaments, so that I may know what to do with you.’”",
+      "dynamic": "For Yahweh had told Moses, “Say to the Israelites, ‘You are a stiff-necked people. If I were to travel among you for even a single moment, I would destroy you. Now take off your ornaments, so that I may decide what to do with you.’”",
+      "exegetical_note": "DIVINE NAME: Second of 8× H3068 in ch. 33. CRITICAL OSHB MORPHOLOGICAL MIS-TAG & GLOSS OVERRIDES: (1) Token 25 לָּךְ (‘to you / with you,’ לְ + 2ms pausal suffix) is mis-tagged HR/Sp2fs (feminine singular) in OSHB; it is unmistakably masculine singular pausal addressing collective Israel! (2) עַם (‘people,’ H5971a) prints ‘kinsman,’ and מֵעָלֶיךָ (‘from upon you,’ H5921) prints ‘forasmuch as.’ Notice how the wayyiqtol וַיֹּאמֶר functions pluperfectly/explanatorily (‘For Yahweh had said’) to explain the people’s immediate removal of ornaments in v. 4, and observe the sudden Hebrew shift from 2mp אַתֶּם (‘You [pl.]’) to 2ms collective singular throughout the rest of the verse (בְקִרְבְּךָ, וְכִלִּיתִיךָ, הוֹרֵד, עֶדְיְךָ, לָּךְ). Unmarked conditional רֶגַע אֶחָד אֶעֱלֶה בְקִרְבְּךָ וְכִלִּיתִיךָ (‘for a single moment [רֶגַע H7281] should I go up...’) heightens the deadly peril of divine presence among unrepentant sinners, while cohortative וְאֵדְעָה (‘that I may know / decide’) expresses dramatic divine deliberation testing Israel’s penitence. Swete LXX paraphrases ‘beware lest I bring another plague’ (ὁρᾶτε μὴ πληγὴν ἄλλην ἐπάξω), expands עֶדְיְךָ to ‘your robes of glory and ornament’ (τὰς στολὰς τῶν δοξῶν ὑμῶν καὶ τὸν κόσμον), and softens וְאֵדְעָה to καὶ δείξω σοι (‘and I will show you’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-33-P1",
+      "is_poetry": false,
+      "analytical": "So [the] sons of Israel stripped themselves of their ornaments from Mount Horeb [onward].",
+      "literary": "Therefore the people of Israel stripped themselves of their ornaments from Mount Horeb onward.",
+      "dynamic": "So from Mount Horeb onward, the Israelites stripped off their ornaments.",
+      "exegetical_note": "POIGNANT LEXICAL IRONY: Hithpael wayyiqtol וַיִּתְנַצְּלוּ (‘stripped themselves of,’ נָצַל H5337—only here in Hithpael in the OT!) uses the exact verbal root by which Israel ‘plundered’ the Egyptians of their gold and silver jewelry in 3:22 and 12:36! Having misused Egypt’s spoils to fashion the Golden Calf, Israel now divests itself of finery in penitent humility. Prepositional phrase מֵהַר חוֹרֵב (‘from Mount Horeb,’ H2722, echoing the burning bush in 3:1 and water from the rock in 17:6) is concise and deliberately two-sided—meaning either temporally ‘from Mount Horeb onward’ (as an enduring mark of contrition) or spatially ‘away from Mount Horeb’ (Swete LXX ἀπὸ τοῦ ὄρους τοῦ Χωρήβ, expanding ornaments to τὸν κόσμον αὐτῶν καὶ τὴν περιστολήν)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-33-P2",
+      "is_poetry": false,
+      "analytical": "Now Moses used to take the tent and pitch it for himself outside the camp, far off from the camp, and he called it “[the] tent of meeting.” And it came to pass [that] everyone seeking YHWH would go out to [the] tent of meeting which [was] outside the camp.",
+      "literary": "Now Moses used to take the tent and pitch it outside the camp, far off from the camp, and he called it the tent of meeting. And everyone who sought Yahweh would go out to the tent of meeting, which was outside the camp.",
+      "dynamic": "Now Moses used to take a tent and pitch it outside the camp some distance away, calling it the tent of meeting. Anyone who wanted to inquire of Yahweh would go out to the tent of meeting outside the camp.",
+      "exegetical_note": "DIVINE NAME: Third of 8× H3068 in ch. 33. PROVISIONAL TENT & FREQUENTATIVE SYNTAX: Shifting abruptly with vav-disjunctive וּמֹשֶׁה יִקַּח (‘Now Moses used to take...’), vv. 7–11 employ a sustained frequentative chain of yiqtol and weqatal verbs (יִקַּח ... וְנָטָה ... וְקָרָא ... וְהָיָה ... יֵצֵא) describing Moses’s habitual practice during the interval after the Golden Calf and BEFORE the official Tabernacle (מִשְׁכָּן) is constructed in chs. 35–40! Locked glossary phrases אֹהֶל מוֹעֵד (‘tent of meeting,’ H168 + H4150, 2× here; Swete LXX σκηνὴ μαρτυρίου ‘tent of testimony’) and מַחֲנֶה (‘camp,’ H4264, 3× here). Notice the telling distance: because the camp was defiled by idolatry, this provisional tent stood מִחוּץ לַמַּחֲנֶה הַרְחֵק מִן־הַמַּחֲנֶה (‘outside the camp, far off from the camp,’ Hiphil infinitive absolute הַרְחֵק ‘at a distance,’ רָחַק H7368)—in stark contrast to the finished Tabernacle that will dwell in the very center of the camp (Num 2:17). Swete LXX clarifies articular הָאֹהֶל (‘the tent’) as τὴν σκηνὴν αὐτοῦ (‘his tent’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-33-P2",
+      "is_poetry": false,
+      "analytical": "And it came to pass, whenever Moses went out to the tent, all the people would rise up and take their stand, each man [at the] entrance of his tent, and they would gaze after Moses until his entering into the tent.",
+      "literary": "Whenever Moses went out to the tent, all the people would rise up, and each would stand at the entrance of his tent, and watch Moses until he had gone into the tent.",
+      "dynamic": "Whenever Moses went out to the tent, all the people would rise and stand at the entrances of their own tents, watching Moses until he went inside.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Qal yiqtol יָקוּמוּ (‘would rise up,’ קוּם H6965) prints ‘Leb Qamay,’ and הָעָם (‘the people,’ H5971a) prints ‘kinsman.’ Frequentative construction וְהָיָה כְּצֵאת ... יָקוּמוּ ... וְנִצְּבוּ ... וְהִבִּיטוּ (‘And it would happen whenever... they would rise, take their stand, and gaze’) depicts the chastened reverence of Israel after the Golden Calf: no longer mocking ‘this Moses, the man’ (32:1), the entire nation stands in hushed awe at each tent doorway (פֶּתַח אָהֳלוֹ) watching their mediator walk toward the remote tent (הָאֹהֱלָה, with directional he). Swete LXX expands ‘the tent’ to τὴν σκηνὴν ἔξω τῆς παρεμβολῆς (‘the tent outside the camp’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-33-P2",
+      "is_poetry": false,
+      "analytical": "And it came to pass, whenever Moses entered into the tent, [the] pillar of the cloud would come down and stand [at the] entrance of the tent, and he would speak with Moses.",
+      "literary": "When Moses entered the tent, the pillar of cloud would descend and stand at the entrance of the tent, and he would speak with Moses.",
+      "dynamic": "Whenever Moses entered the tent, the pillar of cloud would come down and stay at the entrance, and he would speak with Moses.",
+      "exegetical_note": "Continues the frequentative verb sequence (וְהָיָה כְּבֹא ... יֵרֵד ... וְעָמַד ... וְדִבֶּר). Locked Pentateuch noun עָנָן (‘cloud,’ H6051): עַמּוּד הֶעָנָן (‘the pillar of cloud,’ recalling 13:21–22; 14:19, 24) visibly marks Yahweh’s localized descent to the doorway of the provisional tent. Notice that MT leaves the subject of Piel weqatal וְדִבֶּר (‘and he would speak,’ matching Swete LXX καὶ ἐλάλει Μωσῇ without inserting Κύριος) grammatically implicit, referring unmistakably to Yahweh dwelling in the cloud—who is then named explicitly in v. 11! Preserving ‘he’ maintains exact fidelity to MT’s divine-name count."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-33-P2",
+      "is_poetry": false,
+      "analytical": "And all the people would see [the] pillar of the cloud standing [at the] entrance of the tent, and all the people would rise up and bow down, each man [at the] entrance of his tent.",
+      "literary": "When all the people saw the pillar of cloud standing at the entrance of the tent, all the people would rise up and worship, each at the entrance of his tent.",
+      "dynamic": "Whenever all the people saw the pillar of cloud standing at the entrance to the tent, they would all stand and bow in worship, each at the entrance of his own tent.",
+      "exegetical_note": "THREE OSHB OVERRIDES: Both tokens of הָעָם (‘the people,’ H5971a) print ‘kinsman,’ and Qal weqatal וְקָם (‘and would rise up,’ קוּם H6965) prints ‘Leb Qamay.’ Locked עָנָן (‘cloud,’ H6051). Hishtaphel weqatal וְהִשְׁתַּחֲוּוּ (‘and they would bow down / prostrate themselves in worship,’ חָוָה/שָׁחָה H7812; Swete LXX προσεκύνησαν) deliberately reverses the idolatrous bowing before the Golden Calf in 32:8 (וַיִּשְׁתַּחֲווּ־לוֹ): now the chastened camp worships Yahweh reverently from afar while waiting on Moses’s mediation."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-33-P2",
+      "is_poetry": false,
+      "analytical": "Thus YHWH would speak to Moses face to face, just as a man speaks to his friend. Then he would return to the camp, while his attendant Joshua, son of Nun, a young-man, would not depart from [the] midst of the tent.",
+      "literary": "Thus Yahweh used to speak to Moses face to face, as a man speaks to his friend. Then Moses would return to the camp, while his attendant Joshua the son of Nun, a young man, would not depart from inside the tent.",
+      "dynamic": "Inside, Yahweh would speak to Moses face to face, just as a person speaks with a friend. Afterward Moses would return to the camp, while his young attendant Joshua son of Nun remained inside the tent.",
+      "exegetical_note": "DIVINE NAME: Fourth of 8× H3068 in ch. 33. OSHB OVERRIDE: Proper name נוּן (‘Nun,’ H5126) prints ‘Non.’ Locked מַחֲנֶה (‘camp,’ H4264). CELEBRATED THEOLOGICAL TENSION: Idiomatic פָּנִים אֶל־פָּנִים (‘face to face,’ Swete LXX ἐνώπιος ἐνωπίῳ, paired with the warm simile כַּאֲשֶׁר יְדַבֵּר אִישׁ אֶל־רֵעֵהוּ ‘as a man speaks to his friend’) expresses direct, unmediated intimacy without dreams or riddles (confirmed in Num 12:8 ‘mouth to mouth’ and Deut 34:10)—yet stands in dramatic canonical tension with v. 20, where Yahweh warns that no mortal can see his unshielded face (אֶת־פָּנָי) and live! Notice the final detail: Moses’s personal servant (מְשָׁרְתוֹ, Piel participle of שָׁרַת H8334) Joshua son of Nun—described as נַעַר (‘young man / personal attendant,’ H5288, not a child, as he had commanded Israel’s army in 17:9)—stays continually inside the tent (לֹא יָמִישׁ ‘would not depart,’ מוּשׁ H4185), keeping vigilant guard over the sacred meeting place."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-33-P3",
+      "is_poetry": false,
+      "analytical": "And Moses said to YHWH, “See, you [are] saying to me, ‘Bring up this people,’ yet you have not made known to me whom you will send with me; and you yourself have said, ‘I have known you by name, and also you have found favor in my eyes.’",
+      "literary": "Moses said to Yahweh, “See, you say to me, ‘Bring up this people,’ yet you have not let me know whom you will send with me. Still you have said, ‘I know you by name, and you have also found favor in my sight.’",
+      "dynamic": "Moses said to Yahweh, “Look, you have been telling me, ‘Lead these people up,’ yet you have not told me whom you will send with me. You have also said, ‘I know you by name, and you have found favor with me.’",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 3 (vv. 12–16), Moses’s boldest intercession for Yahweh’s personal presence. DIVINE NAME: Fifth of 8× H3068 in ch. 33. TWO CRITICAL OSHB OVERRIDES: (1) בְּעֵינָי (‘in my eyes / sight,’ עַיִן I H5869a) prints erroneous homograph gloss H5869b (‘spring; partridge-spring; dragon-spring’)! (2) הָעָם (‘the people,’ H5971a) prints ‘kinsman.’ Locked Pentateuch noun חֵן (‘favor,’ H2580; 5× across vv. 12–17, structuring the entire dialogue!). Observe Moses’s insistent rhetorical cadence built on triple independent pronoun אַתָּה (‘you say ... yet you have not made known ... and you have said’). Refusing to settle for the unnamed ‘angel’ of v. 2, Moses leverages Yahweh’s personal election of him—יְדַעְתִּיךָ בְשֵׁם (‘I have known you by name,’ echoing royal appointment language; Swete LXX paraphrases Οἶδά σε παρὰ πάντας ‘I know you above all’). Moses’s appeal continues directly into v. 13."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-33-P3",
+      "is_poetry": false,
+      "analytical": "And now, if please I have found favor in your eyes, make known to me, please, your ways, so that I may know you, in order that I may find favor in your eyes; and see that your people [is] this nation.”",
+      "literary": "Now, if I have found favor in your sight, please show me your ways, so that I may know you and continue to find favor in your sight. See too that this nation is your people.”",
+      "dynamic": "So if I truly have found favor with you, please make your ways known to me, so that I may know you and continue to find favor with you. Remember also that this nation is your own people.”",
+      "exegetical_note": "THREE CRITICAL OSHB OVERRIDES: Both tokens of בְּעֵינֶיךָ (‘in your eyes / sight,’ H5869a) print ‘spring; partridge-spring,’ and עַמְּךָ (‘your people,’ H5971a) prints ‘kinsman.’ Locked glossary terms חֵן (‘favor,’ H2580, 2× here) and גּוֹי (‘nation,’ H1471). Notice the masterly theological progression of Moses’s plea: Hiphil imperative הוֹדִעֵנִי נָא אֶת־דְּרָכֶךָ (‘make known to me, please, your ways,’ Swete LXX personalizes to ἐμφάνισόν μοι σεαυτόν ‘manifest yourself to me’) seeks not merely travel logistics but Yahweh’s moral character and covenantal purposes—culminating in the decisive covenant reclamation וּרְאֵה כִּי עַמְּךָ הַגּוֹי הַזֶּה (‘and see/consider that this nation is your people,’ answering Yahweh’s distancing ‘your people’ in 32:7; 33:1!). Closes Moses’s speech begun in v. 12."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-33-P3",
+      "is_poetry": false,
+      "analytical": "And he said, “My face [presence] will go, and I will give rest to you.”",
+      "literary": "And he said, “My presence will go with you, and I will give you rest.”",
+      "dynamic": "He replied, “My presence will go with you, and I will give you rest.”",
+      "exegetical_note": "CRITICAL OSHB MORPHOLOGICAL MIS-TAG: Token 5 לָךְ (‘to you,’ לְ + 2ms pausal suffix) is mis-tagged HR/Sp2fs (feminine singular) in OSHB; it is unambiguously masculine singular addressing Moses! Concise five-token oracle פָּנַי יֵלֵכוּ וַהֲנִחֹתִי לָךְ (lit. ‘My face [פָּנִים H6440, plural noun governing plural verb יֵלֵכוּ] will go, and I will cause rest for you,’ Hiphil weqatal of נוּחַ H5117; Swete LXX Αὐτὸς προπορεύσομαί σου καὶ καταπαύσω σε ‘I myself will go before you and give you rest’). Yet notice the subtle tension that immediately prompts Moses’s follow-up in vv. 15–16: Yahweh’s promise uses singular לָךְ (‘to you [Moses alone]’), leaving open whether his personal presence will accompany only Moses or the entire sinful nation!"
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-33-P3",
+      "is_poetry": false,
+      "analytical": "And he said to him, “If your face [presence] [is] not going, do not bring us up from here.",
+      "literary": "And Moses said to him, “If your presence will not go with us, do not bring us up from here.",
+      "dynamic": "Moses responded, “If your presence does not go with us, do not make us leave this place.",
+      "exegetical_note": "Refusing any private privilege that leaves Israel behind, Moses immediately widens Yahweh’s singular ‘to you’ (v. 14) into inclusive first-person plural אַל־תַּעֲלֵנוּ מִזֶּה (‘do not bring us up from here,’ Hiphil jussive of עָלָה H5927 + 1cp suffix; contrast Swete LXX singular μή με ἀναγάγῃς ‘do not lead me up’). Better to remain forever in the barren wilderness of Sinai with Yahweh than to inherit Canaan’s milk and honey without him! Moses’s plea continues directly into v. 16."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-33-P3",
+      "is_poetry": false,
+      "analytical": "For by what will it be known, then, that I have found favor in your eyes—I and your people? [Is it] not by your going with us, so that we are distinguished—I and your people—from every people that [is] upon [the] face of the ground?”",
+      "literary": "For how else shall it be known that I and your people have found favor in your sight? Is it not by your going with us, setting me and your people apart from every other people on the face of the earth?”",
+      "dynamic": "How else will anyone know that your people and I have found favor with you, unless you go with us? That is what sets your people and me apart from every other nation on the face of the earth.”",
+      "exegetical_note": "FIVE CRITICAL OSHB OVERRIDES: (1) בְּעֵינֶיךָ (‘in your eyes / sight,’ H5869a) prints ‘spring; partridge-spring’; (2–4) all three tokens of עַם (‘people,’ H5971a) print ‘kinsman’; (5) עַל (‘upon / on,’ H5921) prints ‘forasmuch as.’ Twice Moses deliberately binds himself inseparably to Israel—אֲנִי וְעַמֶּךָ (‘I and your people’)! Locked glossary terms חֵן (‘favor,’ H2580) and אֲדָמָה (‘ground’ in OAV; idiomatic ‘face of the earth’ in OLV/ODV, H127). Key covenant verb Niphal weqatal וְנִפְלֵינוּ (‘so that we are distinguished / set apart,’ פָּלָה H6395) recalls Yahweh’s miraculous distinction between Israel in Goshen and Egypt during the plagues (8:22 [MT 8:18]; 9:4; 11:7)—identifying Yahweh’s indwelling presence itself as the sole mark that makes Israel unique among all peoples of the earth (Swete LXX renders וְנִפְלֵינוּ as καὶ ἐνδοξασθήσομαι ‘and I shall be glorified’). Closes Moses’s plea begun in v. 15."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-33-P4",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Also this very word [thing] which you have spoken I will do, for you have found favor in my eyes, and I have known you by name.”",
+      "literary": "And Yahweh said to Moses, “I will also do this very thing you have asked, for you have found favor in my sight, and I know you by name.”",
+      "dynamic": "Yahweh answered Moses, “I will do this very thing you have asked, because you have found favor with me, and I know you by name.”",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 4 (vv. 17–23), the climax of Exodus 33. DIVINE NAME: Sixth of 8× H3068 in ch. 33. OSHB OVERRIDE: בְּעֵינַי (‘in my eyes / sight,’ H5869a) prints ‘spring; partridge-spring.’ Locked glossary terms דָּבָר (‘word / thing,’ H1697) and חֵן (‘favor,’ H2580). Yahweh grants Moses’s intercession in full—restoring his personal presence to Israel as a nation—and seals the grant by echoing Moses’s own citation from v. 12 word for word (כִּי־מָצָאתָ חֵן בְּעֵינַי וָאֵדָעֲךָ בְּשֵׁם; Swete LXX repeats καὶ οἶδά σε παρὰ πάντας ‘and I know you above all’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-33-P4",
+      "is_poetry": false,
+      "analytical": "And he said, “Cause me to see, please, your glory!”",
+      "literary": "Moses said, “Please show me your glory.”",
+      "dynamic": "Then Moses pleaded, “Please, show me your glory.”",
+      "exegetical_note": "Emboldened by Yahweh’s total concession in v. 17, Moses utters the supreme petition of biblical spirituality in five compact Hebrew words: וַיֹּאמַר הַרְאֵנִי נָא אֶת־כְּבֹדֶךָ (‘And he said, Cause me to see, please, your glory!’). Locked Pentateuch term כָּבוֹד (‘glory,’ H3519)—previously glimpsed from afar as consuming fire and radiant cloud atop Sinai (16:7, 10; 24:16–17)—is now sought directly and personally by Moses as the ultimate pledge of restored fellowship. Swete LXX paraphrases Ἐμφάνισόν μοι σεαυτόν (‘Manifest yourself to me,’ matching its rendering of v. 13)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-33-P4",
+      "is_poetry": false,
+      "analytical": "And he said, “I myself will cause all my goodness to pass over before your face, and I will proclaim [the] name of YHWH before your face; and I will be gracious to whom I will be gracious, and I will show compassion on whom I will show compassion.”",
+      "literary": "And he said, “I will make all my goodness pass before you and will proclaim before you the name Yahweh. And I will be gracious to whom I will be gracious, and I will show compassion on whom I will show compassion.”",
+      "dynamic": "He answered, “I will cause all my goodness to pass right before you, and I will proclaim my name, Yahweh, in your presence. I will show grace to anyone I choose, and I will show compassion to anyone I choose.”",
+      "exegetical_note": "DIVINE NAME: Seventh of 8× H3068 in ch. 33 (here Yahweh speaks of his own covenant name in the third person—וְקָרָאתִי בְשֵׁם יְהוָה לְפָנֶיךָ—directly fulfilled in the Thirteen Attributes proclamation of 34:5–7!). THREE CRITICAL OSHB OVERRIDES: (1–2) Both Qal weqatal וְחַנֹּתִי and Qal yiqtol אָחֹן come from חָנַן I (H2603a, ‘be gracious to, show favor’), NEVER OSHB homograph gloss H2603b (‘be loathsome’)! (3) עַל (‘over / before,’ H5921) prints ‘forasmuch as.’ THEOLOGICAL CRUX & ROMANS 9:15 CITATION: Answering Moses’s request for ‘your glory’ (כְּבֹדֶךָ, v. 18), Yahweh redefines his highest glory as כָּל־טוּבִי (‘all my goodness,’ טוּב H2898—rendered τῇ δόξῃ μου ‘in my glory’ by Swete LXX!) revealed audibly through his proclaimed name and moral character. Structurally echoing the self-defining idem per idem formula of 3:14 (אֶהְיֶה אֲשֶׁר אֶהְיֶה ‘I am who I am’), the twin clauses וְחַנֹּתִי אֶת־אֲשֶׁר אָחֹן וְרִחַמְתִּי אֶת־אֲשֶׁר אֲרַחֵם (חָנַן H2603a + Piel רָחַם H7355, anticipating the adjectives רַחוּם וְחַנּוּן in 34:6!) affirm Yahweh’s absolute sovereign freedom in bestowing grace and compassion—not arbitrary caprice, but uncoerced covenant mercy that Israel could never earn after the Golden Calf. Swete LXX renders καὶ ἐλεήσω ὃν ἂν ἐλεῶ, καὶ οἰκτειρήσω ὃν ἂν οἰκτείρω, quoted verbatim by the apostle Paul in Rom 9:15."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-33-P4",
+      "is_poetry": false,
+      "analytical": "And he said, “You are not able to see my face, for the human [man] cannot see me and live.”",
+      "literary": "But he said, “You cannot see my face, for no human being may see me and live.”",
+      "dynamic": "Yet he added, “You cannot look upon my face, because no human being can see me and live.”",
+      "exegetical_note": "Locked Pentateuch noun הָאָדָם (‘the human / man / humankind,’ H120; Swete LXX ἄνθρωπος). Introducing a solemn boundary with a fresh speech verb וַיֹּאמֶר (‘And he said’), Yahweh qualifies the intimacy of v. 11 (‘face to face’) and the distant vision of 24:10: fallen mortals cannot survive direct, unmediated exposure to the full blazing essence of God’s unveiled presence (פָּנָי ‘my face,’ echoing Jacob’s awe in Gen 32:30 and Gideon’s dread in Judg 6:22–23; cf. John 1:18; 1 Tim 6:16). Notice Swete LXX clarifies MT’s object suffix יִרְאַנִי (‘see me’) as ἴδῃ ... τὸ πρόσωπόν μου (‘see my face’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-33-P4",
+      "is_poetry": false,
+      "analytical": "And YHWH said, “Behold, [there is] a place with me, and you shall take your stand upon the rock.",
+      "literary": "And Yahweh said, “See, there is a place by me where you shall stand upon the rock.",
+      "dynamic": "Then Yahweh said, “Look, there is a place right beside me where you must stand on the rock.",
+      "exegetical_note": "DIVINE NAME: Eighth and final H3068 in Exodus 33. OSHB OVERRIDE: עַל (‘upon / on,’ H5921) prints ‘forasmuch as.’ Intimate spatial phrase מָקוֹם אִתִּי (‘a place with me / right beside me,’ מָקוֹם H4725 + preposition אֵת H854; Swete LXX τόπος παρ᾽ ἐμοί) and articular הַצּוּר (‘the rock,’ צוּר H6697, recalling Horeb’s rock in 17:6) show Yahweh himself preparing a sheltered vantage point for his servant before his glory passes by. Yahweh’s instructions continue through v. 23."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-33-P4",
+      "is_poetry": false,
+      "analytical": "And it shall come to pass, while my glory passes by, that I will place you in [a] cleft of the rock, and I will cover [you] [with] my palm over you until I have passed by.",
+      "literary": "As my glory passes by, I will set you in a cleft of the rock and shield you with my hand until I have gone past.",
+      "dynamic": "As my glory passes by, I will place you in a crevice in the rock and shield you with my hand until I have gone past.",
+      "exegetical_note": "OSHB OVERRIDE: עָלֶיךָ (‘over you,’ H5921) prints ‘forasmuch as.’ Locked Pentateuch term כָּבוֹד (‘glory,’ H3519). Rare noun בְּנִקְרַת הַצּוּר (‘in a cleft / crevice of the rock,’ נְקָרָה H5366; only 2× OT: here and Isa 2:21; Swete LXX εἰς ὀπὴν τῆς πέτρας) pairs with tender protective verb וְשַׂכֹּתִי (‘and I will shelter / cover / screen,’ סָכַךְ H5526 spelled with sin, cognate with the cherubim’s overshadowing wings in 25:20!) + כַפִּי (‘my palm / hollow of the hand,’ כַּף H3709, rendered τῇ χειρί μου in Swete LXX). Yahweh personally shields Moses’s mortal eyes from lethal glory while still granting him the closest possible encounter."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EXO-33-P4",
+      "is_poetry": false,
+      "analytical": "Then I will remove my palm, and you shall see my back; but my face shall not be seen.”",
+      "literary": "Then I will take away my hand, and you shall see my back, but my face shall not be seen.”",
+      "dynamic": "Then I will remove my hand, and you will see my back; however, my face must not be seen.”",
+      "exegetical_note": "Bold, reverent anthropomorphism balances genuine revelation with unapproachable transcendence: Hiphil weqatal וַהֲסִרֹתִי אֶת־כַּפִּי (‘Then I will remove my palm/hand’) allows Moses to behold אֶת־אֲחֹרָי (‘my back / hinder part,’ אָחוֹר H268; Swete LXX τὰ ὀπίσω μου)—the trailing afterglow of Yahweh’s passing glory—while Niphal yiqtol 3mp לֹא יֵרָאוּ (‘shall not be seen,’ agreeing with grammatically plural פָּנַי ‘my face’; Swete LXX adds dative σοι ‘to you’) guards God’s unshielded mystery. Sets the stage immediately for the covenant renewal and verbal proclamation of Yahweh’s Thirteen Attributes in 34:1–7. Closes Yahweh’s speech begun in v. 21."
+    }
+  ]
+}

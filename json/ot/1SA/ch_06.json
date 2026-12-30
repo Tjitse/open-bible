@@ -1,0 +1,212 @@
+{
+  "book_code": "1SA",
+  "book_name": "1 Samuel",
+  "chapter": 6,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1SA-06-P1",
+      "title": "The Philistines Return the Ark with a Guilt Offering",
+      "start_verse": 1,
+      "end_verse": 12
+    },
+    {
+      "id": "1SA-06-P2",
+      "title": "The Ark at Beth-shemesh and the Summons to Kiriath-jearim",
+      "start_verse": 13,
+      "end_verse": 21
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1SA-06-P1",
+      "is_poetry": false,
+      "analytical": "And [the] ark of YHWH was in [the] territory [field] of [the] Philistines seven months.",
+      "literary": "The ark of Yahweh remained in the countryside of the Philistines for seven months.",
+      "dynamic": "The ark of Yahweh stayed in Philistine territory for seven months.",
+      "exegetical_note": "First WLC paragraph start of ch. 6; contains H3068 #1 of 13 in ch. 6 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). CHAPTER 6 AUDIT & VERIFIED QUMRAN BOUNDS: 21 strictly prose verses (0 line breaks), 395 WLC tokens, strictly 13× H3068 (יְהוָה at vv. 1, 2, 8, 11, 14, 15 [2×], 17, 18, 19 [2×], 20, 21), 4× H430 (אֱלֹהִים: 3× capitalized ‘God’ at vv. 3, 5a, 20 and 1× lowercase plural ‘gods’ at v. 5b), 2 Masoretic Ketiv/Qere pairs (vv. 4, 5), 5 WLC paragraph starts (vv. 1, 15, 17, 18, 21), and 21/21 Swete LXX (Codex Vaticanus [B]) aligned. STRICT DSS BOUNDS: Only 4QSamᵃ (4Q51, DJD XVII) survives in ch. 6, strictly at vv. 1–13, 16–18, and 20–21 (NOT extant at vv. 14–15 or 19!). LEXICAL & TEXTUAL NOTES: Hebrew בִּשְׂדֵה פְלִשְׁתִּים (lit. ‘in the field/open territory of the Philistines,’ שָׂדֶה H7704, compare Gen 14:7; Ruth 1:1) marks the seven-month captivity of the ark—bringing the narrative down to the May–June wheat harvest of v. 13. MAJOR SWETE LXX (B) MICE PLUS: Codex Vaticanus omits ‘of the Lord’ after ‘the ark’ and appends καὶ ἐξέζεσεν ἡ γῆ αὐτῶν μύας (‘and their land swarmed with mice’), echoing its 5:6 expansion."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1SA-06-P1",
+      "is_poetry": false,
+      "analytical": "And [the] Philistines called to the priests and to the diviners, saying, “What shall we do with [the] ark of YHWH? Make-known to us with what we shall send it away to its place.”",
+      "literary": "Then the Philistines summoned the priests and the diviners and asked, “What shall we do with the ark of Yahweh? Let us know with what we ought to send it back to its place.”",
+      "dynamic": "Then the Philistines called in their priests and diviners and asked, “What should we do with the ark of Yahweh? Tell us what we ought to send along with it to return it to its own place.”",
+      "exegetical_note": "Contains H3068 #2 of 13 in ch. 6. Pairs cultic priests (כֹּהֲנִים, locked H3548) with professional omen-specialists/diviners (קֹסְמִים, Qal participle of קָסַם H7080, prohibited in Israel under Deut 18:10). Interrogative בַּמֶּה (‘with what?’) anticipates a material appeasement gift accompanying the ark’s repatriation (נְשַׁלְּחֶנּוּ, Piel yiqtol of שָׁלַח H7971 + 3ms suffix). SWETE LXX (B) adds a third group of ritual specialists—καὶ τοὺς ἐπαοιδοὺς αὐτῶν (‘and their enchanters/charmers’). Extant within 4QSamᵃ (4Q51) bounds (6:1–13)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1SA-06-P1",
+      "is_poetry": false,
+      "analytical": "And they said, “If [you are] sending-away the ark of [the] God of Israel, do not send it away empty-handed, for returning you must return to him a guilt-offering [reparation-offering]; then you will be healed, and it will be made-known to you why his hand does not turn-aside from you.”",
+      "literary": "They answered, “If you send away the ark of the God of Israel, do not send it empty-handed, for you must surely return a guilt offering to him. Only then will you be healed, and you will come to know why his hand does not turn aside from you.”",
+      "dynamic": "They replied, “If you are going to send back the ark of Israel’s God, do not send it empty-handed. You must certainly send him a reparation offering. Then you will be healed, and you will know why his hand has not lifted from you.”",
+      "exegetical_note": "Uses locked historical-glossary אָשָׁם (H817, OAV ‘guilt-offering [reparation-offering],’ OLV ‘guilt offering,’ ODV ‘reparation offering,’ cf. Lev 5:14–19 for restitution in cases of sacrilege against holy things) and אֱלֹהִים (H430, capitalized ‘God’). Emphatic Hiphil infinitive absolute + finite verb הָשֵׁב תָּשִׁיבוּ (‘returning you must return’) contrasts with adverb רֵיקָם (‘empty-handed,’ H7387—echoing Exod 3:21; Deut 15:13). Niphal weqatal וְנוֹדַע לָכֶם (‘and it will be known to you’) prepares for the empirical test in v. 9. SWETE LXX (B): Expands to ‘ark of the covenant of the Lord God of Israel,’ translates אָשָׁם as τῆς βασάνου (‘of the torment/affliction’), renders וְנוֹדַע לָכֶם as καὶ ἐξιλασθήσεται ὑμῖν (‘and atonement will be made for you’), and frames the closing clause as a question (‘Will not his hand depart from you?’). Extant within 4QSamᵃ (4Q51) bounds (6:1–13)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1SA-06-P1",
+      "is_poetry": false,
+      "analytical": "And they said, “What [is] the guilt-offering [reparation-offering] that we shall return to him?” And they said, “[According to the] number of [the] lords [rulers] of [the] Philistines: five tumors of gold and five mice of gold, for one plague [was] upon all of them and upon your lords [rulers].”",
+      "literary": "They asked, “What guilt offering ought we to return to him?” They answered, “Five golden tumors and five golden mice, matching the number of the Philistine lords; for a single plague struck all of you and your lords alike.”",
+      "dynamic": "The Philistines asked, “What reparation offering should we send back to him?” They answered, “Match the number of the Philistine rulers: five gold tumors and five gold mice, because the very same plague has struck every one of you and your rulers alike.”",
+      "exegetical_note": "MASORETIC KETIV/QERE (1 of 2 in ch. 6): Token #12 reads Ketiv עפלי (ʿŏpĕlê, ‘boils/swellings of’) vs Qere טְחֹרֵי (ṭĕḥōrê, ‘tumors/hemorrhoids of’); primary tiers strictly follow Qere. Uses locked סֶרֶן (H5633, 2×, ‘lords/rulers’ of the Philistines; Swete LXX [B] σατραπῶν / ἄρχουσιν) and אָשָׁם (H817). First explicit mention in MT of the five golden mice (עַכְבְּרֵי זָהָב, עַכְבָּר H5909 ‘mouse/field-rodent’; votive golden replicas of afflictions were a known ancient Mediterranean/ANE propitiatory custom). Notice MT’s rapid pronoun shift in לְכֻלָּם וּלְסַרְנֵיכֶם (lit. ‘to all of them and to your rulers,’ retained in OAV and idiomatized to 2nd person in OLV/ODV; Swete LXX [B] smooths to ὑμῖν καὶ τοῖς ἄρχουσιν ὑμῶν καὶ τῷ λαῷ ‘to you and your rulers and the people,’ and transfers the golden mice into the opening of v. 5). Extant within 4QSamᵃ (4Q51) bounds (6:1–13)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1SA-06-P1",
+      "is_poetry": false,
+      "analytical": "“And you shall make images of your tumors and images of your mice that-are-ravaging the land, and you shall give glory to [the] God of Israel; perhaps he will lighten his hand from upon you, and from upon your gods, and from upon your land.”",
+      "literary": "“Fashion images of your tumors and images of your mice ravaging the land, and render glory to the God of Israel. Perhaps he will lighten his hand away from you, from your gods, and from your land.”",
+      "dynamic": "“Make images of your tumors and of the mice that are ravaging the land, and give honor to the God of Israel. Perhaps he will lift his heavy hand off you, off your gods, and off your land.”",
+      "exegetical_note": "MASORETIC KETIV/QERE (2 of 2 in ch. 6, and final K/Q in the 5:6–6:5 cluster): Token #3 reads Ketiv עפליכם (ʿŏpĕlêkem, ‘your boils/swellings’) vs Qere טְחֹרֵיכֶם (ṭĕḥōrêkem, ‘your tumors/hemorrhoids’); primary tiers strictly follow Qere. Contains 2× H430 (אֱלֹהִים): לֵאלֹהֵי יִשְׂרָאֵל (‘to the God of Israel,’ capitalized) contrasting with אֱלֹהֵיכֶם (‘your gods,’ lowercase plural for the Philistine pantheon, matching Swete LXX [B] τῶν θεῶν ὑμῶν). Uses locked צֶלֶם (H6754, ‘image’), כָּבוֹד (H3519, ‘glory/honor’), and אֶרֶץ (H776, ‘land’), while overriding automated gloss ‘forasmuch as’ on all 3 occurrences of מֵעַל (H5921). Brilliant Hebrew wordplay links כָּבוֹד (‘glory/weightiness’) directly with Hiphil יָקֵל (קָלַל H7043, ‘lighten/make light’ his heavy hand from 5:6, 11). SWETE LXX (B) drops the first phrase (‘images of your tumors,’ having placed the five golden tumors in v. 4) and opens v. 5 with ‘and golden mice, a likeness of your mice that destroy the land,’ reading τῷ κυρίῳ (‘to the Lord’) for MT ‘to the God of Israel.’ Extant within 4QSamᵃ (4Q51) bounds (6:1–13)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1SA-06-P1",
+      "is_poetry": false,
+      "analytical": "“And why should you make-heavy [harden] your heart, just-as Egypt and Pharaoh made-heavy [hardened] their heart? When he dealt-severely with them, did they not send them away, and they departed?”",
+      "literary": "“Why harden your hearts the way Egypt and Pharaoh hardened theirs? When he dealt harshly with them, did they not release the people so that they went free?”",
+      "dynamic": "“Why would you harden your hearts the way Pharaoh and the Egyptians hardened theirs? After he made a mockery of them, did they not end up letting Israel go anyway?”",
+      "exegetical_note": "Remarkable Philistine memory of the Exodus plagues—redeploying the exact Exodus vocabulary of heart-hardening (Piel of כָּבַד H3513 ‘make heavy/hard,’ echoing Exod 8:11, 28; 9:34; 10:1 and continuing the כָּבַד/כָּבוֹד pun of 5:6–6:5!) and Hithpael הִתְעַלֵּל (עָלַל H5953, ‘dealt severely / made sport of,’ directly echoing Yahweh’s own words in Exod 10:2 אֲשֶׁר הִתְעַלַּלְתִּי בְּמִצְרַיִם; strictly overriding automated OSHB gloss ‘act; play the child’; Swete LXX [B] ἐνέπαιξεν ‘mocked/made sport of’). Rhetorical negative question הֲלוֹא (‘Did they not…?’) presses the lesson home: stubborn resistance only multiplies the plagues before inevitable surrender. Extant within 4QSamᵃ (4Q51) bounds (6:1–13)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1SA-06-P1",
+      "is_poetry": false,
+      "analytical": "“And now, take and make one new cart and [take] two nursing cows upon which a yoke has never come-up; and harness the cows to the cart, and turn their calves back from behind them to the stall [house].”",
+      "literary": "“Now therefore, take and build one new cart and two milk cows that have never borne a yoke; hitch the cows to the cart, and take their calves back home away from them.”",
+      "dynamic": "“So right now, prepare a brand-new cart and two nursing cows that have never worn a yoke. Hitch the cows to the cart, and lead their calves away from them back to the barn.”",
+      "exegetical_note": "The diviners design an airtight double-impossibility ordeal to test whether Yahweh’s hand truly caused the plague: (1) two untrained cows (פָרוֹת עָלוֹת, Qal active participle of עוּל H5763 ‘giving suck / nursing’; Swete LXX [B] πρωτοτοκούσας ‘that have calved for the first time’) never broken to a yoke (עֹל H5923—producing crisp Hebrew assonance across עָלוֹת / עָלָה / עֹל!), and (2) separated from their nursing calves (בְּנֵיהֶם ‘their young/calves,’ locked back in the stall, הַבָּיְתָה with directional-he, strictly overriding automated OSHB gloss ‘between’ on H1004 and ‘forasmuch as’ on עֲלֵיהֶם H5921). Natural maternal instinct and lack of yoke-training would drive the cows straight back to their calves rather than pulling a cart uphill into Israelite territory. Note that Hebrew employs masculine plural suffixes (-hem) for the feminine cows, a common grammatical neutralization. A new, ritually unused cart (עֲגָלָה חֲדָשָׁה, cf. 2 Sam 6:3) expresses cultic respect. Extant within 4QSamᵃ (4Q51) bounds (6:1–13)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1SA-06-P1",
+      "is_poetry": false,
+      "analytical": "“And you shall take the ark of YHWH and put it onto the cart; and the articles of gold that you have returned to him [as] a guilt-offering [reparation-offering] you shall place in the box at its side; and you shall send it away, and it shall go.”",
+      "literary": "“Then take the ark of Yahweh and set it upon the cart, and place the golden articles you are returning to him as a guilt offering in a chest at its side. Then send it away and let it go.”",
+      "dynamic": "“Place the ark of Yahweh on the cart, and put the gold objects you are sending him as a reparation offering into a box right beside it. Then send it off and let it go.”",
+      "exegetical_note": "Contains H3068 #3 of 13 in ch. 6. Uses locked אָשָׁם (H817, ‘guilt offering / reparation offering’). Rare noun אַרְגָּז (H712, ‘box/coffer/chest,’ strictly overriding the typographical automated OSHB gloss ‘box; cheat’) occurs only three times in the entire Hebrew Bible—all in this chapter (vv. 8, 11, 15)—and may be a Philistine or western Semitic loanword for a saddle-box or side-coffer. SWETE LXX (B) struggled with אַרְגָּז, transliterating it strangely as ἐν θέματι βερεχθάν here (and τὸ θέμα ἐργάβ in vv. 11, 15), accidentally inserting a negative οὐ θήσετε (‘you shall not put’), omitting ‘of Yahweh’ after ‘the ark,’ and expanding the dismissal to ‘and you shall send it away and drive it off, and depart.’ Extant within 4QSamᵃ (4Q51) bounds (6:1–13)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1SA-06-P1",
+      "is_poetry": false,
+      "analytical": "“And watch: if [by the] way of its own territory it goes-up [to] Beth-shemesh, [then] he has done to us this great evil [calamity]; but if not, then we shall know that it was not his hand [that] struck us—a chance-event it was [that] happened to us.”",
+      "literary": "“Watch closely: if it heads up the road to its own territory toward Beth-shemesh, then he is the one who brought this great disaster upon us. Otherwise, we will know that his hand did not strike us—it came upon us merely by chance.”",
+      "dynamic": "“Then watch closely: if it heads straight up the road to its own border toward Beth-shemesh, then he is the one who brought this terrible disaster upon us. If not, we will know that his hand did not strike us, and that all of this simply happened to us by chance.”",
+      "exegetical_note": "Sets up the empirical criterion of the ordeal. Beth-shemesh (בֵּית שֶׁמֶשׁ, H1053, Tell er-Rumeileh in the Sorek Valley directly east of Ekron; overriding automated etymological gloss ‘sun-temple’) was the nearest Israelite Levitical border town (Josh 21:16), lying uphill (יַעֲלֶה ‘goes up’) from the Philistine plain. Emphatic personal pronoun הוּא (‘he himself’) contrasts Yahweh’s sovereign hand (יָדוֹ נָגְעָה בָּנוּ, נָגַע H5060 ‘touch/strike’) with bare מִקְרֶה (‘chance/accident/coincidence,’ H4745; Swete LXX [B] σύνπτωμα). Noun הָרָעָה (H7451, ‘evil/calamity/disaster’) here carries its concrete sense of affliction/misfortune. Extant within 4QSamᵃ (4Q51) bounds (6:1–13)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1SA-06-P1",
+      "is_poetry": false,
+      "analytical": "And the men did so: they took two nursing cows and harnessed them to the cart, and their calves they shut-up in the stall [house].",
+      "literary": "The men did so: they took two milk cows and hitched them to the cart, while keeping their calves penned up at home.",
+      "dynamic": "So the men did exactly as instructed. They took two nursing cows, hitched them to the cart, and penned their calves inside the barn.",
+      "exegetical_note": "Faithful execution of the priests’ and diviners’ protocol from v. 7. Strictly overrides automated OSHB gloss traps on כֵּן (‘so/thus,’ H3651, NOT ‘forasmuch as’) and בַבָּיִת (‘in the house/stall,’ H1004, NOT ‘between’). Verb כָּלוּ is a defective III-aleph Qal qatal of כָּלָא (H3607, ‘shut up / restrain / pen in’; Swete LXX [B] ἀπεκώλυσαν). Swete LXX (B) replaces ‘the men’ (הָאֲנָשִׁים) with οἱ ἀλλόφυλοι (‘the Philistines’). Extant within 4QSamᵃ (4Q51) bounds (6:1–13)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1SA-06-P1",
+      "is_poetry": false,
+      "analytical": "And they put the ark of YHWH onto the cart, and the box and the mice of gold and [the] images of their tumors.",
+      "literary": "And they placed the ark of Yahweh on the cart, along with the chest, the golden mice, and the images of their tumors.",
+      "dynamic": "They placed the ark of Yahweh on the cart, along with the box containing the gold mice and the images of their tumors.",
+      "exegetical_note": "Contains H3068 #4 of 13 in ch. 6. Notably, WLC writes טְחֹרֵיהֶם (‘their tumors,’ H2914) directly in the consonantal text here (and in v. 17) with no Ketiv/Qere annotation, unlike the five עפלים/טְחֹרִים Ketiv/Qere pairs in 5:6, 9, 12 and 6:4, 5. Uses locked צֶלֶם (H6754, ‘images’) and rare אַרְגָּז (H712, ‘box/chest,’ overriding automated gloss ‘box; cheat’). SWETE LXX (B) omits ‘of Yahweh’ after ‘the ark’ and drops the closing phrase וְאֵת צַלְמֵי טְחֹרֵיהֶם (‘and the images of their tumors’), reading simply καὶ τὸ θέμα ἐργὰβ καὶ τοὺς μῦς τοὺς χρυσοῦς (‘and the ergab box and the golden mice’). Extant within 4QSamᵃ (4Q51) bounds (6:1–13)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1SA-06-P1",
+      "is_poetry": false,
+      "analytical": "And the cows went-straight on the road toward [the] road of Beth-shemesh; along one highway they went, going and lowing, and they did not turn-aside right or left; and [the] lords [rulers] of [the] Philistines [were] walking behind them as-far-as [the] border of Beth-shemesh.",
+      "literary": "And the cows went straight along the road toward Beth-shemesh; keeping to the single highway, they lowed as they walked, turning neither right nor left. And the lords of the Philistines followed behind them all the way to the border of Beth-shemesh.",
+      "dynamic": "The cows headed straight up the road toward Beth-shemesh, staying right on the main highway and lowing as they went, without turning to the right or to the left. The Philistine rulers followed behind them all the way to the border of Beth-shemesh.",
+      "exegetical_note": "Dramatic miraculous outcome of the test! Opening verb וַיִשַּׁרְנָה (Qal wayyiqtol 3fp of יָשַׁר H3474 ‘go straight’) displays an unusual archaic 3fp prefix yod rather than taw (GKC §47k, compare Gen 30:38; Dan 8:22). Paired infinitives absolute הָלֹךְ וְגָעוֹ (‘going and lowing’ = ‘lowing continually as they walked,’ from rare גָּעָה H1600, occurring only here and Job 6:5) highlight the poignant tension between maternal instinct—calling back for their penned calves—and Yahweh’s irresistible guidance driving them straight up the Sorek highway (מְסִלָּה, H4546). Uses locked סַרְנֵי פְלִשְׁתִּים (H5633, ‘lords/rulers of the Philistines’; Swete LXX [B] σατράπαι), overrides automated gloss ‘forasmuch as’ on עַל (H5921) and ‘sun-temple’ on בֵּית שֶׁמֶשׁ (H1053), and notes WLC’s unusual plene spelling וּשְׂמֹאול (‘and left,’ H8040). SWETE LXX (B) misreads rare גָעוֹ (‘lowing’) as יָגַע (‘grow weary’) and renders καὶ ἐκοπίων (‘and they grew weary’). Extant within 4QSamᵃ (4Q51) bounds (6:1–13)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1SA-06-P2",
+      "is_poetry": false,
+      "analytical": "Now [the people of] Beth-shemesh [were] reaping [the] wheat harvest in the valley; and they lifted-up their eyes and saw the ark, and they rejoiced to see [it].",
+      "literary": "At that time the townspeople of Beth-shemesh were reaping the wheat harvest in the valley. When they raised their eyes and caught sight of the ark, they rejoiced at seeing it.",
+      "dynamic": "Meanwhile, the people of Beth-shemesh were harvesting wheat in the valley. When they looked up and spotted the ark, they were overjoyed to see it.",
+      "exegetical_note": "Shifts focus from the Philistine plain into the Sorek Valley (בָּעֵמֶק, H6010) during the late spring wheat harvest (קְצִיר־חִטִּים, May–June). Strictly overrides TWO automated OSHB homograph gloss traps: (1) Qal participle קֹצְרִים is קָצַר II (H7114b, ‘reaping/harvesting,’ NOT homograph ‘be short; shorten’), and (2) עֵינֵיהֶם is עַיִן (‘their eyes,’ H5869, NOT ‘spring; partridge-spring’). Metonymic city name וּבֵית שֶׁמֶשׁ (‘and Beth-shemesh’) takes plural participle קֹצְרִים (‘were reaping’). SWETE LXX (B) expands ‘the ark’ to ‘the ark of the Lord’ and renders closing לִרְאוֹת (‘to see’) as εἰς ἀπάντησιν αὐτῆς (‘to meet it,’ reflecting a Vorlage reading לִקְרַאת). Final verse of the 6:1–13 extant section of 4QSamᵃ (4Q51); 4QSamᵃ is NOT extant at vv. 14–15."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1SA-06-P2",
+      "is_poetry": false,
+      "analytical": "And the cart came into [the] field of Joshua the Beth-shemite and stood there; and there [was] a great stone. And they split the wood of the cart, and the cows they offered-up [as] a burnt-offering to YHWH.",
+      "literary": "The cart entered the field of Joshua the Beth-shemite and halted there, where a great stone lay. So they split the timber of the cart and offered up the cows to Yahweh as a burnt offering.",
+      "dynamic": "The cart rolled into the field of Joshua of Beth-shemesh and came to a halt beside a large rock. The people chopped up the cart for firewood and offered the cows to Yahweh as a burnt offering.",
+      "exegetical_note": "Contains H3068 #5 of 13 in ch. 6. Having faithfully completed their sacred errand, both cart and cows are wholly devoted to Yahweh rather than returned to profane use—splitting the wooden frame for altar fuel (Piel וַיְבַקְּעוּ, בָּקַע H1234) and offering the cows as a locked עֹלָה (H5930, ‘burnt offering’; though Lev 1:3 normally required male cattle for an ʿōlâ, emergency devotion of the sacred cows fits the extraordinary occasion). Overrides automated OSHB gloss ‘is salvation; is opulence’ on proper name יְהוֹשֻׁעַ (Joshua, H3091; Swete LXX [B] Ὡσῆε ‘Hosea,’ also reading plural ‘and they set up there beside it a large stone’ instead of MT ‘and it stood there, and there was a large stone’). Note 4QSamᵃ is NOT extant at 6:14–15."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1SA-06-P2",
+      "is_poetry": false,
+      "analytical": "And the Levites brought-down the ark of YHWH and the box that [was] with it, in which [were] articles of gold, and they placed [them] upon the great stone; and [the] men of Beth-shemesh offered-up burnt-offerings and sacrificed sacrifices on that day to YHWH.",
+      "literary": "Then the Levites lowered the ark of Yahweh and the chest beside it, which held the golden articles, and set them upon the great stone; and that day the men of Beth-shemesh offered up burnt offerings and brought sacrifices to Yahweh.",
+      "dynamic": "The Levites lifted down the ark of Yahweh along with the box beside it containing the gold objects, and set them on the large rock. That day the people of Beth-shemesh offered burnt offerings and presented sacrifices to Yahweh.",
+      "exegetical_note": "Second WLC paragraph start of ch. 6; contains 2× H3068 (#6–7 of 13 in ch. 6). Appropriately, Beth-shemesh was an allotted Aaronic-Levitical city in Judah (Josh 21:16), explaining the immediate presence of locked הַלְוִיִּם (H3881, ‘the Levites’) to handle the ark off the cart (Hiphil הוֹרִידוּ ‘brought down’; Swete LXX [B] ἀνήνεγκαν ‘brought up’) and rest it on the great stone alongside the box (אַרְגָּז H712, overriding ‘box; cheat’; Swete B τὸ θέμα ἐργάβ). Combines locked עֹלוֹת (H5930, ‘burnt offerings’) and זְבָחִים (H2077, ‘sacrifices,’ i.e. fellowship/peace offerings accompanying the celebration). Note 4QSamᵃ is NOT extant at 6:15."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1SA-06-P2",
+      "is_poetry": false,
+      "analytical": "And [the] five lords [rulers] of [the] Philistines saw [it], and they returned [to] Ekron on that day.",
+      "literary": "When the five lords of the Philistines had seen this, they returned to Ekron that same day.",
+      "dynamic": "After witnessing all this, the five Philistine rulers returned to Ekron that very day.",
+      "exegetical_note": "The five Philistine lords/rulers (locked סַרְנֵי־פְלִשְׁתִּים, H5633; Swete LXX [B] σατράπαι) watch from the border until the miraculous test is decisively confirmed, then retreat back to Ekron (עֶקְרוֹן, H6138). As in 5:10, Swete LXX (B) reads εἰς Ἀσκάλωνα (‘to Ashkelon’) rather than MT Ekron. DSS BOUNDS: 4QSamᵃ (4Q51, DJD XVII) resumes extant coverage at 6:16–18."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1SA-06-P2",
+      "is_poetry": false,
+      "analytical": "Now these [are] the tumors of gold that [the] Philistines returned [as] a guilt-offering [reparation-offering] to YHWH: for Ashdod one, for Gaza one, for Ashkelon one, for Gath one, for Ekron one;",
+      "literary": "Here are the golden tumors that the Philistines sent back to Yahweh as a guilt offering: one for Ashdod, one for Gaza, one for Ashkelon, one for Gath, and one for Ekron;",
+      "dynamic": "Here is the list of the gold tumors that the Philistines sent back to Yahweh as a reparation offering: one for Ashdod, one for Gaza, one for Ashkelon, one for Gath, and one for Ekron.",
+      "exegetical_note": "Third WLC paragraph start of ch. 6; contains H3068 #8 of 13 in ch. 6. As in v. 11, WLC spells טְחֹרֵי (‘tumors of,’ H2914) directly without a Ketiv/Qere annotation (unlike 5:6–6:5). Uses locked אָשָׁם (H817, ‘guilt offering / reparation offering’) and catalogs all five sovereign cities of the Philistine pentapolis (compare Josh 13:3; Judg 3:3): Ashdod, Gaza, Ashkelon, Gath (overriding automated gloss ‘wine-press’), and Ekron (notably rendered Ἀκκαρών in Swete LXX [B] here, clearly distinguished from Ἀσκάλωνος!). Extant within 4QSamᵃ (4Q51) bounds (6:16–18)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1SA-06-P2",
+      "is_poetry": false,
+      "analytical": "and the mice of gold [were according to the] number of all [the] cities of [the] Philistines belonging-to the five lords [rulers], from fortified city even to unwalled village, and as-far-as Abel [the great meadow], upon which they set-down the ark of YHWH—[remaining] until this day in [the] field of Joshua the Beth-shemite.",
+      "literary": "and the golden mice matched the number of all the Philistine towns belonging to the five lords, from fortified cities to unwalled villages—and the great meadow where they set down the ark of Yahweh remains to this day in the field of Joshua of Beth-shemesh.",
+      "dynamic": "The gold mice matched the number of all the Philistine towns ruled by the five rulers, from fortified cities down to unwalled country villages. And the great meadow where they set down the ark of Yahweh remains to this day in the field of Joshua of Beth-shemesh.",
+      "exegetical_note": "Fourth WLC paragraph start of ch. 6; contains H3068 #9 of 13 in ch. 6. Uses locked הַסְּרָנִים (H5633, ‘the lords/rulers’). Strictly overrides automated OSHB homograph trap on כֹּפֶר (‘pitch,’ H3724)—here כֹּפֶר II (H3723, ‘village’) paired with הַפְּרָזִי (‘open-country/unwalled hamlet-dweller,’ H6521; note Swete LXX [B] misconstrues הַפְּרָזִי as the Canaanite gentilic τοῦ Φερεζαίου ‘of the Perizzite’!). FAMOUS TEXTUAL CRUX (וְעַד אָבֵל הַגְּדוֹלָה): MT reads literally ‘and as far as Abel the great [i.e., the great meadow/Abel, H59], upon which they set down the ark of Yahweh.’ Because vv. 14–15 explicitly state that the Levites set the ark upon ‘the great stone’ (הָאֶבֶן הַגְּדוֹלָה), most text critics recognize MT אָבֵל (‘meadow/Abel’) as a graphic lamed/nun interchange for אֶבֶן (‘stone’)—directly supported by Swete LXX (B) καὶ ἕως λίθου τοῦ μεγάλου (‘and as far as the great stone,’ plus ‘ark of the covenant of the Lord’) and Targum Jonathan; furthermore, many read וְעֵד (‘and a witness [is] the great stone’) for MT וְעַד (‘and as far as’). Primary tiers translate MT faithfully while recording the strong ‘great stone’ textual witness. Notice also the minor tension between ‘five golden mice’ in v. 4 and ‘the number of all Philistine towns’ here (perhaps representing both the five principal cities and their dependent settlements). Extant within 4QSamᵃ (4Q51) bounds (6:16–18); 4QSamᵃ is NOT extant at v. 19."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1SA-06-P2",
+      "is_poetry": false,
+      "analytical": "And he struck among [the] men of Beth-shemesh because they looked into [the] ark of YHWH; and he struck among the people seventy men, fifty thousand men. And the people mourned because YHWH had struck among the people [with] a great blow.",
+      "literary": "And he struck down some of the men of Beth-shemesh because they looked into the ark of Yahweh; he struck down seventy men, fifty thousand men, among the people. And the people mourned because Yahweh had struck the people with a great blow.",
+      "dynamic": "Yet he struck down some of the men of Beth-shemesh because they peered into the ark of Yahweh—striking seventy men, fifty thousand men, among the people. And the people mourned deeply because Yahweh had dealt them such a devastating blow.",
+      "exegetical_note": "Contains 2× H3068 (#10–11 of 13 in ch. 6; keeping the opening verb’s implicit subject ‘he’ preserves exact 1:1 parity with MT’s two Tetragrammaton tokens). Strictly overrides automated OSHB gloss ‘kinsman’ on all three occurrences of עַם (H5971, ‘people’). TWO FAMOUS TEXT-CRITICAL CRUCES: (1) CAUSE OF THE JUDGMENT: MT reads וַיַּךְ בְּאַנְשֵׁי בֵית־שֶׁמֶשׁ כִּי רָאוּ בַּאֲרוֹן יְהוָה (‘and he struck among the men of Beth-shemesh because they looked into/upon the ark of Yahweh’—רָאָה + בְּ denoting irreverent/forbidden gazing at the most holy object, cf. Num 4:20). By contrast, Swete LXX (B) opens Καὶ οὐκ ἠσμένισαν οἱ υἱοὶ Ἰεχονίου ἐν τοῖς ἀνδράσιν Βαιθσάμυς, ὅτι εἶδαν κιβωτὸν Κυρίου (‘And the sons of Jechoniah did not rejoice with the men of Beth-shemesh when they saw the ark of the Lord,’ pointing to a divergent Hebrew Vorlage such as וְלֹא חָדוּ בְּנֵי יְכָנְיָה). (2) CASUALTY NUMBER CRUX (שִׁבְעִים אִישׁ חֲמִשִּׁים אֶלֶף אִישׁ): MT places ‘seventy men’ directly before ‘fifty thousand men’ with NO conjunction וְ and in reverse ascending order (standard Hebrew places larger numbers first), yielding a figure vastly exceeding the population of an Iron Age Shephelah town. Swete LXX (B) supplies the conjunction καί (‘seventy men and fifty thousand men’), whereas Josephus (Ant. 6.16) and several medieval Hebrew manuscripts read simply ‘seventy men’ (omitting ‘fifty thousand men’ as an early marginal gloss or scribal corruption); other interpreters propose reading אֶלֶף as ‘clan/unit’ (‘seventy men out of fifty clans’). Primary tiers translate MT transparently without silent deletion while documenting the entire textual debate. STRICT DSS BOUNDS: 4QSamᵃ (4Q51) is NOT extant at 6:19."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1SA-06-P2",
+      "is_poetry": false,
+      "analytical": "And [the] men of Beth-shemesh said, “Who is able to stand before YHWH, this holy God? And to whom shall it go-up from upon us?”",
+      "literary": "So the men of Beth-shemesh exclaimed, “Who is able to stand in the presence of Yahweh, this holy God? To whom shall he go up from us?”",
+      "dynamic": "The men of Beth-shemesh cried out, “Who can possibly stand in the presence of Yahweh, this holy God? And to whom can we send the ark away from us?”",
+      "exegetical_note": "Contains H3068 #12 of 13 in ch. 6 and H430 #4 of 4 (הָאֱלֹהִים הַקָּדוֹשׁ הַזֶּה, ‘this holy God,’ capitalized). The Israelites of Beth-shemesh reach the very same terrified conclusion as the Philistines of Ashdod and Ekron (5:7–11), learning that Israel’s covenant privileges do not domesticate Yahweh’s awesome holiness (compare 2 Sam 6:9). Singular verb יַעֲלֶה (‘shall go up’) can refer either to Yahweh himself (OLV) or to the ark (OAV/ODV, explicitly supplied in Swete LXX [B] ἀναβήσηται κιβωτὸς Κυρίου, which also shortens ‘Yahweh, this holy God’ to τοῦ ἁγίου τούτου ‘this Holy One’ and reads διελθεῖν ‘pass through’ for לַעֲמֹד ‘stand’). Overrides automated gloss ‘forasmuch as’ on מֵעָלֵינוּ (H5921). DSS BOUNDS: 4QSamᵃ (4Q51, DJD XVII) resumes extant coverage at 6:20–21."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1SA-06-P2",
+      "is_poetry": false,
+      "analytical": "So they sent messengers to [the] inhabitants of Kiriath-jearim, saying, “[The] Philistines have returned the ark of YHWH; come-down, bring it up to you.”",
+      "literary": "They therefore dispatched messengers to the people living in Kiriath-jearim with this message: “The Philistines have sent back the ark of Yahweh; come down and bring it up to yourselves.”",
+      "dynamic": "So they sent messengers to the people of Kiriath-jearim with this word: “The Philistines have sent back the ark of Yahweh. Come down and take it up to your town.”",
+      "exegetical_note": "Fifth WLC paragraph start of ch. 6; contains H3068 #13 of 13 in ch. 6. Kiriath-jearim (קִרְיַת־יְעָרִים, H7157, ‘City of Forests,’ Deir el-Azhar / Abu Ghosh; formerly a Gibeonite-allied border town between Judah and Benjamin, Josh 9:17; 15:9; 18:14) sat roughly 13 km northeast and substantially higher in elevation than valley-floor Beth-shemesh—hence the precise topographical asyndetic imperatives רְדוּ הַעֲלוּ (‘come down, bring [it] up!’, Qal imperative of יָרַד H3381 + Hiphil imperative of עָלָה H5927; Swete LXX [B] adds καί). Extant within 4QSamᵃ (4Q51) bounds (6:20–21)."
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "book_code": "JOS",
+  "book_name": "Joshua",
+  "chapter": 8,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JOS-08-P1",
+      "title": "The Ambush and Capture of Ai",
+      "start_verse": 1,
+      "end_verse": 29
+    },
+    {
+      "id": "JOS-08-P2",
+      "title": "The Altar and Covenant Reading on Mount Ebal",
+      "start_verse": 30,
+      "end_verse": 35
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Joshua, “Do not fear and do not be dismayed; take with yourself all [the] people of war, and arise, go-up [to] Ai. See, I have given into your [sg.] hand [the] king of Ai, and his people, and his city, and his land.",
+      "literary": "Then Yahweh spoke to Joshua: “Have no fear, and do not lose heart in dismay. Lead all your fighting force up against Ai. Look—I have placed Ai’s king in your hand, along with his people, his city, and his land.",
+      "dynamic": "Then Yahweh told Joshua, “Do not be afraid or discouraged. Take the entire fighting force with you and march up against Ai. Look, I have already handed over to you the king of Ai, along with his people, his city, and his land.",
+      "exegetical_note": "WLC opens the first Masoretic paragraph break of Joshua 8, signaling Israel’s full restoration after the purge of Achan (7:26). CHAPTER AUDIT, MISSING-LXX MAP & VERIFIED QUMRAN BOUNDS FOR JOSHUA 8: 35 strictly prose verses (0 line breaks), 616 WLC tokens, strictly 10× H3068 (יְהוָה: vv. 1, 7, 8, 18, 27, 30, 31 [2×], 33 [2×]), 0× H3069, 2× H430 (both capitalized ‘God’: vv. 7, 30), 0× H136, 2 Masoretic Ketiv/Qere pairs (vv. 11, 16), 3 WLC paragraph starts (vv. 1, 18, 30), and 27/35 Swete LXX populated (8 missing-LXX verses in ch. 8: vv. 13 and 26 omitted in Swete LXX [B], and vv. 30–35 relocated in Swete LXX [B] to 9:3–8!). Verified Qumran DSS bounds (DJD XIV): strictly 4QJoshᵃ (4Q47, c. 200–100 BCE, extant 8:3–14, 8:18, and 8:34–35 positioned immediately before 5:2–7!); zero Qumran biblical fragments survive at 8:1–2, 8:15–17, or 8:19–33. Opens with the signature Deuteronomic war-oracle reassurance אַל־תִּירָא וְאַל־תֵּחָת (‘Do not fear and do not be dismayed,’ locked יָרֵא H3372 + חָתַת H2865; echoing Deut 1:21; 31:8; Josh 1:9) and prophetic perfect נָתַתִּי (‘I have given,’ echoing 6:2). Strictly overrides corrupted automated OSHB gloss ‘Leb Qamay’ on וְקוּם (קוּם H6965, ‘arise’). Contains 1× H3068 (יְהוָה, 1st of 10× in ch. 8)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall do to Ai and to its king just-as you [sg.] did to Jericho and to its king; only its plunder and its livestock you [pl.] may take-as-spoil for yourselves. Set for yourself an ambush for the city from behind it.”",
+      "literary": "Treat Ai and its king just as you treated Jericho and its king; yet this time you may claim its plunder and livestock as your own spoil. Post an ambush at the rear of the city.”",
+      "dynamic": "You must treat Ai and its king just as you treated Jericho and its king, except that this time you may keep its plunder and livestock for yourselves. Set an ambush behind the city.”",
+      "exegetical_note": "Highlights the poignant irony of Achan’s sin in ch. 7: whereas Jericho was the sacred firstfruits consecrated wholly to Yahweh (6:17–19), at the very next city Yahweh freely grants Israel שְׁלָלָהּ וּבְהֶמְתָּהּ (‘its plunder and its livestock,’ שָׁלָל H7998 + בְּהֵמָה H929; Swete LXX collapses both to τὴν προνομὴν τῶν κτηνῶν ‘the plunder of the livestock’). Introduces the tactical stratagem of the chapter with Qal participle אֹרֵב (אָרַב H693, ‘an ambush / men lying in wait’) placed מֵאַחֲרֶיהָ (‘from behind it,’ i.e., to the west, as v. 9 clarifies). Uses locked עָשָׂה (H6213, 2×) and מֶלֶךְ (H4428, 2×)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "So Joshua arose, and all [the] people of war, to go-up [to] Ai; and Joshua chose thirty thousand men, mighty-men of valor [strength], and sent them out [by] night.",
+      "literary": "So Joshua and all the people of war arose to go up to Ai. Joshua chose thirty thousand men, mighty warriors of valor, and sent them out by night.",
+      "dynamic": "So Joshua and the entire fighting force set out to march up to Ai. Joshua selected thirty thousand mighty warriors and dispatched them under cover of night.",
+      "exegetical_note": "VERIFIED QUMRAN MILESTONE: Opens the extant 8:3–14 band of 4QJoshᵃ (4Q47, DJD XIV, c. 200–100 BCE). Strictly overrides corrupted automated OSHB gloss ‘Leb Qamay’ on וַיָּקָם (קוּם H6965, ‘arose’). Pairs locked גִּבּוֹר (H1368) and locked חַיִל (H2428) in גִּבּוֹרֵי הַחַיִל (‘mighty warriors of valor,’ matching 6:2). Note the well-known numerical tension between the 30,000 night-ambush warriors here (v. 3) and the 5,000 ambush men in v. 12: scholars explain this either as two distinct flanking deployments (a main 30,000 force followed by a smaller 5,000 blocking detachment between Bethel and Ai) or as combined campaign sources (cf. Swete LXX omitting the 5,000 figure in v. 12)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "And he commanded them, saying, “See, you [pl.] [shall be] lying-in-ambush against the city from behind the city; do not go very far from the city, and all of you [pl.] be ready.",
+      "literary": "He issued his charge: “You are to wait in ambush behind the city; keep within close range of the walls, and stay alert and ready—every one of you.",
+      "dynamic": "He gave them these orders: “Listen carefully: you are to lie in ambush behind the city. Do not stay too far away from the city, and every one of you must stay alert and ready.",
+      "exegetical_note": "Continues Joshua’s tactical briefing to the ambush force using Qal active participle אֹרְבִים (אָרַב H693, ‘lying in ambush’) and Niphal participle נְכֹנִים (כּוּן H3559, ‘firm / ready / prepared’; Swete LXX ἕτοιμοι). Extant in 4QJoshᵃ (4Q47, 8:3–14)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "And I and all the people who [are] with me will draw-near to the city; and it shall be, when they come-out to meet us just-as at the first-time, then we will flee before them.",
+      "literary": "Then I and all the people with me will approach the city. When they come out to meet us, just as they did the first time, we will flee before them.",
+      "dynamic": "Meanwhile, I and all the troops with me will advance on the city. When they rush out to engage us just as they did the first time, we will turn and flee before them.",
+      "exegetical_note": "Turns Israel’s earlier humiliating rout (7:4–5, כַּאֲשֶׁר בָּרִאשֹׁנָה ‘just as at the first time’) into deliberate tactical bait: Joshua leverages Ai’s overconfidence to draw its entire garrison outside the walls. Extant in 4QJoshᵃ (4Q47, 8:3–14)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "And they will come-out after us until our drawing them away from the city—for they will say, ‘[They are] fleeing before us just-as at the first-time’—so we will flee before them.",
+      "literary": "They will stream out behind us until we lure them far from their walls, thinking, ‘They are running away from us just like the first time!’ So we shall keep fleeing ahead of them.",
+      "dynamic": "They will chase after us until we have lured them away from the city, thinking, ‘They are running away from us just like before!’ So we will keep fleeing ahead of them.",
+      "exegetical_note": "Hiphil infinitive construct הַתִּיקֵנוּ (נָתַק H5423, ‘our pulling/drawing them away,’ Swete LXX ἀποσπάσομεν; echoed in Niphal וַיִּנָּתְקוּ in v. 16) expresses cleanly severing the defenders from their fortified stronghold. Notice Swete LXX omits the closing resumptive clause וְנַסְנוּ לִפְנֵיהֶם (‘so we will flee before them’). Extant in 4QJoshᵃ (4Q47, 8:3–14)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "Then you [pl.] shall arise from the ambush and take-possession-of [dispossess] the city, for YHWH your [pl.] God will give it into your [pl.] hand.",
+      "literary": "Then you shall rise up from the ambush and seize possession of the city, for Yahweh your God will deliver it into your hand.",
+      "dynamic": "Then you will rise up from your ambush and capture the city, for Yahweh your God will hand it over to you.",
+      "exegetical_note": "Strictly overrides corrupted automated OSHB gloss ‘Leb Qamay’ on תָּקֻמוּ (קוּם H6965, ‘rise up’). Hiphil weqatal וְהוֹרַשְׁתֶּם (יָרַשׁ H3423, ‘dispossess / take possession of’) ties this tactical assault to the broader conquest promise of Deuteronomy. Note Swete LXX shortens this verse markedly, omitting the entire closing assurance ‘for Yahweh your God will give it into your hand.’ Uses locked H3068 and H430 (‘God’). Contains 1× H3068 (יְהוָה, 2nd of 10× in ch. 8) and 1× H430 (‘God,’ 1st of 2× in ch. 8). Extant in 4QJoshᵃ (4Q47, 8:3–14)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "And it shall be, when you [pl.] seize the city, you [pl.] shall set the city on fire; according-to [the] word of YHWH you [pl.] shall do. See, I have commanded you [pl.].”",
+      "literary": "As soon as you have taken the city, set it on fire. According to Yahweh’s word you shall carry it out. Take note—these are my orders.”",
+      "dynamic": "As soon as you capture the city, set it ablaze. Carry out everything just as Yahweh has spoken. See, I have given you your orders.”",
+      "exegetical_note": "Closes Joshua’s briefing with Hiphil תַּצִּיתוּ... בָּאֵשׁ (‘kindle/set on fire,’ יָצַת H3341—anticipating the smoke signal of vv. 19–21), anchored in locked דָּבָר (H1697, ‘word’) and locked עָשָׂה (H6213, ‘do’). Note Swete LXX omits the entire fire-setting clause here and reads ‘according to this word’ (κατὰ τὸ ῥῆμα τοῦτο) instead of MT כִּדְבַר יְהוָה (‘according to the word of Yahweh’). Contains 1× H3068 (יְהוָה, 3rd of 10× in ch. 8). Extant in 4QJoshᵃ (4Q47, 8:3–14)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "So Joshua sent them out, and they went to the place-of-ambush and settled between Bethel and Ai, on [the] west [lit. sea] of Ai; but Joshua spent-the-night on that night in [the] midst of the people.",
+      "literary": "So Joshua sent them off, and they went to the place of ambush and lay in wait between Bethel and Ai, to the west of Ai; but Joshua spent that night among the people.",
+      "dynamic": "So Joshua sent them off, and they moved into their ambush position between Bethel and Ai, just west of Ai. Meanwhile, Joshua spent that night with the rest of the army.",
+      "exegetical_note": "Locates the ambush position (הַמַּאְרָב H3993) precisely between Bethel and Ai, מִיָּם לָעָי (‘seaward/west of Ai,’ H3220; Swete LXX ἀπὸ θαλάσσης). CRITICAL OSHB OVERRIDE: Token #14 וַיָּלֶן is לוּן I (H3885a, ‘spent the night / lodged’), strictly overriding automated homograph gloss ‘murmur’ (לוּן II, matching 6:11!). Note Swete LXX omits the closing sentence ‘but Joshua spent that night in the midst of the people’ (compare the parallel night movement in v. 13). Extant in 4QJoshᵃ (4Q47, 8:3–14)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "And Joshua rose-early in the morning and mustered the people, and he went-up—he and [the] elders of Israel—before the people [to] Ai.",
+      "literary": "Joshua rose early in the morning and mustered the people, and he and the elders of Israel marched up at the head of the people to Ai.",
+      "dynamic": "Early the next morning Joshua mustered the army, and he and the elders of Israel marched at their head up to Ai.",
+      "exegetical_note": "Opens the battle day with Joshua’s signature Hiphil וַיַּשְׁכֵּם בַּבֹּקֶר (‘rose early in the morning,’ שָׁכַם H7925) and military verb וַיִּפְקֹד (‘mustered / inspected,’ פָּקַד H6485; Swete LXX ἐπεσκέψατο). Including זִקְנֵי יִשְׂרָאֵל (‘the elders of Israel,’ the very leaders who had prostrated themselves with Joshua in 7:6!) underscores renewed national unity. Extant in 4QJoshᵃ (4Q47, 8:3–14)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "And all the people of war who [were] with him went-up and drew-near and came opposite the city, and they encamped on [the] north of Ai; now the valley [lay] between him and Ai.",
+      "literary": "All the fighting men who were with him marched up, drew near, and came before the city; they encamped to the north of Ai, with a valley between him and Ai.",
+      "dynamic": "All the fighting troops with him marched up, approached the front of the city, and set up camp north of Ai, with a valley separating them from Ai.",
+      "exegetical_note": "KETIV/QERE: Token #15 Ketiv בינו (defective spelling of preposition בֵּין + 3ms suffix) vs. Qere בֵּינָיו (standard plural-stem preposition form ‘between him [and Ai],’ exact same orthographic pair as 3:4); primary tiers follow Qere while noting Ketiv transparently. Unusual definite construct phrase הָעָם הַמִּלְחָמָה (‘the people [of] war,’ cf. v. 1, 3 עַם הַמִּלְחָמָה) uses an appositional article. Notice Swete LXX ends v. 11 with ἀπ᾽ ἀνατολῶν (‘from the east’) instead of MT מִצְּפוֹן (‘from the north’) and omits the valley clause entirely! Extant in 4QJoshᵃ (4Q47, 8:3–14)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "And he took about five thousand men and set them [as] an ambush between Bethel and Ai, on [the] west [lit. sea] of the city.",
+      "literary": "He took about five thousand men and stationed them in ambush between Bethel and Ai, to the west of the city.",
+      "dynamic": "Joshua took about five thousand men and stationed them in ambush between Bethel and Ai, to the west of the city.",
+      "exegetical_note": "Places a five-thousand-man ambush contingent between Bethel and Ai (protecting Israel’s flank from Bethel’s intervention, cf. v. 17, or summarizing/doubleting the ambush deployment of vv. 3–9). Notably, Swete LXX dramatically condenses v. 12 to just seven words: καὶ τὰ ἔνεδρα τῆς πόλεως ἀπὸ θαλάσσης (‘and the ambush of the city was on the west’), omitting the 5,000 figure altogether—and then omitting all of v. 13! Extant in 4QJoshᵃ (4Q47, 8:3–14)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "So the people stationed the entire camp which [was] on [the] north of the city and its rear-guard [lit. heel] on [the] west [lit. sea] of the city; and Joshua went on that night into [the] midst of the valley.",
+      "literary": "So the people stationed the main camp north of the city and its rear guard to the west of the city. And Joshua went down that night into the midst of the valley.",
+      "dynamic": "Thus the troops were positioned with the main camp north of the city and the ambush contingent to the west. That night Joshua moved down into the middle of the valley.",
+      "exegetical_note": "MISSING-LXX VERSE: Completely omitted in Swete LXX (Codex Vaticanus B, absent from the Greek text of ch. 8), which jumps straight from its abbreviated v. 12 to v. 14 as part of the shorter Old Greek Ai recension. Preserved in WLC/MT and extant in 4QJoshᵃ (4Q47, 8:3–14)! Vivid military metaphor עֲקֵבוֹ (lit. ‘its heel,’ עָקֵב H6119) denotes the rear/ambush detachment positioned behind the city on the west. Uses locked מַחֲנֶה (H4264, ‘camp’) and shows Joshua advancing into the valley (הָעֵמֶק H6010) so the king of Ai will spot him at first light (v. 14)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when [the] king of Ai saw [it], that [the] men of the city hurried and rose-early and went-out to meet Israel for battle—he and all his people—at the appointed-place before the Arabah [rift-plain]; yet he did not know that an ambush [was set] for him from behind the city.",
+      "literary": "When the king of Ai saw this, he and all his people—the men of the city—hurried, rose early, and went out to meet Israel in battle at the appointed place overlooking the Arabah, all unaware that an ambush waited for him behind the city.",
+      "dynamic": "As soon as the king of Ai saw this, he and all the men of the city wasted no time; they rose early and rushed out to meet Israel in battle at a chosen spot overlooking the Jordan Valley. He had no idea that an ambush was waiting for him behind the city.",
+      "exegetical_note": "Dramatic irony peaks as the king of Ai takes the bait headlong. Notice MT’s rapid sequence of three plural verbs (וַיְמַהֲרוּ וַיַּשְׁכִּימוּ וַיֵּצְאוּ ‘hurried, rose early, went out’) with delayed subject ‘the men of the city’ and appositional ‘he and all his people’ (Swete LXX simplifies to singular ‘he hurried and went out’ and reads ἐπ᾽ εὐθείας ‘straight ahead’ for MT לַמּוֹעֵד לִפְנֵי הָעֲרָבָה). Uses locked מוֹעֵד (H4150, here spatial/tactical ‘appointed place / meeting point’ facing the Arabah/Jordan rift, הָעֲרָבָה H6160). VERIFIED QUMRAN BOUNDARY: Closes the extant 8:3–14 band of 4QJoshᵃ (4Q47, DJD XIV); zero Qumran fragments survive at 8:15–17."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "And Joshua and all Israel let-themselves-be-beaten before them and fled [by the] way of the wilderness.",
+      "literary": "Joshua and all Israel feigned defeat before them and fled along the road toward the wilderness.",
+      "dynamic": "Joshua and all Israel pretended to be driven back before them and fled down the road toward the wilderness.",
+      "exegetical_note": "Rare Niphal wayyiqtol וַיִּנָּגְעוּ (נָגַע H5060, ‘touch / strike’—here tolerative/reflexive Niphal ‘let themselves be struck / feigned defeat,’ Swete LXX ἀνεχώρησεν ‘withdrew’; cf. the identical tactic against Benjamin in Judg 20:32, 39!). CRITICAL OSHB OVERRIDE: Token #8 הַמִּדְבָּר (מִדְבָּר H4057, ‘wilderness’) strictly overrides automated homograph gloss ‘mouth.’ Zero Qumran fragments survive at 8:15–17."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "And all the people who [were] in Ai were called-out to pursue after them; so they pursued after Joshua and were drawn-away from the city.",
+      "literary": "All the people who were in Ai were called out to pursue them, and as they pursued Joshua, they were drawn away from the city.",
+      "dynamic": "All the people in Ai were called out to chase them, and in their pursuit of Joshua they were lured completely away from the city.",
+      "exegetical_note": "SEMANTIC PLACE-NAME KETIV/QERE: Token #5 Ketiv בעיר (בָּעִיר ‘in the city’) vs. Qere בָּעַי (‘in Ai’); primary tiers follow Qere (‘in Ai’) while noting Ketiv (‘in the city’) transparently (Swete LXX condenses the verse and omits the opening clause, reading only ‘and they pursued after the sons of Israel, and they themselves were separated from the city’). Niphal וַיִּזָּעֲקוּ (זָעַק H2199, ‘were summoned / called to arms’) and Niphal וַיִּנָּתְקוּ (נָתַק H5423, ‘were drawn away,’ fulfilling Joshua’s exact prediction הַתִּיקֵנוּ in v. 6!) confirm the trap has sprung."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "And not a man was left in Ai and Bethel who did not go-out after Israel; and they left the city open and pursued after Israel.",
+      "literary": "Not a single man remained in Ai or Bethel who did not go out after Israel. They left the city wide open as they pursued Israel.",
+      "dynamic": "Not one man was left behind in Ai or Bethel who did not join the chase after Israel. They left the city completely unguarded and open as they rushed after Israel.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Token #12 וַיַּעַזְבוּ is Qal wayyiqtol of עָזַב I (H5800a, ‘leave / abandon’), strictly overriding automated homograph gloss ‘restore; repair’ (עָזַב II)! Notice MT’s mention of neighboring Bethel (וּבֵית אֵל #5–6, about 2–3 km west of Ai, whose garrison evidently joined Ai’s sortie; Swete LXX omits ‘and Bethel,’ reading simply ἐν τῇ Γαί ‘in Ai’). Leaving the city פְּתוּחָה (‘open / unbarred,’ פָּתַח H6605) contrasts starkly with barred Jericho in 6:1."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "Then YHWH said to Joshua, “Stretch-out with the javelin which [is] in your [sg.] hand toward Ai, for into your [sg.] hand I will give it.” So Joshua stretched-out with the javelin which [was] in his hand toward the city.",
+      "literary": "Then Yahweh directed Joshua: “Extend the javelin you hold toward Ai, for I am giving it into your grasp.” At once Joshua pointed the javelin in his hand toward the city.",
+      "dynamic": "Then Yahweh told Joshua, “Point the javelin in your hand toward Ai, for I am handing the city over to you.” So Joshua held out the javelin in his hand toward the city.",
+      "exegetical_note": "WLC opens the second Masoretic paragraph break (8:18–29), marking the decisive turning point of the battle. VERIFIED QUMRAN MILESTONE: Isolated extant verse in 4QJoshᵃ (4Q47, DJD XIV; zero Qumran fragments survive at 8:15–17 or 8:19–33!). Weapon כִּידוֹן (H3591, ‘javelin / light spear / curved sickle-sword,’ Swete LXX γαῖσον ‘javelin’) functions both as a visible glint-signal to the western ambush (v. 19) and as a sacred-war sign deliberately echoing Moses’s outstretched staff at the Red Sea and Rephidim (Exod 14:16; 17:9–12; reinforced in v. 26). Note Swete LXX inserts an extra promise inside Yahweh’s speech (‘and the ambush shall rise up quickly from their place,’ anticipating v. 19). Contains 1× H3068 (יְהוָה, 4th of 10× in ch. 8)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "And the ambush rose-up quickly from its place, and they ran as his hand stretched-out, and they entered the city and captured it, and they hurried and set the city on fire.",
+      "literary": "The instant he extended his hand, the ambush surged from cover, raced into the city, seized it, and hurriedly put it to the torch.",
+      "dynamic": "The moment Joshua stretched out his hand, the men in ambush sprang quickly from their hiding place, sprinted into the city, captured it, and promptly set it ablaze.",
+      "exegetical_note": "Strictly overrides corrupted automated OSHB gloss ‘Leb Qamay’ on קָם (קוּם H6965, ‘rose up’). Notice the rapid chain of five action verbs (קָם ‘rose up’ → וַיָּרוּצוּ ‘ran’ → וַיָּבֹאוּ ‘entered’ → וַיִּלְכְּדוּהָ ‘captured it’ → וַיְמַהֲרוּ וַיַּצִּיתוּ ‘hurried and set on fire’), executing Joshua’s orders in vv. 7–8 with clockwork precision. Zero Qumran fragments survive across 8:19–33."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "And [the] men of Ai turned behind them and looked, and behold!—[the] smoke of the city had gone-up to the heavens [sky], and there were no hands [power/way] in them to flee this-way or that-way. And the people fleeing [to] the wilderness turned-around against the pursuer.",
+      "literary": "As the men of Ai glanced over their shoulders, smoke from their city was billowing up to the sky, leaving them no avenue to escape in any direction. Meanwhile, the people fleeing toward the wilderness turned round on those chasing them.",
+      "dynamic": "When the men of Ai glanced back, they saw smoke from their city billowing into the sky, and they had no way to escape in any direction, and the Israelites who had been fleeing toward the wilderness wheeled around on their pursuers.",
+      "exegetical_note": "Vivid Hebrew idiom וְלֹא־הָיָה בָהֶם יָדַיִם לָנוּס הֵנָּה וָהֵנָּה (lit. ‘there were no hands in them to flee hither and thither,’ יָד H3027 dual ‘hands / strength / room’; Swete LXX paraphrases οὐκέτι εἶχον ποῦ φύγωσιν ‘they no longer had anywhere to flee’ and omits the closing Israelite counter-turn clause) captures total tactical paralysis. CRITICAL OSHB OVERRIDE: Token #20 הַמִּדְבָּר (מִדְבָּר H4057, ‘wilderness’) strictly overrides automated homograph gloss ‘mouth.’ Uses locked שָׁמַיִם (H8064, ‘heavens / sky’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "For Joshua and all Israel saw that the ambush had captured the city and that [the] smoke of the city had gone-up; so they turned-back and struck-down [the] men of Ai.",
+      "literary": "When Joshua and all Israel saw that the ambush had captured the city and that the smoke of the city was rising, they turned back and struck down the men of Ai.",
+      "dynamic": "As soon as Joshua and all Israel saw that the ambush force had taken the city and that smoke was rising from it, they wheeled around and attacked the men of Ai.",
+      "exegetical_note": "Mirrors the defenders’ horrified glimpse of the smoke (v. 20) with Joshua’s victorious recognition of the prearranged signal (vv. 8, 19), triggering the hammer-and-anvil counterattack (וַיָּשֻׁבוּ וַיַּכּוּ ‘they turned back and struck down’). Swete LXX expands ‘smoke of the city’ with εἰς τὸν οὐρανόν (‘to heaven,’ harmonizing with v. 20)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "And those [others] came-out from the city to meet them, so they were to Israel in the midst—these on this-side and those on that-side—and they struck them down until not leaving to it a survivor or escapee.",
+      "literary": "Out from the city poured the ambush force to intercept them, leaving Ai’s men hemmed in by Israel on both flanks. Israel cut them down until neither survivor nor escapee remained.",
+      "dynamic": "Meanwhile, the ambush troops poured out of the city to meet them, trapping the men of Ai right in the middle of the Israelite forces—with Israelites closing in from both sides. They cut them down until not a single survivor or fugitive was left.",
+      "exegetical_note": "Completes the double envelopment: the ambush detachment (‘these,’ אֵלֶּה) emerges from the burning city while Joshua’s main force closes from the wilderness road, catching Ai בַּתָּוֶךְ (‘in the middle’). Closing totality formula עַד־בִּלְתִּי הִשְׁאִיר־לוֹ שָׂרִיד וּפָלִיט (‘until not leaving it a survivor or escapee,’ שָׂרִיד H8300 + פָּלִיט H6412; Swete LXX σεσωσμένον καὶ διαπεφευγότα) directly echoes Deuteronomy’s conquest idiom (Deut 2:34; 3:3)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "Yet [the] king of Ai they seized alive, and they brought him near to Joshua.",
+      "literary": "But the king of Ai they captured alive and brought him to Joshua.",
+      "dynamic": "However, they took the king of Ai alive and brought him to Joshua.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Token #5 חָי is adjective חַי (H2416a, ‘alive / living,’ Swete LXX ζῶντα), strictly overriding corrupted automated homograph gloss ‘kinsfolk’ (H2416d)! Fronted object וְאֶת־מֶלֶךְ הָעַי (‘And the king of Ai’) singles him out for public judicial execution in v. 29 (cf. 10:22–26). Uses locked מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when Israel finished slaying all [the] inhabitants of Ai in the open-field, in the wilderness where they had pursued them, and all of them had fallen by [the] mouth [edge] of [the] sword until their coming-to-an-end, that all Israel returned [to] Ai and struck it by [the] mouth [edge] of [the] sword.",
+      "literary": "Once Israel had cut down every inhabitant of Ai in the open fields and wilderness of the chase, until the last of them lay fallen by the sword’s edge, the whole army turned back to Ai itself and put it to the sword.",
+      "dynamic": "Once Israel had finished slaughtering all the inhabitants of Ai in the open fields and the wilderness where they had chased them, and every last one had fallen by the sword, the entire Israelite army returned to Ai and put the remaining city to the sword.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Token #10 בַּמִּדְבָּר (מִדְבָּר H4057, ‘wilderness’) strictly overrides automated homograph gloss ‘mouth.’ Doubles the classic martial idiom לְפִי־חֶרֶב (lit. ‘to the mouth/edge of the sword,’ #16–17 and #26–27, matching 6:21) to distinguish the battlefield pursuit outside from the mopping-up action inside the city. Swete LXX expands the terrain description (‘in the plains and on the mountain on the descent’) and switches to singular ‘Joshua returned to Ai and struck it.’"
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "And all the ones falling on that day, from man even to woman, were twelve thousand—all [the] people [lit. men] of Ai.",
+      "literary": "And all who fell that day, both men and women, numbered twelve thousand—all the people of Ai.",
+      "dynamic": "In all, twelve thousand people fell that day—both men and women, the entire population of Ai.",
+      "exegetical_note": "Records the total casualties using the comprehensive merism מֵאִישׁ וְעַד־אִשָּׁה (‘from man even to woman,’ cf. 6:21) and inclusive summary כֹּל אַנְשֵׁי הָעָי (‘all the people [lit. men] of Ai,’ Swete LXX πάντας τοὺς κατοικοῦντας Γαί ‘all the inhabitants of Ai’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "And Joshua did not draw-back his hand which he had stretched-out with the javelin until he had devoted-to-destruction all [the] inhabitants of Ai.",
+      "literary": "Joshua kept his outstretched hand holding the javelin raised without lowering it until every last inhabitant of Ai had been devoted to destruction.",
+      "dynamic": "Joshua did not lower the hand holding his outstretched javelin until every inhabitant of Ai had been completely destroyed.",
+      "exegetical_note": "MISSING-LXX VERSE: Completely omitted in Swete LXX (Codex Vaticanus B, absent from the Greek text of ch. 8), reflecting the shorter Old Greek recension of the Ai narrative (just as v. 13 is omitted). Preserved in WLC/MT, where it creates a profound typological parallel to Moses holding up his hands with the staff of God throughout the battle against Amalek until victory was complete (Exod 17:11–12), casting Joshua unmistakably as the new Moses! Uses locked Hiphil הֶחֱרִים (חָרַם H2763, ‘devoted to destruction’) and כִּידוֹן (‘javelin,’ matching v. 18). Zero Qumran fragments survive at 8:26."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "Only the livestock and [the] plunder of that city Israel took-as-spoil for themselves, according-to [the] word of YHWH which he had commanded Joshua.",
+      "literary": "Israel took only the city’s livestock and plunder as spoil for themselves, keeping the word Yahweh had given Joshua.",
+      "dynamic": "However, the Israelites kept the livestock and the plunder of that city for themselves, just as Yahweh had instructed Joshua.",
+      "exegetical_note": "Explicitly notes Israel’s faithful compliance with Yahweh’s revised spoil directive in v. 2 (כִּדְבַר יְהוָה, locked דָּבָר H1697)—sharply contrasting Achan’s unauthorized grab at Jericho (7:1, 21) with Israel’s lawful blessing at Ai. Swete LXX again abbreviates ‘the livestock and the plunder’ to τῶν σκύλων (‘the spoils’). Contains 1× H3068 (יְהוָה, 5th of 10× in ch. 8)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "So Joshua burned Ai and made it a mound [tell] of perpetuity [forever], a desolation until this day.",
+      "literary": "Thus Joshua consigned Ai to flames, leaving it a lasting mound of rubble—a barren waste to this day.",
+      "dynamic": "Then Joshua burned Ai to the ground and turned it into a permanent mound of ruins—a wasteland that remains to this day.",
+      "exegetical_note": "Executes the Deuteronomic penalty for a devoted town (Deut 13:16, תֵּל עוֹלָם ‘a permanent tell/mound,’ תֵּל H8510 + עוֹלָם H5769, paired with שְׁמָמָה H8077 ‘desolation’; Swete LXX χῶμα ἀοίκητον εἰς τὸν αἰῶνα ‘an uninhabited mound forever’). Features an understated Hebrew pun on the city’s very name הָעַי (‘the Ruin’): Joshua literally makes ‘the Ruin’ a permanent mound of ruins ‘to this day.’"
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JOS-08-P1",
+      "is_poetry": false,
+      "analytical": "And [the] king of Ai he hanged upon the tree until [the] time of the evening; and as the sun went-down, Joshua commanded and they brought-down his corpse from the tree and cast it at [the] entrance of [the] gate of the city, and they raised-up over him a great heap of stones [that remains] until this day.",
+      "literary": "The king of Ai he suspended on a tree until dusk. As the sun went down, Joshua ordered his corpse lowered from the tree and flung down at the entrance of the city’s gate, where they stacked over it a massive cairn of stones that endures to this day.",
+      "dynamic": "Joshua hanged the king of Ai on a tree until evening. At sunset Joshua gave orders to take his corpse down from the tree, throw it at the entrance of the city gate, and pile a great heap of stones over it—a heap that still stands to this day.",
+      "exegetical_note": "TORAH COMPLIANCE LINK: Removing the king’s corpse (נִבְלָתוֹ H5038) from the tree at sunset (וּכְבוֹא הַשֶּׁמֶשׁ) strictly obeys Moses’s statute in Deut 21:22–23 (‘his body shall not remain overnight on the tree... for anyone hanged is cursed by God, and you shall not defile your land’)—forming a direct thematic bridge into the Mount Ebal Torah-reading ceremony immediately following in v. 30! Notice the chilling visual echo of Achan’s stone cairn in 7:26 (גַּל־אֲבָנִים גָּדוֹל ‘a great heap of stones,’ strictly overriding corrupted automated OSHB gloss ‘Leb Qamay’ on וַיָּקִימוּ #25 and ‘forasmuch as’ on עַל #5, #26). Swete LXX expands ‘on a tree’ to ἐπὶ ξύλου διδύμου (‘on a forked/twin tree’) and reads εἰς τὸν βόθρον (‘into the pit’) rather than MT ‘at the entrance of the city gate.’"
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JOS-08-P2",
+      "is_poetry": false,
+      "analytical": "At-that-time Joshua built an altar to YHWH, [the] God of Israel, on Mount Ebal,",
+      "literary": "At that time Joshua built an altar to Yahweh, the God of Israel, on Mount Ebal,",
+      "dynamic": "Then Joshua built an altar to Yahweh, the God of Israel, on Mount Ebal,",
+      "exegetical_note": "WLC opens the third and final Masoretic paragraph break of Joshua 8 (8:30–35), inaugurating the landmark covenant-renewal liturgy in the central highlands directly fulfilling Deut 27:1–8. MAJOR TEXT-CRITICAL RELOCATION (THREE ANCIENT POSITIONS): Verses 8:30–35 have no aligned Greek text in ch. 8 because (1) MT/WLC places the Mount Ebal ceremony here after the capture of Ai (8:30–35); (2) Swete LXX (Codex Vaticanus B) relocates all six verses after the Canaanite coalition notice of 9:1–2 (appearing in Greek Joshua ch. 9 under 9:3–8, opening here at LXX 9:3: Τότε οἰκοδόμησεν Ἰησοῦς θυσιαστήριον Κυρίῳ τῷ θεῷ Ἰσραὴλ ἐν ὄρει Γαιβάλ); and (3) the oldest manuscript of Joshua in any language, 4QJoshᵃ (4Q47, DJD XIV, c. 200–100 BCE), preserves 8:34–35 positioned immediately after the Jordan crossing and BEFORE Gilgal circumcision (5:2–7; 8:30–33 do not survive on the extant leather, though the placement of 8:34–35 aligns with Josephus, Ant. 5.1.19 §69–70!). Notice BOTH MT and Swete LXX (9:3 ἐν ὄρει Γαιβάλ) confirm Mount Ebal (הַר עֵיבָל), corroborating MT Deut 27:4 against Samaritan Pentateuch ‘Mount Gerizim.’ Archaic syntax אָז + Qal yiqtol יִבְנֶה (‘Then [at that time] he built,’ locked בָּנָה H1129; cf. Exod 15:1; Josh 10:12) marks elevated historical narration. Uses locked מִזְבֵּחַ (H4196, ‘altar’), H3068, and H430 (‘God’). Contains 1× H3068 (יְהוָה, 6th of 10× in ch. 8) and 1× H430 (‘God,’ 2nd of 2× in ch. 8)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "JOS-08-P2",
+      "is_poetry": false,
+      "analytical": "just-as Moses, [the] servant of YHWH, had commanded [the] sons of Israel—as [is] written in [the] scroll [book] of [the] instruction [law] of Moses—an altar of whole [unhewn] stones upon which no one had wielded iron. And they offered-up upon it burnt-offerings to YHWH, and they sacrificed peace-offerings.",
+      "literary": "following all that Moses, Yahweh’s servant, had instructed the sons of Israel—just as recorded in the Scroll of the Law of Moses: an altar fashioned from whole, unhewn stones untouched by iron. Upon it they presented burnt offerings to Yahweh and offered peace offerings.",
+      "dynamic": "just as Moses, the servant of Yahweh, had commanded the Israelites, following what was written in the Scroll of the Law of Moses: an altar made of whole, uncut stones untouched by any iron tool. On it they offered burnt offerings to Yahweh and sacrificed fellowship offerings.",
+      "exegetical_note": "MISSING-LXX IN CH. 8 (RELOCATED TO SWETE LXX 9:4): Relocated in Swete LXX (B) to 9:4 (reading θυσιαστήριον λίθων ὁλοκλήρων ἐφ᾽ οὓς οὐκ ἐπεβλήθη σίδηρος· καὶ ἀνεβίβασεν ἐκεῖ ὁλοκαυτώματα Κυρίῳ, θυσίαν σωτηρίου ‘an altar of whole stones on which iron was not laid; and he offered up there burnt offerings to the Lord, a sacrifice of well-being’). Directly fulfills Exod 20:25 and Deut 27:5–7 (אֲבָנִים שְׁלֵמוֹת אֲשֶׁר לֹא־הֵנִיף עֲלֵיהֶן בַּרְזֶל ‘whole/unhewn stones upon which one has not wielded iron,’ שָׁלֵם H8003 + Hiphil נוּף H5130 + בַּרְזֶל H1270). Stacks six locked Pentateuchal terms in one verse: עֶבֶד (H5650, ‘servant of Yahweh,’ cf. Deut 34:5; Josh 1:1), תּוֹרָה (H8451, ‘instruction / law’), מִזְבֵּחַ (H4196, ‘altar’), עֹלָה (H5930, ‘burnt offerings’), שֶׁלֶם (H8002, ‘peace / fellowship offerings’), and H3068. Overrides automated gloss ‘forasmuch as’ on עֲלֵיהֶן (#19) and עָלָיו (#22). Contains 2× H3068 (יְהוָה, #5 and #24—7th and 8th of 10× in ch. 8). Zero Qumran fragments survive at 8:31."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "JOS-08-P2",
+      "is_poetry": false,
+      "analytical": "And he wrote there upon the stones a copy of [the] instruction [law] of Moses, which he had written before [the] sons of Israel.",
+      "literary": "There, in the presence of the sons of Israel, Joshua inscribed upon the stones a duplicate of Moses’s law—the very law he had written.",
+      "dynamic": "There, in the presence of the Israelites, Joshua inscribed on the stones a copy of the law of Moses that Moses had written.",
+      "exegetical_note": "MISSING-LXX IN CH. 8 (RELOCATED TO SWETE LXX 9:5): Relocated in Swete LXX (B) to 9:5, where Greek translates מִשְׁנֵה תּוֹרַת מֹשֶׁה (‘a copy/duplicate of the law of Moses,’ מִשְׁנֶה H4932 + locked תּוֹרָה H8451) as τὸ δευτερονόμιον, νόμον Μωυσῆ (‘the Deuteronomion, the law of Moses’—echoing LXX Deut 17:18, the very Greek compound from which the English book name ‘Deuteronomy’ derives!). Fulfills Deut 27:2–4, 8 (inscribing the words of the Torah clearly upon plastered standing stones—distinct from the unhewn altar stones of v. 31, though here both stand side by side on Mount Ebal). Notice MT’s ambiguous 3ms subject on כָּתַב (#10, ‘which he [Moses, or Joshua] wrote’—clarified naturally as Moses in ODV, matching the antecedent ‘law of Moses’). Overrides automated gloss ‘forasmuch as’ on עַל (#3). Zero Qumran fragments survive at 8:32."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "JOS-08-P2",
+      "is_poetry": false,
+      "analytical": "And all Israel—and his elders and officers and his judges—[were] standing on this-side and on that-side of the ark opposite the priests, the Levites, [the] bearers of [the] ark of [the] covenant of YHWH, as the sojourner so the native-born: half of it toward [the] front of Mount Gerizim and the [other] half of it toward [the] front of Mount Ebal, just-as Moses, [the] servant of YHWH, had commanded to bless the people Israel at the first.",
+      "literary": "All Israel—sojourner and native-born alike, flanked by elders, officers, and judges—arrayed themselves along either side of the ark opposite the Levitical priests who bore the ark of Yahweh’s covenant. One half stood toward Mount Gerizim, the other half toward Mount Ebal, fulfilling the earliest charge of Moses, the servant of Yahweh, for blessing the people of Israel.",
+      "dynamic": "All Israel—foreigners and native-born citizens alike—together with their elders, officers, and judges, stood on either side of the ark facing the Levitical priests who carried the ark of Yahweh’s covenant. Half of the people stood facing Mount Gerizim and the other half facing Mount Ebal, just as Moses, the servant of Yahweh, had previously commanded for blessing the people of Israel.",
+      "exegetical_note": "MISSING-LXX IN CH. 8 (RELOCATED TO SWETE LXX 9:6): Relocated in Swete LXX (B) to 9:6 (confirming the twin-mountain amphitheater ἥμισυ πλησίον ὄρους Γαριζείν, καὶ οἳ ἦσαν ἥμισυ πλησίον ὄρους Γαιβάλ ‘half near Mount Gerizim, and half near Mount Ebal’!). Directly fulfills Deut 11:29 and 27:11–13, stationing six tribes toward Gerizim (blessing) and six toward Ebal (curse) across the natural acoustic valley of Shechem, with the ark at the center. Stacks nine locked Pentateuchal/Historical terms: שָׁפַט (H8199, ‘judges’), אָרוֹן (H727, 2×), כֹּהֵן (H3548) + לֵוִי (H3881, Deuteronomy’s iconic phrase הַכֹּהֲנִים הַלְוִיִּם ‘the Levitical priests’), בְּרִית (H1285), גֵּר (H1616, ‘sojourner / foreigner,’ paired inclusively with אֶזְרָח H249 ‘native-born’), עֶבֶד (H5650), בָּרַךְ (H1288, ‘bless,’ strictly overriding automated OSHB gloss ‘kneel’), and H3068. Notice rare double-determined noun וְהַחֶצְיוֹ (‘and the [other] half of it,’ article + 3ms suffix, #24, cf. 7:21 הָאָהֳלִי). Contains 2× H3068 (יְהוָה, #16 and #33—9th and 10th [final] H3068 of ch. 8). Zero Qumran fragments survive at 8:33."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "JOS-08-P2",
+      "is_poetry": false,
+      "analytical": "And after this he read all [the] words of the instruction [law]—the blessing and the curse—according-to all that [is] written in [the] scroll [book] of the instruction [law].",
+      "literary": "Afterward he proclaimed aloud every word of the law—both the blessing and the curse—faithful to everything recorded in the Scroll of the Law.",
+      "dynamic": "Afterward Joshua read aloud every word of the law—both the blessings and the curses—exactly as it was written in the Scroll of the Law.",
+      "exegetical_note": "MISSING-LXX IN CH. 8 (RELOCATED TO SWETE LXX 9:7) & SUPREME QUMRAN DSS WITNESS: Relocated in Swete LXX (B) to 9:7 (καὶ μετὰ ταῦτα οὕτως ἀνέγνω Ἰησοῦς πάντα τὰ ῥήματα τοῦ νόμου τούτου, τὰς εὐλογίας καὶ τὰς κατάρας). EXTANT IN 4QJoshᵃ (4Q47, DJD XIV, c. 200–100 BCE), where 8:34–35 stands at the top of Column 1 immediately BEFORE 5:2–7 (the Gilgal circumcision)—providing physical Dead Sea Scrolls evidence that the Mount Ebal Torah-reading ceremony circulated in three distinct narrative placements in antiquity (4QJoshᵃ before 5:2; MT at 8:30–35; Swete LXX at 9:3–8)! Singular collectives הַבְּרָכָה וְהַקְּלָלָה (‘the blessing and the curse,’ בְּרָכָה H1293 + קְלָלָה H7045, echoing Deut 11:26; 27:15–28:68; 30:1, 19) are naturally pluralized in ODV. Uses locked דָּבָר (H1697) and תּוֹרָה (H8451, 2×), and overrides automated OSHB gloss ‘forasmuch as’ on כֵן (#2)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "JOS-08-P2",
+      "is_poetry": false,
+      "analytical": "There was not a word from all that Moses commanded which Joshua did not read before all [the] assembly of Israel, and the women, and the little-ones, and the sojourner walking in their midst.",
+      "literary": "No word from all Moses’s commands went unread by Joshua before the full assembly of Israel, along with the women, the little children, and the sojourners walking among them.",
+      "dynamic": "Not a single word of all that Moses had commanded went unread by Joshua before the entire assembly of Israel—including the women, the children, and the foreigners living among them.",
+      "exegetical_note": "MISSING-LXX IN CH. 8 (RELOCATED TO SWETE LXX 9:8) & FINAL EXTANT VERSE OF 4QJoshᵃ’s EBAL BAND: Relocated in Swete LXX (B) to 9:8 (εἰς τὰ ὦτα πάσης ἐκκλησίας υἱῶν Ἰσραήλ, τοῖς ἀνδράσιν καὶ ταῖς γυναιξὶν καὶ τοῖς παιδίοις, καὶ τοῖς προσηλύτοις ‘in the ears of the entire assembly of the sons of Israel, to the men, women, children, and proselytes’). EXTANT IN 4QJoshᵃ (4Q47, DJD XIV), immediately followed by a brief transitional line leading straight into 5:2! Closes the Mount Ebal covenant ceremony by fulfilling Deut 31:11–13 to the letter: Israel’s public Torah reading encompasses the whole covenant community without exception—using locked דָּבָר (H1697, ‘word’), locked קָהָל (H6951, ‘assembly’), women (הַנָּשִׁים), little children (הַטַּף H2945), and locked גֵּר (H1616, ‘the sojourner / foreigner walking in their midst’)."
+    }
+  ]
+}

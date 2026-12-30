@@ -1,0 +1,209 @@
+{
+  "book_code": "1KI",
+  "book_name": "1 Kings",
+  "chapter": 4,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1KI-04-P1",
+      "title": "Solomon’s Royal Officials",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "1KI-04-P2",
+      "title": "Solomon’s Twelve District Governors",
+      "start_verse": 7,
+      "end_verse": 19
+    },
+    {
+      "id": "1KI-04-P3",
+      "title": "The Abundance of Judah and Israel",
+      "start_verse": 20,
+      "end_verse": 20
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1KI-04-P1",
+      "is_poetry": false,
+      "analytical": "And the king Solomon was king over all Israel.",
+      "literary": "Thus King Solomon reigned as king over all Israel.",
+      "dynamic": "King Solomon ruled as king over all Israel.",
+      "exegetical_note": "WLC paragraph start (1st of 15 in ch. 4: vv. 1, 2, 3, 5, 7, 8, 9, 10, 11, 12, 13, 14, 17, 18, 19). Chapter 4 overview (MT 4:1–20 = EV 4:1–20; EV 4:21–34 correspond to MT 5:1–14): 20 prose verses, 200 WLC tokens, 0 occurrences of the Tetragrammaton (יְהוָה, H3068), 0 of אֱלֹהִים (H430), and 1 Masoretic Ketiv/Qere pair (v. 7). Qumran witness bounds: no Dead Sea Scrolls manuscripts are extant for 1 Kings 4. Swete LXX (3 Kingdoms 4): Swete 4:1–16 align with MT 4:1–16 (with expansions at v. 6 and omissions at vv. 4–5), whereas Swete 4:17–19 reorder MT 4:17–19 (Swete 4:17 = MT 4:18; Swete 4:18 = MT 4:19; Swete 4:19 = MT 4:17), Swete 4:20 corresponds to MT 5:7 (MT 4:20 appears in Swete Miscellany #2 at 3 Kgs 2:46a), and Swete 4:21–33 continue into MT ch. 5. Wayyiqtol וַיְהִי (הָיָה H1961) + articular הַמֶּלֶךְ שְׁלֹמֹה + anarthrous predicate מֶלֶךְ (‘king,’ H4428) summarizes Solomon’s consolidated sovereignty over the united kingdom (cf. Swete βασιλεύων ‘reigning’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1KI-04-P1",
+      "is_poetry": false,
+      "analytical": "And these [were] the officials who [belonged] to him: Azariah son of Zadok [was] the priest;",
+      "literary": "And these were his chief officials: Azariah the son of Zadok was the priest;",
+      "dynamic": "These were his highest officials: Azariah son of Zadok served as the priest;",
+      "exegetical_note": "WLC paragraph start. הַשָּׂרִים (שַׂר H8269, ‘officials / commanders / princes’) introduces Solomon’s royal cabinet, paralleling and expanding David’s lists in 2 Sam 8:16–18 and 20:23–26. Syntax of עֲזַרְיָהוּ בֶן־צָדוֹק הַכֹּהֵן (‘Azariah son of Zadok, the priest’) places הַכֹּהֵן (H3548) either in apposition to Azariah (likely Zadok’s grandson via Ahimaaz, 1 Chr 6:8–10, since בֵּן frequently denotes a grandson/descendant and v. 4 lists Zadok himself) or as a title for Zadok (Swete 4:2 omits ‘the priest’ altogether, reading Ἀζαρεὶ υἱὸς Σαδώκ)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1KI-04-P1",
+      "is_poetry": false,
+      "analytical": "Elihoreph and Ahijah, sons of Shisha, [were] scribes; Jehoshaphat son of Ahilud [was] the recorder;",
+      "literary": "Elihoreph and Ahijah, sons of Shisha, were secretaries; Jehoshaphat the son of Ahilud was the recorder;",
+      "dynamic": "Elihoreph and Ahijah, the sons of Shisha, were royal secretaries; Jehoshaphat son of Ahilud was the chief recorder;",
+      "exegetical_note": "WLC paragraph start. Shisha (שִׁישָׁא H7894) corresponds to David’s scribe variously spelled Seraiah (2 Sam 8:17), Sheva (2 Sam 20:25), and Shavsha (1 Chr 18:16; Swete 4:3 Σαβά); the office now expands to two secretaries (סֹפְרִים, H5608, royal scribes handling diplomatic and state correspondence). הַמַּזְכִּיר (Hiphil participle of זָכַר H2142, literally ‘the one who brings to remembrance’; Swete ὑπομιμνήσκων) denotes the royal herald, press secretary, or chief archivist—a continuity post held by Jehoshaphat since David’s reign (2 Sam 8:16; 20:24)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1KI-04-P1",
+      "is_poetry": false,
+      "analytical": "and Benaiah son of Jehoiada [was] over the army; and Zadok and Abiathar [were] priests;",
+      "literary": "Benaiah the son of Jehoiada was over the army; Zadok and Abiathar were priests;",
+      "dynamic": "Benaiah son of Jehoiada commanded the army; Zadok and Abiathar were priests;",
+      "exegetical_note": "Benaiah son of Jehoiada (בְּנָיָהוּ בֶן־יְהוֹיָדָע, H1141, H3077) replaced Joab as commander over the army (עַל־הַצָּבָא, H6635; 1 Kgs 2:35). Swete 4:4 omits the entire first clause concerning Benaiah, reading only καὶ Σαδοὺχ καὶ Ἀβιαθὰρ ἱερεῖς. Abiathar’s inclusion alongside Zadok despite his banishment to Anathoth (2:26–27) reflects either a snapshot from the opening years of Solomon’s reign or an honorary retention of his priestly title."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1KI-04-P1",
+      "is_poetry": false,
+      "analytical": "and Azariah son of Nathan [was] over the governors; and Zabud son of Nathan, a priest, [was] friend of the king;",
+      "literary": "Azariah the son of Nathan was over the district governors; Zabud the son of Nathan was a priest and the king’s friend;",
+      "dynamic": "Azariah son of Nathan supervised the district governors; Zabud son of Nathan, a priest, served as the king’s personal advisor;",
+      "exegetical_note": "WLC paragraph start. Azariah and Zabud are sons of Nathan (likely the prophet Nathan of ch. 1, or David’s son Nathan, 2 Sam 5:14). הַנִּצָּבִים (Niphal masculine plural participle of נָצַב H5324, ‘stationed ones / deputies / governors’) refers to the twelve provincial officers listed in vv. 7–19. Zabud’s double title כֹּהֵן רֵעֶה הַמֶּלֶךְ (‘priest, friend of the king’) combines an elevated royal-chaplain/counselor designation (cf. David’s sons as כֹּהֲנִים in 2 Sam 8:18; Ira in 2 Sam 20:26; note Swete 4:5 omits כֹּהֵן, reading only Ζαβοὺθ υἱὸς Ναθὰν ἑταῖρος τοῦ βασιλέως) with the established court office ‘king’s friend’ (רֵעֶה הַמֶּלֶךְ, H7463, confidential royal advisor; cf. Hushai in 2 Sam 15:37; 16:16)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1KI-04-P1",
+      "is_poetry": false,
+      "analytical": "and Ahishar [was] over the house; and Adoniram son of Abda [was] over the forced-labor.",
+      "literary": "Ahishar was in charge of the palace; and Adoniram the son of Abda was in charge of the forced labor.",
+      "dynamic": "Ahishar managed the royal palace; and Adoniram son of Abda oversaw the forced labor.",
+      "exegetical_note": "עַל־הַבָּיִת (‘over the house,’ H1004, denoting the royal palace/household) introduces a newly prominent office in Solomon’s administration: royal steward or palace majordomo (later a high ministerial rank; cf. 1 Kgs 16:9; 18:3; Isa 22:15). עַל־הַמַּס (‘over the forced labor,’ H4522, corvée conscription) was held by Adoniram (spelled Adoram in 2 Sam 20:24; 1 Kgs 12:18; Hadoram in 2 Chr 10:18), whose office became the flashpoint of northern resentment under Rehoboam. Swete 4:6 expands this verse with additional stewards (Ἀχεὶ, Ἐλιάκ, and Ἐλιὰβ υἱὸς Σάφ)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And Solomon had twelve governors over all Israel, and they provided-for the king and his house; one month in the year would be upon the one to provide.",
+      "literary": "Solomon kept twelve district governors over all Israel, who furnished provisions for the king and his household; each was accountable for one month of the year.",
+      "dynamic": "Solomon appointed twelve governors across all Israel to supply food for the king and his royal household. Each governor was responsible for providing supplies for one month every year.",
+      "exegetical_note": "WLC paragraph start. MASORETIC KETIV/QERE: Ketiv writes anarthrous אחד (‘one’), while Qere reads articular הָאֶחָד (‘the one,’ i.e., ‘each one,’ supported by Swete 4:7 ἐπὶ τὸν ἕνα); primary tiers follow Qere. Pilpel verb וְכִלְכְּלוּ / לְכַלְכֵּל (כּוּל H3557, ‘sustain / supply provisions’) describes the monthly fiscal provisioning of the royal court. Notice that Solomon’s twelve administrative districts cut across traditional tribal boundaries in several regions (incorporating former Canaanite plain cities such as Beth-shean, Taanach, Megiddo, and Dor) to centralize taxation."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And these [were] their names: Ben-hur in the hill-country of Ephraim;",
+      "literary": "These were their names: Ben-hur, in the hill country of Ephraim;",
+      "dynamic": "These were their names: Ben-hur was in charge of the hill country of Ephraim;",
+      "exegetical_note": "WLC paragraph start. Five of the twelve governors (vv. 8, 9, 10, 11, 13) are listed solely by patronymic (בֶּן־חוּר ‘son of Hur,’ H1133; Swete 4:8 Βαιώρ), either because their given names dropped out in an early archival ledger or because prominent families were known officially by their ancestral house name. Swete appends the tally εἷς (‘one’) after each governor through v. 16. District 1 covers the central highland heartland of Ephraim (הַר אֶפְרָיִם, H2022)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1KI-04-P2",
+      "is_poetry": false,
+      "analytical": "Ben-deker in Makaz, and in Shaalbim, and Beth-shemesh, and Elon-beth-hanan;",
+      "literary": "Ben-deker, in Makaz, in Shaalbim, in Beth-shemesh, and in Elon-beth-hanan;",
+      "dynamic": "Ben-deker was in Makaz, Shaalbim, Beth-shemesh, and Elon-beth-hanan;",
+      "exegetical_note": "WLC paragraph start. District 2 lies in the northern Shephelah and western foothills bordering Philistia (former territory of Dan; cf. Josh 19:41–43). Makaz (מָקַץ H4739) is unattested elsewhere; Shaalbim (שַׁעַלְבִים H8169) and Beth-shemesh (בֵּית שָׁמֶשׁ H1053) guard the Sorek and Aijalon approaches. MT אֵילוֹן בֵּית חָנָן (H358) may denote one compound town (‘Elon-beth-hanan’) or two places (‘Elon as far as Beth-hanan,’ cf. Swete 4:9 Ἐλὼμ ἕως Βαιθλαμάν)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1KI-04-P2",
+      "is_poetry": false,
+      "analytical": "Ben-hesed in Arubboth—to him [belonged] Socoh and all [the] land of Hepher;",
+      "literary": "Ben-hesed, in Arubboth—to him belonged Socoh and all the land of Hepher;",
+      "dynamic": "Ben-hesed was in Arubboth, which included Socoh and the entire region of Hepher;",
+      "exegetical_note": "WLC paragraph start. District 3 occupies the northern Sharon plain and western foothills of Manasseh. Arubboth (אֲרֻבּוֹת H700, articular בָּאֲרֻבּוֹת) is associated with Khirbet el-Hamam (Narbata), Socoh (שֹׂכֹה H7755) with Khirbet Shuweikeh north of Tulkarm, and the land of Hepher (אֶרֶץ חֵפֶר H2660, cf. Josh 12:17; 17:2) with the fertile central coastal plain."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1KI-04-P2",
+      "is_poetry": false,
+      "analytical": "Ben-abinadab [in] all [the] height of Dor—Taphath daughter of Solomon became to him for a wife;",
+      "literary": "Ben-abinadab, in all the heights of Dor—Taphath the daughter of Solomon was his wife;",
+      "dynamic": "Ben-abinadab was in charge of the entire region of Dor, and he was married to Solomon’s daughter Taphath;",
+      "exegetical_note": "WLC paragraph start. District 4 comprises the northern coastal strip around Dor (דֹּאר H1756, modern Tel Dor). Construct נָפַת (H5299b, ‘height / upland / district,’ cf. Josh 11:2; 12:23) designates the elevated coastal ridge and hinterland of Dor. The marriage of Solomon’s daughter Taphath (טָפַת H2955; cf. Basemath in v. 15) to a provincial governor shows both the maturity of Solomon’s reign when this list was compiled and his use of dynastic alliances to bind strategic territories to the crown."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1KI-04-P2",
+      "is_poetry": false,
+      "analytical": "Baana son of Ahilud [in] Taanach and Megiddo and all Beth-shean which [is] beside Zarethan beneath Jezreel, from Beth-shean as far as Abel-meholah, as far as beyond Jokmeam;",
+      "literary": "Baana the son of Ahilud, in Taanach, Megiddo, and all Beth-shean, which is beside Zarethan below Jezreel, from Beth-shean to Abel-meholah, as far as the other side of Jokmeam;",
+      "dynamic": "Baana son of Ahilud governed Taanach, Megiddo, and the entire region of Beth-shean near Zarethan below Jezreel, extending from Beth-shean to Abel-meholah and beyond Jokmeam;",
+      "exegetical_note": "WLC paragraph start. District 5 covers the rich agricultural expanse of the Jezreel Valley and upper Jordan Valley. Baana son of Ahilud (בַּעֲנָא בֶּן־אֲחִילוּד, H1195, H286) was likely brother of the recorder Jehoshaphat (v. 3). Former Canaanite strongholds Taanach, Megiddo, and Beth-shean (cf. Judg 1:27) are now fully integrated into Israelite royal administration. Zarethan (צָרְתַנָה with locative suffix, H6891) lies in the Jordan Valley (cf. Josh 3:16; 1 Kgs 7:46); Abel-meholah (אָבֵל מְחוֹלָה H65) was later Elisha’s home (1 Kgs 19:16); Jokmeam (יָקְמֳעָם H3361, cf. 1 Chr 6:68) marks the southern/western extent (distinct from Jokneam on Carmel, though some commentators connect the two)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1KI-04-P2",
+      "is_poetry": false,
+      "analytical": "Ben-geber in Ramoth-gilead—to him [belonged] the tent-villages of Jair son of Manasseh which [are] in Gilead; to him [belonged] the region of Argob which [is] in Bashan, sixty great cities [with] wall and bronze bar;",
+      "literary": "Ben-geber, in Ramoth-gilead—to him belonged the villages of Jair the son of Manasseh, which are in Gilead, and to him belonged the region of Argob, which is in Bashan, sixty great cities with walls and bronze bars;",
+      "dynamic": "Ben-geber was in Ramoth-gilead; his territory included the settlements of Jair son of Manasseh in Gilead as well as the district of Argob in Bashan, with its sixty large walled cities secured by bronze bars;",
+      "exegetical_note": "WLC paragraph start. District 6 spans northern Transjordan (northern Gilead and Bashan). חַוֺּת יָאִיר (‘tent-villages / settlements of Jair,’ H2333) and חֶבֶל אַרְגֹּב (‘measured tract / region of Argob,’ H2256a) echo Deut 3:4, 13–14 almost verbatim, including the sixty fortified cities with walls and bronze bars (חוֹמָה וּבְרִיחַ נְחֹשֶׁת, collective singulars). Swete 4:13 omits the clause mentioning the villages of Jair."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1KI-04-P2",
+      "is_poetry": false,
+      "analytical": "Ahinadab son of Iddo [in] Mahanaim;",
+      "literary": "Ahinadab the son of Iddo, in Mahanaim;",
+      "dynamic": "Ahinadab son of Iddo was stationed in Mahanaim;",
+      "exegetical_note": "WLC paragraph start. District 7 covers central Transjordan around Mahanaim (מַחֲנָיְמָה, H4266, with archaic locative -â functioning as ‘at/in Mahanaim’), the strategic Jabbok stronghold where Ish-bosheth had reigned (2 Sam 2:8) and David took refuge during Absalom’s revolt (2 Sam 17:24)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1KI-04-P2",
+      "is_poetry": false,
+      "analytical": "Ahimaaz in Naphtali—he also took Basemath daughter of Solomon for a wife;",
+      "literary": "Ahimaaz, in Naphtali—he also took Basemath the daughter of Solomon as his wife;",
+      "dynamic": "Ahimaaz governed Naphtali, and he also married one of Solomon’s daughters, Basemath;",
+      "exegetical_note": "District 8 covers the northern Galilean tribe of Naphtali (נַפְתָּלִי H5321). Ahimaaz (אֲחִימַעַץ H290) is possibly the son of Zadok the priest who served David as swift courier (2 Sam 15:27; 18:19–29), though no patronymic is supplied here. Like Ben-abinadab (v. 11), he is linked to the crown by marrying a daughter of Solomon, Basemath (בָּשְׂמַת H1315, ‘fragrance / spice’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1KI-04-P2",
+      "is_poetry": false,
+      "analytical": "Baana son of Hushai in Asher and Bealoth;",
+      "literary": "Baana the son of Hushai, in Asher and Bealoth;",
+      "dynamic": "Baana son of Hushai governed Asher and Bealoth;",
+      "exegetical_note": "District 9 comprises the northwestern tribal territory of Asher (אָשֵׁר H836) and Bealoth (וּבְעָלוֹת H1175; or parsed with preposition בְּ as ‘and in Aloth,’ cf. Swete 4:16 ἐν τῇ Μααλά, distinct from the southern Judean town Bealoth in Josh 15:24). His father Hushai (חוּשָׁי H2365) may be David’s loyal Archite counselor (2 Sam 15:32–37)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1KI-04-P2",
+      "is_poetry": false,
+      "analytical": "Jehoshaphat son of Paruah in Issachar;",
+      "literary": "Jehoshaphat the son of Paruah, in Issachar;",
+      "dynamic": "Jehoshaphat son of Paruah governed Issachar;",
+      "exegetical_note": "WLC paragraph start. District 10 covers the eastern Galilean and lower Jezreel uplands of Issachar (יִשָׂשכָר H3485). SWETE LXX SHIFT: Swete 3 Kingdoms reverses the final three districts, placing Jehoshaphat son of Paruah last at Swete 4:19 (Ἰωσαφὰτ υἱὸς Φουασοὺδ ἐν Ἰσσαχάρ), while Swete 4:17 corresponds to MT 4:18 (Benjamin)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1KI-04-P2",
+      "is_poetry": false,
+      "analytical": "Shimei son of Ela in Benjamin;",
+      "literary": "Shimei the son of Ela, in Benjamin;",
+      "dynamic": "Shimei son of Ela governed Benjamin;",
+      "exegetical_note": "WLC paragraph start. District 11 comprises the strategically sensitive tribal territory of Benjamin (בִּנְיָמִן H1144) immediately north of Jerusalem. This Shimei son of Ela (שִׁמְעִי בֶן־אֵלָא, H8096, H414) is distinct from Shimei son of Gera of ch. 2 (and probably the loyalist Shimei of 1:8). SWETE LXX SHIFT: corresponds to Swete 4:17 (υἱὸς Ἠλὰ ἐν τῷ Βενιαμείν), whereas Swete 4:18 corresponds to MT 4:19."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1KI-04-P2",
+      "is_poetry": false,
+      "analytical": "Geber son of Uri in [the] land of Gilead, [the] land of Sihon king of the Amorites and Og king of Bashan; and [there was] one governor who [was] in the land.",
+      "literary": "Geber the son of Uri, in the land of Gilead, the realm of Sihon king of the Amorites and Og king of Bashan; and there was one governor in the land.",
+      "dynamic": "and Geber son of Uri governed the land of Gilead, the former territory of Sihon king of the Amorites and Og king of Bashan. He was the sole governor over that region.",
+      "exegetical_note": "WLC paragraph start. District 12 covers southern Transjordan (southern Gilead/Reuben/Gad, echoing Num 21:21–35; Deut 3:1–11). The closing clause וּנְצִיב אֶחָד אֲשֶׁר בָּאָרֶץ (‘and one governor [נְצִיב H5333] who was in the land’) is a well-known crux: in MT it most naturally underscores that a single governor administered that vast frontier province (though some take ‘in the land’ as an ellipsis for ‘in the land of Judah,’ since Judah is otherwise absent from the twelve districts—either exempt as the royal homeland or managed under a thirteenth prefect). SWETE LXX SHIFT: Swete 4:18 corresponds to MT 4:19 and reads ἐν τῇ γῇ Γὰδ (‘in the land of Gad’ for MT ‘Gilead’) and explicitly adds καὶ νασὲφ εἷς ἐν γῇ Ἰούδα (‘and one naseph/governor in the land of Judah’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1KI-04-P3",
+      "is_poetry": false,
+      "analytical": "Judah and Israel [were] many, like the sand which [is] upon the sea for multitude, eating and drinking and rejoicing.",
+      "literary": "Judah and Israel were as numerous as the sand upon the seashore; they ate and drank and were joyful.",
+      "dynamic": "The people of Judah and Israel were as numerous as the sand on the seashore; they ate, drank, and rejoiced.",
+      "exegetical_note": "MT/EV VERSIFICATION NOTE: MT ch. 4 concludes here at v. 20, whereas standard English Bibles continue ch. 4 with vv. 21–34 (which are MT 5:1–14). SWETE LXX SHIFT: MT 4:20 does not stand at Swete 4:20 (which corresponds to MT 5:7), but appears inside Swete Miscellany #2 at 3 Kgs 2:46a. The simile כַּחוֹל אֲשֶׁר־עַל־הַיָּם לָרֹב (‘like the sand that is upon the sea for multitude,’ H2344, H7230) directly echoes Yahweh’s covenant promise to Abraham and Jacob (Gen 22:17; 32:13 [EV 32:12]), presenting Solomon’s golden age as the concrete historical fulfillment of the patriarchal blessing. Three present participles (אֹכְלִים וְשֹׁתִים וּשְׂמֵחִים) depict sustained prosperity and festive joy."
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "book_code": "1KI",
+  "book_name": "1 Kings",
+  "chapter": 10,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1KI-10-P1",
+      "title": "The Visit of the Queen of Sheba",
+      "start_verse": 1,
+      "end_verse": 13
+    },
+    {
+      "id": "1KI-10-P2",
+      "title": "Solomon’s Gold, Ivory Throne, and Splendor",
+      "start_verse": 14,
+      "end_verse": 25
+    },
+    {
+      "id": "1KI-10-P3",
+      "title": "Solomon’s Chariot Force and Horse Trade",
+      "start_verse": 26,
+      "end_verse": 29
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1KI-10-P1",
+      "is_poetry": false,
+      "analytical": "And [the] queen of Sheba [was] hearing [the] report of Solomon concerning [the] name of YHWH, and she came to test him with riddles.",
+      "literary": "When the queen of Sheba heard of Solomon’s renown concerning the name of Yahweh, she came to test him with riddles.",
+      "dynamic": "When the queen of Sheba heard about the renown of Solomon and its connection to the name of Yahweh, she traveled to Jerusalem to test him with difficult questions.",
+      "exegetical_note": "WLC paragraph start (1st of 4 in ch. 10: vv. 1, 14, 18, 26). CHAPTER 10 WITNESS & STRUCTURAL SUMMARY: 29 prose verses, 462 WLC tokens, 5× H3068 (יְהוָה at vv. 1, 5, 9×2, 12), 0× H3069, and 1 Masoretic Ketiv/Qere pair (v. 5). No Qumran biblical manuscript preserves any portion of ch. 10. SWETE LXX SHIFT WARNING (vv. 23–29): Swete 3 Kgs aligns 1:1 with MT across 10:1–22, then inserts relocated MT 9:15–22 at Swete 10:23–25, shifting MT 10:23–26 to Swete 10:26–29 and MT 10:27–29 to Swete 10:31–33 (with an extra verse at Swete 10:30 echoing 5:1 [EV 4:21]). Sheba (שְׁבָא, H7614) denotes the wealthy Sabaean spice-trading kingdom of southwestern Arabia (modern Yemen). Phrase שֵׁמַע שְׁלֹמֹה לְשֵׁם יְהוָה (‘report of Solomon concerning the name of Yahweh’) links royal wisdom directly to Yahweh’s renown (echoing 8:41–43); Swete LXX reads τὸ ὄνομα Σαλωμὼν καὶ τὸ ὄνομα Κυρίου (‘the name of Solomon and the name of the Lord’). חִידוֹת (‘riddles / enigmas / diplomatic wisdom tests,’ H2420; cf. Judg 14:12)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1KI-10-P1",
+      "is_poetry": false,
+      "analytical": "And she came to Jerusalem with a very heavy retinue [force]—camels bearing spices, and very much gold, and precious stone—and she came to Solomon and spoke to him all that was with her heart.",
+      "literary": "She came to Jerusalem with a very great retinue, with camels bearing spices, a vast store of gold, and precious stones. And when she came to Solomon, she laid before him everything that was in her heart.",
+      "dynamic": "She arrived in Jerusalem with an impressive caravan—camels loaded with fragrant spices, vast quantities of gold, and precious gems. When she met with Solomon, she spoke with him about everything that was on her mind.",
+      "exegetical_note": "חַיִל כָּבֵד מְאֹד (‘a very heavy/imposing retinue or wealth-bearing escort,’ H2428 + H3515; Swete LXX ἐν δυνάμει βαρείᾳ σφόδρα). Collective singular אֶבֶן יְקָרָה (‘precious stone(s)’). Idiom כָּל־אֲשֶׁר הָיָה עִם־לְבָבָהּ (‘all that was with her heart,’ cf. 8:17) denotes every intellectual, diplomatic, and theological question she had prepared."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1KI-10-P1",
+      "is_poetry": false,
+      "analytical": "And Solomon declared to her all her matters; there was not a matter hidden from the king which he did not declare to her.",
+      "literary": "And Solomon answered all her questions; there was nothing hidden from the king that he could not explain to her.",
+      "dynamic": "Solomon answered every single question she asked; nothing was too obscure or difficult for the king to explain to her.",
+      "exegetical_note": "Cognate play on נָגַד Hiphil (וַיַּגֶּד ... הִגִּיד, ‘declared/explained,’ H5046) framing Niphal participle נֶעְלָם (‘hidden / concealed,’ עָלַם H5956; Swete LXX παρεωραμένος, ‘overlooked’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1KI-10-P1",
+      "is_poetry": false,
+      "analytical": "And [the] queen of Sheba saw all [the] wisdom of Solomon, and the house which he had built,",
+      "literary": "When the queen of Sheba had seen all the wisdom of Solomon, the house that he had built,",
+      "dynamic": "When the queen of Sheba witnessed all of Solomon’s wisdom, the palace he had built,",
+      "exegetical_note": "Opens a sweeping visual inventory (vv. 4–5) encompassing wisdom, royal architecture (הַבַּיִת, Solomon’s palace complex, ch. 7), court hospitality, and Temple liturgy."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1KI-10-P1",
+      "is_poetry": false,
+      "analytical": "and [the] food of his table, and [the] seating of his servants, and [the] attendance of his ministers and their attire, and his cupbearers, and his burnt-offering which he offered at [the] house of YHWH—and there was no more breath [spirit] in her.",
+      "literary": "the fare upon his table, the seating of his courtiers, the ordered service of his attendants and their attire, his cupbearers, and the burnt offerings he presented at the house of Yahweh, she was left breathless.",
+      "dynamic": "the fare served at his table, the seating of his officials, the poised service and fine garments of his attendants, his cupbearers, and the burnt offerings he presented at the temple of Yahweh, she was left completely breathless.",
+      "exegetical_note": "MASORETIC KETIV/QERE: Ketiv משרתו (singular ‘his attendant/minister’) vs. Qere מְשָׁרְתָיו (plural ‘his attendants/ministers,’ matching plural suffix וּמַלְבֻּשֵׁיהֶם ‘their attire’ and Swete LXX λειτουργῶν αὐτοῦ); primary tiers follow Qere. LEXICAL CRUX: MT vocalizes וְעֹלָתוֹ אֲשֶׁר יַעֲלֶה (‘and his burnt offering which he offered up,’ עֹלָה H5930 + Hiphil עָלָה, supported by Swete LXX τὴν ὁλοκαύτωσιν αὐτοῦ ἣν ἀνέφερεν), whereas parallel 2 Chr 9:4 reads וַעֲלִיָּתוֹ (‘and his ascent/stairway by which he went up’); primary tiers follow MT vocalization. Idiom וְלֹא־הָיָה בָהּ עוֹד רוּחַ (‘and there was no more breath/spirit in her,’ H7307; Swete LXX ἐξ ἑαυτῆς ἐγένετο, ‘she was beside herself’) vividly expresses stunned amazement (cf. Josh 2:11)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1KI-10-P1",
+      "is_poetry": false,
+      "analytical": "And she said to the king, “True was the report which I heard in my land concerning your matters and concerning your wisdom.",
+      "literary": "And she said to the king, “True was the report I heard in my own land concerning your achievements and your wisdom,",
+      "dynamic": "She said to the king, “The report I heard back in my own country about your accomplishments and your wisdom was true!",
+      "exegetical_note": "Fronted predicate noun אֱמֶת (‘truth / true,’ H571) stresses astonishment. Plural דְּבָרֶיךָ (‘your words / affairs / achievements,’ H1697) pairs with חָכְמָתֶךָ (‘your wisdom’). Swete LXX splits the sentence boundary mid-clause, attaching περὶ τοῦ λόγου σου καὶ περὶ τῆς φρονήσεώς σου to the start of v. 7."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1KI-10-P1",
+      "is_poetry": false,
+      "analytical": "Yet I did not believe the reports until I came and my eyes saw; and behold, the half was not told to me! You have added wisdom and prosperity beyond the report which I heard.",
+      "literary": "yet I would not believe those accounts until I came and saw with my own eyes—and indeed, not even half had been reported to me! In wisdom and prosperity you far outstrip the rumor that reached me.",
+      "dynamic": "Yet I did not believe those reports until I came and saw it with my own eyes—and indeed, not even half of it was told to me! Your wisdom and prosperity far exceed everything I had heard.",
+      "exegetical_note": "Hiphil הֶאֱמַנְתִּי (‘I believed/trusted,’ אָמַן H539). Hophal לֹא־הֻגַּד־לִי הַחֵצִי (‘not [even] the half had been told to me,’ נָגַד H5046 + חֲצִי H2677): iconic biblical understatement of overwhelming splendor. Hiphil הוֹסַפְתָּ (‘you have added / surpassed,’ יָסַף H3254) governs the pair חָכְמָה וָטוֹב (‘wisdom and good/prosperity’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1KI-10-P1",
+      "is_poetry": false,
+      "analytical": "Blessed [are] your men! Blessed [are] these your servants who stand before you continually, hearing your wisdom!",
+      "literary": "How fortunate are your men! How fortunate these servants of yours, who continually stand before you and hear your wisdom!",
+      "dynamic": "How fortunate your people are! How blessed are these officials of yours who stand in your presence continually and listen to your wisdom!",
+      "exegetical_note": "Double wisdom beatitude אַשְׁרֵי (‘blessed / happy / fortunate,’ H835, cf. Ps 1:1; Prov 3:13). TEXTUAL VARIANT: MT reads אֲנָשֶׁיךָ (‘your men’), whereas Swete LXX reads αἱ γυναῖκές σου (‘your wives,’ reading consonantal נָשֶׁיךָ without initial aleph, echoing 11:1–3); primary tiers follow MT."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1KI-10-P1",
+      "is_poetry": false,
+      "analytical": "May YHWH your God be blessed, who delighted in you to set you upon [the] throne of Israel! Because of YHWH’s loving Israel forever, he has appointed you as king to execute justice and righteousness.”",
+      "literary": "Blessed be Yahweh your God, who has delighted in you and set you on the throne of Israel! Because of Yahweh’s enduring love for Israel, he has appointed you king to establish justice and righteousness.”",
+      "dynamic": "Praise be to Yahweh your God, who took delight in you and placed you on the throne of Israel! Because of Yahweh’s enduring love for Israel, he has made you king to uphold justice and righteousness.”",
+      "exegetical_note": "Theological climax of the Sheba episode (fulfilling Solomon’s prayer for the foreigner in 8:41–43): a Gentile monarch blesses Yahweh by name twice (2× H3068, both preserved across all three tiers) and defines Israelite kingship as an expression of Yahweh’s eternal love (בְּאַהֲבַת יְהוָה אֶת־יִשְׂרָאֵל לְעֹלָם, cf. Deut 7:8) entrusted to the king for the purpose of מִשְׁפָּט וּצְדָקָה (‘justice and righteousness,’ H4941 + H6666, echoing 2 Sam 8:15; Ps 72:1–2)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1KI-10-P1",
+      "is_poetry": false,
+      "analytical": "And she gave to the king a hundred and twenty talents of gold, and spices in very great abundance, and precious stone; never again did there come such abundance of spice as that which [the] queen of Sheba gave to King Solomon.",
+      "literary": "Then she gave the king one hundred and twenty talents of gold, and a very great quantity of spices and precious stones. Never again came such an abundance of spices as those that the queen of Sheba gave to King Solomon.",
+      "dynamic": "Then she presented the king with one hundred twenty talents of gold, an immense quantity of fine spices, and precious stones. Never again were spices brought to Jerusalem in such abundance as those the queen of Sheba gave King Solomon.",
+      "exegetical_note": "120 talents of gold (~4 metric tons) matches the exact royal gift/loan figure sent by Hiram of Tyre in 9:14, reflecting standard diplomatic gift-exchange between major sovereigns controlling Red Sea and Arabian incense-trade routes."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1KI-10-P1",
+      "is_poetry": false,
+      "analytical": "Moreover, [the] fleet of Hiram, which carried gold from Ophir, brought from Ophir almug timber in very great abundance, and precious stone.",
+      "literary": "Moreover, the fleet of Hiram, which brought gold from Ophir, brought from Ophir a very great amount of almug wood and precious stones.",
+      "dynamic": "In addition, Hiram’s fleet—the ships that brought gold from Ophir—also imported vast quantities of rare almug wood and precious stones from Ophir.",
+      "exegetical_note": "Parenthetical trade notice linking Sabaean luxury imports (v. 10) with Hiram’s Ophir fleet (9:26–28). עֲצֵי אַלְמֻגִּים (‘almug wood,’ H484; spelled אַלְגּוּמִּים ‘algum’ by metathesis in 2 Chr 9:10–11; Swete LXX renders ξύλα πελεκητά, ‘hewn timber’): an exotic, dense aromatic hardwood often identified with red sandalwood (Pterocarpus santalinus) or fine juniper."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1KI-10-P1",
+      "is_poetry": false,
+      "analytical": "And the king made [of] the almug timber supports for [the] house of YHWH and for [the] house of the king, and lyres and harps for the singers; never came such almug timber, nor has [any] been seen until this day.",
+      "literary": "With the almug wood the king crafted supports for the house of Yahweh and for the king’s house, as well as lyres and harps for the singers. No such almug wood has ever arrived or been seen to this day.",
+      "dynamic": "From the almug wood the king crafted railings and supports for the temple of Yahweh and for the royal palace, as well as lyres and harps for the musicians. No almug wood of that quality has ever arrived or been seen again to this day.",
+      "exegetical_note": "Hapax legomenon מִסְעָד (‘supports / balustrades / railings,’ H4552, from סָעַד ‘support’; Swete LXX ὑποστηρίγματα; 2 Chr 9:11 reads מְסִלּוֹת ‘stepped walkways/terraces’). Pairs Israel’s classic liturgical stringed instruments: כִּנֹּרוֹת (‘lyres,’ H3658) and נְבָלִים (‘harps,’ H5035). Closing pre-exilic editorial marker עַד הַיּוֹם הַזֶּה (‘until this day’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1KI-10-P1",
+      "is_poetry": false,
+      "analytical": "And King Solomon gave to [the] queen of Sheba all her desire which she asked, besides what he gave to her according to [the] hand of King Solomon; and she turned and went to her land, she and her servants.",
+      "literary": "And King Solomon gave to the queen of Sheba all that she desired, whatever she asked, besides what King Solomon bestowed upon her from his royal bounty. So she turned and went back to her own land with her servants.",
+      "dynamic": "King Solomon gave the queen of Sheba everything she desired and requested, over and above what he generously bestowed from his own royal bounty. Then she and her retinue departed and returned to her own country.",
+      "exegetical_note": "Idiom כְּיַד הַמֶּלֶךְ שְׁלֹמֹה (‘according to the hand of King Solomon,’ i.e., in keeping with royal munificence, cf. Esth 1:7; 2:18): beyond granting every explicit diplomatic or commercial request (כָּל־חֶפְצָהּ), Solomon demonstrated superior patronage by giving unsolicited royal gifts."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1KI-10-P2",
+      "is_poetry": false,
+      "analytical": "And [the] weight of the gold which came to Solomon in one year was six hundred sixty and six talents of gold,",
+      "literary": "Now the weight of gold that came to Solomon in one year was six hundred and sixty-six talents of gold,",
+      "dynamic": "The annual weight of gold flowing into Solomon’s treasury reached six hundred sixty-six talents of gold,",
+      "exegetical_note": "WLC paragraph start (2nd of 4 in ch. 10), opening an inventory of Solomon’s unmatched wealth (vv. 14–25) that subtly foreshadows the Torah warnings against multiplying gold, horses, and wives (Deut 17:16–17; ch. 11). 666 talents (~22.6 metric tons / ~25 short tons of gold per year; Swete LXX ἑξακόσια καὶ ἑξήκοντα ἕξ) later resonated canonically as an emblem of overreaching imperial wealth and royal hubris (cf. Rev 13:18)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1KI-10-P2",
+      "is_poetry": false,
+      "analytical": "besides [what came] from [the] men of the traders, and [the] traffic of the merchants, and all [the] kings of Arabia, and [the] governors of the land.",
+      "literary": "apart from what came from the traveling traders and the commerce of the merchants, and from all the kings of Arabia and the governors of the land.",
+      "dynamic": "not counting the revenue from traveling traders, merchant commerce, all the kings of Arabia, and the provincial governors of the land.",
+      "exegetical_note": "אַנְשֵׁי הַתָּרִים (‘men of the traders / itinerant scouts,’ תּוּר H8446; Swete LXX reads φόρων τῶν ὑποτεταγμένων, ‘taxes of the subject peoples’). מַלְכֵי הָעֶרֶב (‘kings of Arabia / mixed desert tribes,’ H6152; Swete LXX renders τοῦ πέραν, ‘of the region beyond,’ reading עֵבֶר). פַּחוֹת הָאָרֶץ (‘governors of the land,’ Akkadian loanword פֶּחָה H6346, rendered consistently as ‘governor’ across all three tiers; Swete LXX σατραπῶν)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1KI-10-P2",
+      "is_poetry": false,
+      "analytical": "And King Solomon made two hundred large-shields of beaten gold—six hundred [shekels] of gold went upon the one large-shield—",
+      "literary": "King Solomon fashioned two hundred full-length shields of hammered gold, with six hundred shekels of gold overlaid on each large shield;",
+      "dynamic": "King Solomon crafted two hundred large ceremonial body shields of hammered gold, using six hundred shekels of gold for each shield.",
+      "exegetical_note": "צִנָּה (‘large full-body shield,’ H6793, distinct from the smaller מָגֵן in v. 17). זָהָב שָׁחוּט (‘beaten/hammered/alloyed gold,’ H7820; Swete LXX χρυσᾶ ἐλατά, ‘beaten gold’). ‘Shekels’ is elliptically understood in MT (600 shekels ≈ 6.8 kg / 15 lbs per shield). Swete LXX differs markedly, reading 300 golden spears (τριακόσια δόρατα) at 300 gold pieces each."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1KI-10-P2",
+      "is_poetry": false,
+      "analytical": "and three hundred shields of beaten gold—three minas of gold went upon the one shield; and the king put them [in the] House of [the] Forest of Lebanon.",
+      "literary": "And he made three hundred shields of hammered gold; three minas of gold went into each shield. And the king put them in the House of the Forest of Lebanon.",
+      "dynamic": "He also made three hundred smaller shields of hammered gold, with three minas of gold going into each shield, and the king stored them in the House of the Forest of Lebanon.",
+      "exegetical_note": "מָגִנִּים (‘smaller buckler shields,’ H4043; Swete LXX τριακόσια ὅπλα). Three minas (שְׁלֹשֶׁת מָנִים, H4488, ~1.7 kg / 3.7 lbs; parallel 2 Chr 9:16 renders 300 shekels, reflecting a 100-shekel royal mina or a smaller half-shekel unit). Stored in the cedar-pillared armory of 7:2 (later plundered by Pharaoh Shishak in 14:26)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1KI-10-P2",
+      "is_poetry": false,
+      "analytical": "And the king made a great throne of ivory, and overlaid it [with] refined gold.",
+      "literary": "The king also built a grand throne of ivory and plated it with refined gold.",
+      "dynamic": "The king also fashioned a grand ivory throne and overlaid it with the finest refined gold.",
+      "exegetical_note": "WLC paragraph start (3rd of 4 in ch. 10). שֵׁן (‘tooth / ivory,’ H8127; Swete LXX ἐλεφάντινον) inlaid onto a wooden frame and veneered with זָהָב מוּפָז (‘refined/finest gold,’ Hophal participle of פָּזַז H6338; Swete LXX χρυσίῳ δοκίμῳ, ‘tested/pure gold’; cf. 2 Chr 9:17 זָהָב טָהוֹר)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1KI-10-P2",
+      "is_poetry": false,
+      "analytical": "Six steps [belonged] to the throne, and a rounded top [belonged] to the throne behind it, and armrests on this [side] and on that [side] beside [the] place of the seat, and two lions standing beside the armrests,",
+      "literary": "The throne had six steps, and at the back of the throne was a rounded top, and on each side of the seat were armrests and two lions standing beside the armrests,",
+      "dynamic": "Six steps led up to the throne, which had a rounded back at the top and armrests on both sides of the seat, with a sculpted lion standing beside each armrest.",
+      "exegetical_note": "GRAPHIC TEXTUAL VARIANT: MT רֹאשׁ־עָגֹל (‘a rounded top/back,’ עָגֹל H5696), whereas Swete LXX reads προτομαὶ μόσχων (‘busts of calves’), vocalizing the consonants עגל as עֵגֶל (‘calf’)! יָדֹת (lit. ‘hands,’ i.e., armrests, H3027). The flanking lions symbolize royal sovereignty and the tribe of Judah (Gen 49:9)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1KI-10-P2",
+      "is_poetry": false,
+      "analytical": "and twelve lions standing there upon the six steps, on this [side] and on that [side]; the like had not been made for any kingdoms.",
+      "literary": "while twelve lions stood there, one at either end of each of the six steps. Nothing like it had ever been fashioned for any kingdom.",
+      "dynamic": "Twelve more lions stood along the six steps, one at each end of every step. Nothing like it had ever been crafted for any other kingdom.",
+      "exegetical_note": "Twelve lions—two per step flanking the six-step royal ascent—evoked the twelve tribes of Israel supporting the Davidic throne. Superlative closing claim לֹא־נַעֲשָׂה כֵן לְכָל־מַמְלָכוֹת (‘nothing like it had been made for any kingdom’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1KI-10-P2",
+      "is_poetry": false,
+      "analytical": "And all [the] drinking-vessels of King Solomon [were] gold, and all [the] vessels of [the] House of [the] Forest of Lebanon [were] pure gold; none [was] silver—it was not reckoned in [the] days of Solomon as anything.",
+      "literary": "Every drinking vessel of King Solomon was made of gold, and all the utensils of the House of the Forest of Lebanon were of pure gold; none was of silver, for in Solomon’s days silver counted for nothing.",
+      "dynamic": "All of King Solomon’s drinking goblets were made of gold, and every piece of tableware in the House of the Forest of Lebanon was pure gold. Nothing was made of silver, because silver was considered worth nothing during Solomon’s reign.",
+      "exegetical_note": "זָהָב סָגוּר (‘pure/refined gold,’ lit. ‘shut-up/choice gold,’ H2091 + H5462, cf. 6:20; 7:49; Swete LXX χρυσίῳ συνκεκλεισμένα). Niphal participle נֶחְשָׁב (‘reckoned/considered,’ חָשַׁב H2803) underscores hyperbolically the flood of gold into Jerusalem."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1KI-10-P2",
+      "is_poetry": false,
+      "analytical": "For a fleet of Tarshish [belonged] to the king on the sea with [the] fleet of Hiram; once in three years [the] fleet of Tarshish would come, bearing gold and silver, ivory, and apes, and peacocks.",
+      "literary": "For the king maintained a fleet of Tarshish ships at sea alongside Hiram’s fleet; once every three years the fleet of Tarshish returned laden with gold and silver, ivory, apes, and peacocks.",
+      "dynamic": "The king operated a fleet of ocean-going Tarshish ships alongside Hiram’s fleet; once every three years those vessels returned carrying cargoes of gold, silver, ivory, apes, and peacocks.",
+      "exegetical_note": "אֳנִי תַרְשִׁישׁ (‘fleet of Tarshish [ships]’): large deep-sea merchantmen built for long-range metal-trade voyages (named after Tarshish, widely associated with Tartessos in southern Spain, or as a ship-class designation). Exotic foreign loanwords for royal menagerie/luxury imports: שֶׁנְהַבִּים (‘ivory,’ H8143, literally ‘elephant-tooth,’ Swete LXX instead reads λίθων τορευτῶν καὶ πελεκητῶν ‘carved and hewn stones’), קֹפִים (‘apes/monkeys,’ H6971, cognate with Egyptian gfw / Sanskrit kapi), and תֻכִּיִּים (‘peacocks’ or ‘baboons/guinea-fowl,’ H8500, linked either to Tamil tōkai ‘peacock’ or Egyptian ky ‘monkey/baboon’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1KI-10-P2",
+      "is_poetry": false,
+      "analytical": "And King Solomon became greater than all [the] kings of the earth for riches and for wisdom.",
+      "literary": "Thus King Solomon excelled all the kings of the earth in riches and in wisdom.",
+      "dynamic": "So King Solomon surpassed every other king on earth in both wealth and wisdom.",
+      "exegetical_note": "SWETE LXX SHIFT (vv. 23–29): Swete 3 Kgs 10:23–25 contain relocated MT 9:15–22; MT 10:23 actually corresponds to Swete 3 Kgs 10:26 (καὶ ἐμεγαλύνθη Σαλωμὼν ὑπὲρ πάντας τοὺς βασιλεῖς πλούτῳ καὶ φρονήσει). Direct fulfillment of Yahweh’s Gibeon pledge in 3:12–13."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1KI-10-P2",
+      "is_poetry": false,
+      "analytical": "And all the earth [were] seeking [the] face of Solomon, to hear his wisdom which God had put in his heart.",
+      "literary": "And the whole earth sought the presence of Solomon to hear his wisdom, which God had put into his heart.",
+      "dynamic": "People from all over the world sought an audience with Solomon to listen to the wisdom God had placed in his heart.",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 10:27 (which specifies πάντες βασιλεῖς τῆς γῆς, ‘all the kings of the earth,’ and Κύριος ‘the Lord’ for MT אֱלֹהִים ‘God’). Idiom מְבַקְשִׁים אֶת־פְּנֵי (‘seeking the face/presence of,’ Piel בָּקַשׁ + פָּנִים) denotes requesting a formal royal audience."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1KI-10-P2",
+      "is_poetry": false,
+      "analytical": "And they [were] bringing each man his tribute: vessels of silver and vessels of gold, and garments, and weapons, and spices, horses and mules, [the] quota of a year in a year.",
+      "literary": "Each visitor brought his tribute—vessels of silver and gold, robes, weapons, spices, horses, and mules—at a fixed measure year after year.",
+      "dynamic": "Year after year, each visitor brought royal tribute: articles of silver and gold, fine garments, weapons, fragrant spices, horses, and mules.",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 10:28 (which omits ‘vessels of silver’ and renders MT נֵשֶׁק ‘weapons/armor’ [H5402] as στακτήν ‘myrrh-oil’). מִנְחָתוֹ (‘his tribute/gift,’ H4503). Distributive idiom דְּבַר־שָׁנָה בְּשָׁנָה (‘the quota of a year in a year,’ i.e., regular annual tribute, paralleling דְּבַר־יוֹם בְּיוֹמוֹ in 8:59)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1KI-10-P3",
+      "is_poetry": false,
+      "analytical": "And Solomon gathered chariots and horsemen, and he had a thousand and four hundred chariots and twelve thousand horsemen; and he stationed them in the chariot cities and with the king in Jerusalem.",
+      "literary": "And Solomon gathered together chariots and horsemen. He had fourteen hundred chariots and twelve thousand horsemen, whom he stationed in the chariot cities and with the king in Jerusalem.",
+      "dynamic": "Solomon also built up a force of chariots and horsemen, amassing one thousand four hundred chariots and twelve thousand horsemen, which he stationed in the chariot cities and with him in Jerusalem.",
+      "exegetical_note": "WLC paragraph start (4th of 4 in ch. 10). SWETE LXX SHIFT & VARIANT: corresponds to Swete 3 Kgs 10:29, which reads τέσσαρες χιλιάδες θήλειαι ἵπποι εἰς ἅρματα (‘four thousand mares for chariots,’ compare 2 Chr 9:25 ‘four thousand stalls’ and MT 1 Kgs 5:6 [EV 4:26] ‘forty thousand stalls’) against MT 1,400 chariots. Subtle Deuteronomic tension: accumulating massive chariot forces and Egyptian horses (vv. 26–29) directly collides with the royal Torah statute in Deut 17:16 (‘he must not multiply horses for himself or send the people back to Egypt to acquire horses’), foreshadowing Solomon’s spiritual slide in ch. 11."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1KI-10-P3",
+      "is_poetry": false,
+      "analytical": "And the king made the silver in Jerusalem like the stones, and the cedars he made like the sycamore-figs which [are] in the Shephelah for abundance.",
+      "literary": "The king made silver as ordinary as stones in Jerusalem, and made cedars as abundant as the sycamore-fig trees in the Shephelah.",
+      "dynamic": "The king made silver as common as stones in Jerusalem, and cedar timber as plentiful as the sycamore-fig trees growing in the western foothills.",
+      "exegetical_note": "SWETE LXX SHIFT & PLUS: between Swete 10:29 (= MT 10:26) and Swete 10:31 (= MT 10:27), Swete inserts an extra verse at 10:30 paralleling MT 5:1 [EV 4:21] (‘And he was ruler over all the kings from the River to the land of the Philistines and to the border of Egypt’); Swete 10:31 also adds τὸ χρυσίον (‘gold and silver’) before ‘as stones.’ הַשְּׁפֵלָה (‘the Shephelah / lowland foothills,’ H8219) is the rolling western hill belt between the Judean ridge and the coastal plain, renowned for wild sycamore-fig groves (שִׁקְמִים, Ficus sycomorus, H8256)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1KI-10-P3",
+      "is_poetry": false,
+      "analytical": "And [the] export of the horses which belonged to Solomon [was] from Egypt and from Kue; [the] traders of the king would acquire [them] from Kue at a price.",
+      "literary": "Solomon’s horses were brought out of Egypt and from Kue; the king’s merchants obtained them from Kue at an established price.",
+      "dynamic": "Solomon’s horses were imported from Egypt and from Kue, where the king’s royal merchants bought them at fixed prices.",
+      "exegetical_note": "CLASSIC GEOGRAPHIC & LEXICAL CRUX: MT מִקְוֵה (H4723, occurring twice in this verse) was traditionally rendered ‘linen yarn’ or ‘in droves’ (linking to קָו ‘cord/collection’), but modern historical geography, the morphological parsing (preposition מִן + proper name קְוֵה), Vulgate (de Coa), and Swete’s shifted 3 Kgs 10:32 (ἐκ Θεκοῦε, confirming preposition ‘from’ + place name) establish the rendering ‘from Kue’—the horse-breeding plain of Cilicia in southeastern Anatolia (Akkadian Quwe, Aramaic Qwh). Solomon thus controlled the lucrative overland brokerage of Cilician horses and Egyptian chariots (v. 29)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1KI-10-P3",
+      "is_poetry": false,
+      "analytical": "And a chariot would come up and go out from Egypt for six hundred [shekels of] silver, and a horse for a hundred and fifty; and thus for all [the] kings of the Hittites and for [the] kings of Aram by their hand they exported [them].",
+      "literary": "A chariot could be imported from Egypt for six hundred shekels of silver and a horse for a hundred and fifty; and so through the king’s traders they were exported to all the kings of the Hittites and the kings of Aram.",
+      "dynamic": "A chariot was imported from Egypt for six hundred shekels of silver, and a horse for one hundred fifty; through the same royal merchants, Solomon’s agents exported them to all the kings of the Hittites and the kings of Aram.",
+      "exegetical_note": "SWETE LXX SHIFT & VARIANTS: corresponds to Swete 3 Kgs 10:33, which reports much lower prices—100 silver pieces for a chariot and 50 for a horse (against MT 600 and 150)—and reads κατὰ θάλασσαν (‘by sea,’ reading בַּיָּם) instead of MT בְּיָדָם (‘by their hand / through their agency’). מַלְכֵי הַחִתִּים (‘kings of the Hittites’) refers to the Neo-Hittite city-states of northern Syria (Carchemish, Hamath, Patina), paired with the Aramean kingdoms of Syria (מַלְכֵי אֲרָם)."
+    }
+  ]
+}

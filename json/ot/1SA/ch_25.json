@@ -1,0 +1,431 @@
+{
+  "book_code": "1SA",
+  "book_name": "1 Samuel",
+  "chapter": 25,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1SA-25-P1",
+      "title": "The Death and Burial of Samuel",
+      "start_verse": 1,
+      "end_verse": 1
+    },
+    {
+      "id": "1SA-25-P2",
+      "title": "David’s Request and Nabal’s Insult",
+      "start_verse": 2,
+      "end_verse": 17
+    },
+    {
+      "id": "1SA-25-P3",
+      "title": "Abigail’s Wise Intercession and David’s Restraint",
+      "start_verse": 18,
+      "end_verse": 35
+    },
+    {
+      "id": "1SA-25-P4",
+      "title": "The Death of Nabal and David’s Marriage to Abigail",
+      "start_verse": 36,
+      "end_verse": 44
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1SA-25-P1",
+      "is_poetry": false,
+      "analytical": "And Samuel died; and all Israel assembled and lamented for him, and they buried him at his house in Ramah. Then David rose-up and went-down to [the] wilderness of Paran.",
+      "literary": "Now Samuel died, and all Israel gathered together, mourned for him, and buried him at his house in Ramah. Then David arose and went down to the wilderness of Paran.",
+      "dynamic": "Then Samuel died, and all Israel gathered to mourn his passing and bury him at his home in Ramah. Afterward, David moved down into the wilderness of Paran.",
+      "exegetical_note": "WLC paragraph start recording the brief, dignified obituary of Israel’s last judge and kingmaker (recalled at 28:3). CHAPTER 25 AUDIT & VERIFIED QUMRAN BOUNDS: 44 strictly prose verses (0 poetic verses, 0 line breaks), 750 WLC tokens, strictly 12× H3068 (יְהוָה: vv. 26[×2], 28[×2], 29, 30, 31, 32, 34, 38, 39[×2]; YHWH in OAV, Yahweh in OLV/ODV), 4× H430 (אֱלֹהִים, all capitalized ‘God’: vv. 22, 29, 32, 34), 3 Masoretic Ketiv/Qere verses / 4 pairs (v. 3, double K/Q at v. 18, and v. 34), 11 Sp2fs-tagged tokens (3 pausal 2ms mis-tags to male addressees at vv. 7, 8, 26 vs. 8 genuine 2fs forms to Abigail at vv. 32, 33, 34, 35[×3], 40[×2]), 4 WLC paragraph starts (vv. 1, 2, 32, 44), and 44/44 Swete LXX (Codex Vaticanus [B]) aligned. STRICT DSS BOUNDS: 4QSamᵃ (4Q51, DJD XVII) survives strictly at vv. 3–12, 20–21, 25–27, and 38–40; 4QSamᶜ (4Q53, DJD XVII, c. 100–75 BCE) survives strictly at vv. 30–32—its ONLY extant passage in 1 Samuel! Burial בְּבֵיתוֹ (‘at/in his house,’ i.e., his family courtyard/estate, cf. 1 Kgs 2:34; overriding automated gloss ‘between’ on H1004) honors Samuel at Ramah (Swete Ἁρμαθάιμ). GEOGRAPHIC VARIANT: MT reads מִדְבַּר פָּארָן (‘wilderness of Paran,’ far southern steppe), whereas Swete LXX (B) reads τὴν ἔρημον Μαάν (‘wilderness of Maon,’ harmonizing geographically with v. 2); primary tiers preserve MT ‘Paran.’ Overrides automated gloss traps on וַיָּקָם (H6965) and מִדְבַּר (H4057)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1SA-25-P2",
+      "is_poetry": false,
+      "analytical": "And [there was] a man in Maon whose business [property] [was] in Carmel; and the man [was] very great [wealthy], and to him [belonged] three thousand sheep and a thousand goats; and he was shearing his flock in Carmel.",
+      "literary": "Now there was a man in Maon whose holdings were in Carmel. The man was exceedingly wealthy, owning three thousand sheep and a thousand goats; and he was at Carmel, shearing his flock.",
+      "dynamic": "There was a very wealthy man in Maon who kept his estates in Carmel. He owned three thousand sheep and a thousand goats, and at that time he was in Carmel shearing his flocks.",
+      "exegetical_note": "WLC paragraph start introducing the Nabal-Abigail narrative—framed between David’s two cave/camp encounters with Saul (chs. 24 and 26) as a crucial test of David’s restraint against shedding blood in personal vengeance. Both Maon (מָעוֹן, H4584, Khirbet Maʿin) and Carmel (כַּרְמֶל, H3760, Khirbet el-Kirmil—distinct from northern Mount Carmel!) lie in the southern Judean hill country just south of Hebron (Josh 15:55). Noun מַעֲשֵׂהוּ (H4639, ‘his work/business/property’; Swete LXX [B] translates contextually as τὰ ποίμνια αὐτοῦ ‘his flocks’) and adjective גָּדוֹל מְאֹד (‘very great’ = ‘immensely rich,’ cf. 2 Sam 19:33; Job 1:3) highlight Nabal’s immense pastoral wealth. Sheep-shearing (גָּזַז H1494) was an annual season of lavish feasting and open-handed hospitality (cf. Gen 38:12; 2 Sam 13:23)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1SA-25-P2",
+      "is_poetry": false,
+      "analytical": "And [the] name of the man [was] Nabal, and [the] name of his wife [was] Abigail; and the woman [was] good of insight [understanding] and fair of form, while the man [was] harsh and evil of deeds; and he [was] a Calebite.",
+      "literary": "The man’s name was Nabal, and his wife’s was Abigail. She was a woman of sound discernment and lovely form, whereas the man was harsh and wicked in his deeds; and he was a Calebite.",
+      "dynamic": "The man’s name was Nabal, and his wife’s name was Abigail. Abigail was intelligent and beautiful, while Nabal was harsh and evil in all his dealings; he belonged to the clan of Caleb.",
+      "exegetical_note": "Opens the first extant band of 4QSamᵃ (4Q51, DJD XVII: 25:3–12). MASORETIC KETIV/QERE & BRILLIANT WORDPLAY: Ketiv writes כלבו (vocalizable as כְּלִבּוֹ ‘according to his own heart/stubbornness’ or ‘dog-like’ from כֶּלֶב ‘dog’!), whereas Qere reads gentilic כָלִבִּי (‘a Calebite,’ H3614—descendant of Caleb who inherited the Hebron-Carmel district, Josh 14:13–14); primary tiers follow Qere. Remarkably, Swete LXX (B) captures the biting pun behind the consonants with καὶ ὁ ἄνθρωπος κυνικός (‘and the man was dog-like / cynical’)! Note the sharp chiastic contrast between Abigail (טוֹבַת־שֶׂכֶל ‘good of discernment,’ H2896 + H7922, and יְפַת תֹּאַר ‘beautiful of form,’ echoing Rachel in Gen 29:17) and Nabal (נָבָל H5037, ‘Fool,’ קָשֶׁה וְרַע מַעֲלָלִים ‘hard/stubborn and evil of deeds,’ H7186 + H7451)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1SA-25-P2",
+      "is_poetry": false,
+      "analytical": "And David heard in the wilderness that Nabal [was] shearing his flock.",
+      "literary": "When David heard in the wilderness that Nabal was shearing his flock,",
+      "dynamic": "While David was out in the wilderness, he heard that Nabal was shearing his sheep.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII: 25:3–12). Concise 8-token verse (Swete LXX [B] adds gentilic ὁ Καρμήλιος ‘the Carmelite’ after Nabal). Strictly overrides the automated OSHB gloss trap ‘mouth’ on בַּמִּדְבָּר (מִדְבָּר H4057, ‘wilderness’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1SA-25-P2",
+      "is_poetry": false,
+      "analytical": "So David sent ten young-men, and David said to the young-men, “Go-up to-Carmel, and you shall come to Nabal and ask him in my name for peace [well-being].",
+      "literary": "David sent ten young men, and David instructed the young men, “Go up to Carmel, visit Nabal, and greet him in my name with peace.",
+      "dynamic": "So David sent ten of his young men with these instructions: “Go up to Carmel, seek out Nabal, and greet him with peace in my name.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII: 25:3–12). Diplomatic idiom שָׁאַל לוֹ לְשָׁלוֹם (locked שָׁלוֹם H7965, literally ‘inquire of him regarding his well-being’ = ‘greet cordially / extend wishes for peace,’ cf. 10:4; 17:22; Swete LXX [B] ἐρωτήσατε αὐτὸν ... εἰς εἰρήνην). Sending ten emissaries ‘in my name’ (בִשְׁמִי) constitutes a formal, respectful request for customary festival hospitality in return for David’s wilderness protection."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1SA-25-P2",
+      "is_poetry": false,
+      "analytical": "And thus you shall say to the living [or: for life]: ‘And [to] you peace [well-being], and [to] your house peace [well-being], and [to] all that [belongs] to you peace [well-being]!",
+      "literary": "And say thus to him, ‘To life! Peace be yours, peace to your house, and peace to all you possess!",
+      "dynamic": "Tell him, ‘May you live long! May peace rest on you, on your household, and on everything you own!",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII: 25:3–12). FAMOUS GREETING CRUX: Opening phrase כֹּה לֶחָי (literally ‘Thus to the living’ or ‘Thus for life,’ overriding the automated OSHB gloss trap ‘kinsfolk’ on חַי H2416!) is a terse ancient Hebrew festive salutation wishing continued vitality—‘Long life to you!’ (compare Vulgate ‘salvus sis’ and the slight consonantal reading lĕʾāḥî ‘to my brother,’ while Swete LXX [B] renders Εἰς ὥρας ‘for the coming season / many happy returns!’). Notice the generous threefold cadence of locked שָׁלוֹם (H7965, ‘peace / well-being’) spanning Nabal himself, his household (וּבֵיתְךָ, overriding automated gloss ‘between’ on H1004), and all his possessions. Overrides legacy gloss ‘thou’ on אַתָּה (H859)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1SA-25-P2",
+      "is_poetry": false,
+      "analytical": "And now I have heard that shearers [are] for you; now the shepherds who [belong] to you were with us—we did not mistreat [humiliate] them, and nothing was missing to them all [the] days of their being in Carmel.",
+      "literary": "Now I have heard that you have shearers. Look, your shepherds have been with us; we did them no harm, and nothing of theirs went missing all the time they were in Carmel.",
+      "dynamic": "Now I have heard that it is shearing time for you. While your shepherds were out near us, we never mistreated them, and not a single thing of theirs went missing the whole time they were in Carmel.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII: 25:3–12). CRITICAL OSHB MORPHOLOGICAL OVERRIDE: Token #5 לָךְ (‘for you,’ addressed to male Nabal) is a pausal 2ms suffix mis-tagged HR/Sp2fs (feminine singular) in OSHB—proven right inside the next clause by non-pausal masculine לְךָ (‘to you,’ token #9)! Hiphil לֹא הֶכְלַמְנוּם (כָּלַם H3637, ‘we did not shame/insult/mistreat them’) and Niphal לֹא־נִפְקַד (‘nothing was missed/found lacking,’ פָּקַד H6485; note Swete LXX [B] translates פָּקַד as ἐνετειλάμεθα ‘we commanded/imposed nothing on them’ and adds ἐν τῇ ἐρήμῳ ‘in the wilderness’) describe an honorable protective service against desert raiders (confirmed independently by Nabal’s own servant in vv. 15–16!)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1SA-25-P2",
+      "is_poetry": false,
+      "analytical": "Ask your young-men, and they will tell you! Therefore let the young-men find favor in your eyes, for upon a good [festive] day we have come; give, please, that which your hand finds to your servants and to your son, to David.’”",
+      "literary": "Ask your young men, and they will tell you. Therefore let my young men find favor in your eyes, for we have come on a festive day. Please give whatever you have on hand to your servants and to your son David.’”",
+      "dynamic": "Ask your own men, and they will confirm it! So please look favorably on my young men, since we have come on a day of celebration. Give whatever provisions you can spare to your servants and to your son David.’”",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII: 25:3–12). CRITICAL OSHB MORPHOLOGICAL OVERRIDE: Token #5 לָךְ (‘to you,’ addressed to male Nabal) is a pausal 2ms suffix mis-tagged HR/Sp2fs in OSHB—confirmed by masculine נְעָרֶיךָ, בְּעֵינֶיךָ, יָדְךָ, לַעֲבָדֶיךָ, and וּלְבִנְךָ in the same verse! Notice defective 1cp qatal בָּנוּ (= בָּאנוּ, בּוֹא H935, ‘we have come,’ omitting the silent alef). Idiom יוֹם טוֹב (‘a good day,’ H2896, cf. Esth 8:17; 9:19, 22) denotes a joyful festival day, while ‘whatever your hand finds’ (אֲשֶׁר תִּמְצָא יָדְךָ) diplomatically leaves the amount up to Nabal’s generosity, and ‘your son David’ adopts deferential filial respect toward an older clan patriarch. Uses locked חֵן (H2580, ‘favor’) and עֶבֶד (H5650, ‘servants’); overrides automated gloss traps on בְּעֵינֶיךָ (H5869) and עַל (H5921). Swete LXX (B) omits ‘to your servants.’"
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1SA-25-P2",
+      "is_poetry": false,
+      "analytical": "And [the] young-men of David came, and they spoke to Nabal according-to all these words in [the] name of David, and they rested [waited].",
+      "literary": "When David’s young men arrived, they spoke all these words to Nabal in David’s name, and then they waited.",
+      "dynamic": "David’s young men arrived, delivered this entire message to Nabal in David’s name, and waited quietly for his reply.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII: 25:3–12). Final verb וַיָּנוּחוּ (Qal wayyiqtol 3mp of נוּחַ H5117, ‘and they rested / stood waiting quietly’) contrasts the messengers’ polite patience with Nabal’s explosive outburst in v. 10. TEXTUAL VARIANT: Swete LXX (B) reads singular καὶ ἀνεπήδησεν (‘and he [Nabal] sprang up!’), likely reflecting a Hebrew variant or graphic shift (such as וַיָּנָע or a verb of leaping) introducing Nabal’s rude reaction."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1SA-25-P2",
+      "is_poetry": false,
+      "analytical": "And Nabal answered [the] servants of David and said, “Who [is] David? And who [is the] son of Jesse? Today servants have multiplied who break-away, each-man from before his master!",
+      "literary": "But Nabal answered David’s servants, “Who is David? And who is this son of Jesse? Many servants nowadays are breaking away from their masters!",
+      "dynamic": "Nabal snapped back at David’s men, “Who is this David? Who is this son of Jesse? Nowadays there are plenty of runaway servants breaking loose from their masters!",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII: 25:3–12). Nabal’s sneering ‘Who is David? And who is the son of Jesse?’ echoes Saul’s own contemptuous formula (20:27, 30–31; 22:7–8) and reveals that Nabal knows perfectly well who David is—even slandering him as a fugitive slave! Hithpael participle הַמִּתְפָּרְצִים (פָּרַץ H6555, ‘those breaking loose / bolting away’; Swete LXX [B] ἀναχωροῦντες ‘deserting’) paired with locked עֶבֶד (H5650, ‘servants/slaves’) turns David’s humble self-designation (‘your servants,’ v. 8) into a venomous insult. Overrides automated gloss ‘dwell’ on וַיַּעַן (עָנָה I H6030, ‘answered’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1SA-25-P2",
+      "is_poetry": false,
+      "analytical": "Shall I then take my bread and my water and my slaughtered-meat which I have slaughtered for my shearers, and give [them] to men whom I do not know where from they [are]?”",
+      "literary": "Should I take my bread and my water and the meat I have slaughtered for my shearers and give them to men who come from who knows where?”",
+      "dynamic": "Why should I take my bread, my water, and the meat I have butchered for my shearers, and hand it over to men when I do not even know where they come from?”",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII: 25:3–12). Notice Nabal’s relentless egoism packed into one sentence—eight first-person possessive pronouns/verbs (‘MY bread, MY water, MY slaughtered meat, which I slaughtered for MY shearers, I do not know’)! TEXTUAL VARIANT: MT reads וְאֶת־מֵימַי (‘and my water,’ מַיִם H4325), whereas Swete LXX (B) reads καὶ τὸν οἶνόν μου (‘and my wine,’ echoing the festival context and v. 18); primary tiers faithfully preserve MT ‘water.’ Interrogative idiom אֵי מִזֶּה הֵמָּה (‘where from are they?’) adds a final dismissal."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1SA-25-P2",
+      "is_poetry": false,
+      "analytical": "So [the] young-men of David turned-back to their way, and they returned and came and reported to him according-to all these words.",
+      "literary": "So David’s young men turned back on their way, returned, came to David, and reported all these words to him.",
+      "dynamic": "David’s young men turned around, headed back, and reported every word of Nabal’s reply to David.",
+      "exegetical_note": "Closes the first extant band of 4QSamᵃ (4Q51, DJD XVII: 25:3–12; lacuna across vv. 13–19). Four rapid wayyiqtol verbs (וַיַּהַפְכוּ ... וַיָּשֻׁבוּ וַיָּבֹאוּ וַיַּגִּדוּ) convey the messengers’ stunned, immediate retreat back to David’s camp."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1SA-25-P2",
+      "is_poetry": false,
+      "analytical": "And David said to his men, “Strap-on, each-man, his sword!” And they strapped-on, each-man, his sword, and David also strapped-on his sword; and about four hundred men went-up after David, while two hundred stayed with the baggage.",
+      "literary": "Then David ordered his men, “Every man strap on his sword!” So each man strapped on his sword, and David also strapped on his sword. About four hundred men marched up behind David, while two hundred stayed with the baggage.",
+      "dynamic": "David immediately ordered his men, “Every man strap on his sword!” Each man belted on his sword, and David strapped on his own sword too. About four hundred men marched up behind David, while two hundred stayed behind to guard the gear.",
+      "exegetical_note": "4QSamᵃ absent (vv. 13–19). Triple hammering repetition of חָגַר + חֶרֶב (‘strap on [one’s] sword,’ H2296 + H2719; condensed by Swete LXX [B] into a single clause, omitting the two compliance clauses!) conveys David’s explosive fury—in stark contrast to his cool restraint toward Saul in ch. 24. The 400-attackers / 200-baggage-guards split (600 total, matching 23:13 and 27:2) prefigures the exact tactical division and legal precedent over הַכֵּלִים (‘the gear/baggage,’ H3627) at the Wadi Besor in 30:9–10, 24. Overrides automated gloss ‘forasmuch as’ on עַל (H5921)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1SA-25-P2",
+      "is_poetry": false,
+      "analytical": "Now to Abigail, wife of Nabal, one young-man from the young-men reported, saying, “Behold, David sent messengers from the wilderness to bless [greet] our master, and he swooped [railed] at them!",
+      "literary": "Meanwhile, one of the young men told Abigail, Nabal’s wife, saying, “Look, David sent messengers from the wilderness to greet our master, and he flew into a rage at them!",
+      "dynamic": "Meanwhile, one of Nabal’s servants rushed to tell his wife Abigail, “David sent messengers from the wilderness to greet our master, and he screamed insults at them!",
+      "exegetical_note": "Fronted dative וְלַאֲבִיגַיִל (‘Now to Abigail’) signals the servant’s instinctive recognition of who truly holds wisdom and leadership in Nabal’s household. Verb וַיָּעַט (Qal wayyiqtol of עִיט I H5860, ‘swooped fiercely / screamed like a bird of prey,’ cf. 14:32; 15:19; Swete LXX [B] misreads or softens to ἐξέκλινεν ἀπ᾽ αὐτῶν ‘turned away from them’) vividly contrasts Nabal’s predatory snarl with David’s peaceful greeting (לְבָרֵךְ, locked בָּרַךְ H1288, ‘to bless / wish well’). Overrides automated gloss trap ‘mouth’ on מֵהַמִּדְבָּר (H4057)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1SA-25-P2",
+      "is_poetry": false,
+      "analytical": "Yet the men [were] very good to us, and we were not mistreated [humiliated], and we did not miss anything all [the] days we went-about with them when we were in the open-field.",
+      "literary": "Yet those men were exceedingly good to us; we were never mistreated, nor did we miss anything all the days we moved about with them while we were in the open country.",
+      "dynamic": "Yet those men treated us remarkably well. They never harassed us, and not a single thing went missing the entire time we were out in the fields alongside them.",
+      "exegetical_note": "Independent eyewitness confirmation by Nabal’s own shepherd vindicates every word of David’s claim in v. 7—even echoing the exact rare verbs כָּלַם (Hophal הָכְלַמְנוּ ‘we were not humiliated/mistreated,’ H3637) and פָּקַד (פָקַדְנוּ ‘we did not miss,’ H6485; Swete LXX [B] again renders ἐνετείλαντο ἡμῖν ‘imposed nothing on us’ and shifts ‘while we were in the field’ to the opening of v. 16)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1SA-25-P2",
+      "is_poetry": false,
+      "analytical": "A wall they were around [over] us both night and day, all [the] days of our being with them, tending the flock.",
+      "literary": "They were a wall around us both night and day, all the time we were with them tending the sheep.",
+      "dynamic": "Day and night they acted like a protective wall around us the whole time we were out there tending the flocks.",
+      "exegetical_note": "Fronted metaphor חוֹמָה הָיוּ עָלֵינוּ (‘A wall they were over/around us,’ חוֹמָה H2346; Swete LXX [B] adds ὡς ‘like a wall’) elevates David’s fugitive band from accused bandits to an unpaid defensive rampart shielding Nabal’s vast herds from Amalekite and Philistine raids. Double particle גַּם־לַיְלָה גַּם־יוֹמָם (‘both night and day,’ placing night first when predators and raiders strike) underlines round-the-clock vigilance. Overrides automated gloss ‘forasmuch as’ on עָלֵינוּ (H5921)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1SA-25-P2",
+      "is_poetry": false,
+      "analytical": "And now know [fem. sg.] and see [fem. sg.] what you [fem. sg.] will do, for the evil [calamity] is determined against our master and against all his house; and he [is] a son of worthlessness [scoundrel], [too impossible] for speaking to him!”",
+      "literary": "Therefore weigh the matter and decide what to do, for ruin is surely sealed against our master and his entire household. Such a worthless man is he that none can even speak with him!”",
+      "dynamic": "So think carefully and decide right away what you are going to do, because disaster is about to fall on our master and his entire household. He is such an impossible, worthless scoundrel that nobody can even talk to him!”",
+      "exegetical_note": "All three verbs addressing Abigail are genuine 2fs forms (דְּעִי, וּרְאִי, תַּעֲשִׂי). Qal qatal כָלְתָה הָרָעָה (‘the harm/disaster is completely decided/sealed,’ כָּלָה H3615 + H7451, cf. 20:7, 9; Esth 7:7) conveys imminent catastrophe. LOCKED LEXEME: בֶּן־בְּלִיַּעַל (locked בְּלִיַּעַל H1100, OAV ‘son of worthlessness [scoundrel],’ OLV ‘worthless man,’ ODV ‘worthless scoundrel’; Swete LXX [B] υἱὸς λοιμός ‘pestilent son’) followed by comparative מִן + infinitive construct מִדַּבֵּר אֵלָיו (‘too [impossible/obstinate] for anyone to speak to him’) justifies bypassing Nabal altogether. Overrides automated glosses on בֵּיתוֹ (H1004, ‘his household’) and עַל (H5921)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1SA-25-P3",
+      "is_poetry": false,
+      "analytical": "Then Abigail hurried and took two hundred loaves-of-bread, and two skins of wine, and five sheep prepared [dressed], and five seahs of roasted-grain, and a hundred clusters-of-raisins, and two hundred cakes-of-pressed-figs, and she set [them] upon the donkeys.",
+      "literary": "Then Abigail hurried and took two hundred bread loaves, two skins of wine, five dressed sheep, five seahs of roasted grain, a hundred clusters of raisins, and two hundred pressed-fig cakes, and loaded them onto donkeys.",
+      "dynamic": "Abigail acted without losing a moment. She gathered two hundred loaves of bread, two wineskins, five butchered and prepared sheep, five measures of roasted grain, a hundred raisin clusters, and two hundred fig cakes, and loaded them onto donkeys.",
+      "exegetical_note": "DOUBLE MASORETIC KETIV/QERE (2 pairs in this single verse!): (1) Ketiv writes אבוגיל (Abogil), whereas Qere reads standard אֲבִיגַיִל (‘Abigail,’ H26, ‘my father rejoices’); (2) Ketiv writes feminine plural passive participle עשוות (ʿăśûwōt), whereas Qere reads standard עֲשׂוּיֹת (ʿăśûyōt, from locked עָשָׂה H6213, ‘dressed / prepared for cooking’); primary tiers follow Qere for both pairs. Five seahs (סְאִים H5429, roughly 35–40 liters total) of roasted grain (קָלִי H7039, cf. Ruth 2:14) represent a royal-scale ration for David’s 400–600 men. TEXTUAL VARIANT: Swete LXX (B) alters five seahs to πέντε οἰφί (‘five ephahs,’ triple the volume!) and replaces MT ‘a hundred clusters of raisins’ (צִמֻּקִים H6778) with γόμορ ἓν σταφίδος (‘one omer of raisins’). Overrides automated gloss ‘forasmuch as’ on עַל (H5921)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1SA-25-P3",
+      "is_poetry": false,
+      "analytical": "And she said to her young-men, “Pass-on before my face; behold, I [am] coming after you [pl.].” But to her husband Nabal she did not report [it].",
+      "literary": "She told her servants, “Go on ahead of me; look, I am coming right behind you.” Yet she told nothing to her husband Nabal.",
+      "dynamic": "She told her servants, “Go on ahead of me, and I will follow right behind you.” But she did not tell her husband Nabal a word about it.",
+      "exegetical_note": "Sending the lavish gift train ahead of her mirrors Jacob’s wise appeasement strategy before meeting an armed Esau (Gen 32:16–20)—softening David’s wrath with tangible generosity before Abigail speaks a single word. Note Swete LXX (B) omits the proper name ‘Nabal’ at the end of the verse, reading simply τῷ ἀνδρὶ αὐτῆς (‘to her husband’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1SA-25-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, as she [was] riding upon the donkey and going-down in [the] covert [shelter] of the mountain, that behold, David and his men [were] coming-down to meet her; and she met them.",
+      "literary": "And as she was riding on her donkey and descending under the cover of the mountain ravine, behold, David and his men were coming down toward her, and she met them.",
+      "dynamic": "As she rode her donkey down through a sheltered fold of the mountain, David and his men came marching down right toward her, and she met them face to face.",
+      "exegetical_note": "Opens the second extant band of 4QSamᵃ (4Q51, DJD XVII: 25:20–21). Architectural narrative suspense: בְּסֵתֶר הָהָר (‘in the hidden recess/covert of the mountain,’ סֵתֶר H5643; Swete LXX [B] ἐν σκέπῃ τοῦ ὄρους) explains why neither party saw the other until they emerged face-to-face in the defile—just in time to avert bloodshed. Opening weqatal וְהָיָה functions here as narrative past temporal introducer (equivalent to wayyiqtol וַיְהִי). Overrides automated gloss ‘forasmuch as’ on עַל (H5921)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1SA-25-P3",
+      "is_poetry": false,
+      "analytical": "Now David had said, “Surely for falsehood [in vain] I have guarded all that [belongs] to this-one in the wilderness, so-that nothing was missing from all that [belongs] to him; yet he has returned to me evil in-place-of good!",
+      "literary": "Now David had been saying, “Surely in vain have I guarded everything belonging to this fellow in the wilderness, so that nothing of all he owns went missing; and he has repaid me evil for good!",
+      "dynamic": "David had just been saying, “It was completely useless for me to guard everything this fellow owns out in the wilderness so that nothing of his went missing! He has paid me back evil for good!",
+      "exegetical_note": "Closes the second extant band of 4QSamᵃ (4Q51, DJD XVII: 25:20–21; lacuna across vv. 22–24). Pluperfect narrative flashback (וְדָוִד אָמַר, fronted subject + qatal) reveals the furious vow burning in David’s mind right as Abigail appears. Idiom אַךְ לַשֶּׁקֶר (restrictive particle H389 + שֶׁקֶר H8267, literally ‘only for a lie/deception’ = ‘completely in vain / for nothing’; Swete LXX [B] Ἴσως εἰς ἄδικον ‘perhaps unjustly’) pairs with contemptuous demonstrative לָזֶה (‘to this fellow,’ avoiding Nabal’s name!) and locked שָׁמַר (H8104, ‘guarded’), רָעָה (H7451, ‘evil’), and טוֹבָה (H2896, ‘good’). Overrides automated gloss trap ‘mouth’ on בַּמִּדְבָּר (H4057)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1SA-25-P3",
+      "is_poetry": false,
+      "analytical": "Thus may God do to [the] enemies of David, and thus may he add [do more], if I leave-remaining from all that [belongs] to him until the morning one urinating against a wall!”",
+      "literary": "May God deal thus with David’s enemies—and even more severely—if by daybreak I leave alive one single male from all that is his!”",
+      "dynamic": "May God punish David’s enemies—and punish them severely—if I leave even one male of his household alive by morning!”",
+      "exegetical_note": "Contains H430 #1 of 4 in ch. 25 (אֱלֹהִים, capitalized ‘God’). TWO CELEBRATED TEXTUAL & LEXICAL FEATURES: (1) SCRIBAL EUPHEMISM: MT reads לְאֹיְבֵי דָוִד (‘to the enemies of David’), whereas Swete LXX (Codex Vaticanus [B]) preserves the direct self-imprecatory oath τῷ Δαυείδ (‘to David’; compare 3:17; 14:44; 20:13)—suggesting that ancient scribes inserted אֹיְבֵי (‘enemies of’) to avoid invoking a divine curse directly upon King David (a classic euphemistic softening akin to the tiqqune sopherim). Primary tiers faithfully follow MT while documenting Swete LXX (B). (2) COARSE SOLDIER’S IDIOM: Hebrew מַשְׁתִּין בְּקִיר (Hiphil participle of שָׁתַן H8366 + קִיר H7023, literally ‘one urinating against a wall,’ rendered literally by Swete LXX [B] οὐροῦντα πρὸς τοῖχον; recurring at 25:34; 1 Kgs 14:10; 16:11; 21:21; 2 Kgs 9:8) is blunt military slang meaning ‘every single male’ (not sparing even a boy). OAV preserves the literal Hebrew (‘one urinating against a wall’), while OLV and ODV render with dignified natural idiom (‘a single male’ / ‘even one male’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1SA-25-P3",
+      "is_poetry": false,
+      "analytical": "And Abigail saw David, and she hurried and got-down from upon the donkey, and she fell before [the] face of David upon her face, and prostrated-herself [to the] ground.",
+      "literary": "When Abigail saw David, she hurried down from her donkey, fell on her face before David, and bowed low to the ground.",
+      "dynamic": "As soon as Abigail caught sight of David, she quickly dismounted from her donkey, dropped to the ground before him, and bowed with her face to the earth.",
+      "exegetical_note": "Five rapid wayyiqtol verbs (וַתֵּרֶא ... וַתְּמַהֵר וַתֵּרֶד ... וַתִּפֹּל ... וַתִּשְׁתַּחוּ) capture Abigail’s urgent, regal humility—physically enacting the honor Nabal refused and anticipating David’s kingship. Notice Hebrew dual construct לְאַפֵּי דָוִד (‘before the nostrils/face of David,’ אַף H639; Swete LXX [B] ἐνώπιον Δαυείδ) followed by anarthrous adverbial accusative אָרֶץ (‘to the ground,’ locked אֶרֶץ H776). Overrides automated gloss ‘forasmuch as’ on מֵעַל and עַל (H5921)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1SA-25-P3",
+      "is_poetry": false,
+      "analytical": "And she fell at his feet and said, “Upon me—me alone, my lord—[be] the guilt! And let your maidservant speak, please, in your ears, and hear [the] words of your maidservant.",
+      "literary": "She fell at his feet and said, “Upon me alone, my lord, let the guilt fall! Please let your maidservant speak in your hearing, and listen to the words of your maidservant.",
+      "dynamic": "She fell at his feet and pleaded, “My lord, let the blame fall solely on me! Please allow your servant to speak directly to you, and listen to what I have to say.",
+      "exegetical_note": "Abigail opens one of the longest and most rhetorically masterful speeches in the Old Testament (vv. 24–31, addressing David as אֲדֹנִי ‘my lord’ fourteen times!). Doubled first-person pronoun בִּי־אֲנִי (‘Upon me—even me!’) courageously absorbs Nabal’s guilt (הֶעָוֺן H5771; Swete LXX [B] ἡ ἀδικία μου ‘my wrongdoing’) to disarm David’s wrath immediately. Note Abigail’s choice of אָמָה (H519, ‘maidservant/handmaid,’ recurring in vv. 24, 25, 28, 31, 41—a woman of higher household standing than שִׁפְחָה ‘female slave’ in v. 27, 41). Overrides automated gloss ‘forasmuch as’ on עַל (H5921)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1SA-25-P3",
+      "is_poetry": false,
+      "analytical": "Please let not my lord set his heart toward this man of worthlessness, toward Nabal; for as his name [is], so [is] he: Nabal [Fool] [is] his name, and folly [is] with him! But I, your maidservant, did not see [the] young-men of my lord whom you sent.",
+      "literary": "Let not my lord take to heart this worthless man, Nabal; for he matches his very name—Nabal he is called, and senseless folly clings to him. As for me, your maidservant, I never saw my lord’s young men whom you dispatched.",
+      "dynamic": "Please, my lord, pay no attention to that worthless man Nabal, for he lives right up to his name: his name is Nabal—which means Fool—and folly goes everywhere with him! As for me, your servant, I did not even see the young men you sent.",
+      "exegetical_note": "Opens the third extant band of 4QSamᵃ (4Q51, DJD XVII: 25:25–27). FAMOUS HEBREW WORDPLAY & LOCKED LEXEME: Abigail pairs locked אִישׁ הַבְּלִיַּעַל (בְּלִיַּעַל H1100, ‘man of worthlessness / worthless man,’ echoing the servant in v. 17; Swete LXX [B] τὸν ἄνθρωπον τὸν λοιμόν, notably omitting ‘toward Nabal’) with explicit etymological paronomasia נָבָל שְׁמוֹ וּנְבָלָה עִמּוֹ (‘Nabal [Fool] is his name, and senseless folly [נְבָלָה H5039; Swete ἀφροσύνη] is with him’). In Hebrew biblical wisdom, a nābāl is not merely silly but morally obtuse, churlish, and blind to God’s reality (cf. Ps 14:1; Isa 32:6). Overrides automated gloss ‘forasmuch as’ on עַל (H5921) and כֶּן (H3651)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1SA-25-P3",
+      "is_poetry": false,
+      "analytical": "And now, my lord, [as] YHWH lives and [as] your soul [life] lives, since YHWH has restrained you from coming into bloodshed [bloodguilt] and from your own hand delivering [avenging] for yourself—now therefore may your enemies and those seeking harm [evil] against my lord become like Nabal!",
+      "literary": "Now, my lord, as Yahweh lives—and by your very life—since Yahweh has kept you back from bloodguilt and from winning vengeance with your own hand, may your enemies and every one seeking harm against my lord end up like Nabal!",
+      "dynamic": "Now, my lord, by Yahweh who lives and by your own life, since Yahweh has kept you from shedding blood and avenging yourself with your own hand, may your enemies and everyone plotting harm against my lord end up just like Nabal!",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII: 25:25–27). Contains H3068 #1 and #2 of 12 in ch. 25 (2× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). CRITICAL OSHB MORPHOLOGICAL OVERRIDE: Token #14 לָךְ (‘for yourself,’ spoken by Abigail to male David) is a pausal 2ms suffix mis-tagged HR/Sp2fs (feminine singular) in OSHB—disproved immediately by masculine נַפְשְׁךָ, מְנָעֲךָ, יָדְךָ, and אֹיְבֶיךָ in the same sentence! Abigail audaciously speaks in the prophetic perfect (מְנָעֲךָ ‘has already restrained you,’ מָנַע H4513), treating David’s restraint as already accomplished by Yahweh! Plural בְדָמִים (‘into bloods’ = ‘bloodguilt,’ H1818; Swete LXX [B] adds ἀθῷον ‘innocent’) pairs with Hiphil infinitive absolute וְהוֹשֵׁעַ יָדְךָ לָךְ (‘and your hand delivering/avenging yourself,’ יָשַׁע H3467, echoed by David in v. 33). Strictly overrides automated gloss trap ‘kinsfolk’ twice on חַי (H2416)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1SA-25-P3",
+      "is_poetry": false,
+      "analytical": "And now this blessing [gift] which your female-servant has brought to my lord—let it be given to the young-men who walk-about at [the] feet of my lord.",
+      "literary": "And now let this gift of blessing which your servant has brought to my lord be given to the young men who follow in my lord’s footsteps.",
+      "dynamic": "Please accept this gift that your servant has brought for my lord, and let it be distributed to the young men who follow you.",
+      "exegetical_note": "Closes the third extant band of 4QSamᵃ (4Q51, DJD XVII: 25:25–27; lacuna across vv. 28–37). Idiom הַבְּרָכָה הַזֹּאת (‘this blessing,’ H1293, cf. Gen 33:11; Judg 1:15; 2 Kgs 5:15) tactfully elevates the provisions into a goodwill gift rather than extortion money, and Abigail modestly assigns it to David’s followers (הַמִּתְהַלְּכִים בְּרַגְלֵי אֲדֹנִי ‘those walking at the feet of my lord’ = ‘your loyal followers,’ cf. Judg 4:10; Swete LXX [B] adds imperative λάβε ‘receive’ and renders ‘standing beside my lord’). Grammatical note: feminine subject שִׁפְחָתְךָ (‘your female servant,’ H8198) takes unmarked 3ms verb הֵבִיא (classical Hebrew gender incongruence when verb precedes subject), followed by feminine Niphal weqatal וְנִתְּנָה (‘let it [the gift] be given’)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1SA-25-P3",
+      "is_poetry": false,
+      "analytical": "Forgive [lift-up], please, [the] transgression of your maidservant; for making YHWH will surely make for my lord a faithful [enduring] house, because [the] battles of YHWH my lord is fighting, and evil shall not be found in you from [all] your days.",
+      "literary": "Forgive, I beg you, the offense of your maidservant. Yahweh will surely establish an enduring house for my lord, because my lord wages Yahweh’s battles; and no evil shall ever be found in you through all your days.",
+      "dynamic": "Please forgive your servant’s offense. For Yahweh is certain to build a lasting dynasty for my lord, because my lord fights Yahweh’s battles, and throughout your entire lifetime, no evil will be found in you.",
+      "exegetical_note": "Contains H3068 #3 and #4 of 12 in ch. 25 (2× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). PROPHETIC ANTICIPATION OF THE DAVIDIC COVENANT: Emphatic infinitive absolute עָשֹׂה־יַעֲשֶׂה יְהוָה לַאדֹנִי בַּיִת נֶאֱמָן (‘Yahweh will surely make for my lord a sure/enduring house [dynasty],’ locked עָשָׂה H6213 + אָמַן H539 Niphal participle; overriding automated gloss ‘between’ on בַּיִת H1004!) directly foreshadows Nathan’s covenant oracle in 2 Sam 7:11, 16 (and recalls 1 Sam 2:35!). Niphal participle נִלְחָם (לָחַם I H3898, strictly overriding automated gloss ‘eat’!) governs fronted מִלְחֲמוֹת יְהוָה (‘the battles of Yahweh,’ cf. 18:17; Swete LXX [B] alters slightly to ‘the Lord fights the battle of my lord’). Idiom מִיָּמֶיךָ (‘from your days’ = ‘throughout all your days / as long as you live,’ cf. 1 Kgs 1:6)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1SA-25-P3",
+      "is_poetry": false,
+      "analytical": "And should a man rise-up to pursue you and to seek your soul [life], yet [the] soul [life] of my lord shall be bound in [the] bundle of the living with YHWH your God, whereas [the] soul [life] of your enemies he shall sling-away from within [the] hollow [pocket] of the sling!",
+      "literary": "Should a man rise to pursue you and hunt your life, my lord’s life shall remain bound tightly in the bundle of the living with Yahweh your God; as for the life of your enemies, he will sling it forth from within a sling’s pouch!",
+      "dynamic": "Even if someone sets out to pursue you and take your life, Yahweh your God will keep my lord’s life securely bound inside the bundle of the living—and he will fling your enemies’ lives far away, straight out of a sling’s pocket!",
+      "exegetical_note": "Contains H3068 #5 of 12 (יְהוָה) and H430 #2 of 4 (אֱלֹהֶיךָ ‘your God’) in ch. 25. ICONIC HEBREW IMAGERY: Abigail subtly alludes to Saul without naming him (‘a man,’ אָדָם H120) and crafts an unforgettable diptych contrasting divine safekeeping with decisive overthrow: (1) צְרוּרָה בִּצְרוֹר הַחַיִּים אֵת יְהוָה אֱלֹהֶיךָ (‘bound up in the bundle/pouch of the living in the keeping of Yahweh your God,’ צָרַר H6887 + צְרוֹר H6872 + locked חַי H2416—like precious coins or jewels tied tightly inside a protective pouch, later echoed in Jewish funerary inscriptions); (2) יְקַלְּעֶנָּה בְּתוֹךְ כַּף הַקָּלַע (‘he [Yahweh] will sling it away from within the palm/pocket of the sling,’ קָלַע H7049 + קֶלַע H7050—a witty, electrifying nod to David’s famous victory over Goliath in ch. 17!). TEXTUAL VARIANT: Swete LXX (B) reads 2ms σφενδονήσεις (‘you shall sling’) instead of MT 3ms יְקַלְּעֶנָּה (‘he [Yahweh] shall sling’). Overrides automated gloss trap ‘Leb Qamay’ on וַיָּקָם (H6965)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "1SA-25-P3",
+      "is_poetry": false,
+      "analytical": "And it shall come-to-pass, when YHWH has done for my lord according-to all the good which he spoke concerning you, and he has appointed you as ruler [prince] over Israel,",
+      "literary": "And when Yahweh accomplishes for my lord every good thing he has spoken about you, appointing you as ruler over Israel,",
+      "dynamic": "And when Yahweh fulfills all the good he has promised for my lord and appoints you ruler over Israel,",
+      "exegetical_note": "Contains H3068 #6 of 12 in ch. 25 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). UNIQUE QUMRAN WITNESS: Opens the verified extant band of 4QSamᶜ (4Q53, DJD XVII, c. 100–75 BCE: strictly 25:30–32—the ONLY extant fragment of 4QSamᶜ in all of 1 Samuel!). LOCKED HISTORICAL-GLOSSARY TITLE: לְנָגִיד (נָגִיד H5057, OAV ‘ruler [prince],’ OLV/ODV ‘ruler’; Swete LXX [B] εἰς ἡγούμενον ‘as leader/ruler’) echoes Yahweh’s exact covenantal designation of David in 13:14 (and later 2 Sam 5:2; 7:8), distinct from מֶלֶךְ (‘king’). Piel weqatal וְצִוְּךָ (‘and he has commissioned/appointed you,’ צָוָה H6680) pairs with locked טוֹבָה (H2896, ‘good’). Overrides automated gloss ‘forasmuch as’ twice on עַל (H5921)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "1SA-25-P3",
+      "is_poetry": false,
+      "analytical": "that this shall not be to you for a staggering [cause-of-grief] or for a stumbling-block of heart to my lord, both to shed blood without-cause and for my lord to deliver [avenge] himself; and when YHWH deals-well with my lord, then you shall remember your maidservant.”",
+      "literary": "then my lord will bear no staggering remorse or pang of heart—neither for shedding blood needlessly nor for taking vengeance into his own hands. When Yahweh grants goodness to my lord, remember your maidservant.”",
+      "dynamic": "my lord will have no staggering burden of guilt or troubled conscience from shedding blood needlessly or taking vengeance into his own hands. And when Yahweh brings prosperity to my lord, please remember your servant.”",
+      "exegetical_note": "Extant in 4QSamᶜ (4Q53, DJD XVII: 25:30–32). Contains H3068 #7 of 12 in ch. 25 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Hapax legomenon לְפוּקָה (פּוּקָה H6330, from פּוּק ‘totter/stagger,’ hence ‘cause of tottering/remorse’; Swete LXX [B] βδελυγμός ‘abomination’) pairs with וּלְמִכְשׁוֹל לֵב (‘a stumbling block of heart’ = ‘a guilty pang of conscience,’ מִכְשׁוֹל H4383 + לֵב H3820). Abigail’s parting request וְזָכַרְתָּ אֶת־אֲמָתֶךָ (‘and remember your maidservant’—Swete LXX [B] adds ἀγαθῶσαι αὐτῇ ‘to do good to her’) quietly plants the seed for vv. 39–42."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "1SA-25-P3",
+      "is_poetry": false,
+      "analytical": "And David said to Abigail, “Blessed [be] YHWH, God of Israel, who sent you [fem. sg.] this day to meet me!",
+      "literary": "David responded to Abigail, “Blessed is Yahweh, Israel’s God, who dispatched you today to intercept me!",
+      "dynamic": "David exclaimed to Abigail, “Blessed be Yahweh, Israel’s God, for sending you out to meet me today!",
+      "exegetical_note": "WLC paragraph start; closes the sole 1 Samuel extant band of 4QSamᶜ (4Q53, DJD XVII: 25:30–32). Contains H3068 #8 of 12 (יְהוָה) and H430 #3 of 4 (אֱלֹהֵי ‘God of’) in ch. 25. GENUINE 2FS SUFFIX: Token #9 שְׁלָחֵךְ (‘sent you,’ HVqp3ms/Sp2fs) is a genuine 2fs suffix addressed directly by David to Abigail—contrasting sharply with the pausal 2ms Sp2fs mis-tags earlier in vv. 7, 8, and 26! Notice David’s instant, humble theological clarity: he recognizes Abigail’s intervention as Yahweh’s own providential rescue (locked בָּרוּךְ, H1288). Note slightly shorter MT orthographic spelling לַאֲבִיגַל (Abigal) in this verse."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "1SA-25-P3",
+      "is_poetry": false,
+      "analytical": "And blessed [be] your [fem. sg.] discernment [good-sense], and blessed [be] you [fem. sg.], who have restrained me this day from coming into bloodshed [bloodguilt] and from my own hand delivering [avenging] for myself!",
+      "literary": "Blessed is your discernment, and blessed are you yourself—for today you restrained me from bloodguilt and from winning my own vengeance with my hand!",
+      "dynamic": "Your sound judgment is blessed, and blessed are you for stopping me today from shedding blood and taking vengeance into my own hands!",
+      "exegetical_note": "GENUINE 2FS FORMS: Token #2 טַעְמֵךְ (‘your discernment/good sense,’ טַעַם H2940, literally ‘taste/judgment’; Swete LXX [B] ὁ τρόπος σου ‘your conduct/manner’), independent pronoun אָתְּ (‘you,’ 2fs), and defective 2fs qatal כְּלִתִנִי (= כְּלִאתִנִי, כָּלָא H3607, ‘you have restrained me’) are all genuine 2fs forms addressed to Abigail. Notice how David echoes Abigail’s exact words from v. 26 (מִבּוֹא בְדָמִים וְהֹשֵׁעַ יָדִי לִי), accepting her prophetic rebuke completely. Uses locked בָּרוּךְ (H1288) twice."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "1SA-25-P3",
+      "is_poetry": false,
+      "analytical": "Yet indeed, [as] YHWH, God of Israel, lives—who has restrained me from harming you [fem. sg.]—if you [fem. sg.] had not hurried and come to meet me, surely there would not have been left to Nabal until [the] light of the morning one urinating against a wall!”",
+      "literary": "For truly, as Yahweh the God of Israel lives, who has kept me from harming you, if you had not hurried and come to meet me, surely by the light of morning not a single male would have been left to Nabal!”",
+      "dynamic": "For as surely as Yahweh, the God of Israel, lives—the one who kept me from bringing harm on you—if you had not rushed here to meet me, not even one male of Nabal’s household would have been left alive by daybreak!”",
+      "exegetical_note": "Contains H3068 #9 of 12 (יְהוָה) and H430 #4 of 4 (אֱלֹהֵי ‘God of’) in ch. 25. MASORETIC KETIV/QERE: Ketiv writes ותבאתי (archaic/blended 2fs suffix -tî), whereas Qere vocalizes וַתָּבֹאת (‘and you came,’ 2fs wayyiqtol of בּוֹא H935); primary tiers follow Qere. GENUINE 2FS FORMS: Token #9 אֹתָךְ (‘you,’ HTo/Sp2fs), alongside 2fs verbs מִהַרְתְּ and וַתָּבֹאת, are all genuine 2fs forms addressed to Abigail. Repeated military idiom מַשְׁתִּין בְּקִיר (literally ‘one urinating against a wall,’ Swete LXX [B] οὐρῶν πρὸς τοῖχον; identical to v. 22) is preserved literally in OAV and rendered naturally as ‘a single male’ / ‘even one male’ in OLV/ODV. Strictly overrides automated OSHB gloss trap ‘kinsfolk’ on חַי (H2416). Uses locked אוֹר (H216, ‘light’)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "1SA-25-P3",
+      "is_poetry": false,
+      "analytical": "So David took from her hand that which she had brought to him; and to her he said, “Go-up in peace [well-being] to your [fem. sg.] house; see [fem. sg.], I have listened to your [fem. sg.] voice, and I have lifted-up your [fem. sg.] face [granted your request].”",
+      "literary": "Then David accepted from her hand what she had brought him, and he said to her, “Go up in peace to your house. See, I have listened to your voice, and I have granted your plea.”",
+      "dynamic": "Then David accepted from her hand everything she had brought and told her, “Go home in peace. Look, I have heeded your words and granted your request.”",
+      "exegetical_note": "THREE GENUINE 2FS SUFFIXES: Tokens #12 לְבֵיתֵךְ (‘to your house,’ overriding automated gloss ‘between’ on H1004), #15 בְקוֹלֵךְ (‘to your voice’), and #17 פָּנָיִךְ (‘your face’)—paired with 2fs imperatives עֲלִי and רְאִי—are all genuine 2fs forms addressed by David to Abigail. Hebrew idiom נָשָׂא פָנִים (וָאֶשָּׂא פָּנָיִךְ, literally ‘I have lifted up your face,’ cf. Gen 19:21; 32:21; Swete LXX [B] ᾑρέτισα τὸ πρόσωπόν σου) signifies accepting a suppliant graciously and granting her petition. Uses locked שָׁלוֹם (H7965, ‘peace’) and שָׁמַע (H8085, ‘listened/heeded’)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "1SA-25-P4",
+      "is_poetry": false,
+      "analytical": "And Abigail came to Nabal, and behold, he had a feast in his house like [the] feast of the king; and [the] heart of Nabal [was] good [merry] within him, for he [was] drunken to excess; so she did not report to him a word, small or great, until [the] light of the morning.",
+      "literary": "When Abigail came home to Nabal, behold, he was holding a banquet in his house like the banquet of a king. Nabal’s heart was merry within him, for he was thoroughly drunk; so she told him nothing at all, great or small, until the light of morning.",
+      "dynamic": "When Abigail returned to Nabal, he was throwing a lavish banquet in his house like a royal feast. He was in high spirits and completely drunk, so she did not tell him anything at all until morning light.",
+      "exegetical_note": "Dramatic irony intensifies: the miser who claimed he could spare neither bread nor water for David’s men (v. 11) is throwing a מִשְׁתֶּה כְּמִשְׁתֵּה הַמֶּלֶךְ (‘a drinking-banquet like the banquet of the king,’ H4960 + locked מֶלֶךְ H4428)! Idiom לֵב נָבָל טוֹב עָלָיו (‘Nabal’s heart was good/merry upon him,’ cf. Judg 16:25; 2 Sam 13:28) and merism דָּבָר קָטֹן וְגָדוֹל (‘a matter small or great’ = ‘nothing whatsoever’) showcase Abigail’s cool prudence in waiting until he sobers up. Overrides automated OSHB gloss traps on בְּבֵיתוֹ (H1004, ‘in his house’) and עָלָיו (H5921). Uses locked אוֹר (H216, ‘light’)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "1SA-25-P4",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass in the morning, when the wine went-out from Nabal, that his wife reported to him these things; and his heart died within him, and he became as a stone.",
+      "literary": "Then in the morning, when the wine had gone out of Nabal, his wife told him all these things; and his heart died within him, and he became like a stone.",
+      "dynamic": "In the morning, once Nabal had sobered up, his wife told him everything that had happened. His heart stopped within him, and he turned as motionless as a stone.",
+      "exegetical_note": "Vivid Hebrew idiom בְּצֵאת הַיַּיִן מִנָּבָל (‘at the going out of the wine from Nabal’ = ‘when he sobered up,’ Swete LXX [B] ὡς ἐξένηψεν ἀπὸ τοῦ οἴνου). Stark physiological description וַיָּמָת לִבּוֹ בְּקִרְבּוֹ וְהוּא הָיָה לְאָבֶן (‘his heart died within his inward parts, and he became [like] a stone’; Swete LXX [B] adds ὡς ‘as a stone’) portrays a sudden catastrophic stroke, paralysis, or cardiac collapse upon realizing how narrowly he escaped annihilation—and how much wealth Abigail gave away."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "1SA-25-P4",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass about ten days [later] that YHWH struck Nabal, and he died.",
+      "literary": "About ten days later, Yahweh struck Nabal, and he died.",
+      "dynamic": "About ten days later, Yahweh struck Nabal down, and he died.",
+      "exegetical_note": "Opens the fourth extant band of 4QSamᵃ (4Q51, DJD XVII: 25:38–40). Contains H3068 #10 of 12 in ch. 25 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Concise 8-token verdict vindicates Abigail’s theology completely: David did not have to strike Nabal, because וַיִּגֹּף יְהוָה אֶת־נָבָל (‘Yahweh struck Nabal,’ Qal wayyiqtol of נָגַף H5062, ‘strike down fatally’). Tellingly, David carries this exact lesson straight into the next chapter, using the very same verb נָגַף regarding Saul in 26:10 (‘surely Yahweh will strike him’!)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "1SA-25-P4",
+      "is_poetry": false,
+      "analytical": "And David heard that Nabal had died, and he said, “Blessed [be] YHWH, who has pleaded [the] cause of my reproach from [the] hand of Nabal, and has held-back his servant from evil; and [the] evil of Nabal YHWH has returned upon his own head!” Then David sent and spoke concerning Abigail, to take her to himself for a wife.",
+      "literary": "When David heard of Nabal’s death, he said, “Blessed is Yahweh, who defended the case of my reproach from Nabal’s hand and restrained his servant from evil! Yahweh has turned Nabal’s wickedness straight back upon his own head.” Then David sent messengers and proposed to Abigail to take her as his wife.",
+      "dynamic": "When David heard that Nabal was dead, he declared, “Blessed be Yahweh, who has defended my honor against Nabal’s insult and kept his servant from doing wrong! Yahweh has turned Nabal’s own malice right back on his own head!” Then David sent messengers to Abigail to ask her to become his wife.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII: 25:38–40). Contains H3068 #11 and #12 of 12 in ch. 25 (2× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Cognate forensic idiom רָב אֶת־רִיב חֶרְפָּתִי (‘pleaded the legal cause of my insult/reproach,’ רִיב H7378/H7379 + חֶרְפָּה H2781, echoing David’s appeal in 24:16!) pairs with poetic justice הֵשִׁיב יְהוָה בְּרֹאשׁוֹ (‘Yahweh returned [it] upon his own head,’ overriding automated gloss trap ‘Rôsh’ on H7218; cf. Judg 9:57). Idiom דִּבֶּר בְּ + personal name (וַיְדַבֵּר בַּאֲבִיגַיִל, cf. Song 8:8) is classical Hebrew for making a formal marriage proposal. Uses locked בָּרוּךְ (H1288), עֶבֶד (H5650), and רָעָה (H7451, twice). Note Swete LXX (B) omits ‘that Nabal had died’ in the opening clause."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "1SA-25-P4",
+      "is_poetry": false,
+      "analytical": "And [the] servants of David came to Abigail to Carmel, and they spoke to her, saying, “David has sent us to you [fem. sg.] to take you [fem. sg.] to him for a wife.”",
+      "literary": "When David’s servants came to Abigail at Carmel, they spoke to her, saying, “David has sent us to you to take you to himself as his wife.”",
+      "dynamic": "David’s servants went to Abigail in Carmel and told her, “David has sent us to ask you to become his wife.”",
+      "exegetical_note": "Closes the fourth and final extant band of 4QSamᵃ in ch. 25 (4Q51, DJD XVII: 25:38–40; absent across vv. 41–44). TWO GENUINE 2FS SUFFIXES: Tokens #12 אֵלַיִךְ (‘to you,’ HR/Sp2fs) and #13 לְקַחְתֵּךְ (‘to take you,’ HR/Vqc/Sp2fs) are genuine 2fs forms spoken by David’s emissaries to Abigail. Note directional-he toponym הַכַּרְמֶלָה (‘to Carmel,’ H3760) and locked עֶבֶד (H5650, ‘servants’)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "1SA-25-P4",
+      "is_poetry": false,
+      "analytical": "And she rose-up and prostrated-herself [with her] face to-the-ground, and said, “Behold, your maidservant [is ready] as a female-servant to wash [the] feet of [the] servants of my lord!”",
+      "literary": "She arose, bowed with her face to the ground, and said, “Behold, your handmaid is ready to serve as a lowly servant to wash the feet of my lord’s servants!”",
+      "dynamic": "Abigail got up, bowed low with her face to the ground, and replied, “Your servant is willing to be even a lowly maid who washes the feet of my lord’s servants!”",
+      "exegetical_note": "Abigail’s gracious acceptance intentionally contrasts the two Hebrew servant nouns: אֲמָתְךָ (אָמָה H519, ‘your handmaid’—a woman eligible for marriage) declares herself willing to act as a שִׁפְחָה (H8198, ‘lowly female servant’) performing the humblest hospitality task of washing travelers’ feet (cf. Gen 18:4; 24:32; John 13:5). Notice masculine singular suffix on אֲמָתְךָ (‘your [David’s] maidservant’), speaking directly through the messengers to David himself (Swete LXX [B] renders τῶν παίδων σου ‘of your servants’). Overrides automated gloss trap ‘Leb Qamay’ on וַתָּקָם (H6965)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "1SA-25-P4",
+      "is_poetry": false,
+      "analytical": "And Abigail hurried and rose-up and rode upon the donkey, with her five young-women who walked at her foot [attending her]; and she went after [the] messengers of David, and she became to him for a wife.",
+      "literary": "Then Abigail hurried, arose, and mounted her donkey, accompanied by five of her maidens who attended her; she followed David’s messengers and became his wife.",
+      "dynamic": "Without delay, Abigail got ready, mounted her donkey with five of her attendant maids following her, went with David’s messengers, and became his wife.",
+      "exegetical_note": "Abigail’s decisive energy (‘hurried,’ וַתְּמַהֵר H4116, echoed from vv. 18, 23, 34; omitted in Swete LXX [B]) and her retinue of five attendant young women (נַעֲרֹתֶיהָ H5291, הַהֹלְכוֹת לְרַגְלָהּ ‘walking at her foot’ = ‘attending her,’ mirroring David’s followers in v. 27!) show she enters marriage with David as a wealthy, poised Calebite matriarch—strategically anchoring David’s political ties in southern Judah prior to his enthronement at Hebron (2 Sam 2:1–4). Overrides automated gloss traps on וַתָּקָם (H6965) and עַל (H5921)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "1SA-25-P4",
+      "is_poetry": false,
+      "analytical": "And Ahinoam David had taken from Jezreel; and both of them also became to him for wives.",
+      "literary": "David had also taken Ahinoam of Jezreel, and both of them became his wives.",
+      "dynamic": "David had also married Ahinoam from Jezreel, so both women became his wives.",
+      "exegetical_note": "Introduces Ahinoam (אֲחִינֹעַם H293, mother of David’s firstborn Amnon, 2 Sam 3:2) from Judean Jezreel—a southern town listed directly alongside Maon and Carmel in Josh 15:55–56 (distinct from the famous northern Jezreel Valley!). NOTABLE SWETE LXX (B) VARIANT: Codex Vaticanus misreads Hebrew מִיִּזְרְעֶאל (‘from Jezreel’) as ἐξ Ἰσραήλ (‘from Israel’—a slip repeated at 27:3!). Together, these two strategic southern Judah marriages counterbalance Saul’s seizure of Michal in v. 44."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "1SA-25-P4",
+      "is_poetry": false,
+      "analytical": "Now Saul had given Michal his daughter, wife of David, to Palti son of Laish, who [was] from Gallim.",
+      "literary": "Now Saul had given his daughter Michal, David’s wife, to Palti son of Laish, who was from Gallim.",
+      "dynamic": "Meanwhile, Saul had given his daughter Michal, David’s wife, in marriage to Palti son of Laish, who came from Gallim.",
+      "exegetical_note": "WLC paragraph start closing ch. 25 on a poignant political note: by reassigning Michal (‘David’s wife,’ אֵשֶׁת דָּוִד) to Palti (called Paltiel in 2 Sam 3:15, where David later demands her return!), Saul attempts to sever David’s legal link to the royal house of Benjamin. Gallim (גַּלִּים H1554, cf. Isa 10:30) was a Benjaminite village just north of Jerusalem; Swete LXX (B) reads corruptly Ἀμεὶς τῷ ἐκ Ῥομμά (‘Ameis from Romma’)."
+    }
+  ]
+}

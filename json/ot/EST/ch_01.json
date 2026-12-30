@@ -1,0 +1,227 @@
+{
+  "book_code": "EST",
+  "book_name": "Esther",
+  "chapter": 1,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EST-01-P1",
+      "title": "The Royal Banquets of Ahasuerus and Vashti",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "EST-01-P2",
+      "title": "Queen Vashti Refuses the King’s Summons",
+      "start_verse": 10,
+      "end_verse": 15
+    },
+    {
+      "id": "EST-01-P3",
+      "title": "Memucan’s Counsel and the Imperial Decree",
+      "start_verse": 16,
+      "end_verse": 22
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EST-01-P1",
+      "is_poetry": false,
+      "analytical": "Now it came-to-pass in [the] days of Ahasuerus—he [is] Ahasuerus, the one reigning from India even unto Cush, seven and twenty and a hundred province[s]—",
+      "literary": "Now in the days of Ahasuerus—the Ahasuerus who reigned from India to Cush over one hundred and twenty-seven provinces—",
+      "dynamic": "These events unfolded during the reign of King Ahasuerus, who governed one hundred and twenty-seven provinces from India all the way to Cush.",
+      "exegetical_note": "Masoretic paragraph start (1st of 3 in ch. 1: vv. 1, 10, 16). Book and Chapter 1 overview: Canonical MT Esther comprises 10 chapters and 167 prose verses (ch. 1 has 22 prose verses and 1 Ketiv/Qere pair at v. 16) with zero occurrences of any Hebrew divine name or title (H3068, H3069, H3050, H136, H430, H410, H433 all equal zero), conveying a deliberate theology of hidden providence across Persian court reversals; counting Ezra–Nehemiah as a single scroll, Esther is the sole canonical book of the Hebrew Bible with zero surviving biblical manuscripts at Qumran. Opening formula וַיְהִי בִּימֵי (‘Now it came to pass in the days of,’ H1961 + H3117) echoes classical historiography (cf. Ruth 1:1). אֲחַשְׁוֵרוֹשׁ (Ahasuerus, H325) renders Old Persian Xšayāršā (Xerxes I, reigned 486–465 BCE), governing from הֹדּוּ (India, the Indus satrapy, H1912) to כּוּשׁ (Cush/Nubia, H3568) across 127 administrative מְדִינוֹת (provinces/districts, H4082; singular after numerals above ten). Swete LXX-B (Codex Vaticanus) renders the king’s name Ἀρταξέρξης (Artaxerxes) throughout Esther and prepends Addition A (17 Greek segments, 299 words) directly before MT 1:1 (so MT 1:1 opens at segment 18 in Swete): Addition A narrates Mordecai’s apocalyptic dream in Artaxerxes’ second year (two great dragons ready to fight, a day of darkness, a righteous nation crying to God, a tiny spring swelling into a great river, and the humble exalted over the glorious) followed by Mordecai’s exposure of a plot by the eunuchs Gabatha and Tharra, explicitly introducing θεός (God) where canonical MT maintains complete silence."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EST-01-P1",
+      "is_poetry": false,
+      "analytical": "in those days, when King Ahasuerus sat upon [the] throne of his kingdom, which [was] in Susa the citadel,",
+      "literary": "in those days, when King Ahasuerus sat on his royal throne in Susa the citadel,",
+      "dynamic": "At that time, King Ahasuerus held his royal throne in the fortified citadel of Susa.",
+      "exegetical_note": "Resumes the temporal frame of v. 1 with כְּשֶׁבֶת (Qal infinitive construct of יָשַׁב H3427, ‘when [he] sat [enthroned]’) upon כִּסֵּא מַלְכוּתוֹ (‘the throne of his kingdom/reign,’ H3678 + H4438). שׁוּשַׁן הַבִּירָה (‘Susa the citadel,’ H7800 + H1002; cf. Neh 1:1; Dan 8:2) designates the fortified Achaemenid royal acropolis and palace complex in Elam, distinct from the lower city (הָעִיר שׁוּשָׁן, 3:15; Swete LXX renders ἐν Σούσοις τῇ πόλει, ‘in Susa the city’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EST-01-P1",
+      "is_poetry": false,
+      "analytical": "in [the] third year of his reigning, he made a banquet for all his officials and his servants—[the] army of Persia and Media, the nobles and [the] officials of the provinces [being] before him—",
+      "literary": "in the third year of his reign he gave a banquet for all his officials and attendants, with the military officers of Persia and Media, the nobles, and the officials of the provinces before him,",
+      "dynamic": "In the third year of his reign, he hosted a grand banquet for all his high officials and court attendants. The military leaders of Persia and Media, the nobles, and the provincial officials were all gathered in his presence.",
+      "exegetical_note": "Dates the banquet to Xerxes’ third regnal year (483/482 BCE; בִּשְׁנַת שָׁלוֹשׁ לְמָלְכוֹ, H8141 + H7969 + H4427), the historical window when classical sources place Xerxes’ imperial war council before invading Greece. מִשְׁתֶּה (‘banquet / drinking-feast,’ H4960, from שָׁתָה ‘drink’) introduces the dominant Leitwort of Esther (20 occurrences across the book). The guest list pairs שָׂרָיו וַעֲבָדָיו (‘his officials and his servants/courtiers,’ H8269 + H5650) with חֵיל פָּרַס וּמָדַי (‘the military force/officers of Persia and Media,’ H2428 + H6539 + H4074; note Persia precedes Media in Esther, reflecting Achaemenid hegemony, except 10:2) and הַפַּרְתְּמִים (‘the nobles,’ H6579, Old Persian fratama ‘foremost,’ cf. Esth 6:9; Dan 1:3; Swete LXX renders ἐνδόξοις ‘notables’ and replaces ‘provinces’ with σατραπῶν ‘satraps’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EST-01-P1",
+      "is_poetry": false,
+      "analytical": "while he displayed the riches of [the] glory of his kingdom and the splendor of [the] beauty of his greatness [for] many days, eighty and a hundred day[s].",
+      "literary": "while he displayed the glorious wealth of his kingdom and the radiant splendor of his majesty for many days—one hundred and eighty days.",
+      "dynamic": "For one hundred and eighty days, he put on display the vast wealth of his glorious empire and the dazzling splendor of his royal majesty.",
+      "exegetical_note": "Hiphil infinitive construct בְּהַרְאֹתוֹ (רָאָה H7200, ‘while he displayed/caused to see’) governs two lavish triple construct chains—עֹשֶׁר כְּבוֹד מַלְכוּתוֹ (‘riches of the glory of his kingdom,’ H6239 + H3519 + H4438) and יְקָר תִּפְאֶרֶת גְּדוּלָּתוֹ (‘precious splendor of the beauty of his greatness,’ H3366 + H8597 + H1420)—satirizing Achaemenid ostentatious display. The half-year span (שְׁמוֹנִים וּמְאַת יוֹם, ‘180 days’) likely reflects rotating delegations or an extended imperial exhibition culminating in the seven-day feast of v. 5."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EST-01-P1",
+      "is_poetry": false,
+      "analytical": "And at [the] completion of these days, the king made for all the people who were found in Susa the citadel, from great even unto small, a banquet of seven days in [the] court of [the] garden of [the] pavilion of the king.",
+      "literary": "And when those days were completed, the king gave a banquet lasting seven days for all the people present in Susa the citadel, from the greatest to the least, in the courtyard of the king’s garden pavilion.",
+      "dynamic": "When those days had ended, the king threw a seven-day feast for everyone present in the citadel of Susa, from the highest to the lowest. It was held in the garden courtyard of the royal pavilion.",
+      "exegetical_note": "Late Biblical Hebrew infinitive construct וּבִמְלוֹאת (מָלֵא H4390, ‘and when [these days] were full/completed’) transitions to an inclusive banquet for כָּל־הָעָם הַנִּמְצְאִים (‘all the people present,’ H5971 + Niphal participle of מָצָא H4672) framed by the merism לְמִגָּדוֹל וְעַד־קָטָן (‘from great even to small,’ H1419 + H6996). בִּיתָן (‘palace / garden pavilion,’ H1055, Akkadian bītānu) occurs in the Hebrew Bible only in Esther (1:5; 7:7, 8). Swete LXX reads ἡμέρας ἓξ (‘six days’) rather than MT’s שִׁבְעַת יָמִים (‘seven days’) and labels the preceding celebration τοῦ γάμου (‘of the wedding’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EST-01-P1",
+      "is_poetry": false,
+      "analytical": "[There were] white-linen, fine-cotton, and violet-blue [hangings], fastened with cords of byssus and purple upon rings of silver and pillars of marble; couches of gold and silver upon a pavement of porphyry, marble, mother-of-pearl, and precious-stone.",
+      "literary": "There were draperies of white linen, fine cotton, and violet-blue, fastened with cords of fine linen and purple to silver rings and marble columns; and couches of gold and silver rested on a mosaic pavement of porphyry, marble, mother-of-pearl, and precious stone.",
+      "dynamic": "The courtyard was hung with white and violet-blue curtains of fine cotton and linen, tied with cords of fine linen and purple to silver rings on marble columns. Gold and silver couches were arranged on a mosaic floor inlaid with porphyry, marble, mother-of-pearl, and dark precious stone.",
+      "exegetical_note": "Verbless architectural inventory packed with rare Persian and Late Biblical Hebrew luxury vocabulary: חוּר (‘white linen/cloth,’ H2353; traditional Megillat Esther scroll scribes enlarge the opening letter ח as a majuscule chet, though the Leningrad Codex itself carries no enlarged-letter tag), כַּרְפַּס (‘fine cotton,’ H3768 hapax, Sanskrit/Old Persian karpāsa; Swete LXX καρπασίνοις), תְּכֵלֶת (‘blue-violet,’ H8504), בוּץ (‘fine linen / byssus,’ H948), אַרְגָּמָן (‘red-purple,’ H713), גְּלִילֵי כֶסֶף (‘silver rings/rods,’ H1550 + H3701), and שֵׁשׁ (‘white marble / alabaster,’ H8336, twice in this verse). The mosaic pavement (רִצְפָה H7531) combines three hapax stone terms—בַּהַט (H923, porphyry/alabaster), דַּר (H1858, pearl or mother-of-pearl), and סֹחָרֶת (H5508, dark precious paving stone or black marble)—alongside שֵׁשׁ. Note how the color palette (violet-blue, purple, fine linen, silver, gold) evokes Exodus Tabernacle artistry while transferring it to imperial opulence."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EST-01-P1",
+      "is_poetry": false,
+      "analytical": "And [the] giving-to-drink [was] in vessels of gold—and vessels differing from vessels—and royal wine [was] abundant, according-to [the] hand of the king.",
+      "literary": "Drinks were served in golden goblets, no two vessels alike, and royal wine was abundant, in keeping with the bounty of the king.",
+      "dynamic": "Drinks were poured in golden goblets, each one uniquely crafted, and royal wine flowed freely with all the generosity of the king.",
+      "exegetical_note": "Hiphil infinitive construct וְהַשְׁקוֹת (שָׁקָה H8248, ‘and the serving of drink’) governs the distributive phrase וְכֵלִים מִכֵּלִים שׁוֹנִים (‘vessels differing from vessels,’ H3627 + Qal active participle of שָׁנָה II H8138 ‘be different,’ i.e., every goblet of distinct craftsmanship). כְּיַד הַמֶּלֶךְ (‘according to the hand of the king,’ H3027 + H4428) is a royal idiom for monarchic generosity (cf. 2:18; 1 Kgs 10:13). Swete LXX expands creatively with silver cups and a carbuncle goblet worth thirty thousand talents."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EST-01-P1",
+      "is_poetry": false,
+      "analytical": "And the drinking [was] according-to the law: [there was] no one compelling; for thus the king had ordained upon every chief-officer of his house, to do according-to [the] wish of each-and-every man.",
+      "literary": "And drinking was by royal decree without compulsion, for so the king had instructed every steward of his palace, to grant the wish of every guest.",
+      "dynamic": "By royal decree, drinking was entirely without compulsion, for the king had instructed all his palace stewards to serve each guest as much or as little as he wished.",
+      "exegetical_note": "Introduces two hapax forms—הַשְּׁתִיָּה (‘the drinking,’ H8360) and the Aramaic-loan participle אֹנֵס (‘compelling/forcing,’ אָנַס H597)—paired with the first occurrence of Esther’s signature Persian loanword דָּת (‘decree / law,’ Old Persian dāta, H1881, 20× in Esther). Piel יִסַּד (יָסַד H3245) carries the Late Biblical Hebrew sense ‘ordained, instructed’ over כָּל־רַב בֵּיתוֹ (‘every chief steward of his palace,’ H7227 + H1004). Irony pervades the verse: an imperial edict decrees complete freedom from compulsion at table, moments before the king attempts to compel Queen Vashti (vv. 10–12). Swete LXX diverges subtly, reading ‘not according to an established custom’ (οὐ κατὰ προκείμενον νόμον)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EST-01-P1",
+      "is_poetry": false,
+      "analytical": "Also Vashti the queen made a banquet of women [in the] house of the kingdom that [belonged] to King Ahasuerus.",
+      "literary": "Queen Vashti likewise held a banquet for the women within the royal palace of King Ahasuerus.",
+      "dynamic": "Meanwhile, Queen Vashti was hosting a separate banquet for the women inside the royal palace of King Ahasuerus.",
+      "exegetical_note": "Introduces וַשְׁתִּי הַמַּלְכָּה (‘Vashti the queen,’ H2060 + H4436; Swete LXX Ἀστίν), hosting a parallel מִשְׁתֵּה נָשִׁים (‘banquet of/for women,’ H4960 + H802) inside בֵּית הַמַּלְכוּת (‘the royal house/palace,’ H1004 + H4438, adverbial accusative of location). Classical writers (e.g., Herodotus 9.110) corroborate separate or structured royal court banquets for Persian women."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EST-01-P2",
+      "is_poetry": false,
+      "analytical": "On the seventh day, when [the] heart of the king was merry with wine, he commanded Mehuman, Biztha, Harbona, Bigtha, and Abagtha, Zethar, and Carcas, the seven eunuchs serving the presence of King Ahasuerus,",
+      "literary": "On the seventh day, when the king’s heart was merry with wine, he commanded Mehuman, Biztha, Harbona, Bigtha, Abagtha, Zethar, and Carcas, the seven eunuchs who attended King Ahasuerus,",
+      "dynamic": "On the seventh day, when wine had lifted King Ahasuerus’s spirits, he called in Mehuman, Biztha, Harbona, Bigtha, Abagtha, Zethar, and Carcas—the seven eunuchs who personally attended him—",
+      "exegetical_note": "Masoretic paragraph start (2nd of 3 in ch. 1). Idiomatic כְּטוֹב לֵב־הַמֶּלֶךְ בַּיָּיִן (‘when the king’s heart was merry/good with wine,’ H2896 + H3820 + H3196; cf. Judg 16:25; 2 Sam 13:28) sets up impulsive royal folly. In Late Biblical Hebrew, אָמַר לְ followed by an infinitive (v. 11 לְהָבִיא) means ‘command, order.’ The seven Persian names of הַסָּרִיסִים (‘the eunuchs,’ H5631, castrated royal court officials serving the inner chambers and harem) include חַרְבוֹנָא (Harbona, H2726), who reappears decisively at 7:9; Swete LXX preserves a markedly corrupted list beginning with Ἁμάν (Haman). Note אֶת־פְּנֵי (‘in the presence of,’ H854 + H6440)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EST-01-P2",
+      "is_poetry": false,
+      "analytical": "to bring Vashti the queen before the king in [her] royal crown, to display [to] the peoples and the officials her beauty, for lovely of appearance [was] she.",
+      "literary": "to bring Queen Vashti before the king wearing her royal crown, in order to display her beauty to the peoples and the officials, for she was lovely to look upon.",
+      "dynamic": "and ordered them to bring Queen Vashti before him wearing her royal crown, to show off her beauty to the peoples and officials, because she was strikingly beautiful.",
+      "exegetical_note": "Repeats Hiphil infinitive לְהַרְאוֹת (‘to display,’ רָאָה H7200) from v. 4, subtly casting the king’s summons as treating Vashti as the crowning exhibit of his royal possessions. כֶּתֶר מַלְכוּת (‘royal crown / diadem,’ H3804 + H4438; Swete LXX τὸ διάδημα) is a Persian loanword appearing in Scripture only in Esther (1:11; 2:17; 6:8). טוֹבַת מַרְאֶה (‘good/lovely of appearance,’ H2896 + H4758) recurs in 2:2, 3, 7 to describe the candidates and Esther."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EST-01-P2",
+      "is_poetry": false,
+      "analytical": "But Queen Vashti refused to come at [the] word of the king that [was] by [the] hand of the eunuchs; and the king was exceedingly angry, and his fury burned within him.",
+      "literary": "But Queen Vashti refused to come at the king’s command delivered by the eunuchs. At this the king grew fiercely angry, and his wrath blazed within him.",
+      "dynamic": "Queen Vashti, however, refused to come when the eunuchs delivered the king’s order. The king became furious, and rage burned inside him.",
+      "exegetical_note": "Piel וַתְּמָאֵן (מָאֵן H3985, ‘she refused’) leaves Vashti’s exact motive unstated, heightening the narrative comedy of an omnipotent monarch unable to command his own wife. The double emotional climax pairs Qal וַיִּקְצֹף (קָצַף H7107, ‘became angry’) with וַחֲמָתוֹ בָּעֲרָה בוֹ (‘and his fury burned within him,’ H2534 + Qal qatal of בָּעַר I H1197 ‘burn, blaze,’ distinct from homograph בָּעַר II ‘be brutish’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EST-01-P2",
+      "is_poetry": false,
+      "analytical": "And the king spoke to the wise-men knowing the times—for thus [was] the king’s procedure before all knowing law and judgment,",
+      "literary": "Then the king consulted the wise men who knew the times—for this was the king’s custom before all who knew law and justice,",
+      "dynamic": "The king then turned to his wise advisors who understood the times—for it was royal custom to consult experts in law and legal precedent.",
+      "exegetical_note": "Introduces חֲכָמִים יֹדְעֵי הָעִתִּים (‘wise men knowing the times,’ H2450 + H3045 + H6256; cf. 1 Chr 12:33 [EV 12:32]), royal counselors expert in court precedents, statecraft, and auspicious timing, paired with the alliterative legal phrase יֹדְעֵי דָּת וָדִין (‘those knowing law and judgment/justice,’ H1881 + H1779). Verses 13b–14 form a lengthy parenthesis explaining royal protocol and naming the seven chief princes before the king’s actual question appears in v. 15. Swete LXX condenses vv. 13–14 considerably, calling the counselors ‘his friends’ (τοῖς φίλοις αὐτοῦ)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EST-01-P2",
+      "is_poetry": false,
+      "analytical": "and the nearest to him [were] Carshena, Shethar, Admatha, Tarshish, Meres, Marsena, [and] Memucan, [the] seven officials of Persia and Media, seeing [the] face of the king, the ones sitting first in the kingdom—",
+      "literary": "and those closest to him were Carshena, Shethar, Admatha, Tarshish, Meres, Marsena, and Memucan, the seven officials of Persia and Media who saw the king’s face and held the highest rank in the kingdom—",
+      "dynamic": "Closest to him were Carshena, Shethar, Admatha, Tarshish, Meres, Marsena, and Memucan—the seven high officials of Persia and Media who had direct access to the king and held the highest seats in the empire.",
+      "exegetical_note": "Collective singular וְהַקָּרֹב אֵלָיו (‘and those nearest to him,’ H7138) introduces the inner cabinet of seven Persian and Median nobles (cf. Ezra 7:14’s ‘seven counselors’ and Herodotus 3.84 on the seven noble Persian families with privileged access to the monarch). רֹאֵי פְּנֵי הַמֶּלֶךְ (‘those seeing the king’s face,’ H7200 + H6440; cf. 2 Kgs 25:19) denotes direct personal audience. Swete LXX names only three counselors (Arkesaios, Sarsathaios, Malesear) here, introducing Mouchaios (Memucan) separately in v. 16."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EST-01-P2",
+      "is_poetry": false,
+      "analytical": "“According-to law, what [is] to do with Queen Vashti, because she has not done the command of King Ahasuerus by [the] hand of the eunuchs?”",
+      "literary": "“According to the law, what is to be done with Queen Vashti, because she has not carried out the command of King Ahasuerus delivered by the eunuchs?”",
+      "dynamic": "He asked them, “According to the law, what should be done with Queen Vashti for failing to obey the order that King Ahasuerus sent through his eunuchs?”",
+      "exegetical_note": "Resumes the king’s question initiated by וַיֹּאמֶר in v. 13. Fronted כְּדָת (‘according to law,’ H1881) underscores the Persian court’s fixation on legal formality even in a domestic embarrassment. מַאֲמַר (‘command / word,’ H3982) is an Aramaic-influenced Late Biblical Hebrew noun found in the Hebrew Bible exclusively in Esther (1:15; 2:20; 9:32), setting up a deliberate verbal contrast with Esther’s faithful obedience to Mordecai’s מַאֲמַר in 2:20."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EST-01-P3",
+      "is_poetry": false,
+      "analytical": "And Memucan spoke before the king and the officials, “Not against the king alone has Vashti the queen done-wrong, but against all the officials and against all the peoples who [are] in all [the] provinces of King Ahasuerus.",
+      "literary": "Then Memucan answered before the king and the officials, “Not only against the king has Queen Vashti done wrong, but also against all the officials and all the peoples in every province of King Ahasuerus.",
+      "dynamic": "Memucan spoke up before the king and the officials: “Queen Vashti has wronged not only the king, but also all the officials and all the peoples across every province of King Ahasuerus.",
+      "exegetical_note": "Masoretic paragraph start (3rd of 3 in ch. 1). Masoretic Ketiv/Qere: the consonantal Ketiv writes מומכן (Mumcan, metathesis of vav), while the Masoretic Qere reads מְמוּכָן (Memucan, H4462, matching the consistent spelling in vv. 14 and 21; Swete LXX Μουχαῖος). The text here follows the Qere. The lowest-ranked counselor speaks first (possibly reflecting a court custom of junior members advising first so senior officials are not biased), escalating a private marital snub into an empire-wide crisis. Qal עָוְתָה (עָוָה H5753 + עַל) means ‘acted perversely / committed a wrong against.’"
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EST-01-P3",
+      "is_poetry": false,
+      "analytical": "For [the] deed of the queen will go-out to all the women, to make their husbands despised in their eyes, when they say, ‘King Ahasuerus commanded to bring Vashti the queen before him, and she did not come.’",
+      "literary": "For the queen’s deed will become known to all the women, causing them to look with contempt upon their husbands when they say, ‘King Ahasuerus commanded Queen Vashti to be brought before him, and she did not come.’",
+      "dynamic": "Word of what the queen has done will spread to women everywhere, leading them to treat their own husbands with contempt. They will say, ‘King Ahasuerus ordered Queen Vashti to appear before him, and she would not go.’",
+      "exegetical_note": "דְבַר־הַמַּלְכָּה (‘the matter/deed/report of the queen,’ H1697 + H4436) plays on דְּבַר־מַלְכוּת (‘a royal edict’) in v. 19. Hiphil infinitive לְהַבְזוֹת (בָּזָה H959, ‘to cause to despise’) governs בַּעְלֵיהֶן (‘their husbands,’ H1167, distinct from the deity name Baal H1168). Note the masculine plural pronominal suffix on בְּאָמְרָם (‘when they [the women] say,’ H559), a characteristic Late Biblical Hebrew neutralization of gender in third-person plural suffixes."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EST-01-P3",
+      "is_poetry": false,
+      "analytical": "And this very day [the] noble-ladies of Persia and Media who have heard [of] the deed of the queen will speak [of it] to all [the] officials of the king, and [there will be] contempt and wrath in-abundance.",
+      "literary": "This very day the noble ladies of Persia and Media who have heard of the queen’s deed will cite it to all the king’s officials, and contempt and wrath will abound.",
+      "dynamic": "Before this day is over, the noblewomen of Persia and Media who have heard about what the queen did will answer back to all the king’s officials in the very same way, bringing an abundance of disrespect and anger.",
+      "exegetical_note": "Feminine plural imperfect תֹּאמַרְנָה (אָמַר H559, ‘they will speak [back/of it]’) stands elliptically without an expressed direct object, conveying pointed retort by שָׂרוֹת פָּרַס־וּמָדַי (‘the noble ladies of Persia and Media,’ H8282). The closing nominal exclamation וּכְדַי בִּזָּיוֹן וָקָצֶף (‘and according to sufficiency [more than enough] of contempt and wrath,’ H1767 + H963 hapax + H7110) echoes both לְהַבְזוֹת (v. 17) and וַיִּקְצֹף (v. 12)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EST-01-P3",
+      "is_poetry": false,
+      "analytical": "If upon the king [it is] good, let a royal word go-forth from before him, and let it be written among [the] laws of Persia and Media so-that it may not pass-away, that Vashti shall not come before King Ahasuerus, and let the king give her royal-position to her companion who [is] better than she.",
+      "literary": "If it pleases the king, let a royal edict go forth from him, and let it be inscribed among the laws of Persia and Media so that it cannot be revoked, that Vashti is never again to come before King Ahasuerus; and let the king give her royal position to another who is better than she.",
+      "dynamic": "Therefore, if it pleases the king, let him issue a royal decree and have it written into the laws of Persia and Media, which can never be repealed, forbidding Vashti from ever entering King Ahasuerus’s presence again. And let the king give her royal crown to someone better than she.",
+      "exegetical_note": "Introduces the Persian court deference formula אִם־עַל־הַמֶּלֶךְ טוֹב (‘if it is good upon the king,’ H518 + H5921 + H2895; cf. 3:9; 5:4, 8; 7:3; 8:5; 9:13; Neh 2:5, 7). The clause וְיִכָּתֵב בְּדָתֵי פָרַס־וּמָדַי וְלֹא יַעֲבוֹר (‘and let it be written among the laws of Persia and Media and not pass away/be repealed,’ H3789 + H1881 + H5674; cf. Esth 8:8; Dan 6:9, 13, 16 [EV 6:8, 12, 15]) establishes the motif of irrevocable royal edicts that drives the entire plot. Ironically, the sentence banning Vashti from the king’s presence enforces the very refusal she chose, while לִרְעוּתָהּ הַטּוֹבָה מִמֶּנָּה (‘to her companion who is better than she,’ H7468 + H2896) subtly echoes Samuel’s word to Saul in 1 Sam 15:28 (‘given it to a neighbor of yours who is better than you’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EST-01-P3",
+      "is_poetry": false,
+      "analytical": "And when [the] edict of the king that he will make is heard throughout all his kingdom—for vast [is] it—then all the wives will give honor to their husbands, from great even unto small.”",
+      "literary": "When the king’s decree that he issues is heard throughout all his kingdom, vast as it is, all wives will give honor to their husbands, from the greatest to the least.”",
+      "dynamic": "When the king’s edict is proclaimed throughout his vast empire, every wife will show honor to her husband, from the highest to the lowest.”",
+      "exegetical_note": "פִּתְגָם (‘decree / royal edict,’ H6599, Old Persian patigāma, cognate with Imperial Aramaic פִּתְגָם H6600 in Ezra 4:17; 5:7, 11; 6:11; cf. Eccl 8:11) appears once in Esther. Feminine כִּי רַבָּה הִיא (‘for great/vast it [the kingdom, מַלְכוּת] is,’ H7227 + H1931) underscores the comedic disproportion between a palace quarrel and an imperial broadcast. The closing merism לְמִגָּדוֹל וְעַד־קָטָן (‘from great even to small,’ H1419 + H6996) frames the chapter by echoing v. 5 (Swete LXX reverses the pair to ἀπὸ πτωχοῦ ἕως πλουσίου, ‘from poor to rich’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EST-01-P3",
+      "is_poetry": false,
+      "analytical": "And the word was good in [the] eyes of the king and the officials, and the king did according-to [the] word of Memucan.",
+      "literary": "This counsel pleased the king and the officials, and the king acted according to the word of Memucan.",
+      "dynamic": "The king and his officials approved of this advice, and the king carried out Memucan’s recommendation.",
+      "exegetical_note": "Standard court approval formula וַיִּיטַב הַדָּבָר בְּעֵינֵי (‘and the word/proposal was good in the eyes of,’ יָטַב H3190 + דָּבָר H1697 + עַיִן H5869; repeated at 2:4). Notice how the supposedly absolute monarch repeatedly depends on counselors—Memucan here, young attendants in 2:2–4, Haman in 3:8–11, and finally Esther and Mordecai in chs. 7–8."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EST-01-P3",
+      "is_poetry": false,
+      "analytical": "And he sent letters unto all [the] provinces of the king, unto province by province according-to its script and unto people by people according-to its language, that every man should be ruling in his house and speaking according-to [the] language of his people.",
+      "literary": "He sent dispatches to all the royal provinces, to every province in its own script and to every people in its own language, proclaiming that every man should be master in his own house and speak the language of his own people.",
+      "dynamic": "He dispatched royal letters to every province of the empire, written in each province’s script and each people’s language, decreeing that every husband should rule his own household and speak his own native tongue.",
+      "exegetical_note": "Introduces the multilingual Achaemenid imperial courier system—סְפָרִים (‘letters / dispatches,’ H5612), מְדִינָה וּמְדִינָה כִּכְתָבָהּ וְעַם וָעָם כִּלְשׁוֹנוֹ (‘every province according to its script and every people according to its language,’ H4082 + H3791 + H5971 + H3956; recurring in 3:12; 8:9). Qal participle שֹׂרֵר (שָׂרַר H8323, ‘ruling as master’) is paired with the striking closing phrase וּמְדַבֵּר כִּלְשׁוֹן עַמּוֹ (‘and speaking according to the language of his own people,’ H1696 + H3956), which both asserts the husband’s cultural primacy in mixed-marriage households (cf. Neh 13:24) and closes the chapter on a note of bureaucratic satire—sending empire-wide letters to mandate what households already do. Swete LXX omits the final language clause and renders ‘so that there might be fear for them in their houses’ (ὥστε εἶναι φόβον αὐτοῖς ἐν ταῖς οἰκίαις αὐτῶν)."
+    }
+  ]
+}

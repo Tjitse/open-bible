@@ -1,0 +1,245 @@
+{
+  "book_code": "JOS",
+  "book_name": "Joshua",
+  "chapter": 2,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JOS-02-P1",
+      "title": "Joshua Sends Spies to Jericho and Rahab Hides Them",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "JOS-02-P2",
+      "title": "Rahab’s Confession of Faith and Covenant Oath",
+      "start_verse": 8,
+      "end_verse": 21
+    },
+    {
+      "id": "JOS-02-P3",
+      "title": "The Spies’ Escape and Report to Joshua",
+      "start_verse": 22,
+      "end_verse": 24
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JOS-02-P1",
+      "is_poetry": false,
+      "analytical": "And Joshua son of Nun sent from Shittim two men, spies, secretly, saying, “Go, see the land, and Jericho.” So they went and came [to the] house of a woman, a prostitute, and her name [was] Rahab, and they lay-down [lodged] there.",
+      "literary": "Then Joshua son of Nun secretly dispatched two men as spies from Shittim, saying, “Go, survey the land, and especially Jericho.” So they went, entered the home of a prostitute named Rahab, and lodged there.",
+      "dynamic": "Meanwhile, Joshua son of Nun secretly dispatched two spies from Shittim with orders: “Go and scout out the land, especially Jericho.” They set out, entered the house of a prostitute named Rahab, and stayed there for the night.",
+      "exegetical_note": "Sole WLC paragraph start of Joshua 2, launching the dramatic Jericho reconnaissance episode from Israel’s final Transjordan camp at הַשִּׁטִּים (‘Shittim,’ Num 25:1; 33:49). CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JOSHUA 2: 24 strictly prose verses (0 line breaks), 403 WLC tokens, strictly 6× H3068 (יְהוָה: vv. 9, 10, 11, 12, 14, 24), 0× H3069/H136/H410, 2× H430 (אֱלֹהִים: both capitalized ‘God’ at 2:11), 1 Ketiv/Qere verse (2:13 Ketiv אחותי / Qere אַחְיוֹתַי), 1 WLC paragraph start (v. 1), 12 genuine Sp2fs pronominal suffixes addressed to Rahab (2:3 [2×], 14, 17, 18 [5×], 19 [2×], 20) plus 7 genuine 2fs finite verbs (2:3, 17, 18 [3×], 20 [2×]), and 24/24 Swete LXX 1:1 verse alignment. Verified Qumran bounds in ch. 2: strictly 4QJoshᵇ (4Q48, DJD XIV, c. 100–50 BCE) at 2:11–12 ONLY; zero archaeologically provenanced Qumran biblical fragments survive at 2:1–10 or 2:13–24. CRITICAL OSHB GLOSS OVERRIDES: (1) Token #10 חֶרֶשׁ is homograph חֶרֶשׁ II (H2791b, adverb ‘secretly / silently’; omitted in Swete LXX), strictly overriding erroneous automated homograph gloss ‘magic art; magic drug’; (2) token #9 מְרַגְּלִים (Piel ptc. of רָגַל H7270, ‘spies’) overrides ‘foot it; slanderer’; (3) token #20 בֵּית (‘house of,’ H1004) overrides ‘between.’ RAHAB CRUX: אִשָּׁה זוֹנָה (זָנָה H2181) unmistakably denotes ‘a prostitute’—confirmed by Swete LXX γυναικὸς πόρνης and the New Testament (Heb 11:31; Jas 2:25; cf. Matt 1:5)—though later Jewish apologetic tradition (Targum Jonathan פונדקיתא and Josephus, Ant. 5.1.2 §8) softened the term to ‘innkeeper.’ Visiting a border-wall brothel offered travelers anonymous cover for gathering military intelligence, while וַיִּשְׁכְּבוּ־שָׁמָּה (‘and they lay down / lodged there,’ Swete LXX κατέλυσαν) carries brief narrative ambiguity resolved by v. 8."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JOS-02-P1",
+      "is_poetry": false,
+      "analytical": "And it was-told to [the] king of Jericho, saying, “Behold, men have come here tonight from [the] sons of Israel to search-out [lit. dig-into] the land.”",
+      "literary": "And word reached the king of Jericho: “Look, men from the sons of Israel have come here tonight to search out the land.”",
+      "dynamic": "Word soon reached the king of Jericho: “Look, some Israelite men have slipped in here tonight to scout out the land.”",
+      "exegetical_note": "Impersonal Niphal wayyiqtol וַיֵּאָמַר (‘And it was told,’ אָמַר H559; Swete LXX ἀπηγγέλη) demonstrates Jericho’s high-alert security as Israel camps just across the Jordan. Uses locked מֶלֶךְ (H4428, ‘king’) and vivid Qal infinitive construct לַחְפֹּר (חָפַר H2658, literally ‘to dig / probe,’ metaphorically ‘to search out / spy out,’ echoing Deut 1:22; Swete LXX κατασκοπεῦσαι). Notice Swete LXX omits הַלַּיְלָה (‘tonight’) here and transfers it into the king’s demand in v. 3 (τὴν νύκτα)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JOS-02-P1",
+      "is_poetry": false,
+      "analytical": "And [the] king of Jericho sent to Rahab, saying, “Bring-out the men who came to you [f. sg.], who entered your [f. sg.] house, for to search-out all the land they have come.”",
+      "literary": "So the king of Jericho sent word to Rahab, saying, “Bring out the men who came to you and entered your house, for they have come to search out the entire land.”",
+      "dynamic": "So the king of Jericho demanded of Rahab, “Turn over the men who arrived at your place and went inside your house—they came here to spy out the whole country.”",
+      "exegetical_note": "First two genuine 2fs pronominal suffixes in Joshua—אֵלַיִךְ (‘to you’) and לְבֵיתֵךְ (‘to your house,’ overriding OSHB gloss ‘between’ on בַּיִת H1004)—alongside 2fs Hiphil imperative הוֹצִיאִי (יָצָא H3318, ‘bring out’), directly addressing Rahab. Notice the king’s emphatic fronting of the purpose infinitive לַחְפֹּר אֶת־כָּל־הָאָרֶץ בָּאוּ (‘to search out all the land they have come’). Swete LXX streamlines the redundant relative clauses into τοὺς εἰσπεπορευμένους εἰς τὴν οἰκίαν σου τὴν νύκτα (‘who entered your house tonight’) and omits כָּל (‘all’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JOS-02-P1",
+      "is_poetry": false,
+      "analytical": "Now the woman had taken the two men and hidden him [each of them]; and she said, “Indeed [yes], the men came to me, but I did not know from where they [were].",
+      "literary": "Now the woman had taken the two men and hidden them. So she replied, “Yes, the men did come to me, but I did not know where they came from.",
+      "dynamic": "The woman, however, had already concealed both men. She answered, “Yes, those men stopped by my house, yet I had no idea where they originated.",
+      "exegetical_note": "GRAMMATICAL CRUX ON SINGULAR SUFFIX וַתִּצְפְּנוֹ: Despite naming both spies immediately before (אֶת־שְׁנֵי הָאֲנָשִׁים), MT writes a 3ms singular object suffix on Qal wayyiqtol וַתִּצְפְּנוֹ (צָפַן H6845, ‘and she hid him’). Classical Hebrew grammar (GKC §145m; BDB) accounts for the singular either distributively (‘she hid each one of them,’ reflected in OAV) or as an archaic/defective spelling for plural, while Swete LXX (ἔκρυψεν αὐτούς), Syriac, Vulgate, and Targum render plural ‘them’ (followed naturally in OLV/ODV). Overrides automated gloss ‘forasmuch as’ on affirmative כֵּן (H3651, ‘yes / indeed’). Notice that Swete LXX adds αὐτοῖς (‘to them,’ i.e., the king’s messengers) and omits Rahab’s closing clause וְלֹא יָדַעְתִּי מֵאַיִן הֵמָּה (‘and I did not know where they were from’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JOS-02-P1",
+      "is_poetry": false,
+      "analytical": "And it happened as the gate [was] about to be-shut in the darkness, that the men went-out; I do not know where the men went. Pursue quickly after them, for you [pl.] will overtake them.”",
+      "literary": "At dark, when the city gate was about to be closed, the men slipped out. I do not know where the men went. Pursue them swiftly, for you will overtake them.”",
+      "dynamic": "At dusk, just as the city gate was about to close, the men left. I have no idea which way they went. Chase after them quickly, and you will catch up with them!”",
+      "exegetical_note": "Rahab’s deft wartime misdirection closes her reply to the king’s officers (vv. 4–5). Syntactic idiom וַיְהִי הַשַּׁעַר לִסְגּוֹר בַּחֹשֶׁךְ (literally ‘and the gate was for shutting in the darkness,’ using locked חֹשֶׁךְ H2822) captures the critical twilight moment before Jericho’s gates were barred for the night. Piel infinitive absolute מַהֵר (H4118) acts adverbially (‘quickly / swiftly’) before causal כִּי (‘for you will overtake them,’ Hiphil of נָשַׂג H5381; Swete LXX softens כִּי to tentative εἰ ‘if perhaps you may overtake them’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JOS-02-P1",
+      "is_poetry": false,
+      "analytical": "Now she had brought them up to-the-roof and concealed them in [the] stalks [lit. flax of wood] of flax that-were-arranged for her upon the roof.",
+      "literary": "Now she had brought them up to the roof and hidden them under the stalks of flax she had laid out in order on the roof.",
+      "dynamic": "In fact, she had taken them up to the roof and concealed them beneath the stalks of flax she had spread out there to dry.",
+      "exegetical_note": "Flashback circumstantial clause introduced by fronted subject pronoun וְהִיא (‘Now she’) + Hiphil qatal הֶעֱלָתַם (‘had brought them up,’ עָלָה H5927) with directional he on הַגָּגָה (‘to the roof’). Rare agricultural phrase בְּפִשְׁתֵּי הָעֵץ (‘in the flax of wood,’ i.e., long unpeeled woody stalks of harvested flax laid out neatly—הָעֲרֻכוֹת, Qal passive participle of עָרַךְ H6186—to dry in the sun on flat Near Eastern rooftops; Swete LXX ἐν τῇ λινοκαλάμῃ ‘in the flax-straw’) harmonizes chronologically with the springtime harvest flood noted in 3:15 and Nisan 10 in 4:19. Overrides automated gloss ‘forasmuch as’ on preposition עַל (H5921)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JOS-02-P1",
+      "is_poetry": false,
+      "analytical": "So the men pursued after them [by the] road of the Jordan as-far-as the fords; and the gate they shut right-after the pursuers had gone-out after them.",
+      "literary": "So the men pursued after them along the road to the Jordan as far as the fords, and the gate was shut as soon as the pursuers had gone out after them.",
+      "dynamic": "So the king’s men chased after them down the road toward the fords of the Jordan, and as soon as the pursuers had left, the city gate was shut.",
+      "exegetical_note": "Rahab’s ruse works immediately: Jericho’s patrol races eastward down the Jordan Valley toward הַמַּעְבְּרוֹת (‘the fords,’ H4569, shallow river crossings, cf. Judg 3:28; 12:5–6), while impersonal 3mp active וְהַשַּׁעַר סָגָרוּ (‘and the gate they shut’ = passive ‘the gate was shut,’ Swete LXX καὶ ἡ πύλη ἐκλείσθη) inadvertently seals the spies inside with Rahab—setting the stage for her night rooftop conversation and window escape (v. 15). Note Swete LXX relocates MT’s closing temporal clause (‘after the pursuers went out after them’) to the opening of v. 8. Overrides automated gloss ‘forasmuch as’ on עַל (H5921)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JOS-02-P2",
+      "is_poetry": false,
+      "analytical": "Now before they lay-down [to sleep], she went-up to them upon the roof,",
+      "literary": "Before the men had lain down to sleep, she went up to them on the roof",
+      "dynamic": "Before the spies lay down for the night, Rahab went up to them on the roof",
+      "exegetical_note": "Opens the theological heart of chapter 2 (vv. 8–21). Archaic paragogic nun on יִשְׁכָּבוּן (‘they lay down,’ שָׁכַב H7901; Swete LXX πρὶν ἢ κοιμηθῆναι αὐτούς ‘before they went to sleep’) clarifies the innocent sense of lodging in v. 1. Double preposition עֲלֵיהֶם עַל־הַגָּג (‘to them upon the roof,’ both H5921) strictly overrides automated OSHB gloss ‘forasmuch as.’"
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JOS-02-P2",
+      "is_poetry": false,
+      "analytical": "and she said to the men, “I know that YHWH has given to you [pl.] the land, and that your [pl.] terror has fallen upon us, and that all [the] inhabitants of the land have melted-away from before your [pl.] faces.",
+      "literary": "and said to the men, “I know that Yahweh has handed this land to you. A great panic over you has gripped us, and every dweller across the land has melted in dismay before you.",
+      "dynamic": "and told them, “I know Yahweh has turned this country over to you. Sheer terror of you has gripped us all, and every resident here is melting with fear at your approach.",
+      "exegetical_note": "Opens Rahab’s extraordinary confession of faith (vv. 9–13)—a triple-כִּי declaration (‘that ... and that ... and that’) delivered by a Canaanite woman who speaks in exact Pentateuchal exodus theology! Both אֵימַתְכֶם (‘terror of you,’ H367, objective genitive) and Niphal נָמֹגוּ כָּל־יֹשְׁבֵי הָאָרֶץ (‘all the inhabitants of the land have melted away,’ מוּג H4127) directly echo Moses’s Song of the Sea in Exod 15:15–16 (נָמֹגוּ כֹּל יֹשְׁבֵי כְנָעַן תִּפֹּל עֲלֵיהֶם אֵימָתָה, later quoted back to Joshua by the spies in 2:24!). TEXT-CRITICAL NOTE: Swete LXX omits MT’s third כִּי clause (‘and that all the inhabitants of the land have melted away before you’), likely by homoioteleuton (עָלֵינוּ / מִפְּנֵיכֶם). Overrides automated gloss ‘forasmuch as’ on עָלֵינוּ (H5921). Contains H3068 #1 of 6 in ch. 2 (token #7)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JOS-02-P2",
+      "is_poetry": false,
+      "analytical": "For we have heard how YHWH dried-up [the] waters of [the] Sea of Reeds [Red Sea] from before your [pl.] faces when you [pl.] went-out from Egypt, and what you [pl.] did to [the] two kings of the Amorites who [were] beyond the Jordan—to Sihon and to Og—whom you [pl.] devoted-to-destruction.",
+      "literary": "For word has reached us how Yahweh drained dry the Red Sea waters ahead of you at your exodus from Egypt, and how you dealt with Sihon and Og, the two Amorite kings east of the Jordan, whom you devoted to destruction.",
+      "dynamic": "We heard how Yahweh made the Red Sea’s waters run dry ahead of you on your way out of Egypt, and how you dealt with Sihon and Og, the two Amorite kings across the Jordan, whom you completely destroyed.",
+      "exegetical_note": "Grounds Canaan’s terror in two landmark acts spanning forty years—the Exodus deliverance at יַם־סוּף (‘Sea of Reeds [Red Sea],’ Exod 14:21–22; matched in 4:23) and the recent Transjordan defeats of Sihon of Heshbon and Og of Bashan (Num 21:21–35; Deut 2:24–3:11). Uses locked שָׁמַע (H8085), עָשָׂה (H6213), מֶלֶךְ (H4428), and historical-glossary locked Hiphil הֶחֱרַמְתֶּם (חָרַם H2763, ‘devote to destruction / completely destroy,’ anticipating the sacred חֵרֶם ban on Jericho in ch. 6). Swete LXX expands יְהוָה to Κύριος ὁ θεός (‘the Lord God’) and alters MT’s 2mp עֲשִׂיתֶם (‘you did’) to 3ms ἐποίησεν (‘he did’), attributing the Transjordan victory directly to God. Contains H3068 #2 of 6 in ch. 2 (token #6)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JOS-02-P2",
+      "is_poetry": false,
+      "analytical": "And we heard, and our heart melted, and there did not remain [rise] again spirit [courage] in [any] man from before your [pl.] faces; for YHWH your [pl.] God—he [is] God in the heavens above and upon the earth beneath.",
+      "literary": "As that report reached us, our hearts melted within us, and no spirit remained in anyone before you; for Yahweh your God—he is God above in the heavens and below upon the earth.",
+      "dynamic": "As soon as we heard this, our hearts melted in terror, and every person lost the will to face you—for Yahweh your God rules as God in the highest heavens and throughout the earth below.",
+      "exegetical_note": "CLIMAX OF RAHAB’S CONFESSION & VERIFIED QUMRAN WITNESS: Opens the strictly extant 2:11–12 band of 4QJoshᵇ (4Q48, DJD XIV, c. 100–50 BCE), our earliest surviving Hebrew witness to Rahab’s confession! Echoing Deut 4:39 almost verbatim (כִּי יְהוָה הוּא הָאֱלֹהִים בַּשָּׁמַיִם מִמַּעַל וְעַל־הָאָרֶץ מִתָּחַת), a Jericho prostitute voices Israel’s supreme monotheistic creed—explicitly confessing Yahweh’s universal sovereignty over both locked cosmic realms שָׁמַיִם (‘heavens,’ H8064) and אֶרֶץ (‘earth,’ H776). Niphal wayyiqtol וַיִּמַּס לְבָבֵנוּ (מָסַס H4549, ‘our heart melted,’ echoing Deut 1:28; 20:8; repeated in Josh 5:1; 7:5) pairs with locked רוּחַ (H7307, ‘spirit / courage’). CRITICAL OSHB GLOSS OVERRIDES: Token #5 קָמָה (קוּם H6965, ‘stood / remained’) overrides ‘Leb Qamay,’ token #17 וְעַל overrides ‘forasmuch as,’ and tokens #12 and #14 (אֱלֹהֵיכֶם / אֱלֹהִים, H430) override ‘rulers; judges.’ Swete LXX paraphrases the closing creed without the second θεός (Κύριος ὁ θεὸς ὑμῶν ὃς ἐν οὐρανῷ ἄνω καὶ ἐπὶ τῆς γῆς κάτω). Contains H3068 #3 of 6 (token #11) and BOTH H430 occurrences in ch. 2 (capitalized ‘God,’ tokens #12 and #14)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JOS-02-P2",
+      "is_poetry": false,
+      "analytical": "And now, swear, please, to me by YHWH—since I have done steadfast-love [covenant-loyalty] with you [pl.]—that you [pl.] also will do steadfast-love [covenant-loyalty] with [the] house of my father, and will give to me a sign [token] of faithfulness [truth],",
+      "literary": "Now therefore, swear to me by Yahweh that, since I have shown steadfast love to you, you also will show steadfast love to my father’s house. Give me a sure token of faithfulness",
+      "dynamic": "Now swear to me by Yahweh that, because I have shown kindness and loyalty to you, you will show the same loyal kindness to my father’s household. Give me a trustworthy sign",
+      "exegetical_note": "CLOSING EXTANT VERSE OF 4QJoshᵇ (4Q48) IN CH. 2 (2:11–12 band; zero provenanced Qumran fragments survive across 2:13–24). Rahab binds the spies under a formal covenant oath in Yahweh’s own name (Niphal impv. הִשָּׁבְעוּ־נָא לִי בַּיהוָה, H7650) grounded in reciprocal חֶסֶד (‘steadfast love / covenant loyalty / kindness,’ locked H2617, tokens #9 and #16—CRITICAL OSHB OVERRIDE: automated gloss conflates homograph H2617b ‘shame; reproach’ onto both tokens!; also overrides ‘between’ on בֵּית H1004). Swete LXX expands בַּיהוָה to Κύριον τὸν θεόν (‘by the Lord God’), renders חֶסֶד as ἔλεος (‘mercy’), and omits MT’s closing phrase וּנְתַתֶּם לִי אוֹת אֱמֶת (‘and give me a sign of faithfulness/truth,’ אוֹת H226 + אֱמֶת H571—likely anticipating the scarlet cord of v. 18). Contains H3068 #4 of 6 in ch. 2 (token #5)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JOS-02-P2",
+      "is_poetry": false,
+      "analytical": "and will spare-alive my father and my mother and my brothers and my sisters and all that belongs to them, and will deliver our lives [souls] from death.”",
+      "literary": "that you will spare my father and my mother, my brothers and my sisters, and all that belongs to them, rescuing our lives from death.”",
+      "dynamic": "that you will spare the lives of my father, my mother, my brothers, my sisters, and everything belonging to them, and save us all from death.”",
+      "exegetical_note": "KETIV/QERE #1 OF JOSHUA (TOKEN #9): MT Ketiv writes defective אחותי (‘my sister,’ singular or defective plural), whereas MT Qere vocalizes full plural אַחְיוֹתַי (‘my sisters,’ H269, matching plural אַחַי ‘my brothers’). Per CHARTER.md §5.2, all primary tiers follow Masoretic Qere (‘my sisters’). Notably, Swete LXX omits ‘sisters’ altogether (reading ‘my father’s house, my mother, my brothers, and all my house’) and changes plural נַפְשֹׁתֵינוּ (‘our lives’) to singular τὴν ψυχήν μου (‘my life’). Uses Hiphil weqatal וְהַחֲיִתֶם (חָיָה H2421, ‘keep alive / spare’), Hiphil וְהִצַּלְתֶּם (נָצַל H5337, ‘deliver / rescue,’ overriding OSHB ‘strip; plunder’), and locked נֶפֶשׁ (H5315, ‘lives [souls]’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JOS-02-P2",
+      "is_poetry": false,
+      "analytical": "And the men said to her, “Our life [soul] in-place-of yours [pl.] to die, if you [pl.] do not tell this matter of ours! And it shall come-to-pass, when YHWH gives to us the land, that we will do steadfast-love [covenant-loyalty] and faithfulness with you [f. sg.].”",
+      "literary": "The men said to her, “Our lives for yours, even to death! Provided you do not disclose this mission of ours, when Yahweh gives us the land we will deal with you in steadfast love and faithfulness.”",
+      "dynamic": "The men assured her, “We pledge our lives for yours! If you do not betray our mission, then when Yahweh gives us the land, we will treat you with loyal kindness and faithfulness.”",
+      "exegetical_note": "The spies accept Rahab’s oath with a solemn self-imprecatory pledge: נַפְשֵׁנוּ תַחְתֵּיכֶם לָמוּת (‘Our life in place of yours [pl.] to die,’ using locked נֶפֶשׁ H5315)—meaning ‘may we forfeit our own lives if any harm befalls you!’ Notice the deliberate shift from 2mp plural (תַחְתֵּיכֶם, תַגִּידוּ, encompassing Rahab and her whole family) back to genuine 2fs עִמָּךְ (‘with you [f. sg.],’ addressing Rahab personally). Concludes with the classic biblical covenant doublet חֶסֶד וֶאֱמֶת (‘steadfast love and faithfulness,’ locked חֶסֶד H2617 overriding OSHB ‘shame; reproach’ + אֱמֶת H571; cf. Gen 24:49; 47:29; Exod 34:6) and locked דָּבָר (H1697, ‘matter / mission’). MAJOR SWETE LXX SPEAKER SHIFT: Swete LXX reassigns the second half of v. 14 to Rahab by inserting καὶ αὐτὴ εἶπεν (‘and she said, “When the Lord delivers the city to you, you shall show mercy and truth to me”’), also reading τὴν πόλιν (‘the city’) for MT הָאָרֶץ (‘the land’). Contains H3068 #5 of 6 in ch. 2 (token #15)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JOS-02-P2",
+      "is_poetry": false,
+      "analytical": "Then she let them down by the rope through the window, for her house [was] in [the] wall of the rampart [city-wall], and in the city-wall she [was] dwelling.",
+      "literary": "Then she let them down by a rope through the window, for her house was built into the city wall, so that she lived within the wall itself.",
+      "dynamic": "Then she lowered them by a rope through the window, because her house was built right into the outer city wall, and she lived in the wall.",
+      "exegetical_note": "CRITICAL OSHB GLOSS OVERRIDE: Token #2 בַּחֶבֶל is חֶבֶל I (H2256a, ‘rope / cord,’ with generic definite article), strictly overriding the erroneous automated homograph gloss ‘pain; pang; pains of travail’ (חֵבֶל III, H2256b)! Also overrides ‘between’ on בֵיתָהּ (H1004). MT’s architectural explanation—כִּי בֵיתָהּ בְּקִיר הַחוֹמָה וּבַחוֹמָה הִיא יוֹשָׁבֶת (‘for her house was in the side/wall of the fortification wall, and in the wall she dwelt,’ a casemate-wall dwelling typical of fortified Bronze/Iron Age Levantine cities; cf. Paul’s basket escape in Acts 9:25; 2 Cor 11:33)—is entirely omitted in Swete LXX (which reads simply καὶ κατεχάλασεν αὐτοὺς διὰ τῆς θυρίδος ‘and she let them down through the window’). Because vv. 16–21 continue the dialogue, v. 15 may summarize the escape proleptically or depict final instructions whispered beneath the wall."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JOS-02-P2",
+      "is_poetry": false,
+      "analytical": "And she said to them, “To the hill-country go, lest the pursuers encounter you [pl.]; and hide-yourselves there three days until [the] returning of the pursuers, and afterward you [pl.] may go on your [pl.] way.”",
+      "literary": "She said to them, “Go to the hill country, lest the pursuers come upon you, and hide yourselves there for three days until the pursuers return; afterward you may go on your way.”",
+      "dynamic": "She instructed them, “Head into the hills so the pursuers do not run into you. Hide there for three days until they return, and after that you can safely go on your way.”",
+      "exegetical_note": "Rahab’s strategic counsel sends the spies westward into הָהָרָה (‘the hill country’ behind Jericho, rugged limestone cliffs honeycombed with caves—directional he on הָר H2022) instead of eastward toward the Jordan fords where the king’s search party is patrolling (v. 7). Three-day hiding window (שְׁלֹשֶׁת יָמִים) harmonizes smoothly with Joshua’s three-day preparation order (1:11; 3:2). Uses Niphal weqatal וְנַחְבֵּתֶם (חָבָא H2247, ‘hide yourselves’) and Qal infinitive שׁוֹב (שׁוּב H7725, ‘returning’). Swete LXX expands ‘the pursuers’ with ὀπίσω ὑμῶν (‘those pursuing after you’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JOS-02-P2",
+      "is_poetry": false,
+      "analytical": "And the men said to her, “Free [guiltless] [are] we from this oath of yours [f. sg.] which you [f. sg.] made us swear.",
+      "literary": "The men said to her, “We will be released from this oath you have made us swear",
+      "dynamic": "The men told her, “We will be released from this oath you made us swear unless you follow these terms:",
+      "exegetical_note": "Opens the spies’ binding legal stipulations (vv. 17–20) governing the oath (locked שְׁבוּעָה H7621). Genuine 2fs forms address Rahab (אֵלֶיהָ, מִשְּׁבֻעָתֵךְ, Hiphil הִשְׁבַּעְתָּנוּ ‘you made us swear’). Grammatical note: MT pairs feminine noun שְׁבֻעָתֵךְ with masculine demonstrative הַזֶּה (here and in v. 20; GKC §132d notes occasional masculine attraction on demonstrative adjectives). Legal adjective נְקִיִּם (נָקִי H5355, ‘innocent / exempt / free from liability,’ Swete LXX ἀθῷοι, echoing Gen 24:8, 41) introduces the conditions spelled out immediately in vv. 18–20 (Swete LXX omits אֲשֶׁר הִשְׁבַּעְתָּנוּ)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JOS-02-P2",
+      "is_poetry": false,
+      "analytical": "Behold, [when] we [are] coming into the land, this cord of scarlet thread you [f. sg.] shall tie in the window through which you [f. sg.] let us down, and your [f. sg.] father and your [f. sg.] mother and your [f. sg.] brothers and all [the] house of your [f. sg.] father you [f. sg.] shall gather to yourself [f. sg.] into the house.",
+      "literary": "unless, when we enter the land, you tie this cord of scarlet thread in the window through which you let us down, and gather to yourself inside the house your father, your mother, your brothers, and all your father’s household.",
+      "dynamic": "When we invade the land, fasten this crimson cord to the window through which you lowered us, and gather your father, your mother, your brothers, and your entire father’s household inside your house with you.",
+      "exegetical_note": "MAJOR LEXICAL CRUX & HOMONYM WORDPLAY (תִּקְוָה H8615): Token #6 תִּקְוַת in the construct chain אֶת־תִּקְוַת חוּט הַשָּׁנִי הַזֶּה (‘this cord of scarlet thread’) is concrete noun תִּקְוָה I (‘cord / line,’ from קָוָה ‘twist/stretch’; Swete LXX τὸ σπαρτίον τὸ κόκκινον ‘the scarlet cord’), strictly overriding automated OSHB gloss ‘hope; things hoped for’! Yet Hebrew hears an unforgettable deliberate homonym with תִּקְוָה II (‘hope / expectation’): the crimson cord hanging in Rahab’s window is literally her ‘cord of hope’—functioning like the Passover blood marked on Israelite doorways in Exod 12:13, 22–23 so the destroyer passes over everyone gathered inside (a typology famously celebrated from 1 Clement 12:7 onward). Contains eight genuine 2fs forms addressing Rahab—three 2fs finite verbs (תִּקְשְׁרִי, הוֹרַדְתֵּנוּ, תַּאַסְפִי) and five Sp2fs pronominal suffixes (אָבִיךְ [2×], אִמֵּךְ, אַחַיִךְ, אֵלַיִךְ)— and overrides automated OSHB gloss ‘between’ on בֵּית / הַבָּיְתָה (H1004). Swete LXX reads εἰς μέρος τῆς πόλεως (‘into a part of the city’) for MT בָּאָרֶץ (‘into the land’) and explicitly adds καὶ θήσεις τὸ σημεῖον (‘and you shall set the sign’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JOS-02-P2",
+      "is_poetry": false,
+      "analytical": "And it shall be [that] everyone who goes-out from [the] doors of your [f. sg.] house to-the-outside—his blood [shall be] upon his head, and we [shall be] guiltless; and everyone who is with you [f. sg.] in the house—his blood [shall be] upon our head, if a hand is against him.",
+      "literary": "Whoever steps out past the doors of your house into the open street—the guilt for his blood falls upon his own head, and we are acquitted; yet for anyone who stays with you inside the house, his blood rests upon our head if a hand strikes him.",
+      "dynamic": "If anyone walks out your doors into the street, they will answer for their own blood, and we remain free of blame. Yet if anyone harms a person who stays inside the house with you, their blood is on our heads.",
+      "exegetical_note": "Establishes crystal-clear legal blood-responsibility boundaries using the ancient forensic formula דָּמוֹ בְרֹאשׁוֹ / בְרֹאשֵׁנוּ (‘his blood [shall be] on his head / on our head,’ overriding automated OSHB proper-name gloss ‘Rôsh’ on רֹאשׁ H7218; cf. Lev 20:9; 2 Sam 1:16; 1 Kgs 2:32–33; Ezek 33:4). Genuine 2fs suffixes address Rahab (בֵיתֵךְ, אִתָּךְ; overriding ‘between’ on בַּיִת H1004). Idiom אִם־יָד תִּהְיֶה־בּוֹ (‘if a hand is against him,’ i.e., if any violence strikes him) is condensed in Swete LXX to ἡμεῖς ἔνοχοι ἐσόμεθα (‘we shall be liable/guilty’), while Swete LXX expands the first clause with τῷ ὅρκῳ σου τούτῳ (‘free from this oath of yours’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JOS-02-P2",
+      "is_poetry": false,
+      "analytical": "And if you [f. sg.] tell this matter of ours, then we shall be free [guiltless] from your [f. sg.] oath which you [f. sg.] made us swear.”",
+      "literary": "Yet if you disclose this mission of ours, then we shall be released from the oath you have made us swear.”",
+      "dynamic": "And if you report this mission of ours to anyone, we will be freed from the oath you made us swear.”",
+      "exegetical_note": "Closes the spies’ stipulations (vv. 17–20) with a final confidentiality clause matching v. 14 and forming an inclusio with v. 17 (נְקִיִּם מִשְּׁבֻעָתֵךְ אֲשֶׁר הִשְׁבַּעְתָּנוּ, using locked דָּבָר H1697 and שְׁבוּעָה H7621). Genuine 2fs forms address Rahab (Hiphil תַּגִּידִי, מִשְּׁבֻעָתֵךְ, הִשְׁבַּעְתָּנוּ). Swete LXX generalizes the breach condition to ἐὰν δέ τις ἡμᾶς ἀδικήσῃ ἢ καὶ ἀποκαλύψῃ τοὺς λόγους ἡμῶν τούτους (‘but if anyone wrongs us or also reveals these words of ours’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JOS-02-P2",
+      "is_poetry": false,
+      "analytical": "And she said, “According-to your [pl.] words, so [be] it.” And she sent them away, and they went; and she tied the cord of scarlet in the window.",
+      "literary": "She answered, “According to your words, so let it be.” Then she sent them away, and they departed; and she tied the scarlet cord in the window.",
+      "dynamic": "“Let it be just as you have said,” she agreed. So she sent them on their way, and once they had gone, she tied the crimson cord in the window.",
+      "exegetical_note": "Rahab’s crisp legal ratification כְּדִבְרֵיכֶם כֶּן־הוּא (‘According to your words, so it is,’ locked דָּבָר H1697, overriding automated gloss ‘forasmuch as’ on כֶּן H3651) seals the covenant, followed immediately by active obedience: she binds אֶת־תִּקְוַת הַשָּׁנִי (‘the scarlet cord,’ תִּקְוָה I H8615, overriding ‘hope’—again resonating with the ‘cord of hope’ wordplay from v. 18) in her window (honored faithfully when Jericho falls in 6:22–25). TEXT-CRITICAL NOTE: Swete LXX ends the verse after καὶ ἐξαπέστειλεν αὐτούς (‘and she sent them away’), omitting both וַיֵּלֵכוּ (‘and they went’) and Rahab’s immediate tying of the scarlet cord in the window (perhaps viewing the phrasing ‘when we enter the land’ in v. 18 as requiring it only later)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JOS-02-P3",
+      "is_poetry": false,
+      "analytical": "So they went and came to-the-hill-country and remained there three days, until the pursuers had returned; and the pursuers searched along all the road and did not find [them].",
+      "literary": "They departed and came into the hill country, and stayed there three days until the pursuers returned. The pursuers searched all along the road, yet found nothing.",
+      "dynamic": "The spies went into the hills and stayed there three days until their pursuers went back to Jericho. Although the search party combed the entire road, they failed to find them.",
+      "exegetical_note": "Reports the exact execution of Rahab’s escape plan from v. 16 (הָהָרָה ‘to the hill country,’ שְׁלֹשֶׁת יָמִים ‘three days’), confirming her sound judgment. Note MT’s crisp elliptical conclusion וְלֹא מָצָאוּ (‘and they did not find [them],’ Qal qatal of מָצָא H4672; Swete LXX οὐχ εὕροσαν, also pluralizing הַדֶּרֶךְ to πάσας τὰς ὁδούς ‘all the roads’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JOS-02-P3",
+      "is_poetry": false,
+      "analytical": "Then the two men returned and went-down from the hill-country, and crossed-over and came to Joshua son of Nun; and they recounted to him all the things-that-had-befallen them.",
+      "literary": "Then the two men turned back, came down from the hill country, crossed the river, and came to Joshua son of Nun; and they recounted to him everything that had happened to them.",
+      "dynamic": "Then the two men started back, came down from the hills, crossed the Jordan, and returned to Joshua son of Nun, reporting everything that had happened to them.",
+      "exegetical_note": "Rapid chain of five consecutive wayyiqtol verbs (וַיָּשֻׁבוּ ... וַיֵּרְדוּ ... וַיַּעַבְרוּ ... וַיָּבֹאוּ ... וַיְסַפְּרוּ) carries the spies safely across the Jordan back to Shittim. Feminine plural participle הַמֹּצְאוֹת (‘the things that had found/befallen [them],’ מָצָא H4672; Swete LXX τὰ συμβεβηκότα) serves substantively for all the events of their mission. Swete LXX consistently designates the spies οἱ δύο νεανίσκοι (‘the two young men,’ matching 2:1). Overrides automated glosses on יְהוֹשֻׁעַ (H3091) and נוּן (H5126)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JOS-02-P3",
+      "is_poetry": false,
+      "analytical": "And they said to Joshua, “Truly [that] YHWH has given into our hand all the land, and moreover all [the] inhabitants of the land have melted-away from before our faces.”",
+      "literary": "And they said to Joshua, “Surely Yahweh has delivered the entire land into our hands; indeed, every dweller across the land is melting away in dread before us.”",
+      "dynamic": "They told Joshua, “Without a doubt, Yahweh has handed this entire land over to us! Everyone living there is already melting in terror before us.”",
+      "exegetical_note": "Dramatic theological reversal of the ten faithless spies in Num 13:27–33 (where Joshua himself had stood almost alone in faith!): here the two spies echo Rahab’s own confession from v. 9 word for word—including the signature verb נָמֹגוּ from Exod 15:15 (‘have melted away,’ מוּג H4127)—turning a Canaanite prostitute’s faith into Israel’s battle assurance on the eve of the Jordan crossing. Conjunction כִּי functions either as recitative direct-speech introducer (Swete LXX ὅτι) or as asseverative ‘truly / surely.’ Contains H3068 #6 of 6 (final Tetragrammaton of ch. 2, token #6) and overrides automated gloss on יְהוֹשֻׁעַ (H3091)."
+    }
+  ]
+}

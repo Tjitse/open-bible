@@ -1,0 +1,317 @@
+{
+  "book_code": "GEN",
+  "book_name": "Genesis",
+  "chapter": 10,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "GEN-10-P1",
+      "title": "The Generations of Noah’s Sons: The Line of Japheth",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "GEN-10-P2",
+      "title": "The Line of Ham, Nimrod’s Kingdom, and the Borders of Canaan",
+      "start_verse": 6,
+      "end_verse": 20
+    },
+    {
+      "id": "GEN-10-P3",
+      "title": "The Line of Shem and the Dispersal of the Nations",
+      "start_verse": 21,
+      "end_verse": 32
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "GEN-10-P1",
+      "is_poetry": false,
+      "analytical": "And these [are the] generations of [the] sons of Noah—Shem, Ham, and Japheth; and sons were born to them after the flood.",
+      "literary": "Now these are the generations of the sons of Noah: Shem, Ham, and Japheth. Sons were born to them after the flood.",
+      "dynamic": "This is the account of the family line of Noah’s sons—Shem, Ham, and Japheth—to whom sons were born after the flood.",
+      "exegetical_note": "WLC opens a petuḥah paragraph break for the fourth major toledot heading of Genesis (וְאֵלֶּה תּוֹלְדֹת, H8435, harmonized with 2:4, 5:1, and 6:9; Swete LXX Αὗται δὲ αἱ γενέσεις), introducing the renowned Table of the Seventy Nations (14 under Japheth, 30 under Ham, and 26 under Shem = 70 nations in MT, matching the 70 descendants of Jacob in Gen 46:27 and Deut 32:8). Although the three sons are listed in canonical honorific order (Shem, Ham, Japheth), the chapter traces them in reverse order of theological proximity to Israel—Japheth (10:2–5), Ham (10:6–20), and Shem (10:21–31)—so that the chosen line of Shem culminates the chapter and bridges directly into 11:10–26. Niphal wayyiqtol וַיִּוָּלְדוּ (יָלַד, H3205, ‘were born’) links the renewed human family explicitly to אַחַר הַמַּבּוּל (‘after the flood,’ H3999; Swete LXX μετὰ τὸν κατακλυσμόν), forming an inclusio with 10:32. Note that no biblical Qumran scrolls survive for Genesis 10–11, so textual comparison relies primarily on MT (WLC), Swete LXX, and SP."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "GEN-10-P1",
+      "is_poetry": false,
+      "analytical": "[The] sons of Japheth [were]: Gomer, and Magog, and Madai, and Javan, and Tubal, and Meshech, and Tiras.",
+      "literary": "The sons of Japheth were Gomer, Magog, Madai, Javan, Tubal, Meshech, and Tiras.",
+      "dynamic": "Japheth’s sons were Gomer, Magog, Madai, Javan, Tubal, Meshech, and Tiras.",
+      "exegetical_note": "The seven Japhethite lineages trace peoples inhabiting the northern and maritime arc spanning Anatolia, the Black Sea, the Aegean, and the Iranian plateau: גֹּמֶר (Gomer, H1586, linked to the Cimmerians, Akkadian Gimirrāya), מָגוֹג (Magog, H4031, northern peoples paired with Gog in Ezek 38–39), מָדַי (Madai, H4074, the Medes of northwestern Iran), יָוָן (Javan, H3120, Ionian Greeks), תֻבָל and מֶשֶׁךְ (Tubal, H8422, and Meshech, H4902, central/eastern Anatolian kingdoms Tabal and Mušku), and תִירָס (Tiras, H8494, often connected with Aegean/Tyrsenian maritime peoples). Textual variant: Swete LXX inserts an eighth name, Ἐλισά (Elishah, borrowed from Javan’s sons in 10:4), between Ἰωυάν and Θοβέλ; MT’s sevenfold list is confirmed by SP and 1 Chr 1:5."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "GEN-10-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Gomer [were]: Ashkenaz, and Riphath, and Togarmah.",
+      "literary": "The sons of Gomer were Ashkenaz, Riphath, and Togarmah.",
+      "dynamic": "Gomer’s sons were Ashkenaz, Riphath, and Togarmah.",
+      "exegetical_note": "Gomer’s three branches map northern Eurasian and Anatolian peoples known to Iron Age Israel: אַשְׁכֲּנַז (Ashkenaz, H813; Akkadian Aškuza / Iškuza, the Scythians, paired with Ararat and Minni in Jer 51:27; in medieval Jewish usage the name later came to designate Germanic Jewry), רִיפַת (Riphath, H7384, spelled Diphath in most MT manuscripts of 1 Chr 1:6 via dalet/resh interchange, while Swete LXX reads Ῥιφάθ here), and תֹגַרְמָה (Togarmah, H8425, Swete LXX Θεργαμά, linked to Hittite/Assyrian Tegarama/Til-Garimmu in eastern Anatolia, renowned for horse and mule trade in Ezek 27:14; 38:6)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "GEN-10-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Javan [were]: Elishah, and Tarshish, Kittim, and Dodanim.",
+      "literary": "The sons of Javan were Elishah, Tarshish, Kittim, and Dodanim.",
+      "dynamic": "Javan’s sons were Elishah, Tarshish, the Kittim, and the Dodanim.",
+      "exegetical_note": "Javan’s four Mediterranean lines pair two singular names—אֱלִישָׁה (Elishah, H473, widely associated with Alašiya/Cyprus, source of purple dye in Ezek 27:7) and תַרְשִׁישׁ (Tarshish, H8659, famed far-western maritime trading port, often linked to Tartessos in southern Spain or Tarsus in Cilicia)—with two masculine plural gentilic ethnonyms (-îm): כִּתִּים (Kittim, H3794, inhabitants of Kition on Cyprus and by extension the Aegean coastlands; Swete LXX Κήτιοι) and דֹדָנִים (Dodanim, H1721). Major textual variant: MT reads דֹדָנִים (‘Dodanim’), whereas SP (רודנים), Swete LXX (Ῥόδιοι, ‘Rhodians,’ inhabitants of the Aegean island Rhodes), and 1 Chr 1:7 read רֹדָנִים (‘Rodanim’)—a classic graphic interchange of visually similar Hebrew consonants dalet (ד) and resh (ר). Primary tiers follow MT while documenting Rodanim/Rhodians here."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "GEN-10-P1",
+      "is_poetry": false,
+      "analytical": "From these [the] coastlands [islands] of the nations branched-out [separated] in their lands, each according to his tongue [language], according to their clans, in their nations.",
+      "literary": "From these the coastland peoples spread out into their lands, each according to its language, by their clans, in their nations.",
+      "dynamic": "From these descendants the maritime peoples spread out into their various territories, each with its own language, organized by clans within their nations.",
+      "exegetical_note": "Concludes the Japhethite section with the first of three fourfold structural refrains (cf. 10:20, 31) cataloging lands (אֶרֶץ, H776), languages (לָשׁוֹן, H3956, literally ‘tongue’), clans (מִשְׁפָּחָה, H4940), and nations (גּוֹי, H1471). Niphal Qatal נִפְרְדוּ (פָּרַד, H6504, ‘branched out, separated’; Swete LXX ἀφωρίσθησαν) governs אִיֵּי הַגּוֹיִם (אִי, H339, ‘coastlands, maritime shores, islands’; Swete LXX νῆσοι τῶν ἐθνῶν), fitting the Mediterranean littoral inhabited by Javan’s descendants. Notably, MT omits an opening ‘These are the sons of Japheth’ clause matching 10:20 and 10:31 (confirmed by Swete LXX). Crucially, the mention of distinct languages (‘each according to his language’) here and in 10:20, 31 reveals Genesis’s intentional thematic dischronology: ch. 10 previews the full post-dispersal tapestry of humanity before 11:1–9 flashes back to explain how linguistic division originated at Babel."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "GEN-10-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Ham [were]: Cush, and Mizraim [Egypt], and Put, and Canaan.",
+      "literary": "The sons of Ham were Cush, Egypt, Put, and Canaan.",
+      "dynamic": "Ham’s sons were Cush, Egypt, Put, and Canaan.",
+      "exegetical_note": "Opens the central Hamitic section (10:6–20), mapping the northeastern African and Levantine sphere once linked politically under Egyptian hegemony: כּוּשׁ (Cush, H3568, Nubia/Sudan south of Egypt), מִצְרַיִם (Miṣrayim, H4714, standard Hebrew dual-form name for Upper and Lower Egypt; Swete LXX Μεσράιν), פּוּט (Put, H6316, Libya or East African Punt; Swete LXX Φούδ), and כְּנַעַן (Canaan, H3667a, overriding the automated OSHB homograph gloss H3667b ‘merchant’). Notice that as a geographic-political table, Genesis 10 groups peoples by regional proximity and historical affiliation rather than purely modern linguistic families (so Semitic-speaking Canaanites and Mesopotamian Nimrod stand under Ham, while non-Semitic Elam stands under Shem in 10:22)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "GEN-10-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Cush [were]: Seba, and Havilah, and Sabtah, and Raamah, and Sabteca; and [the] sons of Raamah [were]: Sheba and Dedan.",
+      "literary": "The sons of Cush were Seba, Havilah, Sabtah, Raamah, and Sabteca; and the sons of Raamah were Sheba and Dedan.",
+      "dynamic": "Cush’s sons were Seba, Havilah, Sabtah, Raamah, and Sabteca. Raamah’s sons were Sheba and Dedan.",
+      "exegetical_note": "Cush’s descendants trace Red Sea, East African, and Arabian incense-trade regions: סְבָא (Seba, H5434, paired with Egypt and Cush in Isa 43:3; 45:14), חֲוִילָה (Havilah, H2341, already named in Gen 2:11 and recurring under Shemite Joktan in 10:29, reflecting overlapping trade populations across the Arabian Peninsula), סַבְתָּה (Sabtah, H5454, linked to Shabwah in southern Arabia), רַעְמָה (Raamah, H7484; Swete LXX Ῥεγχμά, southwestern Arabia, Ezek 27:22), and סַבְתְּכָא (Sabteca, H5455). Raamah’s sons שְׁבָא (Sheba, H7614, South Arabian Saba, likewise listed under Joktan in 10:28 and Abraham’s wife Keturah in 25:3) and דְּדָן (Dedan, H1719, major oasis trading hub at al-Ula in northwestern Arabia) underscore the fluidity of ancient tribal alliances across genealogical branches."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "GEN-10-P2",
+      "is_poetry": false,
+      "analytical": "And Cush fathered Nimrod; he began to be a mighty-one [warrior] on the earth.",
+      "literary": "Cush fathered Nimrod, who was the first on earth to become a mighty warrior.",
+      "dynamic": "Cush also became the father of Nimrod, who was the first to gain renown as a mighty warrior on earth.",
+      "exegetical_note": "Breaking the list cadence of 10:2–7, a vav-disjunctive clause with active Qal Qatal יָלַד (‘fathered,’ H3205) launches a dramatic narrative excursus (10:8–12) spotlighting the Bible’s first empire-builder, נִמְרֹד (Nimrod, H5248; Swete LXX Νεβρώδ). Grammatical alert: Hiphil Qatal הֵחֵל is from חָלַל III (H2490c, ‘began,’ overriding the automated OSHB homograph gloss H2490a ‘pollute, profane’). The predicate adjective גִּבֹּר (‘mighty one, warrior, hero,’ H1368) deliberately echoes the pre-flood mighty men of renown (הַגִּבֹּרִים) in 6:4—rendered γίγας (‘giant’) by Swete LXX in both places. Scholars note both the phonetic resonance of Nimrod with Hebrew מָרַד (‘rebel’) and potential Mesopotamian historical echoes (such as the warrior-deity Ninurta or the Assyrian conqueror Tukulti-Ninurta I, with Cush here possibly echoing the Mesopotamian Kassites, Akkadian Kaššu, alongside African Cush)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "GEN-10-P2",
+      "is_poetry": false,
+      "analytical": "He was a mighty-one of hunting [mighty hunter] before YHWH; therefore it is said, “Like Nimrod, a mighty-one of hunting [mighty hunter] before YHWH.”",
+      "literary": "He was a mighty hunter before Yahweh; therefore the saying goes, “Like Nimrod, a mighty hunter before Yahweh.”",
+      "dynamic": "He was a mighty hunter before Yahweh—which is why people say, “Like Nimrod, a mighty hunter before Yahweh.”",
+      "exegetical_note": "Contains the only two occurrences of the Tetragrammaton יְהוָה (H3068, rendered YHWH in OAV and Yahweh in OLV/ODV) in Genesis 10. The construct title גִבֹּר־צַיִד (גִּבּוֹר H1368 + צַיִד H6718, ‘mighty one of hunting / mighty hunter’) evokes the celebrated ancient Near Eastern royal ideal of the monarch as fearless lion-hunter and conqueror of wild foes. Prepositional לִפְנֵי יְהוָה (‘before Yahweh,’ H6440 + H3068) carries rich interpretive tension: (1) grammatically, it often functions as a Hebrew superlative (‘preeminent / matchless even in Yahweh’s sight,’ comparable to ‘a great city to God’ in Jonah 3:3); (2) contextually, given Nimrod’s founding of Babel and Nineveh in 10:10–11, early Jewish and Christian tradition heard an ominous edge—‘in defiance of / confronting Yahweh’ (reflected in Swete LXX ἐναντίον Κυρίου τοῦ θεοῦ, ‘against/before the Lord God,’ adding τοῦ θεοῦ in the first clause). Iterative Niphal Yiqtol עַל־כֵּן יֵאָמַר (‘therefore it is said’) cites a well-known ancestral proverb."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "GEN-10-P2",
+      "is_poetry": false,
+      "analytical": "And [the] beginning [first-part] of his kingdom was Babel, and Erech, and Akkad, and Calneh, in [the] land of Shinar.",
+      "literary": "The beginning of his kingdom was Babel, Erech, Akkad, and Calneh, in the land of Shinar.",
+      "dynamic": "The beginning of his kingdom consisted of Babel, Erech, Akkad, and Calneh in the land of Shinar.",
+      "exegetical_note": "Introduces the Bible’s first occurrence of מַמְלָכָה (‘kingdom, royal dominion,’ H4467) alongside רֵאשִׁית (‘beginning, chief part,’ H7225; Swete LXX ἀρχή, echoing 1:1) and בָּבֶל (‘Babel / Babylon,’ H894; Swete LXX Βαβυλών), linking human imperial ambition directly to the coming Babel narrative of 11:1–9. Three cities are renowned Sumerian and Akkadian centers of southern Mesopotamia (אֶרֶץ שִׁנְעָר, ‘the land of Shinar,’ H8152, Babylonia): Babel (Babylon), אֶרֶךְ (Erech, H751, ancient Uruk), and אַכַּד (Akkad, H390, Sargon’s capital Agade). The fourth term, כַלְנֵה (Calneh, H3641; Swete LXX Χαλαννή), is preserved as a city name following MT vocalization and ancient versions, though many modern Semitists propose revocalizing unpointed כלנה as כֻּלָּנָה (‘all of them’—yielding ‘all of them in the land of Shinar,’ since no major southern Babylonian city named Calneh is attested)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "GEN-10-P2",
+      "is_poetry": false,
+      "analytical": "From that land he went out [to] Assyria [or: Asshur went out], and he built Nineveh, and Rehoboth-Ir, and Calah,",
+      "literary": "From that land he went into Assyria and built Nineveh, Rehoboth-Ir, Calah,",
+      "dynamic": "From that land he expanded into Assyria, where he built Nineveh, Rehoboth-Ir, Calah,",
+      "exegetical_note": "Major syntactic crux: Hebrew מִן־הָאָרֶץ הַהִוא יָצָא אַשּׁוּר (with Pentateuchal archaic epicene 3fs demonstrative הַהִוא agreeing with feminine הָאָרֶץ) admits two grammatically valid constructions. (1) Nimrod remains the subject of יָצָא (H3318) and אַשּׁוּר (H804) is an adverbial accusative of direction (‘From that land he went out to Assyria’), strongly favored by the surrounding Nimrod paragraph, by the fact that Shem’s son Asshur is not introduced until 10:22, and by Mic 5:5, which parallels ‘the land of Assyria’ directly with ‘the land of Nimrod.’ (2) אַשּׁוּר is the grammatical subject (‘From that land Asshur went out’), followed by Swete LXX (ἐξῆλθεν Ἀσσούρ), Vulgate, and Targum Onqelos. Primary tiers adopt the Nimrod-subject reading (OAV noting the alternative transparently). The northern Mesopotamian cities built (וַיִּבֶן, H1129) include נִינְוֵה (Nineveh, H5210), רְחֹבֹת עִיר (Rehoboth-Ir, H7344 + H5892, literally ‘broad places of the city,’ Swete LXX τὴν Ῥοωβὼς πόλιν, often linked to Akkadian rēbit Ninua, ‘city squares/suburbs of Nineveh’), and כָּלַח (Calah, H3625, Assyrian Kalḫu, modern Nimrud)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "GEN-10-P2",
+      "is_poetry": false,
+      "analytical": "and Resen, between Nineveh and between Calah—that [is] the great city.",
+      "literary": "and Resen, between Nineveh and Calah; that is the great city.",
+      "dynamic": "and Resen between Nineveh and Calah—that is the great city.",
+      "exegetical_note": "Continues the direct object chain of וַיִּבֶן (‘and he built’) from 10:11. The site name רֶסֶן (Resen, H7449; possibly echoing Akkadian Rēš-ēni, ‘spring-head’) appears in Swete LXX as Δάσεμ (Dasem, reflecting a visual dalet/resh interchange). The closing gloss הִוא הָעִיר הַגְּדֹלָה (‘that is the great city,’ using Pentateuchal archaic 3fs הִוא matching feminine עִיר) is famously ambiguous: rather than exalting obscure Resen alone, it likely refers either back to the preeminent capital Nineveh (echoed verbatim in Jonah 1:2; 3:2–3; 4:11, ‘Nineveh, that great city’) or collectively to the entire interconnected four-city Nineveh–Calah metropolitan district of upper Assyria."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "GEN-10-P2",
+      "is_poetry": false,
+      "analytical": "And Mizraim [Egypt] fathered Ludim, and Anamim, and Lehabim, and Naphtuhim,",
+      "literary": "Egypt fathered the Ludim, the Anamim, the Lehabim, the Naphtuhim,",
+      "dynamic": "Egypt was the ancestor of the Ludim, the Anamim, the Lehabim, the Naphtuhim,",
+      "exegetical_note": "The descendants of מִצְרַיִם (Miṣrayim, ‘Egypt,’ H4714) are cast exclusively as masculine plural gentilic ethnonyms (-îm), signaling peoples and regions rather than single individuals: לוּדִים (Ludim, H3866, distinct from Anatolian Lud under Shem in 10:22, or Anatolian mercenaries serving in Egypt, cf. Jer 46:9), עֲנָמִים (Anamim, H6047, an Egyptian/North African group), לְהָבִים (Lehabim, H3853, often linked to Libyans, Hebrew Lubim), and נַפְתֻּחִים (Naphtuhim, H5320, widely connected to Egyptian nꜣ-ptḥ or Lower Egypt/Memphis, ‘people of Ptah’ or ‘delta dwellers’). Swete LXX reorders the middle names slightly (Λουδιεὶμ ... Νεφθαλιεὶμ ... Αἰνεμετιεὶμ ... Λαβιεὶμ)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "GEN-10-P2",
+      "is_poetry": false,
+      "analytical": "and Pathrusim, and Casluhim—from whom [the] Philistines went out—and Caphtorim.",
+      "literary": "the Pathrusim, the Casluhim—from whom the Philistines came—and the Caphtorim.",
+      "dynamic": "the Pathrusim, the Casluhim (from whom the Philistines came), and the Caphtorim.",
+      "exegetical_note": "Completes the Egyptian peoples with פַּתְרֻסִים (Pathrusim, H6625, inhabitants of Pathros / Upper Egypt, Egyptian pꜣ-tꜣ-rsy, ‘the southland’), כַּסְלֻחִים (Casluhim, H3695, Swete LXX Χασμωνιείμ), and כַּפְתֹּרִים (Caphtorim, H3732, inhabitants of Caphtor, generally identified with Crete and the Aegean Sea Peoples). A classic historical-textual puzzle surrounds the parenthetical relative clause אֲשֶׁר יָצְאוּ מִשָּׁם פְּלִשְׁתִּים (‘from whom the Philistines went out,’ literally ‘from where…’), which stands directly after Casluhim in MT, SP, Swete LXX, and 1 Chr 1:12, whereas Deut 2:23, Jer 47:4, and Amos 9:7 explicitly trace the Philistines’ origin to Caphtor. Scholars explain this either as an early scribal transposition of the clause from after Caphtorim to after Casluhim, or as historical memory of Aegean Philistine groups migrating via coastal Egyptian/Casluhim Delta staging posts before settling in southwest Canaan."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "GEN-10-P2",
+      "is_poetry": false,
+      "analytical": "And Canaan fathered Sidon, his firstborn, and Heth,",
+      "literary": "Canaan fathered Sidon his firstborn, and Heth,",
+      "dynamic": "Canaan was the father of Sidon, his firstborn, and of Heth,",
+      "exegetical_note": "WLC opens a setumah paragraph break to focus intensely on כְּנַעַן (‘Canaan,’ H3667a, overriding OSHB homograph gloss ‘merchant’), Israel’s future land and rivals (10:15–19). Significantly, בְּכֹרוֹ (‘his firstborn,’ בְּכוֹר H1060; Swete LXX πρωτότοκον) makes its very first canonical appearance here, designating the famed Phoenician port city צִידֹן (Sidon, H6721) as the preeminent Canaanite center. חֵת (Heth, H2845; Swete LXX gentilic τὸν Χετταῖον, ‘the Hittite’) represents the ancestor of the Hittites—encompassing both the Syro-Anatolian Neo-Hittite kingdoms and the Canaanite ‘sons of Heth’ encountered by Abraham at Hebron in Gen 23."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "GEN-10-P2",
+      "is_poetry": false,
+      "analytical": "and the Jebusite, and the Amorite, and the Girgashite,",
+      "literary": "and the Jebusites, the Amorites, the Girgashites,",
+      "dynamic": "as well as the Jebusites, the Amorites, the Girgashites,",
+      "exegetical_note": "Across 10:16–18, Hebrew shifts from proper names to nine articular singular gentilic nouns (הַיְבוּסִי, הָאֱמֹרִי, הַגִּרְגָּשִׁי; preserved literally in OAV and rendered as natural English plurals in OLV/ODV; Swete LXX retains singular collective articles τὸν Ἰεβουσαῖον κτλ.). These three open Israel’s standard roster of Canaan’s pre-conquest inhabitants (cf. Gen 15:20–21; Deut 7:1): the Jebusites (H2983, pre-Davidic inhabitants of Jerusalem, 2 Sam 5:6), the Amorites (H567, broad West Semitic hill-country and Syrian populations, Akkadian Amurru), and the Girgashites (H1622)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "GEN-10-P2",
+      "is_poetry": false,
+      "analytical": "and the Hivite, and the Arkite, and the Sinite,",
+      "literary": "and the Hivites, the Arkites, the Sinites,",
+      "dynamic": "the Hivites, the Arkites, the Sinites,",
+      "exegetical_note": "Continues the Canaanite gentilic roster northward into Phoenicia and Lebanon: הַחִוִּי (the Hivites, H2340, overriding automated OSHB gloss ‘villagers’; settled around Shechem, Gibeon, and Mount Hermon, Gen 34:2; Josh 9:7; 11:3), הַעַרְקִי (the Arkites, H6208, inhabitants of Irqata/Tell Arqa in northern Lebanon, attested in the Amarna letters), and הַסִּינִי (the Sinites, H5513, inhabitants of ancient Siyannu/Sianu on the northern Syrian-Phoenician coast, attested in Ugaritic and Neo-Assyrian records—unrelated to Mount Sinai or East Asia)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "GEN-10-P2",
+      "is_poetry": false,
+      "analytical": "and the Arvadite, and the Zemarite, and the Hamathite. And afterward [the] clans of the Canaanite were dispersed [spread abroad].",
+      "literary": "the Arvadites, the Zemarites, and the Hamathites. Afterward the clans of the Canaanites dispersed.",
+      "dynamic": "the Arvadites, the Zemarites, and the Hamathites. Later the Canaanite clans spread out across the region.",
+      "exegetical_note": "Completes the northern Levantine coastal and Orontes Valley cities: הָאַרְוָדִי (the Arvadites, H721, island fortress Arwad off Syria’s coast; Ezek 27:8), הַצְּמָרִי (the Zemarites, H6786, ancient Sumur/Simyra near the mouth of the Eleutheros River, attested in the Amarna letters), and הַחֲמָתִי (the Hamathites, H2577, ancient Hamath on the Orontes River, defining Israel’s northern ideal border ‘Lebo-hamath’ in Num 34:8). Niphal Qatal נָפֹצוּ (פּוּץ, H6327, ‘were dispersed, spread abroad’; Swete LXX διεσπάρησαν) anticipates the central dispersal verb of the Babel episode (11:4, 8, 9)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "GEN-10-P2",
+      "is_poetry": false,
+      "analytical": "And [the] border [territory] of the Canaanite was from Sidon, [as] you go toward Gerar, as far as Gaza; [as] you go toward Sodom and Gomorrah and Admah and Zeboiim, as far as Lasha.",
+      "literary": "And the territory of the Canaanites extended from Sidon, heading toward Gerar, as far as Gaza, and heading toward Sodom, Gomorrah, Admah, and Zeboiim, as far as Lasha.",
+      "dynamic": "The Canaanite territory stretched from Sidon south toward Gerar as far as Gaza, and inland toward Sodom, Gomorrah, Admah, and Zeboiim, as far as Lasha.",
+      "exegetical_note": "Maps the classic geopolitical boundaries (גְּבוּל, H1366, ‘border, territory’) of the land of Canaan from Phoenician Sidon southward along the coast toward Gerar (גְרָרָה, with directional he) as far as Gaza (עַזָּה, H5804), then inland across the southern Dead Sea basin toward the four doomed cities of the Jordan Valley—סְדֹמָה (Sodom, with directional he), עֲמֹרָה (Gomorrah), אַדְמָה (Admah), and צְבֹיִם (Zeboiim)—marking their very first appearance in Genesis prior to their cataclysmic overthrow (Gen 14:2; 19:24–25; Deut 29:22), and extending to לָשַׁע (Lasha, H3962; Swete LXX Δασά via dalet/lamed confusion; traditionally linked by Jerome to Callirrhoe east of the Dead Sea). The recurring Hebrew geographic idiom בֹּאֲכָה (Qal inf. const. of בּוֹא, H935, + 2ms suffix, literally ‘your coming/entering’) means ‘as you go toward / in the direction of’ (repeated in 10:30)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "GEN-10-P2",
+      "is_poetry": false,
+      "analytical": "These [are the] sons of Ham, according to their clans, according to their tongues [languages], in their lands, in their nations.",
+      "literary": "These are Ham’s sons, according to their clans and languages, in their lands, in their nations.",
+      "dynamic": "These were the descendants of Ham, listed by their clans and languages, within their territories and nations.",
+      "exegetical_note": "Seals the central Hamitic section with the second fourfold closing refrain (matching 10:5 and 10:31): clans (לְמִשְׁפְּחֹתָם, H4940), languages (לִלְשֹׁנֹתָם, H3956, plural here versus distributive singular in 10:5), lands (בְּאַרְצֹתָם, H776), and nations (בְּגוֹיֵהֶם, H1471). Swete LXX closely mirrors the fourfold structure (ἐν ταῖς φυλαῖς αὐτῶν, κατὰ γλώσσας αὐτῶν, ἐν ταῖς χώραις αὐτῶν καὶ ἐν τοῖς ἔθνεσιν αὐτῶν)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "GEN-10-P3",
+      "is_poetry": false,
+      "analytical": "And to Shem also [children] were born—to him, [the] father of all [the] children of Eber, [the] elder brother of Japheth.",
+      "literary": "Children were also born to Shem, the elder brother of Japheth, who was the father of all the children of Eber.",
+      "dynamic": "Children were also born to Shem, the older brother of Japheth and the ancestor of all the descendants of Eber.",
+      "exegetical_note": "WLC opens a setumah paragraph break to introduce the climactic line of Shem (10:21–31). Impersonal Pual Qatal יֻלַּד (‘were born,’ H3205) with emphatic pronoun גַּם־הוּא (‘also to him’) immediately elevates Shem as אֲבִי כָּל־בְּנֵי־עֵבֶר (‘the father of all the children of Eber,’ H5677), spotlighting Eber three generations early as the eponymous forefather linked to עִבְרִי (‘Hebrew’; cf. ‘Abram the Hebrew’ in 14:13). Syntactic ambiguity: the closing phrase אֲחִי יֶפֶת הַגָּדוֹל can be parsed either with הַגָּדוֹל (‘the elder/older,’ H1419) modifying Shem (‘the elder brother of Japheth,’ adopted in primary tiers following standard Hebrew appositional syntax for construct chains) or modifying Japheth (‘the brother of Japheth the elder,’ supported by Swete LXX ἀδελφῷ Ἰάφεθ τοῦ μείζονος and by the chronological inference from 5:32 and 11:10—if Noah was 500 when his first son was born and Shem was 100 two years after the Flood when Noah was 602, then Shem was born when Noah was 502, making Japheth the eldest)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "GEN-10-P3",
+      "is_poetry": false,
+      "analytical": "[The] sons of Shem [were]: Elam, and Asshur, and Arpachshad, and Lud, and Aram.",
+      "literary": "The sons of Shem were Elam, Asshur, Arpachshad, Lud, and Aram.",
+      "dynamic": "Shem’s sons were Elam, Asshur, Arpachshad, Lud, and Aram.",
+      "exegetical_note": "Shem’s five sons span the crescent from southwestern Iran across Mesopotamia to Syria and Anatolia: עֵילָם (Elam, H5867, ancient kingdom centered at Susa east of Babylonia—non-Semitic linguistically yet tightly integrated into Mesopotamian civilization), אַשּׁוּר (Asshur, H804, eponym of Assyria on the upper Tigris; cf. 10:11), אַרְפַּכְשַׁד (Arpachshad, H775; Swete LXX Ἀρφαξάδ, traditional English spelling Arphaxad—ancestral link to Abram, sometimes connected with Akkadian Arrapḫa in northern Iraq or the Chaldeans, Kaśdîm), לוּד (Lud, H3865, generally linked to Lydia in western Anatolia), and אֲרָם (Aram, H758, the Arameans of Syria and Upper Mesopotamia)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "GEN-10-P3",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Aram [were]: Uz, and Hul, and Gether, and Mash.",
+      "literary": "The sons of Aram were Uz, Hul, Gether, and Mash.",
+      "dynamic": "Aram’s sons were Uz, Hul, Gether, and Mash.",
+      "exegetical_note": "Aram’s four branches represent Aramean tribes of Syria and the Syro-Arabian desert borderlands: עוּץ (Uz, H5780, Job’s homeland in Job 1:1 and also listed among Nahor’s sons in Gen 22:21 and Edomite clans in Gen 36:28), חוּל (Hul, H2343), גֶתֶר (Gether, H1666), and מַשׁ (Mash, H4851, often linked to Mount Masius/Tur Abdin in Upper Mesopotamia). Textual variant: Swete LXX renders the fourth name Μόσοχ (matching מֶשֶׁךְ ‘Meshech’ in the parallel list of 1 Chr 1:17), whereas MT and SP read מַשׁ (‘Mash’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "GEN-10-P3",
+      "is_poetry": false,
+      "analytical": "And Arpachshad fathered Shelah, and Shelah fathered Eber.",
+      "literary": "Arpachshad fathered Shelah, and Shelah fathered Eber.",
+      "dynamic": "Arpachshad was the father of Shelah, and Shelah was the father of Eber.",
+      "exegetical_note": "Narrows Shem’s line to the covenant branch through Arpachshad (H775), Shelah (שָׁלַח/שֶׁלַח, H7974), and Eber (עֵבֶר, H5677, foreshadowed in 10:21). Major textual variant: MT and SP trace Shelah directly from Arpachshad, whereas Swete LXX inserts an intervening generation, Καινάμ (‘Kainan’): καὶ Ἀρφαξὰδ ἐγέννησεν τὸν Καινάμ, καὶ Καινὰμ ἐγέννησεν τὸν Σάλα (‘and Arphaxad fathered Kainam, and Kainam fathered Sala’)—matching LXX’s longer chronology in 11:12–13 and the genealogy of Jesus in Luke 3:36. Primary tiers follow MT."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "GEN-10-P3",
+      "is_poetry": false,
+      "analytical": "And to Eber were born two sons: [the] name of the one [was] Peleg, for in his days the earth was divided; and [the] name of his brother [was] Joktan.",
+      "literary": "Two sons were born to Eber: one bore the name Peleg, for in his lifetime the earth was divided, and his brother’s name was Joktan.",
+      "dynamic": "Two sons were born to Eber: one was named Peleg, because during his lifetime the peoples of the earth were divided, and his brother was named Joktan.",
+      "exegetical_note": "Eber’s line bifurcates into the chosen lineage of Peleg (leading to Abram in 11:16–26) and the Arabian lineage of Joktan (10:26–30). Iconic Hebrew paronomasia links פֶּלֶג (Peleg, H6389; Swete LXX Φάλεκ) directly to Niphal Qatal נִפְלְגָה (from פָּלַג, H6385, ‘split, divide’; Swete LXX διεμερίσθη). Crucially, הָאָרֶץ (‘the earth,’ H776) functions metonymically for the human population just as in 11:1 (‘all the earth had one language’), pointing unmistakably to the linguistic and territorial division of humanity at Babel (11:1–9; cf. Ps 55:10, where Piel פַּלַּג refers specifically to dividing tongues!) rather than geological continental drift. Philologists also note a secondary Mesopotamian resonance with Hebrew פֶּלֶג / Akkadian palgu (‘irrigation canal, water-channel’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "GEN-10-P3",
+      "is_poetry": false,
+      "analytical": "And Joktan fathered Almodad, and Sheleph, and Hazarmaveth, and Jerah,",
+      "literary": "Joktan fathered Almodad, and Sheleph, and Hazarmaveth, and Jerah,",
+      "dynamic": "Joktan became the father of Almodad, Sheleph, Hazarmaveth, Jerah,",
+      "exegetical_note": "Introduces the thirteen sons of Joktan (יָקְטָן, H3355; 10:26–29), corresponding to ancient South Arabian tribal territories along the frankincense trade routes: אַלְמוֹדָד (Almodad, H486, possibly South Arabian ‘El is friend/beloved’), שָׁלֶף (Sheleph, H8026, linked to Yemeni tribe Salif), חֲצַרְמָוֶת (Hazarmaveth, H2700, unmistakably preserved in the historic southern Yemeni region Ḥaḍramaut, literally ‘court of death’ in Hebrew vocalization), and יָרַח (Jerah, H3392, related to ‘moon’; Swete LXX Ἰάραδ via graphic shift)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "GEN-10-P3",
+      "is_poetry": false,
+      "analytical": "and Hadoram, and Uzal, and Diklah,",
+      "literary": "and Hadoram, and Uzal, and Diklah,",
+      "dynamic": "as well as Hadoram, Uzal, and Diklah;",
+      "exegetical_note": "Continues Joktan’s Arabian tribes: הֲדוֹרָם (Hadoram, H1913, South Arabian tribal name), אוּזָל (Uzal, H187, ancient pre-Islamic name of Sanaa in Yemen, cited for iron and spice trade in Ezek 27:19), and דִּקְלָה (Diklah, H1853, Aramaic/Arabic ‘date palm,’ pointing to an Arabian palm-oasis region)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "GEN-10-P3",
+      "is_poetry": false,
+      "analytical": "and Obal, and Abimael, and Sheba,",
+      "literary": "and Obal, and Abimael, and Sheba,",
+      "dynamic": "he was also the father of Obal, Abimael, Sheba,",
+      "exegetical_note": "Continues Joktan’s sons: עוֹבָל (Obal, H5745, spelled Ebal in MT of 1 Chr 1:22 and omitted altogether in Swete LXX here, which prints only καὶ Ἀβιμεὴλ καὶ Σαβεῦ), אֲבִימָאֵל (Abimael, H39, ‘My father is El,’ attested as a South Arabian personal/tribal name), and שְׁבָא (Sheba, H7614, South Arabian Sabaeans, also listed under Cushite Raamah in 10:7—reflecting overlapping regional and genealogical ties)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "GEN-10-P3",
+      "is_poetry": false,
+      "analytical": "and Ophir, and Havilah, and Jobab. All these [were the] sons of Joktan.",
+      "literary": "and Ophir, and Havilah, and Jobab. All these were the sons of Joktan.",
+      "dynamic": "Ophir, Havilah, and Jobab. All of these were sons of Joktan.",
+      "exegetical_note": "Completes Joktan’s thirteen sons with אוֹפִר (Ophir, H211, famed Red Sea / Arabian / East African source of Solomon’s gold in 1 Kgs 9:28; 10:11), חֲוִילָה (Havilah, H2341, also appearing in 2:11 and 10:7), and יוֹבָב (Jobab, H3103, Arabian tribe, attested in South Arabian inscriptions as Yhbb). The summary כָּל־אֵלֶּה בְּנֵי יָקְטָן (‘All these were the sons of Joktan’) marks the unusual length of Joktan’s roster, which brings the MT Table of Nations to its symbolic total of 70."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "GEN-10-P3",
+      "is_poetry": false,
+      "analytical": "And their dwelling-place [territory] was from Mesha, [as] you go toward Sephar, [the] hill-country [mountain] of the east.",
+      "literary": "The territory in which they lived extended from Mesha, heading toward Sephar, to the hill country of the east.",
+      "dynamic": "The region where they settled stretched from Mesha toward Sephar, into the eastern hill country.",
+      "exegetical_note": "Outlines the geographic span of Joktan’s tribes using מוֹשָׁב (‘dwelling place, settlement,’ H4186; Swete LXX ἡ κατοίκησις) and the same directional idiom בֹּאֲכָה (‘as you go toward’) used for Canaan’s borders in 10:19. מֵשָׁא (Mesha, H4852; Swete LXX Μασσηέ, possibly Mesene near the head of the Persian Gulf or northern Arabian Massa) stretches to סְפָרָה (Sephar, H5611, with directional he; Swete LXX Σωφήρα, frequently connected with Zafar/Dhofar on the southern Arabian coast) and הַר הַקֶּדֶם (‘the hill country/mountain of the east,’ H2022 + H6924; Swete LXX ὄρος ἀνατολῶν)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "GEN-10-P3",
+      "is_poetry": false,
+      "analytical": "These [are the] sons of Shem, according to their clans, according to their tongues [languages], in their lands, according to their nations.",
+      "literary": "These are Shem’s sons, according to their clans and languages, in their lands, according to their nations.",
+      "dynamic": "These were the descendants of Shem, listed by their clans and languages, within their territories and nations.",
+      "exegetical_note": "Seals the Shemite branch with the third fourfold refrain (matching 10:5 and 10:20). Observe the minor stylistic shift in the final preposition: MT reads לְגוֹיֵהֶם (‘according to their nations,’ with prefixed lamed) here versus בְּגוֹיֵהֶם (‘in their nations,’ with prefixed beth) in 10:5, 20, and 32—preserved transparently in OAV and OLV (while Swete LXX harmonizes all three refrains to ἐν τοῖς ἔθνεσιν αὐτῶν)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "GEN-10-P3",
+      "is_poetry": false,
+      "analytical": "These [are the] clans of [the] sons of Noah, according to their generations, in their nations; and from these the nations branched-out [separated] on the earth after the flood.",
+      "literary": "These are the clans of the sons of Noah, according to their genealogies, in their nations; and from these the nations branched out over the earth after the flood.",
+      "dynamic": "These are the clans of Noah’s sons, arranged by their family lines within their nations. From these descendants the nations spread out across the earth after the flood.",
+      "exegetical_note": "Grand closing colophon forming a tight inclusio with 10:1 through the repeated anchor phrases בְּנֵי־נֹחַ (‘sons of Noah’), תּוֹלְדֹת (‘generations/genealogies,’ H8435), and אַחַר הַמַּבּוּל (‘after the flood,’ H3999). Niphal Qatal נִפְרְדוּ (פָּרַד, H6504, ‘branched out, separated,’ echoing 10:5) affirms the radical theological vision of Genesis 10: all seventy nations of the ancient world—Israel’s neighbors, empires, and distant coastlands alike—descend from one shared human family under the single Creator, setting the stage for the universal promise of blessing to ‘all the families of the earth’ in 12:3. Textual note: Swete LXX imports νῆσοι (‘islands’) from 10:5 (διεσπάρησαν νῆσοι τῶν ἐθνῶν), whereas MT and SP speak universally of הַגּוֹיִם (‘the nations’)."
+    }
+  ]
+}

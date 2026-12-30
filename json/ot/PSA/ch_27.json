@@ -1,0 +1,155 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 27,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-27-P1",
+      "title": "Fearless Confidence and Longing for Yahweh’s Sanctuary",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "PSA-27-P2",
+      "title": "Urgent Plea to Seek Yahweh’s Face Amid False Accusers",
+      "start_verse": 7,
+      "end_verse": 12
+    },
+    {
+      "id": "PSA-27-P3",
+      "title": "Confident Hope and Summons to Wait for Yahweh",
+      "start_verse": 13,
+      "end_verse": 14
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-27-P1",
+      "is_poetry": true,
+      "analytical": "Of David.\nYHWH [is] my light and my deliverance—of whom will I be-afraid?\nYHWH [is the] stronghold of my life—of whom will I be-in-dread?",
+      "literary": "Of David.\nYahweh is my light and my rescue—whom need I dread?\nYahweh is the citadel guarding my life—before whom should I shrink back?",
+      "dynamic": "Of David.\nYahweh is my light and the one who rescues me—who could ever make me afraid?\nYahweh is the fortress guarding my life—why would I dread anyone?",
+      "exegetical_note": "Masoretic paragraph start; inline-heading poetic verse (MT 27:1–14 = EV 27:1–14, 1:1, with English versions placing the heading above v. 1; Swete 26:1–14). Celebrated psalm of luminous trust (vv. 1–6) and intense lament (vv. 7–14) containing 13 occurrences of יְהוָה (vv. 1 [2×], 4 [3×], 6, 7, 8, 10, 11, 13, 14 [2×]) and the Psalter’s sole puncta extraordinaria (v. 13; Masoretic paseq after לְדָוִד and after first יְהוָה). Pairs אוֹרִי (‘my light,’ H216) and יִשְׁעִי (‘my deliverance/salvation,’ H3468) with מָעוֹז־חַיַּי (‘stronghold of my life,’ H4581 + H2416), framing two synonymous rhetorical questions (יָרֵא H3372 // פָּחַד H6342). Swete 26:1 (Τοῦ Δαυείδ, πρὸ τοῦ χρισθῆναι. Κύριος φωτισμός μου καὶ σωτήρ μου, τίνα φοβηθήσομαι; Κύριος ὑπερασπιστὴς τῆς ζωῆς μου, ἀπὸ τίνος δειλιάσω;) adds ‘before being anointed’ to the superscription."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-27-P1",
+      "is_poetry": true,
+      "analytical": "When evildoers drew-near against me to eat my flesh—\nmy adversaries and my enemies to me—\nthey themselves stumbled and fell.",
+      "literary": "When wicked men surged near to devour my flesh—\nmy adversaries and foes pressing against me—\nthey alone faltered and went down.",
+      "dynamic": "When wicked foes rushed in to tear me apart like wild beasts—\nmy adversaries and enemies closing in on me—\nthey were the ones who stumbled and collapsed.",
+      "exegetical_note": "Swete 26:2 (ἐν τῷ ἐγγίζειν ἐπ᾽ ἐμὲ κακοῦντας τοῦ φαγεῖν τὰς σάρκας μου, οἱ θλίβοντές με καὶ οἱ ἐχθροί μου αὐτοὶ ἠσθένησαν καὶ ἔπεσαν.). Tricolon marked by ole-weyored and athnach (Masoretic paseq after עָלַי). Concrete predatory idiom לֶאֱכֹל אֶת־בְּשָׂרִי (‘to eat my flesh,’ אָכַל H398 + בָּשָׂר H1320) evokes both devouring beasts and malicious accusation (cf. Aram. idiom in Dan 3:8). Emphatic pronoun הֵמָּה (‘they themselves,’ H1992) sharpens the sudden reversal: כָשְׁלוּ וְנָפָלוּ (‘stumbled and fell,’ H3782 + H5307)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-27-P1",
+      "is_poetry": true,
+      "analytical": "Though an encampment [army] should encamp against me,\nmy heart will not fear;\nthough battle should arise against me,\neven-in this I [am] trusting.",
+      "literary": "Should a host pitch camp against me,\nmy heart refuses terror;\nshould battle break out around me,\neven then my trust holds steady.",
+      "dynamic": "Even if an entire army sets up camp against me,\nmy heart will not give way to fear;\neven if war breaks out against me,\neven then my confidence stands firm.",
+      "exegetical_note": "Swete 26:3 (ἐὰν παρατάξηται ἐπ᾽ ἐμὲ παρεμβολή, οὐ φοβηθήσεται ἡ καρδία μου· ἐὰν ἐπαναστῇ ἐπ᾽ ἐμὲ πόλεμος, ἐν ταύτῃ ἐγὼ ἐλπίζω.). Symmetric double-conditional quatrain (Masoretic paseq after עָלַי; ole-weyored after לִבִּי, athnach after מִלְחָמָה). Cognate paronomasia תַּחֲנֶה … מַחֲנֶה (‘encamp … an encampment/army,’ חָנָה H2583 + מַחֲנֶה H4264) parallels תָּקוּם … מִלְחָמָה (‘war rises up,’ H6965 + H4421). Feminine demonstrative בְּזֹאת (‘in this,’ H2063) means ‘even in this crisis’ (or points forward to the singular longing of v. 4), supporting the durable participle אֲנִי בוֹטֵחַ (‘I am trusting,’ H982)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-27-P1",
+      "is_poetry": true,
+      "analytical": "One [request] I have asked from YHWH—it I will seek:\nmy dwelling in [the] house of YHWH all [the] days of my life,\nto gaze upon [the] pleasantness [beauty] of YHWH and to inquire in his temple.",
+      "literary": "One longing I have brought before Yahweh, and it alone I pursue:\nto abide inside Yahweh’s house for the span of my days,\nto behold Yahweh’s loveliness and to inquire within his temple.",
+      "dynamic": "There is only one request I have brought to Yahweh, and it is all I pursue:\nto live in Yahweh’s house every day of my life,\nbeholding Yahweh’s gracious splendor and meditating within his temple.",
+      "exegetical_note": "Swete 26:4 (μίαν ᾐτησάμην παρὰ Κυρίου, ταύτην ἐκζητήσω· τοῦ κατοικεῖν με ἐν οἴκῳ Κυρίου πάσας τὰς ἡμέρας τῆς ζωῆς μου, τοῦ θεωρεῖν με τὴν τερπνότητα τοῦ κυρίου καὶ ἐπισκέπτεσθαι τὸν ναὸν αὐτοῦ.). Thematic climax of the psalm’s first half (3rd, 4th, and 5th of 13× H3068 in ch. 27; Masoretic paseq after אַחַת), structured as a sweeping tricolon by ole-weyored and athnach. Pairs שָׁאַלְתִּי (‘I have asked,’ H7592) with Piel אֲבַקֵּשׁ (‘I seek,’ H1245, recurring twice in v. 8). Rare noun נֹעַם (‘pleasantness, delight, beauty, favor,’ H5278, 7× OT; only here and Ps 90:17 in Psalms) is beheld via prophetic/contemplative חָזָה (‘gaze upon,’ H2372), paired with Piel וּלְבַקֵּר (בָּקַר, ‘inquire, seek, examine/contemplate,’ H1239, 7× OT and sole occurrence in Psalms; Swete ἐπισκέπτεσθαι) inside הֵיכָלוֹ (‘his palace/temple,’ H1964)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-27-P1",
+      "is_poetry": true,
+      "analytical": "For he will conceal me in his shelter in [the] day of calamity;\nhe will hide me in [the] hiding-place of his tent;\nupon a rock he will lift-me-high.",
+      "literary": "For in the day of calamity he keeps me hidden in his pavilion;\nhe conceals me in the secret recess of his tent;\naloft on a crag he raises me.",
+      "dynamic": "For when trouble strikes, he will tuck me safely away in his shelter;\nhe will conceal me in the inner sanctuary of his tent\nand raise me high on an unassailable rock.",
+      "exegetical_note": "Swete 26:5 (ὅτι ἔκρυψέν με ἐν σκηνῇ ἐν ἡμέρᾳ κακῶν μου· ἐσκέπασέν με ἐν ἀποκρύφῳ τῆς σκηνῆς αὐτοῦ, ἐν πέτρᾳ ὕψωσέν με.). Tricolon marked by ole-weyored and athnach (Masoretic paseq after יִצְפְּנֵנִי) stacking three sanctuary-asylum images: יִצְפְּנֵנִי בְּסֻכֹּה (‘he conceals me in his shelter/pavilion,’ צָפַן H6845 + סֹךְ H5520, 4× OT, bearing archaic 3ms suffix -ōh), cognate wordplay יַסְתִּרֵנִי בְּסֵתֶר אָהֳלוֹ (‘he hides me in the hiding-place of his tent,’ Hiphil סָתַר H5641 + סֵתֶר H5643 + אֹהֶל H168, echoing the Tent of Meeting), and Polel יְרוֹמְמֵנִי (‘lift high,’ רוּם H7311) upon צוּר (‘a rock,’ H6697)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-27-P1",
+      "is_poetry": true,
+      "analytical": "And now my head will be-lifted-high over my enemies around me,\nand I will sacrifice in his tent sacrifices of joyful-shouting;\nI will sing and make-melody to YHWH.",
+      "literary": "Now my head rises aloft over the foes ringing me round;\nwithin his tent I will bring offerings amid cries of triumph;\nI will lift song and music to Yahweh.",
+      "dynamic": "Now my head will rise in triumph above every enemy surrounding me,\nand inside his tent I will offer sacrifices with ringing shouts of joy;\nI will sing and make music in praise of Yahweh.",
+      "exegetical_note": "Swete 26:6 (καὶ νῦν ἰδοὺ ὕψωσεν τὴν κεφαλήν μου ἐπ᾽ ἐχθρούς μου· ἐκύκλωσα καὶ ἔθυσα ἐν τῇ σκηνῇ αὐτοῦ θυσίαν ἀλαλαγμοῦ, ᾄσομαι καὶ ψαλῶ τῷ κυρίῳ.). 6th of 13× H3068 in ch. 27. Echoes Polel יְרוֹמְמֵנִי (v. 5) with Qal יָרוּם רֹאשִׁי (‘my head rises high,’ H7311 + H7218) above אֹיְבַי סְבִיבוֹתַי (‘my enemies around me,’ H341 + H5439; Swete misreads סְבִיבוֹתַי as the verb ἐκύκλωσα, ‘I went around’). Three 1cs cohortatives—וְאֶזְבְּחָה (זָבַח H2076), אָשִׁירָה (שִׁיר H7891), וַאֲזַמְּרָה (Piel זָמַר H2167)—celebrate זִבְחֵי תְרוּעָה (‘sacrifices of acclamation/joyful shouting,’ H2077 + H8643)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-27-P2",
+      "is_poetry": true,
+      "analytical": "Hear, YHWH, my voice [when] I call;\nand be-gracious-to me and answer me!",
+      "literary": "Listen, Yahweh, to my voice as I cry;\nshow me favor and reply!",
+      "dynamic": "Listen to my voice, Yahweh, as I call out to you;\nshow me your mercy and answer my cry!",
+      "exegetical_note": "Swete 26:7 (εἰσάκουσον, Κύριε, τῆς φωνῆς μου ἧς ἐκέκραξα· ἐλέησόν με καὶ εἰσάκουσόν μου,). Sudden tonal pivot from serene confidence (vv. 1–6) to urgent lament (vv. 7–12; 7th of 13× H3068 in ch. 27), unified with the first half by shared vocabulary (בָּקַשׁ, סָתַר, יֶשַׁע, צָרַי, חַיִּים). Three crisp Qal imperatives—שְׁמַע (‘hear,’ H8085), חָנֵּנִי (‘be gracious to me,’ H2603), and עֲנֵנִי (BDB עָנָה I, ‘answer me,’ H6030)—drive the plea."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-27-P2",
+      "is_poetry": true,
+      "analytical": "To you my heart has said, “Seek [pl.] my face!”\nYour face, YHWH, I will seek.",
+      "literary": "Of you my heart has spoken, “Seek my face!”\nYour face alone, Yahweh, I seek.",
+      "dynamic": "My heart echoes your own invitation: “Come and seek my face!”\nSo it is your face, Yahweh, that I earnestly seek.",
+      "exegetical_note": "Swete 26:8 (σοὶ εἶπεν ἡ καρδία μου. ἐξεζήτησα τὸ πρόσωπόν σου· τὸ πρόσωπόν σου, Κύριε, ζητήσω.). Compressed, poignant Hebrew crux (8th of 13× H3068 in ch. 27; Masoretic paseq after לְךָ): MT reads לְךָ אָמַר לִבִּי בַּקְּשׁוּ פָנָי (‘To/Of you my heart said, “Seek [2mp] my face!”’), quoting Yahweh’s own communal summons (‘Seek my face!’) back to him inside the worshiper’s prayer before answering in the first person, אֶת־פָּנֶיךָ יְהוָה אֲבַקֵּשׁ (‘Your face, Yahweh, I seek,’ Piel בָּקַשׁ H1245 + פָּנִים H6440). Swete smooths the abrupt shift in person to 1cs ἐξεζήτησα τὸ πρόσωπόν σου (‘I sought your face’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-27-P2",
+      "is_poetry": true,
+      "analytical": "Do not hide your face from me;\ndo not turn-aside in anger your servant;\nmy help you have been—\ndo not cast-me-off and do not forsake me, God of my deliverance [salvation]!",
+      "literary": "Turn not your face away from me;\nin anger do not push your servant aside.\nMy helper you have proved to be—\ndo not abandon or desert me, God of my deliverance!",
+      "dynamic": "Do not hide your presence from me;\ndo not push your servant away in anger.\nYou have always been my helper—\ndo not reject me or abandon me, my saving God!",
+      "exegetical_note": "Swete 26:9 (μὴ ἀποστρέψῃς τὸ πρόσωπόν σου ἀπ᾽ ἐμοῦ, μὴ ἐκκλίνῃς ἐν ὀργῇ ἀπὸ τοῦ δούλου σου· βοηθός μου γενοῦ, μὴ ἐγκαταλίπῃς με καὶ μὴ ὑπερίδῃς με, ὁ θεὸς ὁ σωτήρ μου.). Four urgent negative jussives (Masoretic paseq after פָּנֶיךָ; ole-weyored after עַבְדֶּךָ, athnach after הָיִיתָ): אַל־תַּסְתֵּר (Hiphil סָתַר H5641, reversing protective יַסְתִּרֵנִי of v. 5!), אַל־תַּט (Hiphil נָטָה, ‘turn aside, thrust away,’ H5186) בְּאַף (‘in anger,’ H639), אַל־תִּטְּשֵׁנִי (נָטַשׁ, ‘cast off, abandon,’ H5203), and אַל־תַּעַזְבֵנִי (עָזַב H5800). Note the affirmative confession עֶזְרָתִי הָיִיתָ (‘you have been my help,’ H5833 + Qal qatal הָיָה H1961), which Swete renders as an imperative (βοηθός μου γενοῦ, ‘become my helper’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-27-P2",
+      "is_poetry": true,
+      "analytical": "Though my father and my mother have forsaken me,\nyet YHWH will gather-me-in [receive me].",
+      "literary": "Even should father and mother desert me,\nYahweh gathers me into his household.",
+      "dynamic": "Even if my own father and mother abandon me,\nYahweh himself will welcome me into his care.",
+      "exegetical_note": "Swete 26:10 (ὅτι ὁ πατήρ μου καὶ ἡ μήτηρ μου ἐγκατέλιπόν με, ὁ δὲ κύριος προσελάβετό με.). 9th of 13× H3068 in ch. 27. Concessive כִּי (‘though, even if,’ H3588) echoes עָזַב (‘forsake,’ H5800) from v. 9 at its most extreme human boundary—parental abandonment—only to declare Yahweh’s superior covenant fidelity with יַאַסְפֵנִי (אָסַף, ‘gather in, take into one’s household,’ H622, cf. Josh 20:4; 2 Sam 11:27; contrasting vividly with negative אַל־תֶּאֱסֹף in Ps 26:9)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-27-P2",
+      "is_poetry": true,
+      "analytical": "Instruct me, YHWH, [in] your way,\nand guide me on a path of level-ground because-of my watchful-foes.",
+      "literary": "Show me your road, Yahweh,\nand guide my steps along even ground despite those watching to trap me.",
+      "dynamic": "Teach me the way you want me to walk, Yahweh,\nand guide me along a straight, safe path despite the enemies watching for me to trip.",
+      "exegetical_note": "Swete 26:11 (νομοθέτησόν με, Κύριε, τῇ ὁδῷ σου, καὶ ὁδήγησόν με ἐν τρίβῳ εὐθείᾳ ἕνεκα τῶν ἐχθρῶν μου.). 10th of 13× H3068 in ch. 27. Pairs Hiphil הוֹרֵנִי (יָרָה, ‘direct, teach, instruct,’ H3384; Swete νομοθέτησόν με) with Qal וּנְחֵנִי (נָחָה, ‘lead, guide,’ H5148) along אֹרַח מִישׁוֹר (‘a level/upright path,’ H734 + H4334, echoing Ps 26:12). Rare noun שׁוֹרְרָי (‘my insidious watchers / foes lying in wait,’ BDB שׁוֹרֵר H8324) occurs 5× OT, exclusively in Psalms (5:9; 27:11; 54:7; 56:3; 59:11)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-27-P2",
+      "is_poetry": true,
+      "analytical": "Do not give me over to [the] appetite [desire] of my adversaries,\nfor witnesses of falsehood have risen-up against me, and one-breathing-out violence.",
+      "literary": "Refuse to yield me to my rivals’ hunger,\nfor perjurers stand up against me, exhaling violence.",
+      "dynamic": "Do not hand me over to the ruthless desires of my enemies,\nfor lying witnesses have stepped forward against me, spitting out violent accusations.",
+      "exegetical_note": "Swete 26:12 (μὴ παραδῷς με εἰς ψυχὰς θλιβόντων με, ὅτι ἐπανέστησάν μοι μάρτυρες ἄδικοι, καὶ ἐψεύσατο ἡ ἀδικία ἑαυτῇ.). בְּנֶפֶשׁ צָרָי (‘into the throat/appetite/will of my foes,’ H5315 + H6862) recalls the predatory imagery of v. 2. Pairs עֵדֵי־שֶׁקֶר (‘false witnesses,’ H5707 + H8267) with hapax legomenon יָפֵחַ (H3307, ‘breathing/puffing out,’ BDB, cognate with פּוּחַ) governing חָמָס (‘violence, malicious wrong,’ H2555; cf. Acts 9:1; Swete takes the final clause differently: ‘and injustice lied to itself’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-27-P3",
+      "is_poetry": true,
+      "analytical": "Had I not believed\nto look upon [the] goodness of YHWH in [the] land of [the] living—[I would have perished]!",
+      "literary": "Had I not trusted to witness\nYahweh’s bounty across the land of those who live—!",
+      "dynamic": "I would have despaired completely, if I had not believed\nI would witness Yahweh’s goodness while I still live in this world!",
+      "exegetical_note": "Swete 26:13 (πιστεύσω τοῦ ἰδεῖν τὰ ἀγαθὰ Κυρίου ἐν γῇ ζώντων.). Famous Masoretic and syntactic crux (11th of 13× H3068 in ch. 27). First, MT opens with לוּלֵא (‘unless, if not,’ H3884, 14× OT) in dramatic aposiopesis—breaking off before the implied apodosis (‘I would have despaired/perished!’)—to highlight that faith in seeing טוּב־יְהוָה (‘the goodness of Yahweh,’ H2898) בְּאֶרֶץ חַיִּים (‘in the land of the living,’ H776 + H2416, this mortal life before Sheol) alone kept the psalmist standing. Second, Codex Leningradensis marks לׅׄוּלֵׅׄ֗אׅׄ with puncta extraordinaria (extraordinary dots placed both above and below ל, ל, and א; WLC note n=4, one of 15 instances in the Hebrew Bible and the sole occurrence in Psalms), signaling ancient scribal reservation over the word—a doubt corroborated by Swete 26:13, which omits לוּלֵא altogether to yield a direct confession (‘I will believe to see the good things of the Lord in the land of the living’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-27-P3",
+      "is_poetry": true,
+      "analytical": "Wait-eagerly for YHWH;\nbe-strong and let your heart take-courage [or: he will strengthen your heart],\nand wait-eagerly for YHWH!",
+      "literary": "Hold fast in hope for Yahweh;\nstand firm, and let your heart grow bold—\nyes, wait eagerly for Yahweh!",
+      "dynamic": "Place your hope eagerly in Yahweh;\nbe strong and let your heart gather courage—\nyes, keep waiting on Yahweh!",
+      "exegetical_note": "Swete 26:14 (ὑπόμεινον τὸν κύριον· ἀνδρίζου, καὶ κραταιούσθω ἡ καρδία σου, καὶ ὑπόμεινον τὸν κύριον.). Climactic closing tricolon marked by ole-weyored and athnach (12th and 13th of 13× H3068 in ch. 27), framing the center line with doubled Piel imperative קַוֵּה אֶל־יְהוָה (‘wait eagerly/hope for Yahweh,’ קָוָה H6960). Pairs Qal imperative חֲזַק (‘be strong,’ H2388) with Hiphil yiqtol וְיַאֲמֵץ לִבֶּךָ (אָמַץ H553, which can be read either intransitively/elatively, ‘let your heart take courage,’ matching Swete κραταιούσθω ἡ καρδία σου, or transitively with Yahweh as subject, ‘and he will strengthen your heart’; echoed corporately in Ps 31:25)."
+    }
+  ]
+}

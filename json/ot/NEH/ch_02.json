@@ -1,0 +1,209 @@
+{
+  "book_code": "NEH",
+  "book_name": "Nehemiah",
+  "chapter": 2,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NEH-02-P1",
+      "title": "King Artaxerxes Commissions Nehemiah",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "NEH-02-P2",
+      "title": "Nehemiah Arrives and Inspects Jerusalem by Night",
+      "start_verse": 9,
+      "end_verse": 16
+    },
+    {
+      "id": "NEH-02-P3",
+      "title": "Nehemiah Calls the People to Rebuild the Wall",
+      "start_verse": 17,
+      "end_verse": 20
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NEH-02-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass in [the] month of Nisan, year twenty of Artaxerxes the king, [when] wine [was] before him, that I lifted the wine and gave [it] to the king; and I had not been sad before him.",
+      "literary": "Now it happened in the month of Nisan, in the twentieth year of Artaxerxes the king, when wine stood before him, that I lifted the wine and presented it to the king. I had not been downcast in his presence before.",
+      "dynamic": "In the month of Nisan, during the twentieth year of King Artaxerxes’s reign, when wine was set before him, I picked up the wine and served it to the king. I had never appeared downcast in his presence before,",
+      "exegetical_note": "Masoretic paragraph start (1st of 4 in ch. 2: vv. 1, 4, 10, 19). Chapter 2 overview: 20 prose verses (371 Hebrew words), zero occurrences of H3068, H3069, H3050, or H136, 5 occurrences of אֱלֹהִים (H430: vv. 4, 8, 12, 18, 20), 1 Masoretic Ketiv/Qere verse (v. 13, a word-split pair), and full 20/20 alignment in Swete’s Septuagint (2 Esdras 12:1–20). Nisan (נִיסָן H5212, March–April 444 BCE, 1st Babylonian month) falls four months after Chislev (1:1); both months fall within the twentieth year of Artaxerxes I (אַרְתַּחְשַׁסְתְּא H783, reigned 465–424 BCE; spelled Ἀρσαθερθά in Swete LXX) under either a Tishri-to-Tishri Judean civil calendar or a regnal-anniversary reckoning beginning after Nisan. Adjective רַע (H7451, ‘bad / gloomy / sad’) describes a downcast countenance, linking directly to פָּנֶיךָ רָעִים and רֹעַ לֵב in v. 2. Swete’s Septuagint diverges notably here, reading οἶνος ἐνώπιον ἐμοῦ (‘wine before me’) and οὐκ ἦν ἕτερος ἐνώπιον αὐτοῦ (‘there was no other before him’), apparently misreading רַע as אַחֵר (‘other’) or רֵעַ (‘companion’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NEH-02-P1",
+      "is_poetry": false,
+      "analytical": "And the king said to me, “Why [is] your face sad, when you are not sick? This is nothing except sadness of heart.” And I feared exceedingly much.",
+      "literary": "And the king asked me, “Why is your face downcast, when you are not ill? This is nothing other than sorrow of heart.” Then I grew exceedingly afraid.",
+      "dynamic": "so the king asked me, “Why is your face so downcast when you are not sick? This can only be grief of heart.” A surge of terror swept over me,",
+      "exegetical_note": "Hebrew idiom פָּנֶיךָ רָעִים (‘your face [is] sad/downcast,’ פָּנִים H6440 + רַע H7451; compare Gen 40:7) and רֹעַ לֵב (‘sadness of heart,’ רֹעַ H7455 + לֵב H3820; compare Eccl 7:3) carry a double edge in the Persian court: appearing visibly distressed while handling the Great King’s wine cup breached royal etiquette and could trigger suspicion of disloyalty or poisoning—explaining Nehemiah’s intense terror (וָאִירָא הַרְבֵּה מְאֹד, יָרֵא H3372 + Hiphil infinitive absolute הַרְבֵּה H7235 + מְאֹד H3966). Swete’s Septuagint captures this darker nuance by rendering πονηρόν (‘evil/troubled’) and πονηρία καρδίας (‘malice/distress of heart’), while translating חוֹלֶה (‘sick,’ H2470) as μετριάζων (‘acting with moderation / restrained’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NEH-02-P1",
+      "is_poetry": false,
+      "analytical": "And I said to the king, “May the king live forever! Why should my face not be sad, when the city, [the] house of [the] graves of my fathers, [is] desolate, and its gates have been devoured by fire?”",
+      "literary": "And I answered the king, “May the king live forever! Why should my face not be downcast, when the city—the place of the tombs of my fathers—lies desolate, and its gates have been devoured by fire?”",
+      "dynamic": "and I answered the king, “May the king live forever! Why would I not look downcast when the city holding my ancestors’ tombs lies devastated, and its gates have been gutted by fire?”",
+      "exegetical_note": "Standard ancient Near Eastern royal salutation הַמֶּלֶךְ לְעוֹלָם יִחְיֶה (‘May the king live forever,’ עוֹלָם H5769 + חָיָה H2421; compare 1 Kgs 1:31; Dan 2:4; 3:9; 6:22) reassures Artaxerxes of complete loyalty. Nehemiah speaks with consummate diplomacy: he avoids naming Jerusalem directly—whose wall-rebuilding Artaxerxes himself had halted earlier as a potentially rebellious city (Ezra 4:12–22)—and appeals instead to Persian filial piety toward ancestral tombs (הָעִיר בֵּית־קִבְרוֹת אֲבֹתַי, ‘the city, house/place of the graves of my fathers,’ בַּיִת H1004 + קֶבֶר H6913 + אָב H1). Qal passive אֻכְּלוּ בָאֵשׁ (אָכַל H398, ‘have been devoured/consumed by fire’; Swete LXX κατεβρώθησαν ἐν πυρί) vividly intensifies the report of 1:3."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NEH-02-P1",
+      "is_poetry": false,
+      "analytical": "And the king said to me, “For what [is] this you are seeking?” So I prayed to [the] God of the heavens.",
+      "literary": "Then the king asked me, “For what do you make request?” So I prayed to the God of heaven,",
+      "dynamic": "Then the king asked me, “What is it that you want?” Immediately I prayed to the God of heaven,",
+      "exegetical_note": "Masoretic paragraph start (2nd of 4 in ch. 2). First of 5 occurrences of אֱלֹהִים (H430) in ch. 2 (vv. 4, 8, 12, 18, 20). Question עַל־מַה־זֶּה אַתָּה מְבַקֵּשׁ (‘Concerning what is this you are seeking?’ Piel participle of בָּקַשׁ H1245; Swete LXX Περὶ τίνος τοῦτο συνζητεῖς) opens the royal audience to a formal petition. Nehemiah’s sudden narrative pause—וָאֶתְפַּלֵּל אֶל־אֱלֹהֵי הַשָּׁמָיִם (‘and I prayed to the God of the heavens,’ Hithpael פָּלַל H6419)—records a famous silent, split-second petition offered right before the throne after four months of sustained prayer (1:4–11)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NEH-02-P1",
+      "is_poetry": false,
+      "analytical": "And I said to the king, “If [it is] good to the king, and if your servant is pleasing before you, that you would send me to Judah, to [the] city of [the] graves of my fathers, so that I may build it.”",
+      "literary": "and I said to the king, “If it seems good to the king, and if your servant is pleasing in your sight, send me to Judah, to the city of the tombs of my fathers, so that I may rebuild it.”",
+      "dynamic": "and then I answered the king, “If it pleases the king, and if you are pleased with your servant, send me to Judah, to the city holding my ancestors’ tombs, so that I can rebuild it.”",
+      "exegetical_note": "Deferential Persian court formula אִם־עַל־הַמֶּלֶךְ טוֹב וְאִם־יִיטַב עַבְדְּךָ לְפָנֶיךָ (‘if it is good to the king, and if your servant is pleasing before you,’ טוֹב H2895 + יָטַב H3190; compare Esth 1:19; 5:4, 8; 7:3; 8:5) introduces a bold request with extreme tact. Relative particle אֲשֶׁר (H834) introduces the object/purpose clause (‘that you would send me,’ שָׁלַח H7971), followed by cohortative-force וְאֶבְנֶנָּה (בָּנָה H1129 + 3fs suffix, ‘so that I may rebuild it’—meaning specifically to fortify and restore the city’s ruined defenses, still diplomatically referring to Jerusalem only as ‘the city of my fathers’ graves’). Swete’s Septuagint shifts the 1cs suffix on תִּשְׁלָחֵנִי to 3ms αὐτόν (‘to send him,’ agreeing with ὁ παῖς σου ‘your servant’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NEH-02-P1",
+      "is_poetry": false,
+      "analytical": "And the king said to me—and the queen-consort [was] sitting beside him—“Until when will your journey be, and when will you return?” So it was pleasing before the king, and he sent me, and I gave to him an appointed-time.",
+      "literary": "Then the king asked me—while the queen consort sat beside him—“How long will your journey take, and when will you return?” Thus it pleased the king to send me, and I named an appointed time for him.",
+      "dynamic": "With the queen consort sitting beside him, the king asked me, “How long will your journey take, and when will you return?” It pleased the king to send me, so I gave him a definite time for my return.",
+      "exegetical_note": "Parenthetical circumstantial clause וְהַשֵּׁגַל יוֹשֶׁבֶת אֶצְלוֹ (‘while the queen consort was sitting beside him,’ יָשַׁב H3427 + אֵצֶל H681) signals a private royal banquet, highlighting Nehemiah’s high personal standing with the royal household. Rare feminine noun שֵׁגָל (H7694, an Akkadian loanword ša ekalli, ‘she of the palace,’ occurring in Hebrew only here and Ps 45:10, and in Aramaic Dan 5:2, 3, 23) denotes the chief queen consort (for Artaxerxes I, Queen Damaspia); Swete’s Septuagint renders it imprecisely as ἡ παλλακή (‘the concubine’). Late Biblical Hebrew / Aramaic noun זְמָן (H2165, ‘appointed time / set duration’; Swete LXX ὅρον ‘limit’) indicates a fixed leave of absence; 5:14 and 13:6 reveal that Nehemiah ultimately served twelve years as governor (445/444–433 BCE) before returning to Artaxerxes’s court."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NEH-02-P1",
+      "is_poetry": false,
+      "analytical": "And I said to the king, “If [it is] good to the king, let letters be given to me for [the] governors of Beyond-the-River, that they may let me pass-through until I come to Judah,",
+      "literary": "And I said to the king, “If it seems good to the king, let official letters be given to me for the governors of Beyond-the-River, so that they may grant me safe conduct until I arrive in Judah,",
+      "dynamic": "I also said to the king, “If it pleases the king, let letters be issued to me for the governors of the province west of the Euphrates River, so that they will grant me safe passage until I arrive in Judah,",
+      "exegetical_note": "Noun אִגְּרוֹת (plural of אִגֶּרֶת H107, Akkadian/Aramaic egirtu, ‘official letter / royal dispatch’) takes impersonal third-person plural יִתְּנוּ (‘let them give / let be given,’ נָתַן H5414; Swete LXX singular δότω ‘let him give’). Title פַּחֲווֹת עֵבֶר הַנָּהָר (‘governors of Beyond-the-River,’ פֶּחָה H6346 + עֵבֶר H5676 + נָהָר H5104) designates the Persian provincial officials across the Trans-Euphrates satrapy (Aramaic עֲבַר־נַהֲרָה of Ezra 4–7, covering Syria-Palestine west of the Euphrates). Hiphil יַעֲבִירוּנִי (עָבַר H5674, ‘cause me to pass through / grant me safe conduct’) requests official diplomatic passports and protection along the royal road."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NEH-02-P1",
+      "is_poetry": false,
+      "analytical": "and a letter to Asaph, keeper of the royal-preserve which belongs to the king, that he may give to me timbers to lay-beams for [the] gates of the fortress which belongs to the house, and for [the] wall of the city, and for the house into which I will enter.” And the king gave [them] to me, according-to [the] good hand of my God upon me.",
+      "literary": "along with a letter to Asaph, keeper of the king’s forest preserve, that he may furnish me timber to lay beams for the gates of the fortress belonging to the temple, for the wall of the city, and for the house that I will occupy.” And the king granted my requests, according to the good hand of my God upon me.",
+      "dynamic": "as well as a letter to Asaph, keeper of the king’s forest, directing him to give me timber for the beams of the gates of the fortress beside the temple, for the city wall, and for the residence I will occupy.” And the king granted all my requests, because the good hand of my God was guiding me.",
+      "exegetical_note": "Second of 5 occurrences of אֱלֹהִים (H430) in ch. 2. Noun הַפַּרְדֵּס (H6508, Old Persian pairidaēza, ‘walled park / royal forest preserve,’ whence Greek παράδεισος in Swete LXX and English ‘paradise’) refers to a royal timber estate in the Levant (likely in Lebanon or the Judean hills) supervised by a Judean or Levantine official named Asaph (אָסָף H623). Piel infinitive לְקָרוֹת (קָרָה II H7136, ‘to lay beams / roof with timber,’ not homograph קָרָה I ‘encounter’; Swete LXX στεγάσαι ‘to roof’) specifies heavy structural beams for three projects: (1) שַׁעֲרֵי הַבִּירָה אֲשֶׁר־לַבַּיִת (‘the gates of the fortress/citadel belonging to the temple,’ בִּירָה H1002 + בַּיִת H1004; Swete LXX omits הַבִּירָה אֲשֶׁר־לַבַּיִת, reading simply τὰς πύλας), the fortified northern defense overlooking the temple precinct (later predecessor of the Hasmonean Baris/Antonia); (2) the city wall; and (3) Nehemiah’s own governor’s residence (וְלַבַּיִת אֲשֶׁר־אָבוֹא אֵלָיו). Closing theological refrain כְּיַד־אֱלֹהַי הַטּוֹבָה עָלָי (‘according to the good hand of my God upon me,’ יָד H3027 + טוֹב H2896; Swete LXX omits both ‘my’ and ‘upon me’) directly mirrors Ezra’s signature confession of providence (Ezra 7:6, 9, 28; 8:18, 22, 31)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NEH-02-P2",
+      "is_poetry": false,
+      "analytical": "And I came to [the] governors of Beyond-the-River and gave to them the letters of the king. Now the king had sent with me commanders of an army and horsemen.",
+      "literary": "So I came to the governors of Beyond-the-River and delivered to them the letters of the king; and the king had dispatched army commanders and horsemen with me.",
+      "dynamic": "So I went to the governors of the province west of the Euphrates and delivered the king’s letters to them. The king had also sent army officers and cavalry with me.",
+      "exegetical_note": "Marks Nehemiah’s arrival in the satrapy of Beyond-the-River (עֵבֶר הַנָּהָר) and delivery of his royal credentials (אִגְּרוֹת הַמֶּלֶךְ). The parenthetical note וַיִּשְׁלַח עִמִּי הַמֶּלֶךְ שָׂרֵי חַיִל וּפָרָשִׁים (‘Now the king had sent with me commanders of an army and horsemen,’ שַׂר H8269 + חַיִל H2428 + פָּרָשׁ H6571; Swete LXX ἀρχηγοὺς δυνάμεως καὶ ἱππεῖς) highlights Artaxerxes’s unsolicited royal escort—an arresting contrast with Ezra, who thirteen years earlier felt ashamed to request a military guard (Ezra 8:22) because he was traveling as a priestly teacher rather than a royal plenipotentiary."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NEH-02-P2",
+      "is_poetry": false,
+      "analytical": "And Sanballat the Horonite and Tobiah the servant, the Ammonite, heard [of it], and it was evil to them [with] a great evil that a man had come to seek good for [the] sons of Israel.",
+      "literary": "When Sanballat the Horonite and Tobiah the Ammonite official heard of this, it deeply vexed them that someone had come to seek the welfare of the sons of Israel.",
+      "dynamic": "When Sanballat the Horonite and Tobiah the Ammonite official heard about this, they were deeply disturbed that someone had come to promote the welfare of the Israelites.",
+      "exegetical_note": "Masoretic paragraph start (3rd of 4 in ch. 2). Introduces Nehemiah’s two chief regional adversaries: סַנְבַלַּט הַחֹרֹנִי (‘Sanballat the Horonite,’ H5571, Akkadian Sin-uballiṭ ‘Sin has given life’; H2772 from Beth-horon in Ephraim or Horonaim in Moab—attested in the late fifth-century BCE Elephantine papyri as governor of Samaria) and טוֹבִיָּה הָעֶבֶד הָעַמֹּנִי (‘Tobiah the Ammonite servant/official,’ H2900 ‘Yahweh is my good’ + עֶבֶד H5650 + עַמּוֹנִי H5984). Title הָעֶבֶד (‘the servant’) denotes a Persian provincial official of Ammon (compare royal seals naming officials as ‘servant of the king’), though Nehemiah may also savor its ironic undertones. Swete’s Septuagint omits ‘and Tobiah the Ammonite official’ entirely here (retaining him in v. 19). Emphatic cognate accusative וַיֵּרַע לָהֶם רָעָה גְדֹלָה (‘it was evil to them a great evil,’ רָעַע H7489 + רַע H7451) sets up a sharp thematic contrast with לְבַקֵּשׁ טוֹבָה (‘to seek good/welfare,’ טוֹב H2896; compare 2:18)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NEH-02-P2",
+      "is_poetry": false,
+      "analytical": "So I came to Jerusalem, and I was there three days.",
+      "literary": "Thus I arrived in Jerusalem, and I remained there three days.",
+      "dynamic": "I arrived in Jerusalem and remained there for three days.",
+      "exegetical_note": "Brief transitional notice directly paralleling Ezra’s three-day rest upon arrival in Jerusalem (Ezra 8:32; וָאָבוֹא אֶל־יְרוּשָׁלִָם וָאֱהִי־שָׁם יָמִים שְׁלֹשָׁה). Nehemiah maintains strict operational secrecy during these initial days before conducting his nocturnal reconnaissance (vv. 12–16)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NEH-02-P2",
+      "is_poetry": false,
+      "analytical": "And I arose [by] night, I and a few men with me; and I had not told any man what my God was putting into my heart to do for Jerusalem, and there was no animal with me except the animal on which I was riding.",
+      "literary": "Then I arose by night, I and a few men with me; nor did I disclose to anyone what my God was placing in my heart to accomplish for Jerusalem, and there was no riding animal with me save the mount upon which I rode.",
+      "dynamic": "During the night I got up along with a few men. I had not told anyone what my God was prompting me to do for Jerusalem, and there were no animals with me except the mount I was riding.",
+      "exegetical_note": "Third of 5 occurrences of אֱלֹהִים (H430) in ch. 2. Participle נֹתֵן (נָתַן H5414, ‘was putting/placing’) attributes Nehemiah’s rebuilding vision directly to divine guidance (מָה אֱלֹהַי נֹתֵן אֶל־לִבִּי, compare 7:5; Ezra 7:27); Swete’s Septuagint reads μετὰ τοῦ Ἰσραήλ (‘with Israel’) instead of לִירוּשָׁלִָם (‘for Jerusalem’). Noun בְּהֵמָה (H929, ‘animal / beast of burden / mount’; Swete LXX κτῆνος) indicates a single riding animal (horse, donkey, or mule) to keep the midnight inspection quiet and inconspicuous amid hostile informants (compare 6:17–19)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NEH-02-P2",
+      "is_poetry": false,
+      "analytical": "And I went-out by [the] Valley Gate [by] night, and toward [the] front of [the] Dragon Spring and to [the] Dung Gate, and I was inspecting [the] walls of Jerusalem which they [were] broken-down, and its gates [had been] devoured by fire.",
+      "literary": "I went forth by night through the Valley Gate toward the Dragon Spring and on to the Dung Gate, closely inspecting the walls of Jerusalem that lay breached and its gates devoured by fire.",
+      "dynamic": "I rode out under cover of night through the Valley Gate toward the Dragon Spring and on to the Dung Gate, examining the walls of Jerusalem, which had been broken down, and its gates, which had been burned with fire.",
+      "exegetical_note": "Traces Nehemiah’s nocturnal inspection counterclockwise along the southern perimeter of the City of David: exiting the Valley Gate (שַׁעַר־הַגַּיא, H8179 + H1516, on the western slope above the Tyropoeon/Hinnom valleys; oddly transcribed τοῦ γωληλά in Swete LXX), proceeding past עֵין הַתַּנִּין (‘Dragon Spring,’ עַיִן H5869 here ‘spring,’ not ‘eye’ + תַּנִּין H8577 ‘dragon / serpent,’ though some scholars relate it to plural תַּנִּים ‘jackals,’ hence ‘Jackal’s Spring’; Swete LXX reads πηγῆς τῶν συκῶν ‘Spring of the Figs,’ reflecting Hebrew הַתְּאֵנִים), to שַׁעַר הָאַשְׁפֹּת (‘the Dung/Refuse Gate,’ אַשְׁפֹּת H830 ‘ash-heap / refuse / dung’; Swete LXX πύλην τῆς κοπρίας) at the southern tip. Periphrastic וָאֱהִי שֹׂבֵר (Qal active participle of שָׂבַר I H7663, ‘examining / inspecting closely,’ not Piel ‘wait/hope’) is misread by Swete LXX as συντρίβων (‘crushing / shattering,’ confusing שׂבר with שׁבר ‘break’; same in v. 15). Masoretic Ketiv/Qere (word-split pair): Ketiv reads a single word המפרוצים (articular passive participle, ‘which were broken down’) vs. Qere two words הֵם פְּרוּצִים (‘which they [were] broken down,’ pronoun הֵם H1992 + Qal passive participle פָּרַץ H6555); the main text follows the Qere (compare Swete LXX ὃ αὐτοὶ καθαιροῦσιν ‘which they were tearing down’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NEH-02-P2",
+      "is_poetry": false,
+      "analytical": "And I crossed-over to [the] Gate of the Spring [Fountain Gate] and to [the] Pool of the King, and there was no place for the animal under me to pass-through.",
+      "literary": "Then I passed over to the Fountain Gate and to the King’s Pool, yet there was no passageway for my mount beneath me to cross.",
+      "dynamic": "Then I continued on to the Fountain Gate and the King’s Pool, but there was not enough room for my mount to get through.",
+      "exegetical_note": "Rounding the southern tip of the City of David toward the Kidron slope, Nehemiah reaches שַׁעַר הָעַיִן (‘Gate of the Spring / Fountain Gate,’ עַיִן H5869 here ‘spring/fountain,’ transliterated Αἰνά in Swete LXX; compare 3:15; 12:37) and בְּרֵכַת הַמֶּלֶךְ (‘the King’s Pool,’ בְּרֵכָה H1295, likely the Pool of Siloam/Shelah fed by the Gihon Spring near the King’s Garden; compare 3:15; 2 Kgs 25:4). The collapsed eastern masonry tumbling down the steep Kidron embankment left no path for Nehemiah’s riding animal (לַבְּהֵמָה לַעֲבֹר תַּחְתָּי, literally ‘for the animal to pass under me’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NEH-02-P2",
+      "is_poetry": false,
+      "analytical": "So I was going-up in the wadi [by] night, and I was inspecting the wall; and I turned-back and entered by [the] Valley Gate, and so I returned.",
+      "literary": "So I ascended along the wadi by night, inspecting the wall; then I turned back and reentered through the Valley Gate, and so returned.",
+      "dynamic": "So I went up the Kidron Valley in the dark, continuing to inspect the wall. Finally I turned back, reentered through the Valley Gate, and returned home.",
+      "exegetical_note": "Unable to ride directly along the rubble-choked eastern slope, Nehemiah descended into הַנַּחַל (‘the wadi / torrent-valley,’ נַחַל H5158—the Kidron Valley running along Jerusalem’s eastern flank) and went northward inspecting the eastern wall (שֹׂבֵר H7663, again misrendered συντρίβων ‘shattering’ in Swete LXX, which also reads ἐν τῷ τείχει χειμάρρους ‘on the wall, a torrent’). The doubled verb וָאָשׁוּב ... וָאָשׁוּב (שׁוּב H7725, ‘I turned back ... and I returned’) frames his re-entry through the Valley Gate, completing the covert survey without alerting the city."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NEH-02-P2",
+      "is_poetry": false,
+      "analytical": "And the officials did not know where I had gone or what I was doing; and to the Jews, and to the priests, and to the nobles, and to the officials, and to [the] rest of [those] doing the work, up to that-point I had not told [anything].",
+      "literary": "The officials knew neither where I had gone nor what I was doing, for until that moment I had disclosed nothing to the Jews, the priests, the nobles, the officials, or the rest who were to carry out the work.",
+      "dynamic": "The officials had no idea where I had gone or what I was doing, because up to that time I had not said anything to the Jews, the priests, the nobles, the officials, or any of the others who would be doing the work.",
+      "exegetical_note": "Introduces Nehemiah’s signature civic leadership pair: הַחֹרִים (‘the nobles,’ חֹר H2715, aristocrats and prominent landowners) and הַסְּגָנִים (‘the officials / deputies,’ סָגָן H5461, Akkadian šaknu, administrative magistrates; compare 4:8, 13; 5:7; 7:5). Collective singular construct participle עֹשֵׂה הַמְּלָאכָה (‘[those] doing the work,’ עָשָׂה H6213 + מְלָאכָה H4399) refers prospectively to the artisans and citizens who would soon carry out the rebuilding. Temporal adverb עַד־כֵּן (‘until thus / up to that point,’ עַד H5704 + כֵּן H3651) is rare Late Biblical Hebrew. Swete’s Septuagint translates the first occurrence of הַסְּגָנִים as οἱ φυλάσσοντες (‘the guards’) and omits the second occurrence in the list."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NEH-02-P3",
+      "is_poetry": false,
+      "analytical": "Then I said to them, “You [are] seeing the distress which we [are] in, how Jerusalem [is] desolate and its gates have been burned with fire. Come, and let us build [the] wall of Jerusalem, and we will no longer be a reproach.”",
+      "literary": "Then I addressed them: “You see the distress in which we stand—how Jerusalem lies desolate and its gates have been burned with fire. Come, let us rebuild the wall of Jerusalem, so that we may no longer remain a reproach.”",
+      "dynamic": "Then I said to them, “You can see the crisis we are facing: Jerusalem lies devastated, and its gates are burned out. Come, let us rebuild Jerusalem’s wall, and we will no longer live in shame!”",
+      "exegetical_note": "Nehemiah now unveils his plan to the assembled civic and priestly leadership, deliberately shifting to inclusive first-person plural (‘the distress which we are in,’ ‘let us build,’ ‘we will no longer be a reproach’). Notice the thematic echo of Hanani’s original report in 1:3: רָעָה (‘distress / trouble,’ H7451), חֲרֵבָה (‘desolate / in ruins,’ H2717), נִצְּתוּ בָאֵשׁ (‘burned with fire,’ H3341 + H784; Swete LXX ἐδόθησαν πυρί ‘given to fire’), and חֶרְפָּה (‘reproach / disgrace,’ H2781). Imperative לְכוּ (‘Come!’) + cohortative וְנִבְנֶה (‘and let us build,’ בָּנָה H1129) rallies the community around both physical security and covenant honor."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NEH-02-P3",
+      "is_poetry": false,
+      "analytical": "And I told them [of] the hand of my God, which was good upon me, and also [the] words of the king which he had spoken to me. And they said, “Let us arise and build!” So they strengthened their hands for the good [work].",
+      "literary": "And I recounted to them the good hand of my God that rested upon me, as well as the words the king had spoken to me. And they declared, “Let us rise up and build!” So they strengthened their hands for this good work.",
+      "dynamic": "I also told them how the good hand of my God had been guiding me, and what the king had said to me. They answered, “Let us stand up and rebuild!” So they braced themselves for the good work ahead.",
+      "exegetical_note": "Fourth of 5 occurrences of אֱלֹהִים (H430) in ch. 2. Nehemiah anchors his appeal in a twofold testimony: divine providence (יַד אֱלֹהַי אֲשֶׁר־הִיא טוֹבָה עָלַי, echoing v. 8) and royal authorization (וְאַף־דִּבְרֵי הַמֶּלֶךְ, with genuine adverbial אַף H637 ‘and also’). The people’s eager response—נָקוּם וּבָנִינוּ (‘Let us arise and build!’ cohortative-force yiqtol קוּם H6965 + weqatal בָּנָה H1129; Swete LXX reads 1cs καὶ εἶπα ‘and I said’ instead of Masoretic 3mp וַיֹּאמְרוּ)—is sealed by the idiom וַיְחַזְּקוּ יְדֵיהֶם לַטּוֹבָה (‘they strengthened their hands for the good [work],’ Piel חָזַק H2388 + יָד H3027 + טוֹבָה H2896, reversing the opponents’ ‘great evil’ in v. 10 and foreshadowing the recurring verb חָזַק ‘repair/strengthen’ throughout ch. 3)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NEH-02-P3",
+      "is_poetry": false,
+      "analytical": "And Sanballat the Horonite and Tobiah the servant, the Ammonite, and Geshem the Arab heard [of it], and they mocked us and despised us, and said, “What [is] this thing which you are doing? Are you rebelling against the king?”",
+      "literary": "Yet when Sanballat the Horonite, Tobiah the Ammonite official, and Geshem the Arab heard of it, they ridiculed us and held us in contempt, saying, “What is this undertaking you are carrying out? Are you rebelling against the king?”",
+      "dynamic": "But when Sanballat the Horonite, Tobiah the Ammonite official, and Geshem the Arab heard about it, they jeered at us with contempt and said, “What do you think you are doing? Is this a rebellion against the king?”",
+      "exegetical_note": "Masoretic paragraph start (4th of 4 in ch. 2). A third adversary joins Sanballat and Tobiah: גֶּשֶׁם הָעַרְבִי (‘Geshem the Arab,’ H1654 + עֲרָבִי H6163; spelled Gashmu in 6:6), attested in fifth-century BCE North Arabian and Tell el-Maskhuta silver-bowl inscriptions as Gšm, king of the powerful Qedarite Arab league controlling trade routes south of Judah. Paired verbs וַיַּלְעִגוּ לָנוּ וַיִּבְזוּ עָלֵינוּ (Hiphil לָעַג H3932 ‘mocked’ + Qal בָּזָה H959 ‘despised/ridiculed’) introduce psychological intimidation; Swete’s Septuagint misreads וַיִּבְזוּ as וַיָּבֹאוּ (‘and they came,’ καὶ ἦλθον ἐφ᾽ ἡμᾶς). The political accusation הַעַל הַמֶּלֶךְ אַתֶּם מֹרְדִים (‘Is it against the king that you are rebelling?’ מָרַד H4775) echoes the very charge that previously halted Jerusalem’s walls in Ezra 4:12–16."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NEH-02-P3",
+      "is_poetry": false,
+      "analytical": "And I returned them word and said to them, “The God of the heavens—he will grant-success to us, and we, his servants, will arise and build; but to you there is no portion, nor right, nor memorial in Jerusalem.”",
+      "literary": "Then I returned answer to them and said, “The God of heaven himself will grant us success, and we his servants will rise up and build; but as for you, you possess no portion, no right, and no memorial in Jerusalem.”",
+      "dynamic": "I answered them, “The God of heaven himself will make us succeed! We, his servants, will rise up and rebuild, but as for you, you have no share, no legal right, and no historic claim in Jerusalem.”",
+      "exegetical_note": "Fifth of 5 occurrences of אֱלֹהִים (H430) in ch. 2. Idiom וָאָשִׁיב אוֹתָם דָּבָר (‘I returned them word,’ Hiphil שׁוּב H7725 + דָּבָר H1697) introduces Nehemiah’s resolute rejection of outside interference. Emphatic resumptive pronoun הוּא (‘he’) highlights divine agency: אֱלֹהֵי הַשָּׁמַיִם הוּא יַצְלִיחַ לָנוּ (‘The God of the heavens—he will grant us success,’ Hiphil צָלַח H6743, directly echoing Nehemiah’s prayer in 1:11). Swete’s Septuagint translates נָקוּם (‘we will arise,’ H6965) as καθαροί (‘pure,’ misreading Hebrew נָקִי ‘clean/innocent’). The closing legal triad—חֵלֶק (‘portion / territorial share,’ H2506a, not homograph ‘smoothness’; compare 2 Sam 20:1; 1 Kgs 12:16), צְדָקָה (‘right / legal entitlement,’ H6666, here juridical claim rooted in covenant righteousness), and זִכָּרוֹן (‘memorial / historic and cultic standing,’ H2146)—formally bars Sanballat, Tobiah, and Geshem from any political or religious jurisdiction in Jerusalem (compare Ezra 4:3)."
+    }
+  ]
+}

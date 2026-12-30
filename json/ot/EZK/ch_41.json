@@ -1,0 +1,269 @@
+{
+  "book_code": "EZK",
+  "book_name": "Ezekiel",
+  "chapter": 41,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EZK-41-P1",
+      "title": "The Main Hall and the Most Holy Place",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "EZK-41-P2",
+      "title": "The Three-Story Side Chambers Around the Temple",
+      "start_verse": 5,
+      "end_verse": 11
+    },
+    {
+      "id": "EZK-41-P3",
+      "title": "The Western Building and Overall Sanctuary Dimensions",
+      "start_verse": 12,
+      "end_verse": 15
+    },
+    {
+      "id": "EZK-41-P4",
+      "title": "Interior Paneling, Cherubim Carvings, the Wooden Altar-Table, and Double Doors",
+      "start_verse": 16,
+      "end_verse": 26
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EZK-41-P1",
+      "is_poetry": false,
+      "analytical": "Then he brought me to the main-hall [temple] and measured the pilasters [jambs]: six cubits width on this-side and six cubits width on that-side—[the] width of the tent.",
+      "literary": "Then he brought me into the main hall and measured the pilasters: six cubits wide on one side and six cubits wide on the other, the width of the tent.",
+      "dynamic": "Then he brought me into the main hall of the temple and measured its supporting pilasters: each was six cubits thick on either side, matching the width of the tent.",
+      "exegetical_note": "Begins ch. 41 (Masoretic paragraph start) as the surveyor enters הַהֵיכָל (‘the main hall / nave’, H1964) from the vestibule (40:48–49) and measures its 6-cubit flanking pilasters (הָאֵילִים, BDB אַיִל II H352b, 22× OT / 21× EZK; distinct from אַיִל I ‘ram’, אַיִל III ‘leader’, and אַיִל IV ‘terebinth’). The closing phrase רֹחַב הָאֹהֶל (‘the width of the tent’, אֹהֶל H168, 345× OT / 1× EZK—its sole occurrence in Ezekiel!) remarkably evokes the wilderness Tabernacle, whereas Swete LXX splits the second 6-cubit clause into v. 2 and reads τὸ αἰλάμ (‘the vestibule’, reflecting הָאֵלָם rather than הָאֹהֶל)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EZK-41-P1",
+      "is_poetry": false,
+      "analytical": "And [the] width of the doorway [was] ten cubits, and [the] side-walls [shoulders] of the doorway [were] five cubits on this-side and five cubits on that-side; and he measured its length: forty cubits, and width: twenty cubits.",
+      "literary": "The width of the entrance was ten cubits, and the side walls flanking the entrance were five cubits on one side and five cubits on the other. He measured the main hall: forty cubits long and twenty cubits wide.",
+      "dynamic": "The doorway itself was ten cubits wide, with flanking walls five cubits wide on each side. Then he measured the interior of the main hall: it was forty cubits long and twenty cubits wide.",
+      "exegetical_note": "Establishes the exact axial symmetry across the 20-cubit interior width of the Holy Place: 5-cubit flanking shoulders (כִּתְפוֹת הַפֶּתַח, H3802; Swete LXX ἐπωμίδες) + 10-cubit doorway + 5-cubit shoulder = 20 cubits, while the interior dimensions (40 × 20 cubits, BDB אַמָּה II H520a) match Solomon’s main hall in 1 Kgs 6:2, 17 exactly."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EZK-41-P1",
+      "is_poetry": false,
+      "analytical": "Then he went inside and measured [the] pilaster [jamb] of the doorway: two cubits; and the doorway: six cubits; and [the] width of the doorway: seven cubits.",
+      "literary": "Then he went inside and measured the pilaster of the doorway: two cubits; the entrance: six cubits; and the flanking width of the doorway: seven cubits.",
+      "dynamic": "Then he went inside by himself and measured the inner doorway: its pilasters were two cubits thick, the entrance opening was six cubits wide, and the flanking walls on either side of the doorway were seven cubits wide.",
+      "exegetical_note": "Crucial priestly detail: the verb shifts from Hiphil וַיְבִיאֵנִי (‘he brought me’, v. 1) to Qal וּבָא לִפְנִימָה (‘he went inside’, פְּנִימָה H6441, 13× OT / 3× EZK) because even Ezekiel the priest remains outside the Most Holy Place! MT gives the partition wall thickness as 2 cubits (אֵיל־הַפֶּתַח, BDB אַיִל II H352b), the opening as 6 cubits, and concisely states וְרֹחַב הַפֶּתַח שֶׁבַע אַמּוֹת (‘the width of the doorway: seven cubits’); Swete LXX makes the 20-cubit geometry explicit by reading τὰς ἐπωμίδας τοῦ θυρώματος πηχῶν ἑπτὰ ἔνθεν καὶ πηχῶν ἑπτὰ ἔνθεν (‘the flanking side walls of the doorway: seven cubits on this side and seven cubits on that side’: 7 + 6 + 7 = 20 cubits)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EZK-41-P1",
+      "is_poetry": false,
+      "analytical": "And he measured its length: twenty cubits, and width: twenty cubits, facing the main-hall [temple]; and he said to me, “This [is] [the] Holy of Holies.”",
+      "literary": "He measured its length as twenty cubits and its width as twenty cubits, beyond the main hall. And he said to me, “This is the Most Holy Place.”",
+      "dynamic": "He measured the inner room: twenty cubits long and twenty cubits wide, extending directly beyond the main hall. Then he told me, “This is the Most Holy Place.”",
+      "exegetical_note": "Dimensions of the inner sanctuary (20 × 20 cubits, matching Solomon’s inner sanctuary cube in 1 Kgs 6:20; note Swete LXX errs by reading πηχῶν τεσσεράκοντα ‘forty cubits’ for the length) culminate in the guide’s solemn declaration זֶה קֹדֶשׁ הַקֳּדָשִׁים (‘This is the Holy of Holies / Most Holy Place’, superlative construct of קֹדֶשׁ H6944; Swete LXX Τοῦτο τὸ ἅγιον τῶν ἁγίων). Remarkably, Ezekiel’s Most Holy Place contains no Ark of the Covenant, preparing directly for Yahweh’s personal enthronement in 43:7."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EZK-41-P2",
+      "is_poetry": false,
+      "analytical": "Then he measured [the] wall of the house: six cubits, and [the] width of the side-room [rib]: four cubits, round-about, round-about to the house round-about.",
+      "literary": "Then he measured the wall of the temple: six cubits thick; and the width of the side chambers was four cubits all around the temple.",
+      "dynamic": "Next he measured the outer wall of the temple itself—it was six cubits thick—and the width of the side rooms running all around the temple was four cubits.",
+      "exegetical_note": "Moves outward from the interior halls to the surrounding annex of side rooms (הַצֵּלָע, H6763, literally ‘rib / side chamber’, 41× OT / 11× EZK; compare 1 Kgs 6:5–6), set against a massive 6-cubit main wall (קִיר־הַבַּיִת, BDB קִיר I H7023). WLC preserves a paseq at סָבִיב ׀ סָבִיב; Swete LXX simplifies the threefold Hebrew סָבִיב to a single κυκλόθεν."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EZK-41-P2",
+      "is_poetry": false,
+      "analytical": "And the side-rooms [were] side-room over side-room, three and thirty times; and [they were] entering into the wall which [belonged] to the house for the side-rooms round-about, round-about, to be supported [held-fast], and not be supported [held-fast] in [the] wall of the house.",
+      "literary": "The side chambers were arranged one above another in three stories, thirty to a story. There were ledges all around the outer wall of the temple for the side chambers to rest on, so that they were not embedded in the wall of the temple itself.",
+      "dynamic": "These side rooms rose in three stories, one directly above the other, with thirty rooms on each floor. Supports built into the outside wall held up the side rooms all around, so that none of their beams cut into the main wall of the temple itself.",
+      "exegetical_note": "Describes ninety peripheral service/storage rooms arranged in three stacked tiers of thirty (שָׁלוֹשׁ וּשְׁלֹשִׁים פְּעָמִים, literally ‘three and thirty times’; Swete LXX τριάκοντα τρὶς δίς). Just as in Solomon’s temple (1 Kgs 6:6), stepped outer wall ledges allowed floor beams to be supported (אֲחוּזִים, Qal passive participle of אָחַז H270) without boring into the sacred interior wall itself (בְּקִיר הַבָּיִת). WLC preserves a paseq at סָבִיב ׀ סָבִיב."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EZK-41-P2",
+      "is_poetry": false,
+      "analytical": "And it widened and went-around upward, ever-upward, for the side-rooms, for [the] surrounding-structure of the house [went] upward, ever-upward, round-about, round-about to the house; therefore [there was] width to the house upward, and thus [from] the lowest [story] one goes-up to the highest by the middle.",
+      "literary": "The side chambers became wider as they rose higher from story to story, because the stepped wall around the temple narrowed as it ascended all around the building. Thus the upper levels of the structure grew wider, and one climbed from the lowest story through the middle up to the highest.",
+      "dynamic": "As the side rooms rose higher from floor to floor, they became wider, because the temple wall stepped inward all the way around as it went up. That gave the upper stories greater interior width, and a stairway led from the ground floor up through the middle floor to the top story.",
+      "exegetical_note": "Explains the stepped-offset masonry (compare 1 Kgs 6:6, 8): as the main temple wall grew thinner by 1 cubit per floor, the side rooms correspondingly widened upward (וְרָחֲבָה וְנָסְבָה לְמַעְלָה לְמַעְלָה). Features the OT hapax legomenon מוּסָב (‘surrounding structure / stepped offset’, H4141, 1× OT / 1× EZK), three story adjectives (תַּחְתּוֹן H8481, 13× OT / 6× EZK; BDB עֶלְיוֹן I H5945a; תִּיכוֹן H8484, 11× OT / 3× EZK), and a paseq at סָבִיב ׀ סָבִיב. Swete LXX clarifies the ascent as ἐκ τῶν κάτωθεν ἀναβαίνωσιν ἐπὶ τὰ ὑπερῷα καὶ ἐκ τῶν γεισῶν ἐπὶ τὰ τριώροφα (‘from the lower ones they ascend to the upper stories, and from the ledges to the third story’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EZK-41-P2",
+      "is_poetry": false,
+      "analytical": "And I saw for the house a raised-height round-about, round-about—[the] foundations of the side-rooms [were] a full reed, six cubits to [the] joint [full-cubit].",
+      "literary": "I also observed a raised podium beneath the temple all around; the foundations of the side chambers stood a full reed high, six long cubits.",
+      "dynamic": "I also saw that the entire temple rested on a raised stone platform running all the way around it; the foundations of the side rooms rose to a full reed—six long cubits high.",
+      "exegetical_note": "Introduces the temple’s elevated podium (גֹּבַהּ H1363, 17× OT / 6× EZK; with paseq at סָבִיב ׀ סָבִיב) and ch. 41’s first Masoretic Ketiv/Qere: Ketiv מיסדות (H4328) vs. Qere מוּסְדוֹת (‘foundations’, מוּסָדָה H4145, occurring strictly 2× in the OT: Isa 30:32 and Ezek 41:8); primary tiers follow Qere. The closing noun אַצִּילָה (אַצִּיל H679, 3× OT / 2× EZK: 13:18; 41:8; also Jer 38:12 ‘joint/armpit’) here denotes a full-jointed/long cubit (matching 40:5). Swete LXX curiously transliterates the opening clause as καὶ τὸ θραὲλ τοῦ οἴκου."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EZK-41-P2",
+      "is_poetry": false,
+      "analytical": "[The] width of the wall which [belonged] to the side-room on the outside [was] five cubits, and [there was] what was left-open [along] [the] house of side-rooms which [belonged] to the house;",
+      "literary": "The thickness of the outer wall of the side chambers was five cubits, and there was an open terrace beside the side chambers that belonged to the temple.",
+      "dynamic": "The outer wall of the side rooms was five cubits thick, and beyond it lay an open terrace running along the side-room structure of the temple.",
+      "exegetical_note": "Gives the 5-cubit exterior wall thickness of the side-chamber annex and introduces הַמֻּנָּח (Hophal passive participle of יָנַח H3240, ‘what is left open / free space / terrace’, recurring in v. 11; Swete LXX τὰ ἀπόλοιπα ‘the remaining space’). Syntactically, v. 9b connects smoothly to v. 10 in measuring the open interval between the temple annex and the priestly chambers."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EZK-41-P2",
+      "is_poetry": false,
+      "analytical": "and between the chambers [was] a width of twenty cubits round-about to the house, round-about, on every-side.",
+      "literary": "Between this and the priestly chambers was an open space twenty cubits wide all around the temple.",
+      "dynamic": "Between that terrace and the priests’ chambers was an open space twenty cubits wide all around the temple.",
+      "exegetical_note": "Specifies the 20-cubit open separation between the temple’s side-chamber terrace (v. 9) and the flanking priestly chambers (הַלְּשָׁכוֹת H3957, detailed in 42:1–14; Swete LXX τῶν ἐξεδρῶν), completing the 100-cubit north-south sanctuary precinct width (compare v. 14). WLC includes a paseq at סָבִיב ׀ סָבִיב."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EZK-41-P2",
+      "is_poetry": false,
+      "analytical": "And [the] doorway of the side-room [opened] toward the open-space: one doorway toward the north and one doorway to the south; and [the] width of [the] place of the open-space [was] five cubits round-about, round-about.",
+      "literary": "The doorways of the side chambers opened onto the terrace—one doorway on the north and one doorway on the south—and the width of the terrace was five cubits all around.",
+      "dynamic": "The doorways of the side rooms opened out onto the terrace—one entrance on the north side and one on the south—and the terrace itself was five cubits wide all the way around.",
+      "exegetical_note": "Completes the exact 100-cubit north-south budget of the inner temple zone: 20 cubits interior hall + 12 cubits main walls (2 × 6) + 8 cubits side rooms (2 × 4) + 10 cubits outer side walls (2 × 5) + 10 cubits open terraces (2 × 5) = 60 cubits total temple podium width, plus 40 cubits of open yards (2 × 20, v. 10) = 100 cubits! WLC preserves a paseq at סָבִיב ׀ סָבִיב; Swete LXX renders מְקוֹם הַמֻּנָּח (‘place of the open space’) as τοῦ φωτὸς τοῦ ἀπολοίπου (‘of the open light-space’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EZK-41-P3",
+      "is_poetry": false,
+      "analytical": "And the building [structure] which [was] facing the restricted-yard on [the] side toward the west [sea] [was] a width of seventy cubits, and [the] wall of the building [was] five cubits width round-about, round-about, and its length [was] ninety cubits.",
+      "literary": "The building facing the restricted yard on the west side was seventy cubits wide; the wall of the building was five cubits thick all around, and its length was ninety cubits.",
+      "dynamic": "The building standing behind the temple on the western side of the restricted yard was seventy cubits wide and ninety cubits long inside, with an outer wall five cubits thick all the way around.",
+      "exegetical_note": "Describes the monumental rear western building (הַבִּנְיָן H1146, occurring strictly 7× in the OT, all seven in Ezek 40–42; Swete LXX τὸ αἰθρίζον / τοῦ διορίζοντος) situated west (דֶּרֶךְ־הַיָּם ‘toward the sea’) of הַגִּזְרָה (‘the separated / restricted yard’, H1508, 8× OT / 7× EZK; outside Ezekiel only Lam 4:7). Including its 5-cubit enclosing walls on every side (with paseq at סָבִיב ׀ סָבִיב), its exterior footprint is 80 × 100 cubits."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EZK-41-P3",
+      "is_poetry": false,
+      "analytical": "And he measured the house: length a hundred cubits; and the restricted-yard and the building and its walls: length a hundred cubits.",
+      "literary": "Then he measured the temple: it was a hundred cubits long; and the restricted yard together with the western building and its walls also measured a hundred cubits long.",
+      "dynamic": "Then he measured the entire temple complex: the temple itself was a hundred cubits long, and the restricted yard together with the western building and its walls also totaled a hundred cubits long.",
+      "exegetical_note": "Confirms the symmetrical 100-cubit east-west modules of the sanctuary core: the temple building (100 cubits) plus the western restricted yard (20 cubits) and western structure including its front and rear 5-cubit walls (5 + 70 + 5 = 80 cubits; 20 + 80 = 100 cubits!). Features the OT hapax legomenon בִּנְיָה (‘structure/building’, H1140, 1× OT / 1× EZK), a feminine doublet of בִּנְיָן (v. 12). Note Swete LXX renders הַבִּנְיָה plural as τὰ διορίζοντα (‘the dividing structures’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EZK-41-P3",
+      "is_poetry": false,
+      "analytical": "And [the] width of [the] front of the house and the restricted-yard to the east [was] a hundred cubits.",
+      "literary": "And the width of the front of the temple, including the restricted yard on the east, was a hundred cubits.",
+      "dynamic": "Likewise, the eastern front of the temple together with the restricted yard measured a hundred cubits wide.",
+      "exegetical_note": "Confirms that the sanctuary and its surrounding restricted yard form an exact 100 × 100 cubit sacred square (mirroring the 100 × 100 cubit inner court immediately east of it in 40:47)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EZK-41-P3",
+      "is_poetry": false,
+      "analytical": "And he measured [the] length of the building facing the restricted-yard which [was] behind it, and its galleries on this-side and on that-side: a hundred cubits—along-with the inner main-hall [temple] and [the] vestibules [porches] of the court.",
+      "literary": "He also measured the length of the building facing the restricted yard behind it, with its galleries on either side: a hundred cubits. Now the inner main hall and the vestibules of the court,",
+      "dynamic": "He also measured the length of the building behind the restricted yard, including its galleries on both sides: it totaled a hundred cubits. Inside the inner main hall and the vestibules facing the courtyard,",
+      "exegetical_note": "Completes the 100-cubit exterior length of the western building (5 + 90 + 5 = 100 cubits) and introduces ch. 41’s second and final Masoretic Ketiv/Qere pair: Ketiv ואתוקיהא (H862a) vs. Qere וְאַתִּיקֶיהָא (‘and its galleries’, אַתִּיק H862b, occurring strictly 5× in the entire OT, all five in Ezek 41–42, here preserving a rare Aramaicized 3fs suffix -הָא); primary tiers follow Qere. The closing clause וְהַהֵיכָל הַפְּנִימִי וְאֻלַמֵּי הֶחָצֵר leads directly into the paneling description of v. 16 (Swete LXX completes v. 15 by supplying πεφατνωμένα ‘were paneled’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EZK-41-P4",
+      "is_poetry": false,
+      "analytical": "the thresholds and the narrowed [recessed] windows and the galleries round-about for [the] three of them, opposite the threshold, [were] paneling of wood round-about, round-about—and [from] the floor [ground] to the windows, and the windows [were] covered;",
+      "literary": "the thresholds, the recessed windows, and the galleries all around the three stories opposite the threshold were paneled with wood all around, from the floor up to the windows, and the windows were latticed,",
+      "dynamic": "the thresholds, the narrow recessed windows, and the galleries running around all three stories opposite the threshold were paneled in wood on every side, from the floor all the way up to the covered windows,",
+      "exegetical_note": "Describes the continuous timber wainscot using the OT hapax legomenon שָׁחִיף (‘paneled / wainscoted’, H7824, 1× OT / 1× EZK; paired with עֵץ ‘wood’, Swete LXX ἐξυλωμένα ‘wood-paneled’), alongside BDB סַף II (H5592b ‘threshold’), חַלּוֹנִים אֲטֻמוֹת (‘recessed windows’, אָטַם H331, 8× OT / 3× EZK: 40:16; 41:16, 26), and מְכֻסּוֹת (‘covered / latticed’, Pual of BDB כָּסָה I H3680; Swete LXX ἀναπτυσσόμεναι τρισσῶς ‘folding threefold’). WLC marks two paseqs here: סָבִיב ׀ לִשְׁלָשְׁתָּם and סָבִיב ׀ סָבִיב. Note הָאָרֶץ (‘the ground/floor’) matches 1 Kgs 6:15."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EZK-41-P4",
+      "is_poetry": false,
+      "analytical": "up to above the doorway, and to the inner house and to the outside, and on all the wall round-about, round-about, in the inner [room] and in the outer, [by] measurements.",
+      "literary": "extending to the space above the entrance, both in the inner room and on the outside, and along every wall all around, inside and out, according to measured proportions.",
+      "dynamic": "reaching up above the doorway, both in the inner room and on the outer walls, carefully measured all the way around inside and out.",
+      "exegetical_note": "Traces the wood-paneled zone above the doorway (עַל־מֵעַל הַפֶּתַח) throughout both the inner sanctuary (בַּפְּנִימִי) and the outer main hall (בַּחִיצוֹן, H2435, 25× OT / 18× EZK), laid out to exact proportions (מִדּוֹת, BDB מִדָּה I H4060a; absent at the close of Swete LXX v. 17). WLC includes a paseq at סָבִיב ׀ סָבִיב."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EZK-41-P4",
+      "is_poetry": false,
+      "analytical": "And [it was] carved [made] [with] cherubim and palm-trees, and a palm-tree between cherub and cherub; and two faces [belonged] to [each] cherub:",
+      "literary": "On them were carved cherubim and palm trees, a palm tree between each pair of cherubim. Each cherub had two faces:",
+      "dynamic": "All the walls were carved with cherubim and palm trees, with a palm tree alternating between every two cherubim. Each cherub had two faces:",
+      "exegetical_note": "Introduces the Edenic temple iconography of cherubim (כְּרוּבִים H3742) alternating with carved palm trees (תִּמֹרִים H8561, 19× OT / 13× EZK; compare Solomon’s temple in 1 Kgs 6:29, 32, 35 and the garden-sanctuary imagery of Gen 3:24). Unlike the four-faced throne-chariot cherubim of 1:6, 10 and 10:14, these wall-relief cherubim display two faces in profile (וּשְׁנַיִם פָּנִים לַכְּרוּב; Swete LXX δύο πρόσωπα τῷ χερούβ)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EZK-41-P4",
+      "is_poetry": false,
+      "analytical": "and a face of a human toward the palm-tree on this-side, and a face of a young-lion toward the palm-tree on that-side—carved [made] on all the house round-about, round-about.",
+      "literary": "a human face turned toward the palm tree on one side, and the face of a young lion turned toward the palm tree on the other side. They were carved all around the entire temple.",
+      "dynamic": "a human face looking toward the palm tree on one side, and the face of a young lion looking toward the palm tree on the other side. This pattern was carved around the entire temple interior.",
+      "exegetical_note": "Selects the two royal/guardian visages from the four-faced cherubim of 1:10—human wisdom (פְנֵי אָדָם) and leonine majesty (פְנֵי־כְפִיר, כְּפִיר H3715a ‘young lion’, 31× OT / 7× EZK; base H3715 32× incl. Neh 6:2 H3715b ‘villages’)—facing opposite palms in unbroken relief around the walls (with paseq at סָבִיב ׀ סָבִיב; Swete LXX διαγεγλυμμένος ὁ οἶκος κυκλόθεν)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EZK-41-P4",
+      "is_poetry": false,
+      "analytical": "From the floor [ground] to above the doorway the cherubim and the palm-trees [were] carved [made], and [on] [the] wall of the main-hall [temple].",
+      "literary": "From the floor to above the entrance, the cherubim and the palm trees were carved on the wall of the main hall.",
+      "dynamic": "From the floor up to the space above the entrance, cherubim and palm trees were carved across the wall of the main hall.",
+      "exegetical_note": "Houses one of the fifteen celebrated Masoretic puncta extraordinaria (WLC note n=4; one of only two in Ezekiel alongside 46:22!): superior dots stand over every letter of the final word הַׄהֵׄיׄכָׄלׄ (‘the main hall’), signaling ancient scribal suspicion that וְקִיר הַהֵיכָל (‘and the wall of the main hall’) was a dittographic gloss or originally belonged at the head of v. 21. Tellingly, Swete LXX omits וְקִיר הַהֵיכָל completely here, ending v. 20 at οἱ φοίνικες διαγεγλυμμένοι."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EZK-41-P4",
+      "is_poetry": false,
+      "analytical": "[As for] the main-hall [temple], [its] doorpost [was] squared; and [as for] [the] front of the sanctuary, the appearance [was] like the [same] appearance.",
+      "literary": "The doorposts of the main hall were squared, and in front of the sanctuary was an appearance like the same appearance.",
+      "dynamic": "The main hall had square doorposts, and in front of the inner sanctuary stood something with a similar appearance.",
+      "exegetical_note": "Notes the squared doorposts (מְזוּזַת רְבֻעָה, מְזוּזָה H4201, 19× OT / 6× EZK + Pual/Qal passive participle of רָבַע H7251, 12× OT / 4× EZK; contrast Solomon’s pentagonal olive-wood doorframes in 1 Kgs 6:31). The terse closing phrase וּפְנֵי הַקֹּדֶשׁ הַמַּרְאֶה כַּמַּרְאֶה (‘and before the sanctuary, the appearance like the appearance’) either equates the inner sanctuary’s doorposts with those of the main hall or transitions directly into the wooden altar-table of v. 22, as Swete LXX construes it across vv. 21–22a: κατὰ πρόσωπον τῶν ἁγίων ὅρασις ὡς ὄψις θυσιαστηρίου ξυλίνου (‘before the holy place, a sight like the appearance of a wooden altar’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EZK-41-P4",
+      "is_poetry": false,
+      "analytical": "The altar [was] wood, three cubits high and its length two cubits, and its corners [belonged] to it, and its length and its walls [were] wood; and he spoke to me, “This [is] the table which [is] before YHWH.”",
+      "literary": "There was an altar of wood, three cubits high and two cubits long; its corners, base, and walls were built of wood. And he said to me, “This is the table that stands before Yahweh.”",
+      "dynamic": "There was a wooden altar, three cubits high and two cubits long, with its corners, its base, and its sides all made of wood. He said to me, “This is the table set before Yahweh.”",
+      "exegetical_note": "The theological focal point of ch. 41—containing the chapter’s sole Tetragrammaton יְהוָה (H3068)! Remarkably, Ezekiel’s Holy Place contains no lampstand and no separate incense altar, but a single larger wooden altar (הַמִּזְבֵּחַ עֵץ, 3 × 2 cubits vs. Exod 30:2’s 2 × 1 × 1 cubits) explicitly named הַשֻּׁלְחָן אֲשֶׁר לִפְנֵי יְהוָה (‘the table that is before Yahweh’, fusing altar and bread-of-the-Presence table; compare 44:16; Mal 1:7, 12). Text-critical note: MT reads וּמִקְצֹעוֹתָיו לוֹ וְאָרְכּוֹ (‘and its corners [מַקְצוֹעַ H4740, 12× OT / 5× EZK] belonged to it, and its length’), whereas Swete LXX supplies the missing width (καὶ τὸ εὖρος πηχῶν δύο ‘and the width two cubits’) and reads καὶ κέρατα εἶχεν, καὶ ἡ βάσις αὐτοῦ (‘and it had horns, and its base’, reflecting אַדְנוֹ/כַּנּוֹ rather than repeated אָרְכּוֹ; OLV/ODV adopt ‘base’ contextually while OAV preserves MT’s repeated ‘length’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EZK-41-P4",
+      "is_poetry": false,
+      "analytical": "And two doors [belonged] to the main-hall [temple] and to the sanctuary.",
+      "literary": "The main hall and the inner sanctuary each had double doors.",
+      "dynamic": "Both the main hall and the Most Holy Place had double doors.",
+      "exegetical_note": "The briefest verse in Ezekiel (four Hebrew tokens: וּשְׁתַּיִם דְּלָתוֹת לַהֵיכָל וְלַקֹּדֶשׁ), noting double-door entries for both the outer main hall and the inner sanctuary (compare 1 Kgs 6:31–35). Swete LXX shifts the first half (καὶ δύο θυρώματα τῷ ναῷ) onto the end of v. 22, leaving only καὶ δύο θυρώματα τῷ ἁγίῳ in v. 23."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EZK-41-P4",
+      "is_poetry": false,
+      "analytical": "And two doors [leaves] [belonged] to the doors—two turning [swinging] leaves: two for [the] one door and two leaves for the other.",
+      "literary": "Each of the doors had two swinging leaves—two leaves for one door and two leaves for the other.",
+      "dynamic": "Each double door consisted of two hinged folding panels—two leaves for the one door and two leaves for the other.",
+      "exegetical_note": "Details the bi-fold construction of each portal using Hophal participle מוּסַבּוֹת (‘turning / swinging / hinged’, H4142, 4× OT / 1× EZK; Swete LXX τοῖς στροφωτοῖς ‘pivoting’), matching Solomon’s folding cypress doors in 1 Kgs 6:34."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EZK-41-P4",
+      "is_poetry": false,
+      "analytical": "And carved [made] upon them—upon [the] doors of the main-hall [temple]—[were] cherubim and palm-trees, just-as [those] carved [made] for the walls; and a canopy [thick-beam] of wood [was] upon [the] front of the vestibule [porch] on the outside.",
+      "literary": "Carved on the doors of the main hall were cherubim and palm trees like those carved on the walls, and a wooden canopy stood across the outside front of the vestibule.",
+      "dynamic": "Cherubim and palm trees were carved on the doors of the main hall just like those on the walls, and a thick wooden canopy projected across the exterior front of the vestibule.",
+      "exegetical_note": "Extends the cherubim-and-palm iconography onto the temple doors (note feminine singular passive participle וַעֲשׂוּיָה agreeing collectively) and adds a projecting wooden overhang or thick threshold beam at the exterior vestibule facade: עָב עֵץ (BDB עָב I H5646, ‘projecting roof / canopy / thick beam’, occurring strictly 3× in the OT: 1 Kgs 7:6 and Ezek 41:25, 26; distinct from עָב II H5645 ‘cloud’; Swete LXX σπουδαῖα ξύλα ‘fine/massive timbers’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EZK-41-P4",
+      "is_poetry": false,
+      "analytical": "And narrowed [recessed] windows and palm-trees [were] on this-side and on that-side on [the] side-walls [shoulders] of the vestibule [porch], and [the] side-rooms of the house and the canopies [overhangs].",
+      "literary": "There were recessed windows and carved palm trees on either side along the side walls of the vestibule, as well as on the side chambers of the temple and the canopies.",
+      "dynamic": "There were narrow recessed windows and carved palm trees on both sides along the flanking walls of the vestibule, and likewise along the side rooms of the temple and the overhanging canopies.",
+      "exegetical_note": "Closes the interior temple blueprint by linking the vestibule’s recessed windows (חַלּוֹנִים אֲטֻמוֹת, H331) and palm-tree reliefs (תִּמֹרִים H8561) with the side chambers (צַלְעוֹת H6763) and projecting overhangs (וְהָעֻבִּים, plural of BDB עָב I H5646). Swete LXX closes differently, translating τὰ πλευρὰ τοῦ οἴκου ἐζυγωμένα (‘the sides of the house yoked/joined together’)."
+    }
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 106,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-106-P1",
+      "title": "Call to Praise and Personal Prayer for Covenant Favor",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "PSA-106-P2",
+      "title": "Confession of Sin and Deliverance at the Sea of Reeds",
+      "start_verse": 6,
+      "end_verse": 12
+    },
+    {
+      "id": "PSA-106-P3",
+      "title": "Wilderness Rebellions: Craving, Dathan and Abiram, and the Golden Calf",
+      "start_verse": 13,
+      "end_verse": 23
+    },
+    {
+      "id": "PSA-106-P4",
+      "title": "Spurning the Land, Baal of Peor, and Meribah",
+      "start_verse": 24,
+      "end_verse": 33
+    },
+    {
+      "id": "PSA-106-P5",
+      "title": "Idolatry in Canaan, Judgment, and Yahweh’s Compassionate Mercy",
+      "start_verse": 34,
+      "end_verse": 46
+    },
+    {
+      "id": "PSA-106-P6",
+      "title": "Prayer for Regathering and Closing Doxology of Book IV",
+      "start_verse": 47,
+      "end_verse": 48
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-106-P1",
+      "is_poetry": true,
+      "analytical": "Praise Yah!\nGive-thanks to YHWH, for [he is] good,\nfor to everlasting [is] his steadfast-love.",
+      "literary": "Praise Yah!\nGive thanks to Yahweh, for he is good,\nfor his steadfast love endures forever.",
+      "dynamic": "Hallelujah!\nGive thanks to Yahweh, for he is good;\nhis steadfast love endures forever.",
+      "exegetical_note": "Masoretic paragraph start; Category C untitled penitential-historical psalm closing Book IV of the Psalter (MT 106:1–48 = EV 106:1–48 1:1; Swete 105:1–48 aligns 1:1 with MT). Chapter 106 overview: 48 poetic verses (331 WLC tokens), 9 occurrences of H3068 יְהוָה (vv. 1, 2, 4, 16, 25, 34, 40, 47, 48), 2 occurrences of H3050 יָהּ (vv. 1, 48—framing the psalm as a liturgical inclusio!), and 1 Masoretic Ketiv/Qere pair (v. 45). First of 9 occurrences of H3068 יְהוָה and first of 2 occurrences of H3050 יָהּ in ch. 106. Unique WLC textual note: Ps 106:1 carries the sole exegesis note in the entire Book of Psalms (‘A single word in the text has been divided for exegesis’): Codex L writes הַלְלוּיָהּ as a single undivided word (followed by a Masoretic paseq), which WLC/OSHB splits into Piel imperative הַלְלוּ (BDB הָלַל II ‘praise,’ H1984—not ‘shine’) + H3050 יָהּ (‘Praise Yah!’ in OAV/OLV; ‘Hallelujah!’ in ODV). Colon 2–3 is the foundational liturgical thanksgiving refrain adapted in 1 Chr 16:34 (which omits הַלְלוּ יָהּ) and echoed in Pss 107:1; 118:1; 136:1. Two OSHB gloss traps disambiguated via BDB: Hiphil הוֹדוּ (יָדָה, ‘give thanks,’ H3034—not ‘throw’) and חַסְדּוֹ (BDB חֶסֶד I, ‘steadfast love, covenant loyalty,’ H2617—never homograph חֶסֶד II ‘shame’). Swete 105:1: Ἁλληλουιά. Ἐξομολογεῖσθε τῷ κυρίῳ, ὅτι χρηστός, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-106-P1",
+      "is_poetry": true,
+      "analytical": "Who can utter [the] mighty-deeds of YHWH,\n[or] make-heard all his praise?",
+      "literary": "Who can speak forth Yahweh’s mighty acts,\nor make heard all his praise?",
+      "dynamic": "Who can recount all the mighty acts of Yahweh,\nor proclaim all the praise he deserves?",
+      "exegetical_note": "MT 106:2 = EV 106:2; Swete 105:2 (τίς λαλήσει τὰς δυναστείας τοῦ κυρίου, ἀκουστὰς ποιήσει πάσας τὰς αἰνέσεις αὐτοῦ;). Second of 9 occurrences of H3068 יְהוָה in ch. 106. Severe OSHB homograph trap disambiguated via BDB: Piel yiqtol יְמַלֵּל is BDB מָלַל I (‘speak, utter, declare,’ H4448—never homograph מָלַל II ‘rub, scrape’!). Pairs feminine plural גְּבוּרוֹת (‘mighty deeds / acts of valor,’ H1369) with Hiphil יַשְׁמִיעַ (שָׁמַע, ‘cause to be heard, proclaim,’ H8085) + כָּל־תְּהִלָּתוֹ (‘all his praise,’ H8416)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-106-P1",
+      "is_poetry": true,
+      "analytical": "Blessed [are] those-keeping justice,\n[the] one-doing righteousness in every time.",
+      "literary": "Blessed are those who keep justice,\nwho act with righteousness in every season.",
+      "dynamic": "Blessed are those who uphold justice,\nwho continually do what is right.",
+      "exegetical_note": "MT 106:3 = EV 106:3; Swete 105:3 (μακάριοι οἱ φυλάσσοντες κρίσιν καὶ ποιοῦντες δικαιοσύνην ἐν παντὶ καιρῷ.). Wisdom beatitude (אַשְׁרֵי, ‘blessed, flourishing,’ H835; echoing Ps 1:1) linking straight back to the ethical climax of Ps 105:45. Notice MT’s poetic shift from plural construct participle שֹׁמְרֵי מִשְׁפָּט (‘those who keep justice,’ H8104 + H4941) to collective singular participle עֹשֵׂה צְדָקָה (‘the one who does righteousness,’ H6213 + H6666); Swete 105:3 harmonizes both to plural (οἱ φυλάσσοντες ... καὶ ποιοῦντες)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-106-P1",
+      "is_poetry": true,
+      "analytical": "Remember me, YHWH, in [the] favor of your people;\nvisit [attend-to] me in your salvation,",
+      "literary": "Remember me, Yahweh, with the favor of your people;\nvisit me with your salvation,",
+      "dynamic": "Remember me, Yahweh, when you show favor to your people;\ncome to my aid with your salvation,",
+      "exegetical_note": "MT 106:4 = EV 106:4; Swete 105:4 (μνήσθητι ἡμῶν, Κύριε, ἐν τῇ εὐδοκίᾳ τοῦ λαοῦ σου, ἐπίσκεψαι ἡμᾶς ἐν τῷ σωτηρίῳ σου,). Third of 9 occurrences of H3068 יְהוָה in ch. 106. Notable MT vs. LXX number variant: MT employs intimate 1cs imperatives זָכְרֵנִי (‘remember me,’ H2142) and פָּקְדֵנִי (‘visit / attend to me,’ H6485), voicing the individual worshiper’s longing to share in Israel’s restoration, whereas Swete 105:4 harmonizes to 1cp plural (μνήσθητι ἡμῶν ... ἐπίσκεψαι ἡμᾶς) to match the communal confession of v. 6 and petition of v. 47. Primary tiers faithfully preserve MT’s 1cs singular."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-106-P1",
+      "is_poetry": true,
+      "analytical": "to see [look-upon] the goodness of your chosen-ones,\nto rejoice in [the] gladness of your nation,\nto boast [glory] with your inheritance.",
+      "literary": "that I may behold the well-being of your chosen ones,\ndelight in the joy of your nation,\nand exult together with your inheritance.",
+      "dynamic": "that I may witness the prosperity of your chosen ones,\nshare in the joy of your nation,\nand exult alongside your own people.",
+      "exegetical_note": "MT 106:5 = EV 106:5; Swete 105:5 (τοῦ ἰδεῖν ἐν τῇ χρηστότητι τῶν ἐκλεκτῶν σου, τοῦ εὐφρανθῆναι ἐν τῇ εὐφροσύνῃ τοῦ ἔθνους σου, τοῦ ἐπαινεῖσθαι μετὰ τῆς κληρονομίας σου.). WLC marks a Masoretic paseq after לִרְאוֹת; tripartite poetic tricolon built on three coordinated לְ-infinitives construct (לִרְאוֹת בְּ ‘look with joy upon,’ H7200; לִשְׂמֹחַ בְּ ‘rejoice in,’ H8055; Hithpael לְהִתְהַלֵּל עִם ‘glory/boast together with,’ BDB הָלַל II H1984—not ‘shine’). Remarkably, singular גּוֹיֶךָ (‘your nation,’ H1471, elsewhere usually denoting Gentile nations) stands in covenant parallelism with בְּחִירֶיךָ (‘your chosen ones,’ H972) and נַחֲלָתֶךָ (‘your inheritance,’ H5159)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-106-P2",
+      "is_poetry": true,
+      "analytical": "We have sinned with our fathers;\nwe have committed-iniquity, we have acted-wickedly.",
+      "literary": "We have sinned together with our fathers;\nwe have dealt perversely; we have acted wickedly.",
+      "dynamic": "We have sinned along with our ancestors;\nwe have done wrong and lived wickedly.",
+      "exegetical_note": "MT 106:6 = EV 106:6; Swete 105:6 (ἡμάρτομεν μετὰ τῶν πατέρων ἡμῶν, ἠνομήσαμεν, ἠδικήσαμεν·). Pivots sharply from liturgical praise into communal solidarity in guilt. The escalating threefold confession—Qal חָטָאנוּ (‘we have sinned,’ H2398), Hiphil הֶעֱוִינוּ (‘we have twisted/committed iniquity,’ עָוָה H5753), and Hiphil הִרְשָׁעְנוּ (‘we have acted wickedly,’ רָשַׁע H7561)—adapts Solomon’s exilic repentance formula in 1 Kgs 8:47 (חָטָאנוּ וְהֶעֱוִינוּ רָשָׁעְנוּ, with conjunction וְ and Qal רָשָׁעְנוּ) and Dan 9:5 (which shares Hiphil הִרְשַׁעְנוּ)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-106-P2",
+      "is_poetry": true,
+      "analytical": "Our fathers in Egypt did not consider [understand] your wondrous-works;\nthey did not remember [the] abundance of your acts-of-steadfast-love,\nand they rebelled by [the] sea, at [the] Sea of Reeds [Red Sea].",
+      "literary": "Our fathers in Egypt gave no heed to your wondrous works;\nthey did not recall the multitude of your acts of steadfast love,\nand rebelled beside the sea—at the Sea of Reeds.",
+      "dynamic": "When our ancestors were in Egypt, they failed to grasp your wonderful deeds;\nthey did not remember your many acts of steadfast love,\nbut rebelled by the sea—right at the Red Sea.",
+      "exegetical_note": "MT 106:7 = EV 106:7; Swete 105:7 (οἱ πατέρες ἡμῶν ἐν Αἰγύπτῳ οὐ συνῆκαν τὰ θαυμάσιά σου, καὶ οὐκ ἐμνήσθησαν τοῦ πλήθους τοῦ ἐλέους σου, καὶ παρεπίκραναν ἀναβαίνοντες ἐν τῇ ἐρυθρᾷ θαλάσσῃ.). WLC marks a Masoretic paseq after בְמִצְרַיִם; poetic tricolon launching the historical indictment (vv. 7–46). Hiphil הִשְׂכִּילוּ (שָׂכַל, ‘give insightful attention to, comprehend,’ H7919) pairs with plural חֲסָדֶיךָ (‘your acts of steadfast love,’ BDB חֶסֶד I H2617—never ‘shame’). Colon 3 crux: MT reads וַיַּמְרוּ עַל־יָם בְּיַם־סוּף (‘and they rebelled by the sea, at the Sea of Reeds,’ H4784 + H3220 + H5488, recalling Exod 14:11–12; rendered ‘Sea of Reeds’ in OAV/OLV and ‘Red Sea’ in ODV per locked Exod 15:4). Swete 105:7 reads ἀναβαίνοντες ἐν τῇ ἐρυθρᾷ θαλάσσῃ (‘going up at the Red Sea’), reflecting a consonantal reading/vocalization עֹלִים (‘going up’) instead of MT עַל־יָם (‘by the sea’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-106-P2",
+      "is_poetry": true,
+      "analytical": "Yet he saved them for [the] sake of his name,\nto make-known his mighty-power.",
+      "literary": "Yet he delivered them for the sake of his name,\nto display his mighty strength.",
+      "dynamic": "Yet he rescued them for the honor of his name,\nto make his mighty power known.",
+      "exegetical_note": "MT 106:8 = EV 106:8; Swete 105:8 (καὶ ἔσωσεν αὐτοὺς ἕνεκεν τοῦ ὀνόματος αὐτοῦ, τοῦ γνωρίσαι τὴν δυναστείαν αὐτοῦ·). Echoes the sovereign-grace refrain of Ezek 20:9, 14, 22 and Exod 9:16: Yahweh’s deliverance (Hiphil וַיּוֹשִׁיעֵם, יָשַׁע H3467) flows not from Israel’s merit but לְמַעַן שְׁמוֹ (‘for the sake of his name,’ H4616 + H8034) to reveal גְּבוּרָתוֹ (‘his mighty power,’ H1369, linking back to v. 2)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-106-P2",
+      "is_poetry": true,
+      "analytical": "And he rebuked [the] Sea of Reeds, and it dried-up;\nand he led them through the depths as [through] the wilderness.",
+      "literary": "He rebuked the Sea of Reeds, and it ran dry;\nhe guided them across the depths as through a wilderness.",
+      "dynamic": "He rebuked the Red Sea, and it dried up;\nhe led them through the watery depths as easily as through a desert.",
+      "exegetical_note": "MT 106:9 = EV 106:9; Swete 105:9 (καὶ ἐπετίμησεν τῇ ἐρυθρᾷ θαλάσσῃ καὶ ἐξηράνθη, καὶ ὡδήγησεν αὐτοὺς ἐν ἀβύσσῳ ὡς ἐν ἐρήμῳ·). Qal wayyiqtol וַיִּגְעַר (גָּעַר, ‘rebuked,’ H1605; cf. Ps 18:16; 104:7; Nah 1:4) depicts the waters yielding instantly to Yahweh’s royal command. Two OSHB gloss traps disambiguated via BDB: וַיֶּחֱרָב is BDB חָרֵב I (‘be dry, dry up,’ H2717—not חָרֵב II ‘be desolate’), and כַּמִּדְבָּר is מִדְבָּר (‘wilderness, open steppe,’ H4057—not ‘mouth’; echoing Isa 63:13). Plural בַּתְּהֹמוֹת (‘through the depths / abysses,’ H8415; Swete singular ἐν ἀβύσσῳ) recalls Exod 15:5, 8."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-106-P2",
+      "is_poetry": true,
+      "analytical": "And he saved them from [the] hand of [the] hater,\nand redeemed them from [the] hand of [the] enemy.",
+      "literary": "Thus he saved them from the hater’s grasp,\nand redeemed them from the enemy’s hand.",
+      "dynamic": "He saved them from the grasp of those who hated them,\nand redeemed them from the power of their enemy.",
+      "exegetical_note": "MT 106:10 = EV 106:10; Swete 105:10 (καὶ ἔσωσεν αὐτοὺς ἐκ χειρῶν μισούντων, καὶ ἐλυτρώσατο αὐτοὺς ἐκ χειρὸς ἐχθροῦ·). Synonymous bicolon pairing Hiphil וַיּוֹשִׁיעֵם (‘he saved them,’ H3467) with kinsman-redeemer verb וַיִּגְאָלֵם (גָּאַל, ‘he redeemed them,’ H1350; cf. Exod 15:13) and anarthrous collective participles שׂוֹנֵא (‘hater / adversary,’ H8130) // אוֹיֵב (‘enemy,’ H341)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-106-P2",
+      "is_poetry": true,
+      "analytical": "And waters covered their adversaries;\nnot one of them was left.",
+      "literary": "The waters closed over their adversaries;\nnot a single one remained.",
+      "dynamic": "The waters swept over their foes;\nnot a single one of them survived.",
+      "exegetical_note": "MT 106:11 = EV 106:11; Swete 105:11 (καὶ ἐκάλυψεν ὕδωρ τοὺς θλίβοντας αὐτούς, εἷς ἐξ αὐτῶν οὐχ ὑπελείφθη.). Closely echoes Exod 14:28 (‘there did not remain of them even one’). BDB homonym clarification: צָרֵיהֶם is BDB צַר III (‘their adversaries, foes,’ H6862—never OSHB gloss צַר IV ‘pebble, flint’). Niphal Qatal נוֹתָר (יָתַר, ‘remained, was left over,’ H3498) seals Egypt’s defeat."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-106-P2",
+      "is_poetry": true,
+      "analytical": "Then they believed in his words;\nthey sang his praise.",
+      "literary": "Then they put trust in his words,\nand lifted up his praise in song.",
+      "dynamic": "Then they trusted his promises\nand sang his praise.",
+      "exegetical_note": "MT 106:12 = EV 106:12; Swete 105:12 (καὶ ἐπίστευσαν ἐν τοῖς λόγοις αὐτοῦ, καὶ ᾔνεσαν τὴν αἴνεσιν αὐτοῦ.). Concise four-token bicolon summarizing Exod 14:31 (Hiphil וַיַּאֲמִינוּ בְ, אָמַן H539, ‘believed / trusted in’) and the Song of the Sea in Exod 15:1 (poetic preterite yiqtol יָשִׁירוּ, שִׁיר H7891, ‘they sang’). Forms a poignant brief bright spot immediately undercut by v. 13."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-106-P3",
+      "is_poetry": true,
+      "analytical": "They hurried, they forgot his works;\nthey did not wait for his counsel.",
+      "literary": "Yet swiftly they forgot his deeds;\nthey did not wait upon his counsel.",
+      "dynamic": "Yet they quickly forgot what he had done;\nthey refused to wait for his plan.",
+      "exegetical_note": "MT 106:13 = EV 106:13; Swete 105:13 (ἐτάχυναν, ἐπελάθοντο τῶν ἔργων αὐτοῦ, οὐχ ὑπέμειναν τὴν βουλὴν αὐτοῦ·). Asyndetic verbal hendiadys מִהֲרוּ שָׁכְחוּ (literally ‘they hurried, they forgot,’ Piel מָהַר H4116 + Qal שָׁכַח H7911 = ‘they quickly forgot,’ echoing Exod 32:8) exposes the fickleness of Israel’s faith. Piel חִכּוּ (חָכָה, ‘wait patiently for,’ H2442) highlights their refusal to trust Yahweh’s guiding עֵצָה (‘counsel, purpose,’ H6098)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-106-P3",
+      "is_poetry": true,
+      "analytical": "And they craved a craving in the wilderness,\nand tested God in [the] wasteland.",
+      "literary": "They indulged fierce craving in the wilderness,\nand put God to the test in the wasteland.",
+      "dynamic": "In the wilderness they gave in to reckless craving,\nand in the desert they put God to the test.",
+      "exegetical_note": "MT 106:14 = EV 106:14; Swete 105:14 (καὶ ἐπεθύμησαν ἐπιθυμίαν ἐν τῇ ἐρήμῳ, καὶ ἐπείρασαν τὸν θεὸν ἐν ἀνύδρῳ.). Cognate accusative וַיִּתְאַוּוּ תַאֲוָה (Hithpael of אָוָה H183 + noun תַּאֲוָה H8378, ‘craved a craving’) directly echoes the meat-craving incident of Num 11:4, 34 (Kibroth-hattaavah, ‘Graves of Craving’; cf. Ps 78:18, 29–30), echoed in Paul’s warning in 1 Cor 10:6 (εἰς τὸ μὴ εἶναι ἡμᾶς ἐπιθυμητὰς κακῶν, καθὼς κἀκεῖνοι ἐπεθύμησαν). בַּמִּדְבָּר (‘in the wilderness,’ H4057—not ‘mouth’) parallels בִּישִׁימוֹן (‘in the desolate wasteland,’ H3452)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-106-P3",
+      "is_poetry": true,
+      "analytical": "And he gave to them their request,\nand sent wasting-leanness into their soul.",
+      "literary": "So he granted their petition,\nyet sent a wasting sickness into their soul.",
+      "dynamic": "So he granted what they demanded,\nbut sent a wasting affliction upon them.",
+      "exegetical_note": "MT 106:15 = EV 106:15; Swete 105:15 (καὶ ἔδωκεν αὐτοῖς τὸ αἴτημα αὐτῶν, καὶ ἐξαπέστειλεν πλησμονὴν εἰς τὴν ψυχὴν αὐτῶν.). Recalls the plague that struck Israel while the quail meat was still between their teeth (Num 11:33). BDB homonym disambiguation: רָזוֹן is BDB רָזוֹן I (‘leanness, wasting disease,’ H7332—distinct from homograph רָזוֹן II ‘potentate’). Notable MT vs. LXX contrast: Swete 105:15 renders רָזוֹן as πλησμονήν (‘fullness, satiety’—perhaps reading/vocalizing מָזוֹן ‘food’ or reflecting Num 11:20’s loathing of surfeit), whereas MT sharply contrasts answered desire with inward wasting (בְּנַפְשָׁם, ‘in their soul/vital self,’ H5315)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-106-P3",
+      "is_poetry": true,
+      "analytical": "And they were-jealous of Moses in the camp,\nof Aaron, [the] holy-one of YHWH.",
+      "literary": "In the camp they grew envious of Moses,\nand of Aaron, the holy one of Yahweh.",
+      "dynamic": "In the camp they became envious of Moses\nand of Aaron, the one consecrated to Yahweh.",
+      "exegetical_note": "MT 106:16 = EV 106:16; Swete 105:16 (καὶ παρώργισαν Μωυσῆν ἐν τῇ παρεμβολῇ καὶ Ἀαρὼν τὸν ἅγιον Κυρίου·). Fourth of 9 occurrences of H3068 יְהוָה in ch. 106. Recalls the rebellion of Korah, Dathan, and Abiram (Num 16:1–35), though—just as in Deut 11:6—Korah is left unnamed while Dathan and Abiram are cited in v. 17. Piel wayyiqtol וַיְקַנְאוּ (קָנָא, ‘be envious, jealous of,’ H7065; Swete παρώργισαν ‘provoked to anger’) targets Moses and Aaron, uniquely titled קְדוֹשׁ יְהוָה (‘the holy/consecrated one of Yahweh,’ H6918, recalling Num 16:5–7)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-106-P3",
+      "is_poetry": true,
+      "analytical": "[The] earth opened and swallowed-up Dathan,\nand covered over [the] company of Abiram.",
+      "literary": "The earth gaped open and swallowed Dathan,\nburying the band of Abiram.",
+      "dynamic": "The earth split open and swallowed Dathan,\nand buried the followers of Abiram.",
+      "exegetical_note": "MT 106:17 = EV 106:17; Swete 105:17 (ἠνοίχθη ἡ γῆ καὶ κατέπιεν Δαθάν, καὶ ἐκάλυψεν ἐπὶ τὴν συναγωγὴν Ἀβειρών·). Poetic preterite yiqtol תִּפְתַּח (פָּתַח, ‘opened,’ H6605) opens a dramatic narrative pair with wayyiqtols וַתִּבְלַע (‘swallowed up,’ H1104) and Piel וַתְּכַס (‘covered over,’ H3680), summarizing Num 16:31–33 and Deut 11:6."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-106-P3",
+      "is_poetry": true,
+      "analytical": "And a fire burned in their company;\na flame blazed-through [the] wicked.",
+      "literary": "Fire blazed up among their company;\nflame consumed the wicked.",
+      "dynamic": "Fire broke out among their assembly,\nand flames consumed those wicked rebels.",
+      "exegetical_note": "MT 106:18 = EV 106:18; Swete 105:18 (καὶ ἐξεκαύθη πῦρ ἐν τῇ συναγωγῇ αὐτῶν, καὶ φλὸξ κατέφλεξεν ἁμαρτωλούς.). Severe OSHB homograph trap disambiguated via BDB: Qal wayyiqtol וַתִּבְעַר is BDB בָּעַר I (‘burn, blaze, kindle,’ H1197—never homograph בָּעַר II ‘be brutish, stupid’!). Recalls the divine fire that consumed the two hundred and fifty incense-bearing rebels (Num 16:35), pairing אֵשׁ (‘fire,’ H784) with לֶהָבָה (‘flame,’ H3852) and Piel תְּלַהֵט (לָהַט, ‘set ablaze, consume with flame,’ H3857)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PSA-106-P3",
+      "is_poetry": true,
+      "analytical": "They made a calf at Horeb,\nand bowed-down to a molten-image.",
+      "literary": "They crafted a calf at Horeb\nand bowed before a molten image.",
+      "dynamic": "At Horeb they fashioned a calf\nand worshiped a cast metal idol.",
+      "exegetical_note": "MT 106:19 = EV 106:19; Swete 105:19 (καὶ ἐποίησαν μόσχον ἐν Χωρήβ, καὶ προσεκύνησαν τῷ γλυπτῷ·). Recalls the golden calf apostasy at Sinai/Horeb (Exod 32:1–8; Deut 9:8–16; echoed in Stephen’s speech, Acts 7:41 ἐμοσχοποίησαν). Severe OSHB homograph trap disambiguated via BDB: לְמַסֵּכָה is BDB מַסֵּכָה I (‘molten/cast metal image,’ H4541, from נָסַךְ ‘pour out’—never OSHB gloss מַסֵּכָה II ‘woven web, covering’!). Notice poetic preterite yiqtol יַעֲשׂוּ (‘they made,’ H6213) followed by Hishtaphel wayyiqtol וַיִּשְׁתַּחֲווּ (‘and bowed down in worship,’ שָׁחָה H7812)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PSA-106-P3",
+      "is_poetry": true,
+      "analytical": "And they exchanged their glory\nfor [the] likeness of an ox eating grass.",
+      "literary": "They bartered their glory\nfor the form of an ox grazing on grass.",
+      "dynamic": "They traded their glorious God\nfor the statue of a grass-eating ox.",
+      "exegetical_note": "MT 106:20 = EV 106:20; Swete 105:20 (καὶ ἠλλάξαντο τὴν δόξαν αὐτῶν ἐν ὁμοιώματι μόσχου ἔσθοντος χόρτον.). Biting theological satire (echoing Jer 2:11) contrasting Yahweh—Israel’s true glory (כְּבוֹדָם, H3519)—with תַּבְנִית שׁוֹר אֹכֵל עֵשֶׂב (‘the pattern/likeness of a grass-eating ox,’ H8403 + H7794 + H398 + H6212; Swete repeats μόσχου ‘calf’). Note the ancient rabbinic tiqqun sopherim (‘scribal emendation’) tradition suggesting MT כְּבוֹדָם (‘their glory,’ matching Swete τὴν δόξαν αὐτῶν) replaced an original כְּבוֹדִי (‘my glory’) or כְּבוֹדוֹ (‘his glory’) out of reverence. Directly echoed in Paul’s indictment of idolatry in Rom 1:23 (καὶ ἤλλαξαν τὴν δόξαν τοῦ ἀφθάρτου Θεοῦ ἐν ὁμοιώματι εἰκόνος...)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PSA-106-P3",
+      "is_poetry": true,
+      "analytical": "They forgot God their savior,\n[the] doer of great-things in Egypt,",
+      "literary": "They forgot God, their deliverer,\nworker of great wonders in Egypt,",
+      "dynamic": "They forgot God, who had rescued them,\nwho had performed great deeds in Egypt,",
+      "exegetical_note": "MT 106:21 = EV 106:21; Swete 105:21 (ἐπελάθοντο τοῦ θεοῦ τοῦ σώζοντος αὐτούς, τοῦ ποιήσαντος μεγάλα ἐν Αἰγύπτῳ,). Pairs covenant amnesia (שָׁכְחוּ ‘they forgot,’ H7911, echoing v. 13 and Deut 32:18) with two active participles characterizing אֵל (‘God,’ H410): Hiphil מוֹשִׁיעָם (‘their savior / deliverer,’ H3467) and Qal עֹשֶׂה גְדֹלוֹת (‘doer of great deeds,’ H6213 + H1419)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "PSA-106-P3",
+      "is_poetry": true,
+      "analytical": "wondrous-works in [the] land of Ham,\nawesome-deeds by [the] Sea of Reeds.",
+      "literary": "marvels within the land of Ham,\nand fearsome deeds beside the Sea of Reeds.",
+      "dynamic": "miracles in the land of Ham,\nand awesome deeds by the Red Sea.",
+      "exegetical_note": "MT 106:22 = EV 106:22; Swete 105:22 (θαυμαστὰ ἐν γῇ Χὰμ καὶ φοβερὰ ἐπὶ θαλάσσης ἐρυθρᾶς.). Syntactically extends v. 21’s object phrase through two feminine plural Niphal participles: נִפְלָאוֹת (‘wondrous works,’ פָּלָא H6381) in אֶרֶץ חָם (‘the land of Ham’ = Egypt, cf. Ps 105:23, 27) and נוֹרָאוֹת (‘awesome, fear-inspiring deeds,’ יָרֵא H3372) beside יַם־סוּף (‘the Sea of Reeds / Red Sea’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "PSA-106-P3",
+      "is_poetry": true,
+      "analytical": "So he said to destroy them—\nhad not Moses his chosen-one stood in the breach before him,\nto turn-back his wrath from destroying.",
+      "literary": "Therefore he spoke of destroying them—\nhad not Moses, his chosen one, taken his stand in the breach\nto deflect his wrath from wiping them out.",
+      "dynamic": "So he declared that he would wipe them out—\nhad not Moses, his chosen servant, stepped into the breach before him\nto turn back his anger and keep him from destroying them.",
+      "exegetical_note": "MT 106:23 = EV 106:23; Swete 105:23 (καὶ εἶπεν τοῦ ἐξολεθρεῦσαι αὐτούς, εἰ μὴ Μωυσῆς ὁ ἐκλεκτὸς αὐτοῦ ἔστη ἐν τῇ θραύσει ἐνώπιον αὐτοῦ, τοῦ ἀποστρέψαι ἀπὸ θυμοῦ ὀργῆς αὐτοῦ τοῦ μὴ ἐξολεθρεῦσαι.). Tripartite tricolon following Masoretic prosody (ole-weyored / atnach / silluq). Recalls Moses’s bold intercession after the golden calf (Exod 32:10–14; Deut 9:13–20, 25–29) using the military siege metaphor עָמַד בַּפֶּרֶץ (‘stood in the breach [of a shattered city wall],’ H5975 + H6556; cf. Ezek 13:5; 22:30). Contrafactual conjunction לוּלֵי (‘if not, had not,’ H3884) highlights how Moses, בְחִירוֹ (‘his chosen one,’ H972), turned back (Hiphil לְהָשִׁיב, שׁוּב H7725) Yahweh’s burning wrath (חֲמָתוֹ, H2534) from annihilation (Hiphil מֵהַשְׁחִית, שָׁחַת H7843)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "PSA-106-P4",
+      "is_poetry": true,
+      "analytical": "Then they despised [the] land of delight;\nthey did not believe his word.",
+      "literary": "Then they scorned the land of delight;\nthey refused to trust his word.",
+      "dynamic": "Then they spurned the desirable land\nand refused to believe his promise.",
+      "exegetical_note": "MT 106:24 = EV 106:24; Swete 105:24 (καὶ ἐξουδένωσαν γῆν ἐπιθυμητήν, καὶ οὐκ ἐπίστευσαν τῷ λόγῳ αὐτοῦ·). Recalls Israel’s unbelief upon hearing the spies’ report at Kadesh-barnea (Num 14:1–4, 11). Severe OSHB homograph trap disambiguated via BDB: Qal wayyiqtol וַיִּמְאֲסוּ is BDB מָאַס I (‘reject, despise, spurn,’ H3988—never homograph מָאַס II ‘flow, run’!). Phrase אֶרֶץ חֶמְדָּה (‘a land of delight / desirable land,’ H776 + H2532; cf. Jer 3:19; Zech 7:14) contrasts sharply with their unbelief (לֹא־הֶאֱמִינוּ לִדְבָרוֹ, reversing v. 12)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "PSA-106-P4",
+      "is_poetry": true,
+      "analytical": "And they murmured in their tents;\nthey did not listen to [the] voice of YHWH.",
+      "literary": "They grumbled in their tents\nand did not obey the voice of Yahweh.",
+      "dynamic": "They grumbled inside their tents\nand refused to listen to the voice of Yahweh.",
+      "exegetical_note": "MT 106:25 = EV 106:25; Swete 105:25 (καὶ ἐγόγγυσαν ἐν τοῖς σκηνώμασιν αὐτῶν, οὐκ εἰσήκουσαν τῆς φωνῆς Κυρίου.). Fifth of 9 occurrences of H3068 יְהוָה in ch. 106. Direct lexical echo of Deut 1:27 (וַתֵּרָגְנוּ בְאָהֳלֵיכֶם): Niphal wayyiqtol וַיֵּרָגְנוּ (רָגַן, ‘murmured, grumbled rebelliously,’ H7279) pairs with classic Deuteronomic disobedience idiom לֹא שָׁמְעוּ בְּקוֹל יְהוָה (‘did not heed/obey the voice of Yahweh,’ H8085 + H6963)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "PSA-106-P4",
+      "is_poetry": true,
+      "analytical": "So he lifted-up his hand to [against] them,\nto make them fall in the wilderness,",
+      "literary": "So he lifted his hand in an oath against them,\nto bring them down in the wilderness,",
+      "dynamic": "So he raised his hand and swore an oath against them,\nvowing to strike them down in the wilderness,",
+      "exegetical_note": "MT 106:26 = EV 106:26; Swete 105:26 (καὶ ἐπῆρεν τὴν χεῖρα αὐτοῦ αὐτοῖς, τοῦ καταβαλεῖν αὐτοὺς ἐν τῇ ἐρήμῳ,). Idiom נָשָׂא יָדוֹ (‘he lifted up his hand,’ H5375 + H3027) denotes a solemn divine oath (cf. Exod 6:8; Num 14:30; Deut 32:40; Ezek 20:15, 23). Hiphil infinitive construct לְהַפִּיל (נָפַל, ‘to cause to fall,’ H5307) recalls the wilderness death sentence on the Kadesh generation (Num 14:29, 32)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "PSA-106-P4",
+      "is_poetry": true,
+      "analytical": "and to make-fall their seed [offspring] among the nations,\nand to scatter them in the lands.",
+      "literary": "and to bring their offspring low among the nations,\nscattering them across the lands.",
+      "dynamic": "and to cast their descendants down among the nations,\nscattering them across foreign lands.",
+      "exegetical_note": "MT 106:27 = EV 106:27; Swete 105:27 (καὶ τοῦ καταβαλεῖν τὸ σπέρμα αὐτῶν ἐν τοῖς ἔθνεσιν καὶ διασκορπίσαι αὐτοὺς ἐν ταῖς χώραις.). Extends the wilderness oath forward to the exile (cf. Lev 26:33; Deut 28:64; Ezek 20:23). MT repeats Hiphil וּלְהַפִּיל (‘and to make fall,’ נָפַל H5307, supported by Swete τοῦ καταβαλεῖν—whereas Ezek 20:23 reads לְהָפִיץ ‘to disperse’ alongside לְזָרוֹת ‘to scatter/winnow,’ Piel of זָרָה H2219). Primary tiers translate MT faithfully."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "PSA-106-P4",
+      "is_poetry": true,
+      "analytical": "And they yoked-themselves to Baal of Peor,\nand ate sacrifices of [the] dead.",
+      "literary": "Then they bound themselves to Baal of Peor,\nand partook of sacrifices to the dead.",
+      "dynamic": "Then they joined themselves to the worship of Baal of Peor\nand ate sacrifices offered to lifeless gods.",
+      "exegetical_note": "MT 106:28 = EV 106:28; Swete 105:28 (καὶ ἐτελέσθησαν τῷ Βεελφεγώρ, καὶ ἔφαγον θυσίας νεκρῶν·). Recalls the apostasy at Shittim (Num 25:1–5; cf. Hos 9:10; 1 Cor 10:8), echoing verbatim Niphal וַיִּצָּמְדוּ (צָמַד, ‘bound/yoked themselves,’ H6775) to בַּעַל פְּעוֹר (‘Baal of Peor,’ H1187). Phrase זִבְחֵי מֵתִים (‘sacrifices of/to the dead,’ H2077 + Qal participle of מוּת H4191) denotes either offerings to lifeless idols (contrasting with the living God) or Moabite funerary/underworld cultic meals."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "PSA-106-P4",
+      "is_poetry": true,
+      "analytical": "And they provoked-to-anger with their deeds,\nand a plague broke-out among them.",
+      "literary": "They stirred his anger by their deeds,\nand a plague burst out among them.",
+      "dynamic": "They provoked him to anger with their wicked practices,\nand a deadly plague broke out among them.",
+      "exegetical_note": "MT 106:29 = EV 106:29; Swete 105:29 (καὶ παρώξυναν αὐτὸν ἐν τοῖς ἐπιτηδεύμασιν αὐτῶν, καὶ ἐπληθύνθη ἐπ᾽ αὐτοὺς ἡ πτῶσις.). Hiphil wayyiqtol וַיַּכְעִיסוּ (כָּעַס, ‘provoked to anger,’ H3707, with implicit divine object—supplied explicitly by Swete αὐτόν) triggers Qal וַתִּפְרָץ (פָּרַץ, ‘broke out / burst forth,’ H6555; Swete ἐπληθύνθη ‘multiplied’) of the deadly מַגֵּפָה (‘plague / blow,’ H4046, Num 25:8–9)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "PSA-106-P4",
+      "is_poetry": true,
+      "analytical": "Then Phinehas stood-up and intervened [executed-judgment],\nand the plague was restrained.",
+      "literary": "Then Phinehas stood up and executed judgment,\nand the plague was checked.",
+      "dynamic": "But Phinehas stepped forward and intervened,\nand the plague was halted.",
+      "exegetical_note": "MT 106:30 = EV 106:30; Swete 105:30 (καὶ ἔστη Φινεὲς καὶ ἐξιλάσατο, καὶ ἐκόπασεν ἡ θραῦσις·). Parallel to Moses’s standing in the breach (v. 23), Qal וַיַּעֲמֹד (‘stood up,’ H5975) introduces Aaron’s grandson פִּינְחָס (‘Phinehas,’ H6372) and Piel וַיְפַלֵּל (פָּלַל, ‘intervened, mediated, executed judgment,’ H6419—referring to his decisive zeal in Num 25:7–8; note Swete ἐξιλάσατο ‘made atonement,’ echoing Num 25:13 וַיְכַפֵּר!). Niphal וַתֵּעָצַר (עָצַר, ‘was restrained, stayed,’ H6113) echoes Num 25:8 verbatim."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "PSA-106-P4",
+      "is_poetry": true,
+      "analytical": "And it was reckoned to him for righteousness,\nto generation and generation to everlasting.",
+      "literary": "And it was reckoned to him as righteousness,\nfor every generation without end.",
+      "dynamic": "And his action was credited to him as righteousness,\nfor all generations to come, forever.",
+      "exegetical_note": "MT 106:31 = EV 106:31; Swete 105:31 (καὶ ἐλογίσθη αὐτῷ εἰς δικαιοσύνην εἰς γενεὰν καὶ γενεὰν ἕως τοῦ αἰῶνος.). Niphal wayyiqtol וַתֵּחָשֶׁב לוֹ לִצְדָקָה (חָשַׁב H2803 + צְדָקָה H6666, ‘and it was counted/reckoned to him as righteousness’) deliberately echoes the covenant formula of Abraham in Gen 15:6 (Swete καὶ ἐλογίσθη αὐτῷ εἰς δικαιοσύνην; cf. Rom 4:3; Gal 3:6; Jas 2:23), celebrating Yahweh’s covenant of perpetual priesthood granted to Phinehas and his descendants (Num 25:11–13)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "PSA-106-P4",
+      "is_poetry": true,
+      "analytical": "And they provoked-wrath at [the] waters of Meribah,\nand it went-ill for Moses on their account;",
+      "literary": "They provoked him to wrath at the waters of Meribah,\nand misfortune fell upon Moses on their account,",
+      "dynamic": "They also provoked his anger at the waters of Meribah,\nand trouble came upon Moses because of them;",
+      "exegetical_note": "MT 106:32 = EV 106:32; Swete 105:32 (καὶ παρώργισαν ἐφ᾽ ὕδατος Ἀντιλογίας, καὶ ἐκακώθη Μωυσῆς δι᾽ αὐτούς,). Recalls the rebellion at Kadesh (Num 20:2–13) and Moses’s own lament in Deut 1:37; 3:26; 4:21 (‘Yahweh was angry with me on your account’). Hiphil וַיַּקְצִיפוּ (BDB קָצַף I, ‘provoked to wrath,’ H7107) occurs at מֵי מְרִיבָה (‘the waters of Meribah [Strife],’ H4325 + H4808; Swete translates the place-name as Ἀντιλογίας ‘Contradiction/Strife’). Impersonal Qal וַיֵּרַע לְמֹשֶׁה (רָעַע, ‘it was evil / went ill for Moses,’ H7489) explains his exclusion from Canaan."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "PSA-106-P4",
+      "is_poetry": true,
+      "analytical": "for they embittered his spirit,\nand he spoke-rashly with his lips.",
+      "literary": "because they soured his spirit in rebellion,\nand he uttered rash words with his lips.",
+      "dynamic": "for they provoked his spirit to bitterness,\nand rash words escaped his lips.",
+      "exegetical_note": "MT 106:33 = EV 106:33; Swete 105:33 (ὅτι παρεπίκραναν τὸ πνεῦμα αὐτοῦ, καὶ διέστειλεν τοῖς χείλεσιν αὐτοῦ.). Hiphil Qatal הִמְרוּ (מָרָה, ‘rebelled against, embittered,’ H4784) + רוּחוֹ (‘his spirit,’ H7307) refers most directly to Moses’s provoked spirit (leading straight to colon 2’s subject, though some compare Isa 63:10 of God’s Spirit). Rare Piel וַיְבַטֵּא (בָּטָא, ‘spoke rashly, thoughtlessly,’ H981, elsewhere only Lev 5:4; Prov 12:18) recalls Moses’s angry outburst in Num 20:10 (‘Hear now, you rebels! Shall we bring water for you out of this rock?’)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "PSA-106-P5",
+      "is_poetry": true,
+      "analytical": "They did not destroy the peoples\nwhom YHWH had spoken [commanded] to them;",
+      "literary": "They failed to wipe out the peoples\nconcerning whom Yahweh had spoken to them,",
+      "dynamic": "They failed to destroy the peoples\nas Yahweh had commanded them;",
+      "exegetical_note": "MT 106:34 = EV 106:34; Swete 105:34 (οὐκ ἐξωλέθρευσαν τὰ ἔθνη ἃ εἶπεν Κύριος,). Sixth of 9 occurrences of H3068 יְהוָה in ch. 106. Transitions from the wilderness (vv. 7–33) to the period of the Judges and settlement in Canaan (vv. 34–46), echoing Deut 7:2 and Judg 1:27–36; 2:1–3. Hiphil Qatal לֹא־הִשְׁמִידוּ (שָׁמַד, ‘did not exterminate/destroy,’ H8045) contrasts with God’s directive (אֲשֶׁר אָמַר יְהוָה לָהֶם, ‘concerning whom Yahweh spoke to them’; Swete omits לָהֶם)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "PSA-106-P5",
+      "is_poetry": true,
+      "analytical": "but they mingled among the nations,\nand learned their works.",
+      "literary": "but they mingled with the nations\nand learned their practices.",
+      "dynamic": "instead, they mixed with those nations\nand took up their ways.",
+      "exegetical_note": "MT 106:35 = EV 106:35; Swete 105:35 (καὶ ἐμίγησαν ἐν τοῖς ἔθνεσιν καὶ ἔμαθον τὰ ἔργα αὐτῶν·). Concise four-token bicolon. Severe OSHB homograph trap disambiguated via BDB: Hithpael wayyiqtol וַיִּתְעָרְבוּ is BDB עָרַב I (‘mix, mingle, associate with,’ H6148; cf. Ezra 9:2; Prov 14:10—never OSHB gloss עָרַב II ‘take on pledge, give surety’!). Qal וַיִּלְמְדוּ (לָמַד, ‘learned,’ H3925) introduces the tragic imitation of Canaanite idolatrous practices (מַעֲשֵׂיהֶם, H4639)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "PSA-106-P5",
+      "is_poetry": true,
+      "analytical": "And they served their idols,\nand they became to them for a snare.",
+      "literary": "They served their carved images,\nand these became their snare.",
+      "dynamic": "They worshiped their idols,\nand those idols became a deadly trap for them.",
+      "exegetical_note": "MT 106:36 = EV 106:36; Swete 105:36 (καὶ ἐδούλευσαν τοῖς γλυπτοῖς αὐτῶν, καὶ ἐγενήθη αὐτοῖς εἰς σκάνδαλον·). Directly echoes the covenant warnings of Exod 23:33; Deut 7:16; Judg 2:3. Plural עֲצַבֵּיהֶם (BDB עָצָב ‘idol, carved image,’ H6091, from עָצַב II ‘shape, fashion’—distinct from עֶצֶב I ‘pain’) became a מוֹקֵשׁ (‘bait, lure, snare,’ H4170; Swete σκάνδαλον)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "PSA-106-P5",
+      "is_poetry": true,
+      "analytical": "And they sacrificed their sons\nand their daughters to the demons;",
+      "literary": "They offered up their sons\nand their daughters to demons;",
+      "dynamic": "They even sacrificed their own sons\nand their daughters to demons.",
+      "exegetical_note": "MT 106:37 = EV 106:37; Swete 105:37 (καὶ ἔθυσαν τοὺς υἱοὺς αὐτῶν καὶ τὰς θυγατέρας αὐτῶν τοῖς δαιμονίοις,). Condemns child sacrifice (cf. Deut 12:31; 2 Kgs 16:3; 17:17; Jer 7:31; Ezek 16:20–21). Rare plural noun שֵׁדִים (‘demons,’ H7700, cognate with Akkadian šēdu denoting protective spirits demoted here to demonic powers) occurs in the Hebrew Bible ONLY here and Deut 32:17; Swete’s τοῖς δαιμονίοις directly underlies Paul’s statement in 1 Cor 10:20 (ἃ θύουσιν τὰ ἔθνη, δαιμονίοις καὶ οὐ Θεῷ θύουσιν)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "PSA-106-P5",
+      "is_poetry": true,
+      "analytical": "and they poured-out innocent blood,\n[the] blood of their sons and their daughters,\nwhom they sacrificed to [the] idols of Canaan;\nand the land was polluted with bloodshed.",
+      "literary": "they spilled innocent blood—\nthe blood of their sons and daughters,\nsacrificed to Canaan’s idols—\nand the land was defiled with bloodshed.",
+      "dynamic": "They shed innocent blood,\nthe blood of their own sons and daughters,\nwhom they offered to the idols of Canaan,\nand the land was desecrated with bloodshed.",
+      "exegetical_note": "MT 106:38 = EV 106:38; Swete 105:38 (καὶ ἐξέχεαν αἷμα ἀθῷον, αἷμα υἱῶν αὐτῶν καὶ θυγατέρων· ἔθυσαν τοῖς γλυπτοῖς Χανάαν· καὶ ἐφονοκτονήθη ἡ γῆ ἐν τοῖς αἵμασιν,). Four-colon poetic climax matching Masoretic disjunctive accents. OSHB gloss trap disambiguated: כְנָעַן (H3667) is the proper geographic name ‘Canaan’ (not ‘merchant’). Qal wayyiqtol וַתֶּחֱנַף (חָנֵף, ‘was polluted, profaned, defiled,’ H2610) with intensive plural בַּדָּמִים (‘with bloodshed / bloodguilt,’ H1818) directly echoes Num 35:33 (‘for blood pollutes the land’)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "PSA-106-P5",
+      "is_poetry": true,
+      "analytical": "So they became-unclean in their works,\nand played-the-harlot in their deeds.",
+      "literary": "So they grew defiled through their works,\nand turned unfaithful in their doings.",
+      "dynamic": "They defiled themselves by their actions\nand were unfaithful through their wicked practices.",
+      "exegetical_note": "MT 106:39 = EV 106:39; Swete 105:39 (καὶ ἐμιάνθη ἐν τοῖς ἔργοις αὐτῶν· καὶ ἐπόρνευσαν ἐν τοῖς ἐπιτηδεύμασιν αὐτῶν.). Concise four-token bicolon carrying a WLC accent note (n=c vs. BHS). Combines priestly ritual impurity (Qal וַיִּטְמְאוּ, טָמֵא H2930, ‘became unclean/defiled’; Swete reads feminine singular ἐμιάνθη with ‘the land’ as subject!) with prophetic covenant adultery (Qal וַיִּזְנוּ, זָנָה H2181, ‘committed harlotry, were unfaithful,’ echoing Exod 34:15; Judg 2:17; Hos 4:12)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "PSA-106-P5",
+      "is_poetry": true,
+      "analytical": "And [the] anger of YHWH burned against his people,\nand he abhorred his inheritance.",
+      "literary": "Then Yahweh’s anger burned against his people,\nand he loathed his own inheritance.",
+      "dynamic": "Then the anger of Yahweh blazed against his people,\nand he felt revulsion toward his own inheritance.",
+      "exegetical_note": "MT 106:40 = EV 106:40; Swete 105:40 (καὶ ὠργίσθη θυμῷ Κύριος ἐπὶ τὸν λαὸν αὐτοῦ, καὶ ἐβδελύξατο τὴν κληρονομίαν αὐτοῦ·). Seventh of 9 occurrences of H3068 יְהוָה in ch. 106. Critical OSHB morphological mis-tag correction: token 2 אַף in וַיִּחַר־אַף יְהוָה is erroneously tagged HTa (affirmative particle ‘also/nor’) in OSHB, whereas it is unambiguously masculine noun H639 אַף (‘nose, nostril, anger, wrath’) functioning as the subject of Qal וַיִּחַר (חָרָה ‘burned, was kindled,’ H2734; echoing Judg 2:14, 20)! Piel וַיְתָעֵב (תָּעַב, ‘abhorred, loathed,’ H8581) shows the tragic toll of Israel’s defilement on נַחֲלָתוֹ (‘his inheritance,’ H5159, echoing v. 5)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "PSA-106-P5",
+      "is_poetry": true,
+      "analytical": "And he gave them into [the] hand of nations,\nand those-hating them ruled over them.",
+      "literary": "He handed them over to the nations,\nand their haters held sway over them.",
+      "dynamic": "He handed them over to foreign nations,\nand those who hated them ruled over them.",
+      "exegetical_note": "MT 106:41 = EV 106:41; Swete 105:41 (καὶ παρέδωκεν αὐτοὺς εἰς χεῖρας ἐθνῶν, καὶ ἐκυρίευσαν αὐτῶν οἱ μισοῦντες αὐτούς·). Directly echoes the Judges cycle (Judg 2:14) and reverses the Exodus rescue of v. 10 (‘saved them from the hand of the hater’): now Yahweh hands them into בְּיַד־גּוֹיִם (‘the hand of nations,’ H3027 + H1471) under the dominion (וַיִּמְשְׁלוּ, מָשַׁל H4910) of שֹׂנְאֵיהֶם (‘those who hated them,’ H8130)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "PSA-106-P5",
+      "is_poetry": true,
+      "analytical": "And their enemies oppressed them,\nand they were subdued under their hand.",
+      "literary": "Their foes pressed hard upon them,\nand they were humbled beneath their hand.",
+      "dynamic": "Their enemies oppressed them harshly,\nand they were crushed beneath their control.",
+      "exegetical_note": "MT 106:42 = EV 106:42; Swete 105:42 (καὶ ἔθλιψαν αὐτοὺς οἱ ἐχθροὶ αὐτῶν, καὶ ἐταπεινώθησαν ὑπὸ τὰς χεῖρας αὐτῶν.). Qal wayyiqtol וַיִּלְחָצוּם (לָחַץ, ‘squeezed, pressed hard, oppressed,’ H3905; cf. Judg 2:18; 4:3) pairs with Niphal וַיִּכָּנְעוּ (כָּנַע, ‘were humbled, subdued,’ H3665; cf. Judg 3:30; 4:23), reversing Israel’s victories in Judges into Israel’s own subjugation under enemy power (תַּחַת יָדָם)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "PSA-106-P5",
+      "is_poetry": true,
+      "analytical": "Many times he would deliver them,\nbut they would rebel in their counsel,\nand were brought-low in their iniquity.",
+      "literary": "Repeatedly he delivered them,\nyet they rebelled through their own plans\nand were laid low by their iniquity.",
+      "dynamic": "Time and again he rescued them,\nyet they kept rebelling according to their own schemes\nand sank low because of their guilt.",
+      "exegetical_note": "MT 106:43 = EV 106:43; Swete 105:43 (πλεονάκις ἐρρύσατο αὐτούς, αὐτοὶ δὲ παρεπίκραναν ἐν τῇ βουλῇ αὐτῶν, καὶ ἐταπεινώθησαν ἐν ταῖς ἀνομίαις αὐτῶν.). Poetic tricolon summarizing the recurring Judges-to-exile spiral through iterative yiqtols יַצִּילֵם (Hiphil of נָצַל ‘deliver, rescue,’ H5337—never OSHB gloss ‘strip, plunder’!) and יַמְרוּ (Hiphil of מָרָה ‘rebel,’ H4784). Emphatic pronoun וְהֵמָּה (‘but they’) sets Israel’s stubborn בַעֲצָתָם (‘in their own counsel/schemes,’ H6098—contrasting with Yahweh’s counsel in v. 13!) against Yahweh’s repeated mercy; rare Qal וַיָּמֹכּוּ (מָכַךְ, ‘sank low, were humiliated,’ H4355, occurring elsewhere only in Eccl 10:18 and Job 24:24; distinct from מוּךְ H4134 ‘grow poor’ in Lev 25:25, 35, 39, 47) depicts the ruin caused by עֲוֺנָם (‘their iniquity,’ H5771)."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "PSA-106-P5",
+      "is_poetry": true,
+      "analytical": "Yet he looked upon [the] distress of them,\nwhen he heard their piercing-cry.",
+      "literary": "Still he took regard for their distress,\nas he heard their piercing plea.",
+      "dynamic": "Yet he took notice of their distress\nwhenever he heard their cry for help.",
+      "exegetical_note": "MT 106:44 = EV 106:44; Swete 105:44 (καὶ ἴδεν ἐν τῷ θλίβεσθαι αὐτούς, ἐν τῷ αὐτὸν εἰσακοῦσαι τῆς δεήσεως αὐτῶν·). Pivots decisively back to Yahweh’s compassion, echoing Exod 2:24–25 and Judg 2:18. BDB homonym disambiguation: בַּצַּר is BDB צַר II (‘straits, distress,’ H6862—never OSHB gloss צַר IV ‘pebble, flint’!). Noun רִנָּתָם (רִנָּה, H7440) here denotes an earnest piercing cry of supplication rather than joyous shouting (cf. Ps 17:1; 61:2; Jer 7:16; Swete τῆς δεήσεως αὐτῶν ‘their entreaty’)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "PSA-106-P5",
+      "is_poetry": true,
+      "analytical": "And he remembered for them his covenant,\nand relented according-to [the] abundance of his acts-of-steadfast-love.",
+      "literary": "For their sake he called his covenant to mind,\nand relented in the abundance of his acts of steadfast love.",
+      "dynamic": "For their sake he remembered his covenant,\nand in his abundant acts of steadfast love he relented.",
+      "exegetical_note": "MT 106:45 = EV 106:45; Swete 105:45 (καὶ ἐμνήσθη τῆς διαθήκης αὐτοῦ, καὶ μετεμελήθη κατὰ τὸ πλῆθος τοῦ ἐλέους αὐτοῦ,). Sole Masoretic Ketiv/Qere pair in ch. 106: Ketiv חסדו (‘his steadfast love,’ singular, reflected in Swete τοῦ ἐλέους αὐτοῦ) vs. Qere חֲסָדָיו (‘his acts of steadfast love,’ plural, BDB חֶסֶד I H2617—never ‘shame’; followed in primary tiers, forming an inclusio with plural רֹב חֲסָדֶיךָ in v. 7!). Reaches back to Lev 26:42, 45 and Ps 105:8, 42 (זָכַר בְּרִיתוֹ ‘he remembered his covenant’) and echoes Exod 32:14 and Ps 90:13 in Niphal וַיִּנָּחֵם (נָחַם, ‘relented, was moved to compassion,’ H5162; Swete μετεμελήθη)."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "PSA-106-P5",
+      "is_poetry": true,
+      "analytical": "And he gave [made] them for compassion\nbefore all their captors.",
+      "literary": "He granted them compassion\nin the sight of all who held them captive.",
+      "dynamic": "He made all their captors\nshow compassion toward them.",
+      "exegetical_note": "MT 106:46 = EV 106:46; Swete 105:46 (καὶ ἔδωκεν αὐτοὺς εἰς οἰκτιρμοὺς ἐναντίον πάντων αἰχμαλωτισάντων αὐτούς.). Directly echoes Solomon’s temple dedication prayer for exiled Israel in 1 Kgs 8:50 (‘and grant them compassion before their captors’). Severe OSHB gloss trap disambiguated: intensive plural רַחֲמִים (H7356, derived from רֶחֶם ‘womb’) always signifies ‘compassion, tender mercy, pity’ (Swete οἰκτιρμούς—never literal ‘womb’!). Marks the historical arrival of the psalm in the Babylonian exile (cf. 2 Kgs 25:27–30; Ezra 9:9)."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "PSA-106-P6",
+      "is_poetry": true,
+      "analytical": "Save us, YHWH our God,\nand gather us from the nations,\nto give-thanks to [the] name of your holiness,\nto glory [boast] in your praise.",
+      "literary": "Save us, Yahweh our God,\nand gather us from among the nations,\nthat we may give thanks to your holy name\nand triumph in your praise.",
+      "dynamic": "Rescue us, Yahweh our God,\nand gather us back from among the nations,\nso that we may give thanks to your holy name\nand rejoice in praising you.",
+      "exegetical_note": "MT 106:47 = EV 106:47; Swete 105:47 (σῶσον ἡμᾶς, Κύριε ὁ θεὸς ἡμῶν, καὶ ἐπισυνάγαγε ἡμᾶς ἐκ τῶν ἐθνῶν, τοῦ ἐξομολογήσασθαι τῷ ὀνόματι τῷ ἁγίῳ σου, τοῦ ἐνκαυχᾶσθαι ἐν τῇ αἰνέσει σου.). WLC marks a Masoretic paseq after הוֹשִׁיעֵנוּ; eighth of 9 occurrences of H3068 יְהוָה in ch. 106; poetic quadricolon matching Masoretic accents. Adapted directly in 1 Chr 16:35, with three real MT differences preserved without cross-harmonization: Ps 106:47 lacks Chronicles’ opening וְאִמְרוּ (‘And say’), invokes יְהוָה אֱלֹהֵינוּ (‘Yahweh our God,’ whereas Chronicles reads אֱלֹהֵי יִשְׁעֵנוּ ‘God of our salvation’), and uses single imperative וְקַבְּצֵנוּ (‘and gather us,’ Piel of קָבַץ H6908, lacking Chronicles’ added וְהַצִּילֵנוּ ‘and deliver us’). Two OSHB homograph traps disambiguated via BDB: Hiphil לְהֹדוֹת (יָדָה, ‘give thanks,’ H3034—not ‘throw’) and Hithpael לְהִשְׁתַּבֵּחַ (BDB שָׁבַח II, ‘boast, glory, triumph in praise,’ H7623; Swete ἐνκαυχᾶσθαι—never homograph שָׁבַח I ‘soothe, still’!)."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "PSA-106-P6",
+      "is_poetry": true,
+      "analytical": "Blessed [be] YHWH, God of Israel,\nfrom the everlasting even-to the everlasting!\nAnd let all the people say, “Amen!”\nPraise Yah!",
+      "literary": "Blessed be Yahweh, the God of Israel,\nfrom everlasting to everlasting!\nAnd let all the people say, “Amen!”\nPraise Yah!",
+      "dynamic": "May Yahweh, the God of Israel, be blessed\nfrom eternity past to eternity future!\nThen let all the people respond, “Amen!”\nHallelujah!",
+      "exegetical_note": "MT 106:48 = EV 106:48; Swete 105:48 (εὐλογητὸς Κύριος ὁ θεὸς Ἰσραὴλ ἀπὸ τοῦ αἰῶνος καὶ ἕως τοῦ αἰῶνος· καὶ ἐρεῖ πᾶς ὁ λαός Γένοιτο.). CLOSING DOXOLOGY OF BOOK IV OF THE PSALTER (Pss 90–106), mirroring the canonical book-closing doxologies of Book I (41:14), Book II (72:18–19), and Book III (89:53). WLC marks a Masoretic paseq after מִן־הָעוֹלָם; ninth and final occurrence of H3068 יְהוָה and second and final occurrence of H3050 יָהּ in ch. 106; four-line strophe aligning with exact Masoretic disjunctive boundaries. Key MT Psalter variants vs. 1 Chr 16:36: (1) Ps 106:48 uses weqatal jussive/liturgical rubric וְאָמַר כָּל־הָעָם אָמֵן (‘And let all the people say, “Amen!”’—matching Swete καὶ ἐρεῖ πᾶς ὁ λαός Γένοιτο—whereas Chronicles casts it as historical narrative past wayyiqtol וַיֹּאמְרוּ ‘And all the people said’); and (2) Ps 106:48 closes with liturgical imperative הַלְלוּ־יָהּ (H1984 + H3050: ‘Praise Yah!’ in OAV/OLV; ‘Hallelujah!’ in ODV—completing the Hallelujah inclusio with v. 1!), whereas 1 Chr 16:36 adapts this into וְהַלֵּל לַיהוָה (‘and praised Yahweh’). Swete 105:48 omits closing Ἁλληλουιά, moving it instead to open Swete 106:1 (= MT 107:1)."
+    }
+  ]
+}

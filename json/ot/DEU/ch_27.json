@@ -1,0 +1,269 @@
+{
+  "book_code": "DEU",
+  "book_name": "Deuteronomy",
+  "chapter": 27,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DEU-27-P1",
+      "title": "The Plastered Stones and Altar on Mount Ebal",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "DEU-27-P2",
+      "title": "Israel Declared the People of Yahweh",
+      "start_verse": 9,
+      "end_verse": 10
+    },
+    {
+      "id": "DEU-27-P3",
+      "title": "The Tribes on Mount Gerizim and Mount Ebal",
+      "start_verse": 11,
+      "end_verse": 14
+    },
+    {
+      "id": "DEU-27-P4",
+      "title": "The Twelve Curses from Mount Ebal",
+      "start_verse": 15,
+      "end_verse": 26
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DEU-27-P1",
+      "is_poetry": false,
+      "analytical": "And Moses and [the] elders of Israel commanded the people, saying, “Keep [guard] all the commandment which I [am] commanding you [pl.] today.",
+      "literary": "Then Moses and the elders of Israel charged the people: “Keep the entire commandment with which I charge you today.",
+      "dynamic": "Then Moses and the elders of Israel gave this charge to the people: “Make sure you keep the entire command I am issuing to you today.",
+      "exegetical_note": "WLC paragraph start marking the transition from Moses’s solo legal exposition (chs. 5–26) to the public covenant-ratification ceremonies prescribed for Israel’s entry into Canaan (chs. 27–28). Singular Piel wayyiqtol וַיְצַו (‘commanded,’ צָוָה H6680) agrees with the first subject מֹשֶׁה before the compound subject מֹשֶׁה וְזִקְנֵי יִשְׂרָאֵל (‘Moses and the elders of Israel’), associating Israel’s civic leadership with Moses’s closing charge (paralleled by the Levitical priests in v. 9). Qal infinitive absolute שָׁמֹר (locked שָׁמַר H8104, ‘keep/guard’) carries emphatic imperatival force (cf. 5:12; 16:1) governing collective singular כָּל־הַמִּצְוָה (‘all the commandment,’ locked מִצְוָה H4687); Swete LXX renders 2mp imperative Φυλάσσεσθε with plural πάσας τὰς ἐντολάς ταύτας (‘all these commandments’), translates זִקְנֵי יִשְׂרָאֵל as ἡ γερουσία Ἰσραηλειτῶν (‘the council of elders of the Israelites’), and omits אֶת־הָעָם. Overrides automated OSHB gloss ‘kinsman’ on הָעָם (H5971, ‘people’). CHAPTER AUDIT: Deuteronomy 27 comprises 26 prose verses (0 poetic throughout, including the 12 liturgical curses in vv. 15–26), 326 WLC tokens, strictly 10× H3068 (יְהוָה: vv. 2, 3 [2×], 5, 6 [2×], 7, 9, 10, 15), 0× H3069/H136/H410, 9× H430 (אֱלֹהִים: all 9× ‘God’), 0 Masoretic Ketiv/Qere pairs, 2 pausal 2ms לָךְ tokens mis-tagged Sp2fs in OSHB (27:2#13, 27:3#28), 15 WLC paragraph starts (vv. 1, 9, 11, 15–26), and 26/26 Swete LXX 1:1 verse alignment. VERIFIED QUMRAN & EARLY PAPYRUS BOUNDS FOR DEUTERONOMY 27 (DJD XIV): authentic biblical Qumran scrolls 4QDeutᶜ (4Q30, c. 150–100 BCE) strictly at 27:1–2 and 27:24–26 ONLY, and 4QDeutᵏ² (4Q38a, c. 30–1 BCE) strictly at 27:1 ONLY (all authentic Qumran scrolls are lacunose across 27:3–23, notably at 27:4); plus non-Qumran Egyptian Greek LXX papyrus P.Fouad 266b (Rahlfs 848, c. 50 BCE, writing the Tetragrammaton in square Hebrew script) attesting 27:2–3, 7, 10, and 15. Extant here in 4QDeutᶜ (4Q30) and 4QDeutᵏ² (4Q38a)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DEU-27-P1",
+      "is_poetry": false,
+      "analytical": "And it shall come-to-pass, on the day when you [pl.] cross-over the Jordan to the land which YHWH your [sg.] God [is] giving to you [sg.], that you [sg.] shall set-up for yourself large stones and plaster [coat] them with lime-plaster.",
+      "literary": "On the day you cross the Jordan into the land that Yahweh your God is giving you, you shall erect great stones for yourself and coat them with lime plaster.",
+      "dynamic": "On the day you cross the Jordan River into the land Yahweh your God is giving you, you must set up large stones and coat them with lime plaster.",
+      "exegetical_note": "Prescribes public monumental stelae coated in white lime plaster to receive the written Torah upon crossing the Jordan (matching ancient Egyptian and Levantine practice of writing inscriptions in ink on lime-plastered stone, famously attested at Deir Alla). Rare verb שִׂיד/שׂוּד (H7874, Qal weqatal וְשַׂדְתָּ ‘coat/plaster,’ occurring ONLY here and v. 4 in the entire OT) pairs with cognate noun שִׂיד (H7875, ‘lime/plaster’; Swete LXX κονιάσεις αὐτοὺς κονίᾳ). Characteristic Deuteronomic number-shift (Numeruswechsel) pivots mid-verse from 2mp תַּעַבְרוּ (‘you cross over’) to 2ms אֱלֹהֶיךָ, וַהֲקֵמֹתָ, and וְשַׂדְתָּ. Token #13 לָךְ is a standard pausal 2ms form (‘to you [sg.]’), correcting the automated OSHB Sp2fs tag. Overrides automated OSHB gloss ‘Leb Qamay’ on Hiphil וַהֲקֵמֹתָ (קוּם H6965, ‘set up’). Masculine plural object pronoun אֹתָם (‘them’) refers loosely to feminine plural אֲבָנִים (‘stones,’ contrast feminine עֲלֵיהֶן in v. 3). Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). Extant in 4QDeutᶜ (4Q30, 27:1–2) and non-Qumran Greek papyrus P.Fouad 266b (Rahlfs 848)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DEU-27-P1",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall write upon them all [the] words of this instruction [law] when you [sg.] cross-over, in-order-that you [sg.] may enter into the land which YHWH your [sg.] God [is] giving to you [sg.]—a land flowing [with] milk and honey—just-as YHWH, [the] God of your [sg.] fathers, spoke [promised] to you [sg.].",
+      "literary": "When you cross over, you shall inscribe upon them every word of this law, so that you may enter the land that Yahweh your God is giving you—a land flowing with milk and honey—just as Yahweh, the God of your fathers, promised you.",
+      "dynamic": "Once you have crossed over, write all the words of this law on those stones, so that you may enter the land Yahweh your God is giving you—a land flowing with milk and honey, just as Yahweh, the God of your ancestors, promised you.",
+      "exegetical_note": "Links public inscription of the covenant law (כָּל־דִּבְרֵי הַתּוֹרָה הַזֹּאת, locked דָּבָר H1697 + תּוֹרָה H8451) directly with entering and possessing the promised land—described by the signature Pentateuchal fertility phrase אֶרֶץ זָבַת חָלָב וּדְבַשׁ (‘a land flowing with milk and honey,’ cf. Exod 3:8; Deut 6:3; 11:9; 26:9, 15). Feminine plural suffix עֲלֵיהֶן (‘upon them’) matches grammatical gender with אֲבָנִים (‘stones’); Swete LXX makes the antecedent explicit (ἐπὶ τῶν λίθων τούτων ‘upon these stones’), shifts 2ms בְּעָבְרֶךָ and תָּבֹא to 2mp while adding τὸν Ἰορδάνην, softens purpose conjunction לְמַעַן אֲשֶׁר (‘so that’) into temporal ἡνίκα ἐὰν (‘whenever you enter’), and harmonizes the first divine title to Κύριος ὁ θεὸς τῶν πατέρων σου matching the second title at the end of the verse. Token #28 לָךְ is pausal 2ms (‘to you [sg.]’), overriding the automated OSHB Sp2fs tag. DOUBLE DIVINE NAME: Contains 2× H3068 (יְהוָה, tokens #15 and #25) and 2× H430 (אֱלֹהֶיךָ #16 and אֱלֹהֵי־אֲבֹתֶיךָ #26). All authentic biblical Qumran scrolls are lacunose at 27:3; attested in non-Qumran Greek papyrus P.Fouad 266b (Rahlfs 848)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DEU-27-P1",
+      "is_poetry": false,
+      "analytical": "And it shall come-to-pass, when you [pl.] cross-over the Jordan, you [pl.] shall set-up these stones which I [am] commanding you [pl.] today on Mount Ebal, and you [sg.] shall plaster [coat] them with lime-plaster.",
+      "literary": "So when you have crossed the Jordan, you shall erect on Mount Ebal these stones about which I charge you today, and you shall coat them with lime plaster.",
+      "dynamic": "After you cross the Jordan, put up these stones on Mount Ebal—exactly as I am commanding you today—and coat them with lime plaster.",
+      "exegetical_note": "SUPREME PENTATEUCHAL TEXT-CRITICAL CRUX (בְּהַר עֵיבָל ‘on Mount Ebal’ vs. בְּהַר גְּרִזִים ‘on Mount Gerizim’): Primary tiers follow the Masoretic Text (בְּהַר עֵיבָל ‘on Mount Ebal’), confirmed directly by Swete LXX Codex Vaticanus (ἐν ὄρει Γαιβάλ) and corroborated by the narrative fulfillment in Josh 8:30–32, locating both the plastered Torah stones and the unhewn altar on the northern peak associated with the covenant curse (11:29; 27:13). By contrast, the Samaritan Pentateuch (SP) reads בהרגריזים (written as one word, ‘on Mount Gerizim’—the mountain of blessing in 11:29; 27:12 and the sacred Samaritan sanctuary, which SP also appends to the Decalogue after Exod 20:17 and Deut 5:21). Significantly, two non-Samaritan ancient witnesses also preserve Gerizim here: Old Latin Codex Lugdunensis (La¹⁰⁰, 6th c. CE: in monte Garzin) and the non-Qumran Egyptian Greek papyrus P.Giss. 19 (5th/6th c. CE, Antinoopolis: εν αργαριζιμ, reflecting either the Samaritikon or an early Old Greek strand). This variant sits at the heart of the ancient Judean–Samaritan sanctuary controversy reflected in John 4:20; scholars remain divided over whether SP harmonized the altar to the mountain of blessing or whether proto-Masoretic Judean scribes altered an earlier Gerizim reading to Ebal in anti-Samaritan polemic. QUMRAN STATUS: No authentic excavated Qumran manuscript preserves 27:4 (4Q30 is lacunose across 27:3–23). Note also Swete LXX shifts 2mp אֶתְכֶם to 2ms σοι (οὓς ἐγὼ ἐντέλλομαί σοι σήμερον), while MT shifts mid-verse from 2mp בְּעָבְרְכֶם/תָּקִימוּ back to 2ms וְשַׂדְתָּ (H7874, second and final OT occurrence); overrides automated OSHB gloss ‘Leb Qamay’ on תָּקִימוּ (H6965)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DEU-27-P1",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall build there an altar to YHWH your [sg.] God—an altar of stones; you [sg.] shall not wield iron [an iron tool] upon them.",
+      "literary": "There you shall build an altar to Yahweh your God, an altar of stones; you shall not wield iron against them.",
+      "dynamic": "There you must also build an altar of stones to Yahweh your God. Do not use any iron tool to shape those stones.",
+      "exegetical_note": "Echoes the Book of the Covenant altar law of Exod 20:25 (forbidding hewn stones or lifting a chisel upon the altar stones; fulfilled in Josh 8:31 and echoed for Solomon’s temple quarry in 1 Kgs 6:7), specifying בַּרְזֶל (H1270, ‘iron’) as the prohibited shaping tool—preserving the untouched natural wholeness of the field stones and symbolizing peace rather than weapons of metal. CRITICAL GLOSS OVERRIDE: Hiphil yiqtol תָנִיף (נוּף H5130a, ‘wield / swing back and forth’; Swete LXX οὐκ ἐπιβαλεῖς ‘you shall not lay upon’) strictly overrides the automated OSHB homograph gloss ‘besprinkle; myrrh’ (from H5130b in Prov 7:17). Hebrew plural pronoun עֲלֵיהֶם (‘upon them,’ referring to the stones) is smoothed to singular ἐπ᾽ αὐτό (‘upon it,’ referring to the altar) in Swete LXX. Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). All authentic biblical Qumran scrolls are lacunose at 27:5."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DEU-27-P1",
+      "is_poetry": false,
+      "analytical": "[Of] whole [unhewn] stones you [sg.] shall build the altar of YHWH your [sg.] God, and you [sg.] shall offer-up [cause-to-ascend] upon it burnt-offerings [ascending-offerings] to YHWH your [sg.] God.",
+      "literary": "With whole, unhewn stones you shall build the altar of Yahweh your God, and upon it you shall offer up burnt offerings to Yahweh your God.",
+      "dynamic": "Build Yahweh your God’s altar out of uncut stones, and offer up burnt offerings on it to Yahweh your God.",
+      "exegetical_note": "Fronts the material phrase אֲבָנִים שְׁלֵמוֹת (‘whole/unhewn stones,’ שָׁלֵם H8003 ‘complete, intact’; Swete LXX λίθους ὁλοκλήρους) as a double accusative with תִּבְנֶה (locked בָּנָה H1129, ‘build’), creating a deliberate acoustic and thematic link to שְׁלָמִים (‘peace/well-being offerings’) in the next verse. The second clause deploys the classic cognate sacrificial pair Hiphil weqatal וְהַעֲלִיתָ (עָלָה H5927, ‘cause to ascend / offer up’) + locked עוֹלֹת (עֹלָה H5930, ‘burnt offerings’; Swete LXX ἀνοίσεις ... τὰ ὁλοκαυτώματα), pairing total-consecration offerings (v. 6) with shared covenant fellowship meals (v. 7) exactly as at Sinai (Exod 24:5). Swete LXX shifts MT’s construct מִזְבַּח יְהוָה אֱלֹהֶיךָ (‘the altar of Yahweh your God’) to dative θυσιαστήριον Κυρίῳ τῷ θεῷ σου (‘an altar to the Lord your God,’ matching v. 5) and adds the definite article τὰ before ὁλοκαυτώματα. DOUBLE DIVINE NAME: Contains 2× H3068 (יְהוָה, tokens #6 and #11) and 2× H430 (אֱלֹהֶיךָ, tokens #7 and #12). All authentic biblical Qumran scrolls are lacunose at 27:6."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DEU-27-P1",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall sacrifice peace-offerings [well-being-sacrifices], and you [sg.] shall eat there, and you [sg.] shall rejoice before [the face of] YHWH your [sg.] God.",
+      "literary": "And you shall sacrifice peace offerings and eat them there, and rejoice before Yahweh your God.",
+      "dynamic": "Sacrifice fellowship offerings and eat them there, rejoicing in the presence of Yahweh your God.",
+      "exegetical_note": "SOLE OCCURRENCE IN DEUTERONOMY: Noun שְׁלָמִים (locked שֶׁלֶם H8002, ‘peace offerings / fellowship offerings’; Swete LXX θυσίαν σωτηρίου ‘sacrifice of well-being/deliverance’) appears here for the only time in Deuteronomy (echoing the Sinai covenant-ratification meal of Exod 24:5, 11 and playing phonetically on אֲבָנִים שְׁלֵמוֹת ‘whole stones’ in v. 6). Culminates in Deuteronomy’s signature cultic joy formula וְאָכַלְתָּ שָּׁם וְשָׂמַחְתָּ לִפְנֵי יְהוָה אֱלֹהֶיךָ (‘eat there and rejoice before Yahweh your God,’ cf. 12:7, 18; 14:26; 16:11); Swete LXX transposes שָּׁם (‘there’) into the first clause (θύσεις ἐκεῖ) and expands with καὶ ἐμπλησθήσῃ (‘and you shall be filled’). Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). All authentic biblical Qumran scrolls are lacunose at 27:7; attested in non-Qumran Greek papyrus P.Fouad 266b (Rahlfs 848)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DEU-27-P1",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall write upon the stones all [the] words of this instruction [law], making-plain thoroughly [very clearly].”",
+      "literary": "And upon the stones you shall inscribe every word of this law, making it altogether plain.”",
+      "dynamic": "Record every word of this law on the stones so that it is completely clear.”",
+      "exegetical_note": "Closes the opening command of Moses and the elders (vv. 1–8) with a striking double adverbial infinitive absolute: Piel InfAbs בַּאֵר (בָּאַר H874, ‘make distinct/plain’) + Hiphil InfAbs הֵיטֵב (יָטַב H3190, ‘thoroughly / very well’; Swete LXX σαφῶς σφόδρα ‘very clearly,’ compressing כָּל־דִּבְרֵי הַתּוֹרָה הַזֹּאת into πάντα τὸν νόμον τοῦτον). Crucially, בָּאַר (H874) occurs only 3× in the entire Old Testament—at Deut 1:5 (where Moses began to ‘expound/make plain’ this Torah orally in Moab), here at Deut 27:8 (where Israel inscribes it visibly on stone in Canaan; fulfilled in Josh 8:32), and in Hab 2:2 (‘make it plain upon tablets’)—forming a structural inclusio across the whole book of Deuteronomy. All authentic biblical Qumran scrolls are lacunose at 27:8."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DEU-27-P2",
+      "is_poetry": false,
+      "analytical": "And Moses and the priests, the Levites, spoke to all Israel, saying, “Keep-silence and hear, Israel: this day you [sg.] have become [a] people for YHWH your [sg.] God.",
+      "literary": "Moses and the Levitical priests then addressed all Israel: “Keep still and hear, Israel! On this day you have become a people belonging to Yahweh your God.",
+      "dynamic": "Then Moses and the Levitical priests addressed all Israel: “Be silent, Israel, and listen closely! Today you have become the people belonging to Yahweh your God.",
+      "exegetical_note": "WLC paragraph start uniting Moses with הַכֹּהֲנִים הַלְוִיִּם (‘the Levitical priests,’ locked כֹּהֵן H3548 + לֵוִי H3881, cf. 17:9, 18; 18:1; 24:8) to proclaim Israel’s newly ratified covenant status immediately following the mutual declarations of 26:17–19. OLD TESTAMENT HAPAX LEGOMENON: Hiphil imperative 2ms הַסְכֵּת (סָכַת H5535, ‘keep silence / show hushed attention’; Swete LXX Σιώπα ‘Be silent!’) occurs ONLY here in the entire Hebrew Bible, demanding solemn liturgical stillness before the covenant announcement. Niphal qatal נִהְיֵיתָ (הָיָה H1961, ‘you have become’; Swete LXX γέγονας) marks an ingressive performative transition sealed ‘this very day’ (הַיּוֹם הַזֶּה). Overrides automated OSHB gloss ‘kinsman’ on לְעָם (H5971). Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). All authentic biblical Qumran scrolls are lacunose at 27:9."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DEU-27-P2",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall hear [obey] the voice of YHWH your [sg.] God, and you [sg.] shall do his commandments and his statutes which I [am] commanding you [sg.] today.”",
+      "literary": "Therefore you shall obey the voice of Yahweh your God, doing his commandments and his statutes with which I charge you today.”",
+      "dynamic": "So listen to and obey Yahweh your God, putting into practice his commands and statutes, which I am issuing to you today.”",
+      "exegetical_note": "Draws the immediate ethical consequence from Israel’s covenant status declared in v. 9, closing the joint address of Moses and the Levitical priests. Classic Deuteronomic idiom וְשָׁמַעְתָּ בְּקוֹל (locked שָׁמַע H8085 + בְּ + קוֹל H6963, ‘obey the voice of’) pairs with weqatal וְעָשִׂיתָ (locked עָשָׂה H6213, ‘do / carry out’) governing locked מִצְוָה (H4687, ‘commandments’) and חֹק (H2706, ‘statutes’). Note the defective Masoretic spelling מִצְוֺתָו (omitting the medial yod before the 3ms suffix on a feminine plural noun, yet unambiguously plural alongside חֻקָּיו; Swete LXX adds πάσας ‘all his commandments’). First-person singular אָנֹכִי מְצַוְּךָ (‘I am commanding you’) brings Moses’s personal covenant mediation back to the fore. Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). All authentic biblical Qumran scrolls are lacunose at 27:10; attested in non-Qumran Greek papyrus P.Fouad 266b (Rahlfs 848)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DEU-27-P3",
+      "is_poetry": false,
+      "analytical": "And Moses commanded the people on that day, saying:",
+      "literary": "And Moses charged the people on that day:",
+      "dynamic": "That same day Moses gave the people these instructions:",
+      "exegetical_note": "WLC paragraph start introducing Moses’s third distinct charge of the day (בַּיּוֹם הַהוּא, linking directly to the covenant inauguration of v. 9), prescribing the antiphonal tribal assembly at Mount Gerizim and Mount Ebal (vv. 12–26, developing the preview of 11:29 and enacted in Josh 8:33–35). Overrides automated OSHB gloss ‘kinsman’ on הָעָם (H5971, ‘people’). Swete LXX aligns closely (Καὶ ἐνετείλατο Μωυσῆς τῷ λαῷ ἐν τῇ ἡμέρᾳ ἐκείνῃ λέγων). All authentic biblical Qumran scrolls are lacunose at 27:11."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DEU-27-P3",
+      "is_poetry": false,
+      "analytical": "“These shall stand to bless the people upon Mount Gerizim when you [pl.] cross-over the Jordan: Simeon, and Levi, and Judah, and Issachar, and Joseph, and Benjamin.",
+      "literary": "“These shall stand upon Mount Gerizim to bless the people when you cross the Jordan: Simeon, Levi, Judah, Issachar, Joseph, and Benjamin.",
+      "dynamic": "“After crossing the Jordan, these tribes are to take their stand on Mount Gerizim to bless the people: Simeon, Levi, Judah, Issachar, Joseph, and Benjamin.",
+      "exegetical_note": "Assigns six tribes to Mount Gerizim (southern peak of the natural amphitheater flanking the valley of Shechem, facing Mount Ebal to the north) לְבָרֵךְ אֶת־הָעָם (locked בָּרַךְ H1288, ‘to bless the people’; Swete LXX εὐλογεῖν τὸν λαόν). Remarkably, all six blessing tribes are sons of Jacob’s two full wives, Leah (Simeon, Levi, Judah, Issachar) and Rachel (Joseph, Benjamin), with Levi counted here as one of the twelve tribal bodies while Joseph stands undivided (rather than split into Ephraim and Manasseh). Overrides automated OSHB glosses ‘forasmuch as’ on עַל (H5921), ‘kinsman’ on הָעָם (H5971), and proper-name etymologies on יוֹסֵף (H3130, ‘Joseph’) and בִּנְיָמִן (H1144, ‘Benjamin’). All authentic biblical Qumran scrolls are lacunose at 27:12."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DEU-27-P3",
+      "is_poetry": false,
+      "analytical": "And these shall stand for the curse on Mount Ebal: Reuben, Gad, and Asher, and Zebulun, Dan, and Naphtali.",
+      "literary": "And these shall stand for the curse upon Mount Ebal: Reuben, Gad, Asher, Zebulun, Dan, and Naphtali.",
+      "dynamic": "And these tribes are to take their stand on Mount Ebal for the curse: Reuben, Gad, Asher, Zebulun, Dan, and Naphtali.",
+      "exegetical_note": "Assigns the complementary six tribes to Mount Ebal עַל־הַקְּלָלָה (‘for the curse,’ קְלָלָה H7045; Swete LXX ἐπὶ τῆς κατάρας ἐν ὄρει Γαιβάλ): the four sons of the handmaids Zilpah (Gad, Asher) and Bilhah (Dan, Naphtali), joined by Leah’s youngest son Zebulun and her firstborn Reuben, who had forfeited his preeminence through the very incestuous violation cursed below in v. 20 (cf. Gen 35:22; 49:3–4). Overrides automated OSHB glosses ‘forasmuch as’ on עַל (H5921) and proper-name etymologies ‘fortunatus’ on גָּד (H1410, ‘Gad’) and ‘judge’ on דָּן (H1835, ‘Dan’). All authentic biblical Qumran scrolls are lacunose at 27:13."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DEU-27-P3",
+      "is_poetry": false,
+      "analytical": "And the Levites shall declare [answer] and say to every man of Israel [with] a loud [high] voice:",
+      "literary": "Then the Levites shall answer and say to every man of Israel with a loud voice:",
+      "dynamic": "Then the Levites will proclaim in a loud voice to all the people of Israel:",
+      "exegetical_note": "Introduces the twelve antiphonal curses chanted by the Levites (locked לֵוִי H3881; depicted in Josh 8:33 as standing in the valley floor flanking the ark between the two mountain slopes so both tribal assemblies can hear clearly). CRITICAL GLOSS OVERRIDE: Qal weqatal וְעָנוּ (עָנָה I H6030, ‘declare / speak up / answer’; Swete LXX ἀποκριθέντες ... ἐροῦσιν, liturgical speech-opening idiom as in 21:7; 26:5) strictly overrides the automated OSHB homograph gloss ‘dwell’ (from עָנָה IV). Collective phrase כָּל־אִישׁ יִשְׂרָאֵל (‘every man of Israel,’ Swete LXX παντὶ Ἰσραήλ) addresses the entire assembled nation, while adverbial accusative קוֹל רָם (‘[with] a high/loud voice,’ רוּם H7311; Swete LXX φωνῇ μεγάλῃ) evokes the natural acoustics of the Shechem valley. All authentic biblical Qumran scrolls are lacunose at 27:14."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DEU-27-P4",
+      "is_poetry": false,
+      "analytical": "‘Cursed [be] the man who makes a carved-image and a cast-metal-image—an abomination [detestable-thing] to YHWH, [the] work of [the] hands of a craftsman—and sets [it] in secret.’ And all the people shall answer and say, ‘Amen.’",
+      "literary": "‘Cursed be the man who fashions a carved or cast metal image—an abomination to Yahweh, wrought by a craftsman’s hands—and places it in secret.’ And all the people shall answer, saying, ‘Amen.’",
+      "dynamic": "‘Cursed is anyone who makes a carved idol or a cast metal image—something detestable to Yahweh, made by a craftsman’s hands—and sets it up in secret.’ And all the people will answer, ‘Amen.’",
+      "exegetical_note": "WLC paragraph start opening the twelve liturgical prose curses (vv. 15–26, each starting a WLC paragraph with Qal passive participle אָרוּר [locked אָרַר H779, ‘cursed’; Swete LXX Ἐπικατάρατος] and sealed by communal אָמֵן [H543, ‘Amen / so be it’; Swete LXX Γένοιτο]). The opening curse targets covert idolatry (echoing the Second Commandment, 5:8), establishing the unifying theme of the dodecalogue: hidden or socially shielded offenses (בַּסָּתֶר ‘in secret,’ recurring in v. 24) beyond ordinary human courts, placed directly under divine sanction. TWO CRITICAL GLOSS OVERRIDES: (1) Feminine noun וּמַסֵּכָה (מַסֵּכָה I H4541a, ‘cast metal image’; Swete LXX χωνευτόν, paired with carved פֶסֶל H6459 / γλυπτόν) strictly overrides the automated OSHB homograph gloss ‘woven stuff; web’ (H4541b); (2) Qal weqatal וְעָנוּ (עָנָה I H6030, ‘answer/declare’) strictly overrides ‘dwell.’ Locked תּוֹעֲבַת יְהוָה (H8441 + H3068, tenth and final H3068 in ch. 27) brands any secret image an abomination to Yahweh; note Swete LXX pluralizes חָרָשׁ (‘craftsman’) to τεχνιτῶν and omits ‘all’ (כָל) before ὁ λαός here alone. All authentic biblical Qumran scrolls are lacunose at 27:15; attested in non-Qumran Greek papyrus P.Fouad 266b (Rahlfs 848, preserving the Tetragrammaton in square Hebrew script)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DEU-27-P4",
+      "is_poetry": false,
+      "analytical": "‘Cursed [be] [the one] dishonoring [treating-lightly] his father and his mother.’ And all the people shall say, ‘Amen.’",
+      "literary": "‘Cursed be the one who holds his father or his mother in contempt.’ And all the people shall respond, ‘Amen.’",
+      "dynamic": "‘Cursed is the one who shows disrespect to his father or mother.’ And all the people will reply, ‘Amen.’",
+      "exegetical_note": "WLC paragraph start (second curse): protects parental honor in the private domestic sphere, standing as the negative counterpart to the Fifth Commandment (5:16; cf. Exod 21:17; Lev 20:9; Deut 21:18–21). Hiphil active participle מַקְלֶה (קָלָה II H7034, ‘treat lightly / hold in contempt / dishonor’; Swete LXX ὁ ἀτιμάζων) forms the exact semantic antonym of כָּבֵד (‘give weight to / honor’) in 5:16. Notice Swete LXX renders Hebrew conjunctive וְ disjunctively as ἢ (‘his father or his mother’). Beginning here and continuing through v. 26, the congregational refrain shortens from וְעָנוּ כָל־הָעָם וְאָמְרוּ (v. 15) to וְאָמַר כָּל־הָעָם אָמֵן (Swete LXX καὶ ἐροῦσιν πᾶς ὁ λαός Γένοιτο). All authentic biblical Qumran scrolls are lacunose at 27:16."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DEU-27-P4",
+      "is_poetry": false,
+      "analytical": "‘Cursed [be] [the one] moving-back [the] boundary-marker of his neighbor.’ And all the people shall say, ‘Amen.’",
+      "literary": "‘Cursed be the one who shifts the boundary stone of his neighbor.’ And all the people shall respond, ‘Amen.’",
+      "dynamic": "‘Cursed is the one who moves back a neighbor’s boundary marker.’ And all the people will reply, ‘Amen.’",
+      "exegetical_note": "WLC paragraph start (third curse): enforces the ancestral property-protection law of 19:14 (לֹא תַסִּיג גְּבוּל רֵעֲךָ; echoed in Prov 22:28; 23:10; Hos 5:10). Hiphil active participle מַסִּיג (נָסַג/סוּג H5253, ‘move back / shift’; Swete LXX ὁ μετατιθεὶς ὅρια τοῦ πλησίον) targets the stealthy nighttime encroachment on a neighbor’s inherited farmland (גְּבוּל H1366), an offense easily concealed from human witnesses yet directly infringing upon Yahweh’s apportionment of the land. All authentic biblical Qumran scrolls are lacunose at 27:17."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DEU-27-P4",
+      "is_poetry": false,
+      "analytical": "‘Cursed [be] [the one] causing-to-wander [misleading] a blind [person] on the road.’ And all the people shall say, ‘Amen.’",
+      "literary": "‘Cursed be the one who leads a blind person astray upon the way.’ And all the people shall respond, ‘Amen.’",
+      "dynamic": "‘Cursed is the one who sends a blind person off the road.’ And all the people will reply, ‘Amen.’",
+      "exegetical_note": "WLC paragraph start (fourth curse): parallels the Holiness Code prohibition against placing a stumbling block before the blind (Lev 19:14). Hiphil active participle מַשְׁגֶּה (שָׁגָה H7686, ‘cause to stray / mislead’; Swete LXX ὁ πλανῶν τυφλὸν ἐν ὁδῷ) condemns predatory cruelty toward a physically defenseless victim who cannot even see or identify the wrongdoer—extending naturally to anyone who deceives the vulnerable. All authentic biblical Qumran scrolls are lacunose at 27:18."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DEU-27-P4",
+      "is_poetry": false,
+      "analytical": "‘Cursed [be] [the one] bending [perverting] [the] justice of [the] sojourner [resident-alien], [the] fatherless [orphan], and [the] widow.’ And all the people shall say, ‘Amen.’",
+      "literary": "‘Cursed be the one who twists justice for the sojourner, the fatherless, and the widow.’ And all the people shall respond, ‘Amen.’",
+      "dynamic": "‘Cursed is the one who deprives the resident alien, the fatherless, or the widow of justice.’ And all the people will reply, ‘Amen.’",
+      "exegetical_note": "WLC paragraph start (fifth curse): guards the legal rights of Deuteronomy’s signature triad of economically vulnerable classes—locked גֵּר (H1616, ‘sojourner / resident alien’; Swete LXX προσηλύτου), יָתוֹם (H3490, ‘fatherless/orphan’; LXX ὀρφανοῦ), and אַלְמָנָה (H490, ‘widow’; LXX χήρας)—echoing 10:18; 16:19; and 24:17 (cf. Exod 22:21–22). Hiphil active participle מַטֶּה (נָטָה H5186, ‘bend/twist/pervert’; Swete LXX ὃς ἂν ἐκκλίνῃ κρίσιν) governs locked מִשְׁפָּט (H4941, ‘justice’); MT joins the first two nouns asyndetically (גֵּר־יָתוֹם), whereas Swete LXX supplies καί before both the second and third terms. All authentic biblical Qumran scrolls are lacunose at 27:19."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "DEU-27-P4",
+      "is_poetry": false,
+      "analytical": "‘Cursed [be] [the one] lying with [the] wife of his father, because he has uncovered [the] skirt [wing] of his father.’ And all the people shall say, ‘Amen.’",
+      "literary": "‘Cursed be the one who lies with his father’s wife, for he has uncovered the corner of his father’s robe.’ And all the people shall respond, ‘Amen.’",
+      "dynamic": "‘Cursed is the one who sleeps with his father’s wife, because he has violated his father’s marriage bed.’ And all the people will reply, ‘Amen.’",
+      "exegetical_note": "WLC paragraph start (sixth curse): initiates a fourfold series of private sexual-boundary curses (vv. 20–23), all opening identically with אָרוּר שֹׁכֵב עִם־ (‘cursed be the one lying with,’ שָׁכַב H7901). Echoes 23:1 (Eng. 22:30) and Lev 18:8; 20:11 (cf. Reuben’s offense in Gen 35:22; 49:4, and the Corinthian case in 1 Cor 5:1). Concrete idiom גִלָּה כְּנַף אָבִיו (Piel גָּלָה H1540 ‘uncover’ + כָּנָף H3671 ‘wing / skirt / edge of a garment’; Swete LXX ἀπεκάλυψεν συνκάλυμμα ‘uncovered the covering’) denotes violating the father’s marital bed and conjugal rights (mirroring the marriage-protection gesture of spreading one’s garment corner in Ruth 3:9 and Ezek 16:8). All authentic biblical Qumran scrolls are lacunose at 27:20."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "DEU-27-P4",
+      "is_poetry": false,
+      "analytical": "‘Cursed [be] [the one] lying with any beast [animal].’ And all the people shall say, ‘Amen.’",
+      "literary": "‘Cursed be the one who lies with any beast.’ And all the people shall respond, ‘Amen.’",
+      "dynamic": "‘Cursed is the one who has sex with any animal.’ And all the people will reply, ‘Amen.’",
+      "exegetical_note": "WLC paragraph start (seventh curse): places bestiality (שֹׁכֵב עִם־כָּל־בְּהֵמָה, בְּהֵמָה H929 ‘beast/animal’; Swete LXX μετὰ παντὸς κτήνους) under solemn covenant malediction, reinforcing the capital statutes of Exod 22:18 (Eng. 22:19) and Lev 18:23; 20:15–16 for an offense commonly committed out of public sight. All authentic biblical Qumran scrolls are lacunose at 27:21."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "DEU-27-P4",
+      "is_poetry": false,
+      "analytical": "‘Cursed [be] [the one] lying with his sister, [the] daughter of his father or [the] daughter of his mother.’ And all the people shall say, ‘Amen.’",
+      "literary": "‘Cursed be the one who lies with his sister—his father’s daughter or his mother’s daughter.’ And all the people shall respond, ‘Amen.’",
+      "dynamic": "‘Cursed is the one who sleeps with his sister, whether she is his father’s daughter or his mother’s daughter.’ And all the people will reply, ‘Amen.’",
+      "exegetical_note": "WLC paragraph start (eighth curse): forbids sexual relations with either a full sister or a half-sister on either the paternal or maternal side (בַּת־אָבִיו אוֹ בַת־אִמּוֹ, echoing Lev 18:9 and 20:17 and superseding earlier patriarchal custom such as Gen 20:12). GLOSS OVERRIDE: Conjunction אוֹ (H176, ‘or’) overrides the automated OSHB homograph gloss ‘desire.’ TEXTUAL NOTE: Swete LXX compresses אֲחֹתוֹ בַּת־אָבִיו אוֹ בַת־אִמּוֹ into μετὰ ἀδελφῆς πατρὸς ἢ μητρὸς αὐτοῦ (‘with the sister of his father or of his mother,’ i.e., his aunt, cf. Lev 18:12–13), diverging noticeably from MT. All authentic biblical Qumran scrolls are lacunose at 27:22."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "DEU-27-P4",
+      "is_poetry": false,
+      "analytical": "‘Cursed [be] [the one] lying with his mother-in-law.’ And all the people shall say, ‘Amen.’",
+      "literary": "‘Cursed be the one who lies with his mother-in-law.’ And all the people shall respond, ‘Amen.’",
+      "dynamic": "‘Cursed is the one who sleeps with his mother-in-law.’ And all the people will reply, ‘Amen.’",
+      "exegetical_note": "WLC paragraph start (ninth curse): concludes the sexual-ethics quartet by cursing relations with one’s mother-in-law (חֹתַנְתּוֹ, feminine Qal active participle of חָתַן H2859—its sole feminine occurrence in the Old Testament; paralleling Lev 18:17; 20:14). MAJOR SEPTUAGINT DIVERGENCE (DOUBLED CURSE): Swete LXX renders חֹתַנְתּוֹ as νύμφης αὐτοῦ (‘his daughter-in-law,’ cf. Lev 18:15) and immediately appends an extra thirteenth curse: Ἐπικατάρατος ὁ κοιμώμενος μετὰ ἀδελφῆς γυναικὸς αὐτοῦ. καὶ ἐροῦσιν πᾶς ὁ λαός Γένοιτο (‘Cursed is the one who lies with his wife’s sister. And all the people shall say, So be it!’—harmonizing with Lev 18:18, but breaking MT’s symmetrical twelve-curse structure corresponding to the twelve tribes of Israel). Primary tiers follow MT’s single curse strictly. All authentic biblical Qumran scrolls are lacunose at 27:23."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "DEU-27-P4",
+      "is_poetry": false,
+      "analytical": "‘Cursed [be] [the one] striking-down his neighbor in secret.’ And all the people shall say, ‘Amen.’",
+      "literary": "‘Cursed be the one who secretly strikes down his neighbor.’ And all the people shall respond, ‘Amen.’",
+      "dynamic": "‘Cursed is the one who fatally strikes a neighbor in secret.’ And all the people will reply, ‘Amen.’",
+      "exegetical_note": "WLC paragraph start (tenth curse): enforces the Sixth Commandment (5:17; cf. Exod 21:12–14) against covert violence or assassination without human witnesses (cf. the unsolved-murder rite of 21:1–9). Hiphil active participle מַכֵּה (נָכָה H5221, ‘strike down / fatally attack’) combines with בַּסָּתֶר (‘in secret,’ echoing the opening curse of v. 15; Swete LXX paraphrases δόλῳ ‘by treachery/guile’). Later rabbinic exegesis also extends ‘striking a neighbor in secret’ to covert slander, though the primary legal reference is stealthy homicide. QUMRAN WITNESS: Authentic biblical scroll 4QDeutᶜ (4Q30, DJD XIV) resumes here across 27:24–26."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "DEU-27-P4",
+      "is_poetry": false,
+      "analytical": "‘Cursed [be] [the one] taking a bribe to strike-down [a] life, innocent blood.’ And all the people shall say, ‘Amen.’",
+      "literary": "‘Cursed be the one who accepts a bribe to strike down a life—innocent blood.’ And all the people shall respond, ‘Amen.’",
+      "dynamic": "‘Cursed is the one who takes a bribe to murder someone who is innocent.’ And all the people will reply, ‘Amen.’",
+      "exegetical_note": "WLC paragraph start (eleventh curse): pairs the anti-bribery prohibition (שֹׁחַד H7810, cf. 16:19; Exod 23:8; Swete LXX plural δῶρα ‘gifts/bribes’) with Deuteronomy’s grave concern against shedding innocent blood (19:10; 21:8–9). The terse Hebrew object construction לְהַכּוֹת נֶפֶשׁ דָּם נָקִי (Hiphil InfConst נָכָה H5221 + locked נֶפֶשׁ H5315 ‘life/person’ + appositional דָּם נָקִי ‘innocent blood’; Swete LXX πατάξαι ψυχὴν αἵματος ἀθῴου ‘to strike a life of innocent blood’) encompasses both murder for hire and judicial bribery that condemns an innocent defendant to execution. Extant in 4QDeutᶜ (4Q30, 27:24–26)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "DEU-27-P4",
+      "is_poetry": false,
+      "analytical": "‘Cursed [be] [he] who does not uphold [establish] the words of this instruction [law] to do them.’ And all the people shall say, ‘Amen.’”",
+      "literary": "‘Cursed be the one who does not uphold the words of this law to perform them.’ And all the people shall respond, ‘Amen.’”",
+      "dynamic": "‘Cursed is the one who fails to uphold the words of this law by living them out.’ And all the people will reply, ‘Amen.’”",
+      "exegetical_note": "WLC paragraph start (twelfth and climactic curse), sealing both the Mount Ebal dodecalogue and Moses’s outer speech (vv. 12–26) with a comprehensive covenant sanction embracing the entire written Torah. Hiphil yiqtol יָקִים (קוּם H6965, ‘uphold / establish / confirm’; strictly overriding automated OSHB gloss ‘Leb Qamay’) + Qal InfConst לַעֲשׂוֹת (locked עָשָׂה H6213, ‘to do / practice’) binds Israel to active obedience to דִּבְרֵי הַתּוֹרָה־הַזֹּאת (locked דָּבָר H1697 + תּוֹרָה H8451). MAJOR TEXT-CRITICAL & NEW TESTAMENT LINK (Gal 3:10): Whereas MT lacks ‘all’ before ‘words’ and lacks a noun after אָרוּר, the Samaritan Pentateuch (SP) adds כל (‘all the words,’ matching vv. 3, 8), and Swete LXX reads Ἐπικατάρατος πᾶς ἄνθρωπος ὃς οὐκ ἐμμένει ἐν πᾶσιν τοῖς λόγοις τοῦ νόμου τούτου ποιῆσαι αὐτούς (‘Cursed is every person who does not abide in all the words of this law to do them’). The apostle Paul quotes this climactic verse in Gal 3:10 following the Septuagintal/SP universalized reading (‘Cursed is everyone who does not continue in all things written in the book of the law to do them,’ conflating 27:26 with ‘book of the law’ from 28:58, 61; 29:20 [Eng. 29:21]; 30:10). Extant in 4QDeutᶜ (4Q30, 27:24–26)."
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "book_code": "NEH",
+  "book_name": "Nehemiah",
+  "chapter": 4,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NEH-04-P1",
+      "title": "Opposition Intensifies and Nehemiah Stations Armed Guards",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "NEH-04-P2",
+      "title": "Building the Wall with Sword and Spear",
+      "start_verse": 9,
+      "end_verse": 17
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NEH-04-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when Sanballat and Tobiah and the Arabs and the Ammonites and the Ashdodites heard that healing had gone-up to [the] walls of Jerusalem, that the breaches had begun to be closed-up, that it burned [with anger] to them exceedingly.",
+      "literary": "Now when Sanballat, Tobiah, the Arabs, the Ammonites, and the Ashdodites heard that healing was rising upon the walls of Jerusalem and that the breaches had begun to close, their anger blazed fiercely.",
+      "dynamic": "When Sanballat, Tobiah, the Arabs, the Ammonites, and the people of Ashdod heard that the restoration of Jerusalem’s walls was advancing and that the gaps were beginning to be closed, they became furious.",
+      "exegetical_note": "Masoretic paragraph start (1st of 2 in ch. 4: vv. 1, 9). Chapter 4 overview: 17 verses (250 Hebrew words; 16 prose verses + 1 poetic verse at 4:4 [EV 4:10], 4 lines), zero occurrences of H3068, H3069, or H3050, 1 standalone occurrence of אֲדֹנָי (H136: v. 8), 3 occurrences of אֱלֹהִים (H430: vv. 3, 9, 14), 2 Masoretic Ketiv/Qere verses (vv. 7, 9), and a consistent six-verse numbering shift relative to standard English versification and Swete’s Septuagint (Masoretic 4:1–17 = English / Swete 2 Esdras 14:7–23). Jerusalem is now encircled on all four compass points: Sanballat (Samaria, north), Tobiah and the Ammonites (Transjordan, east), the Arabs (Qedarite league, south), and the Ashdodites (Philistine coast, west—omitted by Swete LXX 4:7). Vivid medical idiom עָלְתָה אֲרוּכָה לְחֹמוֹת יְרוּשָׁלִַם (literally ‘healing/new flesh had risen upon the walls of Jerusalem,’ עָלָה H5927 + אֲרוּכָה H724; compare 2 Chr 24:13; Jer 8:22; Swete LXX ἀνέβη ἡ φυή ‘growth went up’) portrays the restored masonry as a closing wound. Hiphil הֵחֵלּוּ (חָלַל III H2490, ‘they began,’ not homograph ‘profane/defile’) pairs with Niphal infinitive לְהִסָּתֵם (סָתַם H5640, ‘to be stopped up / closed’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NEH-04-P1",
+      "is_poetry": false,
+      "analytical": "And they all conspired together to come to fight against Jerusalem and to make confusion for it.",
+      "literary": "And all of them banded together in conspiracy to march and wage battle against Jerusalem and to throw it into turmoil.",
+      "dynamic": "All of them conspired together to march against Jerusalem, attack it, and throw the city into confusion.",
+      "exegetical_note": "Masoretic 4:2 (= English / Swete LXX 4:8). Verb וַיִּקְשְׁרוּ (קָשַׁר H7194, ‘they bound themselves / conspired together’) directly echoes Niphal וַתִּקָּשֵׁר (‘was joined together’) of the wall in 3:38: as the wall knits together, the hostile coalition bands together! Niphal infinitive לְהִלָּחֵם (לָחַם I H3898, ‘to fight / wage battle,’ not homograph ‘eat’) aims both at armed assault and psychological disruption: וְלַעֲשׂוֹת לוֹ תּוֹעָה (‘to cause wandering/confusion/disturbance to it,’ תּוֹעָה H8442, occurring elsewhere only in Isa 32:6; masculine suffix לוֹ refers collectively to the city/community or to Nehemiah). Swete’s Septuagint (4:8) omits this final clause, ending at παρατάξασθαι ἐν Ἰερουσαλήμ (‘to draw up in battle array against Jerusalem’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NEH-04-P1",
+      "is_poetry": false,
+      "analytical": "And we prayed to our God, and we stationed a guard over them day and night because-of them.",
+      "literary": "So we prayed to our God and stationed a watch against them by day and by night because of them.",
+      "dynamic": "So we prayed to our God and posted guards day and night to watch against them.",
+      "exegetical_note": "Masoretic 4:3 (= English / Swete LXX 4:9). First of 3 occurrences of אֱלֹהִים (H430) in ch. 4 (vv. 3, 9, 14). Exemplifies Nehemiah’s hallmark synthesis of devout dependence and practical vigilance: Hithpael וַנִּתְפַּלֵּל אֶל־אֱלֹהֵינוּ (‘and we prayed to our God,’ פָּלַל H6419) paired immediately with Hiphil וַנַּעֲמִיד מִשְׁמָר (‘and we stationed a guard/watch,’ עָמַד H5975 + מִשְׁמָר H4929; Swete LXX προφύλακας ‘outposts/sentries’). Prepositional phrase עֲלֵיהֶם ... מִפְּנֵיהֶם (‘against them ... because of / from before them’) emphasizes continuous twenty-four-hour readiness (יוֹמָם וָלַיְלָה, H3119 + H3915)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NEH-04-P1",
+      "is_poetry": true,
+      "analytical": "And Judah said,\n“The strength of the burden-bearer has stumbled,\nand the dust [rubble is] much;\nand we are not able to build on the wall.”",
+      "literary": "Then Judah said,\n“The strength of the burden-bearer falters,\nand the rubble is immense;\nwe are unable to build the wall.”",
+      "dynamic": "Meanwhile, the people of Judah said,\n“The carriers’ strength is wearing down,\nand the rubble heaps are far too vast;\nwe cannot raise this wall.”",
+      "exegetical_note": "Masoretic 4:4 (= English / Swete LXX 4:10). Sole poetic verse in Nehemiah (4 lines in each translation: brief narrative introduction on Line 1 followed by the three-line rhythmic work-dirge of the exhausted Judean laborers). The Hebrew complaint exhibits tight alliterative and metrical cadence (kāšal kōaḥ hassabbāl / wĕheʿāpār harbēh / waʾănaḥnû lōʾ nûkal libnôt baḥômâ), echoing the halting rhythm of a lament. Verb כָּשַׁל (H3782, ‘stumbled / faltered / gave way’) pairs with כֹּחַ (H3581, ‘strength / vigor’) and collective singular הַסַּבָּל (H5449, ‘the burden-bearer / porter,’ compare 1 Kgs 5:29 [EV 5:15]; 2 Chr 2:1, 17 [EV 2:2, 18]), while הֶעָפָר (‘the dust / rubble,’ H6083) refers to the mounds of collapsed limestone and mortar still choking the work site (compare 3:34). Swete’s Septuagint (4:10) exhibits a striking divergence, reading ἡ ἰσχὺς τῶν ἐχθρῶν (‘the strength of the enemies’) for כֹּחַ הַסַּבָּל and ὄχλος πολύς (‘a great crowd / trouble’) for וְהֶעָפָר הַרְבֵּה."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NEH-04-P1",
+      "is_poetry": false,
+      "analytical": "And our adversaries said, “They will not know and they will not see until we come into their midst and slay them and cause the work to cease.”",
+      "literary": "Meanwhile our adversaries boasted, “They will neither know nor perceive until we burst into their midst, strike them down, and halt the work.”",
+      "dynamic": "At the same time, our enemies were saying, “They will never notice or spot us until we are right among them, cutting them down and bringing the work to a halt.”",
+      "exegetical_note": "Masoretic 4:5 (= English / Swete LXX 4:11). External guerrilla threat compounds internal exhaustion (v. 4). Plural noun צָרֵינוּ (‘our adversaries / foes,’ צַר III H6862 ‘foe / oppressor,’ Swete LXX οἱ θλίβοντες ἡμᾶς ‘those afflicting us,’ not homograph ‘flint’) plots a surprise raid to bypass formal Persian military scrutiny: לֹא יֵדְעוּ וְלֹא יִרְאוּ (‘they will not know and they will not see,’ יָדַע H3045 + רָאָה H7200), culminating in Hiphil וְהִשְׁבַּתְנוּ אֶת־הַמְּלָאכָה (‘and we will cause the work to cease,’ שָׁבַת H7673 + מְלָאכָה H4399; compare Ezra 4:21, 23)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NEH-04-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when the Jews who dwelt beside them came, that they said to us ten times, “From all the places [wherever] you turn, [they will be] upon us!”",
+      "literary": "And whenever the Jews who dwelt beside them arrived, they warned us ten times over, “From every place wherever you turn, they will fall upon us!”",
+      "dynamic": "Whenever the Jews who lived near our enemies came to us, they warned us again and again, “From every direction you turn, they are going to attack us!”",
+      "exegetical_note": "Masoretic 4:6 (= English / Swete LXX 4:12). Celebrated syntactic crux. The Hebrew clause מִכָּל־הַמְּקֹמוֹת אֲשֶׁר־תָּשׁוּבוּ עָלֵינוּ (literally ‘from all the places which you turn/return upon/to us,’ מָקוֹם H4725 + שׁוּב H7725 2mp + עָלֵינוּ) is famously elliptical and yields two principal grammatical analyses: (1) taking the quoted words as an urgent warning of encirclement (‘From all places wherever you turn, [they will fall] upon us!’ reflected in the main text), or (2) taking ‘from all places’ as modifying the messengers’ arrival and the quote as a panicked appeal from exposed border villages (‘You must return to us [to defend your own towns]!’). Idiom עֶשֶׂר פְּעָמִים (‘ten times,’ H6235 + H6471) signifies ‘repeatedly / again and again’ (compare Gen 31:7; Num 14:22; Job 19:3). Swete’s Septuagint (4:12) simplifies the crux by omitting ‘ten times’ and reading a third-person verb: Ἀναβαίνουσιν ἐκ πάντων τῶν τόπων ἐφ᾽ ἡμᾶς (‘They are coming up from all the places against us’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NEH-04-P1",
+      "is_poetry": false,
+      "analytical": "So I stationed [men] in [the] lowest-parts of the place, behind the wall, in the exposed-places; and I stationed the people by clans, with their swords, their spears, and their bows.",
+      "literary": "Therefore I stationed defenders in the lowest spaces behind the wall, in the exposed places; I arranged the people by their clans, armed with their swords, their spears, and their bows.",
+      "dynamic": "So I stationed armed defenders in the lowest areas behind the wall, at the most exposed places, posting the people by families with their swords, spears, and bows.",
+      "exegetical_note": "Masoretic 4:7 (= English / Swete LXX 4:13). Nehemiah responds immediately by organizing defensive deployment at the most vulnerable stretches of the perimeter: מִתַּחְתִּיּוֹת לַמָּקוֹם מֵאַחֲרֵי לַחוֹמָה (‘in the lowest parts of the space behind the wall,’ תַּחְתִּי H8482, where the unfinished wall stood lowest). Masoretic Ketiv/Qere: Ketiv בצחחיים vs. Qere בַּצְּחִיחִים (‘in the bare / exposed / open places,’ צְחִיחַ H6706, orthographic variant; the main text follows the Qere, whereas Swete LXX 4:13 renders ἐν τοῖς σκεπεινοῖς ‘in the sheltered/covered places’). Organizing defenders לְמִשְׁפָּחוֹת (‘by clans / families,’ מִשְׁפָּחָה H4940; Swete LXX κατὰ δήμους) with full weaponry (חֶרֶב H2719 ‘sword,’ רֹמַח H7420 ‘spear,’ קֶשֶׁת H7198 ‘bow’) reinforced mutual courage and set up Nehemiah’s stirring address in v. 8."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NEH-04-P1",
+      "is_poetry": false,
+      "analytical": "And I looked, and I arose and said to the nobles and to the officials and to [the] rest of the people, “Do not fear from their faces! The Lord, the great and the awesome, remember; and fight for your brothers, your sons and your daughters, your wives and your houses!”",
+      "literary": "Then I surveyed them, rose up, and spoke to the nobles, to the officials, and to the rest of the people: “Do not fear them! Remember the Lord, great and awesome, and fight for your brothers, your sons and your daughters, your wives and your households.”",
+      "dynamic": "After inspecting the situation, I stood up and addressed the nobles, the officials, and the rest of the people: “Do not let them fill you with fear! Fix your minds on the Lord, who is great and awesome, and fight for your brothers, your sons and daughters, your wives, and your homes!”",
+      "exegetical_note": "Masoretic 4:8 (= English / Swete LXX 4:14). Second of 4 occurrences of אֲדֹנָי (H136, standalone reverential divine title; rendered ‘Lord’ throughout, matching 1:11). Opening verb וָאֵרֶא (‘and I looked / saw,’ רָאָה H7200) summarizes Nehemiah’s swift assessment of both the people’s anxiety and the defensive positions. Addressing the three civic tiers—הַחֹרִים (‘the nobles,’ H2715), הַסְּגָנִים (‘the officials,’ H5461; omitted by Swete LXX 4:14), and יֶתֶר הָעָם (‘the rest of the people’)—Nehemiah issues the classic holy-war charge אַל־תִּירְאוּ מִפְּנֵיהֶם (‘Do not be afraid of them,’ Deut 1:29; 7:18; 20:1), emphatically fronting the direct object אֶת־אֲדֹנָי הַגָּדוֹל וְהַנּוֹרָא זְכֹרוּ (‘Remember the Lord, the great and awesome,’ directly echoing his prayer invocation in 1:5; Swete LXX 4:14 renders τοῦ θεοῦ ἡμῶν ‘our God’). Imperative וְהִלָּחֲמוּ (Niphal לָחַם I H3898, ‘fight!’) rallies every man around his closest kin and home."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NEH-04-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when our enemies heard that it was known to us, and God had frustrated their counsel, that we returned, all of us, to the wall, each to his work.",
+      "literary": "When our enemies heard that their scheme was known to us and that God had thwarted their counsel, every one of us returned to the wall, each man to his task.",
+      "dynamic": "When our enemies heard that we knew about their plot and that God had frustrated their plan, all of us went back to the wall, each returning to his own work.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 2 in ch. 4); Masoretic 4:9 (= English / Swete LXX 4:15); second of 3 occurrences of אֱלֹהִים (H430) in ch. 4. Seeing Jerusalem visibly mobilized and their element of surprise gone (כִּי־נוֹדַע לָנוּ, Niphal יָדַע H3045), the coalition abandons the ambush—an outcome Nehemiah credits directly to divine intervention: וַיָּפֶר הָאֱלֹהִים אֶת־עֲצָתָם (‘and God frustrated / brought to nothing their counsel,’ Hiphil פָּרַר I H6565 ‘break/frustrate,’ not homograph ‘split,’ + עֵצָה H6098; compare 2 Sam 15:34; Ps 33:10; Swete LXX διεσκέδασεν ὁ θεὸς τὴν βουλὴν αὐτῶν). Masoretic Ketiv/Qere: Ketiv reads long form ונשוב vs. Qere apocopated short wayyiqtol וַנָּשָׁב (‘and we returned,’ שׁוּב H7725); the main text follows the Qere."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NEH-04-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass from that day [onward], half of my attendants [were] doing the work, and half of them [were] holding the spears, the shields, and the bows, and the coats-of-mail; and the commanders [were] behind all [the] house of Judah.",
+      "literary": "From that day onward, half of my attendants labored on the work while the other half stood ready with spears, shields, bows, and coats of mail; and the commanders took position behind the entire house of Judah",
+      "dynamic": "From that day on, half of my men carried on the construction work, while the other half stood ready with spears, shields, bows, and body armor. Meanwhile, the officers stood behind all the people of Judah",
+      "exegetical_note": "Masoretic 4:10 (= English / Swete LXX 4:16). Describes Nehemiah’s permanent armed-construction regimen. Noun נְעָרַי (‘my young men / attendants / personal retainers,’ נַעַר H5288; also vv. 16–17; 5:10, 16; 13:19) denotes Nehemiah’s personal gubernatorial staff and bodyguard; Swete’s Septuagint (4:16) famously misreads the root as נָעַר H5287 (‘shake out’), translating τῶν ἐκτετιναγμένων (‘of those shaken out’). Plural הַשִּׁרְיֹנִים (שִׁרְיוֹן H8302, ‘coats of mail / body armor,’ Swete LXX οἱ θώρακες ‘breastplates,’ not ‘lances’) completes the fourfold panoply alongside spears (רֹמַח H7420), shields (מָגֵן H4043), and bows (קֶשֶׁת H7198); notice the unusual initial conjunction on וְהָרְמָחִים. The provincial commanders (הַשָּׂרִים H8269) positioned themselves behind the entire Judean workforce (כָּל־בֵּית יְהוּדָה) to coordinate defense and sustain morale."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NEH-04-P2",
+      "is_poetry": false,
+      "analytical": "Those building on the wall, and those carrying burdens, loading [themselves]—with one of his hands [each was] doing the work, and [the] other [was] holding the weapon.",
+      "literary": "who were rebuilding the wall. Those who hauled burdens bore their loads so that with one hand each carried on the work, while the other hand gripped a weapon.",
+      "dynamic": "who were rebuilding the wall. Those who hauled materials did their work with one hand and held a weapon in the other,",
+      "exegetical_note": "Masoretic 4:11 (= English / Swete LXX 4:17). Opening participle הַבּוֹנִים בַּחוֹמָה (‘those building on the wall’) may either complete the preceding sentence in v. 10 (‘the whole house of Judah who were building on the wall,’ as reflected in the literary and dynamic renderings and Swete LXX 4:16–17 τῶν οἰκοδομούντων ἐν τῷ τείχει) or stand as a fronted subject introducing v. 11 (preserved in the analytical rendering). Rare spelling עֹמְשִׂים (written with śîn for Qal participle of עָמַס H6006, ‘loading / carrying a load’; Swete LXX reads ἐν ὅπλοις ‘in arms,’ reflecting Hebrew חֲמֻשִׁים ‘armed’) describes the porters bearing stones and rubble while keeping one hand free to grip הַשָּׁלַח (‘the weapon / missile / javelin,’ שֶׁלַח H7973; Swete LXX τὴν βολίδα; also v. 17)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NEH-04-P2",
+      "is_poetry": false,
+      "analytical": "And the builders—each [had] his sword strapped upon his loins as they built; and the one blowing the ram’s-horn [shofar was] beside me.",
+      "literary": "As for the builders, each man worked with his sword bound at his waist; and the blower of the ram’s horn remained at my side.",
+      "dynamic": "and every builder wore his sword strapped at his side as he worked. The man who blew the ram’s horn stayed right beside me.",
+      "exegetical_note": "Masoretic 4:12 (= English / Swete LXX 4:18). Because masons needed both hands to lay stone and mortar, each builder wore his sword strapped at his waist (חַרְבּוֹ אֲסוּרִים עַל־מָתְנָיו, Qal passive participle of אָסַר H631 in masculine plural agreeing ad sensum with collective אִישׁ / הַבּוֹנִים + dual מֹתֶן H4975 ‘loins / waist’). Alongside Nehemiah stood הַתּוֹקֵעַ בַּשּׁוֹפָר (‘the one blowing the ram’s horn / shofar,’ תָּקַע H8628 + שׁוֹפָר H7782; Swete LXX ὁ σαλπίζων ἐν τῇ κερατίνῃ), ready to broadcast a citywide rally signal. Swete’s Septuagint (4:18) shifts the final pronoun from first-person אֶצְלִי (‘beside me’) to third-person ἐχόμενα αὐτοῦ (‘beside him’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NEH-04-P2",
+      "is_poetry": false,
+      "analytical": "And I said to the nobles and to the officials and to [the] rest of the people, “The work [is] great and wide, and we [are] separated upon the wall, far each from his brother.",
+      "literary": "Then I instructed the nobles, the officials, and the rest of the people, “The work is vast and far-reaching, and we are spread out along the wall, distant one from another.",
+      "dynamic": "Then I told the nobles, the officials, and the rest of the people, “This project is huge and sprawling, and our crews are scattered far apart along the wall.",
+      "exegetical_note": "Masoretic 4:13 (= English / Swete LXX 4:19). Nehemiah again addresses all three civic groups—nobles (הַחֹרִים H2715), officials (הַסְּגָנִים H5461; rendered τοὺς ἄρχοντας here in Swete 4:19), and the rest of the people (יֶתֶר הָעָם)—to explain the tactical emergency protocol (vv. 13–14). Because the perimeter stretched across roughly one and a half to two miles (הַמְּלָאכָה הַרְבֵּה וּרְחָבָה, ‘the work is great and wide/extensive,’ רָחָב H7342), the work crews were thinly dispersed (Niphal participle נִפְרָדִים, פָּרַד H6504 ‘separated / spread apart,’ רְחוֹקִים אִישׁ מֵאָחִיו ‘far each from his brother’) and vulnerable to concentrated local assault."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NEH-04-P2",
+      "is_poetry": false,
+      "analytical": "In [whatever] place you hear the sound of the ram’s-horn [shofar], there you shall gather to us; our God will fight for us!”",
+      "literary": "At whatever place you hear the blast of the ram’s horn, assemble to us there; our God will fight for us!”",
+      "dynamic": "Wherever you hear the blast of the ram’s horn, rally to us there. Our God will fight for us!”",
+      "exegetical_note": "Masoretic 4:14 (= English / Swete LXX 4:20); third of 3 occurrences of אֱלֹהִים (H430) in ch. 4. Establishes a rapid-response alarm system around קוֹל הַשּׁוֹפָר (‘the sound of the ram’s horn,’ קוֹל H6963 + שׁוֹפָר H7782; Swete LXX τὴν φωνὴν τῆς κερατίνης), commanding the crews to converge (Niphal תִּקָּבְצוּ, קָבַץ H6908) wherever an attack occurs. The climactic assurance אֱלֹהֵינוּ יִלָּחֶם לָנוּ (‘Our God will fight for us!’ Niphal לָחַם I H3898, not homograph ‘eat’) echoes Israel’s foundational Exodus and Deuteronomic creed (Exod 14:14; Deut 1:30; 3:22; Josh 10:14; 23:10)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NEH-04-P2",
+      "is_poetry": false,
+      "analytical": "So we [were] doing the work, and half of them [were] holding the spears, from [the] rising of the dawn until [the] coming-out of the stars.",
+      "literary": "So we carried on the work, with half of them holding spears from the rising of dawn until the stars appeared.",
+      "dynamic": "So we kept at the work from the first light of dawn until the stars came out, with half the men holding spears on guard.",
+      "exegetical_note": "Masoretic 4:15 (= English / Swete LXX 4:21). Depicts grueling, sunup-to-sundown endurance: מֵעֲלוֹת הַשַּׁחַר עַד צֵאת הַכּוֹכָבִים (‘from the rising of dawn until the coming out of the stars,’ עָלָה H5927 + שַׁחַר H7837 + יָצָא H3318 + כּוֹכָב H3556)—a classic merism for the entire span of daylight, maximizing construction speed during the fifty-two-day campaign (6:15). Swete’s Septuagint (4:21) renders the dawn phrase somewhat awkwardly as ἀπὸ ἀναβάσεως ἕως τοῦ ὄρθρου (‘from the rising until the dawn’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NEH-04-P2",
+      "is_poetry": false,
+      "analytical": "Also at that time I said to the people, “Let each man and his attendant spend-the-night in [the] midst of Jerusalem, so that they may be for us by night a guard and by day work.”",
+      "literary": "At that same time I also charged the people, “Let each man and his attendant lodge inside Jerusalem, so that by night they may serve as our watch and by day as our labor force.”",
+      "dynamic": "At that same time I also instructed the people, “Let every man and his helper stay overnight inside Jerusalem, so they can serve as our guard by night and work on the wall by day.”",
+      "exegetical_note": "Masoretic 4:16 (= English / Swete LXX 4:22). To prevent night ambushes against commuters returning to outlying villages (like Jericho, Tekoa, Gibeon, and Zanoah in ch. 3) and to bolster Jerusalem’s sparse nighttime population (compare 7:4; 11:1–2), Nehemiah instructs every worker and his attendant (אִישׁ וְנַעֲרוֹ, H376 + H5288) to lodge inside the city: jussive-force יָלִינוּ (לוּן I H3885 ‘lodge / spend the night,’ not homograph לוּן II ‘murmur’). Concise antithetical summary הַלַּיְלָה מִשְׁמָר וְהַיּוֹם מְלָאכָה (‘the night a guard and the day work’) captures the relentless pace. Swete’s Septuagint (4:22) shifts the third-person jussive to a second-person plural imperative Αὐλίσθητε (‘Lodge!’) and reads ὑμῖν (‘for you’) instead of Masoretic לָנוּ (‘for us’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NEH-04-P2",
+      "is_poetry": false,
+      "analytical": "So neither I, nor my brothers, nor my attendants, nor [the] men of the guard who [were] after me—none of us [were] taking-off our garments; each [kept] his weapon [even at] the water.",
+      "literary": "Thus neither I, nor my brothers, nor my attendants, nor the guardsmen who followed me—none of us stripped off our garments; each man kept his weapon even at the water.",
+      "dynamic": "Neither I nor my brothers nor my attendants nor the guards with me ever took off our clothes; each of us kept his weapon close at hand even when going for water.",
+      "exegetical_note": "Masoretic 4:17 (= English / Swete LXX 4:23). Nehemiah leads by personal example alongside his brothers (אַחַי, compare 1:2; 7:2), his retainers (נְעָרַי), and his personal escort (אַנְשֵׁי הַמִּשְׁמָר אֲשֶׁר אַחֲרַי). Emphatic double negation (וְאֵין אֲנִי ... אֵין־אֲנַחְנוּ פֹשְׁטִים בְּגָדֵינוּ, פָּשַׁט H6584 ‘strip/take off’ + בֶּגֶד H899 ‘garments’) means they slept fully clothed and armed for immediate mobilization. Closing textual crux: the terse three-word Hebrew clause אִישׁ שִׁלְחוֹ הַמָּיִם (literally ‘each his weapon [H7973] the water [H4325]’) is famously elliptical. The main text follows the natural sense ‘each [kept] his weapon [even when going to] the water’ (for drinking or washing); alternative philological proposals take שִׁלְחוֹ from שָׁלַח in the sense ‘taking off [clothes only] for washing’ or conjecture an original phrase akin to ‘each with his weapon in his right hand.’ Textual witness note: Swete’s Septuagint (Codex Vaticanus, 4:23) omits both ‘my brothers and my attendants’ and the entire final three-word clause אִישׁ שִׁלְחוֹ הַמָּיִם, ending simply at τὰ ἱμάτια αὐτοῦ (‘his garments’)."
+    }
+  ]
+}

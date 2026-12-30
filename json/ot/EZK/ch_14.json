@@ -1,0 +1,236 @@
+{
+  "book_code": "EZK",
+  "book_name": "Ezekiel",
+  "chapter": 14,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EZK-14-P1",
+      "title": "Idolatrous Elders and Deceived Prophets",
+      "start_verse": 1,
+      "end_verse": 11
+    },
+    {
+      "id": "EZK-14-P2",
+      "title": "Noah, Daniel, and Job: Individual Righteousness Alone Delivers",
+      "start_verse": 12,
+      "end_verse": 20
+    },
+    {
+      "id": "EZK-14-P3",
+      "title": "Four Dread Judgments and a Surviving Remnant as Vindication",
+      "start_verse": 21,
+      "end_verse": 23
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EZK-14-P1",
+      "is_poetry": false,
+      "analytical": "Then men from [the] elders of Israel came to me and sat before me.",
+      "literary": "Then certain elders of Israel came to me and sat down before me.",
+      "dynamic": "Some of the elders of Israel came to consult me and sat down in front of me.",
+      "exegetical_note": "Resumes Ezekiel’s recurring narrative setting of exilic elders assembling at his house in Babylonia (compare 8:1; 20:1). Note the singular verb וַיָּבוֹא (‘and he/there came’, H935) preceding its plural subject אֲנָשִׁים מִזִּקְנֵי יִשְׂרָאֵל (‘men from the elders of Israel’, H376 + H2205)—normal Biblical Hebrew word-order syntax (Swete LXX plural ἦλθον). A Masoretic petuchah immediately follows v. 1, creating a dramatic silent pause before Yahweh exposes their hidden hearts."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EZK-14-P1",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to me, saying:",
+      "literary": "And the word of Yahweh came to me, saying:",
+      "dynamic": "Then the word of Yahweh came to me:",
+      "exegetical_note": "Standard Ezekielian word-event formula וַיְהִי דְבַר־יְהוָה אֵלַי לֵאמֹר (H1697 + H3068; Swete LXX καὶ ἐγένετο λόγος Κυρίου πρὸς μὲ λέγων), following the petuchah after v. 1."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EZK-14-P1",
+      "is_poetry": false,
+      "analytical": "“Son of man, these men have brought-up their detestable-idols upon their heart, and [the] stumbling-block of their iniquity they have set directly-before their face; should I indeed let-myself-be-inquired-of by them?",
+      "literary": "“Son of man, these men have raised their detestable idols into their hearts and fixed the stumbling block of their iniquity straight before their faces; should I truly allow them to consult me?",
+      "dynamic": "“Mortal, these men have cherished their detestable idols in their hearts and placed the stumbling block of their sin straight in front of their eyes. Should I allow them to consult me at all?",
+      "exegetical_note": "Exposes inward idolatry before the elders even speak a word: Hiphil הֶעֱלוּ גִלּוּלֵיהֶם עַל־לִבָּם (‘they have brought up their detestable idols upon their heart’, עָלָה H5927 + גִּלּוּל H1544, occurring 39× in Ezekiel out of 48× OT; Swete LXX softens גִּלּוּלִים to τὰ διανοήματα ‘their thoughts’) stands beside Ezekiel’s signature expression מִכְשׁוֹל עֲוֺנָם (‘the stumbling block of their iniquity’, מִכְשׁוֹל H4383, 8× in Ezekiel out of 14× OT; compare 7:19; 14:4, 7; 18:30; 44:12). The emphatic tolerative Niphal infinitive absolute + imperfect הַאִדָּרֹשׁ אִדָּרֵשׁ לָהֶם (דָּרַשׁ H1875; note rare prosthetic aleph on the infinitive absolute) expresses indignant refusal (compare 20:3, 31). A Masoretic setumah closes v. 3."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EZK-14-P1",
+      "is_poetry": false,
+      "analytical": "Therefore speak to them and say to them, ‘Thus says Lord YHWH: Any man—every man—from [the] house of Israel who brings-up his detestable-idols into his heart and sets [the] stumbling-block of his iniquity directly-before his face, and comes to the prophet—I, YHWH, will-answer him [who] comes with [the] multitude of his detestable-idols,",
+      "literary": "Therefore speak to them and say to them, ‘Thus says the Lord Yahweh: Any man of the house of Israel who raises his detestable idols into his heart and fixes the stumbling block of his iniquity before his face, and yet comes to the prophet—I, Yahweh, will answer him myself as he comes with the multitude of his detestable idols,",
+      "dynamic": "Therefore speak to them and tell them, ‘This is what Sovereign Yahweh says: Whenever anyone from the house of Israel cherishes detestable idols in his heart, sets the stumbling block of his sin right before his face, and still comes to consult a prophet—I, Yahweh, will personally answer him as he comes carrying his multitude of detestable idols,",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv reads preposition + 3fs suffix בה (‘by it / according to it’, i.e., ‘according to the multitude of his idols’, reflected in Swete LXX ἐν οἷς ἐνέχεται ἡ διάνοια αὐτοῦ ‘in the things in which his mind is entangled’), whereas Masoretic Qere (followed here) reads Qal participle/perfect בָא (בּוֹא H935, ‘coming / who comes with the multitude of his detestable idols’). Employs distributive Holiness Code legal casuistry אִישׁ אִישׁ מִבֵּית יִשְׂרָאֵל (‘any man whatever of the house of Israel’, compare Lev 17:3, 8, 10, 13; Ezek 14:7). The tolerative/reflexive Niphal נַעֲנֵיתִי (BDB עָנָה I H6030b, ‘answer/respond’, distinct from homograph עָנָה IV ‘sing’) announces that Yahweh himself will intercept the idolatrous inquirer. Contains both compound אֲדֹנָי יְהוִה (H136 + H3069) and standalone יְהוָה (H3068)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EZK-14-P1",
+      "is_poetry": false,
+      "analytical": "in-order to seize [capture] [the] house of Israel by their heart, because they have become-estranged from-upon me through their detestable-idols, all of them.’",
+      "literary": "in order to take hold of the house of Israel in their heart, because they have all become estranged from me through their detestable idols.’",
+      "dynamic": "so that I may recapture the hearts of the house of Israel, who have all become estranged from me because of their detestable idols.’",
+      "exegetical_note": "Reveals the redemptive aim beneath Yahweh’s stern confrontation: Qal infinitive תְּפֹשׂ (תָּפַשׂ H8610, ‘seize/lay hold of’) targets בְּלִבָּם (‘by/in their heart’, H3820) to shock them back from Niphal נָזֹרוּ (BDB זוּר I H2114a, ‘become estranged/alienated’, distinct from homograph זוּר II H2114b ‘be loathsome’; Swete LXX ἀπηλλοτριωμένας). A Masoretic setumah closes v. 5."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EZK-14-P1",
+      "is_poetry": false,
+      "analytical": "Therefore say to [the] house of Israel, ‘Thus says Lord YHWH: Turn-back, and turn [yourselves] away from your detestable-idols, and from all your abominations turn-away your faces!",
+      "literary": "Therefore say to the house of Israel, ‘Thus says the Lord Yahweh: Repent and turn away from your detestable idols, and turn your faces away from all your abominations!",
+      "dynamic": "Therefore tell the house of Israel, ‘This is what Sovereign Yahweh says: Repent! Turn away from your detestable idols, and turn your faces away from all your vile practices!",
+      "exegetical_note": "Issues a rare, urgent prophetic call to repentance in Ezekiel using a triple deployment of שׁוּב (H7725): Qal imperative שׁוּבוּ (‘turn back / repent’) joined with Hiphil וְהָשִׁיבוּ (‘turn away’—used reflexively/intransitively as in 18:30, 32) and repeated הָשִׁיבוּ פְנֵיכֶם (‘turn away your faces’, contrasting with setting the stumbling block נֹכַח פְּנֵיהֶם ‘before their face’ in vv. 3–4). Contains compound אֲדֹנָי יְהוִה (H136 + H3069; Swete LXX doubles κύριος Κύριος)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EZK-14-P1",
+      "is_poetry": false,
+      "analytical": "For any man—every man—from [the] house of Israel or from the resident-alien who sojourns in Israel who separates-himself from-following me, and brings-up his detestable-idols into his heart, and sets [the] stumbling-block of his iniquity directly-before his face, and comes to the prophet to inquire for himself through me—I, YHWH, [am] answering him by myself!",
+      "literary": "For anyone of the house of Israel, or of the resident aliens who sojourn in Israel, who separates himself from me, raises his detestable idols into his heart, fixes the stumbling block of his iniquity before his face, and still comes to a prophet to consult me for himself—I, Yahweh, will answer him myself!",
+      "dynamic": "For if anyone of the house of Israel, or any resident foreigner living in Israel, turns away from following me, cherishes detestable idols in his heart, sets the stumbling block of his sin before his eyes, and still comes to a prophet to inquire of me—I, Yahweh, will answer him personally!",
+      "exegetical_note": "Extends the covenant verdict equally to both native Israelite and הַגֵּר אֲשֶׁר־יָגוּר בְּיִשְׂרָאֵל (‘the resident alien who sojourns in Israel’, H1616 + H1481; Swete LXX τῶν προσηλύτων τῶν προσηλυτευόντων), directly echoing Lev 17:8, 10, 13 and 20:2. The Niphal verb וְיִנָּזֵר (נָזַר H5144a, occurring strictly once in Ezekiel out of 10× OT, normally denoting sacred consecration as in Lev 22:2 and Num 6) is inverted with biting irony: here the apostate ‘consecrates/separates himself’ away from Yahweh! The closing Niphal participle נַעֲנֶה־לּוֹ בִּי (‘am answering him by myself’, H6030b) plays directly on לִדְרָשׁ־לוֹ בִי (‘to inquire for himself through me’, H1875)—bypassing the prophet so Yahweh deals directly with the hypocrite. Contains H3068."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EZK-14-P1",
+      "is_poetry": false,
+      "analytical": "And I will set my face against that man, and I will make him appalled [desolate] for a sign and for proverbs, and I will cut him off from [the] midst of my people; and you will know that I [am] YHWH.",
+      "literary": "I will set my face against that man and make him a stark sign and a byword of scorn, and I will cut him off from among my people; then you will know that I am Yahweh.",
+      "dynamic": "I will set my face against that person, make him a shocking warning and a byword, and cut him off from among my people. Then you will know that I am Yahweh.",
+      "exegetical_note": "Combines two solemn Holiness Code sanctions—וְנָתַתִּי פָנַי בָּאִישׁ הַהוּא (‘I will set my face against that man’) and וְהִכְרַתִּיו מִתּוֹךְ עַמִּי (‘and I will cut him off from the midst of my people’, compare Lev 17:10; 20:3–6)—with the Deuteronomic curse of becoming לְאוֹת וְלִמְשָׁלִים (‘a sign and bywords/proverbs’, אוֹת H226 + מָשָׁל H4912; compare Deut 28:37, 46). WLC vocalizes וַהֲשִׂמֹתִיהוּ as Hiphil of שָׁמֵם (H8074, ‘make appalled/devastated’, with sin for shin, though some lexicographers parse it as an unusual Hiphil of שׂוּם ‘make/set’, compare Swete LXX θήσομαι αὐτὸν εἰς ἔρημον καὶ εἰς ἀφανισμόν ‘I will make him a wasteland and an obliteration’). Closes with the recognition formula (H3068) and a Masoretic setumah."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EZK-14-P1",
+      "is_poetry": false,
+      "analytical": "And as for the prophet, if he is-enticed [deceived] and speaks a word, I, YHWH, have enticed [deceived] that prophet; and I will stretch-out my hand against him and destroy him from [the] midst of my people Israel.",
+      "literary": "And if the prophet is deceived and speaks a word, I, Yahweh, have deceived that prophet; and I will reach out my hand against him and destroy him from among my people Israel.",
+      "dynamic": "And if a prophet is enticed into delivering a message, I, Yahweh, myself have enticed that prophet; and I will stretch out my hand against him and wipe him out from among my people Israel.",
+      "exegetical_note": "Confronts one of Ezekiel’s starkest theological statements: Pual יְפֻתֶּה (‘is enticed/deceived’) matched by Piel אֲנִי יְהוָה פִּתֵּיתִי (‘I, Yahweh, have enticed/deceived’, פָּתָה H6601b, occurring strictly twice in Ezekiel—both right here in v. 9; Swete LXX πεπλάνηκα ‘I have led astray’). Within biblical theology, this expresses sovereign judicial abandonment—giving a corrupt prophet and idolatrous inquirers over to the very delusions they crave (directly paralleling the lying spirit in Micaiah’s vision, 1 Kgs 22:19–23, and Paul’s judicial delusion in 2 Thess 2:11)—while holding the prophet fully accountable (וְהִשְׁמַדְתִּיו, H8045). Contains H3068."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EZK-14-P1",
+      "is_poetry": false,
+      "analytical": "And they will bear their iniquity: like [the] iniquity of the one-inquiring, like [the] iniquity of the prophet it will be,",
+      "literary": "They will both bear their guilt: the guilt of the prophet will be the same as the guilt of the one who inquires,",
+      "dynamic": "Both of them will bear the full penalty of their guilt—the guilt of the prophet will be identical to the guilt of the one who consulted him—",
+      "exegetical_note": "Uses the classic Hebrew comparative symmetry כַּעֲוֺן הַדֹּרֵשׁ כַּעֲוֺן הַנָּבִיא (‘like the iniquity of the inquirer, like the iniquity of the prophet’, עָוֺן H5771 3×, encompassing both moral guilt and its judicial penalty; Swete LXX κατὰ τὸ ἀδίκημα τοῦ ἐπερωτῶντος, καὶ κατὰ τὸ ἀδίκημα ὁμοίως τῷ προφήτῃ). Neither deceitful counselor nor idolatrous client can shift blame onto the other."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EZK-14-P1",
+      "is_poetry": false,
+      "analytical": "so-that [the] house of Israel may no longer stray from-following me, and may no longer defile-themselves with all their transgressions; and they will be to me for a people, and I myself will be to them for God—declaration of Lord YHWH.’”",
+      "literary": "so that the house of Israel may no longer go astray from me, nor defile themselves any longer with all their transgressions, but may be my people, and I may be their God, declares the Lord Yahweh.’”",
+      "dynamic": "so that the house of Israel will never again stray from following me or defile themselves with all their rebellions. Then they will be my people, and I will be their God, declares Sovereign Yahweh.’”",
+      "exegetical_note": "Crowns the severe purification of vv. 3–10 with Israel’s foundational covenant formula וְהָיוּ לִי לְעָם וַאֲנִי אֶהְיֶה לָהֶם לֵאלֹהִים (‘and they will be to me a people, and I will be to them God’, H5971 + H430, the sole occurrence of אֱלֹהִים in ch. 14; compare Exod 6:7; Lev 26:12; Jer 31:33; Ezek 11:20; 36:28; 37:23, 27; echoed in 2 Cor 6:16 ἔσομαι αὐτῶν Θεός, καὶ αὐτοὶ ἔσονταί μου λαός). Contains compound אֲדֹנָי יְהוִה (H136 + H3069) and closes with a Masoretic petuchah."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EZK-14-P2",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to me, saying:",
+      "literary": "And the word of Yahweh came to me, saying:",
+      "dynamic": "The word of Yahweh came to me:",
+      "exegetical_note": "Standard word-event formula (H1697 + H3068; Swete LXX Καὶ ἐγένετο λόγος Κυρίου πρὸς μὲ λέγων) following the petuchah at v. 11, launching a tightly structured four-case legal disputation on the limits of vicarious righteousness (vv. 12–23)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EZK-14-P2",
+      "is_poetry": false,
+      "analytical": "“Son of man, [when] a land sins against me by acting-unfaithfully [with] treachery, and I stretch-out my hand against it and break for it [the] staff of bread, and send famine into it, and cut-off from it man and beast,",
+      "literary": "“Son of man, if a land sins against me by breaking faith treacherously, and I stretch out my hand against it and snap its staff of bread, and send famine upon it, and cut off from it both human and beast,",
+      "dynamic": "“Mortal, suppose a land sins against me by committing blatant treachery, so that I stretch out my hand against it, cut off its food supply, send famine upon it, and wipe out both people and animals from it.",
+      "exegetical_note": "Sets up a generalized hypothetical case (anarthrous אֶרֶץ ‘a land’, H776) before focusing on Jerusalem in v. 21. Combines priestly covenant-treachery cognate לִמְעָל־מַעַל (מָעַל H4603 + BDB מַעַל I H4604, ‘act unfaithfully with treachery’, compare Lev 5:15; 26:40; Ezek 15:8; 17:20; 18:24) with the Lev 26:26 famine idiom מַטֵּה־לָחֶם (‘staff/support of bread’, H4294 + H3899; compare 4:16; 5:16; Swete LXX στήριγμα ἄρτου) and the sweeping judgment pair אָדָם וּבְהֵמָה (‘human and beast’, H120 + H929, repeated in vv. 17, 19, 21)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EZK-14-P2",
+      "is_poetry": false,
+      "analytical": "if these three men were in its midst—Noah, Daniel, and Job—they themselves by their righteousness would rescue [only] their [own] life—declaration of Lord YHWH.",
+      "literary": "though these three men—Noah, Daniel, and Job—stood within it, by their righteousness they could rescue only their own lives, declares the Lord Yahweh.",
+      "dynamic": "Suppose these three men—Noah, Daniel, and Job—were living there: their righteousness could rescue only their own lives, declares Sovereign Yahweh.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv reads defective דנאל (Danel, without yod), whereas Masoretic Qere (followed here, with WLC adaptation note n=a) reads plene דָּנִיֵּאל (‘Daniel’, H1840; Swete LXX Δανιήλ; identical K/Q at 14:20 and 28:3). The identity of דנאל / דָּנִיֵּאל is a celebrated crux: (1) Masoretic Qere, LXX, and traditional exegesis identify him with the biblical Jewish exile Daniel (taken to Babylon in 605 BCE, whose famed wisdom and faithfulness were already renowned roughly thirteen years before Ezekiel’s 592 BCE oracle); (2) many historical-critical scholars link the consonantal Ketiv דנאל to the legendary ancient righteous king Dnʾil (Danel) of the Ugaritic Aqhat Epic, noting his placement alongside pre-Mosaic, non-Israelite archetypes Noah (נֹחַ, H5146) and Job (אִיּוֹב, H347) and the child-rescue motif of vv. 16, 18, 20. Either way, the theological point is piercing: unlike Abraham’s plea for Sodom (Gen 18:22–33), Judah’s corruption has crossed the point where even history’s supreme paragons of צְדָקָה (‘righteousness’, H6666) could rescue anyone beyond themselves (Piel יְנַצְּלוּ נַפְשָׁם, H5337 + H5315). Contains compound אֲדֹנָי יְהוִה (H136 + H3069)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EZK-14-P2",
+      "is_poetry": false,
+      "analytical": "If I should cause wild beasts to-pass through the land, and they bereave it, and it becomes a desolation with no one passing-through because-of the beasts,",
+      "literary": "If I send wild beasts through the land so that they ravage it and it becomes a desolation, with no one passing through because of the beasts,",
+      "dynamic": "Or suppose I send ferocious wild animals across the land so that they ravage its population and turn it into a wasteland where no one dares to travel because of the beasts.",
+      "exegetical_note": "Introduces the second covenant plague from Lev 26:22 with hypothetical particle לוּ (‘if / suppose’, H3863) and collective singular חַיָּה רָעָה (‘evil/wild beasts’, H2416c + H7451; Swete LXX plural θηρία πονηρά). Piel וְשִׁכְּלָתָּה (שָׁכֹל H7921, ‘bereave [of children/inhabitants]’; compare 5:17; 36:12–14) turns the territory into Ezekiel’s recurring שְׁמָמָה (‘desolation/wasteland’, H8077)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EZK-14-P2",
+      "is_poetry": false,
+      "analytical": "[even if] these three men [were] in its midst, [as] I live—declaration of Lord YHWH—neither sons nor daughters would they deliver; they alone would be-delivered, while the land would become a desolation.",
+      "literary": "though these three men stood within it, as I live, declares the Lord Yahweh, they could rescue neither sons nor daughters; they alone would be rescued, and the land would become a desolation.",
+      "dynamic": "Even if those three stood in its midst, by my own life, declares Sovereign Yahweh, they could save neither sons nor daughters. They alone would escape with their lives, while the land became a desolate waste.",
+      "exegetical_note": "Escalates the verdict with Yahweh’s solemn self-oath חַי־אָנִי נְאֻם אֲדֹנָי יְהוִה (‘as I live, declares the Lord Yahweh’, H2416 + H5002 + H136 + H3069; Swete LXX ζῶ ἐγώ, λέγει Κύριος) followed by the classic Hebrew oath-negation אִם ... וְאִם (‘neither … nor’, H518). Contrasts active Hiphil יַצִּילוּ (‘they would deliver [others]’) with passive Niphal יִנָּצֵלוּ (‘they alone would be delivered’, נָצַל H5337) to sharpen the impossibility of saving even one’s own children (contrasting starkly with Noah’s family in Gen 7:1 and Job’s intercession in Job 1:5)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EZK-14-P2",
+      "is_poetry": false,
+      "analytical": "Or [if] I bring a sword upon that land and say, ‘Sword, pass-through the land!’ and I cut-off from it man and beast,",
+      "literary": "Or if I bring a sword upon that land and say, ‘Let a sword pass through the land,’ and I cut off from it both human and beast,",
+      "dynamic": "Or suppose I bring the sword against that land and command, ‘Sword, sweep through the land!’ wiping out both people and animals from it.",
+      "exegetical_note": "Presents the third plague (Lev 26:25)—invading armies personified by direct divine command חֶרֶב תַּעֲבֹר בָּאָרֶץ (‘Sword, pass through the land!’, H2719 + H5674; Swete LXX third-person imperative Ῥομφαία διελθάτω διὰ τῆς γῆς)—anticipating the extended Song of the Sword in ch. 21."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EZK-14-P2",
+      "is_poetry": false,
+      "analytical": "and these three men [were] in its midst, [as] I live—declaration of Lord YHWH—they would not deliver sons or daughters, for they alone would be-delivered.",
+      "literary": "though these three men stood within it, as I live, declares the Lord Yahweh, they could rescue neither sons nor daughters; they alone would be rescued.",
+      "dynamic": "Even if those three stood in its midst, by my own life, declares Sovereign Yahweh, they could save neither sons nor daughters; only they themselves would be spared.",
+      "exegetical_note": "Repeats the solemn oath refrain (H136 + H3069) with slight rhetorical variation—switching from oath-conditional אִם (v. 16) to direct negation לֹא יַצִּילוּ בָּנִים וּבָנוֹת (‘they will not deliver sons and daughters’) followed by adversative כִּי (‘but/rather’, H3588)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EZK-14-P2",
+      "is_poetry": false,
+      "analytical": "Or [if] I send pestilence into that land and pour-out my fury upon it in blood, to cut-off from it man and beast,",
+      "literary": "Or if I send pestilence into that land and pour out my fury upon it in blood, to cut off from it both human and beast,",
+      "dynamic": "Or suppose I send a deadly plague into that land and pour out my fury on it in bloodshed, cutting off both people and animals from it.",
+      "exegetical_note": "Completes the fourfold plague cycle with דֶּבֶר (‘pestilence/plague’, H1698; Swete LXX θάνατον ‘death’, standard LXX rendering of דֶּבֶר throughout Ezekiel; compare Lev 26:25) paired with וְשָׁפַכְתִּי חֲמָתִי עָלֶיהָ בְּדָם (‘and pour out my fury upon it in blood’, H8210 + H2534 + H1818; compare 38:22), where בְּדָם signifies lethal bloodshed and violent mortality."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EZK-14-P2",
+      "is_poetry": false,
+      "analytical": "and Noah, Daniel, and Job [were] in its midst, [as] I live—declaration of Lord YHWH—neither son nor daughter would they deliver; they themselves by their righteousness would deliver [only] their [own] life.",
+      "literary": "though Noah, Daniel, and Job stood within it, as I live, declares the Lord Yahweh, they could rescue neither son nor daughter; by their righteousness they could rescue only their own lives.",
+      "dynamic": "Even if Noah, Daniel, and Job stood in its midst, by my own life, declares Sovereign Yahweh, they could save neither a son nor a daughter; by their righteousness they could save only themselves.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv again reads defective דנאל (Danel), whereas Masoretic Qere (followed here, with WLC adaptation note n=a) reads plene דָּנִיֵּאל (‘Daniel’, H1840; Swete LXX Δανιήλ; see note at 14:14). Brings the fourfold legal litany to an emphatic inclusio by naming all three figures once more (matching v. 14), sharpening plural ‘sons and daughters’ into singular אִם־בֵּן אִם־בַּת (‘not even a single son or daughter’), and shifting from Niphal (vv. 16, 18) back to active Hiphil יַצִּילוּ נַפְשָׁם (‘they would deliver their own life’, H5337). Contains compound אֲדֹנָי יְהוִה (H136 + H3069) and closes with a Masoretic petuchah."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EZK-14-P3",
+      "is_poetry": false,
+      "analytical": "For thus says Lord YHWH: How-much-more when I have sent my four severe [evil] acts-of-judgment—sword, and famine, and wild beast, and pestilence—against Jerusalem, to cut-off from it man and beast!",
+      "literary": "For thus says the Lord Yahweh: How much more when I send upon Jerusalem my four dread acts of judgment—sword, famine, wild beasts, and pestilence—to cut off from it both human and beast!",
+      "dynamic": "For this is what Sovereign Yahweh says: How much worse will it be when I unleash all four of my dreadful judgments against Jerusalem—sword, famine, wild beasts, and plague—to wipe out both people and animals from it!",
+      "exegetical_note": "Delivers the devastating a fortiori climax (אַף כִּי, ‘how much more!’, H637 + H3588; Swete LXX conditional Ἐὰν δὲ καί ‘and even if’): if not even Noah, Daniel, and Job could rescue a single child from ONE plague, Jerusalem stands utterly doomed under ALL FOUR—אַרְבַּעַת שְׁפָטַי הָרָעִים (‘my four severe/dread acts of judgment’, שֶׁפֶט H8201, occurring 10× in Ezekiel out of 16× OT; compare 5:10, 15; 16:41; and the four horsemen’s triad plus wild beasts in Rev 6:8). Contains compound אֲדֹנָי יְהֹוִה (H136 + H3069)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EZK-14-P3",
+      "is_poetry": false,
+      "analytical": "Yet behold, an escaped-remnant has-been-left in it, those being-brought-out, sons and daughters; behold, they [are] coming-out to you, and you will see their way and their deeds, and you will be-consoled concerning the calamity [evil] that I have brought upon Jerusalem—all that I have brought upon her.",
+      "literary": "Yet look, a surviving remnant will be left in her—sons and daughters who will be brought out. See, they will come out to you, and when you see their ways and their deeds, you will be consoled for the calamity that I have brought upon Jerusalem, for all that I have brought upon her.",
+      "dynamic": "Yet some survivors will still be left in the city—sons and daughters who will be led out to you in exile. When they arrive and you see their conduct and their deeds for yourselves, you will be reconciled to the disaster I brought on Jerusalem—every bit of what I brought upon her.",
+      "exegetical_note": "Anticipates a startling objection to vv. 14–20: if sons and daughters cannot be spared by righteous parents, why will some Judean survivors (פְּלֵטָה, H6413, sole occurrence in Ezekiel; Hophal participle הַמּוּצָאִים ‘those being brought out’ into exile, יָצָא H3318) survive the 586 BCE fall? Ezekiel answers with biting irony: they are NOT spared because they are righteous! Rather, observing their incorrigible conduct (דַּרְכָּם וְאֶת־עֲלִילוֹתָם, H1870 + H5949) will console (Niphal וְנִחַמְתֶּם, נָחַם H5162) the stunned exiles of 597 BCE by proving Jerusalem’s guilt beyond dispute. Textual witness: Swete LXX lacks the entire second half of v. 22 and first half of v. 23 (וְנִחַמְתֶּם ... וְנִחֲמוּ אֶתְכֶם כִּי־תִרְאוּ אֶת־דַּרְכָּם וְאֶת־עֲלִילוֹתָם), a textbook homoioteleuton caused by the eye jumping between the two identical phrases אֶת־דַּרְכָּם וְאֶת־עֲלִילוֹתָם in vv. 22 and 23."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EZK-14-P3",
+      "is_poetry": false,
+      "analytical": "And they will console you when you see their way and their deeds; and you will know that not without-cause have I done all that I have done in her—declaration of Lord YHWH.”",
+      "literary": "They will console you when you see their ways and their deeds; and you will know that it was not without just cause that I carried out everything I did in her, declares the Lord Yahweh.”",
+      "dynamic": "Yes, they will bring you comfort when you see their behavior and their deeds, for then you will know that I did not act without cause in everything I have done to Jerusalem, declares Sovereign Yahweh.”",
+      "exegetical_note": "Caps Ezekiel’s theodicy with the adverb חִנָּם (‘without cause / gratuitously’, H2600; Swete LXX οὐ μάτην ‘not in vain’; compare 6:10): seeing the unrepentant character of the post-586 deportees will vindicate Yahweh’s justice in destroying Zion (compare 12:16). Contains compound אֲדֹנָי יְהֹוִה (H136 + H3069) and closes with a Masoretic petuchah."
+    }
+  ]
+}

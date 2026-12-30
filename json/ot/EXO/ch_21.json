@@ -1,0 +1,368 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 21,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-21-P1",
+      "title": "Laws Concerning Hebrew Servants",
+      "start_verse": 1,
+      "end_verse": 11
+    },
+    {
+      "id": "EXO-21-P2",
+      "title": "Laws on Homicide, Assault, and Lex Talionis",
+      "start_verse": 12,
+      "end_verse": 27
+    },
+    {
+      "id": "EXO-21-P3",
+      "title": "Laws on Goring Oxen and Open Pits",
+      "start_verse": 28,
+      "end_verse": 36
+    },
+    {
+      "id": "EXO-21-P4",
+      "title": "Restitution for Stolen Livestock",
+      "start_verse": 37,
+      "end_verse": 37
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-21-P1",
+      "is_poetry": false,
+      "analytical": "Now these [are] the ordinances [judgments] which you shall set before them:",
+      "literary": "Now these are the ordinances that you shall set before them:",
+      "dynamic": "These are the legal rulings that you must set before them:",
+      "exegetical_note": "WLC opens a paragraph break launching the civil case-law section of the Book of the Covenant (21:1–22:16, continuing Yahweh’s Sinai instructions to Moses from 20:22). DIVINE-NAME AUDIT FOR EXODUS 21: ZERO occurrences of H3068 (יְהוָה) appear anywhere in ch. 21; H430 (הָאֱלֹהִים, ‘God’) appears twice (vv. 6, 13). VERIFIED QUMRAN DSS BOUNDS FOR EXODUS 21: 4QpaleoExodᵐ (4Q22) is strictly extant ONLY at 21:5–6, 13–14, and 22–32 (lacunose elsewhere, including 21:8); 4QpaleoGen-Exodˡ (4Q11) and 4QExodᶜ (4Q14) preserve zero extant text in ch. 21. Locked Pentateuch term מִשְׁפָּט (H4941, plural הַמִּשְׁפָּטִים ‘ordinances / legal rulings,’ Swete LXX δικαιώματα), echoing the covenant-presentation formula of 19:7, תָּשִׂים לִפְנֵיהֶם (‘you shall set before them’). Note MT Exodus 21 contains 37 verses (MT 21:37 = English and Swete LXX 22:1)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-21-P1",
+      "is_poetry": false,
+      "analytical": "When you buy a Hebrew slave, six years he shall serve, and in the seventh he shall go out free, for nothing.",
+      "literary": "When you purchase a Hebrew slave, he shall serve for six years; in the seventh year he shall go free, paying nothing.",
+      "dynamic": "If you buy a Hebrew slave, he is to serve for six years, but in the seventh year he must go free without paying anything.",
+      "exegetical_note": "Significantly, Israel’s civil code opens with protections curbing debt-slavery—immediately applying the liberating memory of the Exodus (20:2) to Israel’s own social ethics. Standard casuistic legal syntax uses כִּי (‘When/If’) for the primary case and אִם (‘If’) for sub-clauses (vv. 3–5). Locked Pentateuch term עֶבֶד (H5650, ‘slave,’ paired with gentilic עִבְרִי H5680 ‘Hebrew,’ Swete LXX παῖδα Ἐβραῖον) and עָבַד (H5647, ‘serve’). First canonical occurrence of חָפְשִׁי (H2670, ‘free,’ cognate with Akkadian hupshu), paired with חִנָּם (H2600, ‘for nothing / without redemption fee,’ Swete LXX δωρεάν). Compare parallel manumission legislation in Deut 15:12–18 (which expands to generous parting provisions and explicitly covers both male and female debt-servants) and Lev 25:39–43."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-21-P1",
+      "is_poetry": false,
+      "analytical": "If by himself [in his own body] he comes in, by himself he shall go out; if he [is the] husband of a wife, then his wife shall go out with him.",
+      "literary": "If he enters alone, he shall leave alone; if he is already married, his wife shall leave with him.",
+      "dynamic": "If he came alone, he is to leave alone; if he was already married, his wife must go free with him.",
+      "exegetical_note": "Rare idiomatic noun בְּגַפּוֹ (גַּף H1610, occurring in this sense only here and v. 4—literally ‘with his own body/back,’ i.e., ‘single/alone,’ Swete LXX αὐτὸς μόνος) contrasts with בַּעַל אִשָּׁה (‘husband of a wife,’ i.e., already married upon entering debt-servitude). The statute guarantees that an existing marriage cannot be broken up when the six-year term concludes."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-21-P1",
+      "is_poetry": false,
+      "analytical": "If his master gives to him a wife, and she bears to him sons or daughters, the wife and her children shall belong to her master, and he shall go out by himself.",
+      "literary": "If his master gives him a wife and she bears him sons or daughters, the wife and her children shall belong to her master, and he shall go out alone.",
+      "dynamic": "If his master gives him a wife and she bears him sons or daughters, the woman and her children remain the property of her master, and only the man goes free.",
+      "exegetical_note": "Override automated homograph gloss ‘desire’ on אוֹ (H176, ‘or’). Plural-of-status אֲדֹנָיו / לַאדֹנֶיהָ (אָדוֹן H113, morphologically plural construct taking singular verb יִתֶּן) denotes a single master (‘his/her master’). Feminine singular verb תִּהְיֶה agrees grammatically with the primary subject הָאִשָּׁה (‘the wife and her children’). Note Swete LXX levels לַאדֹנֶיהָ (‘to her master’) to τῷ κυρίῳ αὐτοῦ (‘to his master’). Sets up the voluntary lifelong-service option of vv. 5–6."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-21-P1",
+      "is_poetry": false,
+      "analytical": "But if saying the slave says, “I love my master, my wife, and my children; I will not go out free,”",
+      "literary": "But if the slave plainly declares, “I love my master, my wife, and my children; I will not go out free,”",
+      "dynamic": "But if the slave solemnly declares, “I love my master, my wife, and my children, and I do not want to go free,”",
+      "exegetical_note": "Emphatic Qal infinitive absolute + Yiqtol אָמֹר יֹאמַר (‘saying he says / plainly declares,’ Swete LXX ἀποκριθεὶς εἴπῃ) requires an unambiguous, voluntary oral declaration before permanent servitude may be enacted. Locked Pentateuch terms עֶבֶד (H5650, ‘slave’) and אָהַב (H157, stative Qatal אָהַבְתִּי ‘I love,’ denoting both familial devotion and loyal covenant attachment). Verified Qumran scroll 4QpaleoExodᵐ (4Q22) begins its extant ch. 21 coverage here at 21:5–6."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-21-P1",
+      "is_poetry": false,
+      "analytical": "then his master shall bring him near to God [or: the judges], and he shall bring him near to the door or to the doorpost; and his master shall pierce his ear with the awl, and he shall serve him forever [for life].",
+      "literary": "then his master shall bring him to God and take him to the door or the doorpost. There his master shall pierce his ear with an awl, and he shall remain in his service for life.",
+      "dynamic": "then his master must bring him before God. He is to take him to the door or the doorpost and pierce his ear with an awl. Then he will be his slave for life.",
+      "exegetical_note": "CRUCIAL COVENANT-CODE CRUX אֶל־הָאֱלֹהִים (H430, 1st of 2× in ch. 21; recurring at 22:7, 8, 27 [Eng 22:8, 9, 28]): literally ‘to God’ (override raw OSHB gloss), signifying a public ceremony at the local sanctuary or before judicial authorities acting in God’s name so the slave’s consent is publicly verified against coercion (compare Swete LXX πρὸς τὸ κριτήριον τοῦ θεοῦ ‘to the tribunal of God,’ Targum Onqelos ‘before the judges,’ and the omission of הָאֱלֹהִים in Deut 15:17 for a decentralized household rite). Override homograph gloss ‘desire’ on אוֹ (H176, ‘or’). Hapax verb וְרָצַע (H7527, ‘pierce’) pairs with cognate instrument noun מַרְצֵעַ (H4836, ‘awl,’ only here and Deut 15:17), marking lifelong household incorporation at the doorway (דֶּלֶת / מְזוּזָה). Phrase לְעֹלָם (עוֹלָם H5769, ‘forever / for life,’ Swete LXX εἰς τὸν αἰῶνα) signifies lifetime servitude (harmonized in rabbinic jurisprudence with the fiftieth-year Jubilee release in Lev 25:40). Extant in 4QpaleoExodᵐ (4Q22, 21:5–6)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-21-P1",
+      "is_poetry": false,
+      "analytical": "And when a man sells his daughter as a female-slave, she shall not go out like [the] going out of the male-slaves.",
+      "literary": "When a man sells his daughter as a female slave, she shall not go out as the male slaves do.",
+      "dynamic": "If a man sells his daughter as a female slave, she is not to be released in the same way male slaves are.",
+      "exegetical_note": "WLC opens a paragraph break for the case of a daughter sold by an impoverished father as an אָמָה (H519, ‘female slave / maidservant’) with the legal expectation of marriage or concubine status inside the buyer’s household (vv. 8–11). Unlike ordinary six-year male debt-servants (הָעֲבָדִים, locked עֶבֶד H5650; note Swete LXX changes to feminine αἱ δοῦλαι ‘female slaves’), she is not simply dismissed after six years without marital security, but receives the explicit marital and redemption protections of vv. 8–11 (compare Deut 15:12, 17, which grants seventh-year release to non-betrothed female debt-servants)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-21-P1",
+      "is_poetry": false,
+      "analytical": "If she [is] displeasing [evil] in [the] eyes of her master, who designated her for himself, then he shall let her be ransomed; to a foreign people he shall not have authority to sell her, in his dealing-treacherously with her.",
+      "literary": "If she displeases her master, who has designated her for himself, he shall let her be redeemed; he has no right to sell her to a foreign people, for he has dealt faithlessly with her.",
+      "dynamic": "If she does not please the master who designated her for himself, he must allow her to be redeemed. Because he has broken faith with her, he has no right to sell her to foreigners.",
+      "exegetical_note": "MAJOR MASORETIC KETIV/QERE CRUX (לא / לוֹ — one of fifteen classic לא/לוֹ pairs in the Hebrew Bible): Following CHARTER Section 5.2, all primary tiers translate the Masoretic Qere אֲשֶׁר־לוֹ יְעָדָהּ (‘who has designated her for himself,’ יָעַד H3259, supported by SP לו, Swete LXX ἣν αὑτῷ καθωμολογήσατο, and the exact parallel syntax of v. 9 וְאִם־לִבְנוֹ יִיעָדֶנָּה ‘if he designates her for his son’). The consonantal Ketiv reads אֲשֶׁר־לֹא יְעָדָהּ (‘who has NOT designated her’), yielding an equally coherent legal sense: having acquired her with marital expectation, he fails to betroth her and thus deals treacherously with her (בְּבִגְדוֹ־בָהּ, בָּגַד H898 ‘break faith / act treacherously’). Note 4QpaleoExodᵐ (4Q22) is lacunose here at 21:8. TWO OSHB OVERRIDES: בְּעֵינֵי (‘in the eyes of,’ עַיִן H5869a, NOT ‘spring’) and לְעַם (H5971a, ‘people,’ NOT ‘kinsman’—here עַם נָכְרִי denotes foreigners or outsiders beyond her family kin). Locked Pentateuch terms: causative Hiphil וְהֶפְדָּהּ (פָּדָה H6299, ‘let her be ransomed/redeemed’ by her kin) and יִמְשֹׁל (מָשַׁל H4910, ‘have authority/right’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-21-P1",
+      "is_poetry": false,
+      "analytical": "And if for his son he designates her, according to [the] ordinance [custom] of the daughters he shall do to her.",
+      "literary": "If he designates her for his son, he shall treat her according to the rights of daughters.",
+      "dynamic": "If he designates her for his son, he must grant her all the rights of a freeborn daughter.",
+      "exegetical_note": "Verb יִיעָדֶנָּה (יָעַד H3259, ‘designate/betroth’) directly echoes the Qere syntax of v. 8. Locked Pentateuch term מִשְׁפָּט (H4941, כְּמִשְׁפַּט הַבָּנוֹת ‘according to the ordinance/rights of daughters,’ Swete LXX κατὰ τὸ δικαίωμα τῶν θυγατέρων) elevates the young woman out of servile status to the full legal standing, maintenance, and honor of a freeborn daughter-in-law."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-21-P1",
+      "is_poetry": false,
+      "analytical": "If another [wife] he takes for himself, her food [flesh], her clothing, and her marital-rights he shall not diminish.",
+      "literary": "If he takes another wife to himself, he shall not diminish her food, her clothing, or her marital rights.",
+      "dynamic": "If he takes another wife, he must not reduce the first woman’s food, clothing, or marital rights.",
+      "exegetical_note": "Landmark legal protection preventing neglect if the husband takes an additional wife (לֹא יִגְרָע, גָּרַע H1639 ‘diminish/withhold’). Three essential obligations are guaranteed: (1) שְׁאֵרָהּ (H7607, literally ‘her flesh/meat,’ here ‘food/sustenance,’ Swete LXX τὰ δέοντα ‘necessities’); (2) כְּסוּתָהּ (H3682, ‘her clothing/garments’); and (3) OT hapax legomenon עֹנָתָהּ (H5772), classically understood as ‘her marital/conjugal rights’ (Swete LXX τὴν ὁμιλίαν αὐτῆς ‘her companionship/cohabitation,’ Targum Onqelos, rabbinic jurisprudence; note comparative ancient Near Eastern legal scholars also compare Mesopotamian maintenance triads of ‘food, clothing, and oil/shelter,’ linking עוֹנָה either to מָעוֹן ‘dwelling’ or to cosmetic oil)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-21-P1",
+      "is_poetry": false,
+      "analytical": "And if these three he does not do for her, then she shall go out for nothing, [there being] no silver [money].",
+      "literary": "If he fails to provide these three things for her, she shall go free without paying any money.",
+      "dynamic": "If he fails to provide these three things for her, she must be allowed to go free without paying any money.",
+      "exegetical_note": "Phrase שְׁלָשׁ־אֵלֶּה (‘these three’) refers directly to the triad of v. 10 (food, clothing, and marital rights; note classical rabbinic interpretation also connects it to the three legal pathways of vv. 8–9: marrying her himself, betrothing her to his son, or allowing redemption). Emphatic doubled assurance חִנָּם אֵין כָּסֶף (‘for nothing, with no silver/money,’ Swete LXX δωρεὰν ἄνευ ἀργυρίου) secures her immediate, debt-free liberation upon any breach of contract."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-21-P2",
+      "is_poetry": false,
+      "analytical": "[The one] striking a man so that he dies, dying he shall be put to death.",
+      "literary": "Whoever strikes a person so that he dies shall surely be put to death.",
+      "dynamic": "Anyone who strikes another person and kills them must surely be put to death.",
+      "exegetical_note": "WLC paragraph break launches the solemn participial capital-offense series (vv. 12, 15, 16, 17), each ending with the emphatic Qal infinitive absolute + Hophal Yiqtol formula מוֹת יוּמָת (‘dying he shall be put to death / shall surely be put to death,’ Swete LXX θανάτῳ θανατούσθω). Substantive participle מַכֵּה (Hiphil נָכָה H5221, ‘striker of’) + inclusive אִישׁ (H376, any human being; cf. v. 28; Lev 24:17) states the overarching rule for homicide, immediately refined in vv. 13–14 by distinguishing accidental manslaughter from premeditated murder (20:13)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-21-P2",
+      "is_poetry": false,
+      "analytical": "But whoever did not lie in wait, and God caused [it] to happen to his hand, then I will appoint for you a place to which he may flee there.",
+      "literary": "Yet if he did not lie in wait, and God allowed it to happen by his hand, I will appoint for you a place to which he may flee.",
+      "dynamic": "However, if it was not premeditated, and God allowed it to happen by his hand, I will designate a place of refuge to which he can flee.",
+      "exegetical_note": "Second and final occurrence of H430 (הָאֱלֹהִים, ‘God’) in Exodus 21 (override raw OSHB gloss). Rare Qal verb צָדָה (H6658, occurring 2× OT in Qal as צָדָה I—here and 1 Sam 24:12; distinct from Niphal homograph צָדָה II ‘be laid waste’ in Zeph 3:6, ‘lie in wait / stalk with hostile intent,’ Swete LXX οὐχ ἑκών ‘not willfully’) sharply differentiates involuntary manslaughter from intentional murder (v. 14). Piel אִנָּה לְיָדוֹ (אָנָה H579, ‘caused to happen to his hand,’ Swete LXX παρέδωκεν εἰς τὰς χεῖρας αὐτοῦ) attributes unforeseen tragedy to divine sovereignty rather than blind chance. The appointed sanctuary מָקוֹם אֲשֶׁר יָנוּס שָׁמָּה (‘a place to which he may flee’) points to altar asylum (v. 14) and anticipates the six cities of refuge (Num 35:9–28; Deut 19:1–13; Josh 20). Verified Qumran scroll 4QpaleoExodᵐ (4Q22) preserves extant text across 21:13–14."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-21-P2",
+      "is_poetry": false,
+      "analytical": "And when a man acts presumptuously against his neighbor to kill him with craftiness, from beside my altar you shall take him to die.",
+      "literary": "But if someone acts presumptuously against a neighbor to kill him by treachery, you shall remove him even from my altar to die.",
+      "dynamic": "But if someone deliberately plots and kills a neighbor through treachery, you must take him away even from my altar to be put to death.",
+      "exegetical_note": "Override automated gloss ‘forasmuch as’ on עַל (H5921, ‘against’). Hiphil יָזִד (זוּד H2102, ‘act presumptuously/willfully,’ cf. 18:11) paired with בְעָרְמָה (H6195, ‘with craftiness/treachery,’ cognate with עָרוּם in Gen 3:1; Swete LXX δόλῳ ‘by deceit’) defines premeditated murder. Locked Pentateuch term מִזְבֵּחַ (H4196, ‘my altar’—Yahweh speaking directly in 1cs): sacred altar asylum offers zero immunity to a willful murderer (famously enforced against Joab in 1 Kgs 2:28–34; contrast Adonijah in 1 Kgs 1:50–53). Swete LXX adds καὶ καταφύγῃ (‘and flees [for refuge]’) before ἀπὸ τοῦ θυσιαστηρίου μου. Extant in 4QpaleoExodᵐ (4Q22, 21:13–14)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-21-P2",
+      "is_poetry": false,
+      "analytical": "And [the one] striking his father or [lit. and] his mother, dying he shall be put to death.",
+      "literary": "Whoever strikes his father or his mother shall surely be put to death.",
+      "dynamic": "Anyone who strikes their father or mother must surely be put to death.",
+      "exegetical_note": "WLC paragraph break introduces the participial capital statute enforcing the Fifth Commandment (20:12), matched by cursing parents in v. 17. Conjunction וְ in אָבִיו וְאִמּוֹ (literally ‘his father and his mother’) carries standard Hebrew legal disjunctive sense ‘or’ (explicitly rendered ἢ in Swete LXX; likewise in v. 17). Concludes with emphatic מוֹת יוּמָת (‘shall surely be put to death’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-21-P2",
+      "is_poetry": false,
+      "analytical": "And [the one] stealing a man, and he sells him, or [lit. and] he is found in his hand, dying he shall be put to death.",
+      "literary": "Whoever steals a person shall surely be put to death, whether he has sold the victim or the victim is still found in his possession.",
+      "dynamic": "Anyone who kidnaps another person must surely be put to death, whether the victim has already been sold or is still in the kidnapper’s possession.",
+      "exegetical_note": "Capital kidnapping statute directly applying the Eighth Commandment (20:15, לֹא תִּגְנֹב; compare Deut 24:7, which specifies an Israelite victim). Conjunction וְ joining וּמְכָרוֹ (‘sells him’) and וְנִמְצָא בְיָדוֹ (‘he is found in his hand/possession’) covers both completed human trafficking and captives still held in custody. MAJOR SWETE LXX TRANSPOSITION (21:16–17): Swete LXX swaps MT vv. 16 and 17 so that striking parents (v. 15) and cursing parents (LXX v. 16 = MT v. 17) stand adjacent, placing this kidnapping law at LXX 21:17 (where LXX also harmonizes toward Deut 24:7 by adding τῶν υἱῶν Ἰσραὴλ ‘of the sons of Israel’ and καταδυναστεύσας ‘having overpowered’). Neither verse is omitted in LXX."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-21-P2",
+      "is_poetry": false,
+      "analytical": "And [the one] cursing [reviling] his father or [lit. and] his mother, dying he shall be put to death.",
+      "literary": "Whoever curses his father or his mother shall surely be put to death.",
+      "dynamic": "Anyone who curses their father or mother must surely be put to death.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Piel participle וּמְקַלֵּל (קָלַל H7043, printing automated Qal gloss ‘be slight; swift; trifling’) denotes ‘curses / reviles / treats with contempt’—the direct verbal antonym of Piel כַּבֵּד (‘honor / give weight to’) in 20:12 (compare Lev 20:9, and quoted by Jesus in Matt 15:4 and Mark 7:10 via Swete LXX Ὁ κακολογῶν πατέρα αὐτοῦ ἢ μητέρα αὐτοῦ). SWETE LXX TRANSPOSITION (21:16–17): Swete LXX places this verse at 21:16 immediately after striking parents (21:15) and shifts MT 21:16 (kidnapping) to LXX 21:17."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-21-P2",
+      "is_poetry": false,
+      "analytical": "And when men quarrel and a man strikes his neighbor with a stone or with a fist, and he does not die but falls to a bed,",
+      "literary": "When men quarrel and one strikes the other with a stone or with his fist, and the man does not die but takes to his bed,",
+      "dynamic": "If two men quarrel and one strikes the other with a stone or with his fist, and the injured man does not die but is confined to bed,",
+      "exegetical_note": "Override homograph gloss ‘desire’ on אוֹ (H176, ‘or’). Verb יְרִיבֻן (רִיב H7378 with archaic paragogic nun) depicts a heated brawl (Swete LXX specifies δύο ἄνδρες ‘two men’). Rare noun אֶגְרֹף (H106, occurring only here and Isa 58:4) means ‘fist’ (Swete LXX πυγμῇ). Idiom וְנָפַל לְמִשְׁכָּב (‘falls to a bed / becomes bedridden’) introduces the non-fatal assault damages rule of v. 19."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-21-P2",
+      "is_poetry": false,
+      "analytical": "if he rises and walks about outside upon his staff, then the striker shall be acquitted; only his loss-of-time [cessation] he shall pay, and healing he shall surely heal [him].",
+      "literary": "if the injured man gets up and walks outside leaning on his staff, the striker shall be cleared; he shall pay only for the man’s lost time and ensure that he is thoroughly healed.",
+      "dynamic": "if the injured man gets up and walks around outside with his staff, the attacker will not be held liable for his life; however, he must compensate him for his lost time and see that he is completely healed.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) יָקוּם (קוּם H6965, ‘rises / gets up’) prints corrupted gloss ‘Leb Qamay’! (2) עַל (H5921, ‘upon/with’) prints ‘forasmuch as.’ Hithpael וְהִתְהַלֵּךְ (הָלַךְ H1980) portrays walking back and forth outdoors leaning on מִשְׁעַנְתּוֹ (H4938, ‘his staff/support,’ Swete LXX ῥάβδου), clearing the striker of capital homicide liability (Niphal וְנִקָּה, נָקָה H5352). Civil compensation covers two specific losses: שִׁבְתּוֹ (שֶׁבֶת H7674, literally ‘his sitting/cessation [from work],’ i.e., lost wages, Swete LXX τῆς ἀργίας αὐτοῦ) and emphatic Piel infinitive absolute + Yiqtol וְרַפֹּא יְרַפֵּא (רָפָא H7495, ‘ensure his complete healing / pay his medical costs,’ Swete LXX τὰ ἰατρεῖα)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-21-P2",
+      "is_poetry": false,
+      "analytical": "And when a man strikes his male-slave or his female-slave with the rod, and he dies under his hand, avenging he shall surely be avenged [punished].",
+      "literary": "When a man strikes his male slave or his female slave with a rod and the slave dies under his hand, he shall surely be avenged.",
+      "dynamic": "If a man beats his male or female slave with a rod and the slave dies on the spot, the owner must surely be punished.",
+      "exegetical_note": "Override homograph gloss ‘desire’ on אוֹ (H176, ‘or’). Locked Pentateuch terms עֶבֶד (H5650, ‘male slave’) and שֵׁבֶט (H7626, ‘rod,’ Swete LXX ῥάβδῳ). Unprecedented in ancient Near Eastern law codes (which granted owners unchecked disciplinary power over their own slaves): if a slave dies immediately תַּחַת יָדוֹ (‘under his hand’), emphatic Qal infinitive absolute + Niphal Yiqtol נָקֹם יִנָּקֵם (נָקַם H5358, ‘shall surely be avenged,’ Swete LXX δίκῃ ἐκδικηθήτω) mandates judicial retribution (interpreted as capital execution in classical rabbinic jurisprudence, since נָקַם denotes blood-avenging; cf. Lev 26:25)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-21-P2",
+      "is_poetry": false,
+      "analytical": "Only, if a day or two days he survives [stands], he shall not be avenged, for he [is] his silver [money].",
+      "literary": "But if the slave survives a day or two, he is not to be avenged, for the slave is his money.",
+      "dynamic": "However, if the slave survives for a day or two, the owner is not to be punished, since the slave represents his own money.",
+      "exegetical_note": "Override homograph gloss ‘desire’ on אוֹ (H176, ‘or’). Dual noun יוֹמַיִם (‘two days’) + יַעֲמֹד (עָמַד H5975, ‘stands / holds out / survives,’ Swete LXX διαβιώσῃ ‘lives on’): survival for a day or two legally indicates the discipline lacked lethal intent (unlike immediate death in v. 20), sparing the master capital vengeance (לֹא יֻקַּם, Hophal נָקַם H5358). The rationale כִּי כַסְפּוֹ הוּא (‘for he is his silver/money,’ Swete LXX τὸ γὰρ ἀργύριον αὐτοῦ ἐστίν) explains that losing the slave already imposes a severe economic penalty showing lack of murderous intent—while vv. 26–27 immediately protect slaves from any permanent physical injury by ordering instant emancipation."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-21-P2",
+      "is_poetry": false,
+      "analytical": "And when men fight and strike a pregnant woman, and her child [lit. children] comes out, yet there is no harm [fatal-injury], fining he shall surely be fined according to what the woman’s husband imposes upon him, and he shall pay as [determined by] judges.",
+      "literary": "When men fight and strike a pregnant woman, so that she gives birth prematurely, yet there is no serious harm, he shall surely be fined according to what the woman’s husband imposes on him, and he shall pay as the judges determine.",
+      "dynamic": "If men are fighting and strike a pregnant woman and she gives birth prematurely, if there is no serious injury, the offender must surely pay whatever fine the woman’s husband demands and the judges approve.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Niphal יִנָּצוּ (נָצָה H5327a, ‘fight/struggle’) prints homograph gloss H5327b (‘fall in ruins’)! Also override ‘forasmuch as’ on עָלָיו (H5921). MAJOR PHILOLOGICAL & TEXT-CRITICAL CRUX (וְיָצְאוּ יְלָדֶיהָ + אָסוֹן): (1) Clause וְיָצְאוּ יְלָדֶיהָ (literally ‘and her children come out,’ generic plural יְלָדִים as in Gen 21:7) employs יָצָא (‘come out’), the standard Hebrew verb for live/premature birth (Gen 25:25–26; 38:28–30), whereas Hebrew uses Piel שָׁכַל (just two chapters later in Exod 23:26!) or נֶפֶל (Job 3:16; Ps 58:9) specifically for miscarriage; (2) noun אָסוֹן (H611, occurring only 5× in the OT—Gen 42:4, 38; 44:29 of fatal harm to Benjamin, plus Exod 21:22–23) denotes ‘serious/fatal harm’; (3) two principal interpretations exist: the premature live-birth reading (premature delivery with no serious harm to mother or child incurs a fine; serious/fatal harm to either triggers the lex talionis of v. 23) and the miscarriage reading (induced fetal loss incurs a fine assessed by husband and judges, while אָסוֹן refers to further serious/fatal injury to the mother). CELEBRATED SWETE LXX DIVERGENCE: Swete LXX renders אָסוֹן as μὴ ἐξεικονισμένον (‘not yet fully formed,’ v. 22) versus ἐξεικονισμένον (‘fully formed,’ v. 23)—a Hellenistic embryological interpretation (influential in Philo and patristic ethics) absent from Hebrew MT. Rare noun בִּפְלִלִים (פָּלִיל H6414, ‘by judges/arbitrators,’ Swete LXX μετὰ ἀξιώματος ‘with assessment’). Verified Qumran scroll 4QpaleoExodᵐ (4Q22) resumes extant text across 21:22–32."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EXO-21-P2",
+      "is_poetry": false,
+      "analytical": "But if harm [fatal-injury] occurs, then you shall give life for life,",
+      "literary": "But if there is serious harm, then you shall pay life for life,",
+      "dynamic": "But if there is serious injury, you are to require life for life,",
+      "exegetical_note": "Launches the biblical lex talionis (law of proportional retribution, vv. 23–25; parallel to Lev 24:19–20 and Deut 19:21). Locked Pentateuch term נֶפֶשׁ (H5315, ‘life,’ Swete LXX ψυχὴν ἀντὶ ψυχῆς) + 2ms Weqatal וְנָתַתָּה (‘you [Israel’s court] shall exact/give,’ leveled to 3ms δώσει in Swete LXX). Rather than encouraging personal vengeance, lex talionis establishes a strict judicial ceiling—ensuring penalties remain strictly proportional to the harm and curbing escalating blood-vendettas (compare vv. 26–27 and v. 30, where emancipation or ransom already substitutes in non-murder cases, and Jesus’s ethical teaching in Matt 5:38–39). Note Swete LXX’s ἐὰν δὲ ἐξεικονισμένον ἦν (‘if it was fully formed,’ see v. 22 note). Extant in 4QpaleoExodᵐ (4Q22, 21:22–32)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EXO-21-P2",
+      "is_poetry": false,
+      "analytical": "eye for eye, tooth for tooth, hand for hand, foot for foot,",
+      "literary": "eye for eye, tooth for tooth, hand for hand, foot for foot,",
+      "dynamic": "eye for eye, tooth for tooth, hand for hand, foot for foot,",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Both occurrences of עַיִן (H5869a, ‘eye,’ Swete LXX ὀφθαλμὸν ἀντὶ ὀφθαλμοῦ) print automated homograph gloss ‘spring; partridge-spring; dragon-spring’! Rhythmic legal formula establishing strict judicial equivalence (תַּחַת H8478, ‘in place of / for’) across major bodily organs—quoted verbatim by Jesus in Matt 5:38 (ὀφθαλμὸν ἀντὶ ὀφθαλμοῦ καὶ ὀδόντα ἀντὶ ὀδόντος) and interpreted in classical Jewish jurisprudence (Mekhilta; b. Bava Qamma 83b–84a) as equitable monetary restitution for permanent loss of limb or function. Extant in 4QpaleoExodᵐ (4Q22, 21:22–32)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EXO-21-P2",
+      "is_poetry": false,
+      "analytical": "burn for burn, wound for wound, bruise [welt] for bruise [welt].",
+      "literary": "burn for burn, wound for wound, bruise for bruise.",
+      "dynamic": "burn for burn, wound for wound, bruise for bruise.",
+      "exegetical_note": "Completes the lex talionis with three non-lethal bodily injuries: כְּוִיָּה (H3555, ‘burn,’ occurring in the OT only in this verse, Swete LXX κατάκαυμα), פֶּצַע (H6482, ‘wound/gash,’ Swete LXX τραῦμα), and חַבּוּרָה (H2250, ‘bruise/stripe/welt,’ Swete LXX μώλωψ). Notably, the exact pair פֶּצַע and חַבּוּרָה echoes Lamech’s boast of disproportionate seventy-sevenfold vengeance in Gen 4:23–24—the very blood-feud escalation that Israel’s proportional jurisprudence curtails. Extant in 4QpaleoExodᵐ (4Q22, 21:22–32)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EXO-21-P2",
+      "is_poetry": false,
+      "analytical": "And when a man strikes [the] eye of his male-slave or [the] eye of his female-slave and destroys it, free he shall let him go in place of his eye.",
+      "literary": "When a man strikes the eye of his male slave or the eye of his female slave and destroys it, he shall let the slave go free because of his eye.",
+      "dynamic": "If an owner strikes the eye of a male or female slave and destroys it, the owner must let the slave go free to compensate for the eye.",
+      "exegetical_note": "FOUR OSHB OVERRIDES: all 3× occurrences of עַיִן (H5869a, ‘eye,’ NOT ‘spring’) and אוֹ (H176, ‘or,’ NOT ‘desire’). Unprecedented humanitarian safeguard in ancient Near Eastern jurisprudence (contrast Code of Hammurabi §199, where blinding another citizen’s slave merely paid half his price to his owner with zero emancipation for the slave): applying the talionis preposition תַּחַת (‘in place of / for,’ vv. 23–25), permanent injury secures immediate freedom (לַחָפְשִׁי יְשַׁלְּחֶנּוּ, Piel שָׁלַח H7971) for the abused slave. Masculine singular pronouns (יְשַׁלְּחֶנּוּ / עֵינוֹ) apply inclusively to male and female slaves alike (rendered plural αὐτούς / αὐτῶν in Swete LXX). Extant in 4QpaleoExodᵐ (4Q22, 21:22–32)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EXO-21-P2",
+      "is_poetry": false,
+      "analytical": "And if [the] tooth of his male-slave or [the] tooth of his female-slave he knocks out, free he shall let him go in place of his tooth.",
+      "literary": "And if he knocks out the tooth of his male slave or his female slave, he shall let the slave go free because of his tooth.",
+      "dynamic": "And if the owner knocks out the tooth of a male or female slave, the owner must let the slave go free to compensate for the tooth.",
+      "exegetical_note": "Override homograph gloss ‘desire’ on אוֹ (H176, ‘or’). Extends automatic manumission even for knocking out a single tooth (Hiphil יַפִּיל from נָפַל H5307, literally ‘cause to fall,’ Swete LXX ἐκκόψῃ), deliberately pairing ‘eye’ (v. 26) and ‘tooth’ (v. 27) from the opening pair of v. 24 to affirm the full bodily dignity of enslaved persons. Extant in 4QpaleoExodᵐ (4Q22, 21:22–32)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EXO-21-P3",
+      "is_poetry": false,
+      "analytical": "And when an ox gores a man or a woman and [that one] dies, stoning the ox shall surely be stoned, and its flesh shall not be eaten; and the owner of the ox [shall be] acquitted [innocent].",
+      "literary": "When an ox gores a man or a woman to death, the ox shall surely be stoned, and its flesh shall not be eaten; but the owner of the ox shall be clear.",
+      "dynamic": "If an ox gores a man or a woman to death, the ox must surely be stoned to death and its meat must not be eaten, but the owner of the ox is not to be held liable.",
+      "exegetical_note": "WLC paragraph break opens the goring-ox statutes (vv. 28–36)—remarkably parallel in legal casuistry to the Laws of Eshnunna §§53–55 and Code of Hammurabi §§250–252, yet distinctively grounded in the sacred worth of human life (Gen 9:5–6) by requiring the lethal animal to be stoned (emphatic Qal infinitive absolute + Niphal Yiqtol סָקוֹל יִסָּקֵל, סָקַל H5619) and forbidding any economic profit from its carcass. Override homograph gloss ‘desire’ on אוֹ (H176). Locked Pentateuch term בָּשָׂר (H1320, ‘flesh/meat’): note the rare Hebrew syntactic construction וְלֹא יֵאָכֵל אֶת־בְּשָׂרוֹ, where accusative marker אֶת precedes the patient of passive Niphal יֵאָכֵל (cf. Gen 4:18; 17:5). Extant in 4QpaleoExodᵐ (4Q22, 21:22–32)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EXO-21-P3",
+      "is_poetry": false,
+      "analytical": "But if it [was] an ox prone-to-goring from yesterday [and the] day-before, and warning was given to its owner, yet he did not guard [confine] it, and it kills a man or a woman, the ox shall be stoned, and its owner also shall be put to death.",
+      "literary": "Yet if the ox has had a habit of goring in the past, and its owner was warned but failed to keep it confined, and it kills a man or a woman, the ox shall be stoned, and its owner shall also be put to death.",
+      "dynamic": "However, if the ox has had a habit of goring in the past, and its owner was warned yet failed to keep it penned up, and it kills a man or a woman, the ox must be stoned and its owner must also be put to death.",
+      "exegetical_note": "Override homograph gloss ‘desire’ on אוֹ (H176, ‘or’). Intensive adjective נַגָּח (H5056, occurring only here and v. 36, ‘habitually goring’) joined to the temporal idiom מִתְּמֹל שִׁלְשֹׁם (literally ‘from yesterday [and] the day before,’ i.e., ‘in the past’) establishes foreseeability. Hophal וְהוּעַד (עוּד H5749, ‘formally warned/testified against,’ Swete LXX διαμαρτύρωνται) + locked שָׁמַר (H8104, ‘guard / keep confined’) establishes culpable negligence. Plural-of-ownership בְּעָלָיו (‘its owner,’ taking singular יוּמָת) bears capital liability (contrast Hammurabi §251, which imposed only a monetary fine), subject to the ransom provision of v. 30. Extant in 4QpaleoExodᵐ (4Q22, 21:22–32)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "EXO-21-P3",
+      "is_poetry": false,
+      "analytical": "If a ransom is laid upon him, then he shall give [the] redemption-price of his life according to all that is laid upon him.",
+      "literary": "If a ransom is imposed on him, then he shall give for the redemption of his life whatever is imposed on him.",
+      "dynamic": "If a ransom payment is demanded of him, he may pay whatever sum is set to redeem his life.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: כֹּפֶר (H3724a, ‘ransom / compensatory redemption payment,’ Swete LXX λύτρα) prints automated homograph gloss H3724b (‘pitch,’ as in Gen 6:14)! Also override ‘forasmuch as’ on both occurrences of עָלָיו (H5921). Rare noun פִּדְיֹן (H6306, cognate with locked פָּדָה H6299) pairs with locked נֶפֶשׁ (H5315, ‘life’). Notably, this is the sole case in the Torah where a capital liability may be commuted by monetary כֹּפֶר (explicitly barred for intentional murder in Num 35:31–32), because the death resulted from negligent animal containment rather than deliberate homicide. Extant in 4QpaleoExodᵐ (4Q22, 21:22–32)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "EXO-21-P3",
+      "is_poetry": false,
+      "analytical": "Whether a son it gores or a daughter it gores, according to this ordinance it shall be done to him.",
+      "literary": "If it gores a son or a daughter, the owner shall be dealt with according to this same rule.",
+      "dynamic": "This same legal ruling applies if the ox gores a son or a daughter.",
+      "exegetical_note": "Override homograph gloss ‘desire’ on both occurrences of אוֹ (H176, correlative ‘whether ... or’). Locked Pentateuch term מִשְׁפָּט (H4941, ‘ordinance/rule,’ Swete LXX δικαίωμα). Striking moral advance over vicarious ancient Near Eastern talion: whereas Code of Hammurabi §§116 and 230 executed the offender’s own son when another citizen’s son died, Israelite law insists יֵעָשֶׂה לּוֹ (‘it shall be done to HIM’—the negligent owner himself, never his innocent child; compare Deut 24:16). Extant in 4QpaleoExodᵐ (4Q22, 21:22–32)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "EXO-21-P3",
+      "is_poetry": false,
+      "analytical": "If a male-slave the ox gores, or a female-slave, silver [of] thirty shekels he shall give to his master, and the ox shall be stoned.",
+      "literary": "If the ox gores a male slave or a female slave, the owner shall give thirty shekels of silver to the slave’s master, and the ox shall be stoned.",
+      "dynamic": "If the ox gores a male or female slave, the owner of the ox must pay thirty shekels of silver to the slave’s master, and the ox must be stoned.",
+      "exegetical_note": "Override homograph gloss ‘desire’ on אוֹ (H176, ‘or’). Locked Pentateuch term עֶבֶד (H5650, ‘male slave’). Crucially, even when the victim is an enslaved person, the goring ox must still be stoned (וְהַשּׁוֹר יִסָּקֵל, honoring the slave’s life as an image-bearer under Gen 9:5–6), alongside standardized restitution of שְׁלֹשִׁים שְׁקָלִים (‘thirty shekels of silver,’ approx. 340 g / 12 oz; Swete LXX τριάκοντα δίδραχμα; compare twenty shekels in Hammurabi §252, and the famous canonical echo of thirty pieces of silver in Zech 11:12–13 and Matt 26:15; 27:9). Final extant verse of 4QpaleoExodᵐ (4Q22) in Exodus 21 (extant 21:22–32; lacunose 21:33–37)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "EXO-21-P3",
+      "is_poetry": false,
+      "analytical": "And when a man opens a pit, or when a man digs a pit and does not cover it, and an ox or a donkey falls into it,",
+      "literary": "When a man opens a pit, or when a man digs a pit and does not cover it, and an ox or a donkey falls into it,",
+      "dynamic": "If someone uncovers a pit or digs a new pit and fails to cover it, and an ox or a donkey falls into it,",
+      "exegetical_note": "Override homograph gloss ‘desire’ on both occurrences of אוֹ (H176, ‘or’). Noun בּוֹר (H953, spelled plene בּוֹר then defective בֹּר, Swete LXX λάκκον) denotes a rock-cut storage cistern or water pit, which could either have its stone cover removed (יִפְתַּח ‘opens’) or be newly excavated (יִכְרֶה ‘digs,’ כָּרָה H3738) and left negligently uncovered (וְלֹא יְכַסֶּנּוּ), creating the tort liability resolved in v. 34."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "EXO-21-P3",
+      "is_poetry": false,
+      "analytical": "[the] owner of the pit shall make-restitution; silver [money] he shall return to its owner, and the dead [animal] shall belong to him.",
+      "literary": "the owner of the pit shall make restitution; he shall give money to its owner, and the dead animal shall be his.",
+      "dynamic": "the owner of the pit must pay full compensation; he must pay money to the animal’s owner, and the dead animal will belong to him.",
+      "exegetical_note": "Piel יְשַׁלֵּם (שָׁלַם H7999, cognate with שָׁלוֹם ‘wholeness/peace,’ Swete LXX ἀποτίσει) is the defining Covenant-Code verb for restorative tort justice—making the injured neighbor whole by paying full silver value (כֶּסֶף יָשִׁיב) while transferring ownership of the carcass (הַמֵּת) to the negligent pit owner."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "EXO-21-P3",
+      "is_poetry": false,
+      "analytical": "And when [the] ox of a man strikes [the] ox of his neighbor and it dies, then they shall sell the living ox and divide its silver [price], and also the dead [ox] they shall divide.",
+      "literary": "When one man’s ox injures another’s so that it dies, then they shall sell the live ox and divide its price, and they shall divide the dead animal as well.",
+      "dynamic": "If one person’s ox injures a neighbor’s ox so that it dies, they must sell the live ox and divide the money equally, and they must divide the dead animal as well.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: הַחַי (חַי H2416a, locked ‘living / live [ox],’ Swete LXX τὸν ζῶντα) prints automated homograph gloss ‘kinsfolk’! Strikingly close legal parallel to the Laws of Eshnunna §53, which prescribes the exact same equitable fifty-fifty split of both the sale proceeds of the live ox and the carcass of the dead ox when neither owner had prior warning of violent behavior. Verb יִגֹּף (נָגַף H5062, ‘strikes/injures,’ Swete LXX κερατίσῃ ‘gores’) and verb יֶחֱצוּן (חָצָה H2673 with archaic paragogic nun, ‘halve/divide’)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "EXO-21-P3",
+      "is_poetry": false,
+      "analytical": "Or [if] it was known that it [was] an ox prone-to-goring from yesterday [and the] day-before, yet its owner did not guard [confine] it, paying he shall surely make-restitution, ox for the ox, and the dead [ox] shall belong to him.",
+      "literary": "Or if it is known that the ox has been accustomed to gore in the past, and its owner has not kept it in, he shall surely pay ox for ox, and the dead animal shall be his.",
+      "dynamic": "However, if it was known that the ox had a habit of goring in the past and its owner failed to keep it penned up, the owner must surely pay full restitution—an ox for the ox—and the dead animal will belong to him.",
+      "exegetical_note": "Override homograph gloss ‘desire’ on אוֹ (H176, ‘or’). Echoes the exact culpable-negligence vocabulary of v. 29 (שׁוֹר נַגָּח ... מִתְּמוֹל שִׁלְשֹׁם + locked שָׁמַר H8104 ‘guard / keep confined’), shifting liability from equal loss-sharing (v. 35) to full replacement via emphatic Piel infinitive absolute + Yiqtol שַׁלֵּם יְשַׁלֵּם (שָׁלַם H7999, ‘shall surely pay full restitution, ox for ox’). Notice Swete LXX harmonistically inserts καὶ μεμαρτυρημένοι ὦσιν τῷ κυρίῳ (‘and testimony has been given to the owner’) from v. 29 after Niphal נוֹדַע (‘it was known’)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "EXO-21-P4",
+      "is_poetry": false,
+      "analytical": "When a man steals an ox or a sheep and slaughters it or sells it, five of [the] herd [oxen] he shall restore in place of the ox, and four of [the] flock [sheep] in place of the sheep.",
+      "literary": "If a man steals an ox or a sheep and slaughters it or sells it, he shall repay five oxen for an ox, and four sheep for a sheep.",
+      "dynamic": "If someone steals an ox or a sheep and slaughters it or sells it, he must pay back five oxen for the ox and four sheep for the sheep.",
+      "exegetical_note": "CRITICAL VERSIFICATION SHIFT (MT 21:37 = ENGLISH AND SWETE LXX 22:1): Westminster Leningrad Codex (MT) concludes Exodus 21 with this 37th verse (so Septuagint editions carry no Exodus 21:37), whereas Swete LXX (22:1: Ἐὰν δέ τις κλέψῃ μόσχον ἢ πρόβατον καὶ σφάξῃ ἢ ἀποδῶται, πέντε μόσχους ἀποτίσει ἀντὶ τοῦ μόσχου καὶ τέσσερα πρόβατα ἀντὶ τοῦ προβάτου) and nearly all English Bibles begin Exodus 22 at this verse, shifting every verse of Exodus 22 by +1 (MT 22:1–30 = English/LXX 22:2–31). Override homograph gloss ‘desire’ on both occurrences of אוֹ (H176, ‘or’). Individual noun שֶׂה (H7716, one animal from the small flock—sheep or goat) pairs with collective צֹאן (‘four from the flock / sheep’) just as שׁוֹר pairs with collective בָּקָר (‘five from the herd / oxen’). The steeper fivefold penalty for an ox (versus fourfold for a sheep, famously echoed in 2 Sam 12:6 and Luke 19:8) reflects the ox’s irreplaceable agricultural value for plowing and threshing once the thief has disposed of it by slaughter (טָבַח H2873) or sale (מָכַר H4376; contrast double restitution when a stolen animal is recovered alive in MT 22:3 [Eng 22:4])."
+    }
+  ]
+}

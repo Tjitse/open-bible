@@ -1,0 +1,368 @@
+{
+  "book_code": "JOB",
+  "book_name": "Job",
+  "chapter": 34,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JOB-34-P1",
+      "title": "Elihu Summons the Wise and Indicts Job’s Charges Against God",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "JOB-34-P2",
+      "title": "God’s Uncorrupted Justice and Sovereign Power Over All Flesh",
+      "start_verse": 10,
+      "end_verse": 20
+    },
+    {
+      "id": "JOB-34-P3",
+      "title": "God’s All-Seeing Watch Over Rulers and the Cry of the Poor",
+      "start_verse": 21,
+      "end_verse": 30
+    },
+    {
+      "id": "JOB-34-P4",
+      "title": "Elihu Calls Job to Humility and Rebukes His Defiant Words",
+      "start_verse": 31,
+      "end_verse": 37
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JOB-34-P1",
+      "is_poetry": false,
+      "analytical": "And Elihu answered and said:",
+      "literary": "Then Elihu answered and said:",
+      "dynamic": "Then Elihu spoke again:",
+      "exegetical_note": "Masoretic paragraph start (sole paragraph break in ch. 34; closed by a samekh section break after v. 37). Chapter 34 overview: 1 three-token prose speaker introduction (v. 1) and 36 poetic verses (vv. 2–37) presenting Elihu’s second speech, a formal defense of God’s impartial cosmic justice addressed to a wider council of wise listeners. Contains 0 occurrences of יְהוָה or אֱלוֹהַּ, 1 occurrence of אֱלֹהִים (v. 9), 6 occurrences of אֵל (vv. 5, 10, 12, 23, 31, 37), 2 occurrences of שַׁדַּי (vv. 10, 12), and 0 Ketiv/Qere pairs. Among Qumran Dead Sea Scrolls, Hebrew fragment 4Q99 (4QJobᵃ) preserves portions of vv. 28–29, alongside the fragmentary Aramaic Targum 11Q10 (11QtgJob, spanning portions of 17:14–42:11). The concise formula וַיַּעַן אֱלִיהוּא וַיֹּאמַר (Qal עָנָה I H6030, ‘answer’ + אָמַר H559; Swete LXX-B Ὑπολαβὼν δὲ Ἐλιοῦς λέγει) implies Job’s silence following 33:32."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JOB-34-P1",
+      "is_poetry": true,
+      "analytical": "Hear, [you] wise-ones, my words,\nand [you] knowing-ones, give-ear to me!",
+      "literary": "Listen to my words, you sages,\nand bend your ears to me, you who know;",
+      "dynamic": "Listen to my words, you who are wise,\nand pay close attention, you people of knowledge;",
+      "exegetical_note": "Broadens Elihu’s audience from Job alone (ch. 33) to a plural council of discerning elders—חֲכָמִים (‘wise ones,’ H2450) parallel with Qal participle יֹדְעִים (‘knowing ones,’ יָדַע H3045; Swete LXX-B σοφοί ... ἐπιστάμενοι)—summoned by plural imperatives שִׁמְעוּ (שָׁמַע H8085) and הַאֲזִינוּ (Hiphil אָזַן H238)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JOB-34-P1",
+      "is_poetry": true,
+      "analytical": "For an ear tests words,\nas [and] a palate tastes to eat.",
+      "literary": "for the ear weighs words\njust as the palate savors what it eats.",
+      "dynamic": "for the ear tests spoken words\njust as the palate tastes food.",
+      "exegetical_note": "Reclaims almost verbatim the wisdom maxim Job himself cited in 12:11: אֹזֶן (‘ear,’ H241) assays (Qal תִּבְחָן, בָּחַן H974, ‘examine, test like metal’) מִלִּין (‘words,’ H4405), just as חֵךְ (‘palate, roof of the mouth,’ H2441) tastes (Qal יִטְעַם, טָעַם H2938) לֶאֱכֹל (Qal infinitive ‘food / in eating,’ אָכַל H398)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JOB-34-P1",
+      "is_poetry": true,
+      "analytical": "Justice let us choose for ourselves;\nlet us know among ourselves what [is] good.",
+      "literary": "Let us choose together what is just;\nlet us discern among ourselves what is good.",
+      "dynamic": "Let us determine together what is just;\nlet us agree among ourselves on what is good.",
+      "exegetical_note": "Pairs two first-person plural cohortatives—נִבְחֲרָה (בָּחַר H977, ‘choose, select after testing’) with fronted מִשְׁפָּט (‘justice, what is right,’ H4941) and נֵדְעָה (יָדַע H3045, ‘know, discern’) with מַה־טּוֹב (‘what is good,’ H2896)—inviting the assembly to join Elihu as an impartial panel of judges."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JOB-34-P1",
+      "is_poetry": true,
+      "analytical": "For Job has said, “I am righteous [in-the-right],\nand God [El] has taken-away my justice;",
+      "literary": "For Job has claimed, “My cause is righteous,\nyet God has stripped away my justice;",
+      "dynamic": "For Job has declared, “I am innocent,\nyet God has stripped me of justice;",
+      "exegetical_note": "Opens Elihu’s sharp courtroom indictment of Job’s earlier words (vv. 5–6), directly echoing Job’s oath in 27:2 (אֵל הֵסִיר מִשְׁפָּטִי, ‘God [El, H410] has turned aside/removed [Hiphil סוּר H5493] my justice [מִשְׁפָּט H4941]’) alongside Qal צָדַקְתִּי (‘I am righteous / in the right,’ צָדַק H6663)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JOB-34-P1",
+      "is_poetry": true,
+      "analytical": "despite my justice I am counted-a-liar;\nincurable [is] my arrow[-wound] without transgression.”",
+      "literary": "despite my just cause I am branded a liar;\nmy arrow wound is incurable, though I am without transgression.”",
+      "dynamic": "even though I am right, I am treated as a liar;\nmy wound from his arrow is fatal, though I committed no sin.”",
+      "exegetical_note": "Closes the citation of Job’s complaint (vv. 5–6). In line 1, עַל־מִשְׁפָּטִי אֲכַזֵּב (Piel כָּזַב H3576, ‘lie, be proved a liar’) may be read either declaratively (‘despite my just cause I am accounted a liar’) or as an indignant rhetorical question (‘Should I lie against my own right?’; Swete LXX-B shifts to third-person ἐψεύσατο δὲ τῷ κρίματί μου, ‘and he dealt falsely with my justice’). Line 2 pairs אָנוּשׁ (‘incurable, deadly,’ H605) with metonymic חִצִּי (‘my arrow,’ חֵץ H2671, signifying the wound inflicted by the Almighty’s arrows in 6:4) בְלִי־פָשַׁע (‘without transgression,’ H6588)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JOB-34-P1",
+      "is_poetry": true,
+      "analytical": "What man [is] like Job,\n[who] drinks derision like water,",
+      "literary": "Is there any man like Job,\nwho drinks derision down like water,",
+      "dynamic": "Has there ever been a man like Job,\nwho gulps down mockery like water,",
+      "exegetical_note": "Turns Eliphaz’s sharp proverb from 15:16 (‘who drinks iniquity like water’) squarely against Job: rhetorical מִי־גֶבֶר כְּאִיּוֹב (‘Who is a man like Job?,’ גֶּבֶר H1397) leads into Qal יִשְׁתֶּה־לַּעַג כַּמָּיִם (‘drinks derision/scoffing [לַעַג H3933] like water [מַיִם H4325]’; Swete LXX-B πίνων μυκτηρισμὸν ὥσπερ ὕδωρ)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JOB-34-P1",
+      "is_poetry": true,
+      "analytical": "and travels into company with workers of iniquity,\nand to walk with men of wickedness?",
+      "literary": "who joins the company of workers of iniquity,\nand walks arm in arm with wicked men?",
+      "dynamic": "who keeps company with evildoers\nand walks hand in hand with the wicked?",
+      "exegetical_note": "Continues v. 7’s rhetorical charge with Qal אָרַח (‘travel, journey,’ H732—cognate with אֹרַח ‘path’) into hapax חֶבְרָה (‘company, fellowship, association,’ H2274) with פֹּעֲלֵי אָוֶן (‘workers of iniquity,’ H6466 + H205), parallel with Qal infinitive לָלֶכֶת (הָלַךְ H3212, ‘to walk’) alongside אַנְשֵׁי־רֶשַׁע (‘men of wickedness,’ H376 + H7562). Swete LXX-B notably adds negatives at the opening (οὐχ ἁμαρτὼν οὐδὲ ἀσεβήσας), softening Elihu’s indictment."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JOB-34-P1",
+      "is_poetry": true,
+      "analytical": "For he has said, “It does not profit a man\nin his taking-delight with God.”",
+      "literary": "For he has declared, “A person gains nothing\nby seeking delight with God.”",
+      "dynamic": "For he has claimed, “A person gains nothing\nfrom trying to please God.”",
+      "exegetical_note": "Summarizes Elihu’s harshest charge against Job—inferring a cynical creed from Job’s laments over the wicked prospering (9:22; 21:7–15; cf. the Adversary’s initial test in 1:9). Qal יִסְכָּן (סָכַן H5532, ‘be of benefit, profit,’ cf. 22:2; 35:3) pairs with Qal infinitive construct בִּרְצֹתוֹ (רָצָה H7521, ‘take delight in, be on friendly terms with’) עִם־אֱלֹהִים (‘with God,’ H430—sole occurrence of אֱלֹהִים in ch. 34). Swete LXX-B paraphrases as a warning about divine inspection: Οὐκ ἔσται ἐπισκοπὴ ἀνδρός·."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JOB-34-P2",
+      "is_poetry": true,
+      "analytical": "Therefore, men of heart [understanding], listen to me:\nfar-be-it from God [El] from wickedness,\nand [from the] Almighty [Shaddai] from injustice!",
+      "literary": "So hear me out, you men of understanding:\nfar from God be wickedness,\nfar from the Almighty be injustice!",
+      "dynamic": "Therefore, listen to me, you people of insight:\nit is unthinkable for God to do anything wicked,\nor for the Almighty ever to act unjustly!",
+      "exegetical_note": "Launches the theological centerpiece of Elihu’s second speech (a three-clause tricolon with a Masoretic paseq after לָכֵן, a Leningrad Codex vocalization/accent note on אַנֲשֵׁי, and ole weyored dividing the summon from the creed). Addresses אַנְשֵׁי לֵבָב (‘men of heart/understanding,’ H376 + H3824, recurring in v. 34) with the horrified oath-particle חָלִלָה (‘far be it! ad profanum!,’ H2486—echoing Abraham’s plea in Gen 18:25): it is unthinkable for אֵל (‘God [El],’ H410) to commit רֶשַׁע (‘wickedness,’ H7562) or for שַׁדַּי (‘the Almighty [Shaddai],’ H7706) to commit עָוֶל (‘injustice, wrong,’ H5766)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JOB-34-P2",
+      "is_poetry": true,
+      "analytical": "For [the] work of a human he repays to him,\nand according-to [the] path of a man he causes-[it]-to-find him.",
+      "literary": "For he pays each mortal what his deeds earn,\nand makes a person’s own path catch up with him.",
+      "dynamic": "For God pays people back for what they have done,\nand makes each person reap the outcome of his own way.",
+      "exegetical_note": "Affirms strict moral correspondence: Piel יְשַׁלֶּם־לוֹ (שָׁלַם H7999, ‘repay, requite’) answers פֹעַל אָדָם (‘a human’s deed,’ H6467 + H120), while Hiphil יַמְצִאֶנּוּ (מָצָא H4672, ‘cause [his due] to find/overtake him’) answers כְאֹרַח אִישׁ (‘according to a man’s path,’ H734 + H376). Context and parallel לוֹ confirm that the energic suffix on יַמְצִאֶנּוּ is third-person masculine singular (‘him,’ matching Swete LXX-B εὑρήσει αὐτόν), though orthographically identical to the first-person plural suffix."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JOB-34-P2",
+      "is_poetry": true,
+      "analytical": "Indeed, truly, God [El] will not act-wickedly,\nand [the] Almighty [Shaddai] will not pervert justice.",
+      "literary": "In truth, God never acts wickedly;\nthe Almighty never bends justice.",
+      "dynamic": "It is certain that God never acts wickedly,\nand the Almighty never twists justice.",
+      "exegetical_note": "Reinforces v. 10 with doubly emphatic אַף־אָמְנָם (‘indeed, truly,’ H637 + H551): אֵל (‘God [El],’ H410) will not act wickedly (internal Hiphil יַרְשִׁיעַ, רָשַׁע H7561, here ‘commit wickedness’ rather than forensic ‘condemn’), nor will שַׁדַּי (‘the Almighty [Shaddai],’ H7706) bend or pervert (Piel יְעַוֵּת, עָוַת H5791) מִשְׁפָּט (‘justice,’ H4941—echoing Bildad’s exact wording in 8:3)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JOB-34-P2",
+      "is_poetry": true,
+      "analytical": "Who entrusted upon him [the] earth,\nand who placed [upon him the] world, all of it?",
+      "literary": "Who entrusted the earth into his hands?\nWho laid the whole world upon his shoulders?",
+      "dynamic": "Who put him in charge of the earth?\nWho entrusted the entire habitable world to his care?",
+      "exegetical_note": "Grounds God’s impartiality in his unborrowed sovereignty: Qal פָקַד עָלָיו (‘entrusted to him, appointed over him,’ פָּקַד H6485) with poetic אָרְצָה (‘the earth,’ אֶרֶץ H776 with archaic accusative/poetic ending) and Qal שָׂם (שׂוּם H7760, ‘set, lay [charge upon him]’) with תֵּבֵל כֻּלָּהּ (‘the whole inhabited world,’ תֵּבֵל H8398). Because God answers to no superior monarch who appointed him as deputy, he has zero motive to corrupt justice for gain. Swete LXX-B turns the rhetorical question into a creator-clause modifying v. 12 (ὃς ἐποίησεν τὴν γῆν;)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JOB-34-P2",
+      "is_poetry": true,
+      "analytical": "If he should set to himself his heart,\nhis spirit and his breath to himself he should gather,",
+      "literary": "If he should set his mind solely upon himself,\nand gather back to himself his spirit and his breath,",
+      "dynamic": "If God thought only of himself\nand pulled back his life-giving spirit and breath,",
+      "exegetical_note": "Deepens the creational proof of God’s benevolence (paired directly with v. 15). The opening protasis אִם־יָשִׂים אֵלָיו לִבּוֹ (שׂוּם H7760 + לֵב H3820) takes reflexive אֵלָיו (‘upon himself alone,’ i.e., if God withdrew his outward care to think only of himself—cf. Swete LXX-B εἰ γὰρ βούλοιτο συνέχειν, ‘if he chose to withhold’—though a minority reads ‘toward a mortal’). Line 2 pairs God’s sustaining רוּחוֹ וְנִשְׁמָתוֹ (‘his spirit and his breath,’ רוּחַ H7307 + נְשָׁמָה H5397—uniting the vocabulary of Gen 2:7, Ps 104:29, Eccl 12:7, and Job 32:8; 33:4) with Qal יֶאֱסֹף (אָסַף H622, ‘gather back’): the universe continues to exist solely because God freely sustains it."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JOB-34-P2",
+      "is_poetry": true,
+      "analytical": "would expire all flesh together,\nand humankind to dust would return.",
+      "literary": "all flesh would expire together,\nand humankind would return to dust.",
+      "dynamic": "every living creature would perish at once,\nand humanity would turn back into dust.",
+      "exegetical_note": "Completes v. 14’s conditional sentence with unmistakable Pentateuchal echoes: Qal יִגְוַע (גָּוַע H1478, ‘expire, breathe out one’s last’—the signature Flood verb of Gen 6:17 and 7:21) overtakes כָּל־בָּשָׂר (‘all flesh,’ H1320) יָחַד (‘together,’ H3162), while אָדָם (‘humankind,’ H120) returns (יָשׁוּב, שׁוּב H7725) עַל־עָפָר (‘to dust,’ H6083—directly recalling Gen 3:19 and Ps 104:29). Swete LXX-B makes the Genesis 2–3 allusion explicit: πᾶς δὲ βροτὸς εἰς γῆν ἀπελεύσεται ὅθεν καὶ ἐπλάσθη (‘and every mortal will depart to the earth from which he was also formed’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JOB-34-P2",
+      "is_poetry": true,
+      "analytical": "Now if [you have] understanding, hear this;\ngive-ear to [the] sound of my words!",
+      "literary": "If you possess understanding, listen to this;\nbend your ear to what I speak.",
+      "dynamic": "If you have any understanding, listen to this;\npay close attention to what I am saying.",
+      "exegetical_note": "Pivots abruptly from the plural assembly back to Job in the second-person singular (שִׁמְעָה־זֹּאת, ‘hear this,’ and הַאֲזִינָה, ‘give ear,’ both with paragogic ה). Masoretic vocalization parses בִּינָה as the feminine noun ‘understanding’ (H998, elliptically ‘if [you have] understanding’), though the identical consonants could also be pointed as Qal imperative בִּינָה (‘understand!’; Swete LXX-B reads εἰ δὲ μὴ νουθετῇ, ‘but if you are not admonished’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JOB-34-P2",
+      "is_poetry": true,
+      "analytical": "Could indeed a hater of justice bind [govern]?\nOr [the] Righteous [and] Mighty-One will you condemn?",
+      "literary": "Could one who hates justice really govern?\nAnd will you condemn the Righteous and Mighty One?",
+      "dynamic": "Could anyone who hates justice ever govern the world?\nHow dare you condemn the Righteous and Mighty One?",
+      "exegetical_note": "Pairs two piercing rhetorical questions: Qal יַחֲבוֹשׁ (חָבַשׁ H2280, ‘bind up, bridle, restrain, govern’—used of binding up a society as ruler/healer in Isa 3:7) asks whether a שׂוֹנֵא מִשְׁפָּט (‘hater of justice,’ H8130 + H4941) could possibly hold the cosmos together. Line 2 unites צַדִּיק (‘Righteous,’ H6662) with the poetic epithet כַּבִּיר (‘Mighty, Great,’ H3524—occurring 7 of its 10 Hebrew Bible times in Job (8:2; 15:10; 31:25; 34:17, 24; 36:5 [2×]; the other 3 stand in Isa 16:14; 17:12; 28:2), here celebrating God’s supreme power in direct counterpoint to the earthly human כַּבִּירִים ‘mighty ones’ shattered in v. 24) against Hiphil תַּרְשִׁיעַ (רָשַׁע H7561, ‘condemn as guilty’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JOB-34-P2",
+      "is_poetry": true,
+      "analytical": "[Is it fitting] to say to a king, “Worthless!”\n[or] “Wicked!” to nobles—",
+      "literary": "Can anyone say to a king, “Worthless!”\nor “Wicked!” to nobles—",
+      "dynamic": "Who would dare call a king “Worthless!”\nor shout “Wicked!” at noble rulers—",
+      "exegetical_note": "The Masoretic pointing הַאֲמֹר combines interrogative הֲ with Qal infinitive construct אָמַר (‘Is it [fitting] to say to a king...?’—preparing an a fortiori contrast with God in v. 19: if one dares not insult earthly rulers with בְּלִיָּעַל ‘worthlessness/scoundrel,’ H1100, or רָשָׁע ‘wicked,’ H7563, how much less the Supreme Judge!). Many ancient witnesses (including Swete LXX-B ὁ λέγων βασιλεῖ, ‘who says to a king’) vocalize the same consonants as definite participle הָאֹמֵר (‘the One who says even to a king, “Worthless!”’), portraying God himself as fearless over earthly monarchs and flowing straight into v. 19’s relative clause אֲשֶׁר (‘who’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JOB-34-P2",
+      "is_poetry": true,
+      "analytical": "[to him] who does not lift [the] face of princes,\nand does not regard [the] rich above [the] poor,\nfor [the] work of his hands [are] all of them?",
+      "literary": "how much less to the One who favors no prince’s face,\nwho sets the wealthy no higher than the poor,\nfor all of them were made by his hands?",
+      "dynamic": "how much less to God, who shows no favoritism to princes\nand never values the wealthy over the poor,\nbecause every one of them is the work of his hands?",
+      "exegetical_note": "A majestic tricolon (with a Masoretic paseq after נָשָׂא and a Leningrad Codex accent notation on שׁוֹעַ) grounding divine impartiality in universal creation: God does not ‘lift the face’ (לֹא־נָשָׂא פְּנֵי, H5375 + H6440, echoing 32:21) of שָׂרִים (‘princes, officials,’ H8269), nor does he show deference (Piel נִכַּר, נָכַר H5234, ‘regard, favor,’ distinct from ‘treat as foreign’) to שׁוֹעַ I (‘the opulent, rich, noble,’ H7771, distinct from homograph שׁוֹעַ II ‘cry for help’) ahead of דָל (‘the poor, lowly,’ H1800), because all alike are מַעֲשֵׂה יָדָיו (‘the work of his hands,’ H4639 + H3027; cf. Job 31:15; Prov 22:2)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JOB-34-P2",
+      "is_poetry": true,
+      "analytical": "In a moment they die, and at middle of night\nis shaken a people and they pass-away,\nand they remove [is removed] a mighty-one without a hand.",
+      "literary": "In an instant they die; in the heart of night\na nation convulses and slips away,\nand the mighty are dislodged with no human hand.",
+      "dynamic": "In an instant they die; at midnight\na whole people shudders and passes away,\nand the mighty are swept aside by no human hand.",
+      "exegetical_note": "A dramatic tricolon (with a Masoretic paseq after רֶגַע) illustrating God’s effortless sovereignty over earthly power: sudden mortality in a רֶגַע (‘moment,’ H7281) at חֲצוֹת לָיְלָה (‘midnight,’ H2676 + H3915—recalling the sudden midnight judgment of Exod 11:4 and 12:29), Pual יְגֹעֲשׁוּ (גָּעַשׁ H1607, ‘be shaken, convulsed’) striking an entire עָם (‘people,’ H5971), and impersonal third-person plural Hiphil וְיָסִירוּ (סוּר H5493, functionally passive ‘are removed’) sweeping away the אַבִּיר (‘mighty one,’ H47) לֹא בְיָד (‘without a [human] hand,’ i.e., by unseen divine agency, cf. Dan 2:34; 8:25)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JOB-34-P3",
+      "is_poetry": true,
+      "analytical": "For his eyes [are] upon [the] ways of a man,\nand all his steps he sees.",
+      "literary": "For his eyes track every mortal’s road,\nand not a single step escapes his sight.",
+      "dynamic": "For God’s eyes watch over every path a person takes,\nand he sees every single step.",
+      "exegetical_note": "Directly takes up Job’s own affirmation in 31:4 (and transforms Job’s lament in 14:16): God’s עֵינָיו (‘eyes,’ H5869) continuously survey דַּרְכֵי־אִישׁ (‘the ways of a man,’ H1870 + H376) and observe (Qal יִרְאֶה, רָאָה H7200) כָּל־צְעָדָיו (‘all his steps,’ צַעַד H6806; Swete LXX-B αὐτὸς γὰρ ὁρατής ἐστιν ἔργων ἀνθρώπων)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JOB-34-P3",
+      "is_poetry": true,
+      "analytical": "There-is no darkness and there-is no deep-shadow [shadow-of-death],\nto hide-themselves there [for] workers of iniquity.",
+      "literary": "There is no darkness and no deep gloom\nwhere workers of iniquity may slip from view.",
+      "dynamic": "There is no darkness and no shadow so deep\nthat evildoers can conceal themselves there.",
+      "exegetical_note": "Pairs חֹשֶׁךְ (‘darkness,’ H2822—bearing a minor Leningrad Codex accent notation) with the intense poetic compound צַלְמָוֶת (‘deep gloom, shadow of death,’ H6757; cf. Job 3:5; 10:21–22; Ps 23:4): no cover exists where פֹּעֲלֵי אָוֶן (‘workers of iniquity,’ echoing v. 8) can conceal themselves (Niphal infinitive לְהִסָּתֶר, סָתַר H5641; echoing Ps 139:11–12)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JOB-34-P3",
+      "is_poetry": true,
+      "analytical": "For not upon a man does he set [a time] further,\nto go to God [El] in the judgment.",
+      "literary": "For God has no need to set a further time for any mortal\nto come before him in judgment.",
+      "dynamic": "For God never needs to schedule a prolonged inquiry\nto bring anyone before him for judgment.",
+      "exegetical_note": "A compressed forensic statement linking God’s omniscience (vv. 21–22) to immediate judgment (v. 24). Because God already sees everything, he need not impose (יָשִׂים, שׂוּם H7760) עוֹד (‘further [scrutiny/appointed time],’ H5750—understood by many philologists as an ellipsis for ‘further examination’ or a close vocalization echo of מוֹעֵד ‘appointed court date’) before summoning a mortal לַהֲלֹךְ אֶל־אֵל בַּמִּשְׁפָּט (‘to go to God [El, H410] in judgment,’ H4941)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JOB-34-P3",
+      "is_poetry": true,
+      "analytical": "He shatters mighty-ones without inquiry,\nand causes-to-stand others in their place.",
+      "literary": "He shatters mighty rulers without inquiry,\nand installs others where they stood.",
+      "dynamic": "He shatters mighty rulers without needing an investigation,\nand puts others in their place.",
+      "exegetical_note": "Carries a sharp verbal irony linking back to v. 17: whereas God alone is צַדִּיק כַּבִּיר (‘the Righteous Mighty One,’ v. 17), earthly כַּבִּירִים (‘mighty potentates,’ כַּבִּיר H3524) are effortlessly smashed by him. Crucially, Qal יָרֹעַ derives from Aramaizing רָעַע II (‘shatter, smash, break in pieces,’ H7489/cognate of רָצַץ, cf. Ps 2:9; Jer 15:12), not homograph רָעַע I (‘be evil’). The phrase לֹא־חֵקֶר (‘without judicial inquiry/investigation,’ חֵקֶר H2714) underscores v. 23 before Hiphil וַיַּעֲמֵד (עָמַד H5975) installs successors תַּחְתָּם (‘in their place,’ H8478)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JOB-34-P3",
+      "is_poetry": true,
+      "analytical": "Therefore he recognizes their works,\nand he overturns [them by] night, and they are crushed.",
+      "literary": "Therefore he recognizes all their works,\nand topples them by night until they lie crushed.",
+      "dynamic": "So he knows everything they do;\nhe topples them in the night and crushes them.",
+      "exegetical_note": "Logical connector לָכֵן (‘therefore, thus,’ H3651) ties God’s knowing directly back to v. 24’s sudden overthrow without inquiry. Hiphil יַכִּיר (נָכַר H5234, ‘know thoroughly, recognize’) takes the rare Aramaizing plural noun מַעְבָּדֵיהֶם (‘their works/deeds,’ מַעְבָּד H4566, occurring only here in Hebrew and mirroring Aramaic מַעְבָד in Dan 4:34 [EV 4:37]). Sudden nocturnal judgment follows: Qal וְהָפַךְ (הָפַךְ H2015, ‘overturn, overthrow’) adverbial לַיְלָה (‘by night,’ H3915) leads to Hithpael וְיִדַּכָּאוּ (דָּכָא H1792, ‘be crushed, shattered’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JOB-34-P3",
+      "is_poetry": true,
+      "analytical": "In-the-place-of [as] wicked-ones he strikes them,\nin [the] place of onlookers,",
+      "literary": "He strikes them down as wicked men\nin full view of onlookers,",
+      "dynamic": "He strikes them down like common criminals\nin plain sight of everyone,",
+      "exegetical_note": "A terse five-token bicolon (lacking a Masoretic athnach). תַּחַת־רְשָׁעִים (‘in the place/class of wicked ones’ = ‘as wicked criminals,’ H8478 + H7563) governs Qal סְפָקָם (סָפַק H5606, ‘slap, strike, smite’—creating an ironic bookend with Job ‘clapping’ his hands, יִסְפּוֹק, in v. 37!) בִּמְקוֹם רֹאִים (‘in the place of onlookers / in public view,’ מָקוֹם H4725 + Qal participle רָאָה H7200)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JOB-34-P3",
+      "is_poetry": true,
+      "analytical": "because they turned-aside from after him,\nand all his ways they did not consider [heed],",
+      "literary": "because they turned aside from following him,\nand paid no heed to any of his ways,",
+      "dynamic": "because they turned away from following him\nand ignored all his ways,",
+      "exegetical_note": "Gives the moral reason for the rulers’ public downfall (compound conjunction אֲשֶׁר עַל־כֵּן, ‘because’): they swerved (Qal סָרוּ, סוּר H5493) מֵאַחֲרָיו (‘from following after him,’ H310) and refused to consider or heed (Hiphil הִשְׂכִּילוּ, שָׂכַל H7919, ‘give prudent attention to’) any of his דְּרָכָיו (‘ways,’ H1870; Swete LXX-B translates his ways explicitly as νόμου θεοῦ ... δικαιώματα δὲ αὐτοῦ, ‘God’s law ... his ordinances’)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JOB-34-P3",
+      "is_poetry": true,
+      "analytical": "so-as to bring unto him [the] outcry of [the] poor,\nand [the] outcry of [the] afflicted he hears.",
+      "literary": "causing the cry of the poor to rise up to him,\nand he hears the cry of the afflicted.",
+      "dynamic": "driving the poor to cry out to him for help—\nand God always hears the cry of the oppressed.",
+      "exegetical_note": "Invokes Israel’s covenant theology of the oppressed cry reaching heaven (cf. Exod 3:7, 9; 22:22): the tyrants’ injustice brought (Hiphil infinitive לְהָבִיא, בּוֹא H935) צַעֲקַת־דָּל (‘the outcry of the poor,’ צַעֲקָה H6818 + דַּל H1800) directly before God, who unfailingly hears (Qal יִשְׁמָע, שָׁמַע H8085) צַעֲקַת עֲנִיִּים (‘the outcry of the afflicted,’ עָנִי H6041). Fragmentary Hebrew Qumran scroll 4Q99 (4QJobᵃ) survives in ch. 34 specifically for vv. 28–29."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JOB-34-P3",
+      "is_poetry": true,
+      "analytical": "And [when] he keeps-quiet [gives-quietness], who then can condemn?\nAnd [when] he hides [his] face, who then can look-upon him,\nboth over a nation and over a human alike—",
+      "literary": "When he keeps silent, who can condemn him?\nWhen he hides his face, who can see him,\nwhether over a nation or over an individual alike—",
+      "dynamic": "Yet when God stays quiet, who has the right to condemn him?\nWhen he hides his face, who can call him into view,\nwhether he deals with a whole nation or a single person—",
+      "exegetical_note": "A sweeping tricolon (with a Masoretic paseq after יַשְׁקִט) affirming God’s unchallengeable governance over both nations (גּוֹי H1471) and individuals (אָדָם H120) alike (יָחַד H3162). Hiphil יַשְׁקִט (שָׁקַט H8252) spans both intransitive ‘keeps quiet’ and causative ‘grants quietness/peace’ (Swete LXX-B ἡσυχίαν παρέξει, ‘will grant quietness’), paired with Hiphil יַרְשִׁעַ (‘condemn,’ H7561) and Hiphil יַסְתֵּר פָּנִים (‘hides his face,’ סָתַר H5641 + H6440). In line 2, context and Swete LXX-B (ὄψεται αὐτόν, ‘will see him’) confirm that the energic suffix on Qal יְשׁוּרֶנּוּ (שׁוּר H7789) is third-person masculine singular (‘him’), identical in form to first-person plural. Fragmentary 4Q99 (4QJobᵃ) covers portions of vv. 28–29."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JOB-34-P3",
+      "is_poetry": true,
+      "analytical": "so-that not reign a godless human,\nfrom [being] snares of a people.",
+      "literary": "so that a godless man may not reign,\nnor lay snares for the people.",
+      "dynamic": "to keep a godless ruler off the throne\nso he cannot ensnare the people.",
+      "exegetical_note": "A compact five-token bicolon (lacking a Masoretic athnach) completing v. 29’s syntax with privative preposition מִן (‘so that ... not’): God exercises hidden and open sovereignty to prevent an אָדָם חָנֵף (‘godless, profane person,’ חָנֵף H2611) from reigning (Qal infinitive מָלַךְ H4427) and from becoming מֹקְשֵׁי עָם (‘snares of the people,’ מוֹקֵשׁ H4170 + עָם H5971; Swete LXX-B renders positively βασιλεύων ἄνθρωπον ὑποκριτὴν ἀπὸ δυσκολίας λαοῦ, ‘making a hypocrite king because of the people’s perversity’)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "JOB-34-P4",
+      "is_poetry": true,
+      "analytical": "For to God [El] has anyone said,\n“I have borne [chastisement]; I will not act-corruptly;",
+      "literary": "Has anyone ever told God,\n“I have accepted my discipline; I will do wrong no more;",
+      "dynamic": "Has anyone ever said to God,\n“I have accepted my discipline and will not offend again;",
+      "exegetical_note": "Opens Elihu’s closing exhortation (vv. 31–33) with a terse syntactic crux (lacking a Masoretic athnach). Masoretic הֶאָמַר combines interrogative הֲ with Qal אָמַר (‘Has one said to God [El, H410]...?’, inviting Job to adopt the humble confession of vv. 31b–32 instead of defiant protest). Inside the model prayer, Qal נָשָׂאתִי (נָשָׂא H5375, ‘I have lifted/borne [punishment]’) pairs with Qal אֶחְבֹּל from חָבַל I (‘act corruptly, offend,’ H2254, distinct from homograph חָבַל II ‘take a pledge,’ which Swete LXX-B follows with Εἴληφα, οὐκ ἐνεχυράσω, ‘I have received; I will not take a pledge’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "JOB-34-P4",
+      "is_poetry": true,
+      "analytical": "beyond [what] I see, you teach me;\nif injustice I have done, I will not add [do-so-again]”?",
+      "literary": "instruct me in what I fail to see;\nif I have acted unjustly, I will never repeat it”?",
+      "dynamic": "show me whatever sin I have failed to see;\nif I have done wrong, I will never do it again”?",
+      "exegetical_note": "Completes v. 31’s model prayer of submission: בִּלְעֲדֵי אֶחֱזֶה (‘apart from / beyond what I see,’ בִּלְעֲדֵי H1107 + Qal חָזָה H2372) appeals with emphatic אַתָּה הֹרֵנִי (‘you yourself teach me!’—Hiphil imperative of יָרָה III ‘teach, instruct,’ H3384, distinct from homograph יָרָה I ‘shoot arrows’), pledging that if he committed עָוֶל (‘injustice, wrong,’ H5766) he will not repeat it (Hiphil אֹסִיף, יָסַף H3254, ‘add, do again’)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "JOB-34-P4",
+      "is_poetry": true,
+      "analytical": "From-with you [on your terms] must he repay it, because you have rejected [it]?\nFor you must choose, and not I;\nand what you know, speak!",
+      "literary": "Must God repay it on your terms, because you reject his way?\nFor you must choose, and not I;\nso speak out what you know!",
+      "dynamic": "Should God adjust his justice to suit your terms simply because you object?\nYou are the one who must choose, not I;\nso tell me whatever you think you know!",
+      "exegetical_note": "Presses a sharp three-line challenge upon Job: compound interrogative הַמֵעִמְּךָ (‘according to your terms/wishes?,’ הֲ + מִן + עִם H5973) governs Piel יְשַׁלְמֶנָּה (שָׁלַם H7999, ‘repay/requite it,’ feminine suffix referring to divine recompense) כִּי־מָאַסְתָּ (‘because you have rejected/despised [it],’ Qal מָאַס I H3988, distinct from homograph מָאַס II ‘flow, melt’). Line 2 throws the moral choice back onto Job (כִּי־אַתָּה תִבְחַר וְלֹא־אָנִי, בָּחַר H977), echoing the opening call to ‘choose’ what is right in v. 4."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "JOB-34-P4",
+      "is_poetry": true,
+      "analytical": "Men of heart [understanding] will say to me,\nand a wise man [who] listens to me [will say]:",
+      "literary": "Men of understanding will say to me,\nand every wise person who hears me will agree:",
+      "dynamic": "People of true insight will tell me,\nand every wise listener who hears my case will agree:",
+      "exegetical_note": "Forms a rhetorical inclusio with vv. 2 and 10, summoning אַנְשֵׁי לֵבָב (‘men of heart/understanding,’ H376 + H3824) and the גֶבֶר חָכָם (‘wise man,’ H1397 + H2450) listening (Qal participle שֹׁמֵעַ) to Elihu to deliver their collective verdict in v. 35."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "JOB-34-P4",
+      "is_poetry": true,
+      "analytical": "“Job not with knowledge speaks,\nand his words [are] not with insight.”",
+      "literary": "“Job speaks empty of knowledge;\nhis words show no discernment.”",
+      "dynamic": "“Job is speaking out of ignorance;\nhis words show no real insight.”",
+      "exegetical_note": "Delivers the verdict Elihu attributes to the wise assembly (v. 34), foreshadowing Yahweh’s own opening question from the whirlwind in 38:2 (‘darkening counsel by words without knowledge’). Pairs בְדַעַת (‘with knowledge,’ דַּעַת H1847) with Hiphil infinitive construct בְהַשְׂכֵּיל (‘with prudent insight,’ שָׂכַל H7919; Swete LXX-B οὐκ ἐν συνέσει ... οὐκ ἐν ἐπιστήμῃ)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "JOB-34-P4",
+      "is_poetry": true,
+      "analytical": "Would-that Job be tested to [the] utmost,\nbecause-of answers like [among] men of iniquity!",
+      "literary": "If only Job were tested to the very end,\nfor answering like men of iniquity!",
+      "dynamic": "I wish Job would be tested all the way to the limit,\nfor giving replies like wicked people!",
+      "exegetical_note": "Opens with the famous hapax particle אָבִי (H15), traditionally derived from אָבָה (‘desire, wish’) as an optative exclamation ‘Would that! / My desire is that!’; an alternative reading vocalizes the same consonants as vocative אָבִי (‘My Father!,’ invoking God or an elder), while Swete LXX-B paraphrases as an imperative admonition (οὐ μὴν δὲ ἀλλὰ μάθε, Ἰώβ, ‘nevertheless, learn, Job’). Niphal יִבָּחֵן (בָּחַן H974, ‘be tested, examined’) עַד־נֶצַח (‘to the end/utmost,’ H5331) answers Job’s תְּשֻׁבֹת (‘replies, answers,’ תְּשׁוּבָה H8666) classified בְּאַנְשֵׁי־אָוֶן (‘among/in the manner of men of iniquity,’ beth essentiae + H376 + H205)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "JOB-34-P4",
+      "is_poetry": true,
+      "analytical": "For he adds upon his sin transgression;\namong us he claps [his hands],\nand he multiplies his utterances against God [El].",
+      "literary": "For he piles rebellion upon his sin;\nright in our midst he claps his hands,\nand pours out word after word against God.",
+      "dynamic": "For he piles open rebellion on top of his sin;\nhe claps his hands in mocking defiance among us\nand multiplies his charges against God.",
+      "exegetical_note": "Closes Elihu’s second speech with a sharp tricolon and a Masoretic samekh section break. Escalates חַטָּאתוֹ (‘his sin,’ H2403) into willful פֶשַׁע (‘transgression, rebellion,’ H6588; Hiphil יֹסִיף, יָסַף H3254), describes defiant mockery with Qal יִסְפּוֹק (סָפַק H5606, ‘clap [hands] in derision,’ cf. 27:23—echoing God’s striking the wicked, סְפָקָם, in v. 26), and concludes with Hiphil וְיֶרֶב (רָבָה H7235, ‘multiplies’) אֲמָרָיו לָאֵל (‘his words against God [El, H410]’; Swete LXX-B turns the whole verse into a first-person plural warning: ἵνα μὴ προσθῶμεν ἐφ᾽ ἁμαρτίας ἡμῶν...)."
+    }
+  ]
+}

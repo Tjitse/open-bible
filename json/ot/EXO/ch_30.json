@@ -1,0 +1,383 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 30,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-30-P1",
+      "title": "The Altar of Incense",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "EXO-30-P2",
+      "title": "The Half-Shekel Census Ransom",
+      "start_verse": 11,
+      "end_verse": 16
+    },
+    {
+      "id": "EXO-30-P3",
+      "title": "The Bronze Basin",
+      "start_verse": 17,
+      "end_verse": 21
+    },
+    {
+      "id": "EXO-30-P4",
+      "title": "The Holy Anointing Oil",
+      "start_verse": 22,
+      "end_verse": 33
+    },
+    {
+      "id": "EXO-30-P5",
+      "title": "The Sacred Incense",
+      "start_verse": 34,
+      "end_verse": 38
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-30-P1",
+      "is_poetry": false,
+      "analytical": "And you shall make an altar, a place-of-burning [of] incense [fragrant-smoke]; [of] acacia wood you shall make it.",
+      "literary": "You shall make an altar for burning incense; you shall make it of acacia wood.",
+      "dynamic": "Next, make an altar of acacia wood for burning incense.",
+      "exegetical_note": "WLC opens a paragraph break closing the long inaugural Sinai speech (Exod 25:1–30:10) with the golden Altar of Incense (vv. 1–10). DIVINE-NAME AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 13× across Exodus 30 (vv. 8, 10, 11, 12, 13, 14, 15, 16, 17, 20, 22, 34, 37); neither H430 (אֱלֹהִים), H410 (אֵל), H136 (אֲדֹנָי), H3069, H3050, nor any Masoretic Ketiv/Qere pair occurs in ch. 30, and Swete LXX aligns 1:1 across all 38 verses. VERIFIED QUMRAN DSS & PLACEMENT VARIANT: 4QpaleoExodᵐ (4Q22, DJD IX, spanning 6:25–37:16) and the Samaritan Pentateuch (SP) relocate this entire incense-altar pericope (30:1–10) directly after 26:35 so that it stands alongside the Table and Lampstand inside the Holy Place, whereas MT and Swete LXX preserve 30:1–10 here after priestly ordination (notably, Swete LXX omits the execution of the incense altar in chs. 36–39 while retaining 30:1–10 and 40:5, 24); 4Q11, 4Q17, 4Q21, 4Q13, and 4Q14 are non-extant in ch. 30. Locked sanctuary vocabulary: מִזְבֵּחַ (H4196, ‘altar’; Swete LXX θυσιαστήριον), hapax construct noun מִקְטַר (מִקְטָר H4729, ‘place of burning / sacrificial smoke,’ from קָטַר), locked קְטֹרֶת (H7004, ‘incense [fragrant-smoke]’; Swete LXX θυμιάματος), and עֲצֵי שִׁטִּים (‘acacia wood,’ H6086 + H7848; Swete LXX ξύλων ἀσήπτων)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-30-P1",
+      "is_poetry": false,
+      "analytical": "A cubit [shall be] its length and a cubit its width—square it shall be—and two cubits [shall be] its height; out of it [of one piece with it] [shall be] its horns.",
+      "literary": "A cubit shall be its length and a cubit its breadth—it shall be square—and two cubits shall be its height; its horns shall be of one piece with it.",
+      "dynamic": "It must be square, one cubit long and one cubit wide, and two cubits high, with horns fashioned of one piece with the altar itself.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDES & MORPHOLOGICAL CORRECTION: (1) All three tokens of אַמָּה (H520a, ‘cubit,’ ~45 cm / 18 in: sg. אַמָּה bis + dual אַמָּתַיִם) print erroneous homograph gloss H520b (‘foundation’); (2) token 9 מִמֶּנּוּ (H4480) is mis-tagged in OSHB as 1cp suffix (‘from us,’ HR/Sp1cp) instead of homographic 3ms suffix (‘out of it / of one piece with it,’ HR/Sp3ms, confirmed by Swete LXX ἐξ αὐτοῦ and the parallel horn construction of the bronze altar in 27:2). Measuring 1 × 1 × 2 cubits (~45 × 45 × 90 cm), the golden incense altar is compact in footprint yet half a cubit taller than the Ark and Table (1.5 cubits), matching the squared symmetry (Qal passive participle רָבוּעַ, H7251; Swete LXX τετράγωνον) and integral corner horns (קַרְנֹתָיו, H7161) of the courtyard altar."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-30-P1",
+      "is_poetry": false,
+      "analytical": "And you shall overlay it [with] pure gold—its top [lit. roof], and its walls [sides] all around, and its horns; and you shall make for it a molding [rim] of gold all around.",
+      "literary": "You shall overlay it with pure gold—its top, its sides all around, and its horns—and you shall make a gold molding all around it.",
+      "dynamic": "Overlay its top, all its sides, and its horns with pure gold, and put a decorative gold molding all around its rim.",
+      "exegetical_note": "OSHB OVERRIDE: Piel weqatal וְצִפִּיתָ (‘and you shall overlay,’ צָפָה H6823) prints ‘they lay out the rug!’ Locked sanctuary vocabulary: זָהָב טָהוֹר (‘pure gold,’ H2091 + H2889; matching the Ark and Table in 25:11, 24 in keeping with graded interior holiness) and זֵר זָהָב (‘molding [rim] of gold,’ H2213; Swete LXX στρεπτὴν στεφάνην χρυσῆν ‘twisted golden crown-rim’). Architectural noun גַּגּוֹ (גָּג H1406, lit. ‘its roof / flat top’) contrasts with the hollow courtyard altar (27:8) by giving the incense altar a solid gold-plated top surface for holding censers of live coals; Swete LXX renders גַּגּוֹ functionally as τὴν ἐσχάραν αὐτοῦ (‘its hearth/grate’) and shifts singular אֹתוֹ to plural αὐτά."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-30-P1",
+      "is_poetry": false,
+      "analytical": "And two rings of gold you shall make for it from beneath its molding [rim]; upon its two flanks [sides] you shall make [them], upon its two sides, and it [they] shall be as holders [lit. houses] for poles, to carry it with them.",
+      "literary": "You shall make two gold rings for it beneath its molding; on its two flanks, on its two opposite sides, you shall attach them, and they shall serve as holders for poles with which to carry it.",
+      "dynamic": "Make two gold rings for it beneath the molding on its two opposite sides; these will serve as holders for the poles used to carry it.",
+      "exegetical_note": "FOUR OSHB OVERRIDES: (1) Both tokens of עַל (‘upon / on,’ H5921) print ‘forasmuch as’; (2) לְבָתִּים (plural of בַּיִת H1004a, lit. ‘houses,’ idiomatically ‘holders / housings’ for carrying poles, matching 25:27; Swete LXX ψαλίδες ‘loops/vaults’) prints homograph gloss H1004b (‘between’); (3) לְבַדִּים (בַּד II, H905b, ‘carrying poles’; Swete LXX ταῖς σκυτάλαις) prints homograph gloss H905a (‘separation; alone’). Because the incense altar is only one cubit square, MT prescribes שְׁתֵּי טַבְּעֹת זָהָב (‘two gold rings’—one centered on each opposite flank, or two opposite corner rings; contrast four rings on the larger Ark, Table, and Bronze Altar, while SP reads ‘two rings’ here too and Swete LXX adds καθαρούς ‘pure’). Notice singular 3ms weqatal וְהָיָה (‘and it shall be,’ referring collectively to the ring arrangement; Swete LXX levels to plural ἔσονται) paired with double side phrasing עַל שְׁתֵּי צַלְעֹתָיו ... עַל־שְׁנֵי צִדָּיו (צֵלָע H6763 + צַד H6654)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-30-P1",
+      "is_poetry": false,
+      "analytical": "And you shall make the poles [of] acacia wood, and you shall overlay them [with] gold.",
+      "literary": "You shall make the poles of acacia wood and overlay them with gold.",
+      "dynamic": "Make the carrying poles out of acacia wood and overlay them with gold.",
+      "exegetical_note": "TWO OSHB OVERRIDES: (1) הַבַּדִּים (‘the poles,’ בַּד II H905b; Swete LXX σκυτάλας) prints homograph gloss H905a (‘separation; alone’); (2) Piel weqatal וְצִפִּיתָ (‘overlay,’ צָפָה H6823) prints ‘they lay out the rug!’ As with the Ark (25:13) and Table (25:28), gold-sheathed acacia poles preserve graded interior sanctity during wilderness marches."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-30-P1",
+      "is_poetry": false,
+      "analytical": "And you shall put it before the curtain [inner-veil] that [is] before [over] [the] ark of the testimony [covenant-stipulation], before the atonement-cover [propitiatory] that [is] over the testimony, where I will meet [by appointment] with you there.",
+      "literary": "You shall place it in front of the curtain that shields the ark of the testimony—in front of the atonement cover that is over the testimony, where I will meet with you.",
+      "dynamic": "Set the altar in front of the inner curtain that shields the ark of the covenant tablets—directly opposite the atonement cover over the covenant tablets, where I will meet with you.",
+      "exegetical_note": "OSHB OVERRIDE: Both tokens of עַל (H5921, ‘before / over’) print ‘forasmuch as.’ CHARTER LOCK: הַכַּפֹּרֶת (H3727, from כָּפַר ‘make atonement’) is locked as ‘atonement-cover [propitiatory]’ (OAV) / ‘atonement cover’ (OLV/ODV), avoiding the traditional Tyndale/KJV ‘mercy seat’ in main text while noting its derivation from Luther’s Gnadenstuhl and LXX ἱλαστήριον (echoed in Rom 3:25; Heb 9:5). Also honors locked פָּרֹכֶת (H6532, ‘curtain [inner-veil]’ / ‘inner curtain’; Swete LXX καταπέτασμα) and עֵדוּת (H5715, ‘testimony / covenant tablets’). Spatially, the incense altar stood outside the veil inside the Holy Place (40:26), aligned directly along the central axis with the Ark and atonement cover immediately behind the veil—an intimate liturgical pairing reflected in 1 Kgs 6:22 and Heb 9:4. Niphal yiqtol אִוָּעֵד (יָעַד H3259, ‘I will meet by appointment’) directly echoes 25:22 and anchors the name ‘tent of meeting.’ SWETE LXX OMISSION: Swete LXX omits the second spatial clause לִפְנֵי הַכַּפֹּרֶת אֲשֶׁר עַל־הָעֵדֻת (likely via homoioteleuton from הָעֵדֻת to הָעֵדֻת) and renders אִוָּעֵד לְךָ as γνωσθήσομαί σοι (‘I will be made known to you’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-30-P1",
+      "is_poetry": false,
+      "analytical": "And Aaron shall turn-into-fragrant-smoke [burn] upon it incense of spices; morning by morning, when he makes-good [tends] the lamps, he shall burn it.",
+      "literary": "Aaron shall burn fragrant incense on it; every morning, when he tends the lamps, he shall burn it.",
+      "dynamic": "Aaron must burn fragrant incense on it every morning when he trims and tends the lamps.",
+      "exegetical_note": "OSHB OVERRIDE: עָלָיו (‘upon it,’ עַל H5921) prints ‘forasmuch as.’ Hiphil weqatal וְהִקְטִיר and yiqtol יַקְטִירֶנָּה (קָטַר H6999, lit. ‘turn into rising smoke / offer as fragrant smoke’) frame the verse around locked construct phrase קְטֹרֶת סַמִּים (‘incense of spices / fragrant incense,’ H7004 + H5561; recipe detailed in vv. 34–38; Swete LXX θυμίαμα σύνθετον λεπτόν ‘fine compounded incense’). Distributive reduplication בַּבֹּקֶר בַּבֹּקֶר (‘morning by morning / every morning’) synchronizes the daily incense rite with Aaron’s morning tending of the golden lampstand—expressed by Hiphil infinitive construct בְּהֵיטִיבוֹ (יָטַב H3190, lit. ‘in his making good,’ i.e., trimming wicks, cleaning snuff-dishes, and replenishing oil; Swete LXX ὅταν ἐπισκευάσῃ τοὺς λύχνους)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-30-P1",
+      "is_poetry": false,
+      "analytical": "And when Aaron causes the lamps to go up [lights the lamps] between the two evenings, he shall burn it—a continual incense before [the face of] YHWH throughout your generations.",
+      "literary": "And when Aaron lights the lamps at twilight, he shall burn it—a regular incense offering before Yahweh throughout your generations.",
+      "dynamic": "He must also burn incense at twilight when he lights the lamps, so that incense rises continually before Yahweh throughout all your generations.",
+      "exegetical_note": "FIRST OF 13× H3068 TOKENS IN CH. 30 (לִפְנֵי יְהוָה, ‘before YHWH / Yahweh’). Hiphil infinitive construct בְּהַעֲלֹת (עָלָה H5927, lit. ‘in causing to go up,’ idiomatically ‘lighting / setting up’ the lamps, matching 27:20; Swete LXX ἐξάπτῃ ‘kindles’) occurs at dual temporal phrase בֵּין הָעֲרְבַּיִם (‘between the two evenings / at twilight,’ H996 + H6153, matching the Passover and daily tamid timing in 12:6 and 29:39; Swete LXX ὀψέ ‘late/evening’). Together with v. 7, morning and evening incense constitutes קְטֹרֶת תָּמִיד (‘continual / regular incense,’ H7004 + H8548; Swete LXX θυμίαμα ἐνδελεχισμοῦ διὰ παντός), symbolizing Israel’s unbroken prayers ascending before God (Ps 141:2; Luke 1:9–10; Rev 5:8). Notice Swete LXX alters MT 3ms יַקְטִירֶנָּה to 2ms θυμιάσεις and 2mp לְדֹרֹתֵיכֶם (‘your generations’) to 3mp εἰς γενεὰς αὐτῶν (‘their generations’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-30-P1",
+      "is_poetry": false,
+      "analytical": "You [pl.] shall not cause to go up [offer] upon it strange [unauthorized] incense, or burnt-offering, or grain-offering; and a drink-offering [libation] you [pl.] shall not pour out upon it.",
+      "literary": "You shall not offer unauthorized incense on it, or a burnt offering, or a grain offering, and you shall not pour a drink offering on it.",
+      "dynamic": "You must never burn unauthorized incense on this altar, nor present any burnt offering or grain offering on it, nor pour out any drink offering on it.",
+      "exegetical_note": "OSHB OVERRIDE: Both tokens of עָלָיו (‘upon it,’ H5921) print ‘forasmuch as.’ Strictly reserves the golden interior altar for Yahweh’s prescribed incense formula (vv. 34–38), barring קְטֹרֶת זָרָה (‘strange / unauthorized incense,’ feminine adjective from זוּר H2114—anticipating the fatal ‘unauthorized fire,’ אֵשׁ זָרָה, of Nadab and Abihu in Lev 10:1; Swete LXX θυμίαμα ἕτερον ‘different incense’) as well as the three outer courtyard offerings: locked עֹלָה (H5930, ‘burnt offering’), מִנְחָה (H4503, ‘grain offering’), and cognate pairing וְנֵסֶךְ לֹא תִסְּכוּ (נֶסֶךְ H5262 + Qal yiqtol of נָסַךְ H5258, ‘pour out a drink offering / libation’). Notice MT uses 2mp verbs תַעֲלוּ and תִסְּכוּ (addressing the priesthood/nation), whereas Swete LXX shifts to 3ms ἀνοίσει and 2ms σπείσεις."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-30-P1",
+      "is_poetry": false,
+      "analytical": "And Aaron shall make-atonement upon its horns once in the year; with [the] blood of the sin-offering [purification-offering] of atonement, once in the year he shall make-atonement upon it throughout your generations; holiness of holies [most holy] it [is] to YHWH.",
+      "literary": "Once a year Aaron shall make atonement on its horns; with the blood of the sin offering of atonement he shall make atonement for it once a year throughout your generations. It is most holy to Yahweh.",
+      "dynamic": "Once a year Aaron must perform the atonement rite on its horns; using blood from the annual purification offering of atonement, he must make atonement for this altar once every year throughout your generations. It is most holy to Yahweh.",
+      "exegetical_note": "SECOND OF 13× H3068 TOKENS IN CH. 30 (לַיהוָה, ‘to YHWH / Yahweh’). OSHB OVERRIDE: Both tokens of עַל (‘upon / for,’ H5921) print ‘forasmuch as.’ Although animal sacrifices are barred from the incense altar (v. 9), its four horns are purged annually—אַחַת בַּשָּׁנָה (‘once in the year,’ repeated twice for solemn emphasis)—with blood from חַטַּאת הַכִּפֻּרִים (locked H2403 ‘sin-offering [purification-offering]’ + plural abstract H3725 ‘atonement’), directly anticipating the Day of Atonement ritual enacted in Lev 16:18–19. Piel כָּפַר (H3722, locked ‘make atonement’; Swete LXX renders the first occurrence ἐξιλάσεται ‘propitiate/atone’ and the second καθαριεῖ ‘purify,’ highlighting the ritual-purgation nuance of purging the sanctuary from accumulated human defilement). Superlative construct קֹדֶשׁ־קָדָשִׁים (‘holiness of holies / most holy,’ H6944) seals the opening 25:1–30:10 blueprint."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-30-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying,",
+      "literary": "Yahweh spoke to Moses and said:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "THIRD OF 13× H3068 TOKENS IN CH. 30 (יְהוָה, ‘YHWH’ / ‘Yahweh’). WLC opens a major paragraph break inaugurating Pericope 2 (vv. 11–16, the half-shekel census ransom) and the traditional synagogue reading Parashat Ki Tissa (30:11–34:35). Structurally, this five-token divine speech formula (וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹר; Swete LXX Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων) marks the second of seven divine speeches structuring the Sinai Tabernacle revelation across Exod 25–31 (25:1; 30:11; 30:17; 30:22; 30:34; 31:1; 31:12—deliberately mirroring the seven-day rhythm of Creation in Gen 1:1–2:3)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-30-P2",
+      "is_poetry": false,
+      "analytical": "“When you lift up [take] [the] head [sum] of [the] sons of Israel according to those mustered [numbered] of them, then each man shall give a ransom for his life [soul] to YHWH in mustering [numbering] them, so that there shall not be among them a plague [blow] in mustering [numbering] them.",
+      "literary": "“When you take the census of the people of Israel to number them, each man shall give a ransom for his life to Yahweh when you number them, so that no plague may fall upon them when you number them.",
+      "dynamic": "“Whenever you take a census of the Israelites to register them, each man must pay Yahweh a ransom for his life at the time he is counted, so that no plague will strike them during the census.",
+      "exegetical_note": "FOURTH OF 13× H3068 TOKENS IN CH. 30 (לַיהוָה, ‘to YHWH / Yahweh’). TWO CRITICAL OSHB OVERRIDES: (1) רֹאשׁ (‘head / sum,’ H7218) prints proper name ‘Rôsh’—in the idiom נָשָׂא אֶת־רֹאשׁ (lit. ‘lift up the head,’ recurring in Num 1:2; 4:2; 26:2; Swete LXX λάβῃς τὸν συλλογισμόν ‘take the reckoning’), it means ‘take a census’; (2) כֹּפֶר (H3724a, ‘ransom / redemption price,’ cognate with כָּפַר; Swete LXX λύτρα ‘ransom-payment’) prints erroneous homograph gloss H3724b (‘pitch,’ valid only at Gen 6:14!). Because counting a population asserted sovereign ownership—risking presumptuous usurpation of Yahweh’s sole lordship over Israel’s lives (as illustrated later in David’s unauthorized census plague, 2 Sam 24)—every enrolled man (פָּקַד H6485, ‘muster / number / enroll’) had to present כֹּפֶר נַפְשׁוֹ (‘a ransom for his life,’ H3724a + locked H5315 נֶפֶשׁ) to avert נֶגֶף (‘plague / deadly blow,’ H5063; Swete LXX πτῶσις ‘fall/calamity’; cf. 12:13). Notice Swete LXX omits the first בִּפְקֹד אֹתָם (‘in numbering them’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-30-P2",
+      "is_poetry": false,
+      "analytical": "This they shall give—everyone who crosses over to those numbered: half of the shekel according to [the] shekel of the sanctuary (twenty gerahs [is] the shekel)—half of the shekel [as] a contribution [lifted-portion] to YHWH.",
+      "literary": "Each one who is numbered in the census shall give this: half a shekel, according to the shekel of the sanctuary (the shekel is twenty gerahs), half a shekel as a contribution to Yahweh.",
+      "dynamic": "Everyone who is registered in the census must give half a shekel according to the sanctuary weight standard—twenty gerahs to the shekel. This half shekel is a sacred offering to Yahweh.",
+      "exegetical_note": "FIFTH OF 13× H3068 TOKENS IN CH. 30 (לַיהוָה, ‘to YHWH / Yahweh’). OSHB OVERRIDE: עַל (‘to / over,’ H5921) prints ‘forasmuch as.’ Idiom כָּל־הָעֹבֵר עַל־הַפְּקֻדִים (Qal participle of עָבַר H5674 + Qal passive participle of פָּקַד H6485, lit. ‘everyone crossing over to the mustered ones’) evokes passing into the registered muster roll. Fixes the ransom at מַחֲצִית הַשֶּׁקֶל (‘half a shekel,’ ~5.7 grams of silver) measured בְּשֶׁקֶל הַקֹּדֶשׁ (‘by the shekel of the sanctuary,’ the official ~11.4 g standard weight kept at the shrine, subdivided into twenty גֵּרָה ‘gerahs,’ H1626, ~0.57 g each; cf. Lev 27:25; Num 3:47; Ezek 45:12). Notably, Swete LXX translates שֶׁקֶל as δίδραχμον (‘didrachma,’ two-drachma coin) and גֵּרָה as ὀβολοί (‘obols’)—providing the exact Greek terminology behind the half-shekel temple tax episode in Matt 17:24–27! Locked תְּרוּמָה (H8641, ‘contribution / sacred offering’; Swete LXX εἰσφορά)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-30-P2",
+      "is_poetry": false,
+      "analytical": "Everyone who crosses over to those numbered, from a son of twenty years and upward, shall give [the] contribution of YHWH.",
+      "literary": "Everyone who is numbered in the census, from twenty years old and upward, shall give the contribution to Yahweh.",
+      "dynamic": "Everyone aged twenty years and older who is registered in the census must pay this offering to Yahweh.",
+      "exegetical_note": "SIXTH OF 13× H3068 TOKENS IN CH. 30 (תְּרוּמַת יְהוָה, ‘contribution of YHWH / Yahweh’). OSHB OVERRIDE: עַל (H5921) prints ‘forasmuch as.’ Idiom מִבֶּן עֶשְׂרִים שָׁנָה וָמָעְלָה (lit. ‘from a son of twenty years and upward’) establishes twenty years as the threshold of adult civic and military enrollment in Israel (Num 1:3; 26:2), directly matching the 603,550 enrolled men counted in the Tabernacle silver audit of Exod 38:26. Construct phrase תְּרוּמַת יְהוָה (‘contribution of/to Yahweh’) takes objective genitive force. MT singular verb יִתֵּן agrees with singular distributive כֹּל הָעֹבֵר, whereas Swete LXX shifts to plural δώσουσιν."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-30-P2",
+      "is_poetry": false,
+      "analytical": "The rich shall not make-more [give more], and the poor shall not make-less [give less] than half of the shekel, when giving the contribution of YHWH to make-atonement for your lives [souls].",
+      "literary": "The rich shall not give more, and the poor shall not give less, than the half shekel when you give the contribution to Yahweh to make atonement for your lives.",
+      "dynamic": "The rich must not pay more and the poor must not pay less than the half shekel when you present this offering to Yahweh to make atonement for your lives.",
+      "exegetical_note": "SEVENTH OF 13× H3068 TOKENS IN CH. 30 (תְּרוּמַת יְהוָה, ‘contribution of YHWH / Yahweh’). OSHB OVERRIDE: עַל (‘for / over,’ H5921) prints ‘forasmuch as.’ Contrasting the graduated freewill donations of ch. 25 (where wealthy patrons bring gold and gems while others bring yarn or goat hair), the census ransom mandates radical equality before God: neither הֶעָשִׁיר (‘the rich,’ H6223, with Hiphil יַרְבֶּה ‘make more’) nor הַדַּל (‘the poor,’ H1800, with Hiphil יַמְעִיט ‘make less’) may alter the uniform half-shekel (pausal הַשָּׁקֶל), affirming that every Israelite life (locked נֶפֶשׁ H5315) bears equal worth in Yahweh’s sight. Purpose infinitive לְכַפֵּר (locked Piel כָּפַר H3722, ‘to make atonement’; Swete LXX ἐξιλάσασθαι) links the silver ransom directly to life-preserving atonement."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-30-P2",
+      "is_poetry": false,
+      "analytical": "And you shall take the silver [money] of the atonements from [the] sons of Israel and give [assign] it for [the] service of [the] tent of meeting; and it shall be for [the] sons of Israel as a memorial before [the face of] YHWH, to make-atonement for your lives [souls].”",
+      "literary": "You shall take the atonement money from the people of Israel and assign it to the service of the tent of meeting, that it may be a memorial for the people of Israel before Yahweh, to make atonement for your lives.”",
+      "dynamic": "Collect this atonement silver from the Israelites and designate it for the service of the tent of meeting. It will serve as a memorial for the Israelites in the presence of Yahweh, making atonement for your lives.”",
+      "exegetical_note": "EIGHTH OF 13× H3068 TOKENS IN CH. 30 (לִפְנֵי יְהוָה, ‘before YHWH / Yahweh’). OSHB OVERRIDES & TAGGING ALERT: (1) Both tokens of עַל (H5921) print ‘forasmuch as’; (2) plural noun הַכִּפֻּרִים (‘atonement / atonements’) is tagged under verbal Strong’s H3722 (כָּפַר) in OSHB here rather than noun H3725 (כִּפֻּר, as in v. 10). Construct phrase כֶּסֶף הַכִּפֻּרִים (‘atonement silver / money’; Swete LXX τὸ ἀργύριον τῆς εἰσφορᾶς ‘the silver of the contribution’) explains the exact source of the 100 talents and 1,775 shekels of silver cast into the Tabernacle’s 100 foundation sockets and pillar hooks in Exod 38:25–28—so that the very silver foundations supporting Yahweh’s sanctuary stood perpetually לְזִכָּרוֹן (‘as a memorial,’ H2146; cf. Aaron’s shoulder and breastpiece stones in 28:12, 29) on Israel’s behalf! Honors locked אֹהֶל מוֹעֵד (‘tent of meeting’) and עֲבֹדָה (‘service,’ H5656)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-30-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying,",
+      "literary": "Yahweh spoke to Moses and said:",
+      "dynamic": "Yahweh also spoke to Moses:",
+      "exegetical_note": "NINTH OF 13× H3068 TOKENS IN CH. 30 (יְהוָה, ‘YHWH’ / ‘Yahweh’). WLC opens a paragraph break launching Pericope 3 (vv. 17–21, the bronze washbasin) and the third of the seven divine Sinai speeches across Exod 25–31 (Swete LXX Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-30-P3",
+      "is_poetry": false,
+      "analytical": "“And you shall make a basin [laver] of bronze, and its stand [base] of bronze, for washing; and you shall put it between [the] tent of meeting and between the altar, and you shall put water there.",
+      "literary": "“You shall also make a basin of bronze, with its stand of bronze, for washing. You shall place it between the tent of meeting and the altar, and you shall put water in it,",
+      "dynamic": "“Make a bronze basin with a bronze stand for washing. Place it between the tent of meeting and the bronze altar, and fill it with water.",
+      "exegetical_note": "Introduces the final courtyard furnishing, omitted from the architectural catalog of ch. 27 because its function belongs specifically to priestly ritual purification: locked כִּיּוֹר (H3595, ‘basin [laver],’ 23× OT, 9× in Exod 30–40; Swete LXX λουτῆρα) paired with its bronze stand כֵּן (H3653, ‘base / pedestal / stand,’ strictly distinct from homograph H3651 ‘so / thus’; Swete LXX βάσιν). Notably, no cubit dimensions are prescribed—in Exod 38:8 Bezalel crafts the basin and stand from the polished bronze mirrors of the women serving at the entrance of the tent of meeting. Positioned directly along the east–west liturgical axis between the bronze courtyard altar (הַמִּזְבֵּחַ) and the entrance of the Tent of Meeting (אֹהֶל מוֹעֵד), it marked the mandatory purification boundary before sacred ministry (Qal infinitive construct לְרָחְצָה, רָחַץ H7364)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-30-P3",
+      "is_poetry": false,
+      "analytical": "and Aaron and his sons shall wash from it their hands and their feet.",
+      "literary": "with which Aaron and his sons shall wash their hands and their feet.",
+      "dynamic": "Aaron and his sons must use the water from it to wash their hands and their feet.",
+      "exegetical_note": "CRITICAL OSHB MORPHOLOGICAL CORRECTION: Token 4 מִמֶּנּוּ (H4480) is mis-tagged in OSHB as 1cp suffix (‘from us,’ HR/Sp1cp) instead of homographic 3ms suffix (‘from it,’ HR/Sp3ms, referring to the bronze basin—confirmed by Swete LXX ἐξ αὐτοῦ and the identical mis-tag at 30:2, 33; 40:31). Preposition מִן indicates drawing or scooping water from the basin (rather than stepping into it) to wash dual hands (יְדֵיהֶם, H3027) and feet (רַגְלֵיהֶם, H7272), since priests ministered barefoot on holy ground (cf. Exod 3:5). Swete LXX expands slightly by appending ὕδατι (‘with water’) and uses singular verb νίψεται agreeing with first-named Aaron."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-30-P3",
+      "is_poetry": false,
+      "analytical": "When they enter [into] [the] tent of meeting, they shall wash [with] water, so that they shall not die; or when they draw-near to the altar to minister [serve], to turn-into-smoke [burn] a food-offering [gift-offering] to YHWH,",
+      "literary": "When they go into the tent of meeting, they shall wash with water so that they do not die; or when they approach the altar to minister, to burn a food offering to Yahweh,",
+      "dynamic": "Whenever they enter the tent of meeting, they must wash with water so that they will not die. They must also wash whenever they approach the altar to minister and burn a food offering to Yahweh.",
+      "exegetical_note": "TENTH OF 13× H3068 TOKENS IN CH. 30 (לַיהוָה, ‘to YHWH / Yahweh’). CRITICAL OSHB OVERRIDE: Conjunction אוֹ (‘or,’ H176) prints erroneous homograph gloss ‘desire’! CHARTER LOCK: Noun אִשֶּׁה (H801, 65× OT, 4× in Exod 29–30) is locked as ‘food-offering [gift-offering]’ (OAV) and ‘food offering’ (OLV/ODV), reflecting modern Semitic philology (cognate with Ugaritic ʾitt ‘gift/offering’ rather than exclusively ‘fire’ אֵשׁ, since אִשֶּׁה also designates unburned frankincense and showbread in Lev 24:7–9; older English translations followed the ‘offering made by fire’ etymology, while Swete LXX paraphrases τὰ ὁλοκαυτώματα ‘the whole burnt offerings’). Repeated lethal warning וְלֹא יָמֻתוּ (‘so that they do not die,’ echoed in v. 21; cf. 28:35, 43) underscores the awesome holiness of both realms of priestly service (Piel לְשָׁרֵת, שָׁרַת H8334): entering the Tent of Meeting and approaching the courtyard altar."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-30-P3",
+      "is_poetry": false,
+      "analytical": "and they shall wash their hands and their feet, so that they shall not die; and it shall be for them a statute of perpetuity [forever]—for him and for his seed [offspring] throughout their generations.”",
+      "literary": "they shall wash their hands and their feet, so that they do not die. It shall be a perpetual statute for them, for him and for his offspring throughout their generations.”",
+      "dynamic": "They must wash their hands and their feet so that they will not die. This is to be a lasting statute for Aaron and his offspring throughout all their generations.”",
+      "exegetical_note": "Closes the bronze basin decree with locked covenant permanence terms: חָק־עוֹלָם (H2706 + H5769, ‘perpetual / lasting statute’; Swete LXX νόμιμον αἰώνιον) and זֶרַע (H2233, ‘seed [offspring] / offspring’). Feminine weqatal וְהָיְתָה (‘and it shall be’) functions neutrally for the entire preceding ablution requirement despite the masculine predicate חָק־עוֹלָם (cf. 29:28; Lev 24:9). SWETE LXX EXPANSION: Before the perpetual statute formula, Swete LXX inserts a clarifying doublet repeating the Tent-of-Meeting washing clause from v. 20a (ὅταν εἰσπορεύωνται εἰς τὴν σκηνὴν τοῦ μαρτυρίου, νίψονται ὕδατι ἵνα μὴ ἀποθάνωσιν), and renders וּלְזַרְעוֹ לְדֹרֹתָם as καὶ ταῖς γενεαῖς αὐτοῦ μετ᾽ αὐτόν (‘and to his generations after him’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-30-P4",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying,",
+      "literary": "Yahweh spoke to Moses and said:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "ELEVENTH OF 13× H3068 TOKENS IN CH. 30 (יְהוָה, ‘YHWH’ / ‘Yahweh’). WLC opens a paragraph break launching Pericope 4 (vv. 22–33, the sacred anointing oil) and the fourth of the seven Sinai speeches across Exod 25–31 (Swete LXX Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EXO-30-P4",
+      "is_poetry": false,
+      "analytical": "“And you, take for yourself spices of [the] finest [lit. head]: liquid [free-flowing] myrrh five hundred [shekels], and fragrant cinnamon half of it, two hundred and fifty, and fragrant cane [sweet calamus] two hundred and fifty,",
+      "literary": "“Take for yourself the finest spices: five hundred shekels of liquid myrrh, half as much—two hundred and fifty shekels—of fragrant cinnamon, two hundred and fifty shekels of fragrant cane,",
+      "dynamic": "“Gather the finest spices for yourself: five hundred shekels of liquid myrrh, half that amount—two hundred and fifty shekels—of fragrant cinnamon, two hundred and fifty shekels of fragrant cane,",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Construct noun רֹאשׁ (H7218) prints proper name ‘Rôsh’—here paired with בְּשָׂמִים (‘spices,’ H1314) it carries superlative qualitative force: ‘choicest / finest spices’ (lit. ‘head spices’; cf. Song 4:14; Ezek 27:22; Swete LXX ἡδύσματα, τὸ ἄνθος ‘sweet spices, the flower/choice part’). Prescribes the first three of four rare imported aromatics: (1) מָר־דְּרוֹר (‘liquid / free-flowing myrrh,’ H4753 + H1865, prized natural exudate weeping spontaneously from Commiphora myrrha trees rather than cut resin; 500 shekels ≈ 5.7 kg); (2) קִנְּמָן־בֶּשֶׂם (‘fragrant cinnamon,’ H7076 + H1314, Southeast Asian bark imported via Red Sea/Arabian spice routes; 250 shekels ≈ 2.85 kg); and (3) קְנֵה־בֹשֶׂם (‘fragrant cane / sweet calamus,’ H7070 + H1314, aromatic reed stalk; 250 shekels ≈ 2.85 kg). Whereas MT defers the weight unit (‘by the shekel of the sanctuary’) until v. 24, Swete LXX supplies σίκλους (‘shekels’) right after 500."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EXO-30-P4",
+      "is_poetry": false,
+      "analytical": "and cassia five hundred by [the] shekel of the sanctuary, and of olive oil a hin.",
+      "literary": "and five hundred shekels of cassia, according to the shekel of the sanctuary, along with a hin of olive oil.",
+      "dynamic": "and five hundred shekels of cassia, all measured by the sanctuary shekel, together with one hin of olive oil.",
+      "exegetical_note": "Completes the four-spice formula with 500 shekels of קִדָּה (‘cassia,’ H6916, occurring only here and Ezek 27:19—aromatic bark of Cinnamomum cassia; notably Swete LXX renders ἴρεως ‘orris/iris root’!)—bringing the combined aromatics to 1,500 sanctuary shekels (~17.1 kg / ~38 lb)—infused into a single הִין (‘hin,’ H1969, Egyptian loanword hnw, ~3.6–4 liters / ~1 gallon; Swete LXX transliterates εἵν) of olive oil (שֶׁמֶן זַיִת). Because the weight of dry spices far exceeded the volume of oil, ancient perfumers extracted essential oils by steeping and simmering the crushed aromatics in water before blending the scented extract into the olive oil."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EXO-30-P4",
+      "is_poetry": false,
+      "analytical": "And you shall make it [into] an oil of holy anointing—a spice-blend of compounded-ointment, [the] work of a perfumer; an oil of holy anointing it shall be.",
+      "literary": "You shall make of these a sacred anointing oil, a fragrant ointment blended by the craft of a perfumer; it shall be a holy anointing oil.",
+      "dynamic": "Blend these ingredients into a sacred anointing oil, compounded with the skill of a master perfumer. This will be the holy anointing oil.",
+      "exegetical_note": "Showcases a striking triple Hebrew alliteration built on root רָקַח (‘mix / compound spices’): רֹקַח מִרְקַחַת מַעֲשֵׂה רֹקֵחַ (noun H7545 ‘spice-blend’ + feminine noun H4842 ‘compounded ointment’ + Qal active participle H7543 ‘perfumer / compounder’), brilliantly mirrored in Swete LXX’s own triple Greek root play μύρον μυρεψικὸν τέχνῃ μυρεψοῦ. Framing construct chain שֶׁמֶן מִשְׁחַת־קֹדֶשׁ (H8081 + H4888 + locked H6944, ‘oil of holy anointing’) opens and closes the sentence in solemn inclusio, defining the consecratory substance later celebrated in Ps 133:2."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EXO-30-P4",
+      "is_poetry": false,
+      "analytical": "And you shall anoint with it the tent of meeting and the ark of the testimony [covenant-stipulation],",
+      "literary": "With it you shall anoint the tent of meeting and the ark of the testimony,",
+      "dynamic": "Use it to anoint the tent of meeting, the ark of the covenant tablets,",
+      "exegetical_note": "Qal weqatal וּמָשַׁחְתָּ (מָשַׁח H4886, ‘smear / anoint,’ Swete LXX χρίσεις—the verb behind Hebrew מָשִׁיחַ ‘Messiah’ and Greek Χριστός ‘Christ’) initiates the inventory of sacred spaces and furnishings consecrated with the oil (fulfilled in Lev 8:10–11 and Exod 40:9–11), starting from the sanctuary enclosure itself (locked אֹהֶל מוֹעֵד, ‘tent of meeting’) and its innermost heart (locked אֲרוֹן הָעֵדֻת, ‘ark of the testimony / covenant tablets’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EXO-30-P4",
+      "is_poetry": false,
+      "analytical": "and the table and all its utensils, and the lampstand and its utensils, and [the] altar of the incense,",
+      "literary": "and the table and all its utensils, and the lampstand and its utensils, and the altar of incense,",
+      "dynamic": "the table and all its utensils, the lampstand and its accessories, the altar of incense,",
+      "exegetical_note": "Lists the three golden furnishings of the Holy Place—locked שֻׁלְחָן (‘table,’ H7979), מְנוֹרָה (‘lampstand,’ H4501), and מִזְבַּח הַקְּטֹרֶת (‘altar of incense,’ H4196 + H7004)—together with their accompanying implements (כְּלִי H3627). SWETE LXX REORDERING: Swete LXX shifts the table down into v. 28 (after the burnt-offering altar), opens v. 27 with the lampstand, and oddly repeats τὴν σκηνὴν τοῦ μαρτυρίου καὶ πάντα τὰ σκεύη αὐτῆς (‘the tent of testimony and all its furnishings’) in mid-verse; primary tiers strictly follow MT’s orderly inside-out progression."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EXO-30-P4",
+      "is_poetry": false,
+      "analytical": "and [the] altar of the burnt-offering and all its utensils, and the basin [laver] and its stand [base].",
+      "literary": "and the altar of burnt offering with all its utensils, and the basin and its stand.",
+      "dynamic": "the altar of burnt offering with all its utensils, and the bronze basin with its stand.",
+      "exegetical_note": "Moves outward into the courtyard to anoint the two bronze installations: locked מִזְבַּח הָעֹלָה (‘altar of burnt offering,’ H4196 + H5930) with its implements, and the washbasin הַכִּיֹּר (spelled defectively here without vav, vs. plene כִּיּוֹר in v. 18) with its stand כַּנּוֹ (H3653). Swete LXX inserts the table here between the bronze altar and basin, and omits וְאֶת־כַּנּוֹ (‘and its stand’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EXO-30-P4",
+      "is_poetry": false,
+      "analytical": "And you shall consecrate [set apart as holy] them, and they shall be holiness of holies [most holy]; whatever [anyone who] touches them shall become-holy.",
+      "literary": "You shall consecrate them so that they may be most holy; whatever touches them shall become holy.",
+      "dynamic": "Consecrate all these things so that they become most holy; whatever touches them will become holy.",
+      "exegetical_note": "Pairs two distinct stems of locked root קָדַשׁ (H6942): transitive Piel weqatal וְקִדַּשְׁתָּ (‘you shall consecrate / set them apart as holy’) elevates the Tabernacle and its vessels to superlative status קֹדֶשׁ קָדָשִׁים (‘most holy,’ H6944), while intransitive Qal yiqtol יִקְדָּשׁ (‘shall become holy’) articulates the solemn principle of communicable sanctity (identical to 29:37 for the bronze altar and Lev 6:18, 27)—meaning that anything (or anyone) coming into contact with these ultra-sacred objects enters the sphere of consecrated holiness, requiring strict ritual guarding (Num 4:15; cf. Hag 2:12). Hebrew כָּל־הַנֹּגֵעַ (Qal participle of נָגַע H5060) spans both ‘whatever’ and ‘whoever’; Swete LXX narrows to personal πᾶς ὁ ἁπτόμενος αὐτῶν ἁγιασθήσεται (‘everyone who touches them shall be sanctified’)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "EXO-30-P4",
+      "is_poetry": false,
+      "analytical": "And Aaron and his sons you shall anoint, and you shall consecrate [set apart as holy] them to serve-as-priests to me.",
+      "literary": "You shall anoint Aaron and his sons and consecrate them, that they may serve me as priests.",
+      "dynamic": "Anoint Aaron and his sons as well, and consecrate them so that they may serve me as priests.",
+      "exegetical_note": "Extends the consecratory anointing (תִּמְשָׁח, מָשַׁח H4886; Swete LXX χρίσεις) from sacred furniture to sacred personnel—Aaron and his sons (29:7, 21; Lev 8:12, 30)—pairing locked Piel וְקִדַּשְׁתָּ (H6942, ‘consecrate’) with Piel infinitive construct לְכַהֵן לִי (כָּהַן H3547, ‘to serve me as priests’; Swete LXX ἱερατεύειν μοι)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "EXO-30-P4",
+      "is_poetry": false,
+      "analytical": "And to [the] sons of Israel you shall speak, saying, ‘An oil of holy anointing shall this be to me throughout your generations.",
+      "literary": "And you shall say to the people of Israel, ‘This shall be my holy anointing oil throughout your generations.",
+      "dynamic": "Tell the Israelites, ‘This is to be my sacred anointing oil throughout all your generations.",
+      "exegetical_note": "Opens a nested direct decree addressed to the entire nation (vv. 31–33) protecting the exclusivity of Yahweh’s anointing oil. Crucial pronoun divergence: MT reads לִי (‘to me / my,’ underscoring Yahweh’s sole proprietary claim over the sacred oil), whereas Swete LXX levels to 2mp ὑμῖν (‘for you,’ harmonizing with the end of v. 32) and expands the opening phrase to Ἔλαιον ἄλιμμα χρίσεως ἅγιον (‘oil, a holy salve of anointing’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "EXO-30-P4",
+      "is_poetry": false,
+      "analytical": "Upon [the] flesh of a human [ordinary person] it shall not be poured, and according to its composition [formula] you [pl.] shall not make [any] like it; holiness [holy] it [is], holiness [holy] it shall be to you [pl.].",
+      "literary": "It shall not be poured on the body of an ordinary person, and you shall not make another oil using its formula; it is holy, and it shall be holy to you.",
+      "dynamic": "Do not pour it on the body of any ordinary person, and do not make any other oil using the same formula. It is sacred, and you must treat it as sacred.",
+      "exegetical_note": "OSHB OVERRIDE: Preposition עַל (‘upon / on,’ H5921) prints ‘forasmuch as.’ Construct phrase בְּשַׂר אָדָם (locked בָּשָׂר H1320 ‘flesh / body’ + אָדָם H120 ‘human / ordinary non-priestly person’; Swete LXX σάρκα ἀνθρώπου) forbids cosmetic or lay use of the sanctuary oil. Rare hapax verbal form יִיסָךְ (tagged Qal yiqtol of יָסַךְ H3251, a variant biform of סוּךְ H5480 ‘pour / anoint’; Swete LXX passive οὐ χρισθήσεται ‘shall not be anointed’) carries passive/impersonal force (‘it shall not be poured’). Technical noun מַתְכֹנֶת (H4971, ‘proportion / composition / formula,’ recurring in v. 37; Swete LXX σύνθεσιν) prohibits replicating Yahweh’s exact recipe, reinforced by emphatic doubled קֹדֶשׁ הוּא קֹדֶשׁ יִהְיֶה לָכֶם (‘holy it is; holy it shall be to you’)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "EXO-30-P4",
+      "is_poetry": false,
+      "analytical": "A man [whoever] who compounds [any] like it, or who puts [any] of it upon an outsider [unauthorized person], then he shall be cut off from his people.’”",
+      "literary": "Whoever compounds any like it or puts any of it on an outsider shall be cut off from his people.’”",
+      "dynamic": "Anyone who blends perfume like it or applies any of it to an unauthorized person must be cut off from his people.’”",
+      "exegetical_note": "THREE OSHB OVERRIDES & MORPHOLOGICAL CORRECTION: (1) Token 7 מִמֶּנּוּ (H4480) is mis-tagged in OSHB as 1cp suffix (‘from us,’ HR/Sp1cp) instead of homographic 3ms suffix (‘any of it,’ HR/Sp3ms, confirmed by Swete LXX ἀπ᾽ αὐτοῦ); (2) עַל (‘upon / on,’ H5921) prints ‘forasmuch as’; (3) plural noun מֵעַמָּיו (‘from his people / kin,’ עַם H5971a) prints singular ‘kinsman.’ Adjective זָר (זוּר H2114, ‘stranger / outsider’; Swete LXX ἀλλογενεῖ) here carries its standard Priestly technical sense of a lay/unauthorized person outside the anointed Aaronic priesthood (cf. 29:33; Num 1:51). Closes the decree with the solemn covenant karet penalty וְנִכְרַת מֵעַמָּיו (locked Niphal כָּרַת H3772, ‘be cut off from his people’; Swete LXX ἐξολεθρευθήσεται ‘be utterly destroyed’)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "EXO-30-P5",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Take for yourself fragrant-spices: stacte [gum-resin], and onycha, and galbanum—fragrant-spices with pure frankincense; part for part [equal parts] it shall be.",
+      "literary": "Yahweh said to Moses, “Take fragrant spices—stacte, onycha, and galbanum—fragrant spices with pure frankincense, an equal part of each,",
+      "dynamic": "Then Yahweh told Moses, “Gather fragrant spices—stacte, onycha, and galbanum—together with pure frankincense, all in equal amounts.",
+      "exegetical_note": "TWELFTH OF 13× H3068 TOKENS IN CH. 30 (יְהוָה, ‘YHWH’ / ‘Yahweh’). WLC opens a paragraph break launching Pericope 5 (vv. 34–38, the sacred incense formula) and the fifth of the seven Sinai speeches across Exod 25–31 (switching here from וַיְדַבֵּר to וַיֹּאמֶר ‘said,’ without לֵּאמֹר). CRITICAL OSHB OVERRIDES & RARE SPICE VOCABULARY: (1) נָטָף (H5198, ‘stacte / aromatic gum resin,’ from נָטַף ‘drip,’ glossed only ‘drop’ in OSHB; Swete LXX στακτήν); (2) hapax legomenon שְׁחֵלֶת (H7827, ‘onycha,’ aromatic operculum shell of Red Sea marine mollusks yielding sweet scent when burned; Swete LXX ὄνυχα; OSHB gloss erroneously prints ‘scale’); (3) hapax legomenon חֶלְבְּנָה (H2464, ‘galbanum,’ pungent resinous gum from Ferula galbaniflua serving as a fragrance fixative; Swete LXX χαλβάνην); (4) לְבֹנָה זַכָּה (‘pure frankincense,’ H3828 + H2134; Swete LXX λίβανον διαφανῆ ‘translucent frankincense’). Note that MT repeats סַמִּים (‘fragrant spices’) before ‘and pure frankincense’ (either summarizing the three foregoing aromatics or adding fragrant spices alongside frankincense; Swete LXX renders genitive χαλβάνην ἡδυσμοῦ). RARE VALID USE OF H905a: Idiom בַּד בְּבַד (lit. ‘part by part,’ i.e., ‘in equal weights/parts’; Swete LXX ἴσον ἴσῳ) is one of the rare authentic occurrences of H905a (‘part / separation’) in Exodus, contrasting with all sanctuary ‘carrying pole’ uses of H905b!"
+    },
+    {
+      "verse": 35,
+      "pericope_id": "EXO-30-P5",
+      "is_poetry": false,
+      "analytical": "And you shall make it [into] incense, a spice-blend, [the] work of a perfumer, salted [seasoned with salt], pure, holiness [holy].",
+      "literary": "and make of them incense, a blend of the perfumer’s craft, seasoned with salt, pure and holy.",
+      "dynamic": "Compound them with the skill of a perfumer into a fragrant incense, seasoned with salt, pure and sacred.",
+      "exegetical_note": "NOTABLE TEXT-CRITICAL DIVERGENCE: MT Pual passive participle מְמֻלָּח (מָלַח H4414, ‘salted / seasoned with salt’) pairs the sacred incense with the enduring covenant salt mandated for sacrificial offerings (Lev 2:13; Num 18:19; Ezek 43:24), whereas Swete LXX renders μεμιγμένον (‘mixed / blended,’ reading or interpreting the root as ‘blended’ rather than ‘salted,’ and shifting 2ms וְעָשִׂיתָ to 3mp ποιήσουσιν ‘they shall make’). Echoes the perfumer vocabulary of v. 25 (רֹקַח מַעֲשֵׂה רוֹקֵחַ, H7545 + H7543). Notice feminine object pronoun אֹתָהּ agrees with feminine קְטֹרֶת (‘incense’), while the three closing predicates (מְמֻלָּח טָהוֹר קֹדֶשׁ) stand in the masculine agreeing with רֹקַח (‘spice-blend’)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "EXO-30-P5",
+      "is_poetry": false,
+      "analytical": "And you shall beat some of it very fine, and put some of it before the testimony [covenant-stipulation] in [the] tent of meeting, where I will meet [by appointment] with you there; holiness of holies [most holy] it shall be to you [pl.].",
+      "literary": "You shall beat some of it very fine and place some of it before the testimony in the tent of meeting, where I will meet with you. It shall be most holy to you.",
+      "dynamic": "Grind some of it into a fine powder and place it in front of the covenant tablets inside the tent of meeting, where I will meet with you. It is to be most holy to you.",
+      "exegetical_note": "Qal weqatal וְשָׁחַקְתָּ (שָׁחַק H7833, ‘rub away / beat fine / pulverize’) combines with adverbial Hiphil infinitive absolute הָדֵק (דָּקַק H1854, ‘very finely / into fine powder’; Swete LXX συνκόψεις ἐκ τούτων λεπτόν) to prepare the incense for smooth smoldering on live coals. Partitive מִמֶּנָּה (correctly tagged 3fs, referring to feminine קְטֹרֶת) indicates pulverizing portions as needed and placing them before the testimony (locked הָעֵדֻת H5715) inside the Tent of Meeting (אֹהֶל מוֹעֵד)—verbatim echoing the rendezvous promise of 30:6 and 25:22 (אֲשֶׁר אִוָּעֵד לְךָ שָׁמָּה, Swete LXX γνωσθήσομαί σοι). Sealed as קֹדֶשׁ קָדָשִׁים (‘most holy,’ H6944)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "EXO-30-P5",
+      "is_poetry": false,
+      "analytical": "And [as for] the incense that you [sg.] shall make, according to its composition [formula] you [pl.] shall not make [any] for yourselves; holiness [holy] it shall be to you [sg.] for YHWH.",
+      "literary": "And as for the incense that you make, you shall not make any for yourselves using its formula; it shall be holy to you for Yahweh.",
+      "dynamic": "Do not make any incense for your own use with the same formula as this incense you are making; you must regard it as sacred to Yahweh.",
+      "exegetical_note": "THIRTEENTH AND FINAL H3068 TOKEN IN CH. 30 (לַיהוָה, ‘for YHWH / Yahweh’). Mirrors the anti-replication safeguard for the anointing oil in v. 32 using the identical technical noun בְּמַתְכֻּנְתָּהּ (‘according to its composition/formula,’ H4971; Swete LXX κατὰ τὴν σύνθεσιν ταύτην). Observe MT’s rhetorical alternation between 2ms Moses (תַּעֲשֶׂה ‘you [sg.] make’ and לְךָ ‘to you [sg.]’) and 2mp Israel (לֹא תַעֲשׂוּ לָכֶם ‘you [pl.] shall not make for yourselves’); Swete LXX omits ‘which you shall make’ and harmonizes לְךָ to 2mp ὑμῖν."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "EXO-30-P5",
+      "is_poetry": false,
+      "analytical": "A man [whoever] who makes [any] like it to smell [enjoy] it—then he shall be cut off from his people.”",
+      "literary": "Whoever makes any like it to enjoy its fragrance shall be cut off from his people.”",
+      "dynamic": "Anyone who makes incense like it to enjoy its perfume must be cut off from his people.”",
+      "exegetical_note": "OSHB OVERRIDE: Plural מֵעַמָּיו (‘from his people / kin,’ עַם H5971a) prints singular ‘kinsman.’ Hiphil infinitive construct לְהָרִיחַ (רוּחַ H7306, ‘to smell / perceive fragrance,’ cognate with רֵיחַ ‘aroma’ and רוּחַ ‘breath/wind’; Swete LXX ὀσφραίνεσθαι) forbids domestic perfume enjoyment of the liturgy’s signature scent, preserving an unmistakable sensory boundary between common life and Yahweh’s sanctuary. Closes ch. 30 with the identical covenant karet sanction that closed the anointing-oil statute in v. 33: וְנִכְרַת מֵעַמָּיו (locked Niphal כָּרַת H3772, ‘be cut off from his people’; Swete LXX ἀπολεῖται ‘shall perish’)."
+    }
+  ]
+}

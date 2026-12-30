@@ -1,0 +1,206 @@
+{
+  "book_code": "ECC",
+  "book_name": "Ecclesiastes",
+  "chapter": 5,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "ECC-05-P1",
+      "title": "Reverence Before God and Rash Vows",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "ECC-05-P2",
+      "title": "Bureaucratic Oppression and the Insatiability of Wealth",
+      "start_verse": 7,
+      "end_verse": 11
+    },
+    {
+      "id": "ECC-05-P3",
+      "title": "Hoarded Riches Lost and Naked Departure",
+      "start_verse": 12,
+      "end_verse": 16
+    },
+    {
+      "id": "ECC-05-P4",
+      "title": "The Gift of Joy in One’s Allotted Portion",
+      "start_verse": 17,
+      "end_verse": 19
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "ECC-05-P1",
+      "is_poetry": false,
+      "analytical": "Do not be-rash with [upon] your mouth, and let your heart not hasten to bring-forth [a] word before God; for God [is] in the heavens, and you [are] upon the earth—therefore let your words be few.",
+      "literary": "Do not rush ahead with your mouth, and do not let your heart hurry to bring forth a word before God; for God is in the heavens, and you are upon the earth—therefore keep your words few.",
+      "dynamic": "Do not be quick to open your mouth, and do not let your heart rush to blurt out a word before God. God is in heaven and you are on earth, so say little.",
+      "exegetical_note": "Versification alert [EV 5:2]: because MT 4:17 is numbered as English 5:1, every verse of MT chapter 5 (5:1–19, matched 1:1 by Swete LXX Ecc.5:1–19) corresponds to EV 5:2–20. Masoretic chapter start (sole paragraph break in ch. 5; 19 prose verses, 266 WLC tokens, 3 Masoretic Ketiv/Qere pairs at vv. 8, 10, and 17, 9 occurrences of אֱלֹהִים H430 [7 articular, 2 anarthrous at vv. 3 and 18b], zero occurrences of the Tetragrammaton). Among the Dead Sea Scrolls, early Hasmonean 4Q109 (4QQohᵃ, ~175–150 BCE, DJD XVI) preserves portions of 5:13–17 (EV 5:14–18); no Qumran witness survives for 5:1–12 or 5:18–19. Piel jussive אַל־תְּבַהֵל (בָּהַל H926, ‘do not be hasty/precipitate’; Swete LXX μὴ σπεῦδε) parallels אַל־יְמַהֵר (מָהַר H4116, ‘hasten’) governing Hiphil infinitive לְהוֹצִיא (‘bring forth/utter,’ יָצָא H3318). Both divine references use articular הָאֱלֹהִים (‘God,’ H430), stressing sovereign transcendence (Swete adds ἄνω: ὁ θεὸς ἐν τῷ οὐρανῷ ἄνω). Rare plural adjective מְעַטִּים (מְעַט H4592, ‘few,’ occurring elsewhere in the plural only in Ps 109:8) seals the call to verbal restraint."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "ECC-05-P1",
+      "is_poetry": false,
+      "analytical": "For the dream comes through abundance of task [preoccupation], and [the] voice of [a] fool through abundance of words.",
+      "literary": "For a dream comes through heavy occupation, and a fool’s voice through a crowd of words.",
+      "dynamic": "Just as troubled dreams come from too many preoccupations, a fool’s chatter comes from too many words.",
+      "exegetical_note": "[EV 5:3]. Gnomic comparison grounding v. 1’s warning in everyday observation. Qal qatal בָּא (בּוֹא H935) functions as a gnomic present (‘comes’), governing both halves of the parallel. Late Hebrew עִנְיָן (H6045, ‘task, business, anxious preoccupation’; cf. 1:13; 2:23) pairs with דְּבָרִים (‘words,’ H1697) under repeated בְּרֹב (‘with abundance of,’ רֹב H7230). Interestingly, Swete LXX renders בְּרֹב עִנְיָן as ἐν πλήθει πειρασμοῦ (‘in abundance of trial/testing’: ὅτι παραγίνεται ἐνύπνιον ἐν πλήθει πειρασμοῦ, καὶ φωνὴ ἄφρονος ἐν πλήθει λόγων)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "ECC-05-P1",
+      "is_poetry": false,
+      "analytical": "When you vow [a] vow to God, do not delay to pay [fulfill] it, for there-is no delight in fools; what you vow, pay [fulfill].",
+      "literary": "Whenever you vow a vow to God, do not stall in paying it, for fools give him no delight. What you vow, pay.",
+      "dynamic": "If you make a vow to God, do not drag your feet in keeping it—fools give him no delight. Follow through on whatever you pledge.",
+      "exegetical_note": "[EV 5:4]. Directly echoes the Torah vow legislation of Deut 23:22 (EV 23:21), substituting anarthrous לֵאלֹהִים (‘to God,’ H430—1st of 2 anarthrous occurrences in ch. 5, alongside v. 18b) for the covenant name in Deuteronomy. Cognate accusative תִּדֹּר נֶדֶר (נָדַר H5087 + נֶדֶר H5088) pairs with Piel jussive אַל־תְּאַחֵר (אָחַר H309, ‘delay’) and Piel שָׁלַם (H7999, infinitive לְשַׁלְּמוֹ and closing imperative שַׁלֵּם, ‘pay/fulfill’; Swete LXX ἀποδοῦναι ... ἀπόδος, adding σὺ οὖν before the final command). Here חֵפֶץ (H2656, Swete θέλημα) carries its classical sense ‘delight/pleasure’ (contrast Late Hebrew ‘matter/affair’ in v. 7), referring elliptically to God’s displeasure with careless fools (כְּסִילִים H3684)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "ECC-05-P1",
+      "is_poetry": false,
+      "analytical": "Better [good] that you should not vow than that you should vow and not pay [fulfill].",
+      "literary": "Better not to vow at all than to vow and fail to pay.",
+      "dynamic": "You are better off never making a vow than making one and leaving it unkept.",
+      "exegetical_note": "[EV 5:5]. Concise ‘better-than’ maxim distilling Deut 23:23 (EV 23:22) into seven Hebrew words (Swete LXX ἀγαθὸν τὸ μὴ εὔξασθαί σε, ἢ τὸ εὔξασθαί σε καὶ μὴ ἀποδοῦναι). Contrasts defective Qal yiqtol תִדֹּר with plene מִשֶׁתִּדּוֹר (prefixed comparative מִן + Late Hebrew relative שֶׁ־ + נָדַר H5087), where Codex Leningradensis exhibits an anomalous vocalization/dagesh form lacking dagesh forte in the shin after מִן (flagged by WLC orthographic notes)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "ECC-05-P1",
+      "is_poetry": false,
+      "analytical": "Do not give [permit] your mouth to cause-to-sin your flesh, and do not say before the messenger [angel], “Indeed, an inadvertent-error [was] it.” Why should God grow-wrathful over your voice and ruin [destroy] [the] work of your hands?",
+      "literary": "Do not permit your mouth to bring sin upon your flesh, and do not claim before the messenger, “It was an unwitting error.” Why should God grow incensed at your voice and ruin what your hands have made?",
+      "dynamic": "Do not let your mouth bring guilt upon yourself, and do not tell the temple messenger, “My vow was just a mistake.” Why provoke God to anger over your careless words and risk seeing him ruin everything your hands have made?",
+      "exegetical_note": "[EV 5:6]. Hiphil infinitive construct לַחֲטִיא (syncopated for לְהַחֲטִיא, חָטָא H2398, ‘cause to sin/incur guilt’) governs בְּשָׂרֶךָ (‘your flesh,’ H1320—synecdoche for the whole mortal person, Swete LXX τὴν σάρκα σου). A celebrated interpretive crux turns on לִפְנֵי הַמַּלְאָךְ (‘before the messenger,’ מַלְאָךְ H4397): in the Temple setting of 4:17–5:6, most scholars identify ‘the messenger’ as the priestly envoy or Temple official sent to collect the vowed offering (cf. Mal 2:7, calling the priest God’s messenger), though others see a heavenly angel witnessing worship; remarkably, Swete LXX reads πρὸ προσώπου τοῦ θεοῦ (‘before the face of God’) in place of MT הַמַּלְאָךְ. Technical priestly noun שְׁגָגָה (H7684, ‘inadvertent error/unintentional sin,’ Lev 4:2; Num 15:24; Swete Ἄγνοια) marks a lame excuse for an unpaid vow. Rhetorical לָמָּה (‘why?’—idiomatically ‘lest,’ Swete ἵνα μή) introduces Qal יִקְצֹף (‘grow wrathful,’ קָצַף H7107) and Piel weqatal וְחִבֵּל from homograph חָבַל II (H2254b, ‘destroy/ruin,’ Swete διαφθείρῃ—distinct from חָבַל I ‘bind, take in pledge; Piel: writhe in labor’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "ECC-05-P1",
+      "is_poetry": false,
+      "analytical": "For in abundance of dreams [there are] also vapors and many words; rather, God—fear [him]!",
+      "literary": "For where dreams multiply, vapors and words multiply too; rather, stand in awe of God.",
+      "dynamic": "For a flood of dreams brings fleeting vapors and empty chatter; instead, stand in reverent awe of God.",
+      "exegetical_note": "[EV 5:7]. Concludes the cultic discourse (4:17–5:6) with compressed, elliptical Hebrew syntax (literally ‘for in abundance of dreams and vapors and words many—rather, God fear!’; Swete LXX mirrors the ellipsis closely: ὅτι ἐν πλήθει ἐνυπνίων καὶ ματαιοτήτων καὶ λόγων πολλῶν· ὅτι σὺ τὸν θεὸν φοβοῦ). Plural הֲבָלִים (‘vapors,’ הֶבֶל H1892, 1st of 2 occurrences in ch. 5 alongside v. 9) dismisses superstitious dreams and profuse vows alike as insubstantial breath. Adversative second כִּי (‘rather/instead’) fronts articular direct object אֶת־הָאֱלֹהִים before Qal imperative יְרָא (יָרֵא H3372, ‘fear/revere’), sounding the keynote repeated in 7:18; 8:12–13; 12:13."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "ECC-05-P2",
+      "is_poetry": false,
+      "analytical": "If oppression of [the] poor and robbery of justice and righteousness you see in the province, do not be-astounded over the matter [affair]; for [a] high-one above [a] high-one [is] watching, and high-ones [are] over them.",
+      "literary": "Should you witness the oppression of the poor and the robbery of justice and righteousness in a province, do not be startled by the affair; for one high official watches above another, and loftier ones stand over them both.",
+      "dynamic": "If you see the poor oppressed and justice and righteousness violently stripped away in a province, do not be shocked by it. One high official is monitored by a higher one, and higher authorities still loom over them both.",
+      "exegetical_note": "[EV 5:8]. Shifts from Temple reverence to imperial administration. Pairs עֹשֶׁק רָשׁ (‘oppression of the poor,’ עֹשֶׁק H6233 + Qal participle רָשׁ H7326) with גֵּזֶל מִשְׁפָּט וָצֶדֶק (‘robbery/denial of justice and righteousness,’ גֵּזֶל H1499 + H4941 + H6664). Administrative noun מְדִינָה (H4082, ‘province,’ Swete LXX ἐν χώρᾳ; cf. 2:8; Esth 1:1) reflects Persian or Hellenistic provincial governance, while הַחֵפֶץ (H2656, Swete τῷ πράγματι) carries its Late Hebrew sense ‘matter/affair’ (cf. 3:1). In the closing clause, WLC marks the second גָּבֹהַ (גָּבֹהַּ H1364, ‘high/lofty’) as an anomalous form lacking mappiq in the final he. Active participle שֹׁמֵר (שָׁמַר H8104, ‘watching/guarding’) yields a mordant picture of layered bureaucracy: officials either guard one another’s corrupt interests or pass oversight endlessly up the chain (some traditional interpreters take plural גְבֹהִים as a plural of majesty for God watching over earthly rulers, though the cynical bureaucratic sense aligns more directly with v. 8)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "ECC-05-P2",
+      "is_poetry": false,
+      "analytical": "And [the] gain [surplus] of [a] land in all [things] [is] this: [a] king is-served by [a] field.",
+      "literary": "Yet the gain of a land overall is this: even a king is served by a tilled field.",
+      "dynamic": "Yet the produce of the land benefits everyone; after all, even a king depends on the harvest of tilled fields.",
+      "exegetical_note": "[EV 5:9]. Masoretic Ketiv/Qere #1 of 3 in ch. 5: Ketiv writes feminine singular היא (‘she/it,’ agreeing with feminine אֶרֶץ ‘land’), whereas Masoretic Qere reads masculine singular הוּא (‘he/it,’ agreeing with masculine יִתְרוֹן ‘gain’ or anticipating מֶלֶךְ ‘king’); primary text follows Qere. Widely regarded as one of the most syntactically ambiguous verses in Ecclesiastes, its seven Hebrew words (וְיִתְרוֹן אֶרֶץ בַּכֹּל הוּא מֶלֶךְ לְשָׂדֶה נֶעֱבָד) invite multiple construals depending on whether Niphal נֶעֱבָד (עָבַד H5647) predicates מֶלֶךְ (‘even a king is served by the field,’ i.e., depends on agriculture) or modifies שָׂדֶה (‘a king committed to a cultivated field,’ or ironically ‘a king draws service from every tilled field’ at the apex of v. 7’s bureaucracy). Swete LXX divides the verse differently, linking בַּכֹּל forward: καὶ περισσεία γῆς· ἐπὶ παντί ἐστι βασιλεὺς τοῦ ἀγροῦ εἰργασμένου (‘and abundance of earth; over all is a king of the tilled field’). Note יִתְרוֹן (H3504, ‘gain/surplus’), 1st of 2 occurrences in ch. 5 (alongside v. 15)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "ECC-05-P2",
+      "is_poetry": false,
+      "analytical": "[One] loving silver will not be-satisfied [with] silver, and whoever loves abundance—not [with] income [yield]. Also this [is] vapor.",
+      "literary": "A lover of silver never has his fill of silver, nor a lover of abundance of his yield. This too is vapor.",
+      "dynamic": "Those who crave money never have enough of it, and those who crave a vast fortune are never content with what it yields. This, too, is fleeting vapor.",
+      "exegetical_note": "[EV 5:10]. Opens a vivid meditation on the futility of insatiable wealth (5:9–16). Pairs concrete כֶּסֶף (‘silver/money,’ H3701) with הָמוֹן (H1995, ‘noisy multitude/abundance of wealth,’ Swete LXX ἐν πλήθει) and תְּבוּאָה (H8393, ‘produce, revenue, income’). The second clause elliptically carries over יִשְׂבַּע (‘be satisfied,’ שָׂבַע H7646) across compressed וּמִי־אֹהֵב בֶּהָמוֹן לֹא תְבוּאָה (Swete reads a rhetorical question: καὶ τίς ἠγάπησεν ἐν πλήθει αὐτῶν γένημα;). Sealed by the 2nd of 2 occurrences of הֶבֶל (‘vapor,’ H1892) in chapter 5."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "ECC-05-P2",
+      "is_poetry": false,
+      "analytical": "In [the] multiplying of the good [goods], those-eating it multiply; and what advantage [skill] [is there] to its owner except [the] seeing of his eyes?",
+      "literary": "As wealth multiplies, so do those who eat it; what advantage remains to its owner, except looking at it with his eyes?",
+      "dynamic": "When prosperity grows, so do the crowds who consume it; what real benefit does the owner get, except watching it with his own eyes?",
+      "exegetical_note": "[EV 5:11]. Masoretic Ketiv/Qere #2 of 3 in ch. 5: Ketiv writes the hapax feminine noun ראית (רְאִית, ‘seeing/looking’), whereas Masoretic Qere reads the variant noun רְאוּת (H7207, ‘sight/looking’; cf. Swete LXX ἀρχὴ τοῦ ὁρᾷν, apparently double-rendering or conflating with רֵאשִׁית); primary text follows Qere. Employs cognate wordplay on רָבָה (H7235, Qal infinitive בִּרְבוֹת + Qal qatal רַבּוּ, ‘as goods increase, their eaters increase’; Swete ἐν πλήθει ἀγαθωσύνης ἐπληθύνθησαν ἔσθοντες αὐτήν). Final occurrence in the Old Testament of Ecclesiastes-exclusive כִּשְׁרוֹן (H3788, ‘advantage/success/skill’; cf. 2:21; 4:4). Plural-of-ownership לִבְעָלֶיהָ (בַּעַל H1167 + 3fs suffix referring to feminine הַטּוֹבָה ‘prosperity/goods’) denotes a singular owner (matching singular 3ms suffix on עֵינָיו ‘his eyes,’ H5869)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "ECC-05-P2",
+      "is_poetry": false,
+      "analytical": "Sweet [is] [the] sleep of the laborer, whether little or much he eats; but the abundance [satiety] of the rich-person does not allow him to sleep.",
+      "literary": "A laborer’s sleep is sweet, whether he eats little or much; yet the surfeit of the rich denies him sleep.",
+      "dynamic": "The sleep of a hard worker is sweet, whether they eat a little or a lot, but the rich person’s overabundance keeps them lying awake at night.",
+      "exegetical_note": "[EV 5:12]. Memorable contrast between the working person (הָעֹבֵד, Qal active participle of עָבַד H5647, ‘laborer/worker’; Swete LXX τοῦ δούλου ‘the servant’) and the wealthy person (הֶעָשִׁיר, H6223). Ironically plays on שָׂבָע (‘satiety/abundance,’ H7647) after לֹא־יִשְׂבַּע (‘not satisfied’) in v. 9: even when the rich man possesses surfeit—whether overfull stomach or anxious stockpiles—it refuses to grant rest (Hiphil participle מַנִּיחַ from נוּחַ/יָנַח H3240, ‘allow/permit,’ governing Qal infinitive לִישׁוֹן, יָשֵׁן H3462, ‘to sleep’; Swete οὐκ ἔστιν ἀφίων αὐτὸν τοῦ ὑπνῶσαι)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "ECC-05-P3",
+      "is_poetry": false,
+      "analytical": "There-is [a] sickening [grievous] evil I have-seen under the sun: riches guarded [hoarded] by their owner to his own hurt [evil].",
+      "literary": "I have seen a sickening evil under the sun: wealth guarded by its owner to his own harm.",
+      "dynamic": "I have seen a sickening tragedy under the sun: wealth hoarded by its owner to his own ruin.",
+      "exegetical_note": "[EV 5:13]. Introduces a stark cautionary vignette (5:12–16) with the striking phrase רָעָה חוֹלָה (‘a sickening/grievous evil,’ feminine Qal participle of חָלָה H2470, ‘be sick/painful,’ recurring in v. 15; Swete LXX ἔστιν ἀρρωστία, ‘there is a malady’). Notice the bitter framing of רָעָה (‘evil’) at the start and לְרָעָתוֹ (‘to his own hurt/harm’) at the close. Qal passive participle שָׁמוּר (שָׁמַר H8104, ‘guarded/hoarded’) paired with לִבְעָלָיו (‘by/for its owner,’ plural-of-ownership בַּעַל H1167 with 3ms suffix) highlights possessive hoarding that turns destructive."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "ECC-05-P3",
+      "is_poetry": false,
+      "analytical": "And those riches perished in [a] bad [evil] venture [task]; and he fathered [a] son, and there-is nothing in his hand.",
+      "literary": "That wealth vanished in an ill-fated enterprise; when he fathered a son, not a thing remained in his hand.",
+      "dynamic": "That fortune is wiped out in a disastrous venture, so when he has a son, there is nothing left in his hand to pass on.",
+      "exegetical_note": "[EV 5:14]. First verse preserved in Qumran manuscript 4Q109 (4QQohᵃ, early Hasmonean script ~175–150 BCE, preserving portions of 5:13–17, DJD XVI), confirming a pre-Maccabean date for Ecclesiastes and a consonantal text closely aligned with MT. Qal qatal וְאָבַד (אָבַד H6, ‘perish/be lost’; Swete LXX future ἀπολεῖται) links with בְּעִנְיַן רָע (עִנְיָן H6045, ‘bad venture/unlucky enterprise,’ echoing ‘grievous task’ in 1:13; 4:8; Swete ἐν περισπασμῷ πονηρῷ). The closing clause וְאֵין בְּיָדוֹ מְאוּמָה (‘and there is nothing in his hand,’ מְאוּמָה H3972) poignantly leaves ambiguous whether the father’s hand is empty to bequeath or the newborn son’s hand is empty of inheritance."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "ECC-05-P3",
+      "is_poetry": false,
+      "analytical": "Just as he came-forth from [the] womb of his mother, naked he will-return to go as he came; and nothing will he carry from his toil that he may-take-along in his hand.",
+      "literary": "Just as he emerged from his mother’s womb, he will go back naked, the way he came; nothing from his toil will he bear off in his hand.",
+      "dynamic": "Naked as the day he left his mother’s womb, he will depart just as he came; he cannot take a single thing from all his hard labor to carry away in his hand.",
+      "exegetical_note": "[EV 5:15]. Extant in 4Q109 (5:13–17). Deeply echoes Job 1:21 (‘naked I came from my mother’s womb, and naked I will return there’). Adjective עָרוֹם (‘naked,’ H6174; Swete LXX γυμνός) stands at the pivot of the clause, modifying both arrival and departure. Verbal idiom יָשׁוּב לָלֶכֶת (‘he will go back/depart again,’ שׁוּב H7725 + לֶכֶת H3212) pairs with Hiphil jussive/yiqtol שֶׁיֹּלֵךְ (הָלַךְ/יָלַךְ H3212, ‘that he may carry away,’ Swete ἵνα πορευθῇ ἐν χειρὶ αὐτοῦ), contrasting starkly with the empty hand (בְּיָדוֹ) of v. 13."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "ECC-05-P3",
+      "is_poetry": false,
+      "analytical": "And also this [is] [a] sickening [grievous] evil: in-all-respects just as he came, so he will-go; and what gain [surplus] [is there] to him that he toils for the wind?",
+      "literary": "This too is a sickening evil: in every respect, as he arrived, so he departs; what gain belongs to the one who toils for the wind?",
+      "dynamic": "This, too, is a sickening tragedy: exactly as he came into the world, so he will leave it. What lasting gain does anyone get from toiling for the wind?",
+      "exegetical_note": "[EV 5:16]. Extant in 4Q109 (5:13–17). Repeats רָעָה חוֹלָה (‘sickening evil’) from v. 12 using feminine demonstrative זֹה (H2090, characteristic of Ecclesiastes: 2:2, 24; 5:15, 18; 7:23; 9:13). Compound conjunction כָּל־עֻמַּת (עֻמָּה H5980, ‘in exact parallel/every respect just as,’ Swete LXX ὥσπερ γάρ) is unique in Biblical Hebrew. Reprises the book’s guiding question with יִתְרוֹן (‘gain/surplus,’ H3504, 2nd of 2 occurrences in ch. 5) and vivid imagery שֶׁיַּעֲמֹל לָרוּחַ (‘that he toils for the wind,’ רוּחַ H7307, Swete εἰς ἄνεμον)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "ECC-05-P3",
+      "is_poetry": false,
+      "analytical": "Also all his days in the darkness he eats, and he is-greatly vexed, and [has] his sickness and wrath [resentment].",
+      "literary": "All his days as well he eats in darkness, with heavy vexation, illness, and resentment.",
+      "dynamic": "Worse still, he eats all his meals in darkness, consumed by endless frustration, sickness, and bitter anger.",
+      "exegetical_note": "[EV 5:17]. Extant in 4Q109 (5:13–17). Staccato, compressed clauses evoke a joyless miser dining alone in gloom (בַּחֹשֶׁךְ יֹאכֵל, H2822 + H398—literally ‘in the darkness he eats,’ contrasting starkly with the joyful eating of v. 17!). Strikingly, Swete LXX renders ἐν σκότει καὶ ἐν πένθει (‘in darkness and in mourning’), reflecting a consonantal reading אוֹבֵל/אֵבֶל (‘mourning’) rather than MT יֹאכֵל (‘eats’). The final triad combines Qal weqatal וְכָעַס (כָּעַס H3707, ‘is vexed,’ or noun כַּעַס ‘vexation’ as in Swete καὶ θυμῷ πολλῷ) with nouns וְחָלְיוֹ (‘his sickness,’ חֳלִי H2483) and וָקָצֶף (‘wrath/resentment,’ קֶצֶף H7110)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "ECC-05-P4",
+      "is_poetry": false,
+      "analytical": "Behold what I have-seen—I: [it is] good, what [is] fitting [beautiful], to eat and to drink and to see good in all his toil at which he toils under the sun, [the] number of [the] days of his life that God has given to him, for that [is] his portion.",
+      "literary": "Look—this is what I have seen to be good and seemly: to eat and drink and savor good in all the toil at which a person labors under the sun, through the brief count of the days of his life that God gives him, for that is his portion.",
+      "dynamic": "Here is what I have seen to be good and fitting: to eat and drink and find real satisfaction in all the hard labor we do under the sun during the brief span of life God gives us, because that is our allotted share.",
+      "exegetical_note": "[EV 5:18]. Final verse in the 5:13–17 extant range of 4Q109 (4QQohᵃ, DJD XVI). Masoretic Ketiv/Qere #3 of 3 in ch. 5: Ketiv writes defective חיו (flagged by WLC as agreeing with Codex Leningradensis against BHS), whereas Masoretic Qere reads standard plural חַיָּיו (‘his life,’ חַי H2416 plural); primary text follows Qere. Fourth of Qoheleth’s seven recurring joy refrains (cf. 2:24–26; 3:12–13, 22; 8:15; 9:7–10; 11:7–10). Combines טוֹב (‘good,’ H2896) and יָפֶה (‘fitting/beautiful,’ H3303; Swete LXX ἀγαθὸν ὅ ἐστιν καλόν), punctuated by a paseq in WLC before מִסְפַּר יְמֵי־חַיָּיו (accusative of duration: ‘the numbered/brief days of his life’). Articular הָאֱלֹהִים (‘God,’ H430) frames life and חֶלְקוֹ (‘his portion,’ H2506, Swete μερὶς αὐτοῦ) as sovereign gift."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "ECC-05-P4",
+      "is_poetry": false,
+      "analytical": "Also every human to whom God has given riches and possessions, and has empowered him to eat from it, and to take-up his portion, and to rejoice in his toil—this [is] [the] gift of God.",
+      "literary": "So too, whenever God grants someone wealth and holdings and empowers him to enjoy them, to take up his portion and be glad in his toil—this is the gift of God.",
+      "dynamic": "Furthermore, whenever God gives someone wealth and possessions and also grants them the power to enjoy those blessings, to accept their share, and to take joy in their work—that is a gift from God.",
+      "exegetical_note": "[EV 5:19]. No Qumran witness survives for 5:18–19. Directly sets up the dark contrast of 6:2 using the exact same vocabulary: עֹשֶׁר וּנְכָסִים (‘wealth and possessions,’ Aramaizing נְכָסִים H5233; cf. 2 Chr 1:11–12; Swete LXX πλοῦτον καὶ ὑπάρχοντα) and Hiphil וְהִשְׁלִיטוֹ (‘and has empowered/enabled him,’ שָׁלַט H7980; Swete ἐξουσίασεν). Note that מִמֶּנּוּ (‘from it’) bears the 3ms pronominal suffix referring collectively to the wealth (despite homonymy with 1cp ‘from us’). Employs both articular הָאֱלֹהִים in the opening clause and anarthrous אֱלֹהִים (H430, 2nd of 2 anarthrous uses in ch. 5) in the closing predicate זֹה מַתַּת אֱלֹהִים הִיא (‘this is the gift of God,’ echoing 3:13 verbatim; Swete τοῦτο δόμα θεοῦ ἐστίν)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "ECC-05-P4",
+      "is_poetry": false,
+      "analytical": "For he will not much remember the days of his life, because God keeps-[him]-occupied [answers] with [the] joy of his heart.",
+      "literary": "For he will seldom dwell on the days of his life, because God keeps him busied with the gladness of his heart.",
+      "dynamic": "Such a person will not spend their time brooding over the fleeting days of life, because God keeps their mind gladly absorbed in the joy of their heart.",
+      "exegetical_note": "[EV 5:20]. Celebrated lexical crux centered on Hiphil participle מַעֲנֶה. Two homographic roots yield distinct nuances: (1) עָנָה II (H6031a, ‘keep occupied/preoccupied’)—supported directly by Swete LXX ὅτι ὁ θεὸς περισπᾷ αὐτὸν ἐν εὐφροσύνῃ καρδίας αὐτοῦ (using the exact verb περισπάω that renders עָנָה II in 1:13 and 3:10!), creating a striking theological reversal of the ‘grievous preoccupation’ (עִנְיַן רָע) of 1:13: God transforms anxious obsession into joyful absorption; and (2) עָנָה I (H6030, ‘answer, respond, approve’), yielding ‘because God answers him with the joy of his heart.’ In clause 1, לֹא הַרְבֵּה יִזְכֹּר (‘will not much remember/brood over’—Swete reads οὐκ ἄλλα μνησθήσεται) captures how God-given joy frees mortals from obsessive fixation on life’s brevity."
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "book_code": "2KI",
+  "book_name": "2 Kings",
+  "chapter": 13,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2KI-13-P1",
+      "title": "The Reign of Jehoahaz over Israel",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "2KI-13-P2",
+      "title": "The Reign of Jehoash over Israel",
+      "start_verse": 10,
+      "end_verse": 13
+    },
+    {
+      "id": "2KI-13-P3",
+      "title": "Elisha’s Final Prophecy, Death, and Reviving Bones",
+      "start_verse": 14,
+      "end_verse": 21
+    },
+    {
+      "id": "2KI-13-P4",
+      "title": "Yahweh’s Compassion and Victory over Aram",
+      "start_verse": 22,
+      "end_verse": 25
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2KI-13-P1",
+      "is_poetry": false,
+      "analytical": "In [the] twenty-third year of Joash son of Ahaziah, king of Judah, Jehoahaz son of Jehu became-king over Israel in Samaria [for] seventeen years.",
+      "literary": "In the twenty-third year of Joash son of Ahaziah, king of Judah, Jehoahaz son of Jehu took the throne of Israel in Samaria, reigning seventeen years.",
+      "dynamic": "In the twenty-third year of the reign of Joash son of Ahaziah, king of Judah, Jehoahaz son of Jehu became king over Israel in Samaria, and he reigned for seventeen years.",
+      "exegetical_note": "WLC paragraph start (first of 5 in ch. 13: vv. 1, 10, 14, 20, 22). Chapter 13 overview: 25 prose verses (all prose with 0 poetic lines, including the deathbed cry in v. 14), 416 WLC tokens, 8× H3068 (vv. 2, 3, 4 [2×], 5, 11, 17, 23), 1× H430 (v. 19 ‘man of God’), 0× H136, 1 Masoretic Ketiv/Qere pair (v. 6), and 25/25 Swete LXX (4 Kingdoms 13, Codex Vaticanus [B], kaige recension) aligned. No Qumran Dead Sea Scrolls fragments are extant for 2 Kings 13. The Hebrew idiom repeats ‘year’ at both ends of the regnal synchronism (בִּשְׁנַת עֶשְׂרִים וְשָׁלֹשׁ שָׁנָה, literally ‘in [the] year of twenty and three year’), echoed literally by Swete Ἐν ἔτει εἰκοστῷ καὶ τρίτῳ ἔτει; Swete omits עַל־יִשְׂרָאֵל (‘over Israel’). Jehoahaz (יְהוֹאָחָז H3059, ‘Yahweh has grasped’) is the first successor in Jehu’s promised four-generation dynasty (10:30)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2KI-13-P1",
+      "is_poetry": false,
+      "analytical": "And he did the evil in [the] eyes of YHWH, and he walked after [the] sins of Jeroboam son of Nebat, who caused Israel to sin; he did not turn-aside from it.",
+      "literary": "He practiced evil in the sight of Yahweh and persisted in the sins of Jeroboam son of Nebat, who led Israel into sin; he did not turn aside from them.",
+      "dynamic": "He did what was evil in Yahweh’s sight, following the sins of Jeroboam son of Nebat, who had led Israel into sin, and he never turned away from them.",
+      "exegetical_note": "Contains H3068 #1 of 8 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Standard Deuteronomistic evaluation formula for northern monarchs: בְּעֵינֵי יְהוָה (‘in the eyes of Yahweh,’ H5869, overriding automated gloss ‘spring’; Swete kaige literalism ἐν ὀφθαλμοῖς Κυρίου) paired with Hiphil הֶחֱטִיא (חָטָא H2398, ‘caused to sin’). Note the grammatical number shift from plural construct חַטֹּאת (‘sins of Jeroboam’) to feminine singular pronominal suffix מִמֶּנָּה (‘from it,’ Swete ἀπ᾽ αὐτῆς), treating Jeroboam’s golden-calf cult system as a single collective sin."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2KI-13-P1",
+      "is_poetry": false,
+      "analytical": "And [the] anger of YHWH burned against Israel, and he gave them into [the] hand of Hazael king of Aram and into [the] hand of Ben-hadad son of Hazael all the days.",
+      "literary": "So the anger of Yahweh blazed against Israel, and day after day he delivered them into the hand of Hazael king of Aram and into the hand of Ben-hadad son of Hazael.",
+      "dynamic": "Because of this, Yahweh’s anger burned against Israel, and he kept handing them over to Hazael king of Aram and to his son Ben-hadad throughout those days.",
+      "exegetical_note": "Contains H3068 #2 of 8 (יְהוָה), followed in WLC by a vertical paseq divider. CRITICAL MORPHOLOGICAL OVERRIDE: אַף (H639) is mis-tagged as an adverbial particle in the morphological database, whereas in the standard covenantal wrath idiom וַיִּחַר־אַף יְהוָה (‘and the anger/nose of Yahweh burned,’ Qal wayyiqtol of חָרָה H2734; Swete ὠργίσθη θυμῷ Κύριος) it is indisputably the masculine noun ‘anger’ (BDB H639). The idiom כָּל־הַיָּמִים (‘all the days’) denotes recurring, protracted oppression throughout Jehoahaz’s reign under Hazael and his son Ben-hadad (III, attested as Bar-Hadad in the Zakkur Stele)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2KI-13-P1",
+      "is_poetry": false,
+      "analytical": "And Jehoahaz entreated the face of YHWH, and YHWH listened to him, for he saw the oppression of Israel, for [the] king of Aram oppressed them.",
+      "literary": "Then Jehoahaz pleaded for Yahweh’s favor, and Yahweh heeded him, for he saw the oppression of Israel—how the king of Aram oppressed them.",
+      "dynamic": "Then Jehoahaz pleaded with Yahweh for mercy, and Yahweh listened to him, because he saw how harshly the king of Aram was oppressing Israel.",
+      "exegetical_note": "Contains H3068 #3–4 of 8 (2× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). The rare Piel idiom וַיְחַל ... אֶת־פְּנֵי יְהוָה (חָלָה II H2470, literally ‘softened/stroked the face of Yahweh,’ Swete ἐδεήθη ... τοῦ προσώπου Κυρίου) expresses earnest supplication for divine favor (compare Exod 32:11; 1 Kgs 13:6). The cognate pair לַחַץ ... לָחַץ (‘oppression ... oppressed,’ H3906/H3905, Swete θλίψιν ... ἔθλιψεν) deliberately evokes Exodus 3:9 and Judges 2:18, framing northern Israel’s Aramean crisis in the classic pattern of the Judges cycle."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2KI-13-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH gave to Israel a deliverer, and they went-out from under [the] hand of Aram; and [the] sons of Israel dwelt in their tents as yesterday [and the] third-day.",
+      "literary": "So Yahweh granted Israel a deliverer, and they broke free from under the hand of Aram; the sons of Israel dwelt in their homes as in former days.",
+      "dynamic": "So Yahweh provided a deliverer for Israel, and they escaped from the grip of Aram. Then the Israelites lived in their homes as they had before.",
+      "exegetical_note": "Contains H3068 #5 of 8 (יְהוָה). Hiphil participle מוֹשִׁיעַ (יָשַׁע H3467, ‘savior / deliverer’) directly echoes the Judges deliverer formula (Judg 3:9, 15); Swete LXX renders it abstractly as σωτηρίαν (‘deliverance/salvation’). The deliverer is deliberately left unnamed—historically linked by commentators either to Assyrian king Adad-nirari III (whose western campaign c. 802–796 BCE broke Damascus’s hegemony and received tribute from Joash of Samaria), to the prophetic ministry of Elisha, or to Israel’s subsequent kings Jehoash and Jeroboam II (compare 14:27). The idiom כִּתְמוֹל שִׁלְשׁוֹם (‘as yesterday [and] the day before yesterday,’ Swete καθὼς ἐχθὲς καὶ τρίτης) means ‘as formerly,’ and ‘dwelling in their tents’ (בְּאָהֳלֵיהֶם) is traditional Hebrew idiom for peaceful domestic life."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2KI-13-P1",
+      "is_poetry": false,
+      "analytical": "Nevertheless they did not turn-aside from [the] sins of [the] house of Jeroboam, who caused Israel to sin; in it he walked, and also the Asherah [sacred-pole] remained-standing in Samaria.",
+      "literary": "Still they did not turn from the sins of the house of Jeroboam, who led Israel into sin, but kept walking in them; the Asherah pole also stayed standing in Samaria.",
+      "dynamic": "Even so, they did not turn away from the sins of the house of Jeroboam, who had led Israel into sin, but kept on following them; and the Asherah pole remained standing in Samaria.",
+      "exegetical_note": "MASORETIC KETIV/QERE: Ketiv החטי (defective orthography lacking final aleph) vs. Qere הֶחֱטִיא (Hiphil perfect 3ms of חָטָא H2398, ‘he caused [Israel] to sin,’ matching 13:2, 11). Primary tiers follow the Masoretic Qere. Notice two classic kaige recension markers in Swete LXX: πλὴν for אַךְ (‘yet/nevertheless’) and καί γε for וְגַם (‘and also’). The abrupt shift from 3cp סָרוּ (‘they did not depart’) to 3ms בָּהּ הָלָךְ (‘in it he walked,’ Swete ἐν αὐτῇ ἐπορεύθη) treats Israel collectively or reverts to King Jehoahaz. Honors locked אֲשֵׁרָה (H842, ‘Asherah [sacred-pole]’ / ‘Asherah pole,’ Swete τὸ ἄλσος ‘the sacred grove’), erected earlier by Ahab in Samaria (1 Kgs 16:33)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2KI-13-P1",
+      "is_poetry": false,
+      "analytical": "For he had not left to Jehoahaz [any] army [people] except fifty horsemen and ten chariots and ten thousand foot-soldiers, for [the] king of Aram had destroyed them and had made them like the dust for threshing.",
+      "literary": "Indeed, no force remained to Jehoahaz beyond fifty horsemen, ten chariots, and ten thousand foot soldiers; the king of Aram had destroyed them and trampled them like dust on the threshing floor.",
+      "dynamic": "Nothing remained of Jehoahaz’s army except fifty horsemen, ten chariots, and ten thousand foot soldiers, because the king of Aram had destroyed the rest and ground them down like dust on a threshing floor.",
+      "exegetical_note": "Active Hiphil הִשְׁאִיר (שָׁאַר H7604, ‘left remaining’) lacks an explicit subject in MT—construed either impersonally (‘there was left,’ matching Swete passive οὐχ ὑπελείφθη), with Yahweh (from v. 5), or with the king of Aram (named in the causal clause כִּי אִבְּדָם מֶלֶךְ אֲרָם). Collective עָם (H5971) here carries its frequent military sense ‘fighting force / army’ (BDB 766). The stark contrast with Ahab’s 2,000 chariots at Qarqar underscores Israel’s military collapse. The vivid simile כֶּעָפָר לָדֻשׁ (Qal infinitive construct of דּוּשׁ H1758, ‘to thresh / trample,’ Swete ὡς χοῦν εἰς καταπάτησιν) evokes the indictment of Damascus in Amos 1:3 for threshing Gilead with iron sledges."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2KI-13-P1",
+      "is_poetry": false,
+      "analytical": "And [the] rest of [the] acts [words] of Jehoahaz and all that he did and his might, [are] they not written upon [the] book of [the] chronicles [acts of the days] of [the] kings of Israel?",
+      "literary": "As for the remaining acts of Jehoahaz, all that he did and his might, are they not written in the Book of the Chronicles of the Kings of Israel?",
+      "dynamic": "The rest of the events of Jehoahaz’s reign, everything he did, and his military achievements are recorded in the Book of the Chronicles of the Kings of Israel.",
+      "exegetical_note": "Standard Deuteronomistic regnal source-citation formula (compare 1 Kgs 14:19). גְבוּרָתוֹ (H1369, ‘his might / valiant deeds,’ Swete plural αἱ δυναστεῖαι αὐτοῦ) refers to military exploits otherwise unrecorded in Kings. סֵפֶר דִּבְרֵי הַיָּמִים לְמַלְכֵי יִשְׂרָאֵל (‘the book of the matters/acts of the days of the kings of Israel’) designates the lost northern royal annals used as a historical source by the author of Kings, distinct from the canonical books of 1–2 Chronicles."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2KI-13-P1",
+      "is_poetry": false,
+      "analytical": "And Jehoahaz lay-down with his fathers, and they buried him in Samaria; and Joash his son became-king in his place.",
+      "literary": "So Jehoahaz rested with his fathers, and they buried him in Samaria; his son Joash reigned in his place.",
+      "dynamic": "Jehoahaz rested with his ancestors and was buried in Samaria, and his son Jehoash became king in his place.",
+      "exegetical_note": "Death and burial formula: וַיִּשְׁכַּב ... עִם־אֲבֹתָיו (שָׁכַב H7901, literally ‘lay down with his fathers,’ idiomatically ‘slept/rested with his ancestors,’ Swete ἐκοιμήθη μετὰ τῶν πατέρων αὐτοῦ). Notice the shortened spelling יוֹאָשׁ (‘Joash,’ H3101) for the northern king here (versus full יְהוֹאָשׁ ‘Jehoash,’ H3060, in v. 10); OAV and OLV mirror MT’s exact orthographic alternation while ODV standardizes ‘Jehoash’ to distinguish him clearly from Joash of Judah. Swete omits תַּחְתָּיו (‘in his place’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2KI-13-P2",
+      "is_poetry": false,
+      "analytical": "In [the] thirty-seventh year of Joash king of Judah, Jehoash son of Jehoahaz became-king over Israel in Samaria [for] sixteen years.",
+      "literary": "In the thirty-seventh year of Joash king of Judah, Jehoash son of Jehoahaz assumed the throne of Israel in Samaria, reigning sixteen years.",
+      "dynamic": "In the thirty-seventh year of the reign of Joash king of Judah, Jehoash son of Jehoahaz became king over Israel in Samaria, and he reigned for sixteen years.",
+      "exegetical_note": "WLC paragraph start (second of 5 in ch. 13). Full theophoric spelling יְהוֹאָשׁ (H3060, ‘Jehoash’) contrasts here with the shorter spelling יוֹאָשׁ (H3101, ‘Joash’) used in the same verse for his southern namesake. The chronological tension between 13:1 (Jehoahaz ascending in Joash of Judah’s 23rd year and reigning 17 years) and 13:10 (Jehoash ascending in Joash of Judah’s 37th year) is standardly explained by overlapping coregency or a shift from non-accession-year to accession-year reckoning."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2KI-13-P2",
+      "is_poetry": false,
+      "analytical": "And he did the evil in [the] eyes of YHWH; he did not turn-aside from all [the] sins of Jeroboam son of Nebat, who caused Israel to sin; in it he walked.",
+      "literary": "He practiced evil in the sight of Yahweh; from none of the sins of Jeroboam son of Nebat, who led Israel into sin, did he turn aside, but walked in them.",
+      "dynamic": "He did what was evil in Yahweh’s sight and did not turn away from any of the sins of Jeroboam son of Nebat, who had led Israel into sin, but continued following them.",
+      "exegetical_note": "Contains H3068 #6 of 8 (יְהוָה). Note the rare unapocopated Qal wayyiqtol spelling וַיַּעֲשֶׂה (preserving final ה, instead of normal apocopated וַיַּעַשׂ as in v. 2). As in v. 6, the feminine singular suffix in בָּהּ הָלָךְ (‘in it he walked,’ Swete ἐν αὐτῇ ἐπορεύθη) resumes plural חַטֹּאות collectively (compare Swete singular πάσης ... ἁμαρτίας ‘every sin’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2KI-13-P2",
+      "is_poetry": false,
+      "analytical": "And [the] rest of [the] acts [words] of Joash and all that he did and his might with which he fought against Amaziah king of Judah, [are] they not written upon [the] book of [the] chronicles [acts of the days] of [the] kings of Israel?",
+      "literary": "As for the remaining acts of Joash—all that he did and the might with which he fought Amaziah king of Judah—are they not written in the Book of the Chronicles of the Kings of Israel?",
+      "dynamic": "The rest of the events of Jehoash’s reign, everything he did, and his military might in his war against Amaziah king of Judah are recorded in the Book of the Chronicles of the Kings of Israel.",
+      "exegetical_note": "Unusually, the standard closing regnal notice for Jehoash appears here (vv. 12–13) BEFORE the narrative of his deathbed visit to Elisha (vv. 14–21) and his victories over Aram (vv. 22–25), and is then repeated almost verbatim in 14:15–16 after the fuller account of his war with Amaziah (14:8–14). This structural seam indicates the Deuteronomistic historian appended Elisha’s closing prophetic narrative and the Aramean summary after the formal northern regnal framework. Swete renders נִלְחַם (‘fought’) loosely as ἐποίησεν (‘did’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2KI-13-P2",
+      "is_poetry": false,
+      "analytical": "And Joash lay-down with his fathers, and Jeroboam sat upon his throne; and Joash was buried in Samaria with [the] kings of Israel.",
+      "literary": "So Joash rested with his fathers, and Jeroboam sat upon his throne; Joash was buried in Samaria among the kings of Israel.",
+      "dynamic": "Jehoash rested with his ancestors, and Jeroboam took his place on the throne; Jehoash was buried in Samaria alongside the kings of Israel.",
+      "exegetical_note": "Instead of the typical ‘reigned in his place’ (וַיִּמְלֹךְ תַּחְתָּיו, as in 14:16), MT uses וְיָרָבְעָם יָשַׁב עַל־כִּסְאוֹ (‘and Jeroboam sat upon his throne,’ locked כִּסֵּא H3678), signaling Jeroboam II’s succession (possibly reflecting an early coregency). Swete LXX (Codex Vaticanus) suffers a garbled scribal corruption here: καὶ Ἰεροβοὰμ ἐκάθισεν μετὰ τῶν πατέρων αὐτοῦ καὶ ἐν Σαμαρείᾳ μετὰ τῶν ἀδελφῶν Ἰσραήλ (‘and Jeroboam sat with his fathers and in Samaria with the brothers of Israel’), dropping ‘on his throne’ and ‘was buried’ by eyeskip."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2KI-13-P3",
+      "is_poetry": false,
+      "analytical": "Now Elisha had fallen-sick with his sickness by which he would die; and Joash king of Israel came-down to him and wept over his face and said, “My father, my father! [The] chariots of Israel and its horsemen!”",
+      "literary": "Now Elisha had fallen ill with the sickness that would claim his life. Joash king of Israel went down to him, wept over him, and cried, “My father, my father! The chariots of Israel and its horsemen!”",
+      "dynamic": "Now Elisha had come down with the illness from which he would die. Jehoash king of Israel went down to visit him and wept over him, crying, “My father, my father! The chariots of Israel and its horsemen!”",
+      "exegetical_note": "WLC paragraph start (third of 5 in ch. 13). Formatted strictly as prose (narrative cry, matching 2:12 verbatim). Disjunctive waw + subject + Qatal (וֶאֱלִישָׁע חָלָה אֶת־חָלְיוֹ, cognate accusative H2470/H2483) steps back chronologically into Jehoash’s reign. Note the vertical paseq after אָבִי in WLC. King Jehoash’s tearful tribute אָבִי אָבִי רֶכֶב יִשְׂרָאֵל וּפָרָשָׁיו (Swete Πάτερ, πάτερ, ἅρμα Ἰσραὴλ καὶ ἱππεὺς αὐτοῦ) echoes Elisha’s own parting cry to Elijah at 2:12 word-for-word, acknowledging that the dying prophet’s intercession and spiritual power had been Israel’s true defense force against Aram."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2KI-13-P3",
+      "is_poetry": false,
+      "analytical": "And Elisha said to him, “Take a bow and arrows.” And he took to himself a bow and arrows.",
+      "literary": "Elisha said to him, “Take a bow and arrows,” and he took a bow and arrows.",
+      "dynamic": "Elisha said to him, “Take a bow and some arrows.” So the king took a bow and arrows.",
+      "exegetical_note": "Qal imperative קַח (לָקַח H3947) initiates a classic prophetic sign-act (symbolic enacted oracle, compare 1 Kgs 11:30–31; 22:11; Ezek 4–5). Notice the reflexive prepositional phrase וַיִּקַּח אֵלָיו (‘and he took to himself,’ Swete ἔλαβεν πρὸς αὐτόν), showing the king obediently placing himself under the dying prophet’s direction."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2KI-13-P3",
+      "is_poetry": false,
+      "analytical": "And he said to [the] king of Israel, “Make your hand ride [put your hand] upon the bow.” And he put his hand [upon it]; and Elisha placed his hands upon [the] hands of the king.",
+      "literary": "Then he said to the king of Israel, “Set your hand to the bow.” When the king did so, Elisha placed his hands over the king’s hands.",
+      "dynamic": "Then Elisha told the king of Israel, “Put your hand on the bow.” When the king did so, Elisha placed his own hands over the king’s hands.",
+      "exegetical_note": "Hiphil imperative הַרְכֵּב (רָכַב H7392, literally ‘cause [your hand] to ride/mount’ upon the bow, Swete Ἐπιβίβασον τὴν χεῖρά σου) is a vivid military idiom for gripping and stringing or drawing the bow (note WLC paseq after יִשְׂרָאֵל). Elisha’s laying his frail hands upon the king’s hands (וַיָּשֶׂם אֱלִישָׁע יָדָיו עַל־יְדֵי הַמֶּלֶךְ) physically transfers prophetic commission and divine power into the king’s military action. Swete explicitly supplies Ἰωὰς (‘Joash’) as subject of the second verb."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2KI-13-P3",
+      "is_poetry": false,
+      "analytical": "And he said, “Open the window eastward,” and he opened [it]. And Elisha said, “Shoot!” and he shot. And he said, “An arrow of deliverance [victory] belonging-to YHWH, and an arrow of deliverance against Aram! And you shall strike Aram in Aphek until complete-destruction.”",
+      "literary": "“Open the window eastward,” he said, and he opened it. “Shoot!” Elisha commanded, and he shot. Then he declared, “Yahweh’s arrow of deliverance, the arrow of deliverance against Aram! You shall strike Aram at Aphek until their utter ruin.”",
+      "dynamic": "“Open the east window,” Elisha said, and he opened it. “Shoot!” Elisha commanded, and he shot. Then Elisha declared, “Yahweh’s arrow of victory, the arrow of victory over Aram! You will completely defeat the Arameans at Aphek.”",
+      "exegetical_note": "Contains H3068 #7 of 8 (לַיהוָה, lamed of possession/authorship: ‘belonging to Yahweh / Yahweh’s’). Eastward (קֵדְמָה, H6924 with directional he) points across the Jordan toward Aramean-held Transjordan and Aphek (אֲפֵק H663, strategic fortress east of the Sea of Galilee where Ahab had defeated Ben-hadad earlier, 1 Kgs 20:26–30). Notice the stem shift from Qal imperative יְרֵה (‘shoot!’) to Hiphil wayyiqtol וַיּוֹר (‘and he shot,’ both from יָרָה H3384). תְּשׁוּעָה (H8668, Swete σωτηρίας) denotes military ‘deliverance/victory.’ Piel infinitive absolute עַד־כַּלֵּה (כָּלָה H3615, ‘until making an end / total destruction,’ Swete ἕως συντελείας) announces decisive triumph—a promise tragically curtailed in vv. 18–19. Swete reads 3ms πατάξει (‘he will strike’) instead of MT 2ms weqatal וְהִכִּיתָ (‘you shall strike’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2KI-13-P3",
+      "is_poetry": false,
+      "analytical": "And he said, “Take the arrows,” and he took [them]. And he said to [the] king of Israel, “Strike to-the-ground!” And he struck three times and stopped.",
+      "literary": "“Take the arrows,” he said, and he took them. Then he said to the king of Israel, “Strike the ground.” The king struck three times, and halted.",
+      "dynamic": "Then Elisha said, “Take the arrows,” and the king took them. Elisha told the king of Israel, “Strike the ground!” So the king struck the ground three times and stopped.",
+      "exegetical_note": "The command הַךְ־אַרְצָה (Hiphil imperative of נָכָה H5221 + אֶרֶץ with directional he, Swete Πάταξον εἰς τὴν γῆν) refers either to beating the ground with the bundle of arrows or shooting arrows downward into the earth as a symbolic act of subjugating Aram. Swete oddly reads τόξα (‘bows’) instead of MT הַחִצִּים (H2678, rare vocalized variant of חֵץ H2671, ‘arrows’). וַיַּעֲמֹד (עָמַד H5975, literally ‘stood still,’ here ‘stopped / ceased’) signals the king’s half-hearted zeal."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2KI-13-P3",
+      "is_poetry": false,
+      "analytical": "And [the] man of God became-angry against him and said, “[You ought] to have struck five or six times! Then you would have struck Aram until complete-destruction; but now three times you shall strike Aram.”",
+      "literary": "At this the man of God grew angry with him and said, “You ought to have struck five or six times! Then you would have struck Aram to utter ruin; now, however, you will strike Aram only three times.”",
+      "dynamic": "The man of God was furious with him and said, “You should have struck the ground five or six times! Then you would have defeated Aram and completely destroyed them. Now you will defeat Aram only three times.”",
+      "exegetical_note": "Contains H430 #1 of 1 in ch. 13 (אִישׁ הָאֱלֹהִים ‘the man of God,’ Elisha’s signature honorific throughout 2 Kings). Qal wayyiqtol וַיִּקְצֹף (קָצַף H7107, ‘burst into wrath / grew angry’) is softened in Swete LXX to ἐλυπήθη (‘was grieved’). The predicative infinitive construct לְהַכּוֹת (לְ + Hiphil infinitive of נָכָה) idiomatically expresses unfulfilled obligation (‘[you ought] to have struck’; compare Swete conditional Εἰ ἐπάταξας ‘If you had struck’). Five or six blows symbolized persistent, relentless faith; stopping at three limited Jehoash’s victories to the three campaigns recorded in v. 25."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2KI-13-P3",
+      "is_poetry": false,
+      "analytical": "And Elisha died, and they buried him. Now raiding-bands of Moab would come into the land [at the] coming of [the] year.",
+      "literary": "Then Elisha died, and they buried him. Now Moabite raiding bands would enter the land with the turning of the year.",
+      "dynamic": "Then Elisha died and was buried. Now Moabite raiding parties used to invade the land every spring.",
+      "exegetical_note": "WLC paragraph start (fourth of 5 in ch. 13). In quiet contrast to Elijah’s fiery ascent (2:11), Elisha dies an ordinary death and is buried, yet his prophetic vitality persists even beyond death (v. 21). Frequentative Qal yiqtol יָבֹאוּ (‘used to come / would raid’) depicts recurring annual incursions by Moabite guerrilla bands (גְּדוּדֵי מוֹאָב, H1416; Swete μονόζωνοι ‘light-armed raiders’). The compressed temporal phrase בָּא שָׁנָה (Qal participle בָּא + שָׁנָה, Swete ἐλθόντος τοῦ ἐνιαυτοῦ ‘when the year came’) means ‘at the turn/coming of the year’ (i.e., spring, the customary military campaign season, 2 Sam 11:1; many explain the missing preposition בְּ before בָּא as haplography for בְּבֹא שָׁנָה)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2KI-13-P3",
+      "is_poetry": false,
+      "analytical": "And it happened [that] they [were] burying a man, and behold, they saw the raiding-band, and they threw the man into [the] tomb of Elisha; and the man went [down] and touched [the] bones of Elisha, and he came-to-life and stood-up upon his feet.",
+      "literary": "Once, as men were burying a man, they caught sight of a raiding band and hastily threw him into the tomb of Elisha. As the man slipped in and touched the bones of Elisha, he came back to life and stood upright upon his feet.",
+      "dynamic": "Once, while some men were burying a man, they suddenly spotted a raiding band and threw the body into Elisha’s tomb. As soon as the body touched Elisha’s bones, the man came back to life and stood up on his feet.",
+      "exegetical_note": "Participial circumstantial clause (הֵם קֹבְרִים ‘they were burying’) + deictic וְהִנֵּה (‘and behold!’) dramatizes the sudden alarm. Note WLC paseq after הַגְּדוּד (‘the raiding band’). Israelite burial tombs (קֶבֶר H6913) were commonly rock-cut chambers holding multiple interments, allowing the panicked mourners to roll aside the stone and lower the corpse rapidly. The concise sequence וַיֵּלֶךְ וַיִּגַּע (‘and he went [i.e., slid/rolled down] and touched,’ Swete καὶ ἐπορεύθη καὶ ἥψατο) leads to the startling final miracle of Elisha’s cycle: Qal wayyiqtol וַיְחִי (חָיָה H2421, ‘and he lived / came back to life’) and וַיָּקָם עַל־רַגְלָיו (‘and stood up on his feet’), testifying that the life-giving word of Yahweh through Elisha outlives even the prophet’s grave."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2KI-13-P4",
+      "is_poetry": false,
+      "analytical": "Now Hazael king of Aram oppressed Israel all [the] days of Jehoahaz.",
+      "literary": "All through the days of Jehoahaz, Hazael king of Aram had oppressed Israel.",
+      "dynamic": "Hazael king of Aram had oppressed Israel throughout the entire reign of Jehoahaz.",
+      "exegetical_note": "WLC paragraph start (fifth of 5 in ch. 13). Resumptive flashback (waw + subject + Qatal לָחַץ H3905, repeating the exact oppression verb of v. 4; Swete omits ‘king of Aram’) bridges Elisha’s deathbed oracle (vv. 14–19) to its concrete historical fulfillment in Jehoash’s three victories over Ben-hadad (vv. 24–25)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2KI-13-P4",
+      "is_poetry": false,
+      "analytical": "And YHWH was gracious to them and had-compassion on them and turned toward them for [the] sake of his covenant with Abraham, Isaac, and Jacob; and he was not willing to destroy them, and he has not cast them away from before his face until now.",
+      "literary": "Yet Yahweh showed them grace and compassion, turning toward them for the sake of his covenant with Abraham, Isaac, and Jacob. He refused to destroy them, nor has he banished them from his presence until now.",
+      "dynamic": "Yet Yahweh showed them grace and compassion and turned back to them because of his covenant with Abraham, Isaac, and Jacob. He was unwilling to destroy them, and up to now he has not banished them from his presence.",
+      "exegetical_note": "Contains H3068 #8 of 8 (יְהוָה). A concentrated theological cluster of Exodus and Leviticus covenant mercy verbs: Qal וַיָּחָן (חָנַן H2603, ‘was gracious,’ Exod 33:19), Piel וַיְרַחֲמֵם (רָחַם H7355, ‘had compassion,’ Exod 33:19; 34:6), and Qal וַיִּפֶן אֲלֵיהֶם (פָּנָה H6437, ‘turned toward them,’ Lev 26:9), explicitly anchored in locked בְּרִיתוֹ (H1285, ‘his covenant’) with the three patriarchs (compare Exod 2:24; Deut 9:27). The striking temporal marker עַד־עָתָּה (‘until now’—meaning up to the time being narrated, before the northern kingdom’s later exile in 17:20, 23, or reflecting a pre-722 BCE annalistic source; omitted by Swete LXX) underscores that Israel’s survival rested solely on Yahweh’s patriarchal faithfulness."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "2KI-13-P4",
+      "is_poetry": false,
+      "analytical": "And Hazael king of Aram died, and Ben-hadad his son became-king in his place.",
+      "literary": "When Hazael king of Aram died, his son Ben-hadad took the throne in his place.",
+      "dynamic": "When Hazael king of Aram died, his son Ben-hadad became king in his place.",
+      "exegetical_note": "Hazael’s death (c. 800 BCE) opened the decisive window for Israel’s geopolitical recovery under Jehoash. His son Ben-hadad (III; Swete υἱὸς Ἁδέρ, translating בֶּן literally as ‘son of Hadad’) faced simultaneous pressure from Assyrian incursions and neighboring Syrian rivals, enabling Israel to retake its lost frontier towns."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "2KI-13-P4",
+      "is_poetry": false,
+      "analytical": "And Jehoash son of Jehoahaz returned and took the cities from [the] hand of Ben-hadad son of Hazael, which he had taken from [the] hand of Jehoahaz his father in the war. Three times Joash struck him and recovered [the] cities of Israel.",
+      "literary": "Then Jehoash son of Jehoahaz reclaimed from Ben-hadad son of Hazael the cities he had seized from his father Jehoahaz in war. Three times Joash defeated him and won back the cities of Israel.",
+      "dynamic": "Then Jehoash son of Jehoahaz recaptured from Ben-hadad son of Hazael the cities that Hazael had taken from his father Jehoahaz in war. Three times Jehoash defeated him and recovered the towns of Israel.",
+      "exegetical_note": "Notice the classic Hebrew hendiadys/auxiliary construction וַיָּשָׁב ... וַיִּקַּח (literally ‘and he returned and took’ = ‘took back / took again,’ Swete ἐπέστρεψεν ... καὶ ἔλαβεν) paired with Hiphil וַיָּשֶׁב (‘restored/recovered’) at the close of the verse. Within a single verse MT alternates between full יְהוֹאָשׁ (H3060) and shortened יוֹאָשׁ (H3101) for the same Israelite monarch. The three victories (שָׁלֹשׁ פְּעָמִים הִכָּהוּ, Swete τρὶς ἐπάταξεν αὐτόν) record the exact fulfillment of Elisha’s deathbed oracle in v. 19. Because singular לָקַח (‘he had taken’) lacks an explicit subject—grammatically pointing to Ben-hadad, yet historically referring to Hazael’s conquests during Jehoahaz’s reign (10:32–33; 13:3, 22)—OAV and OLV retain ‘he’ while ODV clarifies ‘Hazael.’"
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "book_code": "2CH",
+  "book_name": "2 Chronicles",
+  "chapter": 4,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2CH-04-P1",
+      "title": "The Bronze Altar and the Cast Bronze Sea",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "2CH-04-P2",
+      "title": "The Basins, Lampstands, Tables, and Courtyards",
+      "start_verse": 6,
+      "end_verse": 10
+    },
+    {
+      "id": "2CH-04-P3",
+      "title": "Huram’s Inventory of Bronze Temple Furnishings",
+      "start_verse": 11,
+      "end_verse": 18
+    },
+    {
+      "id": "2CH-04-P4",
+      "title": "The Gold Furnishings and Inner Doors of the Temple",
+      "start_verse": 19,
+      "end_verse": 22
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And he made an altar of bronze: twenty cubits [was] its length, and twenty cubits its width, and ten cubits its height.",
+      "literary": "He made an altar of bronze, twenty cubits in length, twenty cubits in width, and ten cubits in height.",
+      "dynamic": "Solomon also built a massive bronze altar measuring twenty cubits long, twenty cubits wide, and ten cubits high.",
+      "exegetical_note": "Masoretic paragraph start (1st of 7 in ch. 4: vv. 1, 2, 6, 7, 8, 12, 19). Chapter 4 overview: 22 prose verses (311 Hebrew words), 1 occurrence of the Tetragrammaton (יְהוָה, H3068, at v. 16: rendered YHWH in OAV and Yahweh in OLV/ODV), 2 occurrences of Elohim (אֱלֹהִים, H430, vv. 11, 19), 0 occurrences of H3069, H3050, or H136, 1 Masoretic Ketiv/Qere pair (v. 11), and full 22/22 coverage in Swete LXX. Unique Chronicles report: 1 Kgs 7 omits the fabrication of Solomon’s monumental courtyard bronze altar (though 1 Kgs 8:64, 9:25, and 2 Kgs 16:14–15 presuppose it). At 20 × 20 × 10 cubits (~30 × 30 × 15 feet), it had four times the length and width of Bezalel’s 5 × 5 × 3 cubit wilderness altar (Exod 27:1), matching the Temple’s expanded scale for national sacrifice."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And he made the Sea of cast-metal, ten cubits from its brim to its brim, round all-around, and five cubits [was] its height, and a line of thirty cubits would encircle it all-around.",
+      "literary": "Then he fashioned the Sea of cast metal, circular in shape—ten cubits across from rim to rim, five cubits high, and thirty cubits around by measuring line.",
+      "dynamic": "Then he cast the great circular bronze basin known as the Sea. It measured ten cubits from rim to rim and five cubits high, with a circumference of thirty cubits.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 7 in ch. 4). Closely parallels 1 Kgs 7:23 (note וְקָו ‘and a measuring line,’ H6957, stands without a Ketiv/Qere variant here, unlike 1 Kgs 7:23; Swete reads πήχεων τριάκοντα ‘thirty cubits,’ agreeing with MT). Hophal participle מוּצָק (יָצַק H3332, ‘cast metal’; Swete χυτήν). Geometry note: MT records rounded whole-cubit dimensions (10 cubits diameter, 30 cubits circumference), and v. 5 specifies a wall thickness of one handbreadth (~1/6 cubit); measuring outer rim-to-rim diameter (10 cubits) against inner circumference yields an inner diameter of ~9.67 cubits × π ≈ 30.37 cubits. הַיָּם (‘the Sea,’ H3220) served for priestly washings (v. 6) while evoking Yahweh’s cosmic sovereignty over the primordial waters."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And figures of oxen [were] underneath it all-around, encircling it—ten to the cubit—encompassing the Sea all-around; [in] two rows the oxen [were] cast in its casting.",
+      "literary": "Under it were figures of oxen all around, encircling it, ten to a cubit, surrounding the Sea completely; the oxen were in two rows, cast in the same pouring as the Sea.",
+      "dynamic": "Beneath its rim, two rows of decorative bronze oxen encircled the Sea all the way around, ten to every cubit, cast in one piece with the basin itself.",
+      "exegetical_note": "Noteworthy synoptic variant with 1 Kgs 7:24: MT Chronicles (confirmed by Swete ὁμοίωμα μόσχων ... τοὺς μόσχους ‘likeness of calves/oxen’) reads דְּמוּת בְּקָרִים (‘figures of oxen,’ H1823 + H1241) and הַבָּקָר (‘the oxen’), whereas 1 Kgs 7:24 reads פְּקָעִים (‘gourds,’ H6497)—a classic graphical and phonological alternation between consonants בקרים and פקעים (cf. the twelve load-bearing oxen immediately following in v. 4). The main text faithfully translates the Masoretic Chronicles reading (‘oxen’). Ten reliefs per cubit across the 30-cubit circumference produced roughly three hundred motifs per row, cast integrally in a single pouring (יְצוּקִים בְּמֻצַקְתּוֹ, H3332 + H4166)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2CH-04-P1",
+      "is_poetry": false,
+      "analytical": "[It was] standing upon twelve oxen: three facing northward, and three facing westward, and three facing southward, and three facing eastward; and the Sea [was] upon them above, and all their hindquarters [were] inward.",
+      "literary": "It stood upon twelve oxen, three facing north, three facing west, three facing south, and three facing east. The Sea rested upon them from above, and all their rear parts were turned inward.",
+      "dynamic": "The Sea rested on the backs of twelve bronze oxen—three facing north, three facing west, three facing south, and three facing east—with all their hindquarters pointed inward beneath the basin.",
+      "exegetical_note": "Parallels 1 Kgs 7:25 nearly verbatim. Twelve oxen (שְׁנֵים עָשָׂר בָּקָר, H1241; Swete δώδεκα μόσχους) oriented toward the four cardinal points—north (צָפוֹנָה), west (יָמָּה, literally ‘seaward’ toward the Mediterranean), south (נֶגְבָּה), and east (מִזְרָחָה)—symbolize both the twelve tribes of Israel and universal cosmic order beneath Yahweh’s sanctuary. Adverbial בָּיְתָה (בַּיִת H1004 with directional suffix, Swete ἔσω) means ‘inward’ toward the center underneath the Sea."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And its thickness [was] a handbreadth, and its brim [was] like [the] workmanship of [the] brim of a cup, [a] blossom of a lily; holding three thousand baths it would contain.",
+      "literary": "Its wall was a handbreadth thick, and its rim curved outward like a cup’s rim, like a lily in bloom; it had capacity to hold three thousand baths.",
+      "dynamic": "Its bronze walls were a handbreadth thick, and its rim flared outward like the rim of a cup or a blooming lily. At full capacity it could hold three thousand baths of water.",
+      "exegetical_note": "טֶפַח (‘handbreadth,’ H2947, four fingers wide, ~3 inches / ~7.5 cm). כּוֹס (H3563a) here means ‘cup’ (not homograph ‘owl’), paired with פֶּרַח שׁוֹשַׁנָּה (‘lily blossom,’ H6525 + H7799). Capacity comparison: MT Chronicles and Swete (χωροῦσαν μετρητὰς τρισχιλίους, also appending καὶ ἐξετέλεσεν ‘and he finished’) read ‘three thousand baths’ (~66,000 liters / ~17,500 gallons; note doubled capacity verbs מַחֲזִיק ‘holding’ + יָכִיל ‘containing’), whereas 1 Kgs 7:26 reads ‘two thousand baths’ (~44,000 liters)—often explained as maximum brimming volume versus normal working fill, or a difference in bath/cubit standards."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2CH-04-P2",
+      "is_poetry": false,
+      "analytical": "And he made ten basins, and he put five on [the] right and five on [the] left, to wash in them; [the] work of the burnt-offering they would rinse in them, whereas the Sea [was] for washing for the priests in it.",
+      "literary": "He also crafted ten basins, setting five on the south side and five on the north side for washing; the parts for the burnt offering were rinsed in them, whereas the Sea served for the priests to wash.",
+      "dynamic": "He also made ten bronze washing basins, positioning five along the south side and five along the north side for rinsing the portions of the burnt offerings, while the great Sea was reserved for the priests to wash in.",
+      "exegetical_note": "Masoretic paragraph start (3rd of 7 in ch. 4). Chronicles summarizes the ten bronze basins (כִּיּוֹרִים H3595; cf. the detailed wheeled-stand craftsmanship in 1 Kgs 7:27–39) while supplying a liturgical distinction absent from Kings: the ten basins were for rinsing the sacrificial portions of the burnt offering (Hiphil יָדִיחוּ from דּוּחַ H1740, ‘rinse / cleanse,’ cf. Ezek 40:38), whereas the massive bronze Sea replaced the Tabernacle’s single bronze laver (Exod 30:18–21) for priestly ablutions. Facing east, ‘right’ (מִיָּמִין) is south and ‘left’ (מִשְּׂמֹאול) is north."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2CH-04-P2",
+      "is_poetry": false,
+      "analytical": "And he made the ten lampstands of gold according-to their prescribed-design, and he put [them] in the main-hall, five on [the] right and five on [the] left.",
+      "literary": "He fashioned ten golden lampstands according to their prescribed pattern and arranged them inside the main hall, five on the south and five on the north.",
+      "dynamic": "He crafted ten golden lampstands according to their prescribed design and placed them inside the main hall, five along the south wall and five along the north wall.",
+      "exegetical_note": "Masoretic paragraph start (4th of 7 in ch. 4). Architectural term: הֵיכָל (H1964) = ‘main hall.’ Ten golden lampstands (מְנֹרוֹת הַזָּהָב H4501; cf. 1 Kgs 7:49) multiplied the single Tabernacle menorah tenfold, crafted כְּמִשְׁפָּטָם (‘according to their prescribed specification/ordinance,’ H4941; Swete κατὰ τὸ κρίμα αὐτῶν), referring back to Exodus 25:31–40 and David’s divinely revealed blueprint in 1 Chr 28:15."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2CH-04-P2",
+      "is_poetry": false,
+      "analytical": "And he made ten tables and placed [them] in the main-hall, five on [the] right and five on [the] left; and he made a hundred tossing-bowls of gold.",
+      "literary": "He built ten tables as well and set them in the main hall, five on the south and five on the north; he also crafted a hundred golden sprinkling bowls.",
+      "dynamic": "He also built ten tables and arranged them in the main hall, five on the south side and five on the north side, along with a hundred golden sprinkling bowls.",
+      "exegetical_note": "Masoretic paragraph start (5th of 7 in ch. 4). Architectural term: הֵיכָל (H1964) = ‘main hall.’ Chronicles reports ten tables (שֻׁלְחָנוֹת H7979; matching 1 Chr 28:16 and v. 19 below, whereas 1 Kgs 7:48 focuses on the single gold table holding the bread of the Presence; cf. 2 Chr 13:11) alongside a hundred golden blood-dashing or sprinkling bowls (מִזְרְקֵי זָהָב H4219; Swete φιάλας χρυσᾶς)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2CH-04-P2",
+      "is_poetry": false,
+      "analytical": "And he made [the] courtyard of the priests and the great court, and doors for the court, and their doors he overlaid [with] bronze.",
+      "literary": "He built the courtyard of the priests and the great outer court, along with doors for the court, and overlaid their doors with bronze.",
+      "dynamic": "He constructed the courtyard for the priests and the great outer court, along with doors for the court that he overlaid with bronze.",
+      "exegetical_note": "Distinguishes two concentric sacred enclosures: חֲצַר הַכֹּהֲנִים (‘the courtyard of the priests,’ חָצֵר H2691—the inner court of 1 Kgs 6:36; 7:12) and הָעֲזָרָה הַגְּדוֹלָה (‘the great outer court,’ Late Biblical Hebrew architectural term עֲזָרָה H5835, recurring in 2 Chr 6:13 and Ezek 43:14, 17, 20; Swete renders both nouns αὐλή). Masculine plural suffix in דַלְתוֹתֵיהֶם (‘their doors’) embraces the gateways of both courts, clad in bronze (נְחֹשֶׁת H5178)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2CH-04-P2",
+      "is_poetry": false,
+      "analytical": "And the Sea he placed on [the] right shoulder, eastward, opposite [the] south.",
+      "literary": "He positioned the Sea at the southeast side of the house.",
+      "dynamic": "He positioned the bronze Sea at the southeast corner of the Temple.",
+      "exegetical_note": "Parallels 1 Kgs 7:39b (where Swete 2 Chr 4:10 explicitly supplies τοῦ οἴκου ‘of the house’ after γωνίας ‘corner’). Directional chain מִכֶּתֶף הַיְמָנִית קֵדְמָה מִמּוּל נֶגְבָּה (‘from the right shoulder eastward, facing south,’ H3802 + H3233 + H6924 + H5045) pinpoints the southeastern quadrant of the courtyard, conveniently positioned between the massive bronze altar (v. 1) and the Temple entrance."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2CH-04-P3",
+      "is_poetry": false,
+      "analytical": "And Huram made the pots and the shovels and the tossing-bowls; so Huram finished doing the work which he did for the king Solomon in [the] house of God:",
+      "literary": "Huram also crafted the pots, shovels, and sprinkling bowls. Thus Huram brought to completion the work he performed for King Solomon in the house of God:",
+      "dynamic": "Huram also crafted the pots, shovels, and sprinkling bowls. Thus Huram completed all the bronze work he undertook for King Solomon at the Temple of God:",
+      "exegetical_note": "Masoretic Ketiv/Qere (sole K/Q in ch. 4): on the second occurrence of the artisan’s name (after וַיְכַל), Ketiv writes חירם (‘Hiram,’ matching the spelling in 1 Kgs 7:40), whereas Qere reads חוּרָם (‘Huram,’ matching the first occurrence in v. 11a and Chronicles’ uniform spelling); all three tiers follow the Qere. הַסִּירוֹת (סִיר I H5518a, ‘pots / ash-pails’—not homograph ‘thorns’) matches 1 Kgs 7:45 and Swete 1 Kgs 7:40 (contrast MT 1 Kgs 7:40 ‘basins’); paired with יָעִים (‘shovels,’ H3257) and מִזְרָקוֹת (‘sprinkling bowls,’ H4219). Swete LXX expands the first utensil list (‘meat-hooks, firepans, the grate of the altar, and all its vessels’) and slightly alters the word order of v. 11b (Σαλωμὼν τῷ βασιλεῖ)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2CH-04-P3",
+      "is_poetry": false,
+      "analytical": "two pillars, and the bowls and the capitals upon [the] top of the two pillars, and the two latticeworks to cover [the] two bowls of the capitals which [were] upon [the] top of the pillars;",
+      "literary": "the two pillars, the bowls, and the capitals atop the pillars, with the two latticeworks covering the two bowls of the capitals atop the pillars;",
+      "dynamic": "the two bronze pillars, the two bowl-shaped capitals mounted atop the pillars, and the two sets of latticework covering the two bowl-shaped capitals on top of the pillars;",
+      "exegetical_note": "Masoretic paragraph start (6th of 7 in ch. 4). Opens the archival summary of Huram’s bronze castings (vv. 12–16, paralleling 1 Kgs 7:41–45). Coordinate phrase וְהַגֻּלּוֹת וְהַכֹּתָרוֹת (‘the bowls and the capitals,’ H1543 + H3805) is a hendiadys clarified immediately by the construct chain שְׁתֵּי גֻּלּוֹת הַכֹּתָרוֹת (‘the two bowls of the capitals,’ cf. 1 Kgs 7:41); Swete transliterates both architectural nouns as γωλάθ and χωθαρέθ. הַשְּׂבָכוֹת (‘the latticeworks / meshwork,’ H7639; Swete δίκτυα)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2CH-04-P3",
+      "is_poetry": false,
+      "analytical": "and the four hundred pomegranates for the two latticeworks—two rows of pomegranates for the one latticework, to cover [the] two bowls of the capitals which [were] upon [the] face of the pillars.",
+      "literary": "and the four hundred pomegranates for the two latticeworks, two rows of pomegranates for each latticework, to cover the two bowls of the capitals that were on the pillars.",
+      "dynamic": "the four hundred bronze pomegranates for the two sets of latticework—two rows of pomegranates on each latticework to cover the two bowl-shaped capitals atop the pillars.",
+      "exegetical_note": "Parallels 1 Kgs 7:42 verbatim. Four hundred pomegranates (רִמּוֹנִים H7416) divided into two rows on each of the two latticeworks equals one hundred pomegranates per row (reconciling 3:16’s ‘one hundred pomegranates’ with 1 Kgs 7:20’s ‘two hundred per capital’). Curiously, Swete LXX renders the first הָרִמּוֹנִים as κώδωνας χρυσοῦς (‘golden bells’) before rendering the second correctly as ῥοίσκων (‘pomegranates’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2CH-04-P3",
+      "is_poetry": false,
+      "analytical": "And the stands he made, and the basins he made upon the stands;",
+      "literary": "He also made the stands, and he made the basins upon the stands;",
+      "dynamic": "He also crafted the wheeled bronze stands and the washing basins set on those stands,",
+      "exegetical_note": "MT Chronicles omits the numeral ‘ten’ before הַמְּכֹנוֹת (‘the wheeled stands,’ H4350; Swete transliterates μεχωνώθ and supplies δέκα ‘ten,’ matching 1 Kgs 7:43 and 2 Chr 4:6) and adds finite verb עָשָׂה (‘he made’) twice, converting the inventory list of vv. 12–13 into an active sentence."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2CH-04-P3",
+      "is_poetry": false,
+      "analytical": "the one Sea, and the twelve oxen underneath it.",
+      "literary": "the one Sea, and the twelve oxen underneath it.",
+      "dynamic": "as well as the single bronze Sea and the twelve oxen standing underneath it.",
+      "exegetical_note": "Parallels 1 Kgs 7:44 verbatim, summarizing the bronze Sea and its twelve supporting oxen described in vv. 2–5 (Swete τὴν θάλασσαν μίαν καὶ τοὺς μόσχους τοὺς δώδεκα ὑποκάτω αὐτῆς)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2CH-04-P3",
+      "is_poetry": false,
+      "analytical": "And the pots and the shovels and the forks and all their vessels Huram-abi [lit. Huram his master-father] made for the king Solomon for [the] house of YHWH, [of] burnished bronze.",
+      "literary": "Huram-abi made the pots, shovels, forks, and all their utensils out of burnished bronze for King Solomon, for the house of Yahweh.",
+      "dynamic": "Huram-abi made the pots, shovels, meat forks, and all their accompanying utensils of burnished bronze for King Solomon for the Temple of Yahweh.",
+      "exegetical_note": "Divine Name: sole H3068 occurrence in ch. 4 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Replaces 1 Kgs 7:45’s הַמִּזְרָקוֹת (‘sprinkling bowls,’ already listed in v. 11) with הַמִּזְלָגוֹת (‘forks / sacrificial meat-hooks,’ מַזְלֵג H4207; cf. Exod 27:3). The artisan is titled חוּרָם אָבִיו (‘Huram-abi / Huram his master-father,’ cf. 2:12 חוּרָם אָבִי; Swete misreads consonantal אביו as the verb וַיָּבֵא ‘and brought up,’ καὶ ἀνήνεγκεν). Qal passive participle מָרוּק (מָרַק H4838, ‘scoured / burnished / polished’; Swete χαλκοῦ καθαροῦ) serves as Chronicles’ synonym for מְמֹרָט in 1 Kgs 7:45."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2CH-04-P3",
+      "is_poetry": false,
+      "analytical": "In [the] plain of the Jordan the king cast them, in [the] clay-mold of the ground, between Succoth and Zeredathah.",
+      "literary": "The king cast them in the clay earth of the Jordan plain, between Succoth and Zeredah.",
+      "dynamic": "The king had them cast in clay molds in the Jordan plain, between Succoth and Zeredah.",
+      "exegetical_note": "Parallels 1 Kgs 7:46. כִּכַּר הַיַּרְדֵּן (‘plain/valley-circle of the Jordan,’ H3603) offered both abundant clay (בַּעֲבִי הָאֲדָמָה, ‘in the compacted clay/thickness of the soil,’ H5645/H5672 + H127; Swete ἐν τῷ πάχει τῆς γῆς—not ‘dark cloud/thicket’) and prevailing winds ideal for industrial bronze foundries (corroborated archaeologically at Tell Deir Alla / Succoth). Toponym צְרֵדָתָה (Zeredah with locative ending, H6868; Swete garbled Ἀναμεσιρδάθαι) corresponds to צָרְתָן (Zarethan) in 1 Kgs 7:46."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2CH-04-P3",
+      "is_poetry": false,
+      "analytical": "And Solomon made all these vessels in very great abundance, for [the] weight of the bronze was not searched-out.",
+      "literary": "Solomon made all these vessels in such great abundance that the weight of the bronze was not ascertained.",
+      "dynamic": "Solomon had all these bronze items produced in such enormous quantities that the total weight of the bronze could never be determined.",
+      "exegetical_note": "Echoes 1 Kgs 7:47, condensing the clause with Niphal Qatal לֹא נֶחְקַר (חָקַר H2713, ‘was not searched out / ascertained’). Swete LXX renders ὅτι οὐκ ἐξέλιπεν ὁλκὴ τοῦ χαλκοῦ (‘because the weight/supply of bronze did not fail’), reading a different verb sense while emphasizing Solomon’s vast bronze reserves (stockpiled by David in 1 Chr 18:8; 22:3, 14)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2CH-04-P4",
+      "is_poetry": false,
+      "analytical": "And Solomon made all the vessels which [were in the] house of God: even the altar of gold, and the tables upon which [was the] bread of the Presence;",
+      "literary": "So Solomon made all the vessels that were in the house of God: the golden altar, the tables for the bread of the Presence,",
+      "dynamic": "Solomon also crafted all the furnishings inside the Temple of God: the golden incense altar, the tables on which the consecrated bread of the Presence was displayed,",
+      "exegetical_note": "Masoretic paragraph start (7th of 7 in ch. 4). Parallels 1 Kgs 7:48, transitioning from courtyard bronze castings to interior gold furnishings. Note MT בֵּית הָאֱלֹהִים (‘house of God,’ H430; Swete reads οἴκου Κυρίου ‘house of the Lord’). Chronicles uses plural הַשֻּׁלְחָנוֹת (‘the tables,’ harmonizing with the ten tables in v. 8 and 1 Chr 28:16) against singular ‘the table’ in 1 Kgs 7:48. Liturgical phrase לֶחֶם הַפָּנִים (literally ‘bread of the face/presence,’ Exod 25:30; Swete ἄρτοι προθέσεως ‘loaves of presentation’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2CH-04-P4",
+      "is_poetry": false,
+      "analytical": "and the lampstands and their lamps to burn them according-to the ordinance before the inner-sanctuary, [of] pure gold;",
+      "literary": "the lampstands and their lamps of pure gold to burn before the inner sanctuary, as prescribed;",
+      "dynamic": "the pure gold lampstands with their lamps, set to burn as prescribed in front of the inner sanctuary;",
+      "exegetical_note": "Architectural term: דְּבִיר (H1687, ‘inner sanctuary’; Swete τοῦ δαβείρ). Piel infinitive construct לְבַעֲרָם (‘to kindle / keep them burning,’ בָּעַר I H1197a—never homograph בָּעַר II ‘be brutish’; cf. Exod 27:20–21; Lev 24:2–4). Metallurgical term זָהָב סָגוּר (‘pure / refined gold,’ literally ‘enclosed/shut-up gold,’ cognate with Akkadian ḫurāṣu sakru; Swete χρυσίου καθαροῦ; cf. 1 Kgs 6:20; 7:49)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2CH-04-P4",
+      "is_poetry": false,
+      "analytical": "and the floral-work and the lamps and the tongs [of] gold—that [was] purest gold;",
+      "literary": "the flowers, the lamps, and the tongs, of purest gold;",
+      "dynamic": "the floral ornaments, the lamps, and the wick tongs, all made of the purest gold;",
+      "exegetical_note": "Collective singular הַפֶּרַח (‘the floral work / blossoms,’ H6525) refers to the sculpted almond-blossom ornaments of the golden lampstands (Exod 25:31–34), paired with הַנֵּרוֹת (‘the lamps,’ H5216) and dual הַמֶּלְקַחַיִם (‘the tongs,’ H4457). Emphatic apposition הוּא מִכְלוֹת זָהָב (‘that was perfection/purest of gold,’ hapax plural construct מִכְלוֹת from כָּלָה H4357 ‘completeness/perfection’) highlights the gold’s superlative purity. Swete LXX compresses vv. 21–22 by pulling the bowls, dishes, and firepans from v. 22 forward into v. 21."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2CH-04-P4",
+      "is_poetry": false,
+      "analytical": "and the snuffers and the tossing-bowls and the dishes and the firepans [of] pure gold; and [as for the] entrance of the house, its inner doors for [the] Holy of Holies and [the] doors of the house for the main-hall [were] gold.",
+      "literary": "the snuffers, sprinkling bowls, dishes, and firepans of pure gold; and at the entrance of the house, both the inner doors to the Most Holy Place and the doors opening to the main hall were of gold.",
+      "dynamic": "the wick trimmers, sprinkling bowls, incense ladles, and firepans of pure gold; and as for the Temple doorways, both the inner doors leading into the Most Holy Place and the doors of the main hall were overlaid with gold.",
+      "exegetical_note": "Architectural term: הֵיכָל (H1964) = ‘main hall.’ Lists four pure-gold (זָהָב סָגוּר) sanctuary implements: מְזַמְּרוֹת (‘snuffers / wick trimmers,’ H4212), מִזְרָקוֹת (‘sprinkling/tossing bowls,’ H4219), כַּפּוֹת (‘dishes / incense ladles,’ literally ‘palms,’ H3709), and מַחְתּוֹת (‘firepans / censers,’ H4289). Closing clause parallels 1 Kgs 7:50, where הַפֹּתוֹת (‘hinge sockets’) are gold, whereas Chronicles writes פֶּתַח (‘entrance,’ H6607) and highlights that both sets of temple doors themselves were gold (i.e., gold-plated; cf. 3:7). Note Swete LXX appends the opening summary clause of MT 5:1 (καὶ συνετελέσθη πᾶσα ἡ ἐργασία ἣν ἐποίησεν Σαλωμὼν ἐν οἴκῳ Κυρίου ‘and all the work that Solomon did in the house of the Lord was completed’) to the close of 4:22."
+    }
+  ]
+}

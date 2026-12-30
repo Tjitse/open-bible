@@ -1,0 +1,128 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 52,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-52-P1",
+      "title": "Indictment of the Boastful, Deceitful Tyrant",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "PSA-52-P2",
+      "title": "God’s Uprooting Judgment and the Righteous Watching",
+      "start_verse": 7,
+      "end_verse": 9
+    },
+    {
+      "id": "PSA-52-P3",
+      "title": "Flourishing Like a Green Olive Tree in God’s Steadfast Love",
+      "start_verse": 10,
+      "end_verse": 11
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-52-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster]. A Maskil [contemplative-poem] of David,",
+      "literary": "For the choirmaster. A Maskil of David,",
+      "dynamic": "For the choir director. A Maskil of David,",
+      "exegetical_note": "Masoretic paragraph start; MT 52:1 [EV heading, part 1] (first of two standalone prose superscription verses—MT 52:1–2—shifting English verse numbers by −2 throughout the psalm: MT 52:3–11 = EV 52:1–9; Swete 51:1–11 aligns 1:1 with MT). Elohistic Davidic Maskil (0 occurrences of יְהוָה, 3 of אֱלֹהִים in vv. 9–10, and 2 of אֵל in vv. 3, 7), with 2 occurrences of סֶלָה (vv. 5, 7). Technical heading מַשְׂכִּיל (H4905, from שָׂכַל ‘skillful/contemplative poem’; Swete 51:1 συνέσεως ‘of understanding’) opens a four-psalm Maskil sequence (Psalms 52–55)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-52-P1",
+      "is_poetry": false,
+      "analytical": "at [the] coming of Doeg the Edomite, when he told to Saul and said to him, “David has come to [the] house of Ahimelech.”",
+      "literary": "when Doeg the Edomite came and informed Saul, saying to him, “David has come to the house of Ahimelech.”",
+      "dynamic": "written when Doeg the Edomite went to Saul and reported to him, “David has gone to the house of Ahimelech.”",
+      "exegetical_note": "MT 52:2 [EV heading, part 2]; Swete 51:2 (ἐν τῷ ἐλθεῖν Δωὴκ τὸν Ἰδουμαῖον καὶ ἀναγγεῖλαι τῷ Σαοὺλ καὶ εἰπεῖν αὐτῷ Ἦλθεν Δαυεὶδ εἰς τὸν οἶκον Ἀβιμέλεχ·). Second standalone prose superscription verse (with Masoretic paseq after בְּבוֹא in WLC), recalling Doeg the Edomite’s treacherous informing against the priest Ahimelech at Nob that led to the massacre of eighty-five priests (1 Sam 21:8; 22:9–19). Note that Swete 51:2 spells the priest’s name Ἀβιμέλεχ (‘Abimelech’) against MT אֲחִימֶלֶךְ (‘Ahimelech,’ H288)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-52-P1",
+      "is_poetry": true,
+      "analytical": "Why do you boast in evil, mighty-man?\n[The] steadfast-love of God [endures] all the day!",
+      "literary": "Why do you boast of evil, mighty hero?\nGod’s steadfast love remains unbroken the whole day long!",
+      "dynamic": "Why do you brag about your evil deeds, you mighty hero?\nGod’s unfailing love endures throughout the entire day!",
+      "exegetical_note": "MT 52:3 [EV 52:1]; Swete 51:3 (Τί ἐνκαυχᾷ ἐν κακίᾳ, ὁ δυνατός, ἀνομίαν ὅλην τὴν ἡμέραν;). Articular vocative הַגִּבּוֹר (‘O mighty warrior/hero,’ H1368) drips with bitter irony against a coward who boasts (Hithpael תִּתְהַלֵּל, BDB הָלַל II, H1984) of malicious bloodshed. Verbless colon 2 חֶסֶד אֵל כָּל־הַיּוֹם (‘the steadfast love of God [endures] all the day,’ חֶסֶד H2617 + אֵל H410) counters the tyrant’s malice and forms a frame with v. 10 (בְחֶסֶד־אֱלֹהִים). Striking LXX variant: Swete 51:3 renders ἀνομίαν ὅλην τὴν ἡμέραν (‘lawlessness all the day’), apparently misreading חֶסֶד via homograph חֶסֶד II (‘disgrace/reproach’) or a different Vorlage."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-52-P1",
+      "is_poetry": true,
+      "analytical": "Destructions your tongue devises,\nlike a sharpened razor, worker of treachery!",
+      "literary": "Your tongue plots utter destruction,\nlike a honed razor, you worker of treachery!",
+      "dynamic": "Your tongue schemes sheer ruin;\nit is like a razor honed to a keen edge, you master of treachery!",
+      "exegetical_note": "MT 52:4 [EV 52:2]; Swete 51:4 (ἀδικίαν ἐλογίσατο ἡ γλῶσσά σου· ὡσεὶ ξυρὸν ἐξηκονημένον ἐποίησας δόλον.). Feminine plural הַוּוֹת (‘ruin, destruction, destructive plots,’ H1942; echoed in singular בְּהַוָּתוֹ in v. 9) is personified as the premeditated craft (תַּחְשֹׁב, חָשַׁב H2803) of the slanderer’s tongue. Simile כְּתַעַר מְלֻטָּשׁ (‘like a sharpened razor,’ תַּעַר H8593 + Pual passive participle לָטַשׁ H3913) pairs with construct participle עֹשֵׂה רְמִיָּה (BDB רְמִיָּה I, ‘treachery, deceit,’ H7423; vocative addressing the tyrant, or appositive to the tongue)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-52-P1",
+      "is_poetry": true,
+      "analytical": "You love evil more-than good,\nfalsehood more-than speaking righteousness.\nSelah",
+      "literary": "You love evil far above good,\nand falsehood above righteous speech.\nSelah",
+      "dynamic": "You love evil far more than good,\nand lying far more than speaking the truth.\nSelah",
+      "exegetical_note": "MT 52:5 [EV 52:3]; Swete 51:5 (ἠγάπησας κακίαν ὑπὲρ ἀγαθωσύνην, ἀδικίαν ὑπὲρ τὸ λαλῆσαι δικαιοσύνην. διάψαλμα.). WLC marks a paseq after שֶׁקֶר. Parallel comparative מִן constructions expose inverted moral affection (אָהַבְתָּ, אָהַב H157, repeated in v. 6): preferring רָּע (‘evil’) over טוֹב (‘good,’ echoed positively in v. 11) and שֶׁקֶר (‘falsehood,’ H8267) over דַּבֵּר צֶדֶק (‘speaking righteousness,’ H6664). Closes with 1st of 2× סֶלָה (H5542; Swete διάψαλμα) in Psalm 52."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-52-P1",
+      "is_poetry": true,
+      "analytical": "You love all words of devouring [swallowing],\ntongue of deceit!",
+      "literary": "You love every devouring word,\ndeceitful tongue!",
+      "dynamic": "You love every word that swallows people whole,\nyou deceitful tongue!",
+      "exegetical_note": "MT 52:6 [EV 52:4]; Swete 51:6 (ἠγάπησας πάντα τὰ ῥήματα καταποντισμοῦ, γλῶσσαν δολίαν.). Construct כָל־דִּבְרֵי־בָלַע (‘all words of swallowing/devouring,’ BDB בֶּלַע I, H1105; Swete ῥήματα καταποντισμοῦ ‘words of engulfing/sinking’) vividly depicts slander that ruins innocent lives (cf. Doeg’s words against Nob). Colon 2’s vocative לְשׁוֹן מִרְמָה (‘O tongue of deceit,’ H3956 + H4820) seals the indictment before God’s sentence falls in v. 7."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-52-P2",
+      "is_poetry": true,
+      "analytical": "Also God will break-you-down perpetually;\nhe will snatch-you-up and tear-you-away from [your] tent,\nand uproot you from [the] land of [the] living.\nSelah",
+      "literary": "God likewise shall tear you down forever;\nhe will snatch you up and rip you from your tent,\nand uproot you from the land of the living.\nSelah",
+      "dynamic": "So God in turn will demolish you forever;\nhe will snatch you up and drag you out of your tent,\nand rip you by the roots from the land of the living.\nSelah",
+      "exegetical_note": "MT 52:7 [EV 52:5]; Swete 51:7 (διὰ τοῦτο ὁ θεὸς καθελεῖ σε εἰς τέλος· ἐκτίλαι σε καὶ μεταναστεύσαι σε ἀπὸ σκηνώματος, καὶ τὸ ῥίζωμά σου ἐκ γῆς ζώντων. διάψαλμα.). Four cascading verbs of total demolition answer the tyrant’s malice with retributive force (גַּם־אֵל ‘God also/in turn’): (1) יִתָּצְךָ (נָתַץ, ‘tear down’ a structure, H5422) לָנֶצַח (‘perpetually’); (2) יַחְתְּךָ (חָתָה, ‘snatch up’ like glowing embers from a hearth, H2846); (3) וְיִסָּחֲךָ (נָסַח, ‘tear/rip away,’ H5255) מֵאֹהֶל (‘from a tent/dwelling’); and (4) privative Piel weqatal וְשֵׁרֶשְׁךָ (שָׁרַשׁ, ‘uproot,’ H8327) מֵאֶרֶץ חַיִּים (‘from the land of the living,’ setting up the sharp contrast with the thriving olive tree of v. 10). WLC notes a minor accent difference from BHS (n=c). Closes with 2nd of 2× סֶלָה (H5542; Swete διάψαλμα)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-52-P2",
+      "is_poetry": true,
+      "analytical": "And [the] righteous will see and fear,\nand over him they will laugh:",
+      "literary": "The righteous shall see and stand in awe,\nand they shall laugh over his downfall:",
+      "dynamic": "The righteous will watch this and stand in awe,\nand they will laugh at him and say:",
+      "exegetical_note": "MT 52:8 [EV 52:6]; Swete 51:8 (καὶ ὄψονται δίκαιοι καὶ φοβηθήσονται, καὶ ἐπ᾽ αὐτὸν γελάσονται καὶ ἐροῦσιν). Employs classic Hebrew paronomasia between וְיִרְאוּ (‘and they will see,’ רָאָה H7200) and וְיִירָאוּ (‘and they will fear/stand in reverent awe,’ יָרֵא H3372; cf. Ps 40:4), followed by solemn derision over the fallen boaster (יִשְׂחָקוּ, שָׂחַק H7832). Swete 51:8 explicitly supplies καὶ ἐροῦσιν (‘and they will say’) to introduce the direct quotation in v. 9."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-52-P2",
+      "is_poetry": true,
+      "analytical": "“Behold the man [who] would not make God his fortress,\nbut trusted in [the] abundance of his riches,\n[and] grew-strong in his destruction [destructive-wealth]!”",
+      "literary": "“See the man who refused to make God his fortress,\nwho put his trust in his vast wealth\nand grew bold through his ruinous schemes!”",
+      "dynamic": "“Look at the man who refused to make God his stronghold,\nwho trusted instead in his piles of wealth\nand grew bold through his destructive schemes!”",
+      "exegetical_note": "MT 52:9 [EV 52:7]; Swete 51:9 (Ἰδοὺ ἄνθρωπος ὃς οὐκ ἔθετο τὸν θεὸν βοηθὸν αὐτοῦ, ἀλλὰ ἐπήλπισεν ἐπὶ τὸ πλῆθος τοῦ πλούτου αὐτοῦ, καὶ ἐδυναμώθη ἐπὶ τῇ ματαιότητι αὐτοῦ.). Direct taunt of the righteous (v. 8), contrasting הַגֶּבֶר (‘the strong man,’ H1397, mocking הַגִּבּוֹר of v. 3) who refused to set God as מָעוּזּוֹ (‘his fortress/refuge,’ מָעוֹז H4581; Swete βοηθόν ‘helper’) and instead relied on בְּרֹב עָשְׁרוֹ (‘the abundance of his riches,’ exact echo of Ps 49:7!). Closing phrase יָעֹז בְּהַוָּתוֹ (עָזַז ‘be strong/bold,’ H5810 + הַוָּה ‘destruction/ruin/desire,’ H1942, echoing v. 4; Swete renders ματαιότητι ‘vanity,’ and some link to an Arabic cognate for ‘wealth’) seals the irony of his collapse."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-52-P3",
+      "is_poetry": true,
+      "analytical": "But I—like a luxuriant [green] olive-tree in [the] house of God—\nI trust in [the] steadfast-love of God forever and ever!",
+      "literary": "Yet I stand like a verdant olive tree within God’s house;\nmy trust rests in God’s steadfast love forever and ever!",
+      "dynamic": "As for me, I am like a thriving olive tree rooted in the house of God;\nI trust in God’s unfailing love forever and ever!",
+      "exegetical_note": "MT 52:10 [EV 52:8]; Swete 51:10 (ἐγὼ δὲ ὡσεὶ ἐλαία κατάκαρπος ἐν τῷ οἴκῳ τοῦ θεοῦ· ἤλπισα ἐπὶ τὸ ἔλεος τοῦ θεοῦ εἰς τὸν αἰῶνα καὶ εἰς τὸν αἰῶνα τοῦ αἰῶνος·). WLC marks a paseq after וַאֲנִי. Emphatic וַאֲנִי (‘But as for me’) draws a vivid three-way reversal against the tyrant: uprooted from the land (v. 7) vs. rooted כְּזַיִת רַעֲנָן (‘like a flourishing/green olive tree,’ זַיִת H2132 + רַעֲנָן H7488, emblem of enduring vitality in temple courts, cf. Ps 92:13–15; Jer 11:16); trusting in abundant riches (v. 9) vs. בָּטַחְתִּי בְחֶסֶד־אֱלֹהִים (‘I trust in the steadfast love of God,’ framing v. 3’s חֶסֶד אֵל) עוֹלָם וָעֶד (‘forever and ever’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-52-P3",
+      "is_poetry": true,
+      "analytical": "I will give-thanks to you forever because you have done [it],\nand I will wait-for your name, for [it is] good, before your faithful-ones.",
+      "literary": "I will offer you thanks forever, because you have acted;\nbefore your faithful ones I will await your name, because it is good.",
+      "dynamic": "I will thank you forever for what you have done;\nin the company of your faithful people I will put my hope in your name, because it is good.",
+      "exegetical_note": "MT 52:11 [EV 52:9]; Swete 51:11 (ἐξομολογήσομαί σοι εἰς τὸν αἰῶνα, ὅτι ἐποίησας· καὶ ὑπομενῶ τὸ ὄνομά σου, ὅτι χρηστὸν ἐναντίον τῶν ὁσίων σου.). Hiphil אוֹדְךָ (יָדָה, ‘give thanks to you,’ H3034) grounds perpetual praise in absolute כִּי עָשִׂיתָ (‘because you have acted/done [it],’ cf. Ps 22:32; 39:10). Piel וַאֲקַוֶּה שִׁמְךָ (‘and I will wait/hope eagerly for your name,’ קָוָה H6960) paired with כִי־טוֹב (‘for it is good,’ cf. Ps 54:8) echoes v. 5’s spurned ‘good’ and restores public testimony נֶגֶד חֲסִידֶיךָ (‘before your faithful ones,’ H2623)."
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "book_code": "2CH",
+  "book_name": "2 Chronicles",
+  "chapter": 8,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2CH-08-P1",
+      "title": "Solomon’s Cities, Forced Labor, and Pharaoh’s Daughter",
+      "start_verse": 1,
+      "end_verse": 11
+    },
+    {
+      "id": "2CH-08-P2",
+      "title": "Solomon’s Regular Offerings and Temple Order",
+      "start_verse": 12,
+      "end_verse": 16
+    },
+    {
+      "id": "2CH-08-P3",
+      "title": "Solomon’s Fleet and the Gold of Ophir",
+      "start_verse": 17,
+      "end_verse": 18
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2CH-08-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass at [the] end of twenty years, in which Solomon had built [the] house of YHWH and his own house,",
+      "literary": "At the end of twenty years, in which Solomon had built the house of Yahweh and his own house,",
+      "dynamic": "At the end of twenty years—the time it took Solomon to build the temple of Yahweh and his own royal palace—",
+      "exegetical_note": "Masoretic paragraph start (1st of 4 in ch. 8: vv. 1, 10, 12, 17). Chapter 8 overview: 18 prose verses (291 Hebrew words), 6 occurrences of the Tetragrammaton (H3068: vv. 1, 11, 12 [2×], 16 [2×]), 1 occurrence of Elohim (H430: v. 14), zero occurrences of H3069, H3050, or H136, 2 Masoretic Ketiv/Qere pairs (vv. 10, 18), and full 18/18 coverage in Swete’s Septuagint. The twenty-year span sums the seven years spent building the temple and the thirteen years spent building the royal palace (cf. 1 Kgs 6:38; 7:1; 9:10). Temporal protasis וַיְהִי מִקֵּץ עֶשְׂרִים שָׁנָה leads directly into the main clause in v. 2. בֵּית (בַּיִת H1004) denotes ‘house / temple / palace’."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2CH-08-P1",
+      "is_poetry": false,
+      "analytical": "that the cities which Huram had given to Solomon, Solomon built them, and he caused [the] sons of Israel to dwell there.",
+      "literary": "Solomon rebuilt the cities that Huram had given him, and settled the sons of Israel there.",
+      "dynamic": "Solomon rebuilt the towns that Huram had given him and settled Israelites in them.",
+      "exegetical_note": "Notable Chronicler perspective compared with 1 Kgs 9:11–13: whereas Kings reports Solomon ceding twenty Galilean towns to Hiram of Tyre (who called them Cabul in displeasure), Chronicles passes over that friction and records instead that Solomon rebuilt and populated cities Huram gave to Solomon (possibly towns returned by Huram or border cities ceded in reciprocity). Hiphil וַיּוֹשֶׁב (יָשַׁב H3427) means ‘caused to dwell / settled.’ Proper name חוּרָם (H2361, Huram) is the Chronicler’s consistent spelling for the Tyrian king (Swete’s Septuagint Χειράμ)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2CH-08-P1",
+      "is_poetry": false,
+      "analytical": "And Solomon went [to] Hamath-zobah and grew-strong over it.",
+      "literary": "And Solomon marched against Hamath-zobah and prevailed over it.",
+      "dynamic": "Then Solomon marched against Hamath-zobah and captured it.",
+      "exegetical_note": "Unique to Chronicles (absent from 1 Kgs 9): Solomon’s sole recorded military campaign. Hamath-zobah (חֲמָת צוֹבָה, H2578; Swete’s Septuagint Βαισωβά) designates the strategic Aramean corridor between Zobah and Hamath along the Orontes valley in central Syria, previously subdued by David (1 Chr 18:3–10). Idiom וַיֶּחֱזַק עָלֶיהָ (Qal חָזַק H2388 + עַל ‘grow strong against / prevail over’) signifies military subjugation."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2CH-08-P1",
+      "is_poetry": false,
+      "analytical": "And he built Tadmor in the wilderness, and all the storage cities which he built in Hamath.",
+      "literary": "He built Tadmor in the wilderness and all the storage cities that he constructed in Hamath.",
+      "dynamic": "He built Tadmor in the desert, along with all the supply centers he established in Hamath.",
+      "exegetical_note": "Tadmor (תַּדְמֹר, H8412; Swete’s Septuagint Θοεδομόρ) is the famous desert caravan oasis of Palmyra in the Syrian wilderness (contrast 1 Kgs 9:18 Ketiv תמר ‘Tamar’ / Qere תדמר ‘Tadmor’). Noun מִדְבָּר (H4057) denotes ‘wilderness / desert’ (not homograph ‘mouth’). עָרֵי הַמִּסְכְּנוֹת (‘storage cities / supply depots,’ מִסְכְּנָה H4543; Swete’s Septuagint renders πόλεις τὰς ὀχυράς ‘fortified cities’) served as royal administrative and military granaries securing northern trade routes."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2CH-08-P1",
+      "is_poetry": false,
+      "analytical": "And he built Upper Beth-horon and Lower Beth-horon, fortified cities [with] walls, double-doors, and bar;",
+      "literary": "He also built Upper Beth-horon and Lower Beth-horon, fortified cities with walls, gates, and bars;",
+      "dynamic": "He also rebuilt Upper Beth-horon and Lower Beth-horon into fortified cities with walls, double gates, and bars,",
+      "exegetical_note": "Upper and Lower Beth-horon (בֵּית חוֹרוֹן הָעֶלְיוֹן ... הַתַּחְתּוֹן, H1032) guarded the steep strategic pass ascending from the Aijalon Valley toward Jerusalem; whereas 1 Kgs 9:15–17 names Hazor, Megiddo, Gezer, and Lower Beth-horon, Chronicles highlights both Upper and Lower Beth-horon. Phrase עָרֵי מָצוֹר (‘fortified cities / cities of defense,’ H4692) is specified by the triad חוֹמוֹת דְּלָתַיִם וּבְרִיחַ (‘walls, double doors [dual דְּלָתַיִם H1817], and locking bar [H1280],’ cf. Deut 3:5)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2CH-08-P1",
+      "is_poetry": false,
+      "analytical": "and Baalath, and all the storage cities which belonged to Solomon, and all the chariot cities, and [the] cities of the horsemen, and all [the] desire of Solomon which he desired to build in Jerusalem, and in the Lebanon, and in all [the] land of his dominion.",
+      "literary": "and Baalath, and all the storage cities that Solomon had, and all the chariot cities, and the cities for his horsemen, and all that Solomon desired to build in Jerusalem, in Lebanon, and throughout all the land of his dominion.",
+      "dynamic": "as well as Baalath, all his supply centers, all his chariot cities, and the cities for his cavalry—everything Solomon wanted to build in Jerusalem, in Lebanon, and throughout the entire territory under his rule.",
+      "exegetical_note": "Baalath (בַּעֲלָת, H1191; Swete’s Septuagint Βαλαά) was a Danite border town west of Jerusalem (Josh 19:44). Cognate phrase כָּל־חֵשֶׁק שְׁלֹמֹה אֲשֶׁר חָשַׁק לִבְנוֹת (‘all the desire of Solomon which he desired to build,’ H2837 + Qal חָשַׁק I H2836 ‘desire / take pleasure in,’ not homograph חָשַׁק II ‘band / attach’) summarizes Solomon’s imperial building program across Jerusalem, Lebanon, and his entire realm (מֶמְשַׁלְתּוֹ, H4474; Swete’s Septuagint βασιλείᾳ)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2CH-08-P1",
+      "is_poetry": false,
+      "analytical": "[As for] all the people who remained from the Hittite, and the Amorite, and the Perizzite, and the Hivite, and the Jebusite, who [were] not from Israel—",
+      "literary": "All the people who were left of the Hittites, the Amorites, the Perizzites, the Hivites, and the Jebusites, who were not of Israel,",
+      "dynamic": "There were still descendants of the Hittites, Amorites, Perizzites, Hivites, and Jebusites—peoples who were not Israelites—",
+      "exegetical_note": "Fronted casus pendens (continuing into v. 8) enumerating five surviving pre-Israelite Canaanite populations using collective singular gentilics with the definite article (הַחִתִּי, הָאֱמֹרִי, הַפְּרִזִּי, הַחִוִּי, הַיְבוּסִי). הָעָם (H5971) denotes ‘the people / population.’ Closely parallels 1 Kgs 9:20."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2CH-08-P1",
+      "is_poetry": false,
+      "analytical": "from their sons who remained after them in the land, whom [the] sons of Israel had not destroyed—Solomon raised them up for forced-labor until this day.",
+      "literary": "from their descendants who remained after them in the land, whom the sons of Israel had not destroyed, Solomon conscripted them for forced labor to this day.",
+      "dynamic": "living in the land, survivors whom the Israelites had not wiped out. Solomon conscripted them into forced labor, as they remain to this day.",
+      "exegetical_note": "Chronicles uses Piel כִלּוּם (כָּלָה H3615, ‘finished off / destroyed’) where 1 Kgs 9:21 reads ‘were unable to devote them to destruction’ (לְהַחֲרִימָם), softening the implication of Israelite inability. Swete’s Septuagint accidentally omits the negative particle לֹא, reading οὓς ἐξωλέθρευσαν (‘whom the sons of Israel destroyed’). Hiphil וַיַּעֲלֵם ... לְמַס (‘raised them up for forced labor / corvée,’ עָלָה H5927 + מַס H4522; Swete’s Septuagint εἰς φόρον ‘for tribute’) retains the source formula עַד הַיּוֹם הַזֶּה (‘until this day’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2CH-08-P1",
+      "is_poetry": false,
+      "analytical": "But from [the] sons of Israel, Solomon did not make [any] into slaves for his work; for they [were] men of war, and commanders of his royal-officers, and commanders of his chariotry and his horsemen.",
+      "literary": "But of the sons of Israel Solomon made no slaves for his work; rather, they were men of war, commanders of his royal officers, and commanders of his chariots and horsemen.",
+      "dynamic": "Solomon, however, did not make slaves of any Israelites for his building projects. Instead, they served as his fighting men, the commanders of his adjutants, and the commanders of his chariots and cavalry.",
+      "exegetical_note": "Emphasizes that native Israelites were exempt from permanent bond-slavery (לַעֲבָדִים, H5650; note Late Biblical Hebrew pleonastic אֲשֶׁר introducing the clause), serving instead in military and administrative ranks. Noun שָׁלִישָׁיו (שָׁלִישׁ H7991, ‘royal officers / chariot-officers / adjutants,’ originally the third warrior in a three-man chariot crew; not homograph ‘sistrum’; Swete’s Septuagint renders οἱ δυνατοί ‘the mighty men’). Chronicles writes שָׂרֵי שָׁלִישָׁיו (‘commanders of his royal officers’) where 1 Kgs 9:22 has ‘his servants, his commanders, and his officers.’"
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2CH-08-P1",
+      "is_poetry": false,
+      "analytical": "And these [were the] chief overseers who belonged to King Solomon: two hundred and fifty who ruled over the people.",
+      "literary": "These were the chief overseers of King Solomon—two hundred and fifty men who exercised authority over the people.",
+      "dynamic": "King Solomon had two hundred fifty chief officials stationed to supervise the workforce.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 4 in ch. 8). Masoretic Ketiv/Qere (#1 of 2 in ch. 8): Ketiv הנציבים (הַנְּצִיבִים, ‘the prefects / deputies / garrisons,’ H5333, with a Yathir yod) vs. Qere הַנִּצָּבִים (Niphal participle of נָצַב H5324, ‘those stationed / overseers,’ matching 1 Kgs 9:23; Swete’s Septuagint προστατῶν); this translation follows Qere. Qal participle הָרֹדִים derives from רָדָה I (H7287, ‘rule / exercise authority over,’ not homograph ‘scrape out’). Notably, Chronicles gives 250 chief overseers (vs. 550 in 1 Kgs 9:23), which combined with the 3,600 supervisors in 2 Chr 2:17 [EV 2:18] equals 3,850—the exact combined total of 3,300 + 550 in 1 Kgs 5:30 [EV 5:16] and 9:23."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2CH-08-P1",
+      "is_poetry": false,
+      "analytical": "And [the] daughter of Pharaoh Solomon brought-up from [the] City of David to the house which he had built for her; for he said, “A wife of mine shall not dwell in [the] house of David king of Israel, for holy [are] they, [the places] to which [the] ark of YHWH has come.”",
+      "literary": "Solomon brought Pharaoh’s daughter up from the City of David to the house that he had built for her, for he said, “My wife will not dwell in the house of David king of Israel, because the places to which the ark of Yahweh has come are holy.”",
+      "dynamic": "Solomon moved Pharaoh’s daughter up from the City of David to the palace he had built for her, for he declared, “My wife must not live in the palace of David king of Israel, because the places where the ark of Yahweh has entered are sacred.”",
+      "exegetical_note": "Distinctive Chronicler theological expansion of 1 Kgs 9:24: whereas Kings merely notes the move without explanation, Chronicles supplies Solomon’s pious scruple—a foreign Egyptian queen should not reside in spaces consecrated by the former presence of the ark of Yahweh (H3068, 2nd of 6 in ch. 8; cf. 2 Sam 6:12–17; 1 Chr 15:1). Masculine plural pronoun הֵמָּה (‘they,’ i.e., those precincts/places, אֲלֵיהֶם) refers collectively to David’s residential compound; Swete’s Septuagint simplifies both to singular (ἐν πόλει Δαυείδ ... ἅγιός ἐστιν). Verb בָּאָה (Qal qatal 3fs) treats אֲרוֹן (‘ark,’ H727) as feminine (rare, cf. 1 Sam 4:17)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2CH-08-P2",
+      "is_poetry": false,
+      "analytical": "Then Solomon offered-up burnt-offerings to YHWH upon [the] altar of YHWH which he had built before the vestibule,",
+      "literary": "Then Solomon offered up burnt offerings to Yahweh upon the altar of Yahweh that he had built in front of the vestibule,",
+      "dynamic": "Then Solomon offered burnt offerings to Yahweh on the altar of Yahweh that he had built in front of the entrance vestibule,",
+      "exegetical_note": "Masoretic paragraph start (3rd of 4 in ch. 8). Preserves both occurrences of the Tetragrammaton (H3068, 3rd and 4th of 6 in ch. 8): לַיהוָה (‘to Yahweh’) and מִזְבַּח יְהוָה (‘the altar of Yahweh’; Swete’s Septuagint omits the second Κυρίου). Hiphil הֶעֱלָה (עָלָה H5927) paired with cognate עֹלוֹת (‘burnt offerings,’ H5930) denotes regular sacrificial presentation on the great bronze altar (4:1) standing before הָאוּלָם (‘the vestibule / porch,’ H197; Swete’s Septuagint renders τοῦ ναοῦ ‘the temple’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2CH-08-P2",
+      "is_poetry": false,
+      "analytical": "and according-to [the] duty of a day in a day, offering-up according-to [the] commandment of Moses: for the Sabbaths, and for the new-moons, and for the appointed-times three times in the year—at [the] pilgrim-festival of Unleavened-Bread, and at [the] pilgrim-festival of Weeks, and at [the] pilgrim-festival of Booths.",
+      "literary": "as the duty of each day required, offering according to the commandment of Moses for the Sabbaths, the new moons, and the three annual appointed festivals—the Festival of Unleavened Bread, the Festival of Weeks, and the Festival of Booths.",
+      "dynamic": "observing the daily schedule commanded by Moses, along with the offerings for the Sabbaths, the New Moon celebrations, and the three annual pilgrim festivals—Unleavened Bread, Weeks, and Booths.",
+      "exegetical_note": "Elaborates the brief summary of 1 Kgs 9:25 (‘three times a year’) into the complete Pentateuchal liturgical calendar prescribed by Moses (כְּמִצְוַת מֹשֶׁה, cf. Num 28–29; Deut 16:16): daily offerings (וּבִדְבַר־יוֹם בְּיוֹם, lit. ‘and in the matter of a day in a day’), Sabbaths (שַׁבָּתוֹת, H7676), new moons (חֳדָשִׁים, H2320), and the three great pilgrimage festivals (מוֹעֲדוֹת H4150 / חַג H2282): Unleavened Bread (הַמַּצּוֹת, H4682), Weeks (הַשָּׁבֻעוֹת, H7620), and Booths (הַסֻּכּוֹת, H5521)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2CH-08-P2",
+      "is_poetry": false,
+      "analytical": "And he appointed, according-to [the] ordinance of David his father, the divisions of the priests over their service, and the Levites over their guard-posts to praise and to minister before the priests according-to [the] duty of a day in its day, and the gatekeepers by their divisions for gate and gate; for thus [was the] commandment of David [the] man of God.",
+      "literary": "Following the ordinance of his father David, he appointed the divisions of the priests for their service, and the Levites at their posts of duty to praise and to minister before the priests as each day required, and the gatekeepers in their divisions at each gate; for so David the man of God had commanded.",
+      "dynamic": "Following the regulations established by his father David, Solomon assigned the divisions of priests to their duties, stationed the Levites at their posts to lead praise and assist the priests according to each day’s requirements, and placed the gatekeepers in their divisions at every gate—just as David the man of God had commanded.",
+      "exegetical_note": "Unique to Chronicles, pairing Mosaic Torah (v. 13) with Davidic cultic organization (1 Chr 23–26). Solomon implements David’s ordinance (מִשְׁפַּט H4941) for the twenty-four priestly divisions (מַחְלְקוֹת H4256), Levitical musicians and assistants at their posts (מִשְׁמְרוֹתָם H4931), and gatekeepers (הַשּׁוֹעֲרִים H7778) at each gate (distributive לְשַׁעַר וָשָׁעַר). Contains the sole occurrence of Elohim (H430) in ch. 8 in the elevated prophetic title דָּוִיד אִישׁ־הָאֱלֹהִים (‘David the man of God,’ echoing Neh 12:24, 36 and aligning David’s liturgical authority with Moses in Deut 33:1)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2CH-08-P2",
+      "is_poetry": false,
+      "analytical": "And they did not turn-aside [from the] commandment of the king concerning the priests and the Levites for any matter or concerning the treasuries.",
+      "literary": "They did not depart from the king’s command concerning the priests and the Levites in any matter, or concerning the treasuries.",
+      "dynamic": "They never departed from the king’s instructions for the priests and Levites in any matter, including the management of the temple treasuries.",
+      "exegetical_note": "Unique to Chronicles. Verb וְלֹא סָרוּ (Qal סוּר H5493, ‘did not turn aside’) precedes מִצְוַת הַמֶּלֶךְ (‘the commandment of the king’) with elliptical preposition מִן (‘from’) elided before initial mem. Highlights total compliance across all liturgical duties and temple treasuries (אֹצָרוֹת H214, cf. 1 Chr 26:20–28)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2CH-08-P2",
+      "is_poetry": false,
+      "analytical": "Thus all [the] work of Solomon was established, from [lit. until] the day [of the] foundation of [the] house of YHWH and until its completion; [the] house of YHWH [was] complete.",
+      "literary": "Thus all the work of Solomon was accomplished, from the day the foundation of the house of Yahweh was laid until it was finished. So the house of Yahweh stood complete.",
+      "dynamic": "Thus all of Solomon’s work was carried through to completion, from the day the foundation of the temple of Yahweh was laid until the final stone was set; the temple of Yahweh stood complete.",
+      "exegetical_note": "Preserves both occurrences of the Tetragrammaton (H3068, 5th and 6th of 6 in ch. 8; Swete’s Septuagint condenses the double clause into a single τὸν οἶκον Κυρίου). Niphal וַתִּכֹּן (כּוּן H3559, ‘was established / carried through’) marks the culminating closure of Solomon’s temple narrative (chs. 2–8). Idiomatic preposition עַד in עַד־הַיּוֹם מוּסַד ... וְעַד־כְּלֹתוֹ (‘from [lit. up to] the day of foundation ... until its completion,’ H4143 + H3615) expresses full inclusive span (explicitly rendered ἀφ᾽ ἧς ἡμέρας ... ἕως οὗ ‘from the day ... until’ in Swete’s Septuagint). Final verbal/adjectival clause שָׁלֵם בֵּית יְהוָה (שָׁלֵם H8003, ‘complete / whole’) echoes Solomon’s own name (שְׁלֹמֹה)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2CH-08-P3",
+      "is_poetry": false,
+      "analytical": "Then Solomon went to Ezion-geber and to Eloth upon [the] shore [lip] of the sea, in [the] land of Edom.",
+      "literary": "Then Solomon went to Ezion-geber and to Eloth on the shore of the sea, in the land of Edom.",
+      "dynamic": "At that time Solomon traveled to Ezion-geber and Eloth on the coast of the Red Sea in the land of Edom.",
+      "exegetical_note": "Masoretic paragraph start (4th of 4 in ch. 8). Whereas 1 Kgs 9:26 states Solomon built a fleet at Ezion-geber near Eloth, Chronicles portrays Solomon personally inspecting the twin Red Sea ports at the northern tip of the Gulf of Aqaba: Ezion-geber (עֶצְיוֹן־גֶּבֶר, H6100; Swete’s Septuagint Γασιὼν Γάβερ) and Eloth (אֵילוֹת, H359 — proper place name, not ‘grove of lofty trees’; Swete’s Septuagint Αἰλάμ). Phrase עַל־שְׂפַת הַיָּם literally means ‘upon the lip/shore of the sea.’"
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2CH-08-P3",
+      "is_poetry": false,
+      "analytical": "And Huram sent to him by [the] hand of his servants ships and servants knowing [the] sea; and they went with [the] servants of Solomon to Ophir, and took from there four hundred and fifty talents of gold, and brought [it] to King Solomon.",
+      "literary": "And Huram sent him ships by the hand of his servants, together with servants who knew the sea; and they went with Solomon’s servants to Ophir, and took from there four hundred and fifty talents of gold, and brought it to King Solomon.",
+      "dynamic": "Huram sent him ships under the command of his own officers along with experienced sailors. Together with Solomon’s men they sailed to Ophir, acquired four hundred fifty talents of gold from there, and brought it back to King Solomon.",
+      "exegetical_note": "Masoretic Ketiv/Qere (#2 of 2 in ch. 8): Ketiv אוניות (plene spelling ʾônîyôt) vs. Qere אֳנִיּוֹת (standard spelling ʾŏnîyôt, ‘ships,’ H591); this translation follows Qere. Whereas 1 Kgs 9:26–28 credits Solomon with building the ships and Hiram with sending sailors, Chronicles describes Huram sending ships (likely prefabricated timber vessels transported overland or Phoenician vessels deployed to the Red Sea) alongside seasoned Phoenician mariners (יוֹדְעֵי יָם, lit. ‘knowers of the sea’). Chronicles records 450 talents of gold (matching Swete’s Septuagint τετρακόσια καὶ πεντήκοντα, ~15.3 metric tons), compared with 420 talents in 1 Kgs 9:28. Ophir (אוֹפִירָה, H211 with directional he; Swete’s Septuagint Σωφείρα) was a celebrated gold-producing region reached via the Red Sea (variously located in southwestern Arabia, the Horn of Africa, or western India)."
+    }
+  ]
+}

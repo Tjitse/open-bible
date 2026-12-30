@@ -1,0 +1,533 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 33,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-33-P1",
+      "title": "Stages of Israel’s Journey from Egypt to Mount Hor",
+      "start_verse": 1,
+      "end_verse": 39
+    },
+    {
+      "id": "NUM-33-P2",
+      "title": "From Mount Hor to the Plains of Moab",
+      "start_verse": 40,
+      "end_verse": 49
+    },
+    {
+      "id": "NUM-33-P3",
+      "title": "Command to Dispossess Canaan and Destroy Its Idols",
+      "start_verse": 50,
+      "end_verse": 56
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "These [are the] stages [journeys] of [the] sons of Israel, who went-out from [the] land of Egypt by their hosts [armies], by [the] hand of Moses and Aaron.",
+      "literary": "These are the stages of the people of Israel, when they went out from the land of Egypt by their companies under the leadership of Moses and Aaron.",
+      "dynamic": "Here is the record of the stages along which the Israelites journeyed when they left the land of Egypt in their organized divisions under the leadership of Moses and Aaron.",
+      "exegetical_note": "WLC opens the first of three Masoretic paragraph breaks in Numbers 33 (vv. 1, 40, 50), inaugurating the retrospective forty-two-station wilderness log from Rameses to the Plains of Moab. CHAPTER AUDIT: Numbers 33 contains 56 prose verses (0 poetic), 464 WLC tokens, strictly 5× H3068 (יְהוָה at vv. 2, 4 bis, 38, 50), 1× H430 (אֱלֹהִים at v. 4 for Egyptian gods), 0× H3069/H3050/H136/H410, 0 Masoretic Ketiv/Qere pairs, 1 Pentateuchal Qere Perpetuum הִוא (v. 36), 0 Sp2fs/Sp1cp mis-tags, and 100% 1:1 Swete LXX verse alignment (56/56). VERIFIED JUDAEAN DESERT / QUMRAN DSS BOUNDS FOR NUMBERS 33: 4QNumᵇ (4Q27, DJD XII, pre-Samaritan) is strictly extant ONLY at vv. 1–4, 23, 25, 28, 31, 45, 47–48, 50–52; 4QLev-Numᵃ (4Q23, DJD XII, Proto-MT) is strictly extant ONLY at vv. 4–9, 22, 25, 28, 31, 33–34, 52–54; 2QNumᵇ (2Q7, DJD III) is strictly extant ONLY at scattered fragments of vv. 47–53 (47, 49, 51–53). Construct plural מַסְעֵי (מַסַּע H4550, from נָסַע ‘pull up tent pegs, break camp’; BDB H4550; Swete LXX σταθμοί ‘stopping-places’) denotes marching stages; לְצִבְאֹתָם (צָבָא H6635, ‘hosts/companies’) echoes Exod 12:41, 51 and Num 1–2; בְּיַד (‘by the hand of,’ H3027) is the standard idiom for mediated leadership (cf. Ps 77:21). VERIFIED DSS: 4Q27 is extant at v. 1."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And Moses wrote-down their starting-places [goings-forth] according-to their stages at [the] mouth [command] of YHWH; and these [are] their stages according-to their starting-places.",
+      "literary": "Moses wrote down their starting places, stage by stage, at the command of Yahweh; and these are their stages according to their starting places.",
+      "dynamic": "At Yahweh’s command, Moses recorded the starting places of each stage of their journey. These are the stages they traveled, from one starting point to the next.",
+      "exegetical_note": "OSHB OVERRIDE: Preposition עַל (H5921) prints ‘forasmuch as’; here עַל־פִּי יְהוָה (lit. ‘upon the mouth of YHWH,’ H5921 + H6310 + H3068; Swete LXX διὰ ῥήματος Κυρίου ‘by the word of the Lord’) is the standard Priestly idiom ‘at the command of Yahweh’ (cf. v. 38; Num 3:16; 9:18). Notice the elegant chiastic pairing of מוֹצָאֵיהֶם לְמַסְעֵיהֶם (‘their starting places by their stages,’ מוֹצָא H4161 + מַסַּע H4550) in clause 1 with מַסְעֵיהֶם לְמוֹצָאֵיהֶם (‘their stages by their starting places’) in clause 2; Swete LXX paraphrases the second clause as σταθμοὶ τῆς πορείας αὐτῶν (‘stages of their march’). First of 5× H3068 tokens in ch. 33. VERIFIED DSS: 4Q27 is extant at v. 2."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Rameses in the first month, on [the] fifteenth day of the first month; on [the] morrow of the Passover [the] sons of Israel went-out with a high [raised] hand, before [the] eyes of all [the] Egyptians,",
+      "literary": "They set out from Rameses in the first month, on the fifteenth day of the first month. On the day after the Passover the people of Israel went out with a raised hand in the sight of all the Egyptians,",
+      "dynamic": "They departed from Rameses on the fifteenth day of the first month. The very day after Passover, the Israelites marched out boldly and defiantly in full view of all the Egyptians,",
+      "exegetical_note": "OSHB OVERRIDE: Dual construct לְעֵינֵי (עַיִן H5869) prints ‘spring; partridge-spring’; here it denotes ‘before the eyes of / in the sight of’ (contrast v. 9#8 where H5869 denotes water springs). Locked Station 1: Rameses (רַעְמְסֵס H7486; Swete LXX Ῥαμεσσή, matching Exod 12:37). The exact date—Day 15 of Month 1, מִמָּחֳרַת הַפֶּסַח (‘on the day after the Passover,’ locked פֶּסַח H6453; cf. Lev 23:5–6)—anchors the Exodus chronologically. Idiomatic בְּיָד רָמָה (Qal fem. ptc. of רוּם H7311, ‘with a high/raised hand’; Swete LXX ἐν χειρὶ ὑψηλῇ) directly echoes Exod 14:8, signifying triumphant, open deliverance rather than stealthy flight. VERIFIED DSS: 4Q27 is extant at v. 3."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "while [the] Egyptians [were] burying those whom YHWH had struck-down among them, every firstborn; and on their gods YHWH had executed [done] judgments.",
+      "literary": "while the Egyptians were burying all their firstborn whom Yahweh had struck down among them. On their gods also Yahweh executed judgments.",
+      "dynamic": "while the Egyptians were burying all their firstborn whom Yahweh had struck down among them. Yahweh had executed judgment on their gods as well.",
+      "exegetical_note": "DIVINE-NAME & H430 LOCK: Second and third of 5× H3068 (יְהוָה) tokens in ch. 33, paired with the sole H430 (אֱלֹהִים) token in Numbers 33—וּבֵאלֹהֵיהֶם (‘and on their gods,’ Swete LXX ἐν τοῖς θεοῖς αὐτῶν), strictly lowercase ‘gods’ because it refers to the defeated Egyptian deities, directly echoing the Passover proclamation of Exod 12:12 (וּבְכָל־אֱלֹהֵי מִצְרַיִם אֶעֱשֶׂה שְׁפָטִים). Circumstantial vav + subject + Piel participle וּמִצְרַיִם מְקַבְּרִים (‘while the Egyptians were burying,’ קָבַר H6912, Piel intensive indicating mass burial of many dead) sets simultaneous background action against Israel’s triumphant departure in v. 3. Locked בְּכוֹר (H1060, ‘firstborn’). Swete LXX adds τοὺς τεθνηκότας πάντας (‘all the dead’) and ἐν γῇ Αἰγύπτῳ (‘in the land of Egypt’). VERIFIED DSS: Both 4Q27 (vv. 1–4) and 4Q23 (vv. 4–9) are extant at v. 4."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel set-out from Rameses and encamped at Succoth.",
+      "literary": "So the people of Israel set out from Rameses and camped at Succoth.",
+      "dynamic": "The Israelites set out from Rameses and camped at Succoth.",
+      "exegetical_note": "OSHB OVERRIDE: בְּסֻכֹּת (סֻכּוֹת H5523) prints ‘booths’; here it is Locked Station 2: Succoth (Swete LXX Σοκχώθ, matching Exod 12:37; 13:20). Initiates the formulaic wayyiqtol travel cadence וַיִּסְעוּ מִן־X וַיַּחֲנוּ בְּ־Y (‘and they pulled up stakes [נָסַע H5265] from X and encamped [חָנָה H2583] at Y’) that structures the entire forty-two-station itinerary through v. 48. VERIFIED DSS: 4Q23 (vv. 4–9) is extant at v. 5 (4Q27 is lacunose in vv. 5–22)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Succoth and encamped at Etham, which [is] at [the] edge of the wilderness.",
+      "literary": "They set out from Succoth and camped at Etham, which is on the edge of the wilderness.",
+      "dynamic": "They left Succoth and camped at Etham, on the edge of the wilderness.",
+      "exegetical_note": "OSHB OVERRIDE: הַמִּדְבָּר (מִדְבָּר H4057) prints homograph ‘mouth’ (H4057b); render H4057a ‘the wilderness.’ Locked Station 3: Etham (אֵתָם H864; Swete LXX Βουθάν; exact match to Exod 13:20). Construct קְצֵה (H7097, ‘edge/outskirts’) situates Etham on Egypt’s eastern desert frontier. VERIFIED DSS: 4Q23 is extant at v. 6."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Etham, and [it] turned-back toward Pi-hahiroth, which [is] before [facing] Baal-zephon; and they encamped before Migdol.",
+      "literary": "They set out from Etham and turned back to Pi-hahiroth, which faces Baal-zephon, and camped before Migdol.",
+      "dynamic": "From Etham they turned back to Pi-hahiroth, which lies opposite Baal-zephon, and camped near Migdol.",
+      "exegetical_note": "OSHB OVERRIDES: (1) עַל (H5921) prints ‘forasmuch as’; (2) מִגְדֹּל (H4024) prints common noun ‘tower’ instead of proper place name Migdol (Swete LXX Μαγδώλου, matching Exod 14:2). Note the striking 3ms wayyiqtol וַיָּשָׁב (‘and [he/Israel collectively] turned back,’ שׁוּב H7725) flanked by 3mp וַיִּסְעוּ and וַיַּחֲנוּ, echoing God’s strategic command to reverse course in Exod 14:2 (SP harmonizes to plural וישובו; Swete LXX omits ‘turned back’ and reads καὶ παρενέβαλον ἐπὶ στόμα Ἐπιρώθ ‘and encamped at the mouth of Epiroth’). Locked Station 4: Pi-hahiroth (פִּי הַחִירֹת H6367), facing Baal-zephon (בַּעַל צְפוֹן H1189). VERIFIED DSS: 4Q23 is extant at v. 7."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from before Hahiroth and passed-through in [the] midst of the sea into the wilderness; and they went a journey [way] of three days in [the] Wilderness of Etham and encamped at Marah.",
+      "literary": "They set out from before Hahiroth and passed through the heart of the sea into the wilderness; they traveled three days through the Wilderness of Etham and camped at Marah.",
+      "dynamic": "They departed from Hahiroth and passed right through the middle of the sea into the wilderness. After traveling three days into the Wilderness of Etham, they camped at Marah.",
+      "exegetical_note": "TEXT-CRITICAL NOTE ON HAHIROTH / PI-HAHIROTH: MT writes מִפְּנֵי הַחִירֹת (‘from before Hahiroth’), omitting פִּי (‘Pi-’, present in v. 7 and Exod 14:2, 9); notably, Swete LXX (Codex Vaticanus B) also omits ‘Pi-/mouth’ here, reading ἀπέναντι Εἱρώθ (‘opposite Hiroth’), whereas SP (מפי החירת ‘from Pi-hahiroth’), Syriac, and Vulgate preserve the full compound toponym Pi-hahiroth (translators follow MT while noting the SP/versional reading). OSHB OVERRIDE: Both occurrences of מִדְבָּר (H4057) print ‘mouth’; render ‘wilderness’ (הַמִּדְבָּרָה with directional -ah ‘into the wilderness’). Notice MT names the region ‘Wilderness of Etham’ (cf. Exod 15:22 ‘Wilderness of Shur’; Swete LXX omits ‘Etham’ here, reading simply διὰ τῆς ἐρήμου). Locked Station 5: Marah (מָרָה H4785, ‘Bitter’; translated by Swete LXX as Πικρίαις ‘Bitternesses,’ echoing Exod 15:23). VERIFIED DSS: 4Q23 is extant at v. 8."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Marah and came to Elim; and at Elim [there were] twelve springs of water and seventy palm-trees, and they encamped there.",
+      "literary": "They set out from Marah and came to Elim; at Elim there were twelve springs of water and seventy palm trees, and they camped there.",
+      "dynamic": "They left Marah and came to Elim, where there were twelve springs of water and seventy palm trees, so they camped there.",
+      "exegetical_note": "CRITICAL H5869 SENSE LOCK: Token 8 עֵינֹת (עַיִן H5869, feminine plural construct) genuinely means ‘springs’ here—שְׁתֵּים עֶשְׂרֵה עֵינֹת מַיִם (‘twelve springs of water,’ Swete LXX ιβ᾽ πηγαὶ ὑδάτων)—in direct contrast to dual עֵינֵי ‘eyes/sight’ in vv. 3 and 55 (note BDB H5869 distinguishes dual עֵינַיִם ‘eyes’ from fem. pl. עֲיָנוֹת ‘springs’). OSHB OVERRIDE: אֵילִמָה / בְאֵילִם (אֵילִם H362) prints ‘terebinths’; render Locked Station 6: Elim (first with directional -ah; Swete LXX Αἰλείμ). Closely mirrors Exod 15:27 (Swete LXX harmonizes further by adding παρὰ τὸ ὕδωρ ‘by the water’ from Exod 15:27). VERIFIED DSS: 4Q23 (vv. 4–9) is extant at v. 9."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Elim and encamped by [the] Sea of Reeds [Red Sea].",
+      "literary": "They set out from Elim and camped by the Red Sea.",
+      "dynamic": "They set out from Elim and camped beside the Red Sea.",
+      "exegetical_note": "OSHB OVERRIDES: (1) אֵילִם (H362) prints ‘terebinths’; (2) עַל (H5921) prints ‘forasmuch as.’ Locked Station 7: Red Sea—Hebrew יַם־סוּף (H3220 + H5488, literally ‘Sea of Reeds,’ preserved in OAV; traditional Greek/English rendering ‘Red Sea’ follows Swete LXX θάλασσαν ἐρυθράν). This encampment by the Gulf of Suez (or Gulf of Aqaba branch) between Elim and the Wilderness of Sin is unique to the Numbers 33 itinerary (not mentioned between Exod 15:27 and 16:1). No verified Qumran manuscript is extant at vv. 10–21."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from [the] Sea of Reeds [Red Sea] and encamped in [the] Wilderness of Sin.",
+      "literary": "They set out from the Red Sea and camped in the Wilderness of Sin.",
+      "dynamic": "They departed from the Red Sea and camped in the Wilderness of Sin.",
+      "exegetical_note": "OSHB OVERRIDE: בְּמִדְבַּר (מִדְבָּר H4057) prints ‘mouth’; render ‘Wilderness.’ Locked Station 8: Wilderness of Sin (מִדְבַּר־סִין H4057 + H5512; Swete LXX τὴν ἔρημον Σείν; distinct from Wilderness of Zin [צִן] in v. 36!), the setting where Yahweh first provided manna and quail in Exod 16:1–35."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from [the] Wilderness of Sin and encamped at Dophkah.",
+      "literary": "They set out from the Wilderness of Sin and camped at Dophkah.",
+      "dynamic": "They moved on from the Wilderness of Sin and camped at Dophkah.",
+      "exegetical_note": "OSHB OVERRIDE: מִמִּדְבַּר (H4057) prints ‘mouth.’ Locked Station 9: Dophkah (דׇּפְקָה H1850, occurring only here and v. 13), an intermediate Sinai-peninsula station unmentioned in Exod 17:1 (often linked with Egyptian turquoise-mining sites such as Serabit el-Khadim). Swete LXX reads Ῥαφακά, reflecting a graphic dalet/resh (ד/ר) interchange."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Dophkah and encamped at Alush.",
+      "literary": "They set out from Dophkah and camped at Alush.",
+      "dynamic": "From Dophkah they traveled on and camped at Alush.",
+      "exegetical_note": "Locked Station 10: Alush (אָלוּשׁ H442, attested only here and v. 14), a second intermediate station between the Wilderness of Sin and Rephidim omitted in the summary of Exod 17:1. NOTABLE SWETE LXX SLIP: Codex Vaticanus B reads ἐν Αἰλείμ (‘at Elim’) here and ἐξ Αἰλείμ in v. 14, accidentally duplicating Station 6 (v. 9) in place of Alush. First of 13 four-token itinerary verses in ch. 33."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Alush and encamped at Rephidim; and there was not water there for the people to drink.",
+      "literary": "They set out from Alush and camped at Rephidim, where there was no water for the people to drink.",
+      "dynamic": "They set out from Alush and camped at Rephidim, where there was no water for the people to drink.",
+      "exegetical_note": "OSHB OVERRIDE: לָעָם (עַם H5971) prints ‘kinsman’; render ‘for the people.’ Locked Station 11: Rephidim (רְפִידִים H7508; Swete LXX Ῥαφιδείν, carrying over its v. 13 slip ἐξ Αἰλείμ for ‘from Alush’). Directly recalls Exod 17:1–7 (Massah and Meribah, where water flowed from the rock at Horeb) and Israel’s battle with Amalek (Exod 17:8–16)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Rephidim and encamped in [the] Wilderness of Sinai.",
+      "literary": "They set out from Rephidim and camped in the Wilderness of Sinai.",
+      "dynamic": "They left Rephidim and camped in the Wilderness of Sinai.",
+      "exegetical_note": "OSHB OVERRIDE: בְּמִדְבַּר (H4057) prints ‘mouth.’ Locked Station 12: Wilderness of Sinai (מִדְבַּר סִינָי H4057 + H5514; Swete LXX τῇ ἐρήμῳ Σεινά), where Israel remained nearly a full year receiving the Sinai covenant, the Tabernacle, and the Levitical laws (Exod 19:1–Num 10:11)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from [the] Wilderness of Sinai and encamped at Kibroth-hattaavah.",
+      "literary": "They set out from the Wilderness of Sinai and camped at Kibroth-hattaavah.",
+      "dynamic": "They set out from the Wilderness of Sinai and camped at Kibroth-hattaavah.",
+      "exegetical_note": "OSHB OVERRIDE: מִמִּדְבַּר (H4057) prints ‘mouth.’ Locked Station 13: Kibroth-hattaavah (קִבְרוֹת הַתַּאֲוָה H6914, literally ‘Graves of Craving’; translated by Swete LXX as Μνήμασιν ἐπιθυμίας ‘Tombs of Desire’), recalling the quail plague in Num 11:31–34 (note the brief episode at Taberah, Num 11:1–3, is not listed as a separate encampment)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Kibroth-hattaavah and encamped at Hazeroth.",
+      "literary": "They set out from Kibroth-hattaavah and camped at Hazeroth.",
+      "dynamic": "They departed from Kibroth-hattaavah and camped at Hazeroth.",
+      "exegetical_note": "Locked Station 14: Hazeroth (חֲצֵרוֹת H2698, ‘enclosures/villages’; Swete LXX Ἁσηρώθ), matching Num 11:35 and the setting of Miriam and Aaron’s challenge to Moses in Num 12:1–16."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Hazeroth and encamped at Rithmah.",
+      "literary": "They set out from Hazeroth and camped at Rithmah.",
+      "dynamic": "From Hazeroth they traveled on and camped at Rithmah.",
+      "exegetical_note": "Locked Station 15: Rithmah (רִתְמָה H7575, from רֹתֶם ‘broom-tree/retam shrub’; Swete LXX Ῥαθαμά). Initiates a long sequence of eighteen otherwise unmentioned wilderness encampments (Stations 15–32, vv. 18–35) spanning Israel’s thirty-eight years of wandering between Hazeroth/Paran (Num 12:16) and the final return to Kadesh in the Wilderness of Zin (v. 36; Num 20:1)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Rithmah and encamped at Rimmon-perez.",
+      "literary": "They set out from Rithmah and camped at Rimmon-perez.",
+      "dynamic": "They moved on from Rithmah and camped at Rimmon-perez.",
+      "exegetical_note": "Locked Station 16: Rimmon-perez (רִמֹּן פָּרֶץ H7428, ‘pomegranate of the breach’; Swete LXX Ῥεμμὼν Φάρες; override OSHB gloss spelling ‘Rimmon-parez’ to maintain exact Pentateuchal spelling lock). Attested only here and v. 20."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Rimmon-perez and encamped at Libnah.",
+      "literary": "They set out from Rimmon-perez and camped at Libnah.",
+      "dynamic": "They left Rimmon-perez and camped at Libnah.",
+      "exegetical_note": "Locked Station 17: Libnah (לִבְנָה H3841, ‘whiteness’ or ‘poplar’; Swete LXX Λεμωνά, reflecting a bilabial b/m interchange). Distinct from the lowland Judean city of Libnah in Josh 10:29; attested as a wilderness camp only here and v. 21."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Libnah and encamped at Rissah.",
+      "literary": "They set out from Libnah and camped at Rissah.",
+      "dynamic": "From Libnah they traveled on and camped at Rissah.",
+      "exegetical_note": "Locked Station 18: Rissah (רִסָּה H7446, possibly ‘dew/ruin’; Swete LXX Δεσσά, reflecting a resh/dalet graphic interchange). Attested only here and v. 22."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Rissah and encamped at Kehelathah.",
+      "literary": "They set out from Rissah and camped at Kehelathah.",
+      "dynamic": "They set out from Rissah and camped at Kehelathah.",
+      "exegetical_note": "OSHB OVERRIDE: בִּקְהֵלָתָה (קְהֵלָתָה H6954) prints common noun ‘assembly’; render proper place name Locked Station 19: Kehelathah (Swete LXX Μακελλάθ, assimilating the initial mem of Makheloth in v. 25). VERIFIED DSS: 4Q23 (4QLev-Numᵃ, DJD XII) is extant at v. 22 (4Q27 is lacunose at v. 22)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Kehelathah and encamped at Mount Shepher.",
+      "literary": "They set out from Kehelathah and camped at Mount Shepher.",
+      "dynamic": "They departed from Kehelathah and camped at Mount Shepher.",
+      "exegetical_note": "OSHB OVERRIDES: (1) מִקְּהֵלָתָה (H6954) prints ‘assembly’; (2) שָׁפֶר (H8234) prints ‘Shapper.’ Locked Station 20: Mount Shepher (הַר־שָׁפֶר H2022 + H8234, ‘mountain of beauty/fairness’; Swete LXX omits ‘Mount’ and reads simply εἰς Σάφαρ). VERIFIED DSS: 4Q27 (4QNumᵇ, DJD XII) is extant at v. 23 (4Q23 is lacunose at v. 23)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Mount Shepher and encamped at Haradah.",
+      "literary": "They set out from Mount Shepher and camped at Haradah.",
+      "dynamic": "They moved on from Mount Shepher and camped at Haradah.",
+      "exegetical_note": "OSHB OVERRIDE: שָׁפֶר (H8234) prints ‘Shapper.’ Locked Station 21: Haradah (חֲרָדָה H2732, ‘trembling/fear’; Swete LXX Χαραδάθ). Attested only here and v. 25. No verified Qumran manuscript is extant at v. 24."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Haradah and encamped at Makheloth.",
+      "literary": "They set out from Haradah and camped at Makheloth.",
+      "dynamic": "From Haradah they traveled on and camped at Makheloth.",
+      "exegetical_note": "OSHB OVERRIDE: בְּמַקְהֵלֹת (מַקְהֵלֹת H4722) prints ‘place of assembly’; render proper place name Locked Station 22: Makheloth (Swete LXX Μακηλώθ). VERIFIED DSS: Both 4Q27 (4QNumᵇ) and 4Q23 (4QLev-Numᵃ) are extant at v. 25."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Makheloth and encamped at Tahath.",
+      "literary": "They set out from Makheloth and camped at Tahath.",
+      "dynamic": "They left Makheloth and camped at Tahath.",
+      "exegetical_note": "OSHB OVERRIDE: מִמַּקְהֵלֹת (H4722) prints ‘place of assembly.’ Locked Station 23: Tahath (תַּחַת H8480, ‘station/below’; Swete LXX Κατάαθ). Attested as a desert encampment only here and v. 27. No verified Qumran manuscript is extant at vv. 26–27."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Tahath and encamped at Terah.",
+      "literary": "They set out from Tahath and camped at Terah.",
+      "dynamic": "They set out from Tahath and camped at Terah.",
+      "exegetical_note": "Locked Station 24: Terah (תֶּרַח H8646; override OSHB gloss spelling ‘Tarah’; Swete LXX Τάραθ, reflecting a final chet/tav graphic shift). Homonymous with Abraham’s father (Gen 11:24), attested as a wilderness camp only here and v. 28."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Terah and encamped at Mithkah.",
+      "literary": "They set out from Terah and camped at Mithkah.",
+      "dynamic": "From Terah they traveled on and camped at Mithkah.",
+      "exegetical_note": "Locked Station 25: Mithkah (מִתְקָה H4989, ‘sweetness,’ likely a sweet-water oasis contrasting with Marah ‘bitterness’ in v. 8; override OSHB spelling ‘Mithcah’; Swete LXX Ματεκκά). VERIFIED DSS: Both 4Q27 and 4Q23 are extant at v. 28."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Mithkah and encamped at Hashmonah.",
+      "literary": "They set out from Mithkah and camped at Hashmonah.",
+      "dynamic": "They moved on from Mithkah and camped at Hashmonah.",
+      "exegetical_note": "Locked Station 26: Hashmonah (חַשְׁמֹנָה H2832; Swete LXX Σελμωνά, assimilating toward Zalmonah in v. 41). Attested only here and v. 30. No verified Qumran manuscript is extant at vv. 29–30."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Hashmonah and encamped at Moseroth.",
+      "literary": "They set out from Hashmonah and camped at Moseroth.",
+      "dynamic": "They departed from Hashmonah and camped at Moseroth.",
+      "exegetical_note": "Locked Station 27: Moseroth (מֹסֵרוֹת H4149, fem. pl.; override OSHB gloss ‘Mosera’; Swete LXX Μασσουρώθ). Together with Stations 28–30 (Bene-jaakan, Hor-haggidgad, Jotbathah), these four sites reappear in Deut 10:6–7 in the reverse sequence (Beeroth Bene-jaakan → Moserah [where Aaron dies] → Gudgodah → Jotbathah), likely reflecting Israel’s back-and-forth transit through the Arabah/Kadesh corridor during the wandering years."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Moseroth and encamped at Bene-jaakan.",
+      "literary": "They set out from Moseroth and camped at Bene-jaakan.",
+      "dynamic": "They left Moseroth and camped at Bene-jaakan.",
+      "exegetical_note": "Locked Station 28: Bene-jaakan (בְּנֵי יַעֲקָן H1142, ‘wells/sons of Jaakan’; Swete LXX Βαναία; cf. Deut 10:6 ‘Beeroth Bene-jaakan’ and Horite clan Akan/Jaakan in Gen 36:27 / 1 Chr 1:42). VERIFIED DSS: Both 4Q27 and 4Q23 are extant at v. 31."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Bene-jaakan and encamped at Hor-haggidgad.",
+      "literary": "They set out from Bene-jaakan and camped at Hor-haggidgad.",
+      "dynamic": "They set out from Bene-jaakan and camped at Hor-haggidgad.",
+      "exegetical_note": "OSHB OVERRIDE: בְּחֹר הַגִּדְגָּד (H2735) prints ‘hollow; hollow of Gidgad’; render proper place name Locked Station 29: Hor-haggidgad (corresponding to Gudgodah in Deut 10:7). Swete LXX renders εἰς τὸ ὄρος Γαδγάδ (‘to Mount Gadgad’), reading הַר (‘mountain’) for חֹר (‘cavern/hollow’). No verified Qumran manuscript is extant at v. 32."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Hor-haggidgad and encamped at Jotbathah.",
+      "literary": "They set out from Hor-haggidgad and camped at Jotbathah.",
+      "dynamic": "They moved on from Hor-haggidgad and camped at Jotbathah.",
+      "exegetical_note": "OSHB OVERRIDE: בְּיָטְבָתָה (יׇטְבָתָה H3193) prints ‘pleasantness’; render proper place name Locked Station 30: Jotbathah (Swete LXX Σετεβάθα), described in Deut 10:7 as ‘a land with brooks of water’ (often identified with the oasis of Ein Yotvata in the southern Arabah). VERIFIED DSS: 4Q23 (4QLev-Numᵃ) is extant at vv. 33–34 (4Q27 is lacunose)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Jotbathah and encamped at Abronah.",
+      "literary": "They set out from Jotbathah and camped at Abronah.",
+      "dynamic": "From Jotbathah they traveled on and camped at Abronah.",
+      "exegetical_note": "OSHB OVERRIDE: מִיָּטְבָתָה (H3193) prints ‘pleasantness,’ and בְּעַבְרֹנָה (H5684) prints ‘Ebronah.’ Locked Station 31: Abronah (Swete LXX Σεβρωνά), situated near the northern tip of the Gulf of Aqaba just north of Ezion-geber. VERIFIED DSS: 4Q23 is extant at v. 34."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Abronah and encamped at Ezion-geber.",
+      "literary": "They set out from Abronah and camped at Ezion-geber.",
+      "dynamic": "They departed from Abronah and camped at Ezion-geber.",
+      "exegetical_note": "Locked Station 32: Ezion-geber (עֶצְיוֹן גָּבֶר H6100; Swete LXX Γεσσιὼν Γάβερ), located at the head of the Gulf of Aqaba (cf. Deut 2:8; later Solomon’s Red Sea port in 1 Kgs 9:26). No verified Qumran manuscript is extant at vv. 35–44."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Ezion-geber and encamped in [the] Wilderness of Zin, that [is], Kadesh.",
+      "literary": "They set out from Ezion-geber and camped in the Wilderness of Zin, that is, Kadesh.",
+      "dynamic": "They set out from Ezion-geber and camped in the Wilderness of Zin, that is, at Kadesh.",
+      "exegetical_note": "OSHB OVERRIDES: (1) בְמִדְבַּר (H4057) prints ‘mouth’; (2) קָדֵשׁ (H6946) prints ‘sacred.’ Locked Station 33: Wilderness of Zin, that is, Kadesh (matching Num 20:1). Note the Pentateuchal Qere Perpetuum הִוא (written consonants הוא, pointed feminine singular הִוא, H1931) functioning as copula ‘that is’ (agreeing with feminine Kadesh). MAJOR SWETE LXX TEXT-CRITICAL PLUS (EXTRA 43RD STATION): Swete LXX inserts an additional station here—καὶ ἀπῆραν ἐκ Γεσσιὼν Γάβερ καὶ παρενέβαλον ἐν τῇ ἐρήμῳ Σείν· καὶ ἀπῆραν ἐκ τῆς ἐρήμου Σεὶν καὶ παρενέβαλον εἰς τὴν ἔρημον Φαράν, αὕτη ἐστὶν Καδής (‘and they set out from Ezion-geber and camped in the wilderness of Zin; and they set out from the wilderness of Zin and camped in the wilderness of Paran, that is Kadesh’)—explicitly harmonizing the Numbers 33 itinerary with Num 13:26 (where Kadesh lies in the Wilderness of Paran). Both 4Q27 and 4Q23 are lacunose at v. 36."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And they set-out from Kadesh and encamped at Hor the mountain, at [the] edge of [the] land of Edom.",
+      "literary": "They set out from Kadesh and camped at Mount Hor, on the edge of the land of Edom.",
+      "dynamic": "They left Kadesh and camped at Mount Hor, on the border of the land of Edom.",
+      "exegetical_note": "OSHB OVERRIDE: מִקָּדֵשׁ (H6946) prints ‘sacred.’ Locked Station 34: Mount Hor (הֹר הָהָר H2023 + H2022, lit. ‘Hor the mountain’; Swete LXX Ὣρ τὸ ὄρος, matching Num 20:22–23). Situated בִּקְצֵה אֶרֶץ אֱדוֹם (‘at the edge/border of the land of Edom’; Swete LXX πλησίον γῆς Ἐδώμ ‘near the land of Edom’), wholly distinct from the northern Mediterranean headland Mount Hor in Num 34:7–8!"
+    },
+    {
+      "verse": 38,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And Aaron the priest went-up to Hor the mountain at [the] mouth [command] of YHWH and died there, in [the] fortieth year of [the] going-out of [the] sons of Israel from [the] land of Egypt, in the fifth month, on [the] first [day] of the month.",
+      "literary": "And Aaron the priest went up Mount Hor at the command of Yahweh and died there, in the fortieth year after the people of Israel had come out of the land of Egypt, on the first day of the fifth month.",
+      "dynamic": "At Yahweh’s command, Aaron the priest climbed Mount Hor and died there on the first day of the fifth month, in the fortieth year after the Israelites had come out of the land of Egypt.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (H5921) prints ‘forasmuch as’; עַל־פִּי יְהוָה = ‘at the command of Yahweh’ (cf. v. 2; Swete LXX διὰ προστάγματος Κυρίου). Fourth of 5× H3068 tokens in ch. 33. Uniquely among all Pentateuchal texts, this verse supplies the exact calendar date of Aaron’s death (Year 40, Month 5 [Av], Day 1—six months prior to Moses’s Deuteronomy address on Month 11, Day 1 in Deut 1:3; cf. Num 20:23–29). Note Swete LXX omits the phrase אֶל־הֹר הָהָר (‘to Mount Hor’) here, leaving ‘went up’ absolute."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "NUM-33-P1",
+      "is_poetry": false,
+      "analytical": "And Aaron [was] a son of one hundred and twenty-three years at his death on Hor the mountain.",
+      "literary": "Aaron was one hundred and twenty-three years old when he died on Mount Hor.",
+      "dynamic": "Aaron was one hundred twenty-three years old when he died on Mount Hor.",
+      "exegetical_note": "Hebrew age idiom בֶּן־שָׁלֹשׁ וְעֶשְׂרִים וּמְאַת שָׁנָה (lit. ‘a son of three and twenty and a hundred year[s],’ ascending order of digits; Swete LXX τριῶν καὶ εἴκοσι καὶ ἑκατὸν ἐτῶν). Aaron’s lifespan of 123 years harmonizes exactly with Exod 7:7 (Aaron was 83 and Moses 80 when they spoke to Pharaoh) plus the 40 wilderness years (v. 38; cf. Moses dying at 120 in Deut 34:7)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "NUM-33-P2",
+      "is_poetry": false,
+      "analytical": "And the Canaanite, king of Arad—and he [was] dwelling in the Negeb in [the] land of Canaan—heard of [the] coming of [the] sons of Israel.",
+      "literary": "Now the Canaanite, the king of Arad, who lived in the Negeb in the land of Canaan, heard of the coming of the people of Israel.",
+      "dynamic": "At that time the Canaanite king of Arad, who lived in the Negeb in the land of Canaan, heard that the Israelites were approaching.",
+      "exegetical_note": "WLC opens the second Masoretic paragraph break of Numbers 33 (v. 40). OSHB OVERRIDE: כְּנָעַן (H3667) prints ‘merchant; s’; render ‘Canaan.’ Circumstantial nominal clause וְהוּא־יֹשֵׁב בַּנֶּגֶב (‘who was dwelling in the Negeb,’ נֶגֶב H5045, Israel’s southern semi-arid steppe) recapitulates the opening notice of Num 21:1 immediately following Aaron’s death at Mount Hor—leaving the actual battle and Hormah vow implicit. Note Swete LXX omits בַּנֶּגֶב (‘in the Negeb’), reading simply κατῴκει ἐν γῇ Χανάαν (‘dwelt in the land of Canaan’). No verified Qumran manuscript is extant at v. 40."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "NUM-33-P2",
+      "is_poetry": false,
+      "analytical": "And they set-out from Hor the mountain and encamped at Zalmonah.",
+      "literary": "And they set out from Mount Hor and camped at Zalmonah.",
+      "dynamic": "Then the Israelites set out from Mount Hor and camped at Zalmonah.",
+      "exegetical_note": "Locked Station 35: Zalmonah (צַלְמֹנָה H6758, attested only here and v. 42; Swete LXX Σελμωνά), marking Israel’s southward detour around Edom (Num 21:4) on the route up the eastern side of the Arabah."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "NUM-33-P2",
+      "is_poetry": false,
+      "analytical": "And they set-out from Zalmonah and encamped at Punon.",
+      "literary": "They set out from Zalmonah and camped at Punon.",
+      "dynamic": "From Zalmonah they traveled on and camped at Punon.",
+      "exegetical_note": "Locked Station 36: Punon (פּוּנֹן H6325, attested only here and v. 43; Swete LXX Φεινώ), widely identified with Khirbet Feinan in the eastern Wadi Arabah, an ancient Edomite copper-smelting center (cf. Edomite clan Pinon in Gen 36:41)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "NUM-33-P2",
+      "is_poetry": false,
+      "analytical": "And they set-out from Punon and encamped at Oboth.",
+      "literary": "They set out from Punon and camped at Oboth.",
+      "dynamic": "They moved on from Punon and camped at Oboth.",
+      "exegetical_note": "OSHB OVERRIDE: בְּאֹבֹת (אֹבֹת H88) prints ‘water-skins’; render proper place name Locked Station 37: Oboth (Swete LXX Σωβώθ, matching Num 21:10–11, where the narrative itinerary rejoins the Numbers 33 station list)."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "NUM-33-P2",
+      "is_poetry": false,
+      "analytical": "And they set-out from Oboth and encamped at Iye-abarim, in [the] border of Moab.",
+      "literary": "They set out from Oboth and camped at Iye-abarim, on the border of Moab.",
+      "dynamic": "They left Oboth and camped at Iye-abarim, on the border of Moab.",
+      "exegetical_note": "OSHB OVERRIDE: מֵאֹבֹת (H88) prints ‘water-skins.’ Locked Station 38: Iye-abarim (עִיֵּי הָעֲבָרִים H5863, ‘ruins/heaps of Abarim,’ matching Num 21:11; Swete LXX splits the compound into ἐν Γαί, ἐν τῷ πέρα ‘at Gai, in the region beyond’). Positioned בִּגְבוּל מוֹאָב (‘on the border of Moab,’ H1366 + H4124)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "NUM-33-P2",
+      "is_poetry": false,
+      "analytical": "And they set-out from Iim and encamped at Dibon-gad.",
+      "literary": "They set out from Iim and camped at Dibon-gad.",
+      "dynamic": "They departed from Iim and camped at Dibon-gad.",
+      "exegetical_note": "OSHB OVERRIDE: גָּד (H1410) prints Latin ‘fortunatus.’ Notice MT shortens Station 38 ‘Iye-abarim’ (v. 44) to Iim (עִיִּים H5864, ‘ruins’; Swete LXX Γαί). Locked Station 39: Dibon-gad (דִּיבֹן גָּד H1769 + H1410; Swete LXX Δαιβὼν Γάδ), modern Dhiban north of the Arnon—later rebuilt by the tribe of Gad (Num 32:34) and famous as the royal capital of King Mesha of Moab. VERIFIED DSS: 4Q27 (4QNumᵇ) is extant at v. 45."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "NUM-33-P2",
+      "is_poetry": false,
+      "analytical": "And they set-out from Dibon-gad and encamped at Almon-diblathaim.",
+      "literary": "They set out from Dibon-gad and camped at Almon-diblathaim.",
+      "dynamic": "They set out from Dibon-gad and camped at Almon-diblathaim.",
+      "exegetical_note": "OSHB OVERRIDES: (1) גָּד (H1410) prints ‘fortunatus’; (2) עַלְמֹן דִּבְלָתָיְמָה (H5963) prints misspelled ‘Almondilathaim.’ Locked Station 40: Almon-diblathaim (with frozen directional -ah suffix retained in v. 47; Swete LXX Γελμὼν Δεβλαθάιμ; cf. Beth-diblathaim in Jer 48:22 and the Mesha Stele). No verified Qumran manuscript is extant at v. 46."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "NUM-33-P2",
+      "is_poetry": false,
+      "analytical": "And they set-out from Almon-diblathaim and encamped in [the] Mountains of Abarim, before Nebo.",
+      "literary": "They set out from Almon-diblathaim and camped in the Mountains of Abarim, before Nebo.",
+      "dynamic": "They moved on from Almon-diblathaim and camped in the Mountains of Abarim, near Mount Nebo.",
+      "exegetical_note": "OSHB OVERRIDE: עַלְמֹן דִּבְלָתָיְמָה (H5963) prints misspelled ‘Almondilathaim.’ Locked Station 41: Mountains of Abarim (הָרֵי הָעֲבָרִים H2022 + H5682, ‘mountains of the regions beyond’; Swete LXX τὰ ὄρη τὰ Ἀβαρεὶμ ἀπέναντι Ναβαύ), facing Nebo (נְבוֹ H5015, the range overlooking the Jordan Valley where Moses later views Canaan and dies; cf. Num 27:12; Deut 32:49; 34:1). VERIFIED DSS: Both 4Q27 (4QNumᵇ, vv. 47–48) and 2Q7 (2QNumᵇ, DJD III, vv. 47–53) are extant at v. 47."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "NUM-33-P2",
+      "is_poetry": false,
+      "analytical": "And they set-out from [the] Mountains of Abarim and encamped in [the] plains [steppes] of Moab, by [the] Jordan [at] Jericho.",
+      "literary": "They set out from the Mountains of Abarim and camped on the plains of Moab by the Jordan at Jericho.",
+      "dynamic": "They departed from the Mountains of Abarim and camped on the plains of Moab beside the Jordan River across from Jericho.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (H5921) prints ‘forasmuch as.’ Locked Station 42 (final wilderness encampment): Plains of Moab (עַרְבֹת מוֹאָב H6160 + H4124, arid steppes east of the lower Jordan; Swete LXX translates עַרְבֹת as δυσμῶν ‘west’ by association with עֶרֶב ‘evening/west,’ reading ἐπὶ δυσμῶν Μωάβ). Construct יַרְדֵּן יְרֵחוֹ (‘Jordan of Jericho,’ H3383 + H3405; Swete LXX τοῦ Ἰορδάνου κατὰ Ἰερειχώ) denotes the stretch of the Jordan opposite Jericho (cf. Num 22:1; 26:3, 63; 36:13). VERIFIED DSS: 4Q27 is extant at v. 48."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "NUM-33-P2",
+      "is_poetry": false,
+      "analytical": "And they encamped by the Jordan from Beth-jeshimoth as-far-as Abel-shittim, in [the] plains [steppes] of Moab.",
+      "literary": "They camped by the Jordan from Beth-jeshimoth as far as Abel-shittim on the plains of Moab.",
+      "dynamic": "Their camp stretched along the Jordan from Beth-jeshimoth as far as Abel-shittim on the plains of Moab.",
+      "exegetical_note": "OSHB OVERRIDES: (1) עַל (H5921) prints ‘forasmuch as’; (2) בֵּית הַיְשִׁמֹת (H1020) prints ‘place of the desert’; (3) אָבֵל הַשִּׁטִּים (H63) prints ‘meadow; acacia-meadow.’ Specifies the northern-to-southern span (roughly 10 km) of Israel’s final staging camp on the Plains of Moab—from Beth-jeshimoth (near the northeast shore of the Dead Sea; Swete LXX Αἱσιμώθ) to Abel-shittim (full form of Shittim in Num 25:1 and Josh 2:1; Swete LXX Βελσά). Completes the 42-station wilderness log. VERIFIED DSS: 2Q7 (2QNumᵇ, DJD III) is extant at v. 49 (4Q27 and 4Q23 are lacunose at v. 49)."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "NUM-33-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses in [the] plains [steppes] of Moab, by [the] Jordan [at] Jericho, saying:",
+      "literary": "Then Yahweh spoke to Moses on the plains of Moab by the Jordan at Jericho:",
+      "dynamic": "On the plains of Moab by the Jordan River across from Jericho, Yahweh spoke to Moses:",
+      "exegetical_note": "WLC opens the third and final Masoretic paragraph break of Numbers 33 (v. 50), pivoting from the backward-looking wilderness log (vv. 1–49) to the forward-looking conquest mandate (vv. 50–56) that frames the final chapters of Numbers (33:50–36:13). OSHB OVERRIDE: עַל (H5921) prints ‘forasmuch as.’ Fifth and final H3068 (יְהוָה) token in ch. 33. VERIFIED DSS: 4Q27 (vv. 50–52) is extant at v. 50."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "NUM-33-P3",
+      "is_poetry": false,
+      "analytical": "“Speak to [the] sons of Israel, and you shall say to them: When you [are] crossing-over the Jordan into [the] land of Canaan,",
+      "literary": "“Speak to the people of Israel and say to them: When you cross the Jordan into the land of Canaan,",
+      "dynamic": "“Speak to the Israelites and tell them: When you cross the Jordan River into the land of Canaan,",
+      "exegetical_note": "OSHB OVERRIDE: כְּנָעַן (H3667) prints ‘merchant; s’; render ‘Canaan.’ Temporal כִּי + 2mp pronoun + Qal active participle אַתֶּם עֹבְרִים (‘when you are about to cross over,’ עָבַר H5674; Swete LXX Ὑμεῖς διαβαίνετε) marks imminent transition across the Jordan into the promised land. Opens Yahweh’s direct speech block spanning vv. 51–56. VERIFIED DSS: Both 4Q27 and 2Q7 are extant at v. 51."
+    },
+    {
+      "verse": 52,
+      "pericope_id": "NUM-33-P3",
+      "is_poetry": false,
+      "analytical": "then you shall drive-out [dispossess] all [the] inhabitants of the land from before you, and you shall destroy all their figured-stones, and all their images of cast-metal you shall destroy, and all their high-places you shall demolish;",
+      "literary": "you shall drive out all the inhabitants of the land ahead of you, destroy all their figured stones, destroy all their cast metal images, and demolish all their high places.",
+      "dynamic": "you must drive out all the inhabitants of the land ahead of you. Destroy all their carved stones, destroy all their cast metal idols, and demolish all their hilltop shrines.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE & LEXICAL LOCKS: (1) מַסֵּכֹתָם (מַסֵּכָה H4541) prints homograph H4541b ‘woven stuff; web’—override strictly to H4541a ‘cast metal / molten [images]’ (BDB H4541a; Swete LXX τὰ εἴδωλα τὰ χωνευτὰ αὐτῶν ‘their molten idols’)! (2) צַלְמֵי (צֶלֶם H6754, locked ‘image’) is the SOLE occurrence of צֶלֶם in the entire book of Numbers (contrasting starkly with humanity created as God’s living ‘image’ in Gen 1:26–27!). (3) מַשְׂכִּיֹּתָם (מַשְׂכִּית H4906, ‘figured/carved stones,’ cf. Lev 26:1; Swete LXX renders τὰς σκοπιὰς αὐτῶν ‘their watchtowers/lookout-posts,’ deriving from שָׂכָה ‘look’). (4) בָּמֹתָם (בָּמָה H1116, ‘high places / hilltop cult shrines’; Swete LXX τὰς στήλας αὐτῶν ‘their pillars’). Notice Hiphil וְהוֹרַשְׁתֶּם (יָרַשׁ H3423, ‘dispossess/drive out’; rendered more harshly by Swete LXX ἀπολεῖτε ‘destroy’) followed by three escalating destruction verbs: Piel אִבַּדְתֶּם … תְּאַבֵּדוּ (אָבַד H6) and Hiphil תַּשְׁמִידוּ (שָׁמַד H8045). VERIFIED DSS: All three extant ch. 33 Qumran witnesses—4Q27 (vv. 50–52), 4Q23 (vv. 52–54), and 2Q7 (vv. 47–53)—overlap at v. 52!"
+    },
+    {
+      "verse": 53,
+      "pericope_id": "NUM-33-P3",
+      "is_poetry": false,
+      "analytical": "and you shall take-possession-of the land and dwell in it, for to you I have given the land to possess it.",
+      "literary": "You shall take possession of the land and settle in it, for I have given the land to you to possess.",
+      "dynamic": "Take possession of the land and settle in it, for I have given this land to you to possess.",
+      "exegetical_note": "Lexical shift of Hiphil וְהוֹרַשְׁתֶּם (יָרַשׁ H3423): with a human object in v. 52 it means ‘dispossess / drive out,’ whereas here with territorial object אֶת־הָאָרֶץ it means ‘take possession of [the land]’ (echoed by Qal infinitive construct לָרֶשֶׁת אֹתָהּ ‘to possess it’; Swete LXX harmonizes v. 53 to v. 52 by reading ἀπολεῖτε πάντας τοὺς κατοικοῦντας τὴν γῆν ‘you shall destroy all the inhabitants of the land’). The covenantal gift formula כִּי לָכֶם נָתַתִּי אֶת־הָאָרֶץ (Qal qatal 1cs of נָתַן H5414, prophetic/grant perfect ‘I have given’) grounds Israel’s tenure in Yahweh’s sovereign deed. VERIFIED DSS: Both 4Q23 (vv. 52–54) and 2Q7 (vv. 47–53) are extant at v. 53 (4Q27 is lacunose in vv. 53–56)."
+    },
+    {
+      "verse": 54,
+      "pericope_id": "NUM-33-P3",
+      "is_poetry": false,
+      "analytical": "And you shall inherit [divide-as-inheritance] the land by lot according-to your clans: to the large [clan] you [pl.] shall increase its inheritance, and to the small [clan] you [sg.] shall decrease its inheritance; wherever the lot goes-out for him, his it shall be; according-to [the] tribes of your fathers you shall inherit.",
+      "literary": "You shall apportion the land by lot among your clans: to a larger group you shall give a larger inheritance, and to a smaller group you shall give a smaller inheritance; wherever the lot falls for any one of them, that shall be theirs. You shall inherit according to the tribes of your ancestors.",
+      "dynamic": "You must divide the land by casting lots among your clans. Give a larger inheritance to a larger group and a smaller inheritance to a smaller group. Wherever the lot falls for each group, that territory will belong to them. You will receive your inheritance according to your ancestral tribes.",
+      "exegetical_note": "OSHB OVERRIDE: לָרַב (רַב H7227) prints ‘chief’; render ‘to the large [group],’ antonym of לַמְעַט (H4592, ‘to the small’). Directly echoes the proportional lot-allotment statute of Num 26:54–56 (locked נַחֲלָה H5159, גּוֹרָל H1486, מִשְׁפָּחָה H4940, מַטֶּה H4294): lot determines location, while population determines size. Notice the subtle MT number shift from 2mp תַּרְבּוּ (‘you [pl.] shall increase’) to 2ms תַּמְעִיט (‘you [sg.] shall decrease,’ matching 26:54; smoothed to 2mp in SP תמעיטו and Swete LXX πληθυνεῖτε … ἐλαττώσετε), and note Swete LXX renders הַגּוֹרָל (‘the lot’) in the second clause as τὸ ὄνομα αὐτοῦ (‘his name’). VERIFIED DSS: 4Q23 (vv. 52–54) is extant at v. 54 (no Qumran scroll is extant at vv. 55–56)."
+    },
+    {
+      "verse": 55,
+      "pericope_id": "NUM-33-P3",
+      "is_poetry": false,
+      "analytical": "But if you do not drive-out [the] inhabitants of the land from before you, then it shall be [that] those whom you leave-over from them [shall become] barbs in your eyes and thorns in your sides, and they shall harass [be-hostile-to] you upon the land in which you [are] dwelling.",
+      "literary": "But if you do not drive out the inhabitants of the land ahead of you, those whom you allow to remain will become barbs in your eyes and thorns in your sides, and they will harass you in the land where you live.",
+      "dynamic": "However, if you fail to drive out the inhabitants of the land ahead of you, those you allow to remain will become like barbs in your eyes and thorns in your sides. They will constantly harass you in the land where you settle.",
+      "exegetical_note": "FOUR OSHB OVERRIDES & OT HAPAX: (1) שֵׂךְ (לְשִׂכִּים H7899, ‘barbs/pricks/splinters’; Swete LXX σκόλοπες) is an OT HAPAX LEGOMENON, paired with rare צָנִין (וְלִצְנִינִם H6796, ‘thorns,’ occurring only here and Josh 23:13; Swete LXX βολίδες ‘darts/missiles’); (2) בְּעֵינֵיכֶם (עַיִן H5869) prints ‘spring’—render ‘in your eyes’ (contrast v. 9#8); (3) וְצָרֲרוּ (צָרַר H6887b, ‘harass / show hostility to’; Swete LXX ἐχθρεύσουσιν) prints homograph H6887a ‘confine; bind; besiege’ (matching Num 25:17–18); (4) עַל (H5921) prints ‘forasmuch as.’ Directly anticipates the cycle of syncretism and oppression in Judg 2:1–3. No verified Qumran manuscript is extant at vv. 55–56."
+    },
+    {
+      "verse": 56,
+      "pericope_id": "NUM-33-P3",
+      "is_poetry": false,
+      "analytical": "And it shall be [that] just as I planned [intended] to do to them, I will do to you.”",
+      "literary": "And what I planned to do to them, I will do to you.”",
+      "dynamic": "And I will do to you the very thing I planned to do to them.”",
+      "exegetical_note": "OSHB OVERRIDE: Piel qatal 1cs דִּמִּיתִי (דָּמָה H1819) prints Qal gloss ‘be like; resemble’; in Piel with infinitive לַעֲשׂוֹת it means ‘plan, intend, purpose’ (BDB H1819 Piel 2; Swete LXX καθότι διεγνώκειν ‘just as I had resolved’; cf. 2 Sam 21:5; Isa 14:24). This solemn covenant warning—that Israel faces the same dispossession and exile as the Canaanites if it embraces their idolatry (cf. Lev 18:28; 20:22)—closes Yahweh’s direct speech begun in v. 51."
+    }
+  ]
+}

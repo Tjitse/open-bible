@@ -1,0 +1,500 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 3,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-03-P1",
+      "title": "The Sons of Aaron",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "NUM-03-P2",
+      "title": "The Duties of the Levites",
+      "start_verse": 5,
+      "end_verse": 10
+    },
+    {
+      "id": "NUM-03-P3",
+      "title": "The Levites Taken in Place of the Firstborn",
+      "start_verse": 11,
+      "end_verse": 13
+    },
+    {
+      "id": "NUM-03-P4",
+      "title": "The Census and Encampment of the Levites",
+      "start_verse": 14,
+      "end_verse": 39
+    },
+    {
+      "id": "NUM-03-P5",
+      "title": "The Census and Redemption of Israel’s Firstborn",
+      "start_verse": 40,
+      "end_verse": 51
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-03-P1",
+      "is_poetry": false,
+      "analytical": "Now these [are] [the] generations [account] of Aaron and Moses on [the] day YHWH spoke with Moses on Mount Sinai.",
+      "literary": "Now these are the generations of Aaron and Moses at the time when Yahweh spoke with Moses on Mount Sinai.",
+      "dynamic": "This is the family record of Aaron and Moses at the time when Yahweh spoke with Moses on Mount Sinai.",
+      "exegetical_note": "WLC opens Numbers 3 with a paragraph start and the final תּוֹלְדֹת (H8435, ‘generations / account’) heading in the Torah (cf. Gen 2:4; 5:1; 37:2; Swete LXX αἱ γενέσεις), naming Aaron before Moses because vv. 2–4 focus on Aaron’s priestly succession (Moses’s sons Gershom and Eliezer are not listed here, being non-priestly Levites). Note אֶת־מֹשֶׁה uses preposition אֵת (H854, ‘with’), not the accusative marker. CHAPTER AUDIT: Numbers 3 contains 51 prose verses (0 poetic), 599 WLC tokens, strictly 16× H3068 (יְהוָה at vv. 1, 4 [2×], 5, 11, 13, 14, 16, 39, 40, 41, 42, 44, 45, 51 [2×]), 0× H430 (אֱלֹהִים), 0 Masoretic Ketiv/Qere pairs, 6 WLC paragraph starts (vv. 1, 5, 11, 14, 40, 44), and one famous Masoretic puncta extraordinaria word at v. 39 (וְׄאַׄהֲׄרֹׄןׄ). VERIFIED QUMRAN DSS BOUNDS FOR NUMBERS 3: 4QLev-Numᵃ (4Q23, DJD XII, Proto-MT) is extant ONLY at 3:3–16, 18–19, 51; 2QNumᵃ (2Q6, DJD III) is extant ONLY at 3:38–41, 51; 4QLXXNum (4Q121 / Rahlfs 803, DJD IX) is extant ONLY at 3:39?, 40–43, 50–51; 4QNumᵇ (4Q27) is completely lacunose across Numbers 3–4 (beginning only at 11:31)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-03-P1",
+      "is_poetry": false,
+      "analytical": "And these [are] [the] names of [the] sons of Aaron: the firstborn, Nadab, and Abihu, Eleazar, and Ithamar.",
+      "literary": "These are the names of the sons of Aaron: Nadab the firstborn, and Abihu, Eleazar, and Ithamar.",
+      "dynamic": "The names of Aaron’s sons were Nadab the firstborn, Abihu, Eleazar, and Ithamar.",
+      "exegetical_note": "Standard priestly genealogy matching Exod 6:23; 28:1. Notice the inverted apposition הַבְּכוֹר נָדָב (‘the firstborn, Nadab’; Swete LXX πρωτότοκος Ναδάβ), highlighting the tragic irony that both the firstborn and the second son died childless (v. 4), shifting priestly succession to Eleazar and Ithamar."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-03-P1",
+      "is_poetry": false,
+      "analytical": "These [are] [the] names of [the] sons of Aaron, the anointed priests, whose hand he filled [whom he ordained] to serve-as-priests.",
+      "literary": "These are the names of the sons of Aaron, the anointed priests, who were ordained to serve as priests.",
+      "dynamic": "These were the names of Aaron’s sons, the anointed priests who were ordained to serve in the priesthood.",
+      "exegetical_note": "The priestly ordination idiom אֲשֶׁר־מִלֵּא יָדָם (literally ‘whose hand he filled’; Piel Qatal 3ms of מָלֵא H4390 with implied agent Moses, or impersonal passive ‘who were ordained,’ harmonized with Exod 28:41; 29:9; Lev 8:33) refers to placing the inaugural sacrifice portions into the priests’ hands (Swete LXX plural οὓς ἐτελείωσαν τὰς χεῖρας αὐτῶν ‘whose hands they consecrated’). 4QLev-Numᵃ (4Q23) begins its extant coverage of chapter 3 here (3:3–16)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-03-P1",
+      "is_poetry": false,
+      "analytical": "But Nadab and Abihu died before [the face of] YHWH when they brought-near unauthorized [strange] fire before [the face of] YHWH in [the] wilderness of Sinai, and sons were not to them. So Eleazar and Ithamar served-as-priests in [the] presence [lifetime] of Aaron their father.",
+      "literary": "But Nadab and Abihu died before Yahweh when they offered unauthorized fire before Yahweh in the wilderness of Sinai, and they had no children. So Eleazar and Ithamar served as priests during the lifetime of Aaron their father.",
+      "dynamic": "However, Nadab and Abihu died before Yahweh when they presented unauthorized fire before Yahweh in the wilderness of Sinai, and they left no children. So Eleazar and Ithamar served as priests alongside their father Aaron during his lifetime.",
+      "exegetical_note": "Summarizes the catastrophe of Lev 10:1–2; locked phrase אֵשׁ זָרָה (H784 + H2114, ‘unauthorized fire’; Swete LXX πῦρ ἀλλότριον) matches Lev 10:1 exactly. Both H3068 tokens (לִפְנֵי יְהוָה twice) are retained in all three tiers. Override automated OSHB gloss ‘mouth’ on בְּמִדְבַּר (H4057a, ‘in the wilderness’). Idiom עַל־פְּנֵי אַהֲרֹן אֲבִיהֶם (literally ‘before the face of Aaron their father’; Swete LXX μετ᾽ Ἀαρών ‘with Aaron’) denotes serving under his supervision during his lifetime (cf. Gen 11:28)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-03-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Yahweh spoke to Moses, saying:",
+      "dynamic": "Then Yahweh spoke to Moses and said:",
+      "exegetical_note": "WLC paragraph start opening the commissioning of the Levites (vv. 5–10). Standard five-token divine speech formula (וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹר; Swete LXX Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-03-P2",
+      "is_poetry": false,
+      "analytical": "“Bring-near the tribe of Levi and make it stand before [the face of] Aaron the priest, that they may minister-to him.",
+      "literary": "“Bring the tribe of Levi near, and present them before Aaron the priest, so that they may assist him.",
+      "dynamic": "“Bring the tribe of Levi forward and present them to Aaron the priest so that they may serve as his assistants.",
+      "exegetical_note": "Hiphil imperative הַקְרֵב (H7126, ‘bring near / present’) uses sacrificial presentation vocabulary for dedicating the Levites (cf. Num 8:9–11; Swete LXX Λάβε ‘take’). Locked term מַטֵּה (H4294) denotes ‘tribe’ across all 35× in Num 1–12 (overriding automated gloss ‘staff; rod’). Note the grammatical shift from collective singular אֹתוֹ (‘it,’ referring to the tribe) to plural Weqatal וְשֵׁרְתוּ (‘and they shall minister to’; Piel of שָׁרַת H8334, Swete LXX λειτουργήσουσιν)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-03-P2",
+      "is_poetry": false,
+      "analytical": "And they shall keep his guard-duty [charge] and [the] guard-duty [charge] of all the congregation before [the] tent of meeting, to perform [the] service [work] of the dwelling-place [tabernacle].",
+      "literary": "They shall perform duties for him and for the whole congregation before the tent of meeting, doing the service of the tabernacle.",
+      "dynamic": "They will carry out guard duties for him and for the entire community in front of the tent of meeting, performing the work of the tabernacle.",
+      "exegetical_note": "Introduces the foundational Levitical triad שָׁמַר מִשְׁמֶרֶת (‘keep guard duty / perform duties,’ H8104 + H4931) and עָבַד עֲבֹדָה (‘perform service / work,’ H5647 + H5656), echoing the Eden mandate of Gen 2:15 (לְעָבְדָהּ וּלְשָׁמְרָהּ). Locked phrases הָעֵדָה (‘congregation’ OAV/OLV, ‘community’ ODV), אֹהֶל מוֹעֵד (‘tent of meeting’; Swete LXX σκηνῆς τοῦ μαρτυρίου), and הַמִּשְׁכָּן (‘tabernacle’). Swete LXX harmonizes כָּל־הָעֵדָה to τῶν υἱῶν Ἰσραήλ (‘of the sons of Israel’), anticipating v. 8."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-03-P2",
+      "is_poetry": false,
+      "analytical": "And they shall keep [guard] all [the] furnishings [vessels] of [the] tent of meeting and [the] guard-duty [charge] of [the] sons of Israel, to perform [the] service [work] of the dwelling-place [tabernacle].",
+      "literary": "They shall guard all the furnishings of the tent of meeting, and keep the guard duty of the people of Israel, doing the service of the tabernacle.",
+      "dynamic": "They will take care of all the furnishings of the tent of meeting and fulfill the Israelites’ sanctuary duties by doing the work of the tabernacle.",
+      "exegetical_note": "Extends v. 7 by specifying כְּלֵי אֹהֶל מוֹעֵד (H3627, ‘furnishings / utensils of the tent of meeting’; Swete LXX πάντα τὰ σκεύη) and explicitly describing the Levites as carrying out the cultic obligation of the Israelites (מִשְׁמֶרֶת בְּנֵי יִשְׂרָאֵל) on their behalf."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-03-P2",
+      "is_poetry": false,
+      "analytical": "And you shall give the Levites to Aaron and to his sons; wholly given [lit. given, given] [are] they to him from [among] [the] sons of Israel.",
+      "literary": "You shall give the Levites to Aaron and his sons; they are wholly given to him from among the people of Israel.",
+      "dynamic": "You are to assign the Levites to Aaron and his sons; they are dedicated completely to him from among the Israelites.",
+      "exegetical_note": "The emphatic reduplicated Qal passive participle נְתוּנִם נְתוּנִם (H5414, literally ‘given, given,’ i.e., ‘wholly given / dedicated as a gift’; echoed in Num 8:16, 19 and prefiguring the post-exilic Nethinim temple servants of Ezra–Nehemiah) underscores permanent donation to sanctuary ministry. Swete LXX renders δεδομένοι δόμα οὗτοί μοί εἰσιν (‘given as a gift, these are to me,’ reading לִי ‘to me’ instead of MT לוֹ ‘to him [Aaron]’) and adds τοῖς ἱερεῦσιν (‘the priests’) after ‘his sons.’"
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-03-P2",
+      "is_poetry": false,
+      "analytical": "And Aaron and his sons you shall appoint, and they shall keep their priesthood; and the outsider [unauthorized-person] who draws-near shall be put-to-death.”",
+      "literary": "And you shall appoint Aaron and his sons, and they shall guard their priesthood; and any outsider who comes near shall be put to death.”",
+      "dynamic": "Appoint Aaron and his sons to guard their priestly office; any unauthorized person who encroaches on it must be put to death.”",
+      "exegetical_note": "Establishes the strict boundary between the Aaronite priesthood (כְּהֻנָּה, H3550) and both non-priestly Levites and lay Israelites: the fronted object וְאֶת־אַהֲרֹן וְאֶת־בָּנָיו emphasizes exclusive priestly appointment (תִּפְקֹד, H6485), while הַזָּר הַקָּרֵב יוּמָת (H2114 + H7126 + Hophal of H4191, matching Num 1:51; 3:38) warns against lethal encroachment. Swete LXX inserts a notable explanatory plus: ἐπὶ τῆς σκηνῆς τοῦ μαρτυρίου (‘over the tent of testimony’) after καταστήσεις and καὶ πάντα τὰ κατὰ τὸν βωμὸν καὶ ἔσω τοῦ καταπετάσματος (‘and everything concerning the altar and inside the curtain’) after τὴν ἱερατίαν αὐτῶν."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-03-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Yahweh spoke to Moses, saying:",
+      "dynamic": "Yahweh spoke again to Moses and said:",
+      "exegetical_note": "WLC paragraph start introducing the theological rationale for claiming the Levites in substitution for Israel’s firstborn (vv. 11–13)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-03-P3",
+      "is_poetry": false,
+      "analytical": "“And I—behold, I have taken the Levites from [the] midst of [the] sons of Israel instead-of every firstborn, [the] first-opener of a womb among [the] sons of Israel; and the Levites shall be mine.",
+      "literary": "“See, I myself have taken the Levites from among the people of Israel instead of every firstborn who opens the womb among the people of Israel. The Levites shall belong to me,",
+      "dynamic": "“Listen: I have taken the Levites from among the Israelites to take the place of every firstborn son who opens the womb among the Israelites. The Levites belong to me,",
+      "exegetical_note": "Emphatic fronted pronoun וַאֲנִי הִנֵּה (‘And I—behold’) highlights Yahweh’s sovereign initiative. Idiom בְּכוֹר פֶּטֶר רֶחֶם (H1060 + H6363 + H7358, ‘firstborn, first-opener of a womb’) harmonizes directly with Exod 13:2, 12. Swete LXX adds λύτρα αὐτῶν ἔσονται (‘they shall be their ransom’) before ‘and the Levites shall be mine,’ making the substitutionary redemption concept explicit."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-03-P3",
+      "is_poetry": false,
+      "analytical": "For mine [is] every firstborn; on [the] day of my striking every firstborn in [the] land of Egypt, I set-apart [consecrated] to myself every firstborn in Israel, from humankind to livestock; mine they shall be. I [am] YHWH.”",
+      "literary": "for all the firstborn are mine. On the day that I struck down all the firstborn in the land of Egypt, I consecrated for myself all the firstborn in Israel, both human and animal. They shall be mine: I am Yahweh.”",
+      "dynamic": "because every firstborn belongs to me. On the day I struck down every firstborn in the land of Egypt, I set apart as holy to myself every firstborn in Israel, both human and animal. They belong to me. I am Yahweh.”",
+      "exegetical_note": "Grounds the Levitical substitution in the Passover deliverance of Exod 12:29 and consecration decree of Exod 13:2 (Hiphil Qatal הִקְדַּשְׁתִּי, H6942, ‘I consecrated / set apart’; Hiphil inf. const. הַכֹּתִי of נָכָה H5221, ‘my striking down’). Merism מֵאָדָם עַד־בְּהֵמָה (‘from humankind to livestock’; Swete LXX ἀπὸ ἀνθρώπου ἕως κτήνους) covers every firstborn life spared in Egypt, sealed with the covenant self-attestation אֲנִי יְהוָה (‘I am Yahweh’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses in [the] wilderness of Sinai, saying:",
+      "literary": "Yahweh spoke to Moses in the wilderness of Sinai, saying:",
+      "dynamic": "Then Yahweh spoke to Moses in the wilderness of Sinai and said:",
+      "exegetical_note": "WLC paragraph start opening the Levitical census (vv. 14–39). Crucially, Yahweh addresses Moses alone here (contrast Num 1:1–3; 2:1; 4:1 where Aaron is also addressed), which directly explains the Masoretic puncta extraordinaria dots placed above ‘and Aaron’ at v. 39. Override automated gloss ‘mouth’ on בְּמִדְבַּר (H4057a)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "“Muster [list] [the] sons of Levi by [the] house of their fathers, by their families [clans]; every male from a son of a month [one month old] and upward you shall muster [list] them.”",
+      "literary": "“List the sons of Levi by their ancestral houses and by their clans; every male from a month old and upward you shall list.”",
+      "dynamic": "“Register the descendants of Levi according to their ancestral families and their clans; you are to count every male one month old and older.”",
+      "exegetical_note": "Whereas the military census of Num 1:3 counted males twenty years and older, the Levitical substitution census counts every male מִבֶּן־חֹדֶשׁ וָמַעְלָה (‘from a month old and upward’; H1121 + H2320, Swete LXX ἀπὸ μηνιαίου καὶ ἐπάνω), matching the one-month viability and firstborn-redemption threshold of Num 18:16 and Lev 27:6. Note the framing verbs פְּקֹד (Qal impv. 2ms) and תִּפְקְדֵם (Qal yiqtol 2ms + 3mp suffix; Swete LXX shifts the second verb to plural ἐπισκέψασθε)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "So Moses mustered [listed] them at [the] mouth [command] of YHWH, just as he was commanded.",
+      "literary": "So Moses listed them according to the command of Yahweh, just as he had been commanded.",
+      "dynamic": "So Moses registered them at the command of Yahweh, just as he had been instructed.",
+      "exegetical_note": "MT states singularly וַיִּפְקֹד אֹתָם מֹשֶׁה (‘Moses listed them’; Pual Qatal צֻוָּה ‘he was commanded’), faithfully executing v. 15. Swete LXX expands to plural ἐπεσκέψαντο αὐτοὺς Μωυσῆς καὶ Ἀαρὼν (‘Moses and Aaron listed them ... as the Lord commanded them’), harmonizing forward with v. 39. Note 4QLev-Numᵃ (4Q23) is extant across 3:3–16 (resuming at 3:18–19)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "And these were [the] sons of Levi by their names: Gershon, and Kohath, and Merari.",
+      "literary": "These were the sons of Levi by their names: Gershon, Kohath, and Merari.",
+      "dynamic": "These were the names of Levi’s sons: Gershon, Kohath, and Merari.",
+      "exegetical_note": "Lists Levi’s three founding sons in birth order (matching Gen 46:11; Exod 6:16; Num 26:57), which establishes the tripartite organizational structure for both chapter 3 (camp and census) and chapter 4 (sanctuary transport, though ch. 4 places Kohath first by sacred rank). Swete LXX consistently transliterates גֵּרְשׁוֹן as Γεδσών (graphic confusion of ר/ד)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "And these [are] [the] names of [the] sons of Gershon by their families [clans]: Libni and Shimei.",
+      "literary": "And these are the names of the sons of Gershon by their clans: Libni and Shimei.",
+      "dynamic": "The names of Gershon’s sons, according to their clans, were Libni and Shimei.",
+      "exegetical_note": "Matches Exod 6:17. Proper name שִׁמְעִי (H8096) is locked uniformly as ‘Shimei’ (overriding automated OSHB glosses ‘Shimeah / Shimi’). 4QLev-Numᵃ (4Q23) is extant at 3:18–19."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Kohath by their families [clans]: Amram and Izhar, Hebron and Uzziel.",
+      "literary": "The sons of Kohath by their clans were Amram, Izhar, Hebron, and Uzziel.",
+      "dynamic": "The sons of Kohath, by their clans, were Amram, Izhar, Hebron, and Uzziel.",
+      "exegetical_note": "Matches Exod 6:18; Amram is the ancestral father of Moses, Aaron, and Miriam (Exod 6:20; Num 26:59). Note the paired presentation without a conjunction between Izhar and Hebron (Swete LXX mirrors this: Ἀμρὰμ καὶ Ἰσσαάρ, Χεβρὼν καὶ Ὀζειήλ)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Merari by their families [clans]: Mahli and Mushi. These [are] they, [the] families [clans] of the Levites by [the] house of their fathers.",
+      "literary": "And the sons of Merari by their clans were Mahli and Mushi. These are the clans of the Levites by their ancestral houses.",
+      "dynamic": "And the sons of Merari, by their clans, were Mahli and Mushi. These were the Levitical clans, organized by their ancestral families.",
+      "exegetical_note": "Matches Exod 6:19; note collective gentilic singular הַלֵּוִי (H3881, ‘the Levites’; Swete LXX plural τῶν Λευειτῶν). Locked spellings ‘Mahli’ and ‘Mushi’ override automated OSHB forms."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "To Gershon [belonged] [the] family [clan] of the Libnites and [the] family [clan] of the Shimeites; these [are] they, [the] families [clans] of the Gershonites.",
+      "literary": "From Gershon came the clan of the Libnites and the clan of the Shimeites; these were the clans of the Gershonites.",
+      "dynamic": "From Gershon came the Libnite clan and the Shimeite clan; these were the clans of the Gershonites.",
+      "exegetical_note": "Hebrew expresses the eponymous clan gentilics as definite collective singulars: הַלִּבְנִי (‘the Libnites’), הַשִּׁמְעִי (‘the Shimeites’), and הַגֵּרְשֻׁנִּי (‘the Gershonites,’ overriding automated OSHB gloss ‘Gereshonite’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "Those-mustered of them, according to [the] number of every male from a son of a month [one month old] and upward—those-mustered of them [were] seven thousand and five hundred.",
+      "literary": "Those listed among them, according to the number of all the males from a month old and upward, were seven thousand, five hundred.",
+      "dynamic": "The number of all their males one month old and older who were registered totaled seven thousand, five hundred.",
+      "exegetical_note": "Note the resumptive repetition of פְּקֻדֵיהֶם (‘those mustered/listed of them,’ Qal passive participle of פָּקַד H6485; Swete LXX repeats ἡ ἐπίσκεψις αὐτῶν). Gershon’s total of 7,500 is the first of the three Levitical subtotals (7,500 + 8,600 [v. 28] + 6,200 [v. 34] = 22,300 vs. 22,000 in v. 39; see notes at vv. 28, 34, 39)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "[The] families [clans] of the Gershonites shall encamp behind the dwelling-place [tabernacle], westward [seaward].",
+      "literary": "The clans of the Gershonites were to camp behind the tabernacle on the west,",
+      "dynamic": "The Gershonite clans were to set up their camp behind the tabernacle on the west side,",
+      "exegetical_note": "Because the Tabernacle faced east (toward the sunrise, v. 38), אַחֲרֵי הַמִּשְׁכָּן (‘behind the tabernacle’) is explicitly westward—יָמָּה (H3220 + directional he, literally ‘seaward,’ toward the Mediterranean Sea; Swete LXX παρὰ θάλασσαν). Imperfect יַחֲנוּ expresses standing prescriptive order."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "And [the] chieftain [leader] of [the] ancestral house for the Gershonites [was] Eliasaph son of Lael.",
+      "literary": "with Eliasaph son of Lael as leader of the ancestral house of the Gershonites.",
+      "dynamic": "with Eliasaph son of Lael serving as leader of the Gershonite ancestral family.",
+      "exegetical_note": "Override automated OSHB gloss ‘rising mist; vapour’ on נָשִׂיא (H5387a, locked as ‘chieftain [leader]’ / ‘leader’) and ‘between’ on בֵית (H1004). Locked proper name ‘Eliasaph son of Lael’ (distinct from Gad’s chieftain Eliasaph son of Deuel/Reuel in 1:14; 2:14); Swete LXX reads Δαήλ for לָאֵל (a graphic Λ/Δ or ל/ד slip)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "And [the] guard-duty [charge] of [the] sons of Gershon in [the] tent of meeting [was] the dwelling-place [tabernacle], and the tent, its covering, and [the] screen of [the] entrance of [the] tent of meeting,",
+      "literary": "The guard duty of the sons of Gershon in the tent of meeting was the care of the tabernacle, the tent with its covering, the screen for the entrance of the tent of meeting,",
+      "dynamic": "At the tent of meeting, the Gershonites were responsible for the curtains of the tabernacle, the outer tent with its covering, the screen for the entrance of the tent of meeting,",
+      "exegetical_note": "Here הַמִּשְׁכָּן (‘the tabernacle’) refers specifically to its ten inner linen tapestry curtains (explicitly יְרִיעֹת הַמִּשְׁכָּן in 4:25; Exod 26:1), while הָאֹהֶל (‘the tent’) denotes the eleven goats’-hair curtains draped over it (Exod 26:7), and מִכְסֵהוּ (‘its covering’) denotes the protective layers of ram skins dyed red and fine leather (Exod 26:14; Num 4:25). Harmonized with Exod 35:11, 15; 39:33–34."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "and [the] hangings of the courtyard, and [the] screen of [the] entrance of the courtyard that [is] around the dwelling-place [tabernacle] and around the altar, and its cords, for all its service [work].",
+      "literary": "the hangings of the courtyard, the screen for the entrance of the courtyard that surrounds the tabernacle and the altar, and its cords—all the work connected with them.",
+      "dynamic": "the hangings of the courtyard, the screen for the courtyard entrance that surrounds the tabernacle and the altar, and their cords—everything involved in taking care of them.",
+      "exegetical_note": "Override automated OSHB gloss ‘settled abode; village’ on הֶחָצֵר (H2691a, ‘the courtyard,’ harmonized with Exod 27:9; 35:17; 39:40). Note the striking Swete LXX mistranslation at the end of the verse: וְאֵת מֵיתָרָיו (‘and its cords,’ H4340) is rendered καὶ τὰ κατάλοιπα (‘and the remaining things’), evidently misreading the root as יָתַר (‘remain over’; same shift at 4:26 τὰ περισσά), and Swete LXX also omits ‘and around the altar.’"
+    },
+    {
+      "verse": 27,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "And to Kohath [belonged] [the] family [clan] of the Amramites, and [the] family [clan] of the Izharites, and [the] family [clan] of the Hebronites, and [the] family [clan] of the Uzzielites; these [are] they, [the] families [clans] of the Kohathites.",
+      "literary": "From Kohath came the clan of the Amramites, the clan of the Izharites, the clan of the Hebronites, and the clan of the Uzzielites; these were the clans of the Kohathites.",
+      "dynamic": "From Kohath came the Amramite clan, the Izharite clan, the Hebronite clan, and the Uzzielite clan; these were the clans of the Kohathites.",
+      "exegetical_note": "Lists all four Kohathite clans (collective gentilic singulars הַעַמְרָמִי, הַיִּצְהָרִי, הַחֶבְרֹנִי, הָעָזִּיאֵלִי, summed as הַקְּהָתִי). Locked spelling ‘Izharites’ overrides automated OSHB gloss ‘Jitsharite.’"
+    },
+    {
+      "verse": 28,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "According to [the] number of every male from a son of a month [one month old] and upward: eight thousand and six hundred, keepers of [the] guard-duty [charge] of the sanctuary.",
+      "literary": "According to the number of all the males from a month old and upward, there were eight thousand, six hundred, keeping guard duty over the sanctuary.",
+      "dynamic": "All their males one month old and older numbered eight thousand, six hundred, and they were responsible for guarding the sanctuary.",
+      "exegetical_note": "Both MT and Swete LXX read שְׁמֹנַת אֲלָפִים וְשֵׁשׁ מֵאוֹת (8,600). Because 7,500 (Gershon, v. 22) + 8,600 (Kohath, v. 28) + 6,200 (Merari, v. 34) = 22,300, whereas v. 39 gives a grand total of 22,000 confirmed arithmetically in vv. 43–50, many textual critics suggest an early scribal confusion here between שְׁלֹשׁ (‘three,’ yielding 8,300 and an exact sum of 22,000) and שֵׁשׁ (‘six,’ 8,600); see further v. 39."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "[The] families [clans] of [the] sons of Kohath shall encamp at [the] side [flank] of the dwelling-place [tabernacle], southward.",
+      "literary": "The clans of the sons of Kohath were to camp on the south side of the tabernacle,",
+      "dynamic": "The Kohathite clans were to set up their camp along the south side of the tabernacle,",
+      "exegetical_note": "Anatomical metaphor עַל יֶרֶךְ הַמִּשְׁכָּן (literally ‘at the thigh/flank of the tabernacle’; H3409, Swete LXX ἐκ πλαγίων τῆς σκηνῆς) denotes the long lateral side of the sanctuary, facing south (תֵּימָנָה, H8486 + directional he, opposite Merari on the north side in v. 35)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "And [the] chieftain [leader] of [the] ancestral house for [the] families [clans] of the Kohathites [was] Elizaphan son of Uzziel.",
+      "literary": "with Elizaphan son of Uzziel as leader of the ancestral house of the clans of the Kohathites.",
+      "dynamic": "with Elizaphan son of Uzziel serving as leader of the Kohathite ancestral families.",
+      "exegetical_note": "Elizaphan (elsewhere Elzaphan, Exod 6:22; Lev 10:4, where he and Mishael carried out the bodies of Nadab and Abihu) belonged to Kohath’s youngest branch (Uzziel), bypassing both the Amramites (Aaron/Moses) and the Izharites (Korah’s branch, which likely fueled Korah’s resentment in Num 16:1!). Override automated OSHB gloss ‘rising mist’ on נָשִׂיא (H5387a)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "And their guard-duty [charge] [was] the ark, and the table, and the lampstand, and the altars, and [the] utensils of the sanctuary with which they minister, and the screen [curtain], and all its service [work].",
+      "literary": "Their guard duty was the care of the ark, the table, the lampstand, the altars, the utensils of the sanctuary with which the priests minister, and the screening curtain, with all the work connected with them.",
+      "dynamic": "They were responsible for the ark, the table, the lampstand, the altars, the sacred utensils used in sanctuary ministry, and the inner curtain, along with everything needed to care for them.",
+      "exegetical_note": "Summarizes the most sacred furnishings detailed in Num 4:4–15: the Ark of the Testimony, the Table of the Presence, the golden Lampstand (מְנֹרָה, H4501, never ‘candlestick’), both altars (plural הַמִּזְבְּחֹת: golden incense altar and bronze burnt-offering altar), the sanctuary utensils, and הַמָּסָךְ (H4539, here shorthand for פָּרֹכֶת הַמָּסָךְ ‘the screening curtain’ of 4:5, since Gershon carried the two outer entrance screens in vv. 25–26)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "And [the] chieftain [leader] of [the] chieftains [leaders] of the Levites [was] Eleazar son of Aaron the priest, [having] oversight [charge] of those keeping [the] guard-duty [charge] of the sanctuary.",
+      "literary": "And Eleazar son of Aaron the priest was to be chief over the leaders of the Levites, with oversight of those who kept guard duty over the sanctuary.",
+      "dynamic": "Eleazar son of Aaron the priest was appointed chief leader over all the Levitical leaders, with oversight of those responsible for guarding the sanctuary.",
+      "exegetical_note": "Superlative construct chain נְשִׂיא נְשִׂיאֵי הַלֵּוִי (‘leader of the leaders of the Levites’; Swete LXX ὁ ἄρχων ἐπὶ τῶν ἀρχόντων τῶν Λευειτῶν) designates Eleazar—Aaron’s eldest surviving son and heir apparent—as commander-in-chief of the Levitical sanctuary guards, while Ithamar supervises Gershon and Merari in transport (4:28, 33). Override OSHB ‘rising mist’ on both occurrences of H5387."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "To Merari [belonged] [the] family [clan] of the Mahlites and [the] family [clan] of the Mushites; these [are] they, [the] families [clans] of Merari.",
+      "literary": "From Merari came the clan of the Mahlites and the clan of the Mushites; these were the clans of Merari.",
+      "dynamic": "From Merari came the Mahlite clan and the Mushite clan; these were the clans of Merari.",
+      "exegetical_note": "Lists Merari’s two eponymous clans (הַמַּחְלִי and הַמּוּשִׁי; locked spelling ‘Mahlites’ overrides automated OSHB gloss ‘Machlite’)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "And those-mustered of them, according to [the] number of every male from a son of a month [one month old] and upward, [were] six thousand and two hundred.",
+      "literary": "Those listed among them, according to the number of all the males from a month old and upward, were six thousand, two hundred.",
+      "dynamic": "The number of all their males one month old and older who were registered totaled six thousand, two hundred.",
+      "exegetical_note": "MT reads שֵׁשֶׁת אֲלָפִים וּמָאתָיִם (‘6,200’), matching SP and the arithmetic baseline of vv. 22, 28, 34. TEXT-CRITICAL ALERT: Swete LXX (Codex Vaticanus B) contains a scribal slip here, reading ἑξακισχίλιοι καὶ πεντήκοντα (‘6,050’) instead of ‘6,200,’ even though Swete LXX still keeps the identical grand total of 22,000 in v. 39 (parallel to Vaticanus numerical slips at 1:33; 2:21, 26; 4:36)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "And [the] chieftain [leader] of [the] ancestral house for [the] families [clans] of Merari [was] Zuriel son of Abihail; at [the] side [flank] of the dwelling-place [tabernacle] they shall encamp, northward.",
+      "literary": "The leader of the ancestral house of the clans of Merari was Zuriel son of Abihail; they were to camp on the north side of the tabernacle.",
+      "dynamic": "The leader of the Merarite ancestral families was Zuriel son of Abihail, and they were to set up their camp along the north side of the tabernacle.",
+      "exegetical_note": "Positions Merari on the north side (צָפֹנָה, H6828 + directional he) balancing Kohath on the south (v. 29) and Gershon on the west (v. 23), leaving the front/east side for Moses and Aaron (v. 38). Locked name ‘Zuriel son of Abihail’ (Swete LXX Σουριὴλ υἱὸς Ἀβειχάιλ)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "And [the] appointed guard-duty [charge] of [the] sons of Merari [was] [the] frames [upright-boards] of the dwelling-place [tabernacle], and its crossbars, and its pillars, and its bases, and all its utensils [accessories], and all its service [work],",
+      "literary": "The appointed guard duty of the sons of Merari was the care of the frames of the tabernacle, its crossbars, its pillars, its bases, and all its accessories, with all the work connected with them,",
+      "dynamic": "The appointed responsibility of the Merarites was to care for the upright frames of the tabernacle, its crossbars, its posts, its bases, and all its hardware, along with everything involved in their service,",
+      "exegetical_note": "Heavy structural inventory harmonized verbatim with Exod 26:15–37; 35:11; 39:33 and Num 4:31: קְרָשִׁים (‘frames’ OLV, ‘upright frames’ ODV), בְּרִיחִים (‘crossbars’), עַמֻּדִים (‘pillars’ OAV/OLV, ‘posts’ ODV), and אֲדָנִים (‘bases’). Because of this heavy load of timber and metal bases, Merari later receives four of the six covered wagons in Num 7:8. Note Swete LXX renders קַרְשֵׁי as τὰς κεφαλίδας (‘capitals/panels’)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "and [the] pillars of the courtyard all-around, and their bases, and their pegs, and their cords.",
+      "literary": "as well as the pillars around the courtyard, with their bases, their pegs, and their cords.",
+      "dynamic": "as well as the posts surrounding the courtyard, together with their bases, their tent pegs, and their cords.",
+      "exegetical_note": "Six-token verse completing the Merarite inventory (harmonized with Exod 27:10, 19; 35:17–18; 39:40; Num 4:32). Override automated OSHB gloss ‘settled abode; village’ on הֶחָצֵר (H2691a, ‘courtyard’). Unlike v. 26, Swete LXX here correctly renders וּמֵיתְרֵיהֶם as τοὺς κάλους αὐτῶν (‘their cords/ropes’)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "And those encamping before the dwelling-place [tabernacle] eastward, before [the] tent of meeting toward [the] sunrise, [were] Moses and Aaron and his sons, keeping [the] guard-duty [charge] of the sanctuary for [the] guard-duty [charge] of [the] sons of Israel; and the outsider [unauthorized-person] who draws-near shall be put-to-death.",
+      "literary": "Those who were to camp before the tabernacle on the east, in front of the tent of meeting toward the sunrise, were Moses and Aaron and his sons, keeping guard duty over the sanctuary on behalf of the people of Israel; and any outsider who comes near shall be put to death.",
+      "dynamic": "Moses, Aaron, and Aaron’s sons were to camp on the east side in front of the tabernacle, facing the sunrise before the tent of meeting. They were responsible for guarding the sanctuary on behalf of the Israelites, and any unauthorized person who approaches it must be put to death.",
+      "exegetical_note": "Completes the four-sided protective cordon around the Tabernacle by placing Moses and the Aaronite priests directly at the eastern entrance (double directional emphasis קֵדְמָה ... מִזְרָחָה ‘eastward ... toward the sunrise,’ matching Num 2:3; Swete LXX condenses to ἀπ᾽ ἀνατολῆς). Here הַמִּקְדָּשׁ (H4720, ‘the sanctuary’) makes explicit the sacred precinct they shield on Israel’s behalf (לְמִשְׁמֶרֶת בְּנֵי יִשְׂרָאֵל). 2QNumᵃ (2Q6, DJD III) is extant across 3:38–41 (and 3:51)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "NUM-03-P4",
+      "is_poetry": false,
+      "analytical": "All those-mustered of the Levites whom Moses and Aaron mustered [listed] at [the] mouth [command] of YHWH, by their families [clans], every male from a son of a month [one month old] and upward, [were] twenty-two thousand.",
+      "literary": "All those listed among the Levites, whom Moses and Aaron listed at the command of Yahweh by their clans, all the males from a month old and upward, were twenty-two thousand.",
+      "dynamic": "The grand total of all the Levitical males one month old and older whom Moses and Aaron registered by their clans at the command of Yahweh was twenty-two thousand.",
+      "exegetical_note": "TWO MAJOR TEXT-CRITICAL FEATURES: (1) Masoretic puncta extraordinaria: WLC places dots above every letter of וְׄאַׄהֲׄרֹׄןׄ (‘and Aaron,’ U+05C4 — one of fifteen dotted words in the Hebrew Bible), signaling early scribal doubt because Yahweh addressed Moses alone in vv. 14–16; Samaritan Pentateuch and Syriac omit ‘and Aaron,’ while MT and Swete LXX (Μωυσῆς καὶ Ἀαρών) retain it (2QNumᵃ [2Q6, extant 3:38–41] overlaps this verse, and 4QLXXNum [4Q121, DJD IX, extant 3:39?, 40–43, 50–51] is tentatively reconstructed for 3:39; neither fragment preserves an explicit variant deciding the dotted word). (2) Famous 22,000 vs. 22,300 arithmetic crux: the three MT clan totals (7,500 + 8,600 + 6,200) add up to 22,300, yet both MT and Swete LXX read 22,000 here, and vv. 43–50 confirm 22,000 as original (22,273 Israelite firstborn minus 22,000 Levites = 273 excess × 5 shekels = 1,365 shekels). Two classic explanations stand: (a) a graphic slip in v. 28 reading שֵׁשׁ (‘six,’ 8,600) for original שְׁלֹשׁ (‘three,’ 8,300, yielding exactly 22,000); or (b) rabbinic reconciliation (b. Bekhorot 5a) noting that 300 Levites were themselves firstborn and thus could not substitute for other firstborn."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "NUM-03-P5",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Muster [list] every firstborn male of [the] sons of Israel from a son of a month [one month old] and upward, and lift-up [take] the number of their names.",
+      "literary": "And Yahweh said to Moses, “List all the firstborn males of the people of Israel, from a month old and upward, and take the number of their names.",
+      "dynamic": "Then Yahweh said to Moses, “Register every firstborn male among the Israelites who is one month old and older, and record the total number of their names.",
+      "exegetical_note": "WLC paragraph start opening the firstborn census and redemption transaction (vv. 40–51). Notice the exact age parity (מִבֶּן־חֹדֶשׁ וָמָעְלָה ‘from a month old and upward’) with the Levitical census of v. 15, enabling a head-for-head exchange. Imperative וְשָׂא (H5375, literally ‘lift up / take’) echoes the census idiom of Num 1:2 (Swete LXX plural λάβετε). Both 2QNumᵃ (2Q6, 3:38–41) and 4QLXXNum (4Q121, 3:39?, 40–43) cover this passage."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "NUM-03-P5",
+      "is_poetry": false,
+      "analytical": "And you shall take the Levites for me—I [am] YHWH—instead-of every firstborn among [the] sons of Israel, and the livestock of the Levites instead-of every firstborn among [the] livestock of [the] sons of Israel.”",
+      "literary": "And you shall take the Levites for me—I am Yahweh—instead of all the firstborn among the people of Israel, and the livestock of the Levites instead of all the firstborn among the livestock of the people of Israel.”",
+      "dynamic": "Take the Levites for me—I am Yahweh—in place of all the firstborn sons of Israel, and take the livestock of the Levites in place of all the firstborn among the livestock of the Israelites.”",
+      "exegetical_note": "Parenthetical divine signature אֲנִי יְהוָה (‘I am Yahweh’; Swete LXX ἐγὼ Κύριος) inserted mid-sentence directly after לִי (‘for me’) adds solemn legal weight to the one-time national substitution of both Levites and Levitical livestock (בְּהֵמָה, H929; note future Israelite firstborn continued to be redeemed individually under Num 18:15–17)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "NUM-03-P5",
+      "is_poetry": false,
+      "analytical": "So Moses mustered [listed], just as YHWH had commanded him, every firstborn among [the] sons of Israel.",
+      "literary": "So Moses listed all the firstborn among the people of Israel, just as Yahweh had commanded him.",
+      "dynamic": "So Moses registered all the firstborn males among the Israelites, just as Yahweh had commanded him.",
+      "exegetical_note": "Exact obedience formula mirroring v. 16 (and Num 1:54; 2:34). Swete LXX omits the pronoun אֹתוֹ (‘him’)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "NUM-03-P5",
+      "is_poetry": false,
+      "analytical": "And all [the] firstborn males, by [the] number of names from a son of a month [one month old] and upward, according to those-mustered of them, were twenty-two thousand, two hundred and seventy-three.",
+      "literary": "And all the firstborn males, according to the number of names, from a month old and upward as listed, were twenty-two thousand, two hundred and seventy-three.",
+      "dynamic": "The total number of firstborn males one month old and older who were registered by name came to twenty-two thousand, two hundred and seventy-three.",
+      "exegetical_note": "Hebrew places the units and tens before the hundreds in ascending order after the thousands: שְׁנַיִם וְעֶשְׂרִים אֶלֶף שְׁלֹשָׁה וְשִׁבְעִים וּמָאתָיִם (literally ‘two and twenty thousand, three and seventy and two hundred’ = 22,273; Swete LXX preserves this exact order: δύο καὶ εἴκοσι χιλιάδες, τρεῖς καὶ ἑβδομήκοντα καὶ διακόσιοι). 4QLXXNum (4Q121) ends its first extant block here (3:39?, 40–43, resuming at 3:50–51)."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "NUM-03-P5",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Yahweh spoke to Moses, saying:",
+      "dynamic": "Then Yahweh spoke to Moses and said:",
+      "exegetical_note": "WLC paragraph start (the sixth and final paragraph break in Numbers 3) introducing the silver redemption payment for the 273 surplus firstborn (vv. 44–51)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "NUM-03-P5",
+      "is_poetry": false,
+      "analytical": "“Take the Levites instead-of every firstborn among [the] sons of Israel, and [the] livestock of the Levites instead-of their livestock; and the Levites shall be mine. I [am] YHWH.",
+      "literary": "“Take the Levites instead of all the firstborn among the people of Israel, and the livestock of the Levites instead of their livestock; and the Levites shall be mine: I am Yahweh.",
+      "dynamic": "“Take the Levites in place of all the firstborn of the Israelites, and the livestock of the Levites in place of their livestock. The Levites belong to me. I am Yahweh.",
+      "exegetical_note": "Executes the transfer commanded in v. 41 using crisp Qal imperative קַח (H3947, ‘take’; Swete LXX plural Λάβετε) and concluding again with the covenant ratification formula אֲנִי יְהוָה (‘I am Yahweh’)."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "NUM-03-P5",
+      "is_poetry": false,
+      "analytical": "And [as for] [the] redemption-price [ransom] of the two hundred and seventy-three who exceed the Levites from [the] firstborn of [the] sons of Israel,",
+      "literary": "And as the redemption price for the two hundred and seventy-three of the firstborn of the people of Israel who outnumber the Levites,",
+      "dynamic": "As for the redemption payment for the two hundred and seventy-three Israelite firstborn sons who outnumber the Levites,",
+      "exegetical_note": "Introduces the redemption noun פְּדוּיֵי (H6302, plural construct of פָּדוּי ‘ransom / redemption price,’ also vv. 48, 51; Swete LXX τὰ λύτρα), paired with Qal active participle הָעֹדְפִים (H5736, ‘those exceeding / left over,’ 22,273 minus 22,000 = 273). The fronted accusative with וְאֵת serves as casus pendens picked up by the payment directive in v. 47."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "NUM-03-P5",
+      "is_poetry": false,
+      "analytical": "you shall take five [by] five shekels per skull [head]; by [the] shekel of the sanctuary you shall take [it]—twenty gerahs [is] the shekel.",
+      "literary": "you shall take five shekels per head; you shall take them according to the sanctuary shekel—the shekel is twenty gerahs—",
+      "dynamic": "you must collect five shekels for each person, measured by the sanctuary shekel, which equals twenty gerahs.",
+      "exegetical_note": "Distributive repetition חֲמֵשֶׁת חֲמֵשֶׁת שְׁקָלִים לַגֻּלְגֹּלֶת (‘five shekels each, per head’; H1538 גֻּלְגֹּלֶת literally ‘skull,’ matching Num 1:2, 18, 20, 22) establishes the standard five-shekel valuation for a male child between one month and five years old (Lev 27:6; Num 18:16). Standard weight: 1 sanctuary shekel (שֶׁקֶל הַקֹּדֶשׁ, ~11.4 grams of silver; Exod 30:13; Lev 27:25) = 20 gerahs (H1626). Swete LXX equates the sanctuary shekel with the Greek δίδραχμον (‘didrachma’) of twenty obols (εἴκοσι ὀβολούς)."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "NUM-03-P5",
+      "is_poetry": false,
+      "analytical": "and you shall give the silver to Aaron and to his sons, [the] redemption-price [ransom] of those exceeding among them.”",
+      "literary": "and give the silver to Aaron and his sons as the redemption price for those who are in excess among them.”",
+      "dynamic": "Then give that silver to Aaron and his sons as the redemption money for those extra firstborn.”",
+      "exegetical_note": "Hebrew הַכֶּסֶף (H3701, ‘the silver / money’; Swete LXX τὸ ἀργύριον) refers to weighed silver bullion (pre-coinage period) assigned to the Aaronite priests as Yahweh’s representatives (cf. Num 18:16), closing Yahweh’s speech from vv. 45–48."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "NUM-03-P5",
+      "is_poetry": false,
+      "analytical": "So Moses took the silver of the redemption [ransom] from those exceeding [the number of] those-redeemed by the Levites;",
+      "literary": "So Moses took the redemption silver from those who were in excess of those redeemed by the Levites;",
+      "dynamic": "So Moses collected the redemption silver from those who exceeded the number redeemed by the Levites.",
+      "exegetical_note": "Carefully distinguishes two cognate nouns from פָּדָה (‘redeem’): הַפִּדְיוֹם (H6306, ‘the ransom / redemption money,’ only here with final mem; elsewhere Exod 21:30 פִּדְיֹן and Ps 49:9 [Eng. 49:8] פִּדְיוֹן, 3× total in the OT) vs. passive participle construct פְּדוּיֵי הַלְוִיִּם (H6302, ‘those redeemed by the Levites,’ i.e., the 22,000 firstborn covered by the head-for-head Levitical exchange; Swete LXX renders εἰς τὴν ἐκλύτρωσιν τῶν Λευειτῶν)."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "NUM-03-P5",
+      "is_poetry": false,
+      "analytical": "from [the] firstborn of [the] sons of Israel he took the silver: one thousand, three hundred and sixty-five [shekels], by [the] shekel of the sanctuary.",
+      "literary": "from the firstborn of the people of Israel he took the silver, one thousand, three hundred and sixty-five shekels, according to the sanctuary shekel.",
+      "dynamic": "From the firstborn of the Israelites he collected one thousand, three hundred and sixty-five shekels of silver, weighed according to the sanctuary shekel.",
+      "exegetical_note": "Exact arithmetic verification: 273 excess firstborn × 5 shekels = 1,365 shekels (MT ascending order חֲמִשָּׁה וְשִׁשִּׁים וּשְׁלֹשׁ מֵאוֹת וָאֶלֶף, literally ‘five and sixty and three hundred and a thousand,’ ~15.6 kg of silver; Swete LXX reverses to descending order and adds σίκλους). This exact figure proves that 22,000 (v. 39) is integral to the text. 4QLXXNum (4Q121) is extant at 3:50–51."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "NUM-03-P5",
+      "is_poetry": false,
+      "analytical": "And Moses gave [the] silver of the redemptions [ransoms] to Aaron and to his sons at [the] mouth [command] of YHWH, just as YHWH had commanded Moses.",
+      "literary": "And Moses gave the redemption silver to Aaron and his sons, according to the command of Yahweh, just as Yahweh had commanded Moses.",
+      "dynamic": "Then Moses handed the redemption silver over to Aaron and his sons at the command of Yahweh, just as Yahweh had instructed Moses.",
+      "exegetical_note": "Concludes chapter 3 with a double obedience cadence containing both H3068 tokens (עַל־פִּי יְהוָה כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה; Swete LXX διὰ φωνῆς Κυρίου, ὃν τρόπον συνέταξεν Κύριος τῷ Μωυσῇ). Notice all three Qumran witnesses extant in Numbers 3 converge on this closing verse: 4QLev-Numᵃ (4Q23), 2QNumᵃ (2Q6), and 4QLXXNum (4Q121)."
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "book_code": "LEV",
+  "book_name": "Leviticus",
+  "chapter": 1,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "LEV-01-P1",
+      "title": "Yahweh Calls to Moses; The Burnt Offering from the Herd",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "LEV-01-P2",
+      "title": "The Burnt Offering from the Flock",
+      "start_verse": 10,
+      "end_verse": 13
+    },
+    {
+      "id": "LEV-01-P3",
+      "title": "The Burnt Offering of Birds",
+      "start_verse": 14,
+      "end_verse": 17
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LEV-01-P1",
+      "is_poetry": false,
+      "analytical": "And he called to Moses, and YHWH spoke to him from [the] tent of meeting, saying:",
+      "literary": "Yahweh called to Moses and spoke to him from the tent of meeting:",
+      "dynamic": "Yahweh called to Moses and spoke to him from inside the tent of meeting:",
+      "exegetical_note": "WLC opens Leviticus with a paragraph break continuing directly from Exod 40:34–35: because Yahweh’s cloud and radiant glory filled the completed Tabernacle so overwhelmingly that Moses could not enter, Yahweh summons him from (מִן) inside the tent of meeting (locked אֹהֶל מוֹעֵד, H168 + H4150; Swete LXX σκηνῆς τοῦ μαρτυρίου ‘tent of testimony’). DIVINE-NAME AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 9× across Leviticus 1 (vv. 1, 2, 3, 5, 9, 11, 13, 14, 17); H430 (אֱלֹהִים) occurs 0×, Ketiv/Qere pairs occur 0×, all 17 verses are prose, and Swete LXX aligns 1:1 across all 17 verses. VERIFIED QUMRAN DSS & EN-GEDI BOUNDS FOR LEVITICUS 1: 4QLevᶜ (4Q25, DJD XII) is strictly extant at 1:1–7; 4QLevᵇ (4Q24, DJD XII) is strictly extant at 1:11–17; 4QExod-Levᶠ (4Q17, DJD XII) is strictly extant at 1:13–15 and 1:17; and the En-Gedi Leviticus Scroll (EGLev, 3rd–4th c. CE) is strictly extant at 1:1–9 with 100% consonantal identity to MT Leningrad Codex; ZERO extant DSS or En-Gedi fragments survive at 1:10. Opening Qal wayyiqtol וַיִּקְרָא (קָרָא H7121, giving the book its Hebrew title Wayyiqra) delays its explicit subject יְהוָה to the parallel Piel clause וַיְדַבֵּר יְהוָה (preserved literally in OAV; smoothed in OLV/ODV while keeping the single divine name). In Masoretic scribal tradition, the final letter of וַיִּקְרָא is written as a miniature aleph (aleph zeira), contrasting with casual וַיִּקַּר (‘met by chance,’ Num 23:4) and traditionally marking Moses’s humility."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LEV-01-P1",
+      "is_poetry": false,
+      "analytical": "“Speak to [the] sons of Israel, and you shall say to them, ‘When a person [human] from among you brings-near an offering [that-which-is-brought-near] to YHWH, from the livestock—from the herd and from the flock—you [pl.] shall bring-near your offering.",
+      "literary": "“Speak to the people of Israel and say to them, ‘When anyone among you brings an offering to Yahweh, you shall bring your offering of livestock from the herd or from the flock.",
+      "dynamic": "“Speak to the Israelites and tell them, ‘When anyone among you presents an offering to Yahweh, you must bring your offering from the livestock—either from the herd or from the flock.",
+      "exegetical_note": "CANONICAL LANDMARK — FIRST OCCURRENCE OF קָרְבָּן (H7133) IN SCRIPTURE: Locked umbrella cultic noun קָרְבָּן (82× OT, 78× Torah—40× LEV, 38× NUM; 0× GEN/EXO/DEU; transliterated κορβᾶν in Mark 7:11; Swete LXX plural δῶρα ‘gifts’ here and at clause end) derives directly from the flanking Hiphil verb קָרַב (יַקְרִיב ... תַּקְרִיבוּ, H7126 ‘bring near / present’), crafting an unmistakable Hebrew paronomasia (‘brings near a brought-near-thing,’ illuminated in OAV). Generic אָדָם (H120, ‘human / person’; Swete LXX Ἄνθρωπος) includes any Israelite, man or woman, bringing a voluntary gift (כִּי introduces an open casuistic condition, ‘when / if’). Notice the syntactic shift from singular protasis (יַקְרִיב ‘brings near’) to corporate plural apodosis (תַּקְרִיבוּ אֶת־קָרְבַּנְכֶם ‘you [pl.] shall bring near your offering’). The appositional chain מִן־הַבְּהֵמָה מִן־הַבָּקָר וּמִן־הַצֹּאן (בְּהֵמָה H929 ‘livestock / domesticated quadrupeds,’ בָּקָר H1241 ‘herd / cattle,’ צֹאן H6629 ‘flock / sheep and goats’) restricts animal sacrifices to domesticated herd and flock animals rather than wild game (Swete LXX inserts καί before ἀπὸ τῶν βοῶν). Second of 9× H3068 tokens (לַיהוָה)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LEV-01-P1",
+      "is_poetry": false,
+      "analytical": "If his offering [is] a burnt-offering [ascending-offering] from the herd, a male, unblemished [complete], he shall bring it near; to [the] entrance of [the] tent of meeting he shall bring it near, for his acceptance before [the face of] YHWH.",
+      "literary": "If his offering is a burnt offering from the herd, he shall present an unblemished male; he shall bring it to the entrance of the tent of meeting so that he may be accepted before Yahweh.",
+      "dynamic": "If his offering is a burnt offering from the herd, he must present a male animal without defect. He is to bring it to the entrance of the tent of meeting so that it will be accepted on his behalf before Yahweh.",
+      "exegetical_note": "Introduces the first of Leviticus’s five offerings: locked עֹלָה (H5930, ‘burnt offering,’ lit. ‘ascending-offering’ from עָלָה ‘go up,’ because the entire flesh ascends in smoke on the altar; 53× in LEV 1–15, 62× LEV, 288× OT; Swete LXX ὁλοκαύτωμα ‘whole burnt offering’). Both qualifying adjectives—זָכָר (H2145, ‘male’) and locked sacrificial תָּמִים (H8549, ‘unblemished / complete / without defect’; Swete LXX ἄμωμον, spelled out in Lev 22:18–25)—require the finest animal from the herd (בָּקָר). Prepositional phrase לִרְצֹנוֹ (רָצוֹן H7522, ‘goodwill / favor / acceptance / will’) can mean either ‘of his own free will’ or ‘for his acceptance [before Yahweh]’; rendering ‘for his acceptance’ / ‘so that he may be accepted’ aligns directly with Swete LXX δεκτὸν αὐτῷ (‘acceptable for him’) and with Niphal וְנִרְצָה לוֹ (‘and it shall be accepted for him’) immediately in v. 4 (cf. 19:5; 22:19–21, 29). Third of 9× H3068 tokens (לִפְנֵי יְהוָה, lit. ‘before the face of YHWH’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LEV-01-P1",
+      "is_poetry": false,
+      "analytical": "And he shall lay [press] his hand upon [the] head of the burnt-offering, and it shall be accepted for him to make-atonement [purge / cover-over] for him.",
+      "literary": "He shall lay his hand on the head of the burnt offering, and it shall be accepted for him to make atonement on his behalf.",
+      "dynamic": "He is to press his hand firmly on the head of the burnt offering, and it will be accepted on his behalf to make atonement for him.",
+      "exegetical_note": "THREE OSHB OVERRIDES: Both עַל and עָלָיו (H5921, ‘upon / on / for’) print ‘forasmuch as,’ and רֹאשׁ (H7218, ‘head’) prints ‘Rôsh.’ Qal weqatal וְסָמַךְ יָדוֹ (סָמַךְ H5564, ‘lean / press firmly upon’ + singular יָדוֹ ‘his hand’) prescribes the offerer pressing one hand firmly onto the victim’s head (contrast the high priest’s two-handed confession over the Azazel goat in 16:21), solemnly identifying the offerer as owner and beneficiary of the sacrifice. Niphal weqatal וְנִרְצָה לוֹ (רָצָה H7521, ‘be favorably accepted for him’; Swete LXX δεκτὸν αὐτῷ) confirms the acceptance sense of לִרְצֹנוֹ in v. 3. Purpose Piel infinitive construct לְכַפֵּר עָלָיו (locked כָּפַר H3722, ‘make atonement [purge / cover-over]’; cognate with Akkadian kuppuru ‘wipe off / decontaminate’; Swete LXX ἐξιλάσασθαι περὶ αὐτοῦ) demonstrates that the voluntary burnt offering already accomplishes broad covenant atonement, not solely the later purification offering (chs. 4–5)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LEV-01-P1",
+      "is_poetry": false,
+      "analytical": "And he shall slaughter the young-bull [son of the herd] before [the face of] YHWH; and [the] sons of Aaron, the priests, shall bring-near the blood and toss [dash] the blood against [upon] the altar all around, which [is at the] entrance of [the] tent of meeting.",
+      "literary": "Then he shall slaughter the young bull before Yahweh, and Aaron’s sons the priests shall bring the blood and dash the blood against the sides of the altar all around, at the entrance of the tent of meeting.",
+      "dynamic": "Then he must slaughter the young bull before Yahweh, and Aaron’s sons, the priests, are to present the blood and splash it against all sides of the altar standing at the entrance of the tent of meeting.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (H5921, ‘against / upon’) prints ‘forasmuch as.’ Crucially, singular Qal weqatal וְשָׁחַט (שָׁחַט H7819, ‘slaughter’ by clean throat-cut) maintains the lay worshiper himself as subject (Swete LXX harmonizes to plural σφάξουσι ‘they shall slaughter’): the offerer slaughters בֶּן הַבָּקָר (lit. ‘son of the herd’ = young bull, cf. Exod 29:1), after which Aaronic priestly mediation begins—בְּנֵי אַהֲרֹן הַכֹּהֲנִים (‘Aaron’s sons, the priests’; Swete LXX inverts to οἱ ἱερεῖς οἱ υἱοὶ Ἀαρών) collect and present the blood (וְהִקְרִיבוּ) and forcefully dash it from a basin against all sides of the outer bronze altar (וְזָרְקוּ, זָרַק H2236 ‘toss / dash / splash,’ rigorously distinct from finger-sprinkling נָזָה H5137; Swete LXX προσχεοῦσιν). Relative clause אֲשֶׁר־פֶּתַח אֹהֶל מוֹעֵד locates the bronze altar in the courtyard directly before the Tent entrance (Exod 40:29). Fourth of 9× H3068 tokens (לִפְנֵי יְהוָה)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LEV-01-P1",
+      "is_poetry": false,
+      "analytical": "And he shall skin [flay] the burnt-offering and cut it up into its pieces.",
+      "literary": "Then he shall skin the burnt offering and cut it into pieces.",
+      "dynamic": "Next, he is to skin the burnt offering and cut it into pieces.",
+      "exegetical_note": "Concise 6-token ritual prescription keeping 3ms singular verbs for the lay offerer (Swete LXX again shifts to plural ἐκδείραντες ... μελιοῦσιν, assigning skinning and jointing to the priests): Hiphil weqatal וְהִפְשִׁיט (פָּשַׁט H6584, ‘strip off the hide / flay / skin’—the removed hide later becomes the officiating priest’s perquisite in 7:8) followed by cognate Piel weqatal וְנִתַּח אֹתָהּ לִנְתָחֶיהָ (נָתַח H5408 + נֵתַח H5409, ‘divide / cut up into its joints/pieces,’ matching Exod 29:17; Swete LXX κατὰ μέλη). Feminine pronominal suffixes (-âh, -eyhâ) agree grammatically with feminine הָעֹלָה (‘the burnt offering’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LEV-01-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Aaron the priest shall put fire upon the altar and arrange wood upon the fire.",
+      "literary": "And the sons of Aaron the priest shall put fire on the altar and arrange wood on the fire.",
+      "dynamic": "Then the sons of Aaron the priest are to place fire on the altar and arrange wood on the fire.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Both occurrences of עַל (H5921, ‘upon / on’) print ‘forasmuch as.’ Distinctively in MT, singular הַכֹּהֵן (‘the priest’) modifies Aaron (‘the sons of Aaron the priest,’ contrasting with plural הַכֹּהֲנִים ‘the priests’ in vv. 5, 8, 11; Swete LXX levels to plural οἱ υἱοὶ Ἀαρὼν οἱ ἱερεῖς). Placing fire (אֵשׁ H784) on the altar and laying out kindling wood (וְעָרְכוּ עֵצִים, עָרַךְ H6186 ‘arrange in order’) reflects the initial establishment of altar worship prior to the perpetual fire inaugurated from Yahweh’s presence in 9:24 and maintained morning by morning in 6:5–6 (Eng 6:12–13). Marks the final verse of ch. 1 preserved in 4QLevᶜ (4Q25, extant 1:1–7)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LEV-01-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Aaron, the priests, shall arrange the pieces—the head and the suet [fat]—upon the wood that [is] upon the fire that [is] upon the altar.",
+      "literary": "And Aaron’s sons the priests shall arrange the pieces, including the head and the fat, on the wood that is on the fire on the altar.",
+      "dynamic": "Aaron’s sons, the priests, must then arrange the pieces, including the head and the fat, on the burning wood on the altar.",
+      "exegetical_note": "FOUR OSHB OVERRIDES: הָרֹאשׁ (H7218, ‘the head’) prints ‘Rôsh,’ and all three tokens of עַל (H5921, ‘upon / on’) print ‘forasmuch as.’ Features the rare sacrificial noun פֶּדֶר (הַפָּדֶר, H6309, ‘suet / visceral fat’; Swete LXX τὸ στέαρ), occurring only 3× in the entire Old Testament—exclusively in burnt-offering contexts (Lev 1:8, 12; 8:20), distinguishing the burnt-offering fat chunks laid over the wood from general visceral fat חֵלֶב (H2459) in peace and sin offerings. Notice MT’s unjoined apposition אֵת הַנְּתָחִים אֶת־הָרֹאשׁ וְאֶת־הַפָּדֶר (Swete LXX inserts καί before τὴν κεφαλήν) and its solemn threefold spatial cadence עַל־הָעֵצִים אֲשֶׁר עַל־הָאֵשׁ אֲשֶׁר עַל־הַמִּזְבֵּחַ. Preserved in the En-Gedi Leviticus Scroll (EGLev, 1:1–9; no Qumran DSS survive at 1:8–10)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LEV-01-P1",
+      "is_poetry": false,
+      "analytical": "And its entrails and its lower-legs he shall wash with the water; and the priest shall turn into smoke the whole [offering] upon the altar—a burnt-offering, a food-offering [gift-offering] of a soothing aroma [pleasing-scent] to YHWH.",
+      "literary": "But its entrails and its legs he shall wash with water. And the priest shall offer the whole of it up in smoke on the altar as a burnt offering, a food offering with a pleasing aroma to Yahweh.",
+      "dynamic": "The offerer must wash the internal organs and lower legs with water, and then the priest will burn the entire animal on the altar as a burnt offering, a food offering with a pleasing aroma to Yahweh.",
+      "exegetical_note": "KEY SACRIFICIAL CHARTER LOCKS — אִשֶּׁה (H801), קָטַר (H6999), AND רֵיחַ־נִיחוֹחַ (H7381 + H5207): (1) Locked Pentateuch term אִשֶּׁה (H801; 65× OT, 63× Torah, 42× LEV, 28× LEV 1–15) is rendered ‘food offering’ in OLV/ODV (‘food-offering [gift-offering]’ in OAV; Swete LXX θυσία here, κάρπωμα elsewhere). Older etymology (reflected in BDB H801 and the traditional rendering ‘an offering made by fire’) linked אִשֶּׁה to אֵשׁ (‘fire,’ H784); however, biblical usage decisively includes unburned items—such as the twelve loaves of the bread of the Presence eaten wholly by the priests (24:7–9), the priestly share of grain offerings (2:3, 10), and poured wine drink offerings (Num 15:10)—matching West Semitic/Ugaritic ʾitt (‘gift / food offering’) and paralleling לֶחֶם אִשֶּׁה (‘food of a food offering,’ 3:11, 16) and לֶחֶם אֱלֹהִים (‘food of God,’ 21:6; Num 28:2). (2) OSHB OVERRIDE: Hiphil weqatal וְהִקְטִיר (קָטַר H6999, ‘turn into fragrant sacrificial smoke’ on the altar; directional הַמִּזְבֵּחָה ‘upon the altar’) prints ‘incense’—strictly distinguished throughout Leviticus from disposal burning outside the camp (שָׂרַף H8313). (3) Locked construct phrase רֵיחַ־נִיחוֹחַ (H7381 + H5207, from נוּחַ ‘rest / tranquilize’; spelled plene נִיחוֹחַ here vs. defective נִיחֹחַ in vv. 13, 17; Swete LXX ὀσμὴ εὐωδίας, echoed in Eph 5:2; Phil 4:18) is locked as ‘soothing aroma [pleasing-scent]’ (OAV) and ‘pleasing aroma’ (OLV/ODV), avoiding archaic ‘sweet savor.’ Singular יִרְחַץ (רָחַץ H7364) has the offerer wash the soiled entrails (קֶרֶב H7130) and lower shanks (dual כָּרָע H3767) before the priest turns everything (אֶת־הַכֹּל) into smoke (Swete LXX pluralizes both πλυνοῦσιν and ἐπιθήσουσιν οἱ ἱερεῖς). Fifth of 9× H3068 tokens (לַיהוָה). Final verse of ch. 1 extant in EGLev."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LEV-01-P2",
+      "is_poetry": false,
+      "analytical": "And if his offering [is] from the flock—from the sheep or from the goats—for a burnt-offering, a male, unblemished [complete], he shall bring it near.",
+      "literary": "If his offering for a burnt offering is from the flock, from the sheep or from the goats, he shall present an unblemished male.",
+      "dynamic": "If his burnt offering comes from the flock—either a sheep or a goat—he must present a male without defect.",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 2 (vv. 10–13), the middle economic tier of burnt offering drawn from small livestock (הַצֹּאן H6629, ‘the flock’). OSHB OVERRIDE: Conjunction אוֹ (H176, ‘or’) prints erroneous homograph gloss ‘desire.’ Notice the distinctively Levitical metathesized form הַכְּשָׂבִים (כֶּשֶׂב H3775, ‘sheep / lambs,’ alternating with standard כֶּבֶשׂ) paired with collective הָעִזִּים (עֵז H5795, ‘goats’—OSHB gloss prints ‘she-goat,’ yet the plural denotes the species as a whole, here explicitly specified as זָכָר תָּמִים ‘an unblemished male’). MAJOR SWETE LXX EXPANSION: Swete LXX inserts both τῷ κυρίῳ (‘to the Lord’) after τὸ δῶρον αὐτοῦ AND a complete hand-laying clause at the end (καὶ ἐπιθήσει τὴν χεῖρα ἐπὶ τὴν κεφαλὴν αὐτοῦ ‘and he shall lay his hand on its head’), harmonizing the flock rite with v. 4. ZERO Qumran DSS or En-Gedi manuscripts preserve Lev 1:10."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LEV-01-P2",
+      "is_poetry": false,
+      "analytical": "And he shall slaughter it on [the] side [flank] of the altar northward before [the face of] YHWH; and [the] sons of Aaron, the priests, shall toss [dash] its blood against [upon] the altar all around.",
+      "literary": "He shall slaughter it on the north side of the altar before Yahweh, and Aaron’s sons the priests shall dash its blood against the sides of the altar all around.",
+      "dynamic": "He must slaughter it on the north side of the altar before Yahweh, and Aaron’s sons, the priests, are to splash its blood against all sides of the altar.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Both occurrences of עַל (H5921, ‘on / against’) print ‘forasmuch as.’ Introduces the precise liturgical orientation עַל יֶרֶךְ הַמִּזְבֵּחַ צָפֹנָה (יָרֵךְ H3409, lit. ‘thigh / flank / side’ + directional צָפֹנָה ‘northward,’ Swete LXX ἐκ πλαγίων τοῦ θυσιαστηρίου πρὸς βορρᾶν), designating the open north courtyard flank of the bronze altar as the slaughtering station (distinct from the eastern ash heap in v. 16, and later shared by sin and guilt offerings in 4:24; 6:18; 7:2). As in v. 5, MT retains singular וְשָׁחַט (‘he shall slaughter,’ the offerer) followed by priestly blood dashing (וְזָרְקוּ, זָרַק H2236; Swete LXX again pluralizes σφάξουσιν). Sixth of 9× H3068 tokens (לִפְנֵי יְהוָה). Beginning here (1:11–17), 4QLevᵇ (4Q24) is extant."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LEV-01-P2",
+      "is_poetry": false,
+      "analytical": "And he shall cut it up into its pieces, together with its head and its suet [fat]; and the priest shall arrange them upon the wood that [is] upon the fire that [is] upon the altar.",
+      "literary": "Then he shall cut it into pieces, along with its head and its fat, and the priest shall arrange them on the wood that is on the fire on the altar.",
+      "dynamic": "He is to cut it into pieces, separating its head and its fat, and the priest will arrange them on the burning wood on the altar.",
+      "exegetical_note": "FOUR OSHB OVERRIDES: רֹאשׁוֹ (H7218, ‘its head’) prints ‘Rôsh,’ and all three tokens of עַל (H5921, ‘upon / on’) print ‘forasmuch as.’ Second of only three OT occurrences of פֶּדֶר (פִּדְרוֹ, H6309 ‘suet / fat’; cf. 1:8; 8:20). Skinning (explicit in v. 6) is left implicit for the flock animal, while Piel weqatal וְנִתַּח אֹתוֹ לִנְתָחָיו (‘cut it up into its pieces’) links וְאֶת־רֹאשׁוֹ וְאֶת־פִּדְרוֹ (‘and its head and its suet’) directly into the collective resumptive pronoun אֹתָם (‘them’) arranged by the officiating priest (singular הַכֹּהֵן in MT; Swete LXX levels both verbs and subject to plural διελοῦσιν ... ἐπιστοιβάσουσιν ... οἱ ἱερεῖς)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LEV-01-P2",
+      "is_poetry": false,
+      "analytical": "But the entrails and the lower-legs he shall wash with the water; and the priest shall bring-near the whole [offering] and turn [it] into smoke upon the altar; a burnt-offering it [is], a food-offering of a soothing aroma to YHWH.",
+      "literary": "But the entrails and the legs he shall wash with water. Then the priest shall present the whole of it and offer it up in smoke on the altar; it is a burnt offering, a food offering with a pleasing aroma to Yahweh.",
+      "dynamic": "The offerer must wash the internal organs and lower legs with water, and then the priest will present all of it and burn it on the altar. It is a burnt offering, a food offering with a pleasing aroma to Yahweh.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Hiphil weqatal וְהִקְטִיר (קָטַר H6999, ‘turn into sacrificial smoke’) prints ‘incense,’ and אִשֵּׁה (H801, locked ‘food offering’) prints ‘an offering made by fire.’ Parallels v. 9 closely while adding explicit priestly presentation (וְהִקְרִיב הַכֹּהֵן אֶת־הַכֹּל ‘and the priest shall present the whole’) before burning upon the altar (directional הַמִּזְבֵּחָה). Notice the masculine pronoun הוּא (‘it,’ referring ad sensum to the male sacrificial animal/offering קָרְבָּן rather than grammatically feminine עֹלָה, matching Exod 29:14, 18 and Lev 1:17) and defective spelling נִיחֹחַ (H5207, contrast plene נִיחוֹחַ in v. 9; locked ‘soothing aroma’ / ‘pleasing aroma’). Seventh of 9× H3068 tokens (לַיהוָה). Both 4QExod-Levᶠ (4Q17, extant 1:13–15, 17) and 4QLevᵇ (4Q24) are extant here."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LEV-01-P3",
+      "is_poetry": false,
+      "analytical": "And if his offering to YHWH [is] a burnt-offering from the birds [flying-creatures], then he shall bring-near his offering from the turtledoves or from [the] young-pigeons [sons of the dove].",
+      "literary": "If his offering to Yahweh is a burnt offering of birds, then he shall bring his offering from the turtledoves or from the young pigeons.",
+      "dynamic": "If his burnt offering to Yahweh is a bird, he must bring his offering from the turtledoves or young pigeons.",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 3 (vv. 14–17), the third economic tier enabling the poorest Israelites to offer a full עֹלָה without exclusion (cf. 5:7; 12:8, fulfilled by Mary and Joseph in Luke 2:24). OSHB OVERRIDE: Conjunction אוֹ (H176, ‘or’) prints erroneous homograph gloss ‘desire.’ Collective הָעוֹף (עוֹף H5775, ‘flying creatures / birds’) is restricted to two universally accessible clean species: migratory turtledoves (הַתֹּרִים, תּוֹר H8449; Swete LXX τρυγόνων) or young pigeons (בְּנֵי הַיּוֹנָה, lit. ‘sons of the dove/pigeon,’ יוֹנָה H3123; Swete LXX simplifies to τῶν περιστερῶν ‘pigeons’). Unlike herd and flock victims (vv. 3, 10), no male sex requirement or hand-laying rite is imposed upon a bird. Swete LXX shifts the protasis verb to 2sg προσφέρῃς (‘if you bring’). Eighth of 9× H3068 tokens (לַיהוָה)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LEV-01-P3",
+      "is_poetry": false,
+      "analytical": "And the priest shall bring it near to the altar and wring-off [nip-off] its head and turn [it] into smoke upon the altar; and its blood shall be drained out against [upon] [the] wall [side] of the altar.",
+      "literary": "The priest shall bring it to the altar, wring off its head, and offer it up in smoke on the altar; and its blood shall be drained out against the side of the altar.",
+      "dynamic": "The priest is to bring it to the altar, wring off its head, and burn the head on the altar, while its blood is drained out against the side of the altar.",
+      "exegetical_note": "THREE OSHB OVERRIDES: רֹאשׁוֹ (H7218, ‘its head’) prints ‘Rôsh,’ וְהִקְטִיר (קָטַר H6999, ‘turn into smoke’) prints ‘incense,’ and עַל (H5921, ‘against / upon’) prints ‘forasmuch as.’ Pairs two exceptionally rare sacrificial verbs unique to avian offerings: (1) Qal weqatal וּמָלַק (מָלַק H4454, occurring ONLY 2× in the entire Old Testament—here and 5:8; Swete LXX ἀποκνίσει ‘pinch/nip off’), denoting wringing or pinching off the bird’s neck with the priest’s thumbnail (completely severed here for the burnt offering, contrasting with explicit לֹא יַבְדִּיל ‘he shall not sever it’ in the bird sin offering of 5:8); and (2) Niphal weqatal וְנִמְצָה (מָצָה H4680, ‘be drained / squeezed out,’ only 1:15 and 5:9 in Leviticus; Swete LXX active στραγγιεῖ), pressing the small volume of blood directly against the קִיר (‘wall / side,’ H7023; Swete LXX reads βάσιν ‘base’) of the altar. Because a bird’s slaughter requires specialized priestly handling, the priest performs every step from v. 15 onward."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LEV-01-P3",
+      "is_poetry": false,
+      "analytical": "And he shall remove its crop with its feathers [plumage], and he shall throw it beside the altar eastward, to [the] place of the fat-ashes.",
+      "literary": "He shall remove its crop with its feathers and cast it beside the altar on the east side, in the place for the ashes.",
+      "dynamic": "He must remove its crop along with its feathers and throw them on the east side of the altar, in the place for the ashes.",
+      "exegetical_note": "Features the absolute OT hapax legomenon מֻרְאָתוֹ (מֻרְאָה H4760, ‘its crop / craw’—the bird’s upper digestive pouch containing undigested seed and grit; Swete LXX τὸν πρόλοβον). Paired בְּנֹצָתָהּ (נוֹצָה H5133, 4× OT: Lev 1:16; Job 39:13; Ezek 17:3, 7; feminine suffix referring back to feminine מֻרְאָה) denotes ‘with its feathers / plumage’ (matching Swete LXX σὺν τοῖς πτεροῖς; an alternative philological proposal links it to Aramaic/Hebrew roots for ‘contents / filth’ inside the crop). The discarded waste is flung (וְהִשְׁלִיךְ, שָׁלַךְ H7993) to the east side (קֵדְמָה H6924) of the altar at מְקוֹם הַדָּשֶׁן (‘the place of the fat-ashes,’ דֶּשֶׁן H1880—ashes saturated with sacrificial fat, later carried to a clean place outside the camp in 6:3–4 [Eng 6:10–11]), keeping it opposite the sanctuary entrance to the west and the north slaughter side (v. 11). 4QLevᵇ (4Q24) is extant here (4Q17 has a lacuna at 1:16)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LEV-01-P3",
+      "is_poetry": false,
+      "analytical": "And he shall tear it open by its wings—he shall not separate [sever] [it]—and the priest shall turn it into smoke upon the altar, upon the wood that [is] upon the fire; a burnt-offering it [is], a food-offering of a soothing aroma to YHWH.’”",
+      "literary": "Then he shall tear it open by its wings without severing it completely, and the priest shall offer it up in smoke on the altar, on the wood that is on the fire. It is a burnt offering, a food offering with a pleasing aroma to Yahweh.’”",
+      "dynamic": "Then he is to tear it open by its wings without dividing it completely, and the priest will burn it on the altar, on the burning wood. It is a burnt offering, a food offering with a pleasing aroma to Yahweh.’”",
+      "exegetical_note": "FOUR OSHB OVERRIDES: וְהִקְטִיר (קָטַר H6999, ‘turn into smoke’) prints ‘incense,’ both occurrences of עַל (H5921, ‘upon / on’) print ‘forasmuch as,’ and אִשֵּׁה (H801, locked ‘food offering’) prints ‘an offering made by fire.’ Piel weqatal וְשִׁסַּע (שָׁסַע H8156, ‘tear open / cleave’; Swete LXX ἐκκλάσει ‘break open’) splits the small bird by its wings (dual כְּנָפָיו, כָּנָף H3671) so it burns evenly, while negative Hiphil לֹא יַבְדִּיל (locked בָּדַל H914, ‘separate / sever’; Swete LXX καὶ οὐ διελεῖ) forbids pulling it into two halves so the offering remains whole on the fire. Strikingly, the poor Israelite’s single bird receives the exact same climactic divine-acceptance formula as the wealthy worshiper’s bull (v. 9) and sheep/goat (v. 13): עֹלָה הוּא אִשֵּׁה רֵיחַ נִיחֹחַ לַיהוָה (ninth and final H3068 token in ch. 1). Yahweh’s continuous speech from the tent of meeting proceeds directly into ch. 2 (closing quotation marks placed here for chapter-level typographical balance). Both 4QExod-Levᶠ (4Q17) and 4QLevᵇ (4Q24) are extant here."
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 85,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-85-P1",
+      "title": "Remembrance of Yahweh’s Past Favor and Forgiveness",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "PSA-85-P2",
+      "title": "Plea for Renewal, Revival, and Steadfast Love",
+      "start_verse": 5,
+      "end_verse": 8
+    },
+    {
+      "id": "PSA-85-P3",
+      "title": "Oracle of Peace and the Meeting of Covenant Virtues",
+      "start_verse": 9,
+      "end_verse": 14
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-85-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster]. Of the sons of Korah. A psalm [melody].",
+      "literary": "For the choirmaster. Of the sons of Korah. A psalm.",
+      "dynamic": "For the choir director. Of the sons of Korah. A psalm.",
+      "exegetical_note": "Masoretic paragraph start; MT 85:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 85:2–14 = EV 85:1–13; Swete 84:1–14 aligns 1:1 with MT). WLC marks a paseq after לַמְנַצֵּחַ. Swete 84:1 reads Εἰς τὸ τέλος· τοῖς υἱοῖς Κόρε ψαλμός. Second psalm of the Yahwistic appendix to Book III (Ps 84–89): 4× יְהוָה (H3068: vv. 2, 8, 9, 13) vs. only 1× אֱלֹהִים (v. 5) and 1× הָאֵל (v. 9), alongside 1× סֶלָה (v. 3) and 1× Masoretic Ketiv/Qere (v. 2)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-85-P1",
+      "is_poetry": true,
+      "analytical": "You have shown-favor, YHWH, [to] your land;\nyou have restored [turned-back] [the] fortunes [captivity] of Jacob.",
+      "literary": "You showed goodwill toward your land, Yahweh;\nyou turned back the fortunes of Jacob.",
+      "dynamic": "You have shown deep favor to your land, Yahweh;\nyou have restored the fortunes of Jacob.",
+      "exegetical_note": "MT 85:2 [EV 85:1]; Swete 84:2 (Εὐδόκησας, Κύριε, τὴν γῆν σου, ἀπέστρεψας τὴν αἰχμαλωσίαν Ἰακώβ·). First of 4 occurrences of יְהוָה (H3068) in Psalm 85. Masoretic Ketiv/Qere: Ketiv שבות (šĕbût) vs. Qere שְׁבִית (šĕbît, H7622; identical K/Q recurs in Ps 126:4). Primary tiers follow the Masoretic Qere within the classic covenantal restoration idiom שׁוּב שְׁבִית/שְׁבוּת (‘turn the turning / restore the fortunes,’ or ‘bring back the captivity,’ cf. Deut 30:3; Job 42:10; Swete ἀπέστρεψας τὴν αἰχμαλωσίαν). Qal רָצִיתָ (רָצָה ‘be pleased with, show favor to,’ H7521) recalls Yahweh’s past gracious intervention as the foundation for the present petition in vv. 5–8."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-85-P1",
+      "is_poetry": true,
+      "analytical": "You have lifted-away [forgiven] [the] iniquity of your people;\nyou have covered all their sin.\nSelah",
+      "literary": "You carried away your people’s wrongdoing;\nyou veiled every single sin of theirs.\nSelah",
+      "dynamic": "You lifted away the guilt of your people;\nyou covered over every one of their sins.\nSelah",
+      "exegetical_note": "MT 85:3 [EV 85:2]; Swete 84:3 (ἀφῆκας τὰς ἀνομίας τῷ λαῷ σου, ἐκάλυψας τὰς ἁμαρτίας αὐτῶν. διάψαλμα.). Classic twin forgiveness verbs echoing Ps 32:1: Qal נָשָׂאתָ (‘lifted away, bore off, forgave,’ H5375) of עָוֺן (‘iniquity, guilt,’ H5771) and Piel כִּסִּיתָ (‘covered over,’ H3680) of כָל־חַטָּאתָם (‘all their sin,’ collective singular H2403). Sole סֶלָה (H5542; Swete διάψαλμα) in Psalm 85."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-85-P1",
+      "is_poetry": true,
+      "analytical": "You have gathered-in [withdrawn] all your fury;\nyou have turned-back from [the] burning-heat of your anger.",
+      "literary": "You drew back all your blazing fury;\nyou pulled away from the heat of your wrath.",
+      "dynamic": "You drew back all your raging fury;\nyou turned away from the heat of your blazing anger.",
+      "exegetical_note": "MT 85:4 [EV 85:3]; Swete 84:4 (κατέπαυσας τὴν ὀργήν σου, ἀπέστρεψας ἀπὸ ὀργῆς θυμοῦ σου.). Pairs Qal אָסַפְתָּ (אָסַף ‘gather in, pull back, withdraw,’ H622) of עֶבְרָתֶךָ (‘your overflowing fury,’ H5678) with internal Hiphil הֱשִׁיבוֹתָ (‘turned back [from],’ שׁוּב H7725) מֵחֲרוֹן אַפֶּךָ (‘from the burning heat of your anger,’ H2740 + H639; cf. Exod 32:12)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-85-P2",
+      "is_poetry": true,
+      "analytical": "Restore us, God of our salvation,\nand break-off [put-an-end-to] your vexation toward us!",
+      "literary": "Bring us back again, God of our deliverance,\nand break off your displeasure with us!",
+      "dynamic": "Restore us once again, God of our salvation,\nand lay aside your anger against us!",
+      "exegetical_note": "MT 85:5 [EV 85:4]; Swete 84:5 (ἐπίστρεψον ἡμᾶς, ὁ θεὸς τῶν σωτηρίων ἡμῶν, καὶ ἀπόστρεψον τὸν θυμόν σου ἀφ᾽ ἡμῶν.). Pivots sharply from recalled mercy (vv. 2–4) to urgent present crisis (vv. 5–8), repeating the root שׁוּב in transitive Qal imperative שׁוּבֵנוּ (‘restore us / turn us back,’ H7725; cf. Num 10:36). Sole אֱלֹהִים (H430) in Psalm 85 (אֱלֹהֵי יִשְׁעֵנוּ ‘God of our salvation,’ H3468). Hiphil imperative וְהָפֵר is BDB פָּרַר I (‘break, frustrate, annul, put an end to,’ H6565—NOT homograph פָּרַר II ‘split/divide’ printed in automated OSHB glosses!) with כַּעַסְךָ (‘your vexation/indignation,’ H3708)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-85-P2",
+      "is_poetry": true,
+      "analytical": "Forever will you be-angry with us?\nWill you draw-out your anger to generation and generation?",
+      "literary": "Will your wrath burn against us without end?\nWill you stretch your anger from age to age?",
+      "dynamic": "Will you stay angry with us forever?\nWill you stretch out your wrath from one generation to the next?",
+      "exegetical_note": "MT 85:6 [EV 85:5]; Swete 84:6 (μὴ εἰς τὸν αἰῶνα ὀργισθήσῃ ἡμῖν; ἢ διατενεῖς τὴν ὀργήν σου ἀπὸ γενεᾶς εἰς γενεάν;). Lament interrogative הַלְעוֹלָם (‘forever?’) pairs Qal תֶּאֱנַף (אָנַף ‘be angry,’ H599; cf. Ps 79:5) with vivid Qal תִּמְשֹׁךְ (מָשַׁךְ ‘draw out, stretch out, prolong,’ H4900) אַפְּךָ לְדֹר וָדֹר (‘your anger to generation after generation,’ H639 + H1755)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-85-P2",
+      "is_poetry": true,
+      "analytical": "Will not you yourself turn-back [again] [and] revive us,\nso that your people may rejoice in you?",
+      "literary": "Will you not turn once more and restore our life,\nso that your people may take joy in you?",
+      "dynamic": "Will you not turn back and breathe new life into us,\nso that your people may rejoice in you once more?",
+      "exegetical_note": "MT 85:7 [EV 85:6]; Swete 84:7 (ὁ θεός, σὺ ἐπιστρέψας ζωώσεις ἡμᾶς, καὶ ὁ λαός σου εὐφρανθήσεται ἐπὶ σοί.). Pausal 2ms suffix בָךְ (‘in you,’ addressing God) is mis-tagged Sp2fs in OSHB—translate strictly masculine! Expectant rhetorical question הֲלֹא־אַתָּה (‘Will not you yourself?’; note Swete reads vocative ὁ θεός, σὺ) employs auxiliary Qal תָּשׁוּב (‘return, do again’) asyndetically before Piel תְּחַיֵּנוּ (חָיָה ‘revive, restore to life,’ H2421; cf. Ps 80:19), aiming at joyous covenant fellowship (יִשְׂמְחוּ־בָךְ, H8055)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-85-P2",
+      "is_poetry": true,
+      "analytical": "Make-us-see, YHWH, your steadfast-love,\nand your salvation give to us!",
+      "literary": "Let us witness your steadfast love, Yahweh,\nand bestow your deliverance upon us!",
+      "dynamic": "Reveal your unfailing love to us, Yahweh,\nand grant us your deliverance!",
+      "exegetical_note": "MT 85:8 [EV 85:7]; Swete 84:8 (δεῖξον ἡμῖν, Κύριε, τὸ ἔλεός σου, καὶ τὸ σωτήριόν σου, Κύριε, δῴης ἡμῖν.). Second of 4 occurrences of יְהוָה (H3068) in Psalm 85, closing the petition section with a crisp chiastic plea: Hiphil imperative הַרְאֵנוּ (‘cause us to see, show us,’ H7200) + חַסְדֶּךָ (BDB חֶסֶד I ‘steadfast love, covenant loyalty,’ H2617—never homograph ‘shame/reproach’!), and וְיֶשְׁעֲךָ תִּתֶּן־לָנוּ (‘and your salvation grant to us,’ H3468 + H5414)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-85-P3",
+      "is_poetry": true,
+      "analytical": "Let me hear what God, YHWH, will speak;\nfor he will speak peace to his people and to his faithful-ones,\nbut let them not turn-back to folly!",
+      "literary": "I will attend to what God, Yahweh, declares;\nfor he proclaims peace to his people and his loyal ones—\nonly let them never drift back into folly!",
+      "dynamic": "I will listen closely to what God, Yahweh, is about to say,\nfor he promises peace to his people and his devoted followers;\nlet them never return to their foolish ways!",
+      "exegetical_note": "MT 85:9 [EV 85:8]; Swete 84:9 (ἀκούσομαι τί λαλήσει ἐν ἐμοὶ Κύριος ὁ θεός, ὅτι λαλήσει εἰρήνην ἐπὶ τὸν λαὸν αὐτοῦ καὶ ἐπὶ τοὺς ὁσίους αὐτοῦ καὶ τοὺς ἐπιστρέφοντας πρὸς αὐτὸν καρδίαν.). WLC marks two paseqs, after הָאֵל and after כִּי. Third of 4 occurrences of יְהוָה (H3068), combined with articular הָאֵל (‘God, Yahweh’). Cohortative אֶשְׁמְעָה (‘let me hear/listen’) introduces a liturgical oracle of שָׁלוֹם (‘peace, wholeness,’ H7965) for עַמּוֹ (‘his people’) and חֲסִידָיו (‘his faithful/loyal ones,’ H2623). Notable MT/LXX divergence in colon 3: MT closes with jussive warning וְאַל־יָשׁוּבוּ לְכִסְלָה (‘and let them not turn back to folly,’ H3690), whereas Swete reads καὶ τοὺς ἐπιστρέφοντας πρὸς αὐτὸν καρδίαν (‘and to those who turn their heart to him,’ reflecting a Vorlage reading וְאֶל־שָׁבֵי לֵב or similar)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-85-P3",
+      "is_poetry": true,
+      "analytical": "Surely near to those-fearing him [is] his salvation,\nthat glory may dwell in our land.",
+      "literary": "Truly his deliverance stands close to those who fear him,\nso that splendor may abide within our land.",
+      "dynamic": "Surely his deliverance is near to all who revere him,\nso that his glory may make its home in our land.",
+      "exegetical_note": "MT 85:10 [EV 85:9]; Swete 84:10 (πλὴν ἐγγὺς τῶν φοβουμένων αὐτὸν τὸ σωτήριον αὐτοῦ, τοῦ κατασκηνῶσαι δόξαν ἐν τῇ γῇ ἡμῶν.). WLC marks a paseq after אַךְ. Asseverative particle אַךְ (‘surely, indeed,’ H389) assures יְרֵאָיו (‘those who fear/revere him,’ H3373) that יִשְׁעוֹ (‘his salvation,’ H3468) is קָרוֹב (‘near,’ H7138). Purpose infinitive לִשְׁכֹּן כָּבוֹד בְּאַרְצֵנוּ (שָׁכַן ‘dwell, abide,’ H7931 + כָּבוֹד ‘glory,’ H3519) invokes the radiant dwelling presence of God in the sanctuary and land (Exod 40:34–35; Ezek 43:4–9; resonating later in John 1:14)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-85-P3",
+      "is_poetry": true,
+      "analytical": "Steadfast-love and truth [faithfulness] have met-together;\nrighteousness and peace have kissed.",
+      "literary": "Steadfast love and truth have come face to face;\nrighteousness and peace have met with a kiss.",
+      "dynamic": "Unfailing love and faithfulness arrive in warm embrace;\nrighteousness and peace greet each other with a kiss.",
+      "exegetical_note": "MT 85:11 [EV 85:10]; Swete 84:11 (ἔλεος καὶ ἀλήθεια συνήντησαν, δικαιοσύνη καὶ εἰρήνη κατεφίλησαν·). Celebrated poetic personification uniting four foundational covenant virtues: חֶסֶד (‘steadfast love,’ H2617—never automated gloss ‘shame’!) and אֱמֶת (‘truth, faithfulness,’ H571) meeting via reciprocal Niphal נִפְגָּשׁוּ (פָּגַשׁ ‘meet together,’ H6298), while צֶדֶק (‘righteousness,’ H6664) and שָׁלוֹם (‘peace, wholeness,’ H7965) embrace via Qal נָשָׁקוּ (BDB נָשַׁק I ‘kiss,’ H5401—confirmed by Swete κατεφίλησαν, never homograph נָשַׁק II ‘handle/be equipped’ printed in automated OSHB glosses!). Prophetic Qatal verbs present the promised harmony as vividly accomplished."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-85-P3",
+      "is_poetry": true,
+      "analytical": "Truth [faithfulness] from [the] earth springs-up,\nand righteousness from [the] heavens looks-down.",
+      "literary": "Truth springs upward from the earth,\nand righteousness leans down from the heavens to look.",
+      "dynamic": "Faithfulness sprouts upward out of the earth,\nand righteousness gazes down from the heavens.",
+      "exegetical_note": "MT 85:12 [EV 85:11]; Swete 84:12 (ἀλήθεια ἐκ τῆς γῆς ἀνέτειλεν, καὶ δικαιοσύνη ἐκ τοῦ οὐρανοῦ διέκυψεν.). Extends v. 11’s covenantal reunion into a vertical communion of earth and heaven: אֱמֶת (‘truth, faithfulness,’ H571) sprouts like living vegetation (Qal תִּצְמָח, צָמַח ‘sprout, spring up,’ H6779; cf. Isa 45:8) from אֶרֶץ (‘earth’), answered from above as צֶדֶק (‘righteousness,’ H6664) leans out to look down (Niphal נִשְׁקָף, שָׁקַף ‘lean over and look down,’ H8259; Swete διέκυψεν) from שָׁמַיִם (‘the heavens’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-85-P3",
+      "is_poetry": true,
+      "analytical": "Indeed, YHWH will give what-is-good,\nand our land will yield [give] its produce.",
+      "literary": "Surely Yahweh will grant what is good,\nand our land will bring forth its full yield.",
+      "dynamic": "Yes, Yahweh will lavish us with every good gift,\nand our land will yield an abundant harvest.",
+      "exegetical_note": "MT 85:13 [EV 85:12]; Swete 84:13 (καὶ γὰρ ὁ κύριος δώσει χρηστότητα, καὶ ἡ γῆ ἡμῶν δώσει τὸν καρπὸν αὐτῆς.). Fourth and final occurrence of יְהוָה (H3068) in Psalm 85. Links spiritual restoration directly to covenantal fertility of the land (Lev 26:4; Deut 28:12; Ps 67:7; 84:12): הַטּוֹב (‘what is good,’ H2896, encompassing seasonal rain and shalom) causes אַרְצֵנוּ (‘our land’) to yield יְבוּלָהּ (‘its produce/harvest,’ H2981)—using the same verb נָתַן (‘give/yield’) in both cola to mirror heaven’s gift and earth’s grateful response."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-85-P3",
+      "is_poetry": true,
+      "analytical": "Righteousness before him will walk,\nand will set for a way his footsteps.",
+      "literary": "Righteousness will march ahead before him,\nand make his footsteps a pathway to follow.",
+      "dynamic": "Righteousness will go before him like a royal herald,\nand turn his footsteps into a path for us to walk.",
+      "exegetical_note": "MT 85:14 [EV 85:13]; Swete 84:14 (δικαιοσύνη ἐναντίον αὐτοῦ προπορεύσεται, καὶ θήσει εἰς ὁδὸν τὰ διαβήματα αὐτοῦ.). Closes the psalm with a regal processional image: personified צֶדֶק (‘righteousness,’ H6664) marches ahead (intensive Piel יְהַלֵּךְ, H1980) לְפָנָיו (‘before him,’ like a royal forerunner; cf. Ps 89:15). Concise colon 2, וְיָשֵׂם לְדֶרֶךְ פְּעָמָיו (שׂוּם ‘set, make,’ H7760 + דֶּרֶךְ ‘way, road,’ H1870 + פַּעַם ‘footstep, pace,’ H6471; Swete θήσει εἰς ὁδὸν τὰ διαβήματα αὐτοῦ), pictures righteousness making Yahweh’s footsteps a highway for his people to follow (or setting Yahweh’s own steps upon the road to visit his restored land)."
+    }
+  ]
+}

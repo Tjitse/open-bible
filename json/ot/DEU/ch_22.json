@@ -1,0 +1,296 @@
+{
+  "book_code": "DEU",
+  "book_name": "Deuteronomy",
+  "chapter": 22,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DEU-22-P1",
+      "title": "Restoring a Neighbor’s Lost Property and Fallen Animals",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "DEU-22-P2",
+      "title": "Laws of Attire, Wildlife Compassion, Safety, Mixtures, and Tassels",
+      "start_verse": 5,
+      "end_verse": 12
+    },
+    {
+      "id": "DEU-22-P3",
+      "title": "Accusations Against a New Bride",
+      "start_verse": 13,
+      "end_verse": 21
+    },
+    {
+      "id": "DEU-22-P4",
+      "title": "Laws Concerning Adultery and Sexual Assault",
+      "start_verse": 22,
+      "end_verse": 29
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DEU-22-P1",
+      "is_poetry": false,
+      "analytical": "You [sg.] shall not see [the] ox of your [sg.] brother or his sheep [or goat] straying and hide-yourself from them; returning you [sg.] shall return them to your [sg.] brother.",
+      "literary": "You shall not see your brother’s ox or his sheep straying and turn away from them; you shall surely bring them back to your brother.",
+      "dynamic": "If you see a fellow Israelite’s ox or sheep wandering off, do not look the other way and ignore it. You must be sure to bring it back to your fellow Israelite.",
+      "exegetical_note": "WLC paragraph start introducing everyday neighborly obligations expanding the Covenant Code parallel in Exod 23:4 (where the stray animal belongs even to an enemy). Masculine plural Niphal participle נִדָּחִים (נָדַח H5080, ‘driven away / straying’) covers both שׁוֹר (H7794, ‘ox’) and gender-neutral שֶׂה (H7716, ‘one of a flock—sheep or goat’). Hithpael weqatal וְהִתְעַלַּמְתָּ (עָלַם H5956, lit. ‘conceal yourself from’ = ‘turn a blind eye / ignore’; Swete LXX μὴ ὑπερίδῃς ‘do not overlook’) forbids passive indifference, enforced by the emphatic Hiphil infinitive absolute + yiqtol הָשֵׁב תְּשִׁיבֵם (‘returning you shall return them’; Swete LXX adds ἐν τῇ ὁδῷ ‘on the road’ and καὶ ἀποδώσεις αὐτῷ ‘and restore to him’). Overrides automated OSHB gloss ‘desire’ on אוֹ (H176, ‘or’). CHAPTER AUDIT: Deuteronomy 22 comprises 29 prose verses (0 poetic throughout), 437 WLC tokens, strictly 1× H3068 (יְהוָה, 22:5#14), 1× H430 (אֱלֹהֶיךָ ‘your God,’ 22:5#15), 0× H3069/H136/H113, 13 Masoretic Ketiv/Qere pairs across 11 verses (vv. 15 [2×], 16, 20, 21, 23, 24, 25, 26 [2×], 27, 28, 29—all epicene נער/נַעֲרָה; contrast 22:19#7, the sole plene fem. sg. הַנַּעֲרָה in the Torah), 2 Qere Perpetuum הַהִוא tokens (vv. 18, 24), 15 WLC paragraph starts (vv. 1, 4, 5, 6, 8, 9, 10, 11, 12, 13, 20, 22, 23, 25, 28), and 29/29 Swete LXX verse alignment (English/LXX 22:30 = MT 23:1). VERIFIED QUMRAN DSS BOUNDS FOR DEUTERONOMY 22 (DJD IX, XIV): biblical scrolls 4QDeutⁱ (4Q36) strictly at 22:1–9; 4QpaleoDeutʳ (4Q45) strictly at 22:3–6; and 4QDeutᶠ (4Q33) strictly at 22:12–19 (covering 22:15–16 K/Q and 22:19 plene). All biblical Qumran scrolls are lacunose at 22:10–11 and 22:20–29. Extant here in 4QDeutⁱ (4Q36, 22:1–9)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DEU-22-P1",
+      "is_poetry": false,
+      "analytical": "And if your [sg.] brother [is] not near to you [sg.] and you [sg.] do not know him, then you [sg.] shall gather it into [the] midst of your [sg.] house, and it shall remain with you [sg.] until your [sg.] brother seeks it, and you [sg.] shall return it to him.",
+      "literary": "And if your brother does not live near you, or if you do not know him, you shall take it into your house, and it shall remain with you until your brother comes seeking it; then you shall return it to him.",
+      "dynamic": "If the owner does not live nearby or you do not know who he is, take the animal home and care for it until he comes looking for it; then return it to him.",
+      "exegetical_note": "Extends custodial duty to unidentified or distant owners: Qal weqatal וַאֲסַפְתּוֹ (אָסַף H622, ‘gather / bring in,’ taking 3ms suffix referring to each stray animal) mandates sheltering the animal inside one’s own household (overriding automated OSHB gloss ‘between’ on בֵּיתֶךָ H1004a) until the owner inquires after it (Qal infinitive construct דְּרֹשׁ, דָּרַשׁ H1875, ‘seek/claim’; Swete LXX ζητήσῃ). Clause וְלֹא יְדַעְתּוֹ (‘and you do not know him’) signifies not knowing whose animal it is. Extant in 4QDeutⁱ (4Q36, 22:1–9)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DEU-22-P1",
+      "is_poetry": false,
+      "analytical": "And thus you [sg.] shall do for his donkey, and thus you [sg.] shall do for his garment, and thus you [sg.] shall do for every lost-thing of your [sg.] brother which is lost from him and you [sg.] find it; you [sg.] are not able [permitted] to hide-yourself.",
+      "literary": "And so you shall do for his donkey, and so you shall do for his cloak, and so you shall do for any lost possession of your brother’s that he loses and you find; you may not turn away from it.",
+      "dynamic": "Do the same for his donkey, his cloak, or anything else a fellow Israelite loses that you happen to find. You are not allowed to ignore it.",
+      "exegetical_note": "Broadens the restoration statute through a rhythmic threefold anaphora (וְכֵן תַּעֲשֶׂה, overriding OSHB gloss ‘forasmuch as’ on כֵּן H3651) from livestock to donkeys (חֲמוֹר H2543), outer garments (שִׂמְלָה H8071), and all lost property (אֲבֵדָה H9 + cognate verb תֹּאבַד, אָבַד H6). CRITICAL MORPHOLOGICAL MIS-TAG OVERRIDE: Token #14 מִמֶּנּוּ is erroneously tagged HR/Sp1cp (‘from us’) in OSHB, whereas context and grammar unambiguously require 3ms suffix ‘from him’ (i.e., lost from your brother; confirmed by Swete LXX παρ᾽ αὐτοῦ ‘from him’). SWETE LXX MINUS: Codex Vaticanus (Swete LXX 22:3) omits the entire second clause וְכֵן תַּעֲשֶׂה לְשִׂמְלָתוֹ (‘and thus you shall do for his garment’) through homoioteleuton across the repeated וְכֵן תַּעֲשֶׂה. Closing clause לֹא תוּכַל לְהִתְעַלֵּם (‘you are not permitted to hide yourself’) expresses moral/legal impossibility (‘you may not,’ as in 12:17; 16:5; 17:15). Extant in BOTH 4QDeutⁱ (4Q36, 22:1–9) and 4QpaleoDeutʳ (4Q45, 22:3–6)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DEU-22-P1",
+      "is_poetry": false,
+      "analytical": "You [sg.] shall not see [the] donkey of your [sg.] brother or his ox fallen in the road and hide-yourself from them; raising-up you [sg.] shall raise-up [them] with him.",
+      "literary": "You shall not see your brother’s donkey or his ox collapsed on the road and turn away from them; you shall surely help him raise them up.",
+      "dynamic": "If you see a fellow Israelite’s donkey or ox collapsed on the road, do not look the other way. You must be sure to help him get it back on its feet.",
+      "exegetical_note": "WLC paragraph start paralleling Exod 23:5 (lifting an enemy’s collapsed pack animal), here phrased in Deuteronomy’s characteristic covenant-brotherhood diction (אָחִיךָ) and closing with the emphatic Hiphil infinitive absolute + yiqtol הָקֵם תָּקִים עִמּוֹ (‘raising you shall raise up with him,’ Swete LXX ἀνιστῶν ἀναστήσεις μετ᾽ αὐτοῦ)—mandating hands-on solidarity alongside the owner. CRITICAL GLOSS OVERRIDE: Both tokens #12–13 (הָקֵם תָּקִים) come from קוּם (H6965, ‘rise / raise up’), overriding the erroneous automated OSHB gloss ‘Leb Qamay.’ Also overrides ‘desire’ on אוֹ (H176). Extant in BOTH 4QDeutⁱ (4Q36, 22:1–9) and 4QpaleoDeutʳ (4Q45, 22:3–6)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DEU-22-P2",
+      "is_poetry": false,
+      "analytical": "An article [gear/garment] of a man shall not be upon a woman, and a man shall not put-on a garment of a woman; for an abomination [detestable-thing] of YHWH your [sg.] God [is] everyone doing these-things.",
+      "literary": "A woman shall not wear articles belonging to a man, nor shall a man dress in a woman’s garment; for everyone who does these things is an abomination to Yahweh your God.",
+      "dynamic": "A woman must not wear what belongs to a man, and a man must not wear women’s clothing, because anyone who does these things is detestable to Yahweh your God.",
+      "exegetical_note": "WLC paragraph start containing the SOLE occurrences of H3068 (יְהוָה, #14) and H430 (אֱלֹהֶיךָ ‘your God,’ #15) in all of Deuteronomy 22! LEXICAL NUANCE: The two halves are deliberately asymmetrical—the first forbids כְּלִי־גֶבֶר (‘article/gear/equipment of a man,’ כְּלִי H3627 + גֶּבֶר H1397 ‘strong man / warrior’; Swete LXX σκεύη ἀνδρός ‘equipment/gear of a man,’ encompassing weapons, armor, tools, and male attire) on a woman, while the second forbids a man wearing שִׂמְלַת אִשָּׁה (‘a woman’s outer garment/cloak,’ H8071; Swete LXX στολὴν γυναικίαν). Grounded in creation’s distinction of the sexes (Gen 1:27) and likely also countering ancient Near Eastern cultic transvestism (e.g., rituals associated with Ishtar/Anat), it carries the strong covenant sanction תוֹעֲבַת יְהוָה אֱלֹהֶיךָ (locked תּוֹעֵבָה H8441, ‘abomination / detestable thing’; Swete LXX βδέλυγμα). Overrides automated glosses ‘forasmuch as’ on עַל (H5921) and ‘rulers; judges’ on אֱלֹהֶיךָ (H430). Extant in BOTH 4QDeutⁱ (4Q36, 22:1–9) and 4QpaleoDeutʳ (4Q45, 22:3–6)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DEU-22-P2",
+      "is_poetry": false,
+      "analytical": "If a nest of a bird happens-to-be before you [sg.] along the road, in any tree or upon the ground, [with] young-birds or eggs, and the mother [is] sitting [brooding] upon the young-birds or upon the eggs, you [sg.] shall not take the mother together-with the young.",
+      "literary": "If you happen to come upon a bird’s nest along the road, in any tree or on the ground, with chicks or eggs, and the mother sitting on the chicks or on the eggs, you shall not take the mother together with the young.",
+      "dynamic": "If you happen to come across a bird’s nest beside the road—whether in a tree or on the ground—with chicks or eggs and the mother sitting on them, you must not take the mother along with the young.",
+      "exegetical_note": "WLC paragraph start inaugurating a distinctive wildlife-conservation and compassion statute (paralleling the parent-and-offspring ethics of Lev 22:28 and Deut 14:21). Niphal yiqtol יִקָּרֵא (קָרָא II / קָרָה H7122, ‘happen to be / come upon by chance’) denotes an unlooked-for encounter along a journey. Qal active participle רֹבֶצֶת (רָבַץ H7257, ‘crouching / brooding’; Swete LXX θάλπῃ ‘warming/brooding’) depicts the mother protecting her אֶפְרֹחִים (H667, ‘chicks/nestlings’) or בֵיצִים (H1000, ‘eggs’). IDIOMATIC PREPOSITION: Closing עַל־הַבָּנִים uses עַל (H5921, overriding OSHB ‘forasmuch as’) in the idiomatic additive sense ‘together with’ (cf. Gen 32:12 ‘mother with children’; Exod 35:22; Hos 10:14; confirmed by Swete LXX μετὰ τῶν τέκνων ‘with the young’). Overrides ‘desire’ on אוֹ (3×) and locks אֶרֶץ (H776, ‘ground’). Extant in BOTH 4QDeutⁱ (4Q36, 22:1–9) and 4QpaleoDeutʳ (4Q45, ending at 22:6)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DEU-22-P2",
+      "is_poetry": false,
+      "analytical": "Sending-away you [sg.] shall send-away the mother, and the young you [sg.] may take for yourself [sg.], so that it may go-well for you [sg.] and you [sg.] may prolong days.",
+      "literary": "You shall surely release the mother, though the young you may take for yourself, so that it may go well with you and your days may be long.",
+      "dynamic": "You must let the mother go free, though you may take the young for yourself, so that things will go well for you and you will enjoy a long life.",
+      "exegetical_note": "Pairs an emphatic Piel infinitive absolute + yiqtol שַׁלֵּחַ תְּשַׁלַּח (‘sending away you shall send away,’ Swete LXX ἀποστολῇ ἀποστελεῖς)—preserving breeding stock and honoring maternal care—with the exact covenant-longevity promise attached to honoring father and mother in the Fifth Commandment (5:16 לְמַעַן יִיטַב לָךְ וְהַאֲרַכְתָּ יָמִים ‘that it may go well with you and you may prolong days’; Swete LXX πολυήμερος γένῃ), a link celebrated in rabbinic ethics (m. Hullin 12:5) as showing that even the seemingly smallest precept of compassion carries weighty divine reward. MORPHOLOGICAL MIS-TAG OVERRIDE: Tokens #8 and #11 (לָךְ bis) are tagged HR/Sp2fs in OSHB, whereas both are standard masculine singular pausal forms (2ms ‘for yourself / with you’). Extant in 4QDeutⁱ (4Q36, 22:1–9)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DEU-22-P2",
+      "is_poetry": false,
+      "analytical": "When you [sg.] build a new house, then you [sg.] shall make a parapet for your [sg.] roof, so that you [sg.] do not place blood [bloodguilt] in your [sg.] house if anyone-falling falls from it.",
+      "literary": "When you build a new house, you shall set a parapet around your roof, so that you do not bring bloodguilt upon your house if someone falls from it.",
+      "dynamic": "When you build a new house, you must construct a safety railing around the roof, so that you will not bring the guilt of a fatal accident upon your household if someone falls from it.",
+      "exegetical_note": "WLC paragraph start mandating proactive architectural safety on flat Israelite roofs, which served routinely as sleeping, dining, drying, and prayer spaces (cf. Josh 2:6; 1 Sam 9:25; 2 Sam 11:2; Acts 10:9). OT HAPAX LEGOMENON: Token #6 מַעֲקֶה (H4624, ‘parapet / protective railing / balustrade’; Swete LXX στεφάνην ‘rim/crown’) occurs ONLY here in the entire Hebrew Bible. Plural דָּמִים (H1818, lit. ‘bloods’ = ‘bloodguilt,’ Swete LXX φόνον ‘murder/homicide’) holds homeowners morally liable for preventable negligence; Hebrew expresses the indefinite subject via cognate participle הַנֹּפֵל (‘if the faller falls from it,’ Swete LXX ὁ πεσών, with 3ms מִמֶּנּוּ ‘from it’ properly tagged here). Locked בָּנָה (H1129, ‘build’) and עָשָׂה (H6213, ‘make’); overrides OSHB ‘between’ on בַּיִת (2×). Extant in 4QDeutⁱ (4Q36, 22:1–9)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DEU-22-P2",
+      "is_poetry": false,
+      "analytical": "You [sg.] shall not sow your [sg.] vineyard [with] two-kinds [of seed], lest the full-yield become-forfeited [consecrated]—the seed which you [sg.] sow and [the] produce of the vineyard.",
+      "literary": "You shall not sow your vineyard with two kinds of seed, or else the entire yield—both the seed you have sown and the produce of the vineyard—will become forfeited to the sanctuary.",
+      "dynamic": "Do not plant two different kinds of seed in your vineyard, or the entire harvest—both the crop from the seed you sowed and the fruit of the vineyard—will be forfeited to the sanctuary.",
+      "exegetical_note": "WLC paragraph start inaugurating a triad of forbidden mixtures (vv. 9–11, expanding Lev 19:19) preserving the created order’s distinct boundaries (‘according to its kind,’ Gen 1). Dual noun כִּלְאָיִם (H3610, ‘two diverse kinds’; Swete LXX δίφορον ‘double-bearing’) forbids intercropping another seed within a vineyard. CRITICAL VERBAL MIS-TAG & LEXICAL CRUX (תִּקְדַּשׁ, token #6): OSHB erroneously parses תִּקְדַּשׁ as HVqi2fs (‘you [f.sg.] shall be holy’), whereas it is strictly Qal yiqtol 3fs agreeing with feminine singular subject הַמְלֵאָה (H4395, ‘the full yield/harvest’; 2fs would be תִּקְדְּשִׁי). Semantically, Qal קָדַשׁ (locked H6942; Swete LXX ἁγιασθῇ) here denotes becoming ritually taboo/forfeited to the sanctuary—withdrawn from ordinary human consumption as a legal sanction for violating sacred boundaries (cf. Exod 29:37; Hag 2:12). Locked זֶרַע (H2233, ‘seed’). Extant in 4QDeutⁱ (4Q36, ending at 22:9)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DEU-22-P2",
+      "is_poetry": false,
+      "analytical": "You [sg.] shall not plow with an ox and with a donkey together.",
+      "literary": "You shall not plow with an ox and a donkey together.",
+      "dynamic": "Do not plow with an ox and a donkey yoked together.",
+      "exegetical_note": "WLC paragraph start (concise 5-token statute) prohibiting yoking two mismatched animals—differing in size, gait, strength, and dietary purity (clean ox vs. unclean donkey, Deut 14:4–8)—under a single plow yoke, combining creation-order separation with humane care for draft animals (later invoked metaphorically by Paul in 2 Cor 6:14 against being ‘unequally yoked’). CRITICAL GLOSS OVERRIDE: Qal yiqtol תַחֲרֹשׁ comes from חָרַשׁ I (H2790a, ‘plow / cut in’; confirmed by Swete LXX ἀροτριάσεις ‘you shall plow’), overriding the erroneous automated OSHB homograph gloss ‘be silent; dumb; speechless; be deaf’ (from H2790b). All biblical Qumran scrolls are lacunose at 22:10–11."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DEU-22-P2",
+      "is_poetry": false,
+      "analytical": "You [sg.] shall not wear mixed-fabric [shaatnez], wool and linen together.",
+      "literary": "You shall not wear cloth of mixed fabric, wool and linen woven together.",
+      "dynamic": "Do not wear clothing made of wool and linen woven together.",
+      "exegetical_note": "WLC paragraph start (concise 6-token statute) paralleling Lev 19:19 while explicitly defining the rare technical noun שַׁעַטְנֵז (H8162, occurring ONLY here and Lev 19:19, widely regarded as an Egyptian loanword for blended yarn/textile; Swete LXX renders κίβδηλον ‘adulterated / counterfeit’) as צֶמֶר וּפִשְׁתִּים יַחְדָּו (‘wool and linen together’—mixing animal and plant fibers). Strikingly, the very mixture prohibited for ordinary Israelite garments was prescribed exclusively for the Tabernacle curtains and the high priest’s sacred vestments (Exod 26:1; 28:6–8; 39:29), reinforcing that certain compound realms belong strictly to the sanctuary sphere. All biblical Qumran scrolls are lacunose at 22:10–11."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DEU-22-P2",
+      "is_poetry": false,
+      "analytical": "Twisted-tassels you [sg.] shall make for yourself [sg.] upon [the] four corners [wings] of your [sg.] covering [cloak] with which you [sg.] cover-yourself.",
+      "literary": "You shall attach twisted tassels to the four corners of the cloak you wrap around yourself.",
+      "dynamic": "Attach twisted tassels to the four corners of the cloak you wear.",
+      "exegetical_note": "WLC paragraph start mandating visible covenant reminders on outer garments, paralleling the blue-corded צִיצִת (‘tassels’) statute of Num 15:38–40. Masculine plural noun גְּדִלִים (H1434, ‘twisted threads / braided tassels’; Swete LXX στρεπτά ‘twisted cords,’ recurring elsewhere only in 1 Kgs 7:17 of braided bronze festoons on Solomon’s temple pillars) is affixed to the four כַּנְפוֹת (lit. ‘wings/extremities’; Swete LXX κρασπέδων ‘borders/fringes,’ echoed in Matt 9:20; 14:36; 23:5) of one’s outer cloak (כְּסוּת H3682 + cognate Piel verb תְּכַסֶּה H3680). MORPHOLOGICAL MIS-TAG OVERRIDE: Token #3 לָּךְ is tagged HR/Sp2fs in OSHB, whereas it is a standard masculine singular pausal form (2ms ‘for yourself’). Overrides ‘forasmuch as’ on עַל (H5921). Extant in 4QDeutᶠ (4Q33, beginning at 22:12–19)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DEU-22-P3",
+      "is_poetry": false,
+      "analytical": "If a man takes a wife and goes-in to her and hates [dislikes] her,",
+      "literary": "If a man takes a wife and goes in to her and then turns against her,",
+      "dynamic": "Suppose a man marries a woman, sleeps with her, and then turns against her,",
+      "exegetical_note": "WLC paragraph start opening the extensive family and sexual-justice code (22:13–23:1). First case (vv. 13–21) addresses a husband who consummates marriage (Qal weqatal וּבָא אֵלֶיהָ, lit. ‘goes in to her,’ standard Hebrew idiom for marital relations; Swete LXX συνοικήσῃ αὐτῇ) and subsequently conceives antipathy toward his bride (וּשְׂנֵאָהּ, שָׂנֵא H8130, ‘hates / turns against’—the legal verb denoting marital alienation and desire to repudiate, as in 21:15; 24:3; Judg 15:2) and fabricates a premarital unchastity charge to evade divorce obligations or recover the bride-price. Extant in 4QDeutᶠ (4Q33, 22:12–19)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DEU-22-P3",
+      "is_poetry": false,
+      "analytical": "and lays against her baseless-charges [pretexts of words] and brings-out against her an evil name and says, “This woman I took, and I drew-near to her, and I did not find for her tokens-of-virginity,”",
+      "literary": "and brings baseless charges and spreads an evil name against her, declaring, “I married this woman, and when I approached her, I found no evidence of her virginity,”",
+      "dynamic": "and brings trumped-up charges against her to ruin her reputation, claiming, “I married this woman, but when I slept with her, I found she was not a virgin,”",
+      "exegetical_note": "Details the husband’s slanderous accusation. Construct phrase עֲלִילֹת דְּבָרִים (עֲלִילָה H5949 + locked דָּבָר H1697, lit. ‘wanton deeds of words / pretexts of matters,’ recurring in v. 17; Swete LXX προφασιστικοὺς λόγους ‘pretextual accusations’) denotes fabricated misconduct charges; וְהוֹצִיא עָלֶיהָ שֵׁם רָע (‘brings out an evil name against her,’ locked רַע H7451) is the Hebrew legal idiom for public defamation (cf. Num 14:36–37). Qal wayyiqtol וָאֶקְרַב אֵלֶיהָ (‘I drew near to her,’ קָרַב H7126) is a modest euphemism for sexual consummation (as in Gen 20:4; Isa 8:3). Plural abstract noun בְּתוּלִים (H1331; Swete LXX τὰ παρθένια) denotes both the state of virginity and its tangible physical evidence (the blood-stained wedding-night cloth preserved by the bride’s parents, v. 17). Overrides OSHB ‘forasmuch as’ on עָלֶיהָ (H5921). Extant in 4QDeutᶠ (4Q33, 22:12–19)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DEU-22-P3",
+      "is_poetry": false,
+      "analytical": "then [the] father of the young-woman and her mother shall take and bring-out [the] tokens-of-virginity of the young-woman to [the] elders of the city to the gate.",
+      "literary": "then the father and mother of the young woman shall take the evidence of the young woman’s virginity and bring it out to the elders of the city at the gate.",
+      "dynamic": "then the young woman’s father and mother must bring the proof of her virginity to the elders at the town gate.",
+      "exegetical_note": "DOUBLE MASORETIC KETIV/QERE (tokens #3 and #8—inaugurating the celebrated cluster in Deuteronomy 22 of 13 Ketiv/Qere pairs across 11 verses, vv. 15–29!): At both #3 and #8, the consonantal Ketiv writes epicene הנער (‘the youth / young person,’ preserving archaic Pentateuchal common-gender orthography), while the Masoretic Qere reads explicit feminine הַנַּעֲרָה (‘the young woman,’ H5291; matching SP הנערה). All primary tiers follow the Masoretic Qere ‘the young woman’; notably, Swete LXX renders both occurrences with epicene Greek τῆς παιδός (‘of the young person / maiden’). Directional he on הַשָּׁעְרָה (‘to the gate,’ שַׁעַר H8179) designates the municipal court of the elders (זִקְנֵי הָעִיר). Extant in 4QDeutᶠ (4Q33, 22:12–19)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DEU-22-P3",
+      "is_poetry": false,
+      "analytical": "And [the] father of the young-woman shall say to the elders, “My daughter I gave to this man for a wife, and he hated [turned-against] her;",
+      "literary": "And the father of the young woman shall say to the elders, “I gave my daughter to this man as a wife, and he has turned against her;",
+      "dynamic": "The young woman’s father must tell the elders, “I gave my daughter in marriage to this man, and now he has turned against her",
+      "exegetical_note": "MASORETIC KETIV/QERE (token #3): Consonantal Ketiv writes epicene הנער, whereas the Masoretic Qere reads explicit feminine הַנַּעַרָה (‘the young woman,’ H5291; matching SP הנערה and Swete LXX τῆς παιδός). Note the distinctive WLC Masoretic vocalization here with full patah under ayin (הַנַּעַרָה) rather than the hatef-patah (הַנַּעֲרָה) used in the surrounding verses. All primary tiers follow the Masoretic Qere ‘the young woman.’ Fronted direct object אֶת־בִּתִּי (‘my daughter’) emphasizes the father’s honorable conveyance of his daughter in lawful marriage; the father’s direct speech continues through v. 17. Extant in 4QDeutᶠ (4Q33, 22:12–19)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DEU-22-P3",
+      "is_poetry": false,
+      "analytical": "and behold, he has laid baseless-charges [pretexts of words], saying, ‘I did not find for your [sg.] daughter tokens-of-virginity’; yet these [are the] tokens-of-virginity of my daughter.” And they shall spread-out the garment [cloth] before [the] elders of the city.",
+      "literary": "and see, he has brought baseless charges, claiming, ‘I found no evidence of virginity in your daughter.’ Yet here is the evidence of my daughter’s virginity.” Then they shall spread the cloth before the elders of the city.",
+      "dynamic": "and has made false accusations against her, claiming, ‘I found that your daughter was not a virgin.’ Yet here is the proof of my daughter’s virginity.” Then the parents must spread the wedding cloth out before the town elders.",
+      "exegetical_note": "Closes the father’s courtroom speech (opened in v. 16), nesting the husband’s alleged slander inside single quotation marks (‘...’) introduced by לֵאמֹר (‘saying/claiming’). The decisive piece of physical evidence is הַשִּׂמְלָה (H8071, ‘the garment / bed-cloth’; Swete LXX τὸ ἱμάτιον), spread out publicly (Qal weqatal וּפָרְשׂוּ, פָּרַשׂ H6566) before the elders—preserving an ancient Near Eastern marital custom whereby the bride’s family kept the blood-stained nuptial sheet to protect her honor and economic security against malicious repudiation. Extant in 4QDeutᶠ (4Q33, 22:12–19)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DEU-22-P3",
+      "is_poetry": false,
+      "analytical": "Then [the] elders of that city shall take the man and discipline [chastise] him,",
+      "literary": "Then the elders of that city shall take the man and discipline him,",
+      "dynamic": "The elders of that town must then take the man and punish him.",
+      "exegetical_note": "Imposes corporal discipline on the slanderous husband: Piel weqatal וְיִסְּרוּ (יָסַר H3256, ‘discipline / chastise’; Swete LXX παιδεύσουσιν) denotes judicial flogging (regulated and capped at forty lashes in 25:1–3), paired with the heavy financial penalty and divorce forfeiture of v. 19. PENTATEUCHAL QERE PERPETUUM: Token #4 הַהִוא (‘that,’ agreeing with feminine הָעִיר ‘the city’) preserves the archaic consonantal spelling ההוא pointed with hireq as 3fs הַהִוא (recurring at 22:24). Extant in 4QDeutᶠ (4Q33, 22:12–19)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DEU-22-P3",
+      "is_poetry": false,
+      "analytical": "and they shall fine him a hundred [shekels of] silver and give [it] to [the] father of the young-woman, because he brought-out an evil name upon a virgin of Israel; and to him she shall be for a wife—he shall not be able to send her away all his days.",
+      "literary": "and they shall impose on him a fine of a hundred shekels of silver, to be paid to the father of the young woman, because he has spread an evil name against a virgin of Israel. She shall remain his wife; he may never divorce her all his days.",
+      "dynamic": "They must fine him a hundred shekels of silver and give the money to the young woman’s father, because this man has publicly slandered an Israelite virgin. She must remain his wife, and he may never divorce her as long as he lives.",
+      "exegetical_note": "SOLE PLENE FEMININE SINGULAR הַנַּעֲרָה IN THE PENTATEUCH (token #7): Remarkably, out of 22 singular feminine occurrences of נַעֲרָה (H5291) in the entire Torah (8× Qere Perpetuum in Genesis + 13× explicit Ketiv/Qere in Deut 22:15–29), token #7 here (לַאֲבִי הַנַּעֲרָה) is the ONLY singular instance where the MT consonantal text itself writes explicit feminine הַנַּעֲרָה (no Ketiv/Qere!). PENALTY STRUCTURE: The fine of מֵאָה כֶסֶף (‘a hundred [shekels of] silver,’ Swete LXX explicitly supplies ἑκατὸν σίκλους)—precisely double the standard fifty-shekel bride-price of v. 29—compensates the family whose honor was defamed (שֵׁם רָע, locked רַע H7451), while permanently stripping the husband of his unilateral right of divorce (לֹא־יוּכַל לְשַּׁלְּחָהּ כָּל־יָמָיו, Piel שָׁלַח H7971 ‘send away / divorce,’ ensuring her lifelong legal maintenance). Overrides automated OSHB glosses ‘forasmuch as’ on עַל and ‘Ēl persisteth’ on יִשְׂרָאֵל. Extant in 4QDeutᶠ (4Q33, ending at 22:19)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "DEU-22-P3",
+      "is_poetry": false,
+      "analytical": "But if this matter was truth—tokens-of-virginity were not found for the young-woman—",
+      "literary": "But if this charge is true, that evidence of virginity was not found for the young woman,",
+      "dynamic": "However, if the accusation turns out to be true and no proof of the young woman’s virginity is found,",
+      "exegetical_note": "WLC paragraph start introducing the converse verdict (vv. 20–21). MASORETIC KETIV/QERE (token #9): Consonantal Ketiv writes epicene לנער, whereas the Masoretic Qere reads explicit feminine לַנַּעֲרָה (‘for the young woman,’ H5291; matching SP לנערה and Swete LXX τῇ νεάνιδι). All primary tiers follow the Masoretic Qere ‘the young woman.’ Locked דָּבָר (H1697, ‘matter/charge’) paired with אֱמֶת (H571, ‘truth/fact’) requires objective judicial verification before capital sanction. All biblical Qumran scrolls are lacunose at 22:20–29."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "DEU-22-P3",
+      "is_poetry": false,
+      "analytical": "then they shall bring-out the young-woman to [the] doorway of [the] house of her father, and [the] men of her city shall stone her with stones, and she shall die; for she has done a disgraceful-folly [outrage] in Israel, to play-the-prostitute [in the] house of her father; and you [sg.] shall purge the evil from your [sg.] midst.",
+      "literary": "then they shall bring the young woman out to the doorway of her father’s house, and the men of her city shall stone her to death with stones, because she has committed a disgraceful outrage in Israel by acting unchastely in her father’s house. Thus you shall purge the evil from your midst.",
+      "dynamic": "they must bring the young woman out to the doorway of her father’s house, where the men of her town must stone her to death. She has committed a disgraceful act in Israel by engaging in sexual immorality while living under her father’s roof. You must purge the evil from your community.",
+      "exegetical_note": "MASORETIC KETIV/QERE (token #3): Consonantal Ketiv writes epicene הנער, whereas the Masoretic Qere reads explicit feminine הַנַּעֲרָה (‘the young woman,’ H5291; matching SP הנערה and Swete LXX τὴν νεᾶνιν). All primary tiers follow the Masoretic Qere ‘the young woman.’ LEGAL SCOPE: The severe verdict targets fraudulent deception in entering marriage while having engaged in illicit sexual activity under her father’s authority (לִזְנוֹת בֵּית אָבִיהָ, Qal infinitive construct זָנָה H2181; adverbial accusative ‘in her father’s house’; cf. v. 28–29 where unbetrothed sexual relations are not capital, indicating that rabbinic jurists like b. Ketubbot 44b–45a interpreted this statute as infidelity committed during betrothal). Noun נְבָלָה (H5039, ‘disgraceful folly / moral outrage’; Swete LXX ἀφροσύνην) designates grave covenant breaches (cf. Gen 34:7; Josh 7:15; Judg 19:23; 2 Sam 13:12). CRITICAL GLOSS OVERRIDE: Piel weqatal וּבִעַרְתָּ (token #20) comes from בָּעַר I (H1197a, ‘purge / sweep away,’ locked judicial refrain quoted via Swete LXX ἐξαρεῖς τὸν πονηρόν in 1 Cor 5:13), overriding the erroneous automated OSHB gloss ‘be brutish; be stupid’ (H1197b). Also overrides ‘between’ on בֵּית (2×) and ‘Ēl persisteth’ on יִשְׂרָאֵל. All biblical Qumran scrolls are lacunose at 22:20–29."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "DEU-22-P4",
+      "is_poetry": false,
+      "analytical": "If a man is found lying with a woman married-to a husband, then both of them shall die—the man lying with the woman, and the woman; and you [sg.] shall purge the evil from Israel.",
+      "literary": "If a man is found lying with another man’s wife, then both of them shall die—the man who lay with the woman, and the woman as well. Thus you shall purge the evil from Israel.",
+      "dynamic": "If a man is caught sleeping with another man’s wife, both of them must be put to death—the man who slept with her and the woman herself. You must purge this evil from Israel.",
+      "exegetical_note": "WLC paragraph start opening the four-case sexual-offense matrix (vv. 22–29), beginning with standard adultery (cf. Lev 20:10; Deut 5:18). Idiomatic passive participle + cognate noun אִשָּׁה בְעֻלַת־בַּעַל (בָּעַל H1166 + בַּעַל H1167, lit. ‘a woman married to a husband,’ cf. Gen 20:3; Swete LXX γυναικὸς συνοικισμένης ἀνδρί) defines the woman’s marital status, while Niphal יִמָּצֵא (‘is found/caught’) requires eyewitness proof (19:15; echoed in John 8:4–5). Both parties share equal capital liability (וּמֵתוּ גַּם־שְׁנֵיהֶם; Swete LXX renders active ἀποκτενεῖτε ἀμφοτέρους ‘you shall put both to death’). CRITICAL GLOSS OVERRIDE: Piel weqatal וּבִעַרְתָּ (#17) comes from בָּעַר I (H1197a, ‘purge’), overriding automated OSHB gloss ‘be brutish; be stupid’ (H1197b); also overrides ‘Ēl persisteth’ on יִשְׂרָאֵל. All biblical Qumran scrolls are lacunose at 22:20–29."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "DEU-22-P4",
+      "is_poetry": false,
+      "analytical": "If there is a young-woman, a virgin betrothed to a man, and a man finds her in the city and lies with her,",
+      "literary": "If there is a young woman, a virgin who is betrothed to a man, and another man meets her in the city and lies with her,",
+      "dynamic": "Suppose a young woman who is a virgin is engaged to be married, and another man meets her in town and sleeps with her.",
+      "exegetical_note": "WLC paragraph start introducing the second case (vv. 23–24): sexual relations with a betrothed virgin inside a town. MASORETIC KETIV/QERE & GRAMMATICAL PROOF OF EPICENE נער (token #3): Consonantal Ketiv writes epicene נער, whereas the Masoretic Qere reads explicit feminine נַעֲרָה (‘young woman,’ H5291; matching SP נערה). Strikingly, the immediately preceding verb is MASCULINE singular יִהְיֶה (‘if there is,’ #2), syntactically agreeing with the archaic epicene consonantal Ketiv נער before shifting to feminine modifiers בְתוּלָה מְאֹרָשָׂה (‘a betrothed virgin’; Swete LXX renders with epicene Greek παῖς παρθένος μεμνηστευμένη). All primary tiers follow the Masoretic Qere ‘young woman.’ In ancient Israelite law, betrothal (Pual אָרַשׂ H781, ‘be betrothed’) was a legally binding covenant already conferring the status of wife (explicitly called אֵשֶׁת רֵעֵהוּ ‘his neighbor’s wife’ in v. 24; cf. Matt 1:18–20). Notice the deliberate absence of any verb of physical force here (contrast v. 25 וְהֶחֱזִיק־בָּהּ and v. 28 וּתְפָשָׂהּ). All biblical Qumran scrolls are lacunose at 22:20–29."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "DEU-22-P4",
+      "is_poetry": false,
+      "analytical": "then you [pl.] shall bring both of them out to [the] gate of that city and stone them with stones, and they shall die—the young-woman because she did not cry-out in the city, and the man because he violated [dishonored] [the] wife of his neighbor; and you [sg.] shall purge the evil from your [sg.] midst.",
+      "literary": "then you shall bring both of them out to the gate of that city and stone them to death with stones—the young woman because she did not cry out for help in the city, and the man because he violated his neighbor’s wife. Thus you shall purge the evil from your midst.",
+      "dynamic": "You must bring both of them out to the gate of that town and stone them to death—the young woman because she was in town and did not cry out for help, and the man because he violated another man’s wife. You must purge this evil from your community.",
+      "exegetical_note": "MASORETIC KETIV/QERE (token #13) & QERE PERPETUUM (token #7): Consonantal Ketiv writes epicene הנער, whereas the Masoretic Qere reads explicit feminine הַנַּעֲרָה (‘the young woman,’ H5291; matching SP הנערה and Swete LXX τὴν νεᾶνιν); token #7 הַהִוא (‘that [city]’) preserves Pentateuchal Qere Perpetuum 3fs orthography. All primary tiers follow the Masoretic Qere ‘the young woman.’ DOUBLE CRITICAL GLOSS OVERRIDE: (1) Piel qatal עִנָּה (token #25) comes from עָנָה II (H6031b, ‘violate / humiliate / dishonor’; Swete LXX ἐταπείνωσεν ‘humbled/degraded’), overriding the erroneous automated OSHB gloss ‘be occupied; busied with’ (H6031c)—notably proving that Hebrew עִנָּה characterizes illicit sexual degradation of a woman’s status even where the law presumes consent (because she failed to cry out, צָעַק H6817, within earshot of townspeople); (2) Piel weqatal וּבִעַרְתָּ (token #29) comes from בָּעַר I (H1197a, ‘purge’), overriding automated OSHB gloss ‘be brutish; be stupid’ (H1197b). Also overrides ‘forasmuch as’ on עַל (2×). Notice the rapid rhetorical shift from 2mp execution verbs (וְהוֹצֵאתֶם ... וּסְקַלְתֶּם) back to the 2ms covenant purge formula (וּבִעַרְתָּ ... מִקִּרְבֶּךָ). All biblical Qumran scrolls are lacunose at 22:20–29."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "DEU-22-P4",
+      "is_poetry": false,
+      "analytical": "But if in the field the man finds the betrothed young-woman, and the man seizes [overpowers] her and lies with her, then the man who lay with her shall die alone.",
+      "literary": "But if in the open country the man comes upon the betrothed young woman, and the man seizes her by force and lies with her, then only the man who lay with her shall die.",
+      "dynamic": "However, if the man encounters the engaged young woman out in the open countryside and overpowers her and forces her to sleep with him, only the man who assaulted her must be put to death.",
+      "exegetical_note": "WLC paragraph start introducing the third case (vv. 25–27): forcible rape of a betrothed virgin in open countryside (בַּשָּׂדֶה, ‘in the field’). MASORETIC KETIV/QERE (token #6): Consonantal Ketiv writes epicene הנער, whereas the Masoretic Qere reads explicit feminine הַנַּעֲרָה (‘the young woman,’ H5291; matching SP הנערה and Swete LXX τὴν παῖδα). All primary tiers follow the Masoretic Qere ‘the young woman.’ PRECISION VERB DISTINCTION: Hiphil weqatal וְהֶחֱזִיק־בָּהּ (חָזַק H2388 + בְּ, lit. ‘takes strong hold of her / seizes her by force / overpowers her’; Swete LXX βιασάμενος ‘having forced/violated her’) explicitly denotes violent physical coercion (distinct from the simple ‘finds and lies with’ of v. 23 and from Qal וּתְפָשָׂהּ ‘seizes her’ in v. 28). Emphasized final adverb לְבַדּוֹ (‘alone,’ בַּד H905) places full capital culpability exclusively on the assailant (Swete LXX ἀποκτενεῖτε ... μόνον). All biblical Qumran scrolls are lacunose at 22:20–29."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "DEU-22-P4",
+      "is_poetry": false,
+      "analytical": "And to the young-woman you [sg.] shall not do a thing—there is not in the young-woman a sin [deserving] death; for just as a man rises-up against his neighbor and murders him [as to] life, so [is] this matter.",
+      "literary": "To the young woman you shall do nothing; the young woman bears no sin deserving death. For this matter is just like that of a man who rises against his neighbor and murders him,",
+      "dynamic": "Do nothing to harm the young woman; she has committed no crime worthy of death. This case is just like when a man attacks his neighbor and murders him,",
+      "exegetical_note": "DOUBLE MASORETIC KETIV/QERE (tokens #1 and #6): Consonantal Ketiv writes epicene ולנער (#1) and לנער (#6), whereas the Masoretic Qere reads explicit feminine וְלַנַּעֲרָה and לַנַּעֲרָה (‘to/in the young woman,’ H5291; matching SP ולנערה ... לנערה). All primary tiers follow the Masoretic Qere ‘the young woman.’ SWETE LXX MINUS: Swete LXX omits the entire opening clause וְלַנַּעֲרָה לֹא־תַעֲשֶׂה דָבָר (‘and to the young woman you shall do nothing,’ tokens #1–4) through homoioteleuton (eye-skip between the two occurrences of לַנַּעֲרָה), rendering token #6 as τῇ νεάνιδι. PROFOUND LEGAL ANALOGY: Completely exonerating the assault victim (‘no sin of death,’ חֵטְא מָוֶת, cf. 21:22), Deuteronomy explicitly equates forcible sexual assault with premeditated murder—using Qal weqatal וּרְצָחוֹ נֶפֶשׁ (רָצַח H7523 + locked נֶפֶשׁ H5315, lit. ‘and murders him [as to] life’; Swete LXX φονεύσῃ αὐτοῦ ψυχήν), contrasting sharply with accidental manslayer רֹצֵחַ in ch. 19. CRITICAL GLOSS OVERRIDES: Qal yiqtol יָקוּם (#11, קוּם H6965, ‘rises up / attacks’) overrides automated OSHB gloss ‘Leb Qamay’; also overrides ‘forasmuch as’ on עַל (#13) and כֵּן (#17). All biblical Qumran scrolls are lacunose at 22:20–29."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "DEU-22-P4",
+      "is_poetry": false,
+      "analytical": "For in the field he found her; the betrothed young-woman cried-out, and there was no one rescuing her.",
+      "literary": "for it was in the open country that he came upon her; the betrothed young woman cried out, yet there was no one to rescue her.",
+      "dynamic": "because he came upon her out in the open countryside, and even though the engaged young woman cried out for help, there was no one there to save her.",
+      "exegetical_note": "MASORETIC KETIV/QERE (token #5): Consonantal Ketiv writes epicene הנער, whereas the Masoretic Qere reads explicit feminine הַנַּעֲרָה (‘the young woman,’ H5291; matching SP הנערה and Swete LXX ἡ νεᾶνις). All primary tiers follow the Masoretic Qere ‘the young woman.’ Establishes a compassionate legal presumption in favor of the victim whenever an assault occurs in an isolated setting: Qal qatal צָעֲקָה (‘she cried out,’ H6817) is treated as a given, and Hiphil active participle וְאֵין מוֹשִׁיעַ לָהּ (יָשַׁע H3467, ‘no deliverer/rescuer for her’; Swete LXX οὐκ ἦν ὁ βοηθήσων αὐτῇ) seals her complete legal innocence. All biblical Qumran scrolls are lacunose at 22:20–29."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "DEU-22-P4",
+      "is_poetry": false,
+      "analytical": "If a man finds a young-woman, a virgin who is not betrothed, and seizes [lays-hold-of] her and lies with her, and they are found,",
+      "literary": "If a man meets a young woman, a virgin who is not betrothed, and seizes her and lies with her, and they are discovered,",
+      "dynamic": "Suppose a man encounters a young woman who is a virgin and not engaged to be married, seizes her and sleeps with her, and they are caught.",
+      "exegetical_note": "WLC paragraph start introducing the fourth case (vv. 28–29): sexual violation of an unbetrothed virgin. MASORETIC KETIV/QERE (token #4): Consonantal Ketiv writes epicene נער, whereas the Masoretic Qere reads explicit feminine נַעֲרָה (‘young woman,’ H5291; matching SP נערה and Swete LXX τὴν παῖδα). All primary tiers follow the Masoretic Qere ‘young woman.’ CRITICAL VERB PRECISION (וּתְפָשָׂהּ): Qal weqatal וּתְפָשָׂהּ comes from תָּפַשׂ (H8610, ‘seize / lay hold of / grasp’)—preserved faithfully as ‘seizes her’ across all three tiers and NEVER softened to ‘seduces.’ Note the exact lexical triad across the Torah: (1) Exod 22:15 uses Piel פָּתָה (‘entices/seduces’) for consensual seduction; (2) Deut 22:25 uses Hiphil הֶחֱזִיק בְּ (‘seizes by force / overpowers’) for violent assault in the field; (3) Deut 22:28 uses Qal תָּפַשׂ (‘seizes / lays hold of’) followed by plural Niphal וְנִמְצָאוּ (‘and they are found/discovered,’ #12, encompassing cases of coercive grasping or illicit taking discovered together). SWETE LXX VARIANT: Swete LXX 22:28 translates וּתְפָשָׂהּ with the exact same violent participle βιασάμενος (‘having forced/violated’) used in v. 25 and shifts plural וְנִמְצָאוּ to singular εὑρεθῇ (‘and he is found’). All biblical Qumran scrolls are lacunose at 22:20–29."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "DEU-22-P4",
+      "is_poetry": false,
+      "analytical": "then the man who lay with her shall give to [the] father of the young-woman fifty [shekels of] silver, and to him she shall become a wife, because he violated [dishonored] her; he shall not be able to send her away all his days.",
+      "literary": "then the man who lay with her shall pay fifty shekels of silver to the father of the young woman, and she shall become his wife, because he has violated her; he may never divorce her all his days.",
+      "dynamic": "Then the man who slept with her must pay the young woman’s father fifty shekels of silver, and she must become his wife because he violated her. He may never divorce her as long as he lives.",
+      "exegetical_note": "MASORETIC KETIV/QERE (token #6—the 13th and final Ketiv/Qere pair of ch. 22!): Consonantal Ketiv writes epicene הנער, whereas the Masoretic Qere reads explicit feminine הַנַּעֲרָה (‘the young woman,’ H5291; matching SP הנערה and Swete LXX τῆς νεάνιδος). All primary tiers follow the Masoretic Qere ‘the young woman.’ LEGAL & SOCIAL RESTITUTION: The perpetrator pays the full statutory bride-price of חֲמִשִּׁים כָּסֶף (‘fifty [shekels of] silver,’ Swete LXX πεντήκοντα δίδραχμα ἀργυρίου; compare the parallel in Exod 22:15–16, which explicitly reserves the father’s right to refuse the marriage while still collecting the bride-price!) and forfeits all right to divorce her (לֹא־יוּכַל שַׁלְּחָה כָּל־יָמָיו—note WLC writes שַׁלְּחָה without mappiq in final he), protecting a dishonored woman from economic destitution in ancient Near Eastern society. CRITICAL GLOSS OVERRIDE: Piel qatal עִנָּהּ (#14) comes from עָנָה II (H6031b, ‘violated / dishonored’; Swete LXX ἐταπείνωσεν), overriding the automated OSHB gloss ‘be occupied; busied with’ (H6031c). CHAPTER-BOUNDARY VERSIFICATION ALERT: MT Deuteronomy 22 ends at v. 29; English Bibles and Swete LXX include an extra verse here as 22:30, which corresponds to MT 23:1 (initiating the global -1 LXX offset across ch. 23!). All biblical Qumran scrolls are lacunose at 22:20–29."
+    }
+  ]
+}

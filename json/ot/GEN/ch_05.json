@@ -1,0 +1,311 @@
+{
+  "book_code": "GEN",
+  "book_name": "Genesis",
+  "chapter": 5,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "GEN-05-P1",
+      "title": "The Book of the Generations of Adam: Adam to Jared",
+      "start_verse": 1,
+      "end_verse": 20
+    },
+    {
+      "id": "GEN-05-P2",
+      "title": "Enoch, Methuselah, Lamech, and the Birth of Noah",
+      "start_verse": 21,
+      "end_verse": 32
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "GEN-05-P1",
+      "is_poetry": false,
+      "analytical": "This [is] the book [written-record] of the generations of Adam. In [the] day of God’s creating humankind [Adam], in [the] likeness of God he made him.",
+      "literary": "This is the book of the generations of Adam. On the day God created humankind, he made him in the likeness of God.",
+      "dynamic": "This is the written account of the family line of Adam. When God created humanity, he made them in the likeness of God.",
+      "exegetical_note": "WLC opens a petuḥah break for the second of Genesis’s ten major toledot headings (harmonized with 2:4; תּוֹלְדֹת, H8435, ‘generations, family history’), uniquely prefixed here with סֵפֶר (‘book, scroll, written record’, H5612; Swete LXX Αὕτη ἡ βίβλος γενέσεως ἀνθρώπων, ‘This is the book of the origin of humans’, directly echoed in Matt 1:1). Notice the deliberate transition between two uses of אָדָם within a single verse: proper name ‘Adam’ (H121) in the heading, followed by generic collective ‘humankind’ (H120; Swete LXX τὸν Ἀδάμ) in the creation recapitulation בְּיוֹם בְּרֹא אֱלֹהִים אָדָם (echoing 1:26–27 and 2:4b, pairing בָּרָא H1254a ‘create’—overriding the automated OSHB homograph gloss H1254b ‘be fat’—with עָשָׂה H6213 ‘make’ and בִּדְמוּת אֱלֹהִים, ‘in the likeness of God’, H1823; Swete LXX κατ᾽ εἰκόνα θεοῦ)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "GEN-05-P1",
+      "is_poetry": false,
+      "analytical": "Male and female he created them, and he blessed them, and he called their name Humankind [Adam] in [the] day of their being created.",
+      "literary": "Male and female he created them, and he blessed them and named them Humankind on the day they were created.",
+      "dynamic": "He created them male and female, blessed them, and called them Humanity on the day they were created.",
+      "exegetical_note": "Directly reprising 1:27–28 (זָכָר וּנְקֵבָה בְּרָאָם וַיְבָרֶךְ אֹתָם, with Qal בָּרָא and closing Niphal infinitive construct הִבָּרְאָם both H1254a ‘create’, overriding automated OSHB gloss H1254b ‘be fat’; Swete LXX flattens both into ἐποίησεν), this verse supplies a vital lexical clarification: God named both male and female together אָדָם (ʾādām, H120, ‘Humankind / Humanity’; Swete LXX transliterates Ἀδάμ), confirming that the original creation designation encompasses humanity as a whole rather than the male alone."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "GEN-05-P1",
+      "is_poetry": false,
+      "analytical": "And Adam lived one hundred and thirty years, and he fathered [begot] [a son] in his likeness, according to his image; and he called his name Seth.",
+      "literary": "When Adam had lived one hundred and thirty years, he fathered a son in his likeness, after his image, and named him Seth.",
+      "dynamic": "When Adam was 130 years old, he became the father of a son in his likeness, reflecting his image, and he named him Seth.",
+      "exegetical_note": "WLC opens a new paragraph break (marking each of the ten patriarchal entries in ch. 5) and launches the solemn ten-generation genealogy running from Adam to Noah (mirroring Mesopotamian ten-king antediluvian lists yet demythologizing them into mortal worshipers under one Creator). Crucially, בִּדְמוּתוֹ כְּצַלְמוֹ (‘in his likeness, according to his image’, H1823 + H6754; Swete LXX κατὰ τὴν εἰδέαν αὐτοῦ καὶ κατὰ τὴν εἰκόνα αὐτοῦ) reverses the exact prepositions of 1:26 (בְּצַלְמֵנוּ כִּדְמוּתֵנוּ), proving both that the prepositions בְּ and כְּ are synonymous here and that the image of God endures across generations after the Fall (confirmed in 9:6). Note Hebrew’s characteristic ascending numeral syntax (שְׁלֹשִׁים וּמְאַת שָׁנָה, literally ‘thirty and a hundred year[s]’). Chronological apparatus for Genesis 5: MT, Swete LXX (Codex A), and the Samaritan Pentateuch (SP) preserve three systematic antediluvian chronologies from Creation to the Flood—MT 1,656 years, Swete LXX 2,262 years, and SP 1,307 years. Across Adam, Seth, Enosh, Kenan, Mahalalel, and Enoch, Swete LXX systematically adds +100 years to the begetting age and subtracts −100 from the remaining years (yielding identical total lifespans: here Adam 230 + 700 = 930 vs. MT/SP 130 + 800 = 930), whereas SP lowers Jared, Methuselah, and Lamech so all three die in the exact Flood year (AM 1307)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "GEN-05-P1",
+      "is_poetry": false,
+      "analytical": "And [the] days of Adam after his fathering Seth were eight hundred years, and he fathered sons and daughters.",
+      "literary": "The days of Adam after he fathered Seth were eight hundred years, and he fathered sons and daughters.",
+      "dynamic": "After becoming the father of Seth, Adam lived another 800 years and had other sons and daughters.",
+      "exegetical_note": "Uniquely among the ten entries, Adam’s post-begetting span opens with וַיִּהְיוּ יְמֵי־אָדָם (‘And the days of Adam were…’) rather than וַיְחִי (‘And X lived…’, used from Seth onward in 5:7–30). Hiphil infinitive construct הוֹלִידוֹ (‘his fathering/begetting’, יָלַד, H3205) and Hiphil wayyiqtol וַיּוֹלֶד (‘and he fathered’) become the signature genealogical verbs throughout ch. 5 (contrasting with Qal יָלַד in 4:18). Mention of unnamed ‘sons and daughters’ (בָּנִים וּבָנוֹת) explicitly accounts for the expanding primeval population presupposed in 4:14 and 4:17. Swete LXX reads 700 remaining years (ἑπτακόσια) matching its +100/−100 shift from 5:3 (MT and SP agree on 800)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "GEN-05-P1",
+      "is_poetry": false,
+      "analytical": "And all [the] days of Adam which he lived were nine hundred and thirty years; and he died.",
+      "literary": "So all the days that Adam lived numbered nine hundred and thirty years, and he died.",
+      "dynamic": "Altogether, Adam lived a total of 930 years, and then he died.",
+      "exegetical_note": "Uniquely in MT’s ch. 5 death formulas, Adam’s verse includes the relative clause אֲשֶׁר־חַי (‘which he lived’, Qal Qatal of חָיַי, H2425; Swete LXX repeats this expansion at Methuselah in 5:27). Although Adam lives nearly a millennium (930 years across MT, Swete LXX, and SP alike), the closing single word וַיָּמֹת (‘and he died’, Qal wayyiqtol of מוּת, H4191) tolls like a solemn funeral bell eight times across ch. 5 (5:5, 8, 11, 14, 17, 20, 27, 31), relentlessly verifying the judgment of 2:17 and 3:19 until broken once by Enoch in 5:24."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "GEN-05-P1",
+      "is_poetry": false,
+      "analytical": "And Seth lived one hundred and five years, and he fathered Enosh.",
+      "literary": "When Seth had lived one hundred and five years, he fathered Enosh.",
+      "dynamic": "When Seth was 105 years old, he became the father of Enosh.",
+      "exegetical_note": "WLC opens a new paragraph break for Seth (שֵׁת, H8352), the second patriarch of the line of promise. MT and SP record Seth’s begetting age as 105 years (חָמֵשׁ שָׁנִים וּמְאַת שָׁנָה, literally ‘five years and a hundred year[s]’, repeating שָׁנָה in plural and singular as standard Hebrew numeral syntax), whereas Swete LXX applies its +100 shift to read 205 years (διακόσια καὶ πέντε) before fathering Enosh (אֱנוֹשׁ, H583, first introduced in 4:26)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "GEN-05-P1",
+      "is_poetry": false,
+      "analytical": "And Seth lived after his fathering Enosh eight hundred and seven years, and he fathered sons and daughters.",
+      "literary": "And Seth lived eight hundred and seven years after he fathered Enosh, and he fathered sons and daughters.",
+      "dynamic": "After becoming the father of Enosh, Seth lived another 807 years and had other sons and daughters.",
+      "exegetical_note": "Beginning with Seth, the middle clause of each patriarchal triad shifts from Adam’s ‘the days of Adam were’ (5:4) to the standardized formula וַיְחִי X אַחֲרֵי הוֹלִידוֹ אֶת־Y (‘And X lived after his fathering Y’). MT and SP record 807 remaining years (שֶׁבַע שָׁנִים וּשְׁמֹנֶה מֵאוֹת שָׁנָה), while Swete LXX subtracts 100 to read 707 years (ἑπτακόσια καὶ ἑπτὰ)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "GEN-05-P1",
+      "is_poetry": false,
+      "analytical": "And all [the] days of Seth were nine hundred and twelve years; and he died.",
+      "literary": "So all the days of Seth numbered nine hundred and twelve years, and he died.",
+      "dynamic": "Altogether, Seth lived a total of 912 years, and then he died.",
+      "exegetical_note": "MT, Swete LXX (ἐννακόσια δώδεκα), and SP all concur on Seth’s total lifespan of 912 years (שְׁתֵּים עֶשְׂרֵה שָׁנָה וּתְשַׁע מֵאוֹת שָׁנָה), sealed by the recurring death refrain וַיָּמֹת (‘and he died’, H4191)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "GEN-05-P1",
+      "is_poetry": false,
+      "analytical": "And Enosh lived ninety years, and he fathered Kenan.",
+      "literary": "When Enosh had lived ninety years, he fathered Kenan.",
+      "dynamic": "When Enosh was 90 years old, he became the father of Kenan.",
+      "exegetical_note": "WLC opens a new paragraph break for Enosh (אֱנוֹשׁ, H583), third in Adam’s line. MT and SP record a begetting age of 90 years (תִּשְׁעִים שָׁנָה), whereas Swete LXX applies its +100 shift to read 190 years (ἑκατὸν ἐνενήκοντα). His son קֵינָן (Qênān, Kenan, H7018; Swete LXX Καινάν) shares a root form closely resembling Cain (קַיִן) while remaining a distinct fourth-generation Sethite."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "GEN-05-P1",
+      "is_poetry": false,
+      "analytical": "And Enosh lived after his fathering Kenan eight hundred and fifteen years, and he fathered sons and daughters.",
+      "literary": "And Enosh lived eight hundred and fifteen years after he fathered Kenan, and he fathered sons and daughters.",
+      "dynamic": "After becoming the father of Kenan, Enosh lived another 815 years and had other sons and daughters.",
+      "exegetical_note": "MT and SP record 815 remaining years for Enosh (חֲמֵשׁ עֶשְׂרֵה שָׁנָה וּשְׁמֹנֶה מֵאוֹת שָׁנָה), while Swete LXX balances its +100 shift from 5:9 by reading 715 years (ἑπτακόσια καὶ δέκα πέντε)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "GEN-05-P1",
+      "is_poetry": false,
+      "analytical": "And all [the] days of Enosh were nine hundred and five years; and he died.",
+      "literary": "So all the days of Enosh numbered nine hundred and five years, and he died.",
+      "dynamic": "Altogether, Enosh lived a total of 905 years, and then he died.",
+      "exegetical_note": "MT, Swete LXX (ἐννακόσια καὶ πέντε), and SP concur on Enosh’s total lifespan of 905 years (חָמֵשׁ שָׁנִים וּתְשַׁע מֵאוֹת שָׁנָה), closing once again with the solemn refrain וַיָּמֹת (‘and he died’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "GEN-05-P1",
+      "is_poetry": false,
+      "analytical": "And Kenan lived seventy years, and he fathered Mahalalel.",
+      "literary": "When Kenan had lived seventy years, he fathered Mahalalel.",
+      "dynamic": "When Kenan was 70 years old, he became the father of Mahalalel.",
+      "exegetical_note": "WLC opens a new paragraph break for Kenan (קֵינָן, H7018), fourth from Adam. MT and SP record a begetting age of 70 years (שִׁבְעִים שָׁנָה), whereas Swete LXX applies its +100 shift to read 170 years (ἑκατὸν ἑβδομήκοντα). His son’s name מַהֲלַלְאֵל (Mahalalel, H4111; Swete LXX Μαλελεήλ) means ‘praise of God’ (from הָלַל ‘praise’ + אֵל ‘God’), resonating with the worshiping ethos introduced in 4:26."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "GEN-05-P1",
+      "is_poetry": false,
+      "analytical": "And Kenan lived after his fathering Mahalalel eight hundred and forty years, and he fathered sons and daughters.",
+      "literary": "And Kenan lived eight hundred and forty years after he fathered Mahalalel, and he fathered sons and daughters.",
+      "dynamic": "After becoming the father of Mahalalel, Kenan lived another 840 years and had other sons and daughters.",
+      "exegetical_note": "MT and SP record 840 remaining years for Kenan (אַרְבָּעִים שָׁנָה וּשְׁמֹנֶה מֵאוֹת שָׁנָה), while Swete LXX reads 740 years (ἑπτακόσια καὶ τεσσεράκοντα). Dead Sea Scrolls note: 4QGenᵇ (4Q2, DJD XII, frg. 3 ii) preserves the sole tiny Qumran biblical scrap anywhere in Genesis 5 at this verse, retaining only Kenan’s name and minimal letter traces—with no extant chronological numerals surviving to adjudicate between the MT, LXX, and SP age systems."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "GEN-05-P1",
+      "is_poetry": false,
+      "analytical": "And all [the] days of Kenan were nine hundred and ten years; and he died.",
+      "literary": "So all the days of Kenan numbered nine hundred and ten years, and he died.",
+      "dynamic": "Altogether, Kenan lived a total of 910 years, and then he died.",
+      "exegetical_note": "MT, Swete LXX (ἐννακόσια καὶ δέκα), and SP all agree on Kenan’s total lifespan of 910 years (עֶשֶׂר שָׁנִים וּתְשַׁע מֵאוֹת שָׁנָה), concluding with וַיָּמֹת (‘and he died’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "GEN-05-P1",
+      "is_poetry": false,
+      "analytical": "And Mahalalel lived sixty-five years, and he fathered Jared.",
+      "literary": "When Mahalalel had lived sixty-five years, he fathered Jared.",
+      "dynamic": "When Mahalalel was 65 years old, he became the father of Jared.",
+      "exegetical_note": "WLC opens a new paragraph break for Mahalalel (מַהֲלַלְאֵל, H4111), fifth from Adam. MT and SP record a begetting age of 65 years (חָמֵשׁ שָׁנִים וְשִׁשִּׁים שָׁנָה, the youngest paternity age in MT’s ch. 5 alongside Enoch in 5:21), while Swete LXX applies its +100 shift to read 165 years (ἑκατὸν καὶ ἑξήκοντα πέντε). His son’s name יָרֶד (pausal form of יֶרֶד, Jared, H3382, from יָרַד ‘descend’; Swete LXX Ἰάρεδ) resembles Cainite Irad (4:18) while belonging to Seth’s line."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "GEN-05-P1",
+      "is_poetry": false,
+      "analytical": "And Mahalalel lived after his fathering Jared eight hundred and thirty years, and he fathered sons and daughters.",
+      "literary": "And Mahalalel lived eight hundred and thirty years after he fathered Jared, and he fathered sons and daughters.",
+      "dynamic": "After becoming the father of Jared, Mahalalel lived another 830 years and had other sons and daughters.",
+      "exegetical_note": "MT and SP record 830 remaining years for Mahalalel (שְׁלֹשִׁים שָׁנָה וּשְׁמֹנֶה מֵאוֹת שָׁנָה), whereas Swete LXX balances its +100 shift from 5:15 by reading 730 years (ἑπτακόσια καὶ τριάκοντα)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "GEN-05-P1",
+      "is_poetry": false,
+      "analytical": "And all [the] days of Mahalalel were eight hundred and ninety-five years; and he died.",
+      "literary": "So all the days of Mahalalel numbered eight hundred and ninety-five years, and he died.",
+      "dynamic": "Altogether, Mahalalel lived a total of 895 years, and then he died.",
+      "exegetical_note": "MT, Swete LXX (ὀκτακόσια καὶ ἐνενήκοντα πέντε), and SP agree on Mahalalel’s total lifespan of 895 years (חָמֵשׁ וְתִשְׁעִים שָׁנָה וּשְׁמֹנֶה מֵאוֹת שָׁנָה), ending with the death refrain וַיָּמֹת (‘and he died’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "GEN-05-P1",
+      "is_poetry": false,
+      "analytical": "And Jared lived one hundred and sixty-two years, and he fathered Enoch.",
+      "literary": "When Jared had lived one hundred and sixty-two years, he fathered Enoch.",
+      "dynamic": "When Jared was 162 years old, he became the father of Enoch.",
+      "exegetical_note": "WLC opens a new paragraph break for Jared (יֶרֶד, H3382), sixth from Adam and father of Enoch (חֲנוֹךְ, H2585). Here the chronological pattern shifts markedly: MT and Swete LXX agree on a begetting age of 162 years (שְׁתַּיִם וְשִׁשִּׁים שָׁנָה וּמְאַת שָׁנָה; LXX ἑκατὸν καὶ ἑξήκοντα δύο), whereas the Samaritan Pentateuch drops Jared’s begetting age by a full century to 62 years—the first of three SP reductions (Jared, Methuselah, Lamech) ensuring that none of the pre-flood patriarchs outlives the Flood year AM 1307."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "GEN-05-P1",
+      "is_poetry": false,
+      "analytical": "And Jared lived after his fathering Enoch eight hundred years, and he fathered sons and daughters.",
+      "literary": "And Jared lived eight hundred years after he fathered Enoch, and he fathered sons and daughters.",
+      "dynamic": "After becoming the father of Enoch, Jared lived another 800 years and had other sons and daughters.",
+      "exegetical_note": "MT and Swete LXX agree on 800 remaining years for Jared (שְׁמֹנֶה מֵאוֹת שָׁנָה; LXX ὀκτακόσια), whereas the Samaritan Pentateuch reads 785 years as part of its harmonized pre-flood chronology."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "GEN-05-P1",
+      "is_poetry": false,
+      "analytical": "And all [the] days of Jared were nine hundred and sixty-two years; and he died.",
+      "literary": "So all the days of Jared numbered nine hundred and sixty-two years, and he died.",
+      "dynamic": "Altogether, Jared lived a total of 962 years, and then he died.",
+      "exegetical_note": "MT and Swete LXX agree on Jared’s total lifespan of 962 years (שְׁתַּיִם וְשִׁשִּׁים שָׁנָה וּתְשַׁע מֵאוֹת שָׁנָה)—second longest in Scripture after Methuselah—while the Samaritan Pentateuch totals 847 years (62 + 785), placing Jared’s death in AM 1307, the exact year of the Flood."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "GEN-05-P2",
+      "is_poetry": false,
+      "analytical": "And Enoch lived sixty-five years, and he fathered Methuselah.",
+      "literary": "When Enoch had lived sixty-five years, he fathered Methuselah.",
+      "dynamic": "When Enoch was 65 years old, he became the father of Methuselah.",
+      "exegetical_note": "WLC opens a new paragraph break for the climactic seventh generation from Adam (cf. Jude 14): Sethite Enoch (חֲנוֹךְ, H2585, standing in sharp moral contrast to seventh-generation Cainite Lamech in 4:19–24). MT and SP record a begetting age of 65 years (חָמֵשׁ וְשִׁשִּׁים שָׁנָה), while Swete LXX resumes its +100 shift to read 165 years (ἑκατὸν καὶ ἑξήκοντα πέντε). His son’s name מְתוּשָׁלַח (pausal form of מְתוּשֶׁלַח, Methuselah, H4968; Swete LXX Μαθουσάλα) combines archaic מְתוּ (‘man of’) with שֶׁלַח (‘javelin/dart’ or ‘sending forth’, hence BDB ‘man of the dart’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "GEN-05-P2",
+      "is_poetry": false,
+      "analytical": "And Enoch walked with [the] God after his fathering Methuselah three hundred years, and he fathered sons and daughters.",
+      "literary": "And Enoch walked with God three hundred years after he fathered Methuselah, and he fathered sons and daughters.",
+      "dynamic": "After becoming the father of Methuselah, Enoch walked faithfully with God for another 300 years and had other sons and daughters.",
+      "exegetical_note": "Here the rigid formula of ch. 5 breaks open dramatically: instead of ordinary וַיְחִי (‘and he lived’), MT introduces Hithpael wayyiqtol וַיִּתְהַלֵּךְ חֲנוֹךְ אֶת־הָאֱלֹהִים (‘and Enoch walked about with God’, הָלַךְ H1980 + preposition אֶת H854 + articular הָאֱלֹהִים)—deliberately echoing Yahweh God’s Hithpael walking in Eden (3:8) and anticipating righteous Noah (6:9) to depict unbroken, intimate fellowship with God. Swete LXX softens the anthropomorphism into εὐηρέστησεν δὲ Ἑνὼχ τῷ θεῷ (‘and Enoch was well-pleasing to God’, quoted verbatim in Heb 11:5) and subtracts 100 years to read 200 remaining years (διακόσια) against MT and SP’s 300 years (שְׁלֹשׁ מֵאוֹת שָׁנָה)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "GEN-05-P2",
+      "is_poetry": false,
+      "analytical": "And all [the] days of Enoch were three hundred and sixty-five years.",
+      "literary": "So all the days of Enoch numbered three hundred and sixty-five years.",
+      "dynamic": "Altogether, the days of Enoch came to 365 years.",
+      "exegetical_note": "Notice two deliberate ruptures of the chapter’s template: MT uses singular wayyiqtol וַיְהִי (matching 5:31 rather than plural וַיִּהְיוּ in 5:5–20, 27), and the expected tolling bell וַיָּמֹת (‘and he died’) vanishes completely. Enoch’s briefest lifespan in the antediluvian line—365 years across MT, Swete LXX, and SP alike (חָמֵשׁ וְשִׁשִּׁים שָׁנָה וּשְׁלֹשׁ מֵאוֹת שָׁנָה)—matches the exact days of a full solar year, symbolizing a rounded, complete life of devotion (and drawing comparison with the seventh Mesopotamian antediluvian king Enmeduranki, associated with the sun-god)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "GEN-05-P2",
+      "is_poetry": false,
+      "analytical": "And Enoch walked with [the] God; and he [was] not, for God took him.",
+      "literary": "Enoch walked with God; and he was not, for God took him.",
+      "dynamic": "Enoch walked faithfully with God; then he was no more, because God took him away.",
+      "exegetical_note": "Repeating Hithpael וַיִּתְהַלֵּךְ חֲנוֹךְ אֶת־הָאֱלֹהִים (‘Enoch walked with God’) for solemn emphasis, the narrator replaces the chapter’s death refrain with startling brevity: וְאֵינֶנּוּ כִּי־לָקַח אֹתוֹ אֱלֹהִים (‘and he was not, for God took him’, negative particle אַיִן H369 with 3ms suffix + Qal Qatal of לָקַח H3947). The same verb לָקַח describes God’s direct bodily assumption of Elijah (2 Kgs 2:3, 5, 9–10) and the psalmist’s hope of deliverance beyond death (Ps 49:16 [49:15 Eng.]; 73:24), signaling a rare glimmer of victory over Eden’s curse. Swete LXX renders καὶ εὐηρέστησεν Ἑνὼχ τῷ θεῷ· καὶ οὐχ ηὑρίσκετο, διότι μετέθηκεν αὐτὸν ὁ θεός (‘and Enoch pleased God; and he was not found, because God transferred/translated him’), cited directly in Heb 11:5."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "GEN-05-P2",
+      "is_poetry": false,
+      "analytical": "And Methuselah lived one hundred and eighty-seven years, and he fathered Lamech.",
+      "literary": "When Methuselah had lived one hundred and eighty-seven years, he fathered Lamech.",
+      "dynamic": "When Methuselah was 187 years old, he became the father of Lamech.",
+      "exegetical_note": "WLC opens a new paragraph break for Methuselah (מְתוּשֶׁלַח, H4968), eighth from Adam. Notably, Swete LXX (following Codex Alexandrinus) agrees with MT here on 187 years (שֶׁבַע וּשְׁמֹנִים שָׁנָה וּמְאַת שָׁנָה; LXX ἑκατὸν καὶ ὀγδοήκοντα ἑπτὰ), avoiding the famous chronological anomaly of another Greek manuscript stream that reads 167 + 802 years—under which Methuselah would survive the Flood by 14 years! The Samaritan Pentateuch drops Methuselah’s begetting age sharply to 67 years. His son לָמֶךְ (pausal form of לֶמֶךְ, Lamech, H3929) shares a name with Cain’s violent descendant (4:18–24) yet stands in total moral contrast to him."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "GEN-05-P2",
+      "is_poetry": false,
+      "analytical": "And Methuselah lived after his fathering Lamech seven hundred and eighty-two years, and he fathered sons and daughters.",
+      "literary": "And Methuselah lived seven hundred and eighty-two years after he fathered Lamech, and he fathered sons and daughters.",
+      "dynamic": "After becoming the father of Lamech, Methuselah lived another 782 years and had other sons and daughters.",
+      "exegetical_note": "MT and Swete LXX (Codex A) both record 782 remaining years for Methuselah (שְׁתַּיִם וּשְׁמוֹנִים שָׁנָה וּשְׁבַע מֵאוֹת שָׁנָה; LXX ἑπτακόσια καὶ ὀγδοήκοντα δύο), whereas the alternate Greek manuscript stream reads 802 years and the Samaritan Pentateuch reads 653 years."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "GEN-05-P2",
+      "is_poetry": false,
+      "analytical": "And all [the] days of Methuselah were nine hundred and sixty-nine years; and he died.",
+      "literary": "So all the days of Methuselah numbered nine hundred and sixty-nine years, and he died.",
+      "dynamic": "Altogether, Methuselah lived a total of 969 years, and then he died.",
+      "exegetical_note": "After Enoch’s radiant exception, the death refrain וַיָּמֹת (‘and he died’) resumes even for the longest-lived human being in Scripture: 969 years in MT and Swete LXX alike (תֵּשַׁע וְשִׁשִּׁים שָׁנָה וּתְשַׁע מֵאוֹת שָׁנָה; Swete LXX adds ἃς ἔζησεν, ‘which he lived’, echoing 5:5). Remarkably, in MT’s internal arithmetic Methuselah’s 782 remaining years equal Lamech’s begetting age (182) plus Noah’s age at the Flood (600, 7:6), placing Methuselah’s death in AM 1656—the exact year the Flood arrives! The Samaritan Pentateuch lowers Methuselah’s total to 720 years (67 + 653), likewise placing his death in SP’s Flood year AM 1307."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "GEN-05-P2",
+      "is_poetry": false,
+      "analytical": "And Lamech lived one hundred and eighty-two years, and he fathered a son.",
+      "literary": "When Lamech had lived one hundred and eighty-two years, he fathered a son.",
+      "dynamic": "When Lamech was 182 years old, he became the father of a son.",
+      "exegetical_note": "WLC opens a new paragraph break for Sethite Lamech (לֶמֶךְ, H3929), ninth from Adam. Pausing the regular naming pattern, the narrator writes simply וַיּוֹלֶד בֵּן (‘and he fathered a son’) to build suspense for the chapter’s sole spoken oracle in 5:29. Here all three ancient chronological traditions diverge: MT reads 182 years (שְׁתַּיִם וּשְׁמֹנִים שָׁנָה וּמְאַת שָׁנָה), Swete LXX reads 188 years (ἑκατὸν ὀγδοήκοντα ὀκτὼ), and the Samaritan Pentateuch reads 53 years."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "GEN-05-P2",
+      "is_poetry": false,
+      "analytical": "And he called his name Noah, saying, “This [one] will comfort us [bring us relief] from our work and from [the] painful-toil of our hands, from the ground which YHWH has cursed.”",
+      "literary": "And he named him Noah, saying, “This one shall comfort us amid our labor and the painful toil of our hands—from the ground Yahweh cursed.”",
+      "dynamic": "He named him Noah, saying, “This child will bring us relief from our hard work and the painful toil of our hands, from this ground Yahweh has cursed.”",
+      "exegetical_note": "The sole spoken speech and sole occurrence of the Tetragrammaton יְהוָה (H3068; Swete LXX expands to Κύριος ὁ θεός) in Genesis 5 binds the genealogy directly back to Eden’s judgment in 3:16–17. Lamech’s naming of נֹחַ (Nōaḥ, Noah, H5146—derived phonetically from נוּחַ ‘rest’) employs resonant Hebrew assonance on Piel Yiqtol יְנַחֲמֵנוּ (נָחַם, H5162, ‘comfort us / bring us relief’; Swete LXX harmonizes the etymology directly to ‘rest’ with διαναπαύσει ἡμᾶς, ‘he will give us rest’). Three deliberate verbal echoes recall 3:16–17 verbatim: the rare noun עִצָּבוֹן (‘painful toil’, H6093—appearing only three times in the entire Old Testament, at 3:16, 3:17, and here), הָאֲדָמָה (‘the arable ground’, H127), and Piel Qatal אֵרְרָהּ יְהוָה (‘which Yahweh cursed’, אָרַר H779)—voicing longing for deliverance from Eden’s curse, a hope ironically and partially fulfilled through Noah’s flood preservation (8:21) and vineyard (9:20)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "GEN-05-P2",
+      "is_poetry": false,
+      "analytical": "And Lamech lived after his fathering Noah five hundred and ninety-five years, and he fathered sons and daughters.",
+      "literary": "And Lamech lived five hundred and ninety-five years after he fathered Noah, and he fathered sons and daughters.",
+      "dynamic": "After becoming the father of Noah, Lamech lived another 595 years and had other sons and daughters.",
+      "exegetical_note": "Continuing the divergence noted in 5:28, MT records 595 remaining years for Lamech (חָמֵשׁ וְתִשְׁעִים שָׁנָה וַחֲמֵשׁ מֵאֹת שָׁנָה), Swete LXX records 565 years (πεντακόσια καὶ ἑξήκοντα πέντε), and the Samaritan Pentateuch records 600 years."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "GEN-05-P2",
+      "is_poetry": false,
+      "analytical": "And all [the] days of Lamech were seven hundred and seventy-seven years; and he died.",
+      "literary": "So all the days of Lamech numbered seven hundred and seventy-seven years, and he died.",
+      "dynamic": "Altogether, Lamech lived a total of 777 years, and then he died.",
+      "exegetical_note": "Like 5:23, MT opens with singular wayyiqtol וַיְהִי before כָּל־יְמֵי־לֶמֶךְ. Lamech’s MT lifespan of 777 years (שֶׁבַע וְשִׁבְעִים שָׁנָה וּשְׁבַע מֵאוֹת שָׁנָה, dying five years before the Flood in AM 1651) forms a striking symbolic counterpoint to Cainite Lamech’s boast of seventy-sevenfold vengeance in 4:24. Swete LXX totals 753 years (ἑπτακόσια καὶ πεντήκοντα τρία), while the Samaritan Pentateuch totals 653 years (53 + 600), placing Lamech’s death alongside Jared and Methuselah in SP’s Flood year AM 1307."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "GEN-05-P2",
+      "is_poetry": false,
+      "analytical": "And Noah was a son of five hundred years, and Noah fathered Shem, Ham, and Japheth.",
+      "literary": "When Noah was five hundred years old, Noah fathered Shem, Ham, and Japheth.",
+      "dynamic": "When Noah was 500 years old, he became the father of Shem, Ham, and Japheth.",
+      "exegetical_note": "WLC opens a final paragraph break for Noah (נֹחַ, H5146), tenth from Adam, introducing the classic Hebrew age idiom בֶּן־חֲמֵשׁ מֵאוֹת שָׁנָה (literally ‘a son of five hundred years’ = ‘five hundred years old’). Deliberately shattering the ten-entry template, the genealogy branches into three named sons—שֵׁם (Shem, H8035), חָם (Ham, H2526), and יָפֶת (Japheth, H3315; listed in covenantal prominence rather than strict birth sequence, cf. 9:24; 10:21; 11:10)—and suspends Noah’s remaining years and death until the Flood concludes in 9:28–29 (an identical narrative hinge closes Shem’s line with Terah’s three sons in 11:26). Swete LXX versification note: although verse-indexed Swete data appears blank at 5:32, the Septuagint does NOT omit this verse—Swete (following Codex Alexandrinus) places 5:32 verbatim at the opening of 6:1 (Καὶ ἦν Νῶε ἐτῶν πεντακοσίων, καὶ ἐγέννησεν Νῶε τρεῖς υἱούς, τὸν Σήμ, τὸν Χάμ, τὸν Ἰάφεθ, explicitly adding ‘three sons’)."
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "book_code": "DAN",
+  "book_name": "Daniel",
+  "chapter": 2,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DAN-02-P1",
+      "title": "Nebuchadnezzar’s Dream and the Impossible Demand",
+      "start_verse": 1,
+      "end_verse": 13
+    },
+    {
+      "id": "DAN-02-P2",
+      "title": "Daniel Seeks Time and Receives the Mystery in a Night Vision",
+      "start_verse": 14,
+      "end_verse": 19
+    },
+    {
+      "id": "DAN-02-P3",
+      "title": "Daniel’s Hymn of Praise to the Revealer of Mysteries",
+      "start_verse": 20,
+      "end_verse": 23
+    },
+    {
+      "id": "DAN-02-P4",
+      "title": "Daniel Brought Before Nebuchadnezzar",
+      "start_verse": 24,
+      "end_verse": 30
+    },
+    {
+      "id": "DAN-02-P5",
+      "title": "The Vision of the Great Statue and the Uncut Stone",
+      "start_verse": 31,
+      "end_verse": 35
+    },
+    {
+      "id": "DAN-02-P6",
+      "title": "The Interpretation: Four Kingdoms and God’s Everlasting Kingdom",
+      "start_verse": 36,
+      "end_verse": 45
+    },
+    {
+      "id": "DAN-02-P7",
+      "title": "Nebuchadnezzar’s Homage and the Promotion of Daniel and His Friends",
+      "start_verse": 46,
+      "end_verse": 49
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DAN-02-P1",
+      "is_poetry": false,
+      "analytical": "And in [the] year of two to [the] reign of Nebuchadnezzar, Nebuchadnezzar dreamed dreams, and his spirit was troubled, and his sleep passed-away upon him.",
+      "literary": "In the second year of Nebuchadnezzar’s reign, Nebuchadnezzar dreamed dreams; his spirit grew agitated, and sleep deserted him.",
+      "dynamic": "In the second year of Nebuchadnezzar’s reign, the king had disturbing dreams; his mind was deeply troubled, and sleep escaped him.",
+      "exegetical_note": "Hebrew prose continues through 2:4a. The date בִּשְׁנַת שְׁתַּיִם לְמַלְכוּת נְבֻכַדְנֶצַּר (‘in the second year of the reign of Nebuchadnezzar’, ca. 603/602 BCE) aligns with the three-year curriculum of 1:5 under Babylonian accession-year counting (accession year 605/604 + year 1 + year 2 = three calendar years). Hithpael wayyiqtol וַתִּתְפָּעֶם רוּחוֹ (פָּעַם H6470, ‘be agitated / disturbed’, echoing Pharaoh’s dream in Gen 41:8) pairs with Niphal perfect וּשְׁנָתוֹ נִהְיְתָה עָלָיו (‘his sleep became/passed away upon him’, i.e., left him; cf. Dan 8:27; both Swete Old Greek and Theodotion render ὁ ὕπνος αὐτοῦ ἐγένετο ἀπ᾽ αὐτοῦ, ‘his sleep departed from him’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DAN-02-P1",
+      "is_poetry": false,
+      "analytical": "And the king said to call to the magicians and to the enchanters and to the sorcerers and to the Chaldeans, to declare to the king his dreams; and they came and stood before the king.",
+      "literary": "Then the king gave orders to summon the magicians, enchanters, sorcerers, and Chaldeans to recount his dreams to him. They arrived and presented themselves before the king.",
+      "dynamic": "So the king ordered the magicians, enchanters, sorcerers, and Chaldean astrologers to be summoned to tell him what he had dreamed. They came in and stood before the king.",
+      "exegetical_note": "Four classes of Babylonian diviners are summoned: חַרְטֻמִּים (‘magicians’, H2748, Egyptian loanword), אַשָּׁפִים (‘enchanters / exorcists’, H825, Akkadian āšipu), מְכַשְּׁפִים (‘sorcerers’, Piel participle of כָּשַׁף H3784), and כַּשְׂדִּים (‘Chaldeans’, H3778)—here shifting from an ethnic label (1:4) to a specialized priestly guild of Babylonian astrologers and dream-interpreters (cf. Herodotus 1.181). Swete Old Greek merges the last two terms into φαρμακοὺς τῶν Χαλδαίων (‘sorcerers of the Chaldeans’), whereas Theodotion preserves all four classes distinctly. Qumran fragment 1QDanᵃ preserves parts of 2:2–6."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DAN-02-P1",
+      "is_poetry": false,
+      "analytical": "And the king said to them, “A dream I have dreamed, and my spirit is troubled to know the dream.”",
+      "literary": "The king addressed them: “I have dreamed a dream, and my spirit is uneasy until I understand the dream.”",
+      "dynamic": "The king said to them, “I have had a dream, and my mind is deeply troubled because I must understand what it means.”",
+      "exegetical_note": "Cognate accusative חֲלוֹם חָלָמְתִּי (‘I have dreamed a dream’, H2472 + H2492) shifts from plural ‘dreams’ (v. 1) to a single climactic dream. Here פָּעַם (H6470) appears in Niphal (וַתִּפָּעֶם, matching Gen 41:8 verbatim, contrasting with Hithpael in v. 1). Infinitive construct לָדַעַת אֶת־הַחֲלוֹם (‘to know the dream’, H3045) conveys both grasping the dream’s full content and penetrating its true meaning."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DAN-02-P1",
+      "is_poetry": false,
+      "analytical": "And the Chaldeans spoke to the king [in] Aramaic: “O king, to ages live! Tell the dream to your servants, and the interpretation we will declare.”",
+      "literary": "Then the Chaldeans spoke to the king in Aramaic: “O king, live forever! Tell your servants the dream, and we will set forth its interpretation.”",
+      "dynamic": "Then the Chaldeans answered the king in Aramaic: “May the king live forever! Tell your servants the dream, and we will reveal its interpretation.”",
+      "exegetical_note": "MAJOR LINGUISTIC BOUNDARY: Daniel 2:4 is the sole bilingual verse in the book. Its first four tokens (וַיְדַבְּרוּ הַכַּשְׂדִּים לַמֶּלֶךְ אֲרָמִית, ‘and the Chaldeans spoke to the king in Aramaic’, H762; Swete OG/Th Συριστί, ‘in Syriac’) are Hebrew; beginning at the fifth token (מַלְכָּא לְעָלְמִין חֱיִי, ‘O king, live forever!’), the text shifts into Imperial/Biblical Aramaic and remains in Aramaic unbroken through 7:28 (200 verses, 3,599 tokens). Qumran scroll 1QDanᵃ (1Q71, extant for 1:10–17; 2:2–6) physically confirms this exact Hebrew-to-Aramaic transition at 2:4b (while 4QDanᵃ [4Q112] is lacunose at 2:4, resuming Aramaic at 2:9–11, 19–49). Masoretic Ketiv/Qere: Ketiv לעבדיך (plural, ‘to your servants’) vs. Qere לְעַבְדָךְ (reflecting the standard Biblical Aramaic Masoretic Qere contraction of 2ms plural suffix -ayk to -āk, homophonous with singular ‘to your servant’; cf. plural speakers ‘we will declare’ נְחַוֵּא, plural לְעַבְדוֹהִי in v. 7, and Swete OG/Th plural τοῖς παισί σου). Introduces Aramaic פְּשַׁר (‘interpretation’, H6591; 31 occurrences in Daniel)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DAN-02-P1",
+      "is_poetry": false,
+      "analytical": "The king answered and said to the Chaldeans, “The word from me [is] firm: if you do not make-known to me the dream and its interpretation, [into] limbs you will be made, and your houses a refuse-heap will be set!",
+      "literary": "The king replied to the Chaldeans, “My word stands fixed: if you fail to disclose to me the dream and its interpretation, you will be cut to pieces, and your houses will be reduced to heaps of rubble.",
+      "dynamic": "The king replied to the Chaldeans, “My decision is final: if you do not tell me both the dream and its interpretation, you will be cut limb from limb, and your houses will be turned into heaps of rubble.",
+      "exegetical_note": "Aramaic narrative idiom opens with paired Peal active participles עָנֵה … וְאָמַר (‘answering … and saying’, H6032 + H560). Masoretic Ketiv/Qere: Ketiv לכשדיא vs. Qere לְכַשְׂדָּאֵי (‘to the Chaldeans’, H3779, standard Masoretic Aramaic gentilic plural emphatic vocalization). Crucial lexical crux: מִלְּתָא מִנִּי אַזְדָּא (‘the word from me is firm/sure’); אַזְדָּא (H230) is an Old Persian loanword (azdā, ‘certain, proclaimed, assured’; cf. v. 8). Both Swete Old Greek and Theodotion misread אַזְדָּא via Aramaic אֲזַל (‘go away’) and translated Ὁ λόγος ἀπ᾽ ἐμοῦ ἀπέστη (‘the matter has departed from me’, fostering the later notion that the king forgot his dream). Note Old Persian loanword הַדָּמִין (handāma, ‘limbs/pieces’, H1917) with Hithpeel passive תִּתְעַבְדוּן (‘be made into’, H5648), paired with נְוָלִי (‘refuse-heap / dunghill’, H5122; cf. Ezra 6:11; Dan 3:29)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DAN-02-P1",
+      "is_poetry": false,
+      "analytical": "And if the dream and its interpretation you declare, gifts and a reward and great honor you will receive from before me; therefore the dream and its interpretation declare to me.”",
+      "literary": "If, however, you disclose the dream and its interpretation, you will receive gifts, a reward, and great honor from me. So disclose to me the dream and its interpretation.”",
+      "dynamic": "On the other hand, if you tell me the dream and explain its meaning, you will receive gifts, rewards, and great honor from me. So tell me the dream and its interpretation!”",
+      "exegetical_note": "The Haphel verb תְּהַחֲוֺן / הַחֲוֺנִי (חֲוָא H2324, ‘declare, make plain’) balances the threat of v. 5 with a three-term promise: מַתְּנָן (‘gifts’, H4978), the Persian-origin noun נְבִזְבָּה (‘reward / largesse’, H5023, attested elsewhere only in 5:17), and יְקָר שַׂגִּיא (‘great honor’, H3367 + H7690). Conjunction לָהֵן (H2006/H3861) here carries its inferential force ‘therefore’ (cf. v. 9; distinct from adversative ‘except/but’ in v. 11). Swete Old Greek condenses the first two nouns to δόματα παντοῖα (‘gifts of every kind’), whereas Theodotion preserves δόματα καὶ δωρεὰς καὶ τιμὴν πολλήν."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DAN-02-P1",
+      "is_poetry": false,
+      "analytical": "They answered a second-time and [were] saying, “Let the king tell the dream to his servants, and its interpretation we will declare.”",
+      "literary": "Once more they replied, “Let the king recount the dream to his servants, and we will set forth its interpretation.”",
+      "dynamic": "They answered a second time, “Let the king tell his servants the dream, and we will give its interpretation.”",
+      "exegetical_note": "Adverbial תִנְיָנוּת (‘a second time’, H8579, hapax in Biblical Aramaic) underscores the Chaldeans’ stalling. Notice third-person courtly deference: יֵאמַר (‘let [the king] tell’, Peal imperfect jussive of אֲמַר H560) and unambiguously plural לְעַבְדוֹהִי (‘to his servants’, H5649, confirming the plural sense in v. 4). The 3ms suffix on וּפִשְׁרָה is written defectively with ה instead of usual הּ."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DAN-02-P1",
+      "is_poetry": false,
+      "analytical": "The king answered and said, “Of certainty knowing [am] I that the time you [are] buying, because you have seen that firm from me [is] the word,",
+      "literary": "The king retorted, “I know beyond doubt that you are stalling to buy time, because you see that my word stands fixed:",
+      "dynamic": "The king answered, “I know for certain that you are stalling for time, because you realize that my decision is final.",
+      "exegetical_note": "Adverbial מִן־יַצִּיב (‘of certainty / truly’, H4481 + H3330; Swete OG/Th Ἐπ᾽ ἀληθείας) intensifies Peal participle יָדַע אֲנָה (‘I know’). The striking Aramaic idiom עִדָּנָא אַנְתּוּן זָבְנִין (‘you are buying time’, H5732 + Peal participle of זְבַן H2084) is translated literally in both Swete Old Greek and Theodotion as καιρὸν ὑμεῖς ἐξαγοράζετε—the exact phrase later echoed in Eph 5:16 and Col 4:5. The king repeats אַזְדָּא מִנִּי מִלְּתָא (‘firm from me is the word’, cf. v. 5; OG adds a closing clause καθάπερ οὖν προστέταχα, οὕτως ἔσται, ‘just as I have ordered, so it shall be’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DAN-02-P1",
+      "is_poetry": false,
+      "analytical": "that if the dream you do not make-known to me, one [is] your decree; and a lying and corrupt word you have agreed-together to say before me until the time changes. Therefore the dream tell to me, and I will know that its interpretation you can declare to me.”",
+      "literary": "if you fail to reveal the dream to me, a single decree awaits you. You have plotted together to put false and twisted words before me until the moment shifts. Tell me the dream, then, and I will know that you are able to give me its interpretation.”",
+      "dynamic": "If you fail to tell me the dream, there is only one decree waiting for you. You have conspired together to feed me lies and deceit until the situation changes. So tell me the dream first, and then I will know that you can truly interpret it for me.”",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv הזמנתון (Haphel perfect of זְמַן H2164, ‘you have prepared/appointed’) vs. Qere הִזְדְּמִנְתּוּן (Hithpaal perfect with Aramaic sibilant metathesis and voicing of ת to ד after ז, ‘you have agreed together / conspired’; Swete OG συνείπασθε, Th συνέθεσθε), followed here in the primary text. The blunt sentence חֲדָה־הִיא דָתְכוֹן (‘one is your decree/verdict’, H2298 + H1882) means a single uniform death sentence (made explicit in OG θανάτῳ περιπεσεῖσθε, ‘you will fall into death’, while Th omits the clause). Note nasalized Aramaic Peal imperfect וְאִנְדַּע (‘and I will know’, from יְדַע H3046, dissimilating doubled dalet to nd)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DAN-02-P1",
+      "is_poetry": false,
+      "analytical": "The Chaldeans answered before the king and [were] saying, “There is not a man upon the dry-earth who can declare [the] matter of the king, because no great and mighty king has asked a matter like this of any magician or enchanter or Chaldean.",
+      "literary": "The Chaldeans answered the king, “No human being on the dry earth can fulfill the king’s demand. No monarch, however great and mighty, has ever put such a question to any magician, enchanter, or Chaldean.",
+      "dynamic": "The Chaldeans answered the king, “There is not a single person on earth who can fulfill what the king demands! No king, no matter how great and powerful, has ever asked such a thing of any magician, enchanter, or Chaldean.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv כשדיא vs. Qere כַשְׂדָּאֵי (‘the Chaldeans’, H3779, as in v. 5). The existential negation לָא־אִיתַי אֲנָשׁ עַל־יַבֶּשְׁתָּא (‘there is not a human upon the dry land’, H3809 + H383 + H606 + H3007; Th ἐπὶ τῆς ξηρᾶς) introduces a crucial theological contrast with Daniel’s reply in v. 28 (אִיתַי אֱלָהּ בִּשְׁמַיָּא, ‘there is a God in heaven’). Notice the Aramaic universal negation כָּל־מֶלֶךְ … לָא שְׁאֵל (‘every/any king … has not asked’ = ‘no king has asked’), pairing רַב (‘great’, H7229) and שַׁלִּיט (‘mighty / having dominion’, H7990)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DAN-02-P1",
+      "is_poetry": false,
+      "analytical": "And the matter which the king [is] asking [is] difficult, and there is no other who can declare it before the king except gods, whose dwelling with flesh is not.”",
+      "literary": "What the king demands is too weighty, and no one else can disclose it in the king’s presence except the gods, whose dwelling is not among mortal flesh.”",
+      "dynamic": "What the king is asking is impossible; no one can reveal it to the king except the gods, and they do not dwell among mortal flesh.”",
+      "exegetical_note": "Aramaic adjective יַקִּירָה (יַקִּיר H3358, ‘weighty, rare, difficult’; OG/Th βαρύς) stresses the impossibility of the royal demand. The adversative conjunction לָהֵן (H3861, ‘except’) introduces anarthrous plural אֱלָהִין (‘gods’, H426) whose מְדוֹר (‘dwelling-place’, H4070) is not with בִּשְׂרָא (‘flesh’, i.e., mortal humanity, H1321; note the 3ms suffix on אִיתוֹהִי agreeing with singular מְדוֹר). Striking Greek divergence: Theodotion renders ἀλλ᾽ ἢ θεοί (‘except gods’), whereas Swete Old Greek softens the polytheistic term to εἰ μή τι ἄγγελος (‘except some angel’) and adds a closing remark (‘therefore it cannot happen as you suppose’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DAN-02-P1",
+      "is_poetry": false,
+      "analytical": "Because of this, the king became-angry and grew exceedingly wroth, and commanded to destroy all [the] wise-men of Babylon.",
+      "literary": "At this, the king flared with rage and fury and ordered the destruction of all the wise men of Babylon.",
+      "dynamic": "At this, the king flew into a furious rage and ordered the execution of all the wise men of Babylon.",
+      "exegetical_note": "Compound Aramaic causal conjunction כָּל־קֳבֵל דְּנָה (‘because of this / for this reason’, H3606 + H6903 + H1836) introduces two intense Peal perfect verbs of wrath: hapax בְּנַס (‘be indignant / angry’, H1149) and קְצַף (‘be wroth / enraged’, H7108), amplified by שַׂגִּיא (‘exceedingly’, H7690). Haphel infinitive לְהוֹבָדָה (אֲבַד H7, ‘to destroy’) takes the object marked by Aramaic לְ־ (לְכֹל חַכִּימֵי בָבֶל, ‘all the wise men of Babylon’, H2445). Swete Old Greek softens the royal anger slightly to στυγνὸς γενόμενος καὶ περίλυπος (‘becoming gloomy and deeply distressed’), while Theodotion preserves ἐν θυμῷ καὶ ὀργῇ (‘in fury and wrath’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DAN-02-P1",
+      "is_poetry": false,
+      "analytical": "And the decree went-forth, and the wise-men [were] about-to-be-slain; and they sought Daniel and his companions to be slain.",
+      "literary": "The decree went out, and the wise men stood under sentence of death; Daniel and his companions were also sought to be put to death.",
+      "dynamic": "So the decree was issued that the wise men were to be put to death, and officers went looking for Daniel and his companions to execute them as well.",
+      "exegetical_note": "The Hithpaal participle מִתְקַטְּלִין (קְטַל H6992, ‘being slain / about to be slain’) carries either inceptive/imminent force (‘were about to be executed’, matching Daniel’s plea to Arioch in v. 24 ‘do not destroy the wise men’) or describes executions already under way (Th imperfect ἀπεκτέννοντο). Impersonal active Peal perfect וּבְעוֹ (‘and they sought’, בְּעָא H1156) takes direct objects Daniel and חַבְרוֹהִי (‘his companions’, H2269; Hananiah, Mishael, and Azariah, v. 17) followed by Hithpaal passive infinitive לְהִתְקְטָלָה (‘to be put to death’). A Masoretic petuchah paragraph break follows v. 13."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DAN-02-P2",
+      "is_poetry": false,
+      "analytical": "Then Daniel returned counsel and discretion to Arioch, chief of the executioners of the king, who had gone-forth to slay [the] wise-men of Babylon.",
+      "literary": "Then Daniel responded with sound counsel and tact to Arioch, commander of the king’s executioners, who had set out to put Babylon’s wise men to death.",
+      "dynamic": "When Arioch, the commander of the king’s guard, had gone out to execute the wise men of Babylon, Daniel spoke to him with wisdom and tact.",
+      "exegetical_note": "The adverbial marker בֵּאדַיִן (‘then / thereupon’, H116) opens a new scene with Daniel’s poised diplomacy: Haphel perfect הֲתִיב (תּוּב H8421, ‘returned [an answer]’) governs the alliterative pair עֵטָא וּטְעֵם (‘counsel and discretion/tact’, H5843 + H2942; note טְעֵם means ‘good judgment/sense’ here, contrasting with ‘royal decree’ in 3:10, 29). The title רַב־טַבָּחַיָּא (‘chief of the executioners / captain of the royal bodyguard’, H7229 + H2877) corresponds to Hebrew רַב־טַבָּחִים (2 Kgs 25:8; Jer 39:9); both Swete Old Greek and Theodotion translate it literally as ἀρχιμαγείρῳ (‘chief cook/butcher’). The personal name אַרְיוֹךְ (H746) also appears in Gen 14:1."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DAN-02-P2",
+      "is_poetry": false,
+      "analytical": "He answered and said to Arioch, the official of the king, “Upon what [account is] the decree so urgent from before the king?” Then Arioch made-known the matter to Daniel.",
+      "literary": "He addressed Arioch, the royal official: “Why is the decree from the king so harshly urgent?” Arioch then laid the matter before Daniel.",
+      "dynamic": "He asked Arioch, the king’s officer, “Why did the king issue such a harsh and urgent decree?” Then Arioch explained the whole situation to Daniel.",
+      "exegetical_note": "Arioch is titled שַׁלִּיטָא דִי־מַלְכָּא (‘the official/commander of the king’, H7990). The rare Haphel feminine participle מְהַחְצְפָה (חֲצַף H2685, ‘urgent, harsh, peremptory’; cf. Aphel מַחְצְפָה in 3:22) is rendered πικρῶς (‘bitterly’) in Swete Old Greek and ἀναιδής (‘shameless / relentless’) in Theodotion. Haphel perfect הוֹדַע (יְדַע H3046, ‘made known’) introduces the key verb of revelation running through vv. 15–30."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DAN-02-P2",
+      "is_poetry": false,
+      "analytical": "And Daniel went-in and requested from the king that time he would give to him, and [so] the interpretation to declare to the king.",
+      "literary": "So Daniel went in and asked the king to grant him an appointed time, that he might disclose the interpretation to him.",
+      "dynamic": "At this, Daniel went in to see the king and asked for an appointed time so that he could reveal the interpretation to him.",
+      "exegetical_note": "Peal perfect עַל (עֲלַל H5954, ‘entered / went in’) shows Daniel’s court access as a member of the king’s personal retinue (1:19); Swete Old Greek adds ταχέως (‘quickly’), whereas Theodotion omits עַל altogether. Note nasalized Peal imperfect יִנְתֵּן (נְתַן H5415, ‘he would give’) preserving the nun of the root. Daniel seeks זְמָן (‘an appointed time’, H2166)—ironically receiving the very reprieve the Chaldeans were accused of trying to buy in v. 8. A Masoretic petuchah break follows v. 16."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DAN-02-P2",
+      "is_poetry": false,
+      "analytical": "Then Daniel to his house went, and to Hananiah, Mishael, and Azariah, his companions, he made-known the matter,",
+      "literary": "Then Daniel withdrew to his house and informed his companions Hananiah, Mishael, and Azariah of the matter,",
+      "dynamic": "Then Daniel returned home and told his companions Hananiah, Mishael, and Azariah what had happened,",
+      "exegetical_note": "In private fellowship with his Judean companions, the narrator deliberately reverts to their Hebrew covenant names—חֲנַנְיָה, מִישָׁאֵל, and עֲזַרְיָה (contrast their Babylonian names in 2:49 and chapter 3). Note Aramaic Peal perfect אֲזַל (‘went’, H236) and Haphel perfect הוֹדַע (‘made known’, H3046)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DAN-02-P2",
+      "is_poetry": false,
+      "analytical": "and compassion to seek from before [the] God of [the] heavens concerning this mystery, so that they might not destroy Daniel and his companions with [the] rest of [the] wise-men of Babylon.",
+      "literary": "to plead for compassion before the God of heaven over this mystery, lest Daniel and his companions be swept away along with the other wise men of Babylon.",
+      "dynamic": "urging them to plead for mercy from the God of heaven concerning this mystery, so that Daniel and his friends would not be executed along with the rest of Babylon’s wise men.",
+      "exegetical_note": "Introduces two signature Aramaic theological expressions in Daniel: (1) אֱלָהּ שְׁמַיָּא (‘God of heaven’, H426 + H8065, also in vv. 19, 37, 44; cf. Ezra 5:11–12; 7:12, 21, 23; Swete Old Greek paraphrases τοῦ κυρίου τοῦ ὑψίστου, ‘the Lord Most High’, while Theodotion renders τοῦ θεοῦ τοῦ οὐρανοῦ); and (2) רָזָה (‘the mystery’, H7328, an Old Persian loanword rāz occurring nine times exclusively in Daniel 2 and 4; rendered μυστήριον in both Greek witnesses, shaping New Testament usage). Note the Haphel imperfect יְהֹבְדוּן (אֲבַד H7, impersonal active ‘they might destroy [Daniel…]’, or intransitive ‘might perish’ as reflected in Th ἀπόλωνται). Swete Old Greek expands the prayer request with νηστείαν καὶ δέησιν (‘fasting and entreaty’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DAN-02-P2",
+      "is_poetry": false,
+      "analytical": "Then to Daniel in a vision of the night the mystery was revealed. Then Daniel blessed [the] God of [the] heavens.",
+      "literary": "In a night vision, the mystery was unveiled to Daniel. At once Daniel blessed the God of heaven.",
+      "dynamic": "During the night, the mystery was revealed to Daniel in a vision. Then Daniel praised the God of heaven.",
+      "exegetical_note": "Passive Peil perfect גֲלִי (גְּלָה H1541, ‘was revealed’, Th ἀπεκαλύφθη, OG ἐξεφάνθη) uses the divine passive to attribute revelation solely to God, occurring בְּחֶזְוָא דִי־לֵילְיָא (‘in a vision of the night’, H2376 + H3916). Pael perfect בָּרִךְ (בְּרַךְ H1289, ‘blessed’) introduces Daniel’s poetic hymn in vv. 20–23. Swete Old Greek adds εὐσήμως (‘clearly’) and τοῦ βασιλέως (‘of the king’) and again substitutes τὸν κύριον τὸν ὕψιστον (‘the Lord Most High’) for ‘God of heaven’."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "DAN-02-P3",
+      "is_poetry": true,
+      "analytical": "Daniel answered and said:\n“May [the] name of God be blessed\nfrom age even to age,\nfor wisdom and might—they [are] his!",
+      "literary": "Daniel responded and said:\n“May the name of God be blessed\nfrom everlasting to everlasting,\nfor wisdom and might are his.",
+      "dynamic": "Daniel spoke and said:\n“May God’s name be praised\nfrom eternity to eternity,\nfor wisdom and strength belong to him.",
+      "exegetical_note": "Opening strophe of Daniel’s Aramaic hymn of praise (vv. 20–23, structured in balanced poetic parallelism). The jussive Peal imperfect לֶהֱוֵא (הָוָא H1934, with characteristic Aramaic l- prefix on 3m forms of הוה) plus Pael passive participle מְבָרַךְ (‘blessed’, H1289) echoes Hebrew liturgical doxologies such as Ps 113:2 and Neh 9:5. The phrase מִן־עָלְמָא וְעַד־עָלְמָא (‘from age even to age’, H5957) expresses unbounded eternity. Note the emphatic resumptive pronoun in דִּי חָכְמְתָא וּגְבוּרְתָא דִּי לֵהּ־הִיא (‘for wisdom and might—to him it belongs’; feminine singular הִיא treats the paired attributes as a unified endowment). Theodotion renders גְבוּרְתָא (‘might’, H1370) as σύνεσις (‘understanding’), while Old Greek has μεγαλωσύνη (‘majesty’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "DAN-02-P3",
+      "is_poetry": true,
+      "analytical": "And he [is] changing the times and the seasons;\nremoving kings and setting-up kings;\ngiving wisdom to [the] wise,\nand knowledge to those-knowing understanding.",
+      "literary": "He it is who shifts the times and seasons,\nwho deposes kings and raises kings to power;\nhe bestows wisdom on the wise,\nand knowledge on those versed in understanding.",
+      "dynamic": "He governs every shifting season and age,\ntoppling kings and enthroning kings;\nhe imparts wisdom to the wise\nand knowledge to those who grasp understanding.",
+      "exegetical_note": "A cascade of participial predicates portrays God’s continuous sovereignty over history and epistemology: Haphel participles מְהַשְׁנֵא (שְׁנָא H8133, ‘changing’), מְהַעְדֵּה (עֲדָא H5709, ‘causing to pass away / removing’), and מְהָקֵים (קוּם H6966, ‘setting up / establishing’), followed by Peal participle יָהֵב (יְהַב H3052, ‘giving’). The pair עִדָּנַיָּא וְזִמְנַיָּא (‘the times and the seasons’, H5732 + H2166) encompasses both historical epochs and appointed moments (anticipating the succession of empires in vv. 37–44). Note nasalized Aramaic מַנְדְּעָא (‘knowledge’, H4486, dissimilated from √ידע) paired with בִינָה (‘understanding’, H999). Theodotion reverses the middle pair to καθιστᾷ … καὶ μεθιστᾷ (‘sets up … and removes’), whereas Swete Old Greek matches MT’s order."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "DAN-02-P3",
+      "is_poetry": true,
+      "analytical": "He [is] revealing the deep-things and the hidden-things;\nknowing what [is] in the darkness,\nand the light with him dwells.",
+      "literary": "He unveils what is deep and concealed;\nhe perceives what rests in darkness,\nand the light makes its abode with him.",
+      "dynamic": "He lays bare things deep and concealed;\nhe knows all that hides within the dark,\nand light is at home with him.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv ונהירא (nĕhîrāʾ) vs. Qere וּנְהוֹרָא (nĕhôrāʾ, ‘and the light’, H5094, standard Aramaic nominal vocalization), followed here in the primary text. The tricolon pairs Peal active participle גָּלֵא (‘revealing’, H1541) with feminine plural substantives עַמִּיקָתָא וּמְסַתְּרָתָא (‘the deep and hidden things’, H5994 + Pael passive participle of סְתַר I ‘hide’, BDB H5642, distinct from homograph ‘destroy’), and concludes with Peal passive/stative participle שְׁרֵא (שְׁרֵא H8271, ‘dwells / lodges’; cf. Ps 104:2; 139:11–12). Swete Old Greek misdivides the final clause as ‘knowing what is in the darkness and what is in the light, and with him is a lodging-place (κατάλυσις)’, whereas Theodotion aligns with MT."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "DAN-02-P3",
+      "is_poetry": true,
+      "analytical": "To you, O God of my fathers, giving-thanks and praising [am] I,\nfor wisdom and might you have given to me;\nand now you have made-known to me what we requested from you,\nfor [the] matter of the king you have made-known to us.”",
+      "literary": "To you, God of my fathers, I offer thanks and praise,\nbecause you have bestowed wisdom and might on me;\nand now you have shown me what we entreated of you,\nfor you have shown us the king’s matter.”",
+      "dynamic": "I thank and praise you, God of my ancestors,\nbecause you have endowed me with wisdom and strength;\nnow you have disclosed to me what we pleaded for from you,\nand unveiled to us the matter troubling the king.”",
+      "exegetical_note": "Daniel shifts from third-person doxology (vv. 20–22) to intimate second-person thanksgiving, invoking the covenantal title אֱלָהּ אֲבָהָתִי (‘God of my fathers’, H426 + H2). Haphel participle מְהוֹדֵא (יְדָא H3029, ‘giving thanks / confessing’) and Pael participle מְשַׁבַּח (שְׁבַח H7624, ‘praising’) echo the paired gifts חָכְמְתָא וּגְבוּרְתָא (‘wisdom and might’, v. 20). Notice the deliberate switch from singular (‘given to me’, ‘made known to me’) to plural (‘what we requested’ בְעֵינָא, ‘made known to us’ הוֹדַעְתֶּנָא), honoring the united prayer of Daniel and his three companions (vv. 17–18). Swete Old Greek levels the first plural to singular (ἠξίωσα, ‘I requested’) and paraphrases the final clause as τοῦ δηλῶσαι τῷ βασιλεῖ πρὸς ταῦτα (‘to declare these things to the king’), while Theodotion retains plural ἠξιώσαμεν (‘we requested’) yet levels the second plural to singular ἐγνώρισάς μοι (‘made known to me’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "DAN-02-P4",
+      "is_poetry": false,
+      "analytical": "Because of this, Daniel went-in to Arioch, whom the king had appointed to destroy [the] wise-men of Babylon; he went and thus said to him: “Do not destroy [the] wise-men of Babylon! Bring me in before the king, and the interpretation to the king I will declare.”",
+      "literary": "So Daniel entered Arioch’s presence—the man the king had charged with destroying the wise men of Babylon—and spoke to him: “Do not destroy the wise men of Babylon; bring me before the king, and I will set forth the interpretation to the king.”",
+      "dynamic": "So Daniel went to Arioch, whom the king had ordered to execute the wise men of Babylon, and said to him, “Do not execute the wise men of Babylon! Take me before the king, and I will give him the interpretation.”",
+      "exegetical_note": "Notice the Aramaic wordplay עַל עַל־אַרְיוֹךְ (Peal perfect עַל ‘entered’, H5954, immediately followed by preposition עַל ‘unto’, H5922). Pael perfect מַנִּי (מְנָא H4483, ‘appointed’) corresponds to Hebrew מָנָה in 1:5, 10–11. The vivid narrative sequence adds Peal participle אֲזַל וְכֵן אֲמַר־לֵהּ (‘he went and thus said to him’); Swete Old Greek and Theodotion condense the double verb of motion. Daniel’s intercession spares the Babylonian sages as well as his own companions (note negative particle אַל H409 + Haphel jussive תְּהוֹבֵד, followed by Haphel imperative הַעֵלְנִי ‘bring me in’). A Masoretic setumah paragraph break closes v. 24."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "DAN-02-P4",
+      "is_poetry": false,
+      "analytical": "Then Arioch in haste brought Daniel in before the king, and thus said to him, “I have found a man from [the] sons of the exile of Judah who will make-known the interpretation to the king.”",
+      "literary": "Arioch hurried Daniel into the king’s presence and announced, “I have located one of the exiles of Judah who can disclose the interpretation to the king.”",
+      "dynamic": "Arioch immediately rushed Daniel into the king’s presence and announced, “I have found a man among the exiles from Judah who can tell the king the interpretation!”",
+      "exegetical_note": "Arioch acts בְּהִתְבְּהָלָה (‘in haste / urgently’, Hithpeel infinitive of בְּהַל H927, ‘hasten, be alarmed’; cf. 3:24) and introduces Daniel with Haphel perfect הַנְעֵל (עֲלַל H5954, nasalized form of הַעֵל). Notice the dramatic irony of Arioch’s self-serving boast הַשְׁכַּחַת (‘I have found’, Haphel perfect of שְׁכַח H7912, introduced by recitative דִּי), taking credit for finding Daniel when Daniel had approached him (v. 24). Arioch identifies Daniel as גְּבַר מִן־בְּנֵי גָלוּתָא דִּי יְהוּד (‘a man from the sons of the exile of Judah’, H1400 + H1123 + H1547 + H3061); Swete Old Greek adds σοφόν (‘a wise man’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "DAN-02-P4",
+      "is_poetry": false,
+      "analytical": "The king answered and said to Daniel, whose name [was] Belteshazzar, “Are you able to make-known to me the dream which I have seen and its interpretation?”",
+      "literary": "The king turned to Daniel—called Belteshazzar—and asked, “Are you indeed able to tell me the dream I saw and its interpretation?”",
+      "dynamic": "The king asked Daniel, who was also called Belteshazzar, “Are you really able to tell me both the dream I saw and its interpretation?”",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv האיתיך vs. Qere הַאִיתָךְ (interrogative הֲ־ + existential particle אִיתַי H383 + 2ms suffix, ‘are you [able]’; same Aram. Qere contraction of -ayk to -āk seen in 2:4 and 3:12), paired with Peal participle כָּהֵל (כְּהַל H3546, ‘able’, synonym of יְכֵל). The narrator reminds readers of Daniel’s Babylonian court name בֵּלְטְשַׁאצַּר (H1096; Swete Old Greek specifies ἐπικαλουμένῳ δὲ Χαλδαιστὶ Βαλτασάρ, ‘surnamed in Chaldean Baltasar’). Notice Peal 1cs perfect חֲזֵית (‘I saw’, חֲזָא H2370)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "DAN-02-P4",
+      "is_poetry": false,
+      "analytical": "Daniel answered before the king and said, “The mystery which the king [is] asking—neither wise-men, enchanters, magicians, [nor] determiners-of-fate [are] able to declare to the king.",
+      "literary": "Daniel answered before the king, “The mystery the king asks about—no wise men, enchanters, magicians, or astrologers can disclose it to the king.",
+      "dynamic": "Daniel answered the king, “No wise men, enchanters, magicians, or astrologers can explain to the king the mystery he has asked about.",
+      "exegetical_note": "Daniel shifts the king’s question from ‘dream’ (v. 26) to רָזָה (‘the mystery’, H7328; OG/Th τὸ μυστήριον), elevating the dream into divine apocalypse. Four pagan diviner classes are named without conjunctions: חַכִּימִין (‘wise men’), אָשְׁפִין (‘enchanters’), חַרְטֻמִּין (‘magicians’), and גָּזְרִין (‘determiners of fate / astrologers’, Peal participle of גְּזַר H1505, ‘cut, decree, determine [horoscopes]’; transliterated γαζαρηνῶν in both Swete Old Greek and Theodotion). Notice the ironic verbal link between גָּזְרִין here and the stone ‘cut out’ (הִתְגְּזֶרֶת, same root גְּזַר) in vv. 34 and 45."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "DAN-02-P4",
+      "is_poetry": false,
+      "analytical": "Nevertheless, there is a God in [the] heavens, a revealer of mysteries, and he has made-known to King Nebuchadnezzar what will be in [the] latter-end of the days. Your dream and [the] visions of your head upon your bed—this it [is]:",
+      "literary": "Yet there is a God in heaven, a revealer of mysteries, and he has disclosed to King Nebuchadnezzar what will unfold in the latter days. Your dream and the visions of your head upon your bed are as follows:",
+      "dynamic": "However, there is a God in heaven who reveals mysteries, and he has shown King Nebuchadnezzar what will happen in the days to come. This is your dream and the visions that passed through your mind as you lay on your bed:",
+      "exegetical_note": "Adversative particle בְּרַם (‘nevertheless / yet’, H1297) directly answers the Chaldeans’ despair in v. 10 (לָא־אִיתַי אֲנָשׁ, ‘there is not a man’) with אִיתַי אֱלָהּ בִּשְׁמַיָּא גָּלֵא רָזִין (‘there is a God in heaven, a revealer of mysteries’, H383 + H426 + H8065 + H1541 + H7328). The eschatological phrase בְּאַחֲרִית יוֹמַיָּא (‘in the latter days’, H320 + H3118; OG/Th ἐπ᾽ ἐσχάτων τῶν ἡμερῶν) is the Aramaic counterpart to Hebrew בְּאַחֲרִית הַיָּמִים (Gen 49:1; Num 24:14; Isa 2:2; Ezek 38:16), pointing toward the ultimate horizon of imperial history. Note that Swete Old Greek omits the final sentence (‘Your dream and the visions of your head upon your bed are these’), whereas Theodotion preserves it in full. A Masoretic petuchah break follows v. 28."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "DAN-02-P4",
+      "is_poetry": false,
+      "analytical": "As for you, O king, your thoughts upon your bed came-up [as to] what would be after this; and [the] revealer of the mysteries has made-known to you what will be.",
+      "literary": "As for you, O king, while you lay on your bed your thoughts turned to what would take place after this, and the revealer of mysteries has disclosed to you what will come to pass.",
+      "dynamic": "As you lay on your bed, O king, your mind turned to what would happen in the future, and the Revealer of mysteries has shown you what is going to take place.",
+      "exegetical_note": "Fronted pronoun אַנְתְּה מַלְכָּא (‘you, O king’, H607 + H4430; written without Qere mark here, contrast 3:10) addresses the king’s private nocturnal reflections (רַעְיוֹנָךְ, ‘your thoughts’, H7476, with Peal perfect סְלִקוּ, ‘came up / arose’, H5559; cf. Ezek 38:10). The phrase אַחֲרֵי דְנָה (‘after this’, H311 + H1836; Th μετὰ ταῦτα, echoed in Rev 1:19; 4:1) parallels ‘in the latter days’ (v. 28). Swete Old Greek omits the first half of v. 29 entirely, keeping only the second clause, whereas Theodotion retains the whole verse."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "DAN-02-P4",
+      "is_poetry": false,
+      "analytical": "And as for me, not by wisdom which exists in me more than all the living has this mystery been revealed to me, but for [the] purpose that they might make-known the interpretation to the king, and [the] thoughts of your heart you might know.",
+      "literary": "As for me, this mystery has been unveiled to me not through any wisdom I possess beyond all others alive, but so that the interpretation might be disclosed to the king, and that you might grasp the thoughts of your heart.",
+      "dynamic": "As for me, this mystery was not revealed to me because I possess greater wisdom than anyone else alive, but so that the interpretation might be made known to the king, and so that you might understand the thoughts of your own mind.",
+      "exegetical_note": "Daniel’s humility directly echoes Joseph before Pharaoh (Gen 41:16): the passive Peil perfect גֱּלִי (‘has been revealed’, H1541) denies human superiority מִן־כָּל־חַיַּיָּא (‘more than all the living’, H2417). Conjunction עַל־דִּבְרַת דִּי (‘for the reason/purpose that’, H1701) governs impersonal plural Haphel imperfect יְהוֹדְעוּן (‘they might make known’, equivalent to passive ‘it might be made known’, as in Swete OG τοῦ δηλωθῆναι), concluding with nasalized Peal imperfect תִּנְדַּע (‘you might know’, יְדַע H3046)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "DAN-02-P5",
+      "is_poetry": false,
+      "analytical": "You, O king, were watching, and behold, one great image! That image, mighty and its splendor surpassing, [was] standing in front of you, and its appearance [was] terrifying.",
+      "literary": "You looked on, O king, and there was a single great image. Massive and dazzling in splendor, that image towered before you, and its aspect was terrifying.",
+      "dynamic": "As you looked, O king, there stood before you a colossal statue. That statue was enormous and dazzling in its brilliance, and its appearance was terrifying.",
+      "exegetical_note": "Aramaic periphrastic imperfective חָזֵה הֲוַיְתָ (‘you were watching/seeing’, H2370 + H1934; Th ἐθεώρεις) opens the dream narrative, followed by the Aramaic presentative particle וַאֲלוּ (‘and behold/look’, H431; OG/Th καὶ ἰδού). Note the emphatic piling up of grandeur: צְלֵם חַד שַׂגִּיא (‘one great image’, H6755 + H2298 + H7690), remote demonstrative דִּכֵּן (‘that’, H1797), רַב (‘mighty/huge’, H7229), וְזִיוֵהּ יַתִּיר (‘its brightness/splendor surpassing’, H2122 + H3493; OG/Th ὑπερφερής), and וְרֵוֵהּ דְּחִיל (‘its appearance terrifying’, H7299 + Peil passive participle of דְּחַל H1763)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "DAN-02-P5",
+      "is_poetry": false,
+      "analytical": "As for that image, its head [was] of fine gold, its chest and its arms of silver, its belly and its thighs of bronze,",
+      "literary": "As for that image, its head was of fine gold, its chest and its arms of silver, its belly and its thighs of bronze,",
+      "dynamic": "The head of the statue was made of pure gold, its chest and arms of silver, its belly and thighs of bronze,",
+      "exegetical_note": "The metallic descent from head to toe mirrors ancient Near Eastern and Mediterranean four-age metallic schemas (cf. Hesiod’s Works and Days), combining decreasing intrinsic value with increasing hardness until reaching fragile clay. Four anatomical-metallic pairs appear here: רֵאשֵׁהּ דִּי־דְהַב טָב (‘head of good/fine gold’, H7217 + H1722 + H2869), חֲדוֹהִי וּדְרָעוֹהִי דִּי כְסַף (‘chest and arms of silver’, H2306 + H1872 + H3702; Theodotion adds αἱ χεῖρες, ‘the hands’), and מְעוֹהִי וְיַרְכָתֵהּ דִּי נְחָשׁ (‘belly and thighs of bronze/copper’, H4577 + H3410 + H5174)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "DAN-02-P5",
+      "is_poetry": false,
+      "analytical": "its legs of iron, its feet—part of them of iron and part of them of clay.",
+      "literary": "its legs of iron, and its feet partly of iron and partly of clay.",
+      "dynamic": "its legs of iron, and its feet partly of iron and partly of baked clay.",
+      "exegetical_note": "Double Masoretic Ketiv/Qere: Ketiv מנהון vs. Qere מִנְּהֵין, and Ketiv ומנהון vs. Qere וּמִנְּהֵין (‘part of them … and part of them’, H4481). In both pairs the Qere substitutes the feminine plural pronominal suffix -hên for Ketiv masculine -hôn to agree grammatically with feminine רַגְלוֹהִי (‘its feet’, H7271; the same K/Q pattern recurs in vv. 41–42). The noun חֲסַף (H2635; OG/Th ὀστράκινον) denotes fired ceramic earthenware or potsherd clay (clarified as ‘potter’s clay’ and ‘miry clay’ in v. 41)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "DAN-02-P5",
+      "is_poetry": false,
+      "analytical": "You were watching until a stone was cut-out not by hands, and it struck the image upon its feet of the iron and the clay and shattered them.",
+      "literary": "While you kept watching, a stone was cut out—without any human hands—and struck the image on its feet of iron and clay, pulverizing them.",
+      "dynamic": "As you watched, a stone was cut loose without any human hand touching it; it struck the statue on its feet of iron and clay and smashed them to pieces.",
+      "exegetical_note": "Key apocalyptic motif: Hithpeel perfect הִתְגְּזֶרֶת (גְּזַר H1505, ‘was cut/quarried out’, echoing v. 27) with אֶבֶן דִּי־לָא בִידַיִן (‘a stone that [was] not by hands’, H69 + H3809 + dual H3028; OG/Th ἄνευ χειρῶν), signifying purely divine agency without human intervention (cf. Dan 8:25 בְּאֶפֶס יָד; Mark 14:58; 2 Cor 5:1). Notice that both Swete Old Greek and Theodotion supply ἐξ ὄρους (‘from a mountain’) already here in v. 34, harmonizing with MT v. 45 (מִטּוּרָא). Verbs: Peal perfect וּמְחָת (‘and it struck’, מְחָא H4223) and Haphel perfect וְהַדֵּקֶת (‘and it crushed/shattered’, דְּקַק H1855)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "DAN-02-P5",
+      "is_poetry": false,
+      "analytical": "Then were shattered together the iron, the clay, the bronze, the silver, and the gold, and they became like chaff from threshing-floors of summer, and the wind carried them away, and no place at all was found for them; and the stone which struck the image became a great mountain and filled all the earth.",
+      "literary": "At once the iron, clay, bronze, silver, and gold shattered together and became like chaff from summer threshing floors; the wind swept them away, leaving no place where they could be found. Yet the stone that struck the image grew into a great mountain and filled all the earth.",
+      "dynamic": "In an instant the iron, clay, bronze, silver, and gold collapsed into fragments together, light as chaff off a summer threshing floor. The wind bore them off, and not a scrap of them stayed behind. As for the stone that hit the statue, it swelled into a vast mountain filling the whole earth.",
+      "exegetical_note": "Reverse order of the metals (from iron and clay upward to gold) depicts the entire imperial colossus collapsing instantaneously (כַחֲדָה, ‘as one / together’, H2298) into pulverized dust. The simile כְּעוּר מִן־אִדְּרֵי־קַיִט (‘like chaff from summer threshing floors’, H5784 + H147 + H7007) echoes Hebrew judgment imagery (Ps 1:4; Isa 17:13; 41:15; Hos 13:3). Notice the idiom וְכָל־אֲתַר לָא־הִשְׁתֲּכַח לְהוֹן (‘and no place at all was found for them’, H870 + Hithpeel of שְׁכַח H7912; cf. Rev 20:11). The closing crescendo—הֲוָת לְטוּר רַב וּמְלָת כָּל־אַרְעָא (‘became a great mountain and filled all the earth’, H2906 + H4391 + H772)—recalls Zion’s exaltation (Isa 2:2; Mic 4:1); notably, Swete Old Greek reads ἐπάταξε πᾶσαν τὴν γῆν (‘struck the whole earth’) instead of MT ‘filled’ (preserved in Theodotion ἐπλήρωσεν)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "DAN-02-P6",
+      "is_poetry": false,
+      "analytical": "This [is] the dream; and its interpretation we will tell before the king.",
+      "literary": "Such was the dream; now we will set forth its interpretation before the king.",
+      "dynamic": "That was the dream; now we will explain its meaning to the king.",
+      "exegetical_note": "Crisp rhetorical transition separating dream recital (vv. 31–35) from interpretation (vv. 37–45). Note the first-person plural Peal imperfect נֵאמַר (‘we will tell’, אֲמַר H560; also in both OG and Th ἐροῦμεν), modestly including Daniel’s praying companions (vv. 17–18, 23) or using formal diplomatic plural."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "DAN-02-P6",
+      "is_poetry": false,
+      "analytical": "You, O king, king of kings, to whom [the] God of [the] heavens has given the kingdom, the power, and the might, and the honor—",
+      "literary": "You, O king, are king of kings, to whom the God of heaven has granted kingdom, power, might, and honor—",
+      "dynamic": "You, O king, are the king of kings. The God of heaven has given you kingdom, power, strength, and glory;",
+      "exegetical_note": "The honorific מֶלֶךְ מַלְכַיָּא (‘king of kings’, H4430; cf. Ezek 26:7; Ezra 7:12, standard Neo-Babylonian and Achaemenid imperial titulary) is immediately subordinated to the true Sovereign: אֱלָהּ שְׁמַיָּא (‘the God of heaven’, H426 + H8065) is the one who granted (יְהַב, H3052) Nebuchadnezzar’s fourfold royal endowment—מַלְכוּתָא (‘kingdom’, H4437), חִסְנָא (‘power’, H2632), תָקְפָּא (‘might’, H8632), and יְקָרָא (‘honor’, H3367). Swete Old Greek expands to five nouns (adding ἀρχήν and δόξαν), whereas Theodotion condenses the last three into adjectives modifying ‘kingdom’."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "DAN-02-P6",
+      "is_poetry": false,
+      "analytical": "and in every [place] where sons of humankind dwell, [the] beasts of the field and [the] birds of [the] heavens he has given into your hand and has made you rule over all of them—you [are] the head of gold.",
+      "literary": "and into your hand, wherever humankind dwells, he has placed the beasts of the field and the birds of the heavens, establishing your rule over them all: you yourself are the head of gold.",
+      "dynamic": "wherever human beings live, he has placed the wild animals and the birds of the sky under your authority and made you ruler over them all. You are that head of gold.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv דארין vs. Qere דָיְרִין (Peal active participle of hollow verb דּוּר H1753, ‘dwelling’, replacing internal aleph with yod, as in 3:31), followed here in the primary text. The universal dominion over בְּנֵי־אֲנָשָׁא (‘sons of humankind’, H1123 + H606), חֵיוַת בָּרָא (‘beasts of the field’, H2423 + H1251), and עוֹף־שְׁמַיָּא (‘birds of the heavens’, H5776 + H8065) consciously echoes Gen 1:26–28 and Jer 27:6 (Swete Old Greek completes the Genesis triad by adding καὶ τῶν ἰχθύων τῆς θαλάσσης, ‘and the fish of the sea’). Note Haphel perfect וְהַשְׁלְטָךְ (שְׁלֵט H7981, ‘made you rule’) and the emphatic tripartite nominal clause אַנְתְּה־הוּא רֵאשָׁה דִּי דַהֲבָא (‘you are the head of gold’)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "DAN-02-P6",
+      "is_poetry": false,
+      "analytical": "And after you will arise another kingdom, lower than you; and another, a third kingdom of the bronze, which will rule over all the earth.",
+      "literary": "After you will rise another kingdom, lower than yours, followed by a third kingdom—one of bronze—that will rule the entire earth.",
+      "dynamic": "After your reign, another kingdom will rise, inferior to yours. Next, a third kingdom—one of bronze—will rule over the whole earth.",
+      "exegetical_note": "Double Masoretic Ketiv/Qere: (1) Ketiv ארעא vs. Qere אֲרַע (H772, literally ‘earth/below’, used adverbially with comparative מִנָּךְ as ‘lower/inferior than you’; Swete OG ἐλάττων σου, Th ἥττων σου); and (2) Ketiv תליתיא vs. Qere תְלִיתָאָה (feminine ordinal ‘third’, H8523, standard Aramaic Qere vocalization for feminine ordinals, cf. v. 40). Both Qere forms are followed in the primary text. Note adverbial וּבָתְרָךְ (‘and after you’, compound of בְּ + אֲתַר ‘place’, H870). The silver chest and arms are passed over swiftly as ‘inferior’, while the bronze third kingdom exercises worldwide dominion (תִשְׁלַט בְּכָל־אַרְעָא, H7981 + H772)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "DAN-02-P6",
+      "is_poetry": false,
+      "analytical": "And a fourth kingdom will be strong as the iron, because the iron shatters and crushes everything; and as the iron which breaks-in-pieces all these, it will shatter and break-in-pieces.",
+      "literary": "Then a fourth kingdom will come, as strong as iron; because iron shatters and crushes everything—like iron that breaks all these apart—it will shatter and break them.",
+      "dynamic": "Finally, there will be a fourth kingdom, as strong as iron. Just as iron breaks and smashes everything, so like iron that shatters everything in its path, it will crush and smash all the others.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv רביעיה vs. Qere רְבִיעָאָה (‘fourth’, feminine ordinal, H7244, parallel to v. 39), followed here in the primary text. Three vivid verbs of violent pulverization reinforce the fourth empire’s brutality: Haphel מְהַדֵּק / תַּדִּק (דְּקַק H1855, ‘shatter / pulverize’), Peal hapax וְחָשֵׁל (חֲשַׁל H2827, ‘crush / beat down’), and Peal/Pael מְרָעַע / וְתֵרֹעַ (רְעַע H7490, ‘break in pieces / smash’). Swete Old Greek diverges freely at the close (‘like iron cutting down every tree, and the whole earth shall be shaken’), whereas Theodotion follows the MT’s sense closely (repeating λεπτύνει καὶ δαμάζει for the parallel destruction verbs)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "DAN-02-P6",
+      "is_poetry": false,
+      "analytical": "And as you saw the feet and the toes—part of them clay of a potter and part of them iron—a divided kingdom it will be; yet [some] of the firmness of the iron will be in it, inasmuch as you saw the iron mixed with clay of the mud.",
+      "literary": "As you saw the feet and toes—partly potter’s clay and partly iron—so this kingdom will be divided; yet something of iron’s hardness will remain in it, just as you saw the iron blended with muddy clay.",
+      "dynamic": "Just as you saw that the feet and toes were partly potter’s clay and partly iron, so this will be a divided kingdom; yet it will retain some of the strength of iron, just as you saw iron mixed with clay.",
+      "exegetical_note": "Double Masoretic Ketiv/Qere: Ketiv מנהון vs. Qere מִנְּהֵן, and Ketiv ומנהון vs. Qere וּמִנְּהֵין (‘part of them … and part of them’, H4481, feminine plural agreeing with feminine ‘feet and toes’, as in vv. 33 and 42). Peil passive participle פְלִיגָה (פְּלַג H6386, ‘divided’) anticipates the internal fracture of the fourth kingdom. Hapax feminine noun נִצְבְּתָא (‘firmness / hardness’, H5326; cognate with Akkadian niṣibtu/Aramaic נצב) is omitted by Swete Old Greek and rendered ῥίζης (‘root’, linking to ‘plant’) by Theodotion. The construct phrase בַּחֲסַף טִינָא (‘in clay of mud / miry earthenware’, H2635 + H2917) contrasts brittle wet/earthen clay with solid iron."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "DAN-02-P6",
+      "is_poetry": false,
+      "analytical": "And [as for the] toes of the feet—part of them iron and part of them clay—part of the kingdom will be strong, and part of it will be brittle.",
+      "literary": "And as the toes of the feet were part iron and part clay, so part of that kingdom will be strong and part of it brittle.",
+      "dynamic": "As the toes were partly iron and partly clay, so this kingdom will be partly strong and partly fragile.",
+      "exegetical_note": "Double Masoretic Ketiv/Qere: Ketiv מנהון vs. Qere מִנְּהֵין, and Ketiv ומנהון vs. Qere וּמִנְּהֵין (‘part of them … and part of them’, H4481, feminine plural matching feminine אֶצְבְּעָת ‘toes’, H677; cf. vv. 33, 41). Note the idiomatic partitive מִן־קְצָת מַלְכוּתָא (‘from a portion of the kingdom’ = ‘part of the kingdom’, H7118) balanced by וּמִנַּהּ (‘and part of it’). Peil passive participle תְבִירָה (תְּבַר H8406, ‘broken / brittle / fragile’, cognate with Hebrew שָׁבַר; OG συντετριμμένον, Th συντριβόμενον) contrasts directly with תַקִּיפָה (‘strong’, H8624)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "DAN-02-P6",
+      "is_poetry": false,
+      "analytical": "And as you saw the iron mixed with clay of the mud, they will be mixing-themselves with [the] seed of humankind, yet they will not be clinging, this one with that one, just as iron does not mix with clay.",
+      "literary": "Just as you observed iron mingled with muddy clay, these powers will mingle themselves with human seed, yet they will fail to cleave together—no more than iron fuses with clay.",
+      "dynamic": "And just as you saw iron mixed with clay, the people will try to unite through human alliances and intermarriage, yet they will not hold together, any more than iron blends with clay.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv די vs. Qere וְדִי (‘and as / and whereas’, adding initial conjunction וְ־, H1768; reflected in Swete Old Greek καὶ ὡς, while Theodotion follows Ketiv ὅτι), followed here in the primary text. The striking phrase מִתְעָרְבִין לֶהֱוֺן בִּזְרַע אֲנָשָׁא (Hithpaal participle of עֲרַב H6151 + periphrastic לֶהֱוֺן + זְרַע אֲנָשָׁא ‘seed of humankind’, H2234 + H606) is widely understood as political consolidation through dynastic intermarriage (cf. Dan 11:6, 17). Yet they fail to cohere: וְלָא־לֶהֱוֺן דָּבְקִין דְּנָה עִם־דְּנָה (‘they will not be clinging, this one with that one’, Peal participle of דְּבַק H1693). Note the compound comparative particle הֵא־כְדִי (‘just as’, H1888 + H1768)."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "DAN-02-P6",
+      "is_poetry": false,
+      "analytical": "And in the days of those kings, [the] God of [the] heavens will set-up a kingdom which to ages will not be destroyed, and its sovereignty to another people will not be left; it will shatter and bring-to-an-end all these kingdoms, and it will stand to the ages,",
+      "literary": "In the time of those kings, the God of heaven will raise up a kingdom that will never be overthrown, nor will its royal power be surrendered to another people. It will crush all these kingdoms to nothing and bring them to a close, while it stands forever—",
+      "dynamic": "While those kings hold sway, the God of heaven will establish a kingdom that nothing can destroy, and no other people will ever take over its rule. It will shatter all these kingdoms and wipe them out, while standing forever—",
+      "exegetical_note": "Theological climax of chapter 2: Aphel imperfect יְקִים (קוּם H6966, ‘will set up / establish’) links directly back to v. 21 (‘he sets up kings’) and anticipates the stone-kingdom’s permanence (תְּקוּם לְעָלְמַיָּא, ‘will stand forever’, H5957). Both Hithpaal תִתְחַבַּל (חֲבַל H2255, ‘be destroyed’) and Hithpeel תִשְׁתְּבִק (שְׁבַק H7662, ‘be left / surrendered’) assert inviolable sovereignty; note the nuance on וּמַלְכוּתָה (either emphatic ‘the kingdom’ or 3fs suffix ‘its sovereignty/kingship’, H4437). Haphel verbs תַּדִּק וְתָסֵיף (דְּקַק H1855 + סוּף H5487, ‘shatter and bring to an end’) emphasize decisive divine replacement of all earthly empires. Notice Theodotion reads ἡ βασιλεία αὐτοῦ (‘his kingdom’), whereas Swete Old Greek adds ἄλλην (‘another kingdom’)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "DAN-02-P6",
+      "is_poetry": false,
+      "analytical": "inasmuch as you saw that from the mountain a stone was cut-out not by hands, and it shattered the iron, the bronze, the clay, the silver, and the gold. A great God has made-known to the king what will be after this; and certain [is] the dream, and trustworthy [is] its interpretation.”",
+      "literary": "just as you witnessed a stone quarried from the mountain without human hands, which pulverized the iron, bronze, clay, silver, and gold. A great God has disclosed to the king what will unfold after this. Assured is the dream, and trustworthy its interpretation.”",
+      "dynamic": "just as you saw a stone cut out from the mountain without human hands, which shattered the iron, the bronze, the clay, the silver, and the gold. The great God has shown the king what will happen in the future. The dream is certain, and its interpretation is completely reliable.”",
+      "exegetical_note": "Here MT explicitly adds מִטּוּרָא (‘from the mountain’, H2906; cf. Ithpeel אִתְגְּזֶרֶת ‘was cut out’, H1505, written with aleph instead of he in v. 34). Anarthrous אֱלָהּ רַב (‘a great God’, H426 + H7229; OG/Th articular ὁ θεὸς ὁ μέγας) deliberately echoes and transcends the Chaldeans’ phrase מֶלֶךְ רַב (‘a great king’, v. 10). The closing attestation formula וְיַצִּיב חֶלְמָא וּמְהֵימַן פִּשְׁרֵהּ (‘certain is the dream, and trustworthy is its interpretation’, H3330 + Haphel passive participle of אֲמַן H540) seals the oracle with solemn authority (cf. Rev 21:5; 22:6). Swete Old Greek replaces אַחֲרֵי דְנָה (‘after this’) with ἐπ᾽ ἐσχάτων τῶν ἡμερῶν (‘in the latter days’, echoing v. 28). A Masoretic petuchah break follows v. 45."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "DAN-02-P7",
+      "is_poetry": false,
+      "analytical": "Then King Nebuchadnezzar fell upon his face and to Daniel did-homage, and a grain-offering and soothing-aromas he commanded to offer to him.",
+      "literary": "At that, King Nebuchadnezzar threw himself facedown, prostrated himself before Daniel, and ordered a grain offering and fragrant incense to be presented to him.",
+      "dynamic": "Then King Nebuchadnezzar fell facedown on the ground, paid homage to Daniel, and ordered that grain offerings and fragrant incense be presented to him.",
+      "exegetical_note": "Dramatic reversal: the supreme monarch falls עַל־אַנְפּוֹהִי (‘upon his face’, H600) and performs prostration (Peal perfect סְגִד, H5457—the very verb used of idolatrous worship in chapter 3!). Remarkably, the Aramaic employs technical Israelite cultic nouns—מִנְחָה (‘grain/tribute offering’, H4504; Theodotion transliterates μαννά) and נִיחֹחִין (‘soothing aromas / incense’, H5208, cf. Ezra 6:10; Lev 1:9)—with Pael infinitive לְנַסָּכָה (נְסַךְ H5260, ‘pour out / offer’). The narrator reports the pagan king’s exuberant veneration of God’s human spokesperson without endorsing divine honors for Daniel, moving directly to the king’s confession of Daniel’s God in v. 47."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "DAN-02-P7",
+      "is_poetry": false,
+      "analytical": "The king answered Daniel and said, “Of truth [it is] that your God—he [is] God of gods and Lord of kings and revealer of mysteries, because you were able to reveal this mystery.”",
+      "literary": "The king replied to Daniel, “In truth, your God is the God of gods and Lord of kings, a revealer of mysteries—for you were able to lay open this mystery.”",
+      "dynamic": "The king said to Daniel, “Truly your God is the God of gods, the Lord of kings, and the Revealer of mysteries, since you were able to reveal this mystery!”",
+      "exegetical_note": "Nebuchadnezzar’s opening confession מִן־קְשֹׁט (‘of truth / truly’, H7187; OG/Th Ἐπ᾽ ἀληθείας) echoes Israelite royal-covenant titles (cf. Deut 10:17; Ps 136:2): אֱלָהֲכוֹן (‘your [plural] God’, acknowledging Daniel and his companions) is אֱלָהּ אֱלָהִין (‘God of gods’, H426) and מָרֵא מַלְכִין (‘Lord of kings’, H4756 + H4430, surpassing Nebuchadnezzar’s own title ‘king of kings’ in v. 37) and גָלֵה רָזִין (‘revealer of mysteries’, H1541 + H7328). Swete Old Greek heightens the confession with κρυπτὰ μόνος (‘who alone reveals hidden mysteries’)."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "DAN-02-P7",
+      "is_poetry": false,
+      "analytical": "Then the king made Daniel great, and many great gifts he gave to him, and he made him rule over all [the] province of Babylon, and chief of prefects over all [the] wise-men of Babylon.",
+      "literary": "Then the king elevated Daniel greatly, lavishing abundant, rich gifts upon him; he placed him in authority over the whole province of Babylon and made him head of the prefects over all the wise men of Babylon.",
+      "dynamic": "Then the king elevated Daniel to a high position, lavished many great gifts upon him, and appointed him ruler over the entire province of Babylon as well as chief prefect over all its wise men.",
+      "exegetical_note": "Pael perfect רַבִּי (רְבָה H7236, ‘made great / elevated’) fulfills the king’s promise of v. 6 (note the doubled superlative מַתְּנָן רַבְרְבָן שַׂגִּיאָן, ‘great, abundant gifts’, H4978 + H7260 + H7690). Daniel receives dual jurisdiction: civil authority over מְדִינַת בָּבֶל (‘the province of Babylon’, H4083) and administrative oversight as רַב־סִגְנִין (‘chief of prefects’, H7229 + H5460, Akkadian šaknu, cf. 3:2; Theodotion renders ἄρχοντα σατραπῶν, ‘chief of satraps’) over all Babylon’s wise men."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "DAN-02-P7",
+      "is_poetry": false,
+      "analytical": "And Daniel requested from the king, and he appointed over the administration of [the] province of Babylon Shadrach, Meshach, and Abednego; and Daniel [was] at [the] gate of the king.",
+      "literary": "At Daniel’s petition, the king placed Shadrach, Meshach, and Abednego over the administration of Babylon’s province; Daniel himself remained at the king’s gate.",
+      "dynamic": "At Daniel’s request, the king placed Shadrach, Meshach, and Abednego in charge of administering the province of Babylon, while Daniel himself remained at the royal court.",
+      "exegetical_note": "The subject of Pael perfect וּמַנִּי (‘and he appointed’, מְנָא H4483) is the king acting upon Daniel’s request (explicitly passive in Swete Old Greek ἵνα κατασταθῶσιν). The three companions’ Babylonian administrative names—שַׁדְרַךְ, מֵישַׁךְ, and עֲבֵד נְגוֹ—reappear here, directly setting the stage for chapter 3, while Daniel’s station בִּתְרַע מַלְכָּא (‘at the gate of the king’, H8651; OG/Th ἐν τῇ αὐλῇ, ‘in the royal court’; cf. Esth 2:19, 21) explains Daniel’s absence from the provincial dedication on the plain of Dura in chapter 3. A Masoretic petuchah paragraph break concludes chapter 2."
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "book_code": "EZK",
+  "book_name": "Ezekiel",
+  "chapter": 18,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EZK-18-P1",
+      "title": "The Sour Grapes Proverb Revoked",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "EZK-18-P2",
+      "title": "Three Generations and Personal Responsibility",
+      "start_verse": 5,
+      "end_verse": 20
+    },
+    {
+      "id": "EZK-18-P3",
+      "title": "The Wicked Who Turns Back and the Righteous Who Turns Away",
+      "start_verse": 21,
+      "end_verse": 24
+    },
+    {
+      "id": "EZK-18-P4",
+      "title": "The Way of the Lord Is Just: Repent and Live",
+      "start_verse": 25,
+      "end_verse": 32
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EZK-18-P1",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to me, saying:",
+      "literary": "And the word of Yahweh came to me, saying:",
+      "dynamic": "The word of Yahweh came to me:",
+      "exegetical_note": "Standard word-event introduction וַיְהִי דְבַר־יְהוָה אֵלַי לֵאמֹר (H1697 + H3068; Swete LXX Καὶ ἐγένετο λόγος Κυρίου πρὸς μὲ λέγων), opening Ezekiel’s landmark disputation on individual moral accountability and the possibility of repentance (vv. 1–32)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EZK-18-P1",
+      "is_poetry": false,
+      "analytical": "“What [is it] to you—you who are-speaking this proverb concerning [the] soil [land] of Israel, saying, ‘Fathers eat sour-grapes, and [the] teeth of the children are-blunted’?",
+      "literary": "“Why do you persist in reciting this proverb concerning Israel’s land: ‘Fathers eat unripe grapes, and their children’s teeth are blunted’?",
+      "dynamic": "“Why do you keep quoting this proverb about the land of Israel: ‘Parents eat sour grapes, and their children’s teeth are left dull’?",
+      "exegetical_note": "Cites the fatalistic exilic proverb also quoted in Jer 31:29–30 using cognate מֹשְׁלִים אֶת־הַמָּשָׁל (BDB מָשַׁל II H4911b + מָשָׁל H4912; Swete LXX inserts Υἱὲ ἀνθρώπου and reads ἐν τοῖς υἱοῖς Ἰσραήλ for MT עַל־אַדְמַת יִשְׂרָאֵל ‘concerning the soil/land of Israel’, H127). Both vivid agricultural terms are rare: בֹּסֶר (‘unripe/sour grapes’, H1155, occurring strictly 4× OT: Isa 18:5; Jer 31:29, 30; Ezek 18:2) and קָהָה (‘be blunted / set on edge’, H6949, strictly 4× OT: Eccl 10:10; Jer 31:29, 30; Ezek 18:2). Exiles invoked this saying to blame their grandparents’ sins (e.g., Manasseh’s reign, cf. Lam 5:7) and deny their own moral agency (compare John 9:2–3)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EZK-18-P1",
+      "is_poetry": false,
+      "analytical": "As I live—declaration of Lord YHWH—surely there will no longer be to you [occasion] to-speak this proverb in Israel!",
+      "literary": "As I live, declares the Lord Yahweh, you will never again have occasion to use this proverb in Israel!",
+      "dynamic": "As surely as I live, declares Sovereign Yahweh, you will never quote this proverb in Israel again!",
+      "exegetical_note": "Abolishes the deterministic slogan by solemn divine oath חַי־אָנִי נְאֻם אֲדֹנָי יְהוִה (compound H136 + H3069) followed by negative oath particle אִם (‘surely not!’, literally ‘if it shall ever again be yours to speak this proverb’, infinitive construct מְשֹׁל H4911b; Swete LXX ζῶ ἐγώ, λέγει Κύριος, ἐὰν γένηται ἔτι λεγομένη ἡ παραβολὴ αὕτη ἐν τῷ Ἰσραήλ)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EZK-18-P1",
+      "is_poetry": false,
+      "analytical": "Behold, all the lives [persons] to me they [belong]: as [the] life [person] of the father, so [the] life [person] of the son, to me they [belong]. The person [life] who sins—that-one will die!",
+      "literary": "Look, all lives are mine—the father’s life and the son’s life alike belong to me. Whichever person sins, that very one will die!",
+      "dynamic": "Look, every single life belongs to me—the father’s life and the son’s life alike are mine. The one who commits sin—that very person will die!",
+      "exegetical_note": "Grounds individual responsibility in Yahweh’s direct ownership of every human person (הֵן, BDB הֵן II H2005). Crucially, נֶפֶשׁ (H5315, occurring 4× here; Swete LXX ψυχή) denotes the whole living human being—‘person / life’—not a disembodied Platonic soul. The stark casus pendens climax הַנֶּפֶשׁ הַחֹטֵאת הִיא תָמוּת (‘the person who sins—that very one will die!’) does not deny natural generational consequences in history, but decisively rules out fatalistic guilt-shifting before God’s judgment seat (cf. Deut 24:16). A Masoretic setumah separates this thesis from the three-generation case study (vv. 5–20)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EZK-18-P2",
+      "is_poetry": false,
+      "analytical": "And [if] a man is righteous, and does justice and righteousness—",
+      "literary": "Suppose a man is righteous and practices justice and righteousness:",
+      "dynamic": "Suppose a man is righteous and lives with justice and integrity:",
+      "exegetical_note": "Introduces the first of three paradigmatic generations in casuistic legal style (וְאִישׁ כִּי־יִהְיֶה צַדִּיק, H376 + H6662), anchored by the classic covenantal pair מִשְׁפָּט וּצְדָקָה (‘justice and righteousness’, H4941 + H6666; Swete LXX condenses to δικαιοσύνην, compare Gen 18:19; Ps 33:5)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EZK-18-P2",
+      "is_poetry": false,
+      "analytical": "upon the mountains he does not eat, and his eyes he does not lift-up to [the] detestable-idols of [the] house of Israel, and [the] wife of his neighbor he does not defile, and to a woman [in] impurity he does not approach,",
+      "literary": "he does not eat at the mountain shrines or lift up his eyes to the detestable idols of the house of Israel; he does not defile his neighbor’s wife or approach a woman during her menstrual impurity;",
+      "dynamic": "he does not feast at pagan mountain shrines or look in worship to the detestable idols of Israel; he does not commit adultery with his neighbor’s wife or have relations with a woman during her menstrual period;",
+      "exegetical_note": "Opens a priestly-ethical Torah catechism (compare Pss 15, 24; Lev 18–19) uniting cultic loyalty and sexual holiness. Eating אֶל־הֶהָרִים (‘upon/at the mountains’, Ezekiel’s characteristic interchange of אֶל for עַל, confirmed by עַל־הֶהָרִים in v. 15 and Swete LXX ἐπὶ τῶν ὀρέων) denotes sacrificial banquets at illicit high places; lifting eyes to גִּלּוּלֵי (‘detestable/dung-idols’, H1544, 39× in Ezekiel out of 48× OT) denotes idolatrous trust; and avoiding אִשָּׁה נִדָּה (‘a woman in menstrual impurity’, נִדָּה H5079) directly echoes Lev 18:19 and 20:18."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EZK-18-P2",
+      "is_poetry": false,
+      "analytical": "and no man he oppresses, his pledge [for] a debt he restores, robbery he does not rob, his bread to [the] hungry he gives, and [the] naked he covers [with] a garment;",
+      "literary": "he oppresses no one, restores whatever a debtor pledges, takes nothing by robbery, shares his bread with the hungry, and clothes the naked with a garment;",
+      "dynamic": "he exploits no one, returns what a debtor left as security, and never takes anything by robbery; he shares his food with the hungry and gives clothing to those who have nothing to wear;",
+      "exegetical_note": "Moves seamlessly from ritual purity to economic mercy (echoing Exod 22:25–26; Deut 24:10–17; Isa 58:7). Contains two notable lexical rarities: the biblical hapax noun חוֹב (‘debt’, H2326, Aramaising term; Swete LXX participle ὀφείλοντος ‘of one who owes’) paired with feminine hapax form חֲבֹלָתוֹ (‘his pledge’, H2258b), whose masculine counterpart חֲבֹל (H2258a) occurs strictly 3× OT (18:12, 16; 33:15)—4× combined in EZK/OT. Also pairs cognate גְּזֵלָה לֹא יִגְזֹל (‘commits no robbery’, H1500, 6× OT / 4× EZK + BDB גָּזַל I H1497) and Hiphil יוֹנֶה (‘oppresses’, יָנָה H3238, 7× in Ezekiel out of 19× OT)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EZK-18-P2",
+      "is_poetry": false,
+      "analytical": "at interest he does not lend [give], and increase [usury] he does not take; from injustice he turns-back his hand; justice of truth he executes [does] between man and man;",
+      "literary": "he does not lend at interest or take excess increase; he holds back his hand from injustice and administers true justice between one person and another;",
+      "dynamic": "he never lends money at interest or demands excess profit; he keeps his hands clean from injustice and judges fairly in disputes between people;",
+      "exegetical_note": "Echoes Lev 25:35–37 and Exod 22:24 by prohibiting both נֶשֶׁךְ (‘interest/bite’, H5392, 12× OT / 4× EZK) and תַּרְבִּית (‘increase/usury’, H8636, strictly 6× OT: Lev 25:36; Prov 28:8; Ezek 18:8, 13, 17; 22:12; Swete LXX adds τὸ ἀργύριον αὐτοῦ ‘his silver’). Closes with active civic integrity: holding back one’s hand from עָוֶל (‘injustice/wrong’, H5766a) and executing מִשְׁפַּט אֱמֶת (‘true/faithful judgment’, H4941 + H571; compare Zech 7:9)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EZK-18-P2",
+      "is_poetry": false,
+      "analytical": "in my statutes he walks, and my judgments he has kept to do truth [faithfully]—righteous [is] he; living he will live—declaration of Lord YHWH.",
+      "literary": "he walks in my statutes and carefully keeps my ordinances to act faithfully—he is righteous; he will surely live, declares the Lord Yahweh.",
+      "dynamic": "he lives by my decrees and faithfully obeys my laws—such a person is righteous; he will certainly live, declares Sovereign Yahweh.",
+      "exegetical_note": "Delivers the priestly verdict of the first case study: צַדִּיק הוּא חָיֹה יִחְיֶה (‘righteous is he; he will surely live!’, infinitive absolute + imperfect of חָיָה H2421; Swete LXX ζωῇ ζήσεται, echoing Lev 18:5 and temple-entry liturgy). Note Swete LXX renders לַעֲשׂוֹת אֱמֶת (‘to do truth/faithfully’, H571) as τοῦ ποιῆσαι αὐτά (‘to do them’, reading אֹתָם as in v. 19). Sealed with compound אֲדֹנָי יְהוִה (H136 + H3069)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EZK-18-P2",
+      "is_poetry": false,
+      "analytical": "And [if] he fathers a violent son, a shedder of blood, who does [even] one [a counterpart] of any of these [things],",
+      "literary": "Now suppose he fathers a violent son, a shedder of blood, who commits any of these offenses—",
+      "dynamic": "Now suppose this righteous man has a violent son who sheds blood and commits any of these wrongs—",
+      "exegetical_note": "Introduces Generation 2: a בֵּן־פָּרִיץ (‘violent/lawless son’, פְּרִיץ H6530, occurring strictly 6× OT: Ps 17:4; Isa 35:9; Jer 7:11; Ezek 7:22; 18:10; Dan 11:14) and שֹׁפֵךְ דָּם (‘shedder of blood’). The closing Hebrew clause וְעָשָׂה אָח מֵאַחַד מֵאֵלֶּה is a famous textual crux: MT reads אָח (BDB אָח I H251 ‘brother’, tagged interjection by OSHB)—possibly meaning ‘a fellow/counterpart of any one of these’, or arising from scribal dittography of אַחַד (‘one’, compare אַךְ ‘only’); Swete LXX simplifies to καὶ ποιοῦντα ἁμάρτημα (‘and commits sin’). All tiers follow the plain legal thrust (‘commits any one of these offenses’) while flagging MT אָח transparently."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EZK-18-P2",
+      "is_poetry": false,
+      "analytical": "though he [the son] himself did none of all these [good things]—for indeed upon the mountains he has eaten, and [the] wife of his neighbor he has defiled,",
+      "literary": "though the father himself did none of these things—indeed, the son eats at the mountain shrines, defiles his neighbor’s wife,",
+      "dynamic": "even though his father never did any of them—this son feasts at the mountain shrines, commits adultery with his neighbor’s wife,",
+      "exegetical_note": "Clarifies the moral contrast with emphatic pronoun וְהוּא (‘though he [the righteous father] did none of these [evils]’—or ‘whereas he [the wicked son] did none of those [righteous deeds]’; Swete LXX explicitly clarifies ἐν τῇ ὁδῷ τοῦ πατρὸς αὐτοῦ τοῦ δικαίου οὐκ ἐπορεύθη ‘he did not walk in the way of his righteous father’). Transitions with כִּי גַם (‘for indeed / on the contrary’) into the mirrored catalog of covenant violations."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EZK-18-P2",
+      "is_poetry": false,
+      "analytical": "poor and needy he has oppressed, robberies he has robbed, a pledge he does not restore, and to the detestable-idols he has lifted-up his eyes, abomination he has done,",
+      "literary": "oppresses the poor and needy, commits robbery, does not return a pledge, lifts up his eyes to the detestable idols, practices abomination,",
+      "dynamic": "exploits the poor and needy, takes things by robbery, refuses to return a debtor’s security, looks in worship to detestable idols, commits abhorrent acts,",
+      "exegetical_note": "Catalogs the violent son’s social and cultic crimes: oppressing עָנִי וְאֶבְיוֹן (‘the poor and needy’, H6041 + H34; cf. 16:49; 22:29), robbing גְּזֵלוֹת (H1500), retaining a חֲבֹל (‘pledge’, H2258a), idolizing הַגִּלּוּלִים (H1544), and committing תּוֹעֵבָה (‘abomination’, H8441; Swete LXX ἀνομίαν ‘lawlessness’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EZK-18-P2",
+      "is_poetry": false,
+      "analytical": "at interest he has lent [given], and increase [usury] he has taken—will he then live? He will not live! All these abominations he has done; dying he will be-put-to-death; his bloodguilt [bloods] upon him will be!",
+      "literary": "lends at interest, and takes excess increase—will such a man live? He will not live! He has committed all these abominations; he will surely be put to death, and his bloodguilt rests upon him!",
+      "dynamic": "lends at interest, and demands excess profit—can such a man possibly live? No, he will not live! Because he has done all these detestable things, he will certainly be put to death, and his own blood will be on his head!",
+      "exegetical_note": "Pronounces the capital verdict on Generation 2. Unmarked interrogative וָחָי (Weqatal of חָיַי H2425, echoed in v. 24) acts as an indignant rhetorical question (‘and shall he live?!’; Swete LXX reads demonstrative οὗτος ζωῇ οὐ ζήσεται). Pairs the classic Torah capital formula מוֹת יוּמָת (‘dying he shall be put to death’, infinitive absolute + Hophal of מוּת H4191; Swete LXX θανάτῳ θανατωθήσεται) with the Levitical bloodguilt declaration דָּמָיו בּוֹ יִהְיֶה (‘his bloods [bloodguilt] shall be upon him’, Lev 20:9, 11–16, 27)—meaning he alone bears fatal responsibility for his own death."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EZK-18-P2",
+      "is_poetry": false,
+      "analytical": "And behold, [if] he fathers a son, and he sees all [the] sins of his father which he has done—and he considers [sees] and does not do like them:",
+      "literary": "Now look: suppose this man fathers a son who sees all the sins his father has committed—he sees them clearly and does not act like him:",
+      "dynamic": "Now suppose this wicked man has a son who sees all the sins his father has committed—he takes it to heart and refuses to imitate them:",
+      "exegetical_note": "Introduces Generation 3—the decisive test case against hereditary guilt. MT repeats the verb רָאָה (‘see’, H7200) twice: וַיַּרְא (‘and he sees’) … וַיִּרְאֶה (‘and he sees/considers carefully’, reflecting moral discernment, compare v. 28!). Notably, Swete LXX reads καὶ φοβηθῇ (‘and fears’, reflecting the graphically close consonant form וַיִּרָא from יָרֵא ‘fear’, also attested in some medieval Hebrew manuscripts and the Syriac Peshitta). Primary tiers follow MT WLC וַיִּרְאֶה (‘sees / considers’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EZK-18-P2",
+      "is_poetry": false,
+      "analytical": "upon the mountains he has not eaten, and his eyes he has not lifted-up to [the] detestable-idols of [the] house of Israel, [the] wife of his neighbor he has not defiled,",
+      "literary": "he does not eat at the mountain shrines or lift up his eyes to the detestable idols of the house of Israel; he does not defile his neighbor’s wife,",
+      "dynamic": "he does not feast at the mountain shrines or look in worship to the detestable idols of Israel; he does not commit adultery with his neighbor’s wife,",
+      "exegetical_note": "Mirrors v. 6 closely (here writing standard עַל־הֶהָרִים rather than אֶל־הֶהָרִים, and omitting the fourth clause on menstrual impurity), showing the grandson deliberately repudiating his father’s idolatrous and adulterous habits."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EZK-18-P2",
+      "is_poetry": false,
+      "analytical": "and no man he has oppressed, a pledge he has not taken-in-pledge, and robbery he has not robbed; his bread to [the] hungry he has given, and [the] naked he has covered [with] a garment;",
+      "literary": "he oppresses no one, demands no pledge, and takes nothing by robbery, but shares his bread with the hungry and clothes the naked with a garment;",
+      "dynamic": "he exploits no one, requires no security pledge, and never commits robbery; instead, he shares his food with the hungry and gives clothing to the naked;",
+      "exegetical_note": "Even intensifies v. 7’s charity: instead of merely returning a pledge, the righteous grandson never takes a pledge at all—חֲבֹל לֹא חָבָל (חֲבֹל H2258a + cognate verb BDB חָבַל I H2254a/c ‘bind/take in pledge’, distinct from homograph חָבַל II H2254b ‘act corruptly’; Swete LXX ἐνεχυρασμὸν οὐκ ἐνεχύρασεν)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EZK-18-P2",
+      "is_poetry": false,
+      "analytical": "from [harming the] poor he has turned-back his hand, interest and increase [usury] he has not taken; my judgments he has done, in my statutes he has walked—he will not die for [the] iniquity of his father; living he will live!",
+      "literary": "he holds back his hand from harming the poor, takes neither interest nor excess increase, carries out my ordinances, and walks in my statutes—he will not die for his father’s iniquity; he will surely live!",
+      "dynamic": "he holds his hand back from hurting the poor, refuses to charge interest or demand excess profit, obeys my laws, and lives by my decrees—this son will not die for his father’s sin; he will certainly live!",
+      "exegetical_note": "Declares the grandson acquitted (הוּא לֹא יָמוּת בַּעֲוֺן אָבִיו חָיֹה יִחְיֶה, ‘he will not die for his father’s iniquity; he will surely live!’, עָוֺן H5771). Note the vivid variant in the opening phrase: MT reads מֵעָנִי הֵשִׁיב יָדוֹ (‘from [harming] the poor he turned back his hand’, עָנִי H6041), whereas Swete LXX reads ἀπ᾽ ἀδικίας ἀπέστρεψε τὴν χεῖρα αὐτοῦ (‘from injustice he turned back his hand’, reflecting מֵעָוֶל as in v. 8). Primary tiers follow MT WLC transparently."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EZK-18-P2",
+      "is_poetry": false,
+      "analytical": "[As for] his father, because he practiced-extortion [with] extortion, robbed [with] robbery [a] brother, and what [was] not good he did in [the] midst of his people—behold, he dies in his [own] iniquity.",
+      "literary": "As for his father, because he practiced extortion, robbed his brother, and did what was not good among his people, look—he will die for his own iniquity.",
+      "dynamic": "As for his father, because he practiced cruel extortion, robbed his fellow citizen, and did what was wrong among his own people, he will die for his own sin.",
+      "exegetical_note": "Seals the contrast by piling up two harsh cognate accusatives: עָשַׁק עֹשֶׁק (‘extorted extortion’, H6231 + H6233) and גָּזַל גֵּזֶל אָח (‘robbed a brother with robbery’, BDB גָּזַל I H1497 + rare noun גֵּזֶל H1499, occurring strictly 2× OT: Eccl 5:7 and here; Swete LXX omits אָח ‘brother’ and reads τοῦ λαοῦ μου ‘my people’ for MT plural עַמָּיו ‘his people/kinsfolk’). Emphatic וְהִנֵּה־מֵת בַּעֲוֺנוֹ (‘behold, he dies in his own iniquity’) isolates the guilt squarely on the offending father."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EZK-18-P2",
+      "is_poetry": false,
+      "analytical": "Yet you say, ‘Why does the son not bear [the] iniquity of the father?’ Since the son has done justice and righteousness, all my statutes he has kept and has done them—living he will live!",
+      "literary": "Yet you ask, ‘Why should the son not share the guilt of the father?’ Because the son has practiced justice and righteousness, and has carefully kept all my statutes and carried them out, he will surely live!",
+      "dynamic": "Yet you ask, ‘Why does the son not bear the punishment for his father’s sin?’ Because the son has practiced justice and righteousness, and has carefully obeyed all my decrees—he will certainly live!",
+      "exegetical_note": "Anticipates the exiles’ shocked objection—ironically now arguing for inherited punishment (מַדֻּעַ לֹא־נָשָׂא הַבֵּן בַּעֲוֺן הָאָב, using Ezekiel’s sole occurrence of מַדּוּעַ H4069 and idiomatic נָשָׂא בְּ ‘share/bear part in’)! The abrupt waw-clause וְהַבֵּן (‘since/because the son…’, rendered explicitly ὅτι ὁ υἱός in Swete LXX) grounds survival entirely in the son’s own covenant obedience."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EZK-18-P2",
+      "is_poetry": false,
+      "analytical": "The person [life] who sins—that-one will die! A son will not bear [the] iniquity of the father, and a father will not bear [the] iniquity of the son: [the] righteousness of the righteous upon him will be, and [the] wickedness of the wicked upon him will be.",
+      "literary": "Whichever person sins, that very one will die! A son will not carry the guilt of his father, nor a father carry the guilt of his son; a righteous person’s righteousness rests on himself, and a wicked person’s wickedness rests on himself.",
+      "dynamic": "The one who commits sin—that very person will die! A son will not carry his father’s guilt, and a father will not carry his son’s guilt. Righteous living will be credited to the righteous alone, and evil deeds will be charged to the wicked alone.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv reads anarthrous רשע (‘wicked’), whereas Masoretic Qere (followed here) reads articular הָרָשָׁע (‘the wicked [person]’, H7563), restoring exact symmetry with articular הַצַּדִּיק (‘the righteous [person]’, H6662). Reprises v. 4’s thesis הַנֶּפֶשׁ הַחֹטֵאת הִיא תָמוּת (נֶפֶשׁ H5315 = whole person/life) and matches Deut 24:16’s legal principle of personal accountability. A Masoretic setumah closes the intergenerational disputation before turning in vv. 21–24 to individual moral change across one’s own lifetime."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EZK-18-P3",
+      "is_poetry": false,
+      "analytical": "And [as for] the wicked [person], if he turns-back from all his sins which he has done, and keeps all my statutes and does justice and righteousness—living he will live; he will not die!",
+      "literary": "But if a wicked person turns away from all the sins he has committed, keeps all my statutes, and practices justice and righteousness, he will surely live; he will not die!",
+      "dynamic": "But if a wicked person turns away from all the sins he has committed, obeys all my decrees, and practices justice and righteousness, he will certainly live; he will not die!",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv reads singular חטאתו (‘his sin’), whereas Masoretic Qere (followed here and confirmed by כָּל־ ‘all’ and Swete LXX πασῶν τῶν ἀνομιῶν αὐτοῦ) reads plural חַטֹּאתָיו (‘his sins’, חַטָּאת H2403b). Shifts from intergenerational freedom (vv. 5–20) to personal freedom from one’s own past via שׁוּב (‘turn back / repent’, H7725—the theological centerpiece of vv. 21–32)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EZK-18-P3",
+      "is_poetry": false,
+      "analytical": "All his transgressions which he has done will not be-remembered against him; by his righteousness which he has done he will live.",
+      "literary": "Not one transgression he has committed will be held against him; because of the righteousness he has practiced, he will live.",
+      "dynamic": "None of the rebellions he committed will ever be held against him; because of the righteous life he now lives, he will live.",
+      "exegetical_note": "Promises complete judicial erasure of past פְּשָׁעִים (‘transgressions/rebellions’, H6588): Niphal לֹא יִזָּכְרוּ לוֹ (‘will not be remembered against him’, זָכַר H2142; compare Jer 31:34; Heb 8:12). Notice the parallel phrasing בְּצִדְקָתוֹ אֲשֶׁר־עָשָׂה (‘by/in his righteousness which he has practiced’, H6666)—concrete covenant faithfulness rather than dead past pedigree."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EZK-18-P3",
+      "is_poetry": false,
+      "analytical": "Delighting do I delight in [the] death of a wicked [person]—declaration of Lord YHWH—[and] not rather in his turning-back from his ways so-that he lives?",
+      "literary": "Do I truly delight in the death of a wicked person, declares the Lord Yahweh? Do I not far rather desire that he turn back from his ways and live?",
+      "dynamic": "Do I truly rejoice when the wicked die? declares Sovereign Yahweh. Would I not far rather watch them turn from their ways and live?",
+      "exegetical_note": "One of the most moving disclosures of God’s heart in the entire Old Testament, intensifying interrogative הֲ with infinitive absolute + imperfect הֶחָפֹץ אֶחְפֹּץ (‘do I take any pleasure at all?’, חָפֵץ H2654a; Swete LXX μὴ θελήσει θελήσω; compare 18:32; 33:11) under compound אֲדֹנָי יְהוִה (H136 + H3069). Swete LXX expands מִדְּרָכָיו (‘from his ways’) to ἐκ τῆς ὁδοῦ τῆς πονηρᾶς (‘from his evil way’). Echoes deeply in the New Testament’s universal call to repentance: 1 Tim 2:4 (ὃς πάντας ἀνθρώπους θέλει σωθῆναι) and 2 Pet 3:9 (μὴ βουλόμενός τινας ἀπολέσθαι, ἀλλὰ πάντας εἰς μετάνοιαν χωρῆσαι). Followed by a Masoretic setumah."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EZK-18-P3",
+      "is_poetry": false,
+      "analytical": "And when a righteous [person] turns-back from his righteousness and does injustice—like all the abominations which the wicked [person] has done he does—will he then live? All his righteous-deeds which he has done will not be-remembered; in his treachery which he has committed-treacherously and in his sin which he has sinned—in them he will die!",
+      "literary": "But when a righteous person turns away from his righteousness and commits injustice, practicing all the same abominations that the wicked person does, will he live? Not one righteous act he ever performed will be recalled; for the treachery he practiced and the sin he committed, for those he will die!",
+      "dynamic": "On the other hand, if a righteous person turns away from righteousness and commits injustice, doing the same detestable things the wicked do, can he live? None of the righteous deeds he ever did will be remembered; he will die for the treachery he has committed and the sin he has done!",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv reads singular צדקתו (‘his righteousness’), whereas Masoretic Qere (followed here and confirmed by plural feminine Niphal verb תִזָּכַרְנָה and Swete LXX πᾶσαι αἱ δικαιοσύναι αὐτοῦ) reads plural צִדְקֹתָיו (‘his righteous deeds’, H6666). As in v. 13, terse וָחָי acts as a sharp rhetorical question (‘will he then live?’, omitted in Swete LXX), warning that past merit is never an irrevocable credit bank if one commits covenant treachery (מַעַל H4604 + מָעַל H4603)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EZK-18-P4",
+      "is_poetry": false,
+      "analytical": "Yet you say, ‘[The] way of [the] Lord is not measured-straight [fair].’ Hear now, O house of Israel: Is my way not measured-straight [fair]? Is it not your ways [that] are not measured-straight [fair]?",
+      "literary": "Yet you say, ‘The way of the Lord is not even.’ Listen now, house of Israel: Is it my way that is not even? Is it not your own ways that are uneven?",
+      "dynamic": "Yet you complain, ‘The Lord’s way is unfair!’ Listen to me, people of Israel: Is it really my way that is unfair? Are your own ways not the ones that are unfair?",
+      "exegetical_note": "First of strictly 5 standalone occurrences of אֲדֹנָי (H136, without H3069) in all of Ezekiel (18:25, 29; 21:14; 33:17, 20), rendered ‘Lord’ across all tiers. Pivots on Ezekiel’s signature judicial verb תָּכַן (H8505, Niphal ‘be weighed/measured right, adjusted to standard, fair/just’, occurring 9× in Ezekiel out of 18× OT—3× here, 3× in v. 29, and 3× in 33:17, 20; Swete LXX κατευθύνει ‘is straight’). The exiles felt it ‘unfair’ that past righteousness could be forfeited or past wickedness wiped clean; Yahweh turns the plumb line squarely back on their own inconsistent ways."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EZK-18-P4",
+      "is_poetry": false,
+      "analytical": "When a righteous [person] turns-back from his righteousness and does injustice, and dies because-of them—for his injustice which he has done he will die.",
+      "literary": "When a righteous person turns away from his righteousness and commits injustice, he will die because of it; for the injustice he has done, he will die.",
+      "dynamic": "When a righteous person abandons righteousness and commits injustice, he will die for it; it is because of his own wrongdoing that he dies.",
+      "exegetical_note": "Summarizes v. 24 crisply to vindicate divine justice: note plural suffix עֲלֵיהֶם (‘because of them’, referring back to the collective acts of injustice/abominations, smoothed by Swete LXX to singular ἐν τῷ παραπτώματι ‘in the transgression’). Followed by a Masoretic setumah separating the negative case (v. 26) from its positive counterpart (vv. 27–28)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EZK-18-P4",
+      "is_poetry": false,
+      "analytical": "And when a wicked [person] turns-back from his wickedness which he has done, and does justice and righteousness—he himself will keep his own life alive.",
+      "literary": "Again, when a wicked person turns away from the wickedness he has committed and practices justice and righteousness, he will preserve his own life.",
+      "dynamic": "Likewise, when a wicked person turns away from the wickedness he has done and practices justice and righteousness, he will save his own life.",
+      "exegetical_note": "Balances v. 26 with emphatic Piel הוּא אֶת־נַפְשׁוֹ יְחַיֶּה (‘he himself will keep his own life alive / preserve his life’, חָיָה H2421 + נֶפֶשׁ H5315; Swete LXX οὗτος τὴν ψυχὴν αὐτοῦ ἐφύλαξεν ‘kept/guarded his life’), placing active moral agency squarely in the repentant individual’s hands."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EZK-18-P4",
+      "is_poetry": false,
+      "analytical": "Because he considers [sees] and turns-back from all his transgressions which he has done—living he will live; he will not die!",
+      "literary": "Because he considers carefully and turns away from all the transgressions he has committed, he will surely live; he will not die!",
+      "dynamic": "Because he has opened his eyes and turned away from all the rebellions he committed, he will certainly live; he will not die!",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv reads plene spelling וישוב (‘and he turns back’), whereas Masoretic Qere (followed here) reads standard shortened wayyiqtol וַיָּשָׁב (שׁוּב H7725). Note opening וַיִּרְאֶה (‘and he sees/considers’, רָאָה H7200, echoing v. 14—omitted in Swete LXX) and the rare plene infinitive absolute spelling חָיוֹ (matching חָיֹה in vv. 9, 17, 19, 21)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EZK-18-P4",
+      "is_poetry": false,
+      "analytical": "Yet [the] house of Israel say, ‘[The] way of [the] Lord is not measured-straight [fair].’ Are my ways not measured-straight [fair], O house of Israel? Is it not your ways [that] are not measured-straight [fair]?",
+      "literary": "Yet the house of Israel says, ‘The way of the Lord is not even.’ Are my ways uneven, house of Israel? Is it not your own ways that are uneven?",
+      "dynamic": "Yet the people of Israel still protest, ‘The Lord’s way is unfair!’ Are my ways really unfair, people of Israel? Are your own ways not the ones that are unfair?",
+      "exegetical_note": "Second standalone occurrence of אֲדֹנָי (H136 without H3069) in Ezekiel (compare v. 25; 21:14; 33:17, 20), rendered ‘Lord’ across all tiers. Reprises the complaint using Niphal תָּכַן (H8505, Swete LXX κατορθοῖ ‘is upright/straight’). Notably, Leningrad Codex (preserved faithfully by WLC/BHS with scribal note n=1) writes plural הַדְּרָכַי (‘my ways’) with unusual dageshed יִתָּכְנּוּ, and closes with singular verb יִתָּכֵן after plural דַרְכֵיכֶם (‘your ways’—Swete LXX standardizes all three clauses to singular ὁδός)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "EZK-18-P4",
+      "is_poetry": false,
+      "analytical": "Therefore, each-man according-to his ways I will judge you, O house of Israel—declaration of Lord YHWH. Turn-back and turn-away from all your transgressions, so-that iniquity will not be to you a stumbling-block!",
+      "literary": "Therefore I will judge each of you according to his own ways, house of Israel, declares the Lord Yahweh. Turn back and pull away from all your transgressions, so that guilt will not prove a stumbling block to you!",
+      "dynamic": "Therefore, I will judge each one of you according to your own conduct, people of Israel, declares Sovereign Yahweh. Turn back and turn away from all your rebellions, so that your guilt will not become the stumbling block that ruins you!",
+      "exegetical_note": "Seals the courtroom ruling under compound אֲדֹנָי יְהוִה (H136 + H3069) with distributive אִישׁ כִּדְרָכָיו אֶשְׁפֹּט אֶתְכֶם (‘each individual according to his ways I will judge you’; compare Rom 2:6; Rev 22:12). Launches the climactic plea with paired Qal + Hiphil imperatives of שׁוּב (H7725: שׁוּבוּ וְהָשִׁיבוּ, ‘turn back and turn [yourselves/your faces] away’) and Ezekiel’s signature warning מִכְשׁוֹל עָוֺן (‘stumbling block of iniquity’, מִכְשׁוֹל H4383, occurring 8× in Ezekiel out of 14× OT; Swete LXX εἰς κόλασιν ἀδικίας ‘into punishment of injustice’)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "EZK-18-P4",
+      "is_poetry": false,
+      "analytical": "Cast-off from upon yourselves all your transgressions by which you have transgressed, and make for yourselves a new heart and a new spirit! And why would you die, O house of Israel?",
+      "literary": "Hurl away from yourselves every transgression you have committed, and forge a new heart and a new spirit for yourselves! Why should you die, house of Israel?",
+      "dynamic": "Throw off every rebellious act you have done, and shape for yourselves a new heart and a new spirit! Why choose to die, people of Israel?",
+      "exegetical_note": "Delivers the boldest call to moral agency in Ezekiel: Hiphil imperative הַשְׁלִיכוּ (‘cast away / hurl off’, H7993, anticipating 20:7) followed by וַעֲשׂוּ לָכֶם לֵב חָדָשׁ וְרוּחַ חֲדָשָׁה (‘and make for yourselves a new heart and a new spirit’, לֵב H3820 + רוּחַ H7307 + חָדָשׁ H2319). Crucially, this human imperative stands in deliberate canonical tension with 11:19 and 36:26, where Yahweh promises to give that very new heart and new spirit—holding human responsibility and divine regeneration together without collapsing either. Note Swete LXX reads ἃς ἠσεβήσατε εἰς ἐμέ (‘against me’) for MT בָּם (‘by which’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "EZK-18-P4",
+      "is_poetry": false,
+      "analytical": "For I do not delight in [the] death of the one who dies—declaration of Lord YHWH—so turn-back and live!”",
+      "literary": "For I find no delight when anyone dies, declares the Lord Yahweh. Turn back, then, and live!”",
+      "dynamic": "For I do not rejoice in the death of anyone at all, declares Sovereign Yahweh. So turn back and live!”",
+      "exegetical_note": "Closes the chapter on a poignant echo of v. 23 under compound אֲדֹנָי יְהוִה (H136 + H3069): בְּמוֹת הַמֵּת (‘in the death of the dying one / anyone who dies’, מָוֶת H4194 + Qal participle of מוּת H4191; Swete LXX τοῦ ἀποθνήσκοντος). Strikingly, Swete LXX omits the final urgent dual imperative וְהָשִׁיבוּ וִחְיוּ (‘so turn back and live!’), which in MT rings out as Yahweh’s last appeal before a Masoretic petuchah."
+    }
+  ]
+}

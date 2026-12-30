@@ -1,0 +1,629 @@
+{
+  "book_code": "1CH",
+  "book_name": "1 Chronicles",
+  "chapter": 6,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1CH-06-P1",
+      "title": "Clans of Levi",
+      "start_verse": 1,
+      "end_verse": 15
+    },
+    {
+      "id": "1CH-06-P2",
+      "title": "Temple Singers Appointed by David",
+      "start_verse": 16,
+      "end_verse": 32
+    },
+    {
+      "id": "1CH-06-P3",
+      "title": "Duties and Lineage of Aaron’s House",
+      "start_verse": 33,
+      "end_verse": 38
+    },
+    {
+      "id": "1CH-06-P4",
+      "title": "Cities Allotted to the Priests and Levites",
+      "start_verse": 39,
+      "end_verse": 66
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1CH-06-P1",
+      "is_poetry": false,
+      "analytical": "[The] sons of Levi: Gershom, Kohath, and Merari.",
+      "literary": "The sons of Levi were Gershom, Kohath, and Merari.",
+      "dynamic": "The sons of Levi were Gershom, Kohath, and Merari.",
+      "exegetical_note": "Masoretic paragraph start (first of 18 in ch. 6: vv. 1, 14, 16, 29, 33, 35, 39, 42, 45, 46, 47, 48, 51, 55, 56, 57, 59, 62). Chapter 6 overview: 66 strictly prose verses (0 poetic verses, 0 line breaks), 629 WLC tokens, 2× H3068 (vv. 16, 17), 0× H3069, 0× H136, 2× H430 (vv. 33, 34), 2 Masoretic Ketiv/Qere verses containing 2 pairs (vv. 11, 20), and 42× H4054 (מִגְרָשׁ, ‘pasturelands’). Versification note: throughout ch. 6, the Masoretic verse numbers lag 15 verses behind English translations and the Greek Septuagint (Swete LXX, 1 Paralipomena, Codex Vaticanus [B]), because English versions and Swete place MT 5:27–41 at 6:1–15; thus MT 6:1–66 corresponds to 6:16–81 in English versions and Swete LXX (with MT 6:58 [= 6:73] genuinely omitted in Codex Vaticanus). Here Swete 6:16 reads Υἱοὶ Λευεί· Γεδσών, Καὰθ καὶ Μαραρεί. Note the spelling Gershom (גֵּרְשֹׁם, H1647, alternating with Gershon in 5:27)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1CH-06-P1",
+      "is_poetry": false,
+      "analytical": "And these [were the] names of [the] sons of Gershom: Libni and Shimei.",
+      "literary": "These were the names of the sons of Gershom: Libni and Shimei.",
+      "dynamic": "The names of Gershom’s sons were Libni and Shimei.",
+      "exegetical_note": "Corresponds to 6:17 in English versions and Swete LXX (καὶ ταῦτα τὰ ὀνόματα τῶν υἱῶν Γεδσών· Λοβενεὶ καὶ Σεμεεί). Matches Exod 6:17 and Num 3:18, establishing the two primary Gershomite sub-clans; שִׁמְעִי (‘Shimei,’ H8096) is rendered consistently across all three tiers."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1CH-06-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Kohath: Amram, and Izhar, and Hebron, and Uzziel.",
+      "literary": "The sons of Kohath were Amram, Izhar, Hebron, and Uzziel.",
+      "dynamic": "The sons of Kohath were Amram, Izhar, Hebron, and Uzziel.",
+      "exegetical_note": "Corresponds to 6:18 in English versions and Swete LXX (υἱοὶ Καάθ· Ἀμβρὰμ καὶ Ἰσσαάρ, Χεβρὼν καὶ Ὀζειήλ). Repeats the four Kohathite branches from 5:28 (cf. Exod 6:18; Num 3:19) to introduce the comprehensive three-branch Levitical clan register in vv. 1–15."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1CH-06-P1",
+      "is_poetry": false,
+      "analytical": "[The] sons of Merari: Mahli and Mushi. And these [were the] clans of the Levites according-to their fathers.",
+      "literary": "The sons of Merari were Mahli and Mushi. These were the clans of the Levites according to their ancestral houses.",
+      "dynamic": "The sons of Merari were Mahli and Mushi. These were the Levitical clans, grouped by their ancestral lines.",
+      "exegetical_note": "Corresponds to 6:19 in English versions and Swete LXX (υἱοὶ Μαραρεί· Μοολεὶ καὶ Ὀμουσεί. καὶ αὗται αἱ πατριαὶ τοῦ Λευεὶ κατὰ πατριὰς αὐτῶν). Collective gentilic הַלֵּוִי (לֵוִי H3881, ‘the Levite[s]’) sums up the three ancestral subdivisions—Gershom, Kohath, and Merari—whose descending lines follow in vv. 5–15."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1CH-06-P1",
+      "is_poetry": false,
+      "analytical": "Of Gershom: Libni his son, Jahath his son, Zimmah his son,",
+      "literary": "Of Gershom: Libni his son, Jahath his son, Zimmah his son,",
+      "dynamic": "From Gershom came his son Libni, his grandson Jahath, and his great-grandson Zimmah,",
+      "exegetical_note": "Corresponds to 6:20 in English versions and Swete LXX (τῷ Γεδσών, τῷ Λοβενεὶ υἱῷ αὐτοῦ, Ἰέεθ υἱὸς αὐτοῦ, Ζεμμὰ υἱὸς αὐτοῦ). Begins a seven-generation Gershomite line (vv. 5–6) parallel in ascending order to Asaph’s pedigree in vv. 24–28 (where Shimei stands between Gershom and Jahath rather than Libni)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1CH-06-P1",
+      "is_poetry": false,
+      "analytical": "Joah his son, Iddo his son, Zerah his son, Jeatherai his son.",
+      "literary": "Joah his son, Iddo his son, Zerah his son, and Jeatherai his son.",
+      "dynamic": "followed by his son Joah, his son Iddo, his son Zerah, and his son Jeatherai.",
+      "exegetical_note": "Corresponds to 6:21 in English versions and Swete LXX (Ἰωὰβ υἱὸς αὐτοῦ, Ἀδεὶ υἱὸς αὐτοῦ, Ἰαάρα υἱὸς αὐτοῦ, Ἰεθρεὶ υἱὸς αὐτοῦ, reading Joab for Joah). Comparing vv. 5–6 with Asaph’s ascending lineage in vv. 26–27 shows clear orthographic pairs across generations: Joah ↔ Ethan, Iddo ↔ Adaiah, Zerah ↔ Zerah, and Jeatherai (יְאָתְרַי, H2979) ↔ Ethni."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1CH-06-P1",
+      "is_poetry": false,
+      "analytical": "[The] sons of Kohath: Amminadab his son, Korah his son, Assir his son,",
+      "literary": "The descendants of Kohath were Amminadab his son, Korah his son, Assir his son,",
+      "dynamic": "From Kohath came his son Amminadab, his grandson Korah, and his great-grandson Assir,",
+      "exegetical_note": "Corresponds to 6:22 in English versions and Swete LXX (υἱοὶ Καάθ· Ἀμειναδὰβ υἱὸς αὐτοῦ, Κόρε υἱὸς αὐτοῦ, Ἁρεσεὶ υἱὸς αὐτοῦ). Notably, Amminadab (עַמִּינָדָב, H5992) stands in the exact genealogical position occupied by Izhar in 6:3, 23 and Exod 6:18, 21 (either an alternate personal name for Izhar or an early transcriptional variant). Korah (קֹרַח, H7141) is the ancestor of the Korahite temple singers (cf. Num 26:11; Pss 42–49, 84–88)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1CH-06-P1",
+      "is_poetry": false,
+      "analytical": "Elkanah his son, and Ebiasaph his son, and Assir his son,",
+      "literary": "Elkanah his son, Ebiasaph his son, Assir his son,",
+      "dynamic": "followed by his son Elkanah, his son Ebiasaph, and his son Assir,",
+      "exegetical_note": "Corresponds to 6:23 in English versions and Swete LXX (Ἐλκανὰ καὶ Ἀβιαθὰρ υἱὸς αὐτοῦ, Ἀσερεὶ υἱὸς αὐτοῦ, spelling Ebiasaph as Abiathar). Whereas Exod 6:24 lists Assir, Elkanah, and Abiasaph as three brothers (sons of Korah), Chronicles compresses and arranges them sequentially in a vertical pedigree leading to Samuel and Heman (compare v. 22)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1CH-06-P1",
+      "is_poetry": false,
+      "analytical": "Tahath his son, Uriel his son, Uzziah his son, and Shaul his son.",
+      "literary": "Tahath his son, Uriel his son, Uzziah his son, and Shaul his son.",
+      "dynamic": "then his son Tahath, his son Uriel, his son Uzziah, and his son Shaul.",
+      "exegetical_note": "Corresponds to 6:24 in English versions and Swete LXX (Κάαθ υἱὸς αὐτοῦ, Ὀριὴλ υἱὸς αὐτοῦ, Ὀζειὰ υἱὸς αὐτοῦ, Σαοὺλ υἱὸς αὐτοῦ, reading Kaath for Tahath). Note that תַּחַת (‘Tahath,’ H8480) is unmistakably a proper personal name (repeating in v. 22), rather than the homographic preposition ‘under’. In Heman’s parallel ascending list (v. 21), Zephaniah, Azariah, and Joel correspond to Uriel, Uzziah, and Shaul."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1CH-06-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Elkanah: Amasai and Ahimoth.",
+      "literary": "The sons of Elkanah were Amasai and Ahimoth.",
+      "dynamic": "The sons of Elkanah were Amasai and Ahimoth.",
+      "exegetical_note": "Corresponds to 6:25 in English versions and Swete LXX (καὶ υἱοὶ Ἐλκανά· Ἀμεσσεὶ καὶ Ἀλειμώθ). Short 4-token transitional verse turning to a collateral Elkanah branch (compare Heman’s ascending line in v. 20, which links Elkanah to Mahath and Amasai)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1CH-06-P1",
+      "is_poetry": false,
+      "analytical": "[As for] Elkanah: [the] sons of Elkanah [were] Zophai his son, and Nahath his son,",
+      "literary": "As for Elkanah, the descendants of Elkanah were Zophai his son, Nahath his son,",
+      "dynamic": "As for Elkanah, his descendants were his son Zophai, his grandson Nahath,",
+      "exegetical_note": "Corresponds to 6:26 in English versions and Swete LXX. Contains Masoretic Ketiv/Qere pair #1 of 2 in ch. 6: the written Ketiv reads בנו (‘his son,’ making the opening clause ‘Elkanah his son, [the sons of] Elkanah…’ and connecting back to v. 10), whereas the vocalized Qere reads בְּנֵי (‘sons of,’ yielding ‘As for Elkanah: the sons of Elkanah were Zophai his son, Nahath his son’). All three tiers follow the Masoretic Qere (‘sons of Elkanah’). Notably, Swete LXX 6:26 aligns with the Ketiv consonantal reading and omits the repeated name Elkanah: Ἐλκανὰ υἱὸς αὐτοῦ, Σουφεὶ υἱὸς αὐτοῦ, Καῖναθ υἱὸς αὐτοῦ (‘Elkanah his son, Zophai his son, Kainath his son’). Zophai (צוֹפַי, H6689) corresponds to Zuph in v. 20 and 1 Sam 1:1, and Nahath (נַחַת, H5184) to Toah/Tohu (v. 19; 1 Sam 1:1)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1CH-06-P1",
+      "is_poetry": false,
+      "analytical": "Eliab his son, Jeroham his son, Elkanah his son.",
+      "literary": "Eliab his son, Jeroham his son, and Elkanah his son.",
+      "dynamic": "his son Eliab, his son Jeroham, and his son Elkanah.",
+      "exegetical_note": "Corresponds to 6:27 in English versions and Swete LXX (Ἐλιὰβ υἱὸς αὐτοῦ, Ἰδαὲρ υἱὸς αὐτοῦ, Ἐλκανὰ υἱὸς αὐτοῦ). Reaches Elkanah the father of the prophet Samuel (compare Eliab/Eliel/Elihu and Jeroham in v. 19 and 1 Sam 1:1, where Elkanah is called an ‘Ephraimite’ by geographic residence in Ramah of Ephraim, while Chronicles traces his ancestral tribe to Kohathite Levi!). Note that MT ends with Elkanah and jumps directly to Samuel’s sons in v. 13 without explicitly adding ‘Samuel his son’ (contrast v. 18)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1CH-06-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Samuel: the firstborn Vashni, and Abijah.",
+      "literary": "The sons of Samuel were Vashni the firstborn, and Abijah.",
+      "dynamic": "The sons of Samuel were his firstborn Vashni, and Abijah.",
+      "exegetical_note": "Corresponds to 6:28 in English versions and Swete LXX (υἱοὶ Σαμουήλ· ὁ πρωτότοκος Σανεὶ καὶ Ἀβιά). Famous textual crux: whereas 1 Sam 8:2 (and v. 18 below!) names Samuel’s firstborn son Joel (יוֹאֵל) and his second son Abijah (‘the name of his firstborn was Joel, and the name of his second, Abijah’), MT here reads הַבְּכֹר וַשְׁנִי וַאֲבִיָּה (‘the firstborn Vashni, and Abijah,’ H2059)—plainly arising when יוֹאֵל dropped out early in transmission and וְהַשֵּׁנִי (‘and the second’) was vocalized as the proper name וַשְׁנִי (‘Vashni,’ already reflected in Swete LXX Σανεί!). All three tiers translate MT faithfully as ‘Vashni’ while documenting the comparison with 1 Sam 8:2 and 1 Chr 6:18 transparently."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1CH-06-P1",
+      "is_poetry": false,
+      "analytical": "[The] sons of Merari: Mahli, Libni his son, Shimei his son, Uzzah his son,",
+      "literary": "The descendants of Merari were Mahli, Libni his son, Shimei his son, Uzzah his son,",
+      "dynamic": "The descendants of Merari were Mahli, his son Libni, his grandson Shimei, and his great-grandson Uzzah,",
+      "exegetical_note": "Masoretic paragraph start (#2 of 18); corresponds to 6:29 in English versions and Swete LXX (υἱοὶ Λοβενεὶ υἱὸς αὐτοῦ, Σομεεὶ υἱὸς αὐτοῦ, Ὀζὰ υἱὸς αὐτοῦ, omitting Merari and Mahli). Begins a seven-generation Merarite clan chain (vv. 14–15) descending through Mahli (מַחְלִי, H4249)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1CH-06-P1",
+      "is_poetry": false,
+      "analytical": "Shimea his son, Haggiah his son, Asaiah his son.",
+      "literary": "Shimea his son, Haggiah his son, and Asaiah his son.",
+      "dynamic": "followed by his son Shimea, his son Haggiah, and his son Asaiah.",
+      "exegetical_note": "Corresponds to 6:30 in English versions and Swete LXX (Σομεὰ υἱὸς αὐτοῦ, Ἁμὰ υἱὸς αὐτοῦ, Ἀσαβὰ υἱὸς αὐτοῦ). Completes the threefold Levitical clan summary (Gershom vv. 5–6, Kohath vv. 7–13, Merari vv. 14–15) with Asaiah (עֲשָׂיָה, H6222, compare the Merarite leader Asaiah in 15:6, 11)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1CH-06-P2",
+      "is_poetry": false,
+      "analytical": "Now these [are the ones] whom David appointed over [the] hands [direction] of song [of the] house of YHWH, after [the] resting-place of the ark.",
+      "literary": "Now these are the men whom David appointed over the service of song in the house of Yahweh after the ark came to rest there.",
+      "dynamic": "These are the men whom David placed in charge of the music in the house of Yahweh after the ark was brought to rest there.",
+      "exegetical_note": "Masoretic paragraph start (#3 of 18); corresponds to 6:31 in English versions and Swete LXX (Καὶ οὗτοι οὓς κατέστησεν Δαυεὶδ ἐπὶ χεῖρας ᾀδόντων ἐν οἴκῳ Κυρίου ἐν τῇ καταπαύσει τῆς κιβωτοῦ). Contains H3068 #1 of 2 in ch. 6 (יְהוָה, token #9; 0× H3069). Here הָאָרוֹן (H727) denotes the Ark of the Covenant and בֵּית (H1004) denotes the temple (‘house’). Idiom עַל־יְדֵי־שִׁיר (lit. ‘over the hands of song,’ יָד H3027 + שִׁיר H7892) means ‘in charge of the choral service / direction of song.’ Prepositional noun מִמְּנוֹחַ הָאָרוֹן (‘from the resting of the ark,’ מָנוֹחַ H4494) marks the theological pivot of David’s reign—once the ark ceased wandering and came to rest in Jerusalem (ch. 15–16), the Levites’ former duty of transporting the tabernacle (Num 4) was transformed by David into perpetual liturgical praise!"
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1CH-06-P2",
+      "is_poetry": false,
+      "analytical": "And they were ministering before [the] dwelling-place [tabernacle] of [the] tent of meeting with song, until [the] building of Solomon [of] [the] house of YHWH in Jerusalem; and they stood according-to their ordinance over their service.",
+      "literary": "They ministered with song before the tabernacle of the tent of meeting until Solomon built the house of Yahweh in Jerusalem; and they performed their service according to their appointed order.",
+      "dynamic": "They ministered with music before the tabernacle, the tent of meeting, until Solomon built the temple of Yahweh in Jerusalem, and they carried out their duties according to their prescribed regulations.",
+      "exegetical_note": "Corresponds to 6:32 in English versions and Swete LXX (καὶ ἦσαν λειτουργοῦντες ἐναντίον τῆς σκηνῆς οἴκου μαρτυρίου ἐν ὀργάνοις ἕως οὗ ᾠκοδόμησεν Σαλωμὼν τὸν οἶκον ἐν Ἰερουσαλήμ, rendering בַּשִּׁיר ‘with song’ as ἐν ὀργάνοις ‘with instruments’ and omitting Κυρίου). Contains H3068 #2 of 2 in ch. 6 (יְהוָה, token #13; 0× H3069). Periphrastic construction וַיִּהְיוּ מְשָׁרְתִים (wayyiqtol of הָיָה + Piel participle of שָׁרַת H8334) emphasizes sustained, regular cultic ministry. Key sanctuary terms include מִשְׁכָּן (‘dwelling-place / tabernacle,’ H4908), אֹהֶל־מוֹעֵד (‘tent of meeting,’ H168 + H4150), בָּנָה (‘build,’ H1129), and מִשְׁפָּט (‘ordinance / prescribed order,’ H4941)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1CH-06-P2",
+      "is_poetry": false,
+      "analytical": "And these [were] those standing, and their sons. Of [the] sons of the Kohathites: Heman the singer, son of Joel, son of Samuel,",
+      "literary": "These were the men who served and their sons: of the Kohathites, Heman the singer, son of Joel, son of Samuel,",
+      "dynamic": "These were the men who served in that office, along with their sons. From the Kohathite clan: Heman the singer, who was the son of Joel, son of Samuel,",
+      "exegetical_note": "Corresponds to 6:33 in English versions and Swete LXX (καὶ οὗτοι οἱ ἑστηκότες καὶ οἱ υἱοὶ αὐτῶν ἐκ τῶν υἱῶν τοῦ Καάθ· Αἱμὰν ὁ ψαλτῳδὸς υἱὸς Ἰωὴλ υἱοῦ Σαμουήλ). Participle הָעֹמְדִים (‘those standing [in liturgical attendance],’ עָמַד H5975) introduces the three chief temple music directors representing all three branches of Levi: Kohathite Heman (center, vv. 18–23), Gershomite Asaph (right hand, vv. 24–28), and Merarite Ethan (left hand, vv. 29–32). Polel participle הַמְשׁוֹרֵר (שִׁיר H7891, ‘the singer / chief musician’; Swete ὁ ψαλτῳδός) titles Heman (cf. Ps 88 superscription; 1 Chr 15:17, 19; 25:1, 5), explicitly affirming Samuel’s eldest son as Joel (confirming the textual analysis at v. 13!)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1CH-06-P2",
+      "is_poetry": false,
+      "analytical": "son of Elkanah, son of Jeroham, son of Eliel, son of Toah,",
+      "literary": "son of Elkanah, son of Jeroham, son of Eliel, son of Toah,",
+      "dynamic": "son of Elkanah, son of Jeroham, son of Eliel, son of Toah,",
+      "exegetical_note": "Corresponds to 6:34 in English versions and Swete LXX (υἱοῦ Ἐλκανὰ υἱοῦ Ἠαὰλ υἱοῦ Ἐλειὴλ υἱοῦ Θεῖε). Traces Heman’s Kohathite pedigree upward through Samuel’s father Elkanah, Jeroham, Eliel (= Eliab in v. 12 / Elihu in 1 Sam 1:1), and Toah (= Nahath in v. 11 / Tohu in 1 Sam 1:1)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1CH-06-P2",
+      "is_poetry": false,
+      "analytical": "son of Zuph, son of Elkanah, son of Mahath, son of Amasai,",
+      "literary": "son of Zuph, son of Elkanah, son of Mahath, son of Amasai,",
+      "dynamic": "son of Zuph, son of Elkanah, son of Mahath, son of Amasai,",
+      "exegetical_note": "Corresponds to 6:35 in English versions and Swete LXX. Contains Masoretic Ketiv/Qere pair #2 of 2 in ch. 6: the written Ketiv reads ציף (‘Ziph’), whereas the vocalized Qere reads צוּף (‘Zuph,’ H6689, matching 1 Sam 1:1 and corresponding to Zophai in v. 11). All three tiers follow the Masoretic Qere (‘Zuph’), which is directly supported by Swete LXX 6:35 (υἱοῦ Σοὺφ υἱοῦ Ἐλκανὰ υἱοῦ Μὲθ υἱοῦ Ἀμαθειού)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1CH-06-P2",
+      "is_poetry": false,
+      "analytical": "son of Elkanah, son of Joel, son of Azariah, son of Zephaniah,",
+      "literary": "son of Elkanah, son of Joel, son of Azariah, son of Zephaniah,",
+      "dynamic": "son of Elkanah, son of Joel, son of Azariah, son of Zephaniah,",
+      "exegetical_note": "Corresponds to 6:36 in English versions and Swete LXX (υἱοῦ Ἐλκανὰ υἱοῦ Ἰωὴλ υἱοῦ Ἀζαριὰ υἱοῦ Σαφανιά). Continues Heman’s ascending 23-name genealogy (22 generations from Israel) through Elkanah, Joel, Azariah, and Zephaniah (corresponding to Shaul, Uzziah, and Uriel in v. 9)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1CH-06-P2",
+      "is_poetry": false,
+      "analytical": "son of Tahath, son of Assir, son of Ebiasaph, son of Korah,",
+      "literary": "son of Tahath, son of Assir, son of Ebiasaph, son of Korah,",
+      "dynamic": "son of Tahath, son of Assir, son of Ebiasaph, son of Korah,",
+      "exegetical_note": "Corresponds to 6:37 in English versions and Swete LXX (υἱοῦ Θάαθ υἱοῦ Ἀσεὶρ υἱοῦ Ἀβιασὰρ υἱοῦ Κόρε). As in v. 9, Tahath (תַּחַת, H8480) is a proper personal name rather than the preposition ‘under’; reaches the clan eponym Korah (קֹרַח, H7141)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1CH-06-P2",
+      "is_poetry": false,
+      "analytical": "son of Izhar, son of Kohath, son of Levi, son of Israel.",
+      "literary": "son of Izhar, son of Kohath, son of Levi, son of Israel.",
+      "dynamic": "son of Izhar, son of Kohath, son of Levi, son of Israel.",
+      "exegetical_note": "Corresponds to 6:38 in English versions and Swete LXX (υἱοῦ Ἰσσαὰρ υἱοῦ Καὰθ υἱοῦ Λευεὶ υἱοῦ Ἰσραήλ). Anchors Heman’s Kohathite pedigree all the way back through Izhar (matching 5:28; 6:3; Exod 6:18, contrast Amminadab in v. 7), Kohath, and Levi to the patriarch Israel himself."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1CH-06-P2",
+      "is_poetry": false,
+      "analytical": "And his brother Asaph, who stood upon his right-hand: Asaph son of Berechiah, son of Shimea,",
+      "literary": "And his brother Asaph, who stood at his right hand—Asaph son of Berechiah, son of Shimea,",
+      "dynamic": "Heman’s kinsman Asaph, who stood at his right hand, was the son of Berechiah, son of Shimea,",
+      "exegetical_note": "Corresponds to 6:39 in English versions and Swete LXX (καὶ ἀδελφὸς αὐτοῦ Ἀσὰφ ὁ ἑστηκὼς ἐν δεξιᾷ αὐτοῦ· Ἀσὰφ υἱὸς Βαραχιὰ υἱοῦ Σαμαά). Introduces the second great choir master, Asaph (אָסָף, H623, founder of the guild linked to Pss 50, 73–83 and 1 Chr 16:5–7), positioned עַל־יְמִינוֹ (‘at his right hand’) as Heman’s Levitical kinsman (‘brother,’ אָח H251)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1CH-06-P2",
+      "is_poetry": false,
+      "analytical": "son of Michael, son of Baaseiah, son of Malchijah,",
+      "literary": "son of Michael, son of Baaseiah, son of Malchijah,",
+      "dynamic": "son of Michael, son of Baaseiah, son of Malchijah,",
+      "exegetical_note": "Corresponds to 6:40 in English versions and Swete LXX (υἱοῦ Μειχαὴλ υἱοῦ Μαασαὶ υἱοῦ Μελχειά, reading Maaseiah [מַעֲשֵׂיָה] for MT Baaseiah [בַּעֲשֵׂיָה, H1202], from labial interchange ב/מ). Continues Asaph’s fifteen-generation Gershomite line."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1CH-06-P2",
+      "is_poetry": false,
+      "analytical": "son of Ethni, son of Zerah, son of Adaiah,",
+      "literary": "son of Ethni, son of Zerah, son of Adaiah,",
+      "dynamic": "son of Ethni, son of Zerah, son of Adaiah,",
+      "exegetical_note": "Corresponds to 6:41 in English versions and Swete LXX (υἱοῦ Ἀθανεὶ υἱοῦ Ζααραὶ υἱοῦ Ἀζειά). Links upward through Ethni (אֶתְנִי, H867, corresponding to Jeatherai in v. 6), Zerah (זֶרַח, H2226), and Adaiah (עֲדָיָה, H5718, corresponding to Iddo in v. 6)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1CH-06-P2",
+      "is_poetry": false,
+      "analytical": "son of Ethan, son of Zimmah, son of Shimei,",
+      "literary": "son of Ethan, son of Zimmah, son of Shimei,",
+      "dynamic": "son of Ethan, son of Zimmah, son of Shimei,",
+      "exegetical_note": "Corresponds to 6:42 in English versions and Swete LXX (υἱοῦ Αἰθὰν υἱοῦ Ζαμμὰμ υἱοῦ Σεμεεί). Connects through Ethan (אֵיתָן, H387, corresponding to Joah in v. 6), Zimmah (זִמָּה, H2155), and Shimei (שִׁמְעִי, H8096)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1CH-06-P2",
+      "is_poetry": false,
+      "analytical": "son of Jahath, son of Gershom, son of Levi.",
+      "literary": "son of Jahath, son of Gershom, son of Levi.",
+      "dynamic": "son of Jahath, son of Gershom, son of Levi.",
+      "exegetical_note": "Corresponds to 6:43 in English versions and Swete LXX (υἱοῦ Ἦχα υἱοῦ Γεεδσὼν υἱοῦ Λευεί). Completes Asaph’s Gershomite lineage back to Levi (notice Jahath stands directly as son of Gershom here, whereas v. 5 places Libni between Gershom and Jahath)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1CH-06-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Merari, their brothers, [were] upon the left-hand: Ethan son of Kishi, son of Abdi, son of Malluch,",
+      "literary": "And their kinsmen, the sons of Merari, stood on the left: Ethan son of Kishi, son of Abdi, son of Malluch,",
+      "dynamic": "On the left stood their kinsmen from the Merarite clan: Ethan son of Kishi, son of Abdi, son of Malluch,",
+      "exegetical_note": "Masoretic paragraph start (#4 of 18); corresponds to 6:44 in English versions and Swete LXX (καὶ υἱοὶ Μεραρεὶ ἀδελφοῦ αὐτῶν ἐξ ἀριστερῶν· Αἰθὰμ υἱὸς Κεισαὶ υἱοῦ Ἀβδεὶ υἱοῦ Μαλώχ). Introduces the third liturgical choir master, Ethan (אֵיתָן, H387, also linked to Jeduthun in 16:41; 25:1 and Ps 89 superscription; his father Kishi [קִישִׁי, H7029] is spelled Kushaiah in 15:17). Note WLC’s rare plene spelling הַשְּׂמֹאול (‘on the left,’ H8040) with both aleph and vav."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "1CH-06-P2",
+      "is_poetry": false,
+      "analytical": "son of Hashabiah, son of Amaziah, son of Hilkiah,",
+      "literary": "son of Hashabiah, son of Amaziah, son of Hilkiah,",
+      "dynamic": "son of Hashabiah, son of Amaziah, son of Hilkiah,",
+      "exegetical_note": "Corresponds to 6:45 in English versions and Swete LXX (υἱοῦ Ἁσεβεὶ υἱοῦ Ἀμεσσειά, omitting ‘son of Hilkiah’ and also ‘son of Amzi’ in the next verse by scribal skip). Traces Ethan’s fourteen-generation Merarite pedigree."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "1CH-06-P2",
+      "is_poetry": false,
+      "analytical": "son of Amzi, son of Bani, son of Shemer,",
+      "literary": "son of Amzi, son of Bani, son of Shemer,",
+      "dynamic": "son of Amzi, son of Bani, son of Shemer,",
+      "exegetical_note": "Corresponds to 6:46 in English versions and Swete LXX (υἱοῦ Βανεὶ υἱοῦ Σέμμηρ, omitting Amzi as noted in v. 30). Continues Ethan’s ascending lineage through Amzi (אַמְצִי, H557), Bani (בָּנִי, H1137), and Shemer (שָׁמֶר, H8106, vocalized with pausal qamets)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "1CH-06-P2",
+      "is_poetry": false,
+      "analytical": "son of Mahli, son of Mushi, son of Merari, son of Levi.",
+      "literary": "son of Mahli, son of Mushi, son of Merari, son of Levi.",
+      "dynamic": "son of Mahli, son of Mushi, son of Merari, son of Levi.",
+      "exegetical_note": "Corresponds to 6:47 in English versions and Swete LXX (υἱοῦ Μοολεὶ Μοσεὶ υἱοῦ Μερραρεὶ υἱοῦ Λευεί). Completes Ethan’s lineage back to Levi; note that Mahli here stands as son of Mushi (representing the Mushite line’s Mahli in 23:23; 24:30, distinct from Merari’s eldest son Mahli in v. 4)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "1CH-06-P3",
+      "is_poetry": false,
+      "analytical": "And their brothers the Levites [were] given [appointed] for all [the] service of [the] dwelling-place [tabernacle] of [the] house of God.",
+      "literary": "And their kinsmen the Levites were appointed for all the service of the tabernacle of the house of God.",
+      "dynamic": "Their fellow Levites were assigned to all the other duties of the tabernacle, the house of God.",
+      "exegetical_note": "Masoretic paragraph start (#5 of 18); corresponds to 6:48 in English versions and Swete LXX (Καὶ ἀδελφοὶ αὐτῶν κατ᾽ οἴκους πατριῶν αὐτῶν οἱ Λευεῖται δεδομένοι εἰς πᾶσαν ἐργασίαν λειτουργίας σκηνῆς οἴκου τοῦ θεοῦ, expanding with ‘according to their ancestral houses’). Contains H430 #1 of 2 in ch. 6 (הָאֱלֹהִים, ‘God’; 0× H3068). Qal passive participle נְתוּנִים (‘given / appointed,’ נָתַן H5414) deliberately echoes Torah ordination language (Num 3:9; 8:16–19, where the Levites are ‘wholly given’ to Aaron and the sanctuary). Key cultic terms here are הַלְוִיִּם (‘Levites,’ H3881), מִשְׁכַּן (‘tabernacle / dwelling-place,’ H4908), and בֵּית (‘house,’ H1004)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "1CH-06-P3",
+      "is_poetry": false,
+      "analytical": "But Aaron and his sons [were] making-offerings-smoke upon [the] altar of the burnt-offering and upon [the] altar of the incense, for all [the] work of [the] Most Holy [Place], and to make-atonement for Israel, according-to all that Moses [the] servant of God commanded.",
+      "literary": "But Aaron and his sons sent up offerings in smoke upon the altar of burnt offering and upon the altar of incense, carrying out all the work of the Most Holy Place and making atonement for Israel, according to all that Moses the servant of God had commanded.",
+      "dynamic": "Only Aaron and his descendants burned offerings on the altar of burnt offering and on the altar of incense. They were responsible for all the work of the Most Holy Place and for making atonement for Israel, just as Moses the servant of God had commanded.",
+      "exegetical_note": "Corresponds to 6:49 in English versions and Swete LXX (καὶ Ἀαρὼν καὶ οἱ υἱοὶ αὐτοῦ θυμιῶντες ἐπὶ τὸ θυσιαστήριον τῶν ὁλοκαυτωμάτων καὶ ἐπὶ τὸ θυσιαστήριον τῶν θυμιαμάτων εἰς πᾶσαν ἐργασίαν ἅγια τῶν ἁγίων καὶ ἐξιλάσκεσθαι περὶ Ἰσραὴλ κατὰ πάντα ὅσα ἐνετείλατο Μωυσῆς παῖς τοῦ θεοῦ). Contains H430 #2 of 2 in ch. 6 (הָאֱלֹהִים, ‘God’). Draws the strict Mosaic boundary between non-priestly Levites (v. 33) and Aaronide priests (Num 18:1–7): Hiphil participle מַקְטִירִים (קָטַר H6999, ‘cause sacrifice/incense to rise in fragrant smoke’) governs both מִזְבַּח הָעוֹלָה (‘altar of burnt offering,’ H4196 + H5930) and מִזְבַּח הַקְּטֹרֶת (‘altar of incense,’ H4196 + H7004), culminating in קֹדֶשׁ הַקֳּדָשִׁים (‘Most Holy Place,’ H6944) and Piel infinitive וּלְכַפֵּר עַל־יִשְׂרָאֵל (‘to make atonement for Israel,’ כָּפַר H3722, invoking Day of Atonement ritual, Lev 16). Also note עֶבֶד (‘servant,’ H5650), Moses’ signature honorific."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "1CH-06-P3",
+      "is_poetry": false,
+      "analytical": "And these [were the] sons of Aaron: Eleazar his son, Phinehas his son, Abishua his son,",
+      "literary": "These were the sons of Aaron: Eleazar his son, Phinehas his son, Abishua his son,",
+      "dynamic": "These were the descendants of Aaron: his son Eleazar, his grandson Phinehas, and his great-grandson Abishua,",
+      "exegetical_note": "Masoretic paragraph start (#6 of 18); corresponds to 6:50 in English versions and Swete LXX (Καὶ οὗτοι υἱοὶ Ἀαρών· Ἐλεαζὰρ υἱὸς αὐτοῦ Φεινεὲς υἱὸς αὐτοῦ, Ἀβεισοὺ υἱὸς αὐτοῦ). Resumes the Eleazarite–Zadokite priestly chain from 5:30–34 in the compressed ‘[Name] his son’ (בְּנוֹ) style down to David’s era (Ahimaaz, v. 38), bridging the sanctuary duties of v. 34 to the Aaronide cities of vv. 39–45."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "1CH-06-P3",
+      "is_poetry": false,
+      "analytical": "Bukki his son, Uzzi his son, Zerahiah his son,",
+      "literary": "Bukki his son, Uzzi his son, Zerahiah his son,",
+      "dynamic": "followed by his son Bukki, his son Uzzi, and his son Zerahiah,",
+      "exegetical_note": "Corresponds to 6:51 in English versions and Swete LXX (Βωκαὶ υἱὸς αὐτοῦ, Ὀζεὶ υἱὸς αὐτοῦ, Ζαραιὰ υἱὸς αὐτοῦ). Parallels 5:31–32 verbatim in name sequence."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "1CH-06-P3",
+      "is_poetry": false,
+      "analytical": "Meraioth his son, Amariah his son, Ahitub his son,",
+      "literary": "Meraioth his son, Amariah his son, Ahitub his son,",
+      "dynamic": "then his son Meraioth, his son Amariah, and his son Ahitub,",
+      "exegetical_note": "Corresponds to 6:52 in English versions and Swete LXX (Μαρειὴλ υἱὸς αὐτοῦ, Ἀλιαρειὰ υἱὸς αὐτοῦ, Ἀχειτὼβ υἱὸς αὐτοῦ). Parallels 5:32–33 verbatim in name sequence."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "1CH-06-P3",
+      "is_poetry": false,
+      "analytical": "Zadok his son, Ahimaaz his son.",
+      "literary": "Zadok his son, and Ahimaaz his son.",
+      "dynamic": "then his son Zadok, and his son Ahimaaz.",
+      "exegetical_note": "Corresponds to 6:53 in English versions and Swete LXX (Σαδὼκ υἱὸς αὐτοῦ, Ἀχεισάμα υἱὸς αὐτοῦ). Short 4-token verse closing the Davidic-era priestly roster with Zadok and Ahimaaz (parallel 5:34)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "Now these [were] their dwelling-places according-to their settlements within their border: to [the] sons of Aaron, of [the] clan of the Kohathites, for to them belonged the lot,",
+      "literary": "Now these were their dwelling places according to their settlements within their territory: to the sons of Aaron of the clans of the Kohathites, because the lot fell to them,",
+      "dynamic": "These were the towns assigned to them as settlements within their allotted borders. To the descendants of Aaron from the Kohathite clans, because the first lot fell to them,",
+      "exegetical_note": "Masoretic paragraph start (#7 of 18); corresponds to 6:54 in English versions and Swete LXX (Καὶ αὗται αἱ κατοικίαι αὐτῶν ἐν ταῖς κώμαις αὐτῶν ἐν τοῖς ὁρίοις αὐτῶν τοῖς υἱοῖς Ἀαρὼν τῇ πατριᾷ αὐτῶν τοῦ Κααθεί, ὅτι αὐτοῖς ἐγένετο ὁ κλῆρος). Launches the full catalog of Levitical cities (vv. 39–66, directly parallel to Josh 21:4–40, fulfilling Num 35:1–8). Noun לְטִירוֹתָם (טִירָה H2918, ‘encampments / walled settlements’) pairs with מוֹשְׁבוֹתָם (‘dwelling places,’ H4186). Uses הַגּוֹרָל (‘the lot,’ H1486; compare Josh 21:10 ‘the first lot,’ which ODV clarifies contextually)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "and they gave to them Hebron in [the] land of Judah, and its pasturelands [open-lands] round-about it;",
+      "literary": "they gave Hebron in the land of Judah and its surrounding pasturelands,",
+      "dynamic": "they gave Hebron in the land of Judah along with its surrounding pasturelands.",
+      "exegetical_note": "Corresponds to 6:55 in English versions and Swete LXX (καὶ ἔδωκαν αὐτοῖς τὴν Χεβρὼν ἐν τῇ Ἰουδαίᾳ καὶ τὰ περισπόρια αὐτῆς κύκλῳ αὐτῆς). First occurrence in ch. 6 (of 42× in vv. 40–66) of מִגְרָשׁ (‘pasturelands / open grazing belt,’ H4054; Swete τὰ περισπόρια ‘surrounding open lands’), consistently rendered ‘pasturelands’ across all three tiers (avoiding archaic ‘suburbs’; cf. Josh 21:11)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "but [the] field of the city and its villages they gave to Caleb son of Jephunneh.",
+      "literary": "but the fields of the city and its villages they gave to Caleb son of Jephunneh.",
+      "dynamic": "However, the open fields and outlying villages around the city were given to Caleb son of Jephunneh.",
+      "exegetical_note": "Corresponds to 6:56 in English versions and Swete LXX (καὶ τὰ πεδία τῆς πόλεως καὶ τὰς κώμας αὐτῆς ἔδωκαν τῷ Χαλὲβ υἱῷ Ἰεφοννή). Preserves the exact legal division of Josh 21:12: the Aaronide priests received the fortified city of Hebron and its immediate unenclosed pastureland belt, while Caleb retained the broader agricultural estate (שְׂדֵה הָעִיר) and satellite villages (חֲצֵרֶיהָ) granted him in Josh 14:13–14."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "And to [the] sons of Aaron they gave [of the] cities of refuge: Hebron, and Libnah and its pasturelands, and Jattir, and Eshtemoa and its pasturelands,",
+      "literary": "To the descendants of Aaron they gave from the cities of refuge Hebron, as well as Libnah with its pasturelands, Jattir, Eshtemoa with its pasturelands,",
+      "dynamic": "So to the descendants of Aaron they gave Hebron (a city of refuge), along with Libnah and its pasturelands, Jattir, Eshtemoa and its pasturelands,",
+      "exegetical_note": "Masoretic paragraph start (#8 of 18); corresponds to 6:57 in English versions and Swete LXX (καὶ τοῖς υἱοῖς Ἀαρὼν ἔδωκαν τὰς πόλεις τῶν φυγαδευτηρίων, τὴν Χεβρών, καὶ τὴν Λοβνὰ καὶ τὰ περισπόρια αὐτῆς, καὶ τὴν Σελνὰ καὶ τὰ περισπόρια αὐτῆς, καὶ τὴν Ἐσθαμὼ καὶ τὰ περισπόρια αὐτῆς, adding ‘and its pasturelands’ after the third town). Plural construct אֶת־עָרֵי הַמִּקְלָט (‘the cities of refuge,’ עִיר H5892 + מִקְלָט H4733) stands before singular Hebron—reflecting a compressed summary of Josh 21:13 (‘the city of refuge for the manslayer, Hebron’), since Hebron was Judah’s designated city of refuge among the six nationwide (the same plural formula recurs before Shechem in v. 52). Notice MT omits ‘and its pasturelands’ after Jattir here (unlike Josh 21:14)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "and Hilez [Hilen] and its pasturelands, Debir and its pasturelands,",
+      "literary": "Hilez with its pasturelands, Debir with its pasturelands,",
+      "dynamic": "Hilez and its pasturelands, Debir and its pasturelands,",
+      "exegetical_note": "Corresponds to 6:58 in English versions and Swete LXX (καὶ τὰ Ἱεθθὰρ καὶ τὰ περισπόρια αὐτῆς, καὶ τὴν Δαβεὶρ καὶ τὰ περισπόρια αὐτῆς, reading Jethar/Jattir here). Crucially, the Westminster Leningrad Codex (WLC) literally reads חִילֵז (‘Hilez,’ H2432, with final zayin ז), whereas other Masoretic manuscripts read חִילֵן (‘Hilen,’ with final nun ן) and parallel Josh 21:15 reads חֹלֹן (‘Holon’). All three tiers faithfully follow WLC ‘Hilez’ (OAV glossing ‘[Hilen]’), while keeping Debir (דְּבִיר, H1688) aligned with Josh 21:15."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "and Ashan and its pasturelands, and Beth-shemesh and its pasturelands;",
+      "literary": "Ashan with its pasturelands, and Beth-shemesh with its pasturelands;",
+      "dynamic": "Ashan and its pasturelands, and Beth-shemesh and its pasturelands.",
+      "exegetical_note": "Corresponds to 6:59 in English versions and Swete LXX (καὶ τὴν Ἀσὰν καὶ τὰ περισπόρια αὐτῆς, καὶ τὴν Ἀττὰν καὶ τὰ περισπόρια αὐτῆς, καὶ τὴν Βασάμυς, inserting Ἀττάν [= Juttah, Josh 21:16] between Ashan and Beth-shemesh!). MT’s Ashan (עָשָׁן, H6228) corresponds to Ain in Josh 21:16, and MT omits Juttah here. Proper Judean town name בֵּית שֶׁמֶשׁ (‘Beth-shemesh,’ H1053; etymologically ‘house of the sun’)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "and from [the] tribe of Benjamin: Geba and its pasturelands, and Alemeth and its pasturelands, and Anathoth and its pasturelands. All their cities [were] thirteen cities according-to their clans.",
+      "literary": "and from the tribe of Benjamin: Geba with its pasturelands, Alemeth with its pasturelands, and Anathoth with its pasturelands. All their cities throughout their clans were thirteen cities.",
+      "dynamic": "And from the tribe of Benjamin they received Geba, Alemeth, and Anathoth, each with its pasturelands—making thirteen towns in all among their clans.",
+      "exegetical_note": "Masoretic paragraph start (#9 of 18); corresponds to 6:60 in English versions and Swete LXX (καὶ ἐκ φυλῆς Βενιαμεὶν καὶ τὴν Γάβαι … καὶ τὴν Γαλέμεθ … καὶ τὴν Ἀγχὼχ … τρισκαίδεκα πόλεις). Note מַטֵּה (‘tribe,’ H4294). Alemeth (עָלֶמֶת, H5964) corresponds to Almon in Josh 21:18, and Anathoth (עֲנָתוֹת, H6068) was later the priestly hometown of the prophet Jeremiah (Jer 1:1). Notably, MT itemizes only 11 Aaronide cities across vv. 42–45 (lacking Juttah and Gibeon, both present in Josh 21:16–17) yet preserves the traditional subtotal שְׁלֹשׁ־עֶשְׂרֵה עִיר (‘thirteen cities’)."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "And to [the] sons of Kohath who remained [were given] from [the] clan of the tribe, from [the] half of [the] tribe—[the] half of Manasseh—by the lot, ten cities.",
+      "literary": "To the rest of the Kohathites, ten cities were given by lot from the clans of the tribe—from the half-tribe, the half of Manasseh.",
+      "dynamic": "To the remaining Kohathite clans were allotted ten towns by lot from the clans of the other tribes, including the western half-tribe of Manasseh.",
+      "exegetical_note": "Masoretic paragraph start (#10 of 18); corresponds to 6:61 in English versions and Swete LXX (καὶ τοῖς υἱοῖς Καὰθ τοῖς καταλοίποις ἐκ τῶν πατριῶν ἐκ τῆς φυλῆς ἐκ τοῦ ἡμίσους φυλῆς Μανασσὴ κλήρῳ πόλεις δέκα). Compressed parallel to Josh 21:5: whereas Josh 21:5 explicitly names Ephraim, Dan, and half-Manasseh, MT here retains the elliptical wording מִמִּשְׁפַּחַת הַמַּטֶּה מִמַּחֲצִית מַטֵּה חֲצִי מְנַשֶּׁה (‘from the clan of the tribe, from the half of the tribe, half of Manasseh,’ omitting the names of Ephraim and Dan in this summary, though their towns follow in vv. 51–55!). Note מַטֶּה (‘tribe,’ H4294) and בַּגּוֹרָל (‘by lot,’ H1486)."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "And to [the] sons of Gershom according-to their clans, from [the] tribe of Issachar, and from [the] tribe of Asher, and from [the] tribe of Naphtali, and from [the] tribe of Manasseh in Bashan, [were given] thirteen cities.",
+      "literary": "To the sons of Gershom, according to their clans, were given thirteen cities from the tribe of Issachar, the tribe of Asher, the tribe of Naphtali, and the tribe of Manasseh in Bashan.",
+      "dynamic": "The Gershomite clans received thirteen towns from the tribes of Issachar, Asher, Naphtali, and the half-tribe of Manasseh in Bashan.",
+      "exegetical_note": "Masoretic paragraph start (#11 of 18); corresponds to 6:62 in English versions and Swete LXX (καὶ τοῖς υἱοῖς Γεδσὼν κατὰ πατριὰς αὐτῶν ἐκ φυλῆς Ἰσσαχάρ, ἐκ φυλῆς Ἀσήρ, ἐκ φυλῆς Νεφθαλεί, ἐκ φυλῆς Μανασσὴ ἐν τῇ Βασὰν πόλεις τρισκαίδεκα). Parallels Josh 21:6, summarizing the thirteen northern Galilean and Bashanite Gershomite cities itemized in vv. 56–61. Note מַטֶּה (‘tribe,’ H4294, 4×), אָשֵׁר (‘Asher,’ H836), and בַּבָּשָׁן (‘in Bashan,’ H1316)."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "To [the] sons of Merari according-to their clans, from [the] tribe of Reuben, and from [the] tribe of Gad, and from [the] tribe of Zebulun, by the lot, [were given] twelve cities.",
+      "literary": "To the sons of Merari, according to their clans, were given by lot twelve cities from the tribe of Reuben, the tribe of Gad, and the tribe of Zebulun.",
+      "dynamic": "The Merarite clans received twelve towns by lot from the tribes of Reuben, Gad, and Zebulun.",
+      "exegetical_note": "Masoretic paragraph start (#12 of 18); corresponds to 6:63 in English versions and Swete LXX (καὶ τοῖς υἱοῖς Μεραρεὶ κατὰ πατριὰς αὐτῶν ἐκ φυλῆς Ῥουβήν, ἐκ φυλῆς Δάν, ἐκ φυλῆς Ζαβουλὼν κλήρῳ πόλεις δέκα δύο—note Codex Vaticanus accidentally writes Δάν [‘Dan’] for MT גָד [‘Gad’], a graphic slip between ΓΑΔ and ΔΑΝ!). Parallels Josh 21:7 (adding בַּגּוֹרָל ‘by lot,’ H1486); note מַטֶּה (‘tribe,’ H4294, 3×) and גָד (‘Gad,’ H1410)."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "So [the] sons of Israel gave to the Levites the cities and their pasturelands.",
+      "literary": "So the people of Israel gave the Levites these cities with their pasturelands.",
+      "dynamic": "So the Israelites gave the Levites these towns together with their pasturelands.",
+      "exegetical_note": "Corresponds to 6:64 in English versions and Swete LXX (καὶ ἔδωκαν οἱ υἱοὶ Ἰσραὴλ τοῖς Λευείταις τὰς πόλεις καὶ τὰ περισπόρια αὐτῶν). Parallels Josh 21:8 (condensing the reference to Yahweh’s command through Moses); note הַלְוִיִּם (‘Levites,’ H3881) and מִגְרְשֵׁיהֶם (‘their pasturelands,’ H4054)."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "And they gave by the lot from [the] tribe of [the] sons of Judah, and from [the] tribe of [the] sons of Simeon, and from [the] tribe of [the] sons of Benjamin these cities which they call by names.",
+      "literary": "They also gave by lot from the tribe of the sons of Judah, the tribe of the sons of Simeon, and the tribe of the sons of Benjamin these cities that are mentioned by name.",
+      "dynamic": "From the tribes of Judah, Simeon, and Benjamin, they assigned by lot the towns mentioned above by name.",
+      "exegetical_note": "Corresponds to 6:65 in English versions and Swete LXX (καὶ ἔδωκαν ἐν κλήρῳ ἐκ φυλῆς υἱῶν Ἰούδα καὶ ἐκ φυλῆς υἱῶν Συμεὼν τὰς πόλεις ταύτας ἃ ἐκάλεσεν αὐτάς, omitting Benjamin here). Parallel to Josh 21:9 (which introduces the Aaronide towns before listing them, whereas Chronicles places this summarizing clause retrospectively after vv. 42–45 and adds Benjamin!). Impersonal 3mp Qal Yiqtol אֲשֶׁר־יִקְרְאוּ אֶתְהֶם בְּשֵׁמוֹת (‘which one calls/mentions by names,’ note masculine pronoun אֶתְהֶם for feminine הֶעָרִים) functions passively (‘which are listed by name’). Note בַגּוֹרָל (‘by lot,’ H1486) and מַטֵּה (‘tribe,’ H4294, 3×)."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "And [for some] of [the] clans of [the] sons of Kohath, [the] cities of their territory [border] were from [the] tribe of Ephraim.",
+      "literary": "And some of the clans of the sons of Kohath had cities of their territory from the tribe of Ephraim.",
+      "dynamic": "Some of the remaining Kohathite clans received their allotted towns from the tribe of Ephraim.",
+      "exegetical_note": "Masoretic paragraph start (#13 of 18); corresponds to 6:66 in English versions and Swete LXX (καὶ ἀπὸ τῶν πατριῶν υἱῶν Καάθ, καὶ ἐγένοντο πόλεις τῶν ὁρίων αὐτῶν ἐκ φυλῆς Ἐφράιμ). Opens the itemized list of non-priestly Kohathite towns (vv. 51–55, parallel to Josh 21:20–26). Singular verb וַיְהִי precedes plural subject עָרֵי גְבוּלָם (‘the cities of their border/territory,’ standard Hebrew syntactic agreement when verb precedes subject). Note מַטֵּה (‘tribe,’ H4294)."
+    },
+    {
+      "verse": 52,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "And they gave to them [of the] cities of refuge: Shechem and its pasturelands in [the] hill-country of Ephraim, and Gezer and its pasturelands,",
+      "literary": "They gave them from the cities of refuge Shechem with its pasturelands in the hill country of Ephraim, and Gezer with its pasturelands,",
+      "dynamic": "They were given Shechem (a city of refuge) with its pasturelands in the hill country of Ephraim, along with Gezer and its pasturelands,",
+      "exegetical_note": "Corresponds to 6:67 in English versions and Swete LXX (καὶ ἔδωκαν αὐτῷ τὰς πόλεις τῶν φυγαδευτηρίων, τὴν Συχὲμ καὶ τὰ περισπόρια αὐτῆς ἐν ὄρει Ἐφράιμ, καὶ τὴν Γάζερ καὶ τὰ περισπόρια αὐτῆς). As in v. 42, plural construct אֶת־עָרֵי הַמִּקְלָט (‘the cities of refuge’) introduces the designated central city of refuge, Shechem (שְׁכֶם, H7927; cf. Josh 20:7; 21:21). Here גֶּזֶר (‘Gezer,’ H1507) is the proper town name."
+    },
+    {
+      "verse": 53,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "and Jokmeam and its pasturelands, and Beth-horon and its pasturelands,",
+      "literary": "Jokmeam with its pasturelands, Beth-horon with its pasturelands,",
+      "dynamic": "Jokmeam and its pasturelands, Beth-horon and its pasturelands,",
+      "exegetical_note": "Corresponds to 6:68 in English versions and Swete LXX (καὶ τὴν Ἰκαὰμ καὶ τὰ περισπόρια αὐτῆς, καὶ τὴν Βαιθωρὼν καὶ τὰ περισπόρια αὐτῆς). Jokmeam (יָקְמְעָם, H3361) corresponds to Kibzaim in Josh 21:22. Here בֵּית חוֹרוֹן (‘Beth-horon,’ H1032) is the proper town name."
+    },
+    {
+      "verse": 54,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "and Aijalon and its pasturelands, and Gath-rimmon and its pasturelands;",
+      "literary": "Aijalon with its pasturelands, and Gath-rimmon with its pasturelands;",
+      "dynamic": "Aijalon and its pasturelands, and Gath-rimmon and its pasturelands.",
+      "exegetical_note": "Corresponds to 6:69 in English versions and Swete LXX (καὶ τὴν Ἐγλὰμ καὶ τὰ περισπόρια αὐτῆς, καὶ τὴν Γεθωρὼν καὶ τὰ περισπόρια αὐτῆς). Notably, Aijalon (אַיָּלוֹן, H357) and Gath-rimmon (גַּת־רִמּוֹן, H1667) belong to the tribe of Dan in Josh 21:23–24 (alongside Elteke and Gibbethon, omitted here without a separate Danite tribal heading)."
+    },
+    {
+      "verse": 55,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "and from [the] half tribe of Manasseh: Aner and its pasturelands, and Bileam and its pasturelands—for [the] clan of [the] sons of Kohath who remained.",
+      "literary": "and from the half-tribe of Manasseh: Aner with its pasturelands, and Bileam with its pasturelands, for the rest of the clans of the sons of Kohath.",
+      "dynamic": "And from the western half-tribe of Manasseh they received Aner and Bileam, each with its pasturelands, for the rest of the Kohathite clans.",
+      "exegetical_note": "Masoretic paragraph start (#14 of 18); corresponds to 6:70 in English versions and Swete LXX (καὶ ἀπὸ τῶν ἡμίσους φυλῆς Μανασσὴ τὴν Ἀμὰρ καὶ τὰ περισπόρια αὐτῆς, κατὰ πατριὰν τοῖς υἱοῖς Καὰθ τοῖς καταλοίποις—note Codex Vaticanus omits Bileam and its pasturelands!). Aner (עָנֵר, H6063) corresponds to Taanach in Josh 21:25 (perhaps via graphic shift תַּעְנַךְ ↔ עָנֵר), and Bileam (בִּלְעָם, H1109, = Ibleam, distinct from the personal name Balaam) preserves the original Manassite town where Josh 21:25 repeats Gath-rimmon by scribal dittography. Note מַטֵּה (‘tribe,’ H4294)."
+    },
+    {
+      "verse": 56,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "To [the] sons of Gershom, from [the] clan of [the] half tribe of Manasseh: Golan in Bashan and its pasturelands, and Ashtaroth and its pasturelands;",
+      "literary": "To the sons of Gershom, from the clan of the half-tribe of Manasseh, were given Golan in Bashan with its pasturelands, and Ashtaroth with its pasturelands;",
+      "dynamic": "The Gershomites received the following towns from the eastern half-tribe of Manasseh: Golan in Bashan and Ashtaroth, each with its pasturelands;",
+      "exegetical_note": "Masoretic paragraph start (#15 of 18); corresponds to 6:71 in English versions and Swete LXX (τοῖς υἱοῖς Γεδσὼν ἀπὸ πατριῶν ἡμίσους φυλῆς Μανασσὴ τὴν Γωλὰν ἐκ τῆς Βασὰν καὶ τὰ περιπόλια αὐτῆς, καὶ τὴν Ἀσηρὼθ καὶ τὰ περισπόρια αὐτῆς). Opens the itemized Gershomite cities (vv. 56–61, parallel Josh 21:27–33). Golan (גּוֹלָן, H1474) was the northern Transjordanian city of refuge (Deut 4:43; Josh 20:8; 21:27), and Ashtaroth (עַשְׁתָּרוֹת, H6252) corresponds to Beeshterah (= Beth-ashtaroth) in Josh 21:27. Note מַטֵּה (‘tribe,’ H4294) and בַּבָּשָׁן (‘in Bashan,’ H1316)."
+    },
+    {
+      "verse": 57,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "and from [the] tribe of Issachar: Kedesh and its pasturelands, Daberath and its pasturelands,",
+      "literary": "and from the tribe of Issachar: Kedesh with its pasturelands, Daberath with its pasturelands,",
+      "dynamic": "from the tribe of Issachar: Kedesh with its pasturelands, Daberath with its pasturelands,",
+      "exegetical_note": "Masoretic paragraph start (#16 of 18); corresponds to 6:72 in English versions and Swete LXX (καὶ ἐκ φυλῆς Ἰσσαχὰρ τὴν Κέδες καὶ τὰ περισπόρια αὐτῆς, καὶ τὴν Δεβερεὶ καὶ τὰ περισπόρια αὐτῆς, καὶ τὴν Δαβὼρ καὶ τὰ περισπόρια αὐτῆς—note Codex Vaticanus adds a third town, Tabor [Δαβώρ], here while omitting v. 58 entirely!). Kedesh (קֶדֶשׁ, H6943; a Jezreel Valley site distinct from Galilean Kedesh in v. 61) stands where Josh 21:28 lists Kishion. Note מַטֵּה (‘tribe,’ H4294)."
+    },
+    {
+      "verse": 58,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "and Ramoth and its pasturelands, and Anem and its pasturelands;",
+      "literary": "Ramoth with its pasturelands, and Anem with its pasturelands;",
+      "dynamic": "Ramoth with its pasturelands, and Anem with its pasturelands;",
+      "exegetical_note": "Corresponds to 6:73 in English versions and the Greek Septuagint—and marks a genuine textual omission in Codex Vaticanus (Swete LXX-B 6:73 is completely blank, whereas Swete 6:72 adds Δαβώρ [‘Tabor’] to Issachar’s towns). In MT, Ramoth (רָאמוֹת, H7216) corresponds to Jarmuth in Josh 21:29 (distinct from Ramoth-gilead in v. 65), and Anem (עָנֵם, H6046) corresponds to En-gannim in Josh 21:29."
+    },
+    {
+      "verse": 59,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "and from [the] tribe of Asher: Mashal and its pasturelands, and Abdon and its pasturelands,",
+      "literary": "and from the tribe of Asher: Mashal with its pasturelands, Abdon with its pasturelands,",
+      "dynamic": "from the tribe of Asher: Mashal with its pasturelands, Abdon with its pasturelands,",
+      "exegetical_note": "Masoretic paragraph start (#17 of 18); corresponds to 6:74 in English versions and Swete LXX (καὶ ἐκ φυλῆς Ἀσὴρ τὴν Μαασὰ καὶ τὰ περισπόρια αὐτῆς, καὶ τὴν Ἀβαρὰν καὶ τὰ περισπόρια αὐτῆς). Mashal (מָשָׁל, H4913) corresponds to Mishal in Josh 21:30. Note מַטֵּה (‘tribe,’ H4294) and אָשֵׁר (‘Asher,’ H836)."
+    },
+    {
+      "verse": 60,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "and Hukok and its pasturelands, and Rehob and its pasturelands;",
+      "literary": "Hukok with its pasturelands, and Rehob with its pasturelands;",
+      "dynamic": "Hukok with its pasturelands, and Rehob with its pasturelands;",
+      "exegetical_note": "Corresponds to 6:75 in English versions and Swete LXX (καὶ τὴν Ἱκὰκ καὶ τὰ περισπόρια αὐτῆς, καὶ τὴν Ῥοὼβ καὶ τὰ περισπόρια αὐτῆς). Hukok (חוּקֹק, H2712, spelled plene with shureq) corresponds to Helkath in Josh 21:31 (possibly via graphic shift חֶלְקַת ↔ חֻקֹּק)."
+    },
+    {
+      "verse": 61,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "and from [the] tribe of Naphtali: Kedesh in Galilee and its pasturelands, and Hammon and its pasturelands, and Kiriathaim and its pasturelands.",
+      "literary": "and from the tribe of Naphtali: Kedesh in Galilee with its pasturelands, Hammon with its pasturelands, and Kiriathaim with its pasturelands.",
+      "dynamic": "and from the tribe of Naphtali: Kedesh in Galilee, Hammon, and Kiriathaim, each with its pasturelands.",
+      "exegetical_note": "Corresponds to 6:76 in English versions and Swete LXX (καὶ ἀπὸ φυλῆς Νεφθαλεὶ τὴν Κέδες ἐν τῇ Γαλειλαίᾳ καὶ τὰ περισπόρια αὐτῆς, καὶ τὴν Χαμὼθ καὶ τὰ περισπόρια αὐτῆς, καὶ τὴν Καριαθάιμ καὶ τὰ περισπόρια αὐτῆς). Completes the thirteen Gershomite towns (2 + 4 + 4 + 3 = 13, matching v. 47). Kedesh in Galilee (קֶדֶשׁ בַּגָּלִיל, H6943 + H1551) was the northern Cisjordan city of refuge (Josh 20:7; 21:32), while Hammon (חַמּוֹן, H2540) and Kiriathaim (קִרְיָתַיִם, H7156) correspond to Hammoth-dor and Kartan in Josh 21:32. Note מַטֵּה (‘tribe,’ H4294)."
+    },
+    {
+      "verse": 62,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "To [the] sons of Merari who remained, from [the] tribe of Zebulun: Rimmono and its pasturelands, Tabor and its pasturelands;",
+      "literary": "To the rest of the Merarites, from the tribe of Zebulun, were given Rimmono with its pasturelands, and Tabor with its pasturelands;",
+      "dynamic": "The remaining Levites, the Merarites, received the following towns from the tribe of Zebulun: Rimmono and Tabor, each with its pasturelands;",
+      "exegetical_note": "Masoretic paragraph start (#18 of 18); corresponds to 6:77 in English versions and Swete LXX (τοῖς υἱοῖς Μεραρεὶ τοῖς καταλοίποις ἐκ φυλῆς Ζαβουλὼν τὴν Ῥεμμὼν καὶ τὰ περισπόρια αὐτῆς, καὶ τὴν Θαχχειὰ καὶ τὰ περισπόρια αὐτῆς). Opens the final Levitical city group, the Merarites (vv. 62–66, parallel Josh 21:34–40). MT lists only two Zebulun towns here—Rimmono (רִמּוֹנוֹ, H7417, corresponding to Dimnah/Rimmon in Josh 21:35; 19:13) and Tabor (תָּבוֹר, H8396)—whereas Josh 21:34–35 lists four (Jokneam, Kartah, Dimnah, Nahalal), leaving MT with 10 itemized Merarite cities against the traditional total of 12 in v. 48. Note מַטֵּה (‘tribe,’ H4294)."
+    },
+    {
+      "verse": 63,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "and beyond [the] Jordan [at] Jericho, on [the] east of the Jordan, from [the] tribe of Reuben: Bezer in the wilderness and its pasturelands, and Jahzah and its pasturelands,",
+      "literary": "and beyond the Jordan at Jericho, on the east side of the Jordan, from the tribe of Reuben: Bezer in the wilderness with its pasturelands, Jahzah with its pasturelands,",
+      "dynamic": "and across the Jordan opposite Jericho, on the east side of the river, from the tribe of Reuben: Bezer in the wilderness, Jahzah,",
+      "exegetical_note": "Corresponds to 6:78 in English versions and Swete LXX (ἐκ τοῦ πέραν τοῦ Ἰορδάνου, καὶ τὴν Ἰερειχὼ κατὰ δυσμὰς τοῦ Ἰορδάνου ἐκ φυλῆς Ῥουβὴν τὴν Βόσορ ἐν τῇ ἐρήμῳ καὶ τὰ περισπόρια αὐτῆς—notably, Codex Vaticanus mistakenly reads κατὰ δυσμάς [‘west’] for MT לְמִזְרַח [‘east’] and omits Jahzah!). Geographic phrase מֵעֵבֶר לְיַרְדֵּן יְרֵחוֹ לְמִזְרַח הַיַּרְדֵּן fixes the Transjordanian zone directly east across the Jordan from Jericho (cf. Num 22:1; Josh 20:8). Here בַּמִּדְבָּר (‘in the wilderness,’ מִדְבָּר I H4057) is distinct from the homograph מִדְבָּר II (‘mouth’), and בֶּצֶר (‘Bezer,’ H1221) is Reuben’s city of refuge. Note מַטֵּה (‘tribe,’ H4294)."
+    },
+    {
+      "verse": 64,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "and Kedemoth and its pasturelands, and Mephaath and its pasturelands;",
+      "literary": "Kedemoth with its pasturelands, and Mephaath with its pasturelands;",
+      "dynamic": "Kedemoth, and Mephaath, each with its pasturelands;",
+      "exegetical_note": "Corresponds to 6:79 in English versions and Swete LXX (καὶ τὴν Καδαμὼς καὶ τὰ περισπόρια αὐτῆς, καὶ τὴν Μαέφλα καὶ τὰ περισπόρια αὐτῆς). Completes Reuben’s four Transjordanian Levitical cities, matching Josh 21:37 (Bezer, Jahaz, Kedemoth, Mephaath)."
+    },
+    {
+      "verse": 65,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "and from [the] tribe of Gad: Ramoth in Gilead and its pasturelands, and Mahanaim and its pasturelands,",
+      "literary": "and from the tribe of Gad: Ramoth in Gilead with its pasturelands, Mahanaim with its pasturelands,",
+      "dynamic": "and from the tribe of Gad: Ramoth in Gilead, Mahanaim,",
+      "exegetical_note": "Corresponds to 6:80 in English versions and Swete LXX (καὶ ἐκ φυλῆς Γὰδ τὴν Ῥαμμὼν Γαλαὰδ καὶ τὰ περισπόρια αὐτῆς, καὶ τὴν Μαανάιθ καὶ τὰ περισπόρια αὐτῆς). Lists the first two Gadite Levitical towns matching Josh 21:38: Ramoth-gilead (רָאמוֹת בַּגִּלְעָד, H7216 + H1568, Gad’s city of refuge) and Mahanaim (מַחֲנַיִם, H4266). Note מַטֵּה (‘tribe,’ H4294) and גָד (‘Gad,’ H1410)."
+    },
+    {
+      "verse": 66,
+      "pericope_id": "1CH-06-P4",
+      "is_poetry": false,
+      "analytical": "and Heshbon and its pasturelands, and Jazer and its pasturelands.",
+      "literary": "Heshbon with its pasturelands, and Jazer with its pasturelands.",
+      "dynamic": "Heshbon, and Jazer, each with its pasturelands.",
+      "exegetical_note": "Corresponds to 6:81 in English versions and Swete LXX (καὶ τὴν Ἑσεβὼν καὶ τὰ περισπόρια αὐτῆς, καὶ τὴν Γαζὲρ καὶ τὰ περισπόρια αὐτῆς, reading Gazer for MT Jazer). Completes Gad’s four Levitical cities (matching Josh 21:39) and brings the grand Levitical centerpiece of 1 Chronicles (MT 5:27–6:66) to a close, showing the tribe of Levi rooted simultaneously in Jerusalem’s liturgical priesthood and dispersed across the full twelve-tribe map of Israel."
+    }
+  ]
+}

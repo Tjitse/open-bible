@@ -1,0 +1,266 @@
+{
+  "book_code": "1SA",
+  "book_name": "1 Samuel",
+  "chapter": 10,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1SA-10-P1",
+      "title": "Samuel Anoints Saul and Foretells Three Signs",
+      "start_verse": 1,
+      "end_verse": 16
+    },
+    {
+      "id": "1SA-10-P2",
+      "title": "Saul Chosen by Lot at Mizpah",
+      "start_verse": 17,
+      "end_verse": 27
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1SA-10-P1",
+      "is_poetry": false,
+      "analytical": "Then Samuel took the flask of the oil and poured [it] upon his head, and kissed him and said, “[Is it] not that YHWH has anointed you over his inheritance as ruler [prince]?",
+      "literary": "Samuel then took the flask of oil, poured it over Saul’s head, kissed him, and said, “Has Yahweh not anointed you as ruler over his inheritance?",
+      "dynamic": "Then Samuel took a flask of olive oil and poured it over Saul’s head. He kissed him and said, “Yahweh has anointed you to be ruler over his own people, his treasured heritage.",
+      "exegetical_note": "First WLC paragraph start of ch. 10 (vv. 1, 10, 17, 19, 23, 25), containing H3068 #1 of 9 (יְהוָה: OAV ‘YHWH,’ OLV/ODV ‘Yahweh’). CHAPTER 10 AUDIT & VERIFIED QUMRAN BOUNDS: 27 prose verses (0 poetic verses, including the v. 12 proverb), 442 WLC tokens, strictly 9× H3068 (vv. 1, 6, 17, 18, 19, 22 [2×], 24, 25; 0× H3069, 0× H136), 8× H430 (vv. 3, 5, 7, 9, 10, 18, 19, 26), 2 Ketiv/Qere verses (vv. 7, 21), 2 OSHB Sp2fs pausal-2ms mis-tags (v. 7 [2×]), and 27/27 Swete LXX (Codex Vaticanus [B]) aligned. Confirmed Qumran 4QSamᵃ (4Q51, DJD XVII) attestation in ch. 10 is strictly bounded to vv. 3–12, 14, 16, 18, and 24–27 ONLY (zero extant fragments on vv. 1–2, 13, 15, 17, 19–23). CRITICAL OSHB HOMOGRAPH OVERRIDE: וַיִּשָּׁקֵהוּ derives from נָשַׁק I (H5401a, ‘kissed him’—homage kiss of consecration, Swete LXX [B] ἐφίλησεν αὐτόν), NOT homograph נָשַׁק II (‘handle; be equipped with’) wrongly supplied by automated OSHB glosses! Uses locked נַחֲלָה (H5159, ‘inheritance / heritage’) and locked נָגִיד (H5057, ‘ruler [prince],’ distinct from מֶלֶךְ ‘king’), overriding ‘forasmuch as’ on עַל (H5921, 2×) and ‘Rôsh’ on רֹאשׁוֹ (H7218). MAJOR SWETE LXX (B) LONG PLUS: Codex Vaticanus preserves a much longer anointing declaration across vv. 1–2a (likely lost in MT by homoioteleuton between ‘over his people’ and ‘over his heritage’): ‘Has not the Lord anointed you as ruler over his people, over Israel? And you shall govern the people of the Lord and save them from the hand of their enemies all around. And this shall be the sign to you that the Lord has anointed you as ruler over his heritage’ (εἰς ἄρχοντα ἐπὶ τὸν λαὸν αὐτοῦ, ἐπὶ Ἰσραήλ; καὶ σὺ ἄρξεις ἐν λαῷ Κυρίου, καὶ σὺ σώσεις αὐτὸν ἐκ χειρὸς ἐχθρῶν αὐτοῦ κυκλόθεν. καὶ τοῦτό σοι τὸ σημεῖον ὅτι ἔχρισέν σε Κύριος ἐπὶ κληρονομίαν αὐτοῦ εἰς ἄρχοντα). Primary tiers faithfully translate MT."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1SA-10-P1",
+      "is_poetry": false,
+      "analytical": "In your going today from with me, then you will find two men beside [the] tomb of Rachel in [the] territory of Benjamin, at Zelzah; and they will say to you, ‘The female-donkeys that you went to seek have been found; and behold, your father has left-off the matters of the female-donkeys and is anxious for you [pl.], saying, “What shall I do concerning my son?”’",
+      "literary": "As you leave me today, you will come upon two men beside Rachel’s tomb at Zelzah, inside the border of Benjamin. They will tell you, ‘The donkeys you set out to search for have been found. Now your father has put the matter of the donkeys out of mind and worries over you, asking, “What am I to do about my son?”’",
+      "dynamic": "When you leave me today, you will meet two men near Rachel’s tomb at Zelzah, on the border of Benjamin. They will tell you, ‘The donkeys you went searching for have been found. Now your father has forgotten about the donkeys and is worried about you, asking, “What am I going to do about my son?”’",
+      "exegetical_note": "First of three confirming signs predicted by Samuel (see v. 1 note on the opening sign-intro clause of Swete LXX [B] attached to the front of v. 2). Locates קְבֻרַת רָחֵל (‘Rachel’s tomb,’ Gen 35:19–20; 48:7) בִּגְבוּל בִּנְיָמִן בְּצֶלְצַח (‘in the border/territory of Benjamin, at Zelzah’—a northern site near Ramah, distinct from later Bethlehem tradition; intriguingly, Swete LXX [B] reads ἐν τῷ ὄρει Βενιαμεὶν ἁλλομένους μεγάλα ‘in the hill country of Benjamin, leaping greatly,’ interpreting Zelzah as a verb/idiom rather than a toponym!). Directly echoes Saul’s exact anxious verb וְדָאַג from 9:5. Uses locked דָּבָר (H1697) and עָשָׂה (H6213)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1SA-10-P1",
+      "is_poetry": false,
+      "analytical": "And you will pass-on from there and further, and you will come up-to [the] oak [terebinth] of Tabor, and three men will find you there, going-up to God [at] Bethel—one carrying three young-goats, and one carrying three round-loaves of bread, and one carrying a skin of wine.",
+      "literary": "Continue onward from there until you reach the oak of Tabor. There three men traveling up to God at Bethel will meet you—the first carrying three young goats, the second three loaves of bread, and the third a wineskin.",
+      "dynamic": "Then you will travel on from there until you reach the oak of Tabor. There you will meet three men on their way up to worship God at Bethel: one carrying three young goats, another carrying three loaves of bread, and the third carrying a wineskin.",
+      "exegetical_note": "QUMRAN DSS WITNESS (VERIFIED EXTANT BOUNDS): 4QSamᵃ (4Q51, DJD XVII) resumes extant attestation across 10:3–12! Contains H430 #1 of 8 in ch. 10 (אֶל־הָאֱלֹהִים בֵּית־אֵל ‘to God at Bethel’—Bethel remained a venerated sanctuary site from patriarchal times, Gen 28:19; Judg 20:26). אֵלוֹן תָּבוֹר (‘the oak/terebinth of Tabor,’ Swete LXX [B] τῆς δρυὸς Θαβώρ) is a landmark tree in Benjamin/southern Ephraim (distinct from Mount Tabor in Galilee). Note MT כִּכְּרוֹת לֶחֶם (‘round loaves of bread,’ כִּכָּר H3603) vs. Swete LXX (B) ἀγγεῖα ἄρτων (‘vessels of bread’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1SA-10-P1",
+      "is_poetry": false,
+      "analytical": "And they will ask to you concerning peace [greet you], and they will give to you two [loaves of] bread, and you shall take [them] from their hand.",
+      "literary": "They will wish you peace and offer you two loaves of bread, which you are to take from them.",
+      "dynamic": "They will greet you and offer you two loaves of bread, and you are to accept them.",
+      "exegetical_note": "Within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 10:3–12). Uses locked שָׁלוֹם (H7965) in the idiomatic greeting formula וְשָׁאֲלוּ לְךָ לְשָׁלוֹם (‘and they will inquire of you for peace/well-being,’ Swete LXX [B] ἐρωτήσουσίν σε τὰ εἰς εἰρήνην). Elliptical שְׁתֵּי־לֶחֶם (‘two [loaves of] bread,’ with feminine numeral שְׁתֵּי anticipating feminine כִּכְּרוֹת ‘loaves’ from v. 3; Swete LXX [B] reads δύο ἀπαρχὰς ἄρτων ‘two firstfruits of bread’)—a quiet sign of royal provision and tribute offered by pilgrims headed to God’s sanctuary."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1SA-10-P1",
+      "is_poetry": false,
+      "analytical": "After that you will come [to] Gibeath-elohim [Hill of God], where [the] garrison [prefect] of [the] Philistines [is] there. And it shall come-to-pass, as you enter the city there, that you will encounter a band of prophets coming-down from the high-place, and before them a harp, and a tambourine, and a flute, and a lyre, while they themselves [are] prophesying.",
+      "literary": "Beyond that you will arrive at Gibeath-elohim, where a Philistine garrison is stationed. Just as you enter the town, you will cross paths with a company of prophets descending from the high place, with a harp, a tambourine, a flute, and a lyre ahead of them as they prophesy.",
+      "dynamic": "After that you will arrive at Gibeath-elohim, where the Philistines have a garrison. As you enter the town, you will meet a procession of prophets coming down from the high place, prophesying to the music of harps, tambourines, flutes, and lyres.",
+      "exegetical_note": "Within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 10:3–12). Contains H430 #2 of 8 (גִּבְעַת הָאֱלֹהִים ‘Gibeath-elohim / Hill of God,’ likely Saul’s home town Gibeah of Benjamin; compare v. 10), locked בָּמָה (H1116, ‘high place’), and locked נָבָא (H5012, Hithpael participle מִתְנַבְּאִים ‘prophesying’). TWO CRITICAL OSHB HOMOGRAPH OVERRIDES: (1) חֶבֶל here is חֶבֶל II (H2256b, ‘band / company / procession’; Swete LXX [B] χορῷ), NOT homograph ‘pain; pang; pains of travail’ as automated OSHB glosses wrongly assign! (2) נֵבֶל here is נֵבֶל II (H5035b, ‘harp / angular lute’; Swete LXX [B] νάβαλ), NOT homograph נֵבֶל I (‘skin-bottle,’ as in v. 3) wrongly conflated by OSHB! Also overrides ‘forasmuch as’ on כֵּן (H3651). Note Swete LXX (B) doubles נְצִבֵי פְלִשְׁתִּים (‘garrison/outpost of the Philistines,’ compare 13:3–4) by translating AND transliterating it (τὸ ἀνάστεμα τῶν ἀλλοφύλων, ἐκεῖ Νασεὶβ ὁ ἀλλόφυλος)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1SA-10-P1",
+      "is_poetry": false,
+      "analytical": "And [the] Spirit of YHWH will rush-powerfully upon you, and you will prophesy with them, and you will be turned into another man.",
+      "literary": "Then the Spirit of Yahweh will surge over you; you will prophesy alongside them and be changed into a different man.",
+      "dynamic": "Then the Spirit of Yahweh will surge over you. You will join them in prophesying and become a different person altogether.",
+      "exegetical_note": "Within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 10:3–12). Contains H3068 #2 of 9 (רוּחַ יְהוָה ‘Spirit of Yahweh,’ pairing locked רוּחַ H7307 and יְהוָה H3068), plus locked נָבָא (H5012, Hithpael וְהִתְנַבִּיתָ ‘you will prophesy’). CRITICAL OSHB HOMOGRAPH OVERRIDE: וְצָלְחָה derives from צָלַח I (H6743a, ‘rush powerfully / leap upon,’ Swete LXX [B] ἐφαλεῖται; classic charismatic Spirit-empowerment verb shared with Samson in Judg 14:6, 19; 15:14 and Saul/David in 1 Sam 10:10; 11:6; 16:13), NOT homograph צָלַח II (‘prosper’) supplied by automated OSHB glosses! Overrides ‘forasmuch as’ on עָלֶיךָ (H5921)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1SA-10-P1",
+      "is_poetry": false,
+      "analytical": "And it shall come-to-pass, when these signs come to you, do for yourself whatever your hand finds, for God [is] with you.",
+      "literary": "Once these signs come to pass for you, act as the occasion allows, for God is with you.",
+      "dynamic": "Once these signs have taken place, do whatever the occasion calls for, because God is with you.",
+      "exegetical_note": "Within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 10:3–12). KETIV/QERE (1 Sam 10:7): Consonantal Ketiv reads תבאינה (orthographic variant with yod), whereas Masoretic Qere reads standard 3fp Yiqtol תָבֹאנָה (tābōʾnâ, ‘they come / happen’). Primary tiers strictly follow Qere. DOUBLE OSHB MORPHOLOGICAL TRAP VERIFIED: Both pausal לָךְ (‘to you’) and pausal עִמָּךְ (‘with you’) are mis-tagged HR/Sp2fs in OSHB, yet both are strictly pausal 2ms addressed to Saul (compare non-pausal 2ms לְךָ and יָדֶךָ right between them!). Contains H430 #3 of 8 (הָאֱלֹהִים ‘God’) and locked עָשָׂה (H6213) in the idiom אֲשֶׁר תִּמְצָא יָדֶךָ (‘whatever your hand finds,’ i.e., ‘whatever the moment requires,’ compare Judg 9:33)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1SA-10-P1",
+      "is_poetry": false,
+      "analytical": "And you shall go-down before me [to] Gilgal; and behold, I [am] going-down to you to offer-up burnt-offerings, to sacrifice sacrifices of peace-offerings. Seven days you shall wait until my coming to you, and I will make-known to you what you shall do.”",
+      "literary": "Go down ahead of me to Gilgal; I will come down to meet you there to present burnt offerings and to sacrifice peace offerings. Wait seven days until I arrive and make known to you what you must do.”",
+      "dynamic": "Then go down ahead of me to Gilgal, and I will come down to meet you there to offer burnt offerings and fellowship offerings. Wait seven days until I arrive and tell you what to do.”",
+      "exegetical_note": "Within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 10:3–12). Clusters four locked glossary lemmas: עֹלָה (H5930, ‘burnt offerings’), זֶבַח (H2077, ‘sacrifices’), שֶׁלֶם (H8002, ‘peace offerings / fellowship offerings’), and עָשָׂה (H6213, ‘do’). Overrides automated OSHB gloss ‘circle’ on proper toponym הַגִּלְגָּל (H1537, Gilgal—note Swete LXX [B] curiously misreads Γαλαάδ ‘Gilead’!). This solemn seven-day appointment (שִׁבְעַת יָמִים תּוֹחֵל, Hiphil of יָחַל H3176) directly anticipates the fateful test of Saul’s obedience in 13:8–14."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1SA-10-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, as he turned his shoulder to go from with Samuel, that God turned [changed] for him another heart; and all these signs came-to-pass on that day.",
+      "literary": "As Saul turned his shoulder to depart from Samuel, God changed his heart into another; and every one of these signs took place that day.",
+      "dynamic": "As Saul turned to leave Samuel, God transformed his heart into another, and every one of those signs came true that same day.",
+      "exegetical_note": "Within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 10:3–12). Contains H430 #4 of 8 (אֱלֹהִים ‘God’). Subtle literary artistry: MT repeats the physical noun שִׁכְמוֹ (‘his shoulder,’ compare 9:2; 10:23) in the idiom כְּהַפְנֹתוֹ שִׁכְמוֹ (‘as he turned his shoulder/back’) and pairs it with God’s inner transformation וַיַּהֲפָךְ־לוֹ אֱלֹהִים לֵב אַחֵר (‘and God turned/transformed for him another heart,’ echoing the verb וְנֶהְפַּכְתָּ in v. 6 (‘you will be turned into another man,’ הָפַךְ H2015)). Note Swete LXX (B) omits demonstrative הָאֵלֶּה (‘these’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1SA-10-P1",
+      "is_poetry": false,
+      "analytical": "And they came there to Gibeah [the Hill], and behold, a band of prophets [came] to meet him; and [the] Spirit of God rushed-powerfully upon him, and he prophesied in their midst.",
+      "literary": "When they reached Gibeah, a company of prophets suddenly came toward him; the Spirit of God surged over him, and he began to prophesy in their midst.",
+      "dynamic": "When Saul and his servant arrived at Gibeah, a procession of prophets met him. The Spirit of God rushed powerfully upon him, and he joined them in prophesying.",
+      "exegetical_note": "Second WLC paragraph start of ch. 10, within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 10:3–12). Contains H430 #5 of 8 (רוּחַ אֱלֹהִים ‘Spirit of God,’ pairing locked רוּחַ H7307 and אֱלֹהִים H430) and locked נָבָא (H5012, Hithpael וַיִּתְנַבֵּא ‘prophesied’). Overrides automated OSHB homograph glosses ‘pain; pang’ on חֶבֶל II (H2256b, ‘band / company’; Swete LXX [B] χορὸς), ‘prosper’ on צָלַח I (H6743a, ‘rushed upon’; Swete LXX [B] ἥλατο), and ‘forasmuch as’ on עָלָיו (H5921). Notice MT plural וַיָּבֹאוּ (‘they came,’ Saul and his attendant) vs. Swete LXX (B) singular ἔρχεται."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1SA-10-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, all who knew him from yesterday [and the] third-day [previously] saw, and behold, with prophets he was prophesying; and the people said, each man to his neighbor, “What [is] this that has happened to [the] son of Kish? [Is] Saul also among the prophets?”",
+      "literary": "When everyone who had known him before saw him prophesying with the prophets, the people asked one another, “What has come over the son of Kish? Is Saul among the prophets as well?”",
+      "dynamic": "When everyone who knew him before saw him prophesying alongside the prophets, they asked one another, “What on earth has happened to the son of Kish? Is Saul among the prophets too?”",
+      "exegetical_note": "Within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 10:3–12). Uses locked נָבָא (H5012, Niphal participle נִבָּא ‘prophesying’—notice Swete LXX [B] omits the verb נִבָּא here, reading simply ‘behold, he was in the midst of the prophets’) and overrides automated gloss ‘kinsman’ on הָעָם (H5971). Temporal idiom מֵאִתְּמוֹל שִׁלְשׁוֹם (literally ‘from yesterday [and] the day before yesterday,’ i.e., ‘previously / formerly’; Swete LXX [B] ἐχθὲς καὶ τρίτην)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1SA-10-P1",
+      "is_poetry": false,
+      "analytical": "And a man from there answered and said, “And who [is] their father?” Therefore it became a proverb: “[Is] Saul also among the prophets?”",
+      "literary": "A man from there spoke up and asked, “And who is their father?” Thus it passed into a proverb: “Is Saul among the prophets as well?”",
+      "dynamic": "Then a local man spoke up, “And who is their father anyway?” That is how the proverb began: “Is Saul among the prophets too?”",
+      "exegetical_note": "Final verse of the 4QSamᵃ (4Q51, DJD XVII) block 10:3–12 (kept strictly prose, non-poetic). The sharp local retort וּמִי אֲבִיהֶם (‘And who is their father?’) is famously compressed: either it mocks the roving prophets’ obscure origins in contrast to Kish’s prominent family (‘Who are their fathers, that a son of Kish should join them?’), or it observes that prophecy is not inherited by biological lineage (compare Swete LXX [B] singular Καὶ τίς πατὴρ αὐτοῦ; ‘And who is his father?’). Overrides automated homograph gloss ‘dwell’ on עָנָה I (H6030, ‘answered’) and ‘forasmuch as’ on עַל־כֵּן (H5921 + H3651, ‘therefore’). Compare the darker replay of this exact proverb in 19:24."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1SA-10-P1",
+      "is_poetry": false,
+      "analytical": "And he finished from prophesying, and he came [to] the high-place.",
+      "literary": "Once he stopped prophesying, he went up to the high place.",
+      "dynamic": "When Saul finished prophesying, he went up to the high place.",
+      "exegetical_note": "Terse 4-token transitional verse (4QSamᵃ is not extant on v. 13). Uses locked נָבָא (H5012, Hithpael infinitive construct מֵהִתְנַבּוֹת ‘from prophesying’) and locked בָּמָה (H1116, ‘high place’—probably the shrine at Gibeah where Saul’s family worshiped; note Swete LXX [B] reads εἰς τὸν βουνόν ‘to the hill,’ rendering Gibeah rather than ‘high place’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1SA-10-P1",
+      "is_poetry": false,
+      "analytical": "And Saul’s uncle said to him and to his young-man [attendant], “Where did you [pl.] go?” And he said, “To seek the female-donkeys; and we saw that [there were] none, so we came to Samuel.”",
+      "literary": "Saul’s uncle asked him and his attendant, “Where have you been?” “Searching for the donkeys,” Saul answered; “when we realized there were none to be found, we went to Samuel.”",
+      "dynamic": "Saul’s uncle asked him and his servant, “Where have you been?” Saul answered, “Looking for the donkeys. When we saw they could not be found, we went to see Samuel.”",
+      "exegetical_note": "QUMRAN DSS WITNESS (VERIFIED EXTANT BOUNDS): 4QSamᵃ (4Q51, DJD XVII) is extant on v. 14 (and v. 16, not v. 15). דּוֹד שָׁאוּל (‘Saul’s uncle,’ H1730, probably Ner, father of Abner, compare 14:50–51; Swete LXX [B] renders generally ὁ οἰκεῖος αὐτοῦ ‘his kinsman’). Note MT singular וַיֹּאמֶר (‘and he [Saul] said’) vs. Swete LXX (B) plural εἶπαν (‘they said’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1SA-10-P1",
+      "is_poetry": false,
+      "analytical": "And Saul’s uncle said, “Tell me, please, what Samuel said to you [pl.].”",
+      "literary": "His uncle pressed him, “Please tell me what Samuel told you.”",
+      "dynamic": "Saul’s uncle pressed him, “Please tell me what Samuel said to you.”",
+      "exegetical_note": "Not extant in 4QSamᵃ. Notice Saul’s uncle uses 2mp לָכֶם (‘to you [pl.],’ addressing Saul and his attendant; Swete LXX [B] singular σοι), eager to hear the respected seer’s oracle."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1SA-10-P1",
+      "is_poetry": false,
+      "analytical": "And Saul said to his uncle, “Telling, he told us that the female-donkeys had been found.” But the matter of the kingship he did not tell to him—[that] which Samuel had said.",
+      "literary": "“He assured us that the donkeys had been found,” Saul answered his uncle; yet of the matter of the kingship, which Samuel had spoken of, he said not a word.",
+      "dynamic": "Saul replied to his uncle, “He assured us that the donkeys had already been found.” But he did not tell him anything about what Samuel had said regarding the kingship.",
+      "exegetical_note": "QUMRAN DSS WITNESS (VERIFIED EXTANT BOUNDS): 4QSamᵃ (4Q51, DJD XVII) is extant on v. 16! Emphatic Hiphil infinitive absolute + Qatal הַגֵּד הִגִּיד (‘telling, he told,’ i.e., ‘plainly/assuredly told’; Swete LXX [B] Ἀπήγγειλεν ἀπαγγέλλων) contrasts sharply with Saul’s discreet silence over דְּבַר הַמְּלוּכָה (‘the matter of the kingship,’ locked דָּבָר H1697 + מְלוּכָה H4410). Swete LXX (B) omits MT’s closing relative clause אֲשֶׁר אָמַר שְׁמוּאֵל (‘of which Samuel had spoken’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1SA-10-P2",
+      "is_poetry": false,
+      "analytical": "Then Samuel summoned the people together to YHWH at Mizpah.",
+      "literary": "Next Samuel assembled the people before Yahweh at Mizpah.",
+      "dynamic": "Next, Samuel summoned the people to assemble before Yahweh at Mizpah.",
+      "exegetical_note": "Third WLC paragraph start of ch. 10 (not extant in 4QSamᵃ), containing H3068 #3 of 9 (יְהוָה: OAV ‘YHWH,’ OLV/ODV ‘Yahweh’). Hiphil וַיַּצְעֵק (צָעַק H6817, ‘called out / mustered / summoned’; Swete LXX [B] παρήγγειλεν παντὶ τῷ λαῷ, adding ‘all’) recalls the earlier covenant assembly at Mizpah in 7:5–6. Overrides automated OSHB glosses ‘kinsman’ on הָעָם (H5971) and ‘outlook-point’ on proper toponym הַמִּצְפָּה (H4709)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1SA-10-P2",
+      "is_poetry": false,
+      "analytical": "And he said to [the] sons of Israel, “Thus says [lit. has said] YHWH, God of Israel: ‘I myself brought-up Israel from Egypt, and I delivered you [pl.] from [the] hand of Egypt and from [the] hand of all the kingdoms that [were] oppressing you [pl.].’",
+      "literary": "He addressed the sons of Israel: “Thus says Yahweh, God of Israel: ‘I brought Israel up from Egypt, and I rescued you from Egypt’s grasp and from the power of every kingdom that oppressed you.’",
+      "dynamic": "He said to the Israelites, “This is what Yahweh, the God of Israel, says: ‘I brought Israel up out of Egypt, and I rescued you from the power of Egypt and from every kingdom that oppressed you.’",
+      "exegetical_note": "QUMRAN DSS WITNESS (VERIFIED EXTANT BOUNDS): 4QSamᵃ (4Q51, DJD XVII) is extant on v. 18! Contains H3068 #4 of 9 and H430 #6 of 8 in the classic prophetic messenger formula כֹּה־אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל (‘Thus says Yahweh, the God of Israel,’ echoing Judg 6:8–10). Uses locked מַמְלָכָה (H4467, ‘kingdoms’; note masculine plural participle הַלֹּחֲצִים agreeing ad sensum with feminine הַמַּמְלָכוֹת). Swete LXX (B) expands ‘from the hand of Egypt’ into ἐκ χειρὸς Φαραὼ βασιλέως Αἰγύπτου (‘from the hand of Pharaoh king of Egypt’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1SA-10-P2",
+      "is_poetry": false,
+      "analytical": "Yet you yourselves today have rejected your God, who himself [is] a deliverer [savior] for you [pl.] from all your calamities [evils] and your distresses, and you [pl.] said to him, ‘Rather, a king you shall set over us!’ Now therefore take-your-stand before YHWH by your tribes and by your clans [thousands].”",
+      "literary": "Yet today you have cast aside your God, the very one who delivers you from all your troubles and calamities, and you have told him, ‘Rather, appoint a king over us.’ So step forward now before Yahweh, tribe by tribe and clan by clan.”",
+      "dynamic": "Yet today you have rejected your God, who personally rescues you from all your disasters and troubles, and you have told him, ‘Instead, set a king over us.’ So now present yourselves before Yahweh by your tribes and by your clans.”",
+      "exegetical_note": "Fourth WLC paragraph start of ch. 10 (not extant in 4QSamᵃ), containing H3068 #5 of 9 and H430 #7 of 8 (אֱלֹהֵיכֶם ‘your God’). TWO CRITICAL OSHB HOMOGRAPH OVERRIDES: (1) מְאַסְתֶּם derives from מָאַס I (H3988a, ‘rejected / spurned’; Swete LXX [B] ἐξουθενήκατε), NOT homograph ‘flow; run’; (2) צָרֹתֵיכֶם derives from צָרָה I (H6869a, ‘distresses / troubles’; Swete LXX [B] θλίψεων), NOT ‘dearth; destitution’! Also overrides archaic ‘thou’ on אַתֶּם (H859) and ‘forasmuch as’ on עָלֵינוּ (H5921). TEXTUAL NOTE ON לוֹ / לֹא: MT reads וַתֹּאמְרוּ לוֹ כִּי־מֶלֶךְ (‘and you said to him, “Rather, set a king…”’), whereas Swete LXX (B) and several Hebrew manuscripts read homophone לֹא (‘No! Rather set a king over us,’ Οὐχί, ἀλλ᾽ ἢ ὅτι βασιλέα στήσεις ἐφ᾽ ἡμῶν; compare 8:19; 12:12). Primary tiers faithfully translate MT לוֹ. Uses locked רַע (H7451), מֶלֶךְ (H4428), and שֵׁבֶט (H7626, ‘tribes’), paired with אַלְפֵיכֶם (אֶלֶף H505, ‘clans / thousands,’ military-kinship subdivisions)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1SA-10-P2",
+      "is_poetry": false,
+      "analytical": "So Samuel brought-near all [the] tribes of Israel, and [the] tribe of Benjamin was taken [by lot].",
+      "literary": "Samuel brought forward all the tribes of Israel, and the lot fell on the tribe of Benjamin.",
+      "dynamic": "Samuel then had all the tribes of Israel come forward, and the tribe of Benjamin was selected by lot.",
+      "exegetical_note": "Uses locked שֵׁבֶט (H7626, ‘tribes / tribe,’ 2×). Niphal וַיִּלָּכֵד (לָכַד H3920, literally ‘was seized / taken’; Swete LXX [B] κατακληροῦται ‘was taken by lot’) is the technical sacral lot-casting verb familiar from Joshua’s inquiry at Ai (Josh 7:14–18)—publicly confirming by divine lot what Yahweh had privately revealed to Samuel in 9:15–16."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1SA-10-P2",
+      "is_poetry": false,
+      "analytical": "And he brought-near [the] tribe of Benjamin by its clans, and [the] clan of the Matrites was taken [by lot]; and Saul son of Kish was taken [by lot]. And they sought him, yet he was not found.",
+      "literary": "Next he brought forward the tribe of Benjamin by its clans, and the lot fell on the clan of the Matrites; finally it fell on Saul son of Kish. Yet when they searched for him, he was nowhere to be found.",
+      "dynamic": "Next he brought the tribe of Benjamin forward clan by clan, and the clan of Matri was selected. Finally, Saul son of Kish was chosen. But when they looked for him, he was nowhere to be found.",
+      "exegetical_note": "KETIV/QERE (1 Sam 10:21): Consonantal Ketiv reads singular למשפחתו (‘by its clan’), whereas Masoretic Qere reads plural לְמִשְׁפְּחֹתָיו (‘by its clans,’ matching Swete LXX [B] εἰς φυλάς). Primary tiers strictly follow Qere. Uses locked שֵׁבֶט (H7626, ‘tribe’). SWETE LXX (B) EXPANSION: Between the selection of the Matrite clan (הַמַּטְרִי, Swete Ματταρεί) and Saul, Codex Vaticanus supplies the intermediate step: καὶ προσάγουσιν τὴν φυλὴν Ματταρεὶ εἰς ἄνδρας (‘and they brought the clan of Matri forward man by man’). Primary tiers translate MT cleanly."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1SA-10-P2",
+      "is_poetry": false,
+      "analytical": "So they inquired again of YHWH, “Has a man come here yet?” And YHWH said, “Behold, he himself has hidden himself among the baggage [equipment].”",
+      "literary": "So they consulted Yahweh once more: “Has the man arrived here yet?” Yahweh replied, “See, he is hiding among the baggage.”",
+      "dynamic": "So they inquired of Yahweh again, “Has the man even arrived here yet?” Yahweh replied, “Look, he has hidden himself among the baggage.”",
+      "exegetical_note": "Contains H3068 #6 and #7 of 9 in ch. 10 (2× יְהוָה: OAV ‘YHWH,’ OLV/ODV ‘Yahweh’). MT’s terse question הֲבָא עוֹד הֲלֹם אִישׁ (literally ‘Has a man come here yet?’—either ‘Has he arrived yet?’ or ‘Is there still someone else to come here?’) is clarified by Swete LXX (B) Εἰ ἔρχεται ὁ ἀνὴρ ἐνταῦθα; (‘Is the man coming here?’), which also supplies Samuel as explicit subject of the inquiry. Saul’s concealment אֶל־הַכֵּלִים (‘among the baggage/equipment,’ כְּלִי H3627; Swete LXX [B] ἐν τοῖς σκεύεσιν) portrays either genuine reluctance toward royal office or an early glimpse of his hesitancy under public pressure."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1SA-10-P2",
+      "is_poetry": false,
+      "analytical": "And they ran and took him from there; and he took-his-stand in [the] midst of the people, and he was taller than all the people from his shoulder and upward.",
+      "literary": "They ran to fetch him from there; as he stood in the midst of the people, he rose above all of them from his shoulders upward.",
+      "dynamic": "So they ran and brought him out from there. As he stood among the crowd, he towered a head taller than everyone else.",
+      "exegetical_note": "Fifth WLC paragraph start of ch. 10 (not extant in 4QSamᵃ). Echoes the narrator’s opening portrait of Saul in 9:2 nearly verbatim (מִכָּל־הָעָם מִשִּׁכְמוֹ וָמָעְלָה, ‘than all the people from his shoulder upward,’ overriding automated gloss ‘kinsman’ on הָעָם H5971, 2×). Notice Swete LXX (B) switches to singular verbs (ἔδραμεν καὶ λαμβάνει… κατέστησεν ‘he ran and took… set him’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1SA-10-P2",
+      "is_poetry": false,
+      "analytical": "And Samuel said to all the people, “Have you [pl.] seen [him] whom YHWH has chosen, that there [is] none like him among all the people?” And all the people raised-a-shout and said, “May the king live!”",
+      "literary": "Samuel addressed all the people: “Do you see the one Yahweh has chosen? Nobody among all the people equals him.” And the entire crowd raised a cheer and cried, “May the king live!”",
+      "dynamic": "Samuel announced to the whole assembly, “Look at the man Yahweh has chosen! No one among all the people compares to him.” Then all the people cheered and shouted, “Long live the king!”",
+      "exegetical_note": "QUMRAN DSS WITNESS (VERIFIED EXTANT BOUNDS): 4QSamᵃ (4Q51, DJD XVII) resumes extant attestation on 10:24–27! Contains H3068 #8 of 9 (יְהוָה) and locked מֶלֶךְ (H4428, ‘king’), overriding automated gloss ‘kinsman’ on הָעָם (H5971, 3×). יְחִי הַמֶּלֶךְ (‘May the king live! / Long live the king!,’ jussive of חָיָה H2421; Swete LXX [B] Ζήτω ὁ βασιλεύς) is the earliest recorded royal acclamation in Israel (recurring at 2 Sam 16:16; 1 Kgs 1:25, 34, 39; 2 Kgs 11:12). Minor Swete LXX (B) graphic variant: ἔγνωσαν (‘they knew/recognized,’ reading וידעו) for MT Hiphil וַיָּרִעוּ (רוּעַ H7321, ‘raised a shout of triumph’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1SA-10-P2",
+      "is_poetry": false,
+      "analytical": "Then Samuel spoke to the people the ordinance [custom] of the kingship, and wrote [it] in the scroll [book] and deposited [it] before YHWH. And Samuel sent all the people away, each man to his house.",
+      "literary": "Samuel then laid out for the people the ordinance of the kingship, recorded it on a scroll, and placed it before Yahweh. Afterward he dismissed the entire assembly, each man to his own home.",
+      "dynamic": "Then Samuel explained to the people the regulations and responsibilities of the kingship. He wrote them on a scroll and placed it before Yahweh, and then he dismissed all the people to return to their homes.",
+      "exegetical_note": "Sixth and final WLC paragraph start of ch. 10, within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 10:24–27). Contains H3068 #9 of 9 (לִפְנֵי יְהוָה ‘before Yahweh’). Uses locked מִשְׁפָּט (H4941) in מִשְׁפַּט הַמְּלֻכָה (‘the ordinance / charter / rights and duties of the kingship’; Swete LXX [B] τὸ δικαίωμα τοῦ βασιλέως)—deliberately distinct from Samuel’s earlier warning about מִשְׁפַּט הַמֶּלֶךְ (‘the grasping ways of the king,’ 8:9, 11), establishing a written constitutional charter placed in the sanctuary before Yahweh (compare Deut 17:18–20; Josh 24:26). Overrides automated glosses ‘kinsman’ on הָעָם (H5971, 2×) and ‘between’ on לְבֵיתוֹ (H1004, ‘to his house’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1SA-10-P2",
+      "is_poetry": false,
+      "analytical": "And Saul also went to his house to Gibeah, and with him went the men-of-valor whose heart God had touched.",
+      "literary": "Saul, too, returned to his home in Gibeah, escorted by valiant men whose hearts God had stirred.",
+      "dynamic": "Saul also went back to his home in Gibeah, accompanied by a band of valiant men whose hearts God had moved to support him.",
+      "exegetical_note": "Within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 10:24–27). Contains H430 #8 of 8 in ch. 10 (אֱלֹהִים ‘God’; Swete LXX [B] Κύριος) and locked חַיִל (H2428, collective הַחַיִל ‘the valiant force / men of valor’; Swete LXX [B] υἱοὶ δυνάμεων ‘sons of valor,’ reflecting a Hebrew בְּנֵי הַחַיִל). Overrides automated gloss ‘between’ on לְבֵיתוֹ (H1004, ‘to his house’). Notably, Saul returns home as a farmer (11:5) rather than immediately claiming a royal palace."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1SA-10-P2",
+      "is_poetry": false,
+      "analytical": "But sons of worthlessness said, “How can this-one deliver us?” And they despised him and did not bring to him a gift [tribute]. Yet he was as one keeping-silent.",
+      "literary": "Certain worthless men, however, sneered, “How could this one rescue us?” They looked down on him and brought him no tribute; yet he stayed silent.",
+      "dynamic": "However, some worthless troublemakers sneered, “How can this man possibly save us?” They treated him with contempt and refused to bring him any gift of tribute. Yet Saul kept silent.",
+      "exegetical_note": "MAJOR TEXT-CRITICAL CRUX — FAMOUS 4QSamᵃ (4Q51, DJD XVII) NAHASH PARAGRAPH: Primary tiers faithfully translate MT’s closing clause וַיְהִי כְּמַחֲרִישׁ (‘yet he was as one keeping silent,’ Hiphil participle of חָרַשׁ II H2790b; compare Saul’s magnanimity in 11:13). However, Qumran scroll 4QSamᵃ (4Q51, DJD XVII — verified extant on 10:24–27) preserves a remarkable ~4-line Hebrew paragraph directly between 10:27 and 11:1 (corroborated in substance by Josephus, Antiquities 6.68–70) explaining the backstory of ch. 11: Nahash king of the Ammonites had been severely oppressing the Transjordanian tribes of Gad and Reuben, gouging out the right eye of each and leaving them no deliverer, until seven thousand men escaped from the Ammonites and entered Jabesh-gilead—leading into the closing temporal transition ויהי כמו חדש (‘And it came to pass about a month later’). Crucially, Swete LXX (Codex Vaticanus [B]) lacks the 4-line Nahash paragraph (just like MT), yet omits MT’s וַיְהִי כְּמַחֲרִישׁ at the end of 10:27 and opens 11:1 with Καὶ ἐγενήθη ὡς μετὰ μῆνα (‘And it came to pass about a month later’)—reflecting a Hebrew כְּמוֹ חֹדֶשׁ that differs from MT’s כְּמַחֲרִישׁ by only a single consonant shift (ד/ר) and word division, and matching the exact conclusion of 4QSamᵃ’s paragraph! Uses locked בְּלִיַּעַל (H1100, בְּנֵי בְלִיַּעַל ‘sons of worthlessness / worthless men’; Swete LXX [B] υἱοὶ λοιμοί) and locked מִנְחָה (H4503, ‘gift / tribute’ customarily brought to a newly crowned king)."
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "book_code": "GEN",
+  "book_name": "Genesis",
+  "chapter": 23,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "GEN-23-P1",
+      "title": "The Death of Sarah and Abraham’s Purchase of Machpelah",
+      "start_verse": 1,
+      "end_verse": 16
+    },
+    {
+      "id": "GEN-23-P2",
+      "title": "Legal Transfer of Ephron’s Field and the Burial of Sarah",
+      "start_verse": 17,
+      "end_verse": 20
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "GEN-23-P1",
+      "is_poetry": false,
+      "analytical": "And [the] life of Sarah was a hundred year[s] and twenty year[s] and seven years—[the] years of [the] life of Sarah.",
+      "literary": "Now Sarah lived one hundred and twenty-seven years; these were the years of the life of Sarah.",
+      "dynamic": "Sarah lived to be one hundred twenty-seven years old; that was the full span of Sarah’s life.",
+      "exegetical_note": "WLC opens a setumah paragraph break launching Genesis 23—notably containing zero occurrences of יְהוָה (H3068) and only one occurrence of אֱלֹהִים (v. 6). Remarkably, Sarah is the ONLY woman in the entire Bible whose exact lifespan is recorded—127 years (placing Isaac at age 37 per 17:17; 21:5)—a striking honor underscoring her stature as mother of the covenant nation (17:16). Override automated OSHB homograph gloss H2416b (‘kinsfolk’) on BOTH plural construct tokens of חַיֵּי (H2416e, ‘life’). Also note an automated OSHB morphological mis-tag on closing token #10 שְׁנֵי (tagged Card-Masc-Dual-Const as though from שְׁנַיִם ‘two’): in context it is the masculine-form plural construct of שָׁנָה (‘years,’ H8141, matching 25:7; 47:9), forming the solemn resumptive refrain שְׁנֵי חַיֵּי שָׂרָה (‘the years of the life of Sarah,’ condensed in Swete LXX to Ἐγένετο δὲ ἡ ζωὴ Σάρρας ἔτη ἑκατὸν εἴκοσι ἑπτά)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "GEN-23-P1",
+      "is_poetry": false,
+      "analytical": "And Sarah died in Kiriath-arba—that [is], Hebron—in [the] land of Canaan; and Abraham came to mourn [wail] for Sarah and to weep for her.",
+      "literary": "And Sarah died at Kiriath-arba (that is, Hebron) in the land of Canaan; and Abraham came to mourn for Sarah and to weep for her.",
+      "dynamic": "She died at Kiriath-arba—now known as Hebron—in the land of Canaan, and Abraham went in to mourn for Sarah and weep over her.",
+      "exegetical_note": "Sarah dies at קִרְיַת אַרְבַּע (‘Kiriath-arba,’ H7153, literally ‘City of Four’ or ‘City of Arba,’ the archaic pre-Israelite name of Hebron, cf. Josh 14:15; 15:13), glossed for later readers by Pentateuchal epicene pronoun הִוא חֶבְרוֹן (‘that is, Hebron,’ H2275; Swete LXX adds ἥ ἐστιν ἐν τῷ κοιλώματι, ‘which is in the valley’). Override automated OSHB homograph gloss H3667b (‘merchant; s’) on proper place-name כְּנָעַן (H3667a, ‘Canaan,’ recurring in v. 19)—a territorial anchor emphasizing that Sarah died within the promised land. Qal wayyiqtol וַיָּבֹא אַבְרָהָם (‘and Abraham came,’ whether entering Sarah’s tent to commence formal mourning or traveling up from Beersheba, 22:19) introduces paired Qal infinitives of bereavement: לִסְפֹּד (‘to wail / observe formal lamentation,’ סָפַד H5594; Swete LXX κόψασθαι, ‘to beat the breast’) and וְלִבְכֹּתָהּ (‘and to weep for her,’ בָּכָה H1058; note the famous Masoretic tradition of writing a diminutive kaph in וְלִבְכֹּתָהּ)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "GEN-23-P1",
+      "is_poetry": false,
+      "analytical": "And Abraham rose up from before [the] face of his dead [one], and he spoke to [the] sons of Heth, saying,",
+      "literary": "Then Abraham rose up from beside his dead and spoke to the sons of Heth, saying,",
+      "dynamic": "Then Abraham rose from beside his wife’s body and addressed the Hittites:",
+      "exegetical_note": "Override automated OSHB glosses ‘Leb Qamay’ on וַיָּקָם (קוּם, H6965, ‘he rose up’) and ‘forasmuch as’ on compound preposition מֵעַל (H5921, ‘from upon/beside’). Turning from private grief to public negotiation, Abraham rises from before מֵתוֹ (‘his dead [one],’ masculine Qal active participle of מוּת, H4191, used as a dignified, gender-neutral legal designation for Sarah’s body 8× across vv. 3–15; Swete LXX τοῦ νεκροῦ αὐτοῦ). He addresses בְּנֵי־חֵת (‘the sons of Heth / the Hittites,’ H1121 + H2845, cf. 10:15; 15:20), the local landowning community governing Hebron’s civic assembly."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "GEN-23-P1",
+      "is_poetry": false,
+      "analytical": "“A sojourner and a temporary-resident I [am] with you; give to me a possession of a burial-place with you, so that I may bury my dead from before my face.”",
+      "literary": "“I am a sojourner and resident alien among you; grant me a burial property among you, so that I may bury my dead out of my sight.”",
+      "dynamic": "“I am a foreigner and temporary resident living among you. Please let me obtain a burial plot among you so that I can bury my dead.”",
+      "exegetical_note": "Opens with the iconic legal hendiadys גֵּר־וְתוֹשָׁב (locked glossary noun גֵּר, H1616, ‘sojourner / resident alien,’ paired with תּוֹשָׁב, H8453, ‘temporary resident / settler without ancestral land-tenure’; Swete LXX πάροικος καὶ παρεπίδημος, directly echoed in Heb 11:13, 1 Pet 2:11, Lev 25:23, and Ps 39:13 [39:12 Eng.]). Despite Yahweh’s grand promises of the whole land (12:7; 15:18; 17:8), Abraham candidly acknowledges that legally he owns not a single foot of ground (cf. Acts 7:5). Yet his request aims higher than a temporary grave: he asks for אֲחֻזַּת־קֶבֶר (‘a hereditary possession of a burial place,’ אֲחֻזָּה H272 + קֶבֶר H6913; Swete LXX κτῆσιν τάφου)—deliberately echoing God’s promise of Canaan as an אֲחֻזַּת עוֹלָם (‘everlasting possession’) in 17:8! Closing cohortative וְאֶקְבְּרָה מֵתִי מִלְּפָנָי (‘so that I may bury my dead from before my face,’ H6912 + H6440; Swete LXX simplifies to ἐκεῖ, ‘there’) expresses urgent respect for the deceased."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "GEN-23-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Heth answered Abraham, saying to him,",
+      "literary": "And the sons of Heth answered Abraham, saying to him,",
+      "dynamic": "The Hittites replied to Abraham in these words:",
+      "exegetical_note": "Override automated OSHB homograph gloss H6030d (‘dwell’) on Qal wayyiqtol וַיַּעֲנוּ: here עָנָה is H6030a (‘answer, respond,’ recurring in vv. 10 and 14; Swete LXX ἀπεκρίθησαν). Notice the full formal speech-introduction formula לֵאמֹר לוֹ (‘saying to him,’ repeated in v. 14; Swete LXX omits לוֹ), reflecting the ceremonious cadence of ancient Near Eastern public diplomacy."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "GEN-23-P1",
+      "is_poetry": false,
+      "analytical": "“Hear us, my lord: a chieftain [prince] of God you [are] in our midst; in [the] choicest of our burial-places bury your dead. Not a man of us will withhold his burial-place from you from burying your dead.”",
+      "literary": "“Hear us, my lord: you are a prince of God in our midst. Bury your dead in the choicest of our tombs; none of us will withhold his tomb from you to keep you from burying your dead.”",
+      "dynamic": "“Listen to us, my lord! You are a mighty prince living among us. Bury your dead in the very finest of our tombs; not one of us would refuse you his tomb for burying your dead.”",
+      "exegetical_note": "Critical OSHB homograph alert: override automated gloss H5387b (‘rising mist; vapour’) on נְשִׂיא and gloss ‘rulers; judges’ on אֱלֹהִים (H430, its SOLE occurrence in Genesis 23)! Locked glossary noun נָשִׂיא is H5387a (‘chieftain, prince, exalted leader,’ cf. 17:20; 25:16). The honorific construct נְשִׂיא אֱלֹהִים (answering Abraham’s humble self-title ‘sojourner’ in v. 4 alongside deferential אֲדֹנִי, ‘my lord,’ H113) functions either as a theological genitive (‘a prince of God / divinely favored leader,’ matching Swete LXX βασιλεὺς παρὰ θεοῦ, ‘a king from God’) or as a Hebrew superlative genitive (‘a mighty prince,’ cf. הַרְרֵי־אֵל ‘mighty mountains’ in Ps 36:7 [36:6 Eng.]); OAV/OLV preserve the literal divine reference while ODV conveys the idiomatic superlative force. Notice Swete LXX prefixes Μή, κύριε (‘No, my lord,’ echoing v. 11). Underneath the Hittites’ lavish courtesy lies a cautious legal boundary: offering free use of בְּמִבְחַר קְבָרֵינוּ (‘the choicest of our tombs,’ H4005 + H6913) tactfully avoids transferring permanent freehold land title to an outsider. Note verb יִכְלֶה (from כָּלָא, H3607, ‘withhold, restrain,’ spelled here as a III-He form with final he)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "GEN-23-P1",
+      "is_poetry": false,
+      "analytical": "And Abraham rose up and bowed down to [the] people of the land, to [the] sons of Heth.",
+      "literary": "Then Abraham rose and bowed down before the people of the land, the sons of Heth.",
+      "dynamic": "Abraham stood up and bowed respectfully to the Hittites, the local citizens of the land.",
+      "exegetical_note": "Override two automated OSHB gloss traps: Athbash ‘Leb Qamay’ on וַיָּקָם (קוּם, H6965, ‘he rose up’) and homograph H5971b (‘kinsman’) on עַם (H5971a, ‘people’). Abraham responds to the council’s generous offer with formal Near Eastern civic etiquette—rising and bowing low (וַיִּשְׁתַּחוּ, שָׁחָה H7812; Swete LXX προσεκύνησεν, repeated in v. 12) before עַם־הָאָרֶץ (‘the people of the land,’ a technical term in the OT for the free landowning citizenry and civic assembly, recurring in vv. 12–13)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "GEN-23-P1",
+      "is_poetry": false,
+      "analytical": "And he spoke with them, saying, “If it is with your soul [will] to bury my dead from before my face, hear me and entreat for me with Ephron son of Zohar,",
+      "literary": "He spoke with them, saying, “If you are truly willing that I should bury my dead out of my sight, hear me and intercede for me with Ephron son of Zohar,",
+      "dynamic": "He said to them, “If you are willing to let me bury my dead out of my sight, please hear me out and speak on my behalf to Ephron son of Zohar.",
+      "exegetical_note": "Polite conditional idiom אִם־יֵשׁ אֶת־נַפְשְׁכֶם (literally ‘if it is with your soul/mind/desire,’ existential יֵשׁ H3426 + preposition אֶת H854 ‘with’ + locked glossary noun נֶפֶשׁ H5315 as seat of personal will; Swete LXX Εἰ ἔχετε τῇ ψυχῇ ὑμῶν, cf. 2 Kgs 9:15) tactfully declines the offer of a borrowed grave without causing offense. Imperative וּפִגְעוּ־לִי בְּעֶפְרוֹן (‘and entreat/intercede for me with Ephron,’ פָּגַע H6293 + בְּ; Swete LXX λαλήσατε περὶ ἐμοῦ, ‘speak concerning me’) shows Abraham’s diplomatic mastery: rather than pressuring Ephron son of Zohar (H6085 + H6714) directly, he enlists the whole assembly as formal mediators."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "GEN-23-P1",
+      "is_poetry": false,
+      "analytical": "that he may give to me [the] cave of Machpelah which belongs to him, which [is] at [the] end of his field; for full silver let him give it to me in your midst for a possession of a burial-place.”",
+      "literary": "that he may give me the cave of Machpelah, which belongs to him at the edge of his field. For its full price let him give it to me in your presence as a burial property.”",
+      "dynamic": "Ask him to sell me the cave of Machpelah at the far edge of his field. Let him transfer it to me right here in your presence for its full market price as my permanent burial property.”",
+      "exegetical_note": "Abraham puts his exact legal goal on the table through two third-person jussives of נָתַן (וְיִתֶּן־לִי … יִתְּנֶנָּה לִי, ‘let him give/transfer to me’; Swete LXX shifts the second verb to second-person plural δότε). Crucially, Abraham requests ONLY מְעָרַת הַמַּכְפֵּלָה (‘the cave of Machpelah,’ H4631 + H4375—derived from כָּפַל ‘double,’ which Swete LXX translates etymologically as τὸ σπήλαιον τὸ διπλοῦν, ‘the double cave’) located בִּקְצֵה שָׂדֵהוּ (‘at the edge/end of his field,’ H7097 + H7704), and explicitly insists on paying בְּכֶסֶף מָלֵא (‘for full silver / full price,’ H3701 + H4392; Swete LXX ἀργυρίου τοῦ ἀξίου, cf. 1 Chr 21:22, 24) publicly בְּתוֹכְכֶם (‘in your midst’) so that his title as a hereditary אֲחֻזַּת־קָבֶר (‘burial property’) can never later be revoked."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "GEN-23-P1",
+      "is_poetry": false,
+      "analytical": "Now Ephron [was] sitting in [the] midst of [the] sons of Heth; and Ephron the Hittite answered Abraham in [the] ears [hearing] of [the] sons of Heth, even all entering [the] gate of his city, saying,",
+      "literary": "Now Ephron was sitting among the sons of Heth; so Ephron the Hittite answered Abraham in the hearing of the sons of Heth—all who entered his city gate—saying,",
+      "dynamic": "Now Ephron happened to be sitting right there among the Hittites. So Ephron the Hittite spoke up where all the Hittites gathered at the city gate could hear him:",
+      "exegetical_note": "Vav-disjunctive circumstantial clause וְעֶפְרוֹן יֹשֵׁב (‘Now Ephron was sitting,’ participle of יָשַׁב, H3427) reveals that Ephron himself is present right inside the civic assembly—no intermediary is needed! Override automated OSHB homograph gloss H6030d (‘dwell’) on וַיַּעַן (עָנָה I, H6030a, ‘answered’). The doubled public-witness formula בְּאָזְנֵי בְנֵי־חֵת (‘in the ears/hearing of the sons of Heth,’ H241, recurring in vv. 13, 16) + specifying לְכֹל בָּאֵי שַׁעַר־עִירוֹ (‘namely, all who entered the gate of his city,’ H935 + H8179; echoing v. 18; Swete LXX πάντων τῶν εἰσπορευομένων εἰς τὴν πόλιν) situates the entire real-estate transaction inside the city gate, the official judicial forum of ancient Near Eastern towns (cf. Ruth 4:1–11)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "GEN-23-P1",
+      "is_poetry": false,
+      "analytical": "“No, my lord, hear me! The field I give [have given] to you, and the cave which [is] in it, to you I give [have given] it; in [the] eyes [sight] of [the] sons of my people I give [have given] it to you—bury your dead!”",
+      "literary": "“No, my lord, hear me! I give you the field, and the cave that is in it I give to you as well; in the sight of the sons of my people I give it to you. Bury your dead!”",
+      "dynamic": "“No, my lord, listen to me! I am giving you the entire field, along with the cave that is in it. Right here in the presence of my own people I give it to you—go ahead and bury your dead!”",
+      "exegetical_note": "CRITICAL OSHB MORPHOLOGICAL & HOMOGRAPH ALERTS: (1) Override automated OSHB Sp2fs tags on BOTH pausal tokens #6 לָךְ and #16 לָּךְ—both are Tiberian pausal 2ms forms (matching non-pausal 2ms לְךָ at token #10) addressing Abraham, never feminine singular! (2) Override automated homograph glosses H5869b (‘spring’) on לְעֵינֵי (H5869a, ‘in the eyes/sight of’) and H5971b (‘kinsman’) on עַמִּי (H5971a, ‘my people’; Swete LXX τῶν πολιτῶν μου, ‘my fellow citizens’). Notice Swete LXX renders opening לֹא־אֲדֹנִי (‘No, my lord’) as Παρ᾽ ἐμοὶ γενοῦ, κύριε (‘Attend to me, lord,’ reflecting לִי/לוּ). Three performative Qatals of נָתַן (נָתַתִּי … נְתַתִּיהָ … נְתַתִּיהָ, ‘I hereby give!’) cloak a shrewd commercial maneuver in lavish eastern generosity: Abraham asked solely for the cave at the field’s edge (v. 9), yet Ephron emphatically fronts הַשָּׂדֶה (‘the field!’) and bundles the entire estate together with the cave—compelling Abraham to purchase the whole field (a package often illuminated by Hittite Laws §§46–47 governing feudal tax duties on full vs. partial land transfers)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "GEN-23-P1",
+      "is_poetry": false,
+      "analytical": "And Abraham bowed down before [the] people of the land.",
+      "literary": "Then Abraham bowed down before the people of the land.",
+      "dynamic": "Abraham again bowed low before the local citizens of the land,",
+      "exegetical_note": "Override automated OSHB homograph gloss H5971b (‘kinsman’) on עַם (H5971a, ‘people’). Abraham repeats his formal bow of respect (וַיִּשְׁתַּחוּ, שָׁחָה H7812; Swete LXX προσεκύνησεν, matching v. 7) before עַם הָאָרֶץ (‘the people of the land’)—signaling publicly to the witnessing council that he acknowledges Ephron’s courtesy while remaining resolute on a binding legal sale."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "GEN-23-P1",
+      "is_poetry": false,
+      "analytical": "And he spoke to Ephron in [the] ears [hearing] of [the] people of the land, saying, “Only if you—oh that!—hear me: I give [have given] [the] silver [price] of the field; take [it] from me, so that I may bury my dead there.”",
+      "literary": "And he spoke to Ephron in the hearing of the people of the land, saying, “If only you will hear me! I will pay the price of the field; accept it from me, so that I may bury my dead there.”",
+      "dynamic": "and he spoke to Ephron so all the local people could hear: “If you would only listen to me! I insist on paying the price of the field; please accept it from me so that I can bury my dead there.”",
+      "exegetical_note": "Override automated OSHB homograph gloss H5971b (‘kinsman’) on עַם (H5971a, ‘people’). Addressing Ephron directly for the first time—yet still formally בְּאָזְנֵי עַם־הָאָרֶץ (‘in the hearing of the people of the land’)—Abraham stacks three deferential particles אַךְ אִם־אַתָּה לוּ שְׁמָעֵנִי (literally ‘Only if you—oh that!—hear me!,’ H389 + H518 + H859 + H3863; Swete LXX paraphrases Ἐπειδὴ πρὸς ἐμοῦ εἶ, ἄκουσόν μου, ‘Since you are on my side, listen to me’). Shrewdly accepting Ephron’s expanded bundle (הַשָּׂדֶה, ‘the field,’ v. 11), Abraham mirrors Ephron’s own performative Qatal נָתַתִּי (‘I hereby give/pay the silver of the field’) and insists קַח מִמֶּנִּי (‘take it from me’) so that the transaction is legally locked as an irrevocable purchase rather than an informal favor. Note Swete LXX curiously translates cohortative וְאֶקְבְּרָה (‘that I may bury’) as imperative θάψον (‘bury!’, likely a Greek transcriptional slip for θάψω)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "GEN-23-P1",
+      "is_poetry": false,
+      "analytical": "And Ephron answered Abraham, saying to him,",
+      "literary": "Then Ephron answered Abraham, saying to him,",
+      "dynamic": "Ephron answered Abraham with these words:",
+      "exegetical_note": "Override automated OSHB homograph gloss H6030d (‘dwell’) on וַיַּעַן (עָנָה I, H6030a, ‘answered’; Swete LXX ἀπεκρίθη), repeating the stately speech-introduction formula of v. 5 (לֵאמֹר לוֹ, ‘saying to him’) right before Ephron finally names his price."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "GEN-23-P1",
+      "is_poetry": false,
+      "analytical": "“My lord, hear me: a land [worth] four hundred shekels of silver—between me and between you, what [is] that? Now bury your dead.”",
+      "literary": "“My lord, listen to me: a piece of land worth four hundred shekels of silver—what is that between you and me? Now bury your dead.”",
+      "dynamic": "“My lord, listen to me: the land is worth four hundred shekels of silver, and what is a sum like that between you and me? Go ahead and bury your dead.”",
+      "exegetical_note": "With consummate Near Eastern bazaar finesse, Ephron names a steep, non-negotiable price wrapped in breezy nonchalance: אֶרֶץ אַרְבַּע מֵאֹת שֶׁקֶל־כֶּסֶף (‘a piece of land worth four hundred shekels of silver,’ roughly 4.5 kg / 10 lbs of silver—an extraordinarily high figure compared with David’s 50 shekels for Araunah’s threshing floor and oxen in 2 Sam 24:24 or Jeremiah’s 17 shekels for a field in Anathoth in Jer 32:9!). Rhetorical dismissal בֵּינִי וּבֵינְךָ מַה־הִוא (‘between me and you, what is that?,’ epicene feminine הִוא referring to אֶרֶץ or the amount) signals that two gentlemen of stature need not haggle over such a sum. Note Swete LXX renders אֲדֹנִי שְׁמָעֵנִי (‘my lord, hear me’) as Οὐχί, κύριε, ἀκήκοα γάρ (‘No, my lord, for I have heard’), omits אֶרֶץ, and converts shekels into Hellenistic δίδραχμα (‘didrachmas’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "GEN-23-P1",
+      "is_poetry": false,
+      "analytical": "And Abraham listened to Ephron, and Abraham weighed out to Ephron the silver which he had spoken of in [the] ears [hearing] of [the] sons of Heth: four hundred shekels of silver, current with the merchant.",
+      "literary": "Abraham agreed to Ephron’s terms, and Abraham weighed out for Ephron the silver that he had named in the hearing of the sons of Heth: four hundred shekels of silver, according to the standard weight current among the merchants.",
+      "dynamic": "Abraham agreed to Ephron’s price and weighed out the exact sum Ephron had quoted while the Hittites listened—four hundred shekels of silver, at the standard weight accepted by merchants.",
+      "exegetical_note": "Without a single word of counter-bargaining, Abraham accepts immediately (וַיִּשְׁמַע ... אֶל־עֶפְרוֹן, ‘listened/agreed to Ephron’) and pays in full on the spot: Qal wayyiqtol וַיִּשְׁקֹל (‘he weighed out,’ שָׁקַל H8254, cognate with שֶׁקֶל ‘shekel,’ H8255; Swete LXX ἀπεκατέστησεν, ‘rendered/paid’) reflects authentic pre-coinage ancient Near Eastern commerce, in which silver ingots, rings, or fragments were weighed on balance scales centuries before minted coins existed. The closing mercantile clause עֹבֵר לַסֹּחֵר (literally ‘passing current to the traveling merchant,’ Qal participles of עָבַר H5674 + סָחַר H5503; Swete LXX δοκίμου ἐνπόροις [= ἐμπόροις], ‘approved among merchants’) guarantees standard commercial purity and weight, paralleling Neo-Babylonian and Mesopotamian real-estate contracts."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "GEN-23-P2",
+      "is_poetry": false,
+      "analytical": "And [the] field of Ephron which [was] in Machpelah, which [was] before [east of] Mamre—the field and the cave which [was] in it, and every tree which [was] in the field, which [was] within all its border round about—passed legally",
+      "literary": "So the field of Ephron in Machpelah, facing Mamre—the field with the cave that was in it, and all the trees in the field throughout its entire surrounding boundary—was deeded over",
+      "dynamic": "So Ephron’s field in Machpelah, just east of Mamre—including the field itself, the cave within it, and every tree anywhere inside its surrounding boundaries—was legally transferred",
+      "exegetical_note": "Verses 17–18 read like a verbatim ancient Near Eastern real-estate conveyance deed! Critical OSHB homograph alert: override automated Athbash gloss ‘Leb Qamay’ on וַיָּקָם (קוּם, H6965), used here and in v. 20 in its technical legal sense ‘stood firm / passed irrevocably / was deeded over’ (cf. Lev 25:30; 27:19; Swete LXX ἔστη here and ἐκυρώθη, ‘was ratified,’ in v. 20). Notice בַּמַּכְפֵּלָה (‘in Machpelah,’ here the tract/district rather than solely the cave) לִפְנֵי מַמְרֵא (‘before / east of Mamre,’ H4471, recalling Abraham’s altar and theophany in 13:18; 18:1). The meticulous legal itemization of וְכָל־הָעֵץ (‘and every tree,’ collective singular H6086) within all its surrounding boundaries (גְּבֻלוֹ סָבִיב, H1366 + H5439) matches ancient Hittite and Mesopotamian land-sale tablets, which explicitly cataloged standing timber to prevent later boundary disputes. Verified Qumran witness: 1QGen (1Q1, DJD I, Herodian, c. 30 BCE–30 CE) preserves fragmentary portions of 23:17–19, aligning broadly with proto-MT."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "GEN-23-P2",
+      "is_poetry": false,
+      "analytical": "to Abraham for a purchased-possession, in [the] eyes [sight] of [the] sons of Heth, among all entering [the] gate of his city.",
+      "literary": "to Abraham as a purchased possession in the presence of the sons of Heth, before all who entered the gate of his city.",
+      "dynamic": "to Abraham as his own property, witnessed publicly by the Hittites and everyone who gathered at the city gate.",
+      "exegetical_note": "Completes the legal conveyance sentence begun in v. 17. Override automated OSHB homograph gloss H5869b (‘spring’) on לְעֵינֵי (H5869a, ‘in the eyes/sight of’). Noun לְמִקְנָה (‘as a purchased possession,’ H4736, from קָנָה ‘acquire’; Swete LXX εἰς κτῆσιν) seals Abraham’s uncontested freehold title, notarized publicly before בְנֵי־חֵת and בְּכֹל בָּאֵי שַׁעַר־עִירוֹ (‘all who entered the gate of his city,’ echoing v. 10). Extant in fragmentary form in 1QGen (1Q1, covering 23:17–19), aligning broadly with proto-MT."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "GEN-23-P2",
+      "is_poetry": false,
+      "analytical": "And after this Abraham buried Sarah his wife in [the] cave of [the] field of Machpelah, facing [east of] Mamre—that [is], Hebron—in [the] land of Canaan.",
+      "literary": "After this, Abraham buried his wife Sarah in the cave of the field of Machpelah, facing Mamre (that is, Hebron) in the land of Canaan.",
+      "dynamic": "Afterward Abraham buried his wife Sarah in the cave in the field of Machpelah, just east of Mamre—that is, Hebron—in the land of Canaan.",
+      "exegetical_note": "Override three automated OSHB glosses: ‘forasmuch as’ on כֵן in וְאַחֲרֵי־כֵן (H310 + H3651, ‘and afterward/after this’), ‘forasmuch as’ on עַל in עַל־פְּנֵי (H5921, ‘facing / east of’), and homograph H3667b (‘merchant; s’) on proper place-name כְּנָעַן (H3667a, ‘Canaan’). Strikingly, throughout the entire civic negotiation (vv. 3–15), Sarah was referred to strictly by the legal phrase ‘my/your dead’; now that the deed is sealed, the narrator tenderly restores her name and bond—שָׂרָה אִשְׁתּוֹ (‘Sarah his wife’). The geographic closing הִוא חֶבְרוֹן בְּאֶרֶץ כְּנָעַן (‘that is, Hebron, in the land of Canaan,’ echoing v. 2 in a deliberate inclusio) establishes Machpelah as the enduring patriarchal burial sanctuary where Abraham (25:9), Isaac, Rebekah, Leah (49:31), and Jacob (50:13) will all be laid to rest. Extant in fragmentary form in 1QGen (1Q1, covering 23:17–19), aligning broadly with proto-MT."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "GEN-23-P2",
+      "is_poetry": false,
+      "analytical": "Thus the field and the cave which [was] in it passed legally to Abraham for a possession of a burial-place from [the] sons of Heth.",
+      "literary": "Thus the field and the cave that was in it were deeded over to Abraham as a burial property by the sons of Heth.",
+      "dynamic": "In this way the field and the cave within it became Abraham’s legally guaranteed burial property, transferred from the Hittites.",
+      "exegetical_note": "Override automated OSHB Athbash gloss ‘Leb Qamay’ on וַיָּקָם (קוּם, H6965, ‘passed legally / stood confirmed’; Swete LXX ἐκυρώθη, ‘was legally ratified’). Resuming the conveyance verb of v. 17 and echoing verbatim Abraham’s opening petition לַאֲחֻזַּת־קָבֶר (‘as a burial property,’ v. 4), this closing legal seal frames the entire chapter in an airtight inclusio: Abraham began Genesis 23 as a landless sojourner (v. 4) and ends holding an unassailable, publicly ratified hereditary foothold inside Canaan—an earnest down payment of faith toward Yahweh’s full land promise (12:7; 15:18; 17:8; cf. Heb 11:13)."
+    }
+  ]
+}

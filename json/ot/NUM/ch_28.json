@@ -1,0 +1,320 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 28,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-28-P1",
+      "title": "The Daily Regular Burnt Offerings",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "NUM-28-P2",
+      "title": "The Sabbath Offerings",
+      "start_verse": 9,
+      "end_verse": 10
+    },
+    {
+      "id": "NUM-28-P3",
+      "title": "The Monthly New Moon Offerings",
+      "start_verse": 11,
+      "end_verse": 15
+    },
+    {
+      "id": "NUM-28-P4",
+      "title": "Passover and the Festival of Unleavened Bread",
+      "start_verse": 16,
+      "end_verse": 25
+    },
+    {
+      "id": "NUM-28-P5",
+      "title": "The Festival of Weeks (Day of Firstfruits)",
+      "start_verse": 26,
+      "end_verse": 31
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-28-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "WLC opens the first of five Masoretic paragraph breaks in Numbers 28 (vv. 1, 9, 11, 16, 26), launching the Torah’s comprehensive public sacrificial calendar (Num 28–29)—harmonized directly with the sacred-time calendar of Lev 23 and the grain/drink offering ratios of Num 15:1–16—on the eve of Israel’s entry into Canaan after the census (ch. 26) and Joshua’s investiture (ch. 27). CHAPTER AUDIT: Numbers 28 contains 31 prose verses (0 poetic verses), 348 WLC tokens, strictly 13× H3068 (יְהוָה at vv. 1, 3, 6, 7, 8, 11, 13, 15, 16, 19, 24, 26, 27), 0× H3069/H3050/H136/H430/H410, 0 Masoretic Ketiv/Qere pairs, 0 Pentateuchal Qere Perpetuum הִוא tokens, and 100% 1:1 Swete LXX verse alignment (31/31). VERIFIED JUDAEAN DESERT / QUMRAN DSS BOUNDS FOR NUMBERS 28: 4QNumᵇ (4Q27, DJD XII, pre-Samaritan) is strictly extant ONLY at 28:13–17 and 28:28–31 (completely lacunose at 28:1–12 and 28:18–27, including 28:7 and 28:27); all other biblical Qumran/Judaean Desert scrolls (4Q23, 4Q121, XHev/Se2, 1Q3, 2Q6–2Q9, 5/6Hev1a, Mur1) are completely lacunose across ch. 28. First of 13× H3068 tokens in ch. 28 (Swete LXX Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-28-P1",
+      "is_poetry": false,
+      "analytical": "“Command [the] sons of Israel, and you shall say to them, ‘My offering, my food [bread] for my food-offerings [gift-offerings], my soothing aroma, you shall keep [be careful] to bring-near to me at its appointed-time.’",
+      "literary": "“Command the people of Israel and tell them, ‘Take care to present to me at its appointed time my offering, my food for my food offerings, my pleasing aroma.’",
+      "dynamic": "“Command the Israelites and tell them, ‘Be careful to present to me at its appointed time my offering—my food for my food offerings, which is a pleasing aroma to me.’",
+      "exegetical_note": "OSHB OVERRIDE & CHARTER LOCK: Token 10 לְאִשַּׁי (אִשֶּׁה H801, ‘for my food offerings,’ 1st of 7× H801 in ch. 28) carries erroneous OSHB lemma אִשָּׁה and gloss ‘an offering made by fire’; locked strictly as ‘food offering’ (OAV ‘food-offering [gift-offering]’; Swete LXX καρπώματά μου) across Lev 1–27 and Num 15, 28–29. Programmatic opening of the entire two-chapter sacrificial code piles up four fronted first-person divine possessives before תִּשְׁמְרוּ לְהַקְרִיב לִי (‘you shall be careful/guard to present to me,’ locked שָׁמַר H8104 + קָרַב H7126): locked קָרְבָּנִי (‘my offering,’ H7133), לַחְמִי (‘my food,’ לֶחֶם H3899—anthropomorphic sanctuary-table idiom as in Lev 21:6, 8, 22; 22:25, never implying literal divine hunger, cf. Ps 50:12–13), לְאִשַּׁי (‘for my food offerings’), and רֵיחַ נִיחֹחִי (‘my soothing/pleasing aroma,’ H7381 + H5207; Swete LXX drops the 1cs suffix, reading εἰς ὀσμὴν εὐωδίας). Closes with singular locked בְּמוֹעֲדוֹ (‘at its appointed time,’ מוֹעֵד H4150, harmonized with Lev 23:2, 4; Swete LXX pluralizes to ἐν ταῖς ἑορταῖς μου ‘at my festivals’). (4Q27 is lacunose across vv. 1–12.)"
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-28-P1",
+      "is_poetry": false,
+      "analytical": "And you shall say to them, ‘This [is] the food-offering [gift-offering] which you shall bring-near to YHWH: male-lambs, sons of a year, unblemished [complete], two for the day, a continual burnt-offering.",
+      "literary": "And you shall say to them, ‘This is the food offering that you shall present to Yahweh: two unblemished male lambs a year old each day, as a regular burnt offering.",
+      "dynamic": "Also tell them, ‘This is the food offering you must present to Yahweh: two year-old male lambs without defect every day as a regular burnt offering.",
+      "exegetical_note": "Second of 13× H3068 (יְהוָה) occurrences in Numbers 28. OSHB OVERRIDE & CHARTER LOCK: Token 4 הָאִשֶּׁה (H801, glossed ‘an offering made by fire’ under wrong lemma אִשָּׁה; Swete LXX pluralizes to Ταῦτα τὰ καρπώματα) follows the CHARTER LOCK ‘food offering.’ Inaugurates the daily foundation of all Israelite worship—the עֹלָה תָמִיד (‘regular/continual burnt offering,’ locked עֹלָה H5930 + תָּמִיד H8548, harmonized with Exod 29:38–42)—requiring two yearling male lambs (כְּבָשִׂים בְּנֵי־שָׁנָה) that are locked תְּמִימִם (‘unblemished / without defect,’ H8549; Swete LXX ἀμώμους) every single day, to which all Sabbath, New Moon, and annual festival sacrifices are added."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-28-P1",
+      "is_poetry": false,
+      "analytical": "The one lamb you shall offer [make] in the morning, and the second lamb you shall offer [make] between the two-evenings [at twilight],",
+      "literary": "The one lamb you shall offer in the morning, and the second lamb you shall offer at twilight,",
+      "dynamic": "Offer the first lamb in the morning and the second lamb at twilight,",
+      "exegetical_note": "Harmonizes verbatim with Exod 29:39 and Lev 23:5: cultic 2ms Qal yiqtol תַּעֲשֶׂה (locked עָשָׂה H6213, ‘offer / prepare’) frames each day between בַבֹּקֶר (‘in the morning’) and the dual idiom בֵּין הָעַרְבָּיִם (‘between the two evenings’ = ‘at twilight,’ H996 + H6153; Swete LXX τὸ πρὸς ἑσπέραν ‘toward evening’). Note the classical Hebrew pattern הַכֶּבֶשׂ אֶחָד (anarthrous אֶחָד after an articular noun, as in Gen 42:19; Exod 29:39)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-28-P1",
+      "is_poetry": false,
+      "analytical": "and a tenth of the ephah of fine-flour for a grain-offering, mixed with beaten oil, a fourth of the hin.",
+      "literary": "with a tenth of an ephah of fine flour for a grain offering, mixed with a quarter of a hin of beaten oil.",
+      "dynamic": "together with a grain offering of a tenth of an ephah of fine flour mixed with a quarter of a hin of pressed olive oil.",
+      "exegetical_note": "OSHB OVERRIDE: Token 5 בְּלוּלָה (Qal passive participle fs of בָּלַל H1101, ‘mixed / blended’; Swete LXX ἀναπεποιημένην) prints erroneous homograph gloss ‘to give provender.’ Matches Exod 29:40 and Num 15:4 in dry and liquid measures: a tenth of an ephah (~2.2 liters) of סֹלֶת (‘fine flour,’ H5560) for a locked מִנְחָה (‘grain offering,’ H4503), blended with a quarter of a הִין (~0.9–1 liter, H1969) of premium שֶׁמֶן כָּתִית (‘beaten/cold-pressed olive oil,’ H8081 + H3795, matching Exod 27:20; 29:40). Swete LXX supplies an explicit verb καὶ ποιήσεις (‘and you shall prepare’) and omits כָּתִית (‘beaten’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-28-P1",
+      "is_poetry": false,
+      "analytical": "[It is a] continual burnt-offering which was made [ordained] at Mount Sinai, for a soothing aroma, a food-offering [gift-offering] to YHWH.",
+      "literary": "This is the regular burnt offering, established at Mount Sinai as a pleasing aroma, a food offering to Yahweh.",
+      "dynamic": "This is the regular burnt offering that was instituted at Mount Sinai as a food offering with a pleasing aroma to Yahweh.",
+      "exegetical_note": "Third of 13× H3068 (יְהוָה) occurrences in Numbers 28. OSHB OVERRIDE & CHARTER LOCK: Token 8 אִשֶּׁה (H801, glossed ‘an offering made by fire’ under wrong lemma אִשָּׁה; omitted in Swete LXX) follows the CHARTER LOCK ‘food offering.’ Qal passive participle הָעֲשֻׂיָה בְּהַר סִינַי (‘which was made/ordained at Mount Sinai,’ עָשָׂה H6213; Swete LXX ἡ γενομένη ἐν τῷ ὄρει Σεινά) links this Plains-of-Moab calendar directly back to the foundational daily-offering institution of Exod 29:38–42, uniting locked עֹלַת תָּמִיד (‘regular burnt offering’) and רֵיחַ נִיחֹחַ (‘soothing/pleasing aroma’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-28-P1",
+      "is_poetry": false,
+      "analytical": "And its drink-offering [libation] [shall be] a fourth of the hin for the one lamb; in the holy-place [sanctuary] pour-out a drink-offering [libation] of strong-drink to YHWH.",
+      "literary": "Its drink offering shall be a quarter of a hin for each lamb; in the sanctuary you shall pour out a drink offering of strong drink to Yahweh.",
+      "dynamic": "The accompanying drink offering must be a quarter of a hin for each lamb; pour out this drink offering of fermented drink to Yahweh in the sanctuary.",
+      "exegetical_note": "Fourth of 13× H3068 (יְהוָה) occurrences in Numbers 28. LEXICAL CRUX — נֶסֶךְ שֵׁכָר: Uniquely in all Torah sacrificial legislation, v. 7 designates the daily libation as שֵׁכָר (H7941, ‘strong drink / fermented beverage’—often barley beer, date/fruit wine, or potent aged wine; Swete LXX σίκερα), whereas Exod 29:40 and Num 28:14 specify יַיִן (‘grape wine’). Cognate Hiphil infinitive absolute functioning as imperative הַסֵּךְ (נָסַךְ H5258, ‘pour out’; Swete LXX finite σπείσεις) pairs with locked נֶסֶךְ (‘drink offering / libation,’ H5262) in בַּקֹּדֶשׁ (‘in the holy place / sacred sanctuary precincts,’ locked קֹדֶשׁ H6944, i.e., at the courtyard altar base—never on the golden incense altar inside the tent, expressly barred by Exod 30:9). (Note: 4Q27 is completely lacunose at v. 7.)"
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-28-P1",
+      "is_poetry": false,
+      "analytical": "And the second lamb you shall offer [make] between the two-evenings [at twilight]; like [the] grain-offering of the morning and like its drink-offering [libation] you shall offer [it], a food-offering [gift-offering] of a soothing aroma to YHWH.",
+      "literary": "And the second lamb you shall offer at twilight; like the grain offering of the morning and like its drink offering you shall offer it, as a food offering with a pleasing aroma to Yahweh.",
+      "dynamic": "Offer the second lamb at twilight, with the same grain offering and drink offering as in the morning, as a food offering with a pleasing aroma to Yahweh.",
+      "exegetical_note": "Fifth of 13× H3068 (יְהוָה) occurrences in Numbers 28. OSHB OVERRIDE & CHARTER LOCK: Token 11 אִשֵּׁה (H801, construct before רֵיחַ נִיחֹחַ, glossed ‘an offering made by fire’ under wrong lemma אִשָּׁה; omitted in Swete LXX) follows the CHARTER LOCK ‘food offering.’ Harmonizes directly with Exod 29:41 (where the suffix on נִסְכָּהּ is feminine, whereas here וּכְנִסְכּוֹ uses masculine suffix agreeing with the morning lamb/offering). Swete LXX shifts the second תַּעֲשֶׂה to plural ποιήσετε and reads genitive Κυρίου (‘of the Lord’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-28-P2",
+      "is_poetry": false,
+      "analytical": "And on [the] day of the Sabbath: two male-lambs, sons of a year, unblemished [complete], and two tenths [of an ephah] of fine-flour [as] a grain-offering, mixed with the oil, and its drink-offering [libation]—",
+      "literary": "On the Sabbath day: two unblemished male lambs a year old, and two-tenths of an ephah of fine flour for a grain offering, mixed with oil, and its drink offering—",
+      "dynamic": "On the Sabbath day, you must offer two year-old male lambs without defect, along with a grain offering of two-tenths of an ephah of fine flour mixed with olive oil, and its drink offering.",
+      "exegetical_note": "WLC opens the second Masoretic paragraph break of Numbers 28 (v. 9), prescribing the weekly Sabbath additional sacrifice (musaf; vv. 9–10), doubling the daily quota of lambs (2 additional lambs = 4 total on the Sabbath) while maintaining the exact 1/10-ephah-per-lamb grain ratio (שְׁנֵי עֶשְׂרֹנִים ‘two-tenths [of an ephah],’ H6241). OSHB OVERRIDE: Token 12 בְּלוּלָה (בָּלַל H1101, ‘mixed’) prints ‘to give provender.’ Harmonized with Lev 23:3 on locked שַׁבָּת (H7676, ‘Sabbath’). Swete LXX supplies an explicit verb προσάξετε (‘you shall present’) in this verbless Hebrew rubric."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-28-P2",
+      "is_poetry": false,
+      "analytical": "[this is the] burnt-offering of a Sabbath on its Sabbath, in-addition-to [upon] [the] burnt-offering of the continuity [regular burnt offering] and its drink-offering [libation].",
+      "literary": "this is the burnt offering of every Sabbath, in addition to the regular burnt offering and its drink offering.",
+      "dynamic": "This is the burnt offering for every Sabbath, in addition to the regular daily burnt offering and its drink offering.",
+      "exegetical_note": "OSHB OVERRIDE: Token 4 עַל (H5921, ‘in addition to / besides,’ the governing liturgical preposition of Num 28–29 confirming that festival sacrifices augment rather than replace the daily tamid; Swete LXX ἐπὶ) prints ‘forasmuch as.’ Idiomatic distributive phrase עֹלַת שַׁבַּת בְּשַׁבַּתּוֹ (‘burnt offering of a Sabbath in its Sabbath’ = ‘of every Sabbath’; Swete LXX pluralizes σαββάτων ἐν τοῖς σαββάτοις) recurs in calendar-parallel form for monthly offerings in v. 14 (חֹדֶשׁ בְּחָדְשׁוֹ). Notice feminine suffix in וְנִסְכָּהּ (‘and its drink offering’) agreeing with feminine עֹלַת הַתָּמִיד (contrast masculine וְנִסְכּוֹ in v. 9; Swete LXX levels to masculine αὐτοῦ)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-28-P3",
+      "is_poetry": false,
+      "analytical": "And at [the] beginnings of your months [new moons] you shall bring-near a burnt-offering to YHWH: two young-bulls, sons of [the] herd, and one ram, seven male-lambs, sons of a year, unblemished [complete];",
+      "literary": "At the beginnings of your months you shall present a burnt offering to Yahweh: two young bulls from the herd, one ram, and seven unblemished male lambs a year old;",
+      "dynamic": "At the beginning of each month you must present a burnt offering to Yahweh: two young bulls from the herd, one ram, and seven year-old male lambs without defect.",
+      "exegetical_note": "WLC opens the third Masoretic paragraph break of Numbers 28 (v. 11), setting forth the monthly New Moon offerings (vv. 11–15)—an observance signaled by silver trumpets in Num 10:10 (and celebrated in 1 Sam 20:5; 2 Kgs 4:23; Ps 81:3[4]; Isa 1:13) yet absent from the convocation calendar of Lev 23, making this passage its sole Torah sacrificial prescription. Sixth of 13× H3068 (יְהוָה) occurrences in ch. 28. TWO OSHB OVERRIDES: Token 1 וּבְרָאשֵׁי (רֹאשׁ H7218, ‘at the beginnings [of your months],’ paired with חֹדֶשׁ H2320 ‘new moon / month’; Swete LXX ἐν ταῖς νεομηνίαις ‘at the new moons’) prints ‘Rôsh’; token 10 וְאַיִל (H352, ‘and [one] ram’; Swete LXX κριὸν) prints erroneous homograph ‘leader; chief.’ Establishes the signature 2–1–7 festive burnt-offering quota (two bulls, one ram, seven yearling lambs) that also governs Unleavened Bread (v. 19) and Weeks (v. 27)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-28-P3",
+      "is_poetry": false,
+      "analytical": "and three tenths [of an ephah] of fine-flour [as] a grain-offering, mixed with the oil, for the one bull; and two tenths [of an ephah] of fine-flour [as] a grain-offering, mixed with the oil, for the one ram;",
+      "literary": "with three-tenths of an ephah of fine flour for a grain offering, mixed with oil, for each bull; and two-tenths of an ephah of fine flour for a grain offering, mixed with oil, for the one ram;",
+      "dynamic": "With each bull present a grain offering of three-tenths of an ephah of fine flour mixed with olive oil; with the ram present a grain offering of two-tenths of an ephah of fine flour mixed with olive oil;",
+      "exegetical_note": "THREE OSHB OVERRIDES: Both occurrences of בְּלוּלָה (#5, #13, בָּלַל H1101, ‘mixed’) print ‘to give provender’; token 15 לָאַיִל (אַיִל H352, ‘for the ram’) prints ‘leader; chief.’ Applies the graduated flour-and-oil scale of Num 15:4–9 (3/10 ephah per bull, 2/10 ephah per ram), where distributive לַפָּר הָאֶחָד (‘for the one bull’ = ‘for each bull’) governs both bulls of v. 11. (4Q27 remains lacunose through v. 12, resuming at v. 13.)"
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-28-P3",
+      "is_poetry": false,
+      "analytical": "and a tenth, a tenth [of an ephah] of fine-flour [as] a grain-offering, mixed with the oil, for the one lamb—a burnt-offering, a soothing aroma, a food-offering [gift-offering] to YHWH.",
+      "literary": "and a tenth of an ephah of fine flour for a grain offering, mixed with oil, for each lamb—a burnt offering with a pleasing aroma, a food offering to Yahweh.",
+      "dynamic": "and with each lamb present a grain offering of a tenth of an ephah of fine flour mixed with olive oil. This is a burnt offering with a pleasing aroma, a food offering to Yahweh.",
+      "exegetical_note": "Seventh of 13× H3068 (יְהוָה) occurrences in Numbers 28. TWO OSHB OVERRIDES & CHARTER LOCK: Token 5 בְּלוּלָה (בָּלַל H1101, ‘mixed’) prints ‘to give provender’; token 12 אִשֶּׁה (H801, glossed ‘an offering made by fire’ under wrong lemma אִשָּׁה; Swete LXX κάρπωμα) follows the CHARTER LOCK ‘food offering.’ Distributive reduplication וְעִשָּׂרֹן עִשָּׂרוֹן (‘a tenth, a tenth’ = ‘a tenth of an ephah each,’ H6241; simplified to single δέκατον in Swete LXX, which also renders עֹלָה as θυσίαν) applies the lamb-tier ratio to each of the seven lambs. VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII, pre-Samaritan) begins its first extant band in ch. 28 right here (28:13–17)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-28-P3",
+      "is_poetry": false,
+      "analytical": "And their drink-offerings [libations] shall be half of the hin for the bull, and a third of the hin for the ram, and a fourth of the hin for the lamb, of wine. This [is the] burnt-offering of a month in its month for [all] [the] months of the year.",
+      "literary": "Their drink offerings shall be half a hin of wine for a bull, a third of a hin for a ram, and a quarter of a hin for a lamb. This is the burnt offering of each month for all the months of the year.",
+      "dynamic": "Their accompanying drink offerings must be half a hin of wine for each bull, a third of a hin for the ram, and a quarter of a hin for each lamb. This is the monthly burnt offering for every month of the year.",
+      "exegetical_note": "OSHB OVERRIDE: Token 8 לָאַיִל (אַיִל H352, ‘for the ram’) prints ‘leader; chief.’ Completes the Num 15:5–10 libation scale (1/2 hin per bull, 1/3 hin per ram, 1/4 hin per lamb) and explicitly specifies pausal יָיִן (‘wine,’ H3196; Swete LXX οἴνου, contrasting with שֵׁכָר ‘strong/fermented drink’ at v. 7). Distributive closure זֹאת עֹלַת חֹדֶשׁ בְּחָדְשׁוֹ לְחָדְשֵׁי הַשָּׁנָה (‘burnt offering of a month in its month for the months of the year’) parallels the Sabbath formula of v. 10 verbatim. VERIFIED DSS: 4QNumᵇ (4Q27, 28:13–17)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-28-P3",
+      "is_poetry": false,
+      "analytical": "And one male-goat of [the] goats for a sin-offering [purification-offering] to YHWH, in-addition-to [upon] [the] burnt-offering of the continuity [regular burnt offering], shall be offered [made], with its drink-offering [libation].",
+      "literary": "Also one male goat for a sin offering to Yahweh shall be offered, in addition to the regular burnt offering and its drink offering.",
+      "dynamic": "In addition to the regular burnt offering and its drink offering, one male goat must be offered to Yahweh as a purification offering.",
+      "exegetical_note": "Eighth of 13× H3068 (יְהוָה) occurrences in Numbers 28. TWO CRITICAL OSHB OVERRIDES: Token 1 וּשְׂעִיר (שָׂעִיר H8163b, ‘male goat,’ clarified by עִזִּים ‘of the goats’; Swete LXX χίμαρον ἐξ αἰγῶν) prints erroneous homograph ‘satyr; demon’ (contrast H8163c at Lev 17:7); token 6 עַל (H5921, ‘in addition to’) prints ‘forasmuch as.’ Introduces the communal locked חַטָּאת (H2403, OAV ‘sin-offering [purification-offering],’ OLV ‘sin offering,’ ODV ‘purification offering,’ harmonized with Lev 23:19) that crowns every New Moon and annual festival in Num 28–29 (absent from daily and Sabbath offerings). Final וְנִסְכּוֹ (‘and its drink offering’) refers back to the regular burnt offering’s libation (since purification offerings carried no drink offerings under Num 15). VERIFIED DSS: 4QNumᵇ (4Q27)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-28-P4",
+      "is_poetry": false,
+      "analytical": "And in the first month, on [the] fourteenth day of the month, [is] Passover to YHWH.",
+      "literary": "In the first month, on the fourteenth day of the month, is Passover to Yahweh.",
+      "dynamic": "On the fourteenth day of the first month is Yahweh’s Passover.",
+      "exegetical_note": "WLC opens the fourth Masoretic paragraph break of Numbers 28 (v. 16), launching the spring festival cycle of Passover and Unleavened Bread (vv. 16–25), harmonized verbatim with Lev 23:5–8. Ninth of 13× H3068 (יְהוָה) occurrences in ch. 28. Locked פֶּסַח (H6453, ‘Passover’; Swete LXX πάσχα Κυρίου) falls on Nisan 14 (here omitting בֵּין הָעַרְבָּיִם ‘at twilight,’ explicit in Exod 12:6; Lev 23:5) and requires no additional national altar musaf because the Passover lamb was a household evening sacrifice (Exod 12). VERIFIED DSS: 4QNumᵇ (4Q27)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-28-P4",
+      "is_poetry": false,
+      "analytical": "And on [the] fifteenth day of this month [is] a pilgrim-festival [feast]; seven days unleavened-bread shall be eaten.",
+      "literary": "And on the fifteenth day of this month is a festival; for seven days unleavened bread shall be eaten.",
+      "dynamic": "The fifteenth day of that month is a festival; for seven days unleavened bread must be eaten.",
+      "exegetical_note": "Harmonized verbatim with Lev 23:6 on locked חַג (H2282, OAV ‘pilgrim-festival [feast],’ OLV/ODV ‘festival’; Swete LXX ἑορτή) and locked מַצָּה (H4682, ‘unleavened bread’; Swete LXX ἄζυμα). Grammatical note: collective feminine plural מַצּוֹת governs singular Niphal yiqtol יֵאָכֵל (‘shall be eaten,’ אָכַל H398; Swete LXX shifts to active 2mp ἔδεσθε ‘you shall eat,’ assimilating to Lev 23:6). VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) reaches the end of its first extant band in ch. 28 here (28:13–17; completely lacunose across vv. 18–27)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-28-P4",
+      "is_poetry": false,
+      "analytical": "On the first day [is] a sacred-convocation; any work of laborious-service you shall not do.",
+      "literary": "On the first day there shall be a holy convocation; you shall do no laborious work.",
+      "dynamic": "On the first day hold a sacred assembly, and you must do no ordinary work.",
+      "exegetical_note": "100% HARMONIZED WITH LEV 23:7: Pairs locked מִקְרָא־קֹדֶשׁ (H4744 + H6944, OAV ‘sacred-convocation,’ OLV ‘holy convocation,’ ODV ‘sacred assembly’; Swete LXX supplies ἔσται ὑμῖν ‘shall be to you’ matching v. 25) with the locked Tier 2 festival work prohibition כָּל־מְלֶאכֶת עֲבֹדָה לֹא תַעֲשׂוּ (מְלָאכָה H4399 + עֲבֹדָה H5656; OAV ‘any work of laborious-service,’ OLV ‘no laborious work,’ ODV ‘no ordinary work’; Swete LXX πᾶν ἔργον λατρευτὸν οὐ ποιήσετε), prohibiting regular occupational labor while permitting festival food preparation (Exod 12:16; contrasting with the Tier 1 total work ban כָּל־מְלָאכָה on the weekly Sabbath and Day of Atonement in Lev 23:3, 28–31; Num 29:7). (4Q27 is completely lacunose across vv. 18–27.)"
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-28-P4",
+      "is_poetry": false,
+      "analytical": "And you shall bring-near a food-offering [gift-offering], a burnt-offering to YHWH: two young-bulls, sons of [the] herd, and one ram, and seven male-lambs, sons of a year; unblemished [complete] they shall be for you.",
+      "literary": "You shall present a food offering, a burnt offering to Yahweh: two young bulls from the herd, one ram, and seven male lambs a year old; they shall be unblemished.",
+      "dynamic": "Present to Yahweh a food offering as a burnt offering: two young bulls from the herd, one ram, and seven year-old male lambs; make sure they are all without defect.",
+      "exegetical_note": "Tenth of 13× H3068 (יְהוָה) occurrences in Numbers 28. TWO OSHB OVERRIDES & CHARTER LOCK: Token 2 אִשֶּׁה (H801, glossed ‘an offering made by fire’ under wrong lemma אִשָּׁה; Swete LXX reverses word order to ὁλοκαυτώματα καρπώματα) follows the CHARTER LOCK ‘food offering’; token 9 וְאַיִל (H352, ‘and [one] ram’) prints ‘leader; chief.’ Supplies the exact sacrificial quota summarized generally in Lev 23:8 as ‘a food offering to Yahweh for seven days’—identical to the New Moon 2–1–7 quota (v. 11), offered daily across all seven days (v. 24 = 14 bulls, 7 rams, 49 lambs), with emphatic closing assurance תְּמִימִם יִהְיוּ לָכֶם (locked תָּמִים H8549, ‘unblemished / without defect’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-28-P4",
+      "is_poetry": false,
+      "analytical": "And their grain-offering [shall be] fine-flour mixed with the oil: three tenths [of an ephah] for the bull, and two tenths [of an ephah] for the ram you shall offer [make];",
+      "literary": "And their grain offering shall be of fine flour mixed with oil: three-tenths of an ephah you shall offer for a bull, and two-tenths of an ephah for a ram;",
+      "dynamic": "Along with them, offer a grain offering of fine flour mixed with olive oil: three-tenths of an ephah for each bull and two-tenths of an ephah for the ram;",
+      "exegetical_note": "TWO OSHB OVERRIDES: Token 3 בְּלוּלָה (בָּלַל H1101, ‘mixed’) prints ‘to give provender’; token 10 לָאַיִל (אַיִל H352, ‘for the ram’) prints ‘leader; chief.’ Restates the standard bull (3/10 ephah) and ram (2/10 ephah) flour accompaniments of v. 12 with active 2mp תַּעֲשׂוּ (‘you shall offer/prepare’; omitted in Swete LXX, which adds τῷ ἑνί ‘each’ after both bull and ram)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-28-P4",
+      "is_poetry": false,
+      "analytical": "a tenth, a tenth [of an ephah] you shall offer [make] for the one lamb, for the seven lambs;",
+      "literary": "a tenth of an ephah you shall offer for each of the seven lambs;",
+      "dynamic": "and offer a tenth of an ephah for each of the seven lambs.",
+      "exegetical_note": "Distributive reduplication עִשָּׂרוֹן עִשָּׂרוֹן (‘a tenth, a tenth’ = ‘a tenth of an ephah each,’ H6241; Swete LXX δέκατον δέκατον) shifts briefly from 2mp תַּעֲשׂוּ (v. 20) to 2ms תַּעֲשֶׂה (‘you [sg.] shall offer,’ mirrored by Swete LXX ποιήσεις), assigning 1/10 ephah to each of the seven yearling lambs."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-28-P4",
+      "is_poetry": false,
+      "analytical": "and one male-goat of a sin-offering [purification-offering], to make-atonement for you.",
+      "literary": "also one male goat for a sin offering, to make atonement for you.",
+      "dynamic": "You must also offer one male goat as a purification offering to make atonement for you.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: Token 1 וּשְׂעִיר (שָׂעִיר H8163b, ‘male goat’) prints erroneous homograph ‘satyr; demon’; token 5 עֲלֵיכֶם (עַל H5921, ‘for you / on your behalf’) prints ‘forasmuch as.’ Abbreviated construct שְׂעִיר חַטָּאת (‘male goat of a sin/purification offering,’ locked חַטָּאת H2403; Swete LXX expands to χίμαρον ἐξ αἰγῶν ἕνα περὶ ἁμαρτίας harmonizing with vv. 15, 30) explicitly states its redemptive purpose via Piel infinitive construct לְכַפֵּר עֲלֵיכֶם (locked כָּפַר H3722, ‘to make atonement for you’; Swete LXX ἐξιλάσασθαι περὶ ὑμῶν)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NUM-28-P4",
+      "is_poetry": false,
+      "analytical": "Besides [the] burnt-offering of the morning, which [is] for [the] burnt-offering of the continuity [regular burnt offering], you shall offer [make] these.",
+      "literary": "You shall offer these in addition to the burnt offering of the morning, which is for a regular burnt offering.",
+      "dynamic": "Offer these in addition to the morning burnt offering that is part of the regular daily burnt offering.",
+      "exegetical_note": "Compound preposition מִלְּבַד (‘besides / in addition to,’ בַּד H905, harmonized with Lev 23:38; Swete LXX πλὴν, which omits the closing verb phrase תַּעֲשׂוּ אֶת־אֵלֶּה) specifies the exact liturgical order: the daily morning tamid (v. 4) is offered first, and all festival sacrifices stand strictly in addition to it."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "NUM-28-P4",
+      "is_poetry": false,
+      "analytical": "Like these you shall offer [make] each day, seven days, [as] food [bread] of a food-offering [gift-offering] of a soothing aroma to YHWH; in-addition-to [upon] [the] burnt-offering of the continuity [regular burnt offering] it shall be offered [made], with its drink-offering [libation].",
+      "literary": "In this way you shall offer each day, for seven days, the food of the food offering with a pleasing aroma to Yahweh; it shall be offered in addition to the regular burnt offering and its drink offering.",
+      "dynamic": "Offer these same sacrifices every day for seven days as a food offering with a pleasing aroma to Yahweh. This must be offered in addition to the regular burnt offering and its drink offering.",
+      "exegetical_note": "Eleventh of 13× H3068 (יְהוָה) occurrences in Numbers 28. TWO OSHB OVERRIDES & CHARTER LOCK: Token 7 אִשֵּׁה (H801, glossed ‘an offering made by fire’ under wrong lemma אִשָּׁה; Swete LXX κάρπωμα) follows the CHARTER LOCK ‘food offering’; token 11 עַל (H5921, ‘in addition to’) prints ‘forasmuch as.’ Distinctively pairs לֶחֶם (‘food / bread,’ H3899) directly in construct with אִשֵּׁה (לֶחֶם אִשֵּׁה ‘food of the food offering,’ echoing v. 2 לַחְמִי לְאִשַּׁי and Lev 3:11, 16; Swete LXX δῶρον κάρπωμα ‘a gift, a food offering’). Note plene orthography עוֹלַת (with vav, vs. defective עֹלַת in vv. 6, 10, 14, 15, 23, 31) and Swete LXX active 2ms ποιήσεις for Niphal יֵעָשֶׂה."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "NUM-28-P4",
+      "is_poetry": false,
+      "analytical": "And on the seventh day a sacred-convocation shall be for you; any work of laborious-service you shall not do.",
+      "literary": "And on the seventh day you shall have a holy convocation; you shall do no laborious work.",
+      "dynamic": "On the seventh day hold a sacred assembly, and you must do no ordinary work.",
+      "exegetical_note": "100% HARMONIZED WITH LEV 23:8: Closes the seven-day Festival of Unleavened Bread (Nisan 21) with a symmetrical bookend mirroring Day 1 (v. 18)—locked מִקְרָא־קֹדֶשׁ (‘holy convocation / sacred assembly’) and the locked Tier 2 festival work prohibition כָּל־מְלֶאכֶת עֲבֹדָה לֹא תַעֲשׂוּ (‘no laborious/ordinary work’; Swete LXX appends ἐν αὐτῇ ‘on it’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "NUM-28-P5",
+      "is_poetry": false,
+      "analytical": "And on [the] day of the firstfruits, when you bring-near a new grain-offering to YHWH at your Weeks [Festival of Weeks], a sacred-convocation shall be for you; any work of laborious-service you shall not do.",
+      "literary": "On the day of the firstfruits, when you present a new grain offering to Yahweh at your Festival of Weeks, you shall have a holy convocation; you shall do no laborious work.",
+      "dynamic": "On the day of firstfruits, when you present an offering of new grain to Yahweh during your Festival of Weeks, hold a sacred assembly and do no ordinary work.",
+      "exegetical_note": "WLC opens the fifth and final Masoretic paragraph break of Numbers 28 (v. 26), prescribing the early-summer wheat-harvest festival (vv. 26–31), harmonized directly with Lev 23:15–21. Twelfth of 13× H3068 (יְהוָה) occurrences in ch. 28. Unites two canonical titles for this feast: יוֹם הַבִּכּוּרִים (‘the day of the firstfruits,’ בִּכּוּרִים H1061, echoing Exod 23:16; 34:22; Swete LXX τῇ ἡμέρᾳ τῶν νέων ‘the day of the new [produce]’) and בְּשָׁבֻעֹתֵיכֶם (‘at your Weeks / Festival of Weeks,’ שָׁבוּעַ H7620, referring to the seven-week / fifty-day countdown from the barley sheaf in Lev 23:15–16 and Deut 16:9–10—later Pentecost), centered on bringing locked מִנְחָה חֲדָשָׁה (‘a new grain offering,’ verbatim match to Lev 23:16) under a locked מִקְרָא־קֹדֶשׁ (‘holy convocation / sacred assembly’) and Tier 2 work prohibition (כָּל־מְלֶאכֶת עֲבֹדָה, matching Lev 23:21)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "NUM-28-P5",
+      "is_poetry": false,
+      "analytical": "And you shall bring-near a burnt-offering for a soothing aroma to YHWH: two young-bulls, sons of [the] herd, one ram, seven male-lambs, sons of a year;",
+      "literary": "You shall present a burnt offering as a pleasing aroma to Yahweh: two young bulls from the herd, one ram, and seven male lambs a year old;",
+      "dynamic": "Present a burnt offering as a pleasing aroma to Yahweh: two young bulls from the herd, one ram, and seven year-old male lambs,",
+      "exegetical_note": "Thirteenth and final H3068 (יְהוָה) occurrence in Numbers 28. OSHB OVERRIDE: Token 10 אַיִל (H352, ‘ram’) prints erroneous homograph ‘leader; chief.’ IMPORTANT NUM 28:27 vs. LEV 23:18–19 QUOTA DIFFERENCE: Masoretic Num 28:27 prescribes two young bulls, one ram, and seven yearling lambs (the standard 2–1–7 festival musaf matching vv. 11, 19; confirmed identically by Swete LXX, which appends ἀμώμους ‘unblemished’ from v. 31), whereas Masoretic Lev 23:18–19 prescribes one young bull, two rams, and seven yearling lambs (plus two yearling peace-offering lambs) alongside the two leavened firstfruits wave-loaves (both passages add one male goat for a sin/purification offering, Num 28:30 / Lev 23:19). All tiers translate MT Num 28:27 faithfully without harmonizing away the text; classical Jewish tradition (b. Menahot 45b) treated Lev 23:18 as the special accompaniment to the two loaves offered in addition to the Num 28:27 festival musaf, while modern scholarship notes the faithful preservation of two distinct priestly calendars. (Note: 4Q27 is completely lacunose at v. 27, resuming at v. 28.)"
+    },
+    {
+      "verse": 28,
+      "pericope_id": "NUM-28-P5",
+      "is_poetry": false,
+      "analytical": "and their grain-offering [shall be] fine-flour mixed with the oil: three tenths [of an ephah] for the one bull, two tenths [of an ephah] for the one ram,",
+      "literary": "and their grain offering of fine flour mixed with oil: three-tenths of an ephah for each bull, two-tenths of an ephah for the one ram,",
+      "dynamic": "along with their grain offering of fine flour mixed with olive oil: three-tenths of an ephah for each bull, two-tenths of an ephah for the ram,",
+      "exegetical_note": "TWO OSHB OVERRIDES: Token 3 בְּלוּלָה (בָּלַל H1101, ‘mixed’) prints ‘to give provender’; token 11 לָאַיִל (אַיִל H352, ‘for the ram’) prints ‘leader; chief.’ Applies the standard Num 15:6–9 / 28:12 grain-offering measures to the bulls and ram of v. 27. VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII, pre-Samaritan) resumes its second extant band in ch. 28 right here (28:28–31)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "NUM-28-P5",
+      "is_poetry": false,
+      "analytical": "a tenth, a tenth [of an ephah] for the one lamb, for the seven lambs;",
+      "literary": "and a tenth of an ephah for each of the seven lambs;",
+      "dynamic": "and a tenth of an ephah for each of the seven lambs.",
+      "exegetical_note": "Concise distributive reduplication עִשָּׂרוֹן עִשָּׂרוֹן (‘a tenth, a tenth’ = ‘a tenth of an ephah each,’ H6241; Swete LXX δέκατον δέκατον) assigns the standard 1/10-ephah lamb accompaniment to each of the seven lambs of v. 27 (matching vv. 13, 21). VERIFIED DSS: 4QNumᵇ (4Q27, 28:28–31)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "NUM-28-P5",
+      "is_poetry": false,
+      "analytical": "one male-goat of [the] goats, to make-atonement for you.",
+      "literary": "also one male goat, to make atonement for you.",
+      "dynamic": "Include one male goat to make atonement for you.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: Token 1 שְׂעִיר (שָׂעִיר H8163b, ‘male goat,’ specified by עִזִּים ‘of the goats’) prints erroneous homograph ‘satyr; demon’; token 5 עֲלֵיכֶם (עַל H5921, ‘for you / on your behalf’) prints ‘forasmuch as.’ TEXT-CRITICAL NOTE: MT omits the explicit label לְחַטָּאת (‘for a sin/purification offering’) here, relying on the parallel pattern of vv. 15 and 22 and the Piel infinitive לְכַפֵּר עֲלֵיכֶם (locked כָּפַר H3722, ‘to make atonement for you’), whereas Swete LXX harmonizes explicitly by adding περὶ ἁμαρτίας (‘for a sin offering’; compare Lev 23:19). All three tiers follow MT faithfully without importing the absent noun. VERIFIED DSS: 4QNumᵇ (4Q27)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "NUM-28-P5",
+      "is_poetry": false,
+      "analytical": "Besides [the] burnt-offering of the continuity [regular burnt offering] and its grain-offering you shall offer [them]—unblemished [complete] they shall be for you—together-with their drink-offerings [libations].’”",
+      "literary": "You shall offer them in addition to the regular burnt offering and its grain offering—they shall be unblemished—together with their drink offerings.’”",
+      "dynamic": "Offer all of these in addition to the regular burnt offering and its grain offering, together with their drink offerings, and make sure the animals are without defect.’”",
+      "exegetical_note": "Seals the Festival of Weeks rubric and closes the quotation marks of chapter 28 cleanly (note that Yahweh’s continuous liturgical speech proceeds immediately without a new speech heading into the seventh-month autumn festivals of Num 29:1–39, closing at the narrative compliance colophon of MT 30:1 [Eng 29:40]). Masculine suffix in וּמִנְחָתוֹ (‘and its grain offering’) agrees with masculine הַתָּמִיד (‘the regular offering’); parenthetical clause תְּמִימִם יִהְיוּ־לָכֶם (locked תָּמִים H8549, ‘unblemished / without defect,’ matching v. 19) governs all the sacrificial animals of vv. 27 and 30, while final וְנִסְכֵּיהֶם (‘and their drink offerings,’ locked נֶסֶךְ H5262) supplies the standard wine libations (v. 14) not itemized separately in vv. 27–30. Swete LXX adds dative μοι (‘to me’: ποιήσετέ μοι) and pluralizes τὴν θυσίαν αὐτῶν (‘their grain offering’). VERIFIED DSS: 4QNumᵇ (4Q27) reaches the end of its extant band in ch. 28 here (28:28–31)."
+    }
+  ]
+}

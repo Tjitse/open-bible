@@ -1,0 +1,236 @@
+{
+  "book_code": "1SA",
+  "book_name": "1 Samuel",
+  "chapter": 24,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1SA-24-P1",
+      "title": "David Spares Saul in the Cave at En-gedi",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "1SA-24-P2",
+      "title": "David Confronts Saul Outside the Cave",
+      "start_verse": 9,
+      "end_verse": 16
+    },
+    {
+      "id": "1SA-24-P3",
+      "title": "Saul Confesses David’s Righteousness and Future Kingship",
+      "start_verse": 17,
+      "end_verse": 23
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1SA-24-P1",
+      "is_poetry": false,
+      "analytical": "And David went-up from there, and he dwelt in [the] strongholds of En-gedi.",
+      "literary": "And David went up from there and stayed in the strongholds of En-gedi.",
+      "dynamic": "David left that place and moved up to live in the rocky strongholds of En-gedi.",
+      "exegetical_note": "VERSIFICATION NOTE (MT 24:1 = English 23:29; MT 24:2–23 = English 24:1–22): Both WLC/MT and Swete LXX (Codex Vaticanus [B]) agree 1:1 in placing David’s move to En-gedi as ch. 24:1 (whereas traditional English Bibles attach this verse as 23:29 and shift every subsequent verse of ch. 24 down by one). CHAPTER 24 AUDIT & VERIFIED QUMRAN BOUNDS: 23 strictly prose verses (0 poetic verses, 0 line breaks—including the ancient proverb in 24:14), 373 WLC tokens, strictly 12× H3068 (יְהוָה: vv. 5, 7[×3], 11[×2], 13[×2], 16, 19, 20, 22; YHWH in OAV, Yahweh in OLV/ODV), 0× H430, 3 Masoretic Ketiv/Qere verses / 3 pairs (vv. 5, 9, 19), 3 pausal 2ms tokens mis-tagged Sp2fs in OSHB (vv. 12, 13, 14), 6 WLC paragraph starts (vv. 1, 3, 7, 9, 10, 17), and 23/23 Swete LXX (B) alignment. STRICT DSS BOUNDS: Only 4QSamᵃ (4Q51, DJD XVII) survives in ch. 24, strictly at vv. 3–5, 8–10, and 14–23 (absent from vv. 1–2, 6–7, 11–13). En-gedi (עֵין־גֶּדִי, ‘Spring of the Kid,’ H5872) is a lush oasis flanked by steep limestone cliffs and caves on the western shore of the Dead Sea; Swete LXX (B) renders מְצָדוֹת (‘mountain fastnesses / strongholds,’ H4679) as ἐν τοῖς στενοῖς (‘in the narrow defiles’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1SA-24-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when Saul returned from after [pursuing] [the] Philistines, that they told to him, saying, “Behold, David [is] in [the] wilderness of En-gedi.”",
+      "literary": "Now when Saul returned from pursuing the Philistines, it was reported to him, “Behold, David is in the wilderness of En-gedi.”",
+      "dynamic": "As soon as Saul returned from chasing back the Philistines, messengers told him, “David is hiding in the wilderness of En-gedi.”",
+      "exegetical_note": "English 24:1. Resumes directly from 23:27–28, where a Philistine raid forced Saul to break off his pursuit of David at the Rock of Escape. Impersonal plural Hiphil וַיַּגִּדוּ (‘and they reported,’ נָגַד H5046) functions idiomatically like a passive (reflected in Swete LXX [B] passive ἀπηγγέλη ‘it was reported’). Strictly overrides the automated OSHB gloss trap ‘mouth’ on בְּמִדְבַּר (מִדְבָּר H4057, ‘wilderness’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1SA-24-P1",
+      "is_poetry": false,
+      "analytical": "And Saul took three thousand chosen men from all Israel, and he went to seek David and his men upon [the] face of [the] Crags of the Wild-Goats.",
+      "literary": "So Saul took three thousand chosen men out of all Israel and went to search for David and his men across the face of the Crags of the Wild Goats.",
+      "dynamic": "So Saul selected three thousand elite fighters from all Israel and set out to hunt down David and his men near the Wild Goat Crags.",
+      "exegetical_note": "WLC paragraph start (English 24:2). Opens the first extant band of 4QSamᵃ (4Q51, DJD XVII: 24:3–5). Saul’s standing force of three thousand picked warriors (אִישׁ בָּחוּר, collective singular with passive participle of בָּחַר H977; cf. 13:2; 26:2) outnumbers David’s six hundred five to one. Topographic landmark עַל־פְּנֵי צוּרֵי הַיְּעֵלִים (‘over against / in front of the Crags of the Wild Goats [ibexes],’ צוּר H6697 + יָעֵל H3277; Swete LXX [B] transliterates corruptly as Ἐδδαιέμ) evokes the steep cliffs above En-gedi where Nubian ibexes still climb. Overrides automated OSHB gloss ‘forasmuch as’ on עַל (H5921)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1SA-24-P1",
+      "is_poetry": false,
+      "analytical": "And he came to [the] sheepfolds beside the road, and there [was] a cave; and Saul went-in to cover his feet, while David and his men [were] sitting in [the] recesses of the cave.",
+      "literary": "He came to the sheepfolds along the road, where there was a cave, and Saul went inside to cover his feet. Now David and his men were sitting in the deep recesses of the cave.",
+      "dynamic": "Along the road he came to some stone sheepfolds where there was a cave, and Saul went inside to relieve himself. Meanwhile, David and his men were sitting far back in the shadows of that very cave.",
+      "exegetical_note": "English 24:3; extant in 4QSamᵃ (4Q51, DJD XVII: 24:3–5). HEBREW EUPHEMISM: Hiphil infinitive לְהָסֵךְ אֶת־רַגְלָיו (סָכַךְ H5526 + רֶגֶל H7272, literally ‘to cover his feet,’ cf. Judg 3:24) is classical Hebrew decorous idiom for defecating or relieving oneself, referring to the outer robe draping down over the feet while squatting. OAV and OLV preserve the concrete Hebrew idiom (‘cover his feet’), while ODV renders naturally (‘relieve himself’). Swete LXX (B) uses its own polite euphemism παρασκευάσασθαι (‘to attend to his needs / prepare himself’). Dual construct בְּיַרְכְּתֵי הַמְּעָרָה (‘in the innermost flanks/recesses of the cave,’ יְרֵכָה H3411) paired with circumstantial participle יֹשְׁבִים captures the dramatic irony: Saul walks blindly from bright desert sunlight into the dark interior where David’s eyes are already adjusted. Overrides automated gloss ‘forasmuch as’ on עַל (H5921)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1SA-24-P1",
+      "is_poetry": false,
+      "analytical": "And [the] men of David said to him, “Behold the day of which YHWH spoke to you, ‘Behold, I am giving your enemy into your hand, and you shall do to him as it is-good in your eyes.’” Then David arose and cut-off the corner [hem] of the robe that [belonged] to Saul stealthily.",
+      "literary": "Then David’s men said to him, “This very day is the one about which Yahweh spoke to you: ‘Look, I am handing your enemy over to you; deal with him as seems good in your sight.’” Then David rose and quietly severed the corner of Saul’s robe.",
+      "dynamic": "David’s men urged him, “This is the very day Yahweh spoke of when he said, ‘I am handing your enemy over to you so you can do to him whatever you see fit.’” So David crept forward and quietly sliced off the edge of Saul’s robe.",
+      "exegetical_note": "English 24:4; closes the first extant band of 4QSamᵃ (4Q51, DJD XVII: 24:3–5). Contains H3068 #1 of 12 in ch. 24 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). MASORETIC KETIV/QERE: Ketiv writes plural איביך (‘your enemies’), whereas Qere reads singular אֹיִבְךָ (‘your enemy,’ matching Swete LXX [B] τὸν ἐχθρόν σου and the singular resumptive pronoun לּוֹ ‘to him’ that follows); primary tiers follow Qere. No earlier canonical narrative records this exact oracle—David’s men may be interpreting a general promise of deliverance as divine license to assassinate Saul. Cutting כְּנַף־הַמְּעִיל (‘the wing/hem of the robe,’ כָּנָף H3671 + מְעִיל H4598) בַּלָּט (‘in secret / stealthily,’ H3909, cf. Judg 4:21; Ruth 3:7) carries loaded royal symbolism: just as tearing Samuel’s robe signified Yahweh tearing the kingdom from Saul (15:27–28), severing the royal hem symbolizes stripping Saul’s kingship. Overrides automated OSHB gloss traps on בְּעֵינֶיךָ (H5869, ‘your eyes,’ not ‘spring’) and וַיָּקָם (H6965, ‘arose,’ not ‘Leb Qamay’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1SA-24-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass afterward that [the] heart of David struck him, because he had cut-off the corner [hem] that [belonged] to Saul.",
+      "literary": "Yet afterward David’s heart struck him with remorse because he had cut off the corner of Saul’s robe.",
+      "dynamic": "Immediately afterward, however, David’s conscience stung him deeply for having cut off the corner of Saul’s robe.",
+      "exegetical_note": "English 24:5 (4QSamᵃ has a lacuna across vv. 6–7). Vivid Hebrew idiom וַיַּךְ לֵב־דָּוִד אֹתוֹ (Hiphil wayyiqtol of נָכָה H5221 + לֵב H3820, literally ‘and David’s heart struck him,’ recurring at 2 Sam 24:10) depicts sharp internal pangs of conscience: even symbolic assault upon the royal garment feels like an encroachment against Yahweh’s sovereign prerogative. Note anarthrous כָּנָף (‘corner/hem,’ H3671; Swete LXX [B] expands to τὸ πτερύγιον τῆς διπλοίδος αὐτοῦ ‘the edge of his robe’). Overrides automated OSHB gloss traps ‘forasmuch as’ on כֵן (H3651) and עַל (H5921)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1SA-24-P1",
+      "is_poetry": false,
+      "analytical": "And he said to his men, “Far-be-it from me before YHWH that I should do this thing to my lord, to [the] anointed-one of YHWH, to stretch-out my hand against him, for [the] anointed-one of YHWH [is] he!”",
+      "literary": "He said to his men, “Before Yahweh, far be it from me to commit this deed against my lord, Yahweh’s anointed, by extending my hand against him! For Yahweh’s anointed is he.”",
+      "dynamic": "He told his men, “May Yahweh keep me from ever doing that to my master, Yahweh’s anointed one, or raising a hand against him—he himself is Yahweh’s anointed one!”",
+      "exegetical_note": "WLC paragraph start (English 24:6; 4QSamᵃ absent). Contains H3068 #2, #3, and #4 of 12 in ch. 24 (3× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). LOCKED THEOLOGICAL FORMULA: Twice in this single verse David invokes מְשִׁיחַ יְהוָה (locked מָשִׁיחַ H4899, ‘anointed one of Yahweh / Yahweh’s anointed’; Swete LXX [B] χριστὸς Κυρίου, which notably omits MT לַאדֹנִי ‘to my lord’). Oath-interjection חָלִילָה לִּי מֵיהוָה (H2486, literally ‘to profaneness to me from Yahweh!’ = ‘Yahweh forbid!’) followed by conditional אִם expresses absolute moral revulsion. David’s refusal to seize the throne by violence defines his royal ethic throughout 1–2 Samuel (cf. 26:9, 11, 23; 2 Sam 1:14–16)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1SA-24-P1",
+      "is_poetry": false,
+      "analytical": "And David tore-apart [checked] his men with the words, and he did not permit them to rise-up against Saul; and Saul rose-up from the cave and went on the road.",
+      "literary": "So David sharply restrained his men with these words and did not permit them to rise against Saul. Then Saul got up from the cave and went on his way.",
+      "dynamic": "With those words David firmly held his men back and would not let them attack Saul. Saul then left the cave and continued along the road.",
+      "exegetical_note": "English 24:7; opens the second extant band of 4QSamᵃ (4Q51, DJD XVII: 24:8–10). Striking Piel verb וַיְשַׁסַּע (שָׁסַע H8156, ordinarily ‘cleave/tear apart,’ e.g., Lev 1:17; Judg 14:6) is used uniquely in a metaphorical sense here: David verbally ‘ripped into’ or forcefully broke up his eager warriors’ momentum so they could not rush Saul (Swete LXX [B] softens to ἔπεισεν ‘persuaded’ and explicitly supplies θῦσαι ‘to slay’ after ‘rise up’). Idiom לֹא נְתָנָם (נָתַן H5414 + infinitive) means ‘did not allow/permit them.’ Overrides automated OSHB gloss trap ‘Leb Qamay’ twice on קוּם (H6965)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1SA-24-P2",
+      "is_poetry": false,
+      "analytical": "And David rose-up afterward and went-out from the cave, and he called after Saul, saying, “My lord the king!” And Saul looked behind him, and David bowed-down [with his] face to-the-ground and prostrated-himself.",
+      "literary": "Afterward David also rose, stepped out of the cave, and called after Saul, saying, “My lord the king!” When Saul looked back behind him, David bowed with his face to the ground and paid homage.",
+      "dynamic": "Afterward David stepped out of the cave and called after Saul, “My lord the king!” When Saul turned to look back, David bowed low with his face to the ground in deep respect.",
+      "exegetical_note": "WLC paragraph start (English 24:8); extant in 4QSamᵃ (4Q51, DJD XVII: 24:8–10). MASORETIC KETIV/QERE: Ketiv writes המערה (‘the cave,’ omitting preposition מִן), whereas Qere reads מֵהַמְּעָרָה (‘out of / from the cave,’ agreeing with Swete LXX [B] ἐκ τοῦ σπηλαίου); primary tiers follow Qere. Courtly address אֲדֹנִי הַמֶּלֶךְ (‘my lord the king,’ H113 + locked מֶלֶךְ H4428) and the full prostration pair וַיִּקֹּד ... אַפַּיִם אַרְצָה וַיִּשְׁתָּחוּ (קָדַד H6915 + אַפַּיִם H639 dual ‘nostrils/face’ + directional אֶרֶץ H776 + Hithpael/Hishtaphel שָׁחָה H7812) publicly enact David’s loyalty as Saul’s faithful subject. Overrides automated gloss traps on וַיָּקָם (H6965, ‘rose up’) and כֵן (H3651, ‘thus/afterward’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1SA-24-P2",
+      "is_poetry": false,
+      "analytical": "And David said to Saul, “Why do you listen-to [the] words of humankind [people], saying, ‘Behold, David [is] seeking your harm [evil]’?",
+      "literary": "And David said to Saul, “Why do you listen to the words of men who say, ‘Look, David seeks your harm’?",
+      "dynamic": "Then David called out to Saul, “Why do you listen to people who tell you, ‘David is out to harm you’?",
+      "exegetical_note": "WLC paragraph start (English 24:9); closes the second extant band of 4QSamᵃ (4Q51, DJD XVII: 24:8–10). Diplomatic tact marks David’s opening question: rather than directly accusing Saul of paranoid malice, David blames malicious courtiers—דִּבְרֵי אָדָם (‘words of people/men,’ locked אָדָם H120 + דָּבָר H1697; Swete LXX [B] renders τοῦ λαοῦ ‘of the people’ and replaces רָעָתֶךָ ‘your harm/evil,’ H7451, with τὴν ψυχήν σου ‘your life’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1SA-24-P2",
+      "is_poetry": false,
+      "analytical": "Behold, this day your eyes have seen that which YHWH gave you today into my hand in the cave, and [someone] spoke to kill you, yet [my eye] had-compassion upon you, and I said, ‘I will not stretch-out my hand against my lord, for [the] anointed-one of YHWH [is] he.’",
+      "literary": "Look! With your own eyes you see this day that Yahweh surrendered you into my grasp inside the cave. One spoke of killing you, yet I had pity on you and answered, ‘I will not extend my hand against my lord, since he himself is Yahweh’s anointed.’",
+      "dynamic": "Today you can see for yourself that Yahweh put you straight into my hands inside that cave. Someone urged me to kill you, yet I chose to spare your life. I said, ‘I refuse to lift a hand against my master—he himself is Yahweh’s anointed one.’",
+      "exegetical_note": "English 24:10 (4QSamᵃ has a lacuna across vv. 11–13). Contains H3068 #5 and #6 of 12 in ch. 24 (2× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV), including locked מְשִׁיחַ יְהוָה (H4899, ‘Yahweh’s anointed’). SYNTACTIC & TEXTUAL CRUX: MT reads tersely וְאָמַר לַהֲרָגֲךָ וַתָּחָס עָלֶיךָ—literally ‘and [one] said to kill you, and [she, i.e., my eye/soul] had compassion upon you.’ Impersonal 3ms weqatal וְאָמַר alludes to his men’s urging in v. 5, while 3fs wayyiqtol וַתָּחָס (חוּס H2347, ‘have pity / spare’) leaves its feminine subject עֵינִי (‘my eye,’ standard Hebrew idiom, cf. Deut 7:16; Ezek 5:11) unexpressed. Swete LXX (B) smooths both clauses into crisp first-person statements: καὶ οὐκ ἠβουλήθην ἀποκτεῖναί σε, καὶ ἐφεισάμην σου (‘and I was unwilling to kill you, and I spared you’). Overrides automated OSHB gloss traps on עֵינֶיךָ (H5869, ‘your eyes’) and עָלֶיךָ (H5921, ‘upon you’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1SA-24-P2",
+      "is_poetry": false,
+      "analytical": "And my father, see—indeed, see—the corner [hem] of your robe in my hand! For in my cutting-off the corner [hem] of your robe and I did not kill you, know and see that there-is-not in my hand evil or transgression, and I have not sinned against you, yet you [are] hunting my soul [life] to take it!",
+      "literary": "See, my father—look at the corner of your robe held in my hand! Because I severed the corner of your robe and did not slay you, acknowledge and perceive that neither evil nor rebellion rests in my hand. No sin have I committed against you, yet you lie in wait for my life to take it!",
+      "dynamic": "Look, my father—see this torn corner of your robe right here in my hand! I cut off the hem of your robe, yet I did not kill you. Let this prove to you beyond doubt that I harbor no evil or treason in my hand. I have never wronged you, yet you are hunting me down to take my life!",
+      "exegetical_note": "English 24:11 (4QSamᵃ absent). CRITICAL OSHB MORPHOLOGICAL OVERRIDE: Token #25 לָךְ (‘against you,’ addressed by David to male King Saul) is a pausal 2ms suffix mis-tagged HR/Sp2fs (feminine singular) in OSHB—proven decisively by non-pausal masculine מְעִילְךָ, הֲרַגְתִּיךָ, and אַתָּה in the very same verse! Vocative וְאָבִי (‘and my father,’ honoring Saul as king and father-in-law; omitted in Swete LXX [B]) introduces physical courtroom proof: the severed hem held aloft. Participle צֹדֶה (צָדָה H6658, ‘lying in wait for / stalking,’ cf. Exod 21:13; Swete LXX renders δεσμεύεις ‘you bind’) contrasts Saul’s lethal pursuit with David’s clean hands (אֵין בְּיָדִי רָעָה וָפֶשַׁע, H7451 + H6588). Overrides legacy gloss ‘thou’ on אַתָּה (H859)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1SA-24-P2",
+      "is_poetry": false,
+      "analytical": "May YHWH judge between me and between you, and may YHWH avenge me from you; but my hand shall not be against you!",
+      "literary": "Let Yahweh decide in judgment between us, and let Yahweh exact vengeance for me from you; as for my own hand, it shall never turn against you.",
+      "dynamic": "May Yahweh judge between the two of us, and may Yahweh avenge the wrongs you have done to me—but I will never raise my own hand against you.",
+      "exegetical_note": "English 24:12 (4QSamᵃ absent). Contains H3068 #7 and #8 of 12 in ch. 24 (2× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). CRITICAL OSHB MORPHOLOGICAL OVERRIDE: Final token #11 בָּךְ (‘against you,’ addressed to male King Saul) is a pausal 2ms suffix mis-tagged HR/Sp2fs (feminine singular) in OSHB—confirmed by non-pausal masculine וּבֵינֶךָ and מִמֶּךָּ directly preceding it! David transfers judicial verdict (jussive יִשְׁפֹּט, locked שָׁפַט H8199) and covenantal vindication (וּנְקָמַנִי, נָקַם H5358; Swete LXX [B] optatives δικάσαι ... ἐκδικήσαι) entirely to Yahweh, echoing Sarah’s legal appeal in Gen 16:5 and Jephthah’s in Judg 11:27."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1SA-24-P2",
+      "is_poetry": false,
+      "analytical": "Just-as the proverb of the ancients says, ‘From [the] wicked comes-forth wickedness’; but my hand shall not be against you.",
+      "literary": "Just as the ancient saying declares, ‘From wicked ones proceeds wickedness’; so my hand shall not turn against you.",
+      "dynamic": "As the ancient proverb says, ‘Wicked deeds come from wicked people.’ So my hand will never touch you.",
+      "exegetical_note": "English 24:13; opens the third extant band of 4QSamᵃ (4Q51, DJD XVII: 24:14–23). CRITICAL OSHB MORPHOLOGICAL OVERRIDE: Final token #11 בָּךְ (‘against you,’ addressed to male King Saul) is a pausal 2ms suffix mis-tagged HR/Sp2fs in OSHB (identical to v. 13). Inline citation of מְשַׁל הַקַּדְמֹנִי (‘the proverb of the ancients,’ מָשָׁל H4912 + קַדְמֹנִי H6931; Swete LXX [B] ἡ παραβολὴ ἡ ἀρχαία) remains strictly prose (non-poetic) within David’s courtroom speech. Alliterative Hebrew aphorism מֵרְשָׁעִים יֵצֵא רֶשַׁע (‘from wicked ones goes forth wickedness,’ H7561 + H7562) proves character by deed: since David refused to strike Saul when completely unguarded, he cannot be the wicked traitor his slanderers claim."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1SA-24-P2",
+      "is_poetry": false,
+      "analytical": "After whom has [the] king of Israel come-out? After whom [are] you pursuing? After a dead dog! After a single flea!",
+      "literary": "After whom has Israel’s king marched forth? Whom are you hunting? A dead dog! A single flea!",
+      "dynamic": "Who has the king of Israel marched out to hunt down? Who are you chasing? A dead dog! A single flea!",
+      "exegetical_note": "English 24:14; extant in 4QSamᵃ (4Q51, DJD XVII: 24:14–23). Self-deprecating ancient Near Eastern royal-vassal hyperbole (cf. ‘dead dog’ in 2 Sam 9:8; 16:9; and ‘a single flea,’ פַּרְעֹשׁ אֶחָד H6550, repeated in 1 Sam 26:20) underscores the absurdity of the monarch mobilizing three thousand elite soldiers against one harmless, loyal fugitive. Notice how David shifts smoothly from respectful third-person title (‘the king of Israel,’ locked מֶלֶךְ H4428) to direct second-person ‘you’ (אַתָּה H859, overriding legacy gloss ‘thou’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1SA-24-P2",
+      "is_poetry": false,
+      "analytical": "Therefore may YHWH be as judge [arbiter], and may he judge between me and between you, and may he see and plead my cause, and vindicate [judge] me from your hand!”",
+      "literary": "Therefore let Yahweh stand as arbiter and judge between us; let him look upon my cause, champion it, and vindicate me from your grasp!”",
+      "dynamic": "May Yahweh himself serve as our judge and decide between us. May he examine my case, defend my cause, and rescue me from your power!”",
+      "exegetical_note": "English 24:15; extant in 4QSamᵃ (4Q51, DJD XVII: 24:14–23). Contains H3068 #9 of 12 in ch. 24 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Climactic four-verb courtroom appeal piles up forensic vocabulary: דַּיָּן (‘judge/arbiter,’ H1781; only here and Ps 68:6 in OT), locked שָׁפַט (‘judge / decide / vindicate,’ H8199, twice), cognate juridical pair וְיָרֵב אֶת־רִיבִי (‘plead my legal cause,’ רִיב H7378/H7379), and pregnant legal idiom וְיִשְׁפְּטֵנִי מִיָּדֶךָ (literally ‘judge me out of your hand’ = ‘vindicate and deliver me from your power,’ cf. 2 Sam 18:19, 31). Swete LXX (B) doubles דַּיָּן into κριτὴν καὶ δικαστήν (‘judge and arbiter’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1SA-24-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when David finished speaking these words to Saul, that Saul said, “[Is] this your voice, my son David?” And Saul lifted-up his voice and wept.",
+      "literary": "When David finished speaking these words to Saul, Saul cried out, “Is that your voice, my son David?” And Saul raised his voice and wept aloud.",
+      "dynamic": "When David finished speaking, Saul called back, “Is that really your voice, my son David?” And Saul broke down and wept aloud.",
+      "exegetical_note": "WLC paragraph start (English 24:16); extant in 4QSamᵃ (4Q51, DJD XVII: 24:14–23). Answering David’s tender ‘my father’ (v. 12), Saul’s defenses shatter completely: he responds ‘my son David’ (בְּנִי דָוִד, echoed verbatim in their final parting at 26:17!) and weeps aloud (וַיִּשָּׂא ... קֹלוֹ וַיֵּבְךְּ). Swete LXX (B) renders בְּנִי as τέκνον (‘child’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1SA-24-P3",
+      "is_poetry": false,
+      "analytical": "And he said to David, “More righteous [are] you than I, for you have dealt-to me [the] good, whereas I have dealt-to you [the] evil.",
+      "literary": "He answered David, “More righteous are you than I; for you dealt out good to me, while I dealt out evil to you.",
+      "dynamic": "He said to David, “You are more righteous than I am. You have treated me with goodness, while I have treated you with evil.",
+      "exegetical_note": "English 24:17; extant in 4QSamᵃ (4Q51, DJD XVII: 24:14–23). Saul’s blunt confession צַדִּיק אַתָּה מִמֶּנִּי (locked צַדִּיק H6662, ‘righteous / in the right,’ echoing Judah’s confession concerning Tamar in Gen 38:26!) concedes the moral and legal verdict before Yahweh. Parallel verb גָּמַל (H1580, ‘deal out / recompense’; Swete LXX [B] ἀνταπέδωκας ... ἀνταπέδωκα) contrasts locked הַטּוֹבָה (‘the good,’ H2896) with הָרָעָה (‘the evil,’ H7451). Overrides legacy gloss ‘thou’ twice on אַתָּה (H859)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1SA-24-P3",
+      "is_poetry": false,
+      "analytical": "And you have declared [shown] today that which you have done with me [of] good—that which YHWH shut-me-up into your hand, and you did not kill me.",
+      "literary": "And today you have made plain the good you have done to me: how Yahweh delivered me into your hand, yet you did not kill me.",
+      "dynamic": "Today you have shown how well you have treated me: Yahweh placed me helplessly into your power, and still you did not kill me.",
+      "exegetical_note": "English 24:18; extant in 4QSamᵃ (4Q51, DJD XVII: 24:14–23). Contains H3068 #10 of 12 in ch. 24 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). MASORETIC KETIV/QERE: Ketiv writes short archaic 2ms pronoun ואת (wĕʾatt, cf. Num 11:15; Deut 5:27), whereas Qere vocalizes standard masculine וְאַתָּה (‘and you,’ H859, overriding legacy gloss ‘thou’); primary tiers follow Qere. Intensive Piel סִגְּרַנִי (סָגַר H5462, ‘shut up / trapped / handed over,’ recurring at 26:8) shows Saul acknowledging Yahweh’s own hand in placing him defenseless inside the cave. Note plene 2ms qatal spelling עָשִׂיתָה (‘you have done,’ locked עָשָׂה H6213)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1SA-24-P3",
+      "is_poetry": false,
+      "analytical": "For when a man finds his enemy, will he send-him-away on a good way? Therefore may YHWH repay you good in-return-for this day which you have done for me!",
+      "literary": "When a man discovers his enemy, does he dismiss him unharmed along a good road? May Yahweh repay you with good in return for what you did for me today!",
+      "dynamic": "When someone catches his enemy, does he ever let him walk away unharmed? May Yahweh reward you richly for the kindness you have shown me today!",
+      "exegetical_note": "English 24:19; extant in 4QSamᵃ (4Q51, DJD XVII: 24:14–23). Contains H3068 #11 of 12 in ch. 24 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Opening clause וְכִי־יִמְצָא אִישׁ אֶת־אֹיְבוֹ וְשִׁלְּחוֹ בְּדֶרֶךְ טוֹבָה poses a rhetorical question by intonation without interrogative הֲ (cf. Swete LXX [B], which expands with ἐν θλίψει ‘in distress’ and renders the benediction as future indicative ἀνταποτίσει ‘will repay’). Piel יְשַׁלֶּמְךָ (שָׁלַם H7999, ‘repay / reward’) echoes the moral reciprocity theme running through chs. 24–26. Idiom בְּדֶרֶךְ טוֹבָה (‘on a good road’) means ‘safely / unharmed.’"
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1SA-24-P3",
+      "is_poetry": false,
+      "analytical": "And now, behold, I know that reigning you shall surely reign, and [the] kingdom of Israel shall stand-established in your hand.",
+      "literary": "Look now—I know well that you will surely reign as king, and that Israel’s kingdom will stand secure in your hand.",
+      "dynamic": "Now I know for certain that you are going to be king, and Israel’s kingdom will stand firm under your rule.",
+      "exegetical_note": "English 24:20; extant in 4QSamᵃ (4Q51, DJD XVII: 24:14–23). A monumental turning point in 1 Samuel: for the very first time Saul openly concedes aloud what Jonathan already knew (23:17) and what Samuel declared (15:28). Emphatic infinitive absolute + imperfect מָלֹךְ תִּמְלוֹךְ (locked מָלַךְ H4427; Swete LXX [B] βασιλεύων βασιλεύσεις) pairs with weqatal וְקָמָה (‘and shall stand firm / be established,’ קוּם H6965, overriding automated gloss trap ‘Leb Qamay’) governing locked מַמְלֶכֶת (H4467, ‘kingdom’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1SA-24-P3",
+      "is_poetry": false,
+      "analytical": "So now, swear to me by YHWH that you will not cut-off my seed [offspring] after me, and that you will not destroy my name from [the] house of my father.”",
+      "literary": "Take an oath to me now in Yahweh’s name that you will never cut off my offspring once I am gone, nor wipe my name from my father’s house.”",
+      "dynamic": "So make me a solemn oath right now in Yahweh’s name that you will never destroy my descendants after me or erase my name from my father’s line.”",
+      "exegetical_note": "English 24:21; extant in 4QSamᵃ (4Q51, DJD XVII: 24:14–23). Contains H3068 #12 of 12 in ch. 24 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Anticipating standard ancient Near Eastern dynastic purges upon regime change, Saul exacts the same covenant oath Jonathan had already secured (20:14–16)—an oath David later honors faithfully toward Mephibosheth (2 Sam 9). Niphal imperative with paragogic ה־ (הִשָּׁבְעָה, שָׁבַע H7650) governs double negative oath particle אִם ... וְאִם (‘if [you do, may Yahweh punish you]’ = ‘that you will certainly not’). Uses locked כָּרַת (H3772, Hiphil ‘cut off’) and זֶרַע (H2233, OAV ‘seed [offspring],’ OLV ‘offspring,’ ODV ‘descendants’), while strictly overriding automated OSHB gloss trap ‘between’ on מִבֵּית (H1004, ‘from the house of’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1SA-24-P3",
+      "is_poetry": false,
+      "analytical": "And David swore to Saul; and Saul went to his house, while David and his men went-up to the stronghold.",
+      "literary": "So David swore this to Saul. Then Saul went back to his own house, while David and his men went up to the stronghold.",
+      "dynamic": "David gave Saul his solemn oath. Then Saul went back home, while David and his men returned up to their mountain stronghold.",
+      "exegetical_note": "English 24:22; closes the third extant band of 4QSamᵃ (4Q51, DJD XVII: 24:14–23). David swears faithfully yet prudently refuses to return to Gibeah with Saul—ascending instead back to הַמְּצוּדָה (‘the stronghold,’ H4686; Swete LXX [B] transliterates oddly as εἰς τὴν Μεσσαρὰ στενήν and renders בֵּיתוֹ as τὸν τόπον αὐτοῦ ‘his place’). Strictly overrides automated OSHB gloss traps on בֵּיתוֹ (H1004, ‘his house,’ not ‘between’) and עַל (H5921, ‘to/upon,’ not ‘forasmuch as’). David’s wary retreat proves wise when Saul resumes the hunt in ch. 26."
+    }
+  ]
+}

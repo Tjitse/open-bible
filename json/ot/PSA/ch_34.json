@@ -1,0 +1,242 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 34,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-34-P1",
+      "title": "Superscription and Invitation to Magnify Yahweh Together",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "PSA-34-P2",
+      "title": "Testimony of Deliverance and Call to Taste Yahweh’s Goodness",
+      "start_verse": 5,
+      "end_verse": 11
+    },
+    {
+      "id": "PSA-34-P3",
+      "title": "Instruction in the Fear of Yahweh and the Way of Peace",
+      "start_verse": 12,
+      "end_verse": 17
+    },
+    {
+      "id": "PSA-34-P4",
+      "title": "Yahweh’s Nearness to the Shattered and Redemption of His Servants",
+      "start_verse": 18,
+      "end_verse": 23
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-34-P1",
+      "is_poetry": false,
+      "analytical": "Of David, when he altered his sanity [behavior] before Abimelech, and he drove him out, and he went away.",
+      "literary": "Of David, when he feigned madness before Abimelech, who drove him out, and he departed.",
+      "dynamic": "By David, from the time he pretended to be insane before Abimelech, who drove him away so that he escaped.",
+      "exegetical_note": "Masoretic paragraph start; standalone prose superscription (MT 34:1 [EV heading], shifting English versification by one throughout: MT 34:2–23 = EV 34:1–22; Swete 33:1–23). Alphabetic acrostic thanksgiving and wisdom psalm containing 16 occurrences of יְהוָה (vv. 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 16, 17, 18, 19, 20, 23). Recalls David’s escape in 1 Sam 21:11–16 [EV 21:10–15], where the Philistine king of Gath is named Achish; here he bears the dynastic Philistine royal title אֲבִימֶלֶךְ (‘Abimelech,’ H40, cf. Gen 20; 26). Piel infinitive בְּשַׁנּוֹתוֹ belongs to BDB שָׁנָה I (‘change, alter, disguise,’ H8138a, 13× OT, distinct from שָׁנָה III ‘repeat’), governing טַעְמוֹ (‘his judgment/sanity/behavior,’ טַעַם H2940, 13× OT, echoed playfully by verbal טַעֲמוּ ‘taste’ in v. 9; Swete 33:1 Τῷ Δαυείδ, ὁπότε ἠλλοίωσεν τὸ πρόσωπον αὐτοῦ ἐναντίον Ἀβειμέλεχ, καὶ ἀπέλυσεν αὐτόν, καὶ ἀπῆλθεν. renders ‘altered his countenance’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-34-P1",
+      "is_poetry": true,
+      "analytical": "I will bless YHWH at every time;\ncontinually his praise [is] in my mouth.",
+      "literary": "At every moment I will bless Yahweh;\nwithout ceasing his praise will fill my mouth.",
+      "dynamic": "Through every hour of life I will praise Yahweh;\nwords of praise to him will never leave my lips.",
+      "exegetical_note": "EV 34:1; Swete 33:2 (Εὐλογήσω τὸν κύριον ἐν παντὶ καιρῷ, διὰ παντὸς ἡ αἴνεσις αὐτοῦ ἐν τῷ στόματί μου.). Acrostic letter א (Aleph, on אֲבָרֲכָה); 1st of 16× H3068 in ch. 34. Launches the 22-verse alphabetic acrostic traversing א–ת (vv. 2–22, omitting a standalone ו verse between vv. 6 and 7) plus an extra פ redemption coda at v. 23—mirroring the exact א–ל–פ structural signature of Ps 25. Emphatic 1cs Piel cohortative אֲבָרֲכָה (בָּרַךְ, ‘bless,’ H1288) pairs בְּכָל־עֵת (‘at all times,’ H6256) with תָּמִיד (‘continually,’ H8548)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-34-P1",
+      "is_poetry": true,
+      "analytical": "In YHWH my soul makes-her-boast;\nlet [the] humble hear and rejoice.",
+      "literary": "In Yahweh alone my soul boasts aloud;\nlet the humble hear it and rejoice.",
+      "dynamic": "My whole being glories in Yahweh;\nlet the humble hear of it and rejoice.",
+      "exegetical_note": "EV 34:2; Swete 33:3 (ἐν τῷ κυρίῳ ἐπαινεσθήσεται ἡ ψυχή μου· ἀκουσάτωσαν πρᾳεῖς καὶ εὐφρανθήτωσαν.). Acrostic letter ב (Beth, on בַּיהוָה); 2nd of 16× H3068 in ch. 34. Fronted בַּיהוָה directs Hithpael תִּתְהַלֵּל (BDB הָלַל II, ‘boast, glory,’ H1984b, distinct from הָלַל I ‘shine’; cf. Jer 9:23) entirely away from human pride onto Yahweh alone, inviting the עֲנָוִים (‘the humble, afflicted,’ H6035; Swete πρᾳεῖς) to hear and share the worshiper’s joy."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-34-P1",
+      "is_poetry": true,
+      "analytical": "Magnify YHWH with me,\nand let us exalt his name together!",
+      "literary": "Proclaim Yahweh’s greatness alongside me;\nwith one voice let us lift his name high!",
+      "dynamic": "Join me in declaring how great Yahweh is;\nlet us lift up his name in praise together!",
+      "exegetical_note": "EV 34:3; Swete 33:4 (μεγαλύνατε τὸν κύριον σὺν ἐμοί, καὶ ὑψώσωμεν τὸ ὄνομα αὐτοῦ ἐπὶ τὸ αὐτό.). Acrostic letter ג (Gimel, on גַּדְּלוּ); 3rd of 16× H3068 in ch. 34. Draws the gathered community into corporate thanksgiving via Piel imperative גַּדְּלוּ (גָּדַל, ‘magnify, declare great,’ H1431) and 1cp Polel cohortative וּנְרוֹמְמָה (רוּם, ‘exalt, lift high,’ H7311) over שְׁמוֹ (‘his name,’ H8034) יַחְדָּו (‘together, in unison,’ H3162)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-34-P2",
+      "is_poetry": true,
+      "analytical": "I sought YHWH, and he answered me,\nand from all my terrors he delivered me.",
+      "literary": "I sought out Yahweh, and he answered me;\nout of every dread he pulled me free.",
+      "dynamic": "I turned to Yahweh in prayer, and he answered me;\nhe rescued me from every terror that gripped me.",
+      "exegetical_note": "EV 34:4; Swete 33:5 (ἐξεζήτησα τὸν κύριον, καὶ ἐπήκουσέν μου καὶ ἐκ πασῶν τῶν παροικιῶν μου ἐρύσατό με.). Acrostic letter ד (Dalet, on דָּרַשְׁתִּי); 4th of 16× H3068 in ch. 34. Personal testimony grounding the praise of vv. 2–4: Qal דָּרַשְׁתִּי (‘I sought,’ H1875, echoed in v. 11) is met by וְעָנָנִי (BDB עָנָה I, ‘answer, respond,’ H6030b) and Hiphil הִצִּילָנִי (נָצַל, ‘deliver, rescue,’ H5337). Rare feminine noun מְגוּרוֹתַי (מְגוֹרָה, ‘terror, dread,’ H4034, from גּוּר III ‘dread,’ occurring only 2× OT: here and Prov 10:24) is read by Swete as παροικιῶν (‘sojournings,’ deriving it from homonym גּוּר I ‘sojourn’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-34-P2",
+      "is_poetry": true,
+      "analytical": "They looked to him and grew-radiant,\nand let their faces not be-abashed [ashamed].",
+      "literary": "They look to him and grow radiant;\nlet their faces never be shadowed with shame.",
+      "dynamic": "All who look to him shine with radiant joy,\nand may their faces never be downcast with shame.",
+      "exegetical_note": "EV 34:5; Swete 33:6 (προσέλθατε πρὸς αὐτὸν καὶ φωτίσθητε, καὶ τὰ πρόσωπα ὑμῶν οὐ μὴ καταισχυνθῇ·). Acrostic letter ה (He, on הִבִּיטוּ); no separate ו (Waw) verse follows between v. 6 (ה) and v. 7 (ז), though colon 2 opens with conjunctive וּפְנֵיהֶם (matching the omitted Waw of Ps 25:5). Verb וְנָהָרוּ belongs to rare homonym BDB נָהַר II (‘shine, beam with joy,’ H5102b, only 2× OT: here and Isa 60:5, distinct from נָהַר I ‘flow/stream’), contrasted with jussive אַל־יֶחְפָּרוּ (BDB חָפֵר II, ‘be abashed/ashamed,’ H2659). Swete renders the third-person verbs as second-person imperatives (‘Draw near to him and be enlightened, and your faces will never be put to shame’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-34-P2",
+      "is_poetry": true,
+      "analytical": "This afflicted-one [poor man] called, and YHWH heard,\nand from all his distresses he saved him.",
+      "literary": "This poor sufferer cried out, and Yahweh heard his voice;\nout of all his distresses he rescued him.",
+      "dynamic": "Here is a helpless man who cried out, and Yahweh listened;\nhe rescued him out of every single distress.",
+      "exegetical_note": "EV 34:6; Swete 33:7 (οὗτος ὁ πτωχὸς ἐκέκραξεν, καὶ ὁ κύριος εἰσήκουσεν αὐτοῦ καὶ ἐκ πασῶν τῶν θλίψεων αὐτοῦ ἔσωσεν αὐτόν.). Acrostic letter ז (Zayin, on זֶה); 5th of 16× H3068 in ch. 34. Deictic self-reference זֶה עָנִי (‘this poor/afflicted one,’ H2088 + H6041) points dramatically to the rescued speaker standing before the worshiping assembly, echoing the syntax of v. 5 with וּמִכָּל־צָרוֹתָיו הוֹשִׁיעוֹ (‘from all his distresses he saved him,’ צָרָה H6869 + Hiphil יָשַׁע H3467, mirrored in plural at v. 18)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-34-P2",
+      "is_poetry": true,
+      "analytical": "[The] angel of YHWH encamps around those-fearing him,\nand he rescues [pulls-out] them.",
+      "literary": "Round those who fear him, Yahweh’s angel pitches camp,\nand pulls them out to safety.",
+      "dynamic": "The angel of Yahweh sets up camp all around those who revere him,\nand brings them safely out of danger.",
+      "exegetical_note": "EV 34:7; Swete 33:8 (παρεμβαλεῖ ἄγγελος Κυρίου κύκλῳ τῶν φοβουμένων αὐτὸν καὶ ῥύσεται αὐτούς.). Acrostic letter ח (Het, on חֹנֶה); 6th of 16× H3068 in ch. 34. Active participle חֹנֶה (חָנָה, ‘encamp, pitch a protective military camp,’ H2583) casts מַלְאַךְ־יְהוָה (‘the angel of Yahweh,’ H4397 + H3068; cf. Exod 14:19; 2 Kgs 6:17; reversed into an agent of judgment in Ps 35:5–6) as a continuous guardian around לִירֵאָיו (‘those who fear/revere him,’ H3373), culminating in Piel וַיְחַלְּצֵם (BDB חָלַץ I, ‘pull out, rescue, deliver,’ H2502a, distinct from חָלַץ II ‘equip for war’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-34-P2",
+      "is_poetry": true,
+      "analytical": "Taste and see that good [is] YHWH!\nHow-blessed [is] the man [who] takes-refuge in him!",
+      "literary": "Taste for yourself and see Yahweh’s goodness;\nblessed indeed is the man who shelters in him!",
+      "dynamic": "Experience for yourselves and discover how good Yahweh is!\nWhat deep joy belongs to anyone who finds shelter in him!",
+      "exegetical_note": "EV 34:8; Swete 33:9 (γεύσασθε καὶ ἴδετε ὅτι χρηστὸς ὁ κύριος· μακάριος ἀνὴρ ὃς ἐλπίζει ἐπ᾽ αὐτόν.). Acrostic letter ט (Tet, on טַעֲמוּ); 7th of 16× H3068 in ch. 34. Imperative טַעֲמוּ (טָעַם, ‘taste, experience firsthand,’ H2938, 11× OT and sole occurrence in Psalms) forms a subtle pun with cognate טַעְמוֹ (‘sanity/taste,’ H2940) in v. 1, inviting the assembly to verify Yahweh’s goodness (טוֹב, H2896) alongside beatitude אַשְׁרֵי הַגֶּבֶר (H835 + H1397) over יֶחֱסֶה־בּוֹ (חָסָה, ‘take refuge/shelter,’ H2620, forming an inclusio with v. 23). Directly echoed by Peter in 1 Pet 2:3 (εἰ ἐγεύσασθε ὅτι χρηστὸς ὁ Κύριος., following Swete 33:9)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-34-P2",
+      "is_poetry": true,
+      "analytical": "Fear YHWH, his holy-ones,\nfor [there is] no lack for those-fearing him.",
+      "literary": "Fear Yahweh, you who are set apart as his,\nfor those who revere him suffer no lack.",
+      "dynamic": "Stand in awe of Yahweh, all you who belong to him,\nfor those who revere him never go without what they need.",
+      "exegetical_note": "EV 34:9; Swete 33:10 (φοβήθητε τὸν κύριον πάντες οἱ ἅγιοι αὐτοῦ, ὅτι οὐκ ἔστιν ὑστέρημα τοῖς φοβουμένοις αὐτόν.). Acrostic letter י (Yod, on יְראוּ); 8th of 16× H3068 in ch. 34. Unusual imperative spelling יְראוּ (יָרֵא, ‘fear, revere,’ H3372, echoing לִירֵאָיו in v. 8 and repeated here) addresses קְדֹשָׁיו (‘his holy ones / consecrated people,’ H6918; cf. Exod 19:6) with the promise אֵין מַחְסוֹר (‘no lack, no want,’ H4270, echoed verbally by לֹא־יַחְסְרוּ in v. 11)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-34-P2",
+      "is_poetry": true,
+      "analytical": "Young-lions grow-poor and go-hungry,\nbut those-seeking YHWH do not lack any good.",
+      "literary": "Even young lions grow thin and go hungry,\nbut those who seek Yahweh go short of no good.",
+      "dynamic": "Even fierce young lions grow weak and hungry,\nbut everyone who seeks Yahweh will never lack any true good.",
+      "exegetical_note": "EV 34:10; Swete 33:11 (πλούσιοι ἐπτώχευσαν καὶ ἐπείνασαν, οἱ δὲ ἐκζητοῦντες τὸν κύριον οὐκ ἐλαττωθήσονται παντὸς ἀγαθοῦ. διάψαλμα.). Acrostic letter כ (Kaph, on כְּפִירִים); 9th of 16× H3068 in ch. 34. Vivid contrast: even prime predators—כְּפִירִים (‘young lions,’ H3715)—can be reduced to want (רָשׁוּ, רוּשׁ H7326, 24× OT) and hunger (וְרָעֵבוּ, H7456), whereas דֹרְשֵׁי יְהוָה (‘those who seek Yahweh,’ H1875, recalling v. 5) never lack (יַחְסְרוּ, H2637) כָל־טוֹב (‘any good thing,’ H2896). Swete renders כְּפִירִים as πλούσιοι (‘the rich,’ reading כַּבִּירִים ‘mighty/wealthy ones’) and adds διάψαλμα (‘Selah’) at the end of the verse, absent in MT."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-34-P3",
+      "is_poetry": true,
+      "analytical": "Come, sons [children], listen to me;\n[the] fear of YHWH I will teach you.",
+      "literary": "Draw near, my children, and hear my voice;\nthe fear of Yahweh I will teach you.",
+      "dynamic": "Come close, my children, and listen carefully to me;\nI will teach you what it means to revere Yahweh.",
+      "exegetical_note": "EV 34:11; Swete 33:12 (δεῦτε, τέκνα, ἀκούσατέ μου, φόβον Κυρίου διδάξω ὑμᾶς.). Acrostic letter ל (Lamedh, on לְכוּ־בָנִים); 10th of 16× H3068 in ch. 34. Opens the psalm’s second half in classic sapiential voice (בָנִים, ‘children/disciples,’ cf. Prov 4:1; 5:7), taking up the central wisdom motto יִרְאַת יְהוָה (‘the fear of Yahweh,’ H3374 + H3068; cf. Prov 1:7; 9:10) with Piel אֲלַמֶּדְכֶם (‘I will teach you,’ לָמַד H3925). Also marks the exact midpoint letter ל of the psalm’s א–ל–פ acrostic frame (vv. 2, 12, 23)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-34-P3",
+      "is_poetry": true,
+      "analytical": "Who [is] the man delighting-in life,\nloving days to see good?",
+      "literary": "Who is the one who delights in life,\nand treasures many days to witness good?",
+      "dynamic": "Which of you longs for a full life\nand wants to enjoy many good days?",
+      "exegetical_note": "EV 34:12; Swete 33:13 (τίς ἐστιν ἄνθρωπος ὁ θέλων ζωήν, ἀγαπῶν ἰδεῖν ἡμέρας ἀγαθάς;). Acrostic letter מ (Mem, on מִי־הָאִישׁ). Rhetorical wisdom question launching the ethical catechism (vv. 13–17) quoted consecutively in 1 Pet 3:10–12 (opening at 1 Pet 3:10: Ὁ γὰρ θέλων ζωὴν ἀγαπᾶν, καὶ ἰδεῖν ἡμέρας ἀγαθὰς..., adapting Swete 33:13 from interrogative to declarative). Pairs חָפֵץ חַיִּים (‘delighting in life,’ H2655 + H2416) with אֹהֵב יָמִים לִרְאוֹת טוֹב (‘loving days to experience good,’ H157 + H3117 + H7200 + H2896)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-34-P3",
+      "is_poetry": true,
+      "analytical": "Guard your tongue from evil,\nand your lips from speaking deceit.",
+      "literary": "Keep watch upon your tongue against evil,\nand hold your lips back from deceitful speech.",
+      "dynamic": "Keep your tongue from speaking harm,\nand stop your lips from telling lies.",
+      "exegetical_note": "EV 34:13; Swete 33:14 (παῦσον τὴν γλῶσσάν σου ἀπὸ κακοῦ, καὶ χείλη τοῦ μὴ λαλῆσαι δόλον·). Acrostic letter נ (Nun, on נְצֹר). First ethical imperative defining ‘the fear of Yahweh’ (v. 12) as disciplined speech: Qal imperative נְצֹר (נָצַר, ‘guard, keep watch over,’ H5341) governs both לְשׁוֹנְךָ (‘your tongue,’ H3956) from רָע (‘evil,’ H7451) and וּשְׂפָתֶיךָ (‘your lips,’ H8193) from Piel infinitive מִדַּבֵּר מִרְמָה (‘speaking deceit,’ H1696 + H4820). Quoted in 1 Pet 3:10b (παυσάτω τὴν γλῶσσαν ἀπὸ κακοῦ, καὶ χείλη τοῦ μὴ λαλῆσαι δόλον., recasting the second-person imperative into third-person imperative)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-34-P3",
+      "is_poetry": true,
+      "analytical": "Turn-aside from evil and do good;\nseek peace and pursue it.",
+      "literary": "Turn from all evil and practice good;\nseek out peace and press after it.",
+      "dynamic": "Turn your back on evil and actively do good;\nsearch for peace and chase after it relentlessly.",
+      "exegetical_note": "EV 34:14; Swete 33:15 (ἔκκλινον ἀπὸ κακοῦ καὶ ποίησον ἀγαθόν, ζήτησον εἰρήνην καὶ δίωξον αὐτήν.). Acrostic letter ס (Samekh, on סוּר). Four rapid-fire imperatives move from negative restraint (סוּר מֵרָע, ‘turn aside from evil,’ H5493 + H7451) to active virtue (עֲשֵׂה־טוֹב, ‘do good,’ H6213 + H2896) and relentless peacemaking (Piel בַּקֵּשׁ שָׁלוֹם וְרָדְפֵהוּ, ‘seek shalom/peace and pursue it,’ H1245 + H7965 + רָדַף H7291). Quoted directly in 1 Pet 3:11 (Ἐκκλινάτω δὲ ἀπὸ κακοῦ, καὶ ποιησάτω ἀγαθόν, ζητησάτω εἰρήνην καὶ διωξάτω αὐτήν.)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-34-P3",
+      "is_poetry": true,
+      "analytical": "[The] eyes of YHWH [are] toward [the] righteous,\nand his ears [are] toward their cry-for-help.",
+      "literary": "Yahweh keeps his eyes on the righteous,\nand bends his ears toward their cry for aid.",
+      "dynamic": "Yahweh watches attentively over those who do right,\nand his ears stay open to their cries for help.",
+      "exegetical_note": "EV 34:15; Swete 33:16 (ὅτι ὀφθαλμοὶ Κυρίου ἐπὶ δικαίους, καὶ ὦτα αὐτοῦ εἰς δέησιν αὐτῶν·). Acrostic letter ע (Ayin, on עֵינֵי); 11th of 16× H3068 in ch. 34. Verbless anthropomorphic bicolon pairing עֵינֵי יְהוָה (‘eyes of Yahweh,’ H5869, echoing Ps 33:18) and וְאָזְנָיו (‘his ears,’ H241) directed toward צַדִּיקִים (‘righteous ones,’ H6662) and their שַׁוְעָתָם (‘cry for help,’ שַׁוְעָה H7775, 11× OT). Quoted in 1 Pet 3:12a (Ὅτι ὀφθαλμοὶ Κυρίου ἐπὶ δικαίους, καὶ ὦτα αὐτοῦ εἰς δέησιν αὐτῶν,, matching Swete’s opening ὅτι)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-34-P3",
+      "is_poetry": true,
+      "analytical": "[The] face of YHWH [is] against doers of evil,\nto cut-off from [the] earth their remembrance.",
+      "literary": "Yet Yahweh turns his face against evildoers,\nto erase their very memory from the earth.",
+      "dynamic": "But Yahweh sets his face against everyone who practices evil,\nto wipe out all memory of them from the earth.",
+      "exegetical_note": "EV 34:16; Swete 33:17 (πρόσωπον δὲ Κυρίου ἐπὶ ποιοῦντας κακά, τοῦ ἐξολεθρεῦσαι ἐκ γῆς τὸ μνημόσυνον αὐτῶν.). Acrostic letter פ (Pe, on פְּנֵי); 12th of 16× H3068 in ch. 34. Stark counterpoint to v. 16: פְּנֵי יְהוָה (‘the face of Yahweh,’ H6440) with hostile preposition בְּ (‘against’) confronts עֹשֵׂי רָע (‘doers of evil,’ reversing עֲשֵׂה־טוֹב of v. 15) with covenantal excision (לְהַכְרִית, Hiphil כָּרַת ‘cut off,’ H3772) of זִכְרָם (‘their memory/name,’ H2143; cf. Deut 25:19; Ps 109:15). First colon closes the quotation in 1 Pet 3:12b (πρόσωπον δὲ Κυρίου ἐπὶ ποιοῦντας κακά., omitting colon 2)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-34-P4",
+      "is_poetry": true,
+      "analytical": "They cried-out, and YHWH heard,\nand from all their distresses he delivered them.",
+      "literary": "The righteous cry aloud, and Yahweh listens;\nout of every distress he sets them free.",
+      "dynamic": "When the righteous cry out, Yahweh hears them,\nand he pulls them free from every distress.",
+      "exegetical_note": "EV 34:17; Swete 33:18 (ἐκέκραξαν οἱ δίκαιοι, καὶ ὁ κύριος εἰσήκουσεν αὐτῶν καὶ ἐκ πασῶν τῶν θλίψεων αὐτῶν ἐρύσατο αὐτούς.). Acrostic letter צ (Tsade, on צָעֲקוּ); 13th of 16× H3068 in ch. 34. The unexpressed subject of צָעֲקוּ (‘they cried out,’ צָעַק H6817) reaches back past v. 17 to צַדִּיקִים (‘the righteous’) in v. 16 (made explicit by Swete’s οἱ δίκαιοι), pluralizing the personal testimony of vv. 5 and 7 (וַיהוָה שָׁמֵעַ, וּמִכָּל־צָרוֹתָם הִצִּילָם) into a standing promise for the community."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PSA-34-P4",
+      "is_poetry": true,
+      "analytical": "Near [is] YHWH to [the] shattered of heart,\nand [the] crushed of spirit he saves.",
+      "literary": "Near is Yahweh to the shattered in heart;\nthe crushed in spirit he rescues.",
+      "dynamic": "Yahweh stays close beside everyone with a shattered heart,\nand he rescues all whose spirits have been crushed.",
+      "exegetical_note": "EV 34:18; Swete 33:19 (ἐγγὺς Κύριος τοῖς συντετριμμένοις τὴν καρδίαν, καὶ τοὺς ταπεινοὺς τῷ πνεύματι σώσει.). Acrostic letter ק (Qoph, on קָרוֹב); 14th of 16× H3068 in ch. 34. Fronted adjective קָרוֹב (‘near, close at hand,’ H7138) promises Yahweh’s intimate presence with לְנִשְׁבְּרֵי־לֵב (Niphal participle of שָׁבַר, ‘shattered/broken,’ H7665, echoed in v. 21 + לֵב ‘heart,’ H3820) and דַּכְּאֵי־רוּחַ (BDB דַּכָּא I, ‘crushed, contrite,’ H1793a, occurring only 2× OT: here and Isa 57:15, distinct from דַּכָּא II ‘dust’ in Ps 90:3 + רוּחַ ‘spirit,’ H7307; cf. Ps 51:19)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PSA-34-P4",
+      "is_poetry": true,
+      "analytical": "Many [are the] afflictions [evils] of [a] righteous-one,\nbut from them all YHWH delivers him.",
+      "literary": "Hardships pile high for the righteous one,\nyet Yahweh lifts him clear of them all.",
+      "dynamic": "A righteous person may face many painful trials,\nyet Yahweh rescues him from every single one.",
+      "exegetical_note": "EV 34:19; Swete 33:20 (πολλαὶ αἱ θλίψεις τῶν δικαίων, καὶ ἐκ πασῶν αὐτῶν ῥύσεται αὐτούς.). Acrostic letter ר (Resh, on רַבּוֹת); 15th of 16× H3068 in ch. 34. Sober wisdom realism: piety never exempts the צַדִּיק (‘righteous one,’ singular in MT; pluralized in Swete τῶν δικαίων) from רַבּוֹת רָעוֹת (‘many calamities/afflictions,’ H7227 + H7451), yet Yahweh’s rescue (Hiphil יַצִּילֶנּוּ, נָצַל H5337, recurring from vv. 5, 18) encompasses them all (מִכֻּלָּם)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PSA-34-P4",
+      "is_poetry": true,
+      "analytical": "Guarding all his bones—\nnot one of them is broken.",
+      "literary": "He watches over every bone in his frame;\nnot a single one of them lies broken.",
+      "dynamic": "He protects every bone in his body;\nnot even one of them will be broken.",
+      "exegetical_note": "EV 34:20; Swete 33:21 (Κύριος φυλάσσει πάντα τὰ ὀστᾶ αὐτῶν, ἓν ἐξ αὐτῶν οὐ συντριβήσεται.). Acrostic letter ש (Shin, on שֹׁמֵר). Active participle שֹׁמֵר (שָׁמַר, ‘guard, keep watch over,’ H8104) depicts complete preservation of כָּל־עַצְמוֹתָיו (‘all his bones,’ H6106), deliberately echoing שָׁבַר (H7665) from v. 19: though the righteous sufferer’s heart is shattered (נִשְׁבְּרֵי־לֵב), not one bone is broken (לֹא נִשְׁבָּרָה). Cited in John 19:36 (“Ὀστοῦν οὐ συντριβήσεται αὐτοῦ.”) alongside the Passover lamb ordinance (Exod 12:46; Num 9:12) at Jesus’ crucifixion."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "PSA-34-P4",
+      "is_poetry": true,
+      "analytical": "Evil puts-to-death [the] wicked-one,\nand those-hating [the] righteous-one will be-held-guilty.",
+      "literary": "Evil itself brings the wicked down to death,\nand those who hate the righteous will bear their guilt.",
+      "dynamic": "The wickedness of the evildoer brings about his own death,\nand all who hate the righteous will stand condemned.",
+      "exegetical_note": "EV 34:21; Swete 33:22 (θάνατος ἁμαρτωλῶν πονηρός, καὶ οἱ μισοῦντες τὸν δίκαιον πλημμελήσουσιν.). Acrostic letter ת (Taw, on תְּמוֹתֵת), completing the standard 22-letter alphabet. Feminine Polel yiqtol תְּמוֹתֵת (מוּת, ‘put to death, slay,’ H4191) agrees with feminine subject רָעָה (‘evil, calamity,’ H7451)—the wicked person’s own evil turns lethal against רָשָׁע (H7563; contrast Swete’s nominal clause ‘the death of sinners is evil’). Verb יֶאְשָׁמוּ (אָשַׁם, ‘be held guilty, bear condemnation,’ H816, 35× OT) sets up the direct reversal in v. 23."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "PSA-34-P4",
+      "is_poetry": true,
+      "analytical": "YHWH ransoms [redeems] [the] soul [life] of his servants,\nand not one of all those-taking-refuge in him will be-held-guilty.",
+      "literary": "Yahweh ransoms the souls of his servants;\nno one who shelters in him will bear guilt.",
+      "dynamic": "Yahweh redeems the lives of his faithful servants;\nnot one who finds shelter in him will ever stand condemned.",
+      "exegetical_note": "EV 34:22; Swete 33:23 (λυτρώσεται Κύριος ψυχὰς δούλων αὐτοῦ, καὶ οὐ μὴ πλημμελήσουσιν πάντες οἱ ἐλπίζοντες ἐπ᾽ αὐτόν.). Extra closing acrostic letter פ (Pe, on פּוֹדֶה); 16th and final occurrence of H3068 in ch. 34. Mirrors Ps 25:22 by appending an extra פ redemption verse after ת (v. 22)—forming the Hebrew word אָלֶף (‘Aleph,’ via initial א in v. 2, central ל in v. 12, and closing פ in v. 23)—and shifts the psalm from individual rescue to the whole community of עֲבָדָיו (‘his servants,’ H5650). Active participle פּוֹדֶה (פָּדָה, ‘ransom, redeem,’ H6299, 59× OT) directly reverses the יֶאְשָׁמוּ of v. 22 (‘be held guilty,’ H816) for all הַחֹסִים בּוֹ (‘those taking refuge in him,’ H2620, forming an inclusio with v. 9)."
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "book_code": "DEU",
+  "book_name": "Deuteronomy",
+  "chapter": 26,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DEU-26-P1",
+      "title": "Offering of Firstfruits and the Confession of Redemption",
+      "start_verse": 1,
+      "end_verse": 11
+    },
+    {
+      "id": "DEU-26-P2",
+      "title": "The Third-Year Tithe Declaration and Prayer",
+      "start_verse": 12,
+      "end_verse": 15
+    },
+    {
+      "id": "DEU-26-P3",
+      "title": "Mutual Ratification of the Covenant",
+      "start_verse": 16,
+      "end_verse": 19
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DEU-26-P1",
+      "is_poetry": false,
+      "analytical": "And it shall be, when you [sg.] enter into the land which YHWH your [sg.] God [is] giving to you [sg.] [as an] inheritance, and you [sg.] possess it and dwell in it,",
+      "literary": "When you enter the land that Yahweh your God is granting you as an inheritance, take possession of it, and settle within it,",
+      "dynamic": "When you enter the land that Yahweh your God is giving you as your inheritance, take possession of it, and settle there,",
+      "exegetical_note": "WLC paragraph start opening the liturgical climax of the entire Deuteronomic Law Code (chs. 12–26), transitioning from specific statutes to two scripted sanctuary confessions—firstfruits (vv. 1–11) and triennial charity tithe (vv. 12–15)—before mutual covenant ratification (vv. 16–19). Conditional temporal frame וְהָיָה כִּי־תָבוֹא (‘And it shall be, when you enter...’) echoes 17:14 and 18:9, grounding gratitude in Yahweh’s active gift (present participle נֹתֵן ‘is giving’) of the promised land (locked אֶרֶץ H776 and נַחֲלָה H5159). CHAPTER AUDIT & VERIFIED QUMRAN DSS / PAPYRUS BOUNDS FOR DEUTERONOMY 26: 19 prose verses (0 poetic throughout—even the elevated liturgical confessions of vv. 5–10 and 13–15 are strictly prose), 319 WLC tokens, strictly 20× H3068 (יְהוָה: vv. 1, 2 [2×], 3 [2×], 4, 5, 7 [2×], 8, 10 [3×], 11, 13, 14, 16, 17, 18, 19), 15× H430 (אֱלֹהִים ‘God’: vv. 1, 2 [2×], 3, 4, 5, 7, 10 [2×], 11, 13, 14, 16, 17, 19), 1× H5945 (עֶלְיוֹן at 26:19#2 as adjective ‘high above’ applied to Israel, NOT the divine title ‘Most High’), 0 Ketiv/Qere pairs, 3 WLC paragraph starts (vv. 1, 12, 16), and 19/19 Swete LXX 1:1 aligned. Verified DJD bounds: 4QDeutᵍ (4Q34) strictly at 26:1–5; 4QDeutᵏ² (4Q38a) strictly at 26:1–5; archaic Paleo-Hebrew 4QpaleoDeutˢ (4Q46, DJD IX, c. 250–200 BCE) strictly at 26:14–15 ONLY; 4QDeutᶠ (4Q33) strictly at 26:18–19; 4QDeutᶜ (4Q30) strictly at 26:19; plus non-Qumran Egyptian Greek papyrus P.Ryl. 458 (Rahlfs 957, c. 150 BCE) strictly at LXX 26:12 and LXX 26:17–19. All biblical Qumran Hebrew scrolls are lacunose at 26:6–13 and 26:16–17. Contains 1× H3068 (יְהוָה, #7) and 1× H430 (אֱלֹהֶיךָ ‘your God,’ #8). Extant at 26:1 in 4Q34 and 4Q38a."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DEU-26-P1",
+      "is_poetry": false,
+      "analytical": "then you [sg.] shall take from [the] firstfruits of all [the] fruit of the ground which you [sg.] bring-in from your [sg.] land which YHWH your [sg.] God [is] giving to you [sg.], and you [sg.] shall put [it] in the basket and go to the place which YHWH your [sg.] God will choose to cause his name to dwell there.",
+      "literary": "you shall gather a portion of the firstfruits from all the yield of the ground brought in from the land Yahweh your God is giving you, place it in a basket, and journey to the place Yahweh your God will choose to make his name dwell there.",
+      "dynamic": "you must take some of the firstfruits of all the crops you harvest from the soil of the land that Yahweh your God is giving you, put them in a basket, and carry them to the place that Yahweh your God will choose as a dwelling for his name.",
+      "exegetical_note": "Commands bringing agricultural רֵאשִׁית (H7225, locked ‘firstfruits,’ echoing Exod 23:19; 34:26; Deut 18:4; Swete LXX ἀπαρχῆς) of the fertile ground (locked אֲדָמָה H127, distinct from territorial אֶרֶץ H776 ‘land’) in a טֶנֶא (H2935, ‘woven basket,’ occurring ONLY at 26:2, 4 and 28:5, 17 in the OT; Swete LXX κάρταλλον) to the centralized sanctuary. FINAL D2 CENTRALIZATION FORMULA: Features the 6th and final occurrence in chs. 12–26 of the full Name-Theology formula הַמָּקוֹם אֲשֶׁר יִבְחַר יְהוָה אֱלֹהֶיךָ לְשַׁכֵּן שְׁמוֹ שָׁם (‘the place which Yahweh your God will choose to make his name dwell there,’ matching 12:11; 14:23; 16:2, 6, 11; locked שָׁכַן H7931; note SP reads past perfect בחר ‘has chosen’ pointing to Mount Gerizim vs. MT/LXX future יִבְחַר / ὃν ἂν ἐκλέξηται). MORPHOLOGICAL MIS-TAG OVERRIDE: Token #13 לָךְ is erroneously tagged HR/Sp2fs in OSHB, whereas it is a standard masculine singular (2ms) pausal form (‘to you [sg.]’). Contains 2× H3068 (יְהוָה, #10 and #21) and 2× H430 (אֱלֹהֶיךָ ‘your God,’ #11 and #22). Extant in 4QDeutᵍ (4Q34, 26:1–5) and 4QDeutᵏ² (4Q38a, 26:1–5)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DEU-26-P1",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall come to the priest who shall be in those days and say to him, “I declare today to YHWH your [sg.] God that I have entered into the land which YHWH swore to our fathers to give to us.”",
+      "literary": "Come before the priest serving in those days and say to him, “Today I declare to Yahweh your God that I have entered the land Yahweh swore to our fathers to give to us.”",
+      "dynamic": "Go to the priest who is serving at that time and say to him, “I declare today before Yahweh your God that I have entered the land that Yahweh swore to our ancestors to give us.”",
+      "exegetical_note": "Opens the sanctuary liturgy with a performative Hiphil qatal הִגַּדְתִּי הַיּוֹם (נָגַד H5046, ‘I declare today’; Swete LXX present Ἀναγγέλλω σήμερον), testifying publicly that Yahweh has kept his patriarchal land oath (cf. 1:8; 6:10; Gen 15:18; 26:3). TEXT-CRITICAL DETAIL (אֱלֹהֶיךָ vs. θεῷ μου): MT intriguingly scripts the lay worshiper addressing the officiating priest with ‘to Yahweh your God’ (אֱלֹהֶיךָ, acknowledging the priest’s consecrated service before Yahweh), whereas Swete LXX harmonizes to first-person singular Κυρίῳ τῷ θεῷ μου (‘to the Lord my God’). Contains 2× H3068 (יְהוָה, #12 and #20) and 1× H430 (אֱלֹהֶיךָ ‘your God,’ #13). Extant in 4QDeutᵍ (4Q34, 26:1–5) and 4QDeutᵏ² (4Q38a, 26:1–5)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DEU-26-P1",
+      "is_poetry": false,
+      "analytical": "And the priest shall take the basket from your [sg.] hand and set it down before [the] altar of YHWH your [sg.] God.",
+      "literary": "The priest shall receive the basket from your hand and place it down before the altar of Yahweh your God.",
+      "dynamic": "The priest will then accept the basket from your hand and place it before the altar of Yahweh your God.",
+      "exegetical_note": "Concise ritual mediation: the priest receives the firstfruits basket (הַטֶּנֶא H2935) from the worshiper’s hand and deposits it (Hiphil weqatal וְהִנִּיחוֹ, נוּחַ/יָנַח H3240, ‘set down / place,’ Swete LXX θήσει) before the altar (locked מִזְבֵּחַ H4196) of Yahweh, physically enacting Israel’s acknowledgment that the entire harvest belongs to Yahweh as covenant landlord. Contains 1× H3068 (יְהוָה, #8) and 1× H430 (אֱלֹהֶיךָ ‘your God,’ #9). Extant in 4QDeutᵍ (4Q34, 26:1–5) and 4QDeutᵏ² (4Q38a, 26:1–5)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DEU-26-P1",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall respond [declare] and say before YHWH your [sg.] God, “A wandering [perishing] Aramean [was] my father; and he went-down to Egypt and sojourned there with few men, and became there a great, mighty, and populous nation.",
+      "literary": "Then you shall respond and declare before Yahweh your God, “A wandering Aramean was my father; he journeyed down into Egypt and lived there as a sojourner with only a few people, yet there he grew into a nation—great, mighty, and numerous.",
+      "dynamic": "Then you will make this declaration before Yahweh your God: “My ancestor was a wandering Aramean. He went down to Egypt with only a small household and lived there as a resident alien, and there he grew into a great, powerful, and numerous nation.",
+      "exegetical_note": "Opens Israel’s iconic salvation-history confession (vv. 5–10a, a multi-verse direct speech closing mid-verse at v. 10a; famously analyzed by Gerhard von Rad as the ‘small historical credo’). SUPREME PHILOLOGICAL CRUX — אֲרַמִּי אֹבֵד אָבִי (#6–8): Four major grammatical and ancient textual readings exist and must be held in view: (1) Intransitive Qal participle ‘wandering / straying / fugitive’ (אָבַד H6 in its nomadic/lost sense, cf. Ps 119:176; Jer 50:6—adopted in primary tiers): ‘A wandering Aramean was my father,’ referring to Jacob, who lived twenty years in Paddan-aram with Laban and married Aramean wives before migrating to Egypt (Gen 28–31, 46); (2) Intransitive Qal participle ‘perishing / starving / destitute’ (primary lexical sense of אָבַד in BDB): ‘A perishing Aramean was my father,’ highlighting Jacob’s famine-threatened clan descending into Egypt to survive (Gen 45–46); (3) Swete LXX (Συρίαν ἀπέβαλεν ὁ πατήρ μου): ‘My father abandoned Syria [Aram],’ reading consonantal אֲרָם (‘Aram’) + transitive verb to avoid identifying Jacob ethnically as an Aramean; (4) Targum Onqelos and the classical rabbinic Passover Haggadah: ‘An Aramean [Laban] sought to destroy my father [Jacob],’ construing אֲרַמִּי as the transitive subject (Laban) and אָבִי as direct object! CRITICAL TRIPLE GLOSS OVERRIDES: (a) וְעָנִיתָ (#1, עָנָה I H6030a, solemn liturgical ‘respond / declare,’ Swete LXX ἀποκριθεὶς) strictly overrides OSHB ‘dwell’ (H6030d); (b) וַיָּגָר (#11, גּוּר I H1481a, ‘sojourned / resided as a resident alien,’ Swete LXX παρῴκησεν) strictly overrides OSHB ‘dread; be afraid’ (H1481c, contrast 18:22); (c) וָרָב (#20, רַב H7227, ‘populous / numerous’) overrides ‘chief.’ Rare archaic plural בִּמְתֵי מְעָט (מַת H4962, ‘with few men / small in number,’ cf. 4:27; 28:62; 33:6) contrasts dramatically with גּוֹי גָּדוֹל עָצוּם וָרָב (locked גּוֹי H1471 ‘nation,’ echoing Gen 12:2; Exod 1:7, 9). Contains 1× H3068 (יְהוָה, #4) and 1× H430 (אֱלֹהֶיךָ ‘your God,’ #5). Extant in BOTH 4QDeutᵍ (4Q34, ending at 26:5) and 4QDeutᵏ² (4Q38a, ending at 26:5)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DEU-26-P1",
+      "is_poetry": false,
+      "analytical": "And the Egyptians treated-us-badly and afflicted us, and laid upon us hard labor.",
+      "literary": "The Egyptians dealt harshly with us, oppressed us, and imposed crushing servitude upon us.",
+      "dynamic": "But the Egyptians mistreated us, oppressed us, and forced us into harsh slavery.",
+      "exegetical_note": "Continues the liturgical firstfruits credo (vv. 5–10a), dramatically shifting from third-person ‘my father’ (v. 5) to first-person plural ‘us’ (אֹתָנוּ ... וַיְעַנּוּנוּ ... עָלֵינוּ) so every subsequent Israelite generation personally identifies with the Exodus generation! CRITICAL GLOSS OVERRIDES: Piel wayyiqtol וַיְעַנּוּנוּ (#4, עָנָה II H6031b, ‘afflicted / oppressed / humiliated us,’ echoing Exod 1:11–12; Swete LXX ἐταπείνωσαν ἡμᾶς) strictly overrides the erroneous automated OSHB homograph gloss ‘be occupied; busied with’ (H6031c); also overrides ‘forasmuch as’ on עָלֵינוּ (#6). עֲבֹדָה קָשָׁה (‘hard labor / harsh bondage’) directly echoes Exod 1:14. All biblical Qumran Hebrew scrolls are lacunose at 26:6–13."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DEU-26-P1",
+      "is_poetry": false,
+      "analytical": "Then we cried-out to YHWH, [the] God of our fathers, and YHWH heard our voice and saw our affliction and our toil and our oppression.",
+      "literary": "So we cried out to Yahweh, the God of our fathers; Yahweh heard our voice and looked upon our suffering, our toil, and our oppression.",
+      "dynamic": "Then we cried out to Yahweh, the God of our ancestors, and Yahweh heard our cry and saw our misery, our exhausting labor, and our oppression.",
+      "exegetical_note": "Recalls the decisive turning point of Exodus (Exod 2:23–25; 3:7, 9): Israel’s distress cry (צָעַק H6817, ‘cry out’) is answered by Yahweh hearing (locked שָׁמַע H8085) and seeing a poignant threefold triad of suffering—עָנְיֵנוּ (‘our affliction,’ H6040), עֲמָלֵנוּ (‘our toil / misery,’ H5999), and לַחֲצֵנוּ (‘our oppression,’ H3906). NOTABLE SWETE LXX MINUSES: Swete LXX (Codex B) reads τὸν θεὸν ἡμῶν (‘our God,’ omitting אֲבֹתֵינוּ ‘of our fathers’) and condenses the three suffering nouns to two (τὴν ταπείνωσιν ἡμῶν καὶ τὸν θλιμμὸν ἡμῶν, omitting וְאֶת־עֲמָלֵנוּ ‘and our toil’). Contains 2× H3068 (יְהוָה, #3 and #7) and 1× H430 (אֱלֹהֵי ‘God of,’ #4). All biblical Qumran Hebrew scrolls are lacunose at 26:6–13."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DEU-26-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH brought us out from Egypt with a strong hand and with an outstretched arm, and with great terror, and with signs and with wonders;",
+      "literary": "Yahweh brought us forth from Egypt with a strong hand and an outstretched arm, amid great dread, with signs and with wonders.",
+      "dynamic": "So Yahweh brought us out of Egypt with a mighty hand and an outstretched arm, with awe-inspiring deeds, and with miraculous signs and wonders.",
+      "exegetical_note": "Recites the classic fivefold Deuteronomic deliverance liturgy (echoing 4:34; 5:15; 7:19; Jer 32:21): בְּיָד חֲזָקָה (‘with a strong/mighty hand’), בִזְרֹעַ נְטוּיָה (‘with an outstretched arm’), בְמֹרָא גָּדֹל (‘with great terror / awe-inspiring power,’ מוֹרָא H4172 from יָרֵא), בְאֹתוֹת (‘with signs,’ H226), and בְמֹפְתִים (‘with wonders,’ H4159). NOTABLE SWETE LXX DIVERGENCE & PLUS: Exactly as at 4:34, Swete LXX translates וּבְמֹרָא גָּדֹל as ἐν ὁράμασιν μεγάλοις (‘with great visions,’ reading consonantal מרא from רָאָה ‘see’ rather than יָרֵא ‘fear’!) and expands the verse with an emphatic plus αὐτὸς ἐν ἰσχύι αὐτοῦ τῇ μεγάλῃ (‘he himself with his great strength’) before ‘with a mighty hand.’ Contains 1× H3068 (יְהוָה, #2). All biblical Qumran Hebrew scrolls are lacunose at 26:6–13."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DEU-26-P1",
+      "is_poetry": false,
+      "analytical": "and he brought us to this place and gave to us this land, a land flowing-with milk and honey.",
+      "literary": "He led us to this very place and bestowed this land upon us—a land flowing with milk and honey.",
+      "dynamic": "He guided us here to this place and gave us this land—a land flowing with milk and honey.",
+      "exegetical_note": "Bridges redemption out of Egypt directly to gift of the land (deliberately compressing Sinai and the forty-year wilderness trek so the entire credo pivots from bondage to harvest gratitude!). Demonstrative אֶל־הַמָּקוֹם הַזֶּה (‘to this place’) carries dual resonance—immediately the chosen sanctuary where the worshiper stands (v. 2) and broadly the promised homeland (אֶרֶץ זָבַת חָלָב וּדְבָשׁ, ‘a land flowing with milk and honey,’ echoing Exod 3:8; Deut 6:3; 11:9; locked אֶרֶץ H776 bis). Swete LXX aligns 1:1. All biblical Qumran Hebrew scrolls are lacunose at 26:6–13."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DEU-26-P1",
+      "is_poetry": false,
+      "analytical": "And now, behold, I have brought [the] firstfruits of [the] fruit of the ground which you [sg.] have given to me, YHWH.” And you [sg.] shall set it down before YHWH your [sg.] God, and bow-down [worship] before YHWH your [sg.] God.",
+      "literary": "And now, behold, I have brought the firstfruits of the ground’s yield that you, O Yahweh, have given me.” Then you shall place it before Yahweh your God and bow in reverence before Yahweh your God.",
+      "dynamic": "And now I have brought the firstfruits of the soil that you, Yahweh, have given to me.” Then set the basket down before Yahweh your God and bow down in worship before Yahweh your God.",
+      "exegetical_note": "Closes the multi-verse firstfruits confession (begun at v. 5) mid-verse right after vocative יְהוָה (#11, concluding the worshiper’s direct address to God with locked רֵאשִׁית H7225 ‘firstfruits’ and אֲדָמָה H127 ‘ground’), before Moses resumes 2ms ritual instruction: setting the basket down (וְהִנַּחְתּוֹ, Hiphil נוּחַ/יָנַח H3240—either repeating the placement in v. 4 or indicating the worshiper’s own formal presentation while holding/waving the basket, cf. m. Bikkurim 3:6) and bowing in prostrate worship (Hishtaphel וְהִשְׁתַּחֲוִיתָ, שָׁחָה H7812; Swete LXX προσκυνήσεις). SWETE LXX PLUS & MINUS: Swete LXX appends a harmonistic plus γῆν ῥέουσαν γάλα καὶ μέλι (‘a land flowing with milk and honey,’ duplicating v. 9) after vocative Κύριε, and then completely OMITS the following clause וְהִנַּחְתּוֹ לִפְנֵי יְהוָה אֱלֹהֶיךָ (#12–15) by homoioteleuton (skipping from the first לִפְנֵי יְהוָה אֱלֹהֶיךָ to the second!). TRIPLE DIVINE NAME: Contains 3× H3068 (יְהוָה, #11, #14, and #18) and 2× H430 (אֱלֹהֶיךָ ‘your God,’ #15 and #19). All biblical Qumran Hebrew scrolls are lacunose at 26:6–13."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DEU-26-P1",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall rejoice in all the good which YHWH your [sg.] God has given to you [sg.] and to your [sg.] house—you [sg.] and the Levite and the sojourner [resident-alien] who [is] in your [sg.] midst.",
+      "literary": "Then you shall rejoice over every good thing Yahweh your God has bestowed upon you and your household—together with the Levite and the resident alien in your midst.",
+      "dynamic": "Then celebrate all the good things that Yahweh your God has given to you and your household—you, along with the Levite and the resident alien living among you.",
+      "exegetical_note": "Culminates the firstfruits ritual in joyful communal feasting (וְשָׂמַחְתָּ בְכָל־הַטּוֹב, locked טוֹב H2896 ‘good,’ echoing 12:7, 12, 18; 16:11, 14), deliberately including the two landless covenant groups—the Levite (locked לֵוִי H3881) and the resident alien (locked גֵּר H1616; Swete LXX ὁ προσήλυτος)—so material gratitude toward Yahweh immediately overflows into inclusive hospitality. Overrides automated OSHB gloss ‘between’ on וּלְבֵיתֶךָ (#9, H1004a ‘and to your house/household’). Contains 1× H3068 (יְהוָה, #7) and 1× H430 (אֱלֹהֶיךָ ‘your God,’ #8). All biblical Qumran Hebrew scrolls are lacunose at 26:6–13."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DEU-26-P2",
+      "is_poetry": false,
+      "analytical": "When you [sg.] finish tithing all [the] tithe of your [sg.] produce in the third year, [the] year of the tithe, and you [sg.] give [it] to the Levite, to the sojourner [resident-alien], to the orphan, and to the widow, so that they may eat within your [sg.] gates and be satisfied,",
+      "literary": "When you finish setting aside the entire tithe of your harvest in the third year—the year of the tithe—and distribute it to the Levite, the resident alien, the fatherless, and the widow, so that they may eat inside your gates and be satisfied,",
+      "dynamic": "When you have finished setting aside a full tenth of all your produce in the third year—the year of the tithe—you must give it to the Levite, the resident alien, the orphan, and the widow, so that they may eat within your towns and be satisfied.",
+      "exegetical_note": "WLC paragraph start introducing the solemn triennial charity-tithe declaration (vv. 12–15, directly complementing the third-year poor-tithe statute of 14:28–29). In the third and sixth years of the sabbatical cycle—שְׁנַת הַמַּעֲשֵׂר (‘the year of the tithe,’ מַעֲשֵׂר H4643)—the entire tithe remains in local towns (בִּשְׁעָרֶיךָ) to sustain the four landless groups: Levite, resident alien, orphan, and widow. SWETE LXX HALAKHIC VARIANT: Swete LXX translates שְׁנַת הַמַּעֲשֵׂר interpretively as τὸ δεύτερον ἐπιδέκατον (‘the second tithe’), reflecting Second Temple Jewish halakhah that harmonized the Levitical ‘first tithe’ of Numbers 18 with the ‘second’ and ‘third-year poor’ tithe of Deuteronomy 14 and 26 (compare Tobit 1:7–8; Josephus, Ant. 4.240), and renders וְשָׂבֵעוּ (‘and be satisfied/filled’) as καὶ εὐφρανθήσονται (‘and they shall rejoice’). EXTANT EARLY GREEK PAPYRUS: While all biblical Qumran Hebrew scrolls are lacunose at 26:6–13, non-Qumran Egyptian Greek papyrus P.Ryl. 458 (Rahlfs 957, c. 150 BCE—the oldest extant Greek LXX manuscript!) preserves LXX 26:12 strictly here!"
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DEU-26-P2",
+      "is_poetry": false,
+      "analytical": "then you [sg.] shall say before YHWH your [sg.] God, “I have removed [cleared-out] the sacred-portion from the house, and also I have given it to the Levite and to the sojourner [resident-alien], to the orphan and to the widow, according-to all your [sg.] commandment which you [sg.] commanded me; I have not transgressed from your [sg.] commandments and I have not forgotten.",
+      "literary": "then you shall speak before Yahweh your God, “I have cleared out the sacred portion from my house and have given it to the Levite, the resident alien, the fatherless, and the widow, fulfilling every commandment you have laid upon me; I have neither transgressed your commands nor forgotten them.",
+      "dynamic": "Then you will declare before Yahweh your God, “I have removed the sacred portion from my house and have given it to the Levite, the resident alien, the orphan, and the widow, just as you commanded me. I have not violated any of your commands, nor have I forgotten them.",
+      "exegetical_note": "Opens the three-verse triennial tithe confession and prayer (vv. 13–15, remaining open through v. 14 and closing at the end of v. 15; later institutionalized as viddui maʿaser / biʿur maʿaserot, m. Maʿaser Sheni 5:10–15). CRITICAL GLOSS OVERRIDES: Piel qatal בִּעַרְתִּי (#5, בָּעַר H1197a, ‘I have cleared out / removed,’ Swete LXX Ἐξεκάθαρα ‘I have purged/cleared out’) strictly overrides the erroneous automated OSHB homograph gloss ‘be brutish; be stupid’ (H1197b)—here signifying conscientiously discharging all consecrated tithe produce (הַקֹּדֶשׁ, locked קֹדֶשׁ H6944 ‘the sacred portion,’ Swete LXX plural τὰ ἅγια) from domestic stores so none is withheld for private use; also overrides ‘between’ on הַבַּיִת (#8, H1004a ‘the house,’ Swete LXX τῆς οἰκίας μου ‘my house’). Locked מִצְוָה (H4687, ‘commandment’). Contains 1× H3068 (יְהוָה, #3) and 1× H430 (אֱלֹהֶיךָ ‘your God,’ #4). All biblical Qumran Hebrew scrolls are lacunose at 26:6–13."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DEU-26-P2",
+      "is_poetry": false,
+      "analytical": "I have not eaten of it in my mourning, and I have not removed [any] of it while unclean, and I have not given [any] of it to [the] dead; I have listened to [the] voice of YHWH my God; I have done according-to all that you [sg.] commanded me.",
+      "literary": "I have eaten none of it while in mourning, removed none of it while unclean, nor given any of it to the dead. I have obeyed the voice of Yahweh my God and performed all that you commanded me.",
+      "dynamic": "I have not eaten any of it while in mourning, I have not removed any of it while ceremonially unclean, and I have not offered any of it to the dead. I have obeyed Yahweh my God and done everything you commanded me.",
+      "exegetical_note": "Continues the solemn negative oath of ritual integrity (vv. 13–15), outlawing three pagan or defiling misuses of sacred tithe food: consuming it in corpse-defiled mourning (compare Hos 9:4 ‘bread of mourners’), handling/removing it while ritually unclean (locked טָמֵא H2931, cf. Lev 22:3), or offering it as a funerary food-libation to the dead (לְמֵת—ancient Canaanite and Mesopotamian ancestor-feeding rites, condemned in Ps 106:28 and Sir 30:18!). CRITICAL TRIPLE MORPHOLOGICAL MIS-TAG OVERRIDE (3× מִמֶּנּוּ): Tokens #4, #7, and #11 (מִמֶּנּוּ) are ALL erroneously tagged HR/Sp1cp (‘of/from us’) in OSHB, whereas ALL THREE are unequivocally 3ms (‘of it / any of it,’ referring back to masculine singular הַקֹּדֶשׁ ‘the sacred portion’ in v. 13; 100% confirmed by Swete LXX ἀπ᾽ αὐτῶν 3×)! CRITICAL DUAL GLOSS OVERRIDES: (1) Token #3 בְאֹנִי (אָוֶן / אֹן II H205, ‘in my mourning / sorrow,’ Swete LXX ἐν ὀδύνῃ μου ‘in my grief’) strictly overrides OSHB ‘trouble; wickedness; idolatry’ (contrast H202 אֹנוֹ ‘his vigor’ at 21:17); (2) Token #6 בִעַרְתִּי (בָּעַר H1197a, ‘I have removed,’ Swete LXX οὐκ ἐκάρπωσα ‘I have not offered/consumed’) strictly overrides ‘be brutish; be stupid.’ Notice Swete LXX reads τοῦ θεοῦ ἡμῶν (‘our God’) for MT אֱלֹהָי (‘my God’). Contains 1× H3068 (יְהוָה, #15) and 1× H430 (אֱלֹהָי ‘my God,’ #16). EXTANT ARCHAIC PALEO-HEBREW SCROLL: 4QpaleoDeutˢ (4Q46, DJD IX, c. 250–200 BCE—among the oldest extant biblical manuscripts from Qumran!) is preserved STRICTLY at 26:14–15 ONLY!"
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DEU-26-P2",
+      "is_poetry": false,
+      "analytical": "Look-down from [the] habitation of your [sg.] holiness, from the heavens, and bless your [sg.] people Israel and the ground which you [sg.] have given to us, just as you [sg.] swore to our fathers, a land flowing-with milk and honey.”",
+      "literary": "Look down from your holy dwelling place, from the heavens above, and bless your people Israel and the ground you have given us—a land flowing with milk and honey, just as you swore to our fathers.”",
+      "dynamic": "Look down from your holy dwelling place in heaven and bless your people Israel and the land you have given us—a land flowing with milk and honey, just as you swore to our ancestors.”",
+      "exegetical_note": "Crowns the triennial tithe liturgy (closing the multi-verse direct speech begun at v. 13) with a transcendent prayer that anchors Deuteronomic Name Theology: while Yahweh causes his ‘name’ to dwell at the earthly sanctuary (v. 2), Yahweh himself reigns in מְעוֹן קָדְשְׁךָ מִן־הַשָּׁמַיִם (‘your holy habitation, from heaven,’ locked קֹדֶשׁ H6944 and שָׁמַיִם H8064; Swete LXX ἐκ τοῦ οἴκου τοῦ ἁγίου σου ἐκ τοῦ οὐρανοῦ; echoing 1 Kgs 8:27, 30; Isa 63:15; Zech 2:17). Paragogic Hiphil imperative הַשְׁקִיפָה (שָׁקַף H8259, ‘look down graciously’) appeals for divine blessing (locked בָּרַךְ H1288) on both people and fertile soil (locked אֲדָמָה H127 and אֶרֶץ H776). Overrides automated OSHB glosses ‘kinsman’ on עַמְּךָ (#8) and ‘Ēl persisteth’ on יִשְׂרָאֵל (#10). Swete LXX reads αὐτοῖς (‘to them’) for MT לָנוּ (‘to us’) and adds δοῦναι ἡμῖν (‘to give to us’) after ‘to our fathers.’ Extant in archaic Paleo-Hebrew 4QpaleoDeutˢ (4Q46, DJD IX, strictly 26:14–15 ONLY)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DEU-26-P3",
+      "is_poetry": false,
+      "analytical": "This day YHWH your [sg.] God [is] commanding you [sg.] to do these statutes and the judgments [ordinances]; and you [sg.] shall keep and do them with all your [sg.] heart and with all your [sg.] soul.",
+      "literary": "Today Yahweh your God commands you to observe these statutes and ordinances; keep them carefully, carrying them out with all your heart and with all your soul.",
+      "dynamic": "Today Yahweh your God is commanding you to obey these statutes and decrees. You must carefully follow them with all your heart and with all your soul.",
+      "exegetical_note": "WLC paragraph start closing the entire Deuteronomic Law Code (chs. 12–26) with a deliberate structural inclusio echoing 12:1 (אֵלֶּה הַחֻקִּים וְהַמִּשְׁפָּטִים ‘these statutes and ordinances,’ locked חֹק H2706 and מִשְׁפָּט H4941) and culminating in the wholehearted devotion refrain of the Shema (6:5; 10:12; 11:13): בְּכָל־לְבָבְךָ וּבְכָל־נַפְשֶׁךָ (‘with all your heart and with all your soul,’ locked נֶפֶשׁ H5315). Swete LXX shifts the second half to second-person plural (φυλάξεσθε ... ὑμῶν) and adds πάντα (‘all’) before ‘statutes.’ Contains 1× H3068 (יְהוָה, #3) and 1× H430 (אֱלֹהֶיךָ ‘your God,’ #4). All biblical Qumran Hebrew scrolls are lacunose at 26:16–17."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DEU-26-P3",
+      "is_poetry": false,
+      "analytical": "YHWH you [sg.] have declared [avouched] today to be to you [sg.] for God, and to walk in his ways, and to keep his statutes and his commandments and his judgments [ordinances], and to listen to his voice.",
+      "literary": "This day you have solemnly affirmed that Yahweh is your God—that you will walk in his ways, observe his statutes, commandments, and ordinances, and heed his voice.",
+      "dynamic": "Today you have solemnly declared that Yahweh is your God, pledging to walk in his ways, keep his statutes, commands, and decrees, and listen to his voice.",
+      "exegetical_note": "First half of the reciprocal covenant ratification ceremony (vv. 17–19), echoing ancient Near Eastern suzerain-vassal mutual declarations. UNIQUE OT HAPAX HIPHIL PAIR (הֶאֱמַרְתָּ #3 here & הֶאֱמִירְךָ v. 18#2): These are the ONLY TWO Hiphil occurrences of אָמַר (H559, normally Qal ‘say’) in the entire Hebrew Bible! Causative syntax literally means ‘you have caused Yahweh to declare today [that he will be your God]’—idiomatically ‘you have solemnly declared / avouched Yahweh today’ (BDB ‘avow / avouch’; Swete LXX interprets covenantally as εἵλου ‘you have chosen,’ while reading τὸν θεὸν for אֶת־יְהוָה and omitting וּמִצְוֺתָיו ‘and his commandments’). Combines locked שָׁמַר (H8104), חֹק (H2706), מִצְוָה (H4687), מִשְׁפָּט (H4941), and שָׁמַע (H8085). Contains 1× H3068 (יְהוָה, #2) and 1× H430 (לֵאלֹהִים ‘for God,’ #7). EXTANT EARLY GREEK PAPYRUS: While all biblical Qumran Hebrew scrolls are lacunose at 26:16–17, non-Qumran Egyptian Greek papyrus P.Ryl. 458 (Rahlfs 957, c. 150 BCE) preserves LXX 26:17–19!"
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DEU-26-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH has declared [avouched] you [sg.] today to be to him for a people of treasured-possession [private-treasure], just as he spoke to you [sg.], and to keep all his commandments,",
+      "literary": "And this day Yahweh has solemnly affirmed that you are his own people, his treasured possession, just as he spoke to you, and that you are to observe all his commandments—",
+      "dynamic": "And today Yahweh has solemnly declared that you are his own people—his treasured possession—just as he promised you, and that you are to obey all his commands,",
+      "exegetical_note": "Second half of the reciprocal Hiphil pair: וַיהוָה הֶאֱמִירְךָ הַיּוֹם (‘And Yahweh has solemnly declared / avouched you today’; Swete LXX καὶ Κύριος εἵλατό σε σήμερον ‘and the Lord has chosen you today’). LOCKED PENTATEUCHAL GEM (עַם סְגֻלָּה, #6–7): Locked סְגֻלָּה (H5459, ‘treasured possession / royal private treasure,’ occurring ONLY 4× in the Torah—Exod 19:5; Deut 7:6; 14:2; 26:18!—Swete LXX λαὸν περιούσιον, directly echoed in Titus 2:14 and 1 Pet 2:9) crowns the entire Deuteronomic Law Code with Yahweh’s covenant affection. MORPHOLOGICAL MIS-TAG & GLOSS OVERRIDES: Token #10 לָךְ is erroneously tagged HR/Sp2fs in OSHB, whereas it is a standard masculine singular (2ms) pausal form (‘to you [sg.]’); overrides ‘kinsman’ on לְעַם (#6, H5971 ‘people’). Contains 1× H3068 (יְהוָה, #1) and locked מִצְוָה (H4687). Extant in 4QDeutᶠ (4Q33, DJD XIV, 26:18–19) and non-Qumran Egyptian Greek papyrus P.Ryl. 458 (LXX 26:17–19)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DEU-26-P3",
+      "is_poetry": false,
+      "analytical": "and to set you [sg.] high above all the nations which he has made, for praise and for a name [fame] and for glory [honor], and for you [sg.] to be a holy people to YHWH your [sg.] God, just as he has spoken.",
+      "literary": "and that he will exalt you high above every nation he has made, for praise, renown, and honor, so that you shall stand as a holy people to Yahweh your God, just as he has spoken.",
+      "dynamic": "and that he will raise you high above all the nations he has made, bringing you praise, fame, and honor, and that you will be a holy people belonging to Yahweh your God, just as he promised.",
+      "exegetical_note": "Seals both ch. 26 and the entire central Deuteronomic Law Code (chs. 12–26) with Israel’s exalted international calling. CRITICAL EPITHET DISTINCTION (עֶלְיוֹן, H5945, #2): Unlike Gen 14:18–22 and Deut 32:8 where עֶלְיוֹן functions as the divine title ‘Most High,’ here it is strictly a comparative adjective applied to Israel—וּלְתִתְּךָ עֶלְיוֹן עַל כָּל־הַגּוֹיִם (‘to set you high above all the nations,’ Swete LXX ὑπεράνω πάντων τῶν ἐθνῶν; echoed verbatim at 28:1!). The threefold vocation לִתְהִלָּה וּלְשֵׁם וּלְתִפְאָרֶת (‘for praise, for fame/renown, and for honor/beauty,’ echoed in Jer 13:11; 33:9; Zeph 3:19–20) finds its true center in covenant consecration—עַם־קָדֹשׁ לַיהוָה אֱלֹהֶיךָ (‘a holy people to Yahweh your God,’ echoing Exod 19:6 and framing chs. 12–26 with 7:6; 14:2, 21). Overrides automated OSHB glosses ‘forasmuch as’ on עַל (#3) and ‘kinsman’ on עַם (#12); locked גּוֹי (H1471, ‘nation’). Contains 1× H3068 (יְהוָה, #14) and 1× H430 (אֱלֹהֶיךָ ‘your God,’ #15). Extant in 4QDeutᶜ (4Q30, DJD XIV, 26:19), 4QDeutᶠ (4Q33, 26:18–19), and non-Qumran Egyptian Greek papyrus P.Ryl. 458 (LXX 26:17–19)."
+    }
+  ]
+}

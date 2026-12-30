@@ -1,0 +1,365 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 68,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-68-P1",
+      "title": "The Divine Warrior Arises and Defends the Vulnerable",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "PSA-68-P2",
+      "title": "The March from Sinai and the Scattering of Rival Kings",
+      "start_verse": 8,
+      "end_verse": 15
+    },
+    {
+      "id": "PSA-68-P3",
+      "title": "From Sinai to Zion: Triumphal Ascent and Deliverance from Death",
+      "start_verse": 16,
+      "end_verse": 21
+    },
+    {
+      "id": "PSA-68-P4",
+      "title": "Conquest of Foes and the Festive Procession of the Tribes",
+      "start_verse": 22,
+      "end_verse": 28
+    },
+    {
+      "id": "PSA-68-P5",
+      "title": "Homage of the Nations to the Rider of the Ancient Heavens",
+      "start_verse": 29,
+      "end_verse": 36
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-68-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster]. Of David. A psalm [melody], a song.",
+      "literary": "For the choirmaster. Of David. A psalm, a song.",
+      "dynamic": "For the choir director. Of David. A psalm, a song.",
+      "exegetical_note": "Masoretic paragraph start; MT 68:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 68:2–36 = EV 68:1–35; Swete 67:1–36 aligns 1:1 with MT). Swete 67:1 reads Εἰς τὸ τέλος· τῷ Δαυείδ, ψαλμὸς ᾠδῆς. Monumental archaic victory hymn—one of the most lexically dense and anciently resonant poems in the Psalter—celebrating God’s march from Sinai to Zion with rich divine-name variety: 26 occurrences of אֱלֹהִים, 5 of אֵל, 6 of standalone אֲדֹנָי, 2 of יְהוָה (H3068: vv. 17, 27), 1 inverted compound וְלֵיהוִה אֲדֹנָי (H3069 + H136: v. 21), 2 of shortened יָהּ (H3050: vv. 5, 19), and 1 of שַׁדַּי (v. 15)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-68-P1",
+      "is_poetry": true,
+      "analytical": "Let God arise;\nlet his enemies scatter,\nand let those-hating him flee from before his face!",
+      "literary": "Let God arise;\nmay his enemies scatter,\nand may those who hate him flee from before him!",
+      "dynamic": "Let God rise up!\nMay his enemies scatter in every direction,\nand let all who hate him flee from his presence!",
+      "exegetical_note": "MT 68:2 [EV 68:1]; Swete 67:2 (Ἀναστήτω ὁ θεός, καὶ διασκορπισθήτωσαν οἱ ἐχθροὶ αὐτοῦ, καὶ φυγέτωσαν οἱ μισοῦντες αὐτὸν ἀπὸ προσώπου αὐτοῦ.). Direct Elohistic adaptation of Moses’ wilderness ark-marching cry in Num 10:35 (changing imperative קוּמָה יְהוָה ‘Arise, O Yahweh’ to 3ms jussive יָקוּם אֱלֹהִים ‘Let God arise,’ קוּם H6965—never the absurd automated gloss ‘Leb Qamay’!). Launches the entire psalm as a liturgical procession of the ark."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-68-P1",
+      "is_poetry": true,
+      "analytical": "As smoke is-driven-away, you drive-[them]-away;\nas wax melts from before fire,\n[so] let [the] wicked perish from before God.",
+      "literary": "As smoke is blown away, so drive them away;\nas wax melts before the fire,\nso let the wicked perish before God.",
+      "dynamic": "Blow them away as wind scatters smoke;\nas wax melts away before a blazing fire,\nso let the wicked perish in the presence of God.",
+      "exegetical_note": "MT 68:3 [EV 68:2]; Swete 67:3 (ὡς ἐκλείπει καπνὸς ἐκλιπέτωσαν· ὡς τήκεται κηρὸς ἀπὸ προσώπου πυρός, οὕτως ἀπόλοιντο οἱ ἁμαρτωλοὶ ἀπὸ προσώπου τοῦ θεοῦ.). Pairs Niphal infinitive כְּהִנְדֹּף (נָדַף ‘be driven/blown away,’ H5086) with sudden 2ms Qal imperfect תִּנְדֹּף (‘you drive [them] away’—addressing God directly; note Swete smooths to 3pl ἐκλιπέτωσαν ‘let them vanish’). Twin similes of dispersing smoke (עָשָׁן, H6227) and melting wax (דּוֹנַג, H1749; cf. Ps 97:5; Mic 1:4) portray effortless divine victory."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-68-P1",
+      "is_poetry": true,
+      "analytical": "But [the] righteous shall be-glad, they shall exult before God,\nand they shall rejoice with gladness.",
+      "literary": "But let the righteous be glad and exult before God;\nlet them celebrate with overflowing joy.",
+      "dynamic": "Meanwhile, let the righteous be filled with gladness and exult before God;\nlet them celebrate with radiant joy.",
+      "exegetical_note": "MT 68:4 [EV 68:3]; Swete 67:4 (καὶ οἱ δίκαιοι εὐφρανθήτωσαν, διάψαλμα. ἀγαλλιάσθωσαν ἐνώπιον τοῦ θεοῦ, τερφθήτωσαν ἐν εὐφροσύνῃ.). Stacks three distinct joy verbs—שָׂמַח (‘be glad,’ H8055), עָלַץ (‘exult,’ H5970), and שׂוּשׂ (‘rejoice,’ H7797) + cognate noun שִׂמְחָה (‘gladness,’ H8057)—contrasting the joyful assembly with the vanishing wicked of v. 3. Note that Swete 67:4 inserts an extra διάψαλμα (‘Selah’) mid-verse absent from MT."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-68-P1",
+      "is_poetry": true,
+      "analytical": "Sing to God, sing-praise [to] his name;\ncast-up [a highway] for the one-riding through the desert-plains [or: clouds]—\nYah [is] his name—and exult before him!",
+      "literary": "Raise song to God, chant praises to his name;\ncast up a highway for the Rider of the desert plains—\nYah is his name—and exult before his face!",
+      "dynamic": "Sing to God and sing praises to his name!\nClear a royal highway for the one who rides across the desert plains—\nhis name is Yah—and celebrate with joy in his presence!",
+      "exegetical_note": "MT 68:5 [EV 68:4]; Swete 67:5 (ᾄσατε τῷ θεῷ, ψάλατε τῷ ὀνόματι αὐτοῦ· ὁδοποιήσατε τῷ ἐπιβεβηκότι ἐπὶ δυσμῶν· Κύριος ὄνομα αὐτῷ· καὶ ἀγαλλιᾶσθε ἐνώπιον αὐτοῦ.). WLC marks a paseq after שִׁירוּ. Famous archaic crux: Qal imperative סֹלּוּ (סָלַל ‘cast up a highway,’ H5549; cf. Isa 40:3; 57:14; 62:10) precedes לָרֹכֵב בָּעֲרָבוֹת. In MT vocalization, עֲרָבוֹת is plural of עֲרָבָה (‘desert-plain, steppe,’ H6160—fitting the wilderness march of v. 8; note Swete ἐπὶ δυσμῶν ‘upon the west’ linked it to עֶרֶב ‘evening/west’). Comparative Northwest Semitic philology also notes a striking polemical echo of Ugaritic rkb ʿrpt (‘Rider of the Clouds,’ Baal’s storm-deity epithet, mirrored in v. 34 לָרֹכֵב בִּשְׁמֵי שְׁמֵי־קֶדֶם and Isa 19:1), here claimed exclusively for Israel’s God: בְּיָהּ שְׁמוֹ uses beth essentiae with the poetic shortened Covenant Name יָהּ (‘Yah,’ H3050; first of 2 occurrences in Ps 68, cf. v. 19; Exod 15:2)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-68-P1",
+      "is_poetry": true,
+      "analytical": "Father of [the] fatherless and judge [advocate] of widows\n[is] God in his holy dwelling.",
+      "literary": "A father to orphans and advocate for widows—\nsuch is God within his sacred dwelling.",
+      "dynamic": "A father to orphans and an advocate for widows—\nthat is who God is in his holy home.",
+      "exegetical_note": "MT 68:6 [EV 68:5]; Swete 67:6 (ταραχθήσονται ἀπὸ προσώπου αὐτοῦ, τοῦ πατρὸς τῶν ὀρφανῶν καὶ κριτοῦ τῶν χηρῶν· ὁ θεὸς ἐν τόπῳ ἁγίῳ αὐτοῦ.). Unites the cosmic storm-marcher of v. 5 with intimate covenant compassion for society’s most vulnerable: יְתוֹמִים (‘orphans, fatherless,’ H3490) and אַלְמָנוֹת (‘widows,’ H490; cf. Deut 10:18; Ps 146:9). Rare judicial noun דַּיָּן (‘judge, legal advocate,’ H1781; only here and 1 Sam 24:16 in Hebrew OT) pairs with מָעוֹן קָדְשׁוֹ (‘his holy habitation,’ H4583 + H6944; cf. Deut 26:15). Note Swete prepends ταραχθήσονται ἀπὸ προσώπου αὐτοῦ (‘they shall be troubled before him’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-68-P1",
+      "is_poetry": true,
+      "analytical": "God settles [the] solitary into a home;\nhe brings-out prisoners into prosperity,\nbut [the] rebellious dwell [in] a scorched-land.",
+      "literary": "God settles the lonely within a household;\nhe brings the bound captives into thriving freedom,\nwhile rebels inhabit a sun-baked wasteland.",
+      "dynamic": "God places the lonely into families and homes;\nhe leads captives out into freedom and thriving,\nwhile rebels are left to live in a sun-scorched wasteland.",
+      "exegetical_note": "MT 68:7 [EV 68:6]; Swete 67:7 (ὁ θεὸς κατοικίζει μονοτρόπους ἐν οἴκῳ, ἐξάγων πεπεδημένους ἐν ἀνδρίᾳ, ὁμοίως τοὺς παραπικραίνοντας, τοὺς κατοικοῦντας ἐν τάφοις.). WLC marks two paseqs (after אֱלֹהִים and after יְחִידִים). Features two biblical hapax legomena: intensive feminine plural בַּכּוֹשָׁרוֹת (כּוֹשָׁרָה ‘prosperity, favorable fortune,’ H3574; some link to Ugaritic kṯrt ‘singing/music’; Swete ἐν ἀνδρίᾳ ‘with vigor’) and צְחִיחָה (‘scorched, parched land,’ H6707; Swete ἐν τάφοις ‘in tombs’). Directional he on בַּיְתָה (‘homeward, into a household,’ H1004) expresses tender belonging for יְחִידִים (‘the solitary/lonely,’ H3173)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-68-P2",
+      "is_poetry": true,
+      "analytical": "God, at your going-forth before your people,\nat your marching through [the] wilderness,\nSelah",
+      "literary": "O God, when you went forth before your people,\nwhen you marched across the trackless wilderness,\nSelah",
+      "dynamic": "God, when you went out at the head of your people,\nwhen you strode across the desolate wilderness,\nSelah",
+      "exegetical_note": "MT 68:8 [EV 68:7]; Swete 67:8 (ὁ θεός, ἐν τῷ ἐκπορεύεσθαί σε ἐνώπιον τοῦ λαοῦ σου, ἐν τῷ διαβαίνειν σε τὴν ἔρημον, διάψαλμα.). Closely parallels the archaic Song of Deborah in Judg 5:4 (replacing Seir/Edom with ‘before your people’ and יְשִׁימוֹן ‘wasteland, wilderness,’ H3452). First of three סֶלָה (H5542; Swete διάψαλμα) markers in Psalm 68, pausing dramatically right before the cosmic upheaval of v. 9."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-68-P2",
+      "is_poetry": true,
+      "analytical": "[The] earth quaked, even [the] heavens dripped before God—\nthis [One of] Sinai—\nbefore God, [the] God of Israel.",
+      "literary": "the earth shook, and the heavens poured down rain before God,\nthe One of Sinai—\nbefore God, the God of Israel.",
+      "dynamic": "the earth shook and the skies poured down rain before God,\nthe One of Sinai—\nbefore God, the God of Israel.",
+      "exegetical_note": "MT 68:9 [EV 68:8]; Swete 67:9 (γῆ ἐσείσθη, καὶ γὰρ οἱ οὐρανοὶ ἔσταξαν ἀπὸ προσώπου τοῦ θεοῦ τοῦ Σινά, ἀπὸ προσώπου τοῦ θεοῦ Ἰσραήλ.). WLC marks a paseq after רָעָשָׁה. Almost verbatim Elohistic adaptation of Judg 5:4–5, preserving the archaic Northwest Semitic divine epithet זֶה סִינַי (‘this One of Sinai,’ H2088 + H5514—relative-demonstrative זֶה = ‘the One of,’ confirmed by Swete τοῦ θεοῦ τοῦ Σινά; also construed as appositional ‘even Sinai itself [quaked]’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-68-P2",
+      "is_poetry": true,
+      "analytical": "A rain of generous-gifts you shed-abroad, God;\nyour inheritance, even [when] weary—you yourself established [restored] it.",
+      "literary": "Abundant rain you poured down, O God;\nyour inheritance was parched and weary, and you restored it.",
+      "dynamic": "You poured down generous showers of rain, God;\nwhen your chosen land grew parched and exhausted, you revived it.",
+      "exegetical_note": "MT 68:10 [EV 68:9]; Swete 67:10 (βροχὴν ἑκούσιον ἀφοριεῖς, ὁ θεός, τῇ κληρονομίᾳ σου· καὶ ἠσθένησεν, σὺ δὲ κατηρτίσω αὐτήν.). Construct גֶּשֶׁם נְדָבוֹת (‘rain of freewill generosity,’ H1653 + H5071) + Hiphil תָּנִיף (נוּף ‘wave, shed abroad,’ H5130; Swete ἀφοριεῖς ‘set apart’) portrays abundant seasonal rainfall—or wilderness manna and Canaan’s fertility—refreshing God’s weary נַחֲלָה (‘inheritance,’ H5159; Niphal ptc. נִלְאָה from לָאָה ‘be weary,’ H3811) by Polel כוֹנַנְתָּהּ (כּוּן ‘establish firmly, restore,’ H3559)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-68-P2",
+      "is_poetry": true,
+      "analytical": "Your community [flock] dwelt in it;\nyou provided in your goodness for the poor, God.",
+      "literary": "Your flock found a home within it;\nin your goodness, O God, you provided for the needy.",
+      "dynamic": "Your people settled safely in that land;\nout of your goodness, God, you provided generously for the poor.",
+      "exegetical_note": "MT 68:11 [EV 68:10]; Swete 67:11 (τὰ ζῶά σου κατοικοῦσιν ἐν αὐτῇ, ἡτοίμασας ἐν τῇ χρηστότητί σου τῷ πτωχῷ.). Noun חַיָּתְךָ is BDB חַיָּה II (‘community, troop, company,’ H2416, taking plural verb יָשְׁבוּ; cf. 2 Sam 23:11, 13; note Swete τὰ ζῶά σου ‘your living creatures/flock’ read חַיָּה I). Pairs God’s gift of Canaan with sustained care for הֶעָנִי (‘the poor/afflicted,’ H6041)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-68-P2",
+      "is_poetry": true,
+      "analytical": "[The] Lord gives a word [command];\nthe women-bearing-good-tidings [are] a great host:",
+      "literary": "The Lord sends forth the word;\na vast company of women herald the good tidings:",
+      "dynamic": "The Lord speaks the word of victory,\nand a vast company of women proclaims the good news:",
+      "exegetical_note": "MT 68:12 [EV 68:11]; Swete 67:12 (ὁ θεὸς κύριος δώσει ῥῆμα τοῖς εὐαγγελιζομένοις δυνάμει πολλῇ,). Unambiguously feminine plural Piel participle הַמְבַשְּׂרוֹת (בָּשַׂר ‘proclaim good tidings,’ H1319; Swete masks the gender with masculine τοῖς εὐαγγελιζομένοις) evokes Israel’s historic victory choirs of women celebrating triumph in song and dance (Exod 15:20–21; Judg 5; 1 Sam 18:6–7; cf. v. 26 below). Introduces the compressed victory-song quotation of vv. 13–14."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-68-P2",
+      "is_poetry": true,
+      "analytical": "“Kings of armies—they flee, they flee!\nAnd she-who-abides [at] home divides spoil.",
+      "literary": "“Monarchs of armies flee, they flee in haste!\nAnd she who keeps the hearth divides the spoil.",
+      "dynamic": "“The kings and their armies are fleeing—fleeing in panic!\nAnd the women back at home divide up the plunder.",
+      "exegetical_note": "MT 68:13 [EV 68:12]; Swete 67:13 (ὁ βασιλεὺς τῶν δυνάμεων τοῦ ἀγαπητοῦ, τοῦ ἀγαπητοῦ, καὶ ὡραιότητι τοῦ οἴκου διελέσθαι σκῦλα.). Dramatic doubled Qal imperfect with archaic paragogic -ûn: יִדֹּדוּן יִדֹּדוּן (נָדַד ‘flee, retreat,’ H5074; note Swete τοῦ ἀγαπητοῦ ‘of the beloved’ misread consonants as יָדִיד!). Feminine construct נְוַת בַּיִת (BDB נָוֶה II ‘dwelling, abiding,’ H5116—‘she who stays at home’; Swete ὡραιότητι read נָאוָה ‘beauty’) echoes Deborah’s song of spoil-dividing (Judg 5:30)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-68-P2",
+      "is_poetry": true,
+      "analytical": "Though [If] you lie-down among [the] sheepfolds [or: hearthstones],\n[the] wings of a dove [are] covered with the silver,\nand her pinions with gleaming [pale-green] gold.”",
+      "literary": "Though you linger among the sheepfolds,\nthe wings of a dove shine overlaid with silver,\nand her pinions with shimmering gold.”",
+      "dynamic": "Even while you rest among the sheepfolds,\nthere is treasure gleaming like a dove’s wings plated in silver,\nand its feathers shimmering with fine yellow gold.”",
+      "exegetical_note": "MT 68:14 [EV 68:13]; Swete 67:14 (ἐὰν κοιμηθῆτε ἀνὰ μέσον τῶν κλήρων, πτέρυγες περιστερᾶς περιηργυρωμέναι, καὶ τὰ μετάφρενα αὐτῆς ἐν χλωρότητι χρυσίου. διάψαλμα.). Famous archaic crux echoing Judg 5:16: dual noun שְׁפַתָּיִם is BDB שְׁפַתַּיִם I (‘sheepfolds, stalls’ or ‘saddlebags / twin hearthstones,’ H8240—parallel to מִשְׁפְּתַיִם in Judg 5:16, distinct from Ezek 40:43 ‘hooks’; Swete ἀνὰ μέσον τῶν κλήρων ‘among the allotments’). The dazzling image of silver-overlaid dove wings (נֶחְפָּה בַכֶּסֶף, Niphal חָפָה H2645) and pinions (אֶבְרוֹתֶיהָ, H84) in יְרַקְרַק חָרוּץ (‘yellow-green/shimmering gold,’ H3422 + BDB חָרוּץ V ‘gold,’ H2742—never automated gloss ‘sharp; diligent’) evokes either gleaming war trophies or peaceful prosperity restored to the land. Note Swete 67:14 appends an extra διάψαλμα (‘Selah’) absent from MT."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-68-P2",
+      "is_poetry": true,
+      "analytical": "When Shaddai [the Almighty] scattered kings therein,\nit snowed on Zalmon.",
+      "literary": "When the Almighty scattered kings across the land,\nit fell like snow upon Mount Zalmon.",
+      "dynamic": "When the Almighty scattered the enemy kings across the land,\nit was like driving snow falling on Mount Zalmon.",
+      "exegetical_note": "MT 68:15 [EV 68:14]; Swete 67:15 (ἐν τῷ διαστέλλειν τὸν ἐπουράνιον βασιλεῖς ἐπ᾽ αὐτῆς, χιονωθήσονται ἐν Σελμών.). Archaic patriarchal title שַׁדַּי (‘Shaddai, the Almighty,’ H7706; only here and Ps 91:1 in the Psalter; Swete τὸν ἐπουράνιον ‘the heavenly one’) governs Piel infinitive בְּפָרֵשׂ (פָּרַשׂ ‘spread out, scatter,’ H6566). Hapax Hiphil verb תַּשְׁלֵג (שָׁלַג ‘it snowed,’ H7949) on Mount צַלְמוֹן (‘Zalmon,’ H6756—near Shechem in Judg 9:48, or a dark volcanic peak in Bashan, evoking the vivid contrast of dazzling white snow/armor scattered across a dark mountain)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-68-P3",
+      "is_poetry": true,
+      "analytical": "A mountain of God [mighty mountain] [is] Mount Bashan;\na mountain of many-peaks [is] Mount Bashan.",
+      "literary": "O mighty mountain, Mount Bashan!\nO mountain of many peaks, Mount Bashan!",
+      "dynamic": "What a towering mountain is Mount Bashan,\na mountain range of soaring peaks is Mount Bashan!",
+      "exegetical_note": "MT 68:16 [EV 68:15]; Swete 67:16 (ὄρος τοῦ θεοῦ ὄρος πῖον, ὄρος τετυρωμένον, ὄρος πῖον.). Opens a majestic polemic comparing the colossal northern basalt massif of Bashan/Hermon with modest Mount Zion. Construct הַר־אֱלֹהִים (‘mountain of God’ = Hebrew superlative ‘mighty/towering mountain,’ cf. Ps 36:7) pairs with rare plural גַּבְנֻנִּים (גַּבְנֹן ‘rounded summits, many peaks,’ H1386, only vv. 16–17; note Swete read בָּשָׁן as πῖον ‘fertile/fat’ and גַּבְנֻנִּים as τετυρωμένον ‘curdled/cheese-like’ from גְּבִינָה!)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-68-P3",
+      "is_poetry": true,
+      "analytical": "Why do you watch-with-envy, [O] many-peaked mountains,\n[at] the mountain God desired for his dwelling?\nIndeed, YHWH will dwell [there] forever!",
+      "literary": "Why do you watch with envy, O many-peaked ridges,\nat the mount God desired for his seat?\nIndeed, Yahweh shall dwell there forever!",
+      "dynamic": "Why do you gaze with envy, you jagged mountain peaks,\nat the hill God chose for his home?\nIndeed, Yahweh will dwell there forever!",
+      "exegetical_note": "MT 68:17 [EV 68:16]; Swete 67:17 (ἵνα τί ὑπολαμβάνετε, ὄρη τετυρωμένα; τὸ ὄρος ὃ εὐδόκησεν ὁ θεὸς κατοικεῖν ἐν αὐτῷ· καὶ γὰρ ὁ κύριος κατασκηνώσει εἰς τέλος.). WLC marks a paseq after לָמָּה. Biblical hapax Piel תְּרַצְּדוּן (רָצַד ‘watch stealthily, gaze with envious hostility,’ H7520, with archaic paragogic -ûn) rebukes the lofty northern summits for begrudging Zion’s election (חָמַד אֱלֹהִים לְשִׁבְתּוֹ, ‘which God desired for his dwelling,’ H2530). First of two occurrences of covenant name יְהוָה (H3068; cf. v. 27) in Psalm 68, sealing Zion’s permanence (יִשְׁכֹּן לָנֶצַח, cf. Ps 132:13–14)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-68-P3",
+      "is_poetry": true,
+      "analytical": "[The] chariotry of God [is] two-myriads, thousands of repetition [thousands-upon-thousands];\n[the] Lord [is] among them—Sinai [is] in the sanctuary!",
+      "literary": "God’s war-chariots number two myriads, doubled thousands upon thousands;\nthe Lord rides among them—Sinai has entered the sanctuary!",
+      "dynamic": "God’s chariots number tens of thousands, thousands upon thousands;\nthe Lord marches among them, bringing the glory of Sinai into his holy sanctuary!",
+      "exegetical_note": "MT 68:18 [EV 68:17]; Swete 67:18 (τὸ ἅρμα τοῦ θεοῦ μυριοπλάσιον, χιλιάδες εὐθηνούντων· ὁ κύριος ἐν αὐτοῖς ἐν Σινά, ἐν τῷ ἁγίῳ.). Famous crux: dual רִבֹּתַיִם (‘two myriads / twenty thousand,’ רִבּוֹ H7239) pairs with biblical hapax אַלְפֵי שִׁנְאָן (שִׁנְאָן H8136, BDB ‘repetition’ → ‘thousands upon thousands / doubled thousands’; comparative scholars also note Ugaritic ṯnn ‘elite chariot-warriors/archers,’ while Swete εὐθηνούντων derived it from שַׁאֲנָן ‘at ease/prospering’). Startlingly terse colon 2 (אֲדֹנָי בָם סִינַי בַּקֹּדֶשׁ) declares that the awesome theophanic presence of Sinai has moved into Zion’s sanctuary (cf. Deut 33:2; note Swete reads ἐν Σινά, ἐν τῷ ἁγίῳ ‘in Sinai, in the holy place’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PSA-68-P3",
+      "is_poetry": true,
+      "analytical": "You have ascended to the height, you have captured captivity;\nyou have received gifts among humanity,\nand even [from the] rebellious, for Yah God to dwell [there].",
+      "literary": "You climbed to the lofty height, leading captives in triumph;\nyou received gifts among humanity—\neven from the rebellious—so that Yah God might make his dwelling there.",
+      "dynamic": "You ascended to the heights in triumph, leading captives in your train;\nyou received tribute and gifts from humanity—\neven from those who rebelled—so that Yah God might dwell among them.",
+      "exegetical_note": "MT 68:19 [EV 68:18]; Swete 67:19 (ἀναβὰς εἰς ὕψος ᾐχμαλώτευσας αἰχμαλωσίαν, ἔλαβες δόματα ἐν ἀνθρώπῳ, καὶ γὰρ ἀπειθοῦντες τοῦ κατασκηνῶσαι.). WLC marks two paseqs (after לַמָּרוֹם and after לִשְׁכֹּן). Celebrated OT/NT crux: MT unambiguously reads 2ms Qal לָקַחְתָּ מַתָּנוֹת בָּאָדָם (‘you received gifts among humanity,’ לָקַח H3947 + מַתָּנָה H4979), corroborated verbatim by Swete 67:19 (ἔλαβες δόματα ἐν ἀνθρώπῳ ‘you received gifts in/among man’)—depicting a victorious king ascending Zion to receive tribute even from subdued rebels (סוֹרְרִים, H5637) so that יָהּ אֱלֹהִים (‘Yah God,’ H3050 + H430; second occurrence of Yah in Ps 68) may dwell securely there. By contrast, Paul’s Christological quotation in Eph 4:8 (SR: Διὸ λέγει, “Ἀναβὰς εἰς ὕψος, ᾐχμαλώτευσεν αἰχμαλωσίαν, ἔδωκεν δόματα τοῖς ἀνθρώποις.”) renders ‘he gave gifts to humanity’ (ἔδωκεν)—a widespread Jewish interpretive tradition also attested in the Aramaic Targum (of Moses receiving and giving the Torah) and Syriac Peshitta, viewing the conquering Victor’s reception of tribute as the prelude to distributing spoils to his people. Note that Swete 67:19 moves יָהּ אֱלֹהִים into the opening of v. 20 (Κύριος ὁ θεὸς εὐλογητός)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PSA-68-P3",
+      "is_poetry": true,
+      "analytical": "Blessed [be the] Lord day [by] day;\nhe bears-burdens for us—the God [of] our salvation.\nSelah",
+      "literary": "Blessed be the Lord, day after day!\nHe shoulders our burdens—the God of our deliverance.\nSelah",
+      "dynamic": "Praise be to the Lord day after day!\nHe is the God who saves us and carries our burdens.\nSelah",
+      "exegetical_note": "MT 68:20 [EV 68:19]; Swete 67:20 (Κύριος ὁ θεὸς εὐλογητός, εὐλογητὸς Κύριος ἡμέραν καθ᾽ ἡμέραν, καὶ κατευοδώσει ἡμῖν ὁ θεὸς τῶν σωτηρίων ἡμῶν. διάψαλμα.). WLC marks a paseq after יוֹם. Qal verb יַעֲמָס־לָנוּ (עָמַס ‘carry a load / load up,’ H6006; cf. Isa 46:3) conveys either ‘daily bears our burdens for us’ (carrying Israel’s heavy load) or ‘daily loads us up [with blessings]’ (Swete κατευοδώσει ἡμῖν ‘shall prosper us’). Second of three סֶלָה (H5542; Swete διάψαλμα) markers in Psalm 68."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PSA-68-P3",
+      "is_poetry": true,
+      "analytical": "Our God [is] a God for saving-acts,\nand to YHWH Lord [belong] ways-of-escape from death.",
+      "literary": "Our God is a God who brings full deliverance,\nand to Yahweh the Lord belong escapes from death.",
+      "dynamic": "Our God is a God who rescues us completely,\nand to Yahweh our Sovereign belong all ways of escape from death.",
+      "exegetical_note": "MT 68:21 [EV 68:20]; Swete 67:21 (ὁ θεὸς ἡμῶν ὁ θεὸς τοῦ σώζειν, καὶ τοῦ κυρίου αἱ διέξοδοι τοῦ θανάτου.). WLC marks a paseq after הָאֵל. Features the first of only 4 INVERTED divine-title compounds in Psalms: וְלֵיהוִה אֲדֹנָי (H3069 + H136, where יְהוִה is pointed with the vowels of אֱלֹהִים because it stands adjacent to אֲדֹנָי; cf. Ps 109:21; 140:8; 141:8; Hab 3:19). Hapax intensive plural לְמוֹשָׁעוֹת (‘for saving acts / full deliverance,’ מוֹשָׁעָה H4190) parallels לַמָּוֶת תּוֹצָאוֹת (‘ways of escape from death,’ תּוֹצָאָה H8444 + לְ of separation/reference; Swete αἱ διέξοδοι τοῦ θανάτου)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "PSA-68-P4",
+      "is_poetry": true,
+      "analytical": "Surely God will shatter [the] head of his enemies,\n[the] hairy crown-of-the-head of one-walking-about in his guilty-deeds.",
+      "literary": "Surely God will crush the heads of his enemies,\nthe hairy scalps of those who stride on in their guilt.",
+      "dynamic": "God will certainly smash the heads of his enemies,\nthe long-haired skulls of those who persist in their guilty ways.",
+      "exegetical_note": "MT 68:22 [EV 68:21]; Swete 67:22 (πλὴν ὁ θεὸς συνθλάσει κεφαλὰς ἐχθρῶν αὐτοῦ, κορυφὴν τριχὸς διαπορευομένων ἐν πλημμελίαις αὐτοῦ.). Emphatic אַךְ (‘surely’) + warrior verb יִמְחַץ (מָחַץ ‘smite through, shatter,’ H4272; cf. Num 24:17; Deut 32:39; Judg 5:26; Ps 110:5–6). Concrete archaic image קָדְקֹד שֵׂעָר (‘hairy crown of the head,’ H6936 + H8181) evokes ancient warriors who let their hair grow long under battle vows (cf. Judg 5:2; Deut 32:42), here paired with Hithpael participle מִתְהַלֵּךְ בַּאֲשָׁמָיו (‘walking about habitually in his offenses/guilt,’ אָשָׁם H817)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "PSA-68-P4",
+      "is_poetry": true,
+      "analytical": "[The] Lord has said, “From Bashan I will bring-[them]-back;\nI will bring-[them]-back from [the] depths of [the] sea,",
+      "literary": "The Lord has spoken: “From Bashan I will drag them back;\nI will haul them back from the deep sea floor,",
+      "dynamic": "The Lord declares, “I will haul them back even from Bashan;\nI will drag them back from the deepest floor of the sea,",
+      "exegetical_note": "MT 68:23 [EV 68:22]; Swete 67:23 (εἶπεν Κύριος Ἐκ Βασὰν ἐπιστρέψω, ἐπιστρέψω ἐν βυθοῖς θαλάσσης·). Opens a two-verse divine battle oracle (vv. 23–24) introduced by אָמַר אֲדֹנָי (‘the Lord said’). Geographic-cosmic merism juxtaposes lofty northern בָּשָׁן (‘Bashan,’ H1316—note also Ugaritic bṯn ‘serpent/dragon’ as a possible cosmic double entendre!) with מְצֻלוֹת יָם (‘the depths of the sea,’ H4688 + H3220; cf. Amos 9:2–3): nowhere can the fleeing enemies of v. 22 hide from Hiphil אָשִׁיב (שׁוּב ‘bring back’ for judgment, H7725)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "PSA-68-P4",
+      "is_poetry": true,
+      "analytical": "so-that your foot may shatter [wade] in blood,\n[and the] tongue of your dogs [may have] its portion from [your] enemies.”",
+      "literary": "so that you may plunge your foot in blood,\nand your dogs’ tongues claim their portion from your foes.”",
+      "dynamic": "so that you may stride through their blood,\nand your dogs may lick up their share of your enemies.”",
+      "exegetical_note": "MT 68:24 [EV 68:23]; Swete 67:24 (ὅπως ἂν βαφῇ ὁ πούς σου ἐν αἵματι, ἡ γλῶσσα τῶν κυνῶν σου ἐξ ἐχθρῶν παρ᾽ αὐτοῦ.). WLC marks a paseq after לְמַעַן. Closes the divine oracle begun in v. 23. MT verb תִּמְחַץ repeats מָחַץ (‘strike, shatter,’ H4272, from v. 22; here idiomatically ‘plunge/wade’ in blood, whereas Swete βαφῇ ‘be dipped’ and Peshitta reflect cognate תִּרְחַץ ‘wash’ or תִּחְמַץ ‘dye crimson’; cf. Ps 58:11). Final word מִנֵּהוּ is BDB מֵן II (‘portion, share,’ H4480 with 3ms suffix ‘its portion’—referring to each dog’s share; Swete παρ᾽ αὐτοῦ read preposition מִן ‘from him’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "PSA-68-P4",
+      "is_poetry": true,
+      "analytical": "They have seen your processions, God,\n[the] processions of my God, my King, into the sanctuary.",
+      "literary": "Your royal marches stand in view, O God—\nthe marches of my God, my King, into the sanctuary.",
+      "dynamic": "Everyone has seen your royal procession, God—\nthe triumphal march of my God and King into the sanctuary!",
+      "exegetical_note": "MT 68:25 [EV 68:24]; Swete 67:25 (ἐθεωρήθησαν αἱ πορίαι σου, ὁ θεός, αἱ πορίαι τοῦ θεοῦ μου τοῦ βασιλέως τοῦ ἐν τῷ ἁγίῳ·). Impersonal plural רָאוּ (‘they have seen’ = ‘your processions are seen in full view’; Swete passive ἐθεωρήθησαν) celebrates the grand liturgical ascent (הֲלִיכוֹת, H1979) of אֵלִי מַלְכִּי (‘my God, my King’) entering בַקֹּדֶשׁ (‘the sanctuary,’ H6944)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "PSA-68-P4",
+      "is_poetry": true,
+      "analytical": "Singers went-in-front, behind [were] players-of-strings,\nin [the] midst of young-women beating-tambourines.",
+      "literary": "The singers go in front, the musicians follow behind,\nin the midst of young women beating tambourines.",
+      "dynamic": "Singers lead the march, stringed musicians come behind,\nand all around them young women strike their tambourines.",
+      "exegetical_note": "MT 68:26 [EV 68:25]; Swete 67:26 (προέφθασαν ἄρχοντες ἐχόμενοι ψαλλόντων, ἐν μέσῳ νεανίδων τυμπανιστριῶν.). Vivid eyewitness choreography of Israel’s festival orchestra: Qal participles שָׁרִים (‘singers,’ שִׁיר H7891; note Swete ἄρχοντες ‘rulers’ read שָׂרִים!) advance ahead (Piel קִדְּמוּ, קָדַם H6923), followed by נֹגְנִים (‘players of stringed instruments,’ נָגַן H5059), flanked by עֲלָמוֹת תּוֹפֵפוֹת (‘young women sounding timbrels/tambourines,’ עַלְמָה H5959 + תָּפַף H8608; cf. Exod 15:20)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "PSA-68-P4",
+      "is_poetry": true,
+      "analytical": "In [the] assemblies bless God,\n[bless] YHWH, [you who are] from [the] fountain of Israel!",
+      "literary": "Bless God in the great congregation—\nbless Yahweh, O you who spring from Israel’s fountain!",
+      "dynamic": "Praise God in the gathered assemblies;\npraise Yahweh, all you who come from the lineage of Israel!",
+      "exegetical_note": "MT 68:27 [EV 68:26]; Swete 67:27 (ἐν ἐκκλησίαις εὐλογεῖτε τὸν θεόν, τὸν κύριον ἐκ πηγῶν Ἰσραήλ.). Quotes the choral acclamation sung by the procession. Plural מַקְהֵלוֹת (‘assemblies, festival choirs,’ H4721; only here and Ps 26:12) summons those sprung מִמְּקוֹר יִשְׂרָאֵל (‘from the fountain/wellspring of Israel,’ מָקוֹר H4726—poetic metaphor for Israel’s ancestral descent; cf. Isa 48:1; 51:1) to bless both אֱלֹהִים and יְהוָה (H3068, second and final occurrence of H3068 in Psalm 68)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "PSA-68-P4",
+      "is_poetry": true,
+      "analytical": "There [is] Benjamin, [the] youngest, leading [ruling] them,\n[the] princes of Judah [in] their throng,\n[the] princes of Zebulun, [the] princes of Naphtali.",
+      "literary": "Youngest Benjamin marches at their head,\nthe chiefs of Judah in their festive crowd,\nthe chiefs of Zebulun, the chiefs of Naphtali.",
+      "dynamic": "There marches Benjamin, the youngest tribe, leading the way,\nthe leaders of Judah with their great crowd,\nand the leaders of Zebulun and Naphtali.",
+      "exegetical_note": "MT 68:28 [EV 68:27]; Swete 67:28 (ἐκεῖ Βενιαμεὶν νεώτερος ἐν ἐκστάσει, ἄρχοντες Ἰούδα ἡγεμόνες αὐτῶν, ἄρχοντες Ζαβουλών, ἄρχοντες Νεφθαλεί.). WLC marks a paseq after בִּנְיָמִן. Four tribes represent united Israel from south to north: Benjamin (צָעִיר ‘the youngest/smallest,’ H6810, whose tribal border embraced Jerusalem!) and Judah in the south, paired with northern Galilee tribes Zebulun and Naphtali (echoing Judg 5:18!). Participle רֹדֵם is BDB רָדָה I (‘leading/ruling them,’ H7287—never automated homograph ‘scrape out’; note Swete ἐν ἐκστάσει ‘in ecstasy’ read רָדַם ‘deep sleep/trance’!). Biblical hapax רִגְמָתָם (רִגְמָה ‘throng, crowd,’ H7277; Swete ἡγεμόνες αὐτῶν) depicts Judah’s festive retinue."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "PSA-68-P5",
+      "is_poetry": true,
+      "analytical": "Your God has commanded your strength;\nshow-strength, God, [in] this which you have wrought for us!",
+      "literary": "Your God has summoned your strength;\nshow forth your might, O God, as you have wrought for us!",
+      "dynamic": "Your God has commanded your strength to prevail;\ndisplay your mighty power, God, just as you have acted for us before!",
+      "exegetical_note": "MT 68:29 [EV 68:28]; Swete 67:29 (ἔντειλαι, θεός, τῇ δυνάμει σου, δυνάμωσον, ὁ θεός, τοῦτο ὃ κατηρτίσω ἡμῖν.). MT Piel perfect צִוָּה אֱלֹהֶיךָ עֻזֶּךָ (‘your God has commanded/ordained your strength,’ addressing Israel/the king; note Swete read imperative צַוֵּה אֱלֹהִים עֻזֶּךָ ‘Command, O God, your strength’) is answered immediately by the imperative plea עוּזָּה אֱלֹהִים (עָזַז ‘be strong, display strength,’ H5810) appealing to God’s past mighty deeds (archaic relative זוּ פָּעַלְתָּ לָּנוּ, H2098 + H6466)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "PSA-68-P5",
+      "is_poetry": true,
+      "analytical": "Because-of [From] your temple above Jerusalem,\nto you kings shall bear tribute [gifts].",
+      "literary": "Because of your temple high above Jerusalem,\nkings shall bring tribute to you.",
+      "dynamic": "Because of your majestic temple overlooking Jerusalem,\nkings from afar will bring you royal tribute.",
+      "exegetical_note": "MT 68:30 [EV 68:29]; Swete 67:30 (ἀπὸ τοῦ ναοῦ σου ἐπὶ Ἰερουσαλὴμ σοὶ οἴσουσιν βασιλεῖς δῶρα.). Preposition מִן on מֵהֵיכָלֶךָ (‘from / because of your temple,’ H1964) links either back to v. 29 (‘from your temple above Jerusalem’) or forward (‘because of your temple overlooking Jerusalem, kings bring you homage’). Rare tribute noun שַׁי (‘gift offered in homage,’ H7862; only here, Ps 76:12, and Isa 18:7) accompanies Hiphil יוֹבִילוּ (יָבַל ‘bear along in procession,’ H2986)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "PSA-68-P5",
+      "is_poetry": true,
+      "analytical": "Rebuke [the] wild-beast of [the] reeds,\n[the] herd of mighty-bulls among [the] calves of [the] peoples,\nhumbling-himself [trampling] with bars of silver;\nhe has scattered [scatter!] peoples [who] delight-in battles.",
+      "literary": "Rebuke the reed-marsh monster,\nthat herd of bulls among the peoples’ calves,\nfalling prostrate with ingots of silver;\ndisperse the nations eager for battle!",
+      "dynamic": "Rebuke that fierce beast lurking among the reeds,\nthat herd of powerful bulls trampling the calves of the nations,\nuntil they bow low bringing bars of silver in tribute;\nscatter every nation that delights in war!",
+      "exegetical_note": "MT 68:31 [EV 68:30]; Swete 67:31 (ἐπιτίμησον τοῖς θηρίοις τοῦ καλάμου· ἡ συναγωγὴ τῶν ταύρων ἐν ταῖς δαμάλεσιν τῶν λαῶν τοῦ μὴ ἀποκλεισθῆναι τοὺς δεδοκιμασμένους τῷ ἀργυρίῳ· διασκόρπισον ἔθνη τὰ τοὺς πολέμους θέλοντα.). WLC marks a paseq after אַבִּירִים. Famous poetic emblem חַיַּת קָנֶה (‘the wild beast of the reeds,’ BDB חַיָּה I H2416 + קָנֶה H7070) designates Egypt—the Nile crocodile or hippopotamus lurking in papyrus marshes (cf. Ezek 29:3; confirmed by explicit ‘Egypt’ in v. 32!). Parallel metaphor עֲדַת אַבִּירִים בְּעֶגְלֵי עַמִּים (‘herd of mighty bulls among the calves of the peoples,’ H5712 + H47 + H5695) depicts aggressive foreign rulers and their vassal peoples. Colon 3 (מִתְרַפֵּס בְּרַצֵּי־כָסֶף) combines Hithpael participle רָפַס (‘trample down’ or ‘humble oneself in submission,’ H7511) with biblical hapax רַץ (‘bars/ingots of silver,’ H7518)—either God trampling down greedy empires or conquered foes groveling with silver tribute. MT points colon 4 as Piel perfect בִּזַּר (בָּזַר ‘he has scattered,’ H967), whereas Swete διασκόρπισον reads Piel imperative בַּזֵּר (‘scatter!’) matching opening imperative גְּעַר (‘rebuke!’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "PSA-68-P5",
+      "is_poetry": true,
+      "analytical": "Envoys [Ambassadors] shall come from Egypt;\nCush shall hasten to stretch-out his hands to God.",
+      "literary": "Envoys shall come forth from Egypt;\nCush shall hasten to lift up its hands to God.",
+      "dynamic": "Ambassadors will arrive bearing tribute from Egypt,\nand Cush will quickly stretch out its hands in worship to God.",
+      "exegetical_note": "MT 68:32 [EV 68:31]; Swete 67:32 (ἥξουσιν πρέσβεις ἐξ Αἰγύπτου, Αἰθιοπία προφθάσει χεῖρα αὐτῆς τῷ θεῷ.). Poetic verb יֶאֱתָיוּ (אָתָה ‘come,’ H857) introduces biblical hapax חַשְׁמַנִּים (H2831; Swete πρέσβεις ‘ambassadors/envoys,’ while some link to Egyptian ḥsmn ‘bronze/natron’ tribute) arriving from מִצְרָיִם (‘Egypt,’ H4714). Parallel כּוּשׁ (‘Cush,’ Nubia/upper Nile, H3568; Swete Αἰθιοπία) pairs feminine Hiphil verb תָּרִיץ (רוּץ ‘cause to run, hasten,’ H7323) with masculine suffix יָדָיו (‘his/its hands’) in an exuberant gesture of surrender and worship."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "PSA-68-P5",
+      "is_poetry": true,
+      "analytical": "Kingdoms of the earth, sing to God;\nsing-praise [to the] Lord,\nSelah",
+      "literary": "Sing to God, you kingdoms of the earth;\nchant praises to the Lord,\nSelah",
+      "dynamic": "Sing to God, all you kingdoms of the earth!\nSing praises to the Lord,\nSelah",
+      "exegetical_note": "MT 68:33 [EV 68:32]; Swete 67:33 (αἱ βασιλεῖαι τῆς γῆς, ᾄσατε τῷ θεῷ, ψάλατε τῷ κυρίῳ. διάψαλμα.). Opens the universal closing doxology (vv. 33–36), echoing the imperatives of v. 5 (שִׁירוּ לֵאלֹהִים ... זַמְּרוּ, ‘sing to God ... sing praise’) and expanding the choir from Israel to all מַמְלְכוֹת הָאָרֶץ (‘kingdoms of the earth,’ H4467). Third and final סֶלָה (H5542; Swete διάψαλμα) in Psalm 68."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "PSA-68-P5",
+      "is_poetry": true,
+      "analytical": "to the one-riding in [the] heavens of [the] heavens of antiquity;\nbehold, he gives forth with his voice a voice of strength!",
+      "literary": "to him who rides upon the ancient heavens of heavens!\nBehold, he sends forth his voice, a voice of mighty thunder!",
+      "dynamic": "to the one who rides across the highest ancient heavens!\nListen—he thunders out with his voice, a voice of awesome power!",
+      "exegetical_note": "MT 68:34 [EV 68:33]; Swete 67:34 (ψάλατε τῷ θεῷ τῷ ἐπιβεβηκότι ἐπὶ τὸν οὐρανὸν τοῦ οὐρανοῦ κατὰ ἀνατολάς. ἰδοὺ δώσει ἐν τῇ φωνῇ αὐτοῦ φωνὴν δυνάμεως.). Directly answers לָרֹכֵב (‘to him who rides’) in v. 5: here God rides across שְׁמֵי שְׁמֵי־קֶדֶם (‘the heavens of the ancient/primeval heavens,’ H8064 + H6924; note Swete κατὰ ἀνατολάς took קֶדֶם spatially as ‘eastward’). Idiom יִתֵּן בְּקוֹלוֹ קוֹל עֹז (‘gives forth with his voice a mighty voice,’ H6963 + H5797) is classic Hebrew storm-theophany diction for thunder (cf. Ps 18:14; 29:3–9; 46:7)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "PSA-68-P5",
+      "is_poetry": true,
+      "analytical": "Ascribe strength to God;\nover Israel [is] his majesty, and his strength [is] in the clouds.",
+      "literary": "Confess the might of God!\nHis splendor arches over Israel; his strength abides in the clouds!",
+      "dynamic": "Declare the mighty power of God!\nHis majesty rests over Israel, and his strength fills the skies!",
+      "exegetical_note": "MT 68:35 [EV 68:34]; Swete 67:35 (δότε δόξαν τῷ θεῷ· ἐπὶ τὸν Ἰσραὴλ ἡ μεγαλοπρεπία αὐτοῦ, καὶ ἡ δύναμις αὐτοῦ ἐν ταῖς νεφέλαις.). Imperative תְּנוּ עֹז לֵאלֹהִים (‘give/ascribe strength to God,’ cf. Ps 29:1; 96:7; Swete δότε δόξαν ‘give glory’) celebrates the dual horizon of God’s reign: covenantal גַּאֲוָתוֹ (‘his majesty,’ H1346; cf. Deut 33:26) sheltering Israel on earth and cosmic עֻזּוֹ (‘his power’) enthroned בַּשְּׁחָקִים (‘in the clouds/skies,’ שַׁחַק H7834)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "PSA-68-P5",
+      "is_poetry": true,
+      "analytical": "Awesome [is] God from your sanctuaries;\n[the] God of Israel—he [is the one] giving strength and might to the people.\nBlessed [be] God!",
+      "literary": "Dread and awesome is God from his sacred temple courts;\nthe God of Israel gives strength and vigor to the people.\nBlessed be God!",
+      "dynamic": "How awesome is God from his sacred sanctuary!\nThe God of Israel himself pours strength and power into his people.\nBlessed be God!",
+      "exegetical_note": "MT 68:36 [EV 68:35]; Swete 67:36 (θαυμαστὸς ὁ θεὸς ἐν τοῖς ὁσίοις αὐτοῦ· ὁ θεὸς Ἰσραήλ, αὐτὸς δώσει δύναμιν καὶ κραταίωσιν τῷ λαῷ αὐτοῦ· καὶ εὐλογητὸς ὁ θεός.). WLC marks a paseq after נֹתֵן. Intensive plural מִמִּקְדָּשֶׁיךָ (‘from your sanctuaries’—plural of majesty for the Jerusalem temple precincts, with poetic 2ms address preserved in OAV; Swete ἐν τοῖς ὁσίοις αὐτοῦ ‘in his holy ones’ read קְדוֹשָׁיו). Biblical hapax intensive plural תַּעֲצֻמוֹת (‘great might, vigor,’ H8592) joins עֹז (‘strength,’ H5797—a key Leitwort throughout vv. 29, 34, 35, 36): the strength ascribed to God in v. 35 is generously bestowed back upon his people! Closes with the crisp doxology בָּרוּךְ אֱלֹהִים (‘Blessed be God!’)."
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "book_code": "PRO",
+  "book_name": "Proverbs",
+  "chapter": 22,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PRO-22-P1",
+      "title": "Good Name, Humility, Prudence, and Generosity",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "PRO-22-P2",
+      "title": "Scoffers, Pure Hearts, Sloth, and Oppression",
+      "start_verse": 10,
+      "end_verse": 16
+    },
+    {
+      "id": "PRO-22-P3",
+      "title": "Prologue to the Thirty Sayings of the Wise",
+      "start_verse": 17,
+      "end_verse": 21
+    },
+    {
+      "id": "PRO-22-P4",
+      "title": "Against Oppression, Hot Tempers, Rash Pledges, and Moved Boundaries",
+      "start_verse": 22,
+      "end_verse": 29
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PRO-22-P1",
+      "is_poetry": true,
+      "analytical": "More-to-be-chosen [is] a name than great riches,\nand than silver and gold, good favor.",
+      "literary": "A good name outweighs abundant wealth,\nand gracious favor surpasses silver and gold.",
+      "dynamic": "A respected reputation is worth far more than immense wealth,\nand genuine esteem outshines silver and gold.",
+      "exegetical_note": "Masoretic paragraph start (1st of 2 in ch. 22: vv. 1, 22). Chapter 22 overview: 29 poetic verses bridging the close of Collection II (Proverbs of Solomon I, 10:1–22:16) and the opening of Collection III (The Thirty Sayings of the Wise, 22:17–24:22); contains 6 occurrences of יְהוָה (vv. 2, 4, 12, 14, 19, 23), 0 occurrences of שְׁאוֹל, and 6 Masoretic Ketiv/Qere verses / 6 pairs (vv. 3, 8, 11, 14, 20, 25). Swete LXX aligns 1:1 across ch. 22 except a genuine Codex Vaticanus omission at v. 6 and bracketed Greek couplet expansions at vv. 8[1], 9[1], and 14[1]. No Dead Sea Scrolls fragments survive for ch. 22 (extant Qumran witnesses 4Q102 and 4Q103 cover only portions of chs. 1–2, 7, and 13–15). Chiastic comparative structure: Niphal participle נִבְחָר (בָּחַר H977, ‘chosen, preferable’) elevates bare שֵׁם (‘name,’ i.e., honorable reputation; Swete LXX makes the adjective explicit with ὄνομα καλόν) above עֹשֶׁר רָב (‘great riches,’ H6239 + H7227), mirrored by חֵן טוֹב (‘good favor/esteem,’ H2580 + H2896) surpassing silver and gold."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PRO-22-P1",
+      "is_poetry": true,
+      "analytical": "Rich and poor meet-together;\n[the] Maker of all-of-them [is] YHWH.",
+      "literary": "Rich and poor share the same ground:\nYahweh is Maker to them all.",
+      "dynamic": "Wealthy and poor stand on equal footing:\nYahweh made every single one of them.",
+      "exegetical_note": "First of 6 occurrences of יְהוָה (H3068) in ch. 22. Niphal qatal נִפְגָּשׁוּ (פָּגַשׁ H6298, ‘meet together, intersect’) places עָשִׁיר (‘rich,’ H6223) and Qal participle רָשׁ (רוּשׁ H7326, ‘poor, needy’) on shared creaturely ground because Yahweh is עֹשֵׂה כֻלָּם (‘the Maker of them all,’ עָשָׂה H6213 + H3605; closely echoed at 29:13 and grounding the social ethics of 14:31; 17:5; 22:22–23)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PRO-22-P1",
+      "is_poetry": true,
+      "analytical": "A shrewd-one [prudent-one] sees harm and hides-himself,\nbut simple-ones pass-on and suffer-penalty.",
+      "literary": "The shrewd person sees trouble coming and takes shelter,\nbut the naive walk straight on and bear the penalty.",
+      "dynamic": "A perceptive person spots trouble ahead and takes shelter,\nbut the naive walk right into it and pay a steep price.",
+      "exegetical_note": "Masoretic Ketiv/Qere (1st of 6 in ch. 22; Masoretic paseq after עָרוּם in WLC): Ketiv writes ויסתר (wayyiqtol וַיִּסָּתֵר, ‘and hid himself’), whereas Qere reads Niphal qatal וְנִסְתָּר (סָתַר H5641, ‘and hides himself / takes cover,’ matching the parallel couplet at 27:12); all three primary tiers follow Qere. Contrasts the observant עָרוּם (‘shrewd, prudent,’ H6175) with plural פְּתָיִים (‘simple, naive persons,’ H6612—denoting inexperienced people rather than abstract ‘simplicity’), who march heedlessly ahead (עָבְרוּ) and are penalized (Niphal וְנֶעֱנָשׁוּ, עָנַשׁ H6064, occurring 4× in Proverbs and 9× in the OT)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PRO-22-P1",
+      "is_poetry": true,
+      "analytical": "[The] reward of humility [and the] fear of YHWH\n[is] riches, and honor, and life.",
+      "literary": "What follows humility and the fear of Yahweh\nis wealth, honor, and life.",
+      "dynamic": "Humility together with the fear of Yahweh\nbrings wealth, honor, and life.",
+      "exegetical_note": "Second of 6 occurrences of יְהוָה (H3068) in ch. 22 and 13th of 14 occurrences of the thematic motto יִרְאַת יְהוָה (‘fear of Yahweh,’ H3374 + H3068) in Proverbs. Construct noun עֵקֶב (‘consequence, reward,’ H6118, related to ‘heel, what follows on the heels of’) opens a compressed syntactic pair with rare עֲנָוָה (‘humility,’ H6038, occurring 4× in the OT: Prov 15:33; 18:12; 22:4; Zeph 2:3) and יִרְאַת יְהוָה—construed either appositionally (‘the reward of humility, namely the fear of Yahweh, is riches, honor, and life’) or coordinately (‘the reward of humility and the fear of Yahweh is...’; Swete LXX reads γενεὰ σοφίας φόβος Κυρίου, ‘the offspring of wisdom is the fear of the Lord’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PRO-22-P1",
+      "is_poetry": true,
+      "analytical": "Thorns [and] snares [are] in [the] way of a crooked-person;\none-guarding his soul keeps-far from them.",
+      "literary": "Thorns and traps wait on the crooked person’s path;\nwhoever watches over his soul keeps well clear of them.",
+      "dynamic": "The path of a twisted person is strewn with thorns and traps;\nanyone who values his life keeps far away from them.",
+      "exegetical_note": "Asyndetic hazard pair צִנִּים פַּחִים (‘thorns [and] bird-traps/snares,’ H6791 + H6341; rare צֵן H6791 occurs only twice in the OT, here and Job 5:5) litters the בְּדֶרֶךְ עִקֵּשׁ (‘path of a crooked/perverse person,’ H1870 + H6141; Swete LXX pluralizes to ἐν ὁδοῖς σκολιαῖς, ‘in crooked ways’). In contrast, שׁוֹמֵר נַפְשׁוֹ (‘whoever guards his life/soul,’ שָׁמַר H8104 + נֶפֶשׁ H5315) keeps his distance (יִרְחַק, רָחַק H7368)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PRO-22-P1",
+      "is_poetry": true,
+      "analytical": "Initiate [train] a youth according-to [the] mouth [measure] of his way;\neven when he grows-old, he will not turn-aside from it.",
+      "literary": "Initiate a youth in the path suited to him;\neven in old age he will not turn from it.",
+      "dynamic": "Guide a young person early down the path made for him,\nand he will not abandon it even in old age.",
+      "exegetical_note": "Swete LXX structural note: this famous proverb is completely absent from Swete Codex Vaticanus (Pro.22:6 is one of 9 genuine Old Greek/LXX-B empty slots in Proverbs). Imperative חֲנֹךְ (חָנַךְ H2596, occurring 5× in the OT: of dedicating a new house in Deut 20:5 bis and the temple in 1 Kgs 8:63 // 2 Chr 7:5, and exclusively here of initiating/training a youth, נַעַר H5288) governs the idiom עַל־פִּי דַרְכּוֹ (literally ‘according to the mouth/measure of his way,’ H5921 + H6310 + H1870). Traditionally read as a pedagogical maxim—instilling moral formation suited to a youth’s character, stage, and calling—a minority ironic reading renders it as a warning that indulging a child ‘according to his own bent’ entrenches a habit he will not forsake even in old age (Hiphil יַזְקִין, זָקֵן H2204). Closing feminine suffix מִמֶּנָּה (‘from it’) treats דֶּרֶךְ (‘way’) as grammatically feminine."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PRO-22-P1",
+      "is_poetry": true,
+      "analytical": "A rich-person over [the] poor rules,\nand a slave [is] a borrower to a lending man.",
+      "literary": "The wealthy rule over the poor,\nand a borrower serves the lender as a slave.",
+      "dynamic": "The wealthy hold power over the poor,\nand anyone who borrows becomes enslaved to the lender.",
+      "exegetical_note": "Candid socioeconomic observation—neither endorsing debt-servitude nor reversing the equality before Yahweh declared in v. 2, but warning against financial bondage (anticipating vv. 26–27). Pairs Qal participle לֹוֶה (‘borrower’) and Hiphil participle מַלְוֶה (‘lender’) from the same verbal root לָוָה II (H3867, ‘borrow/lend,’ distinct in BDB from homograph לָוָה I ‘join/attend’): debt immediately places the debtor in the dependent posture of an עֶבֶד (‘slave, servant,’ H5650) under the creditor’s control."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PRO-22-P1",
+      "is_poetry": true,
+      "analytical": "One-sowing injustice will reap trouble,\nand [the] rod of his fury will come-to-an-end.",
+      "literary": "He who plants injustice harvests trouble,\nand the staff of his rage will come to nothing.",
+      "dynamic": "Anyone who plants injustice will harvest disaster,\nand his raging rod will fail completely.",
+      "exegetical_note": "Masoretic Ketiv/Qere (2nd of 6 in ch. 22): Ketiv writes plene יקצור (יִקְצוֹר), whereas Qere reads defective יִקְצָר before maqqef (קָצַר II H7114, ‘reap, harvest’—distinct in BDB from homograph קָצַר I ‘be short’); all three primary tiers follow Qere. Agricultural retribution (cf. Job 4:8; Hos 8:7; 10:12–13) pairs sowing עַוְלָה (‘injustice,’ H5766) with harvesting אָוֶן (‘trouble, calamity,’ H205) and guarantees that the שֵׁבֶט עֶבְרָתוֹ (‘rod of his overflowing fury,’ H7626 + H5678) will fail (יִכְלֶה, כָּלָה H3615). Swete LXX appends a famous Greek couplet (22:8[1]): ἄνδρα ἱλαρὸν καὶ δότην εὐλογεῖ ὁ θεός, ματαιότητα δὲ ἔργων αὐτοῦ συντελέσει (‘God blesses a cheerful and generous man, and will bring the futility of his deeds to an end’)—whose opening clause Paul directly echoes in 2 Cor 9:7 (ἱλαρὸν γὰρ δότην ἀγαπᾷ ὁ Θεός, ‘for God loves a cheerful giver’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PRO-22-P1",
+      "is_poetry": true,
+      "analytical": "A good-of-eye—he will be blessed,\nfor he has given from his bread to the poor.",
+      "literary": "The open-handed man will himself be blessed,\nfor he gives from his own bread to the needy.",
+      "dynamic": "A generous person will surely be blessed,\nbecause he willingly gives his own meals to those in need.",
+      "exegetical_note": "Features the vivid Hebrew idiom טוֹב־עַיִן (‘good of eye,’ H2896 + H5869, meaning generous and open-handed—the exact opposite of רַע עָיִן ‘evil of eye / stingy’ in 23:6; 28:22, and the Semitic background of Jesus’s saying in Matt 6:22–23 and 20:15). Emphatic pronoun הוּא reinforces Pual יְבֹרָךְ (‘he himself will be blessed,’ בָּרַךְ H1288) because he gives from his own bread (מִלַּחְמוֹ) to the דַּל (‘poor, vulnerable,’ H1800). Swete LXX appends a second Greek couplet (22:9[1]): νίκην καὶ τιμὴν περιποιεῖται ὁ δῶρα δούς, τὴν μέντοι ψυχὴν ἀφαιρεῖται τῶν κεκτημένων (‘whoever gives gifts wins victory and honor, yet takes away the soul of those who receive them’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PRO-22-P2",
+      "is_poetry": true,
+      "analytical": "Drive-out a scoffer, and strife will go-out,\nand dispute and dishonor will cease.",
+      "literary": "Expel the scoffer, and friction leaves with him;\nlawsuits and insults come to an end.",
+      "dynamic": "Send the scoffer packing, and conflict walks out the door;\nendless arguments and insults quickly cease.",
+      "exegetical_note": "Piel imperative גָּרֵשׁ (גָּרַשׁ H1644, ‘drive out, expel’) applied to the לֵץ (‘scoffer,’ H3887) produces an immediate civic chain reaction: מָדוֹן (‘strife, contention,’ H4066) departs (יֵצֵא), while דִּין (‘dispute, lawsuit,’ H1779) and קָלוֹן (‘dishonor, public insult,’ H7036) desist (וְיִשְׁבֹּת, שָׁבַת H7673). Swete LXX explicitly frames the setting as a council chamber (ἔκβαλε ἐκ συνεδρίου λοιμόν, ‘cast a pestilent person out of the council’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PRO-22-P2",
+      "is_poetry": true,
+      "analytical": "One-loving purity of heart, [with] favor [on] his lips—\nhis friend [will be] a king.",
+      "literary": "One who loves a pure heart, with grace upon his lips,\nfinds the king himself for a friend.",
+      "dynamic": "A person who cherishes a pure heart and speaks with grace\nwill win the friendship of a king.",
+      "exegetical_note": "Masoretic Ketiv/Qere (3rd of 6 in ch. 22): Ketiv writes plene טהור (adjective טָהוֹר, ‘pure’), whereas Qere reads construct טְהָר before maqqef (טְהָר־לֵב, ‘purity of heart / pure of heart,’ H2889 + H3820); all three primary tiers follow Qere. Compressed Hebrew syntax pairs Qal participle אֹהֵב (‘one loving’) with appositional חֵן שְׂפָתָיו (‘grace of his lips,’ H2580 + H8193) and predicates רֵעֵהוּ מֶלֶךְ (‘his friend is a king,’ H7453 + H4428; cf. 16:13). Swete LXX expands the verse by inserting Κύριος as subject of colon 1 (ἀγαπᾷ Κύριος ὁσίας καρδίας, ‘the Lord loves holy hearts’) and vocalizing רֹעֵהוּ (‘shepherds’) in colon 2 (χείλεσιν ποιμαίνει βασιλεύς, ‘with his lips a king shepherds’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PRO-22-P2",
+      "is_poetry": true,
+      "analytical": "[The] eyes of YHWH guard knowledge,\nand he overturns [the] words of a treacherous-one.",
+      "literary": "Yahweh’s eyes stand guard over knowledge,\nyet he subverts the words of the treacherous.",
+      "dynamic": "Yahweh’s eyes watch over and protect true knowledge,\nwhile he brings the schemes of deceitful speakers crashing down.",
+      "exegetical_note": "Third of 6 occurrences of יְהוָה (H3068) in ch. 22. Pairs gnomic Qal qatal נָצְרוּ (נָצַר H5341, ‘keep watch over, guard’) governing דָעַת (‘knowledge,’ H1847—standing both for truth itself and for those who live by it) with Piel wayyiqtol וַיְסַלֵּף (סָלַף H5557, ‘overturns, subverts,’ occurring 4× in Proverbs and 7× in the OT) against the words of a בֹגֵד (‘treacherous person,’ H898). Swete LXX renders בֹגֵד as nominative subject (φαυλίζει δὲ λόγους παράνομος, ‘the lawless person despises words’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PRO-22-P2",
+      "is_poetry": true,
+      "analytical": "A sluggard says, “A lion [is] outside!\nIn [the] midst of [the] open-squares I will be slain!”",
+      "literary": "“A lion waits outdoors!” cries the sluggard;\n“I will be murdered in the open square!”",
+      "dynamic": "The lazy person excuses himself, “There is a lion loose outside!\nI will be murdered right out in the public square!”",
+      "exegetical_note": "Comic satire of the עָצֵל (‘sluggard,’ H6102; closely mirrored at 26:13) inventing outlandish hazards to stay indoors: not merely claiming an אֲרִי (‘lion,’ H738) prowls outside (בַחוּץ), but melodramatically crying that he will be ‘murdered’ (Niphal אֵרָצֵחַ, רָצַח H7523—the legal verb normally reserved for human homicide!) right in the broad public squares (רְחֹבוֹת, H7339), the least likely place for a wild lion to appear."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PRO-22-P2",
+      "is_poetry": true,
+      "analytical": "A deep pit [is the] mouth of strange-women;\none-denounced of YHWH will fall there.",
+      "literary": "A deep pit yawns in the mouth of forbidden women;\nwhoever draws Yahweh’s indignation plunges into it.",
+      "dynamic": "The seductive words of adulterous women are a deep trap;\nanyone under Yahweh’s displeasure falls straight into it.",
+      "exegetical_note": "Fourth of 6 occurrences of יְהוָה (H3068) and Masoretic Ketiv/Qere (4th of 6 in ch. 22): Ketiv writes plene יפול (יִפּוֹל), whereas Qere reads defective יִפָּל before maqqef (נָפַל H5307, ‘will fall’); all three primary tiers follow Qere. Echoes the seduction warnings of chs. 2, 5, and 7 (and anticipates 23:27) with rare שׁוּחָה (‘pit, hunting trench,’ H7745, occurring 2× in Proverbs [22:14; 23:27] and 5× in the OT) describing the smooth speech (פִּי) of זָרוֹת (‘strange/forbidden women,’ זוּר H2114). Construct passive participle זְעוּם יְהוָה (זָעַם H2194, ‘one denounced by / under the indignation of Yahweh’) warns that moral entanglement is itself a form of divine judgment. Swete LXX appends a Greek moralizing couplet (22:14[1]): εἰσὶν ὁδοὶ κακαὶ ἐνώπιον ἀνδρός, καὶ οὐκ ἀγαπᾷ τοῦ ἀποστρέψαι ἀπ᾽ αὐτῶν· ἀποστρέφειν δὲ δεῖ ἀπὸ ὁδοῦ σκολιᾶς καὶ κακῆς."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PRO-22-P2",
+      "is_poetry": true,
+      "analytical": "Folly [is] bound-fast in [the] heart of a youth,\n[but the] rod of discipline will drive-it-far from him.",
+      "literary": "Folly is tied tightly in a youth’s heart,\nbut the correcting rod sends it far away.",
+      "dynamic": "Foolishness is knotted deep inside a young person’s heart,\nbut firm discipline drives it far away.",
+      "exegetical_note": "Realistic appraisal of moral immaturity: אִוֶּלֶת (‘folly,’ H200) is tied tight (Qal passive participle קְשׁוּרָה, קָשַׁר H7194) in the heart of a נָעַר (‘youth, child,’ H5288), requiring the שֵׁבֶט מוּסָר (‘rod of discipline/moral correction,’ H7626 + H4148; cf. 13:24; 23:13–14) to send it far away (Hiphil יַרְחִיקֶנָּה, רָחַק H7368)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PRO-22-P2",
+      "is_poetry": true,
+      "analytical": "One-oppressing [the] poor to increase for himself,\n[and] one-giving to [the] rich—surely to want.",
+      "literary": "He who squeezes the needy to swell his own purse,\nor lavishes gifts on the rich, comes only to scarcity.",
+      "dynamic": "Anyone who exploits the poor to pile up wealth,\nor flatters the rich with gifts, will end up in poverty.",
+      "exegetical_note": "Closes Collection II (Proverbs of Solomon I, 10:1–22:16) with a compact antithetic-elliptical couplet uniting two opposite economic vices under one shared verdict, אַךְ־לְמַחְסוֹר (‘surely to want/poverty,’ H389 + H4270): both the predator exploiting the דָּל (‘poor,’ H1800) to enrich himself (לְהַרְבּוֹת לוֹ) and the sycophant currying favor with gifts to the עָשִׁיר (‘rich,’ H6223) end in ruin."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PRO-22-P3",
+      "is_poetry": true,
+      "analytical": "Incline your ear and hear [the] words of [the] wise,\nand your heart set to my knowledge;",
+      "literary": "Bend your ear and heed the sayings of the wise;\nfix your heart upon my knowledge,",
+      "dynamic": "Lean in closely and listen to the words of the wise;\napply your mind earnestly to what I teach you.",
+      "exegetical_note": "Major structural pivot opening Collection III, The Thirty Sayings of the Wise (22:17–24:22), marked by an immediate shift from third-person Solomonic couplets (10:1–22:16) back to direct second-person instruction modeled on a teacher addressing a pupil. The embedded heading דִּבְרֵי חֲכָמִים (‘words of the wise,’ H1697 + H2450) pairs with Hiphil imperative הַט אָזְנְךָ (‘incline your ear,’ נָטָה H5186 + H241) and וְלִבְּךָ תָּשִׁית לְדַעְתִּי (‘set your heart to my knowledge,’ שִׁית H7896 + H1847). Scholars have long noted structural and thematic parallels between 22:17–23:11 and the 30-chapter Egyptian Instruction of Amenemope (whose opening chapter similarly urges the student to give ear and store words in his heart); here Israelite wisdom grounds the entire curriculum in covenant trust in Yahweh (v. 19)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PRO-22-P3",
+      "is_poetry": true,
+      "analytical": "for [it is] pleasant when you keep them in your belly [inward-being];\nthey will be-established together upon your lips.",
+      "literary": "for it brings delight to store them deep within you,\nso they stand ready together upon your lips.",
+      "dynamic": "You will find it deeply rewarding to treasure them within you,\nso every saying sits ready on your lips.",
+      "exegetical_note": "Adjective נָעִים (‘pleasant, delightful,’ H5273) commends internalizing the sayings (תִשְׁמְרֵם, שָׁמַר H8104) deep בְּבִטְנֶךָ (‘in your belly/inmost being,’ בֶּטֶן H990—the concrete Hebrew seat of memory and inward reflection; cf. 18:8; 20:27; Swete LXX paraphrases εἰς τὴν καρδίαν σου, ‘into your heart’), so that they stand firmly ready (Niphal יִכֹּנוּ, כּוּן H3559) together (יַחְדָּו) on the student’s lips (שְׂפָתֶיךָ) whenever wise counsel is needed."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PRO-22-P3",
+      "is_poetry": true,
+      "analytical": "For your confidence to be in YHWH,\nI have made-known to you today—even you!",
+      "literary": "So that your trust may rest in Yahweh,\nI teach them to you today—yes, to you.",
+      "dynamic": "So that your trust may be anchored in Yahweh,\nI am instructing you today—yes, you personally.",
+      "exegetical_note": "Fifth of 6 occurrences of יְהוָה (H3068) in ch. 22 and the theological anchor of the Thirty Sayings prologue. Fronting the purpose clause לִהְיוֹת בַּיהוָה מִבְטַחֶךָ (‘that your trust/confidence may be in Yahweh,’ מִבְטָח H4009) makes clear that practical courtly and civic ethics rest squarely on covenant reliance on Israel’s God. Epistolary/performative Hiphil qatal הוֹדַעְתִּיךָ (‘I hereby make known to you,’ יָדַע H3045) concludes with emphatic אַף־אָתָּה (‘even you!’; Swete LXX reads τὴν ὁδόν σου, ‘your way,’ apparently reflecting אָרְחֶךָ for MT אַף־אָתָּה)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PRO-22-P3",
+      "is_poetry": true,
+      "analytical": "Have I not written for you thirty [noble-sayings]\nin counsels and knowledge,",
+      "literary": "Have I not penned thirty sayings for you,\nall rich with counsel and knowledge,",
+      "dynamic": "Have I not written out thirty sayings for you,\nrich with sound counsel and knowledge,",
+      "exegetical_note": "Masoretic Ketiv/Qere (5th of 6 in ch. 22—the premier literary Ketiv/Qere in Proverbs): Ketiv writes consonantal שלשום (שִׁלְשׁוֹם, ‘three days ago, previously/formerly,’ H8032), whereas Qere reads שָׁלִישִׁים (vocalized as the plural of שָׁלִישׁ III H7991, ‘royal officers / noble, choice things’—distinct in BDB from שָׁלִישׁ I ‘third’ and שָׁלִישׁ II ‘sistrum’—and widely recognized since the discovery of the 30-chapter Egyptian Instruction of Amenemope as revocalizable to שְׁלֹשִׁים, ‘thirty [sayings],’ matching the thirty distinct instructional units spanning 22:17–24:22). Swete LXX renders τρισσῶς (‘threefold / in three ways’). All three primary tiers follow Qere’s thirty-sayings sense while recording both Ketiv and the ‘noble sayings’ vocalization. Plural מוֹעֵצֹת (‘counsels, plans,’ H4156) occurs 2× in Proverbs (1:31; 22:20) and 7× in the OT."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PRO-22-P3",
+      "is_poetry": true,
+      "analytical": "to make-known to you [the] certainty of utterances of truth,\nto return words [of] truth to those-sending you?",
+      "literary": "to show you the certainty of true sayings,\nso you may carry truthful reports back to those who sent you?",
+      "dynamic": "to teach you what is utterly true and reliable,\nso that you can report honest answers to those who sent you?",
+      "exegetical_note": "Closes the prologue (followed by a Masoretic petuchah separating vv. 17–21 from the first saying at v. 22) by stating the scribal and diplomatic aim of the collection. Rare noun קֹשְׁטְ (‘certainty, truth,’ H7189b—an Aramaic-cognate loanword, cf. Aramaic קְשֹׁט ‘truth’ in Dan 2:47; 4:34—occurring strictly once in BDB, whereas Strong’s H7189 also groups Ps 60:6 [Eng. 60:4], tagged H7189a, which BDB separates as homograph קֹ֫שֶׁט ‘bow’) intensifies אִמְרֵי אֱמֶת (‘utterances of truth/reliability,’ H561 + H571). Colon 2 pictures a trained royal envoy returning faithful reports (לְהָשִׁיב אֲמָרִים אֱמֶת) to those who commissioned him (לְשֹׁלְחֶיךָ, שָׁלַח H7971; cf. 10:26; 25:13)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "PRO-22-P4",
+      "is_poetry": true,
+      "analytical": "Do not rob a poor-person because poor [is] he,\nand do not crush an afflicted-person in the gate;",
+      "literary": "Never plunder the poor just because he is poor,\nnor grind down the afflicted at the gate;",
+      "dynamic": "Never exploit the poor just because they are helpless,\nand never crush the needy in the court at the gate;",
+      "exegetical_note": "Masoretic paragraph start (2nd of 2 in ch. 22), launching Saying 1 of the Thirty Sayings (vv. 22–23) with covenant protection for the vulnerable (cf. Exod 22:21–24; 23:6; Deut 24:14–15). Jussive אַל־תִּגְזָל (גָּזַל H1497, ‘rob, seize’) exposes predatory opportunism—exploiting the דָּל (‘poor, weak,’ H1800) precisely ‘because he is poor’ (כִּי דַל־הוּא) and unable to retaliate—while Piel אַל־תְּדַכֵּא (דָּכָא H1792, ‘crush’) condemns corrupt litigation against the עָנִי (‘afflicted,’ H6041) בַשָּׁעַר (‘in the gate,’ H8179, Israel’s civic courtroom)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "PRO-22-P4",
+      "is_poetry": true,
+      "analytical": "for YHWH will plead their legal-case,\nand will despoil those-despoiling them [of] life.",
+      "literary": "for Yahweh himself will take up their case\nand strip the very lives from those who strip them.",
+      "dynamic": "for Yahweh himself will defend their case in court\nand strip away the lives of those who plunder them.",
+      "exegetical_note": "Sixth and final occurrence of יְהוָה (H3068) in ch. 22. Employs courtroom cognate accusative יָרִיב רִיבָם (‘will plead/contend their legal case,’ רִיב H7378 + H7379; echoed at 23:11) followed by striking talionic wordplay on the rare verb קָבַע (‘rob, despoil,’ H6906—occurring twice here and elsewhere in the OT only 4× in Mal 3:8–9): Yahweh takes a double accusative to strip the plunderers (קֹבְעֵיהֶם) of their very נָפֶשׁ (‘life, soul,’ H5315)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "PRO-22-P4",
+      "is_poetry": true,
+      "analytical": "Do not befriend a master of anger,\nand with a man of furies do not go,",
+      "literary": "Do not bind yourself in friendship to a hot-tempered man,\nnor walk alongside one ruled by fury,",
+      "dynamic": "Do not make friends with someone prone to anger,\nor spend your time with someone quick to explode in rage,",
+      "exegetical_note": "Opens Saying 2 (vv. 24–25) warning against contagious wrath. Hithpael jussive אַל־תִּתְרַע comes from BDB רָעָה II (H7462, ‘associate with, make companionship with’—distinct from homograph רָעָה I ‘pasture, graze’). Idiomatic בַּעַל אָף (‘owner/master of anger,’ H1167 + H639) parallels אִישׁ חֵמוֹת (‘man of intense rages,’ plural of חֵמָה H2534 denoting habitual outbursts of fury)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "PRO-22-P4",
+      "is_poetry": true,
+      "analytical": "lest you learn his paths\nand take a snare for your soul.",
+      "literary": "lest you take to his paths\nand trap your own life in a snare.",
+      "dynamic": "or you may pick up his habits\nand walk straight into a deadly trap.",
+      "exegetical_note": "Masoretic Ketiv/Qere (6th and final K/Q in ch. 22): Ketiv writes singular ארחתו (‘his path’), whereas Qere reads plural אֹרְחֹתָיו (‘his paths,’ H734, matching Swete LXX plural τῶν ὁδῶν αὐτοῦ); all three primary tiers follow Qere. Rare Qal verb תֶּאֱלַף (אָלַף I H502, ‘learn’—occurring 4× in the OT: Qal ‘learn’ exclusively here, and Piel ‘teach’ in Job 15:5; 33:33; 35:11) shows how proximity to anger reshapes character and fastens a מוֹקֵשׁ (‘snare, bait-trap,’ H4170) onto one’s own life (נַפְשֶׁךָ)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "PRO-22-P4",
+      "is_poetry": true,
+      "analytical": "Do not be among those-striking a palm,\namong those-standing-surety [for] loans.",
+      "literary": "Do not stand with those who clasp palms in pledge,\nwho guarantee another’s loans.",
+      "dynamic": "Never join those who shake hands on rash pledges\nand guarantee other people’s loans.",
+      "exegetical_note": "Opens Saying 3 (vv. 26–27), renewing Proverbs’ consistent warning against co-signing loans for others (cf. 6:1–5; 11:15; 17:18; 20:16). Pairs the ancient commercial handshake gesture תֹקְעֵי־כָף (‘those who strike the palm,’ תָּקַע H8628 + כַּף H3709) with Qal participle עֹרְבִים (עָרַב II H6148, ‘stand surety for’) governing rare plural מַשָּׁאוֹת (‘loans, debts on pledge,’ מַשָּׁאָה H4859, occurring only twice in the OT: here and Deut 24:10)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "PRO-22-P4",
+      "is_poetry": true,
+      "analytical": "If there-is-nothing to you to repay,\nwhy should he take your bed from beneath you?",
+      "literary": "Should you lack the means to settle what you owe,\nwhy let him haul your bed right out from under you?",
+      "dynamic": "If you lack the means to pay the debt,\nwhy let a creditor seize the very bed you sleep on?",
+      "exegetical_note": "Rhetorical question (לָמָּה, ‘why?’) exposing the needless self-inflicted ruin of defaulting on someone else’s obligation (Piel infinitive construct לְשַׁלֵּם, שָׁלַם H7999, ‘repay, make full restitution’): an unpaid creditor can legally seize even one’s מִשְׁכָּב (‘bed, sleeping mat,’ H4904) right from underneath (מִתַּחְתֶּיךָ; contrast Torah protections against seizing a poor neighbor’s cloak overnight in Exod 22:25–26 [Eng. 22:26–27])."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "PRO-22-P4",
+      "is_poetry": true,
+      "analytical": "Do not move-back an ancient boundary-stone\nwhich your fathers made.",
+      "literary": "Do not push back the boundary stone of old\nthat your forefathers fixed in place.",
+      "dynamic": "Never tamper with the old property markers\nthat your ancestors put in place long ago.",
+      "exegetical_note": "Saying 4 (a single crisp couplet, expanded in Saying 10 at 23:10–11) directly echoes Covenant Law prohibiting land-grabbing by shifting property markers (Deut 19:14; 27:17; cf. Job 24:2; Hos 5:10). Hiphil jussive אַל־תַּסֵּג (נָסַג / סוּג I H5253, ‘move back, displace,’ occurring 2× in Proverbs [22:28; 23:10] and 9× in the OT) protects the גְּבוּל עוֹלָם (‘ancient boundary stone,’ H1366 + H5769) established by one’s ancestors (אֲבוֹתֶיךָ), safeguarding generational inheritance."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "PRO-22-P4",
+      "is_poetry": true,
+      "analytical": "Have you seen a man skilled in his work?\nBefore kings he will take-his-stand;\nhe will not take-his-stand before obscure-ones.",
+      "literary": "Have you observed a worker deft in his craft?\nBefore kings he will take his post;\nhe will never serve men of no renown.",
+      "dynamic": "Have you observed someone truly skilled at his work?\nHe will serve in the presence of kings,\nnot work for obscure, minor officials.",
+      "exegetical_note": "Saying 5—a brisk three-line tricolon (marked in WLC by paseq after אִישׁ, revia on בִּמְלַאכְתּוֹ, atnach on יִתְיַצָּב, and a closing Masoretic petuchah). Conditional/interrogative Qal qatal חָזִיתָ (חָזָה H2372, ‘have you observed?’) singles out an אִישׁ מָהִיר (‘skilled, prompt, proficient man,’ H4106—occurring 4× in the OT: Ps 45:2 [Eng. 45:1] of a scribe, Prov 22:29, Isa 16:5, and Ezra 7:6 of Ezra the scribe!) in his מְלָאכָה (‘craft, work,’ H4399). Repeated Hithpael יִתְיַצָּב / יִתְיַצֵּב (יָצַב H3320, ‘take one’s stand in service’) contrasts royal courts (מְלָכִים) with the OT hapax legomenon חֲשֻׁכִּים (‘obscure, lowly men,’ חָשֹׁךְ H2823, literally ‘dark/unrenowned ones’; Swete LXX paraphrases ἀνδράσι νωθροῖς, ‘sluggish men’)."
+    }
+  ]
+}

@@ -1,0 +1,557 @@
+{
+  "book_code": "1SA",
+  "book_name": "1 Samuel",
+  "chapter": 17,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1SA-17-P1",
+      "title": "Goliath’s Challenge in the Valley of Elah",
+      "start_verse": 1,
+      "end_verse": 11
+    },
+    {
+      "id": "1SA-17-P2",
+      "title": "Jesse Sends David to the Battlefront",
+      "start_verse": 12,
+      "end_verse": 31
+    },
+    {
+      "id": "1SA-17-P3",
+      "title": "David Defeats Goliath in the Name of Yahweh of Hosts",
+      "start_verse": 32,
+      "end_verse": 54
+    },
+    {
+      "id": "1SA-17-P4",
+      "title": "Saul Inquires About David’s Lineage",
+      "start_verse": 55,
+      "end_verse": 58
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1SA-17-P1",
+      "is_poetry": false,
+      "analytical": "And [the] Philistines gathered their camps for the battle, and they were gathered at Socoh which [belongs] to Judah, and they encamped between Socoh and between Azekah, in Ephes-dammim.",
+      "literary": "Now the Philistines assembled their forces for war; they gathered at Socoh, which belongs to Judah, and encamped between Socoh and Azekah, at Ephes-dammim.",
+      "dynamic": "The Philistines mobilized their troops for war, gathering at Socoh in Judah and setting up camp at Ephes-dammim, between Socoh and Azekah.",
+      "exegetical_note": "WLC paragraph start opening the narrative of David and Goliath in the Shephelah borderlands of Judah. CHAPTER 17 AUDIT & VERIFIED QUMRAN BOUNDS: 58 strictly prose verses (0 poetic verses, 0 line breaks), 914 WLC tokens, strictly 6× H3068 (יְהוָה: vv. 37 [2×], 45, 46, 47 [2×]; YHWH in OAV, Yahweh in OLV/ODV), 5× H430 (אֱלֹהִים: vv. 26, 36, 43 [plural ‘his gods’], 45, 46), 2 Masoretic Ketiv/Qere pairs (vv. 7, 23), 10 WLC paragraph starts (vv. 1, 12, 15, 17, 34, 37, 38, 45, 55, 57), and 32/58 verses aligned in Swete LXX (Codex Vaticanus [B]), with 26 verses absent from the shorter Old Greek account (vv. 12–31, 41, 50, 55–58). STRICT DSS BOUNDS: Only 4QSamᵃ (4Q51, DJD XVII) survives in ch. 17, strictly at vv. 3–8 (notably 17:4, ‘four cubits and a span’) and vv. 40–41 (not extant elsewhere in ch. 17). TOPOGRAPHY & TEXT: Opening Qal wayyiqtol וַיַּאַסְפוּ (‘gathered’) pairs with Niphal וַיֵּאָסְפוּ (‘assembled themselves’) around מַחֲנֵיהֶם (locked מַחֲנֶה H4264 ‘camp’). Socoh (spelled defectively שֹׂכֹה then plene שׂוֹכֹה, H7755) and Azekah (עֲזֵקָה H5825) guard the strategic western approaches into Judah’s hill country; Ephes-dammim (אֶפֶס דַּמִּים H658, cf. Pas-dammim in 1 Chr 11:13) lies between them. Swete LXX (B) transmits Σοκχὼθ τῆς Ἰδουμαίας (‘Socoth of Idumea,’ an inner-Greek corruption of Ἰουδαίας ‘of Judah’) and Ἐφερμέμ."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1SA-17-P1",
+      "is_poetry": false,
+      "analytical": "And Saul and [the] men [lit. man] of Israel were gathered, and they encamped in [the] Valley of Elah [lit. the Terebinth], and they drew-up [arranged] battle to meet [the] Philistines.",
+      "literary": "Saul and the men of Israel also gathered and encamped in the Valley of Elah, drawing up their battle lines to confront the Philistines.",
+      "dynamic": "Saul and the Israelite army likewise assembled, pitched camp in the Valley of Elah, and formed their battle lines facing the Philistines.",
+      "exegetical_note": "Collective singular אִישׁ־יִשְׂרָאֵל (‘man of Israel’ = ‘men/fighting force of Israel’) joins Saul with plural Niphal נֶאֶסְפוּ (‘were gathered’). Toponym עֵמֶק הָאֵלָה (‘Valley of Elah,’ H6010 + H425, literally ‘Valley of the Terebinth,’ named for its prominent pistachio/terebinth trees) denotes the broad east–west corridor cutting into Judah’s foothills; Swete LXX (B) drops the proper name, reading simply ἐν τῇ κοιλάδι (‘in the valley’). Military idiom וַיַּעַרְכוּ מִלְחָמָה (עָרַךְ H6186, ‘arranged/drew up battle’) introduces the recurring lexical motif of battle-line array (מַעֲרָכָה, vv. 8, 10, 20, 21, 23, 26, 36, 45, 48). Overrides automated OSHB etymological gloss ‘asked’ on שָׁאוּל (H7586)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1SA-17-P1",
+      "is_poetry": false,
+      "analytical": "And [the] Philistines [were] standing on the mountain on this-side, and Israel [were] standing on the mountain on that-side, and the ravine [valley] [was] between them.",
+      "literary": "The Philistines occupied the slope on one side, and Israel occupied the slope on the other side, with the valley floor lying between them.",
+      "dynamic": "The Philistines held the hillside on one side, while the Israelites held the opposite hillside, separated by the valley between them.",
+      "exegetical_note": "Painted as a static tableau via dual active participles עֹמְדִים (‘standing’) and paired demonstratives אֶל־הָהָר מִזֶּה ... אֶל־הָהָר מִזֶּה (‘upon the hill on this side … upon the hill on that side’). Note the subtle topographical contrast between broad valley עֵמֶק (v. 2) and narrower gorge/ravine גַּיְא (H1516) bisecting the two opposing ridges, creating a natural amphitheater for single combat. Swete LXX (B) reads κύκλῳ (‘in a circle’) where MT has וְהַגַּיְא (‘and the valley/ravine’). Extant in 4QSamᵃ (4Q51, DJD XVII: 17:3–8)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1SA-17-P1",
+      "is_poetry": false,
+      "analytical": "And the man of the between-spaces [champion] came-out from [the] camps of [the] Philistines—Goliath [was] his name, from Gath—his height [was] six cubits and a span.",
+      "literary": "Then a champion stepped out from the Philistine camps; his name was Goliath, from Gath, and his height was six cubits and a span.",
+      "dynamic": "Out from the Philistine ranks strode a champion named Goliath, from Gath, standing six cubits and a span tall.",
+      "exegetical_note": "MAJOR TEXTUAL CRUX (GOLIATH’S HEIGHT): MT reads שֵׁשׁ אַמּוֹת וָזָרֶת (‘six cubits and a span,’ approximately 9 feet 9 inches / 2.97 meters on a standard 18-inch cubit and 9-inch span), which all three primary tiers translate faithfully. By contrast, 4QSamᵃ (4Q51, DJD XVII, extant 17:3–8), Swete LXX (Codex Vaticanus [B]: τεσσάρων πήχεων καὶ σπιθαμῆς), and Josephus (Antiquities 6.171) ALL attest ‘four cubits and a span’ (approximately 6 feet 9 inches / 2.06 meters—still towering over average Iron Age stature of roughly 5 feet 3 inches). Title אִישׁ־הַבֵּנַיִם (dual בֵּנַיִם H1143, literally ‘man of the between-spaces’) designates a champion who enters the neutral ground between two armies to decide battle by single combat (Swete LXX ἀνὴρ δυνατός ‘a mighty man’; compare 17:23). Overrides automated OSHB glosses on גָּלְיָת (‘conspicuous’ → Goliath), גַּת (‘wine-press’ → Gath, one of the five Philistine pentapolis cities), and אַמּוֹת (‘foundation’ → cubits, H520). Extant in 4QSamᵃ (4Q51, 17:3–8)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1SA-17-P1",
+      "is_poetry": false,
+      "analytical": "And a helmet of bronze [was] upon his head, and [with] a coat-of-mail of scales he [was] clothed; and [the] weight of the coat-of-mail [was] five thousand shekels of bronze.",
+      "literary": "He wore a bronze helmet upon his head and was clad in a coat of scale armor; the weight of his armor was five thousand shekels of bronze.",
+      "dynamic": "He wore a bronze helmet on his head and a heavy coat of bronze scale armor weighing five thousand shekels.",
+      "exegetical_note": "CRITICAL OSHB GLOSS OVERRIDE: שִׁרְיוֹן (H8302, occurring twice here and again at v. 38) means ‘coat of mail / body armor,’ strictly overriding the erroneous automated OSHB gloss ‘lance; javelin’ (which belongs to a different lexeme!). Paired with קַשְׂקַשִּׂים (H7193, ‘scales,’ like overlapping fish scales sewn onto leather or linen), it evokes reptilian/serpentine bronze plating (Swete LXX θώρακα ἁλυσιδωτόν ‘chain-link cuirass’). Five thousand shekels of bronze equals roughly 125 pounds (57 kilograms). Also overrides automated OSHB glosses on עַל (‘forasmuch as’ → upon) and רֹאשׁוֹ (‘Rôsh’ → his head). Swete LXX (B) adds καὶ σιδήρου (‘and of iron’) at the end of the verse. Extant in 4QSamᵃ (4Q51, 17:3–8)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1SA-17-P1",
+      "is_poetry": false,
+      "analytical": "And greaves of bronze [were] upon his legs, and a bronze javelin [scimitar] [was] between his shoulders.",
+      "literary": "He had bronze greaves upon his legs, and a bronze javelin slung between his shoulders.",
+      "dynamic": "Bronze shin-guards protected his legs, and a bronze javelin hung slung across his back between his shoulders.",
+      "exegetical_note": "Construct singular מִצְחַת נְחֹשֶׁת (H4697, hapax legomenon, rendered plural κνημῖδες χαλκαῖ ‘bronze greaves’ in Swete LXX) denotes bronze shin-armor strapped over the lower legs (רַגְלָיו, dual of רֶגֶל H7272). Weapon כִּידוֹן (H3591; cf. Josh 8:18; 1 Sam 17:45) denotes a short throwing javelin or curved bronze sickle-sword/scimitar worn across the back; Swete LXX (B) renders it ἀσπὶς χαλκῆ (‘a bronze shield/buckler,’ matching its rendering in v. 45). Overrides automated OSHB gloss ‘forasmuch as’ on עַל (H5921). Extant in 4QSamᵃ (4Q51, 17:3–8)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1SA-17-P1",
+      "is_poetry": false,
+      "analytical": "And [the] shaft [wood] of his spear [was] like a beam of weavers, and [the] blade [flame] of his spear [was] six hundred shekels of iron; and the bearer of the large-shield [was] walking before him.",
+      "literary": "The shaft of his spear was like a weaver’s beam, and its iron spearhead weighed six hundred shekels; and his shield-bearer marched ahead of him.",
+      "dynamic": "The wooden shaft of his spear was as thick as a weaver’s beam, and its iron point alone weighed six hundred shekels, while his shield-bearer walked in front of him.",
+      "exegetical_note": "MASORETIC KETIV/QERE (17:7): Ketiv writes וחץ (‘and arrow/point’) while Qere reads וְעֵץ (‘and wood/shaft,’ H6086), matching Swete LXX (B) ὁ κοντός (‘the pole/shaft’) and the parallel formula in 2 Sam 21:19; primary tiers follow Qere. CRITICAL OSHB GLOSS OVERRIDE: הַצִּנָּה (H6793b, ‘large full-body shield,’ recurring at v. 41) strictly overrides the homograph gloss ‘coolness’ (צִנָּה II, Prov 25:13). Metaphor כִּמְנוֹר אֹרְגִים (‘like a weaver’s beam,’ H4500) evokes the stout wooden roller of an ancient loom, and לַהֶבֶת (H3852, literally ‘flame,’ describing the gleaming metal blade) weighed 600 shekels of iron (roughly 15 pounds / 6.8 kilograms), showcasing Philistine mastery of early Iron Age metallurgy (cf. 13:19–22). Swete LXX generalizes ‘shield-bearer’ as ὁ αἴρων τὰ ὅπλα αὐτοῦ (‘the one carrying his armor’). Extant in 4QSamᵃ (4Q51, 17:3–8)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1SA-17-P1",
+      "is_poetry": false,
+      "analytical": "And he stood and called to [the] battle-lines of Israel, and said to them, “Why do you come-out to draw-up battle? [Am] I not the Philistine, and you servants to Saul? Choose for yourselves a man, and let him come-down to me.",
+      "literary": "He took his stand and shouted across to the battle ranks of Israel, saying to them, “Why have you marched out to draw up for battle? Am I not the Philistine, and are you not Saul’s servants? Choose a man for yourselves, and let him come down to me.",
+      "dynamic": "Goliath stood and bellowed across to the Israelite ranks, “Why bother lining up for battle? I am the Philistine champion, and you are mere servants of Saul! Pick out one man and send him down here to face me.",
+      "exegetical_note": "CRITICAL OSHB GLOSS OVERRIDE: 2mp Qal imperative בְּרוּ (H1262b, homograph בָּרָה II / בָּרַר ‘choose, select’; Swete LXX ἐκλέξασθε) strictly overrides the automated homograph gloss ‘eat; eat bread’ (בָּרָה I). Also overrides legacy OSHB glosses on אַתֶּם (‘thou’ → you) and שָׁאוּל (‘asked’ → Saul). Articular הַפְּלִשְׁתִּי (‘the Philistine’ par excellence) contrasts Goliath’s swaggering stature with his contemptuous jab עֲבָדִים לְשָׁאוּל (‘servants/slaves of Saul’); notably, Swete LXX (B) reads Ἐβραῖοι (‘Hebrews’) instead of ‘servants’ (likely graphic confusion of עבדים/עברים) and adds ἐξ ἐναντίας ἡμῶν (‘opposite us’). Jussive וְיֵרֵד (‘and let him come down’) summons an opponent into the ravine (v. 3). Closes the first extant band of 4QSamᵃ (4Q51, 17:3–8)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1SA-17-P1",
+      "is_poetry": false,
+      "analytical": "If he is-able to fight with me and strikes me down, then we will become to you for servants; but if I prevail over him and strike him down, then you will become to us for servants and you will serve us.”",
+      "literary": "If he can fight with me and strike me down, then we will be your servants; but if I overcome him and strike him down, then you will become our servants and serve us.”",
+      "dynamic": "If he manages to fight me and kill me, we will become your subjects; but if I overpower him and kill him, then you will become our subjects and serve us.”",
+      "exegetical_note": "Sets the classic ancient Near Eastern representative-combat wager (compare 2 Sam 2:14–16), structured in symmetric protasis/apodosis clauses with יָכֹל (‘be able’ / with preposition לְ ‘prevail over,’ H3201) and Hiphil נָכָה (‘strike down / kill,’ H5221). CRITICAL OSHB OVERRIDE: Niphal infinitive construct לְהִלָּחֵם (לָחַם I H3898, ‘to fight’; Swete LXX πολεμῆσαι) strictly overrides the homograph gloss ‘use as food; eat’ (לָחַם II). Notice Goliath’s emphatic addition of a second verb at the end—וַעֲבַדְתֶּם אֹתָנוּ (‘and you will serve us’)—revealing his certainty of Philistine victory."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1SA-17-P1",
+      "is_poetry": false,
+      "analytical": "And the Philistine said, “I have taunted [defied] [the] battle-lines of Israel this day; give to me a man, and let us fight together!”",
+      "literary": "And the Philistine declared, “This day I taunt the battle ranks of Israel! Give me a man, that we may fight each other!”",
+      "dynamic": "Then the Philistine sneered, “Today I publicly defy the ranks of Israel! Give me a man, and let us fight hand to hand!”",
+      "exegetical_note": "Introduces the chapter’s decisive theological Leitwort חָרַף (Piel חֵרַפְתִּי, H2778, ‘taunt, defy, reproach’; recurring in vv. 25, 26, 36, 45, plus noun חֶרְפָּה in v. 26)—the very insult that turns a military standoff into an affront against Israel’s living God. Cohortative Niphal וְנִלָּחֲמָה (לָחַם I H3898, overriding ‘eat’) paired with יָחַד (‘together / one-on-one’) is rendered vividly by Swete LXX (B) as μονομαχήσομεν ἀμφότεροι (‘we two shall fight in single combat’), which also opens with Ἰδού (‘Behold!’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1SA-17-P1",
+      "is_poetry": false,
+      "analytical": "And Saul and all Israel heard these words of the Philistine, and they were dismayed [shattered] and they feared exceedingly.",
+      "literary": "When Saul and all Israel heard these words of the Philistine, they were dismayed and greatly afraid.",
+      "dynamic": "When Saul and all the Israelites heard the Philistine’s challenge, they lost heart and were terrified.",
+      "exegetical_note": "Closes the opening pericope on a note of utter paralysis: Niphal wayyiqtol וַיֵּחַתּוּ (חָתַת H2865, ‘be shattered, dismayed, terrified’—ironically echoing Hannah’s Song in 2:4, 10 and Deut 1:21; Josh 1:9 where Israel is commanded not to fear or be dismayed!) pairs with וַיִּרְאוּ מְאֹד (‘they feared exceedingly’). Even Saul—once standing head and shoulders above all Israel (9:2; 10:23)—shrinks back without a word. Swete LXX (B) jumps immediately from 17:11 to 17:32, omitting the twenty-verse narrative block 17:12–31."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1SA-17-P2",
+      "is_poetry": false,
+      "analytical": "Now David [was the] son of this Ephrathite man from Bethlehem [of] Judah, and his name [was] Jesse, and to him [were] eight sons; and the man in [the] days of Saul was old, advanced [coming] among men.",
+      "literary": "Now David was the son of an Ephrathite from Bethlehem in Judah named Jesse, who had eight sons. In the days of Saul the man was already old, well advanced in years among his contemporaries.",
+      "dynamic": "Now David was the son of Jesse, an Ephrathite from Bethlehem in Judah who had eight sons. By the time of Saul’s reign, Jesse was already an old man, well along in years.",
+      "exegetical_note": "WLC paragraph start opening the famous 20-verse MT plus (17:12–31) ABSENT from the shorter Old Greek of Swete LXX (Codex Vaticanus [B]). Primary tiers translate MT faithfully without brackets. Demonstrative הַזֶּה (‘this Ephrathite man’) links back to Jesse’s earlier introduction in 16:1–13 while showing traces of an independent hero-tradition woven into Samuel. Idiom זָקֵן בָּא בַאֲנָשִׁים (literally ‘old, entered among men’—compare the more common בָּא בַּיָּמִים ‘advanced in days,’ Gen 18:11; Josh 13:1) denotes advanced maturity/years (explaining why Jesse himself did not go to war). Jesse’s eight sons match 16:10–11 (contrast the seven listed in 1 Chr 2:13–15, where one son may have died without issue). Not extant in Qumran DSS."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1SA-17-P2",
+      "is_poetry": false,
+      "analytical": "And [the] three eldest [great] sons of Jesse went—they went after Saul to the battle; and [the] name of his three sons who went into the battle [was] Eliab the firstborn, and his second Abinadab, and the third Shammah.",
+      "literary": "Jesse’s three eldest sons had followed Saul to the war; the names of his three sons who went to battle were Eliab the firstborn, next to him Abinadab, and the third Shammah.",
+      "dynamic": "Jesse’s three oldest sons had marched off to war with Saul: Eliab the firstborn, Abinadab the second, and Shammah the third.",
+      "exegetical_note": "Part of the 17:12–31 block absent from Swete LXX (Codex Vaticanus [B]). Hebrew repeats the verb of motion (wayyiqtol וַיֵּלְכוּ followed by resumptive qatal הָלְכוּ, ‘went … had gone’) to emphasize their departure with Saul’s levy. Names the same three eldest brothers inspected by Samuel at Bethlehem in 16:6–9: אֱלִיאָב (‘Eliab,’ H446), אֲבִינָדָב (‘Abinadab,’ H41), and שַׁמָּה (‘Shammah,’ H8048; called Shimea in 1 Chr 2:13), strictly overriding automated OSHB etymological glosses. Note singular construct וְשֵׁם (‘and the name of his three sons’) used collectively before a list."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1SA-17-P2",
+      "is_poetry": false,
+      "analytical": "And David—he [was] the youngest [smallest]; and [the] three eldest [great] ones had gone after Saul.",
+      "literary": "David was the youngest; the three eldest had followed Saul.",
+      "dynamic": "David was the youngest of them all; his three oldest brothers had marched off after Saul.",
+      "exegetical_note": "Part of the 17:12–31 block absent from Swete LXX (Codex Vaticanus [B]). Emphatic pronoun הוּא highlights David’s status as הַקָּטָן (‘the youngest / smallest,’ H6996, matching 16:11), underscoring the deliberate biblical theme of Yahweh’s unexpected choice of the youngest over the firstborn (cf. Gen 25:23; 48:19; Judg 6:15)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1SA-17-P2",
+      "is_poetry": false,
+      "analytical": "Now David [was] going and returning from with Saul to tend [shepherd] [the] flock of his father [at] Bethlehem.",
+      "literary": "David went back and forth from Saul to tend his father’s flock at Bethlehem.",
+      "dynamic": "David divided his time between attending Saul and returning home to Bethlehem to care for his father’s sheep.",
+      "exegetical_note": "WLC paragraph start inside the 17:12–31 block absent from Swete LXX (Codex Vaticanus [B]). Paired active participles הֹלֵךְ וָשָׁב (‘going and returning’) express habitual back-and-forth service, explicitly harmonizing David’s appointment at Saul’s court (16:19–23) with his pastoral duty in Bethlehem during the Philistine mobilization. CRITICAL OSHB OVERRIDE: Qal infinitive construct לִרְעוֹת (רָעָה I H7462, ‘to shepherd/tend’) strictly overrides the bizarre automated OSHB gloss ‘binding-house of the shepherds’ (which belongs to Beth-eked in 2 Kgs 10:12!); also overrides ‘forasmuch as’ on מֵעַל (H5921)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1SA-17-P2",
+      "is_poetry": false,
+      "analytical": "And the Philistine drew-near early-in-the-morning and at-evening, and took-his-stand forty days.",
+      "literary": "For forty days the Philistine came forward morning and evening and took his stand.",
+      "dynamic": "For forty straight days, the Philistine champion stepped forward every morning and every evening to present himself.",
+      "exegetical_note": "Part of the 17:12–31 block absent from Swete LXX (Codex Vaticanus [B]). Paired Hiphil infinitives absolute הַשְׁכֵּם וְהַעֲרֵב (שָׁכַם H7925 ‘rising early’ + עָרַב H6150 ‘growing evening’) act adverbially (‘early in the morning and at evening’), vividly portraying relentless psychological attrition. Hithpael וַיִּתְיַצֵּב (‘stationed himself / took his stand,’ יָצַב H3320) over אַרְבָּעִים יוֹם (‘forty days,’ the canonical span of testing and crisis; cf. Exod 24:18; Num 13:25; 1 Kgs 19:8) builds unbearable tension right before David’s arrival."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1SA-17-P2",
+      "is_poetry": false,
+      "analytical": "And Jesse said to David his son, “Take, please, for your brothers an ephah of this roasted-grain and these ten [loaves of] bread, and run [carry-quickly] [to] the camp to your brothers.",
+      "literary": "Then Jesse said to his son David, “Take for your brothers an ephah of this roasted grain and these ten loaves of bread, and hurry with them to the camp for your brothers.",
+      "dynamic": "One day Jesse told his son David, “Take this ephah of roasted grain and these ten loaves of bread to your brothers, and hurry them straight to the camp.",
+      "exegetical_note": "WLC paragraph start inside the 17:12–31 block absent from Swete LXX (Codex Vaticanus [B]). Standard Iron Age field rations: an אֵיפָה (ephah, H374, dry measure of roughly 22 liters / 20 dry quarts) of קָלִיא (H7039, parched/roasted wheat or barley ears) and ten loaves of bread (עֲשָׂרָה לֶחֶם, elliptic ‘ten [loaves of] bread,’ cf. 10:4). Hiphil imperative וְהָרֵץ (רוּץ H7323, literally ‘make run / rush them’) underscores urgency, since ancient Israelite militia soldiers depended largely on family supply lines."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1SA-17-P2",
+      "is_poetry": false,
+      "analytical": "And these ten cuts of milk [cheeses] you shall bring to [the] commander of the thousand; and your brothers you shall visit for welfare [peace], and their pledge [token] you shall take.”",
+      "literary": "Carry these ten cheeses as well to the commander of their thousand. Inquire after your brothers’ welfare, and bring back some token from them.”",
+      "dynamic": "Bring these ten wedges of cheese to the commander of their unit as well. Check on how your brothers are faring, and bring back a token confirming they are safe.”",
+      "exegetical_note": "Part of the 17:12–31 block absent from Swete LXX (Codex Vaticanus [B]). Rare culinary phrase עֲשֶׂרֶת חֲרִצֵי הֶחָלָב (literally ‘ten cuts/slices of milk,’ H2757 + H2461) denotes pressed soft cheeses presented as a courteous gift to שַׂר־הָאָלֶף (locked שַׂר H8269, ‘commander of the thousand’—the military unit/clan division). Idiom תִּפְקֹד לְשָׁלוֹם (פָּקַד H6485 + שָׁלוֹם H7965) means ‘visit/inspect for welfare,’ while עֲרֻבָּתָם (H6161, ‘their pledge/token’) refers to a personal item or sign proving David reached them and confirming their safety."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1SA-17-P2",
+      "is_poetry": false,
+      "analytical": "Now Saul, and they, and all [the] men [lit. man] of Israel [were] in [the] Valley of Elah, fighting with [the] Philistines.",
+      "literary": "Now Saul, and they, and all the men of Israel were in the Valley of Elah, fighting against the Philistines.",
+      "dynamic": "At that time Saul, David’s brothers, and the whole Israelite force were in the Valley of Elah, locked in battle with the Philistines.",
+      "exegetical_note": "Part of the 17:12–31 block absent from Swete LXX (Codex Vaticanus [B]). Verbless circumstantial clause with Niphal participle נִלְחָמִים (לָחַם I H3898, ‘fighting,’ strictly overriding automated gloss ‘use as food; eat’). Although some interpreters read v. 19 as the closing sentence of Jesse’s instructions (‘Saul and they are in the Valley of Elah…’), Hebrew narrative syntax more naturally treats it as the narrator’s transitional reminder setting the scene for David’s departure in v. 20."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1SA-17-P2",
+      "is_poetry": false,
+      "analytical": "So David rose-early in the morning and left the flock upon a keeper, and took-up [the provisions] and went, just-as Jesse had commanded him; and he came to the encampment [wagon-barricade] as the army [was] going-out to the battle-line, and they raised-the-war-shout in the battle.",
+      "literary": "So David rose early in the morning, left the flock in the care of a keeper, gathered the provisions, and set out just as Jesse had instructed him. He reached the encampment just as the army was marching out to the battle line, raising the war cry.",
+      "dynamic": "Early the next morning, David left the sheep in the care of a shepherd, loaded up the provisions, and set off just as Jesse had directed. He arrived at the perimeter of the camp just as the troops were marching out to their battle positions, shouting their war cry.",
+      "exegetical_note": "Part of the 17:12–31 block absent from Swete LXX (Codex Vaticanus [B]). Carefully highlights David’s conscientious reliability: before leaving, he entrusts (וַיִּטֹּשׁ, נָטַשׁ H5203, ‘left/entrusted’—which Eliab will unjustly twist into an accusation of neglect in v. 28!) the flock to a keeper (שֹׁמֵר). Topographical term הַמַּעְגָּלָה (מַעְגָּל H4570 with directional הָ, literally ‘circle/circular barricade,’ recurring at 26:5, 7) designates the defensive ring of supply wagons/baggage surrounding the camp. Hiphil וְהֵרֵעוּ (רוּעַ H7321) denotes the loud battle shout (תְּרוּעָה) sounded as troops deployed (compare v. 52). Overrides automated gloss ‘forasmuch as’ on עַל (H5921)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1SA-17-P2",
+      "is_poetry": false,
+      "analytical": "And Israel and [the] Philistines drew-up battle-line facing battle-line.",
+      "literary": "Israel and the Philistines drew up their lines, battle rank facing battle rank.",
+      "dynamic": "Israel and the Philistines lined up opposite each other in battle formation.",
+      "exegetical_note": "Part of the 17:12–31 block absent from Swete LXX (Codex Vaticanus [B]). Concise six-token verse using feminine singular wayyiqtol וַתַּעֲרֹךְ (‘drew up,’ עָרַךְ H6186, agreeing grammatically with collective יִשְׂרָאֵל as a nation/land before the compound subject) and crisp reduplicated idiom מַעֲרָכָה לִקְרַאת מַעֲרָכָה (‘battle line to meet battle line’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1SA-17-P2",
+      "is_poetry": false,
+      "analytical": "And David left the baggage [articles] from upon himself in [the] hand of [the] keeper of the baggage, and he ran [to] the battle-line, and came and asked his brothers for welfare [peace].",
+      "literary": "David left his provisions in the charge of the keeper of the baggage, ran to the battle line, and went to greet his brothers.",
+      "dynamic": "David left the supplies with the man guarding the baggage, ran forward to the battle lines, and went over to ask his brothers how they were doing.",
+      "exegetical_note": "Part of the 17:12–31 block absent from Swete LXX (Codex Vaticanus [B]). Echoes v. 20 by repeating וַיִּטֹּשׁ (‘left/entrusted’) and שׁוֹמֵר (‘keeper’): David deposits הַכֵּלִים (‘the articles/provisions/baggage,’ H3627) with the baggage-guard before hurrying (וַיָּרָץ, רוּץ H7323—fulfilling Jesse’s וְהָרֵץ in v. 17) to greet his brothers with the classical Hebrew greeting שָׁאַל לְשָׁלוֹם (‘ask for welfare/peace’). Overrides automated gloss ‘forasmuch as’ on both מֵעָלָיו and עַל (H5921)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1SA-17-P2",
+      "is_poetry": false,
+      "analytical": "And while he [was] speaking with them, behold, the man of the between-spaces [champion] [was] coming-up—Goliath the Philistine [was] his name, from Gath—from [the] battle-lines of [the] Philistines; and he spoke according-to these words, and David heard.",
+      "literary": "As he was talking with them, the champion—Goliath the Philistine from Gath—came marching up from the Philistine ranks and shouted his usual challenge, and David heard him.",
+      "dynamic": "Right as David was talking with them, Goliath, the Philistine champion from Gath, stepped forward from the Philistine lines and shouted the same defiant words, and David heard every word.",
+      "exegetical_note": "MASORETIC KETIV/QERE (17:23): Ketiv writes ממערות (‘from the caves/openings’) while Qere reads מִמַּעַרְכוֹת (‘from the battle lines,’ מַעֲרָכָה H4634, restoring the dropped letter כ); primary tiers strictly follow Qere. Part of the 17:12–31 block absent from Swete LXX (Codex Vaticanus [B]). Notice the full re-introduction of Goliath (‘the champion, Goliath the Philistine by name, from Gath’—paralleling v. 4) and the dramatic hinge of the entire story in the final two words: וַיִּשְׁמַע דָּוִד (‘and David heard’). Overrides automated glosses on גָּלְיָת (‘conspicuous’) and גַּת (‘wine-press’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1SA-17-P2",
+      "is_poetry": false,
+      "analytical": "And all [the] men [lit. man] of Israel, at their seeing the man, fled from before his face and feared exceedingly.",
+      "literary": "When all the men of Israel saw the man, they fled before him and were terrified.",
+      "dynamic": "Whenever the Israelite soldiers caught sight of him, they fled from him in sheer terror.",
+      "exegetical_note": "Part of the 17:12–31 block absent from Swete LXX (Codex Vaticanus [B]). Mirrors the terror of v. 11 (וַיִּירְאוּ מְאֹד, ‘they feared exceedingly’), now showing that Goliath’s mere appearance sends Israel’s front ranks scrambling backward (וַיָּנֻסוּ מִפָּנָיו, נוּס H5127). Collective singular אִישׁ יִשְׂרָאֵל takes plural suffixes and verbs (בִּרְאוֹתָם ... וַיָּנֻסוּ ... וַיִּירְאוּ)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1SA-17-P2",
+      "is_poetry": false,
+      "analytical": "And [the] men [lit. man] of Israel said, “Have you seen this man who is coming-up? Surely to taunt Israel he is coming-up! And it will be [that] the man who strikes him down, the king will enrich him [with] great wealth, and his daughter he will give to him, and [the] house of his father he will make free in Israel.”",
+      "literary": "And the men of Israel were saying, “Have you seen this man who keeps coming up? He comes up solely to taunt Israel! The king will reward the man who strikes him down with great wealth, give him his daughter in marriage, and exempt his father’s household from taxes in Israel.”",
+      "dynamic": "The Israelites talked among themselves, “Look at that man stepping out again! He comes out purely to humiliate Israel! Whoever kills him will receive immense wealth from the king, the king’s own daughter as his wife, and exemption for his father’s household from royal obligations in Israel.”",
+      "exegetical_note": "Part of the 17:12–31 block absent from Swete LXX (Codex Vaticanus [B]). CRITICAL OSHB MORPHOLOGICAL OVERRIDE: יַעְשְׁרֶנּוּ (‘will enrich him,’ Hiphil yiqtol of עָשַׁר H6238 with energetic 3ms object suffix -ennû) is mis-tagged HVhi3ms/Sp1cp (‘us’) in OSHB; syntax and context unambiguously demand 3ms ‘him’ referring back to הָאִישׁ אֲשֶׁר־יַכֶּנּוּ (‘the man who strikes him down’). Also overrides automated OSHB gloss ‘between’ on בֵּית (H1004, ‘house’). Threefold royal bounty: great wealth (עֹשֶׁר גָּדוֹל), royal marriage (setting up the Merab and Michal drama of ch. 18!), and making the father’s house חָפְשִׁי (‘free,’ H2670—exempt from royal taxation and forced labor, cf. 8:11–17)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1SA-17-P2",
+      "is_poetry": false,
+      "analytical": "And David spoke to the men standing with him, saying, “What will be done for the man who strikes-down this Philistine and removes reproach from upon Israel? For who [is] this uncircumcised Philistine, that he has taunted [the] battle-lines of [the] living God?”",
+      "literary": "Then David asked the men standing beside him, “What will be done for the man who strikes down this Philistine and removes this disgrace from Israel? After all, who is this uncircumcised Philistine to taunt the battle ranks of the living God?”",
+      "dynamic": "David asked the soldiers standing nearby, “What reward does the man get who kills this Philistine and clears this disgrace from Israel? Who does this uncircumcised Philistine think he is, daring to insult the armies of the living God?”",
+      "exegetical_note": "Part of the 17:12–31 block absent from Swete LXX (Codex Vaticanus [B]). David’s first recorded words in the Bible transform the entire conflict from military intimidation into theological outrage! Notice the vivid shift: the soldiers spoke of taunting ‘Israel’ (v. 25), whereas David names them מַעַרְכוֹת אֱלֹהִים חַיִּים (‘the battle lines of the living God,’ H430 #1 of 5 in ch. 17 + חַיִּים H2416, strictly overriding the automated OSHB gloss ‘kinsfolk’!). Uses emphatic demonstrative הַלָּז (‘this yonder,’ H1975) and covenantal slur הֶעָרֵל (‘the uncircumcised,’ H6189—someone outside Yahweh’s covenant, cf. 14:6; Judg 14:3). Overrides automated gloss ‘forasmuch as’ on מֵעַל (H5921)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1SA-17-P2",
+      "is_poetry": false,
+      "analytical": "And the people spoke to him according-to this word, saying, “Thus it will be done for the man who strikes him down.”",
+      "literary": "And the troops answered him in the same terms, saying, “That is what will be done for the man who strikes him down.”",
+      "dynamic": "The soldiers repeated what they had just said: “That is the exact reward waiting for whoever kills him.”",
+      "exegetical_note": "Part of the 17:12–31 block absent from Swete LXX (Codex Vaticanus [B]). Confirms the royal pledge of v. 25 verbatim via Niphal yiqtol יֵעָשֶׂה (‘it will be done’). Overrides automated OSHB gloss trap ‘kinsman’ on הָעָם (עַם H5971, ‘the people/troops’)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1SA-17-P2",
+      "is_poetry": false,
+      "analytical": "And Eliab his eldest [great] brother heard when he spoke to the men; and [the] anger of Eliab burned against David, and he said, “Why [is] this you have come-down? And upon whom have you left those few sheep in the wilderness? I know your insolence and [the] wickedness of your heart, for in-order to see the battle you have come-down!”",
+      "literary": "Now Eliab, his eldest brother, heard him speaking with the men, and Eliab’s anger burned against David. He snapped, “Why have you come down here? To whom have you abandoned those few sheep out in the wilderness? I know your arrogance and the malice of your heart—you came down merely to watch the fighting!”",
+      "dynamic": "When David’s oldest brother Eliab overheard him talking with the soldiers, Eliab’s anger boiled over against David. “Why did you come down here?” he snapped. “And who did you leave those few sheep with out in the wilderness? I know how arrogant and malicious your heart is—you only came down here to watch the fighting!”",
+      "exegetical_note": "Part of the 17:12–31 block absent from Swete LXX (Codex Vaticanus [B]). CRITICAL OSHB MORPHOLOGICAL OVERRIDE (HTa TRAP): In the idiom וַיִּחַר־אַף אֱלִיאָב (‘and Eliab’s anger burned’), OSHB mis-tags אַף (H639, ‘nostril/anger’) as HTa (adverbial particle ‘also/indeed’ = H637); grammar and syntax unambiguously require noun H639 ‘anger’ across all three tiers (same mis-tag recurs at 20:30). TWO ADDITIONAL OSHB OVERRIDES: בַּמִּדְבָּר (מִדְבָּר H4057, ‘wilderness/steppe-pasture’) strictly overrides the homograph gloss ‘mouth,’ and עַל (H5921) overrides ‘forasmuch as.’ Rich narrative irony: Eliab—rejected by Yahweh in 16:6–7 precisely because God sees the heart—falsely claims to know ‘the wickedness of your heart’ (רֹעַ לְבָבֶךָ) and belittles Jesse’s flock as ‘those few sheep’ (מְעַט הַצֹּאן הָהֵנָּה), accusing David of abandoning (נָטַשְׁתָּ) the very flock David responsibly entrusted to a keeper in v. 20!"
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1SA-17-P2",
+      "is_poetry": false,
+      "analytical": "And David said, “What have I done now? [Is] it not a word [matter]?”",
+      "literary": "David replied, “What have I done now? Was it not merely a word?”",
+      "dynamic": "David answered, “What have I done wrong now? Can I not even ask a question?”",
+      "exegetical_note": "Part of the 17:12–31 block absent from Swete LXX (Codex Vaticanus [B]). Famous terse eight-token Hebrew crux: הֲלוֹא דָּבָר הוּא (literally ‘Is it not a word/matter?’). Because דָּבָר (H1697) spans both ‘speech/word/question’ and ‘matter/cause/affair,’ interpreters render it either as David’s innocent protest (‘Was it not just a word / Can I not even speak?’—followed in OLV/ODV, matching vv. 27, 30–31 where דָּבָר explicitly means ‘word/speech’) or as an earnest appeal (‘Is there not a real cause/issue at stake?’—preserved via OAV’s bracketed ‘[matter]’)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "1SA-17-P2",
+      "is_poetry": false,
+      "analytical": "And he turned-away from beside him toward another, and spoke according-to this same word; and the people returned to him a word like the first word.",
+      "literary": "Then he turned away from Eliab toward someone else and asked the same question, and the troops gave him the same answer as before.",
+      "dynamic": "Turning away from his brother to someone else, David asked the very same question, and the soldiers gave him the same answer as before.",
+      "exegetical_note": "Part of the 17:12–31 block absent from Swete LXX (Codex Vaticanus [B]). Triple repetition of דָּבָר (‘word/speech/answer’: כַּדָּבָר הַזֶּה … דָּבָר כַּדָּבָר הָרִאשׁוֹן) reinforces the lexical link back to דָּבָר in v. 29. Hiphil wayyiqtol וַיְשִׁבֻהוּ ... דָּבָר (‘returned him a word’ = ‘answered him’) is standard Hebrew epistolary and conversational idiom. Overrides automated OSHB gloss ‘kinsman’ on הָעָם (H5971)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "1SA-17-P2",
+      "is_poetry": false,
+      "analytical": "And the words which David spoke were heard, and they reported [them] before Saul, and he took [sent-for] him.",
+      "literary": "When the words David spoke were overheard, they were reported to Saul, and Saul sent for him.",
+      "dynamic": "Word of what David was saying spread until someone reported it to Saul, and Saul summoned him.",
+      "exegetical_note": "Closes the 20-verse MT plus (17:12–31) absent from Swete LXX (Codex Vaticanus [B]), smoothly rejoining the shared MT/OG narrative at v. 32. Niphal wayyiqtol וַיְּשָּׁמְעוּ (‘were heard/overheard’) paired with impersonal 3mp וַיַּגִּדוּ (‘they reported’) and וַיִּקָּחֵהוּ (‘he took/summoned him,’ לָקַח H3947) brings David directly before the paralyzed king."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "And David said to Saul, “Let not [the] heart of [any] man fall on-account-of him; your servant will go and fight with this Philistine.”",
+      "literary": "David said to Saul, “No one’s heart must sink on account of him; your servant will go out and fight this Philistine.”",
+      "dynamic": "David told Saul, “Do not let anyone lose heart over this man; your servant will go out and fight this Philistine.”",
+      "exegetical_note": "Swete LXX (Codex Vaticanus [B]) resumes here directly after v. 11! Notable MT vs. LXX divergence: MT reads אַל־יִפֹּל לֵב־אָדָם עָלָיו (‘let no man’s heart fall because of him’), whereas Swete LXX (B) reads Μὴ δὴ συνπεσέτω καρδία τοῦ κυρίου μου ἐπ᾽ αὐτόν (‘Let not the heart of my lord collapse over him’—reflecting Hebrew אֲדֹנִי ‘my lord’ instead of אָדָם ‘man,’ a courteous direct address to the fearful king!). Overrides automated OSHB glosses on עָלָיו (‘forasmuch as’ → because of him) and וְנִלְחַם (לָחַם I H3898, ‘fight,’ NOT ‘eat’)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "And Saul said to David, “You are not able to go against this Philistine to fight with him, for you [are] a youth, while he [has been] a man of war from his youth.”",
+      "literary": "Saul replied to David, “You cannot go out against this Philistine to fight him; for you are only a youth, whereas he has been a warrior from his youth.”",
+      "dynamic": "Saul objected, “You have no chance going out to fight this Philistine! You are just a boy, and he has been a trained warrior since his youth.”",
+      "exegetical_note": "Saul evaluates solely by outward stature and military résumé—the very human lens Yahweh rejected in 16:7! Wordplay contrasts נַעַר (‘youth/lad,’ H5288; Swete LXX παιδάριον) with מִנְּעֻרָיו (‘from his youth,’ H5271): Goliath has been a seasoned אִישׁ מִלְחָמָה (‘man of war’) for as long as David has been alive. Overrides automated OSHB glosses on לְהִלָּחֵם (‘eat’ → fight) and אַתָּה (‘thou’ → you)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "And David said to Saul, “Your servant has been a shepherd for his father among the flock; and [when] the lion came—or [lit. and] the bear—and carried-off a lamb [sheep] from the flock,",
+      "literary": "But David said to Saul, “Your servant used to keep his father’s sheep; whenever a lion or a bear came and carried off a lamb from the flock,",
+      "dynamic": "David answered Saul, “Your servant has been tending his father’s sheep. Whenever a lion or a bear came and snatched a lamb from the flock,",
+      "exegetical_note": "WLC paragraph start opening David’s pastoral credential speech. Periphrastic participle רֹעֶה הָיָה (‘was a shepherd,’ overriding the corrupted automated OSHB gloss ‘binding-house of the shepherds’!) with iterative weqatal verbs וּבָא ... וְנָשָׂא (‘whenever [one] came … and carried off’; Swete LXX ὅταν ἤρχετο) describes recurring real-world defense of the flock in Judah’s wild hill country. Grammatical peculiarity: וְאֶת־הַדּוֹב (‘and the bear’) places the object marker אֶת before a second nominative subject (perhaps indicating ‘or even a bear’ or reflecting an emphatic/comitative particle; Swete LXX simply καὶ ἡ ἄρκος ‘and the bear’). Generic definite articles הָאֲרִי and הַדּוֹב function idiomatically in English as ‘a lion or a bear.’"
+    },
+    {
+      "verse": 35,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "then I went-out after it and struck it and rescued [it] from its mouth; and [if] it rose-up against me, then I seized its beard and struck it and put-it-to-death.",
+      "literary": "I went out after it, struck it down, and rescued the lamb from its jaws; and if it turned on me, I seized it by its beard, struck it, and killed it.",
+      "dynamic": "I chased after it, struck it down, and pulled the lamb right out of its jaws. If the beast turned to attack me, I grabbed it by the fur of its jaw, battered it, and killed it.",
+      "exegetical_note": "Rapid chain of five iterative weqatal verbs (וְיָצָאתִי … וְהִכִּתִיו … וְהִצַּלְתִּי … וְהֶחֱזַקְתִּי … וְהִכִּתִיו וַהֲמִיתִּיו) interrupted by conditional wayyiqtol וַיָּקָם עָלַי (‘and if it rose up against me’—Swete LXX καὶ εἰ ἐπανίστατο ἐπ᾽ ἐμέ). Strictly overrides automated OSHB gloss traps on וַיָּקָם (קוּם H6965, ‘rose up,’ NOT ‘Leb Qamay’) and עָלַי (H5921, ‘against me,’ NOT ‘forasmuch as’). Vivid anatomical detail בִּזְקָנוֹ (‘by its beard/chin-mane,’ H2206) is rendered τοῦ φάρυγγος αὐτοῦ (‘by its throat’) in Swete LXX (B)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "Both the lion and the bear your servant has struck-down; and this uncircumcised Philistine will be like one of them, because he has taunted [the] battle-lines of [the] living God.”",
+      "literary": "Your servant has struck down both lion and bear, and this uncircumcised Philistine will become like one of them, because he has taunted the battle ranks of the living God.”",
+      "dynamic": "Your servant has killed both lions and bears, and this uncircumcised Philistine will meet the very same end, because he has insulted the armies of the living God.”",
+      "exegetical_note": "Contains H430 #2 of 5 in ch. 17 (אֱלֹהִים חַיִּים, ‘the living God,’ overriding automated OSHB gloss ‘kinsfolk’ on חַיִּים H2416!). Paired emphatic particles גַּם ... גַּם (‘both … and’) equate the armored Philistine giant with mindless predators threatening the flock—a striking Davidic shepherd-king motif! Notice the major Swete LXX (B) plus at the end of v. 36 (compensating for its omission of 17:26): ‘Shall I not go and strike him and remove reproach from Israel today? For who is this uncircumcised one who has taunted the rank of the living God?’"
+    },
+    {
+      "verse": 37,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "And David said, “YHWH, who rescued me from [the] hand [paw] of the lion and from [the] hand [paw] of the bear—he will rescue me from [the] hand of this Philistine.” And Saul said to David, “Go, and may YHWH be with you!”",
+      "literary": "David added, “Yahweh, who rescued me from the lion’s paw and from the bear’s paw—he will rescue me from this Philistine’s hand.” Then Saul said to David, “Go, and may Yahweh be with you!”",
+      "dynamic": "David continued, “Yahweh, who saved me from the claws of the lion and the bear, will also save me from the power of this Philistine.” Then Saul told David, “Go, and may Yahweh be with you!”",
+      "exegetical_note": "WLC paragraph start containing H3068 #1–2 of 6 in ch. 17 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). CRITICAL OSHB MORPHOLOGICAL OVERRIDE: Closing prepositional suffix עִמָּךְ (‘with you,’ addressed by Saul to male David) is a pausal 2ms form mis-tagged HR/Sp2fs (feminine singular) in OSHB; primary tiers render masculine singular ‘you’ accurately. Theological climax of the audience: David attributes past rescues entirely to Yahweh (Hiphil הִצִּלַנִי … יַצִּילֵנִי, נָצַל H5337, repeating מִיַּד ‘from the hand/paw of’ three times with emphatic resumptive pronoun הוּא ‘he’). Swete LXX (B) omits the introductory ‘And David said’ (merging v. 37 directly into v. 36) and adds τοῦ ἀπεριτμήτου (‘the uncircumcised’) before ‘this Philistine.’"
+    },
+    {
+      "verse": 38,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "And Saul clothed David [with] his own battle-garments, and placed a helmet of bronze upon his head, and clothed him [with] a coat-of-mail.",
+      "literary": "Then Saul dressed David in his own battle tunic, placed a bronze helmet on his head, and outfitted him with a coat of armor.",
+      "dynamic": "Saul then dressed David in his own battle tunic, placing a bronze helmet on his head and strapping a coat of mail onto him.",
+      "exegetical_note": "WLC paragraph start depicting Saul’s ironic attempt to turn David into a miniature Goliath—even echoing Goliath’s bronze helmet (spelled קוֹבַע H6959 here vs. כּוֹבַע H3553 in v. 5) and coat of mail (שִׁרְיוֹן H8302, strictly overriding automated OSHB gloss ‘lance; javelin’!). Noun מַדָּיו (מַד H4055, ‘his garments/battle-tunic’) recurs in 18:4 when Jonathan gives David his own princely garments. Swete LXX (B) omits the final clause (‘and clothed him with a coat of mail’). Also overrides automated OSHB glosses on עַל (‘forasmuch as’) and רֹאשׁוֹ (‘Rôsh’)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "And David girded his sword over his battle-garments, and he undertook [tried] to walk, for he had not tested [them]. And David said to Saul, “I am not able to walk in these, for I have not tested [them].” So David removed them from upon himself.",
+      "literary": "David strapped Saul’s sword over the tunic and tried to walk, for he had never tested such gear. Then David said to Saul, “I cannot move about in these, because I am not used to them.” So David took them off.",
+      "dynamic": "David strapped Saul’s sword over the tunic and tried taking a few steps, since he had never worn armor before. “I cannot fight in all this,” David told Saul, “because I am not used to it.” So he stripped it all off.",
+      "exegetical_note": "Hiphil wayyiqtol וַיֹּאֶל (יָאַל II H2974, ‘undertook / ventured / tried’) paired with Piel נִסָּה (‘tested / had experience with,’ H5254) explains David’s pragmatic and theological refusal to rely on royal armor. Swete LXX (B) reads καὶ ἐκοπίασεν περιπατήσας ἅπαξ καὶ δίς (‘and he grew weary after walking once and twice’—apparently reading Hebrew לָאָה ‘grow weary’ for יָאַל and adding ‘once and twice’) and closes with plural ἀφαιροῦσιν (‘they removed them from him’). Overrides automated OSHB gloss ‘forasmuch as’ on both occurrences of מֵעַל (H5921)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "And he took his staff in his hand, and chose for himself five smooth-ones of stones from the wadi [stream-bed], and put them in the bag [vessel] of the shepherds which [was] his—even in the pouch—with his sling in his hand; and he drew-near to the Philistine.",
+      "literary": "Then he took his staff in his hand, picked out five smooth stones from the streambed, and placed them in his shepherd’s bag—in his pouch—and with his sling in his hand he advanced toward the Philistine.",
+      "dynamic": "Instead, David took his shepherd’s staff in his hand, picked out five smooth stones from the streambed, and tucked them into the pouch of his shepherd’s bag. With his sling ready in his hand, he stepped forward to meet the Philistine.",
+      "exegetical_note": "CRITICAL OSHB GLOSS OVERRIDES: (1) וְקַלְּעוֹ (קֶלַע I H7050, ‘his sling’; Swete LXX σφενδόνην) strictly overrides the automated homograph gloss ‘curtain; hanging’ (קֶלַע II, Tabernacle hangings!); (2) הָרֹעִים (רָעָה I H7462, ‘shepherds’) strictly overrides ‘binding-house of the shepherds.’ Hapax legomenon יַלְקוּט (H3219, ‘pouch/wallet,’ from לָקַט ‘gather’; Swete LXX εἰς συλλογήν ‘for gathering’) clarifies כְּלִי הָרֹעִים (‘shepherd’s bag’). Construct phrase חֲמִשָּׁה חַלֻּקֵי־אֲבָנִים (literally ‘five smooth ones of stones,’ H2512) becomes πέντε λίθους τελείους (‘five whole/flawless stones’) in Swete LXX. Ancient Near Eastern slingers were deadly precision troops (cf. Judg 20:16), launching smooth river pebbles at formidable velocity. Extant in 4QSamᵃ (4Q51, DJD XVII: 17:40–41)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "And the Philistine walked, going and drawing-near to David, and the man bearing the large-shield [was] before him.",
+      "literary": "Meanwhile, the Philistine came striding closer and closer to David, with his shield-bearer walking ahead of him.",
+      "dynamic": "The Philistine strode closer and closer toward David, with his shield-bearer marching just ahead of him.",
+      "exegetical_note": "NOTABLE TEXTUAL WITNESS SPLIT: This verse is ABSENT from the shorter Old Greek of Swete LXX (Codex Vaticanus [B]), yet it IS preserved in 4QSamᵃ (4Q51, DJD XVII: 17:40–41), proving that elements of the longer narrative circulated in pre-Masoretic Hebrew! Idiomatic progression וַיֵּלֶךְ ... הֹלֵךְ וְקָרֵב (‘walked, continually drawing nearer’) builds cinematic suspense. Strictly overrides automated OSHB gloss ‘coolness’ on הַצִּנָּה (H6793b, ‘large body-shield,’ matching v. 7)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "And the Philistine looked and saw David, and he despised him, for he was a youth and ruddy, with handsome [fair] appearance.",
+      "literary": "When the Philistine looked closely and saw David, he sneered at him in contempt, because he was only a youth, ruddy and handsome in appearance.",
+      "dynamic": "When the Philistine looked closely and sized David up, he sneered in disgust—David was just a ruddy, handsome youth.",
+      "exegetical_note": "Double visual verbs (Hiphil וַיַּבֵּט ‘gazed intently’ + Qal וַיִּרְאֶה ‘saw’) culminate in Qal וַיִּבְזֵהוּ (‘despised/scorned him,’ בָּזָה H959). Description נַעַר וְאַדְמֹנִי עִם־יְפֵה מַרְאֶה (‘a youth, ruddy, with fair appearance’) directly echoes 16:12 (אַדְמוֹנִי עִם־יְפֵה עֵינַיִם וְטוֹב רֹאִי); notably, Swete LXX (B) harmonizes toward 16:12 with μετὰ κάλλους ὀφθαλμῶν (‘with beauty of eyes’) and supplies Goliath’s name (Γολιάδ)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "And the Philistine said to David, “[Am] I a dog, that you [are] coming to me with sticks?” And the Philistine cursed David by his gods.",
+      "literary": "The Philistine roared at David, “Am I a dog, that you come out against me with sticks?” And the Philistine cursed David by his gods.",
+      "dynamic": "“Am I some stray dog,” the Philistine snarled at David, “that you come at me with sticks?” And he cursed David in the names of his gods.",
+      "exegetical_note": "Contains H430 #3 of 5 in ch. 17: בֵּאלֹהָיו (‘by his gods,’ plural—referring to Philistine deities such as Dagon and Ashtoreth; Swete LXX ἐν τοῖς θεοῖς ἑαυτοῦ). Goliath’s scornful plural בַּמַּקְלוֹת (‘with sticks/staves,’ though David holds a single staff in v. 40) mocks David as if chasing off a cur; Swete LXX (B) reads singular ‘with a staff and stones’ (ἐν ῥάβδῳ καὶ λίθοις) and inserts a bold repartee by David absent from MT: Οὐχί, ἀλλ᾽ ἢ χείρω κυνός (‘No, worse than a dog!’). Piel וַיְקַלֵּל (קָלַל H7043, ‘cursed’) sets up the theological duel answered by David’s invocation of Yahweh of Hosts in v. 45. Overrides legacy OSHB gloss ‘thou’ on אַתָּה (H859)."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "And the Philistine said to David, “Come to me, and I will give your flesh to [the] birds of the heavens and to [the] beasts of the field.”",
+      "literary": "“Come over here to me,” the Philistine shouted at David, “and I will feed your flesh to the birds of the heavens and the wild beasts of the field!”",
+      "dynamic": "“Come on over here,” the Philistine boasted, “and I will toss your flesh to the birds of the sky and the wild animals of the field!”",
+      "exegetical_note": "Emphatic imperative לְכָה (‘come on!’) followed by cohortative וְאֶתְּנָה (‘and I will surely give’) invokes the dreaded ancient Near Eastern curse of an unburied corpse (compare Deut 28:26)—a taunt David will turn back word-for-word against the entire Philistine army in v. 46! Collective nouns עוֹף (‘birds/winged creatures,’ H5775) and בֶּהֱמַת הַשָּׂדֶה (‘beasts of the field,’ H929 + H7704; Swete LXX τοῖς κτήνεσιν τῆς γῆς ‘beasts of the earth’) express utter humiliation."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "And David said to the Philistine, “You [are] coming against me with sword and with spear and with javelin; yet I [am] coming against you in [the] name of YHWH of Hosts, [the] God of [the] battle-lines of Israel, whom you have taunted.",
+      "literary": "Then David answered the Philistine, “You advance against me armed with sword, spear, and javelin; yet I advance against you in the name of Yahweh of Hosts, the God of Israel’s battle ranks, whom you have taunted.",
+      "dynamic": "David answered the Philistine, “You march out against me carrying sword, spear, and bronze javelin, but I step forward to face you in the name of Yahweh of Hosts, the God of Israel’s arrayed armies, whom you have insulted.",
+      "exegetical_note": "WLC paragraph start containing H3068 #3 of 6 and H430 #4 of 5 in ch. 17. LOCKED DIVINE EPITHET: יְהוָה צְבָאוֹת (H3068 + H6635, ‘YHWH of Hosts’ in OAV, ‘Yahweh of Hosts’ in OLV/ODV; 5th and final occurrence in 1 Samuel: 1:3, 11; 4:4; 15:2; 17:45). Here the military dimension of צְבָאוֹת (‘hosts/armies’) shines brilliantly in apposition with אֱלֹהֵי מַעַרְכוֹת יִשְׂרָאֵל (‘God of the battle lines of Israel’): Goliath’s three visible weapons (חֶרֶב sword, חֲנִית spear, כִּידוֹן javelin—Swete LXX again renders כִּידוֹן as ἀσπίδι ‘shield’ and adds σήμερον ‘today’ at the end) stand arrayed against the sovereign Name of Yahweh. Relative pronoun אֲשֶׁר (‘whom’) refers back either to God or to Israel’s ranks—since taunting Israel’s ranks is taunting their God. Overrides legacy OSHB gloss ‘thou’ on אַתָּה (H859)."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "This day YHWH will shut-you-up [deliver-you] into my hand, and I will strike-you-down and remove your head from upon you, and I will give [the] carcass of [the] camp of [the] Philistines this day to [the] birds of the heavens and to [the] wild-beasts of the earth; so-that all the earth will know that there is a God belonging-to Israel.",
+      "literary": "On this very day Yahweh will surrender you into my hand; I will strike you down, sever your head from your body, and leave the corpses of the Philistine camp this day for the birds of the heavens and the wild animals of the earth. Then the whole earth will recognize that Israel has a God,",
+      "dynamic": "Today Yahweh will hand you over to me. I will strike you down and sever your head, and today I will leave the corpses of the Philistine forces for the birds of the sky and the wild animals of the earth to devour. Then the entire world will realize that Israel truly has a God,",
+      "exegetical_note": "Contains H3068 #4 of 6 and H430 #5 of 5 in ch. 17. Piel yiqtol יְסַגֶּרְךָ (סָגַר H5462, literally ‘shut you up / hand you over’) frames victory as Yahweh’s sovereign gift before David’s own actions follow. David turns Goliath’s threat of v. 44 back onto the entire enemy host: collective singular פֶּגֶר מַחֲנֵה פְלִשְׁתִּים (‘carcass/corpses of the Philistine camp’; Swete LXX expands to ‘your limbs and the limbs of the Philistine camp’). Purpose clause וְיֵדְעוּ כָּל־הָאָרֶץ כִּי יֵשׁ אֱלֹהִים לְיִשְׂרָאֵל (‘so that all the earth will know that Israel has a God’—note MT preposition לְ ‘belonging to Israel,’ whereas Swete LXX reads ἐν Ἰσραήλ ‘in Israel’) states the universal doxological goal of the duel (echoing Exod 7:5; Josh 4:24). Overrides automated OSHB gloss traps on רֹאשְׁךָ (‘Rôsh’), מֵעָלֶיךָ (‘forasmuch as’), and חַיַּת (‘kinsfolk’ → wild beasts, H2416c)."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "And all this assembly will know that not by sword and by spear does YHWH save [deliver]; for to YHWH [belongs] the battle, and he will give you [pl.] into our hand.”",
+      "literary": "and all this assembly will learn that Yahweh does not rescue through sword or spear; for the war belongs to Yahweh, and he will surrender you all into our hand.”",
+      "dynamic": "and this entire gathered assembly will recognize that Yahweh does not need sword or spear to bring victory. This fight belongs to Yahweh, and he will hand all of you over to us.”",
+      "exegetical_note": "Contains H3068 #5–6 of 6 in ch. 17 (יְהוָה … לַיהוָה: YHWH in OAV, Yahweh in OLV/ODV). Theological thesis of the entire chapter: after declaring what ‘all the earth’ will learn (v. 46), David declares what כָּל־הַקָּהָל הַזֶּה (locked קָהָל H6951, ‘this whole assembly’; Swete LXX πᾶσα ἡ ἐκκλησία αὕτη) will discover—that Yahweh rescues (uncontracted Hiphil yiqtol יְהוֹשִׁיעַ, retaining the archaic prefix ה of יָשַׁע H3467!) without reliance on conventional armaments (compare 14:6; Ps 20:8; 44:7). Fronted predicate לַיהוָה הַמִּלְחָמָה (‘to Yahweh belongs the battle’) asserts holy-war sovereignty, closing with 2mp object אֶתְכֶם (‘you all’—encompassing the entire Philistine army!). Swete LXX repeats Κύριος as explicit subject of the final clause."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when the Philistine arose and walked and drew-near to meet David, that David hurried and ran [to] the battle-line to meet the Philistine.",
+      "literary": "When the Philistine rose and came advancing toward David, David quickly ran toward the battle line to meet the Philistine.",
+      "dynamic": "As soon as the Philistine lumbered forward to attack him, David sprinted straight toward the battle line to meet him.",
+      "exegetical_note": "Masterful pacing contrast: three deliberate verbs track the heavily armored giant (קָם ‘arose’—overriding automated gloss ‘Leb Qamay’!—וַיֵּלֶךְ ‘walked,’ וַיִּקְרַב ‘drew near’), followed by two electric verbs for David (Piel וַיְמַהֵר ‘hurried’ + Qal וַיָּרָץ ‘ran’) charging straight at the threat. Notably, Swete LXX (Codex Vaticanus [B]) omits the entire second half of the verse describing David’s sprint toward the battle line."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "And David sent [reached] his hand into the bag, and took from there a stone, and slung [it], and struck the Philistine upon his forehead; and the stone sank into his forehead, and he fell upon his face to the ground.",
+      "literary": "Reaching his hand into his bag, David took out a stone, slung it, and struck the Philistine on the forehead; the stone sank deep into his forehead, and he crashed face down to the ground.",
+      "dynamic": "Reaching into his bag, David pulled out a single stone, whipped it from his sling, and struck the Philistine squarely in the forehead. The stone sank deep into his skull, and Goliath pitched face forward onto the ground.",
+      "exegetical_note": "CRITICAL OSHB GLOSS OVERRIDE: Piel wayyiqtol וַיְקַלַּע (קָלַע I H7049, ‘slung [a stone]’; Swete LXX ἐσφενδόνησεν) strictly overrides the automated homograph gloss ‘carve’ (קָלַע II, temple woodcarving!). Six rapid wayyiqtol verbs execute the duel in a single breath: reached, took, slung, struck, sank (וַתִּטְבַּע, טָבַע H2883, normally used of sinking into mud or water), and fell face down (עַל־פָּנָיו אָרְצָה—resembling Dagon toppling face down before Yahweh’s ark in 5:3–4!). Swete LXX (B) explicitly inserts διὰ τῆς περικεφαλαίας (‘through the helmet’) before ‘into his forehead.’ Overrides automated gloss ‘forasmuch as’ on עַל (H5921)."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "So David prevailed over [was stronger than] the Philistine with the sling and with the stone, and he struck the Philistine and put-him-to-death; and there was no sword in [the] hand of David.",
+      "literary": "Thus David prevailed over the Philistine with sling and stone; he struck the Philistine down and killed him, even though David carried no sword.",
+      "dynamic": "So David defeated the Philistine with nothing more than a sling and a stone, striking him down and killing him without even holding a sword.",
+      "exegetical_note": "ABSENT FROM SWETE LXX (Codex Vaticanus [B]; part of the 26 shorter-OG minuses in ch. 17). Primary tiers translate MT faithfully without brackets. CRITICAL OSHB GLOSS OVERRIDE: בַּקֶּלַע (קֶלַע I H7050, ‘with the sling’) strictly overrides the homograph gloss ‘curtain; hanging’ (matching v. 40). Theologically summarizes the fulfillment of David’s confession in v. 47 (‘not by sword or spear’) through the closing circumstantial clause וְחֶרֶב אֵין בְּיַד־דָּוִד (‘and there was no sword in David’s hand’)."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "And David ran and stood over [by] the Philistine, and took his sword and drew it from its sheath, and put-him-to-death and cut-off with it his head. And the Philistines saw that their mighty-warrior was dead, and they fled.",
+      "literary": "Then David ran and stood over the Philistine, seized Goliath’s own sword, drew it from its sheath, finished him off, and cut off his head with it. When the Philistines saw that their mighty champion was dead, they fled.",
+      "dynamic": "David ran up, stood over the fallen Philistine, grabbed Goliath’s own sword, and pulled it from its sheath. With it he dispatched him and severed his head. Seeing their champion dead, the Philistines broke and fled.",
+      "exegetical_note": "Polel wayyiqtol וַיְמֹתְתֵהוּ (מוּת H4191, ‘dispatched / finished off,’ complementing the summary statement in v. 50) fulfills David’s exact pledge in v. 46 (‘I will remove your head from you’) using the giant’s own blade! Noun גִּבּוֹרָם (locked גִּבּוֹר H1368, ‘their mighty warrior/champion’) contrasts dramatically with the fleeing rout (וַיָּנֻסוּ): instead of honoring Goliath’s single-combat wager to become Israel’s servants (v. 9), the Philistine army bolts in panic. Swete LXX (B) omits ‘and drew it from its sheath’ (וַיִּשְׁלְפָהּ מִתַּעְרָהּ). Overrides automated OSHB gloss ‘Rôsh’ on רֹאשׁוֹ (H7218)."
+    },
+    {
+      "verse": 52,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "And [the] men of Israel and Judah arose and raised-the-war-shout, and pursued the Philistines as-far-as your-coming [to] Gai [the valley] and as-far-as [the] gates of Ekron; and [the] slain of [the] Philistines fell along [the] road of Shaaraim, and as-far-as Gath and as-far-as Ekron.",
+      "literary": "Then the men of Israel and Judah rose up with a war cry and pursued the Philistines all the way to the entrance of Gai and to the gates of Ekron, so that dead and wounded Philistines fell along the road to Shaaraim, all the way to Gath and Ekron.",
+      "dynamic": "Then the men of Israel and Judah surged forward with a battle shout and chased the Philistines all the way to the approach to Gai and the gates of Ekron. Dead and wounded Philistines littered the Shaaraim road all the way to Gath and Ekron.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) וַיָּקֻמוּ (קוּם H6965, ‘arose’) strictly overrides ‘Leb Qamay’; (2) חַלְלֵי (חָלָל H2491, ‘slain / mortally wounded’) strictly overrides the homograph gloss ‘profaned’ (חָלַל III). Also overrides ‘wine-press’ on גַּת (Gath). GEOGRAPHIC TEXTUAL VARIANTS: MT reads עַד־בּוֹאֲךָ גַיְא (‘as far as the approach to Gai/the valley,’ H1516) and ‘the gates of Ekron’ (עֶקְרוֹן), whereas Swete LXX (B) reads ἕως εἰσόδου Γέθ (‘to the entrance of Gath’—reflecting Hebrew גת for גיא) and τῆς πύλης Ἀσκάλωνος (‘the gate of Ashkelon’) and translates proper name שַׁעֲרַיִם (Shaaraim, H8189, literally ‘Two Gates’—a Judean Shephelah town, Josh 15:36) literally as τῶν πυλῶν (‘of the gates’). Mention of ‘Israel and Judah’ anticipates the later dual terminology of Samuel–Kings (cf. 11:8; 18:16)."
+    },
+    {
+      "verse": 53,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel returned from hotly-pursuing after [the] Philistines, and they plundered their camps.",
+      "literary": "When the Israelites turned back from hotly pursuing the Philistines, they plundered their camps.",
+      "dynamic": "After turning back from their fierce pursuit of the Philistines, the Israelites looted the abandoned Philistine camps.",
+      "exegetical_note": "Infinitive construct מִדְּלֹק (דָּלַק H1814, literally ‘from burning after’ = ‘hotly pursuing,’ cf. Gen 31:36) conveys relentless chase before Israel returns to plunder (וַיָּשֹׁסּוּ, שָׁסַס H8155) the Philistine camps (locked מַחֲנֶה H4264). Swete LXX (B) reads ἄνδρες Ἰσραήλ (‘men of Israel’) and κατεπάτουν (‘trampled down’) for MT ‘plundered.’"
+    },
+    {
+      "verse": 54,
+      "pericope_id": "1SA-17-P3",
+      "is_poetry": false,
+      "analytical": "And David took [the] head of the Philistine and brought it [to] Jerusalem, and his weapons [gear] he placed in his tent.",
+      "literary": "David took the Philistine’s head and brought it to Jerusalem, and he put Goliath’s weapons in his own tent.",
+      "dynamic": "David took the Philistine’s head and brought it to Jerusalem, while he kept Goliath’s weapons in his own tent.",
+      "exegetical_note": "Last aligned Swete LXX (B) verse in ch. 17 (vv. 55–58 are absent from the shorter Old Greek). HISTORICAL PROLEPSIS: Since Jerusalem remained a Jebusite stronghold until David captured it later in his reign (2 Sam 5:6–9), bringing Goliath’s head to Jerusalem is either proleptic (looking ahead to David’s later capital) or reflects David depositing the war trophy outside the city or later transferring it there; likewise Goliath’s sword (part of כֵּלָיו ‘his gear/weapons’) subsequently appears in the sanctuary at Nob (21:10). Overrides automated OSHB gloss ‘Rôsh’ on רֹאשׁ (H7218)."
+    },
+    {
+      "verse": 55,
+      "pericope_id": "1SA-17-P4",
+      "is_poetry": false,
+      "analytical": "Now when Saul saw David going-out to meet the Philistine, he said to Abner, [the] commander of the army, “Whose son [is] this youth, Abner?” And Abner said, “[By the] life of your soul, O king, if I know [I surely do not know].”",
+      "literary": "Now when Saul had seen David march out to confront the Philistine, he asked Abner, the army commander, “Abner, whose son is this youth?” And Abner replied, “By your own life, O king, I truly do not know.”",
+      "dynamic": "When Saul had watched David march out to face the Philistine, he had asked Abner, his army commander, “Abner, whose son is that young man?” “As surely as you live, Your Majesty,” Abner replied, “I have no idea.”",
+      "exegetical_note": "WLC paragraph start opening the closing 4-verse MT plus (17:55–58) ABSENT from the shorter Old Greek of Swete LXX (Codex Vaticanus [B]). Primary tiers translate MT faithfully without brackets. Opens with temporal flashback infinitive וְכִרְאוֹת (‘Now when Saul had seen…’), rewinding briefly to the moment David marched out before returning in v. 57. FAMOUS NARRATIVE CRUX: Saul’s question about David’s father stands in apparent tension with 16:18–22 (where Saul already knew David as Jesse’s son)—a tension absent from the shorter OG; classical readers explain it via Saul inquiring into Jesse’s family standing to grant the tax exemption promised in v. 25, or via Saul’s episodic mental turmoil (16:14), while text critics note the editorial fusion of two distinct traditions. Oath idiom חֵי־נַפְשְׁךָ … אִם־יָדָעְתִּי (‘by the life of your soul … if I know’ = emphatic negation ‘I certainly do not know!’) strictly overrides the automated OSHB gloss ‘kinsfolk’ on חֵי (H2416) and etymological glosses on אַבְנֵר (H74)."
+    },
+    {
+      "verse": 56,
+      "pericope_id": "1SA-17-P4",
+      "is_poetry": false,
+      "analytical": "And the king said, “Inquire—you—whose son this young-man [is].”",
+      "literary": "The king commanded, “Find out for yourself whose son this young man is.”",
+      "dynamic": "“Then find out whose son that young man is,” the king ordered.",
+      "exegetical_note": "Part of the 17:55–58 block absent from Swete LXX (Codex Vaticanus [B]). Emphatic independent pronoun אַתָּה (‘you [yourself],’ overriding legacy gloss ‘thou’) sharpens Saul’s command to Abner. Uses the rare masculine noun הָעָלֶם (עֶלֶם H5958, ‘young man/stripling,’ occurring only twice in the entire Hebrew Bible: here and 20:22; masculine counterpart of עַלְמָה ‘young woman’)."
+    },
+    {
+      "verse": 57,
+      "pericope_id": "1SA-17-P4",
+      "is_poetry": false,
+      "analytical": "And when David returned from striking-down the Philistine, then Abner took him and brought him before Saul, and [the] head of the Philistine [was] in his hand.",
+      "literary": "So as soon as David returned from striking down the Philistine, Abner took him and brought him before Saul, with the Philistine’s head still in his hand.",
+      "dynamic": "As soon as David came back from killing the Philistine, Abner brought him before Saul, with David still carrying the Philistine’s severed head in his hand.",
+      "exegetical_note": "WLC paragraph start inside the 17:55–58 block absent from Swete LXX (Codex Vaticanus [B]). Resumes chronological sequence with temporal infinitive וּכְשׁוּב (‘and upon David’s returning’) followed by vivid circumstantial clause וְרֹאשׁ הַפְּלִשְׁתִּי בְּיָדוֹ (‘with the head of the Philistine in his hand,’ overriding automated gloss ‘Rôsh’ on רֹאשׁ H7218). Notice the exact parallel phrasing בְּשׁוּב דָּוִד מֵהַכּוֹת אֶת־הַפְּלִשְׁתִּי repeated at 18:6."
+    },
+    {
+      "verse": 58,
+      "pericope_id": "1SA-17-P4",
+      "is_poetry": false,
+      "analytical": "And Saul said to him, “Whose son [are] you, O youth?” And David said, “[The] son of your servant Jesse the Bethlehemite.”",
+      "literary": "Saul asked him, “Whose son are you, youth?” And David answered, “I am the son of your servant, Jesse of Bethlehem.”",
+      "dynamic": "Saul asked him, “Young man, whose son are you?” “I am the son of your servant Jesse of Bethlehem,” David replied.",
+      "exegetical_note": "Closes both ch. 17 and the 17:55–58 MT plus absent from Swete LXX (Codex Vaticanus [B]), leading straight into 18:1 (‘When he had finished speaking to Saul…’). David’s humble courtly reply—naming his father ‘your servant Jesse the Bethlehemite’ (בֵּית הַלַּחְמִי, gentilic H1022, cf. 16:1, 18)—contrasts starkly with the bloody trophy still held in his hand (v. 57). Overrides legacy OSHB gloss ‘thou’ on אַתָּה (H859)."
+    }
+  ]
+}

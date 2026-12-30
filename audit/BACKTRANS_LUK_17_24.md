@@ -1,6 +1,6 @@
 # Wave C: Two-Stage Blind Back-Translation Audit — Luke 17–24 (`LUK 17–24`)
 
-- **Scope:** `json/nt\LUK\ch_17.json` – `ch_24.json` (8 chapters)
+- **Scope:** `json/nt/LUK/ch_17.json` – `ch_24.json` (8 chapters)
 - **Protocol:** Strict Two-Stage Blind Audit
   - **Stage 1 (Blind):** Extracted and read ONLY `verse`, `literary` (`OLV`), and `dynamic` (`ODV`) across all 8 chapters without consulting `data/nt/LUK/`, `analytical` (`OAV`), or `exegetical_note`. Scanned mechanically for brackets, straight ASCII quotes, unbalanced curly quotes, doubled words, whitespace anomalies, and narrative historical presents in `OLV`.
   - **Stage 2 (Greek Verification & Surgical Fixes):** Cross-checked every Stage 1 flag—plus glossary locks (`glossary_synoptics_acts.json`), inter-verse punctuation seams, quote nesting, and `exegetical_note` formatting (stray `*italic*` markdown and ASCII papyrus sigla)—against raw SR-GNT Greek (`data/nt/LUK/ch_17.json`–`ch_24.json`), `OAV`, `exegetical_note`, and `CHARTER.md`.

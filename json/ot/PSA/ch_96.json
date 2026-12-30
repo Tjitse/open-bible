@@ -1,0 +1,146 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 96,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-96-P1",
+      "title": "Sing a New Song to the Creator Above All Worthless Idols",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "PSA-96-P2",
+      "title": "Ascribe Glory to Yahweh and Proclaim His Reign Among the Nations",
+      "start_verse": 7,
+      "end_verse": 10
+    },
+    {
+      "id": "PSA-96-P3",
+      "title": "Creation’s Chorus Before the Coming Righteous Judge",
+      "start_verse": 11,
+      "end_verse": 13
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-96-P1",
+      "is_poetry": true,
+      "analytical": "Sing to YHWH a new song;\nsing to YHWH, all the earth!",
+      "literary": "Lift a new song to Yahweh;\nsing to Yahweh across all the earth!",
+      "dynamic": "Sing a fresh song to Yahweh;\nlet the whole earth sing to Yahweh!",
+      "exegetical_note": "Masoretic paragraph start; Category C untitled psalm (MT 96:1–13 = EV 96:1–13 1:1; Swete 95:1–13 aligns 1:1 with MT). Contains the first 2 of 11 occurrences of H3068 יְהוָה in ch. 96. Parallels the centerpiece of David’s thanksgiving anthology in 1 Chr 16:23–33, where the Chronicler compresses Ps 96:1–2 by omitting v. 1a (‘Sing to Yahweh a new song,’ שִׁיר חָדָשׁ H7892 + H2319; cf. Isa 42:10; Ps 98:1) and v. 2a. Swete 95:1 prefixes a post-exilic liturgical title (Ὅτε ὁ οἶκος οἰκοδομεῖται μετὰ τὴν αἰχμαλωσίαν· ᾠδὴ τῷ Δαυείδ. ᾌσατε τῷ κυρίῳ ᾆσμα καινόν, ᾄσατε τῷ κυρίῳ πᾶσα ἡ γῆ· ‘When the house was being built after the captivity’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-96-P1",
+      "is_poetry": true,
+      "analytical": "Sing to YHWH, bless his name;\nherald-glad-tidings from day to day [of] his salvation!",
+      "literary": "Sing to Yahweh and bless his name;\nproclaim his deliverance day after day!",
+      "dynamic": "Sing to Yahweh, praising his name;\nannounce the good news of his salvation day by day!",
+      "exegetical_note": "MT 96:2 = EV 96:2; Swete 95:2 (ᾄσατε τῷ κυρίῳ, εὐλογήσατε τὸ ὄνομα αὐτοῦ, εὐαγγελίζεσθε ἡμέραν ἐξ ἡμέρας τὸ σωτήριον αὐτοῦ.). Third of 11 occurrences of H3068 יְהוָה in ch. 96. Completes the threefold opening summons שִׁירוּ לַיהוָה (‘Sing to Yahweh!’ vv. 1a, 1b, 2a) before Piel בָּרֲכוּ שְׁמוֹ (‘bless his name,’ H1288; absent from 1 Chr 16:23) and Piel בַּשְּׂרוּ (בָּשַׂר, ‘herald good news,’ H1319; Swete εὐαγγελίζεσθε). Minor variant vs. 1 Chr 16:23: MT Ps reads מִיּוֹם־לְיוֹם (‘from day to day’) where Chronicles reads מִיּוֹם־אֶל־יוֹם."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-96-P1",
+      "is_poetry": true,
+      "analytical": "Declare among the nations his glory,\namong all the peoples his wondrous-works!",
+      "literary": "Recount his glory among the nations,\nhis wondrous deeds among every people!",
+      "dynamic": "Declare his glory among the nations,\nand tell every people about his wonderful deeds!",
+      "exegetical_note": "MT 96:3 = EV 96:3; Swete 95:3 (ἀναγγείλατε ἐν τοῖς ἔθνεσιν τὴν δόξαν αὐτοῦ, ἐν πᾶσι τοῖς λαοῖς τὰ θαυμάσια αὐτοῦ.). Parallels 1 Chr 16:24 closely, omitting the direct-object marker אֶת־ before כְּבוֹדוֹ and spelling נִפְלְאוֹתָיו (‘his wondrous works,’ H6381) plene (whereas Chronicles spells it defectively—and Codex Vaticanus genuinely omits 1 Chr 16:24 while preserving Swete Ps 95:3 intact!). Piel סַפְּרוּ (סָפַר, ‘recount, declare,’ H5608) turns Israel’s worship outward toward all nations (גּוֹיִם // עַמִּים)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-96-P1",
+      "is_poetry": true,
+      "analytical": "For great [is] YHWH and greatly to-be-praised;\nto-be-feared [is] he above all gods.",
+      "literary": "For Yahweh is great and worthy of abundant praise;\nhe inspires awe above all gods.",
+      "dynamic": "For Yahweh is mighty and most worthy of praise;\nhe is to be held in awe above every rival god.",
+      "exegetical_note": "MT 96:4 = EV 96:4; Swete 95:4 (ὅτι μέγας Κύριος καὶ αἰνετὸς σφόδρα, φοβερός ἐστιν ἐπὶ πάντας τοὺς θεούς·). Fourth of 11 occurrences of H3068 יְהוָה in ch. 96. Matches 1 Chr 16:25 apart from asyndetic נוֹרָא (lacking the conjunction וְ of 1 Chr 16:25). Pairs Pual participle מְהֻלָּל (BDB הָלַל II, ‘to be praised,’ H1984—not ‘shine’) with Niphal participle נוֹרָא (יָרֵא, ‘to be feared, awe-inspiring,’ H3372) above all rival אֱלֹהִים (‘gods,’ H430; echoing Ps 95:3)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-96-P1",
+      "is_poetry": true,
+      "analytical": "For all [the] gods of the peoples [are] worthless-idols [nothings],\nbut YHWH made [the] heavens.",
+      "literary": "For all the gods of the peoples are worthless idols,\nbut Yahweh made the heavens.",
+      "dynamic": "Indeed, every god the nations worship is a worthless idol,\nbut Yahweh is the one who created the heavens.",
+      "exegetical_note": "MT 96:5 = EV 96:5; Swete 95:5 (ὅτι πάντες οἱ θεοὶ τῶν ἐθνῶν δαιμόνια, ὁ δὲ κύριος τοὺς οὐρανοὺς ἐποίησεν.). WLC marks a Masoretic paseq after כִּי; fifth of 11 occurrences of H3068 יְהוָה in ch. 96; verbatim identical to 1 Chr 16:26. Cutting Hebrew wordplay contrasts אֱלֹהֵי (‘gods,’ H430) with אֱלִילִים (ʾĕlîlîm, ‘worthless idols, nothings,’ H457; recurring in Ps 97:7), over against the Creator who made the heavens (שָׁמַיִם עָשָׂה, H8064 + H6213). Notable Septuagint nuance: Swete Ps 95:5 renders אֱלִילִים as δαιμόνια (‘demons’—anticipating 1 Cor 10:20—whereas LXX 1 Chr 16:26 renders εἴδωλα ‘idols’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-96-P1",
+      "is_poetry": true,
+      "analytical": "Splendor and majesty [are] before him;\nstrength and beauty [are] in his sanctuary.",
+      "literary": "Splendor and majesty are before him;\nstrength and beauty fill his sanctuary.",
+      "dynamic": "Splendor and majesty surround his presence;\nstrength and radiant beauty fill his sanctuary.",
+      "exegetical_note": "MT 96:6 = EV 96:6; Swete 95:6 (ἐξομολόγησις καὶ ὡραιότης ἐνώπιον αὐτοῦ, ἁγιωσύνη καὶ μεγαλοπρέπεια ἐν τῷ ἁγιάσματι αὐτοῦ.). Major MT Psalter variant vs. 1 Chr 16:27: while colon 1 matches verbatim (הוֹד־וְהָדָר לְפָנָיו ‘splendor and majesty are before him,’ H1935 + H1926), colon 2 here reads עֹז וְתִפְאֶרֶת בְּמִקְדָּשׁוֹ (‘strength and beauty are in his sanctuary,’ תִּפְאֶרֶת H8597 + מִקְדָּשׁ H4720), whereas 1 Chr 16:27 adapts the line to David’s pre-Temple tent as עֹז וְחֶדְוָה בִּמְקֹמוֹ (‘strength and joy are in his place’). Both MT texts are preserved faithfully without cross-harmonization."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-96-P2",
+      "is_poetry": true,
+      "analytical": "Ascribe to YHWH, O families of [the] peoples,\nascribe to YHWH glory and strength!",
+      "literary": "Ascribe to Yahweh, you families of the peoples,\nascribe to Yahweh glory and strength!",
+      "dynamic": "Give to Yahweh, all you families of the peoples,\ngive to Yahweh glory and strength!",
+      "exegetical_note": "MT 96:7 = EV 96:7; Swete 95:7 (ἐνέγκατε τῷ κυρίῳ, αἱ πατριαὶ τῶν ἐθνῶν, ἐνέγκατε τῷ κυρίῳ δόξαν καὶ τιμήν·). Sixth and seventh of 11 occurrences of H3068 יְהוָה in ch. 96; verbatim identical to 1 Chr 16:28. Deliberately adapts the heavenly council summons of Ps 29:1–2 (‘Ascribe to Yahweh, O sons of God’), broadening the threefold Qal imperative הָבוּ (יָהַב, ‘give, ascribe,’ H3051; continued in v. 8a) to all earthly מִשְׁפְּחוֹת עַמִּים (‘families/clans of the peoples,’ H4940 + H5971; echoing Gen 12:3)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-96-P2",
+      "is_poetry": true,
+      "analytical": "Ascribe to YHWH [the] glory of his name;\nlift-up [bring] an offering and come into his courts!",
+      "literary": "Ascribe to Yahweh the glory of his name;\nbring an offering and enter his courts!",
+      "dynamic": "Give Yahweh the glory his name deserves;\nbring an offering and come into his temple courts!",
+      "exegetical_note": "MT 96:8 = EV 96:8; Swete 95:8 (ἐνέγκατε τῷ κυρίῳ δόξαν ὀνόματι αὐτοῦ, ἄρατε θυσίας καὶ εἰσπορεύεσθε εἰς τὰς αὐλὰς αὐτοῦ.). Eighth of 11 occurrences of H3068 יְהוָה in ch. 96. Key MT Psalter variant vs. 1 Chr 16:29: matching the sanctuary setting of v. 6, colon 2 reads לְחַצְרוֹתָיו (‘into his courts,’ חָצֵר H2691; cf. Ps 92:14; 100:4), whereas 1 Chr 16:29 adjusts to pre-Temple לְפָנָיו (‘before him’). Tribute noun מִנְחָה (‘gift, tribute, offering,’ H4503) summons the nations to pay royal homage to Yahweh."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-96-P2",
+      "is_poetry": true,
+      "analytical": "Bow-down [worship] to YHWH in [the] splendor of holiness;\ntremble from before him, all the earth!",
+      "literary": "Bow down to Yahweh in the splendor of holiness;\ntremble before him, all the earth!",
+      "dynamic": "Worship Yahweh in the splendor of his holiness;\nlet all the earth tremble in his presence!",
+      "exegetical_note": "MT 96:9 = EV 96:9; Swete 95:9 (προσκυνήσατε τῷ κυρίῳ ἐν αὐλῇ ἁγίᾳ αὐτοῦ· σαλευθήτω ἀπὸ προσώπου αὐτοῦ πᾶσα ἡ γῆ.). Ninth of 11 occurrences of H3068 יְהוָה in ch. 96. Parallels 1 Chr 16:29c–30a (reading מִפָּנָיו for Chronicles’ מִלְּפָנָיו). Pairs Hishtaphel imperative הִשְׁתַּחֲווּ (שָׁחָה, ‘bow down, worship,’ H7812) in בְּהַדְרַת־קֹדֶשׁ (‘in the splendor/adornment of holiness,’ H1927 + H6944; echoed from Ps 29:2; Swete reads ἐν αὐλῇ ἁγίᾳ αὐτοῦ ‘in his holy court,’ confusing ד/ר) with Qal imperative חִילוּ (חוּל, ‘writhe, tremble in awe,’ H2342)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-96-P2",
+      "is_poetry": true,
+      "analytical": "Say among the nations, “YHWH reigns!”\nIndeed, [the] world is-firmly-established; it shall not be-shaken;\nhe will judge [the] peoples in equity.",
+      "literary": "Say among the nations, “Yahweh reigns!”\nIndeed, the world stands firm; it will not be shaken;\nhe will judge the peoples with equity.",
+      "dynamic": "Proclaim among the nations, “Yahweh reigns as king!”\nSurely the world stands firm and can never be shaken;\nhe will judge every people with complete fairness.",
+      "exegetical_note": "MT 96:10 = EV 96:10; Swete 95:10 (εἴπατε ἐν τοῖς ἔθνεσιν Ὁ κύριος ἐβασίλευσεν, καὶ γὰρ κατώρθωσεν τὴν οἰκουμένην, ἥτις οὐ σαλευθήσεται· κρινεῖ λαοὺς ἐν εὐθύτητι.). WLC marks a Masoretic paseq after בַגּוֹיִם; tenth of 11 occurrences of H3068 יְהוָה in ch. 96. Major structural divergence vs. 1 Chr 16:30–31: here 2mp imperative אִמְרוּ (‘Say!’) opens the tricolon with the enthronement acclamation יְהוָה מָלָךְ (‘Yahweh reigns!’ H4427; cf. Ps 93:1; 97:1), followed by the verbatim cosmic stability line from Ps 93:1 (אַף־תִּכּוֹן תֵּבֵל בַּל־תִּמּוֹט) and a third colon absent from Chronicles—יָדִין עַמִּים בְּמֵישָׁרִים (‘he will judge the peoples with uprightness/equity,’ דִּין H1777 + מֵישָׁר H4339)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-96-P3",
+      "is_poetry": true,
+      "analytical": "Let the heavens rejoice, and let the earth be-glad;\nlet the sea roar, and its fullness!",
+      "literary": "Let the heavens be joyful, and let the earth celebrate;\nlet the sea thunder, and everything that fills it!",
+      "dynamic": "Let the skies rejoice, and let the earth be glad;\nlet the roaring ocean join in, with everything that fills it!",
+      "exegetical_note": "MT 96:11 = EV 96:11; Swete 95:11 (εὐφραινέσθωσαν οἱ οὐρανοὶ καὶ ἀγαλλιάσθω ἡ γῆ, σαλευθήτω ἡ θάλασσα καὶ τὸ πλήρωμα αὐτῆς·). Summons the entire cosmos—heavens, earth, and roaring ocean (יִרְעַם הַיָּם וּמְלֹאוֹ, רָעַם H7481 + מְלֹא H4393)—as an orchestral chorus celebrating Yahweh’s righteous rule (matched verbatim in 1 Chr 16:31a and 32a, where Chronicles inserted v. 31b between the two cola)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-96-P3",
+      "is_poetry": true,
+      "analytical": "Let [the] field exult, and all that [is] in it;\nthen shall sing-for-joy all [the] trees of [the] forest",
+      "literary": "Let the open field exult, with all that inhabits it;\nthen all the trees of the forest will ring out in joy",
+      "dynamic": "Let the open fields exult, along with everything in them;\nthen all the trees of the forest will sing with joy",
+      "exegetical_note": "MT 96:12 = EV 96:12; Swete 95:12 (χαρήσεται τὰ πεδία καὶ πάντα τὰ ἐν αὐτοῖς, τότε ἀγαλλιάσονται πάντα τὰ ξύλα τοῦ δρυμοῦ). Two notable MT Psalter variants vs. 1 Chr 16:32b–33a: colon 1 preserves the archaic poetic forms יַעֲלֹז שָׂדַי (‘let the field exult,’ עָלַז H5937 + poetic שָׂדַי H7704, updated in 1 Chr 16:32 to יַעֲלֹץ הַשָּׂדֶה), and colon 2 includes כָּל־ (‘all’) before עֲצֵי־יָעַר (omitted in 1 Chr 16:33). Two OSHB homograph traps disambiguated: יְרַנְּנוּ is Piel of BDB רָנַן (‘give a ringing cry / ring out in joy,’ H7442—not automated gloss ‘overcome’), and יָעַר is BDB יַעַר I (‘forest, woodland,’ H3293—never homograph יַעַר II ‘honeycomb’!)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-96-P3",
+      "is_poetry": true,
+      "analytical": "before YHWH, for he comes,\nfor he comes to judge the earth:\nhe will judge [the] world in righteousness,\nand [the] peoples in his faithfulness.",
+      "literary": "before Yahweh, for he is coming—\nyes, he arrives to judge the earth:\nhe will rule the world with righteousness\nand the peoples with his faithfulness.",
+      "dynamic": "before Yahweh, because he is coming—\nyes, he is coming to judge the earth:\nhe will judge the world with righteousness\nand govern every people in his faithfulness.",
+      "exegetical_note": "MT 96:13 = EV 96:13; Swete 95:13 (πρὸ προσώπου Κυρίου, ὅτι ἔρχεται, ὅτι ἔρχεται κρῖναι τὴν γῆν· κρινεῖ τὴν οἰκουμένην ἐν δικαιοσύνῃ καὶ λαοὺς ἐν τῇ ἀληθείᾳ αὐτοῦ.). WLC marks a Masoretic paseq after יְהוָה; eleventh and closing occurrence of H3068 יְהוָה in ch. 96. Richer MT Psalter climax vs. 1 Chr 16:33: reads לִפְנֵי (for Chronicles’ מִלִּפְנֵי), doubles the prophetic-certainty Qatal כִּי בָא כִּי בָא (‘for he comes, for he comes,’ בּוֹא H935), omits אֶת־ before הָאָרֶץ, and crowns the psalm with cola 3–4 (absent from 1 Chr 16:33): יִשְׁפֹּט־תֵּבֵל בְּצֶדֶק וְעַמִּים בֶּאֱמוּנָתוֹ (‘he will judge the world in righteousness and the peoples in his faithfulness,’ שָׁפַט H8199 + צֶדֶק H6664 + אֱמוּנָה H530; mirrored again in Ps 98:9)."
+    }
+  ]
+}

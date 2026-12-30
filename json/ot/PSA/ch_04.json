@@ -1,0 +1,98 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 4,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-04-P1",
+      "title": "An Evening Prayer of Confidence and Peace",
+      "start_verse": 1,
+      "end_verse": 9
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-04-P1",
+      "is_poetry": false,
+      "analytical": "For the choirmaster [music-director], with stringed-instruments. A psalm of David.",
+      "literary": "For the choirmaster, with stringed instruments. A psalm of David.",
+      "dynamic": "For the choir director, to be accompanied by stringed instruments. A psalm of David.",
+      "exegetical_note": "Masoretic paragraph start; MT 4:1 [EV heading] (MT 4:2–9 = EV 4:1–8; Swete LXX 4:1–9 matches MT 1:1). Psalm 4 forms an evening companion to morning Psalm 3 (cf. 3:6 and 4:9), containing 5 occurrences of יְהוָה (vv. 4 [2×], 6, 7, 9) and 2 of סֶלָה (vv. 3, 5). First of 55 Psalm-heading occurrences (plus Hab 3:19) of Piel participle לַמְנַצֵּחַ (BDB נָצַח I, H5329, ‘overseer, music director, choirmaster,’ cf. 1 Chr 15:21); Swete LXX translates εἰς τὸ τέλος (‘unto the end’), linking the root to late Hebrew/Aramaic נֶצַח (‘perpetuity, victory’). Plural בִּנְגִינוֹת (נְגִינָה, H5058, 14× OT, 9× Psalms; LXX ἐν ψαλμοῖς) indicates stringed-instrument accompaniment."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-04-P1",
+      "is_poetry": true,
+      "analytical": "When I call, answer me, O God of my righteousness!\nIn the distress [tight-straits] you have made-broad-room for me;\nbe gracious to me and hear my prayer.",
+      "literary": "When I call, answer me, O God who vindicates me!\nIn tight straits you have made open room for me;\ngrant me grace and hear my prayer.",
+      "dynamic": "When I call out, answer me, O God who vindicates me!\nWhen trouble hemmed me in, you gave me room to breathe;\nshow me your grace and listen to my prayer.",
+      "exegetical_note": "MT 4:2 [EV 4:1]. Opens with Qal infinitive construct בְּקָרְאִי (‘when I call’) and imperative עֲנֵנִי (BDB עָנָה I ‘answer,’ H6030; Swete LXX renders past εἰσήκουσέν μου, ‘he heard me’). Construct phrase אֱלֹהֵי צִדְקִי (‘God of my righteousness,’ צֶדֶק H6664) invokes God as covenantal defender and source of legal vindication. Colon 2 creates a vivid spatial contrast between articular בַּצָּר (BDB צַר II ‘narrow straits, distress,’ H6862) and Hiphil qatal הִרְחַבְתָּ (רָחַב, H7337, ‘make wide, give spacious room’—cf. Ps 18:20; 31:9). Qal imperative חָנֵּנִי derives from BDB חָנַן I (‘show favor, be gracious,’ H2603; distinct from חָנַן II ‘be loathsome’). WLC marks a paseq divider in this verse."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-04-P1",
+      "is_poetry": true,
+      "analytical": "Sons of man, until when [will] my glory [be turned] to shame?\n[How long] will you love emptiness, [and] seek falsehood?\nSelah",
+      "literary": "O people of rank, how long will my honor be turned to shame?\nHow long will you love emptiness and pursue deceit?\nSelah",
+      "dynamic": "You prominent people, how long will you turn my honor into disgrace?\nHow long will you chase empty illusions and look for lies?\nSelah",
+      "exegetical_note": "MT 4:3 [EV 4:2]. Construct בְּנֵי אִישׁ (‘sons of man,’ H1121 + H376) often designates persons of social standing or high rank (contrast בְּנֵי אָדָם in Ps 49:3; 62:10). Interrogative עַד־מֶה (‘until when / how long?’) governs both the elliptical verbless clause כְבוֹדִי לִכְלִמָּה (‘my glory/honor [turned] to insult/shame,’ כְּלִמָּה H3639) and the parallel yiqtol verbs תֶּאֱהָבוּן (with archaic paragogic nun) and תְּבַקְשׁוּ, taking רִיק (‘emptiness,’ H7385, echoing 2:1) and כָזָב (‘falsehood, lie,’ H3577) as objects. Swete LXX diverges strikingly in colon 1: ἕως πότε βαρυκάρδιοι; (‘How long, you heavy-hearted ones?’), reading consonantal כִּבְדֵי לֵב (‘heavy of heart’) for MT כְבוֹדִי לִכְלִמָּה. First of 2 occurrences of סֶלָה (H5542) in Psalm 4."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-04-P1",
+      "is_poetry": true,
+      "analytical": "And know that YHWH has set-apart [the] faithful-one for himself;\nYHWH hears when I call to him.",
+      "literary": "Know well that Yahweh sets the faithful one apart for himself;\nYahweh listens whenever I call to him.",
+      "dynamic": "Understand this: Yahweh has set apart his devoted one for himself;\nYahweh listens whenever I cry out to him.",
+      "exegetical_note": "MT 4:4 [EV 4:3]. Contains 2 occurrences of יְהוָה (H3068). Hiphil qatal הִפְלָה derives from פָּלָה (H6395, 7× OT, 3× Psalms, ‘separate, set apart as distinct,’ used of Israel in Exod 8:18; 9:4; 11:7; 33:16), whereas Swete LXX ἐθαυμάστωσεν (‘made wondrous’) reads the phonetic twin פָּלָא (‘be wonderful’). First of 25 Psalter occurrences of חָסִיד (‘faithful one, devoted one characterized by חֶסֶד,’ H2623; LXX τὸν ὅσιον αὐτοῦ), denoting the covenantally loyal worshiper—and here specifically the anointed king—whom Yahweh uniquely claims for himself (לוֹ)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-04-P1",
+      "is_poetry": true,
+      "analytical": "Tremble [Be-agitated], and do not sin;\nspeak in your heart upon your bed, and be silent.\nSelah",
+      "literary": "Quake with awe, and do not sin;\nspeak within your heart upon your bed, and lie silent.\nSelah",
+      "dynamic": "Tremble in awe, and do not sin;\nreflect quietly in your heart as you lie in bed, and stay silent.\nSelah",
+      "exegetical_note": "MT 4:5 [EV 4:4]. Famous lexical and New Testament reception crux at Qal imperative רִגְזוּ (רָגַז, H7264, 41× OT, 5× Psalms). In Hebrew, רָגַז denotes deep inner agitation—trembling in reverent awe, fear, or emotional upheaval (cf. Exod 15:14; Ps 99:1; Prov 29:9). Swete LXX renders the first colon ὀργίζεσθε καὶ μὴ ἁμαρτάνετε (‘Be angry, and do not sin’), which Paul cites verbatim in Eph 4:26 to warn against letting anger fester into sin. The primary tiers preserve the core Hebrew sense ‘tremble,’ while acknowledging the ancient ‘be angry’ trajectory attested by LXX and Ephesians. In colon 2, אִמְרוּ בִלְבַבְכֶם (‘speak in your heart,’ i.e., reflect privately at night) culminates in Qal imperative וְדֹמּוּ from BDB דָּמַם I (‘be silent, be still,’ H1826; distinct from דָּמַם II ‘wail’; LXX κατανύγητε, ‘feel compunction’). Second of 2 occurrences of סֶלָה (H5542) in Psalm 4."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-04-P1",
+      "is_poetry": true,
+      "analytical": "Sacrifice sacrifices of righteousness,\nand trust toward YHWH.",
+      "literary": "Bring sacrifices of righteousness,\nand entrust yourselves to Yahweh.",
+      "dynamic": "Bring honest sacrifices that honor what is right,\nand put your whole trust in Yahweh.",
+      "exegetical_note": "MT 4:6 [EV 4:5]. Cognate-accusative command זִבְחוּ זִבְחֵי־צֶדֶק (זָבַח H2076 + זֶבַח H2077 + צֶדֶק H6664; cf. Deut 33:19; Ps 51:21) calls for proper worship offered with ethical integrity rather than empty ritual or hollow scheming (v. 3). Preposition אֶל after בָּטַח (‘trust,’ H982; Swete LXX ἐλπίσατε ἐπὶ Κύριον) emphasizes leaning directionally toward Yahweh (H3068) alone."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-04-P1",
+      "is_poetry": true,
+      "analytical": "Many [are] saying, “Who will cause-us-to-see good?”\nLift-up upon us [the] light of your face, YHWH!",
+      "literary": "Many keep saying, “Who will let us see good?”\nRaise over us the radiance of your face, Yahweh!",
+      "dynamic": "Many around us ask, “Where can we ever see anything good?”\nLet the brightness of your face shine down upon us, Yahweh!",
+      "exegetical_note": "MT 4:7 [EV 4:6]. Quotes the weary skepticism of companions (perhaps during drought or political crisis, cf. v. 8): מִי־יַרְאֵנוּ טוֹב (Hiphil yiqtol of רָאָה H7200 + טוֹב H2896). The psalmist answers by adapting the priestly Aaronic benediction of Num 6:25–26: נְסָה־עָלֵינוּ אוֹר פָּנֶיךָ יְהוָה (‘Lift up upon us the light of your face, Yahweh!’). Imperative נְסָה is an unusual orthographic variant of Qal imperative שְׂאָה/נְשָׂא from נָשָׂא (H5375, writing ס for שׂ); Swete LXX reads passive ἐσημειώθη (‘the light of your face was stamped/signed upon us’), linking נְסָה to נֵס (‘sign, banner’). WLC notes an accent difference between Codex Leningradensis and BHS here."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-04-P1",
+      "is_poetry": true,
+      "analytical": "You have put gladness in my heart,\nmore-than [the] time their grain and their new-wine abounded.",
+      "literary": "You have set deeper gladness in my heart\nthan theirs in the season of abundant grain and new wine.",
+      "dynamic": "You have filled my heart with a joy far richer\nthan theirs when their grain and new wine overflow.",
+      "exegetical_note": "MT 4:8 [EV 4:7]. Comparative מִן prefixed to עֵת (‘time,’ H6256) creates an elliptical comparison: God’s presence yields deeper gladness (שִׂמְחָה, H8057) than the peak exhilaration of bumper agricultural harvest—דָּגָן (‘grain,’ H1715) and תִּירוֹשׁ (‘new wine,’ H8492, sole Psalter occurrence; Qal qatal רָבּוּ, ‘abounded,’ H7231). Swete LXX expands the pair to the full Deuteronomic triad by adding oil: ἀπὸ καρποῦ σίτου καὶ οἴνου καὶ ἐλαίου αὐτῶν ἐπληθύνθησαν (‘from the fruit of their wheat and wine and oil they were multiplied’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-04-P1",
+      "is_poetry": true,
+      "analytical": "In peace together I will lie-down and sleep,\nfor you, YHWH, alone in safety cause-me-to-dwell.",
+      "literary": "Together in peace I lie down and sleep,\nfor you, Yahweh—you alone—settle me in safety.",
+      "dynamic": "I will lie down and fall asleep in unbroken peace,\nfor you alone, Yahweh, keep me living in complete safety.",
+      "exegetical_note": "MT 4:9 [EV 4:8]. Evening counterpart to morning 3:6. Adverb יַחְדָּו (‘together, at once,’ H3162; Swete LXX ἐπὶ τὸ αὐτό) binds lying down (cohortative אֶשְׁכְּבָה) and sleeping (אִישָׁן) into one seamless, anxiety-free act wrapped in שָׁלוֹם (‘peace, wholeness,’ H7965). Adverbial לְבָדָד (‘alone, in solitude,’ בָּדָד H910, sole Psalter occurrence; LXX κατὰ μόνας) can modify either אַתָּה יְהוָה (‘you alone, Yahweh,’ the favored reading across primary tiers) or the psalmist alongside לָבֶטַח (‘in solitary security,’ cf. Deut 33:28 בֶּטַח בָּדָד). Hiphil yiqtol תּוֹשִׁיבֵנִי (יָשַׁב, H3427) affirms Yahweh’s active guardianship through the night."
+    }
+  ]
+}

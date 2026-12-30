@@ -1,0 +1,407 @@
+{
+  "book_code": "1CH",
+  "book_name": "1 Chronicles",
+  "chapter": 7,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1CH-07-P1",
+      "title": "The Descendants of Issachar",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "1CH-07-P2",
+      "title": "The Descendants of Benjamin",
+      "start_verse": 6,
+      "end_verse": 12
+    },
+    {
+      "id": "1CH-07-P3",
+      "title": "The Descendants of Naphtali",
+      "start_verse": 13,
+      "end_verse": 13
+    },
+    {
+      "id": "1CH-07-P4",
+      "title": "The Descendants of Manasseh",
+      "start_verse": 14,
+      "end_verse": 19
+    },
+    {
+      "id": "1CH-07-P5",
+      "title": "The Descendants of Ephraim",
+      "start_verse": 20,
+      "end_verse": 29
+    },
+    {
+      "id": "1CH-07-P6",
+      "title": "The Descendants of Asher",
+      "start_verse": 30,
+      "end_verse": 40
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1CH-07-P1",
+      "is_poetry": false,
+      "analytical": "And for [the] sons of Issachar: Tola, and Puah, Jashub, and Shimron—four.",
+      "literary": "The sons of Issachar were Tola, Puah, Jashub, and Shimron—four in all.",
+      "dynamic": "Issachar had four sons: Tola, Puah, Jashub, and Shimron.",
+      "exegetical_note": "WLC paragraph start (first of 9 in ch. 7: vv. 1, 2, 3, 6, 8, 10, 14, 20, 30). Chapter 7 comprises 40 prose verses (426 WLC tokens), 0 occurrences of the Tetragrammaton (H3068) or Elohim (H430), 4 Masoretic Ketiv/Qere verses containing 5 K/Q pairs (vv. 1, 10, 31, and double K/Q in v. 34), and 40 of 40 verses aligned in Swete’s Septuagint (1 Paralipomena, Codex Vaticanus [LXX-B], non-kaige Old Greek profile). Masoretic Ketiv/Qere: Ketiv reads ישיב (Jashib), whereas Qere reads יָשׁוּב (Jashub, H3437; matching Num 26:24 and reflected in Swete Ἰασσοὺρ, as opposed to Iob in Gen 46:13); this translation follows the Qere reading. The prepositional opening וְלִבְנֵי (literally ‘and to/for the sons of’) introduces the tribal register of northern Israel (compare Gen 46:13; Num 26:23–25)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1CH-07-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Tola: Uzzi, and Rephaiah, and Jeriel, and Jahmai, and Ibsam, and Samuel—heads of [the] house of their fathers, of Tola, mighty-men of valor [strength] in their generations; their number in [the] days of David [was] twenty-two thousand and six hundred.",
+      "literary": "The sons of Tola were Uzzi, Rephaiah, Jeriel, Jahmai, Ibsam, and Samuel, heads of their ancestral houses. From Tola came mighty warriors in their generations, whose number in the days of David was 22,600.",
+      "dynamic": "Tola’s sons were Uzzi, Rephaiah, Jeriel, Jahmai, Ibsam, and Samuel, who served as heads of their ancestral families. Their descendants from the line of Tola were capable warriors, and during David’s reign their fighting force numbered 22,600.",
+      "exegetical_note": "WLC paragraph start. Preserves concrete Hebrew military-genealogical terminology: רָאשִׁים (H7218, ‘heads / chiefs’) of בֵּית־אֲבוֹתָם (H1004 + H1, ‘house of their fathers / ancestral houses’), גִּבּוֹרֵי חַיִל (H1368 + H2428, ‘mighty warriors / men of valor’; Swete ἰσχυροὶ δυνάμει), and לְתֹלְדוֹתָם (H8435, ‘according to their generations’). The chronological notice בִּימֵי דָוִיד (‘in the days of David’) indicates that the Chronicler draws these muster figures from an archival Davidic military census (compare 1 Chr 21:1–5; 27:23–24)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1CH-07-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Uzzi: Izrahiah. And [the] sons of Izrahiah: Michael, and Obadiah, and Joel, Isshiah—five, heads all of them.",
+      "literary": "The son of Uzzi was Izrahiah; and the sons of Izrahiah were Michael, Obadiah, Joel, and Isshiah—five chiefs in all.",
+      "dynamic": "Uzzi’s son was Izrahiah, and Izrahiah’s sons were Michael, Obadiah, Joel, and Isshiah. All five of these men were clan leaders.",
+      "exegetical_note": "WLC paragraph start. Although only four sons of Izrahiah are enumerated (Michael, Obadiah, Joel, and Isshiah), the summary states חֲמִשָּׁה רָאשִׁים כֻּלָּם (‘five, all of them chiefs’), counting Izrahiah together with his four sons as five clan heads (compare the similar inclusive tally in 1 Chr 3:22). Plural בְּנֵי (‘sons of’) before a single name (Uzzi’s son Izrahiah) is standard Hebrew genealogical formula. Swete LXX reads Ζειρρεί for Uzzi and shifts Μειχαήλ before καὶ υἱοὶ Ζαρειὰ."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1CH-07-P1",
+      "is_poetry": false,
+      "analytical": "And with them, by their generations, by [the] house of their fathers, [were] bands of [the] army of war—thirty and six thousand—for they had multiplied wives and sons.",
+      "literary": "And with them, by their generations and ancestral houses, were units of the army ready for war—36,000 strong—for they had many wives and sons.",
+      "dynamic": "Alongside them, registered by their ancestral families, were 36,000 troops ready for battle, because these men had many wives and sons.",
+      "exegetical_note": "The opening preposition וַעֲלֵיהֶם (H5921, ‘and upon/with them’, here indicating an additional contingent assigned under their leadership; Swete καὶ ἐπ᾽ αὐτῶν) pairs with the rare three-noun military construct chain גְּדוּדֵי צְבָא מִלְחָמָה (H1416 + H6635 + H4421, ‘troop-bands of the army of war’; Swete renders dynamically ἰσχυροὶ παρατάξασθαι εἰς πόλεμον). The Hiphil Qatal הִרְבּוּ (H7235, ‘they multiplied’) explains the unusually large military strength of this sub-clan through plural marriages and numerous offspring."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1CH-07-P1",
+      "is_poetry": false,
+      "analytical": "And their brothers belonging to all [the] clans of Issachar [were] mighty-men of valor—eighty and seven thousand—their genealogical-enrollment in all.",
+      "literary": "And their kinsmen across all the clans of Issachar were mighty warriors—87,000 in all, enrolled by genealogy.",
+      "dynamic": "Their relatives across all the clans of Issachar totaled 87,000 capable warriors, all officially listed in the genealogical records.",
+      "exegetical_note": "The Hithpael infinitive construct הִתְיַחְשָׂם (from יָחַשׂ, H3187, ‘to enroll oneself by genealogy’; Swete ὁ ἀριθμὸς αὐτῶν) is a characteristic Late Biblical Hebrew term found exclusively in Chronicles, Ezra, and Nehemiah. The grand total of 87,000 encompasses all four Issacharite clans (Tola, Puah, Jashub, and Shimron), exceeding the 58,600 subtotal of Tola’s branches recorded in vv. 2 and 4."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1CH-07-P2",
+      "is_poetry": false,
+      "analytical": "Benjamin: Bela, and Becher, and Jediael—three.",
+      "literary": "The sons of Benjamin were Bela, Becher, and Jediael—three in all.",
+      "dynamic": "Benjamin had three sons listed here: Bela, Becher, and Jediael.",
+      "exegetical_note": "WLC paragraph start. MT opens abruptly with the bare tribal heading בִּנְיָמִן (‘Benjamin’, omitting בְּנֵי ‘sons of’) followed by three names (Bela, Becher, Jediael), whereas Gen 46:21 lists ten sons, Num 26:38–40 lists five clans, and 1 Chr 8:1–2 records five sons of Benjamin (Bela, Ashbel, Aharah, Nohah, Rapha). This chapter preserves a distinct northern military muster list (noticeably without separate sections for Dan or Zebulun, though compare Hushim in v. 12 and Gen 46:23), while ch. 8 provides the fuller Benjaminite genealogy leading to Jerusalem and King Saul. Swete LXX drops Bela, reading Βενιαμεὶν καὶ Ἀβειρὰ καὶ Ἀδειήλ, τρεῖς."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1CH-07-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Bela: Ezbon, and Uzzi, and Uzziel, and Jerimoth, and Iri—five, heads of [a] house of fathers, mighty-men of valor; and their genealogical-enrollment [was] twenty and two thousand and thirty and four.",
+      "literary": "The sons of Bela were Ezbon, Uzzi, Uzziel, Jerimoth, and Iri—five, heads of ancestral houses, mighty warriors; and their enrollment by genealogy was 22,034.",
+      "dynamic": "Bela had five sons: Ezbon, Uzzi, Uzziel, Jerimoth, and Iri. They were ancestral family leaders and capable warriors, with 22,034 men listed in their genealogical records.",
+      "exegetical_note": "Lists five sons of Bela (differing from the expanded list of Bela’s descendants in 1 Chr 8:3–5) who served as רָאשֵׁי בֵּית אָבוֹת (H7218 + H1004 + H1, ‘heads of fathers’ houses’) and גִּבּוֹרֵי חֲיָלִים (H1368 + H2428, ‘mighty warriors’). Compare Iri (עִירִי, H5901) with Ir (עִיר, H5893) in v. 12. Swete LXX renders Bela as Βάδεε and Iri as Οὐρεί, matching the exact figure 22,034."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1CH-07-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Becher: Zemirah, and Joash, and Eliezer, and Elioenai, and Omri, and Jeremoth, and Abijah, and Anathoth, and Alemeth; all these [were the] sons of Becher.",
+      "literary": "The sons of Becher were Zemirah, Joash, Eliezer, Elioenai, Omri, Jeremoth, Abijah, Anathoth, and Alemeth. All these were the sons of Becher.",
+      "dynamic": "Becher’s sons were Zemirah, Joash, Eliezer, Elioenai, Omri, Jeremoth, Abijah, Anathoth, and Alemeth. All nine belonged to Becher’s line.",
+      "exegetical_note": "WLC paragraph start. Enumerates nine sons of Becher (בֶכֶר, H1071, also named in Gen 46:21; Swete Ἀβαχεί / Ἀμαχείρ). The final two names, Anathoth (עֲנָתוֹת, H6068) and Alemeth (עָלָמֶת, H5964), correspond to well-known Levitical towns within Benjaminite territory (Josh 21:18; 1 Chr 6:45 [EV 6:60]), illustrating how Israelite genealogies often preserve eponymous links between clans and the towns they settled."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1CH-07-P2",
+      "is_poetry": false,
+      "analytical": "And their genealogical-enrollment by their generations, heads of [the] house of their fathers, mighty-men of valor, [was] twenty thousand and two hundred.",
+      "literary": "And their enrollment by genealogy, according to their generations, as heads of their ancestral houses, mighty warriors, was 20,200.",
+      "dynamic": "Their official genealogical register recorded 20,200 capable warriors, listed under the heads of their ancestral families.",
+      "exegetical_note": "Repeats the archival census formula וְהִתְיַחְשָׂם לְתֹלְדוֹתָם (‘and their genealogical enrollment according to their generations’, H3187 + H8435) alongside רָאשֵׁי בֵּית אֲבוֹתָם (H7218 + H1004 + H1) and גִּבּוֹרֵי חָיִל (H1368 + H2428). Swete LXX aligns closely with MT’s figure of 20,200."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1CH-07-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Jediael: Bilhan. And [the] sons of Bilhan: Jeush, and Benjamin, and Ehud, and Chenaanah, and Zethan, and Tarshish, and Ahishahar.",
+      "literary": "The son of Jediael was Bilhan; and the sons of Bilhan were Jeush, Benjamin, Ehud, Chenaanah, Zethan, Tarshish, and Ahishahar.",
+      "dynamic": "Jediael’s son was Bilhan, and Bilhan had seven sons: Jeush, Benjamin, Ehud, Chenaanah, Zethan, Tarshish, and Ahishahar.",
+      "exegetical_note": "WLC paragraph start. Masoretic Ketiv/Qere: Ketiv reads יעיש (Jeish), whereas Qere reads יְעוּשׁ (Jeush, H3266; supported by Swete Ἰαοὺς); this translation follows the Qere reading. Swete renders Jediael as Ἀριήλ and Tarshish as Ῥαμεσσαὶ. Note that both Benjamin and Ehud recur as personal names within the tribe of Benjamin (compare Judg 3:15; 1 Chr 8:6)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1CH-07-P2",
+      "is_poetry": false,
+      "analytical": "All these [were the] sons of Jediael, by [the] heads of the fathers, mighty-men of valor—seventeen thousand and two hundred—going-out with [the] army for the war.",
+      "literary": "All these were the sons of Jediael, according to the heads of their ancestral houses, mighty warriors, 17,200, fit to go out with the army for war.",
+      "dynamic": "All these descendants of Jediael were ancestral family leaders and capable warriors—17,200 men ready to march out to war.",
+      "exegetical_note": "Concludes Jediael’s muster with the standard military-eligibility participle phrase יֹצְאֵי צָבָא לַמִּלְחָמָה (H3318 + H6635 + H4421, literally ‘those going out [to] the host for the battle’; Swete ἐκπορευόμενοι δυνάμει τοῦ πολεμεῖν; compare Num 1:3; 1 Chr 5:18). Together the three Benjaminite divisions in vv. 7, 9, and 11 total 59,434 warriors."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1CH-07-P2",
+      "is_poetry": false,
+      "analytical": "And Shuppim and Huppim [were the] sons of Ir; Hushim, [the] sons of Aher.",
+      "literary": "Shuppim and Huppim were the sons of Ir; and Hushim belonged to the sons of Aher.",
+      "dynamic": "Shuppim and Huppim were sons of Ir, and Hushim belonged to the descendants of Aher.",
+      "exegetical_note": "A terse, much-discussed genealogical appendix. Shuppim and Huppim (compare Muppim and Huppim in Gen 46:21, Shephupham and Hupham in Num 26:39, and their appearance in v. 15) are linked to Ir (עִיר, H5893, probably the Iri of v. 7). The final clause חֻשִׁם בְּנֵי אַחֵר (‘Hushim, sons of Aher’; plural construct בְּנֵי as collective clan formula) uses אַחֵר (H313, literally ‘another’) as a proper name (Swete Ἀέρ); compare Hushim as the sole son of Dan in Gen 46:23 (and Ahiram in Num 26:38), leading many historians to view this line as a compressed remnant relating either to Benjamin or to Dan."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1CH-07-P3",
+      "is_poetry": false,
+      "analytical": "[The] sons of Naphtali: Jahziel, and Guni, and Jezer, and Shallum—[the] sons of Bilhah.",
+      "literary": "The sons of Naphtali were Jahziel, Guni, Jezer, and Shallum—the descendants of Bilhah.",
+      "dynamic": "Naphtali’s sons were Jahziel, Guni, Jezer, and Shallum, who were descendants of Jacob’s concubine Bilhah.",
+      "exegetical_note": "Provides the briefest tribal genealogy in ch. 7 (a single verse, matching Gen 46:24–25 and Num 26:48–50 with minor orthographic variations: Jahziel יַחֲצִיאֵל for Jahzeel יַחְצְאֵל, and Shallum שַׁלּוּם for Shillem שִׁלֵּם). The closing note בְּנֵי בִלְהָה (‘sons of Bilhah’; Swete reads Βαλάμ) identifies Naphtali through Jacob’s concubine Bilhah (Gen 30:3–8; 35:25), mother of both Dan and Naphtali."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1CH-07-P4",
+      "is_poetry": false,
+      "analytical": "[The] sons of Manasseh: Asriel, whom she bore—his Aramean concubine bore Machir, [the] father of Gilead.",
+      "literary": "The sons of Manasseh were Asriel, whom his Aramean concubine bore; she also bore Machir, the father of Gilead.",
+      "dynamic": "Manasseh’s Aramean concubine bore him Asriel and also Machir, who became the father of Gilead.",
+      "exegetical_note": "WLC paragraph start. The Hebrew syntax is notably compressed: אַשְׂרִיאֵל אֲשֶׁר יָלָדָה פִּילַגְשׁוֹ הָאֲרַמִּיָּה יָלְדָה אֶת־מָכִיר אֲבִי גִלְעָד. Because two Qal Qatal 3fs verbs (יָלָדָה / יָלְדָה) stand on either side of פִּילַגְשׁוֹ הָאֲרַמִּיָּה (‘his Aramean concubine’), readers may either supply an unmentioned wife as subject of the first verb or take the Aramean concubine as mother of both Asriel and Machir (as Swete LXX explicitly parses it: Ἀσερειήλ, ὃν ἔτεκεν ἡ παλλακὴ αὐτοῦ ἡ Σύρα· ἔτεκεν τὸν Μαχεὶρ πατέρα Γαλαάδ). Compare Num 26:29–31 and Josh 17:1–2, where Asriel is listed among the sons of Gilead."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1CH-07-P4",
+      "is_poetry": false,
+      "analytical": "And Machir took a wife for Huppim and for Shuppim; and [the] name of his sister [was] Maacah. And [the] name of the second [was] Zelophehad; and there were to Zelophehad daughters.",
+      "literary": "Machir took a wife for Huppim and for Shuppim. His sister’s name was Maacah. The second was named Zelophehad, and Zelophehad had daughters.",
+      "dynamic": "Machir arranged marriage ties with the clans of Huppim and Shuppim, and his sister’s name was Maacah. Another descendant, the second listed, was Zelophehad, who had only daughters.",
+      "exegetical_note": "A highly compressed genealogical notice with two classic syntactic cruxes: (1) לָקַח אִשָּׁה לְחֻפִּים וּלְשֻׁפִּים literally reads ‘took a wife for Huppim and for Shuppim’ (reflecting marriage alliances between Manasseh and the Benjaminite clans of v. 12; alternatively some construe ‘from Huppim and Shuppim’); (2) ‘his sister was Maacah’ sits right before v. 16 calling Maacah ‘the wife of Machir’, suggesting either two women named Maacah or that Maacah was the sister of Huppim and Shuppim whom Machir married. ‘The second’ (הַשֵּׁנִי, masc.) introduces Zelophehad (Num 26:33; 27:1–11; 36:1–12), celebrated in the Torah for his five daughters who secured female land-inheritance rights. Swete LXX renders feminine τῇ δευτέρᾳ (‘to the second [wife]’) and omits the closing clause ‘and Zelophehad had daughters’."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1CH-07-P4",
+      "is_poetry": false,
+      "analytical": "And Maacah, [the] wife of Machir, bore a son, and she called his name Peresh; and [the] name of his brother [was] Sheresh, and his sons [were] Ulam and Rakem.",
+      "literary": "And Maacah the wife of Machir bore a son, and she called his name Peresh; and the name of his brother was Sheresh, and his sons were Ulam and Rakem.",
+      "dynamic": "Machir’s wife Maacah gave birth to a son and named him Peresh. His brother was named Sheresh, whose sons were Ulam and Rakem.",
+      "exegetical_note": "Preserves rare Manassite personal names attested only here: Peresh (פֶּרֶשׁ, H6570) and Sheresh (שָׁרֶשׁ, H8329, vocalized with qamets in pause). Rakem (רָקֶם, H7552) is the pausal vocalization of Rekem. Swete LXX condenses the verse considerably, reading Σοῦρος for Peresh/Sheresh and omitting Rakem."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1CH-07-P4",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Ulam: Bedan. These [were the] sons of Gilead, [the] son of Machir, [the] son of Manasseh.",
+      "literary": "The son of Ulam was Bedan. These were the sons of Gilead the son of Machir, the son of Manasseh.",
+      "dynamic": "Ulam’s son was Bedan. All these belonged to the descendants of Gilead, son of Machir and grandson of Manasseh.",
+      "exegetical_note": "The name Bedan (בְּדָן, H917; Swete Βαδάμ) appears elsewhere in the Old Testament only in 1 Sam 12:11 among Israel’s deliverers (where LXX and Syriac read Barak). The closing rubric summarizes the Machirite-Gileadite branch of Transjordanian Manasseh."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1CH-07-P4",
+      "is_poetry": false,
+      "analytical": "And his sister Hammolecheth bore Ishhod, and Abiezer, and Mahlah.",
+      "literary": "And his sister Hammolecheth bore Ishhod, Abiezer, and Mahlah.",
+      "dynamic": "Gilead’s sister Hammolecheth gave birth to Ishhod, Abiezer, and Mahlah.",
+      "exegetical_note": "The name הַמֹּלֶכֶת (H4447, Hammolecheth; Swete ἡ Μαλέχεθ) retains the Hebrew definite article prefixed to the feminine participle of מָלַךְ (‘she who reigns / the queen’). Among her sons is Abiezer (אֲבִיעֶזֶר, H44), the Cisjordanian Manassite clan of the judge Gideon (Judg 6:11, 24; compare Iezer in Num 26:30)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1CH-07-P4",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Shemida were Ahian, and Shechem, and Likhi, and Aniam.",
+      "literary": "The sons of Shemida were Ahian, Shechem, Likhi, and Aniam.",
+      "dynamic": "Shemida’s sons were Ahian, Shechem, Likhi, and Aniam.",
+      "exegetical_note": "Completes the Manasseh list with Shemida (שְׁמִידָע, H8061; compare Num 26:32; Josh 17:2; Swete Σεμειρά). Both Shemida and Shechem appear in the eighth-century BCE Samaria Ostraca as Cisjordanian Manassite clan districts, confirming the deep historical roots of this genealogical record."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1CH-07-P5",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Ephraim: Shuthelah, and Bered his son, and Tahath his son, and Eleadah his son, and Tahath his son,",
+      "literary": "The sons of Ephraim were Shuthelah, and Bered his son, Tahath his son, Eleadah his son, Tahath his son,",
+      "dynamic": "Ephraim’s descendants were Shuthelah, followed by his son Bered, his son Tahath, his son Eleadah, his son Tahath,",
+      "exegetical_note": "WLC paragraph start. Opens Ephraim’s lineage with Shuthelah (שׁוּתָלַח, H7803; compare Num 26:35–36, which names Shuthelah, Becher, Tahan, and Eran). Several names repeat across generations (Tahath twice in v. 20, Shuthelah again in v. 21), a feature common in linear family trees and also seen in Swete LXX’s shorter variant text."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1CH-07-P5",
+      "is_poetry": false,
+      "analytical": "and Zabad his son, and Shuthelah his son, and Ezer, and Elead. And [the] men of Gath who were born in the land killed them, because they had gone-down to take their livestock.",
+      "literary": "Zabad his son, Shuthelah his son, and Ezer and Elead. Now the men of Gath who were born in the land killed them, because they had gone down to raid their livestock.",
+      "dynamic": "his son Zabad, and his son Shuthelah, along with Ezer and Elead. However, men who were native to Gath killed Ezer and Elead when they came down to seize their livestock.",
+      "exegetical_note": "Preserves a striking narrative vignette unique to Chronicles. The phrase הַנּוֹלָדִים בָּאָרֶץ (Niphal participle of יָלַד, H3205, ‘those born in the land’) distinguishes the native Canaanite/Philistine inhabitants of Gath from the Israelites. The verb יָרְדוּ (‘they went down’, H3381) fits both a descent from the central hill country into the Shephelah around Gath and an early raid during the patriarchal/Egyptian era; compare the later Benjaminite counter-victory over Gath in 1 Chr 8:13. Swete LXX has singular αὐτὸν (‘killed him’) where MT reads plural וַהֲרָגוּם (‘killed them’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1CH-07-P5",
+      "is_poetry": false,
+      "analytical": "And Ephraim their father mourned many days, and his brothers came to comfort him.",
+      "literary": "Ephraim their father mourned many days, and his kinsmen came to comfort him.",
+      "dynamic": "Their father Ephraim mourned for a long time, and his relatives came to comfort him.",
+      "exegetical_note": "Uses the Hithpael wayyiqtol וַיִּתְאַבֵּל (H56, ‘mourned’) and the idiomatic duration phrase יָמִים רַבִּים (‘many days’), recalling Jacob’s prolonged mourning for Joseph in Gen 37:34–35 (where the same verbs אָבַל and נָחַם H5162 ‘comfort’ appear). Swete LXX reads ἀδελφοὶ αὐτῶν (‘their brothers’) against MT אֶחָיו (‘his brothers’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1CH-07-P5",
+      "is_poetry": false,
+      "analytical": "And he went-in to his wife, and she conceived and bore a son; and he called his name Beriah, because misfortune had been in his house.",
+      "literary": "Then he went in to his wife, and she conceived and bore a son; and he called his name Beriah, because misfortune had come upon his house.",
+      "dynamic": "Afterward he slept with his wife, and she conceived and gave birth to a son. Ephraim named him Beriah, because tragedy had struck his household.",
+      "exegetical_note": "Anchored by explicit Hebrew paronomasia linking the child’s name בְּרִיעָה (Beriah, H1283) to the phrase בְרָעָה (H7451, ‘in evil / in misfortune / in calamity’). The feminine singular verb הָיְתָה (‘came to be / happened’) agrees with feminine רָעָה (‘misfortune’) or functions impersonally (‘because it had gone ill in his house’, H1004 בְּבֵיתוֹ). Swete LXX casts the explanation in first-person direct speech: ὅτι Ἐν κακοῖς ἐγένετο ἐν οἴκῳ μου (‘Because in evils it happened in my house’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1CH-07-P5",
+      "is_poetry": false,
+      "analytical": "And his daughter [was] Sheerah; and she built Beth-horon the lower and the upper, and Uzzen-sheerah.",
+      "literary": "His daughter was Sheerah, who built both Lower and Upper Beth-horon, as well as Uzzen-sheerah.",
+      "dynamic": "His daughter was Sheerah, who founded Lower Beth-horon, Upper Beth-horon, and Uzzen-sheerah.",
+      "exegetical_note": "A rare and notable Old Testament record of a woman credited with founding or fortifying strategic cities (וַתִּבֶן, Qal wayyiqtol 3fs of בָּנָה, H1129). Lower and Upper Beth-horon (בֵּית־חוֹרוֹן, H1032) guarded the vital mountain pass descending from the central Benjamin/Ephraim ridge toward the coastal plain (Josh 10:10–11; 16:3, 5; 1 Kgs 9:17). Uzzen-sheerah (אֻזֵּן שֶׁאֱרָה, H242) bears her own name. Swete LXX misreads וּבִתּוֹ שֶׁאֱרָה as καὶ ἐν ἐκείνοις τοῖς καταλοίποις (‘and among those remaining’, connecting שֶׁאֱרָה with שְׁאָר ‘remnant’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1CH-07-P5",
+      "is_poetry": false,
+      "analytical": "And Rephah [was] his son, and Resheph, and Telah his son, and Tahan his son,",
+      "literary": "Rephah was his son, and Resheph, Telah his son, Tahan his son,",
+      "dynamic": "Beriah’s descendants continued through his son Rephah, along with Resheph, his son Telah, his son Tahan,",
+      "exegetical_note": "Traces the Ephraimite lineage forward from Beriah (or Ephraim) toward Joshua (v. 27). Note that Resheph (רֶשֶׁף, H7566; Swete Σάραφ) appears without a following בְּנוֹ (‘his son’) in MT, while Tahan (תַּחַן, H8465) corresponds to the Ephraimite clan in Num 26:35."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1CH-07-P5",
+      "is_poetry": false,
+      "analytical": "Ladan his son, Ammihud his son, Elishama his son,",
+      "literary": "Ladan his son, Ammihud his son, Elishama his son,",
+      "dynamic": "his son Ladan, his son Ammihud, his son Elishama,",
+      "exegetical_note": "Continues the linear pedigree without introductory conjunctions. Elishama son of Ammihud (אֱלִישָׁמָע / עַמִּיהוּד, H476 / H5989) is known from the wilderness census as the tribal leader of Ephraim (Num 1:10; 2:18; 7:48; 10:22), making him Joshua’s grandfather according to this genealogy."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1CH-07-P5",
+      "is_poetry": false,
+      "analytical": "Non his son, Joshua his son.",
+      "literary": "Non his son, and Joshua his son.",
+      "dynamic": "his son Non, and his son Joshua.",
+      "exegetical_note": "Culminates Ephraim’s genealogy in Joshua (יְהוֹשֻׁעַ, H3091; Swete Ἰησοῦε), Moses’ successor and leader of the conquest of Canaan (Exod 33:11; Josh 1:1). Here alone in the Hebrew Bible his father’s name is vocalized נוֹן (Non, H5126; Swete Νούμ) with holem-vav rather than the standard נוּן (Nun) found throughout Exodus through Joshua."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1CH-07-P5",
+      "is_poetry": false,
+      "analytical": "And their possession and their settlements [were] Bethel and its daughters [surrounding-towns], and to the east Naaran, and to the west Gezer and its daughters [surrounding-towns], and Shechem and its daughters [surrounding-towns], as far as Ayyah and its daughters [surrounding-towns].",
+      "literary": "Their holdings and settlements were Bethel and its towns, Naaran to the east, Gezer and its towns to the west, and Shechem and its towns as far as Ayyah and its towns.",
+      "dynamic": "Their inherited lands and settlements included Bethel and its surrounding villages, Naaran to the east, Gezer and its surrounding villages to the west, and Shechem and its villages as far as Ayyah and its villages.",
+      "exegetical_note": "Outlines Ephraim’s territorial boundaries (compare Josh 16:5–9). The recurring idiom וּבְנֹתֶיהָ (literally ‘and her daughters’, H1323; Swete αἱ κῶμαι αὐτῆς ‘its villages’) denotes dependent satellite villages surrounding a walled mother-city. On the final place-name, WLC reads עַיָּה (Ayyah, H5804; Swete Γαιὰν, likely near Ai east of Bethel), whereas a minority of Hebrew manuscripts read עַזָּה (Azzah/Gaza); this translation follows MT עַיָּה."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1CH-07-P5",
+      "is_poetry": false,
+      "analytical": "And along [the] borders [hands] of [the] sons of Manasseh: Beth-shean and its daughters [surrounding-towns], Taanach and its daughters [surrounding-towns], Megiddo and its daughters [surrounding-towns], Dor and its daughters [surrounding-towns]. In these dwelt [the] sons of Joseph, [the] son of Israel.",
+      "literary": "And along the borders of the sons of Manasseh were Beth-shean and its towns, Taanach and its towns, Megiddo and its towns, and Dor and its towns. In these dwelt the descendants of Joseph the son of Israel.",
+      "dynamic": "Along the borders of Manasseh’s territory were Beth-shean, Taanach, Megiddo, and Dor, each with its surrounding villages. The descendants of Joseph son of Israel lived in all these towns.",
+      "exegetical_note": "The spatial idiom עַל־יְדֵי (H5921 + H3027, literally ‘upon the hands of’) denotes ‘beside / along the borders of’ (Swete ἕως ὁρίων ‘as far as the borders of’). These four strategic fortified cities across the Jezreel Valley and northern coast echo Josh 17:11 and Judg 1:27 (Swete adds a fifth town, Βαλὰδ, corresponding to Ibleam in Josh 17:11). The closing rubric unites Ephraim and Manasseh under their shared patriarch Joseph."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "1CH-07-P6",
+      "is_poetry": false,
+      "analytical": "[The] sons of Asher: Imnah, and Ishvah, and Ishvi, and Beriah, and Serah their sister.",
+      "literary": "The sons of Asher were Imnah, Ishvah, Ishvi, and Beriah, with Serah their sister.",
+      "dynamic": "Asher’s sons were Imnah, Ishvah, Ishvi, and Beriah, and their sister was Serah.",
+      "exegetical_note": "WLC paragraph start. Matches Gen 46:17 verbatim in listing Asher’s four sons and his daughter Serah (שֶׂרַח, H8294; also named in Num 26:46, making her one of the few women consistently preserved across all three Pentateuchal and Chronicles tribal rosters)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "1CH-07-P6",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Beriah: Heber, and Malchiel; he [was the] father of Birzaith.",
+      "literary": "The sons of Beriah were Heber and Malchiel, who was the father of Birzaith.",
+      "dynamic": "Beriah’s sons were Heber and Malchiel, who became the founder of Birzaith.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv reads ברזות (Birzoth), whereas Qere reads בִרְזָיִת (Birzaith, H1269, possibly ‘well of the olive’ and reflected in Swete Βηζαίθ); this translation follows the Qere reading. Heber and Malchiel match Gen 46:17 and Num 26:45, while the notice linking Malchiel to Birzaith is unique to Chronicles."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "1CH-07-P6",
+      "is_poetry": false,
+      "analytical": "And Heber fathered Japhlet, and Shomer, and Hotham, and Shua their sister.",
+      "literary": "And Heber fathered Japhlet, Shomer, and Hotham, with Shua their sister.",
+      "dynamic": "Heber was the father of Japhlet, Shomer, Hotham, and their sister Shua.",
+      "exegetical_note": "Introduces the unique Asherite expansion in vv. 32–39 using the Hiphil Qatal הוֹלִיד (H3205, ‘fathered / begot’). Note that Shomer (שׁוֹמֵר, H7763) appears as Shemer (שָׁמֶר) in v. 34, and Hotham (חוֹתָם, H2369) likely corresponds to Helem (הֵלֶם) in v. 35. Shua (שׁוּעָא, H7774; Swete Σωλὰ) is explicitly noted as their sister."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "1CH-07-P6",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Japhlet: Pasach, and Bimhal, and Ashvath; these [were the] sons of Japhlet.",
+      "literary": "The sons of Japhlet were Pasach, Bimhal, and Ashvath. These were the sons of Japhlet.",
+      "dynamic": "Japhlet’s sons were Pasach, Bimhal, and Ashvath.",
+      "exegetical_note": "Lists three descendants of Japhlet (יַפְלֵט, H3310) attested only here in the Old Testament (פָּסַךְ H6457, בִּמְהָל H1118, עַשְׁוָת H6220). Notice the geographic resonance of the name Japhlet with the border clan of the Japhletites in Josh 16:3."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "1CH-07-P6",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Shemer: Ahi, and Rohgah, and Hubbah, and Aram.",
+      "literary": "The sons of Shemer were Ahi, Rohgah, Hubbah, and Aram.",
+      "dynamic": "Shemer’s sons were Ahi, Rohgah, Hubbah, and Aram.",
+      "exegetical_note": "Contains a double Masoretic Ketiv/Qere (the sole double-K/Q verse in 1 Chronicles): (1) Ketiv ורוהגה (plene with vav) vs Qere וְרָהְגָּה (defective vocalization, Rohgah, H7303); (2) Ketiv יחבה (Jehubbah, initial yod without conjunction) vs Qere וְחֻבָּה (‘and Hubbah’, H3160, initial conjunction vav; compare Swete καὶ Ὡβάβ). This translation follows both Qere readings. Shemer (שָׁמֶר, H8106, pausal form) is an orthographic variant of Shomer in v. 32."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "1CH-07-P6",
+      "is_poetry": false,
+      "analytical": "And [the] sons [son] of Helem his brother: Zophah, and Imna, and Shelesh, and Amal.",
+      "literary": "The sons of his brother Helem were Zophah, Imna, Shelesh, and Amal.",
+      "dynamic": "His brother Helem’s sons were Zophah, Imna, Shelesh, and Amal.",
+      "exegetical_note": "MT uses the singular construct וּבֶן־הֵלֶם (literally ‘and the son of Helem’) collectively before four names. Helem (הֵלֶם, H1987) is widely recognized as a variant spelling of Hotham (חוֹתָם) in v. 32 (note Swete LXX reads καὶ Βαλαάμ· ἀδελφοὶ αὐτοῦ ‘and Balaam; his brothers’)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "1CH-07-P6",
+      "is_poetry": false,
+      "analytical": "[The] sons of Zophah: Suah, and Harnepher, and Shual, and Beri, and Imrah,",
+      "literary": "The sons of Zophah were Suah, Harnepher, Shual, Beri, Imrah,",
+      "dynamic": "Zophah’s sons were Suah, Harnepher, Shual, Beri, Imrah,",
+      "exegetical_note": "Begins an eleven-name roster of Zophah’s descendants continued seamlessly into v. 37. The name Harnepher (חַרְנֶפֶר, H2774; Swete Ἁναρφὰρ) reflects an ancient Egyptian loan-name meaning ‘Horus is good’, testifying to the antiquity of the source material underlying Asher’s genealogy."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "1CH-07-P6",
+      "is_poetry": false,
+      "analytical": "Bezer, and Hod, and Shamma, and Shilshah, and Ithran, and Beera.",
+      "literary": "Bezer, Hod, Shamma, Shilshah, Ithran, and Beera.",
+      "dynamic": "Bezer, Hod, Shamma, Shilshah, Ithran, and Beera.",
+      "exegetical_note": "Completes the eleven sons of Zophah begun in v. 36. Ithran (יִתְרָן, H3506) corresponds to Jether (יֶתֶר, H3500) in v. 38, and several names in vv. 36–37 echo northern/central hill-country toponyms (such as Shual and Shilshah; compare 1 Sam 9:4; 13:17)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "1CH-07-P6",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Jether: Jephunneh, and Pispah, and Ara.",
+      "literary": "The sons of Jether were Jephunneh, Pispah, and Ara.",
+      "dynamic": "Jether’s sons were Jephunneh, Pispah, and Ara.",
+      "exegetical_note": "Jether (יֶתֶר, H3500; Swete Ἰέθηρ) is the shorter form of Ithran in v. 37. His son Jephunneh (יְפֻנֶּה, H3312) shares a name with the Kenizzite father of Caleb (Num 13:6), though he is a distinct Asherite figure."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "1CH-07-P6",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Ulla: Arah, and Hanniel, and Rizia.",
+      "literary": "The sons of Ulla were Arah, Hanniel, and Rizia.",
+      "dynamic": "Ulla’s sons were Arah, Hanniel, and Rizia.",
+      "exegetical_note": "Introduces Ulla (עֻלָּא, H5925; Swete Ὠλά) without stating his exact link to the preceding Asherite branches, followed by three otherwise unattested Asherite names: Arah (אָרַח, H733), Hanniel (חַנִּיאֵל, H2592, ‘God is gracious’), and Rizia (רִצְיָא, H7525)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "1CH-07-P6",
+      "is_poetry": false,
+      "analytical": "All these [were the] sons of Asher, heads of [the] house of the fathers, chosen [men], mighty-men of valor, heads of the chieftains [princes]; and their genealogical-enrollment in the army, in the war—their number [was] twenty and six thousand men.",
+      "literary": "All these were descendants of Asher—heads of ancestral houses, chosen men, mighty warriors, chiefs of the princes. Enrolled by genealogy for military service in war, they numbered 26,000 men.",
+      "dynamic": "All these were descendants of Asher—heads of ancestral families, select men, capable warriors, and top tribal leaders. The number of men officially registered for military service in war was 26,000.",
+      "exegetical_note": "Closes the northern tribal muster of ch. 7 with four stacked honorific designations: רָאשֵׁי בֵית־הָאָבוֹת (H7218 + H1004 + H1, ‘heads of fathers’ houses’), בְּרוּרִים (Qal passive participle of בָּרַר, H1305, ‘chosen / select’; Swete ἐκλεκτοὶ), גִּבּוֹרֵי חֲיָלִים (H1368 + H2428, ‘mighty warriors’), and רָאשֵׁי הַנְּשִׂיאִים (H7218 + H5387, ‘heads / chiefs of the princes’). The military tally of 26,000 is framed by the Chronicler’s signature enrollment noun וְהִתְיַחְשָׂם (H3187)."
+    }
+  ]
+}

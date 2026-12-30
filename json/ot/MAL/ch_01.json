@@ -1,0 +1,155 @@
+{
+  "book_code": "MAL",
+  "book_name": "Malachi",
+  "chapter": 1,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "MAL-01-P1",
+      "title": "Superscription",
+      "start_verse": 1,
+      "end_verse": 1
+    },
+    {
+      "id": "MAL-01-P2",
+      "title": "First Disputation: Yahweh’s Covenant Love for Jacob",
+      "start_verse": 2,
+      "end_verse": 5
+    },
+    {
+      "id": "MAL-01-P3",
+      "title": "Second Disputation: Defiled Offerings and Contempt for Yahweh’s Name",
+      "start_verse": 6,
+      "end_verse": 14
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "MAL-01-P1",
+      "is_poetry": false,
+      "analytical": "[The] oracle [burden] of [the] word of YHWH to Israel by [the] hand of Malachi.",
+      "literary": "The oracle of the word of Yahweh to Israel by the hand of Malachi.",
+      "dynamic": "This is the prophetic oracle that Yahweh delivered to Israel through Malachi.",
+      "exegetical_note": "Opens the final book of the Twelve with a Masoretic paragraph heading using the exact compound formula מַשָּׂא דְבַר־יְהוָה (‘oracle / weighty pronouncement of the word of Yahweh,’ H4853 + H1697 + H3068), shared elsewhere in the Old Testament only with Zechariah 9:1 and 12:1—canonically binding the closing post-exilic oracles together. The name מַלְאָכִי (H4401, ‘Malachi’) literally means ‘my messenger’ and is identical in form to מַלְאָכִי (‘my messenger’) in 3:1; consequently, ancient and modern interpreters have debated whether it was the prophet’s personal name or an anonymous prophetic title. Swete Septuagint reads it as a common noun rather than a proper name—ἐν χειρὶ ἀγγέλου αὐτοῦ (‘by the hand of his messenger’)—and appends the exhortation θέσθε δὴ ἐπὶ τὰς καρδίας ὑμῶν (‘lay it upon your hearts,’ echoing Haggai 1:5; 2:18), while Targum Jonathan identifies the unnamed messenger with Ezra the scribe. References to a rebuilt temple with regular sacrifices (1:7–10; 3:10) and a Persian provincial governor (פֶּחָה, 1:8) place the ministry in the mid-fifth century BCE, near the era of Ezra and Nehemiah."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "MAL-01-P2",
+      "is_poetry": false,
+      "analytical": "“I have loved you,” says YHWH. Yet you say, “In what have you loved us?” “Is not Esau a brother to Jacob?” declaration-of YHWH. “Yet I have loved Jacob,",
+      "literary": "“I have loved you,” says Yahweh. Yet you ask, “In what way have you loved us?” “Was not Esau Jacob’s brother?” declares Yahweh. “Yet Jacob I have loved,",
+      "dynamic": "“I have always loved you,” says Yahweh. Yet you ask, “How have you shown your love for us?” “Was not Esau Jacob’s own brother?” declares Yahweh. “Even so, I chose to love Jacob,",
+      "exegetical_note": "Launches the first of Malachi’s six signature question-and-answer disputations (1:2–5; 1:6–2:9; 2:10–16; 2:17–3:5; 3:6–12; 3:13–21 [EV 3:13–4:3]), in which Yahweh states a covenant truth, cynical post-exilic Judah fires back a skeptical question (בַּמָּה, ‘How? / In what way?’), and Yahweh answers with historical or legal proof. Notably, נְאֻם־יְהוָה (‘declares Yahweh,’ H5002 + H3068) occurs here for the only time in Malachi (elsewhere the book uses אָמַר יְהוָה [צְבָאוֹת]). To prove his enduring covenant affection (אָהַב, H157), Yahweh appeals to the twin brothers Esau and Jacob (Gen 25:21–26): despite Esau’s primogeniture, Yahweh elected Jacob’s line—a theme that continues into verse 3 and is cited by Paul in Romans 9:13."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "MAL-01-P2",
+      "is_poetry": false,
+      "analytical": "and Esau I have hated; and I made his mountains a desolation, and his inheritance for [the] jackals of [the] wilderness.”",
+      "literary": "and Esau I have hated; I turned his mountains into a wasteland and his inheritance over to the jackals of the wilderness.”",
+      "dynamic": "while I rejected Esau. I turned his hill country into a wasteland and left his ancestral territory to the jackals of the desert.”",
+      "exegetical_note": "Pairs אָהַב (‘love,’ 1:2) with שָׂנֵא (‘hate,’ H8130; Swete Septuagint τὸν δὲ Ἠσαὺ ἐμίσησα, quoted directly in Rom 9:13). In Hebrew covenant and legal idiom—as well as ancient Near Eastern suzerainty treaties—the antonym pair ‘love / hate’ denotes sovereign election and relational preference versus non-election or rejection, not modern psychological animosity (compare Leah being ‘hated’ meaning ‘loved less’ in Gen 29:31–33 and the inheritance law of Deut 21:15–17). Here the names Jacob and Esau represent the two nations Israel and Edom (1:4): whereas Judah returned from exile to rebuild Jerusalem, Edom’s mountainous stronghold (הָרָיו, Mount Seir; cf. Obad 1:8–14) was devastated during sixth- and fifth-century Arab and Nabatean incursions. The hapax feminine plural form תַּנּוֹת (H8568, feminine plural of תַּן ‘jackal’; compare the masculine plural Qere תַּנִּים in Lam 4:3) is rendered by Swete Septuagint as δόματα ἐρήμου (‘dwellings / gifts of the desert’), likely reflecting a different vocalization or root connection."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "MAL-01-P2",
+      "is_poetry": false,
+      "analytical": "Though Edom says, “We have been beaten-down, yet we will return and build [the] ruins,” thus has YHWH of Hosts spoken: “They will build, but I will tear-down; and they will call them ‘Territory of Wickedness,’ and ‘the people whom YHWH has been-indignant-against until forever.’",
+      "literary": "Though Edom says, “We have been beaten down, yet we will return and rebuild the ruins,” thus says Yahweh of Hosts: “They may build, but I will tear it down; and they will be called ‘Territory of Wickedness,’ and ‘the people against whom Yahweh is indignant forever.’",
+      "dynamic": "Edom may boast, “We have been crushed, but we will go back and rebuild our ruined cities.” Yet Yahweh of Hosts replies: “Let them rebuild—I will tear it right back down! People will call their land ‘Territory of Wickedness,’ and call them ‘the nation under Yahweh’s lasting anger.’",
+      "exegetical_note": "Contrasts Edom’s defiant resolve with Yahweh’s irreversible verdict, introducing the book’s relentless divine title יְהוָה צְבָאוֹת (‘Yahweh of Hosts,’ H3068 + H6635; occurring twenty-four times across Malachi’s fifty-five verses, rendered Κύριος Παντοκράτωρ in Swete Septuagint). Edom’s confession רֻשַּׁשְׁנוּ (Pual of רָשַׁשׁ, H7567, ‘be shattered / beaten down,’ elsewhere only in Jer 5:17) is answered by crisp antithetical pronouns: הֵמָּה יִבְנוּ וַאֲנִי אֶהֱרוֹס (‘They will build, but I will tear down,’ H1129 + H2040). The twin epithets גְּבוּל רִשְׁעָה (‘border / territory of wickedness,’ H1366 + H7564) and הָעָם אֲשֶׁר־זָעַם יְהוָה עַד־עוֹלָם (‘the people against whom Yahweh is indignant forever,’ H2194) set up the geographic contrast with Israel’s גְּבוּל (‘border’) in verse 5."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "MAL-01-P2",
+      "is_poetry": false,
+      "analytical": "And your eyes will see, and you yourselves will say, ‘May YHWH be-great from-above [the] border of Israel!’”",
+      "literary": "Your own eyes will witness it, and you yourselves will declare, ‘May Yahweh be magnified beyond the border of Israel!’”",
+      "dynamic": "You will witness this with your own eyes, and then you yourselves will exclaim, ‘Yahweh’s greatness reaches far beyond the borders of Israel!’”",
+      "exegetical_note": "Concludes the first disputation by projecting Judah’s own future doxology. The jussive יִגְדַּל יְהוָה (‘May Yahweh be magnified / Great is Yahweh,’ H1431; Swete Septuagint aorist passive Ἐμεγαλύνθη Κύριος) combines with the compound preposition מֵעַל לִגְבוּל יִשְׂרָאֵל (‘over / beyond the border of Israel,’ H5921 + H1366), which signifies both ‘over’ Judah’s territory and ‘beyond’ it into Edom and the wider world—anticipating the universal acclaim of Yahweh’s name among the nations in 1:11 and 1:14."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "MAL-01-P3",
+      "is_poetry": false,
+      "analytical": "“A son honors a father, and a servant his masters. So if a father [am] I, where [is] my honor? And if masters [am] I, where [is] my reverence?” says YHWH of Hosts to you, the priests despising my name. Yet you say, “In what have we despised your name?”",
+      "literary": "“A son honors his father, and a servant his master. If I am a father, where is the honor due me? And if I am a master, where is the reverence due me?” says Yahweh of Hosts to you priests who despise my name. Yet you ask, “How have we despised your name?”",
+      "dynamic": "“A son shows honor to his father, and a servant shows respect to his master. If I am your Father, where is the honor due to me? And if I am your Master, where is the reverence I deserve?” Yahweh of Hosts asks you—you priests who treat my name with contempt. Yet you reply, “How have we treated your name with contempt?”",
+      "exegetical_note": "Launches the second disputation (1:6–2:9), targeting the post-exilic priesthood with an undeniable household analogy drawn from ancient Near Eastern kinship and patronage norms. Honor (כָּבוֹד, H3519, from Piel יְכַבֵּד ‘honors,’ H3513) belongs to a father (אָב, H1), and reverence/awe (מוֹרָא, H4172, from יָרֵא ‘fear’) belongs to a master (אֲדֹנָיו / אֲדוֹנִים, H113, morphologically plural of majesty for a single lord/master, matching singular Κύριος in Swete Septuagint). Yahweh’s charge that the priests are בּוֹזֵי שְׁמִי (‘despisers of my name,’ Qal active participle of בָּזָה, H959) provokes their defensive counter-question, opening the courtroom indictment of sacrificial abuses in 1:7–14."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "MAL-01-P3",
+      "is_poetry": false,
+      "analytical": "“Bringing-near upon my altar defiled bread!” Yet you say, “In what have we defiled you?” “In your saying, ‘[The] table of YHWH, despised [is] it.’",
+      "literary": "“By presenting defiled food upon my altar.” Yet you say, “How have we defiled you?” “By saying, ‘The table of Yahweh is contemptible.’",
+      "dynamic": "“By placing defiled offerings on my altar!” Yet you ask, “How have we defiled you?” “By saying that the altar table of Yahweh does not deserve respect.",
+      "exegetical_note": "Unpacks the charge through a rapid second question-and-answer exchange. The priests present (Hiphil participle מַגִּישִׁים from נָגַשׁ, H5066) לֶחֶם מְגֹאָל (‘defiled food / bread,’ H3899 + Pual participle of גָּאַל II ‘defile / pollute,’ H1351—a homograph distinct from גָּאַל I ‘redeem’). In Levitical usage, לֶחֶם (‘bread / food’) can denote animal sacrifices as well as grain offerings (Lev 21:6, 8, 22; Num 28:2), matching the altar’s designation as שֻׁלְחַן יְהוָה (‘the table of Yahweh,’ H7979; cf. Ezek 41:22; 44:16). Notice the sharp theological equivalence in the priests’ reply: to pollute Yahweh’s altar is to pollute Yahweh himself (גֵאַלְנוּךָ, ‘have we defiled you?,’ though Swete Septuagint softens the direct object to αὐτούς ‘them,’ referring to the loaves)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "MAL-01-P3",
+      "is_poetry": false,
+      "analytical": "And when you bring-near [a] blind [animal] to sacrifice, [is there] no evil? And when you bring-near [a] lame or sick [one], [is there] no evil? Offer it now to your governor! Will he be-pleased with you, or will he lift-up your face?” says YHWH of Hosts.",
+      "literary": "When you present blind animals for sacrifice, is that not evil? And when you present the lame or the sick, is that not evil? Offer that to your governor! Will he be pleased with you or show you favor?” says Yahweh of Hosts.",
+      "dynamic": "When you bring blind animals to sacrifice, is that not wrong? When you bring animals that are crippled or diseased, is that not wrong? Try presenting a gift like that to your provincial governor! Would he be pleased with you or welcome you with favor?” asks Yahweh of Hosts.",
+      "exegetical_note": "Details direct violations of Torah sacrificial law, which strictly forbade offering blind (עִוֵּר, H5787), lame (פִּסֵּחַ, H6455), or sick (חֹלֶה, H2470) animals (Lev 22:19–25; Deut 15:21). The terse repeated clause אֵין רָע (literally ‘there is no evil’) functions either as an unmarked rhetorical question (‘Is that not evil?,’ confirmed by Swete Septuagint οὐ κακόν;) or as a sarcastic citation of the priests’ dismissive excuse (‘No harm done!’). Yahweh drives the point home with a biting real-world test: הַקְרִיבֵהוּ נָא לְפֶחָתֶךָ (‘Offer it now to your governor,’ H6346—the Persian provincial governor of Yehud, cf. Hag 1:1; Neh 5:14). The idiom נָשָׂא פָנִים (‘lift up one’s face,’ H5375 + H6440) means ‘receive favorably / grant a petition,’ recurring in 1:9 before turning ironically into ‘show partiality’ in 2:9."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "MAL-01-P3",
+      "is_poetry": false,
+      "analytical": "“And now, entreat now [the] face of God, that he may be-gracious to us! From your hand has this come-to-be; will he lift-up faces from you?” says YHWH of Hosts.",
+      "literary": "“Go ahead now, plead for God’s favor, that he may be gracious to us! Since this comes from your own hand, will he welcome any one of you with favor?” says Yahweh of Hosts.",
+      "dynamic": "“Go ahead now—plead with God to be gracious to us! When offerings like these come from your hands, do you really expect him to welcome any of you favorably?” asks Yahweh of Hosts.",
+      "exegetical_note": "Delivers a stingingly ironic summons to priestly intercession. The Piel imperative חַלּוּ־נָא פְנֵי־אֵל (‘entreat / appease the face of God,’ from חָלָה II, H2470; Swete Septuagint ἐξιλάσκεσθε τὸ πρόσωπον τοῦ θεοῦ ὑμῶν) creates an incisive Hebrew paronomasia on the homograph חֹלֶה (‘sick [animal],’ H2470) in the previous verse: how dare they expect to ‘soften’ God’s face while offering him ‘sick’ beasts? The first-person plural suffix in וִיחָנֵנוּ (‘that he may be gracious to us,’ H2603, echoing the Aaronic blessing of Num 6:25) shows the prophet identifying himself with the community whose worship the priests have ruined, while מִיֶּדְכֶם הָיְתָה זֹּאת (‘from your hand this has come about’) lays the blame squarely upon the priesthood."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "MAL-01-P3",
+      "is_poetry": false,
+      "analytical": "“Who also among you would shut [the] doors, so that you would not kindle my altar in-vain? There is not to me delight in you,” says YHWH of Hosts, “and an offering I will not accept from your hand.",
+      "literary": "“If only one of you would bolt the doors, so that you would stop lighting my altar in vain! I find no delight in you,” says Yahweh of Hosts, “nor will I accept any offering from your hand.",
+      "dynamic": "“How I wish someone among you would simply shut the temple doors so you would stop lighting useless fires on my altar! I take no pleasure in you,” says Yahweh of Hosts, “and I refuse to accept any offering from your hands.",
+      "exegetical_note": "Voices an astonishing divine wish—that the Second Temple rebuilt with such sacrifice in Haggai’s day be shuttered rather than profaned by contemptuous ritual (compare Isa 1:11–15; Amos 5:21–24). The optative idiom מִי גַם־בָּכֶם וְיִסְגֹּר דְּלָתַיִם (literally ‘Who also among you and he would shut double-doors?,’ H5462 + dual H1817; Swete Septuagint reads a future warning, διότι καὶ ἐν ὑμῖν συνκλεισθήσονται θύραι) carries a possible double entendre on חִנָּם (H2600): primarily ‘in vain / pointlessly’ (you keep lighting altar fires that accomplish nothing), yet some interpreters also hear ‘without payment’—indicting mercenary priests who would not even lock a temple gate without a fee. Yahweh’s declaration אֵין־לִי חֵפֶץ בָּכֶם (‘I have no delight in you,’ H2656) will be dramatically reversed in 3:12 (‘a land of delight,’ אֶרֶץ חֵפֶץ)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "MAL-01-P3",
+      "is_poetry": false,
+      "analytical": "For from [the] rising of [the] sun even to its setting, great [is] my name among the nations, and in every place incense [is] being-offered to my name, and a pure offering; for great [is] my name among the nations,” says YHWH of Hosts.",
+      "literary": "For from the rising of the sun to its setting, great is my name among the nations; in every place incense is burned to my name, together with a pure offering—for great is my name among the nations,” says Yahweh of Hosts.",
+      "dynamic": "For from where the sun rises in the east to where it sets in the west, my name is honored as great among the nations; in every place pure offerings and fragrant incense are presented to my name—for my name truly is great among the nations,” says Yahweh of Hosts.",
+      "exegetical_note": "Frames one of the most celebrated universal statements in the Hebrew Bible inside a double inclusio: גָּדוֹל שְׁמִי בַּגּוֹיִם (‘great is my name among the nations,’ H1419 + H8034 + H1471). Because Hebrew verbless clauses and Hophal participles (מֻקְטָר ‘burned as incense,’ H6999; מֻגָּשׁ ‘brought near / offered,’ H5066) carry no fixed grammatical tense, interpreters debate whether this verse describes a present reality—matching Swete Septuagint’s present/perfect verbs (δεδόξασται ... προσάγεται) and pointing either to worldwide Diaspora Jewish prayer and devotion or to Gentile reverence for the ‘God of heaven’ (cf. Ezra 1:2; 6:10) used rhetorically to shame Jerusalem’s priests—or an eschatological future when all nations bring pure worship (מִנְחָה טְהוֹרָה, H4503 + H2889; cf. Isa 66:19–21; Zeph 3:9; Zech 14:16). Preserving the timeless present of the Hebrew nominal syntax leaves both its immediate rhetorical sting and its prophetic horizon intact."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "MAL-01-P3",
+      "is_poetry": false,
+      "analytical": "“But you [are] profaning it in your saying, ‘[The] table of [the] Lord, defiled [is] it, and its produce—despised [is] its food.’",
+      "literary": "“Yet you profane it when you say, ‘The table of the Lord is defiled, and its fruit—its food—is contemptible.’",
+      "dynamic": "“Yet you disgrace my name by saying, ‘The Lord’s altar table is defiled, and the food set on it is worthless.’",
+      "exegetical_note": "Contrasts Gentile reverence (1:11) with priestly sacrilege through the Piel participle מְחַלְּלִים (‘profaning / desecrating,’ from חָלַל H2490, the direct opposite of sanctifying). Here אֲדֹנָי (‘Lord,’ H136) makes the first of its two standalone appearances in Malachi (also 1:14; rendered genitive Κυρίου in Swete Septuagint). The rare noun נִיב (‘fruit / produce,’ H5108, occurring elsewhere only in Isa 57:19 ‘fruit of the lips’) stands in apposition to אָכְלוֹ (‘its food,’ H400), denoting the sacrificial portions placed upon Yahweh’s altar that the priests scornfully dismiss as נִבְזֶה (‘contemptible / despised,’ H959)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "MAL-01-P3",
+      "is_poetry": false,
+      "analytical": "And you say, ‘Behold, what a weariness!’ and you have sniffed-at it,” says YHWH of Hosts. “And you have brought what-was-stolen, and the lame, and the sick, and you have brought the offering! Should I accept it from your hand?” says YHWH.",
+      "literary": "You also say, ‘Look, what exhausting weariness!’ and scoff at it,” says Yahweh of Hosts. “Then you bring in what was stolen, or lame, or sick, and present it as your offering! Am I supposed to accept this from your hand?” says Yahweh.",
+      "dynamic": "You complain, ‘What a tiresome burden all this is!’ and you scoff at it with contempt,” says Yahweh of Hosts. “Then you drag in stolen animals, crippled animals, and diseased animals as your sacrifices! Do you expect me to accept that from your hands?” asks Yahweh.",
+      "exegetical_note": "Exposes the priests’ bored cynicism toward sacred service. The hapax contraction מַתְּלָאָה (for מַה־תְּלָאָה, ‘what a weariness / hardship!,’ H4972) is accompanied by the Hiphil verb וְהִפַּחְתֶּם אוֹתוֹ (‘and you snort / puff contemptuously at it,’ from נָפַח, H5301; compare the rabbinic tradition of tiqqun soferim, ‘scribal emendation,’ which held that the text originally read אֹתִי ‘at me’ before scribes altered it to ‘at it’ out of reverence; Swete Septuagint translates 1cs καὶ ἐξεφύσησα αὐτά ‘and I blew them away,’ harmonizing with Hag 1:9). To the lame and sick beasts of verse 8 is now added גָּזוּל (‘stolen / seized by violence,’ Qal passive participle of גָּזַל, H1497; Swete Septuagint ἁρπάγματα), compounding ritual blemish with outright theft."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "MAL-01-P3",
+      "is_poetry": false,
+      "analytical": "“And cursed [be] a deceiver when there is in his flock a male, and he vows [it], yet sacrifices a blemished [one] to [the] Lord! For a great King [am] I,” says YHWH of Hosts, “and my name [is] feared among the nations.”",
+      "literary": "“Cursed is the deceiver who has a male in his flock and vows it, yet brings a blemished beast as his sacrifice to the Lord! For I am a great King,” says Yahweh of Hosts, “and my name is held in dread among the nations.”",
+      "dynamic": "“A curse rests on the swindler who owns a healthy male in his flock and vows to give it, yet ends up sacrificing a defective animal to the Lord! For I am a great King,” says Yahweh of Hosts, “and my name inspires awe among the nations.”",
+      "exegetical_note": "Opens a brief Masoretic paragraph closing chapter 1 with a covenant curse (וְאָרוּר, Qal passive participle of אָרַר, H779) directed at the dishonest worshiper (נוֹכֵל ‘deceiver / cheat,’ H5230; Swete Septuagint reads ὃς ἦν δυνατός ‘who was able,’ perhaps reading יָכֹל). Having an unblemished male (זָכָר, H2145, required for burnt offerings and votive offerings under Lev 1:3; 22:18–20) in his flock, the cheat vows it in crisis yet swaps in a mutilated or defective beast (מָשְׁחָת, Hophal participle of שָׁחַת, H7843) for the Lord (לַאדֹנָי, H136, second and final occurrence of this title in Malachi). Yahweh counters with the supreme royal self-declaration מֶלֶךְ גָּדוֹל אָנִי (‘I am a great King,’ H4428 + H1419; cf. Ps 47:3 [EV 47:2]; 48:3 [EV 48:2]), reclaiming the imperial title of the Persian Great King (Akkadian šarru rabû) for himself alone, whose name is נוֹרָא (‘feared / awe-inspiring,’ H3372; Swete Septuagint ἐπιφανές ‘glorious / manifest’) among the nations."
+    }
+  ]
+}

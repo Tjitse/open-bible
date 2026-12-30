@@ -1,0 +1,359 @@
+{
+  "book_code": "LEV",
+  "book_name": "Leviticus",
+  "chapter": 8,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "LEV-08-P1",
+      "title": "Assembly, Washing, Vesting, and Anointing of Aaron and His Sons",
+      "start_verse": 1,
+      "end_verse": 13
+    },
+    {
+      "id": "LEV-08-P2",
+      "title": "The Sin Offering Bull for the Priests",
+      "start_verse": 14,
+      "end_verse": 17
+    },
+    {
+      "id": "LEV-08-P3",
+      "title": "The Burnt-Offering Ram and the Ram of Ordination",
+      "start_verse": 18,
+      "end_verse": 30
+    },
+    {
+      "id": "LEV-08-P4",
+      "title": "The Ordination Meal and the Seven-Day Vigil",
+      "start_verse": 31,
+      "end_verse": 36
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LEV-08-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying,",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "WLC opens the sole paragraph break of Leviticus 8, transitioning seamlessly from the seven-chapter sacrificial manual (chs. 1–7) to the historical narrative execution of the priestly ordination blueprint commanded in Exod 29:1–37 and 40:9–15. DIVINE-NAME AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 16× across Leviticus 8 (vv. 1, 4, 5, 9, 13, 17, 21 bis, 26, 27, 28, 29 bis, 34, 35, 36); H430 (אֱלֹהִים) occurs 0×, Ketiv/Qere pairs occur 0×, all 36 verses are prose, and Swete LXX aligns 1:1 across all 36 verses (re-synchronized cleanly after the +10 offset of ch. 7!). VERIFIED QUMRAN & MASADA DSS BOUNDS FOR LEVITICUS 8: 6QpaleoLev (6Q2, Paleo-Hebrew, DJD III) is strictly extant ONLY at 8:12–13; 4QLevᶜ (4Q25, DJD XII) is strictly extant at 8:26–28; and MasLevᵇ (Mas1b, Masada VI) is strictly extant at 8:31 and 8:33–34 (lacunose at 8:32 and 8:35–36); 4Q17, 4Q24, 4Q26a, 4Q26b, Mas1a, and EGLev have zero extant text in Leviticus 8. Concise 5-token speech formula (first of 16× H3068 tokens; Swete LXX Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LEV-08-P1",
+      "is_poetry": false,
+      "analytical": "“Take Aaron and his sons with him, and the garments, and the oil of anointing, and [the] young-bull of the sin-offering [purification-offering], and the two rams, and [the] basket of the unleavened-bread,",
+      "literary": "“Take Aaron and his sons with him, and the garments and the anointing oil and the bull of the sin offering and the two rams and the basket of unleavened bread,",
+      "dynamic": "“Bring Aaron and his sons with him, along with the sacred garments, the anointing oil, the bull for the purification offering, the two rams, and the basket of unleavened bread.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: הָאֵילִים (אַיִל H352a, ‘the rams’; 9× across ch. 8; Swete LXX τοὺς δύο κριούς) prints erroneous homograph gloss H352b (‘leader; chief’). Harmonized with Exod 29:1–3, 7, 14: six definite articles (‘the garments,’ ‘the anointing oil,’ ‘the bull of the sin offering,’ ‘the two rams,’ ‘the basket of unleavened bread’) signal items already known from the Exodus 28–30 blueprint! Locked terms: חַטָּאת (H2403, OAV ‘sin-offering [purification-offering],’ OLV ‘sin offering,’ ODV ‘purification offering’) and מַצָּה (H4682, ‘unleavened bread’). Swete LXX renders הַבְּגָדִים with possessive αὐτοῦ (‘his vestments’) and omits אִתּוֹ (‘with him’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LEV-08-P1",
+      "is_poetry": false,
+      "analytical": "and all the congregation assemble [summon] to [the] entrance of [the] tent of meeting.”",
+      "literary": "and assemble all the congregation at the entrance of the tent of meeting.”",
+      "dynamic": "Then gather the entire community at the entrance of the tent of meeting.”",
+      "exegetical_note": "Publicly authenticates the Aaronic priesthood before all Israel: Hiphil imperative הַקְהֵל (קָהַל H6950, ‘assemble / summon’; Swete LXX ἐκκλησίασον, verbal root of New Testament ἐκκλησία) gathers locked כָּל־הָעֵדָה (עֵדָה H5712, OAV/OLV ‘congregation,’ ODV ‘community’; Swete LXX πᾶσαν τὴν συναγωγήν) as legal witnesses at the courtyard threshold, פֶּתַח אֹהֶל מוֹעֵד (locked ‘entrance of the tent of meeting,’ H6607 + H168 + H4150; Swete LXX τὴν θύραν τῆς σκηνῆς τοῦ μαρτυρίου)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LEV-08-P1",
+      "is_poetry": false,
+      "analytical": "And Moses did just as YHWH had commanded him, and the congregation assembled to [the] entrance of [the] tent of meeting.",
+      "literary": "And Moses did as Yahweh commanded him, and the congregation was assembled at the entrance of the tent of meeting.",
+      "dynamic": "So Moses did just as Yahweh commanded him, and the community gathered at the entrance of the tent of meeting.",
+      "exegetical_note": "FIRST OF SEVEN COMPLIANCE REFRAINS IN CH. 8 (vv. 4, 9, 13, 17, 21, 29, 36; second of 16× H3068 tokens): כַּאֲשֶׁר צִוָּה יְהוָה (‘just as Yahweh commanded’) punctuates every stage of the ordination ceremony in a deliberate sevenfold rhythm echoing creation (Gen 1) and the Tabernacle construction (Exod 39–40)—a pattern tragically inverted by Nadab and Abihu’s ‘which he had not commanded’ in 10:1! Notice MT passive/reflexive Niphal wayyiqtol וַתִּקָּהֵל הָעֵדָה (‘and the congregation assembled/was assembled’) contrasts with Swete LXX active ἐξεκκλησίασεν τὴν συναγωγήν (‘and he assembled the congregation’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LEV-08-P1",
+      "is_poetry": false,
+      "analytical": "And Moses said to the congregation, “This [is] the word [matter] that YHWH has commanded to do.”",
+      "literary": "And Moses said to the congregation, “This is the thing that Yahweh has commanded to be done.”",
+      "dynamic": "Moses announced to the community, “This is what Yahweh has commanded us to do.”",
+      "exegetical_note": "Third of 16× H3068 tokens (צִוָּה יְהוָה). Moses’s concise public declaration establishes that Aaron’s elevation to high-priestly authority is neither self-appointed nor nepotistic, but strictly הַדָּבָר אֲשֶׁר־צִוָּה יְהוָה לַעֲשׂוֹת (locked דָּבָר H1697 ‘word / matter / thing’ + Qal infinitive construct עָשָׂה H6213 ‘to do / to be done’; cf. Heb 5:4). Swete LXX heightens the solemnity with doubled τοῦτό ἐστιν (Τοῦτό ἐστιν τὸ ῥῆμα, τοῦτό ἐστιν ὃ ἐνετείλατο Κύριος ποιῆσαι)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LEV-08-P1",
+      "is_poetry": false,
+      "analytical": "And Moses brought-near Aaron and his sons, and washed [bathed] them with the water.",
+      "literary": "Then Moses brought Aaron and his sons forward and washed them with water.",
+      "dynamic": "Then Moses brought Aaron and his sons forward and washed them with water.",
+      "exegetical_note": "Fulfills Exod 29:4 and 40:12 verbatim: Moses initiates ordination with cultic presentation (Hiphil wayyiqtol וַיַּקְרֵב, קָרַב H7126 ‘brought near / forward’—the exact verb used for bringing sacrifices!) followed by full-body ceremonial bathing (וַיִּרְחַץ, רָחַץ H7364 ‘wash / bathe,’ rigorously distinct from garment-laundering כָּבַס; Swete LXX ἔλουσεν ὕδατι) prior to vesting."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LEV-08-P1",
+      "is_poetry": false,
+      "analytical": "And he put upon him the tunic, and girded him with the sash, and clothed him [with] the robe, and put upon him the ephod, and girded him with [the] skillfully-woven-waistband of the ephod, and fastened [the ephod] on him with it.",
+      "literary": "And he put the tunic on him and girded him with the sash and clothed him with the robe and put the ephod on him, and he tied the skillfully woven waistband of the ephod around him, fastening the ephod on him with it.",
+      "dynamic": "He put the tunic on Aaron, tied the sash around him, clothed him with the robe, and put the ephod on him. Then he wrapped the skillfully woven waistband of the ephod around him and fastened the ephod securely with it.",
+      "exegetical_note": "THREE OSHB CORRECTIONS & LEXICAL HARMONIZATION WITH EXOD 28:4, 8 & 29:5: (1) Both occurrences of עָלָיו (עַל H5921, ‘upon him’) print ‘forasmuch as’; (2) token 10 אֶת before הַמְּעִיל is tagged H854 (preposition ‘with’) in OSHB, whereas Hiphil וַיַּלְבֵּשׁ (לָבַשׁ H3847, ‘clothed’) takes a classic Hebrew double accusative (‘clothed him [with] the robe,’ אֵת H853!). Enacts Aaron’s investiture layer by layer from innermost garment outward using locked Exod 28–29 nouns: checkered linen כֻּתֹּנֶת (H3801, ‘tunic’), embroidered אַבְנֵט (H73, ‘sash’), blue מְעִיל (H4598, ‘robe’), sleeveless אֵפוֹד (H646, ‘ephod’), and חֵשֶׁב הָאֵפֹד (H2805, ‘skillfully woven waistband of the ephod’), secured with the rare denominative verb וַיֶּאְפֹּד (אָפַד H640, occurring ONLY at Exod 29:5 and here in the entire OT!). NOTABLE SWETE LXX SHIFT: Swete LXX opens with plural pronouns αὐτούς on the tunic and sash (ἐνέδυσεν αὐτοὺς τὸν χιτῶνα καὶ ἔζωσεν αὐτοὺς τὴν ζώνην) before reverting to singular αὐτόν for the robe and ephod."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LEV-08-P1",
+      "is_poetry": false,
+      "analytical": "And he placed upon him the breastpiece [sacred-pouch], and he put into the breastpiece the Urim and the Thummim.",
+      "literary": "Then he placed the breastpiece on him, and in the breastpiece he put the Urim and the Thummim.",
+      "dynamic": "Next, he placed the breastpiece on him and put the Urim and the Thummim inside the breastpiece.",
+      "exegetical_note": "OSHB OVERRIDE: עָלָיו (עַל H5921, ‘upon him’) prints ‘forasmuch as.’ Harmonized verbatim with Exod 28:30 and 29:5: locked הַחֹשֶׁן (H2833, embroidered square linen ‘breastpiece [sacred pouch]’ studded with twelve tribal gemstones) receives the sacred oracular lots הָאוּרִים וְאֶת־הַתֻּמִּים (‘the Urim and the Thummim,’ H224 + H8550, traditionally associated with ‘Lights’ and ‘Perfections / Integrity’ and starting with first/last Hebrew letters aleph and tav; cf. Num 27:21; 1 Sam 14:41; Ezra 2:63). Swete LXX renders הַחֹשֶׁן as τὸ λόγιον (‘the oracle’) and translates the two Hebrew terms interpretively as τὴν δήλωσιν καὶ τὴν ἀλήθειαν (‘the Manifestation and the Truth’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LEV-08-P1",
+      "is_poetry": false,
+      "analytical": "And he set the turban upon his head, and upon the turban, toward [the] front of his face, he set the shining-plate [rosette] of gold, [the] crown [consecrated-diadem] of holiness, just as YHWH had commanded Moses.",
+      "literary": "And he set the turban on his head, and on the turban, in front, he set the golden plate, the holy crown, just as Yahweh commanded Moses.",
+      "dynamic": "He placed the turban on Aaron’s head and fastened the gold medallion, the sacred crown, onto the front of the turban, just as Yahweh had commanded Moses.",
+      "exegetical_note": "SECOND OF SEVEN COMPLIANCE REFRAINS (fourth of 16× H3068 tokens). THREE OSHB OVERRIDES: Both occurrences of עַל (H5921, ‘upon / on’) print ‘forasmuch as,’ and רֹאשׁוֹ (רֹאשׁ H7218, ‘his head’) prints ‘Rôsh.’ Harmonized verbatim with Exod 28:36–37, 29:6, and 39:30: Aaron’s high-priestly מִצְנֶפֶת (H4701, ‘turban,’ strictly distinct from his sons’ caps מִגְבָּעוֹת in v. 13) bears across its brow (אֶל־מוּל פָּנָיו, lit. ‘toward the front of his face’) the pure-gold frontlet צִיץ הַזָּהָב (H6731 + H2091, OAV ‘shining-plate [rosette] of gold,’ OLV ‘golden plate,’ ODV ‘gold medallion’; Swete LXX τὸ πέταλον τὸ χρυσοῦν) engraved ‘Holy to Yahweh’ and explicitly titled נֵזֶר הַקֹּדֶשׁ (נֶזֶר H5145 ‘consecration / crown / royal diadem’ + locked קֹדֶשׁ H6944 ‘holiness’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LEV-08-P1",
+      "is_poetry": false,
+      "analytical": "Then Moses took the oil of anointing, and anointed the dwelling-place [tabernacle] and all that [was] in it, and consecrated [set-apart] them.",
+      "literary": "Then Moses took the anointing oil and anointed the tabernacle and all that was in it, and consecrated them.",
+      "dynamic": "Then Moses took the anointing oil, anointed the tabernacle and everything inside it, and consecrated them.",
+      "exegetical_note": "Fulfills Exod 30:26–29 and 40:9 verbatim, using locked הַמִּשְׁכָּן (H4908, ‘dwelling-place [tabernacle]’) and Piel קָדַשׁ (H6942, ‘consecrate / set apart as holy’). MAJOR SWETE LXX TRANSPOSITION (vv. 10–11): Swete LXX leaves v. 10 with only the opening clause (καὶ ἔλαβεν Μωυσῆς ἀπὸ τοῦ ἐλαίου τῆς χρίσεως, ‘and Moses took of the anointing oil’) and relocates the entire anointing of the tabernacle and its furnishings to the END of v. 11—reversing MT’s inside-out consecration sequence (tabernacle → outer altar & basin) into an outside-in sequence (altar & basin → tabernacle)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LEV-08-P1",
+      "is_poetry": false,
+      "analytical": "And he sprinkled some of it upon the altar seven times, and anointed the altar and all its utensils, and the basin [laver] and its stand [base], to consecrate [set-apart] them.",
+      "literary": "And he sprinkled some of it on the altar seven times, and anointed the altar and all its utensils and the basin and its stand, to consecrate them.",
+      "dynamic": "He sprinkled some of the oil on the altar seven times, anointing the altar and all its utensils, along with the basin and its stand, to consecrate them.",
+      "exegetical_note": "THREE CRITICAL OSHB CORRECTIONS: (1) Token 1 Hiphil wayyiqtol וַיַּז (נָזָה H5137, ‘sprinkled’; Swete LXX ἔρανεν) prints Qal gloss ‘spring; leap’; (2) token 2 מִמֶּנּוּ (מִן H4480) is mis-tagged HR/Sp1cp (‘from us’) in OSHB, whereas contextual syntax unambiguously requires 3ms partitive (‘some of it,’ i.e., of the anointing oil—confirmed by Swete LXX ἀπ᾽ αὐτοῦ; one of 16 identical מִמֶּנּוּ 3ms mis-tags in Lev 1–15!); and (3) עַל (H5921, ‘upon / on’) prints ‘forasmuch as.’ Harmonized verbatim with Exod 40:10–11 (הַכִּיֹּר וְאֶת־כַּנּוֹ, ‘the basin [laver] and its stand [base],’ H3595 + H3653) while adding the solemn sevenfold sprinkling of oil upon the bronze altar (שֶׁבַע פְּעָמִים, anticipating the sevenfold blood sprinklings of 4:6, 17 and 16:14, 19). Note Swete LXX appends the relocated tabernacle-anointing clause from MT v. 10 onto the end of v. 11."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LEV-08-P1",
+      "is_poetry": false,
+      "analytical": "And he poured from [the] oil of anointing upon [the] head of Aaron, and anointed him to consecrate [set-apart] him.",
+      "literary": "And he poured some of the anointing oil on Aaron’s head and anointed him to consecrate him.",
+      "dynamic": "Then he poured some of the anointing oil on Aaron’s head and anointed him to consecrate him.",
+      "exegetical_note": "VERIFIED QUMRAN DSS: 6QpaleoLev (6Q2, Paleo-Hebrew, c. 250–150 BCE, DJD III) is strictly extant ONLY across 8:12–13! TWO OSHB OVERRIDES: עַל (H5921, ‘upon / on’) prints ‘forasmuch as,’ and רֹאשׁ (H7218, ‘head’) prints ‘Rôsh.’ Fulfills Exod 29:7 verbatim: pouring sacred anointing oil directly onto the head (וַיִּצֹק, יָצַק H3332; celebrated in Ps 133:2) uniquely distinguishes Aaron as ‘the anointed priest’ (הַכֹּהֵן הַמָּשִׁיחַ, 4:3, 5, 16), whereas his sons are consecrated solely by the oil-and-blood sprinkling of v. 30. Swete LXX explicitly inserts subject Μωσῆς and shifts purpose infinitive לְקַדְּשׁוֹ (‘to consecrate him’) into a coordinate verb καὶ ἡγίασεν αὐτόν (‘and he consecrated him’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LEV-08-P1",
+      "is_poetry": false,
+      "analytical": "And Moses brought-near [the] sons of Aaron, and clothed them [with] tunics, and girded them [with] a sash, and bound caps [headbands] on them, just as YHWH had commanded Moses.",
+      "literary": "And Moses brought Aaron’s sons forward and clothed them with tunics and girded them with sashes and tied caps on them, just as Yahweh commanded Moses.",
+      "dynamic": "Next, Moses brought Aaron’s sons forward, dressed them in their tunics, wrapped sashes around them, and fastened caps on their heads, just as Yahweh had commanded Moses.",
+      "exegetical_note": "THIRD OF SEVEN COMPLIANCE REFRAINS (fifth of 16× H3068 tokens) & VERIFIED QUMRAN DSS: 6QpaleoLev (6Q2, DJD III) concludes its sole extant two-verse witness here (8:12–13). OSHB OVERRIDE: מִגְבָּעוֹת (מִגְבָּעָה H4021, ‘caps / headbands’; Swete LXX κιδάρεις) prints ‘turban,’ obscuring the deliberate Priestly distinction from Aaron’s high-priestly מִצְנֶפֶת (‘turban,’ v. 9; harmonized verbatim with Exod 28:40; 29:8–9; 39:28). Collective singular אַבְנֵט (‘sash,’ H73) is pluralized naturally in OLV/ODV and Swete LXX (ζώνας)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LEV-08-P2",
+      "is_poetry": false,
+      "analytical": "Then he brought-forward [the] young-bull of the sin-offering [purification-offering], and Aaron and his sons laid [pressed] their hands upon [the] head of [the] young-bull of the sin-offering.",
+      "literary": "Then he brought forward the bull of the sin offering, and Aaron and his sons laid their hands on the head of the bull of the sin offering.",
+      "dynamic": "Then he brought forward the bull for the purification offering, and Aaron and his sons laid their hands on its head.",
+      "exegetical_note": "TWO OSHB OVERRIDES: עַל (H5921, ‘upon / on’) prints ‘forasmuch as,’ and רֹאשׁ (H7218, ‘head’) prints ‘Rôsh.’ Launches Pericope 2 (vv. 14–17), fulfilling Exod 29:10–14 verbatim: Hiphil wayyiqtol וַיַּגֵּשׁ (נָגַשׁ H5066, ‘brought forward’; Swete LXX adds explicit subject Μωυσῆς) presents פַּר הַחַטָּאת (locked חַטָּאת H2403, ‘bull of the sin/purification offering’), upon whose head Aaron and his four sons firmly press their hands (singular וַיִּסְמֹךְ, סָמַךְ H5564, agreeing with first-named subject Aaron just as in Exod 29:10; contrast plural וַיִּסְמְכוּ in vv. 18, 22), identifying themselves as the beneficiaries requiring cleansing before approaching sacred service."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LEV-08-P2",
+      "is_poetry": false,
+      "analytical": "And he slaughtered [it], and Moses took the blood and put [it] upon [the] horns of the altar all around with his finger, and purified [decontaminated] the altar; and the [rest of the] blood he poured out at [the] base of the altar and consecrated [set-apart] it, to make-atonement upon [for] it.",
+      "literary": "And he slaughtered it, and Moses took the blood and with his finger put it on the horns of the altar all around and purified the altar; then he poured out the rest of the blood at the base of the altar and consecrated it, to make atonement for it.",
+      "dynamic": "Moses slaughtered the bull, took some of the blood, and smeared it with his finger on all the horns of the altar to purify the altar. He poured out the rest of the blood at the base of the altar, consecrating it so that atonement could be made on it.",
+      "exegetical_note": "THREE CRITICAL OSHB OVERRIDES: (1) Piel wayyiqtol וַיְחַטֵּא (חָטָא H2398) prints Qal gloss ‘miss; go wrong; sin,’ overlooking its classic Hebrew Piel privative sense: ‘purified / decontaminated / purged of impurity’ (Swete LXX ἐκαθάρισεν, harmonized verbatim with Exod 29:36!); (2) both occurrences of עַל (H5921, ‘upon’ and ‘for / upon’ in עָלָיו) print ‘forasmuch as.’ Fulfills Exod 29:11–12 and 36–37: Moses acts as officiating mediator, daubing blood with his finger (בְּאֶצְבָּעוֹ, אֶצְבַּע H676) onto the four projecting altar horns (קַרְנוֹת הַמִּזְבֵּחַ), pouring the remaining blood (יָצַק H3332, matching Exod 29:12 שָׁפַךְ) at the altar’s יְסוֹד (‘base / foundation,’ H3247), and consecrating it (וַיְקַדְּשֵׁהוּ, locked קָדַשׁ H6942) לְכַפֵּר עָלָיו (locked Piel כָּפַר H3722, ‘to make atonement for/on it’—purging the sanctuary furniture itself so future atonement may occur upon it)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LEV-08-P2",
+      "is_poetry": false,
+      "analytical": "And he took all the fat that [was] upon the entrails, and [the] appendage [long-lobe] of the liver, and the two kidneys and their fat, and Moses turned [them] into smoke upon the altar.",
+      "literary": "And he took all the fat that was on the entrails and the long lobe of the liver and the two kidneys with their fat, and Moses offered them up in smoke on the altar.",
+      "dynamic": "He also took all the fat on the internal organs, the lobe of the liver, and both kidneys with their fat, and burned them on the altar.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: עַל (H5921, ‘upon / on’) prints ‘forasmuch as,’ and Hiphil wayyiqtol וַיַּקְטֵר (קָטַר H6999, ‘turned into fragrant sacrificial smoke / offered up in smoke on the altar’) prints ‘incense’—strictly distinguished from disposal incineration שָׂרַף in v. 17! Harmonized verbatim with Exod 29:13: visceral suet on the internal organs (הַחֵלֶב אֲשֶׁר עַל־הַקֶּרֶב), caudate lobe of the liver (יֹתֶרֶת הַכָּבֵד, H3508 + H3516; Swete LXX λοβὸν ἀπὸ τοῦ ἥπατος), and both kidneys with their perirenal fat ascend onto directional הַמִּזְבֵּחָה (‘upon the altar’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LEV-08-P2",
+      "is_poetry": false,
+      "analytical": "But the young-bull—its hide, its flesh, and its dung—he burned with fire outside the camp, just as YHWH had commanded Moses.",
+      "literary": "But the bull and its hide and its flesh and its dung he burned with fire outside the camp, just as Yahweh commanded Moses.",
+      "dynamic": "But the rest of the bull—its hide, its flesh, and its dung—he burned up outside the camp, just as Yahweh had commanded Moses.",
+      "exegetical_note": "FOURTH OF SEVEN COMPLIANCE REFRAINS (sixth of 16× H3068 tokens). Fulfills Exod 29:14 verbatim (anticipating Lev 4:11–12 and Heb 13:11–12): in sharp contrast to sacred altar smoke (וַיַּקְטֵר, v. 16), the remainder of the bull—hide (עֹרוֹ H5785), flesh (בְּשָׂרוֹ H1320), and intestinal waste/dung (פִּרְשׁוֹ H6569)—is destroyed by ordinary disposal burning (Qal qatal שָׂרַף H8313; Swete LXX κατέκαυσεν πυρί) מִחוּץ לַמַּחֲנֶה (‘outside the camp,’ locked מַחֲנֶה H4264; Swete LXX ἔξω τῆς παρεμβολῆς), because priests may not eat a purification offering offered on their own behalf (6:23)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LEV-08-P3",
+      "is_poetry": false,
+      "analytical": "Then he brought-near [the] ram of the burnt-offering [ascending-offering], and Aaron and his sons laid [pressed] their hands upon [the] head of the ram.",
+      "literary": "Then he presented the ram of the burnt offering, and Aaron and his sons laid their hands on the head of the ram.",
+      "dynamic": "Next, Moses brought forward the ram for the burnt offering, and Aaron and his sons laid their hands on its head.",
+      "exegetical_note": "FOUR OSHB OVERRIDES: Both אֵיל and pausal הָאָיִל (אַיִל H352a, ‘ram’; Swete LXX τὸν κριόν) print ‘leader; chief,’ עַל (H5921, ‘upon / on’) prints ‘forasmuch as,’ and רֹאשׁ (H7218, ‘head’) prints ‘Rôsh.’ Launches Pericope 3 (vv. 18–30), executing Exod 29:15–18 with the first of the two rams (v. 2), locked אֵיל הָעֹלָה (‘ram of the burnt offering,’ H5930). Notice plural wayyiqtol וַיִּסְמְכוּ (3mp, matching plural וְסָמְכוּ in Exod 29:15 and contrasting with singular וַיִּסְמֹךְ in v. 14; Swete LXX levels to singular ἐπέθηκεν and again inserts subject Μωυσῆς)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LEV-08-P3",
+      "is_poetry": false,
+      "analytical": "And he slaughtered [it], and Moses dashed [tossed] the blood against [upon] the altar all around.",
+      "literary": "And he slaughtered it, and Moses dashed the blood against the sides of the altar all around.",
+      "dynamic": "Moses slaughtered the ram and splashed its blood against all sides of the altar.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (H5921, ‘against / upon’) prints ‘forasmuch as.’ Fulfills Exod 29:16 verbatim, using the forceful kinetic blood-manipulation verb וַיִּזְרֹק (זָרַק H2236, ‘dashed / tossed / splashed’ from a basin against all sides of the bronze altar, סָבִיב H5439; Swete LXX προσέχεεν κύκλῳ, explicitly supplying Μωυσῆς τὸν κριόν after ἔσφαξεν)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LEV-08-P3",
+      "is_poetry": false,
+      "analytical": "And the ram he cut-up into its pieces; and Moses turned into smoke the head and the pieces and the suet [fat].",
+      "literary": "He cut the ram into pieces, and Moses offered up in smoke the head and the pieces and the fat.",
+      "dynamic": "He cut the ram into pieces and burned the head, the pieces, and the fat on the altar.",
+      "exegetical_note": "THREE OSHB OVERRIDES: הָאַיִל (H352a, ‘the ram’) prints ‘leader; chief,’ וַיַּקְטֵר (קָטַר H6999, ‘turned into smoke / offered up on the altar’) prints ‘incense,’ and הָרֹאשׁ (H7218, ‘the head’) prints ‘Rôsh.’ Pairs cognate Piel נִתַּח לִנְתָחָיו (‘cut up into its pieces,’ H5408 + H5409; harmonized with Exod 29:17 and Lev 1:6) with the THIRD AND FINAL OT OCCURRENCE OF הַפָּדֶר (פֶּדֶר H6309, ‘the suet [fat],’ harmonized verbatim with Lev 1:8 and 1:12; Swete LXX τὸ στέαρ)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LEV-08-P3",
+      "is_poetry": false,
+      "analytical": "And the entrails and the lower-legs he washed with the water; and Moses turned into smoke all of the ram upon the altar—a burnt-offering [ascending-offering] it [was] for a soothing aroma [pleasing-scent], a food-offering [gift-offering] it [was] to YHWH, just as YHWH had commanded Moses.",
+      "literary": "He washed the entrails and the legs with water, and Moses offered the whole ram up in smoke on the altar; it was a burnt offering for a pleasing aroma, a food offering to Yahweh, just as Yahweh commanded Moses.",
+      "dynamic": "After washing the internal organs and lower legs with water, Moses burned the entire ram on the altar. It was a burnt offering with a pleasing aroma, a food offering presented to Yahweh, just as Yahweh had commanded Moses.",
+      "exegetical_note": "FIFTH OF SEVEN COMPLIANCE REFRAINS & DOUBLE H3068 VERSE (seventh and eighth of 16× H3068 tokens: לַיהוָה ... צִוָּה יְהוָה). THREE CRITICAL OSHB OVERRIDES: וַיַּקְטֵר (קָטַר H6999, ‘turned into smoke / offered up on the altar’) prints ‘incense,’ הָאַיִל (H352a, ‘the ram’) prints ‘leader; chief,’ and locked Charter term אִשֶּׁה (H801, ‘food offering’; Swete LXX κάρπωμα) prints older etymological gloss ‘an offering made by fire.’ Harmonized verbatim with Exod 29:17–18 and Lev 1:9: after rinsing the entrails (הַקֶּרֶב) and lower shanks (dual הַכְּרָעַיִם, כָּרָע H3767; Swete LXX τοὺς πόδας), Moses turns the entire ram into fragrant smoke as locked עֹלָה (H5930, ‘burnt offering’), locked רֵיחַ־נִיחֹחַ (H7381 + H5207, ‘soothing / pleasing aroma’), and locked אִשֶּׁה (H801, ‘food offering’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LEV-08-P3",
+      "is_poetry": false,
+      "analytical": "Then he brought-near the second ram, [the] ram of the installation [ordination], and Aaron and his sons laid [pressed] their hands upon [the] head of the ram.",
+      "literary": "Then he presented the other ram, the ram of ordination, and Aaron and his sons laid their hands on the head of the ram.",
+      "dynamic": "Then he brought forward the second ram, the ram of ordination, and Aaron and his sons laid their hands on its head.",
+      "exegetical_note": "FIVE OSHB OVERRIDES: All three tokens of אַיִל (הָאַיִל, אֵיל, pausal הָאָיִל, H352a ‘ram’; Swete LXX τὸν κριόν) print ‘leader; chief,’ עַל (H5921, ‘upon / on’) prints ‘forasmuch as,’ and רֹאשׁ (H7218, ‘head’) prints ‘Rôsh.’ Fulfills Exod 29:19, 22 verbatim: introduces the unique second ram explicitly titled אֵיל הַמִּלֻּאִים (‘ram of installation / ordination,’ מִלֻּאִים H4394, cognate with ‘filling the hand’ in v. 33; Swete LXX κριὸν τελειώσεως)—whose blood, fat, waved portions, and shared installation meal (vv. 23–32) install Aaron and his sons into office."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LEV-08-P3",
+      "is_poetry": false,
+      "analytical": "And he slaughtered [it], and Moses took from its blood and put [it] upon [the] lobe of [the] right ear of Aaron, and upon [the] thumb of his right hand, and upon [the] great-toe of his right foot.",
+      "literary": "And he slaughtered it, and Moses took some of its blood and put it on the lobe of Aaron’s right ear and on the thumb of his right hand and on the big toe of his right foot.",
+      "dynamic": "Moses slaughtered the ram, took some of its blood, and applied it to the lobe of Aaron’s right ear, to the thumb of his right hand, and to the big toe of his right foot.",
+      "exegetical_note": "THREE OSHB OVERRIDES: All three occurrences of עַל (H5921, ‘upon / on’) print ‘forasmuch as.’ Harmonized verbatim with Exod 29:20 (and later mirrored in the re-consecration of a healed skin-disease sufferer in Lev 14:14, 25): Moses applies the ordination blood to Aaron’s right extremities—the lobe/tip (תְּנוּךְ H8571) of the right ear (consecrated to heed Yahweh’s word), the thumb (בֹּהֶן H931) of the right hand (consecrated for sacred service), and the big toe (בֹּהֶן) of the right foot (consecrated to walk in holiness). Whereas Exod 29:20 compressed Aaron and his sons into one sentence, Lev 8:23–24 narrates Aaron (v. 23) and his sons (v. 24) in two separate stately verses."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "LEV-08-P3",
+      "is_poetry": false,
+      "analytical": "Then he brought-near [the] sons of Aaron, and Moses put from the blood upon [the] lobe of their right ear, and upon [the] thumb of their right hand, and upon [the] great-toe of their right foot; and Moses dashed [tossed] the blood against [upon] the altar all around.",
+      "literary": "Then he brought Aaron’s sons forward, and Moses put some of the blood on the lobes of their right ears and on the thumbs of their right hands and on the big toes of their right feet. And Moses dashed the rest of the blood against the sides of the altar all around.",
+      "dynamic": "Then he brought Aaron’s sons forward and applied some of the blood to the lobes of their right ears, to the thumbs of their right hands, and to the big toes of their right feet. Afterward, Moses splashed the rest of the blood against all sides of the altar.",
+      "exegetical_note": "FOUR OSHB OVERRIDES: All four occurrences of עַל (H5921, ‘upon / against’) print ‘forasmuch as.’ Completes the threefold extremity consecration of Exod 29:20 for Nadab, Abihu, Eleazar, and Ithamar—notice Hebrew distributive singulars (‘their right ear/hand/foot,’ preserved literally in OAV and naturally pluralized in OLV/ODV and Swete LXX)—and concludes by dashing the remaining ordination blood against all sides of the altar (וַיִּזְרֹק ... עַל־הַמִּזְבֵּחַ סָבִיב, זָרַק H2236)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "LEV-08-P3",
+      "is_poetry": false,
+      "analytical": "And he took the fat, and the fat-tail, and all the fat that [was] upon the entrails, and [the] appendage [long-lobe] of the liver, and the two kidneys and their fat, and the right thigh.",
+      "literary": "Then he took the fat and the fat tail and all the fat that was on the entrails and the long lobe of the liver and the two kidneys with their fat and the right thigh.",
+      "dynamic": "He then took the fat, the fat tail, all the fat on the internal organs, the lobe of the liver, both kidneys with their fat, and the right thigh.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (H5921, ‘upon / on’) prints ‘forasmuch as.’ Harmonized verbatim with Exod 29:22: gathers the ram’s choice adipose portions—including the broad-tailed sheep’s fat tail (הָאַלְיָה H451; Swete LXX τὴν ὀσφύν ‘the loin’)—together with שׁוֹק הַיָּמִין (‘the right thigh,’ H7785 + H3225; Swete LXX τὸν βραχίονα τὸν δεξιόν ‘the right shoulder/foreleg,’ matching 7:32–34). Because this is the unique ordination ram, even the right thigh (normally the priest’s own share in peace offerings, 7:32–33) is placed into the priests’ hands and burned completely for Yahweh (vv. 27–28)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "LEV-08-P3",
+      "is_poetry": false,
+      "analytical": "And out of [the] basket of the unleavened-bread that [was] before [the face of] YHWH he took one unleavened cake, and one cake of oiled bread, and one wafer, and placed [them] upon the fat-portions and upon the right thigh.",
+      "literary": "And out of the basket of unleavened bread that was before Yahweh he took one unleavened cake, one cake of bread made with oil, and one wafer, and placed them on the fat portions and on the right thigh.",
+      "dynamic": "From the basket of unleavened bread placed before Yahweh, he took one unleavened cake, one cake of bread made with olive oil, and one wafer, and laid them on top of the fat portions and the right thigh.",
+      "exegetical_note": "VERIFIED QUMRAN DSS: 4QLevᶜ (4Q25, DJD XII) is strictly extant across 8:26–28! TWO OSHB OVERRIDES: Both occurrences of עַל (H5921, ‘upon / on’) print ‘forasmuch as.’ Ninth of 16× H3068 tokens (לִפְנֵי יְהוָה). Harmonized verbatim with Exod 29:23: selects one representative piece from each of the three unleavened bread types—חַלַּת מַצָּה אַחַת (‘one unleavened cake,’ compare כִּכַּר לֶחֶם in Exod 29:23), חַלַּת לֶחֶם שֶׁמֶן אַחַת (‘one cake of oiled bread’), and רָקִיק אֶחָד (‘one thin wafer’)—and stacks them atop the plural fat-portions (הַחֲלָבִים) and right thigh. Notice Swete LXX renames MT סַל הַמַּצּוֹת (‘basket of unleavened bread’) as τοῦ κανοῦ τῆς τελειώσεως (‘the basket of ordination,’ harmonizing with v. 31)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "LEV-08-P3",
+      "is_poetry": false,
+      "analytical": "And he put the whole [all of it] upon [the] palms of Aaron and upon [the] palms of his sons, and waved [elevated] them [as] a wave-offering [elevation-offering] before [the face of] YHWH.",
+      "literary": "And he placed all of these on the palms of Aaron and on the palms of his sons, and waved them as a wave offering before Yahweh.",
+      "dynamic": "He placed all of these in the hands of Aaron and his sons, and presented them as a special offering before Yahweh.",
+      "exegetical_note": "VERIFIED QUMRAN DSS: 4QLevᶜ (4Q25, DJD XII, extant 8:26–28). THREE OSHB OVERRIDES: Hiphil wayyiqtol וַיָּנֶף (נוּף H5130, ‘waved / elevated / presented ritually’) prints ‘besprinkle,’ and both occurrences of עַל (H5921, ‘upon / on’) print ‘forasmuch as.’ Tenth of 16× H3068 tokens (לִפְנֵי יְהוָה). Harmonized verbatim with Exod 29:24: laying all the sacrificial portions onto כַּפֵּי אַהֲרֹן וְעַל כַּפֵּי בָנָיו (‘the palms of Aaron and the palms of his sons,’ dual כַּף H3709) physically dramatizes the technical ordination idiom ‘filling the hand’ (v. 33; Exod 29:9), as Moses guides the new priests in presenting locked תְּנוּפָה (H8573, ‘wave / special offering’; Swete LXX ἀφαίρεμα) before Yahweh."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "LEV-08-P3",
+      "is_poetry": false,
+      "analytical": "Then Moses took them from off their palms and turned [them] into smoke upon the altar on top of the burnt-offering; [offerings of] installation [ordination] they [were] for a soothing aroma [pleasing-scent]; a food-offering [gift-offering] it [was] to YHWH.",
+      "literary": "Then Moses took them from their palms and offered them up in smoke on the altar on top of the burnt offering. They were an ordination offering for a pleasing aroma, a food offering to Yahweh.",
+      "dynamic": "Then Moses took them back from their hands and burned them on the altar on top of the burnt offering. They were an ordination offering with a pleasing aroma, a food offering to Yahweh.",
+      "exegetical_note": "VERIFIED QUMRAN DSS: 4QLevᶜ (4Q25, DJD XII) concludes its Leviticus 8 coverage here (8:26–28). FOUR CRITICAL OSHB OVERRIDES: וַיַּקְטֵר (קָטַר H6999, ‘turned into smoke / offered up on the altar’) prints ‘incense,’ both מֵעַל (‘from off’) and עַל (‘on top of,’ H5921) print ‘forasmuch as,’ and locked Charter term אִשֶּׁה (H801, ‘food offering’; Swete LXX κάρπωμα) prints ‘an offering made by fire.’ Eleventh of 16× H3068 tokens (לַיהוָה). Harmonized verbatim with Exod 29:25, combining locked עֹלָה (‘burnt offering,’ v. 21), מִלֻּאִים (‘ordination offerings,’ H4394), רֵיחַ נִיחֹחַ (‘soothing / pleasing aroma’), and אִשֶּׁה (‘food offering’). NOTABLE SWETE LXX SYNTAX SHIFT: Swete LXX omits MT’s nominal pronoun הֵם and links τῆς τελειώσεως directly to τὸ ὁλοκαύτωμα (‘upon the burnt offering of ordination’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "LEV-08-P3",
+      "is_poetry": false,
+      "analytical": "And Moses took the breast and waved [elevated] it [as] a wave-offering [elevation-offering] before [the face of] YHWH; from [the] ram of the installation [ordination] it belonged to Moses for a portion, just as YHWH had commanded Moses.",
+      "literary": "And Moses took the breast and waved it as a wave offering before Yahweh; from the ram of ordination it was Moses’s portion, just as Yahweh commanded Moses.",
+      "dynamic": "Moses also took the breast and presented it as a special offering before Yahweh; it became Moses’s portion from the ram of ordination, just as Yahweh had commanded Moses.",
+      "exegetical_note": "SIXTH OF SEVEN COMPLIANCE REFRAINS & DOUBLE H3068 VERSE (twelfth and thirteenth of 16× H3068 tokens: לִפְנֵי יְהוָה ... צִוָּה יְהוָה). TWO OSHB OVERRIDES: Hiphil wayyiqtol וַיְנִיפֵהוּ (נוּף H5130, ‘waved / elevated it’) prints ‘besprinkle,’ and מֵאֵיל (אַיִל H352a, ‘from the ram’) prints ‘leader; chief.’ Harmonized verbatim with Exod 29:26: as the sole officiating mediator during the inaugural ordination, Moses waves the choice breast (הֶחָזֶה H2373; Swete LXX τὸ στηθύνιον) as locked תְּנוּפָה (H8573; Swete LXX ἐπίθεμα) before Yahweh and receives it as his officiating מָנָה (‘portion / share,’ H4490, matching 7:33), while permanently establishing the breast as Aaron and his sons’ entitlement for all future peace offerings (7:31, 34)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "LEV-08-P3",
+      "is_poetry": false,
+      "analytical": "Then Moses took from [the] oil of anointing and from the blood that [was] upon the altar, and sprinkled [it] upon Aaron, upon his garments, and upon his sons, and upon [the] garments of his sons with him; and he consecrated [set-apart] Aaron, his garments, and his sons, and [the] garments of his sons with him.",
+      "literary": "Then Moses took some of the anointing oil and some of the blood that was on the altar and sprinkled it on Aaron and his garments, and on his sons and his sons’ garments with him. Thus he consecrated Aaron and his garments, and his sons and his sons’ garments with him.",
+      "dynamic": "Then Moses took some of the anointing oil and some of the blood from the altar and sprinkled it on Aaron and his garments, as well as on his sons and their garments. In this way he consecrated Aaron and his garments, along with his sons and their garments.",
+      "exegetical_note": "SIX CRITICAL OSHB OVERRIDES: Hiphil wayyiqtol וַיַּז (נָזָה H5137, ‘sprinkled’; Swete LXX προσέρανεν) prints Qal gloss ‘spring; leap,’ and all five occurrences of עַל (H5921, ‘upon / on’) print ‘forasmuch as.’ Harmonized verbatim with Exod 29:21: uniting fragrant anointing oil (consecration) with altar blood (atonement/life) and sprinkling both across persons and vestments sets Aaron, his sons, and their clothing definitively apart as holy (Piel wayyiqtol וַיְקַדֵּשׁ, locked קָדַשׁ H6942). MAJOR SWETE LXX OMISSION: Swete LXX omits the entire second half of the verse (וַיְקַדֵּשׁ אֶת־אַהֲרֹן אֶת־בְּגָדָיו וְאֶת־בָּנָיו וְאֶת־בִּגְדֵי בָנָיו אִתּוֹ)—a textbook scribal homoioteleuton caused by the eye skipping from the first final אִתּוֹ (‘with him’) to the identical second אִתּוֹ!"
+    },
+    {
+      "verse": 31,
+      "pericope_id": "LEV-08-P4",
+      "is_poetry": false,
+      "analytical": "And Moses said to Aaron and to his sons, “Boil the flesh [at the] entrance of [the] tent of meeting, and there you [pl.] shall eat it and the bread that [is] in [the] basket of the installation [ordination], just as I commanded, saying, ‘Aaron and his sons shall eat it.’",
+      "literary": "And Moses said to Aaron and to his sons, “Boil the flesh at the entrance of the tent of meeting, and there eat it and the bread that is in the basket of ordination, just as I commanded: ‘Aaron and his sons shall eat it.’",
+      "dynamic": "Then Moses said to Aaron and his sons, “Boil the meat at the entrance of the tent of meeting, and eat it there along with the bread in the basket of ordination, just as I commanded: ‘Aaron and his sons must eat it.’",
+      "exegetical_note": "VERIFIED MASADA DSS: MasLevᵇ (Mas1b, Masada VI) is strictly extant here at 8:31 (and again at 8:33–34)! Launches Pericope 4 (vv. 31–36), executing Exod 29:31–35: Aaron and his sons boil (Piel imperative בַּשְּׁלוּ, בָּשַׁל H1310) the remaining flesh of the ordination ram and eat it with the remaining unleavened loaves from סַל הַמִּלֻּאִים (‘the basket of ordination’) at פֶּתַח אֹהֶל מוֹעֵד (expanded by Swete LXX to ἐν τῇ αὐλῇ τῆς σκηνῆς τοῦ μαρτυρίου ἐν τόπῳ ἁγίῳ, harmonizing with Exod 29:31). NOTABLE TEXTUAL & VOCALIZATION CRUX: Unvocalized consonantal צויתי is pointed by MT as Piel active צִוֵּיתִי (‘as I commanded,’ Moses speaking with Yahweh’s delegated voice), whereas Swete LXX (ὃν τρόπον συντέτακταί μοι ‘as it was commanded to me’), Samaritan Pentateuch, and the identical form in v. 35 (צֻוֵּיתִי) point it as Pual passive ‘as I was commanded.’"
+    },
+    {
+      "verse": 32,
+      "pericope_id": "LEV-08-P4",
+      "is_poetry": false,
+      "analytical": "And what-remains of the flesh and of the bread with the fire you [pl.] shall burn.",
+      "literary": "And what remains of the flesh and the bread you shall burn with fire.",
+      "dynamic": "Burn in the fire whatever remains of the meat and the bread.",
+      "exegetical_note": "Concise 5-token disposal rule fulfilling Exod 29:34 verbatim (and matching Passover Exod 12:10 and the thanksgiving peace offering in Lev 7:15): any leftover meat or unleavened bread (Niphal participle הַנּוֹתָר, יָתַר H3498) must be incinerated by ordinary disposal fire (Qal yiqtol תִּשְׂרֹפוּ, שָׂרַף H8313; rendered passively κατακαυθήσεται in Swete LXX) so consecrated food never decays or becomes profaned. Note Mas1b is lacunose at v. 32 (extant at 8:31 and 8:33–34)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "LEV-08-P4",
+      "is_poetry": false,
+      "analytical": "And from [the] entrance of [the] tent of meeting you [pl.] shall not go out [for] seven days, until [the] day of [the] completion [filling] of [the] days of your [pl.] installation [ordination]; for seven days he shall fill your [pl.] hand [ordain you].",
+      "literary": "And you shall not go outside the entrance of the tent of meeting for seven days, until the days of your ordination are completed, for seven days are required to complete your ordination.",
+      "dynamic": "You must not leave the entrance of the tent of meeting for seven days, until the days of your ordination are complete, because your ordination will take seven days.",
+      "exegetical_note": "VERIFIED MASADA DSS: MasLevᵇ (Mas1b, Masada VI) resumes across 8:33–34! Harmonized with Exod 29:30, 35, uniting a striking triple Hebrew wordplay on the root מָלֵא (‘fill / complete’): Qal infinitive construct מְלֹאת (‘completion / filling,’ H4390), noun מִלֻּאֵיכֶם (‘your installation / ordination,’ H4394), and Piel yiqtol יְמַלֵּא אֶת־יֶדְכֶם (lit. ‘he [Yahweh / Moses, or impersonal] shall fill your hand’ = ‘ordain you,’ H4390 + H3027; Swete LXX τελειώσει τὰς χεῖρας ὑμῶν). The seven-day sanctuary seclusion mirrors the seven-day creation week (Gen 1–2), marking the rebirth of Israel’s mediatorial priesthood prior to the climactic eighth day of ch. 9."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "LEV-08-P4",
+      "is_poetry": false,
+      "analytical": "Just as has been done [he has done] on this day, YHWH has commanded to do, to make-atonement for you [pl.].",
+      "literary": "As has been done today, Yahweh has commanded to be done to make atonement for you.",
+      "dynamic": "What has been done today is what Yahweh has commanded to be done to make atonement for you.",
+      "exegetical_note": "OSHB OVERRIDE: עֲלֵיכֶם (עַל H5921, ‘for you / on your behalf’) prints ‘forasmuch as.’ VERIFIED MASADA DSS: MasLevᵇ (Mas1b, Masada VI) ends its Leviticus 8 coverage here (8:33–34, resuming at 9:1). Fourteenth of 16× H3068 tokens (צִוָּה יְהוָה). Impersonal/active 3ms Qal qatal עָשָׂה (‘has been done / he has done’) directs that the Day 1 sacrifices be repeated across the entire seven-day consecration cycle (Exod 29:35–37) לְכַפֵּר עֲלֵיכֶם (locked Piel כָּפַר H3722, ‘to make atonement for you’; Swete LXX ὥστε ἐξιλάσασθαι περὶ ὑμῶν)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "LEV-08-P4",
+      "is_poetry": false,
+      "analytical": "And [at the] entrance of [the] tent of meeting you [pl.] shall remain day and night [for] seven days, and you [pl.] shall keep [the] charge [watch] of YHWH, so that you [pl.] do not die; for thus I have been commanded.”",
+      "literary": "At the entrance of the tent of meeting you shall remain day and night for seven days, keeping the charge of Yahweh, so that you do not die; for so I have been commanded.”",
+      "dynamic": "You must stay at the entrance of the tent of meeting day and night for seven days and keep the charge of Yahweh, so that you will not die; for this is what I have been commanded.”",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Adverb כֵּן (H3651, ‘thus / so’) erroneously prints ‘forasmuch as.’ Fifteenth of 16× H3068 tokens (מִשְׁמֶרֶת יְהוָה). Unites cognate Priestly guard-duty idiom וּשְׁמַרְתֶּם אֶת־מִשְׁמֶרֶת יְהוָה (locked שָׁמַר H8104 + מִשְׁמֶרֶת H4931, ‘keep the charge / watch / duty of Yahweh,’ echoing Adam’s sanctuary-guarding call in Gen 2:15 and recurring in Num 1:53; 3:7–8; Swete LXX φυλάξεσθε τὰ φυλάγματα Κυρίου) with the solemn mortal warning וְלֹא תָמוּתוּ (‘so that you do not die,’ anticipating the sudden lethal judgment of 10:1–2!). Unmistakable Pual passive צֻוֵּיתִי (‘I have been commanded,’ צָוָה H6680; expanded by Swete LXX to ἐνετείλατό μοι Κύριος ὁ θεός ‘the Lord God commanded me’) closes Moses’s five-verse charge (vv. 31–35)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "LEV-08-P4",
+      "is_poetry": false,
+      "analytical": "And Aaron and his sons did all the words [things] that YHWH had commanded by [the] hand of Moses.",
+      "literary": "And Aaron and his sons did all the things that Yahweh commanded through Moses.",
+      "dynamic": "So Aaron and his sons carried out everything that Yahweh had commanded through Moses.",
+      "exegetical_note": "SEVENTH AND CLIMACTIC COMPLIANCE REFRAIN (sixteenth and final H3068 token in ch. 8: צִוָּה יְהוָה): Completes the sevenfold obedience arc begun by Moses in v. 4 (vv. 4, 9, 13, 17, 21, 29, 36) by shifting agency from Moses to the newly ordained priests themselves—singular Qal wayyiqtol וַיַּעַשׂ agreeing with first-named subject Aaron before compound אַהֲרֹן וּבָנָיו. Idiomatic agency phrase בְּיַד־מֹשֶׁה (lit. ‘by the hand of Moses’ = ‘through Moses’; Swete LXX τῷ Μωυσῇ) seals the seven-day ordination in flawless obedience, preparing the stage for the eighth-day inaugural liturgy and Yahweh’s fire from heaven in ch. 9."
+    }
+  ]
+}

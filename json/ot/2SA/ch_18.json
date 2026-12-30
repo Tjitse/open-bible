@@ -1,0 +1,311 @@
+{
+  "book_code": "2SA",
+  "book_name": "2 Samuel",
+  "chapter": 18,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2SA-18-P1",
+      "title": "The Battle in the Forest of Ephraim and the Death of Absalom",
+      "start_verse": 1,
+      "end_verse": 18
+    },
+    {
+      "id": "2SA-18-P2",
+      "title": "Ahimaaz and the Cushite Bring News to David",
+      "start_verse": 19,
+      "end_verse": 32
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2SA-18-P1",
+      "is_poetry": false,
+      "analytical": "And David mustered the people who [were] with him, and he appointed over them commanders of thousands and commanders of hundreds.",
+      "literary": "David reviewed the forces with him and placed commanders of thousands and commanders of hundreds over them.",
+      "dynamic": "David mustered the troops who were with him and appointed commanders of thousands and commanders of hundreds over them.",
+      "exegetical_note": "WLC paragraph start (first of 7 in ch. 18: vv. 1, 3, 4, 18, 19, 29, 32). Chapter overview and verified DSS bounds: 32 prose verses (note MT/WLC stops at 18:32 whereas English versions and Swete LXX place MT 19:1 as 18:33!), 589 WLC tokens, strictly 3× H3068 (vv. 19, 28, 31), 1× H430 (v. 28), 7 Masoretic Ketiv/Qere verses with 7 pairs (vv. 3, 8, 12, 13, 17, 18, 20), and 32/32 Swete LXX (Codex Vaticanus [B], kaige βγ section) aligned. STRICT QUMRAN BOUNDS: 4QSamᵃ (4Q51, DJD XVII) is extant in ch. 18 only at vv. 1–11 and 28–29 (no other Qumran Samuel scroll is extant anywhere in ch. 18, and no unverified verse-specific wording is claimed). LEXICAL NOTES: Preserves locked שַׂר (H8269, ‘commanders,’ 2×) and overrides OSHB gloss traps ‘kinsman’ on הָעָם and ‘forasmuch as’ on עֲלֵיהֶם."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2SA-18-P1",
+      "is_poetry": false,
+      "analytical": "And David sent-forth the people: the third under [the] hand of Joab, and the third under [the] hand of Abishai son of Zeruiah, brother of Joab, and the third under [the] hand of Ittai the Gittite. And the king said to the people, “Going-out, I also will surely go-out with you [pl.].”",
+      "literary": "And David sent out the troops: one third under the command of Joab, one third under the command of Abishai son of Zeruiah, Joab’s brother, and one third under the command of Ittai the Gittite. And the king said to the people, “I myself will surely march out with you.”",
+      "dynamic": "David divided his army into three divisions and sent them out: one third under the command of Joab, one third under Joab’s brother Abishai son of Zeruiah, and one third under Ittai the Gittite. The king told the troops, “I myself will certainly march out into battle with you.”",
+      "exegetical_note": "Classic three-column Israelite tactical formation (cf. Judg 7:16; 1 Sam 11:11), entrusted to David’s veteran commanders—including the Philistine exile Ittai the Gittite (15:19–22). Emphatic Qal infinitive absolute + yiqtol יָצֹא אֵצֵא (‘going out, I will surely go out’) paired with גַּם־אֲנִי (‘I also’). KAIGE RECENSION MARKER: Swete LXX (Codex Vaticanus [B]) renders גַּם־אֲנִי with its signature kaige phrase καί γε ἐγώ (and reads Δαυεὶδ for MT הַמֶּלֶךְ). Overrides OSHB gloss traps on הָעָם (2×), יוֹאָב (2×), and אֲבִישַׁי. 4QSamᵃ (4Q51) is extant in vv. 1–11."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2SA-18-P1",
+      "is_poetry": false,
+      "analytical": "But the people said, “You shall not go-out! For if fleeing we flee, they will not set [their] heart [mind] upon us; and if half of us die, they will not set [their] heart upon us—for now [you are] like ten thousand of us! And now [it is] good that you be for us from [the] city to help.”",
+      "literary": "But the people protested, “You must not go out! If we flee, they will give us no thought; even if half of us fall, they will pay us no heed. For now you equal ten thousand of us—better that you remain ready to send us aid from the city.”",
+      "dynamic": "But the soldiers protested, “You must not go out with us! If we are forced to flee, they will not care about us, and even if half of us are killed, they will not care—for you alone are worth ten thousand of us. So it is much better for you to stay in the city and send us support from there.”",
+      "exegetical_note": "WLC paragraph start (second of 7 in ch. 18: vv. 1, 3, 4, 18, 19, 29, 32). MASORETIC KETIV/QERE (pair 1 of 7 in ch. 18): Ketiv לעזיר (Hiphil infinitive construct לַעְזִיר / לְהַעְזִיר ‘to bring help’) vs Qere לַעְזוֹר (Qal infinitive construct of עָזַר H5826, ‘to help’; Swete LXX [B] βοήθεια τοῦ βοηθεῖν). Primary tiers follow Qere. NOTABLE TEXTUAL VARIANT (עַתָּה vs אַתָּה): MT reads כִּי־עַתָּה כָמֹנוּ עֲשָׂרָה אֲלָפִים (‘for now [you are] like ten thousand of us’), whereas Swete LXX (B) reads ὅτι σὺ ὡς ἡμεῖς δέκα χιλιάδες (‘for you are like ten thousand of us,’ reflecting Hebrew אַתָּה ‘you’ instead of MT עַתָּה ‘now,’ also found in several medieval Hebrew manuscripts and ancient versions). Primary tiers faithfully honor MT while preserving the clear sense. Notice the poignant irony: unlike 11:1 (when David stayed back in Jerusalem selfishly), here his loyal troops insist he remain in Mahanaim because his life alone is the target of the war (17:2–3). Overrides OSHB gloss ‘kinsman’ on הָעָם. 4QSamᵃ (4Q51) is extant in vv. 1–11."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2SA-18-P1",
+      "is_poetry": false,
+      "analytical": "And the king said to them, “Whatever is-good [pleasing] in your [pl.] eyes I will do.” So the king stood at [the] side [hand] of the gate, and all the people went-out by hundreds and by thousands.",
+      "literary": "The king said to them, “Whatever seems best to you I will do.” So the king stood beside the gate while all the troops marched out by hundreds and by thousands.",
+      "dynamic": "The king replied, “I will do whatever seems best to you.” So the king stood beside the city gate while all the troops marched out in units of hundreds and thousands.",
+      "exegetical_note": "WLC paragraph start (third of 7 in ch. 18: vv. 1, 3, 4, 18, 19, 29, 32). CRITICAL OSHB TAG ERROR CATCH: Token יָצְאוּ (‘went out / marched out,’ clearly Qal qatal 3cp of יָצָא H3318, confirmed by Swete LXX [B] ἐξεπορεύετο) is erroneously tagged H3381 (יָרַד ‘come/go down’) in OSHB data! Also overrides OSHB gloss traps ‘spring’ on בְּעֵינֵיכֶם (H5869) and ‘kinsman’ on הָעָם. Spatial idiom אֶל־יַד הַשַּׁעַר (‘at the hand/side of the gate’) places David in full view and earshot of the entire departing army right before v. 5. 4QSamᵃ (4Q51) is extant in vv. 1–11."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2SA-18-P1",
+      "is_poetry": false,
+      "analytical": "And the king commanded Joab and Abishai and Ittai, saying, “[Deal] gently for me with the young-man, with Absalom.” And all the people heard when the king commanded all the commanders concerning [the] matter of Absalom.",
+      "literary": "The king gave this charge to Joab, Abishai, and Ittai: “For my sake, deal gently with the young man Absalom.” And all the troops heard the king issuing that order to every commander concerning Absalom.",
+      "dynamic": "The king gave strict orders to Joab, Abishai, and Ittai: “For my sake, deal gently with the young man Absalom.” All the troops heard the king give this command to all the commanders regarding Absalom.",
+      "exegetical_note": "Heart-wrenching paternal plea: adverbial לְאַט־לִי (אַט H328, ‘gently for my sake’; Swete LXX [B] Φείσασθέ μου ‘Spare for me’) combined with the affectionate noun הַנַּעַר (‘the lad / young man,’ H5288—used four times across ch. 18 [vv. 5, 12, 29, 32] even though Absalom is a grown man leading an armed rebellion!). Crucially, ‘all the people heard’ the royal command, setting up the unnamed soldier’s refusal in v. 12 and exposing Joab’s brazen insubordination in v. 14. Preserves locked שַׂר (H8269, ‘commanders’) and דָּבָר (H1697, ‘matter’), overriding OSHB glosses on יוֹאָב, אֲבִישַׁי, אַבְשָׁלוֹם (2×), הָעָם, and עַל. 4QSamᵃ (4Q51) is extant in vv. 1–11."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2SA-18-P1",
+      "is_poetry": false,
+      "analytical": "So the people went-out [into] the open-field to meet Israel, and the battle took-place in [the] forest of Ephraim.",
+      "literary": "So the troops went out into the field against Israel, and the battle was fought in the forest of Ephraim.",
+      "dynamic": "The army marched out into the open country to meet Israel’s forces, and the battle was fought in the forest of Ephraim.",
+      "exegetical_note": "CRITICAL OSHB HOMOGRAPH OVERRIDE: Token בְּיַעַר (H3293) is יַעַר I (‘forest / wooded thicket,’ matching Swete LXX [B] ἐν τῷ δρυμῷ), strictly overriding automated OSHB gloss ‘honeycomb’ from homograph יַעַר II (also in vv. 8, 17)! The ‘forest of Ephraim’ lay east of the Jordan in forested Gilead near Mahanaim (17:24–26), likely named for Ephraimite links or pasturelands across the river (cf. Judg 12:1–6). Note Swete LXX (B) harmonizes הַשָּׂדֶה (‘the field’) to εἰς τὸν δρυμόν (‘into the forest’). Overrides OSHB gloss ‘kinsman’ on הָעָם. 4QSamᵃ (4Q51) is extant in vv. 1–11."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2SA-18-P1",
+      "is_poetry": false,
+      "analytical": "And [the] people of Israel were struck-down [defeated] there before [the] servants of David, and the slaughter there on that day was great—twenty thousand!",
+      "literary": "There the forces of Israel fell before David’s servants, and the carnage that day was staggering: twenty thousand men.",
+      "dynamic": "There the forces of Israel were routed by David’s men, and the slaughter that day was devastating—twenty thousand men fell.",
+      "exegetical_note": "Niphal wayyiqtol וַיִּנָּגְפוּ (נָגַף H5062, ‘were struck down / defeated’) pairs with מַגֵּפָה (H4046, ‘slaughter / heavy defeat’—ironically fulfilling the exact term Hushai had invoked to frighten Absalom in 17:9!). Note MT omits ‘men’ after ‘twenty thousand’ (supplied cleanly by Swete LXX [B] εἴκοσι χιλιάδες ἀνδρῶν and rendered transparently in OLV/ODV). Overrides OSHB gloss ‘kinsman’ on עַם. 4QSamᵃ (4Q51) is extant in vv. 1–11."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2SA-18-P1",
+      "is_poetry": false,
+      "analytical": "And the battle there became scattered [spread-out] over [the] face of all the land; and the forest multiplied to devour among the people more than [those] whom the sword devoured on that day.",
+      "literary": "The fighting spilled across the entire countryside, and that day the forest devoured more of the troops than the sword.",
+      "dynamic": "The fighting spilled out across the whole countryside, and that day the forest claimed more lives than the sword.",
+      "exegetical_note": "MASORETIC KETIV/QERE (pair 2 of 7 in ch. 18): Ketiv נפצית (defective/variant orthography) vs Qere נָפֹצֶת (Niphal feminine singular participle of פּוּץ H6327, ‘spread out / scattered,’ agreeing with feminine הַמִּלְחָמָה ‘the battle’; confirmed by Swete LXX [B] διεσπαρμένος). Primary tiers follow Qere. Striking personification: הַיַּעַר (יַעַר I ‘the forest,’ overriding OSHB homograph gloss ‘honeycomb’!) ‘devoured’ (אֵכֹל / אָכְלָה, H398) more fleeing rebels through ravines, pits, cliffs, and dense thickets than the sword—ominously foreshadowing how a single forest tree will capture Absalom in the very next verse! Preserves locked אֶרֶץ (H776) and overrides OSHB glosses on עַל and בָּעָם. 4QSamᵃ (4Q51) is extant in vv. 1–11."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2SA-18-P1",
+      "is_poetry": false,
+      "analytical": "And Absalom happened-to-meet before [the] servants of David; and Absalom [was] riding upon the mule, and the mule came under [the] interwoven-boughs of the great terebinth, and his head caught-fast in the terebinth, and he was set [left suspended] between the heavens and between the earth, while the mule that [was] beneath him passed-on.",
+      "literary": "Now Absalom chanced to meet the servants of David. Absalom was riding on his mule, and the mule went under the thick branches of a great terebinth, and his head caught fast in the terebinth, so that he was left suspended between heaven and earth while the mule that was beneath him went on.",
+      "dynamic": "Absalom happened to run straight into David’s men. He was riding his mule, and as the mule passed beneath the dense branches of a massive terebinth tree, his head became wedged fast in the boughs. He was left dangling between sky and earth while the mule kept running out from under him.",
+      "exegetical_note": "ICONIC NARRATIVE CLIMAX: Notice MT explicitly states וַיֶּחֱזַק רֹאשׁוֹ בָאֵלָה (‘his head caught fast in the terebinth,’ הָאֵלָה H424—rendered δρυός ‘oak’ in Swete LXX [B]—and never explicitly mentions hair, though readers naturally recall the heavy locks of 14:26!). Rare construct שׂוֹבֶךְ (H7730, hapax ‘interwoven network of boughs’) trapped him so tightly that Hophal wayyiqtol וַיֻּתַּן (נָתַן H5414, ‘he was set/left suspended’; Swete LXX [B] ἐκρεμάσθη ‘he was hung’ may reflect an alternative reading וַיִּתָּל from תָּלָה, echoing v. 10 תָּלוּי!) left him hanging helplessly בֵּין הַשָּׁמַיִם וּבֵין הָאָרֶץ (‘between the heavens and the earth,’ locked cosmic merism H8064 + H776)—symbolic exile from both realms! Note royal mule הַפֶּרֶד (H6505, cf. 13:29; 1 Kgs 1:33). Overrides OSHB glosses on אַבְשָׁלוֹם (2×), עַל, and רֹאשׁוֹ (‘Rôsh’). 4QSamᵃ (4Q51) is extant in vv. 1–11."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2SA-18-P1",
+      "is_poetry": false,
+      "analytical": "And a certain [one] man saw [it] and told Joab, and he said, “Behold, I saw Absalom hanging in the terebinth.”",
+      "literary": "A soldier saw this and reported to Joab, “Just now I saw Absalom hanging in a terebinth.”",
+      "dynamic": "One of the soldiers saw this and reported to Joab, “Look, I just saw Absalom hanging in a terebinth tree!”",
+      "exegetical_note": "Qal passive participle תָּלוּי (תָּלָה H8518, ‘hanging / suspended’; Swete LXX [B] κρεμάμενον) evokes both physical vulnerability and the Deuteronomic stigma of one hung on a tree (Deut 21:23). Strictly overrides OSHB glosses on לְיוֹאָב and אַבְשָׁלֹם. 4QSamᵃ (4Q51) is extant in vv. 1–11."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2SA-18-P1",
+      "is_poetry": false,
+      "analytical": "And Joab said to the man who [was] telling him, “And behold, you saw [him]—then why did you not strike him down there to the ground? And upon me [it would have been] to give to you ten [shekels of] silver and one belt!”",
+      "literary": "Joab demanded of the man who brought the word, “You saw him? Why did you not strike him down to the earth right there? I would have paid you myself ten shekels of silver and a belt.”",
+      "dynamic": "Joab demanded of the man who brought the report, “You saw him? Then why did you not strike him down to the ground right there? I would have rewarded you with ten pieces of silver and a warrior’s belt!”",
+      "exegetical_note": "Joab’s incredulous rebuke וְעָלַי לָתֶת לְךָ (‘and it would have been my obligation to give you,’ overriding OSHB gloss ‘forasmuch as’ on עָלַי!) offers both cash (ten shekels of silver, כֶסֶף) and an honorific military belt/sash (חֲגֹרָה H2290, Swete LXX [B] παραζώνην, cf. 1 Sam 18:4). Directional אָרְצָה (‘to the ground,’ locked אֶרֶץ H776) denotes felling him dead on the spot. Overrides OSHB gloss on יוֹאָב. 4QSamᵃ (4Q51) is extant in vv. 1–11."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2SA-18-P1",
+      "is_poetry": false,
+      "analytical": "And the man said to Joab, “Even-if I myself [were] weighing upon my palms a thousand [shekels of] silver, I would not stretch-out my hand against [the] son of the king! For in our ears the king commanded you and Abishai and Ittai, saying, ‘Guard, whoever [you be], the young-man, Absalom!’",
+      "literary": "The man answered Joab, “Even if a thousand shekels of silver were weighed into my palms, I would not lift my hand against the king’s son. With our own ears we heard the king command you, Abishai, and Ittai, ‘Guard the young man Absalom, whoever you be.’",
+      "dynamic": "But the soldier answered Joab, “Even if a thousand pieces of silver were weighed out right into my hands, I would never raise my hand against the king’s son! With our own ears we heard the king order you, Abishai, and Ittai, ‘Protect the young man Absalom, every one of you.’",
+      "exegetical_note": "MASORETIC KETIV/QERE (pair 3 of 7 in ch. 18): Crucial particle reversal! Ketiv ולא (‘and not,’ H3808) vs Qere וְלוּא (‘even if / though,’ conditional particle לוּא H3863; cf. Swete LXX [B] Καὶ ἐγώ εἰμι ἵστημι). Primary tiers strictly follow Qere! Notice also the subtle crux in the quoted order שִׁמְרוּ־מִי בַּנַּעַר בְּאַבְשָׁלוֹם: MT reads interrogative/indefinite מִי (‘Guard [locked שָׁמַר H8104], whoever [you be], the young man Absalom!’), whereas Swete LXX (B) reads Φυλάξατέ μοι (‘Guard for me,’ reflecting Hebrew לִי as in v. 5). The unnamed soldier’s speech continues into v. 13. Overrides OSHB glosses on יוֹאָב, עַל, אֲבִישַׁי, and בְּאַבְשָׁלוֹם."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2SA-18-P1",
+      "is_poetry": false,
+      "analytical": "Otherwise, I would have dealt treacherously against my own life [soul]—and no matter [word] is hidden from the king—and you yourself would stand aloof [opposite]!”",
+      "literary": "Had I acted falsely against my own life—for no deed stays hidden from the king—you yourself would have stood apart from me.”",
+      "dynamic": "Besides, if I had risked my own life by acting treacherously—and nothing ever stays hidden from the king—you yourself would have stood back and abandoned me!”",
+      "exegetical_note": "MASORETIC KETIV/QERE (pair 4 of 7 in ch. 18): Ketiv בנפשו (‘against his [Absalom’s] life,’ matching Swete LXX [B] ἐν τῇ ψυχῇ αὐτοῦ) vs Qere בְנַפְשִׁי (‘against my own life,’ locked נֶפֶשׁ H5315—i.e., ‘at the peril of my own life,’ knowing how David executes killers of royal figures, cf. 1:15; 4:10–12!). Primary tiers strictly follow Masoretic Qere while noting Ketiv and Swete LXX transparently. Shrewd closing jibe וְאַתָּה תִּתְיַצֵּב מִנֶּגֶד (‘and you yourself would stand opposite / aloof’) shows the rank-and-file soldier sees right through Joab’s ruthless pragmatism! Strictly overrides OSHB gloss ‘desire’ on conjunction אוֹ (H176, ‘or / otherwise’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2SA-18-P1",
+      "is_poetry": false,
+      "analytical": "And Joab said, “Not thus will I linger [wait] before you!” And he took three rods [darts] in his hand [palm] and thrust them into [the] heart of Absalom while he [was] still alive in [the] heart [midst] of the terebinth.",
+      "literary": "Joab snapped, “I will not linger here with you like this!” Grasping three javelins in his hand, he drove them into Absalom’s heart while he was still alive in the heart of the terebinth.",
+      "dynamic": "Joab snapped, “I am not going to waste time standing here with you!” He grabbed three javelins in his hand and drove them straight into Absalom’s heart while he was still alive in the thick of the terebinth tree.",
+      "exegetical_note": "STUNNING HEBREW WORDPLAY ON לֵב (‘HEART’): Joab drives three pointed shafts (שְׁלֹשָׁה שְׁבָטִים, locked שֵׁבֶט H7626 ‘rods/shafts/javelins’; Swete LXX [B] τρία βέλη ‘three darts’) directly בְּלֵב אַבְשָׁלוֹם (‘into the heart of Absalom’) while he still hung alive בְּלֵב הָאֵלָה (‘in the heart [midst] of the terebinth’)! Note also the verb וַיִּתְקָעֵם (תָּקַע H8628, ‘thrust/drove them’), which recurs two verses later in v. 16 for Joab ‘blowing’ (וַיִּתְקַע) the shofar! Opening cohortative לֹא־כֵן אֹחִילָה (יָחַל H3176, ‘I will not wait/linger thus’; note Swete [B] expands with a doublet Τοῦτο ἐγὼ ἄρξομαι· οὐχ οὕτως μενῶ) shows Joab’s icy impatience. Strictly overrides OSHB gloss traps on יוֹאָב, כֵּן (‘forasmuch as’), אַבְשָׁלוֹם, and חַי (‘kinsfolk’ → locked H2416 ‘alive’!)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2SA-18-P1",
+      "is_poetry": false,
+      "analytical": "And ten young-men, armor-bearers [bearers of the weapons] of Joab, surrounded [him] and struck Absalom and put him to death.",
+      "literary": "And ten young men, Joab’s armor-bearers, surrounded Absalom and struck him and killed him.",
+      "dynamic": "Then ten young men who carried Joab’s armor closed in around Absalom, struck him down, and finished him off.",
+      "exegetical_note": "Joab’s ten personal armor-bearers (נֹשְׂאֵי כְּלֵי יוֹאָב) close in to make Absalom’s death swift and shared—implicating Joab’s whole guard unit so no single subordinate can be singled out as David had feared in v. 13. Overrides OSHB glosses on יוֹאָב and אַבְשָׁלוֹם."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2SA-18-P1",
+      "is_poetry": false,
+      "analytical": "Then Joab blew on the ram’s-horn [shofar], and the people turned-back from pursuing after Israel; for Joab held-back the people.",
+      "literary": "Then Joab blew the ram’s horn, and the troops turned back from pursuing Israel, for Joab restrained the troops.",
+      "dynamic": "Then Joab sounded the ram’s horn, and the troops broke off their pursuit of Israel, because Joab held them back.",
+      "exegetical_note": "KAIGE RECENSION MARKER: Swete LXX (Codex Vaticanus [B]) translates locked historical glossary lemma שׁוֹפָר (H7782, ‘ram’s horn / shofar’) with its distinctive kaige rendering ἐν κερατίνῃ (contrast σάλπιγξ in Old Greek chs. 1–10!). Joab’s cool political discipline mirrors 2:28 and 20:22: once the rebel figurehead is dead, Joab halts civil bloodshed immediately to preserve national unity under David. Overrides OSHB glosses on יוֹאָב (2×) and הָעָם (2×)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2SA-18-P1",
+      "is_poetry": false,
+      "analytical": "And they took Absalom and cast him in the forest into the great pit, and they raised-up over him an exceedingly great heap of stones; and all Israel fled, each man to his tents.",
+      "literary": "They took Absalom, hurled him into a deep pit in the forest, and piled an immense cairn of stones above him; and all Israel fled, each man to his own dwelling.",
+      "dynamic": "They took Absalom’s body, threw it into a deep pit in the forest, and piled a massive cairn of stones over him. Meanwhile, all the Israelites fled to their own homes.",
+      "exegetical_note": "MASORETIC KETIV/QERE (pair 5 of 7 in ch. 18): Ketiv לאהלו (singular ‘to his tent,’ matching Swete LXX [B] εἰς τὸ σκήνωμα αὐτοῦ) vs Qere לְאֹהָלָיו (plural ‘to his tents’—classic Israelite idiom for dispersing home after war or assembly, cf. 19:9; 20:1, 22; 1 Kgs 12:16). Primary tiers follow Qere (OAV ‘tents,’ OLV/ODV idiomatic ‘home[s]’). A towering cairn of stones (גַּל־אֲבָנִים גָּדוֹל מְאֹד) marks an accursed traitor’s grave (echoing Achan in Josh 7:26 and the king of Ai in Josh 8:29)—a devastating contrast to the royal monument in v. 18! Note Hiphil verb וַיַּצִּבוּ (‘raised up,’ נָצַב H5324) intentionally links this shameful stone pile to Absalom’s self-erected pillar (וַיַּצֶּב, v. 18). Strictly overrides OSHB glosses on אַבְשָׁלוֹם, בַיַּעַר (‘honeycomb’ → in the forest, H3293), and עָלָיו."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2SA-18-P1",
+      "is_poetry": false,
+      "analytical": "Now Absalom had taken and set-up for himself in his lifetime the pillar [standing-stone] which [is] in [the] Valley of the King; for he said, “There is not to me a son in-order to cause-remembrance of my name.” So he called the pillar after his own name, and it is called [the] Hand [Monument] of Absalom until this day.",
+      "literary": "During his lifetime, Absalom had raised for himself the pillar that stands in the King’s Valley, saying, “I have no son to preserve the memory of my name.” He named that pillar after himself, and to this day it bears the name Absalom’s Monument.",
+      "dynamic": "During his lifetime, Absalom had erected a memorial pillar for himself in the King’s Valley, because he said, “I have no son to carry on the memory of my name.” So he named the pillar after himself, and to this day it is called Absalom’s Monument.",
+      "exegetical_note": "WLC paragraph start (fourth of 7 in ch. 18: vv. 1, 3, 4, 18, 19, 29, 32). MASORETIC KETIV/QERE (pair 6 of 7 in ch. 18): Ketiv בחיו (defective orthography) vs Qere בְחַיָּיו (‘in his lifetime,’ locked חַי H2416, overriding OSHB homograph gloss ‘kinsfolk’!). Primary tiers follow Qere. LOCKED GLOSSARY LEMMA: Token מַצֶּבֶת (H4678, cognate of locked מַצֵּבָה H4676) is rendered ‘pillar [standing-stone]’ (OAV), ‘pillar’ (OLV), and ‘memorial pillar’ (ODV), paired with יַד אַבְשָׁלֹם (‘Hand/Monument of Absalom,’ יָד H3027 ‘hand / memorial stele,’ cf. 1 Sam 15:12; Isa 56:5; Swete LXX [B] Χεὶρ Ἀβεσσαλώμ). Bitter narrator’s irony: though Absalom once had three sons (14:27)—presumably all deceased young—he built a grand stele in the King’s Valley (עֵמֶק־הַמֶּלֶךְ, near Jerusalem, cf. Gen 14:17) to immortalize his name, yet ended up buried anonymously under a heap of stones in a forest pit (v. 17)! Overrides OSHB glosses on אַבְשָׁלוֹם (2×) and עַל."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2SA-18-P2",
+      "is_poetry": false,
+      "analytical": "Then Ahimaaz son of Zadok said, “Let me run, please, and let me bear-good-tidings to the king, that YHWH has judged [vindicated] him from [the] hand of his enemies.”",
+      "literary": "Then Ahimaaz son of Zadok said, “Let me run and carry the good news to the king that Yahweh has vindicated him from the hand of his enemies.”",
+      "dynamic": "Then Ahimaaz son of Zadok asked Joab, “Please let me run and bring the king the good news that Yahweh has vindicated him and rescued him from his enemies!”",
+      "exegetical_note": "WLC paragraph start (fifth of 7 in ch. 18: vv. 1, 3, 4, 18, 19, 29, 32). DIVINE NAME LOCK: 1× H3068 (יְהוָה → YHWH in OAV, Yahweh in OLV/ODV). Piel cohortative וַאֲבַשְּׂרָה (בָּשַׂר H1319, ‘bear glad tidings’; Swete LXX [B] εὐαγγελιῶ, the Greek root of ‘gospel’) introduces the bittersweet leitmotif of ‘good tidings’ dominating vv. 19–31! Preserves locked שָׁפַט (H8199, שְׁפָטוֹ ‘judged / vindicated him’). Overrides OSHB glosses on אֲחִימַעַץ and צָדוֹק."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2SA-18-P2",
+      "is_poetry": false,
+      "analytical": "And Joab said to him, “Not a man of good-tidings [are] you this day, but you shall bear-good-tidings on another day; and this day you shall not bear-good-tidings, because [the] son of the king is dead.”",
+      "literary": "Joab answered him, “Today you are not the man for good tidings. Carry news some other day—but not today, for the king’s son is dead.”",
+      "dynamic": "Joab answered him, “You will not be the bearer of good news today. You may carry news some other day, but not today, because the king’s son is dead.”",
+      "exegetical_note": "MASORETIC KETIV/QERE (pair 7 of 7 in ch. 18): Ketiv על (bare preposition כִּי־עַל) vs Qere עַל כֵּן (complete causal conjunction כִּי־עַל כֵּן ‘because / for this reason,’ matching Swete LXX [B] οὗ εἵνεκεν). Primary tiers strictly follow Qere. Joab—knowing well how David reacted to messengers of royal deaths (1:15; 4:10–12) and protective of the high priest’s young son—refuses to let Ahimaaz carry news that will break David’s heart rather than bring joy (בְּשֹׂרָה H1309, ‘good tidings’). Overrides OSHB glosses on יוֹאָב and עַל/כֵּן (‘forasmuch as’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2SA-18-P2",
+      "is_poetry": false,
+      "analytical": "Then Joab said to the Cushite, “Go, report to the king what you have seen.” And [the] Cushite bowed-down to Joab and ran.",
+      "literary": "Then Joab said to the Cushite, “Go, tell the king what you have seen.” The Cushite bowed before Joab and ran.",
+      "dynamic": "Then Joab ordered a Cushite soldier, “Go and report to the king what you have seen.” The Cushite bowed to Joab and set off running.",
+      "exegetical_note": "Joab selects an unnamed Cushite (Nubian/Ethiopian, הַכּוּשִׁי H3569; Swete LXX [B] transliterates τῷ Χουσεί—distinct from Hushai the Arkite!) soldier rather than the priest’s son Ahimaaz, and significantly uses the neutral verb הַגֵּד (‘report/tell,’ H5046) instead of בָּשַׂר (‘bear glad tidings’). Notice the second mention כוּשִׁי lacks the definite article in MT. Overrides OSHB gloss on יוֹאָב (2×)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2SA-18-P2",
+      "is_poetry": false,
+      "analytical": "Yet Ahimaaz son of Zadok added again and said to Joab, “And come what may, let me run, please—I also—after the Cushite!” And Joab said, “Why [is] this [that] you [are] running, my son, when for you there is no good-tidings [reward] coming [finding]?”",
+      "literary": "Ahimaaz son of Zadok persisted, pleading with Joab, “Whatever happens, let me run after the Cushite too!” Joab replied, “Why run, my son? No reward awaits you for these tidings.”",
+      "dynamic": "Yet Ahimaaz son of Zadok persisted and begged Joab, “Come what may, please let me run after the Cushite too!” Joab asked, “Why do you want to run, my son? There is no reward waiting for you for this news.”",
+      "exegetical_note": "KAIGE RECENSION MARKER: Swete LXX (Codex Vaticanus [B]) renders גַם־אָנִי (‘I also’) with signature kaige καί γε ἐγώ. Subtle final clause וּלְכָה אֵין־בְּשׂוֹרָה מֹצֵאת: Hebrew וּלְכָה is plene spelling of וּלְךָ (‘and for you’; note Swete LXX [B] misread it as imperative δεῦρο ‘Come!’), while בְּשׂוֹרָה (H1309) carries its well-attested secondary sense ‘messenger’s reward for good tidings’ (cf. 4:10; BDB H1309; Swete εὐαγγελία εἰς ὠφελίαν ‘news to your benefit’). Joab’s affectionate ‘my son’ (בְּנִי) reveals unexpected paternal tenderness toward Ahimaaz right after killing David’s own son! Overrides OSHB glosses on אֲחִימַעַץ, צָדוֹק, and יוֹאָב (2×)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2SA-18-P2",
+      "is_poetry": false,
+      "analytical": "“And come what may, I will run!” So he said to him, “Run!” And Ahimaaz ran [by the] way of the plain [Jordan valley] and outran [passed] the Cushite.",
+      "literary": "“Come what may,” he said, “I will run.” So Joab said to him, “Run.” Then Ahimaaz ran by the way of the plain and outran the Cushite.",
+      "dynamic": "“No matter what happens, I want to run,” he insisted. So Joab told him, “Then run.” Ahimaaz took the road through the Jordan plain and overtook the Cushite.",
+      "exegetical_note": "MT jumps straight into Ahimaaz’s determined reply וִיהִי־מָה אָרוּץ (‘Come what may, I will run!’) without repeating ‘and he said’ (supplied by Swete LXX [B] καὶ εἶπεν). Geographical phrase דֶּרֶךְ הַכִּכָּר (‘the way of the plain/circle,’ H3603—the level Jordan valley floor, cf. Gen 13:10; transliterated τοῦ Κεχάρ in Swete LXX [B]) explains how Ahimaaz outdistanced the Cushite, who had taken the shorter but rugged hill-country track from the forest of Ephraim to Mahanaim! Overrides OSHB gloss on אֲחִימַעַץ."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "2SA-18-P2",
+      "is_poetry": false,
+      "analytical": "Now David [was] sitting between the two gates; and the watchman went to [the] roof of the gate, to the wall, and lifted his eyes and looked, and behold, a man [was] running alone.",
+      "literary": "Meanwhile, David sat between the two gates. Up on the roof of the gatehouse along the wall, the watchman lifted his gaze and saw a single man running.",
+      "dynamic": "Meanwhile, David was sitting between the inner and outer city gates. The watchman climbed up to the roof of the gatehouse along the wall, looked out, and spotted a lone man running toward them.",
+      "exegetical_note": "Masterpiece of mounting dramatic suspense (vv. 24–32): David waits tensely inside the chambered double-gate complex of Mahanaim (בֵּין־שְׁנֵי הַשְּׁעָרִים, standard Iron Age fortified four- or six-chambered city gate), while the lookout (הַצֹּפֶה H6822) climbs to the upper parapet above the gatehouse. Overrides OSHB gloss trap ‘spring’ on עֵינָיו (H5869)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "2SA-18-P2",
+      "is_poetry": false,
+      "analytical": "And the watchman called-out and reported to the king. And the king said, “If [he is] alone, good-tidings [are] in his mouth.” And he kept coming [walking, going] and drawing-near.",
+      "literary": "The watchman called out and told the king. And the king said, “If he is alone, there is good news in his mouth.” And he came steadily nearer.",
+      "dynamic": "The watchman called down to report this to the king, and the king remarked, “If he is alone, he is bringing good news.” As the runner drew closer and closer,",
+      "exegetical_note": "David’s seasoned military deduction: a rout produces crowds of panicked stragglers, whereas a single sprinting runner signals an official dispatch of victory (בְּשׂוֹרָה בְּפִיו ‘good tidings in his mouth’). Idiomatic progressive sequence וַיֵּלֶךְ הָלוֹךְ וְקָרֵב (wayyiqtol + infinitive absolute + adjective, ‘came continually nearer’) slows narrative time to heighten dread."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "2SA-18-P2",
+      "is_poetry": false,
+      "analytical": "Then the watchman saw another man running, and the watchman called to the gatekeeper and said, “Behold, a man [is] running alone!” And the king said, “This-one also [is] bearing-good-tidings.”",
+      "literary": "the watchman sighted a second runner and called down to the gatekeeper, “Another man is running alone!” “He too brings good tidings,” the king remarked.",
+      "dynamic": "the watchman spotted a second runner. He called down to the gatekeeper, “Look, there is another man running by himself!” The king said, “He must be bringing good news too.”",
+      "exegetical_note": "KAIGE RECENSION MARKER: Swete LXX (Codex Vaticanus [B]) renders גַּם־זֶה (‘this one also’) with signature kaige Καί γε οὗτος εὐαγγελιζόμενος. Note MT הַשֹּׁעֵר (‘the gatekeeper,’ H7778, relaying the lookout’s cry from the parapet down to the king inside the gatehouse), whereas Swete LXX (B) reads πρὸς τῇ πύλῃ (‘toward the gate,’ reflecting consonantal הַשַּׁעַר)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "2SA-18-P2",
+      "is_poetry": false,
+      "analytical": "And the watchman said, “I [am] seeing the running [stride] of the first like [the] running of Ahimaaz son of Zadok.” And the king said, “A good man [is] this, and with good tidings he comes.”",
+      "literary": "The watchman observed, “The stride of the first runner looks like the stride of Ahimaaz son of Zadok.” “He is a good man,” said the king, “and good tidings come with him.”",
+      "dynamic": "Then the watchman called out, “The first man runs just like Ahimaaz son of Zadok!” “He is a good man,” the king said. “He must be bringing good news.”",
+      "exegetical_note": "KAIGE RECENSION MARKER: Swete LXX (Codex Vaticanus [B]) inserts signature kaige καί γε into the second clause (καί γε εἰς εὐαγγελίαν ἀγαθὴν ἐλεύσεται) against bare MT וְאֶל. David’s hopeful play on locked טוֹב (H2896, ‘good man … good news’) intensifies the tragedy—for the very ‘goodness’ of Ahimaaz will render him unable to deliver the fatal truth to his grieving king (v. 29)! Overrides OSHB glosses on אֲחִימַעַץ and צָדוֹק."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "2SA-18-P2",
+      "is_poetry": false,
+      "analytical": "And Ahimaaz called-out and said to the king, “Peace [All is well]!” And he bowed-down to the king with his face [nostrils] to the ground, and he said, “Blessed [be] YHWH your God, who has shut-up [delivered-over] the men who lifted-up their hand against my lord the king!”",
+      "literary": "Then Ahimaaz cried out and said to the king, “All is well!” And he bowed before the king with his face to the earth and said, “Blessed be Yahweh your God, who has delivered up the men who raised their hand against my lord the king.”",
+      "dynamic": "Ahimaaz called out to the king, “All is well!” Throwing himself face down on the ground before the king, he said, “Praise be to Yahweh your God, who has handed over the men who raised their hand in rebellion against my lord the king!”",
+      "exegetical_note": "DIVINE NAME & H430 LOCK: 1× H3068 + 1× H430 (יְהוָה אֱלֹהֶיךָ → ‘YHWH your God’ in OAV, ‘Yahweh your God’ in OLV/ODV; sole H430 in ch. 18, overriding OSHB gloss ‘rulers; judges’). Ahimaaz leads with a single breathless word, locked שָׁלוֹם (H7965, ‘Peace / All is well!’; Swete LXX [B] Εἰρήνη), and Piel qatal סִגַּר (סָגַר H5462, ‘shut up / delivered over’) paired with locked בָּרַךְ (H1288, ‘Blessed be’)—deliberately omitting any mention of Absalom. Note Swete (B) strangely misreads MT נָשְׂאוּ (‘lifted up’) as τοὺς μισοῦντας (‘those who hate,’ confusing נָשָׂא with שָׂנֵא!). Overrides OSHB gloss on אֲחִימַעַץ. 4QSamᵃ (4Q51) is extant in vv. 28–29."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "2SA-18-P2",
+      "is_poetry": false,
+      "analytical": "And the king said, “[Is there] peace [well-being] for the young-man, for Absalom?” And Ahimaaz said, “I saw the great tumult when Joab sent the king’s servant and your servant, but I did not know what [it was].”",
+      "literary": "And the king asked, “Is it well with the young man Absalom?” Ahimaaz answered, “I saw a great commotion when Joab sent the king’s servant and your servant, yet I do not know what it was.”",
+      "dynamic": "The king asked immediately, “Is the young man Absalom safe?” Ahimaaz replied, “I saw a great commotion just as Joab was sending the king’s servant and your servant, but I did not know what had happened.”",
+      "exegetical_note": "WLC paragraph start (sixth of 7 in ch. 18: vv. 1, 3, 4, 18, 19, 29, 32). David ignores the military victory completely and asks only one question: שָׁלוֹם לַנַּעַר לְאַבְשָׁלוֹם (‘Is there peace [locked H7965] for the young man Absalom?’—notice MT omits interrogative הֲ here, using intonation alone, contrasting with הֲשָׁלוֹם in v. 32!). Faltering before the king’s raw anguish, Ahimaaz gives a face-saving half-truth—note the slightly flustered syntax לִשְׁלֹחַ אֶת־עֶבֶד הַמֶּלֶךְ יוֹאָב וְאֶת־עַבְדֶּךָ (‘when Joab sent the king’s servant [the Cushite] and your servant [me],’ or appositional ‘the king’s servant, Joab, sent your servant’). Overrides OSHB glosses on אַבְשָׁלוֹם, אֲחִימַעַץ, and יוֹאָב. 4QSamᵃ (4Q51) is extant in vv. 28–29."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "2SA-18-P2",
+      "is_poetry": false,
+      "analytical": "And the king said, “Turn-aside, station-yourself here.” So he turned-aside and stood-still.",
+      "literary": "And the king said, “Turn aside and stand here.” So he turned aside and stood still.",
+      "dynamic": "The king said, “Step aside and wait right here.” So Ahimaaz stepped aside and stood there.",
+      "exegetical_note": "Terse royal dismissal: paired imperatives סֹב הִתְיַצֵּב כֹּה (‘Turn aside, stand here!’) clear the space for the second courier already approaching the gate."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "2SA-18-P2",
+      "is_poetry": false,
+      "analytical": "And behold, the Cushite came; and the Cushite said, “Let my lord the king receive-good-tidings, for YHWH has judged [vindicated] you today from [the] hand of all those rising-up against you!”",
+      "literary": "Just then the Cushite arrived and cried out, “Good tidings for my lord the king! Yahweh has vindicated you this day from the hand of all who rose up against you.”",
+      "dynamic": "Just then the Cushite arrived and announced, “Good news for my lord the king! Today Yahweh has vindicated you and delivered you from all who rebelled against you!”",
+      "exegetical_note": "DIVINE NAME LOCK: 1× H3068 (יְהוָה → YHWH in OAV, Yahweh in OLV/ODV). Hithpael jussive יִתְבַּשֵּׂר (בָּשַׂר H1319, ‘let him receive good tidings’; Swete LXX [B] Εὐαγγελισθήτω) echoes Ahimaaz’s legal-victory idiom שְׁפָטְךָ יְהוָה (locked שָׁפַט H8199, ‘Yahweh has vindicated you’). Strictly overrides automated OSHB gloss traps on הַקָּמִים (atbash ‘Leb Qamay’ → קוּם H6965 ‘those rising up’) and עָלֶיךָ (‘forasmuch as’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "2SA-18-P2",
+      "is_poetry": false,
+      "analytical": "And the king said to the Cushite, “Is [there] peace [well-being] for the young-man, for Absalom?” And the Cushite said, “May [the] enemies of my lord the king, and all who rise-up against you for evil [harm], become like the young-man!”",
+      "literary": "The king said to the Cushite, “Is it well with the young man Absalom?” And the Cushite answered, “May the enemies of my lord the king, and all who rise up against you for evil, be like that young man!”",
+      "dynamic": "The king asked the Cushite, “Is the young man Absalom safe?” The Cushite replied, “May the enemies of my lord the king, and all who rise up to harm you, meet the same fate as that young man!”",
+      "exegetical_note": "WLC paragraph start (seventh of 7 in ch. 18: vv. 1, 3, 4, 18, 19, 29, 32) and final verse of MT/WLC ch. 18! VERSIFICATION BOUNDARY NOTE: MT/WLC ends ch. 18 here at 18:32 and opens ch. 19 with David’s shattering lament (‘O my son Absalom!’, MT 19:1), whereas English Bibles and Swete LXX include David’s lament as 18:33 (creating the +1 verse-numbering difference throughout ch. 19!). With consummate courtly tact, the Cushite avoids blunt words of killing, framing Absalom’s death as a loyal blessing upon the king (‘May all your enemies become like the young man!’—using locked שָׁלוֹם H7965 and רַע H7451). Strictly overrides OSHB gloss traps on אַבְשָׁלוֹם, קָמוּ (atbash ‘Leb Qamay’ → קוּם H6965 ‘rose up’), and עָלֶיךָ (‘forasmuch as’)."
+    }
+  ]
+}

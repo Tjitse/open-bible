@@ -1,0 +1,188 @@
+{
+  "book_code": "HAB",
+  "book_name": "Habakkuk",
+  "chapter": 1,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "HAB-01-P1",
+      "title": "Superscription",
+      "start_verse": 1,
+      "end_verse": 1
+    },
+    {
+      "id": "HAB-01-P2",
+      "title": "Habakkuk’s First Complaint: Violence Unanswered",
+      "start_verse": 2,
+      "end_verse": 4
+    },
+    {
+      "id": "HAB-01-P3",
+      "title": "Yahweh’s Answer: Raising Up the Chaldeans",
+      "start_verse": 5,
+      "end_verse": 11
+    },
+    {
+      "id": "HAB-01-P4",
+      "title": "Habakkuk’s Second Complaint: How Can the Holy One Use a Worse Nation?",
+      "start_verse": 12,
+      "end_verse": 17
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "HAB-01-P1",
+      "is_poetry": false,
+      "analytical": "The oracle [burden] which Habakkuk the prophet saw.",
+      "literary": "The oracle the prophet Habakkuk saw in vision.",
+      "dynamic": "This is the solemn oracle that the prophet Habakkuk received in a vision.",
+      "exegetical_note": "Opening Masoretic paragraph introducing the book with the weighty prophetic heading הַמַּשָּׂא (‘the oracle / weighty pronouncement,’ H4853, derived from נָשָׂא ‘lift up,’ carrying overtones of a solemn burden; cf. Nah 1:1; Zech 9:1; Mal 1:1) governed by the visionary verb חָזָה (‘saw [in prophetic vision],’ H2372). Unlike most prophetic superscriptions, no reigning Judean king is named; internal references to the sudden surge of the Chaldeans (1:6) place the ministry in the late seventh century BCE (c. 612–605 BCE), between the collapse of Nineveh and the Babylonian advance on Judah. The prophet’s uncommon name חֲבַקּוּק (H2265; Swete Septuagint Ἁμβακούμ) has been linked either to Hebrew חָבַק (‘embrace’) or to Akkadian hambaququ, a fragrant garden herb. The title הַנָּבִיא (‘the prophet,’ H5030, repeated at 3:1) marks Habakkuk alongside Haggai and Zechariah as one of only three prophets in the Twelve explicitly given this formal designation in their superscriptions. Swete Septuagint renders הַמַּשָּׂא as τὸ λῆμμα (‘the pronouncement / burden’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "HAB-01-P2",
+      "is_poetry": true,
+      "analytical": "Until when, O YHWH, have I cried-for-help,\nand you do not hear?\nI cry-out to you, “Violence!”\nand you do not save.",
+      "literary": "How long, O Yahweh, have I pleaded for help,\nand still you do not listen?\nI shout out to you, “Violence!”\nyet you do not rescue.",
+      "dynamic": "How long, Yahweh, must I keep calling for help\nwhile you refuse to listen?\nI shout to you, “Violence is everywhere!”\nyet you do not step in to rescue us.",
+      "exegetical_note": "Uniquely among the writing prophets, Habakkuk opens not by addressing Israel on God’s behalf, but by addressing Yahweh directly in the bold register of a Psalm of lament (cf. Ps 13:2–3 [EV 13:1–2]; 22:3 [EV 22:2]). The interrogative phrase עַד־אָנָה (‘until when / how long?,’ H5704 + H575) frames a tense pairing of aspects: the Piel qatal שִׁוַּעְתִּי (‘I have cried for help,’ H7768) signals long-standing supplication continuing into the present, answered only by ongoing silence (וְלֹא תִשְׁמָע, Qal yiqtol of שָׁמַע, H8085), while the Qal yiqtol אֶזְעַק (‘I cry out,’ H2199) hurls the single courtroom alarm חָמָס (‘violence / lawless wrong,’ H2555—a key refrain recurring six times in chapters 1–2) against Yahweh’s apparent inaction (וְלֹא תוֹשִׁיעַ, Hiphil of יָשַׁע, H3467). Swete Septuagint turns the first verbs into future indicatives (κράξομαι ... βοήσομαι) and renders חָמָס participially as ἀδικούμενος (‘being wronged’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "HAB-01-P2",
+      "is_poetry": true,
+      "analytical": "Why do you cause-me-to-see iniquity,\nand [upon] trouble you look?\nAnd destruction and violence [are] before me,\nand strife comes-to-be, and contention lifts-itself-up.",
+      "literary": "Why do you make me gaze upon iniquity,\nwhile you yourself look on at trouble?\nDestruction and violence stand before me;\nstrife arises, and contention mounts.",
+      "dynamic": "Why do you force me to stare at such wickedness,\nwhile you look passively upon such misery?\nEverywhere I turn I face ruin and brutality;\nquarrels break out and bitter conflict escalates.",
+      "exegetical_note": "Presses the lament with the piercing why-question לָמָּה (H4100), charging that Yahweh forces his prophet to witness אָוֶן (‘iniquity / moral perversity,’ H205; Hiphil תַרְאֵנִי from רָאָה, H7200) while Yahweh himself merely gazes idly upon עָמָל (‘trouble / oppressive toil,’ H5999; Hiphil תַּבִּיט from נָבַט, H5027—the exact verb Habakkuk turns back on God in 1:13). The classic prophetic hendiadys שֹׁד וְחָמָס (‘destruction and violence,’ H7701 + H2555; cf. Jer 6:7; Amos 3:10) confronts him directly (לְנֶגְדִּי). In the closing bicolon, the Masoretic Text couples a wayyiqtol וַיְהִי רִיב (‘and strife comes about,’ H7379) with the yiqtol וּמָדוֹן יִשָּׂא (‘and contention rises up,’ from נָשָׂא H5375 used intransitively, or ‘one lifts up contention’). Swete Septuagint reads the final clause as a judicial corruption scene: ἐξ ἐναντίας μου γέγονεν κρίσις, καὶ ὁ κριτὴς λαμβάνει (‘judgment has come against me, and the judge takes [a bribe]’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "HAB-01-P2",
+      "is_poetry": true,
+      "analytical": "Therefore law grows-numb,\nand justice never goes-forth;\nfor [the] wicked surrounds the righteous,\ntherefore justice goes-forth twisted.",
+      "literary": "Therefore the law grows numb,\nand true justice never emerges;\nthe wicked encircle the righteous,\nso verdicts come out twisted.",
+      "dynamic": "As a result, the law has lost all power,\nand true justice never sees the light of day.\nBecause wicked people surround and overpower the righteous,\nevery verdict comes out bent and crooked.",
+      "exegetical_note": "Diagnoses the collapse of Judah’s covenantal legal order under twin עַל־כֵּן (‘therefore’) conclusions. First, תּוֹרָה (‘instruction / law,’ H8451) grows paralyzed—Qal yiqtol תָּפוּג from פּוּג (H6313, ‘grow numb, lose vitality,’ used of a fainting heart in Gen 45:26 and Ps 38:9 [EV 38:8])—so that מִשְׁפָּט (‘justice / righteous verdict,’ H4941) fails to emerge לָנֶצַח (‘ever / perpetually,’ H5331; with לֹא meaning ‘never’). The cause is social and forensic intimidation: the wicked (רָשָׁע, H7563) encircles or hems in (Hiphil participle מַכְתִּיר from כָּתַר, H3803) הַצַּדִּיק (‘the righteous,’ H6662). Consequently, when a ruling finally emerges, it is מְעֻקָּל (‘twisted / crooked,’ a hapax legomenon Pual participle of עָקַל, H6127). Swete Septuagint captures the paralysis with διεσκέδασται νόμος (‘law has been scattered/dissolved’) and renders מַכְתִּיר as καταδυναστεύει (‘oppresses’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "HAB-01-P3",
+      "is_poetry": true,
+      "analytical": "“Look among the nations and gaze,\nand astound-yourselves, be-astounded!\nFor a work [I am] doing in your days—\nyou will not believe [it] when it is recounted.",
+      "literary": "“Survey the nations and stare;\nstand stunned—be struck with amazement!\nFor in your own lifetime I am performing a deed\nthat you would not believe even when recounted.",
+      "dynamic": "“Scan the nations and keep a close watch;\nprepare to be shocked beyond words!\nIn your very own days I am carrying out an act\nyou would refuse to believe even if someone spelled it out.",
+      "exegetical_note": "Yahweh breaks his silence with four plural imperatives addressed to Judah, turning Habakkuk’s own verb נָבַט (‘look,’ 1:3) back onto the listeners (וְהַבִּיטוּ, H5027) and doubling the root תָּמַהּ (‘be astounded,’ H8539) in Hithpael plus Qal (וְהִתַּמְּהוּ תְּמָהוּ) for stunned amazement. A celebrated textual divergence occurs in the second word: the Masoretic Text reads בַגּוֹיִם (‘among the nations,’ H1471), whereas Swete Septuagint reads οἱ καταφρονηταί (‘you scoffers / despisers’), reflecting the graphic confusion of בֹּגְדִים (‘treacherous ones’—a word that does appear in 1:13; cf. the sectarian Pesher Habakkuk 1QpHab II, 1–3, which interprets the verse in terms of ‘traitors’). Paul directly cites this Septuagint wording in his Antioch synagogue sermon in Acts 13:41. In Hebrew, the cognate pair פֹעַל פֹּעֵל (‘doing a work,’ H6467 + H6466) leaves the first-person pronoun implicit (explicitly supplied as ἐγώ in the Septuagint), announcing an astonishing act of judgment that baffles belief (לֹא תַאֲמִינוּ, Hiphil of אָמַן H539) when recounted (Pual יְסֻפָּר, H5608)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "HAB-01-P3",
+      "is_poetry": true,
+      "analytical": "For behold, I [am] raising-up the Chaldeans,\nthe bitter and hasty nation,\nthe-one marching to [the] broad-places of [the] earth\nto take-possession-of dwellings not his-own.",
+      "literary": "Look—I am raising up the Chaldeans,\na fierce and headlong nation,\nstriding across the wide stretches of the earth\nto claim dwellings belonging to others.",
+      "dynamic": "See, I am summoning the Babylonians to power—\nthat fierce and reckless nation\nmarching across the broad reaches of the earth\nto take over homes and lands that do not belong to them.",
+      "exegetical_note": "Names the shocking instrument of divine reckoning: הַכַּשְׂדִּים (‘the Chaldeans,’ H3778), the southern Mesopotamian dynasty led by Nabopolassar (626–605 BCE) and Nebuchadnezzar II (605–562 BCE) that overthrew Assyria and established the Neo-Babylonian Empire. The emphatic presentative כִּי־הִנְנִי מֵקִים (‘for look, I am raising up,’ Hiphil participle of קוּם, H6965) underscores Yahweh’s sovereign agency over geopolitics—precisely what will provoke Habakkuk’s deeper theological crisis in 1:12–17. The adjectives הַמַּר (‘bitter / fierce,’ H4751) and הַנִּמְהָר (‘impetuous / headlong,’ Niphal participle of מָהַר, H4116) evoke relentless speed and ruthlessness as they stride across מֶרְחֲבֵי־אֶרֶץ (‘broad expanses of the earth,’ H4800 + H776) to dispossess (לָרֶשֶׁת, H3423) מִשְׁכָּנוֹת (‘dwellings / habitations,’ H4908) that belong to others. Swete Septuagint renders הַכַּשְׂדִּים as τοὺς Χαλδαίους and מִשְׁכָּנוֹת as σκηνώματα (‘tents / habitations’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "HAB-01-P3",
+      "is_poetry": true,
+      "analytical": "Dreadful and fearsome [is] he;\nfrom himself his justice and his dignity go-forth.",
+      "literary": "Dreadful and fearsome are they;\ntheir own justice and majesty issue solely from themselves.",
+      "dynamic": "They strike terror and awe wherever they go;\nthey invent their own rules and answer to no higher authority.",
+      "exegetical_note": "Portrays the Chaldean empire as an autonomous terror (אָיֹם וְנוֹרָא, H366 + Niphal participle of יָרֵא, H3372) that recognizes no transcendent covenant law. The preposition מִמֶּנּוּ is ambiguous in Hebrew morphology—capable of meaning either ‘from us’ or ‘from him / itself’—and here unmistakably takes the third-person singular masculine sense (‘from itself,’ matching הוּא, מִשְׁפָּטוֹ, and וּשְׂאֵתוֹ, and confirmed by Swete Septuagint ἐξ αὐτοῦ). Placing מִשְׁפָּטוֹ (‘its own justice/verdict,’ H4941—sharply contrasting with the paralyzed justice of 1:4) alongside שְׂאֵתוֹ (‘its loftiness / dignity / self-exaltation,’ H7613, from נָשָׂא) exposes imperial hubris: Babylon invents its own morality and claims its own sovereign honor. Swete Septuagint translates שְׂאֵתוֹ as τὸ λῆμμα αὐτοῦ (‘its burden / decree’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "HAB-01-P3",
+      "is_poetry": true,
+      "analytical": "And swifter than leopards [are] his horses,\nand keener than evening wolves;\nand his horsemen bound-forward, and his horsemen from afar come,\nthey fly like an eagle hastening to devour.",
+      "literary": "Their warhorses outpace leopards\nand prowl more savagely than evening wolves;\ntheir riders bound ahead, sweeping in from afar,\ndiving like an eagle rushing to devour.",
+      "dynamic": "Their warhorses move faster than leopards\nand attack more savagely than wolves hunting at dusk.\nTheir cavalry charges relentlessly, thundering in from distant lands,\nswooping down like an eagle diving on its prey.",
+      "exegetical_note": "Piles up three predatory similes to depict the terrifying mobility of Babylonian cavalry: horses lighter and swifter (וְקַלּוּ, Qal of קָלַל, H7043) than leopards (נְמֵרִים, H5246), fiercer/sharper (וְחַדּוּ, Qal of חָדַד, H2300) than זְאֵבֵי עֶרֶב (‘evening wolves,’ H2061 + H6153, prowling hungrily at dusk; cf. Jer 5:6; Zeph 3:3), and riders bounding proudly (וּפָשׁוּ, Qal of פּוּשׁ, H6335; cf. Jer 50:11; Mal 3:20 [EV 4:2]). Note the vivid repetition of פָּרָשָׁיו (‘his horsemen,’ H6571) driving the breathless rhythm before the climax: they fly (יָעֻפוּ, H5774) like a נֶשֶׁר (‘eagle / griffon vulture,’ H5404) hastening (Qal participle חָשׁ from חוּשׁ I ‘hasten / swoop,’ H2363) to devour (לֶאֱכוֹל, H398). Swete Septuagint vocalizes עֶרֶב as עֲרָב, rendering λύκους τῆς Ἀραβίας (‘wolves of Arabia’—the exact same variant it exhibits at Zeph 3:3)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "HAB-01-P3",
+      "is_poetry": true,
+      "analytical": "All of him for violence comes;\n[the] forward-surge of their faces [is] toward-the-east,\nand he gathers like the sand captives.",
+      "literary": "All of them come bent on violence;\ntheir faces press onward like a scorching east wind,\nand they scoop up captives like grains of sand.",
+      "dynamic": "Every last soldier marches solely for violence;\ntheir advancing ranks sweep forward like a desert wind,\nscooping up prisoners as countless as sand.",
+      "exegetical_note": "Exposes the terrifying irony of Yahweh’s reply: Habakkuk cried out against חָמָס (‘violence,’ 1:2–3) in Judah, yet the whole invading host (כֻּלֹּה, archaic spelling for כֻּלּוֹ) comes precisely לְחָמָס (‘for violence,’ H2555). The middle clause contains the notorious hapax legomenon מְגַמַּת (from מְגַמָּה, H4041), variously explained from cognate roots as ‘eager forward thrust,’ ‘horde/assembly,’ or ‘set determination,’ paired with פְּנֵיהֶם קָדִימָה (‘their faces eastward / straight forward / like the east wind,’ H6440 + H6921 with directional he; קָדִים often denotes the searing sirocco wind from the eastern desert). Finally, the conqueror scoops up שֶׁבִי (‘captives,’ collective singular, H7628) as easily as sand (כַּחוֹל, H2344)—reversing the Abrahamic promise of descendants as numerous as the sand (Gen 22:17). Swete Septuagint translates כֻּלֹּה as συντέλεια (‘consummation / end’) and reads מְגַמַּת פְּנֵיהֶם קָדִימָה as ἀνθεστηκότας προσώποις αὐτῶν ἐξ ἐναντίας (‘setting their faces directly opposite’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "HAB-01-P3",
+      "is_poetry": true,
+      "analytical": "And he at the kings scoffs,\nand rulers [are] a laughingstock to him;\nhe at every fortress laughs,\nand he heaps-up dust and captures it.",
+      "literary": "They deride kings,\nand turn potentates into a mockery;\nthey laugh at every fortified stronghold,\npiling up earthen ramps to capture it.",
+      "dynamic": "They sneer at kings\nand treat mighty rulers as a joke.\nThey laugh at every walled fortress—\nthey simply pile up earthen siege ramps and take it.",
+      "exegetical_note": "Highlights the ease with which Babylonian siege engineering humbles every regional sovereign. The Hithpael יִתְקַלָּס (from קָלַס, H7046, ‘scoff / deride’) pairs with the rare noun מִשְׂחָק (‘object of derision / laughingstock,’ H4890, cognate with the following Qal verb יִשְׂחָק ‘laughs,’ H7832) directed at both מְלָכִים (‘kings,’ H4428) and poetic רֹזְנִים (‘rulers / potentates,’ Qal participle of רָזַן, H7336). Against any מִבְצָר (‘fortified stronghold,’ H4013), the invader casually heaps up (וַיִּצְבֹּר, H6651) עָפָר (‘earth / dirt,’ H6083)—referring to massive earthen siege ramps—and takes the city (וַיִּלְכְּדָהּ, H3920, with feminine singular suffix reflecting the grammatical gender of ‘city’). Swete Septuagint renders יִתְקַלָּס as ἐντρυφήσει (‘will make sport of’) and עָפָר as χῶμα (‘siege mound’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "HAB-01-P3",
+      "is_poetry": true,
+      "analytical": "Then he sweeps-on [like] a wind and passes-through and incurs-guilt—\nthis-one whose might [is] his god.”",
+      "literary": "Then they surge past like a wind and press onward, loaded with guilt—\npeople whose sole god is their own strength.”",
+      "dynamic": "Then they blow past like a storm wind and move on, steeped in guilt—\npeople whose own military might is the only god they worship.”",
+      "exegetical_note": "Concludes Yahweh’s first speech with a subtle seed of judgment against Babylon itself: the Chaldean sweeps forward like a tempest (אָז חָלַף רוּחַ וַיַּעֲבֹר, H227 + H2498 + H7307 + H5674, treating רוּחַ ‘wind’ adverbially, or ‘then the wind shifts and passes on’) and incurs guilt (וְאָשֵׁם, Qal of אָשַׁם, H816). The terse closing clause uses the archaic poetic relative/demonstrative זוּ (H2098) to indict Babylon’s self-deification: זוּ כֹחוֹ לֵאלֹהוֹ (‘this one whose own strength is as his god,’ H3581 + H430). In the Qumran Pesher Habakkuk (1QpHab IV, 9–10), the text reads the slight graphic variant וישם (‘and he makes’) instead of Masoretic וְאָשֵׁם (‘and he is guilty’), yielding ‘and he makes his strength his god.’ Swete Septuagint renders וְאָשֵׁם as ἐξιλάσεται (‘will make atonement’) and reads the final suffix as first-person singular (τῷ θεῷ μου, ‘to my god’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "HAB-01-P4",
+      "is_poetry": true,
+      "analytical": "[Are] you not from of-old, O YHWH,\nmy God, my Holy-One? We will not die!\nO YHWH, for judgment you have appointed him,\nand, O Rock, for reproof you have established him.",
+      "literary": "Are you not from ages past, O Yahweh,\nmy God, my Holy One? We will not die!\nO Yahweh, you have designated them for judgment;\nO Rock, you have set them firm for discipline.",
+      "dynamic": "Yahweh, have you not existed from eternity past,\nmy God, my Holy One? Surely we will not be wiped out!\nYahweh, you have appointed this nation to execute judgment;\nO Rock, you have stationed them to administer discipline.",
+      "exegetical_note": "Habakkuk opens his second protest not with skepticism, but by anchoring himself in Israel’s covenant confession of Yahweh’s eternal holiness: מִקֶּדֶם (‘from of old / everlasting,’ H6924), אֱלֹהַי קְדֹשִׁי (‘my God, my Holy One,’ H430 + H6918), and the covenant title צוּר (‘Rock,’ H6697; cf. Deut 32:4, 15, 18). The exclamation לֹא נָמוּת (‘we will not die,’ H4191) is famous in Jewish textual tradition as one of the eighteen tiqqune soferim (scribal emendations), preserving the memory that an earlier reading stood as לֹא תָמוּת (‘you do not die’) and was altered out of reverence to avoid juxtaposing the verb ‘die’ directly with God; the Masoretic Text and Swete Septuagint (οὐ μὴ ἀποθάνωμεν) both witness לֹא נָמוּת, expressing defiant confidence in Judah’s survival. Recognizing that Yahweh set (שַׂמְתּוֹ, H7760) and founded (יְסַדְתּוֹ, H3245) Babylon for מִשְׁפָּט (‘judgment,’ H4941) and הוֹכִיחַ (‘reproof / correction,’ Hiphil of יָכַח, H3198) only sharpens the moral paradox posed in verse 13. Swete Septuagint misreads וְצוּר (‘and O Rock’) as the verb יָצַר (‘and he formed me,’ ἔπλασέν με)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "HAB-01-P4",
+      "is_poetry": true,
+      "analytical": "[You are] purer of eyes than to look-upon evil,\nand to gaze at trouble you are not able;\nwhy do you gaze at treacherous-ones,\n[and] keep-silent when a wicked-one swallows-up one more-righteous than himself?",
+      "literary": "Your eyes are far too pure to gaze approvingly at evil;\nyou cannot bear the sight of oppressive wrong.\nWhy then do you watch the treacherous\nand keep quiet while the wicked devour those more righteous than they?",
+      "dynamic": "Your eyes are far too pure to look with favor on evil,\nand you cannot tolerate the sight of oppression.\nWhy then do you stand by watching these treacherous invaders?\nWhy do you stay silent while the wicked devour people far more righteous than they are?",
+      "exegetical_note": "Articulates the classic problem of theodicy in its sharpest prophetic form. The construct adjective phrase טְהוֹר עֵינַיִם (‘pure of eyes,’ H2890 + H5869) followed by privative מִן (מֵרְאוֹת רָע, ‘too pure to look approvingly upon evil,’ H7200 + H7451) establishes God’s uncompromising holiness, reinforced by his inability to gaze approvingly at עָמָל (‘trouble / oppressive wrong,’ H5999; Hiphil infinitive הַבִּיט from נָבַט, H5027). That very confession intensifies the accusation: why then does God look on (תַבִּיט) at בּוֹגְדִים (‘treacherous ones,’ Qal participle of בָּגַד, H898) and keep silent (Hiphil תַּחֲרִישׁ from חָרַשׁ II, H2790) while a wicked empire swallows up (Piel infinitive בַּלַּע from בָּלַע, H1104) a victim relatively more righteous than itself (צַדִּיק מִמֶּנּוּ—not claiming Judah is sinless, as 1:2–4 proved, but protesting the glaring moral disproportion between Judah and idolatrous Babylon)? Swete Septuagint omits the comparative מִמֶּנּוּ, reading simply τὸν δίκαιον (‘the righteous’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "HAB-01-P4",
+      "is_poetry": true,
+      "analytical": "And you have made humankind like [the] fish of the sea,\nlike creeping-things [with] no ruler over them.",
+      "literary": "You reduce humankind to fish in the sea,\nlike teeming creatures without a ruler.",
+      "dynamic": "You have left human beings as helpless as fish in the sea,\nlike leaderless sea creatures with no one to govern or protect them.",
+      "exegetical_note": "Introduces the sustained fishing metaphor that runs through the end of the chapter (1:14–17). Using the Qal wayyiqtol וַתַּעֲשֶׂה (‘and you have made,’ H6213), Habakkuk protests that Yahweh has reduced אָדָם (‘humankind,’ H120—the crown of creation commissioned to rule over fish and sea creatures in Gen 1:26–28) to the status of דְגֵי הַיָּם (‘fish of the sea,’ H1709 + H3220) and רֶמֶשׂ (‘creeping / swarming things,’ H7431) that have no מֹשֵׁל (‘ruler / protector,’ Qal participle of מָשַׁל, H4910). Without an active sovereign defender, the nations become easy prey for imperial dragnets. Swete Septuagint renders the opening verb as a future interrogative (ποιήσεις ... ‘will you make...?’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "HAB-01-P4",
+      "is_poetry": true,
+      "analytical": "All of it with a hook he brings-up,\nhe drags it with his dragnet\nand gathers it in his seine-net;\ntherefore he rejoices and exults.",
+      "literary": "They haul all of them up with a hook,\ndrag them off in their net,\nand sweep them together in their seine;\ntherefore they rejoice and exult.",
+      "dynamic": "The enemy hauls everyone up on a hook,\ndrags whole peoples away in his dragnet,\nand scoops them up in his wide fishing net;\nso he celebrates and cheers in triumph.",
+      "exegetical_note": "Unfolds the indiscriminate brutality of Babylonian conquest through three escalating fishing instruments: the חַכָּה (‘fishhook,’ H2443—evoking Assyrian and Babylonian practices of leading royal captives with rings or hooks through their jaws, cf. 2 Kgs 19:28; Amos 4:2), the חֵרֶם (‘dragnet / cast-net,’ homograph H2764b, distinct from חֵרֶם ‘devoted thing’), and the מִכְמֶרֶת (‘seine / sweep-net,’ H4365). The singular pronominal suffixes (כֻּלֹּה, יְגֹרֵהוּ from גָּרַר H1641 ‘drag,’ וְיַאַסְפֵהוּ from אָסַף H622 ‘gather’) refer back to collective אָדָם (‘humankind’) of verse 14, culminating in cruel exultation (יִשְׂמַח וְיָגִיל, H8055 + H1523). Swete Septuagint shifts the final clause (‘therefore he rejoices and exults’) to the beginning of verse 16 and reads כֻּלֹּה again as συντέλειαν (‘consummation’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "HAB-01-P4",
+      "is_poetry": true,
+      "analytical": "Therefore he sacrifices to his dragnet\nand burns-incense to his seine-net;\nfor by them rich [is] his portion,\nand his food [is] choice.",
+      "literary": "Therefore they offer sacrifice to their net\nand burn incense to their seine,\nfor through them their share grows rich\nand their food is choice.",
+      "dynamic": "So he offers sacrifices to his own net\nand burns incense to honor his fishing gear,\nbecause these weapons give him a lavish share\nand keep his table piled with the finest food.",
+      "exegetical_note": "Sharpens the indictment of 1:11 (‘whose own strength is his god’) into grotesque cultic satire: the conqueror performs Piel liturgical verbs—יְזַבֵּחַ (‘offers sacrifice,’ H2076) and יְקַטֵּר (‘burns incense / smoke offerings,’ H6999)—directly to his military instruments (חֶרְמוֹ and מִכְמַרְתּוֹ). Historical Neo-Assyrian and Neo-Babylonian texts confirm the custom of offering sacrifices before royal battle standards and weapons of war (explicitly noted by the Qumran commentary 1QpHab VI, 3–5: ‘they sacrifice to their standards, and their weapons of war are the object of their reverence’). The motive is pure imperial greed: through these tools of conquest, the conqueror’s חֵלֶק (‘portion / lot,’ H2506) is שָׁמֵן (‘fat / rich,’ H8082) and his מַאֲכָל (‘food,’ H3978) is בְּרִאָה (‘plump / choice,’ feminine adjective H1277 used substantivally). Swete Septuagint renders the opening clause with an added ἡ καρδία αὐτοῦ (‘his heart’) from verse 15b and translates בְּרִאָה as ἐκλεκτά (‘choice’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "HAB-01-P4",
+      "is_poetry": true,
+      "analytical": "Will he therefore empty his dragnet\nand continually to slay nations not spare?",
+      "literary": "Will they therefore keep emptying their net,\nmercilessly slaughtering nations without end?",
+      "dynamic": "Will you really let him keep emptying his net only to cast it again,\nslaughtering nation after nation without a trace of mercy?",
+      "exegetical_note": "Leaves Habakkuk’s second complaint hanging on a haunting rhetorical question introduced by interrogative הֲ prefixed to עַל כֵּן (‘Is he therefore...?’). In the Masoretic Text, the conqueror keeps emptying (Hiphil יָרִיק from רוּק, H7324) חֶרְמוֹ (‘his dragnet,’ H2764b) simply to cast it again and slaughter nations (לַהֲרֹג גּוֹיִם, H2026 + H1471) תָּמִיד (‘continually,’ H8548) without sparing (לֹא יַחְמוֹל, H2550). Notably, the Qumran Pesher Habakkuk (1QpHab VI, 8) reads חרבו (‘his sword’) in place of Masoretic חֶרְמוֹ (‘his net’)—a classic graphic interchange of mem and beth that makes the Hiphil verb הֵרִיק match the standard Hebrew idiom ‘unsheathe/empty the sword’ (cf. Exod 15:9; Lev 26:33; Ezek 5:2). Swete Septuagint omits the interrogative nuance and renders יָרִיק as ἀμφιβαλεῖ (‘will cast around’)."
+    }
+  ]
+}

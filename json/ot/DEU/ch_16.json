@@ -1,0 +1,245 @@
+{
+  "book_code": "DEU",
+  "book_name": "Deuteronomy",
+  "chapter": 16,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DEU-16-P1",
+      "title": "Passover and the Festival of Unleavened Bread",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "DEU-16-P2",
+      "title": "The Festival of Weeks",
+      "start_verse": 9,
+      "end_verse": 12
+    },
+    {
+      "id": "DEU-16-P3",
+      "title": "The Festival of Booths",
+      "start_verse": 13,
+      "end_verse": 15
+    },
+    {
+      "id": "DEU-16-P4",
+      "title": "Three Annual Pilgrimages Before Yahweh",
+      "start_verse": 16,
+      "end_verse": 17
+    },
+    {
+      "id": "DEU-16-P5",
+      "title": "Impartial Judges and the Pursuit of Justice",
+      "start_verse": 18,
+      "end_verse": 20
+    },
+    {
+      "id": "DEU-16-P6",
+      "title": "Prohibition of Asherah Poles and Sacred Pillars",
+      "start_verse": 21,
+      "end_verse": 22
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DEU-16-P1",
+      "is_poetry": false,
+      "analytical": "Observe [Keep] the month of Abib, and you [sg.] shall make [keep] [the] Passover to YHWH your [sg.] God; for in [the] month of Abib YHWH your [sg.] God brought you [sg.] out from Egypt [by] night.",
+      "literary": "Keep the month of Abib and hold the Passover to Yahweh your God, for in the month of Abib Yahweh your God brought you out of Egypt at night.",
+      "dynamic": "Observe the month of Abib and celebrate the Passover to Yahweh your God, because in the month of Abib Yahweh your God led you out of Egypt during the night.",
+      "exegetical_note": "WLC paragraph start opening Deuteronomy’s pilgrim-festival calendar (16:1–17, harmonized with Exod 23:14–17; 34:18–23; Lev 23; Num 28–29). Qal infinitive absolute שָׁמוֹר (locked שָׁמַר H8104, ‘Observe / Keep,’ identical to the Sabbath command in 5:12) functions as a solemn emphatic imperative governing ‘the month of Abib’ (חֹדֶשׁ הָאָבִיב, אָבִיב H24, meaning fresh green ears of ripening spring barley; echoing Exod 13:4; 23:15; 34:18; later Babylonian Nisan; Swete LXX τὸν μῆνα τῶν νέων ‘the month of new crops’). Locked פֶּסַח (H6453, ‘Passover’; Swete LXX τὸ πάσχα) commemorates Israel’s nocturnal liberation from Egypt (לָיְלָה, Exod 12:31, 42). Overrides automated OSHB gloss ‘rulers; judges’ on both tokens of אֱלֹהֶיךָ (H430, ‘your God’). SWETE LXX DIVERGENCE: Swete LXX converts active Hiphil הוֹצִיאֲךָ יְהוָה אֱלֹהֶיךָ (‘Yahweh your God brought you out’) into intransitive ἐξῆλθες (‘you went out’), omitting the second divine name. Contains 2× H3068 (#1–2 of 22). CHAPTER AUDIT: Deuteronomy 16 comprises 22 prose verses (0 poetic), 334 WLC tokens, strictly 22× H3068 (יְהוָה: vv. 1 [2×], 2 [2×], 5, 6, 7, 8, 10 [2×], 11 [2×], 15 [3×], 16 [2×], 17, 18, 20, 21, 22), 19× H430 (all ‘God’), 0 Ketiv/Qere pairs, 5 pausal 2ms forms automatedly mis-tagged Sp2fs (vv. 5, 9, 17, 20, 21), 6 WLC paragraph starts (vv. 1, 9, 13, 18, 21, 22), and 22/22 Swete LXX verse alignment. VERIFIED QUMRAN DSS BOUNDS FOR DEUTERONOMY 16 (DJD I, XIV): 4QDeutᶜ (4Q30) is extant strictly at 16:2–3, 6–11, 21–22; and 1QDeutᵃ (1Q4) strictly at 16:4, 6–7. All Qumran scrolls are lacunose at 16:1, 5, 12–20."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DEU-16-P1",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall sacrifice [the] Passover to YHWH your [sg.] God—flock and herd—in the place which YHWH will choose to cause his name to dwell there.",
+      "literary": "You shall sacrifice the Passover to Yahweh your God from the flock and the herd, at the place Yahweh will choose to make his name dwell.",
+      "dynamic": "Sacrifice the Passover offering to Yahweh your God from your flock and herd at the place Yahweh will choose to make his name dwell.",
+      "exegetical_note": "DISTINCTIVE DEUTERONOMIC PASSOVER CENTRALIZATION: Whereas Exod 12:5 prescribes a yearling lamb or young goat from the flock (שֶׂה) for the household Passover night, Deuteronomy merges Passover and the seven-day Unleavened Bread pilgrimage into a unified national festival at the central sanctuary and therefore specifies צֹאן וּבָקָר (‘flock and herd,’ H6629 + H1241; Swete LXX πρόβατα καὶ βόας)—encompassing both the evening Passover animal and the supplementary cattle peace offerings (chagigah) eaten throughout the seven-day festival (explicitly harmonized in Josiah’s Passover, 2 Chr 35:7–9). Features the full Name-Theology centralization formula בַּמָּקוֹם אֲשֶׁר־יִבְחַר יְהוָה לְשַׁכֵּן שְׁמוֹ שָׁם (Piel locked שָׁכַן H7931, ‘to make his name dwell there,’ cf. 12:11; 14:23). TEXT-CRITICAL NOTES: Samaritan Pentateuch (SP) systematically reads perfect בחר (‘has chosen,’ pointing to Mount Gerizim) against MT/LXX future יִבְחַר (‘will choose’); Swete LXX expands the second יְהוָה to Κύριος ὁ θεός σου and renders לְשַׁכֵּן passively as ἐπικληθῆναι (‘to be invoked’). Contains 2× H3068 (#3–4 of 22) and H430 (overriding ‘rulers; judges’). Extant in 4QDeutᶜ (4Q30, 16:2–3)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DEU-16-P1",
+      "is_poetry": false,
+      "analytical": "You [sg.] shall not eat leavened-bread with it; seven days you [sg.] shall eat with it unleavened-bread, [the] bread of affliction—for in haste [hurried-flight] you [sg.] came out from [the] land of Egypt—in-order-that you [sg.] may remember [the] day of your [sg.] coming out from [the] land of Egypt all [the] days of your [sg.] life.",
+      "literary": "You shall eat no leavened bread with it; for seven days you shall eat unleavened bread alongside it, the bread of affliction—for in haste you departed from the land of Egypt—so that you may remember the day of your departure from the land of Egypt all the days of your life.",
+      "dynamic": "Do not eat bread made with yeast with it; for seven days eat unleavened bread alongside it, the bread of affliction, because you left the land of Egypt in urgent haste—so that every day of your life you will remember the day of your departure from the land of Egypt.",
+      "exegetical_note": "CRITICAL GLOSS OVERRIDES: Both occurrences of עָלָיו (#3, #8, עַל H5921, ‘with it / alongside it,’ binding the seven days of locked מַצּוֹת H4682 directly to the Passover sacrifice of v. 2) override automated OSHB gloss ‘forasmuch as’; and token #26 חַיֶּיךָ (locked חַי H2416, ‘your life’) overrides automated homograph gloss ‘kinsfolk.’ Uniquely designates unleavened bread as לֶחֶם עֹנִי (‘bread of affliction,’ H3899 + H6040; Swete LXX ἄρτον κακώσεως), turning the annual meal into tactile covenant memory of both Egyptian oppression and rapid deliverance: rare noun חִפָּזוֹן (‘haste / hurried flight,’ H2649; Swete LXX ἐν σπουδῇ) occurs only three times in the OT (Exod 12:11, here, and Isa 52:12, where the future new exodus will explicitly NOT occur בְּחִפָּזוֹן). Swete LXX shifts the second half from 2ms to 2mp (ἐξήλθετε ... μνησθῆτε ... ὑμῶν) and omits ‘land of’ in the first reference to Egypt. Extant in 4QDeutᶜ (4Q30, ending its 16:2–3 segment)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DEU-16-P1",
+      "is_poetry": false,
+      "analytical": "And no leaven shall be seen for you [sg.] in all your [sg.] territory seven days; and none of the flesh [meat] which you [sg.] sacrifice in the evening on the first day shall remain-overnight until the morning.",
+      "literary": "No leaven shall be seen anywhere in your territory for seven days, and none of the meat you sacrifice at evening on the first day shall remain overnight until morning.",
+      "dynamic": "No yeast may be found anywhere in your territory for seven days, and none of the meat you sacrifice on the evening of the first day may be left overnight until morning.",
+      "exegetical_note": "CRITICAL GLOSS OVERRIDE: Qal yiqtol יָלִין (#10) comes from לוּן I (H3885a, ‘lodge / remain overnight’; Swete LXX κοιμηθήσεται), overriding the automated OSHB homograph gloss ‘murmur; cause to murmur’ (from H3885b). Echoes Exod 13:7 by banning שְׂאֹר (H7603, ‘leaven / sourdough starter,’ distinct from baked חָמֵץ in v. 3, though Swete LXX renders both as ζύμη) throughout Israel’s entire territory (בְּכָל־גְּבֻלְךָ, H1366) for all seven days. The second clause echoes Exod 12:10 and 34:25, prohibiting leaving any portion (partitive מִן־הַבָּשָׂר, locked בָּשָׂר H1320) of the first evening’s Passover meat overnight until dawn. Extant in 1QDeutᵃ (1Q4, DJD I, strictly extant at 16:4, 6–7; 4Q30 is lacunose at 16:4–5)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DEU-16-P1",
+      "is_poetry": false,
+      "analytical": "You [sg.] may not sacrifice the Passover within one [any] of your [sg.] gates which YHWH your [sg.] God [is] giving to you [sg.],",
+      "literary": "You may not sacrifice the Passover within any of the towns that Yahweh your God is giving you,",
+      "dynamic": "You are not permitted to sacrifice the Passover offering in any of the towns that Yahweh your God is giving you;",
+      "exegetical_note": "Marks a watershed centralization ordinance: whereas the original Egypt Passover was slaughtered at individual family doorposts (Exod 12:3–7), once settled in Canaan Israel may no longer sacrifice the Passover in local settlements (בְּאַחַד שְׁעָרֶיךָ, locked Deuteronomic idiom ‘within any of your gates/towns’; Swete LXX ἐν οὐδεμιᾷ τῶν πόλεών σου ‘in any of your cities’). Legal prohibition idiom לֹא תוּכַל (יָכֹל H3201, lit. ‘you are not able,’ i.e., ‘you are not permitted’) matches 12:17 and 17:15. MORPHOLOGY NOTE: Token #12 לָךְ (‘to you’) is a standard masculine singular pausal form (2ms) automatedly mis-tagged Sp2fs in OSHB; it agrees with masculine corporate Israel (אֱלֹהֶיךָ). Overrides automated gloss ‘rulers; judges’ on אֱלֹהֶיךָ (H430). Contains H3068 (#5 of 22). All Qumran scrolls are lacunose at 16:5."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DEU-16-P1",
+      "is_poetry": false,
+      "analytical": "but rather at [to] the place which YHWH your [sg.] God will choose to cause his name to dwell there, you [sg.] shall sacrifice the Passover in the evening, at [the] going-down of the sun—[the] appointed-time of your [sg.] going-out from Egypt.",
+      "literary": "but only at the place Yahweh your God will choose to make his name dwell shall you sacrifice the Passover, in the evening as the sun sets, at the appointed time of your departure from Egypt.",
+      "dynamic": "instead, you must sacrifice the Passover offering only at the place Yahweh your God will choose to make his name dwell. Slaughter it in the evening at sunset, at the appointed time when you departed from Egypt.",
+      "exegetical_note": "Restricts Passover slaughter exclusively (כִּי אִם־) to the single chosen sanctuary, employing the full Name-Theology formula (לְשַׁכֵּן שְׁמוֹ שָׁם, SP past בחר ‘has chosen’; Swete LXX passive ἐπικληθῆναι). Precisely defines the sacrifice hour as בָּעָרֶב כְּבוֹא הַשֶּׁמֶשׁ (‘in the evening at the setting of the sun,’ Swete LXX ἑσπέρας πρὸς δυσμὰς ἡλίου), clarifying the Exodus/Leviticus temporal idiom בֵּין הָעַרְבָּיִם (‘between the two evenings,’ Exod 12:6; Lev 23:5) and tying it directly to the historical hour of redemption via locked מוֹעֵד (H4150, ‘appointed time’—its sole occurrence across chapters 12–26). Contains H3068 (#6 of 22) and H430 (overriding ‘rulers; judges’). DOUBLE DSS WITNESS: Both 4QDeutᶜ (4Q30, 16:6–11) and 1QDeutᵃ (1Q4, 16:6–7) are extant here."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DEU-16-P1",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall boil [cook] and eat [it] in the place which YHWH your [sg.] God will choose in it; and you [sg.] shall turn in the morning and go to your [sg.] tents.",
+      "literary": "And you shall cook and eat it at the place that Yahweh your God will choose; then in the morning you may turn back and go to your tents.",
+      "dynamic": "You must cook it and eat it at the place Yahweh your God will choose, and in the morning you may head back to your homes.",
+      "exegetical_note": "MAJOR PHILOLOGICAL & CANONICAL CRUX (וּבִשַּׁלְתָּ): Piel weqatal וּבִשַּׁלְתָּ (בָּשַׁל H1310) denotes primarily ‘boil’ (as in Exod 12:9; Deut 14:21) and more broadly ‘cook’ (e.g., 2 Sam 13:8). This stands in well-known tension with Exod 12:9, which explicitly forbids boiling the Passover lamb in water (בָשֵׁל מְבֻשָּׁל בַּמָּיִם) and mandates fire-roasting (צְלִי־אֵשׁ). Within the OT itself, 2 Chr 35:13 harmonizes both statutes by describing Josiah’s Passover as וַיְבַשְּׁלוּ הַפֶּסַח בָּאֵשׁ (‘they cooked/boiled the Passover in fire’) while boiling the supplementary offerings in pots, and Swete LXX here explicitly doubles the verb to harmonize both traditions: καὶ ἑψήσεις καὶ ὀπτήσεις (‘and you shall boil and roast’). OAV preserves ‘boil [cook]’ transparently while OLV and ODV render ‘cook.’ Closing phrase לְאֹהָלֶיךָ (‘to your tents,’ אֹהֶל H168; Swete LXX εἰς τοὺς οἴκους σου ‘to your houses’) is either a traditional idiom for returning home (cf. 2 Sam 20:1; 1 Kgs 8:66) or refers to returning to pilgrim encampments around the sanctuary for the remaining festival days (v. 8). SP reads perfect בחר (‘has chosen’). Contains H3068 (#7 of 22) and H430. DOUBLE DSS WITNESS: Both 4QDeutᶜ (4Q30) and 1QDeutᵃ (1Q4, reaching the end of its ch. 16 coverage at 16:7) are extant here."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DEU-16-P1",
+      "is_poetry": false,
+      "analytical": "Six days you [sg.] shall eat unleavened-bread, and on the seventh day [is] a solemn-assembly [closing-gathering] to YHWH your [sg.] God; you [sg.] shall not do work.",
+      "literary": "For six days you shall eat unleavened bread, and on the seventh day there shall be a solemn assembly to Yahweh your God; you shall do no work.",
+      "dynamic": "For six days you must eat unleavened bread, and on the seventh day hold a solemn assembly to Yahweh your God; on that day you must do no work.",
+      "exegetical_note": "Harmonizes with Exod 13:6 and Lev 23:8: six days of eating locked מַצּוֹת (‘unleavened bread,’ H4682) lead into the seventh closing day (completing the seven-day total of v. 3), designated locked עֲצֶרֶת (H6116, ‘solemn assembly / closing gathering,’ harmonized verbatim with Lev 23:36 and Num 29:35, where the same term crowns the closing day of Booths; Swete LXX ἐξόδιον, ἑορτὴ ‘a closing festival’). SWETE LXX PLUS: After MT’s succinct work ban לֹא תַעֲשֶׂה מְלָאכָה (‘you shall do no work,’ H4399), Swete LXX appends the meal-preparation exception harmonized from Exod 12:16: πλὴν ὅσα ποιηθήσεται ψυχῇ (‘except whatever must be prepared for each person [to eat]’). Contains H3068 (#8 of 22) and H430 (overriding ‘rulers; judges’). Extant in 4QDeutᶜ (4Q30, 16:6–11)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DEU-16-P2",
+      "is_poetry": false,
+      "analytical": "Seven weeks you [sg.] shall count for yourself; from [the] beginning of [the] sickle in the standing-grain you [sg.] shall begin to count seven weeks.",
+      "literary": "You shall count off seven weeks for yourself; from the time the sickle is first laid to the standing grain, begin to count seven weeks.",
+      "dynamic": "Count off seven weeks for yourself, starting the day you first put the sickle to the standing grain.",
+      "exegetical_note": "WLC paragraph start introducing the Festival of Weeks (vv. 9–12, parallel to Exod 23:16; 34:22; Lev 23:15–21; Num 28:26–31; later Shavuot/Pentecost). CRITICAL DOUBLE GLOSS OVERRIDE: Both Hiphil verb tokens—#5 מֵהָחֵל (InfConst) and #8 תָּחֵל (Yiqtol 2ms)—belong to חָלַל III (H2490a, ‘begin’; decisively confirmed by Swete LXX ἀρξαμένου ... ἄρξῃ), overriding the automated OSHB homograph gloss ‘pollute; defile; profane’ (from H2490c)! MORPHOLOGY NOTE: Token #4 לָךְ (‘for yourself’) is a standard 2ms pausal form automatedly mis-tagged Sp2fs in OSHB. Rare noun חֶרְמֵשׁ (‘sickle,’ H2770) occurs only twice in the OT (here and 23:26), paired with קָמָה (‘standing grain,’ H7054, marking the opening of spring barley harvest corresponding to the Firstfruits Sheaf in Lev 23:10–15). Notice WLC spells ‘weeks’ (שָׁבוּעַ H7620) defectively at #2 (שָׁבֻעֹת) and plene at #11 (שָׁבֻעוֹת). Extant in 4QDeutᶜ (4Q30)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DEU-16-P2",
+      "is_poetry": false,
+      "analytical": "Then you [sg.] shall keep [the] Pilgrim-Festival of Weeks to YHWH your [sg.] God, [with] a measure [tribute] of a freewill-offering of your [sg.] hand which you [sg.] shall give, according as YHWH your [sg.] God blesses you [sg.].",
+      "literary": "Then you shall celebrate the Festival of Weeks to Yahweh your God with the tribute of a freewill offering from your hand, which you shall give in proportion to how Yahweh your God blesses you.",
+      "dynamic": "Then celebrate the Festival of Weeks to Yahweh your God by bringing a freewill offering from your own hand, giving in proportion to how Yahweh your God has blessed you.",
+      "exegetical_note": "Locked festival title חַג שָׁבֻעוֹת (OAV ‘Pilgrim-Festival of Weeks,’ OLV/ODV ‘Festival of Weeks,’ matching Exod 34:22 and Lev 23; Swete LXX ἑορτὴν ἑβδομάδων). OT HAPAX LEGOMENON: Token #6 מִסַּת (construct of מִסָּה H4530, occurring solely here in the entire Hebrew Bible; BDB ‘sufficiency / measure / tribute,’ cognate with Aramaic מִסַּת ‘enough’ and Hebrew מַס ‘tribute’) pairs with נִדְבַת יָדְךָ (‘a freewill offering of your hand,’ נְדָבָה H5071). Rather than imposing a flat fixed levy (compare the corporate offerings of Lev 23:17–20; Num 28:26–31), Deuteronomy grounds personal festival giving in voluntary gratitude proportional to divine blessing (כַּאֲשֶׁר יְבָרֶכְךָ, locked בָּרַךְ H1288; Swete LXX paraphrases מִסַּת נִדְבַת יָדְךָ as καθότι ἡ χείρ σου ἰσχύει ‘according as your hand has strength’ and substitutes δῷ ‘gives’ for ‘blesses’). Contains 2× H3068 (#9–10 of 22) and 2× H430. Extant in 4QDeutᶜ (4Q30)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DEU-16-P2",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall rejoice before [the face of] YHWH your [sg.] God—you [sg.], and your [sg.] son and your [sg.] daughter, and your [sg.] male-servant and your [sg.] female-servant, and the Levite who [is] within your [sg.] gates, and the sojourner [resident-alien] and the fatherless [orphan] and the widow who [are] in your [sg.] midst—in the place which YHWH your [sg.] God will choose to cause his name to dwell there.",
+      "literary": "And you shall rejoice before Yahweh your God—you and your son and your daughter, your male servant and your female servant, the Levite who is within your gates, and the resident alien, the fatherless, and the widow who are among you—at the place Yahweh your God will choose to make his name dwell.",
+      "dynamic": "Rejoice in the presence of Yahweh your God at the place Yahweh your God will choose to make his name dwell—you, your sons and daughters, your male and female servants, the Levites living in your towns, and the resident aliens, the fatherless, and the widows living among you.",
+      "exegetical_note": "Showcases Deuteronomy’s signature humanitarian festival ethic: joyful sanctuary feasting (שָׂמַח H8055) must embrace not only the landowner’s immediate household and household servants (locked עֶבֶד H5650 ‘male servant’ + אָמָה H519 ‘female servant,’ distinct from Egyptian bondage ‘slave’ in v. 12), but also the landless Levite (locked לֵוִי H3881) within Israel’s towns (בִּשְׁעָרֶיךָ) and the classic vulnerable triad—the resident alien (locked גֵּר H1616), the fatherless (יָתוֹם H3490), and the widow (אַלְמָנָה H490; echoing 14:29). Closes with the full Name-Theology formula (לְשַׁכֵּן שְׁמוֹ שָׁם; SP past בחר; Swete LXX passive ἐπικληθῆναι). SWETE LXX MINUSES: Swete LXX omits Κυρίου before the first ‘your God’ (ἐναντίον τοῦ θεοῦ σου), omits ‘who is within your gates’ after ‘the Levite,’ and shifts ‘in your midst’ to 2mp ἐν ὑμῖν. Contains 2× H3068 (#11–12 of 22) and 2× H430. 4QDeutᶜ (4Q30) reaches the end of its 16:6–11 segment here."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DEU-16-P2",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall remember that a slave you [sg.] were in Egypt; and you [sg.] shall keep and do these statutes.",
+      "literary": "Remember that you were a slave in Egypt, and be careful to keep and carry out these statutes.",
+      "dynamic": "Remember that you were once slaves in Egypt, and be careful to obey these statutes.",
+      "exegetical_note": "Grounds the radical social inclusivity of v. 11 in Israel’s own historical memory of bondage (כִּי־עֶבֶד הָיִיתָ בְּמִצְרָיִם, locked עֶבֶד H5650 here ‘slave,’ echoing 5:15; 15:15; 24:18, 22): a redeemed nation of former slaves must never exclude servants, landless Levites, aliens, orphans, or widows from joyful worship. Concludes the Festival of Weeks unit with locked הַחֻקִּים (‘the statutes,’ חֹק H2706; Swete LXX renders τὰς ἐντολὰς ταύτας ‘these commandments’ and expands בְּמִצְרָיִם to ἐν γῇ Αἰγύπτῳ ‘in the land of Egypt’). All Qumran scrolls are lacunose across 16:12–20."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DEU-16-P3",
+      "is_poetry": false,
+      "analytical": "[The] Pilgrim-Festival of Booths you [sg.] shall keep for yourself seven days, when you [sg.] gather-in from your [sg.] threshing-floor and from your [sg.] winepress.",
+      "literary": "You shall celebrate the Festival of Booths for seven days, after you have gathered in the produce from your threshing floor and your winepress.",
+      "dynamic": "Celebrate the Festival of Shelters for seven days after you have gathered in the harvest from your threshing floor and your winepress.",
+      "exegetical_note": "WLC paragraph start introducing the autumn pilgrimage climax (vv. 13–15): locked חַג הַסֻּכֹּת (חַג H2282 + סֻכָּה H5521, harmonized with Lev 23:34 as OAV ‘Pilgrim-Festival of Booths,’ OLV ‘Festival of Booths,’ ODV ‘Festival of Shelters’; Swete LXX Ἑορτὴν σκηνῶν). Temporal infinitive בְּאָסְפְּךָ (אָסַף H622, ‘when you gather in’) links the festival explicitly to the ‘Festival of Ingathering’ (חַג הָאָסִף, Exod 23:16; 34:22; Lev 23:39), celebrating the completed harvest of both summer grain (גֹּרֶן H1637, ‘threshing floor’) and autumn vintage/olive oil (יֶקֶב H3342, ‘winepress’). Unlike Lev 23:36 and Num 29:35 (which append an eighth-day closing עֲצֶרֶת), Deuteronomy focuses strictly on the seven joyful pilgrimage days."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DEU-16-P3",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall rejoice in your [sg.] pilgrim-festival—you [sg.], and your [sg.] son and your [sg.] daughter, and your [sg.] male-servant and your [sg.] female-servant, and the Levite, and the sojourner [resident-alien], and the fatherless [orphan], and the widow who [are] within your [sg.] gates.",
+      "literary": "You shall rejoice in your festival—you and your son and your daughter, your male servant and your female servant, and the Levite, the resident alien, the fatherless, and the widow who are within your gates.",
+      "dynamic": "Rejoice during your festival—you, your sons and daughters, your male and female servants, and the Levites, resident aliens, fatherless, and widows living in your towns.",
+      "exegetical_note": "Mirrors the inclusive rejoicing roster of v. 11, gathering all four economically vulnerable groups—the Levite, the resident alien (locked גֵּר H1616), the fatherless (יָתוֹם H3490), and the widow (אַלְמָנָה H490)—under the unified Deuteronomic locator אֲשֶׁר בִּשְׁעָרֶיךָ (‘who are within your gates/towns’; Swete LXX ἐν ταῖς πόλεσίν σου). Festival joy (שָׂמַח H8055) is explicitly commanded as a communal covenant duty rather than a private luxury."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DEU-16-P3",
+      "is_poetry": false,
+      "analytical": "Seven days you [sg.] shall keep-a-pilgrim-festival to YHWH your [sg.] God in the place which YHWH will choose; for YHWH your [sg.] God will bless you [sg.] in all your [sg.] produce [yield] and in all [the] work of your [sg.] hands, so that you [sg.] shall be altogether [surely] joyful.",
+      "literary": "For seven days you shall celebrate the festival to Yahweh your God at the place that Yahweh will choose, for Yahweh your God will bless you in all your produce and in all the work of your hands, so that you will be nothing but joyful.",
+      "dynamic": "For seven days celebrate the festival to Yahweh your God at the place Yahweh will choose, for Yahweh your God will bless you in all your harvest and in all the work of your hands, so that you will be truly joyful.",
+      "exegetical_note": "Triple H3068 verse (#13–15 of 22, with 2× H430 overriding ‘rulers; judges’) crowning the Festival of Booths with cognate verb תָּחֹג (חָגַג H2287, ‘keep a pilgrim festival’) and the radiant closing command וְהָיִיתָ אַךְ שָׂמֵחַ (restrictive/emphatic particle אַךְ H389 + adjective שָׂמֵחַ H8056, literally ‘and you shall be only/nothing but joyful,’ i.e., ‘altogether/truly joyful’—giving Sukkot its enduring liturgical identity as the season of unalloyed joy). Divine blessing (locked בָּרַךְ H1288) covers both agricultural yield (תְּבוּאָה H8393) and every human craft (מַעֲשֵׂה יָדֶיךָ). SP reads perfect בחר (‘has chosen’). Swete LXX expands the second יְהוָה to Κύριος ὁ θεός σου, renders causal כִּי conditionally (ἐὰν δὲ ‘and if’), and omits the intensifying particle אַךְ (καὶ ἔσῃ εὐφραινόμενος)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DEU-16-P4",
+      "is_poetry": false,
+      "analytical": "Three times in the year all your [sg.] males shall appear [before] [the] face of YHWH your [sg.] God in the place which he will choose: at [the] Pilgrim-Festival of Unleavened-Bread, and at [the] Pilgrim-Festival of Weeks, and at [the] Pilgrim-Festival of Booths; and none shall appear [before] [the] face of YHWH empty-handed;",
+      "literary": "Three times a year all your males shall appear before Yahweh your God at the place he will choose: at the Festival of Unleavened Bread, the Festival of Weeks, and the Festival of Booths. None shall appear before Yahweh empty-handed;",
+      "dynamic": "Three times each year all your men must appear before Yahweh your God at the place he will choose: at the Festival of Unleavened Bread, the Festival of Weeks, and the Festival of Shelters. No one may appear before Yahweh empty-handed;",
+      "exegetical_note": "Summarizes the three annual male pilgrimage festivals (harmonized closely with Exod 23:14–17; 34:23), uniting all three locked titles in one canonical triad: Festival of Unleavened Bread (חַג הַמַּצּוֹת), Festival of Weeks (חַג הַשָּׁבֻעוֹת), and Festival of Booths/Shelters (חַג הַסֻּכּוֹת; Swete LXX σκηνοπηγίας, cf. John 7:2). Collective noun כָל־זְכוּרְךָ (זָכוּר H2138, ‘all your males,’ 4× OT: Exod 23:17; 34:23; Deut 16:16; 20:13) specifies mandatory male representation while vv. 11 and 14 warmly include whole families. FAMOUS VOCALIZATION CRUX (יֵרָאֶה אֶת־פְּנֵי, 2×): Both occurrences (#4, #21) are pointed by the Masoretes as Niphal passive יֵרָאֶה (‘shall appear / be seen’; echoed in Swete LXX ὀφθήσεται / ὀφθήσῃ), yet both retain the definite direct-object marker אֶת־פְּנֵי (‘the face of Yahweh’)—preserving the older consonantal Qal active idiom יִרְאֶה אֶת־פְּנֵי יְהוָה (‘shall see the face of Yahweh,’ an ANE royal-audience expression revocalized Niphal out of reverence, cf. Exod 23:15, 17; 34:20, 23; Ps 42:3; Isa 1:12). Adverb רֵיקָם (‘empty-handed,’ H7387) transitions directly into v. 17. SP reads perfect בחר (‘has chosen’); Swete LXX supplies Κύριος after יִבְחָר, shifts the second verb to 2ms οὐκ ὀφθήσῃ, and expands the second יְהוָה to Κυρίου τοῦ θεοῦ σου. Contains 2× H3068 (#16–17 of 22) and H430."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DEU-16-P4",
+      "is_poetry": false,
+      "analytical": "each man according to [the] gift of his hand, according to [the] blessing of YHWH your [sg.] God which he has given to you [sg.].",
+      "literary": "each man shall give according to the gift he is able to bring, in keeping with the blessing that Yahweh your God has given you.",
+      "dynamic": "each man must give in proportion to his means, according to the blessing that Yahweh your God has given you.",
+      "exegetical_note": "Clarifies the prohibition against appearing empty-handed (v. 16b) with Deuteronomy’s compassionate proportionality principle: אִישׁ כְּמַתְּנַת יָדוֹ (‘each man according to the gift of his hand,’ מַתָּנָה H4979; Swete LXX κατὰ δύναμιν τῶν χειρῶν ὑμῶν ‘according to the ability of your [pl.] hands’), measured directly by כְּבִרְכַּת יְהוָה אֱלֹהֶיךָ (‘according to the blessing of Yahweh your God,’ בְּרָכָה H1293, echoing v. 10 and anticipating 2 Cor 8:12). MORPHOLOGY NOTE: Token #9 לָךְ (‘to you’) is a standard masculine singular pausal form (2ms) automatedly mis-tagged Sp2fs in OSHB. Contains H3068 (#18 of 22) and H430 (overriding ‘rulers; judges’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DEU-16-P5",
+      "is_poetry": false,
+      "analytical": "Judges and officers you [sg.] shall appoint [give] for yourself in all your [sg.] gates which YHWH your [sg.] God [is] giving to you [sg.], according to your [sg.] tribes; and they shall judge the people [with] judgment of righteousness [just judgment].",
+      "literary": "You shall appoint judges and officers for yourself in all the towns that Yahweh your God is giving you, tribe by tribe, and they shall render righteous judgment for the people.",
+      "dynamic": "Appoint judges and officials for each of your tribes in every town that Yahweh your God is giving you, and they must judge the people with fair and righteous judgment.",
+      "exegetical_note": "WLC paragraph start inaugurating Deuteronomy’s constitutional charter of Israel’s four covenant offices (16:18–18:22): judges (16:18–20; 17:8–13), king (17:14–20), Levitical priests (18:1–8), and prophet (18:15–22)—all subordinate to Yahweh’s Torah. Municipal courts convened at city gates (בְּכָל־שְׁעָרֶיךָ, ‘in all your gates/towns’; Swete LXX ἐν ταῖς πόλεσίν σου), staffed by judges (שֹׁפְטִים, H8199) and administrative officers/scribes (שֹׁטְרִים, H7860, echoing 1:15–16; Swete LXX γραμματοεισαγωγεῖς ‘court clerks/recorders’). CRITICAL GLOSS OVERRIDES: Token #12 לִשְׁבָטֶיךָ (locked שֵׁבֶט H7626, ‘according to your tribes’) overrides automated gloss ‘rod; staff’; and token #15 הָעָם (locked עַם H5971, ‘the people’) overrides ‘kinsman.’ Closes with resonant cognate syntax וְשָׁפְטוּ ... מִשְׁפַּט־צֶדֶק (locked מִשְׁפָּט H4941 + צֶדֶק H6664, ‘judge with righteous judgment’). Contains H3068 (#19 of 22) and H430."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DEU-16-P5",
+      "is_poetry": false,
+      "analytical": "You [sg.] shall not bend [pervert] judgment [justice]; you [sg.] shall not show-partiality [lit. recognize faces], and you [sg.] shall not take a bribe, for the bribe blinds [the] eyes of [the] wise and twists [subverts] [the] words [cause] of [the] righteous.",
+      "literary": "You shall not distort justice; you shall not show partiality, nor shall you take a bribe, for a bribe blinds the eyes of the wise and twists the case of the righteous.",
+      "dynamic": "Do not twist justice or play favorites, and never take a bribe; a bribe blinds even the wise and corrupts the words of righteous people.",
+      "exegetical_note": "CRITICAL GLOSS OVERRIDES: Token #5 תַכִּיר (Hiphil of נָכַר I H5234a, in the judicial idiom לֹא תַכִּיר פָּנִים, literally ‘do not recognize faces,’ i.e., ‘do not show partiality,’ echoing 1:17) MUST override the automated OSHB homograph gloss ‘act; treat as foreign; disguise’ (from H5234b); and token #13 עֵינֵי (עַיִן H5869, ‘eyes’) overrides ‘spring; partridge-spring.’ The anti-bribery maxim echoes Exod 23:8 nearly verbatim (substituting חֲכָמִים ‘the wise’ for the פִּקְחִים ‘the clear-sighted’ of Exod 23:8), using intense Piel verbs יְעַוֵּר (‘blinds,’ עָוַר H5786) and וִיסַלֵּף (‘twists/subverts,’ סָלַף H5557) against דִּבְרֵי צַדִּיקִם (‘the words/cause of the righteous,’ WLC defective plural spelling). SWETE LXX MINUS: Swete LXX omits the opening prohibition לֹא־תַטֶּה מִשְׁפָּט (‘you shall not pervert justice’) and shifts the remaining prohibitions to 3mp (οὐκ ἐπιγνώσονται ... οὐδὲ λήμψονται, referring directly to the judges of v. 18)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "DEU-16-P5",
+      "is_poetry": false,
+      "analytical": "Righteousness, righteousness [Justice, justice] you [sg.] shall pursue, in-order-that you [sg.] may live and possess the land which YHWH your [sg.] God [is] giving to you [sg.].",
+      "literary": "Justice, and only justice, you shall pursue, so that you may live and possess the land that Yahweh your God is giving you.",
+      "dynamic": "You must pursue justice, and justice alone, so that you may live and take possession of the land that Yahweh your God is giving you.",
+      "exegetical_note": "One of the most celebrated ethical imperatives of the Hebrew Bible: geminate reduplication צֶדֶק צֶדֶק תִּרְדֹּף (צֶדֶק H6664 doubled + רָדַף H7291 ‘pursue/chase’) conveys absolute exclusivity and relentless urgency (‘justice, and only justice’; compare Swete LXX adverbial rendering δικαίως τὸ δίκαιον διώξῃ ‘righteously pursue what is righteous,’ i.e., pursue justice by just means). National survival and continued possession of the Promised Land (תִּחְיֶה וְיָרַשְׁתָּ, יָרַשׁ H3423) hinge directly on judicial integrity. MORPHOLOGY NOTE: Token #13 לָךְ (‘to you’) is a standard masculine singular pausal form (2ms) automatedly mis-tagged Sp2fs in OSHB. Swete LXX shifts the purpose verbs to 2mp and expands to ἵνα ζῆτε καὶ εἰσελθόντες κληρονομήσητε (‘that you may live and enter to inherit’). Contains H3068 (#20 of 22) and H430."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "DEU-16-P6",
+      "is_poetry": false,
+      "analytical": "You [sg.] shall not plant for yourself an Asherah [Asherah-pole]—any tree [wood]—beside [the] altar of YHWH your [sg.] God which you [sg.] make for yourself.",
+      "literary": "You shall not plant for yourself an Asherah of any kind of tree beside the altar you make for Yahweh your God.",
+      "dynamic": "Never set up a wooden Asherah pole or plant any sacred tree beside the altar you build for Yahweh your God.",
+      "exegetical_note": "WLC paragraph start opening a trio of cultic-purity statutes (16:21–17:1: Asherah, sacred pillar, blemished sacrifice) purposefully placed between local judges (16:18–20) and capital idolatry trials (17:2–7), uniting social justice with pure worship. Appositional phrase אֲשֵׁרָה כָּל־עֵץ (H842 + H6086, ‘an Asherah [pole]—any tree/wood’) bans both carved wooden cult poles and living sacred trees dedicated to the Canaanite fertility goddess Asherah alongside Yahweh’s altar (contrast popular syncretism attested at Kuntillet Ajrud and condemned in 1 Kgs 14:15; 2 Kgs 21:7). MORPHOLOGY NOTE: Token #13 לָּךְ (‘for yourself’) is a standard 2ms pausal form automatedly mis-tagged Sp2fs in OSHB. Swete LXX renders אֲשֵׁרָה as ἄλσος (‘sacred grove’), omits Κυρίου before τοῦ θεοῦ σου, and turns the closing relative clause into a second prohibition (πᾶν ξύλον ... οὐ ποιήσεις σεαυτῷ). Contains H3068 (#21 of 22) and H430. 4QDeutᶜ (4Q30) resumes its final ch. 16 coverage at 16:21–22."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "DEU-16-P6",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall not set-up for yourself a sacred-pillar [standing-stone], which YHWH your [sg.] God hates.",
+      "literary": "Nor shall you set up for yourself a sacred pillar, which Yahweh your God hates.",
+      "dynamic": "And never erect a sacred stone pillar for yourself, for Yahweh your God hates such things.",
+      "exegetical_note": "WLC paragraph start reinforcing v. 21 by banning any Canaanite cultic standing stone (locked מַצֵּבָה H4676, ‘sacred pillar / standing stone’; Swete LXX στήλην; contrast legitimate patriarchal and Sinai memorial pillars in Gen 28:18; Exod 24:4 with forbidden cultic pillars here and in Lev 26:1; Deut 7:5; 12:3). CRITICAL GLOSS OVERRIDE: Hiphil yiqtol תָקִים (קוּם H6965, ‘set up / erect’) overrides the automated OSHB gloss ‘Leb Qamay.’ Relative clause אֲשֶׁר שָׂנֵא יְהוָה אֱלֹהֶיךָ (שָׂנֵא H8130, ‘which Yahweh your God hates’) uses stark covenant-rejection language (Swete LXX pluralizes the relative pronoun to ἃ ἐμίσησεν ‘things which he hated,’ embracing both the Asherah of v. 21 and the pillar of v. 22). Contains H3068 (#22 of 22) and H430 (overriding ‘rulers; judges’). Extant in 4QDeutᶜ (4Q30, 16:21–22)."
+    }
+  ]
+}

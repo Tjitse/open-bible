@@ -1,0 +1,329 @@
+{
+  "book_code": "ISA",
+  "book_name": "Isaiah",
+  "chapter": 14,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "ISA-14-P1",
+      "title": "Compassion on Jacob and Opening of the Taunt Song",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "ISA-14-P2",
+      "title": "The Earth Rejoices and Sheol Awakens",
+      "start_verse": 5,
+      "end_verse": 11
+    },
+    {
+      "id": "ISA-14-P3",
+      "title": "The Fall of the Shining One, Son of Dawn",
+      "start_verse": 12,
+      "end_verse": 21
+    },
+    {
+      "id": "ISA-14-P4",
+      "title": "Babylon Swept Away and Assyria Shattered",
+      "start_verse": 22,
+      "end_verse": 27
+    },
+    {
+      "id": "ISA-14-P5",
+      "title": "Oracle Against Philistia in the Year King Ahaz Died",
+      "start_verse": 28,
+      "end_verse": 32
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "ISA-14-P1",
+      "is_poetry": true,
+      "analytical": "For YHWH will have-compassion on Jacob,\nand he will choose Israel still-again,\nand he will settle them upon their own ground;\nand the sojourner will join-himself to them,\nand they will attach-themselves to [the] house of Jacob.",
+      "literary": "For Yahweh will show mercy to Jacob,\nand choose Israel all over again,\nsettling them on their own soil;\nthe resident alien will unite with them\nand cling to the house of Jacob.",
+      "dynamic": "For Yahweh will show compassion to Jacob,\nand will once again choose Israel as his own,\nsettling them back in their homeland.\nForeigners will join themselves to them,\nand unite with the house of Jacob.",
+      "exegetical_note": "A Masoretic paragraph break marks the theological hinge between Babylon’s doom (ch. 13) and Israel’s restoration (vv. 1–2). Piel יְרַחֵם (רָחַם H7355, ‘have compassion’, directly reversing the Medes’ pitiless לֹא יְרַחֵמוּ in 13:18) pairs with Qal weqatal וּבָחַר עוֹד (‘will choose again’, בָּחַר H977) and Hiphil וְהִנִּיחָם (נוּחַ H3240, ‘settle / give rest on their ground’, אֲדָמָה H127). Niphal וְנִלְוָה (לָוָה I H3867, ‘join oneself’, distinct from homograph לָוָה II ‘borrow’) and Niphal וְנִסְפְּחוּ (סָפַח H5596, ‘attach themselves’) envision resident foreigners (הַגֵּר H1616, which the Septuagint renders with the Aramaic loanword ὁ γιώρας ‘proselyte’) uniting with restored Israel."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "ISA-14-P1",
+      "is_poetry": true,
+      "analytical": "And peoples will take them and bring them to their place,\nand [the] house of Israel will possess them as an inheritance upon [the] ground of YHWH for male-servants and for female-servants;\nand they will become captors to their captors,\nand they will have-dominion over their oppressors.",
+      "literary": "Nations will escort them back to their own home,\nand Israel’s house will hold them as male and female servants on Yahweh’s soil;\nthey will capture their former captors\nand govern those who once drove them hard.",
+      "dynamic": "Nations will escort them back to their own home,\nand the house of Israel will claim them as male and female servants on the land of Yahweh.\nThey will hold captive those who once held them captive,\nand rule over their former oppressors.",
+      "exegetical_note": "Describes a dramatic reversal of exile: Hithpael וְהִתְנַחֲלוּם (נָחַל H5157, ‘take them as an enduring inheritance / possession’, compare Lev 25:46) takes place עַל אַדְמַת יְהוָה (‘upon the ground of Yahweh’, H127 + H3068). The closing bicolon plays on reciprocal participles: שֹׁבִים לְשֹׁבֵיהֶם (‘captors to their captors’, שָׁבָה H7617) and Qal weqatal וְרָדוּ (רָדָה I H7287, ‘rule / have dominion over’, distinct from homograph רָדָה II ‘scrape out’) governing נֹגְשֵׂיהֶם (‘their taskmasters / oppressors’, נָגַשׂ H5065, the Exodus oppressor term from Exod 3:7)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "ISA-14-P1",
+      "is_poetry": true,
+      "analytical": "And it will come-to-be in [the] day YHWH gives-rest to you\nfrom your pain and from your turmoil,\nand from the hard bondage with which you were made-to-serve,",
+      "literary": "On the day Yahweh grants you rest\nfrom your sorrow and your torment,\nand from the grinding labor exacted from you,",
+      "dynamic": "On the day Yahweh finally gives you rest\nfrom your suffering, your restless turmoil,\nand the harsh slavery forced upon you,",
+      "exegetical_note": "Opens a new Masoretic paragraph introducing the celebrated taunt song (vv. 4–21) in explicit Exodus language: Hiphil infinitive הָנִיחַ (‘giving rest’, נוּחַ H5117) delivers Israel from עֹצֶב (‘pain / grief’, עֹצֶב I H6090, distinct from homograph עֹצֶב II ‘idol’; Septuagint τῆς ὀδύνης), רֹגֶז (‘agitation / turmoil’, H7267), and הָעֲבֹדָה הַקָּשָׁה אֲשֶׁר עֻבַּד־בָּךְ (‘the hard bondage with which service was exacted from you’, Pual of עָבַד H5647, echoing Exod 1:14 and Deut 26:6). Note the final בָּךְ at silluq: either a pausal 2ms suffix (continuing לְךָ, עָצְבְּךָ, and רָגְזֶךָ, since 2ms בְּךָ becomes בָּךְ in pause) or a 2fs suffix (as tagged in OSHB) addressing personified Israel."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "ISA-14-P1",
+      "is_poetry": true,
+      "analytical": "that you will lift-up this taunt-song against [the] king of Babylon and say:\n“How has [the] oppressor ceased,\nhow has [the] insolent-fury [MT: golden-exactress] ceased!",
+      "literary": "you will launch this taunt against Babylon’s king and cry:\n“How silent the taskmaster lies!\nHow his insolent rage has ended!",
+      "dynamic": "you will sing this taunt song over the king of Babylon:\n“How the tyrant has come to an end,\nhow his raging arrogance has ceased!",
+      "exegetical_note": "Introduces the מָשָׁל (‘proverb / taunt song’, H4912; Septuagint θρῆνον ‘dirge / lament’, compare Hab 2:6; Mic 2:4), cast in the limping 3+2 qinah (lament) cadence beginning with classic dirge exclamation אֵיךְ (‘How!’, H349; compare Lam 1:1). The final word is a renowned textual crux: the Masoretic Text vocalizes the hapax מַדְהֵבָה (H4062, linked to Aramaic דְּהַב ‘gold’, hence ‘exactress of gold’ or ‘golden fury’), whereas the Great Isaiah Scroll (1QIsaᵃ) reads מרהבה (dalet/resh interchange, from רָהַב ‘insolent fury / raging oppression’, aligning closely with the Septuagint ὁ ἐπισπουδαστής ‘the slave-driver / exacter’ and the parallel נֹגֵשׂ ‘oppressor’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "ISA-14-P2",
+      "is_poetry": true,
+      "analytical": "YHWH has broken [the] staff of [the] wicked,\n[the] scepter of rulers,",
+      "literary": "Yahweh has snapped the rod of the wicked,\nthe scepter of tyrants,",
+      "dynamic": "Yahweh has shattered the rod of the wicked,\nthe scepter of ruthless rulers—",
+      "exegetical_note": "Qal perfect שָׁבַר (‘has broken’, H7665) attributes the tyrant’s fall squarely to Yahweh, shattering both מַטֶּה (‘staff / rod’, H4294) and שֵׁבֶט (‘scepter / rod’, H7626, recalling Assyria’s rod broken in 9:3 [EV 9:4] and 10:5, 24; note the Septuagint renders both terms τὸν ζυγόν ‘the yoke’). The plural participle מֹשְׁלִים (‘rulers’, מָשַׁל I H4910) creates a subtle wordplay with מָשָׁל (‘taunt song’, v. 4) and Niphal נִמְשָׁלְתָּ (‘you have become like’, v. 10)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "ISA-14-P2",
+      "is_poetry": true,
+      "analytical": "[that] struck peoples in fury\n[with] a blow without turning-aside,\n[that] ruled nations in anger\n[with] persecution without restraint.",
+      "literary": "which battered peoples in hot fury\nwith stroke after unbroken stroke,\nand trod down nations in rage\nwith unchecked pursuit.",
+      "dynamic": "the tyrant who struck down peoples in rage\nwith blow after relentless blow,\nwho trampled the nations in anger\nwith unrestrained oppression.",
+      "exegetical_note": "Two participial modifiers depict Babylon’s relentless imperial brutality: Hiphil מַכֶּה (נָכָה H5221, ‘striking’) with cognate accusative מַכַּת בִּלְתִּי סָרָה (‘a blow without ceasing / turning aside’, H4347 + H1115 + H5627), and Qal רֹדֶה (רָדָה I H7287, ‘ruling / trampling’) with the hapax noun/Hophal participle מֻרְדָּף (‘persecution / relentless pursuit’, H4783) qualified by בְּלִי חָשָׂךְ (‘without holding back’, חָשַׂךְ H2820; Septuagint ἣ οὐκ ἐφείσατο ‘which did not spare’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "ISA-14-P2",
+      "is_poetry": true,
+      "analytical": "At-rest, quiet [is] all the earth;\nthey have broken-forth [with] a ringing-cry!",
+      "literary": "Now the whole earth lies calm and still;\nthey erupt into ringing song.",
+      "dynamic": "Now the whole earth rests in quiet relief,\nand everyone bursts out in joyful song.",
+      "exegetical_note": "Asyndetic Qal perfects נָחָה (‘is at rest’, נוּחַ H5117) and שָׁקְטָה (‘is quiet / undisturbed’, שָׁקַט H8252) depict the world exhaling at the tyrant’s fall. The jubilant idiom פָּצְחוּ רִנָּה (‘break forth into ringing song’, פָּצַח H6476 + רִנָּה H7440) becomes one of Isaiah’s signature restoration expressions across chs. 44–55 (44:23; 49:13; 52:9; 54:1; 55:12)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "ISA-14-P2",
+      "is_poetry": true,
+      "analytical": "Even cypresses have rejoiced over you,\n[the] cedars of Lebanon:\n‘Since you have lain-down,\nthe woodcutter does not come-up against us!’",
+      "literary": "Even the cypresses gloat over you,\nthe cedars of Lebanon as well:\n‘Ever since you stretched out in death,\nno feller climbs up against us!’",
+      "dynamic": "Even the cypresses rejoice over your fall,\nalong with the cedars of Lebanon, saying:\n‘Now that you lie dead and low,\nno feller climbs up to chop us down!’",
+      "exegetical_note": "Personifies Lebanon’s celebrated forests—בְּרוֹשִׁים (‘cypresses / junipers’, H1265) and אַרְזֵי לְבָנוֹן (‘cedars of Lebanon’, H730 + H3844)—which Assyrian and Babylonian monarchs routinely boasted of felling in royal annals to roof their palaces and temples (compare Isa 37:24; Hab 2:17). Qal perfect שָׁכַבְתָּ (‘you have lain down [in death]’, שָׁכַב H7901) anticipates the contrast of royal burials in vv. 18–20, while articular participle הַכֹּרֵת (‘the cutter / feller’, כָּרַת H3772) represents imperial logging expeditions."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "ISA-14-P2",
+      "is_poetry": true,
+      "analytical": "Sheol [underworld] from beneath has trembled for you\nto meet your coming;\nit has roused for you [the] shades [Rephaim], all [the] he-goats [leaders] of [the] earth;\nit has raised-up from their thrones all [the] kings of nations.",
+      "literary": "Sheol below quakes with excitement\nto rush out at your arrival;\nit wakes the shades for you—every chieftain of the earth;\nit lifts every king of the nations up from his throne.",
+      "dynamic": "Sheol below stirs in commotion\nto welcome your arrival;\nit wakes the ghostly shades for you, all the former leaders of the earth,\nand lifts all the kings of the nations from their shadowy thrones.",
+      "exegetical_note": "Shifts dramatically from Lebanon’s heights to the realm of the dead: שְׁאוֹל (‘Sheol’, H7585; Septuagint ὁ ᾅδης ‘Hades’) governs feminine Qal perfect רָגְזָה (‘trembles / is agitated’, רָגַז H7264) before shifting to masculine verbs Polel עוֹרֵר (‘rouses’, עוּר H5782) and Hiphil הֵקִים (‘raises up’, קוּם H6965), reflecting Sheol’s dual grammatical gender in Hebrew. The underworld inhabitants are רְפָאִים (‘shades / Rephaim’, H7496, cognate with Ugaritic rpʾum, royal ancestral spirits of the dead; Septuagint οἱ γίγαντες ‘the giants’), mocked in parallel as עַתּוּדֵי אָרֶץ (literally ‘he-goats / lead rams of the earth’, H6260, a metaphor for earthly chieftains; compare Jer 50:8; Zech 10:3)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "ISA-14-P2",
+      "is_poetry": true,
+      "analytical": "All of them will respond and say to you:\n‘Even you have been made-weak like us!\nTo us you have been made-comparable!’",
+      "literary": "Together they greet you and answer:\n‘Even you have grown frail like us!\nNow you stand matched to our measure!’",
+      "dynamic": "All of them rise to speak and taunt you:\n‘So you too have grown as weak as we are!\nYou have turned out no better than us!’",
+      "exegetical_note": "The shadowy monarchs greet the arriving emperor with bitter irony. Qal יַעֲנוּ (עָנָה I H6030, ‘respond / speak up’) introduces Pual perfect חֻלֵּיתָ (חָלָה H2470, ‘you have been made weak / frail’; Septuagint ἑάλως ‘you were captured’) and Niphal perfect נִמְשָׁלְתָּ (מָשַׁל I H4911, ‘you have been made like / equated’), completing the ironic wordplay on מָשָׁל (‘taunt’, v. 4) and מֹשְׁלִים (‘rulers’, v. 5)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "ISA-14-P2",
+      "is_poetry": true,
+      "analytical": "Brought-down to Sheol [is] your majesty,\n[the] music of your harps;\nbeneath you maggots are spread-as-a-bed,\nand your covering [is] worms.",
+      "literary": "Down to Sheol plunges all your splendor,\nand the murmur of your harps with it;\nmaggots form the pallet under you,\nand worms your woven shroud.",
+      "dynamic": "All your majesty has been dragged down to Sheol,\nalong with the melody of your harps.\nMaggots serve as the mattress beneath you,\nand worms are the blanket over you.",
+      "exegetical_note": "Hophal perfect הוּרַד (יָרַד H3381, ‘has been brought down’) casts the monarch’s גָּאוֹן (‘pomp / majesty’, H1347) and הֶמְיַת נְבָלֶיךָ (‘sound / music of your harps’, H1998 + נֶבֶל II H5035 ‘harp / lute’, distinct from homograph נֶבֶל I ‘skin-bottle’) straight into שְׁאוֹל (‘Sheol’, H7585; Septuagint εἰς ᾅδου). The royal couch is grotesquely inverted: Hophal imperfect יֻצַּע (יָצַע H3331, ‘is spread as a bed’) pairs רִמָּה (‘maggots / decay-worms’, H7415; Septuagint σῆψιν ‘putrefaction’) with מְכַסֶּיךָ תּוֹלֵעָה (‘your covering is worms’, H4374 + H8438; compare Isa 66:24)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "ISA-14-P3",
+      "is_poetry": true,
+      "analytical": "How you have fallen from [the] heavens,\nO Shining-One [Day-Star], son of Dawn!\nYou have been hewn-down to the earth,\nO conqueror [prostrator] over nations!",
+      "literary": "How you have plunged out of the sky,\nO Shining One, son of the Dawn!\nHewn down flat to the earth,\nyou who brought nations to their knees!",
+      "dynamic": "How you have plunged from the heavens,\nO Shining One, son of Dawn!\nYou have been chopped down to the earth,\nyou who once crushed the nations!",
+      "exegetical_note": "Opens the second movement of the taunt song with a second dirge cry אֵיךְ (‘How!’, echoing v. 4). The title הֵילֵל בֶּן־שָׁחַר (hêlēl ben-šāḥar, H1966 + H1121 + H7837) combines the biblical hapax הֵילֵל (‘Shining One / Bright One’, from הָלַל I ‘shine’, compare 13:10) with שָׁחַר (‘Dawn’), evoking the brilliant morning star (Venus) that rises before dawn yet swiftly fades beneath the sun—and drawing on Canaanite mythic motifs of Šaḥar (Dawn) and the rebellious astral deity Athtar. The Septuagint renders ὁ ἑωσφόρος ὁ πρωὶ ἀνατέλλων (‘the Dawn-bringer who rises early’), which Jerome translated into Latin as Lucifer (‘light-bearer’); while later Christian tradition applied the passage typologically to Satan’s fall (compare Luke 10:18), its direct literary referent here is the hubristic king of Babylon (v. 4). Niphal נִגְדַּעְתָּ (גָּדַע H1438, ‘hewn down’) recalls the felled cedars of v. 8, while Qal participle חוֹלֵשׁ (חָלַשׁ H2522, ‘prostrating / weakening’) ironically mirrors חֻלֵּיתָ (‘made weak’) in v. 10."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "ISA-14-P3",
+      "is_poetry": true,
+      "analytical": "And you—you said in your heart:\n‘[To] the heavens I will ascend;\nabove [the] stars of God I will raise-high my throne,\nand I will sit on [the] mount of assembly in [the] recesses of [the] north [Zaphon];",
+      "literary": "Deep in your heart you boasted:\n‘I will climb straight into the heavens;\nhigh above the stars of God I will hoist my throne;\nI will enthrone myself on the mount of assembly, in the far slopes of the north;",
+      "dynamic": "You boasted within your own heart:\n‘I will climb up to the heavens;\nI will raise my throne high above the stars of God;\nI will take my seat on the mountain of assembly in the farthest heights of the north;",
+      "exegetical_note": "Emphatic וְאַתָּה (‘and you’) exposes the monarch’s inner megalomania through five escalating first-person assertions spanning vv. 13–14. Accusative of direction הַשָּׁמַיִם אֶעֱלֶה (‘to the heavens I will ascend’) escalates above כּוֹכְבֵי־אֵל (‘the stars of God / El’, H3556 + H410) to הַר־מוֹעֵד (‘the mount of assembly / appointed meeting’, H2022 + H4150) located בְּיַרְכְּתֵי צָפוֹן (‘in the farthest recesses of Zaphon / the north’, H3411 + H6828)—echoing the Ugaritic sacred mountain Ṣapānu (modern Jebel al-Aqra north of Ugarit), seat of the divine council (a title Israel’s liturgy reassigned to Mount Zion in Ps 48:3 [EV 48:2])."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "ISA-14-P3",
+      "is_poetry": true,
+      "analytical": "I will ascend upon [the] heights of a cloud,\nI will make-myself-like [the] Most-High.’",
+      "literary": "I will rise upon the ridges of the clouds;\nI will rank myself like the Most High.’",
+      "dynamic": "I will climb high above the clouds;\nI will stand as equal to the Most High.’",
+      "exegetical_note": "Completes the king’s blasphemous climb: בָּמֳתֵי עָב (‘the heights / backs of the cloud-mass’, בָּמָה H1116 + עָב H5645) claims the chariot-throne of the storm-riding Deity (compare Deut 33:26; Ps 104:3; Isa 19:1), culminating in Hithpael אֶדַּמֶּה (דָּמָה I H1819, with assimilated taw, ‘I will liken myself’) to עֶלְיוֹן (‘the Most High’, H5945; Septuagint τῷ ὑψίστῳ), the supreme title of God over heaven and earth (Gen 14:18–22)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "ISA-14-P3",
+      "is_poetry": true,
+      "analytical": "Yet to Sheol you will be brought-down,\nto [the] recesses of [the] Pit!",
+      "literary": "Instead, down into Sheol you go,\ninto the deepest hollows of the Pit!",
+      "dynamic": "Instead, you are cast down to Sheol,\ninto the deepest recesses of the Pit!",
+      "exegetical_note": "Restrictive אַךְ (‘yet / on the contrary’, H389) delivers a razor-sharp antithetical reversal: instead of ascending to יַרְכְּתֵי צָפוֹן (‘the far heights of the north’, v. 13), the monarch plunges to יַרְכְּתֵי־בוֹר (‘the deepest recesses of the Pit’, H3411 + H953), parallel to שְׁאוֹל (‘Sheol’, H7585; Septuagint εἰς ᾅδην). Hophal imperfect תּוּרָד (יָרַד H3381) is second-person masculine singular (‘you will be brought down’; Septuagint καταβήσῃ), directly countering his boastful first-person אֶעֱלֶה (‘I will ascend’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "ISA-14-P3",
+      "is_poetry": true,
+      "analytical": "Those seeing you will gaze-intently at you,\nat you they will stare-closely:\n‘Is this the man who made the earth tremble,\nwho made kingdoms quake,",
+      "literary": "All who see you will peer closely at you,\nstudying your face in disbelief:\n‘Is this the man who made earth shudder,\nwho shook entire kingdoms,",
+      "dynamic": "Those who see you will stare in disbelief,\npeering closely at your fallen form:\n‘Can this really be the man who made the earth tremble\nand caused kingdoms to quake—",
+      "exegetical_note": "Onlookers peer down at the exposed corpse with Hiphil יַשְׁגִּיחוּ (שָׁגַח H7688, ‘gaze intently’) and Hithpolel יִתְבּוֹנָנוּ (בִּין H995, ‘ponder / examine closely’). Their stunned question הֲזֶה הָאִישׁ (‘Is this the mere man?’) punctures his claim to divinity in v. 14, while Hiphil participles מַרְגִּיז (‘making tremble’, רָגַז H7264) and מַרְעִישׁ (‘making quake’, רָעַשׁ H7493) echo Yahweh’s true cosmic shaking in 13:13."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "ISA-14-P3",
+      "is_poetry": true,
+      "analytical": "[who] made [the] world like the wilderness,\nand its cities tore-down,\n[who] for his prisoners did not open [the way] homeward?’",
+      "literary": "who stripped the world into a barren waste\nand battered down its cities,\nwho never unbarred the door home for his captives?’",
+      "dynamic": "the one who reduced the world to a barren desert,\ntore down its cities,\nand refused to let his captives return home?’",
+      "exegetical_note": "Continues the onlookers’ verdict in three terse Qal perfect clauses: turning תֵּבֵל (‘the habitable world’, H8398) into מִדְבָּר (‘wilderness’, H4057), demolishing עָרָיו (‘its cities’, masculine suffix referring ad sensum to the world), and refusing to release אֲסִירָיו (‘his prisoners / exiles’, H615) with Qal פָתַח (‘open / loosen’, H6605; Septuagint οὐκ ἔλυσεν) plus directional בָּיְתָה (‘homeward’, בַּיִת H1004 with directional hê)—a pointed contrast to Cyrus’s later liberation of Babylon’s captives (Isa 45:13)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "ISA-14-P3",
+      "is_poetry": true,
+      "analytical": "All [the] kings of nations—all of them—\nhave lain-down in honor, each-man in his own house.",
+      "literary": "Every king of the nations, down to the last,\nrests with dignity inside his own house.",
+      "dynamic": "All the other kings of the nations, every single one,\nlie buried in royal honor, each in his own stately tomb.",
+      "exegetical_note": "Emphatic כָּל ... כֻּלָּם (‘all ... all of them’) sets up the final humiliation of vv. 19–20. The idiom שָׁכְבוּ בְכָבוֹד אִישׁ בְּבֵיתוֹ (‘lie in honor, each in his house’, שָׁכַב H7901 + כָּבוֹד H3519 + בַּיִת H1004) refers to the monumental royal tomb or eternal house (compare Eccl 12:5) prized across ancient Near Eastern kingship."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "ISA-14-P3",
+      "is_poetry": true,
+      "analytical": "But you—you have been flung-out away-from your tomb like an abhorred shoot,\nclothed [with] slain-ones, those pierced of [the] sword,\nthose going-down to [the] stones of [a] pit,\nlike a trampled carcass!",
+      "literary": "Yet you are tossed far from your tomb like a despised shoot,\nshrouded in battlefield dead, men skewered by the sword,\ndumped down onto the rocks of a pit,\nlike a carcass ground underfoot.",
+      "dynamic": "Yet you are flung out far from your tomb like a discarded, loathsome branch,\ncovered over with the slain, men run through by the sword,\ntossed down onto the stones of a common pit,\nlike a carcass trampled underfoot.",
+      "exegetical_note": "The ultimate ancient Near Eastern royal curse—denial of honorable burial (compare Jer 22:19; Ezek 32:23). Hophal הָשְׁלַכְתָּ (שָׁלַךְ H7993, ‘flung out’) casts the king away from קֶבֶר (‘tomb’, H6913) like a נֵצֶר נִתְעָב (‘abhorred shoot / branch’, H5342 + Niphal of תָּעַב H8581—a stark reversal of the righteous Davidic נֵצֶר in 11:1; note the Septuagint reads ὡς νεκρὸς ἐβδελυγμένος ‘like an abhorred corpse’). Construct לְבוּשׁ הֲרֻגִים (‘clothed with the slain’, H3830 + H2026) and Pual participle מְטֹעֲנֵי חָרֶב (טָעַן H2944, ‘pierced by the sword’) picture his body heaped beneath battlefield dead over אַבְנֵי־בוֹר (‘the stones of a pit’, a rocky mass grave) like a פֶגֶר מוּבָס (‘trampled carcass’, H6297 + Hophal of בּוּס H947)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "ISA-14-P3",
+      "is_poetry": true,
+      "analytical": "You will not be united with them in burial,\nbecause your land you have ruined,\nyour people you have slain;\nnever forever will [the] offspring of evildoers be named!",
+      "literary": "You will not be joined with them in burial,\nbecause you have ruined your land,\nyou have slain your own people.\nMay the offspring of evildoers never again be named!",
+      "dynamic": "You will not share their honorable burial,\nfor you brought ruin upon your own land\nand slaughtered your own people.\nMay the descendants of evildoers never be remembered again!",
+      "exegetical_note": "Qal imperfect תֵחַד (יָחַד H3161, ‘be united / joined’) bars the tyrant from ancestral burial (קְבוּרָה H6900) because his reckless imperialism destroyed his own realm (אַרְצְךָ שִׁחַתָּ, Piel שָׁחַת H7843; עַמְּךָ הָרָגְתָּ, Qal הָרַג H2026; note the Septuagint alters the suffixes to first-person ‘my land ... my people’). The closing curse invokes זֶרַע מְרֵעִים (‘offspring of evildoers’, H2233 + Hiphil participle of רָעַע H7489, identical to the indictment of Judah in 1:4) with Niphal יִקָּרֵא (‘be named / remembered’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "ISA-14-P3",
+      "is_poetry": true,
+      "analytical": "Prepare for his sons a slaughtering-place\nfor [the] iniquity of their fathers,\nso-that they may not arise and possess [the] earth,\nand fill [the] face of [the] world [with] cities.”",
+      "literary": "Prepare a place of slaughter for his sons\nbecause of the guilt of their fathers,\nlest they rise and possess the earth\nand fill the face of the world with cities.”",
+      "dynamic": "Prepare a slaughter block for his sons\nbecause of the crimes of their ancestors,\nso they can never rise up to seize the earth\nand cover the face of the world with their imperial cities.”",
+      "exegetical_note": "Closes the taunt song (begun in v. 4) with a stern Hiphil imperative הָכִינוּ (כּוּן H3559, ‘prepare’) directing executioners to ready a מַטְבֵּחַ (‘slaughtering-place’, H4293, biblical hapax) for the fallen dynasty’s heirs so they cannot rebuild their empire. Poetic negation בַּל (H1077) governs יָקֻמוּ (‘arise’) and the paired weqatals יָרְשׁוּ (‘possess / inherit’) and מָלְאוּ (‘fill’). The closing noun עָרִים (‘cities’, H5892) reflects imperial fortresses dominating the habitable world (תֵּבֵל); the Septuagint reads πολέμων (‘wars’), while some interpreters compare Aramaic ʿārîn (‘foes’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "ISA-14-P4",
+      "is_poetry": true,
+      "analytical": "“And I will rise-up against them,”—declaration of YHWH of hosts—\n“and I will cut-off from Babylon name and remnant,\nand offspring and posterity,”—declaration of YHWH.",
+      "literary": "“I myself will stand against them,” declares Yahweh of hosts,\n“and erase from Babylon both name and remnant,\nboth offspring and next generation,” declares Yahweh.",
+      "dynamic": "“I myself will rise up against them,” declares Yahweh of armies,\n“and I will cut off from Babylon both name and remnant,\nboth children and descendants,” declares Yahweh.",
+      "exegetical_note": "Yahweh himself steps forward to ratify the taunt song with a solemn divine postscript (vv. 22–23), framed by twin prophetic formulas: נְאֻם יְהוָה צְבָאוֹת (‘declaration of Yahweh of hosts / armies’, H5002 + H3068 + H6635) and נְאֻם־יְהוָה (‘declaration of Yahweh’, H5002 + H3068). Qal weqatal וְקַמְתִּי (‘I will rise up’) directly counters the dynasty’s failed rising in v. 21 (בַּל־יָקֻמוּ), while Hiphil וְהִכְרַתִּי (‘I will cut off’, כָּרַת H3772) sweeps away two alliterative merisms: שֵׁם וּשְׁאָר (‘name and remnant’, šēm ûšĕʾār) and וְנִין וָנֶכֶד (‘offspring and posterity’, nîn wāneked, H5209 + H5220; compare Gen 21:23; Job 18:19)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "ISA-14-P4",
+      "is_poetry": true,
+      "analytical": "“And I will make her a possession of [the] hedgehog [porcupine] and pools of water;\nand I will sweep her with [the] broom of destruction,”—\ndeclaration of YHWH of hosts.",
+      "literary": "“I will turn her into a den for hedgehogs and stagnant marsh-pools,\nand sweep her clean with destruction’s broom,”\ndeclares Yahweh of hosts.",
+      "dynamic": "“I will turn Babylon into a haunt for hedgehogs and stagnant pools of marsh water;\nI will sweep her clean with the broom of destruction,”\ndeclares Yahweh of armies.",
+      "exegetical_note": "Pictures the Euphrates canal system collapsing into stagnant marshes (אַגְמֵי־מָיִם, H98 + H4325) inhabited by the קִפֹּד (‘hedgehog / porcupine’, H7090; Septuagint ἐχίνους ‘hedgehogs’, recurring in Isa 34:11; Zeph 2:14). The second line showcases an unforgettable Pilpel hapax wordplay: וְטֵאטֵאתִיהָ בְּמַטְאֲטֵא הַשְׁמֵד (wĕṭēʾṭēʾtîhā bĕmaṭʾăṭēʾ hašmēd, ‘I will sweep her with the broom of destruction’, טוּא H2894 + מַטְאֲטֵא H4292 + Hiphil infinitive absolute of שָׁמַד H8045), closed by נְאֻם יְהוָה צְבָאוֹת."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "ISA-14-P4",
+      "is_poetry": true,
+      "analytical": "YHWH of hosts has sworn, saying:\n“Surely [lit. If not], just as I have planned, so it has come-to-be,\nand just as I have purposed, it will stand—",
+      "literary": "Yahweh of hosts has pledged by oath:\n“Beyond doubt, as I designed it, so it comes about;\nand as I purposed it, so it holds firm—",
+      "dynamic": "Yahweh of armies has sworn an oath:\n“Most surely, just as I have planned, so it will happen,\nand just as I have purposed, so it will stand—",
+      "exegetical_note": "A Masoretic paragraph break introduces a brief, thunderous anti-Assyrian oracle (vv. 24–27) linked thematically to the Babylon cycle by Yahweh’s unalterable sovereign plan over every world empire. Niphal נִשְׁבַּע (‘has sworn’, שָׁבַע H7650) governs the oath particle אִם־לֹא (literally ‘if not’, idiomatic for emphatic positive ‘surely!’). Piel דִּמִּיתִי (דָּמָה H1819, ‘have planned / intended’) and Qal יָעַצְתִּי (יָעַץ H3289, ‘have purposed / counseled’) introduce one of Isaiah’s central theological motifs—the invincible divine עֵצָה (‘purpose / plan’, compare vv. 26–27; 5:19; 19:17; 46:10)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "ISA-14-P4",
+      "is_poetry": true,
+      "analytical": "to break Assyria in my land,\nand upon my mountains I will trample him;\nand his yoke will depart from upon them,\nand his burden from upon his shoulder will depart.”",
+      "literary": "I will shatter Assyria within my own land,\nand trample him down across my mountains;\nthen his yoke will slip from them,\nand his burden will lift from their shoulder.”",
+      "dynamic": "I will crush Assyria right inside my own land,\nand trample him down upon my mountains;\nthen his heavy yoke will be lifted from my people,\nand his burden will slip off their shoulders.”",
+      "exegetical_note": "Specifies the oath’s concrete execution: Qal infinitive לִשְׁבֹּר (‘to break’, שָׁבַר H7665) אַשּׁוּר (‘Assyria’, H804) inside בְּאַרְצִי (‘my land’) and trample him (Qal אֲבוּסֶנּוּ, בּוּס H947) upon הָרַי (‘my mountains’—anticipating Sennacherib’s disaster outside Jerusalem in 37:36). The closing bicolon directly echoes 9:3 [EV 9:4] and 10:27 with עֻלּוֹ (‘his yoke’, H5923), סֻבֳּלוֹ (‘his burden’, H5448), and repeated סוּר (‘depart’, H5493); notice the poetic shift from plural מֵעֲלֵיהֶם (‘from upon them’) to collective singular שִׁכְמוֹ (‘his [Israel’s] shoulder’, H7926)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "ISA-14-P4",
+      "is_poetry": true,
+      "analytical": "This [is] the purpose that is purposed concerning all the earth,\nand this [is] the hand that is stretched-out over all the nations.",
+      "literary": "Such is the purpose decreed over all the earth;\nsuch is the hand extended over every nation.",
+      "dynamic": "This is the plan decreed for the entire earth,\nand this is the hand stretched out over all the nations.",
+      "exegetical_note": "Broadens the Assyrian judgment to universal scale via cognate paronomasia הָעֵצָה הַיְּעוּצָה (‘the purpose that is purposed’, עֵצָה H6098 + Qal passive participle of יָעַץ H3289). The phrase הַיָּד הַנְּטוּיָה (‘the stretched-out hand’, נָטָה H5186) transforms the ominous fivefold refrain directed against Israel in 5:25; 9:11, 16, 20; 10:4 into Yahweh’s sovereign reach over כָּל־הַגּוֹיִם (‘all the nations’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "ISA-14-P4",
+      "is_poetry": true,
+      "analytical": "For YHWH of hosts has purposed, and who can annul [it]?\nAnd his hand [is] the outstretched-one, and who can turn it back?",
+      "literary": "When Yahweh of hosts sets his purpose, who can undo it?\nHis hand stands extended—who can force it back?",
+      "dynamic": "For Yahweh of armies has made his plan, and who can thwart it?\nHis hand is already stretched out, and who can push it back?",
+      "exegetical_note": "Seals the Assyrian/universal unit with two unanswerable rhetorical questions invoking יְהוָה צְבָאוֹת (‘Yahweh of hosts / armies’, H3068 + H6635; note the Septuagint renders ὁ θεὸς ὁ ἅγιος ‘the holy God’). Hiphil imperfect יָפֵר derives from פָּרַר I (H6565, ‘annul / frustrate / break’, distinct from homograph פָּרַר II ‘split’), while Hiphil יְשִׁיבֶנָּה (שׁוּב H7725, ‘turn it back’) echoes throughout Second Isaiah (43:13) and Job (9:12; 23:13)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "ISA-14-P5",
+      "is_poetry": false,
+      "analytical": "In [the] year of [the] death of the king Ahaz, this oracle [burden] came-to-be.",
+      "literary": "In the year that King Ahaz died, this oracle came.",
+      "dynamic": "In the year King Ahaz died, this prophetic oracle came.",
+      "exegetical_note": "Prose date formula opening a new Masoretic paragraph and directly paralleling the opening of Isaiah’s call vision in 6:1 (בִּשְׁנַת־מוֹת הַמֶּלֶךְ ‘in the year of the death of King...’). King Ahaz of Judah died around 715 BCE (2 Kgs 16:20; 18:1), a moment of regional transition when Philistine city-states were tempted to celebrate the death of an Assyrian vassal or of their Assyrian overlord (compare the Septuagint τὸ ῥῆμα τοῦτο ‘this word’ for הַמַּשָּׂא הַזֶּה ‘this oracle / burden’, H4853)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "ISA-14-P5",
+      "is_poetry": true,
+      "analytical": "Do not rejoice, O Philistia, all of you,\nbecause [the] rod of the one-striking you has been broken;\nfor from [the] root of a serpent will come-forth a viper,\nand its fruit [will be] a flying fiery-serpent.",
+      "literary": "Hold back your cheer, all of Philistia,\njust because the club that beat you lies snapped;\nout of the snake’s root a viper will emerge,\nand its brood will turn into a winged, fiery serpent.",
+      "dynamic": "Do not celebrate, all of you in Philistia,\njust because the rod that beat you has been broken;\nfor out of the serpent’s root a deadlier viper will crawl forth,\nand its offspring will be a swift, fiery serpent.",
+      "exegetical_note": "Feminine singular jussive אַל־תִּשְׂמְחִי addresses Philistia (פְלֶשֶׁת H6429; Septuagint πάντες οἱ ἀλλόφυλοι ‘all you foreigners / Philistines’) warning against premature celebration over the broken שֵׁבֶט מַכֵּךְ (‘rod of the one striking you’, referring to the death of Tiglath-pileser III, Shalmaneser V, or Ahaz—only to be followed by the fiercer Sargon II and Sennacherib). A terrifying triad escalates from ordinary נָחָשׁ (‘serpent’, H5175) to venomous צֶפַע (‘adder / viper’, H6848) to שָׂרָף מְעוֹפֵף (‘flying fiery serpent’, שָׂרָף H8314 + Polel participle of עוּף H5774, using the same lexical root as the throne-room seraphim in 6:2 and recurring in 30:6)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "ISA-14-P5",
+      "is_poetry": true,
+      "analytical": "And [the] firstborn of [the] poor will graze,\nand [the] needy in security will lie-down;\nbut I will put-to-death with famine your root,\nand your remnant he will slay.",
+      "literary": "The most destitute will graze in peace,\nand the needy will stretch out secure;\nyet I will starve out your root with famine,\nand he will strike down your remnant.",
+      "dynamic": "The most destitute of the poor will graze in peace,\nand the needy will lie down in complete safety;\nbut I will starve out your very root with famine,\nand he will slaughter your surviving remnant.",
+      "exegetical_note": "Contrasts the pastoral peace of Judah’s vulnerable faithful with Philistia’s eradication. The construct phrase בְּכוֹרֵי דַלִּים (literally ‘firstborn of the poor’, H1060 + H1800) functions as a Hebrew superlative idiom meaning ‘the very poorest’ (compare Job 18:13 ‘firstborn of death’), grazing (Qal רָעָה H7462) and resting in safety (לָבֶטַח יִרְבָּצוּ) alongside אֶבְיוֹנִים (‘the needy’, H34). In the second couplet, the Masoretic Text shifts from first-person Hiphil וְהֵמַתִּי (‘I will put to death’, מוּת H4191) to third-person Qal יַהֲרֹג (‘he will slay’, הָרַג H2026, referring to the coming invader or flying serpent of v. 29; note the Septuagint harmonizes both to third-person ἀνελεῖ ... ἀνελεῖ)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "ISA-14-P5",
+      "is_poetry": true,
+      "analytical": "Wail, O gate! Cry-out, O city!\nMelt-away, O Philistia, all of you!\nFor from [the] north smoke [is] coming,\nand there is no straggler in his appointed-ranks.",
+      "literary": "Howl, gate! Scream, city!\nDissolve in dread, all of Philistia!\nSmoke rolls down from the north,\nand not one soldier breaks his line.",
+      "dynamic": "Wail at the gate! Scream in the city!\nMelt with dread, all of Philistia!\nFor clouds of smoke are rolling down from the north,\nand not one soldier breaks ranks in his advancing columns.",
+      "exegetical_note": "Two feminine singular imperatives—הֵילִילִי (‘wail’, יָלַל H3213) and זַעֲקִי (‘cry out’, זָעַק H2199)—are followed by Niphal infinitive absolute נָמוֹג (מוּג H4127, ‘melt away [in terror]’, compare Exod 15:15; Josh 2:9) acting as a forceful imperative. Approaching עָשָׁן (‘smoke’, H6227) from מִצָּפוֹן (‘the north’, the classic Mesopotamian invasion corridor) evokes burning towns and marching dust, while אֵין בּוֹדֵד בְּמוֹעָדָיו (Qal participle of בָּדַד H909 ‘isolated / straggling’ + מוֹעָד H4151 ‘appointed place / battle ranks’) describes a tightly disciplined Assyrian army (compare 5:27)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "ISA-14-P5",
+      "is_poetry": true,
+      "analytical": "And what will one answer [the] messengers of [the] nation?\n“That YHWH has founded Zion,\nand in her [the] afflicted of his people take-refuge.”",
+      "literary": "And what reply goes back to that nation’s envoys?\n“Yahweh has laid Zion’s foundations,\nand inside her his afflicted people shelter.”",
+      "dynamic": "And what answer should be given to the envoys of that nation?\n“Yahweh himself has established Zion,\nand within her walls his afflicted people take refuge.”",
+      "exegetical_note": "Concludes the Philistine oracle with diplomatic counsel for Judah: when Philistine envoys (מַלְאֲכֵי־גוֹי ‘messengers of the nation’, H4397 + H1471; Septuagint βασιλεῖς ἐθνῶν ‘kings of the nations’) arrive soliciting an anti-Assyrian military alliance, Jerusalem’s reply rests solely on Zion theology rather than foreign treaties. Impersonal Qal יַעֲנֶה (עָנָה I H6030, ‘one will answer’) introduces the creed: Piel יִסַּד (יָסַד H3245, ‘has founded / laid the foundation of’) צִיּוֹן (‘Zion’, compare 28:16; Ps 87:1, 5), where עֲנִיֵּי עַמּוֹ (‘the poor / afflicted of his people’, H6041) seek refuge (Qal חָסָה H2620)."
+    }
+  ]
+}

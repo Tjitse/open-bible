@@ -1,0 +1,509 @@
+{
+  "book_code": "DEU",
+  "book_name": "Deuteronomy",
+  "chapter": 32,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DEU-32-P1",
+      "title": "The Song of Moses: Cosmic Summons, the Faithful Rock, and Wilderness Care",
+      "start_verse": 1,
+      "end_verse": 14
+    },
+    {
+      "id": "DEU-32-P2",
+      "title": "Jeshurun’s Apostasy and Yahweh’s Fiery Judgment",
+      "start_verse": 15,
+      "end_verse": 27
+    },
+    {
+      "id": "DEU-32-P3",
+      "title": "Israel’s Folly, Yahweh’s Vengeance, and Cosmic Vindication",
+      "start_verse": 28,
+      "end_verse": 43
+    },
+    {
+      "id": "DEU-32-P4",
+      "title": "Moses and Hoshea Charge Israel to Keep the Words",
+      "start_verse": 44,
+      "end_verse": 47
+    },
+    {
+      "id": "DEU-32-P5",
+      "title": "Yahweh Commands Moses to Ascend Mount Nebo",
+      "start_verse": 48,
+      "end_verse": 52
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DEU-32-P1",
+      "is_poetry": true,
+      "analytical": "Give-ear, O heavens, and let me speak,\nand let the earth hear [the] utterances of my mouth.",
+      "literary": "Listen, O heavens, as I speak;\nhear, O earth, the utterances of my mouth.",
+      "dynamic": "Listen, heavens, as I speak;\nhear, earth, the words of my mouth.",
+      "exegetical_note": "WLC paragraph start opening the Song of Moses (Haʾazinu, ‘Give ear,’ vv. 1–43, traditionally inscribed in two-column stichography in Torah scrolls). CHAPTER 32 AUDIT & VERIFIED QUMRAN / PAPYRUS BOUNDS: 52 verses (strictly 43 poetic verses at vv. 1–43 with exact cross-tier cola parity + 9 prose verses at vv. 44–52), 615 WLC tokens, strictly 9× H3068 (יְהוָה at vv. 3, 6, 9, 12, 19, 27, 30, 36, 48), 4× H430 (אֱלֹהִים: ‘God’ at v. 3; lowercase ‘god/gods’ at vv. 17, 37, 39), 4× H410 (אֵל: ‘God’ at vv. 4, 18; lowercase ‘god’ at vv. 12, 21), 2× H433 (אֱלוֹהַ at vv. 15, 17—the SOLE 2 occurrences in the entire Pentateuch), 1× H5945 (עֶלְיוֹן ‘Most High’ at v. 8), 8× H6697 (צוּר: 5× capitalized ‘Rock’ for Yahweh at vv. 4, 15, 18, 30, 31a; 2× lowercase ‘rock’ for pagan deities at vv. 31b, 37; 1× geological ‘rock’ at v. 13), 1× H7585 (שְׁאוֹל ‘Sheol’ hard lock at v. 22, sole in Deuteronomy), 1 Masoretic Ketiv/Qere pair (v. 13 במותי/בָּמֳתֵי), 3 WLC paragraph starts (vv. 1, 44, 48), and 52/52 Swete LXX 1:1 aligned. Verified DJD Qumran and papyrus bounds: 4QDeutᵇ (4Q29, DJD XIV) strictly at 32:1–3; 4QpaleoDeutʳ (4Q45, DJD IX) strictly at 32:2–8 (final words of 32:8 lacunose), 10–11, 13–14, 33–35; 4QDeutʲ (4Q37, DJD XIV) strictly at 32:7–8 ONLY (attesting בני אלהים at 32:8); 4QDeutᑫ (4Q44, DJD XIV) strictly at 32:9–10 and 32:37–43 ONLY (attesting the 6-colon 32:43; lacunose at 32:1–8 and 32:11–36); 1QDeutᵇ (1Q5, DJD I) strictly at 32:17–29; and non-Qumran Egyptian Greek papyrus P.Fouad 266b (Rahlfs 848, c. 50 BCE) strictly at 32:3, 6–7, 19. Summons הַשָּׁמַיִם (‘the heavens,’ locked H8064) and הָאָרֶץ (‘the earth,’ locked H776) as enduring covenant-lawsuit witnesses (echoing 30:19; 31:28 and directly echoed in Isa 1:2; Ps 50:4). Hiphil imperative הַאֲזִינוּ (אָזַן H238, ‘give ear’) pairs with cohortative וַאֲדַבֵּרָה (‘let me speak’) and jussive וְתִשְׁמַע (locked שָׁמַע H8085, ‘let hear’). Swete LXX renders הַשָּׁמַיִם in the singular (Πρόσεχε, οὐρανέ, ‘Attend, O heaven’). Extant at 32:1 in 4QDeutᵇ (4Q29)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DEU-32-P1",
+      "is_poetry": true,
+      "analytical": "May my teaching drip like the rain,\nmay my speech distill [trickle] like the dew,\nlike rain-showers upon tender-grass,\nand like copious-showers upon herbage.",
+      "literary": "May my teaching drop like the rain,\nmy speech distill like the dew,\nlike gentle showers upon tender grass,\nand like rich showers upon green plants.",
+      "dynamic": "May my teaching fall like rain,\nand my words settle like the dew,\nlike light showers on new grass,\nlike abundant rain on tender plants.",
+      "exegetical_note": "Four-colon rain-simile tetracolon presenting Moses’s covenant instruction (לִקְחִי, לֶקַח H3948, ‘what is received / teaching,’ parallel to poetic אִמְרָתִי ‘my utterance’) as life-giving moisture for dry vegetation (דֶּשֶׁא ‘tender grass’ and עֵשֶׂב ‘herbage,’ echoing Gen 1:11). Features OT hapax שְׂעִירִם (H8164, ‘gentle rain showers’) paired with רְבִיבִים (H7241, ‘copious showers’), Qal yiqtol יַעֲרֹף (עָרַף II H6201, ‘drip / drop,’ returning in 33:28), and תִּזַּל (נָזַל H5140, ‘trickle / distill’). OSHB OVERRIDE: Both occurrences of poetic preposition עֲלֵי (#8, #11, H5921, ‘upon’) print erroneous automated gloss ‘forasmuch as.’ SWETE LXX DIVERGENCES: Swete LXX renders יַעֲרֹף as προσδοκάσθω (‘let it be awaited / expected’) and translates רְבִיבִים (‘copious showers’) as νιφετός (‘snowstorm’). Extant in 4QDeutᵇ (4Q29, 32:1–3) and 4QpaleoDeutʳ (4Q45, 32:2–8)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DEU-32-P1",
+      "is_poetry": true,
+      "analytical": "For [the] name of YHWH I will proclaim:\nascribe greatness to our God!",
+      "literary": "Because I call aloud the name of Yahweh:\nascribe greatness to our God!",
+      "dynamic": "For I declare the name of Yahweh;\nacknowledge the greatness of our God!",
+      "exegetical_note": "First of 9× H3068 (יְהוָה: YHWH in OAV / Yahweh in OLV and ODV) and 1st of 4× H430 (אֱלֹהִים, here capitalized ‘God’ for Israel’s covenant Deity, overriding automated OSHB gloss ‘rulers; judges; divine ones’). Opening clause כִּי שֵׁם יְהוָה אֶקְרָא (‘For I will proclaim the name of Yahweh,’ Swete LXX aorist ἐκάλεσα ‘I have called’) echoes Yahweh’s self-revelation at Sinai (Exod 33:19; 34:5–6), summoning the assembly with imperative הָבוּ (יָהַב H3051, ‘give / ascribe,’ cf. Ps 29:1–2; 96:7–8) to declare גֹדֶל (‘greatness,’ H1433; Swete LXX μεγαλωσύνην). Extant in 4QDeutᵇ (4Q29, ending at 32:3), 4QpaleoDeutʳ (4Q45, 32:2–8), and non-Qumran Egyptian Greek papyrus P.Fouad 266b (Rahlfs 848, c. 50 BCE), which preserves the Tetragrammaton written in square Hebrew script (יהוה) inside the Greek text."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DEU-32-P1",
+      "is_poetry": true,
+      "analytical": "The Rock—complete [blameless] [is] his work,\nfor all his ways [are] justice;\na God of faithfulness and without injustice,\nrighteous and upright [is] he.",
+      "literary": "The Rock—his work is blameless,\nfor every way of his is justice;\na God of faithfulness, untouched by wrong,\nrighteous and upright is he.",
+      "dynamic": "He is the Rock—his work is flawless,\nfor all his ways are just.\nA faithful God who never does wrong,\nrighteous and upright is he.",
+      "exegetical_note": "Unveils the controlling divine title of the Song of Moses: הַצּוּר (‘The Rock,’ H6697—1st of 8× in ch. 32: 5× capitalized ‘Rock’ for Yahweh at vv. 4, 15, 18, 30, 31a; 2× lowercase ‘rock’ for pagan deities at vv. 31b, 37; 1× literal flinty rock at v. 13). SWETE LXX THEOLOGICAL ABSTRACTION: Swete LXX systematically avoids the concrete rock metaphor for God throughout ch. 32, substituting θεός (‘God’) here (and Κύριος for final pronoun הוּא), whereas all three primary tiers faithfully preserve ‘Rock.’ Stacks core covenant character terms—locked תָּמִים (H8549, ‘complete / blameless / flawless’), locked מִשְׁפָּט (H4941, ‘justice’), 1st of 4× H410 אֵל (here capitalized ‘God’ with אֱמוּנָה H530 ‘faithfulness,’ anticipating the stark foil ‘no faithfulness’ in v. 20), וְאֵין עָוֶל (‘without injustice / wrong,’ H5766), locked צַדִּיק (H6662, ‘righteous’), and יָשָׁר (H3477, ‘upright,’ establishing the bitter verbal contrast with ‘Jeshurun’ in v. 15). Extant in 4QpaleoDeutʳ (4Q45, 32:2–8)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DEU-32-P1",
+      "is_poetry": true,
+      "analytical": "They have acted-corruptly toward him—not his children, [it is] their blemish—\na crooked and tortuous generation.",
+      "literary": "They have turned corrupt against him; no longer his children, to their blemish—\na crooked and perverted generation.",
+      "dynamic": "They have acted corruptly toward him; marred by their own defect, they are no longer his children,\na warped and twisted generation.",
+      "exegetical_note": "NOTORIOUS HEBREW SYNTAX CRUX (שִׁחֵת לוֹ לֹא בָּנָיו מוּמָם): The terse MT colon opens with 3ms Piel qatal שִׁחֵת (שָׁחַת H7843, collective subject Israel, ‘has/have acted corruptly’) + לוֹ (‘toward him [Yahweh]’) followed by verbless negation לֹא בָּנָיו מוּמָם—understood either as ‘they are not his children because of their blemish [defect]’ (with appositional/causal מוּמָם H3971, echoing the sacrificial disqualification of blemished animals in 15:21; 17:1) or inverted as ‘the blemish is not his, [but] his children’s.’ ANCIENT WITNESSES: Both SP (שחתו לא לו בני מום) and Swete LXX (ἡμάρτοσαν, οὐκ αὐτῷ τέκνα, μωμητά, ‘they sinned—not his children, blemished’) read plural verb and construe ‘blemished’ as modifying ‘children.’ Colon 2 pairs עִקֵּשׁ (‘crooked / perverted,’ H6141) with OT hapax reduplicated adjective פְּתַלְתֹּל (H6618, ‘tortuous / twisted’); Swete LXX γενεὰ σκολιὰ καὶ διεστραμμένη is echoed directly by Paul in Phil 2:15. Extant in 4QpaleoDeutʳ (4Q45, 32:2–8)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DEU-32-P1",
+      "is_poetry": true,
+      "analytical": "[Is it] to YHWH you [pl.] repay this,\nO foolish and not wise people?\n[Is] he not your [sg.] father who acquired [created] you [sg.]?\nHe made you [sg.] and established you [sg.].",
+      "literary": "Is this the recompense you offer Yahweh,\nO foolish and senseless people?\nIs he not your father, who acquired you,\nthe one who made you and set you firm?",
+      "dynamic": "Is this the way you repay Yahweh,\nyou foolish and senseless people?\nIs he not your Father, who brought you into being,\nwho made you and gave you your standing?",
+      "exegetical_note": "Second of 9× H3068 (יְהוָה). SCRIBAL FEATURE: WLC writes the opening interrogative particle הֲ separately with an enlarged he (he majusculum: הֲ־לַיְהוָה) to emphasize Israel’s shocking ingratitude in repaying (גָּמַל H1580) Yahweh. Overrides automated OSHB gloss ‘kinsman’ on עַם (H5971, ‘people’). Transitions mid-verse from 2mp address (‘you [pl.] repay’) to intimate 2ms covenant address (‘your [sg.] father’), presenting one of the Torah’s clearest affirmations of Yahweh’s fatherhood (אָבִיךָ, cf. Exod 4:22; Deut 1:31; 32:18). Verb קָּנֶךָ (קָנָה H7069) intentionally carries dual resonance: ‘acquired / redeemed’ (matching Exod 15:16 and Swete LXX ἐκτήσατό σε) and ‘created / brought forth’ (matching Gen 4:1; 14:19, 22; Prov 8:22), paired with locked עָשָׂה (H6213, ‘made’) and Polel וַיְכֹנְנֶךָ (כּוּן H3559, ‘established you,’ which Swete LXX omits). Extant in 4QpaleoDeutʳ (4Q45, 32:2–8) and non-Qumran Egyptian Greek papyrus P.Fouad 266b (32:6–7)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DEU-32-P1",
+      "is_poetry": true,
+      "analytical": "Remember [sg.] [the] days of antiquity;\nconsider [pl.] [the] years of generation and generation;\nask [sg.] your [sg.] father and he will declare [it] to you [sg.],\nyour [sg.] elders and they will speak to you [sg.].",
+      "literary": "Recall the days of long ago;\nponder the years of ages past.\nInquire of your father—he will declare it;\nyour elders, and they will recount it to you.",
+      "dynamic": "Remember the days of long ago;\nreflect on the years of past generations.\nAsk your father—he will tell you;\nask your elders—they will explain it to you.",
+      "exegetical_note": "Summons collective historical memory using two rare archaic poetic construct plurals—יְמוֹת (‘days of,’ H3117, occurring only here and Ps 90:15) and שְׁנוֹת (‘years of,’ H8141)—paired with עוֹלָם (‘antiquity / old,’ H5769) and the distributive phrase דּוֹר־וָדוֹר (‘generation after generation’). Note the characteristic Deuteronomic number alternation from 2ms זְכֹר (‘Remember [sg.]’) to 2mp בִּינוּ (‘consider [pl.]’) and back to 2ms שְׁאַל (‘ask [sg.]’; Swete LXX harmonizes זְכֹר to plural μνήσθητε). CRITICAL OSHB MORPHOLOGICAL OVERRIDE: Final token #13 לָךְ is erroneously tagged HR/Sp2fs in OSHB, whereas it is a standard masculine singular (2ms) pausal form (‘to you [sg.]’). Extant in 4QDeutʲ (4Q37, strictly 32:7–8 ONLY), 4QpaleoDeutʳ (4Q45, 32:2–8), and non-Qumran Egyptian Greek papyrus P.Fouad 266b (32:6–7)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DEU-32-P1",
+      "is_poetry": true,
+      "analytical": "When [the] Most High gave-inheritance to nations,\nwhen he divided [the] sons of humankind,\nhe fixed [the] boundaries of peoples\naccording-to [the] number of [the] sons of Israel.",
+      "literary": "When the Most High apportioned the nations their inheritance,\nwhen he divided humankind,\nhe set the boundaries of the peoples\nby the count of the sons of Israel.",
+      "dynamic": "When the Most High assigned the nations their lands,\nwhen he divided up all humanity,\nhe established the borders of the peoples\nmatching the count of the people of Israel.",
+      "exegetical_note": "SUPREME TEXT-CRITICAL CRUX OF DEUTERONOMY 32 (בְּנֵי יִשְׂרָאֵל vs. 4Q37 בני אלהים / Swete LXX ἀγγέλων θεοῦ): Primary tiers follow MT and SP בְּנֵי יִשְׂרָאֵל (‘sons/people of Israel’) per Charter §5.2—a reading traditionally linked to the seventy descendants of Jacob who entered Egypt (Gen 46:27; Exod 1:5; Deut 10:22) corresponding to the seventy nations of the Table of Nations (Gen 10). However, two pivotal ancient witnesses diverge at the final phrase: (1) Qumran scroll 4QDeutʲ (4Q37, DJD XIV, c. 50 CE—physically extant strictly at 32:7–8 ONLY) explicitly reads בני אלהים (‘the sons of God,’ i.e., members of the heavenly council, cf. Job 1:6; 38:7; Ps 82:1, 6), creating a dramatic theological antithesis with v. 9 (the other nations were allotted to heavenly beings, whereas Yahweh’s own portion is Jacob); (2) Swete LXX reads κατὰ ἀριθμὸν ἀγγέλων θεοῦ (‘according to the number of the angels of God’), interpreting Hebrew בְּנֵי אֱלֹהִים / בְּנֵי אֵל as angels to guard against polytheistic misunderstanding (later revisers Aquila and Symmachus conformed to MT ‘sons of Israel’). Many text critics conclude that ‘sons of God’ represents the earlier reading, later altered in proto-MT for anti-polytheistic theological reasons (note strictly that 4QpaleoDeutʳ [4Q45] is physically lacunose at the end of 32:8, and 4QDeutᑫ [4Q44] is completely lacunose at 32:8, so ONLY 4Q37 attests בני אלהים at Qumran). DIVINE TITLE & LOCKS: עֶלְיוֹן (H5945, #2) functions here as the exalted divine title ‘Most High’ (echoing Gen 14:18–22; Num 24:16; Swete LXX ὁ ὕψιστος—contrast the adjectival sense ‘high above’ at 26:19; 28:1). Locked גּוֹיִם (H1471, ‘nations’) and אָדָם (H120, ‘humankind / humanity’); overrides OSHB ‘kinsman’ on עַמִּים and etymology on יִשְׂרָאֵל."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DEU-32-P1",
+      "is_poetry": true,
+      "analytical": "For [the] portion of YHWH [is] his people,\nJacob [is the] measured-allotment of his inheritance.",
+      "literary": "For Yahweh’s portion is his people;\nJacob is his allotted inheritance.",
+      "dynamic": "For Yahweh’s own portion is his people;\nJacob is his allotted heritage.",
+      "exegetical_note": "Third of 9× H3068 (יְהוָה). CRITICAL DOUBLE OSHB HOMOGRAPH OVERRIDES: (1) Token #2 חֵלֶק (חֵלֶק I H2506a, ‘portion / share’; Swete LXX μερίς) prints erroneous homograph gloss H2506b (‘smoothness; seductiveness’); (2) Token #6 חֶבֶל (חֶבֶל I H2256a, ‘measuring-cord / allotted territory’; Swete LXX σχοίνισμα) prints erroneous homograph gloss H2256b (‘pain; pang; pains of travail’)! Also overrides ‘kinsman’ on עַמּוֹ (H5971, ‘his people’). Pairs חֶבֶל with locked נַחֲלָתוֹ (נַחֲלָה H5159, ‘his inheritance,’ echoing 4:20; 9:26, 29), completing the sharp covenantal pivot from v. 8. SWETE LXX EXPANSION: Swete LXX opens with verb καὶ ἐγενήθη (‘and became’), shifts Ἰακώβ into colon 1 (λαὸς αὐτοῦ Ἰακώβ), and appends Ἰσραήλ at the end of colon 2 (κληρονομίας αὐτοῦ Ἰσραήλ). Extant in 4QDeutᑫ (4Q44, DJD XIV, physically extant strictly at 32:9–10 and 32:37–43)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DEU-32-P1",
+      "is_poetry": true,
+      "analytical": "He found him in a land of wilderness,\nand in a wasteland of [the] howling of a desert;\nhe encircled him, he cared-for [instructed] him,\nhe guarded him like [the] pupil of his eye.",
+      "literary": "He found him in a wilderness land,\namid the desolate howl of the desert;\nhe sheltered him round and watched over him,\nguarding him like the pupil of his eye.",
+      "dynamic": "He found him in a barren desert land,\nin a desolate, howling wasteland.\nHe shielded him and cared for him,\nguarding him like the pupil of his own eye.",
+      "exegetical_note": "DELIBERATE GENESIS 1:2 CREATION ECHO: Employs locked תֹּהוּ (H8414, ‘formlessness / trackless wasteland’—occurring ONLY twice in the entire Pentateuch, here and Gen 1:2!) right before רָחַף (‘hover’) in v. 11, casting Yahweh’s rescue of Israel in the wilderness as a new act of creation out of chaos! Features OT hapax יְלֵל (H3214, ‘howling,’ evoking desert winds or jackals across the יְשִׁמֹן ‘desert waste,’ H3452). DOUBLE OSHB OVERRIDES: מִדְבָּר (#3, H4057a, ‘wilderness’) prints homograph ‘mouth’ (H4057b); עֵינוֹ (#11, H5869, ‘his eye’) prints ‘spring; partridge-spring.’ Three vivid poetic verbs carry archaic energic suffixes (-enhû): Poel יְסֹבְבֶנְהוּ (סָבַב H5437, ‘encircled / shielded him’), Polel יְבוֹנְנֵהוּ (בִּין H995, ‘watched over / cared for / instructed him,’ Swete LXX ἐπαίδευσεν ‘disciplined’), and Qal יִצְּרֶנְהוּ (נָצַר H5341, ‘guarded him’), culminating in the tender anatomical simile כְּאִישׁוֹן עֵינוֹ (‘like the little-man [pupil] of his eye,’ H380; Swete LXX ὡς κόραν ὀφθαλμοῦ; cf. Ps 17:8; Prov 7:2; Zech 2:8). Swete LXX renders יִמְצָאֵהוּ as αὐτάρκησεν (‘sustained / sufficed him’) and translates colon 2 as ἐν δίψει καύματος, ἐν γῇ ἀνύδρῳ (‘in burning thirst, in a waterless land’). Extant in BOTH 4QDeutᑫ (4Q44, 32:9–10) and 4QpaleoDeutʳ (4Q45, 32:10–11)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DEU-32-P1",
+      "is_poetry": true,
+      "analytical": "Like an eagle [that] stirs-up its nest,\nover its young it hovers;\nit spreads-out its wings, it takes him,\nit carries him upon its pinion.",
+      "literary": "Like an eagle stirring up its nest,\nhovering over its young,\nspreading out its wings to catch them,\nbearing them aloft upon its pinions,",
+      "dynamic": "Like an eagle rousing its nest\nand hovering over its young,\nspreading wide its wings to catch them\nand carrying them high on its outstretched feathers,",
+      "exegetical_note": "CRITICAL OSHB HOMOGRAPH OVERRIDE & GENESIS 1:2 LINK: Token #6 Piel יְרַחֵף (רָחַף II H7363b, locked ‘hover / flutter protectively’) prints erroneous automated homograph gloss H7363a (‘grow soft; relax; be soft’)! Occurring ONLY twice in the entire Torah—here and Gen 1:2 (where the Spirit of God hovers over the primordial deep)—and only once elsewhere (Jer 23:9, homograph I), יְרַחֵף unites with תֹּהוּ (v. 10) to portray Yahweh’s wilderness care as protective parental new creation, echoing Exod 19:4 (‘I bore you on the wings of eagles’). Also overrides ‘forasmuch as’ on עַל (#4, #11). Noun נֶשֶׁר (H5404) encompasses both eagle and griffon vulture; אֶבְרָתוֹ (H84, ‘its pinion / flight feathers’) shifts smoothly from plural גּוֹזָלָיו (‘its young’) to singular suffix -ēhû (‘him,’ collective Jacob/Israel). SWETE LXX DIVERGENCES: Swete LXX renders יָעִיר (‘stirs up,’ Hiphil עוּר) as σκεπάσαι (‘to shelter’), יְרַחֵף as ἐπεπόθησεν (‘yearned over’), and אֶבְרָתוֹ as τῶν μεταφρένων αὐτοῦ (‘his broad back/shoulders’). Extant in 4QpaleoDeutʳ (4Q45, 32:10–11)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DEU-32-P1",
+      "is_poetry": true,
+      "analytical": "YHWH alone guided him,\nand there [was] not with him a foreign god.",
+      "literary": "Yahweh by himself guided him;\nno foreign god stood beside him.",
+      "dynamic": "Yahweh alone led him;\nno foreign god was at his side.",
+      "exegetical_note": "Fourth of 9× H3068 (יְהוָה) and 2nd of 4× H410 (אֵל, here strictly lowercase ‘god’ in construct אֵל נֵכָר ‘a foreign god,’ H5236; Swete LXX θεὸς ἀλλότριος). Completes the eagle simile of v. 11 with a stark monotheistic declaration: בָּדָד (H910, ‘alone / in isolation’; LXX μόνος) stresses that Yahweh needed no rival deity or heavenly consort to guide Israel (Hiphil יַנְחֶנּוּ, נָחָה H5148, recalling Exod 13:21; 15:13). MT retains singular collective 3ms suffixes (‘him,’ referring to Jacob/Israel), whereas Swete LXX shifts to plural αὐτούς / αὐτῶν (‘them’). All biblical Qumran Hebrew scrolls are lacunose at 32:12."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DEU-32-P1",
+      "is_poetry": true,
+      "analytical": "He caused him to ride upon [the] heights of [the] earth,\nand he ate [the] produce of [the] field;\nand he nursed him [with] honey from a crag,\nand oil from flint of rock:",
+      "literary": "He bore him aloft on the earth’s high ridges,\nand he feasted on the yield of the field;\nhe nursed him with honey drawn from the crag,\nand olive oil out of the flinty rock:",
+      "dynamic": "He set him high on the ridges of the land\nand fed him the harvest of the fields.\nHe nourished him with honey from the cliffs\nand olive oil from the flinty rock:",
+      "exegetical_note": "SOLE MASORETIC KETIV/QERE IN DEUTERONOMY 32 (#3): Written consonantal Ketiv במותי (archaic double-plural construct בָּמוֹתֵי, retained without K/Q at 33:29 and Isa 58:14) vs. Masoretic Qere בָּמֳתֵי (bāmŏtê, ‘heights / high places [of the earth],’ H1116, cognate with Ugaritic bmt ‘back / ridge’—portraying sovereign triumph across the highland ridges of Canaan). Primary tiers follow Qere per Charter §5.2; SP reads במתי, while Swete LXX interprets metaphorically as ἐπὶ τὴν ἰσχὺν τῆς γῆς (‘upon the strength of the earth’), and 4QpaleoDeutʳ (4Q45, extant at 32:13–14) attests this section in Paleo-Hebrew. SOLE GEOLOGICAL USE OF צוּר (H6697, #13): Out of 8× צוּר in ch. 32, this is the ONLY literal geological occurrence (מֵחַלְמִישׁ צוּר ‘out of flinty rock,’ echoing 8:15; Swete LXX ἐκ στερεᾶς πέτρας), contrasting deliberately with the 5× capitalized divine title ‘Rock’ and 2× lowercase pagan ‘rock.’ Note archaic poetic noun שָׂדָי (‘field,’ H7704), tender maternal Hiphil וַיֵּנִקֵהוּ (יָנַק H3243, ‘he nursed/suckled him,’ smoothed by Swete LXX to 3mp ἐθήλασαν ‘they sucked’), and concrete Palestinian bounty—wild honey tucked in limestone cliffs (סֶלַע) and olive groves flourishing in rocky highlands. Override OSHB ‘forasmuch as’ on עַל (#2). Extant in 4QpaleoDeutʳ (4Q45, 32:13–14)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DEU-32-P1",
+      "is_poetry": true,
+      "analytical": "curds of cattle and milk of [the] flock,\nwith fat of lambs and rams—sons of Bashan—and he-goats,\nwith fat of kidneys of wheat;\nand [the] blood of [the] grape you [sg.] drank [as] foaming-wine.",
+      "literary": "curds from the herd and milk from the flock,\nchoice lambs, rams bred in Bashan, and male goats,\nthe very richest kernels—kidneys of wheat—\nand foaming wine you drank, the blood of grapes.",
+      "dynamic": "curds from the herd and milk from the flock,\nwith choice lambs, rams from Bashan, and goats,\nalong with the very finest kernels of wheat—\nand you drank foaming red wine pressed from the grape’s blood.",
+      "exegetical_note": "CRITICAL TRIPLE OSHB OVERRIDES: (1) Token #7 כָּרִים (כַּר I H3733a, ‘lambs / fat pasture-lambs’; Swete LXX ἀρνῶν) prints erroneous homograph gloss H3733c (‘pasture’); (2) Token #8 וְאֵילִים (אַיִל I H352a, ‘rams’; Swete LXX κριῶν) prints homograph ‘leader; chief’ (H352b); (3) Token #10 בָשָׁן (H1316, proper Transjordanian pastureland ‘Bashan’) prints etymology ‘smooth’ (note Swete LXX misreads בְּנֵי־בָשָׁן as υἱῶν ταύρων ‘sons of bulls’!). Celebrates lavish agricultural and pastoral abundance: חֶמְאַת בָּקָר (‘curds of cattle,’ H2529), the vivid idiom חֵלֶב כִּלְיוֹת חִטָּה (‘fat of kidneys of wheat,’ i.e., plump, richest wheat kernels, preserved concretely in OAV/OLV), poetic דַם־עֵנָב (‘blood of the grape,’ echoing Gen 49:11), and OT hapax חָמֶר (H2561, ‘foaming/fermented red wine’). Note the dramatic 2ms apostrophe תִּשְׁתֶּה (‘you [sg.] drank,’ setting up the sharp 2ms accusation in v. 15b, whereas Swete LXX levels to 3ms ἔπιεν ‘he drank’). Extant in 4QpaleoDeutʳ (4Q45, 32:13–14)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DEU-32-P2",
+      "is_poetry": true,
+      "analytical": "And Jeshurun grew-fat and kicked—\nyou [sg.] grew-fat, you [sg.] grew-thick, you [sg.] became-gorged—\nand he forsook God [who] made him,\nand he treated-with-contempt [the] Rock of his salvation.",
+      "literary": "Yet Jeshurun grew fat, kicking wild—\nyou swelled thick, bloated, and gorged—\nthen he deserted the God who made him\nand scorned the Rock, his salvation.",
+      "dynamic": "Yet Jeshurun swelled fat and kicked out—\nyou grew heavy, bloated, and overfed—\nthen he abandoned the God who made him\nand rejected the Rock who saves him.",
+      "exegetical_note": "Dramatic tragic pivot from Yahweh’s lavish blessing (vv. 10–14) to Israel’s pampered rebellion (vv. 15–18). Introduces the rare poetic epithet יְשֻׁרוּן (‘Jeshurun,’ H3484—1st of 3× in Deuteronomy [32:15; 33:5, 26], plus Isa 44:2; a diminutive of יָשָׁר ‘Upright One’ from v. 4, wielded here with biting irony for a stubborn overfed ox kicking off its yoke; Swete LXX renders ὁ ἠγαπημένος ‘the beloved one’ and prefixes an extra colon καὶ ἔφαγεν Ἰακὼβ καὶ ἐνεπλήσθη ‘And Jacob ate and was filled’!). Rapid 2ms triadic rebuke שָׁמַנְתָּ עָבִיתָ כָּשִׂיתָ includes OT hapax כָּשִׂיתָ (כָּשָׂה H3780, ‘be gorged / sleek with fat’). THREE KEY LEXICAL LOCKS & OVERRIDE: (1) אֱלוֹהַ (#8, H433, ‘God’)—1st of the SOLE 2 occurrences in the entire Pentateuch (here and v. 17; 59× OT, chiefly poetic Job); (2) CRITICAL OSHB OVERRIDE on Piel וַיְנַבֵּל (#10, נָבֵל II H5034b, ‘scoffed at / treated with contempt,’ echoing נָבָל ‘foolish’ in v. 6), strictly overriding automated homograph gloss H5034a (‘sink; drop down; wither’); (3) 2nd of 8× צוּר (H6697, capitalized ‘Rock,’ flattened to θεοῦ by Swete LXX) paired with locked יְשׁוּעָה (H3444, ‘salvation’). All biblical Qumran scrolls are lacunose at 32:15–16."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DEU-32-P2",
+      "is_poetry": true,
+      "analytical": "They provoked-him-to-jealousy with strange [gods];\nwith abominations they angered-him.",
+      "literary": "With strange gods they roused his jealousy;\nwith abominations they drove him to anger.",
+      "dynamic": "They made him jealous with foreign gods;\nthey angered him with their detestable practices.",
+      "exegetical_note": "Ultra-concise 4-token chiastic bicolon (Verb–Prep.Obj // Prep.Obj–Verb) pairing Hiphil יַקְנִאֻהוּ (קָנָא H7065, ‘provoke to jealousy’) and Hiphil יַכְעִיסֻהוּ (כָּעַס H3707, ‘provoke to anger’—the exact verb pair Yahweh turns back on Israel in v. 21!). Adjective זָרִים (‘strange [gods],’ H2114) parallels locked תּוֹעֵבֹת (תּוֹעֵבָה H8441, ‘abominations / detestable practices’). SWETE LXX SHIFT: Swete LXX converts both 3ms object suffixes (‘him’) into 1cs (‘me’: παρώξυνάν με ... παρεπίκρανάν με), anticipating Yahweh’s direct first-person voice in v. 20. All biblical Qumran scrolls are lacunose at 32:15–16."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DEU-32-P2",
+      "is_poetry": true,
+      "analytical": "They sacrificed to the demons—not God—\nto gods they had not known,\nnew [ones] that came from nearby [recently],\n[whom] your [pl.] fathers did not dread.",
+      "literary": "They offered sacrifices to demons—not God—\nto alien gods unknown to them,\nupstart deities freshly arrived,\nwhom your fathers never held in dread.",
+      "dynamic": "They offered sacrifices to demons—not God—\nto deities unfamiliar to them,\nnew arrivals that showed up only recently,\nwhom your ancestors never feared.",
+      "exegetical_note": "FOUR HIGH-PRIORITY LEXICAL & TEXTUAL FEATURES: (1) לַשֵּׁדִים (‘to the demons,’ שֵׁד H7700, cognate with Akkadian šēdu ‘protective/lesser spirit’—occurring ONLY here and Ps 106:37 in the OT; rendered δαιμονίοις in Swete LXX and echoed directly by Paul in 1 Cor 10:20); (2) לֹא אֱלֹהַ (#4, H433, ‘no God’—2nd and FINAL occurrence of archaic singular אֱלוֹהַ in the entire Pentateuch, here and v. 15); (3) אֱלֹהִים (#5, H430, 2nd of 4× in ch. 32—strictly lowercase ‘gods,’ overriding OSHB ‘rulers; judges’); (4) CRITICAL OSHB HOMOGRAPH OVERRIDE on Qal qatal שְׂעָרוּם (#12, שָׂעַר I H8175a, ‘dreaded / shuddered in awe before’), strictly overriding automated homograph gloss H8175b (‘sweep; whirl away’)! Note that Swete LXX simplifies colon 4 to οὓς οὐκ ᾔδεισαν οἱ πατέρες αὐτῶν (‘whom their fathers did not know,’ harmonizing both verb and 2mp suffix ‘your’ to 3mp ‘their’). Extant in 1QDeutᵇ (1Q5, DJD I, strictly 32:17–29)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DEU-32-P2",
+      "is_poetry": true,
+      "analytical": "[The] Rock [who] fathered you [sg.] you [sg.] neglected,\nand you [sg.] forgot God [who] gave-you-birth.",
+      "literary": "You cast from mind the Rock who fathered you;\nyou forgot the God who labored to bear you.",
+      "dynamic": "You neglected the Rock who fathered you;\nyou forgot the God who brought you to birth.",
+      "exegetical_note": "Daring dual parental metaphor for Yahweh, uniting paternal יְלָדְךָ (‘fathered / begot you,’ יָלַד H3205) with maternal Polel participle מְחֹלְלֶךָ (‘who travailed / gave you birth,’ חוּל H2342—CRITICAL OSHB OVERRIDE of automated gloss ‘whirl; dance’!). Features the 3rd of 8× צוּר (H6697, capitalized ‘Rock’), 3rd of 4× H410 אֵל (capitalized ‘God’), and OT hapax תֶּשִׁי (שָׁיָה H7876, ‘be unmindful of / neglect,’ inscribed in WLC with a tiny yod minusculum). SWETE LXX DOUBLE SOFTENING: Swete LXX again flattens צוּר into θεόν (‘God’) and replaces the vivid maternal birth participle מְחֹלְלֶךָ with τοῦ τρέφοντός σε (‘who nourishes you’). Extant in 1QDeutᵇ (1Q5, 32:17–29)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DEU-32-P2",
+      "is_poetry": true,
+      "analytical": "And YHWH saw [it] and spurned [them],\nbecause-of [the] provocation of his sons and his daughters.",
+      "literary": "Yahweh saw this and cast them aside,\nprovoked by his own sons and daughters.",
+      "dynamic": "Yahweh saw this and rejected them,\nprovoked to anger by his own sons and daughters.",
+      "exegetical_note": "Fifth of 9× H3068 (יְהוָה). Pivots the Song from Israel’s betrayal to Yahweh’s wounded covenant verdict: Qal wayyiqtol וַיִּנְאָץ (נָאַץ H5006, ‘spurned / rejected with loathing’) is triggered מִכַּעַס בָּנָיו וּבְנֹתָיו (‘because of the provocation/vexation of his sons and his daughters,’ H3708)—the ONLY verse in the Pentateuch explicitly calling Israel both Yahweh’s ‘sons and daughters’ (cf. Isa 43:6; 2 Cor 6:18), deepening the parental grief of v. 18. Swete LXX expands וַיִּנְאָץ into two verbs (καὶ ἐζήλωσεν, καὶ παρωξύνθη, ‘and became jealous and was provoked’). Extant in 1QDeutᵇ (1Q5, 32:17–29) and non-Qumran Egyptian Greek papyrus P.Fouad 266b (32:19)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "DEU-32-P2",
+      "is_poetry": true,
+      "analytical": "And he said, “I will hide my face from them,\nI will see what their end [shall be];\nfor a generation of perversities [are] they,\nchildren [in] whom [there is] no faithfulness.",
+      "literary": "He declared, “My face I will hide from them,\nand watch what their end proves to be;\na generation gone perverse are they,\nchildren devoid of faithfulness.",
+      "dynamic": "He said, “I will keep my face hidden from them\nand watch how their story ends,\nbecause they are a corrupt, twisted generation,\nchildren with no loyalty left in them.",
+      "exegetical_note": "Opens Yahweh’s first embedded direct speech inside the Song (vv. 20–27, closing at v. 27). Hiphil cohortative אַסְתִּירָה פָנַי מֵהֶם (‘I will hide my face from them,’ סָתַר H5641) directly fulfills Yahweh’s warning in 31:17–18, signaling withdrawal of covenant protection. Colon 3–4 contrast דוֹר תַּהְפֻּכֹת (‘a generation of perversities/reversals,’ H8419) and בָּנִים לֹא־אֵמֻן בָּם (‘children in whom is no faithfulness/trustworthiness,’ H529) directly against Yahweh’s own character as אֵל אֱמוּנָה (‘God of faithfulness,’ v. 4). SWETE LXX VARIANT: Swete LXX reads אֶרְאֶה as Hiphil (καὶ δείξω ‘and I will show’) and expands אַחֲרִיתָם (‘their end’) to ἐπ᾽ ἐσχάτων ἡμερῶν (‘in the last days’). Extant in 1QDeutᵇ (1Q5, 32:17–29)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "DEU-32-P2",
+      "is_poetry": true,
+      "analytical": "They made-me-jealous with what-is-no-god;\nthey angered-me with their vapors [worthless-idols].\nSo I will make-them-jealous with what-is-no-people;\nwith a foolish nation I will anger-them.",
+      "literary": "They roused my jealousy with a sham, no god;\nthey vexed me with their hollow, vapor-thin idols.\nSo I will rouse their jealousy with a non-people;\nthrough a senseless nation I will vex them.",
+      "dynamic": "They stirred my jealousy with something that is not a god;\nthey angered me with empty, worthless idols.\nSo I will stir their jealousy with people who are no nation;\nI will anger them through a senseless nation.",
+      "exegetical_note": "Striking measure-for-measure poetic symmetry: Piel קִנְאוּנִי // Hiphil אַקְנִיאֵם (‘made jealous’), Piel כִּעֲסוּנִי // Hiphil אַכְעִיסֵם (‘angered / provoked’), and בְלֹא־אֵל // בְּלֹא־עָם (‘no god // no people’). Marks the 4th and final H410 token in ch. 32 (אֵל, strictly lowercase ‘no god’), paired with plural הַבְלֵיהֶם (הֶבֶל H1892, literally ‘their vapors / breaths’—concrete prophetic mockery of hollow idols, cf. 1 Kgs 16:13; Jer 2:5; Swete LXX εἰδώλοις), locked גּוֹי (H1471, ‘nation’), and OSHB override of ‘kinsman’ on עָם (H5971, ‘people’). CANONICAL NT QUOTATION (Rom 10:19): Paul quotes cola 3–4 directly in Rom 10:19 via Swete LXX (changing 3mp αὐτούς to 2mp ὑμᾶς: ‘I will make you jealous by those who are not a nation; with a foolish nation I will make you angry’) to explain Gentile inclusion in the gospel. Extant in 1QDeutᵇ (1Q5, 32:17–29)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "DEU-32-P2",
+      "is_poetry": true,
+      "analytical": "For a fire has kindled in my anger [nostril],\nand it burns as-far-as [the] lowest Sheol,\nand it devours [the] earth and its produce,\nand it sets-ablaze [the] foundations of [the] mountains.",
+      "literary": "For a fire flares up from my anger,\nblazing down into lowest Sheol;\nit consumes the earth and its produce,\nscorching the foundations of the mountains.",
+      "dynamic": "For a fire has blazed up in my anger,\nburning all the way down to the depths of Sheol;\nit consumes the earth and its harvests\nand sets the foundations of the mountains on fire.",
+      "exegetical_note": "HARD CHARTER LOCK — שְׁאוֹל (‘Sheol,’ H7585, #7): SOLE occurrence of Sheol in Deuteronomy, completing all 7 Pentateuch occurrences (Gen 37:35; 42:38; 44:29, 31; Num 16:30, 33; Deut 32:22; 66× OT). Rendered strictly as ‘Sheol’ across all three tiers (Swete LXX ἕως ᾅδου κάτω, ‘to Hades below’) to preserve ancient Israelite cosmology of the subterranean realm of the dead without anachronistic conflation. Depicts the staggering cosmic reach of Yahweh’s covenant wrath: kindled בְאַפִּי (‘in my anger/nostril,’ concrete wordplay on אַף H639; colon 1 echoed in Jer 15:14; 17:4), burning down to שְׁאוֹל תַּחְתִּית (‘lowest Sheol,’ cf. Ps 86:13), consuming the locked אֶרֶץ (H776, ‘earth’) and its produce (יְבוּל H2981), and igniting מוֹסְדֵי הָרִים (‘the foundations of the mountains’). Extant in 1QDeutᵇ (1Q5, 32:17–29; note strictly that 4QDeutᑫ [4Q44] is completely lacunose at 32:22)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "DEU-32-P2",
+      "is_poetry": true,
+      "analytical": "I will heap disasters [evils] upon them;\nmy arrows I will spend [exhaust] on them:",
+      "literary": "I will stack calamity upon them;\nmy arrows I will spend on them:",
+      "dynamic": "I will pile disasters on them\nand exhaust all my arrows against them:",
+      "exegetical_note": "Concise 6-token bicolon introducing the fourfold catalog of divine judgments in v. 24. Features unique Hiphil yiqtol אַסְפֶּה (סָפָה H5595, ‘heap up / add,’ cognate with יָסַף; Swete LXX συνάξω ‘I will gather’), archaic poetic 3mp preposition עָלֵימוֹ (‘upon them,’ overriding OSHB ‘forasmuch as’), locked רָעוֹת (רַע H7451, ‘disasters / evils’), and Piel אֲכַלֶּה (‘spend / exhaust,’ כָּלָה H3615; Swete LXX paraphrases συνπολεμήσω ‘wage war’), portraying Yahweh as a divine archer whose quiver empties arrows of pestilence and famine (cf. v. 42; Job 6:4; Ps 7:13; Ezek 5:16). Extant in 1QDeutᵇ (1Q5, 32:17–29)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "DEU-32-P2",
+      "is_poetry": true,
+      "analytical": "wasted-away of famine, and devoured of burning-plague,\nand bitter destruction;\nand [the] tooth of beasts I will send against them,\nwith [the] venom of [those] crawling-in [the] dust.",
+      "literary": "wasted by famine, devoured by fiery plague,\nand bitter pestilence;\nthe fangs of wild beasts I will send against them,\nwith the venom of creatures crawling in the dust.",
+      "dynamic": "wasting famine, scorching plague,\nand deadly pestilence.\nI will unleash the fangs of wild beasts against them,\nalong with the venom of things that crawl in the dust.",
+      "exegetical_note": "Dense archaic tetracolon naming the ‘arrows’ of v. 23, rich in rare poetry and demythologized ancient Near Eastern imagery: (1) OT hapax מְזֵי (מָזֶה H4198, ‘sucked dry / wasted away [by famine]’); (2) Qal passive participle וּלְחֻמֵי (לָחַם II H3898b, ‘devoured / consumed’—here the OSHB eating sense is accurate!) paired with רֶשֶׁף (H7565, ‘burning plague / fiery bolt,’ demythologizing the West Semitic plague-god Resheph into an instrument of Yahweh, cf. Hab 3:5; Ps 78:48—whereas Swete LXX renders βρώσει ὀρνέων ‘devouring of birds,’ taking רֶשֶׁף as winged creatures per Job 5:7); (3) קֶטֶב מְרִירִי (‘bitter pestilence/destruction,’ pairing קֶטֶב H6986 [cf. Ps 91:6] with OT hapax מְרִירִי H4815; Swete LXX ὀπισθότονος ἀνίατος ‘incurable spasm’); (4) שֶׁן־בְּהֵמוֹת (‘fangs of wild beasts,’ echoing Lev 26:22); and (5) CRITICAL OSHB OVERRIDE on זֹחֲלֵי עָפָר (זָחַל I H2119a, ‘creatures crawling in the dust’ + locked עָפָר H6083, Swete LXX συρόντων ἐπὶ γῆν), strictly overriding automated homograph gloss H2119b (‘fear; be afraid’). Extant in 1QDeutᵇ (1Q5, 32:17–29)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "DEU-32-P2",
+      "is_poetry": true,
+      "analytical": "From outside [the] sword shall bereave,\nand from [the] inner-chambers terror—\nboth young-man and virgin,\nsuckling with [the] man of gray-hair.",
+      "literary": "In the street the sword shall bereave,\nand in the inner rooms, terror—\nfor young man and young woman alike,\nthe nursing child and the gray-haired man.",
+      "dynamic": "Out in the streets the sword will bring bereavement,\nand inside the homes, sheer terror—\nstriking young men and young women alike,\nthe nursing infant and the gray-haired old man.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Token #2 Piel yiqtol תְּשַׁכֶּל (שָׁכֹל H7921, ‘bereave / make childless’; Swete LXX ἀτεκνώσει) prints erroneous noun gloss ‘barrenness.’ Paints total urban siege devastation using two sweeping spatial and demographic merisms: outside (מִחוּץ, the streets) vs. inside (חֲדָרִים, inner rooms, directly echoed in Lam 1:20 and Ezek 7:15), and young man/virgin vs. nursing infant/gray-haired elder (אִישׁ שֵׂיבָה, Swete LXX καθεστηκότος πρεσβύτου ‘settled elder’), leaving no class or age untouched. Extant in 1QDeutᵇ (1Q5, 32:17–29)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "DEU-32-P2",
+      "is_poetry": true,
+      "analytical": "I said, ‘I will cleave-them-in-pieces,\nI will cause their remembrance to cease from humankind,’",
+      "literary": "I was ready to say, ‘I will hew them to shards\nand erase all memory of them from humankind,’",
+      "dynamic": "I almost declared, ‘I will scatter them in pieces\nand wipe out their memory from humanity,’",
+      "exegetical_note": "Compact 5-token bicolon opening a nested divine deliberation (‘...’ inside Yahweh’s speech of vv. 20–27) that forms the unreal conditional apodosis to לוּלֵי (‘had I not...’) in v. 27. Features OT hapax Hiphil cohortative אַפְאֵיהֶם (פָּאָה H6284, either ‘cleave them in pieces’ or denominative from פֵּאָה ‘scatter them to the corners,’ supported by Swete LXX Διασπερῶ αὐτούς ‘I will scatter them’; note also the ancient/rabbinic division reading אַף אֵיהֶם ‘Where are they?’) paired with Hiphil cohortative אַשְׁבִּיתָה (locked שָׁבַת H7673, ‘cause to cease / blot out’) of זִכְרָם (‘their memory’) from אֱנוֹשׁ (‘humankind / mortals,’ H582). Extant in 1QDeutᵇ (1Q5, 32:17–29)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "DEU-32-P2",
+      "is_poetry": true,
+      "analytical": "had I not dreaded [the] provocation of [the] enemy,\nlest their adversaries misconstrue,\nlest they say, ‘Our hand [is] lifted-high,\nand YHWH has not done all this.’”",
+      "literary": "had I not feared the taunt of the enemy,\nlest their adversaries misjudge,\nlest they say, ‘Our own hand has triumphed;\nit was not Yahweh who did all this.’”",
+      "dynamic": "had I not dreaded the boastful taunts of the enemy,\nthat their foes might misread what happened\nand declare, ‘Our own power won the victory;\nYahweh had nothing to do with any of this.’”",
+      "exegetical_note": "Closes Yahweh’s embedded direct speech (vv. 20–27, with nested enemy boast closing right before the outer double quote) and contains the 6th of 9× H3068 (יְהוָה). Explains why Israel survives covenant judgment: Yahweh’s sovereign concern for the honor of his name among the nations (directly echoing Moses’s intercessions in Exod 32:12; Num 14:15–16; Deut 9:28 and later Ezek 20:9, 14, 22!). LEXICAL PRECISION & OVERRIDES: (1) Qal yiqtol אָגוּר (גּוּר III H1481c, ‘dread / fear’—here the OSHB ‘dread’ sense is genuinely correct, NOT ‘sojourn’); (2) Piel יְנַכְּרוּ (נָכַר H5234, ‘misconstrue / misinterpret / act as strangers toward’—contrast Hiphil ‘acknowledge’ in 33:9); (3) CRITICAL OSHB OVERRIDE on צָרֵימוֹ (צַר III H6862c, ‘their adversaries / foes,’ with archaic suffix -mô), strictly overriding homograph gloss ‘pebble; flint’ (H6862d)! Swete LXX expands colon 2 into two clauses (ἵνα μὴ μακροχρονίσωσιν, ἵνα μὴ συνεπιθῶνται οἱ ὑπεναντίοι, ‘lest they endure long, lest the opponents join in attack’). Extant in 1QDeutᵇ (1Q5, 32:17–29)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "DEU-32-P3",
+      "is_poetry": true,
+      "analytical": "For a nation perishing [void] of counsels [are] they,\nand there [is] no understanding in them.",
+      "literary": "For they are a nation stripped of sound counsel;\nno discernment dwells within them.",
+      "dynamic": "For they are a nation without wise counsel,\nand there is no insight in them.",
+      "exegetical_note": "Resumes the Song’s prophetic narrator voice (vv. 28–33) with locked גּוֹי (H1471, ‘nation’) and construct active participle אֹבַד עֵצוֹת (‘perishing/void of counsels,’ אָבַד H6 + עֵצָה H6098; Swete LXX ἀπολωλεκὸς βουλήν), parallel to תְּבוּנָה (‘understanding / discernment,’ H8394). Classic exegetical pivot: interpreters note that the 3mp pronoun הֵמָּה (‘they’) may refer either to foolish Israel (echoing vv. 5–6, 20 and directly preparing for the question in v. 30 of why Israel fled before few foes) or to the boastful enemy nation of v. 27 (preparing for vv. 31–33). Extant in 1QDeutᵇ (1Q5, 32:17–29)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "DEU-32-P3",
+      "is_poetry": true,
+      "analytical": "If-only they were-wise, they would consider this;\nthey would discern their end [after-part]!",
+      "literary": "If only they possessed wisdom to grasp this,\nthey would foresee their final end!",
+      "dynamic": "If only they were wise, they would grasp this\nand realize where their path will end!",
+      "exegetical_note": "Concise 6-token lament opening with optative wish particle לוּ (H3863, ‘If only!’), pairing חָכְמוּ (‘were wise’), Hiphil יַשְׂכִּילוּ (‘consider / have insight into,’ שָׂכַל H7919), and יָבִינוּ (‘discern,’ בִּין H995) directed toward לְאַחֲרִיתָם (‘their latter end,’ H319, echoing Yahweh’s ominous phrase in v. 20!). SWETE LXX MISREADING: Swete LXX read unvocalized לו as negative particle לֹא, rendering οὐκ ἐφρόνησαν συνιέναι (‘they did not have sense to understand’) and taking colon 2 as an imperative (ταῦτα καταδεξάσθωσαν εἰς τὸν ἐπιόντα χρόνον, ‘let them accept these things for the coming time’). Extant in 1QDeutᵇ (1Q5, reaching its final extant verse in ch. 32 at 32:29)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "DEU-32-P3",
+      "is_poetry": true,
+      "analytical": "How could one pursue a thousand,\nand two put-to-flight ten-thousand,\nunless their Rock had sold them,\nand YHWH had delivered-them-up?",
+      "literary": "How could a single fighter chase a thousand,\nor a pair send ten thousand fleeing,\nunless their own Rock had sold them off,\nand Yahweh had surrendered them?",
+      "dynamic": "How could one warrior chase a thousand,\nor two put ten thousand to flight,\nunless their own Rock had sold them\nand Yahweh had handed them over?",
+      "exegetical_note": "Seventh of 9× H3068 (יְהוָה) and 4th of 8× צוּר (H6697, capitalized ‘Rock’ for Yahweh, again flattened to ὁ θεός in Swete LXX). Deliberately inverts the covenant victory promise of Lev 26:8 (‘five of you shall chase a hundred, and a hundred shall chase ten thousand’; cf. Josh 23:10): Israel’s catastrophic rout is inexplicable by enemy strength alone—it can occur ONLY because Israel’s own Rock sold them (מְכָרָם, מָכַר H4376, the signature theological verb of the Book of Judges, cf. Judg 2:14; 3:8; 4:2; 10:7) and Yahweh handed them over (Hiphil הִסְגִּירָם, סָגַר H5462; Swete LXX παρέδωκεν). All biblical Qumran Hebrew scrolls are lacunose at 32:30–32."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "DEU-32-P3",
+      "is_poetry": true,
+      "analytical": "For not like our Rock [is] their rock,\nand our enemies [themselves are] judges.",
+      "literary": "For their rock is not like our Rock;\neven our enemies themselves are judges.",
+      "dynamic": "For their rock is nothing like our Rock,\nas even our enemies themselves must concede.",
+      "exegetical_note": "DUAL CONTRASTIVE USE OF צוּר (H6697): Packs BOTH the 5th (and final) capitalized divine title ‘our Rock’ (כְצוּרֵנוּ, #3) AND the 1st of 2× lowercase pagan-deity ‘their rock’ (צוּרָם, #4; returning at v. 37) into a single terse clause! Swete LXX again eliminates both rock metaphors, substituting ὁ θεὸς ἡμῶν (‘our God’) and plural οἱ θεοὶ αὐτῶν (‘their gods’). Rare plural noun פְּלִילִים (H6414, ‘judges / arbiters,’ cf. Exod 21:22; Job 31:11) portrays even Israel’s foes as compelled to concede Yahweh’s incomparability (Swete LXX interprets freely as ἀνόητοι ‘senseless / foolish’). All biblical Qumran scrolls are lacunose at 32:30–32."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "DEU-32-P3",
+      "is_poetry": true,
+      "analytical": "For from [the] vine of Sodom [is] their vine,\nand from [the] fields of Gomorrah;\ntheir grapes [are] grapes of poison,\nclusters of bitterness [belong] to them.",
+      "literary": "For their vine springs from the stock of Sodom,\nout of the terraced fields of Gomorrah;\npoison drips within their grapes,\nand bitterness swells in their clusters.",
+      "dynamic": "For their vine grows from the vine of Sodom\nand out of Gomorrah’s fields;\ntheir grapes are filled with poison,\nand their clusters are bitter.",
+      "exegetical_note": "Exposes the moral rottenness of the cruel enemy nations (or apostate corruption) through the Torah’s supreme emblem of depravity and judgment—Sodom and Gomorrah (Gen 19; Deut 29:22; cf. Isa 1:10). Features rare agricultural noun שַׁדְמֹת (שְׁדֵמָה H7709, ‘terraced fields / vineyards’; Swete LXX κληματίς ‘vine-shoot’), archaic poetic 3mp suffixes -mô (עֲנָבֵמוֹ ‘their grapes’ and לָמוֹ ‘to them’), and רוֹשׁ (H7219, ‘poison / gall / toxic herb,’ echoing 29:17 and recurring in v. 33—distinct from homograph רֹאשׁ H7218 ‘head’ in v. 42!) paired with מְרֹרֹת (‘bitterness / gall,’ H4846). All biblical Qumran scrolls are lacunose at 32:30–32."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "DEU-32-P3",
+      "is_poetry": true,
+      "analytical": "[The] venom of serpents [is] their wine,\nand [the] cruel poison of cobras.",
+      "literary": "Their wine is the venom of serpents,\nand the cruel poison of cobras.",
+      "dynamic": "Their wine is the venom of serpents,\nthe deadly poison of cobras.",
+      "exegetical_note": "CRITICAL OSHB HOMOGRAPH OVERRIDE: Token #2 תַּנִּינִם (תַּנִּין H8577b, locked Pentateuch term ‘serpents / dragons / sea-monsters,’ echoing Gen 1:21; Exod 7:9–12; Swete LXX δρακόντων) strictly overrides automated homograph gloss ‘jackal’ (H8577a)! Pairs חֲמַת (חֵמָה H2534, ‘venom / burning poison,’ rendered literally θυμός ‘wrath’ in Swete LXX) with רֹאשׁ (H7219, ‘poison / venom’) of פְּתָנִים (‘cobras / asps,’ H6620; LXX ἀσπίδων) and fierce adjective אַכְזָר (‘cruel / deadly,’ H393; LXX ἀνίατος ‘incurable’). Extant in 4QpaleoDeutʳ (4Q45, DJD IX, resuming at 32:33–35)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "DEU-32-P3",
+      "is_poetry": true,
+      "analytical": "“Is not this stored-up with me,\nsealed-up in my treasuries?",
+      "literary": "“Do I not keep this stored with me,\nsealed fast within my treasuries?",
+      "dynamic": "“Have I not kept this stored away with me,\nsealed securely in my vaults?",
+      "exegetical_note": "Opens Yahweh’s solemn declaration of reserved justice (vv. 34–35, closing at v. 35 before the narrator transition of v. 36). Features OT hapax Qal passive participle כָּמֻס (כָּמַס H3647, ‘laid up in store’; Swete LXX συνῆκται ‘gathered together’) parallel to חָתֻם (‘sealed up,’ H2856) בְּאוֹצְרֹתָי (‘in my treasuries / storehouses,’ H214, contrasting starkly with Yahweh’s ‘good treasury’ of rain in 28:12!). Singular pronoun הוּא (‘this,’ rendered plural ταῦτα in Swete LXX) refers either to the poisonous deeds of the enemies (vv. 32–33) kept as sealed legal evidence or to Yahweh’s appointed sentence of retribution unveiled in v. 35. Extant in 4QpaleoDeutʳ (4Q45, 32:33–35)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "DEU-32-P3",
+      "is_poetry": true,
+      "analytical": "To me [belong] vengeance and recompense,\nfor [the] time their foot slips;\nfor near [is the] day of their calamity,\nand [the] things-prepared for them hasten.”",
+      "literary": "Mine are vengeance and recompense,\nfor the hour their footing slips;\nthe day of their ruin stands close,\nand their impending doom rushes on.”",
+      "dynamic": "Vengeance and retribution belong to me;\nin due time their foot will slip,\nfor the day of their disaster is near,\nand their appointed doom races swiftly toward them.”",
+      "exegetical_note": "Closes Yahweh’s speech (vv. 34–35). MAJOR TEXT-CRITICAL & NT QUOTATION CRUX (Rom 12:19; Heb 10:30): (1) MT reads לִי נָקָם וְשִׁלֵּם (‘To me belong vengeance and recompense,’ featuring OT hapax noun שִׁלֵּם H8005); (2) Both SP (ליום נקם ושלם ‘For the day of vengeance and recompense’) and Swete LXX (ἐν ἡμέρᾳ ἐκδικήσεως ἀνταποδώσω ‘In the day of vengeance I will repay,’ reading שִׁלֵּם verbally and shifting final לָמוֹ to 2mp ὑμῖν) replace MT ‘To me’ with ‘For/in the day of’; (3) Strikingly, BOTH Paul (Rom 12:19) and Hebrews (Heb 10:30) quote Ἐμοὶ ἐκδίκησις, ἐγὼ ἀνταποδώσω (‘Vengeance is mine, I will repay’)—agreeing with MT לִי (‘Mine’) against SP/LXX while rendering שִׁלֵּם verbally like LXX and Targum! CRITICAL OSHB HOMOGRAPH OVERRIDE: Token #11 Qal weqatal וְחָשׁ (חוּשׁ I H2363a, ‘hastens / rushes swiftly’) strictly overrides automated homograph gloss H2363b (‘feel; enjoy’). Note עֲתִדֹת (H6264, ‘things prepared / impending doom’). Extant in 4QpaleoDeutʳ (4Q45, reaching its final extant verse in ch. 32 at 32:35)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "DEU-32-P3",
+      "is_poetry": true,
+      "analytical": "For YHWH will judge [vindicate] his people,\nand over his servants he will have-compassion,\nwhen he sees that [their] hand [strength] is gone,\nand [there is] none remaining, bond or free.",
+      "literary": "For Yahweh will vindicate his people,\nmoved with compassion for his servants,\nwhen he sees that their strength is spent\nand none survives, bound or free.",
+      "dynamic": "For Yahweh will vindicate his people\nand show compassion to his servants,\nwhen he sees that their strength is spent\nand no one is left, whether bound or free.",
+      "exegetical_note": "Eighth of 9× H3068 (יְהוָה). Turning point of covenant mercy within the Song: cola 1–2 are quoted verbatim in Ps 135:14, and colon 1 is cited directly via Swete LXX (κρινεῖ Κύριος τὸν λαὸν αὐτοῦ) in Heb 10:30b! Qal יָדִין (דִּין H1777) carries its forensic-salvific sense ‘vindicate / defend in judgment,’ paired with Hithpael יִתְנֶחָם (נָחַם H5162, ‘have compassion / relent’; Swete LXX παρακληθήσεται ‘be comforted/moved to pity’) toward locked עֲבָדָיו (עֶבֶד H5650, ‘his servants’). Features archaic 3fs qatal ending אָזְלַת (אָזַל H235, ‘is gone / spent’) + יָד (‘hand / power’) and the alliterative totality merism עָצוּר וְעָזוּב (‘restrained or set-free’ = ‘bond or free,’ i.e., every person without exception, recurring at 1 Kgs 14:10; 21:21; 2 Kgs 9:8; 14:26; Swete LXX translates as exhausted captives). CRITICAL OSHB OVERRIDES: עָזוּב (#15, עָזַב I H5800a, ‘free / left’) prints erroneous homograph ‘restore; repair’ (H5800b); also overrides ‘kinsman’ on עַמּוֹ and ‘forasmuch as’ on עַל. All biblical Qumran scrolls are lacunose at 32:36."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "DEU-32-P3",
+      "is_poetry": true,
+      "analytical": "And he will say, “Where [are] their gods,\n[the] rock in which they took-refuge,",
+      "literary": "Then he will ask, “Where are their gods now,\nthe rock where they fled for refuge,",
+      "dynamic": "Then he will say, “Where are their gods now,\nthe rock where they ran for safety,",
+      "exegetical_note": "Opens Yahweh’s climactic polemical taunt and warrior oath (vv. 37–42, closing at v. 42). Marks the 3rd of 4× H430 in ch. 32 (אֱלֹהֵימוֹ, strictly lowercase ‘their gods,’ overriding OSHB ‘rulers; judges’) and the 8th and final occurrence of צוּר in ch. 32 (H6697, 2nd lowercase pagan ‘rock,’ matching v. 31b—which Swete LXX omits/merges into ἐφ᾽ οἷς ἐπεποίθεισαν ἐπ᾽ αὐτοῖς ‘in whom they trusted,’ while supplying subject Κύριος!). Archaic 3cp qatal חָסָיוּ (חָסָה H2620, ‘took refuge’) preserves the original third-radical yod. Qumran Song scroll 4QDeutᑫ (4Q44, DJD XIV) resumes here and is physically extant across 32:37–43."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "DEU-32-P3",
+      "is_poetry": true,
+      "analytical": "who ate [the] fat of their sacrifices\n[and] drank [the] wine of their drink-offering?\nLet them rise-up and help you [pl.];\nlet it be a shelter [protection] over you [pl.]!",
+      "literary": "that fed on the fat of their sacrifices\nand drank the wine from their drink offerings?\nLet them rise and rush to your aid;\nlet them serve as your sheltering shield!",
+      "dynamic": "who feasted on the fat of their sacrifices\nand drained the wine from their drink offerings?\nLet them stand up and come to your rescue;\nlet them be your shelter and protection!",
+      "exegetical_note": "CRITICAL DOUBLE OSHB OVERRIDES: (1) Token #7 נְסִיכָם (נְסִיךְ I H5257a, ‘their drink offering / libation’; Swete LXX τῶν σπονδῶν αὐτῶν) prints erroneous homograph gloss H5257b (‘prince’)! (2) Token #8 יָקוּמוּ (קוּם H6965, ‘let them rise up’) prints cryptogram ‘Leb Qamay’! Also overrides ‘forasmuch as’ on עֲלֵיכֶם (#11). Locked זְבָחֵימוֹ (זֶבַח H2077, ‘their sacrifices,’ archaic -mô). Delivers biting irony against ancient Near Eastern idol-feeding rituals (cf. Judg 10:14; 1 Kgs 18:27; Jer 2:28), pivoting abruptly from 3mp (‘their sacrifices’) to sarcastic 2mp address (‘help you … over you’); note singular jussive יְהִי (‘let it be,’ agreeing with singular ‘rock’ in v. 37 or impersonal ‘let there be’) + סִתְרָה (‘shelter / hiding place,’ H5643). Swete LXX shifts the first two verbs to 2mp (ἠσθίετε … ἐπίνετε, ‘you ate … you drank’) and pluralizes colon 4 to γενηθήτωσαν ὑμῖν σκεπασταί (‘let them become protectors to you’). Extant in 4QDeutᑫ (4Q44, 32:37–43)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "DEU-32-P3",
+      "is_poetry": true,
+      "analytical": "See [pl.] now that I, [even] I, [am] he,\nand there [is] no god beside me;\nI put-to-death and I make-alive;\nI have wounded, and I heal,\nand there [is] none delivering from my hand.",
+      "literary": "Look now: I, yes I, am he;\nno god stands beside me.\nI deal death and I give life;\nI wound and I heal;\nnone can deliver from my hand.",
+      "dynamic": "See now that I, and I alone, am he;\nno god exists beside me.\nI bring death and I give life,\nI wound and I heal,\nand no one can rescue from my hand.",
+      "exegetical_note": "PINNACLE OF PENTATEUCHAL MONOTHEISM (5-colon pentacolon)! Emphatic reduplicated divine self-predication כִּי אֲנִי אֲנִי הוּא (‘that I, even I, am he’; Swete LXX instead doubles the imperative: ἴδετε ἴδετε ὅτι ἐγώ εἰμι ‘See, see that I am!’) reverberates directly through Second Isaiah’s iconic אֲנִי הוּא declarations (Isa 41:4; 43:10, 13, 25; 46:4; 48:12) and Jesus’s solemn ἐγώ εἰμι statements in the Fourth Gospel (John 8:24, 28, 58). Marks the 4th and final H430 in ch. 32 (אֱלֹהִים, strictly lowercase ‘no god,’ overriding OSHB ‘rulers; judges’). Claims absolute, undivided sovereignty over life and death (Hiphil אָמִית / Piel אֲחַיֶּה, echoed in 1 Sam 2:6; 2 Kgs 5:7) and judgment and restoration (מָחַצְתִּי / אֶרְפָּא, echoed in Hos 6:1; Job 5:18), sealed by וְאֵין מִיָּדִי מַצִּיל (‘and there is none delivering from my hand,’ echoed verbatim in Isa 43:13). Extant in 4QDeutᑫ (4Q44, 32:37–43)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "DEU-32-P3",
+      "is_poetry": true,
+      "analytical": "For I lift-up to [the] heavens my hand,\nand I say, ‘[As] I live forever,",
+      "literary": "For I raise my hand high toward heaven\nand declare, ‘As surely as I live forever,",
+      "dynamic": "For I raise my hand toward heaven\nand swear, ‘As surely as I live forever,",
+      "exegetical_note": "Opens Yahweh’s solemn nested self-oath (‘...’ within vv. 37–42, closing at v. 42) with the classic gesture of lifting the hand to locked שָׁמַיִם (H8064, ‘heaven,’ cf. Gen 14:22; Exod 6:8; Num 14:30; Ezek 20:5; Dan 12:7; Rev 10:5–6). CRITICAL OSHB OVERRIDE: Token #7 חַי (H2416a, ‘living / As I live,’ Swete LXX Ζῶ ἐγώ) prints erroneous homograph gloss ‘kinsfolk’! Because Yahweh has no higher authority by whom to swear (cf. Heb 6:13), he swears by his own eternal life (חַי אָנֹכִי לְעֹלָם). SWETE LXX PLUS: Swete LXX expands the oath gesture with καὶ ὀμοῦμαι τὴν δεξιάν μου (‘and I will swear by my right hand’). Extant in 4QDeutᑫ (4Q44, 32:37–43)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "DEU-32-P3",
+      "is_poetry": true,
+      "analytical": "when I sharpen [the] flash of my sword\nand my hand takes-hold on judgment,\nI will return vengeance to my adversaries,\nand to those-hating-me I will repay.",
+      "literary": "when I sharpen my flashing sword\nand my hand takes hold of judgment,\nI will bring vengeance back upon my adversaries\nand repay those who hate me.",
+      "dynamic": "when I sharpen my flashing sword\nand my hand lays hold of judgment,\nI will pay back vengeance on my foes\nand give full retribution to those who hate me.",
+      "exegetical_note": "Divine warrior tetracolon opening with temporal/conditional oath particle אִם (‘when/if’—here introducing a positive condition, not a negative oath) + Qal qatal שַׁנּוֹתִי (שָׁנַן H8150, ‘sharpen / whet’) + vivid construct בְּרַק חַרְבִּי (‘lightning/flash of my sword,’ H1300; Swete LXX renders as simile ὡς ἀστραπὴν τὴν μάχαιράν μου ‘like lightning my sword’). Crucially anchors Yahweh’s military intervention in locked מִשְׁפָּט (H4941, ‘judgment / justice’): divine retribution is judicial vindication, never arbitrary rage. CRITICAL OSHB OVERRIDE: Token #10 לְצָרָי (צַר III H6862c, ‘to my adversaries’) strictly overrides homograph ‘pebble; flint’ (H6862d). Note Piel אֲשַׁלֵּם (שָׁלַם H7999, ‘repay / requite,’ echoed verbatim in the expanded colon 5 of v. 43 in 4Q44). Extant in 4QDeutᑫ (4Q44, 32:37–43)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "DEU-32-P3",
+      "is_poetry": true,
+      "analytical": "I will make my arrows drunk with blood,\nand my sword shall devour flesh—\nwith [the] blood of [the] slain and [the] captives,\nfrom [the] long-haired heads [or: leaders] of [the] enemy.’”",
+      "literary": "My arrows I will soak drunk with blood,\nmy sword shall feed on flesh—\nthe blood of slain men and captives,\nfrom the unshorn heads of the foe.’”",
+      "dynamic": "I will drench my arrows with blood,\nand my sword will feed on flesh—\nthe blood of the slain and captives,\nfrom the unshorn heads of enemy warriors.’”",
+      "exegetical_note": "Closes both Yahweh’s nested self-oath (vv. 40b–42) and his outer speech (vv. 37–42). DOUBLE OSHB OVERRIDES: (1) Token #8 חָלָל (חָלָל I H2491a, ‘slain / pierced’) prints erroneous homograph ‘profaned’ (Swete LXX τραυματιῶν ‘wounded’); (2) Token #10 מֵרֹאשׁ (רֹאשׁ H7218, ‘from the head[s] of’) prints proper noun ‘Rôsh’! Locked בָּשָׂר (H1320, ‘flesh’). LEXICAL CRUX (מֵרֹאשׁ פַּרְעוֹת אוֹיֵב): Plural פַּרְעוֹת (פֶּרַע H6546) carries two classic scholarly interpretations—(a) ‘long-haired [unshorn] heads’ of warriors consecrated by vow for battle (matching Judg 5:2 and Num 6:5, followed in primary tiers), or (b) ‘leaders / princes’ of the enemy (BDB H6546, reflected in Swete LXX ἀπὸ κεφαλῆς ἀρχόντων ἐχθρῶν ‘from the head of the rulers of enemies’). NOTABLE SWETE LXX MINUS: Swete LXX (Codex B) omits colon 2 (וְחַרְבִּי תֹּאכַל בָּשָׂר ‘and my sword shall devour flesh’) completely! Extant in 4QDeutᑫ (4Q44, 32:37–43)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "DEU-32-P3",
+      "is_poetry": true,
+      "analytical": "Rejoice [acclaim], O nations, [with] his people,\nfor [the] blood of his servants he will avenge,\nand vengeance he will return to his adversaries,\nand he will make-atonement for his ground [land], his people.",
+      "literary": "Shout for joy, O nations, with his people,\nfor he avenges his servants’ blood;\nvengeance he turns back against his adversaries,\natoning for his land and his people.",
+      "dynamic": "Rejoice with his people, you nations,\nfor he will avenge the blood of his servants;\nhe will take vengeance on his adversaries\nand make atonement for his land and his people.",
+      "exegetical_note": "GRAND TEXT-CRITICAL CLIMAX OF THE SONG OF MOSES (MT 4-Colon vs. 4QDeutᑫ 6-Colon vs. Swete LXX 8-Colon; Heb 1:6 & Rom 15:10): Primary tiers follow MT’s 4-colon verse per Charter §5.2, documenting all three ancient recensions in full: (1) MT (4 cola): [a] הַרְנִינוּ גוֹיִם עַמּוֹ (‘Rejoice with / acclaim his people, O nations’—Hiphil רָנַן I H7442a ‘shout for joy / acclaim,’ strictly overriding automated OSHB homograph gloss ‘overcome’ H7442b); [b] כִּי דַם־עֲבָדָיו יִקּוֹם (‘for he avenges the blood of his servants,’ locked עֶבֶד H5650); [c] וְנָקָם יָשִׁיב לְצָרָיו (‘and returns vengeance to his adversaries,’ overriding OSHB ‘pebble; flint’ on צַר H6862c); [d] וְכִפֶּר אַדְמָתוֹ עַמּוֹ (‘and makes atonement for his land [and] his people,’ asyndetic pairing of locked כָּפַר H3722 + locked אֲדָמָה H127 + עַמּוֹ, whereas SP reads construct אדמת עמו ‘the land of his people’). (2) Qumran scroll 4QDeutᑫ (4Q44, DJD XIV, c. 50–1 BCE—physically extant strictly at 32:9–10, 37–43—6 cola): [a] הרנינו שמים עמו (‘Rejoice, O heavens, with him’—forming a cosmic inclusio with 32:1!); [b] והשתחוו לו כל אלהים (‘and bow down to him, all divine beings/gods’—answering the ‘sons of God’ reading of 4Q37 at 32:8!); [c] כי דם בניו יקום (‘for he avenges the blood of his sons’); [d] ונקם ישיב לצריו (‘and renders vengeance to his adversaries’); [e] ולמשנאיו ישלם (‘and repays those who hate him,’ echoing v. 41d); [f] ויכפר אדמת עמו (‘and makes atonement for the land of his people’). (3) Swete LXX (8 cola—conflating BOTH the 4Q44 heavenly summons AND the MT nations summons!): [a] εὐφράνθητε, οὐρανοί, ἅμα αὐτῷ (‘Rejoice, O heavens, with him’); [b] καὶ προσκυνησάτωσαν αὐτῷ υἱοὶ θεοῦ (‘and let the sons of God worship him’—echoed as πάντες ἄγγελοι θεοῦ in Heb 1:6!); [c] εὐφράνθητε, ἔθνη, μετὰ τοῦ λαοῦ αὐτοῦ (‘Rejoice, O nations, with his people’—quoted verbatim by Paul in Rom 15:10!); [d] καὶ ἐνισχυσάτωσαν αὐτῷ πάντες ἄγγελοι θεοῦ (‘and let all the angels of God give him strength’); [e] ὅτι τὸ αἷμα τῶν υἱῶν αὐτοῦ ἐκδικᾶται (‘for he avenges the blood of his sons’); [f] καὶ ἐκδικήσει, καὶ ἀνταποδώσει δίκην τοῖς ἐχθροῖς (‘and he will avenge and repay justice to his enemies’); [g] καὶ τοῖς μισοῦσιν ἀνταποδώσει (‘and to those who hate him he will repay’); [h] καὶ ἐκκαθαριεῖ Κύριος τὴν γῆν τοῦ λαοῦ αὐτοῦ (‘and the Lord will cleanse the land of his people’). Also overrides OSHB ‘kinsman’ on עַמּוֹ (2×). Closes the 43-verse Song of Moses."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "DEU-32-P4",
+      "is_poetry": false,
+      "analytical": "And Moses came and spoke all [the] words of this song in [the] ears of the people, he and Hoshea son of Nun.",
+      "literary": "Moses came and recited all the words of this song in the hearing of the people, he and Hoshea son of Nun.",
+      "dynamic": "Moses came with Hoshea son of Nun and recited all the words of this song in the hearing of the people.",
+      "exegetical_note": "WLC paragraph start transitioning from the 43-verse poetic Song of Moses (vv. 1–43) back to strictly prose epilogue and narrative (vv. 44–52). TEXT-CRITICAL PROPER NAME (MT ‘Hoshea’ vs. SP/LXX ‘Joshua’): MT preserves Joshua’s original pre-renamed birth name וְהוֹשֵׁעַ בִּן־נוּן (‘and Hoshea son of Nun,’ H1954 + H5126, recalling Num 13:8, 16 before Moses added the Yahwistic prefix to form יְהוֹשֻׁעַ ‘Joshua’—strictly overriding OSHB etymology ‘salvation’ on הוֹשֵׁעַ and ‘Non’ on נוּן!), whereas both SP (יהושע) and Swete LXX (Ἰησοῦς ὁ τοῦ Ναυή) standardize to ‘Joshua.’ TWO FURTHER SWETE LXX DIVERGENCES: Swete LXX duplicates 31:22 at the head of 32:44 (Καὶ ἔγραψεν Μωσῆς τὴν ᾠδὴν ταύτην ἐν ἐκείνῃ τῇ ἡμέρᾳ, καὶ ἐδίδαξεν αὐτὴν τοὺς υἱοὺς Ἰσραήλ, ‘And Moses wrote this song on that day and taught it to the sons of Israel’) and renders הַשִּׁירָה־הַזֹּאת (‘this song,’ 6th and final occurrence of שִׁירָה H7892 in Deuteronomy) as τοῦ νόμου τούτου (‘of this law’)! Overrides OSHB ‘kinsman’ on הָעָם. All biblical Qumran scrolls are lacunose across 32:44–52."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "DEU-32-P4",
+      "is_poetry": false,
+      "analytical": "And Moses finished speaking all these words to all Israel,",
+      "literary": "When Moses had finished speaking all these words to all Israel,",
+      "dynamic": "When Moses had finished speaking all these words to all Israel,",
+      "exegetical_note": "Formulaic narrative hinge וַיְכַל מֹשֶׁה לְדַבֵּר (‘And Moses finished speaking,’ Piel כָּלָה H3615—compare the major variant at 31:1 where Swete LXX reads συνετέλεσεν reflecting וַיְכַל against MT וַיֵּלֶךְ). Locked דְּבָרִים (H1697, ‘words’); overrides automated etymology on יִשְׂרָאֵל (H3478). Swete LXX condenses the clause by omitting אֶת־כָּל־הַדְּבָרִים הָאֵלֶּה (‘all these words’). All biblical Qumran scrolls are lacunose across 32:44–52."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "DEU-32-P4",
+      "is_poetry": false,
+      "analytical": "and he said to them, “Set your [pl.] heart to all the words which I [am] testifying against [to] you [pl.] today, which you [pl.] shall command your [pl.] children to keep, to do all [the] words of this instruction [law].",
+      "literary": "he said to them, “Lay to heart every word I testify to you today, instructing your children to keep and carry out every word of this law.",
+      "dynamic": "he said to them, “Take every word I have solemnly declared to you today deeply to heart, so that you will instruct your children to obey carefully every word of this law.",
+      "exegetical_note": "Opens Moses’s final prose exhortation to the assembly (vv. 46–47, closing at v. 47). Concrete idiom שִׂימוּ לְבַבְכֶם (‘set your heart,’ i.e., ‘apply your whole mind and will’; Swete LXX Προσέχετε τῇ καρδίᾳ) pairs with forensic Hiphil participle מֵעִיד (עוּד H5749, ‘solemnly testify / warn,’ echoing 30:19; 31:28) and intergenerational covenant transmission אֲשֶׁר תְּצַוֻּם אֶת־בְּנֵיכֶם (resumptive suffix -ām referring to ‘all the words,’ echoing 6:6–7). Unites four locked Pentateuch terms: דָּבָר (H1697, 2×), שָׁמַר (H8104, ‘keep / observe’), עָשָׂה (H6213, ‘do’), and תּוֹרָה (H8451, ‘instruction / law’—15th of 16× in chs. 27–34). Swete LXX aligns 1:1. All biblical Qumran scrolls are lacunose across 32:44–52."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "DEU-32-P4",
+      "is_poetry": false,
+      "analytical": "For not an empty word [is] it for you [pl.], for it [is] your [pl.] life; and by this word you [pl.] shall prolong days upon the ground [land] where you [pl.] [are] crossing over the Jordan there to possess it.”",
+      "literary": "For this is no idle word to you—it is your life itself! Through it your days will lengthen on the land you are crossing the Jordan to possess.”",
+      "dynamic": "This is not an empty message—it is your very life! By keeping it you will enjoy long days in the land you are crossing the Jordan to possess.”",
+      "exegetical_note": "Closes Moses’s exhortation (vv. 46–47) with Deuteronomy’s culminating theology of Scripture as vitality itself: כִּי לֹא־דָבָר רֵק הוּא מִכֶּם כִּי־הוּא חַיֵּיכֶם (‘For it is no empty/trivial word for you—for it is your very life,’ echoing 30:19–20; Swete LXX οὐχὶ λόγος κενὸς οὗτος ὑμῖν, ὅτι αὕτη ἡ ζωὴ ὑμῶν). DOUBLE OSHB OVERRIDES: חַיֵּיכֶם (#9, H2416e, locked ‘your life’) prints erroneous homograph ‘kinsfolk,’ and עַל (#14, H5921, ‘upon / in’) prints ‘forasmuch as.’ Unites locked דָּבָר (H1697, 2×) and אֲדָמָה (H127, ‘ground / land’) with the classic Deuteronomic longevity promise תַּאֲרִיכוּ יָמִים (‘you shall prolong days / live long,’ cf. 4:26, 40; 5:33; 11:9; 30:18). All biblical Qumran scrolls are lacunose across 32:44–52."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "DEU-32-P5",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses on [the] substance [very self] of this day, saying:",
+      "literary": "That very same day Yahweh spoke to Moses:",
+      "dynamic": "That very same day Yahweh said to Moses:",
+      "exegetical_note": "WLC paragraph start opening the chapter’s closing prose pericope (vv. 48–52, Yahweh’s summons for Moses to ascend Mount Nebo and die, paralleling Num 27:12–14). Contains the 9th and FINAL H3068 token (יְהוָה) in Deuteronomy 32. Features the solemn Priestly temporal idiom בְּעֶצֶם הַיּוֹם הַזֶּה (literally ‘in the bone/substance of this day’ = ‘on that very same day,’ H6106—occurring 11× across Gen–Lev (10× בְּעֶצֶם + Lev 23:14 עַד־עֶצֶם; e.g., Gen 7:13; 17:23, 26; Exod 12:17, 41, 51; Lev 23:21, 28–30), here in its SOLE appearance in Deuteronomy, plus Josh 5:11; 10:27; Ezek 2:3; 24:2 [2×]; and 40:1 (18× OT total; 14× with prefixed בְּ־); Swete LXX simplifies to ἐν τῇ ἡμέρᾳ ταύτῃ ‘on this day’). All biblical Qumran scrolls are lacunose across 32:44–52."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "DEU-32-P5",
+      "is_poetry": false,
+      "analytical": "“Go-up to this mountain of the Abarim, Mount Nebo, which [is] in [the] land of Moab, which [is] facing Jericho, and see [the] land of Canaan, which I [am] giving to [the] sons of Israel for a possession;",
+      "literary": "“Go up this mountain of the Abarim, Mount Nebo, which is in the land of Moab opposite Jericho, and view the land of Canaan, which I am giving to the Israelites as a possession.",
+      "dynamic": "“Climb this mountain of the Abarim range, Mount Nebo, in the land of Moab across from Jericho, and look out over the land of Canaan that I am giving to the Israelites to possess.",
+      "exegetical_note": "Opens Yahweh’s final direct speech in ch. 32 (vv. 49–52, closing at v. 52). Expands Num 27:12 by specifying הַר־נְבוֹ (‘Mount Nebo,’ H5015, Jebel en-Neba overlooking the northern Dead Sea across from Jericho) within the Transjordanian escarpment הַר הָעֲבָרִים (‘mountain of the Abarim,’ literally ‘regions beyond,’ H5682). REMARKABLE SWETE LXX GEOGRAPHICAL ERROR: Swete LXX (Codex B) erroneously reads ὅ ἐστιν ἐν γῇ Χανάαν (‘which is in the land of Canaan’) instead of MT בְּאֶרֶץ מוֹאָב (‘in the land of Moab’)—a patent scribal assimilation to τὴν γῆν Χανάαν five words later—while also omitting final לַאֲחֻזָּה (‘for a possession,’ H272, classic Priestly inheritance term). Overrides automated OSHB glosses ‘merchant’ on כְּנַעַן (H3667, ‘Canaan’), ‘forasmuch as’ on עַל (#12), and etymology on יִשְׂרָאֵל. All biblical Qumran scrolls are lacunose across 32:44–52."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "DEU-32-P5",
+      "is_poetry": false,
+      "analytical": "and die on the mountain where you [sg.] [are] going-up there, and be gathered to your [sg.] kin [people], just as Aaron your [sg.] brother died on Hor the mountain and was gathered to his kin [people];",
+      "literary": "And you shall die on the mountain that you ascend and be gathered to your kin, just as Aaron your brother died on Mount Hor and was gathered to his kin,",
+      "dynamic": "There on the mountain you are climbing, you will die and be gathered to your ancestors, just as your brother Aaron died on Mount Hor and was gathered to his ancestors,",
+      "exegetical_note": "Harmonizes directly with the twin death summons in Num 27:13 and recalls Aaron’s death on Mount Hor (בְּהֹר הָהָר, Num 20:22–29). LEXICAL EXCEPTION ON H5971 (עַמֶּיךָ / עַמָּיו): Both plural suffixed forms stand in the solemn Pentateuchal death idiom אָסַף אֶל־עַמָּיו (‘be gathered to one’s kin/people/ancestors,’ Niphal אָסַף H622; Swete LXX προστέθητι πρὸς τὸν λαόν σου; cf. Gen 25:8, 17; 35:29; 49:29, 33; Num 20:24; 27:13; 31:2), where the archaic plural kinship nuance (‘kin / forebears’) is genuine and distinct from physical interment in a family tomb—since both Aaron on Mount Hor and Moses on Mount Nebo die alone far from ancestral burial caves. Note rare Hebrew imperatives expressing solemn prophetic certainty (וּמֻת ... וְהֵאָסֵף ‘die … and be gathered’). All biblical Qumran scrolls are lacunose across 32:44–52."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "DEU-32-P5",
+      "is_poetry": false,
+      "analytical": "because you [pl.] acted-unfaithfully against me in [the] midst of [the] sons of Israel at [the] waters of Meribah of Kadesh, [the] wilderness of Zin, because you [pl.] did not set-me-apart-as-holy [treat me as holy] in [the] midst of [the] sons of Israel.",
+      "literary": "because both of you violated faith with me among the Israelites at the waters of Meribah-kadesh, in the wilderness of Zin, failing to treat me as holy among the Israelites.",
+      "dynamic": "because both of you broke faith with me among the Israelites at the waters of Meribah-kadesh in the wilderness of Zin, failing to honor me as holy among the Israelites.",
+      "exegetical_note": "Recounts the ground of Moses’s and Aaron’s exclusion from Canaan using 2mp verbs (מְעַלְתֶּם ‘you [pl.] broke faith’ and קִדַּשְׁתֶּם ‘you [pl.] upheld as holy,’ echoing Num 20:1–13; 27:14—contrast Deut 1:37; 3:26; 4:21, where Moses highlights the people’s role). Employs the strong Priestly covenant-trespass verb מָעַל (H4603, ‘act unfaithfully / break faith,’ softened in Swete LXX to ἠπειθήσατε τῷ ῥήματί μου ‘disobeyed my word’) alongside locked Piel קָדַשׁ (H6942, ‘set apart / honor as holy’). FOUR OSHB OVERRIDES: קָדֵשׁ (#10, H6946, proper place name ‘Kadesh’) prints ‘sacred’; מִדְבַּר (#11, H4057a, ‘wilderness’) prints homograph ‘mouth’; both עַל (#1, #13) print ‘forasmuch as’; and both יִשְׂרָאֵל print etymology. All biblical Qumran scrolls are lacunose across 32:44–52."
+    },
+    {
+      "verse": 52,
+      "pericope_id": "DEU-32-P5",
+      "is_poetry": false,
+      "analytical": "For from opposite [afar] you [sg.] shall see the land, but there you [sg.] shall not enter—into the land which I [am] giving to [the] sons of Israel.”",
+      "literary": "For you shall see the land from afar, but you shall not enter there—into the land that I am giving to the Israelites.”",
+      "dynamic": "You will see the land from a distance, but you will not cross into it—into the land I am giving to the Israelites.”",
+      "exegetical_note": "Closes Yahweh’s Nebo summons (vv. 49–52) and Deuteronomy 32 on a poignant note of bittersweet grace: Moses may view the promised land מִנֶּגֶד (‘from opposite / from afar,’ H5048; Swete LXX ἀπέναντι) yet never cross into it (preparing directly for his final tribal Blessing in ch. 33 and ascent to Pisgah in ch. 34). SWETE LXX MINUS: Swete LXX closes succinctly after καὶ ἐκεῖ οὐκ εἰσελεύσῃ (‘and you shall not enter there’), omitting the closing appositional phrase אֶל־הָאָרֶץ אֲשֶׁר־אֲנִי נֹתֵן לִבְנֵי יִשְׂרָאֵל (‘into the land that I am giving to the Israelites’). Locked אֶרֶץ (H776, 2×). All biblical Qumran scrolls are lacunose across 32:44–52."
+    }
+  ]
+}

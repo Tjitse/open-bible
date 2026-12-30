@@ -1,0 +1,455 @@
+{
+  "book_code": "1KI",
+  "book_name": "1 Kings",
+  "chapter": 2,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1KI-02-P1",
+      "title": "David’s Final Charge and Death",
+      "start_verse": 1,
+      "end_verse": 12
+    },
+    {
+      "id": "1KI-02-P2",
+      "title": "Adonijah’s Request for Abishag and His Execution",
+      "start_verse": 13,
+      "end_verse": 25
+    },
+    {
+      "id": "1KI-02-P3",
+      "title": "Abiathar Banished to Anathoth",
+      "start_verse": 26,
+      "end_verse": 27
+    },
+    {
+      "id": "1KI-02-P4",
+      "title": "The Execution of Joab and Appointment of Benaiah and Zadok",
+      "start_verse": 28,
+      "end_verse": 35
+    },
+    {
+      "id": "1KI-02-P5",
+      "title": "Shimei’s Probation, Violation, and Execution",
+      "start_verse": 36,
+      "end_verse": 46
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And [the] days of David drew-near to die, and he charged Solomon his son, saying,",
+      "literary": "When the time drew near for David to die, he gave a charge to his son Solomon, saying,",
+      "dynamic": "As the time of David’s death approached, he gave this final charge to his son Solomon:",
+      "exegetical_note": "Masoretic paragraph start (1st of 7 in ch. 2: vv. 1, 7, 11, 23, 26, 28, 39). Deathbed testament formula וַיִּקְרְבוּ יְמֵי־דָוִד לָמוּת (‘And the days of David drew near to die,’ echoing Jacob in Gen 47:29 and Moses in Deut 31:14) introduces David’s farewell charge (Piel וַיְצַו from צָוָה H6680; note Swete LXX [B] ἀπεκρίνατο ‘answered/addressed’). Chapter 2 overview: 46 prose verses, 17 occurrences of H3068 plus 1 compound H3069 (אֲדֹנָי יְהֹוִה at v. 26: Lord YHWH / Lord Yahweh / Sovereign Yahweh), 2 occurrences of ʾĕlōhîm (vv. 3, 23), 1 standalone ʾădōnāy (v. 26, inside the compound title), 2 occurrences of שְׁאוֹל (H7585, rendered ‘Sheol’ across all three tiers at vv. 6, 9), 1 Masoretic Ketiv/Qere pair (v. 24), and full Swete LXX (3 Kingdoms, Codex Vaticanus [B]) alignment (with two major embedded Greek miscellanies after vv. 35 and 46). No Qumran manuscripts are extant for 1 Kings 2."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1KI-02-P1",
+      "is_poetry": false,
+      "analytical": "“I am going in [the] way of all the earth; therefore be-strong and become a man,",
+      "literary": "“I am about to tread the way of all the earth. Be strong, therefore, and stand firm as a man,",
+      "dynamic": "“I am about to go the way of everyone on earth. Be strong and prove yourself a man,",
+      "exegetical_note": "Euphemistic mortality idiom הֹלֵךְ בְּדֶרֶךְ כָּל־הָאָרֶץ (‘going in the way of all the earth,’ verbatim to Joshua’s farewell in Josh 23:14) pairs with the Deuteronomistic succession exhortation וְחָזַקְתָּ (‘be strong,’ חָזַק H2388, echoing Deut 31:6–7, 23; Josh 1:6–9) and וְהָיִיתָ לְאִישׁ (‘become/show yourself a man,’ i.e., resolute, courageous, and decisive in royal governance; cf. 1 Sam 4:9)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1KI-02-P1",
+      "is_poetry": false,
+      "analytical": "and keep [the] charge of YHWH your God, to walk in his ways, to keep his statutes, his commandments, and his judgments, and his testimonies, as written in [the] instruction [Torah] of Moses, so that you may act-wisely [succeed] in all that you do and wherever you turn there;",
+      "literary": "and keep the charge of Yahweh your God, walking in his ways and keeping his statutes, his commandments, his judgments, and his testimonies, as written in the Law of Moses, so that you may succeed in all that you do and wherever you turn,",
+      "dynamic": "and faithfully keep the charge of Yahweh your God. Walk in his ways and obey his statutes, commands, ordinances, and testimonies, as written in the law of Moses, so that you will act wisely and succeed in everything you do and wherever you go.",
+      "exegetical_note": "Contains H3068 #1 of 17 in ch. 2 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV) and H430 #1 of 2 (אֱלֹהֶיךָ). Richly Deuteronomistic covenant vocabulary piles up six key terms directly echoing Deut 17:18–20 and Josh 1:7–8: מִשְׁמֶרֶת (‘charge/obligation,’ H4931), חֻקֹּתָיו (‘statutes,’ H2708), מִצְוֺתָיו (‘commandments,’ H4687), מִשְׁפָּטָיו (‘judgments/ordinances,’ H4941), עֵדְוֺתָיו (‘testimonies/covenant stipulations,’ H5715), and תּוֹרַת מֹשֶׁה (‘instruction/law of Moses,’ H8451). Hiphil תַּשְׂכִּיל (שָׂכַל H7919) merges wise insight with divinely granted success (Swete LXX [B] συνήσεις ‘understand,’ and adapts the final clause to ‘according to all that I command you,’ while omitting Κύριος before θεοῦ σου)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1KI-02-P1",
+      "is_poetry": false,
+      "analytical": "so that YHWH may establish his word which he spoke concerning me, saying, ‘If your sons guard their way, to walk before me in faithfulness with all their heart and with all their soul,’ saying, ‘there shall not be cut-off for you a man from upon [the] throne of Israel.’",
+      "literary": "so that Yahweh may fulfill his word that he spoke concerning me, saying, ‘If your sons keep watch over their way, walking before me in faithfulness with all their heart and all their soul,’ he said, ‘you shall never lack a man upon the throne of Israel.’",
+      "dynamic": "Then Yahweh will fulfill the promise he made concerning me: ‘If your descendants watch how they live and walk faithfully before me with all their heart and soul, you will never fail to have a successor on the throne of Israel.’",
+      "exegetical_note": "Contains H3068 #2 of 17 in ch. 2 (יְהוָה). David reinterprets the unconditional dynastic covenant of 2 Sam 7:12–16 through a Deuteronomistic conditional lens for each individual heir (cf. 1 Kgs 8:25; 9:4–5; Ps 132:12): Hiphil יָקִים (קוּם H6965, ‘establish/confirm,’) is joined with walking לְפָנַי בֶּאֱמֶת (‘before me in truth/faithfulness,’ H571) בְּכָל־לְבָבָם וּבְכָל־נַפְשָׁם (‘with all their heart and soul,’ echoing Deut 6:5; note Swete LXX [B] omits ‘and with all their soul’). The second לֵאמֹר (‘saying’) serves resumptively after the protasis to highlight the core promise לֹא־יִכָּרֵת לְךָ אִישׁ מֵעַל כִּסֵּא יִשְׂרָאֵל (כָּרַת H3772 + כִּסֵּא H3678)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And moreover, you yourself know what Joab son of Zeruiah did to me, what he did to [the] two commanders of [the] armies of Israel, to Abner son of Ner and to Amasa son of Jether, when he slew them and shed [put] [the] blood of war in peace, and put [the] blood of war upon his belt which [was] around his waist and upon his sandal which [was] on his feet.",
+      "literary": "Moreover, you know what Joab the son of Zeruiah did to me—what he did to the two commanders of the armies of Israel, Abner the son of Ner and Amasa the son of Jether, whom he slew, shedding the blood of war in peacetime and staining the belt around his waist and the sandal on his feet with the blood of war.",
+      "dynamic": "You also know very well what Joab son of Zeruiah did to me—how he murdered the two commanders of Israel’s armies, Abner son of Ner and Amasa son of Jether. He shed the blood of war during peacetime, staining the belt around his waist and the sandal on his feet with that wartime blood.",
+      "exegetical_note": "Transitioning from covenant fidelity to unfinished dynastic bloodguilt, David cites Joab’s treacherous peacetime assassinations of Abner (2 Sam 3:27, ostensibly avenging Asahel’s battlefield death) and Amasa (2 Sam 20:9–10). Graphic idiom וַיָּשֶׂם דְּמֵי־מִלְחָמָה בְּשָׁלֹם (‘and set/shed the blood of war in peace,’ שָׁלוֹם H7965; Swete LXX [B] skips this first clause by homoioteleuton on דְּמֵי־מִלְחָמָה) followed by blood staining his military belt (חֲגֹרָתוֹ, H2290) and sandal (נַעֲלוֹ, H5275) vividly depicts unexpiated bloodguilt clinging to the royal house (compare 2 Sam 3:28–29; Num 35:33)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1KI-02-P1",
+      "is_poetry": false,
+      "analytical": "Therefore you shall-act according-to your wisdom, and you shall not bring-down his gray-head in peace [to] Sheol.",
+      "literary": "Act therefore according to your wisdom, and do not bring his gray head down to Sheol in peace.",
+      "dynamic": "Deal with him using your own wisdom, and do not let his gray head go down to Sheol in peace.",
+      "exegetical_note": "שְׁאוֹל (H7585, 1st of 2 occurrences in 1 Kings, rendered ‘Sheol’ across all three tiers): the subterranean realm of the dead (compare Gen 37:35; 42:38; 1 Sam 2:6; 2 Sam 22:6). David appeals to Solomon’s political shrewdness (כְּחָכְמָתֶךָ, חָכְמָה H2451, anticipating ch. 3) to execute justice on the aged commander (שֵׂיבָתוֹ, ‘his gray hair/head,’ H7872) rather than allowing him a peaceful natural death (בְּשָׁלֹם, H7965). Note causative Hiphil וְלֹא־תוֹרֵד (‘do not bring down’), directly mirrored in v. 9 (וְהוֹרַדְתָּ). Textual variant: Swete LXX (B) remarkably omits the negative particle, reading καὶ σὺ κατάξεις τὴν πολιὰν αὐτοῦ ἐν εἰρήνῃ εἰς ᾅδου (‘and you shall bring down his gray hair in peace to Hades’), an obvious scribal omission contradicted by MT וְלֹא־תוֹרֵד, by the parallel charge in v. 9, and by Joab’s actual execution in vv. 28–34."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1KI-02-P1",
+      "is_poetry": false,
+      "analytical": "But to [the] sons of Barzillai the Gileadite you shall-show steadfast-love [covenant-loyalty], and let them be among those eating at your table, for thus they drew-near to me when I fled from before Absalom your brother.",
+      "literary": "But show steadfast love to the sons of Barzillai the Gileadite, and let them be among those who eat at your table, for with such loyalty they met me when I fled from your brother Absalom.",
+      "dynamic": "On the other hand, show unfailing kindness to the sons of Barzillai from Gilead, and let them be honored guests at your royal table, because they stood by me with such loyalty when I was fleeing from your brother Absalom.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 7 in ch. 2). Key covenantal lemma חֶסֶד (H2617, ‘steadfast love / loyal kindness’; Swete LXX [B] ἔλεος) is distinct from rare homograph חֶסֶד II (‘reproach/shame’). David repays the extravagant provisions brought by the elderly Gileadite nobleman Barzillai at Mahanaim (2 Sam 17:27–29; 19:31–40, where Barzillai declined royal hospitality for himself and commended Chimham to David). Dining at the royal table (בְּאֹכְלֵי שֻׁלְחָנֶךָ, cf. 2 Sam 9:7, 11) signified lifelong royal patronage."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And behold, with you [is] Shimei son of Gera, the Benjaminite from Bahurim, and he himself cursed me [with] a grievous curse on [the] day of my going [to] Mahanaim; yet he came-down to meet me at the Jordan, and I swore to him by YHWH, saying, ‘I will not put you to-death with the sword.’",
+      "literary": "Remember too that Shimei the son of Gera, the Benjaminite from Bahurim, is still with you—he who cursed me with a grievous curse on the day I went to Mahanaim. Yet when he came down to meet me at the Jordan, I swore to him by Yahweh, saying, ‘I will not put you to death with the sword.’",
+      "dynamic": "And remember Shimei son of Gera, the Benjaminite from Bahurim, who is still there with you. He hurled a vicious curse at me on the day I fled to Mahanaim. Later, when he came down to meet me at the Jordan, I swore to him by Yahweh, ‘I will not put you to death with the sword.’",
+      "exegetical_note": "Contains H3068 #3 of 17 in ch. 2 (בַיהוָה: YHWH in OAV, Yahweh in OLV/ODV). Recalls Shimei’s venomous public cursing and stone-throwing during David’s flight past Bahurim (2 Sam 16:5–13) and David’s politic pardon at the Jordan crossing (2 Sam 19:16–23). Cognate accusative קִלְלַנִי קְלָלָה נִמְרֶצֶת (Piel of קָלַל H7043 + קְלָלָה H7045 + Niphal ptc. of מָרַץ H4834, ‘sickening/grievous/bitter curse’; Swete LXX [B] κατάραν ὀδυνηράν ‘painful curse’) conveys the lingering danger of an unrevoked royal curse in ancient Israelite thought. Notice Swete LXX translates proper name מַחֲנָיִם (‘Mahanaim’) literally as εἰς παρεμβολάς (‘to the camps’). Conditional particle אִם in אִם־אֲמִיתְךָ functions as the standard negative oath marker (‘I will NOT kill you’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And now, do not hold-him-guiltless, for a wise man [are] you; and you will-know what you shall-do to him, and you shall-bring-down his gray-head in blood [to] Sheol.”",
+      "literary": "Now therefore, do not hold him guiltless, for you are a wise man; you will know what you ought to do to him, and you shall bring his gray head down with blood to Sheol.”",
+      "dynamic": "So do not let him go unpunished. You are a wise man, and you will know how to deal with him—bring his gray head down to Sheol in blood.”",
+      "exegetical_note": "שְׁאוֹל (H7585, 2nd of 2 occurrences in 1 Kings, rendered ‘Sheol’ across all three tiers): exact chiastic counterpart to v. 6 (‘not … in peace to Sheol’ vs. ‘in blood to Sheol’; Swete LXX [B] ἐν αἵματι εἰς ᾅδου). Because David’s personal oath at the Jordan bound David himself (‘I will not put you to death’), he charges Solomon—using Piel jussive אַל־תְּנַקֵּהוּ (נָקָה H5352, ‘do not treat him as innocent/guiltless’) and trusting Solomon’s shrewd discernment (אִישׁ חָכָם אָתָּה)—to find a lawful occasion to remove this dangerous Saulide loyalist (fulfilled in vv. 36–46)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1KI-02-P1",
+      "is_poetry": false,
+      "analytical": "Then David lay-down with his fathers and was buried in [the] City of David.",
+      "literary": "Then David slept with his fathers and was buried in the City of David.",
+      "dynamic": "Then David rested with his ancestors and was buried in the City of David.",
+      "exegetical_note": "Inaugurates the standard regnal death-and-burial formula echoed across Kings and Chronicles: וַיִּשְׁכַּב דָּוִד עִם־אֲבֹתָיו (‘and David lay down / slept with his fathers,’ Swete LXX [B] ἐκοιμήθη) and burial in בְּעִיר דָּוִד (‘the City of David,’ the ancient Jebusite southeastern ridge of Jerusalem conquered in 2 Sam 5:7, where the royal tombs of Judah were located; compare Neh 3:16; Acts 2:29)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And the days which David reigned over Israel [were] forty years: in Hebron he reigned seven years, and in Jerusalem he reigned thirty and three years.",
+      "literary": "The time that David reigned over Israel was forty years: he reigned seven years in Hebron, and thirty-three years in Jerusalem.",
+      "dynamic": "David had reigned over Israel for forty years in all—seven years in Hebron and thirty-three years in Jerusalem.",
+      "exegetical_note": "Masoretic paragraph start (3rd of 7 in ch. 2). Harmonizes smoothly with the rounded regnal summary in 2 Sam 5:4–5 and 1 Chr 29:27 (where 2 Sam 5:5 gives the more precise seven years and six months in Hebron, rounded to forty years total)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And Solomon sat upon [the] throne of David his father, and his kingdom was-established exceedingly.",
+      "literary": "So Solomon sat on the throne of his father David, and his royal rule was firmly established.",
+      "dynamic": "Solomon took his seat on the throne of his father David, and his royal authority was firmly established.",
+      "exegetical_note": "Structural thematic hinge introducing the consolidation sequence of vv. 13–46 (framed by the matching inclusio in 2:46b, ‘and the kingdom was established in the hand of Solomon’). Niphal wayyiqtol וַתִּכֹּן (כּוּן H3559, ‘was established/made firm,’ directly echoing Yahweh’s covenant promise in 2 Sam 7:12–16) pairs with מַלְכֻתוֹ (H4438, ‘his kingdom/royal rule’) and כִּסֵּא (H3678, ‘throne’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1KI-02-P2",
+      "is_poetry": false,
+      "analytical": "Now Adonijah son of Haggith came to Bathsheba [the] mother of Solomon; and she said, “Is your coming peaceful [peace]?” And he said, “Peaceful [peace].”",
+      "literary": "Then Adonijah the son of Haggith came to Bathsheba, the mother of Solomon. And she asked, “Do you come in peace?” He answered, “In peace.”",
+      "dynamic": "Now Adonijah son of Haggith came to see Bathsheba, Solomon’s mother. “Do you come in peace?” she asked him. “Yes, in peace,” he replied.",
+      "exegetical_note": "Bathsheba’s cautious greeting הֲשָׁלוֹם בֹּאֶךָ (literally ‘Is your coming peace?’, שָׁלוֹם H7965, matching 1 Sam 16:4; 2 Kgs 9:17–22) reflects understandable suspicion toward the deposed rival whose life she had just thwarted. Note Swete LXX (B) adds καὶ προσεκύνησεν αὐτῇ (‘and he bowed down to her’) before her question, heightening Adonijah’s outward deference to the queen mother."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1KI-02-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “A word [matter] [is] to me for you.” And she said, “Speak.”",
+      "literary": "Then he said, “I have something to say to you.” And she said, “Speak.”",
+      "dynamic": "Then he added, “I have something to discuss with you.” “Go ahead and speak,” she answered.",
+      "exegetical_note": "Genuine feminine singular suffix on אֵלָיִךְ (‘to you [fem.],’ Adonijah addressing Bathsheba). Formal court opening דָּבָר לִי אֵלָיִךְ (‘I have a word/matter for you,’ דָּבָר H1697, matching Ehud’s fateful approach in Judg 3:19–20 and 2 Kgs 9:5) meets Bathsheba’s terse, dignified Piel imperative דַּבֵּר (‘Speak’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1KI-02-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “You yourself know that to me belonged the kingship, and upon me all Israel set their faces [for me] to reign; yet the kingship turned-about and became my brother’s, for from YHWH it became his.",
+      "literary": "So he said, “You know that the kingdom was mine, and that all Israel fully expected me to reign. However, the kingdom has turned about and become my brother’s, for it was his from Yahweh.",
+      "dynamic": "He said, “You know well that the kingdom belonged to me, and all Israel expected me to become king. Yet things turned around and the kingdom went to my brother, because it came to him from Yahweh.",
+      "exegetical_note": "Contains H3068 #4 of 17 in ch. 2 (מֵיְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Adonijah wraps veiled resentment in pious resignation: emphatically claiming both right (‘to me belonged the kingship,’ הַמְּלוּכָה H4410) and popular mandate (‘upon me all Israel set their faces [פְּנֵיהֶם] to reign,’) before conceding that sovereignty turned (וַתִּסֹּב, סָבַב H5437) to Solomon מֵיְהוָה (‘from Yahweh,’ Swete LXX [B] παρὰ Κυρίου). Notice genuine feminine singular pronoun and verb אַתְּ יָדַעַתְּ addressed to Bathsheba."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1KI-02-P2",
+      "is_poetry": false,
+      "analytical": "And now, one request I am asking from you: do not turn-back my face.” And she said to him, “Speak.”",
+      "literary": "And now I have one request to make of you; do not refuse me.” And she said to him, “Speak.”",
+      "dynamic": "Now I have just one favor to ask of you; please do not turn me away.” “Tell me what it is,” she said.",
+      "exegetical_note": "Genuine feminine singular suffix on מֵאִתָּךְ (‘from you [fem.]’) and feminine singular Hiphil jussive אַל־תָּשִׁבִי (‘do not turn back,’ שׁוּב H7725). Cognate accusative שְׁאֵלָה אַחַת אָנֹכִי שֹׁאֵל (‘one request I am asking,’ שְׁאֵלָה H7596 + שָׁאַל H7592) pairs with the courtly idiom הֵשִׁיב פָּנִים (‘turn back the face’ = refuse/reject a petition; note Swete LXX [B] renders τὸ πρόσωπόν σου ‘your face’ rather than MT פָּנָי ‘my face’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1KI-02-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “Speak, please, to Solomon the king—for he will not turn-back your face—that he may give to me Abishag the Shunammite as a wife.”",
+      "literary": "He said, “Please speak to King Solomon—for he will not refuse you—that he may give me Abishag the Shunammite as my wife.”",
+      "dynamic": "He said, “Please ask King Solomon—since he will never refuse you—to give me Abishag from Shunem as my wife.”",
+      "exegetical_note": "Genuine feminine singular suffix on פָּנָיִךְ (‘your [fem.] face’) and feminine singular imperative אִמְרִי (‘speak’). Adonijah exploits Bathsheba’s exalted position as queen mother (גְּבִירָה) to petition for Abishag. In ancient Near Eastern royal custom, claiming any woman from the deceased monarch’s harem—even one David had never sexually known (1:4)—functioned as a public political assertion of succession rights (compare Abner and Rizpah in 2 Sam 3:7–8, Absalom and David’s concubines in 2 Sam 16:21–22, and Nathan’s oracle in 2 Sam 12:8)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1KI-02-P2",
+      "is_poetry": false,
+      "analytical": "And Bathsheba said, “Good; I myself will-speak concerning you to the king.”",
+      "literary": "And Bathsheba said, “Very well; I will speak for you to the king.”",
+      "dynamic": "“Very well,” Bathsheba replied. “I will speak to the king on your behalf.”",
+      "exegetical_note": "Bathsheba’s brief reply טוֹב אָנֹכִי אֲדַבֵּר עָלֶיךָ אֶל־הַמֶּלֶךְ (‘Good; I myself will speak about you to the king,’ Swete LXX [B] Καλῶς, ἐγὼ λαλήσω περὶ σοῦ) leaves readers debating her motive—whether she was genuinely naive about the political stakes of Abishag’s status or shrewdly let Adonijah hang himself before Solomon."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1KI-02-P2",
+      "is_poetry": false,
+      "analytical": "So Bathsheba came to King Solomon to speak to him concerning Adonijah; and the king rose-up to meet her and bowed-down to her, and he sat upon his throne, and he had a throne placed for [the] mother of the king, and she sat at his right-hand.",
+      "literary": "So Bathsheba went to King Solomon to speak to him on behalf of Adonijah. And the king rose to meet her and bowed down to her; then he sat on his throne and had a throne set for the king’s mother, and she sat at his right hand.",
+      "dynamic": "So Bathsheba went to King Solomon to speak with him on Adonijah’s behalf. The king stood up to greet her, bowed before her, and then sat back down on his throne. He had another throne brought in for the king’s mother, and she sat at his right hand.",
+      "exegetical_note": "Vivid testimony to the constitutional dignity of the queen mother (אֵם הַמֶּלֶךְ, later termed גְּבִירָה in 1 Kgs 15:13) in the Davidic monarchy: Solomon rises (וַיָּקָם), bows (וַיִּשְׁתַּחוּ; Swete LXX [B] substitutes καὶ κατεφίλησεν αὐτήν ‘and kissed her’), and sets a second כִּסֵּא (H3678, ‘throne/seat of honor’) at his right hand (לִימִינוֹ, place of supreme honor, cf. Ps 45:9; 110:1)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1KI-02-P2",
+      "is_poetry": false,
+      "analytical": "And she said, “One small request I am asking from you: do not turn-back my face.” And the king said to her, “Ask, my mother, for I will not turn-back your face.”",
+      "literary": "Then she said, “I have one small request to make of you; do not refuse me.” And the king said to her, “Make your request, my mother, for I will not refuse you.”",
+      "dynamic": "“I have one small favor to ask of you,” she said. “Please do not refuse me.” “Ask away, my mother,” the king replied, “for I will not refuse you.”",
+      "exegetical_note": "Morphological note: Of the two suffixes resembling second-person feminine singular forms in this verse, מֵאִתָּךְ (spoken by Bathsheba to Solomon and immediately paired with masculine singular jussive אַל־תָּשֶׁב ‘do not turn back’) is a pausal masculine singular suffix, whereas פָּנָיִךְ (spoken by Solomon to Bathsheba alongside feminine singular imperative שַׁאֲלִי ‘ask’) is genuinely feminine singular. Notice Bathsheba adds the minimizing adjective קְטַנָּה (‘small,’ H6996; Swete LXX [B] μικράν) to Adonijah’s phrasing in v. 16."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1KI-02-P2",
+      "is_poetry": false,
+      "analytical": "And she said, “Let Abishag the Shunammite be given to Adonijah your brother as a wife.”",
+      "literary": "So she said, “Let Abishag the Shunammite be given to your brother Adonijah as his wife.”",
+      "dynamic": "She said, “Let Abishag from Shunem be given to your brother Adonijah to be his wife.”",
+      "exegetical_note": "Qal passive (or Hophal) jussive יֻתַּן (נָתַן H5414, ‘let there be given’) with direct-object marker אֶת־אֲבִישַׁג preserves an impersonal passive construction classic to Biblical Hebrew (‘let it be given with respect to Abishag’; Swete LXX [B] Δοθήτω δὴ Ἀβεισά). Calling Adonijah אָחִיךָ (‘your brother’) appeals to family solidarity—the very nerve Solomon immediately exposes as dynastic treason."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1KI-02-P2",
+      "is_poetry": false,
+      "analytical": "Then King Solomon answered and said to his mother, “And why [are] you asking for Abishag the Shunammite for Adonijah? Ask for him also the kingship—for he [is] my older brother—yes, for him and for Abiathar the priest and for Joab son of Zeruiah!”",
+      "literary": "King Solomon answered his mother, “And why do you ask for Abishag the Shunammite for Adonijah? Ask for him the kingdom as well—for he is my older brother—yes, for him, and for Abiathar the priest, and for Joab the son of Zeruiah!”",
+      "dynamic": "King Solomon answered his mother sharply, “Why are you asking for Abishag from Shunem to be given to Adonijah? You might as well ask for the kingdom for him too, since he is my older brother—yes, for him and for his allies Abiathar the priest and Joab son of Zeruiah!”",
+      "exegetical_note": "Solomon’s explosive rebuke lays bare the constitutional meaning of Adonijah’s petition: demanding David’s concubine/attendant is tantamount to claiming הַמְּלוּכָה (‘the kingship,’ H4410), bolstered by Adonijah’s seniority (אָחִי הַגָּדוֹל מִמֶּנִּי ‘my brother older than I’). TEXTUAL NUANCE on the closing clause וְלוֹ וּלְאֶבְיָתָר הַכֹּהֵן וּלְיוֹאָב בֶּן־צְרוּיָה: MT reads sarcastically ‘[ask the kingdom] for him—and for Abiathar the priest and for Joab son of Zeruiah!’, while Swete LXX (B) interprets the lamed as possessive affiliation (‘and on his side are Abiathar the priest and Joab son of Zeruiah, the commander-in-chief, his comrade’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1KI-02-P2",
+      "is_poetry": false,
+      "analytical": "Then King Solomon swore by YHWH, saying, “Thus may God do to me and thus may he add, surely against his own life [soul] Adonijah has spoken this word!",
+      "literary": "Then King Solomon swore by Yahweh, saying, “May God deal so with me, and even more, if Adonijah has not spoken this word at the price of his own life!",
+      "dynamic": "Then King Solomon swore by Yahweh, “May God strike me down and even worse if Adonijah has not signed his own death warrant with this request!",
+      "exegetical_note": "Masoretic paragraph start (4th of 7 in ch. 2). Contains H3068 #5 of 17 in ch. 2 (בַיהוָה: YHWH in OAV, Yahweh in OLV/ODV) and H430 #2 of 2 (אֱלֹהִים). Classic self-imprecatory oath formula כֹּה יַעֲשֶׂה־לִּי אֱלֹהִים וְכֹה יוֹסִיף (‘May God do so to me and add so more,’ echoing Ruth 1:17; 1 Sam 3:17; 2 Sam 3:9, 35) followed by beth pretii (‘at the price of / against his life [נֶפֶשׁ H5315]’) pronounces Adonijah’s probation from 1:52 irrevocably forfeited."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1KI-02-P2",
+      "is_poetry": false,
+      "analytical": "And now, as YHWH lives—who has established me and has seated me upon [the] throne of David my father, and who has made for me a house just as he spoke—surely today Adonijah shall-be-put-to-death!”",
+      "literary": "Now therefore, as Yahweh lives, who has established me and placed me on the throne of my father David, and who has made me a house as he promised, Adonijah shall surely be put to death this very day!”",
+      "dynamic": "Now, as surely as Yahweh lives—the One who has established me, placed me on my father David’s throne, and built a royal dynasty for me just as he promised—Adonijah will be executed today!”",
+      "exegetical_note": "Contains H3068 #6 of 17 in ch. 2 (יְהוָה). MASORETIC KETIV/QERE (sole K/Q pair in ch. 2): Ketiv ויושיביני (orthographic Hiphil variant with medial yod) vs. Qere וַיּוֹשִׁיבַנִי (standard Hiphil wayyiqtol + first-person singular suffix of יָשַׁב H3427, ‘and has seated me,’ rendered καὶ ἔθετό με in Swete LXX [B]). Primary tiers follow the Masoretic Qere. Notice the explicit theological grounding in the Davidic covenant of 2 Sam 7:11–13: Yahweh ‘established me’ (הֱכִינַנִי, כּוּן H3559) and ‘made me a house [dynasty]’ (עָשָׂה־לִי בַּיִת). Hophal יוּמַת (‘shall be put to death,’ מוּת H4191) closes the royal death sentence."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1KI-02-P2",
+      "is_poetry": false,
+      "analytical": "So King Solomon sent by [the] hand of Benaiah son of Jehoiada, and he fell-upon [struck-down] him, and he died.",
+      "literary": "So King Solomon sent Benaiah the son of Jehoiada, and he struck him down, and he died.",
+      "dynamic": "King Solomon immediately dispatched Benaiah son of Jehoiada, who struck Adonijah down and killed him.",
+      "exegetical_note": "Terse, unsentimental execution notice using the same royal dispatch idiom as 2 Sam 1:15 (וַיִּפְגַּע־בּוֹ וַיָּמֹת, פָּגַע H6293 ‘fall upon / strike down’ + וַיָּמֹת ‘and he died’; Swete LXX [B] adds ἐν τῇ ἡμέρᾳ ἐκείνῃ ‘on that very day’). With Adonijah eliminated, Solomon turns immediately to his two chief co-conspirators, Abiathar and Joab."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1KI-02-P3",
+      "is_poetry": false,
+      "analytical": "And to Abiathar the priest the king said, “To Anathoth go, to your fields, for a man of death [are] you; yet on this day I will not put you to-death, because you carried [the] ark of Lord YHWH before David my father, and because you were-afflicted in all that my father was-afflicted.”",
+      "literary": "And to Abiathar the priest the king said, “Go to Anathoth, to your estate, for you deserve death. But I will not put you to death today, because you carried the ark of the Lord Yahweh before my father David, and because you shared in all the hardships that my father endured.”",
+      "dynamic": "Then the king said to Abiathar the priest, “Go back to your fields in Anathoth. You deserve to die, yet I will not execute you today, because you carried the ark of Sovereign Yahweh before my father David and shared in all the hardships my father suffered.”",
+      "exegetical_note": "Masoretic paragraph start (5th of 7 in ch. 2). Compound divine title (H136 + H3069, 1st of 2 occurrences in 1 Kings, alongside 8:53): אֲרוֹן אֲדֹנָי יְהֹוִה (‘the ark of Lord YHWH’ [OAV] / ‘the ark of the Lord Yahweh’ [OLV] / ‘the ark of Sovereign Yahweh’ [ODV]; pointed יְהֹוִה with the vowels of אֱלֹהִים to prevent reciting ʾădōnāy twice; Swete LXX [B] levels to τὴν κιβωτὸν τῆς διαθήκης Κυρίου ‘the ark of the covenant of the Lord’). Lexical note: Hithpael verbs הִתְעַנִּיתָ and הִתְעַנָּה belong to עָנָה II (‘be afflicted / suffer hardship,’ BDB H6031b; confirmed by Swete LXX ἐκακουχήθης / ἐκακουχήθη ‘endured hardship’), not homograph עָנָה III (‘be occupied’). Anathoth (עֲנָתֹת H6068) was a Levitical priestly town in Benjamin roughly three miles northeast of Jerusalem (Josh 21:18; later home of the prophet Jeremiah, Jer 1:1). Idiom אִישׁ מָוֶת (‘man of death’ = deserving death, cf. 1 Sam 26:16; 2 Sam 12:5) highlights Solomon’s sparing of the priestly survivor of Nob (1 Sam 22:20–23; 2 Sam 15:24–29) while permanently stripping him of office—fulfilling the oracle against Eli’s house (1 Sam 2:31–36; v. 27)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1KI-02-P3",
+      "is_poetry": false,
+      "analytical": "So Solomon drove-out Abiathar from being priest to YHWH, to fulfill [the] word of YHWH which he had spoken concerning [the] house of Eli in Shiloh.",
+      "literary": "So Solomon expelled Abiathar from being priest to Yahweh, thus fulfilling the word of Yahweh that he had spoken concerning the house of Eli in Shiloh.",
+      "dynamic": "So Solomon removed Abiathar from serving as priest to Yahweh, fulfilling the word Yahweh had spoken at Shiloh concerning the house of Eli.",
+      "exegetical_note": "Contains H3068 #7 and #8 of 17 in ch. 2 (2× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Explicit Deuteronomistic prophecy-fulfillment notice (לְמַלֵּא אֶת־דְּבַר יְהוָה ‘to fill full / fulfill the word of Yahweh,’ Piel of מָלֵא H4390; Swete LXX [B] πληρωθῆναι τὸ ῥῆμα Κυρίου) connects Abiathar’s expulsion (Piel וַיְגָרֶשׁ from גָּרַשׁ H1644) directly back to the unnamed man of God’s oracle against Eli’s dynasty at Shiloh (1 Sam 2:27–36; 3:11–14), installing the Zadokite line as sole high priesthood in Jerusalem (v. 35)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1KI-02-P4",
+      "is_poetry": false,
+      "analytical": "Now the report came even-to Joab—for Joab had turned-aside after Adonijah, although after Absalom he had not turned-aside—so Joab fled to [the] tent of YHWH and grasped the horns of the altar.",
+      "literary": "When the news reached Joab—for Joab had sided with Adonijah, though he had not sided with Absalom—Joab fled to the tent of Yahweh and caught hold of the horns of the altar.",
+      "dynamic": "When the news reached Joab—who had supported Adonijah even though he had not joined Absalom—he fled to the tent of Yahweh and clung to the horns of the altar.",
+      "exegetical_note": "Masoretic paragraph start (6th of 7 in ch. 2). Contains H3068 #9 of 17 in ch. 2 (יְהוָה). Parenthetical explanation כִּי יוֹאָב נָטָה אַחֲרֵי אֲדֹנִיָּה וְאַחֲרֵי אַבְשָׁלוֹם לֹא נָטָה (נָטָה H5186, ‘inclined / turned aside after’; Swete LXX [B] κεκλικὼς ὀπίσω) reminds the reader why Joab immediately realizes his doom after Adonijah’s death and Abiathar’s exile. Seeking asylum at the horns of the altar (בְּקַרְנוֹת הַמִּזְבֵּחַ, H4196, matching 1:50) in אֹהֶל יְהוָה (‘the tent of Yahweh,’ David’s Jerusalem sanctuary housing the ark, 1:39) ironically cannot protect a premeditated murderer under covenant law (Exod 21:14: ‘you shall take him from my altar, that he may die’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1KI-02-P4",
+      "is_poetry": false,
+      "analytical": "And it was told to King Solomon that Joab had fled to [the] tent of YHWH, and behold, [he was] beside the altar. So Solomon sent Benaiah son of Jehoiada, saying, “Go, strike him down!”",
+      "literary": "When King Solomon was told that Joab had fled to the tent of Yahweh and was there beside the altar, Solomon sent Benaiah the son of Jehoiada, saying, “Go, strike him down.”",
+      "dynamic": "When King Solomon was informed that Joab had fled to the tent of Yahweh and was right there beside the altar, Solomon sent Benaiah son of Jehoiada with the order, “Go and strike him down!”",
+      "exegetical_note": "Contains H3068 #10 of 17 in ch. 2 (יְהוָה). TEXTUAL VARIANT: Swete LXX (B) preserves a substantially longer dialogue here before Solomon sends Benaiah—reporting that Joab ‘is clinging to the horns of the altar,’ that Solomon first sent messengers asking ‘What has happened to you that you have fled to the altar?’, that Joab replied ‘Because I was afraid of you and fled to the Lord,’ and adding ‘and bury him’ to Benaiah’s order. Primary tiers faithfully follow the crisp, swift pace of MT."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "1KI-02-P4",
+      "is_poetry": false,
+      "analytical": "And Benaiah came to [the] tent of YHWH and said to him, “Thus has the king said, ‘Come out!’” But he said, “No, for here I will-die.” So Benaiah brought word back to the king, saying, “Thus Joab spoke, and thus he answered me.”",
+      "literary": "So Benaiah came to the tent of Yahweh and said to him, “Thus says the king, ‘Come out!’” But he answered, “No, I will die right here.” Then Benaiah brought back word to the king, saying, “Thus spoke Joab, and thus he answered me.”",
+      "dynamic": "Benaiah went to the tent of Yahweh and told him, “The king commands, ‘Come out!’” “No!” Joab answered. “I will die right here.” So Benaiah returned to the king and reported, “This is what Joab said and how he answered me.”",
+      "exegetical_note": "Contains H3068 #11 of 17 in ch. 2 (יְהוָה). Benaiah’s hesitation to slay Joab inside the sacred precinct reflects deep Israelite reverence against shedding blood at the altar; Joab’s defiant לֹא כִּי פֹה אָמוּת (‘No, for here I will die!’) gambles that Solomon will shrink from violating sanctuary asylum."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "1KI-02-P4",
+      "is_poetry": false,
+      "analytical": "And the king said to him, “Do just as he has spoken, and strike him down and bury him, so that you may remove [the] innocent blood [blood of gratuitousness] which Joab shed from upon me and from upon [the] house of my father.",
+      "literary": "The king replied to him, “Do as he has said: strike him down and bury him, and thus remove from me and from my father’s house the guilt for the innocent blood that Joab shed.",
+      "dynamic": "The king told him, “Do just as he said. Strike him down and bury him, and in that way clear me and my father’s house from the guilt of the innocent blood Joab spilled.",
+      "exegetical_note": "Invoking Exod 21:14 implicitly, Solomon orders Joab’s execution even at the altar so that unavenged bloodguilt will be purged from the Davidic dynasty (Hiphil weqatal וַהֲסִירֹתָ ‘and you shall remove,’ סוּר H5493; Deut 19:13; 21:8–9). Construct idiom דְּמֵי חִנָּם (‘blood of gratuitousness / causeless blood,’ H1818 + H2600; Swete LXX [B] τὸ αἷμα ὃ δωρεὰν ἐξέχεεν ‘blood shed without cause’) denotes premeditated murder of unoffending men."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "1KI-02-P4",
+      "is_poetry": false,
+      "analytical": "And YHWH will-return his blood upon his own head, because he struck-down two men more righteous and better than he and slew them with the sword, while my father David did not know—Abner son of Ner, commander of [the] army of Israel, and Amasa son of Jether, commander of [the] army of Judah.",
+      "literary": "Yahweh will bring back his bloody deeds upon his own head, because, without my father David’s knowledge, he attacked and slew with the sword two men more righteous and better than himself: Abner the son of Ner, commander of the army of Israel, and Amasa the son of Jether, commander of the army of Judah.",
+      "dynamic": "Yahweh will pay him back on his own head for the blood he shed, because without my father David’s knowledge he murdered with the sword two men far more righteous and honorable than himself: Abner son of Ner, commander of Israel’s army, and Amasa son of Jether, commander of Judah’s army.",
+      "exegetical_note": "Contains the 12th of 17 occurrences of H3068 in ch. 2 (יְהוָה). Morphological note: comparative מִמֶּנּוּ is formally ambiguous between third-person masculine singular (‘than he’) and first-person plural (‘than we’); context and Swete LXX (B) ὑπὲρ αὐτόν (‘than him’) prove unambiguously ‘than he’ (‘more righteous [צַדִּקִים, H6662] and better than he’). Notice Solomon carefully clears David’s reputation (‘while my father David did not know,’ וְאָבִי דָוִד לֹא יָדָע) and accurately distinguishes Abner as commander of Israel’s army (under Ish-bosheth, 2 Sam 2:8) and Amasa as commander of Judah’s army (appointed by David in 2 Sam 19:13; 20:4)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "1KI-02-P4",
+      "is_poetry": false,
+      "analytical": "So their blood shall-return upon [the] head of Joab and upon [the] head of his seed [offspring] forever; but for David and for his seed [offspring] and for his house and for his throne there shall-be peace forever from with YHWH.”",
+      "literary": "So shall their blood recoil upon the head of Joab and upon the head of his offspring forever; but for David and for his offspring, for his house and for his throne, there shall be peace from Yahweh forever.”",
+      "dynamic": "May the guilt for their blood rest forever on the head of Joab and his descendants! But for David, his descendants, his royal house, and his throne, may there be lasting peace from Yahweh forever.”",
+      "exegetical_note": "Contains H3068 #13 of 17 in ch. 2 (יְהוָה). Solemn antithesis transferring bloodguilt (plural דְמֵיהֶם ‘their bloods,’ echoing David’s curse in 2 Sam 3:29) permanently onto Joab and his זַרְעוֹ (H2233, ‘seed/offspring’), while pronouncing fourfold covenantal שָׁלוֹם (H7965, ‘peace/wholeness’) upon David, his offspring, his house (בֵיתוֹ), and his throne (כִסְאוֹ, H3678) מֵעִם יְהוָה (‘from with Yahweh’; Swete LXX [B] renders optative γένοιτο εἰρήνη ‘may there be peace’)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "1KI-02-P4",
+      "is_poetry": false,
+      "analytical": "Then Benaiah son of Jehoiada went-up and struck him down and put him to-death, and he was buried in his house in the wilderness.",
+      "literary": "Then Benaiah the son of Jehoiada went up, struck him down, and killed him; and he was buried at his own home in the wilderness.",
+      "dynamic": "So Benaiah son of Jehoiada went up, struck Joab down, and killed him, and he was buried at his own estate in the wilderness.",
+      "exegetical_note": "Lexical note: בַּמִּדְבָּר (‘in the wilderness,’ H4057, the Judean wilderness east of Bethlehem, Joab’s ancestral district) is מִדְבָּר I (‘wilderness’), not rare poetic homograph מִדְבָּר II (‘speech/mouth,’ Song 4:3); בְּבֵיתוֹ denotes ‘at his house/family estate’ (cf. Samuel’s burial in 1 Sam 25:1). Note Swete LXX (B) suffers a mechanical copyist slip naming Ἰωδᾶε (‘Jehoiada’) as the executioner instead of Benaiah son of Jehoiada."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "1KI-02-P4",
+      "is_poetry": false,
+      "analytical": "And the king appointed [gave] Benaiah son of Jehoiada in his place over the army, and Zadok the priest the king appointed in place of Abiathar.",
+      "literary": "The king put Benaiah the son of Jehoiada over the army in his place, and the king put Zadok the priest in the place of Abiathar.",
+      "dynamic": "The king appointed Benaiah son of Jehoiada to replace Joab as commander of the army, and he appointed Zadok the priest to replace Abiathar.",
+      "exegetical_note": "Completes Solomon’s institutional overhaul: both military command (עַל־הַצָּבָא, H6635) and high priesthood pass exclusively to David’s loyalists from 1:8, 32. MAJOR SWETE LXX STRUCTURAL DIFFERENCE (3 Kingdoms 2:35a–o, Miscellany #1): Immediately after this verse, Swete LXX (B) inserts a large 15-section thematic compilation (omitting MT 3:1 from ch. 3 and placing it here as 2:35c) summarizing Solomon’s extraordinary wisdom, marriage to Pharaoh’s daughter, Temple and Jerusalem wall construction, 70,000 burden-bearers and 80,000 stonecutters, bronze sea and Temple furnishings, Millo fortification, threefold annual offerings, 3,600 overseers, fortified cities (Hazor, Megiddo, Gezer, Beth-horon, Baalath), and a duplicate of David’s Shimei charge. Primary tiers strictly follow MT."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "1KI-02-P5",
+      "is_poetry": false,
+      "analytical": "Then the king sent and summoned Shimei and said to him, “Build for yourself a house in Jerusalem and dwell there, and you shall not go-out from there anywhere [hither or thither].",
+      "literary": "Then the king sent and summoned Shimei and said to him, “Build yourself a house in Jerusalem and live there, and do not go out from there to any place whatever.",
+      "dynamic": "Next, the king sent for Shimei and told him, “Build a house for yourself in Jerusalem and live there. Do not leave the city to go anywhere else.",
+      "exegetical_note": "Solomon’s shrewd house-arrest arrangement simultaneously keeps the volatile Benjaminite partisan under direct royal surveillance in Jerusalem—cut off from his Saulide power base in Bahurim—and establishes a clear, self-enforcing legal test that honors David’s earlier Jordan oath (vv. 8–9). Idiomatic doubled interrogative אָנֶה וָאָנָה (‘hither and thither’ = anywhere at all, H575; Swete LXX [B] οὐδαμοῦ ‘nowhere’)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "1KI-02-P5",
+      "is_poetry": false,
+      "analytical": "For it shall-happen on [the] day of your going-out and crossing the wadi Kidron, knowing you shall-know that dying you shall-die; your blood shall-be upon your own head.”",
+      "literary": "For on the day you go out and cross the brook Kidron, know for certain that you shall surely die; your blood shall be upon your own head.”",
+      "dynamic": "The very day you leave and cross the Kidron Valley, you can be completely certain that you will die, and your blood will be on your own head.”",
+      "exegetical_note": "Two consecutive paronomastic infinitive-absolute + yiqtol constructions—יָדֹעַ תֵּדַע (‘knowing you shall know’ = know for certain) and מוֹת תָּמוּת (‘dying you shall die’ = surely die, echoing Gen 2:17; Swete LXX [B] γινώσκων γνώσῃ ὅτι θανάτῳ ἀποθανῇ)—seal the capital stipulation. Crossing נַחַל קִדְרוֹן (‘the wadi/brook Kidron,’ H5158 + H6939) directly eastward led straight toward Bahurim and Benjaminite territory (2 Sam 15:23; 16:5), though v. 42 confirms the restriction applied in every direction. Notice Swete LXX adds a closing sentence here: ‘And the king made him swear on that day’ (explaining Solomon’s appeal to the oath in v. 42!)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "1KI-02-P5",
+      "is_poetry": false,
+      "analytical": "And Shimei said to the king, “Good [is] the word; just as my lord the king has spoken, so your servant will-do.” And Shimei dwelt in Jerusalem many days.",
+      "literary": "And Shimei said to the king, “What you say is good; as my lord the king has spoken, so will your servant do.” So Shimei lived in Jerusalem for many days.",
+      "dynamic": "Shimei answered the king, “Your terms are fair. Your servant will do exactly as my lord the king has said.” So Shimei stayed in Jerusalem for a long time.",
+      "exegetical_note": "Shimei readily accepts the generous terms as טוֹב הַדָּבָר (‘the word/ruling is good,’ H2896 + H1697), acknowledging Solomon’s jurisdiction. Notice MT’s indefinite יָמִים רַבִּים (‘many days,’) vs. Swete LXX (B) τρία ἔτη (‘three years,’ harmonizing ahead with v. 39)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "1KI-02-P5",
+      "is_poetry": false,
+      "analytical": "Now it happened at [the] end of three years that two slaves belonging to Shimei fled to Achish son of Maacah, king of Gath; and they told Shimei, saying, “Behold, your slaves [are] in Gath.”",
+      "literary": "But it happened at the end of three years that two of Shimei’s slaves ran away to Achish son of Maacah, king of Gath. And when it was told to Shimei, “Look, your slaves are in Gath,”",
+      "dynamic": "However, three years later, two of Shimei’s slaves ran away to Achish son of Maacah, the king of Gath. When Shimei was told, “Your slaves are in Gath,”",
+      "exegetical_note": "Masoretic paragraph start (7th and final in ch. 2). Achish son of Maacah, king of Philistine Gath (roughly 25 miles west-southwest of Jerusalem), is either the long-lived ruler who sheltered David decades earlier (1 Sam 21:10; 27:2, called ‘son of Maoch,’ מָעוֹךְ, a close spelling variant of מַעֲכָה; Swete LXX [B] Ἀγχοὺς υἱὸν Ἀμησά) or a dynastic successor bearing the same royal name."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "1KI-02-P5",
+      "is_poetry": false,
+      "analytical": "Then Shimei rose-up and saddled his donkey and went to-Gath to Achish to seek his slaves; and Shimei went and brought his slaves from Gath.",
+      "literary": "Shimei arose, saddled his donkey, and went to Gath to Achish to search for his slaves. So Shimei went and brought his slaves back from Gath.",
+      "dynamic": "he got up, saddled his donkey, and went to Achish in Gath to track down his slaves. So Shimei went and brought them back from Gath.",
+      "exegetical_note": "Either lulled into complacency after three years or reasoning narrowly that traveling west to Philistine Gath avoided crossing the eastern Kidron boundary (v. 37), Shimei flagrantly violates the comprehensive ban on leaving Jerusalem (vv. 36, 42). Directive he on גַּתָה (‘to Gath’)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "1KI-02-P5",
+      "is_poetry": false,
+      "analytical": "And it was told to Solomon that Shimei had gone from Jerusalem [to] Gath and had returned.",
+      "literary": "When Solomon was told that Shimei had gone from Jerusalem to Gath and had returned,",
+      "dynamic": "Word soon reached Solomon that Shimei had left Jerusalem for Gath and had come back.",
+      "exegetical_note": "Hophal וַיֻּגַּד (‘and it was reported’) highlights Solomon’s effective royal intelligence network inside Jerusalem (note Swete LXX [B] expands ‘and brought back his servants’)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "1KI-02-P5",
+      "is_poetry": false,
+      "analytical": "Then the king sent and summoned Shimei and said to him, “Did I not make you swear by YHWH and solemnly-warn you, saying, ‘On [the] day of your going-out and going anywhere [hither or thither], knowing you shall-know that dying you shall-die’? And you said to me, ‘Good [is] the word; I have heard.’",
+      "literary": "the king sent and summoned Shimei and said to him, “Did I not make you swear by Yahweh and solemnly warn you, saying, ‘Know for certain that on the day you go out and go anywhere at all, you shall surely die’? And you said to me, ‘What you say is good; I have heard it.’",
+      "dynamic": "So the king sent for Shimei and confronted him: “Did I not make you swear by Yahweh and warn you solemnly, ‘You can be certain that on the day you leave and go anywhere at all, you will die’? And you replied to me, ‘Your terms are fair; I accept them.’",
+      "exegetical_note": "Contains H3068 #14 of 17 in ch. 2 (בַיהוָה: YHWH in OAV, Yahweh in OLV/ODV). Hiphil הִשְׁבַּעְתִּיךָ בַיהוָה (‘I made you swear by Yahweh,’ שָׁבַע H7650) paired with Hiphil וָאָעִד בְּךָ (‘and I solemnly testified/warned against you,’ עוּד H5749) frames Shimei’s trip not merely as disobedience to a royal edict, but as perjury against a sacred oath in Yahweh’s name (note Swete LXX [B] omits the final sentence recalling Shimei’s assent, while explicitly mentioning the oath back in v. 37)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "1KI-02-P5",
+      "is_poetry": false,
+      "analytical": "Why then have you not kept [the] oath of YHWH and the commandment which I commanded upon you?”",
+      "literary": "Why then have you not kept your oath to Yahweh and the command with which I charged you?”",
+      "dynamic": "Why then have you broken your oath to Yahweh and the command I gave you?”",
+      "exegetical_note": "Contains H3068 #15 of 17 in ch. 2 (יְהוָה). Objective genitive שְׁבֻעַת יְהוָה (שְׁבוּעָה H7621, ‘the oath of/sworn by Yahweh’; Swete LXX [B] τὸν ὅρκον Κυρίου) paired with הַמִּצְוָה (H4687, ‘the command’) exposes Shimei as both covenant oath-breaker and royal rebel."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "1KI-02-P5",
+      "is_poetry": false,
+      "analytical": "And the king said to Shimei, “You yourself know all the evil which your heart knows that you did to David my father; therefore YHWH will-return your evil upon your own head.",
+      "literary": "The king also said to Shimei, “You know in your own heart all the harm that you did to my father David. Therefore Yahweh will bring back your wickedness upon your own head.",
+      "dynamic": "The king continued to Shimei, “You know in your own heart all the wickedness you committed against my father David. Now Yahweh is bringing your own wickedness back upon your head.",
+      "exegetical_note": "Contains H3068 #16 of 17 in ch. 2 (יְהוָה). Penetrating double appeal to conscience—אַתָּה יָדַעְתָּ אֵת כָּל־הָרָעָה אֲשֶׁר יָדַע לְבָבְךָ (‘you yourself know all the evil [רַע H7451] which your own heart knows’)—connects Shimei’s present perjury directly back to his venomous treason against David (2 Sam 16:5–13), declaring Yahweh’s retributive justice (וְהֵשִׁיב יְהוָה אֶת־רָעָתְךָ בְּרֹאשֶׁךָ, cf. 2:32–33)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "1KI-02-P5",
+      "is_poetry": false,
+      "analytical": "But King Solomon [shall be] blessed, and [the] throne of David shall-be established before YHWH forever.”",
+      "literary": "But King Solomon shall be blessed, and the throne of David shall be established before Yahweh forever.”",
+      "dynamic": "But King Solomon will be blessed, and David’s throne will stand secure before Yahweh forever.”",
+      "exegetical_note": "Contains H3068 #17 of 17 in ch. 2 (יְהוָה). Direct reversal of Shimei’s curse against the Davidic house (v. 8): Qal passive participle בָּרוּךְ (בָּרַךְ H1288, ‘blessed’) and Niphal participle נָכוֹן (כּוּן H3559, ‘firm/established,’ echoing 2 Sam 7:16 and 1 Kgs 2:12, 24) reaffirm that the removal of every lingering threat restores Yahweh’s covenant blessing upon כִסֵּא דָוִד (‘the throne of David,’ H3678)."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "1KI-02-P5",
+      "is_poetry": false,
+      "analytical": "Then the king commanded Benaiah son of Jehoiada, and he went-out and struck him down, and he died. Thus the kingdom was-established in [the] hand of Solomon.",
+      "literary": "Then the king commanded Benaiah the son of Jehoiada, and he went out and struck him down, and he died. So the kingdom was established in the hand of Solomon.",
+      "dynamic": "Then the king gave the order to Benaiah son of Jehoiada, who went out and struck Shimei down, killing him. In this way, the kingdom was firmly established in Solomon’s hands.",
+      "exegetical_note": "Closing inclusio וְהַמַּמְלָכָה נָכוֹנָה בְּיַד־שְׁלֹמֹה (‘and the kingdom [H4467] was established [נָכוֹנָה, כּוּן H3559] in the hand of Solomon’) brings the entire Succession Narrative (2 Sam 9–20; 1 Kgs 1–2) to a formal structural close (matching 2:12). MAJOR SWETE LXX STRUCTURAL DIFFERENCE (3 Kingdoms 2:46a–l, Miscellany #2): Immediately after Shimei’s execution (omitting MT 2:46b), Swete LXX (B) embeds a second 12-section thematic compilation celebrating Solomon’s wisdom, Israel’s multitude dwelling safely under vine and fig tree, royal table provisions, imperial sway from the Euphrates to Gaza and Egypt, cabinet officials, and 40,000 chariot horses (paralleling materials distributed across MT chs. 4–5). Primary tiers strictly follow MT."
+    }
+  ]
+}

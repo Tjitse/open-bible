@@ -1,0 +1,236 @@
+{
+  "book_code": "1SA",
+  "book_name": "1 Samuel",
+  "chapter": 22,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1SA-22-P1",
+      "title": "David’s Outlaw Band at Adullam and Refuge in Moab",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "1SA-22-P2",
+      "title": "Doeg’s Betrayal and the Massacre of the Priests of Nob",
+      "start_verse": 6,
+      "end_verse": 19
+    },
+    {
+      "id": "1SA-22-P3",
+      "title": "Abiathar Escapes to David",
+      "start_verse": 20,
+      "end_verse": 23
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1SA-22-P1",
+      "is_poetry": false,
+      "analytical": "And David departed from there and escaped to [the] cave of Adullam; and his brothers and all [the] house of his father heard, and they went-down to him there.",
+      "literary": "David slipped away from Gath and took refuge in the cave of Adullam; as soon as his brothers and his whole father’s household heard, they traveled down to join him there.",
+      "dynamic": "David left Gath and escaped to the cave of Adullam. When his brothers and his entire family heard where he was, they went down there to join him.",
+      "exegetical_note": "WLC paragraph start opening David’s wilderness outlaw phase. CHAPTER 22 AUDIT & VERIFIED QUMRAN BOUNDS: 23 strictly prose verses (0 poetic verses, 0 line breaks), 419 WLC tokens, strictly 4× H3068 (יְהוָה: vv. 10, 17 [2×], 21; YHWH in OAV, Yahweh in OLV/ODV), 3× H430 (אֱלֹהִים: vv. 3, 13, 15), 5 Masoretic Ketiv/Qere verses / 6 pairs (vv. 13, 15, 17, double K/Q at v. 18, and v. 22), 7 WLC paragraph starts (vv. 1, 5, 6, 9, 12, 14, 18), and 23/23 Swete LXX (Codex Vaticanus [B]) aligned. STRICT DSS BOUNDS: 4QSamᵇ (4Q52, DJD XVII, c. 250 BCE) is extant strictly at 22:8–9, and 4QSamᵃ (4Q51, DJD XVII) is extant strictly at 22:10–11; no Qumran witness survives for 22:1–7 or 22:12–23. Adullam (עֲדֻלָּם, H5725; Swete LXX Ὀδολλάμ) lay in the Shephelah foothills along the Elah Valley corridor—strategically positioned between Philistine Gath and upland Bethlehem, so Jesse’s household ‘went down’ (וַיֵּרְדוּ) from the Judean hill country to escape Saul’s likely reprisal (cf. Ps 57 and Ps 142 superscriptions)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1SA-22-P1",
+      "is_poetry": false,
+      "analytical": "And there gathered-themselves to him every man of distress, and every man who had a creditor, and every man bitter of soul; and he became commander over them, and there were with him about four hundred men.",
+      "literary": "Soon every man pressed by hardship, every debtor pursued by a creditor, and every soul embittered by life rallied to his side, and David became their commander—a band numbering roughly four hundred men.",
+      "dynamic": "Everyone who was in distress, burdened by debt, or deeply discontented rallied to him, and he became their commander. Soon about four hundred men had gathered around him.",
+      "exegetical_note": "Famous threefold portrait of Israel’s marginalized under Saul’s deteriorating rule: אִישׁ מָצוֹק (‘man of distress/straits,’ מָצוֹק H4689; Swete LXX ἐν ἀνάγκῃ), אֲשֶׁר־לוֹ נֹשֶׁא (‘who had a creditor,’ נָשָׁא H5378; ὑπόχρεως), and מַר־נֶפֶשׁ (‘bitter of soul / aggrieved,’ מַר H4751 + נֶפֶשׁ H5315; κατώδυνος ψυχῇ). Locks שַׂר (‘commander,’ H8269) across all three tiers. This initial force of about 400 men grows to 600 by 23:13 (compare 25:13; 27:2)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1SA-22-P1",
+      "is_poetry": false,
+      "analytical": "And David went from there [to] Mizpeh of Moab, and he said to [the] king of Moab, “Let my father and my mother come-out [stay], please, with you, until I know what God will do for me.”",
+      "literary": "From Adullam David journeyed to Mizpeh of Moab and petitioned the king of Moab, “Allow my father and mother to dwell with you until I learn what God intends to do for me.”",
+      "dynamic": "From there David went to Mizpeh in Moab and asked the king of Moab, “Please let my father and mother stay safely with you until I find out what God is going to do for me.”",
+      "exegetical_note": "Contains H430 #1 of 3 in ch. 22 (אֱלֹהִים: God). David’s refuge in Moab reflects his well-known Moabite ancestry through his great-grandmother Ruth (Ruth 4:17–22) as well as shared hostility toward Saul (cf. 14:47). Verb יֵצֵא־נָא (singular jussive of יָצָא H3318 before compound subject ‘my father and my mother,’ literally ‘let come out / dwell,’ rendered Γινέσθωσαν ‘let them be’ in Swete LXX; some scholars suggest an early graphic interchange with יֵשֶׁב ‘dwell/stay’) captures David’s filial care and humble submission to God’s unfolding will."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1SA-22-P1",
+      "is_poetry": false,
+      "analytical": "So he led them before [the] face of [the] king of Moab, and they dwelt with him all [the] days of David’s being in the stronghold.",
+      "literary": "So he brought them into the Moabite king’s care, and they remained under his roof for the entire time David kept to the stronghold.",
+      "dynamic": "So he entrusted them to the king of Moab, and they lived there with him the entire time David remained in his stronghold.",
+      "exegetical_note": "Verb וַיַּנְחֵם (pointed in WLC as Hiphil of נָחָה H5148, ‘he led/conducted them,’ though semantically closely allied with Hiphil נוּחַ ‘he left/settled them’; Swete LXX reads καὶ παρεκάλεσεν ‘and he entreated [the face of the king]’). Noun הַמְּצוּדָה (‘the stronghold,’ H4686; Swete τῇ περιοχῇ) likely designates either David’s fortified hideout near Adullam (cf. 2 Sam 23:14) or a Moabite border fortress."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1SA-22-P1",
+      "is_poetry": false,
+      "analytical": "Then Gad the prophet said to David, “Do not stay in the stronghold; go and come for yourself [to the] land of Judah.” So David departed and came [to the] forest of Hereth.",
+      "literary": "Then Gad the prophet warned David, “Leave this stronghold behind; return and enter the territory of Judah.” So David moved on and reached the forest of Hereth.",
+      "dynamic": "Then the prophet Gad told David, “Do not stay in this stronghold; leave and go back into the land of Judah.” So David left and went to the forest of Hereth.",
+      "exegetical_note": "WLC paragraph start introducing Gad the prophet (גָּד הַנָּבִיא, H1410 + H5030), who remains David’s faithful royal seer until the census crisis at the end of his reign (2 Sam 24:11–19; 1 Chr 29:29). Gad’s prophetic directive recalls David from foreign territory back into his tribal homeland of Judah so he does not appear an alien defector. Forest of Hereth (יַעַר חָרֶת, H3293 + H2802, a wooded ridge in the Judean hills; Swete LXX renders ἐν πόλει Σαρείκ ‘in the city of Sareik,’ reflecting עיר for יער)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1SA-22-P2",
+      "is_poetry": false,
+      "analytical": "Now Saul heard that David and [the] men who [were] with him had been discovered [made-known]. And Saul [was] sitting in Gibeah under the tamarisk-tree on the height, with his spear in his hand, and all his servants standing around [upon] him.",
+      "literary": "Word reached Saul that David and his companions had been sighted. Saul held court at Gibeah beneath the tamarisk tree on the hilltop, spear gripped in hand, surrounded by his standing officials.",
+      "dynamic": "Meanwhile, Saul received word that David and his men had been spotted. Saul was holding court at Gibeah under the tamarisk tree on the hilltop, gripping his spear while all his officials stood around him.",
+      "exegetical_note": "WLC paragraph start shifting sharply back to Saul’s tense court at Gibeah (בַּגִּבְעָה). Overrides automated gloss trap ‘forasmuch as’ on עָלָיו (‘around/over him,’ H5921). Atmospheric royal staging: Saul sits beneath the sacred tamarisk tree (הָאֶשֶׁל, H815, cf. Gen 21:33; 1 Sam 31:13) on the hilltop (בָּרָמָה, H7413 common noun ‘the height,’ though Swete LXX renders ἐν Βαμά ‘in Bamah’ and misreads הָאֶשֶׁל as τὴν ἄρουραν ‘the field’). His ever-present spear (וַחֲנִיתוֹ בְיָדוֹ, echoing 18:10; 19:9; 20:33) visually embodies his growing paranoia."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1SA-22-P2",
+      "is_poetry": false,
+      "analytical": "And Saul said to his servants who were standing around him, “Hear, please, sons of Benjamin [Benjaminites]! Will [the] son of Jesse also give to all of you fields and vineyards? Will he appoint [place] all of you [as] commanders of thousands and commanders of hundreds,",
+      "literary": "Saul addressed the retainers standing beside him: “Listen to me, you sons of Benjamin! Will the son of Jesse hand out fields and vineyards to each of you? Will he elevate you all as commanders of thousands and of hundreds,",
+      "dynamic": "Saul lashed out at the officials standing around him: “Listen to me, you men of Benjamin! Do you think the son of Jesse is going to hand out fields and vineyards to all of you? Will he appoint every one of you as commanders of thousands and commanders of hundreds?",
+      "exegetical_note": "Saul appeals shamelessly to tribal patronage, addressing his Benjaminite kinsmen (בְּנֵי יְמִינִי, literally ‘sons of a Benjaminite’). Locked שַׂר (‘commander,’ H8269) appears twice in שָׂרֵי אֲלָפִים וְשָׂרֵי מֵאוֹת (‘commanders of thousands and commanders of hundreds’)—ironically proving that Saul has become the exact patronage-dispensing monarch Samuel warned against in 8:12–14! Swete LXX renders the rhetorical sarcasm explicitly with εἰ ἀληθῶς (‘will he truly…?’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1SA-22-P2",
+      "is_poetry": false,
+      "analytical": "that all of you have conspired against me, and there-is no one uncovering my ear when my son cuts [a covenant] with [the] son of Jesse, and there-is no one grieving [sick] among you for me and uncovering my ear that my son has raised-up my servant against me as an ambusher, as this day?”",
+      "literary": "that every one of you has plotted against me? Not a soul informs me when my own son seals a pact with the son of Jesse; not one among you grieves for me or opens my ear to the fact that my son has roused my servant to lie in ambush against me, as he does today!”",
+      "dynamic": "Is that why all of you have conspired against me? Not one of you told me when my own son made a pact with the son of Jesse! None of you even feels sorry for me or cares enough to tell me that my son has incited my own servant to lie in wait for me, as he is doing today!”",
+      "exegetical_note": "First of two verses (22:8–9) extant in 4QSamᵇ (4Q52, DJD XVII, c. 250 BCE). Overrides automated gloss traps on עָלַי (‘against/for me,’ H5921) and הֵקִים (‘raised up / stirred up,’ קוּם H6965, not ‘Leb Qamay’). Notice elliptical בִּכְרָת־בְּנִי (‘in my son’s cutting [a covenant],’ כָּרַת H3772 with בְּרִית understood—supplied explicitly as διαθήκην in Swete LXX, mirroring 20:16). Participle חֹלֶה (‘being sick / pained / grieving for,’ חָלָה H2470; Swete πονῶν περὶ ἐμοῦ) reveals Saul’s self-pitying paranoia, twice repeating the disclosure idiom גֹּלֶה אֶת־אָזְנִי (‘uncovering my ear’) and accusing David of lying in ambush (לְאֹרֵב, אָרַב H693; Swete εἰς ἐχθρόν ‘as an enemy’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1SA-22-P2",
+      "is_poetry": false,
+      "analytical": "Then answered Doeg the Edomite—and he [was] stationed over [the] servants of Saul—and said, “I saw [the] son of Jesse coming to-Nob, to Ahimelech, son of Ahitub;",
+      "literary": "Then Doeg the Edomite, who was stationed over Saul’s servants, answered and said, “I saw the son of Jesse coming to Nob, to Ahimelech son of Ahitub.",
+      "dynamic": "Then Doeg the Edomite, who was standing with Saul’s officials, spoke up: “I saw the son of Jesse arrive at Nob to meet Ahimelech son of Ahitub.",
+      "exegetical_note": "WLC paragraph start; final extant verse of 4QSamᵇ (4Q52, DJD XVII) in ch. 22 (22:8–9). Overrides automated gloss trap ‘forasmuch as’ on עַל (H5921). Phrase וְהוּא נִצָּב עַל־עַבְדֵי־שָׁאוּל means ‘and he was stationed over [or standing among] Saul’s servants’ (consistent with his rank in 21:8; Swete LXX repeats its 21:8 reading Δωὴκ ὁ Σύρος ὁ καθεστηκὼς ἐπὶ τὰς ἡμιόνους Σαούλ ‘Doeg the Syrian who was set over Saul’s mules’ and again renders Ahimelech as Ἀβειμέλεχ). Notice Doeg shrewdly mimics Saul’s contemptuous label בֶּן־יִשַׁי (‘the son of Jesse’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1SA-22-P2",
+      "is_poetry": false,
+      "analytical": "and he inquired for him by YHWH, and provisions he gave to him, and [the] sword of Goliath the Philistine he gave to him.”",
+      "literary": "He sought an oracle from Yahweh on his behalf, supplied him with rations, and handed him the sword of Goliath the Philistine.”",
+      "dynamic": "Ahimelech consulted Yahweh on his behalf, gave him food supplies, and even handed over the sword of Goliath the Philistine to him.”",
+      "exegetical_note": "First of two verses (22:10–11) extant in 4QSamᵃ (4Q51, DJD XVII). Contains H3068 #1 of 4 in ch. 22 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV; Swete LXX reads διὰ τοῦ θεοῦ ‘through God’). Doeg’s malicious half-truth omits David’s deception of Ahimelech (21:3) while adding the charge וַיִּשְׁאַל־לוֹ בַּיהוָה (‘and he inquired of Yahweh for him,’ שָׁאַל H7592 — consulting God via the ephod/Urim, which Ahimelech acknowledges in v. 15 he had done routinely for David on prior royal campaigns)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1SA-22-P2",
+      "is_poetry": false,
+      "analytical": "So the king sent to summon Ahimelech, son of Ahitub, the priest, and all [the] house of his father, the priests who [were] in Nob; and they came, all of them, to the king.",
+      "literary": "Then the king sent to summon Ahimelech son of Ahitub, the priest, along with all his father’s household, the priests who were at Nob; and all of them came to the king.",
+      "dynamic": "Immediately the king sent for the priest Ahimelech son of Ahitub and his entire priestly family from Nob, and every one of them came before the king.",
+      "exegetical_note": "Final extant verse of 4QSamᵃ (4Q51, DJD XVII) in ch. 22 (22:10–11; no Qumran witness survives for 22:12–23). Ahitub was the grandson of Eli through Phinehas (14:3), meaning this summons gathers virtually the entire surviving house of Eli under Saul’s sword—tragically moving toward the fulfillment of the oracle spoken against Eli’s house in 2:27–36."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1SA-22-P2",
+      "is_poetry": false,
+      "analytical": "And Saul said, “Hear, please, son of Ahitub!” And he said, “Here-am-I, my lord.”",
+      "literary": "Saul said, “Listen now, son of Ahitub!” And he answered, “Here I am, my lord.”",
+      "dynamic": "Saul barked, “Listen to me, son of Ahitub!” “Here I am, Your Majesty,” he answered.",
+      "exegetical_note": "WLC paragraph start opening the kangaroo trial. Just as Saul depersonalizes David as ‘son of Jesse,’ he strips Ahimelech of both his personal name and priestly title, barking בֶּן־אֲחִיטוּב (‘son of Ahitub!’). Ahimelech replies with deferential courtly respect: הִנְנִי אֲדֹנִי (‘Here I am, my lord’ — human address אָדוֹן H113, not divine אֲדֹנָי H136; Swete LXX adds λάλει ‘speak, lord’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1SA-22-P2",
+      "is_poetry": false,
+      "analytical": "And Saul said to him, “Why have you conspired against me, you and [the] son of Jesse, by your giving to him bread and a sword, and inquiring for him by God, to rise against me as an ambusher, as this day?”",
+      "literary": "Saul demanded of him, “Why have you joined the son of Jesse in a plot against me—supplying him with food and a sword, and consulting God on his behalf, so that he rises in ambush against me even today?”",
+      "dynamic": "Saul accused him, “Why have you and the son of Jesse conspired against me? You supplied him with food and a sword and consulted God for him so that he could rebel against me and lie in wait for me, as he is doing today!”",
+      "exegetical_note": "KETIV/QERE #1 of 5 in ch. 22 (pair 1 of 6): Ketiv אלו (defective spelling) vs. Qere אֵלָיו (standard plene ‘to him’); primary tiers follow Qere. Contains H430 #2 of 3 in ch. 22 (בֵּאלֹהִים: God). Overrides automated OSHB gloss traps on עָלַי (‘against me,’ H5921), אַתָּה (‘you,’ H859), and לָקוּם (‘to rise,’ קוּם H6965, not ‘Leb Qamay’). Infinitive absolute וְשָׁאוֹל (‘and inquiring,’ שָׁאַל H7592) continues the preceding infinitive construct בְּתִתְּךָ (‘by your giving,’ standard classical Hebrew syntax)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1SA-22-P2",
+      "is_poetry": false,
+      "analytical": "Then Ahimelech answered the king and said, “And who among all your servants [is] faithful like David—and son-in-law of the king, and turning-aside [attending] to your bidding [bodyguard], and honored in your house?",
+      "literary": "Ahimelech answered the king, “What other servant of yours has proven as trustworthy as David—the king’s own son-in-law, chief of your personal guard, and held in honor throughout your house?",
+      "dynamic": "Ahimelech answered the king, “Who among all your officials is as trustworthy as David? He is your own son-in-law, captain of your bodyguard, and deeply respected throughout your royal household!",
+      "exegetical_note": "WLC paragraph start opening Ahimelech’s lucid, courageous defense. Locks Niphal participle נֶאֱמָן (‘faithful / trustworthy,’ אָמַן H539; Swete LXX πιστός). Idiomatic phrase וְסָר אֶל־מִשְׁמַעְתֶּךָ (literally ‘and turning aside to your hearing/bidding,’ סוּר H5493 + מִשְׁמַעַת H4928 ‘obedient retinue / bodyguard,’ cf. 2 Sam 23:23; Swete LXX renders καὶ ἄρχων παντὸς παραγγέλματός σου ‘and commander of all your orders,’ reflecting שַׂר for סָר) highlights David’s unimpeachable standing at court as far as Nob knew."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1SA-22-P2",
+      "is_poetry": false,
+      "analytical": "[Is it] today I have begun to inquire for him by God? Far-be-it from me! Let not the king impute [place] a matter against his servant [or] against all [the] house of my father, for your servant did not know anything in all this, small or great.”",
+      "literary": "Did I begin consulting God for him only today? Far from it! Let the king lay no charge against his servant or against anyone in my father’s household, for your servant had no knowledge whatsoever of any of this, great or small.”",
+      "dynamic": "Was today the first time I ever consulted God for him? Certainly not! Your Majesty must not lay any blame on me or on anyone in my father’s family, because I knew nothing at all about any of this, big or small.”",
+      "exegetical_note": "KETIV/QERE #2 of 5 in ch. 22 (pair 2 of 6): Ketiv לשאול vs. Qere לִשְׁאָל (orthographic/vocalization variant of the Qal infinitive construct of שָׁאַל H7592, ‘to inquire’); primary tiers follow Qere. Contains H430 #3 of 3 in ch. 22 (בֵאלֹהִים: God). Unmarked rhetorical question הַיּוֹם הַחִלֹּתִי (‘[Is it] today I have begun…?’, Hiphil חָלַל H2490; Swete LXX adds interrogative ἢ σήμερον) protests that inquiring for David was normal royal duty, not treason. Ahimelech closes with complete innocence (דָּבָר קָטֹן אוֹ גָדוֹל ‘a small matter or a great one,’ echoing Jonathan’s merism in 20:2)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1SA-22-P2",
+      "is_poetry": false,
+      "analytical": "And the king said, “Dying you shall die, Ahimelech—you and all [the] house of your father!”",
+      "literary": "The king pronounced sentence: “Death awaits you, Ahimelech—you and your entire father’s household!”",
+      "dynamic": "“You are going to die, Ahimelech!” the king declared. “You and your entire family!”",
+      "exegetical_note": "Overrides legacy gloss ‘thou’ on אַתָּה (H859). Emphatic infinitive absolute מוֹת תָּמוּת (‘dying you shall die,’ מוּת H4191; Swete LXX Θανάτῳ ἀποθανῇ) pronounces an instant collective capital verdict (extending guilt unlawfully across the entire priestly clan, violating Deut 24:16!). Note Swete adds Σαούλ after ὁ βασιλεύς."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1SA-22-P2",
+      "is_poetry": false,
+      "analytical": "Then the king said to the runners [guards] who were standing around him, “Turn and put-to-death [the] priests of YHWH, because their hand also [is] with David, and because they knew that he [was] fleeing and did not uncover my ear!” Yet [the] servants of the king were not willing to stretch-out their hand to strike [fall-upon] [the] priests of YHWH.",
+      "literary": "Then the king commanded the escorts standing beside him, “Turn and execute Yahweh’s priests! Their hand too backs David—they knew he was on the run and kept it from my ear.” Yet the king’s own men refused to raise a hand to strike the priests of Yahweh.",
+      "dynamic": "Then the king ordered the royal guards standing around him, “Turn and kill the priests of Yahweh! They have sided with David too—they knew he was running away and never told me!” But the king’s guards refused to lift a hand to strike down the priests of Yahweh.",
+      "exegetical_note": "Contains H3068 #2 and #3 of 4 in ch. 22 (2× כֹּהֲנֵי יְהוָה: priests of YHWH in OAV, priests of Yahweh in OLV/ODV). KETIV/QERE #3 of 5 in ch. 22 (pair 3 of 6): Ketiv אזנו (‘his ear’) vs. Qere אָזְנִי (‘my ear,’ confirmed by Saul’s 1st-person speech and Swete LXX τὸ ὠτίον μου); primary tiers follow Qere. Overrides automated gloss trap ‘forasmuch as’ on עָלָיו (H5921). Military guards הָרָצִים (‘the runners / royal escorts,’ רוּץ H7323, cf. 8:11; 2 Sam 15:1) display moral courage that shames their king, refusing to commit sacrilege (לִפְגֹעַ בְּ, פָּגַע H6293 ‘strike down / fall upon’; Swete LXX paraphrases ἁμαρτῆσαι εἰς ‘sin against’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1SA-22-P2",
+      "is_poetry": false,
+      "analytical": "So the king said to Doeg, “Turn you and strike [fall-upon] the priests!” And Doeg the Edomite turned, and he himself struck the priests, and he put-to-death on that day eighty-five men wearing a linen ephod.",
+      "literary": "So the king turned to Doeg: “You step forward and cut down the priests!” Doeg the Edomite complied, personally slaughtering eighty-five men that day who wore the linen ephod.",
+      "dynamic": "So the king turned to Doeg and commanded, “You go and cut down the priests!” Doeg the Edomite stepped forward and slaughtered the priests himself, killing eighty-five men who wore the linen ephod that day.",
+      "exegetical_note": "WLC paragraph start marking the darkest atrocity of Saul’s reign. DOUBLE MASORETIC KETIV/QERE (pairs 4 and 5 of 6 in ch. 22): Pair 1: Ketiv לדויג vs. Qere לְדוֹאֵג (‘to Doeg,’ H1673); Pair 2: Ketiv דויג vs. Qere דּוֹאֵג (‘Doeg,’ contrasting with defective דֹּאֵג in 21:8; 22:9); primary tiers follow Qere on both pairs. Locks אֵפוֹד (‘ephod,’ H646) across all three tiers: אֵפוֹד בָּד (‘linen ephod,’ בַּד H906, cf. 2:18; 2 Sam 6:14) identifies the distinctive priestly vestment worn by Yahweh’s consecrated ministers. MAJOR NUMERICAL VARIANT: MT records שְׁמֹנִים וַחֲמִשָּׁה אִישׁ (‘85 men’), whereas Swete LXX (B) reads τριακοσίους καὶ πέντε ἄνδρας (‘305 men,’ adds Κυρίου ‘priests of the Lord,’ omits ‘linen,’ and again calls Doeg ὁ Σύρος ‘the Syrian’). Overrides legacy gloss ‘thou’ on אַתָּה (H859)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1SA-22-P2",
+      "is_poetry": false,
+      "analytical": "And Nob, [the] city of the priests, he struck with [the] edge [mouth] of [the] sword—from man even to woman, from child even to nursing-infant, and ox and donkey and sheep—with [the] edge [mouth] of [the] sword.",
+      "literary": "Nob too, the town of the priests, he struck down with the sword’s edge—man and woman alike, child and nursing infant, cattle, donkeys, and sheep—all fallen to the sword.",
+      "dynamic": "He also massacred Nob, the town of the priests, putting everyone to the sword—men and women, children and nursing infants, along with cattle, donkeys, and sheep.",
+      "exegetical_note": "Devastating canonical irony echoing 15:3 verbatim! The exact total-destruction merism (מֵאִישׁ וְעַד־אִשָּׁה מֵעוֹלֵל וְעַד־יוֹנֵק וְשׁוֹר וַחֲמוֹר וָשֶׂה) that Saul refused to execute completely against Israel’s mortal enemy Amalek in ch. 15, he now unleashes ruthlessly against Israel’s own consecrated priestly town of Nob! Hebrew idiom לְפִי־חֶרֶב (literally ‘to the mouth of the sword’ = ‘by the edge of the sword’) appears both near the beginning and at the close of MT’s verse for grim rhetorical framing (Swete LXX omits the closing repetition)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1SA-22-P3",
+      "is_poetry": false,
+      "analytical": "Yet one son of Ahimelech, son of Ahitub, escaped—and his name [was] Abiathar—and he fled after David.",
+      "literary": "But one son of Ahimelech son of Ahitub escaped, whose name was Abiathar, and he fled to follow David.",
+      "dynamic": "However, one of Ahimelech’s sons, a man named Abiathar, managed to escape and fled to join David.",
+      "exegetical_note": "The lone priestly survivor Abiathar (אֶבְיָתָר, H54, ‘the father is abundant/excellent’) fulfills the sparing clause of the Shiloh oracle (2:33, ‘the one man of yours whom I shall not cut off from my altar’) and transfers the legitimate Aaronide priesthood and its oracular ephod (23:6, 9) decisively from Saul’s court to David’s outlaw camp. Abiathar later serves alongside Zadok throughout David’s reign until Solomon removes him in 1 Kgs 2:26–27."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1SA-22-P3",
+      "is_poetry": false,
+      "analytical": "And Abiathar reported to David that Saul had slain [the] priests of YHWH.",
+      "literary": "And Abiathar told David that Saul had slaughtered the priests of Yahweh.",
+      "dynamic": "Abiathar broke the news to David that Saul had massacred the priests of Yahweh.",
+      "exegetical_note": "Contains H3068 #4 of 4 in ch. 22 (כֹּהֲנֵי יְהוָה: priests of YHWH in OAV, priests of Yahweh in OLV/ODV). Although Doeg wielded the blade (v. 18), Abiathar lays moral bloodguilt squarely upon Saul (‘that Saul had slain [הָרַג H2026] the priests of Yahweh’; Swete LXX adds πάντας ‘all the priests of the Lord’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1SA-22-P3",
+      "is_poetry": false,
+      "analytical": "Then David said to Abiathar, “I knew on that day, because Doeg the Edomite [was] there, that telling he would surely tell Saul. I myself have brought-about [caused the death of] every soul [life] of [the] house of your father.",
+      "literary": "David told Abiathar, “The moment I saw Doeg the Edomite there that day, I knew he would certainly carry word to Saul. The blame for every life taken from your father’s house rests on me.",
+      "dynamic": "David said to Abiathar, “When I saw Doeg the Edomite there that day, I knew he was sure to report it to Saul. I bear the blame for the death of everyone in your father’s family.",
+      "exegetical_note": "KETIV/QERE #5 of 5 in ch. 22 (pair 6 of 6): Ketiv דויג vs. Qere דּוֹאֵג (‘Doeg,’ H1673, matching the double K/Q in v. 18); primary tiers follow Qere. Emphatic infinitive absolute הַגֵּד יַגִּיד (‘telling he would tell’ = ‘would surely tell,’ נָגַד H5046). Striking confession אָנֹכִי סַבֹּתִי בְּכָל־נֶפֶשׁ בֵּית אָבִיךָ uses Qal סָבַב (H5437, literally ‘I turned about / brought about [the downfall] of every life,’ rendered cleanly in Swete LXX as ἐγώ εἰμι αἴτιος τῶν ψυχῶν ‘I am responsible/guilty for the lives’)—a poignant counterpoint to Saul’s blame-shifting and a tragic pun on Saul’s command ‘turn’ (סֹב) in vv. 17–18. The superscription of Psalm 52 directly anchors its lament over a treacherous tongue to this Doeg episode."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1SA-22-P3",
+      "is_poetry": false,
+      "analytical": "Stay with me, do not fear; for he who seeks my life [soul] seeks your life [soul], for [in] safekeeping [charge] [are] you with me.”",
+      "literary": "Remain beside me and fear nothing; whoever hunts my life hunts yours too. Under my watch you will stay safe.”",
+      "dynamic": "Stay here with me and do not be afraid. The man who is hunting for my life is hunting for yours as well; with me you will be under my protection.”",
+      "exegetical_note": "Overrides legacy gloss ‘thou’ on אַתָּה (H859). Abstract noun מִשְׁמֶרֶת (‘watch / guard / safekeeping,’ from שָׁמַר H4931) predicates directly of Abiathar (‘you are a guarded charge with me,’ rendered with passive perfect πεφύλαξαι ‘you are kept safe’ in Swete LXX). Note Swete LXX misreads the subject of the middle clause into 1st person (οὗ ἐὰν ζητῶ τῇ ψυχῇ μοῦ τόπον ‘wherever I seek a place for my life, I will seek one for your life too’), whereas MT vividly unites fugitive king and surviving priest under Saul’s shared death warrant."
+    }
+  ]
+}

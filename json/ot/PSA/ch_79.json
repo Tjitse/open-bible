@@ -1,0 +1,146 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 79,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-79-P1",
+      "title": "Lament over the Defiled Temple and Ruined Jerusalem",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "PSA-79-P2",
+      "title": "Plea for Wrath to Turn Against the Nations",
+      "start_verse": 5,
+      "end_verse": 7
+    },
+    {
+      "id": "PSA-79-P3",
+      "title": "Prayer for Forgiveness, Vindication, and Eternal Praise",
+      "start_verse": 8,
+      "end_verse": 13
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-79-P1",
+      "is_poetry": true,
+      "analytical": "A psalm of Asaph.\nO God, nations have come into your inheritance;\nthey have defiled [the] temple of your holiness;\nthey have made Jerusalem into heaps-of-ruins.",
+      "literary": "A psalm of Asaph.\nGod, the nations have entered your inheritance;\nthey have profaned your holy temple;\nthey have left Jerusalem in heaps of ruin.",
+      "dynamic": "A psalm of Asaph.\nGod, foreign nations have invaded your inheritance;\nthey have desecrated your holy temple\nand reduced Jerusalem to piles of rubble.",
+      "exegetical_note": "Masoretic paragraph start; Category B inline-heading poetic verse (MT 79:1–13 = EV 79:1–13 1:1, with English versions placing the heading above v. 1; Swete 78:1–13 aligns 1:1 with MT; with Masoretic paseq after גוֹיִם in WLC). Communal lament of Asaph within the Elohistic Psalter (3× אֱלֹהִים in vv. 1, 9, 10; 1× יְהוָה H3068 in v. 5; 1× אֲדֹנָי H136 in v. 12), mourning the Babylonian destruction of Solomon’s temple in 587/586 BCE (paralleling Ps 74 and echoing Mic 3:12 / Jer 26:18 יְרוּשָׁלַ͏ִם עִיִּין תִּהְיֶה). Swete 78:1 (Ψαλμὸς τῷ Ἀσάφ. Ὁ θεός, ἤλθοσαν ἔθνη εἰς τὴν κληρονομίαν σου, ἐμίαναν τὸν ναὸν τὸν ἅγιόν σου, ἔθεντο Ἰερουσαλὴμ εἰς ὀπωροφυλάκιον·) memorably renders עִיִּים (‘heaps of ruins,’ עִי H5856) as ὀπωροφυλάκιον (‘a garden-watcher’s hut,’ matching LXX Mic 1:6; 3:12)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-79-P1",
+      "is_poetry": true,
+      "analytical": "They have given [the] corpse of your servants [as] food to [the] birds of the heavens,\n[the] flesh of your faithful-ones to [the] wild-beasts of [the] earth.",
+      "literary": "They have made the corpses of your servants food for the birds of heaven,\nthe flesh of your devoted ones for the wild beasts of the land.",
+      "dynamic": "They have left the corpses of your servants as food for the birds of the sky,\nand the flesh of your faithful people for the wild animals of the land.",
+      "exegetical_note": "MT 79:2 = EV 79:2; Swete 78:2 (ἔθεντο τὰ θνησιμαῖα τῶν δούλων σου βρώματα τοῖς πετεινοῖς τοῦ οὐρανοῦ, τὰς σάρκας τῶν ὁσίων σου τοῖς θηρίοις τῆς γῆς·). Recalls the covenant curse of unburied dead (Deut 28:26; Jer 7:33; 16:4). Collective singular נִבְלַת (‘corpse, carcasses,’ H5038) pairs with בְּשַׂר (‘flesh,’ H1320) of חֲסִידֶיךָ (‘your faithful/devoted ones,’ חָסִיד H2623). Morphological alert: לְחַיְתוֹ־אָרֶץ employs the archaic poetic construct ending -ô on feminine noun חַיָּה (‘wild beasts,’ H2416, exactly as in Gen 1:24; Ps 50:10; 104:11, 20—OSHB mis-parses the ending as 3ms suffix Sp3ms and glosses ‘kinsfolk’!)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-79-P1",
+      "is_poetry": true,
+      "analytical": "They have poured-out their blood like the water all-around Jerusalem,\nand there-is-no-one burying.",
+      "literary": "They poured out their blood like water on every side of Jerusalem,\nwith none left to give them burial.",
+      "dynamic": "They spilled their blood like water all around Jerusalem,\nand there was no one left to bury the dead.",
+      "exegetical_note": "MT 79:3 = EV 79:3; Swete 78:3 (ἐξέχεαν τὸ αἷμα αὐτῶν ὡς ὕδωρ κύκλῳ Ἰερουσαλήμ, καὶ οὐκ ἦν ὁ θάπτων.). With Masoretic paseq after דָמָם in WLC; later quoted in 1 Macc 7:17 during the Maccabean crisis. Qal שָׁפְכוּ (שָׁפַךְ, ‘pour out,’ H8210) establishes the poem’s blood-vengeance lexical thread—answered directly in v. 6 (imperative שְׁפֹךְ ‘pour out your fury’) and v. 10 (passive participle הַשָּׁפוּךְ ‘the outpoured blood’). Denial of burial (אֵין קוֹבֵר, H369 + H6912) marks ultimate covenant disgrace (cf. Jer 14:16)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-79-P1",
+      "is_poetry": true,
+      "analytical": "We have become a reproach to our neighbors,\na mockery and a derision to those around us.",
+      "literary": "We stand a reproach before our neighbors,\na laughingstock and scorn to those who surround us.",
+      "dynamic": "We have become an object of scorn to our neighbors,\nmocked and ridiculed by everyone around us.",
+      "exegetical_note": "MT 79:4 = EV 79:4; Swete 78:4 (ἐγενήθημεν εἰς ὄνειδος τοῖς γείτοσιν ἡμῶν, μυκτηρισμὸς καὶ χλευασμὸς τοῖς κύκλῳ ἡμῶν.). Nearly verbatim parallel to the communal lament of Ps 44:14 (תְּשִׂימֵנוּ חֶרְפָּה לִשְׁכֵנֵינוּ לַעַג וָקֶלֶס לִסְבִיבוֹתֵינוּ; cf. Ps 80:7). Pairs חֶרְפָּה (‘reproach, taunt,’ H2781, reversed onto the neighbors in v. 12) with synonymous hendiadys לַעַג וָקֶלֶס (‘mockery and derision,’ H3933 + H7047) from שְׁכֵנֵינוּ (‘our neighboring peoples,’ H7934, such as Edom, Ammon, and Moab, cf. Ezek 25; Obad 10–14)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-79-P2",
+      "is_poetry": true,
+      "analytical": "Until when, O YHWH, will you be-angry forever?\nWill it burn like fire, your jealousy?",
+      "literary": "How long, Yahweh? Will your anger never cease?\nMust your jealousy keep blazing like fire?",
+      "dynamic": "How long will this go on, Yahweh? Will you stay angry forever?\nWill your burning jealousy rage on like fire?",
+      "exegetical_note": "MT 79:5 = EV 79:5; Swete 78:5 (ἕως πότε, Κύριε, ὀργισθήσῃ εἰς τέλος; ἐκκαυθήσεται ὡς πῦρ ὁ ζῆλός σου;). Sole occurrence of the Tetragrammaton יְהוָה (H3068) in Ps 79! Classic lament plea עַד־מָה (‘how long?’ H5704 + H4100; cf. Ps 74:9–10; 80:5; 89:47) with Qal תֶּאֱנַף (אָנַף, ‘be angry,’ H599) לָנֶצַח (‘forever, perpetually,’ H5331). Crucially, תִּבְעַר is BDB בָּעַר I (‘burn, consume,’ H1197, correcting automated OSHB gloss ‘be brutish’ from homograph בָּעַר II!), governed by feminine subject קִנְאָתֶךָ (‘your jealousy/ardent zeal,’ H7068; cf. Deut 4:24; 29:19; Zeph 1:18)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-79-P2",
+      "is_poetry": true,
+      "analytical": "Pour-out your fury upon the nations that do not know you,\nand upon [the] kingdoms that upon your name do not call;",
+      "literary": "Pour out your fury on the nations that do not acknowledge you,\non the kingdoms that never invoke your name;",
+      "dynamic": "Pour out your wrath on the nations that do not know you,\nand on the kingdoms that never call upon your name,",
+      "exegetical_note": "MT 79:6 = EV 79:6; Swete 78:6 (ἔκχεον τὴν ὀργήν σου ἐπὶ ἔθνη τὰ μὴ ἐπεγνωκότα σε, καὶ ἐπὶ βασιλείας αἳ τὸ ὄνομά σου οὐκ ἐπεκαλέσαντο·). Verses 6–7 stand in near-verbatim parallel with Jer 10:25 (where Jeremiah reads עַל־הַגּוֹיִם and מִשְׁפָּחוֹת ‘clans’ for Psalm 79’s אֶל־הַגּוֹיִם and מַמְלָכוֹת ‘kingdoms’). Qal imperative שְׁפֹךְ (שָׁפַךְ, ‘pour out,’ H8210) deliberately answers the enemy’s bloodshed in v. 3 (שָׁפְכוּ דָמָם): let Yahweh pour out חֲמָתְךָ (‘your fury,’ H2534) on those who neither acknowledge him (לֹא־יְדָעוּךָ) nor invoke his name (בְּשִׁמְךָ לֹא קָרָאוּ)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-79-P2",
+      "is_poetry": true,
+      "analytical": "for he [each] has devoured Jacob,\nand his dwelling-place they have laid-waste.",
+      "literary": "for they have consumed Jacob\nand made his dwelling a desolation.",
+      "dynamic": "for they have devoured Jacob\nand turned his homeland into a wasteland.",
+      "exegetical_note": "MT 79:7 = EV 79:7; Swete 78:7 (ὅτι κατέφαγον τὸν Ἰακώβ, καὶ τὸν τόπον αὐτοῦ ἠρήμωσαν.). Continues the parallel with Jer 10:25. Notably, MT preserves a collective/distributive singular verb אָכַל (‘he/each has devoured,’ אָכַל H398—perhaps singling out the chief destroyer Babylon) alongside plural Hiphil הֵשַׁמּוּ (‘they have laid waste/desolated,’ שָׁמֵם H8074), whereas Swete 78:7 (κατέφαγον), Peshitta, and Jer 10:25 (אָכְלוּ) read plural throughout. נָוֵהוּ (‘his habitation/pasture-homeland,’ נָוֶה H5116) anticipates the shepherd-flock imagery closing the psalm (v. 13)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-79-P3",
+      "is_poetry": true,
+      "analytical": "Do not remember against us [the] iniquities of former-ones [ancestors];\nswiftly let them come-to-meet us, your compassions,\nfor we have been brought-low exceedingly.",
+      "literary": "Do not call to mind against us the guilt of generations past;\nmay your tender mercies hasten to greet us,\nfor we are brought painfully low.",
+      "dynamic": "Do not hold the sins of our ancestors against us;\nlet your tender mercy come swiftly to meet us,\nfor we have been brought desperately low.",
+      "exegetical_note": "MT 79:8 = EV 79:8; Swete 78:8 (μὴ μνησθῇς ἡμῶν ἀνομιῶν ἀρχαίων· ταχὺ προκαταλαβέτωσαν ἡμᾶς οἱ οἰκτειρμοί σου, ὅτι ἐπτωχεύσαμεν σφόδρα.). Construct phrase עֲוֺנֹת רִאשֹׁנִים (H5771 + H7223) may mean either ‘iniquities of our ancestors/former generations’ (taking רִאשֹׁנִים substantively as in Lev 26:45; Deut 19:14; Isa 61:4) or ‘our former iniquities’ (Swete ἀνομιῶν ἀρχαίων; feminine plural noun with masculine plural adjective). Adverbial Piel infinitive absolute מַהֵר (‘swiftly, quickly,’ H4118) urges Piel יְקַדְּמוּנוּ (קָדַם, ‘go before, come to meet,’ H6923) of רַחֲמֶיךָ (‘your compassion/tender mercies,’ H7356—not automated gloss ‘womb’) because Israel has been drained dry (Qal דַלּוֹנוּ, דָּלַל ‘be brought low, languish,’ H1809; cf. Judg 6:6; Ps 116:6; 142:7)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-79-P3",
+      "is_poetry": true,
+      "analytical": "Help us, O God of our salvation,\nfor [the] sake [matter] of [the] glory of your name;\nand deliver us and atone upon our sins,\nfor [the] sake of your name.",
+      "literary": "Come to our aid, God of our deliverance,\nfor the glory your name carries;\nrescue us and atone for our sins,\nfor your own name’s sake.",
+      "dynamic": "Help us, God of our salvation,\nso that your glorious name is honored;\nrescue us and forgive our sins\nfor the sake of your own renown.",
+      "exegetical_note": "MT 79:9 = EV 79:9; Swete 78:9 (βοήθησον ἡμῖν, ὁ θεὸς ὁ σωτὴρ ἡμῶν, ἕνεκα τῆς δόξης τοῦ ὀνόματός σου· Κύριε, ῥῦσαι ἡμᾶς, καὶ ἱλάσθητι ταῖς ἁμαρτίαις ἡμῶν ἕνεκα τοῦ ὀνόματός σου·). Framed by twin appeals to God’s reputation—עַל־דְּבַר כְּבוֹד־שְׁמֶךָ (‘for the sake of the glory of your name,’ H1697 + H3519 + H8034; with Masoretic paseq after עָזְרֵנוּ in WLC) and לְמַעַן שְׁמֶךָ (‘for the sake of your name,’ H4616 + H8034; cf. Ezek 20:9, 14, 22). Note Swete inserts vocative Κύριε before ῥῦσαι (absent in MT). Piel imperative וְכַפֵּר עַל־חַטֹּאתֵינוּ (‘atone for / cover over our sins,’ כָּפַר H3722 + H2403) echoes God’s compassionate atonement in Ps 78:38."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-79-P3",
+      "is_poetry": true,
+      "analytical": "Why should the nations say, “Where [is] their God?”\nLet it be made-known among the nations before our eyes—\n[the] avenging of [the] blood of your servants that-was-poured-out.",
+      "literary": "Why should the nations ask, “Where is their God?”\nBefore our eyes, let it be revealed among the nations—\nthe avenging of the blood poured out from your servants.",
+      "dynamic": "Why should the nations be allowed to mock, “Where is their God?”\nMake known among the nations, right before our eyes,\nyour vengeance for the shed blood of your servants.",
+      "exegetical_note": "MT 79:10 = EV 79:10; Swete 78:10 (μή ποτε εἴπωσιν ἐν τοῖς ἔθνεσιν Ποῦ ἐστιν ὁ θεὸς αὐτῶν; καὶ γνωσθήτω ἐν τοῖς ἔθνεσιν ἐνώπιον τῶν ὀφθαλμῶν ἡμῶν ἡ ἐκδίκησις τοῦ αἵματος τῶν δούλων σου τοῦ ἐκκεχυμένου.). Sole Masoretic Ketiv/Qere in Ps 78–79 (with Masoretic paseq after לָמָּה and variant note in WLC): Ketiv reads defective double-yod spelling בגיים, while Masoretic Qere reads standard בַּגּוֹיִם (‘among the nations,’ H1471; followed in all primary tiers). Taunt אַיֵּה אֱלֹהֵיהֶם (‘Where is their God?’ H346 + H430) echoes Ps 42:4, 11; 115:2; Joel 2:17. Niphal jussive יִוָּדַע (יָדַע, ‘let it be made known,’ H3045; masculine singular before feminine subject נִקְמַת ‘avenging/vengeance,’ H5360) closes the blood-pouring motif of vv. 3 and 6 (הַשָּׁפוּךְ, Qal passive participle of שָׁפַךְ H8210)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-79-P3",
+      "is_poetry": true,
+      "analytical": "Let come before you [the] groaning of [the] prisoner;\naccording-to [the] greatness of your arm, preserve-alive [the] sons of death.",
+      "literary": "Let the captive’s groan rise into your presence;\nby the greatness of your arm, preserve those marked for death.",
+      "dynamic": "Let the groaning of the captives reach your presence;\nby your mighty power, spare those who are condemned to die.",
+      "exegetical_note": "MT 79:11 = EV 79:11; Swete 78:11 (εἰσελθάτω ἐνώπιόν σου ὁ στεναγμὸς τῶν πεπεδημένων, κατὰ τὴν μεγαλωσύνην τοῦ βραχίονός σου, περιποίησαι τοὺς υἱοὺς τῶν τεθανατωμένων.). Directly echoed in Ps 102:21 (לִשְׁמֹעַ אֶנְקַת אָסִיר לְפַתֵּחַ בְּנֵי תְמוּתָה). Pairs אֶנְקַת אָסִיר (‘groaning of the captive/prisoner,’ H603 + H616) with כְּגֹדֶל זְרוֹעֲךָ (‘according to the greatness of your arm,’ H1433 + H2220, echoing Exod 15:16). Hiphil imperative הוֹתֵר (יָתַר, ‘leave remaining, preserve alive, spare,’ H3498) pleads for בְּנֵי תְמוּתָה (‘children of death = those sentenced to die,’ H1121 + rare noun תְּמוּתָה H8546, attested only here and Ps 102:21)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-79-P3",
+      "is_poetry": true,
+      "analytical": "And return to our neighbors sevenfold into their bosom\ntheir reproach [with] which they reproached you, O Lord!",
+      "literary": "Pay back sevenfold into the bosom of our neighbors\nthe reproach with which they shamed you, Lord!",
+      "dynamic": "Pay back our neighbors sevenfold right into their laps\nfor the insults they have hurled at you, Lord!",
+      "exegetical_note": "MT 79:12 = EV 79:12; Swete 78:12 (ἀπόδος τοῖς γείτοσιν ἡμῶν ἑπταπλάσια εἰς τὸν κόλπον αὐτῶν, τὸν ὀνειδισμὸν αὐτῶν ὃν ὠνείδισάν σε, κύριε.). Hiphil imperative הָשֵׁב (שׁוּב, ‘return, repay,’ H7725) asks for שִׁבְעָתַיִם (‘sevenfold,’ dual adverbial H7659, full covenant measure, cf. Gen 4:15; Lev 26:18; Prov 6:31) measured אֶל־חֵיקָם (‘into their bosom/garment-fold,’ H2436; cf. Isa 65:6–7; Jer 32:18; Luke 6:38). Cognate accusative חֶרְפָּתָם אֲשֶׁר חֵרְפוּךָ (‘their taunt with which they taunted you,’ H2781 + Piel חָרַף H2778) recognizes that the neighbors’ mockery of Israel (v. 4) is ultimately an affront against אֲדֹנָי (‘Lord,’ H136, sole occurrence in Ps 79)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-79-P3",
+      "is_poetry": true,
+      "analytical": "Then we, your people and [the] flock of your pasture,\nwill give-thanks to you forever;\nto generation and generation we will recount your praise.",
+      "literary": "As for us—your people, the flock you pasture—\nwe will render thanks to you forever;\nthrough all generations we will speak your praise.",
+      "dynamic": "Then we, your own people and the sheep under your care,\nwill thank you forever;\nto every new generation we will proclaim your praise.",
+      "exegetical_note": "MT 79:13 = EV 79:13; Swete 78:13 (ἡμεῖς γὰρ λαός σου καὶ πρόβατα τῆς νομῆς σου ἀνθομολογησόμεθά σοι εἰς τὸν αἰῶνα, εἰς γενεὰν καὶ γενεὰν ἐξαγγελοῦμεν τὴν αἴνεσίν σου.). Traditional lament vow of praise (with Masoretic paseq after עַמְּךָ in WLC), uniting the Asaph pastoral motif עַמְּךָ וְצֹאן מַרְעִיתֶךָ (‘your people and the flock of your pasture,’ H5971 + H6629 + H4830; cf. Ps 74:1; 78:52, 70–72; 95:7; 100:3) with the intergenerational transmission vocabulary of Ps 78:4: Hiphil נוֹדֶה לְּךָ (יָדָה, ‘give thanks to you,’ H3034—never automated gloss ‘throw; cast’) and Piel נְסַפֵּר תְּהִלָּתֶךָ (סָפַר + תְּהִלָּה, ‘recount your praise,’ H5608 + H8416) לְדֹר וָדֹר (‘from generation to generation’)."
+    }
+  ]
+}

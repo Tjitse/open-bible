@@ -1,0 +1,122 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 6,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-06-P1",
+      "title": "Plea for Mercy and Healing in Deep Anguish",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "PSA-06-P2",
+      "title": "Sudden Confidence: Yahweh Has Heard My Weeping",
+      "start_verse": 9,
+      "end_verse": 11
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-06-P1",
+      "is_poetry": false,
+      "analytical": "For the choirmaster [music-director], with stringed-instruments, upon the Sheminith [eighth]. A psalm of David.",
+      "literary": "For the choirmaster, with stringed instruments, according to the Sheminith. A psalm of David.",
+      "dynamic": "For the choir director, to be accompanied by stringed instruments, according to the Sheminith. A psalm of David.",
+      "exegetical_note": "Masoretic paragraph start; MT 6:1 [EV heading] (MT 6:2–11 = EV 6:1–10; Swete LXX 6:1–11 matches MT 1:1). Psalm 6 is traditionally numbered the first of the seven Penitential Psalms (Ps 6, 32, 38, 51, 102, 130, 143), though it focuses on plea for mercy and healing rather than explicit confession of sin; it contains 8 occurrences of יְהוָה (vv. 2, 3 [2×], 4, 5, 9, 10 [2×]), 1 Masoretic Ketiv/Qere pair (v. 4), and the Psalter’s first occurrence of שְׁאוֹל (v. 6). Ordinal הַשְּׁמִינִית (‘the Sheminith / the eighth,’ H8067; Swete LXX ὑπὲρ τῆς ὀγδόης) occurs only 3 times in the OT (1 Chr 15:21; Ps 6:1; 12:1), likely designating an eight-stringed instrument or a lower bass octave/register."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-06-P1",
+      "is_poetry": true,
+      "analytical": "YHWH, not in your anger rebuke me,\nand not in your burning-wrath discipline me.",
+      "literary": "Yahweh, do not rebuke me in anger,\nnor correct me in blazing wrath.",
+      "dynamic": "Yahweh, do not rebuke me in anger,\nand do not discipline me while your wrath burns hot.",
+      "exegetical_note": "MT 6:2 [EV 6:1]. Word order places prohibitive אַל directly before the prepositional phrases בְּאַפְּךָ (‘in your anger,’ H639) and בַּחֲמָתְךָ (‘in your heat/burning wrath,’ חֵמָה H2534): the sufferer does not reject fatherly correction altogether, but pleads not to be struck in destructive anger (cf. the identical opening at Ps 38:2 and Jer 10:24). Hiphil yiqtol תוֹכִיחֵנִי (יָכַח, H3198, ‘rebuke, reprove’; Swete LXX ἐλέγξῃς) pairs with Piel תְיַסְּרֵנִי (יָסַר, H3256, ‘discipline, chasten’; LXX παιδεύσῃς)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-06-P1",
+      "is_poetry": true,
+      "analytical": "Be-gracious to me, YHWH, for languishing [am] I;\nheal me, YHWH, for my bones have been terrified [shaken].",
+      "literary": "Show me grace, Yahweh, for I am wasting away;\nbring me healing, Yahweh, for my bones tremble in dread.",
+      "dynamic": "Show me your mercy, Yahweh, for my strength is spent;\nheal me, Yahweh, for anguish shakes me to my very bones.",
+      "exegetical_note": "MT 6:3 [EV 6:2]. Contains 2 occurrences of יְהוָה (H3068; Swete LXX omits the second Κύριε). Adjective אֻמְלַל (‘languishing, feeble, drooping,’ H536; LXX ἀσθενής) is an OT hapax legomenon, related to the Pulal verb אָמַל (‘wither, wilt’). Qal imperative חָנֵּנִי derives from BDB חָנַן I (‘be gracious,’ H2603). In colon 2, עֲצָמָי (‘my bones,’ H6106) represents the structural core of the body, gripped by Niphal qatal נִבְהֲלוּ (בָּהַל, H926, ‘be terrified, shaken, dismayed’)—a Leitwort echoed in v. 4 and dramatically reversed onto the enemies in v. 11."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-06-P1",
+      "is_poetry": true,
+      "analytical": "And my soul has been terrified exceedingly;\nand you, YHWH—until when?",
+      "literary": "My whole being is deeply shaken;\nand you, Yahweh—how long?",
+      "dynamic": "My entire soul is overwhelmed with dread;\nand you, Yahweh—how much longer?",
+      "exegetical_note": "MT 6:4 [EV 6:3]. Masoretic Ketiv/Qere (#2 of 68 in Psalms): Ketiv ואת (defective consonantal spelling of the 2ms pronoun ‘and you,’ occurring occasionally elsewhere as in 1 Sam 24:19; Neh 9:6) vs. Qere וְאַתָּה (standard masculine singular ‘and you,’ H859); primary tiers follow the Qere. The anguish of the bones (v. 3) spreads to the whole living self (נַפְשִׁי, H5315; נִבְהֲלָה מְאֹד, ‘exceedingly terrified/shaken’). Colon 2 breaks off in raw aposiopesis—וְאַתָּה יְהוָה עַד־מָתָי (‘and you, Yahweh—how long?’; Swete LXX καὶ σύ, Κύριε, ἕως πότε;)—leaving the agonizing verb unspoken."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-06-P1",
+      "is_poetry": true,
+      "analytical": "Turn-back, YHWH; deliver my soul;\nsave me for-the-sake-of your steadfast-love.",
+      "literary": "Return, Yahweh; free my soul;\ndeliver me on account of your steadfast love.",
+      "dynamic": "Turn back to me, Yahweh, and rescue my life;\nsave me because of your unfailing love.",
+      "exegetical_note": "MT 6:5 [EV 6:4]. Three urgent imperatives press the appeal: lengthened Qal שׁוּבָה (‘turn back, return,’ שׁוּב H7725, pleading for Yahweh to turn from wrath back to presence), lengthened Piel חַלְּצָה (BDB חָלַץ I ‘pull out, rescue, deliver,’ H2502; distinct from חָלַץ II ‘equip for war’), and Hiphil הוֹשִׁיעֵנִי (‘save me,’ H3467). The sole ground of rescue is לְמַעַן חַסְדֶּךָ (‘for the sake of your steadfast love,’ חֶסֶד H2617; Swete LXX ἕνεκεν τοῦ ἐλέους σου)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-06-P1",
+      "is_poetry": true,
+      "analytical": "For there-is-no remembrance of you in death;\nin Sheol, who will give-thanks to you?",
+      "literary": "For death holds no memory of you;\nwho within Sheol will offer you thanks?",
+      "dynamic": "For no one remembers you in the silence of death;\nin Sheol, who can offer you thanksgiving?",
+      "exegetical_note": "MT 6:6 [EV 6:5]. First of 16 occurrences of שְׁאוֹל (‘Sheol,’ H7585; Swete LXX ἐν δὲ τῷ ᾅδῃ, ‘in Hades’) in Psalms—the shadowy underworld realm of the dead, transliterated Sheol across all three tiers rather than anachronistic ‘hell’ or reductive ‘grave.’ זִכְרֶךָ (זֵכֶר, H2143) denotes liturgical remembrance and invocation of Yahweh’s name, paired with Hiphil yiqtol יוֹדֶה (יָדָה, H3034, ‘give thanks, praise publicly’; pausal 2ms suffix לָּךְ addresses Yahweh). Within Old Testament lament theology prior to fuller resurrection revelation (cf. Ps 30:10; 88:11–13; 115:17; Isa 38:18), death cuts the worshiper off from the living sanctuary congregation, motivating the bold plea that Yahweh spare the psalmist’s life so praise may continue."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-06-P1",
+      "is_poetry": true,
+      "analytical": "I have grown-weary in my groaning;\nI make-swim every night my bed;\nwith my tears my couch I drench [dissolve].",
+      "literary": "I grow weary with incessant groaning;\nnight after night my bed swims beneath me;\nmy tears dissolve the couch where I lie.",
+      "dynamic": "I am completely exhausted from my groaning;\nall night long my weeping floods my bed,\nleaving my couch soaked with tears.",
+      "exegetical_note": "MT 6:7 [EV 6:6]. Vivid poetic hyperbole expressed in a tricolon with a Masoretic paseq in WLC. Qal qatal יָגַעְתִּי (‘I am exhausted/weary,’ H3021) pairs with אֲנָחָה (‘sighing, groaning,’ H585). Hiphil yiqtol אַשְׂחֶה from שָׂחָה (‘swim,’ H7811, 3× OT; sole Hiphil in the OT, literally ‘I make my bed swim/float’; Swete LXX λούσω, ‘I wash’) intensifies in colon 3 with rare Hiphil אַמְסֶה from מָסָה (‘melt, dissolve, liquefy/drench,’ H4529, 4× OT: Josh 14:8; Ps 6:7; 39:12; 147:18; LXX βρέξω, ‘I wet/soak’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-06-P1",
+      "is_poetry": true,
+      "analytical": "My eye has wasted-away from grief [vexation];\nit has grown-old [dim] because-of all my adversaries.",
+      "literary": "Grief wears my eye away;\nit grows old because of all my adversaries.",
+      "dynamic": "My eyes grow weak and sunken from sorrow;\nthey fail under the weight of all my enemies.",
+      "exegetical_note": "MT 6:8 [EV 6:7]. Rare Qal qatal עָשְׁשָׁה (עָשֵׁשׁ, H6244, ‘waste away, become moth-eaten/dim’) occurs only 3 times in the OT—all 3 in Psalms (6:8; 31:10, 11)—describing eyes dulled by כַּעַס (‘grief, vexation, bitter distress,’ H3708; Swete LXX ἀπὸ θυμοῦ). Parallel Qal qatal עָתְקָה (עָתַק, H6275, ‘advance in age, grow old/worn out’; LXX 1cs ἐπαλαιώθην, ‘I grew old’) traces the physical toll to hostile pressure from צוֹרְרָי (BDB צָרַר II ‘act hostilely toward, harass,’ H6887)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-06-P2",
+      "is_poetry": true,
+      "analytical": "Turn-aside from me, all workers of iniquity,\nfor YHWH has heard [the] voice of my weeping.",
+      "literary": "Step away from me, every doer of iniquity,\nfor Yahweh has heard my weeping cry.",
+      "dynamic": "Get away from me, all you who practice evil,\nfor Yahweh has heard my loud weeping.",
+      "exegetical_note": "MT 6:9 [EV 6:8]. Classic sudden mood-reversal (Stimmungsumschwung) of the Israelite lament psalm: the weeping sufferer rises in certainty that prayer has been accepted. Qal imperative סוּרוּ (‘turn aside, depart,’ סוּר H5493) dismisses כָּל־פֹּעֲלֵי אָוֶן (‘all workers of iniquity,’ echoing 5:6). Swete LXX ἀπόστητε ἀπ᾽ ἐμοῦ πάντες οἱ ἐργαζόμενοι τὴν ἀνομίαν is echoed directly in Jesus’ judicial pronouncement in Matt 7:23 (ἀποχωρεῖτε ἀπʼ ἐμοῦ, οἱ ἐργαζόμενοι τὴν ἀνομίαν) and Luke 13:27 (ἀπόστητε ἀπʼ ἐμοῦ, πάντες ἐργάται ἀδικίας)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-06-P2",
+      "is_poetry": true,
+      "analytical": "YHWH has heard my plea-for-grace;\nYHWH will accept my prayer.",
+      "literary": "Yahweh has heard my entreaty for grace;\nYahweh receives the prayer I bring.",
+      "dynamic": "Yahweh has listened to my desperate plea;\nYahweh welcomes my prayer.",
+      "exegetical_note": "MT 6:10 [EV 6:9]. Contains 2 occurrences of יְהוָה (H3068), echoing שָׁמַע יְהוָה from v. 9b in emphatic assurance. תְּחִנָּתִי (BDB תְּחִנָּה I ‘supplication for grace/favor,’ H8467, cognate with חָנֵּנִי in v. 3) pairs with תְּפִלָּתִי (‘my prayer,’ H8605) and Qal yiqtol יִקָּח (לָקַח, H3947, ‘take, receive, accept’—Swete LXX aorist προσεδέξατο, ‘he welcomed’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-06-P2",
+      "is_poetry": true,
+      "analytical": "All my enemies will be ashamed and terrified exceedingly;\nthey will turn-back; they will be ashamed in a moment.",
+      "literary": "Every foe of mine will be shamed and deeply shaken;\nthey will retreat, disgraced in a single moment.",
+      "dynamic": "All my enemies will be shamed and gripped with terror;\nin a single instant they will turn back in disgrace.",
+      "exegetical_note": "MT 6:11 [EV 6:10]. Striking poetic reversal closes the psalm: the very Niphal verb and adverb that afflicted the psalmist in vv. 3–4 (נִבְהֲלוּ / נִבְהֲלָה מְאֹד, ‘exceedingly terrified’) now recoil onto all his foes (וְיִבָּהֲלוּ מְאֹד), while יָשֻׁבוּ (‘they will turn back in defeat’) answers the plea שׁוּבָה (‘turn back, Yahweh!’) in v. 5. Twice-repeated יֵבֹשׁוּ (‘be put to shame,’ בּוֹשׁ H954) ends abruptly on adverbial accusative רָגַע (‘in a moment, instantly,’ H7281; Swete LXX διὰ τάχους, rendering the verbs as optative wishes αἰσχυνθείησαν καὶ ταραχθείησαν). WLC marks a paseq divider in this verse."
+    }
+  ]
+}

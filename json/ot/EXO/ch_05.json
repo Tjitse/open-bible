@@ -1,0 +1,230 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 5,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-05-P1",
+      "title": "First Confrontation: Bricks Without Straw",
+      "start_verse": 1,
+      "end_verse": 14
+    },
+    {
+      "id": "EXO-05-P2",
+      "title": "Israel’s Outcry and Moses’s Lament to Yahweh",
+      "start_verse": 15,
+      "end_verse": 23
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-05-P1",
+      "is_poetry": false,
+      "analytical": "And afterward Moses and Aaron went in, and they said to Pharaoh, “Thus says YHWH, [the] God of Israel: ‘Send away my people, that they may celebrate-a-pilgrim-festival to me in the wilderness.’”",
+      "literary": "Afterward Moses and Aaron went in and said to Pharaoh, “Thus says Yahweh, the God of Israel: ‘Let my people go, that they may celebrate a festival to me in the wilderness.’”",
+      "dynamic": "After this, Moses and Aaron went to Pharaoh and announced, “This is what Yahweh, the God of Israel, says: ‘Let my people go so that they may hold a festival for me in the wilderness.’”",
+      "exegetical_note": "WLC opens a paragraph break launching the first direct confrontation with Pharaoh. DIVINE-NAME AUDIT FOR EXODUS 5: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs 7× (vv. 1, 2 bis, 3, 17, 21, 22), standalone H136 (אֲדֹנָי, ‘Lord’) occurs 1× (v. 22), and H430 (אֱלֹהִים, ‘God’) occurs 4× (vv. 1, 3 bis, 8). VERIFIED QUMRAN DSS BOUNDS FOR EXODUS 5: 4QGen-Exodᵃ (4Q1, DJD XII) is strictly extant at 5:1 and 5:3–17 (lacunose at 5:2 and 5:18–23); 4QExodᵇ (4Q13, DJD XII) is strictly extant at 5:3–14 (lacunose at 5:1–2 and from 5:15 onward); 4Q11, 4Q14, and 4Q22 are wholly lacunose in ch. 5. OSHB OVERRIDES: אֱלֹהֵי (‘God of,’ H430) prints ‘rulers,’ עַמִּי (‘my people,’ H5971) prints ‘kinsman,’ and בַּמִּדְבָּר (‘in the wilderness,’ H4057a) prints homograph ‘mouth’ (H4057b). The prophetic messenger formula כֹּה־אָמַר יְהוָה (‘Thus says Yahweh,’ Qal qatal אָמַר expressing authoritative royal pronouncement; already commanded in 4:22 and echoing patriarchal diplomatic usage in Gen 32:5; 45:9) is delivered directly to Pharaoh here for the first time (compare Pharaoh’s parodic counter-formula in v. 10). Verb וְיָחֹגּוּ (‘that they may celebrate a pilgrim-festival,’ חָגַג H2287, cognate with locked glossary חַג H2282) uses the formal pilgrimage-feast root; Piel imperative שַׁלַּח (‘send away / let go,’ H7971) launches the recurring emancipation refrain of chs. 5–12. Swete LXX adds πρὸς Φαραώ after εἰσῆλθεν (singular verb with compound subject) and αὐτῷ after εἶπαν."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-05-P1",
+      "is_poetry": false,
+      "analytical": "And Pharaoh said, “Who [is] YHWH that I should listen to his voice to send away Israel? I do not know YHWH, and also Israel I will not send away.”",
+      "literary": "But Pharaoh said, “Who is Yahweh, that I should listen to his voice and let Israel go? I do not know Yahweh, nor will I let Israel go.”",
+      "dynamic": "Pharaoh replied, “Who is Yahweh, that I should obey him and let Israel go? I do not know Yahweh, and I certainly will not let Israel go.”",
+      "exegetical_note": "Pharaoh’s defiant programmatic question מִי יְהוָה (‘Who is Yahweh?’) establishes the theological axis of the entire Exodus drama: Yahweh’s signs and plagues across chs. 7–14 systematically answer this question so that Egypt, Pharaoh, and Israel ‘will know that I am Yahweh’ (7:5, 17; 8:6, 18; 9:14, 29; 10:2; 14:4, 18). Hebrew שָׁמַע בְּקוֹל (‘listen to the voice of,’ H8085 + H6963) is the standard idiom for obedient compliance (locked glossary H8085). Qal qatal לֹא יָדַעְתִּי (‘I do not know / acknowledge,’ יָדַע H3045) functions performatively in ancient Near Eastern diplomatic discourse: Pharaoh refuses to recognize Yahweh’s suzerainty or jurisdiction. Fronted object אֶת־יִשְׂרָאֵל with וְגַם (‘and moreover’) intensifies his categorical refusal (Piel yiqtol לֹא אֲשַׁלֵּחַ). SWETE LXX DIVERGENCE: Swete LXX omits the first Tetragrammaton in Pharaoh’s question (Τίς ἐστιν οὗ εἰσακούσομαι, ‘Who is he whose voice I should heed?’) while retaining τὸν κύριον in the second clause and expanding the first ‘Israel’ to τοὺς υἱοὺς Ἰσραήλ (‘the sons of Israel’). Both 4Q1 and 4Q13 are lacunose at 5:2."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-05-P1",
+      "is_poetry": false,
+      "analytical": "And they said, “[The] God of the Hebrews has met with us. Let us go, please, a journey of three days into the wilderness, and let us sacrifice to YHWH our God, lest he strike us with the pestilence or with the sword.”",
+      "literary": "Then they said, “The God of the Hebrews has met with us. Please let us go a three days’ journey into the wilderness and sacrifice to Yahweh our God, or else he may strike us with pestilence or with the sword.”",
+      "dynamic": "They answered, “The God of the Hebrews has met with us. Please let us take a three-day journey into the wilderness to offer sacrifices to Yahweh our God; otherwise he may strike us down with disease or with the sword.”",
+      "exegetical_note": "OSHB OVERRIDES: עָלֵינוּ (‘upon/with us,’ H5921) prints ‘forasmuch as,’ בַּמִּדְבָּר (‘into the wilderness,’ H4057a) prints ‘mouth,’ and אוֹ (‘or,’ H176) prints ‘desire.’ Niphal qatal נִקְרָא עָלֵינוּ (‘has met with us,’ קָרָא II H7122, echoing 3:18) denotes a sudden, unsolicited divine encounter. Twin 1cp cohortatives נֵלֲכָה נָּא (‘please let us go’) and וְנִזְבְּחָה (‘and let us sacrifice,’ זָבַח H2076) soften the royal demand of v. 1 into diplomatic appeal, warning that neglecting a deity’s summons brings lethal judgment—פֶּן־יִפְגָּעֵנוּ (‘or else he may strike/fall upon us,’ פָּגַע H6293, a verb ironic in v. 20 when the foremen ‘meet’ Moses and Aaron) בַּדֶּבֶר אוֹ בֶחָרֶב (‘with pestilence or with the sword,’ both carrying the definite article of known calamities). SWETE LXX DIVERGENCE: Swete LXX omits the Tetragrammaton before ‘our God’ (τῷ θεῷ ἡμῶν vs. MT לַיהוָה אֱלֹהֵינוּ) and renders בַּדֶּבֶר אוֹ בֶחָרֶב as θάνατος ἢ φόνος (‘death or slaughter’). Both 4QGen-Exodᵃ (4Q1) and 4QExodᵇ (4Q13) are extant at 5:3–14."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-05-P1",
+      "is_poetry": false,
+      "analytical": "And [the] king of Egypt said to them, “Why, Moses and Aaron, are you distracting [pulling away] the people from its works? Go to your burdens!”",
+      "literary": "But the king of Egypt said to them, “Moses and Aaron, why are you taking the people away from their work? Get back to your burdens!”",
+      "dynamic": "The king of Egypt replied, “Moses and Aaron, why are you distracting the people from their work? Get back to your forced labor!”",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Hiphil yiqtol תַּפְרִיעוּ (‘you distract / pull away / let loose,’ פָּרַע II H6544b, BDB ‘let go, let alone, cause to refrain’) prints the erroneous homograph gloss H6544a (‘act as leader; lead’); also הָעָם (‘the people,’ H5971) prints ‘kinsman.’ Collective singular noun הָעָם takes singular pronominal suffix in מִמַּעֲשָׂיו (literally ‘from its works,’ naturally ‘from their work’ in OLV/ODV). Notice the sharp possessive tension: Yahweh called Israel ‘my people’ (v. 1), Pharaoh dismissively calls them ‘the people’ (Swete LXX adds μου, ‘my people,’ heightening the clash!), and orders Moses and Aaron themselves back to ‘your burdens’ (סִבְלֹתֵיכֶם, H5450, the distinctive Exodus term for state corvee labor, 1:11; 2:11; 6:6–7). Both 4Q1 and 4Q13 are extant here."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-05-P1",
+      "is_poetry": false,
+      "analytical": "And Pharaoh said, “Behold [Look], numerous now [are the] people of the land, and you would cause them to cease [rest] from their burdens!”",
+      "literary": "And Pharaoh said, “Look, the people of the land are now many, and you would make them rest from their burdens!”",
+      "dynamic": "Pharaoh continued, “Look how numerous these people of the land have become—and now you want them to stop doing their labor!”",
+      "exegetical_note": "OSHB OVERRIDES: רַבִּים (‘many / numerous,’ H7227) prints ‘chief,’ and עַם (‘people,’ H5971) prints ‘kinsman.’ Hiphil qatal וְהִשְׁבַּתֶּם (‘and you make them cease / rest,’ שָׁבַת H7673, locked glossary verb of Gen 2:2–3 Sabbath cessation!) carries profound theological irony: Pharaoh’s contemptuous accusation that Moses and Aaron are making the enslaved workforce ‘keep Sabbath’ (cease from corvee burdens) directly foreshadows Israel’s liberation into Yahweh’s Sabbath rest (16:23–30; 20:8–11; Deut 5:15). Phrase עַם הָאָרֶץ (‘people of the land’) here refers contemptuously to the burgeoning Israelite labor population inside Egypt (recalling 1:9; Swete LXX omits ‘of the land’ and alters the second clause into a 1cp hortatory question/prohibition, μὴ οὖν καταπαύσωμεν αὐτούς, ‘let us not give them rest’). Both 4Q1 and 4Q13 are extant here."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-05-P1",
+      "is_poetry": false,
+      "analytical": "And Pharaoh commanded on that day the taskmasters over the people and its foremen, saying,",
+      "literary": "That very day Pharaoh commanded the taskmasters over the people and their foremen:",
+      "dynamic": "That same day Pharaoh gave orders to the slave drivers in charge of the people and to their Israelite foremen:",
+      "exegetical_note": "OSHB OVERRIDE: בָּעָם (‘over the people,’ H5971) prints ‘kinsman.’ Two distinct administrative tiers appear in Pharaoh’s forced-labor hierarchy: הַנֹּגְשִׂים (‘the taskmasters / slave drivers,’ Qal active participle of נָגַשׂ H5065 ‘press, drive, exact’; Swete LXX ἐργοδιῶκται ‘work-drivers’) were Egyptian officials appointed by the crown, whereas שֹׁטְרָיו (‘its foremen / officers / scribes,’ Qal active participle of שָׁטַר H7860, cognate with Akkadian šaṭāru ‘write,’ hence Swete LXX γραμματεῖς ‘recorders/clerks’) were Israelite sub-supervisors (confirmed in v. 14) responsible for tallying daily brick quotas—the 3ms suffix on שֹׁטְרָיו refers back to collective singular הָעָם (‘the people’). Swete LXX omits בַּיּוֹם הַהוּא (‘on that day’). Both 4Q1 and 4Q13 are extant here."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-05-P1",
+      "is_poetry": false,
+      "analytical": "“You shall no longer add to give straw to the people to make the bricks as yesterday [and] the day before; let them go themselves and gather straw for themselves.",
+      "literary": "“You shall no longer give the people straw to make bricks, as before; let them go and gather straw for themselves.",
+      "dynamic": "“You are no longer to supply the people with straw for making bricks as you did before. Make them go out and gather straw for themselves.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Qal infinitive construct לִלְבֹּן (‘to make bricks,’ denominative verb לָבַן II H3835b from לְבֵנָה ‘brick’ H3843) prints the erroneous homograph gloss H3835a (‘be white; make white’); also לָעָם (‘to the people,’ H5971) prints ‘kinsman.’ Hiphil yiqtol תֹאסִפוּן (‘you shall add/continue,’ יָסַף H3254) exhibits rare orthographic א for radical י/ו plus archaic paragogic nun (-ûn) and idiomatic auxiliary syntax (‘no longer continue to give’). Egyptian sun-dried Nile-alluvium mudbricks required chopped straw (תֶּבֶן, H8401) as fibrous binder to prevent cracking while curing. Idiom כִּתְמוֹל שִׁלְשֹׁם (literally ‘as yesterday [and] three days ago’) signifies ‘as previously / as before.’ Emphatic independent pronoun הֵם (‘they themselves’) paired with Poel weqatal וְקֹשְׁשׁוּ (‘and gather,’ H7197) shifts the labor of harvesting straw onto the brickmakers. Swete LXX shifts active תֹאסִפוּן to impersonal passive Οὐκέτι προστεθήσεται (‘it shall no longer be added’). Both 4Q1 and 4Q13 are extant here."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-05-P1",
+      "is_poetry": false,
+      "analytical": "And the fixed-measure of the bricks which they [were] making yesterday [and] the day before you shall lay upon them; you shall not diminish from it. For idle [are] they; therefore they [are] crying out, saying, ‘Let us go, let us sacrifice to our God.’",
+      "literary": "Yet the quota of bricks that they made previously you shall impose on them; you shall not reduce any of it. For they are idle; therefore they cry out, ‘Let us go and sacrifice to our God.’",
+      "dynamic": "Even so, require them to make the same quota of bricks as before, and do not reduce it at all. They are lazy—that is why they keep crying out, ‘Let us go and offer sacrifices to our God.’",
+      "exegetical_note": "OSHB OVERRIDES & PARSING NOTE: עֲלֵיהֶם (‘upon them,’ H5921) and עַל־כֵּן (‘therefore,’ H5921 + H3651) print ‘forasmuch as’; לֵאלֹהֵינוּ (‘to our God,’ H430) prints ‘rulers.’ Crucially, OSHB tags מִמֶּנּוּ (token 13) as 1cp (‘from us’), whereas Hebrew מִמֶּנּוּ is morphologically ambiguous between 1cp and 3ms and unambiguously functions as 3ms here (‘from it,’ referring ad sensum to the brick quota; compare Swete LXX οὐκ ἀφελεῖς οὐδέν, ‘you shall subtract nothing’). Rare noun מַתְכֹּנֶת (‘fixed measure / tally / quota,’ H4971, from תָּכַן ‘measure,’ cognate with תֹּכֶן in v. 18) echoes actual New Kingdom Egyptian brick-accounting papyri (such as Papyrus Anastasi III). Niphal participle נִרְפִּים (‘slack / idle / lazy,’ רָפָה H7503) captures Pharaoh’s contemptuous diagnosis. Swete LXX renders תְּמוֹל שִׁלְשֹׁם as καθ᾽ ἑκάστην ἡμέραν (‘each day’) and translates נֵלְכָה (‘let us go’) as Ἐγερθῶμεν (‘let us arise’). Both 4Q1 and 4Q13 are extant here."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-05-P1",
+      "is_poetry": false,
+      "analytical": "Let the labor be heavy upon the men, that they may work at it and not pay-regard to words of falsehood.”",
+      "literary": "Let heavier work be laid on the men, so that they keep at it and pay no attention to lying words.”",
+      "dynamic": "Make the work harder for these men so that they stay busy and pay no attention to deceptive promises.”",
+      "exegetical_note": "OSHB OVERRIDE: עַל (‘upon,’ H5921) prints ‘forasmuch as.’ Qal yiqtol/jussive תִּכְבַּד (‘let it be heavy,’ כָּבַד H3513) introduces the key thematic root of weight and heaviness: Pharaoh makes Israel’s עֲבֹדָה (‘labor / servitude,’ H5656) heavy here, just as he will repeatedly make his own heart ‘heavy’ (כָּבֵד, 7:14; 8:11, 28; 9:7, 34) before Yahweh wins ‘weighty glory’ (וְאִכָּבְדָה, 14:4, 17, 18) over him! Qal jussive וְאַל־יִשְׁעוּ (‘and let them not gaze at / pay attention to,’ שָׁעָה H8159) dismisses Yahweh’s deliverance promise as דִבְרֵי־שָׁקֶר (‘words of falsehood / lies,’ H1697 + H8267; Swete LXX λόγοις κενοῖς, ‘empty words’). Notice Swete LXX echoes the same verb μεριμνάω twice (‘let them attend to these tasks and not attend to empty words’). Both 4Q1 and 4Q13 are extant here."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-05-P1",
+      "is_poetry": false,
+      "analytical": "And the taskmasters of the people and its foremen went out, and they spoke to the people, saying, “Thus says Pharaoh: ‘I [am] not giving straw to you.",
+      "literary": "So the taskmasters over the people and their foremen went out and told them, “Thus says Pharaoh: ‘I will not give you straw.",
+      "dynamic": "So the slave drivers and the foremen went out and told the people, “This is what Pharaoh says: ‘I am no longer giving you straw.",
+      "exegetical_note": "OSHB OVERRIDE: הָעָם (‘the people,’ H5971, twice) prints ‘kinsman.’ Deliberate literary counter-strike: the taskmasters relay Pharaoh’s decree with the exact prophetic royal messenger formula כֹּה אָמַר פַּרְעֹה (‘Thus says Pharaoh’), directly parodying כֹּה־אָמַר יְהוָה (‘Thus says Yahweh’) from v. 1 and framing the Exodus as a direct clash of competing sovereigns. Negative particle + 1cs suffix with Qal active participle אֵינֶנִּי נֹתֵן (‘I am not giving / will not give’) expresses immediate, ongoing royal policy. Swete LXX replaces וַיֵּצְאוּ (‘and they went out’) with κατέσπευδον δὲ αὐτούς (‘and they kept hurrying/pressing them,’ anticipating v. 13) and adds Οὐκέτι (‘no longer’). Both 4Q1 and 4Q13 are extant here."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-05-P1",
+      "is_poetry": false,
+      "analytical": "You yourselves, go, get for yourselves straw from wherever you can find [it]; for nothing is being diminished from your labor.’”",
+      "literary": "Go yourselves and get your straw wherever you can find it, for your work will not be reduced in the least.’”",
+      "dynamic": "Go and get straw for yourselves wherever you can find it, because your required output will not be reduced by a single thing.’”",
+      "exegetical_note": "Fronted 2mp independent pronoun אַתֶּם (‘you yourselves’) followed by asyndetic twin Qal imperatives לְכוּ קְחוּ (‘go, get’) sharpens the harshness of Pharaoh’s edict. Relative clause מֵאֲשֶׁר תִּמְצָאוּ (‘from wherever you can find [it]’) leaves the location and supply entirely unprovided. Negative existential clause כִּי אֵין נִגְרָע מֵעֲבֹדַתְכֶם דָּבָר (literally ‘for there is not being diminished from your labor a thing/word,’ Niphal participle נִגְרָע from גָּרַע H1639 + locked glossary דָּבָר H1697 in its concrete sense ‘thing / item’) underscores the total inflexibility of the quota. Swete LXX uses συντάξεως (‘prescribed quota’) for מֵעֲבֹדַתְכֶם (‘from your labor’). Both 4Q1 and 4Q13 are extant here."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-05-P1",
+      "is_poetry": false,
+      "analytical": "And the people scattered throughout all [the] land of Egypt to gather stubble for the straw.",
+      "literary": "So the people scattered throughout the whole land of Egypt to gather stubble for straw.",
+      "dynamic": "So the people scattered throughout the entire land of Egypt to gather grain stubble to use as straw.",
+      "exegetical_note": "OSHB OVERRIDES: Hiphil wayyiqtol וַיָּפֶץ (‘and [the people] scattered,’ פּוּץ H6327, used intransitively here as in 1 Sam 13:8; Job 38:24) prints noun gloss ‘scatterer; disperser’; הָעָם (‘the people,’ H5971) prints ‘kinsman.’ Vivid Hebrew paronomasia: לְקֹשֵׁשׁ קַשׁ לַתֶּבֶן (lĕqōšēš qaš latteben, ‘to gather stubble for the straw’ — Poel infinitive construct of denominative קָשַׁשׁ H7197 paired with its cognate noun קַשׁ H7179 ‘stubble’). Whereas תֶּבֶן (H8401) was finely chopped threshing-floor straw supplied by royal granaries, קַשׁ was coarse leftover stalks gleaned from harvested fields, requiring far greater time and effort. Both 4Q1 and 4Q13 are extant here."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-05-P1",
+      "is_poetry": false,
+      "analytical": "And the taskmasters [were] pressing-hard, saying, “Complete your works, [the] matter of a day on its day, just as when the straw existed.”",
+      "literary": "The taskmasters pressed them: “Complete your work—each day’s quota—just as when there was straw.”",
+      "dynamic": "Meanwhile, the slave drivers kept driving them harder, shouting, “Finish your full daily quota every single day, just as you did when straw was supplied!”",
+      "exegetical_note": "Circumstantial nominal clause וְהַנֹּגְשִׂים אָצִים (‘and the taskmasters were pressing hard / urgent,’ Qal active participle of אוּץ H213) depicts relentless ongoing pressure alongside the scattered gleaning of v. 12. Piel imperative כַּלּוּ (‘complete / finish,’ כָּלָה H3615) governs מַעֲשֵׂיכֶם (‘your works’) and the crisp Hebrew distributive idiom דְּבַר־יוֹם בְּיוֹמוֹ (literally ‘the matter/quota of a day on its day,’ H1697 + H3117 bis, recurring in v. 19; 16:4; Lev 23:37). Temporal infinitive clause כַּאֲשֶׁר בִּהְיוֹת הַתֶּבֶן (literally ‘as in the being of the straw’) is paraphrased by Swete LXX as καθάπερ καὶ ὅτε τὸ ἄχυρον ἐδίδοτο ὑμῖν (‘just as also when the straw was being given to you’). Both 4Q1 and 4Q13 are extant here."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-05-P1",
+      "is_poetry": false,
+      "analytical": "And [the] foremen of [the] sons of Israel, whom [the] taskmasters of Pharaoh had set over them, were beaten, [the taskmasters] saying, “Why have you not completed your prescribed-quota to make-bricks as yesterday [and] the day before, both yesterday and today?”",
+      "literary": "And the foremen of the Israelites, whom Pharaoh’s taskmasters had set over them, were beaten and asked, “Why have you not completed all your quota of brickmaking as before, neither yesterday nor today?”",
+      "dynamic": "Pharaoh’s slave drivers beat the Israelite foremen whom they had put in charge and demanded, “Why have you failed to meet your usual quota of bricks, both yesterday and today?”",
+      "exegetical_note": "CRITICAL OSHB OVERRIDES: Qal infinitive construct לִלְבֹּן (‘to make bricks,’ denominative לָבַן II H3835b) prints homograph ‘be white’ (H3835a); עֲלֵהֶם (‘over them,’ H5921) prints ‘forasmuch as.’ Locked glossary noun חָקְכֶם (‘your prescribed quota / task,’ חֹק H2706) demonstrates the primary concrete sense of חֹק (‘something inscribed/apportioned’) before its later legal specialization as ‘statute.’ Hophal passive וַיֻּכּוּ (‘and they were beaten / struck,’ נָכָה H5221; Swete LXX ἐμαστιγώθησαν, ‘were flogged/scourged’) leaves the agents of the beating implicit, though the subsequent speech introducer לֵאמֹר clearly belongs to Pharaoh’s taskmasters (OAV supplies ‘[the taskmasters]’ for syntactic transparency). Notice the paired temporal idioms: כִּתְמוֹל שִׁלְשֹׁם (‘as previously’) followed immediately by literal גַּם־תְּמוֹל גַּם־הַיּוֹם (‘both yesterday and today’), indicating at least two days of failing to meet the impossible quota. 4QExodᵇ (4Q13) reaches its final extant verse here (lacunose from 5:15 onward); 4QGen-Exodᵃ (4Q1) continues through 5:17."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-05-P2",
+      "is_poetry": false,
+      "analytical": "And [the] foremen of [the] sons of Israel came and cried out to Pharaoh, saying, “Why do you deal thus with your servants?",
+      "literary": "Then the foremen of the Israelites came and cried out to Pharaoh, “Why do you treat your servants like this?",
+      "dynamic": "Then the Israelite foremen went to Pharaoh and protested, “Why are you treating your servants this way?",
+      "exegetical_note": "Launches Pericope 2 (vv. 15–23), tracing a poignant downward spiral of appeals: the foremen appeal first to Pharaoh (vv. 15–16), then turn in bitterness against Moses and Aaron (vv. 20–21), driving Moses to cry out directly to Yahweh (vv. 22–23). Verb וַיִּצְעֲקוּ (‘and they cried out,’ צָעַק H6817) ironically echoes Pharaoh’s mockery in v. 8 (צֹעֲקִים) and anticipates Israel’s cry to Yahweh at the Sea (14:10; compare 2:23; 3:7). Notice their deferential courtly self-designation לַעֲבָדֶיךָ (‘your servants,’ locked glossary עֶבֶד H5650), still hoping Pharaoh himself is unaware of the taskmasters’ cruelty. 4QGen-Exodᵃ (4Q1) is extant at 5:15–17 (4Q13 is lacunose from 5:15 onward)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-05-P2",
+      "is_poetry": false,
+      "analytical": "Straw is not being given to your servants, yet ‘Bricks!’ they [are] saying to us, ‘Make [them]!’ And behold [look], your servants [are] being beaten, yet [the] fault [is of] your own people.”",
+      "literary": "No straw is given to your servants, yet they say to us, ‘Make bricks!’ And look, your servants are being beaten, yet the fault lies with your own people.”",
+      "dynamic": "Your servants are given no straw, yet they keep telling us, ‘Make bricks!’ Your servants are being beaten, even though it is your own people who are at fault.”",
+      "exegetical_note": "OSHB OVERRIDE: עַמֶּךָ (‘your people,’ H5971) prints ‘kinsman.’ Fronted object וּלְבֵנִים (‘and bricks!’) before participle אֹמְרִים לָנוּ עֲשׂוּ (‘they keep saying to us, Make!’) captures the foremen’s breathless exasperation; Hophal passive participle מֻכִּים (‘being beaten,’ נָכָה H5221) emphasizes ongoing physical abuse. GRAMMATICAL CRUX ON וְחָטָאת עַמֶּךָ: The final clause is notoriously terse and syntactically ambiguous. In MT vocalization, וְחָטָאת (חָטָא H2398) can be analyzed either as (a) an archaic 3fs qatal (agreeing with עַם treated as feminine collective, ‘and your own people are at fault / have done wrong,’ or equivalent to noun חַטָּאת ‘and the fault is your people’s,’ followed in OAV/OLV/ODV), or (b) defective 2ms weqatal (tagged by OSHB as HVqq2ms), ‘and you wrong your own people.’ SWETE LXX DIVERGENCE: Swete LXX adopts the second analysis with a shift in aspect—ἀδικήσεις οὖν τὸν λαόν σου (‘so you will wrong / are wronging your own people’). 4QGen-Exodᵃ (4Q1) is extant here."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-05-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “Idle [are] you, idle! Therefore you [are] saying, ‘Let us go, let us sacrifice to YHWH.’",
+      "literary": "But he said, “You are idle, you are idle! That is why you say, ‘Let us go and sacrifice to Yahweh.’",
+      "dynamic": "Pharaoh snapped back, “Lazy! You are completely lazy! That is the only reason you keep saying, ‘Let us go and offer sacrifices to Yahweh.’",
+      "exegetical_note": "OSHB OVERRIDE: עַל־כֵּן (‘therefore,’ H5921 + H3651) prints ‘forasmuch as.’ Emphatic framing reduplication נִרְפִּים אַתֶּם נִרְפִּים (‘Idle are you, idle!’ — Niphal participle of רָפָה H7503 echoing v. 8) shatters the foremen’s naive hope that Pharaoh would restrain his taskmasters. SWETE LXX DIVERGENCE: Whereas MT explicitly places the Tetragrammaton לַיהוָה (‘to Yahweh,’ H3068 #5 in ch. 5) on Pharaoh’s mocking lips, Swete LXX substitutes τῷ θεῷ ἡμῶν (‘to our God,’ harmonizing with v. 8). 4QGen-Exodᵃ (4Q1) reaches its final extant verse in ch. 5 here (lacunose at 5:18–23)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-05-P2",
+      "is_poetry": false,
+      "analytical": "And now, go, work! And straw will not be given to you, yet [the] fixed-tally of bricks you shall deliver.”",
+      "literary": "Go now and work! No straw will be given to you, yet you shall deliver the full tally of bricks.”",
+      "dynamic": "Now get back to work! No straw will be given to you, yet you must still deliver your full quota of bricks.”",
+      "exegetical_note": "Asyndetic imperatives לְכוּ עִבְדוּ (‘go, work / serve!’ — עָבַד H5647) crystallize the core lexical battleground of Exodus: Pharaoh insists Israel ‘serve’ him at the brickpits, whereas Yahweh commands Pharaoh to release Israel to ‘serve/worship’ (עָבַד) Yahweh in the wilderness (3:12; 4:23; 7:16). Rare noun תֹכֶן (‘fixed measurement / tally,’ H8506, only here and Ezek 45:11; cognate with מַתְכֹּנֶת in v. 8) stands fronted before Qal yiqtol תִּתֵּנּוּ (‘you shall give/deliver,’ נָתַן H5414), contrasting directly with Niphal passive לֹא־יִנָּתֵן (‘will not be given’) of the straw. No Qumran scroll is extant at 5:18–23."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-05-P2",
+      "is_poetry": false,
+      "analytical": "And [the] foremen of [the] sons of Israel saw themselves in evil [trouble] at [his] saying, “You shall not diminish from your bricks [the] matter of a day on its day.”",
+      "literary": "The foremen of the Israelites saw that they were in dire trouble when they were told, “You shall not reduce your daily quota of bricks.”",
+      "dynamic": "The Israelite foremen realized they were in terrible trouble when they were told, “You must not cut back on your daily quota of bricks.”",
+      "exegetical_note": "Direct-object pronoun אֹתָם functions reflexively here (‘saw themselves,’ mirrored by Swete LXX ἑαυτούς), paired with locked glossary adjective/noun בְּרָע (‘in evil / trouble / distress,’ רַע H7451 — setting up Moses’s complaint with the verbal root רָעַע in vv. 22–23). Infinitive לֵאמֹר (‘at [his] saying / when it was said’) introduces the crushing summary of Pharaoh’s refusal, repeating the daily-quota idiom דְּבַר־יוֹם בְּיוֹמוֹ from v. 13. Swete LXX renders לֵאמֹר with nominative plural participle λέγοντες (implying the foremen repeated the harsh sentence to themselves or the people)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-05-P2",
+      "is_poetry": false,
+      "analytical": "And they met Moses and Aaron standing to meet them as they came out from Pharaoh,",
+      "literary": "They met Moses and Aaron, who were waiting for them as they came out from Pharaoh,",
+      "dynamic": "As they left Pharaoh’s presence, they came upon Moses and Aaron, who were waiting to meet them.",
+      "exegetical_note": "Sharp narrative irony: Qal wayyiqtol וַיִּפְגְּעוּ (‘and they met / confronted,’ פָּגַע H6293) is the exact verb Moses and Aaron used in v. 3 for Yahweh potentially ‘striking’ Israel (פֶּן־יִפְגָּעֵנוּ), now turned into a hostile encounter as the beaten foremen walk out of Pharaoh’s court. Niphal participle נִצָּבִים (‘stationed / standing / waiting,’ נָצַב H5324) + infinitive לִקְרָאתָם (‘to meet them,’ H7125) shows Moses and Aaron anxiously awaiting news outside the palace (Swete LXX alters ‘standing’ to ἐρχομένοις ‘coming’). Compound preposition מֵאֵת (‘from the presence of,’ H4480 + H854) marks departure from a royal audience."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-05-P2",
+      "is_poetry": false,
+      "analytical": "and they said to them, “May YHWH look upon you and judge, because you have made our scent stink in [the] eyes of Pharaoh and in [the] eyes of his servants, to put a sword in their hand to kill us!”",
+      "literary": "and they said to them, “May Yahweh look on you and judge, because you have made us stink in the eyes of Pharaoh and his officials, and have put a sword in their hand to kill us!”",
+      "dynamic": "They said to them, “May Yahweh look at what you have done and judge you! You have made us offensive to Pharaoh and his officials, and you have put a sword in their hands to kill us!”",
+      "exegetical_note": "CRITICAL OSHB OVERRIDES: עֲלֵיכֶם (‘upon you,’ H5921) prints ‘forasmuch as,’ and בְּעֵינֵי (‘in the eyes of,’ H5869a, twice) prints homograph H5869b (‘spring; partridge-spring’)! Twin jussive verbs יֵרֶא ... וְיִשְׁפֹּט (‘May Yahweh look ... and judge,’ רָאָה H7200 + שָׁפַט H8199) invoke Yahweh as covenant arbiter against his own messengers—an ironic reversal of 4:31 where Israel bowed in worship because Yahweh had ‘seen’ their affliction. Vivid olfactory idiom הִבְאַשְׁתֶּם אֶת־רֵיחֵנוּ (literally ‘you have made our scent stink,’ Hiphil of בָּאַשׁ H887 + רֵיחַ H7381; note רֵיחַ here means bodily/reputational odor, completely distinct from the sacrificial ‘soothing aroma’ רֵיחַ נִיחֹחַ) closely parallels Jacob’s rebuke of Simeon and Levi in Gen 34:30. Notice עֲבָדָיו (‘his servants / court officials,’ locked glossary H5650) refers to Pharaoh’s royal counselors (distinct from Israel’s ‘servants’ in vv. 15–16), and חֶרֶב (‘sword,’ H2719) grimly echoes the warning of Yahweh’s sword in v. 3—the foremen feel Pharaoh’s sword is far closer! SWETE LXX DIVERGENCE: Swete LXX substitutes ὁ θεός (‘God’) for MT יְהוָה (H3068 #6 in ch. 5) and singular pronoun αὐτοῦ in plural τὰς χεῖρας αὐτοῦ (‘his hands’) for MT בְּיָדָם (‘their hand’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-05-P2",
+      "is_poetry": false,
+      "analytical": "And Moses returned to YHWH and said, “Lord, why have you brought-evil upon this people? Why [is] this [that] you sent me?",
+      "literary": "Then Moses returned to Yahweh and said, “Lord, why have you brought trouble on this people? Why did you ever send me?",
+      "dynamic": "So Moses turned back to Yahweh and prayed, “Lord, why have you brought such hardship on this people? Why did you ever send me?",
+      "exegetical_note": "DIVINE-NAME LOCK: Combines the Tetragrammaton יְהוָה (H3068 #7 in ch. 5, ‘YHWH’ / ‘Yahweh’) in the narrative frame with standalone reverential title אֲדֹנָי (H136, strictly ‘Lord’ across all three tiers — one of only four occurrences in Exodus 1–15 alongside 4:10, 13; 15:17). OSHB OVERRIDE: לָעָם (‘upon the people,’ H5971) prints ‘kinsman.’ Moses’s raw, bold lament opens the biblical tradition of prophetic complaint (compare Num 11:11; Jer 20:7): Hiphil qatal הֲרֵעֹתָה (‘you have brought evil / done harm,’ רָעַע H7489, echoed by 3ms הֵרַע of Pharaoh in v. 23 and linked to בְּרָע in v. 19) directly holds Yahweh accountable for the worsening crisis. Demonstrative enclitic in לָמָּה זֶּה (‘why on earth / why ever’) sharpens Moses’s bewilderment. SWETE LXX DIVERGENCE: Swete LXX renders standalone אֲדֹנָי as Δέομαι, Κύριε (‘I implore you, Lord,’ adding the petitionary verb Δέομαι as in 4:10, 13)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EXO-05-P2",
+      "is_poetry": false,
+      "analytical": "For since I came to Pharaoh to speak in your name, he has brought-evil upon this people; and delivering you have not delivered your people.”",
+      "literary": "For ever since I came to Pharaoh to speak in your name, he has done harm to this people, and you have not delivered your people at all.”",
+      "dynamic": "Ever since I went to Pharaoh to speak in your name, he has treated this people worse than ever, and you have done nothing at all to rescue your people.”",
+      "exegetical_note": "CRITICAL OSHB OVERRIDES: Both infinitive absolute וְהַצֵּל and finite Hiphil qatal הִצַּלְתָּ (‘delivering you have not delivered,’ נָצַל H5337) print the Piel homonym gloss ‘strip; plunder’ — in Exodus, Hiphil נָצַל ALWAYS means ‘deliver / rescue’ (2:19; 3:8; 5:23; 6:6; 12:27), intentionally contrasting with Piel ‘plunder/despoil’ (3:22; 12:36)! Also לָעָם and עַמֶּךָ (‘people,’ H5971) print ‘kinsman.’ Hebrew infinitive absolute + negation + cognate finite verb (וְהַצֵּל לֹא־הִצַּלְתָּ, CHARTER §5.3.3) delivers emphatic total negation (‘you have not delivered at all!’), throwing Yahweh’s own burning-bush promise (וָאֵרֵד לְהַצִּילוֹ, ‘I have come down to deliver them,’ 3:8) right back to him—and preparing Yahweh’s thunderous reply ‘I will deliver you’ (וְהִצַּלְתִּי אֶתְכֶם) in 6:6. Notice the pointed shift from ‘this people’ (הָעָם הַזֶּה) to ‘your people’ (עַמֶּךָ), reminding Yahweh of his covenant ownership."
+    }
+  ]
+}

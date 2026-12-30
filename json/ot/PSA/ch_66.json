@@ -1,0 +1,209 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 66,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-66-P1",
+      "title": "Universal Summons to Praise God’s Awesome Redemptive Acts",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "PSA-66-P2",
+      "title": "Refining Trial Through Fire and Water Into Abundance",
+      "start_verse": 8,
+      "end_verse": 12
+    },
+    {
+      "id": "PSA-66-P3",
+      "title": "Vows Fulfilled and Personal Testimony to Answered Prayer",
+      "start_verse": 13,
+      "end_verse": 20
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-66-P1",
+      "is_poetry": true,
+      "analytical": "For the director [choirmaster]. A song, a psalm [melody].\nShout-for-joy to God, all the earth!",
+      "literary": "For the choirmaster. A song, a psalm.\nShout joyfully to God, all the earth!",
+      "dynamic": "For the choir director. A song, a psalm.\nRaise a joyful shout to God, all the earth!",
+      "exegetical_note": "Masoretic paragraph start; Category B inline-heading poetic verse (MT 66:1–20 = EV 66:1–20 1:1, with English versions setting the brief rubric above v. 1; Swete 65:1–20 aligns 1:1 with MT). Swete 65:1 reads Εἰς τὸ τέλος· ᾠδὴ ψαλμοῦ ἀναστάσεως. Ἀλαλάξατε τῷ θεῷ, πᾶσα ἡ γῆ, adding a liturgical note ἀναστάσεως (‘of the resurrection’) absent from MT. Book II Elohistic psalm without author attribution: 8 occurrences of אֱלֹהִים, 1 of אֲדֹנָי (v. 18), and 0 of יְהוָה. Hiphil imperative הָרִיעוּ (רוּעַ ‘raise a joyful/triumphant shout,’ H7321) summons the whole globe into worship."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-66-P1",
+      "is_poetry": true,
+      "analytical": "Sing-praise [of the] glory of his name;\nrender glory [to] his praise!",
+      "literary": "Sing the glory of his name;\nmake his praise resound with glory!",
+      "dynamic": "Sing out the glory of his name;\nfill his praise with radiant honor!",
+      "exegetical_note": "MT 66:2 = EV 66:2; Swete 65:2 (ψάλατε δὴ τῷ ὀνόματι αὐτοῦ, δότε δόξαν αἰνέσει αὐτοῦ·). Pairs Piel זַמְּרוּ (זָמַר ‘make melody, sing praise,’ H2167) with double כָּבוֹד (‘glory, honor,’ H3519): שִׂימוּ כָבוֹד תְּהִלָּתוֹ literally commands worshipers to ‘make his praise glorious’ or ‘ascribe glory to his praise.’"
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-66-P1",
+      "is_poetry": true,
+      "analytical": "Say to God, “How awesome [are] your deeds!\nThrough [the] abundance of your strength your enemies cringe before you.",
+      "literary": "Say to God, “How awesome are your deeds!\nSo great is your power that your enemies cringe before you.",
+      "dynamic": "Say to God, “How awe-inspiring are your works!\nYour power is so immense that your enemies cower before you.",
+      "exegetical_note": "MT 66:3 = EV 66:3; Swete 65:3 (εἴπατε τῷ θεῷ Ὡς φοβερὰ τὰ ἔργα σου· ἐν τῷ πλήθει τῆς δυνάμεώς σου ψεύσονταί σε οἱ ἐχθροί σου·). Opens a two-verse direct hymn to God continuing through v. 4. Singular Niphal participle נוֹרָא (‘awesome,’ יָרֵא H3372) stands distributively before plural מַעֲשֶׂיךָ (‘your deeds,’ H4639). Piel יְכַחֲשׁוּ (כָּחַשׁ ‘cringe, feign submission,’ H3584; cf. Ps 18:45; Deut 33:29; Swete literalistically renders ψεύσονταί σε ‘shall lie to you’) depicts defeated foes offering reluctant homage."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-66-P1",
+      "is_poetry": true,
+      "analytical": "All the earth bows-down to you and sings-praise to you;\nthey sing-praise [to] your name.”\nSelah",
+      "literary": "All the earth bows in worship to you and raises song to you;\nthey chant praises to your name.”\nSelah",
+      "dynamic": "Everyone on earth bows down to worship you;\nthey sing praises to you and celebrate your name.”\nSelah",
+      "exegetical_note": "MT 66:4 = EV 66:4; Swete 65:4 (πᾶσα ἡ γῆ προσκυνησάτωσάν σοι καὶ ψαλάτωσάν σοι, ψαλάτωσαν τῷ ὀνόματί σου. διάψαλμα.). WLC marks a paseq after הָאָרֶץ. Closes the direct acclamation begun in v. 3. Collective כָּל־הָאָרֶץ (‘all the earth’) takes plural verbs יִשְׁתַּחֲווּ (Hishtaphel שָׁחָה ‘bow down in worship,’ H7812) and doubled Piel זָמַר (‘sing praise,’ H2167). Morphology note: pausal לָךְ (‘to you’) carries the pausal 2ms suffix -āk addressing masculine God (tagged Sp2fs in automated OSHB parsers, yet unambiguously 2ms, matching 2ms לְךָ and שִׁמְךָ). First of three occurrences of סֶלָה (H5542; Swete διάψαλμα) in Psalm 66."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-66-P1",
+      "is_poetry": true,
+      "analytical": "Come and see [the] works of God—\nawesome of deed toward [the] sons of humankind!",
+      "literary": "Come and behold the works of God—\nawe-inspiring in his acts among all humanity!",
+      "dynamic": "Come and witness the mighty works of God—\nhow awe-inspiring are his deeds among humanity!",
+      "exegetical_note": "MT 66:5 = EV 66:5; Swete 65:5 (δεῦτε, τέκνα, καὶ ἴδετε τὰ ἔργα τοῦ θεοῦ, φοβερὸς ἐν βουλαῖς ὑπὲρ τοὺς υἱοὺς τῶν ἀνθρώπων.). Invites the nations (echoing Ps 46:9) to behold God’s historic מִפְעֲלוֹת (‘mighty works,’ H4659; note Swete inserts τέκνα ‘children’ as in Ps 34:12). Construct נוֹרָא עֲלִילָה (‘awesome in deed/action,’ H3372 + H5949) introduces the twin Exodus-Conquest water miracles of v. 6."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-66-P1",
+      "is_poetry": true,
+      "analytical": "He turned [the] sea into dry-land;\nthrough the river they passed-over on foot;\nthere let us rejoice in him!",
+      "literary": "He turned the sea into dry ground;\nthrough the river they crossed on foot;\nthere let us rejoice in him!",
+      "dynamic": "He turned the sea into dry ground,\nand our ancestors walked straight through the river on foot—\nthere let us rejoice in him!",
+      "exegetical_note": "MT 66:6 = EV 66:6; Swete 65:6 (ὁ μεταστρέφων τὴν θάλασσαν εἰς ξηράν, ἐν ποταμῷ διελεύσονται ποδί· ἐκεῖ εὐφρανθησόμεθα ἐπ᾽ αὐτῷ,). WLC marks a paseq after יָם. Compresses Israel’s two founding water crossings into a single poetic memory: the Sea of Reeds (יָם לְיַבָּשָׁה, Exod 14:21–22) and the Jordan River (בַּנָּהָר יַעַבְרוּ בְרָגֶל, Josh 3:14–17; cf. Ps 114:3). Cohortative שָׁם נִשְׂמְחָה־בּוֹ (‘there let us rejoice in him!’) pulls later worshipers liturgically back into the formative moment of redemption."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-66-P1",
+      "is_poetry": true,
+      "analytical": "Ruling by his might forever,\nhis eyes upon the nations keep-watch;\nthe rebellious—let them not rise-up [exalt-themselves] for themselves.\nSelah",
+      "literary": "He reigns forever in his power;\nhis eyes stand guard over every nation;\nlet no stubborn rebels lift themselves in pride.\nSelah",
+      "dynamic": "He rules forever by his mighty power,\nand his eyes keep watch over all the nations;\nlet no rebels dare exalt themselves against him.\nSelah",
+      "exegetical_note": "MT 66:7 = EV 66:7; Swete 65:7 (τῷ δεσπόζοντι ἐν τῇ δυναστίᾳ τοῦ αἰῶνος αὐτοῦ. οἱ ὀφθαλμοὶ αὐτοῦ ἐπὶ τὰ ἔθνη ἐπιβλέπουσιν, οἱ παραπικραίνοντες μὴ ὑψούσθωσαν ἐν ἑαυτοῖς. διάψαλμα.). WLC marks two paseqs (after בִּגְבוּרָתוֹ and after הַסּוֹרְרִים). Masoretic Ketiv/Qere: Ketiv reads Hiphil ירימו (‘exalt [themselves]’), whereas Qere reads Qal jussive יָרוּמוּ (רוּם ‘rise up, exalt themselves,’ H7311; followed across all primary tiers and matching Swete μὴ ὑψούσθωσαν). Ethical dative לָמוֹ intensifies the warning against הַסּוֹרְרִים (‘the stubborn/rebellious,’ סָרַר H5637). Second סֶלָה (H5542; Swete διάψαλμα) in Psalm 66."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-66-P2",
+      "is_poetry": true,
+      "analytical": "Bless, [O] peoples, our God,\nand cause-to-be-heard [the] sound of his praise—",
+      "literary": "Bless our God, O peoples,\nand let the sound of his praise resound—",
+      "dynamic": "Praise our God, all you peoples!\nLet the sound of his praise ring out loudly—",
+      "exegetical_note": "MT 66:8 = EV 66:8; Swete 65:8 (εὐλογεῖτε, ἔθνη, τὸν θεὸν ἡμῶν, καὶ ἀκουτίσασθε τὴν φωνὴν τῆς αἰνέσεως αὐτοῦ,). WLC marks a paseq after עַמִּים. Opens the psalm’s second movement—a communal thanksgiving for national survival—by summoning all עַמִּים (‘peoples,’ H5971) to sound forth the קוֹל תְּהִלָּתוֹ (‘voice/sound of his praise,’ Hiphil הַשְׁמִיעוּ ‘make heard,’ H8085)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-66-P2",
+      "is_poetry": true,
+      "analytical": "the one-setting our soul [life] among the living,\nand [who] has not given our foot to slipping.",
+      "literary": "who preserves our very life among the living\nand keeps our feet from giving way.",
+      "dynamic": "for he has preserved our lives among the living\nand kept our feet from slipping.",
+      "exegetical_note": "MT 66:9 = EV 66:9; Swete 65:9 (τοῦ θεμένου τὴν ψυχήν μου εἰς ζωήν, καὶ μὴ δόντος εἰς σάλον τοὺς πόδας μου.). Articular participle הַשָּׂם (שׂוּם ‘set, place,’ H7760) + נַפְשֵׁנוּ בַּחַיִּים (‘our life in life / among the living’; note Swete shifts to 1cs μου) pairs with the stability idiom לֹא־נָתַן לַמּוֹט רַגְלֵנוּ (מוֹט ‘slipping, tottering,’ H4132; cf. Ps 55:23; 121:3)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-66-P2",
+      "is_poetry": true,
+      "analytical": "For you have tested us, God;\nyou have refined us like [the] refining of silver.",
+      "literary": "You have indeed put us to the proof, O God;\nyou have purged us as refiners purify silver.",
+      "dynamic": "Indeed, God, you put us to the test;\nyou refined us in the furnace just as silver is purified.",
+      "exegetical_note": "MT 66:10 = EV 66:10; Swete 65:10 (ὅτι ἐδοκίμασας ἡμᾶς, ὁ θεός, καὶ ἐπύρωσας ἡμᾶς ὡς πυροῦται τὸ ἀργύριον.). Uses metallurgical smelting verbs בָּחַן (‘assay, test,’ H974) and doubled צָרַף (‘smelt, refine,’ H6884; cf. Isa 48:10; Zech 13:9; Mal 3:3) to interpret national hardship not as abandonment but as purifying discipline."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-66-P2",
+      "is_poetry": true,
+      "analytical": "You brought us into the hunting-net;\nyou laid a crushing-burden upon our loins.",
+      "literary": "You drew us into the hunter’s net;\nyou set a crushing weight upon our loins.",
+      "dynamic": "You led us into a hunter’s net\nand placed a crushing burden upon our backs.",
+      "exegetical_note": "MT 66:11 = EV 66:11; Swete 65:11 (εἰσήγαγες ἡμᾶς εἰς τὴν παγίδα, ἔθου θλίψεις ἐνώπιον ἡμῶν,). Noun מְצוּדָה here is BDB מְצוּדָה I (‘net, hunting trap,’ H4686; Swete παγίδα; distinct from מְצוּדָה II ‘stronghold’). Biblical hapax מוּעָקָה (H4157, BDB ‘compression, crushing distress’) pressed upon מָתְנֵינוּ (‘our loins/backs,’ H4975) evokes bound captives carrying heavy loads."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-66-P2",
+      "is_poetry": true,
+      "analytical": "You caused mortals to ride over our head;\nwe went through the fire and through the water,\nyet you brought us out to overflowing-abundance.",
+      "literary": "You let mortals ride over our heads;\nwe passed through fire and through water,\nyet you brought us out into a place of abundance.",
+      "dynamic": "You let ruthless riders trample right over our heads;\nwe passed through scorching fire and deep floodwaters,\nyet you brought us out into rich, overflowing relief.",
+      "exegetical_note": "MT 66:12 = EV 66:12; Swete 65:12 (ἐπεβίβασας ἀνθρώπους ἐπὶ τὰς κεφαλὰς ἡμῶν· διήλθομεν διὰ πυρὸς καὶ ὕδατος, καὶ ἐξήγαγες ἡμᾶς εἰς ἀναψυχήν.). Hiphil הִרְכַּבְתָּ (רָכַב ‘cause to ride,’ H7392) evokes conquering charioteers riding over prostrate foes (cf. Isa 51:23). Elemental merism בָאֵשׁ וּבַמַּיִם (‘through fire and through water,’ cf. Isa 43:2) encompasses extreme peril, dramatically resolved by Hiphil וַתּוֹצִיאֵנוּ (‘and you brought us out,’ exodus verb יָצָא H3318) into לָרְוָיָה (‘saturation, overflowing abundance/refreshment,’ H7310; only here and Ps 23:5 כּוֹסִי רְוָיָה)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-66-P3",
+      "is_poetry": true,
+      "analytical": "I will enter your house with burnt-offerings;\nI will fulfill to you my vows,",
+      "literary": "I will come into your house with burnt offerings;\nI will pay to you my vows,",
+      "dynamic": "I will enter your temple bringing burnt offerings\nand fulfill every vow I made to you—",
+      "exegetical_note": "MT 66:13 = EV 66:13; Swete 65:13 (εἰσελεύσομαι εἰς τὸν οἶκόν σου ἐν ὁλοκαυτώμασιν, ἀποδώσω σοι τὰς εὐχάς μου,). Shifts seamlessly from communal ‘we’ (vv. 8–12) to individual ‘I’ (vv. 13–20), as the worship leader or king steps forward in the temple to fulfill thanksgiving vows (אֲשַׁלֵּם לְךָ נְדָרָי, שָׁלַם H7999 + נֶדֶר H5088; cf. Ps 50:14; 61:9; 116:14)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-66-P3",
+      "is_poetry": true,
+      "analytical": "which my lips parted [uttered],\nand my mouth spoke in [the] distress to me.",
+      "literary": "which my lips uttered\nand my mouth promised when I was in distress.",
+      "dynamic": "the solemn promises my lips spoke\nand my mouth pledged when I was in deep trouble.",
+      "exegetical_note": "MT 66:14 = EV 66:14; Swete 65:14 (ἃς διέστειλεν τὰ χείλη μου καὶ ἐλάλησεν τὸ στόμα μου ἐν τῇ θλίψει μου·). Concrete verb פָּצוּ (פָּצָה ‘part/open’ the lips to utter a vow, H6475; cf. Judg 11:35–36) connects with בַּצַּר־לִי (BDB צַר II ‘in my distress/strait,’ H6862—never automated homograph ‘pebble; flint’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-66-P3",
+      "is_poetry": true,
+      "analytical": "Burnt-offerings of fatlings I will offer-up to you, with [the] sacrificial-smoke of rams;\nI will prepare [make] cattle [bulls] with male-goats.\nSelah",
+      "literary": "Burnt offerings of fatlings I will offer up to you, with the rising smoke of rams;\nI will make an offering of bulls and male goats.\nSelah",
+      "dynamic": "I will bring you burnt offerings of my finest fattened animals, along with the fragrant smoke of rams;\nI will present bulls and male goats on your altar.\nSelah",
+      "exegetical_note": "MT 66:15 = EV 66:15; Swete 65:15 (ὁλοκαυτώματα μεμυαλωμένα ἀνοίσω σοι μετὰ θυμιάματος καὶ κριῶν, ποιήσω σοι βόας μετὰ χιμάρων. διάψαλμα.). Rare noun מֵחִים (‘fatlings, marrow-rich animals,’ H4220; Swete μεμυαλωμένα) pairs with קְטֹרֶת אֵילִים (‘fragrant smoke of rams,’ H7004 + H352 ‘rams’—never automated gloss ‘leader; chief’). Morphology note: pausal לָּךְ (‘to you’) carries the pausal 2ms suffix -āk addressing masculine God (tagged Sp2fs in automated OSHB parsers, yet unambiguously 2ms, matching 2ms בֵיתְךָ and לְךָ in v. 13). Third and final סֶלָה (H5542; Swete διάψαλμα) in Psalm 66."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-66-P3",
+      "is_poetry": true,
+      "analytical": "Come, listen, and I will recount, all [who] fear God,\nwhat he has done for my soul.",
+      "literary": "Draw near and hear, all you who fear God,\nand let me recount what he has accomplished for my soul.",
+      "dynamic": "Step closer and listen, everyone who honors God,\nand let me share the great things he did for me.",
+      "exegetical_note": "MT 66:16 = EV 66:16; Swete 65:16 (δεῦτε ἀκούσατε καὶ διηγήσομαι, πάντες οἱ φοβούμενοι τὸν κύριον, ὅσα ἐποίησεν τῇ ψυχῇ μου.). Echoes the summons of v. 5 (לְכוּ וּרְאוּ → לְכוּ־שִׁמְעוּ) as the psalmist addresses כָּל־יִרְאֵי אֱלֹהִים (‘all who fear God,’ H3373; note Swete shifts to τὸν κύριον) with cohortative וַאֲסַפְּרָה (‘and let me recount,’ סָפַר H5608)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-66-P3",
+      "is_poetry": true,
+      "analytical": "To him [with] my mouth I cried,\nand high-praise [was] beneath my tongue.",
+      "literary": "I cried aloud to him with my mouth,\nand high praise was ready on my tongue.",
+      "dynamic": "I cried out to him with my mouth,\nand songs of high praise were ready on my tongue.",
+      "exegetical_note": "MT 66:17 = EV 66:17; Swete 65:17 (πρὸς αὐτὸν τῷ στόματί μου ἐκέκραξα, καὶ ὕψωσα ὑπὸ τὴν γλῶσσάν μου.). Adverbial accusative פִּי (‘with my mouth’) accompanies קָרָאתִי (‘I cried’), while rare noun רוֹמָם (‘extolling, high praise,’ H7318; Swete renders verbally ὕψωσα ‘I exalted’) rests תַּחַת לְשׁוֹנִי (‘beneath my tongue’—Hebrew idiom for words held poised inside the mouth, cf. Ps 10:7; Song 4:11)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-66-P3",
+      "is_poetry": true,
+      "analytical": "Iniquity if I had regarded [seen] in my heart,\n[the] Lord would not listen;",
+      "literary": "Had I harbored wrongdoing in my heart,\nthe Lord would have refused to hear;",
+      "dynamic": "If I had harbored wicked intent in my heart,\nthe Lord would not have listened to me;",
+      "exegetical_note": "MT 66:18 = EV 66:18; Swete 65:18 (ἀδικίαν εἰ ἐθεώρουν ἐν καρδίᾳ, μὴ εἰσακουσάτω Κύριος.). WLC marks a paseq after יִשְׁמַע. Fronts אָוֶן (‘iniquity, deceitful mischief,’ H205) for strong emphasis: Qal רָאִיתִי בְלִבִּי (‘if I had looked favorably upon / cherished in my heart,’ רָאָה H7200) states a foundational Israelite principle of moral integrity in prayer (cf. Prov 15:29; Isa 1:15; John 9:31). Sole occurrence of divine title אֲדֹנָי (‘Lord,’ H136) in Psalm 66."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PSA-66-P3",
+      "is_poetry": true,
+      "analytical": "truly God has heard;\nhe has attended to [the] voice of my prayer!",
+      "literary": "Yet surely God has heard me;\nhe bent his ear to the cry of my prayer!",
+      "dynamic": "but God certainly did listen!\nHe paid close attention to the voice of my prayer!",
+      "exegetical_note": "MT 66:19 = EV 66:19; Swete 65:19 (διὰ τοῦτο εἰσήκουσέν μου ὁ θεός, προσέσχεν τῇ φωνῇ τῆς προσευχῆς μου.). Asseverative adversative אָכֵן (‘surely, truly, but indeed,’ H403; cf. Isa 49:4) introduces the joyful vindication: God both heard (שָׁמַע, H8085) and leaned in attentively (Hiphil הִקְשִׁיב, קָשַׁב H7181)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PSA-66-P3",
+      "is_poetry": true,
+      "analytical": "Blessed [be] God, who has not turned-aside my prayer\nnor his steadfast-love from with me!",
+      "literary": "Praise be to God, who has not turned my prayer aside\nnor drawn his covenant love away from me!",
+      "dynamic": "Praise be to God, who did not turn away my prayer\nor hold back his unfailing love from me!",
+      "exegetical_note": "MT 66:20 = EV 66:20; Swete 65:20 (εὐλογητὸς ὁ θεὸς ὃς οὐκ ἀπέστησεν τὴν προσευχήν μου καὶ τὸ ἔλεος αὐτοῦ ἀπ᾽ ἐμοῦ.). Seals the thanksgiving with a classic berakah (בָּרוּךְ אֱלֹהִים) joining two objects under one Hiphil verb לֹא־הֵסִיר (סוּר ‘remove, turn aside,’ H5493): neither the petitioner’s prayer (תְּפִלָּתִי, H8605) nor God’s covenantal חֶסֶד (‘steadfast love,’ H2617) was severed."
+    }
+  ]
+}

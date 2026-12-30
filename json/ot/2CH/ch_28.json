@@ -1,0 +1,272 @@
+{
+  "book_code": "2CH",
+  "book_name": "2 Chronicles",
+  "chapter": 28,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2CH-28-P1",
+      "title": "Ahaz’s Apostasy and Defeat by Aram and Israel",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "2CH-28-P2",
+      "title": "The Prophet Oded and the Release of the Judean Captives",
+      "start_verse": 9,
+      "end_verse": 15
+    },
+    {
+      "id": "2CH-28-P3",
+      "title": "Ahaz’s Appeal to Assyria, Deeper Idolatry, and Death",
+      "start_verse": 16,
+      "end_verse": 27
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2CH-28-P1",
+      "is_poetry": false,
+      "analytical": "[A] son of twenty years [was] Ahaz when he became-king, and sixteen years he reigned in Jerusalem; and he did not do the right [thing] in [the] eyes of YHWH, like David his father.",
+      "literary": "Ahaz was twenty years old when he began to reign, and he reigned sixteen years in Jerusalem. And he did not do what was right in the eyes of Yahweh, like his father David,",
+      "dynamic": "Ahaz was twenty years old when he became king, and he reigned in Jerusalem for sixteen years. Unlike his ancestor David, he did not do what was right in the sight of Yahweh.",
+      "exegetical_note": "Masoretic paragraph start (1st of 7 in ch. 28: vv. 1, 6, 8, 9, 12, 14, 16). Chapter 28 overview: 27 prose verses (450 Hebrew words), 15 occurrences of the Tetragrammaton (H3068: vv. 1, 3, 5, 6, 9 [2×], 10, 11, 13, 19 [2×], 21, 22, 24, 25), 10 occurrences of Elohim (H430: vv. 5, 6, 9, 10, 23 [2×], 24 [2×], 25 [2×]), zero occurrences of H3069, H3050, or H136, zero Ketiv/Qere variants, and full 27/27 coverage in Swete’s Septuagint. Parallels 2 Kgs 16:2. Notice that Chronicles omits the queen mother’s name for Ahaz, just as it does for other thoroughly wicked kings (Jehoram, 21:5; Manasseh, 33:1; Amon, 33:21). Ahaz (אָחָז, H271) is portrayed as the nadir of Davidic infidelity prior to Hezekiah’s great revival in ch. 29."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2CH-28-P1",
+      "is_poetry": false,
+      "analytical": "but he walked in [the] ways of [the] kings of Israel, and also cast-metal-images he made for the Baals.",
+      "literary": "but walked in the ways of the kings of Israel. He even made cast metal images for the Baals,",
+      "dynamic": "Instead, he followed the ways of the kings of Israel and even cast metal idols for worshiping the Baals.",
+      "exegetical_note": "Parallels 2 Kgs 16:3a, adding the Chronicler’s explicit charge וְגַם מַסֵּכוֹת עָשָׂה לַבְּעָלִים (‘and also he made cast metal images for the Baals’, מַסֵּכָה H4541, directly violating Exod 34:17 and Lev 19:4; Swete renders γλυπτὰ, ‘carved images’). Plural הַבְּעָלִים (‘the Baals’, H1168) denotes local manifestations of the Canaanite storm and fertility deity."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2CH-28-P1",
+      "is_poetry": false,
+      "analytical": "And he burned-incense in [the] Valley of [the] Son of Hinnom, and he burned his sons in the fire, according-to [the] abominations of the nations whom YHWH had dispossessed from before [the] sons of Israel.",
+      "literary": "and he made offerings in the Valley of the Son of Hinnom and burned his sons in the fire, according to the abominations of the nations whom Yahweh drove out before the people of Israel.",
+      "dynamic": "He burned offerings in the Valley of Ben-hinnom and sacrificed his own sons in the fire, imitating the detestable practices of the nations that Yahweh had driven out ahead of the Israelites.",
+      "exegetical_note": "Expands 2 Kgs 16:3b in three notable ways: (1) it specifies the cultic site as גֵּיא בֶן־הִנֹּם (‘the Valley of the Son of Hinnom’, H1516 + H2011, flanking Jerusalem on the south and southwest, later infamous for Topheth child sacrifice, 33:6; Jer 7:31); (2) it intensifies Kings’ singular ‘his son’ to plural ‘his sons’ (בָּנָיו); and (3) it replaces Kings’ ‘made pass through the fire’ (הֶעֱבִיר) with Hiphil וַיַּבְעֵר (בָּעַר I H1197, ‘burned’, unambiguously naming lethal fire sacrifice; Swete harmonizes toward Kings with διῆγεν, ‘led through’). Noun תֹעֲבוֹת (‘abominations / detestable practices’, H8441) echoes Lev 18:24–30 and Deut 18:9–12."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2CH-28-P1",
+      "is_poetry": false,
+      "analytical": "And he sacrificed and burned-incense on the high-places and upon the hills and under every luxuriant tree.",
+      "literary": "And he sacrificed and made offerings on the high places and on the hills and under every green tree.",
+      "dynamic": "He offered sacrifices and burned incense at the high places, on the hilltops, and under every spreading green tree.",
+      "exegetical_note": "Parallels 2 Kgs 16:4. Piel verbs וַיְזַבֵּחַ (‘sacrificed’, H2076) and וַיְקַטֵּר (‘made offerings / burned incense’, H6999) convey repeated, intensive illicit worship across rural fertility shrines (בָּמוֹת ‘high places’, H1116; עֵץ רַעֲנָן ‘luxuriant/leafy green tree’, H7488). Swete’s Septuagint reads ἐπὶ τῶν δωμάτων (‘on the rooftops’), reflecting a Hebrew Vorlage reading הַגַּגּוֹת (‘rooftops’) instead of MT הַגְּבָעוֹת (‘hills’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2CH-28-P1",
+      "is_poetry": false,
+      "analytical": "Therefore YHWH his God gave him into [the] hand of [the] king of Aram, and they struck him and took-captive from him [a] great captivity and brought [them to] Damascus. And also into [the] hand of [the] king of Israel he was given, and he struck him [with a] great blow.",
+      "literary": "Therefore Yahweh his God gave him into the hand of the king of Aram, who defeated him and took captive a great number of his people and brought them to Damascus. He was also given into the hand of the king of Israel, who struck him with a great slaughter.",
+      "dynamic": "Therefore Yahweh his God handed Ahaz over to the king of Aram, who defeated him, captured a large number of his people, and carried them off to Damascus. He was also handed over to the king of Israel, who inflicted heavy casualties on his army.",
+      "exegetical_note": "Verses 5–15 unfold Chronicles’ distinctive account of the Syro-Ephraimite War (c. 734–732 BCE; cf. 2 Kgs 16:5; Isa 7:1–9), attributing Judah’s twin military catastrophes directly to Yahweh’s judicial handover (וַיִּתְּנֵהוּ יְהוָה אֱלֹהָיו בְּיַד). Suffix מִמֶּנּוּ (‘from him’) is third-person masculine singular referring to Ahaz. Chronicles again uses its Aramaizing spelling דַּרְמָשֶׂק (‘Damascus’, H1834; Swete omits the city name here). Collective שִׁבְיָה גְדוֹלָה (H7633) denotes a great company of captives, and cognate וַיַּךְ־בּוֹ מַכָּה גְדוֹלָה (H5221 + H4347) means ‘inflicted a massive slaughter/defeat upon him.’"
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2CH-28-P1",
+      "is_poetry": false,
+      "analytical": "For Pekah son of Remaliah killed in Judah one hundred and twenty thousand in one day, all [of them] men of valor, because of their forsaking YHWH, [the] God of their fathers.",
+      "literary": "For Pekah son of Remaliah killed one hundred and twenty thousand in Judah in a single day, all of them men of valor, because they had forsaken Yahweh, the God of their fathers.",
+      "dynamic": "In a single day, Pekah son of Remaliah killed one hundred and twenty thousand seasoned warriors in Judah, because they had abandoned Yahweh, the God of their ancestors.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 7 in ch. 28). Pekah son of Remaliah (פֶּקַח בֶּן־רְמַלְיָהוּ, H6492 + H7425; cf. 2 Kgs 15:25; Isa 7:1) struck Judah in a devastating single-day rout. The causal infinitive בְּעָזְבָם אֶת־יְהוָה (‘because they had forsaken Yahweh’, עָזַב I H5800) shows that Judah’s people shared in Ahaz’s covenant apostasy. Swete’s Septuagint accidentally writes ἀπέστειλεν (‘sent’) instead of ἀπέκτεινεν (‘killed’) through a Greek scribal slip."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2CH-28-P1",
+      "is_poetry": false,
+      "analytical": "And Zichri, [a] mighty-man of Ephraim, killed Maaseiah [the] king’s son, and Azrikam [the] ruler of the house, and Elkanah [the] second to the king.",
+      "literary": "And Zichri, a mighty warrior of Ephraim, killed Maaseiah the king’s son, Azrikam the commander of the palace, and Elkanah who was second to the king.",
+      "dynamic": "And Zichri, a mighty warrior from Ephraim, killed Maaseiah the king’s son, Azrikam the palace administrator, and Elkanah, the king’s second-in-command.",
+      "exegetical_note": "Records the assassination or battlefield deaths of three senior Judean court officials at the hand of the Ephraimite champion Zichri (זִכְרִי, H2147; Swete Ἐζεκρεὶ): Maaseiah (מַעֲשֵׂיָהוּ, bearing the title בֶּן־הַמֶּלֶךְ, ‘the king’s son,’ denoting either a royal prince or a high security official, cf. 18:25), Azrikam (עַזְרִיקָם, נְגִיד הַבָּיִת, ‘ruler/steward of the palace,’ H5057), and Elkanah (אֶלְקָנָה, מִשְׁנֵה הַמֶּלֶךְ, ‘second to the king,’ H4932; Swete τὸν διάδοχον τοῦ βασιλέως). A Masoretic paseq divider stands within this verse."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2CH-28-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel took-captive from their brothers two hundred thousand—women, sons, and daughters—and also much spoil they plundered from them, and they brought the spoil to Samaria.",
+      "literary": "The people of Israel took captive two hundred thousand of their brothers—women, sons, and daughters. They also carried off much plunder from them and brought the plunder to Samaria.",
+      "dynamic": "The Israelites also took two hundred thousand of their own relatives captive—women, boys, and girls—and carried off vast amounts of plunder, bringing it all back to Samaria.",
+      "exegetical_note": "Masoretic paragraph start (3rd of 7 in ch. 28). Crucially names the Judean captives מֵאֲחֵיהֶם (‘from their brothers’, אָח H251), setting up the pan-Israelite kinship appeal that drives vv. 9–15. Swete’s Septuagint reads ‘three hundred thousand’ (τριακοσίας χιλιάδας) in place of MT ‘two hundred thousand’ (מָאתַיִם אֶלֶף)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2CH-28-P2",
+      "is_poetry": false,
+      "analytical": "Now there was [a] prophet of YHWH there—Oded [was] his name—and he went-out before the army coming to Samaria and said to them, “Behold, in [the] wrath of YHWH, [the] God of your fathers, against Judah, he gave them into your hand; yet you have killed among them in [a] rage that has reached even to the heavens.",
+      "literary": "But a prophet of Yahweh was there, whose name was Oded, and he went out to meet the army returning to Samaria and said to them, “See, because Yahweh, the God of your fathers, was angry with Judah, he gave them into your hand, yet you have slaughtered them in a rage that has reached up to heaven.",
+      "dynamic": "A prophet of Yahweh named Oded lived there. He went out to confront the army as it marched back to Samaria and said to them, “Look! Because Yahweh, the God of your ancestors, was angry with Judah, he handed them over to you—yet you slaughtered them with a fury that has reached all the way to heaven!",
+      "exegetical_note": "Masoretic paragraph start (4th of 7 in ch. 28). Opens the speech of the northern prophet Oded (עֹדֵד, H5752, distinct from Azariah’s father in 15:1, 8; vv. 9–11). Strikingly, Chronicles portrays a faithful prophet of Yahweh actively ministering in Samaria itself and addressing northern Israelites as sharing ‘Yahweh, the God of your fathers.’ Even though Yahweh used Israel as the rod of his wrath (בַּחֲמַת יְהוָה, H2534) against Judah, Israel’s excessive brutality (בְזַעַף, H2197, ‘in a rage’) reached heaven (עַד לַשָּׁמַיִם הִגִּיעַ, asyndetic relative clause; cf. Ezra 9:6; Isa 10:5–15)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2CH-28-P2",
+      "is_poetry": false,
+      "analytical": "And now [the] sons of Judah and Jerusalem you are proposing to subdue as male-servants and as female-servants for yourselves. Are there not indeed with you yourselves acts-of-guilt against YHWH your God?",
+      "literary": "And now you intend to subjugate the people of Judah and Jerusalem as male and female slaves for yourselves. Do you not also have guilt of your own against Yahweh your God?",
+      "dynamic": "And now you plan to force the people of Judah and Jerusalem into slavery as your male and female servants! Do you not also have plenty of sins of your own against Yahweh your God?",
+      "exegetical_note": "Continues Oded’s speech (vv. 9–11). Participle אַתֶּם אֹמְרִים with infinitive לִכְבֹּשׁ (כָּבַשׁ H3533, ‘subdue / force into bondage’) expresses settled intention to enslave fellow Israelites—a direct breach of Lev 25:39–46. The rhetorical question הֲלֹא רַק־אַתֶּם עִמָּכֶם אֲשָׁמוֹת (‘are there not indeed with you yourselves acts of guilt’, אַשְׁמָה H819, echoing throughout v. 13) exposes Israel’s own moral hypocrisy. Swete’s Septuagint reads μαρτυρῆσαι (‘to bear witness’) in place of MT אֲשָׁמוֹת (‘acts of guilt’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2CH-28-P2",
+      "is_poetry": false,
+      "analytical": "Now therefore, listen to me and send-back the captives whom you have captured from your brothers, for [the] burning of [the] anger of YHWH [is] upon you.”",
+      "literary": "Now therefore listen to me and send back the captives whom you have taken from your brothers, for the fierce anger of Yahweh is upon you.”",
+      "dynamic": "Now listen to me and release the captives you took from your own relatives, for the fierce anger of Yahweh hangs over you.”",
+      "exegetical_note": "Concludes Oded’s speech (begun in v. 9). Hebrew כִּי חֲרוֹן אַף־יְהוָה עֲלֵיכֶם pairs the construct noun חֲרוֹן (‘burning/fierceness’, H2740) with the noun אַף (‘anger/nostril’, H639; corroborated by Swete ὀργὴ Κυρίου, ‘the wrath of the Lord’), forming the solemn prophetic phrase ‘the fierce anger of Yahweh’ (cf. 29:10; 30:8). Hiphil imperative וְהָשִׁיבוּ (‘send back / restore’, שׁוּב H7725) demands immediate repatriation of the Judean captives (הַשִּׁבְיָה, H7633)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2CH-28-P2",
+      "is_poetry": false,
+      "analytical": "Then men from [the] heads of [the] sons of Ephraim arose—Azariah son of Jehohanan, Berechiah son of Meshillemoth, and Jehizkiah son of Shallum, and Amasa son of Hadlai—against those coming from the army,",
+      "literary": "Then certain chiefs of the Ephraimites—Azariah son of Jehohanan, Berechiah son of Meshillemoth, Jehizkiah son of Shallum, and Amasa son of Hadlai—stood up against those returning from the war",
+      "dynamic": "Then four leaders of Ephraim—Azariah son of Jehohanan, Berechiah son of Meshillemoth, Jehizkiah son of Shallum, and Amasa son of Hadlai—stood up to confront the soldiers returning from the campaign.",
+      "exegetical_note": "Masoretic paragraph start (5th of 7 in ch. 28). Four named northern tribal leaders (מֵרָאשֵׁי בְנֵי־אֶפְרַיִם) courageously stand up in opposition (קוּם עַל) to their own returning army, modeling faithful obedience to prophetic rebuke even in the northern kingdom. Notably, יְחִזְקִיָּהוּ (‘Jehizkiah’, H3169) is identical in Hebrew spelling to the name of Judah’s coming reformer king Hezekiah (28:27; Swete transcribes both as Ἑζεκίας)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2CH-28-P2",
+      "is_poetry": false,
+      "analytical": "and they said to them, “You shall not bring the captives here, for to [incur] guilt before YHWH upon us you are proposing to add to our sins and to our guilt; for great [is the] guilt belonging to us, and [there is] burning of anger upon Israel.”",
+      "literary": "and said to them, “You will not bring the captives in here, for you propose to bring upon us guilt against Yahweh in addition to our present sins and guilt. For our guilt is already great, and fierce anger rests upon Israel.”",
+      "dynamic": "They told them, “You must not bring those prisoners in here! Doing so will bring guilt before Yahweh upon us, adding to the sins and guilt we already bear. Our guilt is already overwhelming, and fierce anger hangs over Israel.”",
+      "exegetical_note": "Echoes Oded’s warning (vv. 10–11) with a striking threefold repetition of אַשְׁמָה (‘guilt/trespass’, H819) alongside חַטֹּאתֵינוּ (‘our sins’, H2403) and חֲרוֹן אָף (‘fierce anger’, H2740 + H639; Swete explicitly supplies Κυρίου θεοῦ, ‘of the Lord God’). Construct לְאַשְׁמַת יְהוָה (‘to [incur] guilt against/before Yahweh’) functions as an objective genitive."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2CH-28-P2",
+      "is_poetry": false,
+      "analytical": "So the armed-men left the captives and the spoil before the officials and all the assembly.",
+      "literary": "So the armed men left the captives and the plunder before the officials and all the assembly.",
+      "dynamic": "So the soldiers turned the captives and the plunder over to the officials and the entire assembly.",
+      "exegetical_note": "Masoretic paragraph start (6th of 7 in ch. 28). Collective Qal passive participle הֶחָלוּץ (חָלַץ H2502, literally ‘the equipped/armed force’; Swete οἱ πολεμισταὶ) submits peacefully to the civic leaders (הַשָּׂרִים) and the assembly (הַקָּהָל, H6951), releasing (וַיַּעֲזֹב, עָזַב I H5800) both captives and booty."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2CH-28-P2",
+      "is_poetry": false,
+      "analytical": "And the men who had been designated by names arose and took-hold of the captives, and all their naked-ones they clothed from the spoil; and they clothed them, and put-sandals on them, and fed them, and gave them to drink, and anointed them, and led every stumbling-one on donkeys, and brought them [to] Jericho, [the] City of Palm-Trees, beside their brothers; and then they returned [to] Samaria.",
+      "literary": "Then the men who were designated by name rose and took charge of the captives, and with the plunder they clothed all who were naked among them. They clothed them, gave them sandals, provided them with food and drink, and anointed them with oil; and carrying all the feeble on donkeys, they brought them to their brothers at Jericho, the City of Palm Trees. Then they returned to Samaria.",
+      "dynamic": "Then the men designated by name stepped forward and took care of the prisoners. Using garments from the plunder, they clothed everyone who was naked. They dressed them, gave them sandals, provided them with food and drink, and anointed them with oil. They placed everyone who was too weak to walk onto donkeys and escorted them to Jericho, the City of Palms, returning them to their relatives before heading back to Samaria.",
+      "exegetical_note": "One of the finest portraits of covenantal mercy in the Old Testament—and a striking thematic forerunner to the Samaritan’s compassion on the Jericho road (Luke 10:30–35). Niphal נִקְּבוּ בְשֵׁמוֹת (‘designated by name’, נָקַב H5344) is commonly identified with the four named Ephraimite chiefs in v. 12. Seven rapid verbs detail their care: הִלְבִּישׁוּ / וַיַּלְבִּשׁוּם (‘clothed’, H3847), denominative Hiphil וַיַּנְעִלוּם (‘provided with sandals’, נָעַל H5274, from נַעַל ‘sandal’, distinct from homograph ‘bolt’; Swete ὑπέδησαν), וַיַּאֲכִלוּם (‘fed’, H398), וַיַּשְׁקוּם (‘gave drink’, H8248; omitted in Swete), וַיְסֻכוּם (‘anointed with oil’, סוּךְ H5480), and Piel וַיְנַהֲלוּם בַּחֲמֹרִים (‘led gently on donkeys’, נָהַל H5095) for every feeble/stumbling captive (כּוֹשֵׁל, H3782). Jericho is called by its ancient epithet עִיר־הַתְּמָרִים (‘City of Palm Trees’, cf. Deut 34:3; Judg 1:16)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2CH-28-P3",
+      "is_poetry": false,
+      "analytical": "At that time King Ahaz sent to [the] kings of Assyria to help him.",
+      "literary": "At that time King Ahaz sent to the kings of Assyria for help.",
+      "dynamic": "At that time King Ahaz sent an appeal to the kings of Assyria for help.",
+      "exegetical_note": "Masoretic paragraph start (7th of 7 in ch. 28). Parallels 2 Kgs 16:7, introducing Ahaz’s fateful turn to imperial Assyria rather than to Yahweh. MT reads plural מַלְכֵי אַשּׁוּר (‘the kings of Assyria’, perhaps a generalizing plural or plural of imperial majesty; contrast singular βασιλέα Ἀσσοὺρ in Swete’s Septuagint, 2 Kgs 16:7, and vv. 20–21 below, where Tiglath-pileser III is named)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2CH-28-P3",
+      "is_poetry": false,
+      "analytical": "For again [the] Edomites had come and struck Judah and carried-off captives.",
+      "literary": "For the Edomites had again invaded and struck Judah and carried away captives.",
+      "dynamic": "For the Edomites had invaded once more, defeated Judah, and carried off captives.",
+      "exegetical_note": "Explains the compounding crises pressing Ahaz from every frontier: while Aram and Israel struck from the north (vv. 5–8), Edom raided from the southeast (cf. 2 Kgs 16:6, noting the loss of Elath), taking advantage of Judah’s weakened state."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2CH-28-P3",
+      "is_poetry": false,
+      "analytical": "And [the] Philistines had raided [the] cities of the Shephelah and the Negev belonging to Judah, and had captured Beth-shemesh, and Aijalon, and Gederoth, and Soco and its villages, and Timnah and its villages, and Gimzo and its villages; and they settled there.",
+      "literary": "And the Philistines had made raids on the cities in the Shephelah and the Negev of Judah, and had captured Beth-shemesh, Aijalon, Gederoth, Soco with its villages, Timnah with its villages, and Gimzo with its villages; and they settled there.",
+      "dynamic": "Meanwhile, the Philistines had raided the towns in the western foothills and the Negev of Judah. They captured Beth-shemesh, Aijalon, Gederoth, Soco with its surrounding villages, Timnah with its villages, and Gimzo with its villages, and they settled in them.",
+      "exegetical_note": "Records a major Philistine territorial reversal undoing Uzziah’s western gains (26:6). Six strategic border towns guarding the valleys leading up into Judah’s central hill country fell to Philistine occupation: Beth-shemesh (בֵּית־שֶׁמֶשׁ), Aijalon (אַיָּלוֹן), Gederoth (הַגְּדֵרוֹת), Soco (שׂוֹכוֹ), Timnah (תִּמְנָה, omitted by Swete’s Septuagint), and Gimzo (גִּמְזוֹ, modern Gimzu near Lod). Hebrew וּבְנוֹתֶיהָ (literally ‘and its daughters’, H1323) is standard idiom for dependent satellite villages."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2CH-28-P3",
+      "is_poetry": false,
+      "analytical": "For YHWH had humbled Judah on-account-of Ahaz king of Israel, because he had cast-off-restraint in Judah and had acted-unfaithfully [with] unfaithfulness against YHWH.",
+      "literary": "For Yahweh humbled Judah because of Ahaz king of Israel, for he had cast off restraint in Judah and acted most unfaithfully against Yahweh.",
+      "dynamic": "Yahweh brought Judah low because of Ahaz king of Israel, who had promoted lawlessness in Judah and had been grossly unfaithful to Yahweh.",
+      "exegetical_note": "Packs four hallmark Chronicler expressions into one theological indictment: (1) Hiphil הִכְנִיעַ (כָּנַע H3665, ‘humbled/subdued’); (2) the pan-Israelite royal title מֶלֶךְ־יִשְׂרָאֵל (‘king of Israel’) applied to Judean king Ahaz (cf. 21:2; 28:27; Swete harmonizes to βασιλέα Ἰούδα, ‘king of Judah’); (3) Hiphil הִפְרִיעַ (פָּרַע II H6544, ‘let loose / promoted unrestrained behavior,’ recalling Aaron’s sin at the golden calf in Exod 32:25); and (4) emphatic infinitive absolute plus cognate noun וּמָעוֹל מַעַל (H4603 + H4604, ‘acting most unfaithfully’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2CH-28-P3",
+      "is_poetry": false,
+      "analytical": "So Tilgath-pilneser king of Assyria came against him, and he afflicted him and did not strengthen him.",
+      "literary": "So Tilgath-pilneser king of Assyria came against him and afflicted him instead of strengthening him.",
+      "dynamic": "So Tilgath-pilneser king of Assyria came against him, bringing him trouble instead of strengthening him.",
+      "exegetical_note": "Chronicles spells the Assyrian emperor’s name תִּלְּגַת פִּלְנְאֶסֶר (‘Tilgath-pilneser’, H8407; Swete Θαλγαφελλάδαρ), a late metathesized variant of Tiglath-pileser (III, 745–727 BCE, 2 Kgs 16:7). Although Assyria broke the Damascus–Samaria coalition, Ahaz’s plea turned Judah into a heavily taxed Assyrian vassal: Hiphil וַיָּצַר לוֹ (צָרַר H6887/H6696, ‘afflicted/distressed him’; Swete ἔθλιψαν αὐτόν) rather than strengthening him (וְלֹא חֲזָקוֹ, omitted in Swete)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2CH-28-P3",
+      "is_poetry": false,
+      "analytical": "For Ahaz stripped [a portion from] [the] house of YHWH, and [the] house of the king and [of] the officials, and gave [it] to [the] king of Assyria; yet [it was] not for help to him.",
+      "literary": "For Ahaz stripped the house of Yahweh and the house of the king and of the officials, and gave tribute to the king of Assyria; but it did not help him.",
+      "dynamic": "Although Ahaz plundered the temple of Yahweh, the royal palace, and the estates of the officials to pay tribute to the king of Assyria, it brought him no real help.",
+      "exegetical_note": "Parallels 2 Kgs 16:8, expanding the tribute list to include the estates of the royal officials (הַשָּׂרִים). Verb חָלַק (חָלַק I H2505, ‘divide / strip a portion from’; Swete renders broadly ἔλαβεν, ‘took’) highlights Ahaz’s plundering of temple and palace treasuries to buy Assyrian protection, only to conclude starkly וְלֹא לְעֶזְרָה לוֹ (‘yet it was of no help to him’, H5833)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2CH-28-P3",
+      "is_poetry": false,
+      "analytical": "And in [the] time of his distress, he added further to act-unfaithfully against YHWH—he, King Ahaz.",
+      "literary": "In the time of his distress he became yet more unfaithful to Yahweh—this same King Ahaz.",
+      "dynamic": "Even in his time of distress, this King Ahaz became even more unfaithful to Yahweh.",
+      "exegetical_note": "Contrasts Ahaz sharply with Rehoboam (12:6) and Manasseh (33:12): instead of humbling himself in distress (וּבְעֵת הָצֵר לוֹ, Hiphil infinitive of צָרַר H6887), Ahaz ‘added further to act unfaithfully’ (וַיּוֹסֶף לִמְעוֹל בַּיהוָה, H3254 + H4603). The closing emphatic apposition הוּא הַמֶּלֶךְ אָחָז (‘he, King Ahaz’ / ‘this very King Ahaz’) carries deep moral indignation. Swete’s Septuagint bridges the end of v. 22 directly into v. 23 by adding καὶ εἶπεν ὁ βασιλεύς (‘and the king said’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2CH-28-P3",
+      "is_poetry": false,
+      "analytical": "For he sacrificed to [the] gods of Damascus who had struck him, and he said, “Because [the] gods of [the] kings of Aram—they are helping them—to them I will sacrifice so that they may help me.” Yet they became to him for causing-him-to-stumble, and to all Israel.",
+      "literary": "For he sacrificed to the gods of Damascus that had defeated him, saying, “Because the gods of the kings of Aram help them, I will sacrifice to them so that they might help me.” Yet they brought downfall upon him and upon all Israel.",
+      "dynamic": "He offered sacrifices to the gods of Damascus who had defeated him, reasoning, “Since the gods of the kings of Aram help them, I will sacrifice to them so that they will help me too.” Instead, those gods brought ruin upon him and upon all Israel.",
+      "exegetical_note": "Theologically interprets Ahaz’s adoption of the Damascus altar design in 2 Kgs 16:10–16, echoing Amaziah’s parallel folly with Edom’s deities (25:14–15) in reverse: Ahaz supposes that Aramean victory proves the power of Damascus’s gods (using Late Biblical Hebrew Hiphil participle מַעְזְרִים, עָזַר H5826, cf. 1 Chr 12:19). The Chronicler’s closing verdict וְהֵם הָיוּ־לוֹ לְהַכְשִׁילוֹ וּלְכָל־יִשְׂרָאֵל (‘yet they became to him for his downfall/stumbling and for all Israel’, Hiphil כָּשַׁל H3782; Swete εἰς σκῶλον, ‘a stumbling-block/thorn’) recalls 25:8."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "2CH-28-P3",
+      "is_poetry": false,
+      "analytical": "And Ahaz gathered [the] vessels of [the] house of God and cut-in-pieces [the] vessels of [the] house of God, and he shut [the] doors of [the] house of YHWH, and he made for himself altars in every corner in Jerusalem.",
+      "literary": "And Ahaz gathered the vessels of the house of God and cut the vessels of the house of God to pieces, and he shut the doors of the house of Yahweh, and he made himself altars in every corner of Jerusalem.",
+      "dynamic": "Ahaz gathered the furnishings of the temple of God and cut them to pieces. He locked the doors of the temple of Yahweh and set up altars for himself on every street corner in Jerusalem.",
+      "exegetical_note": "Compresses and sharpens 2 Kgs 16:17–18: Ahaz dismantled and cut up (Piel וַיְקַצֵּץ, קָצַץ H7112) the sacred temple vessels and physically shut the doors of the house of Yahweh (וַיִּסְגֹּר אֶת־דַּלְתוֹת בֵּית־יְהוָה, H5462 + H1817)—a dramatic suspension of temple worship directly reversed by Hezekiah in his very first month (29:3). Meanwhile, Ahaz multiplied unauthorized altars at every street corner (בְּכָל־פִּנָּה, H6438; Swete omits ‘in Jerusalem’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "2CH-28-P3",
+      "is_poetry": false,
+      "analytical": "And in every single city of Judah he made high-places to burn-incense to other gods, and he provoked-to-anger YHWH, [the] God of his fathers.",
+      "literary": "And in every city of Judah he made high places to make offerings to other gods, provoking to anger Yahweh, the God of his fathers.",
+      "dynamic": "In every town throughout Judah he built high places to burn offerings to other gods, provoking Yahweh, the God of his ancestors, to anger.",
+      "exegetical_note": "Distributive Hebrew idiom בְּכָל־עִיר וָעִיר (‘in every single city’) highlights the nationwide reach of Ahaz’s idolatrous infrastructure (בָמוֹת ‘high places’, H1116). Hiphil וַיַּכְעֵס (כָּעַס H3707, ‘provoked to anger’; Swete plural παρώργισαν) sums up the covenant breach of his reign."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "2CH-28-P3",
+      "is_poetry": false,
+      "analytical": "Now [the] rest of his acts and all his ways, the first and the last, behold, they are written upon [the] Book of [the] Kings of Judah and Israel.",
+      "literary": "Now the rest of his acts and all his ways, from first to last—indeed, they are written in the Book of the Kings of Judah and Israel.",
+      "dynamic": "The rest of the events of Ahaz’s reign and all his deeds, from beginning to end, are recorded in the Book of the Kings of Judah and Israel.",
+      "exegetical_note": "Standard Chronicler closing citation (סֵפֶר מַלְכֵי־יְהוּדָה וְיִשְׂרָאֵל, cf. 16:11; 25:26; 2 Kgs 16:19)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "2CH-28-P3",
+      "is_poetry": false,
+      "analytical": "And Ahaz lay-down with his fathers, and they buried him in the city, in Jerusalem, for they did not bring him to [the] tombs of [the] kings of Israel; and Hezekiah his son reigned in his place.",
+      "literary": "And Ahaz slept with his fathers, and they buried him in the city, in Jerusalem, for they did not bring him into the tombs of the kings of Israel. And Hezekiah his son reigned in his place.",
+      "dynamic": "Then Ahaz rested with his ancestors and was buried in the city of Jerusalem, for they did not place him in the tombs of the kings of Israel. And his son Hezekiah became king in his place.",
+      "exegetical_note": "Parallels 2 Kgs 16:20 (‘in the City of David,’ echoed here by Swete’s Septuagint ἐν πόλει Δαυείδ), while Chronicles specifies that although Ahaz was buried ‘in the city, in Jerusalem’ (בָעִיר בִּירוּשָׁלִַם), he was denied interment in the ancestral tombs of the kings of Israel (לְקִבְרֵי מַלְכֵי יִשְׂרָאֵל, using the pan-Israelite royal title as in v. 19; cf. the similar exclusion of Jehoram in 21:20 and Joash in 24:25). Textually, 2 Chr 28:27 is the opening verse preserved in column ii of 4Q118 (4QChr, late first century BCE, DJD XVI), the sole Dead Sea Scrolls manuscript preserving text from 1–2 Chronicles (extant only across 2 Chr 28:27–29:3)."
+    }
+  ]
+}

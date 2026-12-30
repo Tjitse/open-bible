@@ -1,0 +1,422 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 39,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-39-P1",
+      "title": "The Priestly Garments and the Ephod",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "EXO-39-P2",
+      "title": "The Breastpiece and Its Twelve Gemstones",
+      "start_verse": 8,
+      "end_verse": 21
+    },
+    {
+      "id": "EXO-39-P3",
+      "title": "The Blue Robe, Tunics, and Golden Plate",
+      "start_verse": 22,
+      "end_verse": 31
+    },
+    {
+      "id": "EXO-39-P4",
+      "title": "Inspection of the Tabernacle and Moses’s Blessing",
+      "start_verse": 32,
+      "end_verse": 43
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-39-P1",
+      "is_poetry": false,
+      "analytical": "And from the blue, and the purple, and [the] scarlet yarn they made finely-woven [braided/service] garments to minister in the sanctuary [Holy Place]; and they made the garments of holiness that [were] for Aaron, just as YHWH had commanded Moses.",
+      "literary": "From the blue, purple, and scarlet yarn they made finely woven garments for ministering in the Holy Place; they made the holy garments for Aaron, just as Yahweh had commanded Moses.",
+      "dynamic": "From the blue, purple, and scarlet yarn they made finely woven garments for ministering in the Holy Place. They also made the sacred garments for Aaron, just as Yahweh had commanded Moses.",
+      "exegetical_note": "WLC opens a paragraph break launching Exodus 39, executing the priestly vestments commanded in Exod 28 (vv. 1–31) and culminating in the presentation, inspection, and creation-echo blessing of the completed Tabernacle (vv. 32–43). DIVINE-NAME AUDIT: First of strictly 11× H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) in Exodus 39 (vv. 1, 5, 7, 21, 26, 29, 30, 31, 32, 42, 43); neither H430 (אֱלֹהִים), H410 (אֵל), H136 (אֲדֹנָי), H3069, nor H3050 occurs in ch. 39. KETIV/QERE AUDIT: Two Masoretic K/Q pairs occur at 39:4 (קצוותו / קְצוֹתָיו) and 39:33 (בריחו / בְּרִיחָיו). POETRY AUDIT: 0 poetic verses. VERIFIED QUMRAN DSS BOUNDS FOR EXODUS 39: Archaic scroll 4QExod-Levᶠ (4Q17, DJD XII, c. 250 BCE) is extant strictly at 39:3–24, proving MT’s placement of the priestly vestments AFTER the Tabernacle structure and metal inventory already circulated in the 3rd century BCE; zero verified Qumran scrolls survive for 39:1–2 or 39:25–43 (4Q22 breaks off at 37:16). CRITICAL SWETE LXX REARRANGEMENT ALERT: Swete LXX relocates the entire priestly-vestment section (MT 39:1–31) FIRST among the construction accounts at LXX 36:8–40 (with ch. 36 JSON preserving LXX 36:8–38 = MT 39:1–30a), whereas mechanical LXX 39:1–13 in ch. 39 JSON is the metal audit (MT 38:24–31) and LXX 39:14–23 is the presentation and blessing (MT 39:32–43)! Locks rare phrase בִגְדֵי־שְׂרָד (שְׂרָד H8278, occurring solely in 31:10; 35:19; 39:1, 41—either finely woven/braided garments or liturgical wrapping cloths; harmonized verbatim with 35:19 as ‘finely woven garments’). Launches the solemn obedience refrain כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה (‘just as Yahweh had commanded Moses’), sounding seven times across the vestments (vv. 1, 5, 7, 21, 26, 29, 31) and ten times across the chapter (vv. 32, 42 shifting to כְּכֹל אֲשֶׁר ‘according to all that,’ and v. 43 omitting אֶת־מֹשֶׁה). Parallel Greek at Swete LXX 36:8 omits בִגְדֵי־שְׂרָד here (having transferred Aaron’s στολὰς λειτουργικάς to LXX 39:13) and introduces ‘every skilled artisan’ as subject."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-39-P1",
+      "is_poetry": false,
+      "analytical": "And he made the ephod [of] gold, blue, and purple, and scarlet yarn, and twisted fine-linen.",
+      "literary": "He made the ephod of gold, blue and purple and scarlet yarn, and finely twisted linen.",
+      "dynamic": "He made the ephod from gold thread, blue, purple, and scarlet yarn, and finely twisted linen.",
+      "exegetical_note": "WLC opens a paragraph break launching the construction of locked הָאֵפֹד (‘the ephod,’ H646, fulfilling 28:6–14). CRITICAL OSHB OVERRIDE: וְשֵׁשׁ (‘and fine linen,’ H8336a) prints erroneous homograph gloss ‘alabaster’ and is mis-tagged cardinal adjective ‘six’ (HC/Acfsa). Notice MT shifts from 3mp עָשׂוּ in v. 1 to singular 3ms וַיַּעַשׂ (‘he made,’ pointing to master artisan Bezalel supervising his team—a singular/plural alternation continuing throughout ch. 39). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:9, restoring all five royal materials that LXX 28:6 had omitted."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-39-P1",
+      "is_poetry": false,
+      "analytical": "And they hammered-out the thin-plates of gold, and he cut [them into] threads to work [weave] in [the] midst of the blue, and in [the] midst of the purple, and in [the] midst of the scarlet yarn, and in [the] midst of the fine-linen—[the] work of a skilled designer.",
+      "literary": "They hammered out gold leaf and cut it into threads to weave into the blue, purple, and scarlet yarn, and into the fine linen, crafted by a skilled designer.",
+      "dynamic": "They hammered gold into thin sheets and cut it into delicate threads to weave together with the blue, purple, and scarlet yarn and the fine linen, crafted by a skilled designer.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) Construct plural פַּחֵי (פַּח II H6341b, ‘thin hammered metal plates / gold leaf,’ occurring solely here and Num 17:3 [Eng 16:38]; Swete LXX 36:10 τὰ πέταλα τοῦ χρυσίου) prints erroneous homograph gloss H6341a (‘bird-trap’)! (2) הַשֵּׁשׁ (‘the fine linen,’ H8336a) prints ‘alabaster.’ Supplies a vivid goldsmithing detail absent from ch. 28: artisans hammered gold into foil (Piel וַיְרַקְּעוּ, רָקַע H7554) and sliced it into fine strands (Piel qatal 3ms וְקִצֵּץ, קָצַץ H7112, shifting briefly to collective/impersonal singular ‘he/one cut’ + פְּתִילִם H6616 ‘threads’; LXX τρίχες ‘hairs’) to weave into the four colored yarns as locked מַעֲשֵׂה חֹשֵׁב (‘work of a skilled designer,’ H2803). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:10. VERIFIED QUMRAN DSS (39:3–24): Archaic scroll 4QExod-Levᶠ (4Q17, DJD XII) becomes extant right here across 39:3–24, confirming MT’s ch. 39 placement of the priestly vestments against LXX’s transposition to ch. 36."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-39-P1",
+      "is_poetry": false,
+      "analytical": "Shoulder-pieces they made for it, joined-together; at its two edges it was joined-together.",
+      "literary": "They made attaching shoulder pieces for it; it was joined together at its two edges.",
+      "dynamic": "They made shoulder straps for the ephod and joined them to its two upper edges.",
+      "exegetical_note": "MASORETIC KETIV / QERE HARD LOCK (1ST OF 2 K/Q PAIRS IN EXODUS 39): Token 7 writes Ketiv קצוותו (archaic defective plural + 3ms suffix with double consonantal vav glide, identical to the K/Q pair at 37:8) and reads Qere קְצוֹתָיו (‘its two edges / ends,’ feminine plural קְצוֹת H7098 + 3ms suffix -āw, matching plene קְצוֹתָיו in the blueprint at 28:7). Primary tiers strictly follow the Masoretic Qere per Charter §5.2. THREE OSHB OVERRIDES: Both Qal participle חֹבְרֹת and pausal Pual qatal חֻבָּר (חָבַר H2266, ‘join / couple together’) include erroneous homograph glosses ‘tie a magic knot; spell,’ and עַל (‘at / on,’ H5921) prints ‘forasmuch as.’ SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:11 (ἐπωμίδας συνεχούσας ἐξ ἀμφοτέρων τῶν μερῶν ‘shoulder-pieces joining on both sides,’ supporting Qere’s dual/plural sense—never cite mechanical LXX 39:4, which narrates the 100 silver talents!). VERIFIED QUMRAN DSS: 4QExod-Levᶠ (4Q17) is extant across 39:3–24."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-39-P1",
+      "is_poetry": false,
+      "analytical": "And [the] skillfully-woven-waistband of its fastening that [was] upon it was of-one-piece-with it, like its workmanship: gold, blue, and purple, and scarlet yarn, and twisted fine-linen—just as YHWH had commanded Moses.",
+      "literary": "And the skillfully woven waistband upon it was of one piece with it and of the same craftsmanship: of gold, blue and purple and scarlet yarn, and finely twisted linen, just as Yahweh had commanded Moses.",
+      "dynamic": "Its skillfully woven waistband was woven of one piece with the ephod in the same style—from gold thread, blue, purple, and scarlet yarn, and finely twisted linen—just as Yahweh had commanded Moses.",
+      "exegetical_note": "SECOND OF 11× H3068 TOKENS IN EXODUS 39 (‘YHWH’ in OAV, ‘Yahweh’ in OLV/ODV; second of seven obedience refrains across vv. 1–31). THREE CRITICAL OSHB OVERRIDES & MORPHOLOGICAL CORRECTION: (1) Token 5 מִמֶּנּוּ (H4480) is mis-tagged in OSHB as 1cp suffix (‘from us,’ HR/Sp1cp) instead of homographic 3ms suffix (‘from it / of one piece with it,’ HR/Sp3ms, confirmed by Swete LXX 36:12 ἐξ αὐτοῦ and identical to 28:8); (2) token 13 וְשֵׁשׁ (‘and fine linen,’ H8336a) prints ‘alabaster’ and is mis-tagged cardinal ‘six’; (3) עָלָיו (‘upon it,’ H5921) prints ‘forasmuch as.’ Directly fulfills 28:8, locking חֵשֶׁב אֲפֻדָּתוֹ (‘skillfully woven waistband of its fastening,’ H2805 + H642). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:12. VERIFIED QUMRAN DSS: 4Q17 is extant across 39:3–24."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-39-P1",
+      "is_poetry": false,
+      "analytical": "And they made the onyx stones, enclosed in filigree-settings of gold, engraved [like the] engravings of a signet, according to [the] names of [the] sons of Israel.",
+      "literary": "They prepared the onyx stones, enclosed in filigree settings of gold, carved like signet engravings with the names of the sons of Israel.",
+      "dynamic": "They prepared the onyx stones, mounting them in gold filigree settings and engraving them like a seal with the names of the sons of Israel.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) Pual passive participle מְפֻתָּחֹת (‘engraved,’ פָּתַח II H6605b) prints erroneous homograph gloss H6605a (‘open; loosen’); (2) עַל (‘according to / with,’ H5921) prints ‘forasmuch as.’ Condenses 28:9–11 cleanly (omitting the six-and-six birth-order detail of 28:10), harmonizing locked אַבְנֵי הַשֹּׁהַם (‘onyx stones,’ H7718; Swete LXX 36:13 λίθους τῆς σμαράγδου ‘emerald stones’), מֻסַבֹּת מִשְׁבְּצֹת זָהָב (‘enclosed in filigree settings of gold,’ H4142 + H4865), and פִּתּוּחֵי חוֹתָם (‘engravings of a signet,’ H6603 + H2368). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:13. VERIFIED QUMRAN DSS: 4Q17 is extant across 39:3–24."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-39-P1",
+      "is_poetry": false,
+      "analytical": "And he set them upon [the] shoulder-pieces of the ephod [as] stones of remembrance [memorial] for [the] sons of Israel, just as YHWH had commanded Moses.",
+      "literary": "And he set them on the shoulder pieces of the ephod as stones of remembrance for the people of Israel, just as Yahweh had commanded Moses.",
+      "dynamic": "Then he fastened them onto the shoulder straps of the ephod as memorial stones representing the Israelites, just as Yahweh had commanded Moses.",
+      "exegetical_note": "THIRD OF 11× H3068 TOKENS IN EXODUS 39 (‘YHWH’ in OAV, ‘Yahweh’ in OLV/ODV; third of seven obedience refrains across vv. 1–31). OSHB OVERRIDE: עַל (‘upon / on,’ H5921) prints ‘forasmuch as.’ Directly fulfills 28:12a, retaining masculine plural אֹתָם referring ad sensum to grammatically feminine אַבְנֵי (‘stones,’ cf. 28:9) and closing the ephod pericope with אַבְנֵי זִכָּרוֹן (‘stones of remembrance / memorial stones,’ H2146). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:14 (preserving singular ἐπέθηκεν matching MT וַיָּשֶׂם). VERIFIED QUMRAN DSS: 4Q17 is extant across 39:3–24."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-39-P2",
+      "is_poetry": false,
+      "analytical": "And he made the breastpiece [sacred-pouch], [the] work of a skilled designer, like [the] workmanship of [the] ephod: [of] gold, blue, and purple, and scarlet yarn, and twisted fine-linen.",
+      "literary": "He made the breastpiece, crafted by a skilled designer like the craftsmanship of the ephod: of gold, blue and purple and scarlet yarn, and finely twisted linen.",
+      "dynamic": "Next, he made the breastpiece, skillfully woven by a master designer in the same style as the ephod, from gold thread, blue, purple, and scarlet yarn, and finely twisted linen.",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 2 (vv. 8–21, the Breastpiece and its twelve tribal gemstones, fulfilling 28:15–28). CRITICAL OSHB OVERRIDE: וְשֵׁשׁ (‘and fine linen,’ H8336a) prints ‘alabaster’ and is mis-tagged cardinal ‘six.’ Locks הַחֹשֶׁן (H2833, ‘the breastpiece [sacred-pouch],’ never metal ‘breastplate’; note ch. 39 omits both the liturgical title ‘of judgment’ and the Urim and Thummim of 28:30, which Moses later places inside the pouch during Aaron’s ordination in Lev 8:8). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:15 (Καὶ ἐποίησαν λόγιον..., using plural verb against MT singular וַיַּעַשׂ). VERIFIED QUMRAN DSS: 4Q17 is extant across 39:3–24."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-39-P2",
+      "is_poetry": false,
+      "analytical": "Square it was; folded-double they made the breastpiece—a span its length and a span its width, folded-double.",
+      "literary": "It was square; they made the breastpiece folded double, a span in length and a span in width when folded double.",
+      "dynamic": "It was square and folded double, measuring a span long and a span wide when folded.",
+      "exegetical_note": "Directly fulfills 28:16, repeating Qal passive participle כָּפוּל (כָּפַל H3717, ‘folded double’) twice to make clear that the finished square measurement of one זֶרֶת (‘span,’ H2239, ~22.5 cm / ~9 in) applied after folding the woven rectangle in half to form a sturdy double-layered pouch. SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:16 (τετράγωνον διπλοῦν ἐποίησαν τὸ λόγιον, σπιθαμῆς τὸ μῆκος καὶ σπιθαμῆς τὸ εὖρος διπλοῦν). VERIFIED QUMRAN DSS: 4Q17 is extant across 39:3–24."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-39-P2",
+      "is_poetry": false,
+      "analytical": "And they set in it four rows of stone: a row [of] carnelian [sardius], chrysolite [topaz], and emerald [beryl]—the first row;",
+      "literary": "And they set in it four rows of stones. A row of carnelian, chrysolite, and emerald was the first row;",
+      "dynamic": "They mounted four rows of gemstones on it. The first row held carnelian, chrysolite, and emerald;",
+      "exegetical_note": "Locks Row 1 of the twelve breastpiece gemstones identically with Exod 28:17 across all three tiers (noting that ancient Hebrew gem names classify stones chiefly by color and luster rather than modern chemical mineralogy): (1) אֹדֶם (H124; Swete LXX 36:17 σάρδιον) = red ‘carnelian’ (traditionally ‘sardius’); (2) פִּטְדָה (H6357; LXX τοπάζιον) = greenish-yellow Red Sea peridot/‘chrysolite’ (traditionally ‘topaz’); (3) בָּרֶקֶת (H1304; LXX σμάραγδος) = green ‘emerald’ (or beryl). Piel wayyiqtol וַיְמַלְאוּ (‘filled / set,’ מָלֵא H4390) executes the cognate command of 28:17. SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:17. VERIFIED QUMRAN DSS: 4Q17 is extant across 39:3–24."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-39-P2",
+      "is_poetry": false,
+      "analytical": "and the second row: turquoise [carbuncle], lapis lazuli [sapphire], and quartz [hard-gem];",
+      "literary": "and the second row: turquoise, lapis lazuli, and quartz;",
+      "dynamic": "the second row held turquoise, lapis lazuli, and quartz;",
+      "exegetical_note": "Concise 5-token verse locking Row 2 identically with Exod 28:18 across all three tiers: (1) נֹפֶךְ (H5306, likely Egyptian loanword mfkꜣt Sinai ‘turquoise’; Swete LXX 36:18 ἄνθραξ ‘carbuncle / red garnet’); (2) סַפִּיר (H5601, deep blue gold-flecked ‘lapis lazuli,’ traditionally ‘sapphire’; LXX σάπφειρος); (3) יַהֲלֹם (H3095, uncertain hard gem rendered ‘quartz’—avoiding anachronistic ‘diamond’ while preserving ‘jasper’ for exact Semitic cognate יָשְׁפֵה in v. 13, whereas Swete LXX places ἴασπις here). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:18. VERIFIED QUMRAN DSS: 4Q17 is extant across 39:3–24."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-39-P2",
+      "is_poetry": false,
+      "analytical": "and the third row: jacinth [ligure], agate, and amethyst;",
+      "literary": "and the third row: jacinth, agate, and amethyst;",
+      "dynamic": "the third row held jacinth, agate, and amethyst;",
+      "exegetical_note": "Concise 5-token verse locking Row 3 identically with Exod 28:19 across all three tiers—all three Hebrew gemstone nouns occur nowhere else in the OT outside 28:19 and 39:12: (1) לֶשֶׁם (H3958; Swete LXX 36:19 λιγύριον ‘ligure’) = orange-red ‘jacinth’; (2) שְׁבוֹ (H7618, Akkadian šubû; LXX ἀχάτης) = banded ‘agate’; (3) אַחְלָמָה (H306; LXX ἀμέθυστος) = purple ‘amethyst.’ SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:19. VERIFIED QUMRAN DSS: 4Q17 is extant across 39:3–24."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-39-P2",
+      "is_poetry": false,
+      "analytical": "and the fourth row: beryl [chrysolite], onyx, and jasper—enclosed in filigree-settings of gold in their mountings.",
+      "literary": "and the fourth row: beryl, onyx, and jasper. They were enclosed in gold filigree in their settings.",
+      "dynamic": "and the fourth row held beryl, onyx, and jasper. All twelve stones were enclosed in gold filigree settings.",
+      "exegetical_note": "Locks Row 4 identically with Exod 28:20 across all three tiers: (1) תַּרְשִׁישׁ (H8658; Swete LXX 36:20 χρυσόλιθον) = ‘beryl’; (2) שֹׁהַם (H7718; LXX βηρύλλιον) = ‘onyx’; (3) יָשְׁפֵה (H3471, exact Semitic cognate of Akkadian yašpû and English ‘jasper’; LXX ὀνύχιον). Notice MT here employs Hophal passive participle phrase מוּסַבֹּת מִשְׁבְּצוֹת זָהָב (‘enclosed in gold filigree settings,’ matching 28:11; 39:6) rather than the Pual מְשֻׁבָּצִים זָהָב of 28:20, securing all twelve gems in their mountings (בְּמִלֻּאֹתָם H4396). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:20 (περικεκυκλωμένα χρυσίῳ καὶ συνδεδεμένα χρυσίῳ). VERIFIED QUMRAN DSS: 4Q17 is extant across 39:3–24."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-39-P2",
+      "is_poetry": false,
+      "analytical": "And the stones [were] according to [the] names of [the] sons of Israel—they [were] twelve, according to their names; [like the] engravings of a signet, each according to its name, for [the] twelve tribes.",
+      "literary": "The stones corresponded to the names of the sons of Israel—there were twelve, according to their names; carved like signet engravings, each with its own name, for the twelve tribes.",
+      "dynamic": "There were twelve stones in all, corresponding to the names of the sons of Israel; each stone was engraved like a seal with the name of one of the twelve tribes.",
+      "exegetical_note": "FOUR OSHB OVERRIDES: All three tokens of עַל (‘according to / with,’ H5921) print ‘forasmuch as,’ and locked שָׁבֶט (‘tribe,’ H7626) prints only ‘rod; staff; club; sceptre.’ Directly fulfills 28:21, replacing future verb תִּהְיֶיןָ with nominal 3fp pronoun הֵנָּה (‘they [were] twelve’) and retaining distributive idiom אִישׁ עַל־שְׁמוֹ (‘each according to its name’) in crisp signet engraving (פִּתּוּחֵי חֹתָם). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:21. VERIFIED QUMRAN DSS: 4Q17 is extant across 39:3–24."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-39-P2",
+      "is_poetry": false,
+      "analytical": "And they made upon [for] the breastpiece twisted chains, [the] work of braided-cord, [of] pure gold.",
+      "literary": "They made for the breastpiece twisted chains like cords, of pure gold.",
+      "dynamic": "For the breastpiece they made twisted chains of pure gold, braided like cords.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (‘for / upon,’ H5921) prints ‘forasmuch as.’ Directly fulfills 28:22, using standard plural שַׁרְשְׁרֹת (H8333, vs. the shorter orthographic doublet שַׁרְשֹׁת H8331 in 28:22) alongside abstract noun גַּבְלֻת (H1383, ‘twisting/braiding’) and מַעֲשֵׂה עֲבֹת (H5688, ‘braided-cord work’) of pure gold (זָהָב טָהוֹר). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:22 (Καὶ ἐποίησαν ἐπὶ τὸ λόγιον κροσοὺς συνπεπλεγμένους, ἔργον ἐμπλοκίου, ἐκ χρυσίου καθαροῦ). VERIFIED QUMRAN DSS: 4Q17 is extant across 39:3–24."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-39-P2",
+      "is_poetry": false,
+      "analytical": "And they made two filigree-settings of gold and two rings of gold, and they put the two rings upon [the] two edges [corners] of the breastpiece.",
+      "literary": "They made two filigree settings of gold and two gold rings, and put the two rings on the two edges of the breastpiece.",
+      "dynamic": "They also made two gold filigree settings and two gold rings, and fastened the two rings to the two upper corners of the breastpiece.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (‘upon / on,’ H5921) prints ‘forasmuch as.’ Combines the gold filigree mounts of 28:13 (here explicitly numbered שְׁתֵּי ‘two’) with the upper breastpiece rings of 28:23. MAJOR SWETE LXX TEXT-CRITICAL NOTE (LXX 36:23–29): Although Swete LXX omitted the breastpiece-ring instructions in MT 28:23–28, Swete LXX DOES preserve the entire breastpiece-suspension execution across LXX 36:23–29 (LXX 36:23–24 = MT 39:16), confirming the antiquity of MT’s suspension hardware! VERIFIED QUMRAN DSS: 4Q17 is extant across 39:3–24."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-39-P2",
+      "is_poetry": false,
+      "analytical": "And they put [the] two braided-cords of gold on the two rings at [the] edges [corners] of the breastpiece;",
+      "literary": "They put the two braided cords of gold into the two rings at the edges of the breastpiece;",
+      "dynamic": "Then they fastened the two braided gold cords to the two rings at the corners of the breastpiece,",
+      "exegetical_note": "OSHB OVERRIDE (2×): Both tokens of עַל (‘on / at,’ H5921) print ‘forasmuch as.’ Directly fulfills 28:24, employing the appositional definite construction שְׁתֵּי הָעֲבֹתֹת הַזָּהָב (‘the two braided cords, the gold [ones],’ vs. construct שְׁתֵּי עֲבֹתֹת הַזָּהָב in 28:24). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:25. VERIFIED QUMRAN DSS: 4Q17 is extant across 39:3–24."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-39-P2",
+      "is_poetry": false,
+      "analytical": "and the two [other] ends of the two braided-cords they put upon the two filigree-settings, and they attached them upon [the] shoulder-pieces of the ephod at [the] front of its face.",
+      "literary": "and the other two ends of the two cords they attached to the two filigree settings, and so fastened them to the shoulder pieces of the ephod in front.",
+      "dynamic": "and attached the other two ends of the cords to the two filigree settings, fastening them to the front of the shoulder straps of the ephod.",
+      "exegetical_note": "OSHB OVERRIDE (2×): Both tokens of עַל (‘upon / to,’ H5921) print ‘forasmuch as.’ Directly fulfills 28:25, adding explicit 3mp suffix in וַיִּתְּנֻם (‘and they attached them’) to secure the gold filigree mounts onto the front of the ephod’s shoulder pieces (אֶל־מוּל פָּנָיו). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:26. VERIFIED QUMRAN DSS: 4Q17 is extant across 39:3–24."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-39-P2",
+      "is_poetry": false,
+      "analytical": "And they made two rings of gold and set [them] upon [the] two [other] edges [corners] of the breastpiece, upon its lip [edge] that [was] toward [the] side of the ephod, inward.",
+      "literary": "They made two more rings of gold and put them on the two other edges of the breastpiece, on its inner edge facing the ephod.",
+      "dynamic": "They made two more gold rings and attached them to the other two corners of the breastpiece, along the inside edge next to the ephod.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Token 16 בָּיְתָה (‘inward / on the inner side,’ בַּיִת H1004a + directional -â, matching 28:26) prints erroneous homograph gloss H1004b (‘between’); also both occurrences of עַל (‘upon / on,’ H5921) print ‘forasmuch as.’ Directly fulfills 28:26, fastening the lower pair of gold rings along the concealed inner hem (עַל־שְׂפָתוֹ, lit. ‘on its lip,’ H8193) facing inward toward the ephod. SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:27 (ἐπὶ τὸ ἄκρον τοῦ ὀπισθίου τῆς ἐπωμίδος ἔσωθεν). VERIFIED QUMRAN DSS: 4Q17 is extant across 39:3–24."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-39-P2",
+      "is_poetry": false,
+      "analytical": "And they made two rings of gold and put them upon [the] two shoulder-pieces of the ephod underneath, opposite its front, close to its seam [place-of-joining], above [the] skillfully-woven-waistband of the ephod.",
+      "literary": "They also made two rings of gold and attached them to the lower front of the two shoulder pieces of the ephod, close to its seam, just above the skillfully woven waistband of the ephod.",
+      "dynamic": "They made two additional gold rings and fastened them low on the front of the two shoulder straps of the ephod, near the seam just above the skillfully woven waistband.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (‘upon / to,’ H5921) prints ‘forasmuch as.’ Directly fulfills 28:27 verbatim, mounting the third pair of gold rings low (מִלְמַטָּה) on the front of the ephod’s shoulder pieces beside its seam (מֶחְבַּרְתּוֹ H4225) just above locked חֵשֶׁב הָאֵפֹד (‘the skillfully woven waistband of the ephod,’ H2805). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:28, condensing sharply to καὶ ἐποίησαν δύο δακτυλίους χρυσοῦς, καὶ ἐπέθηκαν ἐπ᾽ ἀμφοτέρους τοὺς ὤμους τῆς ἐπωμίδος (omitting the lower-front seam and waistband coordinates). VERIFIED QUMRAN DSS: 4Q17 is extant across 39:3–24."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-39-P2",
+      "is_poetry": false,
+      "analytical": "And they bound the breastpiece by its rings to [the] rings of the ephod with a cord of blue, to be upon [above] [the] skillfully-woven-waistband of the ephod, so that the breastpiece would not be displaced from upon the ephod—just as YHWH had commanded Moses.",
+      "literary": "And they bound the breastpiece by its rings to the rings of the ephod with a cord of blue, so that it rested above the skillfully woven waistband of the ephod, and the breastpiece would not come loose from the ephod, just as Yahweh had commanded Moses.",
+      "dynamic": "Then they tied the breastpiece by its rings to the rings of the ephod with a blue cord, keeping it positioned above the skillfully woven waistband so that the breastpiece would not come loose from the ephod, just as Yahweh had commanded Moses.",
+      "exegetical_note": "FOURTH OF 11× H3068 TOKENS IN EXODUS 39 (‘YHWH’ in OAV, ‘Yahweh’ in OLV/ODV; fourth of seven obedience refrains across vv. 1–31). OSHB OVERRIDE (2×): Both עַל (‘above’) and מֵעַל (‘from upon,’ H5921) print ‘forasmuch as.’ Directly fulfills 28:28—critically spelling מִטַּבְּעֹתָיו (‘by its rings’) plene with yod here, directly confirming the Masoretic Qere against defective Ketiv מטבעתו at 28:28! Reuses the pair of rare verbs occurring in the Hebrew Bible exclusively at 28:28 and here: Qal רָכַס (H7405, ‘bind/lash’) and Niphal זָחַח (H2118, ‘be displaced / come loose’). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:29 (καὶ συνέσφιγξεν τὸ λόγιον ἀπὸ τῶν δακτυλίων... ἵνα μὴ χαλᾶται), confirming plural ‘rings.’ VERIFIED QUMRAN DSS: 4Q17 is extant across 39:3–24."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-39-P3",
+      "is_poetry": false,
+      "analytical": "And he made the robe of the ephod, [the] work of a weaver, entirely [of] blue;",
+      "literary": "He also made the robe of the ephod, the work of a weaver, entirely of blue;",
+      "dynamic": "Next, he made the robe of the ephod, woven by a skilled weaver entirely out of blue cloth.",
+      "exegetical_note": "Launches Pericope 3 (vv. 22–31, the blue robe, fine-linen tunics, headgear, undergarments, sash, and golden frontlet, executing 28:31–42). Directly fulfills 28:31, adding craft designation מַעֲשֵׂה אֹרֵג (‘work of a weaver,’ אָרַג H707) to locked מְעִיל הָאֵפֹד (‘the robe of the ephod,’ H4598 + H646) and כְּלִיל תְּכֵלֶת (‘entirely of violet-blue,’ H3632 + H8504). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:30 (Καὶ ἐποίησαν τὸν ὑποδύτην ὑπὸ τὴν ἐπωμίδα, ἔργον ὑφαντὸν ὅλον ὑακίνθινον). VERIFIED QUMRAN DSS: 4Q17 is extant across 39:3–24."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EXO-39-P3",
+      "is_poetry": false,
+      "analytical": "and [the] opening [mouth] of the robe [was] in its middle, like [the] opening of a woven-corselet, [with] a border [lip] around its opening, [so that] it would not be torn.",
+      "literary": "and the opening of the robe in its center was like the collar of a woven corselet, with a binding around the opening, so that it would not tear.",
+      "dynamic": "The opening in the center of the robe was woven like the neck of a tunic of armor, with a reinforced border all around the collar so that it would not tear.",
+      "exegetical_note": "Directly fulfills 28:32, retaining concrete anatomical idioms פִי־הַמְּעִיל (lit. ‘mouth of the robe,’ H6310) and שָׂפָה (‘lip / binding,’ H8193), rare Egyptian loanword תַחְרָא (H8473, ‘woven corselet / coat of mail,’ occurring solely in 28:32 and here), and Niphal durability clause לֹא יִקָּרֵעַ (קָרַע H7167, ‘would not tear,’ resonating with the prohibition against the high priest tearing his vestments in mourning, Lev 10:6; 21:10). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:31 (ᾤαν ἔχον κύκλῳ τὸ περιστόμιον ἀδιάλυτον ‘having an unbreakable hem around the neck-opening’). VERIFIED QUMRAN DSS: 4Q17 is extant across 39:3–24."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EXO-39-P3",
+      "is_poetry": false,
+      "analytical": "And they made upon [the] hem of the robe pomegranates of blue, and purple, and scarlet yarn, twisted.",
+      "literary": "On the hem of the robe they made pomegranates of blue, purple, and scarlet yarn, finely twisted.",
+      "dynamic": "Around the hem of the robe they made pomegranates of twisted blue, purple, and scarlet yarn.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (‘upon / on,’ H5921) prints ‘forasmuch as.’ Directly fulfills 28:33a (שׁוּלֵי H7757 ‘hem / skirt’ + רִמּוֹנֵי H7416 ‘pomegranates’). TEXT-CRITICAL DETAIL: MT ends with Hophal passive participle מָשְׁזָר (‘twisted,’ H7806) modifying the three dyed yarns directly without וְשֵׁשׁ (‘and fine linen’), whereas both Samaritan Pentateuch and Swete LXX 36:32 (καὶ βύσσου κεκλωσμένης ‘and twisted fine linen,’ harmonizing with LXX 28:29) insert ‘fine linen’ before ‘twisted.’ Primary tiers strictly follow MT. VERIFIED QUMRAN DSS: 4QExod-Levᶠ (4Q17) closes its extant ch. 39 coverage here (39:3–24); zero verified Qumran scrolls survive for 39:25–43."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EXO-39-P3",
+      "is_poetry": false,
+      "analytical": "And they made bells of pure gold, and they put the bells in [the] midst of the pomegranates upon [the] hem of the robe all around, in [the] midst of the pomegranates:",
+      "literary": "They also made bells of pure gold, and put the bells between the pomegranates all around the hem of the robe, between the pomegranates:",
+      "dynamic": "They also made bells of pure gold and fastened them between the pomegranates all the way around the hem of the robe:",
+      "exegetical_note": "OSHB OVERRIDE: עַל (‘upon / around,’ H5921) prints ‘forasmuch as.’ Directly fulfills 28:33b, adding טָהוֹר (‘pure’ gold) and repeating בְּתוֹךְ הָרִמֹּנִים (‘between the pomegranates’) for rhythmic emphasis around the skirt of the robe (פַעֲמֹנֵי H6472, 7× OT/Torah: Exod 28:33, 34 bis; 39:25 bis, 26 bis). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:33 (καὶ ἐποίησαν κώδωνας χρυσοῦς...), omitting ‘pure’ and the repeated closing phrase. No verified Qumran scroll is extant for 39:25–43."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EXO-39-P3",
+      "is_poetry": false,
+      "analytical": "a bell and a pomegranate, a bell and a pomegranate, upon [the] hem of the robe all around, for ministering—just as YHWH had commanded Moses.",
+      "literary": "a bell and a pomegranate, a bell and a pomegranate, all around the hem of the robe, for ministering, just as Yahweh had commanded Moses.",
+      "dynamic": "a bell and a pomegranate, alternating with a bell and a pomegranate, all around the hem of the robe worn for ministering, just as Yahweh had commanded Moses.",
+      "exegetical_note": "FIFTH OF 11× H3068 TOKENS IN EXODUS 39 (‘YHWH’ in OAV, ‘Yahweh’ in OLV/ODV; fifth of seven obedience refrains across vv. 1–31). OSHB OVERRIDE: עַל (‘upon / around,’ H5921) prints ‘forasmuch as.’ Directly fulfills the alternating bell-and-pomegranate sequence of 28:34–35 (פַּעֲמֹן וְרִמֹּן פַּעֲמֹן וְרִמֹּן, omitting ‘gold’ already stated in v. 25) and liturgical purpose infinitive לְשָׁרֵת (שָׁרַת H8334, ‘for ministering’). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:34 (κώδων χρυσοῦς καὶ ῥοίσκος..., retaining ‘golden’ from 28:34 without doubling the pair)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EXO-39-P3",
+      "is_poetry": false,
+      "analytical": "And they made the tunics [of] fine-linen, [the] work of a weaver, for Aaron and for his sons,",
+      "literary": "They also made the tunics of fine linen, the work of a weaver, for Aaron and his sons,",
+      "dynamic": "They wove the tunics of fine linen for Aaron and his sons,",
+      "exegetical_note": "WLC opens a paragraph break grouping the fine-linen inner garments of Aaron and his sons (vv. 27–29, fulfilling 28:39–40, 42). CRITICAL OSHB OVERRIDE: שֵׁשׁ (‘fine linen,’ H8336a) prints erroneous homograph gloss ‘alabaster’ and is mis-tagged cardinal adjective ‘six’ (HAcfsa). Pairs הַכָּתְנֹת (כְּתֹנֶת H3801, ‘tunics’) with מַעֲשֵׂה אֹרֵג (‘work of a weaver,’ H707, matching v. 22). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:35 (Καὶ ἐποίησαν χιτῶνας βυσσίνους ἔργον ὑφαντὸν Ἀαρὼν καὶ τοῖς υἱοῖς αὐτοῦ)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EXO-39-P3",
+      "is_poetry": false,
+      "analytical": "and the turban [of] fine-linen, and the ornamental-headdresses of the caps [headbands] [of] fine-linen, and the linen undergarments [of] twisted fine-linen,",
+      "literary": "and the turban of fine linen, and the ornamental caps of fine linen, and the linen undergarments of finely twisted linen,",
+      "dynamic": "along with the fine linen turban, the ornamental caps of fine linen, and the undergarments of finely twisted linen,",
+      "exegetical_note": "THREE CRITICAL OSHB OVERRIDES: All three tokens of שֵׁשׁ (‘fine linen,’ H8336a, tokens 3, 7, 11) print ‘alabaster’ and are mis-tagged cardinal ‘six’! Strictly preserves the Hebrew distinction between Aaron’s wrapped מִצְנֶפֶת (H4701, ‘turban’) and his sons’ fitted מִגְבָּעֹת (H4021, ‘caps / headbands,’ dignified here with construct noun פַּאֲרֵי, פְּאֵר H6287 ‘ornamental headdresses / beauty,’ echoing לְתִפְאָרֶת in 28:40), followed by locked מִכְנְסֵי הַבָּד (H4370 + H906, ‘linen undergarments’ of 28:42, adding שֵׁשׁ מָשְׁזָר ‘finely twisted linen’). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:36 (καὶ τὰς κιδάρεις ἐκ βύσσου, καὶ τὴν μίτραν ἐκ βύσσου, καὶ τὰ περισκελῆ ἐκ βύσσου κεκλωσμένης), reversing the order of the plural caps and singular turban."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EXO-39-P3",
+      "is_poetry": false,
+      "analytical": "and the sash [of] twisted fine-linen, and blue, and purple, and scarlet yarn, [the] work of an embroiderer—just as YHWH had commanded Moses.",
+      "literary": "and the sash of finely twisted linen, and of blue, purple, and scarlet yarn, the work of an embroiderer, just as Yahweh had commanded Moses.",
+      "dynamic": "and the sash of finely twisted linen and blue, purple, and scarlet yarn, crafted with the needlework of an embroiderer, just as Yahweh had commanded Moses.",
+      "exegetical_note": "SIXTH OF 11× H3068 TOKENS IN EXODUS 39 (‘YHWH’ in OAV, ‘Yahweh’ in OLV/ODV; sixth of seven obedience refrains across vv. 1–31). CRITICAL OSHB OVERRIDE: שֵׁשׁ (‘fine linen,’ H8336a) prints ‘alabaster’ and is mis-tagged cardinal ‘six.’ Directly fulfills the sash command of 28:39b (אַבְנֵט H73 + מַעֲשֵׂה רֹקֵם ‘work of an embroiderer,’ H7551), adding the explicit palette of all four sanctuary textiles. SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 36:37, pluralizing to τὰς ζώνας αὐτῶν (‘their sashes’) to include Aaron’s sons (cf. 28:40)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "EXO-39-P3",
+      "is_poetry": false,
+      "analytical": "And they made the shining-plate [rosette] of the holy diadem [crown] [of] pure gold, and they wrote upon it an inscription, [like the] engravings of a signet: “Holy to YHWH.”",
+      "literary": "And they made the plate of the holy crown of pure gold, and inscribed it like signet engravings: “Holy to Yahweh.”",
+      "dynamic": "They also made the medallion of the sacred crown from pure gold and inscribed on it like a seal these words: “Holy to Yahweh.”",
+      "exegetical_note": "WLC opens a paragraph break crowning the high-priestly vestments with the golden frontlet (vv. 30–31, fulfilling 28:36–38). SEVENTH OF 11× H3068 TOKENS IN EXODUS 39 (the engraved motto קֹדֶשׁ לַיהוָה, ‘Holy to YHWH / Holy to Yahweh,’ locked verbatim with 28:36!). OSHB OVERRIDE: עָלָיו (‘upon it,’ H5921) prints ‘forasmuch as.’ Expands the צִיץ (H6731, ‘shining-plate / rosette / medallion’) of 28:36 with royal-priestly construct נֵזֶר־הַקֹּדֶשׁ (נֶזֶר H5145, ‘diadem / crown of consecration,’ cf. 29:6; Lev 8:9; 2 Sam 1:10) and cognate phrasing וַיִּכְתְּבוּ ... מִכְתַּב פִּתּוּחֵי חוֹתָם (‘wrote an inscription like the engravings of a signet,’ H3789 + H4385). SWETE LXX LOCATION: MT 39:30a corresponds to Swete LXX 36:38 (Καὶ ἐποίησαν τὸ πέταλον τὸ χρυσοῦν, ἀφόρισμα τοῦ ἁγίου, χρυσίου καθαροῦ), while MT 39:30b–31 stood at Swete LXX 36:39–40 (extending past the 38-verse length of MT ch. 36 in source JSON)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "EXO-39-P3",
+      "is_poetry": false,
+      "analytical": "And they put upon it a cord of blue, to fasten [put it] upon the turban above—just as YHWH had commanded Moses.",
+      "literary": "And they tied to it a cord of blue to fasten it high on the turban, just as Yahweh had commanded Moses.",
+      "dynamic": "They attached a blue cord to it to fasten it high on the turban, just as Yahweh had commanded Moses.",
+      "exegetical_note": "EIGHTH OF 11× H3068 TOKENS IN EXODUS 39 (‘YHWH’ in OAV, ‘Yahweh’ in OLV/ODV)—completing an exact SEVENFOLD obedience refrain (כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה, vv. 1, 5, 7, 21, 26, 29, 31) across the priestly vestments! OSHB OVERRIDE (2×): Both עָלָיו and עַל (H5921) print ‘forasmuch as.’ Directly fulfills 28:37 (פְּתִיל תְּכֵלֶת ‘cord of blue’ + הַמִּצְנֶפֶת ‘the turban’), adding spatial adverb מִלְמָעְלָה (‘above / high on,’ H4605) to mark its elevated brow placement. SWETE LXX LOCATION: Stands at Swete LXX 36:40, closing the relocated Greek priestly-garment section at the end of LXX ch. 36."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "EXO-39-P4",
+      "is_poetry": false,
+      "analytical": "And all [the] work [service] of [the] tabernacle of [the] tent of meeting was finished; and [the] sons of Israel did according to all that YHWH had commanded Moses—so they did.",
+      "literary": "Thus all the work of the tabernacle of the tent of meeting was finished; everything Yahweh had commanded Moses, the people of Israel carried out.",
+      "dynamic": "So all the work on the tabernacle, the tent of meeting, was completed. The Israelites carried out everything just as Yahweh had commanded Moses.",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 4 (vv. 32–43, the grand presentation, inspection, and creation-echo blessing of the completed sanctuary). NINTH OF 11× H3068 TOKENS IN EXODUS 39 (‘YHWH’ in OAV, ‘Yahweh’ in OLV/ODV; eighth obedience refrain). OSHB OVERRIDE: Demonstrative כֵּן (‘so / thus,’ H3651) prints ‘forasmuch as.’ CREATION-TO-SANCTUARY ECHO #1 (GEN 2:1–2): Qal wayyiqtol וַתֵּכֶל (‘was finished / completed,’ כָּלָה H3615) directly echoes the completion of creation in Gen 2:1 (וַיְכֻלּוּ הַשָּׁמַיִם וְהָאָרֶץ, paired with 40:33 וַיְכַל מֹשֶׁה echoing Gen 2:2), casting the completed Tabernacle as a miniature cosmos restored for God’s presence. Unites locked מִשְׁכָּן (‘tabernacle,’ H4908) and אֹהֶל מוֹעֵד (‘tent of meeting,’ H168 + H4150) in double construct מִשְׁכַּן אֹהֶל מוֹעֵד, framed by emphatic inclusio וַיַּעֲשׂוּ ... כֵּן עָשׂוּ (‘they did ... so they did’). SWETE LXX LOCATION: Swete LXX omits the opening וַתֵּכֶל clause here, having placed the obedience clause at LXX 39:11 right after the bronze tally."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "EXO-39-P4",
+      "is_poetry": false,
+      "analytical": "And they brought the dwelling-place [tabernacle] to Moses—the tent and all its utensils [furnishings]: its clasps, its frames [upright-boards], its crossbars, and its pillars, and its bases;",
+      "literary": "Then they brought the tabernacle to Moses: the tent and all its furnishings, its clasps, its frames, its crossbars, its pillars, and its bases;",
+      "dynamic": "Then they brought the entire tabernacle to Moses: the outer tent and all its furnishings—its clasps, upright frames, crossbars, posts, and bases;",
+      "exegetical_note": "WLC opens a paragraph break launching the nine-verse inventory of completed components brought before Moses for official inspection (vv. 33–41, closely mirroring 35:11–19). MASORETIC KETIV / QERE HARD LOCK (2ND OF 2 K/Q PAIRS IN EXODUS 39): Token 13 writes Ketiv בריחו (defective plural suffix omitting medial yod, appearing singular בְּרִיחוֹ ‘its bar’) and reads Qere בְּרִיחָיו (‘its crossbars / bars,’ בְּרִיחַ H1280 plural + 3ms suffix -āw, referring to the fifteen acacia crossbars of 36:31–33 and harmonizing with the surrounding plene plurals קְרָסָיו, קְרָשָׁיו, וְעַמֻּדָיו, וַאֲדָנָיו). Primary tiers strictly follow the Masoretic Qere per Charter §5.2. Harmonizes all structural nouns verbatim with 35:11 (‘clasps,’ ‘frames [upright-boards],’ ‘crossbars,’ ‘pillars,’ ‘bases’). SWETE LXX OFFSET NOTE: Although source JSON marks 39:24–43 unaligned solely because Swete LXX ch. 39 ends at v. 23, the true Greek counterpart stands at Swete LXX 39:14 (Καὶ ἤνεγκαν τὰς στολὰς πρὸς Μωυσῆν, καὶ τὴν σκηνὴν καὶ τὰ σκεύη αὐτῆς καὶ τὰς βάσεις καὶ τοὺς μοχλοὺς αὐτῆς καὶ τοὺς στύλους), confirming plural Qere τοὺς μοχλοὺς αὐτῆς (‘its bars’) while moving the priestly garments to the front of the list."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "EXO-39-P4",
+      "is_poetry": false,
+      "analytical": "and the covering of skins of rams dyed-red, and the covering of tahash-skins [fine-leather], and the curtain [inner-veil] of the screen;",
+      "literary": "the covering of ram skins dyed red, the covering of fine leather, and the screening curtain;",
+      "dynamic": "the covering of ram skins dyed red, the covering of fine leather, and the shielding inner curtain;",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: הָאֵילִם (אַיִל H352a, ‘rams’) prints erroneous homograph gloss H352b (‘leader; chief’)! Harmonizes all three phrases verbatim with 35:7, 12 and 36:19: עוֹרֹת הָאֵילִם הַמְאָדָּמִים (‘ram skins dyed red’), עֹרֹת הַתְּחָשִׁים (תַּחַשׁ H8476, ‘tahash-skins [fine-leather] / fine leather,’ cognate with Egyptian tḥs tanned leather or Arabic tuḫas sea-cow/dugong; Swete LXX 39:21 δέρματα ὑακίνθινα ‘hyacinth-dyed skins,’ never anachronistic ‘badger skins’), and locked פָּרֹכֶת הַמָּסָךְ (H6532 + H4539, ‘screening curtain / shielding inner curtain’). SWETE LXX LOCATION: Relocated near the end of the Greek presentation inventory at Swete LXX 39:21 (omitting פָּרֹכֶת הַמָּסָךְ)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "EXO-39-P4",
+      "is_poetry": false,
+      "analytical": "the ark of the testimony [covenant-stipulation], and its poles, and the atonement-cover [propitiatory];",
+      "literary": "the ark of the testimony with its poles and the atonement cover;",
+      "dynamic": "the ark of the covenant tablets with its carrying poles and the atonement cover;",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: בַּדָּיו (‘its poles,’ בַּד II H905b) prints erroneous homograph gloss H905a (‘separation; alone’). Locks all three innermost sanctuary terms identically with 35:12 and 37:1–9: אֲרֹן הָעֵדֻת (‘ark of the testimony / covenant tablets,’ H727 + H5715), בַּדָּיו (‘its poles’), and Charter-locked הַכַּפֹּרֶת (H3727, ‘atonement-cover [propitiatory] / atonement cover’). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 39:15 (καὶ τὴν κιβωτὸν τῆς διαθήκης καὶ τοὺς διωστῆρας αὐτῆς), calling it ‘the ark of the covenant’ and omitting explicit mention of the atonement cover."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "EXO-39-P4",
+      "is_poetry": false,
+      "analytical": "the table, all its utensils, and [the] bread of the face [Presence];",
+      "literary": "the table with all its utensils, and the bread of the Presence;",
+      "dynamic": "the table with all its utensils and the bread of the Presence;",
+      "exegetical_note": "Harmonizes verbatim with 25:30 and 35:13, pairing locked שֻׁלְחָן (‘table,’ H7979) and לֶחֶם הַפָּנִים (lit. ‘bread of the face,’ i.e., ‘bread of the Presence,’ the twelve consecrated loaves set perpetually before Yahweh inside the Holy Place). SWETE LXX LOCATION: Parallel Greek is placed after the lampstand at Swete LXX 39:18 (καὶ τὴν τράπεζαν τῆς προθέσεως καὶ πάντα τὰ αὐτῆς σκεύη καὶ τοὺς ἄρτους τοὺς προκειμένους)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "EXO-39-P4",
+      "is_poetry": false,
+      "analytical": "the pure lampstand, its lamps—[the] lamps of the arrangement [ordered-row]—and all its utensils, and [the] oil for the light-bearer [light];",
+      "literary": "the lampstand of pure gold and its lamps—the lamps to be set in order—and all its utensils, and the oil for the light;",
+      "dynamic": "the pure gold lampstand with its row of lamps, all its accessories, and the olive oil for the light;",
+      "exegetical_note": "Locks הַמְּנֹרָה הַטְּהֹרָה (H4501 + H2889, ‘the pure [gold] lampstand,’ never ‘candlestick’) and שֶׁמֶן הַמָּאוֹר (H8081 + H3974, ‘oil for the light-bearer / light,’ matching 27:20; 35:14 and evoking the celestial luminaries of Gen 1:14–16). Appositional phrase נֵרֹת הַמַּעֲרָכָה (מַעֲרָכָה H4634, ‘row / orderly arrangement,’ from עָרַךְ ‘arrange/tend’ in 27:21) designates the seven golden lamps mounted in symmetrical array across the lampstand’s branches and shaft (37:23). SWETE LXX LOCATION: Parallel Greek spans Swete LXX 39:16b–17 (καὶ τὴν λυχνίαν τὴν καθαρὰν καὶ τοὺς λύχνους αὐτῆς, λύχνους τῆς καύσεως, καὶ τὸ ἔλαιον τοῦ φωτός, rendering הַמַּעֲרָכָה functionally as τῆς καύσεως ‘of burning’)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "EXO-39-P4",
+      "is_poetry": false,
+      "analytical": "and the altar of gold, and the oil of the anointing, and the incense of the fragrant-spices, and [the] screen of [the] entrance of the tent;",
+      "literary": "the golden altar, the anointing oil, the fragrant incense, and the screen for the entrance of the tent;",
+      "dynamic": "the golden altar of incense, the anointing oil, the fragrant incense, and the screen for the entrance of the tent;",
+      "exegetical_note": "Completes the interior Holy Place inventory with מִזְבַּח הַזָּהָב (‘the golden altar [of incense],’ 37:25–28), locked שֶׁמֶן הַמִּשְׁחָה (‘anointing oil’), קְטֹרֶת הַסַּמִּים (‘fragrant incense,’ 37:29), and locked מָסַךְ פֶּתַח הָאֹהֶל (‘screen for the entrance of the tent,’ 36:37). SWETE LXX OMISSION: Parallel Greek at Swete LXX 39:16 mentions only a single unqualified τὸ θυσιαστήριον (‘the altar’) right before the anointing oil and incense, omitting explicit distinction of the Golden Incense Altar in keeping with its omission of MT 37:25–28."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "EXO-39-P4",
+      "is_poetry": false,
+      "analytical": "the altar of bronze, and the grating of bronze that [was] for it, its poles, and all its utensils; the basin [laver] and its stand [base];",
+      "literary": "the bronze altar and its bronze grating, its poles, and all its utensils; the basin and its stand;",
+      "dynamic": "the bronze altar with its bronze grating, its carrying poles, and all its utensils; the bronze basin and its stand;",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: בַּדָּיו (‘its poles,’ בַּד II H905b) prints homograph gloss H905a (‘separation; alone’). Steps outward into the courtyard to catalog the bronze altar with its grating, poles, and utensils (38:1–7) alongside locked הַכִּיֹּר וְאֶת־כַּנּוֹ (‘the basin [laver] and its stand [base],’ 38:8; defective spelling כִּיֹּר matching 30:28). SWETE LXX OMISSION: Swete LXX omits both the bronze grating and the Bronze Basin throughout its presentation inventory at LXX 39:14–21 (consistent with LXX’s omission of the basin across ch. 40)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "EXO-39-P4",
+      "is_poetry": false,
+      "analytical": "[the] hangings of the courtyard, its [f.] pillars, and its [f.] bases, and the screen for [the] gate of the courtyard, its [m.] cords, and its [f.] pegs, and all [the] utensils of [the] service of the dwelling-place [tabernacle], for [the] tent of meeting;",
+      "literary": "the hangings of the courtyard, its pillars, and its bases, and the screen for the gate of the courtyard, its cords, and its pegs; and all the utensils for the service of the tabernacle, for the tent of meeting;",
+      "dynamic": "the hangings of the courtyard with its posts and bases, the screen for the courtyard gate, its cords and tent pegs, and all the remaining equipment for the service of the tabernacle, the tent of meeting;",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: Both tokens of הֶחָצֵר (‘the courtyard,’ H2691a) print erroneous homograph gloss ‘village.’ Harmonizes verbatim with 35:17–18 (קַלְעֵי ‘hangings,’ מָסָךְ ‘screen,’ מֵיתָרָיו ‘cords’ H4340, יְתֵדֹתֶיהָ ‘pegs’ H3489). Interesting Hebrew grammatical variation: because חָצֵר (‘courtyard’) is common gender, its pronominal suffixes alternate within this verse between feminine (עַמֻּדֶיהָ, אֲדָנֶיהָ, יְתֵדֹתֶיהָ) and masculine (מֵיתָרָיו, or referring back to masculine מָסָךְ ‘screen’ / מִשְׁכָּן—marked transparently in OAV). SWETE LXX LOCATION: Parallel Greek spans Swete LXX 39:20–21 (omitting the courtyard bases and cords)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "EXO-39-P4",
+      "is_poetry": false,
+      "analytical": "the finely-woven [braided/service] garments to minister in the sanctuary [Holy Place], the garments of holiness for Aaron the priest, and [the] garments of his sons to serve-as-priests.",
+      "literary": "the finely woven garments for ministering in the Holy Place, the holy garments for Aaron the priest, and the garments of his sons for their service as priests.",
+      "dynamic": "and the finely woven garments for ministering in the Holy Place—both the sacred garments for Aaron the priest and the garments for his sons when they serve as priests.",
+      "exegetical_note": "Closes the nine-verse inspection inventory in structural inclusio with 35:19 and 39:1, locking בִּגְדֵי הַשְּׂרָד (‘finely woven garments,’ H8278, fourth and final occurrence in the Hebrew Bible!), לְשָׁרֵת בַּקֹּדֶשׁ (‘to minister in the Holy Place’), בִּגְדֵי הַקֹּדֶשׁ (‘holy/sacred garments’), and לְכַהֵן (כָּהַן H3547, ‘to serve as priests’). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 39:19 (καὶ τὰς στολὰς τοῦ ἁγίου αἵ εἰσιν Ἀαρών, καὶ τὰς στολὰς τῶν υἱῶν αὐτοῦ εἰς τὴν ἱερατίαν, omitting בִּגְדֵי הַשְּׂרָד here since it had already listed Aaron’s liturgical robes in LXX 39:13)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "EXO-39-P4",
+      "is_poetry": false,
+      "analytical": "According to all that YHWH had commanded Moses, so [the] sons of Israel did all the work [service].",
+      "literary": "In keeping with all that Yahweh had commanded Moses, the people of Israel completed all the work.",
+      "dynamic": "The Israelites had carried out all this work exactly as Yahweh had commanded Moses.",
+      "exegetical_note": "TENTH OF 11× H3068 TOKENS IN EXODUS 39 (‘YHWH’ in OAV, ‘Yahweh’ in OLV/ODV; ninth obedience refrain). OSHB OVERRIDE: Demonstrative כֵּן (‘so,’ H3651) prints ‘forasmuch as.’ Celebrates the unified obedience of the entire covenant nation (בְּנֵי יִשְׂרָאֵל), redeeming the very noun הָעֲבֹדָה (H5656) that once named their brutal Egyptian bondage (Exod 1:14; 2:23; 6:6) into joyful sacred service for Yahweh’s dwelling! SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 39:22 (ὃ συνέταξεν Κύριος Μωσῇ, οὕτως ἐποίησαν οἱ υἱοὶ Ἰσραὴλ πᾶσαν τὴν ἀποσκευήν)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "EXO-39-P4",
+      "is_poetry": false,
+      "analytical": "And Moses saw all the work, and behold, they had done it—just as YHWH had commanded, so they had done; and Moses blessed them.",
+      "literary": "Moses looked over all the work, and indeed, they had carried it out just as Yahweh had commanded. Then Moses blessed them.",
+      "dynamic": "Moses inspected all the work and saw that they had completed it just as Yahweh had commanded. So Moses blessed them.",
+      "exegetical_note": "ELEVENTH AND FINAL H3068 TOKEN IN EXODUS 39 (‘YHWH’ in OAV, ‘Yahweh’ in OLV/ODV; tenth obedience refrain in ch. 39, uniquely omitting אֶת־מֹשֶׁה since Moses himself is subject). OSHB OVERRIDE: Demonstrative כֵּן (‘so,’ H3651) prints ‘forasmuch as.’ CREATION-TO-SANCTUARY CANONICAL CLIMAX (GEN 1:31; 2:1–3): Every cadence of this closing verse mirrors God’s own Sabbath appraisal of the finished cosmos in Genesis 1–2—וַיַּרְא מֹשֶׁה אֶת־כָּל־הַמְּלָאכָה וְהִנֵּה עָשׂוּ אֹתָהּ (‘and Moses saw all the work, and behold, they had done it’) directly echoes Gen 1:31 (וַיַּרְא אֱלֹהִים אֶת־כָּל־אֲשֶׁר עָשָׂה וְהִנֵּה־טוֹב מְאֹד), הַמְּלָאכָה (H4399) echoes God’s finished creation work (מְלַאכְתּוֹ, Gen 2:2–3), and וַיְבָרֶךְ אֹתָם מֹשֶׁה (‘and Moses blessed them,’ locked Piel בָּרַךְ H1288) echoes God’s primordial blessing (Gen 1:22, 28; 2:3), portraying the finished Tabernacle as a portable microcosm readied for Yahweh’s indwelling glory in ch. 40! Notice OAV retains ‘behold’ for demonstrative particle וְהִנֵּה (H2009), whereas OLV (‘indeed’) and ODV (‘saw that’) convey its vivid immediacy without archaic diction. SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 39:23 (καὶ ἴδεν Μωσῆς πάντα τὰ ἔργα ... ὃν τρόπον συνέταξεν Κύριος τῷ Μωυσῇ ... καὶ εὐλόγησεν αὐτοὺς Μωυσῆς), supplying τῷ Μωυσῇ (‘to Moses’) after ‘commanded.’"
+    }
+  ]
+}

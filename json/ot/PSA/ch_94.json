@@ -1,0 +1,242 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 94,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-94-P1",
+      "title": "Summons to the God of Vengeance Against Brutal Oppressors",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "PSA-94-P2",
+      "title": "Rebuke to the Senseless: The Creator Hears, Sees, and Knows",
+      "start_verse": 8,
+      "end_verse": 11
+    },
+    {
+      "id": "PSA-94-P3",
+      "title": "The Blessing of Yah’s Discipline and Unfailing Loyalty",
+      "start_verse": 12,
+      "end_verse": 15
+    },
+    {
+      "id": "PSA-94-P4",
+      "title": "Yahweh the Only Defender Against Corrupt Thrones",
+      "start_verse": 16,
+      "end_verse": 23
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-94-P1",
+      "is_poetry": true,
+      "analytical": "O God of vengeances, YHWH,\nO God of vengeances, shine-forth!",
+      "literary": "Yahweh, God of retribution,\nGod of retribution, blaze into light!",
+      "dynamic": "Yahweh, God of avenging justice,\nGod of avenging justice, shine forth in splendor!",
+      "exegetical_note": "Masoretic paragraph start; Category C untitled psalm (MT 94:1–23 = EV 94:1–23 1:1; Swete 93:1–23 aligns 1:1 with MT). First of 9 occurrences of H3068 יְהוָה in ch. 94 (alongside 2× H3050 יָהּ in vv. 7 and 12). Intensive plural נְקָמוֹת (‘vengeances, avenging justice,’ H5360) depicts God’s covenantal redress of injustice (cf. Deut 32:35, 41, 43) rather than petty malice. Hiphil imperative הוֹפִיַע (יָפַע, ‘shine forth,’ H3313) is a classic Sinai-theophany verb (Deut 33:2; Ps 50:2; 80:2; Swete 93:1 prefixes a Wednesday temple heading Ψαλμὸς τῷ Δαυείδ, τετράδι σαββάτων. Ὁ θεὸς ἐκδικήσεων Κύριος, ὁ θεὸς ἐκδικήσεων ἐπαρρησιάσατο., rendering הוֹפִיַע as ‘spoke boldly’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-94-P1",
+      "is_poetry": true,
+      "analytical": "Lift-yourself-up, O Judge of the earth;\nrender [turn-back] recompense upon [the] proud!",
+      "literary": "Rise up, Judge of the earth;\nreturn to the arrogant what their deeds deserve!",
+      "dynamic": "Stand up, Supreme Judge of the earth;\ngive the arrogant the payback they deserve!",
+      "exegetical_note": "MT 94:2 = EV 94:2; Swete 93:2 (ὑψώθητι ὁ κρίνων τὴν γῆν, ἀπόδος ἀνταπόδοσιν τοῖς ὑπερηφάνοις.). Niphal reflexive imperative הִנָּשֵׂא (נָשָׂא, ‘lift yourself up, rise up,’ H5375) summons שֹׁפֵט הָאָרֶץ (‘Judge of the earth,’ echoing Abraham’s appeal in Gen 18:25) to execute Hiphil הָשֵׁב גְּמוּל (‘turn back/render recompense,’ שׁוּב H7725 + גְּמוּל H1576) upon גֵּאִים (‘the proud, arrogant,’ H1343)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-94-P1",
+      "is_poetry": true,
+      "analytical": "Until when [how long] [shall the] wicked, O YHWH,\nuntil when [how long] shall [the] wicked exult?",
+      "literary": "How long will the wicked, Yahweh,\nhow long will the wicked gloat in triumph?",
+      "dynamic": "How long, Yahweh, will the wicked—\nhow long will the wicked celebrate in triumph?",
+      "exegetical_note": "MT 94:3 = EV 94:3; Swete 93:3 (ἕως πότε ἁμαρτωλοί, Κύριε, ἕως πότε ἁμαρτωλοὶ καυχήσονται;). WLC marks a Masoretic paseq after רְשָׁעִים; second of 9 occurrences of H3068 יְהוָה in ch. 94. Employs the same suspended staircase parallelism seen in Ps 92:10 and 93:3, repeating עַד־מָתַי רְשָׁעִים (‘How long, [the] wicked?’) before landing on Qal יַעֲלֹזוּ (עָלַז, ‘exult, triumph,’ H5937; cf. Ps 96:12)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-94-P1",
+      "is_poetry": true,
+      "analytical": "They pour-out, they speak arrogant-things;\nall workers of iniquity boast-themselves.",
+      "literary": "They pour out and speak arrogant words;\nall the workers of iniquity boast aloud.",
+      "dynamic": "They spout a flood of insolent talk;\nevery evildoer struts and brags.",
+      "exegetical_note": "MT 94:4 = EV 94:4; Swete 93:4 (φθέγξονται καὶ λαλήσουσιν ἀδικίαν, λαλήσουσιν πάντες οἱ ἐργαζόμενοι τὴν ἀνομίαν;). Asyndetic verb pair יַבִּיעוּ יְדַבְּרוּ (Hiphil נָבַע H5042 ‘gush/pour forth’ + Piel דָּבַר H1696 ‘speak’) governs עָתָק (‘arrogant/insolent speech,’ H6277; cf. Ps 75:6). Colon 2 features the sole Hithpael occurrence of אָמַר (H559) in the Hebrew Bible—יִתְאַמְּרוּ (‘boast, vaunt themselves,’ echoing the phrase כָּל־פֹּעֲלֵי אָוֶן from Ps 92:8, 10)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-94-P1",
+      "is_poetry": true,
+      "analytical": "Your people, O YHWH, they crush,\nand your inheritance they afflict.",
+      "literary": "Your own people they crush, Yahweh,\nand oppress your heritage.",
+      "dynamic": "They crush your people, Yahweh,\nand grind down your treasured inheritance.",
+      "exegetical_note": "MT 94:5 = EV 94:5; Swete 93:5 (τὸν λαόν σου, Κύριε, ἐταπείνωσαν, καὶ τὴν κληρονομίαν σου ἐκάκωσαν·). Third of 9 occurrences of H3068 יְהוָה in ch. 94. Fronts the covenant pair עַמְּךָ (‘your people,’ H5971—not ‘kinsman’) // נַחֲלָתְךָ (‘your inheritance/heritage,’ H5159; answered directly in v. 14) before two brutal Piel verbs: יְדַכְּאוּ (דָּכָא, ‘crush,’ H1792) and יְעַנּוּ (BDB עָנָה III, ‘humble, afflict, oppress,’ H6031—not homograph עָנָה II ‘be occupied’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-94-P1",
+      "is_poetry": true,
+      "analytical": "Widow and sojourner they kill,\nand orphans they murder.",
+      "literary": "They cut down the widow and the resident stranger,\nand murder orphaned children.",
+      "dynamic": "They kill the widow and the resident foreigner,\nand they murder the orphans.",
+      "exegetical_note": "MT 94:6 = EV 94:6; Swete 93:6 (χήραν καὶ ὀρφανὸν ἀπέκτειναν, καὶ προσήλυτον ἐφόνευσαν·). Names the classic Deuteronomic triad of society’s most vulnerable—אַלְמָנָה (‘widow,’ H490), גֵּר (‘sojourner, resident alien,’ H1616), and יְתוֹמִים (‘orphans, fatherless,’ H3490; cf. Deut 10:18; 24:17–21)—whose deliberate slaughter is branded with Qal הָרַג (‘kill, slay,’ H2026) and intensive Piel רָצַח (‘murder,’ H7523, the Decalogue’s verb of unlawful homicide in Exod 20:13). Notice Swete swaps the order of orphan and sojourner."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-94-P1",
+      "is_poetry": true,
+      "analytical": "And they say, “Yah does not see,\nand [the] God of Jacob does not discern.”",
+      "literary": "And they say, “Yah does not see;\nthe God of Jacob takes no notice.”",
+      "dynamic": "And they claim, “Yah does not see what we do;\nthe God of Jacob pays no attention.”",
+      "exegetical_note": "MT 94:7 = EV 94:7; Swete 93:7 (καὶ εἶπαν Οὐκ ὄψεται Κύριος, οὐδὲ συνήσει ὁ θεὸς τοῦ Ἰακώβ.). First of 2 occurrences of the poetic shortened covenant name יָהּ (‘Yah,’ H3050) in Batch B17 (also v. 12), preserved as ‘Yah’ across all three tiers (Swete renders Κύριος). Quotes the practical atheism of violent oppressors (cf. Ps 10:11; 73:11) who deny that אֱלֹהֵי יַעֲקֹב (‘the God of Jacob,’ H430 + H3290) sees (רָאָה H7200) or discerns (בִּין H995)—the very verb hurled back at them in v. 8."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-94-P2",
+      "is_poetry": true,
+      "analytical": "Discern, O brutish-ones among the people!\nAnd O fools, when will you act-wisely [gain-insight]?",
+      "literary": "Take notice, you senseless ones among the people!\nYou fools, when will you become wise?",
+      "dynamic": "Wake up and understand, you senseless people!\nYou fools, when will you ever gain wisdom?",
+      "exegetical_note": "MT 94:8 = EV 94:8; Swete 93:8 (σύνετε δή, ἄφρονες ἐν τῷ λαῷ· καὶ μωροί, ποτὲ φρονήσατε.). Sharp prophetic-wisdom counterattack echoing Ps 92:7: Qal imperative בִּינוּ (בִּין, ‘discern, understand,’ H995) turns the oppressors’ own claim in v. 7 against them. Homograph precision: בֹּעֲרִים is Qal participle of BDB בָּעַר II (‘be brutish, dull-hearted, senseless,’ H1197—not homograph בָּעַר I ‘burn’), paired with כְּסִילִים (‘fools,’ H3684) and Hiphil תַּשְׂכִּילוּ (שָׂכַל, ‘act wisely, gain insight,’ H7919)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-94-P2",
+      "is_poetry": true,
+      "analytical": "The-one-planting [the] ear—does he not hear?\nOr [the] one-forming [the] eye—does he not look [see]?",
+      "literary": "The one who planted the ear—will he fail to hear?\nThe one who shaped the eye—will he fail to see?",
+      "dynamic": "The one who planted the ear—can he not hear?\nThe one who crafted the eye—can he not see?",
+      "exegetical_note": "MT 94:9 = EV 94:9; Swete 93:9 (ὁ φυτεύσας τὸ οὖς, οὐχὶ ἀκούει; ἢ ὁ πλάσας ὀφθαλμούς, οὐ κατανοεῖ;). WLC notes a minor Codex L vs. BHS accent variance (n=c). Unforgettable creation-theology argument a fortiori: the Creator who planted (נָטַע H5193) the ear and crafted like a potter (יָצַר H3335; cf. Gen 2:7) the eye cannot lack the faculties of hearing (שָׁמַע H8085) and looking (נָבַט H5027; cf. Exod 4:11). Double interrogative particle הֲלֹא expects an emphatic ‘yes!’"
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-94-P2",
+      "is_poetry": true,
+      "analytical": "The-one-disciplining nations—will he not reprove?\nThe-one-teaching humankind knowledge—",
+      "literary": "He who disciplines the nations—will he not rebuke?\nHe who teaches humankind knowledge—",
+      "dynamic": "The one who disciplines entire nations—will he not call them to account?\nThe one who teaches humanity everything it knows—will he not know?",
+      "exegetical_note": "MT 94:10 = EV 94:10; Swete 93:10 (ὁ παιδεύων ἔθνη, οὐχὶ ἐλέγξει, ὁ διδάσκων ἄνθρωπον γνῶσιν;). Escalates from biological creation (v. 9) to moral and intellectual sovereignty: Qal participle הֲיֹסֵר (יָסַר, ‘discipline, correct,’ H3256) governing גּוֹיִם (‘nations,’ H1471) with Hiphil יוֹכִיחַ (יָכַח, ‘reprove, adjudicate, rebuke,’ H3198), followed by Piel participle הַמְלַמֵּד (לָמַד, ‘teach,’ H3925) אָדָם דָּעַת (‘humankind knowledge,’ H120 + H1847). MT deliberately leaves colon 2 syntactically suspended (aposiopesis, with Swete attaching it as an appositive to the subject of οὐχὶ ἐλέγξει), letting v. 11 deliver the thunderous answer: Yahweh knows!"
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-94-P2",
+      "is_poetry": true,
+      "analytical": "YHWH knows [the] thoughts of humankind,\nthat they [are] vapor [breath].",
+      "literary": "Yahweh knows the thoughts of humankind,\nthat they are but a fleeting breath.",
+      "dynamic": "Yahweh knows every thought of the human mind,\nand he knows they are nothing but fleeting vapor.",
+      "exegetical_note": "MT 94:11 = EV 94:11; Swete 93:11 (Κύριος γινώσκει τοὺς διαλογισμοὺς τῶν ἀνθρώπων, ὅτι εἰσὶν μάταιοι.). Fourth of 9 occurrences of H3068 יְהוָה in ch. 94. Sharp contrast with Ps 92:6: whereas Yahweh’s מַחְשְׁבֹת (‘thoughts, plans,’ H4284) are unfathomably deep, human schemes are mere הָבֶל (‘vapor, fleeting breath, futility,’ H1892—the signature noun of Ecclesiastes; masculine plural pronoun הֵמָּה refers either to ‘humankind’ or ad sensum to ‘their thoughts’). Quoted by Paul in 1 Cor 3:20 (Κύριος γινώσκει τοὺς διαλογισμοὺς τῶν σοφῶν, ὅτι εἰσὶν μάταιοι), substituting τῶν σοφῶν (‘of the wise’) for LXX τῶν ἀνθρώπων (‘of human beings’) to address Corinthian boasting."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-94-P3",
+      "is_poetry": true,
+      "analytical": "Blessed [is] the man whom you discipline, O Yah,\nand from your instruction [law] you teach him,",
+      "literary": "Blessed is the person you discipline, Yah,\nwhom you teach from your law,",
+      "dynamic": "Blessed is anyone you correct, Yah,\nand guide with your law,",
+      "exegetical_note": "MT 94:12 = EV 94:12; Swete 93:12 (μακάριος ὁ ἄνθρωπος ὃν ἂν σὺ παιδεύσῃς, Κύριε, καὶ ἐκ τοῦ νόμου σου διδάξῃς αὐτόν,). WLC marks a Masoretic paseq after אַשְׁרֵי; second of 2 occurrences of H3050 יָהּ (‘Yah’) in Batch B17 (preserved as ‘Yah’ across all three tiers; Swete renders Κύριε). Opens a wisdom beatitude (אַשְׁרֵי הַגֶּבֶר, H835 + H1397; cf. Job 5:17; Prov 3:11–12) reclaiming the twin verbs of v. 10—Piel תְּיַסְּרֶנּוּ (‘discipline,’ H3256) and Piel תְלַמְּדֶנּוּ (‘teach,’ H3925)—grounded in תּוֹרָתְךָ (‘your instruction/Torah,’ H8451)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-94-P3",
+      "is_poetry": true,
+      "analytical": "to give-quietness to him from days of adversity,\nuntil a pit is-dug for the wicked.",
+      "literary": "to grant him quietness from days of adversity,\nuntil a pit is dug for the wicked.",
+      "dynamic": "to grant them calm rest during troubled days,\nuntil a pit is dug to trap the wicked.",
+      "exegetical_note": "MT 94:13 = EV 94:13; Swete 93:13 (τοῦ πρᾳῦναι αὐτῷ ἀφ᾽ ἡμερῶν πονηρῶν, ἕως οὗ ὀρυγῇ τῷ ἁμαρτωλῷ βόθρος.). WLC notes a minor Codex L vs. BHS accent variance (n=c). Hiphil infinitive לְהַשְׁקִיט (שָׁקַט, ‘give quietness, calm rest,’ H8252) promises inner composure amid יְמֵי רָע (‘days of evil/adversity,’ H3117 + H7451), awaiting the divine passive Niphal יִכָּרֶה (כָּרָה, ‘be dug,’ H3738) preparing שָׁחַת (‘a pit,’ H7845) for the wicked (cf. Ps 7:16)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-94-P3",
+      "is_poetry": true,
+      "analytical": "For YHWH will not forsake his people,\nand his inheritance he will not abandon.",
+      "literary": "For Yahweh will never cast off his people,\nnor desert his heritage.",
+      "dynamic": "For Yahweh will never reject his people,\nand he will never abandon his cherished inheritance.",
+      "exegetical_note": "MT 94:14 = EV 94:14; Swete 93:14 (ὅτι οὐκ ἀπώσεται Κύριος τὸν λαὸν αὐτοῦ, καὶ τὴν κληρονομίαν αὐτοῦ οὐκ ἐγκαταλείψει,). WLC marks a Masoretic paseq after כִּי; fifth of 9 occurrences of H3068 יְהוָה in ch. 94. Directly answers the anguished complaint of v. 5 (‘your people… your inheritance’) in a tight chiastic covenant promise pairing Qal יִטֹּשׁ (נָטַשׁ, ‘leave, forsake, cast off,’ H5203; cf. 1 Sam 12:22) with Qal יַעֲזֹב (BDB עָזַב I, ‘leave, abandon,’ H5800—never homograph עָזַב II ‘restore/repair’!). Echoed directly by Paul in Rom 11:2 (Οὐκ ἀπώσατο ὁ Θεὸς τὸν λαὸν αὐτοῦ)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-94-P3",
+      "is_poetry": true,
+      "analytical": "For to righteousness judgment [justice] will return,\nand after it [will go] all [the] upright of heart.",
+      "literary": "For justice will return to righteousness,\nand all the upright in heart will follow it.",
+      "dynamic": "For justice will once again align with righteousness,\nand every upright heart will gladly follow its lead.",
+      "exegetical_note": "MT 94:15 = EV 94:15; Swete 93:15 (ἕως οὗ δικαιοσύνη ἐπιστρέψῃ εἰς κρίσιν, καὶ ἐχόμενοι αὐτῆς πάντες οἱ εὐθεῖς τῇ καρδίᾳ. διάψαλμα.). Foresees judicial restoration when corrupted courts (v. 20) give way and מִשְׁפָּט (‘judgment, justice,’ H4941) returns (שׁוּב H7725) to צֶדֶק (‘righteousness,’ H6664), rallying כָּל־יִשְׁרֵי־לֵב (‘all the upright in heart,’ H3477 + H3820; cf. Ps 97:11). Notice Swete swaps subject and object (‘until righteousness returns to judgment’) and appends διάψαλμα (‘Selah’) where MT has no Selah."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-94-P4",
+      "is_poetry": true,
+      "analytical": "Who will rise-up for me against evildoers?\nWho will take-his-stand for me against workers of iniquity?",
+      "literary": "Who will step forward for me against evildoers?\nWho will stand at my side against those who work ruin?",
+      "dynamic": "Who will rise up to defend me against the wicked?\nWho will take a stand on my side against those who practice evil?",
+      "exegetical_note": "MT 94:16 = EV 94:16; Swete 93:16 (τίς ἀναστήσεταί μοι ἐπὶ πονηρευομένους, ἢ τίς συνπαραστήσεταί μοι ἐπὶ ἐργαζομένους τὴν ἀνομίαν;). Shifts to urgent first-person testimony (vv. 16–22). Legal-advocacy verbs קוּם (‘rise up,’ H6965—not ‘Leb Qamay’) and Hithpael יִתְיַצֵּב (יָצַב, ‘take one’s stand,’ H3320) use the adversarial idiom עִם (‘against,’ i.e., in contest with; confirmed by Swete ἐπί) before מְרֵעִים (‘evildoers,’ H7489) and פֹּעֲלֵי אָוֶן (‘workers of iniquity,’ H6466 + H205)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-94-P4",
+      "is_poetry": true,
+      "analytical": "Unless YHWH [had been] a help to me,\nalmost had dwelt [in] silence my soul.",
+      "literary": "Without Yahweh standing as my helper,\nmy life would quickly have settled in silence.",
+      "dynamic": "If Yahweh had not come to my aid,\nI would quickly have lain down in the silence of death.",
+      "exegetical_note": "MT 94:17 = EV 94:17; Swete 93:17 (εἰ μὴ ὅτι Κύριος ἐβοήθησέν μοι, παρὰ βραχὺ παρῴκησεν τῷ ᾅδῃ ἡ ψυχή μου.). WLC marks a Masoretic paseq after כִּמְעַט; sixth of 9 occurrences of H3068 יְהוָה in ch. 94. Counterfactual לוּלֵי (‘if not, unless,’ H3884) + poetic עֶזְרָתָה (‘help,’ H5833) introduces adverbial כִּמְעַט (‘almost, nearly, quickly,’ H4592) + שָׁכְנָה דוּמָה נַפְשִׁי (‘my soul/life would have dwelt in silence’). Concrete noun דוּמָה (‘silence,’ H1745; cf. Ps 115:17) serves as a poetic designation for the silent underworld of the dead, transparently rendered τῷ ᾅδῃ (‘in Hades’) by Swete."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-94-P4",
+      "is_poetry": true,
+      "analytical": "When I said, “My foot has slipped!”\nyour steadfast-love, O YHWH, kept-sustaining me.",
+      "literary": "When I cried, “My foot is giving way!”\nyour steadfast love, Yahweh, braced and upheld me.",
+      "dynamic": "Whenever I cried, “My foot is slipping!”\nyour unfailing love, Yahweh, caught and steadied me.",
+      "exegetical_note": "MT 94:18 = EV 94:18; Swete 93:18 (εἰ ἔλεγον Σεσάλευται ὁ πούς μου, τὸ ἔλεός σου, Κύριε, βοηθεῖ μοι.). Seventh of 9 occurrences of H3068 יְהוָה in ch. 94. Conditional-temporal אִם־אָמַרְתִּי (‘whenever I said’) quotes the cry of sudden collapse (מָטָה רַגְלִי, מוֹט H4131 ‘totter, slip,’ echoing the cosmic promise of Ps 93:1), answered immediately by iterative yiqtol יִסְעָדֵנִי (סָעַד, ‘support, sustain, uphold,’ H5582) through Yahweh’s חֶסֶד (‘steadfast love,’ BDB חֶסֶד I H2617—never ‘shame’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PSA-94-P4",
+      "is_poetry": true,
+      "analytical": "In [the] multitude of my disquieting-thoughts within me,\nyour consolations delight my soul.",
+      "literary": "When anxious thoughts multiply within me,\nyour consolations bring delight to my soul.",
+      "dynamic": "When countless anxious thoughts crowd inside my mind,\nyour comforting care fills my soul with delight.",
+      "exegetical_note": "MT 94:19 = EV 94:19; Swete 93:19 (Κύριε, κατὰ τὸ πλῆθος τῶν ὀδυνῶν μου ἐν τῇ καρδίᾳ μου, αἱ παρακλήσεις σου ἠγάπησαν τὴν ψυχήν μου.). Rare noun שַׂרְעַפַּי (‘my disquieting/anxious thoughts,’ H8312, occurring elsewhere only in Ps 139:23) fills בְּקִרְבִּי (‘my inward parts,’ H7130), countered by plural תַּנְחוּמֶיךָ (‘your consolations, comforts,’ H8575) and vivid Pilpel יְשַׁעַשְׁעוּ (BDB שָׁעַע II, ‘delight, cheer, fondle,’ H8173—not homograph שָׁעַע I ‘be smeared/blinded’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PSA-94-P4",
+      "is_poetry": true,
+      "analytical": "Can a throne of destructions be-allied-with you,\n[one] framing toil [mischief] by statute?",
+      "literary": "Can a corrupt throne of ruin be allied with you,\none that frames mischief by decree?",
+      "dynamic": "Can a throne of corrupt rulers ever be your ally—\none that legislates injustice by official decree?",
+      "exegetical_note": "MT 94:20 = EV 94:20; Swete 93:20 (μὴ συνπροσέσται σοι θρόνος ἀνομίας, ὁ πλάσσων κόπον ἐπὶ προστάγματι;). Severs any link between Yahweh’s righteous kingship (Ps 93:2) and tyrannical human rulers: interrogative Pual/Qal הַיְחָבְרְךָ (חָבַר, ‘be united/allied with you,’ H2266) challenges כִּסֵּא הַוּוֹת (‘a throne of destructions/ruin,’ H3678 + H1942; cf. Ps 91:3), portrayed as a potter-like artisan יֹצֵר עָמָל עֲלֵי־חֹק (‘fashioning trouble/mischief upon/by statute,’ יָצַר H3335 + עָמָל H5999 + חֹק H2706)—legalized oppression cloaked in official law."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PSA-94-P4",
+      "is_poetry": true,
+      "analytical": "They band-together [attack] against [the] life of [the] righteous,\nand innocent blood they condemn-as-guilty.",
+      "literary": "They conspire in packs against the righteous person’s life,\nand pronounce a guilty verdict on innocent blood.",
+      "dynamic": "They gang up to attack the life of the righteous\nand pronounce the innocent guilty of death.",
+      "exegetical_note": "MT 94:21 = EV 94:21; Swete 93:21 (θηρεύσουσιν ἐπὶ ψυχὴν δικαίου, καὶ αἷμα ἀθῷον καταδικάσονται.). Exposes judicial murder: Qal יָגוֹדּוּ (גָּדַד, ‘band together in troops, attack, make inroads upon,’ H1413; cf. גְּדוּד ‘raiding band,’ whereas Swete θηρεύσουσιν ‘will hunt’ read יָצוּדוּ) targets נֶפֶשׁ צַדִּיק (‘the life of the righteous,’ H5315 + H6662), while Hiphil יַרְשִׁיעוּ (רָשַׁע, forensic ‘declare/condemn as guilty,’ H7561) sentences דָם נָקִי (‘innocent blood,’ H1818 + H5355)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "PSA-94-P4",
+      "is_poetry": true,
+      "analytical": "Yet YHWH has become to me for a high-stronghold,\nand my God for [the] rock of my refuge.",
+      "literary": "Yet Yahweh has proved to be my lofty fortress,\nand my God the sheltering rock to which I flee.",
+      "dynamic": "Yet Yahweh has proven to be my high fortress,\nand my God is the rock where I find shelter.",
+      "exegetical_note": "MT 94:22 = EV 94:22; Swete 93:22 (καὶ ἐγένετό μοι Κύριος εἰς καταφυγήν, καὶ ὁ θεός μου εἰς βοηθὸν ἐλπίδος μου·). Eighth of 9 occurrences of H3068 יְהוָה in ch. 94. Narrative wayyiqtol וַיְהִי (‘And he has become’) anchors personal security in two classic fortress metaphors: מִשְׂגָּב (‘secure height, inaccessible stronghold,’ H4869; related to שָׂגַב in Ps 91:14) and צוּר מַחְסִי (‘rock of my refuge,’ H6697 + H4268; echoing Ps 91:2, 9 and 92:16)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "PSA-94-P4",
+      "is_poetry": true,
+      "analytical": "And he will turn-back upon them their iniquity,\nand in their own wickedness he will cut-them-off—\nYHWH our God will cut-them-off!",
+      "literary": "He will turn their own iniquity back upon them\nand cut them off in their wickedness—\nYahweh our God will cut them off!",
+      "dynamic": "He will make their own wickedness rebound upon their heads\nand destroy them for their evil deeds—\nYahweh our God will surely destroy them!",
+      "exegetical_note": "MT 94:23 = EV 94:23; Swete 93:23 (καὶ ἀποδώσει αὐτοῖς τὴν ἀνομίαν αὐτῶν καὶ τὴν πονηρίαν αὐτῶν· ἀφανιεῖ αὐτοὺς Κύριος ὁ θεὸς ἡμῶν.). WLC marks a Masoretic paseq after עֲלֵיהֶם; ninth and closing occurrence of H3068 יְהוָה in ch. 94. Directly answers the opening plea of v. 2 (הָשֵׁב ‘turn back’) with prophetic-certainty wayyiqtol וַיָּשֶׁב (‘and he will turn back’) executing lex talionis upon their אוֹנָם (‘their iniquity,’ H205) and רָעָתָם (‘their wickedness,’ H7451). Emphatic doubled Hiphil יַצְמִיתֵם (צָמַת, ‘put an end to, exterminate, wipe out,’ H6789; Swete simplifies to single ἀφανιεῖ) seals the psalm in communal confidence (יְהוָה אֱלֹהֵינוּ ‘Yahweh our God’)."
+    }
+  ]
+}

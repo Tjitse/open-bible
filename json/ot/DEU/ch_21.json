@@ -1,0 +1,248 @@
+{
+  "book_code": "DEU",
+  "book_name": "Deuteronomy",
+  "chapter": 21,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DEU-21-P1",
+      "title": "Atonement for an Unsolved Murder",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "DEU-21-P2",
+      "title": "Treatment of a Female War Captive",
+      "start_verse": 10,
+      "end_verse": 14
+    },
+    {
+      "id": "DEU-21-P3",
+      "title": "Inheritance Rights of the Firstborn Son",
+      "start_verse": 15,
+      "end_verse": 17
+    },
+    {
+      "id": "DEU-21-P4",
+      "title": "Discipline of a Stubborn and Rebellious Son",
+      "start_verse": 18,
+      "end_verse": 21
+    },
+    {
+      "id": "DEU-21-P5",
+      "title": "Burial of an Executed Criminal Hanged on a Tree",
+      "start_verse": 22,
+      "end_verse": 23
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DEU-21-P1",
+      "is_poetry": false,
+      "analytical": "If a slain-one [corpse] is found in the ground which YHWH your [sg.] God [is] giving to you [sg.] to possess it, lying [fallen] in the field, [and] it is not known who struck him down,",
+      "literary": "If someone slain is found lying in the open field in the land that Yahweh your God is giving you to possess, and it is not known who struck him down,",
+      "dynamic": "If a murder victim is found lying in an open field in the land that Yahweh your God is giving you to possess, and no one knows who killed him,",
+      "exegetical_note": "WLC paragraph start introducing the ancient bloodguilt-purgation rite for an unsolved homicide in open countryside (reflecting the Pentateuchal theology that unavenged innocent blood pollutes the land itself, cf. Gen 4:10; Num 35:33–34; Deut 19:10). CRITICAL GLOSS OVERRIDE: Masculine noun חָלָל comes from חָלָל I (H2491a, ‘slain person / pierced victim’; Swete LXX τραυματίας ‘mortally wounded/slain’), overriding the automated OSHB homograph gloss ‘profaned’ (from H2491b, recurring in vv. 2, 3, 6). Locked אֲדָמָה (H127, ‘ground/land’) emphasizes territorial sanctity under Yahweh’s gift (יָרַשׁ H3423, ‘possess’). Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). CHAPTER AUDIT: Deuteronomy 21 comprises 23 prose verses (0 poetic throughout), 354 WLC tokens, strictly 7× H3068 (יְהוָה: vv. 1, 5 [2×], 8, 9, 10, 23), 0× H3069/H136/H410, 5× H430 (אֱלֹהִים: all 5× ‘God,’ including קִלְלַת אֱלֹהִים at 21:23#13), 1 Masoretic Ketiv/Qere pair (21:7 שפכה/שָׁפְכוּ), 3 Pentateuchal Qere Perpetuum הַהִוא tokens (vv. 3, 4, 6), 5 WLC paragraph starts (vv. 1, 10, 15, 18, 22), and 23/23 Swete LXX verse alignment. VERIFIED QUMRAN DSS BOUNDS FOR DEUTERONOMY 21 (DJD I, XIV): biblical scrolls 4QDeutᶠ (4Q33) strictly at 21:4–12 (covering the 21:7 K/Q!); 1QDeutᵇ (1Q5) strictly at 21:8–10; 4QDeutᵏ² (4Q38a) strictly at 21:16 ONLY; and 4QDeutⁱ (4Q36) strictly at 21:23 ONLY; plus rewritten-Torah legal citation in 11Q19 (Temple Scroll, Col. 64:6–13) covering 21:22–23. All biblical Qumran scrolls are lacunose at 21:1–3, 21:13–15, and 21:17–22."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DEU-21-P1",
+      "is_poetry": false,
+      "analytical": "then your [sg.] elders and your [sg.] judges shall go-out, and they shall measure to the cities which [are] around the slain-one.",
+      "literary": "then your elders and your judges shall go out and measure the distance to the cities that surround the slain person.",
+      "dynamic": "your elders and judges must go out and measure the distance from the body to each of the surrounding towns.",
+      "exegetical_note": "Assigns communal responsibility for an unsolved killing to the nearest jurisdiction via formal survey (Qal weqatal וּמָדְדוּ, מָדַד H4058, ‘measure’; Swete LXX ἐκμετρήσουσιν) conducted jointly by civic elders (זְקֵנֶיךָ, זָקֵן H2205; Swete LXX ἡ γερουσία) and judicial officers (שֹׁפְטֶיךָ, שָׁפַט H8199, cf. 16:18; echoing ancient Near Eastern regional-liability statutes such as Hammurabi §23 and Ugaritic/Hittite frontier treaties). Overrides automated OSHB homograph gloss ‘profaned’ on הֶחָלָל (H2491a, ‘the slain person’). All biblical Qumran scrolls are lacunose at 21:2."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DEU-21-P1",
+      "is_poetry": false,
+      "analytical": "And it shall be, the city nearest to the slain-one—the elders of that city shall take a heifer of [the] herd with which work has not been done, which has not pulled in a yoke.",
+      "literary": "Then the elders of the city nearest to the slain person shall take a heifer from the herd that has never been worked and has never pulled in a yoke.",
+      "dynamic": "Then the elders of the town nearest to the victim must select a young cow from the herd that has never been worked or put under a yoke.",
+      "exegetical_note": "Selects an unworked young female cow (עֶגְלַת בָּקָר, עֶגְלָה H5697 + בָּקָר H1241; Swete LXX δάμαλιν ἐκ βοῶν) defined by impersonal Pual qatal לֹא־עֻבַּד בָּהּ (locked עָבַד H5647, ‘not worked with’) and Qal לֹא־מָשְׁכָה בְּעֹל (‘has never pulled under a yoke,’ echoing the unyoked red heifer of Num 19:2)—an untouched, vigorous animal suitable for a solemn purity/expiation rite. Overrides automated gloss ‘profaned’ on הֶחָלָל (H2491a). PENTATEUCHAL QERE PERPETUUM: Token #9 הַהִוא (‘that,’ agreeing with feminine הָעִיר ‘the city’) preserves the archaic consonantal spelling ההוא pointed with hireq as 3fs הַהִוא (recurring in vv. 4, 6). All biblical Qumran scrolls are lacunose at 21:3."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DEU-21-P1",
+      "is_poetry": false,
+      "analytical": "And the elders of that city shall bring the heifer down to an ever-flowing wadi [perennial stream-valley] in which it is not tilled and it is not sown, and they shall break-the-neck of the heifer there in the wadi.",
+      "literary": "And the elders of that city shall bring the heifer down to an ever-flowing wadi that is neither plowed nor sown, and there in the wadi they shall break the heifer’s neck.",
+      "dynamic": "The elders of that town must lead the young cow down into a valley with a flowing stream that has never been plowed or planted, and there in the valley they must break its neck.",
+      "exegetical_note": "Specifies the site and manner of the bloodguilt-elimination rite. LEXICAL CRUX (נַחַל אֵיתָן): Noun נַחַל (H5158, ‘wadi / torrent-valley’) + adjective אֵיתָן (H386, ‘perennial / ever-flowing / steady-flowing,’ cf. Amos 5:24; Ps 74:15) designates a valley with running water (needed for the handwashing of v. 6 and symbolically carrying away pollution) whose rocky bed is neither tilled (Niphal יֵעָבֵד, H5647) nor sown (Niphal יִזָּרֵעַ, H2232). Swete LXX renders φάραγγα τραχεῖαν (‘a rough/rocky ravine’), taking אֵיתָן in its secondary sense ‘hard/enduring/untamed’ to match the uncultivated clause. RITUAL DISTINCTION: Qal weqatal וְעָרְפוּ (עָרַף H6202, ‘break the neck’; Swete LXX νευροκοπήσουσιν ‘hamstring / sever the sinews’) deliberately avoids sacrificial slaughter (שָׁחַט) because Deuteronomy 12 forbids altar sacrifices outside the central sanctuary; breaking the heifer’s neck (as in Exod 13:13) is a non-sacrificial ritual enactment of the penalty owed by the unknown killer. Token #4 הַהִוא displays Pentateuchal Qere Perpetuum orthography. Extant in 4QDeutᶠ (4Q33, beginning at 21:4–12)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DEU-21-P1",
+      "is_poetry": false,
+      "analytical": "And the priests, [the] sons of Levi, shall draw-near—for them YHWH your [sg.] God has chosen to minister to him and to bless in [the] name of YHWH, and by their mouth [word] shall be every dispute and every assault.",
+      "literary": "Then the priests, the sons of Levi, shall step forward, for Yahweh your God has chosen them to minister to him and to bless in the name of Yahweh, and by their ruling every dispute and every assault shall be resolved.",
+      "dynamic": "Then the Levitical priests must step forward, because Yahweh your God has chosen them to serve him and to pronounce blessings in the name of Yahweh, and every legal dispute and case of assault must be decided by their ruling.",
+      "exegetical_note": "Integrates priestly oversight into the local elders’ ceremony using the rare title הַכֹּהֲנִים בְּנֵי לֵוִי (‘the priests, the sons of Levi,’ occurring only here and 31:9 alongside the standard Deuteronomic phrase הַכֹּהֲנִים הַלְוִיִּם; Swete LXX οἱ ἱερεῖς οἱ Λευεῖται). Grounded in Yahweh’s election (בָּחַר H977, echoing 10:8; 18:5) to minister (Piel שָׁרַת H8334) and bless (locked בָּרַךְ H1288) in Yahweh’s name, priestly authority adjudicates כָּל־רִיב וְכָל־נָגַע (‘every legal dispute and every assault/injury,’ רִיב H7379 + נֶגַע H5061, matching 17:8; Swete LXX πᾶσα ἀντιλογία καὶ πᾶσα ἁφή). DOUBLE DIVINE NAME: Contains 2× H3068 (יְהוָה, tokens #8 and #13) + 1× H430 (אֱלֹהֶיךָ); notice Swete LXX replaces the second יְהוָה with pronoun αὐτοῦ (‘in his name’) and omits 2ms suffix σου on ὁ θεός. Extant in 4QDeutᶠ (4Q33, 21:4–12)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DEU-21-P1",
+      "is_poetry": false,
+      "analytical": "And all [the] elders of that city—the ones nearest to the slain-one—shall wash their hands over the heifer whose neck was broken in the wadi.",
+      "literary": "And all the elders of that city nearest to the slain person shall wash their hands over the heifer whose neck was broken in the wadi.",
+      "dynamic": "All the elders of the town nearest to the slain person must wash their hands over the young cow whose neck was broken in the valley.",
+      "exegetical_note": "Enacts the classic biblical gesture of disavowing bloodguilt: washing hands (רָחַץ H7364) over the broken-necked heifer (Qal passive participle הָעֲרוּפָה, עָרַף H6202)—the background for the poetic innocence idiom of Ps 26:6 and 73:13 and Pontius Pilate’s symbolic act in Matt 27:24. Swete LXX expands עַל־הָעֶגְלָה (‘over the heifer’) to ἐπὶ τὴν κεφαλὴν τῆς δαμάλεως (‘over the head of the heifer’). Overrides automated OSHB glosses ‘profaned’ on הֶחָלָל (H2491a) and ‘forasmuch as’ on עַל (H5921). Token #4 הַהִוא preserves Pentateuchal Qere Perpetuum orthography (3fs). Extant in 4QDeutᶠ (4Q33, 21:4–12)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DEU-21-P1",
+      "is_poetry": false,
+      "analytical": "And they shall declare [answer] and say, “Our hands did not shed this blood, and our eyes did not see [it].",
+      "literary": "And they shall declare, “Our hands did not shed this blood, nor did our eyes see it happen.",
+      "dynamic": "They must solemnly declare, “Our hands did not shed this blood, and our eyes did not see it happen.",
+      "exegetical_note": "SOLE MASORETIC KETIV/QERE IN DEUTERONOMY 21 (token #5): The consonantal Ketiv writes שפכה (pointed שָׁפְכָה, Qal qatal 3fs singular, treating feminine dual subject יָדֵינוּ ‘our hands’ as a collective singular instrument), whereas the Masoretic Qere reads plural שָׁפְכוּ (Qal qatal 3cp, matching the plural verb רָאוּ with dual subject וְעֵינֵינוּ ‘and our eyes’ in v. 7b). All primary tiers follow the Masoretic Qere שָׁפְכוּ (‘our hands did not shed this blood’), strongly supported by Swete LXX plural Αἱ χεῖρες ἡμῶν οὐκ ἐξέχεαν (‘Our hands did not pour out’) and SP (שפכו); extant in 4QDeutᶠ (4Q33, 21:4–12). GLOSS OVERRIDES: Qal weqatal וְעָנוּ comes from עָנָה I (H6030a, solemn liturgical/forensic ‘declare / testify / respond,’ echoed in 25:9; 26:5; 27:14), overriding automated OSHB gloss ‘dwell’ (H6030d), and וְעֵינֵינוּ overrides ‘spring; partridge-spring’ on עַיִן (H5869, ‘our eyes’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DEU-21-P1",
+      "is_poetry": false,
+      "analytical": "Atone for your [sg.] people Israel, whom you [sg.] have ransomed [redeemed], O YHWH, and do not place innocent blood in [the] midst of your [sg.] people Israel.” And the blood shall be atoned [absolved] for them.",
+      "literary": "Atone for your people Israel, whom you have redeemed, Yahweh, and do not set the guilt of innocent blood in the midst of your people Israel.” Then the guilt of the bloodshed shall be atoned for on their behalf.",
+      "dynamic": "Yahweh, forgive your people Israel, whom you redeemed, and do not lay the guilt of innocent blood upon your people Israel.” Then the guilt of that bloodshed will be removed from them.",
+      "exegetical_note": "Concludes the elders’ liturgical prayer (invoking Yahweh’s Exodus redemption via locked פָּדָה H6299, ‘ransom/redeem,’ echoing 7:8; 9:26; 13:6; 15:15) and pronounces divine absolution. DOUBLE ATONEMENT VERB & ULTRA-RARE NITHPAEL: First, Piel imperative כַּפֵּר (locked כָּפַר H3722, ‘atone/absolve/forgive’; Swete LXX ἵλεως γενοῦ ‘be merciful/propitious’) remarkably addresses Yahweh himself as the active agent of atonement (as in Ps 65:4; 78:38; 79:9), proving that cleansing from bloodguilt rests on divine mercy rather than ritual mechanics alone. Second, closing verb וְנִכַּפֵּר (token #14, HC/VDq3ms) is a celebrated Biblical Hebrew Nithpael—a rare hybrid passive combining the Niphal nun prefix with Hithpael medial gemination (attested only two or three times in the entire OT, alongside Ezek 23:48 and Prov 27:15; Swete LXX passive καὶ ἐξιλασθήσεται αὐτοῖς τὸ αἷμα ‘and the blood shall be atoned for them’). Overrides automated glosses ‘kinsman’ on עַם (2×) and ‘Ēl persisteth’ on יִשְׂרָאֵל (2×). Contains H3068 (יְהוָה). Extant in BOTH 4QDeutᶠ (4Q33, 21:4–12) and 1QDeutᵇ (1Q5, beginning at 21:8–10)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DEU-21-P1",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall purge the innocent blood from your [sg.] midst, when you [sg.] do what [is] right in [the] eyes of YHWH.",
+      "literary": "Thus you shall purge the innocent blood from your midst, by doing what is right in the eyes of Yahweh.",
+      "dynamic": "In this way you will purge the guilt of innocent blood from your community by doing what is right in the sight of Yahweh.",
+      "exegetical_note": "Applies a bloodguilt adaptation of the signature Deuteronomic judicial purge refrain (Piel תְּבַעֵר, locked בָּעַר H1197a, ‘purge/sweep away,’ echoing 19:13 and overriding the erroneous automated OSHB gloss ‘be brutish; be stupid’ from H1197b). Overrides ‘spring’ on בְּעֵינֵי (עַיִן H5869, ‘in the eyes/sight of’). SWETE LXX HARMONIZATION: Swete LXX expands MT הַיָּשָׁר בְּעֵינֵי יְהוָה (‘what is right in the eyes of Yahweh’) into the fuller refrain τὸ καλὸν καὶ τὸ ἀρεστὸν ἔναντι Κυρίου τοῦ θεοῦ σου (‘what is good and pleasing before the Lord your God,’ harmonized from 12:28) and shifts מִקִּרְבֶּךָ to 2mp ἐξ ὑμῶν αὐτῶν. Contains H3068 (יְהוָה). Extant in 4QDeutᶠ (4Q33) and 1QDeutᵇ (1Q5, 21:8–10)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DEU-21-P2",
+      "is_poetry": false,
+      "analytical": "When you [sg.] go-out to the battle against your [sg.] enemies, and YHWH your [sg.] God gives him [them] into your [sg.] hand, and you [sg.] take-captive his [their] captives,",
+      "literary": "When you go out to war against your enemies, and Yahweh your God gives them into your hand and you take them captive,",
+      "dynamic": "When you go to war against your enemies and Yahweh your God hands them over to you so that you take captives,",
+      "exegetical_note": "WLC paragraph start resuming the warfare theme of 20:1 with the exact opening clause כִּי־תֵצֵא לַמִּלְחָמָה עַל־אֹיְבֶיךָ—here governing conflicts against distant non-Canaanite cities (where women and children are spared per 20:14–15, unlike Canaanite cities under the total ban in 20:16–17). Singular 3ms pronominal suffixes on וּנְתָנוֹ (‘gives him/them’) and שִׁבְיוֹ (‘his/their captives,’ figura etymologica וְשָׁבִיתָ שִׁבְיוֹ, שָׁבָה H7617 + שְׁבִי H7628) refer collectively to plural אֹיְבֶיךָ (‘your enemies,’ harmonized to plural αὐτῶν in Swete LXX). Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). Extant in 4QDeutᶠ (4Q33) and 1QDeutᵇ (1Q5, ending at 21:10)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DEU-21-P2",
+      "is_poetry": false,
+      "analytical": "and you [sg.] see among the captives a woman beautiful of form, and you [sg.] desire her and would take [her] for yourself [sg.] as a wife,",
+      "literary": "and you see among the captives a beautiful woman, and you desire her and wish to take her as your wife,",
+      "dynamic": "if you notice a beautiful woman among the captives and are drawn to her and want to marry her,",
+      "exegetical_note": "Regulates marriage to a female prisoner of war by imposing strict cooling-off, mourning, and dignity protections (vv. 11–14) that curb battlefield abuse. Construct phrase אֵשֶׁת יְפַת־תֹּאַר (‘a woman beautiful of form,’ linking construct אֵשֶׁת directly to the descriptive phrase יְפַת־תֹּאַר, cf. Gen 29:17; 39:6; 1 Sam 25:3; Swete LXX γυναῖκα καλὴν τῷ εἴδει). CRITICAL GLOSS OVERRIDE: Qal weqatal וְחָשַׁקְתָּ comes from חָשַׁק I (H2836a, ‘desire / be attached to / set one’s heart upon,’ the same strong verb of affection used of Yahweh’s election love in 7:7; 10:15 and of Shechem in Gen 34:8; Swete LXX ἐνθυμηθῇς), overriding the absurd automated OSHB homograph gloss ‘furnish with fillets; rings’ (from H2836b). Extant in 4QDeutᶠ (4Q33, 21:4–12)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DEU-21-P2",
+      "is_poetry": false,
+      "analytical": "then you [sg.] shall bring her into [the] midst of your [sg.] house, and she shall shave her head and do [trim] her nails.",
+      "literary": "then you shall bring her into your house, and she shall shave her head and trim her nails.",
+      "dynamic": "you must bring her into your home. She must shave her head, trim her nails,",
+      "exegetical_note": "Requires bringing the captive into the soldier’s household (overriding automated glosses ‘between’ on בֵּיתֶךָ H1004a and ‘Rôsh’ on רֹאשָׁהּ H7218) for a ritual transition marking both bereavement and entry into a new community. ACTIVE VOICE VS. LXX: MT uses 3fs active verbs (וְגִלְּחָה ... וְעָשְׂתָה ‘she shall shave ... and attend to’), granting the woman agency over her own mourning/purification rites, whereas Swete LXX shifts both verbs to 2ms active (ξυρήσεις ... καὶ περιονυχιεῖς ‘you shall shave her head and pare her nails’). LEXICAL NOTE (וְעָשְׂתָה אֶת־צִפָּרְנֶיהָ): Literal ‘do/attend to her nails’ (locked עָשָׂה H6213 + צִפֹּרֶן H6856, occurring only here and Jer 17:1) has two classical interpretations—(1) ‘trim/pare her nails’ as a cleansing/transition rite (analogous to 2 Sam 19:25 עָשָׂה רַגְלָיו ... שְׂפָמוֹ ‘trimmed his feet/mustache,’ supported by Swete LXX περιονυχιεῖς, Targum Onqelos, Rashi, and Ibn Ezra; primary in OLV/ODV), or (2) ‘let her nails grow untended’ as a mourning custom (b. Yevamot 48a, R. Akiva). Extant in 4QDeutᶠ (4Q33, ending at 21:12)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DEU-21-P2",
+      "is_poetry": false,
+      "analytical": "And she shall remove the garment of her captivity from upon her, and she shall remain [dwell] in your [sg.] house and weep for her father and her mother a month of days; and after that you [sg.] may go-in to her and be-husband-to her, and she shall become for you [sg.] a wife.",
+      "literary": "She shall lay aside the garments of her captivity, stay in your house, and weep for her father and her mother for a full month. Afterward you may go in to her and become her husband, and she shall be your wife.",
+      "dynamic": "and take off the clothes she was wearing when captured. She must remain in your home and mourn for her father and mother for a full month. After that, you may sleep with her and become her husband, and she will be your wife.",
+      "exegetical_note": "Protects the captive woman from impulsive wartime sexual exploitation by mandating a full thirty-day period of bereavement—יֶרַח יָמִים (lit. ‘a month of days,’ i.e., a full lunar month, cf. Gen 29:14; Num 11:20; Deut 34:8)—after she discards her captive clothing (Hiphil וְהֵסִירָה, again 3fs active in MT vs. 2ms περιελεῖς in Swete LXX). Only afterward may the man consummate lawful marriage: תָּבוֹא אֵלֶיהָ וּבְעַלְתָּהּ (denominative verb בָּעַל H1166, ‘become husband to / marry,’ recurring at 24:1; Swete LXX συνοικισθήσῃ αὐτῇ), elevating her to full legal status as wife (לְאִשָּׁה), never concubine or chattel. Overrides automated glosses ‘between’ on בְּבֵיתֶךָ and ‘forasmuch as’ on כֵּן. All biblical Qumran scrolls are lacunose at 21:13–15."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DEU-21-P2",
+      "is_poetry": false,
+      "analytical": "And it shall be, if you [sg.] do not delight in her, then you [sg.] shall send her away to her soul [own desire]; and selling you [sg.] shall not sell her for silver; you [sg.] shall not treat her harshly [enslave her], because you [sg.] have humiliated [violated] her.",
+      "literary": "And if you no longer take delight in her, then you shall let her go wherever she wishes. You shall certainly not sell her for silver, nor treat her harshly as a slave, because you have dishonored her.",
+      "dynamic": "If you are no longer pleased with her, you must release her to go her own way. You must never sell her for money or treat her as a slave, because you have humiliated her.",
+      "exegetical_note": "Crowns the captive-wife law with an unprecedented emancipation guarantee: if the marriage fails, she is released unconditionally—וְשִׁלַּחְתָּהּ לְנַפְשָׁהּ (locked נֶפֶשׁ H5315, lit. ‘to her own soul/desire,’ i.e., ‘wherever she wishes / completely free’; Swete LXX ἐξαποστελεῖς αὐτὴν ἐλευθέραν), reinforced by the emphatic infinitive absolute וּמָכֹר לֹא־תִמְכְּרֶנָּה (‘you shall certainly not sell her’). DOUBLE CRITICAL GLOSS OVERRIDE: (1) Hithpael לֹא־תִתְעַמֵּר בָּהּ comes from עָמַר II (H6014b, occurring ONLY here and 24:7 in the entire OT: ‘treat harshly / deal tyrannically with / enslave’; Swete LXX οὐκ ἀθετήσεις αὐτήν ‘you shall not break faith with her’), overriding the raw OSHB homograph gloss ‘bind sheaves’ (from H6014a); (2) Piel עִנִּיתָהּ comes from עָנָה II (H6031b, ‘humiliate / dishonor / humble’; Swete LXX ἐταπείνωσας), overriding the erroneous automated OSHB gloss ‘be occupied; busied with’ (from H6031c). All biblical Qumran scrolls are lacunose at 21:14."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DEU-21-P3",
+      "is_poetry": false,
+      "analytical": "If a man has two wives, the one loved and the one hated [unloved], and they bear sons to him—both the loved and the hated [unloved]—and the firstborn son belongs to the hated [unloved] one,",
+      "literary": "If a man has two wives, one loved and the other unloved, and both the loved and the unloved bear him sons, and the firstborn son belongs to the unloved wife,",
+      "dynamic": "Suppose a man has two wives, one whom he loves and another whom he does not love, and both bear him sons, with the firstborn son belonging to the unloved wife.",
+      "exegetical_note": "WLC paragraph start introducing the law protecting primogeniture against paternal favoritism in a polygynous household—directly echoing the patriarchal tension of Jacob, Rachel, and Leah (Gen 29:31–33; 49:3). SEMITIC IDIOM: The contrast אֲהוּבָה (locked אָהַב H157, ‘loved’) vs. שְׂנוּאָה / שְׂנִיאָה (Qal passive participle שָׂנֵא H8130 at tokens #9, #14 and rare adjective שָׂנִיא H8146 at token #18, lit. ‘hated’; Swete LXX ἠγαπημένη vs. μισουμένη) is standard Hebrew comparative diction for ‘favored / less loved (unloved),’ denoting relative marital preference rather than active malice (as explicitly clarified in Gen 29:30–31). Locked בְּכוֹר (H1060, ‘firstborn’). All biblical Qumran scrolls are lacunose at 21:15."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DEU-21-P3",
+      "is_poetry": false,
+      "analytical": "then it shall be, in [the] day of his giving-as-inheritance to his sons what belongs to him, he shall not be able to treat-as-firstborn [the] son of the loved one before [the] face of [the] son of the hated [unloved] one, the firstborn.",
+      "literary": "then when the day comes to pass his possessions on to his sons as an inheritance, he shall not give firstborn status to the son of the loved wife ahead of the son of the unloved wife, who is the firstborn.",
+      "dynamic": "When the time comes for him to divide his estate among his sons, he must not give the firstborn status to the son of the wife he loves ahead of the son of the unloved wife, who is the true firstborn.",
+      "exegetical_note": "Restricts testamentary favoritism when a father distributes his estate (Hiphil infinitive construct הַנְחִילוֹ, נָחַל H5157, ‘cause to inherit / assign possessions’; Swete LXX κατακληρονομῇ). RARE DENOMINATIVE VERB: Piel infinitive construct לְבַכֵּר (בָּכַר H1069, ‘treat as firstborn / confer firstborn status upon’; Swete LXX πρωτοτοκεῦσαι) occurs in the Piel stem ONLY here in the entire Hebrew Bible (elsewhere in Qal/Hiphil for bearing firstfruits or a first child). Idiom עַל־פְּנֵי (‘before the face of’ = ‘in preference to / overriding,’ Swete LXX ὑπεριδὼν ‘disregarding’) bars bypassing the biological firstborn solely out of affection for another wife. Extant in 4QDeutᵏ² (4Q38a, strictly 21:16 ONLY in ch. 21!)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DEU-21-P3",
+      "is_poetry": false,
+      "analytical": "Rather, the firstborn, [the] son of the hated [unloved] one, he shall acknowledge, to give to him a portion of two [double share] in all that is found with him; for he [is the] firstfruits [beginning] of his vigor; to him [belongs the] right of the birthright.",
+      "literary": "Rather, he shall recognize the son of the unloved wife as firstborn, giving him a double share of everything he owns; for that son is the firstfruits of his vigor, and to him belongs the birthright.",
+      "dynamic": "Instead, he must grant the son of the unloved wife his status as firstborn, leaving him twice the share of all his property. That son is the first sign of his strength, and the birthright rightfully belongs to him.",
+      "exegetical_note": "Defines Israel’s statutory birthright (מִשְׁפַּט הַבְּכֹרָה, locked מִשְׁפָּט H4941 + locked בְּכֹרָה H1062; Swete LXX τὰ πρωτοτοκεῖα) as פִּי שְׁנַיִם (lit. ‘a mouth/portion of two,’ i.e., a double share—two parts out of n+1 shares of the estate, cf. 2 Kgs 2:9; Zech 13:8; Swete LXX διπλᾶ). CRITICAL GLOSS OVERRIDE: Hiphil yiqtol יַכִּיר comes from נָכַר I (H5234a, ‘acknowledge / formally recognize’; Swete LXX ἐπιγνώσεται), overriding the automated OSHB homograph gloss ‘act; treat as foreign; disguise’ (from H5234b). Clause כִּי־הוּא רֵאשִׁית אֹנוֹ (locked רֵאשִׁית H7225, ‘firstfruits/beginning’ + אוֹן H202, ‘procreative vigor/manly strength’—distinct from homograph אֹן H205 ‘mourning’ in 26:14) echoes Gen 49:3 verbatim (cf. Ps 78:51; 105:36; Swete LXX paraphrases ἀρχὴ τέκνων αὐτοῦ ‘beginning of his children’). All biblical Qumran scrolls are lacunose at 21:17–22."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DEU-21-P4",
+      "is_poetry": false,
+      "analytical": "If a man has a stubborn and rebellious son—he [is] not listening to [the] voice of his father and to [the] voice of his mother, and though they discipline him he will not listen to them—",
+      "literary": "If a man has a stubborn and rebellious son who refuses to heed the voice of his father or the voice of his mother, and will not listen to them even when they discipline him,",
+      "dynamic": "If a man has a stubborn and rebellious son who refuses to obey his father and mother and will not listen to them even when they discipline him,",
+      "exegetical_note": "WLC paragraph start addressing incorrigible filial rebellion that threatens household survival and community order (a judicial application of the Fifth Commandment, 5:16; Exod 21:15, 17). Rhyming participle pair סוֹרֵר וּמוֹרֶה (סָרַר H5637 + מָרָה H4784, ‘stubborn and rebellious’; Swete LXX ἀπειθὴς καὶ ἐρεθιστής ‘disobedient and contentious’) depicts persistent adult-level defiance—not childhood misbehavior (as the charges of habitual gluttony and drunkenness in v. 20 confirm). Crucially, Piel weqatal וְיסְּרוּ (יָסַר H3256, ‘discipline,’ written defectively without second yod) and parallel clauses ‘voice of his father and voice of his mother’ require both parents’ repeated corrective effort and joint consent before any public charge can be brought. All biblical Qumran scrolls are lacunose at 21:18."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DEU-21-P4",
+      "is_poetry": false,
+      "analytical": "then his father and his mother shall take-hold of him and bring him out to [the] elders of his city and to [the] gate of his place,",
+      "literary": "then his father and his mother shall apprehend him and bring him out to the elders of his city, at the gate of his own place,",
+      "dynamic": "his father and mother must take hold of him and bring him before the elders at the gate of his town.",
+      "exegetical_note": "Curbs unilateral paternal life-and-death power (patria potestas, widespread in ancient Near Eastern and later Roman law) by transferring capital jurisdiction out of private family hands into the public court of town elders at the city gate (שַׁעַר מְקֹמוֹ, שַׁעַר H8179 + מָקוֹם H4725), requiring BOTH father and mother (אָבִיו וְאִמּוֹ) to concur in arresting and presenting the offender (Qal weqatal וְתָפְשׂוּ בוֹ, תָּפַשׂ H8610, ‘take hold of / apprehend’). All biblical Qumran scrolls are lacunose at 21:19."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "DEU-21-P4",
+      "is_poetry": false,
+      "analytical": "and they shall say to [the] elders of his city, “This our son [is] stubborn and rebellious; he [is] not listening to our voice—a glutton and a drunkard.”",
+      "literary": "and tell the elders of his city, “This son of ours is stubborn and rebellious; he refuses to obey us. He is a glutton and a drunkard.”",
+      "dynamic": "They must tell the town elders, “This son of ours is stubborn and rebellious. He refuses to obey us; he is a glutton and a drunkard.”",
+      "exegetical_note": "States the formal joint parental indictment before the elders (notice Swete LXX reads τοῖς ἀνδράσιν τῆς πόλεως αὐτῶν ‘to the men of their city’ instead of MT זִקְנֵי עִירוֹ ‘the elders of his city’). DOUBLE CRITICAL GLOSS OVERRIDE: (1) Qal active participle זוֹלֵל comes from זָלַל I (H2151a, ‘be worthless/profligate/gluttonous,’ cf. Prov 23:20–21; 28:7), overriding the automated OSHB homograph gloss ‘shake; quake’ (from H2151b); (2) Qal active participle וְסֹבֵא (from verb סָבָא H5433, ‘drink heavily / be a drunkard,’ tagged under noun סֹבֶא H5435 in OSHB) overrides the automated gloss ‘drink; liquor.’ Swete LXX renders the pair συμβολοκοπῶν οἰνοφλυγεῖ (‘he feasts riotously and gets drunk’); the exact charge ‘a glutton and a drunkard’ (φάγος καὶ οἰνοπότης) was later hurled maliciously at Jesus in Matt 11:19 and Luke 7:34. All biblical Qumran scrolls are lacunose at 21:20."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "DEU-21-P4",
+      "is_poetry": false,
+      "analytical": "Then all [the] men of his city shall stone him with stones, and he shall die; and you [sg.] shall purge the evil from your [sg.] midst, and all Israel shall hear and fear.",
+      "literary": "Then all the men of his city shall stone him to death. Thus you shall purge the evil from your midst, and all Israel shall hear and be afraid.",
+      "dynamic": "Then all the men of his town must stone him to death. You must purge the evil from your community, and all Israel will hear of it and be afraid.",
+      "exegetical_note": "Executes the community sentence by stoning (רָגַם H7275) and closes with two signature Deuteronomic legal refrains: (1) the judicial purge formula וּבִעַרְתָּ הָרָע מִקִּרְבֶּךָ (locked Piel בָּעַר H1197a, ‘purge,’ overriding automated OSHB gloss ‘be brutish; be stupid’ from H1197b; Swete LXX ἐξαρεῖς τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν, quoted directly by Paul in 1 Cor 5:13); and (2) the public-deterrence refrain וְכָל־יִשְׂרָאֵל יִשְׁמְעוּ וְיִרָאוּ (echoing 13:12; 17:13; 19:20; Swete LXX harmonizes ‘all Israel’ to οἱ ἐπίλοιποι ‘the rest’ from 19:20). Later rabbinic jurisprudence (b. Sanhedrin 71a) remarked that because both parents had to testify jointly under stringent conditions, this statute functioned as a solemn deterrent warning rather than a routine execution. All biblical Qumran scrolls are lacunose at 21:21."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "DEU-21-P5",
+      "is_poetry": false,
+      "analytical": "And if there is in a man a sin [deserving] a judgment of death, and he is put-to-death, and you [sg.] hang him on a tree,",
+      "literary": "If a man has committed a sin deserving death and is put to death, and you hang him on a tree,",
+      "dynamic": "If someone commits a crime worthy of the death penalty, is executed, and you hang his body on a tree,",
+      "exegetical_note": "WLC paragraph start introducing the famous law of the hanged criminal (vv. 22–23). POST-MORTEM EXPOSURE VS. LIVE CRUCIFIXION: Crucially, in MT syntax Hophal weqatal וְהוּמָת (‘and he is put to death,’ מוּת H4191) precedes Qal weqatal וְתָלִיתָ אֹתוֹ עַל־עֵץ (‘and you hang him on a tree/wooden pole,’ תָּלָה H8518 + עֵץ H6086; Swete LXX καὶ ἀποθάνῃ, καὶ κρεμάσητε αὐτὸν ἐπὶ ξύλου)—indicating public post-mortem exposure of an already-executed corpse as an ignominious deterrent (cf. Josh 8:29; 10:26; 2 Sam 4:12), NOT hanging or crucifixion as the mode of execution. Contrast the Second Temple rewritten-Torah witness 11Q19 (Temple Scroll, Col. 64:6–13), which explicitly reverses the order for treason against Israel (‘you shall hang him on the tree so that he dies,’ ותליתמה אותו על העץ וימת), demonstrating that by the Hellenistic-Roman era Jewish jurists directly applied Deut 21:22–23 to live crucifixion (cf. John 19:31; Gal 3:13). Phrase חֵטְא מִשְׁפַּט־מָוֶת (‘a sin deserving a sentence of death,’ locked מִשְׁפָּט H4941, cf. 19:6; 22:26). All biblical Qumran scrolls are lacunose at 21:22."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "DEU-21-P5",
+      "is_poetry": false,
+      "analytical": "his corpse shall not remain-overnight on the tree; rather, burying you [sg.] shall bury him on that day, for a curse of God [is] one-who-is-hanged; and you [sg.] shall not defile your [sg.] ground which YHWH your [sg.] God [is] giving to you [sg.] [as] an inheritance.",
+      "literary": "his body shall not remain overnight on the tree, but you shall surely bury him that same day, for a hanged man is cursed by God. You shall not defile your land that Yahweh your God is giving you as an inheritance.",
+      "dynamic": "you must not leave his body on the tree overnight. You must certainly bury him that same day, because anyone hung on a tree is under God’s curse. Do not defile the land that Yahweh your God is giving you as an inheritance.",
+      "exegetical_note": "Mandates same-day burial of an exposed criminal corpse to prevent ritual defilement of the promised land (Piel תְטַמֵּא, טָמֵא H2930 + locked אֲדָמָה H127 + locked נַחֲלָה H5159; directly observed in Josh 8:29; 10:27 and invoked at Jesus’s crucifixion in John 19:31). CRITICAL GLOSS OVERRIDE: Qal yiqtol לֹא־תָלִין comes from לוּן I (H3885a, ‘lodge / remain overnight’; Swete LXX οὐ κοιμηθήσεται), overriding the automated OSHB homograph gloss ‘murmur; cause to murmur’ (from H3885b). Emphatic Qal infinitive absolute + finite verb קָבוֹר תִּקְבְּרֶנּוּ (‘burying you shall bury him’) enforces burial before sunset. THREE MAJOR EXEGETICAL & TEXT-CRITICAL LAYERS ON כִּי־קִלְלַת אֱלֹהִים תָּלוּי (H7045 + H430 ‘God’ + Qal passive participle תָּלוּי ‘one who is hanged’): (1) Objective vs. Subjective Genitive—taken as an objective genitive (‘cursed by God,’ primary in OLV/ODV and preserved literally in OAV ‘a curse of God [is] one-who-is-hanged’), the publicly hung criminal bears God’s covenant malediction (directly confirmed by Swete LXX and rewritten-Torah citation 11Q19, Temple Scroll Col. 64:12, מקוללי אלוהים ואנשים ‘accursed by God and men’); taken as a subjective genitive (traditional rabbinic reading, b. Sanhedrin 46b; Rashbam), leaving a human corpse exposed overnight is ‘an affront/insult to God’ whose image humanity bears; (2) Swete LXX 21:23 reads ὅτι κεκαταραμένος ὑπὸ θεοῦ πᾶς κρεμάμενος ἐπὶ ξύλου (‘for cursed by God is everyone who hangs on a tree,’ explicitly supplying πᾶς ‘everyone’ and ἐπὶ ξύλου ‘on a tree’); (3) New Testament Citation (Gal 3:13)—Paul cites Swete LXX 21:23 in Gal 3:13 (ἐπικατάρατος πᾶς ὁ κρεμάμενος ἐπὶ ξύλου, replacing κεκαταραμένος with ἐπικατάρατος as in Deut 27:26 LXX, adding article ὁ, and purposefully omitting ὑπὸ θεοῦ) to proclaim that Christ redeemed humanity from the curse of the law by becoming a curse for us on the cross (ξύλον; cf. Acts 5:30; 10:39; 1 Pet 2:24), echoing the Second Temple crucifixion application attested in 11Q19 (Temple Scroll, Col. 64:6–13). Contains 1× H3068 (יְהוָה) and 2× H430 (אֱלֹהִים ‘God’ at #13 and אֱלֹהֶיךָ ‘your God’ at #21). Extant in biblical scroll 4QDeutⁱ (4Q36, strictly 21:23 ONLY in ch. 21!), alongside rewritten-Torah citation in 11Q19 (Col. 64:6–13)."
+    }
+  ]
+}

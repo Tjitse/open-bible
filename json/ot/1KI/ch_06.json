@@ -1,0 +1,383 @@
+{
+  "book_code": "1KI",
+  "book_name": "1 Kings",
+  "chapter": 6,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1KI-06-P1",
+      "title": "Solomon Builds the Temple of Yahweh",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "1KI-06-P2",
+      "title": "Yahweh’s Covenant Word to Solomon",
+      "start_verse": 11,
+      "end_verse": 13
+    },
+    {
+      "id": "1KI-06-P3",
+      "title": "The Cedar Interior and Inner Sanctuary",
+      "start_verse": 14,
+      "end_verse": 22
+    },
+    {
+      "id": "1KI-06-P4",
+      "title": "The Golden Cherubim, Carvings, and Doors",
+      "start_verse": 23,
+      "end_verse": 35
+    },
+    {
+      "id": "1KI-06-P5",
+      "title": "The Inner Courtyard and Completion Dates",
+      "start_verse": 36,
+      "end_verse": 38
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1KI-06-P1",
+      "is_poetry": false,
+      "analytical": "And it happened in [the] eightieth year and four hundredth year after [the] going-out of [the] sons of Israel from [the] land of Egypt, in the fourth year, in [the] month of Ziv—that [is] the second month—of Solomon’s reigning over Israel, that he built the house for YHWH.",
+      "literary": "In the four hundred and eightieth year after the people of Israel came out of the land of Egypt, in the fourth year of Solomon’s reign over Israel, in the month of Ziv, which is the second month, he began to build the house for Yahweh.",
+      "dynamic": "Four hundred and eighty years after the Israelites left the land of Egypt, in the fourth year of Solomon’s reign over Israel—during the month of Ziv, the second month of the year—he began building the Temple for Yahweh.",
+      "exegetical_note": "WLC paragraph start (1st of 3 in ch. 6: vv. 1, 11, 14). Chapter 6 overview: 38 prose verses, 510 WLC tokens, 5 occurrences of the Tetragrammaton (יְהוָה, H3068, at vv. 1, 2, 11, 19, 37: YHWH in OAV, Yahweh in OLV/ODV), 0 of אֱלֹהִים (H430), 6 Masoretic Ketiv/Qere pairs (vv. 5, 6, 10, 16, 21, 38), and 1 pausal second-person masculine singular pronoun suffix addressed to Solomon (v. 12 אִתָּךְ). Qumran witness bounds: no Dead Sea Scrolls manuscripts are extant for 1 Kings 6. Swete LXX (3 Kingdoms 6) reordering note: Swete 3 Kgs 6 has 34 verses heavily rearranged relative to MT (Swete 6:2–3 = MT 5:31–32; Swete 6:4–5 = MT 6:37–38; Swete 6:6–15 = MT 6:2–10; MT 6:11–14 are absent from Swete OG; Swete 6:16–34 = MT 6:15–36 with omissions at MT 6:18, 21, 32). Chronology variant: MT dates the Temple’s founding to the 480th year after the Exodus (12 × 40 years, representing twelve full generations), whereas Swete 3 Kgs 6:1 reads ἐν τῷ τεσσερακοστῷ καὶ τετρακοσιοστῷ ἔτει (‘in the 440th year’ = 11 × 40 years). חֹדֶשׁ זִו (‘month of Ziv,’ H2099, Canaanite/Phoenician month name meaning ‘splendor / blossoms,’ April–May, later Iyyar) receives an editorial gloss (‘that is, the second month’). Ingressive Wayyiqtol וַיִּבֶן (‘he built / began to build’) inaugurates the seven-year construction (~966 BCE)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1KI-06-P1",
+      "is_poetry": false,
+      "analytical": "And the house which the king Solomon built for YHWH: sixty cubits [was] its length, and twenty its width, and thirty cubits its height.",
+      "literary": "The house that King Solomon built for Yahweh was sixty cubits long, twenty cubits wide, and thirty cubits high.",
+      "dynamic": "The Temple that King Solomon built for Yahweh measured sixty cubits long, twenty cubits wide, and thirty cubits high.",
+      "exegetical_note": "Divine Name lock: 1× H3068 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). SWETE LXX SHIFT & VARIANT: corresponds to Swete 3 Kgs 6:6, which reads ‘forty cubits long, twenty cubits wide, and twenty-five cubits high’ (reducing MT’s 60 × 20 × 30 cubits, approx. 90 × 30 × 45 feet or 27 × 9 × 13.5 meters, using a standard ~18-inch / 45-cm cubit; note אַמָּה H520 = ‘cubit’). The interior proportions double the Tabernacle’s footprint (Exod 26) and match Iron Age Syro-Phoenician long-room temples (e.g., Tell Tayinat and Ain Dara)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1KI-06-P1",
+      "is_poetry": false,
+      "analytical": "And the vestibule before [the] main-hall of the house: twenty cubits [was] its length across [the] width of the house, ten cubits its depth before the house.",
+      "literary": "The vestibule in front of the main hall of the house was twenty cubits long, across the width of the house, and ten cubits deep in front of the house.",
+      "dynamic": "The entrance vestibule in front of the Temple’s main hall was twenty cubits wide, matching the width of the Temple, and extended ten cubits out from the front of the building.",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:7 (transliterating אוּלָם as αἰλάμ and omitting the 10-cubit depth). Key architectural terms: אוּלָם (H197) = ‘vestibule / porch’; הֵיכָל (H1964, Sumerian é.gal ‘great house’) = ‘main hall / nave’ (here the outer holy room, 40 cubits long in v. 17, standing in front of the 20-cubit inner sanctuary). In Hebrew architectural convention, ‘length’ (אֹרֶךְ) runs across the 20-cubit facade and ‘width/depth’ (רֹחַב) projects 10 cubits eastward in front of the main hall."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1KI-06-P1",
+      "is_poetry": false,
+      "analytical": "And he made for the house windows of recessed-frames, narrowed.",
+      "literary": "He also made recessed, splayed windows for the house.",
+      "dynamic": "He also built recessed, narrow-framed windows high in the Temple walls.",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:9 (θυρίδας παρακυπτομένας κρυπτάς ‘peering/slanted hidden windows’). Technical phrase חַלּוֹנֵי שְׁקֻפִים אֲטֻמִים (H2474 + H8261 + Qal passive participle of אָטַם H331 ‘close / narrow’; cf. Ezek 40:16; 41:16) describes clerestory windows set high above the side chambers with splayed, stepped stone frames—wide on the inside and narrowed/latticed on the outside for light and ventilation while barring intrusion."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1KI-06-P1",
+      "is_poetry": false,
+      "analytical": "And he built against [the] wall of the house a side-structure round-about, [against] the walls of the house round-about for the main-hall and for the inner-sanctuary, and he made side-chambers round-about.",
+      "literary": "And against the wall of the house he built a side structure all around, against the walls of the house surrounding both the main hall and the inner sanctuary; and he made side chambers all around.",
+      "dynamic": "Against the exterior walls of the Temple, he built a surrounding side annex enclosing both the main hall and the inner sanctuary, and he partitioned it into side rooms all around.",
+      "exegetical_note": "MASORETIC KETIV/QERE: Ketiv writes יצוע (orthographic variant yāṣûaʿ), while Qere reads יָצִיעַ (yāṣîaʿ, H3326—architectural ‘side structure / tiered annex,’ distinct from the homograph ‘couch/bed’); primary tiers follow Qere (identical K/Q at vv. 6, 10). SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:10 (transliterating דְּבִיר as δαβείρ). Key architectural terms: הֵיכָל (H1964) = ‘main hall’; דְּבִיר (H1687, ‘rear/innermost chamber,’ from the Semitic root meaning ‘back/behind’—never the false folk etymology ‘oracle’ from דָּבַר!) = ‘inner sanctuary’; צְלָעוֹת (צֵלָע H6763) = ‘side chambers’ (architectural rooms flanking the north, west, and south walls, leaving the eastern facade open)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1KI-06-P1",
+      "is_poetry": false,
+      "analytical": "The lowest side-structure [was] five cubits in its width, and the middle [one] six cubits in its width, and the third seven cubits in its width; for ledges he made for the house round-about on-the-outside, so-as not to take-hold in [the] walls of the house.",
+      "literary": "The lowest story of the side structure was five cubits wide, the middle one was six cubits wide, and the third was seven cubits wide; for around the outside of the house he made stepped ledges on the wall, so that the beams would not take hold in the walls of the house.",
+      "dynamic": "The lowest story of the side annex was five cubits wide, the middle story six cubits wide, and the top story seven cubits wide, because he built stepped ledges into the exterior Temple walls so that the floor beams could rest on them without piercing the walls of the Temple.",
+      "exegetical_note": "MASORETIC KETIV/QERE: Ketiv writes היצוע, while Qere reads הַיָּצִיעַ (‘the side structure,’ H3326, construed grammatically as feminine with הַתַּחְתֹּנָה and רָחְבָּהּ); primary tiers follow Qere. SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:11. Clever structural engineering: each ascending tier of the exterior Temple wall narrowed by one cubit, creating recessed offsets/ledges (מִגְרָעוֹת H4052, from גָּרַע ‘diminish/withdraw’; Swete διάστημα) that supported the cedar floor joists of the three-story annex without cutting sockets into the sacred main masonry (לְבִלְתִּי אֲחֹז בְּקִירוֹת־הַבָּיִת), expanding each upper story’s interior width from 5 to 6 to 7 cubits."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1KI-06-P1",
+      "is_poetry": false,
+      "analytical": "And the house, in its being-built, with finished stone of [the] quarry was built; and hammers and the axe—any tool of iron—was not heard in the house in its being-built.",
+      "literary": "When the house was built, it was built with stone finished at the quarry, so that neither hammer nor axe nor any tool of iron was heard in the house while it was being built.",
+      "dynamic": "The Temple was constructed exclusively with stones already dressed at the quarry, so that no sound of a hammer, an axe, or any iron tool was ever heard at the Temple site during its construction.",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:12. אֶבֶן־שְׁלֵמָה מַסָּע (‘complete/finished stone of the quarry,’ H8003 + H4551 מַסָּע II from נָסַע ‘break loose/quarry’). Pre-dressing every ashlar block off-site ensured silent, reverent assembly on the Temple mount, echoing the Mosaic prohibition against wielding iron tools on the stones of Yahweh’s altar (Exod 20:25; Deut 27:5–6) while associating the sanctuary with peace (שָׁלוֹם / שְׁלֵמָה / שְׁלֹמֹה wordplay!)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1KI-06-P1",
+      "is_poetry": false,
+      "analytical": "[The] entrance of the middle side-chamber [was] at [the] right shoulder of the house, and by winding-stairs they would go-up onto the middle [story], and from the middle [story] to the third.",
+      "literary": "The entrance for the middle side chamber was on the south side of the house; and one went up by winding stairs to the middle story, and from the middle story to the third.",
+      "dynamic": "The entrance to the middle side chamber was on the south side of the Temple, and winding stairs led up to the middle level and from the middle level up to the third story.",
+      "exegetical_note": "SWETE LXX SHIFT & VARIANT: corresponds to Swete 3 Kgs 6:13, which reads τῆς ὑποκάτωθεν (‘of the lowest’ side chamber = הַתַּחְתֹּנָה) against MT הַתִּיכֹנָה (‘the middle,’ H8484); primary tiers follow MT (‘middle,’ perhaps accessed from an outer landing or referring to the central chamber along the southern flank, while noting Swete’s logical ‘lowest’). כֶּתֶף הַבַּיִת הַיְמָנִית (‘the right shoulder/side of the house,’ H3802 + H3233) denotes the south side when facing east (Israelite cardinal orientation). Hapax לוּלִּים (H3883; Swete ἑλικτὴ ἀνάβασις ‘spiral ascent’) denotes winding stairs or vertical stair-shafts with trapdoors."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1KI-06-P1",
+      "is_poetry": false,
+      "analytical": "So he built the house and finished it; and he roofed the house [with] beams and rows of cedars.",
+      "literary": "So he built the house and finished it; and he roofed the house with beams and planks of cedar.",
+      "dynamic": "So Solomon completed the stone shell of the Temple and roofed it with cedar beams and planking.",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:14 (with v. 9a duplicated at Swete 6:8). וַיִּסְפֹּן (סָפַן H5603, ‘cover over / roof / panel’) paired with גֵּבִים וּשְׂדֵרֹת בָּאֲרָזִים (H1356 ‘beams/vaulted coffers’ + H7713 ‘rows/planks’ of cedar; Swete ἐκοιλοστάθμησεν ‘coffered’) describes the heavy cedar roof structure spanning the 20-cubit-wide stone walls."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1KI-06-P1",
+      "is_poetry": false,
+      "analytical": "And he built the side-structure against all the house, five cubits [was] its height, and it held-fast to the house with timber of cedars.",
+      "literary": "He also built the side structure against the entire house, each story five cubits high, and it was joined to the house with cedar timbers.",
+      "dynamic": "He built the side annex all around the Temple, with each story measuring five cubits high, anchored to the main structure with cedar timbers.",
+      "exegetical_note": "MASORETIC KETIV/QERE: Ketiv writes היצוע, while Qere reads הַיָּצִיעַ (‘the side structure,’ H3326); primary tiers follow Qere. SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:15. חָמֵשׁ אַמּוֹת קוֹמָתוֹ (‘five cubits its height’) refers to the height of each individual story (making the three-story annex roughly 15–18 cubits high including floor thicknesses, leaving the upper portion of the 30-cubit Temple wall clear for the clerestory windows of v. 4). וַיֶּאֱחֹז (אָחַז H270) here indicates structural fastening onto the ledges of v. 6 via cedar beams."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1KI-06-P2",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to Solomon, saying:",
+      "literary": "Now the word of Yahweh came to Solomon, saying:",
+      "dynamic": "Then the word of Yahweh came to Solomon, saying:",
+      "exegetical_note": "WLC paragraph start (2nd of 3 in ch. 6). Divine Name lock: 1× H3068 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). MAJOR OLD GREEK MINUS: MT 6:11–13 (Yahweh’s conditional covenant oracle interrupting the architectural report) and MT 6:14 are completely absent from Swete 3 Kingdoms 6 (where Swete 6:15 [= MT 6:10] moves directly into Swete 6:16 [= MT 6:15]; do not confuse the unaligned Swete 6:11–14 lines which reflect MT 6:6–9!). The Deuteronomistic narrator inserts this solemn prophetic formula (וַיְהִי דְּבַר־יְהוָה) at the very moment the structural shell finishes, emphasizing that the Temple’s sanctity never guarantees unconditional immunity apart from covenant fidelity."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1KI-06-P2",
+      "is_poetry": false,
+      "analytical": "“[Concerning] this house which you [are] building: if you walk in my statutes and my ordinances you do, and you keep all my commandments to walk in them, then I will establish my word with you which I spoke to David your father,",
+      "literary": "“As for this house that you are building: if you walk in my statutes, perform my ordinances, and keep all my commandments to walk in them, then I will establish my word with you that I spoke to David your father.",
+      "dynamic": "“As for this Temple you are building, if you walk in my statutes, carry out my regulations, and faithfully obey all my commands, then I will fulfill the promise I made to your father David.",
+      "exegetical_note": "Absent in Swete Old Greek (see v. 11). Morphology note: אִתָּךְ (‘with you,’ H854) is a pausal second-person masculine singular suffix sometimes mistakenly parsed as feminine singular—it is clearly addressed to King Solomon (second-person masculine singular throughout: אַתָּה, תֵּלֵךְ, תַּעֲשֶׂה, וְשָׁמַרְתָּ, אָבִיךָ). Hiphil perfect consecutive וַהֲקִמֹתִי (קוּם H6965) means ‘I will establish / fulfill.’ Fronted casus pendens הַבַּיִת הַזֶּה (‘As for this house...’) subordinates the magnificent stone edifice to the Deuteronomic triad חֻקֹּתַי (‘statutes,’ H2708), מִשְׁפָּטַי (‘ordinances/judgments,’ H4941), and מִצְוֺתַי (‘commandments,’ H4687), echoing 2 Sam 7:12–16 and 1 Kgs 2:3–4."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1KI-06-P2",
+      "is_poetry": false,
+      "analytical": "and I will dwell in [the] midst of [the] sons of Israel, and I will not forsake my people Israel.”",
+      "literary": "And I will dwell among the people of Israel, and I will not forsake my people Israel.”",
+      "dynamic": "I will dwell among the Israelites and will never abandon my people Israel.”",
+      "exegetical_note": "Absent in Swete Old Greek (see v. 11). Covenantal climax of the oracle: וְשָׁכַנְתִּי בְּתוֹךְ בְּנֵי יִשְׂרָאֵל (שָׁכַן H7931, ‘dwell / tabernacle’) directly echoes Yahweh’s Tabernacle pledge at Sinai (Exod 25:8; 29:45), uniting the new stone Temple with the wilderness sanctuary. Note Qal imperfect אֶעֱזֹב (עָזַב I H5800, ‘forsake / abandon’), echoing Deut 31:6, 8 and Josh 1:5."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1KI-06-P3",
+      "is_poetry": false,
+      "analytical": "So Solomon built the house and finished it.",
+      "literary": "So Solomon built the house and finished it.",
+      "dynamic": "So Solomon completed the construction of the Temple.",
+      "exegetical_note": "WLC paragraph start (3rd of 3 in ch. 6). Absent in Swete 3 Kgs 6 at this slot (a resumptive Wiederaufnahme repeating v. 9a after the prophetic insertion of vv. 11–13, transitioning from the exterior stone shell to the interior paneling and furnishings)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1KI-06-P3",
+      "is_poetry": false,
+      "analytical": "And he built [the] walls of the house on-the-inside with boards of cedars—from [the] floor of the house to [the] walls of the ceiling he overlaid [with] wood on-the-inside—and he overlaid [the] floor of the house with boards of cypresses.",
+      "literary": "He lined the walls of the house on the inside with boards of cedar; from the floor of the house to the rafters of the ceiling, he covered them on the inside with wood; and he covered the floor of the house with boards of cypress.",
+      "dynamic": "He paneled the interior walls of the Temple with cedar boards, covering them completely with wood from the floor all the way to the ceiling beams, and he laid cypress planks over the Temple floor.",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:16 (reading ἕως τῶν δοκῶν καὶ ἕως τῶν τοίχων ‘to the beams and to the walls,’ explaining MT’s unusual קִירוֹת הַסִּפֻּן ‘walls/rafters of the ceiling’ [cf. קֹרוֹת ‘rafters’]). צַלְעוֹת (צֵלָע H6763) here shifts from ‘side chambers’ (vv. 5, 8) to architectural ‘planks / boards.’ Piel צִפָּה / וַיְצַף (צָפָה II H6823, ‘overlay / panel’) describes complete interior wood lining—fragrant cedar on the walls and durable cypress (בְּרוֹשִׁים H1265) underfoot."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1KI-06-P3",
+      "is_poetry": false,
+      "analytical": "And he built twenty cubits from [the] innermost-parts of the house with boards of cedars from the floor to the walls, and he built [it] for it on-the-inside as an inner-sanctuary, as [the] Holy of Holies.",
+      "literary": "At the rear of the house he built a twenty-cubit space with boards of cedar from floor to rafters, and built it within as an inner sanctuary, as the Most Holy Place.",
+      "dynamic": "At the rear of the Temple, he partitioned off a twenty-cubit room with cedar boards reaching from the floor to the ceiling, forming the inner sanctuary—the Most Holy Place.",
+      "exegetical_note": "MASORETIC KETIV/QERE: Ketiv writes מירכותי (plene spelling with waw), while Qere reads מִיַּרְכְּתֵי (dual construct of יְרֵכָה H3411, ‘from the rear / innermost parts’); primary tiers follow Qere. SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:17 (reading ἕως τῶν δοκῶν ‘to the beams’ for MT הַקִּירוֹת ‘the walls/rafters’). Explicitly equates the architectural term דְּבִיר (‘inner sanctuary,’ H1687—never ‘oracle’) with the priestly liturgical designation קֹדֶשׁ הַקֳּדָשִׁים (‘Holy of Holies / Most Holy Place,’ H6944; cf. Exod 26:33–34)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1KI-06-P3",
+      "is_poetry": false,
+      "analytical": "And forty cubits was the house—that [is], the main-hall in-front.",
+      "literary": "And the house, that is, the main hall in front of it, was forty cubits long.",
+      "dynamic": "The main hall in front of the inner sanctuary measured forty cubits long.",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:18a (κατὰ πρόσωπον τοῦ δαβείρ ‘in front of the inner sanctuary,’ clarifying MT’s hapax adverbial form לִפְנָי H3942 ‘in front / before [the inner sanctuary]’). Together with the 20-cubit inner sanctuary (v. 16), the 40-cubit main hall (הַהֵיכָל H1964) accounts for the full 60-cubit interior length of v. 2."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1KI-06-P3",
+      "is_poetry": false,
+      "analytical": "And [the] cedar within the house [had] carving of gourds and open flowers; all [was] cedar; no stone was seen.",
+      "literary": "The cedar within the house was carved in the form of gourds and open flowers; all was cedar; no stone was to be seen.",
+      "dynamic": "The interior cedar paneling was carved with ornamental gourds and open blossoms. Everything inside was cedar—not a single stone could be seen.",
+      "exegetical_note": "Absent from Swete 3 Kingdoms 6 (where Swete 6:18 joins MT 6:17 directly to MT 6:19). פְּקָעִים (H6497, ‘gourds / knob-shaped wild colocynths’) and פְטוּרֵי צִצִּים (Qal passive participle of פָּטַר H6358 ‘burst open’ + צִיץ H6731 ‘blossom / flower’) evoke lush Edenic garden imagery throughout the Temple interior (alongside palm trees and cherubim in vv. 29, 32, 35)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1KI-06-P3",
+      "is_poetry": false,
+      "analytical": "And an inner-sanctuary in [the] midst of the house on-the-inside he prepared, to place there [the] ark of [the] covenant of YHWH.",
+      "literary": "He prepared the inner sanctuary inside the house, to set there the ark of the covenant of Yahweh.",
+      "dynamic": "He prepared the inner sanctuary deep inside the Temple as the place to house the ark of the covenant of Yahweh.",
+      "exegetical_note": "Divine Name lock: 1× H3068 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:18b. Rare infinitive construct לְתִתֵּן (נָתַן H5414, retaining both nun consonants, cf. 17:14 Qere) marks the supreme cultic purpose of the entire structure: enshrining אֲרוֹן בְּרִית יְהוָה (‘the ark of the covenant of Yahweh,’ H727 + H1285)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1KI-06-P3",
+      "is_poetry": false,
+      "analytical": "And [the] interior of the inner-sanctuary [was] twenty cubits [in] length, and twenty cubits [in] width, and twenty cubits [in] its height; and he overlaid it [with] pure gold, and he overlaid an altar of cedar.",
+      "literary": "The inner sanctuary was twenty cubits long, twenty cubits wide, and twenty cubits high; and he overlaid it with pure gold. He also overlaid an altar of cedar.",
+      "dynamic": "The inner sanctuary formed a perfect cube—twenty cubits long, twenty cubits wide, and twenty cubits high—and he overlaid it with pure gold. He also overlaid a cedar altar with gold.",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:19–20 (reading καὶ ἐποίησεν θυσιαστήριον κατὰ πρόσωπον τοῦ δαβεὶρ καὶ περιέσχεν αὐτὸν χρυσίῳ ‘and he made an altar before the dabeir and overlaid it with gold,’ clarifying MT’s compressed וַיְצַף מִזְבֵּחַ אָרֶז ‘and he overlaid an altar of cedar’—the incense altar standing in front of the inner sanctuary, v. 22; 7:48). Opening וְלִפְנֵי הַדְּבִיר (‘and the interior/front of the inner sanctuary,’ probably an orthographic variant for לִפְנִים ‘within’) specifies a perfect 20 × 20 × 20 cubit cube—symbol of cosmic perfection, doubling the Tabernacle’s 10-cubit cube and anticipating the New Jerusalem’s cubical dimensions (Rev 21:16). זָהָב סָגוּר (H2091 + H5462, literally ‘shut-up/treasured gold’; Akkadian ḫurāṣu sakru ‘refined/pure gold’; Swete χρυσίῳ συνκεκλεισμένῳ) denotes finest refined gold."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1KI-06-P3",
+      "is_poetry": false,
+      "analytical": "And Solomon overlaid the house on-the-inside [with] pure gold, and he drew across with chains of gold before the inner-sanctuary, and he overlaid it [with] gold.",
+      "literary": "And Solomon overlaid the inside of the house with pure gold, and he drew golden chains across in front of the inner sanctuary, and overlaid it with gold.",
+      "dynamic": "Solomon overlaid the entire interior of the Temple with pure gold, strung golden chains across the front of the inner sanctuary, and overlaid it with gold as well.",
+      "exegetical_note": "MASORETIC KETIV/QERE: Ketiv writes ברתיקות (orthographic variant with yod), while Qere reads בְּרַתּוּקוֹת (with waw, רַתּוּקָה H7572 ‘chains’); primary tiers follow Qere. Absent from Swete 3 Kingdoms 6 (where Swete 6:21 moves directly to MT 6:22a). Piel Wayyiqtol וַיְעַבֵּר (עָבַר H5674, ‘cause to pass across / draw across’) depicts ornamental golden chains stretched across the threshold of the inner sanctuary (perhaps supporting the veil noted in 2 Chr 3:14 or marking off the sacred boundary)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1KI-06-P3",
+      "is_poetry": false,
+      "analytical": "And the whole house he overlaid [with] gold until [the] completion of the whole house; and the whole altar which [belonged] to the inner-sanctuary he overlaid [with] gold.",
+      "literary": "He overlaid the whole house with gold, until all the house was finished; and the whole altar that belonged to the inner sanctuary he overlaid with gold.",
+      "dynamic": "He overlaid the entire Temple with gold until not a surface remained uncovered, and he also overlaid the entire altar standing before the inner sanctuary with gold.",
+      "exegetical_note": "SWETE LXX SHIFT: MT 6:22a corresponds to Swete 3 Kgs 6:21 (omitting v. 22b, since Swete already noted the altar’s gold overlay in Swete 6:20). הַמִּזְבֵּחַ אֲשֶׁר־לַדְּבִיר (‘the altar that belonged to the inner sanctuary’) denotes the golden incense altar positioned in the main hall directly in front of the Most Holy Place (cf. Exod 30:6; Heb 9:4)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1KI-06-P4",
+      "is_poetry": false,
+      "analytical": "And he made in the inner-sanctuary two cherubim of olivewood, ten cubits [was] its height.",
+      "literary": "In the inner sanctuary he made two cherubim of olivewood, each ten cubits high.",
+      "dynamic": "Inside the inner sanctuary he crafted two cherubim out of olivewood, each standing ten cubits tall.",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:22. כְּרוּבִים (כְּרוּב H3742, ‘cherubim’—composite winged throne-guardians, cf. Exod 25:18–22; Ezek 1, 10). עֲצֵי־שָׁמֶן (literally ‘wood of oil,’ H6086 + H8081) denotes wild olive / oleaster wood (Elaeagnus angustifolia or Pinus halepensis; Swete 6:30 renders ἀρκευθίνων ‘juniper’), a dense fine-grained timber ideal for monumental carving. Distributive singular קוֹמָתוֹ (‘its height’ = each one’s height, clarified explicitly in v. 26)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1KI-06-P4",
+      "is_poetry": false,
+      "analytical": "And five cubits [was] [the] first wing of the cherub, and five cubits [the] second wing of the cherub—ten cubits from [the] tips of its wings even to [the] tips of its wings.",
+      "literary": "Five cubits was the length of one wing of the cherub, and five cubits the length of the other wing of the cherub; it was ten cubits from the tip of one wing to the tip of the other.",
+      "dynamic": "Each wing of the first cherub measured five cubits long, giving it a wingspan of ten cubits from wingtip to wingtip.",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:23. Note feminine singular demonstratives הָאֶחָת / הַשֵּׁנִית modifying feminine construct כְּנַף (‘wing,’ H3671), measuring one cherub’s two outstretched wings (5 + 5 = 10 cubits total span)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1KI-06-P4",
+      "is_poetry": false,
+      "analytical": "And ten cubits [was] the second cherub: one measurement and one shape for the two cherubim.",
+      "literary": "The second cherub also measured ten cubits; both cherubim had the same measurement and the same form.",
+      "dynamic": "The second cherub also had a ten-cubit wingspan; both cherubim were identical in size and design.",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:24. מִדָּה (H4060, ‘measurement / size’) paired with קֶצֶב (H7095, ‘cut / shape / contour’) emphasizes exact symmetry between the twin guardian figures."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1KI-06-P4",
+      "is_poetry": false,
+      "analytical": "[The] height of the one cherub [was] ten cubits, and so [was] the second cherub.",
+      "literary": "The height of the first cherub was ten cubits, and the second cherub stood the same.",
+      "dynamic": "Both the first cherub and the second cherub stood ten cubits high.",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:25. Standing ten cubits (~15 feet) tall inside the twenty-cubit-high cube, these monumental free-standing cherubim towered over the ark of the covenant placed beneath their wings (8:6–7), forming Yahweh’s invisible throne-chariot canopy (cf. 1 Sam 4:4; Ps 99:1)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1KI-06-P4",
+      "is_poetry": false,
+      "analytical": "And he placed the cherubim in [the] midst of the inner house; and they spread-out [the] wings of the cherubim, and [the] wing of the one touched the wall, and [the] wing of the second cherub [was] touching the second wall; and their wings toward [the] midst of the house [were] touching, wing to wing.",
+      "literary": "He set the cherubim in the center of the inner house, with their wings outstretched so that one wing reached the first wall and the wing of the second cherub touched the opposite wall, while their inner wings met at the center, wing to wing.",
+      "dynamic": "Solomon placed the cherubim side by side in the inner sanctuary with their wings outstretched. One wing of the first cherub touched the north wall, one wing of the second touched the south wall, and their inner wings met wingtip to wingtip at the center of the room.",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:26. Impersonal 3mp וַיִּפְרְשׂוּ (‘and they spread out,’ i.e., passive ‘the wings were spread out’; Swete singular διεπέτασεν ‘he spread out’). Because each cherub had a 10-cubit wingspan (vv. 24–25), the pair spanned the entire 20-cubit width of the inner sanctuary from wall to wall, meeting precisely at the center directly above the ark (2 Chr 3:13 notes they faced outward toward the main hall)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1KI-06-P4",
+      "is_poetry": false,
+      "analytical": "And he overlaid the cherubim [with] gold.",
+      "literary": "And he overlaid the cherubim with gold.",
+      "dynamic": "He overlaid both cherubim with gold.",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:27. Whereas the smaller Tabernacle cherubim on the atonement cover were hammered of solid gold (Exod 25:18), Solomon’s colossal 10-cubit olivewood cherubim were plated in sheet gold (Piel וַיְצַף, H6823)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1KI-06-P4",
+      "is_poetry": false,
+      "analytical": "And all [the] walls of the house round-about he carved [with] engravings of carvings of cherubim and palm-trees and open flowers, from within and for the outer [room].",
+      "literary": "Around all the walls of the house he carved engraved figures of cherubim and palm trees and open flowers, in both the inner and the outer rooms.",
+      "dynamic": "All around the walls of both the inner sanctuary and the main hall, he carved relief figures of cherubim, palm trees, and open blossoms.",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:28 (omitting ‘open flowers’). Emphatic pleonastic phrase קָלַע פִּתּוּחֵי מִקְלְעוֹת (H7049 + H6603 + H4734, ‘carved engraved carvings’) highlights intricate low-relief woodwork. The triad of cherubim (כְּרוּבִים), palm trees (תִמֹרֹת H8561), and open blossoms (פְטוּרֵי צִצִּים) transforms the Temple interior into a recreated Garden of Eden guarded by cherubim (Gen 3:24; cf. Ezek 41:18–20). מִלִּפְנִים וְלַחִיצוֹן (‘for the inner [room] and for the outer [room]’) refers to the inner sanctuary and the main hall."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "1KI-06-P4",
+      "is_poetry": false,
+      "analytical": "And [the] floor of the house he overlaid [with] gold, for [the] inner [room] and for the outer [room].",
+      "literary": "The floor of the house he overlaid with gold, in both the inner and the outer rooms.",
+      "dynamic": "He even overlaid the floors of both the inner sanctuary and the main hall with gold.",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:29. Completes the golden interior: even the cypress floorboards (v. 15) across both the Most Holy Place (לִפְנִימָה) and the main hall (וְלַחִיצוֹן) were sheeted with gold."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "1KI-06-P4",
+      "is_poetry": false,
+      "analytical": "And [for] [the] entrance of the inner-sanctuary he made doors of olivewood; the lintel [and] doorposts [were] a fifth.",
+      "literary": "For the entrance to the inner sanctuary he made doors of olivewood; the lintel and the doorposts formed a fifth.",
+      "dynamic": "For the entrance to the inner sanctuary he made olivewood doors, with a recessed five-sided doorframe.",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:30 (translating עֲצֵי־שָׁמֶן as ξυλίνων ἀρκευθίνων ‘juniper wood’ and omitting the enigmatic closing phrase). Architectural crux הָאַיִל מְזוּזוֹת חֲמִשִׁית (H352 אַיִל IV ‘pilaster / lintel / projecting jamb’ + H4201 ‘doorposts’ + H2549 ‘fifth’): scholars interpret ‘a fifth’ either as a five-stepped/recessed jamb profile (pentagonal or five-recessed frame, contrasting with four-stepped/square רְבִעִית in v. 33) or as one-fifth the width of the 20-cubit partition wall (= 4 cubits wide, contrasting with one-fourth = 5 cubits in v. 33)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "1KI-06-P4",
+      "is_poetry": false,
+      "analytical": "And [upon] [the] two doors of olivewood he carved carvings of cherubim and palm-trees and open flowers, and he overlaid [them with] gold, and he hammered-down the gold upon the cherubim and upon the palm-trees.",
+      "literary": "He covered the two doors of olivewood with carvings of cherubim, palm trees, and open flowers; he overlaid them with gold, and hammered the gold smoothly over the cherubim and the palm trees.",
+      "dynamic": "On the two olivewood doors he carved cherubim, palm trees, and open blossoms, overlaying them with gold leaf hammered smoothly into the carved figures of the cherubim and palm trees.",
+      "exegetical_note": "Absent from Swete 3 Kingdoms 6 (Swete jumps directly from v. 31 [= Swete 6:30] to v. 33 [= Swete 6:31]). Hiphil Wayyiqtol וַיָּרֶד (רָדַד H7286, ‘beat out / hammer flat’) accurately describes gold-leaf gilding pressed flush into the contours of the carved reliefs so the ornamental motifs remained crisply visible."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "1KI-06-P4",
+      "is_poetry": false,
+      "analytical": "And so he made for [the] entrance of the main-hall doorposts of olivewood from a fourth,",
+      "literary": "In the same way he made for the entrance to the main hall doorposts of olivewood, squared to a fourth,",
+      "dynamic": "In the same way, he constructed four-sided olivewood doorposts for the entrance to the main hall,",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:31 (στοαὶ τετραπλῶς ‘fourfold pilasters/frames’). הַהֵיכָל (‘the main hall,’ H1964). מֵאֵת רְבִעִית (‘from a fourth,’ H7243) parallels חֲמִשִׁית in v. 31—meaning either a four-stepped/four-sided rectangular doorframe or an opening spanning one-fourth of the 20-cubit facade (= 5 cubits wide)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "1KI-06-P4",
+      "is_poetry": false,
+      "analytical": "and two doors of cypress wood: two leaves of the first door [were] folding, and two leaves of the second door [were] folding.",
+      "literary": "and two doors of cypress wood; the two leaves of the one door were folding, and the two leaves of the other door were folding.",
+      "dynamic": "along with two double doors of cypress wood, each door consisting of two folding panels that swung on pivots.",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:32 (reading δύο πτυχαί ‘two folding leaves’ in both clauses). Note MT’s intriguing consonantal variation between צְלָעִים (‘leaves / planks,’ H6763) in the first half and קְלָעִים (‘curtains / leaves,’ H7050) in the second half—widely recognized as either a technical synonym for folding door-leaves or a very early graphical assimilation of צ to ק from וְקָלַע in v. 35. גְּלִילִים (H1550, ‘turning / folding / pivoting’) indicates bi-fold double doors on pivots."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "1KI-06-P4",
+      "is_poetry": false,
+      "analytical": "And he carved cherubim and palm-trees and open flowers, and he overlaid [them with] gold leveled evenly upon the carved-work.",
+      "literary": "On them he carved cherubim, palm trees, and open flowers, and he overlaid them with gold evenly applied over the carved work.",
+      "dynamic": "He carved cherubim, palm trees, and open blossoms on the doors and applied gold leaf evenly over the entire engraved surface.",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:33 (unaligned in naive chapter-verse mapping due to Swete’s 34-verse length). Pual participle מְיֻשָּׁר (יָשַׁר H3474, ‘made smooth / leveled evenly’) + Pual participle הַמְּחֻקֶּה (חָקָה H2707, ‘the engraved / carved work’) describes precision gilding that preserved every delicate line of the reliefs."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "1KI-06-P5",
+      "is_poetry": false,
+      "analytical": "And he built the inner courtyard [with] three courses of dressed-stone and a course of hewn cedar-beams.",
+      "literary": "He built the inner court with three courses of dressed stone and one course of cedar beams.",
+      "dynamic": "He built the wall of the inner courtyard with three courses of dressed stone topped by one course of cedar beams.",
+      "exegetical_note": "SWETE LXX SHIFT: corresponds to Swete 3 Kgs 6:34 (which also adds a notice of a curtain/veil of the courtyard before the vestibule). הֶחָצֵר הַפְּנִימִית (‘the inner courtyard,’ H2691) denotes the sacred priestly court surrounding the Temple (cf. 7:12; 2 Chr 4:9). Alternating three courses of ashlar masonry (טוּרֵי גָזִית) with a horizontal tie-course of hewn cedar timbers (כְּרֻתֹת אֲרָזִים, H3773) is a well-documented Iron Age Syro-Levantine seismic-damping construction technique (also attested at Megiddo, Hazor, and Ezra 6:4)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "1KI-06-P5",
+      "is_poetry": false,
+      "analytical": "In the fourth year [the] house of YHWH was founded, in [the] month of Ziv.",
+      "literary": "In the fourth year the foundation of the house of Yahweh was laid, in the month of Ziv.",
+      "dynamic": "The foundation of the Temple of Yahweh was laid in the fourth year of Solomon’s reign, in the month of Ziv.",
+      "exegetical_note": "Divine Name lock: 1× H3068 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). SWETE LXX SHIFT: MT 6:37–38 are relocated to the opening of the building account at Swete 3 Kgs 6:4–5 (where Swete 6:4 reads ἐν μηνὶ Νεισῷ καὶ τῷ δευτέρῳ μηνί ‘in the month of Nisan and the second month’). Notice archaic/Canaanite יֶרַח (‘lunar month,’ H3391, cognate with יָרֵחַ ‘moon’) alongside חֹדֶשׁ (v. 1, v. 38) for the month of Ziv (April–May)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "1KI-06-P5",
+      "is_poetry": false,
+      "analytical": "And in the eleventh year, in [the] month of Bul—that [is] the eighth month—the house was finished as-to all its parts and as-to all its specifications; so he built it seven years.",
+      "literary": "In the eleventh year, in the month of Bul—that is, the eighth month—the house was finished in all its details and according to all its specifications; he spent seven years building it.",
+      "dynamic": "In the eleventh year, during the month of Bul—the eighth month—the Temple was completed down to every detail and specification. It took him seven years to build it.",
+      "exegetical_note": "MASORETIC KETIV/QERE: Ketiv writes singular משפטו (‘its specification / plan’), while Qere reads plural מִשְׁפָּטָיו (‘its specifications / plans,’ matching plural דְּבָרָיו ‘its parts/details’); primary tiers follow Qere. SWETE LXX SHIFT: relocated to Swete 3 Kgs 6:5 (transliterating בּוּל as Βαάδ and omitting the final ‘seven years’ clause). יֶרַח בּוּל (‘month of Bul,’ H945, Phoenician autumn rain/produce month, October–November, later Marheshvan). From the second month of year 4 to the eighth month of year 11 spans seven years and six months, summarized idiomatically in round numbers as ‘seven years’ (שֶׁבַע שָׁנִים)—echoing the seven-day creation rhythm of Genesis 1 and contrasting subtly with the thirteen years devoted to Solomon’s own palace in 7:1."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "book_code": "JOS",
+  "book_name": "Joshua",
+  "chapter": 4,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JOS-04-P1",
+      "title": "Twelve Memorial Stones Taken from the Jordan",
+      "start_verse": 1,
+      "end_verse": 13
+    },
+    {
+      "id": "JOS-04-P2",
+      "title": "Joshua Exalted and the Jordan Returns to Flood Stage",
+      "start_verse": 14,
+      "end_verse": 18
+    },
+    {
+      "id": "JOS-04-P3",
+      "title": "The Monument of Twelve Stones at Gilgal",
+      "start_verse": 19,
+      "end_verse": 24
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JOS-04-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass when all the nation had finished crossing-over the Jordan, that YHWH spoke [said] to Joshua, saying,",
+      "literary": "When the entire nation had finished crossing the Jordan, Yahweh spoke to Joshua, saying,",
+      "dynamic": "Once the whole nation had crossed the Jordan, Yahweh said to Joshua,",
+      "exegetical_note": "First WLC paragraph start of Joshua 4, resuming the closing phrase of 3:17 (תַּמּוּ כָל־הַגּוֹי לַעֲבוֹר אֶת־הַיַּרְדֵּן, using locked גּוֹי H1471 ‘nation’). CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JOSHUA 4: 24 strictly prose verses (0 line breaks), 390 WLC tokens, strictly 14× H3068 (יְהוָה: vv. 1, 5, 7, 8, 10, 11, 13, 14, 15, 18, 23 [2×], 24 [2×]), 0× H3069/H136/H410, 4× H430 (אֱלֹהִים: all 4 capitalized ‘God’ at vv. 5, 23 [2×], 24), 1 Ketiv/Qere verse (4:18 Ketiv בעלות / Qere כַּעֲלוֹת), 5 WLC paragraph starts (vv. 1, 2, 4, 14, 15), and 24/24 Swete LXX 1:1 verse alignment. Verified Qumran bounds in ch. 4: strictly 4QJoshᵇ (4Q48, DJD XIV, c. 100–50 BCE) at 4:1 and 4:3 ONLY; zero provenanced Qumran manuscripts survive at 4:2 or 4:4–24. Extant in 4QJoshᵇ (4Q48). Contains H3068 #1 of 14 in ch. 4 (token #10)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JOS-04-P1",
+      "is_poetry": false,
+      "analytical": "“Take for yourselves from the people twelve men, one man, one man from [each] tribe,",
+      "literary": "“Select twelve men from among the people, one man from each tribe,",
+      "dynamic": "“Pick twelve men from the nation, one representative from every tribe,",
+      "exegetical_note": "Second WLC paragraph start of ch. 4 (Masoretic break between narrative introduction and divine speech), revealing the purpose of the twelve tribal delegates first ordered in 3:12. Notably, Yahweh addresses Joshua using plural imperatives קְחוּ לָכֶם (‘Take for yourselves’) and וְצַוּוּ in v. 3 (‘and command’), embracing Joshua and Israel’s leadership collectively (Swete LXX alters both to a singular construction addressed to Joshua alone (aorist participle Παραλαβὼν ‘taking’ paired with singular imperative σύνταξον ‘command’ in v. 3) and drops δώδεκα ‘twelve’). Uses locked שֵׁבֶט (H7626, ‘tribe,’ overriding OSHB ‘rod; staff’) and overrides ‘kinsman’ on הָעָם (H5971)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JOS-04-P1",
+      "is_poetry": false,
+      "analytical": "and command them, saying, ‘Lift-up for yourselves from here, from [the] midst of the Jordan, from [the] standing-place of [the] feet of the priests [standing] firmly, twelve stones; and bring them over with you [pl.] and deposit [set] them in the lodging-place where you [pl.] will lodge [spend-the-night] tonight.’”",
+      "literary": "and command them, saying, ‘Take up for yourselves from right here in the middle of the Jordan, from the place where the feet of the priests stood firm, twelve stones; carry them over with you and lay them down at the camp where you lodge tonight.’”",
+      "dynamic": "and give them these orders: ‘Pick up twelve stones from right here in the middle of the Jordan, from the very spot where the feet of the priests stood firmly. Carry them across with you and place them at the campsite where you stay tonight.’”",
+      "exegetical_note": "FINAL EXTANT VERSE OF 4QJoshᵇ (4Q48) IN JOSHUA 1–4 (4:1, 3 band; zero provenanced Qumran fragments survive across 4:4–24). CRITICAL OSHB GLOSS OVERRIDE: Token #23 תָּלִינוּ is Qal yiqtol of homograph לוּן I (H3885a, ‘lodge / spend the night,’ matching cognate noun בַּמָּלוֹן ‘in the lodging-place / camp,’ H4411, Swete LXX παρεμβάλητε), strictly overriding erroneous automated gloss ‘murmur’ (לוּן II, H3885b, same trap as 3:1#13)! Syntax note: Hiphil infinitive הָכִין (כּוּן H3559, ‘firmly / steadily,’ echoing 3:17 הָכֵן) modifies the priests’ firm stance in MT, whereas Swete LXX attaches it as an adjective to the stones (ἑτοίμους δώδεκα λίθους ‘twelve ready stones’) and omits מִמַּצַּב רַגְלֵי הַכֹּהֲנִים (‘from the standing-place of the feet of the priests’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JOS-04-P1",
+      "is_poetry": false,
+      "analytical": "So Joshua called to the twelve men whom he had appointed [prepared] from [the] sons of Israel, one man, one man from [each] tribe.",
+      "literary": "So Joshua summoned the twelve men whom he had appointed from the sons of Israel, one man from each tribe.",
+      "dynamic": "So Joshua called together the twelve men he had appointed from the Israelites, one from each tribe,",
+      "exegetical_note": "Third WLC paragraph start of ch. 4. Hiphil qatal אֲשֶׁר הֵכִין (‘whom he had appointed/prepared,’ כּוּן H3559) explicitly links back to Joshua’s preparatory selection in 3:12, resolving the narrative sequence cleanly. Swete LXX replaces אֲשֶׁר הֵכִין with τῶν ἐνδόξων (‘of the men of repute’). Uses locked שֵׁבֶט (H7626, ‘tribe’) and overrides automated gloss on יְהוֹשֻׁעַ (H3091)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JOS-04-P1",
+      "is_poetry": false,
+      "analytical": "And Joshua said to them, “Pass-over before [the] ark [chest] of YHWH your [pl.] God into [the] midst of the Jordan, and lift-up for yourselves, each man, one stone upon his shoulder, according-to [the] number of [the] tribes of [the] sons of Israel,",
+      "literary": "And Joshua said to them, “Pass over ahead of the ark of Yahweh your God into the middle of the Jordan, and each of you hoist a stone onto his shoulder, matching the number of the tribes of the sons of Israel,",
+      "dynamic": "and told them, “Go into the middle of the Jordan in front of the ark of Yahweh your God. Each of you must lift a stone onto his shoulder, corresponding to the number of the Israelite tribes,",
+      "exegetical_note": "Opens Joshua’s memorial catechism instruction (vv. 5–7). Twelve stones hoisted one per man onto the shoulder (עַל־שִׁכְמוֹ, overriding automated gloss ‘forasmuch as’ on עַל H5921) represent the complete twelve-tribe covenant unity of Israel—including the Transjordanian tribes (explicitly noted marching alongside in v. 12)—echoing Moses’s twelve Sinai pillars in Exod 24:4. Swete LXX omits ‘ark’ and reads ἔμπροσθέν μου πρὸ προσώπου Κυρίου (‘before me in the presence of the Lord’) while explicitly supplying δώδεκα (‘twelve’) before ‘tribes.’ Uses locked אָרוֹן (H727) and שֵׁבֶט (H7626). Contains H3068 #2 of 14 (token #7) and H430 #1 of 4 (‘God,’ token #8)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JOS-04-P1",
+      "is_poetry": false,
+      "analytical": "in-order-that this may be a sign in your [pl.] midst: when your [pl.] sons ask in-time-to-come [lit. tomorrow], saying, ‘What [are] these stones to you [pl.]?’",
+      "literary": "so that this stands as a sign in your midst. In days ahead, when your children inquire, saying, ‘What is the meaning of these stones to you?’",
+      "dynamic": "so they stand as a lasting sign among you. Years from now, when your children ask, ‘What significance do these stones hold for you?’",
+      "exegetical_note": "First of two intergenerational catechetical questions in ch. 4 (vv. 6–7 and vv. 21–24), modeled directly on the Passover and Torah remembrance liturgies of Exod 12:26; 13:14; and Deut 6:20! Temporal noun מָחָר (literally ‘tomorrow,’ idiomatically ‘in time to come / in future generations,’ H4279) pairs with archaic paragogic nun on יִשְׁאָלוּן (‘when they ask,’ שָׁאַל H7592) and covenant sign noun אוֹת (H226; Swete LXX expands to σημεῖον κείμενον διὰ παντός ‘a sign set forever’ and shifts plural ‘your sons’ to singular ὁ υἱός σου ‘your son’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JOS-04-P1",
+      "is_poetry": false,
+      "analytical": "then you [pl.] shall say to them, ‘Because [the] waters of the Jordan were cut-off from before [the] ark [chest] of [the] covenant of YHWH; when it crossed-over through the Jordan, [the] waters of the Jordan were cut-off.’ So these stones shall be for a memorial to [the] sons of Israel forever.”",
+      "literary": "then you shall tell them, ‘Because the waters of the Jordan were cut off before the ark of the covenant of Yahweh; when it crossed the Jordan, the waters of the Jordan were cut off.’ Thus these stones shall serve as a memorial to the sons of Israel forever.”",
+      "dynamic": "you must tell them, ‘The waters of the Jordan were cut off in front of the ark of the covenant of Yahweh; when it crossed the Jordan, the river’s waters were cut off.’ So these stones will stand as a permanent memorial for the Israelites.”",
+      "exegetical_note": "Closes Joshua’s speech to the twelve men (vv. 5–7) with emphatic doubled passive נִכְרְתוּ מֵימֵי הַיַּרְדֵּן ... נִכְרְתוּ מֵי הַיַּרְדֵּן (locked כָּרַת H3772, ‘were cut off,’ echoing 3:13, 16) and liturgical noun לְזִכָּרוֹן (‘for a memorial / remembrance,’ H2146, cf. Exod 12:14; 13:9; 28:12) enduring עַד־עוֹלָם (‘forever’). Notice Swete LXX condenses the doubled clause into a single verb (Ἐξέλιπεν ὁ Ἰορδάνης ποταμός), adds πάσης τῆς γῆς (‘Lord of all the earth,’ harmonizing with 3:11, 13), and keeps singular τῷ υἱῷ σου (‘to your son’). Uses locked אָרוֹן (H727) and בְּרִית (H1285). Contains H3068 #3 of 14 in ch. 4 (token #10)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JOS-04-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel did so, just-as Joshua commanded, and lifted-up twelve stones from [the] midst of the Jordan, just-as YHWH had spoken to Joshua, according-to [the] number of [the] tribes of [the] sons of Israel; and they brought them over with them to the lodging-place and deposited [set] them there.",
+      "literary": "And the sons of Israel did just as Joshua commanded: they took up twelve stones from the middle of the Jordan, as Yahweh had spoken to Joshua, matching the count of the tribes of the sons of Israel, carried them across with them to the camp, and set them down there.",
+      "dynamic": "So the Israelites carried out Joshua’s orders: they lifted twelve stones from the middle of the Jordan, just as Yahweh had instructed Joshua, matching the number of the tribes of Israel. They carried them across to the campsite and set them down there.",
+      "exegetical_note": "Emphasizes complete corporate solidarity—attributing the action of the twelve delegates to בְּנֵי־יִשְׂרָאֵל (‘the sons of Israel’) as a whole—and double obedience both to Joshua and to Yahweh (כַּאֲשֶׁר צִוָּה יְהוֹשֻׁעַ ... כַּאֲשֶׁר דִּבֶּר יְהוָה אֶל־יְהוֹשֻׁעַ). Uses locked עָשָׂה (H6213) and שֵׁבֶט (H7626), strictly overriding automated gloss ‘forasmuch as’ on כֵן (H3651, ‘so / thus’). Swete LXX harmonizes the first clause to καθότι ἐνετείλατο Κύριος τῷ Ἰησοῖ (‘as the Lord commanded Joshua’) and replaces ‘according to the number of the tribes’ with ἐν τῇ συντελείᾳ τῆς διαβάσεως τῶν υἱῶν Ἰσραήλ (‘at the completion of the crossing of the sons of Israel’). Contains H3068 #4 of 14 in ch. 4 (token #16)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JOS-04-P1",
+      "is_poetry": false,
+      "analytical": "And twelve stones Joshua set-up in [the] midst of the Jordan, under [the] standing-place of [the] feet of the priests, [the] bearers of [the] ark [chest] of the covenant; and they are [lit. were] there until this day.",
+      "literary": "Joshua also erected twelve stones inside the Jordan itself, directly where the feet of the priests bearing the ark of the covenant had stood; and there they stand to this very day.",
+      "dynamic": "Joshua also set up twelve stones right in the middle of the Jordan, on the exact spot where the priests carrying the ark of the covenant had stood, and those stones are still there today.",
+      "exegetical_note": "FAMOUS TWO-MONUMENT CRUX (4:9 vs. 4:20): Alongside the twelve stones carried out to Gilgal (vv. 3, 8, 20), MT reports with fronted object וּשְׁתֵּים עֶשְׂרֵה אֲבָנִים הֵקִים יְהוֹשֻׁעַ בְּתוֹךְ הַיַּרְדֵּן that Joshua also erected twelve stones inside the Jordan riverbed itself (submerged at flood stage yet visible in low water, ‘to this day’ עַד הַיּוֹם הַזֶּה—a classic etiological refrain in Joshua, cf. 5:9; 6:25; 7:26). Swete LXX explicitly clarifies the two distinct cairns by inserting ἄλλους (‘and Joshua set up twelve other stones in the Jordan itself,’ also expanding ‘ark of the covenant’ with Κυρίου—note MT has 0× H3068 in v. 9!). CRITICAL OSHB GLOSS OVERRIDE: Token #4 Hiphil הֵקִים (קוּם H6965, ‘set up / erected’) strictly overrides corrupted automated gloss ‘Leb Qamay’! Uses locked כֹּהֵן (H3548), אָרוֹן (H727), and בְּרִית (H1285)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JOS-04-P1",
+      "is_poetry": false,
+      "analytical": "Now the priests, [the] bearers of the ark [chest], [were] standing in [the] midst of the Jordan until [the] completion of every word [matter] which YHWH had commanded Joshua to speak to the people, according-to all that Moses had commanded Joshua; and the people hurried and crossed-over.",
+      "literary": "For the priests who bore the ark stayed standing in the middle of the Jordan until everything was finished that Yahweh had commanded Joshua to tell the people, according to all that Moses had commanded Joshua. And the people hurried across.",
+      "dynamic": "Meanwhile, the priests carrying the ark remained standing in the middle of the Jordan until everything Yahweh had commanded Joshua to tell the people was completely done, in full keeping with all that Moses had instructed Joshua. And the people hurried across.",
+      "exegetical_note": "Resumes the main crossing storyline after the memorial-stone parenthetical (vv. 1–9), highlighting the priests’ unwavering vigil until every detail of Yahweh’s word (locked דָּבָר H1697) and Moses’s prior commission to Joshua (כְּכֹל אֲשֶׁר־צִוָּה מֹשֶׁה אֶת־יְהוֹשֻׁעַ—notably omitted in Swete LXX!) is fulfilled. Vivid Piel wayyiqtol וַיְמַהֲרוּ הָעָם וַיַּעֲבֹרוּ (‘and the people hurried and crossed over,’ מָהַר H4116) captures the awe and urgency of walking between the dammed waters of a flood-stage river. Contains H3068 #5 of 14 in ch. 4 (token #13)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JOS-04-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass when all the people had finished crossing-over, that [the] ark [chest] of YHWH crossed-over, and the priests, before [the] face of the people.",
+      "literary": "And when all the people had finished crossing over, the ark of Yahweh and the priests crossed over in the presence of the people.",
+      "dynamic": "Once all the people had finished crossing, the ark of Yahweh and the priests crossed over while the people looked on.",
+      "exegetical_note": "The ark that first entered the swollen river (3:15) is the very last to leave the riverbed, emerging לִפְנֵי הָעָם (‘before the face / in the sight of the people,’ resuming its position at Israel’s head). REMARKABLE SWETE LXX VARIANT: Instead of MT וְהַכֹּהֲנִים (‘and the priests’), Swete LXX reads καὶ οἱ λίθοι ἔμπροσθεν αὐτῶν (‘and the stones [crossed over] before them,’ reflecting either a scribal slip or harmonization with the twelve-stone theme) and expands אֲרוֹן־יְהוָה to ἡ κιβωτὸς τῆς διαθήκης Κυρίου. Uses locked אָרוֹן (H727) and כֹּהֵן (H3548). Contains H3068 #6 of 14 in ch. 4 (token #9)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JOS-04-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Reuben and [the] sons of Gad and [the] half-tribe of Manasseh crossed-over armed [in-battle-array] before [the] sons of Israel, just-as Moses had spoken to them;",
+      "literary": "And the sons of Reuben, the sons of Gad, and the half-tribe of Manasseh crossed over armed for battle ahead of the sons of Israel, just as Moses had instructed them;",
+      "dynamic": "Equipped for combat, the troops from Reuben, Gad, and the half-tribe of Manasseh marched across ahead of their fellow Israelites, just as Moses had directed.",
+      "exegetical_note": "Documents the Transjordanian tribes’ immediate, faithful fulfillment of their pledge in 1:12–18 (and Num 32:20–32; Deut 3:18–20), repeating the rare military term חֲמֻשִׁים (‘armed / in battle array,’ H2571, matching 1:14; Swete LXX διεσκευασμένοι ‘equipped’). Uses locked שֵׁבֶט (H7626, ‘tribe’) and strictly overrides the Latinized automated OSHB gloss ‘fortunatus’ on proper name גָד (‘Gad,’ H1410)!"
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JOS-04-P1",
+      "is_poetry": false,
+      "analytical": "about forty thousand equipped-ones [armed] of the army [host] crossed-over before [the] face of YHWH for battle, to [the] plains of Jericho.",
+      "literary": "about forty thousand warriors equipped for war crossed over before Yahweh for battle onto the plains of Jericho.",
+      "dynamic": "Roughly forty thousand troops equipped for war marched before Yahweh into battle on the plains of Jericho.",
+      "exegetical_note": "CRITICAL OSHB GLOSS OVERRIDE: Token #3 Qal passive participle construct חֲלוּצֵי (חָלַץ II, H2502, ‘equipped / girded for military service,’ paired with historical-glossary locked הַצָּבָא H6635 ‘the army / host’; cf. Num 31:5; 32:27, 29) strictly overrides automated homograph gloss ‘draw off; withdraw’! Reviewing the ~40,000 Transjordanian vanguard (an elite contingent drawn from the ~110,580 census total of Reuben, Gad, and Manasseh in Num 26, leaving forces behind to protect their families in Transjordan) marching לִפְנֵי יְהוָה (‘before the face of Yahweh,’ i.e., past the ark standing in the riverbed; cf. Num 32:20–21) onto עַרְבוֹת יְרִיחוֹ (‘the plains/steppes of Jericho,’ H6160; Swete LXX πρὸς τὴν Ἰερειχὼ πόλιν ‘to the city of Jericho’). Contains H3068 #7 of 14 in ch. 4 (token #7)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JOS-04-P2",
+      "is_poetry": false,
+      "analytical": "On that day YHWH magnified [exalted] Joshua in [the] eyes of all Israel; and they feared [stood-in-awe-of] him just-as they had feared [revered] Moses, all [the] days of his life.",
+      "literary": "That very day Yahweh lifted Joshua high before the eyes of all Israel; and throughout his lifetime they held him in awe just as they had held Moses in awe.",
+      "dynamic": "That day Yahweh raised Joshua’s stature before the whole nation of Israel, and they revered him for the rest of his life, just as they had revered Moses.",
+      "exegetical_note": "Fourth WLC paragraph start of ch. 4, celebrating the exact fulfillment of Yahweh’s pledge in 3:7 (Piel qatal גִּדַּל יְהוָה אֶת־יְהוֹשֻׁעַ ‘Yahweh magnified/exalted Joshua,’ גָּדַל H1431; Swete LXX ηὔξησεν). Paired occurrences of locked יָרֵא (H3372, ‘feared / stood in awe of / revered’) deliberately parallel Exod 14:31—where Israel ‘feared Yahweh and believed in Yahweh and in his servant Moses’ after the Red Sea parted—confirming Joshua as Moses’s divinely vindicated successor. DOUBLE OSHB GLOSS OVERRIDE: Token #7 בְּעֵינֵי (‘in the eyes/sight of,’ H5869a) overrides ‘spring,’ and token #18 חַיָּיו (‘his life,’ locked H2416) overrides ‘kinsfolk.’ Contains H3068 #8 of 14 in ch. 4 (token #4)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JOS-04-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke [said] to Joshua, saying,",
+      "literary": "Then Yahweh spoke to Joshua, saying,",
+      "dynamic": "Then Yahweh spoke to Joshua:",
+      "exegetical_note": "Fifth and final WLC paragraph start of ch. 4, marking the closing phase of the Jordan crossing as Yahweh gives the order for the priests to ascend from the riverbed (vv. 15–18). Contains H3068 #9 of 14 in ch. 4 (token #2) and overrides automated gloss on יְהוֹשֻׁעַ (H3091)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JOS-04-P2",
+      "is_poetry": false,
+      "analytical": "“Command the priests, [the] bearers of [the] ark [chest] of the testimony, that they come-up from the Jordan.”",
+      "literary": "“Command the priests who bear the ark of the testimony to come up out of the Jordan.”",
+      "dynamic": "“Command the priests carrying the ark of the covenant tablets to come up out of the Jordan.”",
+      "exegetical_note": "UNIQUE PRIESTLY TITLE IN JOSHUA: MT calls the sacred chest אֲרוֹן הָעֵדוּת (‘the ark of the testimony,’ locked אָרוֹן H727 + locked עֵדוּת H5715 ‘testimony / covenant tablets’)—its SOLE occurrence in the entire book of Joshua, directly echoing the Pentateuchal Tabernacle title of Exod 25:22; 26:33–34; 30:6, 26; Num 4:5; 7:89! Swete LXX conflates both Pentateuchal and Deuteronomic titles into τὴν κιβωτὸν τῆς διαθήκης τοῦ μαρτυρίου Κυρίου (‘the ark of the covenant of the testimony of the Lord’—noting MT contains 0× H3068 here)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JOS-04-P2",
+      "is_poetry": false,
+      "analytical": "So Joshua commanded the priests, saying, “Come-up from the Jordan.”",
+      "literary": "So Joshua commanded the priests, saying, “Come up out of the Jordan.”",
+      "dynamic": "So Joshua gave the command to the priests: “Come up out of the Jordan.”",
+      "exegetical_note": "Joshua relays Yahweh’s brief command immediately and verbatim (עֲלוּ מִן־הַיַּרְדֵּן, 2mp Qal imperative of עָלָה H5927). Uses locked כֹּהֵן (H3548) and overrides automated gloss on יְהוֹשֻׁעַ (H3091)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JOS-04-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, as [soon as] the priests, [the] bearers of [the] ark [chest] of [the] covenant of YHWH, came-up from [the] midst of the Jordan, [and the] soles of [the] feet of the priests were lifted-out [pulled-away] onto the dry-ground, that [the] waters of the Jordan returned to their place and flowed [went] as formerly [lit. as yesterday the-day-before] over all its banks.",
+      "literary": "And the moment the priests bearing the ark of the covenant of Yahweh ascended from the midst of the Jordan, and the soles of their feet stepped free onto dry land, the Jordan’s waters surged back into their course and spilled over every bank as they had before.",
+      "dynamic": "As soon as the priests carrying the ark of the covenant of Yahweh climbed up from the middle of the Jordan and their feet stepped onto dry ground, the waters of the Jordan rushed back to their channel and overflowed all its banks just as before.",
+      "exegetical_note": "KETIV/QERE #4 OF JOSHUA (TOKEN #2): MT Ketiv writes בעלות (preposition בְּ ‘in/when coming up’), whereas MT Qere reads כַּעֲלוֹת (preposition כְּ ‘as soon as [they] came up,’ underscoring the instantaneous timing of the river’s return; exact same preposition K/Q recurs at 6:5). Per CHARTER.md §5.2, primary tiers follow Masoretic Qere (‘as soon as ... came up’). Vivid Niphal qatal נִתְּקוּ (נָתַק H5423, literally ‘were pulled away / lifted free’ from the riverbed onto dry land הֶחָרָבָה, H2724; Swete LXX paraphrases ἔθηκαν τοὺς πόδας ἐπὶ τῆς γῆς ‘set their feet on the land’ and uses dynamic verb ὥρμησεν ‘rushed’ for the returning flood). Echoes both 3:4 (כִתְמוֹל־שִׁלְשׁוֹם ‘as before’) and 3:15 (עַל־כָּל־גְּדוֹתָיו ‘over all its banks,’ overriding automated gloss ‘forasmuch as’ on עַל H5921), demonstrating that the waters stood back solely for the duration of the ark’s presence. Contains H3068 #10 of 14 in ch. 4 (token #7)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JOS-04-P3",
+      "is_poetry": false,
+      "analytical": "Now the people came-up from the Jordan on the tenth [day] of the first month, and they encamped at Gilgal on [the] eastern border [edge] of Jericho.",
+      "literary": "The people came up out of the Jordan on the tenth day of the first month and pitched camp at Gilgal along Jericho’s eastern border.",
+      "dynamic": "On the tenth day of the first month, the people came up from the Jordan and made camp at Gilgal, on the eastern edge of Jericho.",
+      "exegetical_note": "LITURGICAL CALENDAR MILESTONE: Israel enters the Promised Land בֶּעָשׂוֹר לַחֹדֶשׁ הָרִאשׁוֹן (‘on the tenth day of the first month,’ Nisan/Abib 10)—the EXACT calendar date prescribed forty years earlier in Exod 12:3 for selecting the Passover lamb, just four days before celebrating Israel’s first Canaan Passover in 5:10! Thus the Exodus and the Conquest form a single symmetrical forty-year redemptive arc (cf. Num 33:3; Deut 1:3). First mention of base camp בַּגִּלְגָּל (‘at Gilgal,’ H1537, strictly overriding automated etymology gloss ‘circle’—anticipating Yahweh’s wordplay on גָּלַל ‘roll away’ in 5:9!), positioned בִּקְצֵה מִזְרַח יְרִיחוֹ (‘on the eastern edge/border of Jericho’). Swete LXX expands ‘encamped’ with subject οἱ υἱοὶ Ἰσραήλ (‘the sons of Israel’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JOS-04-P3",
+      "is_poetry": false,
+      "analytical": "And those twelve stones which they had taken from the Jordan Joshua set-up at Gilgal.",
+      "literary": "Those twelve stones that they had lifted out of the Jordan, Joshua erected at Gilgal.",
+      "dynamic": "There at Gilgal, Joshua set up the twelve stones they had taken from the Jordan.",
+      "exegetical_note": "Fronted object וְאֵת שְׁתֵּים עֶשְׂרֵה הָאֲבָנִים הָאֵלֶּה (‘And those twelve stones’) completes the monument sequence begun in 4:3, 8 (contrasting with the riverbed stones of 4:9). CRITICAL OSHB GLOSS OVERRIDES: Token #10 Hiphil הֵקִים (קוּם H6965, ‘set up / erected’) overrides corrupted gloss ‘Leb Qamay,’ token #11 יְהוֹשֻׁעַ (H3091) overrides ‘is salvation,’ and token #12 בַּגִּלְגָּל (H1537) overrides ‘circle.’ Swete LXX changes plural לָקְחוּ (‘they had taken’) to singular ἔλαβεν (‘he had taken’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JOS-04-P3",
+      "is_poetry": false,
+      "analytical": "And he spoke [said] to [the] sons of Israel, saying, “When your [pl.] sons ask their fathers in-time-to-come [lit. tomorrow], saying, ‘What [are] these stones?’",
+      "literary": "Then he spoke to the sons of Israel, saying, “In days ahead, when your children ask their fathers, ‘What is the meaning of these stones?’",
+      "dynamic": "Then he told the Israelites, “Years from now, when your children ask their fathers, ‘What do these stones signify?’",
+      "exegetical_note": "Opens Joshua’s concluding covenantal interpretation of the Gilgal monument (vv. 21–24), parallel to yet widening the earlier catechesis of vv. 6–7 from Israel’s internal memory to all nations of the earth (v. 24). Relative particle אֲשֶׁר functions temporally (‘when,’ GKC §164d; confirmed by Swete LXX Ὅταν; cf. Deut 11:27), paired with archaic paragogic nun on יִשְׁאָלוּן (שָׁאַל H7592) and מָחָר (‘tomorrow / in time to come,’ omitted along with אֶת־אֲבוֹתָם ‘their fathers’ in Swete LXX, which reads ὑμᾶς ‘ask you’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JOS-04-P3",
+      "is_poetry": false,
+      "analytical": "then you [pl.] shall cause your [pl.] sons to know, saying, ‘On the dry-land Israel crossed-over this Jordan.’",
+      "literary": "then you shall instruct your children, saying, ‘Across dry land Israel passed over this Jordan.’",
+      "dynamic": "you must teach your children, ‘Israel crossed this Jordan River on dry ground.’",
+      "exegetical_note": "Fronted prepositional noun בַּיַּבָּשָׁה (‘on the dry land / dry ground,’ יַבָּשָׁה H3004—shifting deliberately from חָרָבָה in 3:17; 4:18 to the exact signature word of the Red Sea crossing in Exod 14:16, 22, 29; 15:19!) prepares the explicit Red Sea comparison in v. 23. Hiphil weqatal וְהוֹדַעְתֶּם (‘you shall cause to know / make known,’ יָדַע H3045; Swete LXX imperative ἀναγγείλατε ‘declare’) frames parental storytelling as sacred covenant duty."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JOS-04-P3",
+      "is_poetry": false,
+      "analytical": "For YHWH your [pl.] God dried-up [the] waters of the Jordan from before your [pl.] faces until you [pl.] crossed-over, just-as YHWH your [pl.] God did to [the] Sea of Reeds [Red Sea], which he dried-up from before our faces until we crossed-over,",
+      "literary": "For Yahweh your God dried up the Jordan’s waters ahead of you until your crossing was complete, even as Yahweh your God dealt with the Red Sea, drying it up ahead of us until our crossing was complete,",
+      "dynamic": "For Yahweh your God made the Jordan’s waters run dry ahead of you until you had all crossed, just as Yahweh your God treated the Red Sea when he made it run dry ahead of us until we had crossed.",
+      "exegetical_note": "DOUBLE DIVINE NAME & EXODUS TYPOLOGY CLIMAX: Contains 2× H3068 (#11–12 of 14, tokens #3 and #13) and 2× H430 (‘God,’ #2–3 of 4, tokens #4 and #14), binding the Jordan crossing explicitly to the Red Sea crossing (יַם־סוּף ‘Sea of Reeds [Red Sea],’ echoing Rahab in 2:10 and Exod 14:21–22; Ps 66:6; 114:3, 5) through identical Hiphil verb הוֹבִישׁ (‘dried up,’ יָבֵשׁ H3001). REMARKABLE PRONOUN SHIFT: Joshua addresses the new generation in 2mp for the Jordan (מִפְּנֵיכֶם עַד־עָבְרְכֶם ‘before you until you crossed’) yet shifts to 1cp eyewitness solidarity for the Red Sea (מִפָּנֵינוּ עַד־עָבְרֵנוּ ‘before us until we crossed’)—reflecting both Joshua’s own personal survival from the Exodus generation (Num 14:30) and covenant corporate identity (cf. Deut 5:3)! By contrast, Swete LXX alters the Jordan pronouns to 3rd person (αὐτῶν ... διέβησαν) and harmonizes all divine pronouns to 1cp ὁ θεὸς ἡμῶν (‘our God,’ inserting an extra Κύριος ὁ θεὸς ἡμῶν in the final clause)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JOS-04-P3",
+      "is_poetry": false,
+      "analytical": "in-order-that all [the] peoples of the earth may know [the] hand of YHWH, that mighty [is] it, in-order-that you [pl.] may fear [revere] YHWH your [pl.] God all the days.”",
+      "literary": "so that every people of the earth may recognize the hand of Yahweh, how mighty it is, and so that you yourselves may revere Yahweh your God for all time.”",
+      "dynamic": "He did this so all the peoples on earth would recognize how mighty Yahweh’s hand truly is, and so you would stand in awe of Yahweh your God forever.”",
+      "exegetical_note": "DOUBLE DIVINE NAME & UNIVERSAL MISSIONAL HORIZON: Contains 2× H3068 (#13–14 of 14, tokens #8 and #15—bringing Joshua 1–4 to its exact total of 36× H3068!) and H430 #4 of 4 (‘God,’ token #16). Dual לְמַעַן (‘in order that’) purpose clauses crown chapters 1–4 with two sweeping theological goals: (1) outward witness—that כָּל־עַמֵּי הָאָרֶץ (‘all the peoples of the earth,’ overriding OSHB ‘kinsman’ on עַם H5971; locked אֶרֶץ H776) may recognize יַד יְהוָה כִּי חֲזָקָה הִיא (‘the hand of Yahweh, that it is mighty,’ recalling the Exodus deliverance in Exod 9:16; 14:31; Deut 4:34; 34:12 and echoed in Solomon’s temple prayer in 1 Kgs 8:43, 60); and (2) inward covenant fidelity—that Israel may stand in lifelong awe of Yahweh (יְרָאתֶם, locked יָרֵא H3372 ‘fear / revere,’ Qal qatal functioning after לְמַעַן as subjunctive/purpose ‘so that you may fear,’ GKC §165b, with כָּל־הַיָּמִים ‘all the days / always’). Swete LXX reads τὰ ἔθνη (‘the nations’), renders ‘hand’ abstractly as ἡ δύναμις (‘the power’), reads ἡμῶν (‘our God’), and notably replaces כָּל־הַיָּמִים with ἐν παντὶ ἔργῳ (‘in every work’)."
+    }
+  ]
+}

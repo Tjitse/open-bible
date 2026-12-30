@@ -1,0 +1,674 @@
+{
+  "book_code": "DEU",
+  "book_name": "Deuteronomy",
+  "chapter": 28,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DEU-28-P1",
+      "title": "Covenant Blessings for Obedience",
+      "start_verse": 1,
+      "end_verse": 14
+    },
+    {
+      "id": "DEU-28-P2",
+      "title": "Covenant Curses: Plague, Drought, and Defeat",
+      "start_verse": 15,
+      "end_verse": 26
+    },
+    {
+      "id": "DEU-28-P3",
+      "title": "Boils, Madness, Futility, and Exile",
+      "start_verse": 27,
+      "end_verse": 37
+    },
+    {
+      "id": "DEU-28-P4",
+      "title": "Crop Failure, Social Reversal, and the Iron Yoke",
+      "start_verse": 38,
+      "end_verse": 48
+    },
+    {
+      "id": "DEU-28-P5",
+      "title": "The Distant Invader, Siege, and Starvation",
+      "start_verse": 49,
+      "end_verse": 57
+    },
+    {
+      "id": "DEU-28-P6",
+      "title": "Unrelenting Plagues, Global Scattering, and Return to Egypt",
+      "start_verse": 58,
+      "end_verse": 68
+    },
+    {
+      "id": "DEU-28-P7",
+      "title": "Colophon of the Covenant in Moab",
+      "start_verse": 69,
+      "end_verse": 69
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DEU-28-P1",
+      "is_poetry": false,
+      "analytical": "And it shall come-to-pass, if listening you [sg.] listen to [the] voice of YHWH your [sg.] God, to keep [and] to do all his commandments which I [am] commanding you [sg.] today, that YHWH your [sg.] God will set you [sg.] high above all [the] nations of the earth.",
+      "literary": "Now if you truly listen to the voice of Yahweh your God, taking care to perform all his commandments that I charge you with today, Yahweh your God will raise you high above every nation of the earth.",
+      "dynamic": "Now if you earnestly listen to Yahweh your God and take care to obey every command I am giving you today, Yahweh your God will place you high above every nation on earth.",
+      "exegetical_note": "WLC paragraph start opening the great covenant sanctions of Deuteronomy 28 (vv. 1–68, continuing Moses’s address directly without a new speech-introduction formula and echoing the Holiness Code blessings and curses of Lev 26). Emphatic Qal infinitive absolute + yiqtol שָׁמוֹעַ תִּשְׁמַע (locked שָׁמַע H8085, ‘listening you listen / faithfully obey’) governs בְּקוֹל יְהוָה אֱלֹהֶיךָ (Swete LXX ἐὰν ἀκοῇ ἀκούσῃς τῆς φωνῆς Κυρίου τοῦ θεοῦ σου, reading ταύτας ‘these commandments’ for MT מִצְוֺתָיו ‘his commandments’). EPITHET LOCK (#20 עֶלְיוֹן H5945): Here עֶלְיוֹן is an adjective applied to Israel (‘high above,’ echoing 26:19; Swete LXX ὑπεράνω), NOT the divine title ‘Most High’ (contrast 32:8). Overrides automated OSHB glosses ‘rulers; judges’ on אֱלֹהֶיךָ (2×) and ‘forasmuch as’ on עַל. DOUBLE DIVINE NAME: Contains 2× H3068 (יְהוָה, #6 and #18) and 2× H430 (אֱלֹהֶיךָ, #7 and #19). CHAPTER AUDIT: Deuteronomy 28 comprises 69 prose verses (0 poetic throughout, including the elevated litanies in vv. 3–6 and 16–19), 994 WLC tokens, strictly 41× H3068 (יְהוָה: vv. 1 [2×], 2, 7, 8 [2×], 9 [2×], 10, 11 [2×], 12, 13 [2×], 15, 20, 21, 22, 24, 25, 27, 28, 35, 36, 37, 45, 47, 48, 49, 52, 53, 58, 59, 61, 62, 63 [2×], 64, 65, 68, 69), 16× H430 (אֱלֹהִים: 13× ‘God’ + 3× lowercase foreign ‘gods’ at vv. 14, 36, 64), 1× H410 idiom (‘power’ at 28:32#13), 1× H5945 adjective (‘high above’ at 28:1#20), 2 Masoretic Ketiv/Qere pairs (28:27 and 28:30), 15 pausal 2ms tokens mis-tagged Sp2fs across 12 verses (vv. 8, 9, 11, 24, 31, 41, 45 [2×], 48 [2×], 51 [2×], 52, 60, 61), 1 mis-tagged Sp1cp token that is 3ms (28:31#6 מִמֶּנּוּ ‘of it’), 3 WLC paragraph starts (vv. 1, 15, 69), and 68/69 Swete LXX alignment (28:69 has no Swete LXX text in chapter 28 because Swete LXX and English Bibles number MT 28:69 as 29:1). VERIFIED QUMRAN & EARLY PAPYRUS BOUNDS FOR DEUTERONOMY 28 (DJD I, IX, XIV): authentic biblical Qumran scrolls 4QDeutᶜ (4Q30, c. 150–100 BCE) at 28:1–13, 18, 20, 22–25, 29–30, 48–50, 61; 4QDeutᵍ (4Q34, c. 1–25 CE) at 28:21–25, 27–29; 4QpaleoDeutʳ (4Q45, Paleo-Hebrew, c. 100–25 BCE) at 28:15–18, 20; 1QDeutᵇ (1Q5, c. 100 BCE) at 28:44–48; and 4QDeutˡ (4Q39, c. 50 BCE) at 28:67–68; plus non-Qumran Egyptian Greek LXX papyri P.Ryl. 458 (Rahlfs 957, c. 150 BCE) strictly at 28:31–33 and P.Fouad 266b (Rahlfs 848, c. 50 BCE, writing יהוה in square Hebrew script) at 28:1, 7–9, 13, 61–65. Extant here in 4QDeutᶜ (4Q30) and non-Qumran papyrus P.Fouad 266b."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DEU-28-P1",
+      "is_poetry": false,
+      "analytical": "And all these blessings shall come upon you [sg.] and overtake you [sg.], because [when] you [sg.] listen to [the] voice of YHWH your [sg.] God:",
+      "literary": "Every one of these blessings shall come upon you and overtake you, because you heed the voice of Yahweh your God:",
+      "dynamic": "Every one of these blessings will reach you and overtake you when you listen to Yahweh your God:",
+      "exegetical_note": "Personifies covenant blessings (כָּל־הַבְּרָכוֹת הָאֵלֶּה, locked בְּרָכָה H1293) as active messengers that come upon and overtake Israel (Hiphil weqatal וְהִשִּׂיגֻךָ, נָשַׂג H5381, ‘reach / overtake,’ harmonizing with Lev 26:5 and mirrored ominously by the pursuing curses in vv. 15 and 45; Swete LXX renders εὑρήσουσίν σε ‘shall find you’ and expands כִּי תִשְׁמַע to ἐὰν ἀκοῇ ἀκούσῃς mirroring v. 1). Overrides automated OSHB glosses ‘forasmuch as’ on עָלֶיךָ and ‘rulers; judges’ on אֱלֹהֶיךָ. Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). Extant in 4QDeutᶜ (4Q30, 28:1–13)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DEU-28-P1",
+      "is_poetry": false,
+      "analytical": "Blessed [shall] you [sg.] [be] in the city, and blessed [shall] you [sg.] [be] in the field.",
+      "literary": "Blessed shall you stand in the city, and blessed in the field.",
+      "dynamic": "You will be blessed in the city, and you will be blessed in the field.",
+      "exegetical_note": "Opens the rhythmic sixfold litany of blessings in elevated oratorical prose (vv. 3–6, strictly prose rather than metered verse, mirrored point-for-point by the sixfold curse litany in vv. 16–19). Qal passive participle בָּרוּךְ (locked בָּרַךְ H1288, ‘blessed’; Swete LXX εὐλογημένος) pairs urban and rural life in a comprehensive spatial merism—בָּעִיר (‘in the city’) and בַּשָּׂדֶה (‘in the field’)—encompassing every sphere of Israelite habitation and livelihood. Extant in 4QDeutᶜ (4Q30, 28:1–13)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DEU-28-P1",
+      "is_poetry": false,
+      "analytical": "Blessed [shall be] [the] fruit of your [sg.] womb, and [the] fruit of your [sg.] ground, and [the] fruit of your [sg.] livestock—[the] increase [offspring] of your [sg.] cattle and [the] young [ewes] of your [sg.] flock.",
+      "literary": "Blessed shall be the fruit of your womb, the yield of your land, and the fruit of your livestock—the offspring of your cattle and the newborn of your flocks.",
+      "dynamic": "Your children will be blessed, along with the crops of your soil and the offspring of your livestock—the calves of your herds and the lambs of your flocks.",
+      "exegetical_note": "Harmonized verbatim with 7:13 (and mirrored in vv. 18 and 51), uniting human progeny (פְּרִי־בִטְנְךָ), agricultural crops (פְּרִי אַדְמָתְךָ, locked אֲדָמָה H127), and domestic herds (פְּרִי בְהֶמְתֶּךָ). ANTI-CANAANITE DEMYTHOLOGIZING WORDPLAY: The paired livestock phrase שְׁגַר אֲלָפֶיךָ וְעַשְׁתְּרוֹת צֹאנֶךָ combines שֶׁגֶר (H7698, cognate with the West Semitic deity Shagar) with עַשְׁתְּרוֹת (H6251, occurring strictly 4× in the OT: 7:13; 28:4, 18, 51), demythologizing the Canaanite fertility goddess Astarte (עַשְׁתֹּרֶת) into ordinary livestock offspring bestowed solely by Yahweh. SWETE LXX MINUS: Codex Vaticanus omits MT’s middle phrases וּפְרִי אַדְמָתְךָ וּפְרִי בְהֶמְתֶּךָ (‘the fruit of your ground and the fruit of your livestock’), jumping straight from womb to cattle (contrast v. 18 where LXX preserves ‘produce of your land’). Extant in 4QDeutᶜ (4Q30, 28:1–13)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DEU-28-P1",
+      "is_poetry": false,
+      "analytical": "Blessed [shall be] your [sg.] basket and your [sg.] kneading-trough.",
+      "literary": "Blessed shall be your harvest basket and your kneading trough.",
+      "dynamic": "Your basket and your kneading bowl will be blessed.",
+      "exegetical_note": "Three-token prose blessing (mirrored directly in v. 17) pairing two everyday household vessels of daily sustenance: טַנְאֲךָ (טֶנֶא H2935, the woven harvest ‘basket’ used to bring firstfruits in 26:2, 4) and מִשְׁאַרְתֶּךָ (מִשְׁאֶרֶת H4863, the wooden or pottery ‘kneading trough / kneading bowl’ for daily bread dough, cf. Exod 7:28; 12:34). NOTABLE SWETE LXX INTERPRETATION: Swete LXX translates αἱ ἀποθῆκαί σου καὶ τὰ ἐνκαταλίμματά σου (‘your storehouses and your leftovers’), apparently connecting מִשְׁאֶרֶת etymologically to שְׁאָר (‘remnant/leftover’). Extant in 4QDeutᶜ (4Q30, 28:1–13)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DEU-28-P1",
+      "is_poetry": false,
+      "analytical": "Blessed [shall] you [sg.] [be] in your [sg.] coming-in, and blessed [shall] you [sg.] [be] in your [sg.] going-out.",
+      "literary": "Blessed shall you stand at your coming in, and blessed at your going out.",
+      "dynamic": "You will be blessed when you come in, and you will be blessed when you go out.",
+      "exegetical_note": "Closes the sixfold blessing litany with the classic Hebrew totality merism בְּבֹאֶךָ ... בְּצֵאתֶךָ (‘in your coming in ... in your going out,’ Qal infinitives construct of בּוֹא H935 and יָצָא H3318; cf. Ps 121:8; mirrored in v. 19), covering every daily enterprise, journey, and public endeavor from start to finish. Swete LXX aligns 1:1 (εὐλογημένος σὺ ἐν τῷ εἰσπορεύεσθαί σε, καὶ εὐλογημένος σὺ ἐν τῷ ἐκπορεύεσθαί σε). Extant in 4QDeutᶜ (4Q30, 28:1–13)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DEU-28-P1",
+      "is_poetry": false,
+      "analytical": "YHWH will cause your [sg.] enemies who rise-up against you [sg.] to be struck-down [defeated] before your [sg.] face; on one road they shall come-out against you [sg.], and on seven roads they shall flee before your [sg.] face.",
+      "literary": "Yahweh will deliver the enemies who rise up against you into defeat before your face; by a single road they shall advance against you, yet by seven roads they shall flee before you.",
+      "dynamic": "Yahweh will cause the enemies who attack you to be defeated before you. They will march out against you along one road, but they will flee from you in seven directions.",
+      "exegetical_note": "Parallels the defensive military victory blessing of Lev 26:7–8 via shared Niphal נָגַף (H5062, participle נִגָּפִים ‘struck down / defeated before your face,’ inverted point-for-point in v. 25): an enemy marching in unified battle formation on one road (בְּדֶרֶךְ אֶחָד) shatters into disorderly flight in every direction (בְּשִׁבְעָה דְרָכִים ‘on seven roads,’ symbolic completeness). Overrides automated OSHB glosses ‘Leb Qamay’ on הַקָּמִים (קוּם H6965, ‘who rise up’) and ‘forasmuch as’ on עָלֶיךָ. Swete LXX uses optative παραδῷ (‘may the Lord your God deliver’) and expands MT’s יְהוָה with ὁ θεός σου (‘your God’). Contains H3068 (יְהוָה). Extant in 4QDeutᶜ (4Q30, 28:1–13) and non-Qumran Greek papyrus P.Fouad 266b (Rahlfs 848, 28:7–9)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DEU-28-P1",
+      "is_poetry": false,
+      "analytical": "YHWH will command the blessing [to be] with you [sg.] in your [sg.] storehouses and in every undertaking [outstretching] of your [sg.] hand; and he will bless you [sg.] in the land which YHWH your [sg.] God [is] giving to you [sg.].",
+      "literary": "Yahweh will send forth his blessing with you in your granaries and in every work you put your hand to; he will bless you in the land Yahweh your God bestows upon you.",
+      "dynamic": "Yahweh will command his blessing on your storehouses and on everything you set your hand to do. He will bless you in the land that Yahweh your God is giving you.",
+      "exegetical_note": "Portrays blessing as an obedient royal envoy dispatched by divine command (Piel jussive/yiqtol יְצַו, צָוָה H6680, echoing Lev 25:21 and Ps 133:3). Rare plural noun בַּאֲסָמֶיךָ (אָסָם H618, ‘storehouses/granaries,’ occurring ONLY here and Prov 3:10 in the OT; Swete LXX ταμείοις) pairs with Deuteronomy’s recurring idiom כֹּל מִשְׁלַח יָדֶךָ (‘every outstretching of your hand,’ i.e., every enterprise, cf. 12:7, 18; 15:10; 23:21; inverted in v. 20). MORPHOLOGY NOTE: Token #16 לָךְ (‘to you’) is a standard pausal 2ms form mis-tagged Sp2fs in OSHB (first of 15 such pausal 2ms forms across 12 verses in ch. 28). SWETE LXX MINUS: Swete LXX omits MT’s verbal clause וּבֵרַכְךָ (‘and he will bless you’). DOUBLE DIVINE NAME: Contains 2× H3068 (יְהוָה, #2 and #13) and 1× H430 (אֱלֹהֶיךָ, #14). Extant in 4QDeutᶜ (4Q30) and non-Qumran Greek papyrus P.Fouad 266b (28:7–9)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DEU-28-P1",
+      "is_poetry": false,
+      "analytical": "YHWH will establish you [sg.] for himself as a holy people, just-as he swore to you [sg.], if you [sg.] keep [the] commandments of YHWH your [sg.] God and walk in his ways.",
+      "literary": "Yahweh will confirm you as a holy people for himself, just as he swore to you, provided you observe the commandments of Yahweh your God and walk in his ways.",
+      "dynamic": "Yahweh will establish you as his own holy people, just as he promised you on oath, if you keep the commands of Yahweh your God and walk in his ways.",
+      "exegetical_note": "Echoes Israel’s consecrated covenant identity from 7:6, 14:2, and 26:19 (עַם קָדוֹשׁ ‘a holy people,’ cf. Exod 19:6) via Hiphil יְקִימְךָ (קוּם H6965, ‘establish / confirm,’ strictly overriding automated OSHB gloss ‘Leb Qamay’; also overrides ‘kinsman’ on לְעַם H5971 and ‘rulers; judges’ on אֱלֹהֶיךָ). MORPHOLOGY NOTE: Token #8 לָךְ (‘to you’) is a pausal 2ms form mis-tagged Sp2fs in OSHB. Swete LXX expands נִשְׁבַּע־לָךְ (‘swore to you’) to ὤμοσεν τοῖς πατράσιν σου (‘swore to your fathers’), replaces ‘keep the commandments’ with ‘hear the voice,’ and adds πάσαις (‘in all his ways’). DOUBLE DIVINE NAME: Contains 2× H3068 (יְהוָה, #2 and #13) and 1× H430 (אֱלֹהֶיךָ, #14). Extant in 4QDeutᶜ (4Q30) and non-Qumran Greek papyrus P.Fouad 266b (28:7–9)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DEU-28-P1",
+      "is_poetry": false,
+      "analytical": "And all [the] peoples of the earth shall see that [the] name of YHWH is called upon you [sg.], and they shall stand-in-awe [fear] of you [sg.].",
+      "literary": "Then every people on earth shall see that the name of Yahweh is proclaimed over you, and they shall hold you in dread.",
+      "dynamic": "Then all the peoples on earth will see that you bear the name of Yahweh, and they will stand in awe of you.",
+      "exegetical_note": "Covenantal ownership idiom שֵׁם יְהוָה נִקְרָא עָלֶיךָ (Niphal qatal of קָרָא H7121, literally ‘the name of Yahweh has been called over you,’ signifying that Israel belongs to Yahweh as his protected royal domain; cf. Num 6:27; 2 Sam 12:28; Jer 14:9; Amos 9:12; Acts 15:17). Consequently, every nation beholds Israel’s flourishing and responds with reverent dread (locked יָרֵא H3372, וְיָרְאוּ מִמֶּךָּ; Swete LXX φοβηθήσονταί σε). Overrides automated OSHB glosses ‘kinsman’ on עַמֵּי (H5971) and ‘forasmuch as’ on עָלֶיךָ. Contains H3068 (יְהוָה). Extant in 4QDeutᶜ (4Q30, 28:1–13)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DEU-28-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH will make you [sg.] abound for good [prosperity], in [the] fruit of your [sg.] womb, and in [the] fruit of your [sg.] livestock, and in [the] fruit of your [sg.] ground, upon the ground which YHWH swore to your [sg.] fathers to give to you [sg.].",
+      "literary": "Yahweh will grant you overflowing prosperity—in the fruit of your womb, in the increase of your livestock, and in the yield of your soil—upon the land Yahweh swore to your fathers to grant you.",
+      "dynamic": "Yahweh will grant you abundant prosperity—in your children, in the offspring of your livestock, and in the crops of your soil—in the land Yahweh swore to your ancestors to give you.",
+      "exegetical_note": "Hiphil weqatal וְהוֹתִרְךָ (יָתַר H3498, ‘cause to have surplus / make abound,’ recurring in the restoration promise of 30:9) pairs with לְטוֹבָה (locked טוֹב H2896, ‘for good / in prosperity’) and repeats the three fertility domains of v. 4 in slightly varied sequence (womb → livestock → ground; Swete LXX swaps livestock and ground back to match v. 4 and inserts ὁ θεός σου after the first Κύριος). MORPHOLOGY NOTE: Token #17 לָךְ (‘to you’) is a pausal 2ms form mis-tagged Sp2fs in OSHB. Overrides automated gloss ‘forasmuch as’ on עַל. DOUBLE DIVINE NAME: Contains 2× H3068 (יְהוָה, #2 and #14). Extant in 4QDeutᶜ (4Q30, 28:1–13)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DEU-28-P1",
+      "is_poetry": false,
+      "analytical": "YHWH will open for you [sg.] his good treasury—the heavens—to give [the] rain of your [sg.] land in its season, and to bless all [the] work of your [sg.] hand; and you [sg.] shall lend to many nations, and you [sg.] shall not borrow.",
+      "literary": "Yahweh will open his good treasury—the heavens—to pour rain on your land in its due season and to bless every effort of your hands; you shall be lender to many nations, yet borrower to none.",
+      "dynamic": "Yahweh will open his rich treasury—the heavens—to send rain on your land in its proper season and to bless all the work of your hands. You will lend to many nations, but you will never need to borrow.",
+      "exegetical_note": "Harmonizes directly with the seasonal-rain blessing of Lev 26:4 (מְטַר־אַרְצְךָ בְּעִתּוֹ ‘the rain of your land in its season,’ cf. Deut 11:14) while adding the vivid cosmic metaphor אֶת־אוֹצָרוֹ הַטּוֹב אֶת־הַשָּׁמַיִם (‘his good treasury, the heavens,’ אוֹצָר H214, cf. Job 38:22; Ps 135:7; inverted tragically in vv. 23–24). The closing financial supremacy promise—Hiphil וְהִלְוִיתָ (‘lend’) vs. Qal לֹא תִלְוֶה (‘not borrow,’ both from לָוָה H3867)—echoes 15:6 and is inverted verbatim in v. 44. Overrides automated OSHB gloss ‘chief’ on רַבִּים (H7227, ‘many’). Contains H3068 (יְהוָה). Extant in 4QDeutᶜ (4Q30, 28:1–13)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DEU-28-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH will make you [sg.] [the] head and not [the] tail; and you [sg.] shall be only upward [above], and you [sg.] shall not be downward [beneath], if you [sg.] listen to [the] commandments of YHWH your [sg.] God which I [am] commanding you [sg.] today, to keep and to do [them],",
+      "literary": "Yahweh will set you as the head and never the tail; you shall rise only upward and never sink downward, if you heed the commandments of Yahweh your God that I charge you with today, guarding them and putting them into practice,",
+      "dynamic": "Yahweh will place you as the head, not the tail. You will stay above and never sink below, as long as you obey the commands of Yahweh your God that I am giving you today and carefully put them into practice,",
+      "exegetical_note": "Sets Israel’s international preeminence in two vivid antonymic pairs—לְרֹאשׁ וְלֹא לְזָנָב (‘head and not tail,’ overriding automated gloss ‘Rôsh’ on רֹאשׁ H7218) and רַק לְמַעְלָה וְלֹא ... לְמָטָּה (‘only above and never beneath,’ overriding automated gloss ‘thin’ on רַק H7535)—both systematically reversed in vv. 43–44. Swete LXX expands the first Κύριος with ὁ θεός σου, renders רַק as τότε (‘then’), shifts ‘commandments’ to ‘voice’ (τῆς φωνῆς), and omits וְלַעֲשׂוֹת (‘and to do’). DOUBLE DIVINE NAME: Contains 2× H3068 (יְהוָה, #2 and #16) and 1× H430 (אֱלֹהֶיךָ, #17). Extant in 4QDeutᶜ (4Q30, ending its opening span at 28:13) and non-Qumran Greek papyrus P.Fouad 266b (Rahlfs 848)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DEU-28-P1",
+      "is_poetry": false,
+      "analytical": "and [if] you [sg.] do not turn-aside from all the words which I [am] commanding you [pl.] today—right or left—to go after other gods to serve them.",
+      "literary": "neither swerving to the right nor to the left from any word I charge you with today, to pursue other gods and serve them.",
+      "dynamic": "never turning aside to the right or the left from any command I give you today, to follow other gods and worship them.",
+      "exegetical_note": "Seals the blessings section (vv. 1–14) by reiterating Deuteronomy’s straight-path fidelity formula (יָמִין וּשְׂמֹאול ‘right or left,’ cf. 5:32; 17:11, 20; note plene spelling וּשְׂמֹאול with vav). Exhibits the chapter’s first genuine Deuteronomic Numeruswechsel: 2ms תָסוּר pivots mid-clause to 2mp אֶתְכֶם (#8, ‘you [pl.]’; smoothed to 2ms σοι by Swete LXX, which also renders הַדְּבָרִים as τῶν ἐντολῶν ‘the commandments’). EPITHET LOCK: Token #14 אֱלֹהִים (H430) with אֲחֵרִים designates foreign ‘other gods’ (first of 3× lowercase ‘gods’ in ch. 28: vv. 14, 36, 64), overriding raw OSHB gloss ‘rulers; judges.’ All authentic Qumran scrolls are lacunose at 28:14."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DEU-28-P2",
+      "is_poetry": false,
+      "analytical": "But it shall come-to-pass, if you [sg.] do not listen to [the] voice of YHWH your [sg.] God, to keep [and] to do all his commandments and his statutes which I [am] commanding you [sg.] today, that all these curses shall come upon you [sg.] and overtake you [sg.]:",
+      "literary": "Yet if you refuse to heed the voice of Yahweh your God, failing to guard and perform all his commandments and statutes that I charge you with today, then every one of these curses shall come upon you and overtake you:",
+      "dynamic": "However, if you refuse to listen to Yahweh your God and fail to observe all the commands and statutes I am giving you today, every one of these curses will reach you and overtake you:",
+      "exegetical_note": "WLC paragraph start marking the dramatic pivot from blessings (vv. 1–14) to the massive 54-verse catalogue of covenant curses (vv. 15–68), mirroring the disproportionate weight of curse sanctions in ancient Near Eastern suzerainty treaties (especially Neo-Assyrian vassal treaties) and in Lev 26:14–39. Mirrors vv. 1–2 closely while adding locked וְחֻקֹּתָיו (חֻקָּה H2708, ‘and his statutes’) and replacing הַבְּרָכוֹת with הַקְּלָלוֹת (קְלָלָה H7045, ‘the curses’; Swete LXX κατάραι, omitting both לַעֲשׂוֹת and וְחֻקֹּתָיו). Overrides automated glosses ‘rulers; judges’ on אֱלֹהֶיךָ and ‘forasmuch as’ on עָלֶיךָ. Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). QUMRAN WITNESS: 4QpaleoDeutʳ (4Q45, Paleo-Hebrew, DJD IX) begins its chapter 28 span (28:15–18, 20) here."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DEU-28-P2",
+      "is_poetry": false,
+      "analytical": "Cursed [shall] you [sg.] [be] in the city, and cursed [shall] you [sg.] [be] in the field.",
+      "literary": "Cursed shall you stand in the city, and cursed in the field.",
+      "dynamic": "You will be cursed in the city, and you will be cursed in the field.",
+      "exegetical_note": "Opens the mirror sixfold curse litany in elevated liturgical prose (vv. 16–19, strictly prose rather than metered poetry), inverting v. 3 word-for-word by replacing בָּרוּךְ (‘blessed’) with Qal passive participle אָרוּר (locked אָרַר H779, ‘cursed’; Swete LXX ἐπικατάρατος, echoing the twelve Ebal curses of 27:15–26). Extant in 4QpaleoDeutʳ (4Q45, 28:15–18)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DEU-28-P2",
+      "is_poetry": false,
+      "analytical": "Cursed [shall be] your [sg.] basket and your [sg.] kneading-trough.",
+      "literary": "Cursed shall be your harvest basket and your kneading trough.",
+      "dynamic": "Your basket and your kneading bowl will be cursed.",
+      "exegetical_note": "Three-token prose curse inverting v. 5 word-for-word (note the swapped order relative to vv. 4–5: here the household basket טַנְאֲךָ and kneading bowl וּמִשְׁאַרְתֶּךָ precede the fertility curse of v. 18). As in v. 5, Swete LXX renders αἱ ἀποθῆκαί σου καὶ τὰ ἐγκαταλίμματά σου (‘your storehouses and your leftovers’). Extant in 4QpaleoDeutʳ (4Q45, 28:15–18)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DEU-28-P2",
+      "is_poetry": false,
+      "analytical": "Cursed [shall be] [the] fruit of your [sg.] womb and [the] fruit of your [sg.] ground, [the] increase [offspring] of your [sg.] cattle and [the] young [ewes] of your [sg.] flock.",
+      "literary": "Cursed shall be the fruit of your womb and the yield of your land, the offspring of your cattle and the newborn of your flocks.",
+      "dynamic": "Your children will be cursed, along with the crops of your soil, the calves of your herds, and the lambs of your flocks.",
+      "exegetical_note": "Inverts v. 4 directly (omitting the middle phrase of v. 4, וּפְרִי בְהֶמְתֶּךָ ‘and the fruit of your livestock,’ though specifying both herds and flocks via the demythologized pair שְׁגַר אֲלָפֶיךָ וְעַשְׁתְּרוֹת צֹאנֶךָ; harmonized with 7:13; 28:4, 51). Unlike v. 4, Swete LXX preserves τὰ γενήματα τῆς γῆς σου (‘the produce of your land’) here. Extant in BOTH 4QDeutᶜ (4Q30, 28:18) and 4QpaleoDeutʳ (4Q45, 28:15–18)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DEU-28-P2",
+      "is_poetry": false,
+      "analytical": "Cursed [shall] you [sg.] [be] in your [sg.] coming-in, and cursed [shall] you [sg.] [be] in your [sg.] going-out.",
+      "literary": "Cursed shall you stand at your coming in, and cursed at your going out.",
+      "dynamic": "You will be cursed when you come in, and you will be cursed when you go out.",
+      "exegetical_note": "Seals the sixfold curse litany by inverting the totality merism of v. 6 verbatim (בְּבֹאֶךָ ... בְּצֵאתֶךָ). Notice that Swete LXX reverses the order here to ‘in your going out ... in your coming in’ (ἐκπορεύεσθαι ... εἰσπορεύεσθαι), whereas MT maintains the exact cadence of v. 6. All authentic Qumran scrolls are lacunose at 28:19."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "DEU-28-P2",
+      "is_poetry": false,
+      "analytical": "YHWH will send upon you [sg.] the curse, the confusion [panic], and the rebuke in every undertaking [outstretching] of your [sg.] hand which you [sg.] do, until your [sg.] being-destroyed and until your [sg.] perishing quickly, because of [the] evil of your [sg.] deeds by which you [sg.] have forsaken me.",
+      "literary": "Yahweh shall dispatch against you blighting curse, panic, and stern rebuke in every venture your hand undertakes, until you are wiped out and swiftly perish for the wickedness of your deeds—because you have abandoned me.",
+      "dynamic": "Yahweh will strike you with curse, panic, and ruinous rebuke in everything you set your hand to, until you are wiped out and swiftly perish because of the evil you have done in abandoning me.",
+      "exegetical_note": "Inverts the commanded blessing of v. 8 upon ‘every undertaking of your hand’ (כָּל־מִשְׁלַח יָדְךָ) with an alliterative m-prefix triad: הַמְּאֵרָה (H3994, ‘the curse’), הַמְּהוּמָה (H4103, ‘the panic/confusion,’ cf. 7:23), and the OT HAPAX LEGOMENON הַמִּגְעֶרֶת (H4045, from גָּעַר ‘rebuke’ → ‘rebuke / frustration’; Swete LXX paraphrases the triad economically as ἔνδειαν ... ἐκλιμίαν ... ἀνάλωσιν ‘want, famine, consumption’). CRITICAL GLOSS OVERRIDE: Qal qatal עֲזַבְתָּנִי comes from עָזַב I (H5800a, ‘forsake / abandon’; Swete LXX ἐνκατέλιπές με), strictly overriding the automated OSHB homograph gloss ‘restore; repair’ (H5800b). Notice the arresting prophetic voice-shift: Moses speaks suddenly in Yahweh’s own first person (‘you have forsaken me,’ echoing 7:4). Contains H3068 (יְהוָה). Extant in BOTH 4QDeutᶜ (4Q30) and 4QpaleoDeutʳ (4Q45, final extant verse in ch. 28)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "DEU-28-P2",
+      "is_poetry": false,
+      "analytical": "YHWH will make the pestilence [plague] cling to you [sg.], until his consuming [finishing] you [sg.] from off the ground which you [sg.] [are] entering there to possess it.",
+      "literary": "Yahweh shall make pestilence cling fast to you until he has worn you away from the land you are entering to claim.",
+      "dynamic": "Yahweh will cause deadly plague to cling to you until he wipes you off the land you are entering to possess.",
+      "exegetical_note": "Biting covenantal irony turns Deuteronomy’s signature verb of loyal devotion—locked דָּבַק (H1692, ‘cling / hold fast to Yahweh’ in 10:20; 11:22; 13:5; 30:20)—into Hiphil יַדְבֵּק (‘cause to cling’): when Israel refuses to cling to Yahweh, Yahweh makes הַדָּבֶר (H1698, ‘pestilence / epidemic plague’; Swete LXX τὸν θάνατον ‘death,’ matching Lev 26:25) cling to Israel until they are wiped off the promised land (cf. v. 60). Overrides automated gloss ‘forasmuch as’ on מֵעַל. Contains H3068 (יְהוָה). QUMRAN WITNESS: 4QDeutᵍ (4Q34, DJD XIV, c. 1–25 CE) begins its extant span (28:21–25, 27–29) here."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "DEU-28-P2",
+      "is_poetry": false,
+      "analytical": "YHWH will strike you [sg.] with the wasting-disease, and with the fever, and with the inflammation, and with the fiery-heat, and with the sword, and with the blight, and with the mildew; and they shall pursue you [sg.] until your [sg.] perishing.",
+      "literary": "Yahweh shall strike you down with wasting disease and fever, with inflammation and scorching heat, with the sword, with blight, and with mildew; all these shall hound you until you perish.",
+      "dynamic": "Yahweh will strike you with wasting disease, fever, inflammation, blistering heat, the sword, blight, and mildew—and they will chase you down until you are gone.",
+      "exegetical_note": "Sevenfold catalogue of bodily and agricultural afflictions opening with the exact twin nouns harmonized with Lev 26:16—הַשַּׁחֶפֶת (H7829, ‘wasting disease / consumption’) and הַקַּדַּחַת (H6920, ‘fever’—occurring ONLY here and Lev 26:16 in the entire OT!). Adds TWO OT HAPAX LEGOMENA—דַּלֶּקֶת (H1816, ‘inflammation’) and חַרְחֻר (H2746, ‘fiery heat / burning fever’)—followed by בַּחֶרֶב (vocalized by MT as חֶרֶב H2719 ‘sword’; note the unvocalized consonants could alternatively be pointed חֹרֶב ‘drought / parching heat’ matching the agricultural blight pair שִׁדָּפוֹן H7711 ‘blight’ and יֵרָקוֹן H3420 ‘mildew,’ cf. 1 Kgs 8:37; Amos 4:9; Hag 2:17, and Swete LXX lists only six terms, omitting חֶרֶב!). Primary tiers follow MT vocalization faithfully. Contains H3068 (יְהוָה). Extant in BOTH 4QDeutᶜ (4Q30, 28:22–25) and 4QDeutᵍ (4Q34, 28:21–25)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "DEU-28-P2",
+      "is_poetry": false,
+      "analytical": "And your [sg.] heavens which [are] over your [sg.] head shall be bronze, and the earth which [is] under you [sg.] [shall be] iron.",
+      "literary": "The skies above your head shall turn to bronze, and the ground beneath your feet to iron.",
+      "dynamic": "Overhead, the sky will turn to bronze, and the ground below you will turn to iron.",
+      "exegetical_note": "FAMOUS CANONICAL COSMOS INVERSION (DEU 28:23 vs. LEV 26:19): Whereas Lev 26:19 makes Israel’s sky like iron and its earth like bronze, MT here reverses the exact polarity—שָׁמֶיךָ ... נְחֹשֶׁת (‘your heavens bronze,’ H5178—glaring, cloudless, rain-proof metal) and הָאָרֶץ ... בַּרְזֶל (‘the earth iron,’ H1270—baked unplowably hard), confirmed verbatim by Swete LXX (ὁ οὐρανὸς ... χαλκοῦς, καὶ ἡ γῆ ... σιδηρᾶ). Primary tiers preserve Deuteronomy’s exact MT polarity without harmonizing away this deliberate canonical inversion. Overrides automated OSHB glosses ‘forasmuch as’ on עַל and ‘Rôsh’ on רֹאשְׁךָ (H7218). Extant in BOTH 4QDeutᶜ (4Q30) and 4QDeutᵍ (4Q34)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "DEU-28-P2",
+      "is_poetry": false,
+      "analytical": "YHWH will make [the] rain of your [sg.] land powder and dust; from the heavens it shall come-down upon you [sg.] until your [sg.] being-destroyed.",
+      "literary": "Yahweh shall turn your land’s rain into powder and dust; out of the skies it shall fall upon you until you are wiped out.",
+      "dynamic": "Yahweh will turn the rain of your land into powder and dust; it will fall on you from the sky until you are destroyed.",
+      "exegetical_note": "Directly reverses the seasonal-rain blessing of v. 12: instead of life-giving rain from Yahweh’s heavenly storehouse, choking desert sirocco winds drop אָבָק וְעָפָר (‘powder and dust,’ H80 + locked H6083) from the sky. MORPHOLOGY NOTE: Token #13 הִשָּׁמְדָךְ (‘your being destroyed’) is a standard pausal 2ms form mis-tagged Sp2fs in OSHB. Overrides automated gloss ‘forasmuch as’ on עָלֶיךָ. Swete LXX expands the subject with ὁ θεός σου (‘your God’) and appends καὶ ἕως ἂν ἀπολέσῃ σε ἐν τάχει (‘and until he destroys you quickly,’ echoing v. 20). Contains H3068 (יְהוָה). Extant in BOTH 4QDeutᶜ (4Q30) and 4QDeutᵍ (4Q34)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "DEU-28-P2",
+      "is_poetry": false,
+      "analytical": "YHWH will cause you [sg.] to be struck-down [defeated] before your [sg.] enemies; on one road you [sg.] shall go-out against them [lit. him], and on seven roads you [sg.] shall flee before their [lit. his] face; and you [sg.] shall become an object-of-horror [trembling] to all [the] kingdoms of the earth.",
+      "literary": "Yahweh shall let you fall defeated before your foes; by a single road you shall march out against them, yet by seven roads you shall flee before them, becoming a specter of horror to every kingdom on earth.",
+      "dynamic": "Yahweh will cause you to be defeated by your enemies. You will march out against them along one road, but you will flee from them in seven directions, and you will become a terrifying sight to all the kingdoms of the earth.",
+      "exegetical_note": "Exact reversal of the military-victory blessing of v. 7, using shared Niphal נִגָּף (נָגַף H5062, ‘defeated / struck down before,’ harmonized with Lev 26:17). Notice MT shifts mid-verse from plural אֹיְבֶיךָ (‘your enemies’) to collective 3ms suffixes אֵלָיו / לְפָנָיו (‘against him / before him,’ smoothed to plural αὐτούς / αὐτῶν in Swete LXX and OLV/ODV). HISTORIC SEPTUAGINT TERM: MT closes with לְזַעֲוָה (H2189, ‘an object of trembling/horror,’ echoed in Jer 15:4; 24:9; 29:18; 34:17), which Swete LXX famously translates as διασπορά (‘dispersion / diaspora’), launching the Greek biblical vocabulary of the Diaspora! Contains H3068 (יְהוָה). Extant in BOTH 4QDeutᶜ (4Q30, ending segment at 28:25) and 4QDeutᵍ (4Q34, 28:21–25)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "DEU-28-P2",
+      "is_poetry": false,
+      "analytical": "And your [sg.] corpse [carcass] shall be for food to every bird of the heavens and to [the] beast[s] of the earth, and there [shall be] no one frightening-[them]-away.",
+      "literary": "Your fallen body shall serve as food for every bird of the heavens and every wild beast of the earth, with no one left to drive them away.",
+      "dynamic": "Your corpses will become food for all the birds of the sky and the wild animals of the earth, with no one to chase them away.",
+      "exegetical_note": "Denial of burial—leaving corpses exposed to carrion birds and scavengers—was among the dreadest ancient Near Eastern treaty maledictions (echoed verbatim in Jer 7:33; 16:4; 19:7; 34:20; Ps 79:2). Grimly inverts the peaceful-sleep blessing of Lev 26:6 (וְאֵין מַחֲרִיד ‘with no one to frighten [you]’): here there is no survivor left even to frighten away the vultures! Swete LXX pluralizes collective singular נִבְלָתְךָ (‘your corpse’) to οἱ νεκροὶ ὑμῶν (‘your dead [pl.]’). All authentic Qumran scrolls are lacunose at 28:26."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "DEU-28-P3",
+      "is_poetry": false,
+      "analytical": "YHWH will strike you [sg.] with [the] boils of Egypt, and with the tumors [hemorrhoids], and with the scab, and with the itch, [from] which you [sg.] shall not be able to be healed.",
+      "literary": "Yahweh shall afflict you with the boils of Egypt—with tumors, festering scabs, and relentless itch beyond all healing.",
+      "dynamic": "Yahweh will afflict you with the boils of Egypt, along with tumors, raw sores, and an itch no remedy can cure.",
+      "exegetical_note": "MASORETIC KETIV/QERE HARD LOCK (1st of 2 in ch. 28): Ketiv writes ובעפלים (וּבָעֳפֹלִים, H6076, ‘and with swellings / boils / bubonic swellings,’ retained in SP ובעפלים), whereas Masoretic Qere substitutes the classical public-reading euphemism וּבַטְּחֹרִים (H2914, ‘and with the tumors / hemorrhoids’—listed in b. Megillah 25b alongside the exact same K/Q substitution in 1 Sam 5:6, 9, 12; 6:4–5). Per Charter §5.2, all three primary tiers follow Qere (‘tumors’). Swete LXX merges tokens #3–5 into ἕλκει Αἰγυπτίῳ εἰς τὴν ἕδραν (‘with an Egyptian ulcer in the seat/anus’). Opening שְׁחִין מִצְרַיִם (‘boils of Egypt’) recalls the sixth Exodus plague (Exod 9:9–11), followed by גָּרָב (H1618, ‘scab / festering sores,’ cf. Lev 21:20; 22:22) and חֶרֶס (H2775, ‘itch / eruptive skin disorder,’ its sole medical occurrence in the OT). Contains H3068 (יְהוָה). QUMRAN WITNESS: 4QDeutᵍ (4Q34, DJD XIV) resumes here across 28:27–29."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "DEU-28-P3",
+      "is_poetry": false,
+      "analytical": "YHWH will strike you [sg.] with madness, and with blindness, and with bewilderment of heart [mind].",
+      "literary": "Yahweh shall smite you with raving madness, with sightlessness, and with bewilderment of heart.",
+      "dynamic": "Yahweh will strike you with madness, blindness, and utter confusion of thought.",
+      "exegetical_note": "Six-token verse striking the psychological and perceptual faculties through a rhyming triad of -ôn abstract nouns: שִׁגָּעוֹן (H7697, ‘madness’), עִוָּרוֹן (H5788, ‘blindness’), and תִמְהוֹן לֵבָב (H8541 + H3824, ‘bewilderment / confusion of mind,’ recurring together in Zech 12:4). Swete LXX fuses the first two terms into παραπληξίᾳ ἀορασίας (‘stroke of blindness’) before καὶ ἐκστάσει διανοίας (‘and distraction of mind’). Contains H3068 (יְהוָה). Extant in 4QDeutᵍ (4Q34, 28:27–29)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "DEU-28-P3",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall be groping at midday just-as the blind [person] gropes in the darkness, and you [sg.] shall not make your [sg.] ways prosper; and you [sg.] shall be only oppressed and robbed all the days, and there [shall be] no one saving [rescuing].",
+      "literary": "At midday you shall feel your way like someone blind stumbling through thick gloom, finding no success in your paths; day after day you shall suffer oppression and plunder, with none to deliver you.",
+      "dynamic": "You will grope about at midday like a blind person groping in pitch darkness, and you will not succeed in anything you try. Day after day you will be oppressed and robbed, with no one to rescue you.",
+      "exegetical_note": "Dramatizes the blindness and bewilderment of v. 28 via Piel מָשַׁשׁ (H4959, participle מְמַשֵּׁשׁ and yiqtol יְמַשֵּׁשׁ ‘grope/feel about’; echoed in Job 5:14 and Isa 59:10): even at high noon (בַּצָּהֳרַיִם) Israel stumbles as if lost in thick gloom (בָּאֲפֵלָה H653). Note MT 2ms Hiphil לֹא תַצְלִיחַ אֶת־דְּרָכֶיךָ (‘you shall not make your ways prosper,’ vs. Swete LXX 3ms οὐκ εὐοδώσει ‘he will not prosper your ways’). Closes with Qal passive participles עָשׁוּק וְגָזוּל (‘oppressed and robbed,’ echoed as עָשׁוּק וְרָצוּץ in v. 33) and the helpless refrain וְאֵין מוֹשִׁיעַ (‘with no one to save,’ cf. v. 31). Extant in BOTH 4QDeutᶜ (4Q30, 28:29–30) and 4QDeutᵍ (4Q34, final extant verse of 28:27–29)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "DEU-28-P3",
+      "is_poetry": false,
+      "analytical": "A woman you [sg.] shall betroth, and another man shall lie with her; a house you [sg.] shall build, and you [sg.] shall not dwell in it; a vineyard you [sg.] shall plant, and you [sg.] shall not put it to common-use [enjoy its fruit].",
+      "literary": "Though you pledge yourself to a wife, another man shall lie with her; though you raise a house, you shall never inhabit it; though you plant a vineyard, you shall never claim its fruit for common use.",
+      "dynamic": "You will be engaged to a woman, but another man will sleep with her. You will build a house, but you will not live in it. You will plant a vineyard, but you will not even begin to enjoy its fruit.",
+      "exegetical_note": "MASORETIC KETIV/QERE HARD LOCK (2nd of 2 in ch. 28): Ketiv writes ישגלנה (יִשְׁגָּלֶנָּה, H7693, ‘shall ravish / violate her’), whereas Masoretic Qere substitutes the public-reading euphemism יִשְׁכָּבֶנָּה (H7901, ‘shall lie with her’—listed in b. Megillah 25b alongside Isa 13:16; Jer 3:2; Zech 14:2; confirmed by SP ישכבנה, while Swete LXX euphemizes further to ἕξει αὐτήν ‘shall have her’). Per Charter §5.2, primary tiers follow Qere. TWO CRITICAL GLOSS OVERRIDES: (1) Token #6 בַּיִת (H1004a, ‘house’) overrides automated gloss ‘between’; (2) Token #14 תְחַלְּלֶּנּוּ comes from Piel חָלַל III (H2490c, ‘put to common use / deconsecrate for ordinary harvest enjoyment’ after the fourth year under Lev 19:23–25, harmonized verbatim with 20:6; Swete LXX τρυγήσεις ‘harvest’), strictly overriding raw OSHB gloss ‘pollute; defile.’ Launches the classic ANE futility-curse sequence by directly inverting the three compassionate war exemptions of 20:5–7 in reverse order (betrothed wife, new house, new vineyard; cf. Amos 5:11; Zeph 1:13). Extant in 4QDeutᶜ (4Q30, 28:29–30)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "DEU-28-P3",
+      "is_poetry": false,
+      "analytical": "Your [sg.] ox [shall be] slaughtered before your [sg.] eyes, and you [sg.] shall not eat from it; your [sg.] donkey [shall be] robbed from before your [sg.] face, and it shall not return to you [sg.]; your [sg.] flock [shall be] given to your [sg.] enemies, and there [shall be] for you [sg.] no one saving [rescuing].",
+      "literary": "Before your very eyes your ox shall be butchered, yet you shall not taste a bite of it; your donkey shall be torn away from your sight and never returned; your flock shall be surrendered to your foes, with none to come to your aid.",
+      "dynamic": "Your ox will be slaughtered right before your eyes, yet you will not eat any of it. Your donkey will be forcibly taken from right in front of you and never returned. Your sheep will be handed over to your enemies, with no one to come to your rescue.",
+      "exegetical_note": "TWO CRITICAL MORPHOLOGICAL MIS-TAG FIXES: (1) Token #6 מִמֶּנּוּ is erroneously tagged HR/Sp1cp (‘from us’) in OSHB, whereas grammar and context unambiguously require 3ms suffix ‘from it / of it’ (referring to שׁוֹרְךָ ‘your ox’; confirmed by Swete LXX ἐξ αὐτοῦ); (2) Token #12 לָךְ (‘to you’) is a standard pausal 2ms form mis-tagged Sp2fs in OSHB. Overrides automated gloss ‘spring’ on לְעֵינֶיךָ (עַיִן H5869). MAJOR SWETE LXX CODEX VATICANUS MINUS (28:31d–32a): Swete LXX (Codex B) omits the final clause of v. 31 (וְאֵין לְךָ מוֹשִׁיעַ ‘with no one to rescue you’) together with the opening clause of v. 32 (בָּנֶיךָ וּבְנֹתֶיךָ נְתֻנִים לְעַם אַחֵר ‘your sons and daughters given to another people’) through homoioteleuton, jumping directly from τοῖς ἐχθροῖς σου to v. 32b. All authentic Qumran scrolls are lacunose across 28:31–43; attested in the early non-Qumran Egyptian Greek papyrus P.Ryl. 458 (Rahlfs 957, c. 150 BCE, strictly extant at 28:31–33)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "DEU-28-P3",
+      "is_poetry": false,
+      "analytical": "Your [sg.] sons and your [sg.] daughters [shall be] given to another people, and your [sg.] eyes [shall be] looking and failing [longing] for them all the day, and there [shall be] no power in your [sg.] hand.",
+      "literary": "Your sons and daughters shall be handed over to a foreign nation; all day long your eyes shall watch and waste away for them, yet no power shall remain in your hand.",
+      "dynamic": "Your sons and daughters will be handed over to a foreign people, while you watch helplessly, straining your eyes for them all day long, completely powerless to do anything.",
+      "exegetical_note": "CRITICAL HOMOGRAPH LOCK (#13 לְאֵל, H410 אֵל II): The closing idiom וְאֵין לְאֵל יָדֶךָ deploys the archaic Hebrew noun אֵל II (‘power / strength / ability,’ cf. Gen 31:29; Prov 3:27; Mic 2:1; Neh 5:5; confirmed verbatim by Swete LXX οὐκ ἰσχύσει σου ἡ χείρ ‘your hand shall have no strength’), meaning ‘there shall be no power in your hand / you will be powerless to help’—NOT the divine name ‘God’ (overriding raw OSHB gloss ‘god; men of might’). Also overrides automated glosses ‘kinsman’ on לְעַם (H5971) and ‘spring’ on וְעֵינֶיךָ (H5869). Adjective וְכָלוֹת (כָּלֶה H3616, ‘failing/straining with longing’) anticipates כִלְיוֹן עֵינַיִם in v. 65. Note Swete LXX Codex B omits the opening clause (v. 32a) due to the homoioteleuton begun in v. 31d. All authentic Qumran scrolls are lacunose; attested in non-Qumran Greek papyrus P.Ryl. 458 (28:31–33)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "DEU-28-P3",
+      "is_poetry": false,
+      "analytical": "[The] fruit of your [sg.] ground and all your [sg.] toil a people whom you [sg.] have not known shall eat; and you [sg.] shall be only oppressed and crushed all the days.",
+      "literary": "A people unknown to you shall consume the harvest of your soil and all you have labored for, while you endure nothing but constant oppression and crushing abuse,",
+      "dynamic": "A people you do not know will eat the crops of your land and everything you have worked so hard to produce. Day after day you will suffer nothing but oppression and crushing cruelty,",
+      "exegetical_note": "Fronts the hard-earned harvest (פְּרִי אַדְמָתְךָ וְכָל־יְגִיעֲךָ, יְגִיעַ H3018 ‘toil / product of labor’) devoured by an unfamiliar foreign occupier (עַם אֲשֶׁר לֹא־יָדָעְתָּ, overriding automated gloss ‘kinsman’ on עַם H5971; also overrides ‘thin’ on רַק H7535). Passive participle pair עָשׁוּק וְרָצוּץ (‘oppressed and crushed,’ רָצַץ H7533, cf. 1 Sam 12:3–4; Hos 5:11; Amos 4:1) intensifies ‘oppressed and robbed’ from v. 29. All authentic Qumran scrolls are lacunose; final extant verse of non-Qumran Greek papyrus P.Ryl. 458 (Rahlfs 957, strictly 28:31–33)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "DEU-28-P3",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall be driven-mad from [the] sight of your [sg.] eyes which you [sg.] shall see.",
+      "literary": "until the horrors unfolding before your eyes drive you out of your mind.",
+      "dynamic": "until the horrifying sights your eyes witness drive you mad.",
+      "exegetical_note": "Six-token verse bringing the trauma of vv. 30–33 to psychological collapse via Pual passive participle מְשֻׁגָּע (שָׁגַע H7696, ‘driven mad / crazed,’ cognate with שִׁגָּעוֹן ‘madness’ in v. 28; Swete LXX παράπληκτος) triggered by מַרְאֵה עֵינֶיךָ אֲשֶׁר תִּרְאֶה (‘the sight of your eyes which you shall see,’ echoed verbatim in v. 67). Overrides automated gloss ‘spring’ on עֵינֶיךָ (H5869). All authentic Qumran scrolls are lacunose at 28:34."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "DEU-28-P3",
+      "is_poetry": false,
+      "analytical": "YHWH will strike you [sg.] with a grievous [evil] boil upon the knees and upon the legs, [from] which you [sg.] shall not be able to be healed, from [the] sole of your [sg.] foot even to [the] crown of your [sg.] head.",
+      "literary": "Yahweh shall afflict both your knees and legs with malignant boils beyond all cure, spreading from the sole of your foot to the crown of your head.",
+      "dynamic": "Yahweh will afflict your knees and legs with painful, incurable boils that spread from the soles of your feet to the top of your head.",
+      "exegetical_note": "Escalates the skin-boil curse of v. 27 into full-body agony using the exact phrase בִּשְׁחִין רָע ... מִכַּף רַגְלְךָ וְעַד קָדְקֳדֶךָ (‘with a grievous/malignant boil ... from the sole of your foot to the crown of your head,’ echoed almost verbatim in Job 2:7!). Overrides automated OSHB gloss ‘forasmuch as’ on both tokens of עַל. Contains H3068 (יְהוָה). All authentic Qumran scrolls are lacunose at 28:35."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "DEU-28-P3",
+      "is_poetry": false,
+      "analytical": "YHWH will bring you [sg.] and your [sg.] king whom you [sg.] set-up over yourself to a nation which neither you [sg.] nor your [sg.] fathers have known; and there you [sg.] shall serve other gods, wood and stone.",
+      "literary": "Yahweh shall drive you away, along with the king you placed over yourself, to a nation unfamiliar to you and your fathers; there you shall serve other gods, shaped from wood and stone.",
+      "dynamic": "Yahweh will drive you and the king you have set over yourselves to a nation neither you nor your ancestors have ever known, and there you will worship other gods—idols of wood and stone.",
+      "exegetical_note": "Explicitly links back to the Law of the King (17:14–15) and ominously foretells royal deportation (later realized in Jehoiachin and Zedekiah, 2 Kgs 24–25) alongside ironical punishment in exile: having rejected Yahweh for idols in Canaan, Israel will be forced to serve powerless foreign gods of wood and stone abroad (עֵץ וָאָבֶן, echoing 4:28 and repeated in v. 64). NOTABLE SWETE LXX DIVERGENCE: Swete LXX replaces MT’s singular מַלְכְּךָ (‘your king’) with plural τοὺς ἄρχοντάς σου (‘your rulers/leaders,’ mirroring LXX’s preference for ἄρχων in 17:14–15). Overrides automated OSHB glosses ‘Leb Qamay’ on תָּקִים (קוּם H6965), ‘forasmuch as’ on עָלֶיךָ, and ‘rulers; judges’ on אֱלֹהִים אֲחֵרִים (H430 #9, second of 3× lowercase foreign ‘gods’ in ch. 28). Contains H3068 (יְהוָה). All authentic Qumran scrolls are lacunose at 28:36."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "DEU-28-P3",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall become a horror [appallment], a proverb, and a taunt [byword] among all the peoples where YHWH will drive [lead] you [sg.] there.",
+      "literary": "You shall become a spectacle of horror, a cautionary proverb, and a stinging taunt among every people to whom Yahweh drives you.",
+      "dynamic": "You will become an object of horror, a proverb, and a mockery among all the peoples where Yahweh drives you.",
+      "exegetical_note": "Reverses the international awe of v. 10 into international derision via a stark threefold triad echoed verbatim in Solomon’s temple warning (1 Kgs 9:7; cf. Jer 24:9): לְשַׁמָּה (H8047, ‘a horror / appalling waste,’ rendered αἰνίγματι ‘riddle’ in Swete LXX), לְמָשָׁל (H4912, ‘a proverb / cautionary saying’), and וְלִשְׁנִינָה (H8148, from שָׁנַן ‘sharpen’ → ‘cutting taunt / byword’). Overrides automated gloss ‘kinsman’ on הָעַמִּים (H5971). Contains H3068 (יְהוָה). All authentic Qumran scrolls are lacunose at 28:37."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "DEU-28-P4",
+      "is_poetry": false,
+      "analytical": "Much seed you [sg.] shall carry-out [to] the field, and little you [sg.] shall gather-in, for the locust shall consume it.",
+      "literary": "You shall scatter abundant seed across the field yet bring home a meager harvest, for the locust shall devour it utterly.",
+      "dynamic": "You will sow much seed in the field, but you will harvest very little, because locusts will devour it.",
+      "exegetical_note": "Launches a second cluster of agricultural futility curses (vv. 38–42, paralleling Lev 26:16, 20; Mic 6:15; Hag 1:6) covering the Mediterranean staple triad of grain (v. 38), wine (v. 39), and olive oil (v. 40). OLD TESTAMENT HAPAX VERB: Qal yiqtol יַחְסְלֶנּוּ (חָסַל H2628, ‘finish off / consume/devour,’ cognate with locust noun חָסִיל in Joel 1:4; Swete LXX κατέδεται) occurs ONLY here in the Hebrew Bible! Overrides automated gloss ‘chief’ on רַב (H7227, ‘much’). All authentic Qumran scrolls are lacunose across 28:38–43."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "DEU-28-P4",
+      "is_poetry": false,
+      "analytical": "Vineyards you [sg.] shall plant and work [tend], and wine you [sg.] shall not drink and you [sg.] shall not gather [the grapes], for the worm shall eat it.",
+      "literary": "You shall plant vineyards and labor over them, yet neither drink the wine nor harvest the clusters, for the worm shall devour them.",
+      "dynamic": "You will plant vineyards and tend them, yet you will neither drink the wine nor harvest the grapes, because worms will devour them.",
+      "exegetical_note": "Rare verb תֶאֱגֹר (אָגַר H103, ‘gather / store harvest,’ occurring ONLY here and Prov 6:8; 10:5 in the OT) is paraphrased by Swete LXX as οὐδὲ εὐφρανθήσῃ ἐξ αὐτοῦ (‘nor shall you rejoice from it,’ assimilating to 20:6). Collective feminine noun הַתֹּלָעַת (H8438, ‘the worm / vine-grub,’ cf. Exod 16:20; Jonah 4:7) destroys the vintage before harvest. All authentic Qumran scrolls are lacunose at 28:39."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "DEU-28-P4",
+      "is_poetry": false,
+      "analytical": "Olive-trees shall be to you [sg.] in all your [sg.] territory [border], and [with] oil you [sg.] shall not anoint-yourself, for your [sg.] olives shall drop-off.",
+      "literary": "Olive trees shall stand throughout your borders, yet no oil shall touch your skin, for the olives shall drop from the trees.",
+      "dynamic": "You will have olive trees throughout your land, yet you will have no oil to rub on your skin, because your olives will drop off unripe.",
+      "exegetical_note": "Completes the Mediterranean crop-failure triad (grain, wine, oil). Qal yiqtol תָסוּךְ (סוּךְ H5480, ‘anoint oneself / rub skin with oil’ for everyday grooming in arid climates, distinct from sacral מָשַׁח; cf. Ruth 3:3; 2 Sam 12:20; Mic 6:15) is thwarted when the fruit drops prematurely (Qal יִשַּׁל, נָשַׁל H5394, ‘drop off / slip off’; Swete LXX ἐκρυήσεται). All authentic Qumran scrolls are lacunose at 28:40."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "DEU-28-P4",
+      "is_poetry": false,
+      "analytical": "Sons and daughters you [sg.] shall beget [father], and they shall not belong to you [sg.], for they shall go into captivity.",
+      "literary": "Sons and daughters shall be born to you, yet they shall not stay with you, for they shall walk into captivity.",
+      "dynamic": "You will have sons and daughters, but you will not keep them, because they will be carried off into captivity.",
+      "exegetical_note": "Extends the futility-curse pattern from crops to human offspring (Hiphil תּוֹלִיד, יָלַד H3205, ‘beget/father’), echoing the deportation of children in v. 32 into בַּשֶּׁבִי (‘captivity,’ H7628). MORPHOLOGY NOTE: Token #6 לָךְ (‘yours / to you’) is a standard pausal 2ms form mis-tagged Sp2fs in OSHB (omitted altogether by Swete LXX, which reads simply καὶ οὐκ ἔσονται ‘and they shall not be’). All authentic Qumran scrolls are lacunose at 28:41."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "DEU-28-P4",
+      "is_poetry": false,
+      "analytical": "All your [sg.] trees and [the] fruit of your [sg.] ground the whirring-locust shall take-possession-of.",
+      "literary": "The whirring locust shall take possession of all your trees and the fruit of your ground.",
+      "dynamic": "Swarms of whirring locusts will take over all your trees and the crops of your land.",
+      "exegetical_note": "Six-token verse laced with biting Deuteronomic irony: Piel yiqtol יְיָרֵשׁ (locked יָרַשׁ H3423, the book’s defining verb for Israel ‘taking possession of’ Canaan) now portrays swarms of insects dispossessing Israel! Onomatopoeic noun הַצְּלָצַל (H6767, ‘whirring locust / stridulating insect,’ its SOLE zoological occurrence in the OT; Swete LXX renders ἡ ἐρυσίβη ‘blight / mildew’). All authentic Qumran scrolls are lacunose at 28:42."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "DEU-28-P4",
+      "is_poetry": false,
+      "analytical": "The sojourner [resident-alien] who [is] in your [sg.] midst shall rise-up above you [sg.] higher [and] higher, and you [sg.] shall go-down lower [and] lower.",
+      "literary": "The sojourner dwelling in your midst shall climb ever higher above you, while you descend ever lower beneath.",
+      "dynamic": "The resident aliens living among you will climb higher and higher above you, while you sink lower and lower.",
+      "exegetical_note": "Directly inverts the preeminence promise of v. 13 via reduplicated directional adverbs מַעְלָה מָּעְלָה (‘higher and higher,’ H4605) and מַטָּה מָּטָּה (‘lower and lower,’ H4295). Locked noun הַגֵּר (H1616, ‘sojourner / resident alien’; Swete LXX ὁ προσήλυτος) represents the landless non-Israelite dependent class who normally relied on Israelite charity (14:29; 24:19–21), underscoring total social and economic reversal. Overrides automated gloss ‘forasmuch as’ on עָלֶיךָ. All authentic Qumran scrolls are lacunose at 28:43."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "DEU-28-P4",
+      "is_poetry": false,
+      "analytical": "He shall lend to you [sg.], and you [sg.] shall not lend to him; he shall be [the] head, and you [sg.] shall be [the] tail.",
+      "literary": "To you he shall lend, yet to him you shall never lend; the head shall be his place, and the tail shall be yours.",
+      "dynamic": "They will lend to you, but you will not lend to them. They will be the head, and you will be the tail.",
+      "exegetical_note": "Point-for-point reversal of both financial independence (v. 12; 15:6) and leadership preeminence (v. 13): both Hiphil verbs יַלְוְךָ and תַלְוֶנּוּ come from לָוָה (H3867, ‘lend to’), paired with the stark head-and-tail antithesis (לְרֹאשׁ ... לְזָנָב, overriding automated gloss ‘Rôsh’ on לְרֹאשׁ H7218). QUMRAN WITNESS: 1QDeutᵇ (1Q5, DJD I, c. 100 BCE) begins its extant chapter 28 span (28:44–48) here."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "DEU-28-P4",
+      "is_poetry": false,
+      "analytical": "And all these curses shall come upon you [sg.] and pursue you [sg.] and overtake you [sg.], until your [sg.] being-destroyed, because you [sg.] did not listen to [the] voice of YHWH your [sg.] God, to keep his commandments and his statutes which he commanded you [sg.].",
+      "literary": "Every one of these curses shall arrive, hunt you down, and overtake you until you are ruined, because you refused to heed the voice of Yahweh your God or guard the commandments and statutes he enjoined upon you.",
+      "dynamic": "All these curses will come upon you; they will pursue you and overtake you until you are destroyed, because you did not obey the voice of Yahweh your God and keep the commands and statutes he gave you.",
+      "exegetical_note": "Forms a solemn structural summary closing the first great movement of curses (vv. 15–45) by recalling v. 15 and adding Qal weqatal וּרְדָפוּךָ (‘and pursue you,’ from v. 22). TWO MORPHOLOGY NOTES: Both token #9 הִשָּׁמְדָךְ (‘your being destroyed’) and token #20 צִוָּךְ (‘he commanded you’) are standard pausal 2ms forms mis-tagged Sp2fs in OSHB. Overrides automated glosses ‘forasmuch as’ on עָלֶיךָ and ‘rulers; judges’ on אֱלֹהֶיךָ. Swete LXX expands the closing temporal clause with καὶ ἕως ἂν ἀπολέσῃ σε (‘and until he causes you to perish’). Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). Extant in 1QDeutᵇ (1Q5, 28:44–48)."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "DEU-28-P4",
+      "is_poetry": false,
+      "analytical": "And they shall be upon you [sg.] for a sign and for a wonder [portent], and upon your [sg.] seed [offspring] forever.",
+      "literary": "They shall stand forever as a sign and a portent upon you and your offspring.",
+      "dynamic": "These curses will remain as a lasting sign and warning upon you and your descendants forever.",
+      "exegetical_note": "Startlingly inverts Deuteronomy’s beloved Exodus salvation pair אוֹת וּמוֹפֵת (‘sign and wonder,’ H226 + H4159; cf. 4:34; 6:22; 7:19; 26:8): just as the plagues on Egypt stood as enduring signs of Yahweh’s sovereignty, Israel’s own covenant curses become an unmistakable warning portent (עַד־עוֹלָם ‘forever’) to future generations. Swete LXX pluralizes σημεῖα καὶ τέρατα (‘signs and wonders’). Extant in 1QDeutᵇ (1Q5, 28:44–48)."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "DEU-28-P4",
+      "is_poetry": false,
+      "analytical": "Because you [sg.] did not serve YHWH your [sg.] God with joy and with gladness [goodness] of heart, out of [the] abundance of everything,",
+      "literary": "Because you did not serve Yahweh your God with rejoicing and a glad heart amid the plenty of everything you possessed,",
+      "dynamic": "Because you did not serve Yahweh your God with joy and gladness of heart when you had an abundance of everything,",
+      "exegetical_note": "Unveils the profound spiritual ethos of Deuteronomy: Yahweh’s covenant demands not grudging compliance but grateful delight (בְּשִׂמְחָה וּבְטוּב לֵבָב ‘with joy and gladness/goodness of heart,’ echoing the joyous worship refrain of 12:7, 12, 18; 16:11, 14–15; 26:11; 27:7) in response to his lavish bounty (מֵרֹב כֹּל ‘because of the abundance of everything’). Connects directly to v. 48 by measure-for-measure contrast: refusing joyful service in abundance brings forced servitude in total want! Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). Extant in 1QDeutᵇ (1Q5, 28:44–48)."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "DEU-28-P4",
+      "is_poetry": false,
+      "analytical": "therefore you [sg.] shall serve your [sg.] enemies whom YHWH will send against you [sg.], in hunger, and in thirst, and in nakedness, and in lack of everything; and he will put a yoke of iron upon your [sg.] neck until his destroying you [sg.].",
+      "literary": "therefore you shall serve the foes whom Yahweh dispatches against you—enduring hunger and thirst, nakedness and utter want; he shall fasten an iron yoke upon your neck until he brings you to ruin.",
+      "dynamic": "you will serve the enemies Yahweh sends against you in hunger, thirst, nakedness, and utter poverty. He will place an iron yoke on your neck until he destroys you.",
+      "exegetical_note": "Direct lexical antithesis of v. 47: refusing to serve (עָבַד) Yahweh in מֵרֹב כֹּל (‘abundance of everything’) leads to serving (וְעָבַדְתָּ) foreign conquerors in fourfold deprivation culminating in בְּחֹסֶר כֹּל (‘lack of everything’—including עֵירֹם H5903 ‘nakedness,’ echoing Gen 3:7, 10–11; note Swete LXX omits ‘in thirst and in nakedness’!). Imagery of עֹל בַּרְזֶל (‘a yoke of iron,’ cf. Jer 28:13–14) harshly reverses Yahweh’s Exodus emancipation in Lev 26:13 (‘I broke the bars of your yoke’). Note collective 3ms suffix on יְשַׁלְּחֶנּוּ matching singular וְנָתַן (‘he will put’). TWO MORPHOLOGY NOTES: Both token #7 בָּךְ (‘against you’) and token #20 אֹתָךְ (‘you’) are pausal 2ms forms mis-tagged Sp2fs in OSHB. Overrides automated gloss ‘forasmuch as’ on עַל. Contains H3068 (יְהוָה). Extant in BOTH 1QDeutᵇ (1Q5, final verse of 28:44–48) and 4QDeutᶜ (4Q30, resuming 28:48–50)."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "DEU-28-P5",
+      "is_poetry": false,
+      "analytical": "YHWH will bring [lift-up] against you [sg.] a nation from afar, from [the] end of the earth, just-as the eagle swoops-down—a nation whose tongue [language] you [sg.] will not understand [hear],",
+      "literary": "Out of a distant quarter, from earth’s farthest edge, Yahweh shall raise up a nation against you—darting downward like an eagle, a nation speaking a tongue you cannot fathom,",
+      "dynamic": "Yahweh will bring a nation against you from far away, from the ends of the earth, plunging down like an eagle—a people whose language you cannot understand,",
+      "exegetical_note": "Launches the terrifying imperial-invasion and siege sequence (vv. 49–57, echoed across the Prophets for Assyria and Babylon—Jer 5:15; 48:40; 49:22; Lam 4:19; Hab 1:8—and later applied by Jewish interpreters to Rome’s eagle-bearing legions). Rare verb יִדְאֶה (דָּאָה H1675, ‘swoop down / dart swiftly,’ ONLY 4× OT) pairs with הַנָּשֶׁר (H5404, ‘the eagle / griffon vulture,’ contrasting starkly with the protective eagle of 32:11!). Locked שָׁמַע (H8085, לֹא־תִשְׁמַע לְשֹׁנוֹ) carries the sense ‘understand’ a foreign speech (as in Gen 11:7; 42:23). Overrides automated gloss ‘forasmuch as’ on עָלֶיךָ. Contains H3068 (יְהוָה). Extant in 4QDeutᶜ (4Q30, 28:48–50)."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "DEU-28-P5",
+      "is_poetry": false,
+      "analytical": "a nation fierce of face [countenance], which will not show-regard [lift-the-face] to an old-man, and to a youth will not show-mercy.",
+      "literary": "a fierce-faced nation that shows no respect for the old and no pity for the young.",
+      "dynamic": "a ruthless nation that shows no respect for the elderly and no mercy to the young.",
+      "exegetical_note": "CRITICAL GLOSS OVERRIDE (#11 יָחֹן): Qal yiqtol יָחֹן comes from חָנַן I (H2603a, ‘show mercy / pity / favor’; confirmed verbatim by Swete LXX οὐκ ἐλεήσει), strictly overriding the automated OSHB homograph gloss ‘be loathsome’ (H2603b)! Deploys a striking double wordplay on פָּנִים (‘face’): the invader is עַז פָּנִים (‘fierce/brazen of face,’ echoed in Dan 8:23; Swete LXX ἀναιδὲς προσώπῳ ‘shameless of face’) and לֹא־יִשָּׂא פָנִים (‘does not lift the face of,’ i.e., shows no deference to the elderly, reversing the honor code of Lev 19:32). Extant in 4QDeutᶜ (4Q30, 28:48–50)."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "DEU-28-P5",
+      "is_poetry": false,
+      "analytical": "And it shall eat [the] fruit of your [sg.] livestock and [the] fruit of your [sg.] ground until your [sg.] being-destroyed, so that it will not leave for you [sg.] grain, new-wine, or fresh-oil, [the] increase [offspring] of your [sg.] cattle or [the] young [ewes] of your [sg.] flock, until its causing you [sg.] to perish.",
+      "literary": "It shall devour the offspring of your livestock and the produce of your ground until you are destroyed; it shall not leave you grain, new wine, or fresh oil, the offspring of your cattle or the newborn of your flocks, until it has brought you to ruin.",
+      "dynamic": "They will devour the offspring of your livestock and the crops of your land until you are destroyed. They will leave you no grain, new wine, or olive oil, and none of the calves of your herds or the lambs of your flocks, until they wipe you out.",
+      "exegetical_note": "Systematically strips away every single fertility gift promised in 7:13 (and 28:4, 18): the classic Mediterranean triad דָּגָן תִּירוֹשׁ וְיִצְהָר (‘grain, new wine, and fresh oil’) alongside the fourth and final OT occurrence of the demythologized livestock pair שְׁגַר אֲלָפֶיךָ וְעַשְׁתְּרֹת צֹאנֶךָ (7:13; 28:4, 18, 51). TWO MORPHOLOGY NOTES: Both token #7 הִשָּׁמְדָךְ (‘your being destroyed’) and token #21 אֹתָךְ (‘you’) are standard pausal 2ms forms mis-tagged Sp2fs in OSHB. Swete LXX omits the first temporal clause עַד הִשָּׁמְדָךְ (‘until you are destroyed’). All authentic Qumran scrolls are lacunose across 28:51–60."
+    },
+    {
+      "verse": 52,
+      "pericope_id": "DEU-28-P5",
+      "is_poetry": false,
+      "analytical": "And it shall besiege you [sg.] in all your [sg.] gates [towns] until [the] coming-down [falling] of your [sg.] high and fortified walls in which you [sg.] trust throughout all your [sg.] land; and it shall besiege you [sg.] in all your [sg.] gates [towns] throughout all your [sg.] land which YHWH your [sg.] God has given to you [sg.].",
+      "literary": "It shall hem you in behind every town gate until the tall, fortified walls in which you placed your confidence crumble across your territory; indeed, it shall lay siege to every town throughout the land Yahweh your God bestowed on you.",
+      "dynamic": "They will lay siege to all your towns throughout the land until the high, fortified walls you trust in come crashing down. They will besiege all the towns throughout the entire land Yahweh your God has given you.",
+      "exegetical_note": "Doubled Hiphil weqatal וְהֵצַר לְךָ (צָרַר H6887, ‘hem in / besiege’) underscores the inescapable encirclement of Deuteronomy’s signature ‘all your gates/towns’ (בְּכָל־שְׁעָרֶיךָ, Swete LXX ἐν ταῖς πόλεσίν σου), toppling the very high and fortified walls (חֹמֹתֶיךָ הַגְּבֹהוֹת וְהַבְּצֻרוֹת, רֶדֶת ‘coming down,’ cf. 20:20; Isa 22:10–11) in which Israel placed misplaced human confidence (בֹּטֵחַ בָּהֵן). MORPHOLOGY NOTE: Token #26 לָךְ (‘to you’) is a standard pausal 2ms form mis-tagged Sp2fs in OSHB. Swete LXX compresses the closing clause, omitting ‘throughout all your land’ and ‘Yahweh your God.’ Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). All authentic Qumran scrolls are lacunose at 28:52."
+    },
+    {
+      "verse": 53,
+      "pericope_id": "DEU-28-P5",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall eat [the] fruit of your [sg.] womb—[the] flesh of your [sg.] sons and your [sg.] daughters whom YHWH your [sg.] God has given to you [sg.]—in [the] siege and in [the] distress with which your [sg.] enemy shall distress you [sg.].",
+      "literary": "You shall even devour the fruit of your own womb—the flesh of the sons and daughters Yahweh your God gave you—amid the siege and crushing straits your enemy forces upon you.",
+      "dynamic": "Because of the suffering your enemy will inflict on you during the siege, you will eat the fruit of your own womb—the flesh of the sons and daughters Yahweh your God has given you.",
+      "exegetical_note": "Harmonizes directly with the siege-cannibalism climax of Lev 26:29 (בְּשַׂר בָּנֶיךָ וּבְנֹתֶיךָ ‘the flesh of your sons and daughters,’ locked בָּשָׂר H1320; tragically enacted during the sieges of Samaria in 2 Kgs 6:28–29 and Jerusalem in Lam 2:20; 4:10; Jer 19:9), sharpening the horror by framing children as ‘the fruit of your womb’ (reversing v. 4!) ‘whom Yahweh your God has given you.’ Introduces the resonant alliterative siege refrain repeated in vv. 53, 55, and 57: בְּמָצוֹר וּבְמָצוֹק אֲשֶׁר־יָצִיק לְךָ אֹיְבֶךָ (māṣôr H4692 ‘siege’ + māṣôq H4689 ‘distress’ + Hiphil yāṣîq, צוּק H6693 ‘press/distress’). Swete LXX omits ‘Yahweh your God.’ Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). All authentic Qumran scrolls are lacunose at 28:53."
+    },
+    {
+      "verse": 54,
+      "pericope_id": "DEU-28-P5",
+      "is_poetry": false,
+      "analytical": "The man [who is] tender [gentle] among you [sg.] and exceedingly delicate—his eye shall be evil [hostile/grudging] toward his brother, and toward [the] wife of his bosom, and toward [the] remnant of his children whom he has left-over,",
+      "literary": "Even the gentlest, most sheltered man among you shall turn a resentful eye toward his brother, toward the wife of his bosom, and toward the surviving children left to him,",
+      "dynamic": "Even the most gentle and refined man among you will turn hostile and begrudge his own brother, the wife he loves, and his remaining children,",
+      "exegetical_note": "Unpacks v. 53 through two harrowing domestic portraits (vv. 54–55 the refined man; vv. 56–57 the refined woman), demonstrating how siege starvation shatters the tenderest human bonds. Idiom תֵּרַע עֵינוֹ בְּ (Qal רָעַע H7489 + עַיִן H5869, literally ‘his eye shall be evil toward’ = ‘look grudgingly / turn hostile toward,’ cf. 15:9; Swete LXX βασκανεῖ τῷ ὀφθαλμῷ; overrides automated gloss ‘spring’ on עֵינוֹ). Intimate kinship phrase אֵשֶׁת חֵיקוֹ (‘wife of his bosom,’ H2436, echoing 13:7) heightens the moral collapse. All authentic Qumran scrolls are lacunose at 28:54."
+    },
+    {
+      "verse": 55,
+      "pericope_id": "DEU-28-P5",
+      "is_poetry": false,
+      "analytical": "so-as-not to give to one of them from [the] flesh of his children whom he is eating, because nothing is left-over to him in [the] siege and in [the] distress with which your [sg.] enemy shall distress you [sg.] in all your [sg.] gates [towns].",
+      "literary": "withholding from every one of them the flesh of his own children he consumes, because nothing else remains to him amid the siege and crushing straits your enemy forces upon you within all your towns.",
+      "dynamic": "refusing to share with any of them the flesh of his own children he is eating, because nothing else is left to him in the suffering your enemy inflicts on you during the siege of all your towns.",
+      "exegetical_note": "Completes the syntax of v. 54 with privative preposition מִן on infinitive construct מִתֵּת (‘from giving’ = ‘refusing to give/share,’ נָתַן H5414; note Swete LXX renders literally ὥστε δοῦναι without English privative negation, though Hebrew idiom clearly requires ‘refusing to give’). Prepositional phrase מִבְּלִי הִשְׁאִיר־לוֹ כֹּל (‘for lack of anything left to him’) leads into the second occurrence of the alliterative māṣôr/māṣôq/yāṣîq siege refrain (Swete LXX pluralizes ‘enemy’ to οἱ ἐχθροί σου). All authentic Qumran scrolls are lacunose at 28:55."
+    },
+    {
+      "verse": 56,
+      "pericope_id": "DEU-28-P5",
+      "is_poetry": false,
+      "analytical": "The tender [gentle] [woman] among you [sg.] and the delicate [one], who has not ventured to set [the] sole of her foot upon the ground from delicacy [daintiness] and from tenderness—her eye shall be evil [hostile/grudging] toward [the] husband of her bosom, and toward her son, and toward her daughter,",
+      "literary": "Even the gentlest, most sheltered woman among you—so dainty and delicate she never dared press the sole of her foot onto bare earth—shall turn a resentful eye toward the husband of her bosom, toward her son, and toward her daughter,",
+      "dynamic": "Even the most gentle and refined woman among you—so delicately raised that she would never dare set her bare foot on the ground—will turn hostile and begrudge the husband she loves, her son, and her daughter,",
+      "exegetical_note": "Feminine counterpart to v. 54, depicting an aristocratic woman so sheltered that she never risked touching bare ground (לֹא־נִסְּתָה כַף־רַגְלָהּ הַצֵּג עַל־הָאָרֶץ, Hiphil InfConst of יָצַג H3322 ‘set/place’; מֵהִתְעַנֵּג Hithpael of עָנַג H6026 + OT HAPAX noun רֹךְ H7391 ‘tenderness/delicacy’). Overrides automated OSHB glosses ‘forasmuch as’ on עַל and ‘spring’ on עֵינָהּ (H5869). Swete LXX shifts בְךָ to 2mp ἐν ὑμῖν (‘among you [pl.]’). All authentic Qumran scrolls are lacunose at 28:56."
+    },
+    {
+      "verse": 57,
+      "pericope_id": "DEU-28-P5",
+      "is_poetry": false,
+      "analytical": "and toward her afterbirth that comes-out from between her feet, and toward her children whom she bears; for she shall eat them in lack of everything in secret, in [the] siege and in [the] distress with which your [sg.] enemy shall distress you [sg.] in your [sg.] gates [towns].",
+      "literary": "toward the afterbirth slipping from between her feet, and toward the infants she bears; driven by utter want, she shall devour them in secret amid the siege and crushing straits your enemy forces upon you within your towns.",
+      "dynamic": "and even the afterbirth that comes from between her legs and the children she bears; for in her utter starvation she will secretly eat them during the suffering your enemy inflicts on you in the siege of your towns.",
+      "exegetical_note": "OLD TESTAMENT HAPAX LEGOMENON (#1 וּבְשִׁלְיָתָהּ): Feminine noun שִׁלְיָה (H7988, ‘afterbirth / placenta’; Swete LXX τὸ χόριον αὐτῆς) occurs ONLY here in the entire Hebrew Bible! Phrase מִבֵּין רַגְלֶיהָ (‘from between her feet,’ with defective feminine participle הַיּוֹצֵת for הַיּוֹצֵאת) is a standard Hebrew anatomical euphemism for childbirth (rendered explicitly by Swete LXX διὰ τῶν μηρῶν αὐτῆς ‘from between her thighs’). Both וּבְשִׁלְיָתָהּ and וּבְבָנֶיהָ retain preposition בְּ governed by תֵּרַע עֵינָהּ of v. 56—signifying jealous hoarding of both placenta and newborn to eat them בַּסָּתֶר (‘in secret’)—closing the siege horror with the third occurrence of the māṣôr/māṣôq/yāṣîq refrain. All authentic Qumran scrolls are lacunose at 28:57."
+    },
+    {
+      "verse": 58,
+      "pericope_id": "DEU-28-P6",
+      "is_poetry": false,
+      "analytical": "If you [sg.] do not keep [take-care] to do all [the] words of this instruction [law] which are written in this book [scroll], to fear [revere] this glorious [honored] and awesome name—YHWH your [sg.] God—",
+      "literary": "If you do not perform diligently every word of this law inscribed in this scroll, so as to revere this glorious and awesome name—Yahweh your God—",
+      "dynamic": "If you do not carefully follow all the words of this law written in this scroll, and so revere this glorious and awesome name—Yahweh your God—",
+      "exegetical_note": "Launches the final escalating curse movement (vv. 58–68) by anchoring obedience to the written covenant document—בַּסֵּפֶר הַזֶּה (‘in this book/scroll,’ first occurrence in Deuteronomy, recurring in v. 61; 29:19, 20, 26; 30:10; 31:26)—and to reverence for the divine Name: הַשֵּׁם הַנִּכְבָּד וְהַנּוֹרָא הַזֶּה (Niphal participles of כָּבַד H3513 ‘honored/glorious’ and locked יָרֵא H3372 ‘awesome,’ echoing 7:21; 10:17; Swete LXX τὸ ἔντιμον τὸ θαυμαστὸν τοῦτο), placed in direct apposition with אֵת יְהוָה אֱלֹהֶיךָ (‘Yahweh your God’). Overrides automated gloss ‘rulers; judges’ on אֱלֹהֶיךָ. Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). All authentic Qumran scrolls are lacunose at 28:58."
+    },
+    {
+      "verse": 59,
+      "pericope_id": "DEU-28-P6",
+      "is_poetry": false,
+      "analytical": "then YHWH will make-extraordinary your [sg.] blows [plagues] and [the] blows [plagues] of your [sg.] seed [offspring]—great and enduring [sure] blows [plagues], and grievous [evil] and enduring [sure] sicknesses.",
+      "literary": "then Yahweh shall unleash upon you and your offspring astonishing plagues—severe and unremitting plagues, along with grievous, unyielding illnesses.",
+      "dynamic": "then Yahweh will send fearful plagues on you and your descendants—severe and unrelenting plagues, along with terrible, lingering diseases.",
+      "exegetical_note": "Double ironic inversion of covenant salvation vocabulary: Hiphil weqatal וְהִפְלָא (פָּלָא H6381, ‘make extraordinary / wonderful,’ normally celebrating Yahweh’s redemptive wonders as in Exod 3:20; 34:10; Swete LXX παραδοξάσει) now escalates Israel’s מַכּוֹת (‘blows/plagues,’ matching Lev 26:21), while doubled Niphal participles נֶאֱמָנוֹת / נֶאֱמָנִים (locked אָמַן H539, normally ‘faithful/reliable’ as in 7:9) grimly describe ‘enduring / unrelenting / chronic’ plagues and sicknesses (Swete LXX renders the first θαυμαστάς ‘astonishing’ and the second πιστάς ‘reliable/persistent’). Contains H3068 (יְהוָה). All authentic Qumran scrolls are lacunose at 28:59."
+    },
+    {
+      "verse": 60,
+      "pericope_id": "DEU-28-P6",
+      "is_poetry": false,
+      "analytical": "And he will bring-back upon you [sg.] all [the] diseases of Egypt of which you [sg.] were in dread, and they shall cling to you [sg.].",
+      "literary": "And he shall turn back upon you every disease of Egypt that you dreaded, and they shall cling fast to you.",
+      "dynamic": "He will bring back on you all the diseases of Egypt that you dreaded so much, and they will cling to you.",
+      "exegetical_note": "Explicitly reverses Yahweh’s healing covenant at Marah (Exod 15:26) and the blessing of 7:15 (‘none of the evil diseases of Egypt that you knew will he lay upon you’), sharing rare noun מַדְוֶה (H4064, ‘disease/infirmity,’ occurring ONLY at 7:15 and here in the entire OT!). Collective singular מַדְוֵה governs plural pronoun מִפְּנֵיהֶם and plural weqatal וְדָבְקוּ (locked דָּבַק H1692, ‘cling,’ echoing the ironic inversion of covenant devotion in v. 21). MORPHOLOGY NOTE: Token #11 בָּךְ (‘to you’) is a standard pausal 2ms form mis-tagged Sp2fs in OSHB. Swete LXX adds adjective τὴν πονηράν (‘evil’) from 7:15. All authentic Qumran scrolls are lacunose at 28:60."
+    },
+    {
+      "verse": 61,
+      "pericope_id": "DEU-28-P6",
+      "is_poetry": false,
+      "analytical": "Also every sickness and every blow [plague] which [is] not written in [the] book [scroll] of this instruction [law], YHWH will bring them up upon you [sg.] until your [sg.] being-destroyed.",
+      "literary": "Beyond these, every illness and every plague unrecorded in the scroll of this law Yahweh shall unleash upon you until you are wiped out.",
+      "dynamic": "Yahweh will also bring upon you every kind of sickness and plague not even recorded in this scroll of the law, until you are destroyed.",
+      "exegetical_note": "Adds an open-ended catch-all sanction beyond every curse inscribed in סֵפֶר הַתּוֹרָה הַזֹּאת (‘the scroll/book of this law,’ locked תּוֹרָה H8451, recurring in 29:20; 30:10; 31:26): Hiphil יַעְלֵם (עָלָה H5927, ‘bring them up upon you,’ with 3mp object suffix summarizing singular חֳלִי and מַכָּה). MORPHOLOGY NOTE: Token #16 הִשָּׁמְדָךְ (‘your being destroyed’) is a standard pausal 2ms form mis-tagged Sp2fs in OSHB. Overrides automated gloss ‘forasmuch as’ on עָלֶיךָ. Contains H3068 (יְהוָה). QUMRAN & PAPYRUS WITNESSES: Final extant verse of 4QDeutᶜ (4Q30, DJD XIV) in ch. 28, and non-Qumran Egyptian Greek papyrus P.Fouad 266b (Rahlfs 848, c. 50 BCE) resumes here across 28:61–65."
+    },
+    {
+      "verse": 62,
+      "pericope_id": "DEU-28-P6",
+      "is_poetry": false,
+      "analytical": "And you [pl.] shall be left few in number [men of fewness], whereas you [pl.] had been like [the] stars of the heavens for multitude, because you [sg.] did not listen to [the] voice of YHWH your [sg.] God.",
+      "literary": "Though once you rivaled the stars of the heavens in number, only a handful of you shall remain, because you refused to heed the voice of Yahweh your God.",
+      "dynamic": "Although you were once as numerous as the stars in the sky, only a few of you will be left, because you refused to obey the voice of Yahweh your God.",
+      "exegetical_note": "Painfully reverses the Abrahamic seed promise (Gen 15:5; 22:17; 26:4; celebrated as fulfilled in Deut 1:10; 10:22 ‘as numerous as the stars of heaven’) back to Israel’s tiny patriarchal beginnings in Egypt—using the exact phrase בִּמְתֵי מְעָט (‘few in number / men of fewness,’ מַת H4962 + מְעַט H4592) from the firstfruits creed of 26:5 (cf. 4:27)! Exhibits sharp mid-verse Numeruswechsel: 2mp וְנִשְׁאַרְתֶּם ... הֱיִיתֶם (‘you [pl.] shall be left ... you [pl.] were’) shifts back to 2ms שָׁמַעְתָּ ... אֱלֹהֶיךָ (‘you [sg.] did not obey ... your [sg.] God,’ preserved verbatim in Swete LXX!). Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). All authentic Qumran scrolls are lacunose across 28:62–66; attested in non-Qumran Greek papyrus P.Fouad 266b (28:61–65)."
+    },
+    {
+      "verse": 63,
+      "pericope_id": "DEU-28-P6",
+      "is_poetry": false,
+      "analytical": "And it shall come-to-pass, just-as YHWH delighted [rejoiced] over you [pl.] to do-good to you [pl.] and to multiply you [pl.], so YHWH will delight [rejoice] over you [pl.] to cause you [pl.] to perish and to destroy you [pl.]; and you [pl.] shall be torn-away [uprooted] from off the ground which you [sg.] [are] entering there to possess it.",
+      "literary": "Just as Yahweh once rejoiced over you to prosper you and make you numerous, so shall Yahweh rejoice over you to ruin and wipe you out; you shall be torn from the soil you are entering to possess.",
+      "dynamic": "Just as Yahweh delighted to do you good and increase your numbers, so Yahweh will delight to bring ruin and destruction upon you. You will be uprooted from the land you are entering to possess.",
+      "exegetical_note": "CRITICAL GLOSS OVERRIDE (#10 כֵּן H3651): Demonstrative adverb כֵּן (‘so / just so’; Swete LXX οὕτως) strictly overrides the automated OSHB gloss ‘forasmuch as’ (along with עֲלֵיכֶם 2× and מֵעַל). Bold rhetorical symmetry pairs Qal qatal שָׂשׂ with Qal yiqtol יָשִׂישׂ (שׂוּשׂ H7797, ‘delight / rejoice’)—expressing not cruel sadism (contrast Ezek 18:23, 32; 33:11) but Yahweh’s unwavering judicial resolve and covenantal faithfulness in upholding his sworn word with the same vigor in judgment as in grace (and joyfully restored to blessing in 30:9!). Niphal weqatal וְנִסַּחְתֶּם (נָסַח H5255, ‘be torn away / plucked up / uprooted,’ cf. Ps 52:7; Prov 2:22) uses 2mp forms across seven tokens before shifting back to 2ms אַתָּה (#22). Swete LXX shortens both infinitive pairs (omitting ‘and to multiply you’ and ‘to cause you to perish’) and adds ἐν τάχει (‘quickly’). DOUBLE DIVINE NAME: Contains 2× H3068 (יְהוָה, #4 and #12). All authentic Qumran scrolls are lacunose; attested in non-Qumran Greek papyrus P.Fouad 266b (28:61–65)."
+    },
+    {
+      "verse": 64,
+      "pericope_id": "DEU-28-P6",
+      "is_poetry": false,
+      "analytical": "And YHWH will scatter you [sg.] among all the peoples, from [one] end of the earth even to [the other] end of the earth; and there you [sg.] shall serve other gods whom neither you [sg.] nor your [sg.] fathers have known—wood and stone.",
+      "literary": "Yahweh shall disperse you across every nation, from one horizon of the earth to the other; there you shall serve other gods—fashioned from wood and stone—unknown to you or to your fathers.",
+      "dynamic": "Yahweh will scatter you among all the peoples, from one end of the earth to the other. There you will worship other gods—idols of wood and stone—that neither you nor your ancestors have ever known.",
+      "exegetical_note": "Harmonizes with the exile-scattering sanction of Lev 26:33 (where Leviticus uses זָרָה ‘winnow/scatter,’ while Deuteronomy deploys Hiphil וֶהֱפִיצְךָ from פּוּץ H6327 ‘scatter/disperse,’ echoing 4:27–28 and v. 36; Swete LXX διασπερεῖ, expanding subject with ὁ θεός σου and transposing ‘wood and stone’ before the relative clause). Universalizes exile ‘from one end of the earth to the other’ (מִקְצֵה הָאָרֶץ וְעַד־קְצֵה הָאָרֶץ, mirrored redemptively in 30:4). EPITHET LOCK: Token #12 אֱלֹהִים (H430 #16) with אֲחֵרִים designates foreign ‘other gods’ (third and final lowercase ‘gods’ in ch. 28), overriding automated gloss ‘rulers; judges’; also overrides ‘kinsman’ on הָעַמִּים. Contains H3068 (יְהוָה). All authentic Qumran scrolls are lacunose; attested in non-Qumran Greek papyrus P.Fouad 266b (28:61–65)."
+    },
+    {
+      "verse": 65,
+      "pericope_id": "DEU-28-P6",
+      "is_poetry": false,
+      "analytical": "And among those nations you [sg.] shall find no repose [rest], and there shall not be a resting-place for [the] sole of your [sg.] foot; and YHWH will give to you [sg.] there a trembling [quivering] heart, and failing of eyes, and languishing of soul [life].",
+      "literary": "Among those nations you shall know no peace, nor shall the sole of your foot find a place to rest; there Yahweh shall afflict you with a trembling heart, failing eyes, and a languishing soul.",
+      "dynamic": "Among those nations you will find no peace and no resting place for the sole of your foot. There Yahweh will give you an anxious, trembling heart, failing eyes, and a despairing soul.",
+      "exegetical_note": "Poignant intertextual allusion: לֹא־יִהְיֶה מָנוֹחַ לְכַף־רַגְלֶךָ (‘there shall be no resting place for the sole of your foot’) echoes Noah’s dove over the floodwaters (Gen 8:9, מָנוֹחַ לְכַף־רַגְלָהּ) and reverses Israel’s promised Canaan rest (12:9; 25:19)! Harmonizes directly with Lev 26:16 and 26:36 through the shared root pair כלה + דאב/דוב (כִלְיוֹן עֵינַיִם וְדַאֲבוֹן נָפֶשׁ ‘failing eyes and a languishing soul’), featuring TWO OT HAPAX LEGOMENA: adjective רַגָּז (H7268, ‘trembling / quivering’) and abstract noun דְּאָבוֹן (H1671, ‘languishing / faintness’). Overrides automated gloss ‘spring’ on עֵינַיִם (H5869). NOTABLE SWETE LXX DIVERGENCE: Swete LXX renders לֵב רַגָּז as καρδίαν ἑτέραν ἀπειθοῦσαν (‘another disobedient heart’) and shifts תַרְגִּיעַ to 3ms (‘he will not give you rest’). Contains H3068 (יְהוָה). All authentic Qumran scrolls are lacunose; final extant verse of non-Qumran Greek papyrus P.Fouad 266b in ch. 28 (28:61–65)."
+    },
+    {
+      "verse": 66,
+      "pericope_id": "DEU-28-P6",
+      "is_poetry": false,
+      "analytical": "And your [sg.] life shall be hanging [in doubt] before you [sg.], and you [sg.] shall dread night and day, and you [sg.] shall have no assurance [not believe] in your [sg.] life.",
+      "literary": "Your very life shall hang suspended before you; night and day you shall live in dread, possessing no certainty of your life.",
+      "dynamic": "Your life will hang in constant doubt before you. Night and day you will live in terror, with no certainty that you will survive.",
+      "exegetical_note": "Arresting existential metaphor חַיֶּיךָ תְּלֻאִים לְךָ מִנֶּגֶד (Qal passive participle of תָּלָא H8511, orthographic by-form of תָּלָה ‘hang’; Swete LXX ἡ ζωή σου κρεμαμένη ἀπέναντι τῶν ὀφθαλμῶν σου), picturing mortal existence dangling precariously by a thread right before one’s eyes! CRITICAL GLOSS OVERRIDE: Both tokens #2 and #11 (חַיֶּיךָ / בְּחַיֶּיךָ, locked plural-form noun חַיִּים H2416e ‘life’) strictly override the erroneous automated OSHB homograph gloss ‘kinsfolk.’ Locked verb אָמַן (H539, Hiphil לֹא תַאֲמִין בְּחַיֶּיךָ ‘you shall not trust / have no assurance in your life’; Swete LXX οὐ πιστεύσεις τῇ ζωῇ σου) captures constant mortal insecurity. Notice MT’s order ‘night and day’ (לַיְלָה וְיוֹמָם) is inverted to ‘day and night’ in Swete LXX. All authentic Qumran scrolls are lacunose at 28:66."
+    },
+    {
+      "verse": 67,
+      "pericope_id": "DEU-28-P6",
+      "is_poetry": false,
+      "analytical": "In the morning you [sg.] shall say, “Who will give evening [Would that it were evening]!” and in the evening you [sg.] shall say, “Who will give morning [Would that it were morning]!” because of [the] dread of your [sg.] heart which you [sg.] dread, and because of [the] sight of your [sg.] eyes which you [sg.] see.",
+      "literary": "At dawn you shall cry, “Would that evening had come!” and at dusk you shall cry, “Would that morning were here!”—overwhelmed by the dread that fills your heart and the horrors your eyes behold.",
+      "dynamic": "In the morning you will say, “If only it were evening!” and in the evening you will say, “If only it were morning!” because of the terror that fills your heart and the sights your eyes witness.",
+      "exegetical_note": "Captures unbearable sleepless dread through the classic Hebrew optative exclamation מִי־יִתֵּן (literally ‘Who will give...!’ = ‘Would that / If only!’; cf. 5:29; Job 7:4; Swete LXX Πῶς ἂν γένοιτο ‘How might it become...!’), echoed by cognate noun and verb מִפַּחַד ... אֲשֶׁר תִּפְחָד (‘from the dread ... which you dread’) and by the phrase from v. 34, מַרְאֵה עֵינֶיךָ אֲשֶׁר תִּרְאֶה (‘the sight of your eyes which you see,’ overriding automated gloss ‘spring’ on עֵינֶיךָ H5869). QUMRAN WITNESS: 4QDeutˡ (4Q39, DJD XIV, c. 50 BCE) is extant strictly at 28:67–68."
+    },
+    {
+      "verse": 68,
+      "pericope_id": "DEU-28-P6",
+      "is_poetry": false,
+      "analytical": "And YHWH will bring you [sg.] back [to] Egypt in ships, by the road of which I said to you [sg.], “You [sg.] shall never again see it”; and there you [pl.] shall offer-yourselves-for-sale to your [sg.] enemies as male-slaves and as female-slaves, and there [shall be] no buyer.",
+      "literary": "Yahweh shall send you back to Egypt by ship, along the road of which I told you, “You shall never look upon it again”; there you shall put yourselves up for sale to your foes as manservants and maidservants, yet no buyer shall step forward.",
+      "dynamic": "Yahweh will send you back to Egypt in ships, along a route I told you, “You will never see it again.” There you will try to sell yourselves to your enemies as male and female slaves, but no one will buy you.",
+      "exegetical_note": "Devastating canonical climax of the curses: the complete reversal of the Exodus! Instead of marching out of Egypt in triumph through the parted sea, covenant-breaking Israel is shipped back into Egyptian bondage בָּאֳנִיּוֹת (‘in ships,’ H591—likely Mediterranean slave galleys; cf. Hos 8:13; 9:3), directly overturning the pledge of 17:16 (and Exod 14:13; note 1cs אָמַרְתִּי ‘I said’ with 3fs suffix לִרְאֹתָהּ referring to feminine דֶּרֶךְ ‘that way’ or ‘Egypt’). Hithpael 2mp weqatal וְהִתְמַכַּרְתֶּם (מָכַר H4376, reflexive ‘you [pl.] shall offer yourselves for sale,’ juxtaposing 2mp Numeruswechsel directly beside 2ms לְאֹיְבֶיךָ; Swete LXX renders passive πραθήσεσθε ‘you shall be sold’ and levels to 2mp τοῖς ἐχθροῖς ὑμῶν) ends on the ultimate humiliation: וְאֵין קֹנֶה (‘and there shall be no buyer’)—captives so abundant and degraded that even slave dealers will not bid for them! Contains H3068 (יְהוָה). Extant in 4QDeutˡ (4Q39, 28:67–68)."
+    },
+    {
+      "verse": 69,
+      "pericope_id": "DEU-28-P7",
+      "is_poetry": false,
+      "analytical": "These [are] [the] words of the covenant which YHWH commanded Moses to cut [make] with [the] sons of Israel in [the] land of Moab, besides the covenant which he cut [made] with them at Horeb.",
+      "literary": "These are the terms of the covenant that Yahweh charged Moses to enact with the sons of Israel in the land of Moab, alongside the covenant he had already sealed with them at Horeb.",
+      "dynamic": "These are the terms of the covenant that Yahweh commanded Moses to make with the Israelites in the land of Moab, in addition to the covenant he had made with them at Horeb.",
+      "exegetical_note": "CRITICAL CHAPTER-BOUNDARY VERSIFICATION SHIFT (MT 28:69 = Eng/LXX 29:1): WLC opens a major paragraph break closing chapter 28 with this formal covenant colophon summarizing the entire Horeb-to-Moab legal and sanctional corpus of chs. 5–28 (paralleling the Sinai colophon at Lev 26:46). By contrast, Swete LXX and traditional English Bibles place this exact verse as the superscription 29:1 opening Moses’s Moab covenant-renewal address in chapter 29. Consequently, the Swete LXX text field is empty at 28:69 in the chapter 28 source dataset, while its corresponding Swete LXX Greek text (Οὗτοι οἱ λόγοι τῆς διαθήκης οὓς ἐνετείλατο Κύριος Μωσῇ στῆσαι τοῖς υἱοῖς Ἰσραὴλ ἐν γῇ Μωάβ, πλὴν τῆς διαθήκης ἧς διέθετο αὐτοῖς ἐν Χωρήβ) resides in the chapter 29 source dataset at slot 29:1—triggering a whole-chapter +1 Swete LXX offset across all 28 verses of chapter 29! Uses locked כָּרַת בְּרִית (H3772 + H1285, 2×: ‘cut/make a covenant’; Swete LXX renders the first στῆσαι ‘establish’ and the second διέθετο ‘made’) and מִלְּבַד (‘besides / in addition to’), emphasizing that the Moab covenant renews and expands the foundational covenant at Horeb (5:2–3) for the new generation rather than abolishing it. Overrides automated etymological gloss ‘Ēl persisteth’ on יִשְׂרָאֵל (H3478). Contains the 41st and final H3068 (יְהוָה) token in Deuteronomy 28. All authentic Qumran scrolls are lacunose at 28:69."
+    }
+  ]
+}

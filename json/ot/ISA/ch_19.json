@@ -1,0 +1,266 @@
+{
+  "book_code": "ISA",
+  "book_name": "Isaiah",
+  "chapter": 19,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "ISA-19-P1",
+      "title": "Yahweh’s Coming Against Egypt and Civil Strife",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "ISA-19-P2",
+      "title": "The Drying of the Nile and Collapse of Egypt’s Livelihood",
+      "start_verse": 5,
+      "end_verse": 10
+    },
+    {
+      "id": "ISA-19-P3",
+      "title": "The Folly of the Counselors of Zoan and Memphis",
+      "start_verse": 11,
+      "end_verse": 15
+    },
+    {
+      "id": "ISA-19-P4",
+      "title": "Egypt’s Dread Before Yahweh and the Land of Judah",
+      "start_verse": 16,
+      "end_verse": 17
+    },
+    {
+      "id": "ISA-19-P5",
+      "title": "Egypt’s Worship, Healing, and Blessing with Assyria and Israel",
+      "start_verse": 18,
+      "end_verse": 25
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "ISA-19-P1",
+      "is_poetry": true,
+      "analytical": "An oracle [burden] of Egypt:\nBehold, YHWH [is] riding upon a swift cloud and coming [to] Egypt;\nand [the] worthless-idols of Egypt will tremble from his presence,\nand [the] heart of Egypt will melt in its midst.",
+      "literary": "The oracle concerning Egypt:\nLook—Yahweh rides a racing cloud into Egypt;\nEgypt’s worthless idols reel at his presence,\nand Egypt’s heart dissolves within it.",
+      "dynamic": "An oracle concerning Egypt:\nLook, Yahweh is riding on a swift storm cloud, sweeping down into Egypt;\nthe worthless idols of Egypt will shudder in his presence,\nand the courage of Egypt will melt away inside them.",
+      "exegetical_note": "Opens the Egyptian oracle with the inline heading מַשָּׂא מִצְרָיִם (‘oracle / burden of Egypt’, H4853 + H4714; Septuagint Ὅρασις Αἰγύπτου ‘Vision of Egypt’). Portraying Yahweh as רֹכֵב עַל־עָב קַל (‘riding upon a swift cloud’, רָכַב H7392 + עָב H5645 + קַל H7031) invokes the classic storm-theophany motif (compare Deut 33:26; Ps 68:5 [EV 68:4]; 104:3), asserting Yahweh’s absolute sovereignty over Egypt’s pantheon. His mere arrival makes אֱלִילֵי מִצְרַיִם (‘the worthless idols of Egypt’, אֱלִיל H457; Septuagint τὰ χειροποίητα ‘the handmade things’) tremble (Qal weqatal וְנָעוּ, נוּעַ H5128) and causes Egypt’s heart to dissolve (Niphal יִמַּס, מָסַס H4549, echoing 13:7)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "ISA-19-P1",
+      "is_poetry": true,
+      "analytical": "And I will stir-up Egypt against Egypt,\nand they will fight, each-man against his brother and each-man against his neighbor—\ncity against city, kingdom against kingdom.",
+      "literary": "I will incite Egypt against Egypt,\nand they will wage war, each against his brother and each against his neighbor—\ncity against city, kingdom against kingdom.",
+      "dynamic": "I will turn Egyptians against one another,\nand they will fight brother against brother and neighbor against neighbor—\ncity against city, and kingdom against kingdom.",
+      "exegetical_note": "Yahweh speaks directly in first-person Pilpel weqatal וְסִכְסַכְתִּי (from סָכַךְ II H5526, ‘incite / stir up’, recurring in Isa 9:10 [EV 9:11]). The escalating pairs—brother against brother, neighbor against neighbor, city against city, מַמְלָכָה בְּמַמְלָכָה (‘kingdom against kingdom’, H4467)—mirror the fragmented political landscape of Third Intermediate Period Egypt (eighth-century competing Delta and Nile dynasties prior to Kushite and Assyrian consolidation). The Septuagint shifts the opening verb to passive (ἐπεγερθήσονται ‘will be roused’) and translates ‘kingdom against kingdom’ as νομὸς ἐπὶ νομόν (‘nome against nome’), adapting the oracle to Ptolemaic Egypt’s administrative districts."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "ISA-19-P1",
+      "is_poetry": true,
+      "analytical": "And [the] spirit of Egypt will be emptied-out in its midst,\nand its counsel I will swallow-up [confound];\nand they will inquire of the worthless-idols and of the mutterers [ghosts],\nand of the mediums and of the familiar-spirits.",
+      "literary": "Egypt’s spirit will drain away within it,\nand I will swallow up its plans;\nthey will seek out the worthless idols and the muttering spirits,\nthe mediums and the necromancers.",
+      "dynamic": "The spirit of Egypt will drain away inside them,\nand I will throw all their plans into confusion.\nIn desperation they will turn to worthless idols and muttering ghosts,\nto spirit mediums and practitioners of necromancy.",
+      "exegetical_note": "Niphal weqatal וְנָבְקָה (בָּקַק H1238, ‘be emptied / drained’) pairs with Piel אֲבַלֵּעַ (בָּלַע H1104, ‘swallow up / confound’) targeting Egypt’s famed עֵצָה (‘counsel / statecraft’, H6098—a recurring motif in vv. 11, 12, 17). Four occult sources of inquiry (דָּרַשׁ אֶל, H1875) follow: הָאֱלִילִים (‘the worthless idols’, H457), the biblical hapax plural הָאִטִּים (אַט II H328, ‘mutterers / whisperers / spirits of the dead’, cognate with Akkadian eṭemmu ‘ghost’; Septuagint τὰ ἀγάλματα ‘the statues’), הָאֹבוֹת (‘mediums / ghosts’, H178; Septuagint τοὺς ἐκ τῆς γῆς φωνοῦντας ‘those speaking from the earth’), and הַיִּדְּעֹנִים (‘familiar spirits / necromancers’, H3049; Septuagint τοὺς ἐγγαστριμύθους ‘ventriloquists’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "ISA-19-P1",
+      "is_poetry": true,
+      "analytical": "And I will hand-over Egypt into [the] hand of a harsh master [lit. masters],\nand a fierce king will rule over them—\ndeclaration of the Lord, YHWH of hosts.",
+      "literary": "I will surrender Egypt into the grip of a harsh master,\nand a brutal king will reign over them,\ndeclares the Lord, Yahweh of hosts.",
+      "dynamic": "I will hand the Egyptians over to a cruel master,\nand a ruthless king will rule over them,\ndeclares the Lord, Yahweh of armies.",
+      "exegetical_note": "Piel weqatal וְסִכַּרְתִּי (סָכַר H5534, ‘shut up / deliver over’, synonymous with סָגַר; Septuagint παραδώσω) places Egypt בְּיַד אֲדֹנִים קָשֶׁה (‘into the hand of a harsh master’, where plural-of-majesty אֲדֹנִים H113 governs singular adjective קָשֶׁה H7186; contrast Septuagint plural κυρίων σκληρῶν ‘harsh lords’ and βασιλεῖς σκληροί ‘harsh kings’). The closing prophetic signature נְאֻם הָאָדוֹן יְהוָה צְבָאוֹת (‘declaration of the Lord, Yahweh of hosts’, H5002 + H113 + H3068 + H6635) creates a pointed contrast between the human אֲדֹנִים (‘master’) and הָאָדוֹן (‘the true Lord’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "ISA-19-P2",
+      "is_poetry": true,
+      "analytical": "And waters will be dried-up from the sea,\nand [the] river will be parched and dry-up.",
+      "literary": "The waters of the sea will dry away,\nand the river will lie parched and bare.",
+      "dynamic": "The waters of the sea will dry up,\nand the Nile will grow parched and empty.",
+      "exegetical_note": "Opens a devastating ecological elegy on the failure of the Nile flood, Egypt’s lifeblood. Niphal weqatal וְנִשְּׁתוּ derives from נָשַׁת (‘be dried up / parched’, H5405, compare 41:17; Jer 51:30), paired with Qal יֶחֱרַב (חָרַב H2717) and Qal weqatal וְיָבֵשׁ (יָבֵשׁ H3001). Notably, the Septuagint misread וְנִשְּׁתוּ as derived from שָׁתָה (‘drink’), rendering πίονται οἱ Αἰγύπτιοι ὕδωρ τὸ παρὰ θάλασσαν (‘the Egyptians will drink water beside the sea’). Here הַיָּם (‘the sea’, H3220) refers idiomatically to the broad Nile (as in Isa 18:2; Nah 3:8) or the Delta lakes, standing in synonymous parallelism with נָהָר (‘river’, H5104)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "ISA-19-P2",
+      "is_poetry": true,
+      "analytical": "And [the] streams will grow-foul;\n[the] Nile-channels of Egypt will dwindle and dry-up;\nreed and rush will wither-away.",
+      "literary": "The streams will reek and stagnate,\nthe Nile’s channels in Egypt will shrink and dry up;\nreed and papyrus will wither away.",
+      "dynamic": "Its canals will stagnate and stink,\nand the streams of Egypt’s Nile will sink low and dry out;\nthe reeds and papyrus rushes will wither and decay.",
+      "exegetical_note": "The rare Aramaizing Hiphil form וְהֶאֶזְנִיחוּ (from זָנַח II H2186, ‘grow foul / stink’, exhibiting both prosthetic aleph and he) depicts stagnant, evaporating channels (נְהָרוֹת). Qal verbs דָּלֲלוּ (‘sink low / dwindle’, דָּלַל H1809) and חָרְבוּ (‘dry up’, H2717) strike יְאֹרֵי מָצוֹר (‘the Nile-streams of Egypt’—where מָצוֹר H4693 is a poetic singular designation for Egypt, recurring in 2 Kgs 19:24; Isa 37:25; Mic 7:12). The marsh flora קָנֶה (‘reed’, H7070) and סוּף (‘rush / papyrus’, an Egyptian loanword, H5488; Septuagint καλάμου καὶ παπύρου) decay (קָמֵלוּ, קָמַל H7060)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "ISA-19-P2",
+      "is_poetry": true,
+      "analytical": "[The] bare-places [meadows] by [the] Nile, by [the] mouth [edge] of [the] Nile,\nand every sown-field of [the] Nile\nwill dry-up, be driven-away, and be no-more.",
+      "literary": "The bare meadows along the Nile, at the Nile’s edge,\nand every sown field along the Nile\nwill parch, blow away, and vanish.",
+      "dynamic": "The grassy banks along the Nile, right down to the river’s edge,\nand every sown field watered by the Nile\nwill parch, blow away as dust, and vanish completely.",
+      "exegetical_note": "Threefold repetition of יְאוֹר (‘Nile’, H2975, Egyptian loanword itrw ‘river’) hammers home total agricultural collapse. The opening noun עָרוֹת (H6169, biblical hapax from עָרָה ‘be bare’) denotes treeless open meadows or riverside banks along the river’s edge (פִּי יְאוֹר, literally ‘mouth/brink of the Nile’); the Septuagint translates τὸ ἄχι τὸ χλωρόν (‘the green sedge/reed-grass’, using the Egyptian loanword ꜣḫ, matching Hebrew אָחוּ in Gen 41:2). Together with כֹּל מִזְרַע יְאוֹר (‘all the sown land of the Nile’, H4218), the crops dry up (יִיבַשׁ), are driven away by wind (Niphal נִדַּף, נָדַף H5086; Septuagint ἀνεμόφθορον ‘wind-blighted’), and cease to exist (וְאֵינֶנּוּ)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "ISA-19-P2",
+      "is_poetry": true,
+      "analytical": "And the fishermen will groan,\nand all who cast a hook into the Nile will mourn,\nand those who spread a net upon [the] face of [the] waters will languish.",
+      "literary": "The fishermen will groan,\nall who cast hooks into the Nile will mourn,\nand those who spread nets across the water will grow faint.",
+      "dynamic": "The fishermen will groan in despair,\neveryone who casts a hook into the Nile will mourn,\nand those who spread their fishing nets across the water will lose heart.",
+      "exegetical_note": "Shifts from agriculture to Egypt’s vast river fishery (compare Num 11:5). Three mourning verbs frame the guild: Qal weqatal וְאָנוּ (from the rare verb אָנָה I H578, ‘mourn / groan’, recurring only in Isa 3:26), וְאָבְלוּ (אָבַל H56, ‘lament / mourn’), and Pulal אֻמְלָלוּ (אָמַל H535, ‘languish / droop’). Two fishing methods stand in parallel: Hiphil participle מַשְׁלִיכֵי ... חַכָּה (‘those who cast a fishhook’, H7993 + H2443) and Qal participle פֹרְשֵׂי מִכְמֹרֶת (‘those who spread a dragnet’, H6566 + H4365)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "ISA-19-P2",
+      "is_poetry": true,
+      "analytical": "And workers of combed flax will be put-to-shame,\nand weavers of white-linen.",
+      "literary": "Those who work with combed flax will be put to shame,\nand the weavers of fine white linen.",
+      "dynamic": "The workers who comb fine flax will stand in dismay,\nalong with the weavers of white linen.",
+      "exegetical_note": "Egypt’s world-renowned textile industry collapses alongside the Nile crops. Qal participle עֹבְדֵי governs פִשְׁתִּים שְׂרִיקוֹת (‘combed / carded flax’, פִּשְׁתֶּה H6593 + biblical hapax שְׂרִיקוֹת H8305; Septuagint τὸ λίνον τὸ σχιστόν ‘split flax’), paired with אֹרְגִים חוֹרָי (‘weavers of white cloth / fine linen’, אָרַג H707 + חוֹר H2355, compare Esth 1:6; 8:15; Septuagint τὴν βύσσον ‘fine linen’). Qal weqatal וּבֹשׁוּ (בּוּשׁ H954) conveys stunned disappointment and ruin."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "ISA-19-P2",
+      "is_poetry": true,
+      "analytical": "And her foundations [pillars] will be crushed;\nall makers of wages [will be] grieved of soul.",
+      "literary": "Her foundations will be crushed,\nand every worker for hire will be heavy of soul.",
+      "dynamic": "The pillars of her economy will be crushed,\nand every wage-earner will be sick at heart.",
+      "exegetical_note": "Two subtle lexical cruces mark this closing summary of economic collapse. First, שָׁתֹתֶיהָ (שָׁתוֹת H8356, ‘her foundations / pillars’, compare Ps 11:3) denotes the social and economic mainstays of Egypt, though an alternative derivation connects it to שְׁתִי (‘warp-threads’, Lev 13:48) to mean ‘her weavers’ (compare Septuagint οἱ ἐργαζόμενοι αὐτά ‘those who work them’). Second, Masoretic עֹשֵׂי שֶׂכֶר (‘makers of wages / wage-earners’, H7938) stands beside a variant vocalization שֵׁכָר (‘strong drink / barley-beer’), reflected in the Septuagint’s οἱ ποιοῦντες τὸν ζῦθον (‘those who brew barley-beer’, an Egyptian staple). The closing construct אַגְמֵי־נָפֶשׁ (H99 + H5315, ‘grieved / sad of soul’) carries an ironic acoustic pun on אֲגַם (‘marsh / pool’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "ISA-19-P3",
+      "is_poetry": true,
+      "analytical": "Surely fools [are the] princes of Zoan!\n[The] wisest of [the] counselors of Pharaoh [give] brutish counsel.\nHow can you say to Pharaoh,\n“A son of wise-men [am] I, a son of kings of antiquity”?",
+      "literary": "The princes of Zoan are outright fools!\nPharaoh’s wisest counselors give mindless counsel.\nHow dare you tell Pharaoh,\n“I am a son of sages, a son of kings of old”?",
+      "dynamic": "The officials of Zoan are nothing but fools!\nPharaoh’s wisest advisors give absurd advice.\nHow can you still boast to Pharaoh,\n“I descend from the wise; I come from ancient royal lineages”?",
+      "exegetical_note": "Satirizes the proud scribal and political elite of צֹעַן (‘Zoan’, Egyptian Djaʿnet, Greek Τάνεως ‘Tanis’ in the Septuagint), a premier eastern Delta royal capital. Restrictive אַךְ (‘surely / nothing but’, H389) brands its officials אֱוִלִים (‘fools’, H191). The superlative construct חַכְמֵי יֹעֲצֵי פַרְעֹה (‘the wisest of Pharaoh’s counselors’) yields עֵצָה נִבְעָרָה (‘brutish / senseless counsel’, Niphal participle of בָּעַר II H1197). Their courtly boast בֶּן־חֲכָמִים אֲנִי בֶּן־מַלְכֵי־קֶדֶם (‘I am a son of wise men, a son of kings of antiquity’, where קֶדֶם H6924 denotes primordial antiquity; Septuagint βασιλέων τῶν ἐξ ἀρχῆς) reflects Egypt’s celebrated millennium-old wisdom tradition (compare 1 Kgs 5:10 [EV 4:30])."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "ISA-19-P3",
+      "is_poetry": true,
+      "analytical": "Where then [are] your wise-men?\nLet them declare, please, to you, and let them know\nwhat YHWH of hosts has purposed against Egypt!",
+      "literary": "Where are those wise men of yours now?\nLet them declare to you, and let them know\nwhat Yahweh of hosts has resolved against Egypt!",
+      "dynamic": "Where are your wise men now?\nLet them come forward and tell you—let them find out\nwhat Yahweh of armies has planned against Egypt!",
+      "exegetical_note": "Turns abruptly to address Pharaoh directly in second-person singular (חֲכָמֶיךָ ‘your wise men’, pausal לָךְ ‘to you’). Interrogative אַיָּם אֵפוֹא (‘where then are they?’, H335 + H645) challenges the court sages via Hiphil jussive וְיַגִּידוּ נָא (‘let them declare, please’, נָגַד H5046) and Qal וְיֵדְעוּ (‘and let them know’, יָדַע H3045; the Septuagint renders εἰπάτωσαν ‘let them declare’, reading either Hiphil ‘make known’ or contextual parallelism). The verb יָעַץ (‘purposed / counseled’, H3289) sets Yahweh’s sovereign plan against Egypt’s bankrupt עֵצָה of v. 11."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "ISA-19-P3",
+      "is_poetry": true,
+      "analytical": "[The] princes of Zoan have acted-foolishly,\n[the] princes of Noph [Memphis] have been deceived;\n[the] cornerstone [chieftains] of her tribes have led Egypt astray.",
+      "literary": "The princes of Zoan have acted foolishly,\nthe nobles of Memphis stand deceived;\nthe cornerstone leaders of her tribes have led Egypt astray.",
+      "dynamic": "The princes of Zoan have turned foolish,\nand the officials of Memphis are completely deluded;\nthe foremost leaders of Egypt’s clans have led the nation astray.",
+      "exegetical_note": "Pairs Egypt’s two great Lower Egyptian royal centers: צֹעַן (‘Zoan / Tanis’, H6814) and נֹף (‘Noph / Memphis’, H5297, Egyptian Mn-nfr, Greek Μέμφεως in the Septuagint). Parallel Niphal perfects נוֹאֲלוּ (יָאַל I H2973, ‘become fools’) and נִשְּׁאוּ (נָשָׁא II H5377, ‘be deluded / deceived’; the Septuagint misread as נָשָׂא ‘lift up’, rendering ὑψώθησαν ‘were exalted’) indict the ruling caste. Collective feminine singular פִּנַּת שְׁבָטֶיהָ (‘the cornerstone [i.e., chieftains] of her tribes/nomes’, פִּנָּה H6438, compare Judg 20:2; 1 Sam 14:38; Zech 10:4) serves as subject of Hiphil הִתְעוּ (תָּעָה H8582, ‘led astray’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "ISA-19-P3",
+      "is_poetry": true,
+      "analytical": "YHWH has mixed in her midst a spirit of distortions [dizziness],\nand they have led Egypt astray in all its doing,\nlike [the] staggering of a drunkard in his vomit.",
+      "literary": "Yahweh has mixed into her midst a spirit of reeling confusion,\nand they have sent Egypt staggering in all she does,\nlike a drunkard staggering in his vomit.",
+      "dynamic": "Yahweh himself has mixed a spirit of dizzy confusion within Egypt,\nand her leaders have made the nation reel in everything it does,\nlike a drunkard staggering in his own vomit.",
+      "exegetical_note": "Traces Egypt’s political paralysis to divine judicial action: Qal מָסַךְ (‘mix / pour out spiced wine’, H4537; Septuagint ἐκέρασεν) introduces the intoxication metaphor, blending רוּחַ עִוְעִים (‘a spirit of distortions / reeling dizziness’, רוּחַ H7307 + biblical hapax reduplicated plural עִוְעִים H5773 from עָוָה ‘twist’; Septuagint πνεῦμα πλανήσεως ‘a spirit of wandering’). The closing simile deliberately echoes the root תָּעָה (H8582) from Hiphil וְהִתְעוּ (‘they led astray’) to Niphal infinitive construct כְּהִתָּעוֹת (‘like the staggering’) of a drunkard (שִׁכּוֹר H7910) in his vomit (קִיאוֹ H6892, compare 28:7–8)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "ISA-19-P3",
+      "is_poetry": true,
+      "analytical": "And there will not be for Egypt a work\nwhich head or tail, palm-branch or reed, can do.",
+      "literary": "Nothing will remain for Egypt to do,\nwhether head or tail, palm branch or reed.",
+      "dynamic": "Nothing that Egypt attempts will succeed,\nwhether done by head or tail, palm frond or marsh reed.",
+      "exegetical_note": "Closes vv. 11–15 by echoing מַעֲשֶׂה (‘deed / work’, H4639) from v. 14 and repeating Isaiah’s striking merism for the entire social hierarchy from 9:13 [EV 9:14]: רֹאשׁ וְזָנָב כִּפָּה וְאַגְמוֹן (‘head and tail, palm branch and reed’, H7218 + H2180 + H3712 + H100). From the loftiest royal canopy down to the lowliest marsh rush, no stratum of Egyptian society can rescue the state; the Septuagint generalizes the botanical pair into ἀρχὴν καὶ τέλος (‘beginning and end’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "ISA-19-P4",
+      "is_poetry": true,
+      "analytical": "In that day Egypt will be like the women,\nand will tremble and be in dread\nbefore [the] brandishing of [the] hand of YHWH of hosts which he [is] brandishing over it.",
+      "literary": "In that day the Egyptians will be like women,\ntrembling and terrified\nbefore the raised hand of Yahweh of hosts that he brandishes over them.",
+      "dynamic": "On that day the Egyptians will become like terrified women,\nshuddering in dread\nbefore the uplifted hand that Yahweh of armies waves against them.",
+      "exegetical_note": "Inaugurates a structured fivefold sequence of ‘In that day’ (בַּיּוֹם הַהוּא) declarations spanning vv. 16–25 (vv. 16, 18, 19, 23, 24). Comparing warriors to women (כַּנָּשִׁים, H802) is a standard ancient Near Eastern military idiom for helplessness and panic (compare Jer 50:37; 51:30; Nah 3:13). Twin verbs חָרַד (‘tremble’, H2729) and פָּחַד (‘dread’, H6342) respond to a cognate wordplay: תְּנוּפַת יַד־יְהוָה צְבָאוֹת אֲשֶׁר־הוּא מֵנִיף עָלָיו (‘the brandishing of the hand of Yahweh of hosts which he is brandishing over it’, תְּנוּפָה H8573 + Hiphil participle of נוּף H5130, compare 10:32; 11:15)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "ISA-19-P4",
+      "is_poetry": true,
+      "analytical": "And [the] land [ground] of Judah will become to Egypt a terror;\neveryone to whom one mentions it [lit. unto him] will be-in-dread,\nbefore [the] counsel of YHWH of hosts which he [is] purposing against it.",
+      "literary": "The land of Judah will become Egypt’s dread;\nwhenever anyone mentions it to them, they will panic,\nbecause of the design Yahweh of hosts has purposed against them.",
+      "dynamic": "The land of Judah will become a source of terror to Egypt;\nwhenever Judah is even mentioned, the Egyptians will tremble in fear\nbecause of what Yahweh of armies has planned against them.",
+      "exegetical_note": "Reverses geopolitical expectation: mighty Egypt reels at the bare mention of tiny Judah (אַדְמַת יְהוּדָה, H127 + H3063). The biblical hapax לְחָגָּא (חָגָא H2283, from חָגַג ‘reel / stagger’; Septuagint εἰς φόβηθρον ‘an object of terror’) captures dizzying dread. In the middle clause כֹּל אֲשֶׁר יַזְכִּיר אֹתָהּ אֵלָיו יִפְחָד (literally ‘all who mentions it to him will dread’), כֹּל אֲשֶׁר introduces a generalizing conditional (‘whenever anyone mentions it to Egypt, Egypt will dread’). A second cognate construction answers vv. 3 and 11–12: עֲצַת יְהוָה צְבָאוֹת אֲשֶׁר־הוּא יוֹעֵץ עָלָיו (‘the counsel of Yahweh of hosts which he is purposing against it’, עֵצָה H6098 + Qal participle of יָעַץ H3289)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "ISA-19-P5",
+      "is_poetry": true,
+      "analytical": "In that day there will be five cities in [the] land of Egypt\nspeaking [the] lip [language] of Canaan and swearing-allegiance to YHWH of hosts;\n‘City of Destruction [or: the Sun]’ will be said of one.",
+      "literary": "In that day five cities in the land of Egypt\nwill speak the language of Canaan and swear oaths to Yahweh of hosts;\none of them will be called the City of Destruction.",
+      "dynamic": "On that day five cities in the land of Egypt\nwill speak the language of Canaan and swear oaths of loyalty to Yahweh of armies;\none of them will be called the City of Destruction.",
+      "exegetical_note": "Marks a startling turn from judgment to conversion: five Egyptian cities speak שְׂפַת כְּנַעַן (‘the language [literally lip] of Canaan’, i.e., Hebrew, H8193 + H3667) and take covenant oaths (Niphal participle נִשְׁבָּעוֹת, שָׁבַע H7650) to Yahweh of hosts. The city name is a celebrated textual crux with three major witnesses: the Masoretic Text reads עִיר הַהֶרֶס (‘City of Destruction’, hapax הֶרֶס H2041 from הָרַס ‘tear down’), likely an intentional polemical wordplay on the ancient solar cult center Heliopolis (On); the Great Isaiah Scroll (1QIsaᵃ, along with several medieval Hebrew manuscripts and Symmachus) reads עיר החרס (‘City of the Sun’, differing by a single letter het vs. he, directly naming Heliopolis); while Swete’s Septuagint reads πόλις ἀσεδέκ, transliterating Hebrew עִיר הַצֶּדֶק (‘City of Righteousness’, echoing Isa 1:26 and associated with the Second Temple Jewish sanctuary at Leontopolis in the Heliopolitan district)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "ISA-19-P5",
+      "is_poetry": true,
+      "analytical": "In that day there will be an altar to YHWH in [the] midst of [the] land of Egypt,\nand a pillar beside her border to YHWH.",
+      "literary": "In that day there will be an altar to Yahweh in the midst of the land of Egypt,\nand a standing pillar to Yahweh near its border.",
+      "dynamic": "On that day there will be an altar to Yahweh right in the heart of Egypt,\nand a memorial pillar dedicated to Yahweh at its border.",
+      "exegetical_note": "Two Yahwistic monuments span the interior and frontier of Egypt: a מִזְבֵּחַ (‘altar’, H4196; Septuagint θυσιαστήριον) in the heart of the land and a מַצֵּבָה (‘standing stone / pillar’, H4676; Septuagint στήλη) beside its border (אֵצֶל־גְּבוּלָהּ). Whereas Deuteronomy prohibits Canaanite idolatrous pillars (Deut 16:22), Isaiah uses מַצֵּבָה here in its ancient patriarchal sense of a consecrated boundary witness to Yahweh (compare Gen 28:18; 31:45; Exod 24:4), as v. 20 immediately confirms."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "ISA-19-P5",
+      "is_poetry": true,
+      "analytical": "And it will be for a sign and for a witness to YHWH of hosts in [the] land of Egypt;\nwhen they cry-out to YHWH from before oppressors,\nhe will send to them a savior and a defender [or: mighty-one],\nand he will deliver them.",
+      "literary": "It will be a sign and a witness to Yahweh of hosts in the land of Egypt;\nwhen they cry out to Yahweh because of oppressors,\nhe will send them a savior and champion,\nand he will deliver them.",
+      "dynamic": "This will serve as a sign and a witness to Yahweh of armies in the land of Egypt.\nWhen the Egyptians cry out to Yahweh because of those who oppress them,\nhe will send them a savior and champion,\nand he will rescue them.",
+      "exegetical_note": "Recasts the Exodus and Judges deliverance pattern with Egypt itself as the recipient of grace! Just as Israel cried out (צָעַק H6817) before oppressors (לֹחֲצִים, לָחַץ H3905, compare Exod 3:9; Judg 3:9, 15), now Egypt cries out to Yahweh and receives a מוֹשִׁיעַ וָרָב (‘a savior and champion/defender’—Hiphil participle of יָשַׁע H3467 paired with Qal participle of רִיב ‘contend/defend’, or adjective רַב H7227 ‘mighty’; the Septuagint renders ἄνθρωπον ὃς σώσει αὐτούς, κρίνων σώσει αὐτούς ‘a man who will save them, judging he will save them’). Notice also that the Septuagint reads וּלְעֵד (‘and for a witness’, H5707) as לְעַד (‘forever’), translating εἰς τὸν αἰῶνα."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "ISA-19-P5",
+      "is_poetry": true,
+      "analytical": "And YHWH will make-himself-known to Egypt,\nand Egypt will know YHWH in that day;\nand they will worship [with] sacrifice and grain-offering, and vow a vow to YHWH and fulfill [it].",
+      "literary": "Yahweh will reveal himself to Egypt,\nand the Egyptians will know Yahweh in that day;\nthey will worship with sacrifice and grain offering, make vows to Yahweh, and fulfill them.",
+      "dynamic": "Yahweh will reveal himself to the Egyptians,\nand on that day Egypt will truly know Yahweh.\nThey will worship him with sacrifices and grain offerings, and make solemn vows to Yahweh and carry them out.",
+      "exegetical_note": "Reverses Pharaoh’s defiant refusal in Exod 5:2 (‘I do not know Yahweh’) and transforms the Exodus recognition motif (Exod 7:5; 14:4, 18) into covenantal fellowship: Niphal וְנוֹדַע (‘make himself known’) leads to Qal וְיָדְעוּ (‘will know’, יָדַע H3045). Three standard Israelite acts of devotion follow: worshiping (עָבַד H5647) with זֶבַח (‘sacrifice’, H2077) and מִנְחָה (‘grain offering / tribute’, H4503), vowing vows (נָדַר נֵדֶר, H5087 + H5088), and fulfilling them (Piel וְשִׁלֵּמוּ, שָׁלַם H7999, compare Ps 50:14; Jonah 1:16)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "ISA-19-P5",
+      "is_poetry": true,
+      "analytical": "And YHWH will strike Egypt, striking and healing;\nand they will return unto YHWH,\nand he will let-himself-be-entreated by them and heal them.",
+      "literary": "Yahweh will strike Egypt, striking and healing;\nthey will turn back to Yahweh,\nand he will respond to their plea and heal them.",
+      "dynamic": "Yahweh will strike Egypt—striking in order to heal.\nThey will turn back to Yahweh,\nand he will answer their prayers and heal them.",
+      "exegetical_note": "Employs a remarkable pair of Qal infinitives absolute—נָגֹף וְרָפוֹא (‘striking and healing’, נָגַף H5062 + רָפָא H7495)—transforming the very verb of the Exodus plagues (Exod 12:23, 27) into redemptive discipline aimed at repentance (וְשָׁבוּ עַד־יְהוָה, שׁוּב H7725). Tolerative Niphal וְנֶעְתַּר (עָתַר H6279, ‘let himself be entreated / respond favorably to prayer’, compare Gen 25:21; 2 Chr 33:13; Septuagint εἰσακούσεται αὐτῶν ‘will listen to them’) seals the covenantal reconciliation."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "ISA-19-P5",
+      "is_poetry": true,
+      "analytical": "In that day there will be a highway from Egypt to-Assyria,\nand Assyria will come into Egypt and Egypt into Assyria;\nand Egypt will worship with Assyria.",
+      "literary": "In that day a highway will run from Egypt to Assyria;\nAssyria will journey into Egypt and Egypt into Assyria,\nand the Egyptians will worship alongside the Assyrians.",
+      "dynamic": "On that day a highway will stretch from Egypt to Assyria.\nAssyrians will travel freely into Egypt and Egyptians into Assyria,\nand Egyptians and Assyrians will worship side by side.",
+      "exegetical_note": "Envisions the Via Maris—historically the blood-soaked military corridor between the Nile and Mesopotamia—transformed into a peaceful מְסִלָּה (‘highway’, H4546, echoing 11:16 and anticipating 35:8; 40:3). The closing clause וְעָבְדוּ מִצְרַיִם אֶת־אַשּׁוּר turns on the parsing of אֶת: taken as the preposition אֵת (‘with’, H854), with עָבַד resuming its cultic sense ‘worship’ from v. 21, it declares that Egypt will worship alongside Assyria in harmony with vv. 24–25. Conversely, the Septuagint parsed אֶת as the direct-object marker (H853), rendering δουλεύσουσιν Αἰγύπτιοι τοῖς Ἀσσυρίοις (‘Egyptians will serve the Assyrians’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "ISA-19-P5",
+      "is_poetry": true,
+      "analytical": "In that day Israel will be a third [partner] to Egypt and to Assyria,\na blessing in [the] midst of the earth,",
+      "literary": "In that day Israel will stand third alongside Egypt and Assyria,\na blessing in the heart of the earth,",
+      "dynamic": "On that day Israel will stand as the third partner alongside Egypt and Assyria,\na blessing at the very center of the earth,",
+      "exegetical_note": "Crowning the fifth ‘In that day’ declaration, Israel becomes שְׁלִישִׁיָּה (‘a third [equal partner]’, H7992) linking its two greatest historical oppressors, Egypt and Assyria. Calling Israel בְּרָכָה בְּקֶרֶב הָאָרֶץ (‘a blessing in the midst of the earth’, H1293 + H7130 + H776) directly echoes the Abrahamic covenant promise of Gen 12:2–3 (‘be a blessing... in you all the families of the earth shall be blessed’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "ISA-19-P5",
+      "is_poetry": true,
+      "analytical": "whom YHWH of hosts has blessed, saying:\n“Blessed [be] my people Egypt,\nand [the] work of my hands Assyria,\nand my inheritance Israel!”",
+      "literary": "whom Yahweh of hosts has blessed, declaring:\n“Blessed be my people, Egypt,\nthe work of my hands, Assyria,\nand my inheritance, Israel!”",
+      "dynamic": "whom Yahweh of armies has blessed with these words:\n“Blessed be Egypt, my people,\nAssyria, the work of my hands,\nand Israel, my treasured inheritance!”",
+      "exegetical_note": "One of the boldest universalist visions in the entire Hebrew Bible: three covenantal honorifics elsewhere reserved exclusively for Israel—עַמִּי (‘my people’, H5971), מַעֲשֵׂה יָדַי (‘the work of my hands’, H4639 + H3027, compare Isa 60:21; 64:7 [EV 64:8]), and נַחֲלָתִי (‘my inheritance’, H5159, compare Deut 4:20; 9:26)—are bestowed across Egypt, Assyria, and Israel alike. Strikingly, the Septuagint softens the theological audacity by translating ὁ λαός μου ὁ ἐν Αἰγύπτῳ καὶ ὁ ἐν Ἀσσυρίοις, καὶ ἡ γῆ κληρονομία μου, Ἰσραήλ (‘my people who are in Egypt and who are in Assyria, and the land my inheritance, Israel’), restricting the blessing to Jewish diaspora communities living inside those empires rather than the Gentile nations themselves."
+    }
+  ]
+}

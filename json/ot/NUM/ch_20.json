@@ -1,0 +1,290 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 20,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-20-P1",
+      "title": "The Death of Miriam and the Waters of Meribah",
+      "start_verse": 1,
+      "end_verse": 13
+    },
+    {
+      "id": "NUM-20-P2",
+      "title": "Edom Refuses Israel Passage",
+      "start_verse": 14,
+      "end_verse": 21
+    },
+    {
+      "id": "NUM-20-P3",
+      "title": "The Death of Aaron on Mount Hor",
+      "start_verse": 22,
+      "end_verse": 29
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-20-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel, all the congregation, came [to the] wilderness of Zin in the first month, and the people stayed [dwelt] at Kadesh; and Miriam died there, and was buried there.",
+      "literary": "In the first month, the people of Israel—the entire congregation—arrived in the wilderness of Zin, and the people settled at Kadesh. There Miriam died, and there she was buried.",
+      "dynamic": "In the first month, the whole Israelite community arrived in the Wilderness of Zin, and the people camped at Kadesh. Miriam died there and was buried there.",
+      "exegetical_note": "WLC opens the first of 5 Masoretic paragraph divisions in Numbers 20 (vv. 1, 7, 12, 14, 22). CHAPTER AUDIT: Numbers 20 contains 29 prose verses (0 poetic), 418 WLC tokens, strictly 10× H3068 (יְהוָה at vv. 3, 4, 6, 7, 9, 12, 13, 16, 23, 27), 0× H3069/H3050/H136/H430/H410, 0 Masoretic Ketiv/Qere pairs, 0 Qere Perpetuum הִוא tokens, 0 Sp2fs/Sp1cp mis-tags, and 100% 1:1 Swete LXX verse alignment (29/29). VERIFIED JUDAEAN DESERT / QUMRAN DSS BOUNDS FOR NUMBERS 20: 5/6HevNumᵃ (5/6Hev1a, DJD XXXVIII, c. 50–68 CE, Proto-MT) is strictly extant ONLY at 20:6–8; 4QNumᵇ (4Q27, DJD XII, Herodian, pre-Samaritan) is strictly extant ONLY at 20:12–13, 16–17, and 19–29 (including the major pre-Samaritan expansion after v. 13); zero biblical Qumran/Judaean Desert scrolls survive at 20:1–5, 9–11, 14–15, or 18 (4Q23, 4Q121, 1Q3, 2Q6–2Q9, and Mur1 are completely lacunose in ch. 20). THREE OSHB OVERRIDES: (1) מִדְבַּר (‘wilderness,’ H4057a) prints ‘mouth’; (2) הָעָם (‘the people,’ H5971) prints ‘kinsman’; (3) בְּקָדֵשׁ (‘at Kadesh,’ H6946) prints ‘sacred.’ Chronologically, ‘in the first month’ (בַּחֹדֶשׁ הָרִאשׁוֹן) silently leaps across nearly thirty-eight years of wilderness wandering to Year 40 of the Exodus (since Aaron’s death in v. 28 falls on Year 40, Month 5, Day 1 per Num 33:38). The terse notice of Miriam’s death (מִרְיָם H4813) immediately before the water shortage in v. 2 gave rise to early Jewish tradition associating Israel’s wilderness water with ‘Miriam’s Well’ (cf. 1 Cor 10:4)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-20-P1",
+      "is_poetry": false,
+      "analytical": "And there was no water for the congregation, and they assembled-themselves against Moses and against Aaron.",
+      "literary": "There was no water for the congregation, so they gathered together against Moses and Aaron.",
+      "dynamic": "There was no water for the community there, so the people gathered in protest against Moses and Aaron.",
+      "exegetical_note": "OSHB OVERRIDE: Both tokens of עַל (H5921, ‘against’) print ‘forasmuch as.’ Singular Qal qatal הָיָה governs plural-form mass noun מַיִם (‘water,’ H4325). Niphal wayyiqtol וַיִּקָּהֲלוּ עַל (קָהַל H6950; Swete LXX ἠθροίσθησαν ἐπί) is the technical idiom of hostile mob assembly against leadership (echoing Exod 32:1; Num 16:3, 19; 17:7). Locked עֵדָה (H5712, ‘congregation / community’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-20-P1",
+      "is_poetry": false,
+      "analytical": "And the people quarreled with Moses, and they spoke, saying, “And if-only we had expired [perished] at [the] expiring of our brothers before YHWH!",
+      "literary": "The people quarreled with Moses and protested, “If only we had perished when our brothers perished before Yahweh!",
+      "dynamic": "The people quarreled fiercely with Moses and cried out, “If only we had died when our fellow Israelites died before Yahweh!",
+      "exegetical_note": "OSHB OVERRIDE: הָעָם (‘the people,’ H5971) prints ‘kinsman.’ Qal wayyiqtol וַיָּרֶב (רִיב H7378, ‘quarreled / contended’; Swete LXX ἐλοιδορεῖτο) introduces the exact root behind the place-name מֵי מְרִיבָה (‘waters of Meribah,’ v. 13) while echoing the earlier water crisis at Rephidim (Exod 17:2, 7). Optative conjunction וְלוּ (H3863, ‘if only / would that’; Swete LXX Ὄφελον; cf. Num 14:2) introduces the cognate pair גָוַעְנוּ בִּגְוַע אַחֵינוּ (Qal qatal + Qal infinitive construct of גָּוַע H1478, ‘expire / perish’)—bitterly referencing the rebels and plague victims who died before Yahweh in Korah’s uprising (Num 16:35; 17:14, 27), and framing the chapter with Aaron’s death verb גָוַע in v. 29. First of 10× H3068 tokens in ch. 20."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-20-P1",
+      "is_poetry": false,
+      "analytical": "And why have you [pl.] brought [the] assembly of YHWH into this wilderness, to die there, we and our livestock?",
+      "literary": "Why have you led the assembly of Yahweh into this wilderness, for us and our livestock to die here?",
+      "dynamic": "Why did you bring the assembly of Yahweh into this wilderness—just for us and our livestock to die here?",
+      "exegetical_note": "OSHB OVERRIDE: הַמִּדְבָּר (‘the wilderness,’ H4057a) prints ‘mouth.’ Locked קְהַל יְהוָה (‘assembly of YHWH/Yahweh,’ קָהָל H6951, echoing Korah’s phrase in 16:3; Swete LXX collapses both עֵדָה and קָהָל into συναγωγή). Notice 2mp Hiphil הֲבֵאתֶם (‘you [pl.] have brought,’ addressing Moses and Aaron together) and Qal infinitive לָמוּת (‘to die’), whereas Swete LXX smooths to singular ἀνήγαγες (‘you [sg.] led up’) and intensifies to transitive ἀποκτεῖναι (‘to kill us’). Rare collective noun בְּעִיר (H1165, ‘livestock / cattle,’ 6× OT, recurring in vv. 8, 11) pairs with emphatic pronoun אֲנַחְנוּ (‘we’). Second of 10× H3068 tokens."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-20-P1",
+      "is_poetry": false,
+      "analytical": "And why have you [pl.] brought us up from Egypt, to bring us into this evil place? [It is] not a place of grain [seed], or fig, or vine, or pomegranate, and water there is none to drink.”",
+      "literary": "Why have you brought us up from Egypt into this miserable place? It is not a place of grain, figs, vines, or pomegranates—and there is no water to drink.”",
+      "dynamic": "Why did you ever bring us up out of Egypt only to lead us into this miserable place? It has no grain, no figs, no grapevines, no pomegranates—and there is not even any water to drink!”",
+      "exegetical_note": "Demonstrating how deeply wilderness unbelief persisted into the rising generation, the people repeat their parents’ indictment (2mp Hiphil הֶעֱלִיתֻנוּ ‘you brought us up from Egypt,’ Exod 17:3; Num 16:13; Swete LXX again singular ἀνήγαγες). Their list of missing produce—זֶרַע וּתְאֵנָה וְגֶפֶן וְרִמּוֹן (‘grain/seed, fig, vine, and pomegranate,’ H2233, H8384, H1612, H7416)—deliberately echoes the very fruits of Canaan brought back from the Valley of Eshcol (Num 13:23; cf. Deut 8:8), underscoring their impatience on the threshold of the land. Inverted negative existential clause וּמַיִם אַיִן לִשְׁתּוֹת (‘and water there is none to drink,’ H369) closes their outcry."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-20-P1",
+      "is_poetry": false,
+      "analytical": "Then Moses and Aaron came from before [the] face of the assembly to [the] entrance of [the] tent of meeting, and they fell upon their faces; and [the] glory of YHWH appeared to them.",
+      "literary": "Moses and Aaron withdrew from the assembly to the entrance of the tent of meeting and fell facedown. Then the glory of Yahweh appeared to them.",
+      "dynamic": "Moses and Aaron left the assembly, went to the entrance of the tent of meeting, and fell facedown. Then the glory of Yahweh appeared to them.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (‘on / upon,’ H5921) prints ‘forasmuch as.’ Singular Qal wayyiqtol וַיָּבֹא precedes the compound subject ‘Moses and Aaron’ (standard Hebrew syntax mirrored by Swete LXX singular ἦλθεν), shifting to plural וַיִּפְּלוּ (‘and they fell,’ נָפַל H5307) in the familiar intercessory posture of Num 14:5, 16:22, and 17:10. Locked אֹהֶל מוֹעֵד (‘tent of meeting,’ Swete LXX σκηνῆς τοῦ μαρτυρίου) and כְבוֹד־יְהוָה (‘glory of YHWH/Yahweh,’ H3519 + H3068). Third of 10× H3068 tokens. VERIFIED DSS: 5/6HevNumᵃ (5/6Hev1a, DJD XXXVIII, c. 50–68 CE, Proto-MT) is strictly extant at 20:6–8."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-20-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "WLC opens the second Masoretic paragraph break in ch. 20 (v. 7). Five-token speech formula (וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹר; Swete LXX καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων) addresses Moses directly while incorporating Aaron in the command of v. 8. Fourth of 10× H3068 tokens. VERIFIED DSS: 5/6HevNumᵃ (5/6Hev1a) is extant at v. 7."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-20-P1",
+      "is_poetry": false,
+      "analytical": "“Take the staff, and assemble the congregation, you and Aaron your brother, and speak [pl.] to the crag [rock] before their eyes, and it shall give its water; thus you shall bring out for them water from the crag [rock], and give drink to the congregation and their livestock.”",
+      "literary": "“Take the staff and gather the congregation, you and your brother Aaron. Speak to the rock before their eyes, and it will yield its water. You shall bring out water for them from the rock, giving drink to both the congregation and their livestock.”",
+      "dynamic": "“Take the staff, and you and your brother Aaron gather the community together. Right before their eyes, speak to that rock, and it will pour out its water. You will bring water out of the rock for them, giving both the community and their livestock water to drink.”",
+      "exegetical_note": "OSHB OVERRIDE: לְעֵינֵיהֶם (‘before their eyes,’ עַיִן I H5869a) prints erroneous homograph ‘spring; partridge-spring.’ CRUCIAL CONTRAST WITH EXODUS 17:6: Whereas at Rephidim Yahweh commanded Moses to strike the rock (צוּר H6697), here Yahweh explicitly instructs Moses to take ‘the staff’ (locked מַטֶּה H4294—taken from before Yahweh in v. 9, evoking Aaron’s budding almond staff stored before the Testimony in 17:25 or Moses’s own staff of Exod 4/17) and together with Aaron (2mp Piel weqatal וְדִבַּרְתֶּם, דָּבַר H1696) SPEAK to the crag/rock (הַסֶּלַע, סֶלַע H5553, 5× in vv. 8–11; Swete LXX τὴν πέτραν). Note the Hebrew number transitions: 2ms imperatives קַח … וְהַקְהֵל (‘take … assemble’), 2mp וְדִבַּרְתֶּם (‘speak [both of you]’), and back to 2ms וְהוֹצֵאתָ … וְהִשְׁקִיתָ (‘you [sg.] shall bring out … give drink,’ Hiphil of יָצָא H3318 and שָׁקָה H8248; Swete LXX levels the last two verbs to 2pl ἐξοίσετε … ποτιεῖτε). VERIFIED DSS: 5/6HevNumᵃ (5/6Hev1a) reaches its final extant verse at v. 8."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-20-P1",
+      "is_poetry": false,
+      "analytical": "So Moses took the staff from before [the] face of YHWH, just as he had commanded him.",
+      "literary": "So Moses retrieved the staff from before Yahweh, just as he had commanded him.",
+      "dynamic": "So Moses took the staff from the presence of Yahweh, just as he had commanded him.",
+      "exegetical_note": "Prepositional compound מִלִּפְנֵי יְהוָה (‘from before YHWH/Yahweh,’ lit. ‘from before the face of YHWH’; Swete LXX τὴν ἀπέναντι Κυρίου) recalls Aaron’s budding staff kept before the Testimony (Num 17:25; yet v. 11 refers to it as בְּמַטֵּהוּ ‘with his staff,’ linking it to Moses’s familiar miracle rod of Exod 17:5). Where MT writes 3ms suffix צִוָּהוּ (‘he commanded him,’ Piel qatal of צָוָה H6680), Swete LXX makes the divine subject explicit (καθὰ συνέταξεν Κύριος ‘as the Lord commanded’). Fifth of 10× H3068 tokens (note: vv. 9–11 fall in a lacuna of both 5/6Hev1a and 4Q27)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-20-P1",
+      "is_poetry": false,
+      "analytical": "And Moses and Aaron assembled the assembly before [the] face of the crag [rock], and he said to them, “Hear now, you rebels! From this crag [rock] shall we bring out for you water?”",
+      "literary": "Moses and Aaron convened the assembly in front of the rock, and he said to them, “Listen, you rebels! Are we to bring water for you from this rock?”",
+      "dynamic": "Then Moses and Aaron gathered the assembly in front of the rock, and Moses said to them, “Listen now, you rebels! Must we bring water for you out of this rock?”",
+      "exegetical_note": "Cognate Hiphil wayyiqtol + noun וַיַּקְהִלוּ … אֶת־הַקָּהָל (‘assembled the assembly,’ קָהַל H6950 + locked קָהָל H6951; Swete LXX singular ἐξεκκλησίασεν) sets the public stage ‘before the rock’ (אֶל־פְּנֵי הַסָּלַע, pausal form of סֶלַע H5553). Singular וַיֹּאמֶר (‘and he [Moses] said’) erupts in exasperation (cf. Ps 106:32–33 ‘he spoke rashly with his lips’): substantival Qal participle הַמֹּרִים (‘you rebels!’ from מָרָה H4784; Swete LXX οἱ ἀπειθεῖς ‘you disobedient ones’—ironically the exact root Yahweh turns back on Moses and Aaron in v. 24, מְרִיתֶם אֶת־פִּי ‘you rebelled against my command’!). Rhetorical question הֲמִן־הַסֶּלַע הַזֶּה נוֹצִיא לָכֶם מָיִם uses 1cp Hiphil yiqtol נוֹצִיא (‘shall we bring out’), blurring Yahweh’s sovereign agency into Moses and Aaron’s irritated self-assertion."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-20-P1",
+      "is_poetry": false,
+      "analytical": "Then Moses lifted up his hand and struck the crag [rock] with his staff twice; and abundant waters came out, and the congregation drank, and their livestock.",
+      "literary": "Then Moses raised his hand and struck the rock twice with his staff. Abundant water gushed forth, so the congregation and their livestock drank.",
+      "dynamic": "Then Moses raised his hand and struck the rock twice with his staff. Water gushed out in abundance, and the community and their livestock drank.",
+      "exegetical_note": "OSHB OVERRIDE: Plural adjective רַבִּים (רַב H7227, ‘abundant / much’) prints erroneous homograph gloss ‘chief.’ In direct defiance of Yahweh’s explicit word to speak to the rock (v. 8), Moses raises his hand (וַיָּרֶם, Hiphil of רוּם H7311) and strikes the rock (וַיַּךְ, Hiphil of נָכָה H5221) with his staff TWICE (dual פַּעֲמָיִם, פַּעַם H6471; Swete LXX δίς). Even amid his servant’s disobedience, Yahweh’s covenant mercy does not fail the thirsty people: abundant water pours forth (וַיֵּצְאוּ מַיִם רַבִּים, Swete LXX ὕδωρ πολύ), and both the congregation (feminine singular verb וַתֵּשְׁתְּ agreeing with הָעֵדָה) and their livestock (וּבְעִירָם) drink their fill."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-20-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses and to Aaron, “Because you [pl.] did not believe [trust] in me, to set-me-apart-as-holy [treat me as holy] in [the] eyes of [the] sons of Israel, therefore you [pl.] shall not bring this assembly into the land which I have given to them.”",
+      "literary": "And Yahweh said to Moses and Aaron, “Because you did not trust in me, to treat me as holy in the sight of the people of Israel, therefore you shall not lead this assembly into the land that I have given them.”",
+      "dynamic": "Then Yahweh said to Moses and Aaron, “Because you did not trust me enough to honor me as holy in the sight of the Israelites, you will not lead this assembly into the land I have given them.”",
+      "exegetical_note": "WLC opens the third Masoretic paragraph break in ch. 20 (v. 12). TWO OSHB OVERRIDES: (1) לְעֵינֵי (‘in the eyes/sight of,’ עַיִן I H5869a) prints ‘spring; partridge-spring’; (2) לָכֵן (‘therefore,’ כֵּן H3651) prints ‘forasmuch as.’ Yahweh’s solemn judgment holds BOTH Moses and Aaron accountable (2mp Hiphil qatal לֹא־הֶאֱמַנְתֶּם בִּי, locked אָמַן H539, ‘you did not believe/trust in me’—contrasting with Abraham in Gen 15:6 and echoing Israel’s unbelief in Num 14:11; Swete LXX omits בִּי) for failing לְהַקְדִּישֵׁנִי (Hiphil infinitive construct of locked קָדַשׁ H6942 + 1cs suffix, ‘to treat me as holy / uphold my holiness’; Swete LXX ἁγιάσαι με; cf. Lev 10:3; Num 27:14; Deut 32:51). By usurping credit (‘shall we bring water?’) and substituting angry force for Yahweh’s spoken word, they misrepresented God’s character before Israel and forfeited entry into the promised land (prophetic qatal נָתַתִּי ‘I have given’). Sixth of 10× H3068 tokens. VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) resumes at 20:12–13."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-20-P1",
+      "is_poetry": false,
+      "analytical": "These [are the] waters of Meribah [Quarreling], where [the] sons of Israel quarreled with YHWH, and he showed-himself-holy among [through] them.",
+      "literary": "These are the waters of Meribah, where the people of Israel quarreled with Yahweh, and he showed himself holy among them.",
+      "dynamic": "These were the waters of Meribah, where the Israelites quarreled with Yahweh and where he proved himself holy among them.",
+      "exegetical_note": "Etiological wordplay links מֵי מְרִיבָה (‘waters of Meribah / Quarreling,’ H4809; Swete LXX ὕδωρ ἀντιλογίας ‘water of contradiction/strife,’ cf. Num 27:14; Deut 32:51; Ps 81:7[8]; 106:32) directly to Qal qatal רָבוּ (‘quarreled / contended,’ רִיב H7378, recalling v. 3 וַיָּרֶב and the earlier Rephidim Meribah of Exod 17:7). Note that אֶת־יְהוָה here is preposition אֵת (H854, ‘with’), not direct-object marker H853. Niphal wayyiqtol וַיִּקָּדֵשׁ בָּם (קָדַשׁ H6942, ‘and he showed himself holy among/through them’; Swete LXX ἡγιάσθη ἐν αὐτοῖς) answers the Hiphil לְהַקְדִּישֵׁנִי of v. 12: even when his leaders failed to sanctify him, Yahweh vindicated his own holiness both in gracious water-giving and in impartial discipline (cf. Lev 10:3; Ezek 28:22). Seventh of 10× H3068 tokens. VERIFIED DSS & SP MAJOR EXPANSION: Immediately after v. 13, both 4QNumᵇ (4Q27, DJD XII, extant at 20:12–13) and the Samaritan Pentateuch (SP) insert a large pre-Samaritan harmonizing expansion importing Moses’s plea to enter Canaan and Yahweh’s refusal from Deut 3:24–28."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-20-P2",
+      "is_poetry": false,
+      "analytical": "And Moses sent messengers from Kadesh to [the] king of Edom: “Thus says your brother Israel: You yourself know all the hardship that has found [come upon] us,",
+      "literary": "Moses sent messengers from Kadesh to the king of Edom: “Thus says your brother Israel: You know all the hardship that has come upon us,",
+      "dynamic": "From Kadesh, Moses sent messengers to the king of Edom with this message: “This is what your brother Israel says: You know all the hardship we have endured—",
+      "exegetical_note": "WLC opens the fourth Masoretic paragraph break in ch. 20 (v. 14), launching Pericope 2 (vv. 14–21). OSHB OVERRIDE: מִקָּדֵשׁ (‘from Kadesh,’ H6946) prints ‘sacred.’ Standard ancient Near Eastern messenger formula כֹּה אָמַר אָחִיךָ יִשְׂרָאֵל (‘Thus says your brother Israel’; Swete LXX adds λέγων) invokes Israel’s ancestral kinship with Edom as descendants of Jacob and Esau (Gen 25:25–30; 36:1, 8; cf. Deut 2:4–5; 23:7[8]; Obad 10–12). Plural מַלְאָכִים (H4397) here denotes human envoys/messengers (deliberately echoing the divine מַלְאָךְ ‘angel’ of v. 16). Rare noun הַתְּלָאָה (‘hardship / travail,’ H8513, 4× OT: Exod 18:8; Num 20:14; Lam 3:5; Neh 9:32; cf. contracted מַתְּלָאָה H4972 in Mal 1:13; Swete LXX μόχθον) pairs idiomatically with Qal qatal מְצָאָתְנוּ (מָצָא H4672, ‘has found / come upon us’). Note: 4Q27 is lacunose at vv. 14–15."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-20-P2",
+      "is_poetry": false,
+      "analytical": "how our fathers went down to Egypt, and we dwelt in Egypt many days, and [the] Egyptians dealt-harshly [did evil] to us and to our fathers.",
+      "literary": "how our ancestors went down to Egypt, and we lived in Egypt a long time, and the Egyptians mistreated us and our ancestors.",
+      "dynamic": "how our ancestors went down to Egypt, where we lived for a long time, and how the Egyptians mistreated both us and our ancestors.",
+      "exegetical_note": "OSHB OVERRIDE: Plural adjective רַבִּים (רַב H7227, ‘many [days] / a long time’) prints ‘chief.’ Summarizes Israel’s foundational salvation history in compact credal form (paralleling Deut 26:5–8): directive-he מִצְרַיְמָה (‘down to Egypt,’ H4714), temporal accusative יָמִים רַבִּים (‘many days / a long time’; Swete LXX ἡμέρας πλείους), and Hiphil wayyiqtol וַיָּרֵעוּ (רָעַע H7489, ‘dealt harshly / mistreated’; Swete LXX ἐκάκωσαν) with collective מִצְרַיִם (‘the Egyptians,’ tagged H4713; Swete LXX οἱ Αἰγύπτιοι)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-20-P2",
+      "is_poetry": false,
+      "analytical": "And we cried out to YHWH, and he heard our voice, and sent an angel [messenger], and brought us out from Egypt; and behold, we [are] in Kadesh, a town on [the] edge of your territory [border].",
+      "literary": "When we cried out to Yahweh, he heard our voice, sent an angel, and brought us out of Egypt. And now we are in Kadesh, a town on the edge of your territory.",
+      "dynamic": "When we cried out to Yahweh, he heard our cry, sent an angel, and brought us out of Egypt. Now we are here at Kadesh, a town right on the border of your territory.",
+      "exegetical_note": "OSHB OVERRIDE: בְקָדֵשׁ (‘in/at Kadesh,’ H6946) prints ‘sacred.’ Completes the concise Exodus confession: Qal וַנִּצְעַק (צָעַק H6817, ‘cried out,’ echoing Exod 2:23; 3:7–9) answered by וַיִּשְׁלַח מַלְאָךְ (‘and he sent an angel / messenger,’ H4397; Swete LXX ἀποστείλας ἄγγελον—recalling the guiding Angel of God in Exod 14:19; 23:20–23; 33:2, and creating a striking echo with Moses’s human מַלְאָכִים in v. 14). Presentative particle וְהִנֵּה (‘and behold’ in OAV; rendered idiomatically ‘and now’ in OLV/ODV matching Swete LXX καὶ νῦν) introduces Israel’s present location at Kadesh, עִיר קְצֵה גְבוּלֶךָ (‘a town on the edge of your territory,’ H5892 + H7097 + H1366). Eighth of 10× H3068 tokens. VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) is extant at 20:16–17."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-20-P2",
+      "is_poetry": false,
+      "analytical": "Let us pass through, please, through your land; we will not pass through field or through vineyard, and we will not drink water of a well; [the] King’s Highway we will travel; we will not turn aside right or left until we have passed through your territory.”",
+      "literary": "Please allow us to pass through your land. We will not cross field or vineyard, nor drink water from any well. We will travel along the King’s Highway, turning neither right nor left until we have crossed beyond your border.”",
+      "dynamic": "Please allow us to pass through your land. We will not cross any field or vineyard, and we will not drink water from any well. We will stay on the King’s Highway, turning neither to the right nor to the left until we have passed beyond your border.”",
+      "exegetical_note": "Polite 1cp cohortative נַעְבְּרָה־נָּא (עָבַר H5674 + H4994, ‘please let us pass through’) pledges strict military discipline along דֶּרֶךְ הַמֶּלֶךְ (‘the King’s Highway,’ H1870 + H4428; Swete LXX ὁδῷ βασιλικῇ; also Num 21:22)—the ancient Transjordanian north–south royal trade corridor stretching from the Gulf of Aqaba across the Edomite and Moabite plateaus toward Damascus. Swete LXX adds possessive σου (‘from your cistern/well,’ ἐκ λάκκου σου) to מֵי בְאֵר (‘water of a well,’ H875). Merism יָמִין וּשְׂמֹאול (‘right or left,’ H3225 + full plene orthography H8040) reinforces total non-encroachment (cf. Deut 2:27). Closes Moses’s initial embassy speech opened at v. 14. VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 17 (lacunose at v. 18)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-20-P2",
+      "is_poetry": false,
+      "analytical": "But Edom said to him, “You shall not pass through me [my land], lest with the sword I go out to meet you.”",
+      "literary": "But Edom said to him, “You shall not pass through my territory, or else I will come out against you with the sword.”",
+      "dynamic": "Edom replied, “You may not pass through my land, or else I will come out against you with the sword!”",
+      "exegetical_note": "Edom answers with curt military hostility, using personified singular pronouns on both sides (בִּי ‘through me [my land],’ אֵצֵא ‘I will go out,’ תַעֲבֹר ‘you [sg.] shall pass through,’ לִקְרָאתֶךָ ‘to meet/confront you,’ H7125). Negative-purpose conjunction פֶּן (H6435, ‘lest / or else’; Swete LXX εἰ δὲ μή, ἐν πολέμῳ ‘otherwise, in war’) fronts בַּחֶרֶב (‘with the sword,’ H2719) for threatening emphasis. (4Q27 is lacunose at v. 18.)"
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-20-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel said to him, “On the highway we will go up, and if we drink your water, I and my livestock, then I will give [pay] their price; only—nothing [is] the matter—on my feet let me pass through.”",
+      "literary": "The people of Israel answered him, “We will keep to the main highway; and if my livestock or I drink any of your water, I will pay its price. It is no great matter—only let me pass through on foot.”",
+      "dynamic": "The Israelites replied, “We will stay strictly on the main highway, and if I or my livestock drink any of your water, I will pay you its full price. It is a simple request—just let me pass through on foot.”",
+      "exegetical_note": "Israel offers a conciliatory counterproposal along הַמְּסִלָּה (‘the graded highway,’ H4546, referring to the King’s Highway of v. 17; Swete LXX remarkably renders Παρὰ τὸ ὄρος ‘along the mountain’ twice in this verse!). Notice the lively personified shift from 1cp verbs (נַעֲלֶה ‘we will go up,’ נִשְׁתֶּה ‘we drink’) to collective 1cs diplomatic speech (אֲנִי וּמִקְנַי ‘I and my livestock,’ מִקְנֶה H4735; וְנָתַתִּי מִכְרָם ‘I will pay their price,’ מֶכֶר H4377; בְּרַגְלַי אֶעֱבֹרָה ‘on my feet let me pass through,’ cohortative of עָבַר H5674), echoing ‘your brother Israel’ (v. 14). Concise idiom רַק אֵין־דָּבָר (lit. ‘only—there is no matter’; Swete LXX ἀλλὰ τὸ πρᾶγμα οὐδέν ἐστιν) minimizes the request as utterly harmless (cf. Deut 2:28). VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) resumes at v. 19 and continues through the end of the chapter (20:19–29)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-20-P2",
+      "is_poetry": false,
+      "analytical": "But he said, “You shall not pass through.” And Edom went out to meet him with a heavy [large] people [force] and with a strong hand.",
+      "literary": "Edom replied, “You shall not pass through.” Then Edom marched out against him with a massive force and a strong hand.",
+      "dynamic": "Again Edom refused: “You will not pass through!” Then Edom marched out against Israel with a massive army and strong force.",
+      "exegetical_note": "OSHB OVERRIDE: בְּעַם (‘with a people / force,’ H5971) prints ‘kinsman.’ Edom backs its flat refusal (‘You shall not pass through’; Swete LXX adds δι᾽ ἐμοῦ ‘through me,’ matching v. 18) with immediate armed mobilization: בְּעַם כָּבֵד וּבְיָד חֲזָקָה (‘with a heavy [large/formidable] force and with a strong hand,’ H3515 + H3027 + H2389; Swete LXX ἐν ὄχλῳ βαρεῖ καὶ ἐν χειρὶ ἰσχυρᾷ)—a striking ironic echo of the ‘strong hand’ idiom of the Exodus (Exod 13:9; 32:11), now arrayed against Israel by its own kinsman. VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 20."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-20-P2",
+      "is_poetry": false,
+      "analytical": "Thus Edom refused to allow [give] Israel to pass through his territory, and Israel turned aside from him.",
+      "literary": "So Edom refused to grant Israel passage across his border, and Israel turned aside from him.",
+      "dynamic": "Because Edom refused to let Israel pass through his territory, Israel turned aside and took another route.",
+      "exegetical_note": "OSHB OVERRIDE: מֵעָלָיו (‘away from him,’ עַל H5921) prints ‘forasmuch as.’ Piel wayyiqtol וַיְמָאֵן (מָאֵן H3985, ‘refused’; Swete LXX οὐκ ἠθέλησεν) governs the rare dual-infinitive construction נְתֹן אֶת־יִשְׂרָאֵל עֲבֹר (‘to allow Israel to pass through,’ H5414 + H5674). Rather than forcing war against Esau’s divinely allotted inheritance (expressly forbidden in Deut 2:4–5), Israel exercised restraint and turned aside (וַיֵּט, Qal wayyiqtol of נָטָה H5186—verbally echoing their pledge לֹא נִטֶּה in v. 17) to skirt Edom’s border (cf. Num 21:4; Judg 11:17–18). VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 21."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-20-P3",
+      "is_poetry": false,
+      "analytical": "And they set out from Kadesh, and [the] sons of Israel, all the congregation, came [to] Hor the mountain.",
+      "literary": "From Kadesh they set out, and the entire congregation of the people of Israel arrived at Mount Hor.",
+      "dynamic": "The entire Israelite community set out from Kadesh and arrived at Mount Hor.",
+      "exegetical_note": "WLC opens the fifth and final Masoretic paragraph break in ch. 20 (v. 22), launching Pericope 3 (vv. 22–29). OSHB OVERRIDE: מִקָּדֵשׁ (‘from Kadesh,’ H6946) prints ‘sacred.’ The departure verb וַיִּסְעוּ (נָסַע H5265, ‘pulled up tent-pegs / set out’) leads the whole congregation (locked כָּל־הָעֵדָה H5712) from Kadesh to הֹר הָהָר (‘Mount Hor,’ lit. ‘Hor the mountain,’ H2023 + H2022; Swete LXX εἰς Ὣρ τὸ ὄρος), located on Edom’s border (v. 23; Num 33:37–39; distinct from the northern Mount Hor on Canaan’s boundary in Num 34:7–8). VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 22."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NUM-20-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke [said] to Moses and to Aaron at Hor the mountain, on [the] border of [the] land of Edom, saying:",
+      "literary": "And Yahweh said to Moses and Aaron at Mount Hor, on the border of the land of Edom:",
+      "dynamic": "At Mount Hor, on the border of the land of Edom, Yahweh said to Moses and Aaron:",
+      "exegetical_note": "OSHB OVERRIDE: עַל (‘on / at,’ H5921) prints ‘forasmuch as.’ This marks the final recorded occasion in the Torah on which Yahweh speaks jointly to Moses and Aaron together (Qal wayyiqtol וַיֹּאמֶר, H559; Swete LXX εἶπεν Κύριος), immediately specifying the geographic hinge עַל־גְּבוּל אֶרֶץ־אֱדוֹם (‘on the border of the land of Edom,’ H1366 + H776 + H123). Ninth of 10× H3068 tokens in ch. 20. VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 23."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "NUM-20-P3",
+      "is_poetry": false,
+      "analytical": "“Aaron shall be gathered to his kin [people], for he shall not enter into the land which I have given to [the] sons of Israel, because you [pl.] rebelled against my mouth [command] at [the] waters of Meribah.",
+      "literary": "“Aaron shall be gathered to his people, for he shall not enter the land that I have given to the people of Israel, because you rebelled against my command at the waters of Meribah.",
+      "dynamic": "“Aaron will soon be gathered to his ancestors. He will not enter the land I have given the Israelites, because both of you rebelled against my command at the waters of Meribah.",
+      "exegetical_note": "OSHB OVERRIDE & LEXICAL EXCEPTION: עַל (‘because,’ in עַל אֲשֶׁר, H5921) prints ‘forasmuch as’; by contrast, plural עַמָּיו (עַם H5971, ‘his kin / his people / his ancestors,’ recurring in the abbreviated idiom of v. 26) represents the rare pentateuchal death formula יֵאָסֵף אֶל־עַמָּיו (‘be gathered to his kin/people,’ Niphal of אָסַף H622; Swete LXX Προστεθήτω … πρὸς τὸν λαὸν αὐτοῦ; cf. Gen 25:8, 17; 35:29; 49:29, 33; Num 27:13; 31:2), where kinship nuance is genuine. Devastating verbal irony links 2mp Qal qatal מְרִיתֶם אֶת־פִּי (‘you [pl.] rebelled against my mouth/command,’ מָרָה H4784) directly back to Moses’s outburst הַמֹּרִים (‘you rebels!’) in v. 10 and to מֵי מְרִיבָה (v. 13). Notice Swete LXX alters singular לֹא יָבֹא (‘he shall not enter’) to 2pl οὐ μὴ εἰσέλθητε (‘you [pl.] shall certainly not enter’), assimilating to v. 12 and plural מְרִיתֶם. VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 24."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "NUM-20-P3",
+      "is_poetry": false,
+      "analytical": "Take Aaron and Eleazar his son, and bring them up [to] Hor the mountain,",
+      "literary": "Take Aaron and his son Eleazar, and lead them up Mount Hor.",
+      "dynamic": "Take Aaron and his son Eleazar and lead them up Mount Hor.",
+      "exegetical_note": "Shifting to 2ms imperatives addressed to Moses alone—קַח (לָקַח H3947, ‘take’) and Hiphil וְהַעַל (עָלָה H5927, ‘cause to go up / bring up’)—Yahweh choreographs an orderly, dignified succession for the high priesthood. Swete LXX expands the end of the verse with ἔναντι πάσης τῆς συναγωγῆς (‘before the whole congregation’), harmonizing prospectively with v. 27. VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 25."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "NUM-20-P3",
+      "is_poetry": false,
+      "analytical": "and strip Aaron of his garments, and clothe Eleazar his son with them; and Aaron shall be gathered and die there.”",
+      "literary": "Remove Aaron’s garments and clothe his son Eleazar with them. There Aaron shall be gathered to his people and die.”",
+      "dynamic": "Remove Aaron’s priestly garments and put them on his son Eleazar. Aaron will be gathered to his ancestors and die there.”",
+      "exegetical_note": "Paired double-accusative Hiphil forms—imperative וְהַפְשֵׁט (פָּשַׁט H6584, ‘strip off’; Swete LXX ἔκδυσον) and weqatal וְהִלְבַּשְׁתָּם (לָבַשׁ H3847 + 3mp suffix, ‘clothe with them’; Swete LXX ἔνδυσον)—transfer Aaron’s sacred high-priestly vestments (בְּגָדָיו H899; Swete LXX singular τὴν στολὴν αὐτοῦ, referring to the ornate vestments of Exod 28 and Lev 8:7–9) directly onto Eleazar before Aaron dies, ensuring unbroken priestly mediation for Israel. Abbreviated Niphal יֵאָסֵף וּמֵת שָׁם (‘shall be gathered [to his kin/people, v. 24] and die there’) closes Yahweh’s speech opened at v. 24. VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 26."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "NUM-20-P3",
+      "is_poetry": false,
+      "analytical": "And Moses did just as YHWH had commanded, and they went up to Hor the mountain in [the] eyes [sight] of all the congregation.",
+      "literary": "Moses did as Yahweh had commanded, and they climbed Mount Hor in full view of the entire congregation.",
+      "dynamic": "Moses did just as Yahweh commanded. While the entire community watched, they climbed Mount Hor.",
+      "exegetical_note": "OSHB OVERRIDE: לְעֵינֵי (‘in the eyes/sight of,’ עַיִן I H5869a) prints ‘spring; partridge-spring.’ Quiet obedience formula וַיַּעַשׂ מֹשֶׁה כַּאֲשֶׁר צִוָּה יְהוָה (H6213 + H6680 + H3068) underscores Moses’s complete submission to Yahweh’s hard decree (contrasting poignantly with vv. 10–11). The public ascent of the three men (3mp וַיַּעֲלוּ; Swete LXX alters to singular causative ἀνεβίβασεν αὐτόν ‘he brought him up’) לְעֵינֵי כָּל־הָעֵדָה (‘in the sight of the entire congregation’) publicly legitimizes Eleazar’s succession as high priest. Tenth and final H3068 token in ch. 20. VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 27."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "NUM-20-P3",
+      "is_poetry": false,
+      "analytical": "And Moses stripped Aaron of his garments and clothed Eleazar his son with them; and Aaron died there on [the] top of the mountain, and Moses and Eleazar came down from the mountain.",
+      "literary": "So Moses removed Aaron’s garments and clothed his son Eleazar with them. There, on the summit of the mountain, Aaron died; then Moses and Eleazar descended from the mountain.",
+      "dynamic": "Moses removed Aaron’s priestly garments and put them on his son Eleazar. Aaron died there on top of the mountain, and then Moses and Eleazar came back down.",
+      "exegetical_note": "OSHB OVERRIDE: בְּרֹאשׁ (‘on the top/summit of,’ רֹאשׁ H7218) prints erroneous proper-name gloss ‘Rôsh.’ Exact narrative fulfillment of v. 26 (Hiphil wayyiqtol וַיַּפְשֵׁט … וַיַּלְבֵּשׁ; Swete LXX omits explicit subject Μωυσῆς at the start and renders τὰ ἱμάτια). Numbers 33:38–39 supplies the chronological detail that Aaron died at age 123 on the first day of the fifth month of the fortieth year after the Exodus (cf. Deut 10:6 locating his burial at nearby Moserah). Singular Qal wayyiqtol וַיֵּרֶד (‘and [he] came down,’ יָרַד H3381; Swete LXX κατέβη) precedes the paired survivors ‘Moses and Eleazar’—three went up, and two returned. VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 28."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "NUM-20-P3",
+      "is_poetry": false,
+      "analytical": "And all the congregation saw that Aaron had expired [died], and they wept for Aaron thirty days, all [the] house of Israel.",
+      "literary": "When the entire congregation saw that Aaron was dead, the whole house of Israel wept for him thirty days.",
+      "dynamic": "When the whole community realized that Aaron had died, the entire house of Israel mourned for Aaron for thirty days.",
+      "exegetical_note": "OSHB OVERRIDE: בֵּית (‘house,’ H1004) prints erroneous homograph gloss ‘between.’ Plural Qal wayyiqtol וַיִּרְאוּ (‘and they saw,’ רָאָה H7200; Swete LXX singular εἶδεν) governs collective כָּל־הָעֵדָה: seeing Moses and vested Eleazar descend without Aaron revealed that Israel’s first high priest had breathed his last (גָוַע, H1478, forming a solemn lexical inclusio with גָוַעְנוּ בִּגְוַע in v. 3; Swete LXX euphemistic ἀπελύθη ‘was released / departed’). The formal thirty-day national mourning (וַיִּבְכּוּ אֶת־אַהֲרֹן שְׁלֹשִׁים יוֹם, בָּכָה H1058, by כֹּל בֵּית יִשְׂרָאֵל ‘all the house of Israel’) is matched in the Torah only by the thirty days of weeping for Moses himself in Deut 34:8. VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) is extant through v. 29."
+    }
+  ]
+}

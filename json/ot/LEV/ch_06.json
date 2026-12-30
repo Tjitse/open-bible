@@ -1,0 +1,242 @@
+{
+  "book_code": "LEV",
+  "book_name": "Leviticus",
+  "chapter": 6,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "LEV-06-P1",
+      "title": "Priestly Law of the Burnt Offering and the Perpetual Fire",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "LEV-06-P2",
+      "title": "Priestly Law of the Grain Offering",
+      "start_verse": 7,
+      "end_verse": 11
+    },
+    {
+      "id": "LEV-06-P3",
+      "title": "The High Priest’s Daily Ordination Grain Offering",
+      "start_verse": 12,
+      "end_verse": 16
+    },
+    {
+      "id": "LEV-06-P4",
+      "title": "Priestly Law of the Sin Offering",
+      "start_verse": 17,
+      "end_verse": 23
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LEV-06-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke again to Moses:",
+      "exegetical_note": "MAJOR VERSE-NUMBERING SHIFT & CHAPTER-LEVEL AUDITS FOR LEVITICUS 6: (1) English, Vulgate, and Swete LXX numbering shift ALL 23 verses of MT Leviticus 6 forward by +7 (MT 6:1–23 = Eng/LXX 6:8–30), because they open ch. 6 at MT 5:20; thus MT 6:1 corresponds to Swete LXX 6:8 (Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων), MT 6:1–16 corresponds to LXX 6:8–23, and MT 6:17–23 corresponds to LXX 6:24–30 (truncated past the 23-verse chapter cap of the aligned source dataset). (2) TOTAL DSS LACUNA: ZERO Qumran, Masada, or En-Gedi biblical manuscripts preserve any portion of Leviticus 6. (3) DIVINE-NAME AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 10× across Leviticus 6 (vv. 1, 7, 8, 11, 12, 13, 14, 15, 17, 18); H430 (אֱלֹהִים) occurs 0×; Ketiv/Qere pairs occur 0×; Pentateuchal Qere Perpetuum הִוא occurs 4× (vv. 2, 10, 18, 22); all 23 verses are prose. WLC opens a paragraph break shifting from lay sacrificial instructions (chs. 1–5) to specialized priestly regulations (תּוֹרוֹת, 6:1–7:38) addressed directly to Aaron and his sons. First of 10× H3068 tokens (יְהוָה)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LEV-06-P1",
+      "is_poetry": false,
+      "analytical": "“Command Aaron and his sons, saying, ‘This [is] [the] instruction [law] of the burnt-offering: it—the burnt-offering—[shall remain] upon [the] hearth upon the altar all the night until the morning, and [the] fire of the altar shall be kept-burning in it.",
+      "literary": "“Command Aaron and his sons: ‘This is the law of the burnt offering: the burnt offering shall remain on its hearth on the altar all night until the morning, and the fire of the altar shall be kept burning on it.",
+      "dynamic": "“Give this command to Aaron and his sons: ‘These are the instructions for the burnt offering: the burnt offering must stay on the hearth of the altar all night until morning, and the fire on the altar must be kept burning.",
+      "exegetical_note": "English/LXX 6:9. TWO OSHB OVERRIDES: Both occurrences of עַל (H5921, ‘on / upon’) print ‘forasmuch as.’ Introduces the FIRST occurrence of locked תּוֹרָה (H8451, ‘instruction / law’; 15× in LEV 1–15, framing every major priestly manual across chs. 6–15; Swete LXX 6:9 Οὗτος ὁ νόμος τῆς ὁλοκαυτώσεως). First of 4× Pentateuchal Qere Perpetuum הִוא (#10, consonantal הוא pointed הִוא, 3fs) in Leviticus 6, emphasizing הִוא הָעֹלָה (‘it—the burnt offering itself—[shall stay]’). Features the absolute OT hapax legomenon מוֹקְדָה (H4169, ‘hearth / burning-place’ from יָקַד ‘burn,’ pointed as feminine absolute or masculine מוֹקֵד with 3fs suffix ‘its hearth’—reflected in Swete LXX 6:9 ἐπὶ τῆς καύσεως αὐτῆς ‘on its burning-place’; Masoretic scribal tradition marks the initial letter as a miniature mem in several codices). Hophal תּוּקַד (יָקַד H3344, ‘be kept kindled/burning’) establishes the perpetual evening-to-morning altar flame for the daily evening burnt offering (Exod 29:38–42); Swete LXX 6:9 adds οὐ σβεσθήσεται (‘it shall not be quenched,’ anticipating vv. 5–6)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LEV-06-P1",
+      "is_poetry": false,
+      "analytical": "And the priest shall put-on his linen garment, and linen undergarments he shall put-on over his flesh; and he shall lift-up [remove] the fat-ashes into which the fire has consumed the burnt-offering upon the altar, and he shall place it beside the altar.",
+      "literary": "The priest shall put on his linen garment and put linen undergarments over his body, and he shall take up the ashes left where the fire has consumed the burnt offering on the altar and place them beside the altar.",
+      "dynamic": "The priest must put on his linen tunic and wear linen undergarments next to his body. Then he must remove the ashes of the burnt offering that the fire has consumed on the altar and place them beside the altar.",
+      "exegetical_note": "English/LXX 6:10. TWO OSHB OVERRIDES: Both tokens of עַל (H5921, ‘over / on’) print ‘forasmuch as.’ Prescribes the consecrated priestly white-linen attire required when tending the altar: מִדּוֹ בַד (מַד H4055 ‘fitted garment / tunic’ + בַּד H906 ‘white linen’; Swete LXX 6:10 χιτῶνα λινοῦν) and dual מִכְנְסֵי־בַד (מִכְנָס H4370 ‘linen undergarments / trousers,’ Exod 28:42; Swete LXX περισκελὲς λινοῦν) worn עַל־בְּשָׂרוֹ (‘over his flesh/body’) for reverence and modesty while ascending the altar ramp (Exod 20:26). Hiphil וְהֵרִים (רוּם H7311, ‘lift up / remove’) takes up הַדֶּשֶׁן (דֶּשֶׁן H1880, ‘fat-saturated ashes’; Swete LXX τὴν κατακάρπωσιν ‘the burnt remains’) left where the fire consumed (תֹּאכַל, lit. ‘eats’) the nocturnal burnt offering and sets it אֵצֶל הַמִּזְבֵּחַ (‘beside the altar’ on its east side, cf. 1:16)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LEV-06-P1",
+      "is_poetry": false,
+      "analytical": "And he shall take-off his garments and put-on other garments, and he shall bring-out the fat-ashes to outside the camp to a clean place.",
+      "literary": "Then he shall take off his garments and put on other garments, and carry the ashes outside the camp to a clean place.",
+      "dynamic": "After that, he must take off those garments, put on other clothing, and carry the ashes outside the camp to a ceremonially clean place.",
+      "exegetical_note": "English/LXX 6:11. Changing out of sanctuary linen vestments (וּפָשַׁט אֶת־בְּגָדָיו וְלָבַשׁ בְּגָדִים אֲחֵרִים; Swete LXX 6:11 ἐκδύσεται τὴν στολὴν αὐτοῦ καὶ ἐνδύσεται στολὴν ἄλλην) before stepping outside the courtyard prevents conveying intense altar holiness into the ordinary camp (cf. Ezek 44:19). Conversely, because the fat-ashes (הַדֶּשֶׁן) retain residual sacrificial sanctity, they cannot be dumped as common refuse but must be deposited אֶל־מִחוּץ לַמַּחֲנֶה אֶל־מָקוֹם טָהוֹר (‘outside the camp to a clean place,’ matching the ash-deposit site of 4:12)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LEV-06-P1",
+      "is_poetry": false,
+      "analytical": "And the fire upon the altar shall be kept-burning in it; it shall not go-out. And the priest shall burn [kindle] wood upon it morning by morning, and he shall arrange the burnt-offering upon it, and he shall turn into smoke upon it [the] fat-pieces of the peace-offerings.",
+      "literary": "The fire on the altar shall be kept burning on it; it shall not go out. The priest shall burn wood on it morning by morning, and he shall arrange the burnt offering on it and offer up in smoke on it the fat of the peace offerings.",
+      "dynamic": "The fire on the altar must be kept burning and never be allowed to go out. Every morning the priest must add firewood to it, arrange the burnt offering on top of it, and burn the fat portions of the fellowship offerings on it.",
+      "exegetical_note": "English/LXX 6:12. SIX CRITICAL OSHB OVERRIDES: (1) Piel weqatal וּבִעֵר (בָּעַר H1197a, ‘burn / kindle [wood]’; Swete LXX 6:12 καύσει) prints the unrelated homograph H1197b gloss ‘be brutish; be stupid; dull-hearted’; (2) וְהִקְטִיר (קָטַר H6999, ‘turn into sacrificial smoke’) prints ‘incense’; and (3) all four occurrences of עַל / עָלֶיהָ (H5921, ‘on / upon it’) print ‘forasmuch as.’ Distributive reduplication בַּבֹּקֶר בַּבֹּקֶר (‘morning by morning’ / ‘every morning’; Swete LXX simplifies to τὸ πρωί) mandates replenishing the perpetual fire daily (Exod 29:38–39) before arranging the morning burnt offering (עֹלָה) and burning plural חֶלְבֵי הַשְּׁלָמִים (‘the fat portions of the peace/fellowship offerings,’ locked שֶׁלֶם H8002; Swete LXX τὸ στέαρ τοῦ σωτηρίου). Note feminine suffixes עָלֶיהָ refer back to feminine הָאֵשׁ (‘the fire’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LEV-06-P1",
+      "is_poetry": false,
+      "analytical": "A continual fire shall be kept-burning upon the altar; it shall not go-out.",
+      "literary": "Fire shall continually be kept burning on the altar; it shall not go out.",
+      "dynamic": "The fire must be kept burning continually on the altar; it must never go out.",
+      "exegetical_note": "English/LXX 6:13. OSHB OVERRIDE: עַל (H5921, ‘on / upon’) prints ‘forasmuch as.’ Climactic third repetition of Hophal תּוּקַד (vv. 2, 5, 6) paired with adverbial תָּמִיד (H8548, ‘continually / perpetually’; Swete LXX 6:13 διὰ παντός) and solemn negative לֹא תִכְבֶה (כָּבָה H3518, ‘it shall not be quenched / go out,’ here written without dagesh in bet vs. תִכְבֶּה in v. 5). The unbroken flame—soon ignited supernaturally from Yahweh’s own presence in 9:24—parallels the continual lampstand (Exod 27:20) and continual incense (Exod 30:8) as a living emblem of Yahweh’s unceasing presence and unbroken covenant worship."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LEV-06-P2",
+      "is_poetry": false,
+      "analytical": "And this [is] [the] instruction [law] of the grain-offering: [the] sons of Aaron shall bring it near before [the face of] YHWH, in front of the altar.",
+      "literary": "And this is the law of the grain offering: the sons of Aaron shall offer it before Yahweh, in front of the altar.",
+      "dynamic": "And these are the instructions for the grain offering: Aaron’s sons must present it before Yahweh in front of the altar.",
+      "exegetical_note": "English/LXX 6:14. WLC opens a paragraph break introducing the second priestly manual (תּוֹרַת הַמִּנְחָה, locked מִנְחָה H4503, ‘grain offering,’ vv. 7–11), continuing Moses’s charge to Aaron and his sons from v. 2. Notable Hebrew legal syntax: standalone Hiphil infinitive absolute הַקְרֵב (קָרַב H7126, ‘present / bring near’) serves with imperatival/prescriptive force alongside explicit plural subject בְּנֵי־אַהֲרֹן (comparable to Exod 20:8 זָכוֹר; Swete LXX 6:14 smoothes into a finite relative clause ἣν προσάξουσιν αὐτὴν οἱ υἱοὶ Ἀαρών ‘which the sons of Aaron shall bring’). Locative אֶל־פְּנֵי הַמִּזְבֵּחַ (‘in front of the altar’; Swete LXX ἀπέναντι τοῦ θυσιαστηρίου) indicates the south/west approach facing the Tent entrance. Second of 10× H3068 tokens (לִפְנֵי יְהוָה)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LEV-06-P2",
+      "is_poetry": false,
+      "analytical": "And he shall lift-up from it with his closed-hand [handful]—from [the] fine-flour of the grain-offering and from its oil, and all the frankincense that [is] upon the grain-offering—and he shall turn [it] into smoke [upon] the altar, a soothing aroma, its memorial-portion to YHWH.",
+      "literary": "And one shall take from it a handful of the fine flour of the grain offering and its oil, with all the frankincense that is on the grain offering, and offer it up in smoke on the altar as a pleasing aroma, its memorial portion to Yahweh.",
+      "dynamic": "The priest must take a handful of the fine flour and olive oil from the grain offering, together with all the frankincense that is on it, and burn it on the altar as its memorial portion, a pleasing aroma to Yahweh.",
+      "exegetical_note": "English/LXX 6:15. CRITICAL MORPHOLOGICAL MIS-TAG & TWO OSHB OVERRIDES: (1) מִמֶּנּוּ (#2, H4480) is mis-tagged HR/Sp1cp (‘from us’) in OSHB when it is strictly 3ms (‘from it,’ referring ad sensum to the offering קָרְבָּן despite feminine מִנְחָה, confirmed directly by Swete LXX 6:15 ἀπ᾽ αὐτοῦ); (2) עַל (H5921, ‘on / upon’) prints ‘forasmuch as’; and (3) וְהִקְטִיר (קָטַר H6999, ‘turn into sacrificial smoke’) prints ‘incense.’ Echoes 2:2, 9 while adding the spatial accusative הַמִּזְבֵּחַ (‘[on] the altar,’ without preposition or directional ending; Swete LXX supplies ἐπὶ τὸ θυσιαστήριον κάρπωμα ‘on the altar as an offering’). Preserves locked רֵיחַ נִיחֹחַ (‘soothing aroma’ / ‘pleasing aroma,’ H7381 + H5207) and אַזְכָּרָתָהּ (‘its memorial portion,’ H234). Third of 10× H3068 tokens (לַיהוָה)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LEV-06-P2",
+      "is_poetry": false,
+      "analytical": "And the remainder from it Aaron and his sons shall eat; unleavened-bread it shall be eaten in a holy place—in [the] courtyard of [the] tent of meeting they shall eat it.",
+      "literary": "And the rest of it Aaron and his sons shall eat. It shall be eaten unleavened in a holy place; in the courtyard of the tent of meeting they shall eat it.",
+      "dynamic": "Aaron and his sons must eat the rest of it, baked without yeast, in a holy place; they must eat it in the courtyard of the tent of meeting.",
+      "exegetical_note": "English/LXX 6:16. OSHB OVERRIDE: בַּחֲצַר (חָצֵר H2691a, ‘courtyard’) prints erroneous homograph H2691b gloss ‘settled abode; settlement; village.’ Feminine Niphal participle הַנּוֹתֶרֶת (יָתַר H3498, ‘the remainder’; Swete LXX 6:16 τὸ δὲ καταλειφθέν) grants the unburned grain offering to Aaron and his sons under two strict cultic conditions: it must be eaten מַצּוֹת (locked ‘unleavened / unleavened bread,’ H4682, plural adverbial accusative paired with feminine singular Niphal תֵּאָכֵל) and consumed exclusively בְּמָקוֹם קָדֹשׁ (‘in a holy place’), defined explicitly in apposition as בַּחֲצַר אֹהֶל־מוֹעֵד (locked ‘courtyard of the tent of meeting’; Swete LXX ἐν αὐλῇ τῆς σκηνῆς τοῦ μαρτυρίου)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LEV-06-P2",
+      "is_poetry": false,
+      "analytical": "It shall not be baked [with] leaven; [as] their portion I have given it from my food-offerings; most holy [holiness of holies] it [is], like the sin-offering and like the guilt-offering.",
+      "literary": "It shall not be baked with leaven. I have given it as their portion of my food offerings; it is most holy, like the sin offering and like the guilt offering.",
+      "dynamic": "It must not be baked with yeast. I have given it to them as their share of my food offerings; it is most holy, just like the purification offering and the reparation offering.",
+      "exegetical_note": "English/LXX 6:17. TWO CRITICAL OSHB OVERRIDES & CHARTER LOCK: (1) חֶלְקָם (חֵלֶק H2506a, ‘their portion / share’) prints erroneous homograph H2506b gloss ‘smoothness; seductiveness’; and (2) מֵאִשָּׁי (locked אִשֶּׁה H801 + 1cs suffix, ‘from my food offerings’) prints ‘an offering made by fire.’ Remarkably, Yahweh speaks directly in the first person (נָתַתִּי ... מֵאִשָּׁי ‘I have given ... from my food offerings’) right inside Moses’s relayed instruction to Aaron (contrast Swete LXX 6:17, which retains 1sg ἔδωκα ‘I have given’ yet shifts מֵאִשָּׁי to 3rd person ἀπὸ τῶν καρπωμάτων Κυρίου ‘from the offerings of the Lord’). Second of 4× Pentateuchal Qere Perpetuum הִוא (#10, consonantal הוא pointed הִוא, 3fs) in Leviticus 6. Superlative קֹדֶשׁ קָדָשִׁים (‘most holy,’ lit. ‘holiness of holies’) ranks the priestly grain portion alongside both חַטָּאת (‘sin/purification offering’) and אָשָׁם (‘guilt/reparation offering’; cf. 2:3, 10; 7:1, 6)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LEV-06-P2",
+      "is_poetry": false,
+      "analytical": "Every male among [the] sons of Aaron shall eat it—a perpetual statute [ordinance] for your generations from [the] food-offerings of YHWH; everything that touches them shall become-holy.’”",
+      "literary": "Every male among the sons of Aaron may eat of it, as a perpetual due throughout your generations from the food offerings of Yahweh. Whatever touches them shall become holy.’”",
+      "dynamic": "Every male descendant of Aaron may eat it. This is a permanent share for your generations from the food offerings presented to Yahweh. Anything that touches these offerings will become holy.’”",
+      "exegetical_note": "English/LXX 6:18. OSHB OVERRIDE & CHARTER LOCK: מֵאִשֵּׁי (locked אִשֶּׁה H801, ‘from the food offerings’) prints ‘an offering made by fire.’ Restricts eating of most-holy grain portions strictly to consecrated males of Aaron’s line (כָּל־זָכָר בִּבְנֵי אַהֲרֹן; Swete LXX 6:18 levels to πᾶν ἀρσενικὸν τῶν ἱερέων ‘every male of the priests’), contrasting with lesser-holy peace-offering portions shared with wives and daughters in 10:14. Notice direct 2mp address לְדֹרֹתֵיכֶם (‘throughout your generations’). Closing holiness-contagion clause כֹּל אֲשֶׁר־יִגַּע בָּהֶם יִקְדָּשׁ (Qal קָדַשׁ H6942, ‘become holy’; masculine plural בָּהֶם referring back to אִשֵּׁי יְהוָה, echoing Exod 29:37; 30:29 and Lev 6:20) warns that contact transfers sacral status—whether to vessels requiring decontamination/destruction (v. 21) or to unauthorized persons (Swete LXX specifies personally πᾶς ὃς ἐὰν ἅψηται αὐτῶν ἁγιασθήσεται ‘everyone who touches them shall be made holy’; cf. Hag 2:12). Fourth of 10× H3068 tokens (יְהוָה). Closes the speech opened at 6:2."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LEV-06-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke further to Moses:",
+      "exegetical_note": "English/LXX 6:19. WLC opens a paragraph break introducing the specialized perpetual grain offering of the anointed high priest (vv. 12–16, known in later Jewish tradition as the minchat chavitin). Standard 5-token divine speech-intro formula (Swete LXX 6:19 Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων). Fifth of 10× H3068 tokens (יְהוָה)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LEV-06-P3",
+      "is_poetry": false,
+      "analytical": "“This [is] [the] offering of Aaron and his sons that they shall bring-near to YHWH on [the] day of anointing him: a tenth of the ephah of fine-flour [as] a continual grain-offering, half of it in the morning and half of it in the evening.",
+      "literary": "“This is the offering that Aaron and his sons shall offer to Yahweh on the day when he is anointed: a tenth of an ephah of fine flour as a regular grain offering, half of it in the morning and half in the evening.",
+      "dynamic": "“This is the offering that Aaron and his sons must present to Yahweh on the day he is anointed: a tenth of an ephah of fine flour as a regular daily grain offering, half of it in the morning and half in the evening.",
+      "exegetical_note": "English/LXX 6:20. Niphal infinitive construct בְּיוֹם הִמָּשַׁח אֹתוֹ (מָשַׁח H4886, ‘be anointed’ + accusative marker אֹתוֹ, classic passive-with-accusative syntax ‘on the day of his being anointed’; Swete LXX 6:20 converts to active 2sg ἐν τῇ ἡμέρᾳ ᾗ ἂν χρίσῃς αὐτόν ‘on the day when you anoint him’) focuses with singular אֹתוֹ specifically on the anointed high priest (explicitly confirmed in v. 15) while implicating his priestly line (אַהֲרֹן וּבָנָיו) in its ongoing perpetual service. One-tenth of an ephah (~2.2 liters) of fine flour is split daily—half (מַחֲצִיתָהּ H4276) in the morning and half in the evening—as a מִנְחָה תָּמִיד (‘continual / regular grain offering,’ H8548; Swete LXX θυσίαν διὰ παντός), accompanying the daily morning and evening burnt offerings (Exod 29:38–42). Sixth of 10× H3068 tokens (לַיהוָה)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LEV-06-P3",
+      "is_poetry": false,
+      "analytical": "Upon a griddle with oil it shall be prepared [made]; well-mixed [scalded] you shall bring it; baked-pieces [of] a grain-offering of morsels you shall bring-near [as] a soothing aroma to YHWH.",
+      "literary": "It shall be prepared with oil on a griddle. You shall bring it well mixed, and present baked portions of a crumbled grain offering as a pleasing aroma to Yahweh.",
+      "dynamic": "It must be prepared with olive oil on a griddle. Bring it well mixed, and present the baked grain offering broken into pieces as a pleasing aroma to Yahweh.",
+      "exegetical_note": "English/LXX 6:21. OSHB OVERRIDE: עַל (H5921, ‘on / upon’) prints ‘forasmuch as.’ Pairs two exceptionally rare culinary terms: (1) Hophal participle מֻרְבֶּכֶת (רָבַךְ H7246, occurring only 3× OT: here, 7:12, and 1 Chr 23:29; Swete LXX 6:21 πεφυραμένην), denoting flour thoroughly stirred or scalded with boiling water and oil on a flat griddle (מַחֲבַת H4227, cf. 2:5); and (2) the ABSOLUTE OT HAPAX LEGOMENON תֻּפִינֵי (H8601, construct plural), whose exact etymology is uncertain—either derived from אָפָה (‘bake’ → ‘baked pieces’) or cognate with Arabic taffana (‘crumbled / folded cakes’; Swete LXX 6:21 reads ἑλικτά ‘rolled/folded cakes’). Paired with מִנְחַת פִּתִּים (‘a grain offering of broken pieces/morsels,’ פַּת H6595, cf. 2:6). Notice MT’s vivid shift to 2ms direct address (תְּבִיאֶנָּה ... תַּקְרִיב ‘you shall bring it ... you shall present’; Swete LXX levels to 3sg οἴσει ‘he shall bring’). Locked רֵיחַ־נִיחֹחַ (‘soothing aroma’ / ‘pleasing aroma’). Seventh of 10× H3068 tokens (לַיהוָה)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LEV-06-P3",
+      "is_poetry": false,
+      "analytical": "And the anointed priest in his place from among his sons shall prepare [make] it—a perpetual statute [ordinance] to YHWH; wholly it shall be turned into smoke.",
+      "literary": "The priest from among Aaron’s sons who is anointed to succeed him shall offer it. As a perpetual statute to Yahweh, the whole of it shall be offered up in smoke.",
+      "dynamic": "The priest from among Aaron’s sons who is anointed to succeed him must prepare it. As a permanent statute for Yahweh, it must be burned completely on the altar.",
+      "exegetical_note": "English/LXX 6:22. OSHB OVERRIDE & CANONICAL LANDMARK: Hophal תָּקְטָר (קָטַר H6999, ‘be turned into sacrificial smoke’) prints ‘incense.’ Marks the FOURTH AND FINAL occurrence of מָשִׁיחַ (H4899, ‘anointed one / Messiah’) in the entire Pentateuch—all four appearing exclusively in Leviticus for the high priest (4:3, 5, 16; 6:15), rendered verbatim in Swete LXX 6:22 as ὁ ἱερεὺς ὁ χριστός (‘the anointed priest’). Prepositional phrase תַּחְתָּיו מִבָּנָיו (‘in his place from among his sons’) establishes dynastic high-priestly succession (cf. Exod 29:29–30; Num 20:26–28). Predicate adjective כָּלִיל (H3632, ‘wholly / entirely,’ cf. Deut 33:10; 1 Sam 7:9) paired with passive תָּקְטָר specifies that unlike lay grain offerings (vv. 8–9), not a crumb is held back for food—all of it ascends in smoke on the altar. Note Swete LXX 6:22 omits לַיהוָה (‘to Yahweh’) and reads νόμος αἰώνιος, ἅπαν ἐπιτελεσθήσεται (‘an eternal law, all of it shall be completed’). Eighth of 10× H3068 tokens (לַיהוָה)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LEV-06-P3",
+      "is_poetry": false,
+      "analytical": "And every grain-offering of a priest shall be a whole-offering [wholly burned]; it shall not be eaten.”",
+      "literary": "Every grain offering of a priest shall be wholly burned; it shall not be eaten.”",
+      "dynamic": "Every grain offering brought by a priest must be completely burned; none of it may be eaten.”",
+      "exegetical_note": "English/LXX 6:23. Broadens the rule of v. 15 into a universal priestly principle: כָּל־מִנְחַת כֹּהֵן (‘every grain offering of a priest,’ whether the high priest’s daily offering or any priest’s voluntary grain tribute) must be כָּלִיל (‘wholly burned’; Swete LXX 6:23 ὁλόκαυτος ἔσται ‘shall be wholly burnt’) and never eaten (לֹא תֵאָכֵל)—guarding sacrificial worship against self-dealing by prohibiting a priest from benefiting materially from his own offering (parallel to the bull for the anointed priest in 4:12 and 6:23). Closes Yahweh’s speech opened at 6:12–13."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LEV-06-P4",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke once more to Moses:",
+      "exegetical_note": "English/LXX 6:24. WLC opens a paragraph break introducing the priestly instruction for handling and consuming the sin/purification offering (vv. 17–23). Note that MT 6:17–23 corresponds to English and Swete LXX 6:24–30 (which stands beyond the 23-verse chapter cap of the aligned source dataset for ch. 6, and is therefore noted by reference correspondence rather than cited verbatim from shifted rows). Standard 5-token divine speech-intro formula. Ninth of 10× H3068 tokens (יְהוָה)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LEV-06-P4",
+      "is_poetry": false,
+      "analytical": "“Speak to Aaron and to his sons, saying, ‘This [is] [the] instruction [law] of the sin-offering [purification-offering]: in [the] place where the burnt-offering is slaughtered, the sin-offering shall be slaughtered before [the face of] YHWH; most holy [holiness of holies] it [is].",
+      "literary": "“Speak to Aaron and to his sons: ‘This is the law of the sin offering: the sin offering shall be slaughtered before Yahweh in the place where the burnt offering is slaughtered; it is most holy.",
+      "dynamic": "“Speak to Aaron and his sons and tell them, ‘These are the instructions for the purification offering: the purification offering must be slaughtered before Yahweh in the same place where the burnt offering is slaughtered; it is most holy.",
+      "exegetical_note": "English/LXX 6:25. Introduces תּוֹרַת הַחַטָּאת (‘the law of the sin/purification offering,’ locked H2403)—encompassing both the inadvertent sin offerings of chs. 4–5 and the ritual purification offerings of chs. 12, 14, and 15 (hence rendered ‘purification offering’ in ODV and ‘sin offering’ in OLV, matching the Pentateuch glossary). Niphal תִּשָּׁחֵט (שָׁחַט H7819, ‘be slaughtered’) repeated symmetrically binds the slaughter station of the חַטָּאת to the burnt-offering site on the north side of the bronze altar (1:11; 4:24, 29, 33). Third of 4× Pentateuchal Qere Perpetuum הִוא (#20, consonantal הוא pointed הִוא, 3fs) in Leviticus 6, declaring the חַטָּאת superlatively קֹדֶשׁ קָדָשִׁים (‘most holy’). Tenth and final H3068 token in ch. 6 (לִפְנֵי יְהוָה)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LEV-06-P4",
+      "is_poetry": false,
+      "analytical": "The priest who offers-it-as-a-sin-offering [purges with it] shall eat it; in a holy place it shall be eaten, in [the] courtyard of [the] tent of meeting.",
+      "literary": "The priest who offers it as a sin offering shall eat it. In a holy place it shall be eaten, in the courtyard of the tent of meeting.",
+      "dynamic": "The priest who presents the purification offering must eat it. It must be eaten in a holy place, within the courtyard of the tent of meeting.",
+      "exegetical_note": "English/LXX 6:26. TWO CRITICAL OSHB OVERRIDES: (1) Piel active participle הַמְחַטֵּא (חָטָא H2398) prints the Qal gloss ‘miss; go wrong; sin,’ whereas Piel חִטֵּא is strictly privative/cultic—‘purge of sin / decontaminate / offer as a sin-or-purification offering’ (cf. 8:15; 9:15; 14:49, 52); and (2) בַּחֲצַר (חָצֵר H2691a, ‘courtyard’) prints erroneous homograph H2691b gloss ‘settled abode; settlement; village.’ Assigns the sacrificial flesh (of outer-altar sin offerings, see v. 23) to the officiating priest—an act Moses later explains in 10:17 as bearing the community’s guilt to complete atonement—restricted strictly to the sacred precinct בַּחֲצַר אֹהֶל מוֹעֵד (locked ‘courtyard of the tent of meeting’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LEV-06-P4",
+      "is_poetry": false,
+      "analytical": "Everything that touches its flesh shall become-holy; and if any of its blood spatters upon a garment, that upon which it spatters you shall wash [launder] in a holy place.",
+      "literary": "Whatever touches its flesh shall become holy; and if any of its blood spatters onto a garment, you shall wash the stained part in a holy place.",
+      "dynamic": "Anything that touches its meat will become holy, and if any of its blood spatters on a garment, you must wash the stained garment in a holy place.",
+      "exegetical_note": "English/LXX 6:27. FIVE CRITICAL OSHB OVERRIDES: (1) Both tokens of rare Qal יִזֶּה (נָזָה H5137, ‘spatter / splash accidentally,’ contrasting sharply with deliberate Hiphil ‘sprinkle’ in 5:9!) print ‘spring; leap’; (2) both tokens of עַל / עָלֶיהָ (H5921, ‘on / upon’) print ‘forasmuch as’; and (3) Piel 2ms תְּכַבֵּס (כָּבַס H3526, ‘wash / launder [cloth],’ distinct from bodily bathing רָחַץ H7364) prints ‘highway of fuller’s.’ Mirrors the contagious-holiness principle of v. 11 (כֹּל אֲשֶׁר־יִגַּע בִּבְשָׂרָהּ יִקְדָּשׁ): because the purification blood is intensely consecrated, any accidental spatter onto clothing must be laundered inside the holy courtyard so consecrated blood is never carried into common space. Note feminine suffix עָלֶיהָ (‘upon it’) refers to the stained spot/garment despite masculine הַבֶּגֶד."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LEV-06-P4",
+      "is_poetry": false,
+      "analytical": "And an earthenware vessel in which it is boiled shall be broken; but if in a bronze vessel it was boiled, then it shall be scoured and rinsed with water.",
+      "literary": "An earthenware vessel in which it is boiled shall be shattered; but if it was boiled in a bronze vessel, it shall be scoured and rinsed with water.",
+      "dynamic": "Any clay pot in which the meat is boiled must be broken; but if it was boiled in a bronze pot, the pot must be scoured and rinsed with water.",
+      "exegetical_note": "English/LXX 6:28. Illustrates ancient material science applied to contagious holiness: unglazed porous pottery (כְּלִי־חֶרֶשׂ, H3627 + H2789 ‘earthenware/clay vessel’) permanently absorbs broth from the most-holy meat boiled (Pual בָּשַׁל H1310) inside it and therefore must be shattered (Niphal יִשָּׁבֵר, שָׁבַר H7665) so consecrated residue can never be profaned in ordinary cooking (cf. 11:33; 15:12). Non-porous metal (כְּלִי נְחֹשֶׁת, H5178 ‘bronze/copper vessel’), however, can be decontaminated via two precise Pual verbs: וּמֹרַק (מָרַק H4838, ‘be scoured / scrubbed,’ its SOLE occurrence in the entire Pentateuch!) and וְשֻׁטַּף (שָׁטַף H7857, ‘be rinsed’ with water—first of 3× in LEV 1–15 alongside 15:11–12, distinct from laundering כָּבַס and bathing רָחַץ)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LEV-06-P4",
+      "is_poetry": false,
+      "analytical": "Every male among the priests may eat it; most holy [holiness of holies] it [is].",
+      "literary": "Every male among the priests may eat of it; it is most holy.",
+      "dynamic": "Every male among the priests may eat it, because it is most holy.",
+      "exegetical_note": "English/LXX 6:29. Clarifies v. 19: while the officiating priest has primary responsibility for consuming the purification offering, every consecrated male of the priestly line (כָּל־זָכָר בַּכֹּהֲנִים, paralleling v. 11) is authorized to share the sacred meal inside the courtyard. Features the fourth and final Pentateuchal Qere Perpetuum הִוא (#8, consonantal הוא pointed הִוא, 3fs) in Leviticus 6."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LEV-06-P4",
+      "is_poetry": false,
+      "analytical": "Yet no sin-offering from whose blood [any] is brought into [the] tent of meeting to make-atonement in the Holy-Place shall be eaten; with fire it shall be burned-up.’”",
+      "literary": "But no sin offering shall be eaten from which any blood is brought into the tent of meeting to make atonement in the Holy Place; it shall be burned up with fire.’”",
+      "dynamic": "However, no purification offering whose blood is brought inside the tent of meeting to make atonement in the Holy Place may be eaten; it must be completely burned up with fire.’”",
+      "exegetical_note": "English/LXX 6:30. Crucial ritual boundary line establishing the exact distinction that later triggers the crisis of Lev 10:16–18 (and underlies Heb 13:11): whenever purification blood is carried inside the tent of meeting (אֶל־אֹהֶל מוֹעֵד) to purge the Holy Place (בַּקֹּדֶשׁ—as with the high priest’s and congregation’s bulls in 4:3–21 and the Day of Atonement sacrifices in 16:27), the carcass must NEVER be eaten by the priests (לֹא תֵאָכֵל) but must be incinerated completely outside the camp—using Niphal תִּשָּׂרֵף (שָׂרַף H8313, ‘burn up / incinerate,’ strictly distinguished from altar smoke-offering קָטַר H6999). Closes Moses’s relayed instruction opened at 6:18."
+    }
+  ]
+}

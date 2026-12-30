@@ -1,0 +1,266 @@
+{
+  "book_code": "1SA",
+  "book_name": "1 Samuel",
+  "chapter": 9,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1SA-09-P1",
+      "title": "Saul Seeks His Father’s Lost Donkeys",
+      "start_verse": 1,
+      "end_verse": 14
+    },
+    {
+      "id": "1SA-09-P2",
+      "title": "Samuel Honors Saul at the High-Place Banquet",
+      "start_verse": 15,
+      "end_verse": 27
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1SA-09-P1",
+      "is_poetry": false,
+      "analytical": "And there was a man from Benjamin, and his name [was] Kish, son of Abiel, son of Zeror, son of Becorath, son of Aphiah, son of a Benjaminite man, a mighty-man of strength [wealth / standing].",
+      "literary": "A man from Benjamin named Kish—son of Abiel, son of Zeror, son of Becorath, son of Aphiah, himself a Benjaminite—was a man of wealth and standing.",
+      "dynamic": "There was a wealthy and influential Benjaminite man named Kish, the son of Abiel, grandson of Zeror, and descendant of Becorath and Aphiah of Benjamin.",
+      "exegetical_note": "First WLC paragraph start of ch. 9 (vv. 1, 15, 21, 22). CHAPTER 9 AUDIT & VERIFIED QUMRAN BOUNDS: 27 prose verses (0 poetic verses), 494 WLC tokens, strictly 2× H3068 (יְהוָה: vv. 15, 17; 0× H3069, 0× H136), 6× H430 (אֱלֹהִים: vv. 6, 7, 8, 9, 10, 27), 2 Ketiv/Qere verses (vv. 1, 26), 3 OSHB Sp2fs pausal-2ms mis-tags (vv. 19, 23 [2×]), and 27/27 Swete LXX (Codex Vaticanus [B]) aligned. Confirmed Qumran 4QSamᵃ (4Q51, DJD XVII) attestation in ch. 9 is strictly bounded to vv. 6–8, 10–12, and 16–24 ONLY (zero extant Qumran fragments for vv. 1–5, 9, 13–15, 25–27). KETIV/QERE (1 Sam 9:1): Consonantal Ketiv reads ימין (yāmîn, ‘Jeminite / Benjamin’), whereas Masoretic Qere reads מִבִּנְיָמִין (mibbinyāmîn, ‘from Benjamin,’ supported by Swete LXX [B] ἐξ υἱῶν Βενιαμείν). Primary tiers strictly follow Qere. Uses locked historical-glossary pair גִּבּוֹר (H1368) + חַיִל (H2428, ‘man of standing / wealth,’ compare Ruth 2:1; Swete LXX [B] ἀνὴρ δυνατός). Minor Swete LXX (B) proper-name spellings: Ἀρὲδ (MT Zeror), Βαχεὶ (MT Becorath), Ἀφὲκ (MT Aphiah)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1SA-09-P1",
+      "is_poetry": false,
+      "analytical": "And to him there was a son, and his name [was] Saul, a choice-young-man and good; and there [was] not a man from [the] sons of Israel good [more handsome] than he—from his shoulder and upward [he was] taller than all the people.",
+      "literary": "He had a son named Saul, young and striking in appearance; no one among the sons of Israel was finer-looking than he, rising above all the people from his shoulders upward.",
+      "dynamic": "He had a son named Saul, a handsome young man in his prime. No one in Israel was better looking than he was, and he stood a head taller than anyone else among the people.",
+      "exegetical_note": "Introduces שָׁאוּל (Saul, H7586, literally ‘asked’—resonating with Hannah’s dedication of Samuel in 1:27–28 and Israel’s asking for a king in 8:10; 12:13!). Pairs בָּחוּר (H970, ‘young man in his prime / choice man’) with locked טוֹב (H2896, ‘good / handsome’—physical excellence, foreshadowing Yahweh’s later corrective in 16:7). CRITICAL OSHB MORPHOLOGY NOTE: מִמֶּנּוּ (H4480) is homographic between 3ms (‘than he’) and 1cp (‘than us’); OSHB tags HR/Sp1cp, yet context and Swete LXX (B) ὑπὲρ αὐτόν confirm 3ms comparative ‘than he.’ Swete LXX (B) renders MT מִכָּל־הָעָם (‘than all the people,’ overriding automated gloss ‘kinsman’ on עַם H5971) as ὑπὲρ πᾶσαν τὴν γῆν (‘taller than all the land’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1SA-09-P1",
+      "is_poetry": false,
+      "analytical": "Now the female-donkeys belonging-to Kish, father of Saul, went-astray [were-lost]; so Kish said to Saul his son, “Take, please, with you one of the young-men [attendants], and arise, go, seek the female-donkeys.”",
+      "literary": "Now the donkeys of Kish, Saul’s father, had wandered off. So Kish said to his son Saul, “Take one of the attendants with you, set out, and search for the donkeys.”",
+      "dynamic": "One day some donkeys belonging to Saul’s father, Kish, wandered off. Kish told his son Saul, “Take one of the servants with you and go search for the donkeys.”",
+      "exegetical_note": "Specifies הָאֲתֹנוֹת (אָתוֹן H860, ‘female donkeys / jennies,’ prized breeding and riding animals; Swete LXX [B] αἱ ὄνοι). Notice the brisk chain of three Qal/Piel 2ms imperatives—קוּם לֵךְ בַּקֵּשׁ (‘arise, go, seek,’ overriding automated OSHB gloss ‘Leb Qamay’ on קוּם H6965), whereas Swete LXX (B) switches to plural imperatives (ἀνάστητε καὶ πορεύθητε καὶ ζητήσατε) addressing both Saul and the attendant (נַעַר H5288)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1SA-09-P1",
+      "is_poetry": false,
+      "analytical": "And he passed-through [the] hill-country of Ephraim, and he passed-through [the] land of Shalishah, and they did not find [them]; and they passed-through [the] land of Shaalim, and there [were] none; and he passed-through [the] land of Benjamin [lit. a Benjaminite], and they did not find [them].",
+      "literary": "He crossed the hill country of Ephraim and the land of Shalishah without finding them; they ranged through the land of Shaalim, and there were none; he went through the land of Benjamin, still without finding them.",
+      "dynamic": "So Saul passed through the hill country of Ephraim and through the region of Shalishah, but they did not find them. They searched the district of Shaalim, yet the donkeys were not there. Then he went through the territory of Benjamin, still without finding them.",
+      "exegetical_note": "MT alternates singular וַיַּעֲבֹר (‘he passed through,’ 3×) with plural וַיַּעַבְרוּ (‘they passed through’) and plural מָצָאוּ (‘they found’), highlighting Saul as leader while acknowledging his companion (Swete LXX [B] harmonizes all four verbs to plural διῆλθον). Uses locked אֶרֶץ (H776, ‘land,’ 3×). Geographical arc loops north into Ephraimite territory (Shalishah, compare Baal-shalishah in 2 Kgs 4:42; Shaalim, Swete Ἐασακέμ) and back south into Benjaminite territory (אֶרֶץ־יְמִינִי, Swete Ἰακείμ)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1SA-09-P1",
+      "is_poetry": false,
+      "analytical": "They themselves came into [the] land of Zuph, and Saul said to his young-man [attendant] who [was] with him, “Come and let us return, lest my father cease from [concern over] the female-donkeys and become-anxious for us.”",
+      "literary": "Once they entered the land of Zuph, Saul told the attendant accompanying him, “Come, let us turn back, lest my father cease thinking of the donkeys and grow worried over us.”",
+      "dynamic": "When they reached the district of Zuph, Saul said to the servant who was with him, “Come on, we should head back, or my father will stop worrying about the donkeys and start worrying about us.”",
+      "exegetical_note": "Subject-first temporal juxtaposition הֵמָּה בָּאוּ ... וְשָׁאוּל אָמַר (‘When they came… Saul said’). אֶרֶץ צוּף (‘the land of Zuph,’ locked אֶרֶץ H776; Swete LXX [B] Σεὶφ) is Samuel’s own ancestral district (compare Elkanah son of Zuph in 1:1!), quietly guiding Saul straight toward the prophet’s hometown. Note cohortative וְנָשׁוּבָה (‘let us return,’ שׁוּב H7725) and וְדָאַג (דָּאַג H1672, ‘be anxious,’ recurring in 10:2 when Saul’s exact fear is verified!)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1SA-09-P1",
+      "is_poetry": false,
+      "analytical": "And he said to him, “Behold, please, a man of God [is] in this city, and the man [is] honored; all that he speaks, coming, comes-to-pass. Now let us go there; perhaps he will tell us our way upon which we have gone.”",
+      "literary": "His companion replied, “See now, a man of God is in this town, a man widely honored; whatever he declares unfailingly happens. Let us go there at once; perhaps he will tell us the way for the journey we have set out on.”",
+      "dynamic": "The servant replied, “Look, there is a man of God in this town, and he is highly respected. Everything he says comes true without fail. Let us go there right now; maybe he can tell us which way we should go on our search.”",
+      "exegetical_note": "QUMRAN DSS WITNESS (VERIFIED EXTANT BOUNDS): 4QSamᵃ (4Q51, DJD XVII) resumes extant attestation on 9:6–8! Contains H430 #1 of 6 in ch. 9 (אִישׁ־אֱלֹהִים ‘man of God,’ overriding automated gloss ‘rulers; judges’; compare 2:27). Emphatic Qal infinitive absolute + Yiqtol בּוֹא יָבוֹא (‘coming, it comes to pass,’ i.e., ‘surely comes true’; Swete LXX [B] παραγινόμενον παρέσται) confirms Samuel’s spotless prophetic reputation (3:19). Swete LXX (B) explicitly adds subject τὸ παιδάριον (‘the attendant’) and omits שָּׁם (‘there’). Overrides automated gloss ‘forasmuch as’ on עָלֶיהָ (H5921)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1SA-09-P1",
+      "is_poetry": false,
+      "analytical": "Then Saul said to his young-man [attendant], “Yet behold, we go, and what shall we bring to the man? For the bread is gone from our vessels [sacks], and there [is] no gift to bring to the man of God. What [is] with us?”",
+      "literary": "“Yet suppose we go,” Saul said to his attendant. “What could we offer the man? Our packs are empty of bread, and we have no gift to bring the man of God. What remains with us?”",
+      "dynamic": "Saul asked his servant, “If we go, what can we offer the man? The bread in our bags is all gone, and we have no gift to bring to the man of God. What do we have left?”",
+      "exegetical_note": "Within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 9:6–8). Contains H430 #2 of 6 (אִישׁ הָאֱלֹהִים ‘the man of God’). Features two notable lexical gems: (1) תְּשׁוּרָה (H8670, ‘gift / present’—an Old Testament hapax legomenon, rendered πλεῖον in Swete LXX [B], reflecting ancient Near Eastern custom of presenting a courtesy gift when consulting a prophet, compare 1 Kgs 14:3; 2 Kgs 5:5); (2) אָזַל (H235, ‘gone / exhausted,’ rare in Hebrew prose though standard in Aramaic)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1SA-09-P1",
+      "is_poetry": false,
+      "analytical": "And the young-man [attendant] added to answer Saul and said, “Behold, there is found in my hand a quarter of a shekel of silver; and I will give [it] to the man of God, and he will tell us our way.”",
+      "literary": "The attendant responded once more, “Look, a quarter shekel of silver is still in my hand. I will give it to the man of God so that he will direct our way.”",
+      "dynamic": "The servant answered Saul again, “Look, I have a quarter of a shekel of silver right here. I will give it to the man of God so he can tell us which way to go.”",
+      "exegetical_note": "Within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 9:6–8). Contains H430 #3 of 6 (אִישׁ הָאֱלֹהִים). Hiphil וַיֹּסֶף + infinitive לַעֲנוֹת (עָנָה I H6030, ‘answered again,’ overriding automated homograph gloss ‘dwell’). A רֶבַע שֶׁקֶל כָּסֶף (‘quarter shekel of silver,’ roughly 2.8 grams of weighed uncoined silver bullion in Iron Age I) is a modest gift. Note Swete LXX (B) reads 2ms δώσεις (‘you shall give’) where MT has 1cs וְנָתַתִּי (‘and I will give’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1SA-09-P1",
+      "is_poetry": false,
+      "analytical": "(Formerly in Israel, thus a man would say in his going to inquire-of God: ‘Come and let us go up-to the seer’; for the prophet of today was called formerly the seer.)",
+      "literary": "(In earlier days in Israel, someone going to inquire of God would say, “Come, let us go to the seer”; for the figure called a prophet today was once known as a seer.)",
+      "dynamic": "(In earlier times in Israel, whenever someone went to consult God, they would say, “Come, let us go to the seer,” because the person called a prophet today used to be called a seer.)",
+      "exegetical_note": "Famous antiquarian parenthetical editorial note (4QSamᵃ is NOT extant on v. 9) equating archaic locked רֹאֶה (H7203, ‘seer,’ 2× here and vv. 11, 18, 19; Qal active participle of רָאָה ‘see,’ overriding automated OSHB gloss ‘vision’; Swete LXX [B] ὁ βλέπων) with standard classical נָבִיא (H5030, ‘prophet’; Swete LXX [B] προφήτης). Contains H430 #4 of 6 (לִדְרוֹשׁ אֱלֹהִים ‘to inquire of God,’ דָּרַשׁ H1875). The narrator’s contrast between לְפָנִים (‘formerly’) and הַיּוֹם (‘today’) explains why the narrative shifts from ‘man of God’ (vv. 6–8, 10) to ‘seer’ in the dialogue of vv. 11, 18–19."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1SA-09-P1",
+      "is_poetry": false,
+      "analytical": "And Saul said to his young-man [attendant], “Good [is] your word; come, let us go.” So they went to the city where the man of God [was] there.",
+      "literary": "“Your counsel is good,” Saul replied. “Come, let us go.” So they set out for the town where the man of God was.",
+      "dynamic": "“That is a good idea,” Saul said to his servant. “Come on, let us go.” So they headed for the town where the man of God was.",
+      "exegetical_note": "QUMRAN DSS WITNESS (VERIFIED EXTANT BOUNDS): 4QSamᵃ (4Q51, DJD XVII) resumes extant attestation on 9:10–12! Contains H430 #5 of 6 (אִישׁ הָאֱלֹהִים ‘the man of God’), plus locked טוֹב (H2896) and דָּבָר (H1697, ‘Good is your word,’ Swete LXX [B] Ἀγαθὸν τὸ ῥῆμα, omitting possessive ‘your’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1SA-09-P1",
+      "is_poetry": false,
+      "analytical": "They [were] going-up in the ascent of the city, and they themselves found young-women going-out to draw water; and they said to them, “Is the seer in this [place]?”",
+      "literary": "While climbing the slope up to the town, they encountered young women heading out to draw water and asked them, “Is the seer in town?”",
+      "dynamic": "As they were climbing the hill up to the town, they met some young women coming out to draw water. “Is the seer in town?” they asked them.",
+      "exegetical_note": "Within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 9:10–12). Uses locked רֹאֶה (H7203, ‘seer,’ overriding automated gloss ‘vision’) and overrides automated gloss ‘Scorpion-pass’ on מַעֲלֶה (H4608, ‘ascent / hill road’ leading up to the walled hilltop town, with its spring/well outside the lower slope). Circumstantial participial opening הֵמָּה עֹלִים (‘As they were going up…’) echoes classical well-encounter narratives (Gen 24:11; Exod 2:16)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1SA-09-P1",
+      "is_poetry": false,
+      "analytical": "And they answered them and said, “He is! Behold, [he is] before you; hurry now, for today he has come to the city, because [there is] a sacrifice today for the people at the high-place.",
+      "literary": "“He is,” they replied. “Look, he is right ahead of you. Make haste, for he arrived in town today because the people are holding a sacrifice today at the high place.",
+      "dynamic": "“Yes, he is,” they answered. “He is right ahead of you. Hurry, because he just arrived in town today for a sacrifice the people are holding at the high place.",
+      "exegetical_note": "Within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 9:10–12). Uses locked זֶבַח (H2077, ‘sacrifice’) and locked בָּמָה (H1116, ‘high-place’ in OAV, ‘high place’ in OLV/ODV—a legitimate pre-temple hilltop shrine prior to Jerusalem’s centralization; note Swete LXX [B] transliterates Βαμά as a proper name!). Overrides automated homograph gloss ‘dwell’ on עָנָה I (H6030, ‘answered’) and ‘kinsman’ on עַם (H5971, ‘people’). Note singular לְפָנֶיךָ and מַהֵר addressing Saul directly, whereas Swete LXX (B) uses plural ὑμῶν and omits מַהֵר (‘hurry’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1SA-09-P1",
+      "is_poetry": false,
+      "analytical": "As soon as you [pl.] enter the city, thus [right-away] you [pl.] will find him before he goes-up to the high-place to eat; for the people will not eat until his coming, because he himself blesses the sacrifice; after that, the invited-ones will eat. And now go-up, for at this very time you [pl.] will find him.”",
+      "literary": "The moment you enter the town, you will catch him before he climbs to the high place for the meal. The people will not eat until he arrives, since he is the one who blesses the sacrifice; only afterward do the invited guests eat. Go up now, and you will meet him at once.”",
+      "dynamic": "As soon as you enter the town, you will catch him before he goes up to the high place to eat. The people will not start eating until he arrives, because he has to bless the sacrifice first; after that, the invited guests will eat. Go on up right now, and you will find him immediately.”",
+      "exegetical_note": "Not extant in 4QSamᵃ (4Q51 resumes at v. 16). Uses four locked glossary lemmas: בָּמָה (H1116, ‘high place,’ with directional-he הַבָּמָתָה), בָּרַךְ (H1288, Piel יְבָרֵךְ ‘blesses’ the sacrificial meal), זֶבַח (H2077, ‘sacrifice’), and overrides automated glosses ‘forasmuch as’ on כֵּן (H3651, 2×) and ‘kinsman’ on הָעָם (H5971). The young women’s exuberant chatter (30 WLC tokens!) preserves two archaic paragogic-nun 2mp forms תִּמְצְאוּן (‘you will find’) and emphatically doubles the object pronoun אֹתוֹ ... אֹתוֹ (‘him… him’) around temporal כְהַיּוֹם (‘at this very moment / right away’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1SA-09-P1",
+      "is_poetry": false,
+      "analytical": "So they went-up [to] the city. They [were] coming into [the] midst of the city, and behold, Samuel [was] coming-out to meet them, to go-up [to] the high-place.",
+      "literary": "So they climbed into the town; and just as they reached its heart, there was Samuel walking out toward them on his way up to the high place.",
+      "dynamic": "So they went up to the town, and just as they were entering it, there was Samuel coming out toward them on his way up to the high place.",
+      "exegetical_note": "Uses locked בָּמָה (H1116, ‘high place’; Swete LXX [B] εἰς Βαμά). Presentative וְהִנֵּה (‘and behold’) freezes the narrative frame at the exact providential moment Saul and Samuel cross paths inside the town gate (compare v. 18 ‘in the midst of the gate’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1SA-09-P2",
+      "is_poetry": false,
+      "analytical": "Now YHWH had uncovered [the] ear of Samuel one day before [the] coming of Saul, saying,",
+      "literary": "Now one day before Saul’s arrival, Yahweh had disclosed this to Samuel:",
+      "dynamic": "Now a day before Saul arrived, Yahweh had privately revealed this to Samuel:",
+      "exegetical_note": "Second WLC paragraph start of ch. 9, opening with a vav-disjunctive pluperfect flashback (וַיהוָה גָּלָה, ‘Now Yahweh had revealed’) containing H3068 #1 of 2 in ch. 9 (יְהוָה: OAV ‘YHWH,’ OLV/ODV ‘Yahweh’). Vivid Hebrew idiom גָּלָה אֶת־אֹזֶן (‘uncovered the ear of,’ literally pulling back hair or veil to whisper a confidential disclosure; Swete LXX [B] ἀπεκάλυψεν τὸ ὠτίον; compare Ruth 4:4; 1 Sam 20:2; 2 Sam 7:27)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1SA-09-P2",
+      "is_poetry": false,
+      "analytical": "“At [this] time tomorrow I will send to you a man from [the] land of Benjamin, and you shall anoint him as ruler [prince] over my people Israel; and he shall save my people from [the] hand of [the] Philistines, for I have seen my people, because their [lit. its] outcry has come to me.”",
+      "literary": "“At this hour tomorrow I am sending you a man out of the land of Benjamin; anoint him as ruler over my people Israel. He will rescue my people from the grasp of the Philistines, for I have looked on my people, because their outcry has reached me.”",
+      "dynamic": "“About this time tomorrow I will send you a man from the land of Benjamin. Anoint him as ruler over my people Israel, and he will rescue my people from the power of the Philistines. I have seen the plight of my people, because their cry for help has reached me.”",
+      "exegetical_note": "QUMRAN DSS WITNESS (VERIFIED EXTANT BOUNDS): 4QSamᵃ (4Q51, DJD XVII) resumes extant attestation across 9:16–24! CRITICAL ROYAL TITLE LOCK: Uses locked נָגִיד (H5057: OAV ‘ruler [prince],’ OLV/ODV ‘ruler’; Swete LXX [B] ἄρχοντα)—Yahweh’s preferred designation for Israel’s divinely designated prince/commander (also 10:1; 13:14; 2 Sam 7:8), deliberately distinct from the people’s requested מֶלֶךְ (‘king,’ H4428), underscoring that Yahweh remains Israel’s true King. Echoes Exodus 3:7–9 explicitly: רָאִיתִי אֶת־עַמִּי כִּי בָּאָה צַעֲקָתוֹ אֵלָי (‘I have seen my people, because their outcry has come to me’—Swete LXX [B] makes the Exodus echo explicit by adding τὴν ταπείνωσιν, ‘I have looked upon the affliction of my people’). Uses locked אֶרֶץ (H776) and overrides automated glosses ‘forasmuch as’ on עַל (H5921) and ‘kinsman’ on עַם (H5971, 3×)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1SA-09-P2",
+      "is_poetry": false,
+      "analytical": "And Samuel saw Saul, and YHWH answered him, “Behold, the man of whom I spoke to you! This-one shall restrain [govern] my people.”",
+      "literary": "The instant Samuel laid eyes on Saul, Yahweh told him, “There is the man I told you about! This is the one who will govern my people.”",
+      "dynamic": "When Samuel saw Saul, Yahweh said to him, “Here is the man I told you about! This is the one who will govern my people.”",
+      "exegetical_note": "Contains H3068 #2 of 2 in ch. 9 (יְהוָה: OAV ‘YHWH,’ OLV/ODV ‘Yahweh’), within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 9:16–24). Remarkable verb יַעְצֹר בְּעַמִּי (עָצַר H6113, literally ‘restrain / hold back / keep in check,’ used uniquely here for royal governance; Swete LXX [B] ἄρξει ‘shall rule’)—subtly hinting at authoritative restraint rather than unfettered despotism. Overrides automated homograph gloss ‘dwell’ on עָנָה I (H6030, ‘answered’) and ‘kinsman’ on עַם (H5971)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1SA-09-P2",
+      "is_poetry": false,
+      "analytical": "Then Saul drew-near to Samuel in [the] midst of the gate and said, “Tell me, please, where [is] the house of the seer?”",
+      "literary": "Saul stepped up to Samuel inside the gateway and asked, “Could you tell me where the seer’s house is?”",
+      "dynamic": "Saul walked up to Samuel in the town gateway and asked, “Please tell me, where is the seer’s house?”",
+      "exegetical_note": "Within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 9:16–24). Uses locked רֹאֶה (H7203, ‘seer,’ overriding automated gloss ‘vision’) and overrides automated gloss ‘between’ on בֵּית (H1004, ‘house’). Dramatic irony: Saul asks Samuel himself where the seer lives! Note MT בְּתוֹךְ הַשָּׁעַר (‘in the midst of the gate’) vs. Swete LXX (B) εἰς μέσον τῆς πόλεως (‘in the midst of the city’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1SA-09-P2",
+      "is_poetry": false,
+      "analytical": "And Samuel answered Saul and said, “I [am] the seer. Go-up before me [to] the high-place, and you [pl.] shall eat with me today; and I will send-you-away in the morning, and all that [is] in your heart I will tell to you.",
+      "literary": "“I am the seer,” Samuel replied. “Go on up ahead of me to the high place; today you and your companion will dine with me. When morning comes I will send you off and disclose everything that is in your heart.",
+      "dynamic": "“I am the seer,” Samuel replied. “Go on up ahead of me to the high place, because you and your servant are eating with me today. Tomorrow morning I will send you on your way and tell you everything that is on your mind.",
+      "exegetical_note": "Within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 9:16–24). OSHB MORPHOLOGICAL TRAP VERIFIED: Final pausal לָךְ (‘to you’) is tagged HR/Sp2fs in OSHB, yet it is strictly pausal 2ms addressed to Saul (one of 29 Sp2fs pausal-2ms mis-tags in 1 Samuel!). Uses locked רֹאֶה (H7203, ‘seer’; Swete LXX [B] Ἐγώ εἰμι αὐτός ‘I am he’) and locked בָּמָה (H1116, ‘high place’), overriding automated gloss ‘dwell’ on עָנָה I (H6030). Notice וַאֲכַלְתֶּם (‘you [pl.] shall eat,’ including Saul’s attendant; Swete LXX [B] singular φάγε)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1SA-09-P2",
+      "is_poetry": false,
+      "analytical": "And as-for the female-donkeys that were lost to you today three days [ago], do not set your heart upon them, for they have been found. And to whom [belongs] all [the] desire of Israel? [Is it] not to you and to all [the] house of your father?”",
+      "literary": "Do not trouble your heart over the donkeys that went missing three days ago, for they have already been recovered. Besides, to whom does everything Israel prizes belong? Is it not to you and to your father’s entire household?”",
+      "dynamic": "And do not worry any longer about the donkeys you lost three days ago, because they have been found. Besides, toward whom is all the desire of Israel turned? Is it not toward you and your whole family?”",
+      "exegetical_note": "Within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 9:16–24). Samuel’s prophetic insight immediately settles the donkey quest before dropping an astonishing rhetorical question: וּלְמִי כָּל־חֶמְדַּת יִשְׂרָאֵל (חֶמְדָּה H2532, ‘desire / what is desirable / treasure,’ Swete LXX [B] τὰ ὡραῖα τοῦ Ἰσραήλ ‘the finest things of Israel’)—meaning either Israel’s longing for a king centers on Saul or all the finest wealth and honor of Israel are destined for Saul’s house. Overrides automated gloss ‘between’ on בֵּית (H1004, ‘house’). Note masculine plural suffix לָהֶם referring back to feminine הָאֲתֹנוֹת."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1SA-09-P2",
+      "is_poetry": false,
+      "analytical": "And Saul answered and said, “[Am] I not a Benjaminite, from [the] smallest of [the] tribes of Israel, and my clan the least of all [the] clans of [the] tribes of Benjamin? So why have you spoken to me according-to this word?”",
+      "literary": "Saul replied, “Am I not from Benjamin, the least of Israel’s tribes? And is my clan not the smallest of all the clans belonging to the tribe of Benjamin? Why would you speak such a thing to me?”",
+      "dynamic": "Saul replied, “Am I not a Benjaminite, from the smallest tribe in Israel? And is not my clan the least important of all the clans of Benjamin? Why would you say such a thing to me?”",
+      "exegetical_note": "Third WLC paragraph start of ch. 9, within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 9:16–24). Uses locked שֵׁבֶט (H7626, ‘tribes,’ 2×) and locked דָּבָר (H1697, ‘word / thing’), overriding automated gloss ‘dwell’ on עָנָה I (H6030). Saul’s self-effacing protest echoes Gideon’s call in Judg 6:15 and reflects the historical reality that Benjamin had been reduced to its smallest size after the civil war of Judg 20–21! Note MT reads plural שִׁבְטֵי בִנְיָמִן (‘tribes/sub-divisions of Benjamin’), whereas Swete LXX (B) reads singular ἐξ ὅλου σκήπτρου Βενιαμείν (‘of the whole tribe of Benjamin,’ matching OLV/ODV idiomatic sense)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1SA-09-P2",
+      "is_poetry": false,
+      "analytical": "Then Samuel took Saul and his young-man [attendant] and brought them into [the] dining-hall, and he gave to them a place at [the] head of the invited-ones—and they [were] about thirty men.",
+      "literary": "So Samuel brought Saul and his attendant into the dining chamber and seated them at the head of the invited guests, some thirty men in all.",
+      "dynamic": "Then Samuel brought Saul and his servant into the banquet hall and seated them at the head of the invited guests, who numbered about thirty men.",
+      "exegetical_note": "Fourth and final WLC paragraph start of ch. 9, within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 9:16–24). לִשְׁכָּתָה (לִשְׁכָּה H3957 + directional-he, ‘into the chamber / dining hall’ attached to the high-place sanctuary; Swete LXX [B] τὸ κατάλυμα). Overrides automated gloss ‘Rôsh’ on בְּרֹאשׁ (H7218, ‘at the head of’). NOTABLE NUMERICAL VARIANT: MT reads כִּשְׁלֹשִׁים אִישׁ (‘about thirty men’), whereas Swete LXX (B) reads ὡσεὶ ἑβδομήκοντα ἀνδρῶν (‘about seventy men,’ echoing Israel’s 70 elders in Exod 24:1, 9; Num 11:16)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1SA-09-P2",
+      "is_poetry": false,
+      "analytical": "And Samuel said to the cook, “Give the portion that I gave to you, of which I said to you, ‘Set it aside with you.’”",
+      "literary": "Then Samuel instructed the cook, “Bring out the cut I gave you—the one I told you to keep aside with you.”",
+      "dynamic": "Samuel said to the cook, “Bring out the special portion I gave you and told you to set aside.”",
+      "exegetical_note": "Within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 9:16–24). DOUBLE OSHB MORPHOLOGICAL TRAP VERIFIED: Both pausal לָךְ (‘to you’) and pausal עִמָּךְ (‘with you’) are mis-tagged HR/Sp2fs in OSHB, yet both are strictly pausal 2ms addressed to the male cook (הַטַּבָּח H2876, Swete LXX [B] τῷ μαγείρῳ, compare non-pausal 2ms אֵלֶיךָ in the middle of the exact same clause!)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1SA-09-P2",
+      "is_poetry": false,
+      "analytical": "So the cook lifted-up the thigh and what [was] upon it, and set [it] before Saul. And he said, “Behold, what was left-over! Set [it] before you, eat, for until the appointed-time it has been kept for you, saying, ‘I have invited the people.’” So Saul ate with Samuel on that day.",
+      "literary": "The cook lifted up the thigh with the piece upon it and laid it before Saul. Samuel declared, “See here—what was reserved! Set it before you and eat, for it was saved for you until this appointed occasion, when I said, ‘I have invited the people.’” And Saul dined with Samuel that day.",
+      "dynamic": "So the cook brought out the thigh with its upper portion and set it before Saul. Samuel said, “Look, here is what has been saved for you. Put it in front of you and eat, because it was kept specifically for you for this appointed occasion, when I invited the people.” So Saul dined with Samuel that day.",
+      "exegetical_note": "Final extant verse of 4QSamᵃ (4Q51, DJD XVII) in ch. 9 (vv. 16–24). Features two famous cruces: (1) הַשּׁוֹק וְהֶעָלֶיהָ (‘the thigh/leg and what was upon it,’ i.e., the choice upper portion or fat attached to the priestly right thigh of Lev 7:32–33; rare definite article prefixed to preposition + suffix הֶעָלֶיהָ, overriding automated gloss ‘forasmuch as’ on עַל H5921; some scholars conjecture vocalization הָאַלְיָה ‘the fat tail,’ while Swete LXX [B] omits it and renders וַיָּרֶם ‘lifted up’ as ἥψησεν ‘boiled’); (2) terse MT לֵאמֹר הָעָם קָרָאתִי (‘saying, “I have invited the people”’—meaning Samuel reserved this guest-of-honor portion at the very moment he invited the guests; Swete LXX [B] reads ὅτι εἰς μαρτύριον τέθειταί σοι παρὰ τοὺς ἄλλους· ἀπόκνιζε ‘for it was set as a testimony for you above the others; slice off’). Note also that שִׂים (‘Set [it] before you’) is Qal imperative 2ms (matching Swete LXX [B] παράθες αὐτὸ ἐνώπιόν σου), not a passive participle. Uses locked מוֹעֵד (H4150, ‘appointed time’) and locked שָׁמַר (H8104, ‘kept’), overriding automated gloss ‘kinsman’ on הָעָם (H5971)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1SA-09-P2",
+      "is_poetry": false,
+      "analytical": "And they went-down from the high-place [to] the city, and he spoke with Saul upon the roof.",
+      "literary": "After they descended from the high place into the town, Samuel spoke with Saul up on the roof.",
+      "dynamic": "After they came down from the high place into the town, Samuel talked privately with Saul on the roof of his house.",
+      "exegetical_note": "Uses locked בָּמָה (H1116, ‘high place’) and overrides automated gloss ‘forasmuch as’ on עַל (H5921, ‘upon’). NOTABLE SWETE LXX (B) DIVERGENCE: Whereas MT reads וַיְדַבֵּר עִם־שָׁאוּל עַל־הַגָּג (‘and he spoke with Saul on the roof’), Swete LXX (B) reads καὶ διέστρωσαν τῷ Σαοὺλ ἐπὶ τῷ δώματι, καὶ ἐκοιμήθη (‘and they spread a bed for Saul on the roof, and he lay down to sleep,’ apparently reflecting a Hebrew Vorlage with רָבַד ‘spread a bed’ rather than דָּבַר ‘spoke,’ fitting the dawn awakening on the roof in v. 26!). Primary tiers faithfully translate MT."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1SA-09-P2",
+      "is_poetry": false,
+      "analytical": "And they rose-early, and it came-to-pass at [the] ascending of the dawn that Samuel called to Saul toward-the-roof, saying, “Arise, that I may send-you-away.” So Saul arose, and [the] two of them went-out—he and Samuel—to the outside.",
+      "literary": "They awakened early; as dawn began to rise, Samuel called up to Saul on the roof, “Arise, and I will send you off.” Saul rose, and the two of them—he and Samuel—stepped outside.",
+      "dynamic": "At daybreak they got up early, and Samuel called to Saul up on the roof, “Get up, and I will send you on your way.” So Saul got up, and he and Samuel went outside together.",
+      "exegetical_note": "KETIV/QERE (1 Sam 9:26): Consonantal Ketiv reads הגג (haggāg, ‘the roof’), whereas Masoretic Qere reads הַגָּגָה (haggāgâ, with directional-he, ‘up to/toward the roof’—indicating Samuel called up from the courtyard to Saul on the rooftop). Primary tiers strictly follow Qere. Overrides automated OSHB gloss ‘Leb Qamay’ on קוּם (H6965, 2×). Swete LXX (B) omits opening וַיַּשְׁכִּמוּ (‘and they rose early,’ perhaps because it already ended v. 25 with Saul sleeping on the roof)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1SA-09-P2",
+      "is_poetry": false,
+      "analytical": "They [were] going-down at [the] edge [outskirts] of the city, and Samuel said to Saul, “Say to the young-man [attendant] that he pass-on before us”—and he passed-on—“and you yourself stand-still at-this-time, that I may cause-you-to-hear [the] word of God.”",
+      "literary": "While they were walking down toward the edge of town, Samuel said to Saul, “Have the attendant go on ahead of us”—and he did—“but remain here yourself for a moment, so I may deliver God’s word to you.”",
+      "dynamic": "As they walked down to the edge of town, Samuel said to Saul, “Tell your servant to go on ahead of us”—and the servant went ahead—“but you stop here for a moment so I can declare God’s message to you.”",
+      "exegetical_note": "Contains H430 #6 of 6 in ch. 9 (דְּבַר אֱלֹהִים ‘the word of God’), plus locked דָּבָר (H1697) and Hiphil cohortative וְאַשְׁמִיעֲךָ of locked שָׁמַע (H8085, ‘cause you to hear / declare to you’). Notice the terse parenthetical narrative action וַיַּעֲבֹר (‘and he passed on’) tucked right inside Samuel’s direct speech (omitted in Swete LXX [B], which jumps straight from διελθέτω ἔμπροσθεν ἡμῶν to καὶ σὺ στῆθι!). Overrides archaic gloss ‘thou’ on וְאַתָּה (H859). Sets the stage directly for the private anointing of 10:1."
+    }
+  ]
+}

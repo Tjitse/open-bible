@@ -1,0 +1,131 @@
+{
+  "book_code": "1SA",
+  "book_name": "1 Samuel",
+  "chapter": 5,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1SA-05-P1",
+      "title": "The Ark in the House of Dagon at Ashdod",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "1SA-05-P2",
+      "title": "The Plague of Tumors in Ashdod, Gath, and Ekron",
+      "start_verse": 6,
+      "end_verse": 12
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1SA-05-P1",
+      "is_poetry": false,
+      "analytical": "Now [the] Philistines had taken the ark of God, and they brought it from Ebenezer to Ashdod.",
+      "literary": "Now the Philistines had captured the ark of God, and they brought it from Ebenezer to Ashdod.",
+      "dynamic": "After the Philistines captured the ark of God, they carried it from Ebenezer to Ashdod.",
+      "exegetical_note": "First WLC paragraph start of ch. 5, resuming the Ark Narrative immediately after the battle defeat of 4:1–11 (opening with fronted subject + Qal qatal וּפְלִשְׁתִּים לָקְחוּ as background pluperfect). CHAPTER 5 AUDIT & VERIFIED QUMRAN BOUNDS: 12 strictly prose verses (0 line breaks), 218 WLC tokens, strictly 4× H3068 (יְהוָה at vv. 3, 4, 6, 9: YHWH in OAV, Yahweh in OLV/ODV), 12× H430 (אֱלֹהִים: 11× capitalized ‘God’ for Israel’s God and 1× lowercase ‘god’ for Dagon in v. 7), 3 Masoretic Ketiv/Qere pairs (vv. 6, 9, 12), 3 WLC paragraph starts (vv. 1, 6, 9), and 12/12 Swete LXX (Codex Vaticanus [B]) aligned. STRICT DSS BOUNDS: Only 4QSamᵃ (4Q51, DJD XVII) survives in ch. 5, strictly at vv. 8–12 (NOT extant at vv. 1–7). LEXICAL & GEOGRAPHIC NOTES: אֶבֶן הָעֵזֶר (Ebenezer, H72, ‘Stone of Help,’ previously named proleptically at 4:1 before Samuel’s formal monument in 7:12; Swete LXX [B] Ἀβεννήρ) lies along the western flank of the hill country, whence the Philistines transported the captured ark southwest to Ashdod (אַשְׁדּוֹדָה with directional-he, H795; Swete LXX [B] Ἄζωτον), one of the five major Philistine pentapolis cities. Uses locked אָרוֹן (H727, ‘ark’) and אֱלֹהִים (H430, overriding automated gloss ‘rulers; judges’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1SA-05-P1",
+      "is_poetry": false,
+      "analytical": "And [the] Philistines took the ark of God and brought it [into the] house of Dagon, and they set it beside Dagon.",
+      "literary": "So the Philistines took the ark of God, brought it into Dagon’s temple, and stationed it beside Dagon.",
+      "dynamic": "They took the ark of God into Dagon’s temple and placed it right beside the statue of Dagon.",
+      "exegetical_note": "Placing a conquered deity’s cult object beside the victor’s chief god (וַיַּצִּיגוּ אֹתוֹ אֵצֶל דָּגוֹן, Hiphil of יָצַג H3322 ‘set/station’) was standard ancient Near Eastern warfare trophy protocol, symbolizing Dagon’s supposed triumph over Israel’s God. Dagon (דָּגוֹן, H1712) was an ancient Northwest Semitic grain/fertility deity (cognate with דָּגָן ‘grain,’ attested widely in Mari and Ugaritic texts, later adopted by the Philistines; see Judg 16:23; 1 Chr 10:10). Strictly overrides the erroneous automated OSHB gloss ‘between’ on בֵּית (H1004, ‘house/temple’) and ‘rulers; judges’ on הָאֱלֹהִים (H430). SWETE LXX (B): Reads τὴν κιβωτὸν Κυρίου (‘the ark of the Lord’) for MT אֲרוֹן הָאֱלֹהִים (‘the ark of God’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1SA-05-P1",
+      "is_poetry": false,
+      "analytical": "And [the] Ashdodites rose-early on the next-day, and behold, Dagon [was] fallen on his face to the ground before [the] ark of YHWH. So they took Dagon and returned him to his place.",
+      "literary": "When the Ashdodites arose early the next day, there lay Dagon, fallen facedown to the earth before the ark of Yahweh. So they lifted Dagon up and restored him to his place.",
+      "dynamic": "Early the next morning, the people of Ashdod found Dagon collapsed facedown on the ground in front of the ark of Yahweh. So they picked Dagon up and set him back in his place.",
+      "exegetical_note": "Contains H3068 #1 of 4 in ch. 5 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV; note the narrator intentionally switches from ‘ark of God’ in vv. 1–2 to ‘ark of Yahweh’ precisely at the moment of Yahweh’s personal triumph over Dagon!). Vivid presentative וְהִנֵּה + Qal participle נֹפֵל לְפָנָיו אַרְצָה (‘behold, Dagon lay fallen upon his face to the ground’) depicts the Philistine god in involuntary prostration before Yahweh’s footstool, heightened by quiet satire when his worshipers must lift their helpless deity back onto his pedestal (וַיָּשִׁבוּ אֹתוֹ לִמְקוֹמוֹ, compare Isa 46:1–7). SWETE LXX (B) EXPANSION: Adds ‘and entered into the house of Dagon, and saw,’ reads ‘ark of God’ instead of MT ‘ark of Yahweh,’ and already anticipates the Ashdod plague notice from v. 6 at the close of v. 3 (καὶ ἐβαρύνθη χεὶρ Κυρίου ἐπὶ τοὺς Ἀζωτίους... καὶ ἐπάταξεν αὐτοὺς εἰς τὰς ἕδρας αὐτῶν, ‘and the hand of the Lord weighed heavy on the Ashdodites... and struck them in their seats/buttocks’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1SA-05-P1",
+      "is_poetry": false,
+      "analytical": "And they rose-early in the morning on the next-day, and behold, Dagon [was] fallen on his face to the ground before [the] ark of YHWH; and [the] head of Dagon and both palms of his hands [were] cut-off upon the threshold—only Dagon [his trunk] remained to him.",
+      "literary": "Yet when they arose early the next morning, there lay Dagon once more, fallen facedown to the earth before the ark of Yahweh; Dagon’s head and both palms of his hands lay severed across the threshold, and only Dagon’s trunk was left.",
+      "dynamic": "When they rose early the following morning, Dagon had once again fallen facedown on the ground before the ark of Yahweh. This time Dagon’s head and both of his hands lay broken off across the threshold; only his torso was left.",
+      "exegetical_note": "Contains H3068 #2 of 4 in ch. 5. Severing the head and hands (רֹאשׁ דָּגוֹן וּשְׁתֵּי כַּפּוֹת יָדָיו כְּרֻתוֹת, Qal passive participle of locked כָּרַת H3772; overriding automated OSHB gloss ‘Rôsh’ on H7218) symbolically strips Dagon of both intellect/rule and active power—mirroring ancient Near Eastern decapitation and hand-severance of defeated foes. FAMOUS TEXTUAL CRUX (רַק דָּגוֹן נִשְׁאַר עָלָיו): MT reads literally ‘only Dagon was left upon/to him’ (where עָלָיו H5921, overriding automated gloss ‘forasmuch as,’ functions reflexively as ‘of him’). Many scholars note that MT either uses ‘Dagon’ metonymically for the main body/trunk of the statue (with a possible popular play on דָּג ‘fish,’ though Dagon was historically a grain deity) or reflects an early scribal elision of גֵּו (‘body/back’) before דָּגוֹן—a reading directly supported by Swete LXX (B) πλὴν ἡ ῥάχις Δαγὼν ὑπελείφθη (‘only the spine/back/trunk of Dagon was left’). SWETE LXX (B) also expands to ‘ark of the covenant of the Lord’ and preserves a striking doublet for the severed hands on the threshold, including a Greek transliteration of Hebrew הַמִּפְתָּן (ἐπὶ τὰ ἐμπρόσθια ἁμαφὲθ... καὶ ἀμφότεροι οἱ καρποὶ τῶν χειρῶν αὐτοῦ πεπτωκότες ἐπὶ τὸ πρόθυρον)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1SA-05-P1",
+      "is_poetry": false,
+      "analytical": "Therefore [the] priests of Dagon and all those entering [the] house of Dagon do not tread upon [the] threshold of Dagon in Ashdod until this day.",
+      "literary": "For this reason, even today, Dagon’s priests and all who enter Dagon’s temple in Ashdod do not tread upon Dagon’s threshold.",
+      "dynamic": "That is why, to this day, neither Dagon’s priests nor anyone else who enters Dagon’s temple in Ashdod steps on its threshold.",
+      "exegetical_note": "Etiological notice explaining a well-known Philistine cultic taboo of leaping over the temple threshold (מִפְתָּן, H4670; compare the prophetic condemnation of those who leap over the threshold in Zeph 1:9). Strictly overrides automated OSHB gloss traps on עַל־כֵּן (‘therefore,’ H5921 + H3651, NOT ‘forasmuch as’), בֵּית (‘house/temple,’ H1004, NOT ‘between’), and עַל (‘upon,’ H5921). SWETE LXX (B) adds an emphatic cognate participle clause at the close of the verse: ὅτι ὑπερβαίνοντες ὑπερβαίνουσιν (‘because stepping over, they step right over it’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1SA-05-P2",
+      "is_poetry": false,
+      "analytical": "And [the] hand of YHWH was-heavy against the Ashdodites, and he devastated them and struck them with tumors—Ashdod and its territories.",
+      "literary": "Then the hand of Yahweh lay heavy upon the people of Ashdod; he ravaged them and afflicted them with tumors, both Ashdod and its surrounding territory.",
+      "dynamic": "Yahweh’s hand pressed heavily against the people of Ashdod. He brought devastation upon them and struck the residents of Ashdod and its surrounding territory with painful tumors.",
+      "exegetical_note": "Second WLC paragraph start of ch. 5; contains H3068 #3 of 4 in ch. 5. MASORETIC KETIV/QERE (1 of 3 in ch. 5): Token #9 reads Ketiv בעפלים (bāʿŏpālîm, ‘with boils/swellings/mounds,’ from עֹפֶל H6076, cf. Deut 28:27) vs Qere בַּטְּחֹרִים (baṭṭĕḥōrîm, ‘with tumors/hemorrhoids,’ from טְחֹר H2914)—the first of five euphemistic Masoretic Qere substitutions across 5:6–6:5 (5:6, 9, 12; 6:4, 5; thereafter written טְחֹר directly in 6:11, 17). Primary tiers strictly follow Qere (‘tumors’). Hebrew וַתִּכְבַּד יַד־יְהוָה (‘and the hand of Yahweh grew heavy,’ כָּבַד H3513) launches a brilliant lexical pun running through chs. 4–6: Israel lamented that ‘glory’ (כָּבוֹד, 4:21–22) had departed, yet Yahweh’s weighty glory now presses heavily (כָּבַד) upon Philistia until the Philistines give him glory (כָּבוֹד, 6:5)! Hiphil וַיְשִׁמֵּם (שָׁמֵם H8074, ‘devastated/appalled them’) pairs with וַיַּךְ (‘and struck’). MAJOR SWETE LXX (B) MICE PLUS: Codex Vaticanus expands v. 6 considerably to introduce the rodent plague already here—καὶ ἐξέζεσεν αὐτοῖς εἰς τὰς ναῦς, καὶ μέσον τῆς χώρας αὐτῆς ἀνεφύησαν μύες· καὶ ἐγένετο σύνχυσις θανάτου μεγάλη ἐν τῇ πόλει (‘and it broke out upon them into the ships, and in the midst of its country mice sprang up, and there was a great deadly panic in the city’)—preparing explicitly for the golden mice of 6:4–5 (note many medical historians compare bubonic plague’s rat-borne swellings/buboes). Note 4QSamᵃ is NOT extant at 5:6."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1SA-05-P2",
+      "is_poetry": false,
+      "analytical": "And [the] men of Ashdod saw that [it was] so, and they said, “The ark of [the] God of Israel shall not remain with us, for his hand has been hard upon us and upon Dagon our god.”",
+      "literary": "When the men of Ashdod saw what was taking place, they said, “The ark of the God of Israel must not stay among us, for his hand bears down harshly upon us and upon Dagon our god.”",
+      "dynamic": "When the men of Ashdod realized what was happening, they declared, “The ark of Israel’s God cannot stay here with us, because his hand is crushing both us and our god Dagon.”",
+      "exegetical_note": "Contains 2× H430 (אֱלֹהִים): אֱלֹהֵי יִשְׂרָאֵל (‘the God of Israel,’ capitalized) directly juxtaposed with דָּגוֹן אֱלֹהֵינוּ (‘Dagon our god,’ lowercase—the Philistines openly concede their patron deity’s helplessness beneath Yahweh’s harsh hand, קָשְׁתָה יָדוֹ, Qal qatal of קָשָׁה H7185 ‘be hard/severe,’ Swete LXX [B] σκληρὰ χεὶρ αὐτοῦ). Terse clause כִּי־כֵן (‘that [it was] so’; overriding automated OSHB gloss ‘forasmuch as’ on כֵּן H3651 and on both occurrences of עַל H5921) is followed by archaic/rare conjunctive weqatal וְאָמְרוּ in past narrative sequence. Swete LXX (B) omits ‘of Israel’ in the first reference to the ark (‘ark of God’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1SA-05-P2",
+      "is_poetry": false,
+      "analytical": "So they sent and gathered all [the] lords [rulers] of [the] Philistines to them, and they said, “What shall we do with [the] ark of [the] God of Israel?” And they said, “[To] Gath let [the] ark of [the] God of Israel be brought-around.” So they brought-around the ark of [the] God of Israel.",
+      "literary": "So they sent and summoned all the lords of the Philistines to them and asked, “What shall we do with the ark of the God of Israel?” They answered, “Let the ark of the God of Israel be moved around to Gath.” So they transferred the ark of the God of Israel there.",
+      "dynamic": "So they summoned all the rulers of the Philistines and asked them, “What should we do with the ark of Israel’s God?” The rulers decided, “Move the ark of Israel’s God over to Gath.” So they transported the ark of Israel’s God to Gath.",
+      "exegetical_note": "Uses locked historical-glossary title סֶרֶן (H5633, סַרְנֵי פְלִשְׁתִּים, OAV ‘lords [rulers] of the Philistines,’ OLV ‘lords of the Philistines,’ ODV ‘rulers of the Philistines’; first of 11× in 1SA—a distinctive Philistine/Aegean loanword cognate with Greek τύραννος for the five pentapolis city-rulers, rendered σατράπας ‘satraps’ in Swete LXX [B]). Threefold repetition of אֲרוֹן אֱלֹהֵי יִשְׂרָאֵל (3× H430, capitalized ‘God’) gives solemn weight to the Philistine council’s futile attempt to test whether Ashdod’s calamity was merely localized by relocating the ark inland to Gath (גַּת, H1661, Tell es-Safi, overriding automated gloss ‘wine-press’). Pairs Qal יִסֹּב (‘let it go around’) with Hiphil וַיַּסֵּבּוּ (‘and they brought it around,’ סָבַב H5437). SWETE LXX (B): Explicitly identifies the speakers of the reply as οἱ Γεθθαῖοι (‘the Gittites said, “Let the ark of God come over to us,” and the ark of God went over to Gath’). DSS BOUNDS: 4QSamᵃ (4Q51, DJD XVII) begins its extant ch. 5 coverage here (strictly vv. 8–12)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1SA-05-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass after they had brought it around that [the] hand of YHWH was against the city [with] an exceedingly great panic; and he struck the men of the city from small even to great, and tumors broke-out upon them.",
+      "literary": "But after they had moved it there, the hand of Yahweh came against the city with an exceedingly great panic, and he afflicted the people of the city, both young and old, so that tumors broke out upon them.",
+      "dynamic": "As soon as they moved it there, Yahweh’s hand struck that city with sheer panic. He afflicted all the people of the city, young and old alike, and tumors broke out on them.",
+      "exegetical_note": "Third WLC paragraph start of ch. 5; contains H3068 #4 of 4 in ch. 5. MASORETIC KETIV/QERE (2 of 3 in ch. 5): Token #21 reads Ketiv עפלים (ʿŏpālîm, ‘boils/swellings’) vs Qere טְחֹרִים (ṭĕḥōrîm, ‘tumors/hemorrhoids’); primary tiers strictly follow Qere. Rare Niphal hapax legomenon וַיִּשָּׂתְרוּ (שָׂתַר H8368, ‘burst forth / broke out,’ BDB) vividly describes the sudden eruption of lesions across Gath’s entire population (merism מִקָּטֹן וְעַד־גָּדוֹל ‘from small even to great’). Noun מְהוּמָה גְּדוֹלָה מְאֹד (‘exceedingly great panic/confusion,’ H4103) belongs to Israel’s holy-war vocabulary (Deut 7:23; 1 Sam 14:20): Yahweh wages solitary warfare against Philistia without an Israelite soldier in sight. SWETE LXX (B): Renders the closing clause καὶ ἐπάταξεν αὐτοὺς εἰς τὰς ἕδρας αὐτῶν· καὶ ἐποίησαν ἑαυτοῖς οἱ Γεθθαῖοι ἕδρας (‘and he struck them in their seats/buttocks; and the Gittites made for themselves seats [models of tumors]’—anticipating the votive offerings of ch. 6). Extant within 4QSamᵃ (4Q51) bounds (5:8–12)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1SA-05-P2",
+      "is_poetry": false,
+      "analytical": "So they sent-away the ark of God [to] Ekron. And it came-to-pass as [the] ark of God entered Ekron that the Ekronites cried-out, saying, “They have brought-around to me the ark of [the] God of Israel to put-to-death me and my people!”",
+      "literary": "So they sent the ark of God on to Ekron. Yet as the ark of God entered Ekron, the Ekronites cried out, “They have moved the ark of the God of Israel around to us to put us and our people to death!”",
+      "dynamic": "Then they sent the ark of God to Ekron. The moment the ark of God arrived in Ekron, the people of Ekron shouted in alarm, “They have brought the ark of Israel’s God here to kill us and our people!”",
+      "exegetical_note": "Contains 3× H430 (אֱלֹהִים, capitalized ‘God’). Piel וַיְשַׁלְּחוּ (‘sent away/dispatched,’ שָׁלַח H7971) accelerates the ark’s forced progress northward to Ekron (עֶקְרוֹן, H6138, Tel Miqne). Notably, MT switches inside the Ekronites’ outcry to vivid collective first-person singular pronouns—אֵלַי ... לַהֲמִיתֵנִי וְאֶת־עַמִּי (‘to me ... to kill me and my people,’ preserved literally in OAV and idiomatized to collective plural in OLV/ODV; overriding automated gloss ‘kinsman’ on עַמִּי H5971)—portraying the city speaking as one terrified voice (repeated in v. 11). MAJOR SWETE LXX (B) TOPONYM VARIANT: Codex Vaticanus reads Ἀσκάλωνα / οἱ Ἀσκαλωνεῖται (‘Ashkelon / the Ashkelonites’) here (and again at 6:16) instead of MT Ekron, while restoring Ἀκκαρών (‘Ekron’) alongside Ashkelon in the five-city inventory of 6:17; Swete B also frames the cry as a question (‘Why have you turned around to us...?’) and smooths the singular pronouns to plural (πρὸς ἡμᾶς... ἡμᾶς καὶ τὸν λαὸν ἡμῶν). Extant within 4QSamᵃ (4Q51) bounds (5:8–12)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1SA-05-P2",
+      "is_poetry": false,
+      "analytical": "And they sent and gathered all [the] lords [rulers] of [the] Philistines, and they said, “Send-away the ark of [the] God of Israel, and let it return to its place, so that it will not put-to-death me and my people.” For a panic of death had come in all the city; [the] hand of God was exceedingly heavy there.",
+      "literary": "So they sent and summoned all the lords of the Philistines and urged them, “Send away the ark of the God of Israel, and let it go back to its place, lest it bring death upon us and our people.” For a deadly panic had gripped the entire city; the hand of God weighed exceedingly heavy there.",
+      "dynamic": "So they summoned all the Philistine rulers and pleaded, “Send the ark of Israel’s God away! Let it go back to its own place before it kills us and our people!” A deadly terror had swept through the whole city, because the heavy hand of God was crushing them there.",
+      "exegetical_note": "Second summons of all the Philistine lords/rulers (סַרְנֵי פְלִשְׁתִּים, locked H5633; Swete LXX [B] τοὺς σατράπας), escalating sharply from the Ashdodites’ bewildered question in v. 8 to the Ekronites’ urgent Piel imperative שַׁלְּחוּ (‘Send away!’) and jussive וְיָשֹׁב לִמְקֹמוֹ (‘and let it return to its place’—ironically echoing Dagon’s restoration ‘to his place’ in v. 3, except Yahweh returns victorious!). Contains 2× H430 (capitalized ‘God’) and retains the collective first-person singular אֹתִי וְאֶת־עַמִּי (‘me and my people,’ H5971 overriding ‘kinsman’) in OAV. Construct phrase מְהוּמַת־מָוֶת (‘panic of death / deadly panic,’ H4103 + H4194) and כָּבְדָה מְאֹד יַד הָאֱלֹהִים (‘the hand of God was exceedingly heavy,’ echoing v. 6) reach their climax. SWETE LXX (B) replaces ‘hand of God’ with ‘when the ark of the God of Israel entered there’ (ὡς εἰσῆλθεν κιβωτὸς θεοῦ Ἰσραὴλ ἐκεῖ) and pluralizes the pronouns. Extant within 4QSamᵃ (4Q51) bounds (5:8–12)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1SA-05-P2",
+      "is_poetry": false,
+      "analytical": "And the men who did not die were struck with tumors, and [the] cry-for-help of the city went-up [to] the heavens.",
+      "literary": "Those who did not die were afflicted with tumors, and the anguished cry of the city ascended to the heavens.",
+      "dynamic": "Those who survived were stricken with tumors, and the city’s desperate outcry rose up to the sky.",
+      "exegetical_note": "MASORETIC KETIV/QERE (3 of 3 in ch. 5): Token #6 reads Ketiv בעפלים (bāʿŏpālîm, ‘with boils/swellings’) vs Qere בַּטְּחֹרִים (baṭṭĕḥōrîm, ‘with tumors/hemorrhoids’); primary tiers strictly follow Qere. Hophal qatal הֻכּוּ (‘were struck,’ נָכָה H5221) underscores the inescapable sweep of the plague across survivors and dead alike. The closing clause וַתַּעַל שַׁוְעַת הָעִיר הַשָּׁמָיִם (‘and the cry for help of the city went up to the heavens,’ שַׁוְעָה H7775 + locked שָׁמַיִם H8064) deliberately echoes Israel’s own cry from Egyptian bondage in Exod 2:23 (וַתַּעַל שַׁוְעָתָם אֶל־הָאֱלֹהִים)—a thematic bridge directly confirmed when the Philistine priests recall Pharaoh and Egypt in 6:6! Swete LXX (B) expands ‘the men who did not die’ to οἱ ζῶντες καὶ οὐκ ἀποθανόντες (‘the living who did not die’) and renders בַּטְּחֹרִים as εἰς τὰς ἕδρας (‘in their seats/buttocks’). Extant within 4QSamᵃ (4Q51) bounds (5:8–12)."
+    }
+  ]
+}

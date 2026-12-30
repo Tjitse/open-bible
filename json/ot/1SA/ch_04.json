@@ -1,0 +1,221 @@
+{
+  "book_code": "1SA",
+  "book_name": "1 Samuel",
+  "chapter": 4,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1SA-04-P1",
+      "title": "The Defeat at Aphek and the Capture of the Ark",
+      "start_verse": 1,
+      "end_verse": 11
+    },
+    {
+      "id": "1SA-04-P2",
+      "title": "The Death of Eli and the Birth of Ichabod",
+      "start_verse": 12,
+      "end_verse": 22
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1SA-04-P1",
+      "is_poetry": false,
+      "analytical": "And [the] word of Samuel came to all Israel. Now Israel went-out to meet [the] Philistines for battle, and they encamped beside Ebenezer, while [the] Philistines encamped in Aphek.",
+      "literary": "So Samuel’s word reached all Israel. Now Israel marched out to meet the Philistines in battle; they pitched camp beside Ebenezer, while the Philistines camped at Aphek.",
+      "dynamic": "So the word of Samuel reached all Israel. Now Israel marched out to fight the Philistines. The Israelites made camp at Ebenezer, while the Philistines camped at Aphek.",
+      "exegetical_note": "WLC paragraph start (1st of 2 in ch. 4: vv. 1, 18) launching the Ark Narrative (4:1–7:1). CHAPTER 4 AUDIT & VERIFIED QUMRAN BOUNDS: 22 verses (all prose), 370 WLC tokens, strictly 5× H3068 (יְהוָה at vv. 3 [2×], 4, 5, 6: YHWH in OAV, Yahweh in OLV/ODV), 11× H430 (אֱלֹהִים at vv. 4, 7, 8 [2×], 11, 13, 17, 18, 19, 21, 22), 1 Masoretic Ketiv/Qere pair (v. 13), and 22/22 Swete LXX (Codex Vaticanus [B]) aligned. STRICT DSS BOUNDS: 4QSamᵃ (4Q51, DJD XVII) survives strictly at 4:3–4, 9–10, and 12 ONLY (not extant at vv. 1–2, 5–8, 11, 13–22). LEXICAL & TEXTUAL NOTES: Opening clause וַיְהִי דְבַר־שְׁמוּאֵל לְכָל־יִשְׂרָאֵל (‘And the word of Samuel came to all Israel’) caps 3:19–21 before transitioning sharply into the Aphek campaign (without consulting Samuel!). Swete LXX (B) lacks this opening clause here (having expanded 3:21) and opens 4:1 with ‘And it came to pass in those days that the Philistines [ἀλλόφυλοι, ‘foreigners’] gathered for war against Israel.’ Toponym הָאֶבֶן הָעֵזֶר (‘Ebenezer,’ literally ‘the Stone of Help,’ H72—proleptically named prior to 7:12; overriding OSHB ‘stone’ and ‘forasmuch as’ on עַל H5921) lies on the western Ephraimite foothills facing Philistine Aphek (אֲפֵק, H663, modern Tel Aphek/Antipatris)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1SA-04-P1",
+      "is_poetry": false,
+      "analytical": "And [the] Philistines drew-up-in-array to meet Israel, and the battle spread-out, and Israel was struck-down before [the] Philistines; and they struck in the battle-line in the field about four thousand men.",
+      "literary": "The Philistines arrayed their ranks to face Israel. As the fighting widened, Israel broke before the Philistines, who cut down roughly four thousand soldiers in the open field.",
+      "dynamic": "The Philistines deployed their forces to meet Israel, and as the fighting spread, Israel was routed by the Philistines, who killed about four thousand Israelite soldiers on the battlefield.",
+      "exegetical_note": "Military verb עָרַךְ (H6186, ‘draw up in battle array’) pairs with the vivid idiomatic Qal wayyiqtol וַתִּטֹּשׁ הַמִּלְחָמָה (נָטַשׁ H5203, literally ‘and the battle spread out / broke loose’; Swete LXX [B] ἔκλινεν ὁ πόλεμος ‘the battle turned/inclined’). Niphal וַיִּנָּגֶף (נָגַף H5062, ‘was struck down / routed,’ echoed in the lament of v. 3 and the catastrophe of v. 10) records the initial loss of roughly four thousand Israelite troops in the open battlefield (בַמַּעֲרָכָה בַּשָּׂדֶה)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1SA-04-P1",
+      "is_poetry": false,
+      "analytical": "And the people came to the camp, and [the] elders of Israel said, “Why has YHWH struck-us-down today before [the] Philistines? Let us take to ourselves from Shiloh [the] ark of [the] covenant of YHWH, that it [or: he] may come into our midst and save us from [the] palm of our enemies.”",
+      "literary": "Once the people retreated to camp, Israel’s elders asked, “Why did Yahweh strike us down today before the Philistines? Let us fetch the ark of Yahweh’s covenant from Shiloh, so that it enters our midst and rescues us from our enemies’ grip.”",
+      "dynamic": "When the soldiers returned to camp, the elders of Israel asked, “Why did Yahweh strike us down today in battle with the Philistines? Let us fetch the ark of Yahweh’s covenant from Shiloh so that it enters our camp and rescues us from our enemies’ grip.”",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, 4:3–4). Contains 2× H3068 (#1–2 of 5 in ch. 4). Strictly overrides automated OSHB gloss ‘kinsman’ on הָעָם (H5971, ‘the people/troops’). Locked military/camp noun הַמַּחֲנֶה (H4264, ‘the camp’). The elders rightly attribute defeat to Yahweh’s sovereignty (לָמָּה נְגָפָנוּ יְהוָה, ‘Why has Yahweh struck us down?’), yet instead of repentance or prophetic inquiry they summon אֲרוֹן בְּרִית יְהוָה (‘the ark of the covenant of Yahweh’) as a quasi-magical battle talisman: note the stark 3ms subject ambiguity in וְיָבֹא בְקִרְבֵּנוּ וְיֹשִׁעֵנוּ (‘that it [the ark]—or he [Yahweh]—may come into our midst and save us,’ revealing their fatal conflation of the sacred footstool with divine compulsion!). Swete LXX (B) reads τὴν κιβωτὸν τοῦ θεοῦ ἡμῶν (‘the ark of our God’) and shifts the closing pronoun to 2mp σώσει ὑμᾶς (‘save you’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1SA-04-P1",
+      "is_poetry": false,
+      "analytical": "So the people sent [to] Shiloh, and they carried from there [the] ark of [the] covenant of YHWH of Hosts, [who is] enthroned-upon the cherubim; and there [the] two sons of Eli [were] with [the] ark of [the] covenant of God, Hophni and Phinehas.",
+      "literary": "They dispatched men to Shiloh and carried back from there the ark of the covenant of Yahweh of Hosts, enthroned above the cherubim. Eli’s two sons, Hophni and Phinehas, stood there beside the ark of God’s covenant.",
+      "dynamic": "So the troops sent messengers to Shiloh and brought back the ark of the covenant of Yahweh of Hosts, who is enthroned above the cherubim. Eli’s two sons, Hophni and Phinehas, came along with the ark of the covenant of God.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, 4:3–4). Contains H3068 #3 of 5 and 1st of 11× H430 (אֱלֹהִים, ‘God,’ overriding OSHB ‘rulers; judges’). THIRD CANONICAL OCCURRENCE OF יְהוָה צְבָאוֹת (H3068 + H6635, strictly ‘YHWH of Hosts’ in OAV, ‘Yahweh of Hosts’ in OLV/ODV; compare 1:3, 11), here joined for the very first time in Scripture to the majestic royal-temple epithet יֹשֵׁב הַכְּרֻבִים (‘enthroned upon the cherubim,’ Qal active participle of יָשַׁב H3427 + H3742, referencing the two winged golden cherubim flanking the atonement cover in Exod 25:18–22 and recurring in 2 Sam 6:2; 2 Kgs 19:15; Ps 80:2; 99:1; Isa 37:16). Strictly overrides automated OSHB glosses on הָעָם (‘people,’ NOT ‘kinsman’) and פִינְחָס (H6372, simply ‘Phinehas’). The ominous closing mention of Hophni and Phinehas beside the ark signals imminent fulfillment of 2:34. Swete LXX (B) condenses the divine title to Κυρίου καθημένου χερουβείμ (‘of the Lord seated on cherubim’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1SA-04-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when [the] ark of [the] covenant of YHWH came into the camp, that all Israel shouted a great war-shout, so-that the earth resounded.",
+      "literary": "The moment the ark of Yahweh’s covenant entered the camp, all Israel burst into a thunderous war shout that made the ground ring.",
+      "dynamic": "When the ark of the covenant of Yahweh arrived in the camp, all Israel let out such a thunderous war shout that the ground shook.",
+      "exegetical_note": "Contains H3068 #4 of 5. Cognate verb-noun pairing וַיָּרִעוּ … תְּרוּעָה גְדוֹלָה (Hiphil of רוּעַ H7321 + תְּרוּעָה H8643, ‘shouted a mighty war-shout,’ recalling Jericho’s battle shout in Josh 6:5, 20) triggers the vivid Niphal verb וַתֵּהֹם הָאָרֶץ (הוּם H1949, ‘the earth roared/resounded/rang,’ compare 1 Kgs 1:45; Ruth 1:19). Swete LXX (B) shortens the title to κιβωτὸς Κυρίου (‘ark of the Lord’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1SA-04-P1",
+      "is_poetry": false,
+      "analytical": "And [the] Philistines heard [the] sound of the shout, and they said, “What [is the] sound of this great shout in [the] camp of the Hebrews?” And they learned that [the] ark of YHWH had come into the camp.",
+      "literary": "Hearing the sound of the shout, the Philistines asked, “What means this massive uproar in the Hebrew camp?” Then they learned that the ark of Yahweh had arrived in the camp.",
+      "dynamic": "Hearing the uproar, the Philistines asked, “What is the meaning of all this loud shouting in the Hebrew camp?” Then they learned that the ark of Yahweh had arrived in the camp.",
+      "exegetical_note": "Contains H3068 #5 and final occurrence of H3068 in ch. 4 (bringing chapter 4 to its exact verified total of 5; the remainder of the chapter uses H430 אֱלֹהִים exclusively!). First occurrence in 1 Samuel of the ethnic outsider designation הָעִבְרִים (‘the Hebrews,’ H5680, recurring in 4:9; 13:3, 7, 19; 14:11, 21; 29:3—characteristically placed on the lips of non-Israelites such as Egyptians and Philistines, cf. Gen 39:14; Exod 1:16)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1SA-04-P1",
+      "is_poetry": false,
+      "analytical": "And the Philistines feared, for they said, “A god [or: God] has come into the camp!” And they said, “Woe to us! For nothing like this has happened yesterday [or the] day-before.",
+      "literary": "Panic seized the Philistines; they said, “A god has entered the camp! Woe to us!” they cried. “Never before has anything like this happened!",
+      "dynamic": "The Philistines were terrified and exclaimed, “A god has entered their camp! Woe to us! Nothing like this has ever happened before!",
+      "exegetical_note": "Contains 2nd of 11× H430 in ch. 4 (אֱלֹהִים, overriding OSHB ‘rulers; judges; divine ones’). Singular Qal qatal בָּא (‘has come’) with anarthrous אֱלֹהִים captures the Philistines’ terrified polytheistic perspective (‘A god has come’ / ‘God has come,’ immediately pluralized in their panic in v. 8; Swete LXX [B] already pluralizes Οὗτοι οἱ θεοὶ ἥκασιν ‘These gods have come’ and inserts an anomalous Greek exclamation ἐξελοῦ ἡμᾶς, Κύριε, σήμερον ‘Deliver us, O Lord, today’). Hebrew temporal idiom אֶתְמוֹל שִׁלְשֹׁם (literally ‘yesterday, three days ago’ = ‘previously / ever before,’ H865 + H8032) underscores the unprecedented dread."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1SA-04-P1",
+      "is_poetry": false,
+      "analytical": "Woe to us! Who will deliver us from [the] hand of these majestic gods? These [are] they, the gods who struck Egypt with every plague in the wilderness!",
+      "literary": "Woe to us! Who will rescue us from the grasp of these majestic gods? They are the gods who battered Egypt with every plague in the wilderness!",
+      "dynamic": "Woe to us! Who can rescue us from the grip of these mighty gods? These are the very gods who struck down Egypt with every kind of plague in the wilderness!",
+      "exegetical_note": "Contains 2× H430 (#3–4 of 11 in ch. 4)—strictly lowercase plural ‘gods,’ governed unambiguously by plural demonstrative הָאֵלֶּה, plural adjective הָאַדִּירִים (‘majestic/mighty,’ H117), plural pronoun הֵם, and plural Hiphil participle הַמַּכִּים (‘who struck,’ נָכָה H5221; matching Swete LXX [B] τῶν θεῶν τῶν στερεῶν τούτων … οὗτοι οἱ θεοί). CRITICAL OSHB GLOSS TRAP: Strictly overrides the corrupted automated OSHB gloss ‘mouth’ on בַּמִּדְבָּר (מִדְבָּר H4057, ‘in the wilderness’!). Notice the vivid historical realism of the Philistines’ garbled outsider memory, telescoping the plagues in Egypt and Yahweh’s victories in the wilderness into one phrase (Swete LXX [B] smooths this by inserting καί: ἐν πάσῃ πληγῇ καὶ ἐν τῇ ἐρήμῳ ‘with every plague and in the wilderness’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1SA-04-P1",
+      "is_poetry": false,
+      "analytical": "Strengthen-yourselves and become men, [O] Philistines, lest you serve the Hebrews just-as they have served you! Become men and fight!”",
+      "literary": "Strengthen your resolve and act like men, Philistines, lest you end up serving the Hebrews as they have served you. Stand like men and fight!”",
+      "dynamic": "Take courage and fight like men, Philistines, or you will end up serving the Hebrews just as they have served you! Stand firm like men and fight!”",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, 4:9–10). CRITICAL OSHB GLOSS TRAP: Strictly overrides the automated homograph gloss ‘use as food; eat’ on Niphal weqatal וְנִלְחַמְתֶּם (לָחַם H3898, ‘and fight!’). Desperation fuels Philistine resolve through Hithpael imperative הִתְחַזְּקוּ (‘strengthen yourselves / take courage,’ חָזַק H2388) and doubled idiom וִהְיוּ לַאֲנָשִׁים (‘be men / act courageously,’ cf. 1 Cor 16:13). Their reminder כַּאֲשֶׁר עָבְדוּ לָכֶם (‘just as they have served you’) reflects Philistine hegemony over Israel since the era of Samson (Judg 13:1; 15:11). Swete LXX (B) compresses the verse by omitting the middle clause (‘lest you serve the Hebrews… be men’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1SA-04-P1",
+      "is_poetry": false,
+      "analytical": "So [the] Philistines fought, and Israel was struck-down, and they fled, each-man to his tents; and the slaughter was exceedingly great, and there fell from Israel thirty thousand foot-soldiers.",
+      "literary": "The Philistines pressed the fight; Israel collapsed and scattered, every soldier fleeing to his tent. The carnage was immense: thirty thousand Israelite foot soldiers fell.",
+      "dynamic": "So the Philistines fought fiercely, and Israel suffered a crushing defeat, with every soldier fleeing home to his tent. It was a massive slaughter: thirty thousand Israelite foot soldiers fell in battle.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, 4:9–10). Strictly overrides the automated OSHB homograph gloss ‘use as food; eat’ on Niphal wayyiqtol וַיִּלָּחֲמוּ (לָחַם H3898, ‘and they fought’). Idiom אִישׁ לְאֹהָלָיו (‘each man to his tents’ = ‘to his home,’ echoing Judg 7:8; 20:8; 2 Sam 20:1) marks complete military disintegration. Collective adjective רַגְלִי (H7273, ‘foot soldiers / infantry’; Swete LXX [B] ταγμάτων ‘ranks/contingents’) records the staggering loss of שְׁלֹשִׁים אֶלֶף (‘thirty thousand’—seven and a half times the casualties of v. 2, exposing the folly of presuming upon the ark without covenant fidelity)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1SA-04-P1",
+      "is_poetry": false,
+      "analytical": "And [the] ark of God was captured, and [the] two sons of Eli died—Hophni and Phinehas.",
+      "literary": "The ark of God was taken captive, and Eli’s two sons, Hophni and Phinehas, fell dead.",
+      "dynamic": "The ark of God was captured, and Eli’s two sons, Hophni and Phinehas, were both killed.",
+      "exegetical_note": "Contains 5th of 11× H430 in ch. 4 (אֱלֹהִים, ‘God,’ overriding OSHB ‘rulers; judges’) and strictly overrides the offensive legacy OSHB gloss on פִינְחָס (H6372, simply ‘Phinehas’). Delivered in nine stark, unadorned Hebrew words: Niphal pausal נִלְקָח (‘was taken/captured,’ לָקַח H3947) announces the supreme cultic catastrophe of early Israel (recalled centuries later in Ps 78:60–64 and Jer 7:12–14), while the simultaneous deaths of Hophni and Phinehas fulfill the sign of 2:34 to the letter."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1SA-04-P2",
+      "is_poetry": false,
+      "analytical": "And a man of Benjamin ran from the battle-line and came [to] Shiloh on that day, and his garments [were] torn and soil [was] upon his head.",
+      "literary": "That very day a Benjaminite sprinted from the battle line into Shiloh, garments ripped apart and soil heaped on his head.",
+      "dynamic": "That very day a Benjaminite ran from the battlefield to Shiloh, with his clothes torn and dirt poured over his head.",
+      "exegetical_note": "Final extant verse of 4QSamᵃ (4Q51) in ch. 4 (extant strictly at 4:3–4, 9–10, 12; not extant at 4:13–22). Strictly overrides automated OSHB gloss traps on בִּנְיָמִן (H1144 proper name ‘Benjamin,’ NOT ‘son of the right hand’), עַל (H5921 ‘upon,’ NOT ‘forasmuch as’), and רֹאשׁוֹ (H7218 ‘his head,’ NOT ‘Rôsh’). The roughly 20-mile uphill run from Aphek to Shiloh on the same day highlights the urgency of the disaster; torn garments (מַדָּיו קְרֻעִים, H4055 + H7167) and earth/soil heaped on the head (אֲדָמָה עַל־רֹאשׁוֹ, locked H127) are classic Israelite emblems of catastrophic grief (compare Josh 7:6; 2 Sam 1:2; 15:32)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1SA-04-P2",
+      "is_poetry": false,
+      "analytical": "And he came, and behold, Eli [was] sitting upon the seat by [the] side of [the] road watching, for his heart was trembling over [the] ark of God. And the man came to tell [it] in the city, and all the city cried-out.",
+      "literary": "As the runner arrived, Eli sat on his seat beside the road, keeping watch—for his heart was trembling over the ark of God. The moment the man entered the city with the report, an outcry swept the whole city.",
+      "dynamic": "When he arrived, Eli was sitting on his seat beside the road, keeping watch, because his heart was trembling with anxiety over the ark of God. As soon as the runner entered the town and reported what had happened, the entire town erupted in cries of grief.",
+      "exegetical_note": "Contains 6th of 11× H430 in ch. 4 (הָאֱלֹהִים, ‘God,’ overriding OSHB ‘rulers; judges’) and both occurrences of עַל override OSHB ‘forasmuch as.’ MASORETIC KETIV/QERE (sole K/Q in ch. 4): Ketiv יך (likely an early scribal graphic confusion of final kaf ך for dalet ד) vs. Qere יַד (‘by the side [lit. hand] of the road,’ יָד H3027). Primary tiers strictly follow the Masoretic Qere (compare Swete LXX [B] παρὰ τὴν πύλην σκοπεύων τὴν ὁδόν ‘beside the gate watching the road,’ harmonizing with ‘side of the gate’ in v. 18). Adjective חָרֵד (H2730, ‘trembling with dread’) reveals that even in his spiritual weakness Eli’s deepest dread centered upon the ark of God rather than his own sons."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1SA-04-P2",
+      "is_poetry": false,
+      "analytical": "And Eli heard [the] sound of the outcry and said, “What [is the] sound of this uproar?” And the man hurried and came and told Eli.",
+      "literary": "Hearing the wail erupt, Eli asked, “What is this loud commotion?” At once the messenger rushed forward to report to Eli.",
+      "dynamic": "Hearing the outcry, Eli asked, “What is all this commotion?” The messenger hurried over to tell Eli.",
+      "exegetical_note": "Contrasts the sharp collective outcry of mourning (הַצְּעָקָה, H6818) and tumult (הֶהָמוֹן, H1995, ‘roar/uproar’) in Shiloh with Israel’s triumphant battle shout at Aphek (v. 5). Blind Eli can only hear the rising wail from the town before the runner rushes to his seat beside the gate."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1SA-04-P2",
+      "is_poetry": false,
+      "analytical": "Now Eli [was] a son of ninety and eight years, and his eyes were set [fixed], and he could not see.",
+      "literary": "Eli stood at ninety-eight years of age; his eyes had grown fixed, leaving him unable to see.",
+      "dynamic": "Eli was now ninety-eight years old, and his eyes had become fixed in blindness so that he could no longer see.",
+      "exegetical_note": "Strictly overrides TWO automated OSHB gloss traps: (1) עֵינָיו (‘his eyes,’ H5869, NOT ‘spring; partridge-spring’); and (2) קָמָה (Qal qatal of קוּם H6965, ‘stood still / were set/fixed in blindness,’ NOT ‘Leb Qamay’! Compare 1 Kgs 14:4 of blind Ahijah; note singular feminine verb agreeing with dual ‘eyes’). TEXTUAL VARIANT: MT gives Eli’s age as ninety-eight (תִּשְׁעִים וּשְׁמֹנֶה שָׁנָה), whereas Swete LXX (B) reads simply ἐνενήκοντα ἐτῶν (‘ninety years old’) and repeats Eli’s question from v. 14 to the men standing around him."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1SA-04-P2",
+      "is_poetry": false,
+      "analytical": "And the man said to Eli, “I [am] the one-coming from the battle-line, and I fled from the battle-line today.” And he said, “What has happened, my son?”",
+      "literary": "The runner spoke to Eli: “I am the one who came from the battle line; from the battle line I fled today.” “What has taken place, my son?” Eli asked.",
+      "dynamic": "The man told Eli, “I have just come from the battlefield; I fled from the fighting today.” Eli asked him, “What happened, my son?”",
+      "exegetical_note": "Breathless repetition of מִן־הַמַּעֲרָכָה (‘from the battle line,’ H4634, twice in one sentence) conveys the runner’s shock and exhaustion. Eli’s tender inquiry מֶה־הָיָה הַדָּבָר בְּנִי (literally ‘What has the matter been, my son?’) mirrors his paternal vocative to Samuel in 3:6, 16."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1SA-04-P2",
+      "is_poetry": false,
+      "analytical": "And the bearer-of-tidings answered and said, “Israel has fled before [the] Philistines, and also a great slaughter has occurred among the people, and also your two sons have died—Hophni and Phinehas—and [the] ark of God has been captured!”",
+      "literary": "The bearer of news replied, “Israel fled before the Philistines, and the people suffered a terrible slaughter. More than that, both your sons, Hophni and Phinehas, are dead—and the ark of God has been taken!”",
+      "dynamic": "The messenger replied, “Israel has fled before the Philistines, and the army has suffered a terrible slaughter. Moreover, your two sons, Hophni and Phinehas, are dead, and the ark of God has been captured!”",
+      "exegetical_note": "Contains 7th of 11× H430 in ch. 4 (הָאֱלֹהִים, ‘God,’ overriding OSHB ‘rulers; judges’), and strictly overrides automated OSHB glosses on וַיַּעַן (‘answered,’ NOT ‘dwell’), בָעָם (‘people,’ NOT ‘kinsman’), and פִינְחָס (H6372, simply ‘Phinehas’). BITTER LITERARY IRONY: The narrator calls the runner הַמְבַשֵּׂר (Piel participle of בָּשַׂר H1319, normally a ‘herald of glad tidings,’ cf. Isa 52:7; Swete LXX [B] flattens to τὸ παιδάριον ‘the young man’ and omits the names Hophni and Phinehas), who instead delivers four escalating hammer-blows rising to the supreme tragedy: (1) rout, (2) great slaughter (מַגֵּפָה, H4046), (3) death of Hophni and Phinehas, and (4) capture of the ark (note feminine Niphal נִלְקָחָה agreeing with אָרוֹן treated here as feminine, contrast masculine נִלְקָח in vv. 11, 22)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1SA-04-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, as soon as he mentioned [the] ark of God, that he fell from off the seat backward beside [the] side of the gate, and his neck was broken and he died—for the man [was] old and heavy. Now he had judged Israel forty years.",
+      "literary": "The instant the runner named the ark of God, Eli toppled backward off his seat beside the gate. His neck snapped and he died, for he was old and heavy. Forty years he had judged Israel.",
+      "dynamic": "The very moment the messenger mentioned the ark of God, Eli fell backward off his seat beside the gate. His neck broke and he died, for he was an old man and very heavy. He had led Israel as judge for forty years.",
+      "exegetical_note": "WLC paragraph start (2nd of 2 in ch. 4). Contains 8th of 11× H430 in ch. 4 (הָאֱלֹהִים, ‘God,’ overriding OSHB ‘rulers; judges’) and overrides OSHB ‘forasmuch as’ on מֵעַל (H5921). Eli endures the report of military defeat and his sons’ deaths, yet collapses at the mention of the ark (כְּהַזְכִּירוֹ אֶת־אֲרוֹן הָאֱלֹהִים), breaking his neck (hapax מַפְרַקְתּוֹ, H4665; Swete LXX [B] ὁ νῶτος αὐτοῦ ‘his back’). MASTERFUL ROOT WORDPLAY (כָּבֵד): The narrator’s dry explanation כִּי־זָקֵן הָאִישׁ וְכָבֵד (‘for the man was old and heavy,’ H3515) ties together the entire Elide arc—Eli grew ‘heavy/fat’ off the choicest offerings (2:29) while ‘honoring/treating-as-weighty’ (כָּבַד, 2:29–30) his sons above Yahweh, and now his fatal heaviness directly precedes the departure of Israel’s ‘glory/weight’ (כָּבוֹד, vv. 21–22)! CHRONOLOGICAL VARIANT: MT credits Eli with judging Israel forty years (אַרְבָּעִים שָׁנָה, matching the standard Judges generational cycle), whereas Swete LXX (B) reads εἴκοσι ἔτη (‘twenty years’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1SA-04-P2",
+      "is_poetry": false,
+      "analytical": "Now his daughter-in-law, [the] wife of Phinehas, [was] pregnant, near to giving-birth; and she heard the report concerning [the] capture of [the] ark of God and that her father-in-law and her husband had died, and she bowed-down and gave-birth, for her labor-pains turned upon her.",
+      "literary": "Eli’s daughter-in-law, Phinehas’s wife, was with child and near her delivery. Hearing that God’s ark had been captured and that her father-in-law and husband were both dead, she crouched down and gave birth, for sudden labor pains overtook her.",
+      "dynamic": "Now Eli’s daughter-in-law, Phinehas’s wife, was pregnant and near her time to deliver. As news reached her that God’s ark was captured and that both her father-in-law and her husband had died, labor pains suddenly seized her, and she crouched down and gave birth.",
+      "exegetical_note": "Contains 9th of 11× H430 in ch. 4 (הָאֱלֹהִים, ‘God,’ overriding OSHB ‘rulers; judges’). CRITICAL OSHB GLOSS TRAPS OVERRIDDEN: (1) צִרֶיהָ is homograph צִיר III (H6735b, ‘her labor pains / birth pangs,’ cf. Isa 13:8; 21:3; Dan 10:16—NOT automated OSHB gloss ‘envoy; messenger’!); (2) פִּינְחָס (H6372, simply ‘Phinehas’); and (3) עָלֶיהָ (H5921 ‘upon her,’ NOT ‘forasmuch as’). Note the rare syncopated Qal infinitive construct לָלַת (for standard לָלֶדֶת, ‘to give birth,’ יָלַד H3205) and physical verb וַתִּכְרַע (‘she bowed/crouched down’ in childbirth posture, כָּרַע H3766; Swete LXX [B] misreads/renders ἔκλαυσεν ‘she wept’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1SA-04-P2",
+      "is_poetry": false,
+      "analytical": "And about [the] time of her dying, the women-standing over her spoke, “Do not fear, for a son you have borne!” Yet she did not answer and did not set her heart [to it].",
+      "literary": "As death drew near, the women standing around her spoke softly: “Fear not—you have given birth to a son!” Yet she gave no reply and paid it no mind.",
+      "dynamic": "As she lay dying, the women attending her said, “Do not be afraid—you have given birth to a son!” But she did not respond or pay any attention.",
+      "exegetical_note": "Strictly overrides automated OSHB glosses on עָלֶיהָ (H5921 ‘over/beside her,’ NOT ‘forasmuch as’) and עָנְתָה (עָנָה I H6030 ‘answered,’ NOT ‘dwell’). The midwives’ comforting cry אַל־תִּירְאִי כִּי בֵן יָלָדְתְּ (‘Do not fear, for you have borne a son!’) echoes Rachel’s tragic childbirth death verbatim (Gen 35:17), yet whereas Hannah wept for a son in ch. 1, Phinehas’s nameless dying wife cannot even take comfort in a newborn son (וְלֹא־שָׁתָה לִבָּהּ, literally ‘nor did she set her heart’ = ‘paid no heed’) because the ark of God is gone."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1SA-04-P2",
+      "is_poetry": false,
+      "analytical": "And she called the boy Ichabod, saying, “Glory has departed [gone-into-exile] from Israel!”—because of [the] capture of [the] ark of God and because of her father-in-law and her husband.",
+      "literary": "She called the boy Ichabod, saying, “Glory has gone into exile from Israel!”—on account of God’s captured ark, and on account of her father-in-law and her husband.",
+      "dynamic": "She named the boy Ichabod, crying out, “Israel’s glory has gone into exile!”—thinking of the captured ark of God and the deaths of her father-in-law and her husband.",
+      "exegetical_note": "Contains 10th of 11× H430 in ch. 4 (הָאֱלֹהִים, ‘God,’ overriding OSHB ‘rulers; judges’). FAMOUS NAME CRUX (אִי־כָבוֹד, Ichabod, H350): Compound of Hebrew particle אִי (either interrogative ‘Where?’ [‘Where is the glory?’], negative prefix ‘No-’ [‘No-glory / Inglorious,’ cf. Job 22:30], or lament interjection ‘Alas!’) + locked theological noun כָּבוֹד (H3519, ‘glory,’ bringing the כָּבַד/כָּבֵד/כָּבוֹד wordplay from 2:29–30 and 4:18 to its heartbreaking climax!). Verb גָּלָה (H1540, ‘depart / go into exile’) poignantly portrays Yahweh’s glory going into Philistine ‘exile’ along with the ark. Swete LXX (B) transmits the curious transliteration Οὐαὶ βαρχαβώθ (‘Woe, bar-kabod,’ rendering אִי as ‘woe’ and omitting the explanatory speech clause here)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1SA-04-P2",
+      "is_poetry": false,
+      "analytical": "And she said, “Glory has departed [gone-into-exile] from Israel, for [the] ark of God has been captured!”",
+      "literary": "“Glory has gone into exile from Israel,” she said, “for the ark of God has been taken.”",
+      "dynamic": "“Israel’s glory has gone into exile,” she repeated, “because the ark of God has been taken.”",
+      "exegetical_note": "Contains 11th and final H430 in ch. 4 (הָאֱלֹהִים, ‘God,’ overriding OSHB ‘rulers; judges’). Repeating her dying lament without mentioning her father-in-law or husband narrows the chapter’s tragic climax to one devastating theological fact: Israel’s glory (כָּבוֹד, locked H3519) was bound up with Yahweh’s covenant presence, now seemingly carried into exile (גָּלָה) into Philistia—setting the stage for Yahweh’s dramatic self-vindication in Dagon’s temple in ch. 5! Note that Swete LXX (B) reads plural εἶπαν (‘they said’) and τὴν κιβωτὸν Κυρίου (‘the ark of the Lord’)."
+    }
+  ]
+}

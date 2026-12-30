@@ -1,6 +1,6 @@
 # Wave D: Two-Stage Blind Back-Translation Audit — Acts 10–19 (`ACT 10–19`)
 
-- **Scope:** `json/nt\ACT\ch_10.json` – `ch_19.json` (10 chapters, 377 verses)
+- **Scope:** `json/nt/ACT/ch_10.json` – `ch_19.json` (10 chapters, 377 verses)
 - **Method:** Strict Two-Stage Blind Back-Translation Audit
   - **Stage 1 (BLIND):** Extracted and read *only* `verse`, `literary` (`OLV`), and `dynamic` (`ODV`) without consulting `data/nt/ACT/`, `analytical` (`OAV`), or `exegetical_note`. Flagged English awkwardness, internal lexical drift, ungrounded additions, punctuation/quote/bracket compliance, and narrative present-tense verbs.
   - **Stage 2 (Greek Verification & Surgical Fixes):** Cross-checked all 109 flagged verses—plus full automated scans of `exegetical_note`, glossary lemmas, and Greek historical presents—against SR-GNT tokens (`data/nt/ACT/ch_10.json`–`ch_19.json`), `OAV`, `exegetical_note`, `CHARTER.md`, and `data/nt/glossary_synoptics_acts.json`.

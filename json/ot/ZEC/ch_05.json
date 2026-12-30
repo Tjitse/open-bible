@@ -1,0 +1,122 @@
+{
+  "book_code": "ZEC",
+  "book_name": "Zechariah",
+  "chapter": 5,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "ZEC-05-P1",
+      "title": "Sixth Night Vision: The Flying Scroll of the Covenant Curse",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "ZEC-05-P2",
+      "title": "Seventh Night Vision: The Woman in the Ephah Basket",
+      "start_verse": 5,
+      "end_verse": 11
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "ZEC-05-P1",
+      "is_poetry": false,
+      "analytical": "And I turned-back and lifted my eyes and saw, and behold, a flying scroll!",
+      "literary": "Again I lifted my eyes and looked, and there was a flying scroll.",
+      "dynamic": "I looked up once again and saw a scroll flying through the air.",
+      "exegetical_note": "Opens the sixth night vision with a Masoretic paragraph break and the verbal hendiadys וָאָשׁוּב וָאֶשָּׂא (‘and I returned and lifted’ = ‘I lifted again,’ H7725 + H5375). The vision introduces מְגִלָּה עָפָה (‘a flying scroll,’ H4039 + Qal feminine participle of עוּף, H5774). Remarkably, Swete Septuagint Zec.5:1 misreads מְגִלָּה (‘scroll’) as the similar noun מַגָּל (‘sickle’) and renders δρέπανον πετόμενον (‘a flying sickle’—repeating the mistake in 5:2)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "ZEC-05-P1",
+      "is_poetry": false,
+      "analytical": "And he said to me, “What [are] you seeing?” And I said, “I [am] seeing a flying scroll; its length [is] twenty by the cubit, and its width ten by the cubit.”",
+      "literary": "And he asked me, “What do you see?” I answered, “I see a flying scroll, twenty cubits long and ten cubits wide.”",
+      "dynamic": "He asked me, “What do you see?” I replied, “I see a massive flying scroll—thirty feet long and fifteen feet wide.”",
+      "exegetical_note": "Gives the immense dimensions of the unrolled scroll: twenty cubits by ten cubits (עֶשְׂרִים בָּאַמָּה וְרָחְבָּהּ עֶשֶׂר בָּאַמָּה, H520, roughly 30 by 15 feet or 9 by 4.5 meters; Swete Septuagint Zec.5:2 μήκους πήχεων εἴκοσι καὶ πλάτους πήχεων δέκα). These exact proportions match both the Holy Place of the wilderness Tabernacle (Exod 26:16–25) and the entrance vestibule (אוּלָם) of Solomon’s temple (1 Kgs 6:3), visually signaling that the covenant standards of Yahweh’s sanctuary now sweep over the entire land."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "ZEC-05-P1",
+      "is_poetry": false,
+      "analytical": "Then he said to me, “This [is] the curse going-out over [the] face of all the land; for everyone who steals, from this [side] according to it, will be cleaned-out [purged], and everyone who swears [falsely], from this [side] according to it, will be cleaned-out [purged].",
+      "literary": "Then he said to me, “This is the curse that goes out over the face of the whole land; for every thief will be purged away according to what is written on one side, and everyone who swears falsely will be purged away according to what is written on the other side.",
+      "dynamic": "Then he told me, “This is the covenant curse sweeping across the entire land. According to the verdict written on one side, every thief will be banished; and according to the verdict written on the other side, every perjurer will be banished.",
+      "exegetical_note": "Identifies the scroll as הָאָלָה (‘the covenant oath-curse,’ H423; Swete Septuagint Zec.5:3 ἡ ἀρά, recalling Deut 29:19–21; Num 5:23). The verse presents two classic grammatical subtleties: first, the paired spatial phrases מִזֶּה כָּמוֹהָ (‘from this [side] according to it’) indicate writing on both sides of the scroll (cf. Ezek 2:10) or banishment ‘from here’ (out of the land); second, Niphal perfect נִקָּה (from נָקָה, H5352), usually ‘be acquitted / held guiltless,’ here carries its stark primitive sense ‘be emptied out / cleaned out / purged’ (cf. Isa 3:26; Swete renders ἐκδικηθήσεται ‘will be punished,’ adding ἕως θανάτου ‘unto death’ in the first clause). Pairing theft (Exod 20:15, second table of the Decalogue) with perjury (Exod 20:7, first table—expanded in 5:4 as ‘swearing by my name falsely’) represents comprehensive ethical purging across the community."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "ZEC-05-P1",
+      "is_poetry": false,
+      "analytical": "‘I have sent it out’—declaration-of YHWH of Hosts—‘and it will enter into [the] house of the thief and into [the] house of the one swearing by my name to falsehood, and it will lodge in [the] midst of his house and consume it, along-with its timbers and its stones.’”",
+      "literary": "‘I have sent it forth,’ declares Yahweh of Hosts, ‘and it will enter the house of the thief and the house of the one who swears falsely by my name; it will lodge inside his house and consume it—its timbers and its stones alike.’”",
+      "dynamic": "‘I have dispatched this curse,’ declares Yahweh of Hosts, ‘and it will invade the house of every thief and the house of everyone who swears falsely using my name. It will take up residence inside that house and devour it completely—down to its wooden beams and its very stones.’”",
+      "exegetical_note": "Shifts directly into Yahweh’s sovereign voice (Hiphil הוֹצֵאתִיהָ, ‘I have sent it out,’ H3318). The rare feminine perfect consecutive form וְלָנֶה derives from לוּן I (H3885, ‘lodge / stay overnight / abide’; note Swete Septuagint Zec.5:4 καταλύσει ‘will take lodging’), depicting the active covenant curse moving into the wrongdoer’s household and utterly demolishing it (Piel וְכִלַּתּוּ, H3615)—down to its wood and stones (וְאֶת־עֵצָיו וְאֶת־אֲבָנָיו), an unmistakable echo of the priestly demolition of a hopelessly defiled house in Leviticus 14:45."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "ZEC-05-P2",
+      "is_poetry": false,
+      "analytical": "Then the angel who spoke with me went-out and said to me, “Lift-up, pray, your eyes and see what this [is] that [is] going-out.”",
+      "literary": "Then the angel who spoke with me came forward and said to me, “Lift up your eyes now and see what this is that is coming forth.”",
+      "dynamic": "Then the angel who had been speaking with me stepped forward and said, “Look up now and see what is coming into view.”",
+      "exegetical_note": "Opens the seventh night vision, pairing with the sixth vision (5:1–4) as a diptych of purging Judah’s guilt: whereas the flying scroll eliminates active sinners, the ephah vision removes systemic iniquity from the land. The feminine participle הַיּוֹצֵאת (‘this feminine thing going out,’ H3318) anticipates the feminine noun הָאֵיפָה in verse 6 (Swete Septuagint Zec.5:5 τὸ ἐκπορευόμενον τοῦτο)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "ZEC-05-P2",
+      "is_poetry": false,
+      "analytical": "And I said, “What [is] it?” And he said, “This [is] the ephah that [is] going-out.” And he said, “This [is] their eye [appearance] in all the land.”",
+      "literary": "And I asked, “What is it?” He answered, “This is the ephah basket coming forth.” And he added, “This is their appearance throughout all the land.”",
+      "dynamic": "I asked, “What is it?” He answered, “It is a grain-measuring basket coming forward.” Then he added, “This shows what the people really look like across the whole land.”",
+      "exegetical_note": "Introduces הָאֵיפָה (‘the ephah,’ H374; Swete Septuagint Zec.5:6 τὸ μέτρον ‘the measure’), the standard ancient Israelite dry grain container holding roughly 22 liters (about three-fifths of a bushel), evoking commercial fraud and economic greed (cf. Amos 8:5; Mic 6:10). The second clause presents a famous textual crux: Masoretic Text reads זֹאת עֵינָם בְּכָל־הָאָרֶץ (‘This is their eye / appearance / likeness in all the land,’ H5869 עַיִן, used for visual aspect in Lev 13:55; Num 11:7; Ezek 1:4), whereas Swete Septuagint (Αὕτη ἡ ἀδικία αὐτῶν ἐν πάσῃ τῇ γῇ, ‘This is their iniquity in all the land’) and Syriac reflect a single-letter variant עֲוֺנָם (‘their iniquity/guilt,’ swapping yod for waw). The primary tiers follow the Masoretic Text while documenting the ancient textual variant."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "ZEC-05-P2",
+      "is_poetry": false,
+      "analytical": "And behold, a disk [talent] of lead was lifted-up, and this—one woman—[was] sitting in [the] midst of the ephah.",
+      "literary": "And look, a round cover of lead was lifted up, and there was a woman sitting inside the ephah basket.",
+      "dynamic": "Just then the heavy round lead lid was lifted off, and sitting inside the measuring basket was a woman!",
+      "exegetical_note": "Reveals the concealed contents of the container: a כִּכַּר עֹפֶרֶת (‘round disk / talent-weight of lead,’ H3603 + H5777; Swete Septuagint Zec.5:7 τάλαντον μολίβου) is lifted (Niphal participle נִשֵּׂאת, H5375), exposing a solitary female figure (אִשָּׁה אַחַת) seated inside—recalling the posture of a cultic goddess statue inside a shrine-box, an image developed further in verses 8 and 11."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "ZEC-05-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “This [is] Wickedness.” And he cast her into [the] midst of the ephah, and he cast [the] stone [weight] of lead onto its mouth.",
+      "literary": "And he said, “This is Wickedness.” Then he thrust her back into the middle of the ephah basket and slammed the lead weight onto its opening.",
+      "dynamic": "The angel declared, “This woman is Wickedness!” Then he shoved her back down inside the basket and slammed the heavy lead lid shut over its mouth.",
+      "exegetical_note": "Personifies Judah’s entrenched sin and idolatrous temptation as הָרִשְׁעָה (‘Wickedness,’ feminine abstract noun with the article, H7564; Swete Septuagint Zec.5:8 ἡ ἀνομία ‘Lawlessness’). The verb וַיַּשְׁלֵךְ (Hiphil of שָׁלַךְ, H7993, ‘hurl / fling / thrust down,’ repeated twice) conveys decisive containment: she tries to rise when the lid lifts, only to be forced back inside and sealed beneath the אֶבֶן הָעֹפֶרֶת (‘lead stone/weight,’ H68 + H5777; Swete τὸν λίθον τοῦ μολίβου)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "ZEC-05-P2",
+      "is_poetry": false,
+      "analytical": "Then I lifted my eyes and saw, and behold, two women going-out, and wind [was] in their wings; and to them [were] wings like [the] wings of the stork, and they lifted the ephah between the earth and between the heavens.",
+      "literary": "Then I lifted my eyes and looked, and there were two women coming forth with wind in their wings; they had wings like the wings of a stork, and they lifted up the ephah basket between earth and the heavens.",
+      "dynamic": "Then I looked up and saw two other women flying out with the wind surging beneath their wings. Their wings were broad like the wings of a stork, and they hoisted the basket high into the air between earth and sky.",
+      "exegetical_note": "Marks a Masoretic paragraph break introducing the winged removal squad: two female figures borne by רוּחַ (‘wind / spirit,’ H7307) with powerful wings like those of הַחֲסִידָה (‘the stork,’ H2624, a large, strong migratory bird listed as ritually unclean in Lev 11:19 and Deut 14:18—fittingly suited to haul away ritually defiling Wickedness; Swete Septuagint Zec.5:9 renders ἔποπος ‘hoopoe,’ also unclean in Lev 11:19). Note the masculine plural suffix in בְּכַנְפֵיהֶם (‘in their wings,’ referring to feminine ‘two women’)—a well-attested feature of late Biblical Hebrew (recurring in הֵמָּה in 5:10)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "ZEC-05-P2",
+      "is_poetry": false,
+      "analytical": "And I said to the angel who spoke with me, “Where [are] they carrying the ephah?”",
+      "literary": "So I asked the angel who spoke with me, “Where are they taking the ephah basket?”",
+      "dynamic": "I asked the angel who was speaking with me, “Where are they carrying that basket?”",
+      "exegetical_note": "Uses the Hiphil feminine plural participle מוֹלִכוֹת (from הָלַךְ/יָלַךְ, H3212, ‘causing to go / conveying / transporting’; Swete Septuagint Zec.5:10 ἀποφέρουσιν ‘carrying away’) paired with the late-Hebrew masculine pronoun הֵמָּה referring to the two winged women of verse 9."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "ZEC-05-P2",
+      "is_poetry": false,
+      "analytical": "And he said to me, “To build for her a house in [the] land of Shinar; and when it is established, she will be set-down there upon her base.”",
+      "literary": "And he answered me, “To build a house for her in the land of Shinar; and when it is prepared, she will be set down there upon her pedestal.”",
+      "dynamic": "He replied, “To build a shrine for her in the land of Shinar. Once it is ready, the basket will be set down there on its own pedestal.”",
+      "exegetical_note": "Reverses the exile ironically: instead of Judah being exiled to Babylon, Wickedness itself is deported back to אֶרֶץ שִׁנְעָר (‘the land of Shinar,’ H8152, the archaic biblical name for Babylonia associated with Babel’s rebellious tower in Gen 10:10; 11:2 and imperial exile in Dan 1:2; Swete Septuagint Zec.5:11 translates explicitly ἐν γῇ Βαβυλῶνος ‘in the land of Babylon’). The architectural triad—בַיִת (‘house / temple-shrine,’ H1004), Hophal וְהוּכַן (‘established / prepared,’ H3559), and Hophal וְהֻנִּיחָה ... עַל־מְכֻנָתָהּ (‘set down upon her fixed base / pedestal,’ H3240 + H4369)—forms a deliberate parody of temple-building: while Yahweh’s house rises in Jerusalem, Wickedness is banished to an alien pedestal in Shinar. Note WLC writes לָהֿ with rafe (lacking mappiq)."
+    }
+  ]
+}

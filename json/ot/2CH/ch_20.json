@@ -1,0 +1,362 @@
+{
+  "book_code": "2CH",
+  "book_name": "2 Chronicles",
+  "chapter": 20,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2CH-20-P1",
+      "title": "The Coalition Invasion and Jehoshaphat’s Prayer",
+      "start_verse": 1,
+      "end_verse": 13
+    },
+    {
+      "id": "2CH-20-P2",
+      "title": "Jahaziel’s Oracle, the Choir of Praise, and the Victory in the Valley of Beracah",
+      "start_verse": 14,
+      "end_verse": 30
+    },
+    {
+      "id": "2CH-20-P3",
+      "title": "Summary of Jehoshaphat’s Reign and the Wrecked Fleet",
+      "start_verse": 31,
+      "end_verse": 37
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2CH-20-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass after this, the sons of Moab and the sons of Ammon, and with them [some] of the Ammonites, came against Jehoshaphat for battle.",
+      "literary": "After this the Moabites and Ammonites, and with them some of the Ammonites, came against Jehoshaphat for battle.",
+      "dynamic": "After this, the Moabites and Ammonites, joined by some of the Ammonites, marched to wage war against Jehoshaphat.",
+      "exegetical_note": "Masoretic paragraph start (1st of 3 in ch. 20: vv. 1, 14, 31). Chapter 20 overview: 37 prose verses (580 Hebrew words), 23 occurrences of the Tetragrammaton (H3068: vv. 3, 4 [2×], 5, 6, 13, 14, 15, 17 [2×], 18 [2×], 19, 20, 21 [2×], 22, 26, 27, 28, 29, 32, 37), 10 occurrences of Elohim (H430: vv. 6 [2×], 7, 12, 15, 19, 20, 29, 30, 33), zero occurrences of H3069, H3050, or H136, zero Masoretic Ketiv/Qere pairs, and full 37/37 coverage in Swete’s Septuagint. Two textual features merit special note: (1) In Codex Leningradensis, אַחֲרֵי כֵן (‘after this’) is written as a single continuous word (אחריכן) and divided into two words for reading and exegesis (as also in v. 35); (2) Following בְנֵי־מוֹאָב וּבְנֵי עַמּוֹן (‘sons of Moab and sons of Ammon’), MT reads the seemingly redundant מֵהָעַמּוֹנִים (‘some of the Ammonites’, H5984), whereas Swete LXX reads ἐκ τῶν Μειναίων (‘some of the Meunites’), pointing to Hebrew מֵהַמְּעוּנִים (a transposition of ayin and mem; cf. 26:7; 1 Chr 4:41)—an Arabo-Edomite people near Maon and Mount Seir who fit the third coalition member named in vv. 10, 22–23. The translation follows the MT reading transparently."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2CH-20-P1",
+      "is_poetry": false,
+      "analytical": "And [messengers] came and told Jehoshaphat, saying, “A great multitude has-come against you from beyond the sea, from Aram; and behold, they [are] in Hazazon-tamar (that [is], En-gedi).”",
+      "literary": "Some men came and told Jehoshaphat, “A great multitude is advancing against you from beyond the sea, from Aram; even now they are in Hazazon-tamar” (that is, En-gedi).",
+      "dynamic": "Messengers came and reported to Jehoshaphat, “A vast army is marching against you from beyond the Salt Sea, from Aram; they are already at Hazazon-tamar” (that is, En-gedi).",
+      "exegetical_note": "Impersonal third-person plural וַיָּבֹאוּ וַיַּגִּידוּ (‘they came and told’) introduces urgent reconnaissance. Noun הָמוֹן רָב (‘a great multitude/horde’, H1995 + H7227) becomes a keynote of the crisis (vv. 12, 15, 24). MT reads מֵאֲרָם (‘from Aram’, H758; Swete LXX ἀπὸ Συρίας, ‘from Syria’), though geographically the coalition from beyond the Salt Sea (לַיָּם) advanced around its southern tip from Edom (אֱדוֹם, differing by a single dalet/resh graphic swap); the translation retains MT ‘from Aram’. Hazazon-tamar (cf. Gen 14:7) is glossed as En-gedi, the oasis on the western shore of the Salt Sea about twenty-five miles southeast of Jerusalem."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2CH-20-P1",
+      "is_poetry": false,
+      "analytical": "And Jehoshaphat was-afraid, and he set his face to seek YHWH, and he proclaimed a fast over all Judah.",
+      "literary": "Then Jehoshaphat was afraid and set his face to seek Yahweh, and proclaimed a fast throughout all Judah.",
+      "dynamic": "Alarmed by this news, Jehoshaphat resolved to seek Yahweh and proclaimed a fast throughout all Judah.",
+      "exegetical_note": "Idiom וַיִּתֵּן ... אֶת־פָּנָיו לִדְרוֹשׁ לַיהוָה (‘set his face to seek Yahweh’, H5414 + H6440 + H1875; cf. Dan 9:3) models the Chronicler’s ideal response to national threat: turning fear immediately into prayerful seeking rather than foreign alliances. Proclaiming a nationwide fast (צוֹם, H6685; Swete LXX plural ἐκήρυξαν νηστείαν) mobilizes the entire covenant community in repentance and petition (cf. Joel 1:14; Jonah 3:5)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2CH-20-P1",
+      "is_poetry": false,
+      "analytical": "And Judah assembled to seek [help] from YHWH; indeed, from all the cities of Judah they came to seek YHWH.",
+      "literary": "And Judah assembled to seek help from Yahweh; from all the cities of Judah they came to seek Yahweh.",
+      "dynamic": "The people of Judah gathered together to seek help from Yahweh; indeed, people came from every town in Judah to seek Yahweh.",
+      "exegetical_note": "Piel infinitive לְבַקֵּשׁ (‘to seek’, H1245) appears twice, first with מֵיְהוָה (‘from Yahweh’, i.e., seeking help from him) and then with direct object אֶת־יְהוָה (‘Yahweh’ himself)—reinforcing the spiritual unity of king and people across every town in Judah (cf. 7:14; 15:12)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2CH-20-P1",
+      "is_poetry": false,
+      "analytical": "And Jehoshaphat stood in the assembly of Judah and Jerusalem, in the house of YHWH, before the new court,",
+      "literary": "And Jehoshaphat stood in the assembly of Judah and Jerusalem, in the house of Yahweh, before the new court,",
+      "dynamic": "Then Jehoshaphat stood before the assembly of Judah and Jerusalem in the temple of Yahweh, in front of the new courtyard,",
+      "exegetical_note": "Noun קָהָל (‘assembly / congregation’, H6951; Swete LXX ἐκκλησίᾳ) designates the gathered covenant nation at worship. The ‘new court’ (הֶחָצֵר הַחֲדָשָׁה, H2691 + H2319) is mentioned only here in the Old Testament, likely referring to a recently enlarged or renovated outer temple courtyard (perhaps tied to Asa’s temple renewal in 15:8)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2CH-20-P1",
+      "is_poetry": false,
+      "analytical": "and he said, “O YHWH, God of our fathers, [are] you not he, God in the heavens? And you [are] ruling over all the kingdoms of the nations, and in your hand [are] power and might, and [there is] none to take-a-stand with [against] you.",
+      "literary": "and said, “O Yahweh, God of our fathers, are you not God in the heavens? You govern all the kingdoms of the nations; in your hand lie power and might, and none can stand against you.",
+      "dynamic": "and prayed, “Yahweh, God of our ancestors, are you not the God who rules in heaven? You reign over all the kingdoms of the nations. Power and might belong to you, and no one can stand against you.",
+      "exegetical_note": "Jehoshaphat’s prayer (vv. 6–12) is one of the great liturgical compositions of Chronicles, moving from universal sovereignty (v. 6) to covenant history (vv. 7–9) and urgent plea (vv. 10–12). Emphatic pronoun pair אַתָּה־הוּא (‘you are he’) affirms Yahweh’s sole deity (cf. Deut 4:39; 2 Sam 7:28). Pair כֹּחַ וּגְבוּרָה (‘power and might’, H3581 + H1369; Swete LXX ἰσχὺς δυναστείας) echoes David’s doxology in 1 Chr 29:12, and Hithpael לְהִתְיַצֵּב (‘to station oneself / withstand’, H3320) contrasts human inability to stand against God with Judah’s call to ‘stand firm’ in v. 17."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2CH-20-P1",
+      "is_poetry": false,
+      "analytical": "Did not you, our God, drive-out the inhabitants of this land from before your people Israel, and give it to the seed of Abraham your friend [the one loving you] forever?",
+      "literary": "Did you not, our God, drive out the inhabitants of this land before your people Israel, and give it forever to the offspring of Abraham your friend?",
+      "dynamic": "Did you not, our God, drive out the inhabitants of this land before your people Israel and give it forever to the descendants of your friend Abraham?",
+      "exegetical_note": "Hiphil הוֹרַשְׁתָּ (‘you dispossessed / drove out’, from יָרַשׁ, H3423) appeals to the Abrahamic land grant (Gen 13:15; 17:8). Active participle אֹהַבְךָ (literally ‘your lover / the one who loves you’, H157; rendered passively in Swete LXX as τῷ ἠγαπημένῳ σου, ‘your beloved’) is the canonical fountainhead of Abraham’s title ‘friend of God’ (cf. Isa 41:8; Jas 2:23). Note Swete LXX substitutes ὁ κύριος (‘the Lord’) for MT אֱלֹהֵינוּ (‘our God’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2CH-20-P1",
+      "is_poetry": false,
+      "analytical": "And they dwelt in it, and they built for you in it a sanctuary for your name, saying,",
+      "literary": "And they have lived in it and have built for you in it a sanctuary for your name, saying,",
+      "dynamic": "They settled here and built a sanctuary in this land to honor your name, declaring,",
+      "exegetical_note": "Noun מִקְדָּשׁ (‘sanctuary’, H4720; Swete LXX ἁγίασμα) paired with לְשִׁמְךָ (‘for your name’, H8034) invokes the theology of Solomon’s temple dedication (ch. 6), preparing the explicit citation in v. 9."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2CH-20-P1",
+      "is_poetry": false,
+      "analytical": "‘If disaster comes upon us—sword, judgment, or pestilence, or famine—let us stand before this house and before you, for your name [is] in this house, and we will cry-out to you from our distress, and you will hear and save.’",
+      "literary": "‘Should calamity come upon us—sword, judgment, pestilence, or famine—we will stand before this house and before you, for your name dwells in this house, and we will cry to you out of our distress, and you will hear and deliver.’",
+      "dynamic": "‘If calamity strikes us—whether sword, judgment, plague, or famine—we will stand before this temple and before you, for your name dwells in this temple, and we will cry out to you in our distress, and you will hear and rescue us.’",
+      "exegetical_note": "Jehoshaphat distills Solomon’s temple dedication prayer (6:28–30) and Yahweh’s promise (7:12–16) into a covenant pledge. Sequence חֶרֶב שְׁפוֹט וְדֶבֶר וְרָעָב (‘sword, judgment, pestilence, and famine’, H2719 + H8196 + H1698 + H7458) may be read either as four calamities (as in Swete LXX ῥομφαία, κρίσις, θάνατος, λιμός) or with appositional שְׁפוֹט (‘sword of judgment’). Cohortative נַעַמְדָה (‘let us stand / we will stand’) corresponds directly to Judah’s present posture in vv. 5 and 13."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2CH-20-P1",
+      "is_poetry": false,
+      "analytical": "And now, behold, the sons of Ammon and Moab and Mount Seir, whom you did not permit Israel to enter into when they came from the land of Egypt, for they turned-aside from them and did not destroy them—",
+      "literary": "And now look upon the people of Ammon, Moab, and Mount Seir, whose territory you did not permit Israel to enter when they came out of the land of Egypt, so that they turned aside from them and did not destroy them—",
+      "dynamic": "And now look at the Ammonites, the Moabites, and the people of Mount Seir! You did not allow Israel to invade their territory when our ancestors came out of Egypt, so they turned aside from them and did not destroy them.",
+      "exegetical_note": "Jehoshaphat invokes Deut 2:4–19, where Yahweh strictly forbade Israel during the wilderness march to attack Edom (Mount Seir), Moab, or Ammon. Verb נָתַתָּה (‘you gave / permitted’, H5414) with infinitive לָבוֹא בָהֶם (‘to enter against them / invade them’) underscores Israel’s past obedience, heightening the moral injustice of the coalition’s invasion. Note that Swete LXX accidentally drops ‘and Moab’ (reading only υἱοὶ Ἀμμὼν καὶ ὄρος Σηείρ)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2CH-20-P1",
+      "is_poetry": false,
+      "analytical": "behold, they [are] repaying us by coming to drive us out from your possession which you caused us to possess.",
+      "literary": "see how they repay us by coming to drive us out from your possession, which you granted us to possess.",
+      "dynamic": "Yet now see how they are repaying us—coming to drive us out of the land that belongs to you, which you gave us as our inheritance!",
+      "exegetical_note": "Participle גֹּמְלִים (from גָּמַל, ‘repay / deal with’, H1580; Swete LXX ἐπιχειροῦσιν, ‘attempt/undertake’) highlights bitter ingratitude. Wordplay unites יְרֻשָּׁתְךָ (‘your possession’, H3425) with Hiphil הוֹרַשְׁתָּנוּ (‘you caused us to possess’, H3423)—reversing the sense of the same Hiphil verb in v. 7 (‘you dispossessed’ the former inhabitants) and affirming that the land remains fundamentally Yahweh’s own possession."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2CH-20-P1",
+      "is_poetry": false,
+      "analytical": "O our God, will you not judge against them? For [there is] no power in us before this great multitude that [is] coming against us; and we do not know what we shall do, but upon you [are] our eyes.”",
+      "literary": "Our God, will you not judge them? For we have no strength before this vast multitude advancing against us; we do not know what to do, but our eyes are on you.”",
+      "dynamic": "Our God, will you not judge them? We have no power to face this vast army advancing against us. We do not know what to do, but our eyes are fixed on you.”",
+      "exegetical_note": "The climax of Jehoshaphat’s prayer opens with a striking play on his own name (יְהוֹשָׁפָט, ‘Yahweh judges’): הֲלֹא תִשְׁפָּט־בָּם (‘will you not judge them?’, H8199; Swete LXX adds Κύριε before ὁ θεὸς ἡμῶν). Following the confession of helplessness (אֵין בָּנוּ כֹּחַ, ‘there is no strength in us’, H3581, contrasting with God’s כֹּחַ in v. 6), adversative כִּי introduces the classic utterance of dependent faith: וַאֲנַחְנוּ לֹא נֵדַע מַה־נַּעֲשֶׂה כִּי עָלֶיךָ עֵינֵינוּ (‘we do not know what to do, but our eyes are on you’; cf. Ps 25:15; 123:2; 141:8)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2CH-20-P1",
+      "is_poetry": false,
+      "analytical": "And all Judah [were] standing before YHWH, also their little-ones, their wives, and their children.",
+      "literary": "Meanwhile all Judah stood before Yahweh, with their little ones, their wives, and their children.",
+      "dynamic": "All the people of Judah stood there before Yahweh, together with their little ones, their wives, and their children.",
+      "exegetical_note": "Circumstantial participial clause וְכָל־יְהוּדָה עֹמְדִים (‘all Judah standing’) paints a solemn tableau of silent expectancy immediately following the king’s prayer. The explicit inclusion of טַפָּם נְשֵׁיהֶם וּבְנֵיהֶם (‘their little ones, their wives, and their sons/children’, H2945 + H802 + H1121; Swete LXX omits ‘and their children’) recalls national covenant assemblies (Deut 29:10 [EV 29:11]; Josh 8:35)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2CH-20-P2",
+      "is_poetry": false,
+      "analytical": "Then upon Jahaziel son of Zechariah, son of Benaiah, son of Jeiel, son of Mattaniah, the Levite from the sons of Asaph—the Spirit of YHWH came upon him in the midst of the assembly.",
+      "literary": "Then the Spirit of Yahweh came upon Jahaziel son of Zechariah, son of Benaiah, son of Jeiel, son of Mattaniah, a Levite of the sons of Asaph, in the midst of the assembly.",
+      "dynamic": "Then, right there in the middle of the assembly, the Spirit of Yahweh came upon Jahaziel son of Zechariah, son of Benaiah, son of Jeiel, son of Mattaniah, a Levite from the descendants of Asaph.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 3 in ch. 20). Syntactically, Jahaziel’s full five-generation Levitical pedigree stands as a fronted casus pendens resumed by עָלָיו (‘upon him’). As a descendant of Asaph (David’s chief musician and prophetic seer, 1 Chr 25:1–2; 2 Chr 29:30), Jahaziel embodies the Chronicler’s link between Levitical temple musicianship and Spirit-inspired prophecy (רוּחַ יְהוָה, H7307; Swete LXX renders his name Ὀζειήλ)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2CH-20-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “Give-attention, all Judah and inhabitants of Jerusalem and King Jehoshaphat! Thus has-said YHWH to you: ‘You—do not fear and do not be-dismayed because-of this great multitude, for the battle [is] not yours, but God’s.",
+      "literary": "And he said, “Pay heed, all Judah, inhabitants of Jerusalem, and King Jehoshaphat! Thus says Yahweh to you: ‘Do not fear and do not be dismayed before this vast multitude, for the battle is not yours, but God’s.",
+      "dynamic": "He declared, “Listen closely, all Judah, everyone living in Jerusalem, and King Jehoshaphat! This is what Yahweh tells you: ‘Do not be afraid or lose heart at this immense force, for the battle belongs not to you, but to God.",
+      "exegetical_note": "Jahaziel’s prophetic oracle (vv. 15–17) opens with classic holy-war reassurance: אַל־תִּירְאוּ וְאַל־תֵּחַתּוּ (‘do not fear and do not be dismayed’, H3372 + H2865; echoing Deut 1:21; 31:8; Josh 1:9; 1 Chr 22:13). Emphatic pronoun אַתֶּם (‘you’, reflected in Swete LXX ὑμῖν αὐτοῖς) sharpens the contrast with God’s agency in כִּי לֹא לָכֶם הַמִּלְחָמָה כִּי לֵאלֹהִים (‘for the battle is not yours, but God’s’, echoing David before Goliath in 1 Sam 17:47)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2CH-20-P2",
+      "is_poetry": false,
+      "analytical": "Tomorrow go-down against them; behold, they [are] coming-up by the Ascent of Ziz, and you shall find them at the end of the wadi, facing the wilderness of Jeruel.",
+      "literary": "Tomorrow go down against them. They will be coming up by the ascent of Ziz, and you will find them at the end of the valley, facing the wilderness of Jeruel.",
+      "dynamic": "Tomorrow march down against them. They will be climbing up by the Pass of Ziz, and you will come upon them at the end of the gorge, facing the wilderness of Jeruel.",
+      "exegetical_note": "Exact tactical topography authenticates the prophetic oracle: מַעֲלֵה הַצִּיץ (‘the Ascent of Ziz’, H4608 + H6732; Swete LXX Ἁσᾶε) denotes the steep trail climbing northwest from En-gedi onto the Judean plateau toward Tekoa (cf. v. 20), and נַחַל (H5158) is a desert wadi or gorge bordering מִדְבַּר יְרוּאֵל (‘the wilderness of Jeruel’, H4057 + H3385, mentioned only here). Note פְּנֵי (‘in front of / facing’, often ‘east of’ in Hebrew geographical orientation)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2CH-20-P2",
+      "is_poetry": false,
+      "analytical": "[It is] not for you to fight in this [battle]; station-yourselves, stand-firm, and see the salvation of YHWH with you, O Judah and Jerusalem! Do not fear and do not be-dismayed; tomorrow go-out before them, and YHWH [is] with you.’”",
+      "literary": "It is not for you to fight in this conflict; take your stand, hold firm, and witness the salvation of Yahweh for you, O Judah and Jerusalem! Do not fear and do not be dismayed; tomorrow march out to face them, for Yahweh is with you.’”",
+      "dynamic": "You will not have to fight in this battle. Take your positions, stand still, and watch the deliverance of Yahweh on your behalf, Judah and Jerusalem. Do not be afraid or lose heart. Tomorrow march out to face them, for Yahweh is with you.’”",
+      "exegetical_note": "The imperative triad הִתְיַצְּבוּ עִמְדוּ וּרְאוּ אֶת־יְשׁוּעַת יְהוָה (‘take your stand, stand firm, and see the salvation of Yahweh’, H3320 + H5975 + H7200 + H3444) directly recalls Moses’s words at the Red Sea (Exod 14:13), framing Judah’s deliverance as a new Exodus wonder. Preposition עִמָּכֶם (‘with you’) brackets the second half of the verse: Yahweh’s deliverance is ‘with/for you’, because Yahweh himself is ‘with you’."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2CH-20-P2",
+      "is_poetry": false,
+      "analytical": "And Jehoshaphat bowed [with] face to the ground, and all Judah and the inhabitants of Jerusalem fell before YHWH to worship YHWH.",
+      "literary": "Then Jehoshaphat bowed his head with his face to the ground, and all Judah and the inhabitants of Jerusalem fell down before Yahweh, worshiping Yahweh.",
+      "dynamic": "Then Jehoshaphat bowed low with his face to the ground, and all the people of Judah and Jerusalem fell down before Yahweh to worship Yahweh.",
+      "exegetical_note": "Dual אַפַּיִם (literally ‘nostrils / face’, H639) with locative אָרְצָה (‘to the ground’) describes full royal prostration (קָדַד, H6915), immediately echoed by the whole nation falling before Yahweh (לִפְנֵי יְהוָה) to bow down in worship to Yahweh (לְהִשְׁתַּחֲוֺת לַיהוָה, H7812)—expressing faith in the victory before a single enemy falls."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2CH-20-P2",
+      "is_poetry": false,
+      "analytical": "And the Levites, from the sons of the Kohathites and from the sons of the Korahites, rose-up to praise YHWH, the God of Israel, with a loud voice exceedingly-high.",
+      "literary": "And the Levites, of the Kohathites and the Korahites, stood up to praise Yahweh, the God of Israel, with a very loud voice.",
+      "dynamic": "Then the Levites from the Kohathite and Korahite clans stood up and praised Yahweh, the God of Israel, at the top of their voices.",
+      "exegetical_note": "While the people prostrate themselves (v. 18), the Levitical temple singers of the Kohathites (הַקְּהָתִים, H6956) and their sub-clan the Korahites (הַקָּרְחִים, H7145; famed in the superscriptions of Pss 42–49, 84–88) rise (וַיָּקֻמוּ, H6965) to lead Piel praise (לְהַלֵּל, H1984) בְּקוֹל גָּדוֹל לְמָעְלָה (‘with a loud voice to the highest’, H6963 + H1419 + H4605; Swete LXX ἐν φωνῇ μεγάλῃ εἰς ὕψος)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2CH-20-P2",
+      "is_poetry": false,
+      "analytical": "And they rose-early in the morning and went-out to the wilderness of Tekoa; and as they went-out, Jehoshaphat stood and said, “Hear me, O Judah and inhabitants of Jerusalem! Believe in YHWH your God, and you will be established; believe in his prophets, and succeed!”",
+      "literary": "Early in the morning they rose and marched out to the wilderness of Tekoa. As they went forth, Jehoshaphat stood and cried, “Hear me, Judah and inhabitants of Jerusalem! Have faith in Yahweh your God, and you will stand firm; have faith in his prophets, and you will prosper!”",
+      "dynamic": "Early the next morning they set out for the wilderness of Tekoa. As they marched out, Jehoshaphat stood and addressed them: “Listen to me, Judah and citizens of Jerusalem! Trust in Yahweh your God, and you will stand secure; trust his prophets, and you will succeed!”",
+      "exegetical_note": "Tekoa lay about ten miles south of Jerusalem overlooking the Judean wilderness (מִדְבַּר תְּקוֹעַ, H4057 + H8620). Jehoshaphat’s famous exhortation features deliberate paronomasia on the root אָמַן (H539): Hiphil imperative הַאֲמִינוּ (‘believe / trust / hold firm’) paired with Niphal imperfect וְתֵאָמֵנוּ (‘and you will be established / made firm’), directly echoing Isa 7:9 (Swete LXX preserves the wordplay with ἐνπιστεύσατε ... καὶ ἐνπιστευθήσεσθε, and renders ‘his prophets’ as singular προφήτῃ, pointing specifically to Jahaziel). Hiphil imperative וְהַצְלִיחוּ (‘and succeed’, H6743) expresses promised result."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2CH-20-P2",
+      "is_poetry": false,
+      "analytical": "And he took-counsel with the people, and he appointed singers to YHWH and ones praising in holy splendor as [they] went-out before the armed-vanguard, and saying, “Give-thanks to YHWH, for forever [is] his steadfast-love!”",
+      "literary": "After consulting with the people, he appointed singers to Yahweh to offer praise in holy splendor as they marched ahead of the armed vanguard, saying, “Give thanks to Yahweh, for his steadfast love endures forever.”",
+      "dynamic": "After consulting with the people, Jehoshaphat appointed singers to Yahweh to march ahead of the armed troops, offering praise in holy splendor and singing, “Give thanks to Yahweh, for his unfailing love endures forever!”",
+      "exegetical_note": "Niphal וַיִּוָּעַץ (‘consulted with’, H3289) highlights collaborative royal leadership. Polel participle מְשֹׁרֲרִים (‘singers’, H7891) and Piel מְהַלְלִים (‘praisers’, H1984) precede הֶחָלוּץ (‘the armed vanguard’, H2502), turning a military march into a temple liturgy. Phrase לְהַדְרַת־קֹדֶשׁ (‘for/in holy splendor’, H1927 + H6944; cf. 1 Chr 16:29; Ps 29:2; 96:9) can denote either praising Yahweh’s majestic holiness or wearing sacred liturgical attire (Swete LXX αἰνεῖν τὰ ἅγια). The five-word inline prose refrain הוֹדוּ לַיהוָה כִּי לְעוֹלָם חַסְדּוֹ (‘Give thanks to Yahweh, for his steadfast love [חֶסֶד, H2617] endures forever’) echoes 1 Chr 16:34 and Ps 136:1, omitting ‘for he is good’ just as in 7:6."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2CH-20-P2",
+      "is_poetry": false,
+      "analytical": "And at the time they began with a ringing-shout and praise, YHWH set ambushers against the sons of Ammon, Moab, and Mount Seir who were coming against Judah, and they were routed.",
+      "literary": "At the moment they raised their shout and song of praise, Yahweh set ambushes against the forces of Ammon, Moab, and Mount Seir who had marched against Judah, and they were routed.",
+      "dynamic": "At the very moment they began to shout and sing praises, Yahweh set ambushes against the forces of Ammon, Moab, and Mount Seir who had invaded Judah, and they were defeated.",
+      "exegetical_note": "Hiphil הֵחֵלּוּ (from חָלַל III, ‘begin’, H2490) synchronizes Yahweh’s intervention with the very onset of Judah’s רִנָּה וּתְהִלָּה (‘ringing cry and praise’, H7440 + H8416). Piel participle מְאָרְבִים (‘ambushers / liers-in-wait’, H693) leaves the agents mysterious—whether heavenly hosts or confused coalition detachments turning on their own allies (v. 23; Swete LXX interprets it dynamically as ἔδωκεν Κύριος πολεμεῖν τοὺς υἱοὺς Ἀμμὼν ἐπὶ Μωάβ, ‘the Lord caused the Ammonites to fight against Moab’). Niphal וַיִּנָּגֵפוּ (‘they were struck down / routed’, H5062) summarizes the divine victory."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2CH-20-P2",
+      "is_poetry": false,
+      "analytical": "For the sons of Ammon and Moab stood-up against the inhabitants of Mount Seir to devote-to-destruction and to annihilate [them]; and when they had-finished with the inhabitants of Seir, they helped, each against his neighbor, to destruction.",
+      "literary": "For the men of Ammon and Moab rose against the inhabitants of Mount Seir, devoting them to destruction, and when they had made an end of the inhabitants of Seir, they all helped to destroy one another.",
+      "dynamic": "The Ammonites and Moabites turned on the forces from Mount Seir and completely wiped them out. Then, once they had finished off the men of Seir, they turned on one another and helped destroy each other.",
+      "exegetical_note": "Infinitives לְהַחֲרִים וּלְהַשְׁמִיד (‘to devote to destruction [חָרַם, H2763] and annihilate [שָׁמַד, H8045]’) depict total internecine panic reminiscent of Gideon’s Midianite victory (Judg 7:22) and Jonathan’s raid (1 Sam 14:20). The closing clause עָזְרוּ אִישׁ־בְּרֵעֵהוּ לְמַשְׁחִית (‘each helped against his neighbor to destruction’, H5826 + H4889) employs biting irony on the verb עָזַר (‘help’, cf. 18:31; 19:2): the invaders ‘helped’ one another only into mutual ruin."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "2CH-20-P2",
+      "is_poetry": false,
+      "analytical": "And Judah came to the watchtower of the wilderness, and they turned toward the multitude, and behold, they [were] corpses fallen to the ground, and [there was] no survivor.",
+      "literary": "When Judah came to the watchtower of the wilderness, they looked toward the horde, and there were dead bodies fallen on the ground; none had escaped.",
+      "dynamic": "When the forces of Judah reached the lookout overlooking the wilderness, they looked out toward the vast army—and saw only corpses lying strewn across the ground; not a single enemy had escaped.",
+      "exegetical_note": "Noun הַמִּצְפֶּה (‘the watchtower / lookout point’, H4707; Swete LXX τὴν σκοπιάν) was an elevated ridge vantage point overlooking the desert descent. Singular collective Judah shifts smoothly to plural וַיִּפְנוּ (‘they turned/looked’, H6437). Dramatic particle וְהִנָּם (‘and behold, they were!’) unveils פְּגָרִים נֹפְלִים אַרְצָה (‘corpses fallen to the earth’, H6297) with אֵין פְּלֵיטָה (‘no escaped remnant / survivor’, H6413; Swete LXX οὐκ ἦν σωζόμενος)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "2CH-20-P2",
+      "is_poetry": false,
+      "analytical": "And Jehoshaphat and his people came to plunder their spoil, and they found among them in abundance both goods and corpses and precious articles; and they stripped for themselves until [there was] no carrying; and they were three days plundering the spoil, for it [was] vast.",
+      "literary": "When Jehoshaphat and his people came to gather their plunder, they found among them an abundance of supplies, fallen bodies, and precious treasures, and they stripped for themselves more than they could carry. For three days they gathered the spoil, so vast was it.",
+      "dynamic": "Jehoshaphat and his people went down to gather the plunder and found vast amounts of supplies, valuables on the corpses, and precious articles—more than they could carry away. It took them three full days to collect the plunder, because there was so much.",
+      "exegetical_note": "In MT, the list וּרְכוּשׁ וּפְגָרִים וּכְלֵי חֲמֻדוֹת (‘goods and corpses and precious articles’, H7399 + H6297 + H3627 + H2530) includes ‘corpses’ (perhaps signifying possessions found upon the bodies). Several ancient witnesses reflect an easier variant: Swete LXX reads κτήνη πολλὰ καὶ ἀποσκευὴν καὶ σκῦλα καὶ σκεύη ἐπιθυμητά (‘much livestock, baggage, spoils, and precious vessels’), and some later Hebrew manuscripts read וּבְגָדִים (‘and garments’, differing from וּפְגָרִים by graphic similarity of bet/pe and dalet/resh). The translation follows the MT. Idiom לְאֵין מַשָּׂא (‘to no carrying’, H4853) vividly conveys an overwhelming haul requiring three days to strip (Piel וַיְנַצְּלוּ, H5337, recalling Exod 12:36)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "2CH-20-P2",
+      "is_poetry": false,
+      "analytical": "And on the fourth day they assembled at the Valley of Beracah, for there they blessed YHWH; therefore they called the name of that place the Valley of Beracah until this day.",
+      "literary": "On the fourth day they convened in the Valley of Beracah, for there they blessed Yahweh; therefore that place has been named the Valley of Beracah to this day.",
+      "dynamic": "On the fourth day, they gathered in the Valley of Beracah, because there they blessed Yahweh. That is why the place is still called the Valley of Beracah to this day.",
+      "exegetical_note": "Explicit etiological wordplay links עֵמֶק בְּרָכָה (‘Valley of Beracah’, H6010 + H1294, literally ‘Valley of Blessing’; Swete LXX Κοιλὰς εὐλογίας) to Piel בֵּרֲכוּ (‘they blessed’, H1288). Located along the route between Tekoa and Hebron (modern Khirbet Bereikut), the valley memorialized Judah’s bloodless triumph. Niphal נִקְהֲלוּ (‘they assembled’, H6950) frames the victory with the opening assembly (קָהָל) in v. 5."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "2CH-20-P2",
+      "is_poetry": false,
+      "analytical": "Then every man of Judah and Jerusalem returned, with Jehoshaphat at their head, to return to Jerusalem with joy, for YHWH had-made them rejoice over their enemies.",
+      "literary": "Then they returned, every man of Judah and Jerusalem, and Jehoshaphat at their head, returning to Jerusalem with joy, for Yahweh had made them rejoice over their enemies.",
+      "dynamic": "Then all the men of Judah and Jerusalem marched back to Jerusalem with Jehoshaphat at their head, filled with joy because Yahweh had given them reason to rejoice over their enemies.",
+      "exegetical_note": "Cognate wordplay pairs בְּשִׂמְחָה (‘with joy’, H8057) and Piel שִׂמְּחָם (‘had made them rejoice’, H8055; Swete LXX ἐν εὐφροσύνῃ μεγάλῃ, ὅτι εὔφραινεν αὐτούς), highlighting exuberant liturgical celebration (cf. Neh 12:43). Preposition מִן in מֵאוֹיְבֵיהֶם carries comparative/triumphal force (‘over/because of their enemies’)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "2CH-20-P2",
+      "is_poetry": false,
+      "analytical": "And they came [to] Jerusalem with harps and with lyres and with trumpets, to the house of YHWH.",
+      "literary": "They came to Jerusalem with harps and lyres and trumpets, to the house of Yahweh.",
+      "dynamic": "They entered Jerusalem to the music of harps, lyres, and trumpets, marching straight to the temple of Yahweh.",
+      "exegetical_note": "The victory procession returns to the exact sanctuary where the crisis began (v. 5), accompanied by the classic Levitical temple orchestra: נְבָלִים (‘harps / lutes’, H5035, distinct from the homograph ‘skin-bottle’; Swete LXX νάβλαις), כִּנֹּרוֹת (‘lyres’, H3658; κινύραις), and חֲצֹצְרוֹת (‘trumpets’, H2689; σάλπιγξιν; cf. 5:12; 1 Chr 15:28)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "2CH-20-P2",
+      "is_poetry": false,
+      "analytical": "And the dread of God was upon all the kingdoms of the lands when they heard that YHWH had-fought against the enemies of Israel.",
+      "literary": "And the dread of God fell upon all the kingdoms of the lands when they heard that Yahweh had fought against the enemies of Israel.",
+      "dynamic": "The dread of God fell over all the surrounding kingdoms when they heard how Yahweh had fought against the enemies of Israel.",
+      "exegetical_note": "Phrase פַּחַד אֱלֹהִים (‘dread of God’, H6343 + H430; Swete LXX ἔκστασις Κυρίου) forms an exact literary inclusio with 17:10 (‘dread of Yahweh’), framing Jehoshaphat’s reign with divinely granted international security. Notice that the Chronicler refers to Judah here as ‘Israel’ (אוֹיְבֵי יִשְׂרָאֵל), reflecting Judah’s role as true bearer of the covenant heritage."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "2CH-20-P2",
+      "is_poetry": false,
+      "analytical": "So the kingdom of Jehoshaphat was-quiet, and his God gave-rest to him from round-about.",
+      "literary": "Thus the kingdom of Jehoshaphat lay in quietness, and his God granted him rest on every side.",
+      "dynamic": "So Jehoshaphat’s kingdom enjoyed peace, for his God granted him rest on every side.",
+      "exegetical_note": "Verbs וַתִּשְׁקֹט (‘was quiet / undisturbed’, H8252; Swete LXX εἰρήνευσεν) and Hiphil וַיָּנַח (‘gave rest’, from נוּחַ, H5117) express the Chronicler’s crowning covenant blessing of rest from surrounding enemies (cf. 14:5–6; 15:15; 1 Chr 22:9, 18)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "2CH-20-P3",
+      "is_poetry": false,
+      "analytical": "Thus Jehoshaphat reigned over Judah; [he was] a son of thirty-five years when he became-king, and twenty-five years he reigned in Jerusalem; and the name of his mother [was] Azubah daughter of Shilhi.",
+      "literary": "Thus Jehoshaphat reigned over Judah. He was thirty-five years old when he began to reign, and he reigned twenty-five years in Jerusalem. His mother’s name was Azubah daughter of Shilhi.",
+      "dynamic": "So Jehoshaphat reigned over Judah. He was thirty-five years old when he became king, and he reigned in Jerusalem for twenty-five years. His mother’s name was Azubah daughter of Shilhi.",
+      "exegetical_note": "Masoretic paragraph start (3rd of 3 in ch. 20); parallel 1 Kgs 22:41–42. Chronicles places Jehoshaphat’s regnal summary at the end of his narrative (omitting the northern-kingdom synchronism ‘in the fourth year of Ahab’ found in 1 Kgs 22:41). Idiom בֶּן־שְׁלֹשִׁים וְחָמֵשׁ שָׁנָה (‘son of thirty-five years’) is standard Hebrew syntax for age. The queen mother’s name עֲזוּבָה (‘Azubah’, H5806) means ‘forsaken’ (cf. Isa 62:4)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "2CH-20-P3",
+      "is_poetry": false,
+      "analytical": "And he walked in the way of his father Asa and did not turn-aside from it, doing what-was-right in the eyes of YHWH.",
+      "literary": "He walked in the path of his father Asa and did not turn aside from it, doing what was upright in the eyes of Yahweh.",
+      "dynamic": "He followed the path of his father Asa and did not stray from it, doing what was right in the eyes of Yahweh.",
+      "exegetical_note": "Parallel 1 Kgs 22:43a. Singular בְּדֶרֶךְ (‘in the way’, H1870; Swete LXX plural ἐν ταῖς ὁδοῖς) is referred back to by feminine singular suffix מִמֶּנָּה (‘from it’). Infinitive construct לַעֲשׂוֹת (‘doing / to do’) specifies the nature of his fidelity: הַיָּשָׁר בְּעֵינֵי יְהוָה (‘what is straight/right in the eyes of Yahweh’, H3477 + H5869)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "2CH-20-P3",
+      "is_poetry": false,
+      "analytical": "Only, the high-places were not removed; and still the people had not set their heart toward the God of their fathers.",
+      "literary": "The high places, however, were not taken away; the people had not yet set their hearts upon the God of their fathers.",
+      "dynamic": "However, the high places were not eliminated, because the people had still not devoted their hearts to the God of their ancestors.",
+      "exegetical_note": "Parallel 1 Kgs 22:44 [EV 22:43b]. Restrictive אַךְ (‘only / however’, H389) introduces the Chronicler’s explanation reconciling 17:6 (where Jehoshaphat removed pagan high places) with 1 Kgs 22:44 (where high places endured): instead of Kings’ note that the people continued sacrificing there, Chronicles diagnoses the root cause—וְעוֹד הָעָם לֹא־הֵכִינוּ לְבָבָם (‘the people had not yet set their heart’, H3559 + H3824), contrasting popular wavering with Jehoshaphat’s own steadfast heart (19:3)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "2CH-20-P3",
+      "is_poetry": false,
+      "analytical": "Now the rest of the acts of Jehoshaphat, the first and the last, behold, they [are] written in the chronicles of Jehu son of Hanani, which was brought-up [recorded] upon the Book of the Kings of Israel.",
+      "literary": "Now the rest of the acts of Jehoshaphat, from first to last, are written in the chronicles of Jehu son of Hanani, which are recorded in the Book of the Kings of Israel.",
+      "dynamic": "The rest of the events of Jehoshaphat’s reign, from beginning to end, are recorded in the annals of Jehu son of Hanani, which are included in the Book of the Kings of Israel.",
+      "exegetical_note": "Parallel 1 Kgs 22:46 [EV 22:45]. Chronicles cites a prophetic source—דִּבְרֵי יֵהוּא בֶן־חֲנָנִי (‘the chronicles/words of Jehu son of Hanani’, the same seer of 19:2; corrupted in Swete LXX to Ἰησοῦ τοῦ Ἁνανεί)—and specifies via Hophal הֹעֲלָה (from עָלָה, literally ‘was brought up / entered’, H5927) that this monograph was incorporated into ‘the Book of the Kings of Israel’ (the Chronicler’s broader royal archive covering both kingdoms)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "2CH-20-P3",
+      "is_poetry": false,
+      "analytical": "And after this Jehoshaphat king of Judah joined-himself with Ahaziah king of Israel—he acted-wickedly to do [so]—",
+      "literary": "After this Jehoshaphat king of Judah joined with Ahaziah king of Israel, who acted wickedly.",
+      "dynamic": "Later, King Jehoshaphat of Judah entered into an alliance with King Ahaziah of Israel, who was deeply wicked.",
+      "exegetical_note": "Compare 1 Kgs 22:49–50 [EV 22:48–49]. As in v. 1, Codex Leningradensis writes וְאַחֲרֵי כֵן (‘and after this’) as one continuous word (ואחריכן), divided into two words for reading and exegesis. Verb אֶתְחַבַּר (‘joined/allied himself’, H2266) exhibits an Aramaising Hithpael prefix with aleph rather than Hebrew he (contrast regular Hebrew הִתְחַבֶּרְךָ in v. 37). Clause הוּא הִרְשִׁיעַ לַעֲשׂוֹת (‘he acted wickedly in doing’, H7561) characterizes Ahab’s son Ahaziah (cf. 1 Kgs 22:53–54 [EV 22:52–53]); Swete LXX splits the closing infinitive ‘in doing’ (ἐν τῷ ποιῆσαι) onto the start of v. 36."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "2CH-20-P3",
+      "is_poetry": false,
+      "analytical": "and he joined him with himself to make ships to go [to] Tarshish; and they made the ships in Ezion-geber.",
+      "literary": "He joined him in building ships to go to Tarshish, and they built the ships in Ezion-geber.",
+      "dynamic": "Jehoshaphat partnered with him to build ships to sail to Tarshish, and they constructed the fleet at Ezion-geber.",
+      "exegetical_note": "Piel וַיְחַבְּרֵהוּ (‘he joined him [as partner]’, H2266) resumes the joint maritime venture. Whereas 1 Kgs 22:49 [EV 22:48] describes building ‘ships of Tarshish’ (large ocean-going merchant vessels) to sail to Ophir for gold—with Jehoshaphat subsequently refusing Ahaziah’s crew (1 Kgs 22:50)—Chronicles interprets Tarshish itself as the destination (cf. 9:21) and portrays the venture as a sinful joint enterprise built at the Red Sea port of Ezion-geber (עֶצְיוֹן גָּבֶר, H6100, at the northern tip of the Gulf of Aqaba)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "2CH-20-P3",
+      "is_poetry": false,
+      "analytical": "Then Eliezer son of Dodavahu of Mareshah prophesied against Jehoshaphat, saying, “Because-of your joining-yourself with Ahaziah, YHWH has-broken-down your works.” And the ships were shattered and were not able to go to Tarshish.",
+      "literary": "Then Eliezer son of Dodavahu of Mareshah prophesied against Jehoshaphat, saying, “Because you have partnered with Ahaziah, Yahweh has shattered your works.” And the ships were broken to pieces and could not sail to Tarshish.",
+      "dynamic": "Then Eliezer son of Dodavahu from Mareshah prophesied against Jehoshaphat, declaring, “Because you have allied yourself with Ahaziah, Yahweh will shatter what you have built.” So the ships were wrecked and could never sail to Tarshish.",
+      "exegetical_note": "Unique to Chronicles (explaining the shipwreck reported briefly in 1 Kgs 22:49 [EV 22:48]). Eliezer son of Dodavahu (Swete LXX Ἐλειαδὰ ὁ τοῦ Ὠδειά) hailed from Mareshah in the Judean Shephelah (cf. 11:8; 14:8–9). Prophetic perfect פָּרַץ (‘has broken/shattered’, H6555) pronounces inevitable judgment upon the alliance with Ahab’s house, immediately fulfilled in Niphal וַיִּשָּׁבְרוּ (‘were shattered/wrecked’, H7665). Verb עָצְרוּ (literally ‘retained [strength]’, H6113; Swete LXX singular οὐκ ἐδυνάσθη) is a distinctive Late Biblical Hebrew idiom meaning ‘were able’ (cf. 13:20; 14:10; 22:9)."
+    }
+  ]
+}

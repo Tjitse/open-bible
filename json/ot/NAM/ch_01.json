@@ -1,0 +1,155 @@
+{
+  "book_code": "NAM",
+  "book_name": "Nahum",
+  "chapter": 1,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NAM-01-P1",
+      "title": "Superscription",
+      "start_verse": 1,
+      "end_verse": 1
+    },
+    {
+      "id": "NAM-01-P2",
+      "title": "Hymn to the Avenging and Refuge-Giving Yahweh",
+      "start_verse": 2,
+      "end_verse": 8
+    },
+    {
+      "id": "NAM-01-P3",
+      "title": "Judgment on Assyria and Deliverance for Judah",
+      "start_verse": 9,
+      "end_verse": 14
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NAM-01-P1",
+      "is_poetry": false,
+      "analytical": "[An] oracle [burden] concerning Nineveh. [The] book of [the] vision of Nahum the Elkoshite.",
+      "literary": "An oracle concerning Nineveh. The book of the vision of Nahum the Elkoshite.",
+      "dynamic": "This is an oracle concerning Nineveh—the written record of the vision given to Nahum of Elkosh.",
+      "exegetical_note": "Opening Masoretic paragraph presenting a distinctive dual superscription—the sole prose verse in Nahum. The first title, מַשָּׂא נִינְוֵה (‘an oracle [burden] concerning Nineveh,’ H4853 + H5210; Swete Septuagint Λῆμμα Νινευή), announces a weighty judgment pronouncement against the Neo-Assyrian capital, forming an unmistakable canonical diptych with Jonah’s earlier mission to the same city. The second title, סֵפֶר חֲזוֹן נַחוּם הָאֶלְקֹשִׁי (‘the book of the vision of Nahum the Elkoshite,’ H5612 + H2377 + H5151 + H512), is the only prophetic heading calling the work a ‘book’ (סֵפֶר), pointing to crafted literary artistry. Crucially, the prophet’s name נַחוּם derives from נָחַם (‘comfort, console’), creating poignant irony: the book brings deep comfort to oppressed Judah while declaring that Nineveh will find no ‘comforters’ (מְנַחֲמִים, 3:7). The hometown Elkosh remains uncertain—variously linked to a Judean village in the Shephelah (Beit Jibrin), Elkesi in Galilee (mentioned by Jerome; compare Capernaum, ‘village of Nahum’), or modern Alqosh near ancient Nineveh."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NAM-01-P2",
+      "is_poetry": true,
+      "analytical": "A jealous and avenging God [is] YHWH;\navenging [is] YHWH and master of wrath;\navenging [is] YHWH toward his adversaries,\nand reserving [wrath is] he for his enemies.",
+      "literary": "A jealous and avenging God is Yahweh;\nYahweh takes vengeance and is master of wrath;\nYahweh takes vengeance on his adversaries,\nand holds his wrath in reserve for his enemies.",
+      "dynamic": "Yahweh is a jealous and avenging God;\nYahweh executes vengeance and burns with fierce wrath.\nYahweh avenges himself on his adversaries\nand keeps his indignation stored up for his enemies.",
+      "exegetical_note": "Launches a majestic partial or broken alphabetic acrostic hymn of divine theophany (1:2–8) beginning with the first Hebrew letter ʾĀlef (אֵל, ‘God,’ H410). The verse hammers home the participle נֹקֵם יְהוָה (‘avenging is Yahweh,’ נָקַם H5358 + יְהוָה H3068) three times in rapid succession, opening with the rare intensive adjective קַנּוֹא (‘jealous / passionately zealous,’ H7072, attested elsewhere in the Hebrew Bible only at Josh 24:19; echoing Exod 20:5; 34:14). The striking idiom בַּעַל חֵמָה (‘master/lord of wrath,’ H1167 + H2534; Swete Septuagint compresses the first two clauses into Κύριος μετὰ θυμοῦ) portrays controlled sovereign judicial anger rather than capricious temper, reinforced by the participle נוֹטֵר (‘keeps [wrath in reserve],’ נָטַר H5201; cf. Lev 19:18; Jer 3:5; Ps 103:9; LXX renders ἐξαίρων, ‘sweeping away’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NAM-01-P2",
+      "is_poetry": true,
+      "analytical": "YHWH [is] slow to anger and great in power,\nand clearing, YHWH will by-no-means clear [the guilty].\nIn whirlwind and in storm [is] his way,\nand cloud [is the] dust of his feet.",
+      "literary": "Yahweh is slow to anger and great in power;\nyet Yahweh will certainly not acquit the guilty.\nThrough whirlwind and tempest runs his course,\nand cloud is the dust beneath his feet.",
+      "dynamic": "Yahweh is slow to become angry yet immense in power,\nand Yahweh will never let the guilty go unpunished.\nHe marches along the path of the whirlwind and the storm,\nand storm clouds are the dust kicked up by his feet.",
+      "exegetical_note": "Deliberately cites the Sinai self-revelation of Exodus 34:6–7 (compare Jonah 4:2 and Joel 2:13): whereas Jonah bitterly quoted Yahweh’s patience and compassion, Nahum balances the identical opening אֶרֶךְ אַפַּיִם (‘slow to anger,’ H750 + H639) with the covenant-justice clause וְנַקֵּה לֹא יְנַקֶּה (‘and by no means will he clear [the guilty],’ Piel infinitive absolute + imperfect of נָקָה H5352), inserting וּגְדָל־כֹּחַ (‘and great in power,’ H1419 + H3581) in place of Exodus’s ‘abounding in steadfast love’ to announce that decades of divine patience toward bloodthirsty Assyria have reached their reckoning. Masoretic Ketiv/Qere: Ketiv וגדול (plene absolute) vs Qere וּגְדָל (shortened construct before maqqef, וּגְדָל־כֹּחַ). The second half of the verse resumes the alphabetic acrostic at the second letter, Bêt (בְּסוּפָה, ‘in whirlwind,’ H5492 + שְׂעָרָה ‘storm,’ H8183; Swete Septuagint misreads סוּפָה from סוֹף as ἐν συντελείᾳ, ‘in consummation’), depicting storm clouds as mere dust kicked up by the marching Divine Warrior (cf. Ps 18:10–13 [EV 18:9–12])."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NAM-01-P2",
+      "is_poetry": true,
+      "analytical": "He rebukes the sea and dries it up,\nand all the rivers he parches-dry;\nBashan and Carmel languish,\nand [the] blossom of Lebanon languishes.",
+      "literary": "He rebukes the sea and parches it dry;\nhe empties every river to wasteland.\nBashan and Carmel languish,\nand the blossom of Lebanon languishes.",
+      "dynamic": "He rebukes the sea and dries it up,\nand parches every river dry;\nlush Bashan and Mount Carmel wither away,\nand the bright blossoms of Lebanon fade.",
+      "exegetical_note": "Advances the partial acrostic to the third letter, Gîmel (גּוֹעֵר, ‘rebuking,’ גָּעַר H1605), evoking both the Red Sea / Jordan miracles and the Divine Warrior’s mastery over cosmic chaos waters (cf. Ps 106:9; Isa 50:2)—a pointed omen for river-ringed Nineveh (2:7 [EV 2:6]). In the second couplet, the expected fourth letter Dālet is absent in the Masoretic Text, which instead frames the line with an arresting inclusio of the Pulal verb אֻמְלַל (‘languishes / withers,’ אָמַל H535; some scholars conjecture an original Dālet verb such as דָּלַל ‘dwindles’). The three proverbially lush northern regions—בָּשָׁן (Bashan, H1316), כַּרְמֶל (Carmel, H3760; cf. Amos 1:2), and לְבָנוֹן (Lebanon, H3844; exact triad in Isa 33:9)—shrivel at Yahweh’s approach. Swete Septuagint shifts the finite verbs of v. 4a into participles (ἀπειλῶν ... ξηραίνων ... ἐξερημῶν)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NAM-01-P2",
+      "is_poetry": true,
+      "analytical": "Mountains quake before him,\nand the hills melt-away;\nand the earth heaves-up from before his face,\nthe world and all dwelling in it.",
+      "literary": "Mountains shudder before him,\nand the hills melt down;\nthe earth heaves upward from before his face—\nthe whole world and all its inhabitants.",
+      "dynamic": "The mountains shudder before him,\nand the hills melt away;\nthe earth convulses in his presence—\nthe whole world and everyone living in it.",
+      "exegetical_note": "Continues the alphabetic acrostic smoothly across its fifth and sixth letters: Hê (הָרִים, ‘mountains,’ H2022) and Wāw (וַתִּשָּׂא, ‘and it heaves up,’ Qal intransitive of נָשָׂא H5375; cf. Ps 89:10 [EV 89:9]; Hos 13:1). Classic Sinai theophany imagery depicts mountains quaking (רָעַשׁ H7493; cf. Judg 5:5; Mic 1:4) and hills melting (Hithpolel of מוּג H4127; Amos 9:13), while תֵּבֵל וְכָל־יֹשְׁבֵי בָהּ (‘the inhabited world and all who dwell in it,’ H8398 + H3427; cf. Ps 24:1; 98:7) universalizes Yahweh’s judicial appearing. Note that מִמֶּנּוּ here is unambiguously 3ms (‘from/before him,’ matching מִפָּנָיו and v. 6 מִמֶּנּוּ; confirmed by Swete Septuagint ἀπ᾽ αὐτοῦ, which also renders וַתִּשָּׂא as ἀνεστάλη, ‘recoiled / shrank back’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NAM-01-P2",
+      "is_poetry": true,
+      "analytical": "Before his indignation, who can stand?\nAnd who can endure in [the] burning of his anger?\nHis wrath is poured-out like fire,\nand the rocks are shattered-down before him.",
+      "literary": "Who can hold ground before his indignation?\nWho can withstand the blaze of his anger?\nHis wrath pours forth like molten fire,\nand solid cliffs shatter before him.",
+      "dynamic": "Who can stand in the face of his indignation?\nWho can survive the blaze of his anger?\nHis fury pours forth like liquid fire,\nand solid cliffs split apart before him.",
+      "exegetical_note": "Presses the partial acrostic through the seventh and eighth letters: Zayin is slightly displaced behind the preposition in לִפְנֵי זַעְמוֹ (‘before his indignation,’ זַעַם H2195), while the second couplet begins cleanly with Ḥêt in חֲמָתוֹ (‘his wrath,’ חֵמָה H2534). The double rhetorical question echoes Joel 2:11 and Malachi 3:2, combining עָמַד (‘stand,’ H5975) and קוּם (‘rise/endure,’ H6965) before חֲרוֹן אַפּוֹ (‘the burning of his anger,’ H2740 + H639). The molten imagery of wrath poured out like fire (Niphal of נָתַךְ H5413 + אֵשׁ H784) shattering cliffs (Niphal of נָתַץ H5422) recalls Elijah’s Horeb theophany (1 Kgs 19:11). Curiously, Swete Septuagint misreads נִתְּכָה כָאֵשׁ as τήκει ἀρχάς (‘melts dominions/principalities,’ confusing כָאֵשׁ with רֹאשׁ/רָאשִׁים ‘head(s)/rulers’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NAM-01-P2",
+      "is_poetry": true,
+      "analytical": "Good [is] YHWH, for a stronghold in [the] day of distress,\nand he knows [those] seeking-refuge in him.",
+      "literary": "Good is Yahweh—a stronghold in the day of distress;\nhe knows those who shelter in him.",
+      "dynamic": "Yet Yahweh is good—a secure fortress in times of trouble;\nand he cares intimately for those who take refuge in him.",
+      "exegetical_note": "Reaches the ninth acrostic letter, Ṭêt (טוֹב, ‘good,’ H2896), parting the storm clouds with one of the most tender confessions in the prophetic corpus! The same awesome Warrior who shatters rocks (v. 6) is a מָעוֹז (‘stronghold / place of refuge,’ H4581; contrasting with Nineveh’s futile search for a מָעוֹז in 3:11) in the day of צָרָה (‘distress,’ H6869), and covenantally ‘knows’—that is, watches over with personal care (יֹדֵעַ, יָדַע H3045; cf. Ps 1:6)—those who shelter in him (חֹסֵי בוֹ, חָסָה H2620; cf. Ps 2:12). Swete Septuagint renders לְמָעוֹז (‘as a stronghold’) as τοῖς ὑπομένουσιν αὐτόν (‘to those who wait patiently for him’), either paraphrasing freely or reflecting a Hebrew Vorlage linked to קָוָה (‘wait’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NAM-01-P2",
+      "is_poetry": true,
+      "analytical": "But with an overflowing flood he will make a complete-end of her place,\nand his enemies he will pursue [into] darkness.",
+      "literary": "Yet with a sweeping flood he will make an utter end of her place,\nand chase his enemies straight into darkness.",
+      "dynamic": "Yet with an overwhelming flood he will wipe out Nineveh’s site completely,\nand drive his enemies straight into darkness.",
+      "exegetical_note": "Closes the theophany hymn (where the alphabetic sequence fades out around Yôd/Kāf across vv. 8–10) by swinging from refuge for the faithful (v. 7) to total annihilation for Yahweh’s foes. The image of a שֶׁטֶף עֹבֵר (‘an overflowing/sweeping flood,’ H7858 + H5674; cf. Isa 8:8; Dan 11:22) foreshadows the breaching of Nineveh’s river defenses in 2:7 [EV 2:6]. Notice the striking feminine suffix on מְקוֹמָהּ (‘her place,’ H4725), anticipating feminine Nineveh before she is directly named (compare Swete Septuagint, which reads the Hebrew consonants as a participle τοὺς ἐπεγειρομένους, ‘those rising up against him,’ i.e., מִתְקוֹמְמָיו). The closing clause וְאֹיְבָיו יְרַדֶּף־חֹשֶׁךְ (‘and his enemies he will pursue into darkness,’ Piel of רָדַף H7291 + חֹשֶׁךְ H2822) allows ‘darkness’ either as adverbial goal (‘into the darkness [of Sheol]’) or as personified subject (‘darkness will pursue his enemies,’ the syntax adopted by Swete Septuagint διώξεται σκότος)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NAM-01-P3",
+      "is_poetry": true,
+      "analytical": "What do you plot against YHWH?\nA complete-end he [is] making!\nDistress will not rise-up a second-time.",
+      "literary": "What are you plotting against Yahweh?\nHe is bringing an utter end;\naffliction will not rise up a second time.",
+      "dynamic": "What schemes are you devising against Yahweh?\nHe will put an utter end to you;\noppressive trouble will not strike a second time.",
+      "exegetical_note": "Transitions from general cosmic hymn (vv. 2–8) to direct prophetic confrontation, opening with an emphatic rhetorical challenge using the archaic paragogic nun verb תְּחַשְּׁבוּן (‘do you plot/scheme,’ Piel of חָשַׁב H2803; echoed by חֹשֵׁב in v. 11). Repeating v. 8’s keynote noun כָּלָה (‘complete end / total destruction,’ H3617), the oracle declares that Yahweh’s single decisive blow will leave no need for a second stroke—לֹא־תָקוּם פַּעֲמַיִם צָרָה (‘distress/adversity will not arise twice,’ H6965 + H6471 + H6869; cf. 1 Sam 26:8), promising simultaneously final ruin for Assyria and lasting relief for Judah. Swete Septuagint reads the final line with God as subject: οὐκ ἐκδικήσει δὶς ἐπὶ τὸ αὐτὸ ἐν θλίψει (‘he will not take vengeance twice at the same time in affliction’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NAM-01-P3",
+      "is_poetry": true,
+      "analytical": "For even-as tangled thorns,\nand like their liquor drenched-drunk,\nthey will be consumed like stubble completely dry.",
+      "literary": "Though they are like tangled thorns\nand sodden with their strong drink,\nthey will be devoured like thoroughly dry stubble.",
+      "dynamic": "Entangled like dense thornbushes\nand soaked like drunkards in their wine,\nthey will blaze away like completely dry stubble.",
+      "exegetical_note": "One of the most compressed and challenging verses in the Minor Prophets, rich with sharp acoustic wordplay. The opening phrase כִּי עַד־סִירִים סְבֻכִים (‘for even-as tangled thorns,’ סִיר H5518 + Qal passive participle of סָבַךְ H5440) pairs with the alliterative pun וּכְסָבְאָם סְבוּאִים (‘and like their liquor, drenched/drunk,’ סֹבֶא H5435 + סָבָא H5433)—evoking Assyria’s defenders tangled and stupefied in drunken carousing (a motif mirrored in ancient Greek accounts of Nineveh’s fall, Diodorus Siculus 2.26.4, and echoed in 3:11) yet incinerated instantaneously like thoroughly dry stubble (אֻכְּלוּ כְּקַשׁ יָבֵשׁ מָלֵא, Qal passive of אָכַל H398 + קַשׁ H7179 + יָבֵשׁ H3002 + adverbial מָלֵא H4392 ‘fully’). Swete Septuagint reads a notably different text for the first clause—ὅτι ἕως θεμελίου αὐτοῦ χερσωθήσεται (‘for down to its foundation it shall be laid waste’)—and renders the tangled brush as σμῖλαξ περιπλεκομένη (‘entwining bindweed’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NAM-01-P3",
+      "is_poetry": true,
+      "analytical": "From you went-forth one-plotting evil against YHWH,\na counselor of worthlessness [wickedness].",
+      "literary": "From you one went forth who plotted evil against Yahweh,\na counselor of wickedness.",
+      "dynamic": "From you, Nineveh, came forth one who plotted evil against Yahweh,\na schemer of wicked ruin.",
+      "exegetical_note": "Addresses feminine singular Nineveh directly (מִמֵּךְ, ‘from you,’ 2fs) and indicts the Assyrian imperial dynasty—historically epitomized by Sennacherib’s blasphemous campaign against Jerusalem in 701 BCE (2 Kgs 18–19; Isa 36–37)—as חֹשֵׁב עַל־יְהוָה רָעָה (‘one plotting evil against Yahweh,’ echoing v. 9’s verb חָשַׁב H2803) and יֹעֵץ בְּלִיָּעַל (‘a counselor of worthlessness/wickedness,’ יָעַץ H3289 + בְּלִיַּעַל H1100, anticipating the return of בְּלִיַּעַל in 2:1 [EV 1:15]). Swete Septuagint turns the participle into an abstract future noun, ἐκ σοῦ ἐξελεύσεται λογισμὸς κατὰ τοῦ κυρίου (‘out of you shall go forth a scheme against the Lord’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NAM-01-P3",
+      "is_poetry": true,
+      "analytical": "Thus has YHWH said:\n“Though [they are] at-full-strength [intact] and likewise many,\neven so they will be sheared-off and pass-away.\nThough I have afflicted you, I will afflict you no more;",
+      "literary": "Thus says Yahweh:\n“Though they are at full strength and numerous,\neven so they will be cut down and vanish.\nThough I have afflicted you, I will afflict you no more;",
+      "dynamic": "This is what Yahweh declares:\n“Even though Assyria’s forces are intact and vast in number,\nthey will still be cut down and swept away.\nThough I have afflicted you, Judah, I will afflict you no longer;",
+      "exegetical_note": "Opens the second Masoretic paragraph of chapter 1 with the solemn messenger formula כֹּה אָמַר יְהוָה (‘Thus says Yahweh’) and alternates rapidly between Assyria and Judah. The first half pronounces doom on Assyria’s seemingly invincible armies: even though they stand שְׁלֵמִים וְכֵן רַבִּים (‘intact / at full strength and likewise numerous,’ H8003 + H7227), they will be sheared down like shorn wool or mown grass (Niphal נָגֹזּוּ, גָּזַז H1494) and vanish (singular collective וְעָבָר, עָבַר H5674). The second half pivots abruptly to comfort feminine singular Judah (2fs suffix): וְעִנִּתִךְ לֹא אֲעַנֵּךְ עוֹד (‘Though I have afflicted you, I will afflict you no more,’ Piel of עָנָה II ‘afflict, humble,’ H6031). Fascinatingly, Swete Septuagint divided the unspaced Hebrew consonants of v. 12a completely differently—reading מֹשֵׁל מַיִם רַבִּים (‘ruling over many waters,’ κατάρχων ὑδάτων πολλῶν)—and read v. 12b as ‘and your report shall not be heard anymore’ (connecting עִנִּתִךְ to עָנָה ‘answer/hearing’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NAM-01-P3",
+      "is_poetry": true,
+      "analytical": "and now I will break his yoke-bar from upon you,\nand your bonds I will tear-apart.”",
+      "literary": "now I will shatter his yoke bar from off you,\nand snap your chains apart.”",
+      "dynamic": "right now I will break his heavy yoke off your neck\nand snap your shackles apart.”",
+      "exegetical_note": "Completes Yahweh’s direct liberation promise to Judah (2fs) by echoing Isaiah’s classic anti-Assyrian deliverance idiom (Isa 9:3 [EV 9:4]; 10:27; 14:25; cf. Jer 30:8). Yahweh pledges to shatter מֹטֵהוּ (‘his [Assyria’s] yoke bar,’ מוֹט H4132; Swete Septuagint τὴν ῥάβδον αὐτοῦ, ‘his rod/staff’) from Judah’s shoulders and tear apart (Piel אֲנַתֵּק, נָתַק H5423) her מוֹסְרוֹת (‘bonds / vassal shackles,’ H4147), signaling the end of Judean tribute and subjugation to Nineveh."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NAM-01-P3",
+      "is_poetry": true,
+      "analytical": "And YHWH has commanded concerning you:\n“No more will [offspring] be sown from your name;\nfrom [the] house of your gods I will cut-off carved-image and cast-idol;\nI will prepare [make] your grave, for you are vile [of-little-weight].”",
+      "literary": "Yahweh has issued a command concerning you:\n“No descendants will bear your name any longer;\nfrom the house of your gods I will cut off carved image and molten idol;\nI will prepare your grave, for you are found worthless.”",
+      "dynamic": "And Yahweh has issued this decree against you, king of Assyria:\n“No descendant will ever carry on your royal name again.\nFrom the temple of your gods I will destroy every carved image and cast idol.\nI am preparing your grave, for you have proved utterly vile.”",
+      "exegetical_note": "Swings dramatically from feminine Judah (vv. 12b–13) to masculine singular address (עָלֶיךָ, ‘concerning you,’ 2ms) targeting the king of Assyria himself! Three devastating curses strike at the very foundations of Assyrian royal ideology: (1) dynastic extinction—לֹא־יִזָּרַע מִשִּׁמְךָ עוֹד (‘no longer will anything be sown from your name,’ Niphal of זָרַע H2232 + שֵׁם H8034); (2) temple desecration—cutting off פֶּסֶל וּמַסֵּכָה (‘carved image and cast molten idol,’ H6459 + H4541; cf. Deut 27:15) from בֵּית אֱלֹהֶיךָ (‘the house of your gods/god,’ the sole occurrence of אֱלֹהִים H430 in Nahum; recalling Sennacherib’s assassination in the temple of his god Nisroch in 2 Kgs 19:37); and (3) ignominious burial—אָשִׂים קִבְרֶךָ כִּי קַלּוֹתָ (‘I will make your grave, for you are vile/lightweight,’ קָלַל H7043 ‘be slight, despised, weighed and found wanting’). Remarkably, Swete Septuagint reads the final clause as ὅτι ταχεῖς (‘for swift...’, taking קַלּוֹתָ in its primary sense ‘swift’ rather than ‘vile’) right before Nah 1:15’s herald feet!"
+    }
+  ]
+}

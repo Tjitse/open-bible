@@ -1,0 +1,287 @@
+{
+  "book_code": "EZK",
+  "book_name": "Ezekiel",
+  "chapter": 12,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EZK-12-P1",
+      "title": "Sign-Act: Packing for Exile and Digging Through the Wall",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "EZK-12-P2",
+      "title": "Interpretation: The Prince’s Nighttime Flight and Captivity in Babylon",
+      "start_verse": 8,
+      "end_verse": 16
+    },
+    {
+      "id": "EZK-12-P3",
+      "title": "Sign-Act: Eating Bread with Trembling and Drinking Water with Anxiety",
+      "start_verse": 17,
+      "end_verse": 20
+    },
+    {
+      "id": "EZK-12-P4",
+      "title": "Refutation of Skeptical Proverbs: No More Delay",
+      "start_verse": 21,
+      "end_verse": 28
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EZK-12-P1",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to me, saying:",
+      "literary": "And the word of Yahweh came to me, saying:",
+      "dynamic": "The word of Yahweh came to me:",
+      "exegetical_note": "Standard word-event formula וַיְהִי דְבַר־יְהוָה אֵלַי לֵאמֹר (H1697 + H3068; Swete LXX Καὶ ἐγένετο λόγος Κυρίου πρὸς μὲ λέγων), launching a new cycle of enacted prophecies and disputation oracles in Babylon following the petuchah closing ch. 11."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EZK-12-P1",
+      "is_poetry": false,
+      "analytical": "“Son of man, in [the] midst of [the] house of rebellion you [are] dwelling, who have eyes to see and do not see, [who] have ears to hear and do not hear; for a house of rebellion [are] they.",
+      "literary": "“Son of man, you live among a house of rebellion—people who possess eyes for seeing yet never see, and ears for hearing yet never hear; for a house of rebellion they are.",
+      "dynamic": "“Mortal, you are living among a rebellious people. They have eyes meant for seeing, yet they refuse to look; they have ears meant for hearing, yet they refuse to listen—for they are a thoroughly rebellious people.",
+      "exegetical_note": "Reprises Ezekiel’s signature indictment בֵּית הַמֶּרִי / בֵּית מְרִי (‘house of rebellion / rebellious house’, מְרִי H4805, occurring 16× in Ezekiel out of 23× OT; compare 2:5–8; 3:9, 26–27). Notably, Swete LXX renders the first occurrence ἐν μέσῳ τῶν ἀδικιῶν αὐτῶν (‘in the midst of their iniquities’) and the second οἶκος παραπικραίνων (‘a provoking/rebellious house’). The paired sensory diagnosis עֵינַיִם לָהֶם לִרְאוֹת וְלֹא רָאוּ אָזְנַיִם לָהֶם לִשְׁמֹעַ וְלֹא שָׁמֵעוּ (‘eyes to see and they have not seen, ears to hear and they have not heard’) echoes Deut 29:3 [EV 29:4], Isa 6:9–10, and Jer 5:21, and is recalled directly in the Gospels (Mark 8:18 Ὀφθαλμοὺς ἔχοντες, οὐ βλέπετε; Καὶ ὦτα ἔχοντες, οὐκ ἀκούετε; compare Matt 13:13)—explaining why Yahweh again resorts to stark visual street-theater (vv. 3–7)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EZK-12-P1",
+      "is_poetry": false,
+      "analytical": "Therefore you, son of man, make for yourself baggage [articles] of exile, and go-into-exile by-day before their eyes; and you will go-into-exile from your place to another place before their eyes; perhaps they will see [perceive], though a house of rebellion [are] they.",
+      "literary": "Therefore, son of man, pack yourself gear for exile, and march into exile by day in their sight; relocate as an exile from your dwelling to another place in their sight. Perhaps they will perceive it, even though they are a house of rebellion.",
+      "dynamic": "So then, mortal, pack a bundle for exile and set out in broad daylight while they watch. Move as an exile from where you live to another place right before their eyes. Perhaps they will finally perceive what is coming, rebellious people though they are.",
+      "exegetical_note": "Pairs the cognate noun and verb גּוֹלָה (‘exile’, H1473, occurring 11× in Ezekiel) and גָּלָה (‘go into exile’, H1540) in כְּלֵי גוֹלָה וּגְלֵה (‘baggage/gear of exile, and go into exile’; Swete LXX σκεύη αἰχμαλωσίας). The adverb אוּלַי (‘perhaps’, H194; Swete LXX ὅπως εἰδῶσιν ‘so that they may know’) occurs strictly once in the entire book of Ezekiel—a brief flash of pastoral hope—with concessive כִּי (‘even though they are a rebellious house’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EZK-12-P1",
+      "is_poetry": false,
+      "analytical": "And you will bring-out your baggage [articles] like baggage of exile by-day before their eyes; and you yourself will go-out in the evening before their eyes, like [the] goings-forth of exile.",
+      "literary": "You will bring out your baggage by day in their sight, as baggage for exile; and you yourself will go out in the evening in their sight, like those who go forth into exile.",
+      "dynamic": "Bring out your packed belongings in broad daylight as an exile’s bundle while they watch; then at evening, slip out in front of them like captives being marched into exile.",
+      "exegetical_note": "Contrasts daytime preparation (יוֹמָם, H3119, assembling the visible bundle outside his house) with nighttime departure (בָעֶרֶב, H6153), mimicking the furtive escape of Zedekiah from besieged Jerusalem (v. 12). The plural construct phrase כְּמוֹצָאֵי גּוֹלָה (‘like the goings-forth of exile’, מוֹצָא H4161; Swete LXX ὡς ἐκπορεύεται αἰχμάλωτος ‘as a captive goes forth’) conveys the manner in which deportees march out."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EZK-12-P1",
+      "is_poetry": false,
+      "analytical": "Before their eyes, dig for yourself through the wall and bring-[it]-out through it.",
+      "literary": "In their sight dig through the wall and carry your baggage out through it.",
+      "dynamic": "While they watch, dig an opening through the wall of your house and carry your pack out through it.",
+      "exegetical_note": "Uses חָתַר (‘dig/break through’ a sun-dried mudbrick wall, H2864, occurring 8× OT, 5× in Ezekiel: 8:8 bis; 12:5, 7, 12; Swete LXX διόρυξον). Hiphil וְהוֹצֵאתָ (‘and bring [it] out’, יָצָא H3318, with implied object כֵּלֶיךָ ‘your baggage’ from v. 4) portrays carrying the bundle through the breached wall rather than exiting through the doorway, foreshadowing the breaching of Jerusalem’s outer wall (2 Kgs 25:4). Swete LXX renders intransitively as διεξελεύσῃ δι᾽ αὐτοῦ (‘you will pass out through it’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EZK-12-P1",
+      "is_poetry": false,
+      "analytical": "Before their eyes, upon [your] shoulder you will lift-[it], in the thick-darkness you will bring-[it]-out; your face you will cover so-that you will not see the land; for a portent [sign] I have set [given] you to [the] house of Israel.”",
+      "literary": "In their sight, hoist it onto your shoulder and carry it out in the dusk; cover your face so you may not see the land, because I have set you as a portent for the house of Israel.”",
+      "dynamic": "While they watch, hoist your pack onto your shoulder and carry it out in the deep dark. Cover your face so that you cannot look upon the land, because I have appointed you as a living sign to the house of Israel.”",
+      "exegetical_note": "Accumulates stark visual details enacted לְעֵינֵיהֶם (‘before their eyes’—repeated seven times across vv. 3–7: 12:3 bis, 12:4 bis, 12:5, 12:6, 12:7!). The rare feminine noun עֲלָטָה (‘thick darkness / dusk’, H5939) occurs strictly 4× in the entire OT—Gen 15:17 and right here in Ezek 12:6, 7, 12 (Swete LXX interprets it adjectivally as κεκρυμμένος ‘concealed’, and passivizes תִּשָּׂא as ἀναλημφθήσῃ ‘you will be carried on shoulders’). The noun מוֹפֵת (‘portent / living sign’, H4159, occurring 4× in Ezekiel: 12:6, 11; 24:24, 27; Swete LXX τέρας) designates Ezekiel’s own body and actions as an embodied prophecy of Judah’s impending fate."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EZK-12-P1",
+      "is_poetry": false,
+      "analytical": "And I did so, according-to what I was-commanded: my baggage [articles] I brought-out like baggage of exile by-day, and in the evening I dug for myself through the wall by hand; in the thick-darkness I brought-[it]-out, upon [my] shoulder I lifted-[it] before their eyes.",
+      "literary": "So I did just as I was commanded: I brought out my baggage by day, as baggage for exile, and in the evening I dug through the wall with my bare hands; in the dark I carried it out, lifting it onto my shoulder in their sight.",
+      "dynamic": "I carried out everything just as I had been commanded. During the day I brought out my belongings packed for exile, and in the evening I dug a hole through the wall with my bare hands. In the deep darkness I carried my bundle out and lifted it onto my shoulder while they all watched.",
+      "exegetical_note": "Records Ezekiel’s silent, unhesitating obedience (וָאַעַשׂ כֵּן כַּאֲשֶׁר צֻוֵּיתִי, Pual of צָוָה H6680; compare 24:18; 37:7) and supplies one extra vivid detail absent from the command in v. 5: בְּיָד (‘by hand / with my bare hands’, H3027—omitted in Swete LXX), heightening the desperate urgency of clawing through the mudbrick wall. A Masoretic petuchah closes the enacted sign before the morning interpretation."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EZK-12-P2",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to me in the morning, saying:",
+      "literary": "And in the morning the word of Yahweh came to me, saying:",
+      "dynamic": "The next morning, the word of Yahweh came to me:",
+      "exegetical_note": "Opens the interpretation phase בַּבֹּקֶר (‘in the morning’, H1242; Swete LXX τὸ πρωί), mirroring the timing of 24:18–19: Ezekiel performs the baffling sign-act in silence overnight so that curiosity builds among the exiles by daybreak."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EZK-12-P2",
+      "is_poetry": false,
+      "analytical": "“Son of man, have not [the] house of Israel, the house of rebellion, said to you, ‘What [are] you doing?’",
+      "literary": "“Son of man, has not the house of Israel, that house of rebellion, asked you, ‘What are you doing?’",
+      "dynamic": "“Mortal, has not the house of Israel, that rebellious people, asked you, ‘What on earth are you doing?’",
+      "exegetical_note": "The people’s blunt question מָה אַתָּה עֹשֶׂה (‘What are you doing?’; compare 24:19; Swete LXX Τί σὺ ποιεῖς;) confirms that the sign-act has punctured their apathy and created the opening for Yahweh’s oracle."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EZK-12-P2",
+      "is_poetry": false,
+      "analytical": "Say to them, ‘Thus says Lord YHWH: [Concerning] the prince [is] this oracle [burden] in Jerusalem, and all [the] house of Israel who [are] in their midst.’",
+      "literary": "Say to them, ‘Thus says the Lord Yahweh: This oracle concerns the prince in Jerusalem and all the house of Israel who are in it.’",
+      "dynamic": "Tell them, ‘This is what Sovereign Yahweh says: This weighty oracle concerns the prince in Jerusalem and all the people of Israel still living there.’",
+      "exegetical_note": "Executes a brilliant Hebrew wordplay on root √nśʾ (‘lift up / carry’): הַנָּשִׂיא (BDB נָשִׂיא I ‘the lifted-up one / prince’, H5387, distinct from homograph נָשִׂיא II ‘rising mist/vapor’) stands right beside הַמַּשָּׂא הַזֶּה (BDB מַשָּׂא III ‘this oracle/pronouncement’, H4853b, echoing מַשָּׂא II ‘load/burden’, H4853a, and the shoulder-carried bundle of vv. 6–7, 12!). Ezekiel deliberately calls King Zedekiah הַנָּשִׂיא (‘the prince’) rather than מֶלֶךְ (‘king’) because Babylonia’s vassal ruled while exiled King Jehoiachin still lived (1:2). Swete LXX misread הַמַּשָּׂא as a second royal title, rendering Ὁ ἄρχων καὶ ὁ ἀφηγούμενος (‘the ruler and the leader’). Contains אֲדֹנָי יְהֹוִה (H136 + H3069; Swete LXX doubles κύριος Κύριος), and WLC notes a Leningrad Codex vs. BHS vowel variation on בִּירוּשָׁלִַם."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EZK-12-P2",
+      "is_poetry": false,
+      "analytical": "Say, ‘I [am] your portent [sign]; just-as I have done, so it will be-done to them: into the exile, into the captivity they will go.",
+      "literary": "Say, ‘I am a portent for you: just as I have done, so it will be done to them; into exile, into captivity they will march.",
+      "dynamic": "Tell them, ‘I am a living sign for you: just as I have acted out, so it will happen to them—they will march away into exile and captivity.",
+      "exegetical_note": "Applies the enacted portent directly: אֲנִי מוֹפֶתְכֶם (‘I am your sign/portent’, H4159; Swete LXX ἐγὼ τέρατα ποιῶ ‘I perform signs’). The asyndetic closing pair בַּגּוֹלָה בַשְּׁבִי יֵלֵכוּ (‘into exile, into captivity they will go’, H1473 + H7628a; Swete LXX inserts καί) drives home the stark finality of the 586 BCE deportation."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EZK-12-P2",
+      "is_poetry": false,
+      "analytical": "And the prince who [is] in their midst—onto [his] shoulder he will lift-[it] in the thick-darkness and go-out; through the wall they will dig to bring-[him]-out through it; his face he will cover so-that he himself will not see the land with [the] eye.",
+      "literary": "And the prince who is among them will lift his baggage onto his shoulder in the dark and go out; they will dig through the wall to bring him out through it. He will cover his face so that he will not look upon the land with his eyes.",
+      "dynamic": "And the prince who is among them will hoist his pack onto his shoulder in the deep dark and slip out. His attendants will dig through the wall to get him out through it. He will cover his face so that he cannot see the land with his own eyes.",
+      "exegetical_note": "Decodes each gesture of vv. 5–7 as a prophecy of King Zedekiah’s nocturnal breakout during the fall of Jerusalem (586 BCE, 2 Kgs 25:4–7; Jer 39:4–7; 52:7–11). Plural יַחְתְּרוּ (‘they will dig’, H2864; Swete LXX singular διορύξει) depicts Zedekiah’s attendants breaching the wall for his escape. The compressed closing clause יַעַן אֲשֶׁר לֹא־יִרְאֶה לַעַיִן הוּא אֶת־הָאָרֶץ (‘so that he himself will not see the land with the eye’, emphatic הוּא + articular לַעַיִן, H5869, where WLC marks an accent discrepancy in Leningrad Codex vs. BHS) is rendered by Swete LXX as two clauses: ὅπως μὴ ὁραθῇ ὀφθαλμῷ, καὶ αὐτὸς τὴν γῆν οὐκ ὄψεται (‘so that he may not be seen by any eye, and he himself will not see the land’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EZK-12-P2",
+      "is_poetry": false,
+      "analytical": "And I will spread-out my net over him, and he will be-caught in my snare [hunting-net]; and I will bring him to Babylon, [the] land of [the] Chaldeans, yet it he will not see, and there he will die.",
+      "literary": "I will fling my net over him, and he will be trapped in my snare; I will lead him off to Babylon, the land of the Chaldeans—yet he will never lay eyes on it, and there he will die.",
+      "dynamic": "I will throw my net over him, and he will be trapped in my snare. I will bring him to Babylon, the land of the Babylonians—yet he will never see it, and there he will die.",
+      "exegetical_note": "Casts Yahweh himself as the royal hunter deploying רִשְׁתִּי (‘my net’, H7568) and בִּמְצוּדָתִי (‘in my snare / hunting net’, BDB מְצוּדָה I H4686a, distinct from homograph מְצוּדָה II ‘stronghold’; repeated verbatim at 17:20; Swete LXX ἐν τῇ περιοχῇ μου ‘in my enclosure/siege’). The cryptic paradox וְאוֹתָהּ לֹא־יִרְאֶה וְשָׁם יָמוּת (‘yet it [feminine, referring to Babylon/the land] he will not see, and there he will die’) received chilling literal fulfillment when Nebuchadnezzar had Zedekiah deprived of sight at Riblah before transporting him in chains to Babylon, where he died in prison (2 Kgs 25:7; Jer 52:11)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EZK-12-P2",
+      "is_poetry": false,
+      "analytical": "And all who [are] around him—his helpers [help]—and all his military-bands I will scatter to every wind, and a sword I will unsheathe [empty-out] after them.",
+      "literary": "And all who surround him—his helpers and every rank of his troops—I will scatter to every wind, and draw out a sword in pursuit of them.",
+      "dynamic": "I will scatter to every wind all the attendants surrounding him—every helper and every battalion of his army—and I will pursue them with a drawn sword.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv reads עזרה (reflecting either an archaic 3ms suffix -ōh or 3fs ‘her help’), whereas Masoretic Qere (followed here) reads masculine 3ms עֶזְרוֹ (‘his help / his helpers’, abstract for concrete, H5828; Swete LXX τοὺς βοηθοὺς αὐτοῦ). Features the Ezekiel-exclusive noun אֲגַפָּיו (‘his military bands/troops’, אַגָּף H102, occurring strictly 7× in the entire OT—all 7 in Ezekiel: 12:14; 17:21; 38:6 bis, 9, 22; 39:4—an Akkadian loanword from agappu ‘wing [of an army]’; Swete LXX τοὺς ἀντιλαμβανομένους αὐτοῦ ‘his supporters’). Closes with Ezekiel’s recurring pursuit idiom וְחֶרֶב אָרִיק אַחֲרֵיהֶם (Hiphil of רוּק H7324 ‘empty out [from the sheath]’, matching 5:2, 12)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EZK-12-P2",
+      "is_poetry": false,
+      "analytical": "And they will know that I [am] YHWH, when I disperse them among the nations and scatter them through the lands.",
+      "literary": "Then they will know that I am Yahweh, when I disperse them among the nations and scatter them through the countries.",
+      "dynamic": "Then they will know that I am Yahweh, when I disperse them among the nations and scatter them across foreign lands.",
+      "exegetical_note": "Pairs Ezekiel’s recognition formula (וְיָדְעוּ כִּי־אֲנִי יְהוָה, H3045 + H3068) with two synonymous verbs of dispersion—Hiphil infinitive בַּהֲפִיצִי (פּוּץ H6327a) and Piel weqatal וְזֵרִיתִי (זָרָה H2219, ‘winnow/scatter’; compare 5:2, 12; 6:8)—showing that exile itself becomes the crucible in which Yahweh’s sovereignty is acknowledged."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EZK-12-P2",
+      "is_poetry": false,
+      "analytical": "Yet I will leave-over from them men of number [a few] from sword, from famine, and from pestilence, so-that they may recount all their abominations among the nations where they come there; and they will know that I [am] YHWH.’”",
+      "literary": "Yet I will leave a countable few of them spared from sword, famine, and pestilence, so that among the nations where they arrive they will recount every one of their abominations; and they will know that I am Yahweh.’”",
+      "dynamic": "Yet I will spare a small number of them from sword, famine, and plague, so that among the nations where they go they may openly recount all their detestable deeds; and then they will know that I am Yahweh.’”",
+      "exegetical_note": "Uses the classic Hebrew idiom אַנְשֵׁי מִסְפָּר (‘men of number’, i.e., a countable few, H376 + H4557; compare Gen 34:30; Deut 4:27; Swete LXX ἄνδρας ἀριθμῷ) spared from Ezekiel’s dread judgment triad of sword, famine, and pestilence (חֶרֶב, רָעָב, דֶּבֶר, H2719 + H7458 + H1698; compare 5:12; 6:11–12; 7:15; Swete LXX renders דֶּבֶר as θανάτου ‘death’). Remarkably, their survival serves a theodical purpose: by recounting (Piel יְסַפְּרוּ, סָפַר H5608a) their abominations among the nations, they publicly vindicate Yahweh’s righteousness in destroying Jerusalem (compare 14:22–23). Closes with the recognition formula (H3068) and a Masoretic petuchah."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EZK-12-P3",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to me, saying:",
+      "literary": "And the word of Yahweh came to me, saying:",
+      "dynamic": "The word of Yahweh came to me:",
+      "exegetical_note": "Standard word-event formula (H1697 + H3068; Swete LXX Καὶ ἐγένετο λόγος Κυρίου πρὸς μὲ λέγων) following the petuchah at v. 16, introducing a brief companion sign-act dramatizing the psychological terror of the coming siege."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EZK-12-P3",
+      "is_poetry": false,
+      "analytical": "“Son of man, your bread with quaking [trembling] you will eat, and your water with quivering and with anxiety you will drink.",
+      "literary": "“Son of man, eat your bread in trembling, and drink your water in quivering dread and anxiety.",
+      "dynamic": "“Mortal, tremble violently as you eat your bread, and shudder with anxious dread as you drink your water.",
+      "exegetical_note": "Pairs three intense nouns of bodily dread as Ezekiel eats in full public view: רַעַשׁ (‘quaking/trembling’, H7494, used elsewhere of earthquakes and chariot thunder in 3:12–13; 38:19), the biblical hapax legomenon רָגְזָה (‘quivering/shuddering’, H7269, cognate with רֹגֶז ‘agitation’), and דְּאָגָה (‘anxiety’, H1674, occurring only 6× OT, three of them in Ezekiel: 4:16; 12:18, 19). Swete LXX renders the three terms μετ᾽ ὀδύνης … μετὰ βασάνου καὶ θλίψεως (‘with pain … with torment and affliction’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EZK-12-P3",
+      "is_poetry": false,
+      "analytical": "And you will say to [the] people of the land, ‘Thus says Lord YHWH concerning [the] inhabitants of Jerusalem, on [the] soil [land] of Israel: Their bread with anxiety they will eat, and their water with horror [appalment] they will drink, so-that her land may be-stripped-desolate of its fullness because-of [the] violence of all who dwell in it.",
+      "literary": "And say to the people of the land, ‘Thus says the Lord Yahweh concerning the inhabitants of Jerusalem in the land of Israel: Their bread they will eat in anxiety and their water they will drink in dismay, so that her land will be stripped barren of its fullness on account of the violence of everyone living within her.",
+      "dynamic": "Then tell the people around you, ‘This is what Sovereign Yahweh says about the inhabitants of Jerusalem still living on the soil of Israel: They will eat their bread in deep anxiety and drink their water in numb horror, so that their land will be stripped bare of everything in it on account of the violence of all who live there.",
+      "exegetical_note": "Addresses עַם הָאָרֶץ (‘the people of the land’, i.e., the common exilic populace watching Ezekiel, H5971 + H776) with a message directed to/concerning (לְ) Jerusalem’s inhabitants on אַדְמַת יִשְׂרָאֵל (‘the soil/land of Israel’, H127; אֶל functioning as עַל, confirmed by Swete LXX ἐπὶ τῆς γῆς τοῦ Ἰσραήλ). Harmonizes directly with 4:16 via דְּאָגָה (‘anxiety’, H1674) and the ultra-rare noun שִׁמָּמוֹן (‘horror / dismay / appalment’, H8078, occurring strictly twice in the entire OT: 4:16 and 12:19; Swete LXX μετὰ ἀφανισμοῦ ‘with devastation’). The rare verb תֵּשַׁם (יָשַׁם H3456, occurring only 4× OT: Gen 47:19; Ezek 6:6; 12:19; 19:7) depicts the land emptied of its fullness (מִמְּלֹאָהּ, H4393) because of pervasive violence (חָמָס, H2555; compare 7:23; 8:17; Swete LXX ἐν ἀσεβείᾳ ‘in ungodliness’). Contains אֲדֹנָי יְהוִה (H136 + H3069)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EZK-12-P3",
+      "is_poetry": false,
+      "analytical": "And the inhabited cities will be-laid-waste, and the land a desolation will become; and you will know that I [am] YHWH.’”",
+      "literary": "The populated cities will fall into ruin, and the land will turn into a desolation; then you will know that I am Yahweh.’”",
+      "dynamic": "The populated towns will be reduced to ruins, and the countryside will become a barren wasteland; then you will know that I am Yahweh.’”",
+      "exegetical_note": "Combines Niphal participle הַנּוֹשָׁבוֹת (‘inhabited’, יָשַׁב H3427) with Qal imperfect תֶּחֱרַבְנָה (BDB חָרֵב II ‘be waste/desolate’, H2717b, distinct from homograph חָרֵב I ‘be dry’) and Ezekiel’s favorite covenant-curse noun שְׁמָמָה (‘desolation’, H8077, 22× in Ezekiel), closing with the recognition formula (H3068) and a Masoretic petuchah."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EZK-12-P4",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to me, saying:",
+      "literary": "And the word of Yahweh came to me, saying:",
+      "dynamic": "The word of Yahweh came to me:",
+      "exegetical_note": "Standard word-event formula (H1697 + H3068; Swete LXX Καὶ ἐγένετο λόγος Κυρίου πρὸς μὲ λέγων) following the petuchah at v. 20, launching the first of two paired disputation oracles (vv. 21–25 and vv. 26–28) confronting popular skepticism toward prophetic warning."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EZK-12-P4",
+      "is_poetry": false,
+      "analytical": "“Son of man, what [is] this proverb [taunt-saying] to you upon [the] soil [land] of Israel, saying, ‘The days grow-long, and every vision perishes’?",
+      "literary": "“Son of man, what is this proverb circulating among you across the soil of Israel: ‘The days stretch on and on, and every vision perishes’?",
+      "dynamic": "“Mortal, what is this cynical saying you people keep repeating about the land of Israel: ‘The days drag on, and every vision simply fails’?",
+      "exegetical_note": "Quotes a cynical folk proverb (מָשָׁל H4912; Swete LXX παραβολή; compare 18:2) circulating both in Judah and among the exiles: יַאַרְכוּ הַיָּמִים וְאָבַד כָּל־חָזוֹן (‘The days grow long [אָרַךְ H748], and every vision [חָזוֹן H2377] perishes [אָבַד H6]’). Because Jerusalem had not yet fallen five or six years after the 597 BCE deportation, skeptics mocked prophets of doom as alarmists whose warnings simply expired with time (a mindset echoed centuries later in 2 Pet 3:4)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EZK-12-P4",
+      "is_poetry": false,
+      "analytical": "Therefore say to them, ‘Thus says Lord YHWH: I have caused this proverb to-cease, and they will not quote-it-as-a-proverb anymore in Israel. Rather, speak to them, “The days have drawn-near, and [the] matter [word] of every vision!”",
+      "literary": "Therefore say to them, ‘Thus says the Lord Yahweh: I will silence this proverb, and Israel will quote it no longer. Speak to them instead: “The days have arrived, and with them the reality of every vision!”",
+      "dynamic": "Therefore tell them, ‘This is what Sovereign Yahweh says: I am putting an end to this proverb once and for all, and no one in Israel will repeat it anymore. Instead, tell them, “The days have arrived—and the fulfillment of every vision is here!”",
+      "exegetical_note": "Counters the popular taunt word-for-word with a divine counter-proverb: where the people claimed יַאַרְכוּ הַיָּמִים וְאָבַד כָּל־חָזוֹן (‘the days grow long and every vision perishes’, v. 22), Yahweh announces קָרְבוּ הַיָּמִים וּדְבַר כָּל־חָזוֹן (‘the days have drawn near, and the word/reality/fulfillment [דָּבָר H1697] of every vision!’, קָרַב H7126; Swete LXX Ἠγγίκασιν αἱ ἡμέραι καὶ λόγος πάσης ὁράσεως). Uses prophetic Hiphil Qatal הִשְׁבַּתִּי (BDB שָׁבַת ‘cease, desist’, Hiphil ‘cause to cease’, H7673a) and the cognate verb יִמְשְׁלוּ (BDB מָשַׁל II denominative ‘use/quote as a proverb’, H4911b, distinct from homographs מָשַׁל I ‘be like’ and מָשַׁל III ‘rule’). Contains אֲדֹנָי יְהוִה (H136 + H3069)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EZK-12-P4",
+      "is_poetry": false,
+      "analytical": "For there will not be anymore any vision of emptiness [falsehood] or divination of smoothness [flattery] in [the] midst of [the] house of Israel.",
+      "literary": "For no empty vision or smooth-tongued divination will remain anywhere inside the house of Israel.",
+      "dynamic": "For there will no longer be any empty vision or smooth, flattering divination anywhere among the house of Israel.",
+      "exegetical_note": "Directly previews the full-scale assault on false prophets in ch. 13, pairing חֲזוֹן שָׁוְא (‘vision of emptiness/falsehood’, H2377 + H7723; Swete LXX ὅρασις ψευδής) with מִקְסַם חָלָק (‘smooth/flattering divination’, מִקְסָם H4738—occurring strictly twice in the entire OT, here and 13:7—modified by rare adjective חָלָק H2509 ‘smooth/flattering’, occurring only 4× OT: Gen 27:11; Prov 5:3; 26:28; Ezek 12:24; Swete LXX μαντευόμενος τὰ πρὸς χάριν ‘divining things to please’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EZK-12-P4",
+      "is_poetry": false,
+      "analytical": "For I, YHWH, will speak whatever word I speak, and it will be-performed [done]; it will not be-drawn-out [delayed] anymore. For in your days, house of rebellion, I will speak a word and perform [do] it—declaration of Lord YHWH.’”",
+      "literary": "For I, Yahweh, will speak whatever word I speak, and it will come to pass; it will be put off no longer. For in your very own days, house of rebellion, I will speak a word and bring it about, declares the Lord Yahweh.’”",
+      "dynamic": "For I am Yahweh: whatever I decree will happen without any further delay. Right in your own lifetime, rebellious people, I will announce the word and carry it out, declares Sovereign Yahweh.’”",
+      "exegetical_note": "Anchors prophetic certainty in the sovereign self-identity of Yahweh (כִּי ׀ אֲנִי יְהוָה, with a Masoretic paseq after כִּי in Leningrad Codex, H3068, followed at verse-end by compound נְאֻם אֲדֹנָי יְהוִה, H5002 + H136 + H3069). The emphatic verb chain אֲדַבֵּר אֵת אֲשֶׁר אֲדַבֵּר דָּבָר וְיֵעָשֶׂה (‘I will speak whatever word I speak, and it will be done’) pairs with impersonal feminine singular Niphal לֹא תִמָּשֵׁךְ עוֹד (מָשַׁךְ H4900, ‘be drawn out / prolonged / delayed’; Swete LXX renders 1cs οὐ μὴ μηκύνω ἔτι ‘I will no longer prolong’). The promise בִימֵיכֶם (‘in your own days’) destroys any illusion that judgment belongs only to future generations. A Masoretic petuchah closes the first disputation oracle."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EZK-12-P4",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to me, saying:",
+      "literary": "And the word of Yahweh came to me, saying:",
+      "dynamic": "Again the word of Yahweh came to me:",
+      "exegetical_note": "Standard word-event formula (H1697 + H3068; Swete LXX Καὶ ἐγένετο λόγος Κυρίου πρὸς μὲ λέγων) following the petuchah at v. 25, opening a brief companion oracle answering a subtler form of evasion."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EZK-12-P4",
+      "is_poetry": false,
+      "analytical": "“Son of man, behold, [the] house of Israel [are] saying, ‘The vision that he [is] seeing [is] for many days, and for far-off times he [is] prophesying.’",
+      "literary": "“Son of man, the house of Israel is saying, ‘The vision this man sees belongs to many days ahead; he prophesies about distant ages.’",
+      "dynamic": "“Mortal, listen to what the house of Israel is saying: ‘The vision this prophet sees is for many years from now; he is prophesying about the distant future.’",
+      "exegetical_note": "Exposes a more polite but equally deadly rationalization: rather than dismissing Ezekiel’s visions as false (v. 22), the exiles neutralize their urgency by relegating them to לְיָמִים רַבִּים וּלְעִתִּים רְחוֹקוֹת (‘many days from now and far-off times’, compare Dan 8:26; 10:14)—preserving comfort in the present. Swete LXX expands בֵּית־יִשְׂרָאֵל אֹמְרִים to οἶκος Ἰσραὴλ ὁ παραπικραίνων λέγοντες λέγουσιν (‘the provoking house of Israel, speaking, they say’)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EZK-12-P4",
+      "is_poetry": false,
+      "analytical": "Therefore say to them, ‘Thus says Lord YHWH: None of all my words will be-drawn-out [delayed] anymore; [the] word that I speak—and it will be-performed [done]—declaration of Lord YHWH.’”",
+      "literary": "Therefore say to them, ‘Thus says the Lord Yahweh: Not one of all my words will be put off any longer; the word I speak will come to pass, declares the Lord Yahweh.’”",
+      "dynamic": "Therefore tell them, ‘This is what Sovereign Yahweh says: Not a single one of my words will be delayed any longer! Whatever word I speak will surely be carried out, declares Sovereign Yahweh.’”",
+      "exegetical_note": "Seals the chapter with an unmistakable double frame of אֲדֹנָי יְהוִה (H136 + H3069 twice: opening כֹּה אָמַר אֲדֹנָי יְהוִה and closing נְאֻם אֲדֹנָי יְהוִה; Swete LXX Κύριος twice). As in v. 25, Niphal 3fs לֹא־תִמָּשֵׁךְ (‘will not be delayed’, מָשַׁךְ H4900) governs the plural subject כָּל־דְּבָרָי (‘none of all my words’, distributive singular concord), and the emphatic syntax אֲשֶׁר אֲדַבֵּר דָּבָר וְיֵעָשֶׂה (‘the word that I speak—it will be done!’) leaves zero room for procrastination. A Masoretic setumah closes ch. 12."
+    }
+  ]
+}

@@ -1,0 +1,422 @@
+{
+  "book_code": "1KI",
+  "book_name": "1 Kings",
+  "chapter": 11,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1KI-11-P1",
+      "title": "Solomon’s Foreign Wives, Idolatry, and Yahweh’s Judgment",
+      "start_verse": 1,
+      "end_verse": 13
+    },
+    {
+      "id": "1KI-11-P2",
+      "title": "Adversaries Raised Against Solomon: Hadad and Rezon",
+      "start_verse": 14,
+      "end_verse": 25
+    },
+    {
+      "id": "1KI-11-P3",
+      "title": "Ahijah’s Prophecy and Jeroboam’s Flight to Egypt",
+      "start_verse": 26,
+      "end_verse": 40
+    },
+    {
+      "id": "1KI-11-P4",
+      "title": "The Death of Solomon",
+      "start_verse": 41,
+      "end_verse": 43
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1KI-11-P1",
+      "is_poetry": false,
+      "analytical": "Now the king Solomon loved many foreign women—even [besides] [the] daughter of Pharaoh: Moabite, Ammonite, Edomite, Sidonian, [and] Hittite [women]—",
+      "literary": "Now King Solomon loved many foreign women, in addition to the daughter of Pharaoh: Moabite, Ammonite, Edomite, Sidonian, and Hittite women,",
+      "dynamic": "King Solomon, however, loved many foreign women in addition to Pharaoh’s daughter—women from Moab, Ammon, Edom, Sidon, and the Hittite lands.",
+      "exegetical_note": "Paragraph start (vv. 1, 7, 11, 26, 29, 40 in ch. 11). Chapter 11 comprises 43 prose verses containing 10 occurrences of the Tetragrammaton (H3068: vv. 2, 4, 6 [2×], 9 [2×], 10, 11, 14, 31), 12 of אֱלֹהִים (H430: 8× foreign deity/deities in vv. 2, 4, 5, 8, 10, 33 [3×]; 4× Israel’s God in vv. 4, 9, 23, 31), no Masoretic Ketiv/Qere pairs, and no extant Qumran Dead Sea Scrolls fragments. In Swete LXX (3 Kingdoms, Codex Vaticanus [B]), vv. 23–25 are folded into 11:14 and v. 39 is absent. LEXICAL & SYNTACTIC NOTE: Adjective רַבּוֹת (H7227) means ‘many’ (not ‘chief’), paired with מֶלֶךְ (H4428, ‘king’) and אָהַב (H157, ‘loved,’ here marking tragic ironic contrast with 3:3 ‘Solomon loved Yahweh’). Conjunction וְאֶת־בַּת־פַּרְעֹה functions inclusively/explicatively (‘in addition to / alongside Pharaoh’s daughter,’ already wed in 3:1). MAJOR SWETE LXX REORDERING: Swete 11:1 pulls the harem tally from MT 11:3 (‘seven hundred princesses and three hundred concubines’) directly into v. 1, calls Solomon φιλογύνης (‘lover of women’), and lists Syrians and Amorites in place of Sidonians."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1KI-11-P1",
+      "is_poetry": false,
+      "analytical": "from the nations of whom YHWH had said to [the] sons of Israel, “You shall not go-in among them, and they shall not go-in among you; surely they will turn your heart after their gods”—to these Solomon clung in love.",
+      "literary": "from the nations concerning which Yahweh had said to the people of Israel, “You shall not enter into marriage with them, nor shall they with you, for surely they will turn away your heart after their gods.” To these Solomon clung in love.",
+      "dynamic": "They came from the very nations about which Yahweh had warned the Israelites: “You must not intermarry with them, nor let them intermarry with you, for they will surely turn your hearts toward their gods.” Yet Solomon clung to them in passionate devotion.",
+      "exegetical_note": "Contains H3068 #1 of 10 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV) and foreign H430 #1 of 8 (אֱלֹהֵיהֶם, strictly lowercase ‘their gods’; Swete LXX εἰδώλων αὐτῶν ‘their idols’). Honors locked lemmas גּוֹי (H1471, ‘nations’), דָּבַק (H1692, ‘clung / cleaved,’ ironically echoing Gen 2:24 and Deut 11:22), and אָהַב/אַהֲבָה (H160, infinitive construct לְאַהֲבָה ‘in love’). The quoted covenant prohibition draws directly on Exod 34:16 and Deut 7:3–4 (compare Josh 23:12–13): לֹא־תָבֹאוּ בָהֶם (‘you shall not go in among them / intermarry with them’) with assertive adverb אָכֵן (‘surely / indeed,’ H403) and Hiphil יַטּוּ (נָטָה H5186, ‘incline / turn aside’). Fronted prepositional phrase בָּהֶם (‘to them’) places sharp rhetorical emphasis on Solomon’s fatal attachment."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1KI-11-P1",
+      "is_poetry": false,
+      "analytical": "And there were to him seven hundred wives, princesses, and three hundred concubines; and his wives turned his heart.",
+      "literary": "He had seven hundred wives, princesses, and three hundred concubines; and his wives turned away his heart.",
+      "dynamic": "He had seven hundred royal wives and three hundred concubines, and his wives led his heart astray.",
+      "exegetical_note": "Direct violation of the Deuteronomic law of the king (Deut 17:17: ‘he shall not multiply wives for himself, lest his heart turn away’), mirroring the exact warning of v. 2 with Hiphil wayyiqtol וַיַּטּוּ (נָטָה H5186). Appositional נָשִׁים שָׂרוֹת (שָׂרָה H8282, ‘wives who were princesses / royal-born ladies’) reflects Solomon’s vast web of diplomatic treaty marriages across the ancient Near East, alongside פִּילַגְשִׁים (‘concubines,’ secondary wives of lower legal status). SWETE LXX REORDERING: Because Swete placed the 700/300 tally into 11:1, Swete 11:3 instead translates the opening half of MT 11:4 (‘and it came to pass in the time of Solomon’s old age that his heart was not whole with the Lord his God as the heart of David his father’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1KI-11-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass at [the] time of [the] old-age of Solomon [that] his wives turned his heart after other gods; and his heart was not whole with YHWH his God like [the] heart of David his father.",
+      "literary": "When Solomon reached old age, his wives turned his heart toward other gods, and his heart did not remain whole with Yahweh his God, as the heart of David his father had been.",
+      "dynamic": "As Solomon grew older, his wives led his heart after other gods, and he was no longer completely devoted to Yahweh his God, unlike his father David.",
+      "exegetical_note": "Contains H3068 #2 of 10 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV) and 2× H430 — carefully distinguished by case: plural foreign אֱלֹהִים אֲחֵרִים (‘other gods,’ lowercase) vs. Israel’s covenant Lord יְהוָה אֱלֹהָיו (‘YHWH/Yahweh his God,’ capitalized). Adjective שָׁלֵם (H8003, ‘whole / complete / undivided’; Swete LXX τελεία in 11:3) echoes Solomon’s own dedication charge to Israel in 1 Kgs 8:61 (‘let your heart therefore be wholly devoted to Yahweh our God’), heightening the tragedy of his decline in old age (לְעֵת זִקְנַת שְׁלֹמֹה). Note plene spelling דָּוִיד alongside defective דָּוִד in v. 6. Swete 11:4 holds only the clause ‘and the foreign women turned his heart after their gods.’"
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1KI-11-P1",
+      "is_poetry": false,
+      "analytical": "And Solomon went after Ashtoreth, god [goddess] of [the] Sidonians, and after Milcom, detestable-thing [abomination] of [the] Ammonites.",
+      "literary": "For Solomon went after Ashtoreth, the goddess of the Sidonians, and after Milcom, the abomination of the Ammonites.",
+      "dynamic": "Solomon followed Ashtoreth, the goddess of the Sidonians, and Milcom, the detestable god of the Ammonites.",
+      "exegetical_note": "Contains foreign H430 #3 of 8 (אֱלֹהֵי צִדֹנִים, strictly lowercase): Classical Hebrew possesses no distinct feminine noun for ‘goddess,’ so masculine plural construct אֱלֹהֵי denotes the deity of the Sidonians — Ashtoreth (עַשְׁתֹּרֶת H6253, Phoenician Astarte, vocalized in MT with the vowels of בֹּשֶׁת ‘shame’ as a polemical dysphemism). Paired with Milcom (מִלְכֹּם H4445, national deity of Ammon, compare Molech in v. 7), branded with the Deuteronomistic polemical noun שִׁקֻּץ (H8251, ‘detestable thing / abomination’). SWETE LXX REORDERING: Swete 11:5–6 actually corresponds to MT 11:7 (building a high place for Chemosh, for ‘their king’ [τῷ βασιλεῖ αὐτῶν, vocalizing מַלְכָּם], and for Astarte ‘the abomination of the Sidonians’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1KI-11-P1",
+      "is_poetry": false,
+      "analytical": "So Solomon did the evil in [the] eyes of YHWH, and did not follow-fully after YHWH like David his father.",
+      "literary": "So Solomon did evil in Yahweh’s sight and did not follow Yahweh completely, as his father David had done.",
+      "dynamic": "So Solomon did evil before Yahweh; he did not follow Yahweh with full devotion, as his father David had.",
+      "exegetical_note": "Contains H3068 #3 and #4 of 10 (2× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Idiom בְּעֵינֵי (עַיִן H5869, ‘in the eyes/sight of,’ not ‘spring’). Preserves consistent renderings of עָשָׂה (H6213, ‘did’) and רַע (H7451, ‘evil’). Idiom וְלֹא מִלֵּא אַחֲרֵי יְהוָה (Piel Qatal of מָלֵא H4390 + אַחֲרֵי, literally ‘did not fill up after Yahweh,’ i.e., ‘did not wholly follow Yahweh’) echoes the exact commendation of Caleb and Joshua in Num 14:24; 32:11–12; Deut 1:36; Josh 14:8–9. SWETE LXX REORDERING: Swete places this verse at 11:8, while Swete 11:6 contains the tail of MT 11:7 (‘and to Astarte, abomination of the Sidonians’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1KI-11-P1",
+      "is_poetry": false,
+      "analytical": "Then Solomon built a high-place for Chemosh, detestable-thing of Moab, on the mountain which [is] before [the] face of Jerusalem, and for Molech, detestable-thing of [the] sons of Ammon.",
+      "literary": "Then Solomon built a high place for Chemosh, the abomination of Moab, on the hill east of Jerusalem, and for Molech, the abomination of the Ammonites.",
+      "dynamic": "On the hill facing Jerusalem to the east, Solomon built a high place for Chemosh, the detestable god of Moab, and another for Molech, the detestable god of the Ammonites.",
+      "exegetical_note": "WLC paragraph start (second of 6 in ch. 11). Temporal adverb אָז (‘then,’ H227) governs preterite Yiqtol יִבְנֶה (locked בָּנָה H1129, ‘built,’ classic pre-exilic archival syntax). Honors locked lemma בָּמָה (H1116, ‘high place’). Geographical idiom עַל־פְּנֵי יְרוּשָׁלִָם (‘before the face of / opposite Jerusalem’) denotes the eastern side — specifically the Mount of Olives ridge later called the Mount of Corruption (הַר־הַמַּשְׁחִית, 2 Kgs 23:13, where Josiah finally demolished these shrines). Note MT vocalizes מֹלֶךְ (‘Molech,’ H4432, carrying the vowels of בֹּשֶׁת ‘shame’) here vs. מִלְכֹּם (‘Milcom,’ H4445) in vv. 5 and 33; Swete LXX (at 11:5) renders τῷ βασιλεῖ αὐτῶν (‘their king,’ reading מַלְכָּם). Swete 11:7 itself aligns with MT 11:8."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1KI-11-P1",
+      "is_poetry": false,
+      "analytical": "And thus he did for all his foreign wives, [who were] burning-incense and sacrificing to their gods.",
+      "literary": "And so he did for all his foreign wives, who burned incense and sacrificed to their gods.",
+      "dynamic": "He did the same for all his foreign wives, who burned incense and offered sacrifices to their gods.",
+      "exegetical_note": "Contains foreign H430 #4 of 8 (לֵאלֹהֵיהֶן, strictly lowercase ‘to their gods,’ with 3fp suffix). Feminine plural participles מַקְטִירוֹת (Hiphil of קָטַר H6999, ‘burning incense / offering smoke-offerings’) and וּמְזַבְּחוֹת (Piel of זָבַח H2076, ‘sacrificing’) depict ongoing, habitual cultic rites conducted right opposite Yahweh’s newly dedicated Temple. Adverb וְכֵן (H3651) carries its standard sense ‘and thus / so.’ Swete LXX places this verse at 11:7, while Swete 11:8 aligns with MT 11:6."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1KI-11-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH became-angry with Solomon, because his heart had turned-away from with YHWH, God of Israel, the one who had appeared to him twice,",
+      "literary": "And Yahweh grew angry with Solomon, because his heart had turned aside from Yahweh, the God of Israel, who had appeared to him twice,",
+      "dynamic": "Yahweh grew deeply angry with Solomon because his heart had turned away from Yahweh, the God of Israel, who had appeared to him twice",
+      "exegetical_note": "Contains H3068 #5 and #6 of 10 (2× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV) and Israel’s God H430 (אֱלֹהֵי יִשְׂרָאֵל, capitalized). Hithpael wayyiqtol וַיִּתְאַנַּף (אָנַף H599, ‘grew angry / burned with wrath’; Swete LXX ὠργίσθη) signals covenant indignation aggravated by extraordinary personal grace: the Niphal relative participle הַנִּרְאָה אֵלָיו פַּעֲמָיִם (‘who had appeared to him twice’) refers back to Yahweh’s two direct theophanies to Solomon — at Gibeon (3:5–14) and after the Temple’s completion (9:2–9). Notice the shift from Hiphil הִטּוּ in vv. 3–4 (his wives turned his heart) to Qal נָטָה לְבָבוֹ here (his own heart turned away): Solomon bears full moral accountability."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1KI-11-P1",
+      "is_poetry": false,
+      "analytical": "and had commanded him concerning this word [matter] not to go after other gods; yet he did not keep that which YHWH commanded.",
+      "literary": "and had commanded him concerning this very matter, that he should not go after other gods; but he did not keep what Yahweh had commanded.",
+      "dynamic": "and had explicitly warned him about this very thing—not to follow other gods. Yet Solomon failed to obey what Yahweh had commanded.",
+      "exegetical_note": "Contains H3068 #7 of 10 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV) and foreign H430 #5 of 8 (אֱלֹהִים אֲחֵרִים, strictly lowercase ‘other gods’). Honors locked lemmas דָּבָר (H1697, ‘word / matter’), שָׁמַר (H8104, ‘keep / obey’), and צָוָה (H6680, ‘commanded’). Negative purpose construction לְבִלְתִּי־לֶכֶת (‘so as not to go / walk’) recalls the solemn conditional warning of Yahweh’s second appearance in 9:6–9. Swete LXX expands the close of v. 10 by repeating the assessment from v. 4 (‘nor was his heart whole with the Lord like the heart of David his father’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1KI-11-P1",
+      "is_poetry": false,
+      "analytical": "So YHWH said to Solomon, “Because this has been with you, and you have not kept my covenant and my statutes which I commanded upon you, tearing I will tear the kingdom from upon you and will give it to your servant.",
+      "literary": "Therefore Yahweh said to Solomon, “Because this has been your practice and you have not kept my covenant and my statutes that I commanded you, I will surely tear the kingdom from you and give it to your servant.",
+      "dynamic": "Therefore Yahweh declared to Solomon, “Because you have chosen this course and have failed to keep my covenant and the statutes I commanded you, I will surely tear the kingdom away from you and give it to one of your servants.",
+      "exegetical_note": "WLC paragraph start (third of 6 in ch. 11). Contains H3068 #8 of 10 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). GRAMMATICAL NOTE: Preposition עִמָּךְ (‘with you,’ spoken by Yahweh to male Solomon) is a pausal second-person masculine singular form (2ms, not feminine singular despite its pausal vocalization); all three tiers render masculine singular accurately. Consistent terminology preserves שָׁמַר (H8104, ‘keep’), בְּרִית (H1285, ‘covenant’; Swete LXX reads τὰς ἐντολάς μου ‘my commandments’), חֻקָּה (H2708, ‘statutes’), מַמְלָכָה (H4467, ‘kingdom’), and עֶבֶד (H5650, ‘servant,’ pointing ahead to Solomon’s official Jeroboam in v. 26). Infinitive absolute + finite verb קָרֹעַ אֶקְרַע (‘tearing I will tear / I will surely tear,’ קָרַע H7167) echoes Samuel’s fateful judgment on Saul in 1 Sam 15:28 and foreshadows Ahijah’s enacted tearing of the garment in vv. 30–31. Yahweh’s speech continues through v. 13."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1KI-11-P1",
+      "is_poetry": false,
+      "analytical": "Only in your days I will not do it, for [the] sake of David your father; from [the] hand of your son I will tear it.",
+      "literary": "Yet I will not do it in your days, for the sake of David your father; I will tear it out of the hand of your son.",
+      "dynamic": "Even so, for the sake of your father David, I will not do this during your lifetime; instead, I will tear it out of the hand of your son.",
+      "exegetical_note": "Restrictive adverb אַךְ (‘only / yet,’ H389; Swete LXX πλήν) introduces the covenantal mitigation grounded in Yahweh’s unconditional dynastic oath to David (2 Sam 7:12–16): judgment is deferred one generation from Solomon’s reign to ‘the hand of your son’ (מִיַּד בִּנְךָ, Rehoboam). Notice Swete LXX softens אֶקְרָעֶנָּה (‘I will tear it’) to λήμψομαι αὐτήν (‘I will take it’), whereas MT retains the stark verb קָרַע (‘tear’) across vv. 11, 12, 13, and 31."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1KI-11-P1",
+      "is_poetry": false,
+      "analytical": "Only all the kingdom I will not tear-away; one tribe I will give to your son, for [the] sake of David my servant and for [the] sake of Jerusalem which I have chosen.”",
+      "literary": "However, I will not tear away the whole kingdom; I will give one tribe to your son, for the sake of David my servant and of Jerusalem, which I have chosen.”",
+      "dynamic": "Still, I will not tear the entire kingdom away. I will leave one tribe to your son on account of my servant David and on account of Jerusalem, which I have chosen.”",
+      "exegetical_note": "Honors locked lemmas מַמְלָכָה (H4467, ‘kingdom’), שֵׁבֶט (H7626, ‘tribe,’ here ‘one tribe’ — Judah, with Benjamin either reckoned alongside Judah as the loyal southern remnant or treated under Jerusalem’s enclave; compare 11:32, 36 where Swete LXX harmonizes to δύο σκῆπτρα ‘two tribes,’ though here Swete retains σκῆπτρον ἓν ‘one tribe’ and adds τὴν πόλιν ‘the city’ before ‘which I have chosen’), and עֶבֶד (H5650, ‘my servant’). Dual election anchor — ‘David my servant’ and ‘Jerusalem which I have chosen’ (Deut 12:5; 1 Kgs 8:16) — preserves the Davidic promise through the schism. Closes Yahweh’s oracle begun in v. 11."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1KI-11-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH raised-up an adversary against Solomon: Hadad the Edomite; he [was] from [the] seed [offspring] of the king in Edom.",
+      "literary": "Then Yahweh raised up an adversary against Solomon: Hadad the Edomite, who was of the royal line in Edom.",
+      "dynamic": "Yahweh then brought an opponent forward against Solomon—Hadad the Edomite, a member of Edom’s royal house.",
+      "exegetical_note": "Contains H3068 #9 of 10 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). LEXICAL NOTES: (1) Hiphil wayyiqtol וַיָּקֶם derives from קוּם (H6965, ‘raised up’); (2) anarthrous שָׂטָן (H7854, ‘adversary / opponent,’ strictly lowercase — NOT the proper name Satan; Swete LXX transliterates σατάν as a common noun!) reverses Solomon’s earlier boast of peace in 5:18 (‘there is neither adversary [שָׂטָן] nor misfortune’). Honors locked lemmas זֶרַע (H2233, ‘seed / offspring / royal line’) and מֶלֶךְ (H4428). MAJOR SWETE LXX STRUCTURAL FOLD: Swete 11:14 folds the entire Rezon episode (MT 11:23–25) directly into v. 14 right after naming Hadad (reading Ἁδὲρ τὸν Ἰδουμαῖον καὶ τὸν Ἑσρὼμ υἱὸν Ἐλιαδᾶε, ‘Hader the Idumean and Hesrom [Rezon] son of Eliada’), which is why MT 11:23–25 show no Greek text at their MT verse slots!"
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1KI-11-P2",
+      "is_poetry": false,
+      "analytical": "For it happened, when David was with [against] Edom, when Joab, commander of the army, went-up to bury the slain, that he struck every male in Edom—",
+      "literary": "For when David was in Edom, and Joab the commander of the army went up to bury the slain, he struck down every male in Edom",
+      "dynamic": "Earlier, when David was campaigning in Edom and Joab, the army commander, went up to bury the dead, Joab had killed every male in Edom.",
+      "exegetical_note": "LEXICAL NOTES: (1) יוֹאָב (H3097) is the proper name ‘Joab’; (2) הַחֲלָלִים means ‘the slain’ (homograph חָלָל I, H2491a, rather than ‘profaned,’ H2491b); (3) military title שַׂר הַצָּבָא (H8269 + H6635, ‘commander of the army’). Note MT preposition בִּהְיוֹת דָּוִד אֶת־אֱדוֹם (‘when David was with/against Edom,’ compare 2 Sam 8:13–14; 1 Chr 18:12–13; Ps 60 title), where Swete LXX reads ἐν τῷ ἐξολεθρεῦσαι Δαυεὶδ τὸν Ἐδώμ (‘when David was destroying Edom,’ reflecting a Vorlage with בְּהַכּוֹת ‘when David struck’ instead of בִּהְיוֹת ‘when David was’!). Narrative sentence continues seamlessly into v. 16."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1KI-11-P2",
+      "is_poetry": false,
+      "analytical": "for six months Joab and all Israel remained there, until he had cut-off every male in Edom.",
+      "literary": "(for Joab and all Israel remained there six months, until he had cut off every male in Edom).",
+      "dynamic": "Joab and all the Israelite forces had stayed there for six months until they wiped out every male in the land.",
+      "exegetical_note": "Proper name יוֹאָב (H3097, ‘Joab’) accompanies כָּרַת (H3772, Hiphil הִכְרִית ‘cut off / exterminate’; Swete LXX ἐξωλέθρευσεν). Explanatory clause introduced by כִּי (‘for’) accounts for the severity and duration of the Israelite occupation of Edom under David’s commander Joab, which motivated the Edomite royal heir’s lifelong vendetta against Solomon."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1KI-11-P2",
+      "is_poetry": false,
+      "analytical": "But Adad fled, he and Edomite men from [the] servants of his father with him, to go [to] Egypt; now Hadad [was] a young boy.",
+      "literary": "But Hadad fled to Egypt, together with certain Edomites of his father’s servants, while Hadad was still a little boy.",
+      "dynamic": "Hadad, however, escaped to Egypt along with some of his father’s Edomite servants, while he was still only a young boy.",
+      "exegetical_note": "ORTHOGRAPHIC DETAIL: MT writes the name first with initial aleph אֲדַד (H111, ‘Adad,’ reflecting West Semitic/Aramean/Edomite dialectal variation — preserved transparently in OAV as ‘Adad’ and harmonized to ‘Hadad’ in OLV/ODV) and immediately afterward in the same verse with initial he וַהֲדַד (H1908, ‘Hadad’); Swete LXX consistently reads Ἁδέρ (reflecting graphic ד/ר interchange). Honors locked lemma עֶבֶד (H5650, ‘servants / royal retainers’). Circumstantial nominal clause וַהֲדַד נַעַר קָטָן (‘now Hadad was a little boy’) explains how the child prince survived Joab’s purge through the loyalty of his father’s court attendants."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1KI-11-P2",
+      "is_poetry": false,
+      "analytical": "And they arose from Midian and came [to] Paran, and they took men with them from Paran and came [to] Egypt, to Pharaoh king of Egypt; and he gave to him a house, and food he ordered for him, and land he gave to him.",
+      "literary": "They set out from Midian and came to Paran, and took men with them from Paran and came to Egypt, to Pharaoh king of Egypt, who gave him a house, assigned him an allowance of food, and gave him land.",
+      "dynamic": "They set out from Midian, traveled to Paran, and took additional men from Paran with them on their way to Egypt. There they went to Pharaoh, king of Egypt, who gave Hadad a residence, provided him with regular food supplies, and granted him an estate of land.",
+      "exegetical_note": "Verb וַיָּקֻמוּ derives from קוּם (H6965, ‘arose / set out’), and בַיִת (H1004) means ‘house’ (not preposition ‘between’). Consistent renderings preserve מֶלֶךְ (H4428) and אֶרֶץ (H776, ‘land / estate’). Idiomatic Qal Qatal אָמַר לוֹ with לֶחֶם (‘he spoke/decreed food for him,’ Swete LXX ἄρτους διέταξεν αὐτῷ ‘appointed rations of bread for him’) describes a standing royal maintenance grant from the Egyptian court (probably late Twenty-first Dynasty, Siamun or Psusennes II). Note Swete LXX omits the closing clause ‘and land he gave to him’ (וְאֶרֶץ נָתַן לוֹ)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1KI-11-P2",
+      "is_poetry": false,
+      "analytical": "And Hadad found great favor in [the] eyes of Pharaoh, so that he gave to him [as] a wife the sister of his own wife, [the] sister of Tahpenes the queen-mother [great-lady].",
+      "literary": "Hadad found great favor in the sight of Pharaoh, so that he gave him in marriage the sister of his own wife, the sister of Tahpenes the queen.",
+      "dynamic": "Hadad won Pharaoh’s deep favor, and Pharaoh gave him his own wife’s sister in marriage—the sister of Queen Tahpenes.",
+      "exegetical_note": "Idiom בְּעֵינֵי (H5869) means ‘in the eyes/sight of’ (not ‘spring’), paired with חֵן (H2580, ‘favor’). Proper name תַּחְפְּנֵיס (‘Tahpenes,’ H8472; Swete LXX Θεκεμείνας) likely reflects an Egyptian royal title (tꜣ-ḥmt-nsw, ‘the king’s wife’) rather than a personal name, paired with Hebrew הַגְּבִירָה (H1377, ‘the great lady / queen / queen mother’; Swete τῆς μείζω ‘the elder/greater’). Giving a foreign prince a royal sister-in-law sealed Egypt’s strategic hedge against Israel’s expanding hegemony."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1KI-11-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sister of Tahpenes bore to him Genubath his son, and Tahpenes weaned him in [the] midst of [the] house of Pharaoh; and Genubath was [in the] house of Pharaoh, in [the] midst of [the] sons of Pharaoh.",
+      "literary": "And the sister of Tahpenes bore him Genubath his son, whom Tahpenes weaned in Pharaoh’s palace; and Genubath lived in Pharaoh’s palace among the sons of Pharaoh.",
+      "dynamic": "The sister of Tahpenes bore Hadad a son named Genubath, whom Tahpenes weaned inside Pharaoh’s palace. So Genubath grew up in Pharaoh’s royal household alongside Pharaoh’s own sons.",
+      "exegetical_note": "Both occurrences of בֵּית (H1004) mean ‘house / palace’ (not preposition ‘between’). Verb וַתִּגְמְלֵהוּ (גָּמַל H1580, ‘and she weaned him’; Swete LXX ἐξέθρεψεν ‘brought him up / reared him’) marks the boy’s upbringing in the royal nursery alongside Pharaoh’s princes, demonstrating extraordinary Egyptian patronage for the exiled Edomite dynasty (compare Moses’s upbringing in Pharaoh’s court in Exod 2:10). Note minor MT orthographic variation between תַּחְפְּנֵיס (plene) and תַחְפְּנֵס (defective) within the same verse."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1KI-11-P2",
+      "is_poetry": false,
+      "analytical": "Now Hadad heard in Egypt that David had lain-down with his fathers and that Joab, commander of the army, was dead; and Hadad said to Pharaoh, “Send me away, that I may go to my land!”",
+      "literary": "When Hadad heard in Egypt that David had rested with his fathers and that Joab the army commander was dead, he said to Pharaoh, “Let me take my leave, so that I may go to my own land.”",
+      "dynamic": "When word reached Hadad in Egypt that David had died and rested with his ancestors, and that Joab, the army commander, was also dead, Hadad said to Pharaoh, “Let me leave so that I may return to my own land.”",
+      "exegetical_note": "Proper name יוֹאָב (H3097, ‘Joab’) accompanies key terms שָׁמַע (H8085, ‘heard’), שַׂר הַצָּבָא (H8269 + H6635, ‘commander of the army’), and אֶרֶץ (H776, ‘land / country’). Standard royal death formula שָׁכַב עִם־אֲבֹתָיו (‘lay down / slept with his fathers,’ Swete LXX κεκοίμηται) signals the passing of the two conquerors of Edom, opening Hadad’s window to reclaim his ancestral realm."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1KI-11-P2",
+      "is_poetry": false,
+      "analytical": "And Pharaoh said to him, “For what [are] you lacking with me, that behold, you [are] seeking to go to your land?” And he said, “Nothing, only sending you shall send me away!”",
+      "literary": "But Pharaoh said to him, “What have you lacked with me that now you seek to go to your own country?” And he answered, “Nothing; only let me go.”",
+      "dynamic": "Pharaoh asked him, “What have you lacked here with me that you want to go back to your own country?” “Nothing at all,” Hadad replied, “only please let me go!”",
+      "exegetical_note": "Piel infinitive absolute + finite verb שַׁלֵּחַ תְּשַׁלְּחֵנִי (‘sending you shall send me away,’ שָׁלַח H7971) after negative לֹא (‘no / nothing’) conveys courteous yet unyielding urgency. MAJOR SWETE LXX EXPANSION: Immediately after Hadad’s plea, Swete 11:22 supplies the conclusion of Hadad’s return that MT omits (or merges elliptically into v. 25): ‘and Hader returned to his land; this is the evil that Hader did, and he loathed Israel and reigned in Edom’ (ἐβασίλευσεν ἐν τῇ Ἐδώμ, contrast MT 11:25 ‘reigned over Aram’!)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1KI-11-P2",
+      "is_poetry": false,
+      "analytical": "And God raised-up for him an adversary: Rezon son of Eliada, who had fled from with Hadadezer king of Zobah, his lord.",
+      "literary": "God also raised up as an adversary to him Rezon the son of Eliada, who had fled from his master Hadadezer king of Zobah.",
+      "dynamic": "God also raised up another opponent against Solomon: Rezon son of Eliada, who had escaped from his master, King Hadadezer of Zobah.",
+      "exegetical_note": "Contains Israel’s God H430 (אֱלֹהִים, capitalized, shifting from יְהוָה in v. 14). Verb וַיָּקֶם derives from קוּם (H6965, ‘raised up’), and אֶלְיָדָע (H450) is the proper name ‘Eliada’ (etymologically ‘God knows’). Common noun שָׂטָן (H7854, ‘adversary,’ NOT proper name Satan) and מֶלֶךְ (H4428). SWETE LXX ALIGNMENT NOTE: Verses 23–25 are NOT missing from Greek; Swete LXX (B) folds the entire Rezon episode into 11:14 (calling him Ἑσρὼμ υἱὸν Ἐλιαδᾶε ‘Hesrom son of Eliada’), which is why MT 11:23–25 have no Greek text at their MT verse slots. On Hadadezer king of Zobah (north of Damascus), compare 2 Sam 8:3–8; 10:16–19."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1KI-11-P2",
+      "is_poetry": false,
+      "analytical": "And he gathered men to himself and became commander of a raiding-band when David slew them; and they went [to] Damascus and dwelt in it, and they reigned in Damascus.",
+      "literary": "He gathered men around him and became leader of a marauding band after David’s slaughter of them; and they went to Damascus and settled there, and made him king in Damascus.",
+      "dynamic": "After David’s slaughter of the Arameans, Rezon gathered men around himself and became the leader of a raiding band. They went to Damascus, settled there, and established his rule in Damascus.",
+      "exegetical_note": "Honors locked lemmas שַׂר (H8269, שַׂר־גְּדוּד ‘commander/leader of a raiding band,’ compare 2 Sam 4:2) and מָלַךְ (H4427). GRAMMATICAL NOTE: Plural wayyiqtol וַיִּמְלְכוּ (‘and they reigned,’ MT Qal 3mp, preserved strictly in OAV) is idiomatically construed either as collective governance by Rezon’s band or with implicit Hiphil/impersonal sense (‘they made him king,’ compare v. 25 singular וַיִּמְלֹךְ ‘he reigned’ and Swete LXX at 11:14 προκατελάβετο τὴν Δαμάσεκ ‘he seized Damascus beforehand’). Temporally, בַּהֲרֹג דָּוִד אֹתָם (‘when David slew them’) refers back to David’s defeat of Hadadezer’s Zobahite and Damascene forces in 2 Sam 8:3–6. SWETE LXX ALIGNMENT: Folded into Swete 11:14 (absent at MT 11:24 slot)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1KI-11-P2",
+      "is_poetry": false,
+      "analytical": "And he was an adversary to Israel all [the] days of Solomon, along-with the harm that Hadad [did]; and he loathed Israel and reigned over Aram.",
+      "literary": "He was an adversary to Israel all the days of Solomon, in addition to the harm that Hadad did; and he loathed Israel and reigned over Aram.",
+      "dynamic": "Rezon remained an adversary to Israel throughout Solomon’s entire reign, adding to the trouble caused by Hadad; he detested Israel and ruled over Aram.",
+      "exegetical_note": "Locks lowercase שָׂטָן (H7854, ‘adversary’) and locked lemmas רַע/רָעָה (H7451, ‘harm / evil’) and מָלַךְ (H4427). TEXTUAL & SYNTACTIC CRUX: MT phrase וְאֶת־הָרָעָה אֲשֶׁר הֲדָד (‘along with the harm that Hadad [did]’) is strikingly elliptical, and the closing clause וַיָּקָץ בְּיִשְׂרָאֵל וַיִּמְלֹךְ עַל־אֲרָם (‘and he loathed Israel [קוּץ H6973] and reigned over Aram’) closely parallels the Greek addition at Swete 11:22 (‘this is the evil that Hader did, and he loathed Israel and reigned over Edom [ἐν τῇ Ἐδώμ]’). Because Hebrew אֲרָם (‘Aram’) and אֱדוֹם (‘Edom’) differ graphically by only a single dalet/resh stroke (ד/ר), many textual critics recognize that the Hadad conclusion and Rezon summary intertwined in early transmission; primary tiers faithfully translate MT (‘Aram’). SWETE LXX ALIGNMENT: Folded into Swete 11:14 and 11:22 (absent at MT 11:25 slot)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1KI-11-P3",
+      "is_poetry": false,
+      "analytical": "And Jeroboam son of Nebat, an Ephraimite from Zeredah—and [the] name of his mother [was] Zeruah, a widow woman—[a] servant of Solomon, even lifted-up a hand against the king.",
+      "literary": "Jeroboam son of Nebat, an Ephraimite from Zeredah—a servant of Solomon whose mother was Zeruah, a widow—also raised his hand against the king.",
+      "dynamic": "Jeroboam son of Nebat also rebelled against the king. He was an Ephraimite from Zeredah, one of Solomon’s officials, and his mother was a widow named Zeruah.",
+      "exegetical_note": "WLC paragraph start (fourth of 6 in ch. 11). Introduces the third — and decisive internal — adversary, Jeroboam son of Nebat, fulfilling v. 11’s ‘your servant’ (locked עֶבֶד H5650). Gentilic אֶפְרָתִי (H673) here means ‘Ephraimite’ (from the tribe of Ephraim, as in Judg 12:5; 1 Sam 1:1; not ‘Ephrathite’ of Bethlehem), from the town of Zeredah (הַצְּרֵדָה H6868, in the Ephraimite hill country; Swete LXX Σαρειρά). Idiom הֵרִים יָד בַּמֶּלֶךְ (‘lifted up a hand against the king,’ compare 2 Sam 20:21) denotes open political rebellion. Note Swete 11:26 omits the mother’s name Zeruah and the rebellion clause here (though Swete’s Second Account at 12:24b calls her Σαρεισά, πόρνη ‘Sareisa, a prostitute’!)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1KI-11-P3",
+      "is_poetry": false,
+      "analytical": "And this [was] the matter [reason] why he lifted-up a hand against the king: Solomon built the Millo [and] closed the breach of [the] city of David his father.",
+      "literary": "This was the cause for which he raised his hand against the king: Solomon built the Millo and sealed the breach in the city of David his father.",
+      "dynamic": "This is the story of how he came to rebel against the king: Solomon was building the Millo and closing the gap in the wall of the city of his father David.",
+      "exegetical_note": "Honors locked lemmas דָּבָר (H1697, ‘matter / reason’), מֶלֶךְ (H4428), and בָּנָה (H1129, ‘built’). Architectural proper name הַמִּלּוֹא (H4407, ‘the Millo,’ derived from מָלֵא ‘fill’ — the massive stepped stone terrace/supporting embankment reinforcing the eastern slope of the City of David, compare 2 Sam 5:9; 1 Kgs 9:15, 24; Swete LXX τὴν ἄκραν ‘the citadel’). These massive royal construction works relied on heavy corvée labor drafted from the northern tribes (v. 28), igniting northern resentment."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1KI-11-P3",
+      "is_poetry": false,
+      "analytical": "Now the man Jeroboam [was] a mighty-man of valor [standing]; and Solomon saw the young-man, that he [was] a doer of work, so he appointed him over all [the] forced-labor [burden] of [the] house of Joseph.",
+      "literary": "The man Jeroboam was a man of great ability; and when Solomon saw that the young man was industrious, he gave him charge over all the forced labor of the house of Joseph.",
+      "dynamic": "Jeroboam was a very capable man, and when Solomon noticed how industrious the young man was, he put him in charge of the entire labor force from the tribes of Joseph.",
+      "exegetical_note": "LEXICAL NOTES: (1) בֵּית (H1004) means ‘house’ (not ‘between’); (2) יוֹסֵף (H3130) is the proper name ‘Joseph’; (3) idiom גִּבּוֹר חַיִל (H1368 + H2428, ‘mighty man of valor / man of standing and ability,’ compare Ruth 2:1; 1 Sam 9:1). Idiom עֹשֵׂה מְלָאכָה (‘a doer of work,’ Swete LXX ἀνὴρ ἔργων) highlights Jeroboam’s administrative competence, leading Solomon to appoint him (וַיַּפְקֵד, Hiphil of פָּקַד H6485) over כָּל־סֵבֶל בֵּית יוֹסֵף (‘all the burden / forced labor of the house of Joseph,’ i.e., Ephraim and Manasseh, the northern heartland — ironically placing the future rebel in direct command of northern grievances!)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1KI-11-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass at that time, when Jeroboam went-out from Jerusalem, that Ahijah the Shilonite, the prophet, found him on the road; now he [was] covering-himself with a new garment, and the two of them [were] alone in the field.",
+      "literary": "At that time, when Jeroboam went out of Jerusalem, the prophet Ahijah the Shilonite found him on the road. Now Ahijah had dressed himself in a new garment, and the two of them were alone in the open country.",
+      "dynamic": "One day, as Jeroboam was leaving Jerusalem, the prophet Ahijah of Shiloh met him on the road. Ahijah was wearing a brand-new cloak, and the two of them were completely alone in the open countryside.",
+      "exegetical_note": "WLC paragraph start (fifth of 6 in ch. 11). Proper name אֲחִיָּה (H281, ‘Ahijah,’ etymologically ‘brother of Yah’) designates a prophet from Shiloh (הַשִּׁילֹנִי, Ephraim’s ancient Tabernacle center). GRAMMATICAL AMBIGUITY: Pronoun וְהוּא מִתְכַּסֶּה בְּשַׂלְמָה חֲדָשָׁה (‘now he was clad in a new garment’) is grammatically ambiguous in MT Hebrew (could refer either to Ahijah or to Jeroboam), though v. 30 (‘Ahijah seized the new garment that was on him’) and Swete LXX (καὶ ὁ Ἀχείας περιβεβλημένος ἱματίῳ καινῷ, explicitly naming Ahijah as the wearer and adding ‘and he drew him aside from the road’) confirm that Ahijah wore the new garment specifically to perform his prophetic sign-act. Note OAV preserves MT’s ambiguous ‘he,’ while OLV/ODV clarify ‘Ahijah.’"
+    },
+    {
+      "verse": 30,
+      "pericope_id": "1KI-11-P3",
+      "is_poetry": false,
+      "analytical": "And Ahijah laid-hold of the new garment which [was] upon him, and tore it [into] twelve torn-pieces.",
+      "literary": "Ahijah seized the new cloak he was wearing and tore it into twelve pieces.",
+      "dynamic": "Ahijah took hold of the new cloak he was wearing and tore it into twelve pieces.",
+      "exegetical_note": "Proper name אֲחִיָּה (H281, ‘Ahijah’) stands with preposition עָלָיו (H5921, ‘upon him’). Dramatic cognate paronomasia וַיִּקְרָעֶהָ שְׁנֵים עָשָׂר קְרָעִים (‘and he tore it [into] twelve torn-pieces,’ קָרַע H7167 + קֶרַע H7168; Swete LXX διέρρηξεν αὐτὸ δώδεκα ῥήγματα) enacts Yahweh’s verdict of v. 11 (‘I will surely tear the kingdom’), echoing Samuel’s torn robe in 1 Sam 15:27–28. Compare Swete’s Second Account at 12:24o, which attributes this sign-act to Shemaiah at Shechem instead of Ahijah outside Jerusalem."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "1KI-11-P3",
+      "is_poetry": false,
+      "analytical": "And he said to Jeroboam, “Take for yourself ten torn-pieces, for thus says YHWH, God of Israel: ‘Behold, I [am] tearing the kingdom from [the] hand of Solomon, and I will give to you the ten tribes—",
+      "literary": "He said to Jeroboam, “Take ten of the pieces for yourself, for Yahweh, the God of Israel, declares: ‘See, I am about to tear the kingdom from Solomon’s hand, and ten tribes I will give to you",
+      "dynamic": "Then he said to Jeroboam, “Take ten of these pieces for yourself, for this is what Yahweh, the God of Israel, says: ‘Look, I am going to tear the kingdom out of Solomon’s hand and give ten tribes to you.",
+      "exegetical_note": "Contains H3068 #10 of 10 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV) and Israel’s God H430 (אֱלֹהֵי יִשְׂרָאֵל, capitalized). Honors locked lemmas מַמְלָכָה (H4467, ‘kingdom’) and שֵׁבֶט (H7626, ‘tribes’; Swete LXX δέκα σκῆπτρα ‘ten scepters’). Participle of imminent action הִנְנִי קֹרֵעַ (‘Behold, I am tearing / about to tear’) launches the prophetic oracle of Yahweh embedded inside Ahijah’s address; both nested quotes continue uninterrupted through v. 39."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "1KI-11-P3",
+      "is_poetry": false,
+      "analytical": "but the one tribe shall be for him, for [the] sake of my servant David and for [the] sake of Jerusalem, the city which I have chosen out of all [the] tribes of Israel—",
+      "literary": "(yet he shall have one tribe, for the sake of my servant David and for the sake of Jerusalem, the city that I have chosen out of all the tribes of Israel),",
+      "dynamic": "Yet for the sake of my servant David and for the sake of Jerusalem—the city I have chosen out of all the tribes of Israel—he will retain one tribe.",
+      "exegetical_note": "Honors locked lemmas שֵׁבֶט (H7626, ‘tribe / tribes’) and עֶבֶד (H5650, ‘my servant’). THE TWELVE-MINUS-TEN PUZZLE: MT tears the cloak into twelve pieces (v. 30), assigns ten to Jeroboam (v. 31), and leaves ‘the one tribe’ (הַשֵּׁבֶט הָאֶחָד) to Solomon’s house (vv. 13, 32, 36). Two classical solutions resolve the arithmetic: (1) Judah is the single tribe retained by David’s house (with Levi landless or Simeon absorbed inside Judah, while Benjamin later rallies to Judah in 12:21); or (2) ‘one’ is additional to David’s own Judah (i.e., Benjamin). Swete LXX explicitly resolves the math here and in v. 36 by reading δύο σκῆπτρα (‘two tribes/scepters’); primary tiers faithfully preserve MT’s ‘one tribe.’"
+    },
+    {
+      "verse": 33,
+      "pericope_id": "1KI-11-P3",
+      "is_poetry": false,
+      "analytical": "because they have forsaken me and have bowed-down to Ashtoreth, god [goddess] of [the] Sidonians, to Chemosh, god of Moab, and to Milcom, god of [the] sons of Ammon, and have not walked in my ways to do the right in my eyes, and [to keep] my statutes and my judgments, like David his father.",
+      "literary": "because they have forsaken me and worshiped Ashtoreth the goddess of the Sidonians, Chemosh the god of Moab, and Milcom the god of the Ammonites, and have not walked in my ways, doing what is right in my sight and keeping my statutes and my judgments, as David his father did.",
+      "dynamic": "I am doing this because they have abandoned me to bow down to Ashtoreth the goddess of the Sidonians, Chemosh the god of Moab, and Milcom the god of the Ammonites. They have not walked in my ways, doing what is right in my sight and keeping my statutes and ordinances as his father David did.",
+      "exegetical_note": "Contains foreign H430 #6, #7, and #8 of 8 (3× אֱלֹהֵי, strictly lowercase ‘goddess / god’; as in v. 5, masculine plural construct אֱלֹהֵי covers female Ashtoreth as well as Chemosh and Milcom). LEXICAL NOTES: (1) עֲזָבוּנִי derives from עָזַב I (H5800a, ‘they have forsaken me’), distinct from homograph עָזַב II (‘restore / repair,’ H5800b); (2) idiom בְּעֵינַי (H5869) means ‘in my eyes/sight’ (not ‘spring’). Consistent terminology preserves חֻקָּה (H2708, ‘statutes’) and מִשְׁפָּט (H4941, ‘judgments / ordinances’). NUMBER SHIFT IN MT: MT uses 3cp plural verbs (עֲזָבוּנִי ‘they have forsaken me,’ וַיִּשְׁתַּחֲווּ ‘and they bowed down,’ וְלֹא־הָלְכוּ ‘and they have not walked’) — implicating the whole nation with Solomon in covenant infidelity — before snapping back to singular אָבִיו (‘his father’) at the close; Swete LXX harmonizes all three verbs to singular referring solely to Solomon (κατέλιπέν με ... ἐποίησεν ... ἐπορεύθη) and omits ‘my statutes and my judgments.’"
+    },
+    {
+      "verse": 34,
+      "pericope_id": "1KI-11-P3",
+      "is_poetry": false,
+      "analytical": "Yet I will not take all the kingdom from his hand, for a chieftain [ruler] I will make him all [the] days of his life, for [the] sake of David my servant whom I chose, who kept my commandments and my statutes.",
+      "literary": "Nevertheless, I will not take the whole kingdom out of his hand, but I will make him ruler all the days of his life, for the sake of David my servant whom I chose, who kept my commandments and my statutes.",
+      "dynamic": "Even so, I will not take the entire kingdom out of Solomon’s hand; I will keep him as ruler for the rest of his life, for the sake of my servant David, whom I chose and who obeyed my commands and statutes.",
+      "exegetical_note": "LEXICAL NOTES: (1) נָשִׂיא (H5387) denotes ‘chieftain / prince / ruler’ (not homograph ‘rising mist / vapor’); (2) חַיָּיו (H2416e) means ‘his life’ (not ‘kinsfolk’). Consistent renderings preserve מַמְלָכָה (H4467), עֶבֶד (H5650), שָׁמַר (H8104), מִצְוָה (H4687, ‘commandments’), and חֻקָּה (H2708, ‘statutes’). Notably, Yahweh titles Solomon נָשִׂיא (‘prince/ruler,’ not מֶלֶךְ ‘king’) for his remaining days. MAJOR SWETE LXX VARIANT: Swete reads διότι ἀντιτασσόμενος ἀντιτάξομαι αὐτῷ (‘because I will surely oppose him,’ evidently reading a form of שָׂטָן/שׂוּט or נָשָׂא אֶשָּׂא instead of MT נָשִׂיא אֲשִׁתֶנּוּ) and omits ‘who kept my commandments and my statutes.’"
+    },
+    {
+      "verse": 35,
+      "pericope_id": "1KI-11-P3",
+      "is_poetry": false,
+      "analytical": "But I will take the kingship from [the] hand of his son, and I will give it to you—[namely], the ten tribes.",
+      "literary": "But I will take the kingdom out of his son’s hand and will give it to you—the ten tribes.",
+      "dynamic": "Instead, I will take the royal rule out of his son’s hand and give ten tribes to you.",
+      "exegetical_note": "Uses classical abstract noun הַמְּלוּכָה (‘the kingship / royalty,’ H4410, paired with מַמְלָכָה in v. 34) and locked lemma שֵׁבֶט (H7626, ‘tribes’; Swete LXX τὰ δέκα σκῆπτρα). Syntax places explicit appositional object אֵת עֲשֶׂרֶת הַשְּׁבָטִים (‘even the ten tribes’) clarifying the feminine pronoun in וּנְתַתִּיהָ (‘and I will give it’)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "1KI-11-P3",
+      "is_poetry": false,
+      "analytical": "And to his son I will give one tribe, in order that there may be a lamp for David my servant all the days before my face in Jerusalem, the city which I have chosen for myself to put my name there.",
+      "literary": "Yet to his son I will give one tribe, that David my servant may always have a lamp before me in Jerusalem, the city where I have chosen to put my name.",
+      "dynamic": "I will leave one tribe to his son so that the lamp of my servant David keeps burning before me in Jerusalem, the city I chose to bear my name.",
+      "exegetical_note": "Honors locked lemmas שֵׁבֶט (H7626, ‘tribe’) and עֶבֶד (H5650, ‘my servant’). KEY DAVIDIC METAPHOR — נִיר (‘lamp,’ H5216, cognate with נֵר): Throughout Kings (1 Kgs 15:4; 2 Kgs 8:19; compare 2 Sam 21:17; Ps 132:17), David’s ‘lamp’ symbolizes the unbroken flame of the Davidic royal line burning in Yahweh’s presence in Jerusalem (where an extinguished lamp signifies dynastic extinction, Job 18:6; Prov 13:9). SWETE LXX VARIANTS: Swete reads τὰ δύο σκῆπτρα (‘the two tribes,’ harmonizing the 12-tribe total as in v. 32) and renders נִיר as θέσις (‘a standing / position / foundation,’ perhaps reading a different consonantal root or interpreting ‘lamp’ abstractly as dynastic permanence)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "1KI-11-P3",
+      "is_poetry": false,
+      "analytical": "And you I will take, and you shall reign over all that your soul [being] desires, and you shall be king over Israel.",
+      "literary": "And I will take you, and you shall reign over all that your soul desires, and you shall be king over Israel.",
+      "dynamic": "I will take you, and you will rule over everything your heart desires; you will become king over Israel.",
+      "exegetical_note": "Honors locked lemmas מָלַךְ (H4427, ‘reign’), נֶפֶשׁ (H5315, ‘soul / heart / appetite,’ with Piel תְּאַוֶּה ‘desires,’ echoing 2 Sam 3:21), and מֶלֶךְ (H4428, ‘king’). Fronted pronoun וְאֹתְךָ (‘and you’) sets Jeroboam in sharp contrast to Solomon’s son (v. 36): Jeroboam receives Yahweh’s authentic royal commission over the ten northern tribes."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "1KI-11-P3",
+      "is_poetry": false,
+      "analytical": "And it shall be, if you listen to all that I command you, and walk in my ways, and do the right in my eyes to keep my statutes and my commandments, just as David my servant did, then I will be with you and I will build for you a faithful [enduring] house, just as I built for David, and I will give to you Israel.",
+      "literary": "If you heed all that I command you, walk in my ways, and do what is right in my eyes by keeping my statutes and my commandments as David my servant did, then I will be with you; I will build you an enduring house, just as I built for David, and I will give Israel to you.",
+      "dynamic": "If you obey everything I command you, walk in my ways, and do what is right in my sight by keeping my statutes and commands as my servant David did, then I will be with you. I will build an enduring dynasty for you, just as I built for David, and I will give Israel to you.",
+      "exegetical_note": "GRAMMATICAL & LEXICAL NOTES: (1) Preposition עִמָּךְ (‘with you,’ spoken by Yahweh to male Jeroboam) is a pausal second-person masculine singular form (2ms, not feminine singular despite its pausal vocalization); all three tiers render masculine singular accurately; (2) בְּעֵינַי (H5869) means ‘in my eyes/sight’; (3) בַיִת (H1004) means ‘house / dynasty’ (not ‘between’). Consistent renderings preserve שָׁמַע (H8085), שָׁמַר (H8104), חֻקָּה (H2708), מִצְוָה (H4687), עֶבֶד (H5650), בָּנָה (H1129), and Niphal participle נֶאֱמָן (אָמַן H539, ‘faithful / sure / enduring’). REMARKABLE DYNASTIC OFFER: Yahweh offers Jeroboam the exact ‘enduring house’ (בַיִת־נֶאֱמָן, compare 1 Sam 25:28; 2 Sam 7:16) promised to David — making Jeroboam’s later apostasy with the golden calves (12:26–33) all the more tragic and inexcusable. Note Swete LXX omits the closing clause ‘and I will give Israel to you’ (וְנָתַתִּי לְךָ אֶת־יִשְׂרָאֵל)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "1KI-11-P3",
+      "is_poetry": false,
+      "analytical": "And I will afflict [humble] [the] seed [offspring] of David because of this—yet not all the days.’ ”",
+      "literary": "And I will afflict the offspring of David because of this, but not forever.’ ”",
+      "dynamic": "Because of this, I will humble David’s descendants—but not forever.’ ”",
+      "exegetical_note": "LEXICAL NOTE: Piel imperfect וַאעַנֶּה derives from עָנָה II (H6031, ‘afflict / humble,’ with rare defective prefix aleph; distinct from homograph עָנָה III ‘be occupied with’). Consistent rendering preserves זֶרַע (H2233, ‘seed / offspring / descendants’). Restrictive promise אַךְ לֹא כָל־הַיָּמִים (‘yet not all the days / not forever’) preserves a messianic horizon of eventual Davidic restoration beyond the schism (compare 2 Sam 7:14–16; Amos 9:11). SWETE LXX OMISSION: Verse 39 is genuinely absent from Swete LXX (Codex Vaticanus [B]), jumping directly from 11:38 to 11:40. Closes both Yahweh’s inner oracle and Ahijah’s address begun in v. 31."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "1KI-11-P3",
+      "is_poetry": false,
+      "analytical": "So Solomon sought to put-to-death Jeroboam; and Jeroboam arose and fled [to] Egypt, to Shishak king of Egypt, and he was in Egypt until [the] death of Solomon.",
+      "literary": "Solomon sought therefore to kill Jeroboam. But Jeroboam arose and fled into Egypt, to Shishak king of Egypt, and was in Egypt until the death of Solomon.",
+      "dynamic": "Solomon then tried to have Jeroboam killed, but Jeroboam escaped to Egypt, to King Shishak of Egypt, and remained there until Solomon died.",
+      "exegetical_note": "WLC paragraph start (sixth of 6 in ch. 11). Verb וַיָּקָם derives from קוּם (H6965, ‘arose’), alongside מֶלֶךְ (H4428). HISTORICAL ANCHOR: Shishak (שִׁישַׁק H7895; Swete LXX Σουσακείμ) is the Libyan-born Pharaoh Sheshonq I (founder of Egypt’s Twenty-second Dynasty, ruled ca. 945–924 BCE), who granted political asylum to Jeroboam and later invaded Judah and Israel in Rehoboam’s fifth year (1 Kgs 14:25–26, corroborated by Sheshonq’s Bubastite Portal relief at Karnak). Notice that for the first time in Scripture an Egyptian monarch is named personally rather than merely titled ‘Pharaoh.’"
+    },
+    {
+      "verse": 41,
+      "pericope_id": "1KI-11-P4",
+      "is_poetry": false,
+      "analytical": "Now [the] rest of [the] acts [words] of Solomon, and all that he did, and his wisdom—[are] they not written upon [the] scroll [book] of [the] acts of Solomon?",
+      "literary": "Now the rest of the acts of Solomon, and all that he did, and his wisdom, are they not written in the Book of the Acts of Solomon?",
+      "dynamic": "The rest of the events of Solomon’s reign, everything he did and all his wisdom, are written in the Book of the Acts of Solomon.",
+      "exegetical_note": "Honors locked lemmas דָּבָר (H1697, דִּבְרֵי שְׁלֹמֹה ‘acts/affairs/annals of Solomon’) and עָשָׂה (H6213, ‘did’). Introduces the standard Deuteronomistic closing regnal formula that recurs throughout 1–2 Kings, here uniquely citing סֵפֶר דִּבְרֵי שְׁלֹמֹה (‘the Book of the Acts of Solomon’; Swete LXX βιβλίῳ ῥημάτων Σαλωμών) rather than the later divided-kingdom chronicles of Israel and Judah. Rhetorical interrogative הֲלוֹא־הֵם כְּתֻבִים (‘are they not written?’) is rendered directly as an affirmative in ODV for natural contemporary English."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "1KI-11-P4",
+      "is_poetry": false,
+      "analytical": "And the days that Solomon reigned in Jerusalem over all Israel [were] forty years.",
+      "literary": "And the time that Solomon reigned in Jerusalem over all Israel was forty years.",
+      "dynamic": "Solomon reigned in Jerusalem over all Israel for forty years.",
+      "exegetical_note": "Honors locked lemma מָלַךְ (H4427, ‘reigned’). Solomon’s forty-year reign matches David’s forty years (2 Sam 5:4; 1 Kgs 2:11), framing the golden era of the united monarchy over ‘all Israel’ (עַל־כָּל־יִשְׂרָאֵל — phrase omitted in Swete LXX, which reads simply ‘in Jerusalem forty years’)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "1KI-11-P4",
+      "is_poetry": false,
+      "analytical": "And Solomon lay-down with his fathers and was buried in [the] city of David his father; and Rehoboam his son reigned in his place.",
+      "literary": "So Solomon rested with his fathers and was buried in the city of David his father; and his son Rehoboam reigned after him.",
+      "dynamic": "Then Solomon rested with his ancestors and was buried in the city of his father David, and his son Rehoboam succeeded him as king.",
+      "exegetical_note": "Honors locked lemma מָלַךְ (H4427, ‘reigned / succeeded as king’). Standard royal burial formula וַיִּשְׁכַּב עִם־אֲבֹתָיו (‘lay down / slept with his fathers’) closes the united monarchy era. MAJOR SWETE LXX ADDITION: Between Solomon’s burial and Rehoboam’s accession, Swete 11:43 inserts Jeroboam’s hearing of Solomon’s death in Egypt and his return to his town Zeredah (Σαρειρά) in the hill country of Ephraim — relocating the material of MT 12:2 (which is why MT 12:2 shows no Greek text at its MT verse slot!) before repeating ‘and King Solomon slept with his fathers, and Rehoboam his son reigned in his place.’"
+    }
+  ]
+}

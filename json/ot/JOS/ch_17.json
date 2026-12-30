@@ -1,0 +1,185 @@
+{
+  "book_code": "JOS",
+  "book_name": "Joshua",
+  "chapter": 17,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JOS-17-P1",
+      "title": "The Allotment of Manasseh and Zelophehad’s Daughters",
+      "start_verse": 1,
+      "end_verse": 13
+    },
+    {
+      "id": "JOS-17-P2",
+      "title": "The Complaint of the House of Joseph",
+      "start_verse": 14,
+      "end_verse": 18
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JOS-17-P1",
+      "is_poetry": false,
+      "analytical": "And the lot was for [the] tribe of Manasseh—for he [was the] firstborn of Joseph. To Machir [the] firstborn of Manasseh, [the] father of Gilead, because he was a man of war, therefore Gilead and Bashan belonged to him.",
+      "literary": "Then the lot was cast for the tribe of Manasseh, as Joseph’s firstborn. To Machir, Manasseh’s firstborn and the father of Gilead, went Gilead and Bashan, since he was a man of war.",
+      "dynamic": "Next came the allotted share for the tribe of Manasseh, because Manasseh was Joseph’s firstborn son. Machir, the firstborn of Manasseh and ancestor of the Gileadites, had already received Gilead and Bashan because he was a skilled warrior.",
+      "exegetical_note": "WLC opens the first of two Masoretic paragraph breaks in Joshua 17 (vv. 1, 14), turning to Manasseh’s complex split inheritance across both Transjordan and Cisjordan. CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JOSHUA 17: 18 strictly prose verses (0 poetic verses, 0 line breaks), 337 WLC tokens, strictly 3× H3068 (יְהוָה: vv. 4 [2×], 14), 0× H3069/H430/H136/H410, 0 Ketiv/Qere pairs, 2 WLC paragraph starts (vv. 1, 14), 2 Masoretic pausal 2ms לָךְ/לָּךְ forms mis-tagged Sp2fs in OSHB (17:17#14, 17:18#4), and 18/18 Swete LXX 1:1 verse alignment. STRICT VERIFIED DSS BOUNDS: 4QJoshᵇ (4Q48, DJD XIV, c. 100–50 BCE) preserves strictly 17:1–5 and 17:11–15; zero Qumran manuscripts survive for 17:6–10 or 17:16–18. Locked glossary terms: גּוֹרָל (‘lot,’ H1486), מַטֵּה (‘tribe,’ H4294, overriding ‘staff; rod’), and בְּכוֹר (‘firstborn,’ H1060, twice—Manasseh of Joseph, Machir of Manasseh). Machir’s martial title אִישׁ מִלְחָמָה (‘man of war’) recalls Num 32:39–40, where the Machirites conquered Gilead east of the Jordan; overrides automated OSHB gloss ‘smooth’ on הַבָּשָׁן (‘Bashan,’ H1316). Extant in 4QJoshᵇ (4Q48, 17:1–5)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JOS-17-P1",
+      "is_poetry": false,
+      "analytical": "And [an allotment] was for [the] sons of Manasseh who-remained according-to their clans: for [the] sons of Abiezer, and for [the] sons of Helek, and for [the] sons of Asriel, and for [the] sons of Shechem, and for [the] sons of Hepher, and for [the] sons of Shemida. These [were the] male sons of Manasseh son of Joseph according-to their clans.",
+      "literary": "A share was also assigned to Manasseh’s remaining sons by their clans: the lines of Abiezer, Helek, Asriel, Shechem, Hepher, and Shemida. These were the male offspring of Manasseh son of Joseph, listed by their clans.",
+      "dynamic": "So this western allotment went to the remaining clans of Manasseh: the descendants of Abiezer, Helek, Asriel, Shechem, Hepher, and Shemida. These were the male descendants of Manasseh son of Joseph, organized by their clans.",
+      "exegetical_note": "Lists the six Cisjordan Manassite clans (matching Num 26:29–32, where Jeezer corresponds to Abiezer here, famous later as Gideon’s clan in Judg 6:11; note Swete LXX reflects that form with Ἰέζει and reverses the final pair to Συμαρεὶμ καὶ Ὅφερ). Overrides automated OSHB etymological glosses on אֲבִיעֶזֶר (‘Abiezer,’ H44), חֵלֶק (‘Helek,’ H2507, glossed ‘portion’), and שְׁמִידָע (‘Shemida,’ H8061, glossed ‘the name knoweth’). Notice that the clan name שֶׁכֶם (‘Shechem,’ H7928) matches the central hill-country city (H7927), illustrating the close overlap between early Israelite clan eponyms and geographic districts (documented also in the eighth-century BCE Samaria Ostraca). Extant in 4QJoshᵇ (4Q48, 17:1–5)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JOS-17-P1",
+      "is_poetry": false,
+      "analytical": "Now Zelophehad son of Hepher, son of Gilead, son of Machir, son of Manasseh, had no sons, but only daughters; and these [were the] names of his daughters: Mahlah, and Noah, Hoglah, Milcah, and Tirzah.",
+      "literary": "Now Zelophehad—son of Hepher, son of Gilead, son of Machir, son of Manasseh—had no sons, but daughters only; his daughters bore the names Mahlah, Noah, Hoglah, Milcah, and Tirzah.",
+      "dynamic": "However, Zelophehad—son of Hepher, grandson of Gilead, great-grandson of Machir, and descendant of Manasseh—had no sons, only five daughters. Their names were Mahlah, Noah, Hoglah, Milcah, and Tirzah.",
+      "exegetical_note": "Traces the five-generation genealogy of Zelophehad (צְלָפְחָד, H6765; Swete LXX shortens the pedigree to Σαλπαὰδ υἱῷ Ὅφερ) directly linking this allotment back to the landmark inheritance ruling in Num 26:33; 27:1–11; 36:1–12. All five daughters are named identically: מַחְלָה (Mahlah, H4244), נֹעָה (Noah, H5270—feminine personal name distinct from patriarch נֹחַ), חָגְלָה (Hoglah, H2295, overriding automated OSHB gloss ‘partridge’), מִלְכָּה (Milcah, H4435), and תִּרְצָה (Tirzah, H8656, overriding ‘pleasure; beauty’—several of these names also correspond to Manassite districts attested in the Samaria Ostraca). Extant in 4QJoshᵇ (4Q48, 17:1–5)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JOS-17-P1",
+      "is_poetry": false,
+      "analytical": "And they approached before Eleazar the priest, and before Joshua son of Nun, and before the chieftains, saying, “YHWH commanded Moses to give to us an inheritance in [the] midst of our brothers.” So he gave to them, according-to [the] mouth [command] of YHWH, an inheritance in [the] midst of [the] brothers of their father.",
+      "literary": "They approached Eleazar the priest, Joshua son of Nun, and the tribal chieftains, declaring, “Yahweh commanded Moses to assign us an inheritance among our brothers.” Therefore, following Yahweh’s command, he assigned them an inheritance alongside their father’s brothers.",
+      "dynamic": "They came forward before Eleazar the priest, Joshua son of Nun, and the tribal leaders, saying, “Yahweh commanded Moses to grant us an inheritance alongside our male relatives.” So Joshua obeyed Yahweh’s command and gave them an ancestral share among their father’s brothers.",
+      "exegetical_note": "Fulfills Yahweh’s Torah ruling in Num 27:6–7 before the full Cisjordan allotment commission (Eleazar, Joshua, and the tribal chieftains, cf. Num 34:17–18; Josh 14:1; 19:51). Contains 2× H3068 (יְהוָה, #1–2 of 3 in ch. 17, tokens #12 and #25; Swete LXX translates the first as Ὁ θεός ‘God’ and the second as Κυρίου ‘Lord’). CRITICAL OSHB OVERRIDE: הַנְּשִׂיאִים (locked נָשִׂיא H5387, ‘chieftains / leaders’) strictly overrides the homograph automated gloss ‘rising mist; vapour’ (נְשִׂיאִים II), and נוּן (H5126) overrides ‘Non.’ Grammatical detail: MT writes 3mp masculine pronominal suffix לָהֶם (‘to them,’ #22) before reverting to 3fp feminine אֲבִיהֶן (‘their father,’ #29)—common colloquial gender neutralization when referring to a group of women (cf. Ruth 1:8–9)—and uses singular active וַיִּתֵּן (‘so he [Joshua] gave’; Swete LXX renders passive καὶ ἐδόθη αὐταῖς ‘and there was given to them’). Idiom אֶל־פִּי יְהוָה (literally ‘to the mouth of Yahweh’) denotes authoritative divine decree (cf. 15:13; 19:50). Extant in 4QJoshᵇ (4Q48, 17:1–5)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JOS-17-P1",
+      "is_poetry": false,
+      "analytical": "And ten measured-tracts [portions] fell to Manasseh, apart from [the] land of Gilead and Bashan, which [is] beyond the Jordan,",
+      "literary": "So ten measured tracts fell to Manasseh, apart from the regions of Gilead and Bashan across the Jordan,",
+      "dynamic": "As a result, Manasseh received ten shares of land in the west, in addition to the region of Gilead and Bashan east of the Jordan,",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Construct plural חַבְלֵי (חֶבֶל I H2256, ‘measuring-line / measured tract / allotted territory’; Swete LXX ὁ σχοινισμός) strictly overrides the homograph automated gloss ‘pain; pang; pains of travail’ (חֶבֶל II)! The total of ten Cisjordan tracts (עֲשָׂרָה) reflects the exact mathematical accounting of vv. 2–4: five shares for the surviving male clans of Manasseh (Abiezer, Helek, Asriel, Shechem, Shemida, excluding Hepher whose son Zelophehad died without sons) plus five individual shares for Zelophehad’s five daughters representing Hepher’s line (5 + 5 = 10). Swete LXX’s garbled reading ἀπὸ Ἀνασσὰ καὶ πεδίον Λαβέκ reflects misread Hebrew consonants for מְנַשֶּׁה עֲשָׂרָה לְבַד. Extant in 4QJoshᵇ (4Q48), closing its opening 17:1–5 band."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JOS-17-P1",
+      "is_poetry": false,
+      "analytical": "because [the] daughters of Manasseh received an inheritance in [the] midst of his sons; and [the] land of Gilead belonged to [the] sons of Manasseh who-remained.",
+      "literary": "since Manasseh’s daughters shared an inheritance alongside his sons, while the remaining sons of Manasseh held the land of Gilead.",
+      "dynamic": "because Manasseh’s female descendants received an inheritance right alongside his male descendants, while the rest of Manasseh’s descendants held the territory of Gilead.",
+      "exegetical_note": "Explains the tenfold division of v. 5 with cognate accusative נָחֲלוּ נַחֲלָה (‘inherited an inheritance,’ H5157 + locked H5159). Calling Zelophehad’s five daughters בְּנוֹת מְנַשֶּׁה (‘daughters of Manasseh’) honors them as full eponymous clan-holders alongside Manasseh’s sons, while ‘the remaining sons of Manasseh’ (לִבְנֵי־מְנַשֶּׁה הַנּוֹתָרִים) here designates the Transjordan Machirite branch (contrast v. 2, where the same phrase refers to the western half-tribe relative to Machir). Outside 4QJoshᵇ extant bounds (17:6–10 unattested at Qumran)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JOS-17-P1",
+      "is_poetry": false,
+      "analytical": "And [the] border of Manasseh was from Asher [to] Michmethath, which [is] before [east-of] Shechem; and the border went to the right [southward], to [the] inhabitants of En-tappuah.",
+      "literary": "The border of Manasseh ran from Asher to Michmethath, which lies east of Shechem; then the border turned southward toward the inhabitants of En-tappuah.",
+      "dynamic": "The southern border of Manasseh began at Asher and ran to Michmethath, just east of Shechem, then curved southward to the region of the inhabitants of En-tappuah.",
+      "exegetical_note": "Traces Manasseh’s southern border shared with Ephraim (mirroring 16:6–8). מֵאָשֵׁר (‘from Asher,’ H836) here probably denotes a local border town east of Shechem (modern Teyasir, distinct from the northern tribe Asher in v. 10; Swete LXX transcribes Δηλανάθ). Idiom עַל־פְּנֵי שְׁכֶם (literally ‘upon the face of Shechem,’ overriding automated OSHB gloss ‘forasmuch as’ on עַל H5921) denotes ‘east of / facing Shechem,’ since ancient Hebrew geographic orientation faced the rising sun—which also makes אֶל־הַיָּמִין (‘to the right hand,’ H3225) mean ‘southward.’ Swete LXX reads ‘to Jamin and Jassib’ as proper names rather than ‘to the right, to the inhabitants of’ (אֶל־הַיָּמִין אֶל־יֹשְׁבֵי) before En-tappuah (‘Spring of Tappuah,’ H5887)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JOS-17-P1",
+      "is_poetry": false,
+      "analytical": "To Manasseh belonged [the] land of Tappuah, but Tappuah [itself], on [the] border of Manasseh, [belonged] to [the] sons of Ephraim.",
+      "literary": "The countryside of Tappuah went to Manasseh, yet Tappuah itself, resting on Manasseh’s frontier, belonged to Ephraim’s sons.",
+      "dynamic": "The surrounding countryside of Tappuah belonged to Manasseh, while the town of Tappuah itself, sitting right on Manasseh’s border, belonged to the tribe of Ephraim.",
+      "exegetical_note": "Clarifies a fine boundary distinction along the Ephraim–Manasseh frontier: the rural agricultural hinterland (אֶרֶץ תַּפּוּחַ, locked אֶרֶץ H776) belonged to Manasseh, whereas the town of Tappuah itself (likely Tell Sheikh Abu Zarad south of Shechem) belonged to Ephraim (cf. 16:8–9), explaining why Ephraim’s northern line begins ‘from Tappuah.’"
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JOS-17-P1",
+      "is_poetry": false,
+      "analytical": "Then the border went-down [to the] torrent-valley [wadi] of Kanah, southward of the torrent-valley. These cities [belonged] to Ephraim in [the] midst of [the] cities of Manasseh; and [the] border of Manasseh [was] on-the-north of the torrent-valley, and its outgoings [limits] were at-the-sea.",
+      "literary": "Then the border went down to the brook of Kanah, south of the brook. These cities amid Manasseh’s cities belonged to Ephraim. The border of Manasseh lay along the north side of the brook, terminating at the sea.",
+      "dynamic": "From there the border descended to the Kanah Wadi, running along its south side. Those towns belonged to Ephraim even though they lay within Manasseh’s territory, while Manasseh’s own border ran along the north side of the wadi and ended at the Mediterranean Sea.",
+      "exegetical_note": "Continues the Ephraim–Manasseh border along נַחַל קָנָה (‘the brook/wadi of Kanah,’ H5158 + H7071, cf. 16:8) to the Mediterranean (הַיָּמָּה). Grammatical note: עָרִים הָאֵלֶּה (‘these cities’) omits the definite article on the noun while retaining it on the demonstrative, a rare archaic Hebrew construction (cf. Gen 19:33; 1 Sam 19:22) parenthetically cross-referencing the Ephraimite enclave cities mentioned in 16:9. Swete LXX misreads עָרִים הָאֵלֶּה as φάραγγα Ἰαριήλ, τερέμινθος (‘Wadi Jariel, a terebinth [הָאֵלָה] for Ephraim’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JOS-17-P1",
+      "is_poetry": false,
+      "analytical": "Southward [belonged] to Ephraim and northward [belonged] to Manasseh, and the sea was its border; and they reached [bordered-on] Asher on-the-north and Issachar on-the-east.",
+      "literary": "Southward the tract was Ephraim’s, northward it was Manasseh’s, with the sea serving as their border; on the north they met Asher and on the east Issachar.",
+      "dynamic": "The territory south of the wadi belonged to Ephraim and the territory north of it belonged to Manasseh, with the Mediterranean Sea forming the western border. On the north they bordered Asher, and on the east they bordered Issachar.",
+      "exegetical_note": "Summarizes the directional orientation of the two Joseph tribes and Manasseh’s northern neighbors. Verb יִפְגְּעוּן (Qal yiqtol 3mp of פָּגַע H6293 with archaic paragogic nun, ‘they reach / touch / border on’) takes a plural subject (either the border lines or the Manassites) meeting the territories of Asher to the northwest (toward Mount Carmel) and Issachar to the east/northeast (Jezreel Valley). Note Swete LXX transcribes Ἰασήβ for Asher (אָשֵׁר)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JOS-17-P1",
+      "is_poetry": false,
+      "analytical": "And Manasseh had within Issachar and within Asher: Beth-shean and its daughters [villages], and Ibleam and its daughters [villages], and [the] inhabitants of Dor and its daughters [villages], and [the] inhabitants of En-dor and its daughters [villages], and [the] inhabitants of Taanach and its daughters [villages], and [the] inhabitants of Megiddo and its daughters [villages]—the three of the height [hill-region].",
+      "literary": "Moreover, within Issachar and Asher, Manasseh possessed Beth-shean and its villages, Ibleam and its villages, the inhabitants of Dor and its villages, the inhabitants of En-dor and its villages, the inhabitants of Taanach and its villages, and the inhabitants of Megiddo and its villages—the three heights.",
+      "dynamic": "Inside the territories of Issachar and Asher, Manasseh also received Beth-shean and Ibleam with their surrounding villages, as well as the inhabitants of Dor, En-dor, Taanach, and Megiddo with their surrounding villages—that is, the three elevated regions.",
+      "exegetical_note": "Lists Manasseh’s strategic northern fortress enclaves commanding the Jezreel Valley and coastal highway (cf. Judg 1:27), using the vivid Hebrew idiom וּבְנוֹתֶיהָ (literally ‘and its daughters,’ בַּת H1323, denoting dependent satellite towns/villages; preserved transparently in OAV). Overrides automated OSHB gloss ‘place of quiet’ on בֵּית־שְׁאָן (‘Beth-shean,’ H1052). FAMOUS TOPOGRAPHICAL CRUX: Closing phrase שְׁלֹשֶׁת הַנָּפֶת (literally ‘the three of the height/slope,’ H7969 + H5316, cognate with נָפוֹת דּוֹר ‘heights/ridges of Dor’ in 11:2; 12:23) has been understood either as ‘the three heights/hill-regions’ (referring to three uplands or districts such as Dor, Taanach, and Megiddo) or ‘the third is Naphath’ (following Swete LXX τὸ τρίτον τῆς Μαφετά, where LXX also drops Ibleam, En-dor, and Taanach). Extant in 4QJoshᵇ (4Q48), opening its second preserved band (17:11–15)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JOS-17-P1",
+      "is_poetry": false,
+      "analytical": "Yet [the] sons of Manasseh were not able to dispossess these cities; and the Canaanites persisted [were-determined] to dwell in this land.",
+      "literary": "Yet the sons of Manasseh were unable to dispossess these cities; the Canaanites resolved to stay in that land.",
+      "dynamic": "However, the tribe of Manasseh could not capture these cities, because the Canaanites were determined to stay in that region.",
+      "exegetical_note": "Echoes 15:63 and 16:10 (and closely parallels Judg 1:27), candidly recording Manasseh’s inability (לֹא יָכְלוּ) to dislodge the heavily fortified Canaanite chariot cities of the Jezreel plain. Hiphil wayyiqtol וַיּוֹאֶל (יָאַל II H2974, ‘resolved / persisted / were determined’; Swete LXX ἤρχετο ‘began’) depicts stubborn Canaanite resolve to hold the lowlands. Extant in 4QJoshᵇ (4Q48, 17:11–15)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JOS-17-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when [the] sons of Israel grew-strong, that they put the Canaanites to forced-labor; but dispossessing, they did not dispossess them [lit. him].",
+      "literary": "Once Israel’s sons had grown stronger, they imposed forced labor on the Canaanites, yet never drove them out completely.",
+      "dynamic": "Later, when the Israelites grew stronger, they pressed the Canaanites into forced labor, yet they never completely drove them out.",
+      "exegetical_note": "Emphatic Hiphil infinitive absolute paired with finite Hiphil perfect וְהוֹרֵשׁ לֹא הוֹרִישׁוֹ (יָרַשׁ H3423, literally ‘dispossessing, he/they did not dispossess him [collective singular referring to הַכְּנַעֲנִי]’) underscores that Israel fell short of the full dispossession mandated in Deut 7:1–2, settling instead for corvée labor (לָמַס, H4522; Swete LXX ὑπηκόους ‘tributary subjects’; cf. Judg 1:28). Extant in 4QJoshᵇ (4Q48, 17:11–15)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JOS-17-P2",
+      "is_poetry": false,
+      "analytical": "Then [the] sons of Joseph spoke with Joshua, saying, “Why have you [sg.] given to me [as] an inheritance one lot and one portion [measured-tract], seeing I [am] a numerous people, inasmuch-as up-to now YHWH has blessed me?”",
+      "literary": "Then Joseph’s sons addressed Joshua, asking, “Why have you allotted me just a single lot and one measured tract for an inheritance, seeing that I am a populous people whom Yahweh has blessed so greatly until now?”",
+      "dynamic": "Then the descendants of Joseph came to Joshua and complained, “Why have you given us only a single lot and a single share of land for our inheritance? We are a huge tribe, because Yahweh has blessed us so abundantly up to now!”",
+      "exegetical_note": "WLC opens the second Masoretic paragraph break of ch. 17, introducing a vivid dialogue between Joshua (himself an Ephraimite, Num 13:8) and the combined house of Joseph (vv. 14–18). Contains 1× H3068 (יְהוָה, #3 of 3 in ch. 17, token #23; Swete LXX renders ὁ θεός ‘God’). MULTIPLE CRITICAL OSHB OVERRIDES: (1) חֶבֶל (‘measured-tract / portion,’ H2256) strictly overrides homograph gloss ‘pain; pang’; (2) עַם־רָב (‘numerous people,’ H5971 + H7227) overrides ‘kinsman’ and ‘chief’; (3) בֵּרְכַנִי (locked בָּרַךְ H1288, ‘has blessed me’) overrides ‘kneel.’ Notice how Joseph’s spokesmen speak in collective first-person singular (לִּי, וַאֲנִי, בֵּרְכַנִי, ‘to me… I… blessed me’), setting up Joshua’s collective 2ms reply in vv. 15, 17–18. Idiom עַד אֲשֶׁר־עַד־כֹּה (‘inasmuch as up to this point / so greatly’) highlights Joseph’s fulfillment of Jacob’s blessing of fruitfulness (Gen 48:19; 49:22; Deut 33:17). Extant in 4QJoshᵇ (4Q48, 17:11–15)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JOS-17-P2",
+      "is_poetry": false,
+      "analytical": "And Joshua said to them, “If you [sg.] [are] a numerous people, go-up for yourself to the forest and clear [ground] for yourself there in [the] land of the Perizzites and the Rephaim, since [the] hill-country of Ephraim is too-narrow for you [sg.].”",
+      "literary": "Joshua answered them, “If you are so populous a people, make your way up into the forest and clear territory for yourself in Perizzite and Rephaite lands, since Ephraim’s hill country feels too tight for you.”",
+      "dynamic": "Joshua replied to them, “If you are such a large tribe, go up into the wooded highlands and clear land for yourselves there in the territory of the Perizzites and the Rephaim, since Ephraim’s hills are too crowded for you.”",
+      "exegetical_note": "Joshua turns Joseph’s own boast (‘if you are a numerous people’) into a practical challenge. THREE CRITICAL OSHB OVERRIDES: (1) הַיַּעְרָה (‘to the forest/woodland,’ יַעַר I H3293 with directive הָ; Swete LXX εἰς τὸν δρυμόν) strictly overrides the homograph automated gloss ‘honeycomb’ (יַעַר II); (2) Piel weqatal וּבֵרֵאתָ (בָּרָא III H1254, ‘cut down / clear [timber],’ Swete LXX ἐκκάθαρον; cf. Ezek 21:24; 23:47) strictly overrides the homograph gloss ‘be fat; to make yourself fat’ (בָּרָא II) AND must be kept distinct from Qal theological בָּרָא I (‘create’); (3) עַם־רַב overrides ‘kinsman’ and ‘chief.’ Verb אָץ (אוּץ H213, ‘press / be cramped / too narrow’) depicts overcrowding in the central ridge. Text-critical note: Swete LXX omits the phrase ‘in the land of the Perizzites and the Rephaim’ (בְּאֶרֶץ הַפְּרִזִּי וְהָרְפָאִים). Extant in 4QJoshᵇ (4Q48), closing its second and final preserved band (17:11–15)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JOS-17-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Joseph said, “The hill-country is not enough [found-sufficient] for us; and chariots of iron [are] among all the Canaanites who dwell in [the] land of the valley—both those in Beth-shean and its daughters [villages], and those in [the] Valley of Jezreel.”",
+      "literary": "Joseph’s sons replied, “The hill country will not suffice for us, and every Canaanite settled on the lowland plain drives iron chariots—those holding Beth-shean with its villages as well as those in the Jezreel Valley.”",
+      "dynamic": "The descendants of Joseph answered, “The hill country is not large enough for us, and all the Canaanites living in the lowland plain have iron chariots—including those in Beth-shean and its surrounding villages, and those across the Jezreel Valley.”",
+      "exegetical_note": "Niphal idiom לֹא־יִמָּצֵא לָנוּ הָהָר (literally ‘the hill country is not found [sufficient] for us,’ מָצָא H4672, cf. Num 11:22; Swete LXX paraphrases Οὐκ ἀρέσκει ἡμῖν ‘does not please us’) exposes the real anxiety behind Joseph’s complaint: Canaanite רֶכֶב בַּרְזֶל (‘chariots of iron,’ i.e., wooden war chariots plated or fitted with iron rims/fittings, H7393 + H1270; Swete LXX renders ἵππος ἐπίλεκτος καὶ σίδηρος ‘choice cavalry and iron,’ cf. Judg 1:19; 4:3) dominating the flat Jezreel and Beth-shean plains. Overrides automated OSHB glosses on בֵּית־שְׁאָן (‘Beth-shean,’ H1052, ‘place of quiet’) and יִזְרְעֶאל (‘Jezreel,’ H3157, ‘God soweth’—which Swete LXX corrupts to Ἰσραήλ ‘Israel’). Outside 4QJoshᵇ extant bounds (17:16–18 unattested at Qumran)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JOS-17-P2",
+      "is_poetry": false,
+      "analytical": "And Joshua spoke to [the] house of Joseph—to Ephraim and to Manasseh—saying, “You [ms.] [are] a numerous people, and you [ms.] have great strength; you [ms.] shall not have one lot [alone],",
+      "literary": "Joshua then addressed Joseph’s house—Ephraim and Manasseh together: “You are indeed a populous nation of mighty strength; you shall not be confined to a single lot,",
+      "dynamic": "Then Joshua spoke again to the house of Joseph—both Ephraim and Manasseh—and said, “You are indeed a large people with great strength. You will not be limited to only one share of land;",
+      "exegetical_note": "CRITICAL OSHB MORPHOLOGICAL & LEXICAL FIXES: (1) Token #14 לָךְ (‘to you’) is a Masoretic PAUSAL 2ms form mis-tagged Sp2fs in OSHB! Notice that Joshua explicitly addresses the collective masculine בֵּית יוֹסֵף (‘house of Joseph’) with 2ms pronoun אַתָּה (#11) immediately before and standard 2ms לְךָ (#17) immediately after; all tiers strictly translate masculine 2ms. (2) Token #12 וְכֹחַ (כֹּחַ I H3581, ‘strength / power’; Swete LXX ἰσχύν) strictly overrides the erroneous homograph automated gloss ‘chameleon’ (כֹּחַ II ‘monitor lizard,’ Lev 11:30)! (3) Also overrides ‘between’ on בֵּית (H1004, ‘house’) and ‘kinsman / chief’ on עַם־רַב (‘numerous people’). Notice how Joshua refuses special favoritism to his own kin, affirming their strength as the very reason to claim more territory by courage and labor."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JOS-17-P2",
+      "is_poetry": false,
+      "analytical": "for [the] hill-country shall be yours [ms.]; though it [is] a forest, you [ms.] shall clear it, and its outgoings [farthest-limits] shall be yours [ms.]; for you [ms.] shall dispossess the Canaanites, though they have chariots of iron, though they [are] strong.”",
+      "literary": "rather, the hill country itself shall be yours. Forested though it is, you shall clear it, and its farthest reaches shall belong to you. Indeed, you shall expel the Canaanites, despite their iron chariots and despite their might.”",
+      "dynamic": "the wooded hill country will also belong to you. Even though it is covered with forest, you will clear it and claim it all the way to its farthest borders. You will indeed drive out the Canaanites, even though they wield iron chariots and are powerful.”",
+      "exegetical_note": "CRITICAL OSHB MORPHOLOGICAL & LEXICAL FIXES: (1) Token #4 לָּךְ (‘to you’) is the second Masoretic PAUSAL 2ms form mis-tagged Sp2fs in OSHB (paired with standard 2ms לְךָ in #10 and 2ms verbs וּבֵרֵאתוֹ #8, תוֹרִישׁ #13; strictly translated as masculine 2ms). (2) Token #6 יַעַר (יַעַר I H3293, ‘forest’) overrides automated gloss ‘honeycomb.’ (3) Token #8 וּבֵרֵאתוֹ (Piel weqatal of בָּרָא III H1254, ‘you shall clear it,’ Swete LXX ἐκκαθαριεῖς αὐτόν) strictly overrides automated gloss ‘be fat; to make yourself fat’ (and differs from Qal בָּרָא I ‘create’). Rhetorical structure: MT chains five rhythmic occurrences of particle כִּי (causal ‘for’ in #1 and #12; concessive ‘though / even though’ in #5, #16, and #20), turning Joseph’s excuse (‘iron chariots… strong’) into the triumphant measure of their promised conquest. Swete LXX alters the final clause into a direct comparison: σὺ γὰρ ὑπερισχύεις αὐτοῦ (‘for you are stronger than they’)."
+    }
+  ]
+}

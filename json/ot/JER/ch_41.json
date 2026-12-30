@@ -1,0 +1,197 @@
+{
+  "book_code": "JER",
+  "book_name": "Jeremiah",
+  "chapter": 41,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JER-41-P1",
+      "title": "Ishmael Assassinates Gedaliah at Mizpah",
+      "start_verse": 1,
+      "end_verse": 3
+    },
+    {
+      "id": "JER-41-P2",
+      "title": "The Massacre of the Eighty Pilgrims and Capture of Mizpah",
+      "start_verse": 4,
+      "end_verse": 10
+    },
+    {
+      "id": "JER-41-P3",
+      "title": "Johanan Rescues the Captives at Gibeon",
+      "start_verse": 11,
+      "end_verse": 15
+    },
+    {
+      "id": "JER-41-P4",
+      "title": "The Remnant Halts at Geruth-Chimham Fearing the Chaldeans",
+      "start_verse": 16,
+      "end_verse": 18
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JER-41-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass in the seventh month, Ishmael son of Nethaniah son of Elishama, from [the] seed of the royalty and [one of the] chief-officers of the king, and ten men with him, came to Gedaliah son of Ahikam to-Mizpah; and they ate bread there together in Mizpah.",
+      "literary": "In the seventh month, Ishmael son of Nethaniah, son of Elishama—of royal lineage and one of the king’s high officers—arrived with ten men to see Gedaliah son of Ahikam at Mizpah. While they shared bread together there at Mizpah,",
+      "dynamic": "In the seventh month, Ishmael son of Nethaniah and grandson of Elishama—a member of the royal family and one of the king’s senior officers—came to Mizpah with ten men to visit Gedaliah son of Ahikam. While they sat down to eat together there at Mizpah,",
+      "exegetical_note": "Preceded by the Masoretic setumah closing ch. 40 and punctuated by a WLC paseq, narrates the assassination of Gedaliah in the seventh month (Tishri, Sept/Oct 586 BCE—only two months after Jerusalem’s fall in the fifth month, 52:12; MT ch. 41 = Swete LXX Jer.48:1–18; parallel summary in 2 Kgs 25:25). Ishmael’s pedigree מִזֶּרַע הַמְּלוּכָה (‘of the royal seed/lineage’, מְלוּכָה H4410, 24× OT, sole occurrence in Jeremiah) and status וְרַבֵּי הַמֶּלֶךְ (‘and [one of the] chief officers of the king’, BDB רַב II H7227b ‘chief’, distinct from רַב I ‘much/many’; absent in 2 Kgs 25:25 and Swete LXX Jer.48:1) explain his Davidic resentment against Gedaliah’s non-royal governorship; sharing bread (וַיֹּאכְלוּ שָׁם לֶחֶם יַחְדָּו) makes the murder a shocking breach of sacred table hospitality. Swete LXX (Jer.48:1) transliterates Elishama as Ἐλασά and omits בֶן־אֲחִיקָם and closing בַּמִּצְפָּה."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JER-41-P1",
+      "is_poetry": false,
+      "analytical": "Then Ishmael son of Nethaniah and the ten men who were with him arose, and they struck-down Gedaliah son of Ahikam son of Shaphan with the sword, and he put him to death—whom [the] king of Babylon had appointed in the land.",
+      "literary": "Ishmael son of Nethaniah and the ten men accompanying him rose and struck down Gedaliah son of Ahikam, son of Shaphan, with the sword, putting to death the man whom the king of Babylon had placed in charge of the land.",
+      "dynamic": "Ishmael son of Nethaniah and his ten companions jumped up and struck down Gedaliah, son of Ahikam and grandson of Shaphan, with the sword—murdering the very governor whom the king of Babylon had named over the land.",
+      "exegetical_note": "Punctuated by a WLC paseq, pivots from plural וַיַּכּוּ (‘they struck down’, Hiphil נָכָה H5221) to singular וַיָּמֶת אֹתוֹ (‘and he put him to death’, Hiphil מוּת H4191), spotlighting Ishmael’s personal culpability for assassinating Babylon’s appointed governor (אֲשֶׁר־הִפְקִיד מֶלֶךְ־בָּבֶל בָּאָרֶץ, echoing 40:5, 7). Watch BDB homonym שָׁפָן II (H8227b, personal name ‘Shaphan’, distinct from שָׁפָן I H8227a ‘rock-badger/hyrax’). Swete LXX (Jer.48:2) shortens the verse, omitting בֶּן־נְתַנְיָה, בֶן־אֲחִיקָם בֶּן־שָׁפָן, בַּחֶרֶב, and וַיָּמֶת אֹתוֹ."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JER-41-P1",
+      "is_poetry": false,
+      "analytical": "And all the Judeans who were with him—with Gedaliah in Mizpah—and the Chaldeans who were found there, [namely] the men of war, Ishmael struck-down.",
+      "literary": "Ishmael also cut down all the Judeans remaining with Gedaliah at Mizpah, together with the Chaldean warriors stationed there.",
+      "dynamic": "Ishmael also slaughtered every Judean who was with Gedaliah at Mizpah, along with the Chaldean soldiers on duty there.",
+      "exegetical_note": "Fronts both victim groups before the closing verb הִכָּה יִשְׁמָעֵאל (‘Ishmael struck down’): first the loyal Judeans (הַיְּהוּדִים, BDB יְהוּדִי I H3064; notice the appositional clarification אִתּוֹ אֶת־גְּדַלְיָהוּ ‘with him—[that is,] with Gedaliah’), and second the Babylonian detachment (וְאֶת־הַכַּשְׂדִּים ... אֵת אַנְשֵׁי הַמִּלְחָמָה ‘the Chaldeans ... the men of war’). Swete LXX (Jer.48:3) omits אֶת־גְּדַלְיָהוּ, אֵת אַנְשֵׁי הַמִּלְחָמָה, and the closing clause הִכָּה יִשְׁמָעֵאל, linking the objects straight to v. 2’s ἐπάταξαν."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JER-41-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass on the second day after putting Gedaliah to death, while no man knew,",
+      "literary": "On the second day after Gedaliah was murdered, while no one outside knew,",
+      "dynamic": "The very next day after Gedaliah’s murder, before word of it had reached anyone outside,",
+      "exegetical_note": "Uses temporal preposition לְ + Hiphil infinitive construct לְהָמִית אֶת־גְּדַלְיָהוּ (‘to/since putting Gedaliah to death’ = the day after his murder) paired with the circumstantial clause וְאִישׁ לֹא יָדָע (‘and no one knew’), explaining how Ishmael held Mizpah in total secrecy for an entire day. Swete LXX (Jer.48:4) renders πατάξαντος αὐτοῦ τὸν Γοδολίαν (‘after he struck Gedaliah’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JER-41-P2",
+      "is_poetry": false,
+      "analytical": "that men came from Shechem, from Shiloh, and from Samaria—eighty men, shaved of beard and torn of garments and cutting-themselves, with a grain-offering and frankincense in their hand to bring [to the] house of YHWH.",
+      "literary": "eighty men came from Shechem, Shiloh, and Samaria—beards shaved close, garments torn, and skin gashed—bringing grain offerings and frankincense in hand to offer at the house of Yahweh.",
+      "dynamic": "eighty pilgrims traveled down from Shechem, Shiloh, and Samaria. Their beards were shaved off, their robes were ripped, and their bodies were cut in mourning; they carried grain offerings and frankincense to present at the house of Yahweh.",
+      "exegetical_note": "Contains the sole occurrence of H3068 (יְהוָה) in ch. 41. Depicts poignant northern Israelite devotion persisting more than a century after Samaria’s fall: eighty mourners from Shechem (שְׁכֶם II H7927), Shiloh (שִׁלוֹ H7887; Swete LXX Jer.48:5 reads ἀπὸ Σαλήμ ‘from Salem’), and Samaria (שֹׁמְרוֹן H8111) travel south to worship at the scorched ruins of Jerusalem’s temple (בֵּית יְהוָה) with bloodless grain offerings (מִנְחָה H4503; Swete LXX μάννα) and frankincense (לְבוֹנָה I H3828, 21× OT, 3× in Jeremiah). Their three mourning signs combine shaved beards (Pual participle מְגֻלְּחֵי from גָּלַח H1548, 23× OT, sole occurrence in Jeremiah; זָקָן H2206, 19× OT, 2× in Jeremiah), torn garments (בֶּגֶד II H899b ‘garment’, distinct from בֶּגֶד I ‘treachery’), and self-laceration (Hithpoel participle וּמִתְגֹּדְדִים from גָּדַד H1413, 8× OT, 4× in Jeremiah [5:7 in the sense ‘throng/troop together’; 16:6; 41:5; 47:5 as mourning laceration]—a folk grief practice forbidden in Lev 19:28 and Deut 14:1; Swete LXX softens to κοπτόμενοι ‘beating their breasts’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JER-41-P2",
+      "is_poetry": false,
+      "analytical": "And Ishmael son of Nethaniah went-out to meet them from Mizpah, walking continually and weeping; and it came-to-pass, as he encountered them, that he said to them: “Come to Gedaliah son of Ahikam!”",
+      "literary": "Ishmael son of Nethaniah marched out from Mizpah to welcome them, weeping continuously as he went. Upon reaching them, he said: “Come to Gedaliah son of Ahikam.”",
+      "dynamic": "Ishmael son of Nethaniah walked out from Mizpah to meet them, crying loudly the whole way. As soon as he encountered them, he urged: “Come inside to Gedaliah son of Ahikam!”",
+      "exegetical_note": "Closed by a Masoretic setumah right before the ambush in v. 7. Employs the classic Hebrew progressive idiom הֹלֵךְ הָלֹךְ וּבֹכֶה (Qal participle + infinitive absolute + participle: ‘walking along and weeping’) to portray Ishmael’s calculated hypocrisy—feigning grief over Jerusalem’s ruin to disarm unsuspecting pilgrims—and uses פָּגַשׁ (H6298 ‘meet/encounter’, 14× OT, sole occurrence in Jeremiah) alongside קִרְאָה (BDB קָרָא II H7125 ‘encounter/meet’, distinct from קָרָא I ‘call’). Strikingly, Swete LXX (Jer.48:6) omits בֶּן־נְתַנְיָה, מִן־הַמִּצְפָּה, כִּפְגֹשׁ אֹתָם, and בֶן־אֲחִיקָם, and assigns the weeping to the pilgrims themselves (αὐτοὶ ἐπορεύοντο καὶ ἔκλαιον ‘they were going along and weeping’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JER-41-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, as they came into [the] midst of the city, that Ishmael son of Nethaniah slaughtered them [and cast them] into [the] midst of the cistern—he and the men who [were] with him.",
+      "literary": "The moment they entered the city, Ishmael son of Nethaniah and his men slaughtered them and tossed them into the midst of the cistern.",
+      "dynamic": "No sooner had they stepped inside the town than Ishmael son of Nethaniah and his men butchered them and dumped their bodies into the cistern.",
+      "exegetical_note": "Preceded by a Masoretic setumah, condenses the atrocity into a stark pregnant construction: וַיִּשְׁחָטֵם ... אֶל־תּוֹךְ הַבּוֹר (‘he slaughtered them [and flung them] into the midst of the cistern’). The verb שָׁחַט (H7819, ‘slaughter/slit the throat’, regularly used of sacrificial animals) underscores the cold-blooded brutality against defenseless worshippers; Swete LXX (Jer.48:7) mirrors the pregnant Greek idiom ἔσφαξεν αὐτοὺς εἰς τὸ φρέαρ while omitting בֶּן־נְתַנְיָה and הוּא וְהָאֲנָשִׁים אֲשֶׁר־אִתּוֹ."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JER-41-P2",
+      "is_poetry": false,
+      "analytical": "But ten men were found among them who said to Ishmael: “Do not put us to death, for there-are to us hidden-stores in the field—wheat and barley and oil and honey!” So he held-back and did not put them to death in [the] midst of their brothers.",
+      "literary": "Ten men in the group, however, appealed to Ishmael: “Spare our lives! We have hidden caches out in the fields—wheat, barley, olive oil, and honey.” So he stayed his hand and did not put them to death among their brothers.",
+      "dynamic": "However, ten of those men begged Ishmael: “Spare us! We have secret supplies buried in the fields—wheat, barley, olive oil, and honey.” So he backed off and did not murder them alongside the others.",
+      "exegetical_note": "Features the rare noun מַטְמֹנִים (‘hidden stores / underground grain pits’, מַטְמוֹן H4301, 5× OT, sole occurrence in Jeremiah; Swete LXX Jer.48:8 θησαυροί)—subterranean plastered silos dug in fields to conceal food staples (wheat, barley, oil, and honey; Swete LXX transposes honey and oil as μέλι καὶ ἔλαιον) from invading Babylonian troops. Notice BDB homonym אָח I (H251 ‘brother/kinsman/companion’) and Qal wayyiqtol וַיֶּחְדַּל (חָדַל H2308 ‘desisted/held back’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JER-41-P2",
+      "is_poetry": false,
+      "analytical": "Now the cistern into-which Ishmael had cast all [the] corpses of the men whom he had struck-down by [the] side [hand] of Gedaliah—it [was the one] which King Asa had made because-of Baasha king of Israel—that-one Ishmael son of Nethaniah filled [with] slain-men.",
+      "literary": "That cistern—the one into which Ishmael cast every corpse of the men struck down beside Gedaliah—was the very cistern King Asa had dug as a defense against Baasha king of Israel; Ishmael son of Nethaniah packed it full of the slain.",
+      "dynamic": "The cistern where Ishmael dumped all the corpses of the men he had murdered alongside Gedaliah was the very one King Asa had dug as a defense against King Baasha of Israel. Ishmael son of Nethaniah filled that cistern to the brim with the slain.",
+      "exegetical_note": "Punctuated by a WLC paseq, contains one of Jeremiah’s most celebrated textual cruces: MT reads אֲשֶׁר הִכָּה בְּיַד־גְּדַלְיָהוּ הוּא (‘whom he struck down by the hand [side/account] of Gedaliah—it [was the one]’), whereas Swete LXX (Jer.48:9) reads φρέαρ μέγα τοῦτό ἐστιν (‘this is a great cistern’), reflecting the Hebrew Vorlage בּוֹר גָּדוֹל הוּא—visually near-identical to MT בְּיַד־גְּדַלְיָהוּ (with confusion of ר/ד and י/ו and Gedaliah’s name intruding from the surrounding narrative!). Primary tiers render MT faithfully while flagging the LXX witness here. King Asa fortified Mizpah against Baasha king of Israel in the early 9th century BCE (1 Kgs 15:22), excavating a massive siege cistern (בּוֹר H953a) that Ishmael now packs with פִּגְרֵי (‘corpses’, פֶּגֶר H6297, 22× OT, 3× in Jeremiah) and חֲלָלִים (BDB חָלָל I H2491a ‘fatally pierced/slain’, distinct from חָלָל II H2491b ‘profaned’; Swete LXX τραυματιῶν)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JER-41-P2",
+      "is_poetry": false,
+      "analytical": "Then Ishmael took-captive all [the] remnant of the people who [were] in Mizpah—the daughters of the king and all the people who-remained in Mizpah, whom Nebuzaradan captain of [the] guard had entrusted with Gedaliah son of Ahikam—and Ishmael son of Nethaniah took them captive and went to cross-over to [the] sons of Ammon.",
+      "literary": "Then Ishmael seized as prisoners every survivor left in Mizpah—the king’s daughters along with all the inhabitants still at Mizpah whom Nebuzaradan, captain of the guard, had entrusted to Gedaliah son of Ahikam. Ishmael son of Nethaniah marched them off as captives and headed across to Ammon.",
+      "dynamic": "Then Ishmael rounded up as captives everyone left alive in Mizpah—including the king’s daughters and all the remaining residents whom Nebuzaradan, the captain of the guard, had placed under the care of Gedaliah son of Ahikam. Ishmael son of Nethaniah marched them off as prisoners and headed east to cross over into Ammonite territory.",
+      "exegetical_note": "Punctuated by a WLC paseq and closed by a Masoretic setumah. Notice the double resumption of the Qal wayyiqtol of שָׁבָה (H7617 ‘take captive’: וַיִּשְׁבְּ ... וַיִּשְׁבֵּם) framing the long object clause naming בְּנוֹת הַמֶּלֶךְ (‘the king’s daughters’, Zedekiah’s surviving princesses—whom Ishmael likely seized as royal leverage for his Ammonite patron Baalis, 40:14) and שְׁאֵרִית הָעָם (‘the remnant of the people’, H7611). Swete LXX (Jer.48:10) reads ἀπέστρεψεν (‘turned back’, deriving from שׁוּב rather than שָׁבָה), omits Nebuzaradan’s proper name (leaving only ὁ ἀρχιμάγειρος ‘the chief cook/captain of the guard’), and omits the resumptive clause וַיִּשְׁבֵּם יִשְׁמָעֵאל בֶּן־נְתַנְיָה."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JER-41-P3",
+      "is_poetry": false,
+      "analytical": "Now Johanan son of Kareah and all [the] commanders of the forces who [were] with him heard all the evil which Ishmael son of Nethaniah had done.",
+      "literary": "When Johanan son of Kareah and all the commanders of the forces with him learned of all the evil Ishmael son of Nethaniah had committed,",
+      "dynamic": "When Johanan son of Kareah and all the army commanders with him heard about all the atrocities Ishmael son of Nethaniah had committed,",
+      "exegetical_note": "Preceded by a Masoretic setumah, brings Johanan son of Kareah (יוֹחָנָן בֶּן־קָרֵחַ, H3110 + H7143—who had warned Gedaliah in 40:13–16) back onto the stage at the head of the loyal field commanders (שָׂרֵי הַחֲיָלִים). Swete LXX (Jer.48:11) matches MT closely, omitting only בֶּן־נְתַנְיָה."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JER-41-P3",
+      "is_poetry": false,
+      "analytical": "So they took all the men and went to fight with Ishmael son of Nethaniah, and they found him at [the] great waters which [are] in Gibeon.",
+      "literary": "they rallied all their men and marched out to confront Ishmael son of Nethaniah in battle, coming upon him at the great pool of Gibeon.",
+      "dynamic": "they mobilized all their troops and set out to battle Ishmael son of Nethaniah, catching up with him beside the great pool at Gibeon.",
+      "exegetical_note": "Employs BDB homonym לָחַם I (H3898a ‘fight/do battle’, Niphal infinitive construct לְהִלָּחֵם, distinct from לָחַם II H3898b ‘eat’) and locates the interception at מַיִם רַבִּים אֲשֶׁר בְּגִבְעוֹן (‘the great waters/pool at Gibeon’, modern el-Jib, ~2.5 miles southwest of Mizpah—site of the rock-cut monumental pool remembered from 2 Sam 2:13; Swete LXX Jer.48:12 ἐπὶ ὕδατος πολλοῦ ἐν Γαβαών, rendering אֶת־כָּל־הָאֲנָשִׁים as ἅπαν τὸ στρατόπεδον αὐτῶν ‘all their army’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JER-41-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when all the people who [were] with Ishmael saw Johanan son of Kareah and all [the] commanders of the forces who [were] with him, that they rejoiced.",
+      "literary": "As soon as the people with Ishmael saw Johanan son of Kareah and all the commanders of the forces accompanying him, they rejoiced.",
+      "dynamic": "The moment all the captives with Ishmael caught sight of Johanan son of Kareah and all the army commanders with him, they were filled with joy.",
+      "exegetical_note": "Distinguishes preposition אֶת (H854 ‘with’: אֶת־יִשְׁמָעֵאל) from direct-object marker אֶת (H853: אֶת־יוֹחָנָן) in adjacent tokens. Swete LXX (Jer.48:13) omits בֶּן־קָרֵחַ and the closing verb וַיִּשְׂמָחוּ (‘and they rejoiced’, שָׂמַח H8055), running straight into v. 14."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JER-41-P3",
+      "is_poetry": false,
+      "analytical": "And all the people whom Ishmael had taken-captive from Mizpah turned-around, and they turned-back and went to Johanan son of Kareah.",
+      "literary": "Every person whom Ishmael had abducted from Mizpah wheeled around, turned back, and walked over to Johanan son of Kareah.",
+      "dynamic": "All the prisoners whom Ishmael had marched away from Mizpah immediately broke away, turned back, and ran over to Johanan son of Kareah.",
+      "exegetical_note": "Captures the sudden mass defection with a rapid three-verb sequence: וַיָּסֹבּוּ ... וַיָּשֻׁבוּ וַיֵּלְכוּ (‘they wheeled around, turned back, and went’). Swete LXX (Jer.48:14) dramatically condenses the entire fourteen-token verse into four Greek words: καὶ ἀνέστρεψαν πρὸς Ἰωανάν (‘and they returned to Johanan’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JER-41-P3",
+      "is_poetry": false,
+      "analytical": "But Ishmael son of Nethaniah escaped with eight men from [the] face of Johanan, and he went to [the] sons of Ammon.",
+      "literary": "Ishmael son of Nethaniah, however, slipped away from Johanan with eight men and made his way to the Ammonites.",
+      "dynamic": "Ishmael son of Nethaniah himself managed to escape from Johanan with eight men and fled back to Ammon.",
+      "exegetical_note": "Closed by a Masoretic setumah. Ishmael began with ten accomplices (vv. 1–2) and escapes (Niphal נִמְלַט from מָלַט H4422) with eight (בִּשְׁמֹנָה אֲנָשִׁים, preposition בְּ of accompaniment)—implying two fell or were captured in the skirmish—before disappearing from biblical history into Ammonite refuge. Swete LXX (Jer.48:15) omits בֶּן־נְתַנְיָה and מִפְּנֵי יוֹחָנָן."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JER-41-P4",
+      "is_poetry": false,
+      "analytical": "Then Johanan son of Kareah and all [the] commanders of the forces who [were] with him took all [the] remnant of the people whom he had brought-back from with Ishmael son of Nethaniah from Mizpah—after he had struck-down Gedaliah son of Ahikam—mighty-men, men of war, and women and little-children and court-officials [eunuchs] whom he had brought-back from Gibeon;",
+      "literary": "Then Johanan son of Kareah and all the commanders of the forces with him gathered the entire remnant of the people whom he had reclaimed from Ishmael son of Nethaniah—people carried off from Mizpah after Ishmael killed Gedaliah son of Ahikam: warriors, women, children, and court officials, all recovered from Gibeon.",
+      "dynamic": "Then Johanan son of Kareah and all the army commanders with him gathered the entire surviving remnant of the people whom he had rescued from Ishmael son of Nethaniah—captives taken from Mizpah after Ishmael’s murder of Gedaliah son of Ahikam, including soldiers, women, children, and palace officials whom he brought back from Gibeon.",
+      "exegetical_note": "Preceded by a Masoretic setumah, catalogs the rescued Judean remnant (שְׁאֵרִית הָעָם H7611): גְּבָרִים אַנְשֵׁי הַמִּלְחָמָה (‘strong men, men of war’, BDB גֶּבֶר I H1397), women (נָשִׁים), children (טַף H2945), and court officials/eunuchs (סָרִסִים H5631—perhaps royal attendants of Zedekiah’s daughters, cf. 38:7). Notice the compressed temporal clause אַחַר הִכָּה אֶת־גְּדַלְיָה (preposition אַחַר directly governing finite Qatal without אֲשֶׁר), omitted entirely by Swete LXX (Jer.48:16), which also omits בֶּן־קָרֵחַ, בֶּן־נְתַנְיָה, and מִן־הַמִּצְפָּה, and renders וְטַף as καὶ τὰ λοιπά (‘and the rest’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JER-41-P4",
+      "is_poetry": false,
+      "analytical": "and they went and stayed at [the] lodging-place of Chimham which [is] beside Bethlehem, to go to enter Egypt,",
+      "literary": "They set out and encamped at Geruth-chimham near Bethlehem, bound for Egypt",
+      "dynamic": "They traveled south and stopped at the waystation of Chimham near Bethlehem, preparing to move on into Egypt",
+      "exegetical_note": "Features the OT hapax noun בְּגֵרוּת (‘at the lodging place / caravanserai / estate of’, גֵּרוּת H1628, 1× OT, derived from BDB גּוּר I H1481a ‘sojourn’) paired with the sole Masoretic Ketiv/Qere in ch. 41: Ketiv כמוהם (scribal corruption resembling כְּמוֹהֶם ‘like them’) vs. Qere כִּמְהָם (‘Chimham’, H3643, 4× OT—remembered as the son of Barzillai the Gileadite whom King David honored and likely endowed with crown land near his own hometown of Bethlehem, 2 Sam 19:38–41 [EV 19:37–40]); primary tiers follow Qere. Swete LXX (Jer.48:17) transliterates both nouns together as a single toponym ἐν Γαβηρωχαμάα. Stopping beside Bethlehem (אֵצֶל I H681, 61× OT, 2× in Jeremiah) places the remnant already south of Jerusalem on the main highway toward Egypt."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JER-41-P4",
+      "is_poetry": false,
+      "analytical": "from [the] face of the Chaldeans; for they feared from their face, because Ishmael son of Nethaniah had struck-down Gedaliah son of Ahikam, whom [the] king of Babylon had appointed in the land.",
+      "literary": "to get away from the Chaldeans; for they dreaded them deeply, because Ishmael son of Nethaniah had murdered Gedaliah son of Ahikam, whom Babylon’s king had placed over the land.",
+      "dynamic": "to escape the Chaldeans. They were terrified of Babylonian retaliation, because Ishmael son of Nethaniah had assassinated Gedaliah son of Ahikam, the governor whom the king of Babylon had appointed over the land.",
+      "exegetical_note": "Closes ch. 41 before a Masoretic setumah by naming the driving force behind the entire flight-to-Egypt crisis of chs. 42–44: dread of Babylonian reprisal (מִפְּנֵי הַכַּשְׂדִּים כִּי יָרְאוּ מִפְּנֵיהֶם, cf. 2 Kgs 25:26) after the assassination of Babylon’s governor and Mizpah garrison (vv. 2–3). Swete LXX (Jer.48:18) matches MT closely while omitting both patronymics בֶּן־נְתַנְיָה and בֶּן־אֲחִיקָם."
+    }
+  ]
+}

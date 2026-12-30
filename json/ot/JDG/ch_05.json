@@ -1,0 +1,308 @@
+{
+  "book_code": "JDG",
+  "book_name": "Judges",
+  "chapter": 5,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JDG-05-P1",
+      "title": "The Song of Deborah: Summons, Theophany from Seir, and Desolation",
+      "start_verse": 1,
+      "end_verse": 11
+    },
+    {
+      "id": "JDG-05-P2",
+      "title": "The Tribal Muster, the Torrent Kishon, and the Curse of Meroz",
+      "start_verse": 12,
+      "end_verse": 23
+    },
+    {
+      "id": "JDG-05-P3",
+      "title": "Jael’s Triumph, Sisera’s Mother at the Lattice, and Closing Praise",
+      "start_verse": 24,
+      "end_verse": 31
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JDG-05-P1",
+      "is_poetry": false,
+      "analytical": "And Deborah sang—and Barak son of Abinoam—on that day, saying:",
+      "literary": "On that day Deborah sang, along with Barak son of Abinoam, declaring:",
+      "dynamic": "That day Deborah and Barak son of Abinoam lifted their voices in this song:",
+      "exegetical_note": "WLC paragraph start (sole petuchah/setumah start in chapter 5) introducing the Song of Deborah, widely recognized among the oldest archaic Hebrew poems in the Bible (alongside Exod 15; Gen 49; Deut 33). CHAPTER 5 AUDIT & VERIFIED QUMRAN BOUNDS: 31 verses (prose introduction at 5:1 + strictly 30 poetic verses at 5:2–31 totaling 101 locked cola, with 5:31 line 3 forming the closing prose colophon), 364 WLC tokens, strictly 14× H3068 (יְהוָה at vv. 2, 3 [2×], 4, 5 [2×], 9, 11 [2×], 13, 23 [3×], 31), 0× H3069/H136, 3× H430 (אֱלֹהִים: capitalized ‘God’ at vv. 3, 5; lowercase ‘gods’ at v. 8), 0 Masoretic Ketiv/Qere pairs, and 31/31 Swete LXX (Codex Vaticanus [B]) 1:1 aligned. STRICT DSS BOUNDS: Zero extant Qumran Judges fragments survive for Judges 5 (1Q6 [1QJudg], 4Q49 [4QJudgᵃ], and 4Q50 [4QJudgᵇ] survive strictly in chapters 6, 8 [8:1 frag./disputed], 9, 19, and 21). GRAMMATICAL NOTE: The opening verb וַתָּשַׁר (שִׁיר H7891, Qal wayyiqtol) is 3fs singular, agreeing directly with the foremost named singer, Deborah, while joining Barak son of Abinoam as co-singer (compare Num 12:1; Exod 15:1); Swete LXX (B) harmonizes to plural Καὶ ᾖσαν … λέγοντες (‘And they sang … saying’). Overrides automated OSHB etymological glosses on דְּבוֹרָה (H1683, ‘bee’), בָּרָק (H1301, ‘lightning-flash’), and אֲבִינֹעַם (H42, ‘my father is delight’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JDG-05-P1",
+      "is_poetry": true,
+      "analytical": "“When locks hung-loose [or: leaders took-command] in Israel,\nwhen [the] people volunteered-freely,\nbless YHWH!",
+      "literary": "“When warrior locks hung loose in Israel,\nwhen the people offered themselves freely—\nbless Yahweh!",
+      "dynamic": "“When Israel’s warriors loosed their hair for battle,\nwhen the people stepped forward willingly—\nbless Yahweh!",
+      "exegetical_note": "Opens the Song of Deborah with a dramatic 3-colon summons containing the 1st of 14× H3068 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV) and locked Piel imperative בָּרֲכוּ (בָּרַךְ H1288, ‘bless,’ returning as strophic refrain at v. 9). FAMOUS LEXICAL CRUX (בִּפְרֹעַ פְּרָעוֹת): This archaic cognate-accusative infinitive construction (פָּרַע H6544 + פַּרְעָה H6546) sustains two major philological interpretations: (1) from Hebrew פָּרַע I (‘let hair hang loose / unbind locks,’ cf. Num 6:5; Lev 10:6; Deut 32:42 מֵרֹאשׁ פַּרְעוֹת אוֹיֵב ‘unshorn heads of the foe’), evoking consecrated warriors letting their hair stream unbound under a holy-war vow (followed in primary tiers for its concrete archaic imagery); or (2) from cognate Arabic faraʿa (‘rise above / take the lead,’ reflected in OSHB glosses ‘act as leader; lead’ and supported by the strophic echo in v. 9 pairing Israel’s commanders with the people who volunteered freely). Hithpael infinitive בְּהִתְנַדֵּב (נָדַב H5068, ‘offer oneself freely / volunteer’) celebrates willing tribal enlistment (overriding OSHB ‘kinsman’ on עָם H5971 and etymology on יִשְׂרָאֵל H3478). SWETE LXX (B): Renders Ἀπεκαλύφθη ἀποκάλυμμα ἐν Ἰσραήλ (‘A revelation was uncovered in Israel,’ taking פָּרַע as ‘uncover’) and prints the notorious Codex B slip ἀκουσιασθῆναι (instead of ἑκουσιασθῆναι ‘volunteered,’ correctly preserved as ἑκουσιαζόμενοι at v. 9)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JDG-05-P1",
+      "is_poetry": true,
+      "analytical": "Hear, [O] kings;\ngive-ear, [O] rulers!\nI—to YHWH—I will sing;\nI will make-music to YHWH, [the] God of Israel.",
+      "literary": "Hear, O kings;\ngive ear, O sovereigns!\nI myself—to Yahweh—I will sing;\nI will sing psalms to Yahweh, the God of Israel.",
+      "dynamic": "Listen, you kings!\nPay close attention, you rulers!\nI myself will sing to Yahweh;\nI will raise music to Yahweh, the God of Israel.",
+      "exegetical_note": "Tetracolon royal summons addressing the monarchs of the surrounding nations (locked שָׁמַע H8085 ‘hear/listen’ + locked מֶלֶךְ H4428 ‘king,’ paired with Hiphil imperative הַאֲזִינוּ ‘give ear,’ אָזַן H238, and poetic Qal participle רֹזְנִים ‘rulers / potentates,’ רָזַן H7336, rendered σατράπαι ‘satraps’ in Swete LXX [B]). Contains 2× H3068 (#2–3 of 14 in ch. 5) and 1st of 3× H430 (אֱלֹהִים, here capitalized ‘God’ in construct אֱלֹהֵי יִשְׂרָאֵל, overriding automated OSHB gloss ‘rulers; judges; divine ones’). Colon 3 displays classic archaic Northwest Semitic staircase emphasis, doubling the long independent pronoun אָנֹכִי … אָנֹכִי (‘I—to Yahweh—I will sing,’ Qal cohortative אָשִׁירָה, שִׁיר H7891, paralleled by Piel אֲזַמֵּר, זָמַר H2167, ‘make music / melody’). SWETE LXX (B) KAIGE MARKER: Codex Vaticanus renders both bare pronouns אָנֹכִי literally as ἐγώ εἰμι (ἐγώ εἰμι τῷ κυρίῳ, ἐγώ εἰμι ᾄσομαι)—a hallmark of the kaige-leaning Judges B Greek text."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JDG-05-P1",
+      "is_poetry": true,
+      "analytical": "YHWH, at your going-forth from Seir,\nat your marching from [the] field of Edom,\n[the] earth quaked,\nalso [the] heavens dripped,\nalso [the] clouds dripped waters.",
+      "literary": "Yahweh, as you went forth from Seir,\nas you strode out from the open country of Edom,\nthe earth shook,\neven the heavens streamed,\neven the dark clouds poured down rain.",
+      "dynamic": "Yahweh, when you marched out from Seir,\nwhen you strode across the plains of Edom,\nthe earth trembled beneath you,\nthe heavens themselves poured down,\nthe storm clouds unleashed their rain.",
+      "exegetical_note": "Majestic 5-colon storm-warrior theophany (#4 of 14× H3068) portraying Yahweh marching north from his southern wilderness Sinai/Seir/Edom domain (matching Deut 33:2; Hab 3:3; directly echoed in Ps 68:8–9 [Eng. 68:7–8]) to intervene in the Jezreel Valley. Infinitives construct בְּצֵאתְךָ (יָצָא H3318, ‘at your going forth’) and בְּצַעְדְּךָ (צָעַד H6805, ‘at your striding/marching’) introduce three climactic cosmic responses: locked אֶרֶץ (H776, ‘earth’) quaked (רָעָשָׁה, H7493), locked שָׁמַיִם (H8064, ‘heavens’) dripped (נָטָפוּ, H5197), and עָבִים (‘dark storm clouds,’ H5645) poured down מָיִם (‘waters / rain’)—foreshadowing the torrential flash flood of the Kishon in v. 21. SWETE LXX (B): Reads ἐν Σηείρ (‘in Seir’) rather than MT מִשֵּׂעִיר (‘from Seir’) and expands colon 4 by adding δρόσους (‘the heaven dripped dews’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JDG-05-P1",
+      "is_poetry": true,
+      "analytical": "Mountains flowed [or: quaked] before YHWH—\nthis [One of] Sinai—before YHWH, [the] God of Israel.",
+      "literary": "The mountains melted down before Yahweh,\nthe One of Sinai—before Yahweh, Israel’s God.",
+      "dynamic": "The mountains trembled before Yahweh,\nthe One of Sinai—before Yahweh, the God of Israel.",
+      "exegetical_note": "Climactic theophany bicolon containing 2× H3068 (#5–6 of 14) and 2nd of 3× H430 (capitalized ‘God,’ overriding OSHB ‘rulers; judges’). TWO ARCHAIC HEBREW CRUCES: (1) MT vocalizes נָזְלוּ as Qal qatal of נָזַל (H5140, ‘flowed / streamed / melted,’ evoking mountains dissolving or streaming with stormwaters before Yahweh, cf. Mic 1:4; Ps 97:5; reflected in OAV/OLV), whereas the identical consonants can be read as Niphal of זָלַל (‘quaked / shook,’ matching Isa 63:19; 64:2 and Swete LXX [B] ἐσαλεύθησαν ‘were shaken,’ echoed in ODV); (2) archaic divine epithet זֶה סִינַי (literally ‘this Sinai,’ echoed verbatim in Ps 68:9 [Eng. 68:8]), widely analyzed in Northwest Semitic philology as the archaic determinative pronoun zeh (cognate with Arabic ḏū / Ugaritic d, ‘the One of Sinai’—followed across primary tiers), though traditional exegesis also construes it appositionally as ‘even Sinai [quaked]’ (Swete LXX [B] τοῦτο Σεινά). TEXTUAL NOTE: Swete LXX (B) prints the curious conflation Κυρίου Ἐλωεί (‘Lord Eloei’) at the end of colon 1."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JDG-05-P1",
+      "is_poetry": true,
+      "analytical": "In [the] days of Shamgar son of Anath, in [the] days of Jael,\nhighways [or: caravans] ceased,\nand walkers of pathways\nwalked crooked ways.",
+      "literary": "In the days of Shamgar son of Anath, in the days of Jael,\nthe main roads lay deserted,\nand those who walked the footpaths\nkept to winding byways.",
+      "dynamic": "In the days of Shamgar son of Anath, and in the days of Jael,\nthe open highways stood empty,\nand travelers who used to walk the main paths\nslipped along crooked backroads.",
+      "exegetical_note": "Pivots from Sinai’s cosmic majesty to the bleak historical crisis prior to Deborah’s rise. Names Shamgar son of Anath (briefly introduced as Philistine-slaying deliverer at 3:31) alongside Jael (locating the oppression right up to the era of Jael’s decisive deed in vv. 24–27). Noun אֳרָחוֹת (plural of אֹרַח H734) carries a vivid double resonance in colon 2: ‘highways / main roads’ (matching אֳרָחוֹת עֲקַלְקַלּוֹת ‘crooked/winding ways’ in colon 4, reduplicated adjective H6128) or ‘caravans / companies of travelers’ (cf. Job 6:19; Isa 21:13), paired with Qal qatal חָדְלוּ (חָדַל H2308, ‘ceased / lay deserted’). Insecurity under Canaanite chariot domination drove wayfarers off public thoroughfares onto furtive hill-country tracks. Swete LXX (B) renders חָדְלוּ transitively (ἐξέλιπον ὁδούς ‘they abandoned roads’) and turns the participle הֹלְכֵי in colon 3 into a finite verb (καὶ ἐπορεύθησαν ἀτραπούς ‘and went on footpaths’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JDG-05-P1",
+      "is_poetry": true,
+      "analytical": "Villagers [peasantry] ceased in Israel—they ceased—\nuntil I arose, Deborah,\nuntil I arose, a mother in Israel.",
+      "literary": "Village life ceased in Israel, utterly ceased,\nuntil I, Deborah, arose—\nuntil I rose up, a mother in Israel.",
+      "dynamic": "The rural villages of Israel stood deserted—completely emptied—\nuntil I, Deborah, rose up,\nuntil I stepped forward as a mother in Israel.",
+      "exegetical_note": "Emphatic tricolon framing colon 1 with repeated Qal qatal חָדְלוּ … חָדֵלּוּ (pausal geminated lengthening for poetic pathos, echoing v. 6). LEXICAL CRUX (פְּרָזוֹן): Rare collective noun פְּרָזוֹן (H6520, occurring ONLY here and v. 11 פִּרְזֹנוֹ) denotes ‘rural population / villagers / unwalled-village life’ (linked to פְּרָזִי ‘villager’ in Deut 3:5; 1 Sam 6:18; פְּרָזוֹת ‘open villages’ in Ezek 38:11; Zech 2:8), depicting the abandonment of unfortified farmsteads before Canaanite raids; an alternative tradition reflected in Swete LXX (B) δυνατοί (‘mighty ones / leaders’) understands the root as ‘warriors / chieftains.’ TWO ARCHAIC MORPHOLOGICAL FEATURES IN שַׁקַּמְתִּי: (1) Northern/archaic relative prefix שַׁ- (instead of standard אֲשֶׁר), and (2) Qal qatal קַמְתִּי (קוּם H6965, strictly overriding the corrupted automated OSHB Athbash gloss ‘Leb Qamay’!) with -tî ending—standard 1cs (‘until I, Deborah, arose,’ harmonizing with Deborah’s 1cs voice in vv. 3, 9), though some grammarians parse -tî as an archaic 2fs suffix (‘until you arose, Deborah,’ anticipating the 2fs call in v. 12; Swete LXX [B] shifts to 3fs ἕως οὗ ἀναστῇ Δεββωρά ‘until Deborah should arise’). Honorific אֵם בְּיִשְׂרָאֵל (‘a mother in Israel’) signifies protective civic-prophetic guardianship (compare 2 Sam 20:19)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JDG-05-P1",
+      "is_poetry": true,
+      "analytical": "[Israel] chose new gods;\nthen war [was at the] gates.\nWas a shield seen, or a spear,\namong forty thousand in Israel?",
+      "literary": "They chose new gods;\nthen war struck the city gates.\nNot a shield was seen, nor a spear,\namong forty thousand in Israel.",
+      "dynamic": "When Israel turned to new gods,\nwar broke out right at the town gates.\nWas even one shield or spear to be found\namong forty thousand fighting men in Israel?",
+      "exegetical_note": "Terse, notoriously compact tetracolon diagnosing the spiritual root and military extremity of Israel’s crisis. Marks the 3rd and final H430 in ch. 5 (אֱלֹהִים, here strictly lowercase ‘gods’ in אֱלֹהִים חֲדָשִׁים ‘new gods,’ directly echoing Deut 32:17; overriding OSHB ‘rulers; judges’). Singular Qal yiqtol יִבְחַר (בָּחַר H977) takes collective Israel as subject (pluralized in Swete LXX [B] ἐξελέξαντο θεοὺς καινούς ‘they chose new gods’); a minority reading treats אֱלֹהִים as subject (‘God chose new things/leaders’). CRUX IN COLON 2 (אָז לָחֶם שְׁעָרִים): Hapax noun לָחֶם (H3901, ‘war / fighting,’ vs. bread לֶחֶם) paired asyndetically with שְׁעָרִים (‘gates’) expresses abrupt consequence—‘then war was at the gates!’ (Swete LXX [B] paraphrases ὅτε ἐπολέμησαν πόλεις ἀρχόντων ‘when they fought the cities of rulers’). In colon 3, oath-interrogative particle אִם before Niphal יֵרָאֶה (רָאָה H7200) serves as an emphatic rhetorical negation: virtually no shield (מָגֵן H4043) or spear (רֹמַח H7420) existed among Israel’s forty thousand (אַרְבָּעִים אֶלֶף, or forty clan-units) prior to Yahweh’s intervention (compare Israel’s later disarmament under the Philistines in 1 Sam 13:19–22)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JDG-05-P1",
+      "is_poetry": true,
+      "analytical": "My heart [is] toward [the] commanders of Israel,\nthose volunteering-freely among the people;\nbless YHWH!",
+      "literary": "My heart is with Israel’s commanders,\nwith those among the people who volunteered freely—\nbless Yahweh!",
+      "dynamic": "My heart beats with gratitude for Israel’s commanders,\nfor all among the people who offered themselves freely—\nbless Yahweh!",
+      "exegetical_note": "Strophic refrain closing the poem’s first movement by echoing the exact twin cadence of v. 2—Hithpael participle הַמִּתְנַדְּבִים (נָדַב H5068, ‘volunteering freely,’ overriding OSHB ‘kinsman’ on עָם H5971) and locked Piel imperative בָּרֲכוּ יְהוָה (‘bless Yahweh,’ #7 of 14× H3068; locked H1288). Qal active participle לְחוֹקְקֵי (חָקַק H2710, literally ‘decree-inscribers / lawgivers / military commanders,’ parallel to Poel מְחֹקְקִים in v. 14) is rendered abstractly in Swete LXX (B) as εἰς τὰ διατεταγμένα τῷ Ἰσραήλ (‘toward the ordinances for Israel’), whereas B here correctly translates הַמִּתְנַדְּבִים as οἱ ἑκουσιαζόμενοι (‘those volunteering willingly,’ contrast v. 2)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JDG-05-P1",
+      "is_poetry": true,
+      "analytical": "Riders of tawny female-donkeys,\nthose sitting upon woven-carpets,\nand walkers upon [the] road—tell-of [or: ponder] [it]!",
+      "literary": "You who ride on pale-tawny donkeys,\nyou who sit upon rich woven rugs,\nand you who walk along the highway—tell the tale!",
+      "dynamic": "Listen, you nobles riding on prized pale donkeys,\nyou elites seated on fine woven rugs,\nand you ordinary travelers walking along the road—spread the word!",
+      "exegetical_note": "Summons every stratum of Israelite society—now free once more to travel the reopened highways of v. 6—to broadcast Yahweh’s victory via the closing 2mp Qal imperative שִׂיחוּ (שִׂיחַ H7878, ‘muse / tell / sing aloud’). Overrides erroneous automated OSHB gloss ‘forasmuch as’ on both occurrences of preposition עַל (H5921). In colon 1, אֲתֹנוֹת צְחֹרוֹת (אָתוֹן H860 + hapax adjective צָחֹר H6715, ‘tawny / reddish-white / pale-coated she-donkeys’) designates prized prestige mounts of Israelite elites (compare 10:4; 12:14); Swete LXX (B) misreads צְחֹרוֹת via צָהֳרַיִם as μεσημβρίας (‘at midday’). In colon 2, מִדִּין (מַד H4055 with archaic/northern plural ending -în instead of -îm) denotes rich woven rugs or saddle-carpets, whereas Swete LXX (B) reads מִן + דִּין (‘from judgment’) as ἐπὶ κριτηρίου (‘upon a judgment seat’) and transfers the closing verb שִׂיחוּ to the start of v. 11 as διηγεῖσθε (‘recount!’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JDG-05-P1",
+      "is_poetry": true,
+      "analytical": "To [the] sound of musicians [or: archers / water-dividers] between [the] watering-places,\nthere they recount [the] righteous-deeds of YHWH,\n[the] righteous-deeds of his villagers in Israel;\nthen [the] people of YHWH went-down to the gates.",
+      "literary": "To the voices of singers among the watering places,\nthere they rehearse the righteous deeds of Yahweh,\nthe righteous deeds of his villagers in Israel.\nThen Yahweh’s people marched down to the gates.",
+      "dynamic": "Where singers raise their voices beside the watering troughs,\nthere people recount the righteous victories of Yahweh,\nthe righteous deeds won for his rural folk in Israel.\nThen Yahweh’s own people marched down to the city gates.",
+      "exegetical_note": "Contains 2× H3068 (#8–9 of 14) and locked plural צִדְקוֹת (צְדָקָה H6666, 2×, ‘righteous deeds / saving acts of covenant vindication,’ compare 1 Sam 12:7; Mic 6:5). FAMOUS LEXICAL CRUX (מִקּוֹל מְחַצְצִים בֵּין מַשְׁאַבִּים): Hapax Piel participle מְחַצְצִים (חָצַץ H2686) amid hapax מַשְׁאַבִּים (H4857, ‘watering places / troughs’) bears three major scholarly explanations: (1) ‘musicians / singers’ striking up victory songs at the village wells (directly attested by Swete LXX [B] ἀπὸ φωνῆς ἀνακρουομένων ‘from the voice of those striking up music,’ harmonizing naturally with Piel יְתַנּוּ ‘they recount/celebrate,’ תָּנָה II H8567, occurring only here and 11:40; followed in primary tiers); (2) ‘archers’ (denominative from חֵץ ‘arrow,’ printed in OSHB gloss), taking מִן privatively as ‘far from the noise of enemy archers’; or (3) ‘water-dividers / distributors’ (from חָצָה ‘divide’). Reprises rare פִּרְזֹנוֹ (פְּרָזוֹן H6520, ‘his villagers/peasantry,’ cf. v. 7; Swete LXX [B] misreads as imperative αὔξησον ‘increase!’). Colon 4 triumphantly reverses v. 8 (‘war was at the gates’): now עַם־יְהוָה (‘the people of Yahweh,’ overriding OSHB ‘kinsman’ on H5971; Swete LXX [B] shifts ‘gates’ to τὰς πόλεις ‘the cities’) march boldly down to the gates."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JDG-05-P2",
+      "is_poetry": true,
+      "analytical": "Awake, awake, Deborah!\nAwake, awake, utter a song!\nArise, Barak,\nand take-captive your captives, son of Abinoam!",
+      "literary": "Awake, awake, Deborah!\nAwake, awake, lift up a song!\nRise up, Barak,\nand lead off your captives, son of Abinoam!",
+      "dynamic": "Rouse yourself, rouse yourself, Deborah!\nRouse yourself and pour out a song!\nStand up, Barak!\nLead your prisoners away, son of Abinoam!",
+      "exegetical_note": "Electrifying 4-colon battle-call opening the second movement of the ode (Pericope 2, vv. 12–23). Fourfold 2fs Qal imperative עוּרִי (עוּר H5782, ‘awake / rouse yourself’) summons Deborah to unleash a victory anthem with striking paronomasia between her own name דְּבוֹרָה and Piel imperative דַּבְּרִי־שִׁיר (‘utter a song,’ דָּבַר H1696 + שִׁיר H7892). Colon 3 addresses Barak with 2ms Qal imperative קוּם (H6965, strictly overriding corrupted automated OSHB Athbash gloss ‘Leb Qamay’ and ‘lightning-flash’ on בָּרָק H1301), followed by the cognate-accusative command וּשֲׁבֵה שֶׁבְיְךָ (‘take captive your captives,’ שָׁבָה H7617 + שְׁבִי H7628, notable for Masoretic chataf patah vocalization under shin—an idiom later echoed in Ps 68:19 [Eng. 68:18] and Eph 4:8). Swete LXX (B) mirrors MT closely (ἐξεγείρου … λάλησον ᾠδήν … αἰχμαλώτισον αἰχμαλωσίαν σου)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JDG-05-P2",
+      "is_poetry": true,
+      "analytical": "Then a remnant marched-down [or: had-dominion] to [the] nobles, [the] people;\nYHWH marched-down [or: had-dominion] for me against the mighty-warriors.",
+      "literary": "Then down marched the remnant to the nobles—the people;\nYahweh marched down for me against the mighty warriors.",
+      "dynamic": "Then the remnant of the people marched down with the nobles;\nYahweh himself marched down for me against the mighty warriors.",
+      "exegetical_note": "Contains #10 of 14× H3068 (יְהוָה) and locked גִּבּוֹר (H1368, ‘mighty warriors,’ plural בַּגִּבּוֹרִים). MAJOR MORPHOLOGICAL CRUX & CRITICAL OSHB HOMOGRAPH OVERRIDE: Both occurrences of יְרַד (tokens #2 and #7) are tagged in OSHB under רָדָה (H7287) with the absurd automated homograph gloss ‘scrape out’ (H7287b)! Two major philological parses account for Masoretic יְרַד: (1) Qal יָרַד (‘marched down / descended,’ archaic or irregular vocalization directly matching יָרְדוּ in vv. 11 and 14 and unambiguously attested twice by Swete LXX [B] κατέβη ‘went down’—followed in primary tiers); or (2) apocopated/anomalous form of locked רָדָה I (H7287a, ‘had dominion / ruled over,’ explaining Masoretic pointing: ‘the remnant ruled over the nobles; Yahweh ruled for me over the mighty warriors,’ reflected in OAV bracketed gloss). Also note the clause division across MT’s atnah under עָם (‘people,’ overriding OSHB ‘kinsman’): whereas WLC places עָם at the close of colon 1 and begins colon 2 with יְהוָה, Swete LXX (B) joins them as λαὸς Κυρίου κατέβη αὐτῷ (‘the people of the Lord went down to him,’ echoing עַם־יְהוָה in v. 11 and reading לוֹ for MT לִי before appending ἐξ ἐμοῦ)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JDG-05-P2",
+      "is_poetry": true,
+      "analytical": "From Ephraim [came] those-whose root [is] in Amalek,\nafter you, Benjamin, among your peoples [clans];\nfrom Machir commanders marched-down,\nand from Zebulun those-wielding [the] rod [staff] of a scribe [muster-officer].",
+      "literary": "Out of Ephraim came those rooted in Amalek,\nbehind you, Benjamin, with your clans;\nout of Machir marched down the commanders,\nand out of Zebulun those who bear the marshal’s rod.",
+      "dynamic": "From Ephraim came warriors rooted in Amalek’s hills,\nand right behind you marched Benjamin with your clans.\nFrom Machir the field commanders came down,\nand from Zebulun came officers carrying the marshal’s rod.",
+      "exegetical_note": "Launches the famous ten-tribe roll call of vv. 14–18 (notably omitting southern Judah and Simeon—and Levi—reflecting the northern-central coalition of the early judges period). Features twice the archaic poetic preposition מִנִּי (‘from,’ H4480; Swete LXX [B] misreads the second מִנִּי before Machir as ἐν ἐμοί ‘in me’!). THREE LEXICAL HIGHLIGHTS: (1) In colon 1, terse שָׁרְשָׁם בַּעֲמָלֵק (‘whose root is in Amalek’) recalls the Ephraimite upland region linked with Amalek (cf. 12:15, ‘the hill country of the Amalekites’ in Ephraim); Swete LXX (B) reads verbal ἐξερίζωσεν αὐτοὺς ἐν τῷ Ἀμαλήκ (‘uprooted them in Amalek’), while some critics conjecture בָּעֵמֶק (‘into the valley,’ cf. v. 15); (2) colon 2 employs the rare archaic plural בַּעֲמָמֶיךָ (‘among your clans/peoples,’ עַם H5971, overriding OSHB ‘kinsman’ and ‘son of the right hand’ on בִנְיָמִין); (3) Machir represents western Manasseh (contributing Poel מְחֹקְקִים ‘commanders,’ חָקַק H2710, rendered ἐξερευνῶντες ‘scouts’ in Swete LXX [B]), while Zebulun supplies muster-officers carrying locked שֵׁבֶט (H7626, ‘rod / staff’) of a סֹפֵר (‘scribe / military muster-officer’ who tallied troops, cf. 2 Kgs 25:19; Swete LXX [B] conflates two readings in ῥάβδῳ διηγήσεως γραμματέως ‘rod of the narrative of a scribe’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JDG-05-P2",
+      "is_poetry": true,
+      "analytical": "And my commanders [or: the commanders] in Issachar [were] with Deborah,\nand Issachar—so [with] Barak;\ninto the valley he was sent-forth at his heels.\nAmong [the] divisions of Reuben,\ngreat [were the] resolves of heart.",
+      "literary": "The princes of Issachar stood with Deborah,\nand Issachar likewise with Barak;\ndown into the valley he sped at his heels.\nAmong the divisions of Reuben,\ngreat were the resolves of heart.",
+      "dynamic": "The leaders of Issachar rallied beside Deborah,\nand Issachar proved loyal to Barak,\ncharging down into the valley right at his heels.\nYet among the divisions of Reuben,\nthere were grand deliberations of heart.",
+      "exegetical_note": "Five-colon strophe praising Issachar’s headlong charge into the Jezreel Valley (הָעֵמֶק H6010) before pivoting sharply to sarcastic rebuke of Transjordan Reuben. In colon 1, locked שָׂרַי (שַׂר H8269, ‘commanders / princes / leaders’) is pointed as 1cs ‘my commanders’ or represents an archaic construct plural ‘princes of’ (Swete LXX [B] ἀρχηγοί ‘leaders’). In colon 2, כֵּן (H3651, strictly overriding erroneous automated OSHB gloss ‘forasmuch as’) means ‘so / likewise / true to’ (Swete LXX [B] shifts καὶ Βαράκ to colon 1 and begins colon 2 with οὕτως Βράκ). Pual qatal שֻׁלַּח (שָׁלַח H7971, ‘was sent forth / rushed out’) + בְּרַגְלָיו (‘at his heels / close behind him,’ matching 4:10) vividly evokes infantry pouring down Tabor’s slopes. Cola 4–5 introduce Reuben’s פְּלַגּוֹת (H6391, ‘divisions / clans,’ punning on ‘watercourses/streams’; Swete LXX [B] μερίδας) with biting irony: גְּדֹלִים חִקְקֵי־לֵב (‘great resolves of heart,’ חֵקֶק H2711)—all noble intention, zero mobilization, setting up the acoustic pun with חִקְרֵי־לֵב (‘searchings of heart’) in v. 16."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JDG-05-P2",
+      "is_poetry": true,
+      "analytical": "Why did you sit between the sheepfolds [or: saddlebags],\nto hear [the] whistlings for [the] flocks?\nFor [the] divisions of Reuben,\ngreat [were the] searchings of heart.",
+      "literary": "Why did you stay among the sheepfolds,\nlistening to the piping for the flocks?\nAmong the divisions of Reuben,\ngreat were the searchings of heart.",
+      "dynamic": "Why did you sit idle among the sheepfolds,\nlistening to shepherds whistle for their flocks?\nYes, among the divisions of Reuben,\nthere was endless soul-searching.",
+      "exegetical_note": "Directs mocking 2ms apostrophe at pastoral Reuben east of the Jordan. LEXICAL CRUX (הַמִּשְׁפְּתַיִם): Dual noun מִשְׁפָּת (H4942, occurring ONLY here and in Jacob’s blessing of Issachar at Gen 49:14) carries three classic interpretations—‘sheepfolds’ (double stone pens, fitting flocks immediately in colon 2; followed in primary tiers), ‘saddlebags / double panniers’ (attested in Swete LXX [B] ἀνὰ μέσον τῆς διγομίας ‘between the double pack’), or ‘campfires / hearthstones’ (OSHB gloss ‘fire-places; ash-heaps’). Colon 2 pairs locked שָׁמַע (H8085, ‘hear/listen’) with שְׁרִקוֹת עֲדָרִים (‘whistling/piping for the flocks,’ H8292 + H5739; Swete LXX [B] oddly reads συρισμοῦ ἀγγέλων ‘piping of messengers/angels’). Cola 3–4 reprise v. 15d–e with a single-consonant poetic twist from חִקְקֵי־לֵב (‘resolves of heart’) to חִקְרֵי־לֵב (‘searchings of heart,’ חֵקֶר H2714; Swete LXX [B] ἐξετασμοὶ καρδίας), skewering Reuben’s endless debate in place of battle courage."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JDG-05-P2",
+      "is_poetry": true,
+      "analytical": "Gilead beyond the Jordan dwelled [stayed];\nand Dan—why did he sojourn [by] ships?\nAsher sat at [the] shore of [the] seas,\nand by his landings [coves] he dwelled.",
+      "literary": "Gilead stayed settled beyond the Jordan;\nand Dan, why did he linger by the ships?\nAsher sat still along the seacoast,\nand dwelt beside his sheltered coves.",
+      "dynamic": "Gilead stayed home across the Jordan.\nAnd Dan—why did he linger beside the ships?\nAsher sat comfortably along the seashore,\nsettling quietly beside its harbors.",
+      "exegetical_note": "Continues the reproach of the four abstaining tribal regions—Gilead (representing Gad and eastern Manasseh in Transjordan), Dan, and Asher—framed by locked שָׁכַן (H7931, 2×, ‘dwell / settle / stay’). CRITICAL OSHB HOMOGRAPH OVERRIDE: Token #7 יָגוּר (Qal yiqtol 3ms of גּוּר I H1481a, ‘sojourn / linger / stay as a client,’ accurately rendered παροικεῖ in Swete LXX [B]) prints the erroneous automated homograph gloss H1481c (‘dread; be afraid; stand in awe’)! Also overrides ‘forasmuch as’ on עַל (H5921) and etymological glosses on דָּן (‘judge’) and אָשֵׁר (‘happy one; Felix’). Dan’s maritime proximity (‘by the ships,’ אֳנִיּוֹת H591) points to Dan’s original coastal allotment near Joppa/Philistia prior to or alongside the migration of ch. 18. Colon 4 features OT hapax מִפְרָצָיו (מִפְרָץ H4664, from פָּרַץ ‘break through,’ denoting indented ‘coves / inlets / landing places’ along the Phoenician-Asherite coast; Swete LXX [B] ἐπὶ διεξόδοις αὐτοῦ ‘upon his outlets’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JDG-05-P2",
+      "is_poetry": true,
+      "analytical": "Zebulun [is] a people [that] scorned [risked] its life [soul] to die,\nand Naphtali on [the] heights of [the] field.",
+      "literary": "Zebulun is a people that scorned life even to death,\nwith Naphtali upon the heights of the open field.",
+      "dynamic": "But Zebulun risked their very lives to the point of death,\nand Naphtali stood just as bold on the high battleground.",
+      "exegetical_note": "Heroic bicolon crowning the tribal roll call by honoring the two northern Galilee vanguard tribes—Zebulun and Naphtali—who furnished Barak’s ten thousand troops on Mount Tabor (4:6, 10). Overrides erroneous automated OSHB glosses ‘kinsman’ on עַם (H5971, ‘people’) and ‘forasmuch as’ on עַל (H5921, ‘on/upon’). Colon 1 employs the fiery martial idiom חֵרֵף נַפְשׁוֹ לָמוּת (Piel qatal חָרַף H2778 ‘scorn / expose to reproach / risk recklessly’ + locked נֶפֶשׁ H5315 ‘life / soul’ + Qal infinitive לָמוּת ‘to die’; literally mirrored in Swete LXX [B] ὠνείδισεν ψυχὴν αὐτοῦ εἰς θάνατον ‘reproached his soul unto death’). In colon 2, מְרוֹמֵי שָׂדֶה (‘heights of the open field / high plateau,’ H4791 + H7704) evokes the exposed highland battlefront overlooking the Jezreel Valley."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JDG-05-P2",
+      "is_poetry": true,
+      "analytical": "Kings came, they fought;\nthen [the] kings of Canaan fought\nat Taanach, by [the] waters of Megiddo;\ngain [spoil] of silver they did not take.",
+      "literary": "Kings came and joined battle;\nthen fought the kings of Canaan\nat Taanach, beside the waters of Megiddo—\nyet no spoil of silver did they carry away.",
+      "dynamic": "Kings marched out and joined the fight;\nthere the kings of Canaan waged war\nat Taanach, beside Megiddo’s waters,\nbut they carried off no plunder of silver.",
+      "exegetical_note": "CRITICAL DOUBLE OSHB HOMOGRAPH OVERRIDE: Both Niphal qatal verbs נִלְחָמוּ (#3) and נִלְחֲמוּ (#5) belong to לָחַם II (H3898b, ‘fight / wage war’; Swete LXX [B] παρετάξαντο … ἐπολέμησαν), strictly overriding the absurd automated OSHB homograph gloss ‘use as food; eat’ (לָחַם I)! Also overrides OSHB ‘merchant’ on כְנַעַן (H3667, proper name ‘Canaan’) and ‘forasmuch as’ on עַל (H5921, ‘by/beside’). Contains 2× locked מֶלֶךְ (H4428, ‘king’), portraying a coalition of Canaanite city-state rulers arrayed along the southern Jezreel rim between fortified Taanach and the Kishon tributaries near Megiddo (‘the waters of Megiddo,’ compare Josh 12:21; 17:11; Judg 1:27). Colon 4 delivers dry martial understatement: בֶּצַע כֶּסֶף לֹא לָקָחוּ (‘gain/spoil of silver they did not take,’ H1215 + H3701; Swete LXX [B] δῶρον ἀργυρίου ‘gift of silver’, and adds αὐτῶν in colon 1)—the invaders reaped not silver plunder, only watery ruin."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JDG-05-P2",
+      "is_poetry": true,
+      "analytical": "From [the] heavens they fought—\nthe stars from their highways [courses] fought against Sisera.",
+      "literary": "From heaven they waged war;\nthe stars from their courses battled against Sisera.",
+      "dynamic": "From the sky above they joined the fight;\nthe stars themselves battled Sisera from their heavenly paths.",
+      "exegetical_note": "Cosmic-warfare bicolon pairing locked שָׁמַיִם (H8064, ‘heavens / sky’) with a second CRITICAL DOUBLE OSHB HOMOGRAPH OVERRIDE on נִלְחָמוּ (#3) and נִלְחֲמוּ (#6) (לָחַם II H3898b, ‘fought,’ overriding ‘use as food; eat’). Preserves WLC’s dramatic Masoretic colon division (atnah after נִלְחָמוּ), suspending the subject הַכּוֹכָבִים (‘the stars,’ H3556) until the opening of colon 2 (whereas Swete LXX [B] pulls οἱ ἀστέρες back into colon 1). Concrete noun מְסִלּוֹתָם (מְסִלָּה H4546, ‘graded highways / orbital tracks’) depicts the stars—the heavenly host of Yahweh (cf. Josh 10:12–14)—marching along celestial roadways to unleash the tempest that overwhelmed Sisera’s iron chariots (linking directly to the cloudburst of v. 4 and the Kishon flash flood of v. 21). Preposition עִם with Niphal לָחַם idiomatically means ‘fight against’ (cf. Exod 17:8; Swete LXX [B] renders literally μετὰ Σεισαρά)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JDG-05-P2",
+      "is_poetry": true,
+      "analytical": "[The] torrent Kishon swept-them-away,\n[the] ancient torrent [or: onrushing torrent], [the] torrent Kishon!\nMarch-on, O my soul [being], [with] strength!",
+      "literary": "The surging Kishon swept them away—\nthe ancient stream, the torrent Kishon.\nMarch on, my soul, in strength!",
+      "dynamic": "The raging Kishon Wadi swept them away—\nthat ancient torrent, the torrent Kishon!\nMarch forward, my soul, with strength!",
+      "exegetical_note": "Triumphant tricolon naming the earthly instrument of Sisera’s rout: נַחַל קִישׁוֹן (‘the torrent/wadi Kishon,’ H5158 + H7028), normally a modest seasonal watercourse draining the Jezreel plain that turns into a violent flash-flood trap for heavy iron chariots during sudden rainstorms, sweeping the enemy away via OT hapax Qal qatal גְּרָפָם (גָּרַף H1640, ‘swept them away’; Swete LXX [B] ἐξέσυρεν αὐτούς). LEXICAL CRUX (נַחַל קְדוּמִים): OT hapax plural קְדוּמִים (H6917) admits two compelling derivations—(1) ‘ancient torrent / torrent of antiquity’ (from קֶדֶם ‘of old,’ directly reflected in Swete LXX [B] χειμάρρους ἀρχαίων ‘torrent of ancient ones/days’; followed in primary tiers), or (2) ‘onrushing / confronting torrent’ (from קָדַם ‘meet head-on / surge forward’). Colon 3 erupts in ecstatic 2fs self-address: תִּדְרְכִי נַפְשִׁי עֹז (‘March on, my soul, with strength!’—דָּרַךְ H1869 + locked feminine נֶפֶשׁ H5315 + adverbial accusative עֹז H5797; Swete LXX [B] reads indicative καταπατήσει αὐτὸν ψυχή μου δυνατή ‘my mighty soul will trample him’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JDG-05-P2",
+      "is_poetry": true,
+      "analytical": "Then [the] heels [hooves] of horse[s] hammered\nfrom [the] gallopings, [the] gallopings of his mighty-steeds.",
+      "literary": "Then thundered the hooves of the horses—\nfrom the galloping, the headlong galloping of his stallions.",
+      "dynamic": "Then the hooves of the horses pounded the earth\nin the frantic, headlong gallop of his warhorses.",
+      "exegetical_note": "Onomatopoeic bicolon evoking the panic-stricken flight of Sisera’s chariot horses. Opening Qal qatal הָלְמוּ (הָלַם H1986, ‘hammered / pounded’—a deliberate acoustic foreshadowing of Jael’s mallet blow הַלְמוּת / וְהָלְמָה in v. 26!) takes עִקְּבֵי־סוּס (‘heels [hooves] of horse[s],’ collective singular סוּס H5483) as subject. In colon 2, acoustic reduplication מִדַּהֲרוֹת דַּהֲרוֹת (OT hapax noun דַּהֲרָה H1726, ‘gallopings / dashings’—middahărôt dahărôt) mimics rhythmic hoofbeats pounding the valley floor beneath אַבִּירָיו (‘his mighty ones / war-stallions,’ H47, cf. Jer 8:16; 47:3). SWETE LXX (B): Renders verb הָלְמוּ strikingly as ἐνεποδίσθησαν (‘the heels of the horse were hobbled/entangled,’ highlighting the mud-locked chariot collapse) and paraphrases colon 2 as σπουδῇ ἔσπευσαν ἰσχυροὶ αὐτοῦ (‘in haste his strong ones sped’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JDG-05-P2",
+      "is_poetry": true,
+      "analytical": "‘Curse Meroz,’ said [the] messenger [angel] of YHWH,\n‘cursing, curse her inhabitants,\nfor they did not come to [the] help of YHWH,\nto [the] help of YHWH among the mighty-warriors.’",
+      "literary": "‘Curse Meroz,’ declared the angel of Yahweh,\n‘curse bitterly all who dwell within her,\nfor they failed to come to Yahweh’s aid,\nto Yahweh’s aid beside the mighty warriors.’",
+      "dynamic": "‘Curse Meroz,’ the angel of Yahweh declared,\n‘place a bitter curse on its people,\nbecause they refused to come to Yahweh’s help,\nto Yahweh’s help alongside the mighty warriors.’",
+      "exegetical_note": "Searing 4-colon covenant imprecation closing Pericope 2, containing 3× H3068 (#11–13 of 14 in ch. 5—note Swete LXX [B] omits the third Κύριος in colon 4: εἰς βοήθειαν ἐν δυνατοῖς), 3× locked אָרַר (H779, ‘curse’: two Qal imperatives אוֹרוּ / אֹרוּ + emphatic infinitive absolute אָרוֹר ‘cursing, curse / curse bitterly’), locked מַלְאַךְ יְהוָה (H4397 + H3068, ‘messenger/angel of Yahweh,’ echoing 2:1, 4 and anticipating 6:11–22; 13:3–21), and locked גִּבּוֹר (H1368, ‘mighty warriors,’ echoing v. 13). Unlike the tribes merely mocked for apathy (vv. 15–17), Meroz (H4789)—apparently an Israelite town positioned directly along the battle corridor—is laid under solemn ban for active desertion during holy war; tellingly, the town vanished so completely from history that its exact location remains unknown. Feminine suffix on יֹשְׁבֶיהָ (‘her inhabitants,’ expanded in Swete LXX [B] to πᾶς ὁ κατοικῶν αὐτήν ‘everyone dwelling in her’) reflects grammatical feminine gender of Hebrew cities. Enclosed in nested single curly quotes inside the song."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JDG-05-P3",
+      "is_poetry": true,
+      "analytical": "Blessed above women be Jael,\nwife of Heber the Kenite;\nabove women in the tent may she be blessed.",
+      "literary": "Most blessed among women be Jael,\nwife of Heber the Kenite;\namong tent-dwelling women, most blessed be she.",
+      "dynamic": "May Jael be blessed above all other women—\nHeber the Kenite’s wife—\nblessed above every woman who dwells in tents.",
+      "exegetical_note": "Opens Pericope 3 (vv. 24–31) with an unmistakable theological contrast to Meroz’s curse (v. 23): while an Israelite town refused to aid Yahweh, a non-Israelite nomadic woman acted decisively and earns a chiastic double benediction framed by locked בָּרַךְ (H1288, Pual yiqtol/jussive 3fs תְּבֹרַךְ … תְּבֹרָךְ ‘be blessed’). Comparative preposition מִן in מִנָּשִׁים (‘above/most blessed of women,’ rendered ἐν γυναιξίν in Swete LXX [B] and echoed in Elizabeth’s greeting to Mary in Luke 1:42) elevates Jael, wife of Heber the Kenite (cf. 4:11, 17), above all women who live in tents (collective singular בָּאֹהֶל; Swete LXX [B] plural ἐν σκηναῖς)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JDG-05-P3",
+      "is_poetry": true,
+      "analytical": "Water he asked, milk she gave;\nin a bowl of nobles she brought-near curds.",
+      "literary": "Water he asked for; milk she gave;\nin a lordly bowl she presented rich curds.",
+      "dynamic": "He asked for water, and she offered him milk;\nin a handsome bowl for nobles, she brought him creamy curds.",
+      "exegetical_note": "Exquisitely compressed bicolon depicting Jael’s disarming Bedouin hospitality. Colon 1 consists of four taut words in balanced parallel order—מַיִם שָׁאַל חָלָב נָתָנָה (‘water he asked, milk she gave,’ displaying archaic/pausal 3fs Qal qatal נָתָנָה). Colon 2 intensifies her deference with rare noun סֵפֶל (H5602, ‘bowl,’ recurring only in Gideon’s fleece account at 6:38) in construct with אַדִּירִים (H117, ‘nobles / majestic ones,’ echoing v. 13), courtly/cultic Hiphil verb הִקְרִיבָה (קָרַב H7126, ‘brought near / presented’), and חֶמְאָה (H2529, ‘curds / thick curdled milk,’ Swete LXX [B] βούτυρον ‘butter’—a rich, sleep-inducing delicacy)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JDG-05-P3",
+      "is_poetry": true,
+      "analytical": "Her hand to the tent-peg she stretched-out,\nand her right-hand to [the] mallet of workmen;\nand she hammered Sisera, she crushed his head,\nand she shattered and pierced-through his temple.",
+      "literary": "She reached her hand for the tent peg,\nand her right hand for the workmen’s mallet.\nShe hammered Sisera, she crushed his head;\nshe shattered and drove right through his temple.",
+      "dynamic": "With one hand she grasped the tent peg,\nwith her right hand, the heavy workman’s hammer.\nShe struck Sisera and crushed his skull;\nshe shattered and pierced straight through his temple.",
+      "exegetical_note": "Percussive 4-colon climax unleashing Jael’s lethal blow. ARCHAIC GRAMMATICAL GEM (תִּשְׁלַחְנָה): Token #3 is morphologically tagged 3fp in OSHB, yet governs singular feminine subject יָדָהּ (‘her [left] hand,’ explicitly glossed ἀριστεράν in Swete LXX [B] in contrast to יְמִינָהּ ‘her right hand’ in colon 2)—preserving an archaic Northwest Semitic 3fs energic -nâ form (compare Exod 1:10; Job 17:16). Colon 2 pairs יָתֵד (‘tent peg,’ H3489) with OT hapax הַלְמוּת עֲמֵלִים (‘workmen’s mallet,’ H1989 + H6001), immediately reverberating into the first of four rapid Qal qatal verbs in colon 3: וְהָלְמָה (הָלַם H1986, ‘she hammered,’ echoing the pounding hooves of v. 22!), OT hapax מָחֲקָה (מָחַק H4277, ‘she crushed/smashed,’ poetic twin of מָחַץ), וּמָחֲצָה (מָחַץ H4272, ‘and shattered’), and וְחָלְפָה (חָלַף H2498, ‘and pierced right through’) his רַקָּתוֹ (‘temple,’ H7541, cf. 4:21–22; Swete LXX [B] renders both מָחֲקָה and חָלְפָה as διήλωσεν ‘drove a nail through’). CRITICAL OSHB OVERRIDE: Token #10 רֹאשׁוֹ (‘his head,’ H7218) strictly overrides erroneous proper-name gloss ‘Rôsh.’"
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JDG-05-P3",
+      "is_poetry": true,
+      "analytical": "Between her feet he sank-down, he fell, he lay-still;\nbetween her feet he sank-down, he fell;\nwhere he sank-down, there he fell, ruined [destroyed].",
+      "literary": "Between her feet he crumpled, he fell, he lay still;\nbetween her feet he crumpled, he fell;\nright where he crumpled, there he fell—undone.",
+      "dynamic": "Between her feet he collapsed, fell down, and lay motionless;\nbetween her feet he slumped and fell.\nRight where he collapsed, there he fell dead.",
+      "exegetical_note": "Arresting slow-motion tricolon depicting Sisera’s collapse through hypnotic incremental repetition: בֵּין רַגְלֶיהָ (‘between her feet’) repeats twice before the bare, relentless Qal qatal sequence כָּרַע (‘sank down / crumpled,’ H3766, 3×), נָפַל (‘fell,’ H5307, 3×), and שָׁכָב (‘lay still,’ H7901), culminating in the devastating final Qal passive participle שָׁדוּד (שָׁדַד H7703, ‘ruined / despoiled / undone’; Swete LXX [B] ἐξοδευθείς ‘dispatched’). Whereas the prose narrative of 4:21 depicts Sisera struck while fast asleep on the tent floor, the archaic poem vividly portrays him collapsing between Jael’s feet—whether struck down while standing/drinking or convulsing fatally at her feet—a classic complementary poetic-vs.-prose perspective preserved without artificial harmonization."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JDG-05-P3",
+      "is_poetry": true,
+      "analytical": "Through the window she peered-out and cried-shrilly,\n[the] mother of Sisera, through the lattice:\n‘Why has his chariot delayed to come?\nWhy have [the] hoofbeats of his chariots tarried?’",
+      "literary": "Through the window she peered and cried shrilly,\nSisera’s mother, out through the lattice:\n‘Why is his chariot so slow to return?\nWhy do the hoofbeats of his chariots linger?’",
+      "dynamic": "Out through the window she leaned and cried aloud,\nSisera’s mother, gazing through the wooden lattice:\n‘Why is his chariot taking so long to return?\nWhy has the clatter of his chariots been delayed?’",
+      "exegetical_note": "Masterstroke of dramatic irony cutting abruptly from Sisera’s motionless corpse (v. 27) to his mother watching anxiously from the palace upper chamber—a classic ancient Near Eastern ‘woman at the window’ motif (compare 2 Kgs 9:30; 2 Sam 6:16). Niphal נִשְׁקְפָה (שָׁקַף H8259, ‘peered/leaned out’) pairs with OT hapax Piel wayyiqtol וַתְּיַבֵּב (יָבַב H2980, ‘cried shrilly / wailed,’ omitted in Swete LXX [B]) through both הַחַלּוֹן (‘the window,’ H2474) and rare הָאֶשְׁנָב (‘the lattice,’ H822, occurring only here and Prov 7:6; rendered ἐκτὸς τοῦ τοξικοῦ ‘outside the arrow-slit’ in Swete LXX [B]). CRITICAL OSHB OVERRIDE: Polel qatal בֹּשֵׁשׁ (בּוּשׁ H954, ‘delayed / tarried,’ matching Exod 32:1) strictly overrides automated gloss ‘be ashamed’ (note Swete LXX [B] similarly renders literal ᾐσχύνθη ‘was put to shame’). Parallel Piel אֶחֱרוּ (אָחַר H309, ‘lingered’) governs פַּעֲמֵי מַרְכְּבוֹתָיו (‘hoofbeats/beats of his chariots,’ H6471 + H4818; Swete LXX [B] πόδες ἁρμάτων αὐτοῦ ‘feet of his chariots’). Enclosed in nested single curly quotes."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JDG-05-P3",
+      "is_poetry": true,
+      "analytical": "[The] wisest of her noble-ladies answer her;\nindeed, she herself returns [repeats] her utterances to herself:",
+      "literary": "The wisest of her noble ladies answer her;\nindeed, she herself repeats her own words to herself:",
+      "dynamic": "The sharpest of her royal attendants answer her,\nand indeed she keeps repeating the same reassurance to herself:",
+      "exegetical_note": "Bitingly ironic bicolon introducing the hollow consolation of Canaan’s court elite. Superlative construct חַכְמוֹת שָׂרוֹתֶיהָ (‘the wisest of her noble ladies/princesses,’ H2450 + H8282) mocks their blind misreading of Sisera’s delay. CRITICAL OSHB HOMOGRAPH OVERRIDE: Token #3 תַּעֲנֶינָּה (Qal yiqtol 3fp + 3fs suffix of עָנָה I H6030a, ‘answer her’; Swete LXX [B] ἀπεκρίθησαν πρὸς αὐτήν) strictly overrides the absurd automated homograph gloss ‘dwell’! GENUINE HTa PARTICLE NOTE: Unlike the four verses in Judges where noun אַף (‘anger,’ H639) is mis-tagged HTa (2:14, 20; 3:8; 10:7), token #4 אַף־הִיא here IS genuinely the emphatic affirmative particle אַף (H637, ‘indeed / even she herself’), introducing Hiphil תָּשִׁיב אֲמָרֶיהָ לָהּ (‘she returns/repeats her own words to herself,’ שׁוּב H7725 + אֵמֶר H561)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JDG-05-P3",
+      "is_poetry": true,
+      "analytical": "‘Are they not finding, dividing spoil—\na womb, two wombs for [the] head of [each] warrior,\nspoil of dyed-garments for Sisera,\nspoil of dyed-garments [of] embroidery,\na dyed-garment [of] double-embroidery for [the] necks of [the] spoil?’",
+      "literary": "‘Are they not finding and dividing the spoil—\na womb, two wombs for every warrior’s head,\nspoil of dyed robes for Sisera,\nspoil of dyed robes richly embroidered,\ndyed cloth of double embroidery for the necks of the spoil?’",
+      "dynamic": "‘Surely they are busy gathering and dividing the plunder—\na captive woman or two for every fighting man,\nbrightly dyed robes as plunder for Sisera,\nplunder of dyed and embroidered garments,\na finely dyed, doubly embroidered scarf for the necks of the captives?’",
+      "exegetical_note": "Chilling 5-colon indictment exposing the callous predatory mindset of Sisera’s court—and morally framing Israel’s deliverance. DOUBLE OSHB OVERRIDES: (1) Token #3 Piel יְחַלְּקוּ (חָלַק II H2505b, ‘divide / apportion’; Swete LXX [B] διαμερίζοντα) strictly overrides erroneous homograph gloss ‘be smooth; slippery’ (H2505a); (2) token #7 לְרֹאשׁ (‘for the head of [each],’ H7218) overrides proper-name gloss ‘Rôsh.’ CANDID WORDING ON רַחַם רַחֲמָתַיִם: Literally ‘a womb, two wombs’ (רַחַם H7356 + dual רַחֲמָתַיִם H7361) ‘for the head of each warrior’ (גֶּבֶר H1397)—raw, dehumanizing martial synecdoche reducing Israelite women to captive sexual spoils (preserved candidly in OAV/OLV and clarified idiomatically in ODV; Swete LXX [B] famously misreads/euphemizes the root as οἰκτείρμων οἰκτειρήσει ‘compassionate, he will show mercy’!). Cola 3–5 stack luxury textile plunder—צְבָעִים (‘dyed garments,’ H6648) and רִקְמָה / dual רִקְמָתַיִם (‘embroidery / double-sided embroidery,’ H7553)—ending on the textual crux לְצַוְּארֵי שָׁלָל (‘for the necks of the spoil,’ retained from MT in OAV/OLV and clarified as captive spoil in ODV; compare Swete LXX [B] τῷ τραχήλῳ αὐτοῦ σκῦλα ‘spoil for his neck,’ reading singular suffix, and modern conjectures שֹׁלֵל ‘plunderer’ or שֵׁגָל ‘queen’). Closes the nested single curly quote."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "JDG-05-P3",
+      "is_poetry": true,
+      "analytical": "So may all your enemies perish, [O] YHWH;\nand [may] those-loving him [be] like [the] going-forth of the sun in its might!”\nAnd the land had-rest forty years.",
+      "literary": "So may all your foes perish, Yahweh;\nbut let those who love him be like the sun rising in its strength!”\nAnd the land was quiet for forty years.",
+      "dynamic": "May every one of your enemies perish like this, Yahweh,\nwhile those who love him blaze forth like the sun rising in all its power!”\nThen the land enjoyed peace for forty years.",
+      "exegetical_note": "Radiant closing bicolon (#14 of 14× H3068 יְהוָה) sealing the Song of Deborah (closing the outer double quotation opened at v. 2), followed on line 3 by the narrator’s prose colophon. Overrides erroneous automated OSHB gloss ‘forasmuch as’ on כֵּן (H3651, ‘So / Thus’). In colon 1, jussive יֹאבְדוּ (אָבַד H6, ‘may they perish’) directly turns the grim scene of Sisera’s fallen body and waiting mother into a universal covenant prayer against Yahweh’s foes. Colon 2 shifts smoothly from 2ms address (‘your enemies’) to 3ms (‘those who love him,’ locked אָהַב H157, Qal active participle וְאֹהֲבָיו; Swete LXX [B] οἱ ἀγαπῶντες αὐτόν), likening faithful covenant-keepers to the invincible brilliance of כְּצֵאת הַשֶּׁמֶשׁ בִּגְבֻרָתוֹ (‘the going forth [rising] of the sun in its might,’ יָצָא H3318 + שֶׁמֶשׁ H8121 + גְּבוּרָה H1369; compare Ps 19:5–6; Matt 13:43). On line 3, the attached prose colophon וַתִּשְׁקֹט הָאָרֶץ אַרְבָּעִים שָׁנָה (‘And the land had rest forty years,’ שָׁקַט H8252 + locked אֶרֶץ H776; Swete LXX [B] Καὶ ἡσύχασεν ἡ γῆ τεσσεράκοντα ἔτη) returns to the book’s structural refrain (matching 3:11, 30; 8:28)."
+    }
+  ]
+}

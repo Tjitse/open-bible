@@ -1,0 +1,239 @@
+{
+  "book_code": "GEN",
+  "book_name": "Genesis",
+  "chapter": 7,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "GEN-07-P1",
+      "title": "Entering the Ark: Clean and Unclean Animals",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "GEN-07-P2",
+      "title": "The Floodgates Opened: Rising Waters and the Wiping Out of Life",
+      "start_verse": 11,
+      "end_verse": 24
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "GEN-07-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Noah, “Come [Enter], you and all your household, into the ark; for you [alone] I have seen [to be] righteous [just] before me in this generation.",
+      "literary": "Then Yahweh said to Noah, “Come into the ark, you and all your household, for you I have seen to be righteous before me in this generation.",
+      "dynamic": "Then Yahweh told Noah, “Go aboard the ark with your entire household, because I see that you alone are righteous before me in this generation.",
+      "exegetical_note": "WLC opens a petuḥah paragraph break for Yahweh’s four-verse embarkation command (7:1–4). First of three Tetragrammaton (יהוה, H3068) occurrences in chapter 7 (7:1, 5, 16; expanded to Κύριος ὁ θεός in Swete LXX). Imperative בֹּא (בּוֹא, H935, ‘Come [in]’) conveys protective intimacy, as though Yahweh awaits Noah within the ark. Override the automated OSHB homograph gloss H1004b (‘between’) on בֵּיתְךָ (H1004a, ‘your household’). Fronting direct object אֹתְךָ (‘you’, H853) before רָאִיתִי (‘I have seen’) carries exclusive emphasis (‘you alone’), reprising locked צַדִּיק (H6662, ‘righteous’; Swete LXX δίκαιον) from 6:9 in stark counterpoint to 6:5 where Yahweh saw universal human wickedness. Textual-witness note: zero biblical Qumran Genesis manuscripts survive anywhere in Genesis 7."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "GEN-07-P1",
+      "is_poetry": false,
+      "analytical": "From every clean animal [livestock] you shall take for yourself seven [by] seven, a male [man] and its mate [his wife]; and from the animal [livestock] that [is] not clean, two—a male [man] and its mate [his wife];",
+      "literary": "Of every clean animal you shall take for yourself seven pairs, a male and its mate; and of the animals that are not clean, a pair, a male and its mate;",
+      "dynamic": "Take with you seven pairs of every clean animal, each male with its mate, and one pair of every animal that is not clean, each male with its mate,",
+      "exegetical_note": "Introduces the first distinction in Scripture between טָהוֹר (H2889, ‘clean, pure’; Swete LXX καθαρῶν) and לֹא טְהֹרָה (‘not clean’), preparing for Noah’s post-flood burnt offerings of clean animals in 8:20 well prior to the Sinaitic dietary legislation of Lev 11. The distributive phrase שִׁבְעָה שִׁבְעָה (literally ‘seven seven’) paired immediately with the vivid personal idiom אִישׁ וְאִשְׁתּוֹ (literally ‘a man and his wife’, H376 + H802, used here for mated animals; normalized to ἄρσεν καὶ θῆλυ, ‘male and female’, in Swete LXX) most naturally designates seven pairs (fourteen of each clean kind), though some scholars interpret it as seven individuals (three pairs plus one extra for sacrifice). For unclean animals MT specifies single שְׁנַיִם (‘two’, i.e., one pair), whereas Swete LXX duplicates δύο δύο (‘two by two’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "GEN-07-P1",
+      "is_poetry": false,
+      "analytical": "also from [the] birds of the heavens seven [by] seven, male and female, to preserve-alive seed [offspring] upon [the] face of all the earth.",
+      "literary": "along with seven pairs of the birds of the heavens, male and female, to preserve offspring alive across the face of all the earth.",
+      "dynamic": "and also seven pairs of every kind of bird of the sky, male and female, to keep their offspring alive across the face of the whole earth.",
+      "exegetical_note": "Extends the sevenfold provision (שִׁבְעָה שִׁבְעָה) to aerial creatures (עוֹף הַשָּׁמַיִם), shifting from the idiom אִישׁ וְאִשְׁתּוֹ of 7:2 back to the creation gender pair זָכָר וּנְקֵבָה (‘male and female’, H2145 + H5347, echoing 1:27 and 6:19). The purpose clause לְחַיּוֹת זֶרַע (Piel infinitive of חָיָה, H2421, + זֶרַע, H2233, ‘seed, offspring’) depicts the ark as a living seedbed preserving earth’s creatures for renewal. Ancient-witness note: whereas MT leaves birds undifferentiated as seven pairs, Swete LXX harmonizes 7:3 directly with 7:2 by inserting explicit ‘clean’ (seven pairs) and ‘not clean’ (two pairs) bird categories (τῶν καθαρῶν ἑπτὰ ἑπτά ... τῶν μὴ καθαρῶν δύο δύο)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "GEN-07-P1",
+      "is_poetry": false,
+      "analytical": "For in seven days more, I [am] causing-rain-to-fall upon the earth forty days and forty nights; and I will wipe-out [blot-out] every existing-thing [living substance] that I have made from upon [the] face of the ground.”",
+      "literary": "For in seven days more I will bring rain down upon the earth forty days and forty nights, and blot out from the face of the ground every existing thing that I have made.”",
+      "dynamic": "For seven days from now I will send rain on the earth for forty days and forty nights, and I will wipe out from the surface of the ground every living thing that I have made.”",
+      "exegetical_note": "Closes Yahweh’s speech (7:1–4) with emphatic 1cs pronoun אָנֹכִי + Hiphil participle מַמְטִיר (מָטַר, H4305, ‘causing rain to fall’, turning the absence of rain in 2:5 into torrential judgment) after a seven-day boarding window (לְיָמִים עוֹד שִׁבְעָה, fulfilled in 7:10). The duration ‘forty days and forty nights’ introduces a classic biblical span of testing and judgment (cf. Exod 24:18; Num 14:34; 1 Kgs 19:8). Override the automated OSHB homograph gloss H4229b (‘full of marrow’) on וּמָחִיתִי (מָחָה, H4229a, ‘wipe out, blot out’; Swete LXX ἐξαλείψω). The rare noun הַיְקוּם (H3351, from קוּם, ‘all that exists / every living substance’; Swete LXX πᾶν τὸ ἀνάστεμα) occurs only three times in the OT: 7:4, 7:23, and Deut 11:6. Preserves הָאֲדָמָה (H127, ‘ground’) distinct from הָאָרֶץ (H776, ‘earth’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "GEN-07-P1",
+      "is_poetry": false,
+      "analytical": "And Noah did according to all that YHWH had commanded him.",
+      "literary": "And Noah did all that Yahweh had commanded him.",
+      "dynamic": "And Noah did everything that Yahweh had commanded him.",
+      "exegetical_note": "Echoes the full-compliance refrain of 6:22 (וַיַּעַשׂ נֹחַ כְּכֹל אֲשֶׁר־צִוָּהוּ יְהוָה, H6213 + H6680), here naming the covenant God יְהוָה (H3068, second of three occurrences in ch. 7; Swete LXX expands to Κύριος ὁ θεός) to match Yahweh’s embarkation command in 7:1–4."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "GEN-07-P1",
+      "is_poetry": false,
+      "analytical": "And Noah [was] a son of six hundred years when the flood [deluge] came—waters upon the earth.",
+      "literary": "Noah was six hundred years old when the flood—waters upon the earth—arrived.",
+      "dynamic": "Noah was six hundred years old when the flood of waters swept across the earth.",
+      "exegetical_note": "Standard Hebrew age idiom בֶּן־שֵׁשׁ מֵאוֹת שָׁנָה (literally ‘a son of six hundred years’, H1121), anchoring the Flood chronology directly to 5:32 (Noah’s 500th year) and 7:11 (his 600th year). The circumstantial clause וְהַמַּבּוּל הָיָה מַיִם עַל־הָאָרֶץ repeats the distinctive apposition of מַבּוּל (H3999, ‘flood’; Swete LXX κατακλυσμός, which omits appositional מַיִם ‘waters’) and מַיִם (H4325) established in 6:17."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "GEN-07-P1",
+      "is_poetry": false,
+      "analytical": "And Noah entered, and his sons and his wife and his sons’ wives with him, into the ark from before [the] waters of the flood.",
+      "literary": "So Noah entered the ark—together with his sons, his wife, and his sons’ wives—ahead of the floodwaters.",
+      "dynamic": "Noah, along with his sons, his wife, and his sons’ wives, went into the ark to escape the waters of the flood.",
+      "exegetical_note": "Singular wayyiqtol וַיָּבֹא (בּוֹא, H935, ‘entered’) governs the compound household subject (Noah, his sons, his wife, and his sons’ wives—matching the exact sequence of 6:18 and numbering the eight rescued persons cited in 1 Pet 3:20 and 2 Pet 2:5). Causal-separative מִפְּנֵי מֵי הַמַּבּוּל (literally ‘from before the waters of the flood’; Swete LXX διὰ τὸ ὕδωρ τοῦ κατακλυσμοῦ, ‘because of the water of the flood’) underscores urgent refuge from the approaching deluge."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "GEN-07-P1",
+      "is_poetry": false,
+      "analytical": "From the clean animals [livestock], and from the animals [livestock] that [are] not clean, and from the birds, and everything that creeps upon the ground,",
+      "literary": "Of clean animals and of animals that are not clean, of birds and of everything that creeps upon the ground,",
+      "dynamic": "Of clean animals and unclean animals, of birds and of every small creature that moves along the ground,",
+      "exegetical_note": "Syntactically, 7:8 fronts four partitive phrases (מִן ..., ‘of / from’) whose governing verb arrives at the start of 7:9 (בָּאוּ, ‘they came’). MT varies the phrase לֹא טְהֹרָה of 7:2 with אֲשֶׁר אֵינֶנָּה טְהֹרָה (‘which is not clean’, employing existential negator אַיִן + 3fs suffix, H369). Swete LXX exhibits an apparent scribal doublet here, printing καὶ ἀπὸ τῶν πετεινῶν (‘and from the birds’) both before the clean animals and again in its MT position after the unclean animals."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "GEN-07-P1",
+      "is_poetry": false,
+      "analytical": "two [by] two they came to Noah, into the ark, male and female, just as God had commanded Noah.",
+      "literary": "two by two, male and female, they came into the ark to Noah, precisely as God commanded Noah.",
+      "dynamic": "male and female came to Noah two by two and entered the ark, just as God had commanded Noah.",
+      "exegetical_note": "Completes the periodic sentence begun in 7:8 with distributive שְׁנַיִם שְׁנַיִם (‘two by two’, i.e., in mated pairs—consistent with the seven pairs of clean animals in 7:2–3 entering pair by pair) and Qal Qatal בָּאוּ (‘they came’, fulfilling the assurance of 6:20 that the creatures would come to Noah). MT reads אֱלֹהִים (‘God’, matching 6:22 and Swete LXX ὁ θεός, whereas SP and some later witnesses harmonize to יְהוָה to match 7:1, 5)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "GEN-07-P1",
+      "is_poetry": false,
+      "analytical": "And it came to pass after the seven days, that [the] waters of the flood were upon the earth.",
+      "literary": "And after the seven days, the waters of the flood came upon the earth.",
+      "dynamic": "Seven days later, the floodwaters swept over the earth.",
+      "exegetical_note": "Temporal וַיְהִי לְשִׁבְעַת הַיָּמִים (‘and it came to pass at/after the seven days’; Swete LXX μετὰ τὰς ἑπτὰ ἡμέρας) marks the exact expiration of the seven-day boarding window announced in 7:4, closing the embarkation pericope and leading directly into the precise dateline of the cataclysm in 7:11."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "GEN-07-P2",
+      "is_poetry": false,
+      "analytical": "In [the] year of six hundred years of [the] life of Noah, in the second month, on [the] seventeenth day of the month—on this very day all [the] springs [fountains] of [the] great deep were split-open, and [the] floodgates [windows] of the heavens were opened.",
+      "literary": "In the six hundredth year of Noah’s life, in the second month, on the seventeenth day of the month—on that very day all the springs of the great deep split open, and the floodgates of the heavens swung open.",
+      "dynamic": "In the six hundredth year of Noah’s life, on the seventeenth day of the second month—on that exact day all the springs of the great deep split apart, and heaven’s floodgates opened wide.",
+      "exegetical_note": "Cosmic un-creation and chronological anchor: override two automated OSHB homograph glosses—לְחַיֵּי (H2416e, ‘life’, NOT ‘kinsfolk’) and רַבָּה (H7227a, ‘great’, NOT ‘chief’). Twin Niphal verbs נִבְקְעוּ (בָּקַע, H1234, ‘split/burst open’; Swete LXX ἐρράγησαν) and נִפְתָּחוּ (פָּתַח, H6605, ‘were opened’) invert Days Two and Three of creation (1:2, 6–10), collapsing the separated cosmic waters back together from both מַעְיְנֹת תְּהוֹם רַבָּה (‘fountains of the great deep’, H4599 + H8415 echoing the primordial תְּהוֹם of 1:2; Swete LXX πηγαὶ τῆς ἀβύσσου) and אֲרֻבֹּת הַשָּׁמַיִם (‘floodgates/sluices of the heavens’, H699; Swete LXX καταράκται τοῦ οὐρανοῦ). Major chronological divergence: MT and SP date the Flood’s onset to month 2, day 17, spanning to month 2, day 27 of year 601 (8:14)—precisely one 354-day lunar year plus 11 days, totaling a 365-day solar year. Swete LXX instead reads ἑβδόμῃ καὶ εἰκάδι (month 2, day 27 here and month 7, day 27 in 8:4), producing an exact 354-day lunar year (2/27 to 2/27). In Second Temple reception, the non-biblical Qumran commentary 4Q252 (DJD XXII—strictly distinct from biblical copies, as zero biblical Qumran scrolls survive in Genesis 7) harmonizes these flood dates into a 364-day solar year."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "GEN-07-P2",
+      "is_poetry": false,
+      "analytical": "And the heavy-rain was upon the earth forty days and forty nights.",
+      "literary": "And heavy rain fell upon the earth forty days and forty nights.",
+      "dynamic": "Heavy rain poured down on the earth for forty days and forty nights.",
+      "exegetical_note": "Employs הַגֶּשֶׁם (גֶּשֶׁם, H1653, ‘heavy rain, torrential downpour’; Swete LXX ὁ ὑετός), the forceful Hebrew noun for winter storm-rain, fulfilling Yahweh’s exact warning in 7:4 (אַרְבָּעִים יוֹם וְאַרְבָּעִים לָיְלָה, ‘forty days and forty nights’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "GEN-07-P2",
+      "is_poetry": false,
+      "analytical": "On [the] very bone [substance] of this day Noah entered, and Shem and Ham and Japheth, [the] sons of Noah, and [the] wife of Noah, and [the] three wives of his sons with them, into the ark—",
+      "literary": "On that very same day Noah went into the ark, along with Shem, Ham, and Japheth—his sons—as well as his wife and his sons’ three wives with them:",
+      "dynamic": "On that very same day, Noah and his sons—Shem, Ham, and Japheth—together with Noah’s wife and the three wives of his sons, entered the ark;",
+      "exegetical_note": "Solemn chronological idiom בְּעֶצֶם הַיּוֹם הַזֶּה (literally ‘in the bone/substance of this day’, עֶצֶם H6106, recurring at decisive covenant dates in Gen 17:23, 26 and Exod 12:17, 41, 51; simplified by Swete LXX to Ἐν τῇ ἡμέρᾳ ταύτῃ, ‘On that day’). Summarizes the embarkation with full naming of all three sons (שֵׁם, חָם, יָפֶת) and plural אִתָּם (‘with them’; Swete LXX singular μετ᾽ αὐτοῦ, ‘with him’, matching 7:7), continuing syntactically without a finite verb break into the creaturely list of 7:14."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "GEN-07-P2",
+      "is_poetry": false,
+      "analytical": "they, and every wild-animal according to its kind, and all the livestock according to its kind, and every creeping-thing that creeps upon the earth according to its kind, and every bird according to its kind—every bird, every creature of wing.",
+      "literary": "they, and every wild beast according to its kind, all the livestock according to their kinds, every creeping thing that creeps upon the earth according to its kind, and every bird according to its kind—every bird, every winged creature.",
+      "dynamic": "along with every kind of wild animal, every kind of livestock, every kind of creature that moves on the earth, and every kind of bird—every winged creature.",
+      "exegetical_note": "Appositional continuation of the compound subject in 7:13, reprising the fourfold animal taxonomy of Genesis 1 (חַיָּה wild beasts, בְּהֵמָה livestock, רֶמֶשׂ creeping things, עוֹף birds) sealed four times with locked לְמִינָהּ / לְמִינֵהוּ (H4327, ‘according to its kind’). Override the automated OSHB homograph gloss H2416b (‘kinsfolk’) on הַחַיָּה (H2416c, ‘wild animal/beast’), and note that OSHB tags the second לְמִינָהּ as Sp3fp rather than standard 3fs suffix matching feminine collective הַבְּהֵמָה. The emphatic closing phrase כֹּל צִפּוֹר כָּל־כָּנָף (‘every bird, every winged creature’, H6833 + H3671, echoing 1:21) is absent from Swete LXX, which ends the verse at πᾶν πετεινὸν κατὰ γένος."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "GEN-07-P2",
+      "is_poetry": false,
+      "analytical": "And they came to Noah, into the ark, two [by] two from all flesh in which [was] [the] breath [spirit] of life.",
+      "literary": "They came to Noah into the ark, two by two of all flesh in which there was the breath of life.",
+      "dynamic": "Pairs of all flesh that had the breath of life in them came to Noah and entered the ark.",
+      "exegetical_note": "Summarizes the creatures’ arrival with distributive שְׁנַיִם שְׁנַיִם (‘two by two’) and echoes the exact phrase כָּל־הַבָּשָׂר אֲשֶׁר־בּוֹ רוּחַ חַיִּים of 6:17 (‘all flesh in which is the breath/spirit of life’; override automated OSHB homograph gloss H2416b ‘kinsfolk’ on חַיִּים, H2416e). Swete LXX harmonizes toward 7:9 and 7:16 by adding ἄρσεν καὶ θῆλυ (‘male and female’) after δύο δύο."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "GEN-07-P2",
+      "is_poetry": false,
+      "analytical": "And the ones entering, male and female from all flesh, entered just as God had commanded him. And YHWH shut [the door] behind him.",
+      "literary": "And those that entered, male and female of all flesh, went in just as God had commanded him. And Yahweh shut him in.",
+      "dynamic": "Male and female of all flesh went inside, just as God had ordered him. Then Yahweh shut the door behind him.",
+      "exegetical_note": "Third and final H3068 occurrence in Genesis 7. Notice the striking juxtaposition of divine names inside one verse: אֱלֹהִים (‘God’, H430) commands the cosmic preservation of all flesh, and then the personal covenant God יְהוָה (‘Yahweh’, H3068; Swete LXX Κύριος ὁ θεός) tenderly seals Noah inside (וַיִּסְגֹּר יְהוָה בַּעֲדוֹ, סָגַר H5462 + בְּעַד H1157 ‘behind/around him’—a personal act of protective care contrasting starkly with the Mesopotamian Epic of Gilgamesh, where Utnapishtim must seal his own hatch). Swete LXX supplies the implied direct object explicitly: ἔκλεισεν ... τὴν κιβωτὸν ἔξωθεν αὐτοῦ (‘shut the ark from outside him’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "GEN-07-P2",
+      "is_poetry": false,
+      "analytical": "And the flood [deluge] was forty days upon the earth; and the waters multiplied [increased], and they lifted-up the ark, and it rose high above the earth.",
+      "literary": "The flood continued forty days upon the earth, and the waters increased and lifted up the ark, so that it rose high above the earth.",
+      "dynamic": "The flood continued on the earth for forty days; the waters rose higher and lifted the ark until it floated high above the earth.",
+      "exegetical_note": "Four brisk wayyiqtol verbs trace the deluge’s rise to buoyancy: וַיְהִי (continued), וַיִּרְבּוּ (increased/multiplied—ironically employing רָבָה, H7235, the fertility blessing verb of 1:22 and 1:28), וַיִּשְׂאוּ (lifted up, H5375), and וַתָּרָם (rose high, H7311). Where MT states concisely אַרְבָּעִים יוֹם (‘forty days’), Swete LXX harmonizes with 7:4 and 7:12 by adding καὶ τεσσεράκοντα νύκτας (‘and forty nights’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "GEN-07-P2",
+      "is_poetry": false,
+      "analytical": "And the waters prevailed [grew-mighty] and multiplied [increased] exceedingly upon the earth, and the ark went [drifted] upon [the] face of the waters.",
+      "literary": "The waters prevailed and increased greatly upon the earth, and the ark floated upon the face of the waters.",
+      "dynamic": "The waters surged and rose higher and higher across the earth, while the ark drifted over the surface of the waters.",
+      "exegetical_note": "Opens the fourfold rising crescendo of גָּבַר (H1396, ‘be mighty, prevail, overwhelm’, repeated in 7:18, 19, 20, 24 like an army conquering territory). The closing clause וַתֵּלֶךְ הַתֵּבָה עַל־פְּנֵי הַמָּיִם (literally ‘and the ark walked/moved upon the face of the waters’, H3212 + H6440 + H4325) deliberately echoes the primordial waters of 1:2 (עַל־פְּנֵי הַמָּיִם). Remarkably, Swete LXX deepens the creation echo by rendering וַתֵּלֶךְ with ἐπεφέρετο (‘was borne over’), the exact Greek verb it employed in 1:2 for the Spirit of God hovering over the waters."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "GEN-07-P2",
+      "is_poetry": false,
+      "analytical": "And the waters prevailed exceedingly, exceedingly upon the earth, and all the high mountains that [were] beneath all the heavens were covered.",
+      "literary": "So mighty did the waters prevail upon the earth that every high mountain beneath all the heavens was covered.",
+      "dynamic": "The waters rose so overwhelmingly across the earth that every high mountain under the entire sky was covered.",
+      "exegetical_note": "Fronted subject וְהַמַּיִם + superlative reduplication מְאֹד מְאֹד (‘exceedingly, exceedingly’; Swete LXX σφόδρα σφοδρῶς) carries גָּבַר (H1396) to its summit. MT uses passive Pual וַיְכֻסּוּ (כָּסָה, H3680, ‘were covered’), whereas Swete LXX converts to active καὶ ἐπεκάλυψεν (‘and [the water] covered’). The sweeping double totality כָּל־הֶהָרִים הַגְּבֹהִים אֲשֶׁר־תַּחַת כָּל־הַשָּׁמָיִם (‘all the high mountains beneath all the heavens’) portrays the total undoing of Day Three (1:9–10), when dry land had risen from the waters."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "GEN-07-P2",
+      "is_poetry": false,
+      "analytical": "Fifteen cubits upward the waters prevailed, and the mountains were covered.",
+      "literary": "Fifteen cubits higher the waters prevailed, and the mountains were covered.",
+      "dynamic": "The waters surged fifteen cubits above the summits, completely covering the mountains.",
+      "exegetical_note": "Override the automated OSHB homograph gloss H520b (‘foundation’) on אַמָּה (H520a, ‘cubit’; Swete LXX πήχεις). Fifteen cubits (roughly 22.5 feet or 6.8 meters) is exactly half the ark’s 30-cubit height (6:15), ensuring that even fully loaded the floating vessel cleared every submerged peak until the waters abated (8:4). Where MT concludes concisely with passive וַיְכֻסּוּ הֶהָרִים (‘and the mountains were covered’), Swete LXX harmonizes with 7:19 by reading active καὶ ἐπεκάλυψεν πάντα τὰ ὄρη τὰ ὑψηλά (‘and it covered all the high mountains’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "GEN-07-P2",
+      "is_poetry": false,
+      "analytical": "And all flesh expired [perished] that moves-about upon the earth—among birds and among livestock and among wild-animals and among every swarming-thing that swarms upon the earth—and all humankind.",
+      "literary": "And all flesh that moved upon the earth perished—birds, livestock, wild beasts, every swarming creature that swarms upon the earth, and all humankind.",
+      "dynamic": "All flesh that moved on the earth perished—birds, livestock, wild animals, every creature that swarms across the earth, and all humanity.",
+      "exegetical_note": "Singular wayyiqtol וַיִּגְוַע (גָּוַע, H1478, ‘expired, breathed its last, perished’; Swete LXX ἀπέθανεν) fulfills God’s exact decree in 6:17 (יִגְוָע). The solemn inventory of terrestrial death mirrors and reverses Genesis 1 (1:20–27): עוֹף (birds), בְּהֵמָה (livestock), חַיָּה (H2416c, ‘wild beasts/animals’, overriding automated OSHB homograph gloss H2416b ‘kinsfolk’), the cognate accusative הַשֶּׁרֶץ הַשֹּׁרֵץ (‘swarming things that swarm’, H8318 + H8317, echoing 1:20–21), and finally וְכֹל הָאָדָם (‘and all humankind’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "GEN-07-P2",
+      "is_poetry": false,
+      "analytical": "Everything in whose nostrils [was] [the] breath of [the] spirit of life, of all that [was] on the dry-ground, died.",
+      "literary": "Everything on dry land that had the breath of the spirit of life in its nostrils died.",
+      "dynamic": "Everything on dry land that breathed the breath of life through its nostrils died.",
+      "exegetical_note": "Features the unique combined construct chain נִשְׁמַת־רוּחַ חַיִּים בְּאַפָּיו (‘the breath of the spirit of life in its nostrils’), deliberately fusing the creation of humanity in 2:7 (נִשְׁמַת חַיִּים בְּאַפָּיו, H5397 + H2416e + H639) with the phrase רוּחַ חַיִּים of 6:17 and 7:15 (H7307 + H2416e; override automated OSHB homograph gloss H2416b ‘kinsfolk’ on חַיִּים). Swete LXX streamlines the double construct to πνοὴν ζωῆς (‘breath of life’) and omits ‘in its nostrils’. Prepositional בֶּחָרָבָה (חָרָבָה, H2724, ‘on dry ground’, later describing the dry sea-bed in Exod 14:21) delimits the land-dwelling, air-breathing realm engulfed by the flood."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "GEN-07-P2",
+      "is_poetry": false,
+      "analytical": "And he wiped-out [blotted-out] every existing-thing [living substance] that [was] upon [the] face of the ground—from humankind to livestock, to creeping-things, and to [the] birds of the heavens—and they were wiped-out [blotted-out] from the earth; and only Noah was left, and those who [were] with him in the ark.",
+      "literary": "He wiped out every living thing upon the face of the ground—humankind, livestock, creeping things, and the birds of the heavens—and they were wiped out from the earth; Noah alone was left, and those inside the ark with him.",
+      "dynamic": "He wiped out every living thing on the surface of the ground—people and livestock, crawling creatures and the birds of the sky—and they were wiped out from the earth. Only Noah remained, together with those who were with him in the ark.",
+      "exegetical_note": "Climaxes the un-creation with a double occurrence of מָחָה (H4229a, ‘wipe out, blot out’—overriding automated OSHB homograph gloss H4229b ‘full of marrow’ in both positions; Swete LXX ἐξήλειψεν ... ἐξηλείφθησαν): active Qal apocopated 3ms וַיִּמַח (taking direct-object marker אֶת with God as implied subject, though revocalizing as Niphal וַיִּמָּח yields passive ‘was wiped out’) paired with passive Niphal וַיִּמָּחוּ (‘and they were wiped out’), fulfilling 6:7 and 7:4 (and reprising rare הַיְקוּם, H3351, ‘every existing/living thing’). Out of universal devastation emerges Scripture’s first remnant declaration via Niphal וַיִּשָּׁאֶר (שָׁאַר, H7604, ‘was left, remained’—the verb underlying Israel’s prophetic remnant theology) and restrictive אַךְ (H389, ‘only’): Noah and those with him in the ark."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "GEN-07-P2",
+      "is_poetry": false,
+      "analytical": "And the waters prevailed [were-mighty] upon the earth a hundred and fifty days.",
+      "literary": "And the waters prevailed upon the earth a hundred and fifty days.",
+      "dynamic": "The waters held sway over the earth for a hundred and fifty days.",
+      "exegetical_note": "Closes chapter 7 with the fourth and final occurrence of גָּבַר (H1396, ‘prevail, hold sway’; Swete LXX ὑψώθη, ‘was lifted high’) and the sustained interval חֲמִשִּׁים וּמְאַת יוֹם (literally ‘fifty and a hundred days’, 150 days—linking directly to 8:3 and corresponding to five schematic 30-day months between the Flood’s onset on 2/17 in 7:11 and the ark’s grounding on 7/17 in 8:4). Leaves the entire world suspended beneath the waters right before the turning point of 8:1 (‘And God remembered Noah’)."
+    }
+  ]
+}

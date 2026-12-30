@@ -1,0 +1,242 @@
+{
+  "book_code": "DEU",
+  "book_name": "Deuteronomy",
+  "chapter": 15,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DEU-15-P1",
+      "title": "The Seventh-Year Release of Debts",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "DEU-15-P2",
+      "title": "Open-Handed Generosity to the Poor",
+      "start_verse": 7,
+      "end_verse": 11
+    },
+    {
+      "id": "DEU-15-P3",
+      "title": "Release and Generous Provision for Hebrew Servants",
+      "start_verse": 12,
+      "end_verse": 18
+    },
+    {
+      "id": "DEU-15-P4",
+      "title": "Consecration of Firstborn Livestock",
+      "start_verse": 19,
+      "end_verse": 23
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DEU-15-P1",
+      "is_poetry": false,
+      "analytical": "At [the] end of seven years you [sg.] shall make a remission [release].",
+      "literary": "At the close of every seven years, you shall enact a release.",
+      "dynamic": "At the end of every seven years, you must grant a cancellation of debts.",
+      "exegetical_note": "WLC opens a paragraph start introducing the sabbatical debt-release law (vv. 1–11), expanding the seventh-year agricultural fallow statute of Exod 23:10–11 (which uses the cognate verb תִּשְׁמְטֶנָּה) into a comprehensive debt cancellation preventing permanent economic underclasses in Israel. First of five canonical occurrences of technical noun שְׁמִטָּה (H8059, ‘remission / release / cancellation of debts’—ALL five occurrences in the entire OT stand in Deuteronomy: 15:1, 2 [2×], 9; 31:10). Swete LXX renders שְׁמִטָּה as ἄφεσις (‘release / remission / forgiveness’), linking Deuteronomy’s debt release directly with the Jubilee liberation of Lev 25:10, Isa 61:1, and Jesus’s Nazareth manifesto in Luke 4:18. CHAPTER AUDIT: Deuteronomy 15 comprises 23 prose verses (0 poetic), 354 WLC tokens, strictly 15× H3068 (יְהוָה: vv. 2, 4 [2×], 5, 6, 7, 9, 10, 14, 15, 18, 19, 20 [2×], 21), 11× H430 (אֱלֹהִים, all ‘God’), 0 Ketiv/Qere pairs, 7 pausal 2ms forms mis-tagged Sp2fs across 6 verses (vv. 6, 7, 12, 13, 16 [2×], 18), 4 WLC paragraph starts (vv. 1, 7, 12, 19), and 23/23 exact 1:1 Swete LXX verse alignment. VERIFIED QUMRAN DSS BOUNDS FOR DEUTERONOMY 15 (DJD I, IX, XIV): 4QDeutᶜ (4Q30) strictly at 15:1–5, 15–19; 4QpaleoDeutʳ (4Q45, Paleo-Hebrew) strictly at 15:4–6, 8–10; 1QDeutᵇ (1Q5) strictly at 15:14–15; all Qumran scrolls are lacunose at 15:7, 11–13, 20–23. Extant here in 4QDeutᶜ (4Q30)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DEU-15-P1",
+      "is_poetry": false,
+      "analytical": "And this [is the] manner [word] of the remission [release]: every creditor [lit. owner of a loan of his hand] shall release [let-drop] what he has lent to his neighbor; he shall not exact [press] [it from] his neighbor or [lit. and] his brother, because a remission [release] to YHWH has been proclaimed [lit. one has proclaimed].",
+      "literary": "This is how the release operates: every creditor shall cancel the loan he made to his neighbor; he shall not press his neighbor or his brother for repayment, because a release to Yahweh has been proclaimed.",
+      "dynamic": "This is how the cancellation of debts is to be carried out: every creditor must cancel the loan made to his neighbor. He must not demand repayment from his neighbor or his brother, because a debt release honoring Yahweh has been proclaimed.",
+      "exegetical_note": "Defines the legal mechanics (דְּבַר הַשְּׁמִטָּה, locked דָּבָר H1697, here ‘manner / provision’) of the sabbatical release. Qal infinitive absolute שָׁמוֹט (שָׁמַט H8058, ‘let drop / release’) carries imperative force over the idiom בַּעַל מַשֵּׁה יָדוֹ (lit. ‘owner of a loan of his hand,’ i.e., ‘creditor’; מַשֶּׁה H4874 occurs only here and Neh 5:7), paired with Hiphil יַשֶּׁה (נָשָׁה H5383, ‘lend’) and Qal לֹא־יִגֹּשׂ (נָגַשׂ H5065, ‘press / exact payment’). Closing impersonal Qal active כִּי־קָרָא שְׁמִטָּה לַיהוָה (‘because one has proclaimed a release to Yahweh,’ rendered passive ἐπικέκληται in Swete LXX, which also adds τῷ θεῷ σου after Κυρίῳ) grounds debt cancellation as a sacred liturgical observance belonging to Yahweh. Note scholars discuss whether שְׁמִטָּה originally meant permanent cancellation of debt (as rabbinic tradition and the fear of total loss in v. 9 strongly indicate) or suspension of collection during the fallow seventh year. Contains H3068 #1 of 15 (bare לַיהוָה without אֱלֹהֶיךָ). Extant in 4QDeutᶜ (4Q30, 15:1–5)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DEU-15-P1",
+      "is_poetry": false,
+      "analytical": "Of the foreigner you [sg.] may exact [it], but whatever belongs to you [sg.] with your [sg.] brother your [sg.] hand shall release.",
+      "literary": "From a foreigner you may demand payment, yet whatever your brother owes you, your hand shall release.",
+      "dynamic": "You may require repayment from a foreigner, but you must cancel any debt your fellow Israelite owes you.",
+      "exegetical_note": "Draws a sharp covenantal and economic distinction between a non-resident commercial trader (הַנָּכְרִי ‘the foreigner,’ H5237—whose business credit lay outside Israel’s subsistence kinship economy, cf. 14:21; 23:21) and a fellow Israelite (אָחִיךָ ‘your brother,’ H251). Note grammatical nuance: Token #7 אֶת before אָחִיךָ is preposition אֵת (H854, ‘with’), NOT direct-object marker אֵת (H853)—literally ‘whatever is to you with your brother’ (i.e., what your brother owes you). Hiphil jussive 3fs תַּשְׁמֵט (שָׁמַט H8058) agrees with feminine subject יָדֶךָ (‘your hand’). Swete LXX connects the opening relative clause ὅσα ἐὰν ᾖ σοι παρ᾽ αὐτῷ back onto the foreigner instead of the brother. Extant in 4QDeutᶜ (4Q30, 15:1–5)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DEU-15-P1",
+      "is_poetry": false,
+      "analytical": "However, there shall not be among you [sg.] a needy [poor] [person], for blessing YHWH will surely bless you [sg.] in the land which YHWH your [sg.] God [is] giving to you [sg.] [as] an inheritance to possess it,",
+      "literary": "Yet there shall be no needy person among you, for Yahweh will surely bless you in the land Yahweh your God is giving you to possess as an inheritance,",
+      "dynamic": "Indeed, there will be no needy people among you, because Yahweh will richly bless you in the land that Yahweh your God is giving you as an inheritance to possess—",
+      "exegetical_note": "COVENANT IDEAL VS. REALISTIC PROVISION (15:4 ↔ 15:11): Restrictive compound אֶפֶס כִּי (H657 + H3588, ‘however / indeed / yet’; simplified to ὅτι in Swete LXX, which also adds ὁ θεός σου after the first Κύριος) introduces Deuteronomy’s visionary goal: ‘there shall be no needy person (אֶבְיוֹן H34) among you,’ backed by emphatic Piel infinitive absolute + finite verb בָרֵךְ יְבָרֶכְךָ (locked בָּרַךְ H1288, ‘blessing he will surely bless you’). Conditional upon wholehearted obedience (v. 5), this ideal stands in deliberate canonical tension with realistic v. 11 (‘the poor will never cease out of the land’), calling the covenant community to strive relentlessly to eliminate poverty while remaining perpetually generous whenever need persists. Remarkably, Acts 4:34 echoes Swete LXX Deut 15:4 directly (οὐδὲ γὰρ ἐνδεής τις ἦν ἐν αὐτοῖς ‘there was not a needy person among them’) to depict the early Jerusalem church realizing Deuteronomy’s covenant vision! Contains H3068 #2–3 of 15 and H430 (‘God’). VERIFIED DSS WITNESSES: Extant in BOTH 4QDeutᶜ (4Q30, 15:1–5) and 4QpaleoDeutʳ (4Q45, 15:4–6)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DEU-15-P1",
+      "is_poetry": false,
+      "analytical": "only if hearing you [sg.] hear [obey] [the] voice of YHWH your [sg.] God, to keep [and] to do all this commandment which I [am] commanding you [sg.] today.",
+      "literary": "provided you earnestly heed the voice of Yahweh your God, taking care to perform all this commandment that I command you today.",
+      "dynamic": "if only you faithfully obey Yahweh your God and are careful to follow every part of this command that I am giving you today.",
+      "exegetical_note": "OSHB OVERRIDES: Restrictive adverb רַק (H7535, ‘only’) prints ‘thin,’ and אֱלֹהֶיךָ (H430, ‘your God’) prints ‘rulers; judges.’ Explicitly attaches the covenant condition to the promise of v. 4 via emphatic Qal infinitive absolute + finite yiqtol שָׁמוֹעַ תִּשְׁמַע בְּקוֹל (locked שָׁמַע H8085, ‘hearing you hear / strictly obey the voice of’) + asyndetic infinitives לִשְׁמֹר לַעֲשׂוֹת (locked שָׁמַר H8104 + עָשָׂה H6213, ‘to keep [and] to do’) governing collective singular הַמִּצְוָה הַזֹּאת (locked H4687, ‘all this commandment’). Swete LXX shifts the opening verb to 2mp (εἰσακούσητε ... ὑμῶν), supplies καί between the infinitives, and pluralizes ‘all these commandments.’ Contains H3068 #4 of 15. Extant in BOTH 4QDeutᶜ (4Q30, ending its first ch. 15 segment at 15:5) and 4QpaleoDeutʳ (4Q45, 15:4–6)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DEU-15-P1",
+      "is_poetry": false,
+      "analytical": "For YHWH your [sg.] God will have blessed you [sg.] just as he spoke to you [sg.], and you [sg.] shall lend-on-pledge to many nations, but you [sg.] shall not borrow-on-pledge; and you [sg.] shall rule over many nations, but over you [sg.] they shall not rule.",
+      "literary": "Because Yahweh your God will bless you just as he spoke to you, you shall lend to many nations without borrowing yourself, and rule over many nations without their ruling over you.",
+      "dynamic": "For Yahweh your God will bless you just as he promised. You will lend to many nations, yet you will never need to borrow; you will rule over many nations, yet none will rule over you.",
+      "exegetical_note": "OSHB OVERRIDES & PAUSAL MIS-TAG: Both tokens of רַבִּים (#10, #16, H7227, ‘many’) print erroneous gloss ‘chief,’ אֱלֹהֶיךָ (H430) prints ‘rulers; judges,’ and Token #7 לָךְ (‘to you’) is a standard 2ms pausal form automatedly mis-tagged Sp2fs in OSHB. Features a crisp stem-pair wordplay on עָבַט (H5670): causative Hiphil וְהַעֲבַטְתָּ (‘you shall lend [take a pledge from]’) contrasts with Qal לֹא תַעֲבֹט (‘you shall not borrow [give a pledge]’; Swete LXX δανιεῖς ... οὐ δανιῇ; echoed in 28:12), paired with locked verb מָשַׁל (H4910, ‘rule,’ twice here) portraying Israel’s economic independence and political sovereignty under divine blessing. Prophetic Qatal בֵּרַכְךָ (‘has blessed / will certainly bless you’) underscores the certainty of Yahweh’s promise. Contains H3068 #5 of 15. Extant in 4QpaleoDeutʳ (4Q45, ending its first ch. 15 segment at 15:6; lacunose at 15:7)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DEU-15-P2",
+      "is_poetry": false,
+      "analytical": "If there is among you [sg.] a needy [person], from one of your [sg.] brothers in one of your [sg.] gates in your [sg.] land which YHWH your [sg.] God [is] giving to you [sg.], you [sg.] shall not harden your [sg.] heart and you [sg.] shall not shut [clench] your [sg.] hand from your [sg.] needy brother;",
+      "literary": "If a needy person is found among you—one of your brothers within any of your gates in the land Yahweh your God is giving you—do not harden your heart or close your hand toward your needy brother;",
+      "dynamic": "If any fellow Israelite living in one of your towns in the land Yahweh your God is giving you becomes poor, do not harden your heart or close your hand against your needy kinsman.",
+      "exegetical_note": "WLC paragraph start pivoting from the ideal of v. 4 to concrete ethical care whenever poverty actually arises (vv. 7–11). MORPHOLOGY NOTE: Token #14 לָךְ (‘to you’) is a standard 2ms pausal form automatedly mis-tagged Sp2fs in OSHB; also override ‘rulers; judges’ on אֱלֹהֶיךָ (H430). Employs two vivid somatic metaphors forbidding callousness: Piel לֹא תְאַמֵּץ אֶת־לְבָבְךָ (אָמַץ H553, ordinarily positive ‘be strong/courageous,’ here negative ‘make stiff / harden your heart,’ cf. 2:30; Swete LXX οὐκ ἀποστέρξεις ‘do not turn your heart away’) and Qal וְלֹא תִקְפֹּץ אֶת־יָדְךָ (קָפַץ H7092, ‘draw shut / clench your fist,’ Swete LXX συνσφίγξῃς). Deuteronomic idiom בְּאַחַד שְׁעָרֶיךָ (‘in one of your gates,’ i.e., in any of your towns). Contains H3068 #6 of 15. All Qumran scrolls are lacunose at 15:7."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DEU-15-P2",
+      "is_poetry": false,
+      "analytical": "rather, opening you [sg.] shall open your [sg.] hand to him, and lending-on-pledge you [sg.] shall lend him enough [the sufficiency] for his need, whatever is lacking to him.",
+      "literary": "rather, open your hand wide to him and generously lend enough to cover whatever he lacks.",
+      "dynamic": "Instead, open your hand generously to him and freely lend him enough to meet whatever he needs.",
+      "exegetical_note": "Answers the twofold refusal of v. 7 with a double emphatic infinitive absolute + finite yiqtol pair: Qal פָתֹחַ תִּפְתַּח אֶת־יָדְךָ (‘opening you shall open your hand [wide],’ פָּתַח H6605, echoed verbatim in v. 11; Swete LXX pluralizes τὰς χεῖράς σου) and Hiphil וְהַעֲבֵט תַּעֲבִיטֶנּוּ (‘and lending you shall freely lend him,’ עָבַט H5670, matching v. 6). Closing cognate phrase דֵּי מַחְסֹרוֹ אֲשֶׁר יֶחְסַר לוֹ (דַּי H1767 + מַחְסוֹר H4270 + verb חָסֵר H2637, lit. ‘sufficiency of his lack which is lacking to him’) tailors covenant aid directly to the neighbor’s actual need rather than a token pittance. Extant in 4QpaleoDeutʳ (4Q45, resuming 15:8–10)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DEU-15-P2",
+      "is_poetry": false,
+      "analytical": "Guard yourself lest there be a base [worthless] word [thought] with your [sg.] heart, saying, “Near has drawn [the] seventh year, [the] year of the remission [release],” and your [sg.] eye be evil [grudging] toward your [sg.] needy brother, and you [sg.] do not give to him; then he will cry against you [sg.] to YHWH, and there will be sin in you [sg.].",
+      "literary": "Guard yourself lest a worthless thought arise in your heart: “The seventh year, the year of release, is drawing near,” and your eye turn grudging toward your needy brother so that you give him nothing. Then he will cry out against you to Yahweh, and sin will be charged to you.",
+      "dynamic": "Be careful not to harbor this wicked thought in your heart: “The seventh year, the year of canceling debts, is almost here,” and so look grudgingly on your needy fellow Israelite and give him nothing. If you do, he may appeal to Yahweh against you, and you will be guilty of sin.",
+      "exegetical_note": "OSHB OVERRIDES: עֵינְךָ (‘your eye,’ H5869) prints ‘spring; partridge-spring,’ and עָלֶיךָ (H5921, ‘against you’) prints ‘forasmuch as.’ Directly confronts the predictable economic loophole of the sabbatical cancellation: withholding credit in year six as שְׁנַת הַשְּׁמִטָּה (‘the year of release,’ H8059) approaches—the exact credit freeze later addressed in Second Temple Judaism by Hillel’s Prozbul legal instrument (m. Sheviit 10:3–4). Brands such calculation דָבָר עִם־לְבָבְךָ בְלִיַּעַל (‘a base/wicked thought in your heart,’ בְּלִיַּעַל H1100; Swete LXX ῥῆμα κρυπτὸν ... ἀνόμημα ‘a hidden thought, lawlessness’) and exposes stinginess via the vivid idiom וְרָעָה עֵינְךָ (‘and your eye be evil/grudging,’ רָעַע H7489; cf. 28:54, 56; Prov 23:6; Matt 20:15). Notice the precise quotation boundary: the inner speech closes right before 2ms וְרָעָה עֵינְךָ. Yahweh acts as direct judicial champion when the poor cry out (וְקָרָא עָלֶיךָ אֶל־יְהוָה, echoing Exod 22:22, 26; Deut 24:15; Swete LXX intensifies closing חֵטְא ‘sin’ to ἁμαρτία μεγάλη ‘a great sin’). Contains H3068 #7 of 15 (bare אֶל־יְהוָה). Extant in 4QpaleoDeutʳ (4Q45, 15:8–10)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DEU-15-P2",
+      "is_poetry": false,
+      "analytical": "Giving you [sg.] shall surely give to him, and your [sg.] heart shall not be grieved [evil] when you [sg.] give to him; because on account of this thing YHWH your [sg.] God will bless you [sg.] in all your [sg.] work and in every outstretching [undertaking] of your [sg.] hand.",
+      "literary": "Give to him freely, without letting your heart grieve as you give; on this account Yahweh your God will bless you in all your labor and every undertaking of your hand.",
+      "dynamic": "Give to him gladly, without resentment when you give, for because of this Yahweh your God will bless you in all your labor and every project you take on.",
+      "exegetical_note": "Counters the ‘evil eye’ of v. 9 with cheerful generosity via emphatic Qal infinitive absolute + finite verb נָתוֹן תִּתֵּן (‘giving you shall surely give’) and a deliberate lexical echo of the verb רָעַע (H7489) in v. 9: וְלֹא־יֵרַע לְבָבְךָ (‘your heart shall not be grieved/grudging,’ Swete LXX οὐ λυπηθήσῃ τῇ καρδίᾳ σου, echoed by Paul in 2 Cor 9:7!). Signature Deuteronomic idiom מִשְׁלַח יָדֶךָ (H4916 + H3027, lit. ‘outstretching of your hand,’ i.e., ‘every enterprise/undertaking,’ cf. 12:7, 18; 23:21; 28:8, 20). SWETE LXX PLUS: Swete LXX duplicates the lending clause of v. 8 (δάνιον δανιεῖς αὐτῷ ὅσον ἐπιδέεται, καθότι ἐνδεεῖται) right after διδοὺς δώσεις αὐτῷ! Contains H3068 #8 of 15 and H430 (‘God’). Extant in 4QpaleoDeutʳ (4Q45, ending its ch. 15 coverage at 15:10)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DEU-15-P2",
+      "is_poetry": false,
+      "analytical": "For a needy [person] will not cease from [the] midst of the land; therefore I [am] commanding you [sg.], saying, “Opening you [sg.] shall open your [sg.] hand to your [sg.] brother, to your [sg.] poor and to your [sg.] needy in your [sg.] land.”",
+      "literary": "The needy will never vanish from the land; therefore I command you: “Open your hand wide to your brother—to your poor and your needy in your land.”",
+      "dynamic": "The needy will never completely disappear from the land; that is why I command you: “Keep your hand open wide to your fellow Israelites—your poor and needy in your land.”",
+      "exegetical_note": "OSHB OVERRIDE: Compound conjunction עַל־כֵּן (‘therefore,’ H5921 + H3651) prints ‘forasmuch as’ on both tokens. LANDMARK CANONICAL VERSE & NT ECHO: Balancing the covenantal ideal of v. 4 (‘there shall be no poor among you,’ cf. Acts 4:34), Moses acknowledges sober historical reality—כִּי לֹא־יֶחְדַּל אֶבְיוֹן מִקֶּרֶב הָאָרֶץ (‘for a needy person will not cease from the midst of the land,’ חָדַל H2308 + אֶבְיוֹן H34; Swete LXX οὐ γὰρ μὴ ἐκλίπῃ ἐνδεὴς ἀπὸ τῆς γῆς)—not to excuse indifference, but as the direct moral premise (‘therefore!’) for perpetual open-handedness (פָּתֹחַ תִּפְתַּח אֶת־יָדְךָ, echoing v. 8) toward both the poor (עָנִי H6041, ‘poor / afflicted’) and the needy (אֶבְיוֹן H34). Jesus echoes this verse directly at Bethany in Matt 26:11, Mark 14:7, and John 12:8 (‘you always have the poor with you’), assuming his hearers knew the full Deuteronomic mandate of continual generosity! All Qumran scrolls are lacunose at 15:11–13."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DEU-15-P3",
+      "is_poetry": false,
+      "analytical": "If your [sg.] brother—a Hebrew man or a Hebrew woman—is sold [sells himself] to you [sg.] and serves you [sg.] six years, then in the seventh year you [sg.] shall send him out free from with you [sg.].",
+      "literary": "Should your brother, whether a Hebrew man or woman, be sold to you and serve you six years, in the seventh year you shall send him out free.",
+      "dynamic": "If a fellow Israelite, whether a Hebrew man or a Hebrew woman, is sold to you and serves you for six years, in the seventh year you must set them free.",
+      "exegetical_note": "WLC paragraph start introducing Deuteronomy’s humanitarian expansion of the Covenant Code debt-servant law (vv. 12–18 ↔ Exod 21:2–6). OSHB OVERRIDE & PAUSAL MIS-TAG: אוֹ (H176, ‘or’) prints ‘desire,’ and Token #15 מֵעִמָּךְ (‘from you’) is a standard 2ms pausal form automatedly mis-tagged Sp2fs in OSHB. THREE LANDMARK HUMANITARIAN EXPANSIONS OVER EXOD 21:2–6: (1) Reframes the debt-servant explicitly as אָחִיךָ (‘your brother / kinsman’) rather than mere purchased property (Niphal יִמָּכֵר ‘is sold / sells himself’ due to poverty, cf. Lev 25:39); (2) explicitly extends equal seventh-year emancipation to Hebrew WOMEN (הָעִבְרִי אוֹ הָעִבְרִיָּה ‘a Hebrew man or a Hebrew woman,’ confirmed in v. 17; Swete LXX reads καὶ ἡ Ἐβραία); and (3) mandates generous parting capital in vv. 13–14 so freedom is economically sustainable! Harmonizes חָפְשִׁי (H2670, ‘free’) and locked עָבַד (H5647, ‘serve’) with Exod 21:2. Notice that the masculine singular object pronoun תְּשַׁלְּחֶנּוּ (‘send him out’) functions inclusively for both male and female servants."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DEU-15-P3",
+      "is_poetry": false,
+      "analytical": "And when you [sg.] send him out free from with you [sg.], you [sg.] shall not send him out empty-handed;",
+      "literary": "When you send him out free, you shall not send him away empty-handed;",
+      "dynamic": "And when you set them free, you must not send them away empty-handed.",
+      "exegetical_note": "MORPHOLOGY NOTE: Token #4 מֵעִמָּךְ (‘from you’) is a standard 2ms pausal form automatedly mis-tagged Sp2fs in OSHB. Adverb רֵיקָם (H7387, ‘empty-handed’; Swete LXX κενόν) directly recalls Yahweh’s Exodus pledge that Israel would not leave Egyptian bondage empty-handed (Exod 3:21, לֹא תֵלְכוּ רֵיקָם): liberating a penniless debt-servant without start-up resources would only force them right back into debt-servitude."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DEU-15-P3",
+      "is_poetry": false,
+      "analytical": "furnishing-liberally you [sg.] shall furnish him from your [sg.] flock, and from your [sg.] threshing-floor, and from your [sg.] winepress; from that with which YHWH your [sg.] God has blessed you [sg.], you [sg.] shall give to him.",
+      "literary": "equip him lavishly from your flock, your threshing floor, and your winepress, giving to him in measure with how Yahweh your God has blessed you.",
+      "dynamic": "Send them off well supplied from your flock, your threshing floor, and your winepress, giving in proportion to the blessing Yahweh your God has bestowed on you.",
+      "exegetical_note": "UNIQUE HIPHIL INFINITIVE ABSOLUTE CRUX: Emphatic Hiphil infinitive absolute + finite yiqtol הַעֲנֵיק תַּעֲנִיק (עָנַק H6059—the SOLE Hiphil occurrence in the entire Hebrew Bible, cognate with noun עֲנָק ‘necklace’) vividly pictures adorning or loading the freed servant richly with parting gifts (Swete LXX ἐφόδιον ἐφοδιάσεις ‘provision generously for the journey’). The threefold agrarian supply—flock (צֹאן, livestock), threshing floor (גֹּרֶן H1637, grain), and winepress (יֶקֶב H3342, wine/oil)—equips the emancipated Israelite to rebuild an independent household, proportionate to Yahweh’s own blessing (locked בָּרַךְ H1288). Contains H3068 #9 of 15 and H430 (‘God’). VERIFIED DSS WITNESS: 1QDeutᵇ (1Q5, DJD I) is strictly extant in ch. 15 at 15:14–15."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DEU-15-P3",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall remember that a slave you [sg.] were in [the] land of Egypt, and YHWH your [sg.] God ransomed [redeemed] you [sg.]; therefore I [am] commanding you [sg.] this word [thing] today.",
+      "literary": "Remember that you were once a slave in the land of Egypt, and Yahweh your God redeemed you; that is why I give you this command today.",
+      "dynamic": "Never forget that you were once slaves in the land of Egypt and that Yahweh your God redeemed you. That is why I place this duty on you today.",
+      "exegetical_note": "OSHB OVERRIDES: Compound עַל־כֵּן (‘therefore,’ H5921 + H3651) prints ‘forasmuch as’ on both tokens, and אֱלֹהֶיךָ (H430) prints ‘rulers; judges.’ Grounds Israel’s social compassion in its foundational Exodus memory (echoing 5:15 and anticipating 16:12; 24:18, 22): locked עֶבֶד (H5650, ‘slave,’ of Egyptian bondage) and locked פָּדָה (H6299, ‘ransom / redeem,’ cf. 7:8; 9:26; 13:6). Having been redeemed by Yahweh from slavery, Israelites must extend tangible liberation to their own vulnerable brothers and sisters. Swete LXX adds ἐκεῖθεν (‘from there’) after ‘redeemed you’ and omits closing הַיּוֹם (‘today’). Contains H3068 #10 of 15. VERIFIED DOUBLE DSS WITNESS: Extant in BOTH 1QDeutᵇ (1Q5, ending its ch. 15 stretch at 15:15) and 4QDeutᶜ (4Q30, resuming 15:15–19)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DEU-15-P3",
+      "is_poetry": false,
+      "analytical": "And it shall come-to-pass, if he says to you [sg.], “I will not go-out from with you [sg.],” because he loves you [sg.] and your [sg.] house [household], because it [is] good for him with you [sg.],",
+      "literary": "But if he says to you, “I will not leave you,” because he loves you and your household, since it goes well with him beside you,",
+      "dynamic": "But if the servant tells you, “I do not want to leave you,” because he loves you and your family and is well off with you,",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE & DOUBLE PAUSAL MIS-TAG: וְאֶת־בֵּיתֶךָ (‘and your household,’ בַּיִת H1004a) prints erroneous homograph gloss ‘between’; BOTH Token #7 מֵעִמָּךְ (‘from you’) and Token #15 עִמָּךְ (‘with you’) are standard 2ms pausal forms automatedly mis-tagged Sp2fs in OSHB. Notice the exact quotation boundary verified by Hebrew person-marking: the servant’s 1cs speech (‘I will not go out from you’) ends immediately before third-person explanatory clauses כִּי אֲהֵבְךָ (‘because he loves you,’ locked אָהַב H157) and כִּי־טוֹב לוֹ עִמָּךְ (‘because it is good for him with you’; preserved identically in Swete LXX). Compared with Exod 21:5 (where the servant loves his master, wife, and children), Deuteronomy highlights the servant’s genuine affection for the master’s household and economic well-being. Extant in 4QDeutᶜ (4Q30, 15:15–19)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DEU-15-P3",
+      "is_poetry": false,
+      "analytical": "then you [sg.] shall take the awl and put [thrust] [it] through his ear and into the door, and he shall be to you [sg.] a servant [bondservant] forever [for life]; and also to your [sg.] female-servant you [sg.] shall do so [likewise].",
+      "literary": "then take an awl and drive it through his ear into the door, and he shall remain your servant for life. Do the same for your female servant.",
+      "dynamic": "then take an awl and push it through his ear into the door, and he will become your servant for life. You must do the same for your female servant.",
+      "exegetical_note": "OSHB OVERRIDE: כֵּן (H3651, ‘so / likewise’) prints ‘forasmuch as.’ Harmonized with Exod 21:6: rare noun הַמַּרְצֵעַ (H4836, ‘awl,’ occurring ONLY here and Exod 21:6; Swete LXX τὸ ὀπήτιον) pins the ear to the household door (דֶּלֶת H1817) as a permanent mark of voluntary lifelong belonging (עֶבֶד עוֹלָם, locked עֶבֶד H5650 + עוֹלָם H5769 ‘forever / for life’). TWO NOTABLE DEUTERONOMIC ADAPTATIONS VS. EXOD 21:6–7: (1) Consistent with sanctuary centralization (ch. 12), Deuteronomy omits the local sanctuary clause of Exod 21:6, אֶל־הָאֱלֹהִים (‘bring him to God’), keeping the ceremony at the home doorway; and (2) the closing sentence וְאַף לַאֲמָתְךָ תַּעֲשֶׂה־כֵּן (‘and also to your female servant you shall do likewise,’ אָמָה H519) explicitly confirms equal legal standing for female debt-servants (contrasting with the separate betrothal-daughter case of Exod 21:7–11). Extant in 4QDeutᶜ (4Q30, 15:15–19)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DEU-15-P3",
+      "is_poetry": false,
+      "analytical": "It shall not be hard in your [sg.] eyes when you [sg.] send him out free from with you [sg.], for double [the] wages of a hired-laborer he has served you [sg.] six years; and YHWH your [sg.] God will bless you [sg.] in all that you [sg.] do.",
+      "literary": "Let it not seem burdensome to you to send him out free, for his six years of service have been worth double the wages of a hired worker; and Yahweh your God will bless you in everything you do.",
+      "dynamic": "Do not begrudge setting them free, for during six years they have delivered double the value of a hired worker. Yahweh your God will bless you in whatever you undertake.",
+      "exegetical_note": "OSHB OVERRIDES & PAUSAL MIS-TAG: בְעֵינֶךָ (‘in your eyes,’ עַיִן H5869) prints ‘spring; partridge-spring,’ אֱלֹהֶיךָ (H430) prints ‘rulers; judges,’ and Token #7 מֵעִמָּךְ (‘from you’) is a standard 2ms pausal form automatedly mis-tagged Sp2fs in OSHB. ECONOMIC RATIONALE CRUX (מִשְׁנֶה שְׂכַר שָׂכִיר): Literally ‘double the wages of a hired laborer’ (מִשְׁנֶה H4932 + שָׂכָר H7939 + שָׂכִיר H7916): whereas a hired worker typically worked three-year contracts (cf. Isa 16:14) for paid wages and daytime hours, a six-year debt-servant worked twice that span (and around the clock in the household) without cash wages—yielding double the economic value so the master suffers no loss when granting generous parting provisions (v. 14)! Swete LXX interprets מִשְׁנֶה chronologically as ἐφέτιον μισθὸν (‘annual wage’) and pluralizes the emancipated servants (αὐτῶν ἐλευθέρων). Contains H3068 #11 of 15. Extant in 4QDeutᶜ (4Q30, 15:15–19)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DEU-15-P4",
+      "is_poetry": false,
+      "analytical": "Every firstborn that is born in your [sg.] herd and in your [sg.] flock, the male you [sg.] shall set-apart [consecrate] to YHWH your [sg.] God; you [sg.] shall not work with [the] firstborn of your [sg.] ox, and you [sg.] shall not shear [the] firstborn of your [sg.] flock.",
+      "literary": "Every firstborn male born to your herd and flock you shall set apart as holy to Yahweh your God. Do not work the firstborn of your oxen, and do not shear the firstborn of your flock.",
+      "dynamic": "You must set apart as holy to Yahweh your God every firstborn male born among your herds and flocks. Do not put the firstborn of your oxen to work, and do not shear the firstborn of your flock.",
+      "exegetical_note": "WLC paragraph start introducing the consecration of firstborn domestic livestock (vv. 19–23, naturally following the Passover/Exodus-redemption theme of v. 15 and bridging directly into the Passover festival chapter 16; cf. Exod 13:2, 12; 22:29; Num 18:15–18). Locked Pentateuch terms: בְּכוֹר (H1060, ‘firstborn,’ 3× here), Hiphil תַּקְדִּישׁ (קָדַשׁ H6942, ‘set apart / consecrate’), and עָבַד (H5647, ‘work’). Because the unblemished male firstling already belongs to Yahweh from birth, its owner may derive zero private agricultural profit from it—neither yoking the firstborn bullock for plowing nor shearing (תָגֹז, גָּזַז H1494) the firstborn ram’s wool. Contains H3068 #12 of 15 and H430 (‘God’). VERIFIED DSS BOUNDARY: 4QDeutᶜ (4Q30) ends its extant ch. 15 coverage here at 15:19; all Qumran scrolls are lacunose at 15:20–23."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "DEU-15-P4",
+      "is_poetry": false,
+      "analytical": "Before YHWH your [sg.] God you [sg.] shall eat it year by year in the place which YHWH will choose, you [sg.] and your [sg.] house [household].",
+      "literary": "Each year you and your household shall eat it in the presence of Yahweh your God, at the place Yahweh will choose.",
+      "dynamic": "Year after year, you and your household must eat it in the presence of Yahweh your God at the place that Yahweh will choose.",
+      "exegetical_note": "OSHB OVERRIDES: וּבֵיתֶךָ (‘and your household,’ בַּיִת H1004a) prints ‘between,’ and אֱלֹהֶיךָ (H430) prints ‘rulers; judges.’ Parallels 12:17–18 and 14:23 in prescribing an annual joyous family meal of the firstborn animal at the central chosen place (note SP reads past perfect בחר ‘has chosen’ pointing to Mount Gerizim, vs. MT/LXX future יִבְחַר ‘will choose’). CANONICAL HARMONIZATION: Whereas Num 18:17–18 assigns the sacrificial flesh of firstborn cattle, sheep, and goats to the Aaronic priests, Deuteronomy 15:20 permits the worshiping household to eat it before Yahweh (harmonized in rabbinic jurisprudence by noting that the priest received the firstborn and could invite the owner’s household, or distinguishing consecrated tithe-firstlings eaten by the family). Swete LXX omits ‘your God’ after the first Κύριος and supplies ὁ θεός σου after the second Κύριος. Contains H3068 #13–14 of 15. All Qumran scrolls are lacunose at 15:20–23."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "DEU-15-P4",
+      "is_poetry": false,
+      "analytical": "But if there is in it a blemish—lame or blind, any bad [evil] blemish—you [sg.] shall not sacrifice it to YHWH your [sg.] God.",
+      "literary": "If it carries any blemish—lame or blind, or marred by any serious defect—you shall not sacrifice it to Yahweh your God.",
+      "dynamic": "However, if the animal has any defect—if it is lame or blind, or has any serious flaw—you must not sacrifice it to Yahweh your God.",
+      "exegetical_note": "OSHB OVERRIDES: אוֹ (H176, ‘or’) prints ‘desire,’ and אֱלֹהֶיךָ (H430) prints ‘rulers; judges.’ Enforces the sacrificial perfection standard of Lev 22:20–25 and Deut 17:1 (reaffirmed sharply in Mal 1:8, 13–14): any animal afflicted with a physical defect (מוּם H3971, ‘blemish/defect’—such as lameness פִּסֵּחַ H6455, blindness עִוֵּר H5787, or כֹּל מוּם רָע ‘any bad/serious blemish,’ locked רַע H7451; Swete LXX μῶμον πονηρόν) is disqualified from Yahweh’s altar (זָבַח H2076). Contains H3068 #15 of 15."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "DEU-15-P4",
+      "is_poetry": false,
+      "analytical": "In your [sg.] gates you [sg.] shall eat it; the unclean and the clean together [alike], like the gazelle and like the deer.",
+      "literary": "Eat it within your gates; unclean and clean alike may eat it, as one eats gazelle and deer.",
+      "dynamic": "You may eat it in your own towns; both ceremonially unclean and clean people alike may eat it, just as you eat gazelle or deer.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: כַּצְּבִי (‘like the gazelle,’ צְבִי H6643b) prints erroneous homograph H6643a gloss ‘beauty; honour’! Mirrors the non-sacrificial meat regulation of 12:15, 22 almost verbatim: a blemished firstborn animal reverts from sacred altar status to ordinary clean food eaten locally בִּשְׁעָרֶיךָ (‘within your gates/towns’) by both ritually impure (locked טָמֵא H2931) and ritually pure (locked טָהוֹר H2889) Israelites alike—just like permissible wild game such as the gazelle and deer (14:5). Swete LXX clarifies the comparison with disjunctive ἢ (‘as a gazelle or a deer’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "DEU-15-P4",
+      "is_poetry": false,
+      "analytical": "Only its blood you [sg.] shall not eat; upon the earth [ground] you [sg.] shall pour it out like water.",
+      "literary": "Only its blood you shall not consume; pour it out upon the ground like water.",
+      "dynamic": "Only be sure not to eat its blood; pour it out on the ground like water.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Restrictive adverb רַק (H7535, ‘only’) prints ‘thin,’ and עַל (H5921, ‘upon / on’) prints ‘forasmuch as.’ Repeats verbatim the blood-disposal mandate of 12:16, 23–24 (grounded ultimately in Gen 9:4 and Lev 17:10–14): even when an animal is slaughtered non-sacrificially at home rather than at the altar, its blood (דָּם H1818, bearer of life) belongs exclusively to God and must never be consumed, but reverently drained out (תִּשְׁפְּכֶנּוּ, שָׁפַךְ H8210) onto the earth like water (כַּמָּיִם). Swete LXX shifts ‘you shall not eat’ to 2mp (οὐ φάγεσθε) while keeping ‘you shall pour it out’ 2ms (ἐκχεεῖς)."
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "book_code": "ECC",
+  "book_name": "Ecclesiastes",
+  "chapter": 1,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "ECC-01-P1",
+      "title": "Superscription, Motto, and Guiding Question",
+      "start_verse": 1,
+      "end_verse": 3
+    },
+    {
+      "id": "ECC-01-P2",
+      "title": "The Endless Cycle of Earth and Time",
+      "start_verse": 4,
+      "end_verse": 11
+    },
+    {
+      "id": "ECC-01-P3",
+      "title": "The Royal Quest for Wisdom and Its Grief",
+      "start_verse": 12,
+      "end_verse": 18
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "ECC-01-P1",
+      "is_poetry": false,
+      "analytical": "[The] words of Qoheleth [the-Assembler], son of David, king in Jerusalem.",
+      "literary": "The words of Qoheleth, son of David, king in Jerusalem.",
+      "dynamic": "These are the words of the Teacher, son of David, king in Jerusalem.",
+      "exegetical_note": "Masoretic paragraph start (1st of 2 in ch. 1: vv. 1, 12). Book and Chapter 1 overview: Ecclesiastes opens with a third-person editorial superscription (1:1), framing the entire book alongside the concluding motto (12:8) and epilogue (12:9–14). Chapter 1 contains 18 verses, 215 WLC tokens, zero Masoretic Ketiv/Qere pairs, and zero occurrences of the Tetragrammaton—indeed, across all 222 verses of Ecclesiastes, God is named exclusively with אֱלֹהִים (H430, 40 times; 32 times articular הָאֱלֹהִים). Among the Dead Sea Scrolls, Cave 4 manuscript 4Q110 (4QQohᵇ, Herodian script, DJD XVI) preserves portions of 1:10–15; no Qumran witness survives for 1:1–9 or 1:16–4:17. The title קֹהֶלֶת (qōhelet, H6953; 7 times in Ecclesiastes) is a feminine singular Qal active participle of קָהַל (‘assemble, convoke’) functioning as a masculine office-title (‘the Assembler,’ one who gathers or addresses an assembly; cf. סֹפֶרֶת in Ezra 2:55), rendered in Swete LXX as Ἐκκλησιαστοῦ (‘Ecclesiastes,’ from ἐκκλησία ‘assembly’). Whereas MT reads מֶלֶךְ בִּירוּשָׁלִָם (‘king in Jerusalem’), Swete LXX adds Ἰσραήλ (ΡΗΜΑΤΑ Ἐκκλησιαστοῦ υἱοῦ Δαυεὶδ βασιλέως Ἰσραὴλ ἐν Ἰερουσαλήμ), harmonizing with 1:12."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "ECC-01-P1",
+      "is_poetry": false,
+      "analytical": "“Vapor [mere-breath] of vapors,” says Qoheleth [the-Assembler], “vapor of vapors—the whole [is] vapor!”",
+      "literary": "“Vapor of vapors,” says Qoheleth, “vapor of vapors—all is vapor!”",
+      "dynamic": "“Fleeting as breath, sheer vapor!” says the Teacher. “Fleeting as breath—everything is mere vapor!”",
+      "exegetical_note": "Programmatic motto of Ecclesiastes, forming an inclusio with 12:8 and packing five occurrences of the controlling Leitwort הֶבֶל (hebel, H1892; 38 times in 30 verses across Ecclesiastes) into eight Hebrew words. Concrete in physical sense, הֶבֶל denotes ‘vapor, breath, mist’—visible for an instant yet impossible to grasp, hence metaphorically transient, elusive, futile, and enigmatic. Traditional English ‘vanity’ derives from Latin vanitas and Swete LXX ματαιότης (Ματαιότης ματαιοτήτων, εἶπεν ὁ ἐκκλησιαστής, ματαιότης ματαιοτήτων, τὰ πάντα ματαιότης), which captures emptiness but loses the concrete Hebrew breath-and-mist metaphor. Construct singular הֲבֵל governing plural הֲבָלִים forms the Hebrew superlative (‘uttermost vapor,’ parallel to ‘Song of Songs’ and ‘Holy of Holies’). Qal qatal אָמַר (H559) functions idiomatically as an editorial citation present (‘says’). הַכֹּל (כֹּל H3605 with definite article) denotes ‘the entirety’ of human endeavor under the sun."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "ECC-01-P1",
+      "is_poetry": false,
+      "analytical": "What gain [surplus] [is there] for the human in all his toil at which he toils under the sun?",
+      "literary": "What gain remains for a person from all his toil—all his toiling under the sun?",
+      "dynamic": "What lasting gain does anyone get from all the hard labor they spend their life doing under the sun?",
+      "exegetical_note": "Qoheleth’s opening thematic question introduces three signature vocabulary pillars of the book: (1) יִתְרוֹן (yitrôn, H3504, ‘gain, profit, net surplus’ left over after expenses—occurring 10 times in the Old Testament, exclusively in Ecclesiastes; Swete LXX τίς περισσεία); (2) the cognate pair עָמָל (H5999, ‘toil, wearisome labor,’ 22 times in Ecclesiastes) and Qal yiqtol שֶׁיַּעֲמֹל (עָמַל H5998, introduced by the prefixed Late Biblical Hebrew relative particle שֶׁ־; Swete ἐν παντὶ μόχθῳ αὐτοῦ ᾧ μοχθεῖ); and (3) תַּחַת הַשָּׁמֶשׁ (‘under the sun,’ תַּחַת H8478 + שֶׁמֶשׁ H8121; 29 times in Ecclesiastes, Swete ὑπὸ τὸν ἥλιον), framing the sphere of mortal earthly existence observable from a human vantage point. Articular לָאָדָם (אָדָם H120) is generic for humanity."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "ECC-01-P2",
+      "is_poetry": true,
+      "analytical": "[A] generation [is] going, and [a] generation [is] coming,\nbut the earth forever [is] standing.",
+      "literary": "A generation passes, and a generation arrives,\nbut the earth stands forever.",
+      "dynamic": "One generation passes away, and another generation comes,\nwhile the earth stands unchanged forever.",
+      "exegetical_note": "Opening of the Cosmological Poem of Perpetual Cycles (1:4–11), closed by the sole Masoretic open paragraph marker (petuchah) in Ecclesiastes after 1:11. All three predicates are Qal active participles—הֹלֵךְ (הָלַךְ H1980, ‘going/passing away’), בָּא (בּוֹא H935, ‘coming/arriving’), and feminine singular עֹמָדֶת (עָמַד H5975, ‘standing/enduring,’ agreeing with feminine אֶרֶץ H776)—expressing continuous, relentless process (Swete LXX γενεὰ πορεύεται καὶ γενεὰ ἔρχεται, καὶ ἡ γῆ εἰς τὸν αἰῶνα ἕστηκεν). Note the stark contrast between fleeting human generations (דּוֹר H1755) and the indifferent permanence of the earth across long duration (לְעוֹלָם, עוֹלָם H5769, first of 7 occurrences in the book)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "ECC-01-P2",
+      "is_poetry": true,
+      "analytical": "And the sun rises, and the sun goes-in [sets],\nand to its place panting, rising [is] it there.",
+      "literary": "The sun rises, and the sun sets,\nand pants back to its place—there to rise again.",
+      "dynamic": "The sun rises, and the sun sets,\nhurrying breathlessly back to the place where it rises again.",
+      "exegetical_note": "Two iterative Qal weqatal forms—וְזָרַח (זָרַח H2224, ‘rises’) and וּבָא (בּוֹא H935, ‘goes in/sets’)—portray daily solar repetition, followed by vivid participial imagery: Qal active participle שׁוֹאֵף (שָׁאַף I, H7602, ‘panting, gasping breathlessly’ like a weary runner, distinct from homograph שָׁאַף II ‘trample’; Swete LXX reads ἕλκει ‘draws/pulls’) paired with זוֹרֵחַ הוּא שָׁם (‘it rises there’). Masoretic punctuation keeps the entire verse focused on the sun, whereas Swete LXX punctuates after ἕλκει and joins αὐτὸς ἀνατέλλων ἐκεῖ (‘rising there’) forward into the southern and northern circuit of v. 6."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "ECC-01-P2",
+      "is_poetry": true,
+      "analytical": "Going toward [the] south,\nand turning toward [the] north;\nturning, turning goes the wind,\nand upon its circuits returns the wind.",
+      "literary": "Going toward the south,\nand veering toward the north,\nturning and turning goes the wind,\nand along its cycles the wind returns.",
+      "dynamic": "The wind blows toward the south,\nthen wheels around toward the north;\ncircling and circling as it goes,\nit returns again along its endless rounds.",
+      "exegetical_note": "Fourfold repetition of the root סָבַב (‘turn around, circle’: participles וְסוֹבֵב, סוֹבֵב, סֹבֵב, H5437, plus plural noun סְבִיבֹתָיו ‘its circuits,’ H5439; cf. Swete LXX κυκλοῖ ... κυκλοῖ κυκλῶν ... ἐπὶ κύκλους αὐτοῦ) mimics the dizzying gyration of the wind. Delaying the subject הָרוּחַ (רוּחַ H7307, masculine here with 3ms suffix on סְבִיבֹתָיו and masculine participles הוֹלֵךְ, שָׁב) until line 3 creates poetic suspense—so much so that Swete LXX attaches lines 1–2 back to the sun of v. 5 before introducing τὸ πνεῦμα. WLC places a paseq divider inside the verse between the repeated participial movement and the final circuit clause."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "ECC-01-P2",
+      "is_poetry": true,
+      "analytical": "All the streams [are] going to the sea,\nyet the sea—it [is] not full;\nto [the] place where the streams [are] going,\nthere they [are] returning to go.",
+      "literary": "All the torrents run to the sea,\nyet the sea does not fill;\nto the place where the torrents run,\nthere they turn back to run again.",
+      "dynamic": "Every river flows down into the sea,\nyet the sea never fills up;\nto the very place where the rivers run,\nthey keep returning to run once more.",
+      "exegetical_note": "Hebrew נַחַל (H5158, Swete LXX χείμαρροι) denotes a seasonal torrent, wadi, or perennial stream. The participial chain הֹלְכִים ... הֹלְכִים ... שָׁבִים לָלָכֶת (הָלַךְ/יָלַךְ H1980/H3212 + שׁוּב H7725) captures ceaseless hydrological circulation without net gain—echoing the human coming and going of v. 4 and anticipating the insatiable eye and ear of v. 8 (note the verbal bridge between מָלֵא ‘full’ here and Niphal תִמָּלֵא ‘be filled’ in v. 8). In line 3, the relative clause אֶל־מְקוֹם שֶׁהַנְּחָלִים הֹלְכִים שָׁם may signify either the waters returning to their upland source to flow again or persistently continuing back toward the sea (Swete εἰς τόπον οἱ χείμαρροι πορεύονται, ἐκεῖ αὐτοὶ ἐπιστρέφουσιν τοῦ πορευθῆναι)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "ECC-01-P2",
+      "is_poetry": true,
+      "analytical": "All things [words] [are] wearisome;\n[a] man is not able to speak [it];\n[an] eye is not satisfied with seeing,\nand [an] ear is not filled from hearing.",
+      "literary": "All things are wearying;\nno one can put them into words;\nno eye is sated by seeing,\nno ear is filled by hearing.",
+      "dynamic": "Everything wears on without end—\nmore than any tongue can tell.\nEyes never get enough of watching,\nand ears are never done with listening.",
+      "exegetical_note": "Polyvalent Hebrew דְּבָרִים (plural of דָּבָר H1697, ‘words, matters, things’) creates deliberate paronomasia with the Piel infinitive לְדַבֵּר (דָּבַר H1696, ‘to speak/utter’) in line 2. Swete LXX keeps the verbal sense (πάντες οἱ λόγοι ἔγκοποι· οὐ δυνήσεται ἀνὴρ τοῦ λαλεῖν, ‘all words are wearisome’), while the cosmological context favors the broader ‘all things/matters.’ Verbal adjective יְגֵעִים (יָגֵעַ H3023) carries both active (‘wearisome, exhausting’) and stative (‘weary, spent’) overtones. Lines 3–4 pair feminine anatomical nouns עַיִן (‘eye,’ H5869) and אֹזֶן (‘ear,’ H241) with 3fs yiqtols תִשְׂבַּע (שָׂבַע H7646, ‘be sated’) and Niphal תִמָּלֵא (מָלֵא H4390, ‘be filled’), mirroring the unfilled sea of v. 7."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "ECC-01-P2",
+      "is_poetry": true,
+      "analytical": "What has-been, it [is] what will-be,\nand what has-been-done, it [is] what will-be-done;\nand there-is-not anything new under the sun.",
+      "literary": "What once existed is what will exist,\nand what was done is what will be done;\nnot a single thing is new under the sun.",
+      "dynamic": "Whatever has already happened will happen again,\nand whatever has been done will be done once more;\nnothing genuinely new exists under the sun.",
+      "exegetical_note": "Symmetrical relative clauses contrast Qal and Niphal aspectual pairs of הָיָה (H1961: qatal שֶּׁהָיָה vs. yiqtol שֶׁיִּהְיֶה) and עָשָׂה (H6213: Niphal qatal שֶׁנַּעֲשָׂה vs. Niphal yiqtol שֶׁיֵּעָשֶׂה), linked by resumptive third-person pronouns הוּא. While MT construes מַה־שֶּׁ־ as indefinite relative pronouns (‘that which,’ cf. 3:15), Swete LXX reads interrogative questions answered immediately by statements: τί τὸ γεγονός; αὐτὸ τὸ γενησόμενον· καὶ τί τὸ πεποιημένον; αὐτὸ τὸ ποιηθησόμενον. Negative existential אֵין כָּל־חָדָשׁ (אַיִן H369 + כֹּל H3605 + חָדָשׁ H2319; Swete οὐκ ἔστιν πᾶν πρόσφατον) yields the emphatic negation ‘nothing whatsoever is new.’"
+    },
+    {
+      "verse": 10,
+      "pericope_id": "ECC-01-P2",
+      "is_poetry": true,
+      "analytical": "There-is [a] thing of-which one says, “See this—new [is] it!”\nAlready it has-been for [the] ages that were before us.",
+      "literary": "Is there a matter of which one says, “Look—this is new”?\nIt existed already in the ages that went before us.",
+      "dynamic": "Is there anything of which people say, “Look! Here is something new”?\nIt already existed in the long ages before our time.",
+      "exegetical_note": "First verse attested in Qumran manuscript 4Q110 (4QQohᵇ, preserving portions of 1:10–15, DJD XVI). Existential יֵשׁ (H3426) introduces a hypothetical case equivalent to a rhetorical question (‘Suppose there is a thing...’ or ‘Is there a thing...?’; Swete LXX renders ὃς λαλήσει καὶ ἐρεῖ Ἴδε τοῦτο καινόν ἐστιν). Temporal adverb כְּבָר (‘already,’ H3528, appearing 9 times in the Old Testament—exclusively in Ecclesiastes!) combines with plural לְעֹלָמִים (עוֹלָם H5769, ‘for/during ages,’ Swete ἐν τοῖς αἰῶσιν). Note the singular verb הָיָה in the closing clause אֲשֶׁר הָיָה מִלְּפָנֵנוּ, either referring back to the singular subject (‘which existed before us’) or taking plural לְעֹלָמִים collectively (‘the ages that were before us,’ matching Swete τοῖς γενομένοις ἀπὸ ἔμπροσθεν ἡμῶν)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "ECC-01-P2",
+      "is_poetry": true,
+      "analytical": "There-is-not remembrance of the former-ones,\nand also of the later-ones who will-be, there will-not-be for them remembrance\namong [those] who will-be at the afterward.",
+      "literary": "No remembrance lasts for the former ones;\nand for the later ones still to come, there will be no remembrance\namong those who follow after.",
+      "dynamic": "No one remembers the generations that came before,\nand those who are yet to come will not be remembered either\nby the generations that follow them.",
+      "exegetical_note": "Closing stanza of the Cosmological Poem, followed immediately by the sole Masoretic open paragraph break (petuchah) in the entire book of Ecclesiastes. Masculine plurals לָרִאשֹׁנִים (רִאשׁוֹן H7223, ‘former ones’) and לָאַחֲרֹנִים (אַחֲרוֹן H314, ‘later ones’; Swete LXX τοῖς πρώτοις ... τοῖς ἐσχάτοις) are intentionally broad, embracing both past/future peoples (echoing ‘generations’ in v. 4) and past/future events (explaining why old things appear ‘new’ in v. 10). Note the formal variation between construct-style זִכְרוֹן before preposition לְ in line 1 and absolute זִכָּרוֹן (both H2146, ‘remembrance/memorial’) in line 2. Adverbial לָאַחֲרֹנָה (‘at the end/afterward’) rounds off the stanza. Extant in 4Q110 (1:10–15)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "ECC-01-P3",
+      "is_poetry": false,
+      "analytical": "I, Qoheleth [the-Assembler], have-been [was] king over Israel in Jerusalem.",
+      "literary": "I, Qoheleth, have been king over Israel in Jerusalem.",
+      "dynamic": "I, the Teacher, was king over Israel in Jerusalem.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 2 in ch. 1, following the petuchah after v. 11), launching Qoheleth’s first-person royal autobiographical inquiry (1:12–2:26). Qal qatal הָיִיתִי (הָיָה H1961; Swete LXX ἐγενόμην βασιλεὺς ἐπὶ Ἰσραὴλ ἐν Ἰερουσαλήμ) may denote either a completed past reign (‘was king’) or an ingressive/present-perfect state (‘have become / have been king’). Explicitly naming rule ‘over Israel in Jerusalem’ adopts the Solomonic royal persona (cf. 1 Kgs 3–10) as the ideal vantage point of unmatched wisdom and resources for testing every avenue of human flourishing. Extant in 4Q110 (1:10–15)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "ECC-01-P3",
+      "is_poetry": false,
+      "analytical": "And I gave [set] my heart to seek and to explore by wisdom concerning all that has-been-done under the heavens; it [is] [a] grievous [evil] task [occupation] God has given to [the] sons of humanity to be-busied [afflicted] with it.",
+      "literary": "I set my heart to inquire and to scout out by wisdom everything done under the heavens. It is a grievous occupation God has given the children of humanity to busy themselves with.",
+      "dynamic": "I devoted my mind to investigating and exploring with wisdom everything that is done under heaven. What a heavy, frustrating task God has given human beings to keep them occupied!",
+      "exegetical_note": "First of 40 occurrences of אֱלֹהִים (H430, ‘God’) in Ecclesiastes—and one of only 8 anarthrous occurrences (alongside 32 articular instances of הָאֱלֹהִים, ‘the God’). Throughout the book, Qoheleth avoids Israel’s covenant name altogether, addressing universal human experience (‘children of humanity,’ בְּנֵי הָאָדָם) before the sovereign Creator. The idiom נָתַן לֵב (‘give one’s heart’) expresses concentrated intellectual resolve, pairing דָּרַשׁ (H1875, ‘inquire deeply’) with תּוּר (H8446, ‘scout out, explore’; Swete LXX ἐκζητῆσαι καὶ ... κατασκέψασθαι). Note the shift from ‘under the sun’ (v. 3, v. 14) to ‘under the heavens’ (תַּחַת הַשָּׁמָיִם; cf. 2:3; 3:1). Late Hebrew noun עִנְיָן (H6045, ‘task, occupation, preoccupation’; 8 times in OT, exclusively in Ecclesiastes) pairs paronomastically with Qal infinitive לַעֲנוֹת (עָנָה II, H6031, ‘be busied/occupied with,’ carrying an undertone of עָנָה III ‘be afflicted/humbled’; Swete περισπασμὸν πονηρὸν ... τοῦ περισπᾶσθαι). Extant in 4Q110 (1:10–15)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "ECC-01-P3",
+      "is_poetry": false,
+      "analytical": "I have-seen all the deeds that have-been-done under the sun, and behold, the whole [is] vapor and [a] chasing [herding] of wind.",
+      "literary": "I have observed all the deeds performed under the sun, and look—all is vapor and a chase after wind.",
+      "dynamic": "I have observed everything that is done under the sun, and all of it is fleeting vapor—like grasping at the wind.",
+      "exegetical_note": "Introduces the paired refrain הֶבֶל וּרְעוּת רוּחַ (‘vapor and chasing after wind,’ recurring in 2:11, 17, 26; 4:4; 6:9; cf. 4:6). Exclusive to Ecclesiastes, רְעוּת (rĕʿût, H7469, 7 times in OT) derives either from Hebrew רָעָה II (‘shepherd, pasture, pursue’—hence ‘herding wind’) or Aramaic רְעוּ (‘desire, striving’—hence Swete LXX προαίρεσις πνεύματος, ‘choice/striving of spirit/wind’). Both etymologies converge on the futility of trying to capture what cannot be held. Notice Swete LXX’s Aquilanic-style rendering of the Hebrew direct object marker אֶת־ with σὺν (εἶδον σὺν πάντα τὰ ποιήματα). Extant in 4Q110 (1:10–15)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "ECC-01-P3",
+      "is_poetry": false,
+      "analytical": "What-is-crooked is not able to become-straight, and what-is-lacking is not able to be-counted.",
+      "literary": "What is bent cannot be straightened, and what is missing cannot be numbered.",
+      "dynamic": "What is twisted cannot be straightened, and what is missing cannot be counted.",
+      "exegetical_note": "Compact gnomic proverb embedded within Qoheleth’s prose reflection (cf. 7:13, where God himself bends what none can straighten). Pual passive participle מְעֻוָּת (עָוַת H5791, ‘bent, crooked’; Swete LXX διεστραμμένον) stands opposite Qal infinitive לִתְקֹן (תָּקַן H8626, ‘become straight’; Swete ἐπικοσμηθῆναι, ‘be set in order’). Noun חֶסְרוֹן (H2642, ‘deficiency, what is lacking’; Swete ὑστέρημα) is an Old Testament hapax legomenon, paired with Niphal infinitive לְהִמָּנוֹת (מָנָה H4487, ‘be numbered/counted’)—an accounting image underscoring the absence of net gain (v. 3). Final verse preserved in Qumran fragment 4Q110 (1:10–15)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "ECC-01-P3",
+      "is_poetry": false,
+      "analytical": "I spoke—I—with my heart, saying, “I, behold, I have-made-great and I have-increased wisdom beyond all who were before me over Jerusalem, and my heart has-seen much wisdom and knowledge.”",
+      "literary": "I spoke with my own heart, saying, “Look, I have grown great and increased in wisdom beyond all who came before me over Jerusalem, and my heart has observed much wisdom and knowledge.”",
+      "dynamic": "I said to myself, “Look how far I have grown—I have amassed greater wisdom than anyone who ruled over Jerusalem before me, and my mind has gained vast experience of wisdom and knowledge.”",
+      "exegetical_note": "Emphatic independent pronoun אֲנִי (H589) appears twice (דִּבַּרְתִּי אֲנִי ... אֲנִי הִנֵּה), highlighting personal interior dialogue (‘with my heart,’ עִם־לִבִּי). Hiphil qatals הִגְדַּלְתִּי (גָּדַל H1431) and וְהוֹסַפְתִּי (יָסַף H3254) work together as an idiomatic hendiadys (‘I have greatly increased wisdom’). Note the phrasing עַל כָּל־אֲשֶׁר־הָיָה לְפָנַי עַל־יְרוּשָׁלִָם (‘beyond all who were before me over Jerusalem’—referring broadly to earlier rulers of Jerusalem, Jebusite and Davidic alike; Swete LXX reads ἐν Ἰερουσαλήμ). In Swete LXX, the closing clause וְלִבִּי רָאָה הַרְבֵּה חָכְמָה וָדָעַת (‘and my heart saw much wisdom and knowledge’) is shifted to the beginning of v. 17 (καὶ καρδία μου εἶδεν πολλά, σοφίαν καὶ γνῶσιν). No Qumran witness survives for 1:16–4:17."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "ECC-01-P3",
+      "is_poetry": false,
+      "analytical": "And I gave [set] my heart to know wisdom, and to know madness and folly; I knew that also this—it [is] [a] striving [chasing] of wind.",
+      "literary": "So I set my heart to know wisdom, and to know madness and folly; I came to know that this too is a chase after wind.",
+      "dynamic": "So I set my mind to understanding wisdom as well as madness and folly—and I realized that this, too, is merely grasping at the wind.",
+      "exegetical_note": "Opens with rare paragogic wayyiqtol 1cs וָאֶתְּנָה (נָתַן H5414), one of only three wayyiqtol forms in all of Ecclesiastes (alongside 4:1, 7). The Masoretic orthography וְשִׂכְלוּת writes sin for samekh, standing for סִכְלוּת (‘folly,’ H5531, matching 2:12 וְהוֹלֵלוֹת וְסִכְלוּת) paired with הוֹלֵלוֹת (‘madness,’ H1947). Tellingly, Swete LXX took שִׂכְלוּת from שֵׂכֶל (‘insight/prudence’) and read הוֹלֵלוֹת as ‘parables,’ rendering παραβολὰς καὶ ἐπιστήμην (‘parables and knowledge’) after shifting the final clause of MT v. 16 into v. 17. Introduces רַעְיוֹן רוּחַ (H7475, Aramaizing synonym of רְעוּת רוּחַ in v. 14; recurring in 4:16, and with לִבּוֹ in 2:22; Swete προαίρεσις πνεύματος)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "ECC-01-P3",
+      "is_poetry": false,
+      "analytical": "For in abundance of wisdom [is] abundance of vexation, and [one who] increases knowledge increases pain [sorrow].",
+      "literary": "For abundant wisdom holds abundant vexation, and whoever adds knowledge adds pain.",
+      "dynamic": "For deeper wisdom brings deeper frustration, and the more knowledge anyone gains, the more pain they carry.",
+      "exegetical_note": "Pungent closing maxim summarizing the royal inquiry of 1:12–17. Parallels the nominal pair רֹב/רָב (‘abundance,’ H7230/H7227) in clause 1 with the repeated Hiphil yiqtol יוֹסִיף (יָסַף H3254, ‘increases/adds,’ acting as a condensed conditional/participial subject: ‘whoever adds knowledge adds pain’) in clause 2. Hebrew כַּעַס (H3708, ‘vexation, grief, frustration’) stands parallel to מַכְאוֹב (H4341, ‘pain, sorrow’). Interestingly, Swete LXX reads πλῆθος γνώσεως (‘abundance of knowledge’) in place of MT רָב־כָּעַס (‘much vexation’), yielding ὅτι ἐν πλήθει σοφίας πλῆθος γνώσεως, καὶ ὁ προστιθεὶς γνῶσιν προσθήσει ἄλγημα—likely an inner-Greek or Hebrew transcriptional slip from the immediately following דַּעַת/γνῶσιν."
+    }
+  ]
+}

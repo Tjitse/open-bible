@@ -1,0 +1,275 @@
+{
+  "book_code": "1KI",
+  "book_name": "1 Kings",
+  "chapter": 3,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1KI-03-P1",
+      "title": "Solomon’s Marriage Alliance and Prayer for Wisdom at Gibeon",
+      "start_verse": 1,
+      "end_verse": 15
+    },
+    {
+      "id": "1KI-03-P2",
+      "title": "Solomon’s Wise Judgment Between the Two Mothers",
+      "start_verse": 16,
+      "end_verse": 28
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1KI-03-P1",
+      "is_poetry": false,
+      "analytical": "Now Solomon allied-himself-by-marriage with Pharaoh king of Egypt, and he took [the] daughter of Pharaoh and brought her into [the] City of David until his finishing to build his own house and [the] house of YHWH and [the] wall of Jerusalem round-about.",
+      "literary": "Solomon made a marriage alliance with Pharaoh king of Egypt; he took Pharaoh’s daughter and brought her into the City of David until he had finished building his own palace, the house of Yahweh, and the wall around Jerusalem.",
+      "dynamic": "Solomon formed a marriage alliance with Pharaoh king of Egypt by marrying Pharaoh’s daughter. He brought her to live in the City of David until he finished building his own palace, the temple of Yahweh, and the wall surrounding Jerusalem.",
+      "exegetical_note": "Masoretic paragraph start (1st of 5 in ch. 3: vv. 1, 3, 15, 16, 24). Contains the 1st of 5 occurrences of H3068 in ch. 3 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Chapter 3 overview: 28 prose verses, 5 occurrences of H3068 (vv. 1, 2, 3, 5, 7), 4 of ʾĕlōhîm (vv. 5, 7, 11, 28), 2 standalone occurrences of ʾădōnāy (H136, ‘Lord’ at vv. 10, 15), no Ketiv/Qere pairs, and 27 of 28 verses aligned in Swete LXX (3 Kingdoms, Codex Vaticanus [B]). Swete LXX relocation: Verse 3:1 is absent from the opening of 3 Kingdoms ch. 3 because Codex Vaticanus embeds this Pharaoh’s-daughter notice inside the miscellany following 2:35 (at 3 Kingdoms 2:35c). Extant Qumran witness: 6QpapKgs (6Q4, DJD III) is the sole Dead Sea Scrolls manuscript surviving in ch. 3, preserving only 3:12–14. Hithpael וַיִּתְחַתֵּן (חָתַן H2859, ‘become a son-in-law / contract a marriage alliance’) signals Israel’s unprecedented diplomatic stature—likely with Siamun or Psusennes II of Egypt’s Twenty-first Dynasty, as earlier pharaohs rarely gave royal daughters to foreign kings—while foreshadowing Solomon’s later foreign wives (11:1)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1KI-03-P1",
+      "is_poetry": false,
+      "analytical": "Only the people [were] sacrificing at the high-places, because a house had not been built for [the] name of YHWH until those days.",
+      "literary": "However, the people were still sacrificing at the high places, because no house had yet been built for the name of Yahweh up to that time.",
+      "dynamic": "At that time, however, the people were still offering sacrifices at the high places, because a temple had not yet been built for the name of Yahweh.",
+      "exegetical_note": "Contains H3068 #2 of 5 in ch. 3 (יְהוָה). Restrictive particle רַק (H7535, ‘only/however’) introduces the Deuteronomistic theological qualification for worshiping at regional sanctuaries (בַּבָּמוֹת, key term בָּמָה H1116 ‘high place’; Swete LXX [B] ἐπὶ τοῖς ὑψηλοῖς) prior to the centralization mandated once the Temple was erected לְשֵׁם יְהוָה (‘for the name of Yahweh,’ Deut 12:5–14)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1KI-03-P1",
+      "is_poetry": false,
+      "analytical": "And Solomon loved YHWH, walking in [the] statutes of David his father; only at the high-places he [was] sacrificing and burning-incense.",
+      "literary": "Solomon loved Yahweh, walking in the statutes of his father David—only he sacrificed and made offerings at the high places.",
+      "dynamic": "Solomon loved Yahweh and lived by the statutes of his father David, except that he still offered sacrifices and burned incense at the high places.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 5 in ch. 3). Contains H3068 #3 of 5 in ch. 3 (יְהוָה). High Deuteronomistic commendation וַיֶּאֱהַב שְׁלֹמֹה אֶת־יְהוָה (אָהַב H157, echoing Deut 6:5 and preparing for the tragic reversal in 11:1–2 where Solomon ‘loved many foreign women’) paired with בְּחֻקּוֹת דָּוִד אָבִיו (חֻקָּה H2708 ‘statutes,’ Swete LXX [B] τοῖς προστάγμασιν) stands in gentle tension with רַק בַּבָּמוֹת הוּא מְזַבֵּחַ וּמַקְטִיר (בָּמָה H1116 + Hiphil ptc. of קָטַר H6999 ‘sending up offering smoke / burning incense’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1KI-03-P1",
+      "is_poetry": false,
+      "analytical": "And the king went to-Gibeon to sacrifice there, for that [was] the great high-place; a thousand burnt-offerings Solomon offered-up upon that altar.",
+      "literary": "Now the king went to Gibeon to sacrifice there, for that was the great high place; Solomon offered up a thousand burnt offerings upon that altar.",
+      "dynamic": "The king went to Gibeon to offer sacrifices there, because it was the most prominent high place, and on that altar Solomon offered a thousand burnt offerings.",
+      "exegetical_note": "Gibeon (modern el-Jib, roughly six miles northwest of Jerusalem) was הַבָּמָה הַגְּדוֹלָה (‘the great high place,’ H1116; Swete LXX [B] ὑψηλοτάτη καὶ μεγάλη ‘highest and great’) because the Mosaic Tabernacle and Bezalel’s bronze altar were stationed there before the Temple was built (1 Chr 16:39; 21:29; 2 Chr 1:3–6). Key term עֹלוֹת (H5930, ‘burnt offerings’) pairs with frequentative/vivid Hiphil yiqtol יַעֲלֶה (‘offered up / used to offer up,’ עָלָה H5927), portraying an extravagant royal inauguration sacrifice."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1KI-03-P1",
+      "is_poetry": false,
+      "analytical": "In Gibeon YHWH appeared to Solomon in a dream of the night; and God said, “Ask what I shall-give to you.”",
+      "literary": "At Gibeon Yahweh appeared to Solomon in a dream by night, and God said, “Ask what I shall give you.”",
+      "dynamic": "At Gibeon, Yahweh appeared to Solomon in a dream during the night, and God said, “Ask for whatever you want me to give you.”",
+      "exegetical_note": "Contains the 4th of 5 occurrences of H3068 in ch. 3 (יְהֹוָה: YHWH in OAV, Yahweh in OLV/ODV) and the 1st of 4 of H430 (אֱלֹהִים; Swete LXX [B] levels both to Κύριος). Morphological note: לָךְ (‘to you’) resembles a feminine singular suffix in pause, but context (immediately following masculine singular imperative שְׁאַל ‘Ask!’) shows it is a pausal masculine singular form addressed by God to Solomon. Niphal נִרְאָה (‘appeared,’ רָאָה H7200) links Solomon’s dream theophany to the patriarchal appearances (Gen 12:7; 17:1; 26:2) and to Yahweh’s second appearance in 1 Kgs 9:2."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1KI-03-P1",
+      "is_poetry": false,
+      "analytical": "And Solomon said, “You yourself have shown [done] to your servant David my father great steadfast-love [covenant-loyalty], according-as he walked before you in faithfulness and in righteousness and in uprightness of heart with you; and you have kept for him this great steadfast-love, and have given to him a son sitting upon his throne, as [at] this day.",
+      "literary": "And Solomon said, “You have shown great steadfast love to your servant David my father, because he walked before you in faithfulness, in righteousness, and in uprightness of heart toward you; and you have kept for him this great steadfast love, and have given him a son to sit on his throne this very day.",
+      "dynamic": "Solomon answered, “You showed great unfailing love to your servant, my father David, because he walked before you in faithfulness, righteousness, and integrity of heart toward you. And you have continued that great covenant loyalty to him by giving him a son to sit on his throne today.",
+      "exegetical_note": "Morphological and lexical notes: (1) pausal עִמָּךְ (‘with/toward you’) resembles a feminine singular suffix, but alongside masculine singular אַתָּה, עָשִׂיתָ, לְפָנֶיךָ, וַתִּשְׁמָר, and וַתִּתֶּן it is clearly masculine singular, addressed by Solomon to Yahweh; (2) both occurrences of חֶסֶד (H2617, ‘steadfast love / covenant loyalty’; Swete LXX [B] ἔλεος μέγα) belong to חֶסֶד I, not homograph חֶסֶד II (‘shame/reproach’). Triad of Davidic virtues—אֱמֶת (‘faithfulness/truth,’ H571), צְדָקָה (H6666, ‘righteousness’), and יִשְׁרַת לֵבָב (rare noun יִשְׁרָה H3483, ‘uprightness of heart’)—grounds Solomon’s thanksgiving before he makes his petition."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1KI-03-P1",
+      "is_poetry": false,
+      "analytical": "And now, YHWH my God, you yourself have made your servant king in place of David my father; yet I [am] a small youth [child], I do not know [how] to go-out and come-in.",
+      "literary": "And now, O Yahweh my God, you have made your servant king in place of my father David, although I am only a young lad; I do not know how to go out or come in.",
+      "dynamic": "And now, Yahweh my God, you have made your servant king in place of my father David, yet I am only a young child and do not know how to carry out my duties.",
+      "exegetical_note": "Contains H3068 #5 of 5 in ch. 3 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV) and H430 #2 of 4 (אֱלֹהָי). Humble self-designation נַעַר קָטֹן (‘a small youth/lad,’ H5288 + H6996; Swete LXX [B] παιδάριον μικρόν; compare Jeremiah’s protest in Jer 1:6) expresses inexperienced inadequacy rather than literal infancy (Solomon was already married and fathered Rehoboam about this time, 14:21). Paired infinitives צֵאת וָבֹא (‘going out and coming in,’ יָצָא H3318 + בּוֹא H935) form a standard Hebrew idiom for exercising public, judicial, and military leadership (Num 27:17; Deut 31:2; 1 Sam 18:13, 16; 2 Sam 5:2)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1KI-03-P1",
+      "is_poetry": false,
+      "analytical": "And your servant [is] in [the] midst of your people whom you have chosen, a vast people who cannot be numbered and cannot be counted for multitude.",
+      "literary": "And your servant is in the midst of your people whom you have chosen, a great people, too numerous to be numbered or counted.",
+      "dynamic": "Here your servant stands in the midst of the people you have chosen—a vast nation, far too numerous to count or measure.",
+      "exegetical_note": "Covenantal humility: Solomon recognizes Israel as עַמְּךָ אֲשֶׁר בָּחָרְתָּ (‘your people whom you have chosen,’ בָּחַר H977, Deut 7:6; 14:2), not his personal possession. Twin Niphal negations לֹא־יִמָּנֶה וְלֹא יִסָּפֵר מֵרֹב (‘cannot be numbered and cannot be counted for abundance,’ מָנָה H4487 + סָפַר H5608; Swete LXX [B] compresses to single ὃς οὐκ ἀριθμηθήσεται) directly evoke the Abrahamic promise of innumerable offspring (Gen 13:16; 16:10; 32:12)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1KI-03-P1",
+      "is_poetry": false,
+      "analytical": "Therefore give to your servant a hearing heart [listening mind] to judge your people, to discern between good and evil; for who is-able to judge this weighty [heavy] people of yours?”",
+      "literary": "Give your servant therefore a listening heart to govern your people, that I may discern between good and evil; for who is able to govern this weighty people of yours?”",
+      "dynamic": "So give your servant a receptive, attentive heart to govern your people and to distinguish between right and wrong—for who could possibly govern this vast people of yours?”",
+      "exegetical_note": "The centerpiece petition of 1 Kings 3: לֵב שֹׁמֵעַ (literally ‘a hearing/listening heart,’ לֵב H3820 ‘heart/mind/will’ + Qal participle of שָׁמַע H8085 ‘hear/listen/heed’; Swete LXX [B] καρδίαν ἀκούειν ‘a heart to hear’). In ancient Israelite kingship, the ‘listening heart’ integrates moral attentiveness to Yahweh’s instruction with judicial perceptiveness in hearing cases (paired with Hiphil לְהָבִין בֵּין־טוֹב לְרָע ‘to discern between good and evil,’ בִּין H995 + טוֹב/רַע, echoing 2 Sam 14:17; 19:35 and contrasting with autonomous self-determination in Gen 3:5, 22). Adjective הַכָּבֵד (H3515, literally ‘heavy/weighty/numerous’; Swete LXX τὸν βαρὺν τοῦτον) underscores the immense burden of royal governance (שָׁפַט, H8199, 2×)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1KI-03-P1",
+      "is_poetry": false,
+      "analytical": "And the word [matter] was-pleasing in [the] eyes of [the] Lord, that Solomon had asked this thing.",
+      "literary": "It pleased the Lord that Solomon had asked this.",
+      "dynamic": "The Lord was well pleased that Solomon had made this request.",
+      "exegetical_note": "Standalone divine title אֲדֹנָי (H136 #1 of 2 in ch. 3, alongside 3:15; rendered ‘Lord’ across all three tiers, without Tetragrammaton in MT; Swete LXX [B] ἐνώπιον Κυρίου). Idiom וַיִּיטַב הַדָּבָר בְּעֵינֵי (‘and the word/matter was good/pleasing in the eyes of,’ יָטַב H3190 + עַיִן H5869) marks Yahweh’s wholehearted delight in Solomon’s selfless royal prayer."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1KI-03-P1",
+      "is_poetry": false,
+      "analytical": "And God said to him, “Because you have asked this thing, and have not asked for yourself many days, and have not asked for yourself riches, and have not asked [the] life [soul] of your enemies, but have asked for yourself discernment [understanding] to hear justice,",
+      "literary": "So God said to him, “Because you have asked this, and have not asked for yourself long life, nor have you asked for yourself wealth, nor have you asked for the life of your enemies, but have asked for yourself discernment to administer justice,",
+      "dynamic": "So God told him, “Because you asked for this—and did not ask for a long life, or for wealth, or for the death of your enemies, but instead asked for discernment in administering justice—",
+      "exegetical_note": "Contains H430 #3 of 4 in ch. 3 (אֱלֹהִים; Swete LXX [B] Κύριος). Fivefold rhythmic repetition of שָׁאַלְתָּ (‘you have asked,’ 5×) contrasts three typical self-serving royal desires—longevity (יָמִים רַבִּים), wealth (עֹשֶׁר H6239), and the death of foes (נֶפֶשׁ אֹיְבֶיךָ, נֶפֶשׁ H5315)—with Solomon’s noble plea: הָבִין לִשְׁמֹעַ מִשְׁפָּט (Hiphil inf. constr. of בִּין H995 + Qal inf. constr. of שָׁמַע H8085 + מִשְׁפָּט H4941, literally ‘understanding to hear/adjudicate justice,’ Swete LXX τοῦ συνίειν τοῦ εἰσακούειν κρίμα)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1KI-03-P1",
+      "is_poetry": false,
+      "analytical": "behold, I have done according-to your words: behold, I have given to you a wise and discerning heart, so that like you there has not been before you, and after you there shall not arise [one] like you.",
+      "literary": "I now act according to your words—yes, I bestow on you a wise and discerning heart, so that none like you has been before you, and none like you shall arise after you.",
+      "dynamic": "I am granting your request right now. I am giving you a wise and discerning heart, such as no one before you has ever possessed and no one after you will ever match.",
+      "exegetical_note": "Extant in 6QpapKgs (6Q4, DJD III: 3:12–14). Two emphatic performative qatals introduced by double הִנֵּה (‘behold, I have done … behold, I have given’) convey instantaneous divine bestowal: לֵב חָכָם וְנָבוֹן (‘a wise and discerning heart,’ חָכָם H2450 + Niphal ptc. of בִּין H995; Swete LXX [B] καρδίαν φρονίμην καὶ σοφήν). Notice the incomparable superlative formula (‘none before you … none after you,’ cf. 2 Kgs 18:5; 23:25) sets Solomon’s wisdom as the canonical benchmark in Israel (ch. 5:9–14 [EV 4:29–34]; 10:1–9)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1KI-03-P1",
+      "is_poetry": false,
+      "analytical": "And also what you did not ask I have given to you—both riches and glory [honor]—so that there shall not be [any] man like you among the kings all your days.",
+      "literary": "I also give you what you have not asked, both riches and honor, so that no other king shall compare with you all your days.",
+      "dynamic": "I am also giving you what you did not ask for—both wealth and honor—so that throughout your entire lifetime no other king will equal you.",
+      "exegetical_note": "Extant in 6QpapKgs (6Q4, DJD III: 3:12–14). Morphological note: pausal לָךְ (‘to you’) resembles a feminine singular suffix, but alongside masculine singular שָׁאַלְתָּ, כָמוֹךָ, and יָמֶיךָ it is masculine singular, addressed by God to Solomon. Paired unsolicited gifts גַּם־עֹשֶׁר גַּם־כָּבוֹד (‘both riches and glory/honor,’ כָּבוֹד H3519; Swete LXX [B] πλοῦτον καὶ δόξαν, omitting כָּל־יָמֶיךָ ‘all your days’) are granted unconditionally, whereas longevity (v. 14) remains explicitly tied to covenant obedience."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1KI-03-P1",
+      "is_poetry": false,
+      "analytical": "And if you walk in my ways, to keep my statutes and my commandments, just as David your father walked, then I will-prolong your days.”",
+      "literary": "And if you walk in my ways, keeping my statutes and my commandments, as your father David walked, then I will lengthen your days.”",
+      "dynamic": "And if you walk in my ways and obey my statutes and commands, just as your father David did, I will grant you a long life.”",
+      "exegetical_note": "Final extant verse of 6QpapKgs (6Q4, DJD III: 3:12–14) in ch. 3. Notice the pointed contrast with vv. 12–13: wisdom, riches, and honor are bestowed unconditionally, while longevity (וְהַאַרַכְתִּי אֶת־יָמֶיךָ, Hiphil weqatal of אָרַךְ H748, echoing Deut 4:40; 5:33; 17:20) depends on keeping חֻקַּי וּמִצְוֺתַי (H2706 + H4687 ‘my statutes and my commandments’)—a condition Solomon later violates in ch. 11, dying at a relatively early age compared with David (11:42)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1KI-03-P1",
+      "is_poetry": false,
+      "analytical": "Then Solomon awoke, and behold, [it was] a dream; and he came [to] Jerusalem and stood before [the] ark of [the] covenant of [the] Lord, and he offered-up burnt-offerings and made peace-offerings, and he made a banquet for all his servants.",
+      "literary": "Then Solomon awoke, and found that it was a dream. He returned to Jerusalem and stood before the ark of the covenant of the Lord, and offered up burnt offerings and peace offerings, and made a feast for all his servants.",
+      "dynamic": "Then Solomon woke up and realized it had been a dream. He returned to Jerusalem, stood before the ark of the covenant of the Lord, offered burnt offerings and fellowship offerings, and hosted a banquet for all his court officials.",
+      "exegetical_note": "Masoretic paragraph start (3rd of 5 in ch. 3). Standalone divine title אֲדֹנָי (H136 #2 of 2 in ch. 3; rendered ‘Lord’ across all three tiers, without Tetragrammaton in MT; Swete LXX [B] renders κιβωτοῦ διαθήκης Κυρίου ἐν Σειών, adding ‘before the altar which was before’ and ‘in Zion’). Awaking phrase וַיִּקַץ … וְהִנֵּה חֲלוֹם echoes Pharaoh’s awakening in Gen 41:7. Returning from Gibeon’s high place to David’s ark-sanctuary in Jerusalem, Solomon completes his royal thanksgiving with both עֹלוֹת (H5930 ‘burnt offerings’) and שְׁלָמִים (H8002 ‘peace/fellowship offerings’) culminating in a joyous court feast (מִשְׁתֶּה H4960)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1KI-03-P2",
+      "is_poetry": false,
+      "analytical": "Then two women, prostitutes, came to the king and stood before him.",
+      "literary": "Then two prostitutes came to the king and stood before him.",
+      "dynamic": "Soon afterward, two women who were prostitutes came to the king and stood before him.",
+      "exegetical_note": "Masoretic paragraph start (4th of 5 in ch. 3). Temporal adverb אָז (‘then/at that time’) followed by yiqtol תָּבֹאנָה (classic past narrative idiom with אָז, cf. Exod 15:1; Josh 8:30; 1 Kgs 8:1) introduces the immediate narrative proof of God’s gift of judicial wisdom (vv. 9, 12). That two socially marginalized women (נָשִׁים זֹנוֹת, H802 + Qal f.p. ptc. of זָנָה H2181/H2185; Swete LXX [B] γυναῖκες πόρναι) enjoy direct access to the king’s highest court without male advocates illustrates the ideal of royal justice for the vulnerable (Ps 72:1–4, 12–14)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1KI-03-P2",
+      "is_poetry": false,
+      "analytical": "And the one woman said, “Please, my lord! I and this woman [are] dwelling in one house, and I gave-birth with her in the house.",
+      "literary": "The one woman said, “Oh, my lord, this woman and I live in the same house, and I gave birth to a child while she was in the house.",
+      "dynamic": "The first woman pleaded, “Please, my lord! This woman and I live in the same house, and I gave birth to a baby while she was there with me.",
+      "exegetical_note": "Deferential particle of entreaty בִּי אֲדֹנִי (H994 + H113, literally ‘on me, my lord’ = ‘Please / I beg you, my lord’; Swete LXX [B] renders overly literally Ἐν ἐμοί, κύριε, cf. Gen 43:20; 44:18). Notice Swete LXX pluralizes וָאֵלֵד (‘I gave birth’) into ἐτέκομεν (‘we gave birth’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1KI-03-P2",
+      "is_poetry": false,
+      "analytical": "And it happened on the third day after my giving-birth that this woman also gave-birth; and we [were] together, there was no stranger with us in the house—only [the] two of us [were] in the house.",
+      "literary": "Then on the third day after I gave birth, this woman also gave birth. And we were alone together; there was no outsider with us in the house, only the two of us in the house.",
+      "dynamic": "Three days after I gave birth, this woman had a baby as well. We were completely alone; there was no one else in the house with us—only the two of us.",
+      "exegetical_note": "Establishes the classic forensic impasse that no ordinary magistrate could break: because the two infants were only three days apart and אֵין־זָר אִתָּנוּ בַּבַּיִת (‘there was no outsider/third party [זָר H2114] with us in the house’), zero independent witnesses existed to satisfy the two-witness rule of Deut 19:15."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1KI-03-P2",
+      "is_poetry": false,
+      "analytical": "And [the] son of this woman died [in the] night, because she lay upon him.",
+      "literary": "And this woman’s son died in the night, because she lay on him.",
+      "dynamic": "During the night, this woman’s baby died because she rolled over on him in her sleep.",
+      "exegetical_note": "Conjunction אֲשֶׁר functions causally here (‘because/since she lay upon him,’ שָׁכְבָה עָלָיו, Swete LXX [B] ὡς ἐπεκοιμήθη ἐπ᾽ αὐτόν), describing accidental suffocation during sleep."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1KI-03-P2",
+      "is_poetry": false,
+      "analytical": "So she arose in [the] middle of the night and took my son from beside me while your maidservant [was] sleeping, and she laid him in her bosom, and her dead son she laid in my bosom.",
+      "literary": "So she got up in the middle of the night and took my son from beside me while your maidservant was asleep, and laid him at her breast, and laid her dead son at my breast.",
+      "dynamic": "So she got up in the middle of the night while your servant was asleep, took my son from beside me, and put him in her own arms, while placing her dead baby in mine.",
+      "exegetical_note": "Chiasmus of Hiphil verbs וַתַּשְׁכִּיבֵהוּ בְּחֵיקָהּ וְאֶת־בְּנָהּ הַמֵּת הִשְׁכִּיבָה בְחֵיקִי (‘she laid him in her bosom, and her dead son she laid in my bosom,’ שָׁכַב H7901 + חֵיק H2436) starkly dramatizes the midnight switch. Notice the respectful parenthetical circumstantial clause וַאֲמָתְךָ יְשֵׁנָה (‘while your maidservant was sleeping,’ omitted by Swete LXX [B]), where the plaintiff humbly calls herself אֲמָתְךָ before the king."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1KI-03-P2",
+      "is_poetry": false,
+      "analytical": "And I arose in the morning to nurse my son, and behold, [he was] dead! Then I examined him closely in the morning, and behold, he was not my son whom I had borne.”",
+      "literary": "When I rose in the morning to nurse my child, there he lay, dead! But when I examined him closely in the morning light, I saw that he was not the son whom I had borne.”",
+      "dynamic": "When I got up in the morning to nurse my baby, he was dead! Yet when I looked closely at him in the daylight, I realized he was not the son I had given birth to.”",
+      "exegetical_note": "Hithpolel wayyiqtol וָאֶתְבּוֹנֵן (from בִּין H995, ‘I scrutinized / examined closely’; Swete LXX [B] κατενόησα) subtly echoes the same root בִּין that Solomon prayed for in v. 9 (לְהָבִין) and received in v. 12 (נָבוֹן)! Two repetitions of בַּבֹּקֶר (‘in the morning’—first rising in dim predawn light to nurse, Hiphil לְהֵינִיק from יָנַק H3243, then scrutinizing the child’s face once full daylight broke) give psychological realism to the mother’s account."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1KI-03-P2",
+      "is_poetry": false,
+      "analytical": "Then the other woman said, “No! Rather, my son [is] the living-one and your son [is] the dead-one!” And this-one [was] saying, “No! Rather, your son [is] the dead-one and my son [is] the living-one!” Thus they spoke before the king.",
+      "literary": "Then the other woman said, “No, the living child is my son, and the dead child is your son!” And the first woman said, “No, the dead child is your son, and the living child is my son!” Thus they argued before the king.",
+      "dynamic": "The other woman interrupted, “No! The living child is my son, and the dead one is yours!” “No!” the first woman countered. “The dead one is your son, and the living one is mine!” They went back and forth arguing like this before the king.",
+      "exegetical_note": "Genuine feminine singular suffixes on both וּבְנֵךְ and בְּנֵךְ (‘your [fem.] son,’ the two women disputing directly with one another). Notice the subtle literary asymmetry in MT (smoothed out by Swete LXX [B], which omits the first woman’s reply): the second woman leads with ‘my son is the living one,’ while the first woman reverses the order to ‘your son is the dead one and my son is the living one.’"
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1KI-03-P2",
+      "is_poetry": false,
+      "analytical": "Then the king said, “This-one [is] saying, ‘This [is] my son, the living-one, and your son [is] the dead-one’; and this-one [is] saying, ‘No! Rather, your son [is] the dead-one and my son [is] the living-one.’”",
+      "literary": "Then the king said, “This one says, ‘This is my son that is alive, and your son is dead’; while the other says, ‘No, your son is dead, and my son is the living one.’”",
+      "dynamic": "Then the king summed up the dispute: “One of you says, ‘My son is alive and your son is dead,’ while the other insists, ‘No! Your son is dead and my son is alive.’”",
+      "exegetical_note": "Solomon’s calm, impartial restatement strips away every unprovable detail of the nocturnal narrative, reducing the deadlock to two diametrically opposed, witnessless assertions (genuine feminine singular suffixes on both וּבְנֵךְ and בְּנֵךְ inside the quoted speech; note Swete LXX [B] shifts the framing into second-person address Σὺ λέγεις … καὶ σὺ λέγεις ‘You say … and you say’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1KI-03-P2",
+      "is_poetry": false,
+      "analytical": "And the king said, “Bring [take] me a sword.” So they brought the sword before the king.",
+      "literary": "And the king said, “Bring me a sword.” So a sword was brought before the king.",
+      "dynamic": "“Bring me a sword,” the king commanded. So his attendants brought a sword before him.",
+      "exegetical_note": "Masoretic paragraph start (5th and final in ch. 3), marking the dramatic climax of the hearing. Abrupt imperative קְחוּ לִי־חָרֶב (‘Fetch/take for me a sword!’) creates sudden, breathless courtroom suspense (Swete LXX [B] uses μάχαιραν ‘sword/knife’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1KI-03-P2",
+      "is_poetry": false,
+      "analytical": "And the king said, “Divide the living child into two, and give the half to the one and the half to the other.”",
+      "literary": "And the king said, “Divide the living child in two, and give half to the one and half to the other.”",
+      "dynamic": "Then the king ordered, “Cut the living child in two, and give half to one woman and half to the other.”",
+      "exegetical_note": "Shocking test-decree using the crisp Qal imperative גִּזְרוּ (‘cut/sever/divide,’ גָּזַר H1504; Swete LXX [B] Διέλετε, expanding הַיֶּלֶד הַחַי to τὸ παιδίον τὸ θηλάζον τὸ ζῶν ‘the nursing living child’). Knowing no external evidence can decide between two identical claims, Solomon probes the hidden truth of maternal love by forcing an unbearable choice."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1KI-03-P2",
+      "is_poetry": false,
+      "analytical": "Then the woman whose son [was] the living-one spoke to the king—because her compassion [womb] grew-warm over her son—and she said, “Please, my lord! Give to her the living newborn, and by-no-means put him to-death!” But this-one [was] saying, “Neither to me nor to you shall he be; divide [him]!”",
+      "literary": "Then the woman whose son was alive said to the king, because her deep compassion was stirred for her son, “Oh, my lord, give her the living child, and by no means put him to death!” But the other said, “He shall be neither mine nor yours; divide him!”",
+      "dynamic": "At once the woman whose son was alive cried out to the king, deeply moved with love for her child, “Please, my lord, give her the living baby! Do not kill him!” But the other woman declared, “He will be neither mine nor yours—cut him in two!”",
+      "exegetical_note": "Emotional heart of the entire narrative: Niphal qatal נִכְמְרוּ רַחֲמֶיהָ עַל־בְּנָהּ (כָּמַר H3648 ‘grow warm/burn/be deeply stirred’ + plural רַחֲמִים from רֶחֶם H7356 ‘womb/maternal compassion’; Swete LXX [B] ἐταράχθη ἡ μήτρα αὐτῆς ‘her womb was deeply stirred,’ matching Gen 43:30 and Hos 11:8) explains why the true mother immediately surrenders custody to save her baby’s life, using emphatic Hiphil infinitive absolute + negated jussive וְהָמֵת אַל־תְּמִיתֻהוּ (‘and killing, do not kill him!’). By stark contrast, the impostor’s chilling envy bursts out in גַּם־לִי גַם־לָךְ לֹא יִהְיֶה גְּזֹרוּ (‘neither mine nor yours [genuine feminine singular suffix לָךְ!] shall he be—divide!’, Swete LXX shifts to third-person feminine singular αὐτῇ ‘hers’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1KI-03-P2",
+      "is_poetry": false,
+      "analytical": "Then the king answered and said, “Give to her the living newborn, and by-no-means shall you put him to-death; she [is] his mother!”",
+      "literary": "Then the king answered and said, “Give her the living child, and by no means put him to death; she is his mother.”",
+      "dynamic": "Then the king gave his verdict: “Give the living baby to the woman who pleaded for his life, and do not kill him—she is his mother!”",
+      "exegetical_note": "Solomon’s ringing verdict deliberately echoes the true mother’s own urgent plea from v. 26 (תְּנוּ־לָהּ אֶת־הַיָּלוּד הַחַי וְהָמֵת לֹא תְמִיתֻהוּ, shifting only אַל to authoritative legal prohibition לֹא), leaving zero ambiguity about which woman is meant (Swete LXX [B] expands explicitly τῇ εἰπούσῃ Δότε αὐτῇ αὐτὸ ‘to the one who said, Give it to her’). Three terse words seal the case: הִיא אִמּוֹ (‘She is his mother!’)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1KI-03-P2",
+      "is_poetry": false,
+      "analytical": "And all Israel heard of the judgment which the king had judged, and they stood-in-awe before the king, because they saw that [the] wisdom of God [was] within him to execute justice.",
+      "literary": "And all Israel heard of the judgment that the king had rendered, and they stood in awe of the king, because they perceived that the wisdom of God was in him to execute justice.",
+      "dynamic": "When all Israel heard of the verdict the king had rendered, they held the king in deep awe, for they saw that the wisdom of God was within him to administer true justice.",
+      "exegetical_note": "Contains H430 #4 of 4 in ch. 3 (אֱלֹהִים). Masterful Hebrew paronomasia unites the climax: וַיִּרְאוּ מִפְּנֵי הַמֶּלֶךְ כִּי רָאוּ (‘they stood in awe/feared [יָרֵא, H3372] before the king, because they saw [רָאָה H7200]’—nearly identical consonants/sounds linking reverent awe with empirical proof!). Cognate figure הַמִּשְׁפָּט אֲשֶׁר שָׁפַט (‘the judgment which he judged,’ H4941 + H8199) paired with חָכְמַת אֱלֹהִים בְּקִרְבּוֹ לַעֲשׂוֹת מִשְׁפָּט (‘the wisdom of God within him to execute justice’; Swete LXX [B] φρόνησις θεοῦ ἐν αὐτῷ τοῦ ποιεῖν δικαίωμα) confirms publicly that God’s Gibeon promise (v. 12) has been realized."
+    }
+  ]
+}

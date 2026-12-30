@@ -1,0 +1,104 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 12,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-12-P1",
+      "title": "Cry Against a Lying and Boastful Generation",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "PSA-12-P2",
+      "title": "Yahweh’s Pure, Sevenfold-Refined Promise of Deliverance",
+      "start_verse": 6,
+      "end_verse": 9
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-12-P1",
+      "is_poetry": false,
+      "analytical": "For the choirmaster [music-director], upon the Sheminith [eighth]. A psalm of David.",
+      "literary": "For the choirmaster, according to the Sheminith. A psalm of David.",
+      "dynamic": "For the choir director, according to the Sheminith. A psalm of David.",
+      "exegetical_note": "Masoretic paragraph start; MT 12:1 [EV heading] (MT 12:2–9 = EV 12:1–8; Swete 11:1–9). Psalm 12 contains 5 occurrences of יְהוָה (vv. 2, 4, 6, 7, 8) and 3 Hebrew OT hapax legomena (פָּסַס II in v. 2, עֲלִיל in v. 7, זֻלּוּת in v. 9). Musical term הַשְּׁמִינִית (‘the Sheminith / eighth,’ H8067; Swete ὑπὲρ τῆς ὀγδόης) appears only 3 times in the OT (1 Chr 15:21; Ps 6:1; 12:1), likely indicating an eight-stringed lyre or lower bass octave."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-12-P1",
+      "is_poetry": true,
+      "analytical": "Save, YHWH, for [the] faithful-one has come-to-an-end;\nfor [the] loyal have vanished from [among the] sons of humankind.",
+      "literary": "Save us, Yahweh, for no faithful one remains;\nthe loyal are no more among the children of humankind.",
+      "dynamic": "Save us, Yahweh, for not a single faithful person remains;\nthe loyal have disappeared from the human race.",
+      "exegetical_note": "MT 12:2 [EV 12:1]; Swete 11:2. Opens with urgent lengthened Hiphil imperative הוֹשִׁיעָה (‘Save!’, יָשַׁע H3467; Swete adds object Σῶσόν με). Verb גָמַר (‘come to an end, be gone,’ H1584) occurs only 5 times in the OT—all 5 in Psalms (7:10; 12:2; 57:3; 77:9; 138:8)—paired with covenantal חָסִיד (‘faithful, devoted one,’ H2623). Colon 2 features the OT hapax legomenon פַסּוּ from BDB פָּסַס II (‘vanish, disappear,’ H6461; Swete ὠλιγώθησαν, ‘have been diminished’), describing אֱמוּנִים (BDB אָמַן I, H539, ‘faithful/loyal ones’; Swete abstract αἱ ἀλήθειαι, ‘truths’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-12-P1",
+      "is_poetry": true,
+      "analytical": "Falsehood they speak, each-man with his neighbor;\n[with] lip of flatteries, with a heart and a heart they speak.",
+      "literary": "Each speaks empty lies to his neighbor;\nfrom flattering lips and a divided heart they speak.",
+      "dynamic": "Neighbors speak nothing but empty lies to one another;\nthey speak with flattering lips and deceitful, divided hearts.",
+      "exegetical_note": "MT 12:3 [EV 12:2]; Swete 11:3. Fronted שָׁוְא (‘emptiness, falsehood, vanity,’ H7723, followed by a Masoretic paseq in WLC) characterizes societal breakdown between אִישׁ אֶת־רֵעֵהוּ (‘each with his neighbor,’ BDB אֵת II, H854 + BDB רֵעַ II, H7453). Construct phrase שְׂפַת חֲלָקוֹת (‘lip of smooth things / flatteries,’ H8193 + BDB חֶלְקָה II, H2513, distinct from חֶלְקָה I ‘portion’) pairs with the striking Hebrew idiom בְּלֵב וָלֵב (‘with a heart and a heart,’ Swete ἐν καρδίᾳ καὶ ἐν καρδίᾳ)—a double, divided heart saying one thing while concealing another (contrast בְּלֹא לֵב וָלֵב ‘with an undivided heart’ in 1 Chr 12:34)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-12-P1",
+      "is_poetry": true,
+      "analytical": "May YHWH cut-off all lips of flatteries,\n[the] tongue speaking great-things,",
+      "literary": "May Yahweh sever every flattering lip,\nevery tongue speaking arrogant boasts—",
+      "dynamic": "May Yahweh silence every flattering lip\nand cut off every boastful tongue,",
+      "exegetical_note": "MT 12:4 [EV 12:3]; Swete 11:4. Hiphil jussive יַכְרֵת (‘may he cut off,’ כָּרַת H3772; Swete optative ἐξολεθρεύσαι) calls down covenant excision on שִׂפְתֵי חֲלָקוֹת (echoing v. 3, BDB חֶלְקָה II, H2513) and the לָשׁוֹן מְדַבֶּרֶת גְּדֹלוֹת (‘tongue speaking great/boastful things,’ H1419; Swete γλῶσσαν μεγαλορήμονα, cf. Dan 7:8, 20; Rev 13:5)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-12-P1",
+      "is_poetry": true,
+      "analytical": "who have said, “By our tongue we will prevail;\nour lips [are] with us;\nwho [is] master over us?”",
+      "literary": "they who declare, “Our tongues will make us prevail;\nour lips belong to us alone—\nwho stands as master over us?”",
+      "dynamic": "those who boast, “By our tongues we will triumph;\nour lips belong to us;\nwho has authority over us?”",
+      "exegetical_note": "MT 12:5 [EV 12:4]; Swete 11:5. Relative clause exposing the boastful speech condemned in v. 4 (with a Masoretic paseq after אָמְרוּ in WLC). Hiphil נַגְבִּיר (גָּבַר, H1396, ‘prevail, make mighty’) with instrumental/referential לִלְשֹׁנֵנוּ (‘by/with our tongue’; Swete accusative Τὴν γλῶσσαν ἡμῶν μεγαλυνοῦμεν) claims total verbal mastery. Idiomatic שְׂפָתֵינוּ אִתָּנוּ (‘our lips are with us,’ BDB אֵת II, H854, i.e., at our command) climaxes in defiant autonomy: מִי אָדוֹן לָנוּ (‘Who is lord/master over us?’, H113)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-12-P2",
+      "is_poetry": true,
+      "analytical": "“Because-of [the] devastation of [the] afflicted, because-of [the] groaning of [the] needy,\nnow I will arise,” says YHWH;\n“I will set [him] in [the] safety he longs-for.”",
+      "literary": "“Because the afflicted lie plundered, and the needy groan aloud,\nnow I will rise up,” Yahweh declares;\n“I will set him in the safety he craves.”",
+      "dynamic": "“Since the poor are robbed and the needy groan,\nnow I will rise up,” says Yahweh.\n“I will set them in the safety they long for.”",
+      "exegetical_note": "MT 12:6 [EV 12:5]; Swete 11:6. Direct prophetic oracle from Yahweh breaks into the psalm’s lament. Causal מִשֹּׁד (BDB שֹׁד I, ‘violence, devastation, plundering,’ H7701, 25× OT, sole Psalms occurrence) pairs with rare מֵאַנְקַת (BDB אֲנָקָה I, ‘groaning,’ H603, 4× OT: Ps 12:6; 79:11; 102:21; Mal 2:13). Imperfect יֹאמַר יְהוָה frames emphatic עַתָּה אָקוּם (‘Now I will arise!’). Colon 3 (אָשִׁית בְּיֵשַׁע יָפִיחַ לוֹ, H3468 + פּוּחַ H6315, 14× OT, 2× Psalms) is a compressed crux: taking relative יָפִיחַ לוֹ of the sufferer panting/longing yields ‘in the safety for which he longs’ (primary tiers); alternatively, echoing 10:5 (יָפִיחַ בָּהֶם), it may mean ‘I will set in safety the one at whom they scoff/puff’ (while Swete 11:6 renders παρησιάσομαι ἐν αὐτῷ, ‘I will act boldly for him’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-12-P2",
+      "is_poetry": true,
+      "analytical": "[The] words of YHWH [are] pure words,\nsilver refined in a crucible of the earth,\npurified sevenfold.",
+      "literary": "Yahweh’s words are unalloyed and pure—\nsilver smelted in a crucible of clay,\nsevenfold refined.",
+      "dynamic": "Every word Yahweh speaks is utterly pure,\nlike silver smelted in a clay pot,\nrefined sevenfold to perfection.",
+      "exegetical_note": "MT 12:7 [EV 12:6]; Swete 11:7. Contrasts Yahweh’s trustworthy oracle (v. 6) with human flattery (vv. 3–5). אִמֲרוֹת יְהוָה (‘the utterances/promises of Yahweh,’ אִמְרָה H565) are טְהֹרוֹת (‘pure, unalloyed,’ H2889), likened to כֶּסֶף צָרוּף (‘refined silver,’ H3701 + צָרַף H6884). Colon 2 holds the OT hapax legomenon עֲלִיל (H5948, ‘crucible, smelting furnace’; Swete δοκίμιον τῇ γῇ, ‘tested for the earth’) qualified by לָאָרֶץ (‘of the earth / earthen clay’ or ‘set in the ground’). Pual participle מְזֻקָּק derives from BDB זָקַק I (‘refine, purify,’ H2212, 7× OT, sole Psalms occurrence), intensified by dual-form numeral שִׁבְעָתָיִם (‘sevenfold,’ H7659, 6× OT, 2× Psalms)—denoting perfection."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-12-P2",
+      "is_poetry": true,
+      "analytical": "You, YHWH, will keep them;\nyou will guard him from this generation forever.",
+      "literary": "You yourself, Yahweh, will keep them safe;\nfrom this generation you will shield each one forever.",
+      "dynamic": "You, Yahweh, will watch over your people;\nyou will protect each of them from this wicked generation forever.",
+      "exegetical_note": "MT 12:8 [EV 12:7]; Swete 11:8. Emphatic אַתָּה־יְהוָה (‘You yourself, Yahweh’) seals confidence in the divine promise. Notable shift in pronominal suffixes: Qal yiqtol תִּשְׁמְרֵם (BDB שָׁמַר I, H8104) takes 3mp -ēm (‘keep them,’ referring to the afflicted and needy of v. 6—or, as some take it, to Yahweh’s pure words of v. 7), while תִּצְּרֶנּוּ (BDB נָצַר I, H5341, followed by a Masoretic paseq in WLC) carries energic 3ms suffix -ennû (‘guard him / each one,’ contrasting un-doubled 1cp -ēnû; Swete 11:8 harmonizes both verbs to 1cp: φυλάξεις ἡμᾶς, καὶ διατηρήσεις ἡμᾶς). הַדּוֹר זוּ (‘this generation,’ BDB דּוֹר I, H1755) employs rare poetic demonstrative זוּ (H2098)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-12-P2",
+      "is_poetry": true,
+      "analytical": "All-around [the] wicked strut-about,\nwhen vileness is exalted among [the] sons of humankind.",
+      "literary": "All around, on every side, the wicked roam,\nwhile vileness stands honored among the children of humankind.",
+      "dynamic": "The wicked strut freely on every side\nwhenever vileness is honored among humanity.",
+      "exegetical_note": "MT 12:9 [EV 12:8]; Swete 11:9. Ends on a soberly realistic note: even while trusting Yahweh’s pure promise (vv. 6–8), the faithful still live surrounded by insolent foes. Hithpael יִתְהַלָּכוּן (הָלַךְ, H1980, with archaic paragogic nun) depicts the wicked parading unchecked סָבִיב (‘on every side’). Temporal infinitive כְּרֻם (רוּם, H7311, ‘at the rising/exaltation of’) governs the OT hapax legomenon זֻלּוּת (‘worthlessness, vileness, depravity,’ H2149, from זָלַל ‘be base/worthless’). Swete 11:9 diverges markedly on this rare clause: κατὰ τὸ ὕψος σου ἐπολυώρησας τοὺς υἱοὺς τῶν ἀνθρώπων (‘according to your height you have greatly cared for the sons of men’)."
+    }
+  ]
+}

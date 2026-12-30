@@ -1,0 +1,113 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 146,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-146-P1",
+      "title": "Lifelong Praise to Yahweh Above Mortal Princes",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "PSA-146-P2",
+      "title": "Blessed Is the One Whose Help Is the Faithful Creator and Liberator",
+      "start_verse": 5,
+      "end_verse": 10
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-146-P1",
+      "is_poetry": true,
+      "analytical": "Praise Yah!\nPraise, my soul, YHWH!",
+      "literary": "Praise Yah!\nPraise Yahweh, my soul!",
+      "dynamic": "Hallelujah!\nWith all that I am, praise Yahweh!",
+      "exegetical_note": "Masoretic paragraph start; MT 146:1 = EV 146:1 (Category C untitled hymn, MT = EV 1:1 throughout; direct Swete CSV 145:1–10 shifts chapter numbering by −1: Ἁλληλουιά· Ἁγγαίου καὶ Ζαχαρίου. Αἴνει, ἡ ψυχή μου, τὸν κύριον·). Notice Swete 145:1 attaches the post-exilic liturgical heading Ἁγγαίου καὶ Ζαχαρίου (‘Of Haggai and Zechariah,’ repeated in Swete 146–148). Opens the fivefold Final Hallel (Psalms 146–150), every psalm of which opens and closes with imperative הַלְלוּ־יָהּ (‘Praise Yah!’ in OAV/OLV; ‘Hallelujah!’ in ODV per governance lock). Chapter 146 overview: 10 poetic verses (85 WLC tokens), 9 occurrences of H3068 יְהוָה (vv. 1, 2, 5, 7, 8 [3×], 9, 10), 2 imperative occurrences of H3050 יָהּ (vv. 1, 10), and 1 genuine 2fs suffix addressing Zion (v. 10). First of 9 occurrences of H3068 יְהוָה and 1st of 2 occurrences of H3050 יָהּ. Override erroneous automated OSHB gloss ‘shine’ on both occurrences of Piel הָלַל (BDB הָלַל II ‘praise,’ H1984): plural הַלְלוּ opens the congregational call, followed immediately by 2fs imperative הַלְלִי addressing the psalmist’s own feminine נַפְשִׁי (‘my soul,’ H5315, echoing Ps 103:1; 104:1)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-146-P1",
+      "is_poetry": true,
+      "analytical": "I will praise YHWH in my life;\nI will make-melody to my God while-I-exist.",
+      "literary": "Through all my days I will praise Yahweh;\nwhile breath remains in me, I will make music to my God.",
+      "dynamic": "I will praise Yahweh throughout my entire life;\nI will make music to my God for as long as I exist.",
+      "exegetical_note": "MT 146:2 = EV 146:2; Swete 145:2 (αἰνέσω Κύριον ἐν ζωῇ μου, ψαλῶ τῷ θεῷ μου ἕως ὑπάρχω.). Second of 9 occurrences of H3068 יְהוָה in ch. 146. Override erroneous automated OSHB glosses ‘shine’ on Piel cohortative אֲהַלְלָה (H1984), ‘kinsfolk’ on בְּחַיָּי (‘in my life,’ H2416e), and ‘rulers; judges’ on לֵאלֹהַי (‘to my God,’ H430). Echoes Ps 104:33 almost verbatim, pairing אֲהַלְלָה (H1984) and אֲזַמְּרָה (זָמַר ‘sing praise/make music,’ H2167) with adverbial בְּעוֹדִי (‘while I still exist,’ עוֹד H5750 + 1cs suffix)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-146-P1",
+      "is_poetry": true,
+      "analytical": "Do not trust in nobles [princes],\nin a son of humankind, to whom there-is-no salvation [deliverance].",
+      "literary": "Place no trust in earthly nobles,\nor in a mortal child who holds no power to save.",
+      "dynamic": "Do not rely on rulers and nobles,\nor on any mortal human who has no power to rescue.",
+      "exegetical_note": "MT 146:3 = EV 146:3; Swete 145:3 (μὴ πεποίθατε ἐπ᾽ ἄρχοντας καὶ ἐφ᾽ υἱοὺς ἀνθρώπων, οἷς οὐκ ἔστιν σωτηρία·). WLC marks a Masoretic paseq. Wisdom warning echoing Ps 118:8–9: jussive prohibition אַל־תִּבְטְחוּ (בָּטַח ‘trust,’ H982) against נְדִיבִים (‘nobles, princes, dignitaries,’ H5081) and בֶן־אָדָם (‘a son of humankind / mortal,’ H1121 + H120), underscored by late relative שֶׁאֵין לוֹ תְשׁוּעָה (‘to whom there is no deliverance/salvation,’ H369 + H8668)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-146-P1",
+      "is_poetry": true,
+      "analytical": "His breath [spirit] goes-out, he returns to his ground;\nin that day his plans [thoughts] have perished.",
+      "literary": "Once his breath leaves, he goes back to the soil;\nthat very day his plans come to nothing.",
+      "dynamic": "When his breath leaves him, he returns to the soil;\non that very day every one of his plans vanishes.",
+      "exegetical_note": "MT 146:4 = EV 146:4; Swete 145:4 (ἐξελεύσεται τὸ πνεῦμα αὐτοῦ καὶ ἐπιστρέψει εἰς τὴν γῆν αὐτοῦ· ἐν ἐκείνῃ τῇ ἡμέρᾳ ἀπολοῦνται πάντες οἱ διαλογισμοὶ αὐτῶν.). Stark echo of Gen 3:19 and Ps 104:29: asyndetic yiqtols תֵּצֵא רוּחוֹ יָשֻׁב לְאַדְמָתוֹ (‘his breath departs, he returns to his ground,’ יָצָא H3318 + רוּחַ H7307 + שׁוּב H7725 + אֲדָמָה H127 — preserving the אָדָם/אֲדָמָה link from v. 3!) culminate in sudden prophetic qatal אָבְדוּ (‘they have perished [instantly],’ H6) over hapax Aramaising plural עֶשְׁתֹּנֹתָיו (‘his thoughts, plans, schemes,’ H6250; cf. Aramaic עשת in Dan 6:4). Notice Swete 145:4 pluralizes the final suffix to αὐτῶν (‘their’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-146-P2",
+      "is_poetry": true,
+      "analytical": "Blessed [is the one] whose help [is the] God of Jacob,\nwhose hope [is] upon YHWH his God—",
+      "literary": "Blessed is the soul whose helper is the God of Jacob,\nwhose hope stays fixed on Yahweh his God—",
+      "dynamic": "How blessed is anyone who has the God of Jacob as a helper,\nwhose hope is anchored in Yahweh their God—",
+      "exegetical_note": "MT 146:5 = EV 146:5; Swete 145:5 (μακάριος οὗ ὁ θεὸς Ἰακὼβ βοηθός, ἡ ἐλπὶς αὐτοῦ ἐπὶ Κύριον τὸν θεὸν αὐτοῦ·). Third of 9 occurrences of H3068 יְהוָה in ch. 146. Override erroneous automated OSHB glosses ‘forasmuch as’ on עַל (‘upon,’ H5921) and ‘rulers; judges’ on אֱלֹהָיו (‘his God,’ H430). The 26th and FINAL אַשְׁרֵי beatitude (‘Blessed is...,’ H835) in the entire Book of Psalms, forming a canonical frame with the opening אַשְׁרֵי of Ps 1:1! Late relative שֶׁ־ introduces בְּעֶזְרוֹ (beth essentiae: ‘as his help,’ עֵזֶר H5828) paired with rare late noun שִׂבְרוֹ (‘his hope/expectation,’ H7664, recurring only in Ps 119:116)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-146-P2",
+      "is_poetry": true,
+      "analytical": "[the] Maker of heavens and earth,\nthe sea and all that [is] in them,\nthe-one-keeping faithfulness forever;",
+      "literary": "who shaped the heavens and the earth,\nthe sea, and all that lives within them,\nwho stays true to his word forever;",
+      "dynamic": "the Creator who made the heavens and the earth,\nthe sea, and everything within them,\nwho remains faithful forever;",
+      "exegetical_note": "MT 146:6 = EV 146:6; Swete 145:6 (τὸν ποιήσαντα τὸν οὐρανὸν καὶ τὴν γῆν, τὴν θάλασσαν καὶ πάντα τὰ ἐν αὐτοῖς· τὸν φυλάσσοντα ἀλήθειαν εἰς τὸν αἰῶνα,). WLC marks a Masoretic paseq. Opens a sweeping liturgical chain of 9 participles (vv. 6–9) portraying cosmic sovereignty united with tender justice for the powerless. Tripartite creation formula עֹשֶׂה שָׁמַיִם וָאָרֶץ אֶת־הַיָּם וְאֶת־כָּל־אֲשֶׁר־בָּם (echoing Exod 20:11) is directly echoed across the New Testament: Acts 4:24 (SR Greek: ποιήσας τὸν οὐρανὸν, καὶ τὴν γῆν, καὶ τὴν θάλασσαν, καὶ πάντα τὰ ἐν αὐτοῖς), Acts 14:15 (SR Greek: ὃς ἐποίησεν τὸν οὐρανὸν, καὶ τὴν γῆν, καὶ τὴν θάλασσαν, καὶ πάντα τὰ ἐν αὐτοῖς), and Rev 10:6 (SR Greek: ὃς ἔκτισεν τὸν οὐρανὸν καὶ τὰ ἐν αὐτῷ, καὶ τὴν γῆν καὶ τὰ ἐν αὐτῇ, καὶ τὴν θάλασσαν καὶ τὰ ἐν αὐτῇ). Articular הַשֹּׁמֵר אֱמֶת לְעוֹלָם (‘who keeps truth/faithfulness forever,’ H8104 + H571) guarantees that the Creator never breaks covenant like dying princes (v. 4)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-146-P2",
+      "is_poetry": true,
+      "analytical": "executing justice for the oppressed,\ngiving bread to the hungry.\nYHWH [is] loosing [setting-free] those-bound;",
+      "literary": "who secures justice for the oppressed,\nand provides bread for the hungry.\nYahweh breaks open the chains of prisoners;",
+      "dynamic": "who upholds justice for the oppressed\nand gives food to the hungry.\nYahweh releases those locked in chains;",
+      "exegetical_note": "MT 146:7 = EV 146:7; Swete 145:7 (ποιοῦντα κρίμα τοῖς ἀδικουμένοις, διδόντα τροφὴν τοῖς πεινῶσιν. Κύριος λύει πεπεδημένους·). WLC marks a Masoretic paseq. Fourth of 9 occurrences of H3068 יְהוָה in ch. 146, inaugurating a fivefold anaphoric series of sentences beginning with יְהוָה across vv. 7c–9a! Pairs עֹשֶׂה מִשְׁפָּט לָעֲשׁוּקִים (‘executing justice for the oppressed,’ H6213 + H4941 + Qal pass. ptc. עָשַׁק H6231; cf. Ps 103:6) and נֹתֵן לֶחֶם לָרְעֵבִים (‘giving bread to the hungry,’ H3899 + H7457) with Hiphil participle מַתִּיר (נָתַר II ‘loose, unbind, set free,’ H5425) + אֲסוּרִים (‘those bound/imprisoned,’ אָסַר H631; cf. Isa 61:1)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-146-P2",
+      "is_poetry": true,
+      "analytical": "YHWH [is] opening [the eyes of the] blind;\nYHWH [is] raising-up those-bowed-down;\nYHWH [is] loving [the] righteous.",
+      "literary": "Yahweh unseals the eyes of the blind;\nYahweh straightens those who are stooped low;\nYahweh holds dear the righteous.",
+      "dynamic": "Yahweh restores sight to the blind;\nYahweh raises up everyone bent low by hardship;\nYahweh cherishes the righteous.",
+      "exegetical_note": "MT 146:8 = EV 146:8; Swete 145:8 (Κύριος ἀνορθοῖ κατερραγμένους· Κύριος σοφοῖ τυφλούς· Κύριος ἀγαπᾷ δικαίους·). WLC marks a Masoretic paseq. Concentrates 3 occurrences of H3068 יְהוָה (5th, 6th, and 7th in ch. 146) in rapid rhythmic tricolon! Qal participle פֹּקֵחַ (פָּקַח ‘open [eyes/ears],’ H6491; cf. Isa 35:5; 42:7) takes direct personal object עִוְרִים (‘the blind,’ H5787 — idiomatic for opening their eyes; notice Swete 145:8 reverses the first two lines and renders פֹּקֵחַ spiritually as σοφοῖ τυφλούς ‘makes the blind wise’!). Second colon יְהוָה זֹקֵף כְּפוּפִים (‘Yahweh raises upright the bowed down,’ H2210 + H3721) echoes Ps 145:14 verbatim, linking Psalm 145 directly to the Final Hallel."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-146-P2",
+      "is_poetry": true,
+      "analytical": "YHWH [is] keeping [guarding] sojourners;\norphan and widow he upholds,\nbut [the] way of [the] wicked he bends-crooked [brings-to-ruin].",
+      "literary": "Yahweh safeguards the sojourners;\nhe relieves the orphan and the widow,\nyet he thwarts the road of the wicked.",
+      "dynamic": "Yahweh protects the foreigners living among us;\nhe sustains the orphan and the widow,\nbut he twists the path of the wicked into ruin.",
+      "exegetical_note": "MT 146:9 = EV 146:9; Swete 145:9 (Κύριος φυλάσσει τοὺς προσηλύτους, ὀρφανὸν καὶ χήραν ἀναλήμψεται, καὶ ὁδὸν ἁμαρτωλῶν ἀφανιεῖ.). WLC marks a Masoretic paseq. Eighth of 9 occurrences of H3068 יְהוָה in ch. 146 (completing the fivefold יְהוָה anaphora of vv. 7c–9a). Invokes Deuteronomy’s classic triad of socially vulnerable dependents (Deut 10:18; 24:17; 27:19): גֵּרִים (‘sojourners/resident aliens,’ H1616; Swete προσηλύτους), יָתוֹם (‘orphan/fatherless,’ H3490), and אַלְמָנָה (‘widow,’ H490). Override erroneous automated OSHB gloss ‘bear witness; testify’ (denom. עוּד Hiphil) on Polel yiqtol יְעוֹדֵד: this is BDB עוּד Polel (‘restore, relieve, uphold,’ H5749; recurring in Ps 147:6; Swete ἀναλήμψεται). Antithetic close Piel יְעַוֵּת (עָוַת ‘make crooked, subvert, thwart,’ H5791) overturns דֶרֶךְ רְשָׁעִים (‘the way of the wicked,’ echoing Ps 1:6)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-146-P2",
+      "is_poetry": true,
+      "analytical": "YHWH will reign forever—\nyour God, Zion, to generation and generation!\nPraise Yah!",
+      "literary": "Yahweh will reign forever—\nyour God, Zion, from age to age!\nPraise Yah!",
+      "dynamic": "Yahweh will reign as King forever—\nyour God, Zion, through every single generation!\nHallelujah!",
+      "exegetical_note": "MT 146:10 = EV 146:10; Swete 145:10 (βασιλεύσει Κύριος εἰς τὸν αἰῶνα, ὁ θεός σου, Σιών, εἰς γενεὰν καὶ γενεάν.). WLC marks a Masoretic paseq. Ninth and final occurrence of H3068 יְהוָה and 2nd of 2 occurrences of H3050 יָהּ (closing imperative הַלְלוּ־יָהּ: ‘Praise Yah!’ in OAV/OLV; ‘Hallelujah!’ in ODV; override OSHB ‘shine’; notice Swete 145:10 transfers closing Ἁλληλουιά to the opening of Swete 146:1). GENUINE 2fs MORPHOLOGY: אֱלֹהַיִךְ (‘your God,’ H430 — override OSHB ‘rulers; judges’) carries a genuine 2fs suffix addressing personified female צִיּוֹן (‘Zion,’ H6726). Echoes the triumphal finale of the Song of the Sea (Exod 15:18 יְהוָה יִמְלֹךְ לְעֹלָם וָעֶד) and Ps 145:13."
+    }
+  ]
+}

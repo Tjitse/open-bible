@@ -1,0 +1,137 @@
+{
+  "book_code": "SNG",
+  "book_name": "Song of Solomon",
+  "chapter": 6,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "SNG-06-P1",
+      "title": "Where the Beloved Has Gone: Reunion in the Garden",
+      "start_verse": 1,
+      "end_verse": 3
+    },
+    {
+      "id": "SNG-06-P2",
+      "title": "Awesome as Bannered Hosts: The Beloved’s Matchless One",
+      "start_verse": 4,
+      "end_verse": 9
+    },
+    {
+      "id": "SNG-06-P3",
+      "title": "Radiant as the Dawn and the Walnut Orchard",
+      "start_verse": 10,
+      "end_verse": 12
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "SNG-06-P1",
+      "is_poetry": true,
+      "analytical": "Where has your [f.s.] beloved gone,\nO fairest among the women?\nWhere has your beloved turned,\nthat we may seek him with you?",
+      "literary": "Where has your beloved gone,\nO fairest of all women?\nWhich way did your beloved turn,\nso we may search for him with you?",
+      "dynamic": "Where did your beloved go,\nmost lovely of all women?\nWhich way did your beloved turn,\nso we may go and search for him with you?",
+      "exegetical_note": "Masoretic paragraph start (1st of 4 in ch. 6: vv. 1, 4, 10, 11). Chapter 6 overview: 12 poetic verses, 114 WLC tokens, zero Masoretic Ketiv/Qere pairs, and zero divine-name tokens; no Qumran witness survives for 6:1–10, while abbreviated scroll 4Q106 (4QCantᵃ, DJD XVI) jumps from 4:7 directly to 6:11 and preserves portions of 6:11–12. Swete LXX versification shift: Swete Sol places MT 6:1 at the end of chapter 5 as Sol.5:17 (Ποῦ ἀπῆλθεν ὁ ἀδελφιδός σου, ἡ καλὴ ἐν γυναιξίν; ποῦ ἀπέβλεψεν ὁ ἀδελφιδός σου; καὶ ζητήσομεν αὐτὸν μετὰ σοῦ), shifting MT 6:2–12 to Swete Sol.6:1–11 (and MT 7:1a to Sol.6:12). Speaker: the Daughters of Jerusalem—now won over by the Bride’s portrait in 5:10–16—addressing her in 2fs (דּוֹדֵךְ twice, הַיָּפָה בַּנָּשִׁים, עִמָּךְ) and offering 1cp solidarity (וּנְבַקְשֶׁנּוּ, Piel בָּקַשׁ H1245, ‘that we may seek him’). Interrogative אָנָה (‘where? whither?’, H575) pairs Qal הָלַךְ (‘gone,’ H1980) with פָּנָה (‘turned,’ H6437)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "SNG-06-P1",
+      "is_poetry": true,
+      "analytical": "My beloved has gone-down to his garden,\nto [the] garden-beds of the balsam [spice],\nto pasture [browse] in the gardens\nand to gather lilies.",
+      "literary": "My beloved went down into his garden,\nto the terraced beds of balsam,\nto pasture among the gardens\nand to pluck lilies.",
+      "dynamic": "My beloved has gone down into his garden,\namong the fragrant beds of spice,\nto graze his flock across the gardens\nand to gather fresh lilies.",
+      "exegetical_note": "Speaker: the Woman (1cs דּוֹדִי), answering with serene confidence—the anxiety of 5:2–8 has dissolved because she herself is his garden (4:12–5:1), and his cheeks were just likened to spice beds (5:13). Qal יָרַד (‘has gone down,’ H3381) leads to לַעֲרוּגוֹת הַבֹּשֶׂם (‘to the terraced beds of spice/balsam,’ עֲרוּגָה H6170 + H1314) and two purpose infinitives: לִרְעוֹת (רָעָה H7462, ‘to pasture/browse’) and וְלִלְקֹט (לָקַט H3950, ‘and to gather’) שׁוֹשַׁנִּים (‘lilies,’ H7799). Swete LXX aligns this verse at Sol.6:1 (Ἀδελφός μου κατέβη εἰς κῆπον αὐτοῦ εἰς φιάλας τοῦ ἀρώματος, ποιμαίνειν ἐν κήποις καὶ συλλέγειν κρίνα, using Ἀδελφός μου ‘my brother’ instead of its usual ἀδελφιδός μου)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "SNG-06-P1",
+      "is_poetry": true,
+      "analytical": "I [belong] to my beloved, and my beloved [belongs] to me,\nthe one pasturing [browsing] among the lilies.",
+      "literary": "I belong to my beloved, and my beloved to me,\nthe one pasturing among the lilies.",
+      "dynamic": "I belong to my beloved, and my beloved belongs to me;\nhe tends his flock right where the lilies bloom.",
+      "exegetical_note": "Speaker: the Woman repeating her covenantal refrain of mutual belonging from 2:16 in striking inverted order—putting her own devotion first (אֲנִי לְדוֹדִי וְדוֹדִי לִי, ‘I am my beloved’s, and my beloved is mine’; cf. the third variation at 7:11). The articular Qal participle הָרֹעֶה (רָעָה H7462) governs בַּשׁוֹשַׁנִּים (‘among the lilies,’ H7799, written in Leningrad Codex without the expected dagesh in shin after the definite article). Swete LXX aligns this verse at Sol.6:2 (ἐγὼ τῷ ἀδελφιδῷ μου καὶ ἀδελφιδός μου ἐμοί, ὁ ποιμαίνων ἐν τοῖς κρίνοις). Followed by Masoretic closed paragraph mark (samekh)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "SNG-06-P2",
+      "is_poetry": true,
+      "analytical": "Fair [are] you [f.s.], my darling, like Tirzah,\nlovely like Jerusalem,\nawesome [formidable] as the bannered-hosts!",
+      "literary": "Fair are you, my darling, like Tirzah,\ncomely as Jerusalem,\nawesome as bannered hosts!",
+      "dynamic": "You are as stunning as Tirzah, my darling,\nas lovely as Jerusalem itself,\nas breathtaking as an army advancing beneath its banners!",
+      "exegetical_note": "Masoretic paragraph start (2nd of 4 in ch. 6). Speaker shift to the Male Beloved (2fs pronoun אַתְּ, רַעְיָתִי ‘my darling’ H7474), launching his second sustained tribute to the Bride (vv. 4–9). Pairing תִּרְצָה (‘Tirzah,’ H8656—early royal capital of the northern kingdom of Israel before Samaria, 1 Kgs 14:17; 16:23, whose name evokes רָצָה ‘delight, pleasure’) with southern capital יְרוּשָׁלִָם (‘Jerusalem,’ H3389) honors her beauty with the dual splendor of the whole land; Swete LXX (aligned at Sol.6:3) translates Tirzah as a common noun: Καλὴ εἶ πλησίον μου, ὡς εὐδοκία, ὡραία ὡς Ἰερουσαλήμ (‘Fair are you, my companion, as delight/good pleasure, lovely as Jerusalem’). Line 3 introduces the striking refrain אֲיֻמָּה כַּנִּדְגָּלוֹת (repeated verbatim at v. 10): feminine adjective אָיֹם (H366, ‘awesome, formidable, awe-inspiring’) + Niphal feminine plural participle נִדְגָּלוֹת (דָּגַל H1713, occurring only here and v. 10: ‘bannered hosts / armies arrayed with standards,’ cf. דֶּגֶל ‘banner’ in 2:4 and Swete θάμβος ὡς τεταγμέναι, ‘an awe like marshaled ranks’; some philologists alternatively relate it to celestial sights/constellations, noting the dawn/moon/sun triad in v. 10)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "SNG-06-P2",
+      "is_poetry": true,
+      "analytical": "Turn-away [f.s.] your eyes from opposite me,\nfor they have overwhelmed me!\nYour hair [is] like a flock of the goats\nthat stream-down from Gilead.",
+      "literary": "Avert your eyes from facing me,\nfor they overpower me!\nYour hair ripples like a flock of goats\ncascading down from Gilead.",
+      "dynamic": "Turn your eyes away from mine,\nfor your gaze completely overwhelms me!\nYour dark hair cascades like a flock of goats\nflowing down the slopes of Gilead.",
+      "exegetical_note": "Speaker: the Male Beloved (2fs Hiphil imperative הָסֵבִּי, סָבַב H5437, ‘turn away,’ and 2fs suffixes עֵינַיִךְ, שַׂעְרֵךְ). Line 2 pairs masculine-plural pronoun שֶׁהֵם (referring to grammatically feminine dual עֵינַיִךְ) with Hiphil qatal הִרְהִיבֻנִי (רָהַב H7292, ‘overwhelm, overpower, throw into commotion’; Swete LXX aligned at Sol.6:4 translates ἀνεπτέρωσάν με, ‘they have set me fluttering / given me wings’). Lines 3–4 reprise 4:1b almost verbatim—omitting הַר (‘Mount’) before הַגִּלְעָד (‘Gilead,’ H1568) and repeating the rare verb גָּלַשׁ (H1570, ‘stream down’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "SNG-06-P2",
+      "is_poetry": true,
+      "analytical": "Your [f.s.] teeth [are] like a flock of the ewes\nthat have come-up from the washing,\nall of which [are] bearing-twins,\nand a bereaved-one [is] not among them.",
+      "literary": "Your teeth stand like a flock of ewes\nemerging from the washing;\nall of them bear twins,\nand not a single one is bereaved.",
+      "dynamic": "Your white teeth gleam like a flock of ewes\ncoming up clean from the washing pool;\neach one is perfectly matched like twins,\nwith not a single gap among them.",
+      "exegetical_note": "Speaker: the Male Beloved reprising 4:2 nearly verbatim, substituting הָרְחֵלִים (‘the ewes,’ רָחֵל H7353) for הַקְּצוּבוֹת (‘the shorn ones’) in 4:2. As in 4:2, Late Hebrew 3mp suffixes (שֶׁכֻּלָּם, בָּהֶם) refer back to feminine ewes, paired with Hiphil feminine participle מַתְאִימוֹת (‘bearing twins / evenly paired,’ תָּאַם H8382) and שַׁכֻּלָה (‘bereaved/missing young,’ H7909). Swete LXX aligns this verse at Sol.6:5, harmonizing back to 4:2 with τῶν κεκαρμένων (‘of the shorn ones’) and appending the scarlet-lips couplet of 4:3a (ὡς σπαρτίον τὸ κόκκινον χείλη σου, καὶ ἡ λαλιά σου ὡραία)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "SNG-06-P2",
+      "is_poetry": true,
+      "analytical": "Like a slice of the pomegranate [is] your [f.s.] temple [cheek]\nfrom behind your veil.",
+      "literary": "Like a cleft pomegranate glows your cheek\nbehind your veil.",
+      "dynamic": "Your cheek glows like a split pomegranate\nglimpsed behind your veil.",
+      "exegetical_note": "Speaker: the Male Beloved repeating 4:3b verbatim (5 Hebrew tokens: כְּפֶלַח הָרִמּוֹן רַקָּתֵךְ מִבַּעַד לְצַמָּתֵךְ, with פֶּלַח H6400 ‘slice,’ רַקָּה H7541 ‘temple/cheek,’ and צַמָּה H6777 ‘veil’). Swete LXX aligns this verse at Sol.6:6 (ὡς λέπυρον ῥόας μῆλόν σου ἐκτὸς τῆς σιωπήσεώς σου, again rendering צַמָּתֵךְ as ‘your silence’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "SNG-06-P2",
+      "is_poetry": true,
+      "analytical": "Sixty [are] they—queens,\nand eighty concubines,\nand young-women without number.",
+      "literary": "Sixty in number are the queens,\nand eighty the concubines,\nand maidens beyond counting.",
+      "dynamic": "Though there are sixty royal queens,\neighty concubines,\nand countless young women in the court,",
+      "exegetical_note": "Speaker: the Male Beloved introducing a royal harem foil to exalt his one beloved in v. 9. Masculine-plural pronoun הֵמָּה refers to feminine מְּלָכוֹת (‘queens,’ מַלְכָּה H4436, carrying a conjunctive dagesh in mem), followed by פִּילַגְשִׁים (‘concubines,’ פִּילֶגֶשׁ H6370) and עֲלָמוֹת (‘young women of marriageable age,’ עַלְמָה H5959, cf. 1:3) with אֵין מִסְפָּר (‘without number,’ H369 + H4557). The ascending numbers sixty, eighty, and innumerable evoke regal abundance (reminiscent of Solomon’s court, 1 Kgs 11:3) only to be eclipsed by the singular ‘one’ (אַחַת) of v. 9. Swete LXX aligns this verse at Sol.6:7 (ἑξήκοντά εἰσιν βασίλισσαι, καὶ ὀγδοήκοντα παλλακαί, καὶ νεάνιδες ὧν οὐκ ἔστιν ἀριθμός)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "SNG-06-P2",
+      "is_poetry": true,
+      "analytical": "One [f.s.] [is] she, my dove, my flawless-one [complete-one];\none [is] she to her mother, pure [choice] [is] she to her-who-bore-her.\nDaughters saw her and called-her-blessed;\nqueens and concubines, and they praised her.",
+      "literary": "One alone is my dove, my flawless one,\nher mother’s only one, pure delight to her who bore her.\nDaughters saw her and pronounced her blessed;\nqueens and concubines gave her praise.",
+      "dynamic": "she stands alone—my dove, my flawless one,\nher mother’s treasured one, the radiant favorite of the woman who bore her.\nWhen the young women see her, they pronounce her blessed;\neven the queens and concubines burst into praise of her!",
+      "exegetical_note": "Speaker: the Male Beloved celebrating exclusive, undivided devotion against the crowded court of v. 8. Feminine numeral אַחַת (‘one, unique, matchless,’ אֶחָד H259, twice) crowns the twin endearments יוֹנָתִי תַמָּתִי (‘my dove, my flawless one,’ echoing 5:2). Adjective בָּרָה (בַּר II H1249, ‘pure, clear, radiant, choice’; echoed in v. 10 and rendered ἐκλεκτή ‘chosen/favorite’ in Swete LXX, aligned at Sol.6:8) describes her as the darling of לְיוֹלַדְתָּהּ (Qal feminine participle of יָלַד H3205, ‘her who bore her’). Lines 3–4 pair two Piel wayyiqtols—וַיְאַשְּׁרוּהָ (אָשַׁר H833, ‘called her blessed/happy’; Swete future μακαριοῦσιν αὐτήν) and וַיְהַלְלוּהָ (הָלַל H1984, ‘praised her’; Swete αἰνέσουσιν αὐτήν)—both showing Late Hebrew masculine-plural prefixes with feminine subjects (בָנוֹת and מְלָכוֹת וּפִילַגְשִׁים). Followed by Masoretic closed paragraph mark (samekh)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "SNG-06-P3",
+      "is_poetry": true,
+      "analytical": "Who [is] this [f.s.] looking-down [appearing] like dawn,\nfair as the moon,\npure [radiant] as the sun,\nawesome [formidable] as the bannered-hosts?",
+      "literary": "Who is this peering forth like the dawn,\nlovely as the moon,\npure as the sun,\nawesome as bannered hosts?",
+      "dynamic": "Who is this appearing like the breaking dawn,\nas lovely as the full moon,\nas bright and pure as the blazing sun,\nas breathtaking as an army advancing beneath its banners?",
+      "exegetical_note": "Masoretic paragraph start (3rd of 4 in ch. 6). Speaker: the Chorus—or the admiring queens and concubines of v. 9, or the Beloved himself—exclaiming with the Song’s second dramatic מִי־זֹאת question (cf. 3:6; 8:5). Niphal feminine participle הַנִּשְׁקָפָה (שָׁקַף H8259, ‘looking down, peering out, appearing from on high’; Swete LXX aligned at Sol.6:9 renders ἡ ἐκκύπτουσα ὡσεὶ ὄρθρος) compares her to שָׁחַר (‘dawn,’ H7837) and two rare poetic celestial nouns occurring together elsewhere only in Isa 24:23 and 30:26: הַלְּבָנָה (‘the white one = moon,’ H3842) and הַחַמָּה (‘the hot/blazing one = sun,’ H2535), framed by בָּרָה (‘pure, radiant,’ echoing v. 9) and the refrain אֲיֻמָּה כַּנִּדְגָּלוֹת (verbatim from v. 4). Followed by Masoretic closed paragraph mark (samekh); no Qumran fragments survive for 6:1–10."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "SNG-06-P3",
+      "is_poetry": true,
+      "analytical": "To [the] garden of walnut [nuts] I went-down,\nto look upon [the] green-shoots of the valley [wadi],\nto see whether the vine had budded,\n[whether] the pomegranates had blossomed.",
+      "literary": "Down to the walnut garden I walked,\nto view the valley’s fresh shoots,\nto see if the vine had budded,\nif the pomegranates had bloomed.",
+      "dynamic": "I walked down into the walnut orchard\nto see the fresh green shoots sprouting in the valley,\nto check whether the grapevines had begun to bud\nand whether the pomegranate trees were in bloom.",
+      "exegetical_note": "Masoretic paragraph start (4th of 4 in ch. 6). Abbreviated Qumran scroll 4Q106 (4QCantᵃ, DJD XVI) resumes directly here after skipping 4:8–6:10, preserving portions of 6:11–12 and 7:1–7. Speaker: 1cs יָרַדְתִּי (‘I went down,’ יָרַד H3381) is morphologically gender-neutral—interpreted by many as the Woman visiting the spring orchard (anticipating her vineyard invitation in 7:13 and the Shulammite’s sudden appearance in 7:1) and by others as the Male Beloved echoing 6:2 (‘went down to his garden’). אֱגוֹז (‘walnut/nut,’ H93; Swete LXX aligned at Sol.6:10 renders Εἰς κῆπον καρύας) is an Old Testament hapax legomenon, paired with rare אִבֵּי הַנָּחַל (‘green shoots/freshness of the valley/wadi,’ אֵב H3, only here and Job 8:12, + נַחַל H5158). Line 3 uses interrogative הֲ־ on פָּרְחָה (‘had budded,’ פָּרַח H6524), followed asyndetically by Hiphil הֵנֵצוּ (‘had blossomed,’ נוּץ H5132). Notably, Swete Sol.6:10 appends an extra closing clause borrowed from 7:13: ἐκεῖ δώσω τοὺς μαστούς μου σοί (‘there I will give my breasts to you’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "SNG-06-P3",
+      "is_poetry": true,
+      "analytical": "I did not know [Before I was aware],\nmy soul [desire] set me [among the] chariots of my noble people [or: Ammi-nadib].",
+      "literary": "Before I realized it,\nmy desire placed me with the chariots of my noble people.",
+      "dynamic": "Before I even realized what was happening,\nmy longing swept me away among the royal chariots of my noble people.",
+      "exegetical_note": "One of the most famously elliptical syntactic cruces in the Hebrew Bible (preserved in 4Q106). Opening asyndetic לֹא יָדַעְתִּי (literally ‘I did not know’) functions idiomatically as ‘before I was aware / suddenly’ (cf. Prov 23:35), followed by נַפְשִׁי שָׂמַתְנִי (‘my soul/desire placed me,’ נֶפֶשׁ H5315 + שׂוּם H7760) and מַרְכְּבוֹת עַמִּי־נָדִיב (‘chariots of ...’). WLC marks an explicit exegetical division on עַמִּי־נָדִיב, generating two classic interpretations: (1) reading two words—either ‘chariots of my noble people’ (עַם H5971 + 1cs + נָדִיב H5081, ‘noble/prince’) or ‘chariots of a prince’ (parsing final ־ִי as archaic poetic linking vowel ḥîreq compaginis, or vocalizing עִמִּי ‘with a prince’); or (2) reading a single compound personal name, ‘chariots of Ammi-nadib’ (so Swete LXX aligned at Sol.6:11: οὐκ ἔγνω ἡ ψυχή μου· ἔθετό με ἅρματα Ἀμειναδάβ). Either way, the verse conveys a sudden, exhilarating rush of desire—sweeping the speaker as if onto speeding royal chariots—that immediately sparks the bystanders’ call to the Shulammite in 7:1. Note that Swete Sol.6:12 holds MT 7:1a, not MT 6:12."
+    }
+  ]
+}

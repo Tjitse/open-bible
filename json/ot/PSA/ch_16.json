@@ -1,0 +1,122 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 16,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-16-P1",
+      "title": "Yahweh Alone My Good, My Portion, and My Pleasant Inheritance",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "PSA-16-P2",
+      "title": "Unshakable Confidence and the Path of Life Beyond Sheol",
+      "start_verse": 7,
+      "end_verse": 11
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-16-P1",
+      "is_poetry": true,
+      "analytical": "A Miktam of David.\nKeep me, God,\nfor I have taken-refuge in you.",
+      "literary": "A Miktam of David.\nGuard me, God,\nsince in you my refuge lies.",
+      "dynamic": "A Miktam of David.\nProtect me, O God,\nfor I have taken refuge in you.",
+      "exegetical_note": "Masoretic paragraph start; inline-heading poetic verse (MT 16:1–11 = EV 16:1–11 1:1, with English versions placing the opening rubric above v. 1; Swete 15:1–11). Psalm 16 contains 4 occurrences of יְהוָה (vv. 2, 5, 7, 8), 1 occurrence of שְׁאוֹל (v. 10), and the renowned resurrection passage quoted in Acts 2:25–28, 31 and 13:35 (vv. 8–11). Technical term מִכְתָּם (‘Miktam,’ H4387) occurs only 6 times in the OT—exclusively in Davidic Psalm headings (Ps 16; 56–60); its exact meaning is uncertain (Swete renders Στηλογραφία, ‘pillar-inscription,’ linking to מִכְתָּב ‘writing,’ while others compare Akkadian katāmu ‘cover/atone’). Imperative שָׁמְרֵנִי (BDB שָׁמַר I, ‘keep, guard,’ H8104) appeals to אֵל (BDB אֵל II, H410; Swete Κύριε); final בָךְ carries the pausal 2ms suffix addressing God."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-16-P1",
+      "is_poetry": true,
+      "analytical": "I [lit. you, f.sg.] said to YHWH, “My Lord [are] you;\nmy good [is] not beyond [apart-from] you.”",
+      "literary": "I say to Yahweh, “My Lord you are;\nno good is mine beyond you.”",
+      "dynamic": "I say to Yahweh, “You are my Lord;\nevery good thing I have comes from you alone.”",
+      "exegetical_note": "Swete 15:2. Notable grammatical and textual crux on three counts: (1) WLC points opening אָמַרְתְּ as 2fs qatal (‘you [O my soul] have said’), though many scholars recognize a defective 1cs spelling of אָמַרְתִּי (‘I said,’ cf. 1 Kgs 8:48; Job 42:2; Ps 140:13), matching Swete εἶπα and Peshitta; (2) adjacent לַיהוָה אֲדֹנָי is not the compound title H3069 but two distinct syntactic elements—indirect object לַיהוָה (H3068) followed by predicate אֲדֹנָי (H136, ‘my Lord’) inside direct speech; (3) compressed colon 2, טוֹבָתִי בַּל־עָלֶיךָ (BDB טוֹבָה, H2896 + poetic negator בַּל H1077 + עַל ‘above, beyond, apart from,’ cf. Exod 20:3), expresses exclusive devotion (‘my well-being is nothing apart from / beyond you’; primary tiers). Crucially, Swete LXX 15:2 (Codex Vaticanus) omits colon 2 entirely, reading simply εἶπα τῷ κυρίῳ Κύριός μου εἶ σύ (later Greek witnesses supply ὅτι τῶν ἀγαθῶν μου οὐ χρείαν ἔχεις, ‘for you have no need of my good things’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-16-P1",
+      "is_poetry": true,
+      "analytical": "As-for [the] holy-ones who [are] in the land—they,\nand [the] noble-ones—all my delight [is] in them.",
+      "literary": "To the holy ones dwelling in the land—\nthe noble ones—belongs all my delight.",
+      "dynamic": "As for the faithful, holy people in the land—\nthey are the noble ones who bring me such delight.",
+      "exegetical_note": "Swete 15:3. Syntactically compressed verse contrasting covenant fellowship (v. 3) with idolaters (v. 4). Preposition לְ of reference introduces קְדוֹשִׁים אֲשֶׁר־בָּאָרֶץ (‘the holy ones who are in the land,’ H6918 + H776) and construct-before-clause וְאַדִּירֵי (‘and the noble/majestic ones,’ H117), declaring כָּל־חֶפְצִי־בָם (‘all my delight is in them,’ H2656). Swete 15:3 reads the participle verbally as God’s action (τοῖς ἁγίοις τοῖς ἐν τῇ γῇ αὐτοῦ ἐθαυμάστωσεν πάντα τὰ θελήματα αὐτοῦ ἐν αὐτοῖς, ‘for the saints in his land he magnified all his desires in them’); some modern interpreters alternatively link vv. 3–4 as a renunciation of pagan ‘deities of the underworld,’ though the contrast with ‘another [god]’ in v. 4 supports covenantal fellowship with Yahweh’s faithful in Israel."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-16-P1",
+      "is_poetry": true,
+      "analytical": "May their sorrows multiply—[those who] acquire [or: hasten-after] another;\nI will not pour-out their drink-offerings of blood,\nand I will not take-up their names upon my lips.",
+      "literary": "Sorrows multiply for all who chase after another god;\ntheir blood libations I will never pour,\nnor let their names touch my lips.",
+      "dynamic": "Those who chase after other gods will only multiply their sorrows;\nI will never pour out their blood offerings,\nnor even speak the names of their gods with my lips.",
+      "exegetical_note": "Swete 15:4. Sharp renunciation of idolatry. Rare feminine plural עַצְּבוֹתָם (עַצֶּבֶת, H6094, ‘sorrows, pains,’ 5× OT, 2× Psalms) carries an audible wordplay on עֲצַבִּים (‘idols,’ H6091). Verb מָהָרוּ before אַחֵר (BDB אַחֵר I, ‘another [god],’ H312) may derive either from BDB מָהַר III (‘acquire by paying a bride-price / barter for,’ H4116, cf. Exod 22:15) or from BDB מָהַר I (‘hasten after,’ matching Swete ἐτάχυναν). Hiphil אַסִּיךְ (BDB נָסַךְ I, ‘pour out libations,’ H5258) with נִסְכֵּיהֶם מִדָּם (‘their drink offerings of blood’) rejects illicit pagan blood rituals (Swete oddly reads συναγάγω τὰς συναγωγὰς αὐτῶν, ‘assemble their assemblies’). Closing refusal וּבַל־אֶשָּׂא אֶת־שְׁמוֹתָם עַל־שְׂפָתָי echoes the Torah prohibition in Exod 23:13."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-16-P1",
+      "is_poetry": true,
+      "analytical": "YHWH [is the] allotted-share of my portion and my cup;\nyou [are] upholding my lot.",
+      "literary": "Yahweh is my allotted share and my cup;\nit is you who guard my lot.",
+      "dynamic": "Yahweh, you alone are my portion and my cup of blessing;\nyou hold my future securely in your hands.",
+      "exegetical_note": "Swete 15:5. Draws on the Levitical sanctuary heritage (Num 18:20; Deut 10:9, where Yahweh himself is the tribe’s inheritance rather than a parcel of land). Combines מְנָת (מָנָה, ‘allotted share,’ H4490, 14× OT, sole Psalms occurrence), חֶלְקִי (BDB חֵלֶק I, ‘my portion,’ H2506, 6× Psalms), and כוֹסִי (BDB כּוֹס I, ‘my cup’ of blessing and destiny, H3563, contrasting the wicked’s cup of wrath in 11:6). Unusual form תּוֹמִיךְ (תָּמַךְ, H8551, ‘uphold, grasp firmly’; Swete ὁ ἀποκαθιστῶν, ‘the one restoring’) guards גּוֹרָלִי (‘my allotted lot,’ H1486)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-16-P1",
+      "is_poetry": true,
+      "analytical": "Measuring-lines have fallen for me in the pleasant-places;\nindeed, a heritage is beautiful to [for] me.",
+      "literary": "Measuring cords have fallen on pleasant ground for me;\nyes, lovely is my heritage.",
+      "dynamic": "My surveyed share has landed in a delightful place;\nwhat a stunning heritage belongs to me!",
+      "exegetical_note": "Swete 15:6. Continues land-allotment imagery from v. 5: חֲבָלִים derives from BDB חֶבֶל I (‘measuring cords, boundary lines,’ H2256; Swete σχοινία) falling בַּנְּעִמִים (BDB נָעִים I, ‘pleasant, delightful places,’ H5273, 13× OT, 6× Psalms; echoed in v. 11). Colon 2 employs emphatic אַף (BDB אַף II, H637), archaic feminine ending נַחֲלָת (‘inheritance / my heritage,’ H5159; Swete ἡ κληρονομία μου), and the Hebrew OT hapax legomenon שָׁפְרָה (שָׁפַר, H8231, ‘be fair, beautiful, pleasing,’ cognate with Biblical Aramaic שְׁפַר in Dan 3:32; 4:24; 6:2)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-16-P2",
+      "is_poetry": true,
+      "analytical": "I will bless YHWH who has counseled me;\nindeed, [in the] nights my kidneys instruct [discipline] me.",
+      "literary": "I bless Yahweh, who counsels me;\nthrough the nights as well, my deepest core disciplines me.",
+      "dynamic": "I will bless Yahweh, who guides me with wise counsel;\neven through the night my deepest conscience instructs me.",
+      "exegetical_note": "Swete 15:7. Pivots from gratitude for Yahweh’s heritage (vv. 5–6) to nocturnal communion and unshakable hope (vv. 7–11). Piel אֲבָרֵךְ (‘I will bless,’ H1288) praises Yahweh who gives counsel (יְעָצָנִי, יָעַץ H3289; Swete τὸν συνετίσαντά με). In colon 2, adverbial plural לֵילוֹת (‘at night / through the nights,’ H3915) accompanies Piel יִסְּרוּנִי (יָסַר, H3256, ‘instruct, discipline’) with כִלְיוֹתָי (‘my kidneys,’ כִּלְיָה H3629; Swete οἱ νεφροί μου)—in Hebrew anthropology the deepest visceral seat of conscience, reflection, and moral longing (cf. Ps 7:10; 26:2; Jer 17:10)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-16-P2",
+      "is_poetry": true,
+      "analytical": "I have set YHWH before me continually;\nbecause [he is] at my right-hand, I will not be shaken.",
+      "literary": "Continually before me I keep Yahweh;\nwith him at my right hand, I will remain unshaken.",
+      "dynamic": "I keep Yahweh steadily in front of me;\nsince he stands right beside me, nothing can shake me.",
+      "exegetical_note": "Swete 15:8. Opens the celebrated four-verse confession (vv. 8–11) quoted by Peter at Pentecost in Acts 2:25–28. Piel qatal שִׁוִּיתִי derives from BDB שָׁוָה II (‘set, place,’ H7737; distinct from שָׁוָה I ‘be even, smooth’), consciously keeping Yahweh לְנֶגְדִּי תָמִיד (‘before my face continually,’ H8548); Swete 15:8 renders προορώμην (‘I foresaw / kept seeing before me’), quoted verbatim in Acts 2:25 (Προορώμην τὸν Κύριον ἐνώπιόν μου διὰ παντός, ὅτι ἐκ δεξιῶν μού ἐστιν, ἵνα μὴ σαλευθῶ). Standing מִימִינִי (BDB יָמִין I, ‘at my right hand,’ H3225) evokes the station of a defending champion or legal advocate (cf. Ps 109:31; 110:5; 121:5), grounding true stability (בַּל־אֶמּוֹט) in Yahweh’s presence."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-16-P2",
+      "is_poetry": true,
+      "analytical": "Therefore my heart is glad and my glory exults;\nindeed, my flesh will dwell in security.",
+      "literary": "So my heart rejoices, and my glory exults;\neven my flesh abides in safety.",
+      "dynamic": "Therefore my heart is filled with joy and my whole being exults;\neven my body rests in complete security.",
+      "exegetical_note": "Swete 15:9. Consequential לָכֵן (‘Therefore,’ followed by a Masoretic paseq in WLC) celebrates holistic joy encompassing the entire person: לִבִּי (‘my heart’), כְּבוֹדִי (BDB כָּבוֹד II, ‘my glory,’ H3519—a poetic synonym for the inner self or personal honor, cf. Ps 7:6; 30:13; 57:9; 108:2; some compare vocalization כְּבֵדִי ‘my liver/vital core’), and בְּשָׂרִי (‘my flesh, body,’ H1320) resting לָבֶטַח (BDB בֶּטַח I, ‘in security, safety,’ H983). Swete 15:9 paraphrases כְּבוֹדִי as ἡ γλῶσσά μου (‘my tongue’) and לָבֶטַח as ἐπ᾽ ἐλπίδι (‘in hope’), wording quoted verbatim by Peter in Acts 2:26 (Διὰ τοῦτο ηὐφράνθη μου ἡ καρδία καὶ ἠγαλλιάσατο ἡ γλῶσσά μου, ἔτι δὲ καὶ ἡ σάρξ μου κατασκηνώσει ἐπʼ ἐλπίδι)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-16-P2",
+      "is_poetry": true,
+      "analytical": "For you will not abandon my soul to Sheol;\nyou will not give [allow] your faithful-one to see [the] Pit.",
+      "literary": "For you will not leave my soul to Sheol,\nnor allow your faithful one to face the Pit.",
+      "dynamic": "For you will never surrender my life to Sheol;\nyou will not let your devoted one endure the Pit.",
+      "exegetical_note": "Swete 15:10. Climactic theological promise (with WLC paseq after כִּי), containing the third of 16 occurrences of שְׁאוֹל (‘Sheol,’ H7585; Swete εἰς ᾅδην; transliterated Sheol across all tiers) in Psalms. Verb תַעֲזֹב derives from BDB עָזַב I (‘abandon, forsake,’ H5800). On חֲסִידְךָ (‘your faithful/devoted one,’ H2623), WLC/Codex L preserves the unambiguous singular consonantal form (noting a minor vocalization divergence from BHS, where BHS prints plural Ketiv חסידיך vs. singular Qere חֲסִידֶךָ), aligning directly with Swete 15:10 τὸν ὅσιόν σου. In colon 2, Hebrew שַׁחַת (‘the Pit,’ H7845, 23× OT, 9× Psalms, cognate with שׁוּחַ ‘sink down’) stands in exact poetic parallelism with Sheol as the underworld realm of death; Swete 15:10 derives it instead from root שָׁחַת (‘corrupt, ruin’) and renders διαφθοράν (‘decay, corruption’). Both Peter in Acts 2:27, 31 (οὐκ ἐγκαταλείψεις τὴν ψυχήν μου εἰς Ἅιδην, οὐδὲ δώσεις τὸν Ὅσιόν σου ἰδεῖν διαφθοράν) and Paul in Acts 13:35 (Οὐ δώσεις τὸν Ὅσιόν σου ἰδεῖν διαφθοράν) cite this Greek text to proclaim that David’s ultimate hope found bodily fulfillment in the resurrection of the Messiah."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-16-P2",
+      "is_poetry": true,
+      "analytical": "You will make-known to me [the] path of life;\nfullness of joys [is] with your face [presence];\ndelights [are] in your right-hand forever.",
+      "literary": "You reveal to me the pathway of life;\nbefore your face is abundant gladness;\nin your right hand are delights without end.",
+      "dynamic": "You show me the road that leads to life;\nbefore you waits overflowing joy,\nand endless delights fill your right hand.",
+      "exegetical_note": "Swete 15:11. Closes Psalm 16 in radiant covenant beatitude. Hiphil תּוֹדִיעֵנִי (‘you make known to me,’ יָדַע H3045; Swete aorist ἐγνώρισάς μοι) leads along אֹרַח חַיִּים (‘the path of life,’ H734 + H2416, contrasting the path to Sheol in v. 10). Rare noun שֹׂבַע (‘satiety, fullness, abundance,’ H7648, 8× OT, 2× Psalms) governs intensive plural שְׂמָחוֹת (‘joys,’ H8057) אֶת־פָּנֶיךָ (‘with your face / in your presence,’ BDB אֵת II, H854). Colon 3 weaves a closing inclusio with both v. 6 (נְעִמוֹת, BDB נָעִים I, ‘delights, pleasures,’ H5273) and v. 8 (בִּימִינְךָ, BDB יָמִין I, ‘in your right hand,’ H3225) reaching into נֶצַח (BDB נֵצַח I, ‘forever,’ H5331). Peter quotes cola 1–2 via Swete 15:11 to conclude his Pentecost citation in Acts 2:28 (Ἐγνώρισάς μοι ὁδοὺς ζωῆς, πληρώσεις με εὐφροσύνης μετὰ τοῦ προσώπου σου)."
+    }
+  ]
+}

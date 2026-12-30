@@ -1,0 +1,302 @@
+{
+  "book_code": "DEU",
+  "book_name": "Deuteronomy",
+  "chapter": 33,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DEU-33-P1",
+      "title": "Superscription and Sinai Theophany: Yahweh King in Jeshurun",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "DEU-33-P2",
+      "title": "Blessings on Reuben, Judah, Levi, and Benjamin",
+      "start_verse": 6,
+      "end_verse": 12
+    },
+    {
+      "id": "DEU-33-P3",
+      "title": "Blessing on Joseph (Ephraim and Manasseh)",
+      "start_verse": 13,
+      "end_verse": 17
+    },
+    {
+      "id": "DEU-33-P4",
+      "title": "Blessings on Zebulun, Issachar, Gad, Dan, Naphtali, and Asher",
+      "start_verse": 18,
+      "end_verse": 25
+    },
+    {
+      "id": "DEU-33-P5",
+      "title": "Closing Hymn of Praise: The Eternal God and Israel’s Deliverance",
+      "start_verse": 26,
+      "end_verse": 29
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DEU-33-P1",
+      "is_poetry": false,
+      "analytical": "Now this [is] the blessing with which Moses, [the] man of God, blessed [the] sons of Israel before his death.",
+      "literary": "This is the blessing spoken when Moses, the man of God, blessed the sons of Israel before his death.",
+      "dynamic": "Here is the blessing Moses, the man of God, spoke to bless the Israelites before he died.",
+      "exegetical_note": "WLC paragraph start opening the prose superscription (strictly prose) of the Blessing of Moses (vv. 2–29, traditionally VeZot HaBerakhah), the Pentateuch’s counterpart to Jacob’s poetic testament in Genesis 49. CANONICAL TITLE MILESTONE: Introduces the prophetic honorific אִישׁ הָאֱלֹהִים (‘man of God,’ H376 + H430, overriding automated OSHB gloss ‘rulers; judges; divine ones; angels’ on הָאֱלֹהִים; Swete LXX ἄνθρωπος τοῦ θεοῦ) into Scripture for the very first time—subsequently attached to Moses in Josh 14:6 and the superscription of Ps 90:1, and later borne by Samuel, Elijah, Elisha, and David. CHAPTER AUDIT & VERIFIED QUMRAN / MASADA BOUNDS FOR DEUTERONOMY 33: 29 verses (v. 1 strictly prose + 28 poetic verses vv. 2–29 with exact OAV = OLV = ODV cola parity), 337 WLC tokens, strictly 8× H3068 (יְהוָה: vv. 2, 7, 11, 12, 13, 21, 23, 29), 2× H430 (אֱלֹהִים ‘God’: vv. 1, 27), 1× H410 (אֵל ‘God’: v. 26), 2 Masoretic Ketiv/Qere pairs (vv. 2, 9), 9 WLC paragraph starts (vv. 1, 7, 8, 12, 13, 18, 20, 22, 24), and 29/29 Swete LXX 1:1 aligned. Verified Judaean Desert bounds in ch. 33: 4QDeutˡ (4Q39, DJD XIV, c. 50 BCE: strictly 33:1–2), 4QDeutᶜ (4Q30, DJD XIV: strictly 33:3), 4QDeutʰ (4Q35, DJD XIV: strictly 33:8–22), parabiblical Qumran anthology 4Q175 (Testimonia, DJD V, lines 14–20 quoting 33:8–11), and MasDeut (Mas1c, Masada II, pre-70 CE: strictly 33:17–24); zero biblical Qumran or Masada manuscripts survive across 33:4–7 or 33:25–29. Uses locked בָּרַךְ (H1288) and cognate הַבְּרָכָה (H1293). Extant here in 4Q39."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DEU-33-P1",
+      "is_poetry": true,
+      "analytical": "And he said:\n“YHWH from Sinai came,\nand dawned from Seir upon them;\nhe shone-forth from Mount Paran,\nand came from ten-thousands of holiness [holy ones];\nfrom his right-hand [came] a fire of law [fiery law] for them.",
+      "literary": "He said:\n“Yahweh came from Sinai\nand dawned over them from Seir;\nhe blazed bright from Mount Paran\nand approached from myriads of holy ones;\nfrom his right hand, a fiery law for them.",
+      "dynamic": "Moses declared:\n“Yahweh came from Sinai\nand dawned over them from Seir;\nhe shone radiantly from Mount Paran,\nadvancing from among ten thousands of holy ones,\na fiery law sent from his right hand for them.",
+      "exegetical_note": "SUPREME TEXT-CRITICAL CRUX & MASORETIC KETIV/QERE #1 OF DEUTERONOMY 33 (אשדת / אֵשׁ דָּת): Tokens #15–16 divide written one-word consonantal Ketiv אשדת into two-word spoken Qere אֵשׁ דָּת (H784 + H1881, ‘a fire of law / fiery law’). Primary tiers follow the Masoretic Qere per Charter §5.2. Four major ancient textual and philological readings must be documented side by side: (1) Masoretic Qere אֵשׁ דָּת (‘a fiery law’—evoking the flaming Sinai theophany of Exod 19:18 and Deut 4:11–12, though דָּת H1881 otherwise appears only as a late Persian loanword in Ezra, Esther, and Daniel); (2) Masoretic Ketiv one-word אשדת (variously analyzed as אֲשֵׁדֹת ‘mountain slopes / streams,’ cf. 3:17; 4:49, or ‘bolts/streams of fire,’ or an archaic divine-warrior epithet ‘fiery warriors’); (3) Swete LXX ἐκ δεξιῶν αὐτοῦ ἄγγελοι μετ᾽ αὐτοῦ (‘at his right hand angels with him,’ reading an angelic retinue that directly shaped the Second Temple and New Testament tradition of the Torah’s angelic mediation in Acts 7:53; Gal 3:19; Heb 2:2); and (4) Samaritan Pentateuch (SP) אש דת (agreeing with the two-word Qere division). Opens the 28-verse poetic blessing (six poetic lines across all tiers) with a luminous solar-warrior theophany marching northward from Sinai to Seir (Edom) and Mount Paran (echoing Judg 5:4–5; Hab 3:3), using paired solar verbs זָרַח (‘dawned,’ H2224) and Hiphil הוֹפִיעַ (‘shone forth,’ H3313) plus Aramaic-colored poetic verb וְאָתָה (‘came,’ H857, recurring in v. 21). Phrase מֵרִבְבֹת קֹדֶשׁ (locked קֹדֶשׁ H6944, ‘from ten thousands of holiness / holy ones,’ i.e., Yahweh’s heavenly host) is alternatively read as a southern toponym ‘from Meribath-kadesh’ (reflected in Swete LXX σὺν μυριάσιν Κάδης, ‘with ten thousands of Kadesh,’ while LXX also shifts archaic 3mp לָמוֹ in colon 3 to 1cp ἡμῖν ‘upon us’). Contains 1× H3068 (יְהוָה, 1st of 8× in ch. 33). Extant in 4QDeutˡ (4Q39, closing its 33:1–2 band)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DEU-33-P1",
+      "is_poetry": true,
+      "analytical": "Indeed, [he is] loving [the] peoples;\nall his holy-ones [are] in your [sg.] hand,\nand they sat-down [followed] at your [sg.] feet;\neach receives from your [sg.] words.",
+      "literary": "Surely he cherishes the peoples;\nall his holy ones are held in your hand;\nthey stayed close at your feet,\neach receiving from your words.",
+      "dynamic": "Indeed, he loves the peoples deeply;\nall his holy ones rest safely in your hand.\nThey follow closely at your feet,\nand each one receives guidance from your words.",
+      "exegetical_note": "Packs THREE Old Testament hapax legomena into eleven densely archaic Hebrew words: (1) Qal active participle חֹבֵב (חָבַב H2245, ‘loves / cherishes,’ cognate with Aramaic and Arabic ḥbb; Swete LXX paraphrases ἐφείσατο ‘he spared’); (2) obscure Pual qatal תֻּכּוּ (תָּכָה H8497, traditionally parsed as ‘camped / followed / sat down / bowed low’ at your feet, though Swete LXX simplifies to οὗτοι ὑπὸ σέ εἰσιν ‘these are under you’); and (3) plural noun מִדַּבְּרֹתֶיךָ (דַּבָּרָה H1703, ‘from your words / utterances,’ governed by distributive 3ms Qal yiqtol יִשָּׂא ‘each receives/bears,’ H5375). OSHB OVERRIDE: Token #3 עַמִּים is H5971a (‘peoples’—here denoting Israel’s assembled tribes, as in v. 19 and Gen 49:10, or nations broadly; Swete LXX harmonizes to singular τοῦ λαοῦ αὐτοῦ ‘his people’), overriding automated gloss ‘kinsman.’ Notice the abrupt poetic enallage shifting from third-person ‘he loves … his holy ones’ (קְדֹשָׁיו, either the angelic host of v. 2 or consecrated Israel, cf. 7:6; Exod 19:6) directly into second-person prayerful address to Yahweh (‘your hand … your feet … your words’). Sole verse of ch. 33 preserved in Qumran scroll 4QDeutᶜ (4Q30, DJD XIV, strictly extant at 33:3)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DEU-33-P1",
+      "is_poetry": true,
+      "analytical": "Instruction [law] Moses commanded to us,\na possession [for the] assembly of Jacob.",
+      "literary": "A law Moses commanded to us—\nthe heritage of Jacob’s assembly.",
+      "dynamic": "Moses gave us the law as a command,\na lasting heritage for the assembly of Jacob.",
+      "exegetical_note": "Beloved liturgical bicolon traditionally taught as the first verse memorized by Jewish children (b. Sukkah 42a). Fronts locked תּוֹרָה (H8451, ‘instruction / law’; Swete LXX νόμον) in direct apposition to מוֹרָשָׁה (H4181, ‘possession / hereditary inheritance,’ echoing the land-promise noun of Exod 6:8!) entrusted to קְהִלַּת יַעֲקֹב (‘the assembly of Jacob,’ rare noun קְהִלָּה H6952 occurring elsewhere in the OT only at Neh 5:7; Swete LXX pluralizes to συναγωγαῖς Ἰακώβ ‘synagogues/assemblies of Jacob’). Notice that the poem here speaks in Israel’s first-person plural voice (‘to us,’ לָנוּ—altered to 2mp ὑμῖν ‘to you’ in Swete LXX) while referring to Moses in the third person, marking the opening hymn as a communal confession framing Moses’s tribal oracles. Zero biblical Qumran or Masada manuscripts survive across 33:4–7."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DEU-33-P1",
+      "is_poetry": true,
+      "analytical": "And he became king in Jeshurun,\nwhen [the] heads of [the] people gathered-themselves-together—\ntogether, [the] tribes of Israel.”",
+      "literary": "Then he became king in Jeshurun,\nwhen the people’s heads assembled,\nIsrael’s tribes united as one.”",
+      "dynamic": "So he became king over Jeshurun\nas the people’s leaders came together,\nall the tribes of Israel as one.”",
+      "exegetical_note": "Closes the opening Sinai hymn (vv. 2–5) with covenant enthronement. THREE OSHB GLOSS OVERRIDES: Token #5 רָאשֵׁי (רֹאשׁ H7218, ‘heads / leaders’) overrides proper-name gloss ‘Rôsh’; token #6 עָם (‘people,’ H5971a) overrides ‘kinsman’; token #8 שִׁבְטֵי (locked שֵׁבֶט H7626, ‘tribes’) overrides ‘rod; staff; club; sceptre.’ Contextually the royal subject of וַיְהִי … מֶלֶךְ (‘and he became king’) is Yahweh, crowned as covenant Suzerain at Sinai over Israel’s assembled tribes (echoing Exod 15:18; Num 23:21), though some interpreters link the pronoun back to Moses in v. 4 as Israel’s lawgiving chief (note Swete LXX renders future καὶ ἔσται ἐν τῷ ἠγαπημένῳ ἄρχων ‘and there shall be a ruler in the Beloved,’ softening מֶלֶךְ to ἄρχων). Second of three Torah occurrences of poetic title יְשֻׁרוּן (‘Jeshurun,’ H3484, ‘Upright One,’ echoing 32:15 and anticipating 33:26; elsewhere only Isa 44:2; Swete LXX ὁ ἠγαπημένος ‘the Beloved’). Hithpael infinitive construct בְּהִתְאַסֵּף (אָסַף H622, ‘when … gathered together’) pairs with adverb יַחַד (H3162, ‘together’) to emphasize twelve-tribe unity."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DEU-33-P2",
+      "is_poetry": true,
+      "analytical": "“Let Reuben live and not die,\nand let [not] his men be a [small] number.”",
+      "literary": "“May Reuben live and not die,\nnor let his men grow few.”",
+      "dynamic": "“May Reuben live and not die out,\nand may his people never be few in number.”",
+      "exegetical_note": "Opens the ten tribal blessings (vv. 6–25) with Leah’s firstborn Reuben—replacing Jacob’s sharp disqualification in Gen 49:3–4 with an earnest prayer for survival. FAMOUS DOUBLE-DUTY NEGATIVE CRUX: Colon 2 reads literally וִיהִי מְתָיו מִסְפָּר (‘and let his men be a number’—where מִסְפָּר H4557 denotes a countable, hence ‘few,’ company, cf. Gen 34:30; Deut 4:27, paired with archaic plural מְתָיו from מַת H4962 ‘men’). Two grammatical solutions compete: (1) Double-duty ellipsis of negative אַל from colon 1 governing colon 2 (classic archaic Hebrew poetic syntax, explicitly supported by Swete LXX καὶ ἔστω πολὺς ἐν ἀριθμῷ ‘and let him be many in number’—adopted in primary tiers); or (2) Concessive without a gapped negative (‘though his men be few’), acknowledging Reuben’s historical diminution in Transjordan. OMISSION OF SIMEON: Crucially, Simeon (scattered within Judah after Gen 49:5–7; Josh 19:1–9) is entirely omitted from Deuteronomy 33 in MT, SP, and Swete LXX (Codex Vaticanus B), while the twelve-tribe symmetry is preserved by splitting Joseph into Ephraim and Manasseh (v. 17); Codex Alexandrinus (LXX-A) later inserts Συμεών into colon 2 (‘and let Simeon be many in number’) to supply the missing brother."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DEU-33-P2",
+      "is_poetry": true,
+      "analytical": "And this [is] for Judah; and he said:\n“Hear, O YHWH, [the] voice of Judah,\nand to his people bring him in;\n[with] his hands he contends for himself,\nand a help against his adversaries may you [sg.] be.”",
+      "literary": "And this he spoke concerning Judah:\n“Hear Judah’s voice, O Yahweh,\nand bring him back to his people;\nwith his hands he contends for himself—\nbe a help to him against his foes.”",
+      "dynamic": "About Judah he prayed:\n“Hear Judah’s cry, Yahweh,\nand bring him safely home to his people.\nWith his own hands he fights for his cause;\nbe his helper against his enemies.”",
+      "exegetical_note": "WLC opens a paragraph break for Judah’s concise prayer-oracle—notably more embattled and pleading than the royal scepter vision of Gen 49:8–12, evoking either Judah’s exposed southern frontier or military vanguard campaigns (cf. Judg 1:1–2; note that the plea ‘bring him in to his people’ also resonated deeply during the divided monarchy). TWO CRITICAL OSHB OVERRIDES: Token #9 עַמּוֹ (‘his people,’ H5971a) overrides ‘kinsman,’ and token #15 מִצָּרָיו (צַר H6862c, ‘against his adversaries/foes’) strictly overrides homograph gloss ‘pebble; flint’ (H6862d). SYNTAX CRUX יָדָיו רָב לוֹ (colon 4): OSHB tags token #12 רָב as H7227 (‘chief / great’), yielding either ‘his hands are sufficient/mighty for him,’ OR—more strongly supported by Swete LXX καὶ αἱ χεῖρες αὐτοῦ διακρινοῦσιν αὐτῷ (‘and his hands shall contend/decide for him’)—a Qal verb/participle from רִיב (H7378, ‘contends / fights,’ with יָדָיו as adverbial accusative ‘with his hands,’ or addressing Yahweh ‘contend for him with your hands’). Swete LXX also renders Hiphil תְּבִיאֶנּוּ (‘bring him in’) intransitively as optative ἔλθοις ἄν (‘may you come’ to his people). Features locked שָׁמַע (H8085) and locked עֵזֶר (H5828, ‘help / helper,’ 1st of 3× in Deuteronomy alongside 33:26, 29, echoing Gen 2:18). Contains 1× H3068 (יְהוָה, 2nd of 8× in ch. 33). Zero biblical Qumran/Masada manuscripts survive at 33:4–7."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DEU-33-P2",
+      "is_poetry": true,
+      "analytical": "And of Levi he said:\n“Your [sg.] Thummim and your [sg.] Urim [belong] to your [sg.] faithful [loyal] man,\nwhom you [sg.] tested at Massah,\n[with whom] you [sg.] contended at [the] waters of Meribah—",
+      "literary": "And of Levi he said:\n“To your faithful man belong your Thummim and your Urim—\nthe one you tested at Massah,\nand strove with by Meribah’s waters;",
+      "dynamic": "About Levi he said:\n“Your Thummim and your Urim belong to the one loyal to you,\nwhom you put to the test at Massah\nand disputed with at the waters of Meribah.",
+      "exegetical_note": "WLC opens a paragraph break launching Levi’s four-verse priestly benediction (vv. 8–11)—dramatically redeeming the violent dispersion curse of Gen 49:5–7! MAJOR QUMRAN & SEPTUAGINT VARIANT (הבו ללוי): Extant biblical scroll 4QDeutʰ (4Q35, DJD XIV, c. 50–1 BCE, covering 33:8–22), parabiblical Qumran anthology 4Q175 (Testimonia, DJD V, lines 14–20 quoting 33:8–11), and Swete LXX (Δότε Λευεὶ δήλους αὐτοῦ, καὶ ἀλήθειαν αὐτοῦ τῷ ἀνδρὶ τῷ ὁσίῳ ‘Give to Levi his manifestations and his truth to the holy man’) ALL open colon 2 with an explicit plural imperative הבו ללוי (‘Give to Levi …’) and third-person suffixes (‘his Thummim and his Urim’), whereas MT and SP open directly in reverent second-person address to Yahweh (‘Your Thummim and your Urim belong to your faithful one’). Primary tiers follow MT. Reverses the normal Pentateuchal sequence ‘Urim and Thummim’ (Exod 28:30; Lev 8:8; Num 27:21) to תֻּמֶּיךָ וְאוּרֶיךָ (H8550 + H224, the high priest’s sacred oracular lots). Features the SOLE Torah occurrence of adjective חָסִיד (H2623, ‘faithful / loyal / devout one,’ cognate with חֶסֶד) and double wordplay linking נִסִּיתוֹ / בְּמַסָּה (‘tested / Massah,’ H5254 / H4532) with תְּרִיבֵהוּ / מְרִיבָה (‘contended / Meribah,’ H7378 / H4809, recalling Exod 17:1–7 and Num 20:1–13; note Swete LXX shifts both verbs to 3mp ἐπείρασαν … ἐλοιδόρησαν so Israel rather than God tests Levi). Overrides OSHB glosses ‘forasmuch as’ on עַל (#11) and etymology ‘place of strife’ on proper name מְרִיבָה (#13)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DEU-33-P2",
+      "is_poetry": true,
+      "analytical": "the one saying of his father and of his mother, ‘I have not seen [regarded] him,’\nand his brothers he did not acknowledge,\nand his sons [Qere; Ketiv: his son] he did not know—\nfor they kept your [sg.] word\nand your [sg.] covenant they guard.",
+      "literary": "the one who said of father and mother, ‘I have not seen them’;\nhis brothers he did not acknowledge,\nnor did he recognize his children.\nFor they observed your word\nand guard your covenant.",
+      "dynamic": "He said of his father and mother, ‘I have turned my eyes from them’;\nhe showed no partiality toward his brothers\nand refused to recognize even his children.\nFor the Levites obeyed your word\nand faithfully guard your covenant.",
+      "exegetical_note": "MASORETIC KETIV/QERE #2 OF DEUTERONOMY 33 (בנו / בָּנָיו): Token #11 exhibits written consonantal Ketiv בנו (בְּנוֹ singular ‘his son,’ or archaic defective plural orthography omitting medial yod before the 3ms suffix -āw, exactly as in Lev 16:21 ידו / יָדָיו) versus spoken Qere בָּנָיו (plural ‘his sons / children,’ H1121), which matches parallel plural אֶחָיו (‘his brothers’) and is explicitly corroborated by Swete LXX (τοὺς υἱοὺς αὐτοῦ), SP (בניו), extant biblical Qumran scroll 4QDeutʰ (4Q35, 33:8–22), and parabiblical 4Q175 (Testimonia, lines 14–20). Primary tiers follow the Masoretic Qere per Charter §5.2. CRITICAL OSHB OVERRIDE: Token #9 Hiphil qatal הִכִּיר (נָכַר H5234, ‘acknowledge / recognize / show partiality to,’ echoing 1:17; 16:19) strictly overrides automated gloss ‘act; treat as foreign; strange; disguise.’ Celebrates Levi’s uncompromising covenant fidelity above natural kinship—explicitly recalling the Golden Calf judgment (Exod 32:26–29) and Phinehas’s zeal at Baal-peor (Num 25:6–13), and later resonating in Jesus’s radical discipleship hyperbole (Luke 14:26). Distributive 3ms object suffix on רְאִיתִיו (‘seen him,’ i.e., each parent individually; Swete LXX Οὐχ ἑόρακά σε ‘I have not seen you’) precedes a collective shift to 3rd plural in cola 4–5 (שָׁמְרוּ … יִנְצֹרוּ, using locked שָׁמַר H8104 and locked בְּרִית H1285; Swete LXX levels both verbs back to singular ἐφύλαξεν … διετήρησεν)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DEU-33-P2",
+      "is_poetry": true,
+      "analytical": "They shall teach your [sg.] ordinances [judgments] to Jacob\nand your [sg.] instruction [law] to Israel;\nthey shall place incense before your [sg.] nostrils [face]\nand [a] whole-burnt-offering upon your [sg.] altar.",
+      "literary": "They shall teach your ordinances to Jacob\nand your law to Israel;\nthey shall set incense before you\nand a whole burnt offering upon your altar.",
+      "dynamic": "They teach your ordinances to Jacob\nand your law to Israel;\nthey bring rising incense before you\nand lay a whole burnt offering on your altar.",
+      "exegetical_note": "Encapsulates Levi’s dual sacred charter across two balanced couplets: Torah instruction (cola 1–2) and sacrificial altar worship (cola 3–4). CRITICAL OSHB HOMOGRAPH OVERRIDE: Token #1 Hiphil yiqtol יוֹרוּ is יָרָה II (H3384b, ‘teach / instruct,’ cognate with locked תּוֹרָה H8451 in colon 2; Swete LXX δηλώσουσιν ‘they shall declare’), strictly overriding automated homograph gloss ‘shoot; pour’ (H3384a)! CRITICAL SEPTUAGINT CONTRAST ON בְּאַפֶּךָ (#8): MT places OT hapax noun קְטוֹרָה (H6988, ‘incense / sacrificial smoke’) בְּאַפֶּךָ (‘into your nostrils / before you,’ אַף H639—depicting the soothing aroma rising to Yahweh, cf. Gen 8:21), whereas Swete LXX misreads אַף in its secondary sense ‘wrath,’ yielding ἐπιθήσουσιν θυμίαμα ἐν ὀργῇ σου (‘they shall put incense in your wrath,’ and translating כָּלִיל H3632 ‘whole burnt offering’ [cf. Lev 6:15–16] as διὰ παντός ‘continually’!). Features locked מִשְׁפָּט (H4941), תּוֹרָה (H8451), and מִזְבֵּחַ (H4196), classic poetic pair יַעֲקֹב // יִשְׂרָאֵל, gloss override on עַל (#10), and extant attestation in both 4QDeutʰ (4Q35) and parabiblical 4Q175 (Testimonia)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DEU-33-P2",
+      "is_poetry": true,
+      "analytical": "Bless, O YHWH, his strength [substance],\nand [the] work of his hands may you [sg.] accept;\nshatter [the] loins of those rising-against him\nand of those hating him, so-that they may not rise-again.”",
+      "literary": "Bless his substance, O Yahweh,\nand favor the work of his hands;\nbreak the loins of those who rise against him\nand of those hating him, lest they rise again.”",
+      "dynamic": "Bless all his resources, Yahweh,\nand receive the work of his hands with favor.\nShatter the loins of everyone who rises against him,\nand of all who hate him, so they never rise again.”",
+      "exegetical_note": "Seals Levi’s oracle with an intercessory plea for material sustenance (חֵילוֹ, H2428, ‘his strength / wealth / substance,’ vital for a tribe without territorial inheritance, cf. 18:1–8), sacrificial acceptance (תִּרְצֶה, H7521, cultic verb ‘accept favorably,’ cf. Lev 1:4; Swete LXX δέξαι), and decisive defeat of opponents who challenge Levitical authority (cf. Korah’s revolt, Num 16). DOUBLE OSHB OVERRIDE: Both token #9 Qal active participle קָמָיו (‘those rising against him / his adversaries’) and token #12 archaic paragogic-nun yiqtol יְקוּמוּן (‘may rise again,’ governed by privative preposition מִן ‘so that not’; Swete LXX μὴ ἀναστήτωσαν) derive from קוּם (H6965) and strictly override the corrupted automated Athbash gloss ‘Leb Qamay.’ Vivid martial idiom מְחַץ מָתְנַיִם (‘shatter the loins,’ H4272 + H4975, seat of physical vigor; Swete LXX κάταξον ὀσφύν) invokes Yahweh as Levi’s champion. Uses locked בָּרַךְ (H1288) and contains 1× H3068 (יְהוָה, 3rd of 8× in ch. 33). Extant in 4QDeutʰ (4Q35) and forms the concluding line of the 33:8–11 quotation in parabiblical 4Q175 (Testimonia, DJD V), which Qumran’s priestly community applied directly to its eschatological Priestly Messiah."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DEU-33-P2",
+      "is_poetry": true,
+      "analytical": "Of Benjamin he said:\n“[The] beloved of YHWH—he shall dwell in security by [beside] him;\nhe shields [surrounds] over him all the day,\nand between his shoulders he dwells.”",
+      "literary": "Of Benjamin he said:\n“Yahweh’s beloved dwells secure beside him;\nhe shields him through the length of day,\nand between his shoulders he dwells.”",
+      "dynamic": "About Benjamin he said:\n“The one Yahweh loves lives securely beside him;\nhe shields him throughout the day,\nand makes his home between his shoulders.”",
+      "exegetical_note": "WLC opens a paragraph break for Benjamin’s affectionate oracle—contrasting sharply with the fierce wolf imagery of Gen 49:27 and recalling Jacob’s protective devotion to Rachel’s youngest son. Overrides automated etymology gloss ‘son of; the; right hand’ on בִּנְיָמִן (H1144) and ‘forasmuch as’ on both occurrences of עָלָיו (#7, #9). Framed by doubled locked שָׁכַן (H7931, ‘dwell / settle’), the blessing opens with rare epithet יְדִיד יְהֹוָה (‘beloved of Yahweh,’ H3039 + H3068, 4th of 8× in ch. 33; cognate with Solomon’s covenant name Jedidiah, 2 Sam 12:25) and employs OT hapax legomenon Qal participle חֹפֵף (חָפַף H2653, ‘shields / surrounds / covers’; Swete LXX explicitly inserts subject ὁ θεὸς σκιάζει ἐπ᾽ αὐτῷ ‘God overshadows him’). Two complementary readings illuminate colon 4 (וּבֵין כְּתֵיפָיו שָׁכֵן ‘and between his shoulders he dwells’): (1) Yahweh’s own sanctuary dwells between Benjamin’s mountain ‘shoulders’/slopes (כָּתֵף H3802 is the standard geographic term for hill-flanks along the Benjamin–Judah border around Jerusalem, Josh 15:8; 18:12–18!); or (2) beloved Benjamin rests carried safely between Yahweh’s shoulders like a child (echoing 1:31). Extant in 4QDeutʰ (4Q35, 33:8–22)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DEU-33-P3",
+      "is_poetry": true,
+      "analytical": "And of Joseph he said:\n“Blessed of YHWH [be] his land,\nwith [the] choicest-gift of [the] heavens, with dew,\nand with [the] deep crouching beneath,",
+      "literary": "And of Joseph he said:\n“May his land be blessed by Yahweh,\nwith the heavens’ choicest gift, with dew,\nand with the deep crouching beneath,",
+      "dynamic": "About Joseph he said:\n“May Yahweh bless his land\nwith the choicest gift of the heavens—the dew—\nand with the deep springs resting below,",
+      "exegetical_note": "WLC opens a paragraph break launching the lush five-verse blessing on Joseph (vv. 13–17), paralleling Jacob’s cosmic Joseph oracle in Gen 49:22–26. Directly echoes Gen 49:25 verbatim in colon 4—וּמִתְּהוֹם רֹבֶצֶת תָּחַת (‘and with the deep crouching beneath,’ locked תְּהוֹם H8415, 2nd of 2× in Deuteronomy alongside 8:7 and recalling Gen 1:2)—celebrating the subterranean aquifers and springs feeding Joseph’s fertile central hill country. Inaugurates a soaring fivefold refrain of מִמֶּגֶד (מֶגֶד H4022, ‘choicest gift / excellence,’ occurring 5× across vv. 13–16 and elsewhere in the OT only in Song 4:13, 16; 7:14; Swete LXX renders variously ἀπὸ ὡρῶν ‘from seasons’). Textual detail on #8 מִטָּל (‘with dew,’ H2919): MT and Swete LXX (καὶ δρόσου ‘and dew’) both read dew, whereas several Hebrew manuscripts and comparative parallels with Gen 49:25 (שָׁמַיִם מֵעָל) conjecture מֵעָל (‘from above’); primary tiers follow MT. Overrides automated etymology gloss ‘he adds; increases’ on יוֹסֵף (H3130), uses locked בָּרַךְ (H1288), אֶרֶץ (H776), and שָׁמַיִם (H8064), and contains 1× H3068 (יְהוָה, 5th of 8× in ch. 33). Extant in 4QDeutʰ (4Q35, 33:8–22)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DEU-33-P3",
+      "is_poetry": true,
+      "analytical": "and with [the] choicest-gift of [the] produce of [the] sun,\nand with [the] choicest-gift of [the] yield of [the] months,",
+      "literary": "with the choicest harvests of the sun\nand the choicest yield put forth by the months,",
+      "dynamic": "with the best harvests ripened by the sun\nand the bounty brought forth by each changing month,",
+      "exegetical_note": "Crisp six-token bicolon extending the fivefold מִמֶּגֶד litany across both annual solar ripening and monthly lunar crop cycles. Pairs תְּבוּאֹת שָׁמֶשׁ (‘produce/harvests of the sun,’ H8393 + H8121) with OT hapax legomenon גֶּרֶשׁ (H1645, ‘that which is thrust forth / seasonal yield,’ derived from גָּרַשׁ ‘drive/put forth’) of יְרָחִים (H3391, ‘months / lunar cycles’; Swete LXX renders astronomically γενημάτων ἡλίου τροπῶν, καὶ ἀπὸ συνόδων μηνῶν ‘produce of the turnings of the sun and from the conjunctions of the months’). Extant in 4QDeutʰ (4Q35, 33:8–22)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DEU-33-P3",
+      "is_poetry": true,
+      "analytical": "and with [the] finest [top] of [the] mountains of antiquity,\nand with [the] choicest-gift of [the] hills of eternity,",
+      "literary": "with the prime harvest of the ancient mountains\nand the choicest gifts of the everlasting hills,",
+      "dynamic": "with the choicest bounty from the ancient peaks\nand the treasures of the everlasting hills,",
+      "exegetical_note": "CRITICAL DOUBLE OSHB OVERRIDE: Token #1 וּמֵרֹאשׁ (רֹאשׁ H7218, ‘and with the finest / chief / summit,’ Swete LXX ἀπὸ κορυφῆς) overrides automated proper-name gloss ‘Rôsh,’ and token #3 קֶדֶם (H6924) here bears its temporal sense ‘antiquity / ancient’—paired in exact synonymy with עוֹלָם (‘everlasting / eternity,’ H5769; Swete LXX ὀρέων ἀρχῆς … βουνῶν ἀενάων ‘mountains of the beginning … everlasting hills’)—strictly overriding automated spatial gloss ‘eastward’ (exact same temporal override at 33:27!). CANONICAL PARALLEL WITH GEN 49:26: This six-token bicolon directly illuminates the celebrated text-critical crux at Gen 49:26, where MT’s הוֹרַי עַד (‘my ancestors, up to …’) stands opposite SP and LXX הַרְרֵי עַד (‘enduring mountains’), creating a parallel poetic pair to הַרְרֵי־קֶדֶם // גִּבְעוֹת עוֹלָם found here (cf. Hab 3:6)! Extant in 4QDeutʰ (4Q35, 33:8–22)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DEU-33-P3",
+      "is_poetry": true,
+      "analytical": "and with [the] choicest-gift of [the] earth and its fullness,\nand [the] favor of [him] dwelling in [the] bush—\nmay [these] come upon [the] head of Joseph,\nand upon [the] crown-of-the-head of [the] consecrated-one [prince] of his brothers.",
+      "literary": "with the choicest gifts of earth and all its fullness,\nand with favor from him who dwells in the bush.\nMay these come upon the head of Joseph,\nupon the brow of the prince set apart among his brothers.",
+      "dynamic": "with the earth’s richest gifts and everything within it,\nand the favor of the one who dwells in the burning bush.\nMay all these blessings rest on the head of Joseph,\non the brow of the one set apart among his brothers.",
+      "exegetical_note": "Crowns Joseph’s terrestrial abundance (אֶרֶץ וּמְלֹאָהּ ‘the earth and its fullness,’ locked אֶרֶץ H776, echoing Ps 24:1) with Moses’s poignant sole poetic allusion to his inaugural commissioning in Exodus 3:2–4: וּרְצוֹן שֹׁכְנִי סְנֶה (‘and the favor of him who dwells in the bush’—locked שָׁכַן H7931 with archaic poetic hireq compaginis binding vowel -î + סְנֶה H5572, occurring strictly in Exod 3:2–4 [5×] and here across the entire OT, overriding automated OSHB gloss ‘blackberry bush’; Swete LXX τὰ δεκτὰ τῷ ὀφθέντι ἐν τῷ βάτῳ ‘the things acceptable to him who appeared in the bush’). Cola 3–4 echo Gen 49:26 almost verbatim—לְרֹאשׁ יוֹסֵף וּלְקָדְקֹד נְזִיר אֶחָיו (harmonized with GEN 49:26; נְזִיר H5139 from נֵזֶר ‘crown/consecration,’ honoring Joseph as the crowned prince set apart among his brothers, overriding automated glosses ‘Rôsh’ on לְרֹאשׁ and ‘he adds; increases’ on יוֹסֵף). Notes archaic emphatic 3fs verb form תָּבוֹאתָה (‘may it/these come,’ בּוֹא H935, agreeing collectively with the accumulated blessings). Extant in 4QDeutʰ (4Q35, 33:8–22)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DEU-33-P3",
+      "is_poetry": true,
+      "analytical": "[As a] firstborn of his bull, majesty [belongs] to him,\nand horns of a wild-ox [are] his horns;\nwith them he shall gore peoples, all-together [to the] ends of [the] earth;\nand they [are the] ten-thousands of Ephraim,\nand they [are the] thousands of Manasseh.”",
+      "literary": "Majesty belongs to him, a firstborn bull;\na wild ox’s horns are his horns;\nwith them he shall gore the peoples together, to earth’s farthest bounds;\nthese are Ephraim’s ten thousands,\nand these are Manasseh’s thousands.”",
+      "dynamic": "Like a firstborn bull, he has royal splendor,\nand his horns are those of a wild ox.\nWith them he will push back the nations to the farthest edges of the earth;\nthose horns stand for Ephraim’s tens of thousands\nand Manasseh’s thousands.”",
+      "exegetical_note": "Shifts from agricultural bounty (vv. 13–16) to royal military might, honoring Joseph’s firstborn inheritance (locked בְּכוֹר H1060, cf. Gen 48:1–22; 1 Chr 5:1–2) under the majestic image of a firstborn bull (בְּכוֹר שׁוֹרוֹ, H7794 + הָדָר H1926 ‘majesty / splendor’). CRITICAL ZOOLOGICAL LOCK (רְאֵם H7214): Rendered strictly as ‘wild ox’ across all three tiers (the massive extinct Near Eastern aurochs, Bos primigenius, matching Num 23:22; 24:8; Job 39:9–10)—never anachronistic ‘unicorn,’ which entered early modern English via Swete LXX μονοκέρωτος (‘one-horned creature’) and Latin unicornis (notably, Hebrew dual קַרְנֵי רְאֵם ‘horns of a wild ox’ explicitly proves a two-horned animal!). Cola 4–5 explicitly identify the two horns with Joseph’s twin tribes, elevating younger Ephraim’s ‘ten thousands’ (רִבְבוֹת) above older Manasseh’s ‘thousands’ (אַלְפֵי)—fulfilling Jacob’s crossed-hands blessing in Gen 48:14–19 and supplying the twelfth tribal unit compensating for Simeon’s omission (v. 6). Overrides automated gloss ‘kinsman’ on עַמִּים (#9, ‘peoples’). VERIFIED DSS & MASADA OVERLAP: Extant in BOTH 4QDeutʰ (4Q35, 33:8–22) AND the opening extant verse of MasDeut (Mas1c, Masada II, pre-70 CE, strictly extant at 33:17–24 and 34:2–6)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DEU-33-P4",
+      "is_poetry": true,
+      "analytical": "And of Zebulun he said:\n“Rejoice, O Zebulun, in your [sg.] going-out,\nand Issachar, in your [sg.] tents.",
+      "literary": "And of Zebulun he said:\n“Rejoice, Zebulun, as you venture forth,\nand Issachar, within your tents.",
+      "dynamic": "About Zebulun he said:\n“Rejoice, Zebulun, as you go out on your journeys,\nand you, Issachar, rejoice in your tents.",
+      "exegetical_note": "WLC opens a paragraph break pairing Leah’s two youngest sons under a single oracle—placing younger Zebulun ahead of older Issachar in exact agreement with Gen 49:13–15. Contrasts Zebulun’s outward commercial and maritime enterprises (בְּצֵאתֶךָ ‘in your going out,’ יָצָא H3318) with Issachar’s settled pastoral life at home (בְּאֹהָלֶיךָ ‘in your tents,’ H168; Swete LXX adjusts the possessive suffix to 3ms ἐν τοῖς σκηνώμασιν αὐτοῦ ‘in his tents’). Extant in BOTH 4QDeutʰ (4Q35) and MasDeut (Mas1c)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DEU-33-P4",
+      "is_poetry": true,
+      "analytical": "Peoples [to the] mountain they shall call;\nthere they shall sacrifice sacrifices of righteousness,\nfor [the] abundance of [the] seas they shall suck [draw],\nand [the] hidden-treasures of [things] concealed in [the] sand.”",
+      "literary": "Peoples they shall call to the mountain;\nthere they shall offer sacrifices of righteousness,\nfor they shall drink deep of the seas’ abundance\nand of treasures hidden in the sand.”",
+      "dynamic": "They will summon the peoples to the mountain\nand offer right sacrifices there,\nfor they will feast on the wealth of the seas\nand on the hidden treasures buried in the sand.”",
+      "exegetical_note": "Celebrates Zebulun and Issachar’s shared cultic fellowship and coastal-trade prosperity. Overrides automated gloss ‘kinsman’ on עַמִּים (#1, ‘peoples’—denoting assembled Israelite tribes or neighboring trading peoples summoned to a prominent mountain such as Mount Tabor on the Zebulun–Issachar boundary, Josh 19:12, 22, or Mount Carmel/Zion) and uses locked זֶבַח (H2077) in זִבְחֵי־צֶדֶק (‘right/righteous sacrifices,’ cf. Ps 4:6; 51:21). Features TWO OT hapax legomena in cola 3–4: שֶׁפַע (H8228, ‘abundance / profusion,’ governed by poetic verb יִינָקוּ ‘they shall suck / draw nourishment from,’ H3243) and Qal passive participle שְׂפוּנֵי (שָׂפַן H8226, ‘covered / stored treasures,’ cognate with סָפַן in v. 21), paired with טְמוּנֵי חוֹל (‘things hidden in the sand’—widely linked to coastal Galilee’s maritime industries along the Bay of Acco, including fine silica sand for Phoenician glassmaking and murex shellfish yielding prized purple and blue dye). SWETE LXX VARIANT: Strikingly renders colon 1 as ἔθνη ἐξολεθρεύσουσιν (‘they shall destroy nations’) before continuing ‘and you shall call there and offer a sacrifice of righteousness,’ and paraphrases colon 4 as ἐμπόρια παράλιον κατοικούντων (‘trading-ports of those dwelling by the sea’). Extant in BOTH 4QDeutʰ (4Q35) and MasDeut (Mas1c)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "DEU-33-P4",
+      "is_poetry": true,
+      "analytical": "And of Gad he said:\n“Blessed [be] he who enlarges Gad!\nLike a lioness [lion] he dwells,\nand tears-off [the] arm, even [the] crown-of-the-head.",
+      "literary": "And of Gad he said:\n“Blessed is the one who enlarges Gad!\nHe settles like a lion,\nripping away arm and scalp alike.",
+      "dynamic": "About Gad he said:\n“Blessed is the one who enlarges Gad’s territory!\nGad crouches there like a fierce lion,\ntearing off both arm and scalp.",
+      "exegetical_note": "WLC opens a paragraph break launching Gad’s bold Transjordanian warrior oracle (vv. 20–21), resonating with Gen 49:19 and 1 Chr 12:8 (where Gadite warriors are likened to lions). Overrides automated etymology gloss ‘fortunatus’ on proper name גָּד (H1410, #1 and #5). Uniquely directs locked בָּרַךְ (H1288, passive participle בָּרוּךְ ‘blessed’) toward Yahweh himself as מַרְחִיב גָּד (‘he who enlarges Gad,’ Hiphil participle of רָחַב H7337, acknowledging Gad’s broad Gilead territory east of the Jordan, Num 32). Combines לָבִיא (‘fierce lion / lioness,’ H3833) and locked שָׁכַן (H7931, ‘dwells / crouches’; Swete LXX ὡς λέων ἀνεπαύσατο) with fierce predator imagery: וְטָרַף זְרוֹעַ אַף־קָדְקֹד (‘and tears off arm, even crown of the head / scalp,’ H2963 + H2220 + H6936—metaphorically personalized by Swete LXX as συντρίψας βραχίονα καὶ ἄρχοντα ‘crushing arm and ruler’). Extant in BOTH 4QDeutʰ (4Q35) and MasDeut (Mas1c)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "DEU-33-P4",
+      "is_poetry": true,
+      "analytical": "And he chose [saw] [the] first-part [best] for himself,\nfor there [the] portion of a commander [lawgiver] was reserved;\nand he came [with the] heads of [the] people;\n[the] righteousness of YHWH he did [executed],\nand his ordinances [judgments] with Israel.”",
+      "literary": "He chose the first and finest for himself,\nfor there the lawgiver’s portion lay in store;\nhe came with the people’s leaders,\nexecuting Yahweh’s righteousness\nand his ordinances with Israel.”",
+      "dynamic": "He chose the prime share for himself,\nwhere a commander’s portion was kept ready;\nyet he marched ahead with the nation’s leaders,\ncarrying out the righteous decrees of Yahweh\nand his ordinances alongside Israel.”",
+      "exegetical_note": "Honors Gad’s dual legacy from Num 32 and Deut 3:18–20: selecting prime Transjordanian pastureland first (וַיַּרְא רֵאשִׁית לוֹ ‘he saw/chose the first/choicest part for himself,’ locked רֵאשִׁית H7225), and yet faithfully crossing the Jordan as armed vanguard alongside the rest of Israel! Colon 2 (כִּי־שָׁם חֶלְקַת מְחֹקֵק סָפוּן ‘for there a commander’s/lawgiver’s portion was reserved/stored,’ Poel participle מְחֹקֵק H2710 echoing Gen 49:10 + passive participle סָפוּן H5603 ‘covered/reserved’; Swete LXX ὅτι ἐκεῖ ἐμερίσθη γῆ ἀρχόντων ‘for there the land of rulers was apportioned’) was famously linked in classical Jewish exegesis to Moses the lawgiver’s own unmarked resting place within Gad’s Transjordanian sphere! Colon 3 employs poetic verb וַיֵּתֵא (אָתָה H857, ‘and he came,’ as in v. 2) with רָאשֵׁי עָם (‘heads of the people,’ overriding OSHB glosses ‘Rôsh’ and ‘kinsman’). Cola 4–5 unite locked צְדָקָה (H6666, ‘righteousness’), locked עָשָׂה (H6213), and locked מִשְׁפָּט (H4941, ‘ordinances/judgments’)—note Swete LXX makes Κύριος nominative subject (‘the Lord wrought righteousness and his judgment with Israel’) rather than genitive of צִדְקַת. Contains 1× H3068 (יְהוָה, 6th of 8× in ch. 33). Extant in BOTH 4QDeutʰ (4Q35) and MasDeut (Mas1c)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "DEU-33-P4",
+      "is_poetry": true,
+      "analytical": "And of Dan he said:\n“Dan [is] a cub of a lion,\nleaping forth from Bashan.”",
+      "literary": "And of Dan he said:\n“A lion’s cub is Dan,\nleaping forth from Bashan.”",
+      "dynamic": "About Dan he said:\n“Dan is a young lion,\nspringing loose from Bashan.”",
+      "exegetical_note": "WLC opens a paragraph break for Dan’s concise three-line oracle, replacing the roadside horned viper of Gen 49:17 with the regal metaphor גּוּר אַרְיֵה (‘a lion’s cub,’ H1482 + H738—applied verbatim to Judah in Gen 49:9!). Overrides automated etymology gloss ‘judge’ on proper name דָּן (H1835, #1 and #3). Features OT hapax legomenon Piel yiqtol יְזַנֵּק (זָנַק H2187, ‘leaps / springs forth’; Swete LXX ἐκπηδήσεται) paired with מִן־הַבָּשָׁן (‘from Bashan,’ H1316), prophetically reflecting Dan’s northern relocation from its constricted western allotment to Laish/Dan at the foot of Mount Hermon bordering Bashan (Judg 18; cf. Deut 34:1). VERIFIED DSS & MASADA BOUNDARY: Final extant verse of 4QDeutʰ (4Q35, covering 33:8–22), while MasDeut (Mas1c, 33:17–24) continues through v. 24."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "DEU-33-P4",
+      "is_poetry": true,
+      "analytical": "And of Naphtali he said:\n“O Naphtali, sated [with] favor\nand full of [the] blessing of YHWH,\npossess [the] sea [west] and [the] south.”",
+      "literary": "And of Naphtali he said:\n“Naphtali, brimming with favor,\nfilled with Yahweh’s blessing,\npossess both sea and south.”",
+      "dynamic": "About Naphtali he said:\n“Naphtali, rich in divine favor\nand overflowing with the blessing of Yahweh,\ntake possession of the lake and the south.”",
+      "exegetical_note": "Shares a Masoretic paragraph with Dan (v. 22, uniting Bilhah’s two sons). Celebrates Naphtali’s abundance with שְׂבַע רָצוֹן (‘sated with favor,’ H7649 + H7522) and מָלֵא בִּרְכַּת יְהוָה (‘full of the blessing of Yahweh,’ H4392 + H1293 + H3068, 7th of 8× in ch. 33). Geographic pair יָם וְדָרוֹם (‘sea and south,’ H3220 + H1864—sole Torah occurrence of poetic דָּרוֹם ‘south’; Swete LXX θάλασσαν καὶ λίβα ‘sea and southwest’) carries rich double resonance: יָם directly evokes the fertile Sea of Galilee (Chinnereth) hugging Naphtali’s eastern border and lush Gennesaret plain to the south (Josh 19:32–39; rendered ‘lake’ in ODV), while simultaneously functioning as Hebrew’s standard compass term ‘west.’ Emphatic 2ms paragogic Qal imperative יְרָשָׁה (יָרַשׁ H3423, ‘possess!’) is smoothed to 3ms future κληρονομήσει (‘he shall inherit’) in Swete LXX. Extant in MasDeut (Mas1c, 33:17–24; 4Q35 ended at v. 22)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "DEU-33-P4",
+      "is_poetry": true,
+      "analytical": "And of Asher he said:\n“Blessed above [the] sons [be] Asher;\nlet him be [the] favored-one of his brothers,\nand dipping in the oil his foot.",
+      "literary": "And of Asher he said:\n“Blessed above all sons is Asher;\nmay he stand favored among his brothers,\ndipping his foot in oil.",
+      "dynamic": "About Asher he said:\n“May Asher be the most blessed of all the sons;\nmay he enjoy the favor of his brothers,\nand may he bathe his feet in olive oil.",
+      "exegetical_note": "WLC opens the ninth and final Masoretic paragraph break of ch. 33 for Zilpah’s second son Asher (vv. 24–25)—overriding automated etymology gloss ‘happy one; Felix’ on אָשֵׁר (H836, #1 and #5) while echoing Leah’s naming wordplay (‘happy,’ Gen 30:13) and foreshadowing אַשְׁרֶיךָ in v. 29. Comparative phrase בָּרוּךְ מִבָּנִים (locked בָּרַךְ H1288) yields either superlative ‘most blessed of sons’ (primary tiers) or ‘blessed with children’ (Swete LXX Εὐλογητὸς ἀπὸ τέκνων). Vivid agricultural hyperbole טֹבֵל בַּשֶּׁמֶן רַגְלוֹ (‘dipping his foot in oil,’ H2881 + H8081) praises the renowned olive orchards of Asher’s western Galilean hills (echoing the royal delicacies of Gen 49:20 and Job 29:6). VERIFIED MASADA BOUNDARY: Final extant verse of MasDeut (Mas1c) in ch. 33 (33:17–24; resumes at 34:2–6). Zero biblical Qumran or Masada manuscripts survive across 33:25–29."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "DEU-33-P4",
+      "is_poetry": true,
+      "analytical": "Iron and bronze [be] your [sg.] bolts,\nand as your [sg.] days, so [be] your [sg.] strength.”",
+      "literary": "Iron and bronze shall be your bolts,\nand equal to your days shall be your strength.”",
+      "dynamic": "Your gate bolts will be iron and bronze,\nand your strength will match all your days.”",
+      "exegetical_note": "Compact five-token bicolon sealing the ten tribal blessings with TWO Old Testament hapax legomena: (1) מִנְעָלֶיךָ (מִנְעָל H4515, ‘your bolts / gate-bars,’ derived from נָעַל ‘lock/bolt’ and cognate with מַנְעוּל in Neh 3:3; Song 5:5—depicting impregnable fortified northern frontiers—alongside an ancient alternate derivation from נַעַל ‘sandal’ attested in Swete LXX τὸ ὑπόδημα αὐτοῦ ‘his sandal,’ connecting smoothly to ‘his foot’ in v. 24); and (2) דָּבְאֶךָ (דֹּבֶא H1679, ‘your strength / security / vitality,’ explicitly confirmed by Swete LXX ὡς αἱ ἡμέραι σου ἡ ἰσχύς σου ‘as your days, so your strength’ and cognate with Ugaritic dbʾt ‘strength,’ overriding automated OSHB gloss ‘rest’ to convey enduring vigor across a full lifespan). Notice the warm shift from third-person ‘his’ (v. 24) to direct second-person singular ‘your’ (v. 25). Zero biblical Qumran or Masada manuscripts survive across 33:25–29."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "DEU-33-P5",
+      "is_poetry": true,
+      "analytical": "“There-is none like God, O Jeshurun,\nriding [the] heavens for your [sg.] help,\nand in his majesty [riding the] skies [clouds].",
+      "literary": "“None is like God, O Jeshurun,\nriding the heavens for your help,\nin majesty across the skies.",
+      "dynamic": "“No one compares to God, O Jeshurun!\nHe rides the heavens to bring you help,\nand crosses the clouds in majesty.",
+      "exegetical_note": "Launches the four-verse closing hymn of praise (vv. 26–29), forming a grand liturgical inclusio with the Sinai theophany of vv. 2–5. Features אֵל (H410, ‘God,’ 3rd of 3 Yahweh-uses in Wave D3 alongside 32:4, 18, overriding automated gloss ‘god; men of might; angels’) and the third and final Torah occurrence of יְשֻׁרוּן (‘Jeshurun,’ H3484, echoing 32:15; 33:5—note Swete LXX construes יְשֻׁרוּן as genitive rather than vocative: οὐκ ἔστιν ὥσπερ ὁ θεὸς τοῦ ἠγαπημένου ‘there is none like the God of the Beloved,’ matching Hebrew construct כְּאֵל יְשֻׁרוּן). Polemically reclaims the famed Ugaritic Baal title rkb ʿrpt (‘Rider of the Clouds’) for Yahweh alone: רֹכֵב שָׁמַיִם … שְׁחָקִים (‘riding the heavens … the skies/clouds,’ locked שָׁמַיִם H8064 + שַׁחַק H7834, overriding ‘dust’; cf. Ps 68:5, 34; 104:3)—using cosmic sovereignty בְּעֶזְרֶךָ (locked עֵזֶר H5828, ‘to your help,’ 2nd of 3× in Deuteronomy alongside 33:7, 29!)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "DEU-33-P5",
+      "is_poetry": true,
+      "analytical": "A dwelling-place [is the] eternal God [God of antiquity],\nand underneath [are the] arms of eternity;\nand he drove-out from before your [sg.] face [the] enemy,\nand he said, ‘Destroy!’",
+      "literary": "A dwelling place is the eternal God,\nand underneath, the everlasting arms;\nfrom before you he drove out the foe,\nand commanded, ‘Destroy!’",
+      "dynamic": "The eternal God is your shelter,\nand beneath you stretch his everlasting arms.\nHe drove out your enemies ahead of you\nand gave the order, ‘Destroy them!’",
+      "exegetical_note": "One of the most beloved theological images of the Old Testament, uniting enveloping shelter above (מְעֹנָה H4585, ‘dwelling place / refuge,’ overriding ‘den; lair’ and resonating with Moses’s prayer in Ps 90:1!) with unfailing support below (זְרֹעֹת עוֹלָם ‘everlasting arms,’ H2220 + H5769, echoing the קֶדֶם // עוֹלָם word-pair of v. 15). CRITICAL DOUBLE OSHB OVERRIDE: Construct divine title אֱלֹהֵי קֶדֶם (H430 + H6924, ‘the eternal God / God of antiquity’) strictly overrides both ‘rulers; judges; divine ones; angels’ on אֱלֹהֵי and spatial ‘eastward’ on קֶדֶם (matching temporal קֶדֶם in v. 15!). Note Swete LXX paraphrases colon 1 as καὶ σκεπάσει σε θεοῦ ἀρχή (‘and the rule/beginning of God shall shelter you’) and shifts Hiphil imperative הַשְׁמֵד (שָׁמַד H8045, ‘Destroy!’) to optative Ἀπόλοιο (‘May you perish!’). Remarkably pairs tender sanctuary rest (cola 1–2) with holy-war victory in Canaan (cola 3–4, Piel wayyiqtol וַיְגָרֶשׁ ‘he drove out,’ H1644)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "DEU-33-P5",
+      "is_poetry": true,
+      "analytical": "So Israel dwelt in security,\nalone [untroubled], [the] fountain [spring] of Jacob,\nin a land of grain and new-wine;\nindeed, his heavens drop-down dew.",
+      "literary": "Thus Israel dwelt secure,\nalone—the fountain of Jacob—\nwithin a land of grain and new wine,\nwhose very heavens drop with dew.",
+      "dynamic": "So Israel lives in peace and security,\nthe spring of Jacob resting undisturbed\nin a land rich with grain and new wine,\nwhere even the skies drip down with dew.",
+      "exegetical_note": "Depicts the tranquil covenant harvest of Yahweh’s deliverance (v. 27) across the poetic word-pair יִשְׂרָאֵל // יַעֲקֹב. RARE VALID עַיִן GLOSS (#5): Unlike the sixteen other occurrences of H5869 in Deuteronomy 27–34 meaning ‘eye(s),’ construct עֵין יַעֲקֹב here genuinely denotes ‘the fountain / spring of Jacob’ (H5869b)—a vivid poetic figure for Jacob’s lineage flowing from its patriarchal wellspring (cf. Ps 68:27 ‘from the fountain of Israel’; Isa 48:1; contrast Swete LXX μόνος ἐπὶ γῆς Ἰακώβ ‘alone upon the land of Jacob,’ reflecting a locative smoothing). Adverb בָּדָד (H910, ‘alone / untroubled,’ echoing Balaam’s oracle in Num 23:9 and Yahweh’s solitary guidance in 32:12) pairs with locked שָׁכַן (H7931), locked אֶרֶץ (H776), Deuteronomic bounty דָּגָן וְתִירוֹשׁ (‘grain and new wine,’ H1715 + H8492, cf. 7:13; 11:14), and rare poetic verb יַעַרְפוּ (עָרַף H6201, ‘drop/drip down,’ directly echoing 32:2 יַעֲרֹף כַּמָּטָר!)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "DEU-33-P5",
+      "is_poetry": true,
+      "analytical": "Happy [blessed are] you [sg.], O Israel! Who [is] like you [sg.],\na people saved by YHWH,\n[the] shield of your [sg.] help and who [is the] sword of your [sg.] triumph [majesty]!\nAnd your [sg.] enemies shall come-cringing [fawning] to you [sg.],\nand you [sg.] upon their high-places [or: backs] shall tread.”",
+      "literary": "How happy are you, O Israel—who equals you,\na people delivered by Yahweh,\nshield of your help and sword of your majesty!\nYour foes shall cower before you,\nand you shall tread across their high places.”",
+      "dynamic": "How blessed you are, O Israel! Who is like you,\na people rescued by Yahweh?\nHe is the shield that protects you and the sword that brings your victory!\nYour enemies will come cringing before you,\nand you will trample down their strongholds.”",
+      "exegetical_note": "Triumphant crescendo sealing the Blessing of Moses—and the final poetic verse of the entire five-book Pentateuch! SOLE TORAH BEATITUDE: Opens with אַשְׁרֶיךָ (אֶשֶׁר H835, ‘Happy / blessed are you!’; Swete LXX μακάριος σύ), the ONLY occurrence of the macarism exclamation אֶשֶׁר in the entire Torah (launching the beatitude tradition of Ps 1:1; 33:12; Matt 5:3–11) while echoing Asher’s name from v. 24! Answers ‘none like God’ in v. 26 with ‘Who is like you?’—grounding Israel’s incomparable status entirely in being עַם נוֹשַׁע בַּיהוָה (‘a people saved by Yahweh,’ Niphal of יָשַׁע H3467; contains 1× H3068, 8th and final in ch. 33), who serves as both ‘shield of your help’ (מָגֵן H4043 echoing Gen 15:1 + locked עֵזֶר H5828, 3rd and final in Deuteronomy) and ‘sword of your triumph/majesty’ (חֶרֶב גַּאֲוָתֶךָ, echoing גַּאֲוָתוֹ in v. 26). Niphal וְיִכָּחֲשׁוּ (כָּחַשׁ H3584, ‘come fawning / cringe / feign submission,’ cf. Ps 18:45; 66:3; 81:16; Swete LXX ψεύσονταί σε ‘shall lie to you’) precedes archaic double-plural בָּמוֹתֵימוֹ (בָּמָה H1116, retained without K/Q unlike 32:13)—denoting either ‘their high places’ (fortified ridges/cultic strongholds) or Ugaritic-cognate ‘their backs’ (corroborated by Swete LXX ἐπὶ τὸν τράχηλον αὐτῶν ‘upon their neck,’ cf. Josh 10:24!). MORPHOLOGICAL MIS-TAG & GLOSS OVERRIDES: Token #15 לָךְ is a standard masculine singular (2ms) pausal form erroneously tagged Sp2fs in OSHB; overrides automated glosses ‘kinsman’ on עַם (#5) and ‘forasmuch as’ on עַל (#17). Zero biblical Qumran or Masada manuscripts survive across 33:25–29."
+    }
+  ]
+}

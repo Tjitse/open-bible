@@ -1,0 +1,146 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 62,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-62-P1",
+      "title": "Quiet Trust in God Alone Amid Treacherous Plots",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "PSA-62-P2",
+      "title": "Renewed Stillness and Call to Wholehearted Trust",
+      "start_verse": 6,
+      "end_verse": 9
+    },
+    {
+      "id": "PSA-62-P3",
+      "title": "Mortal Weightlessness Versus God’s Power and Steadfast Love",
+      "start_verse": 10,
+      "end_verse": 13
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-62-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster], according-to Jeduthun. A psalm [melody] of David.",
+      "literary": "For the choirmaster, according to Jeduthun. A psalm of David.",
+      "dynamic": "For the choir director, according to Jeduthun. A psalm of David.",
+      "exegetical_note": "Masoretic paragraph start; MT 62:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 62:2–13 = EV 62:1–12; Swete 61:1–13 aligns 1:1 with MT). Swete 61:1 reads Εἰς τὸ τέλος, ὑπὲρ Ἰδιθούν· ψαλμὸς τῷ Δαυείδ. Jeduthun (יְדוּתוּן, H3038; also in Ps 39:1; 77:1) was one of David’s three chief Levitical temple musicians alongside Asaph and Heman (1 Chr 16:41–42; 25:1–6), with עַל־יְדוּתוּן denoting either his musical guild or a liturgical style named after him. Book II Elohistic psalm: 7 occurrences of אֱלֹהִים, 1 of אֲדֹנָי (v. 13), and 0 of יְהוָה."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-62-P1",
+      "is_poetry": true,
+      "analytical": "Only toward God [is] silence [still-waiting] my soul;\nfrom him [comes] my salvation.",
+      "literary": "In God alone my soul keeps still;\nfrom him proceeds my deliverance.",
+      "dynamic": "In God alone my soul stays quiet;\nmy rescue comes from him.",
+      "exegetical_note": "MT 62:2 [EV 62:1]; Swete 61:2 (Οὐχὶ τῷ θεῷ ὑποταγήσεται ἡ ψυχή μου; παρ᾽ αὐτοῦ γὰρ τὸ σωτήριόν μου.). Introduces the psalm’s signature restrictive particle אַךְ (‘only, solely, surely,’ H389), which opens six verses across the poem (vv. 2, 3, 5, 6, 7, 10) to sharpen absolute allegiance. Abstract feminine noun דּוּמִיָּה (H1747, BDB ‘silence, still waiting, repose’) stands in predicate apposition to נַפְשִׁי (‘my soul’), portraying serene trust without anxious striving (note Swete turns the clause into a rhetorical question with ὑποταγήσεται ‘shall be subject’). Morphology note: מִמֶּנּוּ (‘from him,’ H4480) is unambiguously 3ms matching Swete παρ᾽ αὐτοῦ (automated OSHB parsers mis-tag the homographic form as 1cp Sp1cp here and in v. 6)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-62-P1",
+      "is_poetry": true,
+      "analytical": "Only he [is] my rock and my salvation,\nmy stronghold [high-fortress]; I shall not be-shaken greatly.",
+      "literary": "He alone is my Rock and my deliverance,\nmy high retreat; I shall not greatly totter.",
+      "dynamic": "He alone is my Rock and my rescue,\nmy safe stronghold; I will not badly stumble.",
+      "exegetical_note": "MT 62:3 [EV 62:2]; Swete 61:3 (καὶ γὰρ αὐτὸς ὁ θεός μου καὶ σωτήρ μου, ἀντιλήμπτωρ μου· οὐ μὴ σαλευθῶ ἐπὶ πλεῖον.). Preserves concrete Hebrew צוּרִי (‘my Rock,’ H6697; Swete abstracts to ὁ θεός μου) alongside מִשְׂגַּבִּי (‘my high stronghold,’ H4869). Adverbial feminine רַבָּה (‘greatly, much,’ H7227) qualifies Niphal אֶמּוֹט (מוֹט ‘totter, be shaken,’ H4131)—a qualifier triumphantly dropped when this refrain returns in v. 7, tracing the psalmist’s deepening composure."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-62-P1",
+      "is_poetry": true,
+      "analytical": "Until when will you assail [shout-at] a man—\nwill you murder [batter], all of you—\nlike a leaning wall, a pushed-in fence?",
+      "literary": "How long will you assault one man,\nall of you seeking to batter him down,\nlike a tilting wall or a caving stone fence?",
+      "dynamic": "How long will all of you gang up on one person,\ntrying to crush him down\nas though he were a leaning wall or a crumbling stone fence?",
+      "exegetical_note": "MT 62:4 [EV 62:3]; Swete 61:4 (ἕως πότε ἐπιτίθεσθε ἐπ᾽ ἄνθρωπον; φονεύετε πάντες ὡς τοίχῳ κεκλιμένῳ καὶ φραγμῷ ὠσμένῳ.). WLC marks a paseq after אָנָה and places a Codex L note (n=1) after עַל (before אִישׁ, where Codex L lacks maqqef); on the following verb תְּרָצְּחוּ, the Ben Asher vocalization in Codex L reads active Piel (‘you all murder/batter,’ matching Swete φονεύετε), whereas the Ben Naphtali tradition vocalized passive Pual (‘you will all be shattered/slain,’ taking the leaning-wall simile as the attackers’ doom). Hapax Polel תְּהוֹתְתוּ (הוּת, H2050, BDB ‘shout at / assail’; Swete ἐπιτίθεσθε ‘attack’) pairs with קִיר נָטוּי (‘a leaning wall,’ H7023 + H5186) and גָּדֵר הַדְּחוּיָה (‘a pushed/tottering stone fence,’ H1447 + Qal pass. ptc. דָּחָה H1760)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-62-P1",
+      "is_poetry": true,
+      "analytical": "Only from his lofty-place they have counseled to thrust-[him]-down; they delight-in falsehood;\nwith his mouth they bless,\nyet in their inward-part they curse.\nSelah",
+      "literary": "They scheme only to topple him from his high station; they take pleasure in deceit.\nWith their mouths they speak blessing,\nyet deep within they pronounce curses.\nSelah",
+      "dynamic": "Their only aim is to pull him down from his honored place; they relish telling lies.\nWith their lips they offer blessings,\nyet inside their hearts they curse him.\nSelah",
+      "exegetical_note": "MT 62:5 [EV 62:4]; Swete 61:5 (πλὴν τὴν τιμήν μου ἐβουλεύσαντο ἀπώσασθαι, ἔδραμον ἐν δίψει· τῷ στόματι αὐτῶν εὐλογοῦσαν, καὶ τῇ καρδίᾳ αὐτῶν κατηρῶντο. διάψαλμα.). WLC marks a paseq after מִשְּׂאֵתוֹ. Noun שְׂאֵת (H7613, ‘exaltation, dignity, lofty station’) + Hiphil inf. לְהַדִּיחַ (נָדַח ‘thrust down, banish,’ H5080) depicts a court conspiracy to unseat an honored leader. Notice MT בְּפִיו (‘with his mouth’—distributive singular, each conspirator with his own mouth; Swete harmonizes to plural τῷ στόματι αὐτῶν) paired with plural וּבְקִרְבָּם (‘and in their inward part’). Swete ἔδραμον ἐν δίψει (‘they ran in thirst’) read רָצוּ בְצָמָא for MT יִרְצוּ כָזָב (‘they delight in falsehood,’ רָצָה H7521 + כָּזָב H3577). First of two occurrences of סֶלָה (H5542; Swete διάψαλμα) in Psalm 62."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-62-P2",
+      "is_poetry": true,
+      "analytical": "Only for God be-still, my soul,\nfor from him [comes] my hope.",
+      "literary": "Keep still in God alone, O my soul,\nfor from him springs my hope.",
+      "dynamic": "Stay quiet in God alone, my soul,\nbecause my hope comes from him.",
+      "exegetical_note": "MT 62:6 [EV 62:5]; Swete 61:6 (πλὴν τῷ θεῷ ὑποτάγηθι, ψυχή μου, ὅτι παρ᾽ αὐτοῦ ἡ ὑπομονή μου.). Reprises v. 2 by converting the indicative declaration into direct self-exhortation via 2fs imperative דּוֹמִּי (BDB דָּמַם I, ‘be silent, still,’ H1826—distinct from homograph דָּמַם II ‘wail’ conflated in automated OSHB glosses) addressing feminine נַפְשִׁי (‘my soul’), and replacing יְשׁוּעָתִי (‘my salvation’) with תִּקְוָתִי (‘my hope, eager expectation,’ H8615). As in v. 2, מִמֶּנּוּ is unambiguously 3ms (‘from him,’ Swete παρ᾽ αὐτοῦ)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-62-P2",
+      "is_poetry": true,
+      "analytical": "Only he [is] my rock and my salvation,\nmy stronghold [high-fortress]; I shall not be-shaken.",
+      "literary": "He alone is my Rock and my deliverance,\nmy high retreat; I shall not totter.",
+      "dynamic": "He alone is my Rock and my rescue,\nmy safe stronghold; I will not stumble.",
+      "exegetical_note": "MT 62:7 [EV 62:6]; Swete 61:7 (ὅτι αὐτὸς θεός μου καὶ σωτήρ μου, ἀντιλήμπτωρ μου· οὐ μὴ μεταναστεύσω.). Repeats v. 3 verbatim except for omitting the qualifying adverb רַבָּה (‘greatly’), signaling quiet spiritual progression from ‘I shall not be greatly shaken’ (v. 3) to an unqualified ‘I shall not be shaken.’"
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-62-P2",
+      "is_poetry": true,
+      "analytical": "Upon God [rest] my salvation and my glory;\n[the] rock of my strength, my refuge [is] in God.",
+      "literary": "With God stand my deliverance and my honor;\nthe Rock of my strength, my shelter, is in God.",
+      "dynamic": "My rescue and my honor depend on God;\nmy strong Rock and my safe refuge are in God.",
+      "exegetical_note": "MT 62:8 [EV 62:7]; Swete 61:8 (ἐπὶ τῷ θεῷ τὸ σωτήριόν μου καὶ ἡ δόξα μου· ὁ θεὸς τῆς βοηθείας μου, καὶ ἡ ἐλπίς μου ἐπὶ τῷ θεῷ.). Piles up four protective metaphors—יֶשַׁע (‘salvation/deliverance,’ H3468), כָּבוֹד (‘glory/honor,’ H3519, answering the threat to his ‘lofty station’ in v. 5), צוּר־עֻזִּי (‘rock of my strength,’ H6697 + H5797), and מַחְסִי (‘my refuge,’ H4268)—in a tight chiasm framed by אֱלֹהִים."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-62-P2",
+      "is_poetry": true,
+      "analytical": "Trust in him at every time, [O] people;\npour-out before him your heart!\nGod [is] a refuge for us.\nSelah",
+      "literary": "Place your trust in him in every season, O people;\npour out your heart before his face;\nGod is our refuge.\nSelah",
+      "dynamic": "Put your trust in him in every season, you people;\npour out everything in your hearts before him—\nGod is where we run for safety.\nSelah",
+      "exegetical_note": "MT 62:9 [EV 62:8]; Swete 61:9 (ἐλπίσατε ἐπ᾽ αὐτόν, πᾶσα συναγωγὴ λαοῦ· ἐκχέετε ἐνώπιον αὐτοῦ τὰς καρδίας ὑμῶν· ὁ θεὸς βοηθὸς ἡμῶν. διάψαλμα.). WLC marks a paseq after עֵת. Shifts from private testimony to communal exhortation (עָם ‘O people,’ H5971; note Swete amplifies to πᾶσα συναγωγὴ λαοῦ ‘every assembly of the people,’ reading כָּל־עֲדַת). Concrete metaphor שִׁפְכוּ־לְפָנָיו לְבַבְכֶם (שָׁפַךְ ‘pour out’ like water, H8210; cf. 1 Sam 1:15; Lam 2:19) invites total emotional candor before God. Second and final סֶלָה (H5542; Swete διάψαλμα) in Psalm 62."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-62-P3",
+      "is_poetry": true,
+      "analytical": "Only a vapor [are] sons of humankind, a falsehood [are] sons of a man [of-rank];\nin [the] scales to go-up,\nthey [are lighter] than a vapor altogether.",
+      "literary": "Mere vapor are the lowly of humankind, a delusion are the highborn;\nplaced on the scales they tip upward—\ntogether they weigh less than a breath.",
+      "dynamic": "Ordinary mortals are nothing more than a fleeting breath, and prominent people are an illusion;\nput them on the scales and they float right up—\nall of them together weigh less than a puff of air.",
+      "exegetical_note": "MT 62:10 [EV 62:9]; Swete 61:10 (πλὴν μάταιοι οἱ υἱοὶ τῶν ἀνθρώπων, ψευδεῖς οἱ υἱοὶ τῶν ἀνθρώπων ἐν ζυγοῖς τοῦ ἀδικῆσαι, αὐτοὶ ἐκ ματαιότητος ἐπὶ τὸ αὐτό.). WLC marks a paseq after אַךְ. Final occurrence of Leitwort אַךְ pairs with wisdom Leitwort הֶבֶל (‘vapor, fleeting breath,’ H1892, twice in this verse; cf. Ps 39:6; Eccl 1:2) to contrast human fragility against God the unshakable Rock. Classic Hebrew social merism contrasts בְּנֵי־אָדָם (‘children of common humanity,’ H120) with בְּנֵי אִישׁ (‘children of men of rank/standing,’ H376; cf. Ps 49:3). On balance scales (מֹאזְנַיִם, H3976), going up (לַעֲלוֹת, H5927; Swete τοῦ ἀδικῆσαι ‘to do wrong’ read עַוְלָה) signifies having zero weight; comparative מִן in מֵהֶבֶל (‘lighter than a breath’) completes the vivid hyperbole."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-62-P3",
+      "is_poetry": true,
+      "analytical": "Do not trust in extortion [oppression],\nand in robbery do not place-empty-hope;\nwealth, when it bears-fruit [increases], do not set [your] heart [upon it].",
+      "literary": "Place no confidence in extortion,\nand pin no hollow hopes on plunder;\nthough wealth should flourish, keep your heart free from it.",
+      "dynamic": "Do not rely on extortion,\nand do not pin hollow hopes on stolen goods;\neven when your wealth grows rich, do not set your heart on it.",
+      "exegetical_note": "MT 62:11 [EV 62:10]; Swete 61:11 (μὴ ἐλπίζετε ἐπὶ ἀδικίαν, καὶ ἐπὶ ἁρπάγματα μὴ ἐπιποθεῖτε· πλοῦτος ἐὰν ῥέῃ, μὴ προστίθεσθε καρδίαν). WLC marks a paseq after חַיִל. Verbal wordplay ties denominative jussive אַל־תֶּהְבָּלוּ (הָבַל ‘become empty, indulge vain hope,’ H1891) directly back to double הֶבֶל in v. 10. Poetic verb יָנוּב (נוּב ‘bear fruit, flourish, increase,’ H5107) depicts growing חַיִל (‘wealth, resources,’ H2428), warning against trusting even lawful prosperity."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-62-P3",
+      "is_poetry": true,
+      "analytical": "One-thing God has spoken, two-things—this I have heard:\nthat strength [power] belongs to God,",
+      "literary": "A single word God spoke, and twofold I heard it:\nthat strength is God’s alone,",
+      "dynamic": "Once God has spoken, and twice I have heard this truth:\nall strength belongs to God,",
+      "exegetical_note": "MT 62:12 [EV 62:11]; Swete 61:12 (ἅπαξ ἐλάλησεν ὁ θεός, δύο ταῦτα ἤκουσα, ὅτι τὸ κράτος τοῦ θεοῦ,). WLC marks a paseq after אַחַת. Classic Northwest Semitic numerical staircase formula (x // x+1: אַחַת ... שְׁתַּיִם־זוּ, ‘once/one thing ... twice/two things’; cf. Job 33:14; 40:5; Prov 6:16; 30:15–31), introducing the paired theological climax of vv. 12–13: absolute power (עֹז, H5797) united with covenantal steadfast love (חֶסֶד, v. 13)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-62-P3",
+      "is_poetry": true,
+      "analytical": "and to you, Lord, [belongs] steadfast-love;\nfor you—you repay to each-man according-to his deed.",
+      "literary": "and steadfast love is yours, O Lord;\nfor you render to each one according to his deed.",
+      "dynamic": "and faithful, steadfast love is yours, Lord,\nbecause you repay everyone for what they have done.",
+      "exegetical_note": "MT 62:13 [EV 62:12]; Swete 61:13 (καὶ σοῦ, κύριε, τὸ ἔλεος, ὅτι σὺ ἀποδώσεις ἑκάστῳ κατὰ τὰ ἔργα αὐτοῦ.). Completes the twofold revelation opened in v. 12 by shifting into intimate second-person address to אֲדֹנָי (‘Lord,’ H136): true חֶסֶד (‘steadfast love,’ H2617—never the OSHB homograph trap ‘shame’) is inseparable from moral accountability, because Piel תְשַׁלֵּם (שָׁלַם ‘repay, render in full,’ H7999) vindicates the oppressed and holds the violent to account. Directly echoed via the LXX Greek in Paul’s courtroom maxim in Rom 2:6 (SR: ὃς ἀποδώσει ἑκάστῳ κατὰ τὰ ἔργα αὐτοῦ; cf. Matt 16:27; Prov 24:12)."
+    }
+  ]
+}

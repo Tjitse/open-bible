@@ -1,0 +1,287 @@
+{
+  "book_code": "DAN",
+  "book_name": "Daniel",
+  "chapter": 7,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DAN-07-P1",
+      "title": "Daniel’s Vision of the Four Beasts from the Sea",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "DAN-07-P2",
+      "title": "The Ancient of Days and One Like a Son of Man",
+      "start_verse": 9,
+      "end_verse": 14
+    },
+    {
+      "id": "DAN-07-P3",
+      "title": "Daniel’s Distress and the Angelic Summary",
+      "start_verse": 15,
+      "end_verse": 22
+    },
+    {
+      "id": "DAN-07-P4",
+      "title": "The Fourth Beast, the Little Horn, and the Everlasting Kingdom",
+      "start_verse": 23,
+      "end_verse": 28
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DAN-07-P1",
+      "is_poetry": false,
+      "analytical": "In [the] year one of Belshazzar king of Babylon, Daniel saw a dream and visions of his head upon his bed; then he wrote the dream, [the] sum of [the] matters he told.",
+      "literary": "In the first year of Belshazzar king of Babylon, Daniel saw a dream, with visions of his head upon his bed. Then he wrote out the dream, setting down the substance of its words.",
+      "dynamic": "In the first year of Babylon’s King Belshazzar, Daniel dreamed a dream, and night visions unfolded in his mind upon his bed. He then wrote the dream down, capturing the heart of the matter.",
+      "exegetical_note": "Chapter 7 opens the apocalyptic vision cycle (chs. 7–12) while remaining in Imperial Aramaic (the final chapter of the 2:4b–7:28 Aramaic core), forming a concentric chiasm with the four-kingdoms dream of chapter 2. Chronologically the narrative steps back from Darius and Cyrus (6:29) to Belshazzar’s accession year (ca. 553/552 BCE, as coregent under Nabonidus). Aramaic רֵאשׁ מִלִּין (‘head/sum of words’, H7217 + H4406) signals an authoritative summary of the nocturnal revelation. Note a striking date discrepancy in Swete Greek: Old Greek (Dan 7:1) matches MT with ‘first year’ (Ἔτους πρώτου), whereas Theodotion (Dat 7:1) reads ‘third year’ (Ἐν ἔτει τρίτῳ, apparently harmonizing with 8:1) and omits the closing summary clause."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DAN-07-P1",
+      "is_poetry": false,
+      "analytical": "Daniel answered and said: “I was seeing in my vision with the night, and behold, [the] four winds of the heavens [were] bursting-forth upon the great sea.",
+      "literary": "Daniel spoke out: “I watched in my vision during the night, as the four winds of heaven churned the great sea.",
+      "dynamic": "Daniel reported: “In my vision during the night, I watched as the four winds of heaven burst across the great sea.",
+      "exegetical_note": "Standard Aramaic introductory formula עָנֵה … וְאָמַר (‘answered and said’, H6032 + H560) launches Daniel’s first-person vision report, using periphrastic imperfective חָזֵה הֲוֵית (‘I was watching’, H2370 + H1934) and presentative וַאֲרוּ (‘and look/behold’, H718). Aphel feminine plural participle מְגִיחָן (גִּיחַ H1519, ‘bursting forth / stirring up’) depicts the four cosmic winds churning יַמָּא רַבָּא (‘the great sea’, H3221 + H7229)—evoking both the Mediterranean and the ancient Near Eastern symbol of turbulent chaos and hostile nations (cf. Isa 17:12–13; 57:20; Rev 13:1). Swete Old Greek (Dan 7:2) adds ‘upon my bed’ and translates ἐνέπεσον (‘fell upon’), while Theodotion (Dat 7:2) renders προσέβαλλον (‘dashed against’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DAN-07-P1",
+      "is_poetry": false,
+      "analytical": "And four great beasts [were] coming-up from the sea, differing this-one from this-one.",
+      "literary": "And four great beasts rose out of the sea, one unlike another.",
+      "dynamic": "Four huge beasts rose up out of the sea, each one unlike the others.",
+      "exegetical_note": "Feminine plural חֵיוָן רַבְרְבָן (‘four great beasts’, H2423 + H7260) emerge from the chaotic sea (Peal participle סָלְקָן, סְלִק H5559, ‘ascending’)—a stark thematic reversal of the gleaming metallic statue of chapter 2, exposing imperial power from heaven’s vantage point as predatory, beastly chaos (cf. Hos 13:7–8; Rev 13:1–2). Distributive שָׁנְיָן דָּא מִן־דָּא (‘differing one from another’, שְׁנָא H8133) prepares for the uniquely terrible fourth beast (vv. 7, 19, 23). Both Swete Old Greek (Dan 7:3, omitting ‘great’) and Theodotion (Dat 7:3) track MT closely."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DAN-07-P1",
+      "is_poetry": false,
+      "analytical": "The first [was] like a lion, and wings of an eagle [were] to it; I was seeing until its wings were plucked-off, and it was lifted-up from the earth and upon two-feet like a human it was made-to-stand, and a heart of a human was given to it.",
+      "literary": "The first resembled a lion, yet it bore the wings of an eagle. While I gazed, its wings were torn away; it was raised from the earth, set upright on two feet like a mortal, and given a human heart.",
+      "dynamic": "The first looked like a lion, with eagle wings sprouting from its sides. As I watched, those wings were ripped away; it was hoisted from the ground to stand upright on two feet like a person, and a human mind was placed in it.",
+      "exegetical_note": "Winged lions adorned Neo-Babylonian royal iconography (such as the Ishtar Gate reliefs) and echo Jeremiah’s paired metaphors for Nebuchadnezzar as lion and eagle (Jer 4:7; 48:40; 49:19, 22). Four passive verbs—Peil מְּרִיטוּ (מְרַט H4804, ‘were plucked off’), Peil נְטִילַת (נְטַל H5191, ‘was lifted up’), Hophal הֳקִימַת (קוּם H6966, ‘was made to stand’), and Peil יְהִיב (יְהַב H3052, ‘was given’)—function as divine passives pointing to God’s humbling and humanizing restoration of Nebuchadnezzar in chapter 4 (4:13, 31–33), where לְבַב אֱנָשׁ (‘a human heart/mind’, H3825 + H606) signifies restored human reason. Both Swete Old Greek (Dan 7:4) and Theodotion (Dat 7:4) render אַרְיֵה as feminine λέαινα (‘lioness’), aligning with feminine Aramaic חֵיוָה."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DAN-07-P1",
+      "is_poetry": false,
+      "analytical": "And behold, another beast, a second, resembling a bear; and to one side it was raised-up, and three ribs [were] in its mouth between its teeth; and thus they [were] saying to it: ‘Arise, devour much flesh!’",
+      "literary": "Then appeared a second beast, resembling a bear. It stood tilted on one side, gripping three ribs in its mouth between its teeth, and this command came to it: ‘Rise up; consume much flesh!’",
+      "dynamic": "Next came a second beast, shaped like a bear. It reared up on one side, clamping three ribs between the teeth in its jaws. It was given the order: ‘Rise up, and gorge yourself on flesh!’",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv שניה vs. Qere שִׁנַּהּ (‘its teeth’, H8128 + 3fs suffix, standard singular-looking orthography for Aramaic dual/plural before suffix; recurring in v. 19), followed here in the primary text. Hophal perfect הֳקִמַת (‘was raised up’) with וְלִשְׂטַר־חַד (‘on one side’, H7859) depicts either a lopsided stance (commonly connected with the ascendancy of Persia over Media within the Medo-Persian empire, cf. 8:3) or a crouching posture poised to strike. Three ribs (עִלְעִין H5967; note OG πλευρά echoes the same Greek noun used for ‘side’) symbolize conquered kingdoms (often associated with Lydia, Babylon, and Egypt). Impersonal plural participle אָמְרִין (‘they were saying’ = ‘it was told’) expresses heavenly permission for conquest (cf. Swete Old Greek Dan 7:5 singular εἶπεν vs. Theodotion Dat 7:5 plural ἔλεγον)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DAN-07-P1",
+      "is_poetry": false,
+      "analytical": "After this I was seeing, and behold, another like a leopard, and to it [were] four wings of a bird upon its back; and four heads [belonged] to the beast, and dominion was given to it.",
+      "literary": "Afterward, as I kept watching, another appeared resembling a leopard, with four wings of a bird across its back. That beast possessed four heads, and dominion was granted to it.",
+      "dynamic": "Then, as I watched again, a third beast appeared like a leopard, sporting four bird wings along its back. It carried four heads, and ruling power was handed to it.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv גביה vs. Qere גַּבַּהּ (‘its back’, H1355 + 3fs suffix), followed here in the primary text. Four wings (doubling the first beast’s two) heighten swiftness of conquest, while four heads anticipate the fourfold division of the third empire (compare the four horns of Greece in 8:8, 22; traditionally linked to Persia’s four kings of 11:2 or to Alexander the Great’s rapid conquests and the four Diadochi kingdoms). Peil passive וְשָׁלְטָן יְהִיב לַהּ (‘and dominion was given to it’, H7985 + H3052) underlines that even predatory empires rule only by divine grant. Swete Old Greek (Dan 7:6) omits the closing dominion clause, whereas Theodotion (Dat 7:6) preserves it (καὶ ἐξουσία ἐδόθη αὐτῇ)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DAN-07-P1",
+      "is_poetry": false,
+      "analytical": "After this I was seeing in [the] visions of the night, and behold, a fourth beast, terrifying and dreadful and exceedingly strong, and great teeth of iron [were] to it; devouring and crushing-in-pieces, and the remainder with its feet trampling; and it [was] different from all the beasts that [were] before it, and ten horns [were] to it.",
+      "literary": "Afterward, gazing into the night visions, I saw a fourth beast—fearsome, dread-inspiring, and immensely strong. Great teeth of iron filled its jaws; it devoured and shattered its prey, trampling the remnant beneath its feet. Unlike every beast that preceded it, it bore ten horns.",
+      "dynamic": "After this, as I watched in my night visions, a fourth beast appeared—terrifying, dreadful, and extraordinarily powerful. It had huge iron teeth with which it devoured and crushed its victims, trampling whatever remained underfoot. It was utterly unlike any beast that preceded it, and it had ten horns.",
+      "exegetical_note": "Double Masoretic Ketiv/Qere: (1) Ketiv רביעיה vs. Qere רְבִיעָאָה (‘fourth’, feminine ordinal H7244, recurring in v. 23; cf. 2:40); and (2) Ketiv ברגליה vs. Qere בְּרַגְלַהּ (‘with its feet’, H7271 + 3fs suffix). Both Qere forms are followed in the primary text. Unlike the previous three creatures, this monstrous fourth empire defies animal comparison, linking directly to the iron legs of chapter 2 through שִׁנַּיִן דִּי־פַרְזֶל (‘teeth of iron’, H8128 + H6523) and Haphel participle מַדֱּקָה (‘crushing in pieces’, דְּקַק H1855, echoing 2:40). Rare hapax adjective אֵימְתָנִי (‘dreadful / frightful’, H574) intensifies דְּחִילָה (‘terrifying’, H1763), and ten horns (קַרְנַיִן עֲשַׂר, H7162, later echoed in Rev 13:1) correspond to the ten toes of 2:41–42. Both Swete Old Greek (Dan 7:7) and Theodotion (Dat 7:7) align closely with MT (Theodotion omits ‘great’ before iron teeth)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DAN-07-P1",
+      "is_poetry": false,
+      "analytical": "I was considering the horns, and behold, another horn, a little-one, came-up among them, and three of the first horns were plucked-up from before it; and behold, eyes like [the] eyes of a human [were] in this horn, and a mouth speaking great-things.",
+      "literary": "While I stared closely at the horns, another horn—a small one—sprang up among them, and three of the earlier horns were torn out by the roots before it. On this horn were eyes like human eyes, and a mouth uttering grand boasts.",
+      "dynamic": "While I was studying the horns, another horn—a little one—sprang up among them, and three of the earlier horns were uprooted before it. This horn had eyes like human eyes and a mouth that spoke boastful, arrogant things.",
+      "exegetical_note": "Triple Masoretic Ketiv/Qere: (1) Ketiv ביניהון (masculine plural suffix) vs. Qere בֵּינֵיהֵן (feminine plural suffix ‘among them’, H997, agreeing grammatically with feminine קַרְנַיָּא); (2) Ketiv אתעקרו (3mp Ithpeel) vs. Qere אֶתְעֲקַרָה (3fp Ithpeel perfect of עֲקַר H6132, ‘were uprooted’, agreeing with feminine horns); and (3) Ketiv קדמיה vs. Qere קֳדָמַהּ (‘before it’, H6925 + 3fs suffix, recurring in v. 20). All three Qere forms are followed in the primary text. Hithpaal participle מִשְׂתַּכַּל (שְׂכַל H7920, ‘carefully observing’) zooms in on קֶרֶן אָחֳרִי זְעֵירָה (‘another little horn’, H7162 + H2192), whose human eyes denote shrewd intelligence and whose פֻם מְמַלִּל רַבְרְבָן (‘mouth speaking great/arrogant things’, H4449 + H7260) echoes in Rev 13:5 (στόμα λαλοῦν μεγάλα). Swete Old Greek (Dan 7:8) inserts ‘and many schemes were in its horns’ at the start and appends ‘and it made war against the holy ones’ from v. 21 at the end, whereas Theodotion (Dat 7:8) mirrors MT closely."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DAN-07-P2",
+      "is_poetry": true,
+      "analytical": "I was seeing until thrones were placed,\nand [the] Ancient of Days took-[his]-seat;\nhis garment [was] white as snow,\nand [the] hair of his head like pure wool;\nhis throne [was] flames of fire,\nits wheels [were] burning fire.",
+      "literary": "I watched until thrones were set,\nand the Ancient of Days took the throne;\nhis robe gleamed white as snow,\nthe hair of his head like unblemished wool;\nhis throne was tongues of flame,\nits wheels were burning fire.",
+      "dynamic": "As I kept watching, thrones were put in place,\nand the Ancient of Days sat down.\nHis robe was brilliant white, like snow,\nand the hair on his head was like spotless wool.\nHis throne blazed with shooting flames,\nand its wheels burned with roaring fire.",
+      "exegetical_note": "The vision shifts abruptly from earthly beasts to a luminous poetic theophany of the heavenly court (vv. 9–10). Plural Peil passive כָרְסָוָן רְמִיו (‘thrones were cast/placed’, H3764 + H7412; OG/Th θρόνοι ἐτέθησαν) indicates seats prepared for the divine judge and his heavenly council (cf. 1 Kgs 22:19; Ps 82:1; Rev 4:4; 20:4). KEY DIVINE TITLE: Aramaic עַתִּיק יוֹמִין (‘Ancient of Days’, H6268 + H3118; recurring in vv. 13, 22, anarthrous here, emphatic יוֹמַיָּא in vv. 13, 22) portrays God’s venerable eternity, purity, and supreme judicial wisdom—garbed כִּתְלַג חִוָּר (‘white as snow’, H8517 + H2358) with hair כַּעֲמַר נְקֵא (‘like pure wool’, H6015 + H5343; echoed in Rev 1:14 of the exalted Christ: αἱ τρίχες λευκαὶ ὡς ἔριον λευκὸν ὡς χιών). Fiery wheels (גַּלְגִּלּוֹהִי נוּר דָּלִק, H1535 + H1815) deliberately invoke Ezekiel’s mobile merkavah throne-chariot (Ezek 1:15–28; 10:2–13). Both Swete Old Greek (Dan 7:9) and Theodotion (Dat 7:9) closely preserve the poetic imagery."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DAN-07-P2",
+      "is_poetry": true,
+      "analytical": "A river of fire [was] streaming\nand coming-forth from before him;\na thousand thousands [were] ministering to him,\nand a myriad of myriads before him [were] standing;\nthe court sat, and books were opened.",
+      "literary": "A river of fire poured forth,\nstreaming out from his presence;\nthousands times thousands ministered to him,\nmyriads of myriads stood ready before him;\nthe court convened, and scrolls were opened.",
+      "dynamic": "A rushing river of fire poured out,\nstreaming straight from his presence.\nThousands multiplied by thousands waited on him,\nand myriad upon myriad stood at attention.\nThen the court convened, and the record books were opened.",
+      "exegetical_note": "Double Masoretic Ketiv/Qere: (1) Ketiv אלפים (showing the Hebrew masculine plural ending -îm) vs. Qere אַלְפִין (standard Aramaic plural -în, H506); and (2) Ketiv רבון vs. Qere רִבְבָן (‘myriads / ten thousands’, H7240). Both Qere forms are followed in the primary text. The fiery stream (נְהַר דִּי־נוּר, cf. Ps 50:3; 97:3) combines consuming holiness with an innumerable angelic court—Pael imperfect יְשַׁמְּשׁוּנֵּהּ (שְׁמַשׁ H8120, ‘ministered to him’, hapax in Biblical Aramaic; Th ἐλειτούργουν) paired with יְקוּמוּן (‘stood before him’ in judicial attendance, cf. Deut 33:2; 1 Kgs 22:19). Terse climax דִּינָא יְתִב וְסִפְרִין פְּתִיחוּ (‘the court sat and books were opened’, H1780 + H5609 + H6606) invokes heavenly scrolls recording human and imperial deeds (cf. Exod 32:32; Ps 69:29; Mal 3:16; directly echoed in Rev 20:12, καὶ βιβλία ἠνοίχθησαν). Both Swete Old Greek (Dan 7:10) and Theodotion (Dat 7:10) render closely."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DAN-07-P2",
+      "is_poetry": false,
+      "analytical": "I was seeing then, because-of [the] sound of the great words which the horn [was] speaking; I was seeing until the beast was slain, and its body was destroyed, and it was given to [the] burning of fire.",
+      "literary": "Then, at the sound of the insolent words the horn was uttering, I kept gazing until the beast was slain; its body was destroyed and handed over to the burning flame.",
+      "dynamic": "Then I kept watching because of the boastful words the horn was speaking. As I looked on, the beast was slain; its body was ruined and cast into a roaring fire.",
+      "exegetical_note": "Prose resumes briefly (vv. 11–12) to report the immediate execution of the heavenly court’s verdict. Repeated חָזֵה הֲוֵית (‘I kept watching’) frames the abrupt transition from boastful blasphemy to total annihilation through three passives: Peil קְטִילַת (קְטַל H6992, ‘was slain’), Hophal הוּבַד (אֲבַד H7, ‘was destroyed’), and Peil יְהִיבַת (‘was given’) לִיקֵדַת אֶשָּׁא (‘to the burning of fire’, H3346 + H785; echoed in Rev 19:20). Notice Swete Old Greek (Dan 7:11) renders ‘was slain’ with the vivid Hellenistic execution term ἀπετυμπανίσθη (‘was beaten to death / executed’), whereas Theodotion (Dat 7:11) renders ἀνῃρέθη (‘was done away with’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DAN-07-P2",
+      "is_poetry": false,
+      "analytical": "And [as for the] rest of the beasts, their dominion they caused-to-pass-away; yet a lengthening in life was given to them until a season and a time.",
+      "literary": "As for the remaining beasts, their dominion was stripped from them, though an extension of life was granted them for a set season and time.",
+      "dynamic": "As for the other beasts, their authority to rule was stripped away, though they were allowed to live on for a fixed span of time.",
+      "exegetical_note": "Impersonal 3mp Haphel perfect הֶעְדִּיו (עֲדָא H5709, ‘they removed / caused to pass away’) operates as a divine passive removing sovereign power from the first three beasts while sparing their continuing cultural/national existence (אַרְכָה בְחַיִּין, ‘a prolongation in life’, H754 + H2417) for a divinely bounded interval (עַד־זְמַן וְעִדָּן, H2166 + H5732). Swete Old Greek (Dan 7:12) renders שְׁאָר חֵיוָתָא idiomatically as τοὺς κύκλῳ αὐτοῦ (‘those around it’), whereas Theodotion (Dat 7:12) preserves τῶν λοιπῶν θηρίων (‘the remaining beasts’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DAN-07-P2",
+      "is_poetry": true,
+      "analytical": "I was seeing in [the] visions of the night,\nand behold, with [the] clouds of the heavens one like a son of man was coming;\nand up-to [the] Ancient of Days he reached,\nand before him they brought-him-near.",
+      "literary": "I kept watching in the visions of night,\nand with the clouds of heaven came one like a son of man;\nhe approached the Ancient of Days,\nand he was ushered into his presence.",
+      "dynamic": "As I gazed through my visions of the night,\none like a son of man advanced with the clouds of heaven.\nHe drew near to the Ancient of Days,\nand he was brought directly into his presence.",
+      "exegetical_note": "CANONICAL CRUX: Aramaic כְּבַר אֱנָשׁ (‘one like a son of man’, H1247 + H606, anarthrous lowercase) stands in deliberate contrast to the monstrous beasts of vv. 3–8, portraying a heavenly human-like figure riding עִם־עֲנָנֵי שְׁמַיָּא (‘with the clouds of heaven’—a cloud-chariot theophany exclusively associated with Yahweh elsewhere in the OT, cf. Ps 68:5; 104:3; Isa 19:1!). Impersonal Haphel הַקְרְבוּהִי (קְרַב H7127, ‘they brought him near’) depicts royal investiture before the Ancient of Days. MAJOR GREEK RECENSION DIVERGENCE: Swete Old Greek (Dan 7:13) reads ἐπὶ τῶν νεφελῶν τοῦ οὐρανοῦ ὡς υἱὸς ἀνθρώπου ἤρχετο, καὶ ὡς παλαιὸς ἡμερῶν παρῆν (‘on the clouds of heaven one like a son of man was coming, and AS an ancient of days he was present’—either an early scribal slip of ὡς for ἕως or a startling theological conflation identifying the son of man with the Ancient of Days!), whereas Theodotion (Dat 7:13) reads μετὰ τῶν νεφελῶν … καὶ ἕως τοῦ παλαιοῦ τῶν ἡμερῶν ἔφθασεν· καὶ προσήχθη αὐτῷ (‘with the clouds … and UP TO the ancient of days he arrived, and was brought near to him’), faithfully mirroring Aramaic עִם and וְעַד. Verified NT allusions draw on both streams: Mark 14:62 matches MT/Th (ἐρχόμενον μετὰ τῶν νεφελῶν τοῦ οὐρανοῦ), Matt 26:64 matches OG (ἐρχόμενον ἐπὶ τῶν νεφελῶν τοῦ οὐρανοῦ), and Rev 1:13–14 (ὅμοιον Ὑιῷ Ἀνθρώπου) blends the son of man with the white hair of the Ancient of Days (v. 9)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DAN-07-P2",
+      "is_poetry": true,
+      "analytical": "And to him was given dominion and honor and a kingdom,\nthat all the peoples, nations, and tongues should serve him;\nhis dominion [is] an everlasting dominion\nwhich will not pass-away,\nand his kingdom [is one] which will not be destroyed.",
+      "literary": "To him were granted dominion, honor, and a kingdom,\nso that every people, nation, and tongue would serve him.\nHis dominion is an everlasting dominion\nthat endures without passing away,\nand his kingdom will never be destroyed.",
+      "dynamic": "He received authority, splendor, and royal rule,\nso that every people, nation, and language would serve him.\nHis rule is an eternal dominion\nthat will never come to an end,\nand his kingdom can never be overthrown.",
+      "exegetical_note": "The investiture triad שָׁלְטָן וִיקָר וּמַלְכוּ (‘dominion, glory/honor, and kingdom’, H7985 + H3367 + H4437) transfers universal rule over כֹל עַמְמַיָּא אֻמַיָּא וְלִשָּׁנַיָּא (‘all peoples, nations, and languages’, echoing 3:4, 31; 6:26) to the one like a son of man. Notably, the verb יִפְלְחוּן (פְּלַח H6399, ‘serve / revere’) is used exclusively in Biblical Aramaic for religious/cultic service rendered to deity (cf. 3:12, 14, 17, 18, 28; 6:17, 21; 7:27)—a striking nuance captured by Swete Old Greek (Dan 7:14) λατρεύουσα (‘rendering worshipful service’; Theodotion Dat 7:14 δουλεύουσιν). The closing eternal-kingdom refrain echoes Nebuchadnezzar’s and Darius’s doxologies (3:33; 4:31; 6:27) and Daniel’s interpretation of the stone kingdom (2:44). A Masoretic petuchah paragraph break concludes the vision half of chapter 7."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DAN-07-P3",
+      "is_poetry": false,
+      "analytical": "Distressed was my spirit, I Daniel, in [the] midst of [its] sheath, and [the] visions of my head alarmed me.",
+      "literary": "My spirit, I Daniel, was deeply troubled inside its sheath, and the visions of my head left me dismayed.",
+      "dynamic": "As for me, Daniel, my spirit was deeply troubled within me, and the visions swirling in my head frightened me deeply.",
+      "exegetical_note": "A Masoretic petuchah opens the interpretation section (vv. 15–28). Hapax Ithpeel perfect אֶתְכְּרִיַּת (כְּרָא H3735, ‘was cut / grieved / distressed’) pairs with the remarkable Persian loanword בְּגוֹא נִדְנֶה (‘within [its] sheath’, H5085)—a vivid metaphor portraying the mortal body as the scabbard sheathing the human spirit (compare Swete Theodotion Dat 7:15 ἐν τῇ ἕξει μου ‘in my bodily frame’, while Old Greek Dan 7:15 paraphrases ἐν τούτοις ἐν τῷ ὁράματι τῆς νυκτός ‘in these things in the night vision’). Daniel’s alarm (יְבַהֲלֻנַּנִי, H927) echoes Nebuchadnezzar’s distress in 4:2."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DAN-07-P3",
+      "is_poetry": false,
+      "analytical": "I approached unto one of those-standing, and [the] certainty I sought from him concerning all this; and he spoke to me, and [the] interpretation of the matters he made-known to me:",
+      "literary": "I stepped up to one of the attendants standing near and sought from him the certainty of all these matters. He answered me and unfolded the interpretation of these matters:",
+      "dynamic": "I approached one of the attendants standing there and asked him what all of this truly meant. So he spoke to me and explained the interpretation of these matters:",
+      "exegetical_note": "Even inside the vision, Daniel steps forward to consult חַד מִן־קָאֲמַיָּא (‘one of those standing [in attendance]’, H6966, referring back to the myriads of angelic attendants in v. 10—inaugurating the angelus interpres motif carried forward by Gabriel in chs. 8–9 and Zechariah 1–6). Notice יַצִּיבָא (‘the certainty / reliable truth’, H3330) paired with Aramaic פְּשַׁר (‘interpretation’, H6591). Both Swete Old Greek (Dan 7:16) and Theodotion (Dat 7:16) mirror MT closely."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DAN-07-P3",
+      "is_poetry": false,
+      "analytical": "‘These great beasts, which [are] four—four kings will arise from the earth.",
+      "literary": "‘These great beasts, four in number, represent four kings who will rise from the earth.",
+      "dynamic": "‘These four huge beasts represent four kings who will rise from the earth.",
+      "exegetical_note": "The angelic interpreter offers an ultra-concise two-verse summary of the entire vision (vv. 17–18). Though MT explicitly reads אַרְבְּעָה מַלְכִין (‘four kings’, H4430), v. 23 equates the fourth beast with ‘a fourth kingdom’ (מַלְכוּ)—reflecting ancient Near Eastern royal solidarity between monarch and realm (compare 2:38–39). Both Swete Old Greek (Dan 7:17) and Theodotion (Dat 7:17) harmonize directly to τέσσαρες βασιλεῖαι (‘four kingdoms’), and Old Greek alters יְקוּמוּן (‘will arise’) to ἀπολοῦνται (‘will perish from the earth’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DAN-07-P3",
+      "is_poetry": false,
+      "analytical": "Yet [the] holy-ones of [the] Most-High will receive the kingdom, and will possess the kingdom until the age, even until [the] age of the ages.’",
+      "literary": "Yet the holy ones of the Most High will receive the kingdom and hold possession of it forever, even for all eternity.’",
+      "dynamic": "Yet the holy ones of the Most High will receive the kingdom and keep it forever—through all the ages to come.’",
+      "exegetical_note": "KEY PHRASE: Aramaic קַדִּישֵׁי עֶלְיוֹנִין (‘the holy ones of the Most High’, H6922 + H5946; recurring exclusively at vv. 18, 22, 25, 27) employs the rare plural form עֶלְיוֹנִין (literally ‘Most Highs’, an intensive plural of majesty comparable to Hebrew אֱלֹהִים, consistently rendered singular Ὑψίστου in both Swete Old Greek Dan 7:18 and Theodotion Dat 7:18). Scholars debate whether ‘holy ones’ refers directly to God’s faithful covenant people on earth (cf. Exod 19:6; Deut 33:3; Dan 8:24 ‘people of the holy ones’), to heavenly angelic hosts (cf. 4:10, 14; 8:13), or to Israel united with its heavenly vindicators—a rich corporate link with the ‘one like a son of man’ (vv. 13–14) and ‘the people of the holy ones’ (v. 27). Note emphatic double eternity עַד־עָלְמָא וְעַד עָלַם עָלְמַיָּא (‘forever, even forever and ever’, H5957)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DAN-07-P3",
+      "is_poetry": false,
+      "analytical": "Then I desired to gain-certainty concerning the fourth beast, which was different from all-of-them, exceedingly terrifying—its teeth of iron and its claws of bronze, devouring, crushing-in-pieces, and the remainder with its feet trampling—",
+      "literary": "Then I longed to learn the certainty of the fourth beast—so unlike every other, frightful beyond measure, armed with iron teeth and bronze claws, devouring and shattering, and trampling whatever remained beneath its feet—",
+      "dynamic": "Then I wanted to know the true meaning of the fourth beast, which was different from all the others and extraordinarily terrifying, with its iron teeth and bronze claws, devouring and crushing its victims and trampling whatever remained underfoot.",
+      "exegetical_note": "Double Masoretic Ketiv/Qere: (1) Ketiv כלהון (masculine plural suffix) vs. Qere כָּלְּהֵין (feminine plural suffix ‘all of them’, H3605, agreeing grammatically with feminine beasts); and (2) Ketiv שניה vs. Qere שִׁנַּהּ (‘its teeth’, H8128, as in v. 5). Both Qere forms are followed in the primary text. Daniel’s follow-up inquiry (Pael infinitive לְיַצָּבָא, יְצַב H3321, ‘to ascertain with certainty’) adds a graphic detail not previously listed in v. 7: וְטִפְרַיהּ דִּי־נְחָשׁ (‘and its claws of bronze’, H2953 + H5174, cognate with Nebuchadnezzar’s eagle-like talons in 4:30!). Both Swete Old Greek (Dan 7:19) and Theodotion (Dat 7:19) preserve the bronze claws (οἱ ὄνυχες αὐτοῦ χαλκοῖ)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "DAN-07-P3",
+      "is_poetry": false,
+      "analytical": "and concerning the ten horns that [were] on its head, and the other that came-up, and before it three fell—even that horn which had eyes and a mouth speaking great-things, and its appearance [was] greater than its companions.",
+      "literary": "and concerning the ten horns upon its head, and the other horn that sprouted up while three fell before it—that horn possessing eyes and a mouth uttering boastful speech, whose appearance loomed larger than its fellows.",
+      "dynamic": "I also wanted to know about the ten horns on its head and about the other horn that sprang up, while three collapsed before it—that horn with eyes and a mouth speaking boastful things, which looked more imposing than the others.",
+      "exegetical_note": "Double Masoretic Ketiv/Qere: (1) Ketiv ונפלו (3mp) vs. Qere וּנְפַלָה (3fp Peal perfect of נְפַל H5308, ‘and fell’, agreeing with feminine horns); and (2) Ketiv קדמיה vs. Qere קֳדָמַהּ (‘before it’, H6925, as in v. 8). Both Qere forms are followed in the primary text. Again Daniel adds fresh detail beyond v. 8: וְחֶזְוַהּ רַב מִן־חַבְרָתַהּ (‘and its appearance was greater than its fellows’, H2376 + H7229 + H2273), showing how the initially ‘little’ horn swelled in menacing stature. Both Swete Old Greek (Dan 7:20) and Theodotion (Dat 7:20) mirror MT closely (Theodotion omits the numeral ‘three’ here)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "DAN-07-P3",
+      "is_poetry": false,
+      "analytical": "I was seeing, and that horn [was] making war with [the] holy-ones and prevailing over them,",
+      "literary": "As I watched, that horn waged battle against the holy ones and overpowered them,",
+      "dynamic": "As I watched, that horn waged war against the holy ones and was overcoming them,",
+      "exegetical_note": "A further dramatic detail omitted from vv. 8–11 emerges here: the arrogant horn actively waged war (עָבְדָה קְרָב, H5648 + H7129) against the holy ones and prevailed over them (וְיָכְלָה לְהוֹן, יְכֵל H3202)—language directly echoed in the Byzantine/Majority text of Rev 13:7 (ποιῆσαι πόλεμον μετὰ τῶν ἁγίων καὶ νικῆσαι αὐτούς; clause omitted in SR-GNT). Both Swete Old Greek (Dan 7:21) and Theodotion (Dat 7:21) align closely with MT."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "DAN-07-P3",
+      "is_poetry": false,
+      "analytical": "until the Ancient of Days came, and the judgment was given for [the] holy-ones of [the] Most-High, and the time arrived, and the kingdom the holy-ones possessed.",
+      "literary": "until the Ancient of Days arrived, and judgment was pronounced for the holy ones of the Most High; then the appointed time came, and the holy ones took possession of the kingdom.",
+      "dynamic": "until the Ancient of Days arrived and delivered a verdict favoring the holy ones of the Most High; then the moment came for them to claim the kingdom.",
+      "exegetical_note": "The persecution ends abruptly when the Ancient of Days intervenes (עַד דִּי־אֲתָה עַתִּיק יוֹמַיָּא, H858). Aramaic וְדִינָא יְהִב לְקַדִּישֵׁי עֶלְיוֹנִין can signify either judicial vindication (‘judgment was rendered in favor of the holy ones’, matching the courtroom trial of vv. 9–10) or delegated judicial authority (‘judgment was entrusted to the holy ones’, cf. Rev 20:4; 1 Cor 6:2), with the former primary in context as the horn is condemned and the holy ones take possession (Haphel perfect הֶחֱסִנוּ, חֲסַן H2631) of the kingdom. Both Swete Old Greek (Dan 7:22) and Theodotion (Dat 7:22) read active ἔδωκεν (‘he gave judgment to the holy ones’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "DAN-07-P4",
+      "is_poetry": true,
+      "analytical": "Thus he said: ‘The fourth beast—\na fourth kingdom will be on the earth,\nwhich will be different from all the kingdoms,\nand it will devour all the earth, and tread-it-down, and crush-it-in-pieces.",
+      "literary": "He answered me thus: ‘That fourth beast\nwill be a fourth kingdom upon the earth,\nunlike every other kingdom;\nit will devour the entire earth, tread it down, and crush it fine.",
+      "dynamic": "Then he explained: ‘That fourth beast\nrepresents a fourth kingdom to rise on earth;\nit will stand apart from every other realm,\nswallowing the whole earth, trampling it flat, and shattering it to fragments.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv רביעיא vs. Qere רְבִיעָאָה (‘fourth’, feminine ordinal H7244, as in v. 7), followed here in the primary text. The angel’s detailed interpretation shifts into rhythmic poetic oracle lines (vv. 23–27). Three relentless imperfects—תֵאכֻל (‘will devour’, H399), תְדוּשִׁנַּהּ (‘will thresh/trample it’, דּוּשׁ H1759), and תַדְּקִנַּהּ (‘will crush it fine’, דְּקַק H1855)—describe global imperial devastation (historically identified across Jewish and Christian interpretation either with Rome, following the sequence Babylon–Medo-Persia–Greece–Rome, or with Greece/the Seleucids in the sequence Babylon–Media–Persia–Greece). Swete Old Greek (Dan 7:23) and Theodotion (Dat 7:23) align closely with MT."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "DAN-07-P4",
+      "is_poetry": true,
+      "analytical": "And [as for] the ten horns—out of this kingdom ten kings will arise,\nand another will arise after them;\nand he will be different from the former-ones,\nand three kings he will put-down.",
+      "literary": "The ten horns signify ten kings emerging from this kingdom,\nand after them another ruler will step forward;\nhe will differ from those before him,\nand he will bring low three kings.",
+      "dynamic": "Those ten horns stand for ten rulers rising out of this kingdom,\nfollowed afterward by yet another;\nhe will be unlike the kings who preceded him,\nand he will topple three monarchs.",
+      "exegetical_note": "Aramaic מִנַּהּ מַלְכוּתָה (‘out of it, [that is] the kingdom’) clarifies that the ten horns symbolize ten successive or federated rulers emerging from the fourth empire, followed by an eleventh king (the little horn of v. 8) who subdues/humbles (Haphel imperfect יְהַשְׁפִּל, שְׁפַל H8214) three kings. Notably, both Swete Old Greek (Dan 7:24, διοίσει κακοῖς ὑπὲρ τοὺς πρώτους) and Theodotion (Dat 7:24, ὑπεροίσει κακοῖς πάντας τοὺς ἔμπροσθεν) add an explanatory qualifier κακοῖς (‘in evils’) to יִשְׁנֵא (‘he will differ’; Theodotion also adds ‘all’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "DAN-07-P4",
+      "is_poetry": true,
+      "analytical": "And words against [the] Most-High he will speak,\nand [the] holy-ones of [the] Most-High he will wear-out,\nand he will intend to change times and law;\nand they will be given into his hand until a time, and times, and half a time.",
+      "literary": "He will speak defiant words against the Most High\nand wear down the holy ones of the Most High,\nplotting to alter the appointed times and law;\nthey will be placed into his grasp for a time, times, and half a time.",
+      "dynamic": "He will speak words of defiance against the Most High\nand wear down the holy ones of the Most High,\nattempting to alter the sacred times and the law;\nand they will be handed over to his power for a time, times, and half a time.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv עליא vs. Qere עִלָּאָה (‘the Most High’, H5943, contrasting directly with plural עֶלְיוֹנִין in the parallel clause), followed here in the primary text. Four escalating acts of hubris define the tyrant: blaspheming לְצַד עִלָּאָה (‘at the side of / against the Most High’, H6655 + H5943), systematically wearing down (Pael יְבַלֵּא, בְּלָא H1080) the holy ones, plotting (יִסְבַּר, סְבַר H5452) to alter זִמְנִין וְדָת (‘appointed times/festivals and law’, H2166 + H1882—historically echoing Antiochus IV Epiphanes’ suppression of Sabbath, festivals, and Torah in 167–164 BCE, and typologically echoed in end-time apocalypticism), and exercising strictly limited domination עַד־עִדָּן וְעִדָּנִין וּפְלַג עִדָּן (‘for a time, times [dual/two], and half a time’ = 3.5 periods/years, H5732 + H6387; cf. Dan 12:7 and Rev 12:14 καιρὸν καὶ καιροὺς καὶ ἥμισυ καιροῦ). Notice plural passive יִתְיַהֲבוּן (‘they [the holy ones, or times and law] will be given’): Swete Old Greek (Dan 7:25) supplies πάντα (‘all things will be delivered into his hands’) and renders κατατρίψει, while Theodotion (Dat 7:25) renders παλαιώσει and singular δοθήσεται."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "DAN-07-P4",
+      "is_poetry": true,
+      "analytical": "Yet the court will sit,\nand his dominion they will cause-to-pass-away,\nto destroy and to cause-to-perish until the end.",
+      "literary": "Yet the court will convene to judge,\nand his dominion will be stripped away—\nannihilated and ruined to the very end.",
+      "dynamic": "Yet the court of heaven will convene,\ntearing away his dominion\nand wiping it out completely for good.",
+      "exegetical_note": "Mirroring v. 10, the divine courtroom intervenes (וְדִינָא יִתִּב), stripping the tyrant’s dominion via impersonal Haphel יְהַעְדּוֹן (עֲדָא H5709) and stacked Haphel infinitives לְהַשְׁמָדָה וּלְהוֹבָדָה (‘to destroy and annihilate’, שְׁמַד H8046 + אֲבַד H7) עַד־סוֹפָא (‘to the very end / completely’, H5491). Both Swete Old Greek (Dan 7:26, oddly translating βουλεύσονται μιᾶναι ‘will plan to defile’ for לְהַשְׁמָדָה) and Theodotion (Dat 7:26, τοῦ ἀφανίσαι καὶ τοῦ ἀπολέσαι) preserve the final verdict."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "DAN-07-P4",
+      "is_poetry": true,
+      "analytical": "And the kingdom and the dominion\nand [the] greatness of [the] kingdoms under all the heavens\nwas given to [the] people of [the] holy-ones of [the] Most-High;\nhis kingdom [is] an everlasting kingdom,\nand all the dominions will serve and obey him.’",
+      "literary": "Then the kingdom, the dominion,\nand the splendor of every realm beneath the heavens\nwill be entrusted to the people of the holy ones of the Most High.\nHis kingdom is an everlasting kingdom,\nand every dominion will serve and obey him.’",
+      "dynamic": "Then royal power, authority,\nand the majesty of every kingdom beneath the sky\nwill belong to the people of the holy ones of the Most High.\nHis reign will endure forever,\nand every governing power will serve and obey him.’",
+      "exegetical_note": "Prophetic Peil perfect יְהִיבַת (‘was given’ = certain future ‘will be given’) transfers every earthly kingdom to לְעַם קַדִּישֵׁי עֶלְיוֹנִין (‘the people of the holy ones of the Most High’, H5972 + H6922 + H5946)—a construct chain understood either epexegetically (‘the people who are the holy ones of the Most High’, identifying Israel with the holy ones of vv. 18, 22, 25; cf. OG λαῷ ἁγίῳ ὑψίστῳ) or possessively (‘the earthly people belonging to the heavenly holy ones of the Most High’; Theodotion Dat 7:27 simplifies to ἁγίοις Ὑψίστου). The 3ms suffixes in מַלְכוּתֵהּ (‘his/its kingdom’) and לֵהּ (‘him/it’) refer back either to the Most High or to the collective singular noun עַם (‘people’, uniting God’s sovereign reign with his redeemed people). Closing Hithpaal יִשְׁתַּמְּעוּן (שְׁמַע H8086, ‘will show themselves obedient’) pairs with cultic יִפְלְחוּן (‘will serve’, echoing v. 14). Note that both Swete Old Greek (Dan 7:27) and Theodotion (Dat 7:27) attach the opening clause of MT v. 28 (‘Here is the end of the matter’) to the end of v. 27."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "DAN-07-P4",
+      "is_poetry": false,
+      "analytical": "Thus-far [is] the end of the matter. I, Daniel—greatly my thoughts alarmed me, and my splendor was changed upon me; yet the matter in my heart I kept.”",
+      "literary": "Here stands the end of the account. My thoughts shook me greatly—I, Daniel—and the color drained from my face; yet I guarded the word within my heart.”",
+      "dynamic": "Here the account ends. As for me, Daniel, my thoughts deeply troubled me and my face turned pale, yet I guarded the whole matter inside my heart.”",
+      "exegetical_note": "LANGUAGE BOUNDARY MILESTONE: Verse 7:28 concludes the entire Biblical Aramaic section of Daniel (2:4b–7:28, totaling 200 verses and 3,599 tokens); at 8:1 the book switches back to Biblical Hebrew and remains in Hebrew through 12:13. Formal colophon עַד־כָּה סוֹפָא דִי־מִלְּתָא (‘up to here is the end of the matter’, H5705 + H3542 + H5491 + H4406) closes the Aramaic vision (transferred to the end of v. 27 in both Swete Old Greek and Theodotion). Aramaic וְזִיוַי יִשְׁתַּנּוֹן עֲלַי (‘my brightness/color changed upon me’, H2122 + H8133, identical idiom to Belshazzar’s blanching in 5:6, 9) shows the seer’s visceral awe, while וּמִלְּתָא בְּלִבִּי נִטְרֵת (‘and I treasured/kept the word in my heart’, נְטַר H5202; OG ἐστήριξα, Th διετήρησα) echoes Jacob in Gen 37:11 and foreshadows Mary in Luke 2:19, 51. A Masoretic petuchah paragraph break closes chapter 7."
+    }
+  ]
+}

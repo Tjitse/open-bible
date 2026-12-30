@@ -1,0 +1,467 @@
+{
+  "book_code": "DEU",
+  "book_name": "Deuteronomy",
+  "chapter": 1,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DEU-01-P1",
+      "title": "Superscription: Moses Expounds the Law in Transjordan",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "DEU-01-P2",
+      "title": "Yahweh’s Command to Depart from Horeb",
+      "start_verse": 6,
+      "end_verse": 8
+    },
+    {
+      "id": "DEU-01-P3",
+      "title": "Appointment of Tribal Leaders and Impartial Judges",
+      "start_verse": 9,
+      "end_verse": 18
+    },
+    {
+      "id": "DEU-01-P4",
+      "title": "Arrival at Kadesh-barnea and the Twelve Scouts",
+      "start_verse": 19,
+      "end_verse": 25
+    },
+    {
+      "id": "DEU-01-P5",
+      "title": "Israel’s Unbelief and Moses’s Assurance",
+      "start_verse": 26,
+      "end_verse": 33
+    },
+    {
+      "id": "DEU-01-P6",
+      "title": "Yahweh’s Oath of Judgment on the Rebellious Generation",
+      "start_verse": 34,
+      "end_verse": 40
+    },
+    {
+      "id": "DEU-01-P7",
+      "title": "Israel’s Presumptuous Attack and Defeat at Hormah",
+      "start_verse": 41,
+      "end_verse": 46
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DEU-01-P1",
+      "is_poetry": false,
+      "analytical": "These [are] the words which Moses spoke to all Israel across [beyond] the Jordan in the wilderness, in the Arabah, opposite Suph, between Paran and Tophel, and Laban, and Hazeroth, and Di-zahab.",
+      "literary": "These are the words that Moses spoke to all Israel beyond the Jordan in the wilderness, in the Arabah opposite Suph, between Paran and Tophel, Laban, Hazeroth, and Di-zahab.",
+      "dynamic": "These are the words that Moses spoke to all Israel east of the Jordan River in the wilderness, in the Arabah Valley opposite Suph, between Paran and Tophel, Laban, Hazeroth, and Di-zahab.",
+      "exegetical_note": "WLC opens the fifth book of the Torah with a paragraph start and the incipit אֵלֶּה הַדְּבָרִים (‘These are the words’; דָּבָר H1697), which supplies the traditional Hebrew title Devarim (‘Words’); the English title Deuteronomy derives via Latin from the Greek Septuagint title Δευτερονόμιον (‘Second Law,’ drawn from LXX Deut 17:18 τὸ δευτερονόμιον ‘copy of this law’). The geographical idiom בְּעֵבֶר הַיַּרְדֵּן (עֵבֶר H5676, ‘beyond/across the Jordan’) regularly designates Transjordan (east of the Jordan, explicitly glossed as ‘in the land of Moab’ at 1:5 and ‘toward the sunrise’ at 4:41) from the vantage point of settled Cisjordan. מִדְבָּר (H4057a) means ‘wilderness’ (overriding automated homograph gloss ‘mouth’). מוֹל סוּף (‘opposite Suph,’ H5489) refers to an otherwise obscure Transjordanian locality (cf. Num 21:14 סוּפָה; overriding automated gloss ‘Red Sea’); Swete LXX reads πλησίον τῆς ἐρυθρᾶς (‘near the Red [Sea]’) and renders דִּי זָהָב (lit. ‘of gold,’ H1774) as Καταχρύσεα. Seven wilderness/Arabah landmarks orient Israel on the Plains of Moab. CHAPTER AUDIT: Deuteronomy 1 comprises 46 prose verses (0 poetic), 654 WLC tokens, strictly 24× H3068 (יְהוָה), 14× H430 (אֱלֹהִים, all ‘God’), 0 Ketiv/Qere pairs, 1 WLC paragraph start (v. 1), and 46/46 Swete LXX verse alignment. VERIFIED QUMRAN DSS BOUNDS FOR DEUTERONOMY 1 (DJD I, III, XIV): 4QDeutʰ (4Q35) is extant strictly at 1:1–17, 22–23, 29–41, 43–46; 1QDeutᵇ (1Q5) at 1:7–13; 2QDeutᵃ (2Q10) at 1:7–9; and 1QDeutᵃ (1Q4) at 1:22–25."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DEU-01-P1",
+      "is_poetry": false,
+      "analytical": "Eleven days [is the journey] from Horeb [by the] way of Mount Seir as far as Kadesh-barnea.",
+      "literary": "From Horeb to Kadesh-barnea by way of Mount Seir is a journey of eleven days.",
+      "dynamic": "Normally it takes eleven days to travel from Horeb to Kadesh-barnea by way of Mount Seir.",
+      "exegetical_note": "A pointed geographical parenthesis (אַחַד עָשָׂר יוֹם מֵחֹרֵב ‘eleven days from Horeb’) juxtaposed directly against the ‘fortieth year’ of v. 3, underscoring the tragic irony that an eleven-day march stretched into nearly forty years because of rebellion at Kadesh-barnea (קָדֵשׁ בַּרְנֵעַ H6947, overriding automated etymology gloss ‘sacred’). Throughout Deuteronomy (1:2, 6, 19; 4:10, 15; 5:2; 9:8; 18:16; 29:1), the covenant mountain is consistently named Horeb (חֹרֵב H2722; Sinai occurs only once at 33:2). Swete LXX reads ἐν Χωρήβ (‘in Horeb’) rather than MT ‘from Horeb.’ 4QDeutʰ (4Q35) is extant across 1:1–17."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DEU-01-P1",
+      "is_poetry": false,
+      "analytical": "And it came to pass in [the] fortieth year, in [the] eleventh month, on [the] first [day] of the month, Moses spoke to [the] sons of Israel according to all that YHWH had commanded him for them,",
+      "literary": "In the fortieth year, in the eleventh month, on the first day of the month, Moses spoke to the people of Israel according to all that Yahweh had commanded him for them,",
+      "dynamic": "Yet on the first day of the eleventh month in the fortieth year, Moses spoke to the Israelites, telling them everything that Yahweh had commanded him to pass on to them.",
+      "exegetical_note": "Marks the exact chronological setting of Moses’s farewell discourses: Year 40, Month 11 (Shebat), Day 1—roughly two months before Israel crosses the Jordan (Josh 4:19) and shortly before Moses’s death (Deut 34:8). The archaic numeral בְּעַשְׁתֵּי־עָשָׂר (‘in the eleventh,’ H6249 + H6240, cognate with Akkadian išten-šeret) is a well-attested biblical Hebrew form for eleven. Contains the first of 24 occurrences of the Tetragrammaton יְהוָה (H3068) in chapter 1 (548× H3068 + 2× H3069 = 550× in Deuteronomy; rendered YHWH in OAV and Yahweh in OLV/ODV per Charter §5.1). Swete LXX adds πάντας (‘to all the sons of Israel’). 4QDeutʰ (4Q35) is extant across 1:1–17."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DEU-01-P1",
+      "is_poetry": false,
+      "analytical": "after his striking Sihon king of the Amorites, who was dwelling in Heshbon, and Og king of Bashan, who was dwelling in Ashtaroth, at Edrei.",
+      "literary": "after he struck down Sihon king of the Amorites, who lived in Heshbon, and Og king of Bashan, who lived in Ashtaroth and at Edrei.",
+      "dynamic": "This took place after he had defeated Sihon king of the Amorites, who ruled in Heshbon, and Og king of Bashan, who ruled in Ashtaroth and at Edrei.",
+      "exegetical_note": "Hiphil infinitive construct הַכֹּתוֹ (נָכָה H5221 + 3ms suffix, ‘after his striking/defeating’) refers to Moses leading Israel in the Transjordanian victories narrated in Num 21:21–35 and recapped in Deut 2:26–3:11. The closing prepositional pair בְּעַשְׁתָּרֹת בְּאֶדְרֶעִי (‘in Ashtaroth, in Edrei’) stands asyndetically in MT without a conjunction (Swete LXX supplies καί, ‘in Ashtaroth and in Edrei’); Ashtaroth was Og’s royal capital while Edrei was his secondary residence and the site of his decisive defeat (Deut 3:1; Josh 12:4; 13:12). Both gentilic הָאֱמֹרִי (‘the Amorite[s],’ collective singular) and regional הַבָּשָׁן (‘Bashan’) carry the Hebrew definite article. 4QDeutʰ (4Q35) is extant across 1:1–17."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DEU-01-P1",
+      "is_poetry": false,
+      "analytical": "Across [beyond] the Jordan, in [the] land of Moab, Moses undertook [to] make-plain [expound] this instruction [law], saying:",
+      "literary": "Beyond the Jordan, in the land of Moab, Moses undertook to expound this law:",
+      "dynamic": "East of the Jordan, in the land of Moab, Moses began to explain this law clearly:",
+      "exegetical_note": "Closes the third-person superscription (vv. 1–5) and launches Moses’s First Address (1:6–4:40). The rare verbal pairing הוֹאִיל מֹשֶׁה בֵּאֵר unites Hiphil יָאַל (H2974, ‘undertake, resolve, begin’; Swete LXX ἤρξατο ‘began’) with Piel בָּאַר (H874, ‘make plain, expound, clarify’; Swete LXX διασαφῆσαι)—a verb appearing only 3× in the entire OT (here, Deut 27:8 of inscribing Torah legibly on stone, and Hab 2:2 of writing a vision plainly on tablets). Locked noun תּוֹרָה (H8451, ‘instruction / law’) here encompasses Moses’s covenantal exposition of the Horeb revelation for the new generation. 4QDeutʰ (4Q35) is extant across 1:1–17."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DEU-01-P2",
+      "is_poetry": false,
+      "analytical": "YHWH our God spoke to us in Horeb, saying, “Enough for you [pl.] [is] dwelling at this mountain.",
+      "literary": "Yahweh our God spoke to us at Horeb: “You have remained long enough at this mountain.",
+      "dynamic": "Yahweh our God spoke to us at Horeb and said, “You have stayed at this mountain long enough.",
+      "exegetical_note": "Moses begins his first-person historical prologue (1:6–3:29) directly after the v. 5 colon; throughout Deuteronomy’s extended speeches, Moses’s framing monologue stands as the primary voice while embedded speeches are enclosed in curly quotation marks. Contains the first Deuteronomic occurrence of the signature covenant title יְהוָה אֱלֹהֵינוּ (‘Yahweh our God’; H3068 + H430, overriding automated gloss ‘rulers; judges; divine ones’ on אֱלֹהִים). The idiom רַב־לָכֶם שֶׁבֶת (lit. ‘much/enough to you [is] sitting/dwelling’; רַב H7227, overriding automated gloss ‘chief’; Swete LXX Ἱκανούσθω ὑμῖν) recurs at 2:3 and 3:26, recalling Israel’s eleven-month encampment at Sinai/Horeb (Exod 19:1 to Num 10:11). 4QDeutʰ (4Q35) is extant across 1:1–17."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DEU-01-P2",
+      "is_poetry": false,
+      "analytical": "Turn and set-out for yourselves and go [to the] hill-country of the Amorites, and to all its neighbors in the Arabah, in the hill-country, and in the lowland [Shephelah], and in the Negev, and on [the] coast of the sea, [the] land of the Canaanites, and the Lebanon, as far as the great river, [the] river Euphrates.",
+      "literary": "Turn and break camp, and go to the hill country of the Amorites and to all their neighbors in the Arabah, in the hill country, in the lowland, in the Negev, and by the seacoast, the land of the Canaanites, and Lebanon, as far as the great river, the river Euphrates.",
+      "dynamic": "Break camp and move on! Head for the hill country of the Amorites and all the neighboring regions: the Arabah Valley, the central hills, the western foothills, the southern Negev, and the Mediterranean coast—the entire land of the Canaanites, and Lebanon, all the way to the great Euphrates River.",
+      "exegetical_note": "Three rapid Qal plural imperatives (פְּנוּ וּסְעוּ לָכֶם וּבֹאוּ, with ethical dative לָכֶם on נָסַע H5265 ‘pull up tent pegs / break camp’) launch the march from Horeb. The verse outlines the classic fivefold geographical inventory of Cisjordanian Canaan: the Arabah rift valley (עֲרָבָה H6160), the central highlands (הַר H2022), the western foothills/Shephelah (שְׁפֵלָה H8219), the arid southland/Negev (נֶגֶב H5045), and the Mediterranean coast (חוֹף הַיָּם H2348 + H3220), extending northward to Lebanon (Swete LXX Ἀντιλίβανον) and the idealized northern boundary of the Euphrates (פְּרָת H6578, echoing Gen 15:18). Extant in 4QDeutʰ (4Q35, 1:1–17), 1QDeutᵇ (1Q5, 1:7–13), and 2QDeutᵃ (2Q10, 1:7–9)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DEU-01-P2",
+      "is_poetry": false,
+      "analytical": "See, I have set before you [pl.] the land; go-in and take-possession-of the land which YHWH swore to your fathers—to Abraham, to Isaac, and to Jacob—to give to them and to their seed [offspring] after them.”",
+      "literary": "Look, I have laid the land before you. Enter and take possession of the land that Yahweh swore to your fathers—Abraham, Isaac, and Jacob—to give to them and to their offspring after them.”",
+      "dynamic": "Look, I have placed this land right before you. Go in and take possession of the land that Yahweh swore to give to your ancestors—Abraham, Isaac, and Jacob—and to their descendants after them.”",
+      "exegetical_note": "Opens with singular Qal imperative רְאֵה (‘See,’ H7200, functioning as an emphatic attention particle before 2mp לִפְנֵיכֶם; Swete LXX pluralizes to ἴδετε) and perfect of certainty נָתַתִּי (‘I have set/given,’ H5414; Swete LXX shifts to 3ms παραδέδωκεν ‘he has delivered’). Within his own direct speech, Yahweh refers to himself in the third person as יְהוָה (H3068; Swete LXX smooths to 1cs ὤμοσα ‘I swore’). Core Deuteronomic verb יָרַשׁ (H3423, Qal impv. וּרְשׁוּ ‘take possession of’) anchors the land-gift theology throughout chapters 1–11 (44×). Locked collective noun זֶרַע (H2233, ‘seed / offspring’) invokes the patriarchal oath of Gen 12:7; 15:18; 26:3; 28:13. Extant in 4QDeutʰ (4Q35), 1QDeutᵇ (1Q5), and 2QDeutᵃ (2Q10)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DEU-01-P3",
+      "is_poetry": false,
+      "analytical": "And I spoke to you [pl.] at that time, saying, “I am not able by myself to bear you [pl.].",
+      "literary": "At that time I told you, “I am unable to bear you alone.",
+      "dynamic": "At that time I told you, “I cannot carry the burden of leading you all by myself.",
+      "exegetical_note": "Introduces Moses’s recap of the delegation of judicial administration (combining elements of Exod 18:13–26 and Num 11:11–17). בָּעֵת הַהִוא (‘at that time’) displays the standard Pentateuchal Qere Perpetuum 3fs pronoun הִוא (consonantal הוא pointed with hireq; recurring 21× across Deut 1–11). The Qal infinitive construct שְׂאֵת (נָשָׂא H5375, ‘bear/carry’; Swete LXX φέρειν) recalls Moses’s weary plea in Num 11:14 (‘I am not able to carry all this people alone’). Extant in 4QDeutʰ (4Q35), 1QDeutᵇ (1Q5), and 2QDeutᵃ (2Q10)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DEU-01-P3",
+      "is_poetry": false,
+      "analytical": "YHWH your [pl.] God has multiplied you [pl.], and look, you [pl.] [are] today like [the] stars of the heavens for multitude.",
+      "literary": "Yahweh your God has multiplied you, and today you are as numerous as the stars of heaven.",
+      "dynamic": "Yahweh your God has multiplied your numbers so much that today you are as countless as the stars in the sky!",
+      "exegetical_note": "Celebrates the fulfillment of the Abrahamic promise of stellar progeny (Gen 15:5; 22:17; 26:4; cf. Deut 10:22; 28:62). Hiphil qatal הִרְבָּה (רָבָה H7235) pairs with the presentative particle + 2mp suffix וְהִנְּכֶם (הִנֵּה H2009; Swete LXX καὶ ἰδού ἐστε) and adverbial לָרֹב (רֹב H7230, ‘for multitude / in abundance’). Contains H3068 (יְהוָה) and H430 (אֱלֹהֵיכֶם ‘your God’). Extant in 4QDeutʰ (4Q35) and 1QDeutᵇ (1Q5)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DEU-01-P3",
+      "is_poetry": false,
+      "analytical": "May YHWH, [the] God of your [pl.] fathers, add to you [pl.] like you [pl.] a thousand times, and may he bless you [pl.] just as he spoke to you [pl.]!",
+      "literary": "May Yahweh, the God of your fathers, increase you a thousand times over and bless you, just as he promised you!",
+      "dynamic": "May Yahweh, the God of your ancestors, multiply you a thousand times more than you are today and bless you just as he promised!",
+      "exegetical_note": "A spontaneous parenthetical benediction guarding against any hint that Moses resents Israel’s growth. Hiphil jussive יֹסֵף (יָסַף H3254, ‘may he add/increase’; Swete LXX optative προσθείη) governs עֲלֵיכֶם כָּכֶם אֶלֶף פְּעָמִים (‘upon you like you a thousand times’; פַּעַם H6471) and coordinates with Piel jussive-force וִיבָרֵךְ (בָּרַךְ H1288, locked ‘bless’; Swete LXX εὐλογήσαι). Piel דִּבֶּר לָכֶם (‘spoke to you,’ H1696) regularly carries the covenantal nuance ‘promised you’ in Deuteronomy. Contains H3068 and H430. Extant in 4QDeutʰ (4Q35) and 1QDeutᵇ (1Q5)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DEU-01-P3",
+      "is_poetry": false,
+      "analytical": "How can I bear by myself your [pl.] trouble [weight] and your [pl.] burden and your [pl.] strife?",
+      "literary": "How can I bear by myself your weight, your burden, and your disputes?",
+      "dynamic": "Yet how can I possibly carry the heavy load, the burdens, and the constant disputes of all of you by myself?",
+      "exegetical_note": "Opens with the lamentative interrogative אֵיכָה (H349, ‘How?!’—often used in dirges, here expressing intense pastoral overwhelm) followed by three escalating nouns: טֹרַח (H2960, ‘weight / wearisome trouble,’ occurring elsewhere in the OT only at Isa 1:14), מַשָּׂא (H4853, ‘load / burden,’ cognate with the verb אֶשָּׂא from נָשָׂא H5375 ‘bear’), and רִיב (H7379, ‘legal dispute / strife’; Swete LXX τὰς ἀντιλογίας ‘disputes/contradictions’). Six-token verse calibrated cleanly across tiers. Extant in 4QDeutʰ (4Q35) and 1QDeutᵇ (1Q5)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DEU-01-P3",
+      "is_poetry": false,
+      "analytical": "Give [provide] for yourselves men [who are] wise and discerning and known [experienced] for your [pl.] tribes, and I will set them as your [pl.] heads.”",
+      "literary": "Select for your tribes wise, discerning, and respected men, and I will set them as your heads.”",
+      "dynamic": "Select wise, perceptive, and respected men from each of your tribes, and I will appoint them as your leaders.”",
+      "exegetical_note": "Plural imperative הָבוּ (יָהַב H3051, lit. ‘give/provide for yourselves’) involves the congregation in nominating candidates, while Moses retains formal commissioning authority (וַאֲשִׂימֵם, Qal yiqtol with vav-conjunctive ‘and I will appoint them’). The three judicial qualifications are חֲכָמִים (‘wise,’ H2450), Niphal participle נְבֹנִים (‘discerning/understanding,’ בִּין H995), and Qal passive participle יְדֻעִים (‘known / well-tested / respected,’ יָדַע H3045; Swete LXX συνετούς ‘intelligent’). Locked noun שֵׁבֶט (H7626) uniformly means ‘tribe’ in Deuteronomy (contrast Numbers’ preference for מַטֶּה), and רֹאשׁ (H7218) denotes ‘head / leader’ (overriding automated gloss ‘Rôsh’). Extant in 4QDeutʰ (4Q35) and 1QDeutᵇ (1Q5)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DEU-01-P3",
+      "is_poetry": false,
+      "analytical": "And you [pl.] answered me and said, “Good [is] the word [matter] which you have spoken to do.”",
+      "literary": "You answered me, “What you have proposed is good to carry out.”",
+      "dynamic": "You answered me, “What you have proposed is a good plan to carry out.”",
+      "exegetical_note": "Qal wayyiqtol 2mp וַתַּעֲנוּ comes from עָנָה I (H6030a, ‘answer/reply’; overriding automated homograph gloss ‘dwell’ from H6030d). Predicate adjective טוֹב (‘good,’ H2896, locked) precedes its subject הַדָּבָר (‘the word/matter/proposal,’ H1697) for emphatic endorsement, followed by epexegetical infinitive construct לַעֲשׂוֹת (‘to do,’ עָשָׂה H6213). Swete LXX closely mirrors MT (Καλὸν τὸ ῥῆμα ὃ ἐλάλησας ποιῆσαι). 4QDeutʰ (4Q35) is extant across 1:1–17."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DEU-01-P3",
+      "is_poetry": false,
+      "analytical": "So I took the heads of your [pl.] tribes, wise and known [experienced] men, and I appointed [gave] them [as] heads over you [pl.]—commanders of thousands, and commanders of hundreds, and commanders of fifties, and commanders of tens, and officers for your [pl.] tribes.",
+      "literary": "So I took the heads of your tribes, wise and respected men, and appointed them as heads over you: commanders of thousands, of hundreds, of fifties, and of tens, together with officers for your tribes.",
+      "dynamic": "So I took the leading men of your tribes—wise and respected men—and appointed them as officials over you: commanders of thousands, hundreds, fifties, and tens, along with administrative officers for each of your tribes.",
+      "exegetical_note": "Mirrors the decimal military-judicial hierarchy first proposed by Jethro in Exod 18:21, 25 (שָׂרֵי אֲלָפִים ... מֵאוֹת ... חֲמִשִּׁים ... עֲשָׂרֹת, ‘commanders/chiefs of thousands, hundreds, fifties, and tens’; שַׂר H8269), augmented here by שֹׁטְרִים (H7860, ‘officers / administrative officials / scribes’; Swete LXX γραμματοεισαγωγεῖς ‘recorders/clerks’). Notice Swete LXX omits ‘commanders of fifties’ (likely by homoioteleuton) and substitutes ‘for your judges’ (τοῖς κριταῖς ὑμῶν) for MT לְשִׁבְטֵיכֶם (‘for your tribes,’ H7626). 4QDeutʰ (4Q35) is extant across 1:1–17."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DEU-01-P3",
+      "is_poetry": false,
+      "analytical": "And I commanded your [pl.] judges at that time, saying, “Hearing [hear] between your [pl.] brothers, and judge [with] righteousness between a man and between his brother and between his sojourner [resident-alien].",
+      "literary": "At that time I charged your judges: “Listen carefully to disputes among your brothers, and render righteous judgment between a man and his brother or his sojourner.",
+      "dynamic": "At that same time I instructed your judges, “Listen carefully to disputes among your fellow Israelites, and judge fairly between one Israelite and another, as well as between an Israelite and a resident foreigner living among you.",
+      "exegetical_note": "Establishes Israel’s foundational judicial charter. Qal infinitive absolute שָׁמֹעַ (שָׁמַע H8085, ‘Hear!’) functions with strong imperatival force, continued by weqatal וּשְׁפַטְתֶּם צֶדֶק (‘and judge righteousness/justly’; צֶדֶק H6664). Remarkably, covenantal equality extends explicitly to גֵּרוֹ (locked גֵּר H1616 + 3ms suffix, ‘his sojourner / resident alien,’ i.e., the non-Israelite living under an Israelite community’s protection; Swete LXX προσηλύτου αὐτοῦ, anticipating Deut 10:18–19; 24:17). בָּעֵת הַהִוא again preserves the Pentateuchal Qere Perpetuum 3fs הִוא. 4QDeutʰ (4Q35) is extant across 1:1–17."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DEU-01-P3",
+      "is_poetry": false,
+      "analytical": "You [pl.] shall not recognize faces [show partiality] in judgment [justice]; like the small, like the great you [pl.] shall hear. You [pl.] shall not dread before [the] face of a man, for the judgment [justice] belongs to God. And the matter which is too-hard for you [pl.], you [pl.] shall bring-near to me, and I will hear it.”",
+      "literary": "Show no partiality when rendering judgment; hear the lowly and the prominent alike. Do not shrink back in dread before anyone, for justice belongs to God. Any matter that proves too difficult for you, bring it before me, and I will hear it.”",
+      "dynamic": "You must never show favoritism when judging a case. Listen to the weak and the powerful alike. Do not be intimidated by anyone, because justice belongs to God. Bring any case that is too difficult for you to me, and I will hear it.”",
+      "exegetical_note": "A jewel of biblical jurisprudence. The idiom לֹא־תַכִּירוּ פָנִים (Hiphil נָכַר H5234 + פָּנִים H6440, lit. ‘do not recognize faces,’ i.e., ‘do not show partiality’; overriding automated OSHB gloss ‘treat as foreign’; echoed at Deut 16:19; Prov 24:23; 28:21) pairs with the egalitarian formula כַּקָּטֹן כַּגָּדֹל (‘as the small, so the great’). Both תִּשְׁמָעוּן and תַּקְרִבוּן carry the emphatic archaic paragogic nun (-ûn). לֹא תָגוּרוּ derives from גּוּר III (H1481, ‘dread / be intimidated,’ distinct from גּוּר I ‘sojourn’; Swete LXX οὐ μὴ ὑποστείλῃ ‘do not shrink back from’). The theological anchor כִּי הַמִּשְׁפָּט לֵאלֹהִים הוּא (‘for justice/judgment belongs to God’; מִשְׁפָּט H4941, אֱלֹהִים H430) grounds human courts directly in divine sovereignty (cf. 2 Chr 19:6). 4QDeutʰ (4Q35) reaches the end of its first extant segment at 1:17."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DEU-01-P3",
+      "is_poetry": false,
+      "analytical": "And I commanded you [pl.] at that time all the words [things] which you [pl.] were to do.",
+      "literary": "At that time I instructed you in everything you were to do.",
+      "dynamic": "At that same time I instructed you in everything you were supposed to do.",
+      "exegetical_note": "Summarizes the Horeb legal and administrative instructions prior to departure. בָּעֵת הַהִוא preserves the Pentateuchal Qere Perpetuum 3fs הִוא, and תַּעֲשׂוּן (עָשָׂה H6213, 2mp yiqtol) carries the paragogic nun (-ûn) frequent in Deuteronomic prose. Swete LXX renders literally (πάντας τοὺς λόγους οὓς ποιήσετε)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DEU-01-P4",
+      "is_poetry": false,
+      "analytical": "And we set-out from Horeb and walked [through] all that great and awesome [terrifying] wilderness which you [pl.] saw, [on the] way of [the] hill-country of the Amorites, just as YHWH our God commanded us; and we came as far as Kadesh-barnea.",
+      "literary": "Then we departed from Horeb and traveled across all that vast and terrifying wilderness you saw, along the road to the Amorite hill country, just as Yahweh our God had commanded us, until we reached Kadesh-barnea.",
+      "dynamic": "Then we left Horeb and marched through that vast, terrifying wilderness you saw, following the road toward the hill country of the Amorites just as Yahweh our God had commanded us, until we arrived at Kadesh-barnea.",
+      "exegetical_note": "Compresses the entire march from Sinai/Horeb across the Paran wilderness (Num 10:11–13:26) into one sweeping sentence. Direct object marker אֵת governs ‘all that great and terrifying wilderness’ (הַמִּדְבָּר הַגָּדוֹל וְהַנּוֹרָא הַהוּא; Niphal participle נוֹרָא from יָרֵא H3372 ‘inspiring dread/awe’; מִדְבָּר H4057a ‘wilderness,’ overriding ‘mouth’) as an adverbial accusative of traversed space (cf. 2:7; 8:15). Contains H3068 (יְהוָה) and H430 (אֱלֹהֵינוּ). Swete LXX aligns closely with MT."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "DEU-01-P4",
+      "is_poetry": false,
+      "analytical": "And I said to you [pl.], “You [pl.] have come as far as [the] hill-country of the Amorites, which YHWH our God [is] giving to us.",
+      "literary": "And I said to you, “You have reached the hill country of the Amorites, which Yahweh our God is giving to us.",
+      "dynamic": "There I told you, “You have now reached the hill country of the Amorites, which Yahweh our God is giving us.",
+      "exegetical_note": "Marks Israel’s arrival on the southern threshold of the Promised Land. The active Qal participle נֹתֵן (נָתַן H5414, ‘is giving’) expresses imminent, ongoing divine donation—one of Deuteronomy’s defining refrains (יְהוָה אֱלֹהֵינוּ נֹתֵן לָנוּ; H3068 + H430). Swete LXX changes the final pronoun from 1cp לָנוּ (‘to us’) to 2mp ὑμῖν (‘to you’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "DEU-01-P4",
+      "is_poetry": false,
+      "analytical": "See, YHWH your [sg.] God has set before you [sg.] the land; go-up, take-possession, just as YHWH, [the] God of your [sg.] fathers, spoke to you [sg.]. Do not fear and do not be dismayed.”",
+      "literary": "Look, Yahweh your God has placed the land before you. Go up and take possession of it, just as Yahweh, the God of your fathers, promised you. Do not be afraid or dismayed.”",
+      "dynamic": "Look! Yahweh your God has placed the land right in front of you. Go up and take possession of it, just as Yahweh, the God of your ancestors, promised you. Do not be afraid or discouraged.”",
+      "exegetical_note": "Demonstrates classic Deuteronomic Numeruswechsel: after addressing Israel in 2mp in v. 20 (בָּאתֶם), Moses shifts instantaneously to corporate 2ms (אֱלֹהֶיךָ, לְפָנֶיךָ, עֲלֵה, רֵשׁ, תִּירָא, תֵּחָת), addressing the whole assembly as a single covenant partner (Swete LXX levels every verb and pronoun back to 2mp). MORPHOLOGY NOTE: Token #15 לָךְ (‘to you’) is a standard masculine singular pausal form (2ms) automatedly mis-tagged Sp2fs in OSHB; it refers to corporate masculine Israel. The holy-war reassurance formula אַל־תִּירָא וְאַל־תֵּחָת (יָרֵא H3372 + Niphal חָתַת H2865 ‘be shattered/dismayed’) echoes directly in Deut 31:8 and Josh 1:9; 8:1. Contains 2× H3068 (יְהוָה) and 2× H430 (אֱלֹהִים)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "DEU-01-P4",
+      "is_poetry": false,
+      "analytical": "And you [pl.] came-near to me, all of you [pl.], and said, “Let us send men before us, and let them search-out for us the land and bring back to us word—[concerning] the way by which we shall go-up in it, and the cities to which we shall come.”",
+      "literary": "Then all of you approached me and said, “Let us send men ahead of us to scout out the land and bring back a report on the route we should take up and the cities we will reach.”",
+      "dynamic": "Then all of you came to me and said, “Let us send men ahead to scout out the land for us and bring back a report on the best route to take and the cities we will encounter.”",
+      "exegetical_note": "Recounts the human initiative behind the reconnaissance mission (whereas Num 13:1–2 narrates Yahweh’s subsequent authorization of the request, presenting two complementary perspectives). Cohortative נִשְׁלְחָה (‘let us send,’ שָׁלַח H7971) leads into the rare scouting verb וְיַחְפְּרוּ (חָפַר II H2658, ‘search out / spy out / explore,’ cf. Josh 2:2–3; Swete LXX ἐφοδευσάτωσαν). וַתִּקְרְבוּן preserves the paragogic nun (-ûn). Extant in both 4QDeutʰ (4Q35, 1:22–23) and 1QDeutᵃ (1Q4, 1:22–25)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "DEU-01-P4",
+      "is_poetry": false,
+      "analytical": "And the word [matter] was good in my eyes, so I took from you [pl.] twelve men, one man for each tribe.",
+      "literary": "The proposal pleased me, so I chose twelve men from among you—one from each tribe.",
+      "dynamic": "The proposal seemed sensible to me, so I selected twelve men from among you, one from each tribe.",
+      "exegetical_note": "Qal wayyiqtol וַיִּיטַב בְּעֵינַי (יָטַב H3190 + עַיִן H5869, ‘it was good in my eyes,’ overriding automated gloss ‘spring’ on עַיִן) shows Moses candidly acknowledging his own approval of the scouting plan before it went awry. Locked noun שֵׁבֶט (H7626, ‘tribe’) again denotes the twelve tribal divisions (one representative per tribe, matching Num 13:2–15). Extant in both 4QDeutʰ (4Q35) and 1QDeutᵃ (1Q4)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "DEU-01-P4",
+      "is_poetry": false,
+      "analytical": "And they turned and went-up into the hill-country, and they came as far as [the] Wadi [Valley] of Eshcol and spied it out.",
+      "literary": "They turned and climbed into the hill country, reached the Valley of Eshcol, and spied it out.",
+      "dynamic": "They set out, climbed into the hill country, reached the Valley of Eshcol, and explored the region.",
+      "exegetical_note": "Rapid chain of four Qal/Piel wayyiqtols narrates the reconnaissance as far as נַחַל אֶשְׁכֹּל (‘Wadi/Valley of Eshcol,’ H5158 + H812, near Hebron; Swete LXX translates the proper name as Φάραγγος βότρυος ‘Valley of the Cluster,’ echoing Num 13:23–24). Piel וַיְרַגְּלוּ (רָגַל H7270, denominative from רֶגֶל ‘foot,’ hence ‘go about on foot as spies / spy out’) takes 3fs object suffix אֹתָהּ referring back to הָאָרֶץ (‘the land,’ fem., v. 22). Extant in 1QDeutᵃ (1Q4, 1:22–25)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "DEU-01-P4",
+      "is_poetry": false,
+      "analytical": "And they took in their hand some of [the] fruit of the land and brought [it] down to us, and they brought back to us word and said, “Good [is] the land which YHWH our God [is] giving to us.”",
+      "literary": "They gathered some of the land’s fruit in their hands, carried it down to us, and brought back their report: “The land that Yahweh our God is giving us is good.”",
+      "dynamic": "They gathered some of the produce of the land and brought it back down to us, reporting, “The land that Yahweh our God is giving us is truly a good land.”",
+      "exegetical_note": "Highlights the scouts’ unanimous confirmation of the land’s fertility (Num 13:23, 27), sharpening Israel’s culpability in the very next verse. Fronted feminine adjective טוֹבָה (‘good,’ H2896, locked) emphasizes the rich quality of the Promised Land. Swete LXX omits the idiom וַיָּשִׁבוּ אֹתָנוּ דָבָר (‘and brought us back word,’ echoing v. 22), moving straight to καὶ ἔλεγον (‘and they were saying’). Contains H3068 (יְהוָה) and H430 (אֱלֹהֵינוּ). 1QDeutᵃ (1Q4) reaches the end of its chapter 1 extant text at 1:25."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "DEU-01-P5",
+      "is_poetry": false,
+      "analytical": "Yet you [pl.] were not willing to go-up, and you [pl.] rebelled against [the] mouth [command] of YHWH your [pl.] God.",
+      "literary": "Yet you were unwilling to go up, and you rebelled against the command of Yahweh your God.",
+      "dynamic": "Yet you refused to go up and rebelled against the command of Yahweh your God.",
+      "exegetical_note": "Marks the tragic turning point with disjunctive וְלֹא אֲבִיתֶם (אָבָה H14, ‘be willing,’ virtually always negated in Hebrew to mean ‘refused / were unwilling’) followed by Hiphil וַתַּמְרוּ אֶת־פִּי יְהוָה (מָרָה H4784 + פֶּה H6310, lit. ‘rebelled against the mouth of YHWH,’ i.e., defied his spoken command; Swete LXX ἠπειθήσατε τῷ ῥήματι Κυρίου, shifting ‘your God’ to ‘our God’). Contains H3068 and H430."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "DEU-01-P5",
+      "is_poetry": false,
+      "analytical": "And you [pl.] grumbled in your [pl.] tents and said, “Because of [the] hatred of YHWH [for] us, he brought us out from [the] land of Egypt to give us into [the] hand of the Amorites to destroy us!",
+      "literary": "You grumbled in your tents: “Because Yahweh hates us, he brought us out of the land of Egypt to hand us over to the Amorites and wipe us out.",
+      "dynamic": "You grumbled in your tents and said, “Yahweh must hate us! That is why he brought us out of the land of Egypt—just to hand us over to the Amorites to be wiped out!",
+      "exegetical_note": "Niphal wayyiqtol וַתֵּרָגְנוּ (רָגַן H7279, ‘grumble / murmur,’ an uncommon verb attested elsewhere only at Ps 106:25—directly echoing this verse—and Isa 29:24; Swete LXX διεγογγύζετε). The shocking accusation בְּשִׂנְאַת יְהוָה אֹתָנוּ (שִׂנְאָה H8135, ‘because of Yahweh’s hatred of us’) represents a complete theological inversion of Deuteronomy’s core gospel that Yahweh redeemed Israel out of steadfast covenant love (cf. 4:37; 7:8). Contains H3068 (יְהוָה)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "DEU-01-P5",
+      "is_poetry": false,
+      "analytical": "Where [are] we going-up? Our brothers have made our heart melt, saying, ‘A people greater and taller than we, cities great and fortified up to the heavens; and moreover, sons of [the] Anakim we saw there!’”",
+      "literary": "Where are we going up? Our brothers have melted our courage: ‘The people are larger and taller than we are, the cities are great and fortified to the sky, and we even saw the sons of the Anakim there.’”",
+      "dynamic": "Where are we supposed to go? Our own scouts have made our hearts melt with fear by reporting, ‘The people there are stronger and taller than we are, and their cities are massive, with walls reaching to the sky! Even worse, we saw the descendants of the Anakim there!’”",
+      "exegetical_note": "Includes a nested quotation as the grumbling Israelites quote the frightening report of the ten scouts (Num 13:28, 32–33). Hiphil qatal הֵמַסּוּ אֶת־לְבָבֵנוּ (מָסַס H4549 + לֵבָב H3824, ‘caused our heart to melt,’ i.e., dissolved our courage; echoed in Josh 2:11; 5:1; 7:5; Swete LXX ἀπέστησαν ‘turned away’). Preposition מִמֶּנּוּ (#12, Sp1cp) here genuinely means ‘than we’ (contrast 4:2#11 where the same form is 3ms ‘from it’). Hyperbolic בְּצוּרֹת בַּשָּׁמָיִם (‘fortified into the heavens’) exaggerates Canaanite ramparts. בְּנֵי עֲנָקִים (‘sons of the Anakim,’ H6062, overriding automated gloss ‘neck; long-necked’; Swete LXX υἱοὺς γιγάντων ‘sons of giants’) designates the formidable clan of giants around Hebron (cf. 2:10–11; 9:2)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "DEU-01-P5",
+      "is_poetry": false,
+      "analytical": "And I said to you [pl.], “Do not be-in-dread and do not fear because of them.",
+      "literary": "Then I told you, “Do not tremble or be afraid of them.",
+      "dynamic": "Then I told you, “Do not panic or be terrified of them!",
+      "exegetical_note": "Moses responds to the camp’s terror with a paired prohibition bearing double archaic paragogic nun (-ûn): לֹא־תַעַרְצוּן (עָרַץ H6206, ‘tremble / be in dread’; Swete LXX Μὴ πτήξητε) and וְלֹא־תִירְאוּן (יָרֵא H3372, locked ‘fear / be afraid’). 4QDeutʰ (4Q35) resumes its extant text across 1:29–41."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "DEU-01-P5",
+      "is_poetry": false,
+      "analytical": "YHWH your [pl.] God, the one going before you [pl.], he will fight for you [pl.], according to all that he did with you [pl.] in Egypt before your [pl.] eyes,",
+      "literary": "Yahweh your God, who walks ahead of you, will fight for you himself, just as he acted for you in Egypt before your very eyes,",
+      "dynamic": "Yahweh your God, who marches ahead of you, will fight for you himself, just as you saw him do for you in Egypt",
+      "exegetical_note": "Casts Yahweh as Israel’s Divine Warrior (הַהֹלֵךְ לִפְנֵיכֶם ‘the one going before you,’ with emphatic resumptive pronoun הוּא ‘he himself’). Niphal yiqtol יִלָּחֵם comes from לָחַם I (H3898a, ‘fight / wage war,’ overriding automated homograph gloss ‘use as food; eat’ from H3898b), recalling Exod 14:14 (‘Yahweh will fight for you’). Note עָשָׂה אִתְּכֶם (‘did with/for you’; Swete LXX ἐποίησεν ἡμῖν ‘did for us’ and omits ‘before your eyes,’ לְעֵינֵיכֶם, overriding automated gloss ‘spring’ on עַיִן). Contains H3068 and H430. Extant in 4QDeutʰ (4Q35)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "DEU-01-P5",
+      "is_poetry": false,
+      "analytical": "and in the wilderness, where you [sg.] saw how YHWH your [sg.] God carried you [sg.], just as a man carries his son, in all the way which you [pl.] walked until your [pl.] coming as far as this place.”",
+      "literary": "and in the wilderness, where you saw how Yahweh your God carried you, just as a man carries his son, throughout the entire way you traveled until you reached this place.”",
+      "dynamic": "and in the wilderness. There you saw how Yahweh your God carried you, just as a father carries his son, along the entire journey you traveled until you arrived at this place.”",
+      "exegetical_note": "Balances the Divine Warrior image of v. 30 with tender paternal care: נְשָׂאֲךָ יְהוָה אֱלֹהֶיךָ כַּאֲשֶׁר יִשָּׂא־אִישׁ אֶת־בְּנוֹ (נָשָׂא H5375, ‘carried you as a man carries his son’; contrast Moses’s inability to carry Israel in vv. 9, 12!). Notice Numeruswechsel within the verse itself: 2ms רָאִיתָ / נְשָׂאֲךָ / אֱלֹהֶיךָ shifts mid-sentence to 2mp הֲלַכְתֶּם / בֹּאֲכֶם. FAMOUS NT ECHO: Swete LXX renders נָשָׂא with ἐτροφοφόρησεν (‘nursed/carried as a caregiver’; adding ‘way of the hill country of the Amorites’ from v. 19), which directly underlies Paul’s sermon in Acts 13:18 (generating the classic Greek manuscript split between ἐτροφοφόρησεν ‘bore/nursed’ and ἐτροποφόρησεν ‘put up with’). Contains H3068 and H430. Extant in 4QDeutʰ (4Q35)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "DEU-01-P5",
+      "is_poetry": false,
+      "analytical": "Yet in [spite of] this word you [pl.] [were] not believing [trusting] in YHWH your [pl.] God,",
+      "literary": "Yet despite this word, you did not trust Yahweh your God,",
+      "dynamic": "Even after hearing all this, you still refused to trust Yahweh your God,",
+      "exegetical_note": "Returns from Moses’s quoted Kadesh plea (vv. 29–31) to his retrospective indictment of Israel’s unbelief. Locked verb אָמַן (H539, Hiphil participle מַאֲמִינִם negated by אֵינְכֶם ‘you were not trusting/believing,’ expressing stubborn, ongoing refusal to rely on Yahweh; cf. Gen 15:6; Num 14:11; Deut 9:23). Six-token verse calibrated cleanly across tiers. Swete LXX shifts ‘your God’ to ‘our God’ (τῷ θεῷ ἡμῶν). Contains H3068 and H430. Extant in 4QDeutʰ (4Q35)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "DEU-01-P5",
+      "is_poetry": false,
+      "analytical": "the one going before you [pl.] on the way to scout-out for you [pl.] a place for your [pl.] encamping—in fire [by] night, to show you [pl.] the way in which you [pl.] should walk, and in the cloud [by] day.",
+      "literary": "who traveled ahead of you along the way to scout out places for you to camp—in fire by night to show you the road to follow, and in the cloud by day.",
+      "dynamic": "who went ahead of you on the journey to find places for you to camp—guiding you with fire by night and with the cloud by day to show you which road to follow.",
+      "exegetical_note": "Deepens the irony of v. 22: Israel had demanded human scouts, forgetting that Yahweh himself was already scouting ahead of them (לָתוּר, Qal inf. const. of תּוּר H8446 ‘seek out / scout,’ echoing Num 10:33 and contrasting with Num 13:2!). Hiphil inf. const. לַרְאֹתְכֶם (syncopated for לְהַרְאֹתְכֶם, רָאָה H7200, ‘to show you’) describes the pillar of fire and locked noun עָנָן (‘cloud,’ H6051; Exod 13:21–22). Swete LXX omits לַחֲנֹתְכֶם (‘for your encamping’) and supplies participle ὁδηγῶν (‘guiding you’). Extant in 4QDeutʰ (4Q35)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "DEU-01-P6",
+      "is_poetry": false,
+      "analytical": "And YHWH heard the sound [voice] of your [pl.] words, and he was angry and swore, saying:",
+      "literary": "And Yahweh heard the sound of your words and grew angry; he swore,",
+      "dynamic": "When Yahweh heard what you were saying, he became furious and made this solemn oath:",
+      "exegetical_note": "Triad of wayyiqtols—וַיִּשְׁמַע (‘heard,’ H8085), וַיִּקְצֹף (‘was furious/angry,’ קָצַף H7107; Swete LXX παροξυνθείς ‘provoked’), and Niphal וַיִּשָּׁבַע (‘swore,’ שָׁבַע H7650)—introduces the divine sentence of forty years of wilderness wandering (Num 14:21–35; echoed in Ps 95:11; Heb 3:11, 18). Contains H3068 (יְהוָה). Extant in 4QDeutʰ (4Q35)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "DEU-01-P6",
+      "is_poetry": false,
+      "analytical": "“If [surely not] a man among these men, this evil generation, shall see the good land which I swore to give to your [pl.] fathers—",
+      "literary": "“Not one man among these men of this evil generation shall see the good land I swore to give to your fathers,",
+      "dynamic": "“Not a single person from this evil generation will ever see the good land that I swore to give to your ancestors,",
+      "exegetical_note": "Classic Hebrew self-imprecatory oath syntax: conditional particle אִם (‘if,’ H518) with an ellipted imprecation (‘May such-and-such happen if...’) functions as an emphatic negative (‘Surely not one...’; replicated literally in Swete LXX Εἰ ὄψεταί τις and echoed in Ps 95:11 / Heb 3:11). Notice Swete LXX omits MT הַדּוֹר הָרָע הַזֶּה (‘this evil generation’; דּוֹר H1755 + locked רַע H7451) and shifts ‘to your fathers’ to 3mp ‘to their fathers’ (τοῖς πατράσιν αὐτῶν). Extant in 4QDeutʰ (4Q35)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "DEU-01-P6",
+      "is_poetry": false,
+      "analytical": "except Caleb son of Jephunneh! He shall see it, and to him I will give the land on which he has trodden, and to his sons, because he has wholly followed [lit. filled after] YHWH.”",
+      "literary": "except Caleb son of Jephunneh. He shall see it, and to him I will give the land on which he has walked, and to his sons, because he has wholly followed Yahweh.”",
+      "dynamic": "except Caleb son of Jephunneh! He will see it, and I will give him and his descendants the land he walked through, because he followed Yahweh wholeheartedly.”",
+      "exegetical_note": "Exempts Caleb (כָּלֵב בֶּן־יְפֻנֶּה, cf. Num 14:24; Josh 14:6–15, where Hebron is granted to him). Emphatic pronoun הוּא (‘he’) highlights Caleb’s singular fidelity, grounded in the vivid idiom מִלֵּא אַחֲרֵי יְהוָה (Piel מָלֵא H4390, lit. ‘filled [the way/devotion] after YHWH,’ i.e., ‘followed Yahweh wholeheartedly/without reserve’; echoing Num 14:24; 32:12; Swete LXX διὰ τὸ προσκεῖσθαι αὐτὸν τὰ πρὸς Κύριον ‘because he was devoted to the things of the Lord’). As in v. 8, Yahweh refers to himself in the third person (יְהוָה, H3068) inside his own oath. Extant in 4QDeutʰ (4Q35)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "DEU-01-P6",
+      "is_poetry": false,
+      "analytical": "With me also YHWH was angry on account of you [pl.], saying, “You [sg.] also shall not enter there.",
+      "literary": "Yahweh was angry with me too because of you, and he said, “You too shall not enter there.",
+      "dynamic": "Yahweh was even angry with me because of you, and he said, “You will not enter the land either.",
+      "exegetical_note": "Proleptically links Moses’s own exclusion from Canaan (historically triggered years later at Meribah of Kadesh in Num 20:1–13) into this Kadesh-barnea speech to emphasize how the people’s persistent rebellion implicated even their mediator (cf. Deut 3:26; 4:21; Ps 106:32–33). Hithpael הִתְאַנַּף (אָנַף H599, ‘be fiercely angry’) is a signature Deuteronomic verb (4:21; 9:8, 20). Prepositional phrase בִּגְלַלְכֶם (‘because of you / on your account,’ גָּלָל H1558; Swete LXX δι᾽ ὑμᾶς). Contains H3068 (יְהוָה). Extant in 4QDeutʰ (4Q35)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "DEU-01-P6",
+      "is_poetry": false,
+      "analytical": "Joshua son of Nun, the one standing before you [sg.], he shall enter there. Strengthen him, for he shall cause Israel to inherit it.",
+      "literary": "Joshua son of Nun, who stands before you, shall enter there. Strengthen him, for he will cause Israel to inherit it.",
+      "dynamic": "Instead, Joshua son of Nun, who serves as your assistant, will enter it. Encourage him, because he is the one who will lead Israel to inherit the land.",
+      "exegetical_note": "Commissions Joshua (יְהוֹשֻׁעַ בִּן נוּן, H3091 + H5126, overriding automated etymology glosses ‘is salvation’ and ‘Non’; Swete LXX Ἰησοῦς υἱὸς Ναυή) as Moses’s successor. The idiom הָעֹמֵד לְפָנֶיךָ (‘who stands before you,’ עָמַד H5975) denotes formal attendance and personal service as aide/minister (cf. Exod 24:13; 33:11). Piel imperative חַזֵּק (‘strengthen/encourage,’ חָזַק H2388) anticipates Deut 3:28; 31:7, 23 and Josh 1:6–9. Hiphil יַנְחִלֶנָּה (נָחַל H5157 + 3fs object suffix, double accusative with אֶת־יִשְׂרָאֵל) means ‘cause Israel to inherit it [the land].’ Extant in 4QDeutʰ (4Q35)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "DEU-01-P6",
+      "is_poetry": false,
+      "analytical": "And your [pl.] little-ones, whom you [pl.] said would become plunder, and your [pl.] children, who today do not know good and evil—they shall enter there, and to them I will give it, and they shall possess it.",
+      "literary": "And your little ones, whom you claimed would become plunder, and your children, who today do not know good from evil—they shall enter there. To them I will give it, and they shall take possession of it.",
+      "dynamic": "As for your little ones, whom you claimed would be carried off as plunder—your children who do not yet know the difference between good and evil—they are the ones who will enter the land. I will give it to them, and they will take possession of it.",
+      "exegetical_note": "Dramatically reverses Israel’s faithless complaint in Num 14:3 (‘our wives and our little ones will become plunder,’ טַף H2945 + בַּז H957). The phrase אֲשֶׁר לֹא־יָדְעוּ הַיּוֹם טוֹב וָרָע (‘who today do not know good and evil’; locked טוֹב H2896 + רַע H7451) illuminates the Genesis 2–3 idiom as moral and judicial accountability—exempting young children (those under twenty in Num 14:29) from the adult generation’s rebellion. Notice Swete LXX condenses the opening clauses into πᾶν παιδίον νέον (‘every young child’), omitting ‘whom you said would become plunder.’ Emphatic 3mp pronouns הֵמָּה and וְהֵם underscore the generational transfer. Extant in 4QDeutʰ (4Q35)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "DEU-01-P6",
+      "is_poetry": false,
+      "analytical": "But as for you [pl.], turn for yourselves and set-out toward the wilderness [by the] way of [the] Sea of Reeds [Red Sea].”",
+      "literary": "As for you, turn back and set out into the wilderness along the road to the Red Sea.”",
+      "dynamic": "But as for you, turn back and head into the wilderness toward the Red Sea.”",
+      "exegetical_note": "Closes Yahweh’s judicial speech (vv. 37–40) with a stark reversal of the Horeb command in v. 7: instead of marching north into Canaan, Israel is ordered south toward יַם־סוּף (‘Sea of Reeds / Red Sea,’ H3220 + H5488, here referring to the eastern arm, the Gulf of Aqaba; cf. 2:1, 8 and Num 14:25). Contrast bare סוּף (‘Suph,’ H5489) in v. 1. Swete LXX reads past indicative ἐστρατοπεδεύσατε (‘you encamped’) rather than MT imperative וּסְעוּ (‘and set out’). Extant in 4QDeutʰ (4Q35)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "DEU-01-P7",
+      "is_poetry": false,
+      "analytical": "Then you [pl.] answered and said to me, “We have sinned against YHWH. We ourselves will go-up and fight, according to all that YHWH our God commanded us.” And you [pl.] strapped-on, each man his weapons of war, and you [pl.] regarded-it-as-easy [presumed] to go-up into the hill-country.",
+      "literary": "Then you answered me, “We have sinned against Yahweh! We ourselves will go up and fight, just as Yahweh our God commanded us.” So each of you strapped on his weapons of war and presumed it easy to march up into the hill country.",
+      "dynamic": "Then you replied to me, “We have sinned against Yahweh! We will go up and fight now, just as Yahweh our God commanded us.” So every man strapped on his weapons of war, rashly assuming it would be easy to march up into the hill country.",
+      "exegetical_note": "Recounts Israel’s belated, self-willed reversal (Num 14:40–45). Overrides automated homograph glosses on וַתַּעֲנוּ (עָנָה I H6030a ‘answered,’ not ‘dwell’) and וְנִלְחַמְנוּ (לָחַם I H3898a ‘fight,’ not ‘eat’). Rare OT hapax legomenon וַתָּהִינוּ (Hiphil הוּן H1951; BDB ‘regard as light/easy, act rashly/presumptuously’; Swete LXX reads συναθροισθέντες ‘having assembled together,’ likely connecting with הָמוֹן or Arabic cognates). Contains 2× H3068 (יְהוָה) and 1× H430 (אֱלֹהֵינוּ; Swete LXX adds τοῦ θεοῦ ἡμῶν after the first Κύριος as well). 4QDeutʰ (4Q35) reaches the end of its middle segment at 1:41."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "DEU-01-P7",
+      "is_poetry": false,
+      "analytical": "And YHWH said to me, “Say to them, ‘You [pl.] shall not go-up and you [pl.] shall not fight, for I [am] not in your [pl.] midst, so that you [pl.] will not be struck-down before your [pl.] enemies.’”",
+      "literary": "Then Yahweh told me, “Say to them, ‘Do not go up or fight, for I am not among you; otherwise you will be struck down before your enemies.’”",
+      "dynamic": "Yet Yahweh told me, “Warn them, ‘Do not go up and do not fight, because I am not with you. If you do, your enemies will crush you.’”",
+      "exegetical_note": "Yahweh forbids the unauthorized assault because his presence (אֵינֶנִּי בְּקִרְבְּכֶם ‘I am not in your midst,’ echoing Num 14:42) has been withdrawn from this campaign. Overrides automated gloss ‘eat’ on Niphal תִלָּחֲמוּ (לָחַם I H3898a ‘fight’). Final clause וְלֹא תִּנָּגְפוּ (Niphal נָגַף H5062, ‘be struck down / routed’; Swete LXX συντριβῆτε ‘be shattered’) expresses negative purpose/result without archaic diction. Contains H3068 (יְהוָה)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "DEU-01-P7",
+      "is_poetry": false,
+      "analytical": "So I spoke to you [pl.], and you [pl.] did not listen; and you [pl.] rebelled against [the] mouth [command] of YHWH, and you [pl.] acted-presumptuously and went-up into the hill-country.",
+      "literary": "I spoke to you, but you would not listen; you rebelled against Yahweh’s command and arrogantly pushed up into the hill country.",
+      "dynamic": "I delivered this message to you, but you refused to listen. Once again you defied Yahweh’s command and arrogantly marched up into the hill country.",
+      "exegetical_note": "Echoes v. 26 almost verbatim (וַתַּמְרוּ אֶת־פִּי יְהוָה ‘you rebelled against the mouth/command of Yahweh’; H3068), demonstrating that rash presumption is as rebellious as cowardly refusal. Hiphil וַתָּזִדוּ (זוּד H2102, ‘boil up / act arrogantly / act presumptuously’; Swete LXX παραβιασάμενοι ‘forcing your way’) carries strong legal gravity in Deuteronomy (cf. 17:12–13; 18:20). 4QDeutʰ (4Q35) resumes its extant text at 1:43–2:6."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "DEU-01-P7",
+      "is_poetry": false,
+      "analytical": "Then the Amorites who were dwelling in that hill-country came-out to meet you [pl.], and they pursued you [pl.] just as the bees do, and they beat you [pl.] down in Seir as far as Hormah.",
+      "literary": "Then the Amorites living in that hill country poured out against you, pursued you like bees, and crushed you in Seir all the way to Hormah.",
+      "dynamic": "Then the Amorites who lived in those hills poured out against you, chased you like a swarm of bees, and routed you in Seir all the way to Hormah.",
+      "exegetical_note": "Uses a vivid entomological simile unique in the Torah: כַּאֲשֶׁר תַּעֲשֶׂינָה הַדְּבֹרִים (‘just as the bees do’; דְּבוֹרָה H1682, f.p. with 3fp verb; Swete LXX αἱ μέλισσαι, cf. Ps 118:12), evoking relentless, stinging pursuit. Hiphil וַיַּכְּתוּ (כָּתַת H3807, ‘crush / beat down’) matches Num 14:45 (where Amalekites and Canaanites are named alongside the broader regional label ‘Amorites’ here). Proper name חָרְמָה (Hormah, H2767, overriding automated gloss ‘asylum’) links phonetically to חֵרֶם (‘devoted to destruction,’ Num 21:3). Notice Swete LXX reads ἀπὸ Σηείρ (‘from Seir’) for MT בְּשֵׂעִיר (‘in Seir’). Extant in 4QDeutʰ (4Q35)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "DEU-01-P7",
+      "is_poetry": false,
+      "analytical": "And you [pl.] returned and wept before YHWH, yet YHWH did not listen to your [pl.] voice and did not give-ear to you [pl.].",
+      "literary": "You turned back and wept before Yahweh, but Yahweh would not listen to your voice or turn his ear to you.",
+      "dynamic": "You came back and wept before Yahweh, but Yahweh refused to listen to your cries or pay attention to you.",
+      "exegetical_note": "Pairs two verbs of divine unresponsiveness—לֹא־שָׁמַע ... בְּקֹלְכֶם (‘did not listen to your voice,’ H8085) and Hiphil לֹא הֶאֱזִין (אָזַן H238, ‘did not incline his ear’)—mirroring Israel’s own refusal to listen in v. 43 (וְלֹא שְׁמַעְתֶּם). Notice Swete LXX renders וַתָּשֻׁבוּ (‘and you returned,’ שׁוּב H7725) as καθίσαντες (‘having sat down,’ reading וַתֵּשְׁבוּ from יָשַׁב) and adds τοῦ θεοῦ ἡμῶν after the first Κύριος. Contains 2× H3068 (יְהוָה). Extant in 4QDeutʰ (4Q35)."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "DEU-01-P7",
+      "is_poetry": false,
+      "analytical": "So you [pl.] dwelt [stayed] in Kadesh many days—according to the days which you [pl.] stayed.",
+      "literary": "So you stayed at Kadesh many days—as many days as you stayed there.",
+      "dynamic": "So you had to stay in Kadesh for a very long time—all those long days you remained there.",
+      "exegetical_note": "Closes chapter 1 with the classic Hebrew idem per idem idiom כַּיָּמִים אֲשֶׁר יְשַׁבְתֶּם (‘according to the days that you stayed’; Swete LXX ὅσας ποτὲ ἡμέρας ἐνεκάθησθε ἐκεῖ), emphasizing an indeterminately long, sobering pause at Kadesh (קָדֵשׁ H6946, overriding automated gloss ‘sacred’) before the thirty-eight years of wilderness wandering summarized in chapter 2. Extant in 4QDeutʰ (4Q35, 1:43–2:6)."
+    }
+  ]
+}

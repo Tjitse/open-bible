@@ -1,0 +1,428 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 28,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-28-P1",
+      "title": "Aaron’s Priesthood and the Sacred Garments",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "EXO-28-P2",
+      "title": "The Ephod and the Onyx Shoulder Stones",
+      "start_verse": 6,
+      "end_verse": 14
+    },
+    {
+      "id": "EXO-28-P3",
+      "title": "The Breastpiece of Judgment and the Urim and Thummim",
+      "start_verse": 15,
+      "end_verse": 30
+    },
+    {
+      "id": "EXO-28-P4",
+      "title": "The Blue Robe of the Ephod",
+      "start_verse": 31,
+      "end_verse": 35
+    },
+    {
+      "id": "EXO-28-P5",
+      "title": "The Golden Plate, the Priestly Garments, and Consecration",
+      "start_verse": 36,
+      "end_verse": 43
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-28-P1",
+      "is_poetry": false,
+      "analytical": "And you, bring near to yourself Aaron your brother, and his sons with him, from [the] midst of [the] sons of Israel, for him to serve-as-priest to me—Aaron, Nadab and Abihu, Eleazar and Ithamar, [the] sons of Aaron.",
+      "literary": "Then bring near to yourself Aaron your brother, and his sons with him, from among the people of Israel, to serve me as priests—Aaron, along with Nadab and Abihu, Eleazar and Ithamar, the sons of Aaron.",
+      "dynamic": "Have your brother Aaron brought forward to you from among the Israelites, along with his sons Nadab, Abihu, Eleazar, and Ithamar, so that they may serve me as priests.",
+      "exegetical_note": "WLC opens a paragraph break pivoting directly from the continuous Sinai sanctuary blueprint (Exod 25–27) to the consecration and sacred vestments of Israel’s priesthood. DIVINE-NAME AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 7× across Exodus 28 (vv. 12, 29, 30 [2×], 35, 36, 38); neither H430 (אֱלֹהִים), H410 (אֵל), H136 (אֲדֹנָי), H3069, nor H3050 occurs in ch. 28. KETIV/QERE AUDIT: One Masoretic K/Q pair occurs at 28:28 (מטבעתו / מִטַּבְּעֹתָיו). VERIFIED QUMRAN DSS BOUNDS FOR EXODUS 28: 4QpaleoExodᵐ (4Q22, DJD IX) preserves substantial portions across ch. 28 within its 6:25–37:16 span, and 4QpaleoGen-Exodˡ (4Q11, DJD IX) preserves fragments strictly at 28:32–36 and 28:39–43; 4QExod-Levᶠ (4Q17) and earlier scrolls (4Q13, 4Q14) are non-extant in ch. 28. CRITICAL SWETE LXX OFFSET ALERT: Swete LXX aligns 1:1 through 28:22, then omits MT 28:23–28, producing a 4-verse structural offset across the remainder of the chapter (LXX 28:23–39 corresponds to MT 28:29–43, with a cord/setting doublet at LXX 28:24–25). Emphatic fronted pronoun וְאַתָּה (‘And you [Moses],’ mirroring 27:20) governs Hiphil imperative הַקְרֵב (קָרַב H7126, ‘bring near,’ the technical cultic verb of presentation). First biblical occurrence of the Piel verbal root כָּהַן (H3547, ‘serve as priest’; locked glossary family with כֹּהֵן H3548): notably, לְכַהֲנוֹ־לִי carries a 3ms suffix (‘for his serving as priest to me,’ focusing on Aaron as high priest while extending through him to his four sons named in 6:23; Swete LXX levels to infinitive ἱερατεύειν μοι)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-28-P1",
+      "is_poetry": false,
+      "analytical": "And you shall make garments of holiness for Aaron your brother, for glory [honor] and for beauty [splendor].",
+      "literary": "You shall make holy garments for Aaron your brother, for glory and for beauty.",
+      "dynamic": "Make sacred garments for your brother Aaron to give him dignity and splendor.",
+      "exegetical_note": "Establishes the theological purpose of the high-priestly vestments: construct phrase בִגְדֵי־קֹדֶשׁ (בֶּגֶד H899 + locked H6944 קֹדֶשׁ, ‘garments of holiness’; Swete LXX singular στολὴν ἁγίαν ‘a holy robe’) are crafted לְכָבוֹד וּלְתִפְאָרֶת (‘for glory/honor and for beauty/splendor,’ locked H3519 כָּבוֹד + H8597 תִּפְאָרָה; Swete LXX εἰς τιμὴν καὶ δόξαν ‘for honor and glory’). Framed in inclusio with 28:40 (where the same phrase crowns the garments of Aaron’s sons), this royal-liturgical splendor reflects not human vanity but the majesty of Yahweh’s dwelling whose identical gold, dyed yarns, and fine linen Aaron wears into the sanctuary."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-28-P1",
+      "is_poetry": false,
+      "analytical": "And you, you shall speak to all [the] wise of heart, whom I have filled [each one] [with] a spirit of wisdom [skill], and they shall make [the] garments of Aaron to set-him-apart [consecrate him], for him to serve-as-priest to me.",
+      "literary": "You shall speak to all the skilled artisans, whom I have filled with a spirit of skill, that they may make Aaron’s garments to consecrate him to serve me as priest.",
+      "dynamic": "Speak to all the gifted artisans whom I have endowed with a spirit of skill, and have them make Aaron’s garments to consecrate him so that he may serve me as priest.",
+      "exegetical_note": "Hebrew idiom חַכְמֵי־לֵב (lit. ‘wise of heart,’ חָכָם H2450 + לֵב H3820, where ‘heart’ denotes intellect, creative judgment, and practical mastery; Swete LXX τοῖς σοφοῖς τῇ διανοίᾳ ‘wise in mind/understanding’) designates master artisans endowed by God with רוּחַ חָכְמָה (‘a spirit of wisdom/skill,’ H7307 + H2451; Swete LXX πνεύματος αἰσθήσεως ‘a spirit of perception’), anticipating Bezalel’s endowment with רוּחַ אֱלֹהִים in 31:3 and 35:31. Notice the distributive singular suffix on Piel qatal מִלֵּאתִיו (מָלֵא H4390, lit. ‘whom I have filled him,’ i.e., each individual artisan; Swete LXX levels to plural οὓς ἐνέπλησα). Purpose infinitives לְקַדְּשׁוֹ (locked Piel קָדַשׁ H6942, ‘to consecrate / set him apart’) and לְכַהֲנוֹ־לִי (‘for him to serve me as priest’) show that investing Aaron in sacred garments is itself an integral part of his consecration (Swete LXX expands to τὴν στολὴν τὴν ἁγίαν Ἀαρὼν εἰς τὸ ἅγιον, ἐν ᾗ ἱερατεύσει μοι)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-28-P1",
+      "is_poetry": false,
+      "analytical": "And these [are] the garments which they shall make: a breastpiece [sacred-pouch], and an ephod, and a robe, and a tunic of checkered-weave, a turban, and a sash; and they shall make garments of holiness for Aaron your brother and for his sons, for him to serve-as-priest to me.",
+      "literary": "These are the garments that they shall make: a breastpiece, an ephod, a robe, a checkered tunic, a turban, and a sash. They shall make holy garments for Aaron your brother and for his sons to serve me as priests.",
+      "dynamic": "These are the garments they are to make: a breastpiece, an ephod, a robe, a checkered tunic, a turban, and a sash. They must make these sacred garments for your brother Aaron and his sons so that they may serve me as priests.",
+      "exegetical_note": "Catalogs the six primary priestly vestments from outermost/most-distinctive inward, locking key glossary terms: (1) חֹשֶׁן (H2833, ‘breastpiece [sacred-pouch],’ never ‘breastplate,’ since it is folded embroidered fabric rather than rigid metal armor; Swete LXX περιστήθιον here, shifting to λόγιον from v. 15 onward); (2) אֵפוֹד (H646, ‘ephod,’ sleeveless ceremonial vest/apron; Swete LXX ἐπωμίδα); (3) מְעִיל (H4598, ‘robe,’ worn beneath the ephod); (4) כְּתֹנֶת תַּשְׁבֵּץ (H3801 + hapax H8665 תַּשְׁבֵּץ from שָׁבַץ ‘weave in checkered pattern’; Swete LXX collapses מְעִיל and כְּתֹנֶת into τὸν ποδήρη χιτῶνα κοσυμβωτόν ‘full-length tasseled tunic’); (5) מִצְנֶפֶת (H4701, ‘turban,’ Swete LXX κίδαριν); and (6) אַבְנֵט (H73, ‘sash,’ Swete LXX ζώνην). The golden frontlet (v. 36) and linen undergarments (v. 42) are detailed later. Note again MT’s 3ms suffix in לְכַהֲנוֹ־לִי even after ‘Aaron your brother and his sons,’ keeping Aaron as the focal head of the priestly house."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-28-P1",
+      "is_poetry": false,
+      "analytical": "And they, they shall take the gold, and the blue [yarn], and the purple [yarn], and the scarlet yarn, and the fine-linen.",
+      "literary": "They shall receive the gold, the blue and purple and scarlet yarn, and the fine linen.",
+      "dynamic": "The artisans are to use gold thread, blue, purple, and scarlet yarn, and fine linen.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Noun הַשֵּׁשׁ (‘the fine linen,’ H8336a, Egyptian loanword šs; Swete LXX τὴν βύσσον) prints erroneous homograph gloss H8336b (‘alabaster’). Emphatic fronted 3mp pronoun וְהֵם (‘And they,’ referring to the skilled artisans of v. 3) links the high priest’s sacred vestments directly to the exact five royal sanctuary materials donated by Israel in 25:3–4 and woven into the inner Tabernacle curtains and veil (26:1, 31): gold (זָהָב H2091, hammered and cut into threads per 39:3), violet-blue (תְּכֵלֶת H8504), red-purple (אַרְגָּמָן H713), kermes-dyed scarlet yarn (תּוֹלַעַת הַשָּׁנִי H8438 + H8144), and fine linen (שֵׁשׁ)—visually clothing the high priest as a living extension of the Holy Place."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-28-P2",
+      "is_poetry": false,
+      "analytical": "And they shall make the ephod [of] gold, blue, and purple, scarlet yarn, and twisted fine-linen, [the] work of a skilled designer.",
+      "literary": "They shall make the ephod of gold, of blue and purple and scarlet yarn, and of finely twisted linen, the work of a skilled designer.",
+      "dynamic": "They must make the ephod from gold thread, blue, purple, and scarlet yarn, and finely twisted linen, skillfully woven by a master designer.",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 2 (vv. 6–14, the ephod and onyx shoulder stones). CRITICAL OSHB OVERRIDE: וְשֵׁשׁ (‘and fine linen,’ H8336a) prints ‘alabaster’ and is mis-tagged as cardinal adjective ‘six’ (HAcfsa); paired with Hophal passive participle מָשְׁזָר (‘twisted,’ שָׁזַר H7806), it locks with Exod 26:1, 31, 36 as ‘twisted fine-linen’ (OAV) / ‘finely twisted linen’ (OLV/ODV). Locked sanctuary-craft phrase מַעֲשֵׂה חֹשֵׁב (‘work of a skilled designer,’ H4639 + Qal participle of חָשַׁב H2803; Swete LXX ἔργον ὑφάντου ποικιλτοῦ) assigns the ephod the highest grade of patterned tapestry weaving—identical to the inner Tabernacle curtains and veil (26:1, 31). SWETE LXX CONDENSATION: Swete LXX omits gold, blue, purple, and scarlet here, reading only τὴν ἐπωμίδα ἐκ βύσσου κεκλωσμένης (‘the ephod of twisted fine linen’), though restoring all five materials in v. 8; primary tiers strictly follow MT."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-28-P2",
+      "is_poetry": false,
+      "analytical": "Two joined shoulder-pieces there shall be to it at its two edges, and it shall be joined-together.",
+      "literary": "It shall have two shoulder pieces attached to its two edges, so that it may be joined together.",
+      "dynamic": "It must have two shoulder straps attached at its two upper edges so that the front and back pieces are joined together.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Both Qal active participle חֹבְרֹת and pausal Pual weqatal וְחֻבָּר of חָבַר (H2266, ‘join / couple together,’ identical to the curtain-joining verb of 26:3) include misleading homograph glosses ‘tie a magic knot; spell.’ Describes how the front and back apron panels of the sleeveless ephod connect across the shoulders via two כְתֵפֹת (‘shoulder-pieces,’ כָּתֵף H3802; Swete LXX ἐπωμίδες) joined at its two upper edges (קְצוֹתָיו H7098, spelled plene here; contrast defective Ketiv קצוותו at 39:4). Note impersonal masculine singular יִהְיֶה־לּוֹ preceding feminine plural שְׁתֵּי כְתֵפֹת, and Swete LXX expanding ‘joining one another, fitted at the two parts’ (συνέχουσαι ... ἑτέρα τὴν ἑτέραν, ἐπὶ τοῖς δυσὶ μέρεσιν ἐξηρτισμέναι)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-28-P2",
+      "is_poetry": false,
+      "analytical": "And the skillfully-woven-waistband of its fastening which [is] upon it shall be like its workmanship, of-one-piece-with it: gold, blue, and purple, and scarlet yarn, and twisted fine-linen.",
+      "literary": "And the skillfully woven waistband upon it shall be of the same workmanship and of one piece with it: of gold, blue and purple and scarlet yarn, and finely twisted linen.",
+      "dynamic": "Its skillfully woven waistband must be crafted in the same style and woven as one piece with the ephod, made of gold thread, blue, purple, and scarlet yarn, and finely twisted linen.",
+      "exegetical_note": "THREE CRITICAL OSHB OVERRIDES: (1) Token #6 מִמֶּנּוּ (H4480) is mis-tagged HR/Sp1cp (‘from us’), whereas in context it is unambiguously 3ms (‘from it / of one piece with it,’ referring to the ephod; Swete LXX ἐξ αὐτοῦ); (2) token #13 וְשֵׁשׁ (‘and fine linen,’ H8336a) prints ‘alabaster’ and is mis-tagged cardinal ‘six’; (3) token #4 עָלָיו (‘upon it,’ H5921) prints ‘forasmuch as.’ Technical priestly construct חֵשֶׁב אֲפֻדָּתוֹ pairs חֵשֶׁב (H2805, locked ‘skillfully woven waistband,’ cognate with חָשַׁב ‘devise/design’) with rare noun אֵפֻדָּה (H642, ‘ephod-fastening / ephod-garment,’ 3× OT: here, 39:5, and Isa 30:22; Swete LXX τὸ ὕφασμα τῶν ἐπωμίδων). Being woven ‘of one piece with it’ ensures the waistband secures the ephod tightly around the high priest’s torso without separating."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-28-P2",
+      "is_poetry": false,
+      "analytical": "And you shall take the two onyx stones and engrave upon them [the] names of [the] sons of Israel:",
+      "literary": "You shall take two onyx stones and engrave on them the names of the sons of Israel:",
+      "dynamic": "Take two onyx stones and engrave on them the names of the sons of Israel:",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) Piel weqatal וּפִתַּחְתָּ (‘and you shall engrave,’ פָּתַח II H6605b; Swete LXX γλύψεις) prints homograph gloss H6605a (‘open; loosen’); (2) עֲלֵיהֶם (‘upon them,’ H5921) prints ‘forasmuch as.’ Locked gemstone אַבְנֵי־שֹׁהַם (‘onyx stones,’ H7718; cf. Gen 2:12 in Eden’s Havilah and Exod 25:7; Swete LXX renders λίθους σμαράγδου ‘emerald stones’ here, contrasting with σαρδίου at LXX 25:6 and βηρύλλιον at LXX 28:20). Notice masculine plural suffix עֲלֵיהֶם referring ad sensum to grammatically feminine אַבְנֵי (‘stones’), a recurring grammatical feature across Exodus 28."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-28-P2",
+      "is_poetry": false,
+      "analytical": "six of their names upon the one stone, and the names of the six remaining [ones] upon the second stone, according to their births [generations].",
+      "literary": "six of their names on the one stone, and the names of the remaining six on the second stone, in the order of their birth.",
+      "dynamic": "engrave six of their names on the first stone and the remaining six names on the second stone, listed in the order of their birth.",
+      "exegetical_note": "OSHB OVERRIDES: Both occurrences of עַל (‘upon / on,’ H5921) print ‘forasmuch as.’ Locked Pentateuchal noun כְּתוֹלְדֹתָם (תּוֹלְדָה H8435, lit. ‘according to their generations/births’; Swete LXX κατὰ τὰς γενέσεις αὐτῶν) orders the twelve tribal patriarchs strictly chronologically by birth—Reuben, Simeon, Levi, Judah, Dan, and Naphtali on the first stone, and Gad, Asher, Issachar, Zebulun, Joseph, and Benjamin on the second (Gen 29:32–30:24; 35:18)—so that all twelve tribes stand equally represented in their covenantal seniority."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-28-P2",
+      "is_poetry": false,
+      "analytical": "[As the] work of a stone-engraver, [like the] engravings of a signet, you shall engrave the two stones with [according to] [the] names of [the] sons of Israel; enclosed in filigree-settings of gold you shall make them.",
+      "literary": "As a gem engraver engraves a signet, you shall engrave the two stones with the names of the sons of Israel; you shall mount them enclosed in filigree settings of gold.",
+      "dynamic": "Just as a jeweler engraves a seal, have a skilled gem cutter engrave the names of Israel’s sons on the two stones, and mount them in filigree settings of gold.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: Piel yiqtol תְּפַתַּח (‘you shall engrave,’ פָּתַח II H6605b) prints ‘open; loosen,’ and עַל (‘with / according to,’ H5921) prints ‘forasmuch as.’ Lapidary technical chain pairs מַעֲשֵׂה חָרַשׁ אֶבֶן (‘work of a stone-engraver,’ H2796; Swete LXX ἔργον λιθουργικῆς τέχνης) with פִּתּוּחֵי חֹתָם (‘engravings of a signet/seal,’ H6603 + H2368; Swete LXX γλύμμα σφραγῖδος), denoting crisp intaglio lettering cut into hard semiprecious stone. Final clause מֻסַבֹּת מִשְׁבְּצוֹת זָהָב (Hophal passive participle of סָבַב H4142 ‘surrounded/enclosed by’ + מִשְׁבְּצוֹת H4865 ‘filigree settings / plaited bezels of gold’) specifies open-worked gold mounts cradling each onyx gem. SWETE LXX OMISSION: Swete LXX omits the second half of v. 11 (from ‘names of the sons of Israel’ through ‘gold settings’), breaking off right after preposition ἐπί to join directly to ‘the shoulders of the ephod’ at the start of LXX 28:12; primary tiers follow MT."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-28-P2",
+      "is_poetry": false,
+      "analytical": "And you shall set the two stones upon [the] shoulder-pieces of the ephod [as] stones of remembrance [memorial] for [the] sons of Israel; and Aaron shall bear their names before [the face of] YHWH upon his two shoulders for a remembrance [memorial].",
+      "literary": "And you shall set the two stones on the shoulder pieces of the ephod as stones of remembrance for the people of Israel. So Aaron shall bear their names before Yahweh on his two shoulders as a remembrance.",
+      "dynamic": "Fasten the two stones onto the shoulder straps of the ephod as memorial stones representing the Israelites. In this way, Aaron will carry their names on his two shoulders before Yahweh as a constant reminder.",
+      "exegetical_note": "First of 7× H3068 (יְהוָה) in Exodus 28 (‘YHWH’ in OAV, ‘Yahweh’ in OLV/ODV; Swete LXX ἔναντι Κυρίου). OSHB OVERRIDES: Both tokens of עַל (‘upon / on,’ H5921) print ‘forasmuch as.’ Anchors the high priest’s representative mediation in vivid physical imagery: Aaron literally carries (וְנָשָׂא, נָשָׂא H5375) all twelve tribes on his shoulders (seat of strength and office; cf. Isa 9:6; 22:22) as אַבְנֵי זִכָּרֹן (‘stones of remembrance/memorial,’ H2146; Swete LXX λίθοι μνημοσύνου), bringing Israel perpetually into Yahweh’s covenantal regard (paired with bearing their names over his heart in v. 29). Notice Swete LXX reads explicit τὰ ὀνόματα τῶν υἱῶν Ἰσραήλ (‘the names of the sons of Israel’) where MT has pronominal שְׁמוֹתָם (‘their names’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-28-P2",
+      "is_poetry": false,
+      "analytical": "And you shall make filigree-settings of gold.",
+      "literary": "You shall make filigree settings of gold,",
+      "dynamic": "Make filigree settings of gold.",
+      "exegetical_note": "WLC opens a brief paragraph break marking this concise 3-token command (וְעָשִׂיתָ מִשְׁבְּצֹת זָהָב) introducing the gold filigree mounts (מִשְׁבְּצֹת H4865, rendered ἀσπιδίσκας ‘small shields/rosettes’ in Swete LXX) that anchor the breastpiece’s braided gold chains onto the ephod’s shoulder pieces (vv. 14, 25; distinct from or supplementing the stone bezels of v. 11). Swete LXX adds καθαροῦ (‘of pure gold’), harmonizing with v. 14; primary tiers strictly follow MT."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-28-P2",
+      "is_poetry": false,
+      "analytical": "And two chains of pure gold; twisted [like cords] you shall make them, [the] work of braided-cord, and you shall put the braided-cord chains upon the filigree-settings.",
+      "literary": "and two chains of pure gold, twisted like cords; and you shall attach the braided chains to the filigree settings.",
+      "dynamic": "Also make two chains of pure gold, braided like cords, and attach these braided chains to the gold filigree settings.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (‘upon / to,’ H5921) prints ‘forasmuch as.’ Features the hapax legomenon מִגְבָּלֹת (H4020, ‘twisted/braided like cords,’ cognate with גַּבְלֻת H1383 in v. 22) paired with שַׁרְשְׁרֹת (H8333, ‘chains’) and מַעֲשֵׂה עֲבֹת (H4639 + H5688, ‘work of braided cord / corded work’) to specify heavy rope-like chains of spun or linked pure gold (זָהָב טָהוֹר, locked H2889) rather than delicate links. Swete LXX paraphrases מִגְבָּלֹת as καταμεμιγμένα ἐν ἄνθεσιν (‘intertwined with flowers’) and adds a clarifying tail ‘on their shoulder-pieces in front’ (κατὰ τὰς παρωμίδας αὐτῶν ἐκ τῶν ἐμπροσθίων), anticipating v. 25."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-28-P3",
+      "is_poetry": false,
+      "analytical": "And you shall make a breastpiece [sacred-pouch] of judgment, [the] work of a skilled designer; like [the] workmanship of [the] ephod you shall make it: [of] gold, blue, and purple, and scarlet yarn, and twisted fine-linen you shall make it.",
+      "literary": "You shall make a breastpiece of judgment, the work of a skilled designer; like the workmanship of the ephod you shall make it: of gold, blue and purple and scarlet yarn, and finely twisted linen you shall make it.",
+      "dynamic": "Make a breastpiece for making decisions, skillfully woven by a master designer in the same style as the ephod, using gold thread, blue, purple, and scarlet yarn, and finely twisted linen.",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 3 (vv. 15–30, the Breastpiece of Judgment and Urim and Thummim). CRITICAL OSHB OVERRIDE: וְשֵׁשׁ (‘and fine linen,’ H8336a) prints ‘alabaster’ and is mis-tagged cardinal ‘six.’ Locked compound title חֹשֶׁן מִשְׁפָּט (H2833 + H4941, ‘breastpiece [sacred-pouch] of judgment’ in OAV, ‘breastpiece of judgment’ in OLV, ‘breastpiece for making decisions’ in ODV; never metal ‘breastplate’) derives its judicial function from the sacred oracular lots carried inside it (v. 30)—captured explicitly in Swete LXX’s rendering λόγιον τῶν κρίσεων (‘oracle-piece of judgments’). Crafted with the identical מַעֲשֵׂה חֹשֵׁב (‘work of a skilled designer’) and five royal textiles as the ephod (v. 6). Note Swete LXX transfers the closing verb ποιήσεις αὐτό (‘you shall make it’) to the start of LXX 28:16."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-28-P3",
+      "is_poetry": false,
+      "analytical": "Square it shall be, folded-double: a span its length and a span its width.",
+      "literary": "It shall be square and folded double, a span in length and a span in width.",
+      "dynamic": "It must be square and folded double, measuring a span long and a span wide.",
+      "exegetical_note": "Paired Qal passive participles רָבוּעַ (רָבַע H7251, ‘square’) and כָּפוּל (כָּפַל H3717, ‘folded double’; Swete LXX τετράγωνον ... διπλοῦν) describe a woven rectangle measuring two spans by one span folded in half to form a sturdy, double-layered square pouch (capable of holding both the weight of twelve gold-mounted gemstones on its face and the Urim and Thummim inside, v. 30). Unit זֶרֶת (‘span,’ H2239; Swete LXX σπιθαμῆς) equals half a cubit (~22.5 cm / ~9 inches, the spread from thumb to little finger)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-28-P3",
+      "is_poetry": false,
+      "analytical": "And you shall set in it a setting of stone, four rows of stone: a row [of] carnelian [sardius], chrysolite [topaz], and emerald [beryl]—the first row;",
+      "literary": "You shall set in it four rows of stones. A row of carnelian, chrysolite, and emerald shall be the first row;",
+      "dynamic": "Mount four rows of gemstones on it. The first row is to hold carnelian, chrysolite, and emerald;",
+      "exegetical_note": "Cognate Piel idiom וּמִלֵּאתָ בוֹ מִלֻּאַת אֶבֶן (מָלֵא H4390 + מִלֻּאָה H4396, lit. ‘you shall fill in it a filling/setting of stone’) introduces the twelve tribal gemstones arranged in four rows (טוּרִים H2905) of three (locked identically with the execution account in 39:10–13). MINERALOGICAL APPARATUS NOTE (vv. 17–20): Ancient Hebrew gemstone terms classify stones primarily by color, luster, and trade provenance rather than modern chemical mineralogy, so several identifications remain approximate. Row 1 locks: (1) אֹדֶם (H124, 3× OT, from אדם ‘red’; Swete LXX σάρδιον) = red ‘carnelian’ (traditionally ‘sardius’ or ‘ruby’); (2) פִּטְדָה (H6357, 4× OT; Swete LXX τοπάζιον) = greenish-yellow Red Sea peridot/‘chrysolite’ (traditionally ‘topaz’); (3) בָּרֶקֶת (H1304, 3× OT, from בָּרָק ‘flash/lightning’; Swete LXX σμάραγδος) = green ‘emerald’ (or beryl; traditionally ‘carbuncle’ or ‘emerald’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-28-P3",
+      "is_poetry": false,
+      "analytical": "and the second row: turquoise [carbuncle], lapis lazuli [sapphire], and quartz [hard-gem];",
+      "literary": "and the second row: turquoise, lapis lazuli, and quartz;",
+      "dynamic": "the second row is to hold turquoise, lapis lazuli, and quartz;",
+      "exegetical_note": "Row 2 locks (exact match to 39:11): (1) נֹפֶךְ (H5306, 4× OT; likely Egyptian loanword mfkꜣt denoting Sinai blue-green ‘turquoise,’ whereas Swete LXX renders ἄνθραξ ‘glowing coal / red garnet / carbuncle’); (2) סַפִּיר (H5601, 11× OT; Swete LXX σάπφειρος) = deep blue gold-flecked ‘lapis lazuli’ (cf. 24:10; traditionally ‘sapphire,’ though true corundum sapphire was virtually unknown in the ancient Near East); (3) יַהֲלֹם (H3095, 3× OT, linked to הָלַם ‘strike’ as a hard stone) = ‘quartz’ (or moonstone/rock crystal)—note that traditional ‘diamond’ is anachronistic (faceted diamond cutting was unknown in Bronze and Iron Age lapidary craft), while Swete LXX renders ἴασπις (‘jasper’), swapping the cognate name belonging to יָשְׁפֵה in Row 4 (v. 20)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-28-P3",
+      "is_poetry": false,
+      "analytical": "and the third row: jacinth [ligure], agate, and amethyst;",
+      "literary": "and the third row: jacinth, agate, and amethyst;",
+      "dynamic": "the third row is to hold jacinth, agate, and amethyst;",
+      "exegetical_note": "Row 3 locks (exact match to 39:12)—all three gemstone nouns occur nowhere else in the Hebrew Bible outside Exod 28:19 and 39:12: (1) לֶשֶׁם (H3958; Swete LXX λιγύριον ‘ligure’) = orange-red ‘jacinth’ (or amber/zircon); (2) שְׁבוֹ (H7618; cognate with Akkadian šubû; Swete LXX ἀχάτης) = banded ‘agate’; (3) אַחְלָמָה (H306; possibly linked to Egyptian ḥnm.t red jasper; Swete LXX ἀμέθυστος) = purple ‘amethyst.’"
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-28-P3",
+      "is_poetry": false,
+      "analytical": "and the fourth row: beryl [chrysolite], and onyx, and jasper; set-in-filigree [with] gold they shall be in their mountings.",
+      "literary": "and the fourth row: beryl, onyx, and jasper. They shall be enclosed in gold filigree in their settings.",
+      "dynamic": "and the fourth row is to hold beryl, onyx, and jasper. All twelve stones must be mounted in gold filigree settings.",
+      "exegetical_note": "Row 4 locks (exact match to 39:13): (1) תַּרְשִׁישׁ (H8658, 7× OT, ‘Tarshish-stone’; Swete LXX χρυσόλιθος ‘chrysolite’) = golden/sea-green ‘beryl’; (2) שֹׁהַם (H7718, 11× OT; same stone as the shoulder gems of v. 9 and Eden’s Havilah in Gen 2:12; Swete LXX βηρύλλιον) = ‘onyx’; (3) יָשְׁפֵה (H3471, 3× OT; exact Semitic cognate of Akkadian yašpû and English ‘jasper,’ whereas Swete LXX places ὀνύχιον ‘onyx’ here after moving ἴασπις to v. 18). Notice the twelve breastpiece stones closely echo the jewel-adorned Edenic sanctuary imagery of Ezek 28:13 and anticipate the twelve foundation stones of the New Jerusalem in Rev 21:19–20. Pual passive participle מְשֻׁבָּצִים (שָׁבַץ H7660) specifies gold filigree bezels holding all twelve stones securely in their mountings (בְּמִלּוּאֹתָם H4396)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-28-P3",
+      "is_poetry": false,
+      "analytical": "And the stones shall be according to [the] names of [the] sons of Israel—twelve, according to their names; [like the] engravings of a signet, each according to its name, they shall be for [the] twelve tribes.",
+      "literary": "The stones shall correspond to the names of the sons of Israel—twelve, according to their names; like the engravings of a signet, each with its own name, they shall represent the twelve tribes.",
+      "dynamic": "There must be twelve stones in all, corresponding to the names of the sons of Israel; each stone is to be engraved like a seal with the name of one of the twelve tribes.",
+      "exegetical_note": "FOUR OSHB OVERRIDES: All three tokens of עַל (‘according to / with,’ H5921) print ‘forasmuch as,’ and שָׁבֶט (‘tribe,’ H7626, locked glossary term) prints only ‘rod; staff; club; sceptre.’ Distributive Hebrew idiom אִישׁ עַל־שְׁמוֹ (lit. ‘a man according to his name,’ Swete LXX ἕκαστος κατὰ τὸ ὄνομα) indicates that each individual gemstone bears one distinct tribal name in fine signet engraving (פִּתּוּחֵי חוֹתָם H6603 + H2368, matching v. 11)—so that while the two onyx shoulder stones unite the twelve names in two sixfold blocks, the breastpiece displays every tribe’s unique beauty and individual brilliance together over Aaron’s heart."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-28-P3",
+      "is_poetry": false,
+      "analytical": "And you shall make upon [for] the breastpiece twisted chains, [the] work of braided-cord, [of] pure gold.",
+      "literary": "You shall make for the breastpiece twisted chains like cords, of pure gold.",
+      "dynamic": "For the breastpiece, make twisted chains of pure gold braided like cords.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (‘for / upon,’ H5921) prints ‘forasmuch as.’ Pairs rare feminine plural construct שַׁרְשֹׁת (שַׁרְשָׁה H8331, hapax orthographic doublet of שַׁרְשְׁרֹת H8333 in v. 14) with rare abstract noun גַּבְלֻת (H1383, ‘twisting/braiding,’ occurring 2× in the OT: here and 39:15; cognate with מִגְבָּלֹת in v. 14) and מַעֲשֵׂה עֲבֹת (‘braided-cord work,’ H5688; Swete LXX κροσοὺς συνπεπλεγμένους, ἔργον ἁλυσιδωτοῦ). SWETE LXX BOUNDARY ALERT: This is the final 1:1 aligned verse in Swete LXX ch. 28 before Swete LXX omits MT 28:23–28."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EXO-28-P3",
+      "is_poetry": false,
+      "analytical": "And you shall make for the breastpiece two rings of gold, and you shall put the two rings upon [the] two edges [corners] of the breastpiece.",
+      "literary": "And you shall make two rings of gold for the breastpiece, and put the two rings on the two edges of the breastpiece.",
+      "dynamic": "Make two gold rings for the breastpiece and fasten them to its two upper corners.",
+      "exegetical_note": "OSHB OVERRIDES: Both occurrences of עַל (‘for / upon,’ H5921) print ‘forasmuch as.’ MAJOR SWETE LXX OMISSION & 4-VERSE OFFSET (MT 28:23–28): Swete LXX omits MT 28:23–28 completely at this point (skipping from v. 22 straight to MT 28:29 as LXX 28:23, then adding a condensed cord/setting doublet at LXX 28:24–25 before MT 28:30 as LXX 28:26), although Swete LXX DOES preserve the full breastpiece-ring attachment instructions in the execution account at LXX 36:23–29 (= MT 39:16–21). Consequently, from here through the end of ch. 28, Swete LXX verse numbering lags MT by 4 verses (LXX 28:27–39 = MT 28:31–43). Primary tiers strictly follow MT (confirmed by SP and the parallel construction in 39:16–21). Here the first pair of gold rings (טַבְּעוֹת זָהָב H2885) is fastened to the breastpiece’s two upper corners (קְצוֹת הַחֹשֶׁן H7098) to suspend it from the ephod’s shoulders."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EXO-28-P3",
+      "is_poetry": false,
+      "analytical": "And you shall put the two braided-cords of gold on the two rings at [the] edges [corners] of the breastpiece;",
+      "literary": "You shall put the two braided cords of gold into the two rings at the edges of the breastpiece;",
+      "dynamic": "Fasten the two braided gold cords to the two rings at the corners of the breastpiece,",
+      "exegetical_note": "OSHB OVERRIDE: עַל (‘on / into,’ H5921) prints ‘forasmuch as.’ Note plene 2ms weqatal spelling וְנָתַתָּה (with final mater lectionis he, standard orthographic variant of וְנָתַתָּ in v. 23). Connects the two braided gold cords (עֲבֹתֹת הַזָּהָב H5688, introduced in vv. 14, 22) into the two upper gold rings of the breastpiece. Omitted in Swete LXX ch. 28 (cf. abbreviated cord notice after MT v. 29 at LXX 28:24, and execution parallel at LXX 36:24 = MT 39:17)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EXO-28-P3",
+      "is_poetry": false,
+      "analytical": "and the two [other] ends of the two braided-cords you shall put upon the two filigree-settings, and you shall attach [them] upon [the] shoulder-pieces of the ephod at [the] front of its face.",
+      "literary": "and the other two ends of the two cords you shall fasten to the two filigree settings, securing them to the front of the ephod’s shoulder pieces.",
+      "dynamic": "and attach the other ends of the two cords to the two filigree settings, fastening them to the front of the shoulder straps of the ephod.",
+      "exegetical_note": "OSHB OVERRIDES: Both tokens of עַל (‘upon / to,’ H5921) print ‘forasmuch as.’ Completes the upper suspension harness: the opposite ends (קְצוֹת H7098) of the two braided gold cords attach to the two gold filigree settings (הַמִּשְׁבְּצוֹת H4865, v. 13) mounted on the front side (אֶל־מוּל פָּנָיו, H4136 + H6440) of the ephod’s shoulder pieces (כִּתְפוֹת הָאֵפֹד H3802). Omitted in its MT position in Swete LXX ch. 28 (cf. abridged shoulder-setting line at LXX 28:25 after MT v. 29, and execution parallel at LXX 36:25 = MT 39:18)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EXO-28-P3",
+      "is_poetry": false,
+      "analytical": "And you shall make two rings of gold and set them upon [the] two [other] edges [corners] of the breastpiece, upon its lip [edge] which [is] toward [the] side of the ephod, inward.",
+      "literary": "You shall make two more rings of gold and put them on the two other edges of the breastpiece, on its inner edge facing the ephod.",
+      "dynamic": "Make two more gold rings and attach them to the other two corners of the breastpiece, along the inside edge next to the ephod.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Token #17 בָּיְתָה (‘inward / on the inner side,’ בַּיִת H1004a + directional -â) prints erroneous homograph gloss H1004b (‘between’); also both occurrences of עַל (‘upon / on,’ H5921) print ‘forasmuch as.’ Specifies the second pair of gold rings fastened to the two lower corners of the breastpiece along its concealed inner hem (עַל־שְׂפָתוֹ, lit. ‘on its lip,’ H8193) facing inward toward the ephod (אֶל־עֵבֶר הָאֵפֹד בָּיְתָה). Omitted in Swete LXX ch. 28 (present in execution at LXX 36:26 = MT 39:19; note LXX 28:26 actually corresponds to MT 28:30)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EXO-28-P3",
+      "is_poetry": false,
+      "analytical": "And you shall make two rings of gold and put them upon [the] two shoulder-pieces of the ephod underneath, opposite its front, close to its seam [place-of-joining], above the skillfully-woven-waistband of the ephod.",
+      "literary": "You shall also make two rings of gold and attach them to the lower front of the two shoulder pieces of the ephod, close to its seam, just above the skillfully woven waistband of the ephod.",
+      "dynamic": "Make two additional gold rings and fasten them low on the front of the two shoulder straps of the ephod, near the seam just above the skillfully woven waistband.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (‘upon / to,’ H5921) prints ‘forasmuch as.’ Specifies the third pair of gold rings, mounted low (מִלְּמַטָּה H4295) on the front side (מִמּוּל פָּנָיו) of the ephod’s two shoulder pieces right beside the seam/joining point (לְעֻמַּת מֶחְבַּרְתּוֹ, H5980 + H4225, where the shoulder straps meet the lower body of the ephod) and immediately above the ephod’s skillfully woven waistband (חֵשֶׁב הָאֵפוֹד H2805, v. 8). Omitted in Swete LXX ch. 28 (present in execution at LXX 36:27 = MT 39:20; note LXX 28:27 actually corresponds to MT 28:31)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EXO-28-P3",
+      "is_poetry": false,
+      "analytical": "And they shall bind the breastpiece by its rings to [the] rings of the ephod with a cord of blue, to be upon [above] [the] skillfully-woven-waistband of the ephod, and the breastpiece shall not be displaced from upon the ephod.",
+      "literary": "They shall bind the breastpiece by its rings to the rings of the ephod with a cord of blue, so that it may rest above the skillfully woven waistband of the ephod, and that the breastpiece may not come loose from the ephod.",
+      "dynamic": "The breastpiece must be tied by its rings to the rings of the ephod with a blue cord, keeping it positioned just above the skillfully woven waistband so that the breastpiece will not come loose from the ephod.",
+      "exegetical_note": "MASORETIC KETIV/QERE LOCK (SOLE K/Q IN EXODUS 28): Token #4 writes Ketiv מטבעתו (archaic defective plural spelling omitting medial yod, or singular suffix מִטַּבְּעֹתוֹ ‘by its ring[s]’), whereas Masoretic Qere reads plene plural מִטַּבְּעֹתָיו (‘by its rings,’ טַבַּעַת H2885 fem. pl. + 3ms suffix -āw, matching the two lower breastpiece rings of v. 26 and plene מִטַּבְּעֹתָיו in 39:21). Primary tiers strictly follow Masoretic Qere (‘by its rings’). Swete LXX omits MT 28:23–28 in ch. 28 (note LXX 28:28 corresponds to MT 28:32), yet confirms the plural in the execution parallel at LXX 36:29 (= MT 39:21, ἀπὸ τῶν δακτυλίων). OSHB OVERRIDES: Both עַל (‘upon / above,’ H5921) and מֵעַל (‘from upon’) print ‘forasmuch as.’ Features two rare verbs occurring in the Hebrew Bible ONLY here and in 39:21: Qal רָכַס (H7405, ‘bind/lash securely’) and Niphal זָחַח (H2118, ‘be displaced / come loose’)—highlighting the inseparable union of the ephod and the breastpiece over the high priest’s chest."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EXO-28-P3",
+      "is_poetry": false,
+      "analytical": "And Aaron shall bear [the] names of [the] sons of Israel in [the] breastpiece of judgment upon his heart, when he enters into the holy-place, for a remembrance [memorial] before [the face of] YHWH continually.",
+      "literary": "So Aaron shall bear the names of the sons of Israel in the breastpiece of judgment over his heart when he enters the Holy Place, for a continual remembrance before Yahweh.",
+      "dynamic": "Whenever Aaron enters the Holy Place, he will carry the names of the sons of Israel over his heart on the breastpiece for making decisions, as a continual reminder before Yahweh.",
+      "exegetical_note": "Second of 7× H3068 (יְהוָה) in Exodus 28 (‘YHWH’ in OAV, ‘Yahweh’ in OLV/ODV). OSHB OVERRIDE: עַל (‘upon / over,’ H5921) prints ‘forasmuch as.’ Theological counterpart to v. 12: Israel’s tribal names rest both on Aaron’s shoulders (strength and office) and over his heart (עַל־לִבּוֹ, H3820, seat of devotion, intercession, and moral judgment) whenever he enters the Holy Place (הַקֹּדֶשׁ, locked H6944) as a continual memorial (לְזִכָּרֹן ... תָּמִיד, H2146 + H8548) before Yahweh. SWETE LXX OFFSET NOTE: The Greek counterpart of MT 28:29 stands six verses earlier at Swete LXX 28:23 (καὶ λήμψεται Ἀαρὼν τὰ ὀνόματα τῶν υἱῶν Ἰσραὴλ ἐπὶ τοῦ λογίου τῆς κρίσεως ἐπὶ τοῦ στήθους, εἰσιόντι εἰς τὸ ἅγιον, μνημόσυνου [sic in Swete digital text for μνημόσυνον] ἔναντι τοῦ θεοῦ)—rendering ‘over his heart’ concretely as ‘on his chest,’ substituting ἔναντι τοῦ θεοῦ (‘before God’) for MT ‘before YHWH,’ and omitting תָּמִיד (‘continually’); primary tiers strictly follow MT."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "EXO-28-P3",
+      "is_poetry": false,
+      "analytical": "And you shall put into [the] breastpiece of judgment the Urim and the Thummim, and they shall be upon [the] heart of Aaron when he enters before [the face of] YHWH; and Aaron shall bear [the] judgment of [the] sons of Israel upon his heart before [the face of] YHWH continually.",
+      "literary": "And in the breastpiece of judgment you shall put the Urim and the Thummim, and they shall be over Aaron’s heart when he goes in before Yahweh. Thus Aaron shall bear the judgment of the people of Israel over his heart before Yahweh continually.",
+      "dynamic": "Place the Urim and the Thummim inside the breastpiece for making decisions, so that they rest over Aaron’s heart whenever he enters the presence of Yahweh. In this way, Aaron will always carry the means of making decisions for the Israelites over his heart before Yahweh.",
+      "exegetical_note": "Third and fourth of 7× H3068 (יְהוָה) in Exodus 28 (2× ‘YHWH’ in OAV, 2× ‘Yahweh’ in OLV/ODV). OSHB OVERRIDES: Both tokens of עַל (‘upon / over,’ H5921) print ‘forasmuch as.’ URIM AND THUMMIM LOCK: הָאוּרִים וְאֶת־הַתֻּמִּים (H224, 7× OT, 4× Torah + H8550, 5× OT, 3× Torah; transliterated across all three tiers) enter Scripture here with definite articles, presupposing known sacred oracular objects placed inside (אֶל־) the folded-double breastpiece pouch (v. 16) to discern Yahweh’s judicial verdicts (מִשְׁפַּט בְּנֵי־יִשְׂרָאֵל; cf. Num 27:21; 1 Sam 14:41 LXX; 28:6; Ezra 2:63). Traditionally linked etymologically to אוֹר (‘lights’) and תֹּם (‘perfections/completeness’)—and beginning respectively with aleph and tav, the first and last letters of the Hebrew alphabet—they likely served as binary sacred lots. SWETE LXX OFFSET NOTE: The Greek counterpart stands four verses earlier at Swete LXX 28:26, rendering Urim and Thummim interpretively as τὴν δήλωσιν καὶ τὴν ἀλήθειαν (‘the manifestation/revelation and the truth’) and adding εἰς τὸ ἅγιον (‘into the Holy Place’) before ‘before the Lord.’"
+    },
+    {
+      "verse": 31,
+      "pericope_id": "EXO-28-P4",
+      "is_poetry": false,
+      "analytical": "And you shall make the robe of the ephod entirely [of] blue.",
+      "literary": "You shall make the robe of the ephod entirely of blue.",
+      "dynamic": "Make the robe worn beneath the ephod entirely out of blue cloth.",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 4 (vv. 31–35, the blue robe of the ephod). Concise 6-token command locking מְעִיל הָאֵפוֹד (‘the robe of the ephod,’ H4598 + H646—the sleeveless outer tunic worn directly beneath the gold-and-dyed ephod) as כְּלִיל תְּכֵלֶת (‘entirely of violet-blue,’ כָּלִיל H3632 + תְּכֵלֶת H8504), providing a luminous royal-blue backdrop beneath the multicolored ephod and twelve-stone breastpiece. SWETE LXX OFFSET NOTE: Greek counterpart stands at Swete LXX 28:27 (Καὶ ποιήσεις ὑποδύτην ποδήρη ὅλον ὑακίνθινον ‘you shall make a full-length undergarment entirely hyacinth-blue’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "EXO-28-P4",
+      "is_poetry": false,
+      "analytical": "And there shall be an opening [mouth] for its head in its middle; a border [lip] there shall be for its opening all around, [the] work of a weaver—like [the] opening of a woven-corselet it shall have, [so that] it shall not be torn.",
+      "literary": "It shall have an opening for the head in its center, with a woven binding around the opening, like the collar of a corselet, so that it will not tear.",
+      "dynamic": "Leave an opening for the head in the center of the robe, with a reinforced woven border all around the collar, like the neck of a tunic of armor, so that it will not tear.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Token #3 רֹאשׁוֹ (‘its head,’ רֹאשׁ H7218) erroneously prints proper name ‘Rôsh’! Concrete anatomical idiom פִי־רֹאשׁוֹ (lit. ‘the mouth of its head,’ H6310 + H7218) describes a pullover neck opening bordered by a reinforced שָׂפָה (‘lip / binding,’ H8193) crafted as מַעֲשֵׂה אֹרֵג (‘work of a weaver,’ אָרַג H707)—compared to the tough reinforced collar of a תַחְרָא (H8473, rare Egyptian loanword dḥr ‘linen/leather corselet’ or coat of mail, occurring ONLY here and in 39:23). The explicit durability clause לֹא יִקָּרֵעַ (‘so that it will not tear,’ Niphal קָרַע H7167) carries rich priestly resonance, since the high priest was forbidden to tear his sacred garments in mourning (Lev 10:6; 21:10). SWETE LXX OFFSET NOTE: Greek counterpart stands at Swete LXX 28:28 (paraphrasing כְּפִי תַחְרָא as τὴν συμβολὴν συνυφασμένην ἐξ αὐτοῦ ‘a seam woven together out of it,’ ἵνα μὴ ῥαγῇ). VERIFIED QUMRAN DSS: 4QpaleoGen-Exodˡ (4Q11) preserves fragments across 28:32–36."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "EXO-28-P4",
+      "is_poetry": false,
+      "analytical": "And you shall make upon its hem pomegranates of blue, and purple, and scarlet yarn, upon its hem all around, and bells of gold in their midst all around:",
+      "literary": "On its hem you shall make pomegranates of blue, purple, and scarlet yarn, all around its hem, with bells of gold between them all around:",
+      "dynamic": "Make pomegranates of blue, purple, and scarlet yarn around the entire hem of the robe, with gold bells placed between them all the way around:",
+      "exegetical_note": "OSHB OVERRIDES: Both tokens of עַל (‘upon / around,’ H5921) print ‘forasmuch as.’ Adorns the lower skirt/hem (שׁוּלָיו, שׁוּל H7757) of the blue robe with woven tassel-like רִמֹּנִים (‘pomegranates,’ H7416—emblems of Edenic fertility and abundant life, later echoed on Solomon’s temple capitals in 1 Kgs 7:18–20) alternating with small gold bells (פַעֲמֹנֵי זָהָב, פַּעֲמֹן H6472, occurring ONLY in 28:33–34 and 39:25–26, derived from פַּעַם ‘beat/step’). SWETE LXX OFFSET NOTE: Greek counterpart stands at Swete LXX 28:29, which adds ‘and twisted fine linen’ (καὶ βύσσου κεκλωσμένης, harmonizing with 39:24) and introduces ‘golden pomegranates’ (ῥοίσκους χρυσοῦς) alongside the bells. VERIFIED QUMRAN DSS: 4Q11 is extant in fragments across 28:32–36."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "EXO-28-P4",
+      "is_poetry": false,
+      "analytical": "a bell of gold and a pomegranate, a bell of gold and a pomegranate, upon [the] hem of the robe all around.",
+      "literary": "a gold bell and a pomegranate, a gold bell and a pomegranate, all around the robe’s hem.",
+      "dynamic": "a gold bell and a pomegranate, alternating with a gold bell and a pomegranate, all around the lower hem of the robe.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (‘upon / around,’ H5921) prints ‘forasmuch as.’ Distributive Hebrew repetition (פַּעֲמֹן זָהָב וְרִמּוֹן פַּעֲמֹן זָהָב וְרִמּוֹן) vividly conveys strict one-to-one alternation encircling the entire hem of the robe (fulfilled at 39:26). SWETE LXX OFFSET NOTE: Greek counterpart stands at Swete LXX 28:30 (παρὰ ῥοίσκον χρυσοῦν κώδωνα καὶ ἄνθινον ‘beside a golden pomegranate a bell and a floral ornament’). VERIFIED QUMRAN DSS: 4Q11 is extant in fragments across 28:32–36."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "EXO-28-P4",
+      "is_poetry": false,
+      "analytical": "And it shall be upon Aaron to minister; and its sound shall be heard when he enters into the holy-place before [the face of] YHWH and when he goes out, and he shall not die.",
+      "literary": "Aaron shall wear it when he ministers, and its sound shall be heard when he goes into the Holy Place before Yahweh and when he comes out, so that he will not die.",
+      "dynamic": "Aaron must wear this robe whenever he ministers, so that the ringing of the bells will be heard as he enters the Holy Place before Yahweh and as he leaves, so that he will not die.",
+      "exegetical_note": "Fifth of 7× H3068 (יְהוָה) in Exodus 28 (‘YHWH’ in OAV, ‘Yahweh’ in OLV/ODV). OSHB OVERRIDE: עַל (‘upon,’ H5921) prints ‘forasmuch as.’ Cultic verb לְשָׁרֵת (Piel infinitive construct of שָׁרַת H8334, ‘minister / officiate in royal-sacred attendance’) governs the solemn warning וְלֹא יָמוּת (‘so that he will not die’): just as a courtier announces his arrival before an ancient monarch rather than barging unannounced into the throne room, the audible ringing (וְנִשְׁמַע קוֹלוֹ, Niphal שָׁמַע H8085 + קוֹל H6963, referring to the robe’s bells) marks Aaron’s properly vested, reverent entry and exit before Israel’s Holy King—while also reassuring the waiting congregation outside that their mediator remains alive. SWETE LXX OFFSET NOTE: Greek counterpart stands at Swete LXX 28:31 (καὶ ἔσται Ἀαρὼν ἐν τῷ λειτουργεῖν ἀκουστὴ ἡ φωνὴ αὐτοῦ ... ἵνα μὴ ἀποθάνῃ). VERIFIED QUMRAN DSS: 4Q11 is extant in fragments across 28:32–36."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "EXO-28-P5",
+      "is_poetry": false,
+      "analytical": "And you shall make a shining-plate [rosette] of pure gold, and you shall engrave upon it, [like the] engravings of a signet: “Holy to YHWH.”",
+      "literary": "You shall make a plate of pure gold and engrave on it, like the engraving of a signet: “Holy to Yahweh.”",
+      "dynamic": "Make a medallion of pure gold and engrave on it like a seal these words: “Holy to Yahweh.”",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 5 (vv. 36–43, the golden frontlet, remaining priestly garments, consecration, and linen undergarments). Sixth of 7× H3068 (יְהוָה) in Exodus 28 (‘YHWH’ in OAV, ‘Yahweh’ in OLV/ODV). TWO CRITICAL OSHB OVERRIDES: Piel weqatal וּפִתַּחְתָּ (‘and you shall engrave,’ פָּתַח II H6605b) prints ‘open; loosen,’ and עָלָיו (‘upon it,’ H5921) prints ‘forasmuch as.’ Noun צִּיץ (H6731, pointed with dagesh forte conjunctivum in WLC; literally ‘blossom / flower / shining plate,’ paired in 39:30 with נֵזֶר־הַקֹּדֶשׁ ‘holy diadem/crown’) denotes a gleaming floral-shaped gold frontlet worn like a royal emblem. Its signet-engraved motto קֹדֶשׁ לַיהוָה (lit. ‘Holiness to YHWH,’ locked as ‘Holy to YHWH / Holy to Yahweh’ across tiers; later echoed prophetically in Zech 14:20) sums up the entire vocation of Israel’s priesthood. SWETE LXX OFFSET NOTE: Greek counterpart stands at Swete LXX 28:32 (πέταλον χρυσοῦν καθαρόν ... ἁγίασμα Κυρίου ‘Sanctuary/Consecration of the Lord’). VERIFIED QUMRAN DSS: 4QpaleoGen-Exodˡ (4Q11) closes its first ch. 28 fragment cluster here (28:32–36)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "EXO-28-P5",
+      "is_poetry": false,
+      "analytical": "And you shall put it upon a cord of blue, and it shall be upon the turban; toward [the] front of the turban it shall be.",
+      "literary": "You shall set it on a cord of blue, and it shall rest on the turban—at the front of the turban it shall remain.",
+      "dynamic": "Fasten it to the turban with a blue cord so that it sits across the front of the turban.",
+      "exegetical_note": "OSHB OVERRIDES: Both tokens of עַל (‘upon / on,’ H5921) print ‘forasmuch as.’ Employs the exact same פְּתִיל תְּכֵלֶת (‘cord of blue,’ H6616 + H8504) used to tie the breastpiece to the ephod in v. 28, securing the golden frontlet visibly אֶל־מוּל פְּנֵי־הַמִּצְנֶפֶת (‘at the front of the turban,’ H4701—note pausal הַמִּצְנָפֶת beside contextual הַמִּצְנֶפֶת). SWETE LXX OFFSET NOTE: Greek counterpart stands at Swete LXX 28:33 (ἐπὶ ὑακίνθου κεκλωσμένης, καὶ ἔσται ἐπὶ τῆς μίτρας· κατὰ πρόσωπον τῆς μίτρας ἔσται)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "EXO-28-P5",
+      "is_poetry": false,
+      "analytical": "And it shall be upon [the] forehead of Aaron, and Aaron shall bear [the] guilt [iniquity] of the holy-things which [the] sons of Israel consecrate, regarding all their holy gifts; and it shall be upon his forehead continually, for acceptance for them before [the face of] YHWH.",
+      "literary": "It shall rest on Aaron’s forehead, and Aaron shall bear any guilt tied to the holy things that the people of Israel consecrate in all their sacred gifts; it shall remain continually on his forehead, so that they may find acceptance before Yahweh.",
+      "dynamic": "It must rest on Aaron’s forehead so that Aaron may bear any guilt associated with the sacred gifts that the Israelites consecrate as their holy offerings. It must remain on his forehead continually so that they will be accepted before Yahweh.",
+      "exegetical_note": "Seventh and final H3068 (יְהוָה) in Exodus 28 (‘YHWH’ in OAV, ‘Yahweh’ in OLV/ODV). OSHB OVERRIDES: Both occurrences of עַל (‘upon / on,’ H5921) print ‘forasmuch as.’ THEOLOGICAL CLIMAX OF EXODUS 28: Wearing ‘Holy to Yahweh’ continually (תָּמִיד H8548) on his forehead (מֵצַח H4696), the high priest performs mediatorial sin-bearing—וְנָשָׂא אַהֲרֹן אֶת־עֲוֺן הַקֳּדָשִׁים (נָשָׂא H5375 + עָוֺן H5771 + locked H6944)—taking upon himself any inadvertent ritual blemishes or imperfections clinging to Israel’s consecrated offerings (מַתְּנֹת קָדְשֵׁיהֶם, H4979), so that the people and their worship find gracious acceptance (לְרָצוֹן, רָצוֹן H7522) before Yahweh (contrast the punitive sense of ‘bear guilt’ in v. 43). SWETE LXX OFFSET NOTE: Greek counterpart stands at Swete LXX 28:34 (καὶ ἐξαρεῖ Ἀαρὼν τὰ ἁμαρτήματα τῶν ἁγίων ... δεκτὸν αὐτοῖς ἔναντι Κυρίου ‘Aaron shall take away the faults of the holy things ... acceptable for them before the Lord’)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "EXO-28-P5",
+      "is_poetry": false,
+      "analytical": "And you shall weave-in-checkered-pattern the tunic [of] fine-linen, and you shall make a turban of fine-linen, and a sash you shall make, [the] work of an embroiderer.",
+      "literary": "You shall weave the tunic in checkered work of fine linen, and make a turban of fine linen, and you shall make a sash, the work of an embroiderer.",
+      "dynamic": "Weave the tunic in a checkered pattern from fine linen, make the turban of fine linen, and craft the sash with the needlework of an embroiderer.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: Both tokens of שֵׁשׁ (‘fine linen,’ H8336a, tokens #3 and #6) print erroneous homograph gloss ‘alabaster’ and are mis-tagged as cardinal adjective ‘six’! Piel weqatal וְשִׁבַּצְתָּ (‘you shall weave in a checkered pattern,’ שָׁבַץ H7660, cognate with תַּשְׁבֵּץ in v. 4 and מְשֻׁבָּצִים in v. 20) specifies the textured white fine-linen undergarment tunic worn directly under the blue robe, paired with the white fine-linen turban (מִצְנֶפֶת H4701) and a richly colored sash (אַבְנֵט H73) executed in מַעֲשֵׂה רֹקֵם (‘work of an embroiderer,’ H7551—matching the needlework grade of the tent entrance and courtyard gate screens in 26:36 and 27:16). SWETE LXX OFFSET NOTE: Greek counterpart stands at Swete LXX 28:35 (καὶ οἱ κοσυμβωτοὶ τῶν χιτώνων ἐκ βύσσου· καὶ ποιήσεις κίδαριν βυσσίνην, καὶ ζώνην ποιήσεις, ἔργον ποικιλτοῦ). VERIFIED QUMRAN DSS: 4QpaleoGen-Exodˡ (4Q11) resumes extant fragments across 28:39–43."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "EXO-28-P5",
+      "is_poetry": false,
+      "analytical": "And for [the] sons of Aaron you shall make tunics, and you shall make for them sashes, and caps [headbands] you shall make for them, for glory [honor] and for beauty [splendor].",
+      "literary": "For Aaron’s sons you shall make tunics, and you shall make sashes for them, and you shall make caps for them, for glory and for beauty.",
+      "dynamic": "For Aaron’s sons, make tunics, sashes, and caps to give them dignity and splendor.",
+      "exegetical_note": "Turns from the high priest’s unique eight-piece ensemble to the simpler four-piece attire of ordinary priests (Aaron’s sons: tunics, sashes, caps, plus the linen undergarments of v. 42), closing the garment inventory with an exact inclusio echoing v. 2: לְכָבוֹד וּלְתִפְאָרֶת (‘for glory and for beauty’). Critically preserves the Hebrew lexical distinction between Aaron’s wrapped high-priestly מִצְנֶפֶת (‘turban,’ H4701) and his sons’ fitted dome-shaped מִגְבָּעוֹת (‘caps / headbands,’ מִגְבָּעָה H4021, 4× OT: here, 29:9, 39:28, Lev 8:13). SWETE LXX OFFSET NOTE: Although ch. 28 source JSON marks 28:40–43 as unaligned due to the 4-verse offset, Swete LXX fully preserves MT 28:40 at LXX 28:36 (καὶ τοῖς υἱοῖς Ἀαρὼν ποιήσεις χιτῶνας καὶ ζώνας, καὶ κιδάρεις ποιήσεις αὐτοῖς εἰς τιμὴν καὶ δόξαν—notably using κιδάρεις for both turban and caps). VERIFIED QUMRAN DSS: 4Q11 is extant across 28:39–43."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "EXO-28-P5",
+      "is_poetry": false,
+      "analytical": "And you shall put them on Aaron your brother and on his sons with him, and you shall anoint them, and fill their hand [ordain them], and set-them-apart [consecrate them], and they shall serve-as-priests to me.",
+      "literary": "You shall put them on Aaron your brother and on his sons with him, and anoint them, ordain them, and consecrate them, so that they may serve me as priests.",
+      "dynamic": "Dress your brother Aaron and his sons in these garments, then anoint them, ordain them, and consecrate them so that they may serve me as priests.",
+      "exegetical_note": "Summarizes the complete fourfold priestly inauguration ceremony unfolded in detail throughout Exodus 29: (1) clothing (וְהִלְבַּשְׁתָּ, Hiphil לָבַשׁ H3847 with double accusative); (2) anointing with sacred oil (וּמָשַׁחְתָּ, מָשַׁח H4886); (3) ordination via the vivid ancient Near Eastern legal idiom וּמִלֵּאתָ אֶת־יָדָם (lit. ‘and you shall fill their hand,’ מָלֵא H4390 + יָד H3027—installing an official by placing the emblems and sacrificial portions of office into his hands, enacted literally in 29:24); and (4) consecration (וְקִדַּשְׁתָּ, locked Piel קָדַשׁ H6942) culminating in priestly service (וְכִהֲנוּ לִי, H3547). SWETE LXX OFFSET NOTE: Fully extant at Swete LXX 28:37, rendering the ordination idiom literally as ἐμπλήσεις αὐτῶν τὰς χεῖρας (‘you shall fill their hands’). VERIFIED QUMRAN DSS: 4Q11 is extant across 28:39–43."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "EXO-28-P5",
+      "is_poetry": false,
+      "analytical": "And make for them linen undergarments to cover [the] flesh of nakedness; from [the] loins [waist] even to [the] thighs they shall be.",
+      "literary": "Make for them linen undergarments to cover their naked flesh; they shall reach from the waist to the thighs.",
+      "dynamic": "Make linen undergarments for them to cover their nakedness, extending from the waist down to the thighs.",
+      "exegetical_note": "Shifts abruptly to direct Qal imperative וַעֲשֵׂה (‘And make!’) to mandate priestly modesty: מִכְנְסֵי־בָד (‘linen undergarments,’ מִכְנָס H4370, 5× OT exclusively for priestly breeches + בַּד H906 ‘white linen,’ kept distinct from both שֵׁשׁ fine twisted linen and homograph H905 ‘carrying poles’). Purpose phrase לְכַסּוֹת בְּשַׂר עֶרְוָה (‘to cover the flesh of nakedness,’ כָּסָה H3680 + בָּשָׂר H1320 + עֶרְוָה H6172) directly reinforces the altar-decency command of 20:26 and sharply sets Israel’s worship apart from ancient Near Eastern cultic nudity, extending from waist/loins (dual מָתְנַיִם H4975) to thighs (dual יְרֵכַיִם H3409). SWETE LXX OFFSET NOTE: Fully extant at Swete LXX 28:38 (περισκελῆ λινᾶ, καλύψαι ἀσχημοσύνην χρωτὸς αὐτῶν· ἀπὸ ὀσφύος ἕως μηρῶν ἔσται). VERIFIED QUMRAN DSS: 4Q11 is extant across 28:39–43."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "EXO-28-P5",
+      "is_poetry": false,
+      "analytical": "And they shall be upon Aaron and upon his sons when they enter into [the] tent of meeting, or when they draw near to the altar to minister in the holy-place, and they shall not bear guilt [iniquity] and die; [it shall be] a statute of perpetuity [forever] for him and for his seed [offspring] after him.",
+      "literary": "They shall be on Aaron and on his sons whenever they enter the tent of meeting or draw near to the altar to minister in the Holy Place, so that they do not incur guilt and die. This shall be a perpetual statute for him and for his offspring after him.",
+      "dynamic": "Aaron and his sons must wear them whenever they enter the tent of meeting or approach the altar to minister in the Holy Place, so that they will not incur guilt and die. This is to be a lasting statute for Aaron and his descendants after him.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Token #10 אוֹ (‘or,’ H176) prints erroneous homograph gloss ‘desire’; also both tokens of עַל (‘upon / on,’ H5921) print ‘forasmuch as.’ Closes Exodus 28 with locked sanctuary vocabulary—אֹהֶל מוֹעֵד (‘tent of meeting,’ H168 + H4150; Swete LXX σκηνὴν τοῦ μαρτυρίου ‘tent of testimony’), הַמִּזְבֵּחַ (‘the altar,’ H4196), לְשָׁרֵת בַּקֹּדֶשׁ (‘to minister in the Holy Place,’ H8334 + H6944), and חֻקַּת עוֹלָם (‘a perpetual / lasting statute,’ H2708 + H5769, echoing 27:21)—and underscores the gravity of sacred space with the punitive warning וְלֹא־יִשְׂאוּ עָוֺן וָמֵתוּ (‘so that they do not bear/incur guilt and die,’ contrasting soberly with Aaron’s mediatorial bearing of Israel’s ritual guilt in v. 38). SWETE LXX OFFSET NOTE: Fully extant at Swete LXX 28:39 (closing Swete LXX ch. 28 at v. 39, confirming the exact 4-verse offset across MT 28:23–43). VERIFIED QUMRAN DSS: 4QpaleoGen-Exodˡ (4Q11) closes its extant ch. 28 fragments here (28:39–43)."
+    }
+  ]
+}

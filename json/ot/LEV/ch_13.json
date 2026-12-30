@@ -1,0 +1,596 @@
+{
+  "book_code": "LEV",
+  "book_name": "Leviticus",
+  "chapter": 13,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "LEV-13-P1",
+      "title": "Initial Inspection of Skin Swellings, Eruptions, and Bright Spots",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "LEV-13-P2",
+      "title": "Chronic Skin Disease, Raw Flesh, and Complete Whitening",
+      "start_verse": 9,
+      "end_verse": 17
+    },
+    {
+      "id": "LEV-13-P3",
+      "title": "Skin Disease Following a Healed Boil",
+      "start_verse": 18,
+      "end_verse": 23
+    },
+    {
+      "id": "LEV-13-P4",
+      "title": "Skin Disease Following a Fire Burn",
+      "start_verse": 24,
+      "end_verse": 28
+    },
+    {
+      "id": "LEV-13-P5",
+      "title": "Infections of the Head and Beard",
+      "start_verse": 29,
+      "end_verse": 37
+    },
+    {
+      "id": "LEV-13-P6",
+      "title": "Harmless White Spots on the Skin",
+      "start_verse": 38,
+      "end_verse": 39
+    },
+    {
+      "id": "LEV-13-P7",
+      "title": "Baldness and Lesions on a Bald Head",
+      "start_verse": 40,
+      "end_verse": 44
+    },
+    {
+      "id": "LEV-13-P8",
+      "title": "Mourning Signs and Quarantine of the Afflicted",
+      "start_verse": 45,
+      "end_verse": 46
+    },
+    {
+      "id": "LEV-13-P9",
+      "title": "Mildew in Garments and Leather Articles",
+      "start_verse": 47,
+      "end_verse": 59
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LEV-13-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses and to Aaron, saying:",
+      "literary": "Then Yahweh spoke to Moses and Aaron:",
+      "dynamic": "Then Yahweh spoke to Moses and Aaron:",
+      "exegetical_note": "WLC opens Leviticus 13 with a paragraph break (first of 8 Masoretic paragraph divisions in ch. 13: vv. 1, 9, 18, 24, 29, 38, 40, 47). DIVINE-NAME & CHAPTER AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 1× across all 59 verses of Leviticus 13 (solely here in the speech heading, v. 1); H430 (אֱלֹהִים) occurs 0×, Ketiv/Qere pairs occur 0×, all 59 verses are prose, Swete LXX aligns 1:1 across all 59 verses, and WLC contains 17 surface Qere Perpetuum הִוא tokens (16 tagged 3fs plus v. 22#9 tagged 3ms in OSHB) alongside 3 plene הִיא tokens (vv. 6, 10, 21). VERIFIED QUMRAN DSS BOUNDS FOR LEVITICUS 13: 11QpaleoLevᵃ (11Q1, Paleo-Hebrew) is strictly extant at 13:3–9, 39–40, and 42–43; 4QLev-Numᵃ (4Q23, DJD XII) is strictly extant at 13:32–33; no other Qumran, Masada, or En-Gedi manuscripts preserve verified verses in this chapter. Notice that Yahweh addresses both Moses and Aaron directly (as in 11:1; 14:33; 15:1) because Aaron and his priestly sons execute the diagnostic inspections mandated throughout the chapter (Piel wayyiqtol וַיְדַבֵּר, H1696; Swete LXX Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν καὶ Ἀαρὼν λέγων)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LEV-13-P1",
+      "is_poetry": false,
+      "analytical": "“A person [human], when there is on [the] skin of his flesh a swelling [rising], or an eruption [scab], or a bright-spot, and it becomes on [the] skin of his flesh an affliction [plague-mark] of skin-disease [defiling-affliction], then he shall be brought to Aaron the priest or to one of his sons the priests.",
+      "literary": "“When a person has on the skin of his body a swelling, an eruption, or a bright spot, and it turns into a case of skin disease on the skin of his body, then he shall be brought to Aaron the priest or to one of his sons the priests.",
+      "dynamic": "“When anyone develops a swelling, a rash, or a bright spot on the skin that could become an infectious skin disease, that person must be brought to Aaron the priest or to one of his sons who are priests.",
+      "exegetical_note": "CRITICAL LEXICAL LOCK — צָרַעַת (H6883, 21× in ch. 13: 16× human in vv. 2–43, 5× fabric/leather in vv. 47–59; 29× LEV, 30× Torah, 35× OT): Biblical Hebrew צָרַעַת is NOT modern Hansen’s disease (Mycobacterium leprae), which neither bleaches hair white within seven days (vv. 3–5), nor resolves by turning the entire body uniformly white (vv. 12–13), nor infects wool, linen, leather, or stone plaster (13:47–59; 14:34–57). Swete LXX rendered צָרַעַת with Greek λέπρα (from λεπρός ‘scaly’), originally denoting scaly skin eruptions rather than Hansen’s disease; later Latin lepra and English ‘leprosy’ carried that historical label over misleadingly. Following the Pentateuch glossary lock, צָרַעַת is rendered ‘skin disease’ / ‘infectious skin disease’ for human conditions (OAV ‘skin-disease [defiling-affliction]’) and ‘mildew’ for garments and houses, never ‘leprosy.’ Generic אָדָם (H120, casus pendens before כִּי־יִהְיֶה) encompasses any Israelite, man or woman. The three initial symptoms are locked throughout chs. 13–14: שְׂאֵת (H7613, ‘swelling’), סַפַּחַת (H5597, ‘eruption / rash’), and בַּהֶרֶת (H934, ‘bright spot’), while נֶגַע (H5061, lit. ‘stroke, mark, plague-spot’) is locked as ‘affliction’ (OAV) / ‘case / infection’ (OLV/ODV). Note that Swete LXX merges the three Hebrew disjuncts (separated by אוֹ, H176 ‘or,’ overriding OSHB gloss ‘desire’) into a single compound phrase οὐλὴ σημασίας τηλαυγής (‘a bright scar of a mark’). Hophal weqatal וְהוּבָא (בּוֹא H935) denotes formal presentation before the priestly examiner."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LEV-13-P1",
+      "is_poetry": false,
+      "analytical": "And the priest shall see [examine] the affliction on [the] skin of the flesh; and [if] hair in the affliction has turned white, and [the] appearance of the affliction [is] deeper than [the] skin of his flesh, an affliction of skin-disease it [is]; and the priest shall examine him and declare him unclean.",
+      "literary": "The priest shall examine the infection on the skin of the body; if the hair in the infection has turned white and the infection appears to be deeper than the skin of his body, it is a case of skin disease. When the priest has examined him, he shall pronounce him unclean.",
+      "dynamic": "The priest must examine the affected area on the skin. If the hair in that spot has turned white and the infection appears to be deeper than the surface of the skin, it is an infectious skin disease. After examining the person, the priest must declare him unclean.",
+      "exegetical_note": "Establishes the two foundational diagnostic indicators of defiling human צָרַעַת: depigmented hair within the lesion (שֵׂעָר בַּנֶּגַע הָפַךְ לָבָן, Qal qatal of הָפַךְ H2015 ‘turn’) and apparent subcutaneous depression (מַרְאֵה הַנֶּגַע עָמֹק מֵעוֹר בְּשָׂרוֹ, עָמֹק H6013 ‘deep’; Swete LXX ταπεινή ‘low/sunken’). Crucially, Piel weqatal וְטִמֵּא אֹתוֹ (טָמֵא H2930, 14× total in ch. 13: 12× declarative Piel [vv. 3, 8, 11, 15, 20, 22, 25, 27, 30, 44 (2×), 59] and 2× stative Qal [vv. 14, 46]) is forensic/declarative (‘pronounce/declare unclean’), NOT causative (‘cause to become impure’): the priest renders an authoritative cultic verdict based on visual inspection (רָאָה H7200 occurs twice here: initial examination וְרָאָה and conclusive inspection וְרָאָהוּ; Swete LXX renders both with ὄψεται). Verified Qumran Paleo-Hebrew witness 11QpaleoLevᵃ (11Q1) is extant across 13:3–9."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LEV-13-P1",
+      "is_poetry": false,
+      "analytical": "And if it [is] a white bright-spot on [the] skin of his flesh, and its appearance [is] not deeper than the skin, and its hair has not turned white, then the priest shall shut-up [isolate] the affliction [afflicted-person] seven days.",
+      "literary": "But if the bright spot is white on the skin of his body and does not appear to be deeper than the skin, and the hair in it has not turned white, then the priest shall isolate the afflicted person for seven days.",
+      "dynamic": "However, if the bright spot on the skin is white, does not appear to go deeper than the skin, and the hair in it has not turned white, the priest must isolate the afflicted person for seven days.",
+      "exegetical_note": "First of 17 surface Pentateuchal Qere Perpetuum הִוא tokens in Leviticus 13 (written consonantal הוא, pointed הִוא for 3fs agreeing with feminine בַּהֶרֶת ‘bright spot’; followed by feminine suffixes on מַרְאֶהָ ‘its appearance’ and שְׂעָרָה ‘its hair,’ written without mappiq). Hiphil weqatal וְהִסְגִּיר (סָגַר H5462 ‘shut up / isolate / quarantine’) takes אֶת־הַנֶּגַע (‘the affliction’) by vivid Hebrew metonymy for ‘the afflicted person’ (preserved transparently in OAV and clarified in OLV/ODV; cf. vv. 12, 13, 17, 31, 33). Major Swete LXX variant: LXX inserts an extra diagnostic clause absent from MT—αὐτὴ δέ ἐστιν ἀμαυρά (‘and it is faint/faded’), likely harmonized from vv. 6, 21, and 26—and shifts grammatical gender unexpectedly between feminine αὐτῆς (‘her skin’) and masculine αὐτοῦ (‘his hair’). Verified Qumran scroll 11Q1 is extant at 13:3–9."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LEV-13-P1",
+      "is_poetry": false,
+      "analytical": "And the priest shall examine him on the seventh day, and look, [if] the affliction has stood [remained unchanged] in its appearance [or: in his eyes], the affliction has not spread on the skin, then the priest shall isolate him seven days a second time.",
+      "literary": "On the seventh day the priest shall examine him, and if the infection remains unchanged in appearance and has not spread on the skin, then the priest shall isolate him for another seven days.",
+      "dynamic": "On the seventh day the priest will examine him again. If he sees that the infection has not changed in appearance and has not spread on the skin, the priest must isolate him for another seven days.",
+      "exegetical_note": "Idiom עָמַד בְּעֵינָיו (עָמַד H5975 ‘stand, remain stationary’ + בְּעֵינָיו from עַיִן H5869, overriding OSHB homograph gloss ‘spring / partridge-spring’!) admits two closely allied Hebrew nuances: (1) ‘remained unchanged in its color/appearance’ (comparing v. 55 עֵינוֹ ‘its color/appearance’ and Num 11:7; Ezek 1:4) or (2) ‘remained as it was in his [the priest’s] eyes/sight’ (reflected in Swete LXX μένει ἐναντίον αὐτοῦ ‘remains before him’; cf. v. 37). OAV documents both nuances transparently, while OLV/ODV convey the diagnostic stability clearly. First occurrence of the chapter’s core progression verb פָּשָׂה (H6581 ‘spread,’ 19× in ch. 13 and 3× in ch. 14 [14:39, 44, 48] = 22× OT/Torah; Swete LXX μεταπίπτω here and διαχέω later). Because stability without fading remains inconclusive, a second seven-day observation period (שִׁבְעַת יָמִים שֵׁנִית) is ordered. Verified Qumran scroll 11Q1 is extant at 13:3–9."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LEV-13-P1",
+      "is_poetry": false,
+      "analytical": "And the priest shall examine him on the seventh day a second time, and look, [if] the affliction has faded [grown dim] and the affliction has not spread on the skin, then the priest shall pronounce him clean: a scab [harmless-rash] it [is]; and he shall wash his garments and be clean.",
+      "literary": "The priest shall examine him again on the seventh day, and if the infection has faded and has not spread on the skin, then the priest shall pronounce him clean; it is only a rash. He shall wash his clothes and be clean.",
+      "dynamic": "On the seventh day after that, the priest will examine him a second time. If the infection has faded and has not spread on the skin, the priest must declare him clean; it is only a harmless rash. The person must wash his clothes, and then he will be clean.",
+      "exegetical_note": "Contrast between Piel declarative וְטִהֲרוֹ (טָהֵר H2891 ‘pronounce/declare clean’) and Qal stative וְטָהֵר (‘and he shall be clean’) after laundering his garments (Piel וְכִבֶּס, כָּבַס H3526 ‘wash [cloth/garments],’ overriding OSHB gloss ‘tread / highway of fuller’s’). Verb כֵּהָה (Piel qatal 3ms of כָּהָה H3544 ‘grow dim, fade’; Swete LXX ἀμαυρά ‘faint/dim’) indicates receding inflammation. Introduces מִסְפַּחַת (H4556, 3× OT—strictly vv. 6–8; cognate with סַפַּחַת v. 2; Swete LXX σημασία), denoting a benign, non-spreading surface rash or scab. Notably, v. 6#17 writes plene feminine הִיא (1 of only 3 plene הִיא tokens in ch. 13 alongside vv. 10, 21, contrasting with 17 Qere Perpetuum הִוא forms). Verified Qumran witness 11Q1 is extant at 13:3–9."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LEV-13-P1",
+      "is_poetry": false,
+      "analytical": "And if spreading the scab spreads on the skin after his showing himself to the priest for his cleansing [purification], then he shall show himself a second time to the priest.",
+      "literary": "But if the rash spreads further on the skin after he has shown himself to the priest to be pronounced clean, he shall present himself again to the priest.",
+      "dynamic": "However, if the rash spreads further on the skin after he has shown himself to the priest to be declared clean, he must appear before the priest again.",
+      "exegetical_note": "First of four emphatic infinitive-absolute constructions with פָּשָׂה (‘spread’) in Leviticus 13 (פָּשֹׂה תִפְשֶׂה, Qal inf. abs. + Qal yiqtol 3fs; also vv. 22, 27, and masc. v. 35; Swete LXX mirrors the intensification with cognate participle μεταβαλοῦσα μεταπέσῃ). Niphal infinitive construct הֵרָאֹתוֹ (‘his appearing / showing himself’) and Niphal weqatal וְנִרְאָה (‘he shall appear / present himself’) use passive-reflexive רָאָה (H7200) for formal diagnostic presentation. Noun טָהֳרָתוֹ (H2893 ‘cleansing / pronouncement of cleanness’; override OSHB gloss ‘menstruation’) refers to the forensic clearance granted in v. 6. Verified Qumran witness 11Q1 is extant at 13:3–9."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LEV-13-P1",
+      "is_poetry": false,
+      "analytical": "And the priest shall look, and look, [if] the scab has spread on the skin, then the priest shall declare him unclean: skin-disease it [is].",
+      "literary": "The priest shall examine him, and if the rash has spread on the skin, then the priest shall pronounce him unclean; it is a skin disease.",
+      "dynamic": "The priest must examine him, and if the rash has spread on the skin, the priest must declare him unclean; it is an infectious skin disease.",
+      "exegetical_note": "Active spreading reverses the provisional clearance of v. 6 and confirms defiling צָרַעַת (H6883) without further quarantine. Notice MT omits an explicit object pronoun on opening וְרָאָה הַכֹּהֵן (‘and the priest shall look/examine’), whereas Swete LXX supplies αὐτόν (‘him’). Second Qere Perpetuum הִוא in ch. 13 (13:8#10, 3fs referring to צָרַעַת). Verified Qumran witness 11Q1 is extant at 13:3–9."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LEV-13-P2",
+      "is_poetry": false,
+      "analytical": "An affliction of skin-disease, when it is on a person [human], then he shall be brought to the priest.",
+      "literary": "When a case of skin disease is on a person, he shall be brought to the priest.",
+      "dynamic": "When someone has an infectious skin disease, that person must be brought to the priest.",
+      "exegetical_note": "Second Masoretic paragraph break in ch. 13 (introducing vv. 9–17 on chronic lesions, open raw flesh, and total whitening). Grammatically noteworthy: feminine Qal yiqtol תִהְיֶה (‘it is’) agrees with the feminine nomen rectum צָרַעַת (‘skin disease’) rather than the masculine construct head נֶגַע (‘affliction’). Hophal weqatal וְהוּבָא (‘he shall be brought,’ matching v. 2; contrast Swete LXX active ἥξει ‘he shall come’). Last verse of the first extant 11QpaleoLevᵃ (11Q1) segment in ch. 13 (13:3–9)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LEV-13-P2",
+      "is_poetry": false,
+      "analytical": "And the priest shall examine [him], and look, [if there is] a white swelling on the skin, and it has turned hair white, and [there is] a raw-spot [quick] of raw [living] flesh in the swelling,",
+      "literary": "The priest shall examine him, and if there is a white swelling on the skin that has turned the hair white, and there is raw flesh in the swelling,",
+      "dynamic": "The priest must examine him. If there is a white swelling on the skin that has turned the hair white, and there is open raw flesh in the swelling,",
+      "exegetical_note": "Introduces the diagnostic hallmark of vv. 10–16: מִחְיַת בָּשָׂר חַי (‘raw/living flesh,’ combining מִחְיָה H4241 ‘quick, vital/raw area’ with בָּשָׂר חַי H1320 + H2416 ‘raw/living flesh,’ strictly overriding OSHB homograph gloss ‘kinsfolk’ on H2416!). Rather than healthy skin, ‘living/raw flesh’ denotes ulcerated, exposed subdermal tissue breaking through the intact skin surface—a decisive sign of active decay and uncleanness. Contrast Swete LXX, which renders ἀπὸ τοῦ ὑγιοῦς τῆς σαρκὸς τῆς ζώσης (‘some of the healthy/sound living flesh’). Note plene feminine pronoun וְהִיא (13:10#7, 2nd of 3 plene הִיא tokens in ch. 13, referring to feminine שְׂאֵת ‘swelling’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LEV-13-P2",
+      "is_poetry": false,
+      "analytical": "a chronic [long-standing] skin-disease it [is] on [the] skin of his flesh; and the priest shall declare him unclean; he shall not isolate him, for unclean he [is].",
+      "literary": "it is a chronic skin disease on the skin of his body, and the priest shall pronounce him unclean. He shall not isolate him, for he is already unclean.",
+      "dynamic": "it is a chronic skin disease on his body, and the priest must declare him unclean. The priest does not need to isolate him for observation, because he is already unmistakably unclean.",
+      "exegetical_note": "CRITICAL GLOSS TRAP OVERRIDE: Niphal feminine participle נוֹשֶׁנֶת derives from יָשֵׁן II (H3462b ‘be old, long-standing, chronic’; Swete LXX παλαιουμένη ‘growing old / chronic’), NOT homograph יָשֵׁן I (H3462a ‘sleep,’ printed in OSHB!). MAJOR SWETE LXX TEXTUAL VARIANT: MT states לֹא יַסְגִּרֶנּוּ (‘he shall NOT isolate him’ for a seven-day diagnostic test, because chronic uncleanness is already proven—he goes straight under the v. 46 camp exclusion rather than temporary observation); Swete LXX omits the negation לֹא and reads the exact opposite: καὶ ἀφοριεῖ αὐτόν (‘and he shall isolate/separate him’). Third Qere Perpetuum הִוא in ch. 13 (13:11#3)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LEV-13-P2",
+      "is_poetry": false,
+      "analytical": "And if breaking-out [sprouting] the skin-disease breaks-out on the skin, and the skin-disease covers all [the] skin of the affliction [afflicted-person] from his head and to his feet, for all [the] sight of [the] eyes of the priest,",
+      "literary": "If the skin disease breaks out fully over the skin, so that the skin disease covers all the skin of the afflicted person from his head to his feet, as far as the priest can see,",
+      "dynamic": "However, if the infectious skin disease breaks out all over the skin and covers the afflicted person completely from head to foot, as far as the priest can inspect,",
+      "exegetical_note": "Emphatic Qal infinitive absolute + yiqtol פָּרוֹחַ תִּפְרַח (פָּרַח H6524 ‘bud, sprout, break out’; Swete LXX ἐξανθοῦσα ἐξανθήσῃ ‘blossoming forth’). Metonymic כָּל־עוֹר הַנֶּגַע (‘all the skin of the affliction’ = ‘all the skin of the afflicted person,’ cf. vv. 4, 13, 17). The visual qualifier לְכָל־מַרְאֵה עֵינֵי הַכֹּהֵן (‘to the full sight of the priest’s eyes,’ overriding OSHB homograph gloss ‘spring’ on עַיִן H5869 and ‘Rôsh’ on רֹאשׁ H7218) establishes that the priestly verdict rests on thorough visual inspection across the entire body."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LEV-13-P2",
+      "is_poetry": false,
+      "analytical": "then the priest shall examine [him], and look, [if] the skin-disease has covered all his flesh, then he shall pronounce-clean the affliction [afflicted-person]; all of it [or: him] has turned white; clean he [is].",
+      "literary": "then the priest shall examine him, and if the skin disease has covered all his body, he shall pronounce the afflicted person clean; it has all turned white, and he is clean.",
+      "dynamic": "the priest must examine him, and if the skin disease has covered his entire body, the priest must declare the afflicted person clean. Because his skin has turned completely white, he is clean.",
+      "exegetical_note": "One of the most striking diagnostic principles in Leviticus 13: total, uniform whitening (כֻּלּוֹ הָפַךְ לָבָן) renders the person ritually CLEAN (טָהוֹר הוּא), whereas partial blotched eruption with raw flesh is unclean. This reflects both ancient Priestly purity theology—where active boundary breakdown, oozing, and raw exposed tissue symbolize decay and death, whereas a uniform, stabilized surface has ceased degenerating—and clinical observation of non-ulcerative conditions such as generalized psoriasis or widespread depigmentation. Note metonymic אֶת־הַנָּגַע (‘the affliction’ = ‘the afflicted person,’ retained in OAV and clarified in OLV/ODV; Swete LXX doubles the object as καθαριεῖ αὐτὸν ... τὴν ἁφήν)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LEV-13-P2",
+      "is_poetry": false,
+      "analytical": "And on [the] day raw [living] flesh appears in him, he shall be unclean.",
+      "literary": "But on the day raw flesh appears on him, he shall be unclean.",
+      "dynamic": "However, as soon as raw flesh appears on him, he will be unclean.",
+      "exegetical_note": "Concise 6-token verse introducing the decisive reversal criterion for the wholly whitened person of vv. 12–13: whenever open, ulcerated raw flesh (בָּשָׂר חַי, H1320 + H2416, overriding OSHB ‘kinsfolk’; Swete LXX χρὼς ζῶν ‘living flesh’) breaks through (Niphal infinitive construct הֵרָאוֹת of רָאָה H7200), the stabilized surface is breached and the person immediately becomes unclean (Qal yiqtol יִטְמָא, H2930)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LEV-13-P2",
+      "is_poetry": false,
+      "analytical": "And the priest shall examine the raw [living] flesh and declare him unclean: the raw [living] flesh, unclean it [is]; skin-disease it [is].",
+      "literary": "The priest shall examine the raw flesh and pronounce him unclean. The raw flesh is unclean; it is a skin disease.",
+      "dynamic": "The priest must examine the raw flesh and declare him unclean. That raw flesh is unclean; it is an infectious skin disease.",
+      "exegetical_note": "Confirms that the priest must officially ratify the state of uncleanness (Piel declarative וְטִמְּאוֹ). Notice masculine pronoun הוּא in צָרַעַת הוּא agrees with the masculine subject הַבָּשָׂר הַחַי (‘the raw flesh’) rather than feminine predicate צָרַעַת. Interesting Swete LXX divergence: LXX renders בָּשָׂר חַי as χρὼς ὑγιής (‘healthy/sound flesh,’ contrasting with its own χρὼς ζῶν in v. 14!) and makes the flesh itself the grammatical subject of μιανεῖ αὐτόν (‘the sound flesh will defile him’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LEV-13-P2",
+      "is_poetry": false,
+      "analytical": "Or if the raw [living] flesh turns-back [changes] and is turned to white, then he shall come to the priest.",
+      "literary": "But if the raw flesh changes again and turns white, he shall come to the priest.",
+      "dynamic": "But if the raw flesh changes again and turns white, he must go to the priest.",
+      "exegetical_note": "Qal yiqtol יָשׁוּב (שׁוּב H7725 ‘return, turn back, change again’) followed by Niphal weqatal וְנֶהְפַּךְ לְלָבָן (‘and is turned to white’) describes the healing over of exposed raw tissue into a uniform white surface (Swete LXX ἀποκαταστῇ ‘is restored’). Notice active וּבָא (‘he shall come’) rather than Hophal ‘he shall be brought’ (vv. 2, 9): the person voluntarily seeks priestly clearance."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LEV-13-P2",
+      "is_poetry": false,
+      "analytical": "And the priest shall examine him, and look, [if] the affliction has turned to white, then the priest shall pronounce-clean the affliction [afflicted-person]; clean he [is].",
+      "literary": "The priest shall examine him, and if the infection has turned white, then the priest shall pronounce the afflicted person clean; he is clean.",
+      "dynamic": "The priest will examine him, and if the affected area has turned white, the priest must declare the afflicted person clean; he is clean.",
+      "exegetical_note": "Concludes the second pericope (vv. 9–17) with priestly verification of re-stabilized skin (Niphal qatal נֶהְפַּךְ ‘has turned,’ Piel declarative וְטִהַר ‘shall pronounce clean,’ with metonymic אֶת־הַנֶּגַע ‘the affliction’ = ‘the afflicted person,’ matching v. 13; Swete LXX retains τὴν ἁφήν followed by masculine καθαρός ἐστιν ‘he is clean’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LEV-13-P3",
+      "is_poetry": false,
+      "analytical": "And [as for] flesh [a body], when there is on it—on its skin—a boil and it has healed,",
+      "literary": "When a person has a boil on his skin and it has healed,",
+      "dynamic": "When someone has a boil on the skin and it heals,",
+      "exegetical_note": "Third Masoretic paragraph break in ch. 13 (introducing vv. 18–23 on skin disease developing in the scar of a healed boil). Hebrew begins with casus pendens וּבָשָׂר (‘and flesh [a body],’ H1320) followed by pleonastic appositional prepositions בוֹ־בְעֹרוֹ (‘in it—in its skin,’ preserved literally in OAV; smoothed by Swete LXX to ἐν τῷ δέρματι αὐτοῦ). Noun שְׁחִין (H7822 ‘boil / inflamed ulcer,’ 4× in vv. 18–23; the same word used for the sixth Egyptian plague in Exod 9:9–11 and Hezekiah’s boil in 2 Kgs 20:7; Swete LXX ἕλκος) is followed by Niphal weqatal וְנִרְפָּא (רָפָא H7495 ‘be healed’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LEV-13-P3",
+      "is_poetry": false,
+      "analytical": "and in [the] place of the boil there is a white swelling or a reddish-white bright-spot, then it [or: he] shall be shown to the priest.",
+      "literary": "and in the place of the boil there appears a white swelling or a reddish-white bright spot, then it shall be shown to the priest.",
+      "dynamic": "and in the place of the boil a white swelling or a reddish-white bright spot appears, the person must show it to the priest.",
+      "exegetical_note": "Introduces the reduplicated color adjective אֲדַמְדָּם (fem. אֲדַמְדָּמֶת, H125 ‘reddish,’ 5× in ch. 13: vv. 19, 24, 42, 43, 49), juxtaposed directly with לְבָנָה (‘white’) as an asyndetic compound tint ‘reddish-white’ (pinkish-white; contrast Swete LXX, which inserts disjunctive ἢ to read λευκαίνουσα ἢ πυρρίζουσα ‘whitish OR reddish’). Niphal weqatal וְנִרְאָה (3ms) may refer impersonally to the afflicted person (‘he shall show himself’) or to the affected body/spot (‘it shall be shown,’ matching Swete LXX ὀφθήσεται τῷ ἱερεῖ)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LEV-13-P3",
+      "is_poetry": false,
+      "analytical": "And the priest shall examine [it], and look, [if] its appearance [is] lower than the skin and its hair has turned white, then the priest shall declare him unclean: an affliction of skin-disease it [is]; in the boil it has broken-out [sprouted].",
+      "literary": "The priest shall examine it, and if it appears deeper than the skin and its hair has turned white, then the priest shall pronounce him unclean; it is a case of skin disease that has broken out in the boil.",
+      "dynamic": "The priest must examine it, and if it appears lower than the surface of the skin and the hair in it has turned white, the priest must declare him unclean. It is an infectious skin disease that has broken out in the boil.",
+      "exegetical_note": "Uses adjective שָׁפָל (H8217 ‘low, sunken, depressed,’ also vv. 21, 26; Swete LXX ταπεινοτέρα ‘lower’) as a diagnostic synonym for עָמֹק (‘deep,’ v. 3). Fourth Qere Perpetuum הִוא in ch. 13 (13:20#15, agreeing with feminine צָרַעַת / בַּהֶרֶת, followed by Qal qatal 3fs פָּרָחָה ‘it has broken out’). Notice Swete LXX omits נֶגַע (‘affliction’) before λέπρα ἐστίν (‘it is leprosy’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LEV-13-P3",
+      "is_poetry": false,
+      "analytical": "And if the priest examines it, and look, there is no white hair in it and it [is] not lower than the skin, and it [is] faded [dim], then the priest shall isolate him seven days.",
+      "literary": "But if the priest examines it and finds no white hair in it, and it is not deeper than the skin but has faded, then the priest shall isolate him for seven days.",
+      "dynamic": "However, if the priest examines it and sees that there is no white hair in it, that it is not lower than the surrounding skin, and that it has faded, the priest must isolate him for seven days.",
+      "exegetical_note": "Last of the 3 plene feminine הִיא tokens in Leviticus 13 (13:21#13 וְהִיא כֵהָה, contrasting with 17 Qere Perpetuum הִוא forms, including the exact parallel וְהִוא כֵהָה in v. 26!). Feminine adjective כֵהָה (H3544 ‘dim, faded’) corresponds to Swete LXX ἀμαυρά, while feminine אֵינֶנָּה + שְׁפָלָה (‘it is not lower’) agrees with the feminine swelling/bright-spot (note Swete LXX adds τοῦ χρωτός ‘of the body’ after δέρματος)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LEV-13-P3",
+      "is_poetry": false,
+      "analytical": "And if spreading it spreads on the skin, then the priest shall declare him unclean: an affliction it [is].",
+      "literary": "If it spreads further on the skin, then the priest shall pronounce him unclean; it is an infection.",
+      "dynamic": "If it spreads further on the skin, the priest must declare him unclean; it is an infectious disease.",
+      "exegetical_note": "Second emphatic infinitive absolute פָּשֹׂה תִפְשֶׂה (‘spreading it spreads,’ 3fs referring to the swelling/bright-spot; Swete LXX drops the infinitive-absolute doubling here, reading simply ἐὰν δὲ διαχέηται). Textual and morphological note: token 9 prints the Qere Perpetuum surface form הִוא (5th of 17 surface הִוא tokens in ch. 13, here tagged 3ms in OSHB beside masculine נֶגַע though pointed feminine הִוא referencing the feminine lesion). Swete LXX expands MT’s terse נֶגַע הִוא (‘it is an affliction’) by harmonizing with v. 20: ἁφὴ λέπρας ἐστίν, ἐν τῷ ἕλκει ἐξήνθησεν (‘it is an affliction of leprosy; it has broken out in the boil’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LEV-13-P3",
+      "is_poetry": false,
+      "analytical": "And if in its place [lit. under itself] the bright-spot stands [and] has not spread, [the] scar [inflammation] of the boil it [is]; and the priest shall pronounce him clean.",
+      "literary": "But if the bright spot remains in its place and has not spread, it is the scar of the boil, and the priest shall pronounce him clean.",
+      "dynamic": "But if the bright spot stays in one place and does not spread, it is simply the scar from the boil, and the priest must declare him clean.",
+      "exegetical_note": "Idiom תַּחְתֶּיהָ תַּעֲמֹד (תַּחַת H8478 + 3fs suffix ‘in its place’ + עָמַד H5975 ‘stand’; Swete LXX κατὰ χώραν μείνῃ ‘remains in its place’) denotes a stationary, non-expanding mark (also v. 28). Introduces rare noun צָרֶבֶת (H6867, from צָרַב ‘scorch, sear,’ occurring only 3× OT: Lev 13:23, 28 and Prov 16:27), denoting the seared ‘scar’ or residual inflammation left by a healed boil or burn (Swete LXX οὐλὴ τοῦ ἕλκους ‘scar of the boil’). Sixth Qere Perpetuum הִוא in ch. 13 (13:23#9)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "LEV-13-P4",
+      "is_poetry": false,
+      "analytical": "Or [as for] flesh [a body], when there is on its skin a burn of fire, and [the] raw-flesh [quick] of the burn becomes a reddish-white or white bright-spot,",
+      "literary": "Or when a person has a burn from fire on his skin, and the raw flesh of the burn becomes a bright spot, reddish-white or white,",
+      "dynamic": "Or when someone has a burn from fire on the skin, and the raw flesh of the burn turns into a reddish-white or white bright spot,",
+      "exegetical_note": "Fourth Masoretic paragraph break in ch. 13 (introducing vv. 24–28 on skin disease developing inside a fire burn, structurally parallel to the boil pericope vv. 18–23). Construct phrase מִכְוַת־אֵשׁ (מִכְוָה H4348 ‘burn,’ 5× OT—strictly vv. 24–28, from כָּוָה ‘burn, scorch’; Swete LXX κατάκαυμα πυρός) paired with מִחְיַת הַמִּכְוָה (‘the raw flesh of the burn,’ matching מִחְיָה H4241 in v. 10; Swete LXX interprets τὸ ὑγιασθὲν τοῦ κατακαύματος ‘the healed part of the burn’ and adds ἐν τῷ δέρματι αὐτοῦ ‘in his skin’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "LEV-13-P4",
+      "is_poetry": false,
+      "analytical": "then the priest shall examine it, and look, [if] hair has turned white in the bright-spot and its appearance [is] deeper than the skin, skin-disease it [is]; in the burn it has broken-out [sprouted]; and the priest shall declare him unclean: an affliction of skin-disease it [is].",
+      "literary": "then the priest shall examine it, and if the hair in the bright spot has turned white and it appears deeper than the skin, it is a skin disease; it has broken out in the burn. Therefore the priest shall pronounce him unclean; it is a case of skin disease.",
+      "dynamic": "the priest must examine it. If the hair in the bright spot has turned white and the spot appears deeper than the surrounding skin, an infectious skin disease has broken out in the burn. The priest must declare him unclean; it is an infectious skin disease.",
+      "exegetical_note": "Contains two Qere Perpetuum הִוא tokens (7th and 8th of 17 in ch. 13: 13:25#14 צָרַעַת הִוא and 13:25#22 נֶגַע צָרַעַת הִוא). Notice the shift from feminine object pronoun אֹתָהּ (‘it,’ the bright spot, v. 25#2) in examination to masculine אֹתוֹ (‘him,’ the afflicted person, v. 25#18) in the forensic verdict וְטִמֵּא אֹתוֹ (Swete LXX reads masculine αὐτόν in both places). Niphal qatal נֶהְפַּךְ (‘has turned’) pairs with Qal qatal 3fs פָּרָחָה (‘it has broken out’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "LEV-13-P4",
+      "is_poetry": false,
+      "analytical": "And if the priest examines it, and look, there is no white hair in the bright-spot and it [is] not lower than the skin, and it [is] faded [dim], then the priest shall isolate him seven days.",
+      "literary": "But if the priest examines it and finds no white hair in the bright spot, and it is not deeper than the skin but has faded, then the priest shall isolate him for seven days.",
+      "dynamic": "However, if the priest examines it and sees that there is no white hair in the bright spot, that it is not deeper than the surrounding skin, and that it has faded, the priest must isolate him for seven days.",
+      "exegetical_note": "Mirrors v. 21 closely, replacing ‘in it’ (בָּהּ) with explicit ‘in the bright spot’ (בַּבֶּהֶרֶת) and writing Qere Perpetuum וְהִוא (9th of 17 in ch. 13, 13:26#13) where v. 21 wrote plene וְהִיא! Both feminine שְׁפָלָה (‘lower’) and כֵהָה (‘faded/dim’) agree with feminine בַּהֶרֶת (Swete LXX neuter ταπεινόν ... ἀμαυρόν matching τὸ αὐγάζον)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "LEV-13-P4",
+      "is_poetry": false,
+      "analytical": "And the priest shall examine him on the seventh day; if spreading it spreads on the skin, then the priest shall declare him unclean: an affliction of skin-disease it [is].",
+      "literary": "The priest shall examine him on the seventh day. If it has spread further on the skin, then the priest shall pronounce him unclean; it is a case of skin disease.",
+      "dynamic": "On the seventh day the priest will examine him again. If the spot has spread further on the skin, the priest must declare him unclean; it is an infectious skin disease.",
+      "exegetical_note": "Third emphatic infinitive absolute פָּשֹׂה תִפְשֶׂה (‘spreading it spreads’; Swete LXX preserves the doubling with διαχύσει διαχέηται). Tenth Qere Perpetuum הִוא in ch. 13 (13:27#14). Telling Swete LXX harmonizing slip: at the end of v. 27, LXX adds ἐν τῷ ἕλκει ἐξήνθησεν (‘it has broken out in the boil’)—copying the phrase mechanically from v. 20/22 even though vv. 24–28 concern a fire burn (κατάκαυμα) rather than a boil (ἕλκος)!"
+    },
+    {
+      "verse": 28,
+      "pericope_id": "LEV-13-P4",
+      "is_poetry": false,
+      "analytical": "And if in its place [lit. under itself] the bright-spot stands [and] has not spread on the skin, and it [is] faded [dim], [the] swelling of the burn it [is]; and the priest shall pronounce him clean, for [the] scar [inflammation] of the burn it [is].",
+      "literary": "But if the bright spot remains in its place and has not spread on the skin, and has faded, it is a swelling from the burn, and the priest shall pronounce him clean; for it is the scar of the burn.",
+      "dynamic": "But if the bright spot stays in one place, has not spread on the skin, and has faded, it is only a swelling from the burn. The priest must declare him clean, because it is just the scar of the burn.",
+      "exegetical_note": "Remarkable triple concentration of Qere Perpetuum הִוא in a single verse (11th, 12th, and 13th of 17 in ch. 13: 13:28#8 וְהִוא, #12 הִוא, #18 הִוא). Combines שְׂאֵת הַמִּכְוָה (‘swelling of the burn,’ H7613; Swete LXX οὐλὴ τοῦ κατακαύματος) with צָרֶבֶת הַמִּכְוָה (‘scar/inflammation of the burn,’ H6867; Swete LXX χαρακτὴρ τοῦ κατακαύματος ‘mark/impression of the burn’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "LEV-13-P5",
+      "is_poetry": false,
+      "analytical": "And a man or a woman, when there is on him [or: her] an affliction on [the] head or on [the] beard,",
+      "literary": "When a man or a woman has an infection on the head or in the beard,",
+      "dynamic": "When a man or a woman has an infection on the scalp or in the beard,",
+      "exegetical_note": "Fifth Masoretic paragraph break in ch. 13 (introducing vv. 29–37 on hair-bearing scalp and beard infections, נֶתֶק). Explicitly names both אִישׁ אוֹ אִשָּׁה (‘a man or a woman,’ with default grammatical 3ms resumptive בוֹ; note Swete LXX reads Καὶ ἀνδρὶ καὶ γυναικὶ ‘both man AND woman’ with plural ἐν αὐτοῖς and adds λέπρας ‘of leprosy’). Noun זָקָן (H2206, overriding OSHB narrow gloss ‘chin’) denotes the bearded chin/jaw area (for women as well as men, encompassing hair-bearing facial skin; Swete LXX πώγων ‘beard’). Override OSHB proper-name gloss ‘Rôsh’ on רֹאשׁ (H7218 ‘head’)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "LEV-13-P5",
+      "is_poetry": false,
+      "analytical": "then the priest shall examine the affliction, and look, [if] its appearance [is] deeper than the skin, and in it [is] thin yellow [golden] hair, then the priest shall declare him unclean: a scalp-infection [scall] it [is]; skin-disease of the head or the beard it [is].",
+      "literary": "then the priest shall examine the infection, and if it appears deeper than the skin and there is thin yellow hair in it, then the priest shall pronounce him unclean; it is an itch, a skin disease of the head or the beard.",
+      "dynamic": "the priest must examine the infection. If it appears deeper than the surrounding skin and has thin yellow hair growing in it, the priest must declare the person unclean. It is a scalp or beard infection—an infectious skin disease of the head or beard.",
+      "exegetical_note": "Introduces two specialized terms for hair-follicle lesions: (1) נֶתֶק (H5424, 14× OT—occurring exclusively in Lev 13:30–37 [13×] and the colophon 14:54 [1×]; derived from נָתַק ‘pull off, tear away,’ denoting a scaly/crusty hair-destroying eruption of the scalp or beard; Swete LXX θραῦσμα ‘breaking/eruption’; locked as ‘scalp-infection [scall]’ in OAV, ‘itch’ in OLV, and ‘scalp or beard infection’ in ODV, avoiding archaic ‘scall’ in OLV/ODV); and (2) rare color adjective צָהֹב (H6669 ‘yellow, gleaming golden-yellow,’ occurring strictly 3× OT here at vv. 30, 32, 36; cognate verb צָהַב H6668 ‘gleam’ occurs at Ezra 8:27; Swete LXX ξανθίζουσα ‘yellowish’) paired with דָּק (H1851 ‘thin, fine’; LXX λεπτή)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "LEV-13-P5",
+      "is_poetry": false,
+      "analytical": "And when the priest examines the affliction of the scalp-infection, and look, its appearance [is] not deeper than the skin, and there is no black hair in it, then the priest shall isolate the affliction [afflicted-person] of the scalp-infection seven days.",
+      "literary": "And if the priest examines the infection of the itch and it does not appear deeper than the skin, yet there is no black hair in it, then the priest shall isolate the person with the itch for seven days.",
+      "dynamic": "However, if the priest examines the scalp or beard infection and sees that it does not appear deeper than the skin, yet there is no black hair growing in it, the priest must isolate the afflicted person for seven days.",
+      "exegetical_note": "MAJOR TEXT-CRITICAL VARIANT (MT vs. Swete LXX): MT reads וְשֵׂעָר שָׁחֹר אֵין בּוֹ (‘and there is no BLACK hair in it,’ שָׁחֹר H7838)—consistent with v. 37, where the regrowth of healthy black hair confirms healing, so its absence warrants cautious seven-day isolation. Swete LXX reads instead καὶ θρὶξ ξανθίζουσα οὐκ ἔστιν ἐν αὐτῇ (‘and there is no YELLOW hair in it,’ reflecting Hebrew צָהֹב rather than שָׁחֹר, harmonized with v. 32). All three tiers follow MT ‘black hair’ faithfully. Notice also that Swete LXX shifts Greek spelling within this single verse from τραύματος (‘wound’) to θραύσματος (‘scab/eruption’) for MT’s repeated הַנֶּתֶק."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "LEV-13-P5",
+      "is_poetry": false,
+      "analytical": "And the priest shall examine the affliction on the seventh day, and look, [if] the scalp-infection has not spread, and there has not been yellow hair in it, and [the] appearance of the scalp-infection [is] not deeper than the skin,",
+      "literary": "On the seventh day the priest shall examine the infection, and if the itch has not spread, and no yellow hair has appeared in it, and the itch does not appear deeper than the skin,",
+      "dynamic": "On the seventh day the priest must examine the infection again. If the infected patch has not spread, no yellow hair has appeared in it, and it does not look deeper than the surrounding skin,",
+      "exegetical_note": "Establishes the three negative criteria permitting progression to the shaving test in v. 33: no expansion (לֹא־פָשָׂה), no thin yellow hair (לֹא־הָיָה בוֹ שֵׂעָר צָהֹב), and no subcutaneous depression (אֵין עָמֹק מִן־הָעוֹר). VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, DJD XII) is strictly extant within Leviticus 13 solely at 13:32–33, confirming the antiquity of this scalp-infection protocol."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "LEV-13-P5",
+      "is_poetry": false,
+      "analytical": "then he shall shave himself, but the scalp-infection he shall not shave; and the priest shall isolate the scalp-infection [afflicted-person] seven days a second time.",
+      "literary": "then he shall shave himself, but he shall not shave the itch; and the priest shall isolate the person with the itch for another seven days.",
+      "dynamic": "then the person must shave all around it, without shaving the infected patch itself, and the priest must isolate him for another seven days.",
+      "exegetical_note": "Contrasts reflexive Hithpael weqatal וְהִתְגַּלָּח (‘he shall shave himself’) with transitive Piel yiqtol לֹא יְגַלֵּחַ (‘he shall not shave [the infected patch],’ both from גָּלַח H1548 ‘shave,’ overriding OSHB gloss ‘be bald’!). Shaving the surrounding hair while leaving the lesion unshaved created a crisp boundary so any slight outward spread would be unmistakable seven days later (and prevented spreading fungal spores via the razor). Swete LXX turns both verbs passive and inserts τὸ δέρμα (‘the skin shall be shaved, but the eruption shall not be shaved’). Verified Qumran witness 4QLev-Numᵃ (4Q23, DJD XII) is strictly extant at 13:32–33."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "LEV-13-P5",
+      "is_poetry": false,
+      "analytical": "And the priest shall examine the scalp-infection on the seventh day, and look, [if] the scalp-infection has not spread on the skin and its appearance [is] not deeper than the skin, then the priest shall pronounce him clean; and he shall wash his garments and be clean.",
+      "literary": "On the seventh day the priest shall examine the itch, and if the itch has not spread on the skin and does not appear deeper than the skin, then the priest shall pronounce him clean. He shall wash his clothes and be clean.",
+      "dynamic": "On the seventh day after that, the priest will examine the infected patch again. If it has not spread on the skin and does not appear deeper than the surrounding skin, the priest must declare him clean. The person must wash his clothes, and he will be clean.",
+      "exegetical_note": "Parallel clearance verdict to v. 6: Piel declarative וְטִהַר אֹתוֹ (‘pronounce him clean’), laundering of garments (Piel וְכִבֶּס, H3526), and Qal stative וְטָהֵר (‘and be clean’). Note Swete LXX adds an explanatory temporal phrase absent from MT: μετὰ τὸ ξυρηθῆναι αὐτόν (‘after he has been shaved’)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "LEV-13-P5",
+      "is_poetry": false,
+      "analytical": "And if spreading the scalp-infection spreads on the skin after his cleansing [purification],",
+      "literary": "But if the itch spreads further on the skin after he has been pronounced clean,",
+      "dynamic": "However, if the infection spreads further on the skin after he has been declared clean,",
+      "exegetical_note": "Fourth and final emphatic infinitive-absolute pairing with פָּשָׂה in ch. 13 (פָּשֹׂה יִפְשֶׂה, here masculine Qal yiqtol 3ms agreeing with masculine הַנֶּתֶק; contrast feminine תִפְשֶׂה in vv. 7, 22, 27; Swete LXX preserves cognate intensification διαχύσει διαχέηται). Concise 7-token verse forming the protasis for the verdict in v. 36."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "LEV-13-P5",
+      "is_poetry": false,
+      "analytical": "then the priest shall examine him, and look, [if] the scalp-infection has spread on the skin, the priest shall not search [inquire] for the yellow hair: unclean he [is].",
+      "literary": "then the priest shall examine him, and if the itch has spread on the skin, the priest need not look for yellow hair; he is unclean.",
+      "dynamic": "the priest must examine him again. If the infection has spread on the skin, the priest does not need to look for yellow hair; the person is unclean.",
+      "exegetical_note": "Piel yiqtol לֹא־יְבַקֵּר (בָּקַר H1239 ‘inquire, examine closely, look for’; Swete LXX οὐκ ἐπισκέψεται) simplifies the secondary verdict: renewed spreading after clearance is by itself decisive proof of defiling skin disease, rendering a search for thin yellow hair (הַשֵּׂעָר הַצָּהֹב, H6669) unnecessary."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "LEV-13-P5",
+      "is_poetry": false,
+      "analytical": "And if in its appearance [or: in his eyes] the scalp-infection has stood [remained unchanged] and black hair has sprouted [grown] in it, the scalp-infection is healed; clean he [is], and the priest shall pronounce him clean.",
+      "literary": "But if the itch remains unchanged in appearance and black hair has grown in it, the itch is healed; he is clean, and the priest shall pronounce him clean.",
+      "dynamic": "However, if the infected patch has stopped spreading and black hair has begun growing in it, the infection is healed. The person is clean, and the priest must declare him clean.",
+      "exegetical_note": "Closes the scalp/beard pericope (vv. 29–37) by returning to both the stability idiom of v. 5 (בְּעֵינָיו עָמַד ‘remained unchanged in appearance / in his eyes,’ overriding OSHB ‘spring’; Swete LXX doubles it as ἐνώπιον μείνῃ ... ἐπὶ χώρας) and the black-hair criterion of v. 31 (שֵׂעָר שָׁחֹר צָמַח־בּוֹ, Qal qatal of צָמַח H6779 ‘sprout, grow’). Regrowth of healthy pigmented hair signals active healing (Niphal qatal נִרְפָּא, H7495), triggering an immediate pronouncement of cleanness."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "LEV-13-P6",
+      "is_poetry": false,
+      "analytical": "And a man or a woman, when there are on [the] skin of their flesh bright-spots, white bright-spots,",
+      "literary": "When a man or a woman has bright spots—white bright spots—on the skin of the body,",
+      "dynamic": "When a man or a woman has bright white spots on the skin,",
+      "exegetical_note": "Sixth Masoretic paragraph break in ch. 13 (brief two-verse pericope vv. 38–39 distinguishing benign depigmentation from defiling skin disease). Notice plural resumptive suffix בְּשָׂרָם (‘their flesh’) spanning אִישׁ אוֹ־אִשָּׁה (‘a man or a woman,’ whereas Swete LXX smooths to singular αὐτοῦ) and the emphatic appositional repetition בֶּהָרֹת בֶּהָרֹת לְבָנֹת (‘bright-spots, white bright-spots’; rendered cleanly across tiers without adjacent duplicate English words; Swete LXX αὔγασμα, αὐγάζοντα λευκαθίζοντα)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "LEV-13-P6",
+      "is_poetry": false,
+      "analytical": "then the priest shall examine [them], and look, [if] on [the] skin of their flesh [are] dull white bright-spots, a harmless-rash [tetter] it [is] [that] has broken-out on the skin; clean he [is].",
+      "literary": "the priest shall examine them, and if the bright spots on the skin of the body are dull white, it is a harmless rash that has broken out on the skin; that person is clean.",
+      "dynamic": "the priest must examine them. If the spots on the skin are a dull white, it is only a harmless rash that has broken out on the skin; the person is clean.",
+      "exegetical_note": "OT HAPAX LEGOMENON: בֹּהַק (H933, occurring solely here in the entire Hebrew Bible; Swete LXX ἀλφός, a classical medical term for benign dull-white skin patches or vitiligo; locked as ‘harmless-rash [tetter]’ in OAV and ‘harmless rash’ in OLV/ODV). The dullness of the spots (כֵּהוֹת לְבָנֹת ‘dull white,’ H3544) distinguishes this harmless condition from deep, glistening צָרַעַת. Note Swete LXX omits כֵּהוֹת (‘dull’), repeating αὐγάζοντα λευκαθίζοντα and writing καθαρός ἐστιν twice. VERIFIED QUMRAN WITNESS: 11QpaleoLevᵃ (11Q1) resumes at 13:39–40."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "LEV-13-P7",
+      "is_poetry": false,
+      "analytical": "And a man, when his head is made-bare [loses its hair], bald he [is]; clean he [is].",
+      "literary": "If a man loses the hair from his head, he is bald; he is clean.",
+      "dynamic": "If a man loses the hair from his head, he is simply bald; he is clean.",
+      "exegetical_note": "Seventh Masoretic paragraph break in ch. 13 (vv. 40–44 clarify that ordinary hair loss carries zero ritual impurity, while reddish-white eruptions on bald skin are unclean). Niphal yiqtol יִמָּרֵט (מָרַט H4803 ‘be plucked smooth, become bare of hair’; Swete LXX μαδήσῃ) paired with adjective קֵרֵחַ (H7142 ‘bald [at the crown/back of the head]’; LXX φαλακρός). Override OSHB proper-name gloss ‘Rôsh’ on רֹאשׁוֹ (‘his head’). Verified Qumran witness 11Q1 is extant at 13:39–40."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "LEV-13-P7",
+      "is_poetry": false,
+      "analytical": "And if from [the] edge [side] of his face his head is made-bare [loses its hair], bald-foreheaded he [is]; clean he [is].",
+      "literary": "And if he loses hair from the front of his head, he is bald on his forehead; he is clean.",
+      "dynamic": "If he loses hair from the front of his scalp, he has a bald forehead; he is clean.",
+      "exegetical_note": "Construct phrase מִפְּאַת פָּנָיו (פֵּאָה H6285 ‘side, border, edge’ + פָּנִים H6440 ‘face’; Swete LXX κατὰ πρόσωπον) describes a receding frontal hairline. OT HAPAX LEGOMENON: גִּבֵּחַ (H1371 ‘bald on the forehead’; Swete LXX ἀναφάλαντος), paired with its feminine abstract noun גַּבַּחַת (‘bald forehead,’ H1372) in vv. 42–43 (and metaphorically for cloth in v. 55)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "LEV-13-P7",
+      "is_poetry": false,
+      "analytical": "And when there is on the bald-head [crown] or on the bald-forehead a reddish-white affliction, a skin-disease breaking-out [sprouting] it [is] on his bald-head [crown] or on his bald-forehead.",
+      "literary": "But if there is on the bald head or on the bald forehead a reddish-white infection, it is a skin disease breaking out on his bald head or his bald forehead.",
+      "dynamic": "However, if a reddish-white infection appears on his bald crown or his bald forehead, an infectious skin disease is breaking out there.",
+      "exegetical_note": "Contrasts benign baldness (vv. 40–41) with an active reddish-white lesion (נֶגַע לָבָן אֲדַמְדָּם, matching v. 19; Swete LXX again inserts disjunctive ἢ: λευκὴ ἢ πυρρίζουσα ‘white or reddish’). Pair of anatomical nouns קָרַחַת (H7146 ‘bald crown/back’) and גַּבַּחַת (H1372 ‘bald forehead’) recurs metaphorically for the inner/outer nap of a garment in v. 55. Fourteenth Qere Perpetuum הִוא in ch. 13 (13:42#11), alongside Qal feminine participle פֹּרַחַת (‘breaking out,’ omitted in Swete LXX). VERIFIED QUMRAN WITNESS: 11QpaleoLevᵃ (11Q1) is extant at 13:42–43."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "LEV-13-P7",
+      "is_poetry": false,
+      "analytical": "And the priest shall examine him, and look, [if the] swelling of the affliction [is] reddish-white on his bald-head [crown] or on his bald-forehead, like [the] appearance of skin-disease of [the] skin of flesh,",
+      "literary": "Then the priest shall examine him, and if the swelling of the infection is reddish-white on his bald head or on his bald forehead, like the appearance of skin disease on the skin of the body,",
+      "dynamic": "The priest must examine him, and if the swollen infection on his bald crown or forehead is reddish-white, looking like an infectious skin disease on the rest of the body,",
+      "exegetical_note": "Because hair-color diagnostics (vv. 3, 30) cannot be applied to a bald scalp, the priest evaluates the raised reddish-white swelling (שְׂאֵת־הַנֶּגַע, H7613) by direct comparison with ordinary body skin disease (כְּמַרְאֵה צָרַעַת עוֹר בָּשָׂר). Notable Swete LXX variant: LXX reads ἡ ὄψις τῆς ἁφῆς (‘the appearance of the affliction,’ reflecting מַרְאֵה instead of MT שְׂאֵת ‘swelling’). Last extant verse of 11QpaleoLevᵃ (11Q1) within Leviticus 13 (13:42–43)."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "LEV-13-P7",
+      "is_poetry": false,
+      "analytical": "a man afflicted-with-skin-disease he [is]; unclean he [is]; declaring-unclean the priest shall declare him unclean; on his head [is] his affliction.",
+      "literary": "he is a man with a skin disease; he is unclean. The priest shall surely pronounce him unclean; his infection is on his head.",
+      "dynamic": "that man has an infectious skin disease and is unclean. The priest must certainly declare him unclean because of the infection on his head.",
+      "exegetical_note": "First Leviticus occurrence of Qal passive participle צָרוּעַ (H6879 ‘afflicted with skin disease,’ from צָרַע; also v. 45; rendered ‘afflicted-with-skin-disease’ / ‘man with a skin disease,’ never ‘leper’—see v. 2 note). Emphatic Piel infinitive absolute + yiqtol טַמֵּא יְטַמְּאֶנּוּ (‘declaring-unclean he shall declare him unclean,’ mirrored by Swete LXX μιάνσει μιανεῖ αὐτόν) underscores the finality of the verdict. Note Swete LXX omits MT’s second verbless clause טָמֵא הוּא (‘he is unclean’). Override OSHB proper-name gloss ‘Rôsh’ on בְּרֹאשׁוֹ (‘on his head’)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "LEV-13-P8",
+      "is_poetry": false,
+      "analytical": "And the one-afflicted-with-skin-disease in whom [is] the affliction—his garments shall be torn, and his head [hair] shall be let-loose [unkempt], and over [his] upper-lip [mustache] he shall cover, and ‘Unclean, unclean!’ he shall cry-out.",
+      "literary": "The person with the skin disease who has the infection shall wear torn clothes and let the hair of his head hang loose, and he shall cover his upper lip and cry out, ‘Unclean, unclean!’",
+      "dynamic": "Anyone who has an infectious skin disease must wear torn clothes, let his hair remain unkempt, cover his upper lip, and call out, ‘Unclean, unclean!’",
+      "exegetical_note": "CRITICAL GLOSS-TRAP OVERRIDES & MOURNING ICONOGRAPHY: Three classic Israelite signs of bereavement and ritual death (cf. 10:6; Ezek 24:17; Mic 3:7) visibly identify the afflicted person to prevent accidental impurity transfer: (1) torn garments (פְרֻמִים, Qal pass. ptc. of פָּרַם H6533); (2) unkempt, unbound hair (פָרוּעַ, Qal pass. ptc. of פָּרַע II H6544b ‘let hang loose,’ strictly overriding OSHB homograph gloss ‘act as leader’!; contrast Swete LXX ἀκάλυπτος ‘uncovered,’ echoing 10:6); and (3) covering the upper lip/mustache (עַל־שָׂפָם יַעְטֶה, עָטָה I H5844a ‘cover, wrap,’ strictly overriding OSHB homograph gloss ‘grasp’!; Swete LXX περὶ τὸ στόμα αὐτοῦ περιβαλέσθω ‘wrap around his mouth’). The warning cry וְטָמֵא טָמֵא יִקְרָא (active Qal yiqtol of קָרָא H7121, punctuated ‘Unclean, unclean!’ inside Yahweh’s speech) contrasts strikingly with Swete LXX passive singular καὶ ἀκάθαρτος κεκλήσεται (‘and he shall be called unclean’)."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "LEV-13-P8",
+      "is_poetry": false,
+      "analytical": "All [the] days that the affliction [is] in him he shall be unclean; unclean he [is]; alone he shall dwell; outside the camp [shall be] his dwelling.",
+      "literary": "He shall remain unclean as long as the infection is on him; he is unclean. He shall live alone; his dwelling shall be outside the camp.",
+      "dynamic": "He will remain ceremonially unclean for as long as he has the infection. He is unclean, so he must live alone, making his dwelling outside the camp.",
+      "exegetical_note": "Establishes the camp-quarantine boundary for defiling skin disease (echoed in Num 5:2–3; 12:14–15; 2 Kgs 7:3; Luke 17:12; and typologically in Heb 13:11–13). Noun בָּדָד (H909 ‘isolation, alone’) + יֵשֵׁב (יָשַׁב H3427 ‘sit, dwell’) and locked camp noun מַחֲנֶה (H4264; Swete LXX παρεμβολή) protect the sanctity of the wilderness camp where Yahweh dwells in the Tabernacle (cf. 15:31). Notice Swete LXX renders יִטְמָא טָמֵא הוּא as participial ἀκάθαρτος ὢν ἀκάθαρτος ἔσται (‘being unclean, he shall be unclean’)."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "LEV-13-P9",
+      "is_poetry": false,
+      "analytical": "And the garment, when there is in it an affliction of mildew [defiling-affliction], in a garment of wool or in a garment of linen,",
+      "literary": "When a garment has a mark of mildew in it—whether a woolen garment or a linen garment,",
+      "dynamic": "When mildew appears in a piece of clothing—whether it is made of wool or linen,",
+      "exegetical_note": "Eighth and final Masoretic paragraph break in ch. 13 (vv. 47–59, fabric and leather mildew). CRITICAL CHARTER & SCIENTIFIC LOCK: The seamless application of the exact same Hebrew noun צָרַעַת (H6883, 5× in vv. 47–59; Swete LXX λέπρα) to wool (צֶמֶר H6785), linen (פִּשְׁתִּים H6593 ‘flax/linen’), and leather—producing greenish or reddish spreading growths (v. 49) that corrode textiles (v. 55)—proves conclusively that biblical צָרַעַת is NOT Hansen’s disease (‘leprosy’), which is an exclusively biological human bacterial infection. Across vv. 47–59 (and ch. 14 house walls), צָרַעַת is locked as ‘mildew’ (OAV first use ‘mildew [defiling-affliction]’)."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "LEV-13-P9",
+      "is_poetry": false,
+      "analytical": "or in warp or in weft [woof] of the linen or of the wool, or in leather [skin] or in any work [article] of leather [skin],",
+      "literary": "or in the warp or the weft of linen or wool, or in leather or in anything made of leather—",
+      "dynamic": "or in the warp or the weft of linen or wool, or in leather or anything made of leather—",
+      "exegetical_note": "CRITICAL HOMOGRAPH OVERRIDE — עֵרֶב (H6154b, 9× in vv. 48–59): Automated OSHB glosses print ‘mixture / mixed company’ (H6154a, as in Exod 12:38) on all nine occurrences here; however, paired directly with שְׁתִי (H8359 ‘warp,’ the lengthwise loom threads; Swete LXX στήμων), Hebrew עֵרֶב is decisively the technical weaving noun H6154b ‘weft / woof’ (the crosswise woven threads; Swete LXX κρόκη; BDB H6154 II). Locked consistently as ‘warp’ and ‘weft’ across all 9 occurrences in vv. 48–59. Note plural פִּשְׁתִּים (‘linen’) and singular צֶמֶר (‘wool’) reverse the order of v. 47, while מְלֶאכֶת עוֹר (H4399 + H5785, lit. ‘work of skin/leather’) covers any finished leather item."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "LEV-13-P9",
+      "is_poetry": false,
+      "analytical": "and the affliction is greenish [yellowish-green] or reddish in the garment, or in the leather, or in the warp, or in the weft, or in any article of leather, an affliction of mildew it [is]; and it shall be shown to the priest.",
+      "literary": "if the mark is greenish or reddish in the garment, or in the leather, or in the warp, or in the weft, or in any article of leather, it is a case of mildew, and it shall be shown to the priest.",
+      "dynamic": "if the affected spot is greenish or reddish in the garment, the leather, the warp, the weft, or any leather item, it is a case of mildew and must be shown to the priest.",
+      "exegetical_note": "Reduplicated color adjectives יְרַקְרַק (H3422 ‘greenish / yellowish-green’; Swete LXX χλωρίζουσα) and אֲדַמְדָּם (H125 ‘reddish’; LXX πυρρίζουσα) vividly describe fungal mold pigments on damp textiles and hides (echoed for plastered house walls in 14:37). Rare Hophal weqatal וְהָרְאָה (רָאָה H7200 ‘be shown’) takes אֶת־הַכֹּהֵן as retained indirect object (‘it shall be shown to the priest’; contrast Swete LXX active δείξει τῷ ἱερεῖ ‘he shall show [it] to the priest,’ and LXX reversing leather before garment: ἐν τῷ δέρματι ἢ ἐν τῷ ἱματίῳ)."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "LEV-13-P9",
+      "is_poetry": false,
+      "analytical": "And the priest shall examine the affliction and shall isolate the affliction [affected-article] seven days.",
+      "literary": "The priest shall examine the mark and isolate the affected article for seven days.",
+      "dynamic": "The priest must examine the mildew and isolate the contaminated item for seven days.",
+      "exegetical_note": "Parallel seven-day isolation procedure to human skin diagnostics (v. 4), employing the exact same Hebrew metonymy וְהִסְגִּיר אֶת־הַנֶּגַע (‘shall isolate the affliction’ = ‘shall isolate the affected article’; retained transparently in OAV and clarified in OLV/ODV; Swete LXX repeats ὁ ἱερεύς before ἀφοριεῖ)."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "LEV-13-P9",
+      "is_poetry": false,
+      "analytical": "And he shall examine the affliction on the seventh day; if the affliction has spread in the garment, or in the warp, or in the weft, or in the leather, for whatever purpose the leather is made for work, a malignant [destructive] mildew the affliction [is]; unclean it [is].",
+      "literary": "On the seventh day he shall examine the mark. If the mark has spread in the garment, or in the warp, or in the weft, or in the leather—whatever use the leather is put to—the mark is a destructive mildew; it is unclean.",
+      "dynamic": "On the seventh day he must examine the spot again. If the mildew has spread in the garment, the warp, the weft, or the leather—no matter what the leather is used for—it is a destructive mildew, and the item is unclean.",
+      "exegetical_note": "CRITICAL GLOSS OVERRIDE: Hiphil feminine participle מַמְאֶרֶת (מָאַר H3992 ‘prick painfully, corrode, be malignant/destructive,’ occurring 4× OT: Lev 13:51, 52; 14:44; and Ezek 28:24 of a ‘pricking brier’; Swete LXX ἔμμονος ‘persistent, abiding’) is mis-glossed in automated OSHB as ‘excite hostility.’ Locked consistently across Lev 13–14 as ‘malignant [destructive] mildew’ (OAV) and ‘destructive mildew’ (OLV/ODV). Note MT כִּי introduces the conditional protasis (‘if/that’; Swete LXX ἐὰν δέ and supplies explicit subject ὁ ἱερεύς). Relative clause לְכֹל אֲשֶׁר־יֵעָשֶׂה הָעוֹר לִמְלָאכָה (Niphal yiqtol of עָשָׂה H6213) covers any functional leather article (sandals, pouches, belts, wineskins)."
+    },
+    {
+      "verse": 52,
+      "pericope_id": "LEV-13-P9",
+      "is_poetry": false,
+      "analytical": "And he shall burn-up the garment, or the warp, or the weft, in the wool or in the linen, or any article of leather in which the affliction is; for a malignant [destructive] mildew it [is]; in the fire it shall be burned-up.",
+      "literary": "He shall burn up the garment, or the warp or the weft, whether of wool or of linen, or any article of leather in which the mark appears; for it is a destructive mildew. It shall be burned up in the fire.",
+      "dynamic": "He must burn the garment, the warp or weft of wool or linen, or any leather article that has the mildew, because it is a destructive mildew; it must be completely burned up in the fire.",
+      "exegetical_note": "Uses שָׂרַף (H8313, active Qal weqatal וְשָׂרַף and passive Niphal yiqtol 3fs תִּשָּׂרֵף ‘burn up, incinerate’; Swete LXX κατακαύσει / κατακαυθήσεται), the Torah’s strict verb for destructive incineration of waste or contaminated matter—never confused with altar-smoke verb קָטַר (H6999). Fifteenth Qere Perpetuum הִוא in ch. 13 (13:52#25). Notable Swete LXX minus: LXX omits מַמְאֶרֶת (‘destructive/persistent’) here, reading simply ὅτι λέπρα (‘because it is leprosy’) despite translating it in v. 51."
+    },
+    {
+      "verse": 53,
+      "pericope_id": "LEV-13-P9",
+      "is_poetry": false,
+      "analytical": "And if the priest examines [it], and look, the affliction has not spread in the garment, or in the warp, or in the weft, or in any article of leather,",
+      "literary": "But if the priest examines it and the mark has not spread in the garment, or in the warp, or in the weft, or in any article of leather,",
+      "dynamic": "However, if the priest examines it and sees that the mildew has not spread in the garment, the warp, the weft, or the leather article,",
+      "exegetical_note": "Protasis for the laundering test of v. 54 (syntactically linked directly to the apodosis וְצִוָּה הַכֹּהֵן in v. 54). Maintains the fourfold inventory of fabric and leather items consistently (garment, warp שְׁתִי H8359, weft עֵרֶב H6154b, leather article כְּלִי־עוֹר)."
+    },
+    {
+      "verse": 54,
+      "pericope_id": "LEV-13-P9",
+      "is_poetry": false,
+      "analytical": "then the priest shall command, and they shall wash that in which the affliction [is], and he shall isolate it seven days a second time.",
+      "literary": "then the priest shall command that the article with the mark be washed, and he shall isolate it for another seven days.",
+      "dynamic": "the priest must order the contaminated item to be washed and then isolate it for another seven days.",
+      "exegetical_note": "Piel weqatal וְצִוָּה (צָוָה H6680 ‘command’) governs impersonal 3cp Piel weqatal וְכִבְּסוּ (כָּבַס H3526 ‘wash [cloth],’ rendered literally ‘and they shall wash’ in OAV and naturally passive in OLV/ODV; contrast Swete LXX 3ms singular πλυνεῖ ‘he shall wash’). A second seven-day observation period tests whether laundering halted the mold."
+    },
+    {
+      "verse": 55,
+      "pericope_id": "LEV-13-P9",
+      "is_poetry": false,
+      "analytical": "And the priest shall examine the affliction after its being-washed, and look, [if] the affliction has not changed its color [appearance]—even though the affliction has not spread—unclean it [is]; in the fire you shall burn it up; a corrosive-eating [pitting] it [is] on its worn-back [lit. bald-crown] or on its worn-front [lit. bald-forehead].",
+      "literary": "The priest shall examine the mark after it has been washed, and if the mark has not changed its color, even though the mark has not spread, it is unclean; you shall burn it up in the fire. It is a corrosive rot, whether on the back or on the front of the fabric.",
+      "dynamic": "After the item has been washed, the priest must examine the affected spot again. If the spot has not changed its color—even if it has not spread—it is unclean, and you must burn it up in the fire. It is a corrosive rot eating away at the material, whether on the back side or the front side.",
+      "exegetical_note": "Three notable philological gems converge in v. 55: (1) Rare passive infinitive הֻכַּבֵּס (Hothpaal/Hophal-reflexive of כָּבַס H3526, occurring only in vv. 55–56 in the entire OT, taking accusative marker אֶת before its subject!). (2) Noun עֵינוֹ (עַיִן H5869, overriding OSHB ‘partridge-spring’) clearly means ‘its color / surface appearance’ (Swete LXX τὴν ὄψιν), illuminating the idiom בְּעֵינָיו in vv. 5 and 37; notice concessive וְהַנֶּגַע לֹא־פָשָׂה (‘even though the mark has not spread’). (3) OT HAPAX LEGOMENON פְּחֶתֶת (H6356, from פָּחַת ‘hollow out, eat away’—‘corrosive rot / pitting’) plus 16th Qere Perpetuum הִוא (13:55#21) followed by a vivid Hebrew textile metaphor reusing the exact two human baldness nouns from vv. 42–43: בְּקָרַחְתּוֹ אוֹ בְגַבַּחְתּוֹ (lit. ‘on its back-baldness or on its front-baldness,’ i.e., threadbare rot on the underside/inside or outer/front face of the fabric!). Swete LXX paraphrases the bold metaphor completely: ἐστήρισται ἐν τῷ ἱματίῳ ἢ ἐν τῷ στήμονι ἢ ἐν τῇ κρόκῃ (‘it is fixed in the garment or in the warp or in the weft’). Notice 2ms address תִּשְׂרְפֶנּוּ (‘you shall burn it up,’ also v. 57)."
+    },
+    {
+      "verse": 56,
+      "pericope_id": "LEV-13-P9",
+      "is_poetry": false,
+      "analytical": "And if the priest examines [it], and look, the affliction has faded [grown dim] after its being-washed, then he shall tear it out from the garment, or from the leather, or from the warp, or from the weft.",
+      "literary": "But if the priest examines it and the mark has faded after being washed, then he shall tear it out from the garment, or from the leather, or from the warp, or from the weft.",
+      "dynamic": "However, if the priest examines it and sees that the spot has faded after being washed, he must tear the affected section out of the garment, the leather, the warp, or the weft.",
+      "exegetical_note": "Second and final OT occurrence of passive infinitive הֻכַּבֵּס (taking accusative אֹתוֹ, matching v. 55). Rather than destroying a salvageable garment when the mold fades (Piel כֵּהָה, H3544), the priest excises the compromised patch (Qal weqatal וְקָרַע, קָרַע H7167 ‘tear out’; Swete LXX ἀπορρήξει) to preserve the rest of the fabric or hide."
+    },
+    {
+      "verse": 57,
+      "pericope_id": "LEV-13-P9",
+      "is_poetry": false,
+      "analytical": "And if it appears again in the garment, or in the warp, or in the weft, or in any article of leather, breaking-out [sprouting] it [is]; in the fire you shall burn it up, that in which the affliction [is].",
+      "literary": "If it appears again in the garment, or in the warp, or in the weft, or in any article of leather, it is breaking out anew; you shall burn up in the fire whatever has the mark in it.",
+      "dynamic": "If the mildew reappears in the garment, the warp, the weft, or any leather item, it is actively spreading; you must burn the contaminated item in the fire.",
+      "exegetical_note": "Niphal feminine yiqtol תֵּרָאֶה (‘it appears,’ H7200) and feminine participle פֹּרַחַת (‘breaking out,’ H6524; Swete LXX supplies explicit subject λέπρα ἐξανθοῦσά ἐστιν) refer back to feminine צָרַעַת (‘mildew’). Seventeenth and final Qere Perpetuum הִוא in Leviticus 13 (13:57#14). Notice 2ms active תִּשְׂרְפֶנּוּ (‘you shall burn it up,’ taking appositional object אֵת אֲשֶׁר־בּוֹ הַנָּגַע ‘that in which the affliction is’; Swete LXX smooths to passive κατακαυθήσεται)."
+    },
+    {
+      "verse": 58,
+      "pericope_id": "LEV-13-P9",
+      "is_poetry": false,
+      "analytical": "And the garment, or the warp, or the weft, or any article of leather which you wash, and the affliction departs from them, then it shall be washed a second time, and it shall be clean.",
+      "literary": "But the garment, or the warp, or the weft, or any article of leather that you wash, if the mark departs from them, shall be washed a second time, and then it shall be clean.",
+      "dynamic": "However, if the mildew disappears from the garment, the warp, the weft, or any leather item after you wash it, it must be washed a second time, and then it will be clean.",
+      "exegetical_note": "Contrasts 2ms Piel yiqtol תְּכַבֵּס (‘which you wash’) with passive Pual weqatal וְכֻבַּס שֵׁנִית (‘then it shall be washed a second time,’ H3526; Swete LXX renders both passive πλυθήσεται) once the mark departs (Qal weqatal וְסָר, סוּר H5493 ‘turn aside, depart’; plural suffix מֵהֶם ‘from them’ spans the disjunctive list of items, whereas Swete LXX smooths to singular ἀπ᾽ αὐτοῦ). Final Qal weqatal וְטָהֵר (‘and it shall be clean’) restores the salvaged item to normal camp use."
+    },
+    {
+      "verse": 59,
+      "pericope_id": "LEV-13-P9",
+      "is_poetry": false,
+      "analytical": "This [is the] instruction [law] of [the] affliction of mildew of a garment of wool or of linen, or of the warp, or of the weft, or of any article of leather, to pronounce it clean or to pronounce it unclean.”",
+      "literary": "This is the law for a case of mildew in a garment of wool or linen, or in the warp or the weft, or in any article of leather, to pronounce it clean or to pronounce it unclean.”",
+      "dynamic": "This is the law concerning mildew in woolen or linen clothing, in warp or weft, or in any leather article, for declaring it clean or unclean.”",
+      "exegetical_note": "Formal Priestly subscription colophon closing the garment-mildew laws (and closing Yahweh’s direct speech begun at v. 2) with locked תּוֹרָה (H8451, construct תּוֹרַת ‘instruction / law’; Swete LXX οὗτος ὁ νόμος; mirroring the ritual subscriptions across Lev 6–15 and anticipating the master colophon of chs. 13–14 at 14:54–57). Final paired Piel infinitives construct לְטַהֲרוֹ אוֹ לְטַמְּאוֹ (‘to pronounce it clean or to pronounce it unclean,’ H2891 + H2930; Swete LXX εἰς τὸ καθαρίσαι αὐτὸ ἢ μιᾶναι αὐτό) encapsulate the entire forensic vocation of the Aaronic priesthood across Leviticus 13 (fulfilling 10:10)."
+    }
+  ]
+}

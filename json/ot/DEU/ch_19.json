@@ -1,0 +1,224 @@
+{
+  "book_code": "DEU",
+  "book_name": "Deuteronomy",
+  "chapter": 19,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DEU-19-P1",
+      "title": "Cities for Accidental Manslayers",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "DEU-19-P2",
+      "title": "No Sanctuary for the Premeditated Murderer",
+      "start_verse": 11,
+      "end_verse": 13
+    },
+    {
+      "id": "DEU-19-P3",
+      "title": "Preservation of Ancestral Boundary Markers",
+      "start_verse": 14,
+      "end_verse": 14
+    },
+    {
+      "id": "DEU-19-P4",
+      "title": "The Two-Witness Rule and Malicious Witnesses",
+      "start_verse": 15,
+      "end_verse": 21
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DEU-19-P1",
+      "is_poetry": false,
+      "analytical": "When YHWH your [sg.] God cuts-off the nations whose land YHWH your [sg.] God [is] giving to you [sg.], and you [sg.] dispossess them and dwell in their cities and in their houses,",
+      "literary": "When Yahweh your God cuts off the nations whose land Yahweh your God is giving you, and you dispossess them and settle in their cities and houses,",
+      "dynamic": "When Yahweh your God destroys the nations whose land Yahweh your God is giving you, and you drive them out and settle in their towns and houses,",
+      "exegetical_note": "WLC opens the first of five Masoretic paragraph breaks in Deuteronomy 19 (vv. 1, 8, 11, 14, 15), shifting from sacred national offices (16:18–18:22) to criminal and civil justice—asylum cities for unintentional homicide (vv. 1–13), ancestral land boundaries (v. 14), and judicial testimony (vv. 15–21). CHAPTER AUDIT: Deuteronomy 19 comprises 21 prose verses (0 poetic verses), 332 WLC tokens, strictly 9× H3068 (יְהוָה at vv. 1 bis, 2, 3, 8, 9, 10, 14, 17), 0× H3069/H3050/H136, 8× H430 (אֱלֹהִים, all 8× ‘God’), 0 Masoretic Ketiv/Qere pairs, 0× מִקְלָט (H4733), 5 WLC paragraph starts (vv. 1, 8, 11, 14, 15), and 21/21 1:1 Swete LXX verse alignment. VERIFIED QUMRAN DSS BOUNDS FOR DEUTERONOMY 19 (DJD IX, XIV): biblical Paleo-Hebrew scroll 4QpaleoDeutʳ (4Q45) strictly at 19:2–3; biblical scroll 4QDeutᵏ² (4Q38a) strictly at 19:8–16; biblical scroll 4QDeutᶠ (4Q33) strictly at 19:17–21; all other Judaean Desert manuscripts are lacunose across ch. 19. OSHB OVERRIDE: Final token וּבְבָתֵּיהֶם (בַּיִת H1004a, ‘and in their houses’) overrides automated homograph gloss ‘between’ (H1004b). Also overrides ‘rulers; judges’ on both tokens of אֱלֹהֶיךָ (H430). Uses locked כָּרַת (H3772, Hiphil יַכְרִית ‘cuts off,’ echoing 12:29) and locked גּוֹי (H1471, ‘nations’). Swete LXX shortens the second יְהוָה אֱלֹהֶיךָ to bare ὁ θεός and shifts the closing two verbs (וִירִשְׁתָּם וְיָשַׁבְתָּ) from 2ms to 2mp (κατακληρονομήσητε ... κατοικήσητε). Syntactically, v. 1 forms the temporal protasis resolved by v. 2. Contains 2× H3068 (יְהוָה) and 2× H430 (אֱלֹהֶיךָ). (Zero extant verified biblical Qumran scrolls survive at 19:1.)"
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DEU-19-P1",
+      "is_poetry": false,
+      "analytical": "three cities you [sg.] shall separate [set-apart] for yourself in [the] midst of your [sg.] land which YHWH your [sg.] God [is] giving to you [sg.] to possess it.",
+      "literary": "you shall set apart three cities for yourself in the midst of your land that Yahweh your God is giving you to possess.",
+      "dynamic": "you must set apart three towns inside the land that Yahweh your God is giving you to possess.",
+      "exegetical_note": "Apodosis of v. 1, commanding the designation of three Cisjordanian asylum cities (later Kedesh, Shechem, and Hebron in Josh 20:7) to match the three Transjordanian cities Moses already appointed in Deut 4:41–43 (implementing Num 35:14). Employs locked Hiphil verb תַּבְדִּיל (בָּדַל H914, ‘set apart / separate,’ echoing 4:41). KEY LEXICAL OBSERVATION: Unlike Numbers 35 (which uses מִקְלָט H4733 ‘refuge’ 11×), Deuteronomy NEVER uses מִקְלָט (0× across the entire book), describing the towns functionally by their purpose of flight (v. 3). MORPHOLOGY ALERT: Token #4 לָךְ (‘for yourself’) is a standard 2ms pausal form automatedly mis-tagged Sp2fs in OSHB; rendered 2ms across all tiers. Swete LXX omits the closing infinitive לְרִשְׁתָּהּ (‘to possess it’). Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). VERIFIED DSS: 4QpaleoDeutʳ (4Q45, DJD IX, Paleo-Hebrew script) begins its sole ch. 19 extant band here (19:2–3)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DEU-19-P1",
+      "is_poetry": false,
+      "analytical": "You [sg.] shall prepare [establish] for yourself the road, and you [sg.] shall divide-into-three [the] territory [border] of your [sg.] land which YHWH your [sg.] God causes you [sg.] to inherit, and it shall be for every manslayer to flee there.",
+      "literary": "You shall prepare the roads for yourself and divide into three parts the territory of your land that Yahweh your God gives you as an inheritance, so that any manslayer may flee there.",
+      "dynamic": "Build and maintain good roads, and divide into three regions the territory Yahweh your God is giving you as your inheritance, so that anyone who has killed a person may flee there.",
+      "exegetical_note": "Adds two distinctive Deuteronomic humanitarian safeguards to Numbers 35: maintaining clear, unobstructed roads (תָּכִין לְךָ הַדֶּרֶךְ, Hiphil כּוּן H3559; Swete LXX στόχασαί σοι τὴν ὁδόν ‘measure/mark out the road for yourself’) and partitioning the land symmetrically into three regions (Piel וְשִׁלַּשְׁתָּ, שָׁלַשׁ H8027 ‘divide into three parts’) so that no fleeing suspect is cut off by sheer distance (v. 6). LEXICAL & SWETE LXX HARMONIZATION: (1) MT omits Priestly מִקְלָט (‘refuge,’ 0× in Deut), writing וְהָיָה לָנוּס שָׁמָּה כָּל־רֹצֵחַ (‘and it shall be for every manslayer to flee there’), whereas Swete LXX explicitly supplies καταφυγή (‘refuge’: καὶ ἔσται καταφυγὴ ἐκεῖ παντὶ φονευτῇ); (2) Qal active participle רֹצֵחַ (H7523, harmonized with Deut 4:42 and Num 35:6, 11–12, 25–28) denotes an unadjudicated or unintentional ‘manslayer’ rather than a convicted premeditated murderer. Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). Extant in 4QpaleoDeutʳ (4Q45, closing its sole ch. 19 band 19:2–3; all biblical Qumran scrolls are lacunose across 19:4–7)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DEU-19-P1",
+      "is_poetry": false,
+      "analytical": "And this [is] [the] case [matter] of the manslayer who flees there and lives: one who strikes-down his neighbor without knowledge, and he [was] not hating him from yesterday [and the] third-day [previously]—",
+      "literary": "This is the regulation for the manslayer who may flee there and live: one who strikes down his neighbor unintentionally, without having hated him previously—",
+      "dynamic": "Here is the rule concerning a person who kills someone and may flee there to save his life: it applies to anyone who kills a neighbor unintentionally, without having hated him previously.",
+      "exegetical_note": "Defines asylum eligibility using the exact legal wording of Deut 4:42 (parallel to Priestly בִּשְׁגָגָה ‘inadvertently’ in Num 35:11, 22–23): דְּבַר הָרֹצֵחַ (‘the case/regulation of the manslayer,’ locked דָּבָר H1697; Swete LXX τὸ πρόσταγμα ‘the ordinance’; harmonized רֹצֵחַ H7523 = ‘manslayer’), qualified by בִּבְלִי־דַעַת (‘without knowledge / unintentionally,’ LXX οὐκ εἰδώς) and absence of prior malice (לֹא־שֹׂנֵא לוֹ מִתְּמֹל שִׁלְשֹׁם, lit. ‘not hating him from yesterday and the third day,’ the standard Hebrew idiom for ‘in the past / previously,’ cf. Gen 31:2; Exod 4:10; Deut 4:42). (Zero extant verified biblical Qumran scrolls survive across 19:4–7.)"
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DEU-19-P1",
+      "is_poetry": false,
+      "analytical": "as when a man goes with his neighbor into the forest to cut wood, and his hand swings [is-impelled] with the axe to cut-down the tree, and the iron [axe-head] slips-off from the wood [handle] and finds [strikes] his neighbor so-that he dies—he shall flee to one of these cities and live,",
+      "literary": "for instance, if a man goes with his neighbor into the forest to cut wood, and his hand swings the axe to fell a tree, and the iron head slips off the wooden handle and strikes his neighbor so that he dies, he may flee to one of these cities and live;",
+      "dynamic": "For example, suppose a man goes into the forest with his neighbor to cut wood, and as he swings the axe to chop down a tree, the iron head flies off the wooden handle and strikes his neighbor, killing him. That man may flee to one of these towns and save his life.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Token #5 בַיַּעַר (יַעַר I H3293a, ‘in the forest / woodland,’ confirmed by Swete LXX εἰς τὸν δρυμόν) MUST override the erroneous automated homograph gloss ‘honeycomb’ (from יַעַר II H3293b)! Supplies a vivid, concrete casuistic case-study of accidental homicide (complementing the unseen dropped stone of Num 35:22–23), featuring three distinct senses of the same noun עֵץ (H6086) in a single sentence: firewood/timber (עֵצִים #7), the standing tree (הָעֵץ #12), and the wooden axe handle (מִן־הָעֵץ #16, from which the iron head הַבַּרְזֶל slips off via Qal weqatal וְנָשַׁל, נָשַׁל H5394). Niphal weqatal וְנִדְּחָה יָדוֹ (נָדַח H5080, ‘his hand swings / is impelled’) with בַגַּרְזֶן (גַּרְזֶן H1631, ‘axe,’ occurring only 4× OT: here, 20:19; 1 Kgs 6:7; Isa 10:15) vividly portrays a purely mechanical workplace fatality devoid of intent."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DEU-19-P1",
+      "is_poetry": false,
+      "analytical": "lest [the] avenger of blood pursue after the manslayer while his heart is-hot, and overtake him because the way [distance] is great, and strike him [to the] life [fatally], though to him there is no judgment [sentence] of death, because he [was] not hating him from yesterday [and the] third-day [previously].",
+      "literary": "otherwise the avenger of blood in hot anger might pursue the manslayer and overtake him, because the distance is great, and strike him fatally, even though he does not deserve to die, since he bore him no hatred in the past.",
+      "dynamic": "Otherwise, the avenger of blood might chase after him in the heat of anger, overtake him if the distance is too far, and kill him—even though the man does not deserve a death sentence, because he had not hated his neighbor previously.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE & LOCKED LEGAL HARMONIZATION: Token #3 גֹּאֵל (locked גָּאַל H1350 in construct title גֹּאֵל הַדָּם ‘avenger of blood,’ harmonized verbatim with Num 35:19–27; Swete LXX ὁ ἀγχιστεύων τοῦ αἵματος) overrides automated noun gloss ‘redemption,’ while הָרֹצֵחַ (H7523) remains strictly ‘the manslayer.’ Conjunction פֶּן (‘lest / otherwise’) explains the urgent rationale behind the three well-spaced cities and maintained roads of vv. 2–3: if the journey is too long (כִּי־יִרְבֶּה הַדֶּרֶךְ), the victim’s kinsman-avenger, driven by fresh grief and rage (כִּי־יֵחַם לְבָבוֹ, Qal yiqtol of יָחַם H3179 ‘while his heart is hot’), could catch the innocent manslayer and strike him fatally (וְהִכָּהוּ נָפֶשׁ, lit. ‘strike him [as to] life,’ locked נֶפֶשׁ H5315, matching v. 11 and Gen 37:21) even though he bears no capital culpability (וְלוֹ אֵין מִשְׁפַּט־מָוֶת ‘and to him there is no sentence of death,’ locked מִשְׁפָּט H4941, cf. 21:22)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DEU-19-P1",
+      "is_poetry": false,
+      "analytical": "Therefore I [am] commanding you [sg.], saying, “Three cities you [sg.] shall separate [set-apart] for yourself.”",
+      "literary": "Therefore I command you: “You shall set apart three cities for yourself.”",
+      "dynamic": "That is why I am giving you this command: “Set apart three towns for yourself.”",
+      "exegetical_note": "Recapitulates the command of v. 2 in emphatic direct quotation to seal the humanitarian rationale of vv. 3–6. OSHB OVERRIDES: Tokens #1–2 עַל־כֵּן (H5921 + H3651, ‘therefore’) override automated gloss ‘forasmuch as.’ MORPHOLOGY ALERT: Final token לָךְ (‘for yourself’) is a standard 2ms pausal form automatedly mis-tagged Sp2fs in OSHB; rendered 2ms across all tiers. Swete LXX expands slightly by adding τὸ ῥῆμα τοῦτο (‘this word’) before λέγων. (All biblical Qumran scrolls are lacunose across 19:4–7; 4Q38a begins at 19:8.)"
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DEU-19-P1",
+      "is_poetry": false,
+      "analytical": "And if YHWH your [sg.] God enlarges your [sg.] border [territory], just as he swore to your [sg.] fathers, and gives to you [sg.] all the land which he spoke [promised] to give to your [sg.] fathers—",
+      "literary": "And if Yahweh your God enlarges your territory, as he swore to your fathers, and gives you all the land that he promised to give to your fathers—",
+      "dynamic": "If Yahweh your God expands your territory as he swore to your ancestors, and gives you all the land he promised them—",
+      "exegetical_note": "WLC opens the second Masoretic paragraph break of ch. 19 (v. 8), providing for future territorial expansion toward the full ideal boundaries promised to Abraham (Gen 15:18; Deut 1:7; 11:24; echoing 12:20 יַרְחִיב יְהוָה אֱלֹהֶיךָ אֶת־גְּבֻלְךָ ‘enlarges your territory,’ Hiphil רָחַב H7337). Swete LXX inserts an additional Κύριος after καὶ δῷ σοι. Syntactically, v. 8 and v. 9a form a compound conditional protasis resolved by v. 9b. Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). VERIFIED DSS: 4QDeutᵏ² (4Q38a, DJD XIV) begins its sole ch. 19 extant band here (19:8–16)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DEU-19-P1",
+      "is_poetry": false,
+      "analytical": "if you [sg.] keep all this commandment to do it, which I [am] commanding you [sg.] today, to love YHWH your [sg.] God and to walk in his ways all the days—then you [sg.] shall add for yourself yet three cities in-addition-to these three,",
+      "literary": "provided you faithfully keep this entire commandment I am giving you today, loving Yahweh your God and walking in his ways every day—then you shall add three more cities for yourself besides these three,",
+      "dynamic": "provided you carefully obey this entire command I am giving you today, loving Yahweh your God and walking always in his ways—then you must add three more towns to these three.",
+      "exegetical_note": "OSHB OVERRIDE: Token #25 עַל (H5921, ‘in addition to / besides’) overrides automated gloss ‘forasmuch as.’ Grounds territorial expansion conditionally in wholehearted covenant obedience (locked שָׁמַר H8104 + מִצְוָה H4687 + אָהַב H157 + walking in Yahweh’s ways, echoing 10:12; 11:22). THREE PLUS THREE CITIES QUESTION: Because Moses had already designated three Transjordanian cities (4:41–43) and mandates three Cisjordanian cities here (19:2, 7; total six, matching Num 35:14 and Josh 20:7–8), adding ‘three more cities besides these three’ upon reaching the maximal patriarchal borders (v. 8) envisions up to nine asylum cities in an era of full obedience (classical rabbinic tradition linked the final three to the messianic age; other interpreters harmonize the six cities of 19:2 + 19:9 directly with the six of Num 35:14). Swete LXX renders תִשְׁמֹר as ἀκούσῃς (‘if you listen’), pluralizes הַמִּצְוָה to πάσας τὰς ἐντολάς, and adds πάσαις before ταῖς ὁδοῖς αὐτοῦ. Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). Extant in 4QDeutᵏ² (4Q38a, 19:8–16)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DEU-19-P1",
+      "is_poetry": false,
+      "analytical": "so-that innocent blood shall not be-shed in [the] midst of your [sg.] land which YHWH your [sg.] God [is] giving to you [sg.] [as] an inheritance, and bloodguilt [bloods] come upon you [sg.].",
+      "literary": "so that innocent blood may not be shed in your land that Yahweh your God is giving you as an inheritance, lest bloodguilt be upon you.",
+      "dynamic": "Do this so that innocent blood will not be shed in the land Yahweh your God is giving you as your inheritance, which would bring the guilt of bloodshed upon you.",
+      "exegetical_note": "OSHB OVERRIDE: Token #14 עָלֶיךָ (עַל H5921, ‘upon you’) overrides automated gloss ‘forasmuch as.’ States the overriding theological goal of the asylum network: preventing the unjust slaying of an accidental manslayer—explicitly called דָּם נָקִי (‘innocent blood,’ echoing v. 13; 21:8–9)—which would defile the promised inheritance (locked נַחֲלָה H5159, cf. Num 35:33–34) and bring plural דָּמִים (‘bloodguilt,’ H1818, cf. 22:8) upon the nation. Syntactically, initial negative וְלֹא governs both clauses (‘so that innocent blood may not be shed ... and [so] bloodguilt come upon you’), which Swete LXX makes explicit by repeating the negation (καὶ οὐκ ἔσται ἐν σοὶ αἵματι ἔνοχος ‘and there shall not be among you one guilty of blood’). Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). Extant in 4QDeutᵏ² (4Q38a, 19:8–16)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DEU-19-P2",
+      "is_poetry": false,
+      "analytical": "But if there is a man hating his neighbor, and he lies-in-wait for him and rises-up against him and strikes him [to the] life [fatally] so-that he dies, and he flees to one of these cities,",
+      "literary": "But if someone hates his neighbor, lies in wait for him, rises against him, and deals him a fatal blow so that he dies, and then flees into one of these cities,",
+      "dynamic": "However, if someone hates his neighbor, lies in ambush for him, attacks him, and strikes him fatally so that he dies, and then flees to one of these towns,",
+      "exegetical_note": "WLC opens the third Masoretic paragraph break of ch. 19 (v. 11), establishing the strict boundary between accidental manslaughter (vv. 4–6) and premeditated murder (vv. 11–13, harmonizing with Exod 21:14 and Num 35:20–21). TWO OSHB OVERRIDES: Token #8 וְקָם (קוּם H6965, ‘and rises up’) overrides corrupted gloss ‘Leb Qamay’; token #9 עָלָיו (עַל H5921, ‘against him’) overrides ‘forasmuch as.’ Piles up four deliberate steps proving criminal intent—prior hatred (שֹׂנֵא), ambush (וְאָרַב, אָרַב H693), assault (וְקָם עָלָיו), and a lethal blow (וְהִכָּהוּ נֶפֶשׁ וָמֵת, matching v. 6)—before closing with the rare archaic Pentateuchal demonstrative הָאֵל (‘these,’ H411, matching Deut 4:42; only 8× in the Torah). Swete LXX adds ἐν σοί (‘among you’) after γένηται. Extant in 4QDeutᵏ² (4Q38a, 19:8–16)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DEU-19-P2",
+      "is_poetry": false,
+      "analytical": "then [the] elders of his city shall send and take him from there, and they shall give him into [the] hand of [the] avenger of blood, and he shall die.",
+      "literary": "then the elders of his city shall send and bring him back from there and hand him over to the avenger of blood, so that he may die.",
+      "dynamic": "the elders of his hometown must send for him, bring him back from there, and hand him over to the avenger of blood to be put to death.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE & LOCKED HARMONIZATION: Token #10 גֹּאֵל (locked גָּאַל H1350 in forensic title גֹּאֵל הַדָּם ‘avenger of blood,’ harmonized verbatim with Num 35:19, 21 and v. 6 above) overrides automated gloss ‘redemption.’ Extradition is executed by זִקְנֵי עִירוֹ (‘the elders of his city’—the murderer’s hometown council, best situated to establish prior hatred and ambush; Swete LXX ἡ γερουσία τῆς πόλεως αὐτοῦ, and pluralizes גֹּאֵל הַדָּם to τῶν ἀγχιστευόντων τοῦ αἵματος), affirming that asylum towns never shield intentional murderers (cf. Exod 21:14; Num 35:31). Extant in 4QDeutᵏ² (4Q38a, 19:8–16)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DEU-19-P2",
+      "is_poetry": false,
+      "analytical": "Your [sg.] eye shall not pity him, and you [sg.] shall purge [sweep-away] [the] blood of the innocent from Israel, so-that it may go-well for you [sg.].",
+      "literary": "Your eye shall not pity him; you shall purge the guilt of innocent blood from Israel, so that it may go well with you.",
+      "dynamic": "Show him no pity. You must purge from Israel the guilt of shedding innocent blood, so that things will go well for you.",
+      "exegetical_note": "FOUR OSHB OVERRIDES & MORPHOLOGY ALERT: (1) Token #5 וּבִעַרְתָּ (Piel weqatal 2ms of בָּעַר H1197a, ‘and you shall purge / sweep away’) MUST override erroneous homograph gloss ‘be brutish; be stupid’ (H1197b); (2) token #3 עֵינְךָ (H5869, ‘your eye’) overrides ‘spring; partridge-spring’; (3) token #4 עָלָיו (H5921, ‘on him’) overrides ‘forasmuch as’; (4) token #8 מִיִּשְׂרָאֵל (H3478, ‘from Israel’) overrides ‘Ēl persisteth.’ MORPHOLOGY ALERT: Final token לָךְ (‘for you’) is a standard 2ms pausal form automatedly mis-tagged Sp2fs in OSHB; rendered 2ms across all tiers. Pairs the no-pity judicial charge (לֹא־תָחוֹס עֵינְךָ עָלָיו, echoing 13:9; 19:21) with purging the bloodguilt of the murdered victim (דַם־הַנָּקִי ‘the blood of the innocent,’ echoing v. 10 and 21:9; Swete LXX καθαριεῖς τὸ αἷμα τὸ ἀναίτιον ‘you shall cleanse the innocent blood’), tying communal blessing (וְטוֹב לָךְ) directly to upholding the sanctity of human life. Extant in 4QDeutᵏ² (4Q38a, 19:8–16)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DEU-19-P3",
+      "is_poetry": false,
+      "analytical": "You [sg.] shall not move-back [shift] [the] boundary-marker of your [sg.] neighbor, which [the] former-ones [ancestors] have bounded [set] in your [sg.] inheritance which you [sg.] will inherit in the land which YHWH your [sg.] God [is] giving to you [sg.] to possess it.",
+      "literary": "You shall not move your neighbor’s boundary marker, which those of former times have set, in the inheritance that you will receive in the land that Yahweh your God is giving you to possess.",
+      "dynamic": "Do not move your neighbor’s boundary marker that previous generations set in place within the inheritance you will receive in the land Yahweh your God is giving you to possess.",
+      "exegetical_note": "WLC sets v. 14 off as a standalone Masoretic paragraph (fourth paragraph break of ch. 19), safeguarding the inalienable tribal and family land allotments assigned upon entering Canaan. Features double cognate wordplay: גְּבוּל ... גָּבְלוּ (H1366 + H1379, ‘boundary marker ... bounded/set’) and בְּנַחֲלָתְךָ אֲשֶׁר תִּנְחַל (locked H5159 + H5157, ‘in your inheritance which you will inherit’). Hiphil תַסִּיג (נָסַג H5253, ‘move back / shift,’ spelled with samekh here vs. sin in the covenant curse of Deut 27:17, מַסִּיג) forbids surreptitious land-grabbing—an offense repeatedly condemned across wisdom and prophetic literature (Job 24:2; Prov 22:28; 23:10; Hos 5:10). Addressing future generations living in the land after Joshua’s apportionment, anarthrous רִאשֹׁנִים (‘those of former times / predecessors,’ rendered explicitly οἱ πατέρες σου ‘your fathers’ in Swete LXX) designates the founding generation who marked out each family’s boundary stones. Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). Extant in 4QDeutᵏ² (4Q38a, 19:8–16)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DEU-19-P4",
+      "is_poetry": false,
+      "analytical": "One witness shall not rise [suffice] against a man for any iniquity or for any sin, in any offense which he may commit [sin]; upon [the] mouth of two witnesses or upon [the] mouth of three witnesses a matter [charge] shall be-established [stand].",
+      "literary": "One witness shall not stand against a person for any crime or wrong, in any offense he may commit; only on the testimony of two witnesses or of three witnesses shall a matter be established.",
+      "dynamic": "One witness alone is not enough to establish a case against someone for any crime or wrongdoing he may have committed. A charge must be confirmed by the testimony of two or three witnesses.",
+      "exegetical_note": "WLC opens the fifth and final Masoretic paragraph break of ch. 19 (v. 15), universalizing Israel’s landmark two-or-three-witnesses evidentiary rule from capital cases (Num 35:30; Deut 17:6) to EVERY judicial charge (stacked threefold: לְכָל־עָוֺן וּלְכָל־חַטָּאת בְּכָל־חֵטְא אֲשֶׁר יֶחֱטָא ‘for any iniquity or any sin, in any offense that he may commit’). FIVE OSHB OVERRIDES: Both tokens of יָקוּם (#2, #23, קוּם H6965, ‘rise/suffice’ and ‘be established/stand’) override corrupted gloss ‘Leb Qamay’; both tokens of עַל (#14, #19, H5921, in idiom עַל־פִּי ‘on the mouth/evidence of’) override ‘forasmuch as’; token #18 אוֹ (H176, ‘or’) overrides ‘desire.’ SWETE LXX & NEW TESTAMENT CITATIONS: Swete LXX renders the concluding maxim ἐπὶ στόματος δύο μαρτύρων καὶ ἐπὶ στόματος τριῶν μαρτύρων στήσεται πᾶν ῥῆμα (‘on the mouth of two witnesses and on the mouth of three witnesses every matter shall stand,’ reading καί ‘and’ for אוֹ ‘or’ and adding πᾶν ‘every’). This forensic principle is cited verbatim or directly echoed across the New Testament in Matt 18:16 (communal discipline, matching LXX πᾶν ῥῆμα), 2 Cor 13:1 (apostolic accountability), 1 Tim 5:19 (charges against an elder), John 8:17 (Jesus appealing to the Father and himself as two witnesses), and Heb 10:28 (linking 17:6 and 19:15). Extant in 4QDeutᵏ² (4Q38a, 19:8–16)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DEU-19-P4",
+      "is_poetry": false,
+      "analytical": "If a witness of violence [malicious-witness] rises-up against a man to testify against him wrongdoing [defection],",
+      "literary": "If a malicious witness rises up to testify against a person, accusing him of wrongdoing,",
+      "dynamic": "If a malicious witness comes forward to testify against someone and accuse him of wrongdoing,",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) Token #6 לַעֲנוֹת (Qal infinitive construct of עָנָה I H6030a, ‘to testify [against]’) MUST override the erroneous homograph gloss ‘dwell’ (from H6030d); (2) token #2 יָקוּם (קוּם H6965, ‘rises up’) overrides corrupted gloss ‘Leb Qamay.’ Forensic title עֵד־חָמָס (locked חָמָס H2555, lit. ‘witness of violence,’ i.e., ‘malicious witness,’ matching Exod 23:1; Ps 35:11; Swete LXX μάρτυς ἄδικος ‘unjust witness’) describes a perjurer seeking to weaponize the court by charging סָרָה (H5627, ‘defection / wrongdoing / rebellion,’ echoing 13:6; LXX ἀσέβειαν ‘impiety’). Opens a conditional protasis resolved across vv. 17–19. Extant in 4QDeutᵏ² (4Q38a, closing its sole ch. 19 band 19:8–16)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DEU-19-P4",
+      "is_poetry": false,
+      "analytical": "then the two men who have the dispute shall stand before [the face of] YHWH, before [the face of] the priests and the judges who shall be [in office] in those days.",
+      "literary": "then the two parties in the dispute shall stand before Yahweh, in the presence of the priests and the judges serving in those days.",
+      "dynamic": "both parties to the dispute must stand before Yahweh, in the presence of the priests and the judges who are serving at that time.",
+      "exegetical_note": "Escalates suspected perjury directly to the central sanctuary supreme court instituted in Deut 17:8–13: appearing לִפְנֵי הַכֹּהֲנִים וְהַשֹּׁפְטִים (‘before the priests and the judges who are in office in those days’) is explicitly equated with standing לִפְנֵי יְהוָה (‘before Yahweh’), placing both litigants in the legal dispute (הָרִיב H7379) under sacred accountability. MAJOR SWETE LXX VARIANT: Whereas MT reads Qal weqatal וְעָמְדוּ (‘and they shall stand,’ עָמַד H5975), Swete LXX reads καὶ γνώσονται (‘and the two men ... shall know / be examined,’ likely reflecting a graphic/consonantal reading וידעו for ועמדו or an idiomatic forensic rendering). Contains H3068 (יְהוָה). VERIFIED DSS: 4QDeutᶠ (4Q33, DJD XIV) begins its sole ch. 19 extant band here (19:17–21)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DEU-19-P4",
+      "is_poetry": false,
+      "analytical": "And the judges shall inquire thoroughly, and behold, the witness [is] a witness of falsehood—falsehood he has testified against his brother—",
+      "literary": "The judges shall inquire thoroughly, and if the witness is a false witness and has testified falsely against his brother,",
+      "dynamic": "The judges must investigate the case thoroughly, and if the witness turns out to be a false witness who has testified falsely against his fellow Israelite,",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Token #9 עָנָה (Qal qatal 3ms of עָנָה I H6030a, ‘has testified,’ Swete LXX ἐμαρτύρησεν) MUST override erroneous automated gloss ‘dwell’! Mandates diligent judicial cross-examination (וְדָרְשׁוּ הַשֹּׁפְטִים הֵיטֵב, using adverbial Hiphil infinitive absolute הֵיטֵב ‘thoroughly,’ echoing 13:15; 17:4; LXX ἐξετάσωσιν ... ἀκριβῶς). Presentative וְהִנֵּה (‘and behold / and if’) with emphatic doubled שֶׁקֶר (H8267, ‘falsehood’: עֵד־שֶׁקֶר הָעֵד שֶׁקֶר עָנָה בְאָחִיו) exposes the accuser as a direct violator of the Ninth Commandment (Exod 20:16; Deut 5:20). Extant in 4QDeutᶠ (4Q33, 19:17–21)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DEU-19-P4",
+      "is_poetry": false,
+      "analytical": "then you [pl.] shall do to him just as he purposed [schemed] to do to his brother; so you [sg.] shall purge [sweep-away] the evil from your [sg.] midst.",
+      "literary": "then you shall do to him just as he had schemed to do to his brother. Thus you shall purge the evil from your midst.",
+      "dynamic": "then you must do to him exactly what he plotted to do to his fellow Israelite. You must purge this evil from among you.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Token #7 וּבִעַרְתָּ (Piel weqatal 2ms of בָּעַר H1197a, ‘and you shall purge / sweep away’) MUST override erroneous homograph gloss ‘be brutish; be stupid’ (H1197b)! Enforces reciprocal deterrence against malicious perjury: whatever sentence the perjurer schemed (זָמַם H2161, ‘purposed / plotted’; Swete LXX ἐπονηρεύσατο) against an innocent fellow Israelite falls back upon his own head (compare Hammurabi §§1–4 and Dan 6:24). Notice Deuteronomic Numeruswechsel shifting from 2mp וַעֲשִׂיתֶם to 2ms in the recurring purge refrain וּבִעַרְתָּ הָרָע מִקִּרְבֶּךָ (‘So you shall purge the evil from your midst,’ harmonized with 13:6; 17:7, 12). Swete LXX personalizes הָרָע as masculine τὸν πονηρόν (‘the evil person’: ἐξαρεῖς τὸν πονηρὸν ἐξ ὑμῶν αὐτῶν), the exact phrasing cited by Paul in 1 Cor 5:13. Extant in 4QDeutᶠ (4Q33, 19:17–21)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "DEU-19-P4",
+      "is_poetry": false,
+      "analytical": "And the remaining-ones [rest] shall hear and fear, and they shall not add [continue] to do again according-to this evil thing in your [sg.] midst.",
+      "literary": "The rest shall hear and be afraid, and they shall never again commit such an evil act in your midst.",
+      "dynamic": "Then the rest of the people will hear about it and be afraid, and no one will ever commit such an evil act among you again.",
+      "exegetical_note": "Standard Deuteronomic public-deterrence refrain (echoing 13:12; 17:13; 21:21): Niphal participle וְהַנִּשְׁאָרִים (שָׁאַר H7604, ‘the rest / those who remain’; Swete LXX οἱ ἐπίλοιποι) denotes the wider community, who upon hearing of the perjurer’s reciprocal punishment will fear (locked יָרֵא H3372) and refrain from repeating such corruption of justice (כַּדָּבָר הָרָע הַזֶּה, locked דָּבָר H1697 + רַע H7451). Extant in 4QDeutᶠ (4Q33, 19:17–21)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "DEU-19-P4",
+      "is_poetry": false,
+      "analytical": "And your [sg.] eye shall not pity: life [soul] for life [soul], eye for eye, tooth for tooth, hand for hand, foot for foot.",
+      "literary": "Your eye shall not pity: it shall be life for life, eye for eye, tooth for tooth, hand for hand, foot for foot.",
+      "dynamic": "Show no pity: it must be life for life, eye for eye, tooth for tooth, hand for hand, foot for foot.",
+      "exegetical_note": "THREE OSHB OVERRIDES: All three tokens of עַיִן (#3 עֵינֶךָ, #6 עַיִן, #7 בְּעַיִן, H5869, ‘eye’) override erroneous automated gloss ‘spring; partridge-spring; dragon-spring.’ Closes ch. 19 with the fivefold lex talionis formula—נֶפֶשׁ בְּנֶפֶשׁ עַיִן בְּעַיִן שֵׁן בְּשֵׁן יָד בְּיָד רֶגֶל בְּרָגֶל (‘life for life, eye for eye, tooth for tooth, hand for hand, foot for foot,’ harmonized verbatim with Exod 21:23–24; parallel eye-for-eye and tooth-for-tooth formula in Lev 24:20). Grammatically, Deut 19:21 employs preposition בְּ (beth of price/equivalence) rather than תַּחַת (‘in place of,’ as in Exod 21:23–24; Lev 24:20), whereas Swete LXX translates all three passages uniformly with ἀντί (‘for/instead of,’ also adding ἐπ᾽ αὐτῷ ‘on him’ after ὁ ὀφθαλμός σου). LEGAL FUNCTION & NEW TESTAMENT ECHO: Standing at the conclusion of the false-witness statute (vv. 16–21), lex talionis operates strictly as a judicial principle of proportional equivalence administered by public courts—preventing vindictive over-retaliation and requiring commensurate penalties (including monetary restitution for non-fatal injuries in rabbinic jurisprudence), never licensing private street revenge. In the Sermon on the Mount (Matt 5:38), Jesus quotes the Septuagint phrasing ὀφθαλμὸν ἀντὶ ὀφθαλμοῦ καὶ ὀδόντα ἀντὶ ὀδόντος (‘eye for eye and tooth for tooth’) to summon his disciples beyond strict courtroom reciprocity to radical non-retaliatory mercy. Extant in 4QDeutᶠ (4Q33, closing its ch. 19 extent 19:17–21)."
+    }
+  ]
+}

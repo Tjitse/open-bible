@@ -1,0 +1,353 @@
+{
+  "book_code": "2KI",
+  "book_name": "2 Kings",
+  "chapter": 10,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2KI-10-P1",
+      "title": "The Purge of Ahab’s Seventy Sons and Household",
+      "start_verse": 1,
+      "end_verse": 17
+    },
+    {
+      "id": "2KI-10-P2",
+      "title": "Jehu Destroys the Worshipers and Temple of Baal",
+      "start_verse": 18,
+      "end_verse": 29
+    },
+    {
+      "id": "2KI-10-P3",
+      "title": "Yahweh’s Promise and the Reign of Jehu",
+      "start_verse": 30,
+      "end_verse": 36
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2KI-10-P1",
+      "is_poetry": false,
+      "analytical": "Now to Ahab [there were] seventy sons in Samaria; and Jehu wrote letters and sent [them to] Samaria, to [the] officials of Jezreel, the elders, and to the guardians of Ahab, saying,",
+      "literary": "Now Ahab had seventy sons in Samaria. Jehu wrote letters and dispatched them to Samaria—to the officials of Jezreel, the elders, and the guardians of Ahab’s sons—writing:",
+      "dynamic": "Now Ahab had seventy sons living in Samaria. So Jehu wrote letters and sent them to Samaria, addressed to the officials of Jezreel, the elders, and the guardians of Ahab’s children. He wrote:",
+      "exegetical_note": "WLC paragraph start (first of 4 in ch. 10: vv. 1, 15, 18, 30). Chapter 10 overview: 36 prose verses (0 poetic lines), 621 WLC tokens, 9× H3068 (vv. 10 [3×], 16, 17, 23, 30, 31, 32), 1× H430 (v. 31), 0× H136, and 1 Masoretic Ketiv/Qere pair (v. 27, classic euphemism). Strict Qumran DSS witness bounds: 6QpapKgs (6Q4) preserves fragmentary remains within 10:19–21 only (with 10:20 heavily lacunose; no Qumran manuscript survives for 10:1–18 or 10:22–36). Textual crux on שָׂרֵי יִזְרְעֶאל (‘the officials of Jezreel’, locked שַׂר H8269): although Jehu dispatches the letters (סְפָרִים; Swete LXX 4 Kingdoms 10:1 reads singular βιβλίον ‘a letter’) to Samaria, MT addresses Jezreel’s royal officials (who had presumably fled to or served at the capital, or reflecting scribal assimilation to Jezreel), whereas Swete LXX 4 Kingdoms 10:1 reads τοὺς ἄρχοντας Σαμαρείας (‘the rulers of Samaria’). Participle הָאֹמְנִים (אָמַן H539, ‘foster-fathers / guardians / tutors’, compare Num 11:12; Esth 2:7) designates the noble households raising Ahab’s seventy royal sons (MT reads literally ‘the guardians of Ahab’, with ‘sons’ implied)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2KI-10-P1",
+      "is_poetry": false,
+      "analytical": "“Now then, as soon as this letter comes to you—seeing [there are] with you [the] sons of your master, and with you [are] the chariots and the horses, and a fortified city, and the weaponry—",
+      "literary": "“Now, the moment this letter reaches you, since your master’s sons are with you—along with chariots and horses, a fortified city, and weapons—",
+      "dynamic": "“As soon as this letter reaches you, since your master’s sons are with you, along with chariots and horses, a fortified city, and weapons,",
+      "exegetical_note": "Opens Jehu’s calculating psychological challenge to Samaria’s leadership (vv. 2–3). Compound nominal clauses introduced by וְאִתְּכֶם (‘and with you’, twice) taunt the capital’s elites with every military advantage they hold: royal heirs, chariotry (collective הָרֶכֶב), cavalry, Samaria’s hilltop fortress (עִיר מִבְצָר ‘city of fortification’, Swete LXX 4 Kingdoms 10:2 plural πόλεις ὀχυραί ‘fortified cities’), and armor/weaponry (הַנָּשֶׁק H5402)—daring them to declare open civil war."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2KI-10-P1",
+      "is_poetry": false,
+      "analytical": "look-out [for] the best and the most-upright from [the] sons of your master, and set [him] upon [the] throne of his father, and fight for [the] house of your master.”",
+      "literary": "choose the best and most upright of your master’s sons, set him upon his father’s throne, and fight for your master’s house.”",
+      "dynamic": "choose the best and most capable of your master’s sons, place him on his father’s throne, and fight to defend your master’s dynasty.”",
+      "exegetical_note": "Closes Jehu’s letter (begun in v. 2). Strictly overrides automated gloss trap ‘use as food; eat’ on Niphal imperative וְהִלָּחֲמוּ (לָחַם H3898, ‘and fight!’), as well as ‘between’ on בֵּית (H1004, ‘house/dynasty’). Honors locked טוֹב (H2896, ‘best/good’) and כִּסֵּא (H3678, ‘throne’). By inviting the officials to enthrone a rival Omride prince, Jehu forces them either to commit to a hopeless war against the seasoned Ramoth-gilead army or to capitulate unconditionally. Matches Swete LXX 4 Kingdoms 10:3."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2KI-10-P1",
+      "is_poetry": false,
+      "analytical": "But they feared exceedingly [very greatly], and they said, “Behold, the two kings did not stand before him; how then shall we ourselves stand?”",
+      "literary": "Terror seized them utterly, and they said, “Look—two kings could not stand before him; how then can we stand?”",
+      "dynamic": "They were completely terrified and said, “Look, two kings could not stand against him—how could we possibly stand against him?”",
+      "exegetical_note": "Doubled adverbial intensifier מְאֹד מְאֹד (literally ‘greatly, greatly’, i.e., ‘exceedingly / utterly terrified’, Swete LXX 4 Kingdoms 10:4 single σφόδρα) reveals that Jehu’s bluff instantly broke Samaria’s nerve. Independent closing pronoun אֲנָחְנוּ (‘we ourselves’) underscores their helplessness compared to the two slain monarchs, Joram of Israel and Ahaziah of Judah (locked מֶלֶךְ H4428). Honors locked יָרֵא (H3372)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2KI-10-P1",
+      "is_poetry": false,
+      "analytical": "So [he] who [was] over the palace, and [he] who [was] over the city, and the elders, and the guardians sent to Jehu, saying, “Your servants [are] we, and all that you say to us we will do; we will not make-king any man; what [is] good in your eyes, do.”",
+      "literary": "So the steward of the palace and the governor of the city, together with the elders and the guardians, sent word to Jehu: “We are your servants; whatever you instruct us, we shall do. We will make no one king. Do whatever is good in your eyes.”",
+      "dynamic": "So the palace administrator, the city governor, the elders, and the guardians sent word back to Jehu: “We are your servants, and we will do whatever you tell us. We will not make anyone king; do whatever seems best to you.”",
+      "exegetical_note": "Two senior administrative titles head the capitulation: אֲשֶׁר־עַל־הַבַּיִת (‘the palace steward/administrator’, literally ‘who is over the house’, compare 1 Kgs 4:6; 18:3; Isa 22:15) and אֲשֶׁר עַל־הָעִיר (‘the city governor’, compare 1 Kgs 22:26)—note MT uses singular verb וַיִּשְׁלַח agreeing with the first subject, whereas Swete LXX 4 Kingdoms 10:5 pluralizes both subjects and verb (ἀπέστειλαν οἱ ἐπὶ τοῦ οἴκου καὶ οἱ ἐπὶ τῆς πόλεως). Overrides automated gloss traps on הַבַּיִת (H1004, ‘palace’) and בְּעֵינֶיךָ (עַיִן H5869, ‘in your eyes/sight’). Honors locked עֶבֶד (H5650), עָשָׂה (H6213, twice), מָלַךְ (H4427, Hiphil ‘make king’), and טוֹב (H2896). Swete LXX changes the final imperative עֲשֵׂה (‘do!’) to first-person plural ποιήσομεν (‘we will do’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2KI-10-P1",
+      "is_poetry": false,
+      "analytical": "Then he wrote to them a letter a second-time, saying, “If for me [are] you, and to my voice you [are] listening, take [the] heads of [the] men, [the] sons of your master, and come to me at this time tomorrow to-Jezreel.” Now [the] sons of the king—seventy men—[were] with [the] great-men of the city, who [were] bringing them up.",
+      "literary": "Then he wrote them a second letter: “If you belong to me and heed my voice, take the heads of your master’s sons and come to me in Jezreel at this hour tomorrow.” Now the king’s seventy sons were in the care of the city’s prominent men, who were raising them.",
+      "dynamic": "Then Jehu wrote them a second letter: “If you are truly on my side and ready to obey me, bring the heads of your master’s sons and come to me in Jezreel by this time tomorrow.” Now the king’s seventy sons were living with the leading men of the city, who were raising them.",
+      "exegetical_note": "Jehu springs his trap, turning Samaria’s own nobility into his executioners so they will be bound to him in shared bloodguilt. Construct chain רָאשֵׁי אַנְשֵׁי בְנֵי־אֲדֹנֵיכֶם (literally ‘the heads of the men, the sons of your master’, overriding gloss trap ‘Rôsh’ on רָאשֵׁי H7218) demands unmistakable proof of loyalty within twenty-four hours (כָּעֵת מָחָר ‘at this time tomorrow’). Notice the Hebrew paronomasia in the closing editorial note: גְּדֹלֵי הָעִיר מְגַדְּלִים אוֹתָם (‘the great men of the city who were making them grow / raising them’, adjective גָּדוֹל H1419 + Piel participle גָּדַל H1431). Honors locked שָׁמַע (H8085) and מֶלֶךְ (H4428). Swete LXX 4 Kingdoms 10:6 again renders ‘Jezreel’ as Ἰσραήλ (‘Israel’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2KI-10-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when the letter came to them, that they took [the] sons of the king and slaughtered seventy men, and they put their heads in the baskets and sent [them] to him to-Jezreel.",
+      "literary": "As soon as the letter reached them, they seized the king’s sons and slaughtered all seventy men, placed their heads in baskets, and sent them to him at Jezreel.",
+      "dynamic": "As soon as the letter arrived, those leaders seized the king’s seventy sons, slaughtered them, packed their heads into baskets, and sent them to Jehu in Jezreel.",
+      "exegetical_note": "Starkly clinical verb וַיִּשְׁחֲטוּ (שָׁחַט H7819, ‘slaughtered’, normally used of slitting the throats of sacrificial or butchered animals) conveys the cold-blooded horror of guardians butchering the seventy royal youths in their care. Plural noun בַּדּוּדִים (דּוּד H1731, ‘baskets’ or ‘pots/cauldrons’; Swete LXX 4 Kingdoms 10:7 ἐν καρτάλλοις ‘in woven baskets’, compare Jer 24:2) recalls ancient Near Eastern royal victory displays of severed heads. Honors locked מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2KI-10-P1",
+      "is_poetry": false,
+      "analytical": "And the messenger came and told him, saying, “They have brought [the] heads of [the] sons of the king.” And he said, “Put them [in] two heaps [at the] entrance of the gate until the morning.”",
+      "literary": "When the messenger came and told him, “They have brought the heads of the king’s sons,” he said, “Pile them in two heaps at the doorway of the gate until morning.”",
+      "dynamic": "When the messenger arrived and reported to Jehu, “They have brought the heads of the king’s sons,” he ordered, “Stack them in two piles at the entrance of the city gate until morning.”",
+      "exegetical_note": "Noun צִבֻּרִים (צִבּוּר H6652, ‘heaps / piles’, hapax legomenon in the Old Testament; Swete LXX 4 Kingdoms 10:8 βουνούς ‘mounds’) evokes Neo-Assyrian royal terror tactics (such as Shalmaneser III and Ashurnasirpal II stacking pyramids of enemy heads outside city gates). Positioning the two heaps at פֶּתַח הַשַּׁעַר (‘the entrance of the gate’, the civic and judicial plaza of Jezreel) sets the stage for Jehu’s theatrical morning speech in vv. 9–10. Note Swete LXX 4 Kingdoms 10:8 shifts the messenger’s report to first-person singular Ἤνεγκα (‘I have brought’). Honors locked מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2KI-10-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass in the morning that he went-out and stood, and he said to all the people, “Righteous [innocent] [are] you! Behold, I conspired against my master and killed him; but who struck-down all these?",
+      "literary": "Then in the morning, when he went out, he stood and said to all the people, “You are innocent. It was I who conspired against my master and killed him, but who struck down all these?",
+      "dynamic": "The next morning Jehu went out, stood before all the people, and declared, “You are innocent! I admit that I conspired against my master and killed him—but who killed all these?",
+      "exegetical_note": "Opens Jehu’s shrewd public address (vv. 9–10). Honors locked צַדִּיק (H6662, ‘righteous / innocent [of this slaughter]’). Standing beside the two grisly piles of royal heads, Jehu disarms the shocked crowd by confessing his own coup (קָשַׁרְתִּי ‘I conspired’, H7194) and then posing a loaded rhetorical question (‘but who struck down all these?’)—deflecting culpability onto Samaria’s elites while preparing to frame the entire bloodbath as Yahweh’s irresistible judgment (v. 10). Note Swete LXX 4 Kingdoms 10:9 renders אֲנִי with the classic kaige signature ἐγώ εἰμι."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2KI-10-P1",
+      "is_poetry": false,
+      "analytical": "Know then that there shall not fall [anything] from [the] word of YHWH to-the-earth which YHWH spoke concerning [the] house of Ahab; for YHWH has done that which he spoke by [the] hand of his servant Elijah.”",
+      "literary": "Know then that not a single word of Yahweh will fall to the ground—nothing that Yahweh spoke regarding the house of Ahab—for Yahweh has accomplished what he declared through his servant Elijah.”",
+      "dynamic": "Recognize then that not a single word of Yahweh will fall to the ground—nothing that Yahweh declared against the house of Ahab. Yahweh has carried out everything he spoke through his servant Elijah.”",
+      "exegetical_note": "Contains H3068 #1, #2, and #3 of 9 (3× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV—all three strictly preserved across all tiers!). Closes Jehu’s gate speech (begun in v. 9). Emphatic particle אֵפוֹא (H645, ‘then / indeed’, remarkably transliterated ἀφφώ in Swete LXX 4 Kingdoms 10:10!) drives home the classic Deuteronomistic theology of prophetic fulfillment: ‘not [a thing] of the word of Yahweh shall fall to the ground’ (לֹא יִפֹּל מִדְּבַר יְהוָה אַרְצָה, echoing Josh 21:45; 1 Sam 3:19; 1 Kgs 8:56). Strictly honors locked דָּבָר (H1697), אֶרֶץ (H776), עָשָׂה (H6213), and עֶבֶד (H5650), overriding automated gloss traps on בֵּית (‘house’, H1004) and אֵלִיָּהוּ (‘Elijah’, H452)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2KI-10-P1",
+      "is_poetry": false,
+      "analytical": "So Jehu struck-down all who remained to [the] house of Ahab in Jezreel, and all his great-men, and his close-friends, and his priests, until [there was] not left to him a survivor.",
+      "literary": "So Jehu struck down every survivor of Ahab’s house in Jezreel—all his nobles, his trusted confidants, and his priests—until not a single remnant was left to him.",
+      "dynamic": "Then Jehu executed everyone left of Ahab’s family in Jezreel, along with all his high officials, his close allies, and his priests, leaving him not a single survivor.",
+      "exegetical_note": "Jehu widens his purge beyond Ahab’s bloodline to erase the entire political and cultic support apparatus of the Omride court in Jezreel: גְּדֹלָיו (‘his great men / nobles’), Pual participle מְיֻדָּעָיו (יָדַע H3045, ‘his intimates / confidants / close friends’), and כֹהֲנָיו (locked כֹּהֵן H3548, ‘his royal priests’). Notice the sweeping annihilation formula עַד־בִּלְתִּי הִשְׁאִיר־לוֹ שָׂרִיד (‘until leaving him not a survivor’, echoing Josh 8:22; 10:33; 1 Kgs 15:29). Later Hosea 1:4 explicitly condemns ‘the bloodshed of Jezreel’ despite Jehu’s original mandate. Matches Swete LXX 4 Kingdoms 10:11."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2KI-10-P1",
+      "is_poetry": false,
+      "analytical": "Then he arose and came and went [toward] Samaria. [When] he [was at] Beth-eked of the Shepherds on the way,",
+      "literary": "Then he set out and went to Samaria. On the way, when he was at Beth-eked of the Shepherds,",
+      "dynamic": "Then Jehu set out on the road to Samaria. Along the way, at Beth-eked of the Shepherds,",
+      "exegetical_note": "Overrides automated gloss trap on וַיָּקָם (קוּם H6965, ‘arose / set out’). Place name בֵּית־עֵקֶד הָרֹעִים (‘Beth-eked of the Shepherds’, literally ‘Binding-house / Shearing-house of the Shepherds’, H1044; Swete LXX 4 Kingdoms 10:12 Βαιθάκαθ τῶν ποιμένων) lay on the highway south from Jezreel toward Samaria (modern Beit Qad, northeast of Jenin). Notice MT chains three motion verbs (וַיָּקָם וַיָּבֹא וַיֵּלֶךְ ‘arose, came, and went’; Swete compresses to two, ἀνέστη καὶ ἐπορεύθη)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2KI-10-P1",
+      "is_poetry": false,
+      "analytical": "Jehu found [the] brothers [kinsmen] of Ahaziah king of Judah, and he said, “Who [are] you?” And they said, “[The] brothers [kinsmen] of Ahaziah [are] we, and we have come-down for [the] well-being [to greet] [the] sons of the king and [the] sons of the queen-mother.”",
+      "literary": "Jehu met the kinsmen of Ahaziah king of Judah, and he said, “Who are you?” And they answered, “We are the kinsmen of Ahaziah, and we came down to visit the royal princes and the sons of the queen mother.”",
+      "dynamic": "Jehu ran into the relatives of King Ahaziah of Judah. “Who are you?” he demanded. “We are relatives of Ahaziah,” they replied. “We have come down to greet the king’s sons and the sons of the queen mother.”",
+      "exegetical_note": "Unaware that both Joram and Ahaziah—and Jezebel—are already dead, forty-two Judean princes (אֲחֵי אֲחַזְיָהוּ ‘brothers / kinsmen of Ahaziah’, compare 2 Chr 22:8 ‘sons of Ahaziah’s brothers’, since Ahaziah’s full brothers had been killed in an earlier Arab raid, 2 Chr 21:17; 22:1) walk straight into Jehu’s hands. Idiom וַנֵּרֶד לִשְׁלוֹם (‘we came down for the peace/well-being of’, locked שָׁלוֹם H7965) means coming to pay a cordial greeting visit. Title הַגְּבִירָה (H1377, ‘the great lady / queen mother’, Swete LXX 4 Kingdoms 10:13 τῆς δυναστευούσης ‘the ruling woman’) designates Jezebel in her formal court rank (compare 1 Kgs 15:13). Honors locked מֶלֶךְ (H4428, twice)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2KI-10-P1",
+      "is_poetry": false,
+      "analytical": "And he said, “Seize them alive!” So they seized them alive and slaughtered them at [the] cistern of Beth-eked—forty and two men; and he did not leave a single-man from them.",
+      "literary": "He ordered, “Seize them alive!” They seized them alive and slaughtered them at the cistern of Beth-eked—forty-two men—and he left not one of them.",
+      "dynamic": "“Take them alive!” Jehu ordered. So his men captured them alive and slaughtered all forty-two of them at the cistern of Beth-eked, leaving not a single survivor.",
+      "exegetical_note": "Strictly overrides automated gloss trap ‘kinsfolk’ on adjective חַיִּים (locked חַי H2416, ‘alive’, twice!). Jehu’s slaughter of forty-two Davidic kinsmen—solely because Judah’s royal house had intermarried with Ahab’s—far exceeds his prophetic commission against the Northern house of Ahab, casting an ominous moral shadow over his zeal. Noun בּוֹר (H953, ‘cistern / pit’) became their mass grave, echoing Ishmael’s cistern massacre in Jer 41:7–9; Swete LXX 4 Kingdoms 10:14 omits both ‘so they seized them alive’ and ‘cistern’."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2KI-10-P1",
+      "is_poetry": false,
+      "analytical": "And he went from there and found Jehonadab son of Rechab [coming] to meet him; and he greeted [blessed] him and said to him, “Is your heart right, just-as my heart [is] with your heart?” And Jehonadab said, “It is.” “And [if] it is, give your hand.” So he gave his hand, and he brought him up to himself into the chariot.",
+      "literary": "When he departed from there, he met Jehonadab son of Rechab coming toward him; he greeted him and asked, “Is your heart right with mine, as my heart is with yours?” Jehonadab answered, “It is.” “If it is,” said Jehu, “give me your hand.” So he gave him his hand, and Jehu drew him up into the chariot beside him.",
+      "dynamic": "After leaving there, Jehu met Jehonadab son of Rechab coming toward him. Jehu greeted him and asked, “Are you as loyal to me in heart as I am to you?” “I am,” Jehonadab replied. “Then give me your hand,” Jehu said. Jehonadab gave him his hand, and Jehu pulled him up into his chariot.",
+      "exegetical_note": "WLC paragraph start (second of 4 in ch. 10). Overrides automated gloss traps on proper names יְהוֹנָדָב (‘Jehonadab’, H3082) and רֵכָב (‘Rechab’, H7394). Jehonadab son of Rechab—revered two and a half centuries later in Jer 35 as founder of the fiercely traditional, anti-Baalist nomadic Rechabite clan (linked to the Kenites in 1 Chr 2:55)—lends religious legitimacy to Jehu’s anti-Baal campaign. Honors locked בָּרַךְ (H1288, Piel וַיְבָרְכֵהוּ ‘blessed/greeted him’). Note the compressed Hebrew dialogue יֵשׁ וָיֵשׁ תְּנָה אֶת־יָדֶךָ (‘It is.’ ‘And [if] it is, give your hand!’, where Swete LXX 4 Kingdoms 10:15 explicitly marks the speaker change: καὶ εἶπεν Εἰού Καὶ εἰ ἔστιν, δὸς τὴν χεῖρά σου; also Swete adds ‘with my heart’ in Jehu’s question)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2KI-10-P1",
+      "is_poetry": false,
+      "analytical": "And he said, “Come with me and see my zeal for YHWH.” So they had him ride in his chariot.",
+      "literary": "And he said, “Come with me, and see my zeal for Yahweh.” So they had him ride in his chariot.",
+      "dynamic": "“Come with me,” Jehu said, “and witness my zeal for Yahweh!” So they had Jehonadab ride along in Jehu’s chariot.",
+      "exegetical_note": "Contains H3068 #4 of 9 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Noun קִנְאָתִי (קִנְאָה H7068, ‘my zeal / jealous ardor’, Swete LXX 4 Kingdoms 10:16 ἐν τῷ ζηλῶσαί με τῷ κυρίῳ) consciously echoes Phinehas’s covenantal zeal (Num 25:11–13) and Elijah’s lonely cry at Horeb (1 Kgs 19:10, 14). Notice MT closes with a 3mp Hiphil verb וַיַּרְכִּבוּ (‘and they had him ride’, indefinite plural for Jehu’s attendants or Jehu and his charioteer), whereas Swete LXX smooths to singular ἐπεκάθισεν (‘and he seated him’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2KI-10-P1",
+      "is_poetry": false,
+      "analytical": "And when he came [to] Samaria, he struck-down all who remained to Ahab in Samaria until he destroyed him, according-to [the] word of YHWH which he spoke to Elijah.",
+      "literary": "When he reached Samaria, he struck down everyone left of Ahab’s line in Samaria until he had destroyed it entirely, in keeping with the word of Yahweh spoken to Elijah.",
+      "dynamic": "When Jehu arrived in Samaria, he killed every member of Ahab’s household still left there, wiping them out completely, just as Yahweh had declared to Elijah.",
+      "exegetical_note": "Contains H3068 #5 of 9 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Marks the final extinction of Ahab’s line in the capital (completing 1 Kgs 21:21–24), overriding automated gloss trap on אֵלִיָּהוּ (‘Elijah’, H452). Hiphil infinitive with 3ms suffix עַד־הִשְׁמִידוֹ (שָׁמַד H8045, ‘until his destroying / wiping him [i.e., Ahab’s house] out’; Swete LXX 4 Kingdoms 10:17 ἕως τοῦ ἀφανίσαι αὐτόν). Honors locked דָּבָר (H1697)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2KI-10-P2",
+      "is_poetry": false,
+      "analytical": "Then Jehu gathered all the people and said to them, “Ahab served Baal a little; Jehu will serve him much!",
+      "literary": "Then Jehu assembled all the people and said to them, “Ahab served Baal a little, but Jehu will serve him much.",
+      "dynamic": "Then Jehu gathered all the people together and announced to them, “Ahab served Baal only a little, but Jehu will serve him far more!",
+      "exegetical_note": "WLC paragraph start (third of 4 in ch. 10), opening Jehu’s ruthless sting operation against Israel’s Baal cult (vv. 18–29). Honors locked בַּעַל (H1168, ‘Baal’) and עָבַד (H5647, ‘serve’, twice), overriding automated gloss trap ‘kinsman’ on הָעָם (‘the people’). Grammatical note on יַעַבְדֶנּוּ: the energic suffix ־ֶנּוּ is unambiguously 3ms (‘will serve him [Baal]’, matching Swete LXX 4 Kingdoms 10:18 δουλεύσει αὐτῷ πολλά), not 1cp ‘us’. Note also that Swete LXX begins with καὶ ἐζήλωσεν (‘and Jehu was zealous for all the people’) rather than MT וַיִּקְבֹּץ (‘and he gathered’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2KI-10-P2",
+      "is_poetry": false,
+      "analytical": "And now, all [the] prophets of Baal, all his servants [worshipers], and all his priests—summon to me; let not a man be-missing, for a great sacrifice [is] mine for Baal; everyone who is-missing shall not live.” But Jehu acted with cunning, in-order-to destroy [the] servants [worshipers] of Baal.",
+      "literary": "So now summon before me all the prophets of Baal, all his worshipers, and all his priests; let no one stay absent, for I am holding a great sacrifice for Baal. Anyone absent shall not live.” Yet Jehu acted with craftiness, intending to destroy the worshipers of Baal.",
+      "dynamic": "Now summon to me all the prophets of Baal, all his worshipers, and all his priests. Make sure not a single person is missing, because I am going to offer a great sacrifice to Baal. Anyone who fails to come will not live!” But Jehu was using deception in order to wipe out the worshipers of Baal.",
+      "exegetical_note": "Extant in fragmentary form in 6QpapKgs (6Q4), the first of three verses in the 10:19–21 Qumran range (no variant reported against MT). Closes Jehu’s public proclamation (begun in v. 18) with a deadly ironical threat: Niphal יִפָּקֵד (פָּקַד H6485, ‘be missing / absent at muster’, twice; Swete LXX 4 Kingdoms 10:19 ἐπισκεπήτω) warns that anyone skipping the festival will die—ensuring that every devotee walks willingly into the trap. Rare hapax legomenon בְעָקְבָּה (עָקְבָּה H6122, ‘with cunning / insidious trickery’, cognate with עָקַב ‘grab the heel / deceive’, rendered ἐν πτερνισμῷ ‘with heel-tripping craftiness’ in Swete LXX) explicitly exposes Jehu’s ruse. Honors locked בַּעַל (H1168, three times), עָבַד (H5647, twice), כֹּהֵן (H3548), זֶבַח (H2077), and עָשָׂה (H6213)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2KI-10-P2",
+      "is_poetry": false,
+      "analytical": "And Jehu said, “Consecrate a solemn-assembly for Baal!” And they proclaimed [it].",
+      "literary": "Jehu declared, “Consecrate a solemn assembly for Baal!” So they proclaimed the summons.",
+      "dynamic": "Jehu ordered, “Proclaim a sacred assembly for Baal!” So they announced it.",
+      "exegetical_note": "Falls within the fragmentary span of 6QpapKgs (6Q4, 10:19–21), though 10:20 itself is heavily lacunose in the papyrus and preserves no independent variant reading. Honors locked קָדַשׁ (H6942, Piel imperative קַדְּשׁוּ ‘consecrate / sanctify’) and בַּעַל (H1168). Cultic noun עֲצָרָה (H6116, ‘solemn assembly / festive gathering’, used in Lev 23:36; Deut 16:8; Joel 1:14 for sacred Israelite convocations) sharpens Jehu’s sardonic mimicry of orthodox liturgical language. Note Swete LXX 4 Kingdoms 10:20 renders עֲצָרָה as ἱερείαν (‘sacred rite/priesthood’) and singular ἐκήρυξεν (‘he proclaimed’) for MT plural וַיִּקְרָאוּ (‘and they proclaimed’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2KI-10-P2",
+      "is_poetry": false,
+      "analytical": "And Jehu sent throughout all Israel, and all [the] servants [worshipers] of Baal came, so-that there was not left a man who did not come; and they went-into [the] house of Baal, and [the] house of Baal was-filled mouth to mouth [from end to end].",
+      "literary": "Jehu sent messengers across all Israel, and every worshiper of Baal arrived—not a single man remained away. They thronged into the house of Baal until it was packed from end to end.",
+      "dynamic": "Jehu sent word throughout all Israel, and every worshiper of Baal came—not a single one stayed away. They crowded into the temple of Baal until it was packed from wall to wall.",
+      "exegetical_note": "Extant in fragmentary form in 6QpapKgs (6Q4), the final surviving verse of 2 Kings in the Dead Sea Scrolls. Honors locked בַּעַל (H1168, three times) and עָבַד (H5647), overriding automated gloss trap ‘between’ on בֵּית (H1004, twice, ‘house/temple’). Vivid Hebrew idiom פֶּה לָפֶה (literally ‘mouth to mouth’, i.e., ‘from edge to edge / wall to wall’, compare 21:16; Ezra 9:11; Swete LXX 4 Kingdoms 10:21 στόμα εἰς στόμα) conveys the temple packed to capacity. Notably, Swete LXX contains a lengthy expansion repeating Jehu’s proclamation from v. 19 before describing the arrival of the worshipers, priests, and prophets."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2KI-10-P2",
+      "is_poetry": false,
+      "analytical": "And he said to [the one] who [was] over the wardrobe, “Bring-out vestments for all [the] servants [worshipers] of Baal.” So he brought-out for them the attire.",
+      "literary": "He told the keeper of the wardrobe, “Bring out robes for all the worshipers of Baal.” So he brought them out.",
+      "dynamic": "Then Jehu ordered the keeper of the temple wardrobe, “Bring out sacred robes for all the worshipers of Baal.” So he brought out robes for them.",
+      "exegetical_note": "Hapax legomenon הַמֶּלְתָּחָה (מֶלְתָּחָה H4458, ‘wardrobe / vestry / storage room for cultic garments’; Swete LXX 4 Kingdoms 10:22 transliterates τοῦ οἴκου μεσθαάλ and renders the final noun הַמַּלְבּוּשׁ ‘the attire’ as ὁ στολιστής ‘the keeper of the robes’). Issuing special cultic robes to every worshiper both satisfies ritual protocol and visibly marks every Baal devotee for the waiting guards. Honors locked עָבַד (H5647) and בַּעַל (H1168)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2KI-10-P2",
+      "is_poetry": false,
+      "analytical": "Then Jehu and Jehonadab son of Rechab went-into [the] house of Baal, and he said to [the] servants [worshipers] of Baal, “Search and see, lest there be here with you [any] from [the] servants of YHWH, but only [the] servants [worshipers] of Baal alone.”",
+      "literary": "Then Jehu entered the house of Baal with Jehonadab son of Rechab, and he called to the worshipers of Baal, “Search thoroughly and confirm that no servants of Yahweh are among you here—only worshipers of Baal alone.”",
+      "dynamic": "Then Jehu and Jehonadab son of Rechab went inside the temple of Baal. Jehu told the worshipers of Baal, “Look carefully and make sure that no servants of Yahweh are here with you—only worshipers of Baal!”",
+      "exegetical_note": "Contains H3068 #6 of 9 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Overrides automated gloss traps on בֵּית (‘house/temple’, H1004), יְהוֹנָדָב, and רֵכָב. Notice the striking lexical contrast between עַבְדֵי יְהוָה (‘servants of Yahweh’, locked עֶבֶד H5650) and עֹבְדֵי הַבַּעַל (‘worshipers/servants of Baal’, locked participle עָבַד H5647 + בַּעַל H1168, three times). Under the guise of maintaining cultic purity for Baal’s sacrifice, Jehu ensures that zero Yahwists are caught in the imminent massacre. Matches Swete LXX 4 Kingdoms 10:23."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "2KI-10-P2",
+      "is_poetry": false,
+      "analytical": "So they went-in to offer sacrifices and burnt-offerings. Now Jehu had stationed for himself outside eighty men, and he said, “[As for] the man who escapes from the men whom I [am] bringing into your hands—his life [shall be] in-place-of his life!”",
+      "literary": "Then they went in to offer sacrifices and burnt offerings. Now Jehu had stationed eighty men outside and warned them, “Whoever lets any of the men I place into your hands escape shall forfeit his own life for the life of the other.”",
+      "dynamic": "Then they went in to offer sacrifices and burnt offerings. Meanwhile, Jehu had stationed eighty armed men outside with this warning: “If any of the men I am placing in your hands escapes, whoever lets him go will pay with his own life!”",
+      "exegetical_note": "Honors locked עָשָׂה (H6213, ‘offer/make’), זֶבַח (H2077, ‘sacrifices’), עֹלָה (H5930, ‘burnt offerings’), and נֶפֶשׁ (H5315, ‘life’, twice). Note the opening verb: MT has plural וַיָּבֹאוּ (‘and they went in’, referring to the worshipers or Jehu and Jehonadab entering the inner altar area), whereas Swete LXX 4 Kingdoms 10:24 reads singular εἰσῆλθεν (‘he [Jehu] went in’, aligning with singular כְּכַלֹּתוֹ ‘when he finished’ in v. 25!). The closing warning uses terse Hebrew casus pendens syntax (הָאִישׁ אֲשֶׁר־יִמָּלֵט ... נַפְשׁוֹ תַּחַת נַפְשׁוֹ, literally ‘the man who escapes ... his [the negligent guard’s] life in place of his [the escapee’s] life’, compare 1 Kgs 20:39, 42)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "2KI-10-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, as soon as he finished offering the burnt-offering, that Jehu said to the runners [guards] and to the royal-officers, “Go-in, strike them down! Let not a man come-out!” So they struck them down by [the] edge of [the] sword; and the runners [guards] and the royal-officers cast [them] out, and they went as-far-as [the] inner-sanctum of [the] house of Baal.",
+      "literary": "The moment he finished offering the burnt offering, Jehu told the guards and the royal officers, “Go in and cut them down—let not a man emerge!” So they struck them down with the edge of the sword; the guards and officers threw the bodies outside and pressed into the inner sanctum of the house of Baal.",
+      "dynamic": "As soon as Jehu finished offering the burnt offering, he ordered the royal guards and officers, “Go in and kill them all—do not let a single one escape!” So the guards and officers cut them down with the sword, threw their bodies out, and pushed all the way into the inner shrine of Baal’s temple.",
+      "exegetical_note": "Strictly overrides the severe automated gloss trap ‘sistrum’ (musical rattle) twice on הַשָּׁלִשִׁים (שָׁלִישׁ H7991, ‘royal officers / adjutants / chariot-captains’, Swete LXX 4 Kingdoms 10:25 τοῖς τριστάταις; compare 9:25), paired with הָרָצִים (‘the runners / royal bodyguards’, Swete τοῖς παρατρέχουσιν). Also honors locked עֹלָה (H5930), עָשָׂה (H6213), and בַּעַל (H1168), overriding ‘between’ on בֵּית (H1004). Architectural phrase עִיר בֵּית־הַבָּעַל (literally ‘the city/citadel of the house of Baal’, Swete πόλεως οἴκου τοῦ Βάαλ) designates the walled inner sanctum or shrine chamber inside the temple complex."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "2KI-10-P2",
+      "is_poetry": false,
+      "analytical": "And they brought-out [the] pillars [standing-stones] of [the] house of Baal and burned it [them].",
+      "literary": "And they brought out the sacred pillars of the house of Baal and burned them.",
+      "dynamic": "They hauled out the sacred pillars from the temple of Baal and burned them.",
+      "exegetical_note": "Honors locked מַצֵּבָה (H4676, ‘sacred pillar / standing stone’) and בַּעַל (H1168), overriding automated gloss trap ‘between’ on בֵּית (H1004). Because מַצְּבוֹת here is plural yet the attached pronominal suffix in וַיִּשְׂרְפוּהָ (‘and they burned it’) is feminine singular—and because they are burned rather than smashed as in v. 27—commentators note these were likely wooden cult pillars (or a collective/Asherah-type wooden emblem alongside the stone pillar of v. 27). Swete LXX 4 Kingdoms 10:26 reads τὴν στολὴν τοῦ Βάαλ (‘the vestment/pillar-covering of Baal’), probably misreading the consonants of מצבות."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "2KI-10-P2",
+      "is_poetry": false,
+      "analytical": "And they tore-down [the] pillar [standing-stone] of Baal, and they tore-down [the] house of Baal and made it into a latrine [lit. places-of-going-out] until this day.",
+      "literary": "They tore down the sacred pillar of Baal, tore down the house of Baal, and turned it into a latrine, as it remains today.",
+      "dynamic": "They smashed down the sacred pillar of Baal, tore down Baal’s temple, and turned the site into a public latrine, which it remains to this day.",
+      "exegetical_note": "Famous euphemistic Masoretic Ketiv/Qere: Ketiv writes the coarse anatomical noun למחראות (‘cesspool / dung-pits’, from root חרא ‘excrement’), whereas Qere substitutes the dignified liturgical euphemism לְמוֹצָאוֹת (‘latrine / outhouses’, literally ‘places of going out’, מוֹצָאָה H4163; Swete LXX 4 Kingdoms 10:27 pluralizes τὰς στήλας, condenses the demolition of the house into singular καὶ ἐπάταξεν αὐτὸν, and renders εἰς λυτρῶνας ‘into wash-houses/latrines’); primary tiers follow Qere. Honors locked מַצֵּבָה (H4676, ‘sacred pillar’) and בַּעַל (H1168, twice), overriding ‘between’ on בֵּית (H1004). Converting a rival deity’s temple into a public latrine represents ultimate ritual desecration in the ancient Near East (compare Ezra 6:11; Dan 2:5)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "2KI-10-P2",
+      "is_poetry": false,
+      "analytical": "Thus Jehu eradicated Baal from Israel.",
+      "literary": "Thus Jehu wiped out Baal from Israel.",
+      "dynamic": "In this way Jehu completely eradicated Baal worship from Israel.",
+      "exegetical_note": "Terse five-word summary verdict using Hiphil וַיַּשְׁמֵד (שָׁמַד H8045, ‘eradicated / wiped out’; Swete LXX 4 Kingdoms 10:28 ἠφάνισεν) and locked בַּעַל (H1168): Jehu permanently broke the Tyrian state-sponsored Baal cult established in Samaria by Ahab and Jezebel (1 Kgs 16:31–32)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "2KI-10-P2",
+      "is_poetry": false,
+      "analytical": "Only [from the] sins of Jeroboam son of Nebat, which he caused Israel to-sin, Jehu did not turn-aside from after them—[namely] the calves of the gold which [were in] Bethel and which [were] in Dan.",
+      "literary": "Yet Jehu did not turn aside from the sins of Jeroboam son of Nebat, by which he caused Israel to sin—the golden calves at Bethel and Dan.",
+      "dynamic": "Yet Jehu did not turn away from the sins that Jeroboam son of Nebat had led Israel to commit—the worship of the golden calves at Bethel and Dan.",
+      "exegetical_note": "Restrictive adverb רַק (‘Only / However’, rendered by the signature kaige marker πλὴν in Swete LXX 4 Kingdoms 10:29) introduces the Deuteronomistic historian’s decisive qualification of Jehu’s reform: while eradicating foreign Phoenician Baalism, Jehu left intact the two state shrines of the Northern Kingdom—the golden calves (עֶגְלֵי הַזָּהָב) erected at Bethel and Dan by Jeroboam I (1 Kgs 12:28–30), which served politically to keep northern pilgrims from worshiping in Jerusalem. Strictly overrides automated gloss trap ‘judge’ on proper place name בְּדָן (‘in Dan’, H1835)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "2KI-10-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Jehu, “Because you have done-well in doing the right in my eyes, [and] according-to all that [was] in my heart you have done to [the] house of Ahab, sons of [the] fourth [generation] shall sit for you upon [the] throne of Israel.”",
+      "literary": "Yahweh said to Jehu, “Because you have done well in accomplishing what is right in my eyes, executing against Ahab’s house everything that was in my heart, four generations of your sons shall sit upon the throne of Israel.”",
+      "dynamic": "Yahweh said to Jehu, “Because you have done well in carrying out what is right in my sight, and have done to the house of Ahab everything I intended, your descendants will sit on the throne of Israel to the fourth generation.”",
+      "exegetical_note": "WLC paragraph start (fourth of 4 in ch. 10). Contains H3068 #7 of 9 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Overrides automated gloss traps on בְּעֵינַי (עַיִן H5869, ‘in my eyes/sight’) and בֵּית (‘house’, H1004). Honors locked עָשָׂה (H6213, twice) and כִּסֵּא (H3678, ‘throne’). Yahweh rewards Jehu’s obedience to his core anti-Omride mandate with a four-generation dynasty (בְּנֵי רְבִעִים ‘sons of the fourth generation’—the longest-lived dynasty in the Northern Kingdom, lasting nearly a century through Jehoahaz, Jehoash, Jeroboam II, and Zechariah, explicitly noted as fulfilled in 15:12). Matches Swete LXX 4 Kingdoms 10:30."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "2KI-10-P3",
+      "is_poetry": false,
+      "analytical": "But Jehu did not keep [take-care] to walk in [the] instruction [law / Torah] of YHWH, God of Israel, with all his heart; he did not turn-aside from upon [the] sins of Jeroboam, which he caused Israel to-sin.",
+      "literary": "Yet Jehu took no care to follow the law of Yahweh, the God of Israel, with all his heart; he did not turn away from the sins into which Jeroboam had led Israel.",
+      "dynamic": "Yet Jehu was not careful to follow the law of Yahweh, the God of Israel, with all his heart. He did not turn away from the sins that Jeroboam had led Israel to commit.",
+      "exegetical_note": "Contains H3068 #8 of 9 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV) and the chapter’s sole H430 (אֱלֹהֵי־יִשְׂרָאֵל ‘God of Israel’). Strictly honors locked שָׁמַר (H8104), תּוֹרָה (H8451, ‘instruction / law’), and חַטָּאת (H2403, ‘sins’). Echoing Deuteronomy’s whole-hearted covenant devotion formula (בְּכָל־לְבָבוֹ ‘with all his heart’, Deut 6:5; 10:12), the narrator diagnoses Jehu’s fatal compromise: zealous destruction of rival dynasties and foreign gods without wholehearted fidelity to Yahweh’s Torah. Note Swete LXX 4 Kingdoms 10:31 renders מֵעַל with the signature kaige preposition ἐπάνωθεν."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "2KI-10-P3",
+      "is_poetry": false,
+      "analytical": "In those days YHWH began to cut-off [parts] in Israel; and Hazael struck them throughout all [the] territory of Israel,",
+      "literary": "In those days Yahweh began to pare down the territory of Israel; Hazael struck them across all the borders of Israel—",
+      "dynamic": "In those days Yahweh began to reduce the size of Israel. King Hazael of Aram defeated the Israelites throughout their frontier lands,",
+      "exegetical_note": "Contains H3068 #9 of 9 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Strictly overrides the severe automated gloss trap ‘pollute; defile; profane’ on Hiphil הֵחֵל (locked homograph חָלַל IV H2490, ‘began’, Swete LXX 4 Kingdoms 10:32 ἤρξατο!). Piel infinitive לְקַצּוֹת (קָצָה H7096, ‘to trim off / cut off / whittle down’, Swete συνκόπτειν) vividly portrays Aram’s Hazael slicing away Israel’s eastern provinces—fulfilled on the heels of Jehu’s bloody purge, which had also shattered Israel’s Phoenician and Judean alliances and left Jehu paying tribute to Shalmaneser III of Assyria (famously depicted on the Black Obelisk, 841 BCE)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "2KI-10-P3",
+      "is_poetry": false,
+      "analytical": "from the Jordan toward [the] rising of the sun [eastward]: all [the] land of Gilead—the Gadites, and the Reubenites, and the Manassites—from Aroer, which [is] by [the] Wadi Arnon, even Gilead and Bashan.",
+      "literary": "eastward from the Jordan: all the land of Gilead—the Gadites, Reubenites, and Manassites—from Aroer beside the Wadi Arnon, through both Gilead and Bashan.",
+      "dynamic": "east of the Jordan River—all the land of Gilead belonging to the tribes of Gad, Reuben, and Manasseh, from Aroer by the Arnon Gorge across both Gilead and Bashan.",
+      "exegetical_note": "Maps the massive loss of Israel’s entire Transjordanian inheritance (settled under Moses in Num 32; Deut 3:12–17), stretching from the southern border at Aroer on the Wadi Arnon (נַחַל אַרְנֹן, modern Wadi Mujib in Moab) northward across Gilead up to Bashan (overriding automated gloss trap ‘smooth’ on הַבָּשָׁן H1316). Honors locked אֶרֶץ (H776). Matches Swete LXX 4 Kingdoms 10:33 (which expands ‘by the Wadi Arnon’ to ‘on the lip/bank of the torrent Arnon’)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "2KI-10-P3",
+      "is_poetry": false,
+      "analytical": "Now [the] rest of [the] acts of Jehu, and all that he did, and all his might, [are] they not written upon [the] scroll of [the] chronicles of the days of [the] kings of Israel?",
+      "literary": "The remaining acts of Jehu, all that he did, and all his might—are they not recorded in the Scroll of the Annals of the Kings of Israel?",
+      "dynamic": "As for the rest of the events of Jehu’s reign, everything he did and all his achievements, are they not written in the Book of the Annals of the Kings of Israel?",
+      "exegetical_note": "Standard Deuteronomistic regnal closing citation formula, honoring locked דָּבָר (H1697, twice, ‘acts / chronicles’), עָשָׂה (H6213), and מֶלֶךְ (H4428). Notably, Swete LXX 4 Kingdoms 10:34 inserts an extra phrase after ‘all his might’: καὶ τὰς συνάψεις ἃς συνῆψεν (‘and the conspiracies/leagues which he formed’)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "2KI-10-P3",
+      "is_poetry": false,
+      "analytical": "So Jehu lay-down with his fathers, and they buried him in Samaria; and Jehoahaz his son became-king in his place.",
+      "literary": "So Jehu lay down with his fathers, and they buried him in Samaria; then his son Jehoahaz took the throne in his place.",
+      "dynamic": "So Jehu rested with his ancestors and was buried in Samaria. Then his son Jehoahaz became king in his place.",
+      "exegetical_note": "Overrides automated gloss trap ‘hath grasped’ on proper name יְהוֹאָחָז (‘Jehoahaz’, H3059) and honors locked מָלַךְ (H4427). Idiom וַיִּשְׁכַּב ... עִם־אֲבֹתָיו (‘lay down / slept with his fathers’) marks a peaceful royal death and burial in the northern capital Samaria, inaugurating the promised four-generation Jehuide succession (v. 30). Matches Swete LXX 4 Kingdoms 10:35."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "2KI-10-P3",
+      "is_poetry": false,
+      "analytical": "And the days that Jehu reigned over Israel [were] twenty and eight years in Samaria.",
+      "literary": "The span of Jehu’s reign over Israel in Samaria was twenty-eight years.",
+      "dynamic": "Jehu reigned over Israel in Samaria for twenty-eight years.",
+      "exegetical_note": "Honors locked מָלַךְ (H4427, ‘reigned’). Jehu’s 28-year reign (c. 841–814 BCE) is uniquely placed at the end of his narrative rather than in an introductory regnal formula because his accession unfolded through the dramatic coup narrative of chs. 9–10. Matches Swete LXX 4 Kingdoms 10:36."
+    }
+  ]
+}

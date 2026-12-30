@@ -1,0 +1,332 @@
+{
+  "book_code": "2CH",
+  "book_name": "2 Chronicles",
+  "chapter": 34,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2CH-34-P1",
+      "title": "Josiah’s Reign and Early Religious Reforms",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "2CH-34-P2",
+      "title": "Repair of the Temple and Discovery of the Book of the Law",
+      "start_verse": 8,
+      "end_verse": 21
+    },
+    {
+      "id": "2CH-34-P3",
+      "title": "The Oracle of Huldah the Prophetess",
+      "start_verse": 22,
+      "end_verse": 28
+    },
+    {
+      "id": "2CH-34-P4",
+      "title": "Josiah’s Covenant Renewal and Comprehensive Purge",
+      "start_verse": 29,
+      "end_verse": 33
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2CH-34-P1",
+      "is_poetry": false,
+      "analytical": "[A] son of eight years [was] Josiah at his becoming-king, and thirty and one year[s] he reigned in Jerusalem.",
+      "literary": "Josiah was eight years old when he began to reign, and he reigned thirty-one years in Jerusalem.",
+      "dynamic": "Josiah was eight years old when he became king, and he reigned in Jerusalem for thirty-one years.",
+      "exegetical_note": "Masoretic paragraph start (1st of 7 in ch. 34: vv. 1, 8, 22, 23, 24, 27, 29). Chapter 34 overview: 33 prose verses (613 Hebrew words), 22 occurrences of the Tetragrammaton (H3068: vv. 2, 8, 10 [2×], 14 [2×], 15, 17, 21 [3×], 23, 24, 26 [2×], 27, 30 [2×], 31 [2×], 33 [2×]), 11 occurrences of Elohim (H430: vv. 3, 8, 9, 23, 25, 26, 27, 32 [2×], 33 [2×]), zero occurrences of H3069, H3050, or H136, 5 Masoretic Ketiv/Qere verses (vv. 5, 6, 9, 22, 25), and full 33/33 alignment in Swete’s Septuagint (2 Paralipomena 34, Codex Vaticanus). Parallels 2 Kgs 22:1, omitting the queen mother Jedidah’s name, consistent with the Chronicler’s omission of mother notices for the final Judean kings from Hezekiah’s successors onward. Josiah (יֹאשִׁיָּהוּ H2977, ‘Yahweh supports/heals’) reigned c. 640–609 BCE during the rapid unraveling of Neo-Assyrian power."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2CH-34-P1",
+      "is_poetry": false,
+      "analytical": "And he did the right [thing] in [the] eyes of YHWH, and walked in [the] ways of David his father, and did not turn-aside [to the] right or [to the] left.",
+      "literary": "And he did what was right in the eyes of Yahweh, and walked in the ways of David his father, and did not turn aside to the right or to the left.",
+      "dynamic": "He did what was right in the sight of Yahweh and followed the ways of his ancestor David, without turning aside to the right or to the left.",
+      "exegetical_note": "Contains H3068 #1 of 22 (יְהוָה). Parallels 2 Kgs 22:2, using plural בְּדַרְכֵי (‘in the ways of,’ H1870) rather than singular ‘all the way.’ The idiom בְּעֵינֵי (‘in the eyes/sight of,’ H5869, Swete ἐναντίον) pairs with the Deuteronomic royal-law ideal וְלֹא־סָר יָמִין וּשְׂמֹאול (‘did not turn aside right or left,’ H5493 + H3225 + H8040; compare Deut 5:32; 17:11, 20; Josh 1:7), elevating Josiah as the consummate Davidic reformer."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2CH-34-P1",
+      "is_poetry": false,
+      "analytical": "And in [the] eighth year of his reigning, while he [was] still a youth, he began to seek the God of David his father; and in [the] twelfth year he began to purify Judah and Jerusalem from the high-places and the Asherah-poles and the carved-images and the cast-metal-images.",
+      "literary": "In the eighth year of his reign, while he was still a youth, he began to seek the God of his father David; and in the twelfth year he began to purge Judah and Jerusalem of the high places, the Asherah poles, the carved images, and the cast metal images.",
+      "dynamic": "In the eighth year of his reign, while he was still a young man, he began to seek the God of his ancestor David. Then in his twelfth year he began to purge Judah and Jerusalem of the high places, the Asherah poles, the carved idols, and the cast metal images.",
+      "exegetical_note": "Contains H430 #1 of 11 (לֵאלֹהֵי ‘the God of David’). Unique to Chronicles (vv. 3–7 expand the chronology before 2 Kgs 22:3), structuring Josiah’s reforms in three progressive stages: year 8 (c. 632 BCE, age 16, ‘still a youth’ נַעַר H5288), year 12 (c. 628 BCE, age 20, coinciding with Assyria’s decline after Ashurbanipal), and year 18 (v. 8, c. 622 BCE, age 26). Both occurrences of Hiphil הֵחֵל come from חָלַל III (‘began,’ H2490, Swete ἤρξατο—not the homograph ‘profane/defile’). Anchor Chronicler leitmotif דָּרַשׁ (H1875, ‘seek [God]’) takes preposition לְ here (Swete supplies Κύριον before τὸν θεὸν). Piel לְטַהֵר (טָהֵר H2891, ‘to purify/purge’) targets four illicit cultic categories: high places (בָּמוֹת H1116), Asherah poles (אֲשֵׁרִים H842), carved images (פְּסִלִים H6456, omitted by Swete), and cast metal images (מַסֵּכוֹת H4541, Swete χωνευτῶν—not homographic ‘covering’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2CH-34-P1",
+      "is_poetry": false,
+      "analytical": "And they tore-down before him the altars of the Baals, and the incense-altars which [were] above upon them he hewed-down; and the Asherah-poles and the carved-images and the cast-metal-images he shattered and crushed-to-powder, and scattered [it] upon [the] face of the graves of those sacrificing to them.",
+      "literary": "They tore down the altars of the Baals in his presence, and he cut down the incense altars set high above them. He shattered the Asherah poles, the carved images, and the cast metal images, ground them fine, and scattered their dust over the graves of those who had sacrificed to them.",
+      "dynamic": "Under his supervision they tore down the altars of the Baals, and he chopped down the incense altars that stood above them. He smashed the Asherah poles, the carved idols, and the cast metal images, ground them into powder, and scattered the dust over the graves of the people who had sacrificed to them.",
+      "exegetical_note": "Opens with plural Piel וַיְנַתְּצוּ (‘they tore down,’ H5422; Swete assimilates to singular κατέσπασεν) לְפָנָיו (‘before him / in his presence’), underscoring Josiah’s personal oversight before shifting to singular royal verbs (גִּדֵּעַ H1438, שִׁבַּר H7665, Hiphil הֵדַק H1854, וַיִּזְרֹק H2236). Plural הַחַמָּנִים (חַמָּן H2553) designates stone ‘incense altars’ placed atop larger altars (confirmed by Palmyrene and Nabataean epigraphy; older lexical tradition glossed ‘sun-pillars,’ while Swete renders τὰ ὑψηλὰ ‘the high things’; compare 14:4 [EV 14:5]; 34:7). The appositional syntax הַקְּבָרִים הַזֹּבְחִים לָהֶם (lit. ‘the graves, the ones sacrificing to them’) conveys ‘the graves of those who sacrificed to them,’ ritually defiling the pulverized idols through contact with the dead (Num 19:16; compare 2 Kgs 23:6)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2CH-34-P1",
+      "is_poetry": false,
+      "analytical": "And [the] bones of priests he burned upon their altars, and he purified Judah and Jerusalem.",
+      "literary": "He also burned the bones of the priests on their altars, and so he purged Judah and Jerusalem.",
+      "dynamic": "He even burned the bones of the pagan priests on their own altars, cleansing Judah and Jerusalem.",
+      "exegetical_note": "Masoretic Ketiv/Qere pair: Ketiv מזבחותים (anomalous plural suffix form) vs Qere מִזְבְּחוֹתָם (‘their altars,’ standard 3mp suffix on מִזְבֵּחַ H4196); the main text follows the Qere (Swete renders ἐπὶ τὰ θυσιαστήρια without a possessive pronoun). Burning the bones of idolatrous priests upon their own altars fulfills the ancient prophecy against Jeroboam’s Bethel shrine (1 Kgs 13:2; compare 2 Kgs 23:16, 20) and permanently renders those sites cultically impure."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2CH-34-P1",
+      "is_poetry": false,
+      "analytical": "And in [the] cities of Manasseh and Ephraim and Simeon, and as-far-as Naphtali, in their ruins round-about,",
+      "literary": "And in the cities of Manasseh, Ephraim, and Simeon, as far as Naphtali, in their ruins all around,",
+      "dynamic": "He did the same in the towns of Manasseh, Ephraim, and Simeon, and as far north as Naphtali, throughout their ruined districts all around:",
+      "exegetical_note": "Substantive Masoretic Ketiv/Qere pair: full Leningrad Codex Ketiv reads two words בהר בתיהם (vocalized as בְּהַר בָּתֵּיהֶם, ‘in the hills of their houses’ or reflecting scribal misdivision), whereas Qere reads a single word בְּחַרְבֹתֵיהֶם (‘in their ruins,’ from חָרְבָּה H2723, or according to the patah vocalization under chet from חֶרֶב H2719, ‘with their axes/picks’; compare Ezek 26:9); the main text follows the Qere (‘in their ruins’), harmonizing with the post-Assyrian devastation of northern Israel and Swete’s spatial rendering καὶ τοῖς τόποις αὐτῶν κύκλῳ (‘and in their places all around,’ transposing Ephraim before Manasseh). Syntactically v. 6 is a verbless locative clause linked directly to the demolition verbs of v. 7. The inclusion of southern Simeon alongside Manasseh, Ephraim, and far-northern Naphtali sketches an idealized all-Israel scope embracing every tribal territory."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2CH-34-P1",
+      "is_poetry": false,
+      "analytical": "he tore-down the altars and the Asherah-poles, and the carved-images he beat-in-pieces to crush-fine, and all the incense-altars he hewed-down in all [the] land of Israel; then he returned to Jerusalem.",
+      "literary": "he tore down the altars and the Asherah poles, beat the carved images into powder, and cut down all the incense altars throughout all the land of Israel. Then he returned to Jerusalem.",
+      "dynamic": "he tore down the altars and Asherah poles, smashed the carved idols to dust, and chopped down every incense altar across the entire land of Israel. Then he returned to Jerusalem.",
+      "exegetical_note": "Completes the sentence initiated in v. 6 (closing the first Masoretic paragraph section). Piel כִּתַּת (כָּתַת H3807, ‘beat/hammered in pieces’) + Hiphil infinitive construct לְהֵדַק (דָּקַק H1854, ‘to crush fine/into powder’; Swete κατέκοψεν λεπτά) intensifies the destruction of the carved idols, followed by cutting down all the incense altars (הַחַמָּנִים H2553; Swete again τὰ ὑψηλὰ). Josiah’s purge across ‘all the land of Israel’ (בְּכָל־אֶרֶץ יִשְׂרָאֵל) marks a historic assertion of Davidic religious sovereignty over the former northern kingdom as Assyrian authority collapsed."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2CH-34-P2",
+      "is_poetry": false,
+      "analytical": "Now in [the] eighteenth year of his reigning, to purify [when he had purified] the land and the house, he sent Shaphan son of Azaliah, and Maaseiah commander of the city, and Joah son of Joahaz the recorder, to repair the house of YHWH his God.",
+      "literary": "Now in the eighteenth year of his reign, after purging the land and the house, he sent Shaphan the son of Azaliah, Maaseiah the governor of the city, and Joah the son of Joahaz, the recorder, to repair the house of Yahweh his God.",
+      "dynamic": "In the eighteenth year of his reign, after purifying the land and the temple, Josiah sent Shaphan son of Azaliah, Maaseiah the governor of the city, and Joah son of Joahaz, the royal recorder, to repair the temple of Yahweh his God.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 7 in ch. 34). Contains H3068 #2 of 22 (יְהוָה) and H430 #2 of 11 (אֱלֹהָיו ‘his God’). Parallels 2 Kgs 22:3 (c. 622 BCE), expanding Josiah’s delegation from Shaphan alone to a three-man civic commission: Shaphan son of Azaliah (אֲצַלְיָהוּ H683; Swete Σελιὰ), Maaseiah ‘governor/commander of the city’ (שַׂר־הָעִיר H8269 + H5892, compare 18:25), and Joah son of Joahaz the royal ‘recorder’ (הַמַּזְכִּיר, Hiphil participle of זָכַר H2142, a high court official responsible for royal records and affairs; Swete ὑπομνηματογράφον). Infinitive לְטַהֵר הָאָרֶץ וְהַבָּיִת expresses either consummated circumstance (‘after purging’) or ongoing purpose (‘in order to purify’). Piel לְחַזֵּק (חָזַק H2388, ‘to strengthen/repair’) aligns with the temple restoration idiom throughout Kings and Chronicles. Note Swete’s Codex Vaticanus omits the verb ‘sent,’ supplied in Swete’s text as [ἀπέστειλεν]."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2CH-34-P2",
+      "is_poetry": false,
+      "analytical": "And they came to Hilkiah the high priest and delivered the silver that had been brought [to the] house of God, which the Levites, keepers of the threshold, had gathered from [the] hand of Manasseh and Ephraim and from all [the] remnant of Israel, and from all Judah and Benjamin; and they returned [to] Jerusalem.",
+      "literary": "They came to Hilkiah the high priest and delivered the silver that had been brought into the house of God, which the Levites, the keepers of the threshold, had collected from Manasseh and Ephraim, from all the remnant of Israel, and from all Judah and Benjamin; and they returned to Jerusalem.",
+      "dynamic": "They went to Hilkiah the high priest and handed over the silver that had been brought to the house of God. The Levites who guarded the doors had collected this money from Manasseh and Ephraim, from all the rest of Israel, and from all Judah and Benjamin, before returning to Jerusalem with it.",
+      "exegetical_note": "Contains H430 #3 of 11 (בֵית־אֱלֹהִים ‘house of God’). Substantive Masoretic Ketiv/Qere pair: Ketiv reads Qal active participle construct וישבי (‘and the inhabitants of [Jerusalem],’ from יָשַׁב H3427), which is directly supported by Swete’s Septuagint καὶ οἰκούντων ἐν Ἰερουσαλήμ (‘and of those dwelling in Jerusalem,’ completing the list of contributors; Swete also inserts καὶ τῶν ἀρχόντων ‘and of the rulers’ after Ephraim); Qere reads Qal wayyiqtol 3mp וַיָּשֻׁבוּ (‘and they returned [to Jerusalem],’ from שׁוּב H7725, referring to the Levitical collectors returning from their nationwide circuit with the funds). The main text follows the Masoretic Qere. Unlike 2 Kgs 22:4, Chronicles explicitly identifies ‘the keepers of the threshold’ (שֹׁמְרֵי הַסַּף H8104 + H5592; Swete φυλάσσοντες τὴν πύλην) as Levites and highlights donations gathered from ‘all the remnant of Israel’ (כֹּל שְׁאֵרִית יִשְׂרָאֵל H7611)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2CH-34-P2",
+      "is_poetry": false,
+      "analytical": "And they gave [it] into [the] hand of [the] doer[s] of the work who were appointed in [the] house of YHWH; and the doers of the work who were working in [the] house of YHWH gave it to mend and to repair the house.",
+      "literary": "They delivered it into the hand of the workmen who had oversight of the house of Yahweh, and the workmen who were laboring in the house of Yahweh disbursed it to mend and repair the house.",
+      "dynamic": "They turned the silver over to the supervisors in charge of the work at the temple of Yahweh, and those carrying out the work in the temple of Yahweh spent it to restore and repair the building.",
+      "exegetical_note": "Contains H3068 #3 and #4 of 22 (יְהוָה). Collective singular construct עֹשֵׂה הַמְּלָאכָה (‘the doers of the work,’ paired with plural Hophal participle הַמֻּפְקָדִים ‘those appointed/overseers,’ פָּקַד H6485) denotes the project supervisors. In the second clause MT omits the preposition לְ found in 2 Kgs 22:5, making plural עוֹשֵׂי הַמְּלָאכָה the grammatical subject who spent the money (וַיִּתְּנוּ אֹתוֹ, ‘gave/disbursed it’—itemized in v. 11; Swete harmonizes toward Kings with dative ποιοῦσι τὰ ἔργα). Infinitive construct לִבְדּוֹק (Qal of בָּדַק H918, ‘to mend/repair breaches,’ Swete ἐπισκευάσαι) is a verbal hapax legomenon in the Hebrew Bible, corresponding to the noun בֶּדֶק (‘breach’) in 2 Kgs 22:5."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2CH-34-P2",
+      "is_poetry": false,
+      "analytical": "And they gave [it] to the carpenters and to the builders to buy stones of quarrying and timber for couplings, and to lay-beams-for the buildings which [the] kings of Judah had ruined.",
+      "literary": "They gave it to the carpenters and the builders to buy quarried stone and timber for binders, and to lay beams for the buildings that the kings of Judah had let fall into ruin.",
+      "dynamic": "They paid the carpenters and builders to purchase cut stone and timber for structural supports and roof beams for the temple buildings that earlier kings of Judah had allowed to deteriorate.",
+      "exegetical_note": "Parallels 2 Kgs 22:6 with expanded architectural detail. Paired guilds חָרָשִׁים (‘carpenters/craftsmen,’ H2796) and בֹּנִים (‘builders,’ H1129) purchase quarried stone (אַבְנֵי מַחְצֵב H4274; Swete λίθους τετραπέδους ‘squared stones’) and timber for structural couplings or binders (לַמְחַבְּרוֹת, מְחַבְּרָה H4226; Swete εἰς δοκοὺς ‘for beams’). Piel infinitive construct וּלְקָרוֹת derives from קָרָה II (H7136, ‘to lay roof beams / frame with timber,’ Swete στεγάσαι ‘to roof over’—not homographic ‘meet/happen’). The Chronicler poignantly notes that the temple’s flanking buildings (הַבָּתִּים) had been damaged or neglected (הִשְׁחִיתוּ, Hiphil שָׁחַת H7843) by apostate predecessors such as Ahaz, Manasseh, and Amon."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2CH-34-P2",
+      "is_poetry": false,
+      "analytical": "And the men [were] acting in faithfulness in the work; and over them [were] appointed Jahath and Obadiah, the Levites, from [the] sons of Merari, and Zechariah and Meshullam, from [the] sons of the Kohathites, to direct [it]; and the Levites—every one skilled with instruments of song—",
+      "literary": "And the men did the work faithfully. Over them were appointed Jahath and Obadiah, Levites of the sons of Merari, and Zechariah and Meshullam, of the sons of the Kohathites, to oversee it; and the Levites, all who were skilled with instruments of music,",
+      "dynamic": "The men carried out their work with complete honesty. Appointed to supervise them were the Levites Jahath and Obadiah from the Merarite clan, and Zechariah and Meshullam from the Kohathite clan. Other Levites—all those skilled with musical instruments—",
+      "exegetical_note": "Echoes the praise of 2 Kgs 22:7 for the workers’ integrity (עֹשִׂים בֶּאֱמוּנָה, ‘working in faithfulness,’ H530; Swete ἐν πίστει) while substituting the Chronicler’s detailed Levitical administration (vv. 12b–13). Two Merarites—Jahath (יַחַת H3189; Swete Ἰὲ) and Obadiah (עֹבַדְיָהוּ H5662)—and two Kohathites—Zechariah (זְכַרְיָה H2148) and Meshullam (מְשֻׁלָּם H4918)—serve as foremen (לְנַצֵּחַ, Piel infinitive of נָצַח H5329, ‘to direct/supervise,’ Swete ἐπισκοπεῖν). The closing subject phrase ‘and the Levites, all who were skilled (מֵבִין, Hiphil participle of בִּין H995) with instruments of song (כְּלֵי־שִׁיר H3627 + H7892)’ carries straight into the predicate of v. 13."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2CH-34-P2",
+      "is_poetry": false,
+      "analytical": "[were] also over the burden-bearers and [were] directing every doer of work for service by service; and from the Levites [were] scribes and officials and gatekeepers.",
+      "literary": "were over the burden bearers and directed all who did work in every kind of service; and some of the Levites were scribes, officials, and gatekeepers.",
+      "dynamic": "supervised the laborers who carried heavy loads and directed all the workers in every kind of task. Other Levites served as secretaries, administrative officials, and gatekeepers.",
+      "exegetical_note": "Continues the syntax of v. 12b: the musically trained Levites oversaw the burden-bearers (הַסַּבָּלִים H5449, Swete νωτοφόρων; compare 2:1, 17 [EV 2:2, 18]) and directed (מְנַצְּחִים, Piel participle of נָצַח H5329) every artisan across each category of labor (distributive לַעֲבוֹדָה וַעֲבוֹדָה, lit. ‘for service and service’). Three administrative roles drawn from the Levites conclude the notice: scribes (סוֹפְרִים H5608), officers/officials (שֹׁטְרִים H7860, rendered κριταὶ ‘judges’ by Swete), and gatekeepers (שׁוֹעֲרִים H7778)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2CH-34-P2",
+      "is_poetry": false,
+      "analytical": "And as they were bringing-out the silver that had been brought [into the] house of YHWH, Hilkiah the priest found [the] book of [the] law of YHWH by [the] hand of Moses.",
+      "literary": "While they were bringing out the silver that had been brought into the house of Yahweh, Hilkiah the priest found the Book of the Law of Yahweh given through Moses.",
+      "dynamic": "While they were bringing out the silver that had been deposited in the temple of Yahweh, Hilkiah the priest discovered the Book of the Law of Yahweh given through Moses.",
+      "exegetical_note": "Contains H3068 #5 and #6 of 22 (יְהוָה). Expands 2 Kgs 22:8 by situating the discovery directly during the withdrawal of the treasury silver (וּבְהוֹצִיאָם, Hiphil infinitive construct of יָצָא H3318) and by specifying the scroll as סֵפֶר תּוֹרַת־יְהוָה בְּיַד־מֹשֶׁה (‘the Book of the Law of Yahweh by the hand of Moses,’ H5612 + H8451 + H3027 + H4872; Swete βιβλίον νόμου Κυρίου διὰ χειρὸς Μωυσῆ), identifying it unambiguously with the Mosaic Torah rather than a recent composition."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2CH-34-P2",
+      "is_poetry": false,
+      "analytical": "And Hilkiah answered and said to Shaphan the scribe, “[The] book of the law I have found in [the] house of YHWH.” And Hilkiah gave the book to Shaphan.",
+      "literary": "Then Hilkiah spoke up and said to Shaphan the secretary, “I have found the Book of the Law in the house of Yahweh.” And Hilkiah gave the book to Shaphan.",
+      "dynamic": "Hilkiah announced to Shaphan the royal secretary, “I have found the Book of the Law in the temple of Yahweh!” Then Hilkiah handed the scroll to Shaphan.",
+      "exegetical_note": "Contains H3068 #7 of 22 (יְהוָה). Parallels 2 Kgs 22:8. The Semitic discourse formula וַיַּעַן … וַיֹּאמֶר (‘answered and said,’ עָנָה H6030; Swete ἀπεκρίθη … καὶ εἶπεν) introduces a weighty declaration even without a preceding question. Fronting סֵפֶר הַתּוֹרָה (‘the Book of the Law,’ Swete anarthrous Βιβλίον νόμου) before the verb מָצָאתִי highlights Hilkiah’s astonishment. Notice Chronicles omits Kings’s detail that Shaphan read the scroll immediately on site, reserving its reading for the royal presence in v. 18."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2CH-34-P2",
+      "is_poetry": false,
+      "analytical": "And Shaphan brought the book to the king, and furthermore brought-back word to the king, saying, “All that was given into [the] hand of your servants, they [are] doing.",
+      "literary": "Shaphan brought the book to the king and brought back word to him, “Everything entrusted to your servants they are carrying out.",
+      "dynamic": "Shaphan carried the scroll to the king and also reported back to him: “Your officials are carrying out everything that was entrusted to them.",
+      "exegetical_note": "Parallels 2 Kgs 22:9a. Idiomatic וַיָּשֶׁב עוֹד אֶת־הַמֶּלֶךְ דָּבָר (‘and furthermore brought back word to the king,’ Hiphil שׁוּב H7725 + דָּבָר H1697) denotes rendering an official mission report before presenting the discovered scroll. Shaphan’s opening reassurance (Niphal נִתַּן ‘was given/entrusted,’ H5414; note Swete supplies ἀργύριον ‘silver’) continues directly into v. 17."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2CH-34-P2",
+      "is_poetry": false,
+      "analytical": "And they have emptied-out the silver that was found in [the] house of YHWH, and have given it into [the] hand of the overseers and into [the] hand of [the] doers of the work.”",
+      "literary": "They have emptied out the silver that was found in the house of Yahweh and have delivered it into the hand of the overseers and into the hand of the workmen.”",
+      "dynamic": "They have emptied out the silver found in the temple of Yahweh and handed it over to the supervisors and the workers.”",
+      "exegetical_note": "Contains H3068 #8 of 22 (יְהוָה). Concludes Shaphan’s financial report from v. 16 (compare 2 Kgs 22:9b). Hiphil wayyiqtol וַיַּתִּיכוּ (נָתַךְ H5413, ‘poured out/emptied out’) depicts either emptying the collection chests or melting scrap silver into weighed bullion (Swete ἐχώνευσαν ‘melted down’). Notice the verbal irony linking this root to v. 21 and v. 25, where the same verb נָתַךְ describes Yahweh’s wrath ‘poured out’ upon Judah."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2CH-34-P2",
+      "is_poetry": false,
+      "analytical": "Then Shaphan the scribe told the king, saying, “A book Hilkiah the priest has given to me.” And Shaphan read in it before the king.",
+      "literary": "Then Shaphan the secretary told the king, “Hilkiah the priest has given me a book.” And Shaphan read from it before the king.",
+      "dynamic": "Then Shaphan the royal secretary informed the king, “Hilkiah the priest has given me a scroll.” And Shaphan read from it in the king’s presence.",
+      "exegetical_note": "Parallels 2 Kgs 22:10. Shaphan introduces the document with understated anarthrous סֵפֶר (‘a book/scroll,’ H5612), letting its spoken words strike Josiah directly. Whereas 2 Kgs 22:10 has direct object suffix וַיִּקְרָאֵהוּ (‘read it,’ matched by Swete ἀνέγνω αὐτὸ), Chronicles writes partitive וַיִּקְרָא־בוֹ (‘read in/from it’), indicating that Shaphan read selections aloud—presumably including the covenant stipulations and curses of Deuteronomy."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2CH-34-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when the king heard the words of the law, he tore his garments.",
+      "literary": "And when the king heard the words of the law, he tore his clothes.",
+      "dynamic": "When the king heard the words of the law, he tore his robes in grief.",
+      "exegetical_note": "Parallels 2 Kgs 22:11 (omitting ‘the book of’ before הַתּוֹרָה ‘the law,’ H8451). Tearing one’s garments (וַיִּקְרַע אֶת־בְּגָדָיו, H7167 + H899; Swete διέρρηξεν τὰ ἱμάτια αὐτοῦ) expresses profound shock, contrition, and dread before covenant judgment—explicitly commended by Yahweh through Huldah in v. 27."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2CH-34-P2",
+      "is_poetry": false,
+      "analytical": "And the king commanded Hilkiah, and Ahikam son of Shaphan, and Abdon son of Micah, and Shaphan the scribe, and Asaiah servant of the king, saying,",
+      "literary": "And the king commanded Hilkiah, Ahikam the son of Shaphan, Abdon the son of Micah, Shaphan the secretary, and Asaiah the king’s servant, saying,",
+      "dynamic": "Then the king gave these orders to Hilkiah, Ahikam son of Shaphan, Abdon son of Micah, Shaphan the royal secretary, and Asaiah the king’s personal attendant:",
+      "exegetical_note": "Parallels 2 Kgs 22:12. The five-man royal embassy spans priestly and court leadership: Hilkiah, Ahikam son of Shaphan (later Jeremiah’s protector, Jer 26:24), Abdon son of Micah (עַבְדּוֹן בֶּן־מִיכָה H5658 + H4318, Swete Ἀβδοδὸμ υἱῷ Μειχαία—corresponding to Achbor son of Micaiah in 2 Kgs 22:12, likely an early scribal variant between עַכְבּוֹר and עַבְדּוֹן), Shaphan the secretary, and Asaiah ‘servant of the king’ (עֶבֶד־הַמֶּלֶךְ, an attested seventh-century BCE Judean royal title; Swete Ἰσαίᾳ)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2CH-34-P2",
+      "is_poetry": false,
+      "analytical": "“Go, inquire of YHWH on my behalf and on behalf of the remnant in Israel and in Judah concerning [the] words of the book that has been found; for great [is the] wrath of YHWH which has been poured-out upon us, because our fathers have not kept [the] word of YHWH, to do according-to all that is written upon this book.”",
+      "literary": "“Go, inquire of Yahweh on my behalf and for the remnant still in Israel and in Judah, concerning the words of the book that has been found. Great indeed is the wrath of Yahweh poured out upon us, because our fathers have not kept the word of Yahweh, to act in accordance with all that is written in this book.”",
+      "dynamic": "“Go and consult Yahweh for me and for the survivors remaining in Israel and Judah about the words of the scroll that has been found. Fierce is the wrath of Yahweh poured out upon us, because our ancestors did not keep the word of Yahweh or carry out everything written in this scroll.”",
+      "exegetical_note": "Contains H3068 #9, #10, and #11 of 22 (יְהוָה). Parallels 2 Kgs 22:13 with three characteristic Chronicler adjustments: (1) replacing ‘for the people and for all Judah’ with pan-Israel ‘for the remnant (הַנִּשְׁאָר, Niphal participle of שָׁאַר H7604) in Israel and in Judah’; (2) replacing ‘kindled’ (נִצְּתָה) with Niphal נִתְּכָה (‘has been poured out,’ נָתַךְ H5413, echoing v. 17 and anticipating v. 25, though Swete harmonizes to Kings with ἐκκέκαυται ‘is kindled’); and (3) replacing ‘have not listened to the words’ with ‘have not kept the word of Yahweh’ (שָׁמְרוּ … אֶת־דְּבַר יְהוָה, H8104; Swete ἤκουσαν echoes Kings). Imperative דִרְשׁוּ (דָּרַשׁ H1875) is the standard idiom for seeking an authoritative prophetic oracle."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2CH-34-P3",
+      "is_poetry": false,
+      "analytical": "So Hilkiah and [those] whom the king [had appointed] went to Huldah the prophetess, wife of Shallum son of Tokhath, son of Hasrah, keeper of the garments—now she [was] dwelling in Jerusalem in the Second-Quarter—and they spoke to her according-to this.",
+      "literary": "So Hilkiah and those whom the king had sent went to Huldah the prophetess, the wife of Shallum the son of Tokhath, son of Hasrah, keeper of the wardrobe (now she lived in Jerusalem in the Second Quarter), and they spoke to her about this matter.",
+      "dynamic": "So Hilkiah and the men sent by the king went to consult the prophetess Huldah, the wife of Shallum—son of Tokhath and grandson of Hasrah—who was keeper of the wardrobe. She lived in the Second Quarter of Jerusalem. They spoke with her about all this,",
+      "exegetical_note": "Masoretic paragraph start (3rd of 7 in ch. 34). Masoretic Ketiv/Qere pair: Ketiv תוקהת (plene spelling) vs Qere תָּקְהַת (‘Tokhath / Toqhat,’ defective spelling, H8445; Swete Καθουὰλ); the main text follows the Qere. Compare 2 Kgs 22:14, where the grandfather and great-grandfather appear as Tikvah (תִּקְוָה) and Harhas (חַרְחַס, differing by consonant metathesis from Hasrah חַסְרָה H2641). Elliptical Hebrew וַאֲשֶׁר הַמֶּלֶךְ (lit. ‘and whom the king’) implies ‘those whom the king had sent/appointed’ (Swete explicitly supplies οἷς εἶπεν ὁ βασιλεὺς ‘those to whom the king spoke’). Huldah (חֻלְדָּה הַנְּבִיאָה H2468 + H5031) is the sole named prophetess of the monarchic era; her husband Shallum served as ‘keeper of the garments/wardrobe’ (שׁוֹמֵר הַבְּגָדִים, priestly vestments or royal attire—curiously misrendered by Swete as feminine φυλάσσουσαν τὰς ἐντολάς ‘keeping the commandments’). Her district בַּמִּשְׁנֶה (‘in the Second Quarter,’ H4932; transliterated ἐν μαασαναί in Swete) was the newer walled residential expansion of Jerusalem on the Western Hill (compare Zeph 1:10)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2CH-34-P3",
+      "is_poetry": false,
+      "analytical": "And she said to them, “Thus says YHWH, God of Israel: Say to the man who sent you to me,",
+      "literary": "And she said to them, “Thus says Yahweh, the God of Israel: Tell the man who sent you to me,",
+      "dynamic": "and she said to them, “Yahweh, the God of Israel, says this: Tell the man who sent you to me,",
+      "exegetical_note": "Masoretic paragraph start (4th of 7 in ch. 34). Contains H3068 #12 of 22 (יְהוָה) and H430 #4 of 11 (אֱלֹהֵי ‘God of Israel’). Parallels 2 Kgs 22:15. Opening with the authoritative prophetic messenger formula כֹּה־אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל, Huldah strikingly addresses the monarch simply as הָאִישׁ (‘the man,’ H376) in the sentence of national judgment (vv. 23–25), reserving his royal title ‘king of Judah’ for the personal word of grace in v. 26."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "2CH-34-P3",
+      "is_poetry": false,
+      "analytical": "‘Thus says YHWH: Behold, I [am] bringing disaster upon this place and upon its inhabitants—all the curses that are written upon the book which they read before [the] king of Judah—",
+      "literary": "‘Thus says Yahweh: See, I am bringing disaster upon this place and upon its inhabitants—all the curses written in the book that was read before the king of Judah.",
+      "dynamic": "‘Yahweh says this: I am about to bring disaster on this place and its people—every curse written in the scroll that was read to the king of Judah.",
+      "exegetical_note": "Masoretic paragraph start (5th of 7 in ch. 34). Contains H3068 #13 of 22 (יְהוָה). Parallels 2 Kgs 22:16 with a striking theological sharpening: whereas Kings speaks broadly of ‘all the words of the book,’ Chronicles explicitly names כָּל־הָאָלוֹת (‘all the curses,’ אָלָה H423, invoking the covenant-curse charter of Deut 29:19–20, 26; Swete harmonizes back toward Kings with τοὺς πάντας λόγους ‘all the words’ and omits ‘and upon its inhabitants’). Likewise, Chronicles writes impersonal plural קָרְאוּ לִפְנֵי מֶלֶךְ יְהוּדָה (‘which they read before the king of Judah,’ aligning with Shaphan’s reading in v. 18) rather than Kings’s ‘which the king of Judah has read.’ Participle הִנְנִי מֵבִיא (Hiphil בּוֹא H935) announces imminent, irreversible divine action."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "2CH-34-P3",
+      "is_poetry": false,
+      "analytical": "because they have forsaken me and have burned-incense to other gods, in-order to provoke me to anger with all [the] works of their hands; therefore my wrath shall be poured-out upon this place and shall not be quenched.’",
+      "literary": "Because they have forsaken me and made offerings to other gods, provoking me to anger with all the works of their hands, therefore my wrath will be poured out upon this place and will not be extinguished.’",
+      "dynamic": "Because they have abandoned me and burned offerings to other gods, provoking my anger with everything their hands have made, my wrath will be poured out on this place and will not be put out.’",
+      "exegetical_note": "Contains H430 #5 of 11 (לֵאלֹהִים אֲחֵרִים ‘to other gods’). Masoretic Ketiv/Qere pair (a Yathir orthography in the Leningrad Codex): Ketiv reads Hiphil ויקטירו (with superfluous yod), whereas Qere reads Piel וַיְקַטְּרוּ (קָטַר H6999, ‘and made offerings / burned incense,’ Swete ἐθυμίασαν); both stems carry the same cultic sense of offering smoke/incense to rival deities, and the main text follows the Qere. Notice the verbal thread with v. 21: וְתִתַּךְ חֲמָתִי (‘my wrath shall be poured out,’ Qal yiqtol of נָתַךְ H5413, replacing Kings’s ‘kindled’; Swete ἐξεκαύθη harmonizes toward Kings), closing with the chilling verdict וְלֹא תִכְבֶּה (‘and shall not be quenched,’ כָּבָה H3518)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "2CH-34-P3",
+      "is_poetry": false,
+      "analytical": "And to [the] king of Judah who sent you to inquire of YHWH, thus you shall say to him: ‘Thus says YHWH, God of Israel: [As for] the words which you have heard,",
+      "literary": "But to the king of Judah, who sent you to inquire of Yahweh, speak to him in this way: ‘Thus says Yahweh, the God of Israel: Concerning the words that you have heard,",
+      "dynamic": "Now tell the king of Judah, who sent you to inquire of Yahweh, ‘Yahweh, the God of Israel, says this about the words you have heard:",
+      "exegetical_note": "Contains H3068 #14 and #15 of 22 (יְהוָה) and H430 #6 of 11 (אֱלֹהֵי ‘God of Israel’). Parallels 2 Kgs 22:18. Notice preposition בְּ on לִדְרוֹשׁ בַּיהוָה (‘to inquire of Yahweh,’ H1875) and the suspended casus pendens הַדְּבָרִים אֲשֶׁר שָׁמָעְתָּ (‘[as for] the words which you have heard’), which bridges directly into the causal clause of v. 27. Note that the Leningrad Codex places a minor paragraph divider (samekh) mid-verse just before the messenger formula ‘Thus says Yahweh.’"
+    },
+    {
+      "verse": 27,
+      "pericope_id": "2CH-34-P3",
+      "is_poetry": false,
+      "analytical": "because your heart was tender and you humbled-yourself before God when you heard his words against this place and against its inhabitants, and you humbled-yourself before me and tore your garments and wept before me, I also have heard, declares YHWH.",
+      "literary": "because your heart was tender and you humbled yourself before God when you heard his words against this place and its inhabitants—yes, you humbled yourself before me, tore your garments, and wept in my presence—I too have heard, declares Yahweh.",
+      "dynamic": "Because your heart was responsive and you humbled yourself before God when you heard his words against this place and its people—and because you humbled yourself before me, tore your robes, and wept in my presence—I have heard you, declares Yahweh.",
+      "exegetical_note": "Masoretic paragraph start (6th of 7 in ch. 34). Contains H3068 #16 of 22 (נְאֻם־יְהוָה ‘declares Yahweh’) and H430 #7 of 11 (אֱלֹהִים ‘God’). Parallels 2 Kgs 22:19, distinctively doubling the Chronicler’s cardinal repentance verb כָּנַע (H3665, Niphal וַתִּכָּנַע ‘you humbled yourself’ twice—first ‘before God,’ then ‘before me’; compare 7:14; 33:12; 36:12). The Qal qatal רַךְ־לְבָבְךָ (רָכַךְ H7401, ‘your heart was tender/penitent’; Swete ἐνετράπη) portrays receptivity to God’s word. Note MT’s rapid person shift from third-person ‘before God… his words’ to first-person ‘before me’ (Swete smooths throughout to first-person ἀπὸ προσώπου μου / τοὺς λόγους μου). Emphatic וְגַם־אֲנִי שָׁמַעְתִּי (‘I also have heard’) mirrors Josiah’s own hearing (בְּשָׁמְעֲךָ) of the scroll. Note the oracle continues directly into v. 28."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "2CH-34-P3",
+      "is_poetry": false,
+      "analytical": "Behold, I [am] gathering you to your fathers, and you shall be gathered to your grave[s] in peace, and your eyes shall not look upon all the disaster which I [am] bringing upon this place and upon its inhabitants.’” And they brought-back word to the king.",
+      "literary": "See, I will gather you to your fathers, and you will be gathered to your grave in peace; your eyes will not witness all the disaster that I am bringing upon this place and its inhabitants.’” So they brought word back to the king.",
+      "dynamic": "I will gather you to your ancestors, and you will be laid to rest in your tomb in peace. Your eyes will not witness all the disaster I am going to bring on this place and its people.’” So the messengers brought this report back to the king.",
+      "exegetical_note": "Parallels 2 Kgs 22:20, expanding the closing phrase with ‘and upon its inhabitants’ (וְעַל־יֹשְׁבָיו). Hebrew אֹסִפְךָ (Qal participle of אָסַף H622, ‘gathering you’) paired with Niphal weqatal וְנֶאֱסַפְתָּ אֶל־קִבְרֹתֶיךָ בְּשָׁלוֹם (‘you shall be gathered to your grave[s] in peace’; plural קִבְרֹתֶיךָ denotes the royal burial chambers) promises that Josiah will die and be honorably buried in Jerusalem before the Babylonian catastrophe strikes the city—a promise fulfilled despite his mortal battle wound at Megiddo (35:23–24), since Judah remained at peace and Jerusalem stood untouched throughout his lifetime."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "2CH-34-P4",
+      "is_poetry": false,
+      "analytical": "Then the king sent and gathered all [the] elders of Judah and Jerusalem.",
+      "literary": "Then the king sent and gathered together all the elders of Judah and Jerusalem.",
+      "dynamic": "Then the king sent word and summoned all the elders of Judah and Jerusalem.",
+      "exegetical_note": "Masoretic paragraph start (7th of 7 in ch. 34). Parallels 2 Kgs 23:1, shifting the narrative from prophetic consultation to public covenant renewal. Rather than resigning himself to fatalism after Huldah’s warning of coming judgment, Josiah immediately convenes the representative leadership (זִקְנֵי H2205) of Judah and Jerusalem to bind the whole community to Torah faithfulness."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "2CH-34-P4",
+      "is_poetry": false,
+      "analytical": "And the king went-up [to the] house of YHWH, and every man of Judah, and [the] inhabitants of Jerusalem, and the priests and the Levites, and all the people from great even-to small; and he read in their ears all [the] words of [the] book of the covenant that had been found [in the] house of YHWH.",
+      "literary": "And the king went up to the house of Yahweh, with all the men of Judah and the inhabitants of Jerusalem and the priests and the Levites, all the people both great and small. And he read in their hearing all the words of the Book of the Covenant that had been found in the house of Yahweh.",
+      "dynamic": "The king went up to the temple of Yahweh accompanied by all the people of Judah, the residents of Jerusalem, the priests, the Levites, and the entire population from the greatest to the least. There he read aloud to them every word of the Book of the Covenant that had been found in the temple of Yahweh.",
+      "exegetical_note": "Contains H3068 #17 and #18 of 22 (יְהוָה). Parallels 2 Kgs 23:2 with two notable Chronicler touches: (1) replacing ‘the prophets’ with ‘the Levites’ (וְהַלְוִיִּם H3881), keeping the Chronicler’s liturgical focus on priests and Levites; and (2) reversing Kings’s ‘from small to great’ into מִגָּדוֹל וְעַד־קָטָן (‘from great even to small,’ H1419 + H6996). The title סֵפֶר הַבְּרִית (‘the Book of the Covenant,’ H5612 + H1285; Swete βιβλίου τῆς διαθήκης) directly echoes Moses’ covenant ceremony at Sinai (Exod 24:7), casting Josiah’s public reading as a national renewal of Sinai."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "2CH-34-P4",
+      "is_poetry": false,
+      "analytical": "And the king stood upon his standing-place and cut the covenant before YHWH, to walk after YHWH and to keep his commandments and his testimonies and his statutes with all his heart and with all his soul, to perform [the] words of the covenant that were written upon this book.",
+      "literary": "And the king stood at his station and made a covenant before Yahweh, to walk after Yahweh and to keep his commandments, his testimonies, and his statutes with all his heart and all his soul, to carry out the words of the covenant written in this book.",
+      "dynamic": "The king took his stand at his royal post and renewed the covenant in the presence of Yahweh, pledging to follow Yahweh and to obey his commands, decrees, and statutes with all his heart and all his soul, and to carry out the terms of the covenant written in this scroll.",
+      "exegetical_note": "Contains H3068 #19 and #20 of 22 (יְהוָה). Parallels 2 Kgs 23:3a. Where Kings reads ‘by the pillar’ (עַל־הָעַמּוּד, matched by Swete ἐπὶ τὸν στύλον), Chronicles reads עַל־עָמְדוֹ (‘at his standing-place / royal post,’ עֹמֶד H5977; compare 30:16; 35:10). The covenant idiom כָּרַת אֶת־הַבְּרִית (lit. ‘cut the covenant,’ H3772) binds Josiah to three comprehensive Torah terms—commandments (מִצְוֺתָיו H4687), testimonies (עֵדְוֺתָיו H5715), and statutes (חֻקָּיו H2706)—with wholehearted Shema devotion (בְּכָל־לְבָבוֹ וּבְכָל־נַפְשׁוֹ, Deut 6:5; 26:16)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "2CH-34-P4",
+      "is_poetry": false,
+      "analytical": "And he caused all who were present in Jerusalem and Benjamin to stand [by it]; and [the] inhabitants of Jerusalem acted according-to [the] covenant of God, [the] God of their fathers.",
+      "literary": "Then he made all who were present in Jerusalem and Benjamin stand firm by it; and the inhabitants of Jerusalem lived in accordance with the covenant of God, the God of their fathers.",
+      "dynamic": "Then he had everyone present in Jerusalem and Benjamin pledge themselves to the covenant, and the residents of Jerusalem lived according to the covenant of God, the God of their ancestors.",
+      "exegetical_note": "Contains H430 #8 and #9 of 11 (אֱלֹהִים אֱלֹהֵי אֲבוֹתֵיהֶם ‘God, the God of their fathers’). Hiphil וַיַּעֲמֵד (עָמַד H5975, lit. ‘caused to stand,’ i.e., made them take their stand in formal ratification of the covenant; compare 2 Kgs 23:3b) elliptically implies ‘in the covenant.’ Notice Benjamin’s explicit mention alongside Jerusalem as the core southern tribal constituency. Swete’s Septuagint reads ‘made a covenant in the house of the Lord, God of their father’ (διαθήκην ἐν οἴκῳ Κυρίου θεοῦ πατρὸς αὐτῶν) rather than MT’s ‘acted according to the covenant of God’ (כִּבְרִית אֱלֹהִים)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "2CH-34-P4",
+      "is_poetry": false,
+      "analytical": "And Josiah removed all the abominations from all the lands that [belonged] to [the] sons of Israel, and caused all who were present in Israel to serve—[even] to serve YHWH their God; all his days they did not turn-aside from after YHWH, God of their fathers.",
+      "literary": "And Josiah took away all the abominations from all the territory that belonged to the people of Israel, and made all who were present in Israel serve Yahweh their God. All his days they did not turn aside from following Yahweh, the God of their fathers.",
+      "dynamic": "Josiah removed all the detestable idols from every region belonging to the Israelites, and he led everyone present in Israel to serve Yahweh their God. As long as he lived, they did not turn away from following Yahweh, the God of their ancestors.",
+      "exegetical_note": "Contains H3068 #21 and #22 of 22 (יְהוָה) and H430 #10 and #11 of 11 (אֱלֹהֵיהֶם / אֱלֹהֵי). Summarizes the sweeping reforms detailed in 2 Kgs 23:4–20 (already anticipated in vv. 3–7), noting the eradication of all ‘abominations’ (הַתּוֹעֵבוֹת H8441, Swete βδελύγματα) across ‘all the lands belonging to the Israelites’ (כָּל־הָאֲרָצוֹת אֲשֶׁר לִבְנֵי יִשְׂרָאֵל). Hiphil וַיַּעֲבֵד + Qal infinitive לַעֲבוֹד (עָבַד H5647, ‘caused to serve, to serve’) emphasizes active covenant worship rather than mere iconoclasm. The closing commendation (‘all his days they did not turn aside,’ לֹא סָרוּ; Swete singular οὐκ ἐξέκλινεν, referring to Josiah) echoes the Deuteronomic benchmark of v. 2 and prepares the stage for the great Passover of ch. 35."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 111,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-111-P1",
+      "title": "Praise for Yahweh’s Great Works and Covenant Provision",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "PSA-111-P2",
+      "title": "Faithful Precepts, Eternal Redemption, and the Beginning of Wisdom",
+      "start_verse": 7,
+      "end_verse": 10
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-111-P1",
+      "is_poetry": true,
+      "analytical": "Praise Yah!\nI will give-thanks-to YHWH with all [my] heart,\nin [the] council of [the] upright and [the] congregation.",
+      "literary": "Praise Yah!\nWith all my heart I give thanks to Yahweh,\nin the upright’s council and the full assembly.",
+      "dynamic": "Hallelujah!\nI will thank Yahweh with my whole heart,\nin the intimate gathering of the upright and in the great assembly.",
+      "exegetical_note": "Masoretic paragraph start; MT 111:1 [EV 111:1] (Category C untitled psalm; MT aligns 1:1 with EV throughout, while Swete 110:1–10 shifts chapter number by −1). With Masoretic paseq after יָהּ in WLC. Swete 110:1 reads Ἁλληλουιά. Ἐξομολογήσομαί σοι, Κύριε, ἐν ὅλῃ καρδίᾳ μου, ἐν βουλῇ εὐθείων καὶ συναγωγῇ. Twin companion to Ps 112: both are exact, unbroken 22-letter colon-by-colon alphabetic acrostics (8 bicola in vv. 1–8 + 2 tricola in vv. 9–10 = 22 cola, א–ת) framed by the opening liturgical call הַלְלוּ יָהּ (‘Praise Yah!’ Piel impv. הָלַל H1984 + shortened Covenant Name יָהּ H3050, transliterated ‘Hallelujah!’ in ODV; set on Line 1 outside the alphabet). Acrostic letters Aleph (א: אוֹדֶה ‘I will give thanks,’ H3034 + H3068) and Beth (ב: בְּסוֹד ‘in the council/intimate company,’ H5475 + יְשָׁרִים H3477 + עֵדָה H5712)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-111-P1",
+      "is_poetry": true,
+      "analytical": "Great [are the] works of YHWH,\nsought-out [studied] by all those-delighting-in them.",
+      "literary": "Mighty and great are Yahweh’s deeds,\nsought out by every soul that delights in them.",
+      "dynamic": "How great are the works of Yahweh,\neagerly studied by everyone who delights in them!",
+      "exegetical_note": "MT 111:2 [EV 111:2]; Swete 110:2 (μεγάλα τὰ ἔργα Κυρίου, ἐξεζητημένα εἰς πάντα τὰ θελήματα αὐτοῦ·). Acrostic letters Gimel (ג: גְּדֹלִים ‘great,’ H1419) and Daleth (ד: דְּרוּשִׁים, Qal passive participle דָּרַשׁ ‘sought out, diligently studied,’ H1875). Final form חֶפְצֵיהֶם (pointed as plural construct of חֵפֶץ/חָפֵץ ‘delight / delighting in,’ H2656/H2655, with 3mp suffix referring to Yahweh’s works) yields ‘by all who delight in them’ (BDB; note Swete reads εἰς πάντα τὰ θελήματα αὐτοῦ ‘for all his desires/purposes’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-111-P1",
+      "is_poetry": true,
+      "analytical": "Splendor and majesty [is] his deed,\nand his righteousness [is] standing forever.",
+      "literary": "Splendor and majesty mark all his doing,\nand his righteousness stands firm forever.",
+      "dynamic": "All that he does is filled with splendor and majesty,\nand his righteousness endures forever.",
+      "exegetical_note": "MT 111:3 [EV 111:3]; Swete 110:3 (ἐξομολόγησις καὶ μεγαλοπρέπεια τὸ ἔργον αὐτοῦ, καὶ ἡ δικαιοσύνη αὐτοῦ μένει εἰς τὸν αἰῶνα τοῦ αἰῶνος.). Acrostic letters He (ה: הוֹד־וְהָדָר ‘splendor and majesty,’ classic royal hendiadys H1935 + H1926; note Swete ἐξομολόγησις ‘confession/thanksgiving’ mistook הוֹד as from יָדָה!) and Waw (ו: וְצִדְקָתוֹ ‘and his righteousness,’ H6666). Participial phrase עֹמֶדֶת לָעַד (‘standing/enduring forever,’ H5975 + H5703) recurs as an architectural refrain at v. 10c and across twin Ps 112:3, 9."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-111-P1",
+      "is_poetry": true,
+      "analytical": "A memorial he has made for his wondrous-deeds;\ngracious and compassionate [is] YHWH.",
+      "literary": "He has left a lasting memorial to his wonders;\ngracious and compassionate is Yahweh.",
+      "dynamic": "He has made his marvelous deeds unforgettable;\nYahweh is truly gracious and full of compassion.",
+      "exegetical_note": "MT 111:4 [EV 111:4]; Swete 110:4 (μνείαν ἐποιήσατο τῶν θαυμασίων αὐτοῦ, ἐλεήμων καὶ οἰκτίρμων ὁ κύριος·). Acrostic letters Zayin (ז: זֵכֶר ‘remembrance, memorial,’ H2143—evoking Israel’s festivals such as Passover celebrating Yahweh’s נִפְלְאֹתָיו ‘wondrous deeds,’ H6381) and Heth (ח: חַנּוּן וְרַחוּם יְהוָה ‘gracious and compassionate is Yahweh,’ H2587 + H7349 + H3068, reversing the order of Exod 34:6 רַחוּם וְחַנּוּן to satisfy the Heth acrostic!)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-111-P1",
+      "is_poetry": true,
+      "analytical": "Food [Provision] he has given to those-fearing him;\nhe remembers forever his covenant.",
+      "literary": "He grants nourishment to those who revere him;\nforever he keeps his covenant in mind.",
+      "dynamic": "He supplies food for all who revere him;\nhe never forgets his covenant promises.",
+      "exegetical_note": "MT 111:5 [EV 111:5]; Swete 110:5 (τροφὴν ἔδωκεν τοῖς φοβουμένοις αὐτόν, μνησθήσεται εἰς τὸν αἰῶνα διαθήκης αὐτοῦ.). Acrostic letters Teth (ט: טֶרֶף, originally ‘prey’ but here ‘food, nourishment, provision,’ H2964, corroborated by Swete τροφήν; cf. Prov 31:15; Mal 3:10—recalling manna in the wilderness) and Yod (י: יִזְכֹּר ‘he remembers,’ H2142 + בְּרִיתוֹ ‘his covenant,’ H1285)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-111-P1",
+      "is_poetry": true,
+      "analytical": "[The] power of his works he has declared to his people,\nin-giving to them [the] inheritance of [the] nations.",
+      "literary": "He revealed his mighty deeds to his people,\ngranting them the nations’ inheritance.",
+      "dynamic": "He displayed the mighty power of his deeds to his people,\ngiving them the lands of the nations as their inheritance.",
+      "exegetical_note": "MT 111:6 [EV 111:6]; Swete 110:6 (ἰσχὺν ἔργων ἑαυτοῦ ἀνήγγειλεν τῷ λαῷ ἑαυτοῦ, τοῦ δοῦναι αὐτοῖς κληρονομίαν ἐθνῶν.). Acrostic letters Kaph (כ: כֹּחַ ‘strength, power,’ BDB כֹּחַ II H3581—NEVER the automated OSHB homograph gloss ‘chameleon’ [BDB כֹּחַ I]!—governing Hiphil הִגִּיד ‘he declared/showed,’ H5046) and Lamedh (ל: לָתֵת ‘to give / in giving,’ H5414 + נַחֲלַת גּוֹיִם ‘the inheritance of the nations,’ H5159 + H1471, celebrating the gift of Canaan)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-111-P2",
+      "is_poetry": true,
+      "analytical": "[The] works of his hands [are] faithfulness and justice;\ntrustworthy [are] all his precepts,",
+      "literary": "What his hands fashion is truth and justice;\nevery one of his precepts stands reliable,",
+      "dynamic": "Every work of his hands is faithful and just,\nand all of his precepts can be completely trusted,",
+      "exegetical_note": "MT 111:7 [EV 111:7]; Swete 110:7 (ἔργα χειρῶν αὐτοῦ ἀλήθεια καὶ κρίσις· πισταὶ πᾶσαι αἱ ἐντολαὶ αὐτοῦ,). Acrostic letters Mem (מ: מַעֲשֵׂי יָדָיו ‘the works of his hands,’ H4639 + H3027, characterized as אֱמֶת וּמִשְׁפָּט ‘faithfulness/truth and justice,’ H571 + H4941) and Nun (נ: Niphal participle נֶאֱמָנִים ‘reliable, trustworthy,’ אָמַן H539, describing פִּקּוּדָיו ‘his precepts,’ H6490—a signature Torah term across Ps 19:9 and Ps 119)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-111-P2",
+      "is_poetry": true,
+      "analytical": "upheld forever [and] ever,\ndone in faithfulness and uprightness.",
+      "literary": "upheld unshaken for age after age,\ncarried out in truth and uprightness.",
+      "dynamic": "standing firm forever and ever,\nenacted in truth and uprightness.",
+      "exegetical_note": "MT 111:8 [EV 111:8]; Swete 110:8 (ἐστηριγμέναι εἰς τὸν αἰῶνα τοῦ αἰῶνος, πεποιημέναι ἐν ἀληθείᾳ καὶ εὐθύτητι.). Acrostic letters Samekh (ס: Qal passive participle סְמוּכִים ‘supported, upheld, steadfast,’ סָמַךְ H5564, paired with twin Ps 112:8 סָמוּךְ לִבּוֹ) and Ayin (ע: Qal passive participle עֲשׂוּיִם ‘made, performed,’ H6213). Final adjective יָשָׁר (H3477) functions substantively as an abstract noun ‘uprightness’ parallel to אֱמֶת (‘faithfulness/truth,’ Swete ἀληθείᾳ καὶ εὐθύτητι)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-111-P2",
+      "is_poetry": true,
+      "analytical": "Redemption he has sent to his people;\nhe has commanded forever his covenant;\nholy and awesome [is] his name!",
+      "literary": "He dispatched redemption to his people;\nhe commanded his covenant for eternity;\nholy and feared is his name!",
+      "dynamic": "He sent redemption to his people\nand established his covenant for all time;\nholy and awe-inspiring is his name!",
+      "exegetical_note": "MT 111:9 [EV 111:9]; Swete 110:9 (λύτρωσιν ἀπέστειλεν τῷ λαῷ αὐτοῦ· ἐνετείλατο εἰς τὸν αἰῶνα διαθήκην αὐτοῦ· ἅγιον καὶ φοβερὸν τὸ ὄνομα αὐτοῦ.). With Masoretic paseq after פְּדוּת in WLC. First of two closing tricola (3 acrostic letters per verse): Pe (פ: פְּדוּת ‘ransom, redemption,’ H6304; Swete λύτρωσιν ἀπέστειλεν τῷ λαῷ αὐτοῦ is directly echoed in Zechariah’s Benedictus in Luke 1:68, SR: ἐποίησεν λύτρωσιν τῷ λαῷ αὐτοῦ), Tsade (צ: Piel צִוָּה ‘he has commanded/decreed,’ H6680 + בְּרִיתוֹ ‘his covenant,’ H1285), and Qoph (ק: קָדוֹשׁ וְנוֹרָא שְׁמוֹ ‘holy and awesome is his name,’ H6918 + Niphal ptc. יָרֵא H3372)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-111-P2",
+      "is_poetry": true,
+      "analytical": "[The] beginning of wisdom [is the] fear of YHWH;\ngood insight [belongs] to all those-doing them;\nhis praise [is] standing forever!",
+      "literary": "Wisdom begins with the fear of Yahweh;\ngood discernment crowns all who keep his precepts;\nhis praise stands firm forever!",
+      "dynamic": "Reverent awe of Yahweh is where true wisdom begins;\nall who live by his precepts gain sound insight;\nhis praise lasts forever!",
+      "exegetical_note": "MT 111:10 [EV 111:10]; Swete 110:10 (ἀρχὴ σοφίας φόβος Κυρίου, σύνεσις ἀγαθὴ πᾶσι τοῖς ποιοῦσιν αὐτήν· ἡ αἴνεσις αὐτοῦ μένει εἰς τὸν αἰῶνα τοῦ αἰῶνος.). With Masoretic paseq after חָכְמָה and accent note n=c (Codex L vs. BHS) on טוֹב in WLC. Closes the 22-letter acrostic with a final tricolon: Resh (ר: רֵאשִׁית חָכְמָה יִרְאַת יְהוָה ‘the beginning/first principle of wisdom is the fear of Yahweh,’ H7225 + H2451 + H3374 + H3068—the foundational motto of Israelite wisdom literature, matching Prov 1:7; 9:10; Job 28:28!), Shin (ש: שֵׂכֶל טוֹב ‘good insight/prudence,’ H7922 + H2896, belonging to כָל־עֹשֵׂיהֶם ‘all who practice them’—plural suffix -hem referring back to פִּקּוּדָיו ‘his precepts’ in v. 7, whereas Swete smooths to feminine singular αὐτήν ‘it [wisdom]’), and Taw (ת: תְּהִלָּתוֹ עֹמֶדֶת לָעַד ‘his praise endures forever,’ H8416, echoing v. 3b)."
+    }
+  ]
+}

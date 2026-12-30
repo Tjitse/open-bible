@@ -1,0 +1,500 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 12,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-12-P1",
+      "title": "Institution of Passover and Unleavened Bread",
+      "start_verse": 1,
+      "end_verse": 20
+    },
+    {
+      "id": "EXO-12-P2",
+      "title": "Moses Instructs the Elders on the Passover Blood",
+      "start_verse": 21,
+      "end_verse": 28
+    },
+    {
+      "id": "EXO-12-P3",
+      "title": "Tenth Plague: Death of Egypt’s Firstborn",
+      "start_verse": 29,
+      "end_verse": 36
+    },
+    {
+      "id": "EXO-12-P4",
+      "title": "The Exodus From Egypt After 430 Years",
+      "start_verse": 37,
+      "end_verse": 42
+    },
+    {
+      "id": "EXO-12-P5",
+      "title": "Regulations for Eating the Passover",
+      "start_verse": 43,
+      "end_verse": 51
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-12-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses and to Aaron in [the] land of Egypt, saying:",
+      "literary": "Yahweh spoke to Moses and Aaron in the land of Egypt:",
+      "dynamic": "While they were still in the land of Egypt, Yahweh spoke to Moses and Aaron:",
+      "exegetical_note": "WLC opens a major paragraph break inaugurating Exodus 12, uniquely localized בְּאֶרֶץ מִצְרַיִם (‘in the land of Egypt’)—the sole major legal corpus of the Pentateuch promulgated inside Egypt prior to Sinai. DIVINE-NAME AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs 19× in ch. 12 (vv. 1, 11, 12, 14, 23 bis, 25, 27, 28, 29, 31, 36, 41, 42 bis, 43, 48, 50, 51), while H430 (אֱלֹהִים) occurs 1× at v. 12 (plural ‘gods of Egypt’). VERIFIED QUMRAN DSS BOUNDS FOR EXODUS 12: 4QpaleoGen-Exodˡ (4Q11, DJD IX) is extant at 12:1–13 and 12:42–46; 4QExodᶜ (4Q14, DJD XII) is extant at 12:12–16 and 12:31–48 (crucially confirming MT at 12:40); 4QpaleoExodᵐ (4Q22, DJD IX) is extant at 12:1–2, 6–8, 13–15, 17–22, 30–32, and 34–38 (lacunose at 12:40!); 4Q1 and 4Q13 are entirely lacunose in ch. 12."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-12-P1",
+      "is_poetry": false,
+      "analytical": "“This month [shall be] for you [the] head [beginning] of months; first it [shall be] for you of [the] months of the year.",
+      "literary": "“This month shall be for you the beginning of months; it shall be the first month of the year for you.",
+      "dynamic": "“This month is to be the beginning of your calendar—it will be the first month of the year for you.",
+      "exegetical_note": "Extant in 4Q11 and 4Q22. Override automated OSHB gloss trap on רֹאשׁ (H7218, ‘head / beginning,’ not ‘Rôsh’). Noun חֹדֶשׁ (H2320, ‘new moon / month’) refers to the spring month of Abib (13:4; later Nisan), re-centering Israel’s liturgical year around the deliverance from Egypt rather than the autumn agricultural new year (23:16; 34:22). Swete LXX matches closely (ἀρχὴ μηνῶν, πρῶτός ἐστιν ὑμῖν)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-12-P1",
+      "is_poetry": false,
+      "analytical": "Speak [pl.] to all [the] congregation of Israel, saying, ‘On the tenth [day] of this month, then let them take for themselves, each man, one-of-the-flock [lamb/kid] for a house of fathers, one-of-the-flock [lamb/kid] for the house.",
+      "literary": "Tell all the congregation of Israel, ‘On the tenth day of this month each man shall take a lamb according to his father’s household, a lamb for each house.",
+      "dynamic": "Announce to the entire community of Israel: ‘On the tenth day of this month, each family head must select a lamb for his ancestral household—one lamb for each house.",
+      "exegetical_note": "First canonical appearance of the locked Pentateuch term עֵדָה (H5712, ‘congregation / appointed community’; Swete LXX συναγωγή), inaugurating Israel’s formal identity as a worshiping assembly. Override OSHB gloss trap on both occurrences of בַּיִת (H1004, ‘house / household,’ not ‘between’). Noun שֶׂה (H7716) denotes a single young animal from the small flock—either a sheep or a goat, as v. 5 explicitly stipulates. Whereas MT uses plural imperative דַּבְּרוּ (‘Speak [pl.],’ addressing both Moses and Aaron), Swete LXX narrows to singular λάλησον (‘speak [sg.]’) and adds υἱῶν (‘sons of Israel’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-12-P1",
+      "is_poetry": false,
+      "analytical": "And if the house is too small from being [sufficient] for one-of-the-flock [lamb/kid], then he and his neighbor who [is] near to his house shall take [one] according to [the] computation of living-beings [persons]; each man according to [the] mouth [measure] of his eating you [pl.] shall compute for the one-of-the-flock [lamb/kid].",
+      "literary": "And if a household is too small for a lamb, then he and his nearest neighbor shall take one according to the number of persons; according to what each can eat, you shall make your count for the lamb.",
+      "dynamic": "If any household is too small to finish a whole lamb, that person must share one with his nearest neighbor, based on the total number of people. Divide the lamb according to how much each person will eat.",
+      "exegetical_note": "Override OSHB gloss traps on בַּיִת (H1004 bis, ‘house/household,’ not ‘between’) and עַל (H5921, ‘for/over,’ not ‘forasmuch as’). Comparative preposition מִן in מִהְיֹת מִשֶּׂה expresses insufficiency (‘too small to manage a lamb’). Notice the rare cognate pairing of מִכְסַת (H4373, ‘computation / number’) with the hapax legomenon verb תָּכֹסּוּ (H3699 כָּסַס, ‘compute / reckon / apportion,’ occurring only here in the entire Hebrew Bible). Locked term נְפָשֹׁת (H5315, ‘living-beings / persons’) and the vivid idiom אִישׁ לְפִי אָכְלוֹ (lit. ‘a man according to the mouth of his eating’) ensure the entire Passover animal is consumed with no waste (v. 10)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-12-P1",
+      "is_poetry": false,
+      "analytical": "One-of-the-flock [lamb/kid] unblemished [complete], a male, a son of a year, it shall be for you; from the sheep or from the goats you shall take [it].",
+      "literary": "Your lamb shall be unblemished, a male a year old; you may take it from the sheep or from the goats.",
+      "dynamic": "The animal you choose must be a one-year-old male without defect, and you may take it either from the sheep or from the goats.",
+      "exegetical_note": "Locked Pentateuch sacrificial term תָּמִים (H8549, ‘unblemished / whole / without defect’; Swete LXX τέλειον, later echoed in 1 Pet 1:19). Idiom בֶּן־שָׁנָה (lit. ‘son of a year’) designates an animal within its first year of life. Hebrew conjunctive וּ in מִן־הַכְּבָשִׂים וּמִן־הָעִזִּים functions distributively (‘from the sheep or from the goats’), confirming that שֶׂה covers either a young lamb or a young goat."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-12-P1",
+      "is_poetry": false,
+      "analytical": "And it shall be for you for a keeping [watch] until [the] fourteenth day of this month; and all [the] assembly of [the] congregation of Israel shall slaughter it between the two evenings.",
+      "literary": "Keep it under watch until the fourteenth day of this month; then the entire assembly of Israel’s congregation shall slaughter it at twilight.",
+      "dynamic": "Care for the animal until the fourteenth day of this month, when the entire assembled community of Israel must slaughter their lambs at twilight.",
+      "exegetical_note": "Extant in 4Q11 and 4Q22. Combines two locked Pentateuch community terms in a rare solemn construct chain: כֹּל קְהַל עֲדַת־יִשְׂרָאֵל (‘the whole assembly [קָהָל, H6951] of the congregation [עֵדָה, H5712] of Israel’). Dual temporal idiom בֵּין הָעַרְבָּיִם (lit. ‘between the two evenings’; Swete LXX πρὸς ἑσπέραν, ‘toward evening’) is interpreted in Second Temple and rabbinic tradition either as the decline of the sun in late afternoon until sunset (roughly 3:00–5:00 p.m., Josephus and Pharisees) or as the dusk interval between sunset and full dark (Samaritans, Sadducees, and Karaites)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-12-P1",
+      "is_poetry": false,
+      "analytical": "And they shall take from the blood and put [it] upon the two doorposts and upon the lintel, upon the houses in which they eat it.",
+      "literary": "Then they shall take some of the blood and put it on the two doorposts and on the lintel of the houses in which they eat it.",
+      "dynamic": "Then they are to take some of the blood and smear it on the two side doorposts and the upper beam of the doorframe of the houses where they will eat the meal.",
+      "exegetical_note": "Extant in 4Q11 and 4Q22. Override OSHB gloss traps on all three occurrences of עַל (H5921, ‘upon / on,’ not ‘forasmuch as’) and on הַבָּתִּים (H1004, ‘the houses,’ not ‘between’). Architectural terms הַמְּזוּזֹת (H4201, ‘the doorposts,’ later the root for the mezuzah of Deut 6:9) and הַמַּשְׁקוֹף (H4947, ‘the lintel / overhead beam’) frame the threshold of each Israelite home as a blood-marked boundary of covenant protection."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-12-P1",
+      "is_poetry": false,
+      "analytical": "And they shall eat the flesh on this night, roasted-with fire, and unleavened-bread; with bitter-herbs they shall eat it.",
+      "literary": "They shall eat the flesh that night, roasted over fire; with unleavened bread and bitter herbs they shall eat it.",
+      "dynamic": "That very night they must eat the meat roasted over a fire, together with unleavened bread and bitter herbs.",
+      "exegetical_note": "Extant in 4Q11 and 4Q22. Locked Pentateuch vocabulary: בָּשָׂר (H1320, ‘flesh / meat’) and מַצּוֹת (H4682, ‘unleavened bread,’ first occurrence in Exodus; 2nd in the Torah/OT after Gen 19:3). Override OSHB gloss trap on עַל (H5921, ‘with / upon,’ not ‘forasmuch as’). Plural מְרֹרִים (H4844, ‘bitter herbs’; Swete LXX πικρίδων, wild bitter greens such as chicory or endive) recalls the bitter bondage of Egypt (1:14, וַיְמָרְרוּ)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-12-P1",
+      "is_poetry": false,
+      "analytical": "Do not eat of it raw, or boiled-at-all in water, but rather roasted-with fire—its head with its legs and with its inner-parts.",
+      "literary": "Do not eat any of it raw or boiled in water, but roasted over fire—its head together with its legs and its inner parts.",
+      "dynamic": "Do not eat any of the meat raw or boiled in water; instead, roast it whole over an open fire, including the head, legs, and internal organs.",
+      "exegetical_note": "THREE CRITICAL OSHB TRAPS IN ONE VERSE: (1) נָא here is the hapax legomenon H4995 (‘raw / underdone,’ Swete LXX ὠμόν), NOT exhortative particle H4994 (‘please’)—OSHB mis-tags its morphology as HTe; (2) מִמֶּנּוּ is tagged HR/Sp1cp (‘from us’) in OSHB, whereas context and Swete LXX (ἀπ᾽ αὐτῶν) prove it is the homophonous 3ms form (‘of it,’ referring to the lamb; same mis-tag twice in v. 10); (3) override H7218 (‘Rôsh’ -> ‘head’) and H5921 (‘forasmuch as’ -> ‘with’). Cognate adjective plus Pual participle בָשֵׁל מְבֻשָּׁל (‘boiled [being] boiled’) intensifies the prohibition against boiling, ensuring the animal is roasted whole over fire."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-12-P1",
+      "is_poetry": false,
+      "analytical": "And you shall not leave-over of it until morning; and what remains of it until morning you shall burn in the fire.",
+      "literary": "You shall let none of it remain until morning; whatever remains of it until morning you shall burn with fire.",
+      "dynamic": "Do not leave any part of it until morning; anything left over by morning must be burned up in the fire.",
+      "exegetical_note": "Extant in 4Q11. As in v. 9, both tokens of מִמֶּנּוּ are 3ms (‘of it,’ overriding OSHB’s Sp1cp tag). Burning any uneaten portion before dawn prevents profanation or superstitious misuse of sacrificial flesh. TEXT-CRITICAL NOTE: Swete LXX inserts καὶ ὀστοῦν οὐ συντρίψεται ἀπ᾽ αὐτοῦ (‘and a bone shall not be broken from it’) between the two clauses of v. 10, harmonizing forward with the explicit rule in 12:46."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-12-P1",
+      "is_poetry": false,
+      "analytical": "And thus you shall eat it: your loins girded, your sandals on your feet, and your staff in your hand; and you shall eat it in haste. A Passover it [is] to YHWH.",
+      "literary": "Eat it in this manner: waist belted, sandals on your feet, and staff in your hand; eat it hurriedly. It is Yahweh’s Passover.",
+      "dynamic": "Eat the meal dressed and ready to leave: keep your belt fastened, your sandals on your feet, and your walking staff in your hand. Eat it in urgent haste, for it is the Passover of Yahweh.",
+      "exegetical_note": "FIRST CANONICAL OCCURRENCE OF LOCKED TERM פֶּסַח (H6453, ‘Passover’; Swete LXX πάσχα), directly anticipating the wordplay with verb פָּסַח (‘pass over / spare / shield’) in vv. 13, 23, and 27. Note the traveling staff מַקֵּל (H4731) here rather than Moses’s wonder-working staff מַטֶּה (H4294). Concrete idiom מָתְנֵיכֶם חֲגֻרִים (‘your loins girded’) depicts tucking long outer robes into a waist-sash for rapid movement. Noun חִפָּזוֹן (H2649, ‘haste / hurried flight’) recurs only in Deut 16:3 and Isa 52:12, where Isaiah promises the future new exodus will NOT happen בְּחִפָּזוֹן."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-12-P1",
+      "is_poetry": false,
+      "analytical": "And I will pass-through in [the] land of Egypt on this night, and I will strike every firstborn in [the] land of Egypt, from man even to beast; and against all [the] gods of Egypt I will execute judgments—I [am] YHWH.",
+      "literary": "For I will pass through the land of Egypt that night, and I will strike every firstborn in the land of Egypt, both human and animal; and on all the gods of Egypt I will execute judgments: I am Yahweh.",
+      "dynamic": "On that very night I will pass through the land of Egypt and strike down every firstborn in Egypt, both people and animals, and I will bring decisive judgment against all the gods of Egypt. I am Yahweh.",
+      "exegetical_note": "Qumran 4QExodᶜ (4Q14, DJD XII) begins its extant ch. 12 coverage here (12:12–16) alongside 4Q11. Override OSHB gloss on אֱלֹהֵי (H430, ‘gods of Egypt,’ not ‘rulers / judges’; Swete LXX τοῖς θεοῖς τῶν Αἰγυπτίων). Locked terms בְּכוֹר (H1060, ‘firstborn’) and אָדָם (H120, ‘man / humankind’). The phrase אֶעֱשֶׂה שְׁפָטִים (‘I will execute acts of judgment,’ H8201, echoing 6:6; 7:4) reveals the theological climax of all ten plagues as Yahweh’s sovereign triumph over Egypt’s entire pantheon—including Pharaoh himself, venerated as living son of Re—sealed by the solemn covenant self-declaration אֲנִי יְהוָה (‘I am Yahweh’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-12-P1",
+      "is_poetry": false,
+      "analytical": "And the blood shall be for you for a sign upon the houses where you [are] there; and I will see the blood and I will pass-over you, and there shall not be among you a blow for destruction when I strike in [the] land of Egypt.",
+      "literary": "The blood shall be a sign for you on the houses where you live; and when I see the blood, I will pass over you, and no destructive plague will fall upon you when I strike the land of Egypt.",
+      "dynamic": "The blood on the houses where you are staying will serve as a sign for you. When I see the blood, I will pass over you, and no deadly plague will strike you when I bring judgment on the land of Egypt.",
+      "exegetical_note": "All three extant ch. 12 Qumran scrolls—4Q11, 4Q14, and 4Q22—overlap at this pivotal verse. Override OSHB gloss traps on עַל (H5921 bis, ‘upon / over’) and הַבָּתִּים (H1004, ‘houses’). Locked verb פָּסַח (H6452, ‘pass over’) grounds the noun פֶּסַח (v. 11) and encompasses both sparing by passing over and protective hovering/guarding (cf. Isa 31:5)—the latter nuance captured by Swete LXX σκεπάσω ὑμᾶς (‘I will cover/shield you,’ contrasting with παρελεύσεται in v. 23). Phrase נֶגֶף לְמַשְׁחִית (‘a blow [H5063] for destruction [H4889]’) anticipates the personal agent הַמַּשְׁחִית (‘the destroyer’) in v. 23."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-12-P1",
+      "is_poetry": false,
+      "analytical": "And this day shall be for you for a memorial, and you shall celebrate it [as] a pilgrim-festival [feast] to YHWH; throughout your generations, [as] a statute of eternity you shall celebrate it.",
+      "literary": "This day shall stand as a memorial for you; celebrate it as a festival to Yahweh across every generation, observing it as an enduring statute.",
+      "dynamic": "This day will be a lasting day of remembrance for you, and you must celebrate it as a festival to Yahweh. Generation after generation, you are to observe it as a permanent regulation.",
+      "exegetical_note": "Extant in 4Q14 and 4Q22 (4Q11 breaks off after v. 13). Locked Pentateuch festival terms: noun חַג (H2282, ‘pilgrim-festival / feast’) paired twice with cognate verb חָגַג (H2287, ‘celebrate a pilgrim-festival’), distinct from broader calendrical מוֹעֵד (H4150, ‘appointed time’), alongside locked legal term חֻקַּת עוֹלָם (H2708 + H5769, ‘perpetual statute / lasting regulation’). Noun זִכָּרוֹן (H2146, ‘memorial / remembrance’; Swete LXX μνημόσυνον) frames liturgical memory as active covenant re-enactment across generations."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-12-P1",
+      "is_poetry": false,
+      "analytical": "Seven days you shall eat unleavened-bread; surely on the first day you shall cause-to-cease [remove] leaven from your houses; for anyone eating what-is-leavened, then that living-being [person] shall be cut-off from Israel, from the first day until the seventh day.",
+      "literary": "Seven days you shall eat unleavened bread. On the very first day you shall remove leaven from your houses; for whoever eats what is leavened from the first day until the seventh day, that person shall be cut off from Israel.",
+      "dynamic": "For seven days you must eat unleavened bread. On the very first day, clear all yeast starter out of your homes; anyone who eats anything leavened from the first day through the seventh day must be cut off from Israel.",
+      "exegetical_note": "Extant in 4Q14 and 4Q22. Preserves the strict Pentateuchal distinction between מַצּוֹת (H4682, ‘unleavened bread’), שְׂאֹר (H7603, ‘leaven / sourdough starter,’ the fermenting agent), and חָמֵץ (H2557, ‘leavened bread / what is leavened,’ the fermented food). Override OSHB gloss trap on מִבָּתֵּיכֶם (H1004, ‘from your houses’). Hiphil תַּשְׁבִּיתוּ (from locked root שָׁבַת H7673, ‘cause to cease / remove’; Swete LXX ἀφανιεῖτε) commands complete eradication of leaven. Locked terms כָּרַת (H3772, Niphal ‘be cut off’—divine/communal covenant excision) and נֶפֶשׁ (H5315, ‘person / living being’). PENTATEUCHAL QERE PERPETUUM: consonantal ההוא is vocalized feminine הַהִוא (‘that [person]’) agreeing with feminine נֶפֶשׁ. Swete LXX renders אַךְ בַּיּוֹם הָרִאשׁוֹן as ἀπὸ δὲ τῆς ἡμέρας τῆς πρώτης (‘from the first day’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-12-P1",
+      "is_poetry": false,
+      "analytical": "And on the first day [there shall be] a convocation of holiness [holy convocation], and on the seventh day a convocation of holiness shall be for you; no work shall be done on them—only what is eaten by every living-being [person], that alone may be done [prepared] for you.",
+      "literary": "On the first day you shall hold a holy convocation, and on the seventh day a holy convocation. No work shall be done on those days; only what everyone must eat, that alone may be prepared by you.",
+      "dynamic": "Hold a sacred assembly on the first day and another sacred assembly on the seventh day. Do no work on either of those days; the only thing you may do is prepare what each person needs to eat.",
+      "exegetical_note": "Extant in 4Q14. First canonical occurrence of the locked liturgical phrase מִקְרָא־קֹדֶשׁ (H4744 + H6944, ‘holy convocation / sacred assembly’), framing the opening and closing days of the seven-day feast. Unlike the weekly Sabbath (16:23; 35:3), where cooking is barred, festival holy convocations explicitly permit preparing food for human consumption (לְכָל־נֶפֶשׁ, H5315). Swete LXX qualifies מְלָאכָה (‘work’) with λατρευτόν (‘servile / laborious work,’ anticipating Lev 23:7)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-12-P1",
+      "is_poetry": false,
+      "analytical": "And you shall keep [observe] the unleavened-bread, for on [the] substance [very self] of this day I have brought out your hosts from [the] land of Egypt; and you shall keep this day throughout your generations [as] a statute of eternity.",
+      "literary": "Observe the Festival of Unleavened Bread, because on this very day I brought your hosts out of Egypt; keep this day across every generation as an enduring statute.",
+      "dynamic": "Observe the Festival of Unleavened Bread, because on this very day I brought your divisions out of Egypt. Keep this day generation after generation as a permanent regulation.",
+      "exegetical_note": "Extant in 4Q22 (4Q14 breaks off after v. 16). MAJOR LXX CONSONANTAL DIVERGENCE: Swete LXX renders MT אֶת־הַמַּצּוֹת (‘the unleavened bread,’ H4682, metonymically the Festival of Unleavened Bread) as τὴν ἐντολὴν ταύτην (‘this commandment’), reading identical unvocalized consonants המצות as הַמִּצְוָה (‘the commandment’)! Idiom בְּעֶצֶם הַיּוֹם הַזֶּה (lit. ‘in the bone/substance of this day’ = ‘on this very day,’ recurring at vv. 41, 51) links liturgical observance to the exact historical day of liberation. Qatal הוֹצֵאתִי (‘I have brought out’) functions as a prophetic perfect viewing the imminent Exodus as already accomplished (Swete LXX shifts to future ἐξάξω, ‘I will bring out’). Martial noun צִבְאוֹתֵיכֶם (‘your hosts / organized divisions,’ H6635) portrays departing Israel not as fleeing slaves but as a marshaled host."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-12-P1",
+      "is_poetry": false,
+      "analytical": "In the first [month], on [the] fourteenth day of the month in the evening, you shall eat unleavened-bread until [the] twenty-first day of the month in the evening.",
+      "literary": "In the first month, from the fourteenth day of the month at evening, you shall eat unleavened bread until the twenty-first day of the month at evening.",
+      "dynamic": "In the first month, eat unleavened bread from the evening of the fourteenth day until the evening of the twenty-first day.",
+      "exegetical_note": "Extant in 4Q22. Defines the precise seven-day calendar boundaries from sunset of Nisan 14 (the Passover night) through sunset of Nisan 21—marking seven complete evening-to-evening days (cf. Gen 1:5). Locked term מַצֹּת (H4682, ‘unleavened bread’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-12-P1",
+      "is_poetry": false,
+      "analytical": "Seven days leaven shall not be found in your houses; for anyone eating anything-leavened, then that living-being [person] shall be cut-off from [the] congregation of Israel, whether among the sojourner [resident-alien] or among [the] native of the land.",
+      "literary": "For seven days no leaven shall be found in your houses; for whoever eats anything leavened, that person shall be cut off from the congregation of Israel, whether a sojourner or a native of the land.",
+      "dynamic": "For seven days no yeast starter may be found anywhere in your homes. Anyone who eats anything made with yeast must be cut off from the community of Israel, whether a resident alien or a native of the land.",
+      "exegetical_note": "Extant in 4Q22. Maintains the lexical distinction between שְׂאֹר (H7603, ‘leaven / yeast starter’) and Hiphil participle מַחְמֶצֶת (H2557, ‘anything leavened / fermented’). Override OSHB gloss trap on בְּבָתֵּיכֶם (H1004, ‘in your houses’). Pentateuchal Qere Perpetuum הַהִוא recurs here with feminine נֶפֶשׁ (as in v. 15). First canonical occurrence of אֶזְרַח הָאָרֶץ (H249, ‘native of the land,’ lit. one rooted/arising from the soil), paired symmetrically with locked term גֵּר (H1616, ‘sojourner / resident alien’) under the single community (עֵדָה, H5712)—notably transliterated by Swete LXX with the Aramaic loanword γιώραις (from gîyôrāʾ)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-12-P1",
+      "is_poetry": false,
+      "analytical": "Anything-leavened you shall not eat; in all your dwelling-places you shall eat unleavened-bread.’”",
+      "literary": "You shall eat nothing leavened; in all your dwelling places you shall eat unleavened bread.’”",
+      "dynamic": "Eat nothing leavened; wherever you live, you must eat unleavened bread.’”",
+      "exegetical_note": "Extant in 4Q22. Closes Yahweh’s initial Passover and Unleavened Bread legislation (vv. 2–20) with a universal geographical horizon: בְּכֹל מוֹשְׁבֹתֵיכֶם (‘in all your dwelling places,’ H4186; Swete LXX ἐν παντὶ δὲ κατοικητηρίῳ ὑμῶν), ensuring that the feast of unleavened bread (מַצּוֹת, H4682) remains binding wherever Israel settles."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-12-P2",
+      "is_poetry": false,
+      "analytical": "And Moses called for all [the] elders of Israel and said to them, “Draw-out and take for yourselves [from the] flock according to your clans, and slaughter the Passover.",
+      "literary": "Then Moses summoned all the elders of Israel and said to them, “Go and select lambs for yourselves according to your clans, and slaughter the Passover lamb.",
+      "dynamic": "Then Moses called together all the elders of Israel and instructed them, “Go immediately and select animals from the flocks for your families, and slaughter the Passover sacrifice.",
+      "exegetical_note": "WLC opens a paragraph break as Moses relays the blood rite to Israel’s elders (extant in 4Q22). Verb מִשְׁכוּ (H4900 מָשַׁךְ) means either ‘draw out / pull out’ an animal from the flock or intransitively ‘proceed / go’ (as Swete LXX Ἀπελθόντες, ‘going away’). Noun צֹאן (H6629, ‘flock / small livestock’) covers sheep or goats, and locked term הַפָּסַח (H6453, ‘the Passover’) stands metonymically for the Passover victim itself (Swete LXX τὸ πάσχα)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-12-P2",
+      "is_poetry": false,
+      "analytical": "And you shall take a bunch of hyssop and dip [it] in the blood that [is] in the basin, and cause [it] to touch the lintel and the two doorposts from the blood that [is] in the basin; and as for you, none shall go out, each man from [the] doorway of his house, until morning.",
+      "literary": "Take a bunch of hyssop, dip it in the blood that is in the basin, and touch the lintel and the two doorposts with the blood that is in the basin. None of you shall step out through the doorway of his house until morning.",
+      "dynamic": "Take a bunch of hyssop, dip it into the blood in the basin, and brush some of that blood onto the lintel and the two doorposts. None of you may step outside the doorway of your house until morning.",
+      "exegetical_note": "Extant in 4Q22 (breaks off after v. 22 until v. 30). CRITICAL OSHB HOMOGRAPH TRAP & LXX VARIANT: Both occurrences of בַּסַּף (H5592) print false OSHB gloss H5592b (‘threshold; sill’). Context requires homograph H5592a (‘basin / bowl,’ cf. 2 Sam 17:28; 1 Kgs 7:50); however, Swete LXX reads H5592b (παρὰ τὴν θύραν, ‘by the doorway / threshold’), reflecting a genuine ancient homograph ambiguity. First biblical mention of hyssop (אֵזוֹב, H231, Syrian marjoram, Origanum syriacum, prized for ritual sprinkling, Lev 14:4; Ps 51:9 [Eng 51:7]). Hiphil וְהִגַּעְתֶּם (‘cause to touch / apply,’ H5060 נָגַע) echoes Zipporah’s blood-protection rite in 4:25 (וַתַּגַּע). Override OSHB gloss trap on בֵּיתוֹ (H1004, ‘his house’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EXO-12-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH will pass-through to strike Egypt; and when he sees the blood upon the lintel and upon the two doorposts, then YHWH will pass-over the doorway and will not permit the destroyer to come into your houses to strike.",
+      "literary": "For Yahweh will pass through to strike the Egyptians, and when he sees the blood on the lintel and on the two doorposts, Yahweh will pass over the doorway and will not allow the destroyer to enter your houses to strike you.",
+      "dynamic": "When Yahweh passes through to strike Egypt and sees the blood on the lintel and the two doorposts, Yahweh will pass over that doorway and will not allow the destroyer to enter your homes and strike you down.",
+      "exegetical_note": "Contains 2× H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’). Override OSHB gloss traps on עַל (H5921, 3×) and בָּתֵּיכֶם (H1004, ‘your houses’). Deliberate verbal contrast: Yahweh passes through (וְעָבַר, H5674) to strike (לִנְגֹּף, H5062) Egypt, yet passes over (וּפָסַח, H6452—here clearly guarding/shielding the threshold!) so he does not permit הַמַּשְׁחִית (‘the destroyer,’ Hiphil participle of שָׁחַת H7843 functioning as Yahweh’s destroying envoy; Swete LXX τὸν ὀλεθρεύοντα, directly echoed in Heb 11:28 and 1 Cor 10:10) to enter Israelite doorways. Notably, Swete LXX renders וּפָסַח here with παρελεύσεται (‘will pass by’) rather than σκεπάσω (‘cover/shield’) as in vv. 13 and 27."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EXO-12-P2",
+      "is_poetry": false,
+      "analytical": "And you [pl.] shall keep this word [matter] as a statute for you [sg.] and for your [sg.] sons forever.",
+      "literary": "You shall observe this rite as a statute for you and for your children forever.",
+      "dynamic": "You must keep this observance as a permanent statute for yourselves and for your descendants forever.",
+      "exegetical_note": "Locked Pentateuch terms: שָׁמַר (H8104, ‘keep / observe’), דָּבָר (H1697, ‘word / matter / rite’), and חֹק (H2706, ‘statute / decree’; Swete LXX νόμιμον). Note the characteristic Deuteronomic-style shift from 2mp וּשְׁמַרְתֶּם (‘you [pl.] shall keep’) to collective 2ms לְךָ וּלְבָנֶיךָ (‘for you [sg.] and for your sons/children’), addressing all Israel as a single enduring covenant household."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EXO-12-P2",
+      "is_poetry": false,
+      "analytical": "And it shall be, when you come into the land which YHWH will give to you just as he has spoken, then you shall keep this service.",
+      "literary": "And when you enter the land that Yahweh will give you, just as he has promised, you shall keep this service.",
+      "dynamic": "When you enter the land that Yahweh has promised to give you, continue to observe this sacred service.",
+      "exegetical_note": "Thematic climax of the Exodus עֲבֹדָה wordplay: the exact noun הָעֲבֹדָה (H5656) that described Egypt’s crushing slave labor in 1:14, 2:23, and 6:6 is now redeemed into Israel’s joyful covenant worship (‘this service / liturgy’; Swete LXX τὴν λατρίαν ταύτην). Locked terms שָׁמַר (H8104, ‘keep’) and אֶרֶץ (H776, ‘land’). Even before leaving Egypt, Israel’s liturgy is oriented toward the promised inheritance (cf. 6:8)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EXO-12-P2",
+      "is_poetry": false,
+      "analytical": "And it shall be, when your sons say to you, ‘What [is] this service to you?’",
+      "literary": "And when your children ask you, ‘What does this service mean to you?’",
+      "dynamic": "And when your children ask you, ‘What does this ceremony mean to you?’",
+      "exegetical_note": "The Torah’s first intergenerational catechism question (paired with 13:8, 14 and Deut 6:20, and later foundational to the Passover Haggadah’s Four Sons liturgy). Noun בְּנֵיכֶם (‘your sons / children’) addresses the rising generation in the land, while הָעֲבֹדָה (H5656, ‘service / liturgy’) repeats the redeemed-service keyword from v. 25."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EXO-12-P2",
+      "is_poetry": false,
+      "analytical": "then you shall say, ‘A sacrifice of Passover it [is] to YHWH, who passed-over the houses of [the] sons of Israel in Egypt when he struck Egypt, but our houses he delivered.’” And the people bowed-down and prostrated-themselves.",
+      "literary": "you shall say, ‘It is the sacrifice of Yahweh’s Passover, for he passed over the houses of the people of Israel in Egypt when he struck the Egyptians, and he spared our houses.’” And the people bowed low and worshiped.",
+      "dynamic": "you are to answer them, ‘It is the Passover sacrifice to Yahweh, because he passed over the homes of the Israelites in Egypt when he struck down the Egyptians, and he rescued our households.’” Then the people bowed down and worshiped.",
+      "exegetical_note": "Explicitly links locked noun פֶּסַח (H6453, ‘Passover’) with locked verb פָּסַח (H6452, ‘passed over’; Swete LXX ἐσκέπασεν, ‘shielded/covered’) alongside locked term זֶבַח (H2077, ‘sacrifice’). CRITICAL OSHB/LEXICAL PAIR: Hiphil הִצִּיל (H5337 נָצַל) means ‘delivered / rescued / spared’ (overriding OSHB’s Piel gloss ‘strip; plunder’), creating deliberate root irony with Piel וַיְנַצְּלוּ (‘they plundered’ Egypt) in v. 36! Override OSHB gloss traps on בָּתֵּי/בָּתֵּינוּ (H1004, ‘houses’) and הָעָם (H5971, ‘the people’). Collective singular הָעָם governs singular Qal וַיִּקֹּד (‘bowed down low,’ H6915) followed immediately by plural Hishtaphel וַיִּשְׁתַּחֲוּוּ (‘prostrated themselves / worshiped,’ H7812), echoing Israel’s response of faith at 4:31."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EXO-12-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel went and did [it]; just as YHWH had commanded Moses and Aaron, so they did.",
+      "literary": "Then the people of Israel went and did so; just as Yahweh had commanded Moses and Aaron, so they did.",
+      "dynamic": "The Israelites went out and carried out every instruction; they did exactly what Yahweh had commanded Moses and Aaron.",
+      "exegetical_note": "Emphatic compliance formula (וַיַּעֲשׂוּ ... כַּאֲשֶׁר צִוָּה יְהוָה ... כֵּן עָשׂוּ), echoing Noah’s obedience (Gen 6:22; 7:5) and mirrored at 12:50 to frame the deliverance narrative. Override OSHB gloss trap on כֵּן (H3651, ‘so / thus,’ not ‘forasmuch as’). Swete LXX omits ‘and Aaron’ here (retaining both Moses and Aaron in v. 50)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EXO-12-P3",
+      "is_poetry": false,
+      "analytical": "And it came to pass at [the] middle of the night that YHWH struck every firstborn in [the] land of Egypt, from [the] firstborn of Pharaoh who sat upon his throne even to [the] firstborn of the captive who [was] in [the] house of the pit [dungeon], and every firstborn of livestock.",
+      "literary": "At midnight Yahweh struck down every firstborn in the land of Egypt, from the firstborn of Pharaoh who sat on his throne to the firstborn of the captive who was in the dungeon, and every firstborn of the livestock.",
+      "dynamic": "At midnight Yahweh struck down every firstborn throughout the land of Egypt—from the firstborn son of Pharaoh who sat on his throne down to the firstborn of the prisoner locked in the dungeon, along with every firstborn among the livestock.",
+      "exegetical_note": "WLC opens a paragraph break for the decisive midnight strike fulfilling 11:4–5. Fronted subject וַיהוָה הִכָּה (‘and YHWH himself struck’) underscores Yahweh’s direct judicial sovereignty. Override OSHB gloss traps on עַל (H5921, ‘on’) and בְּבֵית (H1004, ‘in the house of’). Compare the social merism with 11:5: whereas 11:5 paired Pharaoh’s throne with ‘the slave girl behind the handmill,’ 12:29 pairs Pharaoh’s throne with הַשְּׁבִי אֲשֶׁר בְּבֵית הַבּוֹר (‘the captive in the house of the pit [dungeon],’ H7628 + H953—evoking Joseph’s Egyptian pit/prison in Gen 40:15; 41:14). Swete LXX renders collective הַשְּׁבִי as feminine τῆς αἰχμαλωτίδος (‘the female captive’)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "EXO-12-P3",
+      "is_poetry": false,
+      "analytical": "And Pharaoh arose [in the] night, he and all his servants and all Egypt; and there was a great outcry in Egypt, for there was not a house where there was not a dead [one] there.",
+      "literary": "Pharaoh rose in the night—he, all his officials, and all Egypt—and a great outcry broke out across Egypt, for not a single house was without a death.",
+      "dynamic": "Pharaoh got up during the night, along with all his officials and all the Egyptians, and a loud wail of grief swept across Egypt, because there was not a single house without someone lying dead.",
+      "exegetical_note": "Qumran 4Q22 resumes here (12:30–32). Override severe OSHB gloss traps on וַיָּקָם (H6965 קוּם, ‘arose / got up,’ not ‘Leb Qamay’!) and בַּיִת (H1004, ‘house,’ not ‘between’). Exact fulfillment of Moses’s prophecy in 11:6 (צְעָקָה גְדֹלָה, ‘a great outcry’). Active participle מֵת (‘a dead person’) with double existential negation (אֵין בַּיִת אֲשֶׁר אֵין־שָׁם מֵת) conveys the total universality of Egypt’s bereavement (Swete LXX expands בְּמִצְרָיִם to ἐν πάσῃ γῇ Αἰγύπτῳ, ‘in all the land of Egypt’)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "EXO-12-P3",
+      "is_poetry": false,
+      "analytical": "And he called to Moses and to Aaron [in the] night and said, “Rise-up, go-out from [the] midst of my people, both you and [the] sons of Israel; and go, serve YHWH according to your speaking!",
+      "literary": "Then he summoned Moses and Aaron by night and said, “Rise up, go out from among my people, both you and the people of Israel! Go, serve Yahweh, as you have said!",
+      "dynamic": "During the night Pharaoh summoned Moses and Aaron and cried out, “Get up and leave my people at once—both you and all the Israelites! Go and worship Yahweh, just as you requested!",
+      "exegetical_note": "Qumran 4QExodᶜ (4Q14) resumes here (12:31–48) alongside 4Q22 (12:30–32). Override OSHB gloss traps on קוּמוּ (H6965, ‘Rise up!’—not ‘Leb Qamay’!) and עַמִּי (H5971, ‘my people,’ not ‘kinsman’). Four rapid, staccato imperatives (קוּמוּ צְּאוּ ... וּלְכוּ עִבְדוּ) capture Pharaoh’s utter capitulation—ironically reversing his earlier ban on ever seeing Moses’s face again (10:28–29) and finally conceding Israel’s core demand to serve/worship (עָבַד, H5647) Yahweh. Swete LXX explicitly inserts Φαραώ as subject and expands אֶת־יְהוָה to Κυρίῳ τῷ θεῷ ὑμῶν (‘the Lord your God’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "EXO-12-P3",
+      "is_poetry": false,
+      "analytical": "Both your flocks and your herds take, just as you have spoken, and go; and bless also me!”",
+      "literary": "Take both your flocks and your herds, as you have said, and be gone; and bless me also!”",
+      "dynamic": "Take your flocks and your herds too, just as you asked, and leave—and please bless me as well!”",
+      "exegetical_note": "Extant in 4Q14 and 4Q22. Stunning theological climax to Pharaoh’s defeat: the monarch who once demanded ‘Who is Yahweh?’ (5:2) and tried to retain Israel’s livestock as collateral (10:24) now surrenders every flock and herd (צֹאן and בָּקָר) and pleads for blessing (locked verb בָּרַךְ, H1288: וּבֵרַכְתֶּם גַּם־אֹתִי, ‘and bless me also!’), echoing the Abrahamic promise that nations seek blessing through Israel (Gen 12:3; 47:7, 10)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "EXO-12-P3",
+      "is_poetry": false,
+      "analytical": "And Egypt grew-strong [pressed hard] upon the people to hasten to send them away from the land, for they said, “All of us [are] dying [dead]!”",
+      "literary": "And the Egyptians urged the people strongly to hasten their departure from the land, for they said, “We shall all be dead!”",
+      "dynamic": "The Egyptians urgently pressed the Israelites to leave the country as fast as possible, crying, “Otherwise we will all be dead!”",
+      "exegetical_note": "Extant in 4Q14. Masterful Hebrew root irony on חָזַק (H2388): throughout Plagues 1–9, Pharaoh’s heart ‘grew strong/hard’ (חָזַק) refusing to send Israel away; now Egypt itself ‘grew strong [pressed hard]’ (feminine singular וַתֶּחֱזַק with collective מִצְרַיִם) to hasten sending them out (לְשַׁלְּחָם)! Override OSHB gloss traps on עַל (H5921) and הָעָם (H5971, ‘the people’). Participial exclamation כֻּלָּנוּ מֵתִים (‘all of us are dead/dying’; Swete LXX Πάντες ἡμεῖς ἀποθνήσκομεν) expresses imminent dread of national annihilation."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "EXO-12-P3",
+      "is_poetry": false,
+      "analytical": "So the people lifted-up its dough before it was leavened, their kneading-troughs bound-up in their cloaks upon their shoulder.",
+      "literary": "So the people took up their dough before it was leavened, with their kneading bowls wrapped in their cloaks upon their shoulders.",
+      "dynamic": "So the people gathered up their bread dough before it could rise, wrapped their kneading bowls in their cloaks, and carried them on their shoulders.",
+      "exegetical_note": "Extant in 4Q14 and 4Q22 (4Q22 resumes for 12:34–38). Override OSHB gloss traps on הָעָם (H5971, ‘the people’) and עַל (H5921, ‘upon’). Note the idiomatic shift from singular collective הָעָם / בְּצֵקוֹ (‘the people / its dough’) to plural possessive suffixes on מִשְׁאֲרֹתָם (‘their kneading bowls/troughs,’ H4863, shallow wooden or earthenware mixing bowls), בְּשִׂמְלֹתָם (‘in their outer cloaks,’ H8071), and distributive singular עַל־שִׁכְמָם (‘on their shoulder’)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "EXO-12-P3",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel did according to [the] word of Moses, and they asked from Egypt articles of silver and articles of gold and garments.",
+      "literary": "The people of Israel had also done as Moses told them, for they had asked the Egyptians for articles of silver and gold and for clothing.",
+      "dynamic": "The Israelites had already done as Moses instructed: they had asked the Egyptians for articles of silver and gold as well as clothing.",
+      "exegetical_note": "Extant in 4Q14 and 4Q22. Disjunctive vav + subject + Qatal (וּבְנֵי־יִשְׂרָאֵל עָשׂוּ) introduces a brief pluperfect flashback explaining how the command of 3:22 and 11:2 was carried out. Verb וַיִּשְׁאֲלוּ (H7592 שָׁאַל) strictly means ‘asked / requested,’ never ‘borrowed.’ Here שְׂמָלֹת (‘garments / clothing,’ H8071) joins silver and gold, matching 3:22."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "EXO-12-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH had given the favor [grace] of the people in [the] eyes of Egypt, so that they granted-their-request; and they plundered Egypt.",
+      "literary": "And Yahweh had given the people favor in the sight of the Egyptians, so that they let them have what they asked. Thus they plundered the Egyptians.",
+      "dynamic": "Yahweh had given the Israelites favor in the eyes of the Egyptians, so the Egyptians gave them whatever they asked for. In this way the Israelites plundered Egypt.",
+      "exegetical_note": "Extant in 4Q14 and 4Q22. Locked term חֵן (H2580, ‘favor / grace’); override OSHB gloss traps on הָעָם (H5971, ‘people’) and בְּעֵינֵי (H5869a, ‘in the eyes of,’ not ‘spring’). Rare Hiphil וַיַּשְׁאִלוּם (from שָׁאַל H7592, lit. ‘they caused them to ask / granted their request’; Swete LXX ἔχρησαν αὐτοῖς, ‘supplied/lent to them’) explains how the transfer happened willingly, while Piel וַיְנַצְּלוּ (H5337 נָצַל, ‘they plundered / stripped’; Swete LXX ἐσκύλευσαν) forms an unmistakable Hebrew wordplay with Hiphil הִצִּיל (‘delivered/spared’) in v. 27—Yahweh rescued Israel and despoiled Egypt without Israel lifting a sword (fulfilling Gen 15:14 and Exod 3:22)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "EXO-12-P4",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel set-out from Rameses to Succoth, about six hundred thousand on-foot, the men, apart from dependents [children].",
+      "literary": "And the people of Israel journeyed from Rameses to Succoth, about six hundred thousand men on foot, besides children.",
+      "dynamic": "The Israelites set out from Rameses toward Succoth—about six hundred thousand men traveling on foot, in addition to women and children.",
+      "exegetical_note": "WLC opens a paragraph break launching the actual Exodus march (extant in 4Q14 and 4Q22). Override OSHB gloss trap on proper toponym סֻכֹּתָה (H5523 with directional he: ‘to Succoth,’ not ‘booths’—eastern Delta staging post, likely Tell el-Maskhuta, Egyptian Ṯkw). Toponym מֵרַעְמְסֵס (H7486, vocalized Rameses here as in Gen 47:11; cf. Raamses in Exod 1:11) marks the eastern Delta capital Pi-Ramesses. Noun הַגְּבָרִים (H1397) denotes able-bodied adult males walking on foot (רַגְלִי, H7273), contrasted with טַף (H2945, ‘children / non-combatant family dependents’). TEXTUAL & NUMERICAL NOTE: All three tiers faithfully render MT שֵׁשׁ־מֵאוֹת אֶלֶף (‘six hundred thousand,’ matching Swete LXX ἑξακοσίας χιλιάδας and Num 1:46; 2:32); exegetes have long noted that אֶלֶף (H505) can denote either the exact numeral ‘thousand’ or a tribal ‘clan / military unit’ (cf. Judg 6:15; 1 Sam 10:19), though the census totals in Numbers clearly sum the figures arithmetically as thousands."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "EXO-12-P4",
+      "is_poetry": false,
+      "analytical": "And also a great mixed-multitude went-up with them, and flocks and herds—exceedingly heavy [abundant] livestock.",
+      "literary": "A mixed multitude also went up with them, along with vast numbers of livestock—both flocks and herds.",
+      "dynamic": "A large mixed crowd of other people also went up with them, along with vast flocks and herds of livestock.",
+      "exegetical_note": "Extant in 4Q14 and 4Q22 (the final extant verse of 4Q22 in ch. 12—lacunose from 12:39 through 13:2!). Override OSHB gloss trap on רַב (H7227, ‘great / numerous,’ not ‘chief’). Phrase עֵרֶב רַב (H6154 + H7227, ‘a great mixed multitude’; Swete LXX ἐπίμικτος πολύς) reveals that non-Israelite fellow travelers—likely intermarried Egyptians and other Semitic laborers—joined Israel’s Exodus (cf. Num 11:4). Adjective כָּבֵד (‘heavy / abundant,’ H3515) echoes Abraham’s wealth leaving Egypt in Gen 13:2."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "EXO-12-P4",
+      "is_poetry": false,
+      "analytical": "And they baked the dough which they had brought out from Egypt [into] cakes of unleavened-bread, for it had not been leavened, because they were driven-out from Egypt and were not able to linger, and also provisions they had not made for themselves.",
+      "literary": "From the dough they had brought out of Egypt they baked unleavened cakes; it had not risen, because they were forced out of Egypt and could not linger, nor had they packed provisions for themselves.",
+      "dynamic": "They baked the dough they had brought out of Egypt into flat loaves of unleavened bread. The dough had not risen because they had been driven out of Egypt so suddenly that they had no time to delay or even prepare food for the journey.",
+      "exegetical_note": "Extant in 4Q14 (4Q22 is lacunose here). Locked term מַצּוֹת (H4682, ‘unleavened bread’) in עֻגֹת מַצּוֹת (‘unleavened hearth-cakes,’ H5692 + H4682), anchoring the historical etiology of Unleavened Bread directly in Egypt’s sudden expulsion. Pual גֹרְשׁוּ (‘they were driven out,’ H1644) fulfills Yahweh’s word in 11:1 (גָּרֵשׁ יְגָרֵשׁ). Rare Hithpalpel infinitive לְהִתְמַהְמֵהַּ (H4102, ‘to linger / tarry’) recalls Lot’s flight from Sodom (Gen 19:16). Swete LXX adds εἰς τὴν ὁδόν (‘for the road/journey’) at the end."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "EXO-12-P4",
+      "is_poetry": false,
+      "analytical": "And [the] dwelling [sojourn] of [the] sons of Israel, which they dwelt in Egypt, [was] thirty years and four hundred years.",
+      "literary": "Now the time that the people of Israel lived in Egypt was four hundred and thirty years.",
+      "dynamic": "The length of time that the Israelites had lived in Egypt was four hundred and thirty years.",
+      "exegetical_note": "MAJOR PENTATEUCHAL TEXT-CRITICAL & CHRONOLOGICAL CRUX (FOUR WITNESS TRADITIONS): (1) Masoretic Text (WLC, followed across all three tiers): strictly 430 years lived in Egypt alone (שְׁלֹשִׁים שָׁנָה וְאַרְבַּע מֵאוֹת שָׁנָה). (2) Qumran 4QExodᶜ (4Q14, DJD XII): crucially extant at 12:40 and confirms MT’s 430 years in Egypt alone (without Canaan!), with micro-variant בארץ מצרים (‘in the land of Egypt’); note 4Q22 breaks off at 12:38 and 4Q11 is lacunose at 12:40 (resuming at 12:42). (3) Samaritan Pentateuch (SP) and LXX Codex Alexandrinus (A): harmonize the span with Gen 15:13–16 and the four generations of Exod 6:16–20 by expanding to 430 years ‘in the land of Canaan and in the land of Egypt’ (SP also adds ואבתם, ‘and their fathers’)—the exact chronological tradition echoed by Paul in Gal 3:17 (counting 430 years from Abraham’s promise to Sinai). (4) Swete LXX (Codex Vaticanus B base): uniquely reads 435 years in both 12:40 and 12:41 (ἐν γῇ Αἰγύπτῳ καὶ ἐν γῇ Χανάαν ἔτη τετρακόσια τριάκοντα πέντε)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "EXO-12-P4",
+      "is_poetry": false,
+      "analytical": "And it came to pass at [the] end of thirty years and four hundred years—and it came to pass on [the] substance [very self] of this day—all [the] hosts of YHWH went out from [the] land of Egypt.",
+      "literary": "At the end of four hundred and thirty years, on that very day, all the hosts of Yahweh went out from the land of Egypt.",
+      "dynamic": "At the end of the four hundred and thirty years, on that very day, all the divisions of Yahweh marched out of the land of Egypt.",
+      "exegetical_note": "Extant in 4Q14. Doubled narrative hinge וַיְהִי ... וַיְהִי with בְּעֶצֶם הַיּוֹם הַזֶּה (‘on this/that very day,’ matching vv. 17 and 51) heightens the solemnity of covenant fulfillment to the exact day. Remarkably, whereas v. 17 called Israel ‘your hosts’ (צִבְאוֹתֵיכֶם), v. 41 elevates the departing nation to כָּל־צִבְאוֹת יְהוָה (‘all the hosts of Yahweh’). Swete LXX (Codex Vaticanus B) again prints 435 years (τετρακόσια τριάκοντα πέντε ἔτη) and appends νυκτός (‘by night’) at the close of the verse."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "EXO-12-P4",
+      "is_poetry": false,
+      "analytical": "A night of watchings [vigil] it [was] for YHWH to bring them out from [the] land of Egypt; this very night [is] for YHWH [a night of] watchings [vigil] for all [the] sons of Israel throughout their generations.",
+      "literary": "It was a night of watching by Yahweh, to bring them out of the land of Egypt; so this same night is a night of watching kept to Yahweh by all the people of Israel throughout their generations.",
+      "dynamic": "Because Yahweh kept watch that night to bring them out of the land of Egypt, this same night belongs to Yahweh as a night of solemn vigil for all the Israelites, generation after generation.",
+      "exegetical_note": "Contains 2× H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’). Qumran 4QpaleoGen-Exodˡ (4Q11, DJD IX) resumes here (12:42–46) alongside 4Q14. Plural of intensity שִׁמֻּרִים (H8107, ‘watching / vigil / observance,’ from root שָׁמַר ‘keep/guard’; Swete LXX προφυλακή) occurs ONLY twice in the entire Hebrew Bible—both in this verse! The syntax highlights reciprocal faithfulness: first it was a night of vigilant keeping by Yahweh to deliver Israel; therefore it forever remains a night of vigilant remembrance kept to Yahweh by every generation of Israel."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "EXO-12-P5",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses and Aaron, “This [is the] statute of the Passover: no son of foreignness [foreigner] shall eat of it.",
+      "literary": "And Yahweh said to Moses and Aaron, “This is the statute of the Passover: no foreigner shall eat of it,",
+      "dynamic": "Yahweh then said to Moses and Aaron, “These are the regulations for the Passover: no foreigner may eat of it.",
+      "exegetical_note": "WLC opens a paragraph break for the covenant-membership regulations of the Passover meal (vv. 43–50), extant in both 4Q11 and 4Q14. Locked Pentateuch terms: חֻקַּת (H2708, ‘statute / ordinance’; Swete LXX ὁ νόμος) and הַפָּסַח (H6453, ‘the Passover’). Idiom בֶּן־נֵכָר (lit. ‘son of foreignness,’ H1121 + H5236; Swete LXX ἀλλογενής) designates a non-covenanted foreigner remaining outside Israel’s religious community, contrasted sharply with the circumcised resident alien (גֵּר) welcomed on equal terms in vv. 48–49."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "EXO-12-P5",
+      "is_poetry": false,
+      "analytical": "But every slave of a man, a purchase of silver, when you have circumcised him, then he may eat of it.",
+      "literary": "but every slave who has been bought for money may eat of it after you have circumcised him.",
+      "dynamic": "However, any male slave who has been purchased with money may eat of it once you have circumcised him.",
+      "exegetical_note": "Extant in 4Q11 and 4Q14. Directly extends the Abrahamic covenant rule of Gen 17:12–13, 23, 27 (מִקְנַת־כָּסֶף, ‘purchase of silver/money,’ H4736 + H3701) into Passover participation: covenant inclusion is governed not by ethnicity or social class, but by the covenant sign of circumcision (וּמַלְתָּה, 2ms Weqatal of מוּל H4135 with fuller -תָּה orthography). Locked term עֶבֶד (H5650, ‘slave / servant’)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "EXO-12-P5",
+      "is_poetry": false,
+      "analytical": "A temporary-resident and a hired-worker shall not eat of it.",
+      "literary": "A temporary resident or a hired worker shall not eat of it.",
+      "dynamic": "No temporary resident or hired worker may eat of it.",
+      "exegetical_note": "Extant in 4Q11 and 4Q14. Pairs תּוֹשָׁב (H8453, ‘temporary resident / transient settler’; Swete LXX πάροικος) with שָׂכִיר (H7916, ‘hired worker / day laborer’; Swete LXX μισθωτός)—outsiders not permanently integrated into the Israelite household or bound by circumcision (contrast the circumcised גֵּר in v. 48)."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "EXO-12-P5",
+      "is_poetry": false,
+      "analytical": "In one house it shall be eaten; you [sg.] shall not bring-out from the house any of the flesh outside, and a bone you [pl.] shall not break in it.",
+      "literary": "It shall be eaten in one house; you shall not carry any of the flesh outside the house, and you shall not break any of its bones.",
+      "dynamic": "The meal must be eaten inside a single house; do not take any of the meat outside the house, and do not break any of its bones.",
+      "exegetical_note": "Extant in 4Q11 (the final extant verse of 4Q11 in ch. 12) and 4Q14. Override OSHB gloss trap on both occurrences of בַּיִת (H1004, ‘house,’ not ‘between’). Locked term בָּשָׂר (H1320, ‘flesh / meat’). Notice the shift from 2ms לֹא־תוֹצִיא to 2mp לֹא תִשְׁבְּרוּ (Swete LXX levels both to plural). Preserving the sacrificial animal intact as one unbroken whole (וְעֶצֶם לֹא תִשְׁבְּרוּ־בוֹ, echoed in Num 9:12 and Ps 34:21 [Eng 34:20]) symbolizes Israel’s household unity and is explicitly cited as fulfilled in the crucifixion of Jesus in John 19:36 (Ὀστοῦν οὐ συντριβήσεται αὐτοῦ)."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "EXO-12-P5",
+      "is_poetry": false,
+      "analytical": "All [the] congregation of Israel shall perform [keep] it.",
+      "literary": "All the congregation of Israel shall keep it.",
+      "dynamic": "The entire community of Israel must celebrate it.",
+      "exegetical_note": "Extant in 4Q14. Locked term עֵדָה (H5712, ‘congregation / community’). Singular collective subject כָּל־עֲדַת יִשְׂרָאֵל takes a plural verb יַעֲשׂוּ (‘they shall perform / keep it’; Swete LXX harmonizes to singular ποιήσει), underscoring both national solidarity and universal participation."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "EXO-12-P5",
+      "is_poetry": false,
+      "analytical": "And when a sojourner [resident-alien] sojourns with you and would keep a Passover to YHWH, let every male belonging to him be circumcised, and then he may draw-near to keep it, and he shall be like [the] native of the land; but no uncircumcised [one] shall eat of it.",
+      "literary": "If a sojourner resides with you and wishes to keep the Passover to Yahweh, let all his males be circumcised; then he may draw near to keep it, and he shall be as a native of the land. But no uncircumcised person shall eat of it.",
+      "dynamic": "If a resident alien living among you wants to celebrate the Passover to Yahweh, all the males in his household must first be circumcised. Then he may come forward to observe it and will be treated just like a native-born citizen of the land. However, no uncircumcised person may eat of it.",
+      "exegetical_note": "Extant in 4Q14 (the final extant verse of 4Q14 in ch. 12). CRITICAL OSHB HOMOGRAPH TRAP: Verb יָגוּר is H1481a (‘sojourn / live as a resident alien’), NOT H1481c (‘dread; be afraid’)! Locked terms גֵּר (H1616, ‘sojourner / resident alien’; Swete LXX προσήλυτος, ‘proselyte’) and פֶּסַח (H6453, ‘Passover’). Niphal infinitive absolute הִמּוֹל (H4135 מוּל) acts as a solemn imperative (‘every male must be circumcised,’ echoing Gen 17:10), opening full covenant citizenship (כְּאֶזְרַח הָאָרֶץ, ‘like a native of the land,’ H249) to non-Israelites who embrace Yahweh’s covenant."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "EXO-12-P5",
+      "is_poetry": false,
+      "analytical": "One instruction [law] shall be for the native and for the sojourner [resident-alien] who sojourns in your midst.”",
+      "literary": "There shall be one law for the native and for the sojourner who resides among you.”",
+      "dynamic": "The same law applies both to the native-born Israelite and to the resident alien living among you.”",
+      "exegetical_note": "First occurrence of the locked Pentateuch keyword תּוֹרָה (H8451, ‘instruction / law / Torah’; Swete LXX νόμος) in the book of Exodus (2nd in the Torah after Gen 26:5). Override OSHB homograph trap on participle הַגָּר (H1481a, ‘who sojourns,’ not H1481c ‘dread’). Masculine verb יִהְיֶה with feminine noun תּוֹרָה exemplifies standard impersonal/generalized Hebrew concord. Establishes a landmark biblical principle of legal equality between native citizen (אֶזְרָח) and resident alien (גֵּר; cf. Lev 24:22; Num 15:15–16)."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "EXO-12-P5",
+      "is_poetry": false,
+      "analytical": "And all [the] sons of Israel did [so]; just as YHWH had commanded Moses and Aaron, so they did.",
+      "literary": "All the people of Israel did so; just as Yahweh had commanded Moses and Aaron, so they did.",
+      "dynamic": "All the Israelites obeyed; they did exactly what Yahweh had commanded Moses and Aaron.",
+      "exegetical_note": "Exact literary echo of the compliance formula in v. 28—now adding כָּל (‘all’) and repeating the object marker אֶת before Aaron—bringing the Passover instructions and execution to complete closure. Override OSHB gloss trap on כֵּן (H3651, ‘so / thus,’ not ‘forasmuch as’)."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "EXO-12-P5",
+      "is_poetry": false,
+      "analytical": "And it came to pass on [the] substance [very self] of this day [that] YHWH brought out [the] sons of Israel from [the] land of Egypt according to their hosts.",
+      "literary": "And on that very day Yahweh brought the people of Israel out of the land of Egypt by their hosts.",
+      "dynamic": "And on that very day Yahweh led the Israelites out of the land of Egypt, organized by their divisions.",
+      "exegetical_note": "WLC sets a dedicated paragraph break for this solemn concluding coda of ch. 12. Repeats the threefold ch. 12 refrain בְּעֶצֶם הַיּוֹם הַזֶּה (‘on this/that very day,’ vv. 17, 41, 51) and closes with the military-order phrase עַל־צִבְאֹתָם (‘by/according to their hosts/divisions,’ H6635; override OSHB gloss trap on עַל H5921; Swete LXX σὺν δυνάμει αὐτῶν, ‘with their force/host’), echoing Yahweh’s commission in 6:26 and 7:4."
+    }
+  ]
+}

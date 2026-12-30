@@ -1,0 +1,218 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 49,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-49-P1",
+      "title": "Summons to All Peoples to Hear a Wisdom Riddle",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "PSA-49-P2",
+      "title": "The Futility of Trusting in Wealth Against Death",
+      "start_verse": 6,
+      "end_verse": 13
+    },
+    {
+      "id": "PSA-49-P3",
+      "title": "Sheol’s Claim on the Rich, God’s Ransom of the Faithful, and Final Warning",
+      "start_verse": 14,
+      "end_verse": 21
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-49-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster]. Of [the] sons of Korah. A psalm [melody].",
+      "literary": "For the choirmaster. Of the sons of Korah. A psalm.",
+      "dynamic": "For the choir director. Of the sons of Korah. A psalm.",
+      "exegetical_note": "Masoretic paragraph start; MT 49:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 49:2–21 = EV 49:1–20; Swete 48:1–21 aligns 1:1 with MT). Closes the initial Book II Korahite wisdom-and-Zion cluster (Psalms 42–49) within the Elohistic Psalter (0 occurrences of יְהוָה, 2 of אֱלֹהִים in vv. 8, 16), featuring 3 occurrences of שְׁאוֹל (vv. 15 [2×], 16), 2 occurrences of סֶלָה (vv. 14, 16), and 1 Masoretic Ketiv/Qere pair (v. 15). WLC marks a paseq after לַמְנַצֵּחַ; Swete 48:1 (Εἰς τὸ τέλος· τοῖς υἱοῖς Κόρε ψαλμός.) matches MT closely."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-49-P1",
+      "is_poetry": true,
+      "analytical": "Hear this, all the peoples;\ngive-ear, all [the] inhabitants of [the] world,",
+      "literary": "Hear these words, all you peoples;\nlend your ear, every dweller in the world,",
+      "dynamic": "Listen closely to this, all you peoples;\npay attention, everyone living across the world,",
+      "exegetical_note": "MT 49:2 [EV 49:1]; Swete 48:2 (Ἀκούσατε ταῦτα, πάντα τὰ ἔθνη, ἐνωτίσασθε, πάντες οἱ κατοικοῦντες τὴν οἰκουμένην,). Universal wisdom summons pairing Qal imperative שִׁמְעוּ (‘hear,’ H8085) with Hiphil imperative הַאֲזִינוּ (‘give ear,’ אָזַן H238; cf. Deut 32:1; Mic 1:2). Poetic noun חֶלֶד (‘duration, fleeting world, inhabited world,’ H2465, 5× OT; cf. Ps 17:14; 39:6; Swete τὴν οἰκουμένην) subtly foreshadows the psalm’s central theme of mortal transience."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-49-P1",
+      "is_poetry": true,
+      "analytical": "both sons of humankind [lowborn] and sons of a man [highborn],\ntogether, rich and needy.",
+      "literary": "both lowborn and highborn alike,\nrich and needy side by side.",
+      "dynamic": "both ordinary folk and people of high rank,\nwealthy and poor alike.",
+      "exegetical_note": "MT 49:3 [EV 49:2]; Swete 48:3 (οἵ τε γηγενεῖς καὶ οἱ υἱοὶ τῶν ἀνθρώπων, ἐπὶ τὸ αὐτὸ πλούσιος καὶ πένης.). Classic Hebrew sociological merism contrasting בְּנֵי אָדָם (‘sons of humankind,’ i.e. commoners/lowborn, H120) with בְּנֵי־אִישׁ (‘sons of a man of standing,’ i.e. nobles/highborn, H376; cf. Ps 4:3; 62:10; Swete renders γηγενεῖς ‘earthborn’ vs. υἱοὶ τῶν ἀνθρώπων). Colon 2 pairs עָשִׁיר (‘rich,’ H6223) and אֶבְיוֹן (‘needy, poor,’ H34) under adverb יַחַד (‘together,’ H3162), announcing a truth that levels every human station."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-49-P1",
+      "is_poetry": true,
+      "analytical": "My mouth will speak wisdoms,\nand [the] meditation of my heart [will be] understandings.",
+      "literary": "My mouth will utter words of wisdom,\nand the musing of my heart will bring deep insight.",
+      "dynamic": "My mouth will speak profound wisdom,\nand the reflections of my heart will bring clear understanding.",
+      "exegetical_note": "MT 49:4 [EV 49:3]; Swete 48:4 (τὸ στόμα μου λαλήσει σοφίαν, καὶ ἡ μελέτη τῆς καρδίας μου σύνεσιν.). Employs intensive abstract feminine plurals חָכְמוֹת (‘wisdoms / supreme wisdom,’ H2454, cf. Prov 1:20; 9:1) and תְבוּנוֹת (‘understandings / deep insight,’ H8394; Swete renders both singular). Feminine construct הָגוּת (‘meditation, musing,’ H1900, from הָגָה ‘murmur, ponder’) is a biblical hapax legomenon."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-49-P1",
+      "is_poetry": true,
+      "analytical": "I will incline to a proverb my ear;\nI will open with [the] lyre my riddle.",
+      "literary": "I will bend my ear to a wise proverb;\nwith the lyre’s music I will lay open my riddle.",
+      "dynamic": "I will tune my ear to a wise saying,\nand while the lyre plays I will unpack my riddle.",
+      "exegetical_note": "MT 49:5 [EV 49:4]; Swete 48:5 (κλινῶ εἰς παραβολὴν τὸ οὖς μου, ἀνοίξω ἐν ψαλτηρίῳ τὸ πρόβλημά μου.). Pairs two classic sapiential genres—מָשָׁל (‘proverb, wisdom discourse,’ H4912; Swete παραβολήν) and חִידָה (‘riddle, enigmatic question,’ H2420; Swete πρόβλημα; cf. Prov 1:6; Ps 78:2). The psalmist first ‘inclines his ear’ (Hiphil אַטֶּה, נָטָה H5186) to receive wisdom from God before opening (אֶפְתַּח, פָּתַח H6605) the mystery to musical accompaniment on the כִּנּוֹר (‘lyre,’ H3658)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-49-P2",
+      "is_poetry": true,
+      "analytical": "Why should I fear in days of evil,\n[when the] iniquity of my supplanters [or: at my heels] surrounds me,",
+      "literary": "Why should I fear in evil days,\nwhen the malice of treacherous pursuers closes in around me—",
+      "dynamic": "Why should I be afraid during dark and evil times,\nwhen the wickedness of scheming foes surrounds me—",
+      "exegetical_note": "MT 49:6 [EV 49:5]; Swete 48:6 (ἵνα τί φοβοῦμαι ἐν ἡμέρᾳ πονηρᾷ; ἡ ἀνομία τῆς πτέρνης μου κυκλώσει με,). Opens the wisdom riddle proper with a rhetorical question (לָמָּה אִירָא, answered in v. 17 אַל־תִּירָא). Crux in colon 2: עֲקֵבַי is parsed in BDB as verbal adjective עָקֵב II (‘overreacher, supplanter, one who ambushes at the heel,’ H6120, cf. Gen 27:36), providing the immediate antecedent for the masculine plural participle הַבֹּטְחִים in v. 7 (‘the iniquity of my supplanters/treacherous foes surrounds me’); alternatively, Swete 48:6 (τῆς πτέρνης μου) reads BDB עָקֵב I (‘heel,’ H6119: ‘the iniquity of/at my heels surrounds me’). Verb יְסוּבֵּנִי (Qal סָבַב, ‘surround,’ H5437) agrees with masculine construct עֲוֺן (‘iniquity, malice,’ H5771)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-49-P2",
+      "is_poetry": true,
+      "analytical": "those-trusting upon their wealth,\nand in [the] abundance of their riches they boast?",
+      "literary": "those who stake their trust upon their wealth\nand glory in their overflowing riches?",
+      "dynamic": "those people who rely on their own wealth\nand brag about the vastness of their riches?",
+      "exegetical_note": "MT 49:7 [EV 49:6]; Swete 48:7 (οἱ πεποιθότες ἐπὶ τῇ δυνάμει αὐτῶν καὶ ἐπὶ τῷ πλήθει τοῦ πλούτου αὐτῶν καυχώμενοι.). Articular Qal participle הַבֹּטְחִים (‘those trusting,’ בָּטַח H982) defines the arrogant adversaries of v. 6. Noun חַיִל (‘strength, resources, wealth,’ H2428; Swete δυνάμει) parallels עֹשֶׁר (‘riches,’ H6239; cf. Ps 52:9). Hithpael יִתְהַלָּלוּ (BDB הָלַל II, ‘boast, glory,’ H1984) exposes self-congratulatory reliance on material fortune."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-49-P2",
+      "is_poetry": true,
+      "analytical": "A brother no man can surely ransom;\nhe cannot give to God his ransom-price—",
+      "literary": "No one can ever ransom a brother,\nnor offer God his life’s redemption price—",
+      "dynamic": "No human being can possibly buy back a brother’s life,\nor pay God a ransom price for him—",
+      "exegetical_note": "MT 49:8 [EV 49:7]; Swete 48:8 (ἀδελφὸς οὐ λυτροῦται· λυτρώσεται ἄνθρωπος; οὐ δώσει τῷ θεῷ ἐξίλασμα αὐτοῦ,). Emphatic Qal infinitive absolute + yiqtol לֹא־פָדֹה יִפְדֶּה (‘can by no means ransom,’ פָּדָה H6299) places fronted direct object אָח (‘a brother,’ H251) before subject אִישׁ (‘a man,’ H376). Swete 48:8 reads אָח as subject (‘a brother does not redeem; shall a man redeem?’), while some modern critics conjecture original אַךְ (‘surely,’ matching v. 16); MT’s consonantal text is fully intelligible as it stands. Noun כָּפְרוֹ is BDB כֹּפֶר I (‘ransom-price of a life,’ H3724, cf. Exod 21:30; Prov 6:35; Swete ἐξίλασμα ‘propitiation/atonement-price’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-49-P2",
+      "is_poetry": true,
+      "analytical": "for costly is [the] ransom of their soul,\nand it must cease forever—",
+      "literary": "for the ransom of a soul is far too costly,\nand must forever fall short—",
+      "dynamic": "for the cost of redeeming a human life is far too high,\nand no payment can ever be paid in full—",
+      "exegetical_note": "MT 49:9 [EV 49:8]; Swete 48:9 (καὶ τὴν τιμὴν τῆς λυτρώσεως τῆς ψυχῆς αὐτοῦ· καὶ ἐκοπίασεν εἰς τὸν αἰῶνα,). Parenthetical explanation grounding v. 8 before v. 10 completes the thought: Qal יֵקַר (יָקַר, ‘be precious, costly, too high,’ H3365) predicates פִּדְיוֹן נַפְשָׁם (‘the ransom of their soul/life,’ H6306 + H5315; note Swete singular ψυχῆς αὐτοῦ). Colon 2’s weqatal וְחָדַל לְעוֹלָם (חָדַל, ‘cease, leave off, fall short,’ H2308) means the attempt must be abandoned forever; Swete (ἐκοπίασεν ‘he toiled’) departs from MT’s sense."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-49-P2",
+      "is_poetry": true,
+      "analytical": "so-that he should live on perpetually,\n[and] not see the Pit.",
+      "literary": "that one might live on perpetually,\nuntouched by the sight of the Pit.",
+      "dynamic": "so that anyone might go on living forever\nand never face the Pit.",
+      "exegetical_note": "MT 49:10 [EV 49:9]; Swete 48:10 (καὶ ζήσεται εἰς τέλος, ὅτι οὐκ ὄψεται καταφθοράν,). Resumes the negated purpose/result of v. 8: jussive-form וִיחִי־עוֹד לָנֶצַח (‘that he might live on perpetually,’ חָיָה H2421 + נֶצַח H5331) paired with לֹא יִרְאֶה הַשָּׁחַת (‘not see the Pit,’ שַׁחַת H7845, underworld synonym of Sheol; cf. Ps 16:10, where Swete likewise renders καταφθοράν/διαφθοράν ‘decay/destruction’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-49-P2",
+      "is_poetry": true,
+      "analytical": "For he sees [that] wise [ones] die;\ntogether fool and brutish [one] perish,\nand they leave to others their wealth.",
+      "literary": "Yet all can see that even the wise must die;\nthe fool and the senseless perish together,\nsurrendering their wealth to others.",
+      "dynamic": "Anyone can see that even the wise must die;\nthe fool and the senseless perish right alongside them,\nand they leave all their wealth behind for others.",
+      "exegetical_note": "MT 49:11 [EV 49:10]; Swete 48:11 (ὅταν ἴδῃ σοφοὺς ἀποθνήσκοντας. ἐπὶ τὸ αὐτὸ ἄνους καὶ ἄφρων ἀπολοῦνται, καὶ καταλείψουσιν ἀλλοτρίοις τὸν πλοῦτον αὐτῶν.). WLC marks a paseq after יִרְאֶה. Unmistakable empirical proof of vv. 8–10: death strikes חֲכָמִים (‘the wise,’ H2450) no less than כְּסִיל (‘dullard/fool,’ H3684) and בַּעַר (‘brutish, senseless person,’ H1198, cf. Ps 73:22; 92:7). Weqatal וְעָזְבוּ is BDB עָזַב I (‘leave behind, abandon,’ H5800), leaving חֵילָם (‘their wealth,’ echoing v. 7) to לַאֲחֵרִים (‘others,’ H312; cf. Eccl 2:18–21)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-49-P2",
+      "is_poetry": true,
+      "analytical": "Their inward-thought [is that] their houses [are] forever,\ntheir dwelling-places to generation and generation;\nthey have called by their names upon lands.",
+      "literary": "Their inward thought is that their houses will endure forever,\ntheir dwelling places from age to age,\nand they named entire estates after themselves.",
+      "dynamic": "Deep down they imagine their households will stand forever,\ntheir dwellings lasting through every generation,\nand they even name whole tracts of land after themselves.",
+      "exegetical_note": "MT 49:12 [EV 49:11]; Swete 48:12 (καὶ οἱ τάφοι αὐτῶν οἰκίαι αὐτῶν εἰς τὸν αἰῶνα, σκηνώματα αὐτῶν εἰς γενεὰν καὶ γενεάν· ἐπεκαλέσαντο τὰ ὀνόματα αὐτῶν ἐπὶ τῶν γαιῶν αὐτῶν·). WLC marks a paseq after בָּתֵּימוֹ. Famous textual crux on opening word קִרְבָּם: MT reads קִרְבָּם (‘their inward part/thought,’ קֶרֶב H7130: their secret delusion is that their houses [archaic suffix בָּתֵּימוֹ] and dwellings [מִשְׁכְּנֹתָם] will last forever), whereas Swete 48:12 (οἱ τάφοι αὐτῶν), Peshitta, and Targum reflect the two-letter metathesis קִבְרָם (‘their graves are their eternal homes’). Primary tiers faithfully preserve MT קִרְבָּם while recording the celebrated ancient witness קִבְרָם. Colon 3 (קָרְאוּ בִשְׁמוֹתָם עֲלֵי אֲדָמוֹת) exposes the vanity of naming landed estates (אֲדָמוֹת, H127) after oneself."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-49-P2",
+      "is_poetry": true,
+      "analytical": "Yet humankind in splendor does not lodge [abide];\nhe is compared like the beasts [that] are cut-off.",
+      "literary": "Yet mortals, for all their splendor, cannot last the night;\nthey rank with the beasts cut off.",
+      "dynamic": "Yet human beings, despite all their pomp, do not last even a night;\nthey meet the same end as the beasts.",
+      "exegetical_note": "MT 49:13 [EV 49:12]; Swete 48:13 (καὶ ἄνθρωπος ἐν τιμῇ ὢν οὐ συνῆκεν· παρασυνεβλήθη τοῖς κτήνεσιν τοῖς ἀνοήτοις καὶ ὡμοιώθη αὐτοῖς.). First occurrence of the psalm’s structural refrain (modified in v. 21). Poetic negation בַּל־יָלִין uses BDB לוּן I (‘lodge, pass the night, abide,’ H3885): despite יְקָר (‘honor, splendor, pomp,’ H3366), mortal אָדָם cannot stay overnight. Note that Swete 48:13 harmonizes v. 13 to v. 21 (οὐ συνῆκεν = לֹא יָבִין ‘did not understand’), erasing MT’s deliberate one-consonant progression from יָלִין (v. 13) to יָבִין (v. 21). Niphal נִמְשַׁל (מָשַׁל I, ‘be compared/likened,’ H4911) pairs with asyndetic relative נִדְמוּ (Niphal of BDB דָּמָה II, ‘be cut off, perish,’ H1820; Swete reads דָּמָה I ‘was made like them,’ adding τοῖς ἀνοήτοις)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-49-P3",
+      "is_poetry": true,
+      "analytical": "This [is] their way—folly [foolish-confidence] to them;\nand after them, in their mouth [sayings] they take-pleasure.\nSelah",
+      "literary": "Such is the path of the foolishly confident,\nand of successors who applaud their sayings.\nSelah",
+      "dynamic": "This is the destiny of those who trust in their own folly,\nand of their followers who still approve their boasting.\nSelah",
+      "exegetical_note": "MT 49:14 [EV 49:13]; Swete 48:14 (αὕτη ἡ ὁδὸς αὐτῶν σκάνδαλον αὐτοῖς, καὶ μετὰ ταῦτα ἐν τῷ στόματι αὐτῶν εὐλογήσουσιν. διάψαλμα.). WLC marks a paseq after וְאַחֲרֵיהֶם. Noun כֵּסֶל (H3689) unites two ironic senses in BDB—‘stupidity/folly’ and ‘self-confidence’ (Swete renders σκάνδαλον ‘stumbling-block’). Colon 2’s compressed וְאַחֲרֵיהֶם בְּפִיהֶם יִרְצוּ (רָצָה, ‘take pleasure in, approve,’ H7521) depicts later generations continuing to praise the rich fools’ maxims (‘their mouth’). Closes with 1st of 2× סֶלָה (H5542; Swete διάψαλμα) in Psalm 49, marking the hinge before the dramatic descent into Sheol."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-49-P3",
+      "is_poetry": true,
+      "analytical": "Like the sheep for Sheol they are appointed; Death shepherds them;\nand [the] upright rule over them at the morning;\nand their form [rock] [is] for Sheol to wear-away,\n[far] from a lofty-abode for it.",
+      "literary": "Like sheep they are herded for Sheol; Death is their shepherd;\nthe upright shall hold dominion over them at dawn.\nTheir form is left for Sheol to consume,\nfar from any stately dwelling.",
+      "dynamic": "Like a flock of sheep they are marked for Sheol, with Death as their shepherd;\nby morning the upright will rule over them.\nTheir bodily form will waste away in Sheol,\ncut off from their grand estate.",
+      "exegetical_note": "MT 49:15 [EV 49:14]; Swete 48:15 (ὡς πρόβατα ἐν ᾅδῃ ἔθεντο, θάνατος ποιμαίνει αὐτούς· καὶ κατακυριεύσουσιν αὐτῶν οἱ εὐθεῖς τὸ πρωί, καὶ ἡ βοήθεια αὐτῶν παλαιωθήσεται ἐν τῷ ᾅδῃ ἐκ τῆς δόξης αὐτῶν.). WLC marks two paseqs (after כַּצֹּאן and יְשָׁרִים) and the sole Masoretic Ketiv/Qere pair in Psalm 49: Ketiv וצירם (‘and their image/form,’ BDB צִיר I, H6736) vs. Qere וְצוּרָם (‘and their form/frame’ or ‘their rock/strength,’ BDB צוּר I, H6697; Swete ἡ βοήθεια αὐτῶν ‘their help’; primary tiers follow Qere). Contains 2× H7585 (לִשְׁאוֹל tok 2 and שְׁאוֹל tok 12; Swete ᾅδης), locked as ‘Sheol’ across all three tiers. Poetic verb שַׁתּוּ (שָׁתַת, ‘set, appoint,’ H8371, impersonal passive) hands the arrogant over to personified מָוֶת (‘Death’) as shepherd (יִרְעֵם, BDB רָעָה I, ‘pasture, shepherd,’ H7462), while יְשָׁרִים (‘the upright’) hold dominion (וַיִּרְדּוּ, BDB רָדָה I, ‘rule,’ H7287) לַבֹּקֶר (‘at morning,’ the dawn of divine vindication; cf. Ps 30:6; 46:6). Compressed closing clause וְצוּרָם לְבַלּוֹת שְׁאוֹל מִזְּבֻל לוֹ (Piel infinitive בָּלָה ‘wear out, consume,’ H1086 + זְבוּל ‘lofty abode,’ H2073) may be construed either as ‘their form is for Sheol to consume, far from its stately dwelling’ or ‘their form wastes away; Sheol is a dwelling for it.’"
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-49-P3",
+      "is_poetry": true,
+      "analytical": "Surely God will ransom my soul from [the] hand of Sheol,\nfor he will take me.\nSelah",
+      "literary": "Surely God will redeem my soul from Sheol’s grasp,\nfor he will take me to himself.\nSelah",
+      "dynamic": "Indeed, God himself will rescue my life from Sheol’s hold,\nfor he will claim me as his own.\nSelah",
+      "exegetical_note": "MT 49:16 [EV 49:15]; Swete 48:16 (πλὴν ὁ θεὸς λυτρώσεται τὴν ψυχήν μου ἐκ χειρὸς ᾅδου, ὅταν λαμβάνῃ με. διάψαλμα.). Theological climax of Psalm 49! Restrictive-emphatic אַךְ־אֱלֹהִים (‘Surely/But God,’ H389) directly reverses the human impossibility of v. 8 (לֹא־פָדֹה יִפְדֶּה → יִפְדֶּה נַפְשִׁי ‘he will ransom my soul’). Contains the 3rd of 3× H7585 in Psalm 49 (מִיַּד־שְׁאוֹל, ‘from the hand/power of Sheol,’ locked ‘Sheol’ across all tiers; cf. Ps 89:49; Hos 13:14). Climactic כִּי יִקָּחֵנִי (‘for he will take/receive me,’ לָקַח H3947) deliberately echoes the covenant reception of Enoch (Gen 5:24) and Elijah (2 Kgs 2:9–10) as well as Ps 73:24, pointing beyond mere rescue from premature death toward enduring fellowship with God. Closes with 2nd of 2× סֶלָה (H5542; Swete διάψαλμα)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-49-P3",
+      "is_poetry": true,
+      "analytical": "Do not fear when a man grows-rich,\nwhen [the] glory [splendor] of his house increases;",
+      "literary": "Do not be afraid when someone grows wealthy,\nwhen the splendor of his household multiplies;",
+      "dynamic": "Do not be troubled when someone grows rich,\nor when the wealth and grandeur of their house increase;",
+      "exegetical_note": "MT 49:17 [EV 49:16]; Swete 48:17 (μὴ φοβοῦ ὅταν πλουτήσῃ ἄνθρωπος, καὶ ὅταν πληθυνθῇ ἡ δόξα τοῦ οἴκου αὐτοῦ·). Directly answers the opening question of v. 6 (לָמָּה אִירָא → אַל־תִּירָא, Qal jussive of יָרֵא, H3372). Hiphil יַעֲשִׁר (עָשַׁר, ‘grow rich,’ H6238) parallels יִרְבֶּה כְּבוֹד בֵּיתוֹ (‘the glory/material splendor of his house increases,’ כָּבוֹד H3519, retaining its primary sense of ‘weighty wealth/prestige,’ cf. Gen 31:1)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-49-P3",
+      "is_poetry": true,
+      "analytical": "for not in his death will he take anything [the whole];\nnot will descend after him his glory.",
+      "literary": "for in death he bears nothing along with him;\nhis splendor will not follow him downward.",
+      "dynamic": "for when they die they will carry nothing at all away;\nnone of their grandeur will go down with them.",
+      "exegetical_note": "MT 49:18 [EV 49:17]; Swete 48:18 (ὅτι οὐκ ἐν τῷ ἀποθνήσκειν αὐτὸν λήμψεται τὰ πάντα, οὐδὲ συνκαταβήσεται αὐτῷ ἡ δόξα αὐτοῦ.). Hebrew universal negation לֹא ... הַכֹּל (‘not ... the whole’ = ‘nothing at all,’ cf. Eccl 5:14; 1 Tim 6:7) strips away the illusion of v. 17: his כְּבוֹד (‘glory, wealth’) cannot descend (יֵרֵד, יָרַד H3381, the standard verb for going down to Sheol) behind him."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PSA-49-P3",
+      "is_poetry": true,
+      "analytical": "Though his soul in his lifetime he blesses—\nand they praise you when you do-well for yourself—",
+      "literary": "Though while he lives he congratulates himself—\nand people praise you whenever you prosper—",
+      "dynamic": "Even though while alive they congratulate themselves—\nand people are quick to applaud you when you do well for yourself—",
+      "exegetical_note": "MT 49:19 [EV 49:18]; Swete 48:19 (ὅτι ἡ ψυχὴ αὐτοῦ ἐν τῇ ζωῇ αὐτοῦ εὐλογηθήσεται, ἐξομολογήσεταί σοι ὅταν ἀγαθύνῃς αὐτῷ.). Concessive כִּי introduces the fleeting self-satisfaction of the prosperous: Piel יְבָרֵךְ נַפְשׁוֹ (‘blesses his own soul/self,’ cf. Deut 29:18; Luke 12:19), paired with a proverbial shift to generic 2ms address (וְיוֹדֻךָ, Hiphil יָדָה ‘praise/commend you,’ H3034 + Hiphil תֵיטִיב, יָטַב ‘do well,’ H3190). Note on morphology: final לָךְ (‘for yourself’) is the pausal 2ms suffix -āk matching 2ms תֵיטִיב (tagged Sp2fs in automated OSHB parsers, yet unambiguously 2ms in Hebrew grammar)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PSA-49-P3",
+      "is_poetry": true,
+      "analytical": "it [his soul] will come unto [the] generation of his fathers;\nunto perpetuity they will not see light.",
+      "literary": "his soul will pass to his forebears’ generation,\nwhere they never again look upon the light.",
+      "dynamic": "they will still join the generations of their ancestors,\nwho will never see the light of day again.",
+      "exegetical_note": "MT 49:20 [EV 49:19]; Swete 48:20 (εἰσελεύσεται ἕως γενεᾶς πατέρων αὐτοῦ, ἕως αἰῶνος οὐκ ὄψεται φῶς.). Verb תָּבוֹא (בּוֹא, H935) is grammatically ambiguous between 3fs agreeing with feminine נַפְשׁוֹ (‘his soul,’ v. 19—matching 3ms אֲבוֹתָיו ‘his fathers’ and Swete 3s εἰσελεύσεται) and 2ms continuing v. 19b (‘you will go to the generation of his fathers,’ the OSHB tag). Closing phrase עַד־נֵצַח לֹא יִרְאוּ־אוֹר (‘nevermore will they see light,’ cf. Job 3:16; 33:28, 30) seals the dark finality of the rich fool’s destiny."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PSA-49-P3",
+      "is_poetry": true,
+      "analytical": "Humankind in splendor, yet does not understand,\nis compared like the beasts [that] are cut-off.",
+      "literary": "Mortals in splendor, yet blind to understanding,\nrank with the beasts cut off.",
+      "dynamic": "Human beings who live in pomp without true understanding\nmeet the same end as the beasts.",
+      "exegetical_note": "MT 49:21 [EV 49:20]; Swete 48:21 (ἄνθρωπος ἐν τιμῇ ὢν οὐ συνῆκεν, παρασυνεβλήθη τοῖς κτήνεσιν τοῖς ἀνοήτοις καὶ ὡμοιώθη αὐτοῖς.). Masterful closing variation of the refrain in v. 13: changing a single consonant replaces בַּל־יָלִין (‘does not abide,’ v. 13) with וְלֹא יָבִין (‘yet does not understand,’ בִּין H995). Whereas v. 13 states the universal fact of mortality, v. 21 delivers the sharp sapiential verdict—it is willful spiritual blindness amid wealth and pomp that reduces a human being to a perishing beast."
+    }
+  ]
+}

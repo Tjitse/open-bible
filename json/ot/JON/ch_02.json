@@ -1,0 +1,128 @@
+{
+  "book_code": "JON",
+  "book_name": "Jonah",
+  "chapter": 2,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JON-02-P1",
+      "title": "Swallowed by the Great Fish",
+      "start_verse": 1,
+      "end_verse": 2
+    },
+    {
+      "id": "JON-02-P2",
+      "title": "Jonah’s Thanksgiving Psalm from the Depths",
+      "start_verse": 3,
+      "end_verse": 10
+    },
+    {
+      "id": "JON-02-P3",
+      "title": "Delivered onto Dry Land",
+      "start_verse": 11,
+      "end_verse": 11
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JON-02-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH appointed a great fish to swallow Jonah; and Jonah was in [the] belly [inward-parts] of the fish three days and three nights.",
+      "literary": "Now Yahweh appointed a great fish to swallow Jonah, and Jonah was inside the belly of the fish three days and three nights.",
+      "dynamic": "Now Yahweh arranged for a great fish to swallow Jonah, and Jonah remained inside the belly of the fish for three days and three nights.",
+      "exegetical_note": "[EV 1:17] Opens the second Masoretic chapter (all verse numbers in Jonah 2 stand one ahead of English versification, while Swete Septuagint matches the Masoretic division here). The Piel verb וַיְמַן (‘appointed, assigned,’ מָנָה H4487) introduces a key narrative Leitwort highlighting Yahweh’s sovereign control over creation: Yahweh appoints the great fish (2:1), the shade plant (4:6), the worm (4:7), and the scorching east wind (4:8). The Hebrew phrase דָּג גָּדוֹל (H1709 + H1419) means strictly ‘a great fish’—not specifically ‘whale’—rendered in Swete Septuagint as κήτει μεγάλῳ (‘a great sea creature/monster,’ the exact Greek term later echoed in Matt 12:40). Notice that the fish is grammatically masculine here and in v. 11 (הַדָּג), shifting unexpectedly to feminine הַדָּגָה in v. 2. The duration שְׁלֹשָׁה יָמִים וּשְׁלֹשָׁה לֵילוֹת (‘three days and three nights’) signifies a complete interval of helplessness at the threshold of death (cf. Hos 6:2) and mirrors the three-day breadth of Nineveh in 3:3."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JON-02-P1",
+      "is_poetry": false,
+      "analytical": "And Jonah prayed to YHWH his God from [the] belly [inward-parts] of the fish.",
+      "literary": "Then Jonah prayed to Yahweh his God from the belly of the fish.",
+      "dynamic": "From inside the belly of the fish, Jonah prayed to Yahweh his God.",
+      "exegetical_note": "[EV 2:1] Narrative prose introduction to Jonah’s embedded psalm (vv. 3–10 [EV 2:2–9]). Only after being rescued from drowning inside the creature’s inward parts (מֵעֶה, H4578) does Jonah finally pray (Hithpael וַיִּתְפַּלֵּל, פָּלַל H6419; contrasting with his earlier silence during the storm and paralleling his angry prayer in 4:2) to יְהוָה אֱלֹהָיו (‘Yahweh his God,’ H3068 + H430). Strikingly, the Masoretic Text shifts from masculine הַדָּג (H1709, vv. 1, 11) to the feminine noun הַדָּגָה (H1710, ordinarily collective ‘fish’ elsewhere in the Hebrew Bible, though here a singular noun of unity; Swete Septuagint flattens both into τοῦ κήτους). Rabbinic midrash playfully noted the gender shift, while modern philology attributes it either to stylistic variation or to poetic resonance with the ‘belly/womb’ (בֶּטֶן) imagery opening v. 3."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JON-02-P2",
+      "is_poetry": true,
+      "analytical": "And he said:\n“I called out-of distress to me [my distress] to YHWH,\nand he answered me;\nfrom [the] belly of Sheol I cried-for-help,\nyou heard my voice.",
+      "literary": "And he said:\n“In my anguish I called to Yahweh,\nand he answered me;\nfrom the belly of Sheol I pleaded for help,\nand you heard my voice.",
+      "dynamic": "He prayed:\n“In my deep distress I called out to Yahweh,\nand he answered me;\nfrom the very belly of Sheol I cried for help,\nand you listened to my voice.",
+      "exegetical_note": "[EV 2:2] Opens Jonah’s individual thanksgiving psalm (vv. 3–10 [EV 2:2–9]), composed in classic Israelite hymnic diction echoing the Psalter (compare Ps 18:5–7 [EV 18:4–6]; 120:1) and celebrating deliverance from drowning while Jonah is still inside the fish. After the brief narrative cue וַיֹּאמֶר (‘And he said’), the poem opens with tight synonymous parallelism: קָרָאתִי מִצָּרָה לִי אֶל־יְהוָה (‘I called out of my distress to Yahweh,’ H7121 + H6869 + H3068) paired with וַיַּעֲנֵנִי (‘and he answered me,’ עָנָה I, H6030), shifting from third-person testimony to direct second-person address in שָׁמַעְתָּ קוֹלִי (‘you heard my voice,’ H8085 + H6963). The striking metaphor מִבֶּטֶן שְׁאוֹל (‘from the belly of Sheol,’ בֶּטֶן H990 + שְׁאוֹל H7585, the sole occurrence of Sheol in Jonah; Swete Septuagint ἐκ κοιλίας ᾅδου, ‘from the belly of Hades’) links the dark abyss of the sea and the interior of the fish with the underworld realm of the dead. Note that Swete Septuagint expands the first line to πρὸς Κύριον τὸν θεόν μου (‘to the Lord my God’) and reads שִׁוַּעְתִּי (Piel of שָׁוַע H7768, ‘I cried for help’) as a noun κραυγῆς μου (‘my cry’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JON-02-P2",
+      "is_poetry": true,
+      "analytical": "For you cast me [into the] deep, into [the] heart of [the] seas,\nand [the] current surrounded me;\nall your breakers and your billows passed over me.",
+      "literary": "You threw me into the deep, into the seas’ own heart,\nand the flood current closed around me;\nall your breakers and rolling billows swept across me.",
+      "dynamic": "You hurled me into the watery depths, into the very heart of the seas,\nand the swirling currents engulfed me;\nall your crashing breakers and rolling waves swept right over me.",
+      "exegetical_note": "[EV 2:3] Remarkably attributes Jonah’s plunge not to the sailors (1:15) but directly to Yahweh’s sovereign hand: וַתַּשְׁלִיכֵנִי מְצוּלָה בִּלְבַב יַמִּים (‘And you cast me [into the] deep, into the heart of the seas,’ Hiphil of שָׁלַךְ H7993 + מְצוֹלָה H4688 + לֵבָב H3824 + plural of majesty יַמִּים H3220; Swete Septuagint singular θαλάσσης). Here נָהָר (H5104, ‘river/current’; plural ποταμοί in LXX) evokes the surging subterranean flood currents of the cosmic sea (cf. Ps 24:2; 93:3). The closing line כָּל־מִשְׁבָּרֶיךָ וְגַלֶּיךָ עָלַי עָבָרוּ (‘all your breakers and your billows passed over me,’ H4867 + H1530 + H5674) is a verbatim match with Psalm 42:8 [EV 42:7], acknowledging that even the crushing surf belongs to Yahweh."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JON-02-P2",
+      "is_poetry": true,
+      "analytical": "And I said, ‘I have been driven-away from before your eyes;\nyet I will again look toward [the] temple of your holiness.’",
+      "literary": "Then I said, ‘I have been banished from before your eyes;\nyet I will look once more toward your holy temple.’",
+      "dynamic": "I thought to myself, ‘I have been banished far from your sight;\nyet I will gaze once again toward your holy temple.’",
+      "exegetical_note": "[EV 2:4] Reverses Jonah’s earlier flight ‘from before the face of Yahweh’ (1:3): now that he faces separation in death, exile from God’s sight feels unbearable—נִגְרַשְׁתִּי מִנֶּגֶד עֵינֶיךָ (‘I have been driven out from before your eyes,’ Niphal of גָּרַשׁ H1644, echoing Ps 31:23 [EV 31:22]). The second colon turns on the emphatic particle אַךְ (H389, ‘yet / surely’) + Hiphil אוֹסִיף לְהַבִּיט (‘I will again look,’ יָסַף H3254 + נָבַט H5027) toward הֵיכַל קָדְשֶׁךָ (‘your holy temple,’ H1964 + H6944, denoting both the Jerusalem sanctuary and Yahweh’s heavenly throne room; cf. Ps 5:8 [EV 5:7]; 11:4; 138:2). Notably, Swete Septuagint reads an anguished rhetorical question—ἄρα προσθήσω τοῦ ἐπιβλέψαι (‘Shall I then look again...?’)—reflecting an interrogative reading אֵיךְ (‘How...?’) in place of Masoretic אַךְ."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JON-02-P2",
+      "is_poetry": true,
+      "analytical": "Waters encompassed me up-to [the] throat [life];\n[the] deep surrounded me;\nseaweed [reeds] was wrapped around my head.",
+      "literary": "Waters hemmed me in up to my very throat;\nthe deep closed in around me;\nseaweed wound tight around my head.",
+      "dynamic": "The waters closed in around me up to my very neck;\nthe watery abyss engulfed me,\nand seaweed tangled tightly around my head.",
+      "exegetical_note": "[EV 2:5] Vividly portrays drowning in three escalating clauses. The opening line אֲפָפוּנִי מַיִם עַד־נֶפֶשׁ (‘waters encompassed me up to the throat/life,’ אָפַף H661 + מַיִם H4325 + נֶפֶשׁ H5315; compare Ps 18:5 [EV 18:4] and Ps 69:2 [EV 69:1]) preserves the concrete anatomical root sense of נֶפֶשׁ (‘throat/neck,’ hence ‘vital breath/life’). Next, the primordial abyss תְּהוֹם (H8415; Swete Septuagint ἄβυσσος) encircles him (Poel יְסֹבְבֵנִי, repeating v. 4’s verb), while סוּף חָבוּשׁ לְרֹאשִׁי (‘seaweed/reeds wrapped around my head,’ סוּף H5488 + Qal passive participle of חָבַשׁ H2280, ‘bind like a turban’) pictures marine plants entangling him like burial wrappings. Curiously, Swete Septuagint misreads סוּף (‘reeds’) as סוֹף (‘end/uttermost,’ rendering ἄβυσσος ... ἐσχάτη, ‘the uttermost abyss’) and merges the opening words of v. 7 into this verse (ἔδυ ἡ κεφαλή μου εἰς σχισμὰς ὀρέων, ‘my head sank into the clefts of the mountains’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JON-02-P2",
+      "is_poetry": true,
+      "analytical": "To [the] roots [bases] of [the] mountains I went-down;\nthe earth—its bars [were] behind me forever;\nyet you brought-up my life from [the] Pit, YHWH my God!",
+      "literary": "To the very roots of the mountains I went down;\nthe earth below locked its bars behind me forever;\nyet you raised my life from the Pit, Yahweh my God!",
+      "dynamic": "I sank down to the very roots of the mountains;\nthe gates of the earth below bolted shut behind me forever.\nYet you lifted my life up from the Pit, O Yahweh my God!",
+      "exegetical_note": "[EV 2:6] Reaches the absolute nadir of the book’s descent motif (יָרַדְתִּי, יָרַד H3381; cf. 1:3, 5) and triggers its triumphant upward reversal! Jonah sinks לְקִצְבֵי הָרִים (‘to the roots/extremities of the mountains,’ קֶצֶב H7095 + הַר H2022)—the submerged foundations of the mountains anchored in the cosmic ocean (cf. Ps 18:16 [EV 18:15])—where הָאָרֶץ (‘the earth,’ H776, used poetically as in Ugaritic ʾarṣ and Job 10:21–22 for the subterranean netherworld) locks its בְּרִחִים (‘gate bars,’ H1280) behind him forever (לְעוֹלָם). The sharp reversal arrives with the Hiphil wayyiqtol וַתַּעַל (עָלָה H5927, ‘yet you brought up’) lifting his life (חַיַּי, H2416) out of שַׁחַת (‘the Pit,’ H7845, a classic poetic synonym for Sheol; cf. Ps 16:10; 30:4 [EV 30:3]; 103:4) by the hand of יְהוָה אֱלֹהָי (‘Yahweh my God,’ H3068 + H430). Swete Septuagint reads a third-person optative/imperative, καὶ ἀναβήτω φθορὰ ζωῆς μου (‘and let the decay of my life ascend [out of the pit]’), reflecting the secondary Greek sense of שַׁחַת (‘corruption/decay’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JON-02-P2",
+      "is_poetry": true,
+      "analytical": "When my soul [life] fainted within me, YHWH I remembered;\nand my prayer came to you, to [the] temple of your holiness.",
+      "literary": "As my life was ebbing away within me, I remembered Yahweh;\nand my prayer reached you, in your holy temple.",
+      "dynamic": "As my life was slipping away inside me, I remembered Yahweh;\nand my prayer rose all the way to you, into your holy temple.",
+      "exegetical_note": "[EV 2:7] Looks back to the decisive moment of turning at the brink of death. The temporal phrase בְּהִתְעַטֵּף עָלַי נַפְשִׁי (‘when my life fainted/grew feeble within me,’ Hithpael infinitive of עָטַף III ‘grow faint, languish,’ H5848; exact idiom in Ps 107:5; 142:4 [EV 142:3]; 143:4; Swete Septuagint ἐν τῷ ἐκλιπεῖν ἀπ᾽ ἐμοῦ τὴν ψυχήν μου) sets up the emphatic fronted object אֶת־יְהוָה זָכָרְתִּי (‘Yahweh I remembered,’ H3068 + זָכַר H2142). Immediately his תְּפִלָּה (‘prayer,’ H8605; LXX renders εὐχή ‘vow/prayer’ and shifts the verb to optative ἔλθοι, ‘may it come’) penetrated all the way to הֵיכַל קָדְשֶׁךָ (‘your holy temple,’ H1964 + H6944, forming a structural echo with v. 5 [EV 2:4])."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JON-02-P2",
+      "is_poetry": true,
+      "analytical": "[Those] keeping [clinging-to] vapors of emptiness [worthless idols]\nforsake their steadfast-love.",
+      "literary": "Those who keep faith with hollow idols\nabandon their own steadfast love.",
+      "dynamic": "Those who devote themselves to empty, worthless idols\nthrow away the unfailing love meant for them.",
+      "exegetical_note": "[EV 2:8] Offers a compact wisdom maxim contrasting idolaters with the rescued worshiper—carrying a subtle barb of dramatic irony given the pagan sailors’ authentic worship in 1:16 and Nineveh’s imminent repentance in chapter 3! The Piel participle מְשַׁמְּרִים (‘those who observe/cling to,’ שָׁמַר H8104) takes the scornful phrase הַבְלֵי־שָׁוְא (‘vapors of emptiness / worthless idols,’ הֶבֶל H1892 + שָׁוְא H7723; verbatim parallel in Ps 31:7 [EV 31:6]; Swete Septuagint μάταια καὶ ψευδῆ, ‘vain and false things’). The closing clause חַסְדָּם יַעֲזֹבוּ (חֶסֶד H2617 ‘steadfast love, covenant loyalty’ + עָזַב I H5800 ‘forsake, abandon’; LXX ἔλεος αὐτῶν ἐγκατέλιπον) bears a rich double meaning: idolaters both abandon their own covenant loyalty toward God and forfeit Yahweh’s steadfast love available to them (compare Ps 144:2, where Yahweh himself is addressed as חַסְדִּי ‘my steadfast love’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JON-02-P2",
+      "is_poetry": true,
+      "analytical": "But I, with [the] voice of thanksgiving, will sacrifice to you;\nwhat I have vowed I will pay.\nSalvation [belongs] to YHWH!”",
+      "literary": "Yet with a grateful voice I will sacrifice to you;\nwhat I have vowed I will fulfill.\nSalvation belongs to Yahweh!”",
+      "dynamic": "But I will offer sacrifices to you with a voice of thanksgiving;\nI will surely keep the vows I have made.\nSalvation belongs to Yahweh!”",
+      "exegetical_note": "[EV 2:9] Concludes the psalm with the classic vow of praise (compare Ps 50:14; 116:17–18) and the theological keynote of the entire book. Contrastive וַאֲנִי (‘But I’) introduces two resolute first-person cohortatives—אֶזְבְּחָה־לָּךְ (‘I will sacrifice to you,’ זָבַח H2076; pausal 2ms suffix לָּךְ) with קוֹל תּוֹדָה (‘a voice of thanksgiving,’ H6963 + H8426; cf. Ps 26:7; 42:5 [EV 42:4]) and אֲשַׁלֵּמָה (‘I will fulfill/pay,’ Piel of שָׁלַם H7999)—echoing the sailors’ sacrifices and vows in 1:16. The climactic two-word confession יְשׁוּעָתָה לַיהוָה (‘Salvation belongs to Yahweh!’, יְשׁוּעָה H3444 with archaic poetic lengthened ending -ātâ as in Ps 3:3 [EV 3:2]; 80:3 [EV 80:2] + H3068) proclaims Yahweh’s absolute freedom to rescue whom he wills—a truth Jonah celebrates eagerly for himself here yet will bitterly resent when Yahweh extends that same deliverance to Nineveh in chapter 4. Swete Septuagint attaches the noun to the preceding clause: ἀποδώσω σοι σωτηρίου τῷ κυρίῳ (‘I will pay to you for deliverance to the Lord’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JON-02-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to the fish, and it vomited Jonah onto the dry-land.",
+      "literary": "Then Yahweh spoke to the fish, and it vomited Jonah out onto the dry land.",
+      "dynamic": "Then Yahweh commanded the fish, and it vomited Jonah out onto the dry land.",
+      "exegetical_note": "[EV 2:10] Opens a new Masoretic paragraph returning from high liturgical poetry to bluntly comic narrative prose. Just as Yahweh commanded the sea and storm, Yahweh speaks (וַיֹּאמֶר יְהוָה, H559 + H3068; Swete Septuagint shifts to passive προσετάγη, ‘it was commanded’) directly to the obedient fish (returning to masculine הַדָּג, H1709), which promptly disgorges the prophet with the earthy Hiphil verb וַיָּקֵא (קוֹא H6958, ‘vomited up’; softened by Swete Septuagint to ἐξέβαλεν, ‘cast out’) onto הַיַּבָּשָׁה (‘the dry land,’ H3004—recalling Jonah’s confession of the Creator of sea and dry land in 1:9 and depositing him back at square one for chapter 3)."
+    }
+  ]
+}

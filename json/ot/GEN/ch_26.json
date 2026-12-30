@@ -1,0 +1,350 @@
+{
+  "book_code": "GEN",
+  "book_name": "Genesis",
+  "chapter": 26,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "GEN-26-P1",
+      "title": "Famine, Yahweh’s Promise at Gerar, and Rebekah",
+      "start_verse": 1,
+      "end_verse": 11
+    },
+    {
+      "id": "GEN-26-P2",
+      "title": "Isaac’s Prosperity and the Contested Wells of Gerar",
+      "start_verse": 12,
+      "end_verse": 22
+    },
+    {
+      "id": "GEN-26-P3",
+      "title": "Yahweh’s Appearance and the Oath with Abimelech at Beersheba",
+      "start_verse": 23,
+      "end_verse": 33
+    },
+    {
+      "id": "GEN-26-P4",
+      "title": "Esau’s Hittite Wives",
+      "start_verse": 34,
+      "end_verse": 35
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "GEN-26-P1",
+      "is_poetry": false,
+      "analytical": "And there was a famine in the land, besides the first [former] famine which had been in [the] days of Abraham; and Isaac went to Abimelech, king of [the] Philistines, to Gerar.",
+      "literary": "Now there was a famine in the land, besides the former famine that had occurred in the days of Abraham. And Isaac went to Abimelech, king of the Philistines, at Gerar.",
+      "dynamic": "Now a famine struck the land, in addition to the earlier famine during Abraham’s lifetime, so Isaac went to Gerar to Abimelech, king of the Philistines.",
+      "exegetical_note": "WLC opens a petuḥah paragraph break launching the sole chapter dedicated primarily to Isaac, deliberately echoing Abraham’s life in miniature (famine, Gerar, wife-sister crisis, contested wells, Beersheba treaty). Compound preposition מִלְּבַד (‘besides / apart from,’ בַּד, H905) explicitly distinguishes this crisis from הָרָעָב הָרִאשׁוֹן (‘the first/former famine,’ H7458 + H7223) of 12:10. Ignore automated OSHB etymological gloss (‘Melek; is father’) on proper name אֲבִימֶּלֶךְ (‘Abimelech,’ H40, pointed with dagesh in mem here; likely a dynastic royal title or successor to the king of 20:2 and 21:22). The designation מֶלֶךְ־פְּלִשְׁתִּים (‘king of the Philistines,’ H4428 + anarthrous gentilic plural H6430; Swete LXX βασιλέα Φυλιστιείμ) employs the regional territory name familiar to later Israelite audiences (cf. 21:32, 34; Exod 13:17), while גְּרָרָה carries directional he (‘to Gerar,’ H1642; Swete LXX εἰς Γέραρα). Witness note: zero standard biblical Qumran scrolls survive in 26:1–20 (4QpaleoGenᵐ / 4Q12 begins at 26:21)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "GEN-26-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH appeared to him and said, “Do not go down to Egypt; dwell [abide] in the land which I shall speak [tell] to you.",
+      "literary": "And Yahweh appeared to him and said, “Do not go down to Egypt; dwell in the land of which I shall tell you.",
+      "dynamic": "Yahweh appeared to Isaac and said, “Do not go down to Egypt; live in the land I tell you about.",
+      "exegetical_note": "Niphal wayyiqtol וַיֵּרָא (‘appeared,’ רָאָה, H7200; Swete LXX ὤφθη) introduces the first direct theophany of יְהוָה to Isaac (H3068 #1 of 7 in ch. 26: vv. 2, 12, 22, 24, 25, 28, 29; locked as ‘YHWH’ in OAV and ‘Yahweh’ in OLV/ODV per Charter §5.1, never all-caps ‘LORD’; Swete LXX Κύριος), echoing Abraham’s theophanies in 12:7, 17:1, and 18:1. Negative jussive אַל־תֵּרֵד מִצְרָיְמָה (‘Do not go down to Egypt,’ יָרַד, H3381 + H4714 with directional he) halts Isaac from repeating Abraham’s hazardous descent in 12:10–20 (contrasting later divine permission for Jacob in 46:3–4). Qal imperative שְׁכֹן (‘dwell / settle,’ שָׁכַן, H7931; Swete LXX κατοίκησον) paired with אֲשֶׁר אֹמַר אֵלֶיךָ (‘which I shall tell you,’ H559) directly echoes Yahweh’s foundational call to Abram in 12:1."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "GEN-26-P1",
+      "is_poetry": false,
+      "analytical": "Sojourn in this land, and I will be with you and I will bless you; for to you and to your seed I will give all these lands, and I will confirm [establish] the oath which I swore to Abraham your father.",
+      "literary": "Sojourn in this land, and I will be with you and bless you; for to you and to your offspring I will give all these lands, and I will confirm the oath that I swore to your father Abraham.",
+      "dynamic": "Stay as a resident foreigner in this land; I will remain with you and bless you. To you and your offspring I will give all these lands, fulfilling the oath I swore to your father Abraham.",
+      "exegetical_note": "Override two critical automated OSHB homograph/corrupted glosses: (1) Qal imperative גּוּר (‘Sojourn / live as a resident foreigner,’ from גּוּר I, H1481a—cognate with locked Pentateuch glossary noun גֵּר, H1616; Swete LXX παροίκει—NOT homograph H1481c ‘dread; be afraid’); and (2) Hiphil weqatal וַהֲקִמֹתִי (‘and I will confirm/establish/uphold,’ from קוּם, H6965; Swete LXX στήσω—NOT the Jer 51:1 Athbash gloss ‘Leb Qamay’). Pairs Yahweh’s covenant presence (וְאֶהְיֶה עִמְּךָ, ‘and I will be with you,’ echoed in v. 24 and 28:15) with locked glossary terms בָּרַךְ (‘bless,’ H1288), זֶרַע (‘seed/offspring,’ H2233), and שְׁבוּעָה (‘oath,’ H7621, plus cognate Niphal Qatal נִשְׁבַּעְתִּי, H7650; Swete LXX adds possessive μου, ‘my oath’), explicitly ratifying the unique divine self-oath sworn to Abraham on Moriah in 22:16–18. Note the plural הָאֲרָצֹת (‘lands,’ referring to the various territories of Canaan/Philistia) modified by archaic Pentateuchal demonstrative plural הָאֵל (‘these,’ H411, recurring in v. 4; Swete LXX flattens both to singular πᾶσαν τὴν γῆν ταύτην, ‘all this land’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "GEN-26-P1",
+      "is_poetry": false,
+      "analytical": "And I will multiply your seed as [the] stars of the heavens, and I will give to your seed all these lands; and in your seed all [the] nations of the earth shall be blessed [or: bless themselves],",
+      "literary": "I will multiply your offspring like the stars of heaven and will give to your offspring all these lands; and through your offspring all the nations of the earth shall be blessed,",
+      "dynamic": "I will make your descendants as numerous as the stars in the sky, and I will give them all these lands. Through your offspring, every nation on earth will find blessing,",
+      "exegetical_note": "Transfers the full Abrahamic charter verbatim onto Isaac: Hiphil weqatal וְהִרְבֵּיתִי (‘I will multiply,’ רָבָה, H7235) + כְּכוֹכְבֵי הַשָּׁמַיִם (‘as the stars of heaven,’ H3556 + locked glossary שָׁמַיִם, H8064, echoing 15:5 and 22:17), repeated plural הָאֲרָצֹת הָאֵל (‘all these lands,’ archaic demonstrative H411; Swete LXX singular πᾶσαν τὴν γῆν ταύτην), and the exact universal blessing clause of 22:18: וְהִתְבָּרֲכוּ בְזַרְעֲךָ כֹּל גּוֹיֵי הָאָרֶץ (locked glossary זֶרַע, H2233 + בָּרַךְ, H1288 + גּוֹי, H1471 + אֶרֶץ, H776). As in 22:18, the Hithpael stem of בָּרַךְ natively carries reflexive/middle nuance (‘bless themselves by your offspring’ or ‘find blessing for themselves’), while Swete LXX translates passively (ἐνευλογηθήσονται, ‘shall be blessed,’ aligning with 12:3 and Acts 3:25); OLV/ODV lock the passive rendering while OAV displays the Hithpael reflexive nuance transparently."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "GEN-26-P1",
+      "is_poetry": false,
+      "analytical": "as a consequence [because] that Abraham listened to [obeyed] my voice and kept my charge, my commandments, my statutes, and my instructions [laws].”",
+      "literary": "because Abraham obeyed my voice and kept my charge, my commandments, my statutes, and my laws.”",
+      "dynamic": "all because Abraham listened to my voice and faithfully kept my charge, my commands, my statutes, and my instructions.”",
+      "exegetical_note": "Conjunction עֵקֶב אֲשֶׁר (‘as a consequence of / because,’ H6118 + H834, echoing 22:18 and sharing the root of עָקֵב ‘heel’ / Jacob) grounds the oath’s confirmation in Abraham’s exemplary obedience: שָׁמַע אַבְרָהָם בְּקֹלִי (‘Abraham listened to/obeyed my voice,’ H8085 + H6963; Swete LXX adds ὁ πατήρ σου, ‘your father’) + locked glossary verb וַיִּשְׁמֹר (‘and kept,’ שָׁמַר, H8104). Remarkably, MT applies a full fourfold Sinaitic/Deuteronomic covenant-law quartet retroactively to pre-Sinai Abraham (linking the first three nouns asyndetically, whereas Swete LXX inserts καί between each): cognate מִשְׁמַרְתִּי (‘my charge/obligation,’ H4931; LXX τὰ προστάγματά μου), מִצְוֺתַי (‘my commandments,’ H4687; LXX τὰς ἐντολάς μου), חֻקּוֹתַי (‘my statutes/enactments,’ H2708; LXX τὰ δικαιώματά μου), and plural וְתוֹרֹתָי (‘and my instructions/laws,’ תּוֹרָה, H8451—the earliest occurrence of torah in the canon! LXX τὰ νόμιμά μου), portraying Abraham as the prototype of covenant faithfulness (cf. Deut 11:1)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "GEN-26-P1",
+      "is_poetry": false,
+      "analytical": "So Isaac dwelt in Gerar.",
+      "literary": "So Isaac settled in Gerar.",
+      "dynamic": "So Isaac stayed and settled in Gerar.",
+      "exegetical_note": "A terse three-token sentence recording Isaac’s prompt obedience to Yahweh’s command in vv. 2–3: Qal wayyiqtol וַיֵּשֶׁב (‘sat / settled / dwelt,’ יָשַׁב, H3427) בִּגְרָר (‘in Gerar,’ H1642; Swete LXX plural ἐν Γεράροις). Isaac resists the pull of fertile Egypt and remains within the promised perimeter."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "GEN-26-P1",
+      "is_poetry": false,
+      "analytical": "And [the] men of the place asked concerning his wife, and he said, “My sister [is] she”; for he feared to say, “My wife,” [thinking,] “Lest [the] men of the place kill me on account of Rebekah, for good of appearance [is] she.”",
+      "literary": "When the men of the place asked about his wife, he said, “She is my sister,” for he was afraid to say, “My wife,” fearing the men of the place might kill him because of Rebekah, for she was fair to look upon.",
+      "dynamic": "When the local men asked about his wife, he replied, “She is my sister.” He was afraid to say, “She is my wife,” because he thought, “The men of this place might kill me because of Rebekah, since she is so beautiful.”",
+      "exegetical_note": "Launches the third and final wife-sister episode in Genesis (paralleling Abraham in 12:10–20 and 20:1–18), though here Rebekah is actually Isaac’s cousin (22:23; 24:15) and is never taken into the king’s harem. Override automated OSHB gloss ‘forasmuch as’ on עַל (H5921, ‘on account of / because of’). Notice MT juxtaposes the Pentateuchal epicene Qere Perpetuum הִוא (token 7, vocalized feminine hîʾ) alongside standard feminine הִיא (token 21) within the same verse (cf. 20:5). Syntactically, פֶּן־יַהַרְגֻנִי (‘lest they kill me,’ הָרַג, H2026) shifts abruptly into direct inner speech (smoothed to third-person indirect speech in Swete LXX ἀποκτείνωσιν αὐτόν, ‘lest they kill him,’ which also inserts Ῥεβέκκας in the opening clause). Construct idiom טוֹבַת מַרְאֶה (‘good/fair of appearance,’ locked glossary טוֹב, H2896 + H4758; Swete LXX ὡραία τῇ ὄψει) recalls young Rebekah’s introduction in 24:16. Witness note: zero standard biblical Qumran Genesis scrolls survive here, though the non-biblical harmonizing composition 4Q364 (4QReworked Pentateuch B, DJD XIII) preserves fragmentary lines overlapping 26:7–8."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "GEN-26-P1",
+      "is_poetry": false,
+      "analytical": "And it came to pass, when the days grew long for him there, that Abimelech, king of [the] Philistines, looked out through the window and saw—and behold, Isaac [was] laughing [sporting / caressing] with Rebekah his wife!",
+      "literary": "After many days had passed there, Abimelech, king of the Philistines, looked out from a window and saw—and behold, Isaac was caressing his wife Rebekah.",
+      "dynamic": "After Isaac had been living there quite a while, King Abimelech of the Philistines happened to look down from a window and saw Isaac affectionately caressing his wife Rebekah.",
+      "exegetical_note": "Idiomatic temporal clause כִּי אָרְכוּ־לוֹ שָׁם הַיָּמִים (‘when the days grew long for him there,’ אָרַךְ, H748 + H3117; Swete LXX πολυχρόνιος) shows that Isaac’s deception endured unchallenged for a substantial stretch before Hiphil wayyiqtol וַיַּשְׁקֵף (‘looked out/down,’ שָׁקַף, H8259) בְּעַד הַחַלּוֹן (‘through the window,’ H1157 + H2474) exposed it (note Swete LXX reads ὁ βασιλεὺς Γεράρων, ‘king of Gerar,’ vs. MT ‘king of the Philistines’). Anchored by a delightful Hebrew paronomasia: יִצְחָק מְצַחֵק אֵת רִבְקָה אִשְׁתּוֹ (Yiṣḥāq mĕṣaḥēq ʾēt Ribqâ ʾištô)—Piel active participle of צָחַק (H6711, ‘laughing / sporting / playing affectionately / caressing’; Swete LXX παίζοντα μετά), the exact verbal root of Isaac’s own name יִצְחָק (‘He laughs,’ H3327; literally ‘Isaac was Isaac-ing with his wife Rebekah’!). Compare the very same Piel participle in 21:9 (Ishmael) and 39:14, 17 (sexual overtones); here it unmistakably conveys marital intimacy that no brother would share with a sister. Witness note: 4Q364 (non-biblical 4QReworked Pentateuch B) overlaps 26:7–8; zero standard biblical Qumran scrolls survive in 26:8."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "GEN-26-P1",
+      "is_poetry": false,
+      "analytical": "And Abimelech called to Isaac and said, “Surely, behold, your wife [is] she! And how did you say, ‘My sister [is] she’?” And Isaac said to him, “Because I said [to myself], ‘Lest I die on her account.’”",
+      "literary": "So Abimelech summoned Isaac and said, “Surely she is your wife! How then could you say, ‘She is my sister’?” Isaac answered him, “Because I feared I would die on her account.”",
+      "dynamic": "So Abimelech sent for Isaac and confronted him: “She is obviously your wife! Why did you say, ‘She is my sister’?” Isaac replied, “Because I thought I might die on account of her.”",
+      "exegetical_note": "Emphatic affirmative particle אַךְ (‘Surely / Indeed,’ H389) paired with demonstrative הִנֵּה (‘behold,’ H2009; Swete LXX Ἄρα γε) conveys Abimelech’s startled certainty, followed by double Pentateuchal epicene pronoun הִוא (‘she,’ H1931). Isaac’s defense כִּי אָמַרְתִּי (‘Because I said [in my heart / thought],’ H559) echoes Abraham’s virtually identical excuse in 20:11. Override automated OSHB gloss ‘forasmuch as’ on עָלֶיהָ (H5921 + genuine 3fs suffix referring to Rebekah, ‘on her account / because of her’; Swete LXX δι᾽ αὐτήν)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "GEN-26-P1",
+      "is_poetry": false,
+      "analytical": "And Abimelech said, “What [is] this you have done to us? Almost [Easily] one of the people might have lain with your wife, and you would have brought guilt upon us!”",
+      "literary": "Abimelech said, “What is this that you have done to us? One of the people might easily have lain with your wife, and you would have brought guilt upon us.”",
+      "dynamic": "Abimelech exclaimed, “What have you done to us? One of the men here could easily have slept with her, and you would have saddled us with guilt!”",
+      "exegetical_note": "Abimelech’s rebuke מַה־זֹּאת עָשִׂיתָ לָּנוּ (‘What is this you have done to us?’) echoes the classic judicial interrogations of 3:13, 12:18, and 20:9. Override two automated OSHB homograph/gloss errors: (1) הָעָם (‘the people,’ עַם I, H5971a—NOT H5971b ‘kinsman’; note Swete LXX paraphrases τοῦ γένους μου, ‘of my kin/people’); and (2) עָלֵינוּ (‘upon us,’ H5921—NOT ‘forasmuch as’). Idiomatic adverbial phrase כִּמְעַט + Qal Qatal שָׁכַב (‘by a little / almost / easily might have lain with,’ H4592 + H7901; Swete LXX μικροῦ ἐκοιμήθη) expresses a narrowly averted catastrophe, while Hiphil weqatal וְהֵבֵאתָ (‘and you would have brought,’ בּוֹא, H935) introduces אָשָׁם (‘guilt / culpability,’ H817)—its very first occurrence in the Hebrew Bible (later the technical term for Levitical guilt/reparation offering in Lev 5–7; Swete LXX softens it to ἄγνοιαν, ‘ignorance / unwitting fault’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "GEN-26-P1",
+      "is_poetry": false,
+      "analytical": "So Abimelech commanded all the people, saying, “The one touching this man or his wife—dying he shall be put to death!”",
+      "literary": "So Abimelech charged all the people, saying, “Whoever touches this man or his wife shall surely be put to death.”",
+      "dynamic": "So Abimelech issued a strict order to all the people: “Anyone who lays a hand on this man or his wife will certainly be put to death!”",
+      "exegetical_note": "Override automated OSHB homograph gloss H5971b (‘kinsman’) on הָעָם (H5971a, ‘the people’; Swete LXX adds possessive αὐτοῦ, ‘all his people’). Substantival Qal active participle הַנֹּגֵעַ (‘the one touching / molesting / harming,’ נָגַע, H5060, recalling 20:6 and explicitly echoed back by Abimelech in v. 29) extends royal protection over both Isaac and Rebekah (וּבְאִשְׁתּוֹ, ‘and/or his wife,’ Swete LXX ἢ τῆς γυναικὸς αὐτοῦ). The royal decree concludes with the solemn Pentateuchal capital-penalty formula—Qal infinitive absolute + Hophal Yiqtol מוֹת יוּמָת (מוּת, H4191 bis, literally ‘dying he shall be put to death / shall surely be put to death,’ per Charter §5.3.3; cf. Exod 21:12, 15–17; Swete LXX θανάτου ἔνοχος ἔσται, ‘shall be liable to death’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "GEN-26-P2",
+      "is_poetry": false,
+      "analytical": "And Isaac sowed in that land, and he found [reaped] in that year a hundred measures [a hundredfold]; and YHWH blessed him.",
+      "literary": "And Isaac sowed in that land, and in that very year he harvested a hundredfold, for Yahweh blessed him.",
+      "dynamic": "Isaac planted crops in that land, and in that very year he reaped a hundredfold harvest, because Yahweh blessed him.",
+      "exegetical_note": "Isaac is the sole patriarch explicitly portrayed sowing grain (Qal wayyiqtol וַיִּזְרַע, זָרַע, H2232; semi-nomadic herders in the northern Negeb frequently planted seasonal crops alongside pastoralism), with archaic Pentateuchal epicene demonstrative הַהִוא (‘that’) repeated twice. Major lexical hapax and textual variant: MT reads מֵאָה שְׁעָרִים (H3967 + Biblical Hebrew hapax legomenon שַׁעַר II, H8180, ‘measure / reckoning’—literally ‘a hundred measures,’ i.e., a hundredfold return on seed sown, extraordinary even in rain-rich seasons and miraculous amid famine; cf. Matt 13:8). Swete LXX famously reads ἑκατοστεύουσαν κριθήν (‘a hundredfold barley’), vocalizing the identical unpointed consonants שערים as שְׂעֹרִים (‘barley,’ H8184, reading sin rather than shin). The closing clause וַיְבָרֲכֵהוּ יְהוָה (locked glossary verb בָּרַךְ, H1288 + Tetragrammaton H3068 #2 of 7 in ch. 26: YHWH / Yahweh / Yahweh; Swete LXX Κύριος) explicitly fulfills the covenant pledge of v. 3."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "GEN-26-P2",
+      "is_poetry": false,
+      "analytical": "And the man became great, and he went on going and growing-great until he became exceedingly great.",
+      "literary": "And the man became great, growing greater and greater until he became immensely wealthy.",
+      "dynamic": "He grew prosperous, and his wealth kept expanding until he became extraordinarily rich.",
+      "exegetical_note": "Rhetorically piles up three forms of the root גָּדַל (‘grow great / prosper in wealth and stature,’ H1431 / H1432; echoing the Abrahamic blessing of 12:2): sequential Qal wayyiqtol וַיִּגְדַּל (‘became great’), the classic Hebrew continuous-progression idiom וַיֵּלֶךְ הָלוֹךְ וְגָדֵל (Qal wayyiqtol + Qal infinitive absolute of הָלַךְ + Qal active participle גָדֵל, literally ‘and he went on going and growing great,’ cf. 8:3, 5; 12:9; Swete LXX προβαίνων μείζων ἐγίνετο), and culminating clause עַד כִּי־גָדַל מְאֹד (‘until he became exceedingly great,’ H5704 + H3588 + H1431 + H3966)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "GEN-26-P2",
+      "is_poetry": false,
+      "analytical": "And there were to him possessions of flock[s] and possessions of herd[s] and a great household-of-servants, so [the] Philistines envied him.",
+      "literary": "He had possessions of flocks and possessions of herds and a great household of servants, so that the Philistines envied him.",
+      "dynamic": "He owned vast flocks and herds and a large household of servants, and the Philistines became envious of him.",
+      "exegetical_note": "Inventory of Isaac’s burgeoning wealth pairs מִקְנֵה־צֹאן וּמִקְנֵה בָקָר (‘possessions of flocks and possessions of herds,’ H4735 + H6629 / H1241) with rare collective feminine noun עֲבֻדָּה (‘household/retinue of servants,’ H5657, occurring only twice in the entire Hebrew Bible: here and Job 1:3; Swete LXX renders γεώργια πολλά, ‘many tilled fields / agricultural enterprises,’ deriving it from agricultural עָבַד ‘till’). Override automated OSHB homograph gloss H7227b (‘chief’) on feminine singular adjective רַבָּה (from רַב I, H7227a, ‘great / large / numerous’). Piel wayyiqtol וַיְקַנְאוּ (‘envied / were jealous of,’ קָנָא, H7065; Swete LXX ἐζήλωσαν) marks the turning point from peaceful coexistence to hostility."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "GEN-26-P2",
+      "is_poetry": false,
+      "analytical": "Now all the wells which [the] servants of his father had dug in [the] days of Abraham his father—[the] Philistines had stopped them up and filled them with dust [earth].",
+      "literary": "Now all the wells that his father’s servants had dug in the days of his father Abraham, the Philistines had stopped up and filled with earth.",
+      "dynamic": "Now the Philistines had stopped up every well dug by his father’s servants during Abraham’s lifetime, packing them full of dirt.",
+      "exegetical_note": "Vav-disjunctive background explanation fronting the direct object וְכָל־הַבְּאֵרֹת (‘Now all the wells,’ H875, carrying pluperfect force via Piel Qatal סִתְּמוּם, סָתַם, H5640, ‘had stopped up/plugged’ + Piel wayyiqtol וַיְמַלְאוּם עָפָר, מָלֵא, H4390 + locked glossary noun עָפָר, H6083, ‘dust/earth/dirt’). Notice masculine plural suffixes on both verbs referring to grammatically feminine plural בְּאֵרֹת (standard Hebrew gender neutralization in 3p verbal suffixes, recurring in v. 18). Sabotaging hand-dug desert wells was a hostile act of economic warfare violating the treaty sworn with Abraham (21:23–31; cf. 2 Kgs 3:19, 25). Note MT repeats אָבִיו twice (‘his father … Abraham his father’), whereas Swete LXX drops Ἀβραάμ and repeats τοῦ πατρὸς αὐτοῦ."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "GEN-26-P2",
+      "is_poetry": false,
+      "analytical": "And Abimelech said to Isaac, “Go away from with us, for you have become exceedingly mightier than we.”",
+      "literary": "And Abimelech said to Isaac, “Go away from us, for you have become much mightier than we.”",
+      "dynamic": "Then Abimelech told Isaac, “Leave our territory, because you have grown far too powerful for us.”",
+      "exegetical_note": "Critical automated OSHB homograph override: Qal Qatal 2ms עָצַמְתָּ is glossed in OSHB as H6105b (‘shut the eyes; tightly shut your eyes’), whereas here it is unambiguously עָצַם I (H6105a, ‘be/become mighty, powerful, numerous’; Swete LXX δυνατώτερος ἡμῶν ἐγένου σφόδρα, ‘you have become exceedingly mightier than we’). Notice the resonant canonical anticipation: Abimelech’s uneasy dismissal כִּי־עָצַמְתָּ־מִמֶּנּוּ מְאֹד (‘for you have become much mightier than we’) directly foreshadows Pharaoh’s anxious speech launching the Egyptian oppression in Exod 1:9 (עַם בְּנֵי יִשְׂרָאֵל רַב וְעָצוּם מִמֶּנּוּ, ‘more numerous and mightier than we’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "GEN-26-P2",
+      "is_poetry": false,
+      "analytical": "So Isaac departed from there and encamped in [the] wadi [valley] of Gerar, and he dwelt there.",
+      "literary": "So Isaac departed from there, encamped in the valley of Gerar, and settled there.",
+      "dynamic": "So Isaac moved away from there, pitched his camp in the Gerar Valley, and settled there.",
+      "exegetical_note": "Rather than leveraging his superior strength in armed resistance, Isaac yields peaceably: Qal wayyiqtols וַיֵּלֶךְ (‘departed,’ H3212), וַיִּחַן (‘encamped / pitched camp,’ חָנָה, H2583), and וַיֵּשֶׁב (‘settled/dwelt,’ H3427). Construct phrase בְּנַחַל־גְּרָר (‘in the wadi/torrent-valley of Gerar,’ נַחַל, H5158 + H1642; Swete LXX ἐν τῇ φάραγγι Γεράρων) denotes the broad seasonal riverbed running from the Beersheba basin past Gerar toward the Mediterranean, where shallow subterranean water tables sustained pastoral camps."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "GEN-26-P2",
+      "is_poetry": false,
+      "analytical": "And Isaac returned and dug [reopened] the wells of water which they had dug in [the] days of Abraham his father—and [the] Philistines had stopped them up after [the] death of Abraham—and he called for them names according to the names which his father had called for them.",
+      "literary": "And Isaac dug again the wells of water that had been dug in the days of his father Abraham—for the Philistines had stopped them up after Abraham’s death—and he gave them the same names that his father had given them.",
+      "dynamic": "Isaac reopened the water wells that had been dug during his father Abraham’s lifetime and plugged up by the Philistines after Abraham died, giving them the very same names his father had given them.",
+      "exegetical_note": "Hendiadys וַיָּשָׁב יִצְחָק וַיַּחְפֹּר (שׁוּב, H7725 + חָפַר, H2658, literally ‘returned and dug’ = ‘dug again / reopened’; Swete LXX πάλιν … ὤρυξεν). Indefinite 3cp Qal Qatal אֲשֶׁר חָפְרוּ (‘which they had dug’ = passive ‘which had been dug’) is harmonized with v. 15 in Swete LXX by adding οἱ παῖδες Ἀβραάμ (‘the servants of Abraham’), along with additional mentions of Abraham and ‘his father’ later in the verse. Notice MT alternates masculine suffix on וַיְסַתְּמוּם (matching v. 15) with precise feminine plural לָהֶן twice when referring to the wells. Deliberately restoring Abraham’s exact ancestral well-names (שֵׁמוֹת כַּשֵּׁמֹת) legally re-establishes Isaac’s hereditary tenure and covenant continuity in the land."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "GEN-26-P2",
+      "is_poetry": false,
+      "analytical": "And [the] servants of Isaac dug in the wadi [valley], and they found there a well of living [spring] water.",
+      "literary": "Then Isaac’s servants dug in the valley and found there a well of living water.",
+      "dynamic": "When Isaac’s servants dug in the valley, they struck a well of fresh spring water there.",
+      "exegetical_note": "Critical automated OSHB homograph override: plural adjective חַיִּים is glossed in OSHB as H2416b (‘kinsfolk’), whereas here it is locked Pentateuch glossary adjective חַי (H2416a, ‘living / flowing / fresh’). The vivid phrase בְּאֵר מַיִם חַיִּים (‘a well of living water,’ H875 + H4325 + H2416a; Swete LXX φρέαρ ὕδατος ζῶντος, adding Γεράρων after ‘the valley’) denotes fresh, continuously flowing underground spring water—far more precious in the semi-arid Negeb than stagnant rainwater cisterns (cf. Lev 14:5; Jer 2:13; Song 4:15; and Jesus’ conversation at Jacob’s well in John 4:10–11)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "GEN-26-P2",
+      "is_poetry": false,
+      "analytical": "And [the] herdsmen of Gerar quarreled [contended] with [the] herdsmen of Isaac, saying, “To us [belongs] the water!” So he called [the] name of the well Esek [Contention], because they had contended with him.",
+      "literary": "But the herdsmen of Gerar quarreled with Isaac’s herdsmen, saying, “The water is ours!” So he called the name of the well Esek, because they contended with him.",
+      "dynamic": "Soon the herders from Gerar got into a dispute with Isaac’s herders, insisting, “This water belongs to us!” So Isaac named the well Esek, because they had contested it with him.",
+      "exegetical_note": "Opens the three-well progression (Esek, Sitnah, Rehoboth, vv. 20–22) showcasing Isaac’s patient peacemaking amid harassment. Qal wayyiqtol וַיָּרִיבוּ (‘quarreled / contended,’ רִיב, H7378, recalling the herdsmen’s strife in 13:7) leads to the Gerar shepherds’ curt fronted claim לָנוּ הַמָּיִם (‘Ours is the water!’). Proper name עֵשֶׂק (‘Esek,’ H6230, ‘Contention / Dispute’) is etiologized directly by the Biblical Hebrew hapax legomenon Hithpael Qatal הִתְעַשְּׂקוּ (from עָשַׂק, H6229, ‘they contended/quarreled with him’). Swete LXX translates both name and verb ethically as Ἀδικία (‘Injustice’) and ἠδίκησαν (‘they wronged him’), either reading from related עָשַׁק (‘oppress/wrong’) or underscoring the unfairness of seizing Isaac’s newly dug spring."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "GEN-26-P2",
+      "is_poetry": false,
+      "analytical": "Then they dug another well, and they quarreled over it also; so he called its name Sitnah [Hostility].",
+      "literary": "Then they dug another well, and they quarreled over that one also; so he called its name Sitnah.",
+      "dynamic": "Then they dug a different well, and a quarrel broke out over that one as well; so Isaac named it Sitnah.",
+      "exegetical_note": "Override automated OSHB gloss ‘forasmuch as’ on עָלֶיהָ (H5921 + genuine 3fs suffix referring to feminine בְּאֵר, ‘over it’). Second contested well: proper name שִׂטְנָה (‘Sitnah,’ H7856, ‘Hostility / Enmity / Opposition’; Swete LXX translates Ἐχθρία, ‘Enmity’) derives from the root שָׂטַן (‘be hostile / act as adversary,’ cognate with שָׂטָן ‘adversary/Satan’ and anticipating Esau’s grudge וַיִּשְׂטֹם in 27:41). Note Swete LXX harmonizes the opening clause with v. 22 by adding ἀπάρας δὲ Ἰσαὰκ ἐκεῖθεν (‘and Isaac departed from there’). Verified Qumran witness: 4QpaleoGenᵐ (4Q12, DJD IX, Hasmonean Paleo-Hebrew, c. 200–100 BCE) begins here, preserving fragmentary proto-MT text across 26:21–28."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "GEN-26-P2",
+      "is_poetry": false,
+      "analytical": "And he moved on from there and dug another well, and they did not quarrel over it; so he called its name Rehoboth [Wide-Places], and he said, “For now YHWH has made room for us, and we shall be fruitful in the land.”",
+      "literary": "He moved on from there and dug another well, and over that one they did not quarrel. So he called its name Rehoboth, saying, “For now Yahweh has made room for us, and we shall be fruitful in the land.”",
+      "dynamic": "Moving farther away, he dug another well, and no one fought over this one. So he named it Rehoboth, declaring, “At last Yahweh has opened up space for us, so we will be fruitful in the land.”",
+      "exegetical_note": "Hiphil wayyiqtol וַיַּעְתֵּק (‘moved on / shifted camp,’ עָתַק, H6275, echoing Abraham’s movement in 12:8) leads to the third, uncontested well. Override automated OSHB gloss ‘forasmuch as’ on עָלֶיהָ (H5921 + 3fs suffix, ‘over it’). Proper name רְחֹבוֹת (‘Rehoboth,’ H7344, feminine plural ‘Wide/Broad Places’; Swete LXX Εὐρυχωρία, ‘Wide Space’) is linked etymologically to Hiphil Qatal הִרְחִיב (‘has made room / broadened out,’ רָחַב, H7337) + Tetragrammaton יְהוָה (H3068 #3 of 7 in ch. 26: YHWH / Yahweh / Yahweh; Swete LXX Κύριος). Closing Qal weqatal וּפָרִינוּ (‘and we shall be fruitful,’ פָּרָה, H6509) deliberately invokes the foundational creation and covenant fertility mandate (1:28; 17:6; 28:3; note Swete LXX reads transitive καὶ ηὔξησεν ἡμᾶς, ‘and has increased us,’ reflecting a Hiphil reading וְהִפְרָנוּ). Verified Qumran witness: 4QpaleoGenᵐ (4Q12, DJD IX) is extant across 26:21–28, aligning broadly with proto-MT."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "GEN-26-P3",
+      "is_poetry": false,
+      "analytical": "And he went up from there [to] Beersheba.",
+      "literary": "From there he went up to Beersheba.",
+      "dynamic": "From there Isaac traveled up to Beersheba.",
+      "exegetical_note": "Qal wayyiqtol וַיַּעַל (‘went up / ascended,’ עָלָה, H5927) is topographically accurate, tracing the steady climb east-southeast from the coastal Gerar wadi up into the higher Beersheba basin. Proper place-name בְּאֵר שָׁבַע (‘Beersheba,’ H884, accusative of destination; Swete LXX translates etymologically ἐπὶ τὸ φρέαρ τοῦ ὅρκου, ‘to the Well of the Oath,’ matching 21:14, 31) brings Isaac back to Abraham’s old sanctuary-seat (21:31–33; 22:19). Verified Qumran witness: 4QpaleoGenᵐ (4Q12, DJD IX) is extant across 26:21–28."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "GEN-26-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH appeared to him in that night and said, “I [am the] God of Abraham your father. Do not fear, for with you [am] I; and I will bless you and I will multiply your seed for [the] sake of Abraham my servant.”",
+      "literary": "And Yahweh appeared to him that same night and said, “I am the God of your father Abraham. Do not fear, for I am with you, and I will bless you and multiply your offspring for the sake of my servant Abraham.”",
+      "dynamic": "That very night Yahweh appeared to him and spoke: “I am the God of Abraham, your father. Do not be afraid—I am with you. I will bless you and make your offspring numerous for the sake of my servant Abraham.”",
+      "exegetical_note": "Second Beersheba-framing theophany of יְהוָה in ch. 26 (H3068 #4 of 7: YHWH / Yahweh / Yahweh; Swete LXX Κύριος), echoing v. 2 (וַיֵּרָא אֵלָיו יְהוָה) now specifically בַּלַּיְלָה הַהוּא (‘in that night’). Override automated OSHB gloss (‘rulers; judges; angels’) on construct אֱלֹהֵי (H430, sole occurrence of אֱלֹהִים in ch. 26). Introduces two canonical milestones: (1) the first occurrence of the ancestral self-identification formula אָנֹכִי אֱלֹהֵי אַבְרָהָם אָבִיךָ (‘I am the God of Abraham your father,’ later expanding to ‘God of Abraham, Isaac, and Jacob’ in Exod 3:6), paired with the covenant reassurance אַל־תִּירָא כִּי־אִתְּךָ אָנֹכִי (‘Do not fear, for I am with you,’ echoing 15:1 and v. 3) and locked glossary terms בָּרַךְ (H1288) and זֶרַע (H2233); and (2) the Bible’s first use of the honorific divine title עַבְדִּי (‘my servant,’ H5650) for a patriarch—בַּעֲבוּר אַבְרָהָם עַבְדִּי (‘for the sake of Abraham my servant,’ H5668 + H5650; note Swete LXX harmonizes עַבְדִּי to τὸν πατέρα σου, ‘your father’). Verified Qumran witness: 4QpaleoGenᵐ (4Q12, DJD IX) is extant across 26:21–28."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "GEN-26-P3",
+      "is_poetry": false,
+      "analytical": "So he built there an altar and called upon [the] name of YHWH, and he pitched [stretched out] his tent there; and there [the] servants of Isaac dug a well.",
+      "literary": "So he built an altar there and called upon the name of Yahweh, and pitched his tent there; and there Isaac’s servants dug a well.",
+      "dynamic": "So Isaac built an altar there and called on the name of Yahweh. He pitched his tent there, and his servants began digging a well.",
+      "exegetical_note": "Structured around a rhythmic threefold repetition of שָׁם (‘there,’ H8033), Isaac enacts the classic patriarchal worship-and-settlement pattern (mirroring Abraham at Bethel in 12:8 and Beersheba in 21:33): (1) וַיִּבֶן שָׁם מִזְבֵּחַ (‘built an altar there,’ locked glossary verb בָּנָה, H1129 + H4196—the sole altar Isaac builds in Genesis); (2) וַיִּקְרָא בְּשֵׁם יְהוָה (‘called upon the name of Yahweh,’ H7121 + H8034 + H3068 #5 of 7: YHWH / Yahweh / Yahweh; Swete LXX ἐπεκαλέσατο τὸ ὄνομα Κυρίου); (3) וַיֶּט־שָׁם אָהֳלוֹ (‘pitched/stretched out his tent there,’ נָטָה, H5186 + H168); and (4) וַיִּכְרוּ־שָׁם עַבְדֵי־יִצְחָק בְּאֵר (‘and there Isaac’s servants dug a well,’ shifting from חָפַר of vv. 15–22 to the rarer verb כָּרָה, H3738, ‘dig/excavate’—initiating the excavation whose success is reported in v. 32). Verified Qumran witness: 4QpaleoGenᵐ (4Q12, DJD IX) is extant across 26:21–28."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "GEN-26-P3",
+      "is_poetry": false,
+      "analytical": "Now Abimelech went to him from Gerar, along with Ahuzzath his friend [adviser] and Phicol, commander of his army.",
+      "literary": "Then Abimelech went to him from Gerar with Ahuzzath his adviser and Phicol, the commander of his army.",
+      "dynamic": "Meanwhile, Abimelech traveled from Gerar to see Isaac, bringing his royal adviser Ahuzzath and Phicol, the commander of his army.",
+      "exegetical_note": "Vav-disjunctive scene transition (וַאֲבִימֶלֶךְ הָלַךְ) brings the Philistine diplomatic delegation to Beersheba, mirroring 21:22. Ignore automated OSHB etymological gloss (‘possession’) on proper name אֲחֻזַּת (‘Ahuzzath,’ H276). His official title מֵרֵעֵהוּ (‘his friend / royal adviser,’ H4828) reflects the well-attested ancient Near Eastern court office of ‘the king’s friend’ or privy counselor (cf. 2 Sam 15:37; 1 Kgs 4:5; Swete LXX renders ὁ νυμφαγωγὸς αὐτοῦ, ‘his bridal-escort/best man,’ from the term’s usage in Judg 14:11, 20, and retrojected this exact figure into 21:22, 32!). Military officer פִיכֹל שַׂר־צְבָאוֹ (‘Phicol, commander of his army,’ H6369 + H8269 + H6635) likewise parallels 21:22, 32 as a dynastic title or long-serving office. Verified Qumran witness: 4QpaleoGenᵐ (4Q12, DJD IX) is extant across 26:21–28."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "GEN-26-P3",
+      "is_poetry": false,
+      "analytical": "And Isaac said to them, “Why have you come to me, seeing that you yourselves hated me and sent me away from with you?”",
+      "literary": "And Isaac said to them, “Why have you come to me, seeing that you hated me and sent me away from you?”",
+      "dynamic": "Isaac asked them, “Why have you come to me, when you were hostile toward me and sent me away from you?”",
+      "exegetical_note": "Interrogative מַדּוּעַ (‘Why? / On what account?,’ H4069) opens Isaac’s candid diplomatic challenge, followed by a circumstantial vav-disjunctive clause fronting emphatic plural pronoun וְאַתֶּם (‘seeing that you yourselves’) + Qal Qatal שְׂנֵאתֶם (‘hated / treated with hostility,’ שָׂנֵא, H8130—expressing political rejection in ancient treaty idiom, cf. Judg 11:7; Swete LXX ἐμισήσατέ με) + Piel wayyiqtol וַתְּשַׁלְּחוּנִי (‘and sent me away,’ שָׁלַח, H7971, setting up the sharp verbal irony of Abimelech’s spin in v. 29 and Isaac’s courteous dismissal in v. 31). Verified Qumran witness: 4QpaleoGenᵐ (4Q12, DJD IX) is extant across 26:21–28."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "GEN-26-P3",
+      "is_poetry": false,
+      "analytical": "And they said, “Seeing we have seen that YHWH has been with you; so we said, ‘Let there now be a sworn-oath [imprecation] between us—between us and you—and let us cut a covenant with you,",
+      "literary": "They said, “We have plainly seen that Yahweh has been with you; so we said, ‘Let there now be a sworn oath between us, between us and you, and let us make a covenant with you",
+      "dynamic": "They answered, “We have seen unmistakably that Yahweh is with you, so we decided, ‘Let us seal a sworn oath between our side and yours, and strike a covenant with you",
+      "exegetical_note": "Opens with Qal infinitive absolute + Qatal intensification רָאוֹ רָאִינוּ (‘seeing we have seen / we have plainly seen,’ רָאָה, H7200 bis; Swete LXX Ἰδόντες ἑωράκαμεν, per Charter §5.3.3). Remarkably, Abimelech’s delegation surpasses 21:22 (‘God is with you’) by confessing Israel’s personal covenant name יְהוָה (H3068 #6 of 7 in ch. 26: YHWH / Yahweh / Yahweh; Swete LXX Κύριος). Critical double OSHB pausal-tag override: BOTH occurrences of עִמָּךְ in this verse—token 7 (tagged HR/Sp2fs in OSHB) AND token 17 (doubly mis-tagged HR/Sp3fs in OSHB!)—are standard Tiberian pausal 2ms pronominal suffixes (-āk) addressing male Isaac (‘with you,’ confirmed by masculine וּבֵינֶךָ at token 14 and Swete LXX μετὰ σοῦ bis). Noun אָלָה (‘sworn oath / covenant imprecation,’ H423; Swete LXX ἀρά, ‘curse/oath,’ cf. 24:41) paired with triple בֵּינוֹתֵינוּ בֵּינֵינוּ וּבֵינֶךָ (‘between us—between us and you,’ condensed in LXX) and cohortative וְנִכְרְתָה בְרִית (‘and let us cut/make a covenant,’ כָּרַת, H3772 + locked Pentateuch glossary noun בְּרִית, H1285, echoing 21:27, 32) requests a binding non-aggression treaty. Verified Qumran witness: 4QpaleoGenᵐ (4Q12, DJD IX) reaches its final extant verse here (26:21–28; zero standard biblical Qumran scrolls survive in 26:29–35)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "GEN-26-P3",
+      "is_poetry": false,
+      "analytical": "that you will do no harm [evil] with us, just as we have not touched you and just as we have done with you only good and sent you away in peace.’ You [are] now [the] blessed of YHWH.”",
+      "literary": "that you will do us no harm, just as we have not touched you and have done to you nothing but good and have sent you away in peace.’ You are now the blessed of Yahweh.”",
+      "dynamic": "that you will not harm us, just as we never laid a hand on you, showed you only kindness, and sent you off in peace.’ Clearly, you are one whom Yahweh has blessed.”",
+      "exegetical_note": "Continues the treaty stipulation via the classic Hebrew negative oath-protasis אִם־תַּעֲשֵׂה עִמָּנוּ רָעָה (H518 + H6213 + locked glossary noun רָעָה, H7451—‘[swearing] that you will do us no harm/evil,’ echoing 14:23 and 21:23; Swete LXX renders explicitly μὴ ποιήσειν μεθ᾽ ἡμῶν κακόν). With diplomatic revisionism that glosses over the plugged wells (v. 15) and herdsmen’s quarrels (vv. 20–21), Abimelech invokes his protective decree of v. 11 (לֹא נְגַעֲנוּךָ, ‘we have not touched/harmed you,’ נָגַע, H5060; curiously Swete LXX reads οὐκ ἐβδελυξάμεθα, ‘did not abhor you’), contrasts רַק־טוֹב (‘only good,’ locked glossary טוֹב, H2896) with רָעָה, and reframes Isaac’s expulsion (v. 16) as וַנְּשַׁלֵּחֲךָ בְּשָׁלוֹם (‘and sent you away in peace,’ locked Pentateuch glossary noun שָׁלוֹם, H7965; Swete LXX μετ᾽ εἰρήνης). The closing acclamation אַתָּה עַתָּה בְּרוּךְ יְהוָה (‘You are now the blessed of Yahweh,’ Qal passive participle construct of locked glossary בָּרַךְ, H1288 + Tetragrammaton H3068 #7 of 7 in ch. 26: YHWH / Yahweh / Yahweh, echoing 24:31) acknowledges Yahweh’s unmistakable favor resting upon Isaac. Witness note: zero standard biblical Qumran scrolls survive in 26:29–35."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "GEN-26-P3",
+      "is_poetry": false,
+      "analytical": "So he made for them a feast, and they ate and they drank.",
+      "literary": "So he made them a feast, and they ate and drank.",
+      "dynamic": "So Isaac prepared a feast for them, and they ate and drank together.",
+      "exegetical_note": "Without arguing over Abimelech’s selective memory, Isaac responds with magnanimous hospitality: וַיַּעַשׂ לָהֶם מִשְׁתֶּה (‘he made for them a feast/banquet,’ H6213 + H4960; Swete LXX δοχήν) + וַיֹּאכְלוּ וַיִּשְׁתּוּ (‘and they ate and drank,’ H398 + H8354). In ancient Near Eastern diplomacy, sharing a covenant meal formally sealed goodwill and mutual peace prior to solemn oath-taking (cf. 31:46, 54; Exod 24:11)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "GEN-26-P3",
+      "is_poetry": false,
+      "analytical": "And they rose early in the morning and swore-an-oath, each-man to his brother; and Isaac sent them away, and they departed from with him in peace.",
+      "literary": "In the morning they rose early and exchanged oaths with one another. Then Isaac sent them on their way, and they departed from him in peace.",
+      "dynamic": "Early the next morning they got up and swore solemn oaths to one another. Then Isaac sent them off, and they left him in peace.",
+      "exegetical_note": "Dawn ratification (וַיַּשְׁכִּימוּ בַבֹּקֶר, Hiphil of שָׁכַם, H7925 + H1242) seals the parity pact: Niphal wayyiqtol וַיִּשָּׁבְעוּ (‘swore an oath,’ שָׁבַע, H7650, setting up the well’s etymology in v. 33) with reciprocal covenant-brotherhood idiom אִישׁ לְאָחִיו (literally ‘each man to his brother,’ H376 + H251; Swete LXX ἄνθρωπος τῷ πλησίον αὐτοῦ, ‘each man to his neighbor’). Note the subtle narrative reversal: whereas Abimelech earlier claimed ‘we sent you away in peace’ (v. 29), now Isaac acts as sovereign host who formally sends the king away (וַיְשַׁלְּחֵם, Piel of שָׁלַח, H7971), and they depart בְּשָׁלוֹם (‘in peace,’ locked Pentateuch glossary noun שָׁלוֹם, H7965; Swete LXX shifts from μετ᾽ εἰρήνης in v. 29 to μετὰ σωτηρίας, ‘in safety/well-being,’ here)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "GEN-26-P3",
+      "is_poetry": false,
+      "analytical": "And it came to pass on that day that [the] servants of Isaac came and told him concerning the well which they had dug, and they said to him, “We have found water!”",
+      "literary": "That same day Isaac’s servants came and told him about the well that they had dug, and said to him, “We have found water!”",
+      "dynamic": "That very day Isaac’s servants came to report to him about the well they had been digging, announcing, “We have found water!”",
+      "exegetical_note": "Override automated OSHB gloss ‘forasmuch as’ on עַל (H5921; idiom עַל־אֹדוֹת, H182, ‘concerning / about’). On the very day the peace oath is sealed (בַּיּוֹם הַהוּא), Isaac’s servants complete the well begun in v. 25 and bring providential confirmation: וַיֹּאמְרוּ לוֹ מָצָאנוּ מָיִם (‘and said to him, “We have found water!”’). Major Swete LXX textual variant: whereas MT (supported by Samaritan Pentateuch, Vulgate, and Peshitta) reads לוֹ מָצָאנוּ מָיִם (‘to him, “We have found water”’), Swete LXX reads the exact opposite—Οὐχ εὕρομεν ὕδωρ (‘“We have not found water”’)! This celebrated divergence stems from reading (or hearing) the homophonous preposition לוֹ (‘to him’) as negative particle לֹא (‘not,’ identical pronunciation lōʾ and frequent orthographic confusion in unvocalized Hebrew manuscripts). Main tiers follow MT faithfully."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "GEN-26-P3",
+      "is_poetry": false,
+      "analytical": "So he called it Shibah [Oath / Seven]; therefore [the] name of the city [is] Beersheba [Well of the Oath / Well of Seven] to this day.",
+      "literary": "He called it Shibah; therefore the name of the city is Beersheba to this day.",
+      "dynamic": "So Isaac named the well Shibah; that is why the city is still called Beersheba to this day.",
+      "exegetical_note": "Override automated OSHB glosses ‘forasmuch as’ on BOTH tokens of עַל־כֵּן (H5921 + H3651, ‘therefore’). Proper name שִׁבְעָה (‘Shibah,’ H7656, matching feminine direct-object pronoun אֹתָהּ for the well; Swete LXX translates explicitly Ὅρκος, ‘Oath’) puns directly on both שְׁבוּעָה (‘oath,’ locked glossary H7621, recalling the reciprocal oath of v. 31) and שֶׁבַע (‘seven,’ H7651). Thus Isaac’s naming of the new well complements and re-ratifies Abraham’s earlier covenant naming of בְּאֵר שֶׁבַע (‘Beersheba,’ H884; Swete LXX φρέαρ ὅρκου, ‘Well of the Oath’) in 21:31, reinforcing the enduring name of the city עַד הַיּוֹם הַזֶּה (‘to this day,’ classic Genesis etiological marker, cf. 19:37–38; 32:33; 35:20)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "GEN-26-P4",
+      "is_poetry": false,
+      "analytical": "And Esau was a son of forty years, and he took [as] wife Judith, daughter of Beeri the Hittite, and Basemath, daughter of Elon the Hittite;",
+      "literary": "When Esau was forty years old, he took as wives Judith the daughter of Beeri the Hittite, and Basemath the daughter of Elon the Hittite;",
+      "dynamic": "When Esau was forty years old, he married Judith, daughter of Beeri the Hittite, and Basemath, daughter of Elon the Hittite.",
+      "exegetical_note": "WLC opens a setumah paragraph break pivoting abruptly from Isaac’s hard-won peace at Beersheba back to the household tension that sets up chs. 27–28. Esau marries at age forty (בֶּן־אַרְבָּעִים שָׁנָה, literally ‘a son of forty years,’ H1121 + H705 + H8141)—the exact age Isaac married Rebekah (25:20)—yet in stark contrast to Abraham’s solemn prohibition against Canaanite wives (24:3–4), Esau takes two local Hittite women (הַחִתִּי, H2850; ignore automated OSHB etymological glosses ‘my well’ on בְּאֵרִי, H882, and ‘perfume’ on בָּשְׂמַת, H1315). Swete LXX variant: LXX calls Elon τοῦ Εὑαίου (‘the Hivite’) instead of MT הַחִתִּי (‘the Hittite’), and renders the names Ἰουδίν and Μασεμμάθ. Mandatory cross-reference note: Esau’s wives’ names here diverge from the Edomite genealogy in 36:2–3 (where Elon the Hittite’s daughter is named Adah, Basemath is Ishmael’s daughter—called Mahalath in 28:9—and Oholibamah is daughter of Anah), reflecting either ancient double/clan naming conventions, later replacement marriages, or distinct archival traditions preserved side by side in Genesis (examined further at 36:2)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "GEN-26-P4",
+      "is_poetry": false,
+      "analytical": "and they were a bitterness of spirit to Isaac and to Rebekah.",
+      "literary": "and they were a bitterness of spirit to Isaac and Rebekah.",
+      "dynamic": "And these two women brought bitter grief to Isaac and Rebekah.",
+      "exegetical_note": "Feminine plural Qal wayyiqtol וַתִּהְיֶיןָ (‘and they were/became,’ הָיָה, H1961) governs the striking construct phrase מֹרַת רוּחַ (‘a bitterness of spirit,’ H4786 + locked Pentateuch glossary noun רוּחַ, H7307). Feminine noun מֹרָה (‘bitterness,’ H4786, from מָרַר ‘be bitter’) is a Biblical Hebrew hapax legomenon, and רוּחַ here is remarkably the sole occurrence of H7307 across all eleven chapters of Genesis 26–36. Swete LXX renders ἐρίζουσαι (‘quarrelsome / contentious toward Isaac and Rebekah’), reading from the related root מָרָה (‘be rebellious/contentious’) rather than מָרַר. Structurally, this stark closing note foreshadows Rebekah’s anguished lament over the ‘daughters of Heth’ in 27:46 and Isaac’s resulting charge sending Jacob to Paddan-aram in 28:1–2."
+    }
+  ]
+}

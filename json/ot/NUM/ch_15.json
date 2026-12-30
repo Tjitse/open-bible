@@ -1,0 +1,410 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 15,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-15-P1",
+      "title": "Laws for Grain Offerings and Drink Offerings in the Land",
+      "start_verse": 1,
+      "end_verse": 16
+    },
+    {
+      "id": "NUM-15-P2",
+      "title": "The Contribution from the First Batch of Dough",
+      "start_verse": 17,
+      "end_verse": 21
+    },
+    {
+      "id": "NUM-15-P3",
+      "title": "Offerings for Unintentional Sins and the Penalty for Defiance",
+      "start_verse": 22,
+      "end_verse": 31
+    },
+    {
+      "id": "NUM-15-P4",
+      "title": "The Man Who Gathered Wood on the Sabbath",
+      "start_verse": 32,
+      "end_verse": 36
+    },
+    {
+      "id": "NUM-15-P5",
+      "title": "Tassels on Garments as a Reminder of Yahweh’s Commandments",
+      "start_verse": 37,
+      "end_verse": 41
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-15-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "WLC opens Numbers 15 with a paragraph start introducing Promised-Land sacrificial regulations—an extraordinary gesture of covenant grace placed immediately after the forty-year wilderness death sentence and military rout of chapter 14. CHAPTER AUDIT: Numbers 15 contains 41 prose verses (0 poetic), 511 WLC tokens, strictly 28× H3068 (יְהוָה at vv. 1, 3 [2×], 4, 7, 8, 10, 13, 14, 15, 17, 19, 21, 22, 23 [2×], 24, 25 [2×], 28, 30, 31, 35, 36, 37, 39, 41 [2×]), 4× H430 (אֱלֹהִים at vv. 40, 41 [3×]), 0× H3069/H3050/H136/H410, 0 Masoretic Ketiv/Qere pairs, and 7 WLC paragraph starts (vv. 1, 17, 22, 27, 32, 35, 37). Swete LXX aligns 41/41 (1:1) with MT, featuring a notable homoioteleuton omission at 15:10a and rendering וַיְדַבֵּר here as εἶπεν (Καὶ εἶπεν Κύριος πρὸς Μωυσῆν λέγων). VERIFIED QUMRAN DSS BOUNDS FOR NUMBERS 15: 4QNumᵇ (4Q27, DJD XII, early Herodian, pre-Samaritan) is strictly extant ONLY at 15:41 (completely lacunose at 15:1–40); the non-biblical reworked composition 4Q365 (4QRPᶜ) touches parts of 15:26–29; all other biblical Qumran scrolls are completely lacunose across Numbers 15."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-15-P1",
+      "is_poetry": false,
+      "analytical": "“Speak to [the] sons of Israel, and you shall say to them: When you come into [the] land of your dwelling-places, which I [am] giving to you,",
+      "literary": "“Speak to the people of Israel and say to them: When you enter the land where you are to live, which I am giving to you,",
+      "dynamic": "“Speak to the Israelites and tell them: When you enter the land I am giving you to settle in,",
+      "exegetical_note": "Temporal כִּי (‘When,’ not conditional ‘If’; Swete LXX Ὅταν) coupled with the active participle אֲנִי נֹתֵן (‘I am giving,’ echoing 13:2) reassures the rising generation that despite their parents’ rebellion in chapter 14, entry into אֶרֶץ מוֹשְׁבֹתֵיכֶם (‘the land of your dwelling-places,’ מוֹשָׁב H4186; LXX τὴν γῆν τῆς κατοικήσεως ὑμῶν) remains sure."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-15-P1",
+      "is_poetry": false,
+      "analytical": "and you prepare a food-offering [gift-offering] to YHWH, a burnt-offering or a sacrifice, to fulfill-a-special vow or as a freewill-offering or at your appointed-times, to make a soothing aroma to YHWH, from the herd or from the flock,",
+      "literary": "and you present a food offering to Yahweh—a burnt offering or a sacrifice, to fulfill a special vow or as a freewill offering or at your appointed festivals, to make a pleasing aroma to Yahweh, from the herd or from the flock—",
+      "dynamic": "and you present a food offering to Yahweh from the herd or the flock—whether a burnt offering or a sacrifice to fulfill a special vow, a freewill offering, or an offering at your appointed festivals, creating a pleasing aroma to Yahweh—",
+      "exegetical_note": "Contains 2× H3068 (יְהוָה, second and third occurrences in ch. 15). CHARTER LOCK: אִשֶּׁה (H801, ‘food offering / gift offering,’ overriding OSHB’s erroneous lemma אִשָּׁה and gloss ‘an offering made by fire’; Swete LXX renders plural ὁλοκαυτώματα with singular verb ποιήσεις). Piel infinitive construct לְפַלֵּא־נֶדֶר (פָּלָא H6381, ‘to fulfill a special/extraordinary vow,’ cf. Lev 22:21; Num 6:2; LXX μεγαλῦναι εὐχήν) stands alongside נְדָבָה (‘freewill offering,’ H5071) and locked מוֹעֵד (‘appointed times/festivals,’ H4150), culminating in locked רֵיחַ נִיחֹחַ (‘soothing/pleasing aroma,’ H7381 + H5207; LXX ὀσμὴν εὐωδίας). FOUR OSHB OVERRIDES: אוֹ (H176, ‘or,’ 4×) prints ‘desire.’"
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-15-P1",
+      "is_poetry": false,
+      "analytical": "then the one bringing-near his offering to YHWH shall bring-near a grain-offering of fine-flour, a tenth [of an ephah], mixed with a fourth of the hin of oil;",
+      "literary": "then the one who brings his offering to Yahweh shall present a grain offering of a tenth of an ephah of fine flour mixed with a fourth of a hin of oil;",
+      "dynamic": "the person bringing the offering to Yahweh must also present a grain offering of a tenth of an ephah of fine flour mixed with a quarter of a hin of olive oil.",
+      "exegetical_note": "Triple cognate deployment of root קָרַב (וְהִקְרִיב הַמַּקְרִיב קָרְבָּנוֹ, H7126/H7133, ‘the one bringing near his offering shall bring near’) links animal sacrifices in Canaan to agricultural accompaniments (flour, olive oil, and wine—unavailable in the arid wilderness). Unit עִשָּׂרוֹן (H6241, ‘tenth part [of an ephah],’ roughly 2.2 liters; Swete LXX supplies the unit explicitly as δέκατον τοῦ οἰφί) pairs with רְבִעִית הַהִין (‘a fourth of a hin,’ הִין H1969, Egyptian loanword for roughly 3.6–4 liters, so a quarter-hin ≈ 1 liter). OSHB OVERRIDE: Qal passive participle בָּלוּל (בָּלַל H1101, ‘mixed/blended’; LXX ἀναπεποιημένης) prints erroneous gloss ‘to give provender.’"
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-15-P1",
+      "is_poetry": false,
+      "analytical": "and wine for the drink-offering, a fourth of the hin, you shall prepare with [upon] the burnt-offering or for the sacrifice, for the one lamb.",
+      "literary": "and you shall prepare a fourth of a hin of wine for the drink offering, with the burnt offering or for the sacrifice, for each lamb.",
+      "dynamic": "With each lamb offered as a burnt offering or a sacrifice, you must also prepare a quarter of a hin of wine as a drink offering.",
+      "exegetical_note": "Shifts smoothly from 3ms (v. 4) to direct 2ms תַּעֲשֶׂה (‘you shall prepare’; Swete LXX reads plural ποιήσετε). Locked נֶסֶךְ (H5262, ‘drink offering / libation’; LXX σπονδήν) completes the foundational lamb-tier ratio (1/10 ephah flour, 1/4 hin oil, 1/4 hin wine), applied distributively לַכֶּבֶשׂ הָאֶחָד (‘for each lamb’). SWETE LXX PLUS: Swete LXX appends a closing refrain harmonized from v. 10 (ποιήσεις τοσοῦτο, κάρπωμα, ὀσμὴν εὐωδίας τῷ κυρίῳ, ‘you shall make this much, a food offering, a pleasing aroma to the Lord’). TWO OSHB OVERRIDES: עַל (H5921) prints ‘forasmuch as,’ and אוֹ (H176, ‘or’) prints ‘desire.’"
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-15-P1",
+      "is_poetry": false,
+      "analytical": "Or for the ram you shall prepare a grain-offering of fine-flour, two tenths [of an ephah], mixed with the oil, a third of the hin;",
+      "literary": "Or for a ram, you shall prepare a grain offering of two tenths of an ephah of fine flour mixed with a third of a hin of oil;",
+      "dynamic": "For a ram, you must prepare a grain offering of two-tenths of an ephah of fine flour mixed with a third of a hin of olive oil,",
+      "exegetical_note": "Second tier of the three-step sacrificial scale increases the accompaniment for a ram to 2/10 ephah of fine flour and 1/3 hin of oil. Feminine passive participle בְּלוּלָה agrees with feminine סֹלֶת (‘fine flour,’ H5560; contrast masculine בָּלוּל in vv. 4 and 9 agreeing with עִשָּׂרוֹן/שְׁלֹשָׁה עֶשְׂרֹנִים). Swete LXX expands the opening to ὅταν ποιῆτε αὐτὸν ἢ εἰς ὁλοκαύτωμα ἢ εἰς θυσίαν (‘whenever you offer it either as a burnt offering or as a sacrifice’). THREE OSHB OVERRIDES: אוֹ (H176, ‘or’) prints ‘desire,’ אַיִל (H352, ‘ram’) prints ‘leader; chief,’ and בְּלוּלָה (בָּלַל H1101, ‘mixed’) prints ‘to give provender.’"
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-15-P1",
+      "is_poetry": false,
+      "analytical": "and wine for the drink-offering, a third of the hin, you shall bring-near, a soothing aroma to YHWH.",
+      "literary": "and for the drink offering you shall present a third of a hin of wine, a pleasing aroma to Yahweh.",
+      "dynamic": "and you must present a third of a hin of wine as a drink offering, producing a pleasing aroma to Yahweh.",
+      "exegetical_note": "Fifth H3068 (יְהוָה) occurrence in Numbers 15. Pairs locked נֶסֶךְ (‘drink offering,’ H5262) and רֵיחַ־נִיחֹחַ (‘soothing/pleasing aroma,’ H7381 + H5207) under Hiphil תַּקְרִיב (‘you shall present / bring near’; Swete LXX reads 2mp προσοίσετε)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-15-P1",
+      "is_poetry": false,
+      "analytical": "And when you prepare a young-bull [lit. son of a herd] [as] a burnt-offering or a sacrifice, to fulfill-a-special vow or [as] peace-offerings to YHWH,",
+      "literary": "And when you prepare a bull for a burnt offering or for a sacrifice, to fulfill a special vow or for peace offerings to Yahweh,",
+      "dynamic": "When you prepare a young bull as a burnt offering or as a sacrifice to fulfill a special vow or as a fellowship offering to Yahweh,",
+      "exegetical_note": "Sixth H3068 (יְהוָה) occurrence in Numbers 15, introducing the top bull-tier accompaniment (vv. 8–10). Idiomatic בֶן־בָּקָר (literally ‘son of a herd’ = ‘young bull’; Swete LXX ἀπὸ τῶν βοῶν) accompanies locked עֹלָה (‘burnt offering,’ H5930), זָבַח (‘sacrifice,’ H2077), and שְׁלָמִים (‘peace offerings’ OAV/OLV, ‘fellowship offering’ ODV, H8002; LXX εἰς σωτήριον). TWO OSHB OVERRIDES: אוֹ (H176, ‘or,’ 2×) prints ‘desire.’"
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-15-P1",
+      "is_poetry": false,
+      "analytical": "then one shall bring-near with [upon] the young-bull a grain-offering of fine-flour, three tenths [of an ephah], mixed with the oil, half of the hin;",
+      "literary": "then there shall be presented with the bull a grain offering of three tenths of an ephah of fine flour mixed with half a hin of oil;",
+      "dynamic": "you must present with the bull a grain offering of three-tenths of an ephah of fine flour mixed with half a hin of olive oil,",
+      "exegetical_note": "Top sacrificial ratio (3/10 ephah fine flour + 1/2 hin olive oil) matches the bull accompaniments prescribed across the festival calendar in Numbers 28–29. Impersonal 3ms Hiphil וְהִקְרִיב (‘one shall present’; Swete LXX προσοίσει) alternates naturally with 2ms תַּקְרִיב in v. 10. TWO OSHB OVERRIDES: עַל (H5921) prints ‘forasmuch as,’ and בָּלוּל (בָּלַל H1101, ‘mixed’) prints ‘to give provender.’"
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-15-P1",
+      "is_poetry": false,
+      "analytical": "and wine you shall bring-near for the drink-offering, half of the hin, a food-offering [gift-offering] of soothing aroma to YHWH.",
+      "literary": "and you shall present half a hin of wine for the drink offering, a food offering of a pleasing aroma to Yahweh.",
+      "dynamic": "and you must present half a hin of wine as a drink offering. It is a food offering with a pleasing aroma to Yahweh.",
+      "exegetical_note": "Seventh H3068 (יְהוָה) occurrence in Numbers 15. CRITICAL SWETE LXX HOMOIOTELEUTON MINUS: Swete LXX reads only κάρπωμα ὀσμὴν εὐωδίας Κυρίῳ (‘a food offering, a pleasing aroma to the Lord’), completely omitting the first five Hebrew words וְיַיִן תַּקְרִיב לַנֶּסֶךְ חֲצִי הַהִין (‘and wine you shall present for the drink offering, half of the hin’) because the Greek translator’s or copyist’s eye jumped directly from חֲצִי הַהִין (‘half of the hin’) at the end of v. 9 to the identical phrase חֲצִי הַהִין in v. 10! CHARTER LOCK: אִשֵּׁה (H801, ‘food offering,’ overriding OSHB ‘an offering made by fire’ and wrong lemma אִשָּׁה)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-15-P1",
+      "is_poetry": false,
+      "analytical": "Thus it shall be done for the one bull [ox], or for the one ram, or for the young-animal [head-of-small-livestock] among the sheep or among the goats.",
+      "literary": "Thus shall it be done for each bull, or for each ram, or for each lamb among the sheep or among the goats.",
+      "dynamic": "This is what must be done for each bull, each ram, or each young lamb or young goat.",
+      "exegetical_note": "Niphal יֵעָשֶׂה (‘it shall be done’; Swete LXX active 2ms ποιήσεις) summarizes the three-tier scale in reverse order (bull → ram → small livestock), using generic שֶׂה (H7716, ‘individual head of a flock,’ specified as בַכְּבָשִׂים אוֹ בָעִזִּים ‘among the sheep or among the goats’) to clarify that goats receive the same 1/10 flour and 1/4 hin accompaniment as lambs (vv. 4–5). FOUR OSHB OVERRIDES: אוֹ (H176, ‘or,’ 3×) prints ‘desire,’ and אַיִל (H352, ‘ram’) prints ‘leader; chief.’"
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-15-P1",
+      "is_poetry": false,
+      "analytical": "According-to the number which you prepare, thus you shall do for each one, according-to their number.",
+      "literary": "According to the number that you prepare, so you shall do with each one according to their number.",
+      "dynamic": "Whatever the number of animals you offer, you must prepare the corresponding grain and drink offerings for each one.",
+      "exegetical_note": "Proportional scaling clause framed by cognate כַּמִּסְפָּר ... כְּמִסְפָּרָם (מִסְפָּר H4557, ‘number’; Swete LXX κατὰ τὸν ἀριθμόν): whenever multiple animals are sacrificed together (as at festivals), each individual animal requires its full measured grain and wine accompaniment."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-15-P1",
+      "is_poetry": false,
+      "analytical": "Every native-born [person] shall do these [things] thus, in bringing-near a food-offering [gift-offering] of soothing aroma to YHWH.",
+      "literary": "Every native-born Israelite shall do these things in this way, in presenting a food offering of a pleasing aroma to Yahweh.",
+      "dynamic": "Every native-born Israelite must follow these instructions whenever presenting a food offering with a pleasing aroma to Yahweh.",
+      "exegetical_note": "Eighth H3068 (יְהוָה) occurrence in Numbers 15. Introduces הָאֶזְרָח (‘the native-born,’ H249, originally an indigenous tree rooted in the soil; Swete LXX ὁ αὐτόχθων) as the covenant baseline immediately shared on equal footing with the resident alien in vv. 14–16. CHARTER LOCK: אִשֵּׁה (H801, ‘food offering,’ overriding OSHB ‘an offering made by fire’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-15-P1",
+      "is_poetry": false,
+      "analytical": "And when a sojourner [resident-alien] sojourns with you, or whoever [is] in your midst throughout your generations, and he prepares a food-offering [gift-offering] of soothing aroma to YHWH, just-as you do, so he shall do.",
+      "literary": "If a resident alien resides with you, or anyone living among you throughout your generations, and presents a food offering of a pleasing aroma to Yahweh, just as you do, so shall he do.",
+      "dynamic": "If a resident alien living among you, or anyone living among you in generations to come, presents a food offering with a pleasing aroma to Yahweh, they must do so in the very same way you do.",
+      "exegetical_note": "Ninth H3068 (יְהוָה) occurrence in Numbers 15. SPLIT-HOMOGRAPH OVERRIDE: Qal yiqtol יָגוּר derives from גּוּר I (H1481, ‘sojourn / reside as an alien,’ matching locked גֵּר H1616; Swete LXX προσήλυτος), strictly overriding OSHB’s homograph gloss ‘dread; be afraid’ (גּוּר III, which occurs in 22:3!). CHARTER LOCK: אִשֵּׁה (H801, ‘food offering’). TWO ADDITIONAL OSHB OVERRIDES: אוֹ (H176, ‘or’) prints ‘desire,’ and כֵּן (H3651, ‘so’) prints ‘forasmuch as.’ SWETE LXX BOUNDARY SHIFT: Swete LXX borrows הַקָּהָל from the opening of v. 15 and appends it to the end of v. 14 (οὕτως ποιήσει ἡ συναγωγὴ Κυρίῳ, ‘so shall the assembly do to the Lord’), also expanding with ἐν τῇ γῇ ὑμῶν (‘in your land’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-15-P1",
+      "is_poetry": false,
+      "analytical": "[As for] the assembly, one statute [shall be] for you and for the sojourner [resident-alien] who sojourns, a perpetual statute [statute of perpetuity] throughout your generations; like you, like the sojourner it shall be before YHWH.",
+      "literary": "For the assembly, there shall be one statute for you and for the resident alien who lives with you, a lasting statute throughout your generations; you and the resident alien shall be alike before Yahweh.",
+      "dynamic": "The assembly is to have one single regulation for both you and the resident alien living among you, a lasting regulation for all generations to come. You and the resident alien will be alike before Yahweh.",
+      "exegetical_note": "Tenth H3068 (יְהוָה) occurrence in Numbers 15. Opens with fronted casus pendens הַקָּהָל (‘As for the assembly,’ locked H6951; shifted by Swete LXX to the end of v. 14) and establishes full liturgical equality through the crisp reciprocal comparison כָּכֶם כַּגֵּר (‘like you, like the sojourner,’ echoing Exod 12:49 and Lev 24:22). SPLIT-HOMOGRAPH OVERRIDE: participle הַגָּר derives from גּוּר I (H1481, ‘sojourning/residing’), overriding OSHB ‘dread; be afraid.’ Locked חֻקָּה (H2708, ‘statute’; LXX νόμος)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-15-P1",
+      "is_poetry": false,
+      "analytical": "One instruction [law] and one ordinance [judgment] shall be for you and for the sojourner [resident-alien] who sojourns with you.”",
+      "literary": "One law and one ordinance shall apply to you and to the resident alien who lives with you.”",
+      "dynamic": "The same law and the same legal standard will apply both to you and to the resident alien living among you.”",
+      "exegetical_note": "Climactic summary of the first Promised-Land offering section (vv. 1–16), pairing locked תּוֹרָה (H8451, ‘instruction/law’; Swete LXX νόμος) and מִשְׁפָּט (H4941, ‘ordinance/judgment’; LXX δικαίωμα) to seal legal parity between native Israelites and resident aliens. SPLIT-HOMOGRAPH OVERRIDE: participle הַגָּר derives from גּוּר I (H1481, ‘sojourning’), overriding OSHB ‘dread; be afraid.’"
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-15-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "Second WLC paragraph start in Numbers 15 and eleventh H3068 (יְהוָה) occurrence, opening the domestic first-dough contribution (vv. 17–21), which flows directly without a fresh narrative speech introduction into the unintentional-versus-defiant sin legislation (vv. 22–31)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-15-P2",
+      "is_poetry": false,
+      "analytical": "“Speak to [the] sons of Israel, and you shall say to them: When you come into the land to which I [am] bringing you there,",
+      "literary": "“Speak to the people of Israel and say to them: When you enter the land to which I am bringing you,",
+      "dynamic": "“Speak to the Israelites and tell them: When you enter the land into which I am bringing you,",
+      "exegetical_note": "Hiphil participle אֲנִי מֵבִיא (‘I am bringing,’ echoing אֲנִי נֹתֵן in v. 2) again guarantees future entry into Canaan. Resumptive adverb שָׁמָּה (‘there/thither’ with directive he, H8033) completes the Hebrew relative clause אֲשֶׁר ... שָׁמָּה (‘to which’; mirrored literally in Swete LXX εἰς ἣν ... ἐκεῖ)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-15-P2",
+      "is_poetry": false,
+      "analytical": "then it shall be, when you eat from [the] bread [food] of the land, you shall lift-up [set-apart] a contribution [lifted-portion] to YHWH.",
+      "literary": "when you eat of the bread of the land, you shall present a contribution to Yahweh.",
+      "dynamic": "when you eat the food of that land, you must set apart a sacred contribution for Yahweh.",
+      "exegetical_note": "Twelfth H3068 (יְהוָה) occurrence in Numbers 15. Cognate verb-noun phrase תָּרִימוּ תְרוּמָה (Hiphil רוּם H7311 + locked תְּרוּמָה H8641, literally ‘lift up a lifted-portion / set apart a contribution’; Swete LXX double translation ἀφελεῖτε ἀφαίρεμα ἀφόρισμα) sanctifies ordinary household bread once wilderness manna gives way to לֶחֶם הָאָרֶץ (‘the bread/food of the land’; cf. Josh 5:11–12)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-15-P2",
+      "is_poetry": false,
+      "analytical": "[From the] first of your coarse-meal [dough], a cake you shall lift-up [as] a contribution [lifted-portion]; like [the] contribution of a threshing-floor, so you shall lift it up.",
+      "literary": "From the first of your coarse meal you shall present a cake as a contribution; as with the contribution from the threshing floor, so shall you present it.",
+      "dynamic": "From the first batch of your dough you must set apart a loaf as a contribution; present it just as you present the contribution from the threshing floor.",
+      "exegetical_note": "Rare noun עֲרִיסָה (H6182, ‘coarse meal / batch of dough,’ occurring only 4× OT: Num 15:20–21; Ezek 44:30; Neh 10:37 [MT 38]; Swete LXX φύραμα, echoed metaphorically by Paul in Rom 11:16!) joins with חַלָּה (H2471, ‘cake/loaf’)—establishing the biblical foundation for the Jewish domestic ritual of separating challah. Comparison כִּתְרוּמַת גֹּרֶן (‘like the contribution of a threshing floor,’ גֹּרֶן H1637; cf. 18:27, 30) designates this portion for the priests (confirmed in Ezek 44:30). OSHB OVERRIDE: כֵּן (H3651, ‘so’) prints ‘forasmuch as.’"
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-15-P2",
+      "is_poetry": false,
+      "analytical": "From [the] first of your coarse-meal [dough] you shall give to YHWH a contribution [lifted-portion] throughout your generations.",
+      "literary": "From the first of your coarse meal you shall give a contribution to Yahweh throughout your generations.",
+      "dynamic": "Throughout your generations, you must give a sacred contribution to Yahweh from the first batch of your dough.",
+      "exegetical_note": "Thirteenth H3068 (יְהוָה) occurrence in Numbers 15. Reaffirms the enduring domestic dough contribution across all generations (לְדֹרֹתֵיכֶם), closing the second brief subsection while Yahweh’s continuous speech proceeds directly into v. 22. Swete LXX joins ἀπαρχὴν φυράματος ὑμῶν directly to the end of v. 20 before opening v. 21 with καὶ δώσετε Κυρίῳ."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-15-P3",
+      "is_poetry": false,
+      "analytical": "And if you err [sin-unintentionally] and do not do all these commandments which YHWH has spoken to Moses,",
+      "literary": "And if you err unintentionally and fail to keep all these commandments that Yahweh has spoken to Moses—",
+      "dynamic": "Now if you unintentionally fail to keep all these commands that Yahweh has spoken to Moses—",
+      "exegetical_note": "Third WLC paragraph start in Numbers 15 and fourteenth H3068 (יְהוָה) occurrence. Continues Yahweh’s direct speech from v. 18 without a new narrative frame, shifting to the critical moral distinction between unintentional error (vv. 22–29) and high-handed defiance (vv. 30–31). Verb שָׁגָה (H7686, ‘go astray / err unintentionally’; Swete LXX διαμάρτητε) introduces the cognate noun שְׁגָגָה (H7684, 7× across vv. 24–29). Notably, וְלֹא תַעֲשׂוּ focuses on inadvertent omission (‘failing to do’), complementing the focus of Lev 4 on inadvertent commission."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NUM-15-P3",
+      "is_poetry": false,
+      "analytical": "all that YHWH has commanded you by [the] hand of Moses, from the day that YHWH commanded and onward throughout your generations,",
+      "literary": "everything that Yahweh has commanded you through Moses, from the day that Yahweh gave the command and onward throughout your generations—",
+      "dynamic": "everything that Yahweh has commanded you through Moses, from the day Yahweh first gave his commands and onward through all your generations—",
+      "exegetical_note": "Contains 2× H3068 (יְהוָה, fifteenth and sixteenth occurrences in ch. 15). Mediatorial idiom בְּיַד־מֹשֶׁה (literally ‘by the hand of Moses’ = ‘through Moses’; Swete LXX ἐν χειρὶ Μωυσῆ) broadens the statute’s scope across the entire ongoing corpus of Mosaic revelation (מִן־הַיּוֹם אֲשֶׁר צִוָּה יְהוָה וָהָלְאָה, הָלְאָה H1973 ‘onward’; LXX adds πρὸς ὑμᾶς after the second συνέταξεν Κύριος)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "NUM-15-P3",
+      "is_poetry": false,
+      "analytical": "then it shall be, if from [the] eyes of the congregation it was done in [unintentional] error, then the whole congregation shall prepare one young-bull [son of the herd] for a burnt-offering, for a soothing aroma to YHWH, with its grain-offering and its drink-offering according-to the ordinance, and one male-goat of [the] goats for a sin-offering [purification-offering].",
+      "literary": "then if it was done unintentionally without the knowledge of the congregation, the whole congregation shall offer one young bull for a burnt offering, for a pleasing aroma to Yahweh, with its grain offering and its drink offering according to the ordinance, and one male goat for a sin offering.",
+      "dynamic": "if an unintentional error is committed without the community realizing it, the entire community must offer one young bull as a burnt offering with a pleasing aroma to Yahweh, along with its prescribed grain offering and drink offering, and one male goat as a purification offering.",
+      "exegetical_note": "Seventeenth H3068 (יְהוָה) occurrence in Numbers 15. Idiom מֵעֵינֵי הָעֵדָה (literally ‘away from the eyes of the congregation’ = ‘without the congregation’s knowledge,’ echoing Lev 4:13; override OSHB ‘spring’ on עַיִן H5869) governs Niphal נֶעֶשְׂתָה (‘was done’). Notice the subtle liturgical contrast with Lev 4:14 (which prescribes a bull as the communal sin offering, whereas Num 15:24 prescribes a bull as a burnt offering accompanied by grain and drink offerings per vv. 8–10, plus a male goat as the sin/purification offering; later rabbinic exegesis applied Num 15:24 to communal inadvertent idolatry or failure to observe positive commandments). Note defective spelling לְחַטָּת (omitting quiescent alef of חַטָּאת H2403), Swete LXX addition ἄμωμον (‘unblemished’) after μόσχον ἕνα, and OSHB OVERRIDE: שָׂעִיר (H8163, ‘male goat’) prints ‘satyr; demon.’"
+    },
+    {
+      "verse": 25,
+      "pericope_id": "NUM-15-P3",
+      "is_poetry": false,
+      "analytical": "And the priest shall make-atonement for the whole congregation of [the] sons of Israel, and it shall be forgiven them, for it [was] an [unintentional] error; and they have brought their offering, a food-offering [gift-offering] to YHWH, and their sin-offering [purification-offering] before YHWH, for their error.",
+      "literary": "And the priest shall make atonement for the whole congregation of the people of Israel, and they shall be forgiven, because it was an unintentional error, and they have brought their offering, a food offering to Yahweh, and their sin offering before Yahweh, for their error.",
+      "dynamic": "The priest will make atonement for the entire Israelite community, and they will be forgiven, because it was an unintentional mistake and they have brought their offering—both a food offering to Yahweh and their purification offering before Yahweh—for their mistake.",
+      "exegetical_note": "Contains 2× H3068 (יְהוָה, eighteenth and nineteenth occurrences in ch. 15). Pairs locked כָּפַר (H3722, ‘make atonement’) with passive נִסְלַח (from God-only סָלַח H5545, ‘forgive,’ echoing 14:19–20 and Lev 4:20). Pentateuchal Qere Perpetuum הִוא (written הוא, pointed feminine matching שְׁגָגָה). CHARTER LOCK: אִשֶּׁה (H801, ‘food offering,’ overriding OSHB ‘an offering made by fire’). Swete LXX inserts περὶ αὐτοῦ (‘for it’) before περὶ πάσης συναγωγῆς. TWO OSHB OVERRIDES: עַל (H5921, 2×) prints ‘forasmuch as.’"
+    },
+    {
+      "verse": 26,
+      "pericope_id": "NUM-15-P3",
+      "is_poetry": false,
+      "analytical": "And it shall be forgiven to the whole congregation of [the] sons of Israel and to the sojourner [resident-alien] who sojourns in their midst, because for all the people [it happened] in [unintentional] error.",
+      "literary": "And all the congregation of the people of Israel shall be forgiven, together with the resident alien living among them, because the whole people was involved in the unintentional error.",
+      "dynamic": "The entire Israelite community and the resident aliens living among them will be forgiven, because all the people were involved in the unintentional mistake.",
+      "exegetical_note": "Explicitly includes the resident alien (גֵּר הַגָּר) in corporate atonement and divine forgiveness (וְנִסְלַח, H5545; Swete LXX shifts the final suffix to 2mp πρὸς ὑμᾶς ‘among you’). TWO OSHB OVERRIDES: הַגָּר derives from גּוּר I (H1481, ‘sojourning,’ not homograph ‘dread; be afraid’), and הָעָם (עַם H5971, ‘people’) prints ‘kinsman.’ Note that the non-biblical reworked composition 4Q365 (4QRPᶜ) touches portions of 15:26–29, whereas all biblical Qumran scrolls remain lacunose throughout 15:1–40."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "NUM-15-P3",
+      "is_poetry": false,
+      "analytical": "And if one person [soul] sins in [unintentional] error, then that one [lit. she] shall bring-near a female-goat, a daughter of its year [a year old], for a sin-offering [purification-offering].",
+      "literary": "And if one person sins unintentionally, he shall present a female goat a year old for a sin offering.",
+      "dynamic": "If an individual person sins unintentionally, they must present a year-old female goat as a purification offering.",
+      "exegetical_note": "Fourth WLC paragraph start in Numbers 15, moving from communal error (vv. 22–26) to individual error (vv. 27–29). Grammatically feminine נֶפֶשׁ (H5315, ‘person/soul’; Swete LXX ψυχὴ μία) governs 3fs verbs תֶּחֱטָא and וְהִקְרִיבָה (shifting to masculine suffixes in v. 28 to mark gender-inclusive scope). Age idiom בַּת־שְׁנָתָהּ (literally ‘daughter of its year’ = ‘a year old’; LXX ἐνιαυσίαν) specifies a young female goat (עֵז, H5795, matching Lev 4:28)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "NUM-15-P3",
+      "is_poetry": false,
+      "analytical": "And the priest shall make-atonement for the person [soul] who errs, in its sinning in [unintentional] error before YHWH, to make-atonement for him; and it shall be forgiven him.",
+      "literary": "And the priest shall make atonement before Yahweh for the person who errs by sinning unintentionally, to make atonement for him, and he shall be forgiven.",
+      "dynamic": "The priest will make atonement before Yahweh for the person who erred by sinning unintentionally; when atonement has been made for them, they will be forgiven.",
+      "exegetical_note": "Twentieth H3068 (יְהוָה) occurrence in Numbers 15. Stacked wording (הַשֹּׁגֶגֶת בְּחֶטְאָה בִשְׁגָגָה, repeating the שׁגג root alongside double כָּפַר H3722) stresses the strict requirement of unintentionality just before the sharp transition to defiant sin in v. 30. Note the grammatical shift from feminine הַנֶּפֶשׁ to masculine suffixes עָלָיו and לוֹ, and Swete LXX’s omission of the final forgiveness clause וְנִסְלַח לוֹ (‘and he shall be forgiven’). TWO OSHB OVERRIDES: עַל (H5921, 2×) prints ‘forasmuch as.’"
+    },
+    {
+      "verse": 29,
+      "pericope_id": "NUM-15-P3",
+      "is_poetry": false,
+      "analytical": "[For] the native-born among [the] sons of Israel and for the sojourner [resident-alien] who sojourns in their midst, one instruction [law] shall be for you for the one who acts in [unintentional] error.",
+      "literary": "For the native-born among the people of Israel and for the resident alien living among them, you shall have one law for anyone who acts unintentionally.",
+      "dynamic": "You must have one and the same law for everyone who sins unintentionally, whether a native-born Israelite or a resident alien living among them.",
+      "exegetical_note": "Echoes v. 16 (תּוֹרָה אַחַת, ‘one instruction/law’), sealing equal access to sacrificial pardon for native-born (אֶזְרָח H249; Swete LXX ἐνχωρίῳ) and resident alien alike (גֵּר הַגָּר, split-homograph override גּוּר I H1481 ‘sojourning’ vs. OSHB ‘dread; be afraid’). Masculine יִהְיֶה agrees existentially with feminine תּוֹרָה, and Swete LXX harmonizes לָכֶם (‘for you’) to 3mp αὐτοῖς (‘for them’)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "NUM-15-P3",
+      "is_poetry": false,
+      "analytical": "But the person [soul] who acts with a high [defiant] hand, from the native-born or from the sojourner [resident-alien], YHWH he reviles [blasphemes]; and that person [soul] shall be cut-off from [the] midst of his [lit. her] people.",
+      "literary": "But the person who acts with a high hand, whether native-born or resident alien, reviles Yahweh, and that person shall be cut off from among his people.",
+      "dynamic": "But anyone who sins defiantly, whether native-born or a resident alien, blasphemes Yahweh, and that person must be cut off from their people.",
+      "exegetical_note": "Twenty-first H3068 (יְהוָה) occurrence in Numbers 15. CRITICAL OSHB MORPHOLOGICAL MIS-TAG OVERRIDE: OSHB erroneously tags רָמָה (15:30#5) as H7411 (רָמָה, ‘beguile; deal treacherously’); it is strictly the feminine singular Qal active participle of רוּם (H7311, ‘be high/raised’), forming the vivid idiom בְּיָד רָמָה (‘with a high/raised hand,’ i.e., brazen, willful defiance, contrasting sharply with בִּשְׁגָגָה ‘unintentionally’ in vv. 22–29; Swete LXX ἐν χειρὶ ὑπερηφανίας ‘with a hand of arrogance’). Fronted direct object אֶת־יְהוָה intensifies Piel participle מְגַדֵּף (גָּדַף H1442, ‘revile/blaspheme’; LXX τὸν θεὸν οὗτος παροξύνει): high-handed sin is an open insult against Yahweh himself, admitting no ritual sacrifice and incurring the severe כָּרַת (‘cut off,’ H3772) sanction. Pentateuchal Qere Perpetuum הַהִוא (‘that [person]’); OSHB override: עַם (H5971, ‘people’) prints ‘kinsman.’"
+    },
+    {
+      "verse": 31,
+      "pericope_id": "NUM-15-P3",
+      "is_poetry": false,
+      "analytical": "Because [the] word of YHWH he has despised and his commandment he has broken [nullified], being-cut-off that person [soul] shall be cut-off; its [lit. her] iniquity [guilt] [shall be] upon it [lit. her].”",
+      "literary": "Because he has despised the word of Yahweh and has broken his commandment, that person shall surely be cut off; his guilt shall be upon him.”",
+      "dynamic": "Because they have despised the word of Yahweh and deliberately broken his command, that person must certainly be cut off; their guilt remains on them.”",
+      "exegetical_note": "Twenty-second H3068 (יְהוָה) occurrence in Numbers 15, closing Yahweh’s extended legislative speech (vv. 18–31). High-handed defiance is defined by paired perfects: despising Yahweh’s word (בָּזָה H959) and breaking/nullifying his commandment (הֵפַר, Hiphil of פָּרַר H6565, overriding OSHB ‘split; divide’—the standard covenant-breaking verb of Gen 17:14; Lev 26:15). Emphatic Niphal infinitive absolute + yiqtol הִכָּרֵת תִּכָּרֵת (‘shall surely be cut off’; Swete LXX ἐκτρίψει ἐκτριβήσεται) and closing verdict עֲוֺנָה בָהּ (‘their guilt is upon them,’ with Pentateuchal Qere Perpetuum הַהִוא) place full moral responsibility squarely on the defiant offender."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "NUM-15-P4",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel were in the wilderness, and they found a man gathering sticks [wood] on [the] day of the Sabbath.",
+      "literary": "While the people of Israel were in the wilderness, they found a man gathering wood on the Sabbath day.",
+      "dynamic": "While the Israelites were in the wilderness, they caught a man gathering wood on the Sabbath day.",
+      "exegetical_note": "Fifth WLC paragraph start in Numbers 15, presenting a concrete wilderness case study (vv. 32–36) that immediately exemplifies the high-handed defiance just legislated in vv. 30–31. Rare Poel participle מְקֹשֵׁשׁ (קָשַׁשׁ H7197, ‘gather stubble/sticks/kindling,’ cf. Exod 5:7, 12; 1 Kgs 17:10; Swete LXX συλλέγοντα ξύλα) depicts deliberate Sabbath labor directly violating the covenant sign of Exod 31:13–17 and 35:2–3. OSHB OVERRIDE: בַּמִּדְבָּר (מִדְבָּר H4057a, ‘wilderness’) prints homograph ‘mouth.’"
+    },
+    {
+      "verse": 33,
+      "pericope_id": "NUM-15-P4",
+      "is_poetry": false,
+      "analytical": "And those who found him gathering sticks [wood] brought him near to Moses and to Aaron and to the whole congregation.",
+      "literary": "And those who found him gathering wood brought him to Moses and Aaron and to the whole congregation.",
+      "dynamic": "Those who caught him gathering wood brought him before Moses, Aaron, and the entire community.",
+      "exegetical_note": "Hiphil וַיַּקְרִיבוּ (קָרַב H7126, judicial ‘brought him before’ Moses, Aaron, and locked הָעֵדָה ‘the congregation’) parallels the detention of the blasphemer in Lev 24:11. Swete LXX expands the verse twice, adding τῇ ἡμέρᾳ τῶν σαββάτων (‘on the Sabbath day’) after ξύλα and υἱῶν Ἰσραήλ (‘of the sons of Israel’) after συναγωγήν."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "NUM-15-P4",
+      "is_poetry": false,
+      "analytical": "And they placed him in the custody [guard], because it had not been made-clear [specified] what should be done to him.",
+      "literary": "They put him in custody, because it had not been made clear what should be done to him.",
+      "dynamic": "They kept him under guard, because it had not yet been made clear what should be done with him.",
+      "exegetical_note": "Directly mirrors Lev 24:12 (בַּמִּשְׁמָר H4929, ‘in custody / under guard’; Swete LXX εἰς φυλακήν). Pual פֹרַשׁ (פָּרַשׁ H6567, ‘made clear / declared distinctly’; LXX συνέκριναν): although Exod 31:14–15 and 35:2 already decreed death for profaning the Sabbath, the exact mode of execution (and whether gathering firewood constituted capital work) had not yet been specified, prompting Moses to seek a direct oracle from Yahweh."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "NUM-15-P4",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Dying the man shall be put-to-death; stoning him with stones [shall] the whole congregation outside the camp.”",
+      "literary": "And Yahweh said to Moses, “The man shall surely be put to death; the whole congregation shall stone him outside the camp.”",
+      "dynamic": "Then Yahweh said to Moses, “The man must certainly be put to death. The entire community must stone him outside the camp.”",
+      "exegetical_note": "Sixth WLC paragraph start in Numbers 15 and twenty-third H3068 (יְהוָה) occurrence. Stacks two infinitives absolute for juridical solemnity: emphatic מוֹת יוּמַת (Qal inf. abs. + Hophal yiqtol of מוּת H4191, ‘shall surely be put to death’; Swete LXX Θανάτῳ θανατούσθω) followed by imperatival רָגוֹם (רָגַם H7275, ‘stone!’) governing כָּל־הָעֵדָה (‘the whole congregation’). Executing the offender מִחוּץ לַמַּחֲנֶה (‘outside the camp,’ locked מַחֲנֶה H4264; omitted here in Swete LXX v. 35 though preserved twice in LXX v. 36) protects the camp’s ritual purity (cf. Lev 24:14, 23)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "NUM-15-P4",
+      "is_poetry": false,
+      "analytical": "And the whole congregation brought him out to outside the camp, and they stoned him with stones, and he died, just-as YHWH had commanded Moses.",
+      "literary": "So the whole congregation brought him outside the camp and stoned him to death, just as Yahweh had commanded Moses.",
+      "dynamic": "So the entire community took him outside the camp and stoned him to death, just as Yahweh had commanded Moses.",
+      "exegetical_note": "Twenty-fourth H3068 (יְהוָה) occurrence in Numbers 15. Obedience refrain כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה (‘just as Yahweh had commanded Moses,’ echoing Lev 24:23) shows the congregation upholding covenant holiness in unison. Swete LXX repeats πᾶσα ἡ συναγωγή and ἔξω τῆς παρεμβολῆς in the stoning clause while omitting וַיָּמֹת (‘and he died’)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "NUM-15-P5",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, saying:",
+      "literary": "Then Yahweh said to Moses:",
+      "dynamic": "Then Yahweh said to Moses:",
+      "exegetical_note": "Seventh and final WLC paragraph start in Numbers 15 and twenty-fifth H3068 (יְהוָה) occurrence, launching the celebrated tzitzit (tassels) command (vv. 37–41)—recited daily in Jewish liturgy as the third paragraph of the Shema (following Deut 6:4–9 and 11:13–21). Notably uses וַיֹּאמֶר (‘said’; Swete LXX εἶπεν) rather than the usual וַיְדַבֵּר (‘spoke,’ vv. 1, 17)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "NUM-15-P5",
+      "is_poetry": false,
+      "analytical": "“Speak to [the] sons of Israel, and you shall say to them that they shall make for themselves a tassel [fringe] on [the] corners [wings] of their garments throughout their generations, and they shall put on [the] tassel [fringe] of the corner a cord of blue [violet].",
+      "literary": "“Speak to the people of Israel and tell them to make tassels on the corners of their garments throughout their generations, and to put a cord of blue on the tassel of each corner.",
+      "dynamic": "“Speak to the Israelites and tell them to make tassels on the corners of their garments for generations to come, and to attach a blue cord to each corner tassel.",
+      "exegetical_note": "Rare noun צִיצִת (H6734, ‘tassel / fringe,’ occurring only 4× OT: Num 15:38 [2×], 39, and Ezek 8:3 of a lock of hair; compare גְּדִלִים ‘twisted tassels’ in Deut 22:12). Fastened to the four כַּנְפֵי בִגְדֵיהֶם (‘corners/wings of their garments,’ כָּנָף H3671), each tassel incorporates a פְּתִיל תְּכֵלֶת (‘cord of blue/violet,’ H6616 + H8504)—the precious Mediterranean murex-snail techelet dye used in the Tabernacle curtains and high priest’s ephod and robe (Exod 26:1; 28:31), extending a daily visual emblem of priestly holiness to every lay Israelite! Swete LXX renders צִיצִת as κράσπεδα (‘tassels/fringes,’ with κλῶσμα ὑακίνθινον ‘violet thread’), the exact Greek word echoed in the Gospels when the hemorrhaging woman touches the κράσπεδον of Jesus’s garment (Matt 9:20; 14:36; Luke 8:44) and in Jesus’s rebuke of ostentatiously lengthened κράσπεδα (Matt 23:5). TWO OSHB OVERRIDES: עַל (H5921, 2×) prints ‘forasmuch as.’"
+    },
+    {
+      "verse": 39,
+      "pericope_id": "NUM-15-P5",
+      "is_poetry": false,
+      "analytical": "And it shall be to you for a tassel [fringe], so that you may look-upon it and remember all [the] commandments of YHWH and do them, and not spy-out [explore] after your own heart and after your own eyes, after which you [are] prostituting-yourselves [acting-unfaithfully];",
+      "literary": "It shall be a tassel for you to look upon and remember all the commandments of Yahweh and do them, rather than wandering after your own heart and eyes, after which you are inclined to act unfaithfully,",
+      "dynamic": "You will have these tassels to look at, so that you will remember all the commands of Yahweh and obey them, instead of chasing after the desires of your own heart and eyes that lead you into unfaithfulness.",
+      "exegetical_note": "Twenty-sixth H3068 (יְהוָה) occurrence in Numbers 15. POWERFUL THEMATIC BOOKEND: Qal yiqtol וְלֹא־תָתֻרוּ reuses the exact scouting verb תּוּר (H8446, ‘spy out / explore,’ used 12× across chapters 13–14!) alongside Qal participle זֹנִים (זָנָה H2181, ‘prostituting yourselves / acting unfaithfully,’ echoing זְנוּתֵיכֶם in 14:33; Swete LXX διαστραφήσεσθε ... ἐκπορνεύετε). Looking at the royal blue tassel trains the eyes to remember and obey Yahweh’s commandments, directly countering the unbelieving sight that doomed the spy generation in chapters 13–14. Note masculine object pronoun אֹתוֹ (‘it,’ referring to the blue cord פְּתִיל תְּכֵלֶת of v. 38 or the tassel unit). OSHB OVERRIDE: עֵינֵיכֶם (עַיִן H5869, ‘your eyes’) prints ‘spring; partridge-spring.’"
+    },
+    {
+      "verse": 40,
+      "pericope_id": "NUM-15-P5",
+      "is_poetry": false,
+      "analytical": "so that you may remember and do all my commandments, and be holy to your God.",
+      "literary": "so that you shall remember and do all my commandments, and be holy to your God.",
+      "dynamic": "Then you will remember to obey all my commands, and you will be holy to your God.",
+      "exegetical_note": "First of 4× H430 (אֱלֹהִים) occurrences in Numbers 15, shifting into intimate first-person divine address (כָּל־מִצְוֺתָי ‘all my commandments’). Declaring Israel’s vocation וִהְיִיתֶם קְדֹשִׁים לֵאלֹהֵיכֶם (‘and you shall be holy to your God,’ echoing Exod 19:6 and Lev 11:44–45) sets up the dramatic ironic pivot into chapter 16, where Korah immediately seizes upon the word קְדֹשִׁים (‘holy,’ 16:3) to justify rebellion against Moses and Aaron."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "NUM-15-P5",
+      "is_poetry": false,
+      "analytical": "I [am] YHWH your God, who brought you out from [the] land of Egypt to be to you for God; I [am] YHWH your God.”",
+      "literary": "I am Yahweh your God, who brought you out of the land of Egypt to be your God: I am Yahweh your God.”",
+      "dynamic": "I am Yahweh your God, who brought you out of the land of Egypt to be your God. I am Yahweh your God.”",
+      "exegetical_note": "Contains 2× H3068 (יְהוָה, twenty-seventh and twenty-eighth occurrences in ch. 15) and 3× H430 (אֱלֹהִים, second through fourth occurrences in ch. 15). Double Holiness-Code self-identification frame אֲנִי יְהוָה אֱלֹהֵיכֶם (‘I am Yahweh your God,’ echoing Lev 11:45; 19:36; 22:33; 25:38; 26:13; Swete LXX ἐγὼ Κύριος ὁ θεὸς ὑμῶν) anchors Israel’s lifelong obedience in the liberating grace of the Exodus, closing both Numbers 15 and the daily Jewish Shema liturgy. VERIFIED QUMRAN WITNESS: 4QNumᵇ (4Q27, DJD XII, early Herodian, pre-Samaritan) becomes extant right here at 15:41—its sole surviving verse in Numbers 15 (continuing into 16:1–11)—whereas 15:1–40 are completely lacunose across all biblical Qumran scrolls."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "book_code": "1SA",
+  "book_name": "1 Samuel",
+  "chapter": 19,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1SA-19-P1",
+      "title": "Jonathan Intercedes and Saul Hurls His Spear Again",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "1SA-19-P2",
+      "title": "Michal Helps David Escape Through the Window",
+      "start_verse": 11,
+      "end_verse": 17
+    },
+    {
+      "id": "1SA-19-P3",
+      "title": "David Flees to Samuel and Saul Prophesies at Naioth",
+      "start_verse": 18,
+      "end_verse": 24
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1SA-19-P1",
+      "is_poetry": false,
+      "analytical": "And Saul spoke to Jonathan his son and to all his servants to put-to-death David; but Jonathan, son of Saul, delighted in David exceedingly.",
+      "literary": "Now Saul spoke to his son Jonathan and to all his servants about putting David to death; but Jonathan, Saul’s son, took great delight in David.",
+      "dynamic": "Saul openly told his son Jonathan and all his officials to kill David. Jonathan, however, was deeply devoted to David.",
+      "exegetical_note": "WLC paragraph start marking the decisive shift from Saul’s covert plots in ch. 18 to an open royal kill order. CHAPTER 19 AUDIT & VERIFIED QUMRAN BOUNDS: 24 strictly prose verses (0 poetic verses, 0 line breaks—including prose proverb 19:24), 395 WLC tokens, strictly 3× H3068 (יְהוָה: vv. 5, 6, 9; YHWH in OAV, Yahweh in OLV/ODV), 2× H430 (אֱלֹהִים: vv. 20, 23), 4 Masoretic Ketiv/Qere verses / 5 pairs (vv. 18, 19, 22, and double K/Q at v. 23), 6 WLC paragraph starts (vv. 1, 4, 8, 11, 14, 15), and 24/24 Swete LXX (Codex Vaticanus [B]) aligned. STRICT DSS BOUNDS: Only 4QSamᵇ (4Q52, DJD XVII, c. 250 BCE) survives in ch. 19, strictly at vv. 10–13 and vv. 15–17; 4QSamᵃ (4Q51) is completely absent from ch. 19! Notice both spellings of Jonathan’s name within this single verse: short יוֹנָתָן then full וִיהוֹנָתָן (יְהוֹנָתָן, ‘Yahweh has given’; both tagged H3129 here in OSHB rather than distinguishing H3083, overriding automated gloss ‘hath given’). Verb חָפֵץ (‘delighted in,’ H2654) echoes Saul’s deceptive claim in 18:22 while exposing Jonathan’s genuine loyalty. Swete LXX (B) moves the closing clause about Jonathan’s delight to the beginning of v. 2."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1SA-19-P1",
+      "is_poetry": false,
+      "analytical": "So Jonathan reported to David, saying, “Saul my father [is] seeking to put-you-to-death; and now, watch-yourself [be-on-your-guard], please, in the morning, and stay in the secret-place and hide-yourself.",
+      "literary": "So Jonathan warned David, saying, “My father Saul is seeking to kill you; therefore be on your guard in the morning, stay in a secret place, and keep yourself hidden.",
+      "dynamic": "So Jonathan warned David, “My father Saul is looking for a way to kill you. Be on your guard tomorrow morning; go into hiding and stay out of sight.",
+      "exegetical_note": "Jonathan acts immediately on his covenant pledge (18:3). Niphal imperative הִשָּׁמֶר־נָא (‘be on your guard, please,’ שָׁמַר H8104) pairs with weqatal verbs וְיָשַׁבְתָּ בַסֵּתֶר וְנַחְבֵּאתָ (‘stay in the secret place and hide yourself,’ חָבָא H2244; Swete LXX reverses the pair to κρύβηθι καὶ κάθισον κρυβῇ and specifies αὔριον πρωί ‘tomorrow morning’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1SA-19-P1",
+      "is_poetry": false,
+      "analytical": "And I will go-out and stand beside [at the hand of] my father in the field where you [are] there, and I will speak about you to my father; and I will see what [happens] and report to you.”",
+      "literary": "I myself will go out and stand beside my father in the field where you are, and I will speak to my father concerning you; whatever I learn, I will report to you.”",
+      "dynamic": "I will go out and stand beside my father in the field where you are hiding, and I will talk with him about you. Whatever I find out, I will come back and tell you.”",
+      "exegetical_note": "CRITICAL OSHB MORPHOLOGICAL OVERRIDE: Closing prepositional suffix לָךְ (‘to you,’ addressed by Jonathan to male David) is a pausal 2ms form mis-tagged HR/Sp2fs (feminine singular) in OSHB; primary tiers render masculine singular ‘you’ accurately (same pausal mis-tag recurs in 19:4). Idiomatic לְיַד־אָבִי (literally ‘at the hand of my father’ = ‘right beside my father’) and terse וְרָאִיתִי מָה (‘and I will see what [is there / develops]’; Swete LXX ὅ τι ἐὰν ᾖ ‘whatever may be’) show Jonathan positioning himself carefully so he can read Saul’s disposition firsthand. Overrides legacy gloss ‘thou’ on אַתָּה (H859)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1SA-19-P1",
+      "is_poetry": false,
+      "analytical": "And Jonathan spoke good concerning David to Saul his father, and said to him, “Let not the king sin against his servant, against David, because he has not sinned against you, and because his deeds [have been] very good for you.",
+      "literary": "So Jonathan spoke well of David to his father Saul and said to him, “Let not the king sin against his servant David, for he has not sinned against you, and his deeds have been exceedingly beneficial to you.",
+      "dynamic": "Jonathan spoke up warmly for David to his father Saul. “Your Majesty must not sin against your servant David,” he pleaded. “He has never wronged you; on the contrary, everything he has done has been of tremendous benefit to you.",
+      "exegetical_note": "WLC paragraph start opening Jonathan’s courageous courtroom-style intercession. CRITICAL OSHB MORPHOLOGICAL OVERRIDE: Preposition לָךְ (‘against you,’ addressed by Jonathan to King Saul) is a pausal 2ms form mis-tagged HR/Sp2fs (feminine singular) in OSHB—strikingly proven by non-pausal masculine לְךָ (‘for you’) standing just three tokens later in the very same clause! Jonathan speaks ‘good’ (טוֹב H2896) concerning David and grounds his plea in covenant justice: ‘let not the king sin’ (אַל־יֶחֱטָא, חָטָא H2398). Notice grammatical construction מַעֲשָׂיו טוֹב־לְךָ מְאֹד (plural subject ‘his deeds’ paired with collective singular predicate ‘good’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1SA-19-P1",
+      "is_poetry": false,
+      "analytical": "For he placed his soul [life] in his palm and struck-down the Philistine, and YHWH wrought [made] a great deliverance for all Israel; you saw [it] and rejoiced! Why then will you sin against innocent blood to put-to-death David without-cause?”",
+      "literary": "He put his own life at stake and struck down the Philistine, and Yahweh brought about a mighty deliverance for all Israel. You witnessed it yourself and rejoiced! Why then would you sin against innocent blood by putting David to death without cause?”",
+      "dynamic": "He risked his own life to strike down the Philistine, and Yahweh won a great victory for all Israel through him. You witnessed it yourself and celebrated! Why then would you bring the guilt of innocent blood on yourself by killing David for no reason?”",
+      "exegetical_note": "Contains H3068 #1 of 3 in ch. 19 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Vivid Hebrew courage idiom שִׂים נַפְשׁוֹ בְּכַפּוֹ (‘put one’s life in one’s palm,’ cf. Judg 12:3; 1 Sam 28:21; Job 13:14) credits David’s valor while attributing the ultimate victory (תְּשׁוּעָה גְדוֹלָה ‘great deliverance/salvation,’ H8668) to Yahweh. Legal warning תֶחֱטָא בְּדָם נָקִי (‘sin against innocent blood,’ cf. Deut 19:10; 27:25) paired with חִנָּם (‘without cause / gratuitously,’ H2600) pierces Saul’s conscience. Note Swete LXX (B) alters ‘for all Israel; you saw and rejoiced’ to ‘and all Israel saw and rejoiced’ (καὶ πᾶς Ἰσραὴλ εἶδον καὶ ἐχάρησαν)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1SA-19-P1",
+      "is_poetry": false,
+      "analytical": "And Saul listened to [the] voice of Jonathan; and Saul swore, “[As] YHWH lives, if he shall be put-to-death [he shall surely not be put to death]!”",
+      "literary": "Saul heeded Jonathan’s voice and swore an oath: “By the living Yahweh, he will certainly not be put to death.”",
+      "dynamic": "Saul listened to Jonathan and took a solemn oath: “As surely as Yahweh lives, David will not be put to death.”",
+      "exegetical_note": "Contains H3068 #2 of 3 in ch. 19 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Solemn self-imprecatory oath formula חַי־יְהוָה אִם־יוּמָת (literally ‘Living is Yahweh, if he be put to death [may God curse me]!’ = emphatic negative ‘he will certainly not be put to death,’ Hophal yiqtol of מוּת H4191). Strictly overrides the automated OSHB gloss trap ‘kinsfolk’ on חַי (H2416, ‘living/alive’). Saul’s oath in Yahweh’s name intensifies the gravity of his sudden relapse just three verses later (v. 10)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1SA-19-P1",
+      "is_poetry": false,
+      "analytical": "So Jonathan called to David, and Jonathan reported to him all these words; and Jonathan brought David to Saul, and he was before his face as yesterday [and] three-days-ago [formerly].",
+      "literary": "Then Jonathan called David and told him all these words; Jonathan brought David back to Saul, and he served in his presence as before.",
+      "dynamic": "Jonathan called David out of hiding and told him everything that had happened. Then Jonathan brought David back to Saul, and David resumed serving in his court just as before.",
+      "exegetical_note": "Triple naming of יְהוֹנָתָן (‘Jonathan’ called, reported, brought) underscores his tireless role as peacemaker. Temporal idiom כְּאֶתְמוֹל שִׁלְשׁוֹם (literally ‘as yesterday [and] the third day ago,’ H865 + H8032; Swete LXX ὡσεὶ ἐχθὲς καὶ τρίτην ἡμέραν) is standard classical Hebrew for ‘as formerly / as in times past’ (cf. Exod 5:7; Josh 3:4)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1SA-19-P1",
+      "is_poetry": false,
+      "analytical": "And the war continued [added] to be; and David went-out and fought against the Philistines, and he struck among them a great blow [slaughter], and they fled from before his face.",
+      "literary": "Once more war broke out, and David marched out and fought against the Philistines; he dealt them a heavy defeat, and they fled before him.",
+      "dynamic": "Soon war broke out again. David marched out to fight the Philistines, inflicted a crushing defeat on them, and sent them fleeing before him.",
+      "exegetical_note": "WLC paragraph start triggering the tragic cycle anew: just as David’s triumph in ch. 17–18 aroused Saul’s murderous envy, another resounding victory over the Philistines precedes Saul’s next violent outburst (vv. 9–10). Strictly overrides automated OSHB gloss ‘use as food; eat’ on Niphal וַיִּלָּחֶם (לָחַם I H3898, ‘fought’). Cognate idiom וַיַּךְ בָּהֶם מַכָּה גְדוֹלָה (‘struck among them a great blow/slaughter,’ נָכָה H5221 + מַכָּה H4347) is intensified by Swete LXX (B) with σφόδρα (‘exceedingly’) and κατίσχυσεν Δαυείδ (‘David prevailed’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1SA-19-P1",
+      "is_poetry": false,
+      "analytical": "And a harmful spirit [from] YHWH came upon Saul, while he [was] sitting in his house with his spear in his hand, and David [was] playing-music with [his] hand.",
+      "literary": "Then a harmful spirit from Yahweh came upon Saul as he sat in his house with his spear in his hand, while David was playing music with his hand.",
+      "dynamic": "Then a harmful spirit from Yahweh came over Saul while he was sitting in his house holding his spear, as David played music for him.",
+      "exegetical_note": "Contains H3068 #3 of 3 in ch. 19 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). THEOLOGICAL & TEXTUAL NOTE: MT reads boldly רוּחַ יְהוָה רָעָה (‘a harmful spirit from Yahweh,’ H7307 + H3068 + H7451—parallel to 16:14 and 18:10, expressing sovereign divine permission over the distressing spirit that torments Saul), whereas Swete LXX (Codex Vaticanus [B]) softens the phrase to πνεῦμα θεοῦ πονηρόν (‘a harmful spirit from God’) and reads καθεύδων (‘sleeping/resting’) in place of MT יוֹשֵׁב (‘sitting’). Strictly overrides automated OSHB gloss ‘between’ on בְּבֵיתוֹ (H1004, ‘in his house’). Note anarthrous בְּיָד (‘by hand’ = ‘with his hand’ on the stringed lyre; Swete LXX ταῖς χερσὶν αὐτοῦ)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1SA-19-P1",
+      "is_poetry": false,
+      "analytical": "And Saul sought to strike [pin] with the spear into David and into the wall, but he slipped-away from before [the] face of Saul, and he drove [struck] the spear into the wall; and David fled and escaped on that night.",
+      "literary": "Saul tried to impale David against the wall with his spear, but David slipped out of Saul’s reach, and Saul drove the spear straight into the wall. David fled into the night and escaped.",
+      "dynamic": "Saul tried to nail David to the wall with his spear, but David darted aside just in time, and Saul drove the spear straight into the wall. David bolted from the room and escaped that very night.",
+      "exegetical_note": "Opens the first extant band of 4QSamᵇ (4Q52, DJD XVII, c. 250 BCE: 19:10–13; recall 4QSamᵃ is absent from ch. 19!). Rare Qal verb וַיִּפְטַר (פָּטַר H6362, ‘slipped free / broke away’) captures David’s split-second evasion as the spear embeds in the wall, shattering Saul’s solemn oath of v. 6 permanently—David will never return to Saul’s court. Grammatical quirk: בַּלַּיְלָה הוּא (‘in that night’) omits the definite article on demonstrative הוּא (compare Gen 19:33; 30:16; 32:23). Swete LXX (B) shifts ‘on that night’ (ἐν τῇ νυκτὶ ἐκείνῃ) from the end of v. 10 to the opening of v. 11."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1SA-19-P2",
+      "is_poetry": false,
+      "analytical": "And Saul sent messengers to [the] house of David to watch him and to put-him-to-death in the morning; but Michal his wife reported to David, saying, “If you [are] not saving [delivering] your soul [life] tonight, tomorrow you [will be] put-to-death!”",
+      "literary": "Then Saul dispatched messengers to David’s house to keep watch over him and kill him in the morning. But his wife Michal warned David, saying, “If you do not escape with your life tonight, tomorrow you will be a dead man!”",
+      "dynamic": "Saul sent armed agents to watch David’s house and kill him at daybreak. But David’s wife Michal warned him, “If you do not run for your life tonight, by tomorrow morning you will be dead!”",
+      "exegetical_note": "WLC paragraph start (traditional historical setting cited in the superscription of Psalm 59!). Extant in 4QSamᵇ (4Q52, DJD XVII: 19:10–13). Noun מַלְאָכִים (‘messengers,’ H4397) here denotes armed royal agents/assassins stationed around David’s home (בֵּית דָּוִד, strictly overriding automated OSHB gloss ‘between’ on בֵּית H1004!). Michal’s urgent warning pairs Piel participle מְמַלֵּט (‘rescuing/saving,’ מָלַט H4422) with stark Hophal passive participle מוּמָת (‘put to death / as good as dead,’ מוּת H4191). Overrides legacy gloss ‘thou’ on אַתָּה (H859)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1SA-19-P2",
+      "is_poetry": false,
+      "analytical": "So Michal let-down David through the window; and he went and fled and escaped.",
+      "literary": "So Michal let David down through the window, and he slipped away, fled, and escaped.",
+      "dynamic": "So Michal lowered David down through a window, and he slipped away, fled, and escaped to safety.",
+      "exegetical_note": "Extant in 4QSamᵇ (4Q52, DJD XVII: 19:10–13). Hiphil וַתֹּרֶד … בְּעַד הַחַלּוֹן (‘lowered him through the window’) deliberately echoes Rahab lowering Israel’s spies through a window at Jericho (Josh 2:15)—turning Saul’s own daughter into David’s deliverer! Rapid staccato triad of wayyiqtol verbs וַיֵּלֶךְ וַיִּבְרַח וַיִּמָּלֵט (‘went, fled, and escaped’) mirrors his breathless getaway."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1SA-19-P2",
+      "is_poetry": false,
+      "analytical": "And Michal took the household-idol [teraphim] and placed [it] upon the bed, and the goat-hair quilt [netting] she placed at its head, and she covered [it] with the garment.",
+      "literary": "Then Michal took the household idol and laid it in the bed, put a pillow of goat’s hair at its head, and covered it with a cloth.",
+      "dynamic": "Michal then took a household idol and laid it in the bed, placed a cushion of goat’s hair at its head, and covered it over with a blanket.",
+      "exegetical_note": "Closes the first extant band of 4QSamᵇ (4Q52, DJD XVII: 19:10–13). LOCKED LEXEME & TEXTUAL CURIOSITY: Noun הַתְּרָפִים (locked תְּרָפִים H8655, ‘household idol / teraphim’; cf. Gen 31:19; Judg 17:5; 1 Sam 15:23) is grammatically plural in form yet here denotes a single life-sized anthropomorphic figurine—proven by the singular masculine suffix on מְרַאֲשֹׁתָיו (‘at its head,’ H4763) and its convincing silhouette under a cover (בַּבָּגֶד ‘with the garment/cloth,’ H899). Rare phrase כְּבִיר הָעִזִּים (occurring only here and in v. 16; H3523 + H5795, ‘woven/netted quilt or cushion of goat’s hair,’ mimicking a sleeper’s dark hair) was misread in Swete LXX (Codex Vaticanus [B]) as כָּבֵד (‘liver’), yielding the memorable Greek rendering ἧπαρ τῶν αἰγῶν (‘a liver of goats’) alongside τὰ κενοτάφια (‘cenotaphs/effigies’) for teraphim!"
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1SA-19-P2",
+      "is_poetry": false,
+      "analytical": "And Saul sent messengers to take David, and she said, “He [is] sick.”",
+      "literary": "When Saul sent messengers to seize David, she said, “He is ill.”",
+      "dynamic": "When Saul’s agents arrived to arrest David, Michal told them, “He is sick.”",
+      "exegetical_note": "WLC paragraph start (note 4QSamᵇ has a lacuna at v. 14, resuming at vv. 15–17). Terse 9-token verse culminating in Michal’s two-word stall חֹלֶה הוּא (‘he is sick,’ Qal participle of חָלָה H2470), buying precious head-start hours for David’s flight to Ramah. Swete LXX (B) reads plural verb λέγουσιν (‘they say that he is ill’) in place of MT 3fs וַתֹּאמֶר (‘she said’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1SA-19-P2",
+      "is_poetry": false,
+      "analytical": "Then Saul sent the messengers to see David, saying, “Bring him up in the bed to me, to put-him-to-death!”",
+      "literary": "Then Saul sent the messengers back to see David, ordering, “Bring him up to me in his bed, that I may put him to death!”",
+      "dynamic": "So Saul sent the men right back to see David with their own eyes, commanding, “Carry him up to me on his bed so I can kill him!”",
+      "exegetical_note": "WLC paragraph start reopening the second extant band of 4QSamᵇ (4Q52, DJD XVII: 19:15–17). Saul’s cold-blooded command—Hiphil imperative הַעֲלוּ אֹתוֹ בַמִּטָּה אֵלַי לַהֲמִתוֹ (‘carry him up to me on the bed to execute him!’)—strips away every last pretense of royal restraint."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1SA-19-P2",
+      "is_poetry": false,
+      "analytical": "And the messengers came-in, and behold, the household-idol [teraphim] [was] upon the bed, and the goat-hair quilt [was] at its head.",
+      "literary": "When the messengers entered, there in the bed was the household idol, with the pillow of goat’s hair at its head.",
+      "dynamic": "When the agents went inside, there in the bed lay nothing but the household idol, with the goat-hair cushion propped at its head!",
+      "exegetical_note": "Extant in 4QSamᵇ (4Q52, DJD XVII: 19:15–17). Presentative particle וְהִנֵּה (‘and behold!’) captures the agents’ stunned discovery, repeating verbatim from v. 13 the noun הַתְּרָפִים (locked תְּרָפִים H8655, ‘household idol’) and כְבִיר הָעִזִּים מְרַאֲשֹׁתָיו (‘goat-hair quilt at its head’; Swete LXX again τὰ κενοτάφια … ἧπαρ τῶν αἰγῶν)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1SA-19-P2",
+      "is_poetry": false,
+      "analytical": "And Saul said to Michal, “Why thus have you deceived me and sent-away my enemy so-that he escaped?” And Michal said to Saul, “He himself said to me, ‘Send me away! Why should I put-you-to-death?’”",
+      "literary": "Saul demanded of Michal, “Why have you tricked me like this and sent my enemy off to escape?” Michal answered Saul, “He said to me, ‘Let me go! Why should I kill you?’”",
+      "dynamic": "Saul confronted Michal, “Why did you trick me like this and let my enemy escape?” Michal answered Saul, “He threatened me and said, ‘Let me go, or why should I have to kill you?’”",
+      "exegetical_note": "Closes the second and final extant band of 4QSamᵇ (4Q52, DJD XVII: 19:15–17); no Qumran manuscripts survive for 19:18–24. GENUINE 2fs MORPHOLOGY: Unlike the pausal 2ms Sp2fs mis-tags in 17:37 and 19:3–4, closing verb אֲמִיתֵךְ (‘should I put you [f.sg.] to death,’ Hiphil yiqtol of מוּת H4191 + Sp2fs) is genuinely feminine singular—David quoted by Michal as addressing her (parallel to 2fs verbs רִמִּיתִנִי ‘you deceived me,’ וַתְּשַׁלְּחִי ‘you let go,’ and imperative שַׁלְּחִנִי ‘let me go’). Michal protects herself from Saul’s wrath through a quick-witted fabrication (which Swete LXX [B] paraphrases as a conditional threat: εἰ δὲ μή, θανατώσω σε ‘otherwise I will kill you’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1SA-19-P3",
+      "is_poetry": false,
+      "analytical": "Now David fled and escaped, and he came to Samuel at Ramah and reported to him all that Saul had done to him; and he and Samuel went and stayed in Naioth.",
+      "literary": "Now David fled and escaped; he came to Samuel at Ramah and told him everything that Saul had done to him. Then he and Samuel went and stayed at Naioth.",
+      "dynamic": "Meanwhile, David escaped and made his way to Samuel at Ramah, where he told him everything Saul had done to him. Then David and Samuel went to stay at Naioth.",
+      "exegetical_note": "MASORETIC KETIV/QERE (19:18): Ketiv writes בנוית while Qere reads בְּנָיוֹת (‘in Naioth,’ H5121, vocalizing plural of נָוֶה ‘dwellings/quarters’—the prophetic settlement near Ramah; recurring K/Q at vv. 19, 22, 23 [2×], and 20:1); primary tiers strictly follow Qere. Swete LXX (B) transliterates ἐν Ἀυὰθ ἐν Ῥαμά (‘in Auath in Ramah,’ adding ‘in Ramah’ from v. 19). David seeks sanctuary with the very prophet who had anointed him (16:13) at Samuel’s hometown of Ramah (הָרָמָתָה with directional הָ, overriding automated gloss ‘the Height’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1SA-19-P3",
+      "is_poetry": false,
+      "analytical": "And it was reported to Saul, saying, “Behold, David [is] in Naioth at Ramah.”",
+      "literary": "Word was brought to Saul: “David is at Naioth in Ramah.”",
+      "dynamic": "Soon someone informed Saul, “David is staying at Naioth in Ramah.”",
+      "exegetical_note": "MASORETIC KETIV/QERE (19:19): Ketiv writes בנוית while Qere reads בְּנָיוֹת (‘in Naioth,’ H5121; Swete LXX ἐν Ἀυάθ); primary tiers follow Qere. Passive Hophal וַיֻּגַּד (‘it was reported,’ נָגַד H5046) shows Saul’s informer network tracking David immediately into Samuel’s prophetic enclave at Ramah (בָּרָמָה)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1SA-19-P3",
+      "is_poetry": false,
+      "analytical": "So Saul sent messengers to take David; and when they [lit. he] saw [the] company of the prophets prophesying, with Samuel standing stationed over them, then [the] Spirit of God came upon [the] messengers of Saul, and they also prophesied.",
+      "literary": "So Saul sent messengers to capture David. When they saw the company of prophets prophesying, with Samuel standing over them as their leader, the Spirit of God came upon Saul’s messengers, and they also prophesied.",
+      "dynamic": "So Saul sent agents to arrest David. But when they saw a group of prophets prophesying with Samuel standing there as their leader, the Spirit of God came upon Saul’s agents, and they began prophesying as well.",
+      "exegetical_note": "Contains H430 #1 of 2 in ch. 19 (רוּחַ אֱלֹהִים ‘Spirit of God,’ contrasting directly with the ‘harmful spirit’ of v. 9!). Rare hapax legomenon לַהֲקַת הַנְּבִיאִים (לַהֲקָה H3862, ‘band/company of prophets’—widely viewed as metathesis of קְהִלָּה ‘assembly,’ reflected in Swete LXX τὴν ἐκκλησίαν τῶν προφητῶν!). Locked נָבָא (H5012, ‘prophesy’) appears twice in alternating stems: Niphal participle נִבְּאִים for the prophetic community and Hithpael וַיִּתְנַבְּאוּ for Saul’s overpowered agents. Notice MT singular verb וַיַּרְא (‘and he/each saw’—impersonal collective, rendered plural εἶδαν in Swete LXX) and double participle עֹמֵד נִצָּב עֲלֵיהֶם (‘standing stationed over them’ as prophetic head). Overrides automated gloss ‘forasmuch as’ on both עֲלֵיהֶם and עַל (H5921)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1SA-19-P3",
+      "is_poetry": false,
+      "analytical": "And they reported [it] to Saul, and he sent other messengers, and they also prophesied; and Saul added and sent messengers a third-time, and they also prophesied.",
+      "literary": "When this was reported to Saul, he sent other messengers, and they also prophesied. Saul sent messengers yet a third time, and they prophesied as well.",
+      "dynamic": "When Saul heard what had happened, he sent another detachment of men, and they too began prophesying. He sent a third group of men, and they prophesied as well.",
+      "exegetical_note": "Comic and deeply theological threefold escalation (anticipating Ahaziah’s three detachments sent against Elijah in 2 Kgs 1:9–14!): each wave of royal arrest squads is effortlessly neutralized by Yahweh’s Spirit into ecstatic prophesying (Hithpael וַיִּתְנַבְּאוּ, locked נָבָא H5012, 2× here), exposing the futility of Saul’s war against Yahweh’s anointed."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1SA-19-P3",
+      "is_poetry": false,
+      "analytical": "Then he himself also went to Ramah, and came as-far-as [the] great cistern which [is] in Secu; and he asked and said, “Where [are] Samuel and David?” And one said, “Behold, in Naioth at Ramah.”",
+      "literary": "Finally Saul himself went to Ramah and reached the great cistern at Secu. He inquired, “Where are Samuel and David?” And someone answered, “They are at Naioth in Ramah.”",
+      "dynamic": "At last Saul marched to Ramah himself. When he reached the great cistern at Secu, he asked, “Where are Samuel and David?” “They are at Naioth in Ramah,” someone told him.",
+      "exegetical_note": "MASORETIC KETIV/QERE (19:22): Ketiv writes בנוית while Qere reads בְּנָיוֹת (‘in Naioth,’ H5121; Swete LXX ἐν Ἀυάθ); primary tiers follow Qere. Hapax toponym בַּשֶּׂכוּ (שֶׂכוּ H7906, ‘Secu,’ linked to ‘lookout/watchpoint’) beside בּוֹר הַגָּדוֹל (‘the great cistern,’ H953, construct before definite adjective) appears in Swete LXX (Codex Vaticanus [B]) as τοῦ φρέατος τοῦ ἅλω τοῦ ἐν τῷ Σεφεί (‘the well of the threshing floor in Sephei’), where Swete also adds an opening anger clause absent from MT: καὶ ἐθυμώθη ὀργῇ Σαούλ (‘and Saul became furious with wrath’). Impersonal singular וַיֹּאמֶר (‘and one/someone said’) reports the bystander’s reply."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1SA-19-P3",
+      "is_poetry": false,
+      "analytical": "And he went there, to Naioth at Ramah; and [the] Spirit of God came upon him also, and he went-along walking and prophesying until he came to Naioth at Ramah.",
+      "literary": "So he went on from there to Naioth in Ramah; and the Spirit of God came upon him as well, so that he walked along prophesying all the way until he reached Naioth in Ramah.",
+      "dynamic": "So Saul headed toward Naioth in Ramah, but the Spirit of God came upon him too, and he walked along prophesying the entire way until he arrived at Naioth in Ramah.",
+      "exegetical_note": "DOUBLE MASORETIC KETIV/QERE (19:23 — 2 pairs!): Pair 1 writes Ketiv נוית vs. Qere נָיוֹת (‘Naioth,’ H5121); Pair 2 writes Ketiv בנוית vs. Qere בְּנָיוֹת (‘in Naioth,’ H5121; Swete LXX renders both ἐν Ἀυάθ); primary tiers strictly follow Qere in both occurrences. Contains H430 #2 of 2 in ch. 19 (רוּחַ אֱלֹהִים ‘Spirit of God’). Emphatic גַּם־הוּא (‘even he himself’) highlights Saul’s sudden capture by the Spirit before he even reaches Samuel’s compound, conveyed vividly by Qal infinitive absolute הָלוֹךְ (‘going continually … prophesying,’ locked נָבָא H5012). Note Swete LXX renders adverb שָׁם (‘there’) as ἐκεῖθεν (‘from there,’ reflecting מִשָּׁם). Overrides automated gloss ‘forasmuch as’ on עָלָיו (H5921)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1SA-19-P3",
+      "is_poetry": false,
+      "analytical": "And he himself also stripped-off his garments, and he also prophesied before Samuel, and fell naked [stripped] all that day and all that night; therefore they say, “[Is] Saul also among the prophets?”",
+      "literary": "He too stripped off his robes and prophesied before Samuel, collapsing naked throughout that entire day and night. Therefore people say, “Is Saul among the prophets as well?”",
+      "dynamic": "He even stripped off his royal robes and prophesied before Samuel, lying collapsed and unclothed through that whole day and night. That is why people say, “Is Saul among the prophets too?”",
+      "exegetical_note": "STRICTLY PROSE VERSE (0 line breaks; inline proverb citation mirroring 10:11–12). Devastating structural irony closing Saul’s final face-to-face encounter with Samuel in life: whereas the Spirit rushing upon Saul in 10:10–12 confirmed his kingship, here the Spirit disarms and humiliates him—causing him to strip off (וַיִּפְשַׁט, פָּשַׁט H6584—the exact verb used of Jonathan voluntarily divesting his royal robe for David in 18:4!) his royal robes (בְּגָדָיו) and collapse עָרֹם (‘naked / stripped to his undergarment,’ H6174) for twenty-four hours while David escapes safely to Jonathan in 20:1! Locked נָבָא (H5012, ‘prophesied’) closes the Naioth sequence (vv. 20–24). Swete LXX (B) reads ἐνώπιον αὐτῶν (‘before them’) instead of MT לִפְנֵי שְׁמוּאֵל (‘before Samuel’). Strictly overrides automated OSHB gloss trap ‘forasmuch as’ on both עַל and כֵּן in עַל־כֵּן (‘therefore’)."
+    }
+  ]
+}

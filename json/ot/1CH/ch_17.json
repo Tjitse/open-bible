@@ -1,0 +1,266 @@
+{
+  "book_code": "1CH",
+  "book_name": "1 Chronicles",
+  "chapter": 17,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1CH-17-P1",
+      "title": "Nathan’s Dynastic Oracle to David",
+      "start_verse": 1,
+      "end_verse": 15
+    },
+    {
+      "id": "1CH-17-P2",
+      "title": "David’s Prayer of Thanksgiving",
+      "start_verse": 16,
+      "end_verse": 27
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1CH-17-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass when David dwelt in his house, that David said to Nathan the prophet, “Behold, I [am] dwelling in a house of the cedars, while [the] ark of [the] covenant of YHWH [is] beneath curtains.”",
+      "literary": "When David had settled in his house, he said to Nathan the prophet, “Look, I dwell in a house of cedar, while the ark of the covenant of Yahweh rests beneath tent curtains.”",
+      "dynamic": "After David had settled into his house, he said to Nathan the prophet, “Look, I am living in a house made of cedar, while the ark of the covenant of Yahweh sits beneath tent curtains.”",
+      "exegetical_note": "WLC paragraph start (first of 4 in ch. 17: vv. 1, 3, 8, 16). Chapter 17 overview: 27 strictly prose verses (408 WLC tokens; David’s elevated liturgical prayer in vv. 16–27 follows the Historical Books prose convention alongside 2 Sam 7:18–29 and 1 Kgs 8:22–53), 14 occurrences of the Tetragrammaton (H3068: vv. 1, 4, 7, 10, 16 [2×], 17, 19, 20, 22, 23, 24, 26, 27), 12 occurrences of אֱלֹהִים (H430), 0 occurrences of H3069 or אֲדֹנָי (H136), 0 Masoretic Ketiv/Qere pairs, and 27 of 27 verses aligned in Swete’s Septuagint (1 Paralipomena, Codex Vaticanus). Contains Tetragrammaton #1 of 14 in ch. 17 (יְהוָה, H3068). Launches the governing wordplay on בַּיִת (H1004, ‘house / palace / temple / dynasty’) across the chapter (vv. 1, 4, 5, 6, 10, 12, 14, 16, 17, 23, 24, 25, 27). Unlike the parallel in 2 Sam 7:1–2, Chronicles omits the notice that Yahweh had given David rest from all his enemies (since David’s foreign campaigns follow in ch. 18–20) and specifies אֲרוֹן בְּרִית־יְהוָה (‘ark of the covenant of Yahweh’; Swete LXX ἡ κιβωτὸς διαθήκης Κυρίου) rather than ‘ark of God.’"
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1CH-17-P1",
+      "is_poetry": false,
+      "analytical": "And Nathan said to David, “All that [is] in your heart, do, for God [is] with you.”",
+      "literary": "And Nathan said to David, “Do all that is in your heart, for God is with you.”",
+      "dynamic": "Nathan answered David, “Do whatever you have in mind, for God is with you.”",
+      "exegetical_note": "The pausal form עִמָּךְ (‘with you,’ preposition עִם H5973 with pausal second-person masculine singular pronominal suffix) addresses David in the masculine singular, matching בִּלְבָבְךָ (‘in your heart’) and the masculine imperative עֲשֵׂה (‘do’). Chronicles uses הָאֱלֹהִים (‘God,’ H430; Swete LXX θεός) where 2 Sam 7:3 reads יְהוָה, and omits the opening imperative ‘Go’ found in 2 Sam 7:3."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1CH-17-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass in that night that [the] word of God came to Nathan, saying,",
+      "literary": "But that very night the word of God came to Nathan, saying,",
+      "dynamic": "Yet that very night the word of God came to Nathan:",
+      "exegetical_note": "WLC paragraph start (#2 of 4 in ch. 17). MT reads דְּבַר־אֱלֹהִים (‘the word of God,’ H430), reflecting the Chronicler’s stylistic preference for Elohim in narrative framing, whereas Swete LXX (λόγος Κυρίου, ‘word of the Lord’) aligns with 2 Sam 7:4 (דְּבַר־יְהוָה)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1CH-17-P1",
+      "is_poetry": false,
+      "analytical": "“Go and say to David my servant, ‘Thus says YHWH: Not you shall build for me the house to dwell-in;",
+      "literary": "“Go and say to my servant David, ‘Thus says Yahweh: You are not the one to build me the house to dwell in.",
+      "dynamic": "“Go and tell my servant David, ‘This is what Yahweh says: You are not the one who will build me a house to live in.",
+      "exegetical_note": "Contains Tetragrammaton #2 of 14 in ch. 17 (יְהוָה, H3068). Whereas 2 Sam 7:5 frames the refusal as a rhetorical question (הַאַתָּה תִּבְנֶה־לִּי בַיִת לְשִׁבְתִּי, ‘Would you build me a house to dwell in?’), Chronicles states it as a direct, emphatic negation fronting the pronoun: לֹא אַתָּה תִּבְנֶה־לִּי הַבַּיִת לָשָׁבֶת (‘Not you shall build for me the house to dwell in’; Swete LXX Οὐ σὺ οἰκοδομήσεις οἶκον τοῦ κατοικῆσαί με ἐν αὐτῷ). The definite article on הַבַּיִת (‘the house’) anticipates the specific Jerusalem Temple built by Solomon."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1CH-17-P1",
+      "is_poetry": false,
+      "analytical": "for I have not dwelt in a house from the day that I brought-up Israel until this day, but I have been from tent to tent and from tabernacle [to tabernacle].",
+      "literary": "For I have not dwelt in a house since the day I brought Israel up until this day; rather, I have moved from tent to tent and from tabernacle to tabernacle.",
+      "dynamic": "For I have not lived in a house from the day I brought Israel up until today; instead, I have moved from tent to tent and from one dwelling place to another.",
+      "exegetical_note": "The elliptical clause וָאֶהְיֶה מֵאֹהֶל אֶל־אֹהֶל וּמִמִּשְׁכָּן (literally ‘and I have been from tent to tent and from tabernacle [to tabernacle]’; BDB אֹהֶל H168, מִשְׁכָּן H4908) adapts 2 Sam 7:6 (‘moving about in a tent and in a tabernacle’) to reflect Israel’s dual pre-Temple cultic history—the Mosaic tabernacle at Gibeon alongside David’s new tent in Jerusalem (cf. 16:1, 39; 21:29). Swete LXX (καὶ ἤμην ἐν σκηνῇ καὶ ἐν καλύμματι, ‘and I was in a tent and in a covering’) smooths the ellipsis toward 2 Sam 7:6."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1CH-17-P1",
+      "is_poetry": false,
+      "analytical": "In all [places] where I have walked-about among all Israel, a word have I spoken with one of [the] judges of Israel whom I commanded to shepherd my people, saying, “Why have you not built for me a house of cedars?”’",
+      "literary": "In all the places where I have walked about among all Israel, did I ever speak a word with any of the judges of Israel whom I commanded to shepherd my people, saying, “Why have you not built me a house of cedar?”’",
+      "dynamic": "Wherever I have traveled among all the people of Israel, did I ever say to any of the judges of Israel whom I commanded to shepherd my people, “Why have you not built me a house of cedar?”’",
+      "exegetical_note": "Interrogative cognate construction הֲדָבָר דִּבַּרְתִּי (‘have I spoken a word?’; דָּבָר H1697 + Piel of דָּבַר H1696) underscores that a permanent cedar temple was never demanded of earlier leaders. MT reads שֹׁפְטֵי יִשְׂרָאֵל (‘judges of Israel,’ Qal active participle of שָׁפַט H8199; matching v. 10), clarifying שִׁבְטֵי יִשְׂרָאֵל (‘tribes of Israel’) in 2 Sam 7:7, whereas Swete LXX here retains πρὸς μίαν φυλὴν τοῦ Ἰσραήλ (‘to one tribe of Israel’). The shepherd metaphor (לִרְעוֹת, רָעָה H7462) characterizes Israelite leadership as covenantal care."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1CH-17-P1",
+      "is_poetry": false,
+      "analytical": "And now, thus you shall say to my servant, to David, ‘Thus says YHWH of Hosts: I took you from the pasture, from behind the flock, to be ruler [prince] over my people Israel;",
+      "literary": "Now therefore, speak to my servant David and say, ‘Thus says Yahweh of Hosts: I took you from the pasture, from following the flock, to be ruler over my people Israel.",
+      "dynamic": "Now then, tell my servant David, ‘This is what Yahweh of Hosts says: I took you from the pasture, from tending the flock, to become ruler over my people Israel.",
+      "exegetical_note": "Contains Tetragrammaton #3 of 14 in ch. 17 in the divine title יְהוָה צְבָאוֹת (H3068 + H6635, ‘YHWH of Hosts’ / ‘Yahweh of Hosts’; Swete LXX consistently renders Κύριος Παντοκράτωρ in 1 Paralipomena). Uses the royal title נָגִיד (H5057, ‘ruler / prince’; Swete ἡγούμενον), marking David as Yahweh’s designated vice-regent called from the sheepfold (נָוֶה H5116, ‘pasture / meadow’; Swete μάνδρας)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1CH-17-P1",
+      "is_poetry": false,
+      "analytical": "and I have been with you in all wherever you have gone, and I have cut-off all your enemies from before you; and I will make for you a name like [the] name of the great-ones who [are] in the earth.",
+      "literary": "And I have been with you wherever you have gone, and I have cut off all your enemies from before you; and I will make for you a name like the name of the great ones who are on the earth.",
+      "dynamic": "I have been with you wherever you have gone, and I have cut off all your enemies before you. Now I will make your name famous like the names of the greatest figures on the earth.",
+      "exegetical_note": "WLC paragraph start (#3 of 4 in ch. 17). Transitions from past Wayyiqtol verbs (וָאֶהְיֶה, וָאַכְרִית, ‘I have been… I have cut off’) to future-promissory Weqatal וְעָשִׂיתִי (‘and I will make’; though Swete LXX translates as past aorist ἐποίησα). The promise of a great ‘name’ (שֵׁם, H8034) echoes Yahweh’s foundational covenant pledge to Abraham in Gen 12:2 (cf. 2 Sam 7:9, which adds the adjective גָּדוֹל, ‘a great name’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1CH-17-P1",
+      "is_poetry": false,
+      "analytical": "And I will appoint a place for my people Israel and will plant him, and he shall dwell in his own place and shall not tremble [be disturbed] again; and sons of injustice shall not add to wear-him-out as at the first,",
+      "literary": "And I will appoint a place for my people Israel and will plant them there, so that they may dwell in their own place and tremble no more; and the wicked will no longer wear them down as at the first,",
+      "dynamic": "I will establish a place for my people Israel and plant them there, so they can live in their own land and never be disturbed again. Wicked people will no longer wear them down as they did in earlier times,",
+      "exegetical_note": "Agricultural covenant imagery (וּנְטַעְתִּיהוּ, נָטַע H5193, ‘plant him,’ with collective singular suffix referring to Israel) echoes the Song of the Sea (Exod 15:17). Verb וְשָׁכַן (שָׁכַן H7931, ‘dwell / abide’) links Israel’s secure permanence to Yahweh’s own dwelling. MT reads Piel infinitive construct לְבַלֹּתוֹ (בָּלָה H1086, ‘to wear him out / waste away’; contrast 2 Sam 7:10 לְעַנּוֹתוֹ, ‘to afflict him,’ reflected in Swete LXX ταπεινῶσαι)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1CH-17-P1",
+      "is_poetry": false,
+      "analytical": "and from [the] days that I commanded judges over my people Israel; and I will subdue all your enemies. Moreover, I declare to you that a house YHWH will build for you.",
+      "literary": "from the days when I appointed judges over my people Israel. And I will subdue all your enemies. Moreover, I declare to you that Yahweh will build a house for you.",
+      "dynamic": "ever since the days when I appointed judges over my people Israel. I will subdue all your enemies. Furthermore, I declare to you that Yahweh himself will build a royal house for you.",
+      "exegetical_note": "Contains Tetragrammaton #4 of 14 in ch. 17 (יְהוָה, H3068). The pausal form לָךְ (‘to you’) is the standard pausal vocalization of second-person masculine singular לְךָ addressing David. Two deliberate Chronicles shifts appear alongside 2 Sam 7:11: (1) וְהִכְנַעְתִּי (‘and I will subdue,’ Hiphil of כָּנַע H3665) replaces ‘give you rest,’ matching the military subjugations narrated in ch. 18–20; and (2) יִבְנֶה (‘will build,’ בָּנָה H1129) replaces יַעֲשֶׂה (‘will make’) in 2 Sam 7:11, sharpening the ironic reversal of David’s offer—David wanted to build a temple-house for Yahweh, so Yahweh declares he will build a dynastic house (בַּיִת, H1004) for David. Swete LXX renders וָאַגִּד לָךְ as καὶ αὐξήσω σε (‘and I will increase you’), reflecting a reading of גָּדַל (‘make great’) rather than נָגַד (‘declare’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1CH-17-P1",
+      "is_poetry": false,
+      "analytical": "And it shall be when your days are fulfilled to go [to be] with your fathers, that I will raise-up your seed after you, who shall be from your sons, and I will establish his kingdom.",
+      "literary": "When your days are full and you go to join your fathers, I will raise up your offspring after you—one of your own sons—and I will establish his kingdom.",
+      "dynamic": "When your days come to an end and you go to join your ancestors, I will raise up your offspring to succeed you, one of your own sons, and I will establish his kingdom.",
+      "exegetical_note": "Marks three characteristic Chronicles adaptations of 2 Sam 7:12: (1) euphemistic לָלֶכֶת עִם־אֲבֹתֶיךָ (‘to go with your fathers’) replaces ‘lie down with your fathers’ (though Swete LXX harmonizes with κοιμηθήσῃ); (2) אֲשֶׁר יִהְיֶה מִבָּנֶיךָ (‘who shall be of your sons’) replaces ‘who shall come from your body’ (Swete ἐκ τῆς κοιλίας σου), pointing to Solomon specifically (already born or among David’s sons; cf. 3:5; 22:9); and (3) Late Biblical Hebrew מַלְכוּתוֹ (H4438, ‘his kingdom’) replaces classical מַמְלַכְתּוֹ (H4467). Preserves singular collective זַרְעֲךָ (‘seed / offspring,’ H2233)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1CH-17-P1",
+      "is_poetry": false,
+      "analytical": "He shall build for me a house, and I will establish his throne until forever.",
+      "literary": "He will build a house for me, and I will establish his throne forever.",
+      "dynamic": "He is the one who will build a house for me, and I will establish his throne forever.",
+      "exegetical_note": "Emphatic fronted pronoun הוּא (‘He’) contrasts directly with לֹא אַתָּה (‘Not you’) in v. 4. MT reads לִּי בָּיִת (‘for me a house’; 2 Sam 7:13 ‘a house for my name’) and אֶת־כִּסְאוֹ (‘his throne,’ H3678; 2 Sam 7:13 ‘the throne of his kingdom’), with Polel Weqatal וְכֹנַנְתִּי (כּוּן H3559, ‘I will firmly establish’) extending the dynastic promise עַד־עוֹלָם (‘forever,’ H5769)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1CH-17-P1",
+      "is_poetry": false,
+      "analytical": "I will be to him for a father, and he shall be to me for a son; and my steadfast-love I will not turn-aside from with him, as I turned-[it]-aside from [the one] who was before you.",
+      "literary": "I will be to him a father, and he will be to me a son; I will not withdraw my steadfast love from him, as I withdrew it from the one who preceded you.",
+      "dynamic": "I will be a father to him, and he will be a son to me. I will never take my steadfast love away from him, as I took it away from the one who reigned before you.",
+      "exegetical_note": "Covenant adoption formula (‘father… son’; cf. Ps 2:7; 89:26–27). Crucially, Chronicles omits the disciplinary warning of 2 Sam 7:14b (‘when he commits iniquity, I will discipline him with the rod of men’), preserving an idealized portrait of Solomon’s reign and focusing on the unconditional permanence of Yahweh’s חֶסֶד (H2617, ‘steadfast love / covenant loyalty’; Swete LXX ἔλεος). Likewise, מֵאֲשֶׁר הָיָה לְפָנֶיךָ (‘from the one who was before you’; Swete plural τῶν ὄντων ἔμπροσθέν σου) avoids explicitly naming Saul (contrast 2 Sam 7:15)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1CH-17-P1",
+      "is_poetry": false,
+      "analytical": "And I will cause-him-to-stand in my house and in my kingdom until forever, and his throne shall be established until forever.’”",
+      "literary": "Instead, I will confirm him in my house and in my kingdom forever, and his throne will be established forever.’”",
+      "dynamic": "Instead, I will place him securely in my house and in my kingdom forever, and his throne will remain firmly established forever.’”",
+      "exegetical_note": "A decisive theological signature of Chronicles: where 2 Sam 7:16 reads ‘your house and your kingdom’ (David’s), MT 1 Chr 17:14 reads בְּבֵיתִי וּבְמַלְכוּתִי (‘in my house and in my kingdom’—Yahweh’s own!). Throughout Chronicles, Israel’s kingship is literally ‘the kingdom of Yahweh’ (cf. 28:5; 29:11, 23), in which the Davidic monarch is confirmed (וְהַעֲמַדְתִּיהוּ, Hiphil of עָמַד H5975) as Yahweh’s earthly vice-regent. Swete LXX partially assimilates the second pronoun, reading ἐν οἴκῳ μου καὶ ἐν βασιλείᾳ αὐτοῦ (‘in my house and in his kingdom’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1CH-17-P1",
+      "is_poetry": false,
+      "analytical": "According-to all these words and according-to all this vision, so Nathan spoke to David.",
+      "literary": "In accordance with all these words and in accordance with all this vision, Nathan spoke to David.",
+      "dynamic": "Nathan reported all these words and this entire vision faithfully to David.",
+      "exegetical_note": "Closes Nathan’s oracle verbatim with 2 Sam 7:17 (followed by a Masoretic open paragraph break in WLC). The noun חָזוֹן (H2377, ‘vision / prophetic revelation’; Swete LXX ὅρασιν) confirms the night revelation of v. 3 as an authoritative prophetic oracle."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1CH-17-P2",
+      "is_poetry": false,
+      "analytical": "And the king David went-in and sat before YHWH, and he said, “Who [am] I, O YHWH God, and what [is] my house, that you have brought me until here?",
+      "literary": "Then King David went in and sat before Yahweh and said, “Who am I, Yahweh God, and what is my house, that you have brought me thus far?",
+      "dynamic": "Then King David went in and sat before Yahweh and prayed, “Who am I, Yahweh God, and what is my household, that you have brought me this far?",
+      "exegetical_note": "WLC paragraph start (#4 of 4 in ch. 17), opening David’s prose prayer of thanksgiving (vv. 16–27). Contains Tetragrammaton #5 and #6 of 14 in ch. 17 (יְהוָה, H3068, twice). Across vv. 16–27, Chronicles systematically replaces or omits all seven occurrences of the compound divine title אֲדֹנָי יְהוִה (H136 + H3069) in 2 Sam 7:18–29 (vv. 18, 19 [2×], 20, 22, 28, 29), using יְהוָה אֱלֹהִים (‘Yahweh God,’ vv. 16, 17) or simple יְהוָה / אֱלֹהִים (vv. 17, 20, 26, 27) and leaving zero occurrences of H136 or H3069 in 1 Chronicles. David’s posture—sitting before the ark in its tent (וַיֵּשֶׁב לִפְנֵי יְהוָה)—marks intimate royal audience. Swete LXX renders הֲבִיאֹתַנִי עַד־הֲלֹם (‘you have brought me thus far’) as ἠγάπησάς με ἕως αἰῶνος (‘you have loved me forever’), apparently reading a form of אָהַב (‘love’) and עוֹלָם (‘forever’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1CH-17-P2",
+      "is_poetry": false,
+      "analytical": "And this was small in your eyes, O God, so you have spoken concerning [the] house of your servant for a distant-time, and you have looked-upon me according-to [the] rank [order] of the man of high-degree, O YHWH God.",
+      "literary": "Yet even this was a small thing in your eyes, O God; you have also spoken of your servant’s house for a great while to come, and have regarded me as a man of exalted rank, Yahweh God.",
+      "dynamic": "And as if this were a small thing in your eyes, God, you have also spoken about the distant future of your servant’s house. You have looked upon me as a person of the highest rank, Yahweh God!",
+      "exegetical_note": "Contains Tetragrammaton #7 of 14 in ch. 17 (יְהוָה, H3068), paired with אֱלֹהִים (H430). Famous textual and lexical crux: MT reads וּרְאִיתַנִי כְּתוֹר הָאָדָם הַמַּעֲלָה (literally ‘and you have looked upon me according to the order/rank of the man of ascent/high degree’; BDB תּוֹר H8448 ‘turn / order / custom,’ מַעֲלָה H4609 ‘step / ascent / exalted station’), where the parallel in 2 Sam 7:19 reads וְזֹאת תּוֹרַת הָאָדָם (‘and this is the charter/instruction for humanity’). Chronicles reinterprets the cryptic phrase to express David’s wonder that God treats a former shepherd as a person of supreme royal rank (cf. Swete LXX καὶ ἐπεῖδές με ὡς ὅρασις ἀνθρώπου καὶ ὕψωσάς με, ‘and you looked upon me as a vision of a man and exalted me’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1CH-17-P2",
+      "is_poetry": false,
+      "analytical": "What more can David add to you concerning [the] honoring [of] your servant? For you yourself know your servant.",
+      "literary": "What more can David say to you for the honor shown to your servant? For you know your servant.",
+      "dynamic": "What more can David say to you about the honor you have shown your servant? After all, you know your servant.",
+      "exegetical_note": "The phrase לְכָבוֹד אֶת־עַבְדֶּךָ (preposition לְ + noun כָּבוֹד H3519 ‘honor / glory’ governing the direct-object marker אֶת־עַבְדֶּךָ as a verbal noun, ‘for honoring your servant’; contrast 2 Sam 7:20 לְדַבֵּר אֵלֶיךָ, ‘to speak to you’) conveys David’s awed speechlessness at the distinction bestowed on him. Swete LXX (τοῦ δοξάσαι, ‘to glorify’) renders the noun verbally while omitting אֶת־עַבְדֶּךָ."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1CH-17-P2",
+      "is_poetry": false,
+      "analytical": "O YHWH, for the sake of your servant and according-to your heart, you have done all this greatness, to make-known all the great-things.",
+      "literary": "Yahweh, for the sake of your servant and according to your own heart, you have accomplished all this greatness, making all these mighty deeds known.",
+      "dynamic": "Yahweh, for the sake of your servant and according to your own heart, you have done all this greatness and revealed all these great deeds.",
+      "exegetical_note": "Contains Tetragrammaton #8 of 14 in ch. 17 (יְהוָה, H3068). MT reads בַּעֲבוּר עַבְדְּךָ (‘for the sake of your servant’; contrast 2 Sam 7:21 בַּעֲבוּר דְּבָרְךָ, ‘for the sake of your word’) and pairs singular הַגְּדוּלָּה (‘this greatness’) with plural הַגְּדֻלּוֹת (‘all the great things,’ both H1420). Swete LXX shortens the verse substantially, omitting both the opening vocative/prepositional phrase (‘Yahweh, for your servant’s sake’) and the closing infinitive clause (‘to make known all these great things’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1CH-17-P2",
+      "is_poetry": false,
+      "analytical": "O YHWH, [there is] none like you, and [there is] no God besides you, according-to all that we have heard with our ears.",
+      "literary": "Yahweh, there is no one like you, and no God besides you, in all that we have heard with our ears.",
+      "dynamic": "Yahweh, there is no one like you, and there is no God besides you, according to everything we have heard with our own ears.",
+      "exegetical_note": "Contains Tetragrammaton #9 of 14 in ch. 17 (יְהוָה, H3068). Confesses Israel’s radical monotheistic incomparability (אֵין כָּמוֹךָ וְאֵין אֱלֹהִים זוּלָתֶךָ, echoing Exod 15:11 and Deut 4:35, 39; Swete LXX omits θεός in the second clause, reading οὐκ ἔστιν πλὴν σοῦ, ‘there is none except you’). Omits the opening ‘Therefore you are great, Lord Yahweh’ of 2 Sam 7:22."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1CH-17-P2",
+      "is_poetry": false,
+      "analytical": "And who [is] like your people Israel, one nation on the earth, whom God went to ransom for himself [as] a people, to make for yourself a name of great-things and awesome-deeds, by driving-out nations from before your people whom you ransomed from Egypt?",
+      "literary": "And what nation on earth is like your people Israel—the single nation God went out to redeem as his own people, winning for yourself a name through great and awesome deeds, as you drove out nations before your people, whom you redeemed from Egypt?",
+      "dynamic": "And what other nation on earth is like your people Israel—the one nation God went out to redeem as his own people, making a name for yourself through great and awesome deeds as you drove out nations before your people, whom you rescued from Egypt?",
+      "exegetical_note": "Clarifies several grammatical difficulties present in the parallel of 2 Sam 7:23: Chronicles uses singular verb הָלַךְ with articular הָאֱלֹהִים (‘God went,’ vs. plural הָלְכוּ־אֱלֹהִים in 2 Sam 7:23), shifts smoothly into second-person address (לְךָ, ‘for yourself’), and supplies the clear Piel infinitive לְגָרֵשׁ (‘by driving out,’ גָּרַשׁ H1644; Swete LXX τοῦ ἐκβαλεῖν) before גּוֹיִם (‘nations,’ H1471) while omitting ‘and his/their gods.’ Preserves פָּדָה (H6299, ‘ransom / redeem’) twice in the verse."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1CH-17-P2",
+      "is_poetry": false,
+      "analytical": "And you appointed your people Israel to be for yourself a people until forever; and you, O YHWH, became to them for God.",
+      "literary": "For you made your people Israel your own people forever, and you, Yahweh, became their God.",
+      "dynamic": "You made your people Israel your very own forever, and you, Yahweh, became their God.",
+      "exegetical_note": "Contains Tetragrammaton #10 of 14 in ch. 17 (יְהוָה, H3068). Summarizes the bilateral Sinai covenant formula (‘your people… their God’; cf. Exod 6:7; Lev 26:12; Deut 26:17–19). Chronicles uses Qal Wayyiqtol וַתִּתֵּן (נָתַן H5414, ‘and you appointed/made’; Swete LXX ἔδωκας) where 2 Sam 7:24 has Polel וַתְּכוֹנֵן (‘you established’). The Leningrad Codex preserves a Masoretic accentual variant on עַמְּךָ and places a paseq vertical divider after יִשְׂרָאֵל (before לְךָ)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1CH-17-P2",
+      "is_poetry": false,
+      "analytical": "And now, O YHWH, let the word which you have spoken concerning your servant and concerning his house be confirmed until forever, and do just-as you have spoken;",
+      "literary": "Now therefore, Yahweh, let the word you have spoken concerning your servant and his house stand firm forever; carry out what you have spoken.",
+      "dynamic": "Now, Yahweh, let the promise you have spoken about your servant and his house stand firm forever. Do just as you have promised,",
+      "exegetical_note": "Contains Tetragrammaton #11 of 14 in ch. 17 (יְהוָה, H3068). Transitions from praise (vv. 16–22) to covenant petition with the discourse marker וְעַתָּה (‘And now,’ repeated in vv. 26–27). Uses Niphal jussive יֵאָמֵן (אָמַן H539, ‘be confirmed / prove steadfast’; Swete LXX πιστωθήτω) where 2 Sam 7:25 reads Hiphil imperative הָקֵם (‘confirm / establish’). Swete LXX omits the closing clause וַעֲשֵׂה כַּאֲשֶׁר דִּבַּרְתָּ (‘and do as you have spoken’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1CH-17-P2",
+      "is_poetry": false,
+      "analytical": "and let it be confirmed, and let your name be magnified until forever, saying, ‘YHWH of Hosts, God of Israel, [is] God to Israel’; and [let the] house of David your servant be established before you.",
+      "literary": "And let it be confirmed, and let your name be magnified forever, as people say, ‘Yahweh of Hosts, the God of Israel, is Israel’s God’; and let the house of your servant David stand established before you.",
+      "dynamic": "so that your name will be confirmed and honored forever, and people will say, ‘Yahweh of Hosts, the God of Israel, truly is God for Israel!’ And the house of your servant David will stand firmly established before you.",
+      "exegetical_note": "Contains Tetragrammaton #12 of 14 in ch. 17 in the title יְהוָה צְבָאוֹת (H3068 + H6635, ‘YHWH of Hosts’ / ‘Yahweh of Hosts’; Swete LXX Κύριε Κύριε Παντοκράτωρ). Opening וְיֵאָמֵן (‘and let it be confirmed,’ Niphal of אָמַן H539) echoes v. 23 and joins וְיִגְדַּל (‘and let [your name] be magnified,’ גָּדַל H1431; both opening verbs are absent in Swete LXX, which begins directly with λεγόντων, ‘saying’). The doubled designation אֱלֹהֵי יִשְׂרָאֵל אֱלֹהִים לְיִשְׂרָאֵל (‘God of Israel, God to Israel’) intensifies ‘God over Israel’ in 2 Sam 7:26."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1CH-17-P2",
+      "is_poetry": false,
+      "analytical": "For you, my God, have uncovered [the] ear of your servant, [saying you intend] to build for him a house; therefore your servant has found [courage] to pray before you.",
+      "literary": "For you, my God, have revealed to your servant that you will build a house for him; therefore your servant has found courage to pray before you.",
+      "dynamic": "For you, my God, have revealed to your servant that you will build a house for him. That is why your servant has found the boldness to pray before you.",
+      "exegetical_note": "Concrete Hebrew idiom גָּלִיתָ אֶת־אֹזֶן עַבְדְּךָ (‘you have uncovered the ear of your servant,’ גָּלָה H1540 + אֹזֶן H241; Swete LXX ἤνοιξας τὸ οὖς, ‘opened the ear’) signifies intimate disclosure (cf. 1 Sam 9:15; 20:2; Ruth 4:4). Chronicles compresses מָצָא עַבְדְּךָ אֶת־לִבּוֹ (‘your servant has found his heart/courage’) in 2 Sam 7:27 to elliptical מָצָא עַבְדְּךָ (‘your servant has found [courage]’; Swete εὗρεν ὁ παῖς σου)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1CH-17-P2",
+      "is_poetry": false,
+      "analytical": "And now, O YHWH, you [are] he, the God, and you have spoken concerning your servant this good-thing.",
+      "literary": "Now therefore, Yahweh, you yourself are God, and you have pledged this gracious promise to your servant.",
+      "dynamic": "And now, Yahweh, you alone are God, and you have promised this good thing to your servant.",
+      "exegetical_note": "Contains Tetragrammaton #13 of 14 in ch. 17 (יְהוָה, H3068). Emphatic tripartite nominal clause אַתָּה־הוּא הָאֱלֹהִים (‘you are he, the [true] God’; Swete LXX σὺ εἶ αὐτὸς θεός) asserts Yahweh’s exclusive deity as the guarantor of הַטּוֹבָה הַזֹּאת (‘this good thing / gracious promise,’ טוֹב H2896). Chronicles omits the intervening clause ‘and your words are truth’ from 2 Sam 7:28."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1CH-17-P2",
+      "is_poetry": false,
+      "analytical": "And now, you have been pleased to bless [the] house of your servant, to be forever before you; for you, O YHWH, have blessed, and [it is] blessed forever.”",
+      "literary": "So now it has pleased you to bless the house of your servant, that it may endure forever before you; for you, Yahweh, have blessed it, and it remains blessed forever.”",
+      "dynamic": "So now you have gladly chosen to bless the house of your servant, so that it may remain before you forever; for what you, Yahweh, have blessed is blessed forever.”",
+      "exegetical_note": "Contains Tetragrammaton #14 of 14 in ch. 17 (יְהוָה, H3068). Unlike the petitionary imperative הוֹאֵל וּבָרֵךְ (‘be pleased and bless’) in 2 Sam 7:29, Chronicles closes David’s prayer with a confident Hiphil Qatal declarative הוֹאַלְתָּ לְבָרֵךְ (‘you have been pleased to bless,’ יָאַל H2974; Swete LXX ἦρξαι εὐλογῆσαι, ‘you have begun to bless’) followed by the threefold בָּרַךְ (H1288) climax: Piel infinitive לְבָרֵךְ, Piel Qatal בֵּרַכְתָּ (‘you have blessed’), and Pual passive participle וּמְבֹרָךְ (‘and it is blessed forever’; Swete reads an imperative καὶ εὐλόγησον, ‘and bless’)."
+    }
+  ]
+}

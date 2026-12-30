@@ -1,0 +1,227 @@
+{
+  "book_code": "ISA",
+  "book_name": "Isaiah",
+  "chapter": 38,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "ISA-38-P1",
+      "title": "Hezekiah’s Mortal Illness, Prayer, and the Sign of the Shadow",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "ISA-38-P2",
+      "title": "Hezekiah’s Psalm of Deliverance from Sheol",
+      "start_verse": 9,
+      "end_verse": 20
+    },
+    {
+      "id": "ISA-38-P3",
+      "title": "The Fig Poultice and Hezekiah’s Request for a Sign",
+      "start_verse": 21,
+      "end_verse": 22
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "ISA-38-P1",
+      "is_poetry": false,
+      "analytical": "In those days Hezekiah became-sick to die; and Isaiah son of Amoz the prophet came to him and said to him, “Thus says YHWH: ‘Give-charge to your house, for dying [are] you, and you will not live.’”",
+      "literary": "In those days Hezekiah fell gravely ill. Isaiah son of Amoz the prophet came to him and said, “Thus says Yahweh: ‘Give final orders for your household, for you are dying; you will not recover.’”",
+      "dynamic": "Around that time Hezekiah became deathly ill. The prophet Isaiah son of Amoz came to visit him and told him, “This is what Yahweh says: ‘Put your affairs in order, because you are going to die; you will not recover.’”",
+      "exegetical_note": "The loose temporal hinge בַּיָּמִים הָהֵם (‘in those days’) connects Hezekiah’s life-threatening illness (חָלָה לָמוּת ‘fell sick unto death’, H2470 + H4191) to the broader Assyrian crisis period—confirmed by v. 6’s promise of deliverance from Assyria (parallel 2 Kgs 20:1–11). Isaiah’s directive צַו לְבֵיתֶךָ (Piel imperative of צָוָה H6680, ‘give charge to / issue final dispositions for your household’, compare 2 Sam 17:23) is reinforced by the imminent participle מֵת אַתָּה (‘you are dying / about to die’) paired with negative וְלֹא תִחְיֶה (‘and you will not live/recover’, חָיָה H2421)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "ISA-38-P1",
+      "is_poetry": false,
+      "analytical": "Then Hezekiah turned his face toward the wall and prayed to YHWH,",
+      "literary": "Then Hezekiah turned his face to the wall and prayed to Yahweh,",
+      "dynamic": "Hezekiah turned his face toward the wall and prayed to Yahweh:",
+      "exegetical_note": "Hiphil וַיַּסֵּב (סָבַב H5437, ‘turned around’) depicts the bedridden king turning away from attendants toward the chamber wall (הַקִּיר H7023) in private, solitary anguish to intercede directly with Yahweh (H3068)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "ISA-38-P1",
+      "is_poetry": false,
+      "analytical": "and said, “Please, O YHWH, remember now how I have walked before you in faithfulness and with a whole heart, and the good in your eyes I have done!” And Hezekiah wept a great weeping.",
+      "literary": "saying, “Please, Yahweh, remember how faithfully I have walked before you, with an undivided heart, doing what pleases your eyes.” And Hezekiah broke down in bitter weeping.",
+      "dynamic": "“Please, Yahweh, remember how faithfully and wholeheartedly I have walked before you, and how I have done what pleases you.” Then Hezekiah broke down and wept bitterly.",
+      "exegetical_note": "Opens with the urgent beseeching particle אָנָּה (‘Ah, please!’, H577) and imperative זְכָר־נָא (‘remember now’, H2142). Hezekiah appeals to his covenant fidelity using Deuteronomic devotion terms: Hithpael הִתְהַלַּכְתִּי לְפָנֶיךָ (‘I have walked continually before you’, H1980; compare Gen 17:1), בֶּאֱמֶת (‘in faithfulness / truth’, H571), and בְלֵב שָׁלֵם (‘with a whole / undivided heart’, H3820 + H8003; Swete LXX ἐν καρδίᾳ ἀληθινῇ ‘with a true heart’). The cognate accusative וַיֵּבְךְּ ... בְּכִי גָדוֹל (‘wept a great weeping’, H1058 + H1419) conveys unrestrained grief."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "ISA-38-P1",
+      "is_poetry": false,
+      "analytical": "Then [the] word of YHWH came to Isaiah, saying,",
+      "literary": "Then the word of Yahweh came to Isaiah, saying,",
+      "dynamic": "Then the word of Yahweh came to Isaiah:",
+      "exegetical_note": "Uses the classic prophetic revelation formula וַיְהִי דְּבַר־יְהוָה אֶל (‘and the word of Yahweh came to’, H1697 + H3068). Notice Isaiah streamlines the narrative relative to parallel 2 Kgs 20:4, which notes that Isaiah had not yet left the middle court when the word reached him."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "ISA-38-P1",
+      "is_poetry": false,
+      "analytical": "“Go and say to Hezekiah, ‘Thus says YHWH, [the] God of David your father: “I have heard your prayer; I have seen your tears. Behold, I [am] adding upon your days fifteen years;",
+      "literary": "“Go and tell Hezekiah, ‘Thus says Yahweh, the God of your father David: “I have heard your prayer; I have seen your tears. Look, I am adding fifteen years to your life,",
+      "dynamic": "“Go back and tell Hezekiah, ‘This is what Yahweh, the God of your ancestor David, says: “I have heard your prayer and seen your tears. Now I am adding fifteen years to your life,",
+      "exegetical_note": "Opens with Qal infinitive absolute הָלוֹךְ functioning as an imperative (‘Go!’, H1980) followed by weqatal וְאָמַרְתָּ (‘and say’). Invoking אֱלֹהֵי דָּוִד אָבִיךָ (‘the God of David your father’) grounds Hezekiah’s reprieve in the Davidic promise (compare 37:35; since Hezekiah reigned twenty-nine years total per 2 Kgs 18:2, fifteen added years align with his fourteenth regnal year in 36:1). Notice יוֹסִף after הִנְנִי stands in a terse Hiphil/participial construction (‘I am adding’, יָסַף H3254); parallel 2 Kgs 20:5–6 is fuller here, adding a promise of healing and ascending to the temple on the third day."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "ISA-38-P1",
+      "is_poetry": false,
+      "analytical": "and from [the] palm [hand] of [the] king of Assyria I will deliver you and this city, and I will shield over this city.”",
+      "literary": "and I will deliver you and this city from the grasp of the king of Assyria, and I will shield this city.”",
+      "dynamic": "and I will rescue both you and this city from the grasp of the king of Assyria. I will surely shield and defend this city.”",
+      "exegetical_note": "Echoes 37:35 almost verbatim through וְגַנּוֹתִי עַל־הָעִיר הַזֹּאת (‘and I will shield/defend this city’, גָּנַן H1598; Swete LXX ὑπερασπιῶ ὑπὲρ τῆς πόλεως ταύτης). Because Assyria’s threat is still future in this promise, the illness narrative chronologically belongs during or immediately prior to Sennacherib’s 701 BCE campaign, positioned after ch. 37 by thematic design to lead into the Babylonian embassy of ch. 39."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "ISA-38-P1",
+      "is_poetry": false,
+      "analytical": "And this [shall be] for you the sign from with YHWH, that YHWH will do this word which he has spoken:",
+      "literary": "And this will be the sign to you from Yahweh, that Yahweh will fulfill this word that he has spoken:",
+      "dynamic": "And this will be Yahweh’s confirming sign to you that Yahweh will keep the promise he has spoken:",
+      "exegetical_note": "Introduces the miraculous astronomical sign (הָאוֹת H226) confirming Yahweh’s word (H3068 ×2 in this verse; Swete LXX renders the second as ὁ θεὸς). Notice that Isaiah condenses the extended sign-choice dialogue of 2 Kgs 20:8–11, placing Hezekiah’s question about a sign in the closing coda at v. 22."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "ISA-38-P1",
+      "is_poetry": false,
+      "analytical": "“Behold, I [am] turning-back the shadow of the steps, which has gone-down on [the] steps of Ahaz by the sun, backward ten steps.”’” And the sun turned-back ten steps on the steps by which it had gone-down.",
+      "literary": "“Look, I will make the shadow cast by the sun on the stairway of Ahaz turn back ten steps.”’” So the sun turned back ten steps on the stairway by which it had gone down.",
+      "dynamic": "“Watch! I will cause the sun’s shadow that has descended across the stairway of Ahaz to move backward ten steps.”’” And the sunlight actually moved back ten steps along the stairway it had descended.",
+      "exegetical_note": "The noun מַעֲלוֹת (‘steps / stairs / degrees’, H4609; Swete LXX ἀναβαθμῶν) in בְמַעֲלוֹת אָחָז (‘on the steps of Ahaz’) denotes either a monumental stepped palace stairway whose shadows marked the hours or a stepped solar dial commissioned by King Ahaz (possibly influenced by Assyrian/Mesopotamian astronomy). Grammatically, feminine singular יָרְדָה (‘has gone down’, יָרַד H3381) agrees with feminine שֶׁמֶשׁ (‘sun’, H8121) or plural inanimate מַעֲלוֹת, culminating in the succinct fulfillment וַתָּשָׁב הַשֶּׁמֶשׁ (‘and the sun turned back’, שׁוּב H7725)—contrasting Ahaz’s refusal of a sign in 7:10–12 with Yahweh’s gracious sign upon Ahaz’s very stairway."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "ISA-38-P2",
+      "is_poetry": false,
+      "analytical": "A writing of Hezekiah king of Judah, when he was sick and revived from his sickness:",
+      "literary": "A writing of Hezekiah king of Judah, when he fell ill and revived from his sickness:",
+      "dynamic": "This is the song written by King Hezekiah of Judah after he fell ill and recovered from his sickness:",
+      "exegetical_note": "Serves as the prose psalm superscription for Hezekiah’s thanksgiving song (vv. 10–20), a lyrical composition unique to Isaiah and absent from 2 Kgs 20. The noun מִכְתָּב (‘writing / inscription’, H4385; Swete LXX Προσευχὴ ‘Prayer’) closely resembles the enigmatic Psalter heading מִכְתָּם (miktam, Pss 16, 56–60), while the preposition לְ expresses royal authorship or dedication (compare לְדָוִד). Qal wayyiqtol וַיְחִי (חָיָה H2421, ‘and he lived / revived’) overturns the death sentence of v. 1 (‘you will not live’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "ISA-38-P2",
+      "is_poetry": true,
+      "analytical": "I said, “In [the] pause [noontide] of my days\nI must go through [the] gates of Sheol;\nI am deprived of [the] remainder of my years.”",
+      "literary": "I said, “In the noontide of my days\nI must pass through the gates of Sheol;\nI am bereft of the years remaining to me.”",
+      "dynamic": "I thought to myself, “In the very prime of my life\nI must pass through the gates of Sheol;\nI am being robbed of the rest of my years!”",
+      "exegetical_note": "Opens the psalm with the king’s remembered lament from the brink of death. The rare noun דְּמִי (H1824, ‘quiet / pause / cessation’—here ‘noontide / middle’ of life’s course, when the sun pauses at its zenith; Swete LXX Ἐν τῷ ὕψει τῶν ἡμερῶν μου ‘in the height of my days’) conveys premature death (Hezekiah was about thirty-nine years old, per 2 Kgs 18:2). שַׁעֲרֵי שְׁאוֹל (‘the gates of Sheol’, H8179 + H7585; Swete LXX ἐν πύλαις ᾅδου, compare Job 38:17; Ps 9:14 [EV 9:13]; Matt 16:18) personifies the underworld as a walled prison, while Pual פֻּקַּדְתִּי (פָּקַד H6485, ‘be missed / deprived of / consigned away from’) mourns the forfeited remainder of his years."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "ISA-38-P2",
+      "is_poetry": true,
+      "analytical": "I said, “I will not see Yah, Yah\nin [the] land of the living;\nI will look-upon humankind no more with [the] inhabitants of [the] fleeting-world [cessation].”",
+      "literary": "I said, “I will not see Yah, Yah\nin the land of the living;\nI will look on humanity no more among the dwellers of this fleeting world.”",
+      "dynamic": "I cried, “Never again will I see Yah, Yah\nhere in the land of the living!\nNever again will I look on another human face among those who dwell in this fleeting world.”",
+      "exegetical_note": "Features the striking geminate poetic divine name יָהּ יָהּ (‘Yah, Yah’, shortened Tetragrammaton H3050 doubled with a Masoretic zaqef qaton pause on the first occurrence; compare יָהּ יְהוָה in 12:2 and 26:4). Seeing Yah in אֶרֶץ הַחַיִּים (‘the land of the living’, H776 + H2416) denotes worshiping in the Jerusalem temple fellowship (compare Ps 27:4, 13; Swete LXX expands dramatically: Οὐκέτι μὴ ἴδω τὸ σωτήριον τοῦ θεοῦ ἐπὶ γῆς ζώντων, οὐκέτι μὴ ἴδω τὸ σωτήριον τοῦ Ἰσραὴλ ἐπὶ γῆς, οὐκέτι μὴ ἴδω ἄνθρωπον). The closing hapax noun חָדֶל (H2309, ‘cessation / transience’) evokes both the transient mortal world (parallel in sense to ‘land of the living’ and graphically adjacent to חֶלֶד ‘fleeting world’, Ps 49:2 [EV 49:1]) and the silence of mortality."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "ISA-38-P2",
+      "is_poetry": true,
+      "analytical": "My dwelling is plucked-up and removed from me\nlike a shepherd’s tent;\nI have rolled-up like the weaver my life—from [the] loom-thrum he cuts me off;\nfrom day until night you bring me to an end!",
+      "literary": "My dwelling is uprooted and swept from me\nlike a shepherd’s tent;\nlike a weaver I rolled up my life—he severs me from the loom;\nfrom day until night you bring me to my end.",
+      "dynamic": "My body’s dwelling has been pulled up and swept away\nlike a nomad shepherd’s tent!\nLike a weaver I have rolled up the cloth of my life, and he slices me free from the loom;\nbefore day turns to night you bring me to an end!",
+      "exegetical_note": "Combines two haunting domestic metaphors for sudden mortality. First, דּוֹרִי (H1755, here in its archaic Semitic sense ‘dwelling / habitation’, cognate with Akkadian dūru and Arabic dār) is struck down (Niphal נִסַּע ‘pulled up’, H5265) and removed (Niphal וְנִגְלָה, H1540) like an אֹהֶל רֹעִי (‘shepherd’s tent’, H168 + H7473; compare 2 Cor 5:1). Second, the hapax Piel קִפַּדְתִּי (קָפַד H7088, ‘roll up [finished fabric]’) likens life to woven cloth severed (Piel יְבַצְּעֵנִי, בָּצַע H1214) from the דַּלָּה (‘thrum / warp-threads on the loom’, H1803; Swete LXX ὡς ἱστὸς ... ἐρίθου ἐγγιζούσης ἐκτεμεῖν). The closing refrain מִיּוֹם עַד־לַיְלָה תַּשְׁלִימֵנִי (Hiphil of שָׁלַם H7999, ‘bring to an end / finish off’) recurs verbatim in v. 13, picturing death arriving within a single day’s span."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "ISA-38-P2",
+      "is_poetry": true,
+      "analytical": "I composed [quieted] myself until morning;\nlike the lion, so he shatters all my bones;\nfrom day until night you bring me to an end!",
+      "literary": "I steadied myself until morning;\nlike a lion he shatters all my bones;\nfrom day until night you bring me to my end.",
+      "dynamic": "I held on quietly through the night until morning,\nyet like a lion he crushes every bone in my body;\nbefore day turns to night you bring me to an end!",
+      "exegetical_note": "The opening verb שִׁוִּיתִי (Piel of שָׁוָה H7737, ‘make smooth / compose / quiet oneself’, compare Ps 131:2) depicts the sufferer bracing himself in silent endurance through the night until dawn (עַד־בֹּקֶר), only to feel crushing pain like a lion’s jaws shattering his bones (Piel יְשַׁבֵּר כָּל־עַצְמוֹתָי, H7665 + H6106; compare Lam 3:4). Some textual critics compare שִׁוַּעְתִּי (‘I cried out for help’, שָׁוַע), while Swete’s Septuagint reads παρεδόθην ἕως πρωὶ ὡς λέοντι (‘I was handed over until morning as to a lion’). The identical closing line מִיּוֹם עַד־לַיְלָה תַּשְׁלִימֵנִי seals the stanza of physical torment."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "ISA-38-P2",
+      "is_poetry": true,
+      "analytical": "Like a swift, a crane, so I chirp;\nI moan like the dove.\nMy eyes grow-weak [looking] to the height:\nO Lord, oppression [is] upon me—be-surety for me!",
+      "literary": "Like a swift or a crane I chirp;\nI moan like a dove.\nMy eyes grow faint gazing to the height:\nO Lord, oppression is upon me—stand surety for me!",
+      "dynamic": "Like a chirping swift or a crane I cry out weakly;\nI moan softly like a dove.\nMy eyes grow tired and dim gazing up toward heaven:\nLord, distress is crushing me—step in and stand guarantee for me!",
+      "exegetical_note": "Evokes frail, wordless cries of exhaustion through avian imagery (compare Jer 8:7): סוּס (homonym סִיס/סוּס I ‘swift / swallow’, as distinct from סוּס II ‘horse’; rendered ὡς χελιδών in Swete LXX) and עָגוּר (‘crane’ or ‘thrush’, H5693) paired with onomatopoeic Pilpel אֲצַפְצֵף (צָפַף H6850, ‘chirp / twitter’) and Qal אֶהְגֶּה (‘moan / coo’, H1897) like a dove (יוֹנָה H3123; compare Isa 59:11). With eyes languishing (דַּלּוּ H1809) toward heaven’s height (לַמָּרוֹם H4791), Hezekiah cries to אֲדֹנָי (‘Lord’, H136): עָשְׁקָה־לִּי (hapax feminine noun H6234, ‘oppression / distress is upon me’) עָרְבֵנִי (Qal imperative of עָרַב H6148, ‘stand surety / put up bail for me’, legal metaphor of a guarantor stepping in for an insolvent debtor; compare Job 17:3; Ps 119:122)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "ISA-38-P2",
+      "is_poetry": true,
+      "analytical": "What shall I speak? For he has spoken to me,\nand he himself has done [it]!\nI will walk-slowly all my years because-of [the] bitterness of my soul.",
+      "literary": "What can I say? He gave me his word,\nand he himself brought it to pass!\nI will tread softly all my years because of my soul’s bitterness.",
+      "dynamic": "What words can I even speak? He made his promise to me,\nand he himself has carried it out!\nI will walk humbly through all my remaining years, remembering the bitterness my soul endured.",
+      "exegetical_note": "Marks the dramatic hinge of the psalm from anguished lament (vv. 10–14) to stunned gratitude (vv. 15–20): overwhelmed by God’s spoken word (וְאָמַר־לִי) and saving deed (וְהוּא עָשָׂה), Hezekiah vows to live reverently with Hithpael אֶדַּדֶּה (דָּדָה H1718, occurring elsewhere only at Ps 42:5 [EV 42:4] of walking slowly/solemnly in sacred procession), walking deliberately and humbly all his added years in sober memory of מַר נַפְשִׁי (‘the bitterness of my soul’, H4751 + H5315). Textual note: v. 15 is entirely omitted in Swete’s Septuagint, which moves directly from v. 14 to v. 16."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "ISA-38-P2",
+      "is_poetry": true,
+      "analytical": "O Lord, by these [things] they live,\nand in all of them [is the] life of my spirit;\nso restore-me-to-health and make-me-live!",
+      "literary": "O Lord, upon these things people live,\nand in them all is the life of my spirit;\nmake me healthy and keep me alive!",
+      "dynamic": "Lord, by these very things people truly live,\nand in all of them lies the life of my spirit;\nrestore my health and let me live!",
+      "exegetical_note": "A notoriously compressed Hebrew crux addressing אֲדֹנָי (‘Lord’, H136). The plural pronouns עֲלֵיהֶם (masculine plural, ‘by/upon these things’) and בָּהֶן (feminine plural, ‘in them’) refer back either to God’s spoken word and deeds (v. 15; compare Deut 8:3) or to the chastening trials through which God renews life (v. 17). The rare Hiphil וְתַחֲלִימֵנִי derives from חָלַם I (‘be/make healthy and strong’, H2492, compare Job 39:4—homonymous with חָלַם II ‘dream’), paired with Hiphil imperative וְהַחֲיֵנִי (‘cause me to live / revive me’, חָיָה H2421). Contrast Swete’s Septuagint paraphrase: Κύριε, περὶ αὐτῆς γὰρ ἀνηγγέλη σοι, καὶ ἐξήγειράς μου τὴν πνοήν, καὶ παρακληθεὶς ἔζησα (‘Lord, concerning it report was brought to you, and you roused my breath, and being comforted I lived’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "ISA-38-P2",
+      "is_poetry": true,
+      "analytical": "Behold, for peace [it was] bitter to me, [so] bitter!\nYet you yourself have loved [held-back] my soul from [the] pit of nothingness,\nfor you have cast behind your back all my sins.",
+      "literary": "Look—it was for my peace that such bitterness struck me;\nyet in love you held back my soul from the pit of nothingness,\nfor you have thrown all my sins behind your back.",
+      "dynamic": "Truly, it was for my own peace and well-being that I endured such deep bitterness;\nyet in your love you rescued my life from the pit of nothingness,\nfor you have flung every one of my sins behind your back!",
+      "exegetical_note": "Reinterprets the terrifying ordeal as redemptive grace: doubled מַר־לִי מָר (‘bitter to me, bitter’, H4751 + H4843) served לְשָׁלוֹם (‘for wholeness / welfare / peace’, H7965). The central clause וְאַתָּה חָשַׁקְתָּ נַפְשִׁי מִשַּׁחַת בְּלִי presents a moving pregnant construction (constructio praegnans): Masoretic text reads Qal חָשַׁקְתָּ (חָשַׁק H2836, ‘cling in love to / delight in’, compare Deut 7:7; 10:15; Swete LXX εἵλου γάρ μου τὴν ψυχὴν ἵνα μὴ ἀπόληται ‘for you chose my soul that it should not perish’) governing preposition מִן (‘from’), conveying ‘in love you held back / rescued my soul from the pit of nothingness’ (שַׁחַת H7845 + בְּלִי H1097 ‘annihilation / decay’; many scholars also note graphic proximity to חָשַׂךְ ‘hold back / spare’). The closing anthropomorphic image הִשְׁלַכְתָּ אַחֲרֵי גֵוְךָ (‘cast behind your back’, H7993 + גֵּו H1460; Swete LXX oddly reads ὀπίσω μου ‘behind me’) vividly declares total divine forgiveness (compare Mic 7:19)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "ISA-38-P2",
+      "is_poetry": true,
+      "analytical": "For Sheol cannot give-thanks to you,\ndeath cannot praise you;\nthose going-down to [the] pit cannot hope for your faithfulness.",
+      "literary": "For Sheol has no thanks for you;\ndeath cannot praise you;\nthose who go down to the pit cannot look in hope for your faithfulness.",
+      "dynamic": "For Sheol cannot offer you thanks,\nand death cannot sing your praises;\nthose who descend into the pit can no longer hope for your faithfulness.",
+      "exegetical_note": "Grounds Hezekiah’s relief in the classic Old Testament lament theology of worship (compare Pss 6:6 [EV 6:5]; 30:10 [EV 30:9]; 88:11–13 [EV 88:10–12]; 115:17): the opening negative לֹא carries across both parallel verbs—neither שְׁאוֹל (‘Sheol’, H7585; Swete LXX οἱ ἐν ᾅδου) nor מָוֶת (‘death’, H4194) can give thanks (Hiphil תּוֹדֶךָּ, יָדָה H3034) or praise (Piel יְהַלְלֶךָּ, הָלַל H1984), nor can יוֹרְדֵי־בוֹר (‘those descending to the pit’, H3381 + H953) look in hope (Piel יְשַׂבְּרוּ, שָׂבַר H7663) for Yahweh’s אֲמִתֶּךָ (‘your faithfulness’, H571; rendered τὴν ἐλεημοσύνην σου ‘your mercy’ in Swete LXX)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "ISA-38-P2",
+      "is_poetry": true,
+      "analytical": "[The] living, [the] living—he gives-thanks to you,\njust as I [do] this day;\na father to children makes-known concerning your faithfulness.",
+      "literary": "The living, the living—they give you thanks,\neven as I do this day;\na father declares your faithfulness to his children.",
+      "dynamic": "It is the living—only the living—who can give you thanks,\njust as I am doing today!\nFathers tell their children all about your faithfulness.",
+      "exegetical_note": "Jubilant epizeuxis חַי חַי (‘the living, the living’, H2416 ×2; resumptive pronoun הוּא) bursts forth in sharp contrast to v. 18’s silent underworld, celebrating intergenerational covenant witness: אָב לְבָנִים יוֹדִיעַ אֶל־אֲמִתֶּךָ (‘a father makes known to children concerning your faithfulness’, Hiphil of יָדַע H3045, echoing Deut 6:7; Ps 78:4–6; note that Hezekiah’s successor Manasseh was born during these fifteen added years, 2 Kgs 21:1). Swete’s Septuagint personalizes the second line into ἀπὸ γὰρ τῆς σήμερον παιδία ποιήσω, ἅ ἀναγγελοῦσιν τὴν δικαιοσύνην σου (‘for from today I will beget children who will declare your righteousness’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "ISA-38-P2",
+      "is_poetry": true,
+      "analytical": "YHWH [is ready] to save me!\nSo my stringed-songs we will play\nall [the] days of our lives at [the] house of YHWH.",
+      "literary": "Yahweh is ready to save me!\nTherefore we will play my songs with stringed instruments\nall the days of our lives at the house of Yahweh.",
+      "dynamic": "Yahweh stands ready to save me!\nSo we will play my songs on stringed instruments\nall the days of our lives in the temple of Yahweh!",
+      "exegetical_note": "Concludes Hezekiah’s psalm in communal liturgical joy, framed inclusively by יְהוָה (H3068 ×2; Swete LXX renders θεὲ ... τοῦ θεοῦ). The terse nominal clause יְהוָה לְהוֹשִׁיעֵנִי (‘Yahweh [is] to save me’, Hiphil infinitive of יָשַׁע H3467) expresses steadfast readiness and certainty. Cognate noun-verb pairing וּנְגִנוֹתַי נְנַגֵּן (‘my stringed-songs we will play’, H5058 + Piel of נָגַן H5059; compare Hab 3:19) shifts smoothly from singular ‘my’ to plural ‘we/our’, drawing the temple musicians and congregation of בֵּית יְהוָה (‘the house of Yahweh’) into enduring royal thanksgiving."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "ISA-38-P3",
+      "is_poetry": false,
+      "analytical": "And Isaiah said, “Let them take a cake of figs and rub [it] upon the boil, so that he may live.”",
+      "literary": "Now Isaiah had said, “Let them take a cake of pressed figs and rub it on the boil, so that he may recover.”",
+      "dynamic": "Now Isaiah had instructed them, “Take a poultice of pressed figs and spread it over the boil, so that he may recover.”",
+      "exegetical_note": "Structural transposition note: vv. 21–22 appear here as a brief retrospective coda following Hezekiah’s psalm, whereas parallel 2 Kgs 20:7–8 narrates the fig poultice and sign request earlier, right after Yahweh’s promise of fifteen added years (2 Kgs 20:6) and prior to the shadow sign (2 Kgs 20:9–11). Treating wayyiqtol וַיֹּאמֶר with pluperfect background force (‘had said’) reflects this literary arrangement. דְּבֶלֶת תְּאֵנִים (‘a cake of pressed figs’, H1690 + H8384; Swete LXX παλάθην ἐκ σύκων) was an established ancient Near Eastern poultice applied (hapax Qal וְיִמְרְחוּ, מָרַח H4799, ‘rub / smear / plaster’) to הַשְּׁחִין (‘the boil / inflamed ulcer’, H7822)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "ISA-38-P3",
+      "is_poetry": false,
+      "analytical": "And Hezekiah said, “What [is the] sign that I will go-up [to the] house of YHWH?”",
+      "literary": "Hezekiah also had asked, “What is the sign that I will go up to the house of Yahweh?”",
+      "dynamic": "Hezekiah had also asked, “What sign will show that I will go up to the temple of Yahweh again?”",
+      "exegetical_note": "Matches 2 Kgs 20:8 in compressed form (omitting ‘that Yahweh will heal me and on the third day’) and echoes the psalm’s closing goal in v. 20 (בֵּית יְהוָה ‘the house of Yahweh’, H3068). Notice Swete’s Septuagint converts Hezekiah’s question into an affirmative statement: Τοῦτο σημεῖον πρὸς Ἑζεκίαν ὅτι ἀναβήσομαι εἰς τὸν οἶκον τοῦ θεοῦ (‘This is a sign to Hezekiah that I will go up to the house of God’)."
+    }
+  ]
+}

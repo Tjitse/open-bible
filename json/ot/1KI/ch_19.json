@@ -1,0 +1,218 @@
+{
+  "book_code": "1KI",
+  "book_name": "1 Kings",
+  "chapter": 19,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1KI-19-P1",
+      "title": "Elijah Flees to Horeb",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "1KI-19-P2",
+      "title": "Yahweh Appears to Elijah at Horeb",
+      "start_verse": 9,
+      "end_verse": 18
+    },
+    {
+      "id": "1KI-19-P3",
+      "title": "The Call of Elisha",
+      "start_verse": 19,
+      "end_verse": 21
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1KI-19-P1",
+      "is_poetry": false,
+      "analytical": "And Ahab told Jezebel all that Elijah had done, and all [about] how he had killed all the prophets with the sword.",
+      "literary": "And Ahab told Jezebel all that Elijah had done, and how he had killed all the prophets with the sword.",
+      "dynamic": "When Ahab returned, he told Jezebel everything Elijah had done, including how he had put all the prophets of Baal to death with the sword.",
+      "exegetical_note": "WLC paragraph start (first of 2 in ch. 19: vv. 1, 15). Chapter 19 overview: 21 prose verses (all prose with 0 poetic lines), 371 WLC tokens, 12× H3068 (vv. 4, 7, 9, 10, 11 [5×], 12, 14, 15), 4× H430 (v. 2 plural ‘gods,’ vv. 8, 10, 14 Israel’s God), 1 Masoretic Ketiv/Qere pair (v. 4), and 21/21 Swete LXX (3 Kingdoms, Codex Vaticanus [B]) aligned. No Qumran Dead Sea Scrolls fragments are extant for 1 Kings 19. Notice Ahab tells Jezebel what Elijah—not Yahweh—had done (omitting the heavenly fire and Israel’s confession, 18:38–39). MT doubles כָּל־אֲשֶׁר (‘all that ... and all how’) and specifies ‘all the prophets’ (Swete LXX adds γυναικὶ αὐτοῦ ‘his wife’ and omits the second ‘all’). Honors locked עָשָׂה (H6213)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1KI-19-P1",
+      "is_poetry": false,
+      "analytical": "Then Jezebel sent a messenger to Elijah, saying, “Thus may [the] gods do, and thus may they add, if about [this] time tomorrow I do not make your life [soul] like [the] life [soul] of one of them!”",
+      "literary": "Then Jezebel sent a messenger to Elijah, saying, “So may the gods do to me, and more also, if I do not make your life as the life of one of them by this time tomorrow.”",
+      "dynamic": "So Jezebel sent a messenger to Elijah with this threat: “May the gods strike me down and worse if by this time tomorrow I have not made your life like the life of one of those dead prophets!”",
+      "exegetical_note": "Jezebel’s furious imprecatory oath pairs אֱלֹהִים (H430) with plural jussives bearing archaic paragogic nun—יַעֲשׂוּן (‘may they do,’ locked עָשָׂה H6213) and יוֹסִפוּן (‘may they add,’ יָסַף H3254)—demanding plural ‘the gods’ across all tiers to preserve her polytheistic Sidonian voice (contrast Swete LXX singular ὁ θεός, plus its dramatic opening expansion Εἰ σὺ εἶ Ἠλειοὺ καὶ ἐγὼ Ἰεζάβελ ‘If you are Elijah and I am Jezebel’). Notably, MT omits לִי (‘to me’) after יַעֲשׂוּן (supplied by Swete μοι). Honors locked נֶפֶשׁ (H5315, ‘life [soul]’). Notice the narrative irony of מַלְאָךְ (‘messenger,’ H4397): Jezebel’s lethal messenger in v. 2 will be answered by Yahweh’s life-sustaining messenger/angel in vv. 5 and 7."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1KI-19-P1",
+      "is_poetry": false,
+      "analytical": "And he saw, and he arose and went for his life [soul], and came [to] Beersheba, which [belongs] to Judah, and left his attendant there.",
+      "literary": "And when he saw this, he arose and fled for his life and came to Beersheba, which belongs to Judah, and left his servant there.",
+      "dynamic": "Seeing the danger, Elijah got up and fled for his life. He traveled south to Beersheba in Judah and left his attendant there.",
+      "exegetical_note": "Noted vocalization crux: MT/WLC points וַיַּרְא (wayyarʾ, Qal wayyiqtol of רָאָה H7200, ‘and he saw,’ i.e., saw the situation and Jezebel’s unrepentant power), whereas several Hebrew manuscripts, Swete LXX (καὶ ἐφοβήθη), Syriac Peshitta, and Vulgate read וַיִּירָא (wayyîrāʾ, from יָרֵא H3372, ‘and he was afraid’). Primary tiers faithfully follow MT/WLC (‘saw’) while noting the closely aligned consonantal variant. Overrides automated gloss ‘Leb Qamay’ on וַיָּקָם (קוּם H6965, ‘arose’). The phrase אֶל־נַפְשׁוֹ (‘for/on behalf of his life,’ locked נֶפֶשׁ H5315) expresses urgent flight to Beersheba (בְּאֵר שֶׁבַע, H884) in the southern kingdom of Judah, safely beyond Ahab’s jurisdiction."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1KI-19-P1",
+      "is_poetry": false,
+      "analytical": "And he himself went into the wilderness a day’s journey, and came and sat under one broom-tree; and he asked [for] his life [soul] to die, and said, “Enough! Now, YHWH, take my life [soul], for no better [am] I than my fathers.”",
+      "literary": "But he himself went a day’s journey into the wilderness, and came and sat beneath a single broom tree. There he asked that he might die, saying, “It is enough! Now, Yahweh, take my life, for I am no better than my fathers.”",
+      "dynamic": "Then he himself went a full day’s journey into the wilderness and sat down under a lone broom bush. There he prayed to die: “I have had enough, Yahweh! Take my life now, for I am no better than my ancestors.”",
+      "exegetical_note": "Contains H3068 #1 of 12 (יְהוָה). Sole Masoretic Ketiv/Qere pair in ch. 19: Ketiv writes feminine אחת (‘one’) while Qere reads masculine אֶחָד (‘one,’ matching v. 5 without K/Q), reflecting the variable grammatical gender of רֹתֶם (H7574, the desert white broom shrub Retama raetam, transliterated ῥαθμέν in Swete LXX; not a juniper); primary tiers follow Qere. Strictly overrides two automated gloss traps: בַּמִּדְבָּר (מִדְבָּר I H4057, ‘wilderness,’ glossed ‘mouth’ [מִדְבָּר II]) and רַב (H7227, ‘enough,’ glossed ‘chief’). Honors locked נֶפֶשׁ (H5315, twice) and טוֹב (H2896, ‘better/good’). Elijah’s exhausted death-wish echoes Moses (Num 11:15) and anticipates Jonah (Jonah 4:3, 8)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1KI-19-P1",
+      "is_poetry": false,
+      "analytical": "And he lay-down and slept under one broom-tree; and behold, this—an angel [messenger] touching him! And he said to him, “Arise, eat!”",
+      "literary": "He lay down and slept beneath a broom tree. Suddenly an angel touched him and said to him, “Rise and eat.”",
+      "dynamic": "Then he lay down and fell asleep beneath the broom bush. Suddenly an angel touched him and said, “Get up and eat!”",
+      "exegetical_note": "Notice MT repeats תַּחַת רֹתֶם אֶחָד (‘under one broom-tree,’ masculine אֶחָד matching the Qere of v. 4; Swete generalizes ὑπὸ φυτόν ‘under a plant’). Vivid presentation particle וְהִנֵּה־זֶה (‘and behold, look!’) introduces מַלְאָךְ (‘an angel/messenger,’ H4397; Swete indefinite τις ‘someone’), explicitly identified in v. 7 as the angel of Yahweh. Overrides automated gloss ‘Leb Qamay’ on קוּם (H6965, ‘arise’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1KI-19-P1",
+      "is_poetry": false,
+      "analytical": "And he looked, and behold, at his head [was] a bread-cake of glowing-stones and a jug of water! So he ate and drank, and returned and lay-down.",
+      "literary": "He looked, and there at his head lay a loaf baked on glowing stones and a jug of water. So he ate and drank, and lay down again.",
+      "dynamic": "Elijah looked around, and right by his head was a loaf of bread baked on hot stones and a jar of water. He ate and drank, then lay back down to sleep.",
+      "exegetical_note": "Locative noun מְרַאֲשֹׁתָיו (H4763, ‘at his head-place,’ cf. Gen 28:11; 1 Sam 26:7) highlights tender personal care. עֻגַת רְצָפִים (‘a bread-cake of glowing stones/coals,’ עֻגָה H5692 + רֶצֶף H7529; Swete ἐνκρυφίας ὀλυρείτης ‘spelt cake baked in ashes’) and צַפַּחַת מָיִם (‘a jug/jar of water,’ H6835, same vessel noun as the widow’s oil jug in 17:12–16) show Yahweh gently ministering to Elijah’s physical exhaustion before speaking a single word of correction. Auxiliary verb וַיָּשָׁב (‘and he returned,’ שׁוּב H7725) expresses repetition (‘lay down again’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1KI-19-P1",
+      "is_poetry": false,
+      "analytical": "And [the] angel [messenger] of YHWH returned a second-time and touched him and said, “Arise, eat, because too-great for you [is] the journey.”",
+      "literary": "And the angel of Yahweh came again a second time and touched him and said, “Rise and eat, for the journey is too great for you.”",
+      "dynamic": "Then the angel of Yahweh came back a second time, touched him, and said, “Get up and eat, because the journey ahead is too much for you.”",
+      "exegetical_note": "Contains H3068 #2 of 12 (יְהוָה). Honors locked compound מַלְאַךְ יְהוָה (H4397 + H3068, ‘angel [messenger] of YHWH’ in OAV, ‘angel of Yahweh’ in OLV/ODV; Swete ὁ ἄγγελος Κυρίου). Overrides automated glosses ‘Leb Qamay’ on קוּם (H6965, ‘arise’) and ‘chief’ on רַב (H7227, here comparative רַב מִמְּךָ ‘too great/much for you’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1KI-19-P1",
+      "is_poetry": false,
+      "analytical": "So he arose and ate and drank, and went in [the] strength of that meal forty days and forty nights as-far-as [the] mountain of the God, Horeb.",
+      "literary": "So he rose and ate and drank, and went in the strength of that food forty days and forty nights to Horeb, the mount of God.",
+      "dynamic": "So Elijah got up, ate, and drank. Strengthened by that meal, he traveled forty days and forty nights until he reached Horeb, the mountain of God.",
+      "exegetical_note": "Strictly overrides two automated gloss traps: וַיָּקָם (קוּם H6965, ‘arose,’ glossed ‘Leb Qamay’) and בְּכֹחַ (כֹּחַ I H3581, ‘strength,’ glossed ‘chameleon’ [כֹּחַ II]). Hapax noun הָאֲכִילָה (H396, ‘meal/eating’) sustains Elijah for אַרְבָּעִים יוֹם וְאַרְבָּעִים לַיְלָה (‘forty days and forty nights’) to הַר הָאֱלֹהִים חֹרֵב (‘the mountain of God, Horeb,’ H430 + H2722; Swete omits ‘of God,’ reading ἕως ὄρους Χωρήβ). Both the forty-day fast and the destination Horeb (Sinai, Exod 3:1; Deut 4:10) deliberately frame Elijah as a new Moses returning to the birthplace of the covenant (Exod 24:18; 34:28; cf. Matt 4:2; 17:3)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1KI-19-P2",
+      "is_poetry": false,
+      "analytical": "And he came there to the cave and spent-the-night there; and behold, [the] word of YHWH [came] to him, and he said to him, “What [is] to you here, Elijah?”",
+      "literary": "There he came to the cave and lodged there. Then the word of Yahweh came to him, and he said to him, “What are you doing here, Elijah?”",
+      "dynamic": "There he entered the cave and spent the night. And the word of Yahweh came to him, asking, “What are you doing here, Elijah?”",
+      "exegetical_note": "Contains H3068 #3 of 12 (יְהוָה). Articular הַמְּעָרָה (‘the cave,’ H4631; Swete τὸ σπήλαιον) evokes the famous cleft of the rock where Moses stood when Yahweh’s glory passed by on Sinai (Exod 33:22). Verb וַיָּלֶן (לוּן I H3885, ‘spent the night / lodged,’ Swete κατέλυσεν) strictly overrides the automated homograph gloss ‘murmur’ (לוּן II). Honors locked דָּבָר (H1697, ‘word of Yahweh’). The probing question מַה־לְּךָ פֹה אֵלִיָּהוּ (‘What is to you here, Elijah?’, repeated verbatim in v. 13) invites Elijah to pour out his complaint."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1KI-19-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “Being-zealous, I have been-zealous for YHWH, God of Hosts, because [the] sons of Israel have forsaken your covenant, your altars they have torn-down, and your prophets they have killed with the sword; and I am left, I alone, and they seek my life [soul] to take it!”",
+      "literary": "He said, “I have been fiercely zealous for Yahweh, the God of Hosts; for the people of Israel have forsaken your covenant, torn down your altars, and killed your prophets with the sword. I alone am left, and they seek my life to take it.”",
+      "dynamic": "Elijah replied, “I have been passionately zealous for Yahweh, the God of Hosts! Yet the Israelites have abandoned your covenant, torn down your altars, and slaughtered your prophets with the sword. I am the only one left, and now they are hunting me down to take my life!”",
+      "exegetical_note": "Contains H3068 #4 of 12 (יְהוָה) and H430 (אֱלֹהֵי). Emphatic Piel infinitive absolute + perfect קַנֹּא קִנֵּאתִי (קָנָא H7065, ‘being zealous, I have been zealous’; Swete Ζηλῶν ἐζήλωκα) invokes the covenant zeal of Phinehas (Num 25:11, 13). Renders the solemn full title יְהוָה אֱלֹהֵי צְבָאוֹת (‘YHWH, God of Hosts’ in OAV, ‘Yahweh, the God of Hosts’ in OLV/ODV; locked צָבָא H6635; Swete τῷ κυρίῳ Παντοκράτορι, cf. 18:15; 19:14). Strictly overrides automated homograph gloss ‘restore; repair’ on עָזְבוּ (עָזַב I H5800, ‘have forsaken’). Honors locked בְּרִית (H1285, ‘covenant,’ omitted by Swete in v. 10 but present in v. 14), מִזְבֵּחַ (H4196, ‘altars’), and נֶפֶשׁ (H5315, ‘life [soul]’). Paul quotes Elijah’s lament directly in Rom 11:3."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1KI-19-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “Go-out and stand on the mountain before YHWH.” And behold, YHWH [was] passing-by! And a great and strong wind [was] tearing-apart mountains and shattering crags before YHWH—not in the wind [was] YHWH; and after the wind, an earthquake—not in the earthquake [was] YHWH;",
+      "literary": "And he said, “Go out and stand on the mountain before Yahweh.” At that moment Yahweh passed by, and a fierce, mighty wind tore the mountains and shattered the crags before Yahweh, yet Yahweh was not in the wind. After the wind came an earthquake, yet Yahweh was not in the earthquake;",
+      "dynamic": "He told him, “Go out and stand on the mountain in the presence of Yahweh.” And just then, Yahweh passed by! A massive, ferocious wind ripped through the mountains and shattered the cliffs before Yahweh, yet Yahweh was not in the wind. After the wind came an earthquake, yet Yahweh was not in the earthquake.",
+      "exegetical_note": "Contains H3068 #5, #6, #7, #8, and #9 of 12 (five occurrences of יְהוָה, all faithfully preserved across every tier). Directly echoes Moses’ theophany at Sinai (Exod 33:22; 34:6), using the exact same verb עֹבֵר (עָבַר H5674, ‘passing by’). Notice the classic Hebrew gender-agreement shift on locked רוּחַ (H7307, ‘wind,’ common gender): feminine adjective גְּדוֹלָה (‘great’) pairs with masculine וְחָזָק (‘and strong’) and masculine Piel participles מְפָרֵק (פָּרַק H6561, ‘tearing apart/rending’) and וּמְשַׁבֵּר (שָׁבַר H7665, ‘shattering’). Crucially, Swete LXX Codex B adds αὔριον (‘tomorrow’) at the opening and suffers a scribal omission of οὐκ before ἐν τῷ πνεύματι Κυρίου (leaving the negative intact before the earthquake and fire)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1KI-19-P2",
+      "is_poetry": false,
+      "analytical": "and after the earthquake, a fire—not in the fire [was] YHWH; and after the fire, a sound of a thin stillness [hush].",
+      "literary": "and after the earthquake a fire, yet Yahweh was not in the fire; and after the fire, the sound of a thin hush.",
+      "dynamic": "After the earthquake came a fire, yet Yahweh was not in the fire either. And after the fire came a soft, hushed murmur.",
+      "exegetical_note": "Contains H3068 #10 of 12 (יְהוָה). One of the most celebrated and subtle phrases in Biblical Hebrew: קוֹל דְּמָמָה דַקָּה, combining קוֹל (H6963, ‘sound / voice’), דְּמָמָה (H1827, ‘hush / stillness / calm silence / whisper,’ occurring only here, Job 4:16, and Ps 107:29), and feminine adjective דַקָּה (H1851, ‘thin / fine / faint / delicate,’ used of fine manna in Exod 16:14 and finely beaten incense in Lev 16:12). Swete LXX renders φωνὴ αὔρας λεπτῆς (‘a sound of a thin/delicate breeze’). The lexical range spans ‘a sound of utter stillness’ to ‘a faint, quiet hush’ or ‘a soft whisper.’ Coming immediately after classic Sinai storm-phenomena (wind, earthquake, fire, cf. Exod 19:16–18) and Carmel’s fire (18:38), the quiet sound prepares Elijah for the spoken divine word (v. 13)—demonstrating that Yahweh’s sovereign work advances not only through dramatic spectacle but also through quiet, persistent faithfulness and speech."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1KI-19-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when Elijah heard [it], that he wrapped his face in his mantle and went-out and stood [at the] entrance of the cave. And behold, to him [came] a voice, and it said, “What [is] to you here, Elijah?”",
+      "literary": "When Elijah heard it, he wrapped his face in his cloak, went out, and stood at the entrance of the cave. Then a voice came to him, saying, “What are you doing here, Elijah?”",
+      "dynamic": "When Elijah heard it, he pulled his cloak over his face, went out, and stood at the mouth of the cave. Then a voice spoke to him: “What are you doing here, Elijah?”",
+      "exegetical_note": "Elijah recognizes Yahweh’s presence instantly upon hearing the thin hush (locked שָׁמַע H8085, ‘heard’). Hiphil וַיָּלֶט (לוּט H3874, ‘wrapped/veiled closely’) with אַדַּרְתּוֹ (אַדֶּרֶת H155, prophetic hairy cloak/mantle; Swete μηλωτῇ ‘sheepskin cloak,’ cf. 2 Kgs 1:8; Zech 13:4) mirrors Moses hiding his face in reverent awe before God at Horeb (Exod 3:6). The identical question from v. 9 now confronts Elijah at the cave’s entrance."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1KI-19-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “Being-zealous, I have been-zealous for YHWH, God of Hosts, because [the] sons of Israel have forsaken your covenant, your altars they have torn-down, and your prophets they have killed with the sword; and I am left, I alone, and they seek my life [soul] to take it!”",
+      "literary": "And he said, “I have been fiercely zealous for Yahweh, the God of Hosts; for the people of Israel have forsaken your covenant, torn down your altars, and killed your prophets with the sword. I alone am left, and they seek my life to take it.”",
+      "dynamic": "Again Elijah answered, “I have been passionately zealous for Yahweh, the God of Hosts! Yet the Israelites have abandoned your covenant, torn down your altars, and slaughtered your prophets with the sword. I am the only one left, and now they are hunting me down to take my life!”",
+      "exegetical_note": "Contains H3068 #11 of 12 (יְהוָה) and H430 (אֱלֹהֵי). Word-for-word repetition of v. 10 (all 25 Hebrew tokens identical!), revealing that Elijah’s despairing assessment remains unchanged until Yahweh unveils his unseen plan and faithful remnant in vv. 15–18. Preserves locked יְהוָה אֱלֹהֵי צְבָאוֹת (‘YHWH, God of Hosts’ / ‘Yahweh, the God of Hosts,’ צָבָא H6635), עָזַב I (H5800, ‘forsaken,’ overriding automated gloss ‘restore’), בְּרִית (H1285, ‘covenant,’ here included in Swete LXX as τὴν διαθήκην σου), מִזְבֵּחַ (H4196), and נֶפֶשׁ (H5315)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1KI-19-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH said to him, “Go, return on your way toward [the] wilderness of Damascus; and when you come, you shall anoint Hazael as king over Aram.",
+      "literary": "And Yahweh said to him, “Go, return on your way to the wilderness of Damascus; and when you arrive, you shall anoint Hazael to be king over Aram.",
+      "dynamic": "Then Yahweh told him, “Go back the way you came, heading toward the wilderness of Damascus. When you get there, anoint Hazael as king over Aram.",
+      "exegetical_note": "WLC paragraph start (second of 2 in ch. 19). Contains H3068 #12 of 12 (יְהוָה). Yahweh answers Elijah’s despair not with rebuke but with a sweeping geopolitical and prophetic commission (vv. 15–18). Directional מִדְבַּרָה דַמָּשֶׂק (‘toward the wilderness of Damascus,’ מִדְבָּר I H4057, strictly overriding automated homograph gloss ‘mouth’ [מִדְבָּר II]) sends Elijah northward again. Uniquely, a prophet of Yahweh is commissioned to anoint (מָשַׁח H4886) a foreign monarch—Hazael (חֲזָאֵל, H2371) over Aram (אֲרָם, H758; Swete Συρίας)—demonstrating Yahweh’s sovereignty over all nations (fulfilled through Elisha in 2 Kgs 8:7–15). Honors locked מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1KI-19-P2",
+      "is_poetry": false,
+      "analytical": "And Jehu son of Nimshi you shall anoint as king over Israel; and Elisha son of Shaphat from Abel-meholah you shall anoint as prophet in your place.",
+      "literary": "And Jehu the son of Nimshi you shall anoint to be king over Israel, and Elisha the son of Shaphat of Abel-meholah you shall anoint to be prophet in your place.",
+      "dynamic": "Also anoint Jehu son of Nimshi as king over Israel, and anoint Elisha son of Shaphat from Abel-meholah to succeed you as prophet.",
+      "exegetical_note": "Completes the threefold succession: Jehu son (i.e., descendant/grandson via Jehoshaphat, 2 Kgs 9:2) of Nimshi will overthrow Ahab’s dynasty and eradicate Baal worship in Israel (2 Kgs 9–10), while Elisha son of Shaphat (אֱלִישָׁע H477, ‘My God is salvation’) from Abel-meholah (אָבֵל מְחוֹלָה, H65, in the Jordan Valley, cf. 4:12; Judg 7:22) will succeed Elijah directly (תַּחְתֶּיךָ ‘in your place’). The verb מָשַׁח (‘anoint,’ H4886) here covers both literal anointing (Jehu via Elisha’s envoy in 2 Kgs 9:1–6) and prophetic commissioning (Elisha via Elijah’s mantle in v. 19). Honors locked מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1KI-19-P2",
+      "is_poetry": false,
+      "analytical": "And it shall be [that] the one escaping from [the] sword of Hazael, Jehu shall put-to-death; and the one escaping from [the] sword of Jehu, Elisha shall put-to-death.",
+      "literary": "And the one who escapes from the sword of Hazael shall Jehu put to death; and the one who escapes from the sword of Jehu shall Elisha put to death.",
+      "dynamic": "Anyone who escapes the sword of Hazael will be put to death by Jehu, and anyone who escapes the sword of Jehu will be put to death by Elisha.",
+      "exegetical_note": "A terse, rhythmic judgment triad: Niphal participles הַנִּמְלָט (מָלַט H4422, ‘the one escaping’) pair with Hiphil יָמִית (מוּת H4191, ‘shall put to death’), assuring Elijah that Ahab’s apostate house and Baal’s cult will face inescapable covenant justice—with Elisha executing judgment through the prophetic word (cf. 2 Kgs 2:24; Hos 6:5)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1KI-19-P2",
+      "is_poetry": false,
+      "analytical": "Yet I will leave in Israel seven thousand—all the knees that have not bowed to the Baal, and every mouth that has not kissed him.”",
+      "literary": "Yet I will leave seven thousand in Israel, all the knees that have not bowed to Baal, and every mouth that has not kissed him.”",
+      "dynamic": "Yet I will preserve seven thousand people in Israel—every knee that has not bowed down to Baal, and every mouth that has not kissed his image.”",
+      "exegetical_note": "Closes Yahweh’s speech (begun in v. 15) by overturning Elijah’s despairing claim ‘I alone am left’ (vv. 10, 14). Hiphil first-person וְהִשְׁאַרְתִּי (שָׁאַר H7604, ‘yet I will leave / have preserved as a remnant’) stands directly behind Paul’s first-person citation in Rom 11:4 (κατέλιπον ἐμαυτῷ ἑπτακισχιλίους ἄνδρας), where it grounds the doctrine of the gracious remnant (contrast Swete LXX Codex B second-person καταλείψεις ‘you shall leave’). Strictly overrides automated homograph gloss ‘handle; be equipped with’ on נָשַׁק (נָשַׁק I H5401, ‘kissed,’ referring to cultic homage of kissing an idol’s image or blowing a kiss to it, cf. Hos 13:2; Job 31:27; Swete προσεκύνησεν ‘worshiped’). Honors locked בַּעַל (H1168)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1KI-19-P3",
+      "is_poetry": false,
+      "analytical": "So he went from there and found Elisha son of Shaphat, and he [was] plowing [with] twelve yoke [of oxen] before him, and he [was] with the twelfth; and Elijah passed-over to him and cast his mantle toward him.",
+      "literary": "So he departed from there and found Elisha the son of Shaphat, who was plowing with twelve yoke of oxen in front of him, and he was with the twelfth. Elijah passed by him and cast his cloak upon him.",
+      "dynamic": "So Elijah left Horeb and found Elisha son of Shaphat plowing a field. Twelve teams of oxen were working ahead of him, and he himself was driving the twelfth pair. Elijah walked over to him and threw his prophetic cloak over his shoulders.",
+      "exegetical_note": "Strictly overrides automated homograph gloss ‘be silent; dumb’ on Qal participle חֹרֵשׁ (חָרַשׁ I H2790, ‘plowing’; Swete ἠροτρία ἐν βουσίν). Plowing with twelve yoke/pairs of oxen (שְׁנֵים־עָשָׂר צְמָדִים, צֶמֶד H6776, eleven teams worked by servants ahead of Elisha’s own twelfth) shows that Shaphat’s estate was substantial, making Elisha’s immediate sacrifice in v. 21 all the more striking. Throwing his אַדֶּרֶת (‘mantle/cloak,’ H155, same cloak from v. 13; Swete μηλωτήν) toward Elisha (MT אֵלָיו ‘toward/to him,’ H413, often interchanging with עָלָיו ‘upon him’ in Kings; Swete ἐπ᾽ αὐτόν) performs a symbolic investiture of prophetic adoption and succession (cf. 2 Kgs 2:8, 13–14)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1KI-19-P3",
+      "is_poetry": false,
+      "analytical": "And he forsook the cattle and ran after Elijah and said, “Let me kiss, please, my father and my mother, and I will go after you.” And he said to him, “Go, return! For what have I done to you?”",
+      "literary": "And he left the oxen and ran after Elijah and said, “Let me kiss my father and my mother, and then I will follow you.” And he said to him, “Go, return; for what have I done to you?”",
+      "dynamic": "Elisha immediately left the oxen, ran after Elijah, and asked, “Please let me kiss my father and mother goodbye, and then I will follow you.” “Go back,” Elijah replied, “for what have I done to stop you?”",
+      "exegetical_note": "Critical morphological note: לָךְ (‘to you’) is a pausal 2ms pronominal suffix addressed by Elijah to Elisha (sometimes mis-tagged as 2fs in digital morphology). Strictly overrides two automated homograph glosses: וַיַּעֲזֹב (עָזַב I H5800, ‘left/forsook,’ glossed ‘restore; repair’) and cohortative אֶשְּׁקָה (נָשַׁק I H5401, ‘let me kiss,’ glossed ‘handle; be equipped with’; Swete omits ‘and my mother’). Elijah’s enigmatic reply לֵךְ שׁוּב כִּי מֶה־עָשִׂיתִי לָךְ (‘Go, return! For what have I done to you?’) neither cancels the call nor detains Elisha: it grants permission to bid his parents farewell while underscoring that the decision to answer Yahweh’s call rests freely upon Elisha (contrast Jesus’ heightened demand in Luke 9:61–62). Honors locked עָשָׂה (H6213)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1KI-19-P3",
+      "is_poetry": false,
+      "analytical": "So he returned from [following] after him, and took the yoke of the cattle and slaughtered it, and with [the] equipment of the cattle he boiled them—the flesh—and gave [it] to the people, and they ate. Then he arose and went after Elijah and ministered to him.",
+      "literary": "And he returned from following him and took the yoke of oxen and sacrificed them, and boiled their flesh with the gear of the oxen, and gave it to the people, and they ate. Then he rose, went after Elijah, and served him.",
+      "dynamic": "So Elisha turned back from following him, took his pair of oxen, and slaughtered them. Using the wooden plowing gear for firewood, he cooked the meat and served a farewell meal to his people, and they ate. Then he got up, followed Elijah, and became his attendant.",
+      "exegetical_note": "Decisive, wholehearted discipleship: Elisha slaughters his own yoke of oxen (צֶמֶד הַבָּקָר, H6776 + H1241; Swete pluralizes τὰ ζεύγη) and burns the wooden plowing yoke and tackle (בִּכְלִי הַבָּקָר, כְּלִי H3627, ‘equipment/gear,’ cf. 2 Sam 24:22) to boil the meat (locked בָּשָׂר H1320, ‘flesh,’ with anticipatory 3mp suffix on Piel בִּשְּׁלָם ‘boiled them’ referring to the oxen) for a communal farewell feast—permanently burning his bridges to his former livelihood. Strictly overrides automated glosses ‘kinsman’ on לָעָם (עָם H5971, ‘to the people’) and ‘Leb Qamay’ on וַיָּקָם (קוּם H6965, ‘arose’). Concludes with Piel וַיְשָׁרְתֵהוּ (שָׁרַת H8334, ‘ministered to / served him,’ Swete ἐλειτούργει), deliberately recalling Joshua’s devoted apprenticeship to Moses (Exod 24:13; 33:11; Josh 1:1)."
+    }
+  ]
+}

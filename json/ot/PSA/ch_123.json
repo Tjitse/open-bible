@@ -1,0 +1,53 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 123,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-123-P1",
+      "title": "Eyes Lifted in Humble Dependence for Yahweh’s Mercy",
+      "start_verse": 1,
+      "end_verse": 4
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-123-P1",
+      "is_poetry": true,
+      "analytical": "A song of the ascents.\nTo you I have lifted-up my eyes,\nyou-who-sit-enthroned in the heavens!",
+      "literary": "A song of ascents.\nToward you I raise my eyes,\nyou who dwell enthroned in the heavens!",
+      "dynamic": "A pilgrim song of ascent.\nI lift my eyes directly to you,\nyou who reign enthroned in heaven!",
+      "exegetical_note": "Masoretic paragraph start; MT 123:1 = EV 123:1 (Category B inline heading + opening poetry; MT=EV 1:1 throughout, Swete 122:1–4 shifts by −1: ᾨδὴ τῶν ἀναβαθμῶν. Πρὸς σὲ ἦρα τοὺς ὀφθαλμούς μου, τὸν κατοικοῦντα ἐν τῷ οὐρανῷ.). Chapter 123 overview: 4 poetic verses (41 WLC tokens), 2 occurrences of H3068 יְהוָה (vv. 2, 3), and 1 WLC textual note n=q at v. 4. Echoes the eye-lifting motif of Ps 121:1 (נָשָׂאתִי אֶת־עֵינַי, H5375 + H5869—override OSHB ‘spring’!), now directing gaze straight to the heavenly throne. Articular participle הַיֹּשְׁבִי (יָשַׁב ‘sit enthroned,’ H3427) bears the archaic poetic linking vowel -î (hireq compaginis, cf. Ps 113:5–9; 114:8)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-123-P1",
+      "is_poetry": true,
+      "analytical": "Behold, like [the] eyes of servants to [the] hand of their masters,\nlike [the] eyes of a maidservant to [the] hand of her mistress,\nso [are] our eyes to YHWH our God,\nuntil he is-gracious to us.",
+      "literary": "Look: as the eyes of servants watch their masters’ hand,\nas the eyes of a maidservant watch her mistress’s hand,\nso our eyes turn toward Yahweh our God,\nuntil he shows us favor.",
+      "dynamic": "Just as servants keep their eyes fixed on their masters’ hand,\nand just as a servant girl watches the hand of her mistress,\nso our eyes remain fixed on Yahweh our God,\nwaiting until he extends his mercy to us.",
+      "exegetical_note": "MT 123:2 = EV 123:2; Swete 122:2 (ἰδοὺ ὡς ὀφθαλμοὶ δούλων εἰς χεῖρας τῶν κυρίων αὐτῶν, ὡς ὀφθαλμοὶ παιδίσκης εἰς χεῖρας τῆς κυρίας αὐτῆς, οὕτως οἱ ὀφθαλμοὶ ἡμῶν πρὸς Κύριον τὸν θεὸν ἡμῶν, ἕως οὗ οἰκτειρῆσαι ἡμᾶς.). First of 2 occurrences of H3068 יְהוָה in ch. 123, widening the individual voice of v. 1 into communal ‘our eyes’ (עֵינֵינוּ, H5869—override OSHB ‘spring’; override OSHB ‘forasmuch as’ on כֵּן H3651 and ‘rulers; judges’ on אֱלֹהֵינוּ H430). Gender-inclusive household simile pairs male servants (עֲבָדִים H5650 watching אֲדוֹנֵיהֶם H113) with a maidservant (שִׁפְחָה H8198 watching גְּבִרְתָּהּ H1404)—evoking attentive dependence for provision, protection, and a silent gesture of favor. CRITICAL HOMOGRAPH OVERRIDE: שֶׁיְּחָנֵּנוּ derives from BDB חָנַן I (‘show favor, be gracious,’ H2603, matching Swete οἰκτειρῆσαι), NOT automated OSHB homograph ‘be loathsome’ (חָנַן II, Job 19:17)!"
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-123-P1",
+      "is_poetry": true,
+      "analytical": "Be-gracious to us, YHWH, be-gracious to us,\nfor abundantly we have been-sated [with] contempt.",
+      "literary": "Be gracious to us, Yahweh, be gracious to us,\nfor we have had more than our fill of contempt.",
+      "dynamic": "Show us mercy, Yahweh, show us mercy,\nfor we have endured far too much contempt.",
+      "exegetical_note": "MT 123:3 = EV 123:3; Swete 122:3 (ἐλέησον ἡμᾶς, Κύριε, ἐλέησον ἡμᾶς, ὅτι ἐπὶ πολὺ ἐπληθύνθημεν ἐξουδενώσεως·). Second of 2 occurrences of H3068 יְהוָה in ch. 123. Urgent doubled Qal imperative חָנֵּנוּ ... חָנֵּנוּ (BDB חָנַן I ‘be gracious to us,’ H2603—override OSHB homograph ‘be loathsome’!) picks up שֶׁיְּחָנֵּנוּ from v. 2. Adverbial רַב (‘abundantly, exceedingly,’ H7227—override OSHB ‘chief’) intensifies שָׂבַעְנוּ בוּז (‘we have been sated with contempt,’ H7646 + H937; cf. Neh 3:36 [EV 4:4])."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-123-P1",
+      "is_poetry": true,
+      "analytical": "Abundantly has our soul been-sated for-itself\n[with] the derision of those-at-ease,\nthe contempt of the proud.",
+      "literary": "Our soul has had far more than its fill\nof the mockery of the complacent,\nof the contempt of the arrogant.",
+      "dynamic": "Our spirits are utterly exhausted\nby the ridicule of the self-satisfied,\nby the scorn of the arrogant.",
+      "exegetical_note": "MT 123:4 = EV 123:4; Swete 122:4 (ἐπὶ πλεῖον ἐπληθύνθη ἡ ψυχὴ ἡμῶν· τὸ ὄνειδος τοῖς εὐθηνοῦσιν καὶ ἡ ἐξουδένωσις τοῖς ὑπερηφάνοις.). Escalates v. 3 with adverbial רַבַּת (‘far too much,’ H7227—override OSHB ‘chief’; cf. Ps 120:6) and reflexive dative שָׂבְעָה־לָּהּ נַפְשֵׁנוּ (‘our soul has been sated for itself,’ H7646 + H5315). Syntactically compressed apposition הַלַּעַג הַשַּׁאֲנַנִּים (‘the derision of the complacent/at-ease,’ H3933 + H7600, with the article retained on the head noun) parallels הַבּוּז לִגְאֵיוֹנִים (‘the contempt of the proud,’ H937 + H1349). Special WLC textual note (n=q): Codex Leningradensis (L) and WLC print the single word לִגְאֵיוֹנִים (‘of the proud,’ OT hapax H1349, corroborated by Swete τοῖς ὑπερηφάνοις) with no Masoretic Ketiv/Qere tag, whereas BHS marks a Ketiv/Qere dividing it into two words (לִגְאֵי יוֹנִים, ‘of the proud oppressors’); WLC explicitly follows Codex L against BHS."
+    }
+  ]
+}

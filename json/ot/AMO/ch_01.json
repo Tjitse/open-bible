@@ -1,0 +1,182 @@
+{
+  "book_code": "AMO",
+  "book_name": "Amos",
+  "chapter": 1,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "AMO-01-P1",
+      "title": "Superscription and the Roaring of Yahweh from Zion",
+      "start_verse": 1,
+      "end_verse": 2
+    },
+    {
+      "id": "AMO-01-P2",
+      "title": "Judgment Against Damascus",
+      "start_verse": 3,
+      "end_verse": 5
+    },
+    {
+      "id": "AMO-01-P3",
+      "title": "Judgment Against Gaza and Philistia",
+      "start_verse": 6,
+      "end_verse": 8
+    },
+    {
+      "id": "AMO-01-P4",
+      "title": "Judgment Against Tyre",
+      "start_verse": 9,
+      "end_verse": 10
+    },
+    {
+      "id": "AMO-01-P5",
+      "title": "Judgment Against Edom",
+      "start_verse": 11,
+      "end_verse": 12
+    },
+    {
+      "id": "AMO-01-P6",
+      "title": "Judgment Against Ammon",
+      "start_verse": 13,
+      "end_verse": 15
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "AMO-01-P1",
+      "is_poetry": false,
+      "analytical": "[The] words of Amos, who was among the sheep-breeders from Tekoa, which he saw concerning Israel in [the] days of Uzziah king of Judah, and in [the] days of Jeroboam son of Joash king of Israel, two years before the earthquake.",
+      "literary": "The words of Amos, who was among the sheep-breeders of Tekoa, which he saw concerning Israel in the days of Uzziah king of Judah and in the days of Jeroboam son of Joash king of Israel, two years before the earthquake.",
+      "dynamic": "These are the messages of Amos, a sheep-breeder from Tekoa, which he received in vision concerning Israel during the reigns of King Uzziah of Judah and King Jeroboam son of Joash of Israel, two years before the earthquake.",
+      "exegetical_note": "Opening Masoretic paragraph setting Amos’s ministry around 760–750 BCE during the overlapping prosperity of Uzziah in Judah (c. 783–742 BCE) and Jeroboam II in Israel (c. 786–746 BCE). Rather than ‘the word of Yahweh,’ the heading reads דִּבְרֵי עָמוֹס (‘words of Amos,’ H1697 + H5986; cf. Jer 1:1), immediately paired with the visionary verb חָזָה (‘saw [in prophetic vision],’ H2372). The rare occupational noun נֹקֵד (‘sheep-breeder / herdsman,’ H5349; attested elsewhere in the Hebrew Bible only of King Mesha of Moab in 2 Kgs 3:4, and cognate with Ugaritic nqd for a guild overseer of temple or royal flocks) portrays Amos as a substantial stockbreeder from תְּקוֹעַ (Tekoa, H8620), a highland village roughly ten miles south of Jerusalem, rather than a destitute wanderer (cf. 7:14). The chronological anchor שְׁנָתַיִם לִפְנֵי הָרָעַשׁ (‘two years before the earthquake,’ H8141 + H7494) recalls a notorious eighth-century seismic catastrophe still remembered centuries later in Zechariah 14:5 and corroborated archaeologically at Hazor, Gezer, and Samaria. Swete Septuagint curiously transliterates or misreads בַנֹּקְדִים as a place name ἐν Ἀκκαρείμ and substitutes ὑπὲρ Ἰερουσαλήμ (‘concerning Jerusalem’) for MT עַל־יִשְׂרָאֵל (‘concerning Israel’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "AMO-01-P1",
+      "is_poetry": true,
+      "analytical": "And he said:\n“YHWH from Zion roars,\nand from Jerusalem he gives [utters] his voice;\nand [the] pastures of the shepherds mourn,\nand [the] top [summit] of Carmel dries-up.”",
+      "literary": "And he said:\n“Yahweh roars from Zion,\nand thunders his voice from Jerusalem;\nthe pastures of the shepherds mourn,\nand the summit of Carmel withers.”",
+      "dynamic": "He declared:\n“Yahweh roars like a lion from Zion,\nand thunders his voice from Jerusalem.\nThe shepherds’ grazing pastures mourn,\nand the lush summit of Mount Carmel dries up.”",
+      "exegetical_note": "Programmatic poetic motto introducing the entire book. Its opening couplet—יְהוָה מִצִּיּוֹן יִשְׁאָג וּמִירוּשָׁלִַם יִתֵּן קוֹלוֹ (‘Yahweh roars from Zion and utters his voice from Jerusalem,’ שָׁאַג H7580 + נָתַן קוֹלוֹ H5414 + H6963)—stands verbatim at Joel 4:16 [EV 3:16], forging an unmistakable canonical seam between Joel and Amos in the Book of the Twelve. The two verbs evoke both a predator lion’s terrifying roar (developed explicitly in 3:4, 8) and the storm-theophany thunder of the divine Warrior (cf. Ps 18:14 [EV 18:13]; Jer 25:30). The second couplet sweeps geographically from south to north: נְאוֹת הָרֹעִים (‘the pastures of the shepherds,’ H4999 + H7462) in Amos’s own southern Judean steppe mourn or wither (אָבַל, H56, carrying both emotional ‘mourn’ and ecological ‘dry up / languish’), all the way to רֹאשׁ הַכַּרְמֶל (‘the summit of Carmel,’ H7218 + H3760), Israel’s proverbially evergreen coastal ridge in the north. Swete Septuagint shifts the vivid Hebrew imperfects into aorists (ἐφθέγξατο ... ἔδωκεν) and renders the roar with the more general verb ‘uttered’."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "AMO-01-P2",
+      "is_poetry": true,
+      "analytical": "Thus has YHWH said:\n“For three transgressions of Damascus,\nand for four, I will not turn it back:\nbecause-of their threshing with iron threshing-sledges\nGilead—",
+      "literary": "Thus says Yahweh:\n“For three transgressions of Damascus,\nand for four, I will not turn it back:\nbecause they threshed Gilead\nwith iron threshing sledges.",
+      "dynamic": "This is what Yahweh says:\n“For three crimes of Damascus,\nand even for four, I will not turn back my sentence:\nbecause they threshed the people of Gilead\nbeneath iron threshing sledges.",
+      "exegetical_note": "Second Masoretic paragraph opening, launching the remarkable eight-nation cycle of Oracles Against the Nations (1:3–2:16). Each oracle opens with the messenger formula כֹּה אָמַר יְהוָה (‘Thus says Yahweh’) and the graded numerical pattern עַל־שְׁלֹשָׁה פִּשְׁעֵי ... וְעַל־אַרְבָּעָה (‘for three transgressions of ... and for four,’ פֶּשַׁע H6588, denoting willful rebellion or grave violation of moral order), a classic Semitic poetic device signaling a full and overflowing cup of guilt that reaches its intolerable climax in the named fourth atrocity. The refrain לֹא אֲשִׁיבֶנּוּ (‘I will not turn it back,’ Hiphil imperfect of שׁוּב H7725 with 3ms suffix) refers either to the irrevocable verdict/roar announced in 1:2 or to Yahweh’s outstretched hand of judgment (cf. 1:8); Swete Septuagint reads a personal object, οὐκ ἀποστραφήσομαι αὐτόν (‘I will not turn away from him’). Damascus’s war crime—threshing Transjordanian Gilead (הַגִּלְעָד, H1568) with בַּחֲרֻצוֹת הַבַּרְזֶל (‘iron-toothed threshing sledges,’ H2742 + H1270; cf. 2 Kgs 10:32–33; 13:7)—pictures brutal military devastation that treated conquered human populations like harvested grain. Swete Septuagint expands the verse under the influence of 1:13, rendering ἔπριζον πρίοσιν σιδηροῖς τὰς ἐν γαστρὶ ἐχούσας (‘they sawed with iron saws the pregnant women’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "AMO-01-P2",
+      "is_poetry": true,
+      "analytical": "so I will send fire into [the] house of Hazael,\nand it will devour [the] citadels [palaces] of Ben-Hadad.",
+      "literary": "So I will send fire upon the house of Hazael,\nand it will devour the citadels of Ben-Hadad.",
+      "dynamic": "Therefore I will send fire against the dynasty of Hazael,\nand it will consume the fortresses of Ben-Hadad.",
+      "exegetical_note": "Introduces the recurring judgment refrain across the foreign oracles: וְשִׁלַּחְתִּי אֵשׁ ... וְאָכְלָה אַרְמְנוֹת (‘I will send fire ... and it will devour the citadels,’ Piel weqatal of שָׁלַח H7971 + אֵשׁ H784 + אָכַל H398 + אַרְמוֹן H759), portraying both divine judgment and the conflagration of siege warfare. Hazael (חֲזָאֵל, H2371; ruled c. 842–800 BCE) and his son and successor Ben-Hadad III (בֶּן־הֲדָד, H1130; 2 Kgs 13:3, 24–25) were the Aramean dynasts who brutally subjugated Israelite Gilead during the ninth century. Throughout chapters 1–2, Swete Septuagint consistently renders אַרְמְנוֹת (‘citadels/fortified palaces’) as θεμέλια (‘foundations’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "AMO-01-P2",
+      "is_poetry": true,
+      "analytical": "And I will break [the] gate-bar of Damascus,\nand I will cut-off [the] inhabitant [enthroned-one] from [the] Valley of Aven,\nand [the] one-holding [the] scepter from Beth-eden;\nand [the] people of Aram will go-into-exile to Kir,”\nsays YHWH.",
+      "literary": "I will shatter the gate bar of Damascus,\nand cut off the ruler from the Valley of Aven,\nand the one who holds the scepter from Beth-eden;\nand the people of Aram will go into exile to Kir,”\nsays Yahweh.",
+      "dynamic": "I will smash the city gate bar of Damascus,\nand cut down the ruler from the Valley of Aven\nand the scepter-bearer from Beth-eden.\nThen the people of Aram will be marched off into exile to Kir,”\nsays Yahweh.",
+      "exegetical_note": "Details the dismantling of Aramean sovereignty from capital to northern frontier. Shattering the בְּרִיחַ (‘gate bar,’ H1280) breaches the city’s final defense. The participle יוֹשֵׁב (‘inhabitant / one sitting [enthroned],’ יָשַׁב H3427) stands in tight poetic parallel with תוֹמֵךְ שֵׁבֶט (‘one holding the scepter,’ H8551 + H7626), highlighting both populace and royal leadership. בִּקְעַת־אָוֶן (‘Valley of Aven,’ H1237 + H206) vocalizes the Beqa Valley (ancient Heliopolis/On, reflected in Swete Septuagint πεδίου Ὤν, ‘Plain of On’) polemically as אָוֶן (‘wickedness/nothingness,’ cf. 5:5). בֵּית עֶדֶן (‘Beth-eden,’ H1004 + H5730) identifies the Aramean kingdom of Bit-Adini along the upper Euphrates (Swete LXX reads φυλὴν ἐξ ἀνδρῶν Χαρράν, ‘a tribe from the men of Haran,’ taking שֵׁבֶט as ‘tribe’). Deportation of Aram to קִירָה (‘to Kir,’ H7024 with directional he) dramatically reverses their ancestral origin noted in Amos 9:7 and was historically fulfilled by Tiglath-pileser III in 732 BCE (2 Kgs 16:9); Swete LXX misreads קִירָה from קָרָא (‘call’) as ἐπίκλητος (‘called/summoned’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "AMO-01-P3",
+      "is_poetry": true,
+      "analytical": "Thus has YHWH said:\n“For three transgressions of Gaza,\nand for four, I will not turn it back:\nbecause-of their exiling a complete exile\nto hand-over to Edom.",
+      "literary": "Thus says Yahweh:\n“For three transgressions of Gaza,\nand for four, I will not turn it back:\nbecause they carried off whole communities into exile\nto hand them over to Edom.",
+      "dynamic": "This is what Yahweh says:\n“For three crimes of Gaza,\nand even for four, I will not turn back my sentence:\nbecause they rounded up entire communities as captives\nand turned them over to Edom.",
+      "exegetical_note": "Third Masoretic paragraph opening, turning southwest from Aram to the Philistine coastal city-state of עַזָּה (Gaza, H5804). Philistia’s climactic atrocity is whole-population slave-raiding: הַגְלוֹתָם גָּלוּת שְׁלֵמָה (‘their exiling a complete exile / whole population,’ Hiphil infinitive of גָּלָה H1540 + cognate noun גָּלוּת H1546 + adjective שְׁלֵמָה H8003, ‘whole/complete’; cf. Joel 4:4–6 [EV 3:4–6]; 2 Chr 21:16–17) in order לְהַסְגִּיר לֶאֱדוֹם (‘to shut up / hand over to Edom,’ Hiphil infinitive of סָגַר H5462). Edom controlled southern trade routes into Arabia, turning abducted border communities into chattel. Remarkably, Swete Septuagint misreads the adjective שְׁלֵמָה (‘complete’) as the proper name Solomon, translating αἰχμαλωσίαν τοῦ Σαλωμών (‘a captivity of Solomon’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "AMO-01-P3",
+      "is_poetry": true,
+      "analytical": "So I will send fire against [the] wall of Gaza,\nand it will devour her citadels [palaces].",
+      "literary": "So I will send fire upon the wall of Gaza,\nand it will devour her citadels.",
+      "dynamic": "Therefore I will send fire against the walls of Gaza,\nand it will consume her fortresses.",
+      "exegetical_note": "Applies the covenant-fire judgment formula specifically to חוֹמַת עַזָּה (‘the wall of Gaza,’ H2346 + H5804), renowned throughout the ancient Levant for its massive mudbrick and stone fortifications guarding the coastal Via Maris into Egypt. Swete Septuagint renders singular חוֹמַת in the plural (τὰ τείχη Γάζης) and אַרְמְנֹתֶיהָ as θεμέλια αὐτῆς (‘her foundations’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "AMO-01-P3",
+      "is_poetry": true,
+      "analytical": "And I will cut-off [the] inhabitant [enthroned-one] from Ashdod,\nand [the] one-holding [the] scepter from Ashkelon;\nand I will turn-back my hand against Ekron,\nand [the] remnant of [the] Philistines will perish,”\nsays Lord YHWH.",
+      "literary": "I will cut off the ruler from Ashdod,\nand the one who holds the scepter from Ashkelon;\nI will turn my hand against Ekron,\nand the remnant of the Philistines will perish,”\nsays the Lord Yahweh.",
+      "dynamic": "I will cut down the ruler from Ashdod\nand the scepter-bearer from Ashkelon;\nI will turn my hand against Ekron,\nand the last remnant of the Philistines will perish,”\nsays the Sovereign Yahweh.",
+      "exegetical_note": "Sweeps through the remaining major cities of the Philistine pentapolis—Ashdod (אַשְׁדּוֹד, H795), Ashkelon (אַשְׁקְלוֹן, H831), and Ekron (עֶקְרוֹן, H6138); the fifth city, Gath, is conspicuously absent, having already been reduced by Hazael and Uzziah (2 Kgs 12:18 [EV 12:17]; 2 Chr 26:6; cf. Amos 6:2). The clause וַהֲשִׁיבוֹתִי יָדִי עַל־עֶקְרוֹן (‘and I will turn my hand against Ekron,’ Hiphil of שׁוּב H7725 + יָד H3027) verbally echoes the oracle refrain לֹא אֲשִׁיבֶנּוּ (‘I will not turn it back’). Here שְׁאֵרִית (‘remnant,’ H7611) appears for the first of three times in Amos (1:8; 5:15; 9:12), signaling that not even a surviving residue of Philistine power will endure. This verse also introduces Amos’s signature sovereign divine title אֲדֹנָי יְהוִה (H136 + H3069, occurring twenty-one times across the book—more than in any other book of the Twelve—where the Masoretes point the Tetragrammaton with the vowels of אֱלֹהִים to avoid reciting ʾădōnāy twice). Swete Septuagint compresses the compound title to simple λέγει Κύριος and again reads שֵׁבֶט as φυλή (‘tribe’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "AMO-01-P4",
+      "is_poetry": true,
+      "analytical": "Thus has YHWH said:\n“For three transgressions of Tyre,\nand for four, I will not turn it back:\nbecause-of their handing-over a complete exile to Edom,\nand they did not remember a covenant of brothers.",
+      "literary": "Thus says Yahweh:\n“For three transgressions of Tyre,\nand for four, I will not turn it back:\nbecause they handed over whole communities of exiles to Edom,\nand did not remember a covenant of brotherhood.",
+      "dynamic": "This is what Yahweh says:\n“For three crimes of Tyre,\nand even for four, I will not turn back my sentence:\nbecause they handed over entire captive communities to Edom,\nand disregarded a treaty of brotherhood.",
+      "exegetical_note": "Fourth Masoretic paragraph opening, shifting northwest to the wealthy Phoenician island-port of צֹר (Tyre, H6865). Tyre shares Gaza’s slave-trafficking indictment (הַסְגִּירָם גָּלוּת שְׁלֵמָה לֶאֱדוֹם, v. 6), compounded by treaty betrayal: וְלֹא זָכְרוּ בְּרִית אַחִים (‘and they did not remember a covenant of brothers,’ זָכַר H2142 + בְּרִית H1285 + אָח H251). In ancient Near Eastern diplomatic parlance, ‘brotherhood’ denoted a parity treaty between allied monarchs—specifically recalling the enduring friendship pact between King Hiram of Tyre and Kings David and Solomon (1 Kgs 5:1–12; 9:11–14, where Hiram calls Solomon ‘my brother’). As in v. 6, Swete Septuagint reads שְׁלֵמָה as τοῦ Σαλωμών (‘captivity of Solomon’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "AMO-01-P4",
+      "is_poetry": true,
+      "analytical": "So I will send fire against [the] wall of Tyre,\nand it will devour her citadels [palaces].”",
+      "literary": "So I will send fire upon the wall of Tyre,\nand it will devour her citadels.”",
+      "dynamic": "Therefore I will send fire against the walls of Tyre,\nand it will consume her fortresses.”",
+      "exegetical_note": "Pronounces the concise fire-judgment formula directly against חוֹמַת צֹר (‘the wall of Tyre,’ H2346 + H6865), omitting the extended closing messenger formula found in the Damascus, Gaza, Ammon, and Moab oracles (the same concise two-verse architecture recurs for Edom in 1:11–12 and Judah in 2:4–5). Despite Tyre’s famed island defenses, its mainland and maritime fortifications later suffered repeated sieges by Assyria, Babylon, and Alexander the Great."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "AMO-01-P5",
+      "is_poetry": true,
+      "analytical": "Thus has YHWH said:\n“For three transgressions of Edom,\nand for four, I will not turn it back:\nbecause-of his pursuing with the sword his brother,\nand he stifled [destroyed] his compassions;\nand his anger tore perpetually,\nand his fury he kept forever.",
+      "literary": "Thus says Yahweh:\n“For three transgressions of Edom,\nand for four, I will not turn it back:\nbecause he pursued his brother with the sword\nand destroyed his own compassion;\nhis anger tore relentlessly,\nand he nursed his fury forever.",
+      "dynamic": "This is what Yahweh says:\n“For three crimes of Edom,\nand even for four, I will not turn back my sentence:\nbecause he hunted down his own brother with the sword\nand choked off every trace of mercy;\nhis anger kept tearing like a wild beast,\nand he clung to his rage without end.",
+      "exegetical_note": "Fifth Masoretic paragraph opening, turning southeast to אֱדוֹם (Edom, H123), Israel’s blood kin descended from Esau (Gen 25:30; 36:1; Deut 23:8 [EV 23:7]; Obad 1:10). Edom’s indictment pairs fraternal violence (רָדְפוֹ בַחֶרֶב אָחִיו, ‘pursuing his brother with the sword,’ H7291 + H2719 + H251) with pitiless emotional cruelty: וְשִׁחֵת רַחֲמָיו (‘and he destroyed/stifled his compassions,’ Piel of שָׁחַת H7843 + plural רַחֲמִים H7356, derived from רֶחֶם ‘womb,’ denoting visceral kinship pity). The predator verb וַיִּטְרֹף (‘and tore [prey],’ טָרַף H2963) depicts Edom’s anger (אַף, H639) mauling Israel לָעַד (‘perpetually,’ H5703), while nursing his fury (עֶבְרָה, H5678) נֶצַח (‘forever,’ H5331; note the archaic 3fs pronominal suffix on שְׁמָרָה, ‘kept it’). Swete Septuagint diverges markedly on three words: rendering רַחֲמָיו as μητέρα ἐπὶ γῆς (‘ravaged a mother on the earth,’ reading רֶחֶם as ‘womb/mother’), misreading לָעַד (‘perpetually’) as לְעֵד (‘for a witness,’ εἰς μαρτύριον), and rendering נֶצַח as εἰς νῖκος (‘to victory’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "AMO-01-P5",
+      "is_poetry": true,
+      "analytical": "So I will send fire into Teman,\nand it will devour [the] citadels [palaces] of Bozrah.”",
+      "literary": "So I will send fire upon Teman,\nand it will devour the citadels of Bozrah.”",
+      "dynamic": "Therefore I will send fire against Teman,\nand it will consume the fortresses of Bozrah.”",
+      "exegetical_note": "Names Edom’s two premier geopolitical centers as a merism for the entire kingdom: תֵּימָן (Teman, H8487, literally ‘south,’ denoting the southern district renowned for wisdom, cf. Obad 1:9; Jer 49:7) and בָּצְרָה (Bozrah, H1224, modern Buseirah in Jordan, Edom’s northern fortified capital). Swete Septuagint transliterates Θαιμάν but turns בָּצְרָה (cognate with בָּצַר, ‘fortify’) into τειχέων αὐτῆς (‘of her walls,’ yielding ‘the foundations of her walls’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "AMO-01-P6",
+      "is_poetry": true,
+      "analytical": "Thus has YHWH said:\n“For three transgressions of [the] sons of Ammon,\nand for four, I will not turn it back:\nbecause-of their ripping-open [the] pregnant-women of Gilead\nin-order to enlarge their border.",
+      "literary": "Thus says Yahweh:\n“For three transgressions of the Ammonites,\nand for four, I will not turn it back:\nbecause they ripped open the pregnant women of Gilead\nin order to enlarge their territory.",
+      "dynamic": "This is what Yahweh says:\n“For three crimes of the Ammonites,\nand even for four, I will not turn back my sentence:\nbecause they ripped open the pregnant women of Gilead\njust to expand their own borders.",
+      "exegetical_note": "Sixth and final Masoretic paragraph opening in chapter 1, moving northward in Transjordan to בְּנֵי־עַמּוֹן (‘the sons of Ammon / Ammonites,’ H1121 + H5983). Ammon’s named atrocity—בִּקְעָם הָרוֹת הַגִּלְעָד (‘ripping open the pregnant women of Gilead,’ Qal infinitive of בָּקַע H1234 + הָרֶה H2030; cf. 2 Kgs 8:12; 15:16; Hos 14:1 [EV 13:16])—was a terror tactic designed to eradicate a conquered people’s future generation לְמַעַן הַרְחִיב אֶת־גְּבוּלָם (‘in order to widen their own border,’ Hiphil of רָחַב H7337 + גְּבוּל H1366). Swete Septuagint aligns closely (ἀνέσχιζον τὰς ἐν γαστρὶ ἐχούσας τῶν Γαλααδειτῶν)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "AMO-01-P6",
+      "is_poetry": true,
+      "analytical": "So I will kindle fire against [the] wall of Rabbah,\nand it will devour her citadels [palaces]\nwith a war-shout in [the] day of battle,\nwith a tempest in [the] day of whirlwind.",
+      "literary": "So I will kindle fire upon the wall of Rabbah,\nand it will devour her citadels\namid a war cry on the day of battle,\namid a tempest on the day of the whirlwind.",
+      "dynamic": "Therefore I will set fire to the walls of Rabbah,\nand it will consume her fortresses\namid battle shouts on the day of war,\namid a raging storm on the day of the whirlwind.",
+      "exegetical_note": "Varies the fire-judgment verb for the only time in the cycle, shifting from שָׁלַח (‘send’) to Hiphil וְהִצַּתִּי (‘I will kindle / set fire to,’ יָצַת H3341) against רַבָּה (Rabbah / Rabbath-ammon, H7237, modern Amman, Jordan). Two intensifying battle-theophany cola follow: בִּתְרוּעָה בְּיוֹם מִלְחָמָה (‘with a war shout on the day of battle,’ H8643 + H4421) and בְּסַעַר בְּיוֹם סוּפָה (‘with a tempest on the day of whirlwind,’ H5591 + H5492), imagery evoking the overwhelming storm-arrival of Yahweh’s wrath. Swete Septuagint reads the final clause as καὶ σεισθήσεται ἐν ἡμέραις συντελείας αὐτῆς (‘and she shall be shaken in the days of her consummation’), taking סַעַר as shaking and סוּפָה as ‘end’ (from סוּף)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "AMO-01-P6",
+      "is_poetry": true,
+      "analytical": "And their king will go into exile,\nhe and his officials together,”\nsays YHWH.",
+      "literary": "And their king will go into exile,\nhe and his officials together,”\nsays Yahweh.",
+      "dynamic": "Then their king will be marched off into exile,\nhe and his royal officials together,”\nsays Yahweh.",
+      "exegetical_note": "Seals the Ammonite oracle with royal deportation (הָלַךְ ... בַּגּוֹלָה, ‘go into exile,’ H1980 + H1473). The Masoretic Text vocalizes מַלְכָּם as malkām (‘their king,’ H4428 + 3mp suffix), pairing smoothly with הוּא וְשָׂרָיו יַחְדָּו (‘he and his officials/princes together,’ H8269 + H3162). Because the same consonants also spell מִלְכֹּם (Milcom, the national deity of Ammon, cf. 1 Kgs 11:5, 33; Jer 49:1, 3), ancient witnesses including the Syriac Peshitta and Latin Vulgate read the god’s name, while Swete Septuagint expands to οἱ βασιλεῖς αὐτῆς ... οἱ ἱερεῖς αὐτῶν καὶ οἱ ἄρχοντες αὐτῶν (‘her kings ... their priests and their rulers,’ harmonizing with Jer 49:3). Retaining Masoretic ‘their king’ preserves the exact vocalization while noting the biting double resonance with Ammon’s patron god."
+    }
+  ]
+}

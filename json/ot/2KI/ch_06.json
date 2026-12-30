@@ -1,0 +1,326 @@
+{
+  "book_code": "2KI",
+  "book_name": "2 Kings",
+  "chapter": 6,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2KI-06-P1",
+      "title": "The Floating Iron Axe Head",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "2KI-06-P2",
+      "title": "Elisha and the Aramean Army at Dothan",
+      "start_verse": 8,
+      "end_verse": 23
+    },
+    {
+      "id": "2KI-06-P3",
+      "title": "The Siege and Famine of Samaria",
+      "start_verse": 24,
+      "end_verse": 33
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2KI-06-P1",
+      "is_poetry": false,
+      "analytical": "Now [the] sons of the prophets said to Elisha, “Behold, please, the place where we [are] dwelling there before you [is] too-narrow for us.",
+      "literary": "Now the sons of the prophets said to Elisha, “See now, the place where we dwell under your charge is too cramped for us.",
+      "dynamic": "One day the company of prophets said to Elisha, “Look, the quarters where we meet and live with you are too small for us.",
+      "exegetical_note": "WLC paragraph start (first of 3 in ch. 6: vv. 1, 8, 24). Chapter 6 overview: 33 prose verses (all prose with 0 poetic lines), 528 WLC tokens, 8× H3068 (vv. 17 [2×], 18, 20 [2×], 27, 33 [2×]), 5× H430 (vv. 6, 9, 10, 15, 31), 0× H136, 2 Masoretic Ketiv/Qere pairs (vv. 10, 25), 5 genuine 2fs suffix tokens (vv. 27 [2×], 28 [2×], 29) vs 1 pausal 2ms form (v. 7), 33/33 Swete LXX (4 Kingdoms, Codex Vaticanus [B], kaige recension) aligned, and 1 Qumran Dead Sea Scrolls extant verse (6QpapKgs [6Q4], v. 32 only). Strictly overrides homograph gloss ‘pebble; flint’ on צַר (H6862a, ‘narrow / cramped,’ with comparative מִמֶּנּוּ ‘too cramped for us,’ Swete στενὸς ἀφ᾽ ἡμῶν). Participle יֹשְׁבִים ... לְפָנֶיךָ (‘sitting/dwelling before you,’ compare 4:38) depicts prophetic disciples studying and living under their master’s guidance."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2KI-06-P1",
+      "is_poetry": false,
+      "analytical": "Let us go, please, as-far-as the Jordan, and let us take from there each-man one beam, and let us make for ourselves there a place to dwell there.” And he said, “Go.”",
+      "literary": "Let us go to the Jordan, each man taking a single beam from there, and make a place there where we may dwell.” And he answered, “Go.”",
+      "dynamic": "Let us go down to the Jordan River, where each of us can cut a timber beam, and let us build a larger place there to live.” Elisha answered, “Go ahead.”",
+      "exegetical_note": "Chain of three cohortatives נֵלְכָה ... וְנִקְחָה ... וְנַעֲשֶׂה (‘let us go... let us take... let us make,’ honoring locked עָשָׂה H6213) expresses eager communal initiative. Distributive אִישׁ (‘each man,’ literalized by Swete kaige as ἀνὴρ εἷς) pairs with קוֹרָה אֶחָת (‘one beam/rafter,’ H6982, Swete δοκὸν μίαν) harvested from the lush gallery forest bordering the Jordan Valley."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2KI-06-P1",
+      "is_poetry": false,
+      "analytical": "And the one said, “Be-pleased, please, and go with your servants.” And he said, “I will go.”",
+      "literary": "Then one of them said, “Please be willing to go with your servants.” And he answered, “I will go.”",
+      "dynamic": "Then one of them asked, “Please come along with your servants.” “I will go,” Elisha replied.",
+      "exegetical_note": "Polite Hiphil imperative הוֹאֶל נָא (יָאַל H2974, ‘please consent / be willing,’ compare 5:23; Swete Ἐπιεικῶς) reflects deep deference toward the master (honoring locked עֶבֶד H5650 ‘servants’). Explicit pronoun אֲנִי אֵלֵךְ (‘I myself will go,’ Swete Ἐγὼ πορεύσομαι) underscores Elisha’s ready solidarity with his humble disciples."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2KI-06-P1",
+      "is_poetry": false,
+      "analytical": "So he went with them; and they came to-the-Jordan and cut-down the trees.",
+      "literary": "So he went with them. When they came to the Jordan, they began cutting down trees.",
+      "dynamic": "So he went with them. When they reached the Jordan River, they began felling trees.",
+      "exegetical_note": "Directive he ending on הַיַּרְדֵּנָה (‘toward/to the Jordan’) leads directly into Qal wayyiqtol וַיִּגְזְרוּ (גָּזַר H1504, ‘cut/severed,’ Swete imperfect ἔτεμνον ‘were cutting down’) of timber along the riverbanks."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2KI-06-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, [as] the one [was] felling the beam, that the iron fell into the waters; and he cried-out and said, “Alas, my master! For it [was] borrowed!”",
+      "literary": "As one of them was felling a timber, the iron axe head dropped into the water; and he cried out, “Alas, my master! It was borrowed!”",
+      "dynamic": "As one of them was chopping down a tree, his iron axe head flew off and sank into the water. “Oh no, my master!” he cried out. “It was borrowed!”",
+      "exegetical_note": "Unusual marker וְאֶת־הַבַּרְזֶל נָפַל places accusative marker אֶת before the grammatical subject (‘as for the iron, it fell,’ a documented emphatic-nominative syntax in Kings; compare 2 Kgs 9:25; 10:15). הַבַּרְזֶל (‘the iron,’ H1270, Swete τὸ σιδήριον) denotes a precious forged iron axe head (compare Deut 19:5), whose loss would plunge an impoverished prophet into debt (Exod 22:14–15 [MT 22:13–14]) or even debt-bondage (compare 2 Kgs 4:1). Note Qal passive participle שָׁאוּל (שָׁאַל H7592, ‘borrowed,’ whereas Swete reads κεκρυμμένον ‘hidden,’ apparently reading a different consonant or contextual gloss)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2KI-06-P1",
+      "is_poetry": false,
+      "analytical": "And [the] man of God said, “Where did it fall?” And he showed him the place; and he cut-off a stick and threw [it] there, and he made the iron float.",
+      "literary": "The man of God asked, “Where did it drop?” When the man pointed out the spot, Elisha cut a wooden stick, cast it into the water there, and brought the iron floating up.",
+      "dynamic": "The man of God asked, “Where did it fall?” When the man pointed out the spot, Elisha cut a branch, tossed it into the water there, and made the iron axe head float to the surface.",
+      "exegetical_note": "Contains H430 #1 of 5 (אִישׁ־הָאֱלֹהִים ‘man of God,’ Swete ὁ ἄνθρωπος τοῦ θεοῦ). Rare verb וַיִּקְצָב (קָצַב H7094, ‘cut off / sheared,’ shared only with Song 4:2; Swete ἀπέκνισεν) pairs with causative Hiphil וַיָּצֶף (צוּף H6687, ‘caused to float,’ Swete ἐπεπόλασεν): throwing a stick into the water is a prophetic symbolic act recalling Moses casting a tree into the bitter waters of Marah (Exod 15:25)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2KI-06-P1",
+      "is_poetry": false,
+      "analytical": "And he said, “Lift-[it]-up for yourself.” So he stretched-out his hand and took it.",
+      "literary": "“Lift it up for yourself,” Elisha said. So he stretched out his hand and took it.",
+      "dynamic": "“Lift it out,” Elisha told him. So the man reached out his hand and took it.",
+      "exegetical_note": "Grammatical note: לָךְ (lāk) is a pausal 2ms prepositional suffix addressing the male prophetic disciple — matching the unmistakably masculine singular Hiphil imperative הָרֶם (רוּם H7311, ‘lift up!’) and masculine verbs וַיִּשְׁלַח יָדוֹ וַיִּקָּחֵהוּ (‘he stretched out his hand and took it,’ Swete Ὕψωσον σαυτῷ) — NOT feminine singular 2fs (identical pausal form occurs at 2:9–10; 3:13; 4:24). The miracle concludes in understated simplicity, demonstrating Yahweh’s care even for an impoverished disciple’s borrowed tool."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2KI-06-P2",
+      "is_poetry": false,
+      "analytical": "Now [the] king of Aram was waging-war against Israel; and he took-counsel with his servants, saying, “At [the] place of such-and-such [shall be] my encampment.”",
+      "literary": "Now the king of Aram was warring against Israel, and he took counsel with his officers, saying, “At such and such a place shall be my camp.”",
+      "dynamic": "At that time the king of Aram was at war with Israel. After conferring with his officers, he declared, “I will set up my camp at such-and-such a place.”",
+      "exegetical_note": "WLC paragraph start (second of 3 in ch. 6). Strictly overrides homograph gloss ‘use as food; eat’ on Niphal participle נִלְחָם (לָחַם I H3898a, ‘waging war / fighting,’ Swete πολεμῶν). Honors locked מֶלֶךְ (H4428) and עֶבֶד (H5650). Idiomatic rhyming pair פְּלֹנִי אַלְמֹנִי (H6423 + H492, ‘so-and-so, unnamed one = such-and-such,’ shared with Ruth 4:1 and 1 Sam 21:3; Swete transliterates the second element as ἐλιμωνί) replaces the specific tactical location with a narrative placeholder, followed by hapax noun תַּחֲנֹתִי (H8466, ‘my encampment,’ from חָנָה ‘encamp’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2KI-06-P2",
+      "is_poetry": false,
+      "analytical": "And [the] man of God sent to [the] king of Israel, saying, “Guard-yourself from passing-through this place, for there Aram [is] descending.”",
+      "literary": "Then the man of God sent word to the king of Israel: “Take care not to pass through that place, for the Arameans are descending there.”",
+      "dynamic": "Then the man of God sent this warning to the king of Israel: “Be careful not to pass near that place, because the Arameans are moving down there to ambush you.”",
+      "exegetical_note": "Contains H430 #2 of 5 (אִישׁ הָאֱלֹהִים ‘man of God’; Swete substitutes Ἐλεισαῖε). Honors locked שָׁמַר (H8104, Niphal imperative הִשָּׁמֶר ‘guard yourself / take care,’ Swete Φύλαξαι) and מֶלֶךְ (H4428). Rare adjective/participle נְחִתִּים (נָחֵת H5185, from Aramaizing root נָחַת ‘descend / come down,’ plural agreeing with collective אֲרָם) conveys troops dropping down into ambush; Swete renders κέκρυπται (‘is hidden’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2KI-06-P2",
+      "is_poetry": false,
+      "analytical": "And [the] king of Israel sent to the place of which [the] man of God had told him and warned him, and he guarded-himself there, not once and not twice.",
+      "literary": "So the king of Israel sent men to the place of which the man of God had told and warned him. Thus he kept himself on guard there, not just once or twice.",
+      "dynamic": "So the king of Israel sent men to scout the area the man of God had warned him about, and he stayed on his guard there—not just once or twice.",
+      "exegetical_note": "Contains H430 #3 of 5 (אִישׁ־הָאֱלֹהִים ‘man of God’; Swete reads Ἐλεισαῖε) and a Masoretic Ketiv/Qere pair: Ketiv והזהירה (archaic third-person masculine suffix -h) vs Qere וְהִזְהִירוֹ (‘and warned him,’ Hiphil perfect of זָהַר II H2094b — strictly overriding homograph gloss ‘shine / be light’ of זָהַר I; omitted in Swete LXX); all three primary tiers follow Qere. Honors locked שָׁמַר (H8104, frequentative Niphal וְנִשְׁמַר ‘he was on guard’). Idiom לֹא אַחַת וְלֹא שְׁתָּיִם (‘not once and not twice,’ Swete οὐ μίαν οὐδὲ δύο) means repeatedly."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2KI-06-P2",
+      "is_poetry": false,
+      "analytical": "And [the] heart of [the] king of Aram was-storm-tossed over this matter; and he called to his servants and said to them, “Will you not tell me who of those-belonging-to-us [is] for [the] king of Israel?”",
+      "literary": "The heart of the king of Aram raged in turmoil over this matter; he summoned his officers and demanded, “Will you not tell me which one among us serves the king of Israel?”",
+      "dynamic": "This enraged and alarmed the king of Aram. He summoned his officers and demanded, “Tell me which one of our men is siding with the king of Israel!”",
+      "exegetical_note": "Vivid Niphal verb וַיִּסָּעֵר (סָעַר H5590, ‘was storm-tossed / raged like a tempest,’ Swete ἐξεκινήθη ἡ ψυχὴ) captures the Aramean king’s furious suspicion of a palace mole. Honors locked דָּבָר (H1697), מֶלֶךְ (H4428, 2×), and עֶבֶד (H5650). Strictly overrides automated gloss ‘forasmuch as’ on עַל (H5921). Compact northern Israelite relative form מִשֶּׁלָּנוּ (‘from those who belong to us,’ שֶׁל + 1cp suffix, H7945) is typical of northern Hebrew dialect in Elisha narratives (Swete paraphrases τίς προδίδωσίν με ‘who is betraying me?’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2KI-06-P2",
+      "is_poetry": false,
+      "analytical": "And one of his servants said, “No, my lord the king! Rather, Elisha the prophet who [is] in Israel tells to [the] king of Israel the words which you speak in [the] chamber of your bed.”",
+      "literary": "One of his officers answered, “No one here, my lord the king. It is Elisha, the prophet in Israel, who discloses to Israel’s king even the words you speak inside your bedchamber.”",
+      "dynamic": "“None of us, my lord the king,” one of his officers replied. “It is Elisha, the prophet in Israel, who tells the king of Israel even the words you whisper in your private bedroom.”",
+      "exegetical_note": "Construct phrase בַּחֲדַר מִשְׁכָּבֶךָ (‘in the inner chamber of your bed,’ H2315 + H4904, Swete ἐν τῷ ταμείῳ τοῦ κοιτῶνός σου, compare Exod 7:28; 2 Sam 4:7) denotes the monarch’s most closely guarded private quarters. Honors locked דָּבָר (H1697, plural הַדְּבָרִים, Swete adding πάντας ‘all’), עֶבֶד (H5650), and מֶלֶךְ (H4428, 2×). Remarkably, Aram’s own intelligence recognizes Elisha’s supernatural access to every council secret."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2KI-06-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “Go and see where he [is], that I may send and take him.” And it was told to him, saying, “Behold, [he is] in Dothan.”",
+      "literary": "So he said, “Go and discover where he is, so that I may dispatch men and seize him.” And it was reported to him, “He is right there in Dothan.”",
+      "dynamic": "The king ordered, “Go and find out where he is, so I can send men to capture him.” Soon word came back: “He is in Dothan.”",
+      "exegetical_note": "Rare interrogative אֵיכֹה (H351, ‘where?’ — shared only with Song 1:7, Swete ποῦ) reflects the narrative’s ironic humor: the king imagines he can send a covert raid to capture a prophet who already knows everything spoken in his bedroom! Dothan (דֹתָן, H1886, Tell Dothan; Swete Δωθάειμ, dual form echoing Gen 37:17) lay on a prominent tell in a fertile plain about 18 km (11 miles) north of Samaria."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2KI-06-P2",
+      "is_poetry": false,
+      "analytical": "So he sent there horses and chariotry and a heavy force [army]; and they came by-night and surrounded the city.",
+      "literary": "So he sent horses and chariots and a formidable army there; they came by night and surrounded the city.",
+      "dynamic": "So he sent horses, chariots, and a large armed force to Dothan. They arrived under cover of night and completely encircled the city.",
+      "exegetical_note": "Honors locked חַיִל (H2428, חַיִל כָּבֵד ‘a heavy/formidable army,’ Swete δύναμιν βαρεῖαν, compare 18:17). Strictly overrides automated gloss ‘forasmuch as’ on עַל (H5921, following Hiphil וַיַּקִּפוּ ‘surrounded / encircled,’ נָקַף H5362). Dispatching an entire expeditionary force at night against one unarmed prophet heightens the dramatic contrast with v. 17."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2KI-06-P2",
+      "is_poetry": false,
+      "analytical": "And [the] attendant of [the] man of God rose-early to get-up, and he went-out, and behold, a force [army] [was] surrounding the city, with horse and chariotry. And his young-man said to him, “Alas, my master! How shall we do?”",
+      "literary": "When the attendant of the man of God rose early and stepped outside, there before him stood an army with horses and chariots encircling the city. The young man cried out, “Alas, my master! What shall we do?”",
+      "dynamic": "When the attendant of the man of God got up early the next morning and stepped outside, an army with horses and chariots had surrounded the town! “Oh no, my master!” the young man cried out. “What are we going to do?”",
+      "exegetical_note": "Contains H430 #4 of 5 (אִישׁ הָאֱלֹהִים ‘man of God’; Swete reads Ἐλεισαῖε). Strictly overrides corrupted automated gloss ‘Leb Qamay’ on לָקוּם (קוּם H6965, ‘to get up / rise,’ paired with Hiphil וַיַּשְׁכֵּם ‘rose early,’ Swete ὤρθρισεν ... ἀναστῆναι). Notice two terms for the unnamed assistant (compare Gehazi’s replacement after 5:27): מְשָׁרֵת (‘attendant/minister,’ שָׁרַת H8334, Swete ὁ λειτουργός, used of Joshua serving Moses and Elisha serving Elijah) and נַעֲרוֹ (‘his young man/servant,’ H5288). Honors locked חַיִל (H2428) and עָשָׂה (H6213)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2KI-06-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “Do not fear, for more [are] those-who [are] with us than those-who [are] with them.”",
+      "literary": "“Do not fear,” Elisha answered, “for those standing with us outnumber those with them.”",
+      "dynamic": "Elisha answered, “Do not be afraid! The forces on our side far outnumber the forces on theirs.”",
+      "exegetical_note": "Honors locked יָרֵא (H3372, אַל־תִּירָא ‘do not fear,’ Swete Μὴ φοβοῦ). Strictly overrides misleading gloss ‘chief’ on רַבִּים (רַב H7227, here comparative adjective ‘many / more numerous,’ Swete πλείους). Notice orthographical curiosity in MT: final אוֹתָם is pointed like the direct-object marker (H853 with third-person masculine plural suffix), yet clearly functions here as the preposition אֵת (‘with them,’ parallel to preceding אִתָּנוּ ‘with us,’ Swete μετ᾽ αὐτῶν — a well-known morphological interchange in Kings and Jeremiah)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2KI-06-P2",
+      "is_poetry": false,
+      "analytical": "Then Elisha prayed and said, “YHWH, open, please, his eyes that he may see.” And YHWH opened [the] eyes of the young-man, and he saw: and behold, the mountain [was] full of horses and chariotry of fire round-about Elisha.",
+      "literary": "Then Elisha prayed, “Yahweh, open his eyes, I ask, that he may see.” So Yahweh opened the eyes of the young man, and he saw: the mountain stood full of horses and chariots of fire encircling Elisha.",
+      "dynamic": "Then Elisha prayed, “Yahweh, please open his eyes so that he can see.” Yahweh opened the young man’s eyes, and he looked and saw the hillside filled with horses and chariots of fire all around Elisha.",
+      "exegetical_note": "Contains H3068 #1–2 of 8 (יְהוָה, 2×). Strictly overrides corrupted automated gloss ‘spring; partridge-spring’ on עֵינָיו and עֵינֵי (עַיִן H5869, ‘his eyes / eyes of,’ Swete τοὺς ὀφθαλμοὺς). Verb פָּקַח (H6491, ‘open [eyes],’ recurring twice in v. 20) depicts unveiling spiritual perception rather than curing physical blindness. The heavenly host of סוּסִים וְרֶכֶב אֵשׁ (‘horses and chariots of fire,’ Swete ἵππων, καὶ ἅρμα πυρὸς) directly recalls the fiery chariotry at Elijah’s ascent (2:11–12), confirming that the unseen army of Yahweh of Hosts encircles his prophet."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2KI-06-P2",
+      "is_poetry": false,
+      "analytical": "And when they came-down to him, Elisha prayed to YHWH and said, “Strike, please, this nation with dazzling-blindness.” And he struck them with dazzling-blindness according-to [the] word of Elisha.",
+      "literary": "As the Arameans came down toward him, Elisha prayed to Yahweh, “Please strike this nation with dazzling blindness.” So he struck them with dazzling blindness, according to the word of Elisha.",
+      "dynamic": "As the Aramean soldiers moved down toward him, Elisha prayed to Yahweh, “Please strike these troops with blinding confusion.” And he struck them with that blinding confusion, just as Elisha had asked.",
+      "exegetical_note": "Contains H3068 #3 of 8 (יְהוָה). Honors locked גּוֹי (H1471, הַגּוֹי־הַזֶּה ‘this nation/people,’ Swete τοῦτο τὸ ἔθνος — referring to the foreign Aramean raiding force) and דָּבָר (H1697). Rare masculine plural noun סַנְוֵרִים (H5575, ‘dazzling blindness / optical bewilderment,’ attested elsewhere in the Hebrew Bible only at Gen 19:11 of the men of Sodom; Swete ἀορασίᾳ ‘inability to see’) describes temporary disorientation rather than permanent sightlessness, enabling Elisha to lead the troops smoothly into Samaria."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2KI-06-P2",
+      "is_poetry": false,
+      "analytical": "And Elisha said to them, “This [is] not the way, and this [is] not the city; follow after me, and let me lead you to the man whom you seek.” And he led them to-Samaria.",
+      "literary": "Elisha told them, “This is not the road, nor is this the city. Follow after me, and I will guide you to the man you seek.” So he led them into Samaria.",
+      "dynamic": "Elisha told them, “You are on the wrong road and at the wrong town. Follow me, and I will take you straight to the man you are looking for.” And he led them all the way into Samaria.",
+      "exegetical_note": "Elisha’s witty ambiguity is strictly true in an ironic sense: the bewildered Arameans are led straight from Dothan along the ~18 km highway into the fortified Israelite capital (directive he שֹׁמְרוֹנָה ‘to Samaria,’ Swete πρὸς Σαμάρειαν), where they indeed meet Elisha face to face. Note rare feminine demonstrative זֹה (H2090, before feminine הָעִיר) and archaic paragogic nun on תְּבַקֵּשׁוּן (‘whom you seek,’ H1245); Swete reverses the opening pair to ‘neither this city nor this road.’"
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2KI-06-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when they entered Samaria, that Elisha said, “YHWH, open [the] eyes of these-[men] that they may see.” And YHWH opened their eyes, and they saw: and behold, [they were] in [the] midst of Samaria!",
+      "literary": "The moment they stepped inside Samaria, Elisha prayed, “Yahweh, open the eyes of these men, that they may see.” Yahweh opened their eyes, and they looked—only to find themselves standing in the heart of Samaria.",
+      "dynamic": "As soon as they were inside Samaria, Elisha prayed, “Yahweh, open the eyes of these men so that they can see.” Yahweh opened their eyes, and they looked around and realized they were trapped right in the center of Samaria!",
+      "exegetical_note": "Contains H3068 #4–5 of 8 (יְהוָה, 2×; Swete omits the second Κύριος). Strictly overrides corrupted automated gloss ‘spring; partridge-spring’ on עֵינֵי and עֵינֵיהֶם (עַיִן H5869, ‘eyes,’ 2×). Notice the symmetrical structural framing with v. 17: the same verb פָּקַח (‘open eyes’) first opens the servant’s eyes to heavenly deliverance and then opens the enemy’s eyes to complete captivity inside Samaria’s walls."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2KI-06-P2",
+      "is_poetry": false,
+      "analytical": "And [the] king of Israel said to Elisha when he saw them, “Shall I strike, shall I strike, my father?”",
+      "literary": "When the king of Israel saw them, he said to Elisha, “My father, shall I strike them down? Shall I strike them down?”",
+      "dynamic": "When the king of Israel saw them, he asked Elisha eagerly, “My father, should I kill them? Should I kill them?”",
+      "exegetical_note": "Breathless doubled Hiphil imperfect הַאַכֶּה אַכֶּה (נָכָה H5221, ‘shall I strike, shall I strike?’ — Swete renders as infinitive absolute construction Εἰ πατάξας πατάξω) captures the Israelite king’s sudden excitement at holding an enemy detachment at his mercy, addressing Elisha with the reverent honorific אָבִי (‘my father,’ compare 2:12; 13:14). Honors locked מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2KI-06-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “You shall not strike [them]. Those whom you have taken-captive with your sword and with your bow would you strike? Set bread and water before them, that they may eat and drink and go to their master.”",
+      "literary": "He answered, “You shall not strike them down. Would you strike down those whom you have taken captive with your sword and with your bow? Lay bread and water before them, that they may eat and drink and go back to their master.”",
+      "dynamic": "“Do not kill them!” Elisha answered. “Would you slaughter prisoners you had captured with your own sword and bow? Give them food and water so they can eat and drink, and then let them go back to their master.”",
+      "exegetical_note": "Rhetorical interrogative הַאֲשֶׁר שָׁבִיתָ בְּחַרְבְּךָ וּבְקַשְׁתְּךָ אַתָּה מַכֶּה (‘would you strike those whom you took captive with your sword and bow?’ — Swete reads conditional εἰ μὴ ‘except those whom you captured...’) rebukes vindictive slaughter: even ordinary prisoners of war are spared, and all the more these captives delivered solely by Yahweh’s miraculous hand rather than the king’s weapons! Setting לֶחֶם וָמַיִם (‘bread and water,’ H3899 + H4325) before foes anticipates the wisdom ethic of Prov 25:21–22."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2KI-06-P2",
+      "is_poetry": false,
+      "analytical": "So he prepared for them a great feast, and they ate and drank; and he sent them away, and they went to their master. And [the] raiding-bands of Aram did not add [continue] again to come into [the] land of Israel.",
+      "literary": "So he prepared a great feast for them, and when they had eaten and drunk, he sent them away, and they returned to their master. And the raiding bands of Aram did not come again into the land of Israel.",
+      "dynamic": "So the king prepared a lavish banquet for them. After they had eaten and drunk, he sent them on their way, and they returned to their master. After that, Aramean raiding bands stopped crossing into the land of Israel.",
+      "exegetical_note": "Cognate accusative וַיִּכְרֶה לָהֶם כֵּרָה גְדוֹלָה (כָּרָה II H3739 + hapax noun כֵּרָה H3740, ‘prepared a great banquet,’ Swete παρέθηκεν αὐτοῖς παράθεσιν μεγάλην) magnifies Elisha’s ‘bread and water’ into royal hospitality. Honors locked אֶרֶץ (H776). Note the careful historical wording: irregular border raids (גְּדוּדֵי אֲרָם, H1416, compare 5:2; Swete μονόζωνοι Συρίας) ceased, setting the stage for Ben-hadad’s shift to full-scale conventional siege warfare in v. 24."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "2KI-06-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass after this that Ben-hadad king of Aram gathered all his camp [army], and he went-up and besieged Samaria.",
+      "literary": "Afterward Ben-hadad king of Aram mustered his entire army, marched up, and laid siege to Samaria.",
+      "dynamic": "Some time later, King Ben-hadad of Aram mobilized his entire army, marched against Samaria, and laid siege to the city.",
+      "exegetical_note": "WLC paragraph start (third of 3 in ch. 6). Strictly overrides homograph gloss ‘fashion; delineate’ on וַיָּצַר (צוּר I H6696a, ‘besieged,’ Swete plural περιεκάθισαν), ‘forasmuch as’ on כֵן (H3651, אַחֲרֵי־כֵן ‘afterward’) and עַל (H5921). Honors locked מֶלֶךְ (H4428) and מַחֲנֶה (H4264, ‘camp/army,’ Swete παρεμβολὴν). Ben-hadad (בֶּן־הֲדַד, H1130, Aramaic Bar-Hadad ‘son of Hadad,’ Swete υἱὸς Ἁδὲρ) was the Aramean dynastic royal name attested from 1 Kgs 15:18 and 20:1 through 2 Kgs 8:7–15."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "2KI-06-P3",
+      "is_poetry": false,
+      "analytical": "And there was a great famine in Samaria, and behold, [they were] besieging against her, until a donkey’s head was for eighty [shekels of] silver, and a fourth of the kab of dove’s-dung for five [shekels of] silver.",
+      "literary": "And there was a great famine in Samaria as they besieged it, until a donkey’s head sold for eighty shekels of silver, and a fourth of a kab of dove’s dung for five shekels of silver.",
+      "dynamic": "The siege dragged on until a terrible famine gripped Samaria, driving the price of a donkey’s head to eighty pieces of silver and a small measure of dove’s dung to five pieces of silver.",
+      "exegetical_note": "Masoretic Ketiv/Qere pair (euphemistic/cacophemistic crux): full WLC Ketiv חרייונים (ḥirē yônîm, ‘dove’s dung,’ accompanied by a WLC exegesis note dividing the single written word into חרי + יונים) vs Masoretic Qere דִּבְיוֹנִים (dibyônîm, H1686, traditionally read as a euphemism for ‘dove’s dung,’ matching Swete LXX κόπρου περιστερῶν; some scholars alternatively connect dibyônîm with edible carob pods or wild star-of-Bethlehem bulbs, Akkadian ḫallūru / plant-names); primary tiers follow Qere’s traditional lexical sense. Strictly overrides automated gloss errors ‘fashion; delineate’ on צָרִים (צוּר I H6696a, ‘besieging’), ‘Rôsh’ on רֹאשׁ (H7218, ‘head’), and ‘forasmuch as’ on עָלֶיהָ (H5921). A donkey was ritually unclean (Lev 11:3–4) and its bony head nearly meatless, yet fetched 80 silver shekels (Swete reads πεντήκοντα ‘fifty’); a quarter-kab (רֹבַע הַקַּב, H7255 + hapax H6894, roughly 0.3 liters / half a pint) was used either as meager fuel or desperate food."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "2KI-06-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, [as the] king of Israel [was] passing-along upon the wall, that a woman cried-out to him, saying, “Save, my lord the king!”",
+      "literary": "As the king of Israel was passing by upon the city wall, a woman cried out to him, “Help, my lord the king!”",
+      "dynamic": "One day, as the king of Israel was walking along the top of the city wall, a woman cried out to him, “Help me, my lord the king!”",
+      "exegetical_note": "Honors locked מֶלֶךְ (H4428, 2×). Strictly overrides automated gloss ‘forasmuch as’ on עַל (H5921). The king’s inspection patrol along the wide defensive rampart (הַחֹמָה, H2346, Swete τοῦ τείχους) brings him face-to-face with the judicial petition הוֹשִׁיעָה אֲדֹנִי הַמֶּלֶךְ (‘Save/Help, my lord the king!’ Hiphil imperative with paragogic he, יָשַׁע H3467, Swete Σῶσον — the classic royal appeal formula also heard in 2 Sam 14:4)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "2KI-06-P3",
+      "is_poetry": false,
+      "analytical": "And he said, “If YHWH will not save you, from where can I save you? From the threshing-floor or from the winepress?”",
+      "literary": "And he said, “If Yahweh will not help you, how can I help you? From the threshing floor, or from the winepress?”",
+      "dynamic": "The king answered, “If Yahweh does not help you, where could I possibly get help for you? From the threshing floor or the winepress?”",
+      "exegetical_note": "Contains H3068 #6 of 8 (יְהוָה). Both second-person feminine singular suffixes (יוֹשִׁעֵךְ ‘save you’ and אוֹשִׁיעֵךְ ‘I save you’) are genuine 2fs addressing the woman. Strictly overrides corrupted automated gloss ‘desire’ on אוֹ (H176, conjunction ‘or,’ Swete ἢ). Negative particle אַל with jussive (אַל־יוֹשִׁעֵךְ יְהוָה, literally ‘may Yahweh not save you’ / ‘no, let Yahweh save you!’, Swete Μή σε σώσαι Κύριος) functions idiomatically as an anguished conditional or bitter exclamation of royal helplessness (‘If Yahweh does not deliver you...’). Threshing floor (גֹּרֶן, grain) and winepress (יֶקֶב, wine) represent Israel’s two staple harvests (Deut 16:13), now completely cut off by the siege."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "2KI-06-P3",
+      "is_poetry": false,
+      "analytical": "Then the king said to her, “What [ails] you?” And she said, “This woman said to me, ‘Give your son that we may eat him today, and my son we will eat tomorrow.’",
+      "literary": "Then the king asked her, “What ails you?” She replied, “This woman told me, ‘Hand over your son that we may eat him today, and tomorrow we shall eat mine.’",
+      "dynamic": "Then the king asked her, “What is wrong?” She replied, “This woman told me, ‘Give me your son so we can eat him today, and tomorrow we will eat my son.’",
+      "exegetical_note": "Both second-person feminine singular forms (מַה־לָּךְ ‘what is to you?’ and בְּנֵךְ ‘your son’) and feminine imperative תְּנִי (‘give!’) are genuine 2fs addressing the grieving mother. Honors locked מֶלֶךְ (H4428). The horrific cannibalistic pact starkly fulfills the covenant siege curses foretold in Lev 26:29 and Deut 28:53–57 (compare Lam 2:20; 4:10)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "2KI-06-P3",
+      "is_poetry": false,
+      "analytical": "So we boiled my son and ate him; and I said to her on the next day, ‘Give your son that we may eat him,’ but she has hidden her son.”",
+      "literary": "So we boiled my son and ate him. The next day I said to her, ‘Hand over your son that we may eat him,’ yet she has hidden her son.”",
+      "dynamic": "So we boiled my son and ate him. The next day I said to her, ‘Now give up your son so we can eat him,’ but she hid her son!”",
+      "exegetical_note": "Genuine 2fs imperative תְּנִי and suffix בְּנֵךְ (‘your son,’ H1121) continue the mother’s harrowing appeal. Piel wayyiqtol וַנְּבַשֵּׁל (בָּשַׁל H1310, ‘boiled/cooked,’ Swete ἡψήσαμεν) and Hiphil וַתַּחְבִּא (חָבָא H2244, ‘hid,’ Swete ἔκρυψεν) highlight the unbearable moral collapse inside besieged Samaria (note Swete specifies τῇ ἡμέρᾳ τῇ δευτέρᾳ ‘on the second day’ for MT בַּיּוֹם הָאַחֵר ‘on the other/next day’)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "2KI-06-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when the king heard [the] words of the woman, that he tore his garments—now he [was] passing-along upon the wall—and the people looked, and behold, the sackcloth [was] upon his flesh underneath [on-the-inside].",
+      "literary": "When the king heard the woman’s words, he tore his garments while walking along the wall; and as the people looked, they saw sackcloth underneath, directly against his flesh.",
+      "dynamic": "When the king heard the woman’s words, he tore his royal robes as he walked along the wall, and the people saw that he was wearing sackcloth underneath, right against his skin.",
+      "exegetical_note": "Strictly overrides three automated gloss traps: ‘kinsman’ on הָעָם (עַם H5971, ‘the people,’ Swete ὁ λαὸς), ‘between’ on מִבָּיִת (בַּיִת H1004, ‘on the inside / underneath,’ Swete ἔσωθεν), and ‘forasmuch as’ on עַל (H5921, 2×). Honors locked שָׁמַע (H8085), מֶלֶךְ (H4428), דָּבָר (H1697), and בָּשָׂר (H1320, ‘flesh,’ Swete σαρκὸς). Wearing hidden sackcloth (הַשַּׂק, H8242, compare Ahab in 1 Kgs 21:27) reveals the king’s genuine inner anguish even before his sudden fury against Elisha erupts in v. 31."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "2KI-06-P3",
+      "is_poetry": false,
+      "analytical": "And he said, “Thus may God do to me, and thus may he add, if [the] head of Elisha son of Shaphat stands upon him today!”",
+      "literary": "“May God deal thus with me and worse,” he swore, “if the head of Elisha son of Shaphat still rests upon him today!”",
+      "dynamic": "Then he swore, “May God punish me severely if the head of Elisha son of Shaphat is still on his shoulders by the end of today!”",
+      "exegetical_note": "Contains H430 #5 of 5 (אֱלֹהִים ‘God,’ Swete ὁ θεὸς). Strictly overrides automated glosses ‘Rôsh’ on רֹאשׁ (H7218, ‘head,’ Swete ἡ κεφαλὴ) and ‘forasmuch as’ on עָלָיו (H5921). Honors locked עָשָׂה (H6213). Standard self-imprecatory oath כֹּה־יַעֲשֶׂה־לִּי אֱלֹהִים וְכֹה יוֹסִף (compare 1 Kgs 19:2; 20:10) reveals that the king (Jehoram son of Ahab) blames Elisha for the unyielding siege (note Swete omits בֶּן־שָׁפָט ‘son of Shaphat’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "2KI-06-P3",
+      "is_poetry": false,
+      "analytical": "Now Elisha [was] sitting in his house, and the elders [were] sitting with him; and [the king] sent a man from before him, [but] before the messenger came to him, he himself said to the elders, “Have you seen that this son of the murderer has sent to remove my head? Look! When the messenger comes, shut the door and press him back with the door. [Is] not [the] sound of [the] feet of his master behind him?”",
+      "literary": "Now Elisha was sitting in his house, and the elders were sitting with him. The king dispatched a man from his presence, but before the messenger reached him, Elisha said to the elders, “Do you see how this son of a murderer has sent to take off my head? Look, when the messenger arrives, shut the door and hold it firmly against him. Is not the sound of his master’s footsteps right behind him?”",
+      "dynamic": "Now Elisha was sitting in his house with the elders. The king had sent a messenger ahead of him, but before the man arrived, Elisha warned the elders, “Look! This son of a murderer has sent someone to cut off my head! Watch carefully: when the messenger arrives, shut the door and brace it against him. Do you not hear the sound of his master’s footsteps coming right behind him?”",
+      "exegetical_note": "Extant in Qumran Dead Sea Scrolls manuscript 6QpapKgs (6Q4 — the sole extant verse of ch. 6 at Qumran). Strictly overrides automated glosses ‘between’ on בְּבֵיתוֹ (בַּיִת H1004, ‘in his house’) and ‘Rôsh’ on רֹאשִׁי (H7218, ‘my head’). Epithet בֶּן־הַמְרַצֵּחַ הַזֶּה (‘this son of the murderer,’ Piel participle of רָצַח H7523, Swete ὁ υἱὸς τοῦ φονευτοῦ) directly indicts Jehoram as the heir of Ahab and Jezebel, who murdered Naboth (1 Kgs 21:19) and Yahweh’s prophets (1 Kgs 18:4). Once again Elisha foresees a royal plot from afar (compare vv. 9–12), alerting the elders (הַזְּקֵנִים, H2205) that the king himself is hurrying right behind his executioner."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "2KI-06-P3",
+      "is_poetry": false,
+      "analytical": "While he [was] still speaking with them, behold, the messenger [was] coming-down to him; and he said, “Behold, this evil [calamity] [is] from YHWH! Why should I wait for YHWH any-longer?”",
+      "literary": "Even as he spoke with them, the messenger came down to him, and the king cried, “See, this calamity is from Yahweh! Why should I wait for Yahweh any longer?”",
+      "dynamic": "While Elisha was still talking with them, the messenger arrived—with the king close behind—and the king exclaimed, “This disaster is from Yahweh! Why should I keep waiting on Yahweh any longer?”",
+      "exegetical_note": "Contains H3068 #7–8 of 8 (יְהוָה and לַיהוָה). Honors locked רָעָה (H7451, ‘evil / calamity / disaster,’ Swete ἡ κακία). Textual and narrative crux: MT reads וְהִנֵּה הַמַּלְאָךְ יֹרֵד אֵלָיו (‘and behold, the messenger was coming down to him,’ Swete ἄγγελος κατέβη) followed by unmarked וַיֹּאמֶר (‘and he said’), yet 6:32 placed the king’s footsteps immediately behind the messenger, and 7:17 explicitly identifies the arrival as בְּרֶדֶת הַמֶּלֶךְ אֵלָיו (‘when the king came down to him’ — confirming that either the king arrived right behind his envoy and spoke directly, or the envoy relayed the king’s own despairing outcry). Hiphil imperfect מָה־אוֹחִיל (יָחַל H3176, ‘why should I wait/hope?’ Swete τί ὑπομείνω) exposes the monarch’s collapsing faith at the very threshold of deliverance (7:1)."
+    }
+  ]
+}

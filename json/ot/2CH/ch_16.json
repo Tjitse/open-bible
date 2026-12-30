@@ -1,0 +1,155 @@
+{
+  "book_code": "2CH",
+  "book_name": "2 Chronicles",
+  "chapter": 16,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2CH-16-P1",
+      "title": "Baasha’s Blockade and Asa’s Treaty with Ben-hadad",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "2CH-16-P2",
+      "title": "Hanani the Seer Rebukes Asa",
+      "start_verse": 7,
+      "end_verse": 10
+    },
+    {
+      "id": "2CH-16-P3",
+      "title": "Asa’s Illness, Death, and Burial",
+      "start_verse": 11,
+      "end_verse": 14
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2CH-16-P1",
+      "is_poetry": false,
+      "analytical": "In [the] thirty-sixth year of [the] reign of Asa, Baasha king of Israel came-up against Judah and built Ramah, so-as not to allow anyone going-out or coming-in to Asa king of Judah.",
+      "literary": "In the thirty-sixth year of the reign of Asa, Baasha king of Israel went up against Judah and fortified Ramah, so that he might permit no one to go out or come in to Asa king of Judah.",
+      "dynamic": "In the thirty-sixth year of Asa’s reign, Baasha king of Israel marched against Judah and fortified Ramah to prevent anyone from leaving or entering the territory of Asa king of Judah.",
+      "exegetical_note": "Masoretic paragraph start (1st of 3 in ch. 16: vv. 1, 6, 7). Chapter 16 overview: 14 prose verses (259 Hebrew words), 5 occurrences of the Tetragrammaton (H3068: vv. 2, 7, 8, 9, 12), 1 occurrence of Elohim (H430: v. 7), zero occurrences of H3069, H3050, or H136, zero Ketiv/Qere variants, and full 14/14 coverage in Swete’s Septuagint. Parallels 1 Kgs 15:17 while adding the date ‘thirty-sixth year’ (see chronological note at 15:19; Swete’s Septuagint reads the thirty-eighth year, ἐν τῷ ὀγδόῳ καὶ τριακοστῷ ἔτει). Ramah (הָרָמָה H7414, modern er-Ram) commanded the main central ridge road five miles north of Jerusalem, enabling Baasha to impose an economic and military blockade (‘not allowing anyone going out or coming in’, יוֹצֵא וָבָא)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2CH-16-P1",
+      "is_poetry": false,
+      "analytical": "Then Asa brought-out silver and gold from [the] treasuries of [the] house of YHWH and [the] house of the king, and sent [them] to Ben-hadad king of Aram, who dwelt in Damascus, saying,",
+      "literary": "Then Asa took silver and gold from the treasuries of the house of Yahweh and the king’s house and sent them to Ben-hadad king of Aram, who lived in Damascus, saying,",
+      "dynamic": "Asa then took silver and gold from the treasuries of the temple of Yahweh and the royal palace and sent them to Ben-hadad king of Aram, who ruled in Damascus, with this message:",
+      "exegetical_note": "Parallels 1 Kgs 15:18, compressing the patronymic of Ben-hadad (‘son of Tabrimmon son of Hezion’) and using the Chronicler’s late Aramaizing spelling דַרְמֶשֶׂק (‘Damascus’, H1834, with intrusive resh; cf. 1 Chr 18:5–6). Whereas Asa had recently brought dedicated silver and gold into God’s temple (15:18), he now strips both temple and royal treasuries to purchase a foreign alliance. Swete’s Septuagint reverses ‘silver and gold’ to χρυσίον καὶ ἀργύριον (‘gold and silver’) and renders אֲרָם (‘Aram’, H758) as Συρίας (‘Syria’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2CH-16-P1",
+      "is_poetry": false,
+      "analytical": "“[Let there be] a covenant between me and you, as [there was] between my father and your father. Behold, I have sent to you silver and gold; go, break your covenant with Baasha king of Israel, so that he may withdraw from upon me.”",
+      "literary": "“Let there be a treaty between me and you, as there was between my father and your father. See, I am sending you silver and gold. Go, break your treaty with Baasha king of Israel, so that he will withdraw from me.”",
+      "dynamic": "“Let there be a treaty between you and me, just as there was between my father and your father. Look, I have sent you silver and gold. Now go and break your treaty with Baasha king of Israel so that he will withdraw from attacking me.”",
+      "exegetical_note": "Parallels 1 Kgs 15:19. Verbless diplomatic proposal בְּרִית בֵּינִי וּבֵינֶךָ (‘a covenant/treaty between me and you’, H1285; Swete supplies imperative Διάθου διαθήκην, ‘Make a covenant’) appeals to a prior Judean–Aramean accord under Abijah. Hiphil imperative הָפֵר (פָּרַר H6565, ‘annul/break’) urges Ben-hadad to repudiate his pact with Baasha so Baasha will lift his pressure (וְיַעֲלֶה מֵעָלָי, literally ‘go up from upon me’). Swete again reverses ‘silver and gold’ to χρυσίον καὶ ἀργύριον."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2CH-16-P1",
+      "is_poetry": false,
+      "analytical": "And Ben-hadad listened to King Asa, and sent the commanders of the armies which belonged to him against [the] cities of Israel; and they struck Ijon, and Dan, and Abel-maim, and all [the] store-cities of Naphtali.",
+      "literary": "And Ben-hadad listened to King Asa and sent the commanders of his armies against the cities of Israel, and they struck Ijon, Dan, Abel-maim, and all the store cities of Naphtali.",
+      "dynamic": "Ben-hadad agreed to King Asa’s request and sent the commanders of his armies against the towns of Israel. They attacked Ijon, Dan, Abel-maim, and all the supply centers of Naphtali.",
+      "exegetical_note": "Parallels 1 Kgs 15:20 with two distinctive Chronicler geographic details: אָבֵל מָיִם (‘Abel-maim’, H66, replacing Kings’ ‘Abel-beth-maacah’) and כָּל־מִסְכְּנוֹת עָרֵי נַפְתָּלִי (‘all the store cities of Naphtali’, מִסְכְּנָה H4543, replacing Kings’ ‘all Chinneroth with all the land of Naphtali’; Swete renders πάσας τὰς περιχώρους Νεφθαλεί, ‘all the surrounding districts of Naphtali’). In Codex Leningradensis, בֶּן הֲדַד is written here without a joining maqqef (unlike בֶּן־הֲדַד in v. 2)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2CH-16-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-be when Baasha heard [it], he ceased from building Ramah and brought-to-an-end his work.",
+      "literary": "When Baasha heard of it, he stopped fortifying Ramah and brought his work to an end.",
+      "dynamic": "When Baasha heard what had happened, he stopped fortifying Ramah and abandoned the project.",
+      "exegetical_note": "Parallels 1 Kgs 15:21, where the closing clause reads וַיֵּשֶׁב בְּתִרְצָה (‘and stayed in Tirzah’); Chronicles reads instead וַיַּשְׁבֵּת אֶת־מְלַאכְתּוֹ (‘and brought his work to an end’, Hiphil of שָׁבַת H7673 + מְלָאכָה H4399; corroborated by Swete καὶ κατέπαυσεν τὸ ἔργον αὐτοῦ), highlighting the immediate halt of Baasha’s blockade."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2CH-16-P1",
+      "is_poetry": false,
+      "analytical": "Then King Asa took all Judah, and they carried-away the stones of Ramah and its timbers with which Baasha had built, and he built with them Geba and Mizpah.",
+      "literary": "Then King Asa took all Judah, and they carried away the stones of Ramah and its timber, with which Baasha had been building, and with them he fortified Geba and Mizpah.",
+      "dynamic": "Then King Asa mobilized all Judah, and they hauled away the stones and timber that Baasha had been using to fortify Ramah, and with those materials Asa fortified Geba and Mizpah.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 3 in ch. 16). Parallels 1 Kgs 15:22 (omitting ‘none was exempt’). Asa dismantled Baasha’s unfinished fortress at Ramah and reused the stone and timber to secure Judah’s northern defensive frontier at Geba (גֶּבַע H1387, northeast of Ramah) and Mizpah (הַמִּצְפָּה H4709, Tell en-Nasbeh, guarding the northern approach)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2CH-16-P2",
+      "is_poetry": false,
+      "analytical": "And at that time Hanani the seer came to Asa king of Judah and said to him, “Because you relied upon [the] king of Aram and did not rely upon YHWH your God, therefore [the] army of [the] king of Aram has escaped from your hand.",
+      "literary": "At that time Hanani the seer came to Asa king of Judah and said to him, “Because you relied on the king of Aram, and did not rely on Yahweh your God, the army of the king of Aram has escaped from your hand.",
+      "dynamic": "At that time Hanani the seer came to Asa king of Judah and told him, “Because you relied on the king of Aram instead of relying on Yahweh your God, the army of the king of Aram has slipped from your grasp.",
+      "exegetical_note": "Masoretic paragraph start (3rd of 3 in ch. 16). Verses 7–10 are unique to Chronicles, exposing the spiritual failure behind Asa’s apparent diplomatic triumph. Hanani the seer (חֲנָנִי הָרֹאֶה H2607 + archaic prophetic title רֹאֶה H7200/H7203, cf. 1 Sam 9:9; Swete Ἁναμεὶ ὁ προφήτης) was the father of the prophet Jehu (19:2; 1 Kgs 16:1). Opening Hanani’s rebuke (vv. 7–9), repeated Niphal שָׁעַן (H8172, ‘rely/lean upon’) indicts Asa for transferring his trust from Yahweh to Aram. Construct חֵיל (‘army/force’, חַיִל H2428; Swete δύναμις Συρίας) denotes the Aramean army that Yahweh would otherwise have delivered into Asa’s hand."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2CH-16-P2",
+      "is_poetry": false,
+      "analytical": "Were not the Cushites and the Libyans a mighty army with chariots and with horsemen in exceeding abundance? Yet when you relied upon YHWH, he gave them into your hand.",
+      "literary": "Were not the Cushites and the Libyans a vast army, with chariots and horsemen in great abundance? Yet because you relied on Yahweh, he gave them into your hand.",
+      "dynamic": "Were not the Cushites and the Libyans a massive army with vast numbers of chariots and horsemen? Yet because you relied on Yahweh, he handed them over to you.",
+      "exegetical_note": "Recalls Asa’s earlier triumph over Zerah (14:8–14), supplementing that narrative by mentioning allied Libyans (הַלּוּבִים H3864, cf. 12:3) and horsemen (פָּרָשִׁים H6571) alongside chariots (רֶכֶב H7393). Swete’s Septuagint inadvertently renders לְרֶכֶב (‘with chariots’) as εἰς θάρσος (‘for boldness’). Adverbial infinitive לְהַרְבֵּה מְאֹד (Hiphil רָבָה H7235 + H3966) intensifies the scale of the defeated host."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2CH-16-P2",
+      "is_poetry": false,
+      "analytical": "For [as for] YHWH, his eyes [are] ranging-to-and-fro throughout all the earth to show-himself-strong on-behalf-of [those whose] heart [is] whole toward him. You have acted-foolishly concerning this, for from now on there will be wars with you.”",
+      "literary": "For the eyes of Yahweh range throughout the whole earth to show himself strong on behalf of those whose heart is wholly devoted to him. You have acted foolishly in this; for from now on there will be wars against you.”",
+      "dynamic": "For the eyes of Yahweh range throughout the whole earth to lend his strength to those whose hearts are wholeheartedly loyal to him. You have acted foolishly in this matter, and from now on you will face wars.”",
+      "exegetical_note": "Concludes Hanani’s rebuke (begun in v. 7) with one of the most celebrated theological axioms of Chronicles. Fronted casus pendens יְהוָה עֵינָיו (‘as for Yahweh, his eyes’) pairs with feminine plural Polel participle מְשֹׁטְטוֹת (שׁוּט I H7751, ‘ranging to and fro / roving’, distinct from homograph שׁוּט II ‘row’; directly echoing Zech 4:10; Swete ἐπιβλέπουσιν). Hithpael לְהִתְחַזֵּק (חָזַק H2388, ‘to show himself strong / display his power’) acts on behalf of those whose heart is שָׁלֵם אֵלָיו (‘whole/undivided toward him’, H8003, with elliptical relative pronoun). Niphal נִסְכַּלְתָּ (‘you have acted foolishly’, סָכַל H5528; Swete ἠγνόηκας) recalls Samuel’s verdict on Saul (1 Sam 13:13). Swete renders plural מִלְחָמוֹת (‘wars’) in the singular (πόλεμος)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2CH-16-P2",
+      "is_poetry": false,
+      "analytical": "Then Asa was angry with the seer and put him in [the] house of the stocks, for [he was] in a rage against him over this. And Asa oppressed some of the people at that time.",
+      "literary": "Then Asa was angry with the seer and put him in the stocks, for he was in a rage with him because of this. And Asa inflicted cruelties upon some of the people at the same time.",
+      "dynamic": "Asa became furious with the seer and had him locked in the stocks, because he was enraged over this message. At that same time, Asa also brutally oppressed some of the people.",
+      "exegetical_note": "Marks a tragic deterioration in Asa’s final years: instead of humbling himself as Rehoboam had (12:6), Asa vents his anger (וַיִּכְעַס, כָּעַס H3707; בְזַעַף, זַעַף H2197, ‘in a rage’, omitted in Swete) by imprisoning God’s messenger in בֵּית הַמַּהְפֶּכֶת (‘the house of the stocks’, מַהְפֶּכֶת H4115, a wooden restraint frame twisting the prisoner’s posture, cf. Jer 20:2–3; 29:26; Swete εἰς φυλακήν). Piel וַיְרַצֵּץ (רָצַץ H7533, ‘crushed/oppressed’) with partitive מִן־הָעָם (‘some of the people’) indicates harsh repression of internal dissent."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2CH-16-P3",
+      "is_poetry": false,
+      "analytical": "Now behold, [the] acts of Asa, the first and the last, behold, they are written in [the] Book of the Kings of Judah and Israel.",
+      "literary": "Now the acts of Asa, from first to last, are written in the Book of the Kings of Judah and Israel.",
+      "dynamic": "The events of Asa’s reign, from beginning to end, are recorded in the Book of the Kings of Judah and Israel.",
+      "exegetical_note": "Standard Chronicler closing source citation (replacing ‘the Book of the Chronicles of the Kings of Judah’ in 1 Kgs 15:23 with סֵפֶר הַמְּלָכִים לִיהוּדָה וְיִשְׂרָאֵל, ‘the Book of the Kings of Judah and Israel’, cf. 25:26; 28:26; 32:32)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2CH-16-P3",
+      "is_poetry": false,
+      "analytical": "And Asa became-diseased in [the] thirty-ninth year of his reign in his feet; exceedingly severe [was] his disease; yet even in his disease he did not seek YHWH, but rather [sought] the physicians.",
+      "literary": "In the thirty-ninth year of his reign Asa became diseased in his feet, and his disease grew exceedingly severe; yet even in his disease he did not seek Yahweh, but sought help from physicians.",
+      "dynamic": "In the thirty-ninth year of his reign, Asa developed a severe disease in his feet. Though his illness became critical, even in his affliction he did not seek Yahweh, turning instead to physicians.",
+      "exegetical_note": "Expands the brief notice of 1 Kgs 15:23 (‘in his old age he was diseased in his feet’) with pointed Chronicler irony built on a bilingual wordplay: Asa’s own name (אָסָא H609, corresponding to Aramaic ʾāsāʾ, ‘healer/physician’) resonates against בָּרֹפְאִים (‘the physicians/healers’, Qal participle of רָפָא H7495)—the king named ‘Healer’ sought human healers rather than Yahweh, the true Healer (cf. Exod 15:26; 2 Chr 7:14). Rare by-form וַיֶּחֱלֶא (חָלָא H2456, variant of חָלָה ‘be sick’) pairs with the intensive Chronicles idiom עַד־לְמַעְלָה (‘exceedingly/to the utmost’, literally ‘upward’, H4605). Adversative כִּי after a negative means ‘but rather’ (Swete ἀλλὰ τοὺς ἰατρούς)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2CH-16-P3",
+      "is_poetry": false,
+      "analytical": "And Asa lay-down with his fathers, and he died in [the] forty-first year of his reign.",
+      "literary": "And Asa slept with his fathers, dying in the forty-first year of his reign.",
+      "dynamic": "Then Asa rested with his ancestors and died in the forty-first year of his reign.",
+      "exegetical_note": "Parallels 1 Kgs 15:24 (confirming the forty-one-year reign stated in 1 Kgs 15:10). Swete’s Septuagint inadvertently drops ‘eleven’ from the numeral, reading ἐν τῷ τριακοστῷ ἔτει (‘in the thirtieth year’), contradicting its own thirty-eighth and thirty-ninth year dates in vv. 1 and 12."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2CH-16-P3",
+      "is_poetry": false,
+      "analytical": "And they buried him in his tombs which he had hewn for himself in [the] City of David, and they laid him down on the bier which had been filled with spices and various-kinds blended by [the] ointment-maker’s art; and they burned for him an exceedingly great burning.",
+      "literary": "They buried him in the tomb that he had hewn out for himself in the City of David. They laid him on a bier filled with spices and diverse ointments prepared by the perfumer’s art, and they made a very great fire in his honor.",
+      "dynamic": "They buried him in the tomb he had carved out for himself in the City of David. They laid him on a burial bier packed with spices and various fragrant ointments skillfully blended by perfumers, and they kindled a massive aromatic fire in his honor.",
+      "exegetical_note": "Elaborates 1 Kgs 15:24 with an honorable royal funeral reflecting the people’s lasting esteem for Asa’s forty-one-year reign. Plural קִבְרֹתָיו (‘his tombs / multi-chambered burial complex’, H6913; Swete singular τῷ μνήματι) hewn out (כָּרָה H3738) in rock pairs with wordplay between Hiphil וַיַּשְׁכִּיבֻהוּ (‘they laid him down’, שָׁכַב H7901) and בַּמִּשְׁכָּב (‘on the bier/resting-couch’, H4904). Impersonal Piel מִלֵּא (‘had filled / was filled’; Swete plural ἔπλησαν) introduces בְּשָׂמִים (‘spices/balsam’, H1314), the Persian loanword זְנִים (‘various kinds’, זַן H2177, cf. Ps 144:13), and Pual participle מְרֻקָּחִים בְּמִרְקַחַת מַעֲשֶׂה (‘compounded by the perfumer’s art’, H7543 + H4842 + H4639, cf. Exod 30:25). Closing cognate clause וַיִּשְׂרְפוּ־לוֹ שְׂרֵפָה גְּדוֹלָה עַד־לִמְאֹד (‘burned for him an exceedingly great burning’, H8313 + H8316) describes a royal funerary bonfire of fragrant spices in his honor (cf. 21:19; Jer 34:5), not cremation of the corpse; Swete translates ἐκφορὰν μεγάλην σφόδρα (‘an exceedingly grand funeral procession’)."
+    }
+  ]
+}

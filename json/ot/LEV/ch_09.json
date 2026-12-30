@@ -1,0 +1,251 @@
+{
+  "book_code": "LEV",
+  "book_name": "Leviticus",
+  "chapter": 9,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "LEV-09-P1",
+      "title": "Moses Summons Aaron and the Elders for the Eighth-Day Service",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "LEV-09-P2",
+      "title": "Aaron Offers the Sacrifices for Himself",
+      "start_verse": 8,
+      "end_verse": 14
+    },
+    {
+      "id": "LEV-09-P3",
+      "title": "Aaron Offers the Sacrifices for the People",
+      "start_verse": 15,
+      "end_verse": 21
+    },
+    {
+      "id": "LEV-09-P4",
+      "title": "The Priestly Blessing, the Glory of Yahweh, and the Consuming Fire",
+      "start_verse": 22,
+      "end_verse": 24
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LEV-09-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-be on the eighth day [that] Moses called to Aaron and to his sons and to [the] elders of Israel,",
+      "literary": "On the eighth day Moses summoned Aaron and his sons and the elders of Israel,",
+      "dynamic": "On the eighth day, Moses summoned Aaron, his sons, and the elders of Israel.",
+      "exegetical_note": "WLC opens the sole Masoretic paragraph break of Leviticus 9 with the classic narrative temporal hinge וַיְהִי בַּיּוֹם הַשְּׁמִינִי (‘and it came to be on the eighth day,’ הָיָה H1961 + יוֹם H3117 + ordinal שְׁמִינִי H8066), immediately following the seven days of priestly ordination completed in ch. 8 (8:33–36) to inaugurate Israel’s permanent Tabernacle liturgy. DIVINE-NAME AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 11× across Leviticus 9 (vv. 2, 4 [2×], 5, 6 [2×], 7, 10, 21, 23, 24); H430 (אֱלֹהִים), H3069, and H3050 occur 0×; 1 Masoretic Ketiv/Qere pair occurs at 9:22 (ידו / יָדָיו); all 24 verses are prose; and Swete LXX aligns 1:1 across all 24 verses. VERIFIED QUMRAN & MASADA BOUNDS FOR LEVITICUS 9: MasLevᵇ (Mas1b, c. 10 BCE–10 CE, Masada VI) is strictly extant at 9:1–10, 12–13, and 22–24; 11QLevᵇ (11Q2, c. 50 CE, DJD XXIII) is strictly extant at 9:23–24 (extending to 10:2); zero verified Qumran or Masada manuscripts survive at 9:11 or 9:14–21. Moses summons Aaron, his four sons (still including Nadab and Abihu), and the representative elders of Israel (זִקְנֵי יִשְׂרָאֵל, זָקֵן H2205; Swete LXX τὴν γερουσίαν Ἰσραήλ ‘the council of elders of Israel’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LEV-09-P1",
+      "is_poetry": false,
+      "analytical": "and he said to Aaron, “Take for yourself a calf, a son of [the] herd, for a sin-offering [purification-offering], and a ram for a burnt-offering—unblemished [ones]—and bring-[them]-near before [the face of] YHWH.",
+      "literary": "and he said to Aaron, “Take for yourself a bull calf for a sin offering and a ram for a burnt offering, both unblemished, and present them before Yahweh.",
+      "dynamic": "He said to Aaron, “Take a young bull calf without defect for a purification offering and a ram without defect for a burnt offering, and present them before Yahweh.",
+      "exegetical_note": "OSHB OVERRIDE: וְאַיִל (אַיִל H352a, ‘ram’) prints unrelated homograph H352b ‘leader; chief.’ VERIFIED DSS: MasLevᵇ (Mas1b, extant 9:1–10). First of 11× H3068 tokens (לִפְנֵי יְהוָה). Remarkably, whereas a high priest’s standard purification offering elsewhere is a mature young bull (פַּר, 4:3; 8:14; 16:3), Moses here directs Aaron to bring עֵגֶל בֶּן־בָּקָר (‘a calf, a son of the herd,’ עֵגֶל H5695 + בָּקָר H1241; Swete LXX adds Μωυσῆς ‘Moses,’ ἁπαλόν ‘tender/young,’ and αὐτά ‘them’)—a poignant lexical reminder in classical exegesis of Aaron’s golden calf (עֵגֶל מַסֵּכָה, Exod 32:4, 8). Plural adjective תְּמִימִם (locked תָּמִים H8549, ‘unblemished / without defect’) modifies both locked חַטָּאת (H2403, OAV ‘sin-offering [purification-offering],’ OLV ‘sin offering,’ ODV ‘purification offering’) and locked עֹלָה (H5930, ‘burnt offering’). Hiphil imperative וְהַקְרֵב (קָרַב H7126) launches the chapter’s keynote presentation verb. Moses’s direct speech to Aaron continues unbroken across vv. 2–4."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LEV-09-P1",
+      "is_poetry": false,
+      "analytical": "And to [the] sons of Israel you shall speak, saying, ‘Take a male-goat of [the] goats for a sin-offering, and a calf and a lamb, sons of a year [one year old], unblemished [ones], for a burnt-offering,",
+      "literary": "And speak to the people of Israel: ‘Take a male goat for a sin offering, and a calf and a lamb, both a year old and unblemished, for a burnt offering,",
+      "dynamic": "Then tell the Israelites, ‘Take a male goat for a purification offering, along with a calf and a lamb—both a year old and without defect—for a burnt offering,",
+      "exegetical_note": "OSHB OVERRIDE: שְׂעִיר (שָׂעִיר H8163, ‘male goat / shaggy he-goat’) prints ‘satyr; demon.’ VERIFIED DSS: MasLevᵇ (Mas1b, extant 9:1–10). Moses authorizes Aaron—for the first time exercising his new public mediatorial voice (Piel 2ms תְּדַבֵּר ‘you shall speak’)—to instruct the people of Israel (בְּנֵי יִשְׂרָאֵל; NOTABLE SWETE LXX VARIANT: τῇ γερουσίᾳ Ἰσραήλ ‘to the council of elders of Israel,’ harmonizing with v. 1, plus adding numeral ἕνα ‘one’ before the goat). The people’s opening offerings pair a male goat (שְׂעִיר־עִזִּים, H8163 + H5795, the exact victim that later sparks the crisis of 10:16–20) as a purification offering with a dual burnt offering of two yearling animals—a calf (עֵגֶל H5695) and a lamb (כֶּבֶשׂ H3532), both בְּנֵי־שָׁנָה (‘sons of a year,’ idiomatic for one year old) and locked תְּמִימִם (‘unblemished / without defect’). Nested quotation continues directly into v. 4."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LEV-09-P1",
+      "is_poetry": false,
+      "analytical": "and an ox [bull] and a ram for peace-offerings to sacrifice before [the face of] YHWH, and a grain-offering mixed [mingled] with oil; for today YHWH appears to you [pl.].’”",
+      "literary": "and an ox and a ram for peace offerings, to sacrifice before Yahweh, and a grain offering mixed with oil; for today Yahweh will appear to you.’”",
+      "dynamic": "and an ox and a ram for fellowship offerings to sacrifice before Yahweh, together with a grain offering mixed with olive oil. For today Yahweh will appear to you.’”",
+      "exegetical_note": "DOUBLE H3068 VERSE (second and third of 11× H3068 tokens: לִפְנֵי יְהוָה ... הַיּוֹם יְהוָה נִרְאָה). TWO OSHB OVERRIDES: וָאַיִל (אַיִל H352a, ‘ram’) prints ‘leader; chief,’ and Qal passive participle בְּלוּלָה (בָּלַל H1101a, ‘mixed / mingled [with oil]’) prints unrelated homograph H1101b ‘to give provender.’ VERIFIED DSS: MasLevᵇ (Mas1b, extant 9:1–10). Completes the people’s fourfold inaugural liturgy by pairing locked peace/fellowship offerings (שְׁלָמִים H8002, with cognate infinitive לִזְבֹּחַ ‘to sacrifice,’ זָבַח H2076) and a locked grain offering (מִנְחָה H4503, mixed with שֶׁמֶן ‘olive oil’; Swete LXX renders שׁוֹר ‘ox’ as μόσχον ‘calf’ and מִנְחָה as σεμίδαλιν ‘fine flour’). The closing causal clause כִּי הַיּוֹם יְהוָה נִרְאָה אֲלֵיכֶם uses Niphal qatal נִרְאָה (רָאָה H7200) as a prophetic/imminent perfect expressing absolute certainty (‘appears / will appear today’; Swete LXX future ὀφθήσεται), anticipating the visible theophany of vv. 23–24. Closes both the nested Israelite summons and Moses’s speech begun in v. 2."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LEV-09-P1",
+      "is_poetry": false,
+      "analytical": "And they took what Moses had commanded to [the] front of [the] tent of meeting, and all the congregation drew-near and stood before [the face of] YHWH.",
+      "literary": "So they brought what Moses had commanded to the front of the tent of meeting, and all the congregation drew near and stood before Yahweh.",
+      "dynamic": "So they brought everything Moses had commanded to the front of the tent of meeting, and the whole community came forward and stood before Yahweh.",
+      "exegetical_note": "Fourth of 11× H3068 tokens (לִפְנֵי יְהוָה). VERIFIED DSS: MasLevᵇ (Mas1b, extant 9:1–10). Pregnant verb of motion וַיִּקְחוּ ... אֶל־פְּנֵי (‘they took [and brought] to the front of,’ לָקַח H3947; Swete LXX ἔλαβον καθὸ ἐνετείλατο Μωυσῆς) conveys immediate, exact obedience. Collective feminine noun כָּל־הָעֵדָה (locked עֵדָה H5712, ‘congregation / community’; Swete LXX πᾶσα συναγωγή) governs two plural sequential wayyiqtols—וַיִּקְרְבוּ (‘drew near,’ קָרַב H7126) and וַיַּעַמְדוּ (‘stood,’ עָמַד H5975)—assembling the entire covenant nation in reverent anticipation before locked אֹהֶל מוֹעֵד (‘tent of meeting,’ H168 + H4150; Swete LXX σκηνῆς τοῦ μαρτυρίου ‘tent of testimony’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LEV-09-P1",
+      "is_poetry": false,
+      "analytical": "And Moses said, “This [is] the word [thing] which YHWH commanded [that] you [pl.] shall do, so-that [the] glory of YHWH may appear to you [pl.].”",
+      "literary": "And Moses said, “This is the thing that Yahweh has commanded you to do, that the glory of Yahweh may appear to you.”",
+      "dynamic": "Moses said, “This is what Yahweh has commanded you to do, so that the glory of Yahweh may appear to you.”",
+      "exegetical_note": "DOUBLE H3068 VERSE (fifth and sixth of 11× H3068 tokens: צִוָּה יְהוָה ... כְּבוֹד יְהוָה). VERIFIED DSS: MasLevᵇ (Mas1b, extant 9:1–10). Links strict ritual fidelity (זֶה הַדָּבָר אֲשֶׁר־צִוָּה יְהוָה תַּעֲשׂוּ, echoing 8:5; Swete LXX renders צִוָּה ‘commanded’ as εἶπεν ‘said’ and imperative ποιήσατε) directly to the climactic goal of the Tabernacle: the visible manifestation of locked כְּבוֹד יְהוָה (‘the glory of Yahweh,’ כָּבוֹד H3519, occurring ONLY 2× in Leviticus here and at its fulfillment in v. 23!; Swete LXX δόξα Κυρίου). Coordinated Niphal jussive וְיֵרָא (רָאָה H7200) following yiqtol תַּעֲשׂוּ expresses purpose/result (‘so that [it] may appear’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LEV-09-P1",
+      "is_poetry": false,
+      "analytical": "And Moses said to Aaron, “Draw-near to the altar and make [offer] your sin-offering and your burnt-offering, and make-atonement on-behalf-of yourself and on-behalf-of the people; and make [offer] [the] offering of the people and make-atonement on-behalf-of them, just-as YHWH has commanded.”",
+      "literary": "Then Moses said to Aaron, “Draw near to the altar and offer your sin offering and your burnt offering, and make atonement for yourself and for the people; and offer the offering of the people and make atonement for them, just as Yahweh has commanded.”",
+      "dynamic": "Then Moses told Aaron, “Come to the altar and present your purification offering and your burnt offering to make atonement for yourself and for the people. Then present the people’s offering and make atonement for them, just as Yahweh has commanded.”",
+      "exegetical_note": "Seventh of 11× H3068 tokens (צִוָּה יְהוָה). OSHB OVERRIDE: Both occurrences of הָעָם (עַם H5971, ‘the people’) print ‘kinsman.’ VERIFIED DSS: MasLevᵇ (Mas1b, extant 9:1–10). Formal handover of altar ministry from Moses (who officiated throughout ch. 8) to Aaron: four vigorous Qal/Piel imperatives (קְרַב ‘draw near,’ עֲשֵׂה ‘offer/prepare’ bis, כַּפֵּר ‘make atonement’ bis, locked כָּפַר H3722) establish the permanent sacrificial order—first the priest’s own purification before mediating the people’s locked קָרְבָּן (H7133, ‘offering’; cf. Heb 5:3; 7:27). NOTABLE SWETE LXX VARIANT: Where MT states וְכַפֵּר בַּעַדְךָ וּבְעַד הָעָם (‘make atonement for yourself and for the people,’ reflecting how the high priest’s own status implicates the whole nation, cf. 4:3), Swete LXX reads καὶ τοῦ οἴκου σου (‘and for your house,’ harmonizing with the Day of Atonement formula in 16:6, 11, 17) and appends τῷ Μωυσῇ (‘to Moses’) at verse end."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LEV-09-P2",
+      "is_poetry": false,
+      "analytical": "So Aaron drew-near to the altar and slaughtered [the] calf of the sin-offering which [was] for himself.",
+      "literary": "So Aaron drew near to the altar and slaughtered the calf of the sin offering, which was for himself.",
+      "dynamic": "So Aaron approached the altar and slaughtered the calf for his own purification offering.",
+      "exegetical_note": "VERIFIED DSS: MasLevᵇ (Mas1b, extant 9:1–10). Launches Pericope 2 (vv. 8–14): Aaron’s very first act as consecrated high priest. Mirroring Moses’s imperative קְרַב in v. 7 with Qal wayyiqtol וַיִּקְרַב (קָרַב H7126), Aaron approaches the bronze courtyard altar and personally slaughters (שָׁחַט H7819) his own purification calf (עֵגֶל הַחַטָּאת אֲשֶׁר־לוֹ; Swete LXX omits the closing relative phrase אֲשֶׁר־לוֹ ‘which was for himself’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LEV-09-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Aaron brought the blood near to him, and he dipped his finger in the blood and put [some] upon [the] horns of the altar; and the [rest of the] blood he poured-out at [the] base of the altar.",
+      "literary": "And the sons of Aaron brought the blood to him, and he dipped his finger in the blood and put it on the horns of the altar, and poured out the rest of the blood at the base of the altar.",
+      "dynamic": "Aaron’s sons brought the blood to him, and he dipped his finger in the blood and applied it to the horns of the altar; then he poured out the remaining blood at the base of the altar.",
+      "exegetical_note": "OSHB OVERRIDE: Preposition עַל (H5921, ‘upon / on’) prints ‘forasmuch as.’ VERIFIED DSS: MasLevᵇ (Mas1b, extant 9:1–10). Aaron’s four sons (all four still faithfully serving alongside their father before the tragedy of ch. 10) collect the blood and present it to him (Hiphil וַיַּקְרִבוּ, קָרַב H7126). Exact blood-manipulation sequence matching 8:15: Aaron dips (טָבַל H2881) his finger (אֶצְבַּע H676) in the blood, daubs (נָתַן H5414) it upon the four altar horns (קַרְנוֹת הַמִּזְבֵּחַ, H7161), and pours out (disjunctive Qal qatal יָצַק, H3332) the remaining blood at the altar’s base (יְסוֹד H3247; Swete LXX βάσιν). Note the blood is NOT taken inside the Holy Place as in 4:5–7, because this inaugural calf purges the outer altar and Aaron’s household for public liturgy (parallel to 8:15)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LEV-09-P2",
+      "is_poetry": false,
+      "analytical": "And the fat and the kidneys and the appendage [long-lobe] from the liver, from the sin-offering, he turned-into-smoke upon the altar, just-as YHWH had commanded Moses.",
+      "literary": "But the fat and the kidneys and the long lobe of the liver from the sin offering he offered up in smoke on the altar, just as Yahweh had commanded Moses.",
+      "dynamic": "He burned the fat, the kidneys, and the lobe of the liver from the purification offering on the altar, just as Yahweh had commanded Moses.",
+      "exegetical_note": "Eighth of 11× H3068 tokens (צִוָּה יְהוָה). OSHB OVERRIDE: Hiphil qatal הִקְטִיר (קָטַר H6999, ‘turned into fragrant smoke / offered up on the altar’) prints ‘incense’—strictly distinguished from waste incineration שָׂרַף in the very next verse! VERIFIED DSS: MasLevᵇ (Mas1b, extant 9:1–10, before a 1-verse lacuna at v. 11). Lists the consecrated visceral portions—fat (חֵלֶב H2459), kidneys (כְּלָיֹת H3629), and caudate lobe/appendage from the liver (יֹתֶרֶת מִן־הַכָּבֵד, H3508 + H3516; Swete LXX τὸν λοβὸν τοῦ ἥπατος)—directed onto הַמִּזְבֵּחָה (directional -āh, ‘upon the altar’) in full compliance with 4:8–10 and 8:16."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LEV-09-P2",
+      "is_poetry": false,
+      "analytical": "And the flesh and the hide he burned-up with fire outside the camp.",
+      "literary": "And the flesh and the hide he burned up with fire outside the camp.",
+      "dynamic": "The meat and the hide, however, he burned completely with fire outside the camp.",
+      "exegetical_note": "Sharp lexical contrast with v. 10 הִקְטִיר (‘turned into fragrant smoke on the altar’): here Qal qatal שָׂרַף בָּאֵשׁ (שָׂרַף H8313, ‘burned up / incinerated with fire’; Swete LXX κατέκαυσεν αὐτὰ πυρί) disposes of the purification calf’s flesh (בָּשָׂר H1320) and hide (עוֹר H5785) outside the camp (מִחוּץ לַמַּחֲנֶה, locked מַחֲנֶה H4264; cf. 4:11–12; 8:17; Heb 13:11)—because an officiating priest may never eat his own purification offering (contrast the people’s goat in v. 15 and 10:17–18). Note Mas1b has a lacuna at v. 11."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LEV-09-P2",
+      "is_poetry": false,
+      "analytical": "Then he slaughtered the burnt-offering, and [the] sons of Aaron handed [delivered] the blood to him, and he dashed [tossed] it against [upon] the altar all around.",
+      "literary": "Then he slaughtered the burnt offering, and Aaron’s sons handed him the blood, and he dashed it against the sides of the altar all around.",
+      "dynamic": "Next he slaughtered the burnt offering. Aaron’s sons handed him the blood, and he splashed it against all sides of the altar.",
+      "exegetical_note": "OSHB OVERRIDE: Preposition עַל (H5921, ‘against / upon’) prints ‘forasmuch as.’ VERIFIED DSS: MasLevᵇ (Mas1b, resumes extant at 9:12–13). Aaron proceeds from his purification calf to his burnt-offering ram (locked עֹלָה H5930), executing the exact procedure of Lev 1:5–9 and 8:18–21. Features the first of three occurrences of rare Hiphil הִמְצִיא (‘hand over, deliver, present,’ מָצָא H4672—all three Torah occurrences stand exclusively in this chapter at vv. 12, 13, 18!; Swete LXX levels it to προσήνεγκαν ‘brought’), paired with the forceful blood verb וַיִּזְרְקֵהוּ (זָרַק H2236, ‘dashed / tossed / splashed’ around the altar perimeter, סָבִיב H5439)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LEV-09-P2",
+      "is_poetry": false,
+      "analytical": "And the burnt-offering they handed to him piece by piece, along with the head, and he turned [them] into smoke upon the altar.",
+      "literary": "And they handed the burnt offering to him piece by piece, together with the head, and he offered them up in smoke on the altar.",
+      "dynamic": "They also handed him the burnt offering piece by piece, along with the head, and he burned them on the altar.",
+      "exegetical_note": "THREE OSHB OVERRIDES: הָרֹאשׁ (רֹאשׁ H7218, ‘the head’) prints ‘Rôsh’; Hiphil wayyiqtol וַיַּקְטֵר (קָטַר H6999, ‘turned into smoke / offered up on the altar’) prints ‘incense’; and עַל (H5921, ‘upon / on’) prints ‘forasmuch as.’ VERIFIED DSS: MasLevᵇ (Mas1b, extant 9:12–13, before lacuna across 9:14–21). Second occurrence of Hiphil הִמְצִיאוּ (‘they handed over / delivered,’ מָצָא H4672): Aaron’s sons pass up the sectioned ram לִנְתָחֶיהָ (‘according to its cut pieces / piece by piece,’ נֵתַח H5409; Swete LXX κατὰ μέλη) together with the head for Aaron to arrange and turn into smoke on the altar."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LEV-09-P2",
+      "is_poetry": false,
+      "analytical": "And he washed the entrails [inward-parts] and the lower-legs, and turned [them] into smoke upon the burnt-offering on the altar.",
+      "literary": "And he washed the entrails and the legs and offered them up in smoke with the burnt offering on the altar.",
+      "dynamic": "Then he washed the internal organs and the legs and burned them on top of the burnt offering on the altar.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Hiphil וַיַּקְטֵר (קָטַר H6999, ‘turned into smoke / offered up’) prints ‘incense,’ and עַל (H5921, ‘upon / on / with’) prints ‘forasmuch as.’ Completes Aaron’s personal sacrifices (Pericope 2) per 1:9, 13 and 8:21: Aaron washes (רָחַץ H7364, used for animal viscera and human bathing, distinct from cloth laundering כָּבַס H3526) the internal organs (הַקֶּרֶב, H7130) and dual lower legs/shanks (הַכְּרָעָיִם, כָּרָע H3767) before burning them atop the burnt offering on directional הַמִּזְבֵּחָה (‘on the altar’). Note Swete LXX inserts ὕδατι (‘with water’), harmonizing with 1:9 and 8:21."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LEV-09-P3",
+      "is_poetry": false,
+      "analytical": "Then he brought-near [the] offering of the people, and he took [the] male-goat of the sin-offering which [was] for the people, and slaughtered it and offered-it-as-a-sin-offering [purified-with-it] like the first.",
+      "literary": "Then he presented the people’s offering, and took the male goat of the sin offering that was for the people, and slaughtered it and offered it as a sin offering like the first.",
+      "dynamic": "Next Aaron presented the people’s offering. He took the male goat for the people’s purification offering, slaughtered it, and offered it for purification just as he had done with the first.",
+      "exegetical_note": "FOUR OSHB OVERRIDES: Both tokens of הָעָם (עַם H5971, ‘the people’) print ‘kinsman’; שְׂעִיר (H8163, ‘male goat’) prints ‘satyr; demon’; and crucial Piel wayyiqtol וַיְחַטְּאֵהוּ (חָטָא H2398) prints Qal glosses ‘miss; go wrong; sin’—whereas cultic Piel חִטֵּא with a sacrificial victim as object means ‘offered it as a purification/sin offering’ (harmonized with 6:19 הַמְחַטֵּא אֹתָהּ). Launches Pericope 3 (vv. 15–21), shifting to the locked offering (קָרְבָּן H7133) of the people. Phrase כָּרִאשׁוֹן (‘like the first,’ רִאשׁוֹן H7223) refers concisely to the blood-daubing and fat-burning procedure of vv. 9–10—setting up the dramatic tension of 10:16–19, because unlike Aaron’s personal calf (burned outside the camp in v. 11), the meat of this people’s goat was meant to be eaten by the priests in the courtyard (6:19, 23; 10:17–18)! NOTABLE SWETE LXX VARIANTS: Swete LXX shifts singular וַיַּקְרֵב to plural προσήνεγκαν (‘they brought’) and omits MT וַיְחַטְּאֵהוּ (‘and offered it as a sin offering’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LEV-09-P3",
+      "is_poetry": false,
+      "analytical": "And he brought-near the burnt-offering and offered [made] it according-to the ordinance [regulation].",
+      "literary": "And he presented the burnt offering and offered it according to the regulation.",
+      "dynamic": "Then he presented the burnt offering and sacrificed it according to the prescribed procedure.",
+      "exegetical_note": "Concise 5-token narrative summary (preserving balanced word ratio across all tiers) covering the people’s dual burnt offering specified in v. 3 (a yearling calf and a yearling lamb). Cultic phrase וַיַּעֲשֶׂהָ כַּמִּשְׁפָּט (עָשָׂה H6213 + 3fs suffix referring to feminine הָעֹלָה + locked מִשְׁפָּט H4941 ‘ordinance / regulation / prescribed procedure’; Swete LXX ὡς καθήκει ‘as is fitting/prescribed’) encapsulates the full Lev 1:3–13 ritual without repeating every step."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LEV-09-P3",
+      "is_poetry": false,
+      "analytical": "And he brought-near the grain-offering, and filled his palm [handful] from it and turned [it] into smoke upon the altar, in-addition-to [the] burnt-offering of the morning.",
+      "literary": "And he presented the grain offering, took a handful of it, and offered it up in smoke on the altar, in addition to the morning burnt offering.",
+      "dynamic": "He also presented the grain offering, took a handful of it, and burned it on the altar in addition to the regular morning burnt offering.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Hiphil וַיַּקְטֵר (קָטַר H6999, ‘turned into smoke / offered up’) prints ‘incense,’ and עַל (H5921, ‘upon / on’) prints ‘forasmuch as.’ Aaron takes his full palm/handful (וַיְמַלֵּא כַפּוֹ מִמֶּנָּה, מָלֵא H4390 + כַּף H3709, the memorial portion of 2:2; Swete LXX pluralizes to τὰς χεῖρας ‘his hands’) from the people’s locked grain offering (מִנְחָה H4503) and burns it on the altar—leaving the remainder that Moses later directs the surviving priests to eat in 10:12! Closing note מִלְּבַד עֹלַת הַבֹּקֶר (‘in addition to the morning burnt offering,’ בֹּקֶר H1242; Swete LXX χωρὶς τοῦ ὁλοκαυτώματος τοῦ πρωινοῦ) confirms that the daily tamid morning sacrifice (Exod 29:38–42) is already functioning on Day 8."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LEV-09-P3",
+      "is_poetry": false,
+      "analytical": "Then he slaughtered the ox [bull] and the ram, [the] sacrifice of peace-offerings which [was] for the people; and [the] sons of Aaron handed [delivered] the blood to him, and he dashed [tossed] it against [upon] the altar all around.",
+      "literary": "Then he slaughtered the ox and the ram, the sacrifice of peace offerings for the people. And Aaron’s sons handed him the blood, and he dashed it against the sides of the altar all around.",
+      "dynamic": "Then he slaughtered the ox and the ram as the people’s fellowship sacrifice. Aaron’s sons handed him the blood, and he splashed it against all sides of the altar.",
+      "exegetical_note": "THREE OSHB OVERRIDES: הָאַיִל (אַיִל H352a, ‘the ram’) prints ‘leader; chief’; לָעָם (עַם H5971, ‘for the people’) prints ‘kinsman’; and עַל (H5921, ‘against / upon’) prints ‘forasmuch as.’ Presents the fourth and final component of the people’s eighth-day liturgy—locked זֶבַח הַשְּׁלָמִים (‘sacrifice of peace offerings / fellowship sacrifice,’ H2077 + H8002; Swete LXX renders שׁוֹר as μόσχον ‘calf’ as in v. 4). Features the third and final Torah occurrence of Hiphil וַיַּמְצִאוּ (‘handed over / delivered,’ מָצָא H4672; cf. vv. 12–13), followed by forceful blood-dashing וַיִּזְרְקֵהוּ (זָרַק H2236) against the altar perimeter (סָבִיב H5439) per 3:2, 8."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LEV-09-P3",
+      "is_poetry": false,
+      "analytical": "And the fat-portions from the ox and from the ram—the fat-tail, and that-which-covers [the entrails], and the kidneys, and [the] appendage of the liver—",
+      "literary": "And the fat portions from the ox and from the ram—the fat tail, the layer covering the entrails, the kidneys, and the long lobe of the liver—",
+      "dynamic": "They also brought the fat portions from the ox and the ram—the fat tail, the fat covering the internal organs, the kidneys, and the lobe of the liver—",
+      "exegetical_note": "OSHB OVERRIDE: הָאַיִל (אַיִל H352a, ‘the ram’) prints ‘leader; chief.’ Syntactically fronts the direct-object list of altar fat portions (plural הַחֲלָבִים, חֵלֶב H2459) either as a continuation of ‘handed’ (v. 18) or as a casus pendens directly resumed by וַיָּשִׂימוּ אֶת־הַחֲלָבִים (‘and they placed the fat portions’) in v. 20—smoothed smoothly across the verse boundary while keeping MT’s terse catalog intact: the broad-tailed sheep’s fat tail (הָאַלְיָה, אַלְיָה H451), the omental covering fat (וְהַמְכַסֶּה, מְכַסֶּה H4374, abbreviated from הַחֵלֶב הַמְכַסֶּה אֶת־הַקֶּרֶב in 3:3), the kidneys (הַכְּלָיֹת H3629), and the liver lobe (יֹתֶרֶת הַכָּבֵד, H3508 + H3516). MAJOR SWETE LXX EXPANSION: Swete LXX harmonizes MT’s abbreviated list directly with Lev 3:3–4, 9–10, expanding it to τὴν ὀσφὺν καὶ τὸ στέαρ τὸ κατακαλύπτον ἐπὶ τῆς κοιλίας καὶ τοὺς δύο νεφροὺς καὶ τὸ στέαρ τὸ ἐπ᾽ αὐτῶν καὶ τὸν λοβὸν τὸν ἐπὶ τοῦ ἥπατος (‘the loin, and the fat covering the belly, and the two kidneys and the fat upon them, and the lobe upon the liver’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LEV-09-P3",
+      "is_poetry": false,
+      "analytical": "and they placed the fat-portions upon the breasts, and he turned the fat-portions into smoke upon the altar.",
+      "literary": "these fat portions they placed on the breasts, and Aaron offered the fat portions up in smoke on the altar.",
+      "dynamic": "and placed these fat portions on top of the breasts. Then Aaron burned the fat portions on the altar.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Preposition עַל (H5921, ‘upon / on’) prints ‘forasmuch as,’ and Hiphil וַיַּקְטֵר (קָטַר H6999, ‘turned into smoke / offered up’) prints ‘incense.’ Follows the peace-offering presentation sequence legislated in 7:30–31: Aaron’s sons (plural וַיָּשִׂימוּ, שׂוּם H7760) arrange the visceral fat portions atop the plural breasts (הֶחָזוֹת, חָזֶה H2373—of both the ox and the ram), after which Aaron himself (singular וַיַּקְטֵר) turns the fat into fragrant smoke upon directional הַמִּזְבֵּחָה (‘upon the altar’). NOTABLE SWETE LXX INVERSION: Swete LXX reverses the grammatical numbers of the two verbs—singular ἐπέθηκεν (‘he placed’) followed by plural ἀνήνεγκαν (‘they offered up’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LEV-09-P3",
+      "is_poetry": false,
+      "analytical": "And the breasts and the right thigh Aaron waved [elevated] [as] a wave-offering [elevation-offering] before [the face of] YHWH, just-as Moses had commanded.",
+      "literary": "And the breasts and the right thigh Aaron waved as a wave offering before Yahweh, just as Moses had commanded.",
+      "dynamic": "Aaron waved the breasts and the right thigh as a special offering before Yahweh, just as Moses had commanded.",
+      "exegetical_note": "Ninth of 11× H3068 tokens (לִפְנֵי יְהוָה). OSHB OVERRIDE: Hiphil qatal הֵנִיף (נוּף H5130, ‘waved / elevated’) prints ‘besprinkle.’ Closes Pericope 3 by executing the priestly-dues ceremony of 7:30–34: Aaron ritually elevates the plural breasts (הֶחָזוֹת, H2373; Swete LXX singular τὸ στηθύνιον) and the right thigh (שׁוֹק הַיָּמִין, H7785 + H3225; Swete LXX τὸν βραχίονα τὸν δεξιόν ‘the right shoulder’) as a locked wave/special offering (תְּנוּפָה H8573; Swete LXX ἀφεῖλεν ... ἀφαίρεμα ‘set apart ... a lifted portion’) before Yahweh—portions Moses later tells Aaron’s household to eat in 10:14–15. NOTABLE ANCIENT-WITNESS VARIANT: MT concludes כַּאֲשֶׁר צִוָּה מֹשֶׁה (‘just as Moses had commanded’), whereas both SP (כאשר צוה יהוה את משה) and Swete LXX (ὃν τρόπον συνέταξεν Κύριος τῷ Μωυσῇ, ‘just as the Lord commanded Moses’) expand to the standard Yahweh-to-Moses compliance refrain of ch. 8."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LEV-09-P4",
+      "is_poetry": false,
+      "analytical": "Then Aaron lifted-up his hands toward the people and blessed them; and he came-down from making [offering] the sin-offering and the burnt-offering and the peace-offerings.",
+      "literary": "Then Aaron lifted up his hands toward the people and blessed them, and he came down from offering the sin offering, the burnt offering, and the peace offerings.",
+      "dynamic": "Then Aaron lifted his hands toward the people and blessed them. After completing the purification offering, the burnt offering, and the fellowship offerings, he stepped down from the altar.",
+      "exegetical_note": "MASORETIC KETIV / QERE HARD LOCK (1 OF 2 K/Q PAIRS IN LEV 1–15): Consonantal Ketiv reads defective ידו (singular יָדוֹ ‘his hand,’ or archaic defective dual omitting medial yod on suffix -āw, identical to Exod 32:19 מידו / מִיָּדָיו), whereas Masoretic Qere reads explicit dual יָדָיו (‘his hands,’ יָד H3027). Following Charter Section 5.2, all three tiers follow the Masoretic Qere (‘his hands’), decisively confirmed by Swete LXX (τὰς χεῖρας ‘the hands’), Samaritan Pentateuch (ידיו), and VERIFIED MASADA WITNESS MasLevᵇ (Mas1b, resumes extant at 9:22–24 and preserves plural/dual ידיו!). OSHB OVERRIDE: הָעָם (עַם H5971, ‘the people’) prints ‘kinsman.’ Launches Pericope 4 (vv. 22–24) with the Bible’s inaugural priestly benediction (נְשִׂיאַת כַּפַּיִם, raising both hands over Israel, anticipating the Aaronic Blessing of Num 6:22–27). Verb וַיֵּרֶד (‘and he came down / descended,’ יָרַד H3381) implies that Aaron stood on an elevated altar platform or ramp (built without steps per Exod 20:26) while completing the three sacrificial classes (locked חַטָּאת, עֹלָה, and שְׁלָמִים)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LEV-09-P4",
+      "is_poetry": false,
+      "analytical": "And Moses and Aaron went into [the] tent of meeting, and they came-out and blessed the people; and [the] glory of YHWH appeared to all the people.",
+      "literary": "And Moses and Aaron went into the tent of meeting; and when they came out, they blessed the people, and the glory of Yahweh appeared to all the people.",
+      "dynamic": "Then Moses and Aaron entered the tent of meeting. When they came out, they blessed the people, and the glory of Yahweh appeared to all the people.",
+      "exegetical_note": "Tenth of 11× H3068 tokens (כְבוֹד־יְהוָה). OSHB OVERRIDE: Both occurrences of הָעָם (עַם H5971, ‘the people’) print ‘kinsman.’ VERIFIED QUMRAN & MASADA DSS: BOTH MasLevᵇ (Mas1b, extant 9:22–24) AND 11QLevᵇ (11Q2, c. 50 CE, DJD XXIII, extant 9:23–10:2) survive at this climax! Narrative turning point directly resolving Exod 40:35 (where Moses was unable to enter the glory-filled Tabernacle): now Moses leads the newly consecrated high priest Aaron inside locked אֹהֶל מוֹעֵד (‘the tent of meeting’—inducting Aaron into the Holy Place ministry of lampstand, bread table, and golden incense altar; singular verb וַיָּבֹא agrees with the first compound subject מֹשֶׁה before shifting to plural וַיֵּצְאוּ וַיְבָרֲכוּ ‘they came out and blessed’). Upon their joint blessing (Swete LXX expands to πάντα τὸν λαόν ‘all the people’), Moses’s promise of v. 6 is fulfilled as locked כְּבוֹד יְהוָה (‘the glory of Yahweh,’ כָּבוֹד H3519, second of 2× in Leviticus) blazes visibly before the entire nation."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "LEV-09-P4",
+      "is_poetry": false,
+      "analytical": "And fire came-out from before [the face of] YHWH and consumed upon the altar the burnt-offering and the fat-portions; and all the people saw [it], and they shouted-for-joy and fell upon their faces.",
+      "literary": "And fire came out from before Yahweh and consumed the burnt offering and the fat portions on the altar. When all the people saw it, they shouted for joy and fell on their faces.",
+      "dynamic": "Fire blazed out from the presence of Yahweh and consumed the burnt offering and the fat portions on the altar. When all the people saw it, they shouted for joy and fell facedown to the ground.",
+      "exegetical_note": "Eleventh and final of 11× H3068 tokens in Leviticus 9 (מִלִּפְנֵי יְהוָה). FOUR CRITICAL OSHB OVERRIDES: (1) Qal wayyiqtol וַיָּרֹנּוּ (רָנַן H7442, ‘they shouted for joy / cried out in jubilant awe’) prints corrupt gloss ‘overcome’—never copy OSHB here! (Contrast Swete LXX καὶ ἐξέστη ‘and were amazed/astonished’); (2) both occurrences of עַל (H5921, ‘upon / on’) print ‘forasmuch as’; and (3) הָעָם (עַם H5971, ‘the people’) prints ‘kinsman.’ VERIFIED QUMRAN & MASADA DSS: BOTH MasLevᵇ (Mas1b, extant 9:22–24) AND 11QLevᵇ (11Q2, extant 9:23–10:2) survive at this climactic verse. Divine fire shooting forth from Yahweh’s sanctuary presence (וַתֵּצֵא אֵשׁ מִלִּפְנֵי יְהוָה וַתֹּאכַל, feminine אֵשׁ H784 governing 3fs verbs; cf. Judg 6:21; 1 Kgs 18:38; 1 Chr 21:26; 2 Chr 7:1) publicly ratifies the newly inaugurated altar and priesthood, igniting the perpetual altar fire (6:5–6) and moving all Israel to ecstatic praise and prostrate worship (וַיִּפְּלוּ עַל־פְּנֵיהֶם). Tragically, this EXACT clause וַתֵּצֵא אֵשׁ מִלִּפְנֵי יְהוָה וַתֹּאכַל will mirror verbatim in lethal judgment just two verses later at 10:2!"
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 102,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-102-P1",
+      "title": "An Afflicted Sufferer’s Cry Amid Wasting Grief",
+      "start_verse": 1,
+      "end_verse": 12
+    },
+    {
+      "id": "PSA-102-P2",
+      "title": "Yahweh’s Eternal Throne and the Rebuilding of Zion",
+      "start_verse": 13,
+      "end_verse": 23
+    },
+    {
+      "id": "PSA-102-P3",
+      "title": "Mortal Frailty Contrasted with the Unchanging Creator",
+      "start_verse": 24,
+      "end_verse": 29
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-102-P1",
+      "is_poetry": false,
+      "analytical": "A prayer of an afflicted-one when he grows-faint and before YHWH pours-out his complaint.",
+      "literary": "A prayer of an afflicted person when he grows faint and pours out his complaint before Yahweh.",
+      "dynamic": "A prayer for someone overwhelmed by affliction, growing faint and pouring out a heartfelt lament before Yahweh.",
+      "exegetical_note": "Masoretic paragraph start; MT 102:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 102:2–29 = EV 102:1–28; Swete 101:1–29 aligns 1:1 with MT: Προσευχὴ τῷ πτωχῷ, ὅταν ἀκηδιάσῃ καὶ ἐναντίον Κυρίου ἐκχέῃ τὴν δέησιν αὐτοῦ.). One of only four standalone prose superscriptions in the Psalter containing יְהוָה (H3068; the others are Ps 7:1; 18:1 [3×]; 36:1). Psalm 102 contains 8 occurrences of יְהוָה (vv. 1, 2, 13, 16, 17, 20, 22, 23), 1 non-imperative occurrence of יָהּ (H3050, v. 19), and 1 Masoretic Ketiv/Qere (v. 24). Unique liturgical rubric offering this penitential lament to any עָנִי (‘afflicted/poor one,’ H6041) when Qal יַעֲטֹף (BDB עָטַף III, ‘grow faint, feeble,’ H5848—NOT homograph עָטַף II ‘envelop oneself’ printed in OSHB!) and he pours out שִׂיחוֹ (‘his complaint/lament,’ H7879; cf. 1 Sam 1:15–16; Ps 142:3)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-102-P1",
+      "is_poetry": true,
+      "analytical": "YHWH, hear my prayer,\nand let my cry-for-help to you come!",
+      "literary": "Yahweh, hear my prayer,\nand let my cry for help reach you!",
+      "dynamic": "Yahweh, listen to my prayer,\nand let my desperate cry for help come straight to you!",
+      "exegetical_note": "MT 102:2 [EV 102:1]; Swete 101:2 (Εἰσάκουσον, Κύριε, τῆς προσευχῆς μου, καὶ ἡ κραυγή μου πρὸς σὲ ἐλθάτω.). Second of 8 occurrences of יְהוָה (H3068). Classic individual-lament invocation pairing lengthened imperative שִׁמְעָה (‘hear!’ H8085) + תְפִלָּתִי (‘my prayer,’ H8605, linking back to v. 1) with jussive תָבוֹא (‘let come,’ H935) + שַׁוְעָתִי (‘my cry for help,’ H7775; cf. Exod 2:23; Ps 18:7; 39:13)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-102-P1",
+      "is_poetry": true,
+      "analytical": "Do not hide your face from me in [the] day of distress to me;\nincline to me your ear;\nin [the] day I call, hasten, answer me!",
+      "literary": "Do not conceal your face from me in my day of distress;\nturn your ear toward me;\nin the day when I call, answer me swiftly!",
+      "dynamic": "Do not turn your face away from me in my day of trouble;\nbend your ear down to listen;\nthe moment I call out, hurry and answer me!",
+      "exegetical_note": "MT 102:3 [EV 102:2]; Swete 101:3 (μὴ ἀποστρέψῃς τὸ πρόσωπόν σου ἀπ᾽ ἐμοῦ· ἐν ᾗ ἂν ἡμέρᾳ θλίβωμαι, κλῖνον τὸ οὖς σου πρὸς μέ· ἐν ᾗ ἂν ἡμέρᾳ ἐπικαλέσωμαί σε, ταχὺ εἰσάκουσόν μου.). WLC marks a Masoretic paseq after פָּנֶיךָ. Tricolon stacking three urgent lament petitions (cf. Ps 27:9; 31:3; 69:18): Hiphil jussive אַל־תַּסְתֵּר פָּנֶיךָ (‘do not hide your face,’ H5641), Hiphil imperative הַטֵּה־אֵלַי אָזְנֶךָ (‘incline your ear to me,’ H5186), and adverbial Piel imperative מַהֵר (‘hasten, swiftly,’ H4118) governing Qal עֲנֵנִי (BDB עָנָה I ‘answer me,’ H6030—never OSHB ‘dwell’). Note impersonal stative צַר לִי (‘it is strait/distressing to me,’ צָרַר/צַר H6862—never OSHB homograph ‘pebble; flint’!)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-102-P1",
+      "is_poetry": true,
+      "analytical": "For have vanished in smoke my days,\nand my bones like a hearth [burning-mass] have been-scorched.",
+      "literary": "For my days have vanished away like smoke,\nand my bones burn like a glowing hearth.",
+      "dynamic": "For my days are vanishing like wisps of smoke,\nand my bones blaze with fever like a scorching hearth.",
+      "exegetical_note": "MT 102:4 [EV 102:3]; Swete 101:4 (ὅτι ἐξέλιπον ὡσεὶ καπνὸς αἱ ἡμέραι μου, καὶ τὰ ὀστᾶ μου ὡσεὶ φρύγιον συνεφρύγησαν.). Pairs Qal כָלוּ בְעָשָׁן (כָּלָה ‘come to an end, vanish,’ H3615 + beth essentiae ‘as/in smoke,’ עָשָׁן H6227; Swete ὡσεὶ καπνός, cf. Ps 37:20) with Niphal נִחָרוּ (חָרַר ‘be hot, scorched, burned,’ H2787; cf. Job 30:30). WLC prints Masoretic divided כְּמוֹ־קֵד for כְּמוֹקֵד (preposition כְּ + מוֹקֵד ‘hearth, burning mass,’ BDB H4168)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-102-P1",
+      "is_poetry": true,
+      "analytical": "Struck-down like the grass and dried-up [is] my heart,\nfor I have forgotten to eat my bread.",
+      "literary": "Stricken like grass and withered is my heart,\nbecause I have forgotten to eat my bread.",
+      "dynamic": "My heart is blighted and parched like sun-scorched grass;\nI even forget to eat my daily food.",
+      "exegetical_note": "MT 102:5 [EV 102:4]; Swete 101:5 (ἐπλήγην ὡσεὶ χόρτος καὶ ἐξηράνθη ἡ καρδία μου, ὅτι ἐπελαθόμην τοῦ φαγεῖν τὸν ἄρτον μου.). Hophal הוּכָּה (נָכָה ‘be struck/smitten,’ H5221, as by scorching heat, cf. Ps 121:6; Jonah 4:7) + wayyiqtol וַיִּבַשׁ (יָבֵשׁ ‘dry up, wither,’ H3001, framing an inclusio with v. 12 כָּעֵשֶׂב אִיבָשׁ) depict total emotional and bodily exhaustion causing complete loss of appetite (שָׁכַחְתִּי מֵאֲכֹל לַחְמִי, H7911 + H398 + H3899)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-102-P1",
+      "is_poetry": true,
+      "analytical": "From [the] sound of my groaning\nclings my bone to my flesh.",
+      "literary": "Because of my loud groaning,\nmy bones cling to my flesh.",
+      "dynamic": "From all my loud, exhausting groaning,\nmy skin hangs tight against my bones.",
+      "exegetical_note": "MT 102:6 [EV 102:5]; Swete 101:6 (ἀπὸ φωνῆς τοῦ στεναγμοῦ μου ἐκολλήθη τὸ ὀστοῦν μου τῇ σαρκί μου.). Concise 5-token lament of severe emaciation (cf. Job 19:20; Lam 4:8): מִקּוֹל אַנְחָתִי (‘from the voice/sound of my groaning,’ H6963 + H585) + Qal דָּבְקָה עַצְמִי לִבְשָׂרִי (‘my bone [collective] clings to my flesh/skin,’ H1692 + H6106 + H1320)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-102-P1",
+      "is_poetry": true,
+      "analytical": "I resemble a desert-owl [pelican] of [the] wilderness;\nI have become like a little-owl of ruins.",
+      "literary": "I resemble an owl of the wilderness;\nI have become like a little owl among the ruins.",
+      "dynamic": "I am as solitary as a desert owl out in the wasteland;\nI have become like a screech owl haunting crumbling ruins.",
+      "exegetical_note": "MT 102:7 [EV 102:6]; Swete 101:7 (ὡμοιώθην πελεκᾶνι ἐρημικῷ, ἐγενήθην ὡσεὶ νυκτικόραξ ἐν οἰκοπέδῳ,). Twin images of eerie isolation drawn from unclean desert/ruin birds (cf. Lev 11:17–18; Isa 34:11; Zeph 2:14): קָאַת (H6893, traditionally rendered ‘pelican’ following Swete πελεκᾶνι and BDB, though desert habitat מִדְבָּר [H4057 ‘wilderness’—never OSHB ‘mouth’!] favors a species of desert owl) paired with BDB כּוֹס II (‘a kind of owl,’ H3563; Swete νυκτικόραξ ‘night-raven’—distinct from homograph כּוֹס I ‘cup’) inhabiting חֳרָבוֹת (‘waste places, ruins,’ H2723)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-102-P1",
+      "is_poetry": true,
+      "analytical": "I lie-awake, and I have become\nlike a bird solitary upon a roof.",
+      "literary": "I keep sleepless watch, and I have become\nlike a lone bird perched upon a housetop.",
+      "dynamic": "I lie wide awake through the night,\nlike a solitary bird stranded on a rooftop.",
+      "exegetical_note": "MT 102:8 [EV 102:7]; Swete 101:8 (ἠγρύπνησα καὶ ἐγενήθην ὡσεὶ στρουθίον μονάζον ἐπὶ δώματι.). Qal שָׁקַדְתִּי (שָׁקַד ‘keep wakeful watch, be sleepless,’ H8245) leads into the poignant third avian simile: כְּצִפּוֹר בּוֹדֵד עַל־גָּג (‘like a solitary bird upon a flat housetop,’ H6833 + H909 + H1406), evoking bereavement and social abandonment."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-102-P1",
+      "is_poetry": true,
+      "analytical": "All the day have taunted me my enemies;\nthose-raving-against me by me swear [curses].",
+      "literary": "All day long my enemies taunt me;\nthose who rail furiously against me use my name as a curse.",
+      "dynamic": "All day long my enemies hurl insults at me;\nthose who rage against me use my name to pronounce curses.",
+      "exegetical_note": "MT 102:9 [EV 102:8]; Swete 101:9 (ὅλην τὴν ἡμέραν ὠνείδιζόν με οἱ ἐχθροί μου, καὶ οἱ ἐπαινοῦντές με κατ᾽ ἐμοῦ ὤμνυον.). Piel חֵרְפוּנִי (חָרַף ‘taunt, reproach,’ H2778) pairs with Poal participle מְהוֹלָלַי (‘those who rave madly / rail furiously against me,’ BDB הָלַל II ‘be mad/boastful,’ H1984—NOT OSHB’s erroneous ‘shine’ הָלַל I! Note Swete οἱ ἐπαινοῦντές με ‘those who praised me’ derived it from Piel ‘praise’). Idiomatic בִּי נִשְׁבָּעוּ (‘swear by me,’ Niphal שָׁבַע H7650) means invoking the sufferer’s wretched fate as a standard curse formula (cf. Num 5:21; Jer 29:22)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-102-P1",
+      "is_poetry": true,
+      "analytical": "For ashes like the bread I have eaten,\nand my drink with weeping I have mixed,",
+      "literary": "For I have eaten ashes as my bread,\nand mingled my drink with weeping,",
+      "dynamic": "For I have been eating ashes as though they were bread,\nand mixing my drink with bitter tears,",
+      "exegetical_note": "MT 102:10 [EV 102:9]; Swete 101:10 (ὅτι σποδὸν ὡσεὶ ἄρτον ἔφαγον, καὶ τὸ πόμα μου μετὰ κλαυθμοῦ ἐκίρνων,). Hyperbolic mourning imagery echoing Ps 42:4 and 80:6: אֵפֶר (‘ashes’ of penitence and grief, H665; cf. Job 2:8; 42:6) replaces לֶחֶם (‘bread,’ H3899), while rare plural-form שִׁקֻּוַי (‘my drink,’ H8249 [1×], grouped in BDB under שִׁקּוּי with Hos 2:7 and Prov 3:8, OSHB H8250) is mixed (מָסָכְתִּי, H4537) בִּבְכִי (‘with weeping,’ H1065)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-102-P1",
+      "is_poetry": true,
+      "analytical": "because-of [from before] your indignation and your wrath;\nfor you have lifted me up and thrown me away.",
+      "literary": "because of your indignation and your wrath;\nfor you have lifted me up and flung me aside.",
+      "dynamic": "all because of your blazing indignation and wrath;\nfor you picked me up only to hurl me down.",
+      "exegetical_note": "MT 102:11 [EV 102:10]; Swete 101:11 (ἀπὸ προσώπου τῆς ὀργῆς σου καὶ τοῦ θυμοῦ σου, ὅτι ἐπάρας κατέρραξάς με.). Reveals the deepest root of the sufferer’s anguish: divine displeasure (זַעַמְךָ וְקִצְפֶּךָ, H2195 + H7110). Vivid storm-wind metaphor (cf. Job 27:21; 30:22): Qal נְשָׂאתַנִי (נָשָׂא ‘lift up,’ H5375) followed by Hiphil wayyiqtol וַתַּשְׁלִיכֵנִי (שָׁלַךְ ‘cast down, fling away,’ H7993)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-102-P1",
+      "is_poetry": true,
+      "analytical": "My days [are] like a shadow stretched-out [lengthening],\nand I myself like the grass am withering.",
+      "literary": "My days are like a lengthening evening shadow,\nand I myself wither away like grass.",
+      "dynamic": "My days are fading like a long evening shadow,\nand I am drying up like scorched grass.",
+      "exegetical_note": "MT 102:12 [EV 102:11]; Swete 101:12 (αἱ ἡμέραι μου ὡσεὶ σκιὰ ἐκλίθησαν, καὶ ἐγὼ ὡσεὶ χόρτος ἐξηράνθην.). Closes the opening lament with an inclusio back to v. 5 (כָּעֵשֶׂב אִיבָשׁ, ‘like grass I wither,’ H6212 + H3001). Qal passive participle נָטוּי (נָטָה ‘stretched out, declining,’ H5186) with צֵל (‘shadow,’ H6738) pictures the elongated dusk shadow poised to vanish into darkness (cf. Ps 109:23; Jer 6:4)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-102-P2",
+      "is_poetry": true,
+      "analytical": "Yet you, YHWH, forever sit-enthroned,\nand your remembrance [is] to generation and generation.",
+      "literary": "Yet you, Yahweh, sit enthroned forever,\nand your renown endures to generation after generation.",
+      "dynamic": "Yet you, Yahweh, remain enthroned forever,\nand your fame endures from one generation to the next.",
+      "exegetical_note": "MT 102:13 [EV 102:12]; Swete 101:13 (σὺ δέ, Κύριε, εἰς τὸν αἰῶνα μένεις, καὶ τὸ μνημόσυνόν σου εἰς γενεὰν καὶ γενεάν.). Third of 8 occurrences of יְהוָה (H3068), marking the dramatic theological hinge of Psalm 102 (emphatic adversative וְאַתָּה ‘Yet you!’). Closely parallels Lam 5:19: Qal תֵּשֵׁב (יָשַׁב ‘sit enthroned, abide,’ H3427; Swete μένεις) paired with וְזִכְרְךָ (‘your memorial-name / renown,’ H2143; cf. Exod 3:15; Ps 135:13) לְדֹר וָדֹר (‘to generation and generation,’ H1755)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-102-P2",
+      "is_poetry": true,
+      "analytical": "You yourself will arise, you will have-compassion-on Zion,\nfor [it is the] time to show-favor-to her, for has come [the] appointed-time.",
+      "literary": "You yourself will arise and have compassion upon Zion,\nfor it is time to show her favor—the appointed time has arrived.",
+      "dynamic": "You will rise up and pour out compassion on Zion,\nbecause the time to favor her has come—the appointed hour is here.",
+      "exegetical_note": "MT 102:14 [EV 102:13]; Swete 101:14 (σὺ ἀναστὰς οἰκτειρήσεις τὴν Σειών, ὅτι καιρὸς τοῦ οἰκτειρῆσαι αὐτήν, ὅτι ἥκει καιρός.). Widens the individual lament into communal hope for ruined exilic Zion (צִיּוֹן, H6726). Emphatic אַתָּה introduces asyndetic verbs תָקוּם (קוּם ‘arise,’ H6965—never OSHB ‘Leb Qamay’!) and Piel תְּרַחֵם (רָחַם ‘have compassion on,’ H7355). Qal infinitive construct לְחֶנְנָהּ is BDB חָנַן I (‘show favor, be gracious to,’ H2603—never OSHB’s erroneous homograph חָנַן II ‘be loathsome’!), anchored in מוֹעֵד (‘appointed time,’ H4150, recalling prophetic schedules of restoration such as Jer 29:10)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-102-P2",
+      "is_poetry": true,
+      "analytical": "For take-delight your servants in her stones,\nand her dust they cherish-with-pity.",
+      "literary": "For your servants hold her very stones dear,\nand look with pity upon her dust.",
+      "dynamic": "For your servants deeply treasure even her fallen stones,\nand feel tender sorrow over her very dust.",
+      "exegetical_note": "MT 102:15 [EV 102:14]; Swete 101:15 (ὅτι εὐδόκησαν οἱ δοῦλοί σου τοὺς λίθους αὐτῆς, καὶ τὸν χοῦν αὐτῆς οἰκτειρήσουσιν·). Deeply moving picture of exiles mourning Jerusalem’s shattered rubble (cf. Neh 1:3–4; 4:4): Qal רָצוּ (רָצָה ‘be pleased with, delight in, hold dear,’ H7521) with אֲבָנֶיהָ (‘her stones,’ H68) and Poel יְחֹנֵנוּ (BDB חָנַן I ‘direct favor/pity to,’ H2603—never homograph ‘be loathsome’!) with עֲפָרָהּ (‘her dust,’ H6083)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-102-P2",
+      "is_poetry": true,
+      "analytical": "And shall fear nations the name of YHWH,\nand all [the] kings of the earth your glory,",
+      "literary": "Then the nations will revere the name of Yahweh,\nand all the kings of the earth your glory,",
+      "dynamic": "Then the nations will stand in awe of Yahweh’s name,\nand every king on earth will revere your glory,",
+      "exegetical_note": "MT 102:16 [EV 102:15]; Swete 101:16 (καὶ φοβηθήσονται τὰ ἔθνη τὸ ὄνομά σου, Κύριε, καὶ πάντες οἱ βασιλεῖς τὴν δόξαν σου·). Fourth of 8 occurrences of יְהוָה (H3068). Echoes Isa 59:19 and 60:3: Zion’s restoration draws גוֹיִם (‘nations,’ H1471) and כָל־מַלְכֵי הָאָרֶץ (‘all the kings of the earth’) to revere שֵׁם יְהוָה (‘the name of Yahweh’) and כְּבוֹדֶךָ (‘your glory,’ H3519)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-102-P2",
+      "is_poetry": true,
+      "analytical": "for has built YHWH Zion;\nhe has appeared in his glory!",
+      "literary": "for Yahweh has rebuilt Zion;\nin his glory he has appeared!",
+      "dynamic": "because Yahweh will rebuild Zion\nand reveal himself in radiant glory!",
+      "exegetical_note": "MT 102:17 [EV 102:16]; Swete 101:17 (ὅτι οἰκοδομήσει Κύριος τὴν Σειών, καὶ ὀφθήσεται ἐν τῇ δόξῃ αὐτοῦ.). Fifth of 8 occurrences of יְהוָה (H3068). Concise prophetic-perfect bicolon: Qal בָנָה (בָּנָה ‘build/rebuild,’ H1129) and Niphal נִרְאָה (רָאָה ‘appear, be seen,’ H7200) בִּכְבוֹדוֹ (‘in his glory,’ H3519) present Zion’s future rebuilding with such certainty that it stands as already accomplished (rendered future in Swete οἰκοδομήσει ... ὀφθήσεται and ODV)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-102-P2",
+      "is_poetry": true,
+      "analytical": "He has turned to [the] prayer of the destitute,\nand has not despised their prayer.",
+      "literary": "He has turned toward the prayer of the destitute,\nand has not despised their plea.",
+      "dynamic": "He has listened closely to the prayer of the destitute,\nand has not looked down on their plea.",
+      "exegetical_note": "MT 102:18 [EV 102:17]; Swete 101:18 (ἐπέβλεψεν ἐπὶ τὴν προσευχὴν τῶν ταπεινῶν, καὶ οὐκ ἐξουδένωσεν τὴν δέησιν αὐτῶν.). Collective singular הָעַרְעָר (‘the stripped bare, destitute one,’ BDB H6199, 1× in OT; cf. cognate bush/juniper noun עֲרוֹעֵר/עַרְעָר, H6176, in Jer 17:6 and 48:6—hence plural resumptive suffix תְּפִלָּתָם ‘their prayer’ in colon 2!) links the personal prayer of v. 1–2 directly to the destitute community of exiled Israel. Pairs Qal פָּנָה (‘turned toward,’ H6437) with litotes וְלֹא־בָזָה (‘and did not despise,’ H959; cf. Ps 22:25; 51:19)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PSA-102-P2",
+      "is_poetry": true,
+      "analytical": "Let be-written this for a generation to-come,\nand a people created [yet-to-be-born] will praise Yah:",
+      "literary": "Let this be recorded for a generation to come,\nso that a people yet to be created may praise Yah:",
+      "dynamic": "Let all this be written down for generations yet unborn,\nso that a newly created people will praise Yah:",
+      "exegetical_note": "MT 102:19 [EV 102:18]; Swete 101:19 (γραφήτω αὕτη εἰς γενεὰν ἑτέραν, καὶ λαὸς ὁ κτιζόμενος αἰνέσει τὸν κύριον·). CRITICAL DIVINE NAME LOCK: Contains one of only 3 non-imperative occurrences of הלל + יָהּ (H3050) in the Psalter (יְהַלֶּל־יָהּ, ‘will praise Yah’; the others are Ps 115:17 and 150:6a), rendered strictly as ‘Yah’ across all three tiers (OAV, OLV, ODV). Niphal participle נִבְרָא is BDB בָּרָא I (‘be created,’ H1254—NOT homograph בָּרָא II ‘be fat’ printed in OSHB!), portraying future generations or restored Israel as a new creation (cf. Ps 22:31–32; Isa 43:7, 21). Note Piel יְהַלֶּל is BDB הָלַל II (‘praise,’ H1984—not OSHB ‘shine’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PSA-102-P2",
+      "is_poetry": true,
+      "analytical": "that he looked-down from [the] height of his holiness;\nYHWH from [the] heavens to [the] earth gazed,",
+      "literary": "that he leaned down from his holy height,\nYahweh gazed from the heavens down to the earth,",
+      "dynamic": "because Yahweh looked down from his holy height above,\ngazing from the heavens down upon the earth,",
+      "exegetical_note": "MT 102:20 [EV 102:19]; Swete 101:20 (ὅτι ἐξέκυψεν ἐξ ὕψους ἁγίου αὐτοῦ, Κύριος ἐξ οὐρανοῦ ἐπὶ τὴν γῆν ἐπέβλεψεν·). WLC marks a Masoretic paseq after מִשָּׁמַיִם. Sixth of 8 occurrences of יְהוָה (H3068). Opens the written testimony of vv. 20–23 with כִּי (‘that / because’) + graphic Hiphil הִשְׁקִיף (שָׁקַף ‘lean over, look down from a window or height,’ H8259; cf. Deut 26:15; Ps 14:2) מִמְּרוֹם קָדְשׁוֹ (‘from his holy height,’ H4791 + H6944), paralleled by Hiphil הִבִּיט (נָבַט ‘gaze intently,’ H5027)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PSA-102-P2",
+      "is_poetry": true,
+      "analytical": "to hear [the] groaning of [the] prisoner,\nto unbind [the] sons of death,",
+      "literary": "to hear the groaning of the prisoner,\nto set free those doomed to die,",
+      "dynamic": "to hear the groaning of captives in chains\nand to unbind those condemned to die,",
+      "exegetical_note": "MT 102:21 [EV 102:20]; Swete 101:21 (τοῦ ἀκοῦσαι τὸν στεναγμὸν τῶν πεπεδημένων, τοῦ λῦσαι τοὺς υἱοὺς τῶν τεθανατωμένων,). Echoes Ps 79:11 nearly verbatim: אֶנְקַת אָסִיר (‘groaning of the prisoner/captive,’ H603 + H615) paired with Piel infinitive לְפַתֵּחַ (פָּתַח ‘loosen bonds, unbind, set free,’ H6605) governing idiomatic בְּנֵי תְמוּתָה (‘sons of death’ = those sentenced/doomed to die, rare noun תְּמוּתָה H8546 occurring only here and Ps 79:11)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "PSA-102-P2",
+      "is_poetry": true,
+      "analytical": "to recount in Zion [the] name of YHWH,\nand his praise in Jerusalem,",
+      "literary": "that the name of Yahweh may be recounted in Zion,\nand his praise within Jerusalem,",
+      "dynamic": "so that Yahweh’s name will be proclaimed in Zion\nand his praise echoed throughout Jerusalem,",
+      "exegetical_note": "MT 102:22 [EV 102:21]; Swete 101:22 (τοῦ ἀναγγεῖλαι ἐν Σειὼν τὸ ὄνομα Κυρίου καὶ τὴν αἴνεσιν αὐτοῦ ἐν Ἰερουσαλήμ,). Seventh of 8 occurrences of יְהוָה (H3068). Purpose Piel infinitive לְסַפֵּר (סָפַר ‘recount, tell out,’ H5608) links Zion (צִיּוֹן, H6726) and Jerusalem (יְרוּשָׁלִָם, H3389) in synonymous parallelism around שֵׁם יְהוָה (‘the name of Yahweh’) and תְהִלָּתוֹ (‘his praise,’ H8416)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "PSA-102-P2",
+      "is_poetry": true,
+      "analytical": "in [the] gathering-together of peoples together,\nand kingdoms, to serve YHWH.",
+      "literary": "when peoples are gathered together,\nand kingdoms as well, to serve Yahweh.",
+      "dynamic": "when nations assemble together as one,\nalong with whole kingdoms, to worship Yahweh.",
+      "exegetical_note": "MT 102:23 [EV 102:22]; Swete 101:23 (ἐν τῷ συναχθῆναι λαοὺς ἐπὶ τὸ αὐτὸ καὶ βασιλείας τοῦ δουλεύειν τῷ κυρίῳ.). Eighth and final occurrence of יְהוָה (H3068) in Psalm 102. Niphal infinitive construct בְּהִקָּבֵץ (קָבַץ ‘be gathered together,’ H6908) envisions an eschatological pilgrimage of עַמִּים (‘peoples’) and מַמְלָכוֹת (‘kingdoms,’ H4467) converging at restored Zion לַעֲבֹד אֶת־יְהוָה (‘to serve/worship Yahweh,’ H5647; cf. Isa 2:2–4; Zech 14:16)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "PSA-102-P3",
+      "is_poetry": true,
+      "analytical": "He has afflicted [broken] in the way my strength;\nhe has shortened my days.",
+      "literary": "He has broken my strength along the way;\nhe has cut short my days.",
+      "dynamic": "He has drained my strength midway along the road;\nhe has cut my days short.",
+      "exegetical_note": "MT 102:24 [EV 102:23]; Swete 101:24 (ἀπεκρίθη αὐτῷ ἐν ὁδῷ ἰσχύος αὐτοῦ Τὴν ὀλιγότητα τῶν ἡμερῶν μου ἀνάγγειλόν μοι.). Masoretic Ketiv/Qere: Ketiv כחו (‘his strength,’ followed by Swete ἰσχύος αὐτοῦ) vs. Qere כֹּחִי (‘my strength,’ OSHB H3581b, BDB כֹּחַ II ‘strength’—never homograph כֹּחַ I ‘chameleon’!—matching 1cs suffix יָמָי ‘my days’ in colon 2). Primary tiers follow the Masoretic Qere. Piel עִנָּה is BDB עָנָה III (‘humble, weaken, afflict,’ H6031—NOT homograph עָנָה II ‘be occupied’ in OSHB, and contrast Swete ἀπεκρίθη αὐτῷ which read Qal עָנָה I ‘he answered him’ and construed קִצַּר as a noun ‘shortness’!). Concise 5-token return to personal mortality before the cosmic climax of vv. 25–29."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "PSA-102-P3",
+      "is_poetry": true,
+      "analytical": "I say, “My God, do not take me up [away] in [the] half of my days!\nThrough generation of generations [are] your years.",
+      "literary": "I say, “My God, do not carry me away in the middle of my days—\nyour years endure through all generations!",
+      "dynamic": "I cry out, “My God, do not cut me off halfway through my life—\nyour years stretch across every generation!",
+      "exegetical_note": "MT 102:25 [EV 102:24]; Swete 101:25 (μὴ ἀναγάγῃς με ἐν ἡμίσει ἡμερῶν μου· ἐν γενεᾷ γενεῶν τὰ ἔτη σου.). Qal Yiqtol אֹמַר (‘I say,’ H559) opens the closing direct address to God running through v. 29 (note Swete reads אֹמַר at the end of 101:24 as ἀνάγγειλόν μοι!). Hiphil jussive אַל־תַּעֲלֵנִי (עָלָה ‘cause to go up, carry away, remove from life,’ H5927) pleads against premature death בַּחֲצִי יָמָי (‘in the half/midst of my days,’ H2677; cf. Ps 55:24; Isa 38:10), immediately contrasted with God’s boundless duration בְּדוֹר דּוֹרִים שְׁנוֹתֶיךָ (‘through generation of generations are your years,’ H1755 + H8141)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "PSA-102-P3",
+      "is_poetry": true,
+      "analytical": "Of-old the earth you founded,\nand [the] work of your hands [are the] heavens.",
+      "literary": "Of old you founded the earth,\nand the heavens are what your hands have made.",
+      "dynamic": "Long ago you laid the foundations of the earth,\nand the heavens are the craftsmanship of your hands.",
+      "exegetical_note": "MT 102:26 [EV 102:25]; Swete 101:26 (κατ᾽ ἀρχὰς τὴν γῆν σύ, Κύριε, ἐθεμελίωσας, καὶ ἔργα τῶν χειρῶν σού εἰσιν οἱ οὐρανοί·). Opens the celebrated creation passage (vv. 26–28) quoted via the LXX directly in Hebrews 1:10–12 (SR Heb 1:10: Σὺ κατʼ ἀρχάς, Κύριε, τὴν γῆν ἐθεμελίωσας, καὶ ἔργα τῶν χειρῶν σού εἰσιν οἱ οὐρανοί.). Notice that Swete 101:26 supplies the vocative Κύριε (absent in MT v. 26, drawn from the psalm’s Yahweh address), which Hebrews adopts to apply this confession of the unchanging Creator to the Son. Adverbial לְפָנִים (‘before, of old,’ H6440) pairs Qal יָסַדְתָּ (‘you founded,’ H3245; cf. Ps 24:2; 104:5; Job 38:4) with construct מַעֲשֵׂה יָדֶיךָ (‘work of your hands,’ H4639 + H3027)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "PSA-102-P3",
+      "is_poetry": true,
+      "analytical": "They themselves will perish, yet you yourself will stand;\nand all of them like a garment will wear-out;\nlike clothing you will change them, and they will pass-away.",
+      "literary": "They will perish, yet you yourself endure;\nall of them will grow threadbare like a garment;\nlike a robe you will change them, and they will pass away.",
+      "dynamic": "All of them will perish, yet you remain standing;\nevery one of them will wear thin like an old garment;\nlike a cloak you will replace them, and they will vanish away.",
+      "exegetical_note": "MT 102:27 [EV 102:26]; Swete 101:27 (αὐτοὶ ἀπολοῦνται, σὺ δὲ διαμένεις· καὶ πάντες ὡς ἱμάτιον παλαιωθήσονται, καὶ ὡσεὶ περιβόλαιον ἑλίξεις αὐτοὺς καὶ ἀλλαγήσονται·). WLC marks a Masoretic paseq after הֵמָּה. Quoted in Hebrews 1:11–12 (SR Heb 1:11–12 follows Swete closely while adding ὡς ἱμάτιον before καὶ ἀλλαγήσονται). Note the striking Hebrew garment-and-passing wordplay on root חָלַף (H2498) in colon 3: Hiphil תַּחֲלִיפֵם (‘you will change them [like clothing],’ cf. Gen 35:2) + Qal וְיַחֲלֹפוּ (‘and they will pass away / be replaced’; contrast Swete ἑλίξεις αὐτούς ‘you will roll them up,’ echoing Isa 34:4; 51:6). Even the seemingly permanent cosmos is transient beside God (וְאַתָּה תַעֲמֹד, ‘yet you yourself stand/endure,’ H5975)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "PSA-102-P3",
+      "is_poetry": true,
+      "analytical": "Yet you [are] He [the same],\nand your years will not come-to-an-end.",
+      "literary": "Yet you are forever the same,\nand your years will know no end.",
+      "dynamic": "Yet you never change—you remain the same,\nand your years will never run out.",
+      "exegetical_note": "MT 102:28 [EV 102:27]; Swete 101:28 (σὺ δὲ ὁ αὐτὸς εἶ, καὶ τὰ ἔτη σου οὐκ ἐκλείψουσιν.). Quoted verbatim in Hebrews 1:12b (SR Heb 1:12: σὺ δὲ ὁ αὐτὸς εἶ, καὶ τὰ ἔτη σου οὐκ ἐκλείψουσιν.). Concise 5-token theological summit: the compressed Hebrew immutability formula וְאַתָּה־הוּא (literally ‘yet you are He,’ i.e., ‘you are self-identical / the same,’ cf. Deut 32:39; Isa 41:4; 43:10; 48:12; Swete σὺ δὲ ὁ αὐτὸς εἶ) paired with Qal לֹא יִתָּמּוּ (תָּמַם ‘be finished, come to an end,’ H8552)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "PSA-102-P3",
+      "is_poetry": true,
+      "analytical": "[The] sons of your servants will dwell [secure],\nand their offspring before you will stand-established.”",
+      "literary": "The children of your servants will dwell secure,\nand their offspring will stand established before you.”",
+      "dynamic": "The children of your servants will live on in safety,\nand their descendants will stand secure in your presence.”",
+      "exegetical_note": "MT 102:29 [EV 102:28]; Swete 101:29 (οἱ υἱοὶ τῶν δούλων σου κατασκηνώσουσιν, καὶ τὸ σπέρμα αὐτῶν εἰς τὸν αἰῶνα κατευθυνθήσεται.). Resolves the sufferer’s personal mortality crisis (vv. 4, 12, 24–25) in God’s eternal covenant fidelity to subsequent generations: בְּנֵי־עֲבָדֶיךָ (‘children of your servants,’ H1121 + H5650, echoing v. 15) Qal יִשְׁכּוֹנוּ (‘will settle/dwell safely,’ H7931), while זַרְעָם (‘their seed/offspring,’ H2233) will stand established (Niphal יִכּוֹן, כּוּן H3559) לְפָנֶיךָ (‘before you,’ H6440; note Swete renders εἰς τὸν αἰῶνα ‘forever’)."
+    }
+  ]
+}

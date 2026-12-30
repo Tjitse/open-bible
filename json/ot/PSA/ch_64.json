@@ -1,0 +1,122 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 64,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-64-P1",
+      "title": "Plea for Shelter from the Secret Ambush of Slanderers",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "PSA-64-P2",
+      "title": "God’s Sudden Counter-Arrow and the Rejoicing of the Righteous",
+      "start_verse": 8,
+      "end_verse": 11
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-64-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster]. A psalm [melody] of David.",
+      "literary": "For the choirmaster. A psalm of David.",
+      "dynamic": "For the choir director. A psalm of David.",
+      "exegetical_note": "Masoretic paragraph start; MT 64:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 64:2–11 = EV 64:1–10; Swete 63:1–11 aligns 1:1 with MT, with a genuine Codex Vaticanus omission at MT 64:3 = Swete 63:3). Swete 63:1 reads Εἰς τὸ τέλος· ψαλμὸς τῷ Δαυείδ. Book II Elohistic psalm featuring 3 occurrences of אֱלֹהִים (vv. 2, 8, 10) and 1 climactic occurrence of יְהוָה (H3068) in v. 11."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-64-P1",
+      "is_poetry": true,
+      "analytical": "Hear, God, my voice in my complaint;\nfrom dread of [the] enemy guard my life.",
+      "literary": "Listen to my voice, O God, as I lift my complaint;\nshield my life from the dread of the foe.",
+      "dynamic": "Listen to my voice, God, as I pour out my complaint;\nkeep my life safe from the terror of my enemies.",
+      "exegetical_note": "MT 64:2 [EV 64:1]; Swete 63:2 (Εἰσάκουσον, ὁ θεός, τῆς προσευχῆς μου ἐν τῷ δέεσθαί με πρὸς σέ, ἀπὸ φόβου ἐχθροῦ ἐξελοῦ τὴν ψυχήν μου.). Pairs Qal imperative שְׁמַע (‘hear,’ H8085) with protective imperfect תִּצֹּר (נָצַר ‘watch, guard,’ H5341). Noun שִׂיחַ (H7879, ‘musing, troubled complaint’; cf. Ps 55:3; 102:1; 142:3) designates an anguished prayer brought directly to God."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-64-P1",
+      "is_poetry": true,
+      "analytical": "Hide me from [the] secret-council of evildoers,\nfrom [the] noisy-throng of workers of iniquity,",
+      "literary": "Hide me from the secret conspiracy of the wicked,\nfrom the turbulent throng of evildoers,",
+      "dynamic": "Shelter me from the secret schemes of wicked people,\nfrom the unruly mob of evildoers,",
+      "exegetical_note": "MT 64:3 [EV 64:2]; genuine Codex Vaticanus (LXX-B) omission—Swete 63:3 is completely blank in B (one of only 7 blank verses across the entire Swete Psalter; later Greek witnesses supply the verse from Hexaplaric/Lucianic tradition). Parallels סוֹד מְרֵעִים (‘secret council/plot of evildoers,’ H5475 + H7489) with biblical hapax construct רִגְשַׁת פֹּעֲלֵי אָוֶן (‘noisy throng/tumult of workers of iniquity,’ רִגְשָׁה H7285 + H6466 + H205; cognate with רֶגֶשׁ in Ps 55:15)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-64-P1",
+      "is_poetry": true,
+      "analytical": "who have sharpened like the sword their tongue,\nhave aimed [trodden] their arrow—a bitter word—",
+      "literary": "who whet their tongues like swords\nand aim bitter words like deadly arrows,",
+      "dynamic": "who sharpen their tongues like blades\nand take aim with poisoned words like arrows,",
+      "exegetical_note": "MT 64:4 [EV 64:3]; Swete 63:4 (οἵτινες ἠκόνησαν ὡς ῥομφαίαν τὰς γλώσσας αὐτῶν, ἐνέτειναν τόξον πρᾶγμα πικρόν,). Portrays slander and false testimony as lethal weaponry (cf. Ps 57:5; 59:8). Idiomatic verb דָּרְכוּ (דָּרַךְ ‘tread’ a bow to string and bend it, H1869) is boldly transferred directly onto חִצָּם (‘their arrow,’ H2671; Swete smooths to ἐνέτειναν τόξον ‘they bent a bow’), immediately defined in apposition as דָּבָר מָר (‘a bitter word,’ H1697 + H4751)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-64-P1",
+      "is_poetry": true,
+      "analytical": "to shoot in the hiding-places [at the] blameless;\nsuddenly they shoot him, and do not fear.",
+      "literary": "shooting from ambush at the blameless,\nstriking him suddenly without a trace of fear.",
+      "dynamic": "shooting from ambush at innocent people,\nstriking them down suddenly and without fear of consequence.",
+      "exegetical_note": "MT 64:5 [EV 64:4]; Swete 63:5 (τοῦ κατατοξεῦσαι ἐν ἀποκρύφοις ἄμωμον· ἐξάπινα κατατοξεύσουσιν αὐτὸν καὶ οὐ φοβηθήσονται.). Striking phonetic paronomasia links Hiphil יֹרֻהוּ (יָרָה ‘shoot,’ H3384) with Qal וְלֹא יִירָאוּ (יָרֵא ‘and they do not fear,’ H3372)—a reckless audacity directly overturned by God’s counter-shot (וַיֹּרֵם, v. 8) and universal awe (וַיִּירְאוּ, v. 10), echoing both verbs and the adverb פִּתְאֹם (‘suddenly,’ H6597) in poetic measure-for-measure reversal!"
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-64-P1",
+      "is_poetry": true,
+      "analytical": "They strengthen for themselves an evil matter [purpose];\nthey talk-about hiding snares;\nthey have said, “Who will see them?”",
+      "literary": "They embolden one another in their wicked design;\nthey confer about laying hidden snares,\nsaying, “Who can ever see them?”",
+      "dynamic": "They encourage each other in their evil plan;\nthey strategize about setting concealed traps,\nand boast, “Who will ever catch sight of them?”",
+      "exegetical_note": "MT 64:6 [EV 64:5]; Swete 63:6 (ἐκραταίωσαν ἑαυτοῖς λόγον πονηρόν, διηγήσαντο τοῦ κρύψαι παγίδας· εἶπαν Τίς ὄψεται αὐτούς;). WLC marks a paseq after לָמוֹ. Poetic 3mp prepositional suffix לָמוֹ occurs twice: first reflexively (‘for themselves’), and second in their quoted boast מִי יִרְאֶה־לָּמוֹ (‘Who will see them?’—referring either to the concealed snares [מוֹקְשִׁים, H4170] or indirectly to the plotters themselves, matching Swete αὐτούς)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-64-P1",
+      "is_poetry": true,
+      "analytical": "They search-out [devise] injustices:\n“We have perfected a diligently-searched plot!”\nAnd [the] inward-part of a man and [his] heart [are] deep.",
+      "literary": "They search out schemes of injustice:\n“We have perfected a well-crafted plot!”\nIndeed, the inner mind and heart of a person are deep.",
+      "dynamic": "They invent wicked schemes and say,\n“We have perfected an ingenious plot!”\nFor the inner mind and heart of human beings run very deep.",
+      "exegetical_note": "MT 64:7 [EV 64:6]; Swete 63:7 (ἐξηραύνησαν ἀνομίαν, ἐξέλιπον ἐξεραυνῶντες ἐξεραυνήσει· προσελεύσεται ἄνθρωπος καὶ καρδία βαθεῖα,). Compressed, vivid Hebrew repeats root חָפַשׂ (‘search out, devise,’ H2664) three times across Qal יַחְפְּשׂוּ, hapax noun חֵפֶשׂ (‘shrewd device/plot,’ H2665), and Pual participle מְחֻפָּשׂ (‘diligently searched/crafted’). 1cp Qal תַּמְנוּ (תָּמַם ‘we have finished/perfected,’ H8552) quotes the conspirators’ self-congratulatory boast (note Swete ἐξέλιπον ‘they failed’ read 3cp תַּמּוּ ‘they were exhausted,’ and προσελεύσεται read וְקָרַב for noun וְקֶרֶב ‘inward part’!). Closing maxim marvels at the fathomless deceptiveness of human schemes (cf. Jer 17:9)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-64-P2",
+      "is_poetry": true,
+      "analytical": "But God has shot them [with] an arrow;\nsuddenly have become their wounds.",
+      "literary": "But God shoots them with his arrow;\nin an instant they are struck down with wounds.",
+      "dynamic": "Yet God himself shoots them with his arrow,\nand in a flash they are struck down.",
+      "exegetical_note": "MT 64:8 [EV 64:7]; Swete 63:8 (καὶ ὑψωθήσεται ὁ θεός. βέλος νηπίων ἐγενήθησαν αἱ πληγαὶ αὐτῶν,). Dramatic Wayyiqtol hinge וַיֹּרֵם אֱלֹהִים חֵץ (‘and God shot them [with] an arrow,’ Hiphil יָרָה H3384 + חֵץ H2671) directly mirrors the ambushers’ arrow and sudden strike in vv. 4–5 (repeating פִּתְאוֹם ‘suddenly,’ H6597). Note Swete’s striking misreading: reading יָרוּם (‘shall be exalted’) for וַיֹּרֵם and reading פְּתָאִים (‘simple/immature ones,’ H6612) for adverb פִּתְאוֹם (‘suddenly’) to yield βέλος νηπίων (‘an arrow of infants became their wounds’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-64-P2",
+      "is_poetry": true,
+      "analytical": "And they make-him-stumble—against them [turns] their own tongue;\nall who look upon them wag-[the-head / flee-away].",
+      "literary": "They bring themselves to ruin, their own tongues turned against them;\nall who look upon them shake their heads in dread.",
+      "dynamic": "Their own tongues turn back on them and bring them crashing down;\neveryone who sees their fall shakes their head in dismay.",
+      "exegetical_note": "MT 64:9 [EV 64:8]; Swete 63:9 (καὶ ἐξουθένησαν αὐτὸν αἱ γλῶσσαι αὐτῶν. ἐταράχθησαν πάντες οἱ θεωροῦντες αὐτούς,). Compressed poetic syntax in colon 1 combines 3mp Hiphil Wayyiqtol וַיַּכְשִׁילוּהוּ (‘and they caused him [each one] to stumble,’ כָּשַׁל H3782) with archaic poetic עָלֵימוֹ (‘upon/against them’) and feminine subject לְשׁוֹנָם (‘their tongue’): the very weapon they sharpened in v. 4 boomerangs to bring about their own collapse. Hithpolel יִתְנֹדֲדוּ may derive from נָדַד (‘flee away,’ H5074; so OSHB) or נוּד (‘wag/shake the head’ in horror or derision, H5110; cf. Jer 48:27; Ps 44:15; Swete ἐταράχθησαν ‘were troubled’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-64-P2",
+      "is_poetry": true,
+      "analytical": "And all humankind feared,\nand they declared [the] work of God and his deed they pondered-wisely.",
+      "literary": "Then all humankind stands in awe;\nthey proclaim the work of God and ponder deeply what he has done.",
+      "dynamic": "Then everyone everywhere is filled with awe;\nthey tell of what God has done and take his deeds to heart.",
+      "exegetical_note": "MT 64:10 [EV 64:9]; Swete 63:10 (καὶ ἐφοβήθη πᾶς ἄνθρωπος· καὶ ἀνήγγειλαν τὰ ἔργα τοῦ θεοῦ, καὶ τὰ ποιήματα αὐτοῦ συνῆκαν.). Answers the plotters’ fearless arrogance (וְלֹא יִירָאוּ, v. 5) with universal reverence (וַיִּירְאוּ כָּל־אָדָם, יָרֵא H3372). Hiphil הִשְׂכִּילוּ (שָׂכַל ‘consider wisely, gain insight into,’ H7919) underscores that God’s ironic justice instructs the watching world."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-64-P2",
+      "is_poetry": true,
+      "analytical": "[The] righteous shall rejoice in YHWH and take-refuge in him,\nand all [the] upright of heart shall boast [exult].",
+      "literary": "The righteous shall find joy in Yahweh and shelter in him,\nand all of upright heart shall glory in praise.",
+      "dynamic": "The righteous will rejoice in Yahweh and find shelter in him,\nand all whose hearts are upright will celebrate him.",
+      "exegetical_note": "MT 64:11 [EV 64:10]; Swete 63:11 (εὐφρανθήσεται δίκαιος ἐπὶ τῷ κυρίῳ, καὶ ἐλπιεῖ ἐπ᾽ αὐτόν· καὶ ἐπαινεσθήσονται πάντες οἱ εὐθεῖς τῇ καρδίᾳ.). Sole occurrence of the covenant name יְהוָה (H3068) in Psalm 64, reserved for the climactic vindication of the צַדִּיק (‘righteous,’ H6662) and יִשְׁרֵי־לֵב (‘upright of heart,’ H3477 + H3820). Combines core Psalter trust verb חָסָה (‘take refuge,’ H2620) with Hithpael וְיִתְהַלְלוּ (הָלַל ‘boast, glory, exult,’ H1984)."
+    }
+  ]
+}

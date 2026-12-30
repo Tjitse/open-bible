@@ -1,0 +1,371 @@
+{
+  "book_code": "2KI",
+  "book_name": "2 Kings",
+  "chapter": 15,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2KI-15-P1",
+      "title": "The Reign and Affliction of Azariah in Judah",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "2KI-15-P2",
+      "title": "Assassinations, Coups, and Assyrian Incursion in Israel",
+      "start_verse": 8,
+      "end_verse": 31
+    },
+    {
+      "id": "2KI-15-P3",
+      "title": "The Reign of Jotham in Judah",
+      "start_verse": 32,
+      "end_verse": 38
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2KI-15-P1",
+      "is_poetry": false,
+      "analytical": "In [the] twenty-seventh year of Jeroboam king of Israel, Azariah son of Amaziah, king of Judah, became-king.",
+      "literary": "In the twenty-seventh year of Jeroboam king of Israel, Azariah son of Amaziah assumed the throne of Judah.",
+      "dynamic": "In the twenty-seventh year of the reign of Jeroboam king of Israel, Azariah son of Amaziah became king of Judah.",
+      "exegetical_note": "WLC paragraph start (first of 8 in ch. 15: vv. 1, 8, 13, 16, 17, 23, 27, 32). Chapter 15 overview: 38 prose verses (all prose with 0 poetic lines), 587 WLC tokens, 10× H3068 (vv. 3, 5, 9, 12, 18, 24, 28, 34, 35, 37), 0× H430, 0× H136, 1 Masoretic Ketiv/Qere pair (v. 25), and 38/38 Swete LXX (4 Kingdoms 15, Codex Vaticanus [B], kaige recension) aligned. No Qumran Dead Sea Scrolls fragments are extant for 2 Kings 15. Azariah (עֲזַרְיָה H5838, ‘Yahweh has helped’) alternates throughout this chapter with his throne or parallel name Uzziah (עֻזִיָּה/עֻזִיָּהוּ H5818, ‘Yahweh is my strength,’ vv. 13, 30, 32, 34; compare 2 Chr 26; Isa 1:1; 6:1). The synchronism with Jeroboam II’s twenty-seventh year—following Amaziah’s twenty-nine-year reign (14:2)—is standardly reconciled by coregency following Amaziah’s capture at Beth-shemesh (14:13) and Jeroboam II’s coregency with Jehoash."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2KI-15-P1",
+      "is_poetry": false,
+      "analytical": "A son of sixteen years he was at his becoming-king, and fifty-two years he reigned in Jerusalem; and [the] name of his mother [was] Jecoliah from Jerusalem.",
+      "literary": "He was sixteen years old when he took the throne, and he ruled in Jerusalem fifty-two years. His mother was named Jecoliah; she was from Jerusalem.",
+      "dynamic": "He was sixteen years old when he became king, and he reigned in Jerusalem for fifty-two years. His mother’s name was Jecoliah, and she was from Jerusalem.",
+      "exegetical_note": "Azariah’s fifty-two-year reign (c. 792–740 BCE, including initial coregency with Amaziah and late coregency with Jotham after his affliction in v. 5) was Judah’s second-longest after Manasseh’s fifty-five years (21:1) and coincided with a dramatic resurgence of Judean prosperity (2 Chr 26:6–15). His mother יְכָלְיָהוּ (‘Jecoliah,’ H3203, ‘Yahweh is able’; Swete Χαλειά) was a native of Jerusalem."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2KI-15-P1",
+      "is_poetry": false,
+      "analytical": "And he did the right in [the] eyes of YHWH, according-to all that Amaziah his father had done.",
+      "literary": "He did what was upright in the sight of Yahweh, following all that his father Amaziah had done.",
+      "dynamic": "He did what was right in Yahweh’s sight, just as his father Amaziah had done.",
+      "exegetical_note": "Contains H3068 #1 of 10 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Standard qualified Deuteronomistic approval formula (הַיָּשָׁר בְּעֵינֵי יְהוָה, H3477/H5869; Swete kaige literalism ἐν ὀφθαλμοῖς Κυρίου), measuring Azariah against his father Amaziah rather than David."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2KI-15-P1",
+      "is_poetry": false,
+      "analytical": "Only the high-places were not removed; still the people [were] sacrificing and burning-incense on the high-places.",
+      "literary": "Still, the high places were not taken away; the people continued to sacrifice and send up incense at the high places.",
+      "dynamic": "However, the high places were not removed, and the people continued offering sacrifices and burning incense there.",
+      "exegetical_note": "Verbatim echo of 14:4 (and repeated in 15:35). Honors locked בָּמָה (H1116, ‘high-place / high place,’ overriding automated gloss ‘battle-fields’). As in 14:4, MT uses intransitive Qal לֹא־סָרוּ (‘did not depart / were not removed’) while Swete shifts to active οὐκ ἐξῆρεν (‘he did not remove’) alongside kaige marker πλὴν for רַק."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2KI-15-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH struck the king, and he was afflicted-with-skin-disease until [the] day of his death; and he dwelt in a house of isolation [separate-house], while Jotham [the] son of the king [was] over the house [palace], judging [the] people of the land.",
+      "literary": "Yahweh struck the king, and he remained afflicted with a skin disease until the day he died, living in a separate house. Meanwhile, the king’s son Jotham oversaw the palace and governed the people of the land.",
+      "dynamic": "Yahweh struck the king so that he was afflicted with a skin disease until the day he died, and he lived in a separate house. Meanwhile, the king’s son Jotham was placed in charge of the palace and governed the people of the land.",
+      "exegetical_note": "Contains H3068 #2 of 10 (יְהוָה). LEXICAL LOCK: Pual participle מְצֹרָע (צָרַע H6879, Swete λελεπρωμένος) is strictly locked as ‘afflicted-with-skin-disease’ (OAV) and ‘afflicted with a skin disease’ (OLV/ODV), reflecting the Levitical ritual-dermatological condition (Lev 13–14) rather than modern clinical Hansen’s disease. Piel וַיְנַגַּע (נָגַע H5060, ‘struck with a plague/affliction’; Swete ἥψατο ‘touched’) concisely states divine judgment; the parallel account in 2 Chr 26:16–21 supplies the narrative cause—Azariah’s presumptuous intrusion into the temple sanctuary to burn incense. The obscure construct בֵּית הַחָפְשִׁית (H2669, literally ‘house of release/separation,’ Swete transliterates ἐν οἴκῳ ἁφφουσώθ while misreading וַיֵּשֶׁב ‘dwelt’ as ἐβασίλευσεν ‘reigned’) refers to a quarantined royal residence outside public cultic life, while crown prince Jotham assumed the office ‘over the palace’ (עַל־הַבַּיִת, grand vizier/regent) and exercised royal judicial authority (שֹׁפֵט, locked H8199) over the citizenry (עַם הָאָרֶץ)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2KI-15-P1",
+      "is_poetry": false,
+      "analytical": "And [the] rest of [the] acts [words] of Azariah and all that he did, [are] they not written upon [the] book of [the] chronicles [acts of the days] of [the] kings of Judah?",
+      "literary": "As for the remaining acts of Azariah and all that he did, are they not written in the Book of the Chronicles of the Kings of Judah?",
+      "dynamic": "The rest of the events of Azariah’s reign and everything he did are recorded in the Book of the Chronicles of the Kings of Judah.",
+      "exegetical_note": "Standard Judean regnal source citation using the longer spelling עֲזַרְיָהוּ (‘Azariah,’ H5838). Note that 2 Chr 26:22 further credits ‘the prophet Isaiah son of Amoz’ with recording the acts of Uzziah (compare Isa 6:1, ‘In the year that King Uzziah died’). Swete renders הֲלֹא as οὐκ ἰδοὺ (‘not behold?’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2KI-15-P1",
+      "is_poetry": false,
+      "analytical": "And Azariah lay-down with his fathers, and they buried him with his fathers in [the] City of David; and Jotham his son became-king in his place.",
+      "literary": "So Azariah rested with his fathers, and they buried him beside them in the City of David; his son Jotham succeeded him as king.",
+      "dynamic": "Azariah rested with his ancestors and was buried with them in the City of David, and his son Jotham became king in his place.",
+      "exegetical_note": "Concludes Azariah’s reign (c. 740 BCE). Notice 2 Chr 26:23 adds the ritual precision that because of his skin disease he was interred in the burial field belonging to the kings rather than inside the royal tomb chamber itself; a famous Second Temple Aramaic limestone plaque from Jerusalem (‘Hither were brought the bones of Uzziah, king of Judah—do not open!’) reflects enduring memory of his separate burial."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "In [the] thirty-eighth year of Azariah king of Judah, Zechariah son of Jeroboam became-king over Israel in Samaria [for] six months.",
+      "literary": "In the thirty-eighth year of Azariah king of Judah, Zechariah son of Jeroboam assumed the throne of Israel in Samaria, reigning six months.",
+      "dynamic": "In the thirty-eighth year of the reign of Azariah king of Judah, Zechariah son of Jeroboam became king over Israel in Samaria, and he reigned for six months.",
+      "exegetical_note": "WLC paragraph start (second of 8 in ch. 15). Opens the dizzying sequence of five northern kings in rapid succession (Zechariah, Shallum, Menahem, Pekahiah, Pekah, vv. 8–31) marked by four violent assassinations as Israel hurtles toward its 722 BCE collapse. Zechariah (זְכַרְיָהוּ H2148, ‘Yahweh has remembered’) reigned only six months (c. 753–752 BCE), bringing Jehu’s century-long dynasty to an abrupt end."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "And he did the evil in [the] eyes of YHWH, just-as his fathers had done; he did not turn-aside from [the] sins of Jeroboam son of Nebat, who caused Israel to sin.",
+      "literary": "He practiced evil in the sight of Yahweh, just as his fathers had done; he did not turn aside from the sins of Jeroboam son of Nebat, who led Israel into sin.",
+      "dynamic": "He did what was evil in Yahweh’s sight, just as his ancestors had done, and he did not turn away from the sins of Jeroboam son of Nebat, who had led Israel into sin.",
+      "exegetical_note": "Contains H3068 #3 of 10 (יְהוָה). Standard northern Deuteronomistic indictment, adding כַּאֲשֶׁר עָשׂוּ אֲבֹתָיו (‘just as his fathers had done,’ Swete καθὰ ἐποίησαν οἱ πατέρες αὐτοῦ), linking Zechariah directly to the cumulative apostasy of Jehu’s four-generation house."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "And Shallum son of Jabesh conspired against him and struck him before [the] people and put him to death, and became-king in his place.",
+      "literary": "Then Shallum son of Jabesh plotted against him, struck him down before the people, killed him, and took the throne in his place.",
+      "dynamic": "Then Shallum son of Jabesh plotted against him, assassinated him in front of the people, and became king in his place.",
+      "exegetical_note": "Famous textual and lexical crux: MT reads קָבָלְ־עָם (H6905 + H5971, a rare Aramaizing preposition קֳבֵל ‘in front of / before’ + ‘the people,’ meaning ‘openly / in public’), whereas Swete LXX transcribes a place name Κεβλαάμ (representing Hebrew יִבְלְעָם ‘Ibleam,’ the very fortress in the Jezreel Valley near which Jehu had fatally wounded Ahaziah a century earlier, 9:27!). Primary tiers faithfully translate MT (‘before [the] people’ / ‘in public’) while preserving the striking Greek geographical witness here."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "And [the] rest of [the] acts [words] of Zechariah—behold, they [are] written upon [the] book of [the] chronicles [acts of the days] of [the] kings of Israel.",
+      "literary": "As for the remaining acts of Zechariah, they stand written in the Book of the Chronicles of the Kings of Israel.",
+      "dynamic": "The rest of the events of Zechariah’s reign are recorded in the Book of the Chronicles of the Kings of Israel.",
+      "exegetical_note": "Notice a subtle stylistic shift in the closing citation formula for Israel’s chaotic final rulers (vv. 11, 15, 26, 31): instead of the customary rhetorical question הֲלֹא־הֵם (‘are they not...?’), MT employs demonstrative הִנָּם (‘behold, they are...’, Swete ἰδού εἰσιν)—reverting to הֲלוֹא־הֵם only for Menahem (v. 21), who died naturally."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "That [was the] word of YHWH which he spoke to Jehu, saying, “Sons of [the] fourth [generation] shall sit for you upon [the] throne of Israel.” And it was so.",
+      "literary": "This was the word of Yahweh spoken to Jehu: “Your sons shall sit upon the throne of Israel to the fourth generation.” And so it was.",
+      "dynamic": "This fulfilled the word Yahweh had spoken to Jehu: “Your descendants will sit on the throne of Israel to the fourth generation.” And that is exactly what happened.",
+      "exegetical_note": "Contains H3068 #4 of 10 (יְהוָה). Explicitly marks the exact prophecy-fulfillment arc from 10:30: Yahweh had rewarded Jehu’s purge of Ahab’s house with four successive royal generations (Jehoahaz, Jehoash, Jeroboam II, and Zechariah), ending precisely here with וַיְהִי־כֵן (‘and it was so,’ echoing the sovereign fiat refrain of Gen 1!). Compare Hosea’s contemporary oracle announcing the end of Jehu’s house for the bloodshed of Jezreel (Hos 1:4)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "Shallum son of Jabesh became-king in [the] thirty-ninth year of Uzziah king of Judah, and he reigned a month of days in Samaria.",
+      "literary": "Shallum son of Jabesh took the throne in the thirty-ninth year of Uzziah king of Judah, and he ruled in Samaria for one full month.",
+      "dynamic": "Shallum son of Jabesh became king in the thirty-ninth year of the reign of Uzziah king of Judah, and he reigned in Samaria for one full month.",
+      "exegetical_note": "WLC paragraph start (third of 8 in ch. 15). First appearance in 2 Kings of the alternate name Uzziah (עֻזִיָּה H5818; Swete harmonizes back to Ἀζαρίᾳ ‘Azariah’). Notice that Shallum’s brief one-month rule lacks even the standard theological evaluation formula—only Zimri’s seven-day reign (1 Kgs 16:15) was shorter. The idiom יֶרַח־יָמִים (‘a moon/month of days,’ H3391 + H3117; Swete drops ‘month’ to bare ἡμέρας ‘days’) signifies one full calendar month (compare Gen 29:14; Deut 21:13)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "And Menahem son of Gadi went-up from Tirzah and came to Samaria, and he struck Shallum son of Jabesh in Samaria and put him to death, and became-king in his place.",
+      "literary": "Then Menahem son of Gadi marched up from Tirzah to Samaria, struck down Shallum son of Jabesh there, killed him, and claimed the throne in his place.",
+      "dynamic": "Then Menahem son of Gadi marched up from Tirzah to Samaria, assassinated Shallum son of Jabesh there, and became king in his place.",
+      "exegetical_note": "Tirzah (תִּרְצָה H8656, modern Tell el-Farah North, northeast of Shechem; Swete Θαρσειλά) had served as the northern kingdom’s royal capital before Omri founded Samaria (1 Kgs 16:23–24) and likely remained a military garrison headquarters. Menahem (מְנַחֵם H4505, ‘comforter,’ ironic given his brutality in v. 16!) son of Gadi (perhaps ‘the Gadite,’ from Transjordan) marched roughly ten miles west to Samaria to overthrow Shallum. Swete omits the final clause וַיִּמְלֹךְ תַּחְתָּיו (‘and reigned in his place’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "And [the] rest of [the] acts [words] of Shallum and his conspiracy which he conspired—behold, they [are] written upon [the] book of [the] chronicles [acts of the days] of [the] kings of Israel.",
+      "literary": "As for the remaining acts of Shallum and the conspiracy he forged, they stand written in the Book of the Chronicles of the Kings of Israel.",
+      "dynamic": "The rest of the events of Shallum’s reign, including the conspiracy he led, are recorded in the Book of the Chronicles of the Kings of Israel.",
+      "exegetical_note": "Uses the demonstrative closing formula הִנָּם כְּתֻבִים (‘behold, they are written,’ compare vv. 11, 26, 31) and highlights the cognate phrase וְקִשְׁרוֹ אֲשֶׁר קָשָׁר (‘and his conspiracy which he conspired,’ H7195/H7194; compare 1 Kgs 16:20 for Zimri), encapsulating Shallum’s sole legacy as a regicidal usurper."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "At-that-time Menahem struck Tiphsah and all who [were] in it and its borders from Tirzah, because it did not open [its gates]; so he struck [it] and ripped-open all its pregnant-women.",
+      "literary": "At that time Menahem marched from Tirzah and ravaged Tiphsah, along with everyone inside and all its surrounding territory, because it did not open; he struck it down and ripped open all its pregnant women.",
+      "dynamic": "At that time Menahem marched from Tirzah and devastated Tiphsah, along with everyone inside it and its surrounding territory, because the city refused to open its gates to him. He massacred it and ripped open all its pregnant women.",
+      "exegetical_note": "WLC paragraph start (fourth of 8 in ch. 15). Adverb אָז + yiqtol יַכֶּה functions as a narrative past tense (‘at that time Menahem struck’). Tiphsah (תִּפְסַח H8607) is located near Tirzah (‘from Tirzah,’ מִתִּרְצָה)—widely identified with Tappuah (תַּפּוּחַ, Josh 16:8; 17:7–8) on the Ephraim-Manasseh border rather than distant Tiphsah on the Euphrates (1 Kgs 5:4 [EV 4:24]); Swete LXX reads Θερσά (‘Tirzah’) for both towns. Grammatical anomaly: הֶהָרוֹתֶיהָ (‘its pregnant women,’ H2030) combines both the prefixed definite article הֶ־ and the 3fs pronominal suffix ־ֶיהָ (rare double determination in Hebrew). Piel בִּקֵּעַ (בָּקַע H1234, ‘split/ripped open’) records a horrific ancient Near Eastern terror-atrocity condemned in 2 Kgs 8:12, Amos 1:13, and Hos 14:1 [EV 13:16]."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "In [the] thirty-ninth year of Azariah king of Judah, Menahem son of Gadi became-king over Israel [for] ten years in Samaria.",
+      "literary": "In the thirty-ninth year of Azariah king of Judah, Menahem son of Gadi assumed the throne of Israel, reigning ten years in Samaria.",
+      "dynamic": "In the thirty-ninth year of the reign of Azariah king of Judah, Menahem son of Gadi became king over Israel, and he reigned in Samaria for ten years.",
+      "exegetical_note": "WLC paragraph start (fifth of 8 in ch. 15). Formal regnal introduction of Menahem (c. 752–742 BCE), reverting from ‘Uzziah’ (v. 13) back to ‘Azariah’ (עֲזַרְיָה) for Judah’s king."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "And he did the evil in [the] eyes of YHWH; he did not turn-aside from upon [the] sins of Jeroboam son of Nebat, who caused Israel to sin, all his days.",
+      "literary": "He practiced evil in the sight of Yahweh; throughout all his days he did not turn aside from the sins of Jeroboam son of Nebat, who led Israel into sin.",
+      "dynamic": "He did what was evil in Yahweh’s sight; throughout his entire reign he never turned away from the sins of Jeroboam son of Nebat, who had led Israel into sin.",
+      "exegetical_note": "Contains H3068 #5 of 10 (יְהוָה). Notice the compound preposition מֵעַל (‘from upon/from’) before חַטֹּאות (compare 10:31) and closing temporal modifier כָּל־יָמָיו (‘all his days’), which Swete LXX detaches and transfers to open v. 19 as ἐν ταῖς ἡμέραις αὐτοῦ (‘in his days’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "Pul king of Assyria came against the land; and Menahem gave to Pul a thousand talents of silver, for his hands to be with him to strengthen the kingdom in his hand.",
+      "literary": "Pul king of Assyria invaded the land, and Menahem gave Pul a thousand talents of silver so that his backing would steady the kingdom in Menahem’s hand.",
+      "dynamic": "Then Pul king of Assyria invaded the land, and Menahem gave him a thousand talents of silver to secure his support and strengthen his grip on the throne.",
+      "exegetical_note": "Landmark historical synchronism with the Neo-Assyrian Empire: Pul (פוּל H6322; Swete Φουά) is the personal/Babylonian throne name (Pulu) of Tiglath-pileser III (reigned 745–727 BCE, called Tiglath-pileser in v. 29 and 16:7, 10; compare 1 Chr 5:26). Tiglath-pileser III’s own Calah annals and Iran Stele independently list ‘Menahem of Samaria’ (Me-ni-hi-im-me uru Sa-me-ri-na-a-a) among the western kings paying tribute (c. 743–738 BCE). One thousand talents of silver equals roughly 34 metric tons (about 75,000 pounds). The idiom לִהְיוֹת יָדָיו אִתּוֹ (‘for his hands to be with him’ = to support him politically) shows Menahem buying Assyrian vassalage to prop up his unstable usurped regime; Swete omits the closing infinitive clause לְהַחֲזִיק הַמַּמְלָכָה בְּיָדוֹ."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "And Menahem brought-out [exacted] the silver upon Israel, upon all [the] mighty-men of wealth [standing], to give to [the] king of Assyria, fifty shekels of silver for each man. So [the] king of Assyria turned-back and did not remain there in the land.",
+      "literary": "Menahem levied that silver upon Israel—fifty shekels of silver from every man of means—to pay the king of Assyria. So the king of Assyria withdrew and remained no longer in the land.",
+      "dynamic": "Menahem levied this silver from Israel by taxing every wealthy landowner fifty shekels of silver each to pay the king of Assyria. So the king of Assyria withdrew and did not remain in the land.",
+      "exegetical_note": "Hiphil וַיֹּצֵא (יָצָא H3318, literally ‘caused to go out,’ Swete ἐξήνεγκεν) functions here as an administrative fiscal verb meaning ‘levied/exacted.’ Honors locked גִּבּוֹרֵי הַחַיִל (H1368 + H2428, ‘mighty-men of strength/wealth / men of standing’), denoting the prosperous landowning gentry capable of military equipment and taxation (compare Ruth 2:1). At the standard ratio of 3,000 shekels per talent, raising 1,000 talents at 50 shekels per household implies approximately 60,000 taxable estate-holders—providing a rare demographic glimpse of eighth-century BCE Israel just before its collapse."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "And [the] rest of [the] acts [words] of Menahem and all that he did, [are] they not written upon [the] book of [the] chronicles [acts of the days] of [the] kings of Israel?",
+      "literary": "As for the remaining acts of Menahem and all that he did, are they not written in the Book of the Chronicles of the Kings of Israel?",
+      "dynamic": "The rest of the events of Menahem’s reign and everything he did are recorded in the Book of the Chronicles of the Kings of Israel.",
+      "exegetical_note": "Standard northern regnal citation, returning to interrogative הֲלוֹא־הֵם (‘are they not...?’; Swete οὐκ ἰδοὺ) because Menahem, unlike Zechariah, Shallum, Pekahiah, and Pekah, died peacefully and passed the throne to his son."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "And Menahem lay-down with his fathers, and Pekahiah his son became-king in his place.",
+      "literary": "So Menahem rested with his fathers, and his son Pekahiah succeeded him as king.",
+      "dynamic": "Menahem rested with his ancestors, and his son Pekahiah became king in his place.",
+      "exegetical_note": "Marks the brief dynastic transfer from Menahem to his son Pekahiah (פְּקַחְיָה H6494, ‘Yahweh has opened [the eyes]’; Swete Φακεσίας)—the last natural succession in the history of the northern kingdom."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "In [the] fiftieth year of Azariah king of Judah, Pekahiah son of Menahem became-king over Israel in Samaria [for] two years.",
+      "literary": "In the fiftieth year of Azariah king of Judah, Pekahiah son of Menahem assumed the throne of Israel in Samaria, reigning two years.",
+      "dynamic": "In the fiftieth year of the reign of Azariah king of Judah, Pekahiah son of Menahem became king over Israel in Samaria, and he reigned for two years.",
+      "exegetical_note": "WLC paragraph start (sixth of 8 in ch. 15). Dual noun שְׁנָתָיִם (‘two years’) marks Pekahiah’s short two-year reign (c. 742–740 BCE), during which pro-Assyrian vassal tribute evidently provoked fierce anti-Assyrian resentment among Transjordanian officers (v. 25)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "And he did the evil in [the] eyes of YHWH; he did not turn-aside from [the] sins of Jeroboam son of Nebat, who caused Israel to sin.",
+      "literary": "He practiced evil in the sight of Yahweh; he did not turn aside from the sins of Jeroboam son of Nebat, who led Israel into sin.",
+      "dynamic": "He did what was evil in Yahweh’s sight and did not turn away from the sins of Jeroboam son of Nebat, who had led Israel into sin.",
+      "exegetical_note": "Contains H3068 #6 of 10 (יְהוָה). Standard Deuteronomistic evaluation of northern kings, identical in substance to vv. 9 and 28."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "And Pekah son of Remaliah, his royal-officer [adjutant], conspired against him and struck him in Samaria in [the] citadel of [the] house of the king, with Argob and with Arieh; and with him [were] fifty men of [the] sons of [the] Gileadites. And he put him to death and became-king in his place.",
+      "literary": "Then Pekah son of Remaliah, his royal officer, plotted against him and struck him down in Samaria, inside the citadel of the king’s house, together with Argob and Arieh; fifty men of Gilead stood with him. Thus he killed him and took the throne in his place.",
+      "dynamic": "Then Pekah son of Remaliah, one of his high-ranking officers, conspired against him. With fifty men from Gilead, he assassinated Pekahiah in the fortified tower of the royal palace in Samaria, along with Argob and Arieh, and became king in his place.",
+      "exegetical_note": "MASORETIC KETIV/QERE: Ketiv מלך (anarthrous ‘king’) vs. Qere הַמֶּלֶךְ (articular ‘the king’ in בֵּית־הַמֶּלֶךְ ‘the king’s house / royal palace,’ matching Swete οἴκου τοῦ βασιλέως). Primary tiers follow the Masoretic Qere. CRITICAL GLOSS OVERRIDE: שָׁלִישׁוֹ (שָׁלִישׁ H7991, Swete ὁ τριστάτης αὐτοῦ) means ‘his royal officer / adjutant / third-man chariot captain’ (BDB 1026), strictly overriding the erroneous automated gloss ‘sistrum.’ אַרְמוֹן (H759) denotes the fortified keep or citadel of the royal palace (compare 1 Kgs 16:18; Swete misreads as ἐναντίον ‘opposite’). Syntax crux: אֶת־אַרְגֹּב וְאֶת־הָאַרְיֵה may be read either as direct objects slain alongside Pekahiah (royal bodyguards or officials, ‘along with Argob and Arieh,’ H709/H745) or with preposition אֵת as fellow conspirators (compare Swete μετὰ τοῦ Ἀργὸβ καὶ μετ᾽ αὐτοῦ Ἀρειά). Swete also corrupts מִבְּנֵי גִלְעָדִים (‘of the Gileadites’) into ἀπὸ τῶν τετρακοσίων (‘from the four hundred’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "And [the] rest of [the] acts [words] of Pekahiah and all that he did—behold, they [are] written upon [the] book of [the] chronicles [acts of the days] of [the] kings of Israel.",
+      "literary": "As for the remaining acts of Pekahiah and all that he did, they stand written in the Book of the Chronicles of the Kings of Israel.",
+      "dynamic": "The rest of the events of Pekahiah’s reign and everything he did are recorded in the Book of the Chronicles of the Kings of Israel.",
+      "exegetical_note": "Uses the demonstrative closing citation הִנָּם כְּתוּבִים (‘behold, they are written,’ matching vv. 11, 15, 31) reserved for Israel’s assassinated monarchs."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "In [the] fifty-second year of Azariah king of Judah, Pekah son of Remaliah became-king over Israel in Samaria [for] twenty years.",
+      "literary": "In the fifty-second year of Azariah king of Judah, Pekah son of Remaliah assumed the throne of Israel in Samaria, reigning twenty years.",
+      "dynamic": "In the fifty-second year of the reign of Azariah king of Judah, Pekah son of Remaliah became king over Israel in Samaria, and he reigned for twenty years.",
+      "exegetical_note": "WLC paragraph start (seventh of 8 in ch. 15). Pekah’s (פֶּקַח H6492, Swete Φάκεε) stated twenty-year reign—stretching from c. 752 to 732 BCE even though his coup in Samaria occurred in Azariah’s final year (c. 740 BCE) and Assyrian records confirm Hoshea replaced him in 732 BCE—is widely explained by chronologists as Pekah counting his years retroactively from a rival Transjordanian/Gileadite rule beginning upon Shallum’s or Menahem’s accession in 752 BCE."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "And he did the evil in [the] eyes of YHWH; he did not turn-aside from [the] sins of Jeroboam son of Nebat, who caused Israel to sin.",
+      "literary": "He practiced evil in the sight of Yahweh; he did not turn aside from the sins of Jeroboam son of Nebat, who led Israel into sin.",
+      "dynamic": "He did what was evil in Yahweh’s sight and did not turn away from the sins of Jeroboam son of Nebat, who had led Israel into sin.",
+      "exegetical_note": "Contains H3068 #7 of 10 (יְהוָה). Uses separate preposition מִן before חַטֹּאות (instead of prefixed מֵ־ in v. 24); Swete adds πασῶν (‘all’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "In [the] days of Pekah king of Israel, Tiglath-pileser king of Assyria came and took Ijon, and Abel-beth-maacah, and Janoah, and Kedesh, and Hazor, and Gilead, and Galilee, all [the] land of Naphtali; and he exiled them to Assyria.",
+      "literary": "During the days of Pekah king of Israel, Tiglath-pileser king of Assyria marched in and seized Ijon, Abel-beth-maacah, Janoah, Kedesh, Hazor, Gilead, and Galilee—the whole territory of Naphtali—and exiled the people to Assyria.",
+      "dynamic": "During the reign of Pekah king of Israel, Tiglath-pileser king of Assyria invaded and captured Ijon, Abel-beth-maacah, Janoah, Kedesh, Hazor, Gilead, and Galilee, including the entire territory of Naphtali, and deported the people to Assyria.",
+      "exegetical_note": "Records the devastating 733–732 BCE campaign of Tiglath-pileser III (תִּגְלַת פִּלְאֶסֶר H8407, Akkadian Tukultī-apil-Ešarra, ‘my trust is in the son of Esharra’; Swete Ἀλγαθφελλασάρ), the same monarch called Pul in v. 19. In retaliation for Pekah’s anti-Assyrian alliance with Rezin of Damascus (15:37; 16:5–9), Assyria annexed Israel’s entire northern and Transjordanian perimeter—the Upper Jordan cities (Ijon, Abel-beth-maacah, Janoah, Kedesh, Hazor), Gilead east of the Jordan, and Galilee (הַגָּלִילָה, with archaic/locative ending)—reducing Israel to a tiny rump state around Samaria and launching the first major Assyrian deportation (Hiphil וַיַּגְלֵם, גָּלָה H1540). This exact humiliation of Galilee and Naphtali forms the historical backdrop to Isaiah’s messianic light oracle (Isa 9:1 [MT 8:23]; Matt 4:15–16) and is corroborated by Tiglath-pileser III’s own Calah inscriptions."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "And Hoshea son of Elah conspired a conspiracy against Pekah son of Remaliah and struck him and put him to death, and became-king in his place in [the] twentieth year of Jotham son of Uzziah.",
+      "literary": "Then Hoshea son of Elah formed a conspiracy against Pekah son of Remaliah, struck him down, killed him, and claimed the throne in his place during the twentieth year of Jotham son of Uzziah.",
+      "dynamic": "Then Hoshea son of Elah conspired against Pekah son of Remaliah, assassinated him, and became king in his place in the twentieth year of Jotham son of Uzziah.",
+      "exegetical_note": "Hoshea (הוֹשֵׁעַ H1954, ‘deliverance/salvation’—deeply ironic for Israel’s final king before Samaria’s fall in 17:6!) led a pro-Assyrian coup in 732 BCE; Tiglath-pileser III’s Summary Inscription 4 independently states: ‘They overthrew their king Pekah (Pa-qa-ha) and I placed Hoshea (A-ú-si-ʾ) as king over them.’ Chronological note: since Jotham reigned sixteen years (v. 33), ‘the twentieth year of Jotham’ counts forward from Jotham’s initial regnal era into the fourth year of Ahaz because Ahaz has not yet been formally introduced in the narrative (16:1). Swete oddly reads υἱῷ Ἀχάς (‘son of Ahaz’) instead of Uzziah."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "2KI-15-P2",
+      "is_poetry": false,
+      "analytical": "And [the] rest of [the] acts [words] of Pekah and all that he did—behold, they [are] written upon [the] book of [the] chronicles [acts of the days] of [the] kings of Israel.",
+      "literary": "As for the remaining acts of Pekah and all that he did, they stand written in the Book of the Chronicles of the Kings of Israel.",
+      "dynamic": "The rest of the events of Pekah’s reign and everything he did are recorded in the Book of the Chronicles of the Kings of Israel.",
+      "exegetical_note": "Closes Pekah’s reign with the demonstrative formula הִנָּם כְּתוּבִים (‘behold, they are written,’ compare vv. 11, 15, 26), leaving Hoshea’s final reign to be recounted in ch. 17 after the intervening southern reigns of Jotham (vv. 32–38) and Ahaz (ch. 16)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "2KI-15-P3",
+      "is_poetry": false,
+      "analytical": "In [the] second year of Pekah son of Remaliah, king of Israel, Jotham son of Uzziah, king of Judah, became-king.",
+      "literary": "In the second year of Pekah son of Remaliah, king of Israel, Jotham son of Uzziah assumed the throne of Judah.",
+      "dynamic": "In the second year of the reign of Pekah son of Remaliah, king of Israel, Jotham son of Uzziah became king of Judah.",
+      "exegetical_note": "WLC paragraph start (eighth of 8 in ch. 15). Shifts back to the stable Davidic line in Judah (parallel 2 Chr 27), introducing Jotham (יוֹתָם H3147, ‘Yahweh is perfect’; Swete Ἰωναθάν, harmonizing to Jonathan) as sole monarch following his coregency during his father Uzziah’s (עֻזִיָּהוּ H5818; Swete Ἀζαρίου) quarantine (v. 5)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "2KI-15-P3",
+      "is_poetry": false,
+      "analytical": "A son of twenty-five years he was at his becoming-king, and sixteen years he reigned in Jerusalem; and [the] name of his mother [was] Jerusha daughter of Zadok.",
+      "literary": "He was twenty-five years old when he took the throne, and he ruled in Jerusalem sixteen years. His mother was named Jerusha, daughter of Zadok.",
+      "dynamic": "He was twenty-five years old when he became king, and he reigned in Jerusalem for sixteen years. His mother’s name was Jerusha, the daughter of Zadok.",
+      "exegetical_note": "Jotham’s sixteen-year reign (c. 750–735/732 BCE, overlapping with both Uzziah and Ahaz) preserved Judah’s stability while northern Israel fractured. His mother יְרוּשָׁא (‘Jerusha,’ H3388, ‘possessed/inherited’; Swete Ἐρούς) was daughter of Zadok—likely a prominent Jerusalem priestly family (compare the Zadokite priesthood of 1 Kgs 2:35)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "2KI-15-P3",
+      "is_poetry": false,
+      "analytical": "And he did the right in [the] eyes of YHWH; according-to all that Uzziah his father had done, he did.",
+      "literary": "He did what was upright in the sight of Yahweh, following all that his father Uzziah had done.",
+      "dynamic": "He did what was right in Yahweh’s sight, following the example of everything his father Uzziah had done.",
+      "exegetical_note": "Contains H3068 #8 of 10 (יְהוָה). Notice MT employs the fuller spelling עֻזִיָּהוּ (‘Uzziah,’ H5818) here—and Swete LXX finally matches it with Ὀζείας rather than Ἀζαρίας. Compare the pointed commendation in 2 Chr 27:2: Jotham imitated Uzziah’s uprightness ‘only he did not enter the temple of Yahweh’ as his father had presumptuously done."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "2KI-15-P3",
+      "is_poetry": false,
+      "analytical": "Only the high-places were not removed; still the people [were] sacrificing and burning-incense on the high-places. He built [the] Upper Gate of [the] house of YHWH.",
+      "literary": "Still, the high places were not taken away; the people continued to sacrifice and send up incense at the high places. It was he who built the Upper Gate of the house of Yahweh.",
+      "dynamic": "However, the high places were not removed, and the people continued offering sacrifices and burning incense there. Jotham built the Upper Gate of the temple of Yahweh.",
+      "exegetical_note": "Contains H3068 #9 of 10 (יְהוָה). Repeats the high-places qualification of vv. 4 and 14:4 (locked בָּמָה H1116, overriding automated gloss ‘battle-fields’) and highlights Jotham’s signature architectural work: הוּא בָּנָה אֶת־שַׁעַר בֵּית־יְהוָה הָעֶלְיוֹן (‘He built the Upper Gate of the house of Yahweh,’ Swete τὴν πύλην οἴκου Κυρίου τὴν ἐπάνω), an elevated northern temple-court gate later mentioned in Jer 20:2, Ezek 9:2, and 2 Chr 27:3."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "2KI-15-P3",
+      "is_poetry": false,
+      "analytical": "And [the] rest of [the] acts [words] of Jotham which he did, [are] they not written upon [the] book of [the] chronicles [acts of the days] of [the] kings of Judah?",
+      "literary": "As for the remaining acts of Jotham that he did, are they not written in the Book of the Chronicles of the Kings of Judah?",
+      "dynamic": "The rest of what Jotham did during his reign is recorded in the Book of the Chronicles of the Kings of Judah.",
+      "exegetical_note": "Standard Judean regnal closing formula (note 2 Chr 27:3–6 adds Jotham’s fortifications on the Ophel wall and his victory over the Ammonites). MT reads compactly אֲשֶׁר עָשָׂה (‘which he did’), whereas Swete fills out the full phrase καὶ πάντα ὅσα ἐποίησεν (‘and all that he did’)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "2KI-15-P3",
+      "is_poetry": false,
+      "analytical": "In those days YHWH began to send against Judah Rezin king of Aram and Pekah son of Remaliah.",
+      "literary": "In those days Yahweh began to unleash Rezin king of Aram and Pekah son of Remaliah against Judah.",
+      "dynamic": "In those days Yahweh began to send Rezin king of Aram and Pekah son of Remaliah to attack Judah.",
+      "exegetical_note": "Contains H3068 #10 of 10 (יְהוָה). Theological hinge introducing the Syro-Ephraimite crisis (c. 735–732 BCE) that dominates ch. 16 and Isaiah 7–8. Hiphil הֵחֵל (חָלַל H2490, ‘began’) + Piel infinitive construct לְהַשְׁלִיחַ (שָׁלַח H7971, intensive/causative ‘to send forth / unleash,’ Swete ἐξαποστέλλειν, omitting בִּיהוּדָה ‘against Judah’) firmly attributes the hostile coalition of Damascus (Rezin, רְצִין H7526, Akkadian Rahianu) and Samaria (Pekah) to Yahweh’s sovereign providential governance of history."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "2KI-15-P3",
+      "is_poetry": false,
+      "analytical": "And Jotham lay-down with his fathers and was buried with his fathers in [the] City of David his father; and Ahaz his son became-king in his place.",
+      "literary": "So Jotham rested with his fathers and was buried beside them in the City of David his father; his son Ahaz succeeded him as king.",
+      "dynamic": "Jotham rested with his ancestors and was buried with them in the City of David, and his son Ahaz became king in his place.",
+      "exegetical_note": "Closes Jotham’s reign and introduces his notorious son Ahaz (אָחָז H271, shortened form of Jehoahaz ‘Yahweh has grasped’), whose apostasy and fateful submission to Assyria form the subject of ch. 16."
+    }
+  ]
+}

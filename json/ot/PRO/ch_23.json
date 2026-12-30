@@ -1,0 +1,356 @@
+{
+  "book_code": "PRO",
+  "book_name": "Proverbs",
+  "chapter": 23,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PRO-23-P1",
+      "title": "Restraint at a Ruler’s Table and the Fleeting Wings of Wealth",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "PRO-23-P2",
+      "title": "The Stingy Host, the Fool’s Ears, and the Orphans’ Redeemer",
+      "start_verse": 6,
+      "end_verse": 11
+    },
+    {
+      "id": "PRO-23-P3",
+      "title": "Discipline, Delight in Wisdom, and Reverent Fear of Yahweh",
+      "start_verse": 12,
+      "end_verse": 18
+    },
+    {
+      "id": "PRO-23-P4",
+      "title": "Shunning Excess, Honoring Parents, and Guarding Against the Adulteress",
+      "start_verse": 19,
+      "end_verse": 28
+    },
+    {
+      "id": "PRO-23-P5",
+      "title": "The Woes and Delusions of Drunkenness",
+      "start_verse": 29,
+      "end_verse": 35
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PRO-23-P1",
+      "is_poetry": true,
+      "analytical": "When you sit to eat with a ruler,\ndiscerning you must discern what [or: who] [is] before you,",
+      "literary": "When you sit down to dine with a ruler,\nobserve with keen discernment what lies before you,",
+      "dynamic": "When you sit down to eat with a ruler,\npay sharp attention to what—and who—is right in front of you,",
+      "exegetical_note": "Masoretic paragraph start (1st of 2 in ch. 23: vv. 1, 6), continuing Collection III (The Thirty Sayings of the Wise, 22:17–24:22) with Saying 6 (vv. 1–3). Chapter 23 overview: 35 poetic verses containing 1 occurrence of יְהוָה (v. 17), 1 occurrence of שְׁאוֹל (v. 14), and 6 Masoretic Ketiv/Qere verses totaling 10 pairs—including double K/Q v. 5 and Proverbs’ sole quadruple K/Q at v. 24 (vv. 5, 6, 24, 26, 29, 31)—plus 3 pausal 2ms pronominal forms mistagged as Sp2fs in OSHB (vv. 7 bis, 11). Swete LXX aligns 1:1 throughout ch. 23 except a genuine Codex Vaticanus empty slot at v. 23. No Dead Sea Scrolls fragments survive for ch. 23. Qal infinitive construct לִלְחוֹם derives from BDB לָחַם II (H3898, ‘eat, dine’—distinct from homograph לָחַם I ‘fight, do battle’). Emphatic infinitive absolute + jussive בִּין תָּבִין (בִּין H995, ‘discerning you must discern’) governs אֶת־אֲשֶׁר לְפָנֶיךָ, purposefully encompassing both the tempting royal dishes set out and the dangerous potentate seated opposite."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PRO-23-P1",
+      "is_poetry": true,
+      "analytical": "and put a knife to your throat\nif a master of appetite [soul] you [are].",
+      "literary": "and press a blade against your throat\nif your appetite rules over you.",
+      "dynamic": "and hold a knife to your own throat\nif you have a craving appetite.",
+      "exegetical_note": "Memorable hyperbolic call to self-mastery featuring two consecutive Old Testament hapax legomena: שַׂכִּין (‘knife,’ H7915, 1× OT) and לֹעַ (‘throat,’ H3930, 1× OT). Idiomatic בַּעַל נֶפֶשׁ (literally ‘owner/master of appetite/throat,’ H1167 + H5315) describes someone with a voracious, unbridled appetite; uncontrolled greed at a ruler’s banquet invites political manipulation or fatal indiscretion."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PRO-23-P1",
+      "is_poetry": true,
+      "analytical": "Do not crave for his delicacies,\nfor it [is] bread of deceptions.",
+      "literary": "Keep your longing off his choicest dishes,\nfor such bread is laced with deceit.",
+      "dynamic": "Do not long for his lavish dishes,\nbecause that banquet food comes with hidden strings.",
+      "exegetical_note": "Closes Saying 6 with Hithpael jussive אַל־תִּתְאָו (אָוָה H183, ‘do not crave’; WLC retains תִּתְאָו without a Ketiv/Qere note in agreement with Codex Leningradensis, whereas vv. 6 and 24:1 carry Ketiv תתאו / Qere תִּתְאָיו) against a ruler’s מַטְעַמּוֹת (‘savory dishes, delicacies,’ מַטְעַם H4303, occurring 2× in Proverbs [vv. 3, 6] and 8× in the OT). Such hospitality is exposed as לֶחֶם כְּזָבִים (‘bread of deceptions/lies,’ H3899 + H3577)—designed to buy loyalty or loosen tongues."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PRO-23-P1",
+      "is_poetry": true,
+      "analytical": "Do not toil-to-weariness to grow-rich;\nfrom your [own] understanding desist.",
+      "literary": "Do not toil to the point of weariness for wealth;\nlet discernment curb your striving.",
+      "dynamic": "Do not exhaust yourself chasing riches;\nhave the good sense to know when to stop.",
+      "exegetical_note": "Opens Saying 7 (vv. 4–5; closely paralleled in Amenemope ch. 7) warning against obsessive wealth-chasing: Qal jussive אַל־תִּיגַע (יָגַע H3021, ‘toil to exhaustion’) לְהַעֲשִׁיר (‘to make yourself rich,’ Hiphil עָשַׁר H6238). Colon 2 (מִבִּינָתְךָ חֲדָל, ‘from your understanding desist,’ H998 + H2308) admits two complementary nuances: either ‘out of your own discernment, know when to stop’ (reflected in OLV/ODV) or ‘cease relying on your own clever scheming for wealth’ (preserved structurally in OAV; cf. 3:5)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PRO-23-P1",
+      "is_poetry": true,
+      "analytical": "Do you cause your eyes to fly upon it, and it-is-not?\nFor making it makes for itself wings;\nlike an eagle it flies [toward] the heavens.",
+      "literary": "One blink of your eyes upon it, and it has vanished;\nfor surely it makes wings for itself\nand sweeps like an eagle skyward.",
+      "dynamic": "Glance at money for a moment, and it disappears;\nit sprouts a pair of wings on its own\nand flies off like an eagle into the sky.",
+      "exegetical_note": "Three-line tricolon (marked in WLC by ole-weyored on וְאֵינֶנּוּ, atnach on כְנָפַיִם, and a closing Masoretic petuchah) containing a double Masoretic Ketiv/Qere (1st of 6 K/Q verses in ch. 23): (1) Ketiv writes Qal התעוף (‘do [your eyes] fly?’), whereas Qere reads Hiphil הֲתָעִיף (עוּף I H5774, ‘do you cause [your eyes] to fly/light upon it?’); (2) Ketiv writes ועיף (וְעִיף), whereas Qere reads Qal yiqtol יָעוּף (‘it flies [toward] the heavens’). All three primary tiers follow Qere. Emphatic infinitive absolute עָשֹׂה יַעֲשֶׂה (‘making, it surely makes’) dramatizes wealth’s sudden flight like a נֶשֶׁר (‘eagle / griffon vulture,’ H5404) vanishing into the sky (הַשָּׁמָיִם)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PRO-23-P2",
+      "is_poetry": true,
+      "analytical": "Do not eat the bread of one-evil of eye,\nand do not crave for his delicacies;",
+      "literary": "Refuse the bread of a begrudging host,\nand keep your longing off his choicest dishes;",
+      "dynamic": "Do not eat the food of a stingy host,\nand never crave the fancy dishes he serves;",
+      "exegetical_note": "Masoretic paragraph start (2nd of 2 in ch. 23) and Masoretic Ketiv/Qere (2nd of 6 in ch. 23): Ketiv writes defective תתאו, whereas Qere reads Hithpael jussive תִּתְאָיו (אָוָה H183, ‘do not crave’—the exact same K/Q recurs at 24:1); all three primary tiers follow Qere. Opens Saying 8 (vv. 6–8) with cognate verb + noun אַל־תִּלְחַם אֶת־לֶחֶם (לָחַם II H3898 + H3899, ‘eat the bread of’) directed against a רַע עָיִן (‘evil-eyed,’ i.e., stingy, begrudging person; Swete LXX ἀνδρὶ βασκάνῳ—exact antithesis of טוֹב־עַיִן ‘generous’ in 22:9; cf. 28:22; Deut 15:9; Matt 20:15)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PRO-23-P2",
+      "is_poetry": true,
+      "analytical": "for as he calculates in his soul, so [is] he;\n“Eat and drink!” he says to you,\nbut his heart [is] not with you.",
+      "literary": "for inwardly he weighs the price of every bite;\n“Eat, drink!” he bids you,\nthough his heart stands far from you.",
+      "dynamic": "for inwardly he is tallying up every bite you take;\n“Eat and drink!” he urges you,\nbut his heart is never genuinely with you.",
+      "exegetical_note": "Crisp three-line tricolon (marked in WLC by paseq after כִּי, ole-weyored on כֶּן, and atnach on לָךְ) pivoting on the Old Testament hapax legomenon שָׁעַר II (H8176, ‘calculate, reckon, keep score,’ cognate with Aramaic שְׁעַר ‘estimate’): the begrudging host smiles outwardly while mentally tallying the cost of every bite (far removed from the popular out-of-context reading ‘as he thinks in his heart, so is he’). Swete LXX (εἴ τις καταπίοι τρίχα, ‘as if someone swallowed a hair’) misread consonantal שער as שֵׂעָר (‘hair’). Morphological note: both closing forms לָךְ (‘to you’) and עִמָּךְ (‘with you’) are pausal masculine singular (2ms) addressing the pupil—not feminine singular (correcting the automated OSHB Sp2fs tags)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PRO-23-P2",
+      "is_poetry": true,
+      "analytical": "Your morsel [that] you ate, you will vomit it up,\nand you will waste your pleasant words.",
+      "literary": "The little bread you swallowed will come back up,\nand every graceful word you spoke will be spoiled.",
+      "dynamic": "You will grow sick enough to throw up the little you ate,\nand all your polite compliments will have been wasted.",
+      "exegetical_note": "Closes Saying 8 with visceral revulsion upon discovering the host’s insincerity: the small פַּת (‘morsel, piece of bread,’ H6595) turns the guest’s stomach (Hiphil תְקִיאֶנָּה, קוֹא H6958, ‘vomit up,’ occurring 2× in Proverbs [23:8; 25:16] and 8× in the OT), while all his courteous table-talk (דְּבָרֶיךָ הַנְּעִימִים, ‘your pleasant words’) goes to ruin (Piel וְשִׁחַתָּ, שָׁחַת H7843)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PRO-23-P2",
+      "is_poetry": true,
+      "analytical": "In [the] ears of a fool do not speak,\nfor he will despise [the] insight of your words.",
+      "literary": "Speak nothing where a fool may hear it,\nfor he will scorn the insight of your speech.",
+      "dynamic": "Do not waste your breath talking to a fool;\nhe will only mock the sound wisdom you offer.",
+      "exegetical_note": "Saying 9—a single sharp couplet warning against casting wisdom before a hardened כְסִיל (‘dullard, fool,’ H3684; cf. 9:7–8; Matt 7:6). Qal יָבוּז (בּוּז H936, ‘despise, hold in contempt’) shows that the fool automatically scorns the שֵׂכֶל (‘insight, prudence,’ H7922) of poetic מִלֶּיךָ (‘your words,’ מִלָּה H4405)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PRO-23-P2",
+      "is_poetry": true,
+      "analytical": "Do not move-back an ancient boundary-stone,\nand into [the] fields of orphans do not enter;",
+      "literary": "Do not push back the boundary stone of old,\nnor trespass on the fields of the fatherless;",
+      "dynamic": "Never tamper with an old property marker,\nor take over fields belonging to orphans;",
+      "exegetical_note": "Opens Saying 10 (vv. 10–11), echoing 22:28 verbatim in colon 1 (אַל־תַּסֵּג גְּבוּל עוֹלָם, Hiphil jussive נָסַג H5253 + H1366 + H5769) and applying it specifically to the vulnerable יְתוֹמִים (‘orphans, fatherless,’ H3490; cf. Deut 24:17–21; Job 24:2–3, and the parallel boundary warning in Amenemope ch. 6)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PRO-23-P2",
+      "is_poetry": true,
+      "analytical": "for their Kinsman-Redeemer [is] strong;\nhe will plead their legal-case against you.",
+      "literary": "for their Kinsman-Redeemer is mighty;\nhe himself will argue their case against you.",
+      "dynamic": "for their Defender is mighty,\nand he himself will take up their case against you.",
+      "exegetical_note": "Invokes the covenantal institution of the גֹּאֵל (Qal participle of גָּאַל I H1350, ‘kinsman-redeemer, legal next-of-kin defender,’ distinct from גָּאַל II ‘defile’; cf. Lev 25:25; Ruth 2:20; Job 19:25; Jer 50:34): when orphans have no human kinsman to defend their inheritance, God himself steps in as their mighty (חָזָק, H2389) Redeemer to prosecute their lawsuit (יָרִיב אֶת־רִיבָם, echoing 22:23). While MT leaves the divine name implicit for solemn force, Swete LXX explicitly inserts Κύριος (ὁ γὰρ λυτρούμενος αὐτοὺς Κύριος· κραταιός ἐστιν). Morphological note: closing אִתָּךְ (‘against/with you’) is pausal masculine singular (2ms), not feminine singular (correcting the automated OSHB Sp2fs tag)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PRO-23-P3",
+      "is_poetry": true,
+      "analytical": "Bring to discipline your heart,\nand your ears to utterances of knowledge.",
+      "literary": "Turn your heart toward firm discipline,\nand open your ears to sayings of knowledge.",
+      "dynamic": "Open your heart to moral training\nand tune your ears to teachings of true knowledge.",
+      "exegetical_note": "Saying 11—a single transitional exhortation renewing the opening summons of 22:17. Emphatic Hiphil imperative with paragogic he הָבִיאָה (בּוֹא H935, ‘bring, apply’) unites inward willingness (לִבֶּךָ, ‘your heart’) toward מוּסָר (‘discipline, moral training,’ H4148) with attentive listening (אָזְנֶךָ, ‘your ears’) to אִמְרֵי־דָעַת (‘utterances of knowledge,’ H561 + H1847)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PRO-23-P3",
+      "is_poetry": true,
+      "analytical": "Do not withhold from a youth discipline;\nif you strike him with the rod, he will not die.",
+      "literary": "Never keep discipline back from a youth;\nshould you strike him with the rod, he will not perish.",
+      "dynamic": "Do not hold back discipline from a child;\nstriking him with a rod will not kill him.",
+      "exegetical_note": "Opens Saying 12 (vv. 13–14) on decisive parental correction (cf. 13:24; 19:18; 22:15; 29:15): Qal jussive אַל־תִּמְנַע (מָנַע H4513, ‘withhold’) urges parents not to spare מוּסָר (‘discipline,’ H4148) out of misplaced softness. Conditional כִּי־תַכֶּנּוּ בַשֵּׁבֶט לֹא יָמוּת (‘if you strike him with the rod, he will not die’) assumes measured, life-preserving correction rather than destructive abuse—as v. 14 immediately proves."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PRO-23-P3",
+      "is_poetry": true,
+      "analytical": "You with the rod will strike him,\nand his soul [life] from Sheol you will deliver.",
+      "literary": "Apply the rod to him yourself,\nand you will snatch his life back from Sheol.",
+      "dynamic": "Correcting him with the rod\nwill rescue his very life from Sheol.",
+      "exegetical_note": "Seventh of 9 occurrences of שְׁאוֹל (‘Sheol,’ H7585) in Proverbs (and the sole occurrence in chs. 22–24), transliterated consistently as ‘Sheol’ across all three tiers; Swete LXX renders ἐκ θανάτου (‘from death’). Fronted pronoun אַתָּה (‘you’) sets up a striking paradox with v. 13: firm corrective discipline (שֵׁבֶט, H7626) does not harm the youth’s life, but rescues (Hiphil תַּצִּיל, נָצַל H5337) his נֶפֶשׁ (‘life/soul,’ H5315) from the premature ruin of folly that leads down to Sheol (cf. 5:5; 7:27; 9:18; 15:24)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PRO-23-P3",
+      "is_poetry": true,
+      "analytical": "My son, if your heart is-wise,\nmy heart will rejoice—even I!",
+      "literary": "My son, should your heart grow wise,\nmy own heart will rejoice as well;",
+      "dynamic": "My son, if your heart becomes wise,\nmy own heart will overflow with joy;",
+      "exegetical_note": "Opens Saying 13 (vv. 15–16) with warm personal affection balancing the firmness of vv. 13–14: vocative בְּנִי (‘my son,’ H1121) pairs the student’s wise heart (חָכַם לִבֶּךָ) directly with the parent-teacher’s answering gladness (יִשְׂמַח לִבִּי), underscored by emphatic גַּם־אָנִי (‘even I myself!’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PRO-23-P3",
+      "is_poetry": true,
+      "analytical": "and my kidneys [inmost-being] will exult\nwhen your lips speak upright-things.",
+      "literary": "and my inmost being will exult\nwhen your lips utter upright words.",
+      "dynamic": "deep inside I will celebrate\nwhenever your lips speak what is straight and true.",
+      "exegetical_note": "Concrete Hebrew anatomical psychology: feminine plural כִלְיוֹתָי (‘my kidneys,’ כִּלְיָה H3629, governing 3fp Qal וְתַעְלֹזְנָה, עָלַז H5937, ‘will exult’) designates the deepest seat of emotion and conscience (cf. Ps 16:7; 73:21; Jer 11:20). The teacher’s deepest joy comes whenever the pupil’s lips articulate מֵישָׁרִים (‘uprightness, straight/honest things,’ H4339; contrast the seductive ‘smoothness’ of wine in v. 31)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PRO-23-P3",
+      "is_poetry": true,
+      "analytical": "Let not your heart envy sinners,\nbut rather [be-zealous] in [the] fear of YHWH all the day;",
+      "literary": "Never let your heart burn with envy at sinners,\nbut hold fast in the fear of Yahweh through every day;",
+      "dynamic": "Never let your heart envy those who sin;\ninstead, stay devoted to the fear of Yahweh all day long,",
+      "exegetical_note": "Sole occurrence of יְהוָה (H3068) in ch. 23 and the 14th (final) noun occurrence of the thematic motto יִרְאַת יְהוָה (‘fear of Yahweh,’ H3374 + H3068) in Proverbs. Opens Saying 14 (vv. 17–18; cf. 3:31; 24:1, 19; Ps 37:1) with a striking double-duty verb: Piel jussive אַל־יְקַנֵּא (קָנָא H7065, ‘be envious of / be zealous for’) warns against envying חַטָּאִים (‘sinners,’ H2400) in colon 1 while elliptically redirecting that same zeal toward יִרְאַת־יְהוָה (‘the fear of Yahweh’) כָּל־הַיּוֹם (‘all day long, continually’; Swete LXX supplies imperative ἴσθι, ‘be in the fear of the Lord’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PRO-23-P3",
+      "is_poetry": true,
+      "analytical": "for surely there-is a future,\nand your hope will not be cut-off.",
+      "literary": "for a true future surely awaits,\nand your hope will never be severed.",
+      "dynamic": "because a bright future awaits you,\nand your hope will never be cut short.",
+      "exegetical_note": "Emphatic compound כִּי אִם (‘for surely’) introduces a foundational promise repeated almost verbatim at 24:14 and inverted for the wicked at 24:20: יֵשׁ אַחֲרִית (‘there truly is an aftermath/future,’ H3426 + H319), ensuring that the reverent person’s תִּקְוָה (‘hope, expectation,’ H8615) will never be severed (Niphal לֹא תִכָּרֵת, כָּרַת H3772). Swete LXX renders אַחֲרִית as ἔκγονα (‘offspring/posterity’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PRO-23-P4",
+      "is_poetry": true,
+      "analytical": "Hear, you, my son, and be-wise,\nand direct-straight in the way your heart.",
+      "literary": "Listen, my son, and grow wise,\nand guide your heart along the right way.",
+      "dynamic": "Listen carefully, my son, and become wise;\nkeep your heart steered straight along the right road.",
+      "exegetical_note": "Opens Saying 15 (vv. 19–21) with three urgent imperatives: שְׁמַע (‘hear,’ bolstered by emphatic pronoun אַתָּה ‘you’), וַחֲכָם (‘and become wise,’ חָכַם H2449), and Piel וְאַשֵּׁר (אָשַׁר H833, ‘lead straight, direct along the level path’) governing לִבֶּךָ (‘your heart’) בַּדֶּרֶךְ (‘in the [right] way’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PRO-23-P4",
+      "is_poetry": true,
+      "analytical": "Do not be among heavy-drinkers of wine,\namong gluttons of flesh [meat] for themselves;",
+      "literary": "Keep clear of those who drown themselves in wine,\nof those who feast greedily on meat;",
+      "dynamic": "Steer clear of heavy wine drinkers\nand people who gorge themselves on feasts of meat;",
+      "exegetical_note": "Pairs two rare participles of self-indulgence drawn directly from the Deuteronomic portrait of the rebellious son (Deut 21:20, זוֹלֵל וְסֹבֵא): Qal participle סֹבְאֵי־יָיִן (‘guzzlers/heavy drinkers of wine,’ סָבָא H5433, occurring in 2 verses in Proverbs [vv. 20–21] and 5 verses tagged H5433 across the OT—6 lexically counting Deut 21:20, where OSHB mis-tags participle וְסֹבֵא under noun H5435) and Qal participle זֹלֲלֵי בָשָׂר לָמוֹ (‘gluttons/squanderers of meat for themselves,’ BDB זָלַל II H2151, ‘be worthless, lavish, gluttonous’—distinct from homograph זָלַל I ‘shake, quake’—with reflexive ethical dative לָמוֹ). In ancient Israelite economy, meat was rare festive fare; habitual meat-feasting and wine-bingeing rapidly drained family estates."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PRO-23-P4",
+      "is_poetry": true,
+      "analytical": "for a drunkard and a glutton will be impoverished,\nand [with] rags drowsiness will clothe [one].",
+      "literary": "for drunkards and gluttons are stripped to poverty,\nand drowsy stupor dresses them in tatters.",
+      "dynamic": "for drunkards and gluttons end up impoverished,\nand drowsy idleness leaves them dressed in rags.",
+      "exegetical_note": "Concludes Saying 15 with inevitable economic collapse: Niphal יִוָּרֵשׁ (יָרַשׁ H3423, ‘will be dispossessed, reduced to poverty’) overtakes the סֹבֵא וְזוֹלֵל (‘drunkard and glutton,’ echoing v. 20 and Deut 21:20). Personified drowsiness—Old Testament hapax legomenon נוּמָה (‘somnolence, torpor,’ H5124, 1× OT)—dresses the sluggard (Hiphil תַּלְבִּישׁ, לָבַשׁ H3847) in קְרָעִים (‘torn pieces, rags,’ קֶרַע H7168, occurring 4× in the OT: 1 Kgs 11:30–31; 2 Kgs 2:12; Prov 23:21)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "PRO-23-P4",
+      "is_poetry": true,
+      "analytical": "Listen to your father, this-one [who] fathered you,\nand do not despise when your mother grows-old.",
+      "literary": "Heed the father who brought you into being,\nand never scorn your mother when she grows old.",
+      "dynamic": "Listen to your father, who brought you into the world,\nand never look down on your mother when she grows old.",
+      "exegetical_note": "Opens Saying 16 (vv. 22–25) honoring both parents in the spirit of the Fifth Commandment (Exod 20:12; Deut 5:16). Poetic relative demonstrative זֶה (‘this one who,’ H2088) introduces יְלָדֶךָ (‘fathered/begot you,’ יָלַד H3205), balanced by jussive אַל־תָּבוּז (‘do not despise,’ בּוּז H936) protecting an aging mother (כִּי־זָקְנָה אִמֶּךָ) when her physical vigor fades."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "PRO-23-P4",
+      "is_poetry": true,
+      "analytical": "Truth buy [acquire], and do not sell—\nwisdom, and discipline, and understanding.",
+      "literary": "Purchase truth and never sell it—\ntake hold of wisdom, discipline, and understanding.",
+      "dynamic": "Invest in truth and never trade it away;\nacquire wisdom, discipline, and understanding.",
+      "exegetical_note": "Swete LXX structural note: like 22:6, this verse is completely absent from Swete Codex Vaticanus (Pro.23:23 is one of 9 genuine Old Greek/LXX-B empty slots in Proverbs). Employs brisk marketplace imagery: imperative קְנֵה (קָנָה H7069, ‘buy, acquire’—Proverbs’ signature verb of wisdom-acquisition, cf. 1:5; 4:5, 7; 16:16; 19:8) paired with אַל־תִּמְכֹּר (מָכַר H4376, ‘do not sell’) governs both fronted אֱמֶת (‘truth, reliability,’ H571) and the closing triad חָכְמָה וּמוּסָר וּבִינָה (‘wisdom, discipline, and understanding,’ H2451 + H4148 + H998)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "PRO-23-P4",
+      "is_poetry": true,
+      "analytical": "Exulting will exult [the] father of a righteous-one,\nand one-fathering a wise-one will be-glad in him.",
+      "literary": "The father of a righteous child leaps with joy;\nhe who sires a wise son finds gladness in him.",
+      "dynamic": "The father of a righteous child will burst with joy,\nand anyone who raises a wise son will take deep delight in him.",
+      "exegetical_note": "Proverbs’ sole quadruple Masoretic Ketiv/Qere verse (3rd of 6 K/Q verses in ch. 23, containing 4 K/Q pairs): (1) Ketiv writes inf. abs. גול (גּוֹל), Qere reads גִּיל (‘exulting,’ infinitive absolute of verb גִּיל H1523—note WLC/OSHB tags noun H1524a ‘rejoicing’ on this Vqa form, and the automated OSHB gloss conflates homograph גִּיל II ‘circle; age’); (2) Ketiv writes יגול (יָגוֹל), Qere reads יָגִיל (‘will exult,’ H1523); (3) Ketiv writes asyndetic יולד (‘he who fathers’), Qere reads וְיוֹלֵד (‘and he who fathers,’ יָלַד H3205); (4) Ketiv writes וישמח (‘and will be glad’), Qere reads יִשְׂמַח (‘will be glad,’ שָׂמַח H8055). All three primary tiers follow Qere across all four pairs. Infinitive absolute + yiqtol גִּיל יָגִיל expresses overflowing paternal joy over a righteous, wise child (cf. 10:1; 15:20)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "PRO-23-P4",
+      "is_poetry": true,
+      "analytical": "Let your father and your mother be-glad,\nand let her-who-bore-you exult!",
+      "literary": "Give gladness to your father and your mother;\nlet the woman who birthed you exult!",
+      "dynamic": "Give your father and mother reason to be glad;\nlet the mother who gave birth to you celebrate!",
+      "exegetical_note": "Closes Saying 16 with twin jussives—יִשְׂמַח (‘may be glad,’ agreeing with the first of the compound subjects אָבִיךָ וְאִמֶּךָ) and וְתָגֵל (‘and may exult,’ גִּיל H1523) governing feminine participle יוֹלַדְתֶּךָ (‘she who bore you,’ יָלַד H3205; echoing 17:25)—appealing directly to filial gratitude as motivation for wisdom."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "PRO-23-P4",
+      "is_poetry": true,
+      "analytical": "Give, my son, your heart to me,\nand let your eyes my ways guard [observe].",
+      "literary": "Hand over your heart to me, my son,\nand keep your eyes fixed on my paths;",
+      "dynamic": "My son, entrust your heart to me,\nand pay close attention to the paths I follow;",
+      "exegetical_note": "Opens Saying 17 (vv. 26–28) with an urgent call to undivided trust (paragogic imperative תְּנָה, נָתַן H5414) and a notable Masoretic Ketiv/Qere (4th of 6 K/Q verses in ch. 23; WLC note n=‘a’): Ketiv writes תרצנה (from רָצָה H7521, ‘let your eyes delight in my ways’), whereas Qere reads תִּצֹּרְנָה (Qal jussive 3fp of נָצַר H5341, ‘let your eyes guard/observe my ways,’ directly corroborated by Swete LXX τηρείτωσαν); all three primary tiers follow Qere while noting the warm Ketiv reading."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "PRO-23-P4",
+      "is_poetry": true,
+      "analytical": "for a deep pit [is] a prostitute,\nand a narrow well [is] a foreign [adulterous] woman.",
+      "literary": "for a prostitute is like a deep trench,\nand an adulterous woman traps like a narrow well.",
+      "dynamic": "for a prostitute is as deadly as a deep pit,\nand an adulterous woman is like a narrow well with no escape.",
+      "exegetical_note": "Revives the stark pit imagery of 22:14 (שׁוּחָה עֲמֻקָּה, ‘deep pit,’ H7745 + H6013) to portray the זוֹנָה (‘prostitute,’ זָנָה H2181) and pairs it with בְּאֵר צָרָה (‘a narrow well/cistern,’ בְּאֵר H875 + BDB צַר I H6862 ‘narrow, cramped’—distinct from homograph צַר IV ‘flint’—a steep shaft impossible to scale once fallen into) depicting the נָכְרִיָּה (‘foreign/adulterous woman,’ H5237; cf. 2:16; 5:20; 7:5)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "PRO-23-P4",
+      "is_poetry": true,
+      "analytical": "Moreover she like a robber [ambusher] lies-in-wait,\nand treacherous-ones among humankind she increases.",
+      "literary": "She crouches in ambush like a bandit\nand swells the ranks of the faithless among humankind.",
+      "dynamic": "Like a bandit in ambush, she waits for her next victim,\nmultiplying the number of unfaithful men.",
+      "exegetical_note": "Closes Saying 17 with the Old Testament hapax legomenon חֶתֶף (H2863, 1× OT, from the root חָתַף ‘snatch, seize’ attested in Job 9:12): paired with ambush verb תֶּאֱרֹב (אָרַב H693, ‘lies in wait’), כְּחֶתֶף depicts a predatory highway robber (note BDB glosses abstract ‘prey,’ hence ‘robber/plunderer’ by metonymy). Colon 2 traces the broader social contagion: Hiphil תּוֹסִף (יָסַף H3254) multiplies בּוֹגְדִים (‘treacherous/unfaithful ones,’ בָּגַד H898) among humankind (בְּאָדָם)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "PRO-23-P5",
+      "is_poetry": true,
+      "analytical": "To whom [is] woe? To whom [is] alas?\nTo whom [are] contentions? To whom [is] complaining?\nTo whom [are] wounds without-cause?\nTo whom [is] dullness [redness] of eyes?",
+      "literary": "Whose lot is “woe”? Whose cry is “alas”?\nWhose share is quarreling? Whose voice is lament?\nWhose wounds come for no cause?\nWhose eyes stare red and bleary?",
+      "dynamic": "Who groans in misery? Who cries out in regret?\nWho picks constant fights and mutters complaints?\nWho wakes up with needless bruises and wounds?\nWho stares out with bloodshot eyes?",
+      "exegetical_note": "Opens Saying 18 (vv. 29–35)—the Bible’s most vivid poetic satire of alcoholism—with six staccato לְמִי (‘To whom?’) riddles (Masoretic paseq after מִדְיָנִים [K: מדונים] in colon 3) and a Masoretic Ketiv/Qere (5th of 6 K/Q verses in ch. 23): Ketiv writes מדונים (מְדוֹנִים, ‘quarrels’), whereas Qere reads מִדְיָנִים (‘contentions,’ H4079—the same recurring Proverbs K/Q seen at 6:14; 18:19; 21:19; 25:24; 26:21; 27:15); all three primary tiers follow Qere. Features two Old Testament hapax legomena: rhyming exclamation אֲבוֹי (‘alas! oh!,’ H17, 1× OT, echoing אוֹי ‘woe!’) and חַכְלִלוּת (‘dullness, bloodshot redness [of eyes],’ H2448, 1× OT, cognate with חַכְלִילִי ‘dark-red with wine’ in Gen 49:12; Swete LXX πελιοὶ ὀφθαλμοί, ‘livid/bruised eyes’). Pairs שִׂיחַ (‘complaint, muttering,’ H7879) with פְּצָעִים חִנָּם (‘wounds without cause,’ H6482 [3× PRO, 8× OT] + H2600)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "PRO-23-P5",
+      "is_poetry": true,
+      "analytical": "To those-lingering over the wine,\nto those-going to search-out mixed-drink.",
+      "literary": "Those who tarry late over wine,\nwho come seeking out mixed blends.",
+      "dynamic": "Those who sit late into the night over wine,\nwho keep going back to sample spiced drinks.",
+      "exegetical_note": "Springs the riddle of v. 29 with two matching לְ participles: Piel מְאַחֲרִים (אָחַר H309, ‘those tarrying late’) over wine (עַל־הַיָּיִן), and Qal בָּאִים לַחְקֹר (‘those going to explore/sample,’ חָקַר H2713) rare מִמְסָךְ (‘spiced/fortified mixed wine,’ H4469, occurring only twice in the OT: here and Isa 65:11)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "PRO-23-P5",
+      "is_poetry": true,
+      "analytical": "Do not look-at wine when it shows-red,\nwhen it gives in the cup its eye [sparkle],\n[when] it glides-along in smoothness.",
+      "literary": "Do not linger with your eyes on reddened wine,\nas its bright bead flashes in the cup\nand glides past the lips in smoothness.",
+      "dynamic": "Do not stare longingly at wine as it gleams rich red,\nas it sparkles in the cup\nand slips down so smoothly.",
+      "exegetical_note": "Sensory three-line tricolon (marked in WLC by ole-weyored on יִתְאַדָּם and atnach on עֵינוֹ) containing the 6th and final Masoretic Ketiv/Qere in ch. 23: Ketiv writes בכיס (‘in the purse/bag,’ כִּיס H3599, a waw/yod slip), whereas Qere reads בַּכּוֹס (‘in the cup,’ BDB כּוֹס I H3563 ‘cup’—distinct from homograph כּוֹס II ‘owl’); all three primary tiers follow Qere. Traces wine’s deceptive allure through three verbs: Hithpael יִתְאַדָּם (‘glows rich red,’ אָדַם H119), יִתֵּן ... עֵינוֹ (‘gives its eye/sparkling bead,’ עַיִן H5869), and Hithpael יִתְהַלֵּךְ בְּמֵישָׁרִים (‘glides smoothly down,’ H1980 + H4339; cf. Song 7:10 [Eng. 7:9])."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "PRO-23-P5",
+      "is_poetry": true,
+      "analytical": "Its aftermath like a serpent bites,\nand like a viper it stings.",
+      "literary": "At the last, it strikes like a serpent;\nit pierces like a viper.",
+      "dynamic": "In the end it sinks its fangs like a serpent\nand injects venom like a viper.",
+      "exegetical_note": "Sharp contrast between present smoothness (v. 31) and lethal אַחֲרִיתוֹ (‘its end, aftermath,’ H319): it bites (יִשָּׁךְ, נָשַׁךְ H5391) like a נָחָשׁ (‘serpent,’ H5175) and stings like a צִפְעֹנִי (‘viper, adder,’ H6848, occurring 5× in the OT: Isa 11:8; 14:29; 59:5; Jer 8:17; Prov 23:32). Closing Hiphil יַפְרִשׁ represents the sole Old Testament occurrence of BDB homograph פָּרַשׁ II (H6567, ‘pierce, sting’—distinct from the 4 occurrences of פָּרַשׁ I ‘make distinct, declare’; Swete LXX paraphrases διαχεῖται αὐτῷ ὁ ἰός, ‘its venom spreads through him’)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "PRO-23-P5",
+      "is_poetry": true,
+      "analytical": "Your eyes will see strange-things [or: strange-women],\nand your heart will speak perverse-things.",
+      "literary": "Your eyes will look on uncanny sights,\nand your heart will speak twisted words.",
+      "dynamic": "Your eyes will gaze on strange illusions and forbidden attractions,\nand your tongue will spill out wild, distorted talk.",
+      "exegetical_note": "Feminine plural adjective זָרוֹת (זוּר H2114) carries a rich double entendre spanning intoxicated hallucinations (‘strange sights’) and illicit lust (‘strange/forbidden women,’ echoing 22:14 and 23:27—the sense explicitly selected by Swete LXX ἀλλοτρίαν, ‘a strange woman’). Simultaneously, lowered inhibition makes the heart blurt out תַּהְפֻּכוֹת (‘perversities, twisted/confused talk,’ H8419, occurring 9× in Proverbs and 10× in the OT)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "PRO-23-P5",
+      "is_poetry": true,
+      "analytical": "And you will be like one-lying-down in [the] heart of [the] sea,\nand like one-lying-down at [the] top of a mast.",
+      "literary": "You will be as one stretched out in the heart of the sea,\nas one resting high at the masthead.",
+      "dynamic": "You will feel as dizzy as someone trying to sleep out on the high seas,\nor perched on top of a pitching ship’s mast.",
+      "exegetical_note": "Masterful nautical portrait of drunken vertigo and peril: lying down (שֹׁכֵב) בְּלֶב־יָם (‘in the heart/midst of the sea,’ H3820 + H3220) and atop a חִבֵּל (Old Testament hapax legomenon, H2260, 1× OT—from חֶבֶל ‘cordage/rope,’ denoting the swaying masthead or rigging of a ship; Swete LXX translates as ὥσπερ κυβερνήτης ἐν πολλῷ κλύδωνι, ‘like a helmsman in a heavy swell’)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "PRO-23-P5",
+      "is_poetry": true,
+      "analytical": "“They struck me—I was not hurt;\nthey beat me—I did not know [it]!\nWhen will I awake?\nI will add—I will seek it yet-again!”",
+      "literary": "“They struck me—yet I felt no ache;\nthey battered me—yet I never knew!\nWhen will I wake?\nI will seek it out once more!”",
+      "dynamic": "“They hit me, yet I felt no pain;\nthey beat me, yet I noticed nothing!\nWhen will I finally sober up,\nso I can go track down another drink?”",
+      "exegetical_note": "Chilling four-line climax presenting the drunkard’s own unframed inner monologue (Swete LXX supplies an explicit introductory verb, ἐρεῖς δέ, ‘and you will say’). Pairs numbed insensibility—הִכּוּנִי (‘they struck me,’ נָכָה H5221) without feeling pain (בַל־חָלִיתִי, חָלָה H2470) and הֲלָמוּנִי (‘they hammered/beat me,’ הָלַם H1986, occurring 9× in the OT, including Isa 28:1 of wine-struck drunkards) without even knowing it (בַּל־יָדָעְתִּי)—with the haunting voice of compulsive addiction: מָתַי אָקִיץ (‘When will I wake up?’) immediately followed by אוֹסִיף אֲבַקְשֶׁנּוּ עוֹד (‘I will go seeking it yet again!’)."
+    }
+  ]
+}

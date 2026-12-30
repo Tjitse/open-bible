@@ -1,0 +1,272 @@
+{
+  "book_code": "EZK",
+  "book_name": "Ezekiel",
+  "chapter": 7,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EZK-07-P1",
+      "title": "The End Has Come Upon the Land of Israel",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "EZK-07-P2",
+      "title": "The Day of Tumult, Terror, and Mourning",
+      "start_verse": 10,
+      "end_verse": 18
+    },
+    {
+      "id": "EZK-07-P3",
+      "title": "Worthless Wealth, Profaned Sanctuary, and Total Collapse",
+      "start_verse": 19,
+      "end_verse": 27
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EZK-07-P1",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to me, saying:",
+      "literary": "And the word of Yahweh came to me, saying:",
+      "dynamic": "The word of Yahweh came to me:",
+      "exegetical_note": "Standard prose word-event introduction (וַיְהִי דְבַר־יְהוָה אֵלַי לֵאמֹר, H3068; Swete LXX Καὶ ἐγένετο λόγος Κυρίου πρὸς μὲ λέγων) prefacing Ezekiel’s stark poetic oracle on the coming End (7:2–27)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EZK-07-P1",
+      "is_poetry": true,
+      "analytical": "“And you, son of man, thus says Lord YHWH to [the] soil [land] of Israel:\n‘An end! The end has come\nupon [the] four corners [wings] of the land.",
+      "literary": "“And you, son of man, thus says the Lord Yahweh to the land of Israel:\n‘An end! The end is here—\nacross the four corners of the land.",
+      "dynamic": "“And you, mortal, this is what Sovereign Yahweh says to the land of Israel:\n‘The end! The end has arrived\nacross every corner of the land.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv reads masculine construct ארבעת (ʾarbaʿat) before feminine כַּנְפוֹת, whereas Masoretic Qere (followed here) reads grammatically standard feminine אַרְבַּע (‘four’, H702; Swete LXX τὰς τέσσαρας πτέρυγας τῆς γῆς). Opens with compound אֲדֹנָי יְהוִה (H136 + H3069) addressed to אַדְמַת יִשְׂרָאֵל (‘the soil/land of Israel’, H127, an expression exclusive to Ezekiel, 17×). The staccato cry קֵץ בָּא הַקֵּץ (‘An end! The end has come!’, H7093) deliberately echoes both the Flood announcement (Gen 6:13) and Amos’s famous basket-of-summer-fruit oracle (Amos 8:2)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EZK-07-P1",
+      "is_poetry": true,
+      "analytical": "Now the end [is] upon you,\nand I will send my anger against you;\nI will judge you according-to your ways,\nand I will bring [put] upon you all your abominations.",
+      "literary": "Now the end is upon you,\nand I will let loose my anger against you;\nI will judge you by your ways\nand lay upon you all your abominations.",
+      "dynamic": "Now the end has fallen upon you,\nand I will unleash my anger against you;\nI will judge you for the way you have lived\nand hold you accountable for all your detestable practices.",
+      "exegetical_note": "Major MT/LXX transposition across 7:3–9: Swete LXX reverses the sequence of MT’s two parallel judgment stanzas (7:3–5 and 7:6–9), so MT 7:3 corresponds to Swete LXX 7:7 (νῦν τὸ πέρας πρὸς σέ, καὶ ἀποστελῶ ἐγὼ ἐπὶ σὲ καὶ ἐκδικήσω ἐν ταῖς ὁδοῖς σου, καὶ δώσω ἐπὶ σὲ πάντα τὰ βδελύγματά σου—omitting אַפִּי ‘my anger’), while Swete 7:3 holds the short opening of MT 7:6 (ἥκει τὸ πέρας). Piel וְשִׁלַּחְתִּי (‘send / let loose’, H7971) paired with נָתַן עַל (‘bring/put upon’) expresses measure-for-measure retribution: Israel’s own תּוֹעֵבוֹת (‘abominations’, H8441) recoil upon her head."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EZK-07-P1",
+      "is_poetry": true,
+      "analytical": "And my eye will not spare you, nor will I have-compassion;\nfor your ways upon you I will bring [put],\nand your abominations in your midst will be;\nand you will know that I [am] YHWH.’”",
+      "literary": "My eye will not spare you, nor will I have compassion;\nI will turn your own ways back upon you,\nand your abominations will remain in your midst;\nthen you will know that I am Yahweh.’”",
+      "dynamic": "My eye will show you no pity, and I will have no compassion;\nI will make your own conduct come crashing down on you,\nand your detestable deeds will stand exposed right among you;\nthen you will know that I am Yahweh.’”",
+      "exegetical_note": "Within the 7:3–9 transposition, MT 7:4 corresponds to Swete LXX 7:8 (οὐ φείσεται ὁ ὀφθαλμός μου, οὐδὲ μὴ ἐλεήσω· διότι τὴν ὁδόν σου ἐπὶ σὲ δώσω, καὶ τὰ βδελύγματά σου ἐν μέσῳ σου ἔσται, καὶ ἐπιγνώσῃ διότι ἐγὼ Κύριος), while Swete 7:4 corresponds to MT 7:7. Repeats the unsparing refrain of 5:11 (חוּס H2347 + חָמַל H2550) and culminates in the recognition formula (H3068). A Masoretic petuchah separates v. 4 from v. 5."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EZK-07-P1",
+      "is_poetry": true,
+      "analytical": "Thus says Lord YHWH:\n“A disaster, a singular [one] disaster—\nbehold, it [is] coming!",
+      "literary": "Thus says the Lord Yahweh:\n“Disaster! A singular disaster—\nsee, it is coming!",
+      "dynamic": "This is what Sovereign Yahweh says:\n“Disaster—an unmatched disaster!\nLook, it is on its way!",
+      "exegetical_note": "Reopens the oracle with compound אֲדֹנָי יְהוִה (H136 + H3069) and the haunting staccato cry רָעָה אַחַת רָעָה הִנֵּה בָאָה (‘a disaster, a unique/singular disaster—behold, it is coming!’, H7451 + H259 ‘one/singular’; note that some medieval Hebrew manuscripts and Targum read אַחַר ‘disaster after disaster’, whereas Leningrad Codex reads אַחַת). In the 7:3–9 LXX transposition, MT 7:5 corresponds to Swete LXX 7:9, which retains only the brief messenger formula Διότι τάδε λέγει Κύριος and omits רָעָה אַחַת רָעָה הִנֵּה בָאָה (whereas Swete 7:5 corresponds to MT 7:8)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EZK-07-P1",
+      "is_poetry": true,
+      "analytical": "An end has come! The end has come!\nIt has awakened against you!\nBehold, it [is] coming!",
+      "literary": "An end is here; the very end arrives!\nIt has stirred awake against you!\nSee, it is on its way!",
+      "dynamic": "An end has come—the very end has come!\nIt has sprung awake against you!\nLook, it is here!",
+      "exegetical_note": "Showcases stinging Hebrew paronomasia: הַקֵּץ הֵקִיץ (haqqēṣ hēqîṣ, ‘the end [קֵץ H7093] has awakened [Hiphil of קוּץ H6974] against you!’), extending the קַיִץ/קֵץ pun of Amos 8:2 into an image of long-slumbering doom suddenly rousing itself. Feminine active participle בָּאָה (‘it is coming’) agrees with feminine רָעָה (‘disaster’, v. 5) and anticipates feminine הַצְּפִירָה (v. 7). Within the 7:3–9 transposition, MT 7:6 corresponds to Swete LXX 7:3, which condenses the entire verse to three words (ἥκει τὸ πέρας), while Swete 7:6 corresponds to MT 7:9."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EZK-07-P1",
+      "is_poetry": true,
+      "analytical": "The doom [turn] has come to you, O inhabitant of the land!\nThe time has come; the day [is] near—\na [day of] tumult,\nand not [the] joyful-shout of [the] mountains.",
+      "literary": "Your doom has struck, you who inhabit the land!\nThe hour has arrived; the day draws near—\na day of turmoil,\nnot of joyful shouting over the mountains.",
+      "dynamic": "Your turn of doom has arrived, you who dwell in the land!\nThe appointed time has come; the day is almost here—\na day of sheer panic,\nnot of joyful harvest shouts ringing across the mountains.",
+      "exegetical_note": "Contains two notable lexical cruces. First, הַצְּפִירָה (H6843, occurring only here, v. 10, and Isa 28:5 ‘diadem/wreath’) derives from √ṣpr (‘turn / circle / weave’), denoting the turning cycle of fate or ‘appointed turn of doom’ (untranslated in Swete LXX). Second, מְהוּמָה (‘tumult/panic’, H4103) contrasts with the biblical hapax הֵד (H1906, short form of vintage-harvest shout הֵידָד, Isa 16:9–10; Jer 25:30). Within the 7:3–9 transposition, MT 7:7 corresponds to Swete LXX 7:4 (ἐπὶ σὲ τὸν κατοικοῦντα τὴν γῆν, ἥκει ὁ καιρός, ἤγγικεν ἡ ἡμέρα, οὐ μετὰ θορύβων οὐδὲ μετὰ ὠδίνων ‘not with tumults nor with birthpangs’), while Swete 7:7 corresponds to MT 7:3."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EZK-07-P1",
+      "is_poetry": true,
+      "analytical": "Now, shortly [from near], I will pour-out my fury upon you,\nand I will complete [spend] my anger against you;\nI will judge you according-to your ways,\nand I will bring [put] upon you all your abominations.",
+      "literary": "Now, very soon, I will pour out my fury upon you\nand exhaust my anger against you;\nI will judge you by your ways\nand lay upon you all your abominations.",
+      "dynamic": "Very soon now I will pour out my fury upon you\nand unleash the full force of my anger against you;\nI will judge you for the way you have lived\nand bring back on you all your detestable practices.",
+      "exegetical_note": "Intensifies the parallel stanza of v. 3 by adding urgent temporal מִקָּרוֹב (‘from near / very soon’, H7138) and stronger verbs of wrath—שָׁפַךְ חֵמָה (‘pour out fury’, H8210 + H2534) and Piel כָּלָה אַף (‘exhaust/spend anger’, H3615 + H639). Within the 7:3–9 transposition, MT 7:8 corresponds directly to Swete LXX 7:5 (νῦν ἐγγύθεν ἐκχεῶ τὴν ὀργήν μου ἐπὶ σέ, καὶ συντελέσω τὸν θυμόν μου ἐν σοί, καὶ κρινῶ σε ἐν ταῖς ὁδοῖς σου, καὶ δώσω ἐπὶ σὲ πάντα τὰ βδελύγματά σου), while Swete 7:8 corresponds to MT 7:4."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EZK-07-P1",
+      "is_poetry": true,
+      "analytical": "And my eye will not spare, nor will I have-compassion;\naccording-to your ways upon you I will bring [put],\nand your abominations in your midst will be;\nand you will know that I [am] YHWH who strikes.",
+      "literary": "My eye will not spare, nor will I have compassion;\naccording to your ways I will repay you,\nand your abominations will remain in your midst;\nthen you will know that it is I, Yahweh, who strikes.",
+      "dynamic": "My eye will show no pity, and I will have no compassion;\nI will pay you back for the way you have lived,\nand your detestable deeds will stand exposed right among you;\nthen you will know that it is I, Yahweh, who strikes the blow.",
+      "exegetical_note": "Climaxes the opening double-stanza by expanding the standard recognition formula (H3068) with the stark Hiphil participle מַכֶּה (‘who strikes / smites’, נָכָה H5221)—making unmistakable that Babylon’s blow is Yahweh’s own judicial stroke. Within the 7:3–9 transposition, MT 7:9 corresponds directly to Swete LXX 7:6 (οὐ φείσεται ὁ ὀφθαλμός μου, οὐδὲ μὴ ἐλεήσω· διότι τὰς ὁδούς σου ἐπὶ σὲ δώσω, καὶ τὰ βδελύγματά σου ἐν μέσῳ σου ἔσονται, καὶ ἐπιγνώσῃ διότι ἐγώ εἰμι Κύριος ὁ τύπτων), while Swete 7:9 corresponds to the opening formula of MT 7:5."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EZK-07-P2",
+      "is_poetry": true,
+      "analytical": "Behold the day! Behold, it [is] coming!\nThe doom [turn] has gone-forth;\nthe rod [staff] has blossomed,\narrogance [insolence] has budded.",
+      "literary": "Look—the day! Look, it approaches!\nThe turn of doom has broken forth;\nthe staff has burst into blossom,\ninsolence has put forth buds.",
+      "dynamic": "Look, the day! Look, it is arriving!\nThe doom has broken loose;\nthe rod of judgment has blossomed,\nand insolence has burst into bloom.",
+      "exegetical_note": "Realigns MT and Swete LXX (which resumes parallel order at 7:10: Ἰδοὺ τὸ πέρας ἥκει, ἰδοὺ ἡ ἡμέρα Κυρίου· εἰ καὶ ἡ ῥάβδος ἤνθηκεν, ἡ ὕβρις ἐξανέστηκεν, explicitly glossing הַיּוֹם as ‘the day of the Lord’). The botanical pair צָץ הַמַּטֶּה פָּרַח הַזָּדוֹן (‘the rod has blossomed, insolence has budded’, צוּץ H6692 + מַטֶּה H4294 + פָּרַח H6524 + זָדוֹן H2087) delivers a biting ironic reversal of Aaron’s miraculous blossoming staff in Num 17:23 [EV 17:8]: both Judah’s proud rebellion and the rod of chastisement have ripened to maturity."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EZK-07-P2",
+      "is_poetry": true,
+      "analytical": "Violence has risen-up into a rod [staff] of wickedness;\nnone of them [will remain], and none of their multitude,\nand none of their abundance [uproar],\nand no eminence [wailing] among them.",
+      "literary": "Violence has risen into a staff of wickedness;\nnone of them will survive—nothing of their crowd,\nnothing of their wealth,\nand no distinction among them.",
+      "dynamic": "Violence has shot up into a rod that punishes wickedness;\nnot one of them will be left—nothing of their crowds,\nnothing of their noisy wealth,\nand nothing of their former grandeur.",
+      "exegetical_note": "A famous phonetic and lexical crux (with a Masoretic paseq between הֶחָמָס and קָם in Leningrad Codex). Violence (חָמָס, H2555) grows into the very rod of wickedness (מַטֵּה־רֶשַׁע, H4294 + H7562) that smites the nation. The second half piles up four echoing negations (לֹא־מֵהֶם וְלֹא מֵהֲמוֹנָם וְלֹא מֶהֱמֵהֶם וְלֹא־נֹהַּ בָּהֶם) using two biblical hapax legomena: הֵם (H1991, echoing הָמוֹן H1995 ‘multitude / wealth / tumult’) and נֹהַּ (H5089, understood as ‘eminence / splendor’ in classical lexicography, or alternatively ‘wailing/lament’ linked to נָהָה H5091). Swete LXX simplifies sharply to καὶ συντρίψει στήριγμα ἀνόμου, καὶ οὐ μετὰ θορύβου οὐδὲ μετὰ σπουδῆς (‘and he will shatter the support of the lawless, neither with tumult nor with haste’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EZK-07-P2",
+      "is_poetry": true,
+      "analytical": "The time has come; the day has arrived!\nLet the buyer not rejoice,\nand let the seller not mourn,\nfor burning-wrath [is] upon all her multitude.",
+      "literary": "The time is here; the day has struck!\nLet no buyer rejoice,\nand no seller grieve,\nfor fierce wrath falls on all her multitude.",
+      "dynamic": "The time has come; the day has arrived!\nLet the buyer stop celebrating,\nand let the seller stop grieving,\nfor blazing wrath is coming down on the entire population.",
+      "exegetical_note": "Pictures normal commerce rendered meaningless by imminent exile: the buyer (הַקּוֹנֶה, H7069) will never enjoy the property acquired, nor should the impoverished seller (הַמּוֹכֵר, H4376) grieve over land soon lost to invaders (an image later echoed by Paul in 1 Cor 7:30). The refrain כִּי חָרוֹן אֶל־כָּל־הֲמוֹנָהּ (‘for burning wrath [H2740] is against all her multitude [H1995]’) recurs with first-person חֲרוֹנִי in v. 14 (whereas v. 13 substitutes graphically similar חָזוֹן ‘vision’, H2377) but is omitted in Swete LXX across all three verses."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EZK-07-P2",
+      "is_poetry": true,
+      "analytical": "For the seller to the thing-sold will not return,\neven while their life [is] still among the living;\nfor [the] vision concerning all her multitude will not turn-back,\nand each-man in his iniquity cannot strengthen [preserve] his life.",
+      "literary": "For the seller will not return to what was sold,\nnot even while they remain among the living;\nfor the vision against all her multitude will not turn back,\nand through his iniquity no one can strengthen his grip on life.",
+      "dynamic": "For the seller will never reclaim what was sold,\neven as long as both of them stay alive;\nfor this vision against the entire population will not be turned back,\nand because of their guilt not one person will be able to hold onto life.",
+      "exegetical_note": "Alludes directly to the Jubilee land-redemption law (Lev 25:25–28): under invasion and deportation, ancestral estates (הַמִּמְכָּר, H4465) will never revert to the seller even during their lifetime (בַּחַיִּים חַיָּתָם). Deliberate wordplay on לֹא יָשׁוּב (שׁוּב H7725) binds both halves: the seller will not ‘return’ because the prophetic חָזוֹן (‘vision’, H2377) will not ‘turn back / be revoked’. In the closing clause, distributive singular אִישׁ governs plural Hithpael יִתְחַזָּקוּ (‘strengthen/preserve oneself’, H2388); Swete LXX condenses the verse and misreads בַּעֲוֺנוֹ (‘in his iniquity’) as בְּעֵינוֹ (‘in his eye’), rendering ἐν ὀφθαλμῷ ζωῆς αὐτοῦ οὐ κρατήσει."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EZK-07-P2",
+      "is_poetry": true,
+      "analytical": "They have blown the trumpet\nand made everything ready,\nyet there-is-no-one going to the battle;\nfor my burning-wrath [is] upon all her multitude.",
+      "literary": "They have sounded the trumpet\nand put all in readiness,\nyet none steps out to battle;\nfor my fierce wrath rests on all her multitude.",
+      "dynamic": "They have sounded the war trumpet\nand prepared everything for defense,\nyet not a single soldier marches out to fight,\nfor my blazing wrath rests on the entire population.",
+      "exegetical_note": "Features tight cognate wordplay in תָּקְעוּ בַתָּקוֹעַ (‘they have blown the blast-instrument/trumpet’, תָּקַע H8628 + biblical hapax תָּקוֹעַ H8619) followed by Hiphil infinitive וְהָכִין (כּוּן H3559, serving as finite verb ‘and made ready’). Military mobilization collapses in paralysis under Yahweh’s חֲרוֹנִי (‘my burning wrath’, H2740). Swete LXX cuts the verse short after the opening half, misreading הָכִין as הָדִין (‘judge’) to yield Σαλπίσατε ἐν σάλπιγγι καὶ κρίνατε τὰ σύμπαντα (‘Sound the trumpet and judge everything!’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EZK-07-P2",
+      "is_poetry": true,
+      "analytical": "The sword [is] outside,\nand the pestilence and the famine [are] inside;\nwhoever [is] in the field by the sword will die,\nand whoever [is] in the city, famine and pestilence will devour him.",
+      "literary": "Outside waits the sword;\nwithin are pestilence and famine.\nAnyone out in the field will fall to the sword;\nanyone inside the city, famine and pestilence will consume.",
+      "dynamic": "Outside the walls waits the sword;\ninside lurk plague and famine.\nAnyone caught out in the open country will die by the sword,\nand anyone trapped inside the city will be consumed by famine and plague.",
+      "exegetical_note": "Echoes the classic siege-trap motif of Deut 32:25, Jer 14:18, and Lam 1:20: the battlefield outside (בַּחוּץ / בַּשָּׂדֶה) brings the sword, while the besieged city within (מִבָּיִת / בָּעִיר) brings starvation and epidemic (compare Swete LXX ὁ πόλεμος ἐν ῥομφαίᾳ ἔξωθεν, καὶ ὁ λιμὸς καὶ ὁ θάνατος ἔσωθεν)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EZK-07-P2",
+      "is_poetry": true,
+      "analytical": "And their escapees will escape and be upon the mountains\nlike doves of the valleys,\nall of them moaning, each-man over his iniquity.",
+      "literary": "Those of them who slip away will take to the mountains\nlike doves of the valleys,\nevery one moaning, each for his own iniquity.",
+      "dynamic": "Any survivors who manage to escape will flee to the mountains\nlike frightened doves driven from the valleys,\nall of them moaning in grief, each one over his own guilt.",
+      "exegetical_note": "Offers an exquisite poetic simile: fugitives hiding in highland caves sound like כְּיוֹנֵי הַגֵּאָיוֹת (‘doves of the valleys’, יוֹנָה H3123 + גַּיְא H1516), all of them הֹמוֹת (‘moaning / cooing mournfully’, feminine plural participle of הָמָה H1993 agreeing grammatically with feminine doves; compare Isa 38:14; 59:11; Nah 2:8). Remarkably, Swete LXX omits the dove simile and read consonantal המות as first-person אָמִית (‘I will kill’), rendering πάντας ἀποκτενῶ, ἕκαστον ἐν ταῖς ἀδικίαις αὐτοῦ (‘I will kill them all, each in his iniquities’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EZK-07-P2",
+      "is_poetry": true,
+      "analytical": "All hands will go-limp,\nand all knees will run [with] water.",
+      "literary": "All hands will go limp,\nand all knees will run with water.",
+      "dynamic": "Every hand will drop helplessly limp,\nand every knee will turn weak as water.",
+      "exegetical_note": "Concise bicolon (repeated at 21:12 [EV 21:7]) depicting total physical collapse in terror: hands lose strength (תִּרְפֶּינָה, רָפָה H7503) and knees ‘go/run with water’ (תֵּלַכְנָה מָּיִם, יָלַךְ H3212 + מַיִם H4325)—a visceral Hebrew idiom for limbs turning liquid with fright or involuntarily losing bodily control (explicitly rendered in Swete LXX as καὶ πάντες μηροὶ μολυνθήσονται ὑγρασίας, ‘and all thighs will be soiled with moisture’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EZK-07-P2",
+      "is_poetry": true,
+      "analytical": "And they will gird-on sackcloth,\nand shuddering [horror] will cover them;\nand upon all faces [will be] shame,\nand upon all their heads, baldness.",
+      "literary": "They will gird themselves in sackcloth,\nand shuddering horror will shroud them;\ndisgrace will lie on every face,\nand baldness upon every head.",
+      "dynamic": "They will wrap themselves in sackcloth,\nclothed from head to foot in trembling horror;\nshame will mark every face,\nand every head will be shaved bare in mourning.",
+      "exegetical_note": "Assembles the classic ancient Near Eastern rites of public catastrophe and humiliation: coarse sackcloth (שַׂקִּים, H8242), enveloping shuddering terror (פַּלָּצוּת, H6427; compare Ps 55:6 [EV 55:5]; Isa 21:4; Swete LXX θάμβος ‘astonishment/terror’), shame (בּוּשָׁה, H955), and shaved baldness (קָרְחָה, H7144; compare Isa 15:2; Jer 48:37; Mic 1:16)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EZK-07-P3",
+      "is_poetry": true,
+      "analytical": "Their silver into the streets they will cast,\nand their gold will become an impurity [unclean-thing];\ntheir silver and their gold will not be-able to deliver them\non [the] day of [the] wrath of YHWH;\ntheir appetite [soul] they will not satisfy, nor their bellies fill,\nfor it has been [the] stumbling-block of their iniquity.",
+      "literary": "Out into the streets they will fling their silver,\nand their gold will be as an unclean thing;\ntheir silver and gold hold no power to save them\nin the day of Yahweh’s wrath;\nwith it they cannot quiet their appetite or fill their bellies,\nfor it proved the stumbling block of their iniquity.",
+      "dynamic": "They will throw their silver out into the streets,\nand treat their gold like something ritually defiled.\nNeither their silver nor their gold can rescue them\non the day of Yahweh’s blazing wrath.\nWealth cannot satisfy their hunger or fill their empty stomachs,\nfor it was the very stumbling block that plunged them into guilt.",
+      "exegetical_note": "Directly quotes the Day of Yahweh warning of Zeph 1:18 (כַּסְפָּם וּזְהָבָם לֹא־יוּכַל לְהַצִּילָם בְּיוֹם עֶבְרַת יְהוָה, H3068; compare Prov 11:4)—a clause notably absent from Swete LXX, which moves directly from ‘their gold will be despised’ (ὑπεροφθήσεται) to ‘their souls will not be filled’. Priestly noun נִדָּה (H5079, ‘menstrual/ritual impurity / loathsome thing’) underscores total revulsion toward hoarded treasure that buys no bread in a starving siege (נַפְשָׁם ‘their appetite/throat’ + מֵעֵיהֶם ‘their inward parts/bellies’). Introduces Ezekiel’s distinctive phrase מִכְשׁוֹל עֲוֺנָם (‘the stumbling block of their iniquity’, H4383 + H5771; recurring at 14:3, 4, 7; 18:30; 44:12; Swete LXX βάσανος τῶν ἀδικιῶν αὐτῶν)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EZK-07-P3",
+      "is_poetry": true,
+      "analytical": "And [the] beauty of its ornament he set to pride,\nand [the] images of their abominations, their detestable-things, they made with it;\ntherefore I have made [given] it to them [as] an impurity [unclean-thing].",
+      "literary": "Its beautiful adornment they turned into pride,\nusing it to fashion the images of their abominations and detestable things;\ntherefore I have turned it into an unclean thing to them.",
+      "dynamic": "They took pride in the splendor of their finest jewels,\nand used that wealth to craft their vile idols and detestable images;\ntherefore I will turn it all into something loathsome to them.",
+      "exegetical_note": "Links the precious metals of v. 19 directly to idolatry—and possibly also to the Temple’s gilded splendor (צְבִי עֶדְיוֹ ‘the beauty of its/his ornament’, H6643 + H5716, with distributive singular verb שָׂמָהוּ ‘he set it’ shifting to plural עָשׂוּ ‘they made’; Swete LXX harmonizes to plural ἔθεντο αὐτά). Because they fashioned צַלְמֵי תוֹעֲבֹתָם שִׁקּוּצֵיהֶם (‘images of their abominations, their detestable things’, H6754 + H8441 + H8251) from it, Yahweh hands it back to them as נִדָּה (‘ritual impurity’, H5079; Swete LXX εἰς ἀκαθαρσίαν)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EZK-07-P3",
+      "is_poetry": true,
+      "analytical": "And I will give it into [the] hand of foreigners for plunder,\nand to [the] wicked of the earth for spoil,\nand they will profane it.",
+      "literary": "I will turn it over to foreigners as plunder,\nto the wicked of the earth as loot,\nand they will profane it.",
+      "dynamic": "I will hand it all over to foreigners to be looted,\nand to the most ruthless people on earth as plunder,\nand they will desecrate it.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv reads defective וחללה (either archaic -h 3ms suffix or feminine 3fs suffix), whereas Masoretic Qere (followed here) reads plene וְחִלְּלוּהוּ (‘and they will profane it’, Piel weqatal 3cp + 3ms suffix of חָלַל III H2490; Swete LXX καὶ βεβηλώσουσιν αὐτά), matching the 3ms suffixes in v. 20 (עֶדְיוֹ, שָׂמָהוּ, נְתַתִּיו) and opening וּנְתַתִּיו (‘and I will give it’). Foreign invaders (הַזָּרִים, H2114) and the wicked of the earth (רִשְׁעֵי הָאָרֶץ, H7563)—Babylon’s armies—become Yahweh’s unwitting agents stripping Jerusalem’s treasures."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EZK-07-P3",
+      "is_poetry": true,
+      "analytical": "And I will turn my face away from them,\nand they will profane my treasured-place;\nand violent-men will enter into her and profane her.",
+      "literary": "I will avert my face from them,\nso they profane my treasured sanctuary;\nlawless men will break into it and profane it.",
+      "dynamic": "I will turn my face away from them,\nand they will desecrate my treasured sanctuary;\nruthless raiders will burst inside and defile it.",
+      "exegetical_note": "Reaches the priestly heart of the catastrophe: Yahweh withdraws his protective presence (וַהֲסִבּוֹתִי פָנַי מֵהֶם, H5437 + H6440), allowing enemies to profane (חָלַל, H2490, repeated twice) צְפוּנִי (‘my hidden/treasured place’, Qal passive participle of צָפַן H6845, designating the innermost sanctuary of the Temple; Swete LXX renders τὴν ἐπισκοπήν μου ‘my visitation/oversight’). Note the sudden feminine pronominal shift in בָהּ and וְחִלְּלוּהָ (‘into her … profane her’), glancing from the sanctuary to feminine Jerusalem/the land as פָּרִיצִים (‘violent men / robbers’, H6530; Swete LXX adverb ἀφυλάκτως ‘unguardedly’) breach the sacred precincts. A Masoretic petuchah closes v. 22."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EZK-07-P3",
+      "is_poetry": true,
+      "analytical": "Make the chain!\nFor the land is-full of bloody crimes [judgment of bloodshed],\nand the city is-full of violence.",
+      "literary": "Make ready the chain!\nFor the land is filled with bloody crimes,\nand the city teems with violence.",
+      "dynamic": "Forge the iron chain!\nFor the land is filled with bloodshed and murder,\nand the city is overflowing with violence.",
+      "exegetical_note": "Opens the concluding movement (following the petuchah at v. 22) with an abrupt prophetic command: עֲשֵׂה הָרַתּוֹק (‘Make/Forge the chain!’, biblical hapax רַתּוֹק H7569, cognate with רַתּוּקוֹת [Qere, H7572] in 1 Kgs 6:21 and רְתֻקוֹת [H7577] in Isa 40:19)—symbolizing the shackles binding Judean captives on the road to Babylon (2 Kgs 25:7). Swete LXX misread or paraphrased רַתּוֹק as φυρμόν (‘confusion/tumult’) and read דָּמִים (‘bloodshed’) as עַמִּים (‘peoples’): καὶ ποιήσουσι φυρμόν, διότι ἡ γῆ πλήρης λαῶν, καὶ ἡ πόλις πλήρης ἀνομίας. The phrase מִשְׁפַּט דָּמִים (H4941 + H1818) denotes either ‘capital crimes of bloodshed’ or ‘judicial murder’ (bloodshed disguised as legal judgment)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EZK-07-P3",
+      "is_poetry": true,
+      "analytical": "So I will bring [the] worst of [the] nations,\nand they will possess their houses;\nI will cause [the] pride of [the] strong to-cease,\nand their sanctuaries [holy-places] will be-profaned.",
+      "literary": "I will bring in the vilest of the nations\nto occupy their dwellings;\nI will shatter the pride of the strong,\nand their sanctuaries will be profaned.",
+      "dynamic": "I will bring in the most ruthless of the nations\nto seize and occupy their homes.\nI will crush the arrogance of the mighty,\nand their sacred places will be desecrated.",
+      "exegetical_note": "Superlative construct רָעֵי גוֹיִם (‘the worst/most wicked of nations’, H7451 + H1471; notice Swete LXX omits the opening two clauses וְהֵבֵאתִי ... בָּתֵּיהֶם) directly announces Babylon’s occupation. The phrase גְּאוֹן עַזִּים (‘pride of the strong/mighty’, H1347 + H5794; Swete LXX τὸ φρύαγμα τῆς ἰσχύος αὐτῶν) echoes Lev 26:19 (‘I will break the pride of your power’). Textual detail in WLC: Niphal וְנִחֲלוּ (חָלַל H2490, ‘will be profaned’) governs מְקַדְשֵׁיהֶם, pointed in WLC as מְקַֽדְשֵׁיהֶם (lacking dagesh forte in dalet, though resembling a Piel participle ‘those who consecrate them’, √קדשׁ H6942) rather than expected noun מִקְדְּשֵׁיהֶם (‘their sanctuaries’, H4720), yet context and Swete LXX (τὰ ἅγια αὐτῶν ‘their sanctuaries’) confirm ‘their holy places / sanctuaries’."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EZK-07-P3",
+      "is_poetry": true,
+      "analytical": "Anguish has come;\nand they will seek peace, yet there-is-none.",
+      "literary": "Anguish has struck;\nthey will search for peace, and find none.",
+      "dynamic": "Terror and anguish arrive;\nthey will desperately look for peace, yet none will be found.",
+      "exegetical_note": "Terse five-word bicolon built around the biblical hapax קְפָדָה (H7089, ‘anguish / shuddering / horror’, from √qpd ‘draw together / shrink back’; masculine verb בָא precedes the feminine noun, a regular Hebrew pattern). Swete LXX translates קְפָדָה unexpectedly as ἐξιλασμός (‘propitiation / appeasement’), reading ἐξιλασμὸς ἥξει καὶ ζητήσει εἰρήνην, καὶ οὐκ ἔσται. The futile quest for שָׁלוֹם (‘peace / well-being’, H7965) overturns the false prophets’ assurances (Jer 6:14; Ezek 13:10)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EZK-07-P3",
+      "is_poetry": true,
+      "analytical": "Calamity upon calamity will come,\nand rumor upon rumor will be;\nand they will seek a vision from a prophet,\nyet instruction [Torah] will perish from a priest,\nand counsel from elders.",
+      "literary": "Calamity will crash on calamity,\nand report follow hard on report;\nthey will look to the prophet for a vision,\nbut instruction will vanish from the priest\nand counsel from the elders.",
+      "dynamic": "One disaster will pile upon another,\nand wave after wave of grim rumors will sweep in.\nPeople will beg a prophet for a vision,\nwhile instruction disappears from the priest\nand wise counsel fails the elders.",
+      "exegetical_note": "Pairs rare הֹוָה (‘calamity / ruin’, H1943, occurring only here and Isa 47:11; Swete LXX renders οὐαὶ ἐπὶ οὐαί ‘woe upon woe’) with relentless reports (שְׁמוּעָה, H8052). Directly overturns the boast quoted in Jer 18:18 by showing the total failure of Judah’s three classical offices of spiritual and civic guidance: חָזוֹן (‘vision’, H2377) from the prophet (נָבִיא, H5030), תּוֹרָה (‘instruction/law’, H8451) from the priest (כֹּהֵן, H3548), and עֵצָה (‘counsel’, H6098) from the elders (זְקֵנִים, H2205)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EZK-07-P3",
+      "is_poetry": true,
+      "analytical": "The king will mourn,\nand [the] prince will be-clothed [with] desolation,\nand [the] hands of [the] people of the land will tremble-in-terror;\naccording-to their way I will deal with them,\nand by their own judgments I will judge them;\nand they will know that I [am] YHWH.”",
+      "literary": "The king will mourn;\nthe prince will put on desolation like a robe;\nthe hands of the people of the land will tremble in dread.\nAs their path demands I will treat them,\nand by their own verdicts I will judge them;\nthen they will know that I am Yahweh.”",
+      "dynamic": "The king himself will mourn,\nthe prince will be clothed in sheer despair,\nand the hands of the common citizens will shake with terror.\nI will deal with them just as their own conduct deserves,\nand I will judge them by the very standards they used;\nthen they will know that I am Yahweh.”",
+      "exegetical_note": "Completes the societal collapse from crown to citizenry: the king (הַמֶּלֶךְ, H4428; omitted in Swete LXX, which begins directly with ἄρχων), the prince (נָשִׂיא, H5387, Ezekiel’s preferred royal title—clothed in שְׁמָמָה ‘desolation / appalled despair’, H8077), and עַם־הָאָרֶץ (‘the people of the land’, Judah’s landed citizenry, whose hands are paralyzed with terror, Niphal בָּהַל H926). The chiastic verdict מִדַּרְכָּם אֶעֱשֶׂה אוֹתָם וּבְמִשְׁפְּטֵיהֶם אֶשְׁפְּטֵם (‘according to their way I will deal with them, and by their own judgments I will judge them’) affirms exact retributive justice and seals the poem with the recognition formula (H3068) and a Masoretic petuchah."
+    }
+  ]
+}

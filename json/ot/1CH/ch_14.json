@@ -1,0 +1,176 @@
+{
+  "book_code": "1CH",
+  "book_name": "1 Chronicles",
+  "chapter": 14,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1CH-14-P1",
+      "title": "Huram’s Embassy and David’s Family in Jerusalem",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "1CH-14-P2",
+      "title": "David’s Victories over the Philistines",
+      "start_verse": 8,
+      "end_verse": 17
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1CH-14-P1",
+      "is_poetry": false,
+      "analytical": "And Huram king of Tyre sent messengers to David, and timbers of cedars, and craftsmen of wall [masons], and craftsmen of wood [carpenters], to build for him a house.",
+      "literary": "And Huram king of Tyre sent messengers to David, along with cedar timber, masons, and carpenters, to build a house for him.",
+      "dynamic": "King Huram of Tyre sent envoys to David, along with cedar logs, stonemasons, and carpenters to build him a palace.",
+      "exegetical_note": "WLC paragraph start (first of 3 in ch. 14: vv. 1, 3, 13). Chapter 14 overview: 17 strictly prose verses (194 WLC tokens), 3 occurrences of the Tetragrammaton (H3068: vv. 2, 10, 17), 7 occurrences of Elohim (H430, including plural ‘gods’ in v. 12), 0 occurrences of H3069 or H136, 2 Masoretic Ketiv/Qere pairs (vv. 1, 10), and 17 of 17 verses aligned in Swete’s Septuagint (1 Paralipomena, Codex Vaticanus). Contains Masoretic Ketiv/Qere pair #1 of 2 in ch. 14: written Ketiv reads חירם (‘Hiram,’ matching 2 Sam 5:11 and Swete Χειράμ), whereas vocalized Qere reads חוּרָם (‘Huram,’ H2438, the Chronicler’s preferred Phoenician vocalization throughout 2 Chr 2–9). All three tiers follow the Masoretic Qere (‘Huram’). Here בַּיִת (H1004) denotes ‘house / palace,’ paired with מֶלֶךְ (H4428, ‘king’) and בָּנָה (H1129, ‘build’). Notice the Chronicler places these international and military triumphs (parallel to 2 Sam 5:11–25) between the two stages of the ark’s transfer (chs. 13 and 15)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1CH-14-P1",
+      "is_poetry": false,
+      "analytical": "And David knew that YHWH had established him as king over Israel, for his kingdom was lifted-up on-high for the sake of his people Israel.",
+      "literary": "And David knew that Yahweh had established him as king over Israel, for his kingdom was highly exalted for the sake of his people Israel.",
+      "dynamic": "Then David realized that Yahweh had established him as king over Israel and had greatly exalted his kingdom for the sake of his people Israel.",
+      "exegetical_note": "Contains Tetragrammaton #1 of 3 in ch. 14 (יְהוָה, H3068). Preserves the Late Biblical Hebrew noun מַלְכוּתוֹ (‘his kingdom,’ H4438, replacing the classical מַמְלַכְתּוֹ of 2 Sam 5:12) and the unusual feminine Niphal form נִשֵּׂאת (from נָשָׂא, H5375, ‘was lifted up / exalted,’ paired with לְמַעְלָה, ‘upward / exceedingly high’; Swete ηὐξήθη εἰς ὕψος, ‘was increased on high’). Here עַל (H5921) denotes ‘over.’"
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1CH-14-P1",
+      "is_poetry": false,
+      "analytical": "And David took still-more wives in Jerusalem, and David fathered still-more sons and daughters.",
+      "literary": "And David took more wives in Jerusalem, and David fathered more sons and daughters.",
+      "dynamic": "David married more wives in Jerusalem and fathered additional sons and daughters.",
+      "exegetical_note": "WLC paragraph start (#2 of 3). Whereas 2 Sam 5:13 mentions ‘more concubines and wives,’ Chronicles omits concubines here and reads only נָשִׁים (‘wives,’ H802; Swete γυναῖκας). Active Hiphil וַיּוֹלֶד (‘fathered / begot,’ from יָלַד, H3205) is rendered passively in Swete (ἐτέχθησαν, ‘were born to David’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1CH-14-P1",
+      "is_poetry": false,
+      "analytical": "And these [are the] names of the [ones] born who were [born] to him in Jerusalem: Shammua, and Shobab, Nathan, and Solomon,",
+      "literary": "These are the names of the children born to him in Jerusalem: Shammua, Shobab, Nathan, Solomon,",
+      "dynamic": "These are the names of the children who were born to him in Jerusalem: Shammua, Shobab, Nathan, Solomon,",
+      "exegetical_note": "Begins the thirteen-son Jerusalem roster parallel to 1 Chr 3:5–8 and 2 Sam 5:14–16 (which lists eleven). Spells David’s first Jerusalem-born son שַׁמּוּעַ (‘Shammua,’ H8051, matching 2 Sam 5:14; compare שִׁמְעָא ‘Shimea’ in 1 Chr 3:5 and Swete Σαμάα here)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1CH-14-P1",
+      "is_poetry": false,
+      "analytical": "and Ibhar, and Elishua, and Elpelet,",
+      "literary": "Ibhar, Elishua, Elpelet,",
+      "dynamic": "Ibhar, Elishua, Elpelet,",
+      "exegetical_note": "Short 3-token genealogical verse continuing David’s Jerusalem-born sons. Reads אֱלִישׁוּעַ (‘Elishua,’ H474, matching 2 Sam 5:15; contrast אֱלִישָׁמָע in 1 Chr 3:6) and spells the third name defectively as אֶלְפָּלֶט (‘Elpelet,’ H467; compare plene אֱלִיפָלֶט ‘Eliphelet’ in v. 7 and 3:6, 8; Swete Ἐλειφάλεθ)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1CH-14-P1",
+      "is_poetry": false,
+      "analytical": "and Nogah, and Nepheg, and Japhia,",
+      "literary": "Nogah, Nepheg, Japhia,",
+      "dynamic": "Nogah, Nepheg, Japhia,",
+      "exegetical_note": "Short 3-token genealogical verse matching 1 Chr 3:7 verbatim. Nogah (נֹגַהּ, H5052; Swete Νάγεθ) appears in both Chronicles lists (3:7; 14:6) alongside Elpelet (v. 5), accounting for the two additional names compared with 2 Sam 5:14–16."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1CH-14-P1",
+      "is_poetry": false,
+      "analytical": "and Elishama, and Beeliada, and Eliphelet.",
+      "literary": "Elishama, Beeliada, and Eliphelet.",
+      "dynamic": "Elishama, Beeliada, and Eliphelet.",
+      "exegetical_note": "Short 3-token verse completing the thirteen Jerusalem-born sons of David. Crucially preserves the archaic theophoric name בְּעֶלְיָדָע (‘Beeliada,’ H1182, ‘Baal/Lord knows’; Swete Βαλεγδᾶε), whereas 2 Sam 5:16 and 1 Chr 3:8 replace the element baal with el to read אֶלְיָדָע (‘Eliada’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1CH-14-P2",
+      "is_poetry": false,
+      "analytical": "And [the] Philistines heard that David had been anointed as king over all Israel, and all [the] Philistines went-up to seek David; and David heard and went-out before them.",
+      "literary": "When the Philistines heard that David had been anointed king over all Israel, all the Philistines went up in search of David. And David heard of it and went out against them.",
+      "dynamic": "When the Philistines heard that David had been anointed king over all Israel, they mobilized in full force to hunt him down. David heard about it and marched out to meet them.",
+      "exegetical_note": "Parallels 2 Sam 5:17 with three characteristic Chronicler touches: passive Niphal נִמְשַׁח (‘had been anointed,’ H4886) over ‘all Israel’ (adding כָּל־), and active offensive departure וַיֵּצֵא לִפְנֵיהֶם (‘went out before them / to meet them’; Swete ἐξῆλθεν εἰς ἀπάντησιν αὐτοῖς) rather than retreating down to the stronghold (2 Sam 5:17). Here עַל (H5921) denotes ‘over.’"
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1CH-14-P2",
+      "is_poetry": false,
+      "analytical": "Now [the] Philistines had come and made-a-raid in [the] Valley of Rephaim.",
+      "literary": "Now the Philistines had come and made a raid in the Valley of Rephaim.",
+      "dynamic": "The Philistines had already arrived and begun raiding in the Valley of Rephaim.",
+      "exegetical_note": "Verb וַיִּפְשְׁטוּ (Qal Wayyiqtol 3mp of פָּשַׁט, H6584, ‘made a raid / deployed for raiding’) sharpens the verb וַיִּנָּטְשׁוּ (‘spread out’) in 2 Sam 5:18. The Valley of Rephaim (עֵמֶק רְפָאִים, H6010 + H7497; Swete ἐν τῇ κοιλάδι τῶν γιγάντων, ‘in the Valley of the Giants’) is the broad fertile plain immediately southwest of Jerusalem."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1CH-14-P2",
+      "is_poetry": false,
+      "analytical": "And David inquired of God, saying, “Shall I go-up against [the] Philistines, and will you give them into my hand?” And YHWH said to him, “Go-up, and I will give them into your hand.”",
+      "literary": "And David inquired of God, “Should I go up against the Philistines? Will you give them into my hand?” And Yahweh said to him, “Go up, and I will give them into your hand.”",
+      "dynamic": "So David asked God, “Should I attack the Philistines? Will you hand them over to me?” Yahweh answered him, “Attack, and I will hand them over to you.”",
+      "exegetical_note": "Contains Tetragrammaton #2 of 3 in ch. 14 (יְהוָה, H3068) and Masoretic Ketiv/Qere pair #2 of 2 in ch. 14: written Ketiv reads the fuller gentilic plural פלשתיים (‘Philistiyyim’), whereas vocalized Qere reads the standard plural פְּלִשְׁתִּים (‘Philistines,’ H6430; Swete τοὺς ἀλλοφύλους). All three tiers follow the Masoretic Qere (‘Philistines’). Technical oracular idiom שָׁאַל בֵּאלֹהִים (‘inquired of God,’ H7592, compare 2 Sam 5:19 בַּיהוָה) reflects priestly consultation before battle; here עַל (H5921) denotes ‘against.’"
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1CH-14-P2",
+      "is_poetry": false,
+      "analytical": "And they went-up to Baal-perazim, and David struck them there. And David said, “God has broken-through my enemies by my hand like a breakthrough of waters.” Therefore they called [the] name of that place Baal-perazim.",
+      "literary": "So they went up to Baal-perazim, and David struck them down there. And David said, “God has broken through my enemies by my hand like a bursting flood of waters.” Therefore they called the name of that place Baal-perazim.",
+      "dynamic": "So David and his men marched up to Baal-perazim, and he defeated the Philistines there. David declared, “God has used my hand to break through my enemies like a surging flood!” That is why they named that place Baal-perazim.",
+      "exegetical_note": "Rich wordplay on פָּרַץ / פֶּרֶץ (H6555 / H6556, ‘break through / breakthrough’) explains the place-name בַּעַל פְּרָצִים (Baal-perazim, H1188, ‘Lord/Possessor of Breakthroughs’; Swete Διακοπὴ Φαρισίν)—forming a vivid thematic counterpoint to the tragic breach at Perez-uzza in 13:11! Note plural וַיַּעֲלוּ (‘they went up’) and קָרְאוּ (‘they called,’ contrast Swete singular ἀνέβη and ἐκάλεσεν, matching 2 Sam 5:20), as well as Chronicles’ distinctive ‘God ... by my hand’ (הָאֱלֹהִים ... בְּיָדִי) versus ‘Yahweh ... before me’ in 2 Sam 5:20."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1CH-14-P2",
+      "is_poetry": false,
+      "analytical": "And they abandoned their gods there, and David commanded, and they were burned in the fire.",
+      "literary": "And they abandoned their gods there, and David gave command, and they were burned with fire.",
+      "dynamic": "The Philistines left their gods behind there, and David ordered them to be burned with fire.",
+      "exegetical_note": "Here וַיַּעַזְבוּ (Qal Wayyiqtol 3mp of עָזַב I, H5800, distinct from the homograph עָזַב II ‘restore / repair’) means ‘abandoned / left behind’ (Swete ἐνκατέλιπον). Here אֱלֹהֵיהֶם (H430, Swete τοὺς θεοὺς αὐτῶν) is plural ‘their gods’ (compare 2 Sam 5:21 עֲצַבֵּיהֶם, ‘their idols’). Crucially, whereas 2 Sam 5:21 records that David and his men ‘carried them away,’ Chronicles specifies that David ordered them burned with fire (Niphal וַיִּשָּׂרְפוּ, H8313), demonstrating strict compliance with the Deuteronomic command in Deut 7:5, 25."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1CH-14-P2",
+      "is_poetry": false,
+      "analytical": "And [the] Philistines yet again made-a-raid in the valley.",
+      "literary": "And the Philistines once again made a raid in the valley.",
+      "dynamic": "Once again the Philistines launched a raid in the valley.",
+      "exegetical_note": "WLC paragraph start (#3 of 3). Auxiliary Hiphil וַיֹּסִיפוּ עוֹד (from יָסַף, H3254 + עוֹד, H5750) expresses ‘once again / yet again,’ paired with וַיִּפְשְׁטוּ (‘made a raid,’ H6584). MT simply writes בָּעֵמֶק (‘in the valley,’ H6010), while Swete LXX harmonizes with v. 9 and 2 Sam 5:22 by adding τῶν γιγάντων (‘in the Valley of the Giants’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1CH-14-P2",
+      "is_poetry": false,
+      "analytical": "And David inquired again of God, and God said to him, “You shall not go-up after them; circle-around away-from them, and come upon them opposite the balsam-trees.",
+      "literary": "And David inquired of God again, and God said to him, “Do not go up after them; go around away from them and come upon them opposite the balsam trees.",
+      "dynamic": "So David consulted God again, and God told him, “Do not pursue them directly; instead, circle wide around them and come at them opposite the balsam trees.",
+      "exegetical_note": "Compare the parallel oracle in 2 Sam 5:23 (‘Do not go up; circle around behind them’): Chronicles attaches אַחֲרֵיהֶם (‘after them’) to the prohibition and reads הָסֵב מֵעֲלֵיהֶם (‘circle around away from them,’ Hiphil imperative of סָבַב H5437 + מֵעַל H4480/H5921; Swete ἀποστρέφου ἀπ᾽ αὐτῶν). The botanical term הַבְּכָאִים (plural of בָּכָא, H1057; Swete τῶν ἀπίων, ‘the pear trees’) identifies balsam or aspen-like trees whose rustling foliage conveys the audible marching signal of v. 15."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1CH-14-P2",
+      "is_poetry": false,
+      "analytical": "And it shall be, when you hear [the] sound of the marching in [the] tops of the balsam-trees, then you shall go-out to the battle, for God has gone-out before you to strike the camp of [the] Philistines.”",
+      "literary": "And when you hear the sound of marching in the tops of the balsam trees, then go out to battle, for God has gone out before you to strike down the army of the Philistines.”",
+      "dynamic": "As soon as you hear the sound of marching in the tops of the balsam trees, move out into battle, because God will have gone out ahead of you to strike down the Philistine army.”",
+      "exegetical_note": "Distinguishes two Hebrew homographs: הַצְּעָדָה (H6807, צְעָדָה I ‘marching / stepping,’ distinct from ‘armlet’ in Isa 3:20; Swete τοῦ συνσεισμοῦ, ‘the rustling/shaking’) and בְּרָאשֵׁי (plural construct of רֹאשׁ, H7218, ‘in the tops of,’ not the proper name ‘Rôsh’). Where 2 Sam 5:24 reads ‘then be decisive’ (אָז תֶּחֱרָץ), Chronicles reads clearly אָז תֵּצֵא בַמִּלְחָמָה (‘then go out to battle’), linking directly to God’s own vanguard verb יָצָא (‘has gone out before you’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1CH-14-P2",
+      "is_poetry": false,
+      "analytical": "And David did just-as God had commanded him, and they struck the camp of [the] Philistines from Gibeon even to Gezer.",
+      "literary": "And David did as God commanded him, and they struck down the Philistine army from Gibeon to Gezer.",
+      "dynamic": "David did exactly as God commanded him, and his forces struck down the Philistine army all the way from Gibeon to Gezer.",
+      "exegetical_note": "MT reads plural וַיַּכּוּ (‘and they struck down,’ H5221; Swete singular ἐπάταξεν). Names the starting point גִּבְעוֹן (‘Gibeon,’ H1391, northwest of Jerusalem, matching LXX 2 Sam 5:25; contrast MT 2 Sam 5:25 ‘Geba’) and the western endpoint גָּזְרָה (‘to Gezer,’ H1507 with directional suffix, distinct from the common noun ‘portion’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1CH-14-P2",
+      "is_poetry": false,
+      "analytical": "And [the] name [fame] of David went-out into all the lands, and YHWH put the dread of him upon all the nations.",
+      "literary": "And the fame of David went out into all lands, and Yahweh placed the dread of him upon all the nations.",
+      "dynamic": "So David’s fame spread throughout every land, and Yahweh caused all the nations to dread him.",
+      "exegetical_note": "Contains Tetragrammaton #3 of 3 in ch. 14 (יְהוָה, H3068). Unique Chronicler concluding summary (absent from 2 Sam 5) echoing Moses’ covenant promise that Yahweh would put Israel’s dread upon the nations (פַּחַד, H6343; Deut 2:25; 11:25). Here עַל (H5921) denotes ‘upon’ and גּוֹי (H1471) ‘nation(s)’; Swete renders plural הָאֲרָצוֹת as singular ἐν πάσῃ τῇ γῇ (‘in all the earth’)."
+    }
+  ]
+}

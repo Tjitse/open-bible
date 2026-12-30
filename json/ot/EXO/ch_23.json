@@ -1,0 +1,326 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 23,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-23-P1",
+      "title": "Laws on Judicial Integrity and Care for Enemies",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "EXO-23-P2",
+      "title": "The Sabbatical Year, Sabbath Rest, and Three Pilgrim Festivals",
+      "start_verse": 10,
+      "end_verse": 19
+    },
+    {
+      "id": "EXO-23-P3",
+      "title": "Promise of the Covenant Angel and Gradual Conquest of the Land",
+      "start_verse": 20,
+      "end_verse": 33
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-23-P1",
+      "is_poetry": false,
+      "analytical": "You shall not lift up [spread] a report of falsehood [emptiness]; do not set your hand with a wicked [person] to become a witness of violence [malice].",
+      "literary": "You shall not spread a false report; do not join hands with a wicked person to be a malicious witness.",
+      "dynamic": "You must not spread false rumors, and do not join forces with a wicked person to act as a malicious witness.",
+      "exegetical_note": "CHAPTER-WIDE AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs 3× in ch. 23 (vv. 17, 19, 25); H430 (אֱלֹהִים, ‘God’ / ‘gods’) occurs 6× (vv. 13, 19, 24, 25, 32, 33); Swete LXX aligns 1:1 with MT across all 33 verses. VERIFIED QUMRAN DSS BOUNDS FOR EXODUS 23: 4QpaleoGen-Exodˡ (4Q11) is strictly extant at 23:5–16; 4QpaleoExodᵐ (4Q22) is strictly extant at 23:14–16 and 23:29–31; zero biblical Qumran scrolls survive at 23:1–4, 23:17–28, or 23:32–33. LOCKED GLOSSARY TERM: חָמָס (H2555, ‘violence / wrong’—its sole occurrence in Exodus!) in the forensic title עֵד חָמָס (‘a witness of violence / malicious witness,’ parallel to Deut 19:16; Swete LXX μάρτυς ἄδικος). Opening idiom לֹא תִשָּׂא שֵׁמַע שָׁוְא (‘you shall not lift up/spread a false report,’ נָשָׂא H5375 + שֵׁמַע H8088 + שָׁוְא H7723) directly echoes the Third and Ninth Commandments (20:7, 16; Swete LXX renders παραδέξῃ ‘accept/receive’), while ‘setting one’s hand with’ (אַל־תָּשֶׁת יָדְךָ עִם) forbids conspiratorial collusion in court."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-23-P1",
+      "is_poetry": false,
+      "analytical": "You shall not be [follow] after [the] many for evils, and you shall not testify [lit. answer] in a lawsuit [dispute] to incline after [the] many so as to pervert [justice].",
+      "literary": "You shall not follow the crowd to do evil, nor shall you testify in a lawsuit so as to side with the many and pervert justice.",
+      "dynamic": "You must not follow the crowd in doing wrong. When you testify in a lawsuit, do not side with the majority to twist justice.",
+      "exegetical_note": "FOUR CRITICAL OSHB OVERRIDES: (1–2) Both occurrences of רַבִּים (idx=4 and idx=12, רַב H7227a, ‘many / crowd / majority,’ Swete LXX πλειόνων) print automated homograph gloss H7227b (‘chief’)! (3) Qal Yiqtol 2ms תַעֲנֶה (עָנָה I H6030a, ‘answer / testify’) prints homograph gloss ‘dwell’; (4) עַל (H5921, ‘in / concerning’) prints ‘forasmuch as.’ Locked glossary term רַע (H7451c, feminine plural רָעֹת ‘evil deeds’). Striking Hebrew wordplay pairs two stems of נָטָה (H5186): Qal InfConst לִנְטֹת (‘to turn aside / incline after the majority’) and Hiphil InfConst לְהַטֹּת (‘to bend/pervert [justice],’ with elliptical object מִשְׁפָּט explicitly supplied by Swete LXX ὥστε ἐκκλεῖσαι κρίσιν ‘so as to shut out justice’ and stated outright in v. 6)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-23-P1",
+      "is_poetry": false,
+      "analytical": "And a poor [person] you shall not favor [honor] in his lawsuit.",
+      "literary": "Nor shall you be partial to a poor person in his lawsuit.",
+      "dynamic": "And do not show favoritism to a poor person in a lawsuit.",
+      "exegetical_note": "Concise four-token judicial principle safeguarding radical impartiality from BOTH directions: while v. 6 forbids denying justice to the poor, v. 3 equally forbids distorting truth out of sentimental partiality toward a poor litigant (דַּל H1800, ‘weak / poor / lowly’; verb תֶהְדַּר, הָדַר H1921, ‘honor / favor / defer to,’ compare Lev 19:15). Although some modern critics conjecture גָּדוֹל (‘great/powerful man’) for MT דָּל, ALL ancient witnesses—MT, SP, and Swete LXX (καὶ πένητα οὐκ ἐλεήσεις ἐν κρίσει ‘nor shall you show pity to a poor man in judgment’)—unanimously support MT דָּל."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-23-P1",
+      "is_poetry": false,
+      "analytical": "If you come upon [the] ox of your enemy or his donkey wandering, bringing-back you shall bring it back to him.",
+      "literary": "If you come upon your enemy’s ox or his donkey going astray, you shall surely bring it back to him.",
+      "dynamic": "If you come across your enemy’s ox or donkey wandering loose, you must certainly take it back to him.",
+      "exegetical_note": "Override automated OSHB gloss ‘desire’ on אוֹ (H176, ‘or’). Remarkably, in the midst of judicial-integrity statutes (vv. 1–3, 6–8), the Covenant Code inserts two concrete mandates of practical benevolence toward one’s personal adversary (vv. 4–5): here ‘your enemy’ (אֹיִבְךָ, אֹיֵב H341; contrast the parallel in Deut 22:1–4, which speaks of ‘your brother’s’ stray animal!). Emphatic Hiphil InfAbs + Yiqtol הָשֵׁב תְּשִׁיבֶנּוּ (‘you shall surely bring it back,’ שׁוּב H7725; Swete LXX ἀποστρέψας ἀποδώσεις) demands active restoration even when personal enmity tempts indifference."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-23-P1",
+      "is_poetry": false,
+      "analytical": "If you see [the] donkey of one who hates you lying-down under its load, then you shall refrain from leaving [it] to him; releasing [helping] you shall surely release [it] with him.",
+      "literary": "If you see the donkey of one who hates you collapsed under its load, hold back from abandoning it to him; you shall surely help him release it.",
+      "dynamic": "If you see the donkey of someone who hates you fallen beneath its load, do not walk away and leave it; you must certainly help him unload it.",
+      "exegetical_note": "CELEBRATED HEBREW PARONOMASIA (עָזַב I vs. עָזַב II) & OSHB OVERRIDE: All three tokens of עָזַב (idx=9, 11, 12, H5800) print automated gloss ‘restore; repair,’ flattening an ingenious Hebrew pun contrasting two homonymous roots: (1) עָזַב I (H5800a, ‘leave / abandon’) in וְחָדַלְתָּ מֵעֲזֹב לוֹ (‘you shall refrain [חָדַל H2308] from leaving/abandoning it to him’—syntactically either a command ‘refrain from abandoning it’ or a rhetorical question ‘would you refrain from helping him?’); and (2) עָזַב II (H5800b, ‘unbind / release / help,’ cognate with Ugaritic ʿdb ‘arrange / set right’) in emphatic Qal InfAbs + Yiqtol עָזֹב תַּעֲזֹב עִמּוֹ (‘you shall surely help him release/unload it’), decisively confirmed by Swete LXX οὐ παρελεύσῃ αὐτό, ἀλλὰ συναρεῖς αὐτὸ μετ᾽ αὐτοῦ (‘you shall not pass it by, but shall lift it up together with him’). Verified Qumran scroll 4QpaleoGen-Exodˡ (4Q11) begins extant ch. 23 text here at 23:5–16."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-23-P1",
+      "is_poetry": false,
+      "analytical": "You shall not pervert [lit. incline] [the] justice of your needy [one] in his lawsuit.",
+      "literary": "You shall not pervert the justice due to your poor in his lawsuit.",
+      "dynamic": "You must not deny justice to the poor among you in their lawsuits.",
+      "exegetical_note": "LOCKED GLOSSARY TERM: מִשְׁפָּט (H4941, ‘justice’). Hiphil תַטֶּה (נָטָה H5186, ‘bend / pervert,’ directly resuming v. 2 לְהַטֹּת) balances v. 3 by forbidding the far more common abuse of denying legal redress to the destitute (אֶבְיֹנְךָ, אֶבְיוֹן H34, literally ‘your needy one’—the possessive 2ms suffix binds the poor Israelite to the hearer in covenant kinship, dropped in Swete LXX πένητος). Verified Qumran scroll 4QpaleoGen-Exodˡ (4Q11) is extant at 23:5–16."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-23-P1",
+      "is_poetry": false,
+      "analytical": "From a matter of falsehood you shall keep far away; and [the] innocent and [the] righteous do not kill, for I will not acquit [declare-righteous] a wicked [person].",
+      "literary": "Stay far from any false charge, and do not kill the innocent or the righteous, for I will not declare the wicked innocent.",
+      "dynamic": "Stay far away from false accusations, and never put an innocent or righteous person to death, because I will not acquit the guilty.",
+      "exegetical_note": "LOCKED GLOSSARY TERMS: דָּבָר (H1697, ‘matter / charge’) and צַדִּיק (H6662, ‘righteous’—here paired with נָקִי ‘innocent,’ H5355, carrying the judicial nuance ‘in the right / innocent’). Forensic Hiphil 1cs לֹא־אַצְדִּיק רָשָׁע (צָדַק H6663, ‘I will not declare righteous / acquit the wicked’) brings Yahweh’s own first-person voice directly into the human courtroom as Supreme Judge! MAJOR SWETE LXX DIVERGENCE: Swete LXX shifts MT 1cs אַצְדִּיק to 2ms and expands with an anticipation of v. 8: καὶ οὐ δικαιώσεις τὸν ἀσεβῆ ἕνεκεν δώρων (‘and YOU shall not acquit the ungodly for the sake of gifts/bribes’). Verified Qumran scroll 4QpaleoGen-Exodˡ (4Q11) is extant at 23:5–16."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-23-P1",
+      "is_poetry": false,
+      "analytical": "And a bribe you shall not take, for the bribe blinds [the] clear-sighted [seeing] and twists [subverts] [the] words [cases] of [the] righteous.",
+      "literary": "And you shall take no bribe, for a bribe blinds the clear-sighted and subverts the cause of the righteous.",
+      "dynamic": "You must not accept a bribe, because a bribe blinds even those who see clearly and twists the words of the righteous.",
+      "exegetical_note": "LOCKED GLOSSARY TERMS: דָּבָר (H1697, plural construct דִּבְרֵי ‘words / cases’) and צַדִּיק (H6662, ‘righteous’). Vivid wisdom-style rationale for rejecting bribery (שֹׁחַד H7810, Swete LXX δῶρα ‘gifts’): Piel יְעַוֵּר (‘blinds,’ עָוַר H5786) attacks even פִּקְחִים (‘the clear-sighted / open-eyed,’ פִּקֵּחַ H6493, occurring only twice in OT: Exod 4:11 and here; compare Deut 16:19 ‘blinds the eyes of the wise,’ echoed by Swete LXX ὀφθαλμοὺς βλεπόντων), while Piel וִיסַלֵּף (סָלַף H5557, ‘twists / subverts’) perverts the testimony and legal cause of the innocent. Verified Qumran scroll 4QpaleoGen-Exodˡ (4Q11) is extant at 23:5–16."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-23-P1",
+      "is_poetry": false,
+      "analytical": "And a sojourner you [sg.] shall not oppress; for [lit. and] you yourselves [pl.] know [the] soul [feelings] of the sojourner, for sojourners you [pl.] were in [the] land of Egypt.",
+      "literary": "You shall not oppress a resident alien; you yourselves know the heart of a resident alien, for you were resident aliens in the land of Egypt.",
+      "dynamic": "You must not oppress a resident alien. You yourselves know what it feels like to be a foreigner, because you were foreigners in the land of Egypt.",
+      "exegetical_note": "LOCKED GLOSSARY TERMS: גֵּר (H1616, 3×, ‘sojourner’ / ‘resident alien’ / ‘foreigner’), נֶפֶשׁ (H5315, ‘soul / heart / inner feelings’—Swete LXX τὴν ψυχὴν τοῦ προσηλύτου), and אֶרֶץ (H776, ‘land’). Forms a deliberate literary inclusio with 22:20 around the ethical heart of the Covenant Code, deepening the prohibition with poignant psychological empathy: וְאַתֶּם יְדַעְתֶּם אֶת־נֶפֶשׁ הַגֵּר (‘and you yourselves [2mp] know the heart/inner life of the sojourner’), shifting from 2ms תִלְחָץ (לָחַץ H3905, ‘oppress’) to collective 2mp remembrance of Egypt. Verified Qumran scroll 4QpaleoGen-Exodˡ (4Q11) is extant at 23:5–16."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-23-P2",
+      "is_poetry": false,
+      "analytical": "And six years you shall sow your land and gather in its yield;",
+      "literary": "For six years you shall sow your land and gather in its yield,",
+      "dynamic": "For six years you are to plant your land and harvest its crops,",
+      "exegetical_note": "Introduces the Torah’s earliest legislation on the seven-year agricultural Sabbatical cycle (vv. 10–11, later developed in Lev 25:1–7 as a Sabbath rest for the land and in Deut 15:1–11 as debt release). Paired directly with the weekly seventh-day Sabbath (v. 12), the rhythmic six-plus-one pattern extends creational rest (Gen 2:2–3) to soil, poor neighbors, and wildlife alike. Noun תְּבוּאָתָהּ (תְּבוּאָה H8393, ‘yield / produce,’ Swete LXX τὰ γενήματα αὐτῆς) anticipates the Ingathering harvest of v. 16. Verified Qumran scroll 4QpaleoGen-Exodˡ (4Q11) is extant at 23:5–16."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-23-P2",
+      "is_poetry": false,
+      "analytical": "but [in] the seventh [year] you shall release it [let it rest] and leave it fallow, so that [the] needy of your people may eat; and what they leave [the] wild-beast[s] of the field may eat. So you shall do with your vineyard, with your olive-grove.",
+      "literary": "but in the seventh year you shall release it and let it lie fallow, so that the needy among your people may eat, and what remains the wild animals of the field may eat. So you shall do with your vineyard and your olive grove.",
+      "dynamic": "but during the seventh year you must let the land rest and lie uncultivated, so that the poor among your people may eat from it, and the wild animals may eat whatever they leave behind. Do the same with your vineyards and your olive groves.",
+      "exegetical_note": "THREE CRITICAL OSHB OVERRIDES: (1) עַמֶּךָ (‘your people,’ עַם H5971a) prints ‘kinsman’; (2) חַיַּת (‘wild beasts / wild animals,’ locked glossary חַי H2416c) prints homograph ‘kinsfolk’! (3) כֵּן (H3651, ‘so / likewise’) prints ‘forasmuch as.’ Opening verb תִּשְׁמְטֶנָּה (שָׁמַט H8058, ‘let drop / release / let rest,’ Swete LXX ἄφεσιν ποιήσεις ‘make a release’) supplies the root of Deuteronomy’s technical noun שְׁמִטָּה (‘release,’ Deut 15:1–2), paired with וּנְטַשְׁתָּהּ (נָטַשׁ H5203, ‘leave fallow / leave untouched’). Both social charity (אֶבְיֹנֵי עַמֶּךָ, ‘the needy of your people’) and ecological compassion (חַיַּת הַשָּׂדֶה, ‘the wild beasts of the field’) share in the land’s volunteer produce, including perennial vineyards (כֶּרֶם) and olive groves (זַיִת). Verified Qumran scroll 4QpaleoGen-Exodˡ (4Q11) is extant at 23:5–16."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-23-P2",
+      "is_poetry": false,
+      "analytical": "Six days you shall do your works, but on the seventh day you shall cease [rest], in order that your ox and your donkey may rest, and [the] son of your female-servant and the sojourner may be refreshed [lit. take breath].",
+      "literary": "Six days you shall do your work, but on the seventh day you shall cease, so that your ox and your donkey may rest, and the son of your female servant and the resident alien may be refreshed.",
+      "dynamic": "Do all your work in six days, but stop working on the seventh day so that your ox and your donkey can rest, and so that the slave born in your household and the resident alien may be refreshed.",
+      "exegetical_note": "LOCKED GLOSSARY TERMS: תִּשְׁבֹּת (שָׁבַת H7673, ‘cease / rest’) and הַגֵּר (גֵּר H1616, ‘the sojourner / resident alien’). Here the weekly Sabbath explicitly emphasizes humanitarian relief for working livestock (לְמַעַן יָנוּחַ שׁוֹרְךָ וַחֲמֹרֶךָ, compare Deut 5:14) and vulnerable laborers: ‘the son of your female servant’ (בֶּן־אֲמָתְךָ, a houseborn servant, compare 21:4; Ps 86:16; 116:16) and the resident alien. RARE VERB וְיִנָּפֵשׁ (Niphal Yiqtol 3ms of נָפַשׁ H5314, cognate with נֶפֶשׁ ‘breath/life’—literally ‘catch one’s breath / be refreshed’; Swete LXX ἀναπαύσηται): occurs ONLY 3× in the entire OT—here for weary laborers, in 2 Sam 16:14 for weary King David, and astonishingly in Exod 31:17 for Yahweh himself on the seventh day of creation! Verified Qumran scroll 4QpaleoGen-Exodˡ (4Q11) is extant at 23:5–16."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-23-P2",
+      "is_poetry": false,
+      "analytical": "And concerning all that I have said to you [pl.], you shall take-heed; and [the] name of other gods you [pl.] shall not invoke [make-mention-of]; let it not be heard upon your [sg.] mouth.",
+      "literary": "Pay attention to all that I have said to you, and make no mention of the names of other gods, nor let them be heard on your lips.",
+      "dynamic": "Pay close attention to everything I have told you. Never invoke the names of other gods, and do not even let their names be heard on your lips.",
+      "exegetical_note": "TWO OSHB OVERRIDES: (1) אֱלֹהִים (‘gods,’ H430, 1st of 6× in ch. 23, paired with אֲחֵרִים ‘other’) prints ‘rulers; judges; divine ones; angels’; (2) עַל (H5921, ‘upon / from [your mouth]’) prints ‘forasmuch as.’ Acts as a solemn covenantal pivot between the Sabbatical/Sabbath ordinances and the three annual pilgrimage festivals (vv. 14–19). Hiphil תַזְכִּירוּ (זָכַר H2142, ‘cause to be remembered / invoke’ in oaths, vows, or liturgical praise—antithetical to Yahweh causing his own name to be remembered in 20:24) forbids paying even verbal homage to rival deities; closing Niphal יִשָּׁמַע (locked שָׁמַע H8085, ‘be heard’) shifts suddenly from 2mp (‘to you ... you shall not invoke’) to individual 2ms (‘your mouth,’ leveled to plural τοῦ στόματος ὑμῶν in Swete LXX). Verified Qumran scroll 4QpaleoGen-Exodˡ (4Q11) is extant at 23:5–16."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-23-P2",
+      "is_poetry": false,
+      "analytical": "Three times [lit. feet] you shall keep-a-pilgrim-festival to me in the year.",
+      "literary": "Three times in the year you shall hold a festival to me.",
+      "dynamic": "Three times every year you must celebrate a festival in my honor.",
+      "exegetical_note": "Introduces the Torah’s earliest festival calendar of the three annual pilgrimage feasts (vv. 14–17; paralleled in Exod 34:18–23; Lev 23; Deut 16:1–17). Idiomatic שָׁלֹשׁ רְגָלִים (רֶגֶל H7272, literally ‘three feet / paces / times’—evoking walking on foot in pilgrimage, Swete LXX Τρεῖς καιροὺς ‘three seasons,’ paralleled by שָׁלֹשׁ פְּעָמִים in v. 17) pairs with verb תָּחֹג (חָגַג H2287, cognate with locked glossary noun חַג H2282, ‘keep a pilgrim festival’). Verified Qumran witnesses: BOTH 4QpaleoGen-Exodˡ (4Q11, extant 23:5–16) and 4QpaleoExodᵐ (4Q22, extant 23:14–16) preserve text across 23:14–16."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-23-P2",
+      "is_poetry": false,
+      "analytical": "The pilgrim-festival of Unleavened-Bread you shall keep: seven days you shall eat unleavened-bread, just as I commanded you, at [the] appointed-time of [the] month of Abib, for in it you came out from Egypt; and none shall appear [before] my face empty-handed.",
+      "literary": "Keep the Festival of Unleavened Bread: seven days you shall eat unleavened bread, just as I commanded you, at the appointed time in the month of Abib, because in it you came out from Egypt. No one shall appear before me empty-handed.",
+      "dynamic": "Celebrate the Festival of Unleavened Bread. Eat unleavened bread for seven days, just as I commanded you, at the appointed time in the month of Abib, because that is the month you left Egypt. No one may appear before me empty-handed.",
+      "exegetical_note": "LOCKED GLOSSARY TERMS: חַג (H2282, ‘pilgrim-festival / festival’), מַצָּה (H4682, 2×, ‘unleavened bread’), and מוֹעֵד (H4150, ‘appointed time’). Refers back directly to the Exodus institution (כַּאֲשֶׁר צִוִּיתִךָ, compare 12:15–20; 13:3–7) in ‘the month of Abib’ (חֹדֶשׁ הָאָבִיב, אָבִיב H24, meaning fresh green ears of ripening spring barley, Swete LXX τοῦ μηνὸς τῶν νέων). NOTABLE GRAMMATICAL CRUX (וְלֹא־יֵרָאוּ פָנַי רֵיקָם): MT points יֵרָאוּ as Niphal 3mp (‘none shall appear [before] my face empty-handed,’ matching v. 17 and Swete LXX οὐκ ὀφθήσῃ ἐνώπιόν μου κενός), whereas the unvocalized consonants can be read as Qal יִרְאוּ (‘see my face,’ an idiom for royal audience later vocalized Niphal out of reverence; compare 34:20; Deut 16:16; Isa 1:12). Verified Qumran witnesses: BOTH 4Q11 and 4Q22 are extant at 23:14–16."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-23-P2",
+      "is_poetry": false,
+      "analytical": "And [you shall keep the] pilgrim-festival of Harvest, [the] firstfruits of your labors which you sow in the field; and [the] pilgrim-festival of Ingathering at [the] going-out [end] of the year, when you gather in your labors [produce] from the field.",
+      "literary": "Observe also the Festival of Harvest, with the firstfruits of your produce that you sow in the field, and the Festival of Ingathering at the close of the year, when you gather in your produce from the field.",
+      "dynamic": "Also celebrate the Festival of Harvest with the firstfruits of the crops you plant in your fields, and celebrate the Festival of Ingathering at the end of the agricultural year, when you gather in your harvest from the fields.",
+      "exegetical_note": "LOCKED GLOSSARY TERM: חַג (H2282, 2×, ‘pilgrim-festival / festival’). Completes Israel’s agricultural pilgrim triad: (1) ‘Festival of Harvest’ (חַג הַקָּצִיר, late spring wheat harvest, later named Festival of Weeks / Shavuot / Pentecost in Exod 34:22; Lev 23:15–21; Deut 16:9–10), featuring the VERY FIRST OT OCCURRENCE of בִּכּוּרִים (‘firstfruits,’ H1061, Swete LXX πρωτογενημάτων); and (2) ‘Festival of Ingathering’ (חַג הָאָסִף, אָסִיף H614, only here and Exod 34:22; later Festival of Booths / Sukkot, Lev 23:34, 39; Deut 16:13), celebrated in autumn ‘at the going out [end] of the [agricultural] year’ (בְּצֵאת הַשָּׁנָה; Swete LXX ἑορτὴν συντελείας ἐπ᾽ ἐξόδου τοῦ ἐνιαυτοῦ). Verified Qumran witnesses: BOTH 4Q11 and 4Q22 are extant at 23:14–16."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-23-P2",
+      "is_poetry": false,
+      "analytical": "Three times in the year all your males shall appear before [lit. unto the face of] the Lord [Master] YHWH.",
+      "literary": "Three times in the year all your males shall appear before the Lord Yahweh.",
+      "dynamic": "Three times every year all your men must appear before the Sovereign Yahweh.",
+      "exegetical_note": "FIRST OF THREE H3068 TOKENS IN EXODUS 23 (יְהוָה, ‘YHWH’ / ‘Yahweh’). ARTICULAR DIVINE TITLE LOCK: הָאָדֹן יְהוָה combines articular singular הָאָדֹן (H113, ‘the Lord / the Master’) with Tetragrammaton יְהוָה (H3068)—distinct from compound אֲדֹנָי יְהוִה (H136 + H3069) and recurring at Exod 34:23 (where אֱלֹהֵי יִשְׂרָאֵל is added; Swete LXX harmonizes here to Κυρίου τοῦ θεοῦ σου ‘the Lord your God,’ matching Deut 16:16). Collective noun זְכוּרְךָ (‘your males,’ זָכוּר H2138, 4× OT: here, Exod 34:23, Deut 16:16; 20:13) designates Israel’s male heads and representatives obligated to make pilgrimage (though women and families also freely attended, compare 1 Sam 1:3–7; Luke 2:41). Niphal יֵרָאֶה אֶל־פְּנֵי parallels v. 15. Zero extant Qumran biblical scrolls survive at 23:17–28."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-23-P2",
+      "is_poetry": false,
+      "analytical": "You shall not offer [lit. slaughter] [the] blood of my sacrifice with [lit. upon] leavened-bread, and [the] fat of my festival-offering shall not remain-overnight until morning.",
+      "literary": "You shall not offer the blood of my sacrifice with anything leavened, nor let the fat of my festival offering remain until morning.",
+      "dynamic": "You must not offer the blood of my sacrifice together with anything made with yeast, and the fat of my festival offering must not be left overnight until morning.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) Token 8 יָלִין belongs to לוּן I (H3885a, ‘lodge / remain overnight,’ Swete LXX κοιμηθῇ), NOT automated homograph gloss H3885b (‘murmur; cause to murmur’)! (2) עַל (H5921, ‘with / alongside’) prints ‘forasmuch as.’ LOCKED GLOSSARY TERMS: זֶבַח (H2077, ‘sacrifice’) and חַג (H2282, here metonymically ‘festival offering,’ parallel to Exod 34:25 ‘the sacrifice of the Passover festival’). Prohibits mixing leaven (חָמֵץ H2557) with sacrificial blood (compare 12:15; Lev 2:11) or delaying altar fat (חֵלֶב H2459) past dawn so it does not spoil. MAJOR SWETE LXX DIVERGENCE: Swete LXX prepends the entire promise of Exod 34:24 (Ὅταν γὰρ ἐκβάλω ἔθνη ἀπὸ προσώπου σου καὶ ἐμπλατύνω τὰ ὅριά σου ‘For when I cast out nations from before you and enlarge your borders’) and curiously renders זִבְחִי (‘my sacrifice’) as θυμιάματός μου (‘my incense’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-23-P2",
+      "is_poetry": false,
+      "analytical": "[The] choicest [lit. beginning/first] of [the] firstfruits of your ground you shall bring [to the] house of YHWH your God. You shall not boil a young-goat [kid] in [the] milk of its mother.",
+      "literary": "Bring the choicest of the firstfruits of your ground to the house of Yahweh your God. You shall not boil a young goat in its mother’s milk.",
+      "dynamic": "Bring the very best of the firstfruits from your soil to the house of Yahweh your God. You must not boil a young goat in its mother’s milk.",
+      "exegetical_note": "SECOND OF THREE H3068 TOKENS IN EXODUS 23 (יְהוָה, ‘YHWH’ / ‘Yahweh’). TWO OSHB OVERRIDES: (1) בֵּית (‘the house of,’ בַּיִת H1004a—anticipating Israel’s central sanctuary, Tabernacle, and later Temple) prints homograph gloss ‘between’; (2) אֱלֹהֶיךָ (‘your God,’ H430, 2nd of 6× in ch. 23) prints ‘rulers; judges; divine ones; angels.’ LOCKED GLOSSARY TERMS: רֵאשִׁית (H7225, here ‘choicest / best / first’) and אֲדָמָה (H127, ‘ground / soil’). ICONIC PROHIBITION (לֹא־תְבַשֵּׁל גְּדִי בַּחֲלֵב אִמּוֹ): First of three verbatim Torah occurrences (here, Exod 34:26, Deut 14:21; note Swete LXX renders גְּדִי ‘young goat’ as ἄρνα ‘lamb’). Interpreted variously as honoring the creational sanctity separating life-giving maternal milk from the slaughter of offspring (compare Lev 22:27–28; Deut 22:6–7) or rejecting Canaanite fertility rites; in rabbinic Judaism this threefold statute became the scriptural foundation for separating meat and dairy in kashrut."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-23-P3",
+      "is_poetry": false,
+      "analytical": "Behold, I [am] sending an angel [messenger] before your face to guard you in the way and to bring you to the place which I have prepared.",
+      "literary": "See, I am sending an angel ahead of you to keep watch over you on the way and to bring you into the place I have prepared.",
+      "dynamic": "Look, I am sending an angel ahead of you to protect you along the journey and to bring you safely into the place I have prepared.",
+      "exegetical_note": "Opens the solemn epilogue of the Book of the Covenant (vv. 20–33), sealing the laws with promises of divine guidance, blessing, and gradual inheritance contingent on exclusive fidelity. Presentative particle הִנֵּה (H2009) + independent pronoun אָנֹכִי + active participle שֹׁלֵחַ announces Yahweh’s imminent commissioning of an angel (מַלְאָךְ H4397, ‘messenger / angel’—anarthrous in MT v. 20, personalized as מַלְאָכִי ‘my angel’ in v. 23; Swete LXX harmonizes v. 20 to τὸν ἄγγελόν μου ‘my angel’ and paraphrases הַמָּקוֹם ‘the place’ as τὴν γῆν ‘the land’). Echoed prominently in Mal 3:1 and cited in the NT for John the Baptist’s preparatory mission (Matt 11:10; Mark 1:2; Luke 7:27). Zero extant Qumran biblical scrolls survive at 23:17–28."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-23-P3",
+      "is_poetry": false,
+      "analytical": "Guard yourself before his face and listen to his voice; do not rebel against him, for he will not pardon [lit. lift-up] your [pl.] transgression, for my name [is] within him.",
+      "literary": "Be on your guard before him and listen to his voice; do not defy him, for he will not pardon your rebellion, because my name is within him.",
+      "dynamic": "Pay close attention to him and obey what he says. Do not rebel against him, because he will not forgive your rebellion—my own name is in him.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Hiphil Jussive 2ms תַּמֵּר (tagged under מָרַר H4843, printing ‘be bitter; make bitter’) means ‘rebel against / defy’ (by-form of מָרָה H4784 / מָרַר II, decisively confirmed by Swete LXX μὴ ἀπείθει αὐτῷ ‘do not disobey him’)! Locked glossary verb שָׁמַע (H8085, ‘listen / obey’). Extraordinary Christological-anticipatory and theophanic theology: this messenger exercises the divine prerogative to withhold or grant pardon (לֹא יִשָּׂא לְפִשְׁעֲכֶם, נָשָׂא + לְ ‘lift away / forgive,’ compare 34:7) precisely because ‘my name is within him’ (כִּי שְׁמִי בְּקִרְבּוֹ; Swete LXX ἐπ᾽ αὐτῷ ‘upon him’)—Yahweh’s own manifest authority, character, and presence indwell the Covenant Angel (compare 3:2–6; 14:19; 33:2, 14)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-23-P3",
+      "is_poetry": false,
+      "analytical": "But if listening you listen to his voice and do all that I speak, then I will be-an-enemy to your enemies and I will be-an-adversary to your adversaries.",
+      "literary": "But if you truly listen to his voice and do all that I speak, I will be an enemy to your enemies and a foe to your foes.",
+      "dynamic": "If you listen carefully to his voice and do everything I say, then I will be an enemy to your enemies and oppose all who oppose you.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Qal Weqatal 1cs וְצַרְתִּי (צוּר H6696, ‘be an adversary to / oppose,’ paired with cognate צֹרְרֶיךָ ‘your adversaries’) prints automated homograph gloss ‘fashion; delineate’! Paralleled by OT hapax verb וְאָיַבְתִּי (‘I will be an enemy to,’ אָיַב H340) + אֹיְבֶיךָ (‘your enemies’), forming resonant covenant solidarity echoing Gen 12:3. Notice the remarkable identity between the angel’s voice (בְּקֹלוֹ) and Yahweh’s own speech (אֲשֶׁר אֲדַבֵּר, ‘all that I speak’). MASSIVE SWETE LXX INSERTION: In the middle of 23:22, Swete LXX inserts nearly the entire Sinai covenant charter of Exod 19:5b–6 verbatim (καὶ φυλάξητε τὴν διαθήκην μου, ἔσεσθέ μοι λαὸς περιούσιος ἀπὸ πάντων τῶν ἐθνῶν· ἐμὴ γάρ ἐστιν πᾶσα ἡ γῆ, ὑμεῖς δὲ ἔσεσθέ μοι βασίλειον ἱεράτευμα καὶ ἔθνος ἅγιον. ταῦτα τὰ ῥήματα ἐρεῖς τοῖς υἱοῖς Ἰσραήλ ‘and keep my covenant, you shall be to me a treasured people... a royal priesthood and a holy nation’) before repeating the conditional protasis! Primary tiers follow MT."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EXO-23-P3",
+      "is_poetry": false,
+      "analytical": "For my angel [messenger] will go before your face and bring you to the Amorites and the Hittites and the Perizzites and the Canaanites, the Hivites and the Jebusites, and I will wipe them [lit. him] out.",
+      "literary": "When my angel goes before you and brings you to the Amorites and the Hittites and the Perizzites and the Canaanites, the Hivites and the Jebusites, I will blot them out.",
+      "dynamic": "My angel will go ahead of you and bring you into the land of the Amorites, Hittites, Perizzites, Canaanites, Hivites, and Jebusites, and I will wipe them out.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Gentilic הַחִוִּי (חִוִּי H2340, ‘the Hivites’) prints etymological gloss ‘villagers’! Six pre-Israelite nations of Canaan appear as collective singular gentilics (identical six-nation roster to Exod 3:8, 17; 33:2; 34:11; note Swete LXX harmonizes to the seven-nation list of Deut 7:1 by inserting καὶ Γεργεσαῖον ‘and the Girgashites’). Closing Hiphil וְהִכְחַדְתִּיו (כָּחַד H3582, ‘efface / blot out / wipe out,’ Swete LXX ἐκτρίψω αὐτούς) bears a collective 3ms suffix encompassing all six peoples, emphasizing that Yahweh himself—not Israel’s military might—executes the judgment."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EXO-23-P3",
+      "is_poetry": false,
+      "analytical": "You shall not bow down to their gods and you shall not serve them, nor shall you do according to their deeds; rather [lit. for] tearing-down you shall tear them down, and shattering you shall shatter their pillars [standing-stones].",
+      "literary": "You shall not bow down to their gods or serve them, nor imitate their practices; rather, you shall tear them down completely and shatter their sacred pillars.",
+      "dynamic": "You must not bow down to their gods, worship them, or imitate their practices. Instead, demolish their idols completely and smash their sacred pillars to pieces.",
+      "exegetical_note": "OSHB OVERRIDE: לֵאלֹהֵיהֶם (‘to their gods,’ H430, 3rd of 6× in ch. 23) prints ‘rulers; judges; divine ones; angels.’ LOCKED GLOSSARY TERM: מַצֵּבֹתֵיהֶם (מַצֵּבָה H4676, ‘sacred pillars’ in Canaanite cultic prohibitions, contrasting with legitimate patriarchal and Sinai memorial pillars in Gen 28:18; Exod 24:4; Swete LXX τὰς στήλας αὐτῶν). Opening double prohibition לֹא־תִשְׁתַּחֲוֶה ... וְלֹא תָעָבְדֵם echoes the Second Commandment verbatim (20:5, including Hophal תָעָבְדֵם ‘be induced to serve them’), answered by two emphatic Piel InfAbs + Yiqtol pairs: הָרֵס תְּהָרְסֵם (‘utterly tear down/overthrow them [their idols/shrines],’ הָרַס H2040) and שַׁבֵּר תְּשַׁבֵּר (‘utterly shatter/break in pieces,’ שָׁבַר H7665)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EXO-23-P3",
+      "is_poetry": false,
+      "analytical": "And you [pl.] shall serve YHWH your [pl.] God, and he will bless your [sg.] bread and your water; and I will remove sickness from your midst.",
+      "literary": "You shall serve Yahweh your God, and he will bless your bread and your water; and I will take sickness away from among you.",
+      "dynamic": "Serve Yahweh your God, and he will bless your food and your water. I will remove sickness from among you,",
+      "exegetical_note": "THIRD AND FINAL H3068 TOKEN IN EXODUS 23 (יְהוָה, ‘YHWH’ / ‘Yahweh’). LOCKED GLOSSARY TERMS: אֱלֹהֵיכֶם (‘your God,’ H430, 4th of 6× in ch. 23, override OSHB gloss) and וּבֵרַךְ (בָּרַךְ H1288, ‘bless’). Remarkable grammatical interplay in MT: 2mp command וַעֲבַדְתֶּם (‘you [pl.] shall serve’) transitions to 3ms promise וּבֵרַךְ (‘he will bless your [sg.] bread and water’) and then returns immediately to 1cs וַהֲסִרֹתִי (‘and I will remove sickness from your [sg.] midst,’ echoing Yahweh the Healer at Marah in 15:26!). NOTABLE SWETE LXX EXPANSION: Swete LXX levels the person/number switches (λατρεύσεις ... εὐλογήσω) and adds καὶ τὸν οἶνόν σου (‘and your wine’) between bread and water."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EXO-23-P3",
+      "is_poetry": false,
+      "analytical": "There shall not be one who miscarries or [is] barren in your land; [the] number of your days I will fulfill.",
+      "literary": "No one shall miscarry or be barren in your land; I will make complete the number of your days.",
+      "dynamic": "and no woman in your land will miscarry or be unable to have children. I will give you a full lifespan.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Piel feminine singular participle מְשַׁכֵּלָה (שָׁכֹל H7921, ‘one who miscarries / suffers loss of offspring,’ Swete LXX ἄγονος) prints automated noun gloss ‘barrenness’! Importantly, the explicit presence of Piel שָׁכַל for ‘miscarry’ here directly informs the philological debate at Exod 21:22 (which instead uses יָצָא ‘come out’). Paired with עֲקָרָה (‘barren,’ H6135, recalling the matriarchs of Genesis), covenant fidelity reverses both barrenness and premature death (אֶת־מִסְפַּר יָמֶיךָ אֲמַלֵּא, ‘I will fill up the full number of your days,’ compare Deut 7:14; Isa 65:20)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EXO-23-P3",
+      "is_poetry": false,
+      "analytical": "My terror I will send before your face, and I will throw-into-panic all the people[s] among whom you come, and I will make [lit. give] all your enemies [turn the] back-of-the-neck to you.",
+      "literary": "I will send my dread ahead of you and panic every people among whom you come, and I will make all your enemies turn their backs before you.",
+      "dynamic": "I will send my terror ahead of you and throw every nation you encounter into panic, causing all your enemies to turn and flee before you.",
+      "exegetical_note": "Override automated OSHB gloss ‘kinsman’ on הָעָם (עַם H5971a, collective ‘the peoples,’ Swete LXX πάντα τὰ ἔθνη). Holy-war vanguard imagery directly echoes the Song of the Sea and Red Sea deliverance: אֵימָתִי (‘my terror/dread,’ אֵימָה H367, echoing 15:16; compare Josh 2:9–11) and Qal וְהַמֹּתִי (‘I will throw into panic/confusion,’ הָמַם H2000, the exact verb used when Yahweh threw Pharaoh’s chariot host into panic in 14:24!). Vivid closing military idiom וְנָתַתִּי אֶת־כָּל־אֹיְבֶיךָ אֵלֶיךָ עֹרֶף (literally ‘I will give all your enemies to you [as] back-of-the-neck [עֹרֶף H6203],’ i.e., turn them to headlong flight; Swete LXX δώσω πάντας τοὺς ὑπεναντίους σου φυγάδας ‘make all your adversaries fugitives’)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EXO-23-P3",
+      "is_poetry": false,
+      "analytical": "And I will send the hornet [hornets] before your face, and it shall drive out the Hivites, the Canaanites, and the Hittites from before your face.",
+      "literary": "And I will send hornets before you, which shall drive out the Hivites, the Canaanites, and the Hittites from before you.",
+      "dynamic": "I will send hornets ahead of you to drive out the Hivites, the Canaanites, and the Hittites before you.",
+      "exegetical_note": "Override automated OSHB gloss ‘villagers’ on gentilic הַחִוִּי (חִוִּי H2340, ‘the Hivites’). Rare collective feminine noun הַצִּרְעָה (צִרְעָה H6880, ‘the hornet / hornets,’ Swete LXX τὰς σφηκίας ‘swarms of wasps’) occurs ONLY 3× in the entire OT—always describing Yahweh’s vanguard clearing Canaan ahead of Israel (here, Deut 7:20, Josh 24:12). Interpreted either literally as stinging insect plagues, metaphorically as divinely sent demoralization/panic (parallel to v. 27 אֵימָתִי), or historically as Egyptian imperial incursions (since the bee/hornet was Lower Egypt’s royal emblem) that weakened Canaanite city-states prior to Israel’s entry. Swete LXX adds τοὺς Ἀμορραίους (‘the Amorites’) and switches 3fs וְגֵרְשָׁה (‘it shall drive out’) to 2ms ἐκβαλεῖς (‘you shall drive out’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EXO-23-P3",
+      "is_poetry": false,
+      "analytical": "I will not drive them [lit. him] out from before your face in one year, lest the land become a desolation and [the] wild-beast[s] of the field multiply against you.",
+      "literary": "I will not drive them out ahead of you in one year, or the land would grow desolate and the wild animals of the field multiply against you.",
+      "dynamic": "I will not drive them out ahead of you in a single year, otherwise the land would become desolate and the wild animals would grow too numerous for you.",
+      "exegetical_note": "THREE CRITICAL OSHB OVERRIDES: (1) Qal Weqatal 3fs וְרַבָּה (רָבַב / רַב H7227, ‘multiply / grow numerous’) prints automated homograph gloss ‘chief’! (2) עָלֶיךָ (עַל H5921, ‘against you / too many for you’) prints ‘forasmuch as’; (3) חַיַּת (‘wild beasts / wild animals,’ locked glossary חַי H2416c) prints homograph ‘kinsfolk’! Ecological realism explains why the conquest will unfold progressively rather than instantaneously (compare Deut 7:22; Judg 3:1–2): depopulating Canaan faster than Israel could cultivate it would allow lions, wolves, and bears (חַיַּת הַשָּׂדֶה) to overrun untended fields (שְׁמָמָה H8077, ‘desolation’). Verified Qumran scroll 4QpaleoExodᵐ (4Q22) resumes extant text here at 23:29–31."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "EXO-23-P3",
+      "is_poetry": false,
+      "analytical": "Little by little I will drive them [lit. him] out from before your face, until you become-fruitful and take-possession-of [inherit] the land.",
+      "literary": "Little by little I will drive them out ahead of you, until you grow numerous and take possession of the land.",
+      "dynamic": "Little by little I will drive them out ahead of you, until your numbers increase enough to take full possession of the land.",
+      "exegetical_note": "Distributive reduplication מְעַט מְעַט (‘little by little,’ מְעַט H4592; Swete LXX κατὰ μικρόν; compare Deut 7:22) pairs with two signature Pentateuchal verbs: תִּפְרֶה (פָּרָה H6509, ‘be fruitful / increase,’ echoing the creation and patriarchal mandate of Gen 1:28; 17:6; Exod 1:7) and וְנָחַלְתָּ (נָחַל H5157, cognate with locked glossary noun נַחֲלָה H5159, ‘take possession of / inherit’ the promised heritage). Collective 3ms suffix on אֲגָרְשֶׁנּוּ (‘drive them [lit. him] out,’ matching v. 29) treats Canaan’s inhabitants as a single body. Verified Qumran scroll 4QpaleoExodᵐ (4Q22) is extant at 23:29–31."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "EXO-23-P3",
+      "is_poetry": false,
+      "analytical": "And I will set your border from [the] Sea of Reeds [Red Sea] even to [the] Sea of [the] Philistines, and from [the] wilderness to the River [Euphrates]; for I will give into your [pl.] hand [the] inhabitants of the land, and you [sg.] shall drive them out from before your face.",
+      "literary": "And I will set your border from the Sea of Reeds to the Sea of the Philistines, and from the wilderness to the River; for I will give the inhabitants of the land into your hand, and you shall drive them out before you.",
+      "dynamic": "I will establish your borders from the Red Sea to the Mediterranean Sea, and from the desert to the Euphrates River. I will hand the inhabitants of the land over to you, and you will drive them out before you.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: וּמִמִּדְבָּר (‘and from the wilderness,’ מִדְבָּר H4057a) prints automated homograph gloss H4057b (‘mouth’)! Idealized maximal borders of the promised realm (echoing Gen 15:18; Deut 11:24; realized briefly under David and Solomon, 1 Kgs 4:21): (1) יַם־סוּף (‘Sea of Reeds,’ H3220 + H5488, here the Gulf of Aqaba arm of the Red Sea; Swete LXX τῆς ἐρυθρᾶς θαλάσσης ‘Red Sea’); (2) יָם פְּלִשְׁתִּים (‘Sea of the Philistines,’ i.e., the Mediterranean Sea to the west); (3) מִדְבָּר (‘the wilderness,’ southern Sinai/Negev desert); and (4) הַנָּהָר (‘the River,’ absolute title for the Euphrates in the northeast, made explicit by Swete LXX τοῦ μεγάλου ποταμοῦ Εὐφράτου). Closing verb וְגֵרַשְׁתָּמוֹ (‘and you [sg.] shall drive them out’) displays the archaic poetic 3mp suffix -mô (Swete LXX alters 2ms to 1cs καὶ ἐκβαλῶ αὐτοὺς ‘and I will drive them out’). Verified Qumran scroll 4QpaleoExodᵐ (4Q22) is extant through 23:31."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "EXO-23-P3",
+      "is_poetry": false,
+      "analytical": "You shall not cut [make] a covenant with [lit. to] them or with their gods.",
+      "literary": "You shall not enter into a covenant with them or with their gods.",
+      "dynamic": "You must not make any covenant with them or with their gods.",
+      "exegetical_note": "LOCKED GLOSSARY TERMS: תִכְרֹת (כָּרַת H3772, ‘cut / make’ a covenant), בְּרִית (H1285, ‘covenant’), and וְלֵאלֹהֵיהֶם (‘and with their gods,’ H430, 5th of 6× in ch. 23, override OSHB gloss). In ancient Near Eastern diplomacy, international treaties were ratified by invoking each party’s patron deities as sworn witnesses and guarantors; therefore entering a political covenant with Canaanite populations inevitably entailed recognizing and swearing by their gods (compare 34:12, 15; Deut 7:2; Josh 9). Zero extant Qumran biblical scrolls survive at 23:32–33."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "EXO-23-P3",
+      "is_poetry": false,
+      "analytical": "They shall not dwell in your land, lest they cause you to sin against me; for [if] you serve their gods, surely [lit. for] it will be a snare to you.",
+      "literary": "They shall not dwell in your land, or else they will make you sin against me; for if you serve their gods, it will surely be a snare to you.",
+      "dynamic": "They must not live in your land, otherwise they will cause you to sin against me. If you worship their gods, it will certainly become a deadly trap for you.",
+      "exegetical_note": "SIXTH AND FINAL H430 TOKEN IN EXODUS 23 (אֱלֹהֵיהֶם, ‘their gods,’ override OSHB gloss). Closes the Book of the Covenant (20:22–23:33) on a solemn theological warning: Canaanite exclusion is grounded not in ethnic animosity but in covenantal fidelity—Hiphil יַחֲטִיאוּ אֹתְךָ לִי (‘cause you to sin against me,’ חָטָא H2398). Twin כִּי clauses move from conditional protasis (‘for if you serve their gods,’ Swete LXX ἐὰν γὰρ δουλεύσῃς) to emphatic apodosis (‘surely it will be a snare to you,’ מוֹקֵשׁ H4170, a fowler’s trap/lure, Swete LXX πρόσκομμα ‘stumbling-block,’ recurring in Exod 34:12; Deut 7:16; Judg 2:3; Ps 106:36). Zero extant Qumran biblical scrolls survive at 23:32–33."
+    }
+  ]
+}

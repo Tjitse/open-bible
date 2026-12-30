@@ -1,0 +1,191 @@
+{
+  "book_code": "JER",
+  "book_name": "Jeremiah",
+  "chapter": 39,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JER-39-P1",
+      "title": "The Fall of Jerusalem, the Capture of Zedekiah, and the Exile",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "JER-39-P2",
+      "title": "Nebuchadrezzar’s Orders and Jeremiah’s Release",
+      "start_verse": 11,
+      "end_verse": 14
+    },
+    {
+      "id": "JER-39-P3",
+      "title": "Yahweh’s Promise of Deliverance to Ebed-Melech",
+      "start_verse": 15,
+      "end_verse": 18
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JER-39-P1",
+      "is_poetry": false,
+      "analytical": "In the ninth year of Zedekiah king of Judah, in the tenth month, Nebuchadrezzar king of Babylon and all his army came against Jerusalem, and they besieged it.",
+      "literary": "In the ninth year of Zedekiah king of Judah, in the tenth month, Nebuchadrezzar king of Babylon and all his army marched against Jerusalem and laid siege to it.",
+      "dynamic": "In the tenth month of the ninth year of King Zedekiah’s reign in Judah, King Nebuchadrezzar of Babylon marched against Jerusalem with his entire army and laid siege to the city.",
+      "exegetical_note": "Preceded by the Masoretic petuchah closing ch. 38 and ending before a Masoretic setumah, dates the siege onset to Tebeth (January) 588 BCE (parallel 2 Kgs 25:1 and Jer 52:4 specify the tenth day; MT ch. 39 = Swete LXX Jer.46:1–18). Uses BDB homonym צוּר II (H6696a ‘confine/besiege’, distinct from צוּר III ‘treat as foe’ and צוּר IV ‘fashion’). Swete LXX (Jer.46:1) accidentally telescopes ‘ninth year, tenth month’ into τῷ μηνὶ τῷ ἐνάτῳ (‘in the ninth month’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JER-39-P1",
+      "is_poetry": false,
+      "analytical": "In [the] eleventh year of Zedekiah, in the fourth month, on [the] ninth [day] of the month, the city was breached.",
+      "literary": "In the eleventh year of Zedekiah, in the fourth month, on the ninth day of the month, the city wall was breached.",
+      "dynamic": "Then on the ninth day of the fourth month, in the eleventh year of Zedekiah’s reign, a breach was broken through the city wall.",
+      "exegetical_note": "Preceded by a Masoretic setumah, dates the breach of Jerusalem’s defenses to the 9th of Tammuz (July) 586 BCE after an eighteen-month siege (parallel 2 Kgs 25:3–4; Jer 52:6–7). Uses compound numeral עַשְׁתֵּי־עֶשְׂרֵה (‘eleven’, עַשְׁתֵּי H6249, 19× OT, 3× in Jeremiah) and Hophal הָבְקְעָה (‘was broken open / breached’, בָּקַע H1234, 51× OT, 2× in Jeremiah [here and 52:7]; Swete LXX Jer.46:2 ἐρράγη)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JER-39-P1",
+      "is_poetry": false,
+      "analytical": "And all [the] commanders [officials] of [the] king of Babylon came-in and sat in [the] Middle Gate: Nergal-sharezer, Samgar-nebo, Sarsechim [the] Rab-saris [chief-officer], Nergal-sharezer [the] Rab-mag [chief-official], and all [the] rest of [the] commanders [officials] of [the] king of Babylon.",
+      "literary": "Then all the commanders of the king of Babylon came in and took their seats at the Middle Gate: Nergal-sharezer, Samgar-nebo, Sarsechim the Rab-saris, Nergal-sharezer the Rab-mag, and all the rest of the commanders of the king of Babylon.",
+      "dynamic": "All the senior commanders of the king of Babylon marched in and established their headquarters at the Middle Gate: Nergal-sharezer, Samgar-nebo, Sarsechim the chief officer, Nergal-sharezer the high official, and all the remaining commanders of the king of Babylon.",
+      "exegetical_note": "Records the Babylonian high command taking formal judicial and administrative control at שַׁעַר הַתָּוֶךְ (‘the Middle Gate’, Swete LXX Jer.46:3 ἐν πύλῃ τῇ μέσῃ). Primary tiers preserve MT’s exact word division across the Akkadian names and titles: נֵרְגַל שַׂר־אֶצֶר (‘Nergal-sharezer’, H5371, 3× OT—all in ch. 39 [vv. 3 bis, 13], Akkadian Nergal-šarra-uṣur ‘Nergal, protect the king!’), hapax סַמְגַּר־נְבוּ (‘Samgar-nebo’, H5562, 1× OT), hapax שַׂר־סְכִים (‘Sarsechim’, H8310, 1× OT), רַב־סָרִיס (‘Rab-saris’, H7249, 3× OT: 2 Kgs 18:17; here; v. 13—Akkadian rab ša-rēši ‘chief eunuch / chief court officer’), and רַב־מָג (‘Rab-mag’, H7248, 2× OT: here and v. 13—Akkadian rab mugi, a senior Babylonian military/state officer; BDB glosses ‘chief magian/soothsayer’). Comparing v. 13 and Babylonian cuneiform evidence, many scholars note that MT’s word boundaries likely split an original provincial title סַמְגַּר (Sin-magir, belonging to the first Nergal-sharezer) from a single personal name נְבוּ־שַׂרְסְכִים (‘Nebo-sarsechim’, Akkadian Nabû-šarrussu-ukīn, the Rab-saris); intriguingly, Swete LXX (Jer.46:3) reads Μαργανασὰρ καὶ Σαμαγὼθ καὶ Ναβουσαχὰρ καὶ Ναβουσαρείς, Ναγαργασνασέρ, Ῥαβαμάθ, preserving the grouping of ‘Nebu-’ with ‘Sarsechim’."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JER-39-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when Zedekiah king of Judah and all [the] men of war saw them, that they fled and went-out [by] night from the city by [the] way of [the] garden of the king, through [the] gate between the two-walls; and he went-out [by the] way of the Arabah.",
+      "literary": "As soon as King Zedekiah of Judah and all his warriors saw them, they fled the city by night along the road past the king’s garden, out through the gate between the two walls, and he struck out toward the Arabah.",
+      "dynamic": "As soon as King Zedekiah of Judah and all his soldiers saw them, they fled the city under cover of night by way of the royal garden, slipping through the gate between the two walls, and Zedekiah headed down the road toward the Jordan Valley.",
+      "exegetical_note": "MAJOR TEXT-CRITICAL NOTE: MT 39:4–13 (ten full verses!) is COMPLETELY ABSENT in Swete LXX-B (Jer.46:4–13 are empty slots, jumping directly from the Babylonian commanders at the Middle Gate in v. 3 to the release of Jeremiah in v. 14; parallel material appears in 2 Kgs 25:4–12 and Jer 52:7–16). Punctuated by a WLC paseq, notes the subtle shift from plural וַיִּבְרְחוּ וַיֵּצְאוּ (‘they fled and went out’) to singular וַיֵּצֵא (‘he went out’, focusing on Zedekiah; cf. Jer 52:7 plural וַיֵּלְכוּ; 2 Kgs 25:4 reads singular וַיֵּלֶךְ) fleeing southward past גַּן הַמֶּלֶךְ (‘the king’s garden’) and dual הַחֹמֹתָיִם (‘the two walls’) toward הָעֲרָבָה (‘the Arabah / Jordan Rift plain’, עֲרָבָה I H6160)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JER-39-P1",
+      "is_poetry": false,
+      "analytical": "But [the] army of [the] Chaldeans pursued after them and overtook Zedekiah in [the] plains of Jericho; and they took him and brought him up to Nebuchadrezzar king of Babylon, to-Riblah in [the] land of Hamath; and he spoke judgments [pronounced sentence] with him.",
+      "literary": "Yet the Chaldean force gave chase and caught up with Zedekiah on the plains of Jericho. Seizing him, they marched him up to Nebuchadrezzar, king of Babylon, at Riblah in Hamath’s land, and there he passed sentence against him.",
+      "dynamic": "But the Chaldean army chased after them and overtook Zedekiah on the plains of Jericho. They captured him and hauled him up to King Nebuchadrezzar of Babylon at Riblah in the region of Hamath, where Nebuchadrezzar passed judgment on him.",
+      "exegetical_note": "Absent in Swete LXX (Jer.46:4–13). Captures bitter historical irony: Israel’s last Davidic king is seized on עַרְבוֹת יְרֵחוֹ (‘the plains of Jericho’, עֲרָבָה I H6160), the very ground where Joshua’s conquest began, and hauled north to Nebuchadrezzar’s Syrian headquarters רִבְלָתָה (‘to Riblah’, H7247 with directional -â, 11× OT, 6× in Jeremiah) in חֲמָת (‘Hamath’, H2574). The legal idiom וַיְדַבֵּר אִתּוֹ מִשְׁפָּטִים (‘spoke judgments with him’ = pronounced formal sentence, cf. 1:16; 4:12; 52:9; 2 Kgs 25:6) reflects vassal-treaty judicial proceedings for rebellion."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JER-39-P1",
+      "is_poetry": false,
+      "analytical": "And [the] king of Babylon slaughtered [the] sons of Zedekiah in Riblah before his eyes; and all [the] nobles of Judah [the] king of Babylon slaughtered.",
+      "literary": "There at Riblah, before Zedekiah’s own eyes, Babylon’s king slaughtered his sons; every noble of Judah the king of Babylon slaughtered as well.",
+      "dynamic": "Right before Zedekiah’s eyes at Riblah, the king of Babylon slaughtered Zedekiah’s sons, and he also executed all the nobles of Judah.",
+      "exegetical_note": "Absent in Swete LXX (Jer.46:4–13). Repeats the stark verb שָׁחַט (BDB שָׁחַט H7819a ‘slaughter’, typically sacrificial/animal killing) for both Zedekiah’s sons and כָּל־חֹרֵי יְהוּדָה (‘all the nobles of Judah’, BDB חֹר II H2715 ‘noble’, 13× OT, 2× in Jeremiah [27:20 and here], distinct from חֹר I ‘hole/cave’; parallel 2 Kgs 25:7 omits the nobles, while Jer 52:10 lists כָּל־שָׂרֵי יְהוּדָה ‘all the officials of Judah’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JER-39-P1",
+      "is_poetry": false,
+      "analytical": "And [the] eyes of Zedekiah he blinded, and he bound him in bronze-fetters to bring him to-Babylon.",
+      "literary": "Then he blinded Zedekiah’s eyes and clamped bronze fetters on him to bring him into Babylon.",
+      "dynamic": "Then he gouged out Zedekiah’s eyes and bound him in bronze chains to haul him off to Babylon.",
+      "exegetical_note": "Absent in Swete LXX (Jer.46:4–13). Uses Piel עִוֵּר (‘blinded’, עָוַר H5786, 5× OT, 2× in Jeremiah [here and 52:11]) and dual בַּנְחֻשְׁתַּיִם (‘with bronze shackles’, BDB נְחֹשֶׁת I H5178a, distinct from נְחֹשֶׁת II H5178b ‘lust/harlotry’), followed by rare syncopated Hiphil infinitive לָבִיא (for לְהָבִיא ‘to bring’). Tragically fulfills both Jer 32:4 (‘his eyes will see the king of Babylon’s eyes’) and Ezek 12:13 (‘he will be brought to Babylon, yet he will not see it’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JER-39-P1",
+      "is_poetry": false,
+      "analytical": "And [the] house of the king and [the] house [houses] of the people the Chaldeans burned with fire; and [the] walls of Jerusalem they tore-down.",
+      "literary": "The Chaldeans set the royal palace and the people’s homes ablaze in flames, and pulled down Jerusalem’s walls.",
+      "dynamic": "The Chaldeans set fire to the royal palace and the homes of the people, and they demolished the walls of Jerusalem.",
+      "exegetical_note": "Absent in Swete LXX (Jer.46:4–13). Employs collective singular בֵּית הָעָם (‘the house[s] of the people’; compare plural בָּתֵּי הָעָם in 52:13 and כָּל־בָּתֵּי יְרוּשָׁלִַם in 2 Kgs 25:9) and נָתָצוּ (‘tore down/demolished’, נָתַץ H5422, 42× OT, 7× in Jeremiah). Chapter 39 compresses the temple’s destruction, narrated in detail in 52:13."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JER-39-P1",
+      "is_poetry": false,
+      "analytical": "And [the] rest of the people who-remained in the city, and the deserters who had fallen [deserted] to him, and [the] rest of the people who-remained, Nebuzaradan captain of [the] guard exiled [to] Babylon.",
+      "literary": "Then Nebuzaradan, captain of the guard, deported to Babylon the remaining citizens left in the city, the deserters who had crossed over to him, and the rest of the remaining people.",
+      "dynamic": "Then Nebuzaradan, the captain of the guard, deported to Babylon the rest of the people left in the city, the deserters who had surrendered to him, and the remaining population.",
+      "exegetical_note": "Absent in Swete LXX (Jer.46:4–13). WLC carries a Leningrad-faithfulness note on the hyphenated spelling נְבוּזַר־אֲדָן (‘Nebuzaradan’, H5018, 15× OT, 12× in Jeremiah—Akkadian Nabû-zēr-iddina ‘Nebo has given seed’, written as a single word in vv. 10, 11, 13), bearing the title רַב־טַבָּחִים (‘captain of the guard’, literally ‘chief of the guardsmen/slaughterers’, BDB רַב II H7227b + טַבָּח H2876, 32× OT, 17× in Jeremiah). Notice the doubled phrase יֶתֶר הָעָם הַנִּשְׁאָרִים (‘rest of the people who remained’, BDB יֶתֶר I H3499a, distinct from יֶתֶר II ‘cord’): parallel 2 Kgs 25:11 reads יֶתֶר הֶהָמוֹן (‘rest of the multitude’) and Jer 52:15 reads יֶתֶר הָאָמוֹן (‘rest of the artisans’) in the second clause."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JER-39-P1",
+      "is_poetry": false,
+      "analytical": "But from the poor people, who had nothing at-all, Nebuzaradan captain of [the] guard left-behind in [the] land of Judah, and he gave to them vineyards and fields on that day.",
+      "literary": "Yet in the land of Judah, Nebuzaradan, captain of the guard, left behind some of the poor who possessed nothing at all; that day he granted them vineyards and cultivated fields.",
+      "dynamic": "However, Nebuzaradan, the captain of the guard, left behind in the land of Judah some of the poorest people who owned nothing at all, and that very day he gave them vineyards and fields to farm.",
+      "exegetical_note": "Absent in Swete LXX (Jer.46:4–13). Records Babylonian agrarian redistribution to הָעָם הַדַּלִּים (‘the poor people’, דַּל H1800, 47× OT, 2× in Jeremiah [5:4 and here]) using the OT hapax legomenon וִיגֵבִים (‘and fields / cultivated tracts’, יָגֵב H3010, 1× OT—cognate with יֹגְבִים ‘plowmen’ in 2 Kgs 25:12 and Jer 52:16), ensuring continued agricultural tribute from the devastated province."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JER-39-P2",
+      "is_poetry": false,
+      "analytical": "Now Nebuchadrezzar king of Babylon gave-orders concerning Jeremiah by [the] hand of Nebuzaradan captain of [the] guard, saying:",
+      "literary": "Now Nebuchadrezzar, king of Babylon, had issued orders regarding Jeremiah through Nebuzaradan, captain of the guard:",
+      "dynamic": "Now King Nebuchadrezzar of Babylon had given specific orders regarding Jeremiah through Nebuzaradan, the captain of the guard:",
+      "exegetical_note": "Absent in Swete LXX (Jer.46:4–13). Shows that Jeremiah’s years of advocating submission to Babylon as Yahweh’s sovereign instrument (chs. 27–28, 38) had become known to Nebuchadrezzar’s intelligence apparatus."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JER-39-P2",
+      "is_poetry": false,
+      "analytical": "“Take him and set your eyes upon him, and do not do to him anything harmful [evil], but according-to what he speaks to you, so do with him.”",
+      "literary": "“Find him and keep your eyes on him. Cause him no harm whatever; instead, carry out for him whatever he says.”",
+      "dynamic": "“Find him and take good care of him. Do not let any harm come to him; instead, grant him whatever he asks of you.”",
+      "exegetical_note": "Absent in Swete LXX (Jer.46:4–13). Contains the second of three Masoretic Ketiv wĕlōʾ Qere (written but not read) instances in Jeremiah (with 38:16 and 51:3): Ketiv אם stands after כִּי (yielding adversative כִּי אִם ‘rather/but’), while Qere leaves אם unpointed and unread (bare adversative כִּי); primary tiers follow Qere (sense unchanged). Idiomatic עֵינֶיךָ שִׂים עָלָיו (‘set your eyes upon him’ = look after him attentively, עַיִן I H5869a) is echoed directly by Nebuzaradan in 40:4."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JER-39-P2",
+      "is_poetry": false,
+      "analytical": "So Nebuzaradan captain of [the] guard sent—and Nebushazban [the] Rab-saris [chief-officer], and Nergal-sharezer [the] Rab-mag [chief-official], and all [the] chief-officers of [the] king of Babylon—",
+      "literary": "So Nebuzaradan, captain of the guard, Nebushazban the Rab-saris, Nergal-sharezer the Rab-mag, and all the high commanders of the king of Babylon sent word,",
+      "dynamic": "So Nebuzaradan the captain of the guard, Nebushazban the chief officer, Nergal-sharezer the high official, and all the top commanders of the king of Babylon sent men,",
+      "exegetical_note": "Absent in Swete LXX (Jer.46:4–13). Preserves the SOLE Masoretic diminutive letter (WLC x-small, note n=6) in the entire book of Jeremiah: the final nun (ן) of the OT hapax personal name וּנְבוּשַׁזְבָּן (‘Nebushazban’, H5021, 1× OT—Akkadian Nabû-šūzibanni ‘Nebo, rescue me!’) is written small in the Leningrad Codex! Also features BDB homonym רַב II (H7227b ‘chief/high officer’, distinct from רַב I ‘much/many’) in רַבֵּי מֶלֶךְ־בָּבֶל and lists the three senior officials corresponding to the council of v. 3."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JER-39-P2",
+      "is_poetry": false,
+      "analytical": "and they sent and took Jeremiah from [the] court of the guard, and gave him over to Gedaliah son of Ahikam son of Shaphan to bring him out to the house [home]; so he dwelt in [the] midst of the people.",
+      "literary": "fetching Jeremiah from the court of the guard and entrusting him to Gedaliah son of Ahikam, son of Shaphan, to escort him home. Thus he settled among the people.",
+      "dynamic": "and they had Jeremiah brought out of the courtyard of the guard and placed in the care of Gedaliah, son of Ahikam and grandson of Shaphan, to take him safely home. So Jeremiah lived freely among the people.",
+      "exegetical_note": "Closes before a Masoretic setumah. TEXT-CRITICAL LANDMARK: Swete LXX (Jer.46:14) RESUMES right here after omitting MT vv. 4–13, linking καὶ ἀπέστειλαν καὶ ἔλαβον τὸν Ἰερεμίαν directly onto the Babylonian officials of v. 3 (and rendering לְהוֹצִאֵהוּ אֶל־הַבָּיִת simply as καὶ ἐξήγαγον αὐτόν ‘and they brought him out’). Reintroduces גְּדַלְיָהוּ בֶּן־אֲחִיקָם בֶּן־שָׁפָן (‘Gedaliah son of Ahikam son of Shaphan’, שָׁפָן II H8227b), son of the Ahikam who saved Jeremiah’s life under Jehoiakim (26:24)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JER-39-P3",
+      "is_poetry": false,
+      "analytical": "Now to Jeremiah [the] word of YHWH had come while he was confined in [the] court of the guard, saying:",
+      "literary": "Now the word of Yahweh had come to Jeremiah while he was still confined in the court of the guard:",
+      "dynamic": "Earlier, while Jeremiah was still confined in the courtyard of the guard, this message from Yahweh had come to him:",
+      "exegetical_note": "Preceded by a Masoretic setumah, introduces a deliberate flashback oracle delivered prior to Jerusalem’s fall while Jeremiah was עָצוּר (‘confined/restrained’, H6113, matching 36:5; omitted in Swete LXX Jer.46:15), rewarding Ebed-Melech’s heroic cistern rescue in ch. 38."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JER-39-P3",
+      "is_poetry": false,
+      "analytical": "“Going, you will say to Ebed-Melech the Cushite, saying: ‘Thus says YHWH of hosts, God of Israel: Behold me bringing my words upon this city for disaster [evil] and not for good; and they will come-to-pass before your face on that day.",
+      "literary": "“Go, speak to Ebed-Melech the Cushite: ‘Thus says Yahweh of hosts, God of Israel: Look, I am bringing my words upon this city for ruin and not for good; on that day they will stand fulfilled right before you.",
+      "dynamic": "“Go and tell Ebed-Melech the Cushite: ‘This is what Yahweh of armies, the God of Israel, says: Watch—I am about to bring my warnings against this city to pass for disaster and not for good, and on that day they will unfold right before your eyes.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv מבי (defective orthography omitting quiescent aleph) vs. Qere מֵבִיא (‘bringing’, Hiphil participle of בּוֹא H935, identical to 19:15; WLC also flags a vowel note comparing Leningrad and BHS); primary tiers follow Qere. Opens with bare Qal infinitive absolute הָלוֹךְ functioning as an imperative (‘Go!’) + weqatal וְאָמַרְתָּ. Swete LXX (Jer.46:16) omits צְבָאוֹת (‘of hosts’) and drops the closing clause וְהָיוּ לְפָנֶיךָ בַּיּוֹם הַהוּא."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JER-39-P3",
+      "is_poetry": false,
+      "analytical": "Yet I will rescue you on that day—declaration of YHWH—and you will not be-given into [the] hand of the men whom you [are] dreading from before their face.",
+      "literary": "Yet on that day I will rescue you—declares Yahweh—and never will you be given over into the hands of the men you dread.",
+      "dynamic": "Yet I will save you on that day, declares Yahweh, and you will not be handed over to the men you fear.",
+      "exegetical_note": "Uses the ultra-rare verbal adjective יָגוֹר (‘dreading/fearing’, H3016, only 2× OT—both in Jeremiah [22:25 and here!]), assuring Ebed-Melech protection from both the hostile Judean officials of ch. 38 and the invading Babylonians. Swete LXX (Jer.46:17) omits נְאֻם־יְהוָה."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JER-39-P3",
+      "is_poetry": false,
+      "analytical": "For rescuing I will surely rescue you, and by the sword you will not fall; and your soul [life] will become to you for war-booty, because you have trusted in me—declaration of YHWH.’ ”",
+      "literary": "For I will certainly deliver you, and you will never fall to the sword; your own life will belong to you as plunder, because you trusted in me—declares Yahweh.’ ”",
+      "dynamic": "For I will certainly rescue you; you will not die by the sword. You will walk away with your own life as plunder, because you placed your trust in me, declares Yahweh.’ ”",
+      "exegetical_note": "Closes ch. 39 before a Masoretic setumah with emphatic Piel infinitive absolute + finite verb מַלֵּט אֲמַלֶּטְךָ (‘rescuing I will surely rescue you’, echoed in Swete LXX Jer.46:18 σώζων σώσω σε) and the iconic survival promise וְהָיְתָה לְךָ נַפְשְׁךָ לְשָׁלָל (‘your life will be yours as war-booty’, matching 21:9; 38:2; 45:5). Its theological climax—כִּי־בָטַחְתָּ בִּי (‘because you trusted in me’, בָּטַח I H982, 120× OT, 16× in Jeremiah; Swete LXX ὅτι ἐπεποίθεις ἐπ᾽ ἐμοί)—honors a foreign Cushite eunuch for displaying the very faith in Yahweh that Judah’s king and nobles abandoned."
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 17,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-17-P1",
+      "title": "Water from the Rock at Massah and Meribah",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "EXO-17-P2",
+      "title": "Victory Over Amalek and the Altar Yahweh Is My Banner",
+      "start_verse": 8,
+      "end_verse": 16
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-17-P1",
+      "is_poetry": false,
+      "analytical": "And all [the] congregation of [the] sons of Israel set out from [the] wilderness of Sin by their stages according to [the] mouth [command] of YHWH, and they encamped at Rephidim; and there [was] no water for the people to drink.",
+      "literary": "The entire congregation of the people of Israel departed from the wilderness of Sin, stage by stage, as Yahweh commanded, and camped at Rephidim; yet there was no water for the people to drink.",
+      "dynamic": "The entire Israelite community moved on from the Wilderness of Sin in stages, just as Yahweh commanded, and set up camp at Rephidim. However, there was no water there for the people to drink.",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 1 (vv. 1–7). DIVINE-NAME AUDIT: Exodus 17 contains 8× H3068 (vv. 1, 2, 4, 5, 7 bis, 14, 16), plus 1× compound altar title H3071 (יְהוָה נִסִּי, v. 15), plus 1× poetic divine name H3050 (יָהּ ‘Yah,’ v. 16), and 1× אֱלֹהִים (H430, v. 9). THREE OSHB OVERRIDES: (1) מִמִּדְבַּר (‘from the wilderness,’ H4057a) prints ‘mouth’; (2) עַל (‘according to,’ H5921) prints ‘forasmuch as’; (3) הָעָם (‘the people,’ H5971) prints ‘kinsman.’ Plural noun לְמַסְעֵיהֶם (‘by their stages / encampments,’ מַסַּע H4550; Swete LXX κατὰ παρεμβολὰς αὐτῶν) summarizes the intervening halts at Dophkah and Alush recorded in Num 33:12–14 before Rephidim (רְפִידִים H7508). Idiomatic עַל־פִּי יְהוָה (lit. ‘upon the mouth of YHWH,’ פֶּה H6310; Swete LXX διὰ ῥήματος Κυρίου) makes the theological point explicit: Israel arrived at a waterless camp not by straying, but by following Yahweh’s direct guidance. VERIFIED QUMRAN DSS FOR EXO 17: Three scrolls reach chapter 17—4QpaleoGen-Exodˡ (4Q11, strictly extant at 17:1–3, 5–11; lacunose at v. 4 and vv. 12–16), 4QpaleoExodᵐ (4Q22, fragmentary across 17:1–16), and 4QExodᶜ (4Q14, Herodian, fragmentary across 17:1–16); all three preserve portions at 17:1."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-17-P1",
+      "is_poetry": false,
+      "analytical": "Therefore the people quarreled with Moses, and they said, “Give [pl.] to us water, that we may drink.” And Moses said to them, “Why do you quarrel with me? Why do you test YHWH?”",
+      "literary": "Therefore the people quarreled with Moses and said, “Give us water to drink.” And Moses said to them, “Why do you quarrel with me? Why do you test Yahweh?”",
+      "dynamic": "So the people argued fiercely with Moses and demanded, “Give us water to drink!” Moses answered them, “Why are you quarreling with me? Why are you putting Yahweh to the test?”",
+      "exegetical_note": "OSHB OVERRIDE: הָעָם (‘the people,’ H5971) prints ‘kinsman.’ Twin thematic roots govern the entire pericope and supply the dual place-name etiology of v. 7: רִיב (‘strive, quarrel, bring a legal dispute,’ H7378—in both Qal wayyiqtol וַיָּרֶב and emphatic paragogic-nun yiqtol תְּרִיבוּן; Swete LXX λοιδορέω ‘revile’) and Piel נָסָה (‘test, put on trial,’ H5254—also with emphatic paragogic-nun תְּנַסּוּן; Swete LXX πειράζω). Observe that the people’s imperative תְּנוּ (‘Give!’) is masculine plural (addressing Moses and Aaron together), which Swete LXX smooths to singular Δὸς ἡμῖν (‘Give [sg.] us’). VERIFIED QUMRAN DSS: 4Q11, 4Q14, and 4Q22 preserve text at 17:2."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-17-P1",
+      "is_poetry": false,
+      "analytical": "And the people thirsted there for water, and the people grumbled against Moses, and said, “Why [is] this [that] you have brought us up from Egypt, to put to death me and my children and my livestock with thirst?”",
+      "literary": "Yet the people thirsted there for water, and the people grumbled against Moses: “Why have you brought us up out of Egypt, to kill me, my children, and my livestock with thirst?”",
+      "dynamic": "Yet the people were desperately thirsty for water there, and they grumbled against Moses: “Why did you ever bring us out of Egypt—just to let us, our children, and our livestock die of thirst?”",
+      "exegetical_note": "OSHB OVERRIDES: Both tokens of הָעָם (‘the people,’ H5971) print ‘kinsman,’ and עַל (‘against,’ H5921) prints ‘forasmuch as.’ Hiphil wayyiqtol וַיָּלֶן (‘grumbled,’ לוּן II H3885b) echoes the wilderness murmuring motif of 15:24 and 16:2–8. Note the striking, vivid Hebrew pronoun shift inside the people’s outcry: after 1cp הֶעֱלִיתָנוּ (‘you brought us up’), the collective singular noun הָעָם speaks intimately in the first-person singular—אֹתִי וְאֶת־בָּנַי וְאֶת־מִקְנַי (‘me and my children and my livestock’)—preserved transparently in OAV and OLV and smoothed idiomatically in ODV (matching Swete LXX plural ἡμᾶς καὶ τὰ τέκνα ἡμῶν καὶ τὰ κτήνη). VERIFIED QUMRAN DSS: 4Q11, 4Q14, and 4Q22 preserve text at 17:3."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-17-P1",
+      "is_poetry": false,
+      "analytical": "So Moses cried out to YHWH, saying, “What shall I do with this people? Yet a little [more], and they will stone me!”",
+      "literary": "So Moses cried out to Yahweh, “What shall I do with this people? A little more and they will stone me!”",
+      "dynamic": "Then Moses cried out to Yahweh, “What am I to do with these people? They are almost ready to stone me!”",
+      "exegetical_note": "OSHB OVERRIDE: לָעָם (‘for/with the people,’ H5971) prints ‘kinsman.’ Qal wayyiqtol וַיִּצְעַק (‘cried out,’ צָעַק H6817) echoes Israel’s own cry of distress in Egypt (2:23; 14:10) and Moses’s plea at Marah (15:25). Urgent idiom עוֹד מְעַט וּסְקָלֻנִי (lit. ‘still a little, and they will stone me,’ weqatal of סָקַל H5619; Swete LXX ἔτι μικρὸν καὶ καταλιθοβολήσουσίν με) marks the first threat of mob stoning against Moses in the wilderness (later repeated at Kadesh, Num 14:10). VERIFIED QUMRAN DSS: 4Q14 and 4Q22 reach 17:4; 4QpaleoGen-Exodˡ (4Q11) is lacunose at v. 4."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-17-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Pass on before the people, and take with you [some] of [the] elders of Israel; and your staff with which you struck the Nile, take in your hand, and go.",
+      "literary": "Yahweh said to Moses, “Walk on ahead of the people, and bring some of the elders of Israel with you; carry in your hand the staff with which you struck the Nile, and go.",
+      "dynamic": "Yahweh answered Moses, “Walk on ahead of the people, and take some of the elders of Israel with you. Take in your hand the staff with which you struck the Nile, and go.",
+      "exegetical_note": "OSHB OVERRIDE: הָעָם (‘the people,’ H5971) prints ‘kinsman.’ Locked Pentateuch noun מַטֶּה (‘staff,’ H4294) explicitly recalls the striking of הַיְאֹר (‘the Nile,’ H2975; Exod 7:17–20): the very staff that turned Egypt’s river into blood of judgment now becomes the instrument of life-giving water for rebellious Israel, witnessed legally by a delegation of elders (מִזִּקְנֵי יִשְׂרָאֵל, partitive מִן). Yahweh’s speech continues directly into v. 6a. VERIFIED QUMRAN DSS: 4Q11, 4Q14, and 4Q22 preserve text at 17:5."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-17-P1",
+      "is_poetry": false,
+      "analytical": "Behold, I [am] standing before you there upon the rock in Horeb; and you shall strike the rock, and water shall come out from it, and the people shall drink.” And Moses did so in [the] eyes [sight] of [the] elders of Israel.",
+      "literary": "Look—I will stand before you there upon the rock at Horeb. Strike the rock, and water will flow out of it for the people to drink.” And Moses did so before the eyes of the elders of Israel.",
+      "dynamic": "I will stand there in front of you on the rock at Horeb. Strike the rock, and water will gush out of it for the people to drink.” So Moses did this right before the eyes of the elders of Israel.",
+      "exegetical_note": "FOUR CRITICAL OSHB OVERRIDES & MORPHOLOGY ALERT: (1) לְעֵינֵי (‘in the eyes/sight of,’ עַיִן I H5869a) prints erroneous homograph gloss H5869b (‘spring; partridge-spring’)! (2) עַל (‘on / upon,’ H5921) and (3) כֵּן (‘so / thus,’ H3651) both print ‘forasmuch as’; (4) הָעָם (‘the people,’ H5971) prints ‘kinsman’; (5) token 11 מִמֶּנּוּ is tagged HR/Sp1cp in OSHB but is unambiguously 3ms (‘from it,’ referring to masculine הַצּוּר ‘the rock’). THEOLOGICAL DEPTH: Yahweh declares הִנְנִי עֹמֵד לְפָנֶיךָ שָּׁם עַל־הַצּוּר בְּחֹרֵב (‘Behold, I am standing before you there on the rock [צוּר H6697] at Horeb [חֹרֵב H2722, the Sinai massif first named in 3:1]’)—positioning himself in the docket of Israel’s quarrel and bearing the strike of Moses’s staff (contrast Num 20:8–11, where Moses was told to speak to the rock סֶלַע; see Paul’s typological echo in 1 Cor 10:4). Swete LXX adds possessive μου (‘my people’) and alters ‘the elders of Israel’ to τῶν υἱῶν Ἰσραήλ (‘the sons of Israel’). Closes Yahweh’s speech begun in v. 5. VERIFIED QUMRAN DSS: 4Q11, 4Q14, and 4Q22 preserve text at 17:6."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-17-P1",
+      "is_poetry": false,
+      "analytical": "And he called [the] name of the place Massah [Testing] and Meribah [Quarreling], because of [the] quarreling of [the] sons of Israel, and because of their testing YHWH, saying, “Is YHWH in our midst, or not?”",
+      "literary": "And he called the name of the place Massah and Meribah, because of the quarreling of the people of Israel, and because they tested Yahweh by saying, “Is Yahweh among us or not?”",
+      "dynamic": "Moses named that place Massah and Meribah, because the Israelites quarreled there and put Yahweh to the test by asking, “Is Yahweh really here with us or not?”",
+      "exegetical_note": "OSHB OVERRIDES: Both tokens of עַל (‘because of,’ H5921) print ‘forasmuch as.’ Chiastic dual etiology links מַסָּה (‘Massah / Testing,’ H4532, from נָסָה) and מְרִיבָה (‘Meribah / Quarreling,’ H4809, from רִיב) in inverted explanatory order—‘because of the quarreling [רִיב H7379] … and because of their testing [נַסֹּתָם H5254] YHWH’—directly recalling Moses’s twin questions in v. 2. Swete LXX translates both names directly as Πειρασμός (‘Testing’) and Λοιδόρησις (‘Reviling’), reverberating across Scripture (Deut 6:16 [cited in Matt 4:7]; Ps 95:8 [cited in Heb 3:8]). The people’s unbelieving query הֲיֵשׁ יְהוָה בְּקִרְבֵּנוּ אִם־אָיִן (‘Is Yahweh in our midst, or not?’) exposes the heart of wilderness sin: doubting God’s covenant presence despite daily manna and the visible cloud. VERIFIED QUMRAN DSS: 4Q11, 4Q14, and 4Q22 preserve text at 17:7."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-17-P2",
+      "is_poetry": false,
+      "analytical": "Then Amalek came and fought with Israel at Rephidim.",
+      "literary": "Then Amalek came and fought with Israel at Rephidim.",
+      "dynamic": "While they were at Rephidim, the Amalekites came and attacked Israel.",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 2 (vv. 8–16). CRITICAL OSHB OVERRIDE: Niphal wayyiqtol וַיִּלָּחֶם (‘and he fought / waged war,’ לָחַם I H3898a; Swete LXX ἐπολέμει) prints erroneous homograph gloss H3898b (‘use as food; eat’) here and in vv. 9–10! Amalek (עֲמָלֵק H6002, desert raiders descended from Esau’s grandson, Gen 36:12) becomes the very first hostile nation to attack newly liberated Israel; Deut 25:17–18 later discloses the cowardly atrocity that provoked Yahweh’s perpetual decree in vv. 14–16—Amalek ambushed Israel’s exhausted stragglers from the rear without fear of God. VERIFIED QUMRAN DSS: 4Q11, 4Q14, and 4Q22 preserve text at 17:8."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-17-P2",
+      "is_poetry": false,
+      "analytical": "And Moses said to Joshua, “Choose for us men, and go out, fight against Amalek. Tomorrow I [am] taking my stand upon [the] top of the hill, with [the] staff of God in my hand.”",
+      "literary": "So Moses said to Joshua, “Choose men for us, and go out to fight Amalek. Tomorrow I will take my stand on the hilltop, holding the staff of God in my hand.”",
+      "dynamic": "Moses instructed Joshua, “Choose some men for us, and go out tomorrow to fight the Amalekites. I will take my stand on the top of the hill with the staff of God in my hand.”",
+      "exegetical_note": "CANONICAL FIRST APPEARANCE OF JOSHUA: יְהוֹשֻׁעַ (‘Joshua,’ H3091, meaning ‘Yahweh is salvation’; rendered Ἰησοῦς in Swete LXX) enters the biblical narrative abruptly as Israel’s field commander, foreshadowing his eventual succession to Moses. FOUR CRITICAL OSHB OVERRIDES: (1) Niphal imperative הִלָּחֵם (‘fight,’ H3898a) prints ‘use as food; eat’; (2) עַל (‘on / upon,’ H5921) prints ‘forasmuch as’; (3) construct רֹאשׁ (‘top / summit,’ H7218) prints proper name ‘Rôsh’; (4) articular הָאֱלֹהִים (‘God,’ H430—its sole occurrence in ch. 17) prints ‘rulers; judges; divine ones; angels.’ Niphal participle נִצָּב (‘taking one’s stand / stationed,’ נָצַב H5324) pairs with מַטֵּה הָאֱלֹהִים (‘the staff of God,’ locked מַטֶּה H4294, echoing 4:20). Swete LXX expands ‘men’ to ἄνδρας δυνατούς (‘mighty men’), shifts לָנוּ (‘for us’) to σεαυτῷ (‘for yourself’), and inserts ἰδού (‘behold’). VERIFIED QUMRAN DSS: 4Q11, 4Q14, and 4Q22 preserve text at 17:9."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-17-P2",
+      "is_poetry": false,
+      "analytical": "So Joshua did just as Moses had said to him, to fight against Amalek; and Moses, Aaron, and Hur went up [to the] top of the hill.",
+      "literary": "So Joshua did as Moses told him, and fought with Amalek, while Moses, Aaron, and Hur went up to the top of the hill.",
+      "dynamic": "Joshua carried out Moses’s orders and went into battle against the Amalekites, while Moses, Aaron, and Hur climbed to the top of the hill.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) Niphal infinitive construct לְהִלָּחֵם (‘to fight,’ H3898a) prints ‘use as food; eat’; (2) רֹאשׁ (‘top / summit,’ H7218) prints ‘Rôsh.’ CANONICAL FIRST APPEARANCE OF HUR: חוּר (‘Hur,’ H2354; Swete LXX Ὥρ) enters alongside Aaron as Moses’s trusted deputy (reappearing as co-regent over the camp during Moses’s ascent of Sinai in 24:14, and identified as the Judahite grandfather of the Tabernacle master artisan Bezalel in 31:2; 35:30). Notice the circumstantial vav-disjunctive clause וּמֹשֶׁה אַהֲרֹן וְחוּר עָלוּ (‘while Moses, Aaron, and Hur went up’), placing battlefield engagement and hilltop intercession in parallel. VERIFIED QUMRAN DSS: 4Q11, 4Q14, and 4Q22 preserve text at 17:10."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-17-P2",
+      "is_poetry": false,
+      "analytical": "And it came to pass, whenever Moses lifted up his hand, then Israel prevailed; and whenever he let his hand rest [lowered it], then Amalek prevailed.",
+      "literary": "Whenever Moses held up his hand, Israel prevailed, and whenever he lowered his hand, Amalek prevailed.",
+      "dynamic": "As long as Moses held up his hand, Israel had the upper hand, but whenever he let his hand drop, the Amalekites gained the advantage.",
+      "exegetical_note": "Iterative/habitual construction וְהָיָה כַּאֲשֶׁר + Hiphil yiqtol + Qal weqatal (יָרִים ‘lifted up,’ רוּם H7311; יָנִיחַ ‘let rest / lowered,’ נוּחַ H5117; וְגָבַר ‘prevailed / grew strong,’ גָּבַר H1396) portrays the shifting tides of the day-long battle. Observe that MT carefully uses singular יָדוֹ (‘his hand,’ matching v. 9 ‘the staff of God in my hand’) twice here before shifting to dual יְדֵי / יָדָיו (‘his hands’) in v. 12 as fatigue forces both arms into play, whereas Swete LXX harmonizes proactively to plural τὰς χεῖρας (‘his hands’) already in v. 11. Moses’s raised hand holding the staff of God is not sympathetic magic but a visible banner of prayerful dependence upon Yahweh, the true Warrior of Israel (15:3). VERIFIED QUMRAN DSS: 4Q11, 4Q14, and 4Q22 preserve text at 17:11 (last verse of ch. 17 extant in 4Q11)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-17-P2",
+      "is_poetry": false,
+      "analytical": "Now [the] hands of Moses [became] heavy; so they took a stone and placed [it] under him, and he sat on it, while Aaron and Hur supported his hands, on this [side] one and on that [side] one; and his hands were steadiness [steady] until [the] going-in [setting] of the sun.",
+      "literary": "When Moses’s hands grew heavy, they brought a stone and set it beneath him so that he might sit on it, while Aaron and Hur supported his hands, one on either side. So his hands stayed steady until sunset.",
+      "dynamic": "When Moses’s hands grew heavy with exhaustion, they brought a stone and set it under him to sit on. Aaron and Hur held up his hands, one on each side, so that his hands remained steady until sunset.",
+      "exegetical_note": "OSHB OVERRIDE: עָלֶיהָ (‘on it,’ H5921) prints ‘forasmuch as.’ HISTORIC CANONICAL FIRST OF אֱמוּנָה: Very first occurrence in the Bible of feminine noun אֱמוּנָה (‘firmness, steadiness, faithfulness,’ H530, from root אָמַן H539; 49× OT)—used here in its concrete physical root sense inside the predicate clause וַיְהִי יָדָיו אֱמוּנָה (lit. ‘and his hands were steadiness,’ with singular וַיְהִי preceding dual יָדָיו; Swete LXX ἐστηριγμέναι ‘firmly supported’), illuminating the tangible foundation of later biblical ‘faithfulness / faith’ (e.g., Deut 32:4; Hab 2:4). Adjective כְּבֵדִים (‘heavy,’ כָּבֵד H3515) vividly conveys muscular exhaustion, answered by communal support (תָּמְכוּ ‘grasped / supported,’ תָּמַךְ H8551) until בֹּא הַשָּׁמֶשׁ (‘the going-in / setting of the sun’). VERIFIED QUMRAN DSS: 4Q14 and 4Q22 reach 17:12; 4QpaleoGen-Exodˡ (4Q11) is lacunose across 17:12–16."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-17-P2",
+      "is_poetry": false,
+      "analytical": "And Joshua overwhelmed [weakened] Amalek and his people with [the] mouth [edge] of [the] sword.",
+      "literary": "And Joshua overwhelmed Amalek and his people with the edge of the sword.",
+      "dynamic": "So Joshua decisively defeated Amalek and his army with the sword.",
+      "exegetical_note": "OSHB OVERRIDE: עַמּוֹ (‘his people,’ H5971) prints ‘kinsman.’ Rare Qal verb וַיַּחֲלֹשׁ (‘weakened, disabled, overwhelmed,’ חָלַשׁ H2522; only 3× OT: here, Isa 14:12, and Job 14:10; Swete LXX ἐτρέψατο ‘routed / put to flight’) carefully implies a decisive battlefield defeat rather than total extinction—leaving Amalek surviving to trouble Israel later (Num 14:45; Judg 3:13; 6:3; 1 Sam 15) and explaining the ongoing generational conflict proclaimed in vv. 14–16. Concrete martial idiom לְפִי־חָרֶב (lit. ‘according to the mouth of the sword,’ פֶּה H6310 + חֶרֶב H2719; Swete LXX ἐν φόνῳ μαχαίρας ‘with slaughter of the sword’) denotes the cutting edge of the blade. VERIFIED QUMRAN DSS: 4Q14 and 4Q22 reach 17:13; 4Q11 is lacunose."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-17-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Write this [as] a memorial in the scroll [book], and place [it] in [the] ears of Joshua, that blotting out I will blot out [the] remembrance of Amalek from under the heavens.”",
+      "literary": "Then Yahweh said to Moses, “Write this down as a memorial in a scroll, and set it in Joshua’s hearing: I will utterly blot out the remembrance of Amalek from under heaven.”",
+      "dynamic": "Then Yahweh said to Moses, “Write this down on a scroll as a permanent reminder, and make sure Joshua hears it: I will completely wipe out the memory of Amalek from under heaven.”",
+      "exegetical_note": "WLC opens a paragraph break. CRITICAL OSHB HOMOGRAPH OVERRIDE: Emphatic Qal infinitive absolute + Qal yiqtol 1cs מָחֹה אֶמְחֶה (‘blotting out I will blot out / I will utterly blot out,’ מָחָה I H4229a; Swete LXX ἀλοιφῇ ἐξαλείψω) prints erroneous homograph gloss H4229b (‘full of marrow’)! CANONICAL FIRST OF WRITING: Qal imperative כְּתֹב (‘write,’ כָּתַב H3789) is the very first mention of writing in the entire Bible, with articular בַּסֵּפֶר (‘in the scroll/book,’ סֵפֶר H5612—either an official chronicle or the generic definite article ‘in a scroll,’ matching Swete LXX εἰς βιβλίον). Observe the poignant Hebrew paronomasia between זִכָּרוֹן (‘memorial,’ H2146) and זֵכֶר (‘remembrance / memory,’ H2143): Moses writes an enduring memorial precisely to record that Amalek’s memory will be erased—echoing the Flood’s verb מָחָה (Gen 6:7; 7:4, 23). Concrete idiom שִׂים בְּאָזְנֵי יְהוֹשֻׁעַ (‘place in the ears of Joshua’) commissions Israel’s future commander with Yahweh’s solemn decree. VERIFIED QUMRAN DSS: 4Q14 and 4Q22 reach 17:14; 4Q11 is lacunose."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-17-P2",
+      "is_poetry": false,
+      "analytical": "And Moses built an altar, and he called its name “YHWH [Is] My Banner.”",
+      "literary": "And Moses built an altar and called its name “Yahweh Is My Banner.”",
+      "dynamic": "Moses built an altar there and named it “Yahweh Is My Banner.”",
+      "exegetical_note": "COMPOUND DIVINE-NAME LOCK (H3071): OSHB tags BOTH token 6 (יְהוָה) and token 7 (נִסִּי, from נֵס ‘banner, standard, rallying pole,’ H5251 + 1cs suffix) under the single compound proper-noun Strong’s H3071 (יְהֹוָה נִסִּי, transliterated YHWH-Nissi / Yahweh-Nissi—its sole occurrence in the entire Pentateuch). Honoring Charter §5.1, all three tiers preserve the personal divine name transparently (‘YHWH [Is] My Banner’ in OAV; ‘Yahweh Is My Banner’ in OLV/ODV). In ancient warfare, a נֵס was a tall pole or standard lifted on a hilltop to rally scattered troops—linking Moses’s uplifted staff of God on the hilltop (vv. 9–12) directly to Yahweh himself as Israel’s true rallying standard! Locked Pentateuch nouns בָּנָה (‘built,’ H1129) and מִזְבֵּחַ (‘altar,’ H4196) mark a commemorative monument (cf. Gen 33:20; Josh 22:26–28). Swete LXX expands ‘an altar to the Lord’ (Κυρίῳ) and renders נִסִּי as καταφυγή μου (‘my refuge,’ apparently deriving the form from the verb נוּס ‘flee’). VERIFIED QUMRAN DSS: 4Q14 and 4Q22 reach 17:15; 4Q11 is lacunose."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-17-P2",
+      "is_poetry": true,
+      "analytical": "And he said, “For a hand [is] upon [the] throne of Yah:\nwar [belongs] to YHWH against Amalek\nfrom generation [to] generation!”",
+      "literary": "And he said, “A hand upon the throne of Yah!\nYahweh will be at war with Amalek\nfrom generation to generation!”",
+      "dynamic": "He declared, “A hand has been raised against the throne of Yah!\nYahweh will wage war against Amalek\nfrom generation to generation!”",
+      "exegetical_note": "POETIC ORACLE & CELEBRATED TEXTUAL CRUX (כֵּס יָהּ): Sole poetic verse in Exodus 16–27 (formatted as poetry with 3-line parity across OAV/OLV/ODV). OSHB OVERRIDE: Preposition עַל (‘upon / against,’ H5921) prints ‘forasmuch as.’ DUAL DIVINE-NAME LOCK: This concise verse contains BOTH the poetic shortened name יָהּ (‘Yah,’ H3050—only its second and final occurrence in the entire Torah after the Song of the Sea in 15:2!) AND the full Tetragrammaton לַיהוָה (H3068, ‘to YHWH / Yahweh’). TEXT-CRITICAL ANALYSIS OF OT HAPAX כֵּס (H3676): Four major readings/solutions govern the clause כִּי־יָד עַל־כֵּס יָהּ: (1) MT כֵּס supported by Samaritan Pentateuch plene כסא—taking כֵּס as an archaic/poetic apocopated form of כִּסֵּא (‘throne,’ H3678) paired with shortened יָהּ (‘Yah’), meaning either a solemn oath gesture (‘A hand [is raised] upon the throne of Yah!’ swearing eternal judgment) or Amalek’s brazen aggression (‘Because a hand [was raised] against the throne of Yah!’); (2) modern conjectural emendation to נֵס (‘banner,’ H5251, via graphic confusion of כ/נ), linking directly to יְהוָה נִסִּי (‘Yahweh Is My Banner’) in v. 15, though zero Hebrew manuscripts attest נֵס; (3) Swete LXX ἐν χειρὶ κρυφαίᾳ πολεμεῖ Κύριος (‘with a hidden hand the Lord wars,’ omitting וַיֹּאמֶר), apparently deriving כֵּס from כָּסָה (‘cover / hide’); (4) Qumran bounds: while fragments of 4QpaleoExodᵐ (4Q22) and 4QExodᶜ (4Q14) reach chapter 17, parchment damage precludes asserting a verified ink reading on כס, and 4QpaleoGen-Exodˡ (4Q11) is completely lacunose across 17:12–16. The poetic closing refrain מִדֹּר דֹּר (‘from generation to generation’) seals Yahweh’s enduring conflict with Amalek (cf. Deut 25:17–19; 1 Sam 15:2–3)."
+    }
+  ]
+}

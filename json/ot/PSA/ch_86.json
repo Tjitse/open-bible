@@ -1,0 +1,182 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 86,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-86-P1",
+      "title": "David’s Plea for Mercy and Deliverance",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "PSA-86-P2",
+      "title": "Praise for the Incomparable God and Vow of Wholehearted Devotion",
+      "start_verse": 8,
+      "end_verse": 13
+    },
+    {
+      "id": "PSA-86-P3",
+      "title": "Appeal to the Compassionate God Against Ruthless Adversaries",
+      "start_verse": 14,
+      "end_verse": 17
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-86-P1",
+      "is_poetry": true,
+      "analytical": "A prayer of David.\nIncline, O YHWH, your ear, answer me,\nfor afflicted [poor] and needy [am] I.",
+      "literary": "A prayer of David.\nTurn your ear, Yahweh, and answer me,\nfor afflicted and needy am I.",
+      "dynamic": "A prayer of David.\nBend down your ear, Yahweh, and answer me,\nfor I am poor and in desperate need.",
+      "exegetical_note": "Masoretic paragraph start; Category B inline-heading poetic verse (MT 86:1–17 = EV 86:1–17 1:1, with English versions placing the opening heading above v. 1; Swete 85:1–17 aligns 1:1 with MT; Swete 85:1 Προσευχὴ τῷ Δαυείδ. Κλῖνον, Κύριε, τὸ οὖς σου καὶ εἰσάκουσόν μου, ὅτι πτωχὸς καὶ πένης εἰμὶ ἐγώ.). The sole Davidic psalm in Book III (Psalms 73–89) and one of only five psalms titled תְּפִלָּה (‘prayer,’ H8605; alongside Ps 17; 90; 102; 142). Notably blends 4× יְהוָה (H3068: vv. 1, 6, 11, 17) with a remarkably dense 7× אֲדֹנָי (H136: vv. 3, 4, 5, 8, 9, 12, 15). Hiphil imperative הַטֵּה (נָטָה ‘incline,’ H5186) + Qal עֲנֵנִי (עָנָה I ‘answer me,’ H6030, not homograph עָנָה III ‘be bowed down, afflicted’) rests upon the covenant humility pair עָנִי וְאֶבְיוֹן (‘afflicted and needy,’ H6041 + H34; cf. Ps 40:18 [EV 40:17]; 70:6 [EV 70:5])."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-86-P1",
+      "is_poetry": true,
+      "analytical": "Guard my soul, for faithful [loyal] [am] I;\nsave your servant—you [are] my God—the-one trusting in you.",
+      "literary": "Keep watch over my soul, for faithful am I;\nmy God, rescue your servant who trusts in you.",
+      "dynamic": "Protect my life, for I remain loyal to you;\nyou are my God—rescue your servant who puts his trust in you.",
+      "exegetical_note": "MT 86:2 = EV 86:2; Swete 85:2 (φύλαξον τὴν ψυχήν μου, ὅτι ὅσιός εἰμι· σῶσον τὸν δοῦλόν σου, ὁ θεός μου, τὸν ἐλπίζοντα ἐπὶ σέ.). Paragogic Qal imperative שָׁמְרָה (שָׁמַר ‘guard, preserve,’ H8104) appeals to covenant solidarity: חָסִיד (H2623, ‘faithful/devoted one,’ Swete ὅσιος) denotes not sinless pride but loyal membership in the covenant of חֶסֶד. Emphatic vocative אַתָּה אֱלֹהַי (‘you, my God!’) stands inserted between עַבְדְּךָ (‘your servant’) and its appositive participle הַבּוֹטֵחַ אֵלֶיךָ (‘who trusts in you,’ בָּטַח H982)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-86-P1",
+      "is_poetry": true,
+      "analytical": "Be-gracious to me, O Lord,\nfor unto you I cry-out all the day.",
+      "literary": "Be gracious to me, Lord,\nfor to you I cry throughout the day.",
+      "dynamic": "Show me grace, Lord,\nfor I call out to you all day long.",
+      "exegetical_note": "MT 86:3 = EV 86:3; Swete 85:3 (ἐλέησόν με, κύριε, ὅτι πρὸς σὲ κεκράξομαι ὅλην τὴν ἡμέραν.). First of seven אֲדֹנָי (H136, ‘Lord’) invocations punctuating this prayer. Qal imperative חָנֵּנִי is BDB חָנַן I (‘be gracious, show favor,’ H2603, never homograph ‘be loathsome’), paired with durative yiqtol אֶקְרָא (קָרָא ‘cry out,’ H7121) extending כָּל־הַיּוֹם (‘all the day’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-86-P1",
+      "is_poetry": true,
+      "analytical": "Gladden [the] soul of your servant,\nfor unto you, O Lord, my soul I lift-up.",
+      "literary": "Bring gladness to your servant’s soul,\nfor to you, Lord, I raise my soul.",
+      "dynamic": "Bring joy to your servant’s heart,\nfor to you, Lord, I lift up my whole being.",
+      "exegetical_note": "MT 86:4 = EV 86:4; Swete 85:4 (εὔφρανον τὴν ψυχὴν τοῦ δούλου σου, ὅτι πρὸς σέ, κύριε, ἦρα τὴν ψυχήν μου.). Piel imperative שַׂמֵּחַ (שָׂמַח ‘cause to rejoice, gladden,’ H8055) petitions joy in the midst of distress, grounded in wholehearted longing expressed through the classic Davidic idiom אֵלֶיךָ אֲדֹנָי נַפְשִׁי אֶשָּׂא (‘to you, O Lord, I lift up my soul,’ נָשָׂא H5375; cf. Ps 25:1; 143:8)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-86-P1",
+      "is_poetry": true,
+      "analytical": "For you, O Lord, [are] good and ready-to-forgive,\nand abounding in steadfast-love to all who-call-upon you.",
+      "literary": "For you, Lord, are good and ready to pardon,\nrich in steadfast love for all who call to you.",
+      "dynamic": "For you, Lord, are good and eager to forgive,\noverflowing with unfailing love toward everyone who calls on you.",
+      "exegetical_note": "MT 86:5 = EV 86:5; Swete 85:5 (ὅτι σύ, κύριε, χρηστὸς καὶ ἐπιεικὴς καὶ πολυέλεος πᾶσι τοῖς ἐπικαλουμένοις σε.). Anchors petition in God’s covenant character, featuring biblical hapax legomenon סַלָּח (‘ready to forgive, forgiving,’ H5546, intensive qattāl adjective pattern from סָלַח; Swete ἐπιεικής ‘forbearing/gentle’) beside רַב־חֶסֶד (‘abounding in steadfast love,’ H7227 + H2617, anticipating the full Sinai grace formula cited in v. 15)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-86-P1",
+      "is_poetry": true,
+      "analytical": "Give-ear, O YHWH, [to] my prayer,\nand attend to [the] voice of my pleas-for-mercy.",
+      "literary": "Open your ear, Yahweh, to my prayer,\nand listen to my pleas for grace.",
+      "dynamic": "Listen closely to my prayer, Yahweh,\nand pay attention to the sound of my earnest pleas.",
+      "exegetical_note": "MT 86:6 = EV 86:6; Swete 85:6 (ἐνώτισαι, Κύριε, τὴν προσευχήν μου, καὶ πρόσχες τῇ φωνῇ τῆς δεήσεώς μου.). Paired Hiphil paragogic imperatives הַאֲזִינָה (אָזַן ‘give ear,’ H238) and וְהַקְשִׁיבָה (קָשַׁב ‘attend, pay heed,’ H7181) intensify the appeal. Feminine plural תַּחֲנוּנוֹתָי (‘my pleas for grace/mercy,’ H8469, from חָנַן) is the sole feminine-ending plural form of תַּחֲנוּן in the Hebrew Bible (elsewhere masculine plural תַּחֲנוּנָי, e.g., Ps 28:2, 6)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-86-P1",
+      "is_poetry": true,
+      "analytical": "In [the] day of my distress I call-upon you,\nfor you will answer me.",
+      "literary": "When the day of distress comes, I call to you,\nfor you will surely answer me.",
+      "dynamic": "Whenever distress overtakes me, I call out to you,\nbecause I know you will answer me.",
+      "exegetical_note": "MT 86:7 = EV 86:7; Swete 85:7 (ἐν ἡμέρᾳ θλίψεώς μου ἐκέκραξα πρὸς σέ, ὅτι εἰσήκουσάς μου.). Echoes Ps 50:15 and 77:3 with בְּיוֹם צָרָתִי (‘in the day of my distress,’ צָרָה H6869, lit. ‘straits, tightness’). Confident causal clause כִּי תַעֲנֵנִי (‘for you will answer me,’ Qal עָנָה I H6030; Swete renders both verbs as past aorists ἐκέκραξα... εἰσήκουσάς μου) closes the first movement on assurance."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-86-P2",
+      "is_poetry": true,
+      "analytical": "There-is-none like you among the gods, O Lord,\nand there-are-none like your works.",
+      "literary": "None among the gods is like you, Lord,\nand nothing equals your works.",
+      "dynamic": "No other god can compare with you, Lord,\nand no deeds can ever rival yours.",
+      "exegetical_note": "MT 86:8 = EV 86:8; Swete 85:8 (οὐκ ἔστιν ὅμοιός σοι ἐν θεοῖς, κύριε, καὶ οὐκ ἔστιν κατὰ τὰ ἔργα σου.). WLC marks a Masoretic paseq in this verse. Pivots from personal lament to cosmic doxology, echoing the Song of the Sea (Exod 15:11 מִי־כָמֹכָה בָּאֵלִם יְהוָה) and Moses’ prayer (Deut 3:24). Plural בָאֱלֹהִים (H430, ‘among the gods / divine beings,’ Swete ἐν θεοῖς) asserts Yahweh’s absolute incomparability in being and action (מַעֲשֶׂיךָ ‘your works,’ H4639)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-86-P2",
+      "is_poetry": true,
+      "analytical": "All nations whom you have made will come and bow-down before you, O Lord,\nand they will glorify your name;",
+      "literary": "All the nations you have fashioned will come to bow before you, Lord,\nand give glory to your name;",
+      "dynamic": "Every nation you created will come and kneel in worship before you, Lord,\nand honor your name;",
+      "exegetical_note": "MT 86:9 = EV 86:9; Swete 85:9 (πάντα τὰ ἔθνη ὅσα ἐποίησας ἥξουσιν καὶ προσκυνήσουσιν ἐνώπιόν σου, Κύριε, καὶ δοξάσουσιν τὸ ὄνομά σου·). WLC marks two Masoretic paseqs in this verse. Sweeping universal vision grounding the pilgrimage of all nations in Yahweh’s creatorship (כָּל־גּוֹיִם אֲשֶׁר עָשִׂיתָ). Directly echoed in Revelation 15:4 (SR Greek: Τίς οὐ μὴ φοβηθῇ, Κύριε, καὶ δοξάσει τὸ ὄνομά σου, ὅτι μόνος ὅσιος; Ὅτι πάντα τὰ ἔθνη ἥξουσιν καὶ προσκυνήσουσιν ἐνώπιόν σου), closely matching Swete 85:9. Hishtaphel יִשְׁתַּחֲווּ (שָׁחָה ‘prostrate oneself in worship,’ H7812) pairs with Piel וִיכַבְּדוּ לִשְׁמֶךָ (‘give glory/honor to your name,’ כָּבַד H3513)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-86-P2",
+      "is_poetry": true,
+      "analytical": "for great [are] you and a doer of wondrous-deeds;\nyou [are] God, you alone.",
+      "literary": "for great are you, performing wonders;\nyou, and you alone, are God.",
+      "dynamic": "for you are great and perform astonishing wonders;\nyou alone are truly God.",
+      "exegetical_note": "MT 86:10 = EV 86:10; Swete 85:10 (ὅτι μέγας εἶ σὺ καὶ ποιῶν θαυμάσια, σὺ εἶ ὁ θεὸς μόνος ὁ μέγας.). Completes the confessional core of the psalm with explicit monotheism: אַתָּה אֱלֹהִים לְבַדֶּךָ (‘you are God, you alone,’ H905; echoing Hezekiah’s prayer in 2 Kgs 19:15, 19; Isa 37:16, 20 and the Book II doxology in Ps 72:18 עֹשֵׂה נִפְלָאוֹת לְבַדּוֹ). Notice Swete appends a concluding ὁ μέγας (‘the great’) absent from MT."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-86-P2",
+      "is_poetry": true,
+      "analytical": "Teach me, O YHWH, your way;\nI will walk in your faithfulness [truth];\nunite my heart to fear your name!",
+      "literary": "Instruct me in your way, Yahweh,\nso I may walk steadfastly in your truth;\ngather my heart into one to revere your name!",
+      "dynamic": "Show me how to walk your path, Yahweh,\nso I live faithfully in your truth;\nkeep my heart undivided as I stand in awe of your name!",
+      "exegetical_note": "MT 86:11 = EV 86:11; Swete 85:11 (ὁδήγησόν με, Κύριε, τῇ ὁδῷ σου, καὶ πορεύσομαι τῇ ἀληθείᾳ σου· εὐφρανθήτω ἡ καρδία μου τοῦ φοβεῖσθαι τὸ ὄνομά σου.). WLC marks a Masoretic paseq in this verse. Hiphil imperative הוֹרֵנִי is BDB יָרָה (‘instruct, teach,’ H3384—Hiphil sense of ‘throw, point out,’ verbal root of Torah; echoing Ps 27:11), paired with intensive Piel אֲהַלֵּךְ (‘walk habitually,’ H1980) in אֲמִתֶּךָ (‘your truth/faithfulness,’ H571). Colon 3 contains the sole Piel occurrence of יָחַד (‘unite, make single/undivided,’ H3161) in the Hebrew Bible, invoking the Shema’s call to wholehearted devotion (Deut 6:4–5). Notice Swete 85:11 translates εὐφρανθήτω ἡ καρδία μου (‘let my heart rejoice’), reading consonantal יחד as Qal jussive from חָדָה (‘rejoice’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-86-P2",
+      "is_poetry": true,
+      "analytical": "I will give-thanks to you, O Lord my God, with all my heart,\nand I will glorify your name forever;",
+      "literary": "With my whole heart I give thanks to you, Lord my God,\nand forever I will honor your name;",
+      "dynamic": "Lord my God, I will thank you with every part of my heart,\nand I will bring glory to your name forever;",
+      "exegetical_note": "MT 86:12 = EV 86:12; Swete 85:12 (ἐξομολογήσομαί σοι, Κύριε ὁ θεός μου, ἐν ὅλῃ καρδίᾳ μου, καὶ δοξάσω τὸ ὄνομά σου εἰς τὸν αἰῶνα·). WLC marks a Masoretic paseq in this verse. Hiphil אוֹדְךָ (יָדָה ‘give thanks, praise,’ H3034) בְּכָל־לְבָבִי (‘with all my heart’) immediately answers the prayer for an undivided heart in v. 11, while Piel cohortative וַאֲכַבְּדָה שִׁמְךָ (‘I will glorify your name,’ H3513) joins David’s personal worship to the nations’ chorus in v. 9."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-86-P2",
+      "is_poetry": true,
+      "analytical": "for your steadfast-love [is] great upon me,\nand you have delivered my soul from [the] lowest Sheol.",
+      "literary": "for vast is your steadfast love upon me;\nyou have snatched my soul from lowest Sheol.",
+      "dynamic": "for your unfailing love toward me is immense;\nyou have rescued my life from the lowest depths of Sheol.",
+      "exegetical_note": "MT 86:13 = EV 86:13; Swete 85:13 (ὅτι τὸ ἔλεός σου μέγα ἐπ᾽ ἐμέ, καὶ ἐρρύσω τὴν ψυχήν μου ἐξ ᾅδου κατωτάτου.). Grounds the vow of v. 12 in past—or prophetically assured—deliverance: Hiphil וְהִצַּלְתָּ (נָצַל ‘snatch away, deliver,’ H5337) from מִשְּׁאוֹל תַּחְתִּיָּה (‘from lowest Sheol / the depths of Sheol,’ H7585 + H8482; exact echo of Deut 32:22 עַד־שְׁאוֹל תַּחְתִּית; Swete ἐξ ᾅδου κατωτάτου). Sheol is preserved across all three tiers."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-86-P3",
+      "is_poetry": true,
+      "analytical": "O God, insolent-[men] have risen-up against me,\nand a band [assembly] of ruthless-[men] have sought my soul,\nand they have not set you before them.",
+      "literary": "God, arrogant men have turned against me;\na mob of ruthless foes hunts my soul,\nnever placing you before them.",
+      "dynamic": "God, brazen attackers have risen against me;\na gang of ruthless men are hunting for my life,\nand they pay no regard to you at all.",
+      "exegetical_note": "MT 86:14 = EV 86:14; Swete 85:14 (ὁ θεός, παράνομοι ἐπανέστησαν ἐπ᾽ ἐμέ, καὶ συναγωγὴ κραταιῶν ἐζήτησαν τὴν ψυχήν μου· οὐ προέθεντό σε ἐνώπιον αὐτῶν.). WLC marks a Masoretic paseq in this verse. Nearly verbatim adaptation of Ps 54:5 [EV 54:3] (כִּי זָרִים קָמוּ עָלַי וְעָרִיצִים בִּקְשׁוּ נַפְשִׁי לֹא שָׂמוּ אֱלֹהִים לְנֶגְדָּם), replacing זָרִים (‘strangers’) with graphically similar זֵדִים (‘insolent/arrogant ones,’ H2086; Swete παράνομοι), adding עֲדַת (‘band/assembly,’ H5712) before עָרִיצִים (‘ruthless/violent ones,’ H6184), and shifting the third colon into direct address (שָׂמוּךָ ‘set you’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-86-P3",
+      "is_poetry": true,
+      "analytical": "But you, O Lord, [are] a God compassionate and gracious,\nlong of nostrils [slow to anger], and abounding in steadfast-love and faithfulness.",
+      "literary": "Yet you, Lord, are a God of compassion and grace,\nforbearing, rich in steadfast love and faithfulness.",
+      "dynamic": "Yet you, Lord, are a compassionate and gracious God,\npatient and slow to burn with anger, overflowing with unfailing love and faithfulness.",
+      "exegetical_note": "MT 86:15 = EV 86:15; Swete 85:15 (καὶ σύ, Κύριε ὁ θεός, οἰκτίρμων καὶ ἐλεήμων, μακρόθυμος καὶ πολυέλεος καὶ ἀληθινός.). Direct liturgical citation of Yahweh’s Sinai self-revelation in Exod 34:6 (אֵל רַחוּם וְחַנּוּן אֶרֶךְ אַפַּיִם וְרַב־חֶסֶד וֶאֱמֶת; echoed in Num 14:18; Joel 2:13; Jon 4:2; Ps 103:8; 145:8; Neh 9:17), set in dramatic contrast (וְאַתָּה ‘Yet you!’) against the godless adversaries of v. 14. Concrete idiom אֶרֶךְ אַפַּיִם (‘long of nostrils,’ H750 + H639) depicts majestic restraint before anger flares. Swete expands אֲדֹנָי אֵל to Κύριε ὁ θεός."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-86-P3",
+      "is_poetry": true,
+      "analytical": "Turn unto me and be-gracious to me;\ngive your strength to your servant,\nand save [the] son of your maidservant!",
+      "literary": "Turn your gaze to me and show me grace;\nconfer your might upon your servant,\nand deliver the son of your serving woman!",
+      "dynamic": "Look my way and show me kindness;\nlend your strength to me, your servant,\nand rescue the son born to your maidservant!",
+      "exegetical_note": "MT 86:16 = EV 86:16; Swete 85:16 (ἐπίβλεψον ἐπ᾽ ἐμὲ καὶ ἐλέησόν με, δὸς τὸ κράτος σου τῷ παιδί σου, καὶ σῶσον τὸν υἱὸν τῆς παιδίσκης σου.). Urgent tricolon of four imperatives (Qal פְּנֵה ‘turn,’ Qal חָנֵּנִי ‘be gracious,’ paragogic Qal תְּנָה ‘give,’ and paragogic Hiphil וְהוֹשִׁיעָה ‘save’). Self-designation בֶן־אֲמָתֶךָ (‘son of your maidservant,’ H1121 + H519; cf. Ps 116:16) evokes a homeborn servant belonging to the master’s household from birth (Exod 21:4), claiming total dependence and hereditary protection."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-86-P3",
+      "is_poetry": true,
+      "analytical": "Work with me a sign for good,\nand let those-hating me see and be-ashamed,\nfor you, O YHWH, have helped me and comforted me!",
+      "literary": "Display a token of your favor toward me,\nso those who despise me look on in disgrace,\nfor you yourself, Yahweh, have aided and consoled me!",
+      "dynamic": "Give me a clear sign of your goodness,\nso that those who hate me will see it and be shamed,\nfor you yourself, Yahweh, have come to my aid and comforted me!",
+      "exegetical_note": "MT 86:17 = EV 86:17; Swete 85:17 (ποίησον μετ᾽ ἐμοῦ σημεῖον εἰς ἀγαθόν, καὶ ἰδέτωσαν οἱ μισοῦντές με καὶ αἰσχυνθήτωσαν, ὅτι σύ, Κύριε, ἐβοήθησάς μοι καὶ παρεκάλεσάς με.). Idiom עֲשֵׂה־עִמִּי אוֹת לְטוֹבָה (‘work with me a sign/token for good,’ H226 + H2896c) requests tangible vindication visible to hostile foes (שֹׂנְאַי ‘those hating me,’ H8130). Framing the psalm with the covenant name יְהוָה (H3068, as in v. 1), the concluding Qatal verbs עֲזַרְתַּנִי (‘helped me,’ H5826) and Piel וְנִחַמְתָּנִי (‘comforted me,’ H5162) voice settled confidence in Yahweh’s rescue."
+    }
+  ]
+}

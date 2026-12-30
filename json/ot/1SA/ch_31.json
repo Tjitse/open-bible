@@ -1,0 +1,140 @@
+{
+  "book_code": "1SA",
+  "book_name": "1 Samuel",
+  "chapter": 31,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1SA-31-P1",
+      "title": "The Battle of Mount Gilboa and the Deaths of Saul and His Sons",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "1SA-31-P2",
+      "title": "The Philistines Desecrate Saul and Jabesh-gilead Rescues His Body",
+      "start_verse": 8,
+      "end_verse": 13
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1SA-31-P1",
+      "is_poetry": false,
+      "analytical": "Now [the] Philistines [were] fighting against Israel; and [the] men of Israel fled from before [the] Philistines and fell slain on Mount Gilboa.",
+      "literary": "At that time the Philistines waged war against Israel; Israel’s soldiers took flight before them and fell slain on Mount Gilboa.",
+      "dynamic": "Meanwhile, the Philistines attacked Israel. The Israelite troops fled before the Philistines, and many fell dead on Mount Gilboa.",
+      "exegetical_note": "WLC paragraph start (first of 2 in ch. 31: vv. 1, 8) opening the tragic climax of 1 Samuel (closely paralleled in 1 Chr 10:1–12). CHAPTER 31 AUDIT & VERIFIED QUMRAN BOUNDS: 13 verses (all prose), 202 WLC tokens, strictly 0× H3068 (0 YHWH/Yahweh across all three tiers—like ch. 27, mirroring the stark theological silence of Saul’s final hour!), 0× H430 (אֱלֹהִים), 0 Masoretic Ketiv/Qere pairs, and 13/13 Swete LXX (Codex Vaticanus [B]) aligned. STRICT DSS BOUNDS: Only 4QSamᵃ (4Q51, DJD XVII) survives in ch. 31, strictly at vv. 1–4 (NOT extant at vv. 5–13). GRAMMAR & GLOSS OVERRIDES: Circumstantial participle נִלְחָמִים (‘were fighting’) synchronizes the Gilboa defeat with David’s rescue of Ziklag in ch. 30. Strictly overrides TWO automated OSHB gloss traps: נִלְחָמִים (‘use as food; eat’ → fighting, H3898) and חֲלָלִים (חָלָל I H2491a, ‘slain / mortally wounded’—NOT homograph חָלָל II ‘profaned’!; Swete LXX τραυματίαι). Compare parallel 1 Chr 10:1."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1SA-31-P1",
+      "is_poetry": false,
+      "analytical": "And [the] Philistines clung-close-after [overtook] Saul and his sons; and [the] Philistines struck-down Jonathan and Abinadab and Malchi-shua, [the] sons of Saul.",
+      "literary": "The Philistines clung close in pursuit of Saul and his sons, striking down his sons Jonathan, Abinadab, and Malchi-shua.",
+      "dynamic": "The Philistines closed in relentlessly on Saul and his sons, killing his sons Jonathan, Abinadab, and Malchi-shua.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII: 31:1–4); closely paralleled in 1 Chr 10:2. Hiphil wayyiqtol וַיַּדְבְּקוּ (locked root דָּבַק H1692, ‘cling / cleave,’ in military Hiphil ‘pressed hard upon / overtook in pursuit,’ cf. Judg 18:22; 20:45; 1 Sam 14:22) captures the inescapable encirclement of the royal family. Jonathan’s death fulfills Samuel’s stark prophecy (28:19) and quietly removes the noblest rival heir to David’s throne—an heir who had already surrendered his royal robe and weapons to David in covenant loyalty (18:3–4; 23:17). Abinadab is traditionally identified with Ishvi in 14:49 (or represents a son omitted from that earlier list; transmitted as Ἰωναδὰβ in Swete LXX [B]), while Malchi-shua matches 14:49 (Swete Μελχεισὰ, singular υἱὸν). Overrides automated OSHB etymological glosses on all three princely names."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1SA-31-P1",
+      "is_poetry": false,
+      "analytical": "And the battle grew-heavy against Saul, and the shooters—men with the bow—found him, and he writhed-in-pain [was-severely-wounded] exceedingly from the shooters.",
+      "literary": "The battle bore down heavily upon Saul. The archers spotted him, and he was left writhing in severe pain from their arrows.",
+      "dynamic": "The fighting raged fiercely around Saul. Philistine archers closed in on him, and he was critically wounded by their arrows.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII: 31:1–4); compare parallel 1 Chr 10:3. LEXICAL CRUX (וַיָּחֶל מְאֹד מֵהַמּוֹרִים): WLC/OSHB parses וַיָּחֶל from חוּל (H2342, ‘writhed in agony / trembled violently’), while ancient witnesses understand it from חָלָה (‘was wounded / pierced,’ H2470)—thus Swete LXX (B) translates vividly καὶ ἐτραυματίσθη εἰς τὰ ὑποχόνδρια (‘and he was wounded in the abdomen/flank,’ cf. 1 Chr 10:3 וַיָּחֶל מִן־הַיּוֹרִים). Both nuances converge in a mortally wounded king writhing from arrow strikes. Appositional phrase הַמּוֹרִים אֲנָשִׁים בַּקָּשֶׁת (Hiphil participle of יָרָה H3384 ‘shooters’ + ‘men with the bow’; Swete οἱ ἀκοντισταί, ἄνδρες τοξόται) pinpoints Philistine ranged skirmishers."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1SA-31-P1",
+      "is_poetry": false,
+      "analytical": "Then Saul said to [the] bearer of his armor [weapons], “Draw your sword and pierce-me-through with it, lest these uncircumcised-ones come and pierce-me-through and abuse [make-sport-of] me.” But [the] bearer of his armor was not willing, for he feared exceedingly; so Saul took the sword and fell upon it.",
+      "literary": "Saul spoke to his armor-bearer, “Unsheathe your sword and pierce me through, lest these uncircumcised men come, pierce me, and make brutal sport of me.” Yet his armor-bearer refused, for dread seized him. So Saul took the sword and fell on it.",
+      "dynamic": "Saul begged his armor-bearer, “Draw your sword and run me through with it! Otherwise these uncircumcised men will come, run me through, and torture and humiliate me.” But his armor-bearer was terrified and refused to do it. So Saul took his own sword and fell on it.",
+      "exegetical_note": "Closing verse of the final extant 4QSamᵃ (4Q51, DJD XVII: 31:1–4) band in 1 Samuel (vv. 5–13 have no extant DSS fragments!). CRITICAL OSHB GLOSS OVERRIDES: Hithpael weqatal וְהִתְעַלְּלוּ־בִי (עָלַל I H5953, ‘abuse / mistreat / make brutal sport of me,’ identical to Judg 19:25; rendered ἐμπαίξωσίν μοι ‘mock me’ in Swete LXX [B]) strictly overrides the erroneous automated gloss ‘play the child’; also overrides ‘forasmuch as’ on עָלֶיהָ (H5921, ‘upon it’). Saul’s dread of Philistine torture recalls Samson’s humiliation (Judg 16:21, 25) and Abimelech’s dying command to his armor-bearer (Judg 9:54). Compare parallel 1 Chr 10:4 (which omits וּדְקָרֻנִי ‘and pierce me through’) and note the later self-serving counter-claim of the Amalekite messenger in 2 Sam 1:6–10, which contradicts this authoritative narrator account of Saul’s suicide."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1SA-31-P1",
+      "is_poetry": false,
+      "analytical": "And [the] bearer of his armor saw that Saul was dead, and he fell—he also—upon his sword and died with him.",
+      "literary": "Seeing that Saul was dead, his armor-bearer likewise fell on his sword and perished at his side.",
+      "dynamic": "When his armor-bearer saw that Saul was dead, he too fell on his own sword and died beside him.",
+      "exegetical_note": "Strictly overrides automated OSHB gloss ‘forasmuch as’ on עַל (H5921, ‘upon his sword’). Emphatic גַּם־הוּא (‘he also’) mirrors the loyalty and despair of Saul’s attendant, who could not bring himself to strike Israel’s anointed king (v. 4) yet refused to outlive him. Compare parallel 1 Chr 10:5, which omits the closing phrase עִמּוֹ (‘with him’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1SA-31-P1",
+      "is_poetry": false,
+      "analytical": "Thus Saul died, and his three sons, and [the] bearer of his armor, also all his men, on that day together.",
+      "literary": "So on that single day Saul died, along with his three sons, his armor-bearer, and all his men alike.",
+      "dynamic": "So Saul, his three sons, his armor-bearer, and all his personal fighting men died together on that same day.",
+      "exegetical_note": "Solemn epitaph summarizing the collapse of Israel’s first royal house on Mount Gilboa. TEXTUAL & PARALLEL COMPARISON: MT closes with גַּם כָּל־אֲנָשָׁיו (‘also all his men,’ referring to Saul’s personal household guard/retinue on the ridge, since Abner and Ish-bosheth survived elsewhere—2 Sam 2:8). Swete LXX (Codex Vaticanus [B]) omits גַּם כָּל־אֲנָשָׁיו completely, while parallel 1 Chr 10:6 replaces both ‘armor-bearer’ and ‘all his men’ with וְכָל־בֵּיתוֹ (‘and all his house’—framing the Chronicler’s theological verdict on Saul’s dynasty in 1 Chr 10:13–14)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1SA-31-P1",
+      "is_poetry": false,
+      "analytical": "And when [the] men of Israel who [were] on [the] other-side of the valley and who [were] on [the] other-side of the Jordan saw that [the] men of Israel had fled and that Saul and his sons had died, they abandoned the cities and fled; and [the] Philistines came and dwelt in them.",
+      "literary": "When the Israelites dwelling across the valley and beyond the Jordan saw that Israel’s men had fled and that Saul and his sons had fallen, they deserted their towns and ran off. The Philistines marched in and settled there.",
+      "dynamic": "When the Israelites living across the valley and on the other side of the Jordan saw that Israel’s army had fled and that Saul and his sons were dead, they abandoned their towns and ran for safety. Then the Philistines moved in and occupied them.",
+      "exegetical_note": "CRITICAL OSHB HOMOGRAPH GLOSS OVERRIDE: Qal wayyiqtol וַיַּעַזְבוּ is עָזַב I (H5800a, ‘abandoned / forsook,’ Swete LXX [B] καταλείπουσιν)—strictly overriding the erroneous automated homograph gloss ‘restore; repair’ (עָזַב II, as in 30:13)! Geographically, בְּעֵבֶר הָעֵמֶק (‘on the far side of the [Jezreel] valley,’ i.e., northern Jezreel/lower Galilee) and בְּעֵבֶר הַיַּרְדֵּן (‘on the side/beyond the Jordan,’ the Beth-shan/Jordan Valley corridor) fell immediately under Philistine control, splitting Israel’s territory in two. Compare parallel 1 Chr 10:7, which shortens the geographic phrase simply to אֲשֶׁר בָּעֵמֶק (‘who were in the valley’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1SA-31-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass on the next-day, when [the] Philistines came to strip the slain, that they found Saul and his three sons fallen on Mount Gilboa.",
+      "literary": "The following day, when the Philistines arrived to strip the corpses of the slain, they discovered Saul and his three sons fallen on Mount Gilboa.",
+      "dynamic": "The next day, when the Philistines returned to strip the dead of their valuables, they discovered the bodies of Saul and his three sons lying on Mount Gilboa.",
+      "exegetical_note": "WLC paragraph start (second of 2 in ch. 31) opening the epilogue of desecration and courageous loyalty. Strictly overrides the automated OSHB homograph gloss ‘profaned’ on הַחֲלָלִים (חָלָל I H2491a, ‘the slain / battle dead,’ as in v. 1; Swete LXX [B] τοὺς νεκρούς ‘the dead’). Piel infinitive לְפַשֵּׁט (פָּשַׁט H6584, ‘to strip [corpses of armor and valuables]’) reflects routine ancient Near Eastern battlefield looting. Compare parallel 1 Chr 10:8 (which reads simply ‘his sons’ without ‘three’). Swete LXX (B) renders בְּהַר הַגִּלְבֹּעַ plural as ἐπὶ τὰ ὄρη Γελβοῦε (‘upon the mountains of Gilboa’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1SA-31-P2",
+      "is_poetry": false,
+      "analytical": "And they cut-off his head and stripped-off his armor [weapons], and they sent [messengers] throughout [the] land of [the] Philistines round-about to herald-good-news [in the] house of their idols and [to] the people.",
+      "literary": "They severed his head, stripped away his armor, and dispatched messengers across all Philistine territory to herald glad news in the house of their idols and among their people.",
+      "dynamic": "They cut off Saul’s head and stripped off his armor. Then they sent messengers throughout Philistine territory to announce the triumph in the temples of their idols and among their people.",
+      "exegetical_note": "Strictly overrides THREE automated OSHB gloss traps: רֹאשׁוֹ (‘Rôsh’ → his head, H7218), בֵּית (‘between’ → house/temple of, H1004), and הָעָם (‘kinsman’ → the people, H5971). SWETE LXX (B) CORRUPTION: Reads καὶ ἀποστρέφουσιν αὐτὸν (‘and they turned him back’) instead of MT וַיִּכְרְתוּ אֶת־רֹאשׁוֹ (‘and they cut off his head’), clearly an internal textual slip since parallel 1 Chr 10:9 explicitly confirms decapitation (וַיִּשְׂאוּ אֶת־רֹאשׁוֹ ‘and they carried away his head’). Note the bitter theological irony of Piel infinitive לְבַשֵּׂר (בָּשַׂר H1319, ‘to herald glad tidings’; Swete εὐαγγελίζοντες ‘evangelizing’!), directly echoed in David’s anguished elegy at 2 Sam 1:20 (‘Do not tell it in Gath; do not herald glad tidings [אַל־תְּבַשְּׂרוּ] in the streets of Ashkelon!’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1SA-31-P2",
+      "is_poetry": false,
+      "analytical": "And they put his armor [in the] house of Ashtaroth, and his corpse they fastened to [the] wall of Beth-shan.",
+      "literary": "His armor they deposited inside the temple of Ashtaroth; his corpse they pinned against the wall of Beth-shan.",
+      "dynamic": "They placed his armor as a trophy in the temple of Ashtaroth and fastened his headless body to the wall of Beth-shan.",
+      "exegetical_note": "Strictly overrides automated OSHB gloss traps ‘between’ on בֵּית (H1004, ‘house/temple of’) and ‘place of quiet’ on toponym בֵּית שָׁן (H1052, ‘Beth-shan’—the contracted spelling here and in v. 12 for the strategic fortress city of Beth-shean overlooking the junction of the Jezreel and Jordan valleys, Josh 17:11; Swete LXX [B] Βαιθέμ here, Βαιθσάμ in v. 12). עַשְׁתָּרוֹת (‘Ashtaroth,’ H6252; Swete Ἀσταρτεῖον ‘temple of Astarte’) names the Canaanite/Philistine fertility and war goddess Ashtoreth/Astarte, whose shrine was likely excavated at Beth-shan itself (compare parallel 1 Chr 10:10, which generalizes to ‘the temple of their gods’ and adds that they fastened Saul’s skull [גֻּלְגָּלְתּוֹ] in the temple of Dagon!). Verb תָּקְעוּ (תָּקַע H8628, ‘drove in / fastened / pinned’) depicts the public display of the king’s mutilated body (and his sons’ bodies, v. 12) as a brutal trophy of war."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1SA-31-P2",
+      "is_poetry": false,
+      "analytical": "Now [the] inhabitants of Jabesh-gilead heard concerning him what [the] Philistines had done to Saul.",
+      "literary": "When the citizens of Jabesh-gilead got word of what the Philistines had inflicted upon Saul,",
+      "dynamic": "When the people of Jabesh-gilead heard what the Philistines had done to Saul,",
+      "exegetical_note": "Profound structural inclusio closing the entire arc of Saul’s kingship: Saul’s very first heroic triumph as king had been his lightning all-night rescue of יָבֵישׁ גִּלְעָד (‘Jabesh-gilead,’ H3003 + H1568, in Transjordan east of the Jordan River) from Nahash the Ammonite (1 Sam 11:1–11). Thirty-plus years later, the grateful citizens of Jabesh-gilead repay that debt of covenant loyalty with their own daring all-night raid (v. 12). Note idiom וַיִּשְׁמְעוּ אֵלָיו (‘heard concerning him,’ omitted in Swete LXX [B] and parallel 1 Chr 10:11)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1SA-31-P2",
+      "is_poetry": false,
+      "analytical": "Then every man of valor [strength] arose, and they walked all the night and took [the] corpse of Saul and [the] corpses of his sons from [the] wall of Beth-shan; and they came to Jabesh and burned them there.",
+      "literary": "every warrior of valor rose up, traveled through the night, and reclaimed Saul’s corpse and the corpses of his sons from the wall of Beth-shan. Returning to Jabesh, they burned them there.",
+      "dynamic": "all their valiant warriors set out, marched through the entire night, and recovered the bodies of Saul and his sons from the wall of Beth-shan. They carried them back to Jabesh and burned the bodies there.",
+      "exegetical_note": "Strictly overrides automated OSHB gloss trap ‘Leb Qamay’ on וַיָּקוּמוּ (קוּם H6965, ‘and they arose’). Locked glossary phrase כָּל־אִישׁ חַיִל (H2428, ‘every man of valor / all the valiant warriors,’ Swete LXX [B] πᾶς ἀνὴρ δυνάμεως). Crossing the Jordan River and marching roughly 10–12 miles each way under cover of night into enemy-occupied Beth-shan to retrieve the desecrated corpses represents an extraordinary act of courage. NOTABLE PARALLEL & TEXTUAL DIFFERENCES: (1) MT records וַיִּשְׂרְפוּ אֹתָם שָׁם (‘and they burned them there’—rare in Israelite burial practice, likely done to purify the severely mutilated or decomposed flesh while preserving the bones for honorable burial in v. 13; compare Amos 6:10), whereas parallel 1 Chr 10:12 omits the burning altogether! (2) Swete LXX (B) mentions only ‘the body of Saul and the body of Jonathan his son’ (singular), whereas MT and 1 Chr 10:12 include all three fallen sons."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1SA-31-P2",
+      "is_poetry": false,
+      "analytical": "And they took their bones and buried [them] under the tamarisk-tree in Jabesh, and they fasted seven days.",
+      "literary": "Then they collected their bones, buried them beneath the tamarisk tree at Jabesh, and kept a fast for seven days.",
+      "dynamic": "Then they gathered their bones, buried them beneath the tamarisk tree in Jabesh, and fasted for seven days in mourning.",
+      "exegetical_note": "Final verse of 1 Samuel—closing the entire book in hushed, dignified mourning without a single spoken word! Burial תַחַת־הָאֶשֶׁל (‘under the tamarisk tree,’ אֵשֶׁל H815, cf. Gen 21:33) strikes an unforgettable literary chord with 22:6, where Saul held court ‘under the tamarisk tree on the height at Gibeah.’ Parallel 1 Chr 10:12 reads תַּחַת הָאֵלָה (‘under the terebinth/oak’), while Swete LXX (B) misreads אֵשֶׁל as ἄρουραν (‘arable field’). Seven days of fasting (שִׁבְעַת יָמִים, cf. Gen 50:10; 2 Sam 1:12) marks Israel’s solemn period of mourning; David will soon commend Jabesh-gilead for this act of steadfast loyalty (2 Sam 2:4–7) and later transfer the bones of Saul and Jonathan to Kish’s ancestral tomb at Zela (2 Sam 21:12–14). SWETE LXX (B) BOUNDARY NOTE: Swete’s 1 Kingdoms 31:13 appends the opening sentence of 2 Samuel (2 Sam 1:1, ‘And it came to pass after Saul died…’) directly onto the end of 31:13, reflecting the original scroll unity of Samuel before its later division into two books."
+    }
+  ]
+}

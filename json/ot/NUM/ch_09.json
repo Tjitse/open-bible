@@ -1,0 +1,236 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 9,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-09-P1",
+      "title": "The Passover Celebrated at Sinai",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "NUM-09-P2",
+      "title": "The Provision of the Second Passover",
+      "start_verse": 6,
+      "end_verse": 14
+    },
+    {
+      "id": "NUM-09-P3",
+      "title": "The Cloud and Fire Guiding Israel",
+      "start_verse": 15,
+      "end_verse": 23
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-09-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses in [the] wilderness of Sinai, in the second year after their going-out from [the] land of Egypt, in the first month, saying:",
+      "literary": "Yahweh spoke to Moses in the wilderness of Sinai, in the first month of the second year after they had come out of the land of Egypt, saying:",
+      "dynamic": "In the first month of the second year after the Israelites left the land of Egypt, Yahweh spoke to Moses in the wilderness of Sinai and said:",
+      "exegetical_note": "WLC opens Numbers 9 with a paragraph start flashing back one month chronologically before Num 1:1 (which took place on Year 2, Month 2, Day 1): Month 1 of Year 2 is the very month the Tabernacle was erected (Exod 40:17), illustrating the Torah’s topical rather than strictly chronological arrangement as it sets the Passover and guiding cloud directly before Israel’s departure from Sinai (ch. 10). OSHB OVERRIDE: בְמִדְבַּר (מִדְבָּר H4057a, ‘wilderness’) prints erroneous homograph gloss H4057b (‘mouth’). CHAPTER AUDIT: Numbers 9 contains 23 prose verses (0 poetic), 354 WLC tokens, strictly 17× H3068 (יְהוָה at vv. 1, 5, 7, 8, 9, 10, 13, 14, 18 [2×], 19, 20 [2×], 23 [4×]), 0× H430 (אֱלֹהִים), 0 Masoretic Ketiv/Qere pairs, 3 WLC paragraph starts (vv. 1, 9, 15), 1 Masoretic punctum extraordinarium (9:10 רְחֹקָהׄ), and 1 OSHB Sp1cp→3ms mis-tag (9:12 מִמֶּנּוּ). VERIFIED QUMRAN DSS BOUNDS FOR NUMBERS 9: 4QLev-Numᵃ (4Q23, DJD XII, Proto-MT) is strictly extant ONLY at 9:3–10 and 9:19–20; 4QNumᵇ (4Q27) is completely lacunose across Numbers 8–9 (beginning only at 11:31); zero Qumran scrolls survive at 9:1–2, 11–18, or 21–23."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-09-P1",
+      "is_poetry": false,
+      "analytical": "“Let [the] sons of Israel keep [perform] the Passover at its appointed-time.",
+      "literary": "“Let the people of Israel keep the Passover at its appointed time.",
+      "dynamic": "“Have the Israelites celebrate the Passover at its appointed time.",
+      "exegetical_note": "Jussive Qal yiqtol וְיַעֲשׂוּ (עָשָׂה H6213, ‘let them keep / observe’) commands the first annual anniversary observance of locked הַפָּסַח (פֶּסַח H6453, ‘the Passover,’ pausal form; Swete LXX τὸ πάσχα) at locked בְּמוֹעֲדוֹ (מוֹעֵד H4150, ‘its appointed time,’ echoed in vv. 3, 7, 13). Swete LXX adds imperative Εἰπόν (‘Say’) at the opening (Εἰπὸν καὶ ποιείτωσαν ‘Speak and let them keep’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-09-P1",
+      "is_poetry": false,
+      "analytical": "On [the] fourteenth day in this month, between the two evenings, you [pl.] shall keep it at its appointed-time; according to all its statutes and according to all its ordinances [rules] you [pl.] shall keep it.”",
+      "literary": "On the fourteenth day of this month, at twilight, you shall keep it at its appointed time; according to all its statutes and all its ordinances you shall keep it.”",
+      "dynamic": "Celebrate it at its appointed time—at twilight on the fourteenth day of this month—following all its statutes and regulations.”",
+      "exegetical_note": "Reaffirms the exact Exodus calendar and liturgy (Exod 12:6, 14, 43–49): dual temporal idiom בֵּין הָעֲרְבַּיִם (literally ‘between the two evenings,’ locked ‘at twilight’ in OLV/ODV matching Exod 12:6; Swete LXX πρὸς ἑσπέραν ‘toward evening’) paired with the comprehensive legal doublet כְּכָל־חֻקֹּתָיו וּכְכָל־מִשְׁפָּטָיו (locked חֻקָּה H2708 ‘statutes’ + מִשְׁפָּט H4941 ‘ordinances / regulations’). SWETE LXX VARIANT: Swete LXX clarifies בַּחֹדֶשׁ הַזֶּה (‘in this month’) as τοῦ μηνὸς τοῦ πρώτου (‘of the first month’), shifts both 2mp verbs תַּעֲשׂוּ to 2ms ποιήσεις, and renders both legal nouns in the singular (τὸν νόμον ... τὴν σύνκρισιν). VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23, DJD XII) begins its first extant Numbers 9 range here (9:3–10)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-09-P1",
+      "is_poetry": false,
+      "analytical": "So Moses spoke to [the] sons of Israel to keep the Passover.",
+      "literary": "So Moses told the people of Israel to keep the Passover.",
+      "dynamic": "So Moses instructed the Israelites to celebrate the Passover.",
+      "exegetical_note": "Concise seven-token compliance transition (וַיְדַבֵּר מֹשֶׁה ... לַעֲשֹׂת הַפָּסַח; Swete LXX καὶ ἐλάλησεν Μωυσῆς τοῖς υἱοῖς Ἰσραὴλ ποιῆσαι τὸ πάσχα) bridging Yahweh’s command (vv. 2–3) to Israel’s obedience at Sinai (v. 5). 4QLev-Numᵃ (4Q23) is extant here (9:3–10)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-09-P1",
+      "is_poetry": false,
+      "analytical": "And they kept the Passover in the first [month], on [the] fourteenth day of the month, between the two evenings, in [the] wilderness of Sinai; according to all that YHWH had commanded Moses, so [the] sons of Israel did.",
+      "literary": "And they kept the Passover in the first month, on the fourteenth day of the month, at twilight, in the wilderness of Sinai; according to all that Yahweh had commanded Moses, so the people of Israel did.",
+      "dynamic": "And they celebrated the Passover in the wilderness of Sinai at twilight on the fourteenth day of the first month. The Israelites did everything just as Yahweh had commanded Moses.",
+      "exegetical_note": "TWO OSHB OVERRIDES: בְּמִדְבַּר (H4057a, ‘wilderness’) prints ‘mouth,’ and כֵּן (H3651, ‘so / thus’) prints ‘forasmuch as.’ Records the sole Passover explicitly narrated during Israel’s forty-year wilderness era (the next recorded celebration takes place at Gilgal after crossing the Jordan, Josh 5:10). SWETE LXX DIFFERENCE: Swete LXX renders בָּרִאשׁוֹן (‘in the first [month]’) as participle ἐναρχομένου (‘as it began’) and omits בֵּין הָעַרְבַּיִם (‘between the two evenings / at twilight’). 4QLev-Numᵃ (4Q23) is extant here (9:3–10)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-09-P2",
+      "is_poetry": false,
+      "analytical": "Now there were men who were unclean through [a] dead-body [lit. soul] of a human, so that they were not able to keep the Passover on that day; and they drew-near before Moses and before Aaron on that day.",
+      "literary": "Now some men had become unclean through a dead body, so they could not keep the Passover on that day; and they approached Moses and Aaron that same day.",
+      "dynamic": "However, some men were ceremonially unclean because they had come into contact with a dead body, so they could not celebrate the Passover on that day. They came before Moses and Aaron that very day",
+      "exegetical_note": "Opens Pericope 2 (vv. 6–14), the legal precedent establishing the Second Passover (Pesach Sheni). Impersonal 3ms וַיְהִי אֲנָשִׁים (‘Now there were certain men’; Swete LXX Καὶ παρεγένοντο οἱ ἄνδρες ‘And the men came forward’) introduces men disqualified by locked ritual impurity: טְמֵאִים לְנֶפֶשׁ אָדָם (טָמֵא H2931 + נֶפֶשׁ H5315 + אָדָם H120, literally ‘unclean through the dead person/body of a human,’ matching Lev 21:1, 11; Num 5:2; 6:6; Swete LXX ἀκάθαρτοι ἐπὶ ψυχῇ ἀνθρώπου). Contact with a human corpse incurred seven-day uncleanness (detailed in Num 19:11–19), barring participation in sacred meals (Lev 7:20–21)—yet their conscientious appeal reflects earnest devotion rather than willful neglect. 4QLev-Numᵃ (4Q23) is extant here (9:3–10)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-09-P2",
+      "is_poetry": false,
+      "analytical": "And those men said to him, “We [are] unclean through [a] dead-body of a human; why should we be kept-back [diminished] from bringing-near [presenting] the offering of YHWH at its appointed-time in [the] midst of [the] sons of Israel?”",
+      "literary": "Those men said to him, “We are unclean because of a dead body. Why should we be held back from presenting Yahweh’s offering at its appointed time among the people of Israel?”",
+      "dynamic": "and said to Moses, “We are ceremonially unclean because of a dead body, but why should we be excluded from presenting Yahweh’s offering at its appointed time along with the rest of the Israelites?”",
+      "exegetical_note": "Notice singular אֵלָיו (‘to him,’ addressing Moses as chief mediator although both Moses and Aaron stood present in v. 6). Emotive Niphal yiqtol נִגָּרַע (גָּרַע H1639, ‘be diminished / kept back / deprived’; Swete LXX μὴ οὖν ὑστερήσωμεν ‘let us not fall short’; echoed later in the legal petition of Zelophehad’s daughters, Num 27:4) pairs with cognate cultic idiom הַקְרִב אֶת־קָרְבַּן יְהוָה (Hiphil קָרַב H7126 + locked קָרְבָּן H7133, ‘presenting the offering of Yahweh’; Swete LXX προσενέγκαι τὸ δῶρον Κυρίῳ), explicitly categorizing the Passover lamb as a sacred offering to Yahweh. 4QLev-Numᵃ (4Q23) is extant here (9:3–10)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-09-P2",
+      "is_poetry": false,
+      "analytical": "And Moses said to them, “Stand [wait], and let me hear what YHWH will command concerning you.”",
+      "literary": "Moses answered them, “Wait here, and let me hear what Yahweh commands concerning you.”",
+      "dynamic": "Moses answered them, “Wait here while I listen for what Yahweh commands concerning you.”",
+      "exegetical_note": "Qal imperative עִמְדוּ (עָמַד H5975, ‘Stand / Wait’; Swete LXX Στῆτε αὐτοῦ ‘Stand right here’) plus cohortative וְאֶשְׁמְעָה (שָׁמַע H8085, ‘and let me hear’) inaugurates the first of four landmark Pentateuchal case-law episodes in Numbers (9:8; 15:34; 27:5; 36:5; cf. Lev 24:12) where an unforeseen pastoral circumstance arises and Moses refuses to invent legislation independently, waiting instead for Yahweh’s direct judicial oracle. 4QLev-Numᵃ (4Q23) is extant here (9:3–10)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-09-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Yahweh spoke to Moses, saying:",
+      "dynamic": "Then Yahweh spoke to Moses and said:",
+      "exegetical_note": "Second WLC paragraph start in Numbers 9, introducing Yahweh’s permanent statutory ruling for the Second Passover (vv. 9–14). Standard five-token divine speech formula (Swete LXX Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων). 4QLev-Numᵃ (4Q23) is extant here (9:3–10)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-09-P2",
+      "is_poetry": false,
+      "analytical": "“Speak to [the] sons of Israel, saying, ‘Any man [lit. a man, a man], if he becomes unclean through [a] dead-body or [is] on a distant journey, [among] you or [among] your generations, he shall still keep a Passover to YHWH.",
+      "literary": "“Speak to the people of Israel and say: ‘If any of you or of your future generations is unclean because of a dead body or is away on a distant journey, he shall still keep a Passover to Yahweh.",
+      "dynamic": "“Tell the Israelites, ‘If any one of you or of your descendants is ceremonially unclean because of a dead body, or is away on a distant journey, they must still celebrate the Passover to Yahweh.",
+      "exegetical_note": "OSHB OVERRIDE (2×): Both tokens of אוֹ (H176, ‘or’) print erroneous homograph gloss ‘desire.’ Distributive reduplication אִישׁ אִישׁ (‘any man / anyone’) broadens the ruling beyond the immediate wilderness petitioners (לָכֶם) to all future generations (לְדֹרֹתֵיכֶם) and adds a second qualifying circumstance: being on a distant journey (בְדֶרֶךְ רְחֹקָהׄ). MASORETIC PUNCTUM EXTRAORDINARIUM (רְחֹקָהׄ, TOKEN 14): WLC preserves a supralinear Masoretic dot (U+05C4, punctum extraordinarium) above the final letter ה of רְחֹקָהׄ—one of ten famed dotted passages (puncta extraordinaria) in the Torah (and one of only two in Num 1–12 alongside 3:39 וְׄאַׄהֲׄרֹׄןׄ). Classical rabbinic tradition (m. Pesahim 9:2; Sifre Num 69) interpreted this scribal mark as teaching that even a relatively modest distance beyond the threshold of the sanctuary court—or a person ritually ‘far’ (רָחוֹק)—qualifies for the Second Passover, while textual scholars note such dots originally signaled ancient scribal scrutiny over the letter or word. Swete LXX supplies ἀνθρώπου after ψυχῇ (harmonizing with vv. 6–7) and renders בְדֶרֶךְ רְחֹקָהׄ as ἐν ὁδῷ μακράν. 4QLev-Numᵃ (4Q23) concludes its first extant Numbers 9 range here (9:3–10; lacunose across 9:11–18)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-09-P2",
+      "is_poetry": false,
+      "analytical": "In the second month, on [the] fourteenth day, between the two evenings, they shall keep it; with unleavened-bread and bitter-herbs they shall eat it.",
+      "literary": "On the fourteenth day of the second month, at twilight, they shall keep it; with unleavened bread and bitter herbs they shall eat it.",
+      "dynamic": "They are to celebrate it at twilight on the fourteenth day of the second month, and eat the Passover meal with unleavened bread and bitter herbs.",
+      "exegetical_note": "OSHB OVERRIDE: Preposition עַל (H5921, here associative ‘with / together with,’ matching Exod 12:8; Swete LXX ἐπ᾽ ἀζύμων καὶ πικρίδων) prints ‘forasmuch as.’ Institutes the Second Passover (Pesach Sheni) exactly one lunar month later—on the fourteenth day of the second month (Iyyar) at twilight (בֵּין הָעַרְבַּיִם)—preserving the core Exodus meal elements: locked מַצּוֹת (H4682, ‘unleavened bread’) and מְרֹרִים (H4844, ‘bitter herbs,’ Exod 12:8). King Hezekiah later invoked this very statute to celebrate a national second-month Passover for the whole kingdom (2 Chr 30:2–3, 15)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-09-P2",
+      "is_poetry": false,
+      "analytical": "They shall not leave-over any of it until morning, nor shall they break a bone in it; according to all [the] statute of the Passover they shall keep it.",
+      "literary": "None of it shall be left until morning, nor shall they break any bone in it; they shall observe it according to every statute of the Passover.",
+      "dynamic": "They must not leave any of it until morning, and they must not break any of its bones. When they celebrate the Passover, they must follow every regulation for it.",
+      "exegetical_note": "CRITICAL OSHB MORPHOLOGICAL CORRECTION (TOKEN 3 מִמֶּנּוּ): OSHB mis-tags מִמֶּנּוּ (H4480) as 1cp suffix (HR/Sp1cp, ‘from us’), whereas context, Exod 12:10 (identical homographic form), and Swete LXX (ἀπ᾽ αὐτοῦ, ‘of it’) prove it is 3ms (HR/Sp3ms, ‘any of it,’ referring to the Passover sacrifice). Combines two signature Exodus Passover commands—leaving none until dawn (Exod 12:10) and keeping the animal’s skeleton unbroken (וְעֶצֶם לֹא יִשְׁבְּרוּ־בוֹ, Exod 12:46; cf. Ps 34:21 [Eng 34:20]; Swete LXX καὶ ὀστοῦν οὐ συντρίψουσιν ἀπ᾽ αὐτοῦ)—the latter explicitly cited as fulfilled in the crucifixion of Jesus in John 19:36 (Ὀστοῦν οὐ συντριβήσεται αὐτοῦ). Locked term חֻקַּת הַפֶּסַח (H2708 + H6453, ‘statute of the Passover’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-09-P2",
+      "is_poetry": false,
+      "analytical": "But the man who [is] clean and was not on a journey, yet refrains from keeping the Passover, that person [lit. soul] shall be cut-off from his kin [people], because [the] offering of YHWH he did not bring-near [present] at its appointed-time; that man shall bear his sin.",
+      "literary": "Yet the man who is clean and not on a journey, who neglects to keep the Passover, shall be cut off from his kin; because he did not present Yahweh’s offering at its appointed time, that man shall bear his sin.",
+      "dynamic": "But anyone who is ceremonially clean and not away on a journey, yet neglects to celebrate the Passover, must be cut off from their people. Because they failed to present Yahweh’s offering at its appointed time, that person will bear the consequences of their sin.",
+      "exegetical_note": "Balances the gracious Second Passover accommodation (vv. 10–12) with a stern sanction against willful neglect by anyone who is ritually clean (locked טָהוֹר H2889) and at home (וּבְדֶרֶךְ לֹא־הָיָה; Swete LXX harmonizes with v. 10 by adding μακρᾷ ‘on a distant journey’). Invokes the solemn Priestly karet formula וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מֵעַמֶּיהָ (locked Niphal כָּרַת H3772 ‘be cut off’ + נֶפֶשׁ H5315 ‘person/soul’ + Pentateuchal Qere Perpetuum הַהִוא [written ההוא, pointed 3fs agreeing with feminine נֶפֶשׁ] + plural מֵעַמֶּיהָ H5971 ‘from his/her kin/people,’ cf. Gen 17:14; Exod 12:15, 19; Swete LXX ἐξολεθρευθήσεται ἡ ψυχὴ ἐκείνη ἐκ τοῦ λαοῦ αὐτῆς). Closes with the judicial responsibility formula חֶטְאוֹ יִשָּׂא (חֵטְא H2399 + נָשָׂא H5375, ‘bear his sin / bear the guilt and penalty of his sin’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-09-P2",
+      "is_poetry": false,
+      "analytical": "And if a sojourner [resident-alien] sojourns with you and would keep a Passover to YHWH, according to [the] statute of the Passover and according to its ordinance [rule], so he shall do; one statute shall be for you, both for the sojourner and for [the] native of the land.’”",
+      "literary": "If a sojourner resides among you and desires to keep the Passover to Yahweh, he shall do so according to the statute and ordinance of the Passover. One statute shall apply to you, both to the sojourner and to the native-born of the land.’”",
+      "dynamic": "If a resident alien living among you wants to celebrate the Passover to Yahweh, they must follow the exact statute and regulation of the Passover. The very same statute applies equally to you, both to the resident alien and to the native-born of the land.’”",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) Qal yiqtol יָגוּר (גּוּר H1481a, ‘sojourns / resides as a resident alien’) prints erroneous homograph gloss H1481c (‘dread; be afraid; stand in awe’); (2) כֵּן (H3651, ‘so / thus’) prints ‘forasmuch as.’ Directly echoes Exod 12:48–49 in affirming legal equality in worship between locked גֵּר (H1616, ‘sojourner / resident alien’; Swete LXX προσήλυτος ‘proselyte,’ adding ἐν τῇ γῇ ὑμῶν ‘in your land’) and אֶזְרַח הָאָרֶץ (H249 + H776, ‘native of the land’; Swete LXX τῷ αὐτόχθονι τῆς γῆς). Note standard generalized masculine 3ms verb יִהְיֶה with feminine subject חֻקָּה אַחַת (‘there shall be one statute,’ matching Exod 12:49 תּוֹרָה אַחַת יִהְיֶה; circumcision as the entry prerequisite is presupposed from Exod 12:48)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-09-P3",
+      "is_poetry": false,
+      "analytical": "Now on [the] day of setting-up [erecting] the dwelling-place [tabernacle], the cloud covered the dwelling-place [tabernacle], [namely] the tent of the testimony; and in the evening it would be over the dwelling-place [tabernacle] like an appearance of fire until morning.",
+      "literary": "On the day that the tabernacle was set up, the cloud covered the tabernacle, the tent of the testimony. And from evening until morning it was over the tabernacle like the appearance of fire.",
+      "dynamic": "On the day the tabernacle—the tent of the testimony—was set up, the cloud covered it. Every evening until morning, the cloud over the tabernacle took on the appearance of fire.",
+      "exegetical_note": "Third WLC paragraph start in Numbers 9, opening the meditative portrayal of the guiding cloud and fire (vv. 15–23) that directly expands the climactic closing verses of Exodus (Exod 40:17, 34–38) right before Israel marches from Sinai in ch. 10. TWO CRITICAL OSHB OVERRIDES: (1) Hiphil infinitive construct הָקִים (קוּם H6965, impersonal active ‘setting up / when it was set up’) prints cipher gloss ‘Leb Qamay’; (2) עַל (H5921, ‘over / upon’) prints ‘forasmuch as.’ Explicative preposition לְ in לְאֹהֶל הָעֵדֻת (‘namely, the tent of the testimony,’ H168 + locked H5715; Swete LXX τὸν οἶκον τοῦ μαρτυρίου ‘the house of the testimony’) identifies locked הַמִּשְׁכָּן (‘the tabernacle’) as the shrine enclosing the covenant tablets. Note the aspect shift from punctual Piel qatal כִּסָּה (‘covered,’ on erection day) to habitual Qal yiqtol יִהְיֶה (‘would be,’ night after night; Swete LXX imperfect ἦν) with כְּמַרְאֵה־אֵשׁ (‘like the appearance of fire,’ H4758 + H784)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-09-P3",
+      "is_poetry": false,
+      "analytical": "So it was continually: the cloud would cover it, and [an] appearance of fire by night.",
+      "literary": "So it was continually: the cloud covered it, and the appearance of fire by night.",
+      "dynamic": "This is how it remained continually: the cloud covered the tabernacle, and at night it looked like fire.",
+      "exegetical_note": "OSHB OVERRIDE: כֵּן (H3651, ‘so / thus’) prints ‘forasmuch as.’ Adverbial noun תָמִיד (H8548, ‘continually / always’; Swete LXX διὰ παντός) paired with habitual yiqtols יִהְיֶה and יְכַסֶּנּוּ (Piel כָּסָה H3680 + 3ms ‘would cover it’) affirms the unbroken continuity of Yahweh’s visible presence throughout the wilderness journey (echoing Exod 13:21–22; 40:38). SWETE LXX PLUS: Swete LXX inserts ἡμέρας (‘by day’) after ἐκάλυπτεν αὐτήν to balance τὴν νύκτα (‘by night’) explicitly."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-09-P3",
+      "is_poetry": false,
+      "analytical": "And whenever [lit. according to the measure of] the cloud was lifted-up from over the tent, then afterward [the] sons of Israel would set-out; and in [the] place where the cloud settled there, there [the] sons of Israel would encamp.",
+      "literary": "And whenever the cloud lifted from over the tent, after that the people of Israel set out; and in the place where the cloud settled down, there the people of Israel encamped.",
+      "dynamic": "Whenever the cloud lifted from above the tent, the Israelites would break camp and set out; and wherever the cloud settled, there the Israelites would make camp.",
+      "exegetical_note": "TWO OSHB OVERRIDES: מֵעַל (עַל H5921, ‘from over / above’) and כֵּן (H3651, in וְאַחֲרֵי־כֵן ‘afterward’) both print ‘forasmuch as.’ Directly echoes Exod 40:35–37: conjunction וּלְפִי (literally ‘and at the mouth/measure of,’ פֶּה H6310, cleverly anticipating the sevenfold refrain עַל־פִּי יְהוָה ‘at the mouth/command of Yahweh’ across vv. 18–23!) governs Niphal infinitive construct הֵעָלֹת (עָלָה H5927, ‘being lifted up’). Pairs Israel’s two core wilderness verbs—יִסְעוּ (נָסַע H5265, literally ‘pull up tent pegs,’ hence ‘set out / break camp’) and יַחֲנוּ (חָנָה H2583, ‘encamp’)—around locked verb יִשְׁכָּן (שָׁכַן H7931, ‘settled / abode,’ the verbal root of מִשְׁכָּן ‘tabernacle’; Swete LXX ἔστη ‘stood’ here, shifting to σκιάζει ‘overshadows’ in vv. 18 and 22)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-09-P3",
+      "is_poetry": false,
+      "analytical": "At [the] mouth [command] of YHWH [the] sons of Israel would set-out, and at [the] mouth [command] of YHWH they would encamp; all [the] days that the cloud settled over the dwelling-place [tabernacle], they would remain-encamped.",
+      "literary": "At the command of Yahweh the people of Israel set out, and at the command of Yahweh they encamped. As long as the cloud settled over the tabernacle, they remained encamped.",
+      "dynamic": "At Yahweh’s command the Israelites set out, and at Yahweh’s command they made camp. As long as the cloud stayed over the tabernacle, they remained in camp.",
+      "exegetical_note": "DOUBLE DIVINE NAME: Contains 2× H3068 (opening the deliberate sevenfold refrain עַל־פִּי יְהוָה ‘at the mouth/command of Yahweh’ across vv. 18 [2×], 20 [2×], and 23 [3×]). OSHB OVERRIDE (3×): All three tokens of עַל (H5921, ‘at / over’) print ‘forasmuch as.’ Idiom עַל־פִּי יְהוָה (פֶּה H6310, literally ‘upon the mouth of Yahweh’; Swete LXX διὰ προστάγματος Κυρίου ‘by the command of the Lord’) equates the cloud’s visible rising and settling with Yahweh’s direct spoken word. SWETE LXX REVERSAL: Swete LXX reverses the opening verb pair to παρεμβαλοῦσιν ... ἀπαροῦσιν (‘they shall encamp ... they shall set out,’ harmonizing with the order of vv. 20 and 23) and renders יִשְׁכֹּן (‘settled’) as σκιάζει (‘overshadows,’ echoing Exod 40:35 LXX ἐπεσκίαζεν)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-09-P3",
+      "is_poetry": false,
+      "analytical": "And when the cloud lingered [prolonged] over the dwelling-place [tabernacle] many days, then [the] sons of Israel would keep the charge [guard-duty] of YHWH and would not set-out.",
+      "literary": "Even when the cloud lingered over the tabernacle for many days, the people of Israel kept the charge of Yahweh and did not set out.",
+      "dynamic": "Even when the cloud lingered over the tabernacle for many days, the Israelites fulfilled their duty to Yahweh and did not break camp.",
+      "exegetical_note": "TWO OSHB OVERRIDES: עַל (H5921, ‘over’) prints ‘forasmuch as,’ and רַבִּים (רַב H7227, ‘many’) prints ‘chief.’ Hiphil infinitive construct וּבְהַאֲרִיךְ (אָרַךְ H748, ‘when it prolonged [its stay] / lingered’; Swete LXX ὅταν ἐφέλκηται) tests Israel’s patience by framing stillness itself as active covenant obedience: וְשָׁמְרוּ ... אֶת־מִשְׁמֶרֶת יְהוָה (locked שָׁמַר H8104 + מִשְׁמֶרֶת H4931, ‘kept the charge / guard duty of Yahweh,’ applying sanctuary watch-keeping language to the entire nation). Swete LXX renders מִשְׁמֶרֶת יְהוָה as τὴν φυλακὴν τοῦ θεοῦ (‘the watch of God’) rather than Κυρίου. VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23, DJD XII) resumes its second extant Numbers 9 range here (9:19–20)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-09-P3",
+      "is_poetry": false,
+      "analytical": "And sometimes [lit. there is when] the cloud would be a few [lit. number of] days over the dwelling-place [tabernacle]; at [the] mouth [command] of YHWH they would encamp, and at [the] mouth [command] of YHWH they would set-out.",
+      "literary": "Sometimes the cloud remained a few days over the tabernacle; at the command of Yahweh they encamped, and at the command of Yahweh they set out.",
+      "dynamic": "Sometimes the cloud stayed over the tabernacle for only a few days; still, at Yahweh’s command they camped, and at Yahweh’s command they set out.",
+      "exegetical_note": "DOUBLE DIVINE NAME: Contains 2× H3068 (3rd and 4th occurrences of the sevenfold עַל־פִּי יְהוָה refrain; Swete LXX varies the Greek rendering as διὰ φωνῆς Κυρίου ‘by the voice of the Lord’ and διὰ προστάγματος Κυρίου ‘by the command of the Lord’). OSHB OVERRIDE (3×): All three tokens of עַל (H5921, ‘over / at’) print ‘forasmuch as.’ Idiomatic existential clause וְיֵשׁ אֲשֶׁר (יֵשׁ H3426 + אֲשֶׁר H834, literally ‘and there is [a time] when’ = ‘sometimes,’ repeated in v. 21) introduces יָמִים מִסְפָּר (literally ‘days of number,’ i.e., ‘a few countable days,’ cf. Gen 34:30; Swete LXX ἡμέρας ἀριθμῷ). 4QLev-Numᵃ (4Q23) concludes its extant Numbers 9 coverage here (lacunose across 9:21–23)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-09-P3",
+      "is_poetry": false,
+      "analytical": "And sometimes [lit. there is when] the cloud would be from evening until morning, and when the cloud was lifted-up in the morning, then they would set-out; or [if it stayed] by day and by night, when the cloud was lifted-up, they would set-out.",
+      "literary": "And sometimes the cloud remained from evening until morning; when the cloud lifted in the morning, they set out; or if it stayed a day and a night, when the cloud lifted, they set out.",
+      "dynamic": "At other times the cloud remained only from evening until morning, and as soon as it lifted in the morning, they set out. Or if it remained a full day and night, whenever the cloud lifted, they broke camp and moved on.",
+      "exegetical_note": "OSHB OVERRIDE: Conjunction אוֹ (H176, ‘or’) prints ‘desire.’ Underscores Israel’s round-the-clock readiness at Sinai: whether the cloud paused only overnight (מֵעֶרֶב עַד־בֹּקֶר) or for a full day-and-night cycle (יוֹמָם וָלַיְלָה), the moment the Niphal weqatal וְנַעֲלָה (‘was lifted up’) signaled departure, Israel marched. SWETE LXX CONDENSATION: Swete LXX omits the closing repeated clause וְנַעֲלָה הֶעָנָן וְנָסָעוּ (‘when the cloud lifted, they set out’), reducing the second half simply to ἡμέρας ἢ νυκτός (‘by day or by night’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-09-P3",
+      "is_poetry": false,
+      "analytical": "Whether two-days, or a month, or days [a longer time], while the cloud lingered over the dwelling-place [tabernacle] to settle upon it, [the] sons of Israel would remain-encamped and would not set-out; but when it was lifted-up, they would set-out.",
+      "literary": "Whether it was two days, or a month, or a longer time, as long as the cloud lingered over the tabernacle, settling upon it, the people of Israel remained encamped and did not set out; but when it lifted, they set out.",
+      "dynamic": "Whether the cloud lingered over the tabernacle for two days, a month, or a full year, the Israelites stayed in camp and did not move on; but as soon as it lifted, they set out.",
+      "exegetical_note": "FIVE OSHB OVERRIDES: All three tokens of אוֹ (H176, ‘whether / or’) print ‘desire,’ and both tokens of עַל (H5921, ‘over / upon’) print ‘forasmuch as.’ Employs an ascending temporal triad—dual יֹמַיִם (‘two days’), חֹדֶשׁ (‘a month’), and idiomatic plural יָמִים (‘a longer time’ or ‘a full year,’ cf. Lev 25:29; 1 Sam 27:7)—to show that neither impatience nor routine governed Israel’s movements. SWETE LXX CONDENSATION: Swete LXX significantly abridges MT here to μηνός, ἡμέρας, πλεοναζούσης τῆς νεφέλης σκιαζούσης ἐπ᾽ αὐτῆς (‘a month, [or] a day, while the cloud lingered overshadowing it’), dropping both ‘two days’ and the final clause וּבְהֵעָלֹתוֹ יִסָּעוּ (‘and when it lifted, they set out’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NUM-09-P3",
+      "is_poetry": false,
+      "analytical": "At [the] mouth [command] of YHWH they would encamp, and at [the] mouth [command] of YHWH they would set-out; the charge [guard-duty] of YHWH they kept, at [the] mouth [command] of YHWH through [the] hand of Moses.",
+      "literary": "At the command of Yahweh they encamped, and at the command of Yahweh they set out. They kept the charge of Yahweh, at the command of Yahweh by the hand of Moses.",
+      "dynamic": "At Yahweh’s command they made camp, and at Yahweh’s command they set out. They faithfully kept the charge of Yahweh, obeying Yahweh’s command given through Moses.",
+      "exegetical_note": "FOURFOLD DIVINE NAME CLIMAX: Contains 4× H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’—tokens 3, 7, 11, and 15), completing both the exact total of 17× H3068 in Numbers 9 and the solemn sevenfold repetition of עַל־פִּי יְהוָה (‘at the mouth/command of Yahweh’) across vv. 18–23. OSHB OVERRIDE (3×): All three tokens of עַל (H5921, ‘at’) print ‘forasmuch as.’ Shifts from habitual yiqtol (יַחֲנוּ, יִסָּעוּ) to summary Qal qatal שָׁמָרוּ (‘they kept’ locked מִשְׁמֶרֶת יְהוָה ‘the charge of Yahweh’), uniting Yahweh’s visible guidance in the cloud with his prophetic word mediated בְּיַד־מֹשֶׁה (‘by the hand of Moses’) as an ideal portrait of faithful readiness just before the wilderness march opens in ch. 10. SWETE LXX CONDENSATION: Swete LXX omits the opening clause עַל־פִּי יְהוָה יַחֲנוּ (‘at the command of Yahweh they encamped’), preserving only three occurrences of Κυρίου in the verse."
+    }
+  ]
+}

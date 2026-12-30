@@ -1,0 +1,104 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 113,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-113-P1",
+      "title": "Praise Yahweh’s Name From Sunrise to Sunset",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "PSA-113-P2",
+      "title": "The Exalted God Who Stoops to Lift the Lowly",
+      "start_verse": 5,
+      "end_verse": 9
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-113-P1",
+      "is_poetry": true,
+      "analytical": "Praise Yah!\nPraise, servants of YHWH,\npraise [the] name of YHWH!",
+      "literary": "Praise Yah!\nGive praise, you servants of Yahweh;\npraise the name of Yahweh!",
+      "dynamic": "Hallelujah!\nOffer praise, you servants of Yahweh;\nlift praise to Yahweh’s name!",
+      "exegetical_note": "Masoretic paragraph start; MT 113:1 = EV 113:1 (Category C untitled hymn, 1:1 MT=EV throughout; Swete 112:1–9 shifts chapter numbering by −1). Opens the Egyptian Hallel (Psalms 113–118), recited liturgically at Israel’s pilgrim feasts—especially Passover (Ps 113–114 before the meal and Ps 115–118 after it). Chapter 113 overview: 9 poetic verses (60 WLC tokens), 6 occurrences of H3068 יְהוָה (vv. 1 [2×], 2, 3, 4, 5), and 2 occurrences of H3050 יָהּ framing the psalm as an inclusio (imperative הַלְלוּ יָהּ in vv. 1 and 9). Override erroneous automated OSHB gloss ‘shine’ on all three occurrences of Piel impv. הַלְלוּ (BDB הָלַל II ‘praise,’ H1984). Per governance lock, imperative הַלְלוּ יָהּ renders ‘Praise Yah!’ in OAV/OLV and ‘Hallelujah!’ in ODV; both occurrences of H3068 יְהוָה are preserved across all tiers. WLC marks a paseq divider after יָהּ. Notice Swete 112:1 (Ἁλληλουιά. Αἰνεῖτε, παῖδες, Κύριον, αἰνεῖτε τὸ ὄνομα αὐτοῦ.) construes Κύριον as direct object of the first verb (‘Praise the Lord, O servants’) rather than Hebrew construct עַבְדֵי יְהוָה (‘servants of Yahweh,’ H5650 + H3068)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-113-P1",
+      "is_poetry": true,
+      "analytical": "May [the] name of YHWH be blessed\nfrom now and until everlasting!",
+      "literary": "May the name of Yahweh be blessed,\nfrom this moment and through all ages!",
+      "dynamic": "May the name of Yahweh be praised and blessed,\nnow and for all eternity!",
+      "exegetical_note": "MT 113:2 = EV 113:2; Swete 112:2 (εἴη τὸ ὄνομα Κυρίου εὐλογημένον ἀπὸ τοῦ νῦν καὶ ἕως τοῦ αἰῶνος·). Third of 6 occurrences of H3068 יְהוָה in ch. 113. Short jussive יְהִי (הָיָה H1961) + Pual passive participle מְבֹרָךְ (בָּרַךְ H1288) invokes perpetual doxology over שֵׁם יְהוָה (‘the name of Yahweh,’ H8034, echoing Job 1:21 and answered by מֵעַתָּה וְעַד־עוֹלָם ‘from now and forevermore,’ H6258 + H5704 + H5769, a cadence repeated in Ps 115:18; 121:8; 125:2; 131:3)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-113-P1",
+      "is_poetry": true,
+      "analytical": "From [the] rising-place of [the] sun until its going-in [setting],\nto-be-praised [is the] name of YHWH!",
+      "literary": "From sunrise to the sun’s going down,\nYahweh’s name deserves all praise!",
+      "dynamic": "From where the sun rises to where it goes down,\nthe name of Yahweh deserves constant praise!",
+      "exegetical_note": "MT 113:3 = EV 113:3; Swete 112:3 (ἀπὸ ἀνατολῶν ἡλίου μέχρι δυσμῶν αἰνεῖται τὸ ὄνομα Κυρίου.). Fourth of 6 occurrences of H3068 יְהוָה in ch. 113. Extends the temporal merism of v. 2 (‘from now and forever’) into a global spatial merism: מִמִּזְרַח־שֶׁמֶשׁ עַד־מְבוֹאוֹ (‘from the sun’s rising place to its entrance/setting,’ H4217 + H8121 + H3996, cf. Ps 50:1; Mal 1:11). Override OSHB ‘shine’ on Pual participle מְהֻלָּל (BDB הָלַל II ‘praised / worthy to be praised,’ H1984; Swete present passive αἰνεῖται ‘is praised’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-113-P1",
+      "is_poetry": true,
+      "analytical": "Exalted above all nations [is] YHWH;\nabove the heavens [is] his glory.",
+      "literary": "High above all nations is Yahweh;\nabove the heavens rises his glory.",
+      "dynamic": "Yahweh towers supreme above all the nations,\nand his glory reaches higher than the heavens.",
+      "exegetical_note": "MT 113:4 = EV 113:4; Swete 112:4 (ὑψηλὸς ἐπὶ πάντα τὰ ἔθνη ὁ κύριος, ἐπὶ τοὺς οὐρανοὺς ἡ δόξα αὐτοῦ.). Fifth of 6 occurrences of H3068 יְהוָה in ch. 113. Override automated OSHB gloss ‘forasmuch as’ on both occurrences of preposition עַל (‘above/over,’ H5921). Qal active participle רָם (רוּם H7311, ‘high, exalted’) establishes Yahweh’s supreme transcendence over כָּל־גּוֹיִם (‘all nations,’ H1471) and sets כְּבוֹדוֹ (‘his glory,’ H3519) even above הַשָּׁמַיִם (‘the heavens,’ H8064), preparing the dramatic descent of vv. 5–9. WLC marks a paseq divider after גּוֹיִם."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-113-P2",
+      "is_poetry": true,
+      "analytical": "Who [is] like YHWH our God,\nthe one-setting-himself-high to sit-enthroned,",
+      "literary": "Who compares with Yahweh our God,\nwhose throne is set on high,",
+      "dynamic": "Who can compare with Yahweh our God,\nenthroned far above in the highest realm,",
+      "exegetical_note": "MT 113:5 = EV 113:5; Swete 112:5 (τίς ὡς Κύριος ὁ θεὸς ἡμῶν; ὁ ἐν ὑψηλοῖς κατοικῶν,). Sixth and final occurrence of H3068 יְהוָה in ch. 113; override OSHB ‘rulers’ on אֱלֹהֵינוּ (‘our God,’ H430). Rhetorical incomparability question מִי כַּיהוָה אֱלֹהֵינוּ echoes Exod 15:11 and Ps 89:7, launching a remarkable chain of FIVE archaic poetic forms bearing the connecting vowel ḥîreq compaginis (-î) across vv. 5–9: הַמַּגְבִּיהִי (v. 5), הַמַּשְׁפִּילִי (v. 6), מְקִימִי (v. 7), לְהוֹשִׁיבִי (v. 8), and מוֹשִׁיבִי (v. 9) — an archaizing stylistic signature shared with Ps 114:8 (הַהֹפְכִי). Hiphil participle הַמַּגְבִּיהִי (גָּבַהּ H1361, ‘making high’) paired with infinitive לָשָׁבֶת (יָשַׁב H3427, ‘to sit/dwell enthroned’) forms a classic Hebrew adverbial construction: ‘who sits enthroned on high.’"
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-113-P2",
+      "is_poetry": true,
+      "analytical": "the one-stooping-low to look\non the heavens and on the earth?",
+      "literary": "who bends low to gaze\nacross the heavens and the earth?",
+      "dynamic": "who bends far down to watch\nover the heavens and the earth?",
+      "exegetical_note": "MT 113:6 = EV 113:6; Swete 112:6 (καὶ τὰ ταπεινὰ ἐφορῶν ἐν τῷ οὐρανῷ καὶ ἐν τῇ γῇ·). Concise 4-token poetic verse featuring the second archaic ḥîreq compaginis participle הַמַּשְׁפִּילִי (Hiphil of שָׁפֵל ‘make low, stoop down,’ H8213) paired with לִרְאוֹת (רָאָה H7200, ‘to look/see’). The theology is breathtaking: Yahweh is so exalted above the skies (v. 4) that he must stoop low even to survey the heavens (בַּשָּׁמַיִם) alongside the earth (וּבָאָרֶץ)! Notice how Swete 112:6 shifts the syntax to take ‘humble things’ as object: ‘and watching over the lowly things in heaven and on earth.’"
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-113-P2",
+      "is_poetry": true,
+      "analytical": "Raising from dust [the] poor,\nfrom [the] ash-heap he lifts-up [the] needy,",
+      "literary": "From the dust he lifts the poor,\nfrom the ash heap he draws up the needy,",
+      "dynamic": "He lifts the poor up from the dust\nand raises the needy out of the ash heap,",
+      "exegetical_note": "MT 113:7 = EV 113:7; Swete 112:7 (ὁ ἐγείρων ἀπὸ γῆς πτωχόν, καὶ ἀπὸ κοπρίας ἀνυψῶν πένητα,). Directly echoes Hannah’s Song (1 Sam 2:8, and later echoed in Mary’s Magnificat, Luke 1:52)! CRITICAL OSHB OVERRIDE: Token 1 מְקִימִי (Hiphil participle of קוּם ‘raise up,’ H6965, bearing the third archaic ḥîreq compaginis -î) prints erroneous automated gloss ‘Leb Qamay’! Concrete social-reversals pair דָּל (‘poor/weak/lowly,’ H1800) lifted from עָפָר (‘dust,’ H6083) with אֶבְיוֹן (‘needy/destitute,’ H34) elevated (Hiphil יָרִים, רוּם H7311) from אַשְׁפֹּת (‘ash-heap / refuse heap,’ H830; Swete κοπρίας ‘dunghill’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-113-P2",
+      "is_poetry": true,
+      "analytical": "to seat [him] with nobles,\nwith [the] nobles of his people.",
+      "literary": "to seat them alongside princes,\nwith the princes of his people.",
+      "dynamic": "to give them a seat beside nobles,\namong the honored leaders of his people.",
+      "exegetical_note": "MT 113:8 = EV 113:8; Swete 112:8 (τοῦ καθίσαι αὐτὸν μετὰ ἀρχόντων, μετὰ ἀρχόντων λαοῦ αὐτοῦ·). Continues the quotation/allusion to 1 Sam 2:8 with the fourth archaic ḥîreq compaginis on Hiphil infinitive construct לְהוֹשִׁיבִי (יָשַׁב H3427, ‘to cause to sit/seat’). Override automated OSHB glosses ‘from with’ on both עִם (H5973) and ‘kinsman’ on עַמּוֹ (‘his people,’ H5971). Staircase repetition of נְדִיבִים / נְדִיבֵי עַמּוֹ (‘nobles / princes of his people,’ H5081) crowns the elevation of the marginalized."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-113-P2",
+      "is_poetry": true,
+      "analytical": "Causing-to-dwell [the] barren-woman of the house\n[as a] joyful mother of the children.\nPraise Yah!",
+      "literary": "He settles the barren woman in a household,\na glad mother surrounded by children.\nPraise Yah!",
+      "dynamic": "He settles the childless woman securely in her home,\nturning her into a joyful mother of children.\nHallelujah!",
+      "exegetical_note": "MT 113:9 = EV 113:9; Swete 112:9 (ὁ κατοικίζων στεῖραν ἐν οἴκῳ, μητέρα τέκνων εὐφραινομένων.). Fifth and final archaic ḥîreq compaginis participle מוֹשִׁיבִי (Hiphil of יָשַׁב ‘cause to dwell / settle,’ H3427), echoing the divine enthronement verb לָשָׁבֶת (v. 5) and seating verb לְהוֹשִׁיבִי (v. 8): the God enthroned above the heavens settles the marginalized woman (עֲקֶרֶת הַבַּיִת ‘barren woman of the house,’ H6135 + H1004—override OSHB ‘between’ on הַבַּיִת!) as a thriving אֵם־הַבָּנִים שְׂמֵחָה (‘joyful mother of children,’ H517 + H1121 + H8056, recalling Sarah, Rebekah, Rachel, and Hannah in 1 Sam 2:5). Closes the psalm’s inclusio with the second occurrence of liturgical imperative הַלְלוּ־יָהּ (H1984 + H3050; locked ‘Praise Yah!’ OAV/OLV, ‘Hallelujah!’ ODV). WLC marks a paseq divider after מוֹשִׁיבִי. Notice Swete 112:9 omits closing Ἁλληλουιά (transferring it to the opening of Swete 113:1 = MT 114:1) and reads plural participle εὐφραινομένων (‘of rejoicing children’) rather than MT’s feminine singular adjective שְׂמֵחָה modifying ‘mother.’"
+    }
+  ]
+}

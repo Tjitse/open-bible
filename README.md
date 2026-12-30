@@ -1,27 +1,43 @@
-# VerseStead Open Bible — New Testament (`v1.0.0-nt`)
+# VerseStead Open Bible — Complete 66-Book Canon (`v2.0.0`)
 
-**Clean-room, open-source, 3-tier English Bible translation** published by **Scroll and Hearth LLC** and dedicated to the public domain under **CC0 1.0 Universal**.
+**Clean-room, open-source, 3-tier English Bible translation (Old & New Testaments)** published by **Scroll and Hearth LLC** and dedicated to the public domain under **CC0 1.0 Universal**.
 
-> **Read Online (Interactive Greek Interlinear & Apparatus):** **https://open.versestead.com**
+> **Read Online (Interactive Hebrew/Aramaic & Greek Interlinear):** **https://open.versestead.com**
 >
-> Rather than duplicating 37 MB of pre-parsed Greek token files into GitHub Pages, the full interactive study reader—with side-by-side `OAV`/`OLV`/`ODV` tiers, word-by-word Koine Greek morphology, Abbott-Smith lexicon lookup, Byzantine `𝔐` apparatus toggles, continuous chapter reading, and persistent dark mode—is hosted live at **https://open.versestead.com**.
+> The full interactive study reader—with side-by-side `OAV`/`OLV`/`ODV` tiers, word-by-word WLC Hebrew/Aramaic and Koine Greek morphology, BDB/Abbott-Smith lexicon lookup, Septuagint/Byzantine apparatus notes, continuous chapter reading, and persistent dark mode—is hosted live at **https://open.versestead.com**.
 
 ---
 
 ## Highlights
 
-- **Complete New Testament:** **27 books · 260 chapters · 7,962 verses**
-- **Three Synchronized Tiers** generated from the same open-license Greek token stream, morphology, and locked glossaries:
-  - **`OAV` — Open Analytical Version:** Hyper-literal structural transparency (verbal aspect, Greek syntax, `[supplied]` words).
+- **Complete 66-Book Protestant Canon:** **39 Old Testament + 27 New Testament · 1,189 chapters · 31,175 verses**
+  - **Old Testament:** **39 books · 929 chapters · 23,213 verses** (translated from WLC/OSHB Hebrew & Aramaic with Swete LXX & Ketiv/Qere apparatus)
+  - **New Testament:** **27 books · 260 chapters · 7,962 verses** (translated from SR-GNT Koine Greek with Byzantine `𝔐` apparatus)
+- **Three Synchronized Tiers** generated from the same open-license source token streams, morphology, and locked glossaries:
+  - **`OAV` — Open Analytical Version:** Hyper-literal structural transparency (verbal aspect, source syntax, `[supplied]` words).
   - **`OLV` — Open Literary Version:** Dignified, speakable formal equivalence suited for reading, study, and liturgy.
   - **`ODV` — Open Dynamic Version:** Natural, clear contemporary English preserving full theological precision.
-- **Full Transparency & Audit Trail:** Every chapter passes automated structural/lexical gates (**0 errors, 0 warnings**) plus **Two-Stage Blind Back-Translation Audits** across **all 260/260 NT chapters** ([`audit/`](./audit/), 28 reports).
+- **5-Pass Committee Audit & Full Transparency:** Every chapter passes automated structural/lexical gates (**0 errors, 0 warnings**) plus multi-pass fidelity, clean-room literary polish, and **Two-Stage Blind Back-Translation Audits** across **all 1,189/1,189 chapters** ([`audit/`](./audit/), 701 audit reports + `bible_audit_report.json`).
 - **100% Clean-Room Provenance:** Zero text ingested from copyrighted modern English translations or proprietary lexicons. See [`CHARTER.md`](./CHARTER.md) and [`NOTICE.md`](./NOTICE.md).
 
 ---
 
-## Three-Tier Sample — John 1:1–3
+## Three-Tier Samples
 
+### Genesis 1:1–2
+| Verse | `OAV` (Analytical) | `OLV` (Literary) | `ODV` (Dynamic) |
+|---|---|---|---|
+| **1:1** | In [the] beginning God created the heavens and the earth. | In the beginning God created the heavens and the earth. | In the beginning God created the heavens and the earth. |
+| **1:2** | Now the earth was formlessness and emptiness, and darkness [was] over [the] face of [the] deep [abyss], and [the] Spirit [wind] of God [was] hovering [brooding] over [the] face of the waters. | Now the earth was formless and void; darkness lay upon the face of the deep, while above the face of the waters the Spirit of God was hovering. | The earth was formless and empty; darkness blanketed the watery abyss, and above the waters the Spirit of God kept hovering. |
+
+### Psalm 23:1–3
+| Verse | `OAV` (Analytical) | `OLV` (Literary) | `ODV` (Dynamic) |
+|---|---|---|---|
+| **23:1** | A psalm of David. / YHWH [is] my shepherd; / I will not lack. | A psalm of David. / Yahweh is shepherd to me; / nothing do I lack. | A psalm of David. / Yahweh shepherds me; / I have everything I need. |
+| **23:2** | In meadows of fresh-grass he causes-me-to-lie-down; / beside waters of resting-places he leads me. | In meadows of young grass he sets me at rest; / beside tranquil waters he gently brings me. | He settles me down in lush, grassy meadows; / he guides me gently beside restful streams. |
+| **23:3** | My soul [life] he brings-back [restores]; / he guides me in [the] tracks of righteousness / for [the] sake of his name. | My soul he revives; / he directs me down tracks of righteousness, / for the sake of his name. | He refreshes my weary soul; / he guides me along the right trails / for the honor of his name. |
+
+### John 1:1–3
 | Verse | `OAV` (Analytical) | `OLV` (Literary) | `ODV` (Dynamic) |
 |---|---|---|---|
 | **1:1** | In [the] beginning was the Word, and the Word was toward [with] God, and God was the Word. | In the beginning was the Word, / and the Word was face-to-face with God, / and the Word was God. | From the very beginning the Word already existed. The Word was in intimate communion with God, and the Word was fully God. |
@@ -30,15 +46,17 @@
 
 ---
 
-## One-Click Downloads (`v1.0.0-nt` Release)
+## One-Click Downloads (`v2.0.0` Release)
 
-Download ready-to-use bundles from the **[`v1.0.0-nt` Release](https://github.com/Tjitse/open-bible/releases/tag/v1.0.0-nt)**:
+Download ready-to-use bundles from the **[`v2.0.0` Release](https://github.com/Tjitse/open-bible/releases/tag/v2.0.0)**:
 
-- `open-bible-nt-OAV-usfm.zip` — All 27 NT books in USFM 3.0 (`OAV`)
-- `open-bible-nt-OLV-usfm.zip` — All 27 NT books in USFM 3.0 (`OLV`)
-- `open-bible-nt-ODV-usfm.zip` — All 27 NT books in USFM 3.0 (`ODV`)
-- `open-bible-nt-study-editions-markdown.zip` — All 27 Markdown Study Editions with parallel tiers & exegetical notes
-- `open-bible-nt-complete-json.zip` — All 260 audited NT chapter JSONs + 6 glossaries + `nt_manifest.json` + legal/charter docs
+- `open-bible-OAV-usfm.zip` — All 66 books in USFM 3.0 (`OAV`)
+- `open-bible-OLV-usfm.zip` — All 66 books in USFM 3.0 (`OLV`)
+- `open-bible-ODV-usfm.zip` — All 66 books in USFM 3.0 (`ODV`)
+- `open-bible-study-editions-markdown.zip` — All 66 Markdown Study Editions with parallel tiers & exegetical notes
+- `open-bible-complete-json.zip` — All 1,189 audited chapter JSONs (`929` OT + `260` NT) + 11 glossaries + `bible_manifest.json` + legal/charter docs
+
+*(Previous NT-only release remains archived at [`v1.0.0-nt`](https://github.com/Tjitse/open-bible/releases/tag/v1.0.0-nt).)*
 
 ---
 
@@ -47,18 +65,66 @@ Download ready-to-use bundles from the **[`v1.0.0-nt` Release](https://github.co
 ```text
 open-bible/
 ├── usfm/
-│   ├── OAV/           # 27 USFM 3.0 files (Open Analytical Version)
-│   ├── OLV/           # 27 USFM 3.0 files (Open Literary Version)
-│   └── ODV/           # 27 USFM 3.0 files (Open Dynamic Version)
-├── markdown/          # 27 Markdown Study Editions (parallel tiers + notes)
-├── json/nt/           # 260 audited chapter JSONs (MAT–REV)
-├── glossaries/        # 6 locked NT theological glossaries
-├── audit/             # 28 Blind Back-Translation reports + nt_manifest.json
+│   ├── OAV/           # 66 USFM 3.0 files (Open Analytical Version)
+│   ├── OLV/           # 66 USFM 3.0 files (Open Literary Version)
+│   └── ODV/           # 66 USFM 3.0 files (Open Dynamic Version)
+├── markdown/          # 66 Markdown Study Editions (parallel tiers + notes)
+├── json/
+│   ├── ot/            # 929 audited OT chapter JSONs (GEN–MAL)
+│   └── nt/            # 260 audited NT chapter JSONs (MAT–REV)
+├── glossaries/        # 11 locked theological glossaries (5 OT + 6 NT)
+├── audit/             # 701 audit reports + bible_audit_report.json + bible_manifest.json
 ├── CHARTER.md         # Translation methodology & clean-room governance
 ├── LICENSE            # CC0 1.0 Universal (translation text & apparatus)
 ├── LICENSE-CODE       # MIT License (Scroll and Hearth LLC)
 └── NOTICE.md          # CC BY 4.0 upstream attributions & naming notice
 ```
+
+---
+
+## Old Testament Book Index (929 chapters · 23,213 verses)
+
+| Book | Code | Chapters | Verses | USFM | Study Edition |
+|---|---|---:|---:|---|---|
+| Genesis | `GEN` | 50 | 1533 | [OAV](usfm/OAV/GEN_OAV.usfm) · [OLV](usfm/OLV/GEN_OLV.usfm) · [ODV](usfm/ODV/GEN_ODV.usfm) | [MD](markdown/GEN_STUDY_EDITION.md) |
+| Exodus | `EXO` | 40 | 1213 | [OAV](usfm/OAV/EXO_OAV.usfm) · [OLV](usfm/OLV/EXO_OLV.usfm) · [ODV](usfm/ODV/EXO_ODV.usfm) | [MD](markdown/EXO_STUDY_EDITION.md) |
+| Leviticus | `LEV` | 27 | 859 | [OAV](usfm/OAV/LEV_OAV.usfm) · [OLV](usfm/OLV/LEV_OLV.usfm) · [ODV](usfm/ODV/LEV_ODV.usfm) | [MD](markdown/LEV_STUDY_EDITION.md) |
+| Numbers | `NUM` | 36 | 1289 | [OAV](usfm/OAV/NUM_OAV.usfm) · [OLV](usfm/OLV/NUM_OLV.usfm) · [ODV](usfm/ODV/NUM_ODV.usfm) | [MD](markdown/NUM_STUDY_EDITION.md) |
+| Deuteronomy | `DEU` | 34 | 959 | [OAV](usfm/OAV/DEU_OAV.usfm) · [OLV](usfm/OLV/DEU_OLV.usfm) · [ODV](usfm/ODV/DEU_ODV.usfm) | [MD](markdown/DEU_STUDY_EDITION.md) |
+| Joshua | `JOS` | 24 | 658 | [OAV](usfm/OAV/JOS_OAV.usfm) · [OLV](usfm/OLV/JOS_OLV.usfm) · [ODV](usfm/ODV/JOS_ODV.usfm) | [MD](markdown/JOS_STUDY_EDITION.md) |
+| Judges | `JDG` | 21 | 618 | [OAV](usfm/OAV/JDG_OAV.usfm) · [OLV](usfm/OLV/JDG_OLV.usfm) · [ODV](usfm/ODV/JDG_ODV.usfm) | [MD](markdown/JDG_STUDY_EDITION.md) |
+| Ruth | `RUT` | 4 | 85 | [OAV](usfm/OAV/RUT_OAV.usfm) · [OLV](usfm/OLV/RUT_OLV.usfm) · [ODV](usfm/ODV/RUT_ODV.usfm) | [MD](markdown/RUT_STUDY_EDITION.md) |
+| 1 Samuel | `1SA` | 31 | 811 | [OAV](usfm/OAV/1SA_OAV.usfm) · [OLV](usfm/OLV/1SA_OLV.usfm) · [ODV](usfm/ODV/1SA_ODV.usfm) | [MD](markdown/1SA_STUDY_EDITION.md) |
+| 2 Samuel | `2SA` | 24 | 695 | [OAV](usfm/OAV/2SA_OAV.usfm) · [OLV](usfm/OLV/2SA_OLV.usfm) · [ODV](usfm/ODV/2SA_ODV.usfm) | [MD](markdown/2SA_STUDY_EDITION.md) |
+| 1 Kings | `1KI` | 22 | 817 | [OAV](usfm/OAV/1KI_OAV.usfm) · [OLV](usfm/OLV/1KI_OLV.usfm) · [ODV](usfm/ODV/1KI_ODV.usfm) | [MD](markdown/1KI_STUDY_EDITION.md) |
+| 2 Kings | `2KI` | 25 | 719 | [OAV](usfm/OAV/2KI_OAV.usfm) · [OLV](usfm/OLV/2KI_OLV.usfm) · [ODV](usfm/ODV/2KI_ODV.usfm) | [MD](markdown/2KI_STUDY_EDITION.md) |
+| 1 Chronicles | `1CH` | 29 | 943 | [OAV](usfm/OAV/1CH_OAV.usfm) · [OLV](usfm/OLV/1CH_OLV.usfm) · [ODV](usfm/ODV/1CH_ODV.usfm) | [MD](markdown/1CH_STUDY_EDITION.md) |
+| 2 Chronicles | `2CH` | 36 | 822 | [OAV](usfm/OAV/2CH_OAV.usfm) · [OLV](usfm/OLV/2CH_OLV.usfm) · [ODV](usfm/ODV/2CH_ODV.usfm) | [MD](markdown/2CH_STUDY_EDITION.md) |
+| Ezra | `EZR` | 10 | 280 | [OAV](usfm/OAV/EZR_OAV.usfm) · [OLV](usfm/OLV/EZR_OLV.usfm) · [ODV](usfm/ODV/EZR_ODV.usfm) | [MD](markdown/EZR_STUDY_EDITION.md) |
+| Nehemiah | `NEH` | 13 | 405 | [OAV](usfm/OAV/NEH_OAV.usfm) · [OLV](usfm/OLV/NEH_OLV.usfm) · [ODV](usfm/ODV/NEH_ODV.usfm) | [MD](markdown/NEH_STUDY_EDITION.md) |
+| Esther | `EST` | 10 | 167 | [OAV](usfm/OAV/EST_OAV.usfm) · [OLV](usfm/OLV/EST_OLV.usfm) · [ODV](usfm/ODV/EST_ODV.usfm) | [MD](markdown/EST_STUDY_EDITION.md) |
+| Job | `JOB` | 42 | 1070 | [OAV](usfm/OAV/JOB_OAV.usfm) · [OLV](usfm/OLV/JOB_OLV.usfm) · [ODV](usfm/ODV/JOB_ODV.usfm) | [MD](markdown/JOB_STUDY_EDITION.md) |
+| Psalms | `PSA` | 150 | 2527 | [OAV](usfm/OAV/PSA_OAV.usfm) · [OLV](usfm/OLV/PSA_OLV.usfm) · [ODV](usfm/ODV/PSA_ODV.usfm) | [MD](markdown/PSA_STUDY_EDITION.md) |
+| Proverbs | `PRO` | 31 | 915 | [OAV](usfm/OAV/PRO_OAV.usfm) · [OLV](usfm/OLV/PRO_OLV.usfm) · [ODV](usfm/ODV/PRO_ODV.usfm) | [MD](markdown/PRO_STUDY_EDITION.md) |
+| Ecclesiastes | `ECC` | 12 | 222 | [OAV](usfm/OAV/ECC_OAV.usfm) · [OLV](usfm/OLV/ECC_OLV.usfm) · [ODV](usfm/ODV/ECC_ODV.usfm) | [MD](markdown/ECC_STUDY_EDITION.md) |
+| Song of Songs | `SNG` | 8 | 117 | [OAV](usfm/OAV/SNG_OAV.usfm) · [OLV](usfm/OLV/SNG_OLV.usfm) · [ODV](usfm/ODV/SNG_ODV.usfm) | [MD](markdown/SNG_STUDY_EDITION.md) |
+| Isaiah | `ISA` | 66 | 1291 | [OAV](usfm/OAV/ISA_OAV.usfm) · [OLV](usfm/OLV/ISA_OLV.usfm) · [ODV](usfm/ODV/ISA_ODV.usfm) | [MD](markdown/ISA_STUDY_EDITION.md) |
+| Jeremiah | `JER` | 52 | 1364 | [OAV](usfm/OAV/JER_OAV.usfm) · [OLV](usfm/OLV/JER_OLV.usfm) · [ODV](usfm/ODV/JER_ODV.usfm) | [MD](markdown/JER_STUDY_EDITION.md) |
+| Lamentations | `LAM` | 5 | 154 | [OAV](usfm/OAV/LAM_OAV.usfm) · [OLV](usfm/OLV/LAM_OLV.usfm) · [ODV](usfm/ODV/LAM_ODV.usfm) | [MD](markdown/LAM_STUDY_EDITION.md) |
+| Ezekiel | `EZK` | 48 | 1273 | [OAV](usfm/OAV/EZK_OAV.usfm) · [OLV](usfm/OLV/EZK_OLV.usfm) · [ODV](usfm/ODV/EZK_ODV.usfm) | [MD](markdown/EZK_STUDY_EDITION.md) |
+| Daniel | `DAN` | 12 | 357 | [OAV](usfm/OAV/DAN_OAV.usfm) · [OLV](usfm/OLV/DAN_OLV.usfm) · [ODV](usfm/ODV/DAN_ODV.usfm) | [MD](markdown/DAN_STUDY_EDITION.md) |
+| Hosea | `HOS` | 14 | 197 | [OAV](usfm/OAV/HOS_OAV.usfm) · [OLV](usfm/OLV/HOS_OLV.usfm) · [ODV](usfm/ODV/HOS_ODV.usfm) | [MD](markdown/HOS_STUDY_EDITION.md) |
+| Joel | `JOL` | 4 | 73 | [OAV](usfm/OAV/JOL_OAV.usfm) · [OLV](usfm/OLV/JOL_OLV.usfm) · [ODV](usfm/ODV/JOL_ODV.usfm) | [MD](markdown/JOL_STUDY_EDITION.md) |
+| Amos | `AMO` | 9 | 146 | [OAV](usfm/OAV/AMO_OAV.usfm) · [OLV](usfm/OLV/AMO_OLV.usfm) · [ODV](usfm/ODV/AMO_ODV.usfm) | [MD](markdown/AMO_STUDY_EDITION.md) |
+| Obadiah | `OBA` | 1 | 21 | [OAV](usfm/OAV/OBA_OAV.usfm) · [OLV](usfm/OLV/OBA_OLV.usfm) · [ODV](usfm/ODV/OBA_ODV.usfm) | [MD](markdown/OBA_STUDY_EDITION.md) |
+| Jonah | `JON` | 4 | 48 | [OAV](usfm/OAV/JON_OAV.usfm) · [OLV](usfm/OLV/JON_OLV.usfm) · [ODV](usfm/ODV/JON_ODV.usfm) | [MD](markdown/JON_STUDY_EDITION.md) |
+| Micah | `MIC` | 7 | 105 | [OAV](usfm/OAV/MIC_OAV.usfm) · [OLV](usfm/OLV/MIC_OLV.usfm) · [ODV](usfm/ODV/MIC_ODV.usfm) | [MD](markdown/MIC_STUDY_EDITION.md) |
+| Nahum | `NAM` | 3 | 47 | [OAV](usfm/OAV/NAM_OAV.usfm) · [OLV](usfm/OLV/NAM_OLV.usfm) · [ODV](usfm/ODV/NAM_ODV.usfm) | [MD](markdown/NAM_STUDY_EDITION.md) |
+| Habakkuk | `HAB` | 3 | 56 | [OAV](usfm/OAV/HAB_OAV.usfm) · [OLV](usfm/OLV/HAB_OLV.usfm) · [ODV](usfm/ODV/HAB_ODV.usfm) | [MD](markdown/HAB_STUDY_EDITION.md) |
+| Zephaniah | `ZEP` | 3 | 53 | [OAV](usfm/OAV/ZEP_OAV.usfm) · [OLV](usfm/OLV/ZEP_OLV.usfm) · [ODV](usfm/ODV/ZEP_ODV.usfm) | [MD](markdown/ZEP_STUDY_EDITION.md) |
+| Haggai | `HAG` | 2 | 38 | [OAV](usfm/OAV/HAG_OAV.usfm) · [OLV](usfm/OLV/HAG_OLV.usfm) · [ODV](usfm/ODV/HAG_ODV.usfm) | [MD](markdown/HAG_STUDY_EDITION.md) |
+| Zechariah | `ZEC` | 14 | 211 | [OAV](usfm/OAV/ZEC_OAV.usfm) · [OLV](usfm/OLV/ZEC_OLV.usfm) · [ODV](usfm/ODV/ZEC_ODV.usfm) | [MD](markdown/ZEC_STUDY_EDITION.md) |
+| Malachi | `MAL` | 3 | 55 | [OAV](usfm/OAV/MAL_OAV.usfm) · [OLV](usfm/OLV/MAL_OLV.usfm) · [ODV](usfm/ODV/MAL_ODV.usfm) | [MD](markdown/MAL_STUDY_EDITION.md) |
 
 ---
 
@@ -99,13 +165,6 @@ open-bible/
 ## Licensing
 
 - **Original Translation Text (`OAV`, `OLV`, `ODV`), Exegetical Notes, Study Editions, Glossaries & Audits:** **[CC0 1.0 Universal](./LICENSE)** (Public Domain Dedication) by **Scroll and Hearth LLC**. Free for church, ministry, academic, software, print, and commercial reuse with zero royalty or permission barriers.
-- **Upstream Datasets & Reference Works:** Retain their original licenses (including **CC BY 4.0** for SR-GNT and STEPBible TBESG, and Public Domain for Byzantine Textform, Abbott-Smith, Westcott-Hort, and Tischendorf). See [`NOTICE.md`](./NOTICE.md).
+- **Upstream Datasets & Reference Works:** Retain their original licenses (including **CC BY 4.0** for Open Scriptures Hebrew Bible `morphhb`, OSHB `HebrewLexicon`, SR-GNT, and STEPBible TBESG, and Public Domain for Westminster Leningrad Codex, Swete LXX, BDB, Strong’s, Byzantine Textform, Abbott-Smith, Westcott-Hort, and Tischendorf). See [`NOTICE.md`](./NOTICE.md).
 - **Pipeline & Code:** **[MIT License](./LICENSE-CODE)** (`Copyright (c) 2026 Scroll and Hearth LLC`).
 - **Naming Integrity:** If you modify the text, please use a different name rather than “VerseStead Open Bible,” “OAV,” “OLV,” or “ODV.”
-
----
-
-## Roadmap
-
-- **`v1.0.0-nt` *(current)*:** Complete 27-book New Testament (`OAV` / `OLV` / `ODV`) — 260/260 chapters blind back-translation audited.
-- **`v2.0.0` *(in progress)*:** Old Testament Pentateuch (`GEN–DEU`) followed by the full 39-book Hebrew/Aramaic Old Testament, tracked live at **https://open.versestead.com**.

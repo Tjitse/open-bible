@@ -1,0 +1,215 @@
+{
+  "book_code": "LEV",
+  "book_name": "Leviticus",
+  "chapter": 10,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "LEV-10-P1",
+      "title": "The Unauthorized Fire and Death of Nadab and Abihu",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "LEV-10-P2",
+      "title": "Yahweh’s Charge to Aaron: Abstinence, Holiness, and Teaching",
+      "start_verse": 8,
+      "end_verse": 11
+    },
+    {
+      "id": "LEV-10-P3",
+      "title": "Priestly Portions of the Grain and Peace Offerings",
+      "start_verse": 12,
+      "end_verse": 15
+    },
+    {
+      "id": "LEV-10-P4",
+      "title": "The Burned Sin-Offering Goat and Aaron’s Defense",
+      "start_verse": 16,
+      "end_verse": 20
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LEV-10-P1",
+      "is_poetry": false,
+      "analytical": "Now [the] sons of Aaron, Nadab and Abihu, each man took his censer [firepan], and they put fire in them and placed incense upon it, and they brought-near before [the face of] YHWH strange [unauthorized] fire, which he had not commanded them.",
+      "literary": "Now Nadab and Abihu, the sons of Aaron, each took his censer, put fire in it, placed incense on it, and offered unauthorized fire before Yahweh, which he had not commanded them.",
+      "dynamic": "Now Aaron’s sons Nadab and Abihu each took his censer, put fire in it, placed incense on the fire, and presented unauthorized fire before Yahweh—something he had not commanded them to do.",
+      "exegetical_note": "WLC opens the first of three Masoretic paragraph breaks in Leviticus 10 (vv. 1, 8, 12), shattering the jubilant triumph of 9:24 with an abrupt liturgical catastrophe. DIVINE-NAME AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 15× across Leviticus 10 (vv. 1, 2 [2×], 3, 6, 7, 8, 11, 12, 13, 15 [2×], 17, 19 [2×]); H430 (אֱלֹהִים), H3069, H3050, and Ketiv/Qere pairs occur 0×; all 20 verses are prose; and Swete LXX aligns 1:1 across all 20 verses. VERIFIED QUMRAN & MASADA BOUNDS FOR LEVITICUS 10: 11QLevᵇ (11Q2, c. 50 CE, DJD XXIII) is strictly extant at 10:1–2; MasLevᵇ (Mas1b, c. 10 BCE–10 CE, Masada VI) is strictly extant at 10:1 and 10:9–20; 11QpaleoLevᵃ (11Q1, Paleo-Hebrew, c. 100 BCE–50 CE) is strictly extant at 10:4–7; zero verified Qumran or Masada manuscripts survive at 10:3 or 10:8! OSHB OVERRIDE: עָלֶיהָ (עַל H5921, ‘upon it,’ 3fs referring to feminine אֵשׁ ‘fire,’ contrasting with 3fp בָהֵן ‘in them’ for the two censers, מַחְתָּה H4289) prints ‘forasmuch as.’ EXEGETICAL CRUX — אֵשׁ זָרָה: Literally ‘strange/alien fire’ (אֵשׁ H784 + זוּר H2114; Swete LXX πῦρ ἀλλότριον, parallel to קְטֹרֶת זָרָה ‘unauthorized incense’ in Exod 30:9; OAV ‘strange [unauthorized] fire,’ OLV/ODV ‘unauthorized fire’). Classical and modern interpreters have proposed several specifics—coals not taken from the outer bronze altar (cf. 16:12), unprescribed incense composition (Exod 30:34–38), uncommanded intrusion into the sanctuary (cf. 16:1–2), or intoxication implied by 10:9—yet the Hebrew text itself defines the transgression concisely and decisively in the closing relative clause אֲשֶׁר לֹא צִוָּה אֹתָם (‘which he had not commanded them’; Swete LXX adds δύο ‘two’ before ‘sons’ and explicit κύριος ‘the Lord’ as subject of ‘commanded’), starkly inverting the sevenfold compliance refrain ‘just as Yahweh commanded’ of chs. 8–9."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LEV-10-P1",
+      "is_poetry": false,
+      "analytical": "And fire came-out from before [the face of] YHWH and consumed them, and they died before [the face of] YHWH.",
+      "literary": "And fire came out from before Yahweh and consumed them, and they died before Yahweh.",
+      "dynamic": "So fire blazed out from the presence of Yahweh and consumed them, and they died there before Yahweh.",
+      "exegetical_note": "DOUBLE H3068 VERSE (second and third of 15× H3068 tokens: מִלִּפְנֵי יְהוָה ... לִפְנֵי יְהוָה). VERIFIED QUMRAN DSS: 11QLevᵇ (11Q2, DJD XXIII, extant 9:23–10:2) concludes its extant fragment here (note Mas1b has a lacuna across 10:2–8). Exact verbal mirror of 9:24: וַתֵּצֵא אֵשׁ מִלִּפְנֵי יְהוָה וַתֹּאכַל (‘And fire came out from before Yahweh and consumed...’). The very same holy fire that accepted Israel’s obedient sacrifice moments earlier now strikes Nadab and Abihu in instantaneous lethal judgment (וַיָּמֻתוּ לִפְנֵי יְהוָה; cf. Num 3:4; 26:61; 1 Chr 24:2)—yet v. 5 indicates their linen tunics remained intact enough to carry out their bodies, showing a flash of divine judgment rather than total cremation."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LEV-10-P1",
+      "is_poetry": false,
+      "analytical": "Then Moses said to Aaron, “This [is] what YHWH spoke, saying, ‘Among those-near to me I will be-shown-holy, and before [upon the face of] all the people I will be-glorified.’” And Aaron was silent.",
+      "literary": "Then Moses said to Aaron, “This is what Yahweh has declared: ‘Among those who are near me I will be shown holy, and before all the people I will be glorified.’” And Aaron was silent.",
+      "dynamic": "Then Moses said to Aaron, “This is what Yahweh meant when he declared, ‘Among those who draw near to me I will show myself holy, and before all the people I will be honored.’” And Aaron remained silent.",
+      "exegetical_note": "Fourth of 15× H3068 tokens (דִּבֶּר יְהוָה). SHOWSTOPPER OSHB OVERRIDE: Qal wayyiqtol וַיִּדֹּם (דָּמַם H1826a, ‘was silent / held his peace / stood mute’) prints the exact opposite homograph H1826b ‘wail’! (Contrast Swete LXX καὶ κατενύχθη Ἀαρών ‘and Aaron was pierced/stunned with grief.’) TWO ADDITIONAL OSHB OVERRIDES: עַל (H5921, ‘before / upon’) prints ‘forasmuch as,’ and הָעָם (עַם H5971, ‘the people’; Swete LXX πάσῃ συναγωγῇ ‘all the congregation’) prints ‘kinsman.’ Moses interprets the shattering tragedy through a solemn divine maxim (set as rhythmic prose across Leviticus, summarizing Yahweh’s Sinai holiness principle of Exod 19:22 and 29:43 rather than quoting a single verbatim prior sentence): בִּקְרֹבַי אֶקָּדֵשׁ וְעַל־פְּנֵי כָל־הָעָם אֶכָּבֵד. Notice the incisive root wordplay between בִּקְרֹבַי (‘among those near to me,’ קָרוֹב H7138, designating the consecrated priests) and Nadab and Abihu’s cultic verb קָרַב (‘brought near,’ v. 1), paired with two Niphal 1cs tolerative/reflexive yiqtols—אֶקָּדֵשׁ (locked קָדַשׁ H6942, ‘I will be shown holy / treated as holy’) and אֶכָּבֵד (כָּבַד H3513, cognate with כָּבוֹד ‘glory’ in 9:6, 23, ‘I will be glorified / honored’). Greater proximity to Yahweh’s holiness brings stricter accountability. Aaron’s stark two-word response—וַיִּדֹּם אַהֲרֹן (‘And Aaron was silent’)—captures speechless parental grief and solemn submission. Note zero verified Qumran or Masada manuscripts survive at 10:3."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LEV-10-P1",
+      "is_poetry": false,
+      "analytical": "And Moses called to Mishael and to Elzaphan, [the] sons of Uzziel, [the] uncle of Aaron, and said to them, “Draw-near, carry your brothers [relatives] away from [the] front of the sanctuary [Holy-Place] to outside the camp.”",
+      "literary": "Moses called Mishael and Elzaphan, the sons of Uzziel the uncle of Aaron, and said to them, “Come near; carry your relatives away from the front of the sanctuary to outside the camp.”",
+      "dynamic": "Moses summoned Mishael and Elzaphan, the sons of Aaron’s uncle Uzziel, and instructed them, “Come forward and carry your cousins away from the front of the sanctuary to a place outside the camp.”",
+      "exegetical_note": "VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1, Paleo-Hebrew, c. 100 BCE–50 CE) is strictly extant at 10:4–7. Moses summons Mishael (מִישָׁאֵל H4332; Swete LXX Μισαδαί via Greek Λ/Δ graphic confusion) and Elzaphan (אֶלְצָפָן H469, spelled אֱלִיצָפָן in Exod 6:22; Swete LXX Ἐλισαφάν), sons of Aaron’s paternal uncle Uzziel (עֻזִּיאֵל H5816 + דֹּד H1730 ‘paternal uncle,’ younger brother of Amram in Exod 6:18, 22; Swete LXX Ἀζιήλ, υἱοὺς τοῦ ἀδελφοῦ τοῦ πατρὸς Ἀαρών). As non-priestly Kohathite Levites, they can handle the corpses of their cousins (אֲחֵיכֶם, אָח H251 in its broad kinship sense ‘relatives / cousins’) without ritually defiling Aaron, Eleazar, and Ithamar during inaugural service (cf. 21:1–4, 11). Phrase מֵאֵת פְּנֵי־הַקֹּדֶשׁ (‘from before the sanctuary / Holy Place,’ locked קֹדֶשׁ H6944; Swete LXX ἐκ προσώπου τῶν ἁγίων) confirms that Nadab and Abihu fell in the courtyard directly before the Tabernacle entrance, whence their bodies are removed outside the camp (אֶל־מִחוּץ לַמַּחֲנֶה)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LEV-10-P1",
+      "is_poetry": false,
+      "analytical": "So they drew-near and carried them in their tunics to outside the camp, just-as Moses had spoken.",
+      "literary": "So they came near and carried them in their tunics outside the camp, just as Moses had said.",
+      "dynamic": "So they came forward and carried them out of the camp in their tunics, just as Moses had ordered.",
+      "exegetical_note": "VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1, extant 10:4–7). Prepositional phrase בְּכֻתֳּנֹתָם (כְּתֹנֶת H3801, ‘in their tunics,’ the white linen priestly undergarments of Exod 28:40; Lev 8:13; Swete LXX ἐν τοῖς χιτῶσιν αὐτῶν) carries a vivid double implication: the divine flash left their tunics unconsumed (confirming instant death rather than ordinary burning), and the cousins used the corpses’ own garments as shrouds/slings to lift them (וַיִּשָּׂאֻם, נָשָׂא H5375) out of the camp without unnecessary direct contact with dead flesh."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LEV-10-P1",
+      "is_poetry": false,
+      "analytical": "And Moses said to Aaron and to Eleazar and to Ithamar his sons, “Your heads [hair] do not let-hang-loose, and your garments you [pl.] shall not tear, so-that you [pl.] do not die and against all the congregation he become-wroth; rather, your brothers, all [the] house of Israel, shall weep-over the burning which YHWH has kindled [burned].",
+      "literary": "Then Moses said to Aaron and to Eleazar and Ithamar his sons, “Do not let the hair of your heads hang loose, and do not tear your garments, or you will die and wrath will come upon all the congregation; but let your kinsmen, the whole house of Israel, weep over the burning that Yahweh has kindled.",
+      "dynamic": "Then Moses told Aaron and his sons Eleazar and Ithamar, “Do not leave your hair unkempt or tear your clothes in mourning, or you will die and wrath will break out against the entire community. Instead, let your relatives, the whole house of Israel, mourn over the fire that Yahweh has kindled.",
+      "exegetical_note": "Fifth of 15× H3068 tokens (שָׂרַף יְהוָה). FOUR CRITICAL OSHB OVERRIDES: (1) רָאשֵׁיכֶם (רֹאשׁ H7218, ‘your heads [hair]’) prints ‘Rôsh’; (2) Qal jussive תִּפְרָעוּ (פָּרַע H6544b, ‘let [hair] hang loose / unkempt’) prints unrelated homograph H6544a ‘act as leader; lead’!; (3) עַל (H5921, ‘against / upon’) prints ‘forasmuch as’; and (4) בֵּית (בַּיִת H1004, ‘house [of Israel]’) prints ‘between’! VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1, extant 10:4–7). Moses bars Aaron and his surviving sons Eleazar and Ithamar (Swete LXX adds τοὺς καταλελιμμένους ‘the remaining ones,’ harmonizing with vv. 12, 16) from the two classic outward rites of Israelite bereavement—leaving hair disheveled (פָּרַע, later codified permanently for the high priest in 21:10; NOTABLE SWETE LXX INTERPRETATION: οὐκ ἀποκιδαρώσετε ‘you shall not remove your turbans’) and tearing garments (פָּרַם H6533, cf. 13:45; 21:10)—so that public mourning by officiating priests would not imply protest against Yahweh’s justice and provoke divine wrath (יִקְצֹף, קָצַף H7107, implicit subject Yahweh; Swete LXX ἔσται θυμός ‘there will be wrath’) upon locked כָּל־הָעֵדָה (‘all the congregation / community’). Instead, lay Israel (‘all the house of Israel’) is granted full liberty to grieve the burning (הַשְּׂרֵפָה אֲשֶׁר שָׂרַף יְהוָה, cognate noun H8316 + verb H8313; Swete LXX shifts to passive ὃν ἐνεπυρίσθησαν ὑπὸ Κυρίου ‘by which they were burned by the Lord’). Moses’s speech continues directly into v. 7."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LEV-10-P1",
+      "is_poetry": false,
+      "analytical": "And from [the] entrance of [the] tent of meeting you [pl.] shall not go-out, or-else you [pl.] will die, for [the] oil of [the] anointing of YHWH [is] upon you [pl.].” And they did according-to [the] word of Moses.",
+      "literary": "And do not go out from the entrance of the tent of meeting, or you will die, for the anointing oil of Yahweh is upon you.” And they did according to the word of Moses.",
+      "dynamic": "Do not leave the entrance of the tent of meeting, or you will die, because Yahweh’s anointing oil is on you.” So they did just as Moses instructed.",
+      "exegetical_note": "Sixth of 15× H3068 tokens (שֶׁמֶן מִשְׁחַת יְהוָה). OSHB OVERRIDE: עֲלֵיכֶם (עַל H5921, ‘upon / on you’) prints ‘forasmuch as.’ VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1, extant 10:4–7, concludes this fragment here). Prohibits Aaron, Eleazar, and Ithamar from leaving the sacred courtyard threshold (מִפֶּתַח אֹהֶל מוֹעֵד, פֶּתַח H6607 + locked אֹהֶל מוֹעֵד) to accompany the funeral procession outside the camp—warning פֶּן־תָּמֻתוּ (‘or else you will die,’ פֵּן H6435; avoiding archaic ‘lest’ across tiers) because Yahweh’s consecrating anointing oil (שֶׁמֶן מִשְׁחַת יְהוָה, H8081 + H4888, poured on Aaron and sprinkled on his sons in 8:12, 30; cf. 21:12) still rests upon them. Closes Pericope 1 and Moses’s directive with the priests’ solemn, unhesitating obedience (וַיַּעֲשׂוּ כִּדְבַר מֹשֶׁה)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LEV-10-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Aaron, saying,",
+      "literary": "Then Yahweh spoke to Aaron:",
+      "dynamic": "Then Yahweh spoke to Aaron:",
+      "exegetical_note": "CANONICAL LANDMARK: WLC opens the second Masoretic paragraph break of Leviticus 10 (launching Pericope 2, vv. 8–11) with the SOLE direct speech of Yahweh to Aaron ALONE in the entire book of Leviticus (and one of only a handful in the entire Pentateuch, cf. Num 18:1, 8, 20)! Remarkably, immediately after Nadab and Abihu’s judgment and Aaron’s dignified silence (v. 3) and obedience (v. 7), Yahweh personally affirms Aaron’s ongoing high-priestly office by speaking straight to him without Moses as intermediary. Concise 5-token speech formula (seventh of 15× H3068 tokens; Swete LXX Καὶ ἐλάλησεν Κύριος τῷ Ἀαρὼν λέγων). Note zero verified Qumran or Masada manuscripts survive at 10:8."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LEV-10-P2",
+      "is_poetry": false,
+      "analytical": "“Wine or [and] strong-drink [fermented-drink] you [ms.] shall not drink—you and your sons with you—when you [pl.] go into [the] tent of meeting, so-that you [pl.] do not die; [it is] a statute of perpetuity [forever] throughout your [pl.] generations,",
+      "literary": "“Drink no wine or strong drink, neither you nor your sons with you, when you go into the tent of meeting, so that you will not die. It shall be a perpetual statute throughout your generations,",
+      "dynamic": "“You and your sons must never drink wine or any fermented drink when you enter the tent of meeting, or you will die. This is a lasting regulation for all generations to come.",
+      "exegetical_note": "CRITICAL OSHB MORPHOLOGICAL CORRECTION (1 OF 2 Sp2fs PAUSAL MIS-TAGS IN LEV 1–15): Token 7 אִתָּךְ (אֵת H854, ‘with you’) is mis-tagged HR/Sp2fs (feminine singular!) in OSHB, whereas Hebrew syntax proves it is a standard pausal masculine singular (2ms) suffix addressed directly to Aaron—matching 2ms jussive תֵּשְׁתְּ, 2ms pronoun אַתָּה, and 2ms suffix וּבָנֶיךָ in the exact same clause (compare non-pausal 2ms אִתְּךָ in v. 15 and the identical pausal 2ms אִתָּךְ mis-tag at v. 14#13)! VERIFIED MASADA DSS: MasLevᵇ (Mas1b, Masada VI) resumes extant here and runs through 10:20! Pairs grape wine (יַיִן H3196) with fermented grain/date/honey drink (שֵׁכָר H7941, ‘strong drink / fermented drink,’ Swete LXX σίκερα; cf. Ezek 44:21)—a prohibition placed immediately after the Nadab and Abihu episode (prompting ancient rabbinic tradition to suspect alcohol contributed to their rash intrusion), yet scoped strictly to sanctuary duty (‘when you enter the tent of meeting’) as a perpetual statute (חֻקַּת עוֹלָם לְדֹרֹתֵיכֶם, H2708 + H5769 + H1755). NOTABLE SWETE LXX EXPANSION: Swete LXX shifts 2ms תֵּשְׁתְּ to 2mp πίεσθε and inserts an extra clause ἢ προσπορευομένων ὑμῶν πρὸς τὸ θυσιαστήριον (‘or when you approach the altar’). Yahweh’s direct speech continues across vv. 9–11."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LEV-10-P2",
+      "is_poetry": false,
+      "analytical": "and to distinguish [separate] between the holy and between the common [ordinary], and between the unclean and between the clean,",
+      "literary": "and you are to distinguish between the holy and the common, and between the unclean and the clean,",
+      "dynamic": "You must distinguish between what is holy and what is common, and between what is ceremonially unclean and what is clean,",
+      "exegetical_note": "PROGRAMMATIC THESIS OF LEVITICUS 11–15 & CANONICAL LEXICAL LANDMARK: Sole occurrence of noun חֹל (H2455, ‘common / ordinary / non-sacred’; Swete LXX βεβήλων) in the entire Pentateuch (and the sole reflex of the חלל/חל root-family anywhere in Lev 1–15)! VERIFIED MASADA DSS: MasLevᵇ (Mas1b, extant 10:9–20). Deploys the foundational Priestly creation verb בָּדַל (Hiphil infinitive construct וּלֲהַבְדִּיל, H914, ‘to distinguish / separate,’ directly echoing God’s cosmic ordering separations in Gen 1:4–18 and anticipating 11:47; Ezek 22:26; 44:23) to map Leviticus’s two intersecting spiritual axes: the realm of sanctity—locked קֹדֶשׁ (H6944, ‘holy,’ belonging exclusively to Yahweh) versus חֹל (‘common / ordinary’)—and the realm of ritual purity—locked טָמֵא (H2931, ‘unclean’) versus locked טָהוֹר (H2889, ‘clean’). Sober clarity of judgment (v. 9) is indispensable because confusing these boundaries brings mortal danger."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LEV-10-P2",
+      "is_poetry": false,
+      "analytical": "and to teach [instruct] [the] sons of Israel all the statutes which YHWH has spoken to them by [the] hand of Moses.”",
+      "literary": "and you are to teach the people of Israel all the statutes that Yahweh has spoken to them through Moses.”",
+      "dynamic": "and you must teach the Israelites all the decrees that Yahweh has spoken to them through Moses.”",
+      "exegetical_note": "Eighth of 15× H3068 tokens (דִּבֶּר יְהוָה). CRITICAL OSHB OVERRIDE: Hiphil infinitive construct וּלְהוֹרֹת (יָרָה H3384b, ‘to teach / instruct’—the exact verbal root of תּוֹרָה ‘Torah / instruction’!) prints unrelated homograph H3384a ‘shoot; pour; shoot with arrows’! (Swete LXX shifts the infinitive to finite future καὶ συμβιβάσεις ‘and you shall instruct.’) VERIFIED MASADA DSS: MasLevᵇ (Mas1b, extant 10:9–20). Closes Pericope 2 and Yahweh’s direct speech to Aaron by establishing the priesthood’s permanent pedagogical mandate alongside altar service (cf. Deut 33:10; Mal 2:7): teaching all Israel every statute (הַחֻקִּים, חֹק H2706) Yahweh mediated בְּיַד־מֹשֶׁה (‘by the hand of / through Moses’). Notice Yahweh speaks of himself in the majestic third person (אֲשֶׁר דִּבֶּר יְהוָה)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LEV-10-P3",
+      "is_poetry": false,
+      "analytical": "Then Moses spoke to Aaron and to Eleazar and to Ithamar, his sons who remained, “Take the grain-offering that remains from [the] food-offerings of YHWH and eat it [as] unleavened-bread beside the altar, for a holiness of holinesses [most holy] it [is].",
+      "literary": "Then Moses spoke to Aaron and to Eleazar and Ithamar, his surviving sons: “Take the grain offering that remains from Yahweh’s food offerings and eat it unleavened beside the altar, for it is most holy.",
+      "dynamic": "Then Moses spoke to Aaron and to his surviving sons, Eleazar and Ithamar: “Take the grain offering that remains from the food offerings presented to Yahweh and eat it without yeast beside the altar, because it is most holy.",
+      "exegetical_note": "WLC opens the third and final Masoretic paragraph break of Leviticus 10, initiating Pericope 3 (vv. 12–15) to complete the disrupted eighth-day sacrificial meals begun in ch. 9. Ninth of 15× H3068 tokens (מֵאִשֵּׁי יְהוָה). OSHB OVERRIDE: Locked Charter term מֵאִשֵּׁי (אִשֶּׁה H801, ‘from the food offerings’) prints ‘an offering made by fire’—significantly encompassing the unburned priestly grain portion! FIRST OF 3 PENTATEUCHAL QERE PERPETUUM הִוא TOKENS IN CH. 10 (token 24, consonantal הוא pointed הִוא, 3fs agreeing with feminine הַמִּנְחָה; alongside vv. 13#9 and 17#11). VERIFIED MASADA DSS: MasLevᵇ (Mas1b, extant 10:9–20). Notice the poignant Hebrew echo on Niphal participle יָתַר (H3498, ‘remain / be left over’): Aaron’s surviving sons (בָּנָיו הַנּוֹתָרִים) must consume the remaining grain offering (הַמִּנְחָה הַנּוֹתֶרֶת, leftover from 9:17) as unleavened cakes (מַצּוֹת, locked H4682) beside the altar (אֵצֶל הַמִּזְבֵּחַ, אֵצֶל H681) in accordance with 6:9–10 (Eng 6:16–17) because it is superlatively sacred (קֹדֶשׁ קָדָשִׁים, ‘most holy’). Moses’s instruction runs across vv. 12–15."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LEV-10-P3",
+      "is_poetry": false,
+      "analytical": "And you [pl.] shall eat it in a holy place, for your allotted-due [statute] and [the] allotted-due of your sons it [is] from [the] food-offerings of YHWH; for thus I have been commanded.",
+      "literary": "You shall eat it in a holy place, because it is your due and your sons’ due from Yahweh’s food offerings; for that is what I have been commanded.",
+      "dynamic": "You must eat it in a holy place, because it is the share allotted to you and your sons from the food offerings of Yahweh; this is what I have been commanded.",
+      "exegetical_note": "Tenth of 15× H3068 tokens (מֵאִשֵּׁי יְהוָה). TWO OSHB OVERRIDES: Locked Charter term מֵאִשֵּׁי (אִשֶּׁה H801, ‘from the food offerings’) prints ‘an offering made by fire,’ and adverb כֵן (H3651, ‘so / thus’) prints ‘forasmuch as.’ SECOND OF 3 PENTATEUCHAL QERE PERPETUUM הִוא TOKENS IN CH. 10 (token 9). VERIFIED MASADA DSS: MasLevᵇ (Mas1b, extant 10:9–20). Reinforces the spatial sanctity rule of 6:9, 19: most-holy portions must be eaten strictly בְּמָקוֹם קָדֹשׁ (‘in a holy place,’ i.e., the Tabernacle courtyard) by the male priests alone as their prescribed portion (חָקְךָ וְחָק־בָּנֶיךָ, חֹק H2706 ‘allotted due / share’; Swete LXX expands to νόμιμον αἰώνιον ‘a perpetual ordinance’), grounded in Moses’s passive divine commission (Pual qatal צֻוֵּיתִי ‘I have been commanded,’ צָוָה H6680)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LEV-10-P3",
+      "is_poetry": false,
+      "analytical": "But [the] breast of the wave-offering [elevation-offering] and [the] thigh of the contribution [lifted-portion] you [pl.] may eat in a clean place—you and your sons and your daughters with you—for [as] your allotted-due and [the] allotted-due of your sons they have been given from [the] sacrifices of [the] peace-offerings of [the] sons of Israel.",
+      "literary": "But the breast of the wave offering and the thigh of the contribution you may eat in any clean place, you and your sons and your daughters with you, for they have been given as your due and your sons’ due from the sacrifices of the peace offerings of the people of Israel.",
+      "dynamic": "However, you and your sons and daughters may eat the breast of the special offering and the thigh of the sacred offering in any ceremonially clean place, because they have been given to you and your sons as your share from the fellowship sacrifices of the Israelites.",
+      "exegetical_note": "CRITICAL OSHB MORPHOLOGICAL CORRECTION (2 OF 2 Sp2fs PAUSAL MIS-TAGS IN LEV 1–15): Token 13 אִתָּךְ (אֵת H854, ‘with you’) is mis-tagged HR/Sp2fs (feminine singular!) in OSHB, whereas it is a standard pausal 2ms suffix addressed strictly to Aaron—matching 2ms אַתָּה, בָנֶיךָ, בְנֹתֶיךָ, and חָקְךָ throughout the sentence (cf. v. 9#7 and non-pausal 2ms אִתְּךָ in v. 15)! VERIFIED MASADA DSS: MasLevᵇ (Mas1b, extant 10:9–20). Contrasts the lesser-holy peace-offering dues (harmonized verbatim with 7:34: חֲזֵה הַתְּנוּפָה locked H8573 ‘breast of the wave/special offering’ and שׁוֹק הַתְּרוּמָה locked H8641 ‘thigh of the contribution/sacred offering,’ from the people’s sacrifices of 9:18–21) with the most-holy grain offering of v. 13: these meats may be eaten anywhere בְּמָקוֹם טָהוֹר (‘in a clean place,’ locked טָהוֹר H2889) by Aaron’s entire household—explicitly including his daughters (וּבְנֹתֶיךָ, בַּת H1323; cf. Num 18:11). MAJOR SWETE LXX DIVERGENCE: Swete LXX assimilates MT ‘in a clean place’ to v. 13’s ἐν τόπῳ ἁγίῳ (‘in a holy place’!) and replaces ‘your daughters’ with καὶ ὁ οἶκός σου (‘and your house’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LEV-10-P3",
+      "is_poetry": false,
+      "analytical": "[The] thigh of the contribution and [the] breast of the wave-offering, together-with [upon] [the] food-offerings of the fat-portions, they shall bring to wave [elevate] [as] a wave-offering before [the face of] YHWH; and it shall belong to you and to your sons with you as a statute [due] of perpetuity [forever], just-as YHWH has commanded.”",
+      "literary": "The thigh of the contribution and the breast of the wave offering they shall bring along with the food offerings of the fat portions, to wave as a wave offering before Yahweh; and it shall belong to you and to your sons with you as a perpetual due, just as Yahweh has commanded.”",
+      "dynamic": "The Israelites must bring the thigh of the sacred offering and the breast of the special offering together with the fat portions of the food offerings, to wave them as a special offering before Yahweh. They will belong to you and your sons as a lasting share, just as Yahweh has commanded.”",
+      "exegetical_note": "DOUBLE H3068 VERSE (eleventh and twelfth of 15× H3068 tokens: לִפְנֵי יְהוָה ... צִוָּה יְהוָה). THREE OSHB OVERRIDES: Associative עַל (H5921, ‘along with / upon’) prints ‘forasmuch as’; locked Charter term אִשֵּׁי (אִשֶּׁה H801, ‘food offerings’) prints ‘an offering made by fire’; and Hiphil infinitive לְהָנִיף (נוּף H5130, ‘to wave / elevate’) prints ‘besprinkle.’ VERIFIED MASADA DSS: MasLevᵇ (Mas1b, extant 10:9–20). Notice non-pausal 2ms אִתְּךָ (token 16), confirming beyond doubt that pausal אִתָּךְ in vv. 9 and 14 is likewise 2ms! Summarizes the permanent presentation rule of 7:30–34 (reversing the pair order to שׁוֹק הַתְּרוּמָה וַחֲזֵה הַתְּנוּפָה) and seals Pericope 3 with לְחָק־עוֹלָם (‘as a perpetual due / lasting share’; Swete LXX adds καὶ ταῖς θυγατράσιν σου ‘and to your daughters’ and τῷ Μωυσῇ ‘to Moses’ at the end)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LEV-10-P4",
+      "is_poetry": false,
+      "analytical": "Then [concerning] [the] male-goat of the sin-offering, inquiring Moses inquired diligently, and look, it had been burned-up! And he was angry with Eleazar and with Ithamar, [the] sons of Aaron who remained, saying,",
+      "literary": "Now Moses diligently inquired about the male goat of the sin offering, and discovered that it had already been burned up. And he was angry with Eleazar and Ithamar, the surviving sons of Aaron, and asked,",
+      "dynamic": "When Moses made a thorough inquiry about the male goat of the purification offering, he discovered that it had already been burned up. He became angry with Aaron’s surviving sons, Eleazar and Ithamar, and demanded,",
+      "exegetical_note": "MASORETIC TORAH WORD-COUNT MIDPOINT: Emphatic Qal infinitive absolute plus finite qatal דָּרֹשׁ דָּרַשׁ (דָּרַשׁ H1875, ‘inquiring he inquired diligently’; Swete LXX cognate ζητῶν ἐξεζήτησεν) is celebrated in Masoretic marginalia and rabbinic tradition (b. Qiddushin 30a) as the exact midpoint of the entire Torah by word count—דָּרֹשׁ closing the first half and דָּרַשׁ opening the second! THREE OSHB OVERRIDES: שְׂעִיר (H8163, ‘male goat,’ referring back to the people’s purification goat of 9:3, 15) prints ‘satyr; demon,’ and both occurrences of עַל (H5921, ‘with / against’) print ‘forasmuch as.’ VERIFIED MASADA DSS: MasLevᵇ (Mas1b, extant 10:9–20). Launches Pericope 4 (vv. 16–20) with sudden shock (וְהִנֵּה שֹׂרָף, Pual qatal of waste-incineration verb שָׂרַף H8313, avoiding archaic ‘behold’ in OLV/ODV): Moses erupts in anger (וַיִּקְצֹף, קָצַף H7107—the exact verb he used for divine wrath in v. 6!)—yet tactfully directs his rebuke at the surviving sons Eleazar and Ithamar rather than confronting his bereaved elder brother Aaron directly."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LEV-10-P4",
+      "is_poetry": false,
+      "analytical": "“Why did you [pl.] not eat the sin-offering in [the] place of the sanctuary [Holy-Place]? For a holiness of holinesses [most holy] it [is], and it he gave to you [pl.] to bear [the] iniquity [guilt] of the congregation, to make-atonement for them before [the face of] YHWH.",
+      "literary": "“Why did you not eat the sin offering in the precinct of the sanctuary? For it is most holy, and he has given it to you to bear the iniquity of the congregation, to make atonement for them before Yahweh.",
+      "dynamic": "“Why did you not eat the purification offering in the sanctuary area? It is most holy, and it was given to you to bear the guilt of the community and make atonement for them before Yahweh.",
+      "exegetical_note": "Thirteenth of 15× H3068 tokens (לִפְנֵי יְהוָה). OSHB OVERRIDE: עֲלֵיהֶם (עַל H5921, ‘for / on behalf of them’) prints ‘forasmuch as.’ THIRD AND FINAL PENTATEUCHAL QERE PERPETUUM הִוא TOKEN IN CH. 10 (token 11, consonantal הוא pointed הִוא, 3fs agreeing with feminine הַחַטָּאת). VERIFIED MASADA DSS: MasLevᵇ (Mas1b, extant 10:9–20). Articulating one of Leviticus’s deepest theological explanations of priestly sacrifice, Moses declares that Yahweh (implicit subject of Qal qatal נָתַן ‘he gave’) assigned the people’s purification offering (locked חַטָּאת H2403) to the priests NOT merely as food payment, but לָשֵׂאת אֶת־עֲוֺן הָעֵדָה לְכַפֵּר עֲלֵיהֶם (‘to bear the iniquity/guilt of the congregation, to make atonement for them,’ נָשָׂא H5375 + עָוֺן H5771 + locked עֵדָה H5712 + locked כָּפַר H3722; Swete LXX adds φαγεῖν ‘to eat’ and interprets לָשֵׂאת as ἀφέλητε ‘to take away’): consuming the flesh inside the holy precinct completes the priest’s mediatorial absorption and removal of the community’s guilt! Moses’s rebuke continues into v. 18."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LEV-10-P4",
+      "is_poetry": false,
+      "analytical": "Look! Its blood was not brought into the Holy-Place within; eating you [pl.] should have eaten it in the sanctuary, just-as I commanded.”",
+      "literary": "See, its blood was not brought inside the Holy Place; you should certainly have eaten it in the sanctuary, just as I commanded.”",
+      "dynamic": "Since its blood was not brought inside the Holy Place, you certainly should have eaten the meat in the sanctuary area, just as I commanded.”",
+      "exegetical_note": "VERIFIED MASADA DSS: MasLevᵇ (Mas1b, extant 10:9–20). Directly cites the ritual boundary law codified in Lev 6:23 (Eng 6:30): because the blood of the people’s goat had NOT been carried inside the inner Tent compartment (אֶל־הַקֹּדֶשׁ פְּנִימָה, H6944 + adverb פְּנִימָה H6441 ‘within / inside’; note passive Hophal qatal הוּבָא retains direct-object marker אֶת־דָּמָהּ, a classic Biblical Hebrew passive idiom), its carcass fell under the eaten-offering rule of 6:19 rather than outside-camp incineration! Demonstrative particle הֵן (H2005, avoiding archaic ‘behold’ in OLV/ODV) introduces the premise, followed by emphatic Qal infinitive absolute plus yiqtol אָכוֹל תֹּאכְלוּ (‘eating you should have eaten / you should certainly have eaten’). NOTABLE SWETE LXX VARIANTS: Swete LXX attaches פְּנִימָה (κατὰ πρόσωπον ἔσω) to the second clause and expands כַּאֲשֶׁר צִוֵּיתִי (‘just as I commanded’) to ὃν τρόπον μοι συνέταξεν Κύριος (‘just as the Lord commanded me’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LEV-10-P4",
+      "is_poetry": false,
+      "analytical": "Then Aaron spoke to Moses, “Look! Today they brought-near their sin-offering and their burnt-offering before [the face of] YHWH, yet things-such-as-these happened-to [encountered] me; and [if] I had eaten a sin-offering today, would it have been good [pleasing] in [the] eyes of YHWH?”",
+      "literary": "Then Aaron spoke to Moses, “Look, today they have offered their sin offering and their burnt offering before Yahweh, and yet things such as these have happened to me! If I had eaten the sin offering today, would it have been pleasing in the sight of Yahweh?”",
+      "dynamic": "Aaron answered Moses, “Look, today they presented their purification offering and their burnt offering before Yahweh, and yet such terrible things have happened to me! If I had eaten the purification offering today, would that have been pleasing in Yahweh’s sight?”",
+      "exegetical_note": "DOUBLE H3068 VERSE (fourteenth and fifteenth of 15× H3068 tokens: לִפְנֵי יְהוָה ... בְּעֵינֵי יְהוָה). OSHB OVERRIDE: בְּעֵינֵי (עַיִן H5869, ‘in the eyes / sight of’) prints ‘spring; partridge-spring.’ VERIFIED MASADA DSS: MasLevᵇ (Mas1b, extant 10:9–20). Breaking his heartbreaking silence of v. 3, Aaron steps forward to defend his surviving sons and take personal responsibility. Demonstrative הֵן (H2005; Swete LXX conditional Εἰ ‘if,’ plus λέγων ‘saying’) points to the bitter irony of Day 8: Israel (or Aaron’s sons) faithfully brought their purification offering and burnt offering before Yahweh, yet catastrophic bereavement struck Aaron himself (וַתִּקְרֶאנָה אֹתִי כָּאֵלֶּה, Qal 3fp wayyiqtol of קָרָא II H7122 ‘encounter / happen to,’ avoiding archaic ‘befall / befallen’ in OLV/ODV). Aaron’s poignant rhetorical question—conditional weqatal וְאָכַלְתִּי חַטָּאת הַיּוֹם followed by interrogative הַיִּיטַב בְּעֵינֵי יְהוָה (יָטַב H3190, ‘would it be good/pleasing in Yahweh’s sight?’)—appeals to the deeper spirit of holiness: eating a most-holy sacrifice on the very day of his sons’ judgment, in acute paternal grief (a mourner’s state, cf. Deut 26:14) and amid a sanctuary crisis whose full taint remained uncertain, would have dishonored rather than pleased Yahweh."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LEV-10-P4",
+      "is_poetry": false,
+      "analytical": "And Moses heard [this], and it was good [pleasing] in his eyes.",
+      "literary": "When Moses heard this, it was pleasing in his sight.",
+      "dynamic": "When Moses heard this, he was satisfied.",
+      "exegetical_note": "OSHB OVERRIDE: בְּעֵינָיו (עַיִן H5869, ‘in his eyes / sight’) prints ‘spring; partridge-spring.’ VERIFIED MASADA DSS: MasLevᵇ (Mas1b, extant 10:9–20) concludes Leviticus 10 right here. Concise 4-token resolution (preserving balanced word ratio across all tiers) echoing Aaron’s exact verb יָטַב (H3190, ‘be good / pleasing’) from v. 19: וַיִּשְׁמַע מֹשֶׁה וַיִּיטַב בְּעֵינָיו (Swete LXX καὶ ἤκουσεν Μωυσῆς, καὶ ἤρεσεν αὐτῷ). Rather than insisting on rigid literalism over his grieving brother’s discernment, Moses—Israel’s supreme lawgiver—humbly accepts Aaron’s halakhic judgment, restoring brotherly harmony and affirming Aaron’s priestly wisdom before Leviticus turns to the clean-and-unclean instructions of chs. 11–15."
+    }
+  ]
+}

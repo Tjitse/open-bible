@@ -1,0 +1,110 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 99,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-99-P1",
+      "title": "Yahweh Reigns Enthroned Above the Cherubim",
+      "start_verse": 1,
+      "end_verse": 3
+    },
+    {
+      "id": "PSA-99-P2",
+      "title": "The Mighty King Who Loves Justice",
+      "start_verse": 4,
+      "end_verse": 5
+    },
+    {
+      "id": "PSA-99-P3",
+      "title": "God’s Answering Mercy and Holiness at His Sacred Mountain",
+      "start_verse": 6,
+      "end_verse": 9
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-99-P1",
+      "is_poetry": true,
+      "analytical": "YHWH reigns [has-become-king]—let tremble peoples!\nHe-who-sits-enthroned [upon] cherubim—let shake the earth!",
+      "literary": "Yahweh is king—let the peoples tremble!\nEnthroned above the cherubim—let the earth totter!",
+      "dynamic": "Yahweh reigns as king—let all the nations tremble!\nSeated on his throne over the cherubim—let the whole earth shake!",
+      "exegetical_note": "Masoretic paragraph start; Category C untitled psalm (MT 99:1–9 = EV 99:1–9 1:1; Swete 98:1–9 aligns 1:1 with MT while adding Ψαλμὸς τῷ Δαυείδ: Ψαλμὸς τῷ Δαυείδ. Κύριος ἐβασίλευσεν, ὀργιζέσθωσαν λαοί· ὁ καθήμενος ἐπὶ τῶν χερουβείμ, σαλευθήτω ἡ γῆ.). Psalm 99 is the climax of the Book IV enthronement psalms (Ps 93; 95–99), structured into three stanzas capped by a threefold holiness refrain (vv. 3, 5, 9; cf. Isa 6:3) and containing 7 occurrences of יְהוָה (H3068: vv. 1, 2, 5, 6, 8, 9 [2×]). Opens with the classic royal acclamation יְהוָה מָלָךְ (H4427; cf. Ps 93:1; 97:1). יֹשֵׁב כְּרוּבִים (‘enthroned upon/above the cherubim,’ H3427 + H3742) evokes the ark-throne in the sanctuary (1 Sam 4:4; Ps 80:2). Qal תָּנוּט is a biblical hapax legomenon from נוּט (‘shake, totter, quake,’ BDB H5120)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-99-P1",
+      "is_poetry": true,
+      "analytical": "YHWH in Zion [is] great,\nand exalted [is] he above all the peoples.",
+      "literary": "Yahweh in Zion is great,\nand high above all the peoples is he.",
+      "dynamic": "Yahweh is mighty in Zion;\nhe towers supreme over every nation.",
+      "exegetical_note": "MT 99:2 = EV 99:2; Swete 98:2 (Κύριος ἐν Σειὼν μέγας, καὶ ὑψηλός ἐστιν ἐπὶ πάντας τοὺς λαούς.). Second of 7 occurrences of יְהוָה (H3068). Pairs Yahweh’s local covenant dwelling בְּצִיּוֹן (‘in Zion,’ H6726) with his universal transcendence: Qal active participle רָם (רוּם, ‘be high, exalted,’ H7311) עַל־כָּל־הָעַמִּים (‘above all the peoples,’ עַל H5921 + עַם H5971—not OSHB ‘forasmuch as’ or ‘kinsman’!)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-99-P1",
+      "is_poetry": true,
+      "analytical": "Let them give-thanks [to] your name, great and awe-inspiring—\nholy [is] he!",
+      "literary": "Let them praise your great and awesome name—\nholy is he!",
+      "dynamic": "Let them give thanks to your great and awe-inspiring name—\nhe is holy!",
+      "exegetical_note": "MT 99:3 = EV 99:3; Swete 98:3 (ἐξομολογησάσθωσαν πάντες τῷ ὀνόματί σου τῷ μεγάλῳ, ὅτι φοβερὸν καὶ ἅγιόν ἐστιν.). Hiphil jussive יוֹדוּ (יָדָה, ‘give thanks, publicly praise,’ H3034—never Qal ‘throw/cast’) takes direct object שִׁמְךָ (‘your name,’ H8034) modified by גָּדוֹל וְנוֹרָא (‘great and awe-inspiring,’ Niphal ptc. of יָרֵא, H3372; cf. Deut 10:17). Closes stanza 1 with the first Sanctus refrain קָדוֹשׁ הוּא (‘Holy is he!’ H6918; note Swete joins φοβερὸν καὶ ἅγιόν ἐστιν to the name itself)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-99-P2",
+      "is_poetry": true,
+      "analytical": "And [the] strength of [the] King loves justice;\nyou yourself have established uprightness [equity];\njustice and righteousness in Jacob you yourself have done.",
+      "literary": "Mighty King, who loves justice,\nyou yourself have established equity;\njustice and righteousness in Jacob you yourself have accomplished.",
+      "dynamic": "You are a mighty King who delights in justice;\nyou have firmly established fairness;\nyou have carried out justice and righteousness in Jacob.",
+      "exegetical_note": "MT 99:4 = EV 99:4; Swete 98:4 (καὶ τιμὴ βασιλέως κρίσιν ἀγαπᾷ· σὺ ἡτοίμασας εὐθύτητας, κρίσιν καὶ δικαιοσύνην ἐν Ἰακὼβ σὺ ἐποίησας.). WLC marks a Masoretic paseq after בְּיַעֲקֹב. Syntactic crux in colon 1: וְעֹז מֶלֶךְ מִשְׁפָּט אָהֵב reads literally ‘and the strength of a king loves justice’ (עֹז ‘strength, might,’ H5797 + מֶלֶךְ ‘king,’ H4428; Swete τιμὴ βασιλέως ‘honor of a king’), functioning idiomatically as a royal epithet (‘Mighty King, lover of justice’) contrasting Yahweh’s ethical power with despotic rule. Cola 2–3 frame two emphatic pronouns אַתָּה (‘you yourself’) around Polel כּוֹנַנְתָּ (כּוּן, ‘establish firmly,’ H3559) with מֵישָׁרִים (‘equity, uprightness,’ H4339) and Qal עָשִׂיתָ (‘have done/wrought,’ H6213) with the classic covenant pair מִשְׁפָּט וּצְדָקָה (‘justice and righteousness,’ H4941 + H6666; cf. Gen 18:19; Ps 97:2)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-99-P2",
+      "is_poetry": true,
+      "analytical": "Exalt YHWH our God,\nand bow-down at [the] footstool of his feet—\nholy [is] he!",
+      "literary": "Exalt Yahweh our God,\nand bow down at his footstool—\nholy is he!",
+      "dynamic": "Lift Yahweh our God on high,\nand bow down in worship at his footstool—\nhe is holy!",
+      "exegetical_note": "MT 99:5 = EV 99:5; Swete 98:5 (ὑψοῦτε Κύριον τὸν θεὸν ἡμῶν, καὶ προσκυνεῖτε τῷ ὑποποδίῳ τῶν ποδῶν αὐτοῦ.). Third of 7 occurrences of יְהוָה (H3068). Polel imperative רוֹמְמוּ (רוּם, ‘exalt,’ H7311) pairs with Hishtaphel imperative וְהִשְׁתַּחֲווּ (שָׁחָה/חָוָה, ‘bow down in prostration,’ H7812) לַהֲדֹם רַגְלָיו (‘at the footstool of his feet,’ הֲדֹם H1916—a sanctuary epithet for the Ark of the Covenant and the Jerusalem temple, cf. 1 Chr 28:2; Ps 132:7). Closes stanza 2 with the second Sanctus refrain קָדוֹשׁ הוּא (note Swete shifts ἅγιός ἐστιν onto the beginning of 98:6)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-99-P3",
+      "is_poetry": true,
+      "analytical": "Moses and Aaron [were] among his priests,\nand Samuel [was] among those-calling-on his name;\ncalling [were they] to YHWH, and he himself answered them.",
+      "literary": "Moses and Aaron stood among his priests,\nand Samuel among those who called upon his name;\nthey called to Yahweh, and he answered them.",
+      "dynamic": "Moses and Aaron served among his priests,\nand Samuel stood among those who called upon his name;\nwhenever they cried out to Yahweh, he answered them.",
+      "exegetical_note": "MT 99:6 = EV 99:6; Swete 98:6 (ἅγιός ἐστιν Μωυσῆς καὶ Ἀαρὼν ἐν τοῖς ἱερεῦσιν αὐτοῦ καὶ Σαμουὴλ ἐν τοῖς ἐπικαλουμένοις τὸ ὄνομα αὐτοῦ· ἐπεκαλοῦντο τὸν κύριον, καὶ αὐτὸς ἐπήκουσεν αὐτοῖς,). WLC marks a Masoretic paseq after וְאַהֲרֹן. Fourth of 7 occurrences of יְהוָה (H3068). Recalls Israel’s three premier intercessors: Moses and Aaron (בְּכֹהֲנָיו ‘among his priests,’ H3548—reflecting Moses’ priestly ministry in ratifying the Sinai covenant and consecrating the priesthood, Exod 24:4–8; Lev 8; cf. Jer 15:1) alongside Samuel (1 Sam 7:8–9; 12:18). Qal Yiqtol יַעֲנֵם is BDB עָנָה I (‘answer, respond,’ H6030—never OSHB’s erroneous ‘dwell’!), portraying iterative past responsiveness."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-99-P3",
+      "is_poetry": true,
+      "analytical": "In a pillar of cloud he kept-speaking to them;\nthey kept his testimonies and [the] statute he gave to them.",
+      "literary": "Out of the pillar of cloud he spoke to them;\nthey kept his testimonies and the statute he gave them.",
+      "dynamic": "He spoke to them from the pillar of cloud;\nthey obeyed his decrees and the statutes he gave them.",
+      "exegetical_note": "MT 99:7 = EV 99:7; Swete 98:7 (ἐν στύλῳ νεφέλης ἐλάλει πρὸς αὐτούς· ἐφύλασσον τὰ μαρτύρια αὐτοῦ, καὶ τὰ προστάγματα ἃ ἔδωκεν αὐτοῖς.). Invokes the wilderness theophany of Exod 33:9–10 and Num 12:5 (בְּעַמּוּד עָנָן, ‘in a pillar of cloud,’ H5982 + H6051), with frequentative Piel Yiqtol יְדַבֵּר (‘he kept speaking,’ H1696). Colon 2 highlights covenant obedience to עֵדֹתָיו (‘his testimonies/decrees,’ H5713) and חֹק (‘statute,’ H2706), closing with archaic poetic 3mp pronominal suffix לָמוֹ (‘to them’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-99-P3",
+      "is_poetry": true,
+      "analytical": "YHWH our God, you yourself answered them;\na God forgiving [lifting-away] you were to them,\nyet avenging upon their deeds.",
+      "literary": "Yahweh our God, you answered them;\na forgiving God you proved to be for them,\nyet one who called them to account for their misdeeds.",
+      "dynamic": "Yahweh our God, you heard and answered them;\nyou were a forgiving God to them,\nyet you also held them accountable for their wrongdoings.",
+      "exegetical_note": "MT 99:8 = EV 99:8; Swete 98:8 (Κύριε ὁ θεὸς ἡμῶν, σὺ ἐπήκουες αὐτῶν· ὁ θεός, εὐίλατος ἐγίνου αὐτοῖς, καὶ ἐκδικῶν ἐπὶ πάντα τὰ ἐπιτηδεύματα αὐτῶν.). Fifth of 7 occurrences of יְהוָה (H3068). Captures the exact covenantal tension of Exod 34:6–7 and Num 14:18–23: Qal active participle נֹשֵׂא (נָשָׂא, ‘lifting away [guilt], forgiving,’ H5375) paired directly with Qal active participle וְנֹקֵם (נָקַם, ‘avenging, calling to account,’ H5358) עַל־עֲלִילוֹתָם (‘for their misdeeds/practices,’ H5949)—demonstrating that divine holiness both pardons the penitent and disciplines covenant breach. Note עֲנִיתָם is BDB עָנָה I (‘answered,’ H6030—not OSHB ‘dwell’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-99-P3",
+      "is_poetry": true,
+      "analytical": "Exalt YHWH our God,\nand bow-down toward [the] mountain of his holiness;\nfor holy [is] YHWH our God!",
+      "literary": "Exalt Yahweh our God,\nand bow down toward his holy mountain,\nfor holy is Yahweh our God!",
+      "dynamic": "Lift Yahweh our God on high,\nand bow down in worship at his holy mountain,\nfor Yahweh our God is holy!",
+      "exegetical_note": "MT 99:9 = EV 99:9; Swete 98:9 (ὑψοῦτε Κύριον τὸν θεὸν ἡμῶν, καὶ προσκυνεῖτε εἰς ὄρος ἅγιον αὐτοῦ, ὅτι ἅγιος Κύριος ὁ θεὸς ἡμῶν.). Sixth and seventh occurrences of יְהוָה (H3068) in Psalm 99. Expands the refrain of v. 5 by shifting from ‘his footstool’ to הַר קָדְשׁוֹ (‘his holy mountain,’ Zion, H2022 + H6944) and crowning the threefold Sanctus with the full covenantal confession כִּי־קָדוֹשׁ יְהוָה אֱלֹהֵינוּ (‘for holy is Yahweh our God!’)."
+    }
+  ]
+}

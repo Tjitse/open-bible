@@ -1,0 +1,299 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 22,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-22-P1",
+      "title": "Laws on Burglary, Grazing, Fire, Deposits, and Borrowing",
+      "start_verse": 1,
+      "end_verse": 14
+    },
+    {
+      "id": "EXO-22-P2",
+      "title": "Laws on Seduction, Sorcery, Bestiality, and Idolatry",
+      "start_verse": 15,
+      "end_verse": 19
+    },
+    {
+      "id": "EXO-22-P3",
+      "title": "Laws on Vulnerable Neighbors, Lending, Reverence, and Firstborn",
+      "start_verse": 20,
+      "end_verse": 30
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-22-P1",
+      "is_poetry": false,
+      "analytical": "If in [the] breaking-in the thief is found, and he is struck and dies, [there is] no bloodguilt [lit. bloods] for him.",
+      "literary": "If a thief is caught breaking in and is struck so that he dies, there shall be no bloodguilt for him;",
+      "dynamic": "If a thief is caught breaking into a house and is struck and killed, the defender is not guilty of bloodshed.",
+      "exegetical_note": "CRITICAL VERSIFICATION & SWETE LXX ALIGNMENT ALERT: Standard English Bibles and Swete LXX place MT 21:37 (livestock theft restitution) at 22:1; therefore EVERY verse of MT Exodus 22 (22:1–30) corresponds to English and Swete LXX 22:2–31 (here MT 22:1 = Eng/LXX 22:2). In the source file ch_22.json, Swete LXX text is shifted by one verse throughout (so LXX 22:2 sits at v. 2: ἐὰν δὲ ἐν τῷ διορύγματι εὑρεθῇ ὁ κλέπτης καὶ πληγεὶς ἀποθάνῃ, οὐκ ἔστιν αὐτῷ φόνος ‘there is no murder/bloodguilt to him’). CHAPTER-WIDE AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs 2× in ch. 22 (vv. 10, 19); H430 (אֱלֹהִים, ‘God’ / ‘gods’) occurs 5× (vv. 7, 8 bis, 19, 27); 2 Masoretic Ketiv/Qere pairs occur (vv. 4, 26). VERIFIED QUMRAN DSS BOUNDS FOR EXODUS 22: 4QpaleoExodᵐ (4Q22) is strictly extant at MT 22:3–4, 6–7, 11–13, 16, 18, 20, 22–30 (lacunose at 22:1–2); 4QpaleoGen-Exodˡ (4Q11) is strictly extant only at MT 22:22–23. Rare noun מַחְתֶּרֶת (‘breaking in / digging through [a mud-brick wall],’ H4290, only here and Jer 2:34; Swete LXX διορύγματι) presupposes nighttime burglary when a homeowner cannot judge an intruder’s lethal intent; plural דָּמִים (דָּם H1818, literally ‘bloods’) is standard Hebrew legal idiom for ‘bloodguilt’ (compare 21:12–14)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-22-P1",
+      "is_poetry": false,
+      "analytical": "If the sun has risen upon him, [there is] bloodguilt [lit. bloods] for him. Making-restitution he shall make-restitution; if [there is] nothing to him, then he shall be sold for his theft.",
+      "literary": "but if the sun has risen upon him, there shall be bloodguilt for him. He shall surely make restitution; if he has nothing, then he shall be sold for his theft.",
+      "dynamic": "However, if it happens after sunrise, the defender is guilty of bloodshed. A thief must certainly make full restitution, and if he has nothing to pay with, he must be sold as a servant to pay for what he stole.",
+      "exegetical_note": "MT 22:2 = Eng/LXX 22:3. Override automated OSHB gloss ‘forasmuch as’ on עָלָיו (עַל H5921, ‘upon him’). In daylight (זָרְחָה הַשֶּׁמֶשׁ, ‘the sun has risen’), the intruder is visible and can be apprehended without deadly force, so lethal self-defense incurs bloodguilt (דָּמִים לוֹ). The second half shifts back to the live thief’s civil liability (resuming 21:37): emphatic Piel InfAbs + Yiqtol שַׁלֵּם יְשַׁלֵּם (‘he shall surely make full restitution,’ שָׁלַם H7999), and if insolvent, debt-servitude (וְנִמְכַּר בִּגְנֵבָתוֹ, ‘he shall be sold for his theft,’ גְּנֵבָה H1591, bounded by the six-year limit of 21:2). MAJOR SWETE LXX DIVERGENCE (LXX 22:3): Instead of MT שַׁלֵּם יְשַׁלֵּם (‘he shall surely make restitution’), Swete LXX reads ἔνοχός ἐστιν, ἀνταποθανεῖται (‘he is guilty; he shall die in return’), reading the clause as capital punishment for the householder who killed a daytime burglar! Zero extant Qumran biblical fragments survive at 22:1–2."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-22-P1",
+      "is_poetry": false,
+      "analytical": "If being-found the stolen-thing is found in his hand—whether [lit. from] ox, or [lit. to] donkey, or [lit. to] sheep—alive, double [two] he shall repay.",
+      "literary": "If the stolen animal is indeed found alive in his possession, whether ox or donkey or sheep, he shall pay double.",
+      "dynamic": "If the stolen animal—whether an ox, a donkey, or a sheep—is actually found alive in his possession, he must repay double.",
+      "exegetical_note": "MT 22:3 = Eng/LXX 22:4. CRITICAL OSHB OVERRIDE: Adjective חַיִּים (‘alive,’ חַי H2416a, locked glossary entry) prints automated homograph gloss ‘kinsfolk’! Emphatic Niphal InfAbs + Niphal Yiqtol 3fs הִמָּצֵא תִמָּצֵא agrees with feminine הַגְּנֵבָה (‘the stolen thing,’ H1591). Because the animal is recovered alive (unlike 21:37, where slaughtering or selling a stolen ox or sheep incurs fivefold or fourfold penalties), restitution is reduced to twofold (שְׁנַיִם יְשַׁלֵּם). Noun שֶׂה (H7716) covers a single head of small livestock (sheep or goat). Swete LXX 22:4 omits MT מִשּׁוֹר (‘ox’), reading only ἀπό τε ὄνου ἕως προβάτου (‘from donkey to sheep’). Verified Qumran scroll 4QpaleoExodᵐ (4Q22) is extant at MT 22:3–4."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-22-P1",
+      "is_poetry": false,
+      "analytical": "If a man causes a field or a vineyard to be grazed-over, and lets loose his livestock so that it grazes in another’s field, [from the] best of his [own] field and [the] best of his [own] vineyard he shall make-restitution.",
+      "literary": "If a man causes a field or a vineyard to be grazed over, and lets his livestock loose to graze in another man’s field, he shall make restitution from the best of his own field and the best of his own vineyard.",
+      "dynamic": "If someone strips a field or vineyard bare by letting his livestock loose to graze in someone else’s field, he must make restitution with the best produce from his own field and vineyard.",
+      "exegetical_note": "MT 22:4 = Eng/LXX 22:5. MASORETIC KETIV / QERE PAIR (1st of 2 in ch. 22): Token 9 Ketiv (written) reads archaic 3ms suffix בעירה (bĕʿîrōh, identical to archaic -h orthography in Gen 9:21; 12:8; 49:10–11), whereas Qere (read, followed in primary tiers and matching SP בעירו) updates to standard 3ms suffix בְּעִירוֹ (bĕʿîrô, ‘his livestock,’ בְּעִיר H1165). THREE CRITICAL OSHB OVERRIDES: (1) Hiphil יַבְעֶר and (2) Piel וּבִעֵר both belong to בָּעַר I (H1197a, ‘cause to be grazed over / graze bare’), NOT homograph gloss H1197b (‘be brutish; be stupid’)! (3) Conjunction אוֹ (H176, ‘or’) prints ‘desire.’ MAJOR TEXT-CRITICAL PLUS (SP + SWETE LXX 22:5 + 4QpaleoExodᵐ [4Q22]): Before MT מֵיטַב שָׂדֵהוּ (‘the best of his field’), SP, Swete LXX 22:5 (ἀποτίσει ἐκ τοῦ ἀγροῦ αὐτοῦ κατὰ τὸ γένημα αὐτοῦ· ἐὰν δὲ πάντα τὸν ἀγρὸν καταβοσκήσῃ...), and verified Qumran scroll 4Q22 (extant at 22:3–4) preserve a graded-restitution expansion: ‘he shall make restitution from his own field according to its yield; and if he grazes the entire field, he shall make restitution from the best of his own field and the best of his own vineyard’—either dropped in MT by homoioteleuton (repetitive יבער/בשדה) or added as an early pre-Samaritan/LXX legal clarification."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-22-P1",
+      "is_poetry": false,
+      "analytical": "If fire breaks out and finds thorns, so that stacked-grain or the standing-grain or the field is consumed [lit. eaten], making-restitution the one who kindled the burning shall make-restitution.",
+      "literary": "If fire breaks out and catches in thorns, so that stacked grain or standing grain or the field is consumed, the one who started the fire shall surely make restitution.",
+      "dynamic": "If a fire breaks out and spreads into thornbushes, burning up stacked grain, standing grain, or a whole field, the person who started the fire must certainly pay full restitution.",
+      "exegetical_note": "MT 22:5 = Eng/LXX 22:6. FOUR CRITICAL OSHB OVERRIDES: (1) גָּדִישׁ (H1430a, ‘stacked grain / shocks of harvested grain,’ Swete LXX 22:6 ἅλωνας ‘threshing floors’) prints homograph gloss H1430b (‘tomb’)! (2–3) Both occurrences of אוֹ (H176, ‘or’) print ‘desire’; (4) Hiphil participle הַמַּבְעִר (‘the one who kindled,’ בָּעַר I H1197a, paired with OT hapax cognate noun הַבְּעֵרָה ‘the burning/fire,’ H1200) prints homograph H1197b (‘be brutish; be stupid’)! Notice the deliberate Hebrew catchword link joining vv. 4 and 5 through the verb בָּעַר (‘graze bare’ in v. 4 → ‘kindle/burn’ in v. 5). In Israel’s dry harvest season, burning off thorny brush (קֹצִים, H6975) easily ignited neighboring shocks (גָּדִישׁ) or unharvested standing crops (קָמָה, H7054); emphatic Piel InfAbs + Yiqtol שַׁלֵּם יְשַׁלֵּם mandates full compensation. Zero extant Qumran biblical fragments survive at 22:5."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-22-P1",
+      "is_poetry": false,
+      "analytical": "If a man gives to his neighbor silver [money] or articles [goods] to keep, and it is stolen from [the] house of the man, if the thief is found, he shall repay double [two].",
+      "literary": "If a man entrusts to his neighbor silver or goods for safekeeping, and they are stolen from the man’s house, then if the thief is caught, he shall pay double.",
+      "dynamic": "If someone leaves money or valuables with a neighbor for safekeeping and they are stolen from the neighbor’s house, the thief, if caught, must pay back double.",
+      "exegetical_note": "MT 22:6 = Eng/LXX 22:7. TWO OSHB OVERRIDES: (1) אוֹ (H176, ‘or’) prints ‘desire’; (2) מִבֵּית (‘from the house of,’ בַּיִת H1004a) prints homograph gloss H1004b (‘between’)! Opens the Covenant Code’s bailment/deposit laws (MT 22:6–14, closely paralleling Code of Hammurabi §§122–126): gratuitous safekeeping (לִשְׁמֹר) of silver bullion (כֶּסֶף H3701) or portable valuables/vessels (כֵּלִים, כְּלִי H3627; Swete LXX 22:7 ἀργύριον ἢ σκεύη). If an outside thief is caught, the thief bears the standard twofold penalty (שְׁנָיִם, matching v. 3). Verified Qumran scroll 4QpaleoExodᵐ (4Q22) is extant at MT 22:6–7."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-22-P1",
+      "is_poetry": false,
+      "analytical": "If the thief is not found, then [the] owner of the house shall draw near to God [or: the judges], [to determine] whether he has not stretched out his hand against [the] property of his neighbor.",
+      "literary": "If the thief is not caught, the owner of the house shall come near to God to show whether or not he has put his hand to his neighbor’s property.",
+      "dynamic": "If the thief is not caught, the homeowner must appear before God to establish under oath whether or not he has taken his neighbor’s property.",
+      "exegetical_note": "MT 22:7 = Eng/LXX 22:8. TWO OSHB OVERRIDES: (1) הַבַּיִת (‘the house,’ בַּיִת H1004a) prints ‘between’; (2) הָאֱלֹהִים (‘God,’ H430, 1st of 5× in ch. 22) prints ‘rulers; judges; divine ones; angels.’ COVENANT CODE CRUX (אֶל־הָאֱלֹהִים): Paired with 21:6 and 22:8, drawing near ‘to God’ (וְנִקְרַב ... אֶל־הָאֱלֹהִים) denotes appearing at a sanctuary or before God’s appointed judicial officers to swear an exculpatory sacred oath—confirmed both by the explicit ‘oath of Yahweh’ (שְׁבֻעַת יְהוָה) in 22:10 and by Swete LXX 22:8 (προσελεύσεται ὁ κύριος τῆς οἰκίας ἐνώπιον τοῦ θεοῦ καὶ ὀμεῖται ‘shall come before God and swear’), while traditional Jewish exegesis (Targum Onqelos) renders ‘the judges.’ Conditional negative אִם־לֹא reflects classical Hebrew self-imprecatory oath syntax (‘[swearing] that he has not laid his hand...’); noun מְלָאכָה (H4399, ordinarily ‘work’) here denotes personal ‘property / goods’ (compare Gen 33:14). Verified Qumran scroll 4QpaleoExodᵐ (4Q22) is extant at MT 22:6–7."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-22-P1",
+      "is_poetry": false,
+      "analytical": "For every matter of transgression—concerning ox, concerning donkey, concerning sheep, concerning garment, concerning any lost thing of which one says, “This [is] it”—before [lit. unto] God shall come [the] case of both of them; [the one] whom God condemns [lit. plural verb] shall repay double [two] to his neighbor.",
+      "literary": "In every case of breach of trust, whether for an ox, a donkey, a sheep, a garment, or any kind of lost thing of which someone says, “This is it,” the case of both parties shall come before God. The one whom God condemns shall pay double to his neighbor.",
+      "dynamic": "In every dispute over misappropriated property—whether an ox, a donkey, a sheep, a garment, or any lost item that someone claims, “That is mine!”—both parties must bring their case before God. The one whom God declares guilty must pay double to his neighbor.",
+      "exegetical_note": "MT 22:8 = Eng/LXX 22:9. OSHB OVERRIDES: All 6× occurrences of preposition עַל (H5921, ‘for / concerning’) print ‘forasmuch as’; both occurrences of אֱלֹהִים (idx=22 articular הָאֱלֹהִים and idx=28 anarthrous אֱלֹהִים, 2nd and 3rd of 5× H430 in ch. 22) print ‘rulers; judges; divine ones; angels.’ Locked glossary term דָּבָר (H1697, 2×: ‘matter / legal case’). CRITICAL MORPHOLOGICAL NOTE: Hiphil Yiqtol 3mp יַרְשִׁיעֻן (רָשַׁע H7561, ‘declare guilty / condemn,’ with archaic paragogic nun) is grammatically PLURAL in formal agreement with plural-form אֱלֹהִים—exactly as Genesis occasionally pairs plural verbs with אֱלֹהִים for the one God (Gen 20:13; 31:53; 35:7), while also encouraging the ‘judges’ interpretation (Targum Onqelos); Swete LXX 22:9 resolves singular passive through God (ἐνώπιον τοῦ θεοῦ ἐλεύσεται ἡ κρίσις ἀμφοτέρων, καὶ ὁ ἁλοὺς διὰ τοῦ θεοῦ ἀποτίσει διπλοῦν ‘convicted through God’). Idiomatic legal claim כִּי־הוּא זֶה (‘This is it!’) denotes positive identification of disputed property. Zero extant Qumran biblical fragments survive at 22:8–10."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-22-P1",
+      "is_poetry": false,
+      "analytical": "If a man gives to his neighbor a donkey or an ox or a sheep or [lit. and] any animal to keep, and it dies or is injured [lit. broken] or is driven-away [captured], [there being] no one seeing,",
+      "literary": "If a man entrusts to his neighbor a donkey, an ox, a sheep, or any beast for safekeeping, and it dies or is injured or is driven away without anyone seeing it,",
+      "dynamic": "If someone leaves a donkey, an ox, a sheep, or any other animal with a neighbor for safekeeping, and it dies, is injured, or is carried off with no eyewitnesses,",
+      "exegetical_note": "MT 22:9 = Eng/LXX 22:10. Override automated OSHB gloss ‘desire’ on all 4× occurrences of אוֹ (H176, ‘or’). Shifts from inanimate valuables kept inside a house (vv. 6–8) to livestock entrusted for pasture/care (בְּהֵמָה H929). Three unavoidable pastoral calamities—natural death (וּמֵת), broken limb/injury (נִשְׁבַּר, Niphal שָׁבַר H7665), or raid/capture by marauders (נִשְׁבָּה, Niphal שָׁבָה H7617)—occurring without an eyewitness (אֵין רֹאֶה; Swete LXX 22:10 reverses the first two verbs and renders καὶ μηδεὶς γνῷ ‘and no one knows’) cannot be settled by human testimony, preparing the sacred oath of v. 10."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-22-P1",
+      "is_poetry": false,
+      "analytical": "an oath of YHWH shall be between [the] two of them, that [lit. if not] he has not stretched out his hand against [the] property of his neighbor; and its owner shall accept [it], and he shall not make-restitution.",
+      "literary": "an oath by Yahweh shall be between both of them that he has not put his hand to his neighbor’s property; the owner shall accept the oath, and the other shall not make restitution.",
+      "dynamic": "an oath before Yahweh must settle the matter between them, declaring that the neighbor did not take the other person’s property. The owner must accept the oath, and no restitution is required.",
+      "exegetical_note": "MT 22:10 = Eng/LXX 22:11. FIRST OF TWO H3068 TOKENS IN EXODUS 22 (יְהוָה, ‘YHWH’ / ‘Yahweh’; note Swete LXX 22:11 substitutes τοῦ θεοῦ ‘of God’!). LOCKED GLOSSARY TERM: שְׁבֻעַת (שְׁבוּעָה H7621, ‘oath’—its sole occurrence in Exodus!). שְׁבֻעַת יְהוָה (‘an oath by Yahweh’) explicitly illuminates the identical clause אִם־לֹא שָׁלַח יָדוֹ בִּמְלֶאכֶת רֵעֵהוּ from 22:7: when no human eyewitness exists, invoking Yahweh’s covenant name places the custodian directly under divine scrutiny (compare 20:7; 1 Kgs 8:31–32). Plural-of-majesty noun בְּעָלָיו (‘its owner,’ with singular verb וְלָקַח ‘shall accept [it],’ recurring in vv. 11, 13, 14; Swete LXX καὶ οὕτως προσδέξεται ὁ κύριος αὐτοῦ) binds the owner to accept the sworn exoneration without demanding payment. Zero extant Qumran biblical fragments survive at 22:8–10."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-22-P1",
+      "is_poetry": false,
+      "analytical": "But if being-stolen it is stolen from with him, he shall make-restitution to its owner.",
+      "literary": "But if it is actually stolen from him, he shall make restitution to its owner.",
+      "dynamic": "However, if the animal really was stolen while in his care, he must make restitution to its owner.",
+      "exegetical_note": "MT 22:11 = Eng/LXX 22:12. Emphatic Qal InfAbs + Niphal Yiqtol 3ms גָּנֹב יִגָּנֵב (‘if it is indeed stolen,’ גָּנַב H1589) contrasts theft from a paid or responsible herdsman/custodian (which implies preventable negligence, compare Jacob’s words to Laban in Gen 31:39) with unavoidable raids or wild-animal predation (vv. 9–10, 12). Swete LXX 22:12 (ἐὰν δὲ κλαπῇ παρ᾽ αὐτοῦ, ἀποτίσει τῷ κυρίῳ) aligns tightly. Verified Qumran scroll 4QpaleoExodᵐ (4Q22) resumes extant text at MT 22:11–13."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-22-P1",
+      "is_poetry": false,
+      "analytical": "If being-torn it is torn [by beasts], he shall bring it [as] evidence [lit. a witness]; [for] the torn-carcass he shall not make-restitution.",
+      "literary": "If it is torn to pieces by a wild beast, he shall bring it as evidence; for the torn carcass he shall not make restitution.",
+      "dynamic": "If it was torn apart by a wild animal, he must bring the remains as evidence; he does not have to pay restitution for what was killed by wild beasts.",
+      "exegetical_note": "MT 22:12 = Eng/LXX 22:13. Emphatic Qal InfAbs + Niphal Yiqtol 3ms טָרֹף יִטָּרֵף (‘if it is indeed torn apart,’ טָרַף H2963) pairs with cognate noun הַטְּרֵפָה (‘the torn carcass,’ H2966, recurring in the dietary holiness law of 22:30). Under ancient pastoral custom (vividly echoed in Amos 3:12, rescuing two legs or a piece of an ear from a lion’s mouth, and Gen 37:33), presenting physical remnants as ‘witness/evidence’ (יְבִאֵהוּ עֵד, עֵד H5707) exonerated the herdsman from liability. Swete LXX 22:13 paraphrases ἄξει αὐτὸν ἐπὶ τὴν θήραν (‘he shall lead him [the owner] to the prey/kill’). Verified Qumran scroll 4QpaleoExodᵐ (4Q22) is extant at MT 22:11–13."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-22-P1",
+      "is_poetry": false,
+      "analytical": "And if a man borrows [lit. asks] [an animal] from his neighbor, and it is injured [lit. broken] or dies, its owner not being with it, making-restitution he shall make-restitution.",
+      "literary": "If a man borrows an animal from his neighbor, and it is injured or dies while its owner is not with it, he shall surely make full restitution.",
+      "dynamic": "If someone borrows an animal from a neighbor and it is injured or dies while the owner is not present, the borrower must certainly pay full restitution.",
+      "exegetical_note": "MT 22:13 = Eng/LXX 22:14. Override automated OSHB gloss ‘desire’ on אוֹ (H176, ‘or’). Verb יִשְׁאַל (שָׁאַל H7592, literally ‘asks for / borrows,’ compare 3:22; 11:2; 2 Kgs 6:5) introduces gratuitous borrowing (commodatum): unlike the custodian doing his neighbor a favor (vv. 9–10), a borrower derives all the benefit and therefore bears strict liability (שַׁלֵּם יְשַׁלֵּם) whenever the owner is absent (בְּעָלָיו אֵין־עִמּוֹ). Swete LXX 22:14 harmonizes with v. 9 by inserting a third contingency, ἢ αἰχμάλωτον γένηται (‘or is captured’). Verified Qumran scroll 4QpaleoExodᵐ (4Q22) is extant through MT 22:13."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-22-P1",
+      "is_poetry": false,
+      "analytical": "If its owner [was] with it, he shall not make-restitution; if it [was] hired, it came for its hiring-fee.",
+      "literary": "If its owner was with it, he shall not make restitution; if it was hired, the loss is covered by its hiring fee.",
+      "dynamic": "If the owner was present, the borrower does not have to make restitution. If the animal was rented, the rental fee covers the loss.",
+      "exegetical_note": "MT 22:14 = Eng/LXX 22:15. Two clear exceptions limit the borrower’s liability: (1) if the owner accompanied the animal (and could supervise its treatment), no restitution is owed; (2) compact legal maxim אִם־שָׂכִיר הוּא בָּא בִּשְׂכָרוֹ (literally ‘if it is hired [שָׂכִיר H7916], it came in/for its hire [שָׂכָר H7939]’; Swete LXX 22:15 ἐὰν δὲ μισθωτὸς ᾖ, ἔσται αὐτῷ ἀντὶ τοῦ μισθοῦ αὐτοῦ ‘it shall be to him in place of its hire’). Whether שָׂכִיר refers to a rented animal or a hired owner accompanying his beast, commercial rental shifts normal occupational risk onto the hiring fee already paid. Zero extant Qumran biblical fragments survive at 22:14–15."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-22-P2",
+      "is_poetry": false,
+      "analytical": "And if a man seduces a virgin who has not been betrothed and lies with her, paying-the-bride-price he shall acquire her for himself as a wife.",
+      "literary": "If a man seduces a virgin who is not betrothed and lies with her, he shall surely pay the bride-price to make her his wife.",
+      "dynamic": "If a man seduces an unengaged virgin and sleeps with her, he must certainly pay the bride-price and marry her.",
+      "exegetical_note": "MT 22:15 = Eng/LXX 22:16. CRITICAL OSHB OVERRIDE: Piel Yiqtol 3ms יְפַתֶּה (פָּתָה H6601, ‘entices / seduces,’ Swete LXX 22:16 ἀπατήσῃ) prints automated homograph gloss ‘be spacious; wide; open’! Legal status בְּתוּלָה אֲשֶׁר לֹא־אֹרָשָׂה (‘a virgin who has not been betrothed,’ Pual Qatal 3fs אָרַשׂ H781) distinguishes consensual seduction of an unbetrothed young woman from the capital offense involving a betrothed woman (Deut 22:23–27; compare the parallel unbetrothed statute in Deut 22:28–29). Emphatic InfAbs + Yiqtol מָהֹר יִמְהָרֶנָּה (מָהַר II H4117, 2 tokens here—its sole verbal attestation in the entire OT, denominative from מֹהַר ‘bride-price’ in v. 16; Swete LXX φερνῇ φερνιεῖ) obligates the seducer to formalize marriage and provide full economic security rather than abandoning her. Zero extant Qumran biblical fragments survive at 22:14–15."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-22-P2",
+      "is_poetry": false,
+      "analytical": "If refusing her father refuses to give her to him, silver he shall weigh out according to [the] bride-price of virgins.",
+      "literary": "If her father utterly refuses to give her to him, he shall weigh out silver equal to the bride-price for virgins.",
+      "dynamic": "If her father firmly refuses to let her marry him, the man must still pay an amount of silver equal to the customary bride-price for virgins.",
+      "exegetical_note": "MT 22:16 = Eng/LXX 22:17. Emphatic Piel InfAbs + Yiqtol מָאֵן יְמָאֵן (‘if her father utterly refuses,’ מָאֵן H3985; Swete LXX 22:17 ἀνανεύων ἀνανεύσῃ καὶ μὴ βούληται) protects the young woman from being forced into an undesirable marriage while preserving her economic restitution: the man must weigh out bullion silver (כֶּסֶף יִשְׁקֹל, pre-coinage payment by weight, compare Gen 23:16; Deut 22:29 sets a statutory fifty shekels) equal to ‘the bride-price of virgins’ (מֹהַר H4119, occurring only 3× OT: Gen 34:12, here, and 1 Sam 18:25; Swete LXX adds explicit τῷ πατρὶ ‘to the father’). Verified Qumran scroll 4QpaleoExodᵐ (4Q22) is extant at MT 22:16."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-22-P2",
+      "is_poetry": false,
+      "analytical": "A sorceress you shall not let live.",
+      "literary": "You shall not permit a sorceress to live.",
+      "dynamic": "You must not allow a sorceress to live.",
+      "exegetical_note": "MT 22:17 = Eng/LXX 22:18. Ultra-concise three-token apodictic capital law launching a stark triad of sacral-boundary offenses (sorcery, bestiality, and sacrificing to other gods, vv. 17–19). Feminine singular Piel participle מְכַשֵּׁפָה (‘a female sorcerer / sorceress,’ כָּשַׁף H3784, compare masculine מְכַשֵּׁף in Exod 7:11; Deut 18:10) reflects the prominent role of female incantation specialists in ancient Near Eastern magic, though Israelite law equally forbids male practitioners (Lev 20:27; Deut 18:10); Swete LXX 22:18 accordingly generalizes to masculine plural Φαρμακοὺς οὐ περιποιήσετε (‘You [pl.] shall not keep sorcerers/poisoners alive’). Piel תְחַיֶּה (חָיָה H2421, ‘preserve alive / permit to live’) forbids tolerating occult manipulation that subverts exclusive allegiance to Yahweh. Zero extant Qumran biblical fragments survive at 22:17."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-22-P2",
+      "is_poetry": false,
+      "analytical": "Everyone who lies with a beast, dying he shall be put to death.",
+      "literary": "Whoever lies with an animal shall surely be put to death.",
+      "dynamic": "Anyone who has sexual relations with an animal must certainly be put to death.",
+      "exegetical_note": "MT 22:18 = Eng/LXX 22:19. Participial capital formula matching Exodus 21:12, 15–17: כָּל־שֹׁכֵב עִם־בְּהֵמָה (‘everyone who lies [sexually] with an animal,’ שָׁכַב H7901 + בְּהֵמָה H929) followed by emphatic Qal InfAbs + Hophal Yiqtol 3ms מוֹת יוּמָת (‘shall surely be put to death’; compare Lev 18:23; 20:15–16; Deut 27:21). Violating the creational boundary between humanity and animals incurs the supreme sanction. Swete LXX 22:19 shifts passive מוֹת יוּמָת to active plural θανάτῳ ἀποκτενεῖτε αὐτούς (‘you shall put them to death,’ encompassing both human and animal as specified in Lev 20:15). Verified Qumran scroll 4QpaleoExodᵐ (4Q22) is extant at MT 22:18."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-22-P2",
+      "is_poetry": false,
+      "analytical": "One who sacrifices to [other] gods shall be devoted-to-destruction [placed-under-the-ban], except to YHWH alone.",
+      "literary": "Whoever sacrifices to any god other than Yahweh alone shall be devoted to destruction.",
+      "dynamic": "Anyone who offers a sacrifice to any god other than Yahweh alone must be completely destroyed.",
+      "exegetical_note": "MT 22:19 = Eng/LXX 22:20. SECOND AND FINAL H3068 TOKEN IN EXODUS 22 (לַיהוָה, ‘to YHWH’ / ‘to Yahweh’). Override automated gloss ‘rulers; judges; divine ones; angels’ on articular לָאֱלֹהִים (‘to [other] gods,’ H430, 4th of 5× in ch. 22; Swete LXX 22:20 anarthrous θεοῖς), while בַּד in לְבַדּוֹ (‘alone,’ H905a) genuinely carries the ‘alone’ sense. VERY FIRST BIBLICAL OCCURRENCE OF VERB חָרַם (H2763, cognate with locked glossary noun חֵרֶם H2764): Hophal Yiqtol 3ms יָחֳרָם (‘shall be irrevocably devoted to destruction / placed under the sacred ban,’ Swete LXX θανάτῳ ὀλεθρευθήσεται ‘shall be destroyed by death’). Standing as the Covenant Code’s direct enforcement of the First Commandment (20:3), offering animal sacrifice (זֹבֵחַ, זָבַח H2076) to any deity apart from Yahweh alone forfeits covenant life (compare Deut 13:13–18). Zero extant Qumran biblical fragments survive at 22:19."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-22-P3",
+      "is_poetry": false,
+      "analytical": "And a sojourner you [sg.] shall not wrong, and you [sg.] shall not oppress him, for sojourners you [pl.] were in [the] land of Egypt.",
+      "literary": "You shall not wrong or oppress a resident alien, for you were resident aliens in the land of Egypt.",
+      "dynamic": "You must not mistreat or oppress a resident alien, because you yourselves were once foreigners living in the land of Egypt.",
+      "exegetical_note": "MT 22:20 = Eng/LXX 22:21. LOCKED GLOSSARY TERMS: גֵּר (H1616, 2×, ‘sojourner’ / ‘resident alien’ / ‘foreigner’—the first statutory protection of the vulnerable resident alien in the Torah, framing an inclusio with 23:9; compare Lev 19:33–34; Deut 10:19) and אֶרֶץ (H776, ‘land’). Notice MT’s striking grammatical shift from 2ms personal prohibitions—Hiphil תוֹנֶה (יָנָה H3238, ‘wrong / exploit’) and Qal תִלְחָצֶנּוּ (לָחַץ H3905, ‘squeeze / oppress’—the exact verb describing Egyptian oppression of Israel in Exod 3:9!)—to the 2mp collective historical motive clause כִּי־גֵרִים הֱיִיתֶם (‘for sojourners you [pl.] were,’ Swete LXX 22:21 levels all three verbs to plural). Israel’s own memory of powerlessness in Egypt serves as the covenantal engine of social compassion. Verified Qumran scroll 4QpaleoExodᵐ (4Q22) is extant at MT 22:20."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-22-P3",
+      "is_poetry": false,
+      "analytical": "Any widow or [lit. and] fatherless-child [orphan] you [pl.] shall not afflict.",
+      "literary": "You shall not afflict any widow or fatherless child.",
+      "dynamic": "You must not take advantage of any widow or orphan.",
+      "exegetical_note": "MT 22:21 = Eng/LXX 22:22. CRITICAL OSHB OVERRIDE: Piel Yiqtol 2mp + paragogic nun תְעַנּוּן belongs to עָנָה II (H6031b, ‘afflict / mistreat / humble,’ Swete LXX 22:22 οὐ κακώσετε), NOT automated homograph gloss H6031a (‘be occupied; busied with’)! Together with the sojourner (v. 20), the widow (אַלְמָנָה H490) and fatherless child (יָתוֹם H3490, specifically a child lacking a father’s legal and economic protection) form the Bible’s classic triad of landless, legally vulnerable persons championed directly by Yahweh (Deut 10:18; Ps 68:6). Archaic paragogic nun on 2mp תְעַנּוּן lends heightened legislative solemnity. Zero extant Qumran biblical fragments survive at 22:21."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-22-P3",
+      "is_poetry": false,
+      "analytical": "If afflicting you afflict him, for if crying-out he cries out to me, hearing I will hear his outcry;",
+      "literary": "If you afflict them at all, and they cry out to me, I will surely hear their outcry,",
+      "dynamic": "If you mistreat them in any way and they cry out to me for help, I will certainly hear their cry.",
+      "exegetical_note": "MT 22:22 = Eng/LXX 22:23. CRITICAL OSHB OVERRIDE: Piel InfAbs + Yiqtol 2ms עַנֵּה תְעַנֶּה belongs to עָנָה II (H6031b, ‘afflict / mistreat’), NOT homograph gloss H6031a (‘be occupied; busied with’)! RARE TRIPLE INFINITIVE ABSOLUTE CRESCENDO: Three consecutive emphatic pairings—עַנֵּה תְעַנֶּה (‘afflicting you afflict’), צָעֹק יִצְעַק (‘crying out he cries out,’ צָעַק H6817), and שָׁמֹעַ אֶשְׁמַע (‘hearing I will hear,’ locked glossary שָׁמַע H8085)—deliberately echo Israel’s own cry of oppression in Egypt (Exod 2:23–24; 3:7, 9): if freed Israelites become new Pharaohs, Yahweh will hear the oppressed against Israel just as he once heard Israel against Egypt! MT shifts to distributive singular suffixes (אֹתוֹ / יִצְעַק / צַעֲקָתוֹ, preserved in OAV; OLV/ODV harmonize naturally to plural ‘them/their’ covering both widow and orphan, matching Swete LXX 22:23 αὐτοὺς ... αὐτῶν). Verified Qumran witnesses: BOTH 4QpaleoExodᵐ (4Q22, extant 22:22–30) and 4QpaleoGen-Exodˡ (4Q11, extant 22:22–23) preserve text here."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EXO-22-P3",
+      "is_poetry": false,
+      "analytical": "and my anger [lit. nose] will burn, and I will kill you [pl.] with the sword, and your wives will become widows and your sons [children] fatherless [orphans].",
+      "literary": "and my anger will burn hot, and I will kill you by the sword, so that your wives become widows and your children fatherless.",
+      "dynamic": "My anger will blaze against you, and I will strike you down with the sword; then your own wives will become widows and your children will become orphans.",
+      "exegetical_note": "MT 22:23 = Eng/LXX 22:24. Because human courts rarely punish powerful oppressors of widows and orphans, Yahweh himself steps in with measure-for-measure divine lex talionis: vivid Hebrew idiom וְחָרָה אַפִּי (literally ‘and my nostril/anger will burn,’ חָרָה H2734 + אַף H639; Swete LXX 22:24 ὀργισθήσομαι θυμῷ) leads to judgment by the sword (וְהָרַגְתִּי אֶתְכֶם בֶּחָרֶב, returning to 2mp collective accountability), reducing the oppressors’ own households to widows (אַלְמָנוֹת) and orphans (יְתֹמִים). Verified Qumran witnesses: BOTH 4QpaleoExodᵐ (4Q22) and 4QpaleoGen-Exodˡ (4Q11) preserve extant text at MT 22:23."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EXO-22-P3",
+      "is_poetry": false,
+      "analytical": "If silver [money] you [sg.] lend to my people, to the poor [one] with you, you shall not be to him like a creditor [moneylender]; you [pl.] shall not lay upon him interest [lit. a bite].",
+      "literary": "If you lend money to any of my people with you who is poor, you shall not act toward him like a moneylender, nor shall you charge him interest.",
+      "dynamic": "If you lend money to any of my people who are poor and living among you, you must not act like a harsh moneylender or charge them interest.",
+      "exegetical_note": "MT 22:24 = Eng/LXX 22:25. CRITICAL MORPHOLOGICAL OVERRIDE (PAUSAL 2MS SUFFIX MIS-TAGGED Sp2fs): Token 8 עִמָּךְ (HR/Sp2fs in automated OSHB tagging) is NOT feminine singular; it is a standard Tiberian masculine singular pausal form (ʿimmāk at athnach) addressing the male Israelite lender, matching 2ms תַּלְוֶה and תִהְיֶה! TWO OSHB GLOSS OVERRIDES: (1) עַמִּי (‘my people,’ עַם H5971a) prints ‘kinsman’; (2) עָלָיו (‘upon him,’ עַל H5921) prints ‘forasmuch as.’ Double appositional אֶת־עַמִּי אֶת־הֶעָנִי עִמָּךְ (‘to my people, [specifically] the poor one with you’; Swete LXX 22:25 τῷ ἀδελφῷ τῷ πενιχρῷ παρὰ σοί ‘your poor brother beside you’) frames subsistence loans as covenantal brotherhood rather than commercial exploitation. Noun נֶשֶׁךְ (‘interest / usury,’ H5392, derived from נָשַׁךְ ‘bite,’ literally a ‘bite’ gnawed off the borrower’s livelihood; Swete LXX τόκον) is prohibited by emphatic 2mp + paragogic nun לֹא־תְשִׂימוּן (compare Lev 25:35–37; Deut 23:20–21). Verified Qumran scroll 4QpaleoExodᵐ (4Q22) is extant at MT 22:22–30."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EXO-22-P3",
+      "is_poetry": false,
+      "analytical": "If taking-in-pledge you take-in-pledge [the] cloak [outer-garment] of your neighbor, by [the] going-down of the sun you shall return it to him;",
+      "literary": "If ever you take your neighbor’s cloak in pledge, you shall return it to him before the sun goes down,",
+      "dynamic": "If you ever take your neighbor’s cloak as collateral for a loan, you must return it to him before sunset,",
+      "exegetical_note": "MT 22:25 = Eng/LXX 22:26. CRITICAL OSHB OVERRIDE: Emphatic Qal InfAbs + Yiqtol 2ms חָבֹל תַּחְבֹּל belongs to חָבַל I (H2254a, ‘take in pledge / as collateral,’ Swete LXX 22:26 ἐνεχύρασμα ἐνεχυράσῃς), NOT automated homograph gloss H2254c (‘act corruptly; ruin’)! Notice 3ms suffix on תְּשִׁיבֶנּוּ (‘you shall return it’) refers back to feminine noun שַׂלְמַת (‘outer garment / cloak,’ H8008)—a common Hebrew gender neutralization (compare Deut 24:10–13; Amos 2:8). Phrase עַד־בֹּא הַשֶּׁמֶשׁ (literally ‘until the entering/going down of the sun,’ Swete LXX πρὸ δυσμῶν ἡλίου) protects the debtor from freezing night temperatures in the Palestinian highlands. Verified Qumran scroll 4QpaleoExodᵐ (4Q22) is extant at MT 22:22–30."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EXO-22-P3",
+      "is_poetry": false,
+      "analytical": "for it [is] his covering alone; it [is] his cloak for his skin—in what shall he lie down? And it shall be, when he cries out to me, then I will hear, for gracious [am] I.",
+      "literary": "for it is his only covering, his cloak against his skin. In what else shall he sleep? When he cries out to me, I will hear, for I am gracious.",
+      "dynamic": "because it is his only covering, the garment he wears over his body. What else does he have to sleep in? When he cries out to me, I will hear him, because I am gracious.",
+      "exegetical_note": "MT 22:26 = Eng/LXX 22:27. MASORETIC KETIV / QERE PAIR (2nd and final in ch. 22): Token 3 Ketiv (written) preserves archaic 3ms suffix כסותה (kĕsûtōh, matching 22:4 בעירה), whereas Qere (read, followed in primary tiers) updates to standard 3ms suffix כְסוּתוֹ (kĕsûtô, ‘his covering,’ כְּסוּת H3682). PENTATEUCHAL QERE PERPETUUM (2×): Tokens 2 and 5 both exhibit archaic epicene consonantal הוא pointed feminine הִוא (hîʾ, ‘it,’ referring to feminine שַׂלְמָה/שִׂמְלָה ‘cloak’). Noun שִׂמְלָתוֹ (שִׂמְלָה H8071) is a phonetic metathesis of v. 25 שַׂלְמָה; לְעֹרוֹ (‘for his skin/body’) is rendered euphemistically by Swete LXX 22:27 as ἀσχημοσύνης αὐτοῦ (‘of his nakedness/shame’). VERY FIRST BIBLICAL OCCURRENCE OF ADJECTIVE חַנּוּן (‘gracious,’ H2587, Swete LXX ἐλεήμων ‘merciful’): anchoring Israelite humanitarian law directly in Yahweh’s own gracious character (anticipating the classic Sinai confession רַחוּם וְחַנּוּן in Exod 34:6!), paired with locked glossary verb שָׁמַע (H8085, ‘hear’). Verified Qumran scroll 4QpaleoExodᵐ (4Q22) is extant at MT 22:22–30."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EXO-22-P3",
+      "is_poetry": false,
+      "analytical": "God [or: judges] you shall not revile, and a chieftain [ruler] among your people you shall not curse.",
+      "literary": "You shall not revile God, nor curse a ruler of your people.",
+      "dynamic": "You must not revile God or curse a leader of your people.",
+      "exegetical_note": "MT 22:27 = Eng/LXX 22:28. FOUR CRITICAL OSHB OVERRIDES: (1) אֱלֹהִים (‘God,’ H430, 5th and final occurrence in ch. 22) prints ‘rulers; judges; divine ones; angels’; (2) Piel תְקַלֵּל (קָלַל H7043, ‘revile / treat with contempt / curse’) prints ‘be slight; swift’; (3) locked glossary term נָשִׂיא (H5387a, ‘leader / ruler / chieftain’) prints homograph gloss H5387b (‘rising mist; vapour’)! (4) בְעַמְּךָ (‘among/of your people,’ עַם H5971a) prints ‘kinsman.’ Sole occurrence of locked glossary verb אָרַר (H779, ‘curse’) in Exodus! THREE HISTORIC INTERPRETATIONS OF אֱלֹהִים: (1) ‘God’ (primary tiers—pairing supreme reverence for God with honor for civil leadership, compare 1 Kgs 21:10; Prov 24:21); (2) ‘judges’ (human judicial authorities, Targum Onqelos and rabbinic halakhah, paralleling נָשִׂיא); (3) plural ‘gods’ in Swete LXX 22:28 (Θεοὺς οὐ κακολογήσεις, καὶ ἄρχοντας τοῦ λαοῦ σου οὐ κακῶς ἐρεῖς—famously cited by Philo and Josephus as forbidding insults against foreign deities). Paul quotes the second clause directly in Acts 23:5. Verified Qumran scroll 4QpaleoExodᵐ (4Q22) is extant at MT 22:22–30."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EXO-22-P3",
+      "is_poetry": false,
+      "analytical": "Your fullness [harvest-yield] and your outflow [lit. tear / press-juice] you shall not delay; [the] firstborn of your sons you shall give to me.",
+      "literary": "You shall not hold back the fullness of your harvest or the outflow of your presses. You shall give me the firstborn of your sons.",
+      "dynamic": "You must not hold back offerings from your abundant grain harvest or from the pressing of your wine and olive oil. You must dedicate the firstborn of your sons to me.",
+      "exegetical_note": "MT 22:28 = Eng/LXX 22:29. Rare agricultural pair: מְלֵאָתְךָ (‘your fullness / abundant grain yield,’ מְלֵאָה H4395, occurring as a noun only 3× in the Torah—here, Num 18:27, and Deut 22:9; WLC/OSHB also tags 5× feminine adjective forms under H4395) and OT hapax legomenon דִּמְעֲךָ (דֶּמַע H1831, literally ‘your weeping/tear-drops,’ poetic term for the flowing liquid outflow of winepress and olive press—confirmed by Swete LXX 22:29 ἀπαρχὰς ἅλωνος καὶ ληνοῦ σου ‘firstfruits of your threshing floor and winepress’). Locked glossary term בְּכוֹר (H1060, ‘firstborn’): Israel’s firstborn sons belong to Yahweh by Passover liberation and are redeemed rather than sacrificed (explicitly governed by Exod 13:2, 13, 15; 34:20; Num 3:40–51; 18:15–16). Verified Qumran scroll 4QpaleoExodᵐ (4Q22) is extant at MT 22:22–30."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EXO-22-P3",
+      "is_poetry": false,
+      "analytical": "So you shall do with your ox, with your flock: seven days it shall be with its mother; on the eighth day you shall give it to me.",
+      "literary": "You shall do likewise with your cattle and your flocks: seven days the newborn shall stay with its mother, and on the eighth day you shall give it to me.",
+      "dynamic": "You must do the same with your cattle and your flocks: let the newborn stay with its mother for seven days, and on the eighth day give it to me.",
+      "exegetical_note": "MT 22:29 = Eng/LXX 22:30. Override automated OSHB gloss ‘forasmuch as’ on כֵּן (H3651, ‘so / thus’). Collective singulars שׁוֹר (‘ox / cattle,’ H7794) and צֹאן (‘flock / sheep and goats,’ H6629) stand asyndetically; Swete LXX 22:30 expands the list by adding καὶ τὸ ὑποζύγιόν σου (‘and your donkey,’ harmonizing with 13:13). Humanitarian seven-day maternal bonding interval before eighth-day sacrificial dedication mirrors both Lev 22:27 and the eighth-day rite of infant circumcision (Gen 17:12; Lev 12:3). Verified Qumran scroll 4QpaleoExodᵐ (4Q22) is extant at MT 22:22–30."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "EXO-22-P3",
+      "is_poetry": false,
+      "analytical": "And men [people] of holiness you [pl.] shall be to me; therefore [lit. and] flesh in the field—torn-meat—you shall not eat; to the dog[s] you shall throw it.",
+      "literary": "You shall be consecrated people to me; therefore do not eat flesh torn in the field, but throw it to the dogs.",
+      "dynamic": "You are to be my holy people, so you must never eat meat from an animal torn apart by wild beasts in the field; throw it to the dogs instead.",
+      "exegetical_note": "MT 22:30 = Eng/LXX 22:31. LOCKED GLOSSARY TERMS: קֹדֶשׁ (H6944, ‘holiness / sacredness’) in the elevated vocation title אַנְשֵׁי־קֹדֶשׁ (‘people of holiness / consecrated people,’ echoing Israel’s Sinai charter גּוֹי קָדוֹשׁ in 19:6) and בָּשָׂר (H1320, ‘flesh / meat’). Twin 2mp verbs bearing solemn archaic paragogic nun (תִּהְיוּן ‘you shall be’ and תַּשְׁלִכוּן ‘you shall throw’) close the chapter by linking covenant holiness to everyday dietary purity: flesh torn by predators in the open field (טְרֵפָה H2966, echoing 22:12) retains un-drained blood (compare Gen 9:4; Lev 17:15; Deut 14:21) and is therefore consigned to the scavengers (generic singular לַכֶּלֶב ‘to the dogs’). SWETE LXX ALIGNMENT NOTE: Because ch_22.json aligns LXX 22:1–30 onto MT 22:1–30 (a +1 shift across the chapter), Swete LXX 22:31 (translating MT 22:30) is truncated off the end of the source dataset—LXX does NOT omit this verse. Verified Qumran scroll 4QpaleoExodᵐ (4Q22) is extant through MT 22:30."
+    }
+  ]
+}

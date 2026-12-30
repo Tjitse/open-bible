@@ -1,0 +1,194 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 116,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-116-P1",
+      "title": "Love and Thanksgiving to Yahweh Who Delivers From Death",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "PSA-116-P2",
+      "title": "The Cup of Salvation and Fulfilled Vows in Yahweh’s Courts",
+      "start_verse": 10,
+      "end_verse": 19
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-116-P1",
+      "is_poetry": true,
+      "analytical": "I love [him], for YHWH hears\nmy voice, my pleas-for-mercy.",
+      "literary": "I love Yahweh, for he hears my voice\nand my earnest pleas for mercy;",
+      "dynamic": "I love Yahweh, for he listens\nto my voice and my pleas for mercy.",
+      "exegetical_note": "Masoretic paragraph start; MT 116:1 = EV 116:1 (Category C untitled individual thanksgiving psalm, 1:1 MT=EV throughout). CRITICAL SWETE LXX SPLIT: Swete LXX divides MT Psalm 116 into TWO separate psalms—MT 116:1–9 maps to Swete 114:1–9, and MT 116:10–19 maps to Swete 115:1–10 (Swete verse = MT verse − 9), with Swete 115:5 (= MT 116:14) genuinely blank in Codex Vaticanus! Chapter 116 overview: 19 poetic verses (131 WLC tokens), 15 occurrences of H3068 יְהוָה (vv. 1, 4 [2×], 5, 6, 7, 9, 12, 13, 14, 15, 16, 17, 18, 19), 1 occurrence of H3050 יָהּ (closing imperative הַלְלוּ־יָהּ in v. 19), 1 occurrence of H7585 שְׁאוֹל (‘Sheol,’ v. 3), and rich Late Biblical Hebrew/Aramaizing morphology (2fs -āykî in v. 7, 3ms -ôhî in v. 12, 2fs -ēkî in v. 19). First of 15 occurrences of H3068 יְהוָה in ch. 116. Opening verb אָהַבְתִּי (Qal qatal 1cs of אָהַב H157) stands without an explicit direct object in MT (either ellipsis of ‘[him/Yahweh]’ or object clause ‘I love that Yahweh hears...’, as in Swete 114:1 Ἁλληλουιά. Ἠγάπησα ὅτι εἰσακούσεται ὁ θεὸς τῆς φωνῆς τῆς δεήσεώς μου, where Vaticanus prepends Ἁλληλουιά from MT 115:18 and reads ὁ θεός ‘God’ for יְהוָה). Unusual construct-like apposition אֶת־קוֹלִי תַּחֲנוּנָי (‘my voice, my supplications,’ H6963 + H8469). WLC marks a paseq divider after יִשְׁמַע."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-116-P1",
+      "is_poetry": true,
+      "analytical": "Because he has inclined his ear to me,\neven throughout my days I will call-out.",
+      "literary": "because he has turned his ear toward me,\nI will call on him all my days.",
+      "dynamic": "Because he leaned in to hear me,\nI will call on him as long as I live.",
+      "exegetical_note": "MT 116:2 = EV 116:2; Swete 114:2 (ὅτι ἔκλινεν τὸ οὖς αὐτοῦ ἐμοί, καὶ ἐν ταῖς ἡμέραις αὐτοῦ ἐπεκαλεσάμην.). Anthropomorphic idiom הִטָּה אָזְנוֹ לִי (Hiphil qatal of נָטָה H5186 + אֹזֶן H241, ‘inclined his ear to me,’ cf. Ps 17:6; 31:3; 71:2) elicits lifelong prayer: וּבְיָמַי אֶקְרָא (‘and in/throughout my days I will call,’ H3117 + H7121). Notice Swete 114:2 reads 3ms suffix ‘in his days’ (ἐν ταῖς ἡμέραις αὐτοῦ) and past aorist ἐπεκαλεσάμην (‘I called’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-116-P1",
+      "is_poetry": true,
+      "analytical": "[The] cords of death encompassed me,\nand [the] straits of Sheol found me;\ndistress and sorrow I found.",
+      "literary": "The cords of death closed tightly around me,\nand the narrow grip of Sheol overtook me;\ndistress and sorrow came upon me.",
+      "dynamic": "The ropes of death wrapped around me,\nand the tight grip of Sheol caught hold of me;\nI was overwhelmed by anguish and grief.",
+      "exegetical_note": "MT 116:3 = EV 116:3; Swete 114:3 (περιέσχον με ὠδῖνες θανάτου, κίνδυνοι ᾅδου εὕροσάν με· θλίψιν καὶ ὀδύνην εὗρον.). HARD LOCK ON H7585 שְׁאוֹל: Fourteenth of 16 occurrences of שְׁאוֹל in Psalms, rendered strictly as ‘Sheol’ across ALL three tiers (never ‘hell’ or ‘grave’; Swete ᾅδου). Opening colon אֲפָפוּנִי חֶבְלֵי־מָוֶת (‘the cords of death encompassed me,’ אָפַף H661 + BDB חֶבֶל I ‘cord, snare,’ H2256) echoes Ps 18:5 verbatim (where Swete likewise renders homograph חֵבֶל as ὠδῖνες ‘pangs’). Notice the deliberate Hebrew wordplay linking colas 2 and 3: מְצָרֵי (‘straits, tight confines,’ H4712) + מְצָאוּנִי (‘found/overtook me,’ מָצָא H4672) // צָרָה (‘distress/anguish,’ BDB צָרָה I H6869—override erroneous OSHB gloss ‘dearth; destitution’!) + וְיָגוֹן (‘and sorrow,’ H3015) + אֶמְצָא (‘I found’). WLC marks a paseq divider after אֲפָפוּנִי."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-116-P1",
+      "is_poetry": true,
+      "analytical": "Then on [the] name of YHWH I called:\n“Please, YHWH, rescue my soul [life]!”",
+      "literary": "Then I called upon the name of Yahweh:\n“Please, Yahweh, rescue my soul!”",
+      "dynamic": "Then I called out on the name of Yahweh:\n“Yahweh, I beg you, rescue my life!”",
+      "exegetical_note": "MT 116:4 = EV 116:4; Swete 114:4 (καὶ τὸ ὄνομα Κυρίου ἐπεκαλεσάμην Ὦ Κύριε, ῥῦσαι τὴν ψυχήν μου.). Second and third of 15 occurrences of H3068 יְהוָה in ch. 116—both preserved explicitly across all three tiers. Calling on שֵׁם־יְהוָה (‘the name of Yahweh,’ H8034, recurring as a structural refrain in vv. 13 and 17) leads into the urgent cry אָנָּה יְהוָה מַלְּטָה נַפְשִׁי (entreaty particle אָנָּה ‘please/ah!’ H577, echoed in v. 16 and Ps 118:25 + Piel imperative with paragogic -â of מָלַט ‘deliver, rescue,’ H4422 + נֶפֶשׁ ‘soul/life,’ H5315)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-116-P1",
+      "is_poetry": true,
+      "analytical": "Gracious [is] YHWH and righteous,\nand our God [is] showing-compassion.",
+      "literary": "Gracious is Yahweh, and righteous;\nour God is full of compassion.",
+      "dynamic": "Yahweh is gracious and righteous;\nour God overflows with compassion.",
+      "exegetical_note": "MT 116:5 = EV 116:5; Swete 114:5 (ἐλεήμων καὶ δίκαιος ὁ κύριος, καὶ Κύριος ὁ θεὸς ἡμῶν ἐλεᾷ.). Fourth of 15 occurrences of H3068 יְהוָה in ch. 116 (note Codex L points יְהֹוָה with full holem here and in v. 6). Override automated OSHB gloss ‘rulers’ on אֱלֹהֵינוּ (‘our God,’ H430). Directly echoes the Sinai covenant character formula of Exod 34:6 (and Ps 111:4; 112:4): חַנּוּן (‘gracious,’ H2587), צַדִּיק (‘righteous,’ H6662), and Piel participle מְרַחֵם (רָחַם ‘show compassion,’ H7355)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-116-P1",
+      "is_poetry": true,
+      "analytical": "Guarding [the] simple [is] YHWH;\nI was brought-low, and to me he brought-salvation.",
+      "literary": "Yahweh watches over the simplehearted;\nwhen I was brought low, he saved me.",
+      "dynamic": "Yahweh guards the unassuming and vulnerable;\nwhen I was laid completely low, he saved me.",
+      "exegetical_note": "MT 116:6 = EV 116:6; Swete 114:6 (φυλάσσων τὰ νήπια ὁ κύριος· ἐταπεινώθην, καὶ ἔσωσέν με.). Fifth of 15 occurrences of H3068 יְהוָה in ch. 116. Qal participle שֹׁמֵר (שָׁמַר ‘guard, protect,’ H8104) cares for פְּתָאיִם (‘the simple, guileless, vulnerable,’ plural of פְּתִי H6612; Swete τὰ νήπια ‘infants/little ones’). Colon 2 pairs Qal qatal דַּלּוֹתִי (דָּלַל ‘be brought low, languish,’ H1809) with the striking uncontracted Hiphil yiqtol יְהוֹשִׁיעַ (יָשַׁע H3467, retaining the intervocalic ה as in 1 Sam 17:47; Ps 28:7; 45:18), functioning with preterite/gnomic force (‘he saved me’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-116-P1",
+      "is_poetry": true,
+      "analytical": "Return, my soul, to your resting-places,\nfor YHWH has dealt-bountifully with you.",
+      "literary": "Return, my soul, to your place of rest,\nfor Yahweh has been bountiful toward you.",
+      "dynamic": "Settle back into your peace, my soul,\nfor Yahweh has been abundantly good to you.",
+      "exegetical_note": "MT 116:7 = EV 116:7; Swete 114:7 (ἐπίστρεψον, ἡ ψυχή μου, εἰς τὴν ἀνάπαυσίν σου, ὅτι Κύριος εὐηργέτησέν σε·). Sixth of 15 occurrences of H3068 יְהוָה in ch. 116. GENUINE 2FS ADDRESS & ARAMAIZING MORPHOLOGY: Both לִמְנוּחָיְכִי (‘to your resting-places/full rest,’ plural of intensity from מְנוּחָה H4496) and עָלָיְכִי (‘with/upon you,’ עַל H5921—override OSHB ‘forasmuch as’!) carry the genuine 2fs suffix in archaic/Aramaizing form -āykî, matching 2fs imperative שׁוּבִי (שׁוּב H7725) addressing feminine נַפְשִׁי (‘my soul,’ H5315; compare the same Aramaizing -āykî/-ēkî endings in Ps 103:3–5 and 116:19). Verb גָּמַל (H1580, ‘deal fully/bountifully with,’ cf. Ps 13:6; 142:8) anticipates the hapax noun תַּגְמוּלוֹהִי (‘his bountiful dealings’) in v. 12."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-116-P1",
+      "is_poetry": true,
+      "analytical": "For you have delivered my soul from death,\nmy eye from tears,\nmy foot from stumbling.",
+      "literary": "For you have rescued my soul from death,\nspared my eyes from tears,\nand kept my feet from stumbling.",
+      "dynamic": "For you have rescued my life from death,\nmy eyes from weeping,\nand my feet from tripping and falling.",
+      "exegetical_note": "MT 116:8 = EV 116:8; Swete 114:8 (ὅτι ἐξείλατο τὴν ψυχήν μου ἐκ θανάτου, τοὺς ὀφθαλμούς μου ἀπὸ δακρύων, καὶ τοὺς πόδας μου ἀπὸ ὀλισθήματος.). Override OSHB ‘spring’ on עֵינִי (‘my eye,’ BDB עַיִן I H5869). Direct 2ms address to Yahweh (Piel qatal חִלַּצְתָּ, חָלַץ H2502, ‘you have delivered/pulled free,’ whereas Swete 114:8 retains 3ms ἐξείλατο ‘he delivered’) echoes Ps 56:14 closely, including the rare noun דֶּחִי (‘stumbling/falling,’ H1762, occurring ONLY in Ps 56:14 and 116:8!). Singular nouns עֵינִי (‘my eye’) and רַגְלִי (‘my foot’) stand poetically for both eyes and feet."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-116-P1",
+      "is_poetry": true,
+      "analytical": "I will walk-continually before YHWH\nin [the] lands of the living.",
+      "literary": "I will walk in Yahweh’s sight\nthrough the lands of the living.",
+      "dynamic": "I will walk steadily in Yahweh’s presence\nhere in the land of the living.",
+      "exegetical_note": "MT 116:9 = EV 116:9; Swete 114:9 (εὐαρεστήσω ἐναντίον Κυρίου ἐν χώρᾳ ζώντων.). Seventh of 15 occurrences of H3068 יְהוָה in ch. 116. Override erroneous OSHB gloss ‘kinsfolk’ on הַחַיִּים (‘the living,’ BDB חַי I H2416). Hithpael yiqtol אֶתְהַלֵּךְ (הָלַךְ H1980, ‘walk to and fro / live in fellowship before Yahweh,’ recalling Gen 17:1 and Ps 56:14; rendered idiomatically in Swete by εὐαρεστήσω ‘I will be well-pleasing,’ as in Gen 5:22, 24) rejoices in restored life בְּאַרְצוֹת הַחַיִּים (plural of expanse ‘lands/realm of the living,’ contrasting Sheol in v. 3). SWETE PSALM BOUNDARY: Swete Psalm 114 concludes here; MT 116:10 launches a separate Greek psalm, Swete Psalm 115!"
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-116-P2",
+      "is_poetry": true,
+      "analytical": "I kept-faith [believed] even when I spoke;\nI—I was greatly afflicted.",
+      "literary": "I kept my faith even when I said,\n“I am deeply afflicted.”",
+      "dynamic": "I held fast to my trust even when I cried out,\n“I am overwhelmed with affliction!”",
+      "exegetical_note": "MT 116:10 = EV 116:10; Swete 115:1 (Ἁλληλουιά. Ἐπίστευσα, διὸ ἐλάλησα· ἐγὼ δὲ ἐταπεινώθην σφόδρα.). SWETE LXX SPLIT BOUNDARY: Swete LXX opens a brand-new psalm here (Swete 115:1–10 = MT 116:10–19) with its own opening Ἁλληλουιά! TWO CRITICAL OSHB OVERRIDES: (1) Hiphil qatal הֶאֱמַנְתִּי (אָמַן H539, ‘I believed / held firm in faith’) prints Qal gloss ‘confirm; support; foster-father’; (2) Qal qatal עָנִיתִי (BDB עָנָה III ‘be bowed down, afflicted,’ H6031; confirmed by Swete ἐταπεινώθην) prints wrong homograph gloss ‘be occupied; busied with’ (BDB עָנָה II)! SYNTACTIC CRUX & NT CITATION: Hebrew הֶאֱמַנְתִּי כִּי אֲדַבֵּר admits two classic construals—(a) concessive/temporal (‘I kept faith even when I spoke [saying], “I am deeply afflicted”’, paralleling the quoted outcry of v. 11 ‘I said in my alarm...’), or (b) causal/consecutive (‘I believed, therefore I spoke’, followed by Swete 115:1 Ἐπίστευσα, διὸ ἐλάλησα). Paul quotes Swete 115:1 verbatim in 2 Cor 4:13 (κατὰ τὸ γεγραμμένον, “Ἐπίστευσα, διὸ ἐλάλησα”, καὶ ἡμεῖς πιστεύομεν, διὸ καὶ λαλοῦμεν) to anchor bold apostolic speech in unshaken faith."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-116-P2",
+      "is_poetry": true,
+      "analytical": "I myself said in my alarm,\n“Every human [is] a liar [deceptive].”",
+      "literary": "I said in my dismay,\n“Every mortal is a liar.”",
+      "dynamic": "In my panic I blurted out,\n“Not a single human being can be trusted!”",
+      "exegetical_note": "MT 116:11 = EV 116:11; Swete 115:2 (ἐγὼ εἶπα ἐν τῇ ἐκστάσει μου Πᾶς ἄνθρωπος ψεύστης.). Parallels v. 10 with emphatic pronoun אֲנִי (‘I myself’) confessing hasty despair בְחָפְזִי (inf. const. of חָפַז ‘be in alarm, trepidation, panic,’ H2648; cf. Ps 31:23; Swete ἐν τῇ ἐκστάσει μου ‘in my distraction/amazement’). The sweeping cry כָּל־הָאָדָם כֹּזֵב (‘every human is deceptive/a liar,’ H120 + Qal ptc. כָּזַב H3576) contrasts frail, unreliable human help against Yahweh’s unfailing fidelity (echoed in Rom 3:4 πᾶς δὲ ἄνθρωπος ψεύστης)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-116-P2",
+      "is_poetry": true,
+      "analytical": "What will I return to YHWH\n[for] all his bountiful-deeds toward me?",
+      "literary": "How can I repay Yahweh\nfor all his bountiful deeds toward me?",
+      "dynamic": "What could I possibly give back to Yahweh\nfor all his generous kindness to me?",
+      "exegetical_note": "MT 116:12 = EV 116:12; Swete 115:3 (τί ἀνταποδώσω τῷ κυρίῳ περὶ ὧν ἀνταπέδωκέν μοι;). Eighth of 15 occurrences of H3068 יְהוָה in ch. 116. Override OSHB ‘forasmuch as’ on עָלָי (‘upon/toward me,’ H5921). Hiphil yiqtol אָשִׁיב (שׁוּב H7725, ‘return/repay’) asks the grateful worshiper’s central question regarding כָּל־תַּגְמוּלוֹהִי (‘all his benefits/bountiful dealings,’ H8408)—an Old Testament hapax legomenon (1× OT, derived from גָּמַל ‘deal bountifully,’ echoing v. 7!) carrying the unmistakable Aramaic 3ms plural pronominal suffix -ôhî."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-116-P2",
+      "is_poetry": true,
+      "analytical": "[The] cup of salvations I will lift-up,\nand on [the] name of YHWH I will call.",
+      "literary": "I will lift up the cup of salvation\nand call upon the name of Yahweh.",
+      "dynamic": "I will raise the cup of deliverance\nand invoke the name of Yahweh.",
+      "exegetical_note": "MT 116:13 = EV 116:13; Swete 115:4 (ποτήριον σωτηρίου λήμψομαι, καὶ τὸ ὄνομα Κυρίου ἐπικαλέσομαι.). Ninth of 15 occurrences of H3068 יְהוָה in ch. 116. CRITICAL OSHB HOMOGRAPH OVERRIDE: Token 1 כּוֹס (BDB כּוֹס I ‘cup,’ H3563; Swete ποτήριον) prints absurd automated homograph gloss ‘owl’ (BDB כּוֹס II)! Intensive plural יְשׁוּעוֹת (‘salvations/full deliverance,’ H3444) describes the ritual drink-offering or thanksgiving toast lifted (אֶשָּׂא, נָשָׂא H5375) at the communal peace-offering meal (vv. 17–19; later woven deeply into the cups of the Passover Seder), paired with the refrain וּבְשֵׁם יְהוָה אֶקְרָא (echoing v. 4 and recurring in v. 17)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-116-P2",
+      "is_poetry": true,
+      "analytical": "My vows to YHWH I will pay,\nin [the] presence, pray, of all his people.",
+      "literary": "I will fulfill my vows to Yahweh\nin the presence of all his people.",
+      "dynamic": "I will keep every vow I made to Yahweh\nright before all his assembled people.",
+      "exegetical_note": "MT 116:14 = EV 116:14; GENUINE CODEX VATICANUS (LXX-B) BLANK AT SWETE 115:5 (empty in Swete 1930, one of only 7 genuine LXX-B omissions across the entire Psalter—omitting this first occurrence of the vow refrain that recurs verbatim in MT 116:18 = Swete 115:9!). Tenth of 15 occurrences of H3068 יְהוָה in ch. 116. Override OSHB ‘kinsman’ on עַמּוֹ (‘his people,’ H5971). Piel yiqtol אֲשַׁלֵּם (שָׁלַם H7999, ‘pay/fulfill’) discharges נְדָרַי (‘my vows,’ H5088) publicly before the congregation: נֶגְדָה־נָּא (preposition נֶגֶד H5048 with emphatic paragogic -â + exhortative particle נָּא H4994, ‘in full sight of’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-116-P2",
+      "is_poetry": true,
+      "analytical": "Costly [Precious] in [the] eyes of YHWH\n[is] the death of his faithful-ones.",
+      "literary": "Costly in the sight of Yahweh\nis the death of his loyal ones.",
+      "dynamic": "Deeply costly in Yahweh’s eyes\nis the death of those devoted to him.",
+      "exegetical_note": "MT 116:15 = EV 116:15; Swete 115:6 (τίμιος ἐναντίον Κυρίου ὁ θάνατος τῶν ὁσίων αὐτοῦ.). Eleventh of 15 occurrences of H3068 יְהוָה in ch. 116. Override OSHB ‘spring’ on בְּעֵינֵי (‘in the eyes of,’ BDB עַיִן I H5869). Adjective יָקָר (‘costly, weighty, precious,’ H3368) in this thanksgiving-for-deliverance context (vv. 3, 8, 16) does NOT mean Yahweh welcomes the demise of his faithful; rather, their death is ‘costly / grievous / no light matter’ in his sight, so he does not lightly surrender them to death (compare 1 Sam 26:21; 2 Kgs 1:13–14; Ps 72:14 יֵיקַר דָּמָם בְּעֵינָיו ‘precious/costly is their blood in his sight’). Noun הַמָּוְתָה (‘the death,’ H4194) preserves an archaic poetic final -â, paired with locked glossary חֲסִידָיו (‘his faithful/loyal ones,’ H2623, from חֶסֶד; Swete τῶν ὁσίων αὐτοῦ)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-116-P2",
+      "is_poetry": true,
+      "analytical": "Ah, YHWH, surely I [am] your servant—\nI [am] your servant, [the] son of your maidservant;\nyou have loosed my bonds.",
+      "literary": "Yahweh, truly I am your servant—\nI am your servant, the child of your maidservant;\nyou have untied my chains.",
+      "dynamic": "Ah, Yahweh, I truly am your servant;\nI belong to you, born of your own maidservant;\nyou have broken loose my chains!",
+      "exegetical_note": "MT 116:16 = EV 116:16; Swete 115:7 (ὦ Κύριε, ἐγὼ δοῦλος σός, ἐγὼ δοῦλος σὸς καὶ υἱὸς τῆς παιδίσκης σου· διέρρηξας τοὺς δεσμούς μου.). Twelfth of 15 occurrences of H3068 יְהוָה in ch. 116. Opening entreaty particle אָנָּה (H577, echoing v. 4) introduces emphatic כִּי (‘surely/truly’) and doubled self-dedication עַבְדֶּךָ / עַבְדְּךָ (‘your servant,’ H5650), reinforced by the ancient household idiom בֶּן־אֲמָתֶךָ (‘son of your maidservant,’ H1121 + H519, i.e., a homeborn servant belonging permanently to the master’s household; cf. Exod 21:4; Ps 86:16). Piel qatal פִּתַּחְתָּ (פָּתַח H6605, ‘you have untied/loosed’) governs לְמוֹסֵרָי (‘my bonds/fetters,’ H4147, using Late Biblical/Aramaizing preposition לְ as direct-object marker; Swete διέρρηξας τοὺς δεσμούς μου)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-116-P2",
+      "is_poetry": true,
+      "analytical": "To you I will sacrifice a sacrifice of thanksgiving,\nand on [the] name of YHWH I will call.",
+      "literary": "To you I will offer a sacrifice of thanksgiving\nand call upon the name of Yahweh.",
+      "dynamic": "To you I will present a thank offering\nand invoke the name of Yahweh.",
+      "exegetical_note": "MT 116:17 = EV 116:17; Swete 115:8 (σοὶ θύσω θυσίαν αἰνέσεως·). Thirteenth of 15 occurrences of H3068 יְהוָה in ch. 116. Cognate verb and noun אֶזְבַּח זֶבַח תּוֹדָה (‘I will sacrifice a sacrifice of thanksgiving,’ H2076 + H2077 + H8426) refers to the joyful communal peace-offering prescribed for delivered worshipers (Lev 7:12–15; Ps 107:22), paired with the third occurrence of the refrain וּבְשֵׁם יְהוָה אֶקְרָא (vv. 4, 13, 17). Notice Swete 115:8 (Codex Vaticanus) preserves only the first colon, omitting the repeated second colon ‘and on the name of Yahweh I will call.’"
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-116-P2",
+      "is_poetry": true,
+      "analytical": "My vows to YHWH I will pay,\nin [the] presence, pray, of all his people,",
+      "literary": "I will fulfill my vows to Yahweh\nin the presence of all his people,",
+      "dynamic": "I will keep every vow I made to Yahweh\nright before all his assembled people,",
+      "exegetical_note": "MT 116:18 = EV 116:18; Swete 115:9 (τὰς εὐχάς μου ἀποδώσω τῷ κυρίῳ ἐναντίον παντὸς τοῦ λαοῦ αὐτοῦ,). Fourteenth of 15 occurrences of H3068 יְהוָה in ch. 116. Override OSHB ‘kinsman’ on עַמּוֹ (H5971). Verbatim reprise of v. 14—here fully preserved in Codex Vaticanus (Swete 115:9) after its omission at Swete 115:5—flowing seamlessly into the temple-court location of v. 19."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PSA-116-P2",
+      "is_poetry": true,
+      "analytical": "in [the] courts of [the] house of YHWH,\nin your midst, Jerusalem.\nPraise Yah!",
+      "literary": "in the courts of the house of Yahweh,\nin the very heart of you, Jerusalem.\nPraise Yah!",
+      "dynamic": "right inside the courtyards of Yahweh’s temple,\nin the heart of your city, Jerusalem.\nHallelujah!",
+      "exegetical_note": "MT 116:19 = EV 116:19; Swete 115:10 (ἐν αὐλαῖς οἴκου Κυρίου, ἐν μέσῳ σου, Ἰερουσαλήμ.). Fifteenth and final occurrence of H3068 יְהוָה in ch. 116. TWO CRITICAL OSHB OVERRIDES: (1) בְּחַצְרוֹת (‘in the courts of,’ BDB חָצֵר I ‘enclosure, temple court,’ H2691; confirmed by Swete ἐν αὐλαῖς) prints wrong homograph gloss ‘settled abode; village’ (BDB חָצֵר II); (2) בֵּית (‘house/temple,’ H1004) prints ‘between.’ GENUINE 2FS ADDRESS: בְּתוֹכֵכִי (‘in your midst,’ תָּוֶךְ H8432) bears the Aramaizing 2fs suffix -ēkî (paralleling -āykî in v. 7) addressing feminine personified יְרוּשָׁלִָם (‘Jerusalem,’ H3389). Closes with the psalm’s sole occurrence of H3050 יָהּ in liturgical imperative הַלְלוּ־יָהּ (override OSHB ‘shine’ on BDB הָלַל II, H1984; locked ‘Praise Yah!’ OAV/OLV, ‘Hallelujah!’ ODV). WLC marks a paseq divider after בְּחַצְרוֹת. Notice Swete 115:10 transfers closing Ἁλληλουιά to the opening of Swete 116:1 (= MT 117:1)."
+    }
+  ]
+}

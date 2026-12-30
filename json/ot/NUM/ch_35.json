@@ -1,0 +1,341 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 35,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-35-P1",
+      "title": "Cities for the Levites",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "NUM-35-P2",
+      "title": "The Six Cities of Refuge",
+      "start_verse": 9,
+      "end_verse": 15
+    },
+    {
+      "id": "NUM-35-P3",
+      "title": "Laws Governing Murder, Manslaughter, and Asylum",
+      "start_verse": 16,
+      "end_verse": 29
+    },
+    {
+      "id": "NUM-35-P4",
+      "title": "Witnesses, Prohibition of Ransom, and Sanctity of the Land",
+      "start_verse": 30,
+      "end_verse": 34
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-35-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses in [the] plains of Moab by [the] Jordan [at] Jericho, saying:",
+      "literary": "Then Yahweh spoke to Moses on the plains of Moab by the Jordan at Jericho:",
+      "dynamic": "Yahweh spoke to Moses on the plains of Moab by the Jordan across from Jericho:",
+      "exegetical_note": "WLC opens the first of two Masoretic paragraph breaks in Numbers 35 (vv. 1, 9), moving directly from the four borders of Canaan and the twelve land-allotment commissioners of ch. 34 to the forty-eight Levitical cities and six cities of refuge that embed both priestly-Levitical ministry and impartial justice across the promised land. CHAPTER AUDIT: Numbers 35 contains 34 prose verses (0 poetic verses), 482 WLC tokens, strictly 3× H3068 (יְהוָה at vv. 1, 9, 34), 0× H3069/H3050/H136/H430/H410, 0 Masoretic Ketiv/Qere pairs, 0 Pentateuchal Qere Perpetuum הִוא tokens, and 100% 1:1 Swete LXX verse alignment (34/34). VERIFIED JUDAEAN DESERT / QUMRAN DSS BOUNDS FOR NUMBERS 35: 4QNumᵇ (4Q27, DJD XII, pre-Samaritan) is strictly extant ONLY at 35:3–5, 11–15, 18–25, 27–28, and 33–34 (completely lacunose at vv. 1–2, 6–10, 16–17, 26, and 29–32); 4QLev-Numᵃ (4Q23, DJD XII, Proto-MT) is strictly extant ONLY at 35:4–5; all other Qumran and Judaean Desert manuscripts (4Q121, 1Q3, 2Q6–2Q9, XHev/Se2, 5/6Hev1a, and Mur1) are completely lacunose across ch. 35. OSHB OVERRIDE: Token 7 עַל (H5921, ‘by / beside’) prints erroneous gloss ‘forasmuch as.’ First of 3× H3068 (יְהוָה) occurrences in ch. 35. Standard Moab encampment formula בְּעַרְבֹת מוֹאָב עַל־יַרְדֵּן יְרֵחוֹ (‘on the plains of Moab by the Jordan at Jericho,’ harmonized with 26:3, 63; 33:48, 50; 36:13; Swete LXX consistently renders עַרְבֹת as ἐπὶ δυσμῶν ‘west of Moab,’ reading עֶרֶב ‘west/evening’ rather than עֲרָבָה ‘steppe/plain’). (Zero extant verified Qumran witnesses survive at vv. 1–2.)"
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-35-P1",
+      "is_poetry": false,
+      "analytical": "“Command [the] sons of Israel that they give to the Levites from [the] inheritance of their possession cities to dwell [in], and pastureland [common-land] for the cities around them you [pl.] shall give to the Levites.",
+      "literary": "“Command the people of Israel to give to the Levites, from the inheritance of their possession, cities to dwell in; and you shall also give to the Levites pastureland surrounding the cities.",
+      "dynamic": "“Command the Israelites to give the Levites towns to live in from the property they inherit, and also give the Levites pastureland surrounding those towns.",
+      "exegetical_note": "Because the Levites received Yahweh himself rather than a contiguous tribal territory (Num 18:20–24; 26:62), the landed tribes must carve out residential cities (עָרִים לָשָׁבֶת, H5892 + H3427) and surrounding open grazing belts (מִגְרָשׁ H4054, locked ‘pastureland,’ harmonized with Lev 25:34; Swete LXX προάστια ‘suburbs/outlying lands’) from מִנַּחֲלַת אֲחֻזָּתָם (‘from the inheritance of their possession,’ pairing locked נַחֲלָה H5159 and אֲחֻזָּה H272 in exact inversion of אֲחֻזַּת נַחֲלָה in 27:7; 32:32). Notice two syntactic features of WLC: (1) masculine plural suffix in סְבִיבֹתֵיהֶם (‘around them’) refers to grammatically feminine עָרִים (‘cities’); (2) the verb shifts mid-verse from 3cp weqatal וְנָתְנוּ (‘that they give’) to direct 2mp yiqtol תִּתְּנוּ (‘you [pl.] shall give’), whereas Swete LXX levels both verbs to 3mp δώσουσιν. Opens Yahweh’s first speech of ch. 35 (vv. 2–8)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-35-P1",
+      "is_poetry": false,
+      "analytical": "And the cities shall be for them to dwell [in], and their pasturelands [common-lands] shall be for their cattle [livestock], and for their possessions [goods], and for all their animals [living-creatures].",
+      "literary": "The cities shall be theirs to dwell in, and their pasturelands shall be for their cattle, their possessions, and all their livestock.",
+      "dynamic": "They will have the towns to live in, while the surrounding pasturelands will be for their cattle, their flocks and belongings, and all their other animals.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Final token חַיָּתָם (feminine collective noun חַיָּה H2416c + 3mp suffix, ‘their animals / living creatures / livestock’) prints the erroneous homograph gloss ‘kinsfolk’ (from 1 Sam 18:18)! Distinguishes residential town life (לָשָׁבֶת) from the inalienable grazing commons (מִגְרְשֵׁיהֶם, H4054, protected permanently from sale in Lev 25:34), which support three overlapping categories of Levitical agrarian livelihood: בְּהֶמְתָּם (‘their cattle / domesticated livestock,’ H929), רְכֻשָׁם (‘their property / movable wealth / herds,’ H7399), and כֹל חַיָּתָם (‘all their animals / living creatures,’ H2416c). Swete LXX compresses the first two nouns into τοῖς κτήνεσιν αὐτῶν (‘for their cattle’) and renders the third as καὶ πᾶσι τοῖς τετράποσιν αὐτῶν (‘and for all their four-footed beasts’). VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) begins its first extant band in ch. 35 here (35:3–5)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-35-P1",
+      "is_poetry": false,
+      "analytical": "And [the] pasturelands [common-lands] of the cities which you [pl.] shall give to the Levites [shall extend] from [the] wall of the city and outward a thousand cubits all-around.",
+      "literary": "The pasturelands of the cities that you shall give to the Levites shall extend from the wall of the city outward a thousand cubits all around.",
+      "dynamic": "The pasturelands around the towns you give the Levites will extend outward one thousand cubits from the town wall in every direction.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE & FAMOUS 1,000 vs. 2,000 CUBITS CRUX (vv. 4–5): Token 10 אַמָּה (H520, ‘cubit,’ ≈ 18 inches / 45 cm) prints the erroneous homograph gloss ‘foundation’! MT and SP specify אֶלֶף אַמָּה (‘one thousand cubits,’ ≈ 1,500 feet / 450 meters) measured outward from the city wall (מִקִּיר הָעִיר וָחוּצָה) on every side, whereas v. 5 specifies אַלְפַּיִם בָּאַמָּה (‘two thousand cubits’) along each of the four outer cardinal boundaries. SWETE LXX HARMONIZATION: Swete LXX harmonizes v. 4 directly to v. 5 by reading δισχιλίους πήχεις (‘two thousand cubits’) in BOTH verses! Primary tiers faithfully preserve MT’s 1,000 cubits in v. 4 and 2,000 cubits in v. 5, which fit together cleanly in classic geometric reconciliation: either (1) extending 1,000 cubits outward in opposite directions from a central settlement produces a square outer boundary of 2,000 cubits per side (measuring from a notional center point, or forming a 2,000-cubit minimum perimeter around small walled towns), or (2) an inner 1,000-cubit open grazing zone (v. 4) sits inside an outer 2,000-cubit total belt including fields and vineyards (v. 5, the traditional rabbinic reading). DOUBLE VERIFIED DSS: Both 4QNumᵇ (4Q27, 35:3–5) and 4QLev-Numᵃ (4Q23, DJD XII, Proto-MT, strictly extant in ch. 35 ONLY at vv. 4–5) attest v. 4."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-35-P1",
+      "is_poetry": false,
+      "analytical": "And you [pl.] shall measure outside the city: the east side two-thousand in cubits, and the south side two-thousand in cubits, and the west [sea] side two-thousand in cubits, and the north side two-thousand in cubits, with the city in the middle; this shall be for them [as the] pasturelands of the cities.",
+      "literary": "You shall measure outside the city two thousand cubits on the east side, two thousand cubits on the south side, two thousand cubits on the west side, and two thousand cubits on the north side, with the city in the center. This shall belong to them as the pasturelands of the cities.",
+      "dynamic": "Measure outside the town two thousand cubits on the east side, two thousand cubits on the south side, two thousand cubits on the west side, and two thousand cubits on the north side, with the town in the center. This area will serve as the pasturelands for their towns.",
+      "exegetical_note": "FOUR OSHB OVERRIDES: All four occurrences of בָּאַמָּה (#8, #13, #18, #23, H520, ‘in cubits’) print the erroneous homograph gloss ‘foundation.’ Traces the four outer cardinal boundaries (פְּאַת, H6285 ‘side/edge’) in clockwise compass order beginning from the east (קֵדְמָה east, נֶגֶב south, יָם sea/west, צָפוֹן north), each measuring אַלְפַּיִם בָּאַמָּה (‘two thousand cubits’), with the town anchored squarely in the center (וְהָעִיר בַּתָּוֶךְ, H8432; see v. 4 note for the geometric reconciliation with 1,000 cubits). SWETE LXX VARIANTS: Swete LXX shifts 2mp וּמַדֹּתֶם (‘you [pl.] shall measure’) to singular μετρήσεις, shifts 3mp לָהֶם (‘for them’) to 2mp ὑμῖν (‘for you’), and construes זֶה with בַּתָּוֶךְ (μέσον τούτου ‘in the middle of this’). DOUBLE VERIFIED DSS: Both 4QNumᵇ (4Q27, closing its 35:3–5 band) and 4QLev-Numᵃ (4Q23, closing its sole ch. 35 band 35:4–5) attest v. 5."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-35-P1",
+      "is_poetry": false,
+      "analytical": "And [as for] the cities which you [pl.] shall give to the Levites: [there shall be] the six cities of refuge which you [pl.] shall give for the manslayer [killer] to flee there; and in-addition-to them you [pl.] shall give forty-two cities.",
+      "literary": "The cities that you give to the Levites shall include the six cities of refuge, which you shall provide for the manslayer to flee to, and in addition to them you shall give forty-two cities.",
+      "dynamic": "Six of the towns you give the Levites are to be cities of refuge, where someone who has killed another person can flee for safety; in addition to these, give them forty-two other towns.",
+      "exegetical_note": "OSHB OVERRIDE: Token 15 וַעֲלֵיהֶם (עַל H5921 + 3mp suffix referring to feminine עָרִים, ‘and in addition to them’) prints ‘forasmuch as.’ Introduces two defining legal terms of Numbers 35: (1) עָרֵי הַמִּקְלָט (‘the cities of refuge,’ מִקְלָט H4733—ALL 11× Torah occurrences of מִקְלָט appear exclusively in Numbers 35! Swete LXX φυγαδευτήρια); and (2) Qal active participle הָרֹצֵחַ (רָצַח H7523, first of 20× in ch. 35; Swete LXX τῷ φονεύσαντι). Crucially, Hebrew רֹצֵחַ is broader than English ‘murderer’: it designates an unadjudicated or accidental ‘manslayer’ here and in vv. 11–12, 25–28, an intentional capital ‘murderer’ in vv. 16–21, 30–31, and even lawful execution as a verb in vv. 27, 30. Integrating the six asylum cities into the Levitical network places sanctuary-trained custodians over impartial homicide justice (fulfilled in Josh 20–21). (Zero extant verified Qumran witnesses survive at vv. 6–10.)"
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-35-P1",
+      "is_poetry": false,
+      "analytical": "All the cities which you [pl.] shall give to the Levites [shall be] forty-eight cities—them and their pasturelands.",
+      "literary": "All the cities that you give to the Levites shall be forty-eight cities in all, together with their pasturelands.",
+      "dynamic": "In total, you must give the Levites forty-eight towns, together with their surrounding pasturelands.",
+      "exegetical_note": "Tallies the exact canonical total of Levitical towns: 6 cities of refuge + 42 additional cities (v. 6) = אַרְבָּעִים וּשְׁמֹנֶה עִיר (‘forty-eight cities,’ averaging four per tribe across the twelve landed tribes, later allocated in detail in Josh 21:1–42 and 1 Chr 6:54–81). Explicit feminine plural accusative pronoun אֶתְהֶן (‘them’) paired with וְאֶת־מִגְרְשֵׁיהֶן (‘and their pasturelands’) ensures that every Levitical town carries its attached grazing commons. (4Q27 and 4Q23 are lacunose across vv. 6–10.)"
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-35-P1",
+      "is_poetry": false,
+      "analytical": "And [as for] the cities which you [pl.] shall give from [the] possession of [the] sons of Israel: from the larger [tribe] you [pl.] shall take-more [increase], and from the smaller [tribe] you [pl.] shall take-fewer [decrease]; each [tribe], according-to [the] measure [mouth] of its inheritance which they inherit, shall give from its cities to the Levites.”",
+      "literary": "As for the cities that you give from the possession of the people of Israel, from the larger tribe you shall take many, and from the smaller you shall take few; each tribe, in proportion to the inheritance that it receives, shall give of its cities to the Levites.”",
+      "dynamic": "The towns you give from the property of the Israelites must be given proportionally: take more from the larger tribes and fewer from the smaller ones. Each tribe is to contribute towns to the Levites in proportion to the inheritance it receives.”",
+      "exegetical_note": "OSHB OVERRIDE: Token 8 הָרַב (רַב H7227, ‘the larger / numerous [tribe]’) prints erroneous gloss ‘chief.’ Applies the exact proportional equity principle of 26:54 and 33:54 in reverse—using paronomastic Hiphil verbs מֵאֵת הָרַב תַּרְבּוּ וּמֵאֵת הַמְעַט תַּמְעִיטוּ (רָבָה H7235 ‘take more / increase’ and מָעַט H4591 ‘take fewer / decrease’) so that tribes granted larger territories contribute more Levitical cities (for instance, Judah and Simeon together give nine cities in Josh 21:16, while smaller Naphtali gives three in Josh 21:32). Idiomatic אִישׁ כְּפִי נַחֲלָתוֹ (‘each [tribe] according to the mouth/proportion of its inheritance,’ H376 + H6310 + locked H5159) shifts naturally between distributive singular (נַחֲלָתוֹ, יִתֵּן, מֵעָרָיו) and collective plural (יִנְחָלוּ; Swete LXX levels to plural δώσουσιν). Closes Yahweh’s first speech opened in v. 2."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-35-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "WLC opens the second and final Masoretic paragraph break of Numbers 35 (v. 9), launching the comprehensive legislation on the six cities of refuge, criminal intent, judicial trial, and blood pollution (vv. 9–34). Second of 3× H3068 (יְהוָה) occurrences in ch. 35. Five-token Priestly speech formula וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹר (Swete LXX Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων). (Zero extant verified Qumran witnesses survive at vv. 6–10.)"
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-35-P2",
+      "is_poetry": false,
+      "analytical": "“Speak to [the] sons of Israel and say to them, ‘When you [pl.] [are] crossing-over the Jordan into [the] land of Canaan,",
+      "literary": "“Speak to the people of Israel and say to them, ‘When you cross the Jordan into the land of Canaan,",
+      "dynamic": "“Speak to the Israelites and tell them, ‘When you cross the Jordan River into the land of Canaan,",
+      "exegetical_note": "OSHB OVERRIDE: Final token כְּנָעַן (H3667, proper geographic name ‘Canaan’; Swete LXX Χανάαν) prints erroneous homograph gloss ‘merchant; s.’ Temporal protasis כִּי אַתֶּם עֹבְרִים (‘when you are crossing over,’ Qal active participle of עָבַר H5674 + directive he on אַרְצָה ‘into the land of’) mirrors 33:51 verbatim, framing the cities of refuge as an urgent constitutional priority upon entering the promised land (compare Deut 19:1–13; Josh 20:1–9). Opens both Yahweh’s outer speech to Moses and the nested proclamation to Israel (running through v. 34)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-35-P2",
+      "is_poetry": false,
+      "analytical": "then you [pl.] shall select [designate] for yourselves cities; cities of refuge they shall be for you, that a manslayer [killer] who strikes-down a person [living-being] unintentionally [by inadvertence] may flee there.",
+      "literary": "then you shall select cities to be cities of refuge for you, so that a manslayer who kills any person unintentionally may flee there.",
+      "dynamic": "designate certain towns to serve as cities of refuge, where anyone who kills a person accidentally may flee for safety.",
+      "exegetical_note": "Rare Hiphil weqatal וְהִקְרִיתֶם (קָרָה H7136, ‘select / designate / appoint conveniently,’ occurring in Hiphil only here and Gen 24:12; 27:20; Swete LXX διαστελεῖτε ‘set apart / distinguish’) emphasizes accessible geographic placement throughout the land (cf. Deut 19:3 ‘prepare the roads’). Defines the asylum beneficiary precisely: רֹצֵחַ מַכֵּה־נֶפֶשׁ בִּשְׁגָגָה (‘a manslayer who strikes down a living being/person inadvertently/unintentionally,’ pairing H7523 + Hiphil נָכָה H5221 + locked נֶפֶשׁ H5315 + שְׁגָגָה H7684, the exact Priestly term for unintentional offense in Lev 4:2; Num 15:24–29; Swete LXX ἀκουσίως ‘involuntarily’). VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) resumes its second extant band in ch. 35 here (35:11–15)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-35-P2",
+      "is_poetry": false,
+      "analytical": "And the cities shall be for you for a refuge from [the] avenger, so-that the manslayer [killer] shall not die until his standing before the congregation for judgment.",
+      "literary": "These cities shall be a refuge for you from the avenger, so that the manslayer may not die until he stands before the congregation for judgment.",
+      "dynamic": "These towns will be places of refuge from the avenger, so that the one accused of killing someone will not be put to death before standing trial before the community.",
+      "exegetical_note": "OSHB OVERRIDE & GLOSSARY LOCK: Token 5 מִגֹּאֵל (Qal active participle of locked גָּאַל H1350, ‘from the avenger / kinsman-redeemer’) prints erroneous noun gloss ‘redemption.’ First of 7× references to the blood-avenger in ch. 35 (vv. 12, 19, 21, 24, 25, 27 bis): whereas vv. 19–27 use the full locked title גֹּאֵל הַדָּם (‘avenger of blood’), MT here uses bare גֹּאֵל (‘avenger,’ while Swete LXX harmonizes forward to full ἀπὸ ἀγχιστεύοντος τὸ αἷμα ‘from the avenger of blood’). Establishes a foundational safeguard of Israelite jurisprudence—halting summary private blood-revenge until the accused receives a fair public hearing before the locked congregation (עַד־עָמְדוֹ לִפְנֵי הָעֵדָה לַמִּשְׁפָּט, H5712 + H4941). VERIFIED DSS: 4QNumᵇ (4Q27, 35:11–15)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-35-P2",
+      "is_poetry": false,
+      "analytical": "And [as for] the cities which you [pl.] shall give: six cities of refuge shall be for you.",
+      "literary": "And the cities that you give shall be six cities of refuge for you.",
+      "dynamic": "You are to set aside six towns as cities of refuge.",
+      "exegetical_note": "Resumes the exact sixfold refuge-city quota introduced in v. 6 (שֵׁשׁ־עָרֵי מִקְלָט, H8337 + H5892 + H4733; note pausal 2mp yiqtol תִּתֵּנוּ from נָתַן H5414), preparing for the balanced east-west territorial distribution specified in v. 14. VERIFIED DSS: 4QNumᵇ (4Q27, 35:11–15)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-35-P2",
+      "is_poetry": false,
+      "analytical": "Three of the cities you [pl.] shall give beyond the Jordan, and three of the cities you [pl.] shall give in [the] land of Canaan; cities of refuge they shall be.",
+      "literary": "Designate three cities east of the Jordan and three cities in the land of Canaan; they shall be cities of refuge.",
+      "dynamic": "Provide three of these towns east of the Jordan and three in the land of Canaan to serve as cities of refuge.",
+      "exegetical_note": "OSHB OVERRIDE: Token 12 כְּנָעַן (H3667, proper geographic name ‘Canaan’) prints erroneous homograph gloss ‘merchant; s.’ Establishes symmetrical 3 + 3 geographic access across both banks of the Jordan—three east of the Jordan (מֵעֵבֶר לַיַּרְדֵּן, later designated Bezer in Reuben, Ramoth in Gilead for Gad, and Golan in Bashan for Manasseh in Deut 4:41–43; Josh 20:8) and three west of the Jordan in Canaan (later designated Kedesh in Galilee, Shechem in Ephraim, and Kiriath-arba/Hebron in Judah in Josh 20:7)—ensuring no inhabitant lives far from asylum. Swete LXX omits the closing refrain עָרֵי מִקְלָט תִּהְיֶינָה, merging its sense into the opening φυγάδιον ἔσται of v. 15. VERIFIED DSS: 4QNumᵇ (4Q27, 35:11–15)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-35-P2",
+      "is_poetry": false,
+      "analytical": "For [the] sons of Israel, and for the sojourner [resident-alien], and for the temporary-resident in their midst shall these six cities be for a refuge, for everyone striking-down a person [living-being] unintentionally [by inadvertence] to flee there.",
+      "literary": "For the people of Israel, and for the resident alien and the temporary resident among them, these six cities shall be a refuge, so that anyone who kills a person unintentionally may flee there.",
+      "dynamic": "These six towns will serve as places of refuge for the Israelites, as well as for the resident aliens and temporary residents living among them, so that anyone who kills another person accidentally may flee there.",
+      "exegetical_note": "Extends equal legal protection under homicide asylum to every human resident in the land regardless of ethnic or civic status: native Israelites (לִבְנֵי יִשְׂרָאֵל), permanent resident aliens (locked גֵּר H1616), and temporary residents/sojourners (תּוֹשָׁב H8453, harmonized with Lev 25:23, 35, 45; compare the single-law principle of Exod 12:49; Lev 24:22; Num 15:15–16). Swete LXX collapses גֵּר וְתוֹשָׁב into a single appositional phrase (τῷ προσηλύτῳ τῷ παροίκῳ ‘the proselyte sojourning’) and shifts 3mp בְּתוֹכָם (‘in their midst’) to 2mp ἐν ὑμῖν (‘among you’). VERIFIED DSS: 4QNumᵇ (4Q27) reaches the end of its second extant band in ch. 35 here (35:11–15; lacunose at vv. 16–17)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-35-P3",
+      "is_poetry": false,
+      "analytical": "But if with an instrument of iron he struck him so-that he died, a murderer [manslayer] [is] he; dying the murderer shall be put-to-death.",
+      "literary": "But if someone strikes another with an iron object so that he dies, he is a murderer; the murderer shall surely be put to death.",
+      "dynamic": "However, if someone strikes another person with an iron object and that person dies, the attacker is a murderer; the murderer must certainly be put to death.",
+      "exegetical_note": "Opens the sixfold evidentiary jurisprudence distinguishing premeditated capital murder (vv. 16–21) from unintentional manslaughter (vv. 22–23): three objective weapon tests (iron object v. 16, lethal hand-stone v. 17, lethal wooden weapon v. 18) followed by three subjective malice tests (hatred and ambush v. 20, bare-handed enmity v. 21). LEGAL SENSE SHIFT ON רֹצֵחַ (H7523): Across vv. 16–21 (and vv. 30–31), הָרֹצֵחַ unequivocally denotes a proven capital ‘murderer’ (Swete LXX φονευτής), confirmed by the solemn Qal infinitive absolute + Hophal yiqtol capital sentence מוֹת יוּמַת (‘dying he shall be put to death / shall surely be put to death,’ מוּת H4191; Swete LXX θανάτῳ θανατούσθω). Note that using an iron tool or weapon (בִּכְלִי בַרְזֶל, H3627 + H1270) establishes prima facie lethal intent. (Zero extant verified Qumran witnesses survive at vv. 16–17.)"
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-35-P3",
+      "is_poetry": false,
+      "analytical": "And if with a stone of [the] hand by which one may die he struck him so-that he died, a murderer [manslayer] [is] he; dying the murderer shall be put-to-death.",
+      "literary": "And if he strikes him with a stone in the hand that could cause death, and he dies, he is a murderer; the murderer shall surely be put to death.",
+      "dynamic": "Or if someone strikes another person with a stone in hand large enough to kill, and the victim dies, the attacker is a murderer; the murderer must certainly be put to death.",
+      "exegetical_note": "Second objective lethal-instrument test: אֶבֶן יָד אֲשֶׁר־יָמוּת בָּהּ (‘a hand-stone by which one may die,’ H68 + H3027, using impersonal 3ms yiqtol יָמוּת with feminine resumptive בָּהּ; Swete LXX ἐν λίθῳ ἐκ χειρὸς ἐν ᾧ ἀποθανεῖται ἐν αὐτῷ). Unlike an accidental small pebble or an unseen falling rock (contrast v. 23), deliberately picking up a stone sized to inflict fatal blunt trauma establishes murderous culpability under the same emphatic capital verdict מוֹת יוּמַת הָרֹצֵחַ (‘the murderer shall surely be put to death’). (4Q27 is lacunose at vv. 16–17.)"
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-35-P3",
+      "is_poetry": false,
+      "analytical": "Or with an instrument of wood of [the] hand by which one may die he struck him so-that he died, a murderer [manslayer] [is] he; dying the murderer shall be put-to-death.",
+      "literary": "Or if he strikes him with a wooden weapon in the hand that could cause death, and he dies, he is a murderer; the murderer shall surely be put to death.",
+      "dynamic": "Or if someone strikes another person with a wooden weapon in hand capable of killing, and the victim dies, the attacker is a murderer; the murderer must certainly be put to death.",
+      "exegetical_note": "OSHB OVERRIDE: Opening conjunction אוֹ (H176, ‘or’) prints erroneous homograph gloss ‘desire.’ Third objective lethal-instrument test: כְלִי עֵץ־יָד אֲשֶׁר־יָמוּת בּוֹ (‘a wooden hand-instrument [club/cudgel/staff] by which one may die,’ H3627 + H6086 + H3027, masculine resumptive בּוֹ agreeing with masculine כְּלִי). Together vv. 16–18 cover the three primary weapon materials of the ancient Near East—metal, stone, and wood—repeating the identical legal verdict רֹצֵחַ הוּא מוֹת יוּמַת הָרֹצֵחַ. VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) resumes its third extant band in ch. 35 here (35:18–25)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-35-P3",
+      "is_poetry": false,
+      "analytical": "[The] avenger of blood—he shall put-to-death the murderer; when he meets him, he shall put-him-to-death.",
+      "literary": "The avenger of blood himself shall put the murderer to death; when he meets him, he shall put him to death.",
+      "dynamic": "The avenger of blood is the one to put the murderer to death; when he encounters him, he will execute him.",
+      "exegetical_note": "OSHB OVERRIDE & GLOSSARY LOCK: Opening participle גֹּאֵל (locked גָּאַל H1350, ‘avenger / kinsman-redeemer’) prints erroneous noun gloss ‘redemption.’ First full occurrence of the locked forensic title גֹּאֵל הַדָּם (‘avenger of blood,’ H1350 + H1818; Swete LXX ὁ ἀγχιστεύων τὸ αἷμα), designating the victim’s nearest male kinsman charged with vindicating shed family blood (once guilt is established under the congregational trial rules of vv. 12, 24, 30; compare Deut 19:12). Doubled emphatic subject pronoun הוּא (‘he himself,’ 2×) paired with Hiphil יָמִית / יְמִיתֶנּוּ (‘shall put to death’) and Qal infinitive construct בְּפִגְעוֹ־בוֹ (פָּגַע H6293, ‘when he meets/encounters him’) designates the kinsman as lawful executioner. VERIFIED DSS: 4QNumᵇ (4Q27, 35:18–25)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-35-P3",
+      "is_poetry": false,
+      "analytical": "And if in hatred he pushes him, or hurls [something] upon him in lying-in-wait so-that he dies,",
+      "literary": "And if he pushes him out of hatred or hurls something at him while lying in wait so that he dies,",
+      "dynamic": "If someone shoves another person out of hatred, or hurls something at him from an ambush so that he dies,",
+      "exegetical_note": "TWO OSHB OVERRIDES: Token 4 אוֹ (H176, ‘or’) prints ‘desire’; token 6 עָלָיו (עַל H5921, ‘at / upon him’) prints ‘forasmuch as.’ Shifts from physical weapons (vv. 16–18) to subjective premeditation (vv. 20–21): violent shoving motivated by hatred (בְּשִׂנְאָה יֶהְדָּפֶנּוּ, שִׂנְאָה H8135 + הָדַף H1920, e.g., pushing someone off a roof or cliff) or hurling a missile from deliberate ambush (הִשְׁלִיךְ עָלָיו בִּצְדִיָּה, Hiphil שָׁלַךְ H7993 + feminine noun צְדִיָּה H6660 ‘lying in wait / ambush,’ occurring ONLY here and v. 22 in the entire OT!). Note that MT omits an explicit object after הִשְׁלִיךְ, whereas Swete LXX supplies πᾶν σκεῦος (‘any object’) by harmonization with v. 22. Syntactically, v. 20 forms an extended protasis completed by the verdict in v. 21. VERIFIED DSS: 4QNumᵇ (4Q27, 35:18–25)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-35-P3",
+      "is_poetry": false,
+      "analytical": "or in enmity he struck him with his hand so-that he died: dying the one-who-struck shall be put-to-death; a murderer [is] he; [the] avenger of blood shall put-to-death the murderer when he meets him.",
+      "literary": "or if in enmity he strikes him down with his hand so that he dies, then the one who struck the blow shall surely be put to death; he is a murderer. The avenger of blood shall put the murderer to death when he meets him.",
+      "dynamic": "or if out of hostility someone strikes another person with his hand and the victim dies, the attacker must certainly be put to death; he is a murderer. The avenger of blood will execute the murderer whenever he encounters him.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Opening אוֹ (H176, ‘or’) prints ‘desire’; token 11 גֹּאֵל (locked גָּאַל H1350, ‘avenger of blood’) prints ‘redemption.’ Completes the three malice criteria with bare-handed assault driven by personal hostility: locked אֵיבָה (H342, ‘enmity’; Swete LXX διὰ μῆνιν ‘through wrath’) is a rare Torah noun occurring ONLY 3× in the Pentateuch (Gen 3:15; Num 35:21, 22; 5× total OT)! Even without a weapon (בְיָדוֹ ‘with his hand’), proven enmity turns a fatal blow into capital murder (מוֹת־יוּמַת הַמַּכֶּה רֹצֵחַ הוּא), authorizing the locked avenger of blood (גֹּאֵל הַדָּם). Note Swete LXX doubles the death-sentence clause (inserting θανάτῳ θανατούσθω ὁ φονεύων after φονευτής ἐστιν). VERIFIED DSS: 4QNumᵇ (4Q27, 35:18–25)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-35-P3",
+      "is_poetry": false,
+      "analytical": "But if suddenly, without enmity, he pushed him, or hurled upon him any object without lying-in-wait,",
+      "literary": "But if he pushes him suddenly without enmity, or hurls any object at him without lying in wait,",
+      "dynamic": "But suppose someone shoves another person accidentally without hostility, or throws some object without intending an ambush,",
+      "exegetical_note": "TWO OSHB OVERRIDES: Token 6 אוֹ (H176, ‘or’) prints ‘desire’; token 8 עָלָיו (עַל H5921, ‘at / upon him’) prints ‘forasmuch as.’ Introduces the exact point-by-point legal mirror of vv. 20–21 to define non-capital, accidental manslaughter (vv. 22–23): sudden unintended contact without prior hostility (בְּפֶתַע בְּלֹא־אֵיבָה, פֶּתַע H6621 ‘suddenness’ + locked אֵיבָה H342; Swete LXX ἐξάπινα οὐ δι᾽ ἔχθραν) or tossing any tool or object without ambush (כָּל־כְּלִי בְּלֹא צְדִיָּה, second and final OT occurrence of צְדִיָּה H6660). Together vv. 22–23 form the protasis resolved by the congregational adjudication in v. 24. VERIFIED DSS: 4QNumᵇ (4Q27, 35:18–25)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NUM-35-P3",
+      "is_poetry": false,
+      "analytical": "or with any stone by which one may die, without seeing, and he caused [it] to fall upon him so-that he died—and he [was] not an enemy to him and not seeking his harm [evil]—",
+      "literary": "or without seeing him drops upon him any stone that could cause death, so that he dies, though he was not his enemy and did not seek his harm,",
+      "dynamic": "or without seeing him drops a stone heavy enough to kill, and the person dies—even though he was not his enemy and intended him no harm—",
+      "exegetical_note": "TWO OSHB OVERRIDES: Opening אוֹ (H176, ‘or’) prints ‘desire’; token 10 עָלָיו (עַל H5921, ‘upon him’) prints ‘forasmuch as.’ Contrasts directly with v. 17: even a potentially fatal stone (כָל־אֶבֶן אֲשֶׁר־יָמוּת בָּהּ) causes accidental manslaughter rather than murder when dropped without seeing the victim (בְּלֹא רְאוֹת וַיַּפֵּל עָלָיו, Qal infinitive construct of רָאָה H7200 + causative Hiphil wayyiqtol of נָפַל H5307; Swete LXX paraphrases as οὐκ εἰδώς ‘unknowingly’ and intransitive ἐπιπέσῃ ‘falls upon him’), corroborated by the absence of prior hostility or malicious intent (וְהוּא לֹא־אוֹיֵב לוֹ וְלֹא מְבַקֵּשׁ רָעָתוֹ, H341 + Piel participle of בָּקַשׁ H1245 + locked רַע H7451 ‘harm/evil’). VERIFIED DSS: 4QNumᵇ (4Q27, 35:18–25)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "NUM-35-P3",
+      "is_poetry": false,
+      "analytical": "then the congregation shall judge between the one-who-struck and the avenger of blood according-to these judgments [ordinances].",
+      "literary": "then the congregation shall judge between the one who struck the blow and the avenger of blood according to these ordinances.",
+      "dynamic": "then the community must judge between the one who caused the death and the avenger of blood in accordance with these regulations.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Token 6 גֹּאֵל (locked גָּאַל H1350, ‘avenger of blood’) prints ‘redemption’; token 8 עַל (H5921, ‘according to’) prints ‘forasmuch as.’ Supplies the judicial apodosis to vv. 22–23: the assembled community (locked הָעֵדָה H5712, taking 3cp constructio ad sensum verb וְשָׁפְטוּ, שָׁפַט H8199; Swete LXX singular κρινεῖ ἡ συναγωγή) serves as an impartial court adjudicating between the striker (הַמַּכֶּה, Hiphil participle of נָכָה H5221) and the locked avenger of blood (גֹּאֵל הַדָּם) strictly according to the statutory evidentiary criteria (עַל הַמִּשְׁפָּטִים הָאֵלֶּה, locked H4941) set forth in vv. 16–23. VERIFIED DSS: 4QNumᵇ (4Q27, 35:18–25)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "NUM-35-P3",
+      "is_poetry": false,
+      "analytical": "And the congregation shall deliver [rescue] the manslayer from [the] hand of [the] avenger of blood, and the congregation shall return [restore] him to [the] city of his refuge to which he had fled; and he shall dwell in it until [the] death of the high [great] priest whom [one] anointed with the oil of holiness [the holy oil].",
+      "literary": "The congregation shall rescue the manslayer from the hand of the avenger of blood, and the congregation shall restore him to his city of refuge to which he had fled; and he shall remain in it until the death of the high priest who was anointed with the holy oil.",
+      "dynamic": "The community must protect the one who killed someone accidentally from the avenger of blood and escort him back to the city of refuge to which he had fled. He must live there until the death of the high priest, who was anointed with the sacred oil.",
+      "exegetical_note": "OSHB OVERRIDE: Token 6 גֹּאֵל (locked גָּאַל H1350, ‘avenger of blood’) prints ‘redemption.’ LEGAL SENSE SHIFT BACK TO ‘MANSLAYER’: Once acquitted of intentional murder (vv. 22–24), הָרֹצֵחַ (H7523) again designates the unintentional ‘manslayer’ across vv. 25–28! The locked congregation (הָעֵדָה, twice with 3cp verbs וְהִצִּילוּ ‘deliver/rescue,’ נָצַל H5337, and וְהֵשִׁיבוּ ‘restore/escort back,’ Hiphil שׁוּב H7725) actively shields him from vengeance and returns him to his refuge city until מוֹת הַכֹּהֵן הַגָּדֹל אֲשֶׁר־מָשַׁח אֹתוֹ בְּשֶׁמֶן הַקֹּדֶשׁ (‘the death of the high priest who was anointed with the holy oil,’ using impersonal 3ms Qal מָשַׁח H4886 ‘whom one anointed,’ rendered 3mp ὃν ἔχρισαν in Swete LXX; cf. Exod 30:22–33; Lev 21:10). The high priest’s death functions as a solemn priestly expiation releasing the manslayer from blood-debt without monetary buyout (v. 32), foreshadowing the definitive redemptive death of the great High Priest in Heb 9:11–15. VERIFIED DSS: 4QNumᵇ (4Q27) reaches the end of its third extant band in ch. 35 here (35:18–25; lacunose at v. 26)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "NUM-35-P3",
+      "is_poetry": false,
+      "analytical": "But if going-out the manslayer goes-out [beyond] [the] boundary of [the] city of his refuge to which he flees,",
+      "literary": "But if the manslayer ever goes outside the boundary of his city of refuge to which he fled,",
+      "dynamic": "However, if the one who killed someone accidentally ever steps outside the boundary of the city of refuge to which he fled,",
+      "exegetical_note": "Emphatic Qal infinitive absolute + yiqtol יָצֹא יֵצֵא (‘going out he goes out / ever steps outside,’ יָצָא H3318; Swete LXX ἐξόδῳ ἐξέλθῃ) taking direct accusative אֶת־גְּבוּל (‘the boundary of,’ H1366, encompassing both the city and its surrounding pastureland belt, vv. 4–5). Confinement to the refuge town underscores that even accidental shedding of human life is a grave tragedy requiring real restriction, never treated casually. (Zero extant verified Qumran witnesses survive at v. 26.)"
+    },
+    {
+      "verse": 27,
+      "pericope_id": "NUM-35-P3",
+      "is_poetry": false,
+      "analytical": "and [the] avenger of blood finds him outside [the] boundary of [the] city of his refuge, and [the] avenger of blood kills [slays] the manslayer, there is no blood[guilt] for him.",
+      "literary": "and the avenger of blood finds him outside the boundary of his city of refuge and kills the manslayer, the avenger incurs no bloodguilt.",
+      "dynamic": "and the avenger of blood finds him outside the boundary of his city of refuge and kills him, the avenger of blood will not be guilty of shedding blood.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Both occurrences of גֹּאֵל (#3, #10, locked גָּאַל H1350, ‘avenger of blood’) print ‘redemption.’ DECISIVE LEXICAL PROOF ON רָצַח (H7523): Token 9 וְרָצַח and token 13 אֶת־הָרֹצֵחַ place the exact root רָצַח in both verb and object—‘and the avenger of blood slays (רָצַח) the manslayer (הָרֹצֵחַ)’—followed immediately by אֵין לוֹ דָּם (‘there is no blood[guilt] upon him,’ idiomatically matching Exod 22:2 [MT 22:1]; Swete LXX οὐκ ἔνοχός ἐστιν ‘he is not guilty’). This verse (alongside v. 30) proves beyond question that Hebrew רָצַח encompasses lethal killing broadly—accidental manslaughter, premeditated murder, and even legally blameless execution—and must always be rendered according to context rather than mechanically glossed ‘murder.’ VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) resumes its fourth extant band in ch. 35 here (35:27–28)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "NUM-35-P3",
+      "is_poetry": false,
+      "analytical": "For in [the] city of his refuge he must dwell until [the] death of the high [great] priest; and after [the] death of the high [great] priest the manslayer may return to [the] land of his possession.",
+      "literary": "For he must remain in his city of refuge until the death of the high priest; but after the death of the high priest, the manslayer may return to the land of his possession.",
+      "dynamic": "Because he must stay in his city of refuge until the death of the high priest; only after the high priest’s death may he return to his own property.",
+      "exegetical_note": "Reinforces both the strict confinement term (עַד־מוֹת הַכֹּהֵן הַגָּדֹל) and the full civil amnesty granted upon the high priest’s death: the manslayer returns freely (יָשׁוּב, שׁוּב H7725) אֶל־אֶרֶץ אֲחֻזָּתוֹ (‘to the land of his possession,’ locked אֶרֶץ H776 + אֲחֻזָּה H272, echoing the Jubilee restoration idiom of Lev 25:10, 28, 41), with all legal claim by the avenger of blood permanently extinguished. VERIFIED DSS: 4QNumᵇ (4Q27) closes its fourth band in ch. 35 here (35:27–28; lacunose across vv. 29–32)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "NUM-35-P3",
+      "is_poetry": false,
+      "analytical": "And these [things] shall be for you [pl.] for a statute of judgment throughout your generations in all your dwelling-places.",
+      "literary": "These shall serve you as a binding legal statute throughout your generations, wherever you live.",
+      "dynamic": "These rules will serve as a lasting legal statute for you throughout your generations, wherever you live.",
+      "exegetical_note": "Formal priestly closing formula sealing the refuge-city code of vv. 10–28: לְחֻקַּת מִשְׁפָּט (‘a statute of judgment,’ combining locked חֻקָּה H2708 + locked מִשְׁפָּט H4941, matching Num 27:11 verbatim; Swete LXX εἰς δικαίωμα κρίματος), binding across all future eras (לְדֹרֹתֵיכֶם) and across Israel’s entire settlement footprint (בְּכֹל מוֹשְׁבֹתֵיכֶם, H4186). (Zero extant verified Qumran witnesses survive across vv. 29–32.)"
+    },
+    {
+      "verse": 30,
+      "pericope_id": "NUM-35-P4",
+      "is_poetry": false,
+      "analytical": "Whoever strikes-down a person [living-being]: by [the] mouth of witnesses [one] shall put-to-death the murderer; and one witness shall not testify against a person [living-being] to die.",
+      "literary": "Whenever someone kills a person, the murderer shall be put to death on the testimony of witnesses; a single witness may not testify to condemn anyone to death.",
+      "dynamic": "Anyone who kills a person may be put to death as a murderer only on the testimony of more than one witness; the testimony of a single witness is not enough to sentence anyone to death.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE & LANDMARK TWO-WITNESS SAFEGUARD: Token 12 יַעֲנֶה (Qal yiqtol 3ms of עָנָה I H6030a, ‘answer / testify [against],’ Swete LXX μαρτυρήσει) prints the erroneous automated gloss ‘dwell’! Introduces the foundational biblical evidentiary standard forbidding capital conviction on sole testimony: לְפִי עֵדִים (‘by the mouth/testimony of witnesses [plural],’ H6310 + H5707), reinforced negatively by וְעֵד אֶחָד לֹא־יַעֲנֶה בְנֶפֶשׁ לָמוּת (‘and one witness shall not testify against a person to die’—later formalized as ‘two or three witnesses’ in Deut 17:6; 19:15 and cited throughout the New Testament in Matt 18:16; John 8:17; 2 Cor 13:1; 1 Tim 5:19; Heb 10:28). Notice impersonal 3ms Qal יִרְצַח אֶת־הָרֹצֵחַ (‘one shall execute the murderer,’ Swete LXX 2ms φονεύσεις), again employing רָצַח (H7523) for lawful capital execution of a proven murderer (vv. 30–31). (4Q27 is lacunose across vv. 29–32.)"
+    },
+    {
+      "verse": 31,
+      "pericope_id": "NUM-35-P4",
+      "is_poetry": false,
+      "analytical": "And you [pl.] shall not accept a ransom for [the] life of a murderer who [is] guilty to die, for dying he shall be put-to-death.",
+      "literary": "You shall accept no ransom for the life of a murderer who deserves to die; he shall surely be put to death.",
+      "dynamic": "Do not accept a ransom payment for the life of a murderer who deserves to die; that person must certainly be put to death.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Token 3 כֹפֶר (H3724a, ‘ransom / compensation payment’; Swete LXX λύτρα) prints the erroneous homograph gloss ‘pitch’ (H3724b, Gen 6:14)! Whereas ancient Near Eastern law codes (including Middle Assyrian and Hittite statutes) routinely permitted wealthy offenders to buy off homicide guilt through blood-money (wergild), Torah places an absolute prohibition on accepting כֹּפֶר for a convicted murderer (רָשָׁע לָמוּת, forensic sense of רָשָׁע H7563 ‘guilty / condemned to die’; Swete LXX τοῦ ἐνόχου ὄντος ἀναιρεθῆναι), sealing the ban with emphatic מוֹת יוּמָת (‘shall surely be put to death’). Every human life bears God’s image (Gen 9:6) and can never be commodified in silver (contrast the limited ransom provision for negligent ox-owners in Exod 21:30). (4Q27 is lacunose across vv. 29–32.)"
+    },
+    {
+      "verse": 32,
+      "pericope_id": "NUM-35-P4",
+      "is_poetry": false,
+      "analytical": "And you [pl.] shall not accept a ransom for [one] fleeing to [the] city of his refuge, to return to dwell in the land before [until] [the] death of the priest.",
+      "literary": "Nor shall you accept a ransom for one who has fled to his city of refuge, so that he may return to live in the land before the death of the priest.",
+      "dynamic": "Likewise, do not accept a ransom payment for someone who has fled to a city of refuge, allowing him to return home to live in the land before the priest dies.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Token 3 כֹפֶר (H3724a, ‘ransom’; Swete LXX λύτρα) prints the erroneous homograph gloss ‘pitch’ (H3724b)! Extends the anti-bribery ban equally to accidental manslaughter: even an unintentional manslayer cannot pay money to cut short his refuge confinement before the priest’s death, preserving equality before the law for rich and poor alike. TWO TEXT-CRITICAL NOTES: (1) MT reads infinitive construct לָנוּס (‘for fleeing,’ matching Swete LXX τοῦ φυγεῖν, idiomatically elliptical for ‘for one who has fled’), whereas SP reads Qal participle לנס (‘for the one fleeing’); (2) MT ends simply עַד־מוֹת הַכֹּהֵן (‘until the death of the priest,’ omitting הַגָּדֹל), whereas SP (הכהן הגדול) and Swete LXX (ὁ ἱερεὺς ὁ μέγας ‘the high priest’) supply ‘high/great’ by harmonization with vv. 25 and 28. (4Q27 is lacunose across vv. 29–32.)"
+    },
+    {
+      "verse": 33,
+      "pericope_id": "NUM-35-P4",
+      "is_poetry": false,
+      "analytical": "So you [pl.] shall not pollute [defile] the land in which you [pl.] [are], for blood—it pollutes [defiles] the land; and for the land atonement cannot be-made for the blood which was shed in it, except by [the] blood of the one-who-shed-it.",
+      "literary": "You shall not pollute the land in which you live, for blood pollutes the land, and no atonement can be made for the land for the blood that is shed in it, except by the blood of the one who shed it.",
+      "dynamic": "Do not pollute the land where you live, because bloodshed pollutes the land. No atonement can be made for the land for blood that has been shed on it, except through the blood of the person who shed it.",
+      "exegetical_note": "SOLE TWO TORAH OCCURRENCES OF חָנֵף (H2610): Both Hiphil תַחֲנִיפוּ (#2) and יַחֲנִיף (#11, ‘pollute / desecrate / defile’; Swete LXX coins vivid compound φονοκτονέω ‘stain/pollute with murder’) appear in the Pentateuch ONLY in this verse (11× total OT, echoed in Ps 106:38; Isa 24:5; Jer 3:1–2, 9)! Directly echoes Gen 9:6 (שֹׁפֵךְ דַּם הָאָדָם ... דָּמוֹ יִשָּׁפֵךְ) via passive/active wordplay on שָׁפַךְ (H8210: שֻׁפַּךְ ‘was shed’ / שֹׁפְכוֹ ‘the one who shed it’) and forges a profound phonetic-theological link to vv. 31–32: silver כֹּפֶר (‘ransom’) can NEVER יְכֻפַּר (Pual of locked כָּפַר H3722, ‘atone for / expiate’; Swete LXX ἐξιλασθήσεται) a land defiled by unpunished innocent blood. VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) resumes its fifth and final extant band in ch. 35 here (35:33–34)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "NUM-35-P4",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall not defile the land in which you [pl.] [are] dwelling, in [the] midst of which I [am] dwelling; for I, YHWH, [am] dwelling in [the] midst of [the] sons of Israel.’”",
+      "literary": "You shall not defile the land where you live, where I myself dwell; for I, Yahweh, dwell among the people of Israel.’”",
+      "dynamic": "Do not defile the land where you live and where I dwell, for I, Yahweh, dwell among the Israelites.’”",
+      "exegetical_note": "Third and final H3068 (יְהוָה) occurrence in Numbers 35—and the towering theological climax of Israel’s homicide and refuge legislation. Notice WLC’s piercing grammatical shift to 2ms Piel לֹא תְטַמֵּא (‘you [sg.] shall not defile,’ טָמֵא H2930, addressing every individual Israelite directly before reverting to 2mp אַתֶּם יֹשְׁבִים; Swete LXX levels to plural μιανεῖτε). Grounds the sanctity of human life and the purity of the land directly in Yahweh’s own resident presence through doubled locked Qal active participle שֹׁכֵן (שָׁכַן H7931, ‘dwelling / abiding,’ the root of tabernacle מִשְׁכָּן and later Shekinah; Swete LXX κατασκηνώσω ... κατασκηνῶν)—כִּי אֲנִי יְהוָה שֹׁכֵן בְּתוֹךְ בְּנֵי יִשְׂרָאֵל (‘for I, Yahweh, dwell in the midst of the people of Israel’), deliberately echoing Exod 25:8; 29:45; Num 5:3 and looking forward to the incarnational tabernacling of John 1:14 (ἐσκήνωσεν ἐν ἡμῖν). Closes both the nested proclamation to Israel and Yahweh’s outer speech opened in v. 10. VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) attests v. 34 (35:33–34)."
+    }
+  ]
+}

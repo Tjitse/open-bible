@@ -1,0 +1,347 @@
+{
+  "book_code": "JER",
+  "book_name": "Jeremiah",
+  "chapter": 7,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JER-07-P1",
+      "title": "The Temple Sermon: False Trust and a Den of Robbers",
+      "start_verse": 1,
+      "end_verse": 11
+    },
+    {
+      "id": "JER-07-P2",
+      "title": "The Warning of Shiloh and Coming Exile",
+      "start_verse": 12,
+      "end_verse": 15
+    },
+    {
+      "id": "JER-07-P3",
+      "title": "Forbidden Intercession and the Queen of Heaven",
+      "start_verse": 16,
+      "end_verse": 20
+    },
+    {
+      "id": "JER-07-P4",
+      "title": "Obedience Over Sacrifice and Stubborn Refusal",
+      "start_verse": 21,
+      "end_verse": 28
+    },
+    {
+      "id": "JER-07-P5",
+      "title": "Dirge Over the Rejected Generation and the Valley of Slaughter",
+      "start_verse": 29,
+      "end_verse": 34
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JER-07-P1",
+      "is_poetry": false,
+      "analytical": "The word that came to Jeremiah from with YHWH, saying:",
+      "literary": "The word that came to Jeremiah from Yahweh, saying:",
+      "dynamic": "This is the word that came to Jeremiah from Yahweh:",
+      "exegetical_note": "Standard prose superscription introducing the famous Temple Sermon (ch. 7; compare the historical narrative of its delivery and resulting trial in ch. 26). Notably, v. 1 is completely absent from Swete LXX (Codex Vaticanus), which begins chapter 7 directly with the shortened summons of v. 2. Masoretic petuchah opens the chapter."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JER-07-P1",
+      "is_poetry": false,
+      "analytical": "“Stand in [the] gate of [the] house of YHWH, and proclaim there this word, and say, ‘Hear [the] word of YHWH, all Judah, who enter through these gates to bow-down to YHWH!’”",
+      "literary": "“Stand in the gate of the house of Yahweh, and proclaim there this word, and say, ‘Hear the word of Yahweh, all you of Judah who enter these gates to worship Yahweh!’”",
+      "dynamic": "“Go stand at the gate of the temple of Yahweh and proclaim this message there: ‘Listen to the word of Yahweh, all you people of Judah who walk through these gates to worship Yahweh!’”",
+      "exegetical_note": "Sets the sermon at the main entrance to the Solomonic temple courts during a pilgrimage gathering (cf. 26:2). Contains three occurrences of the Tetragrammaton (H3068): בֵּית יְהוָה (‘house of Yahweh’), דְבַר־יְהוָה (‘word of Yahweh’), and לְהִשְׁתַּחֲוֺת לַיהוָה (‘to bow down / worship Yahweh’, Hishtaphel of חָוָה H7812). Swete LXX drastically condenses v. 2 to a single clause—Ἀκούσατε λόγον Κυρίου, πᾶσα ἡ Ἰουδαία (‘Hear the word of the Lord, all Judea’)—omitting both the gate setting and the closing clause. A Masoretic setumah separates this commission from the sermon body in v. 3."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JER-07-P1",
+      "is_poetry": false,
+      "analytical": "Thus says YHWH of hosts, God of Israel: “Make-good your ways and your deeds, and I will cause you to dwell in this place.",
+      "literary": "Thus says Yahweh of hosts, the God of Israel: “Set right your ways and your deeds, and I will let you live in this place.",
+      "dynamic": "This is what Yahweh of armies, the God of Israel, says: “Reform your ways and your actions, and I will let you go on living in this place.",
+      "exegetical_note": "Opens the Temple Sermon proper with the full covenant-military title יְהוָה צְבָאוֹת אֱלֹהֵי יִשְׂרָאֵל (‘Yahweh of hosts, God of Israel’; Swete LXX omits צְבָאוֹת, reading Κύριος ὁ θεὸς Ἰσραήλ). Hiphil imperative הֵיטִיבוּ (יָטַב H3190, ‘make good / amend’) directly answers Judah’s evil ways and deeds (4:18). Piel cohortative וַאֲשַׁכְּנָה אֶתְכֶם (שָׁכַן H7931, ‘I will cause you to dwell’, confirmed by Swete LXX κατοικιῶ ὑμᾶς and v. 7) makes enduring residence in הַמָּקוֹם הַזֶּה (‘this place’—both sanctuary and promised land) conditional on covenant reform; note that the unvocalized consonants also allow a secondary Qal reading ‘I will dwell with you’."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JER-07-P1",
+      "is_poetry": false,
+      "analytical": "Do not trust for yourselves in [the] words of falsehood, saying, ‘[The] temple of YHWH, [the] temple of YHWH, [the] temple of YHWH [are] these!’",
+      "literary": "Put no faith in lying slogans that chant, ‘The temple of Yahweh, the temple of Yahweh, the temple of Yahweh!’",
+      "dynamic": "Do not put your trust in deceptive slogans like, ‘This is the temple of Yahweh, the temple of Yahweh, the temple of Yahweh!’",
+      "exegetical_note": "Exposes superstitious reliance on the physical sanctuary as an unconditional talisman of invincibility—a distortion of the Zion promises (2 Sam 7; Ps 46; Isa 37:35). Preserves the rhythmic threefold liturgical chant הֵיכַל יְהוָה (‘temple of Yahweh’, H1964 + H3068, 3×; Swete LXX reduces it to twofold Ναὸς Κυρίου, ναὸς Κυρίου ἐστίν and adds ὅτι τὸ παράπαν οὐκ ὠφελήσουσιν ὑμᾶς ‘for they will not profit you at all’). The closing plural pronoun הֵמָּה (‘these / they’) gestures either toward the grand temple buildings and courts standing around the worshipers or dismissively toward the hollow slogans themselves."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JER-07-P1",
+      "is_poetry": false,
+      "analytical": "For if thoroughly you make-good your ways and your deeds, if truly you practice justice between a man and his neighbor—",
+      "literary": "For if you truly set right your ways and your deeds, if you truly uphold justice between one neighbor and another,",
+      "dynamic": "For if you genuinely change your ways and your actions, if you truly treat one another with justice,",
+      "exegetical_note": "Stacks two emphatic infinitive-absolute constructions—הֵיטֵיב תֵּיטִיבוּ (‘thoroughly amend’, יָטַב H3190) and עָשׂוֹ תַעֲשׂוּ מִשְׁפָּט (‘truly practice justice’, עָשָׂה H6213 + מִשְׁפָּט H4941)—initiating the conditional protasis (vv. 5–6) that leads to the land-dwelling promise in v. 7."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JER-07-P1",
+      "is_poetry": false,
+      "analytical": "sojourner, orphan, and widow you do not oppress, and innocent blood do not shed in this place, and after other gods you do not walk to [the] harm of yourselves—",
+      "literary": "if you do not oppress the resident alien, the orphan, or the widow, nor spill innocent blood in this place, nor trail after other gods to your own ruin,",
+      "dynamic": "if you stop oppressing the resident foreigner, the orphan, and the widow, stop shedding innocent blood in this place, and stop chasing after other gods to your own ruin,",
+      "exegetical_note": "Summarizes covenant ethics through the classic Deuteronomic triad of vulnerable persons—גֵּר (‘sojourner / resident alien’, H1616), יָתוֹם (‘orphan’, H3490), and אַלְמָנָה (‘widow’, H490; cf. Deut 10:18; 24:17; 27:19)—paired with the prohibitions against judicial murder (דָם נָקִי ‘innocent blood’, H1818 + H5355; cf. 22:3, 17) and idolatry (אֱלֹהִים אֲחֵרִים ‘other gods’, H430)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JER-07-P1",
+      "is_poetry": false,
+      "analytical": "then I will cause you to dwell in this place, in the land that I gave to your fathers from antiquity even to eternity.",
+      "literary": "then I will let you live in this place, in the land that I granted to your ancestors from ages past and forever.",
+      "dynamic": "then I will let you remain in this place, in the land I gave to your ancestors from ancient times and forever.",
+      "exegetical_note": "Apodosis answering vv. 5–6 and echoing v. 3 verbatim (וְשִׁכַּנְתִּי אֶתְכֶם בַּמָּקוֹם הַזֶּה). Explicitly clarifies הַמָּקוֹם הַזֶּה (‘this place’) as the entire promised land granted to the patriarchs לְמִן־עוֹלָם וְעַד־עוֹלָם (‘from of old and forever’, H5769)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JER-07-P1",
+      "is_poetry": false,
+      "analytical": "Behold, you [are] trusting for yourselves upon [the] words of the falsehood to no avail!",
+      "literary": "Look, you rely on lying claims that profit you nothing!",
+      "dynamic": "Look at you—putting your trust in deceptive words that cannot help you at all!",
+      "exegetical_note": "Reprises דִּבְרֵי הַשָּׁקֶר (‘words of falsehood’) from v. 4 and stamps them לְבִלְתִּי הוֹעִיל (‘to no avail / without profiting’, Hiphil יָעַל H3276, echoing 2:8, 11 of worthless idols). Swete LXX treats v. 8 as a conditional protasis opening with εἰ δὲ ὑμεῖς πεποίθατε (‘but if you have trusted’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JER-07-P1",
+      "is_poetry": false,
+      "analytical": "Will you steal, murder, and commit-adultery, and swear to the falsehood, and burn-incense to the Baal, and walk after other gods whom you have not known,",
+      "literary": "Will you steal, murder, commit adultery, swear falsely, burn incense to Baal, and follow other gods whom you have not known,",
+      "dynamic": "Do you really think you can steal, murder, commit adultery, swear false oaths, burn incense to Baal, and chase after other gods you have never known,",
+      "exegetical_note": "Staccato chain of six infinitives absolute standing as finite verbs under interrogative הֲ—directly invoking the Decalogue (Exod 20:3–16; Deut 5:7–20; cf. Hos 4:2): stealing (גָּנַב, H1589), murdering (רָצַח, H7523), committing adultery (נָאַף, H5003), swearing falsely (שָׁבַע לַשֶּׁקֶר), burning incense to Baal (קָטַר לַבָּעַל, H6999 + H1168), and walking after unknown gods (H430). Swete LXX reorders the first three verbs to match the Septuagint Decalogue sequence (murder, adultery, theft) and uses the feminine article τῇ Βάαλ (reflecting oral substitution of feminine bōšet ‘shame’). A Masoretic paseq punctuates the series."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JER-07-P1",
+      "is_poetry": false,
+      "analytical": "and then come and stand before my face in this house upon which my name is called, and say, ‘We have been delivered!’—in-order-to do all these abominations?",
+      "literary": "and then come and stand before me in this house, which carries my name, and say, ‘We are safe!’—only to go on doing all these abominations?",
+      "dynamic": "and then walk in and stand before me in this temple that bears my name, saying, ‘We are safe!’—just so you can go right back to doing all these detestable things?",
+      "exegetical_note": "Exposes the moral scandal of treating temple worship as a license for sin. The Deuteronomic sanctuary formula הַבַּיִת הַזֶּה אֲשֶׁר נִקְרָא־שְׁמִי עָלָיו (‘this house over which my name is called’, cf. Deut 12:5, 11; 1 Kgs 8:43; recurring in vv. 11, 14, 30) underscores Yahweh’s sovereign ownership. Niphal נִצַּלְנוּ (‘we have been delivered / we are safe!’, נָצַל H5337) is followed by biting ironic לְמַעַן עֲשׂוֹת (‘in order to practice all these abominations’, H8441); Swete LXX softens the irony into Ἀπεσχήμεθα τοῦ μὴ ποιεῖν (‘we have abstained from doing’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JER-07-P1",
+      "is_poetry": false,
+      "analytical": "A cave of violent-ones [den of robbers] has this house become—upon which my name is called—in your eyes? Even I myself, behold, I have seen [it]—declaration of YHWH!",
+      "literary": "Has this house, which carries my name, turned into a lair of brigands in your eyes? See—I myself have witnessed it—declares Yahweh!",
+      "dynamic": "Do you really regard this temple that bears my name as a hideout for bandits? Watch carefully—I myself have seen everything—declares Yahweh!",
+      "exegetical_note": "Climax of the Temple Sermon’s indictment: מְעָרַת פָּרִצִים (‘cave of violent men / brigands’, H4631 + H6530; Swete LXX σπήλαιον λῃστῶν ‘den of robbers’) likens the temple not merely to a market, but to a bandits’ hideout where criminals retreat for sanctuary between raids! Jesus directly quotes this exact Septuagint phrase during the cleansing of the temple in Matt 21:13 (SR-GNT: ὑμεῖς δὲ αὐτὸν ποιεῖτε ‘σπήλαιον λῃστῶν’), Mark 11:17 (SR-GNT: Ὑμεῖς δὲ ἐποιήσατε αὐτὸν ‘σπήλαιον λῃστῶν’), and Luke 19:46. Emphatic גַּם אָנֹכִי הִנֵּה רָאִיתִי (‘I myself—look!—I have seen it’) warns that Yahweh is an eyewitness. A Masoretic setumah closes the section."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JER-07-P2",
+      "is_poetry": false,
+      "analytical": "For go now to my place which [was] in Shiloh, where I caused my name to dwell at the first, and see what I did to it because-of [the] wickedness of my people Israel.",
+      "literary": "Travel now to my place at Shiloh, where I first set my name to live, and look at what I brought upon it for the evil of my people Israel.",
+      "dynamic": "Go now to my former sanctuary at Shiloh, where I first established my name, and see what I did to it because of the wickedness of my people Israel.",
+      "exegetical_note": "Shatters Jerusalem’s dogma of sanctuary inviolability with historical proof: שִׁילוֹ (‘Shiloh’, H7887, roughly twenty miles north of Jerusalem in Ephraim) was Yahweh’s first central resting place (מְקוֹמִי … אֲשֶׁר שִׁכַּנְתִּי שְׁמִי שָׁם בָּרִאשׁוֹנָה, echoing Josh 18:1 and Deut 12:11), yet God allowed it to be ruined after the corruption of Eli’s priesthood and the capture of the ark (1 Sam 4; Ps 78:60). Masoretic setumah precedes v. 12."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JER-07-P2",
+      "is_poetry": false,
+      "analytical": "And now, because of your doing all these deeds—declaration of YHWH—and I spoke to you, rising-early and speaking, yet you did not listen, and I called you, yet you did not answer,",
+      "literary": "And now, because you have done all these deeds—declares Yahweh—and though I spoke to you persistently, you did not listen, and though I called you, you did not answer,",
+      "dynamic": "And now, because you have done all these things—declares Yahweh—and though I spoke to you again and again, you refused to listen, and when I called out to you, you refused to answer,",
+      "exegetical_note": "Features Jeremiah’s signature adverbial infinitive-absolute idiom הַשְׁכֵּם וְדַבֵּר (literally ‘rising early and speaking’, Hiphil שָׁכַם H7925 + Piel דָבַר H1696, meaning ‘persistently / tirelessly speaking’, echoed in v. 25 and nine other passages in Jeremiah; Swete LXX omits both נְאֻם־יְהוָה and הַשְׁכֵּם וְדַבֵּר). Note that עֲנִיתֶם derives from עָנָה I (‘answer / respond’, H6030, distinct from homograph ‘dwell’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JER-07-P2",
+      "is_poetry": false,
+      "analytical": "therefore I will do to the house upon which my name is called—in which you [are] trusting—and to the place that I gave to you and to your fathers, just-as I did to Shiloh!",
+      "literary": "therefore I will do to the house that carries my name, in which you trust, and to the place that I gave to you and to your ancestors, just as I did to Shiloh!",
+      "dynamic": "therefore I will do to this temple that bears my name—the very temple you are trusting in—and to the place I gave you and your ancestors, exactly what I did to Shiloh!",
+      "exegetical_note": "Pronounces the shocking verdict that nearly cost Jeremiah his life at the hands of priests and prophets in 26:6–11: Jerusalem’s temple (הַבַּיִת) and city/land (הַמָּקוֹם) enjoy no exemption from the fate of Shiloh (לְשִׁלוֹ, written defectively here vs. plene בְּשִׁילוֹ in v. 12). A Masoretic paseq punctuates the sentence."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JER-07-P2",
+      "is_poetry": false,
+      "analytical": "And I will cast you away from upon my face, just-as I cast-away all your brothers, all [the] seed of Ephraim.”",
+      "literary": "And I will fling you from my presence, just as I flung out all your brothers, the whole seed of Ephraim.”",
+      "dynamic": "And I will banish you from my presence, just as I banished all your northern kin, the entire lineage of Ephraim.”",
+      "exegetical_note": "Seals the Temple Sermon with the historical precedent of 722 BCE: Hiphil הִשְׁלַכְתִּי מֵעַל פָּנָי (‘cast away from before my face’, שָׁלַךְ H7993; cf. 2 Kgs 17:20; 24:20) warns Judah that it will follow כָּל־זֶרַע אֶפְרָיִם (‘all the seed/offspring of Ephraim’, H2233 + H669, denoting the fallen Northern Kingdom) into exile. A Masoretic setumah closes the Temple Sermon."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JER-07-P3",
+      "is_poetry": false,
+      "analytical": "“And you, do not pray on-behalf-of this people, and do not lift-up on their behalf a ringing-cry or prayer, and do not intercede with me, for I [am] not hearing you.",
+      "literary": "“As for you, offer no prayer for this people; raise neither plea nor petition on their behalf, and do not press me, for I refuse to listen to you.",
+      "dynamic": "“As for you, Jeremiah, do not pray for this people; do not offer any plea or prayer on their behalf, and do not beg me for them, because I will not listen to you.",
+      "exegetical_note": "First of three stark prohibitions against prophetic intercession in Jeremiah (cf. 11:14; 14:11; 15:1), signaling that Judah has crossed the point of no return despite the intercessory office of Abraham, Moses, and Samuel. Three parallel verbs bar every avenue of appeal—Hithpael תִּתְפַּלֵּל (‘pray’, פָּלַל H6419), נָשָׂא רִנָּה וּתְפִלָּה (‘lift up a cry and prayer’, H7440 + H8605), and תִּפְגַּע־בִּי (‘press / entreat / intercede with me’, פָּגַע H6293). Note the pausal form אֹתָךְ (m.s. ‘you’). A Masoretic setumah precedes v. 16 and a paseq marks the verse."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JER-07-P3",
+      "is_poetry": false,
+      "analytical": "Are you not seeing what they [are] doing in [the] cities of Judah and in [the] streets of Jerusalem?",
+      "literary": "Do you not see what they are doing in the cities of Judah and in the streets of Jerusalem?",
+      "dynamic": "Can you not see what they are doing right out in the towns of Judah and the streets of Jerusalem?",
+      "exegetical_note": "Justifies the ban on intercession by pointing directly to blatant public idolatry across both provincial towns (עָרֵי יְהוּדָה) and the streets of the capital (חֻצוֹת יְרוּשָׁלִָם, echoing 5:1)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JER-07-P3",
+      "is_poetry": false,
+      "analytical": "The sons [are] gathering wood, and the fathers [are] kindling the fire, and the women [are] kneading dough to make sacrificial-cakes for [the] Queen of the Heavens, and pouring-out drink-offerings to other gods, in-order-to provoke me.",
+      "literary": "The children gather wood, the fathers kindle the fire, and the women knead dough to shape sacred cakes for the Queen of Heaven; they also pour out drink offerings to other gods, only to provoke me.",
+      "dynamic": "The children gather firewood, the fathers light the fire, and the women knead dough to bake ritual cakes for the Queen of Heaven; they also pour out drink offerings to other gods, deliberately provoking me to anger.",
+      "exegetical_note": "Vivid snapshot of whole-family syncretism (revisited in 44:17–25): children collect wood (מְלַקְּטִים, H3950), fathers kindle fire (Piel מְבַעֲרִים from בָּעַר I H1197 ‘burn / kindle’, distinct from homograph II ‘be brutish’), and women knead dough (לָשׁוֹת בָּצֵק, H3888 + H1217) to bake כַּוָּנִים (H3561, an Akkadian loanword kamānu denoting star- or deity-shaped sacrificial cakes; Swete LXX transliterates χαυῶνας) alongside drink offerings (נְסָכִים, H5262). The title מְלֶכֶת הַשָּׁמַיִם (‘Queen of Heaven’, H4446 + H8064—associated with Mesopotamian Ishtar or West Semitic Astarte/Anat) is vocalized mĕleket with the vowels of bōšet (‘shame’) rather than malkat (‘queen’) as a deliberate Masoretic polemic; Swete LXX substitutes τῇ στρατιᾷ τοῦ οὐρανοῦ (‘the host of heaven’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JER-07-P3",
+      "is_poetry": false,
+      "analytical": "Is it me they [are] provoking?—declaration of YHWH—Is it not themselves, to [the] shame of their faces?”",
+      "literary": "Is it me they are provoking?—declares Yahweh—Is it not themselves, to the shame of their own faces?”",
+      "dynamic": "Am I really the one they are hurting?—declares Yahweh—Are they not only harming themselves, bringing utter disgrace upon their own heads?”",
+      "exegetical_note": "Exposes the self-destructive folly of idolatry: while their rituals provoke Yahweh (Hiphil מַכְעִסִים, כָּעַס H3707, echoing הַכְעִסֵנִי in v. 18), they ultimately wound only themselves (אֹתָם reflexive; Swete LXX ἑαυτούς), bringing בֹּשֶׁת פְּנֵיהֶם (‘shame / disgrace of their faces’, H1322 + H6440). A Masoretic setumah closes v. 19."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JER-07-P3",
+      "is_poetry": false,
+      "analytical": "Therefore, thus says Lord YHWH: “Behold, my anger and my fury [are] being poured-out upon this place—upon the human and upon the beast, and upon [the] tree of the field and upon [the] fruit of the ground—and it will burn and not be-quenched.”",
+      "literary": "Therefore, thus says the Lord Yahweh: “Look, my anger and my wrath will be poured out on this place—on human beings and animals, on the trees of the field and the fruit of the ground—and it will burn and not be quenched.”",
+      "dynamic": "Therefore, this is what Sovereign Yahweh says: “Watch! My blazing anger and fury are about to pour out on this place—on people and livestock, on the trees of the field and the crops of the soil—and it will burn without ever being put out.”",
+      "exegetical_note": "Fifth of Jeremiah’s fourteen occurrences of the compound sovereign title אֲדֹנָי יְהֹוִה (H136 + H3069; Leningrad Codex preserves holem over he, vocalized with the vowels of אֱלֹהִים to avoid reciting ʾădōnāy twice; Swete LXX condenses to Κύριος). The Niphal participle נִתֶּכֶת (נָתַךְ H5413, ‘is poured out’, often of molten metal or liquid wrath) sweeps across every level of creation—humanity (הָאָדָם), livestock (הַבְּהֵמָה), trees, and crops—burning (וּבָעֲרָה from בָּעַר I H1197 ‘burn’, distinct from homograph II ‘be brutish’) unquenchably (וְלֹא תִכְבֶּה, כָּבָה H3518). Bounded by Masoretic setumah breaks before and after, with an internal paseq."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JER-07-P4",
+      "is_poetry": false,
+      "analytical": "Thus says YHWH of hosts, God of Israel: “Add your burnt-offerings upon your sacrifices, and eat flesh!",
+      "literary": "Thus says Yahweh of hosts, the God of Israel: “Heap your burnt offerings upon your sacrifices, and eat the meat yourselves!",
+      "dynamic": "This is what Yahweh of armies, the God of Israel, says: “Go ahead and pile your burnt offerings right on top of your other sacrifices, and eat the meat yourselves!",
+      "exegetical_note": "Biting cultic sarcasm opening a new prose section (preceded by a Masoretic setumah; Swete LXX again condenses the divine title to Κύριος). Under Torah law, the עֹלָה (‘whole burnt offering’, H5930; Lev 1) ascended completely to God on the altar and was never eaten by the worshiper, whereas זְבָחִים (‘sacrifices / peace offerings’, H2077) provided meat for a shared meal. By bidding Judah to heap (סְפוּ, tagged under H5595 סָפָה ‘sweep / gather together’—BDB has only one root entry; used here as ‘add’, as if from יָסַף H3254, cf. Isa 29:1; 30:1) their burnt offerings onto their ordinary sacrifices and eat the flesh (בָּשָׂר, H1320) themselves, Yahweh treats their entire sacrificial system as profane butcher’s meat."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JER-07-P4",
+      "is_poetry": false,
+      "analytical": "For I did not speak with your fathers, nor did I command them in [the] day of my bringing them out from [the] land of Egypt, concerning matters of burnt-offering and sacrifice;",
+      "literary": "For on the day I led your ancestors out of Egypt’s land, I neither spoke to them nor gave orders about burnt offerings and sacrifices;",
+      "dynamic": "For on the day I brought your ancestors out of the land of Egypt, I did not speak to them or give them commands primarily about burnt offerings and sacrifices;",
+      "exegetical_note": "Sole Masoretic Ketiv/Qere in chapter 7: Ketiv הוציא (unmarked Hiphil infinitive construct or third-person perfect) vs. Qere הוֹצִיאִי (Hiphil infinitive construct + 1cs suffix, ‘my bringing [them] out’, יָצָא H3318, followed here and supported by Swete LXX ἀνήγαγον ‘I brought up’). Rather than denying the existence of Levitical sacrificial law, this verse employs classic Semitic dialectical negation (‘not X, rather Y’; compare 1 Sam 15:22; Hos 6:6; Amos 5:25): at the Exodus and Sinai threshold (Exod 15:26; 19:5–6), covenant obedience—not ritual sacrifice—stood as God’s foundational demand."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JER-07-P4",
+      "is_poetry": false,
+      "analytical": "rather, this word I commanded them, saying, ‘Listen to my voice, and I will be to you for God, and you yourselves will be to me for a people; and walk in all the way that I command you, in-order-that it may go-well for you.’",
+      "literary": "rather, this is what I commanded them: ‘Heed my voice, and I will be God for you, and you will be a people for me; travel every path I command you, so that things may go well for you.’",
+      "dynamic": "instead, this is the command I gave them: ‘Listen closely and obey me, and I will be your God, and you will be my people; follow every path I command you, so that life goes well for you.’",
+      "exegetical_note": "States the positive heart of Sinai covenant theology, echoing Exod 19:5–6, Lev 26:12, and Deut 5:33 verbatim: listening to God’s voice (שִׁמְעוּ בְקוֹלִי, H8085 + H6963) establishes the bilateral covenant bond—‘I will be your God, and you will be my people’ (recurring in 11:4; 24:7; 30:22; 31:33)—bringing covenant flourishing (לְמַעַן יִיטַב לָכֶם, יָטַב H3190)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JER-07-P4",
+      "is_poetry": false,
+      "analytical": "Yet they did not listen and did not incline their ear, but walked in [their own] counsels, in [the] stubbornness of their evil heart, and they went backward and not forward.",
+      "literary": "Yet they would not listen or turn an ear toward me; instead they followed their own schemes and the hard resolve of their evil hearts, slipping backward instead of forward.",
+      "dynamic": "Yet they refused to listen or pay any attention; instead, they followed their own schemes and the stubbornness of their evil hearts, moving backward instead of forward.",
+      "exegetical_note": "Rehearses Israel’s chronic refusal using signature Deuteronomic-Jeremianic vocabulary: מֹעֵצוֹת (‘counsels / devices’, H4156; omitted in Swete LXX) and שְׁרִרוּת לִבָּם הָרָע (‘the stubbornness of their evil heart’, H8307; cf. Deut 29:18 [EV 29:19]; Jer 3:17; 9:13; 11:8; 18:12). Their moral trajectory ran לְאָחוֹר וְלֹא לְפָנִים (‘backward and not forward’, H268 + H6440)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JER-07-P4",
+      "is_poetry": false,
+      "analytical": "From the day that your fathers went-out from [the] land of Egypt until this day, I have sent to you all my servants the prophets—daily rising-early and sending.",
+      "literary": "From the day that your ancestors came out of the land of Egypt to this day, I have persistently sent all my servants the prophets to you, day after day.",
+      "dynamic": "From the very day your ancestors left the land of Egypt right up to this day, I have sent all my servants the prophets to you, tirelessly sending them day after day.",
+      "exegetical_note": "Traces an unbroken prophetic succession from the Exodus to Jeremiah’s day under the honored Deuteronomic title עֲבָדַי הַנְּבִיאִים (‘my servants the prophets’, H5650 + H5030; cf. 2 Kgs 17:13; Jer 25:4; 26:5; 35:15). Repeats the intensive Jeremianic idiom יוֹם הַשְׁכֵּם וְשָׁלֹחַ (‘daily rising early and sending’, H7925 + H7971; compare v. 13), expressing relentless divine patience."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JER-07-P4",
+      "is_poetry": false,
+      "analytical": "Yet they did not listen to me and did not incline their ear, but stiffened their neck; they did worse than their fathers.",
+      "literary": "Yet they refused to listen or bend their ear to me; they braced their necks stiffly and behaved even worse than their ancestors.",
+      "dynamic": "Yet they would not listen to me or pay attention; they became stiff-necked and acted even more wickedly than their ancestors.",
+      "exegetical_note": "Evokes the golden-calf indictment of Exod 32:9 and Deut 9:6 via Hiphil וַיַּקְשׁוּ אֶת־עָרְפָּם (‘they stiffened their neck’, קָשָׁה H7185 + עֹרֶף H6203, picture of an ox resisting the yoke), adding that Jeremiah’s own generation has outdone its ancestors in evil (Hiphil הֵרֵעוּ, רָעַע H7489; Swete LXX collapses the last two clauses into ἐσκλήρυναν τὸν τράχηλον αὐτῶν ὑπὲρ τοὺς πατέρας αὐτῶν ‘stiffened their neck more than their fathers’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JER-07-P4",
+      "is_poetry": false,
+      "analytical": "And you will speak to them all these words, yet they will not listen to you; and you will call to them, yet they will not answer you.",
+      "literary": "So you will speak all these words to them, but they will not listen to you; you will call to them, but they will not answer you.",
+      "dynamic": "When you speak all these words to them, they will not listen to you; when you call out to them, they will not answer you.",
+      "exegetical_note": "Direct commission warning Jeremiah that his own ministry will replay Yahweh’s rejected calls in v. 13 (notice archaic full pronominal suffix יַעֲנוּכָה from עָנָה I H6030 ‘answer’, distinct from homograph ‘dwell’). Notably, v. 27 is completely absent from Swete LXX (Codex Vaticanus), likely through homoioteleuton or a shorter Hebrew Vorlage transitioning straight from v. 26 to v. 28."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JER-07-P4",
+      "is_poetry": false,
+      "analytical": "And you will say to them, ‘This [is] the nation that did not listen to [the] voice of YHWH its God and did not receive discipline; faithfulness has perished and has been cut-off from their mouth.’”",
+      "literary": "And you will say to them, ‘This is the nation that did not obey the voice of Yahweh their God and did not accept discipline; faithfulness has perished and is cut off from their lips.’”",
+      "dynamic": "Then tell them, ‘This is the nation that refused to obey the voice of Yahweh their God and rejected all correction; faithfulness has perished and vanished completely from their lips.’”",
+      "exegetical_note": "Pronounces the epitaph of the stubborn generation, tying back to the opening indictment of 5:1–3: they rejected both קוֹל יְהוָה אֱלֹהָיו (‘the voice of Yahweh its God’, Swete LXX omits אֱלֹהָיו) and מוּסָר (‘discipline / correction’, H4148), until הָאֱמוּנָה (‘faithfulness / truth’, H530) perished (אָבְדָה, H6) and was cut off (וְנִכְרְתָה, H3772) from their mouth. A Masoretic setumah closes the section."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JER-07-P5",
+      "is_poetry": true,
+      "analytical": "Shear your consecrated-hair and cast-[it]-away,\nand lift-up upon [the] bare-heights a lamentation,\nfor YHWH has rejected and forsaken\n[the] generation of his fury!",
+      "literary": "Shear off your sacred locks and fling them aside;\nlift up a dirge upon the bare heights,\nfor Yahweh has rejected and abandoned\nthe generation of his wrath!",
+      "dynamic": "Shave off your hair in mourning and throw it away,\nand raise a funeral song on the barren hilltops,\nfor Yahweh has rejected and abandoned\nthis generation under his wrath!",
+      "exegetical_note": "A terse four-line poetic dirge embedded inside the prose discourse of chapter 7 (the sole poetic verse in the chapter, preceded by a Masoretic setumah). Addressing feminine Jerusalem, imperative גָּזִּי נִזְרֵךְ (‘shear your consecrated hair’, גָּזַז H1494 + נֵזֶר H5145—the uncut locks symbolizing Nazirite consecration in Num 6:7 or a royal crown; Swete LXX renders τὴν κεφαλήν σου ‘your head’) signals both bereavement and revoked holiness. The lament (קִינָה, H7015) rises on the שְׁפָיִם (‘bare heights’, H8205—the very hilltops of idolatrous worship in 3:2, 21; Swete LXX renders ἐπὶ χειλέων ‘upon lips’, reading שְׂפָתַיִם). Note מָאַס I (‘reject’, H3988, echoing 6:30) paired with נָטַשׁ (‘forsake / abandon’, H5203) against דּוֹר עֶבְרָתוֹ (‘the generation of his wrath’, H1755 + H5678; Swete LXX τὴν γενεὰν τὴν ποιοῦσαν ταῦτα ‘the generation doing these things’)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JER-07-P5",
+      "is_poetry": false,
+      "analytical": "“For [the] sons of Judah have done the evil in my eyes—declaration of YHWH; they have set their detestable-things in the house upon which my name is called, to defile it.",
+      "literary": "“For the people of Judah have done evil in my sight—declares Yahweh; they have set their detestable things in the house that carries my name, to defile it.",
+      "dynamic": "“For the people of Judah have done what is evil in my sight—declares Yahweh; they have set up their detestable idols right inside the temple that bears my name, defiling it.",
+      "exegetical_note": "Resumes prose verdict explaining the rejection of v. 29: Judah placed שִׁקּוּצֵיהֶם (‘their detestable idols’, H8251) inside the temple itself (recalling Manasseh’s astral altars and Asherah image in 2 Kgs 21:4–7; 23:4–7) to defile it (Piel לְטַמְּאוֹ, טָמֵא H2930). Note the unusual plene spelling נְאֻום־יְהוָה in the Leningrad Codex (with medial waw)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "JER-07-P5",
+      "is_poetry": false,
+      "analytical": "And they have built [the] high-places of the Topheth, which [is] in [the] Valley of Ben-Hinnom, to burn their sons and their daughters in the fire—which I did not command, nor did it come-up upon my heart.",
+      "literary": "And they have built the high places of Topheth, which is in the Valley of Ben-Hinnom, to burn their sons and their daughters in the fire—something I did not command, nor did it ever cross my heart.",
+      "dynamic": "They have also built the pagan shrines of Topheth in the Valley of Ben-Hinnom, where they burn their own sons and daughters in the fire—something I never commanded and that never even entered my mind.",
+      "exegetical_note": "Condemns child sacrifice at בָּמוֹת הַתֹּפֶת (‘high places of Topheth’, H1116 + H8612; Swete LXX singular τὸν βωμὸν τοῦ Τάφεθ ‘altar of Tapheth’), a firepit/hearth shrine (vocalized tōpet with the vowels of bōšet ‘shame’) located in גֵיא בֶן־הִנֹּם (‘the Valley of Ben-Hinnom’, H1516 + H1121 + H2011) immediately south and southwest of Jerusalem—whose name later passed into Greek as Gehenna. Josiah defiled Topheth during his reforms (2 Kgs 23:10), yet the practice revived under his successors. The stark repudiation אֲשֶׁר לֹא צִוִּיתִי וְלֹא עָלְתָה עַל־לִבִּי (‘which I did not command, nor did it come up upon my heart’, reiterated in 19:5; 32:35) refutes any pagan claim that Yahweh ever sanctioned child sacrifice (compare Lev 18:21; Deut 12:31). A Masoretic setumah closes v. 31."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "JER-07-P5",
+      "is_poetry": false,
+      "analytical": "Therefore, behold, days [are] coming—declaration of YHWH—when it will no longer be called ‘the Topheth’ or ‘[the] Valley of Ben-Hinnom,’ but rather ‘[the] Valley of the Slaughter’; and they will bury in Topheth because there is no place.",
+      "literary": "Therefore, look, the days are coming—declares Yahweh—when it will no longer be called ‘Topheth’ or ‘the Valley of Ben-Hinnom,’ but ‘the Valley of Slaughter’; for they will bury in Topheth until there is no more room.",
+      "dynamic": "Therefore, watch—the days are coming—declares Yahweh—when that place will no longer be called ‘Topheth’ or ‘the Valley of Ben-Hinnom,’ but ‘the Valley of Slaughter,’ because they will bury the dead in Topheth until there is no room left.",
+      "exegetical_note": "Introduces the prophetic formula הִנֵּה־יָמִים בָּאִים (‘days are coming’, recurring fifteen times in Jeremiah; repeated nearly verbatim in 19:6, 11). In terrifying poetic justice, the shrine of child burning becomes a mass burial ground renamed גֵּיא הַהֲרֵגָה (‘Valley of Slaughter’, H2028; Swete LXX Ἡ φάραγξ τῶν ἀνῃρημένων ‘Valley of the Slain’), choked with graves מֵאֵין מָקוֹם (‘for lack of space’). Masoretic setumah precedes v. 32."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "JER-07-P5",
+      "is_poetry": false,
+      "analytical": "And [the] carcass of this people will become food for [the] birds of the heavens and for [the] beasts of the earth, and there will be no one frightening-[them]-away.",
+      "literary": "And the dead bodies of this people will become food for the birds of the heavens and for the beasts of the earth, with no one to frighten them away.",
+      "dynamic": "The corpses of this people will become food for the birds of the sky and the wild beasts of the earth, with no one left to chase them away.",
+      "exegetical_note": "Directly fulfills the ultimate covenant curse of Deut 28:26 (recalled in 16:4; 19:7; 34:20): collective singular נִבְלַת הָעָם הַזֶּה (‘the carcass/corpses of this people’, H5038) lies unburied as carrion with no living survivor to shoo scavengers away (וְאֵין מַחֲרִיד, Hiphil participle of חָרַד H2729 ‘make tremble / frighten away’)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "JER-07-P5",
+      "is_poetry": false,
+      "analytical": "And I will cause-to-cease from [the] cities of Judah and from [the] streets of Jerusalem [the] sound of exultation and [the] sound of gladness, [the] sound of bridegroom and [the] sound of bride; for a ruin the land will become.”",
+      "literary": "And I will hush in Judah’s cities and Jerusalem’s streets the sound of rejoicing and the sound of gladness, the sound of a bridegroom and the sound of a bride; for the land will turn into a wasteland.”",
+      "dynamic": "And I will put an end to the sound of joy and gladness, and the voices of bridegroom and bride, throughout the towns of Judah and the streets of Jerusalem, for the entire land will become a desolate ruin.”",
+      "exegetical_note": "Haunting liturgical refrain (repeated in 16:9; 25:10, reversed in the restoration promise of 33:11, and echoed in Rev 18:23): Hiphil וְהִשְׁבַּתִּי (‘I will cause to cease’, שָׁבַת H7673) silences the fourfold sounds of wedding celebration—שָׂשׂוֹן (‘exultation’, H8342), שִׂמְחָה (‘gladness’, H8057), חָתָן (‘bridegroom’, H2860), and כַּלָּה (‘bride’, H3618)—leaving only a חָרְבָּה (‘ruin / waste’, H2723). A Masoretic paseq punctuates the verse."
+    }
+  ]
+}

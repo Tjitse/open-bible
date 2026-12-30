@@ -1,0 +1,71 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 13,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-13-P1",
+      "title": "From Fourfold “How Long?” to a Song of Trust",
+      "start_verse": 1,
+      "end_verse": 6
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-13-P1",
+      "is_poetry": false,
+      "analytical": "For the choirmaster [music-director]. A psalm of David.",
+      "literary": "For the choirmaster. A psalm of David.",
+      "dynamic": "For the choir director. A psalm of David.",
+      "exegetical_note": "Masoretic paragraph start; MT 13:1 [EV heading] (MT 13:2–5 = EV 13:1–4, while MT 13:6 splits into EV 13:5–6—the sole verse in the entire Psalter where one Masoretic verse divides into two English verses, leaving both MT and EV with 6 verses total; Swete 12:1–6). Psalm 13 is the classic three-stage individual lament—moving seamlessly from fourfold complaint (vv. 2–3), through urgent petition (vv. 4–5), to serene confession of trust and vow of praise (v. 6)—and contains 3 occurrences of יְהוָה (vv. 2, 4, 6)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-13-P1",
+      "is_poetry": true,
+      "analytical": "Until when, YHWH, will you forget me forever?\nUntil when will you hide your face from me?",
+      "literary": "How long, Yahweh—do you forget me forever?\nHow long will you keep your face hidden from me?",
+      "dynamic": "How long, Yahweh? Will you keep forgetting me forever?\nHow long will you keep your face turned away?",
+      "exegetical_note": "MT 13:2 [EV 13:1]; Swete 12:2. Launches the famous fourfold cry עַד־אָנָה (‘How long? / Until when?’, BDB עַד III, H5704 + H575; twice here, with a Masoretic paseq after the second אָנָה in WLC, and twice in v. 3). Colon 1 compresses agonizing paradox into one breath: עַד־אָנָה… נֶצַח (‘How long… forever?’, BDB נֵצַח I, H5331; Swete ἕως πότε… εἰς τέλος). Hiphil תַּסְתִּיר אֶת־פָּנֶיךָ (‘hide your face,’ סָתַר H5641) depicts the painful withdrawal of covenant favor."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-13-P1",
+      "is_poetry": true,
+      "analytical": "Until when will I set counsels in my soul,\ngrief in my heart day-by-day?\nUntil when will my enemy be exalted over me?",
+      "literary": "How long must I weigh counsels within my soul,\ngrief filling my heart day after day?\nHow long will my foe tower over me?",
+      "dynamic": "How long must I turn anxious thoughts over in my mind,\ncarrying sorrow in my heart every single day?\nHow long will my enemy hold the upper hand over me?",
+      "exegetical_note": "MT 13:3 [EV 13:2]; Swete 12:3. Completes the fourfold עַד־אָנָה lament (with a Masoretic paseq after the second אָנָה in WLC). Colon 1 pairs אָשִׁית עֵצוֹת בְּנַפְשִׁי (‘set counsels/plans in my soul,’ שִׁית H7896 + עֵצָה H6098; Swete βουλάς)—vividly portraying restless mental brooding over escape—with יָגוֹן (‘grief, sorrow,’ H3015, 14× OT, 4× Psalms) בִּלְבָבִי יוֹמָם (‘in my heart all day long,’ H3119; Swete ἡμέρας). Colon 3 points outward to the gloating foe rising high (יָרוּם, רוּם H7311) over the sufferer."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-13-P1",
+      "is_poetry": true,
+      "analytical": "Look-closely, answer me, YHWH my God!\nGive-light [to] my eyes, lest I sleep the death,",
+      "literary": "Look closely and answer me, Yahweh my God;\nbrighten my eyes, so I do not sink into death’s sleep,",
+      "dynamic": "Look at me and answer me, Yahweh my God!\nRestore the light to my eyes, or I will sleep in death,",
+      "exegetical_note": "MT 13:4 [EV 13:3]; Swete 12:4. Pivots from lament into three urgent imperatives: lengthened Hiphil הַבִּיטָה (‘look intently,’ נָבַט H5027), Qal עֲנֵנִי (BDB עָנָה I, ‘answer me,’ H6030), and lengthened Hiphil הָאִירָה (‘enlighten, brighten,’ אוֹר H215). Giving light to the eyes (BDB עַיִן I, H5869) is a vivid Hebrew idiom for reviving failing strength and vitality (cf. 1 Sam 14:27, 29; Ezra 9:8). Final clause פֶּן־אִישַׁן הַמָּוֶת (‘lest I sleep death,’ יָשֵׁן H3462 + articular הַמָּוֶת H4194; Swete εἰς θάνατον) uses an internal accusative depicting death as a terminal sleep."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-13-P1",
+      "is_poetry": true,
+      "analytical": "lest my enemy say, “I have prevailed-over him,”\n[and] my adversaries rejoice when I am shaken.",
+      "literary": "so my foe cannot declare, “I have mastered him,”\nwhile my adversaries gloat to see me shaken.",
+      "dynamic": "and my enemy will boast, “I have defeated him,”\nand my foes will celebrate when I stumble and fall.",
+      "exegetical_note": "MT 13:5 [EV 13:4]; Swete 12:5. Extends the motivational פֶּן (‘lest’) plea from v. 4. Qal qatal יְכָלְתִּיו (יָכֹל, H3201, taking a direct pronominal suffix: ‘I have prevailed over him’; Swete Ἴσχυσα πρὸς αὐτόν) voices the enemy’s anticipated triumph. Plural צָרַי derives from BDB צַר III (‘adversaries, foes,’ H6862), eager to exult (יָגִילוּ, גִּיל H1523) if the psalmist totters (Niphal אֶמּוֹט, מוֹט H4131; contrast the godly’s unshakable standing in 15:5 and 16:8)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-13-P1",
+      "is_poetry": true,
+      "analytical": "But I—in your steadfast-love I have trusted;\nmy heart will rejoice in your salvation.\nI will sing to YHWH,\nfor he has dealt-bountifully with me.",
+      "literary": "Yet I trust in your steadfast love;\nin your deliverance my heart rejoices.\nTo Yahweh I will lift my song,\nfor he has dealt richly with me.",
+      "dynamic": "Yet I trust in your unfailing love;\nmy heart rejoices in your rescue.\nI will sing to Yahweh,\nbecause he has treated me so generously.",
+      "exegetical_note": "MT 13:6 [EV 13:5–6]; Swete 12:6. Unique versification split: MT 13:6 is the only verse in the Hebrew Psalter that English versions split into two verses (EV 13:5 = cola 1–2; EV 13:6 = cola 3–4), cleanly matching the fourfold Masoretic accent division of WLC. Emphatic adversative וַאֲנִי (‘But I myself,’ followed by a Masoretic paseq in WLC) marks the sudden lament reversal from despair to faith in Yahweh’s חֶסֶד (BDB חֶסֶד I, ‘steadfast love,’ H2617; BDB בָּטַח I, H982). Verb יָגֵל (‘rejoice,’ H1523) dramatically reclaims the enemies’ anticipated gloating (יָגִילוּ in v. 5) for the worshiper’s own heart. Cohortative אָשִׁירָה (שִׁיר, H7891) rests on Qal qatal גָמַל עָלָי (‘has dealt bountifully with me,’ H1580, echoing Ps 116:7). Swete 12:6 appends an extra closing line absent from MT: καὶ ψαλῶ τῷ ὀνόματι Κυρίου τοῦ ὑψίστου (‘and I will sing praise to the name of the Lord Most High,’ borrowed from Ps 7:18)."
+    }
+  ]
+}

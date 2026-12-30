@@ -1,0 +1,50 @@
+# Pass 2B Audit Report — Psalms (`PSA`) 9–16 (`B2`)
+
+> **Scope:** Literary Craft, Clean-Room De-Echoing, Poetic Parallelism, Leitmotif Consistency & Hygiene Audit on `translations/ot/PSA/ch_09.json`–`ch_16.json` (`8` chapters, `84` MT verses).
+> **Governance:** `CHARTER.md` v2.0, `data/ot/PSA/brief_PSA.md`, `data/ot/glossary_wisdom.json`, Pass 2A report (`OT_PSA_9_16_pass2a.md`), aligned to `PSA 1–8` (`OT_PSA_1_8_pass2b.md`).
+> **Status:** Complete — **`117` net unique field edits applied across `79` unique verses** (`79` `OLV` + `38` `ODV`; `0` `OAV` changes; `0` `exegetical_note` changes). Both Pass 2A `exegetical_note` edits (`10:10` and `11:2`) verified **byte-for-byte identical**. `auditor_model: ""` preserved on all `8` chapters (reserved for Pass 3).
+
+---
+
+## 1. Hard Locks, Hygiene & Post-Edit Verification
+
+| Metric | Required / Source | Verified Post-Edit | Status |
+|---|---|---|---|
+| Chapters / Verses | `8` ch / `84` MT vv | `8` / `84` | PASS |
+| Prose / Poetry flags & `\n` parity | `3` prose (`9:1, 12:1, 13:1`) / `81` poetic | `3` (`0` `\n`) / `81` (exact `OAV==OLV==ODV >= 2`) | PASS |
+| `13:6` [`EV 13:5–6`] split | `4` poetic lines across all 3 tiers | `{'analytical': 4, 'literary': 4, 'dynamic': 4}` | PASS |
+| `H3068` (`יְהֹוָה`) | `37/37/37` (`OAV: YHWH`, `OLV/ODV: Yahweh`) | `37 / 37 / 37` (`0` `LORD`) | PASS |
+| `H3069` / `H3050` | `0` / `0` | `0` / `0` | PASS |
+| `H7585` (`שְׁאוֹל`) | `2/2` (`9:18, 16:10` `Sheol` across all 3 tiers) | `2/2` | PASS |
+| `H5542` (`סֶלָה`) | `2/2` (`9:17` `Higgaion. Selah`; `9:21` `Selah`) on dedicated lines | `2/2` | PASS |
+| Masoretic *Ketiv/Qere* | `6v/7p` (`9:13, 9:19, 10:5, 10:10 [2×], 10:12, 11:1`) | `6/6` vv, `7` pairs | PASS |
+| Pass 2A `exegetical_note` locks | Preserve `10:10` and `11:2` byte-for-byte | Verified byte-for-byte identical | PASS |
+| `auditor_model` | Keep `""` on all `8` chapters | `""` on `ch_09`–`ch_16` | PASS |
+| Hygiene sweep (`84` vv × `3` tiers + notes) | `0` ASCII quotes, balanced curly quotes, `0` `[...]` in `OLV`/`ODV`, `0` archaicisms/`shall`/`lest`/`forevermore`/`wrought`, `0` contractions, `0` doubled words, `0` stray `*_` `` ` `` `->`, `0` meta-language, NFC Greek, `0` bare OXIA, `0` stray `.` after `;`/`·` | **`0` issues** (all `16` `’` tokens in `OLV`/`ODV` are genuine possessives: `Israel’s`, `Yahweh’s`, `Zion’s`, `afflicted’s`, `death’s`, `humble’s`, `palms’`, `people’s`, `soul’s`, `wicked’s`; multi-verse quote `11:1–11:3` balanced) | PASS |
+| `verify_wisdom.verify_range("PSA", range(9, 17))` | `0` warnings, `0` info, only `8` expected `missing auditor_model` notices | `warnings: []`, `info: []`, exact `8` `missing auditor_model` notices | PASS |
+| `export_bible.audit_ot_chapter(...)` (`ch 9–16`) | `([], [])` on all `8` chapters | `([], [])` on all `8` chapters | PASS |
+
+---
+
+## 2. Clean-Room De-Echoing & Literary Craft Summary
+
+### Per-Chapter Net Unique Edit Counts (`117` Field Edits Across `79` Unique Verses)
+
+| Ch | `OLV` Edits | `ODV` Edits | Total | Major Echoes Broken & Craft Highlights |
+|---:|---:|---:|---:|---|
+| `9` | `20` (`2–21`) | `13` (`2–6,10,11,13,14,17,18,20,21`) | **`33`** | Broke KJV/ESV/NIV/NASB/BSB/CSB runs on `9:2` (*with my whole heart / recount all your wondrous deeds*), `9:3` (16-word ESV *I will be glad and exult in you; I will sing praise to your name, O Most High* → `make melody`), `9:4` (*turn back / stumble and perish before your presence*), `9:5` (*sit enthroned as a righteous judge*), `9:6` (*blotted out their name forever and ever* / *rebuked the nations*), `9:7` (*the very memory of them has perished*), `9:8` (12-word ESV), `9:9`, `9:10` (13-word ESV *a stronghold for the oppressed, a stronghold in times of trouble* → `in seasons of distress`, linked to `10:1`), `9:11` (*put their trust in you / forsaken those who seek you*), `9:12` (*make melody*), `9:13` (*does not forget the cry of the*), `9:14–15` (*gates of death* ↔ *Daughter Zion’s gates*), `9:16–17` (*sunk into the pit / work of his own hands*, keeping `Higgaion. Selah`), `9:18` (*all the nations that forget God*, keeping **`Sheol`**), `9:19–21` (kept `Selah`). |
+| `10` | `17` (`1–9,11–18`) | `7` (`1,5,9,11,12,16,18`) | **`24`** | Broke `10:1` (*stand far off / hide yourself in times of trouble* → matched `9:10` `in seasons of distress` / `when distress strikes`), `10:2` (9-word ESV), `10:3` (*soul’s craving*), `10:4` (12-word ESV; kept `“There is no God.”` matching `14:1`), `10:5` (16-word ESV; restored *snorts* for `יָפִיחַ`), `10:6` (14-word ESV; kept `shaken` for `מוֹט`), `10:7` (15-word ESV), `10:8–9` (*in hiding places he murders the innocent / ambush like a lion*), `10:11` (14-word ESV), `10:12` (Qere `humble`), `10:13–14` (9-word + 7-word ESV *to you the helpless commits himself; you have been the helper of the fatherless*), `10:15` (11-word ESV), `10:16–18` (7-word ESV *strengthen their heart; incline your ear*, kept `crushed` for `דָּךְ` echoing `9:10`). |
+| `11` | `7` (`1–7`) | `4` (`1,3,5,7`) | **`11`** | Broke `11:1` (16-word ESV; restored literal vocative *“Wing away to your mountain, bird!* honoring Qere `נוּדִי`!), `11:2` (14-word ESV; `deep gloom`), **`11:3`** (*when/if the foundations are destroyed, what can the righteous do?* → `lie torn down … accomplish` / `collapse in ruin … achieve`), `11:4` (10-word ESV; kept `eyelids`), `11:5–7` (*fire and sulfur and a scorching wind* → `fire, sulfur, and a searing gale`; Hebrew fronting *For righteous is Yahweh*). |
+| `12` | `8` (`2–9`) | `2` (`6,7`) | **`10`** | Broke `12:2` (*vanished from among the children of*), `12:3` (9-word ESV *with flattering lips and a double heart they speak*), `12:4` (*cut off all flattering lips*), `12:5` (12-word ESV), `12:6` (14-word ESV), **`12:7`** (*words of the LORD are pure words, like silver refined … purified seven times* → `unalloyed and pure—silver smelted in a crucible of clay, sevenfold refined`!), `12:8–9` (12-word ESV). |
+| `13` | `5` (`2–6`) | `1` (`2`) | **`6`** | Broke **`13:2`** (16-word ESV *How long, O LORD? Will you forget me forever? How long will you hide your face from me?*, keeping the fourfold `How long` cry!), `13:3` (*sorrow in my heart*), **`13:4–5`** (**removed archaic `lest` twice in `OLV`** + broke *lest I sleep the sleep of death* and *my foes rejoice because I am shaken*), **`13:6`** (broke 7+5+5-word ESV runs while keeping exact **4-line `EV 13:5–6` split** + `steadfast love` + `deliverance`). |
+| `14` | `6` (`1–4,6,7`) | `5` (`1–3,6,7`) | **`11`** | Broke **`14:1`** (9-word ESV *The fool says in his heart, “There is no God”*, keeping `“There is no God.”`), `14:2` (*looks down from heaven*), `14:3` (7-word ESV; restored `אָלַח` *soured* / *gone rotten*), `14:4` (*workers of iniquity*), `14:6` (*plans of the poor*), `14:7` (7-word ESV *restores the fortunes of his people*). |
+| `15` | `5` (`1–5`) | `1` (`5`) | **`6`** | Broke **`15:1`** (11-word *who shall sojourn in your tent? Who shall dwell on your holy hill?* → `lodge within your tent … settle on your sacred mountain`), `15:2` (*speaks truth in his heart*), `15:3` (*slander with his tongue / harm to his neighbor*), `15:4` (21-word near-verbatim ESV *in whose eyes a vile person is despised … swears to his own hurt and does not change*!), `15:5` (8-word ESV *does not take a bribe against the innocent*; kept `never be shaken`). |
+| `16` | `11` (`1–11`) | `5` (`3,6,8,10,11`) | **`16`** | Broke `16:1` (9-word ESV *Preserve me, O God, for in you I take refuge*), `16:2` (restored Heb. fronting *“My Lord you are; no good have I beyond you.”*), `16:3` (*in whom is all my delight*), `16:4` (10-word ESV *drink offerings of blood / take their names upon my lips*), `16:5` (7-word ESV *my chosen portion and my cup*), **`16:6`** (17-word verbatim ESV/NIV *The boundary lines have fallen for me in pleasant places; indeed, I have a beautiful inheritance* → restored `measuring cords` + hapax `fair`!), `16:7`, **`16:8`** (14-word ESV *I have set the LORD always before me…*, keeping `right hand` inclusio with `16:11`), **`16:9`** (8-word ESV; preserved `glory` + `flesh`), **`16:10`** (7-word ESV *abandon my soul to Sheol* broken in both `OLV` and `ODV`, keeping **`Sheol`**, singular `faithful one` / `devoted one`, and **`the Pit`**!), **`16:11`** (22-word verbatim ESV *You make known to me the path of life; in your presence is fullness of joy; at your right hand are pleasures forevermore* + **removed archaic `forevermore` in `OLV`**!). |
+
+---
+
+## 3. Leitmotif, Glossary & Residual Echo Verification
+
+- **Core Psalms vocabulary preserved consistently:** `חֶסֶד` (`steadfast love` `OLV`, `unfailing love` `ODV`: `13:6`), `יָדָה` (`give thanks`: `9:2`), `זָמַר` (`make melody` in `OLV`: `9:3, 9:12`, matching `7:18`), `עָנִי` (`afflicted` `OLV` / `poor` `ODV`: `9:19, 10:2, 10:9, 12:6, 14:6`), `עָנָו` (`humble`: `9:13, 10:12, 10:17` — preserving the exact K/Q contrast across `9:13`/`9:19`/`10:12`), `צַדִּיק` / `רָשָׁע` (`righteous` / `wicked`), `דָּךְ` (`crushed`: `9:10, 10:18`), `לְעִתּוֹת בַּצָּרָה` (`in seasons of distress` `OLV` / `when distress strikes` `ODV`: `9:10, 10:1`), `מוֹט` (`shaken`: `10:6, 13:5, 15:5, 16:8`), `יְשׁוּעָה` (`deliverance` `OLV` / `rescue` `ODV`: `9:15, 13:6, 14:7`), `חָסָה` / `מַחֲסֶה` (`refuge`: `11:1, 14:6, 16:1`), `שַׁחַת` (`pit` `9:16` / `Pit` `16:10`), `חָסִיד` (`faithful one` `OLV` / `devoted one` `ODV`: `12:2, 16:10`), `שְׁאוֹל` (`Sheol`: `9:18, 16:10`), `סֶלָה` (`Higgaion. Selah` `9:17`; `Selah` `9:21`).
+- **Residual same-line 5+ word echo scan (`OLV` & `ODV`):** Only **`6`** unavoidable core atomic Hebrew fragments remain across all `84` verses (`9:2 LIT` `i will give thanks to`, `9:14 DYN` `from those who hate me`, `10:16 LIT` `is king forever and ever`, `12:9 LIT` `on every side the wicked`, `14:6 DYN` `the plans of the poor`, `16:8 LIT` `at my right hand i`).
+- **Tier separation:** `OAV` remains hyper-literal with bracketed glosses (`0` changes in Pass 2B); `OLV` sings as original, elevated liturgical poetry faithful to Hebrew syntax and concrete imagery (zero `lest`/`forevermore`/`shall`/contractions); `ODV` reads as crisp, vivid contemporary English.

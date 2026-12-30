@@ -1,0 +1,209 @@
+{
+  "book_code": "2KI",
+  "book_name": "2 Kings",
+  "chapter": 7,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2KI-07-P1",
+      "title": "Elisha’s Prophecy of Sudden Plenty",
+      "start_verse": 1,
+      "end_verse": 2
+    },
+    {
+      "id": "2KI-07-P2",
+      "title": "Four Men with Skin Disease Discover the Empty Camp",
+      "start_verse": 3,
+      "end_verse": 16
+    },
+    {
+      "id": "2KI-07-P3",
+      "title": "The Royal Officer Trampled at the Gate",
+      "start_verse": 17,
+      "end_verse": 20
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2KI-07-P1",
+      "is_poetry": false,
+      "analytical": "Then Elisha said, “Hear [the] word of YHWH! Thus says YHWH: ‘About [this] time tomorrow a seah of fine-flour [will be] for a shekel, and two-seahs of barley for a shekel, in [the] gate of Samaria.’”",
+      "literary": "Then Elisha said, “Hear the word of Yahweh! Thus says Yahweh: ‘About this time tomorrow a seah of fine flour shall be sold for a shekel, and two seahs of barley for a shekel, at the gate of Samaria.’”",
+      "dynamic": "Then Elisha declared, “Hear the word of Yahweh! This is what Yahweh says: ‘By this time tomorrow, in the marketplace at the gate of Samaria, a seah of fine flour will sell for a single shekel, and two seahs of barley will sell for a single shekel.’”",
+      "exegetical_note": "WLC paragraph start (first of 2 in ch. 7: vv. 1, 3). Chapter 7 overview: 20 prose verses (all prose with 0 poetic lines), 408 WLC tokens, 5× H3068 (vv. 1 [2×], 2, 16, 19), 4× H430 (vv. 2, 17, 18, 19), 1× standalone H136 (v. 6, ‘Lord’), 3 Masoretic Ketiv/Qere pairs (vv. 12, 13, 15), 2 skin-disease verses containing 2 H6879 tokens (vv. 3, 8), 20/20 Swete LXX (4 Kingdoms, Codex Vaticanus [B], kaige recension) aligned, and 4 Qumran Dead Sea Scrolls extant verses (6QpapKgs [6Q4], vv. 8–10, 20 only). Contains H3068 #1–2 of 5 (יְהוָה, 2×). Honors locked שָׁמַע (H8085, plural imperative שִׁמְעוּ; Swete singular Ἄκουσον) and דָּבָר (H1697). A seah (סְאָה, H5429, roughly 7.3 liters / 6.6 quarts) of fine wheat flour (סֹלֶת, H5560) or two seahs of barley for one silver shekel reverses the horrific famine prices of 6:25 overnight (note Swete omits ‘and two seahs of barley for a shekel’ here while retaining both clauses in vv. 16 and 18). The city gate (שַׁעַר שֹׁמְרוֹן) served as ancient Israel’s public market and court."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2KI-07-P1",
+      "is_poetry": false,
+      "analytical": "And the royal-officer [adjutant] upon whose hand the king [was] leaning answered [the] man of God and said, “Behold, [even if] YHWH [were] making windows in the heavens, could this thing be?” And he said, “Behold, you [are] seeing [it] with your eyes, yet from there you shall not eat.”",
+      "literary": "Then the royal officer on whose arm the king leaned replied to the man of God, “Even if Yahweh were to open windows in the heavens, could this thing ever happen?” Elisha answered, “Indeed, you shall see it with your own eyes, yet you shall not eat of it.”",
+      "dynamic": "The royal officer on whose arm the king was leaning answered the man of God, “Even if Yahweh opened windows in the sky, could such a thing possibly happen?” Elisha replied, “You will see it with your own eyes, yet you will not eat any of it.”",
+      "exegetical_note": "Contains H3068 #3 of 5 (יְהוָה) and H430 #1 of 4 (אִישׁ הָאֱלֹהִים ‘man of God’; Swete substitutes τῷ Ἐλεισαῖε). Strictly overrides four severe automated gloss traps: הַשָּׁלִישׁ (שָׁלִישׁ III H7991, ‘royal officer / adjutant / chariot-captain,’ Swete ὁ τριστάτης — NOT musical rattle ‘sistrum’!), וַיַּעַן (עָנָה I H6030, ‘answered’ — NOT ‘dwell’!), עַל (H5921, ‘on’ — NOT ‘forasmuch as’), and בְּעֵינֶיךָ (עַיִן H5869, ‘with your eyes’ — NOT ‘spring’). Honors locked מֶלֶךְ (H4428), עָשָׂה (H6213), שָׁמַיִם (H8064), and דָּבָר (H1697). Sarcastic image אֲרֻבּוֹת בַּשָּׁמַיִם (‘windows/sluices in the heavens,’ H699, Swete καταράκτας, echoing the floodgates of Gen 7:11 and Mal 3:10) mocks Yahweh’s power to rain food overnight, provoking Elisha’s grim judgment."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2KI-07-P2",
+      "is_poetry": false,
+      "analytical": "Now four men were afflicted-with-skin-disease [at the] entrance of the gate; and they said each-man to his fellow, “Why [are] we sitting here until we die?",
+      "literary": "Now there were four men afflicted with a skin disease at the entrance of the gate, and they said to one another, “Why are we sitting here until we die?",
+      "dynamic": "Now four men afflicted with a skin disease were sitting outside the entrance to the city gate. They said to one another, “Why should we sit here waiting to die?",
+      "exegetical_note": "WLC paragraph start (second of 2 in ch. 7). Key lexical lock on H6879 (plural Pual participle מְצֹרָעִים ‘afflicted with a skin disease’): strictly rendered with ‘skin disease’ across ALL THREE TIERS (referring to the ritual/infectious skin affliction of Lev 13–14, never modern Hansen’s disease; Swete LXX renders λεπροὶ). Barred from entering the city under Lev 13:46 and Num 5:2–3, these four social outcasts camped just outside Samaria’s gate (פֶּתַח הַשָּׁעַר, Swete παρὰ τὴν θύραν τῆς πόλεως), trapped between starving Samaria and the besieging Arameans. Notice Swete kaige literalizes distributive אִישׁ אֶל־רֵעֵהוּ as singular ἀνὴρ πρὸς τὸν πλησίον αὐτοῦ."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2KI-07-P2",
+      "is_poetry": false,
+      "analytical": "If we say, ‘Let us enter the city,’ then the famine [is] in the city, and we shall die there; and if we sit here, then we shall die. So now, come, and let us fall [desert] to [the] camp of Aram: if they keep-us-alive, we shall live; and if they put-us-to-death, then we shall die.”",
+      "literary": "If we say, ‘Let us enter the city,’ the famine is in the city, and we shall die there; and if we stay here, we shall die also. Come then, let us surrender to the camp of the Arameans. If they spare our lives, we shall live; and if they put us to death, we shall simply die.”",
+      "dynamic": "If we decide to go into the city, famine is raging there, and we will die. If we stay here, we will die just the same. So come on, let us go over and surrender to the Aramean camp. If they spare us, we live; if they kill us, we die.”",
+      "exegetical_note": "Honors locked מַחֲנֶה (H4264, ‘camp,’ Swete παρεμβολὴν). Military idiom נָפַל אֶל (‘fall over to = desert / surrender to,’ compare 25:11; Jer 21:9; Swete ἐμπέσωμεν) frames the four men’s starkly logical gamble: four repetitions of מוּת (‘die’) underscore that surrender carries zero additional risk. Note the contrasting Piel/Hiphil pair יְחַיֻּנוּ (‘if they keep us alive’) vs יְמִיתֻנוּ (‘if they put us to death’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2KI-07-P2",
+      "is_poetry": false,
+      "analytical": "So they arose at twilight to come to [the] camp of Aram; and they came as-far-as [the] edge of [the] camp of Aram, and behold, there was not a man there!",
+      "literary": "So they rose at twilight and made for the camp of the Arameans; yet when they reached the edge of the camp, not a single man was to be found!",
+      "dynamic": "So at dusk they got up and made their way to the Aramean camp. When they reached the edge of the camp, not a single person was there!",
+      "exegetical_note": "Strictly overrides corrupted automated gloss ‘Leb Qamay’ on וַיָּקוּמוּ (קוּם H6965, ‘they arose,’ Swete ἀνέστησαν). Honors locked מַחֲנֶה (H4264, 2×). Noun נֶשֶׁף (H5399, ‘evening twilight / dusk,’ recurring in v. 7; Swete ἐν τῷ σκότει ‘in the dark’) places their approach at nightfall (compare v. 9 ‘wait until morning light’ and v. 12 ‘by night’). Note MT reads עַד־קְצֵה (‘to the edge/outskirts,’ H7097, echoed in v. 8), whereas Swete reads εἰς μέσον (‘into the middle’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2KI-07-P2",
+      "is_poetry": false,
+      "analytical": "For [the] Lord had caused [the] camp of Aram to-hear [the] sound of chariotry, [the] sound of horses, [the] sound of a great army; and they said each-man to his brother, “Behold, [the] king of Israel has hired against us [the] kings of the Hittites and [the] kings of Egypt to come against us!”",
+      "literary": "For the Lord had caused the Aramean camp to hear the sound of chariots, the sound of horses, the sound of a great army, so that they cried to one another, “Surely the king of Israel has hired the kings of the Hittites and the kings of Egypt to come against us!”",
+      "dynamic": "For the Lord had made the Aramean army hear the thunder of chariots and horses, the roar of a massive army. They cried out to one another, “Look! The king of Israel has hired the kings of the Hittites and the kings of Egypt to march against us!”",
+      "exegetical_note": "Contains the FIRST of only 2 standalone H136 tokens in 2 Kings (וַאדֹנָי ‘and the Lord,’ recurring at 19:23; Swete Κύριος — rendered strictly ‘Lord’ across all three tiers, distinguishing H136 from Tetragrammaton H3068). Honors locked מַחֲנֶה (H4264), שָׁמַע (H8085, Hiphil הִשְׁמִיעַ ‘caused to hear’), חַיִל (H2428, ‘great army’), and מֶלֶךְ (H4428, 3×). Strictly overrides automated gloss ‘forasmuch as’ on עָלֵינוּ (H5921, 2×). Threefold cadence קוֹל רֶכֶב קוֹל סוּס קוֹל חַיִל גָּדוֹל mimics the rising thunder of an approaching coalition: the Neo-Hittite city-state kings of northern Syria (Carchemish, Hamath, Patina) and Egypt’s delta rulers (plural ‘kings of Egypt’ reflecting fractured Twenty-second/Twenty-third Dynasty rule) formed a terrifying pincer in Aramean strategic imagination."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2KI-07-P2",
+      "is_poetry": false,
+      "analytical": "So they arose and fled at twilight, and they abandoned their tents and their horses and their donkeys—the camp just as it [was]—and they fled for their life.",
+      "literary": "Therefore they arose and fled in the twilight and abandoned their tents, their horses, and their donkeys, leaving the camp just as it was, and fled for their lives.",
+      "dynamic": "So they sprang up and fled into the dusk, abandoning their tents, their horses, and their donkeys—leaving the entire camp just as it stood—and ran for their lives.",
+      "exegetical_note": "Strictly overrides two severe automated gloss traps: ‘Leb Qamay’ on וַיָּקוּמוּ (קוּם H6965, ‘arose’) and ‘restore; repair’ on וַיַּעַזְבוּ (עָזַב I H5800a, ‘abandoned / left behind,’ Swete ἐνκατέλιπαν — NOT homograph עָזַב II!). Honors locked מַחֲנֶה (H4264, here construed feminine with הִיא, Swete ἐν τῇ παρεμβολῇ) and נֶפֶשׁ (H5315, idiom אֶל־נַפְשָׁם ‘for their life/lives,’ Swete πρὸς τὴν ψυχὴν ἑαυτῶν). Abandoning even swift horses and pack donkeys underscores the sheer supernatural panic."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2KI-07-P2",
+      "is_poetry": false,
+      "analytical": "And these [men] afflicted-with-skin-disease came as-far-as [the] edge of the camp, and they entered one tent and ate and drank, and they carried from there silver and gold and garments, and went and hid [them]; then they returned and entered another tent, and carried from there and went and hid [them].",
+      "literary": "When these men afflicted with a skin disease reached the edge of the camp, they went into one tent and ate and drank, and they carried off from there silver, gold, and clothing, and went and hid them. Then they came back and entered another tent, and carried off goods from there as well, and went and hid them.",
+      "dynamic": "When the four men afflicted with a skin disease reached the edge of the camp, they entered one of the tents, ate and drank their fill, and carried away silver, gold, and clothing to hide them. Then they went back, entered another tent, carried off more plunder, and hid that too.",
+      "exegetical_note": "Extant in Qumran Dead Sea Scrolls manuscript 6QpapKgs (6Q4, covering 7:8–10 and 7:20 in ch. 7). Key lexical lock on H6879 (articular Pual participle הַמְצֹרָעִים ‘these men afflicted with a skin disease’): strictly rendered with ‘skin disease’ across ALL THREE TIERS (referring to the ritual/infectious skin affliction of Lev 13–14, never modern Hansen’s disease; Swete LXX renders οἱ λεπροὶ). Honors locked מַחֲנֶה (H4264). Rapid chain of twelve wayyiqtol verbs vividly dramatizes the starving outcasts’ stunned feasting and furtive hoarding (וַיַּטְמִנוּ ‘they buried/hid,’ טָמַן H2934; Swete omits the first occurrence of ‘and hid’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2KI-07-P2",
+      "is_poetry": false,
+      "analytical": "Then they said each-man to his fellow, “Not right [are] we doing! This day [is] a day of good-news, yet we [are] keeping-silent! And [if] we wait until [the] light of the morning, then guilt [punishment] will find us. So now, come, and let us go and tell [the] house of the king.”",
+      "literary": "Then they spoke to one another: “We are doing wrong! This is a day of good tidings, and here we sit in silence. If we linger until morning breaks, guilt will overtake us. Come, let us go at once and carry word to the king’s palace.”",
+      "dynamic": "Then they said to one another, “What we are doing is not right! Today is a day of good news, and we are keeping it to ourselves! If we wait until daylight, punishment will catch up with us. Come on, let us go right now and report this to the royal palace.”",
+      "exegetical_note": "Extant in Qumran Dead Sea Scrolls manuscript 6QpapKgs (6Q4, 7:8–10). Strictly overrides automated gloss traps ‘forasmuch as’ on כֵן (H3651, לֹא־כֵן ‘not right/proper’) and ‘between’ on בֵּית (בַּיִת H1004, ‘house/palace of the king’). Honors locked עָשָׂה (H6213), אוֹר (H216, ‘morning light’), and מֶלֶךְ (H4428). Celebrated phrase יוֹם־בְּשֹׂרָה (בְּשֹׂרָה H1309, ‘a day of good news/tidings’) is rendered ἡμέρα εὐαγγελίας in Swete LXX, anticipating the vocabulary of gospel proclamation. Noun עָווֹן (H5771, ‘guilt / punishment for guilt,’ Swete ἀνομίαν) denotes moral culpability and its inevitable penalty if they leave their starving neighbors in the dark."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2KI-07-P2",
+      "is_poetry": false,
+      "analytical": "So they came and called to [the] gatekeeper of the city, and they told them, saying, “We came to [the] camp of Aram, and behold, there is not a man there, nor [the] voice of a human, but only the horse tied and the donkey tied, and [the] tents just as they [were].”",
+      "literary": "So they came and called up to the city gatekeepers: “We entered the camp of the Arameans, and there was not a soul inside, nor any human voice—only tethered horses and tethered donkeys, and the tents standing just as they were.”",
+      "dynamic": "So they returned to Samaria, called out to the city gatekeepers, and reported to them, “We went to the Aramean camp, and not a single person or human sound was there—only tethered horses and donkeys, and the tents left standing just as they were!”",
+      "exegetical_note": "Extant in Qumran Dead Sea Scrolls manuscript 6QpapKgs (6Q4, 7:8–10 — last of the 7:8–10 sequence before 7:20). Collective singular שֹׁעֵר הָעִיר (‘gatekeeper [corps] of the city,’ H7778, immediately followed by plural pronoun לָהֶם ‘to them’ and plural הַשֹּׁעֲרִים in v. 11; Swete reads πρὸς τὴν πύλην ‘to the gate’) reflects the sentries stationed atop the locked gatehouse, to whom the ritually excluded men had to shout from outside. Honors locked מַחֲנֶה (H4264) and אָדָם (H120, וְקוֹל אָדָם ‘nor any human voice/sound’). Notice collective singulars הַסּוּס אָסוּר וְהַחֲמוֹר אָסוּר (‘horses tethered and donkeys tethered’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2KI-07-P2",
+      "is_poetry": false,
+      "analytical": "And the gatekeepers called-out, and they told [the] house of the king within.",
+      "literary": "Then the gatekeepers called out, and the news was reported inside the king’s palace.",
+      "dynamic": "The gatekeepers shouted the news up the line, and it was quickly reported inside the royal palace.",
+      "exegetical_note": "Strictly overrides automated gloss ‘between’ on בֵּית (בַּיִת H1004, ‘house/palace of the king’). Honors locked מֶלֶךְ (H4428). Singular verb וַיִּקְרָא preceding plural subject הַשֹּׁעֲרִים (‘the gatekeepers,’ H7778, Swete plural ἐβόησαν οἱ θυρωροὶ) is standard Hebrew verb-initial agreement, followed immediately by plural וַיַּגִּידוּ (‘and they reported’) carrying the relay inward (פְּנִימָה, H6441, ‘inside/within,’ Swete ἔσω) to the royal residence."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2KI-07-P2",
+      "is_poetry": false,
+      "analytical": "And the king arose by-night and said to his servants, “Let me tell you, please, that which Aram has done to us: they know that hungry [are] we, so they have gone-out from the camp to hide in the field, saying, ‘When they come-out from the city, then we shall seize them alive, and into the city we shall enter.’”",
+      "literary": "And the king rose in the night and said to his servants, “I will tell you what the Arameans have done to us. They know that we are starving, so they have left the camp to hide themselves in the open country, thinking, ‘When they come out of the city, we will take them alive and enter the city.’”",
+      "dynamic": "The king got up in the middle of the night and told his officers, “Let me explain what the Arameans have done to us. They know we are starving, so they have slipped out of their camp to hide in the countryside, thinking, ‘When the Israelites come out of the city for food, we will capture them alive and storm the city.’”",
+      "exegetical_note": "Masoretic Ketiv/Qere pair: Ketiv בהשדה (uncontracted preposition + definite article bĕ-ha-śādeh) vs Qere בַשָּׂדֶה (standard assimilated form ‘in the field / open country,’ H7704, Swete ἐν τῷ ἀγρῷ); all three primary tiers follow Qere (meaning identical). Strictly overrides two automated gloss traps: ‘Leb Qamay’ on וַיָּקָם (קוּם H6965, ‘arose’) and ‘kinsfolk’ on חַיִּים (חַי H2416, ‘alive,’ Swete ζῶντας). Honors locked מֶלֶךְ (H4428), עֶבֶד (H5650), עָשָׂה (H6213), and מַחֲנֶה (H4264). The king’s tactical skepticism anticipates a classic feigned-retreat ambush (compare Josh 8:4–19)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2KI-07-P2",
+      "is_poetry": false,
+      "analytical": "Then one of his servants answered and said, “Let them take, please, five of the remaining horses which are left in it—behold, they [are] like all [the] multitude of Israel who are left in it; behold, they [are] like all [the] multitude of Israel who have perished—and let us send and see.”",
+      "literary": "Then one of his officers replied, “Let some men take five of the horses still left in the city—truly, their lot is no different from the whole multitude of Israel remaining here; indeed, they are like the whole multitude of Israel that has already perished—and let us send them out to see.”",
+      "dynamic": "One of his officers replied, “Let some men take five of the horses still left alive in the city. Their fate will be no different from all the people of Israel who remain here or who have already perished. Let us send them out to see what has happened.”",
+      "exegetical_note": "Masoretic Ketiv/Qere pair: Ketiv ההמון (retaining definite article on a construct noun, H1995) vs Qere הֲמוֹן (standard anarthrous construct ‘multitude of Israel,’ Swete τὸ πλῆθος Ἰσραὴλ); all three primary tiers follow Qere. Strictly overrides automated gloss ‘dwell’ on וַיַּעַן (עָנָה I H6030, ‘answered’). Honors locked עֶבֶד (H5650). Notable textual repetition in MT: the parenthetical clause הִנָּם כְּכָל־הֲמוֹן יִשְׂרָאֵל אֲשֶׁר נִשְׁאֲרוּ־בָהּ (‘behold, they are like all the multitude of Israel who remain in it [Samaria]’) is immediately echoed by הִנָּם כְּכָל־הֲמוֹן יִשְׂרָאֵל אֲשֶׁר־תָּמּוּ (‘behold, they are like all the multitude of Israel who have perished’ — a probable ancient dittography or emphatic parallel contrast; Swete LXX preserves a single shorter clause ἰδού εἰσιν πρὸς πᾶν τὸ πλῆθος Ἰσραὴλ τὸ ἐκλεῖπον ‘behold, they are like the whole perishing multitude of Israel’). OAV and OLV mirror MT transparently while ODV smooths the argument cleanly."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2KI-07-P2",
+      "is_poetry": false,
+      "analytical": "So they took two chariot-teams of horses, and the king sent [them] after [the] camp of Aram, saying, “Go and see.”",
+      "literary": "So they took two chariots with horses, and the king sent them after the army of Aram, saying, “Go and see.”",
+      "dynamic": "So they readied two chariots with horses, and the king sent them after the Aramean army with the command, “Go and find out what happened.”",
+      "exegetical_note": "Honors locked מֶלֶךְ (H4428) and מַחֲנֶה (H4264, ‘camp/army’; Swete reads τοῦ βασιλέως Συρίας ‘the king of Syria’). Phrase שְׁנֵי רֶכֶב סוּסִים (‘two chariot-teams of horses,’ Swete δύο ἐπιβάτας ἵππων ‘two mounted riders’) shows that of the five surviving horses suggested in v. 13, only two chariot teams (normally two horses per chariot, leaving one spare or proving how few remained fit to ride) were actually dispatched."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2KI-07-P2",
+      "is_poetry": false,
+      "analytical": "And they went after them as-far-as the Jordan, and behold, all the road [was] full of garments and equipment which Aram had thrown-away in their haste; and the messengers returned and told the king.",
+      "literary": "So they pursued them as far as the Jordan, only to find the entire road strewn with garments and gear discarded by the Arameans in their panic. Then the messengers turned back and brought word to the king.",
+      "dynamic": "The scouts tracked them all the way to the Jordan River, and the entire road was littered with clothing and gear that the Arameans had discarded in their panicked flight. Then the scouts hurried back and reported to the king.",
+      "exegetical_note": "Masoretic Ketiv/Qere pair: Ketiv בהחפזם (Niphal infinitive construct bĕhēḥāpĕzām, ‘in their being hurried/panicked,’ H2648) vs Qere בְּחָפְזָם (Qal infinitive construct bĕḥopzām, ‘in their haste/panic,’ Swete ἐν τῷ θαμβεῖσθαι αὐτούς ‘in their terror’); all three primary tiers follow Qere (sense identical). Honors locked מֶלֶךְ (H4428). The trail of discarded gear (כֵּלִים, H3627, weapons, vessels, and armor) stretching ~40 km east down to the Jordan fords confirms beyond all doubt that Aram’s retreat was a genuine rout, not a trap."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2KI-07-P2",
+      "is_poetry": false,
+      "analytical": "Then the people went-out and plundered [the] camp of Aram; so a seah of fine-flour became for a shekel, and two-seahs of barley for a shekel, according-to [the] word of YHWH.",
+      "literary": "Then the people went out and plundered the camp of the Arameans. So a seah of fine flour was sold for a shekel, and two seahs of barley for a shekel, according to the word of Yahweh.",
+      "dynamic": "Then the people poured out of Samaria and plundered the Aramean camp. Just as Yahweh had promised, a seah of fine flour sold for a shekel, and two seahs of barley sold for a shekel.",
+      "exegetical_note": "Contains H3068 #4 of 5 (יְהוָה). Strictly overrides corrupted automated gloss ‘kinsman’ on הָעָם (עַם H5971, ‘the people,’ Swete ὁ λαὸς). Honors locked מַחֲנֶה (H4264) and דָּבָר (H1697, כִּדְבַר יְהוָה ‘according to the word of Yahweh,’ Swete placing κατὰ τὸ ῥῆμα Κυρίου between the flour and barley clauses). Elisha’s seemingly impossible oracle of v. 1 is fulfilled verbatim within twenty-four hours."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2KI-07-P3",
+      "is_poetry": false,
+      "analytical": "Now the king had appointed the royal-officer [adjutant] upon whose hand he leaned over the gate; and the people trampled him in the gate, and he died, just-as [the] man of God had spoken, who spoke when the king came-down to him.",
+      "literary": "Now the king had placed the royal officer on whose arm he leaned in command of the gate; and the people trampled him underfoot in the gate, so that he died, just as the man of God had foretold when the king came down to him.",
+      "dynamic": "Now the king had put the royal officer on whose arm he leaned in charge of the city gate. In the rush, the crowd trampled him to death in the gateway, just as the man of God had foretold when the king had come down to his house.",
+      "exegetical_note": "Contains H430 #2 of 4 (אִישׁ הָאֱלֹהִים ‘man of God,’ Swete ὁ ἄνθρωπος τοῦ θεοῦ). Strictly overrides four automated gloss traps: הַשָּׁלִישׁ (שָׁלִישׁ III H7991, ‘royal officer / adjutant,’ Swete τὸν τριστάτην — NOT ‘sistrum’!), הָעָם (עַם H5971, ‘the people’ — NOT ‘kinsman’), and עַל (H5921, 2× — NOT ‘forasmuch as’). Honors locked מֶלֶךְ (H4428, 2×). Notice how the closing temporal clause בְּרֶדֶת הַמֶּלֶךְ אֵלָיו (‘when the king came down to him,’ whereas Swete reads τὸν ἄγγελον ‘the messenger’) explicitly confirms the king’s personal presence at Elisha’s doorway in 6:33."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2KI-07-P3",
+      "is_poetry": false,
+      "analytical": "For it came-to-pass according-to [the] speaking of [the] man of God to the king, saying, “Two-seahs of barley for a shekel and a seah of fine-flour for a shekel shall be about [this] time tomorrow in [the] gate of Samaria.”",
+      "literary": "For when the man of God had spoken to the king, saying, “Two seahs of barley shall be sold for a shekel, and a seah of fine flour for a shekel, about this time tomorrow in the gate of Samaria,”",
+      "dynamic": "It happened exactly as the man of God had told the king: “By this time tomorrow in the gate of Samaria, two seahs of barley will sell for a shekel, and a seah of fine flour will sell for a shekel.”",
+      "exegetical_note": "Contains H430 #3 of 4 (אִישׁ הָאֱלֹהִים ‘man of God’; Swete substitutes Ἐλεισαῖε). Honors locked מֶלֶךְ (H4428). Verses 18–20 form a solemn narrator’s recapitulation underscoring the exact correspondence between prophetic word and historical fulfillment; notice the slight chiastic reversal placing barley before fine flour compared with vv. 1 and 16."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2KI-07-P3",
+      "is_poetry": false,
+      "analytical": "And the royal-officer [adjutant] had answered [the] man of God and said, “And behold, [even if] YHWH [were] making windows in the heavens, could it be according-to this thing?” And he had said, “Behold, you [are] seeing [it] with your eyes, yet from there you shall not eat.”",
+      "literary": "the royal officer had replied to the man of God, “Even if Yahweh were to open windows in the heavens, could such a thing ever happen?” And Elisha had answered, “Indeed, you shall see it with your own eyes, yet you shall not eat of it.”",
+      "dynamic": "And the royal officer had answered the man of God, “Even if Yahweh opened windows in the sky, could such a thing possibly happen?” Elisha had replied, “You will see it with your own eyes, yet you will not eat any of it.”",
+      "exegetical_note": "Contains H3068 #5 of 5 (יְהוָה) and H430 #4 of 4 (אִישׁ הָאֱלֹהִים ‘man of God’; Swete reads τῷ Ἐλεισαῖε). Strictly overrides three automated gloss traps: הַשָּׁלִישׁ (שָׁלִישׁ III H7991, ‘royal officer / adjutant’ — NOT ‘sistrum’!), וַיַּעַן (עָנָה I H6030, ‘answered’ — NOT ‘dwell’!), and בְּעֵינֶיךָ (עַיִן H5869, ‘with your eyes’ — NOT ‘spring’). Honors locked עָשָׂה (H6213), שָׁמַיִם (H8064), and דָּבָר (H1697, here with comparative preposition כַּדָּבָר הַזֶּה ‘like this thing’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2KI-07-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass to him thus: for the people trampled him in the gate, and he died.",
+      "literary": "And so it befell him: the people trampled him underfoot in the gate, and he died.",
+      "dynamic": "And that is exactly what happened to him: the surging crowd trampled him in the city gate, and he died.",
+      "exegetical_note": "Extant in Qumran Dead Sea Scrolls manuscript 6QpapKgs (6Q4 — the fourth and final extant verse of ch. 7 at Qumran). Strictly overrides automated glosses ‘forasmuch as’ on כֵּן (H3651, ‘thus / so,’ Swete οὕτως) and ‘kinsman’ on הָעָם (עַם H5971, ‘the people,’ Swete ὁ λαὸς). The terse closing sentence seals the narrative arc of 6:24–7:20: doubting Yahweh’s word carries mortal cost, while his saving word stands unbreakable."
+    }
+  ]
+}

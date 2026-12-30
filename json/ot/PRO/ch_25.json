@@ -1,0 +1,281 @@
+{
+  "book_code": "PRO",
+  "book_name": "Proverbs",
+  "chapter": 25,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PRO-25-P1",
+      "title": "Proverbs Transcribed by Hezekiah’s Men: Kings, Disputes, and Apt Speech",
+      "start_verse": 1,
+      "end_verse": 13
+    },
+    {
+      "id": "PRO-25-P2",
+      "title": "Self-Restraint, Gentleness, and Unreliable Company",
+      "start_verse": 14,
+      "end_verse": 20
+    },
+    {
+      "id": "PRO-25-P3",
+      "title": "Kindness to Enemies, Discord, and Mastery of One’s Spirit",
+      "start_verse": 21,
+      "end_verse": 28
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PRO-25-P1",
+      "is_poetry": false,
+      "analytical": "Also these [are the] proverbs of Solomon, which [the] men of Hezekiah, king of Judah, transcribed [copied-over]:",
+      "literary": "These too are proverbs of Solomon, transcribed by the men of Hezekiah, king of Judah:",
+      "dynamic": "These are additional proverbs of Solomon, compiled and copied by the court officials of King Hezekiah of Judah:",
+      "exegetical_note": "Masoretic paragraph start (1st of 3 in ch. 25: vv. 1, 14, 21) and one of only 4 pure prose superscriptions in Proverbs (1:1; 25:1; 30:1; 31:1; WLC marks paseq after אַנְשֵׁי). Chapter 25 overview: opens Collection V (chs. 25–29, 138 verses, aligned 1:1 with Swete Pro.25:1–29:27), comprising 1 prose title and 27 poetic verses, 1 occurrence of יְהוָה (v. 22), 1 occurrence of אֱלֹהִים (v. 2), 0 occurrences of שְׁאוֹל, 1 Masoretic Ketiv/Qere pair (v. 24), and 1 pausal 2ms pronominal suffix mistagged as Sp2fs in OSHB (v. 22). No Dead Sea Scrolls fragments survive for ch. 25 (extant 4Q103 coverage ends at 15:31). Hiphil הֶעְתִּיקוּ (עָתַק H6275, ‘move forward, transfer,’ 9× in the OT, 1× in Proverbs) denotes the royal scribal activity of copying or transferring texts from older scrolls onto a new compilation during the reign of Hezekiah (ca. 715–686 BCE; Swete LXX Αὗται αἱ παιδεῖαι Σαλωμῶντος αἱ ἀδιάκριτοι, ἃς ἐξεγράψαντο οἱ φίλοι Ἑζεκίου τοῦ βασιλέως τῆς Ἰουδαίας, ‘these are the unmixed instructions of Solomon, which the friends of Hezekiah king of Judea copied out’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PRO-25-P1",
+      "is_poetry": true,
+      "analytical": "[The] glory of God [is] concealing a matter,\nand [the] glory of kings [is] searching-out a matter.",
+      "literary": "God’s glory lies in keeping a matter hidden,\nthe glory of kings in searching it out.",
+      "dynamic": "God’s glory is shown in keeping a matter hidden,\nwhile kings find glory in investigating it thoroughly.",
+      "exegetical_note": "Sole occurrence of אֱלֹהִים (H430) in ch. 25 (one of 5 in Proverbs: 2:5, 17; 3:4; 25:2; 30:9), inaugurating a tightly woven royal-court sequence (vv. 2–7). The epiphora on דָּבָר (‘word, matter, affair,’ H1697) contrasts divine transcendence—Hiphil infinitive construct הַסְתֵּר (סָתַר H5641, ‘concealing,’ tagged HVhv2ms in OSHB due to formal overlap with imperative, yet syntactically parallel to Qal infinitive construct חֲקֹר in colon 2)—with royal judicial inquiry (חָקַר H2713, ‘search out, investigate thoroughly’). Whereas God’s majesty encompasses unfathomable mysteries (cf. Deut 29:28 [Eng. 29:29]), human monarchs win כָּבוֹד (BDB כָּבוֹד II H3519, ‘glory, honor’) by probing evidence diligently (Swete LXX Δόξα θεοῦ κρύπτει λόγον, δόξα δὲ βασιλέως τιμᾷ πράγματα)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PRO-25-P1",
+      "is_poetry": true,
+      "analytical": "Heavens for the height, and earth for the depth,\nand [the] heart of kings—there-is-no searching-out.",
+      "literary": "High as the heavens and deep as the earth—\nso beyond all probing is the heart of kings.",
+      "dynamic": "Just as no one can measure the height of the sky or the depth of the earth,\nno one can fathom the mind of a king.",
+      "exegetical_note": "Links directly to v. 2 via cognate noun חֵקֶר (‘searching, investigation,’ H2714, occurring 12× in the OT and 2× in Proverbs: 25:3, 27), forming a striking paradox: kings search out matters (v. 2), yet their own strategic לֵב (‘heart, mind,’ H3820) defies scrutiny (אֵין חֵקֶר, ‘beyond searching out’). Pairs the cosmic vertical merism שָׁמַיִם לָרוּם (‘heavens for height,’ H8064 + רוּם H7312, 6× in the OT) and אָרֶץ לָעֹמֶק (‘earth for depth,’ H776 + עֹמֶק H6011, an Old Testament hapax legomenon; Swete LXX οὐρανὸς ὑψηλός, γῆ δὲ βαθεῖα, καρδία δὲ βασιλέως ἀνεξέλεγκτος)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PRO-25-P1",
+      "is_poetry": true,
+      "analytical": "Remove dross from silver,\nand there-comes-out for the refiner a vessel;",
+      "literary": "Purge the dross from the silver,\nand a vessel comes forth for the refiner;",
+      "dynamic": "Strip the dross away from silver,\nand the silversmith can craft a pure vessel;",
+      "exegetical_note": "First half of an emblematic metallurgical pair (vv. 4–5) opening with identical Qal infinitive absolute הָגוֹ functioning as a crisp imperative (BDB הָגָה II H1898, ‘remove, take away,’ distinct from homograph הָגָה I ‘mutter, meditate’; occurring only 3× in the OT: Isa 27:8; Prov 25:4, 5). סִיגִים (‘dross, metallic impurities,’ סִיג H5509, 8× in the OT, 2× in Proverbs: 25:4; 26:23) must be skimmed from molten כֶּסֶף (‘silver,’ H3701) before the צֹרֵף (‘refiner, silversmith,’ צָרַף H6884) obtains clean metal for a כֶּלִי (‘vessel,’ H3627; note sequential wayyiqtol וַיֵּצֵא expressing immediate result). Swete LXX renders τύπτε ἀδόκιμον ἀργύριον, καὶ καθαρισθήσεται καθαρὸν ἅπαν (‘strike impure silver, and it will all be purified clean’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PRO-25-P1",
+      "is_poetry": true,
+      "analytical": "remove a wicked-person from before a king,\nand his throne will be-established in righteousness.",
+      "literary": "purge the wicked from before the king,\nand his throne stands firm in righteousness.",
+      "dynamic": "remove corrupt advisors from the king’s presence,\nand his throne will stand secure in righteousness.",
+      "exegetical_note": "Applies the silver-refining emblem of v. 4 directly to royal governance: repeating the imperative infinitive absolute הָגוֹ (BDB הָגָה II H1898, ‘remove’), the proverb warns that removing the רָשָׁע (‘wicked person,’ H7563) from the monarch’s inner court (לִפְנֵי־מֶלֶךְ) enables his כִּסֵּא (‘throne,’ H3678) to be firmly established (Niphal וְיִכּוֹן, BDB כּוּן I H3559) בַּצֶּדֶק (‘in righteousness,’ H6664; cf. 16:12; 20:28). Swete LXX intensifies הָגוֹ to κτεῖνε ἀσεβεῖς (‘put the ungodly to death’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PRO-25-P1",
+      "is_poetry": true,
+      "analytical": "Do not honor-yourself before a king,\nand in [the] place of great-ones do not stand;",
+      "literary": "Do not flaunt your own honor before a king,\nor take your stand in the place of the mighty;",
+      "dynamic": "Do not put on airs in the king’s presence,\nand do not claim a seat among the high officials;",
+      "exegetical_note": "Opens a court-etiquette warning (vv. 6–7) directly echoed in Jesus’ banquet parable in Luke 14:8–10 (cf. SR-GNT μὴ κατακλιθῇς εἰς τὴν πρωτοκλισίαν). Hithpael jussive אַל־תִּתְהַדַּר (הָדַר H1921, ‘honor, adorn, swell,’ occurring 7× in the OT, only here in Proverbs and only here in Hithpael: ‘adorn/exalt oneself, claim distinction’; Swete LXX μὴ ἀλαζονεύου, ‘do not boast/swagger’) forbids self-promotion before a monarch or crowding into the station (מָקוֹם H4725) reserved for גְּדֹלִים (‘great ones, nobles,’ H1419)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PRO-25-P1",
+      "is_poetry": true,
+      "analytical": "for better [is] saying to you, “Come-up here,”\nthan bringing-you-low before a noble\nwhom your eyes have seen.",
+      "literary": "far better to hear, “Step up here,”\nthan to be humbled before a prince\nwhom your own eyes have seen.",
+      "dynamic": "for it is far better to be invited, “Move up to a higher place,”\nthan to be sent back down before a noble\nyou had just seen at court.",
+      "exegetical_note": "Three-line tricolon (WLC marks ole-weyored on עֲלֵה and atnach on נָדִיב) providing the rationale for v. 6 and directly inspiring Luke 14:10 (SR-GNT Φίλε, προσανάβηθι ἀνώτερον; cf. Swete LXX Ἀνάβαινε πρὸς μέ). Contrasts impersonal Qal infinitive אֲמָר־לְךָ (‘saying to you,’ i.e., ‘being told’) with Hiphil infinitive מֵהַשְׁפִּילְךָ (שָׁפֵל H8213, ‘making you low, humiliating you’) before a נָדִיב (‘noble, prince,’ H5081). Syntactic crux on the closing clause אֲשֶׁר רָאוּ עֵינֶיךָ (‘whom your eyes have seen’): MT accents clearly attach it to v. 7 (the noble you have just beheld in court), whereas Swete LXX detaches it as a separate imperative bridging into v. 8 (ἃ εἶδον οἱ ὀφθαλμοί σου λέγε, ‘tell what your eyes have seen’—with modern commentators often linking ‘what your eyes have seen’ directly to the warning against hasty litigation in v. 8). All three primary tiers follow MT verse division."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PRO-25-P1",
+      "is_poetry": true,
+      "analytical": "Do not go-out to contend hastily,\nlest—what will you do at its end,\nwhen your neighbor puts you to shame?",
+      "literary": "Do not rush out to press a lawsuit,\nor what will you do at its close,\nwhen your neighbor leaves you disgraced?",
+      "dynamic": "Do not rush off to bring a lawsuit,\nfor what will be left for you to do\nwhen your neighbor humiliates you in the end?",
+      "exegetical_note": "Three-line tricolon (WLC marks ole-weyored on מַהֵר and atnach on בְּאַחֲרִיתָהּ) launching a judicial-discretion triad (vv. 8–10; cf. Jesus’ counsel on settling out of court in Matt 5:25). Qal jussive אַל־תֵּצֵא לָרִב מַהֵר (יָצָא H3318 + רִיב H7378 + Piel infinitive absolute מַהֵר BDB מַהֵר II H4118, ‘quickly, hastily’) warns against impulsive litigation. Striking rhetorical aposiopesis פֶּן מַה־תַּעֲשֶׂה (‘lest—what will you do?’) dramatizes the awkward impasse at the lawsuit’s אַחֲרִית (‘outcome, end,’ H319, feminine suffix referring back to the dispute) when one’s רֵעַ (‘neighbor, opponent,’ H7453) humiliates one in public (Hiphil infinitive בְּהַכְלִים, כָּלַם H3637)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PRO-25-P1",
+      "is_poetry": true,
+      "analytical": "Your dispute contend with your neighbor,\nbut [the] secret of another do not uncover,",
+      "literary": "Press your dispute with your neighbor directly,\nand do not uncover another’s secret,",
+      "dynamic": "Settle your dispute directly with your neighbor,\nand never expose someone else’s private secret,",
+      "exegetical_note": "Urges direct, honorable conflict resolution through emphatic cognate paronomasia: רִיבְךָ רִיב (‘your dispute, dispute [it],’ noun H7379 + Qal imperative H7378) אֶת־רֵעֶךָ (‘with your neighbor,’ preposition אֵת BDB אֵת II H854). Colon 2 forbids weaponizing a third party’s סוֹד (‘confidential counsel, secret,’ H5475; Piel jussive אַל־תְּגָל, גָּלָה H1540) to score points in an argument. Swete LXX diverges sharply here (ἀναχώρει εἰς τὰ ὀπίσω, μὴ καταφρόνει, ‘withdraw backward, do not despise’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PRO-25-P1",
+      "is_poetry": true,
+      "analytical": "lest one-hearing reproach you,\nand your ill-report will not turn-back.",
+      "literary": "lest the listener put you to shame,\nand your ill report never turn back.",
+      "dynamic": "or the person listening will lose all respect for you,\nand your ruined reputation will never be undone.",
+      "exegetical_note": "Supplies the stinging consequence of violating v. 9: any bystander (שֹׁמֵעַ, ‘one hearing,’ H8085) who witnesses your breach of confidence will brand you with lasting disgrace—Piel יְחַסֶּדְךָ (BDB חָסַד II H2616, ‘reproach, put to shame,’ an Old Testament hapax for this homonym root, distinct from חָסַד I ‘show kindness’ in 2 Sam 22:26; Ps 18:26, and cognate with חֶסֶד II ‘reproach’ in Prov 14:34)—leaving a permanent דִּבָּה (‘ill report, infamy,’ H1681, 9× in the OT) that לֹא תָשׁוּב (‘will not turn back / be retracted’). Swete LXX appends a lengthy Greek expansion at Pro.25:10[1] (ἀλλ᾽ ἔσται σοι ἴση θανάτῳ. χάρις καὶ φιλία ἐλευθεροῖ, ἃς τήρησον σεαυτῷ, ἵνα μὴ ἐπονείδιστος γένῃ, ἀλλὰ φύλαξον τὰς ὁδούς σου εὐσυναλλάκτως)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PRO-25-P1",
+      "is_poetry": true,
+      "analytical": "Apples of gold in settings [filigree-pieces] of silver—\n[so is] a word spoken upon its proper-turnings [circumstances].",
+      "literary": "Golden apples in carved silver frames:\nsuch is a word spoken at its fitting moment.",
+      "dynamic": "A word spoken at just the right moment\nis like golden apples set in fine silver filigree.",
+      "exegetical_note": "Renowned aesthetic emblem of timely speech (paired with v. 12 on wise reproof). תַּפּוּחֵי זָהָב (‘apples of gold,’ H8598 [6× in the OT; fruit of the apple, apricot, or quince family crafted in gold] + H2091) placed בְּמַשְׂכִּיּוֹת כָּסֶף (מַשְׂכִּית H4906, ‘show-piece, carved figure, engraved setting,’ 6× in the OT: Lev 26:1; Num 33:52; Ps 73:7; Prov 18:11; 25:11; Ezek 8:12) evoke exquisite royal metalwork (Swete LXX μῆλον χρυσοῦν ἐν ὁρμίσκῳ σαρδίου, ‘a golden apple in a necklace of carnelian’). Colon 2 pairs cognate דָּבָר דָּבֻר (‘a word spoken,’ noun H1697 + rare Qal passive participle of דָּבַר H1696) with the Old Testament hapax legomenon עַל־אָפְנָיו (אֹפֶן H655, ‘turning, wheel, circumstance, fitting occasion’—evoking precision-fitted wheels or circumstances turning right on cue)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PRO-25-P1",
+      "is_poetry": true,
+      "analytical": "A ring of gold and an ornament of fine-gold—\n[so is] a wise reprover upon a listening ear.",
+      "literary": "A golden ring and a jewel of pure gold—\nsuch is a wise reprover to a receptive ear.",
+      "dynamic": "A wise person’s correction given to an open ear\nis as precious as a gold ring or a piece of fine gold jewelry.",
+      "exegetical_note": "Pairs with v. 11 through precious-metal artistry: נֶזֶם זָהָב (‘a ring of gold’—either an earring or nose ring, H5141 + H2091; Swete LXX ἐνώτιον χρυσοῦν, ‘a golden earring’) and חֲלִי־כָתֶם (rare BDB חֲלִי I H2481, ‘ornament, necklace,’ occurring only twice in the OT alongside Song 7:2 [Eng. 7:1], plus poetic כֶּתֶם H3800, ‘fine gold,’ 9× in the OT). Honest correction requires both a מוֹכִיחַ חָכָם (‘wise reprover,’ Hiphil participle of יָכַח H3198 + H2450) and an אֹזֶן שֹׁמָעַת (‘a listening, receptive ear,’ H241 + H8085)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PRO-25-P1",
+      "is_poetry": true,
+      "analytical": "Like [the] coolness of snow in [the] day of harvest\n[is] a faithful envoy to those-sending him,\nand [the] soul of his master he restores.",
+      "literary": "Like the chill of snow on a harvest day,\nso is a trusty envoy to those who send him—\nhe revives his master’s very soul.",
+      "dynamic": "Like the chill of mountain snow on a blistering harvest day\nis a trustworthy messenger to those who sent him,\nfor he brings refreshing relief to his master’s spirit.",
+      "exegetical_note": "Three-line tricolon closing the first Masoretic section (WLC marks paseq after שֶׁלֶג, revia on קָצִיר, atnach on לְשֹׁלְחָיו, and a closing petuchah). Features two notable BDB Roman-numeral homonyms: צִנַּת־שֶׁלֶג (BDB צִנָּה II H6793b, ‘coolness,’ an Old Testament hapax for this homonym, distinct from צִנָּה I ‘hook’ and צִנָּה III ‘large shield’—referring to mountain snow brought down from Hermon or Lebanon to cool drinks during the scorching wheat harvest, NOT snowfall during harvest as in 26:1!) and צִיר נֶאֱמָן (BDB צִיר II H6735a, ‘envoy, messenger,’ 6× in the OT, 2× in Proverbs: 13:17; 25:13—distinct from homograph צִיר III ‘door hinge’ in 26:14!). Plural-of-majesty אֲדֹנָיו (‘his master,’ human אָדוֹן H113, 1 of 3 occurrences in Proverbs: 25:13; 27:18; 30:10) receives restored vitality (וְנֶפֶשׁ אֲדֹנָיו יָשִׁיב, ‘restores his master’s soul/life,’ echoing Ps 23:3). Notice Swete LXX reads ἔξοδος (‘a going out’ = צֵאת) rather than צִנַּת."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PRO-25-P2",
+      "is_poetry": true,
+      "analytical": "Clouds and wind, and rain there-is-not—\n[so is] a person boasting in a gift of falsehood.",
+      "literary": "Clouds and wind that bring no rain:\nsuch is one who brags of a hollow gift.",
+      "dynamic": "Someone who brags about generous gifts he never delivers\nis like storm clouds and wind that bring not a drop of rain.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 3 in ch. 25). Opens with BDB נָשִׂיא II (H5387b, ‘rising mist, rain-cloud,’ occurring 4× in the OT: Jer 10:13; 51:16; Ps 135:7; Prov 25:14—distinct from frequent homograph נָשִׂיא I ‘chieftain, prince’). In arid Levantine agriculture, towering clouds and gusting wind that yield no גֶּשֶׁם (‘rain,’ H1653) bitterly mock farmers’ hopes—precisely like one boasting (Hithpael participle מִתְהַלֵּל, BDB הָלַל II H1984b, ‘boast’—OSHB automated gloss erroneously displays ‘shine’ from הָלַל I) over a מַתַּת־שָׁקֶר (‘gift of falsehood / empty promise,’ H4991 [6× in the OT] + H8267; cf. Jude 12)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PRO-25-P2",
+      "is_poetry": true,
+      "analytical": "By length of nostrils [forbearance] a ruler is persuaded,\nand a soft tongue breaks a bone.",
+      "literary": "With long forbearance a ruler is won over,\nand a soft tongue shatters bone.",
+      "dynamic": "Patient endurance can win over even a ruler,\nand a gentle tongue can break through bone-hard resistance.",
+      "exegetical_note": "Celebrates the quiet power of composed speech over brute force (echoing 15:1). Idiomatic בְּאֹרֶךְ אַפַּיִם (literally ‘by length of nostrils,’ H753 + dual H639, i.e., ‘forbearance, long patience’) governs Pual יְפֻתֶּה (פָּתָה H6601, ‘be persuaded, won over’) with קָצִין (‘chief, ruler, commander,’ H7101, 12× in the OT, 2× in Proverbs: 6:7; 25:15). Colon 2 crowns the paradox: a לָשׁוֹן רַכָּה (‘soft/gentle tongue,’ H3956 + H7390) shatters (תִּשְׁבָּר, H7665) even a גָּרֶם (‘bone,’ H1634, 5× in the OT: Gen 49:14; 2 Kgs 9:13; Job 40:18; Prov 17:22; 25:15; Swete LXX γλῶσσα δὲ μαλακὴ συντρίβει ὀστᾶ)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PRO-25-P2",
+      "is_poetry": true,
+      "analytical": "Honey you have found—eat your sufficiency,\nlest you be-sated-with it and vomit it up.",
+      "literary": "When you find honey, eat only what suffices,\nlest you have too much and vomit it up.",
+      "dynamic": "If you discover wild honey, eat just enough to satisfy you,\nor you will gorge yourself and throw it all back up.",
+      "exegetical_note": "Establishes the moderation principle immediately applied to social visiting in v. 17 (and revisited in v. 27): even sweet wild דְּבַשׁ (‘honey,’ H1706) turns sickening when consumed past דַּיֶּךָּ (‘your sufficiency, enough for you,’ H1767). Pairs Qal תִּשְׂבָּעֶנּוּ (‘be surfeited with it,’ שָׂבַע H7646) with Hiphil weqatal וַהֲקֵאתוֹ (קוֹא H6958, ‘vomit up,’ 8× in the OT, 2× in Proverbs: 23:8; 25:16; Swete LXX μή ποτε πλησθεὶς ἐξεμέσῃς)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PRO-25-P2",
+      "is_poetry": true,
+      "analytical": "Make-rare your foot from [the] house of your neighbor,\nlest he be-sated-with you and hate you.",
+      "literary": "Make your footsteps rare at your neighbor’s door,\nlest he tire of you and come to hate you.",
+      "dynamic": "Do not wear out your welcome at your neighbor’s house,\nor he will grow sick of you and begin to resent you.",
+      "exegetical_note": "Applies the honey proverb of v. 16 directly to hospitality via the shared verb שָׂבַע (‘be sated, have too much of,’ H7646): Hiphil imperative הֹקַר (יָקַר H3365, ‘make precious, make rare,’ only here in Proverbs; Swete LXX σπάνιον εἴσαγε σὸν πόδα, ‘bring your foot rarely’) urges keeping visits scarce enough to remain prized, lest one’s רֵעַ (‘neighbor, friend,’ H7453) become surfeited (יִשְׂבָּעֲךָ) and turn to resentment (וּשְׂנֵאֶךָ, שָׂנֵא H8130)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PRO-25-P2",
+      "is_poetry": true,
+      "analytical": "A war-club [shatterer] and a sword and a sharpened arrow—\n[so is] a person testifying against his neighbor [as] a witness of falsehood.",
+      "literary": "A war club, a sword, and a sharpened arrow—\nsuch is one who testifies falsely against a neighbor.",
+      "dynamic": "Like a war club, a sword, and a razor-sharp arrow\nis someone who testifies falsely against a neighbor.",
+      "exegetical_note": "Escalates from blunt-force to close-blade to long-range lethal weaponry: מֵפִיץ (H4650, Old Testament hapax legomenon, literally ‘scatterer/shatterer’—a heavy war club or mace, cognate with מַפָּץ in Jer 51:20; Ezek 9:2; Swete LXX ῥόπαλον, ‘club’), חֶרֶב (‘sword,’ H2719), and חֵץ שָׁנוּן (‘sharpened arrow,’ H2671 + Qal passive participle of שָׁנַן H8150, 9× in the OT). In colon 2, legal idiom עֹנֶה בְרֵעֵהוּ עֵד שָׁקֶר (BDB עָנָה I H6030b, ‘answer, testify against’—OSHB automated gloss erroneously gives ‘dwell’ from עוּן) directly echoes the Ninth Commandment (Exod 20:16; Deut 5:20), showing that perjury kills as surely as weapons of war."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PRO-25-P2",
+      "is_poetry": true,
+      "analytical": "A broken tooth and a slipping foot—\n[such is] confidence [in] a treacherous-person in [the] day of distress.",
+      "literary": "A crumbling tooth and a slipping foot—\nsuch is trust in a traitor on the day of trouble.",
+      "dynamic": "Like a bad tooth or a wobbly foot\nis putting your trust in an untrustworthy person when crisis strikes.",
+      "exegetical_note": "Combines two Strong’s hapax entries (1× each in WLC, representing rare forms of BDB רָעַע II H7489b [8× elsewhere in the OT] and מָעַד H4571 [6× elsewhere in the OT]) to capture sudden, painful betrayal right when support is needed most: שֵׁן רֹעָה (H7465, feminine participle from רָעַע II ‘break’—a broken or crumbling tooth that fails under pressure) and רֶגֶל מוּעָדֶת (H4154, Qal passive participle from מָעַד ‘slip, totter’—a slipping or dislocated foot). מִבְטָח (‘confidence, reliance,’ H4009, 15× in the OT) placed in a בּוֹגֵד (‘treacherous person,’ בָּגַד H898) collapses precisely בְּיוֹם צָרָה (‘on the day of distress,’ BDB צָרָה I H6869b). Swete LXX freely paraphrases ὁδὸς κακοῦ καὶ ποὺς παρανόμου ὀλεῖται ἐν ἡμέρᾳ κακῇ (‘the way of the wicked and the foot of the lawless will perish in an evil day’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PRO-25-P2",
+      "is_poetry": true,
+      "analytical": "One-removing a garment on a day of cold,\nvinegar upon natron—\n[so is] one-singing with songs to a heavy [troubled] heart.",
+      "literary": "Stripping a cloak on a bitter-cold day,\npouring vinegar over natron—\nso is singing songs to a troubled heart.",
+      "dynamic": "Like stripping someone’s coat off on a freezing day,\nor pouring vinegar onto soda,\nis singing cheerful songs to a grieving heart.",
+      "exegetical_note": "Three-line tricolon closing the second Masoretic section (WLC marks paseq after בֶּגֶד, atnach on נָתֶר, and a closing petuchah). Features two vivid emblems of tone-deaf cruelty: Hiphil participle מַעֲדֶה (BDB עָדָה I H5710a, ‘pass on; Hiphil: remove a garment,’ occurring only twice in the OT alongside Job 28:8—distinct from homograph עָדָה II ‘adorn oneself,’ which OSHB glosses erroneously conflate here) strips away a בֶּגֶד (‘garment,’ BDB בֶּגֶד II H899b) on a day of קָרָה (‘cold,’ H7135, 5× in the OT); and חֹמֶץ עַל־נָתֶר (‘vinegar upon natron,’ H2558 + נֶתֶר H5427, ‘natron, mineral sodium carbonate’ used as a washing alkali, occurring elsewhere only at Jer 2:22) causes violent effervescent neutralization—illustrating how breezy singing (שָׁר בַּשִּׁרִים) aggravates a לֶב־רָע (‘sad, troubled heart,’ H3820 + H7451, cf. Neh 2:2). Swete LXX reads ἕλκει (‘on a wound’ = נֶתֶק for נָתֶר) and appends an extra Greek couplet at Pro.25:20[1] (ὥσπερ σὴς ἐν ἱματίῳ καὶ σκώληξ ξύλῳ, οὕτως λύπη ἀνδρὸς βλάπτει καρδίαν, ‘as a moth in a garment and a worm in wood, so grief of a man harms the heart’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PRO-25-P3",
+      "is_poetry": true,
+      "analytical": "If hungry [is] one-hating you, feed him bread;\nand if thirsty [he is], give-him-to-drink water;",
+      "literary": "Should the one who hates you go hungry, feed him bread;\nshould he thirst, offer him water to drink;",
+      "dynamic": "Whenever someone who hates you is hungry, feed him a meal;\nwhenever he is thirsty, pour him a drink of water;",
+      "exegetical_note": "Masoretic paragraph start (3rd and final in ch. 25), launching one of the Old Testament’s supreme ethical commands (vv. 21–22; cf. Exod 23:4–5; 2 Kgs 6:22). Paired Hiphil imperatives הַאֲכִלֵהוּ (‘cause him to eat,’ אָכַל H398) and הַשְׁקֵהוּ (‘give him to drink,’ שָׁקָה H8248) mandate active, sustaining generosity toward שֹׂנַאֲךָ (‘the one who hates you,’ שָׂנֵא H8130). Paul quotes Swete LXX of vv. 21–22a word-for-word (with introductory Ἀλλὰ) in Rom 12:20 (SR-GNT Ἀλλὰ ἐὰν πεινᾷ ὁ ἐχθρός σου, ψώμιζε αὐτόν· ἐὰν διψᾷ, πότιζε αὐτόν· τοῦτο γὰρ ποιῶν, ἄνθρακας πυρὸς σωρεύσεις ἐπὶ τὴν κεφαλὴν αὐτοῦ; Swete Pro.25:21 ἐὰν πεινᾷ ὁ ἐχθρός σου, ψώμιζε αὐτόν, ἐὰν διψᾷ, πότιζε αὐτόν)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "PRO-25-P3",
+      "is_poetry": true,
+      "analytical": "for burning-coals you [are] snatching-up [heaping] upon his head,\nand YHWH will repay to you.",
+      "literary": "for you will pile live coals upon his head,\nand Yahweh will repay you.",
+      "dynamic": "for doing that piles glowing coals upon his head,\nand Yahweh himself will repay you.",
+      "exegetical_note": "Sole occurrence of יְהוָה (H3068) in ch. 25 (1 of 87 in Proverbs; OAV ‘YHWH’, OLV/ODV ‘Yahweh’). Note OSHB morphological mis-tag: closing pausal לָךְ is erroneously tagged Sp2fs in OSHB, whereas context proves it is pausal 2ms matching masculine אַתָּה and חֹתֶה. Rare Qal participle חֹתֶה (חָתָה H2846, ‘snatch up, rake up live coals,’ occurring 4× in the OT: Isa 30:14; Ps 52:7 [Eng. 52:5]; Prov 6:27; 25:22) governs גֶחָלִים (‘burning coals,’ H1513). In ancient Near Eastern contexts (including Egyptian penitential rituals of carrying a brazier of live coals on one’s head as a sign of remorse), ‘heaping coals on his head’ primarily evokes the burning sting of shame and awakened conscience that moves an adversary toward repentance, while leaving vindication and recompense to Yahweh (Piel יְשַׁלֶּם־לָךְ, שָׁלַם H7999; Swete LXX τοῦτο γὰρ ποιῶν ἄνθρακας πυρὸς σωρεύσεις ἐπὶ τὴν κεφαλὴν αὐτοῦ, ὁ δὲ Κύριος ἀνταποδώσει σοι ἀγαθά—quoted verbatim through κεφαλὴν αὐτοῦ in Rom 12:20)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "PRO-25-P3",
+      "is_poetry": true,
+      "analytical": "A wind of [the] north brings-forth rain,\nand indignant faces [does] a tongue of secrecy.",
+      "literary": "A north wind brings on rain;\na sly tongue brings on furious faces.",
+      "dynamic": "Just as a north wind brings storm clouds and rain,\na sly, whispering tongue provokes angry scowls.",
+      "exegetical_note": "Pairs meteorology with social cause-and-effect: Polel תְּחוֹלֵל (BDB חוּל I H2342a, ‘writhe, bring forth in birth-pangs’) governs גָּשֶׁם (‘rain,’ H1653) from a רוּחַ צָפוֹן (‘north wind,’ H7307 + H6828—in Israel’s geography, moist winds sweeping down from the northwest off the Mediterranean bring winter rainstorms, though some translate ‘drives away’ based on dry northerly winds in other seasons; Swete LXX ἄνεμος βορέας ἐξεγείρει νέφη, ‘a north wind stirs up clouds’). In colon 2, object precedes subject by poetic chiasm: a לְשׁוֹן סָתֶר (‘tongue of secrecy / slanderous whispering,’ H3956 + H5643) predictably produces פָנִים נִזְעָמִים (‘indignant, furious faces,’ Niphal participle of זָעַם H2194, 12× in the OT)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "PRO-25-P3",
+      "is_poetry": true,
+      "analytical": "Better [is] dwelling upon a corner of a roof\nthan [with] a wife of contentions and a house of companionship [shared house].",
+      "literary": "Far better to dwell on a corner of a roof\nthan share a house with a contentious wife.",
+      "dynamic": "Living out on the corner of an open rooftop is far better\nthan sharing a house with a constantly quarreling wife.",
+      "exegetical_note": "Sole Masoretic Ketiv/Qere in ch. 25 (1 of 63 K/Q verses in Proverbs): Ketiv writes מדונים (מְדוֹנִים), whereas Qere reads מִדְיָנִים (‘contentions, quarreling,’ H4079, occurring 9× in Proverbs—same Qere pattern as 6:14 [defective Ketiv מדנים, Qere tagged H4066]; 18:19; 21:19; 23:29; 26:21; 27:15); all three primary tiers follow Qere. Repeats 21:9 nearly verbatim (cf. also 21:19; 27:15), contrasting cramped exposure on a flat Levantine rooftop corner (פִּנַּת־גָּג, H6438 + H1406) with the misery of sharing a בֵית חָבֶר (‘shared/common house,’ BDB חֶבֶר I H2267, 7× in the OT; Swete LXX ἐν οἰκίᾳ κοινῇ) with an אֵשֶׁת מִדְיָנִים (‘contentious wife’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "PRO-25-P3",
+      "is_poetry": true,
+      "analytical": "Cool waters upon a weary soul—\n[so is] a good report from a land of distance.",
+      "literary": "Cool water to a fainting soul—\nsuch is a good report from far away.",
+      "dynamic": "Good news arriving from a faraway land\nis like a refreshing draft of cool water to a parched soul.",
+      "exegetical_note": "Revives the refreshment motif of v. 13 with rare plural adjective קָרִים (‘cool, cold,’ קַר H7119, occurring elsewhere in the OT only at Jer 18:14) poured out for a נֶפֶשׁ עֲיֵפָה (‘faint, parched soul/throat,’ H5315 + H5889; Swete LXX ψυχῇ διψώσῃ, ‘a thirsty soul’). In an era without rapid communication, receiving שְׁמוּעָה טוֹבָה (‘a good report / good news,’ H8052 + H2896; cf. 15:30) from an אֶרֶץ מֶרְחָק (‘distant land,’ H776 + H4801) revived anxious families like ice-cold water in summer heat."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "PRO-25-P3",
+      "is_poetry": true,
+      "analytical": "A spring trampled-muddy and a fountain ruined—\n[so is] a righteous-person tottering [giving-way] before a wicked-person.",
+      "literary": "A trampled spring, a tainted well—\nsuch is a righteous person who wavers before the wicked.",
+      "dynamic": "A righteous person who caves in before the wicked\nis like a trampled, muddy spring or a ruined well.",
+      "exegetical_note": "Draws a stark ecological warning for moral leadership: Niphal participle נִרְפָּשׂ (רָפַשׂ/רָפַס H7515, ‘foul water by trampling/stamping,’ occurring only 3× in the OT: Ezek 32:2; 34:18; Prov 25:26) on a מַעְיָן (‘spring,’ H4599) and Hophal passive participle מָשְׁחָת (שָׁחַת H7843, ‘marred, ruined, contaminated’) on a מָקוֹר (‘fountain, wellspring,’ H4726) picture a community’s life-giving water source poisoned. Just so, when a צַדִּיק (‘righteous person,’ H6662) wavers or compromises (Qal participle מָט, מוֹט H4131, ‘totter, slip, yield’; Swete LXX πεπτωκέναι, ‘to have fallen’) before a רָשָׁע (‘wicked person,’ H7563), the entire community loses a vital source of integrity."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "PRO-25-P3",
+      "is_poetry": true,
+      "analytical": "Eating honey in-abundance [is] not good,\nand searching-out their glory [is] [not] glory.",
+      "literary": "To eat honey in excess is not good,\nnor is it honor to chase one’s own honor.",
+      "dynamic": "Eating too much honey is not good for you,\nand chasing after your own praise brings no true honor.",
+      "exegetical_note": "Celebrated textual and syntactical crux revisiting both v. 16 (eating too much honey: Qal infinitive absolute אָכֹל + Hiphil infinitive הַרְבּוֹת) and vv. 2–3 (חֵקֶר ‘searching out’ + כָּבוֹד ‘glory/honor’). MT colon 2 reads compactly וְחֵקֶר כְּבֹדָם כָּבוֹד (literally ‘and searching out their glory [is] glory’—with no explicit negative particle). Primary tiers follow the standard poetic double-duty negation carried forward from לֹא־טוֹב in colon 1 (‘nor is it honor to seek their own honor,’ with 3mp suffix functioning generically, or analyzing -m as an archaic enclitic mem), noting also the ironic wordplay on root כָּבֵד (‘heavy, burdensome’: ‘searching out their glory is a heavy burden’). Contrast Swete LXX’s contrastive reading (ἐσθίειν μέλι πολὺ οὐ καλόν, τιμᾷν δὲ χρὴ λόγους ἐνδόξους, ‘to eat much honey is not good, but one ought to honor glorious words’), which echoes v. 2."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "PRO-25-P3",
+      "is_poetry": true,
+      "analytical": "A city broken-into [with] no wall—\n[so is] a person for whom there-is-no restraint for his spirit.",
+      "literary": "A city breached, stripped of its wall—\nsuch is a person with no rein upon his spirit.",
+      "dynamic": "A person who lacks control over his own temper\nis like a defenseless city whose walls have been breached.",
+      "exegetical_note": "Crowning emblem of self-mastery closing ch. 25 (echoing 16:32). Qal passive participle פְּרוּצָה (פָּרַץ H6555, ‘breached, broken through,’ cf. Neh 1:3; 2:13) paired with אֵין חוֹמָה (‘without a protective wall,’ H2346) pictures an exposed ancient town vulnerable to every raider. Colon 2 introduces the Old Testament hapax legomenon מַעְצָר (‘restraint, check, control,’ H4623, from עָצַר ‘hold back, restrain’) governing לְרוּחוֹ (‘for his spirit/temper,’ H7307; Swete LXX paraphrases ἀνὴρ ὃς οὐ μετὰ βουλῆς τι πράσσει, ‘a man who does anything without counsel’)."
+    }
+  ]
+}

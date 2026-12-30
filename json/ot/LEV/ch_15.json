@@ -1,0 +1,338 @@
+{
+  "book_code": "LEV",
+  "book_name": "Leviticus",
+  "chapter": 15,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "LEV-15-P1",
+      "title": "Abnormal Male Bodily Discharges",
+      "start_verse": 1,
+      "end_verse": 15
+    },
+    {
+      "id": "LEV-15-P2",
+      "title": "Normal Seminal Emissions and Marital Relations",
+      "start_verse": 16,
+      "end_verse": 18
+    },
+    {
+      "id": "LEV-15-P3",
+      "title": "Normal Menstrual Impurity",
+      "start_verse": 19,
+      "end_verse": 24
+    },
+    {
+      "id": "LEV-15-P4",
+      "title": "Abnormal Female Hemorrhages",
+      "start_verse": 25,
+      "end_verse": 30
+    },
+    {
+      "id": "LEV-15-P5",
+      "title": "Guarding the Tabernacle and Summary",
+      "start_verse": 31,
+      "end_verse": 33
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LEV-15-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses and to Aaron, saying:",
+      "literary": "Then Yahweh spoke to Moses and Aaron:",
+      "dynamic": "Then Yahweh spoke to Moses and Aaron:",
+      "exegetical_note": "WLC opens a paragraph break introducing the concluding chapter of the ritual-purity code (chs. 11–15), moving from skin, fabric, and house afflictions (chs. 13–14) to human bodily discharges arranged in a tight A–B–B′–A′ chiastic symmetry (abnormal male discharge vv. 2–15, normal seminal emission and marital union vv. 16–18, normal menstruation vv. 19–24, abnormal female bleeding vv. 25–30, theological climax and summary vv. 31–33). Yahweh addresses Moses and Aaron together (as in 11:1; 13:1; 14:33; contrast Moses alone in 12:1; 14:1). DIVINE-NAME & CHAPTER AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 4× across Leviticus 15 (vv. 1, 14, 15, 30); H430 (אֱלֹהִים) occurs 0×; Ketiv/Qere pairs occur 0×; all 33 verses are prose; Swete LXX aligns 1:1 across all 33 verses. DSS BOUNDS: Only 11Q1 (11QpaleoLevᵃ, vv. 2–5), 4Q23 (4QLev-Numᵃ, vv. 10–11, 19–24), and 4Q26 (4QLevᵈ, vv. 20–24) preserve verified DJD fragments of Leviticus 15; v. 1 itself is unattested in Qumran or Masada scrolls. Swete LXX places λέγων unusually between the two names (πρὸς Μωυσῆν λέγων καὶ Ἀαρών). First of 4× H3068 tokens."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LEV-15-P1",
+      "is_poetry": false,
+      "analytical": "“Speak [pl.] to [the] sons of Israel and say [pl.] to them, ‘Any man [man by man], when he is having-a-discharge from his flesh [body], his discharge, unclean [ritually-impure] [is] it.",
+      "literary": "“Speak to the people of Israel and say to them, ‘When any man has a discharge from his body, his discharge is unclean.",
+      "dynamic": "“Speak to the Israelites and tell them, ‘When any man has a bodily discharge, that discharge is ceremonially unclean.",
+      "exegetical_note": "Distributive doubling אִישׁ אִישׁ (‘any man / each man,’ H376) + Qal active participle זָב (זוּב H2100, ‘flowing / having a discharge’) and cognate noun זוֹבוֹ (זוֹב H2101, ‘his discharge / flow’) introduce abnormal, non-seminal male genital emissions (contrast normal seminal emission in vv. 16–18). Noun בָּשָׂר (H1320, lit. ‘flesh’) functions here and in v. 3 as a modest biblical euphemism for the male genital organ / body (Swete LXX τοῦ σώματος αὐτοῦ). Nominal clause זוֹבוֹ טָמֵא הוּא (‘his discharge is unclean,’ locked טָמֵא H2931; Swete LXX ἡ ῥύσις αὐτοῦ ἀκάθαρτός ἐστιν) marks both the flow itself and (as vv. 3–12 detail) the man as ritually impure—not morally sinful. SWETE LXX DIVERGENCE: Against MT’s 2mp imperatives/weqatal (דַּבְּרוּ ... וַאֲמַרְתֶּם) addressed to Moses and Aaron together, Swete LXX shifts to 2ms (Λάλησον ... καὶ ἐρεῖς), addressing Moses alone. DSS WITNESS: Paleo-Hebrew scroll 11Q1 (11QpaleoLevᵃ, extant 15:2–5) attests this opening pericope."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LEV-15-P1",
+      "is_poetry": false,
+      "analytical": "And this shall be his uncleanness in his discharge: [whether] his flesh runs-with [drips] his discharge or his flesh is-sealed-up [obstructed] from his discharge, his uncleanness [is] it.",
+      "literary": "This is the rule for his uncleanness from his discharge: whether his body flows with the discharge or is obstructed by it, it is his uncleanness.",
+      "dynamic": "Whether his discharge continues to flow or is blocked within his body, he remains ceremonially unclean.",
+      "exegetical_note": "OSHB OVERRIDE: Conjunction אוֹ (H176, ‘or’) prints erroneous homograph gloss ‘desire.’ QERE PERPETUUM: Token 14 הִוא (written consonantal הוא, pointed feminine הִוא) is the first of 3× Pentateuchal 3fs Qere Perpetuum pronouns in Leviticus 15 (vv. 3, 23, 25), agreeing with feminine טֻמְאָתוֹ (‘his uncleanness,’ H2932). Clarifies that ritual uncleanness persists continuously whether the discharge actively drips—Qal qatal רָר from OT hapax root רוּר (H7325, ‘drip, ooze, run’)—or is temporarily obstructed—Hiphil qatal הֶחְתִּים (חָתַם H2856, ‘seal up, block’). MAJOR SWETE LXX EXPANSION: Against MT’s concise 14 tokens, Swete LXX expands to 46 Greek words, inserting ὁ νόμος (‘the law of his uncleanness’), rendering ῥέων γόνον (‘flowing with seed/discharge’), subordinating the obstruction clause, and appending an explanatory doublet (πᾶσαι αἱ ἡμέραι ῥύσεως σώματος αὐτοῦ ᾗ συνέστηκεν τὸ σῶμα αὐτοῦ διὰ τῆς ῥύσεως ἀκαθαρσία αὐτοῦ ἐστίν, ‘all the days of the discharge of his body... it is his uncleanness’). Paleo-Hebrew 11Q1 (11QpaleoLevᵃ) is extant at 15:2–5."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LEV-15-P1",
+      "is_poetry": false,
+      "analytical": "Every bed [place-of-lying] on which the one-having-a-discharge lies shall be unclean, and every article on which he sits shall be unclean.",
+      "literary": "Every bed on which the one with a discharge lies shall be unclean, and everything on which he sits shall be unclean.",
+      "dynamic": "Any bed the man with a discharge lies on will be unclean, and anything he sits on will be unclean.",
+      "exegetical_note": "OSHB OVERRIDE: Both occurrences of עָלָיו (עַל H5921 + 3ms suffix, ‘on it’) print automated gloss ‘forasmuch as.’ Cognate pairings הַמִּשְׁכָּב אֲשֶׁר יִשְׁכַּב (‘the bed on which he lies,’ H4904 + H7901) and הַכְּלִי אֲשֶׁר־יֵשֵׁב (‘the article/seat on which he sits,’ כְּלִי H3627 + H3427) establish that objects supporting the body weight of the זָב (substantive Qal participle הַזָּב, ‘the one having a discharge’) absorb ritual impurity (Qal yiqtol יִטְמָא, טָמֵא H2930). Swete LXX introduces the clinical compound ὁ γονορρυής (‘the one with a genital discharge’) here and repeats it explicitly in the second clause, rendering the first יִטְמָא present (ἀκάθαρτός ἐστιν) and the second future (ἀκάθαρτον ἔσται). Paleo-Hebrew 11Q1 (11QpaleoLevᵃ) is extant at 15:2–5."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LEV-15-P1",
+      "is_poetry": false,
+      "analytical": "And a man [anyone] who touches his bed shall wash his garments and bathe in the water, and be unclean until the evening.",
+      "literary": "And anyone who touches his bed shall wash his clothes and bathe in water, and be unclean until the evening.",
+      "dynamic": "Anyone who touches that bed must wash his clothes and bathe in water, and he will be unclean until evening.",
+      "exegetical_note": "OSHB OVERRIDE: Piel yiqtol יְכַבֵּס (כָּבַס H3526, ‘wash [garments]’ by treading/scrubbing) prints erroneous gloss ‘highway of fuller’s.’ Leviticus strictly differentiates the three cleansing verbs across ch. 15: כָּבַס (laundering fabrics, 11×), רָחַץ (H7364, bathing the body, 12×), and שָׁטַף (H7857, rinsing hands or wooden utensils, vv. 11–12). Generic אִישׁ (H376; Swete LXX ἄνθρωπος ‘person’) encompasses any Israelite contacting the contaminated bed. Waiting until sunset (עַד־הָעָרֶב, start of the next liturgical day) completes the purification sequence after laundering and bathing. Final verse of 11Q1 (11QpaleoLevᵃ, extant 15:2–5) in Leviticus 15."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LEV-15-P1",
+      "is_poetry": false,
+      "analytical": "And the one sitting on the article on which the one-having-a-discharge sits shall wash his garments and bathe in the water, and be unclean until the evening.",
+      "literary": "And whoever sits on anything on which the one with a discharge has sat shall wash his clothes and bathe in water, and be unclean until the evening.",
+      "dynamic": "Whoever sits on anything the man with a discharge has sat on must wash his clothes and bathe in water, and he will be unclean until evening.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Both occurrences of עַל (H5921, ‘on’) print ‘forasmuch as,’ and יְכַבֵּס (H3526, ‘wash [clothes]’) prints ‘highway of fuller’s.’ Substantive Qal participle וְהַיֹּשֵׁב (יָשַׁב H3427, ‘and the one sitting’) followed by relative yiqtol יֵשֵׁב (‘has sat’) applies the identical triple purification sequence (wash clothes, bathe in water, wait until evening) from bed contact (v. 5) to sitting on any contaminated seat or article (הַכְּלִי). Swete LXX closely matches MT (καὶ ὁ καθήμενος ἐπὶ τοῦ σκεύους)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LEV-15-P1",
+      "is_poetry": false,
+      "analytical": "And the one touching [the] flesh of the one-having-a-discharge shall wash his garments and bathe in the water, and be unclean until the evening.",
+      "literary": "And whoever touches the body of the one with a discharge shall wash his clothes and bathe in water, and be unclean until the evening.",
+      "dynamic": "Whoever touches the body of the man with a discharge must wash his clothes and bathe in water, and he will be unclean until evening.",
+      "exegetical_note": "OSHB OVERRIDE: יְכַבֵּס (H3526, ‘wash [clothes]’) prints ‘highway of fuller’s.’ Direct physical contact (הַנֹּגֵעַ, נָגַע H5060) with the body (בְּשַׂר, H1320, lit. ‘flesh’; Swete LXX χρωτός ‘skin/body’) of the afflicted man incurs the same one-day ritual impurity requiring laundering and bathing. Swete LXX omits possessive αὐτοῦ (‘his’) after τὰ ἱμάτια (‘the garments’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LEV-15-P1",
+      "is_poetry": false,
+      "analytical": "And if the one-having-a-discharge spits on the clean [one], then he shall wash his garments and bathe in the water, and be unclean until the evening.",
+      "literary": "And if the one with a discharge spits on someone who is clean, then that person shall wash his clothes and bathe in water, and be unclean until the evening.",
+      "dynamic": "If the man with a discharge spits on someone who is clean, that person must wash his clothes and bathe in water, and he will be unclean until evening.",
+      "exegetical_note": "OSHB OVERRIDE: Piel weqatal וְכִבֶּס (H3526, ‘wash [clothes]’) prints ‘highway of fuller’s.’ Geminate Qal yiqtol יָרֹק (רָקַק H7556, ‘spit’—the sole occurrence of this root in the Hebrew Bible; elsewhere יָרַק in Num 12:14; Deut 25:9; Swete LXX προσσιελίσῃ) demonstrates that even saliva from a person with an abnormal discharge transmits ritual impurity to one who is clean (בַּטָּהוֹר, locked טָהוֹר H2889). Note the implicit subject switch between protasis and apodosis: it is the clean person spat upon—not the spitter—who must wash clothes, bathe, and wait until evening."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LEV-15-P1",
+      "is_poetry": false,
+      "analytical": "And every riding-seat [saddle] on which the one-having-a-discharge rides shall be unclean.",
+      "literary": "And any saddle on which the one with a discharge rides shall be unclean.",
+      "dynamic": "Any saddle that the man with a discharge rides on will be unclean.",
+      "exegetical_note": "OSHB OVERRIDE: עָלָיו (H5921, ‘on it’) prints ‘forasmuch as.’ Cognate pairing הַמֶּרְכָּב (מֶרְכָּב H4817, ‘riding-seat, saddle, chariot-seat,’ 3× OT: Lev 15:9; 1 Kgs 5:6; Song 3:10) + יִרְכַּב (רָכַב H7392, ‘rides’) covers riding gear bearing the afflicted man’s body weight just like a bed or chair (v. 4). TWO SWETE LXX DIVERGENCES: Swete LXX specifies πᾶν ἐπίσαγμα ὄνου (‘any pack-saddle of a donkey’) for general מֶרְכָּב and appends ἕως ἑσπέρας (‘until evening’) at the end of the verse, neither of which stands in MT."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LEV-15-P1",
+      "is_poetry": false,
+      "analytical": "And everyone touching anything that was under him shall be unclean until the evening; and the one carrying them shall wash his garments and bathe in the water, and be unclean until the evening.",
+      "literary": "And whoever touches anything that was under him shall be unclean until the evening; and whoever carries those things shall wash his clothes and bathe in water, and be unclean until the evening.",
+      "dynamic": "Anyone who touches anything that was under him will be unclean until evening, and anyone who carries such items must wash his clothes and bathe in water, and he will be unclean until evening.",
+      "exegetical_note": "OSHB OVERRIDE: יְכַבֵּס (H3526, ‘wash [clothes]’) prints ‘highway of fuller’s.’ Distinguishes lighter touch (וְכָל־הַנֹּגֵעַ) of anything beneath the afflicted man (אֲשֶׁר יִהְיֶה תַחְתָּיו, e.g., riding gear or bedding—incurring evening-length impurity without laundering or bathing stated) from full physical carrying (וְהַנּוֹשֵׂא אוֹתָם, ‘whoever carries them,’ נָשָׂא H5375, which requires both laundering and bathing). Swete LXX mirrors MT closely (ὅσα ἐὰν ᾖ ὑποκάτω αὐτοῦ ... καὶ ὁ αἴρων αὐτά). DSS WITNESS: Qumran scroll 4Q23 (4QLev-Numᵃ, extant at 15:10–11 and 19–24) attests vv. 10–11."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LEV-15-P1",
+      "is_poetry": false,
+      "analytical": "And everyone whom the one-having-a-discharge touches—and his hands he has not rinsed in the water—shall wash his garments and bathe in the water, and be unclean until the evening.",
+      "literary": "If the one with a discharge has not rinsed his hands in water and touches someone, that person shall wash his clothes and bathe in water, and be unclean until the evening.",
+      "dynamic": "If the man with a discharge has not rinsed his hands in water and touches someone, that person must wash his clothes and bathe in water, and he will be unclean until evening.",
+      "exegetical_note": "OSHB OVERRIDE: וְכִבֶּס (H3526, ‘wash [clothes]’) prints ‘highway of fuller’s.’ Circumstantial disjunctive clause וְיָדָיו לֹא־שָׁטַף בַּמָּיִם (‘without having rinsed his hands in water,’ Qal qatal of שָׁטַף H7857 ‘rinse’) introduces a practical safeguard: if the afflicted man rinses his hands first, hand contact does not convey the impurity transmitted by unwashed hands (contrast touching his body in v. 7). SWETE LXX DIFFERENCES: Swete LXX omits בַּמָּיִם after νένιπται (‘has not washed his hands’) and explicitly adds τὸ σῶμα (‘the body’) with λούσεται (‘shall bathe’). Qumran scroll 4Q23 (4QLev-Numᵃ) is extant at 15:10–11."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LEV-15-P1",
+      "is_poetry": false,
+      "analytical": "And an earthenware vessel which the one-having-a-discharge touches shall be broken; and every vessel of wood shall be rinsed in the water.",
+      "literary": "And an earthenware vessel that the one with a discharge touches shall be broken, and every vessel of wood shall be rinsed in water.",
+      "dynamic": "Any clay pot that the man with a discharge touches must be broken, and any wooden article must be rinsed in water.",
+      "exegetical_note": "Consistent with 6:21 (Eng 6:28) and 11:33, porous unglazed pottery (כְלִי־חֶרֶשׂ, H3627 + H2789) absorbs ritual contamination permanently and must be broken (Niphal יִשָּׁבֵר, שָׁבַר H7665), whereas denser wooden vessels (כְּלִי־עֵץ, H6086) can be cleansed by rinsing in water (Niphal יִשָּׁטֵף, שָׁטַף H7857). SWETE LXX EXPANSION: Swete LXX adds a confirming clause καὶ καθαρὸν ἔσται (‘and it shall be clean’) absent from MT."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LEV-15-P1",
+      "is_poetry": false,
+      "analytical": "And when the one-having-a-discharge is clean from his discharge, then he shall count for himself seven days for his purification, and wash his garments, and bathe his flesh in living [running] water; and he shall be clean.",
+      "literary": "And when the one with a discharge is cleansed of his discharge, then he shall count for himself seven days for his purification, and wash his clothes and bathe his body in running water; and he shall be clean.",
+      "dynamic": "When the man with a discharge is healed from his discharge, he must count off seven days for his purification, wash his clothes, and bathe his body in fresh running water; then he will be clean.",
+      "exegetical_note": "THREE OSHB OVERRIDES: טָהֳרָתוֹ (H2893, ‘his purification’) includes misleading ‘menstruation,’ וְכִבֶּס (H3526, ‘wash [clothes]’) prints ‘highway of fuller’s,’ and חַיִּים (חַי H2416, ‘living / running [water]’) prints erroneous homograph gloss ‘kinsfolk.’ Once the abnormal flow ceases (וְכִי־יִטְהַר, Qal yiqtol of טָהֵר H2891), a seven-day waiting interval confirms recovery before full ritual washing in מַיִם חַיִּים (‘living / running water’—fresh spring or flowing stream water symbolizing vitality, as in 14:5–6, 50–52; Num 19:17). MAJOR SWETE LXX OMISSION: Swete LXX renders בְּמַיִם חַיִּים simply as ὕδατι (‘in water’), omitting the vital adjective חַיִּים (‘living/running’) preserved in MT (which LXX renders ὕδωρ ζῶν in ch. 14)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LEV-15-P1",
+      "is_poetry": false,
+      "analytical": "And on the eighth day he shall take for himself two turtledoves or two young-pigeons [sons of a dove], and come before [the face of] YHWH to [the] entrance of [the] tent of meeting, and give them to the priest.",
+      "literary": "And on the eighth day he shall take two turtledoves or two young pigeons, and come before Yahweh to the entrance of the tent of meeting and give them to the priest.",
+      "dynamic": "On the eighth day, he must take two turtledoves or two young pigeons, come before Yahweh at the entrance of the tent of meeting, and give them to the priest.",
+      "exegetical_note": "OSHB OVERRIDE: Conjunction אוֹ (H176, ‘or’) prints erroneous homograph gloss ‘desire.’ Following seven days of cleansing (v. 13), the eighth day—emblematic of renewal and re-entry into sanctuary worship (cf. 9:1; 12:3; 14:10)—requires an affordable pair of birds (שְׁתֵּי תֹרִים אוֹ שְׁנֵי בְּנֵי יוֹנָה, matching the poor provision of 5:7; 12:8) presented before Yahweh (לִפְנֵי יְהוָה, second of 4× H3068 tokens in ch. 15) at the entrance of the locked tent of meeting (אֹהֶל מוֹעֵד, H168 + H4150; Swete LXX τὰς θύρας τῆς σκηνῆς τοῦ μαρτυρίου). SWETE LXX VARIANT: Against MT Qal וּבָא (‘and he shall come’), Swete LXX reads καὶ οἴσει αὐτά (‘and he shall bring them,’ harmonizing with Hiphil וְהֵבִיאָה in v. 29)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LEV-15-P1",
+      "is_poetry": false,
+      "analytical": "And the priest shall offer [make] them, one [as] a sin-offering [purification-offering] and the other [as] a burnt-offering; and the priest shall make-atonement for him before [the face of] YHWH from [for] his discharge.",
+      "literary": "And the priest shall offer them, one for a sin offering and the other for a burnt offering; and the priest shall make atonement for him before Yahweh for his discharge.",
+      "dynamic": "The priest will sacrifice one as a purification offering and the other as a burnt offering. In this way, the priest will make atonement for him before Yahweh because of his discharge.",
+      "exegetical_note": "OSHB OVERRIDE: עָלָיו (עַל H5921, ‘for him’) prints ‘forasmuch as.’ KEY CULTIC LOCKS: Qal וְעָשָׂה (עָשָׂה H6213, cultic ‘prepare / offer’) designates one bird as locked חַטָּאת (H2403, ‘sin-offering [purification-offering]’ in OAV, ‘sin offering’ in OLV, and ‘purification offering’ in ODV—purging ritual impurity without implying moral guilt, exactly as in 12:6–8; 14:19) and the other as locked עֹלָה (H5930, ‘burnt offering’), followed by locked Piel וְכִפֶּר (כָּפַר H3722, ‘make atonement’; Swete LXX ἐξιλάσεται) before Yahweh (לִפְנֵי יְהוָה, third of 4× H3068 tokens in ch. 15). MT uses default masculine numerals אֶחָד ... וְהָאֶחָד, whereas Swete LXX uses feminine μίαν ... καὶ μίαν agreeing with feminine bird nouns (τρυγόνας / περιστερῶν)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LEV-15-P2",
+      "is_poetry": false,
+      "analytical": "And a man, when an emission [lying] of seed goes-out from him, then he shall bathe in the water all his flesh, and be unclean until the evening.",
+      "literary": "And if a man has an emission of semen, then he shall bathe his whole body in water and be unclean until the evening.",
+      "dynamic": "When a man has an emission of semen, he must bathe his entire body in water, and he will be ceremonially unclean until evening.",
+      "exegetical_note": "WLC opens a paragraph break introducing Section B of the chapter’s A–B–B′–A′ symmetry: normal male seminal emissions (vv. 16–17). OSHB MORPHOLOGICAL MIS-TAG: Token 4 מִמֶּנּוּ (מִן H4480) is mis-tagged HR/Sp1cp (‘from us’) in OSHB, whereas syntax strictly requires 3ms ‘from him’ (identical to 15:32 and fourteen earlier occurrences across Lev 2–8; Swete LXX ἐξ αὐτοῦ). Idiomatic שִׁכְבַת־זָרַע (שְׁכָבָה H7902 ‘lying/layer’ + זֶרַע H2233 ‘seed’; Swete LXX κοίτη σπέρματος) denotes normal seminal discharge (cf. Deut 23:11–12). In clear contrast to abnormal discharge (vv. 2–15), normal seminal emission requires only whole-body bathing (אֶת־כָּל־בְּשָׂרוֹ) and waiting until evening—no seven-day period and no sacrifice."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LEV-15-P2",
+      "is_poetry": false,
+      "analytical": "And every garment and every leather [skin] on which an emission [lying] of seed is shall be washed in the water, and be unclean until the evening.",
+      "literary": "And every garment and every skin on which the semen falls shall be washed with water and be unclean until the evening.",
+      "dynamic": "Any clothing or leather item that has semen on it must be washed in water, and it will be unclean until evening.",
+      "exegetical_note": "TWO OSHB OVERRIDES: עָלָיו (עַל H5921, ‘on it’) prints ‘forasmuch as,’ and Pual weqatal וְכֻבַּס (כָּבַס H3526, ‘shall be washed’) prints ‘highway of fuller’s.’ Encompasses both woven fabric (בֶּגֶד H899) and leather items (עוֹר H5785, ‘skin, hide, leather’; Swete LXX δέρμα). Swete LXX mirrors MT 1:1 (καὶ πλυθήσεται ὕδατι καὶ ἀκάθαρτον ἔσται ἕως ἑσπέρας)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LEV-15-P2",
+      "is_poetry": false,
+      "analytical": "And a woman with whom a man lies [with] an emission of seed—then they shall bathe in the water, and be unclean until the evening.",
+      "literary": "And if a man lies with a woman and has an emission of semen, both of them shall bathe in water and be unclean until the evening.",
+      "dynamic": "When a man and a woman have sexual relations, both of them must bathe in water, and they will be unclean until evening.",
+      "exegetical_note": "WLC opens a paragraph break marking the pivot at the very center of the chapter’s A–B–B′–A′ chiasm, where male and female laws meet. Idiomatic יִשְׁכַּב אִישׁ אֹתָהּ שִׁכְבַת־זָרַע (lit. ‘a man lies with her [an] emission of seed’; accusative אֹתָהּ functions like preposition אֵת ‘with’ after שָׁכַב, cf. Gen 34:2; Swete LXX μετ᾽ αὐτῆς) addresses ordinary marital intercourse. THEOLOGICAL CLARIFICATION: Both husband and wife (וְרָחֲצוּ ... וְטָמְאוּ, 3cp) bathe and observe brief evening-length separation from sacred space (cf. Exod 19:15; 1 Sam 21:5–6), requiring zero sacrifice and implying zero moral sin in God-blessed marital intimacy (Gen 1:28; 2:24)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LEV-15-P3",
+      "is_poetry": false,
+      "analytical": "And a woman, when she is having-a-discharge, [and] blood is her discharge in her flesh [body], seven days she shall be in her menstrual-impurity [separation], and everyone touching her shall be unclean until the evening.",
+      "literary": "And when a woman has a discharge, and the discharge in her body is blood, she shall be in her menstrual impurity for seven days, and whoever touches her shall be unclean until the evening.",
+      "dynamic": "When a woman has her regular flow of blood, her menstrual impurity lasts seven days, and anyone who touches her will be ceremonially unclean until evening.",
+      "exegetical_note": "Opens Section B′ of the chiasm: normal monthly menstruation (vv. 19–24), requiring no sacrifice upon completion (contrast abnormal hemorrhage in vv. 25–30). OSHB TAG NOTE: Automated OSHB tagging swaps the cognate Strong’s numbers on tokens 4 and 7, tagging feminine Qal participle זָבָה (‘having a discharge,’ זוּב H2100) as noun H2101 and suffixed noun זֹבָהּ (‘her discharge,’ זוֹב H2101) as verb H2100. Locked noun נִדָּה (H5079, ‘menstrual impurity / separation’; Swete LXX ἐν τῇ ἀφέδρῳ αὐτῆς) denotes temporary seven-day ceremonial separation due to the loss of life-bearing blood (cf. 12:2, 5), carrying zero moral stigma. DSS WITNESS: Qumran scroll 4Q23 (4QLev-Numᵃ, extant 15:19–24) attests vv. 19–24."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LEV-15-P3",
+      "is_poetry": false,
+      "analytical": "And everything on which she lies in her menstrual-impurity shall be unclean; and everything on which she sits shall be unclean.",
+      "literary": "And everything on which she lies during her menstrual impurity shall be unclean; everything also on which she sits shall be unclean.",
+      "dynamic": "Anything she lies on during her menstrual impurity will be unclean, and anything she sits on will be unclean.",
+      "exegetical_note": "OSHB OVERRIDE: Both occurrences of עָלָיו (עַל H5921, ‘on it’) print ‘forasmuch as.’ Directly parallels the male discharge rule of v. 4, applying identical transmission through beds (תִּשְׁכַּב) and seats (תֵּשֵׁב) during the woman’s seven-day נִדָּה (locked H5079, ‘menstrual impurity’; Swete LXX ἐν τῇ ἀφέδρῳ αὐτῆς). DSS WITNESSES: Both 4Q23 (4QLev-Numᵃ, extant 15:19–24) and 4Q26 (4QLevᵈ, extant 15:20–24) preserve fragments across vv. 20–24."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LEV-15-P3",
+      "is_poetry": false,
+      "analytical": "And everyone touching her bed shall wash his garments and bathe in the water, and be unclean until the evening.",
+      "literary": "And whoever touches her bed shall wash his clothes and bathe in water, and be unclean until the evening.",
+      "dynamic": "Anyone who touches her bed must wash his clothes and bathe in water, and he will be unclean until evening.",
+      "exegetical_note": "OSHB OVERRIDE: יְכַבֵּס (H3526, ‘wash [clothes]’) prints ‘highway of fuller’s.’ Mirrors v. 5 directly (בְּמִשְׁכָּבוֹ / בְּמִשְׁכָּבָהּ), requiring laundering, bathing, and evening-length separation for anyone touching the bed. Swete LXX explicitly inserts τὸ σῶμα αὐτοῦ (‘his body’) as object of λούσεται (‘shall bathe’). Both 4Q23 (4QLev-Numᵃ) and 4Q26 (4QLevᵈ) are extant at 15:20–24."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LEV-15-P3",
+      "is_poetry": false,
+      "analytical": "And everyone touching any article on which she sits shall wash his garments and bathe in the water, and be unclean until the evening.",
+      "literary": "And whoever touches anything on which she sits shall wash his clothes and bathe in water, and be unclean until the evening.",
+      "dynamic": "Anyone who touches anything she sits on must wash his clothes and bathe in water, and he will be unclean until evening.",
+      "exegetical_note": "TWO OSHB OVERRIDES: עָלָיו (H5921, ‘on it’) prints ‘forasmuch as,’ and יְכַבֵּס (H3526, ‘wash [clothes]’) prints ‘highway of fuller’s.’ Extends v. 21 from her bed to touching any seat or object (כָל־כְּלִי, H3627) she sits upon (compare v. 6, which specifies sitting on the afflicted man’s seat). Swete LXX mirrors MT 1:1 (παντὸς σκεύους οὗ ἐὰν καθίσῃ ἐπ᾽ αὐτό). Both 4Q23 (4QLev-Numᵃ) and 4Q26 (4QLevᵈ) are extant at 15:20–24."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LEV-15-P3",
+      "is_poetry": false,
+      "analytical": "And if it [something] [is] on the bed or on the article on which she [is] sitting, at his touching it, he shall be unclean until the evening.",
+      "literary": "And if anything is on the bed or on the seat on which she sits, when someone touches it, he shall be unclean until the evening.",
+      "dynamic": "If anything is resting on the bed or on whatever she sits on, anyone who touches that object will be unclean until evening.",
+      "exegetical_note": "TWO OSHB OVERRIDES: אוֹ (H176, ‘or’) prints ‘desire,’ and all three occurrences of עַל (H5921, ‘on’) print ‘forasmuch as.’ QERE PERPETUUM: Token 9 הִוא (written הוא, pointed feminine הִוא) is the second of 3× Pentateuchal 3fs Qere Perpetuum pronouns in ch. 15. SYNTACTIC NUANCE: Because direct contact with the bed or seat already required laundering and bathing in vv. 21–22, masculine הוּא (‘it’) and בְּנָגְעוֹ־בוֹ (‘when he touches it,’ Qal infinitive construct of נָגַע H5060 + 3ms suffix + בְּ + 3ms suffix) most naturally specify secondary contact—touching another object resting on her bed or seat—which incurs only evening-length impurity without laundering or bathing (parallel to v. 10a). SWETE LXX DIVERGENCE: Swete LXX renders ἐὰν δὲ ἐν τῇ κοίτῃ αὐτῆς οὔσης ... ἐν τῷ ἅπτεσθαι αὐτὸν αὐτῆς, ἀκάθαρτον ἔσται ἕως ἑσπέρας (‘while she is on her bed... when he touches her, it [or he] shall be unclean until evening’). Both 4Q23 (4QLev-Numᵃ) and 4Q26 (4QLevᵈ) are extant at 15:20–24."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "LEV-15-P3",
+      "is_poetry": false,
+      "analytical": "And if lying a man lies with her, and her menstrual-impurity comes [is] upon him, then he shall be unclean seven days; and every bed on which he lies shall be unclean.",
+      "literary": "And if any man actually lies with her and her menstrual impurity comes upon him, he shall be unclean seven days, and every bed on which he lies shall be unclean.",
+      "dynamic": "If a man has sexual relations with her and her menstrual impurity comes on him, he will be unclean for seven days, and any bed he lies on will also be unclean.",
+      "exegetical_note": "OSHB OVERRIDE: Both occurrences of עָלָיו (H5921, ‘upon him / on it’) print ‘forasmuch as.’ Emphatic Qal infinitive absolute + yiqtol שָׁכֹב יִשְׁכַּב (‘lying ... lies / actually lies,’ שָׁכַב H7901; echoed by Swete LXX cognate κοίτῃ τις κοιμηθῇ) paired with jussive וּתְהִי נִדָּתָהּ עָלָיו (‘and her menstrual impurity comes upon him,’ locked נִדָּה H5079) states the ritual consequence—seven days of severe impurity making his own bed unclean—likely addressing inadvertent onset of menstruation during intercourse; deliberate sexual relations during menstruation are later banned under the cutting-off (karet) penalty in 18:19 and 20:18. Final verse of both 4Q23 (4QLev-Numᵃ, extant 15:19–24) and 4Q26 (4QLevᵈ, extant 15:20–24) in ch. 15."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "LEV-15-P4",
+      "is_poetry": false,
+      "analytical": "And a woman, when a discharge of her blood flows many days outside [not in] [the] time of her menstrual-impurity, or when she has-a-discharge beyond her menstrual-impurity, all [the] days of [the] discharge of her uncleanness she shall be as [in the] days of her menstrual-impurity: unclean [is] she.",
+      "literary": "And if a woman has a discharge of blood for many days outside the time of her menstrual impurity, or if it continues beyond her menstrual impurity, all the days of her unclean discharge she shall be as in the days of her menstrual impurity; she is unclean.",
+      "dynamic": "When a woman has a flow of blood for many days outside her regular monthly period, or if her bleeding continues beyond her normal menstrual impurity, she will be ceremonially unclean for all the days of her abnormal discharge, just as during her menstrual period.",
+      "exegetical_note": "WLC opens the fourth and final paragraph break of ch. 15, introducing Section A′ of the chiasm: abnormal, non-menstrual female hemorrhage (vv. 25–30), directly balancing abnormal male discharge (vv. 2–15). THREE OSHB OVERRIDES: רַבִּים (רַב H7227, ‘many’) prints ‘chief,’ אוֹ (H176, ‘or’) prints ‘desire,’ and עַל (H5921, temporal ‘beyond / in addition to’; Swete LXX μετά ‘after’) prints ‘forasmuch as.’ QERE PERPETUUM: Final token 24 הִוא (written הוא, pointed feminine הִוא) is the third and final Pentateuchal 3fs Qere Perpetuum pronoun in ch. 15. Notice the syntactic shift from 3ms יָזוּב (agreeing with masculine subject זוֹב דָּמָהּ, ‘a flow of her blood flows’) to 3fs תָזוּב (agreeing with אִשָּׁה, ‘she has a discharge’). CANONICAL NEW TESTAMENT ECHO: This exact rule directly illuminates the twelve-year hemorrhaging woman in Mark 5:25–34 (par. Matt 9:20–22; Luke 8:43–48), whose chronic bleeding placed her in prolonged ritual exclusion until she touched Jesus’s cloak in faith—and instead of contracting impurity, Jesus transmitted healing purity to make her clean."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "LEV-15-P4",
+      "is_poetry": false,
+      "analytical": "Every bed on which she lies all [the] days of her discharge shall be to her like [the] bed of her menstrual-impurity; and every article on which she sits shall be unclean, like [the] uncleanness of her menstrual-impurity.",
+      "literary": "Every bed on which she lies all the days of her discharge shall be to her as the bed of her menstrual impurity, and everything on which she sits shall be unclean, as in the uncleanness of her menstrual impurity.",
+      "dynamic": "Any bed she lies on during the days of her discharge will be unclean like her bed during her monthly period, and anything she sits on will be unclean just as during her menstrual impurity.",
+      "exegetical_note": "OSHB OVERRIDE: Both occurrences of עָלָיו (עַל H5921, ‘on it’) print ‘forasmuch as.’ Extends the transmission rules of normal menstruation (v. 20) across the full duration of an abnormal hemorrhage (כָּל־יְמֵי זוֹבָהּ), using locked נִדָּה (H5079, ‘menstrual impurity’) twice (כְּמִשְׁכַּב נִדָּתָהּ and כְּטֻמְאַת נִדָּתָהּ). Swete LXX closely follows MT (κατὰ τὴν κοίτην τῆς ἀφέδρου ... κατὰ τὴν ἀκαθαρσίαν τῆς ἀφέδρου), omitting only the feminine possessive pronouns on ἀφέδρου and ῥύσεως."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "LEV-15-P4",
+      "is_poetry": false,
+      "analytical": "And everyone touching them shall be unclean, and shall wash his garments and bathe in the water, and be unclean until the evening.",
+      "literary": "And whoever touches those things shall be unclean, and shall wash his clothes and bathe in water, and be unclean until the evening.",
+      "dynamic": "Anyone who touches those things will be unclean; that person must wash his clothes and bathe in water, and he will be unclean until evening.",
+      "exegetical_note": "OSHB OVERRIDE: וְכִבֶּס (H3526, ‘wash [clothes]’) prints ‘highway of fuller’s.’ Preposition + 3mp suffix בָּם (‘them’) refers back to the contaminated bed and seats of v. 26 (matching vv. 21–22 for normal menstruation). MAJOR SWETE LXX DIVERGENCE: Against MT plural בָּם (‘them’), Swete LXX reads feminine singular πᾶς ὁ ἁπτόμενος αὐτῆς (‘whoever touches her’), shifting the object of touch directly to the woman herself (and also inserting τὸ σῶμα ‘the body’ with λούσεται)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "LEV-15-P4",
+      "is_poetry": false,
+      "analytical": "And if she is clean from her discharge, then she shall count for herself seven days, and afterward she shall be clean.",
+      "literary": "But if she is cleansed of her discharge, she shall count for herself seven days, and after that she shall be clean.",
+      "dynamic": "When she is healed from her discharge, she must count off seven days, and after that she will be ceremonially clean.",
+      "exegetical_note": "Directly parallels the seven-day healing verification of the afflicted man in v. 13 (וְסָפְרָה לָּהּ שִׁבְעַת יָמִים, Qal weqatal of סָפַר H5608 ‘count,’ framed by Qal טָהֲרָה and תִּטְהָר from טָהֵר H2891 ‘be clean’). Unlike v. 13, MT v. 28 does not repeat the explicit instructions for laundering and bathing in running water, though priestly practice likely presupposed equivalent cleansing before approaching the sanctuary on day eight (v. 29). Swete LXX mirrors MT closely (καὶ μετὰ ταῦτα καθαρισθήσεται)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "LEV-15-P4",
+      "is_poetry": false,
+      "analytical": "And on the eighth day she shall take for herself two turtledoves or two young-pigeons [sons of a dove], and bring them to the priest, to [the] entrance of [the] tent of meeting.",
+      "literary": "And on the eighth day she shall take two turtledoves or two young pigeons and bring them to the priest, to the entrance of the tent of meeting.",
+      "dynamic": "On the eighth day, she must take two turtledoves or two young pigeons and bring them to the priest at the entrance of the tent of meeting.",
+      "exegetical_note": "OSHB OVERRIDE: Conjunction אוֹ (H176, ‘or’) prints erroneous homograph gloss ‘desire.’ Mirrors v. 14 in its eighth-day bird offering (שְׁתֵּי תֹרִים אוֹ שְׁנֵי בְּנֵי יוֹנָה) brought to the priest at the entrance of the locked tent of meeting (אֹהֶל מוֹעֵד, H168 + H4150), with two minor variations: Hiphil וְהֵבִיאָה אוֹתָם (‘and bring them,’ בּוֹא H935) instead of Qal וּבָא ... וּנְתָנָם (v. 14), and omission of לִפְנֵי יְהוָה (reserved for v. 30). Swete LXX uses singular τὴν θύραν (‘the door’) here against plural τὰς θύρας in v. 14."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "LEV-15-P4",
+      "is_poetry": false,
+      "analytical": "And the priest shall offer [make] the one [as] a sin-offering [purification-offering] and the other [as] a burnt-offering; and the priest shall make-atonement for her before [the face of] YHWH from [for] [the] discharge of her uncleanness.’",
+      "literary": "And the priest shall offer the one for a sin offering and the other for a burnt offering; and the priest shall make atonement for her before Yahweh for her unclean discharge.’",
+      "dynamic": "The priest will sacrifice one as a purification offering and the other as a burnt offering. In this way, the priest will make atonement for her before Yahweh because of her unclean discharge.’",
+      "exegetical_note": "OSHB OVERRIDE: עָלֶיהָ (עַל H5921, ‘for her’) prints ‘forasmuch as.’ Directly balances v. 15 in its locked cultic triad—חַטָּאת (H2403, ‘sin-offering [purification-offering]’ in OAV, ‘sin offering’ in OLV, ‘purification offering’ in ODV), עֹלָה (H5930, ‘burnt offering’), and Piel וְכִפֶּר (כָּפַר H3722, ‘make atonement’)—closing the embedded speech to the Israelites (opened at 15:2) before Yahweh speaks directly to Moses and Aaron in 2mp at v. 31. Construct phrase מִזּוֹב טֻמְאָתָהּ (‘from/for the discharge of her uncleanness’; Swete LXX ἀπὸ ῥύσεως ἀκαθαρσίας αὐτῆς) expands shorter מִזּוֹבוֹ in v. 15. Fourth and final H3068 token (יְהוָה) in Leviticus 15."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "LEV-15-P5",
+      "is_poetry": false,
+      "analytical": "Thus you [pl.] shall keep-separate [the] sons of Israel from their uncleanness, and they shall not die in their uncleanness by their defiling my dwelling-place [tabernacle] which [is] in their midst.",
+      "literary": "Thus you shall keep the people of Israel separate from their uncleanness, so that they do not die in their uncleanness by defiling my tabernacle that is in their midst.",
+      "dynamic": "In this way, you must keep the Israelites separate from their impurity, so that they will not die in their impurity by defiling my tabernacle, which stands among them.",
+      "exegetical_note": "THEOLOGICAL CLIMAX OF LEVITICUS 11–15: Shifting directly back to 2mp address to Moses and Aaron (וְהִזַּרְתֶּם, the sole Hiphil occurrence in Leviticus—and sole transitive 2mp form in the OT—of נָזַר H5144 ‘keep separate / set apart’ [10× OT, 7× Torah: 6× Hiphil including Num 6:2–3, 5–6, 12, and 4× Niphal including Lev 22:2], cognate with נָזִיר ‘Nazirite’), Yahweh discloses the core rationale behind all five purity chapters: bodily impurity is not moral sin, yet Israel dwells around the living, holy God’s sanctuary (מִשְׁכָּנִי, locked מִשְׁכָּן H4908, ‘my tabernacle / dwelling place’) in their midst (אֲשֶׁר בְּתוֹכָם, echoing Exod 25:8; 29:45–46). Bringing unresolved impurity into sacred space defiles the dwelling (Piel infinitive construct בְּטַמְּאָם, טָמֵא H2930) and brings mortal peril (וְלֹא יָמֻתוּ), bridging directly into the Day of Atonement sanctuary purgation of Lev 16:16. MAJOR SWETE LXX VARIANT: Against MT and SP וְהִזַּרְתֶּם (נזר ‘separate’), Swete LXX reads Καὶ εὐλαβεῖς ποιήσετε (‘And you shall make [them] cautious/reverent’), likely reading visually similar root זהר (‘warn, admonish’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "LEV-15-P5",
+      "is_poetry": false,
+      "analytical": "This [is the] instruction [law] of the one-having-a-discharge and [of him] from whom an emission [lying] of seed goes-out, to become-unclean by it,",
+      "literary": "This is the law for the one who has a discharge and for the one who has an emission of semen, becoming unclean by it,",
+      "dynamic": "This is the law for a man with a discharge, for a man who becomes unclean from an emission of semen,",
+      "exegetical_note": "OSHB MORPHOLOGICAL MIS-TAG: Token 6 מִמֶּנּוּ (מִן H4480) is mis-tagged HR/Sp1cp (‘from us’) in OSHB, whereas syntax strictly requires 3ms ‘from him’ (identical to v. 16; Swete LXX ἐξ αὐτοῦ). Opens the closing two-verse summary subscription (זֹאת תּוֹרַת, locked תּוֹרָה H8451 ‘instruction / law’; Swete LXX οὗτος ὁ νόμος) framing Leviticus’s ritual blocks (cf. 6:2; 7:37; 11:46; 12:7; 13:59; 14:54–57), recapitulating the male regulations of vv. 2–17. Feminine-ending Qal infinitive construct לְטָמְאָה־בָהּ (‘so as to become unclean by it,’ טָמֵא H2930 + feminine suffix referring to שִׁכְבַת־זֶרַע; Swete LXX ὥστε μιανθῆναι ἐν αὐτῇ)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "LEV-15-P5",
+      "is_poetry": false,
+      "analytical": "and [of] the one-who-is-unwell in her menstrual-impurity, and [of] the one-having-a-discharge [with] his discharge, for the male and for the female, and for a man who lies with an unclean [woman].”",
+      "literary": "and for her who is unwell with her menstrual impurity, and for anyone who has a discharge, male or female, and for a man who lies with a woman who is unclean.”",
+      "dynamic": "for a woman in her menstrual impurity, for anyone—male or female—who has a discharge, and for a man who has sexual relations with a woman who is ceremonially unclean.”",
+      "exegetical_note": "Completes the closing summary subscription (v. 32) and closes the overarching divine speech opened in 15:2. Feminine adjective וְהַדָּוָה (דָּוֶה H1739, ‘unwell / menstruating,’ cognate with דְּוֺתָהּ in 12:2) paired with locked נִדָּה (H5079, ‘menstrual impurity’) is rendered τῇ αἱμορροούσῃ (‘the one with a flow of blood’) in Swete LXX—the exact Greek participle later echoed in Matt 9:20 of the hemorrhaging woman healed by Jesus. Clause וְהַזָּב אֶת־זוֹבוֹ לַזָּכָר וְלַנְּקֵבָה (‘whoever has a discharge, for the male and for the female’) explicitly pairs abnormal male (vv. 2–15) and abnormal female (vv. 25–30) discharges side by side, while the final phrase (וּלְאִישׁ אֲשֶׁר יִשְׁכַּב עִם־טְמֵאָה; Swete LXX μετὰ ἀποκαθημένης ‘with a secluded/menstruating woman’) summarizes v. 24."
+    }
+  ]
+}

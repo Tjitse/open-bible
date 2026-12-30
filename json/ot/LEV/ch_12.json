@@ -1,0 +1,89 @@
+{
+  "book_code": "LEV",
+  "book_name": "Leviticus",
+  "chapter": 12,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "LEV-12-P1",
+      "title": "Purification After Childbirth",
+      "start_verse": 1,
+      "end_verse": 8
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LEV-12-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "WLC opens a paragraph break introducing the concise eight-verse legislation on postpartum purification (the shortest chapter in Leviticus), moving from external animal-diet impurity (ch. 11) to human bodily sources of ritual impurity (chs. 12–15). Yahweh addresses Moses alone here (contrast Moses and Aaron together in 11:1; 13:1; 15:1). DIVINE-NAME & CHAPTER AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 2× across Leviticus 12 (vv. 1, 7); H430 (אֱלֹהִים) occurs 0×; Ketiv/Qere pairs occur 0×; all 8 verses are prose; Swete LXX aligns 1:1 across all 8 verses. TOTAL DSS LACUNA: No Dead Sea Scrolls or Masada biblical manuscripts preserve Leviticus 12; ancient witness cross-checking relies strictly on MT (WLC), Swete LXX (Codex Vaticanus), and Samaritan Pentateuch (SP). First of 2× H3068 tokens."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LEV-12-P1",
+      "is_poetry": false,
+      "analytical": "“Speak to [the] sons of Israel, saying, ‘When a woman produces-seed [conceives] and bears a male, then she shall be unclean seven days; as [in the] days of [the] impurity [menstrual-separation] of her indisposition [monthly-period] she shall be unclean.",
+      "literary": "“Speak to the people of Israel: ‘If a woman conceives and bears a male child, then she shall be unclean seven days; as at the time of her menstrual impurity she shall be unclean.",
+      "dynamic": "“Speak to the Israelites and tell them, ‘When a woman conceives and gives birth to a son, she will be ceremonially unclean for seven days, just as she is unclean during her monthly period.",
+      "exegetical_note": "Hiphil yiqtol תַזְרִיעַ (זָרַע H2232, lit. ‘produces seed / conceives’—echoing botanical fruitfulness in Gen 1:11–12; Swete LXX passive σπερματισθῇ ‘receives seed / conceives’) followed by Qal weqatal וְיָלְדָה זָכָר (‘and bears a male’) launches the casuistic rule. THEOLOGICAL CLARIFICATION: Childbirth fulfills God’s creation blessing (Gen 1:28) and entails ZERO moral sin; rather, significant postpartum blood loss places the mother in temporary seven-day ceremonial impurity (וְטָמְאָה שִׁבְעַת יָמִים) parallel to ordinary menstruation (כִּימֵי נִדַּת דְּוֺתָהּ, locked נִדָּה H5079 ‘menstrual impurity’ + Qal infinitive construct of דָּוָה H1738 ‘be unwell / menstruate’; Swete LXX τοῦ χωρισμοῦ τῆς ἀφέδρου αὐτῆς; cf. 15:19–24), because blood embodies life departing the body. Swete LXX expands לֵאמֹר (‘saying’) to καὶ ἐρεῖς πρὸς αὐτούς (‘and you shall say to them’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LEV-12-P1",
+      "is_poetry": false,
+      "analytical": "And on the eighth day [the] flesh of his foreskin shall be circumcised.",
+      "literary": "On the eighth day the flesh of his foreskin shall be circumcised.",
+      "dynamic": "On the eighth day, the boy’s foreskin must be circumcised.",
+      "exegetical_note": "Niphal yiqtol יִמּוֹל (מוּל H4135, ‘shall be circumcised’; Swete LXX active περιτεμεῖ ‘shall circumcise’) governs בְּשַׂר עָרְלָתוֹ (‘the flesh of his foreskin,’ בָּשָׂר H1320 + עׇרְלָה H6190). Directly reaffirms the Abrahamic covenant sign prescribed in Gen 17:12 (fulfilled for John the Baptist in Luke 1:59 and for Jesus in Luke 2:21). Positioned immediately after the mother’s seven days of primary uncleanness (v. 2), the eighth-day rite marks a new beginning as the newborn son is formally brought into Israel’s covenant community."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LEV-12-P1",
+      "is_poetry": false,
+      "analytical": "And thirty days and three days she shall remain [continue] in [the] blood [pl.] of purification; any holy-thing she shall not touch, and into the sanctuary she shall not enter, until [the] completing of [the] days of her purification.",
+      "literary": "Then she shall continue for thirty-three days in the blood of purification; she shall not touch any holy thing, nor come into the sanctuary, until the days of her purification are completed.",
+      "dynamic": "Then the mother must wait thirty-three more days to be purified from her bleeding. She must not touch anything sacred or enter the sanctuary until the days of her purification are over.",
+      "exegetical_note": "OSHB OVERRIDE: Both occurrences of טָהֳרָה (H2893, ‘purification / cleansing’) include misleading ‘menstruation’ in automated OSHB glosses. Following the initial seven days (v. 2), the mother enters a milder thirty-three-day stage (totaling 7 + 33 = 40 days) described by Qal yiqtol תֵּשֵׁב בִּדְמֵי טָהֳרָה (‘she shall remain in the blood [pl.] of purification’): during this convalescent period of diminishing lochial bleeding she is no longer contagious to family or household items, being restricted solely from touching consecrated things (בְּכָל־קֹדֶשׁ, locked H6944) or entering the sanctuary (הַמִּקְדָּשׁ H4720). TWO MAJOR SWETE LXX DIVERGENCES: (1) Swete LXX inverts MT’s positive דְּמֵי טָהֳרָה (‘blood of purification’) into ἐν αἵματι ἀκαθάρτῳ αὐτῆς (‘in her unclean blood’); and (2) Swete Codex Vaticanus (B) preserves a famous Greek scribal slip παντὸς ἀγγίου (‘any vessel’) for original παντὸς ἁγίου (‘any holy thing,’ translating MT בְּכָל־קֹדֶשׁ)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LEV-12-P1",
+      "is_poetry": false,
+      "analytical": "But if a female she bears, then she shall be unclean two-weeks as [in] her menstrual-impurity; and sixty days and six days she shall remain [continue] in [upon] [the] blood [pl.] of purification.",
+      "literary": "But if she bears a female child, then she shall be unclean two weeks, as in her menstrual impurity; and she shall continue for sixty-six days in the blood of purification.",
+      "dynamic": "If she gives birth to a daughter, she will be ceremonially unclean for two weeks, just as during her monthly period, and then she must wait sixty-six more days to be purified from her bleeding.",
+      "exegetical_note": "TWO OSHB OVERRIDES: עַל (H5921, here ‘in / concerning’ parallel to בְּ in v. 4) prints ‘forasmuch as,’ and טָהֳרָה (H2893, ‘purification’) includes ‘menstruation.’ For a female child (נְקֵבָה H5347), both stages are doubled: dual שְׁבֻעַיִם (שָׁבוּעַ H7620, ‘two weeks’ = 14 days; Swete LXX δὶς ἑπτὰ ἡμέρας ‘twice seven days’) of primary menstrual-like impurity (כְּנִדָּתָהּ, locked H5079) plus sixty-six days in דְּמֵי טָהֳרָה (totaling 14 + 66 = 80 days). Leviticus states no explicit rationale for the doubled interval—scholarly proposals range from the newborn daughter’s own future potential for menstrual and childbearing blood to the absence of eighth-day circumcision—yet notably vv. 6–8 prescribe the exact same purification offering for both son and daughter. SWETE LXX DIVERGENCE: Swete LXX again renders דְּמֵי טָהֳרָה as ἐν αἵματι ἀκαθάρτῳ αὐτῆς (‘in her unclean blood’), matching v. 4."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LEV-12-P1",
+      "is_poetry": false,
+      "analytical": "And at [the] completing of [the] days of her purification, for a son or for a daughter, she shall bring a lamb, a son of its year [a year old], for a burnt-offering, and a young-pigeon [son of a dove] or a turtledove for a sin-offering [purification-offering], to [the] entrance of [the] tent of meeting, to the priest.",
+      "literary": "And when the days of her purification are completed, whether for a son or for a daughter, she shall bring to the priest at the entrance of the tent of meeting a lamb a year old for a burnt offering, and a young pigeon or a turtledove for a sin offering.",
+      "dynamic": "When the days of her purification for a son or a daughter are completed, she must bring to the priest at the entrance of the tent of meeting a year-old lamb for a burnt offering and a young pigeon or a turtledove for a purification offering.",
+      "exegetical_note": "THREE OSHB OVERRIDES: Both occurrences of conjunction אוֹ (H176, ‘or’) print erroneous homograph gloss ‘desire,’ and טָהֳרָהּ (H2893, ‘her purification’) includes ‘menstruation.’ KEY CULTIC LOCKS: Combines locked עֹלָה (H5930, ‘burnt offering’)—a year-old lamb (כֶּבֶשׂ בֶּן־שְׁנָתוֹ, lit. ‘son of its year’; Swete LXX adds ἄμωμον ‘unblemished’)—with locked חַטָּאת (H2403, ‘sin-offering [purification-offering]’ in OAV, ‘sin offering’ in OLV, and ‘purification offering’ in ODV)—a single young pigeon (בֶן־יוֹנָה, H1121 + H3123) or turtledove (תֹר H8449)—brought to the priest at the entrance of the locked tent of meeting (אֹהֶל־מוֹעֵד, H168 + H4150; Swete LXX σκηνῆς τοῦ μαρτυρίου). Requiring a חַטָּאת after normal childbirth decisively demonstrates that חַטָּאת purifies ritual impurity without implying moral transgression."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LEV-12-P1",
+      "is_poetry": false,
+      "analytical": "And he shall bring it near before [the face of] YHWH and make-atonement for her, and she shall be clean from [the] fountain [flow] of her blood [pl.]. This [is the] instruction [law] of the one giving birth, for the male or for the female.",
+      "literary": "And he shall offer it before Yahweh and make atonement for her; then she shall be clean from the flow of her blood. This is the law for a woman who bears a child, whether male or female.",
+      "dynamic": "The priest will offer it before Yahweh and make atonement for her, and then she will be ceremonially clean from her flow of blood. This is the law for a woman who gives birth to a son or a daughter.",
+      "exegetical_note": "TWO OSHB OVERRIDES: עָלֶיהָ (H5921, ‘for her’) prints ‘forasmuch as,’ and אוֹ (H176, ‘or’) prints ‘desire.’ Hiphil weqatal וְהִקְרִיבוֹ (קָרַב H7126 + collective 3ms suffix ‘it,’ referring to the combined offering; Swete LXX omits the pronoun and inserts explicit subject ὁ ἱερεύς ‘the priest’) followed by locked Piel וְכִפֶּר עָלֶיהָ (כָּפַר H3722, ‘make atonement for her’) restores the mother to full cultic purity (Qal weqatal וְטָהֲרָה, טָהֵר H2891; Swete LXX makes the priest the active subject: καὶ καθαριεῖ αὐτήν ‘and he shall cleanse her’). Concrete phrase מִמְּקֹר דָּמֶיהָ (‘from the fountain / flow of her blood [pl.],’ מָקוֹר H4726; Swete LXX ἀπὸ τῆς πηγῆς τοῦ αἵματος αὐτῆς) later echoes directly in Mark 5:29. Notice that the summary subscription זֹאת תּוֹרַת הַיֹּלֶדֶת (‘This is the instruction [law] of the one giving birth,’ locked תּוֹרָה H8451) stands directly before the compassionate poor-family appendix in v. 8. Second and final H3068 token (יְהוָה) in ch. 12."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LEV-12-P1",
+      "is_poetry": false,
+      "analytical": "And if her hand does not find [the] sufficiency of a lamb, then she shall take two turtledoves or two young-pigeons [sons of a dove], one for a burnt-offering and one for a sin-offering [purification-offering]; and the priest shall make-atonement for her, and she shall be clean.’”",
+      "literary": "And if she cannot afford a lamb, then she shall take two turtledoves or two young pigeons, one for a burnt offering and one for a sin offering; and the priest shall make atonement for her, and she shall be clean.’”",
+      "dynamic": "But if she cannot afford a lamb, she is to bring two turtledoves or two young pigeons—one for a burnt offering and the other for a purification offering. Then the priest will make atonement for her, and she will be clean.’”",
+      "exegetical_note": "TWO OSHB OVERRIDES: אוֹ (H176, ‘or’) prints ‘desire,’ and עָלֶיהָ (H5921, ‘for her’) prints ‘forasmuch as.’ Idiomatic אִם־לֹא תִמְצָא יָדָהּ דֵּי שֶׂה (lit. ‘if her hand does not find the sufficiency of a lamb / sheep,’ דַּי H1767 + שֶׂה H7716; Swete LXX μὴ εὑρίσκῃ ἡ χεὶρ αὐτῆς τὸ ἱκανὸν εἰς ἀμνόν) mirrors the graduated economic grace of 5:7, 11 and 14:21–22, allowing poor mothers to substitute two turtledoves (שְׁתֵּי־תֹרִים) or two young pigeons (שְׁנֵי בְּנֵי יוֹנָה)—one for a burnt offering (עֹלָה) and one for a purification offering (חַטָּאת, rendered with default masculine אֶחָד ... וְאֶחָד in MT; Swete LXX feminine μίαν ... καὶ μίαν). CANONICAL NEW TESTAMENT FULFILLMENT (LUKE 2:22–24): Luke 2:22–24 directly cites this humble two-bird provision (ζεῦγος τρυγόνων ἢ δύο νεοσσοὺς περιστερῶν, blending LXX 5:11 and 12:8) when Mary and Joseph presented the infant Jesus in the Jerusalem temple forty days after his birth, underscoring the modest economic circumstances of the holy family. Closes the nested divine quotation opened in 12:2."
+    }
+  ]
+}

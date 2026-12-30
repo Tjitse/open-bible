@@ -1,0 +1,401 @@
+{
+  "book_code": "JER",
+  "book_name": "Jeremiah",
+  "chapter": 31,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JER-31-P1",
+      "title": "Everlasting Love and the Joyful Return of Israel",
+      "start_verse": 1,
+      "end_verse": 14
+    },
+    {
+      "id": "JER-31-P2",
+      "title": "Rachel’s Weeping, Ephraim’s Repentance, and a New Thing on Earth",
+      "start_verse": 15,
+      "end_verse": 22
+    },
+    {
+      "id": "JER-31-P3",
+      "title": "Judah Restored, Watchful Planting, and Individual Responsibility",
+      "start_verse": 23,
+      "end_verse": 30
+    },
+    {
+      "id": "JER-31-P4",
+      "title": "The Promise of the New Covenant",
+      "start_verse": 31,
+      "end_verse": 34
+    },
+    {
+      "id": "JER-31-P5",
+      "title": "The Fixed Order of Creation and the Rebuilt Holy City",
+      "start_verse": 35,
+      "end_verse": 40
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JER-31-P1",
+      "is_poetry": false,
+      "analytical": "“At that time—declaration of YHWH—I will be for God to all [the] clans [families] of Israel, and they themselves will be to me for a people.”",
+      "literary": "“At that time—declares Yahweh—I will be the God of all the clans of Israel, and they will be my people.”",
+      "dynamic": "“At that time, declares Yahweh, I will be the God of all the families of Israel, and they will be my people.”",
+      "exegetical_note": "Directly linked to 30:24 (‘in the latter days’) without an intervening paragraph break and closed by a Masoretic setumah (MT ch. 31 = Swete LXX Jer.38:1–40, here Jer.38:1). Reaffirms the bilateral covenant formula of 30:22 for כֹל מִשְׁפְּחוֹת יִשְׂרָאֵל (‘all the clans/families of Israel’, H4940; Swete LXX singular τῷ γένει Ἰσραήλ ‘to the race of Israel’), embracing all twelve tribes."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JER-31-P1",
+      "is_poetry": true,
+      "analytical": "Thus says YHWH:\n“He found grace [favor] in the wilderness,\n[the] people of survivors of [the] sword;\ngoing to give-rest-to him, Israel!”",
+      "literary": "Thus says Yahweh:\n“A people spared from the blade\nreceived favor across the wilderness,\nas Israel walked toward his rest.”",
+      "dynamic": "This is what Yahweh says:\n“The people who survived the sword\nfound grace out in the wilderness,\nwhen Israel went in search of rest.”",
+      "exegetical_note": "Preceded by a Masoretic setumah, launches the lyrical restoration poems of ch. 31 (vv. 2–22). Recalls both the original Exodus wilderness grace (Exod 33:12–17; Num 10:33) and the coming second exodus of עַם שְׂרִידֵי חָרֶב (‘the people who survived the sword’, שָׂרִיד I H8300, 28× OT, 4× in Jeremiah) finding חֵן I (‘grace/favor’, H2580, sole occurrence in Jeremiah!) בַּמִּדְבָּר (‘in the wilderness’, מִדְבָּר II H4057b). The closing infinitive clause הָלוֹךְ לְהַרְגִּיעוֹ יִשְׂרָאֵל uses Hiphil רָגַע II (‘give rest to / repose’, H7280b, 6× OT, 3× in Jeremiah—contrasting with homograph רָגַע I ‘stir up’ in v. 35!). Swete LXX (Jer.38:2) misreads חֵן (‘grace’) as חֹם (‘warmth’), rendering Εὗρον θερμὸν ἐν ἐρήμῳ (‘I found warmth in the desert’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JER-31-P1",
+      "is_poetry": true,
+      "analytical": "From afar YHWH appeared to me:\n“And [with] a love of eternity I have loved you;\ntherefore I have drawn you [extended to you] steadfast-love!",
+      "literary": "Yahweh appeared to him from afar:\n“With an undying love I have loved you;\ntherefore I have drawn you in steadfast love.",
+      "dynamic": "Yahweh appeared to them from afar, saying:\n“My love for you endures forever;\nthat is why I keep drawing you close with unfailing love.",
+      "exegetical_note": "Pivots on one of the tenderest declarations in Scripture. Line 1 reads 1cs לִי (‘to me’, MT—either Israel/the prophet speaking), whereas Swete LXX (Jer.38:3 ὤφθη αὐτῷ ‘appeared to him’) reads 3ms לוֹ (harmonizing with ‘Israel’ in v. 2; the Analytical tier preserves MT ‘to me’, while the Literary and Dynamic tiers smooth the speaker transition seamlessly from v. 2). Yahweh’s reply pairs cognate אַהֲבַת עוֹלָם אֲהַבְתִּיךְ (‘with an everlasting love I have loved you’, H160 [40× OT, 3× in Jeremiah]) with Qal מְשַׁכְתִּיךְ חָסֶד (מָשַׁךְ H4900 [36× OT, 2× in Jeremiah] + חֶסֶד I H2617a), spanning both ‘drawn you with steadfast love’ (Swete LXX εἵλκυσά σε εἰς οἰκτείρημα) and ‘prolonged/continued steadfast love to you’ (cf. Ps 36:11 [EV 36:10])."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JER-31-P1",
+      "is_poetry": true,
+      "analytical": "Again I will build you, and you will be-rebuilt,\nO virgin Israel!\nAgain you will adorn-yourself [with] your tambourines,\nand you will go-forth in [the] dance of those-making-merry!",
+      "literary": "Once more I will build you up, and rebuilt you will stand,\nO virgin Israel!\nOnce more you will deck yourself with timbrels\nand step out in the joyous ring of dancers.",
+      "dynamic": "Once again I will rebuild you, and you will stand restored,\nO virgin Israel!\nOnce again you will pick up your tambourines\nand step out into the joyful dance of celebration.",
+      "exegetical_note": "Opens a joyous threefold עוֹד (‘Again!’, vv. 4, 4, 5) reversing Jeremiah’s earlier dirges over בְּתוּלַת יִשְׂרָאֵל (‘virgin Israel’, cf. 18:13; Amos 5:2). Combines rare Qal תַּעְדִּי (‘adorn yourself with’, עָדָה II H5710b, 8× OT, 2× in Jeremiah, distinct from עָדָה I ‘pass on’), תֻפַּיִךְ (‘your tambourines’, H8596, 17× OT, sole occurrence in Jeremiah, recalling Miriam’s Exodus victory dance in Exod 15:20!), and בִּמְחוֹל מְשַׂחֲקִים (‘in the dance of those making merry’, מָחוֹל H4234 [6× OT, 2× in Jeremiah: here and v. 13] + Piel שָׂחַק H7832 [36× OT, 3× in Jeremiah]; Swete LXX Jer.38:4 renders בִּמְחוֹל as μετὰ συναγωγῆς ‘with an assembly’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JER-31-P1",
+      "is_poetry": true,
+      "analytical": "Again you will plant vineyards\non [the] mountains of Samaria;\nplanters will plant\nand put-to-common-use [enjoy-the-fruit]!",
+      "literary": "Once more you will lay out vineyards\nalong Samaria’s heights;\nthose who plant them\nwill gather and enjoy their yield.",
+      "dynamic": "Once again you will plant vineyards\non the hillsides of Samaria;\nthe farmers who plant them\nwill stay to enjoy the harvest!",
+      "exegetical_note": "Reverses the classic covenant curse of Deut 28:30 (‘you will plant a vineyard, yet you will not enjoy its fruit [חִלֵּל]’) across the ruined northern hills of Samaria (בְּהָרֵי שֹׁמְרוֹן). Prophetic perfects נָטְעוּ … וְחִלֵּלוּ employ technical Torah terminology: Piel חָלַל III (‘put to common use / deconsecrate’, H2490c, per Lev 19:23–25 and Deut 20:6, where a new vineyard’s fruit becomes free for ordinary enjoyment in its fifth year—proving lasting peace!). Swete LXX (Jer.38:5) reads חִלֵּלוּ as הַלְלוּ, rendering φυτεύσατε καὶ αἰνέσατε (‘plant and praise’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JER-31-P1",
+      "is_poetry": true,
+      "analytical": "For there-is a day [when] watchmen will call\nin [the] hill-country of Ephraim:\n‘Arise, and let us go-up [to] Zion,\nto YHWH our God!’”",
+      "literary": "For a day waits when sentinels will cry aloud\nacross Ephraim’s highlands:\n‘Rise, and let us ascend to Zion,\nto Yahweh our God!’”",
+      "dynamic": "For the day is coming when watchmen will shout\nfrom the hill country of Ephraim:\n‘Come, let us climb up to Zion,\nto worship Yahweh our God!’”",
+      "exegetical_note": "Closes the opening stanza before a Masoretic petuchah with breathtaking northern-southern reconciliation: נֹצְרִים (‘watchmen / vineyard guards’, נָצַר I H5341) in Ephraim—the heartland of the schismatic northern kingdom (1 Kgs 12:26–33)—summon pilgrims to reunite at Jerusalem’s sanctuary (קוּמוּ וְנַעֲלֶה צִיּוֹן אֶל־יְהוָה אֱלֹהֵינוּ, echoing Isa 2:3; Mic 4:2; Swete LXX Jer.38:6 reads 2mp imperative ἀνάβητε ‘go up’ instead of MT 1cp cohortative וְנַעֲלֶה)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JER-31-P1",
+      "is_poetry": true,
+      "analytical": "For thus says YHWH:\n“Ring-out [sing] for Jacob [with] gladness,\nand shout-aloud at [the] head of the nations!\nMake-heard, praise, and say,\n‘Save, YHWH, your people, the remnant of Israel!’",
+      "literary": "For thus says Yahweh:\n“Burst into glad song for Jacob,\nshout triumphantly at the crest of the nations;\nlet praise ring out as you proclaim:\n‘Deliver your people, Yahweh, the remnant of Israel!’",
+      "dynamic": "For this is what Yahweh says:\n“Sing aloud with joy for Jacob,\nand shout for the foremost of the nations!\nLet your praise ring out and declare,\n‘Yahweh, rescue your people, the remnant of Israel!’",
+      "exegetical_note": "Preceded by a Masoretic petuchah, punctuated by a WLC paseq, and containing two occurrences of H3068 (יְהוָה). Summons cosmic joy via four brisk imperatives—רָנּוּ (‘give a ringing cry’, רָנַן H7442b), צַהֲלוּ (‘shout/neigh loudly’, צָהַל H6670, 9× OT, 3× in Jeremiah; Swete LXX Jer.38:7 literally χρεμετίσατε ‘neigh’), הַשְׁמִיעוּ (‘proclaim’), and הַלְלוּ (‘praise’)—for Jacob, acclaimed בְּרֹאשׁ הַגּוֹיִם (‘at the head / chief of the nations’). Crucially, MT points הוֹשַׁע as a Hiphil imperative prayer (‘Save, Yahweh, your people!’), whereas Swete LXX vocalizes it as a past statement Ἔσωσεν Κύριος τὸν λαὸν αὐτοῦ (‘The Lord has saved his people’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JER-31-P1",
+      "is_poetry": true,
+      "analytical": "Behold me bringing them from [the] land of [the] north,\nand I will gather them from [the] farthest-parts of [the] earth;\namong them [the] blind and [the] lame,\n[the] pregnant-woman and [the] woman-in-labor together—\na great assembly they will return here!",
+      "literary": "Look, I lead them home from the northern land\nand assemble them from earth’s remotest edges—\nblind and lame walking side by side,\nexpectant mother and birthing mother together;\na vast throng returning to this place.",
+      "dynamic": "Watch! I am bringing them home from the land of the north\nand gathering them from the farthest corners of the earth.\nAmong them will be the blind and the lame,\npregnant women and mothers in labor all together—\na vast crowd returning home!",
+      "exegetical_note": "Reverses Jeremiah’s dark motif of ‘the foe from the north’ (1:14; 4:6; 6:1) into a triumphant homecoming מֵאֶרֶץ צָפוֹן (‘from the land of the north’, צָפוֹן I H6828) and מִיַּרְכְּתֵי־אָרֶץ (‘from the farthest recesses of the earth’, H3411, 28× OT, 4× in Jeremiah). Tenderly highlights the most vulnerable travelers—עִוֵּר וּפִסֵּחַ (‘blind and lame’, H5787 + H6455, both sole occurrences in Jeremiah!) and הָרָה וְיֹלֶדֶת (‘pregnant and giving birth’, הָרֶה II H2030a)—all carried safely home. Strikingly, Swete LXX (Jer.38:8) misread בָּם עִוֵּר וּפִסֵּחַ as בְּמוֹעֵד פֶּסַח, rendering ἐν ἑορτῇ φάσεκ (‘at the feast of Passover’)!"
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JER-31-P1",
+      "is_poetry": true,
+      "analytical": "With weeping they will come,\nand with supplications [consolations] I will lead them;\nI will guide them to streams of water, on a level [straight] way in which they will not stumble—\nfor I have become to Israel for a father, and Ephraim, my firstborn [is] he!”",
+      "literary": "Tears will mark their homecoming,\nand amid gentle entreaty I will guide them;\nI will conduct them by flowing brooks along a level road free of stumbling—\nfor to Israel I am a father, and Ephraim is my firstborn.”",
+      "dynamic": "They will come home weeping tears of joy,\nand as they pray, I will lead them gently along.\nI will guide them beside quiet streams of water, along a smooth road where they will never stumble,\nfor I am Israel’s Father, and Ephraim is my firstborn son.”",
+      "exegetical_note": "Closes the northern-homecoming oracle before a Masoretic setumah with deep Exodus echoes (Exod 4:22 ‘Israel is my firstborn son’; Isa 35:8; 49:10). Pairs בִּבְכִי (‘with weeping’—either penitent tears or tears of overwhelming relief) with וּבְתַחֲנוּנִים (‘and with supplications/pleas for grace’, H8469, 18× OT, 2× in Jeremiah; Swete LXX Jer.38:9 ἐν παρακλήσει ‘with consolation’, reading נַחֻמִים) and two Hiphil leading verbs—אוֹבִילֵם (יָבַל H2986, 18× OT, 2× in Jeremiah) and אוֹלִיכֵם (הָלַךְ)—beside נַחֲלֵי מַיִם (‘streams/wadis of water’, נַחַל I H5158a)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JER-31-P1",
+      "is_poetry": true,
+      "analytical": "Hear [the] word of YHWH, O nations,\nand declare [it] in the coastlands from afar;\nand say, “The one scattering Israel will gather him,\nand will keep [guard] him like a shepherd [guards] his flock!”",
+      "literary": "Listen, O nations, to Yahweh’s word,\nand announce it across the far sea-coasts:\n“The One who dispersed Israel will draw him back,\nguarding him as a shepherd keeps his flock.”",
+      "dynamic": "Listen to the word of Yahweh, you nations,\nand proclaim it across the distant coastlands:\n“The one who scattered Israel will gather them back,\nand watch over them like a shepherd caring for his flock!”",
+      "exegetical_note": "Preceded by a Masoretic setumah, calls the whole Gentile world—בָאִיִּים מִמֶּרְחָק (‘in the distant coastlands/islands’, אִי I H339 [36× OT, 4× in Jeremiah] + מֶרְחָק H4801 [17× OT, 5× in Jeremiah])—to witness Yahweh’s shepherd faithfulness (כְּרֹעֶה עֶדְרוֹ, רָעָה I H7462b + עֵדֶר I H5739; cf. Isa 40:11; Ezek 34:11–16; Swete LXX Jer.38:10 Ὁ λικμήσας ‘the one who winnowed’ for Piel מְזָרֵה H2219 ‘scattering’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JER-31-P1",
+      "is_poetry": true,
+      "analytical": "For YHWH has ransomed Jacob,\nand redeemed him from [the] hand of [one] stronger than he!",
+      "literary": "For Yahweh has paid Jacob’s ransom,\nbuying him free from the grasp of a mightier foe.",
+      "dynamic": "For Yahweh has ransomed Jacob\nand rescued him from the grip of a stronger enemy!",
+      "exegetical_note": "Couples Israel’s two premier liberation verbs in prophetic perfects: פָדָה (‘ransomed/liberated’, H6299; Deut 7:8) and וּגְאָלוֹ (‘and acted as kinsman-redeemer for him’, גָּאַל I H1350a, 103× OT, only 2× in Jeremiah [here and 50:34]!), snatching Jacob מִיַּד חָזָק מִמֶּנּוּ (‘from the hand of one stronger than he’, echoing Ps 35:10; Swete LXX Jer.38:11 plural στερεωτέρων αὐτοῦ)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JER-31-P1",
+      "is_poetry": true,
+      "analytical": "And they will come and sing-aloud on [the] height of Zion,\nand they will stream [be-radiant] to [the] goodness of YHWH—\nover grain, and over new-wine, and over fresh-oil, and over [the] young of flock and herd;\nand their soul [life] will be like a watered garden,\nand they will not again languish anymore!",
+      "literary": "They will ascend Zion’s ridge with ringing song,\nbeaming at the bounty of Yahweh—\nrich grain, fresh vintage, gleaming oil, and the offspring of flock and herd;\ntheir very soul will thrive like an irrigated garden,\nand never again will they waste away.",
+      "dynamic": "They will arrive shouting for joy on the heights of Zion,\nstreaming together to celebrate Yahweh’s abundant goodness—\nthe grain, the new wine, the fresh olive oil, and the young of the flocks and herds.\nTheir lives will flourish like a well-watered garden,\nand all their sorrow will be gone forever!",
+      "exegetical_note": "Overflows with Deuteronomic land-blessing imagery: the classic agricultural triad דָּגָן … תִּירֹשׁ … יִצְהָר (‘grain … new wine … fresh oil’, H1715 + H8492 + יִצְהָר I H3323, all three sole occurrences in Jeremiah!; cf. Deut 7:13; 11:14; Hos 2:10 [EV 2:8]) crowned by כְּגַן רָוֶה (‘like a watered garden’, רָוֶה H7302, 3× OT, sole occurrence in Jeremiah, echoing Isa 58:11; Swete LXX Jer.38:12 ὥσπερ ξύλον ἔνκαρπον ‘like a fruitful tree’) and rare infinitive לְדַאֲבָה (‘to languish/pine away’, דָּאֵב H1669, 3× OT, 2× in Jeremiah [here and v. 25]). Notice וְנָהֲרוּ (נָהַר I H5102a ‘stream/flow’, 4× OT, 2× in Jeremiah, homophonous with נָהַר II ‘be radiant/beam’—creating a rich double resonance!)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JER-31-P1",
+      "is_poetry": true,
+      "analytical": "“Then [the] virgin will rejoice in [the] dance,\nand young-men and elders together;\nand I will turn their mourning into gladness,\nand I will comfort them and make them glad from their sorrow!",
+      "literary": "“Then maidens will whirl gladly in the dance,\njoined by young men and elders alike;\nI will transform their lament into exultation,\nconsoling them and replacing grief with delight.",
+      "dynamic": "“Then the young women will dance for joy,\nand young men and old men will join in together!\nI will turn their mourning into gladness;\nI will comfort them and replace their grief with joy.",
+      "exegetical_note": "Pivots smoothly into Yahweh’s own first-person voice (vv. 13–14), embracing every generation in festival dance (בְּמָחוֹל, H4234) and reversing Lam 5:15 (‘our dance has turned to mourning’) directly: וְהָפַכְתִּי אֶבְלָם לְשָׂשׂוֹן (‘I will turn their mourning into gladness’, אֵבֶל H60 + שָׂשׂוֹן H8342) and Piel וְנִחַמְתִּים וְשִׂמַּחְתִּים מִיגוֹנָם (‘comfort and gladden them after/out of their sorrow’, יָגוֹן H3015; Swete LXX Jer.38:13 omits וְנִחַמְתִּים and מִיגוֹנָם)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JER-31-P1",
+      "is_poetry": true,
+      "analytical": "And I will saturate [the] appetite [soul] of the priests [with] richness [fatness],\nand my people with my goodness will be-satisfied—declaration of YHWH.”",
+      "literary": "I will drench the priests’ appetite with choice plenty,\nand my people will drink their fill of my bounty—declares Yahweh.”",
+      "dynamic": "I will lavish the priests with an abundance of rich food,\nand my people will be completely satisfied with my goodness, declares Yahweh.”",
+      "exegetical_note": "Closes the joyous Zion-pilgrimage poem before a Masoretic setumah: Piel וְרִוֵּיתִי (‘saturate/drench’, רָוָה H7301, 14× OT, 3× in Jeremiah, echoing v. 12’s ‘watered garden’ רָוֶה!) נֶפֶשׁ הַכֹּהֲנִים דָּשֶׁן (‘the appetite/soul of the priests with choice richness/fatness’, H1880, 15× OT, 2× in Jeremiah—alluding to abundant peace-offering portions in the restored temple; Swete LXX Jer.38:14 adds υἱῶν Λευεί ‘sons of Levi’ and omits נְאֻם־יְהוָה) alongside עַמִּי אֶת־טוּבִי יִשְׂבָּעוּ (‘my people will be satisfied with my goodness’, H2898)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JER-31-P2",
+      "is_poetry": true,
+      "analytical": "Thus says YHWH:\n“A voice in Ramah is-heard—\nlamentation, weeping of bitterness!\nRachel [is] weeping for her children;\nshe refuses to be-comforted for her children, because he-is-not [they are no more]!”",
+      "literary": "Thus says Yahweh:\n“Out of Ramah a cry resounds—\nwailing and weeping most bitter.\nRachel mourns aloud over her children;\nshe will not accept comfort for her children, for they are gone.”",
+      "dynamic": "This is what Yahweh says:\n“A cry rings out from Ramah—\nbitter sobbing and wrenching grief!\nRachel weeps aloud for her children;\nno comfort can reach her, because they are gone.”",
+      "exegetical_note": "Preceded and followed by Masoretic setumah and punctuated by a WLC paseq. One of the most poignant laments in Scripture: Rachel (רָחֵל II H7354, sole occurrence in Jeremiah, ancestral mother of Joseph/Ephraim and Benjamin) rises weeping at Ramah (רָמָה II H7414, 5 miles north of Jerusalem in Benjamin—the Babylonian deportation staging point in 40:1, near her northern tomb tradition in 1 Sam 10:2; contrast Gen 35:19 Bethlehem). Notice the poignant collective singular suffix in כִּי אֵינֶנּוּ (‘because he [each child / Israel] is no more’, אֵין II H369) and בְּכִי תַמְרוּרִים (‘bitter weeping’, תַּמְרוּר I H8563, 3× OT, 2× in Jeremiah—creating a profound pun with homograph תַּמְרוּר II ‘signposts’ in v. 21!). Cited famously in Matt 2:18 (SR-GNT: Φωνὴ ἐν Ῥαμὰ ἠκούσθη, κλαυθμὸς καὶ ὀδυρμὸς πολύς, Ῥαχὴλ κλαίουσα τὰ τέκνα αὐτῆς, καὶ οὐκ ἤθελεν παρακληθῆναι, ὅτι οὐκ εἰσίν), which aligns closer to MT’s מֵאֲנָה לְהִנָּחֵם (‘refused to be comforted’, παρακληθῆναι) than Swete LXX Jer.38:15 (οὐκ ἤθελεν παύσασθαι ‘would not cease’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JER-31-P2",
+      "is_poetry": true,
+      "analytical": "Thus says YHWH:\n“Hold-back your voice from weeping\nand your eyes from tears!\nFor there-is a reward for your work—declaration of YHWH—\nand they will return from [the] land of [the] enemy!",
+      "literary": "Thus says Yahweh:\n“Restrain your voice from crying\nand hold your eyes back from tears,\nfor your labor has its reward—declares Yahweh—\nand they will return from enemy soil.",
+      "dynamic": "Yet this is what Yahweh says:\n“Dry your tears\nand hold back the sound of your weeping,\nfor all your labor will be rewarded, declares Yahweh,\nand your children will come home from the land of the enemy!",
+      "exegetical_note": "Preceded by a Masoretic setumah, punctuated by a WLC paseq, and containing two occurrences of H3068 (יְהוָה; Swete LXX Jer.38:16 omits נְאֻם־יְהוָה). Yahweh tenderly answers Rachel’s inconsolable grief (v. 15) with Qal imperative מִנְעִי (‘hold back/restrain’, מָנַע H4513) and the pledge of שָׂכָר לִפְעֻלָּתֵךְ (‘a reward/wages for your work/labor’, שָׂכָר I H7939 + פְּעֻלָּה H6468, both sole occurrences in Jeremiah!), guaranteeing return from exile."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JER-31-P2",
+      "is_poetry": true,
+      "analytical": "And there-is hope for your future [outcome]—declaration of YHWH—\nand children will return to their border [territory]!”",
+      "literary": "Hope awaits your coming days—declares Yahweh—\nand your children will come home to their own border.”",
+      "dynamic": "There is real hope for your future, declares Yahweh—\nyour children will come back to their own homeland!”",
+      "exegetical_note": "Closes Yahweh’s comfort to Rachel before a Masoretic setumah, directly echoing the celebrated phrase of 29:11 with תִּקְוָה לְאַחֲרִיתֵךְ (‘hope for your future/outcome’, תִּקְוָה II H8615b, 32× OT, only 2× in Jeremiah [29:11 and here] + אַחֲרִית H319) and promising וְשָׁבוּ בָנִים לִגְבוּלָם (‘and children will return to their own territory’). Swete LXX (Jer.38:17) drastically compresses the verse to four words: μόνιμον τοῖς σοῖς τέκνοις (‘a lasting place for your children’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JER-31-P2",
+      "is_poetry": true,
+      "analytical": "“Hearing I have heard Ephraim bemoaning-himself:\n‘You have disciplined me, and I was disciplined,\nlike a calf not trained!\nTurn me back and let me return, for you [are] YHWH my God!",
+      "literary": "“I have plainly heard Ephraim rocking in grief:\n‘You struck me with correction, and corrected I was—\na young bull never broken to the yoke.\nTurn me back so I may return, for you are Yahweh my God.",
+      "dynamic": "“I have clearly heard Ephraim grieving to himself:\n‘You disciplined me hard, and I took the correction,\nlike a stubborn calf untrained for the yoke.\nBring me back to yourself so that I may return, for you are Yahweh my God!",
+      "exegetical_note": "Preceded by a Masoretic setumah, shifts from Rachel’s tears to Yahweh eavesdropping on her son Ephraim’s penitence (vv. 18–20). Infinitive absolute + finite verb שָׁמוֹעַ שָׁמַעְתִּי (‘I have surely heard’) catches Ephraim Hithpolel מִתְנוֹדֵד (‘swaying in grief / bemoaning himself’, נוּד H5110, 24× OT, 11× in Jeremiah; Swete LXX Jer.38:18 ὀδυρομένου). Ephraim confesses his past untamed rebellion (כְּעֵגֶל לֹא לֻמָּד ‘like an untrained calf’, H5695) and prays the classic prayer of grace-enabled repentance—Hiphil + Qal cohortative הֲשִׁיבֵנִי וְאָשׁוּבָה (‘turn me back that I may return’, שׁוּב H7725; cf. Lam 5:21)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JER-31-P2",
+      "is_poetry": true,
+      "analytical": "For after my turning-away [returning] I relented [repented],\nand after my being-made-to-know I struck upon [the] thigh;\nI was ashamed and also humiliated,\nbecause I bore [the] reproach of my youth.’",
+      "literary": "After my straying, sorrow turned my heart;\nonce insight broke upon me, I beat my thigh.\nShame and deep reproach overwhelmed me,\nfor I carried the stain of my youthful days.’",
+      "dynamic": "After I wandered astray, I truly repented;\nonce I came to my senses, I slapped my thigh in remorse.\nI was filled with shame and humiliation,\nbearing the disgrace of the sins of my youth.’",
+      "exegetical_note": "Deepens Ephraim’s confession via wordplay on שׁוּב: שׁוּבִי can mean either ‘my turning away / straying’ (cf. 3:14, 22; 8:4) or ‘my being turned back / returning’ (answering v. 18; Swete LXX Jer.38:19 reads αἰχμαλωσίας μου ‘my captivity’, taking שְׁבִי), followed by Niphal נִחַמְתִּי (‘I repented/was grieved’, נָחַם H5162) and Niphal הִוָּדְעִי (‘my being brought to know/instructed’). Striking the thigh (סָפַקְתִּי עַל־יָרֵךְ, סָפַק H5606a [9× OT, 2× in Jeremiah] + יָרֵךְ H3409 [sole occurrence in Jeremiah]; cf. Ezek 21:17 [EV 21:12]) is a visceral gesture of shock and remorse over חֶרְפַּת נְעוּרָי (‘the disgrace of my youth’, H5271a)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JER-31-P2",
+      "is_poetry": true,
+      "analytical": "Is Ephraim a dear [precious] son to me,\nor a child of delights?\nFor whenever I speak against him, remembering I still remember him!\nTherefore my inward-parts yearn [roar] for him; having-compassion I will have-compassion on him—declaration of YHWH.”",
+      "literary": "Is Ephraim a treasured son to me,\na child of my delight?\nFor every time I speak against him, I carry him still in remembrance!\nMy inmost heart aches for him; I will surely show him mercy—declares Yahweh.”",
+      "dynamic": "Is Ephraim not still my precious son,\nthe child in whom I take such delight?\nEven when I must speak sternly against him, I still remember him with deep affection!\nMy heart aches with longing for him, and I will surely show him tender mercy, declares Yahweh.”",
+      "exegetical_note": "Closes the Ephraim dialogue before a Masoretic setumah with one of the most moving portraits of divine parental tenderness in the entire Bible (echoing Hos 11:8–9). Features the Hebrew hapax legomenon יַקִּיר (‘precious/dear’, H3357, 1× OT) paired with יֶלֶד שַׁעֲשֻׁעִים (‘child of delights’, H8191, 9× OT, sole occurrence in Jeremiah). Two emphatic infinitive-absolute constructions—זָכֹר אֶזְכְּרֶנּוּ (‘I surely remember him’) and רַחֵם אֲרַחֲמֶנּוּ (‘I will surely show him compassion’, רָחַם H7355)—frame visceral emotional turmoil: הָמוּ מֵעַי לוֹ (literally ‘my inward parts/bowels roar/stir for him’, הָמָה H1993 + מֵעִים H4578; Swete LXX Jer.38:20 softens this to ἔσπευσα ἐπ᾽ αὐτῷ ‘I hastened for him’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JER-31-P2",
+      "is_poetry": true,
+      "analytical": "Set-up for yourself road-markers,\nplace for yourself signposts!\nSet your heart toward the highway,\n[the] road [on which] you went!\nReturn, O virgin Israel;\nreturn to these your cities!",
+      "literary": "Plant cairns along your route;\nraise signposts to mark your track!\nFix your mind on the open highway,\nthe very path you traveled away.\nTurn back, O virgin Israel,\nturn back to these towns of yours!",
+      "dynamic": "Set up road markers along the way;\nput up guideposts for yourself!\nPay close attention to the highway,\nthe very road you walked into exile.\nCome back, O virgin Israel—\ncome back to these towns of yours!",
+      "exegetical_note": "Preceded by a Masoretic setumah and contains the first Masoretic Ketiv/Qere pair in ch. 31: Ketiv הלכתי (archaic 2fs spelling הָלַכְתִּי, cf. 2:20, 33; 3:4–5) vs. Qere הָלָכְתְּ (‘you went’, 2fs Qal qatal, followed in primary tiers). Executes a dazzling lexical transformation of v. 15: Rachel’s בְּכִי תַמְרוּרִים (‘bitter weeping’, תַּמְרוּר I H8563) now turns into the Hebrew hapax legomenon תַּמְרוּרִים (‘signposts / guideposts’, תַּמְרוּר II H8564, 1× OT), paired with rare צִיֻּנִים (‘road-markers / cairns’, H6725, 3× OT, sole occurrence in Jeremiah—even echoing צִיּוֹן ‘Zion’, as Swete LXX Jer.38:21 explicitly reads Στῆσον σεαυτήν, Σειών!) along לַמְסִלָּה (‘the highway’, H4546, sole occurrence in Jeremiah)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JER-31-P2",
+      "is_poetry": true,
+      "analytical": "How long will you turn-hither-and-thither [waver],\nO faithless [wayward] daughter?\nFor YHWH has created a new-thing in the earth:\na female will encompass [surround] a man!",
+      "literary": "How long will you drift back and forth,\nO wayward daughter?\nFor Yahweh has created something new upon the earth:\na woman will surround a man.",
+      "dynamic": "How long will you hesitate and wander,\nO wayward daughter?\nFor Yahweh has created something entirely new on earth:\na woman will shelter and protect a warrior!",
+      "exegetical_note": "Closes the poetic unit before a Masoretic setumah with one of the most celebrated cruces in prophetic literature. Rare Hithpael תִּתְחַמָּקִין (‘turn hither and thither / waver’, חָמַק H2559, 2× OT [Song 5:6 and here], with archaic paragogic nun) addresses הַבַּת הַשּׁוֹבֵבָה (‘the wayward/backsliding daughter’, H7728, 3× OT, 2× in Jeremiah). Crucially, Yahweh’s act uses בָּרָא I (‘create’, H1254a, 53× OT—its sole occurrence in Jeremiah, reserved exclusively for divine creation!) to launch חֲדָשָׁה (‘a new thing’, anticipating בְּרִית חֲדָשָׁה in v. 31): נְקֵבָה תְּסוֹבֵב גָּבֶר (‘a female [H5347, sole occurrence in Jeremiah] encompasses/surrounds [Polel סָבַב H5437] a strong man/warrior [גֶּבֶר I H1397]’). Leading interpretations include: (1) protective encirclement reversing wartime terror (cf. Deut 32:10 Polel יְסֹבְבֶנְהוּ ‘guarded/encircled him’ and 30:6 where every גֶּבֶר trembled like a woman in labor—reflected in the Dynamic tier while the Analytical and Literary tiers preserve the crisp ambiguity); (2) courtship reversal, with repentant Israel pursuing Yahweh her husband; (3) domestic embrace/peace replacing war; and (4) later patristic/messianic readings of the virgin conception. Swete LXX (Jer.38:22) paraphrases broadly: ὅτι ἔκτισεν Κύριος σωτηρίαν εἰς καταφύτευσιν καινήν, ἐν σωτηρίᾳ περιελεύσονται ἄνθρωποι (‘for the Lord created salvation for a new planting; in salvation people will walk about’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JER-31-P3",
+      "is_poetry": false,
+      "analytical": "Thus says YHWH of hosts, God of Israel: “Once-more they will speak this word in [the] land of Judah and in its cities when I turn-back their captivity [restore their fortunes]: ‘May YHWH bless you, O dwelling of righteousness, O mountain of holiness!’",
+      "literary": "Thus says Yahweh of hosts, the God of Israel: “Once more they will speak this word in the land of Judah and in its towns when I restore their fortunes: ‘May Yahweh bless you, O habitation of righteousness, O holy hill!’",
+      "dynamic": "This is what Yahweh of armies, the God of Israel, says: “When I restore their fortunes, people will once again use this blessing in the land of Judah and in its towns: ‘May Yahweh bless you, O home of righteousness, O holy mountain!’",
+      "exegetical_note": "Preceded by a Masoretic setumah and contains two occurrences of H3068 (יְהוָה); transitions from poetry (vv. 2–22) into elevated restoration prose (vv. 23–34), turning now from northern Ephraim to southern Judah and Jerusalem. Quotes a returning pilgrims’ benediction for Zion as נְוֵה־צֶדֶק הַר הַקֹּדֶשׁ (‘dwelling/pasture of righteousness, mountain of holiness’, נָוֶה I H5116a + צֶדֶק H6664; cf. Isa 1:26; Zech 8:3). Swete LXX (Jer.38:23) trims צְבָאוֹת אֱלֹהֵי יִשְׂרָאֵל and turns the wish into a passive doxology: Εὐλογημένος Κύριος ἐπὶ δίκαιον ὄρος τὸ ἅγιον αὐτοῦ."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JER-31-P3",
+      "is_poetry": false,
+      "analytical": "And Judah and all its cities will dwell in it together—farmers and those-who-travel with the flock!",
+      "literary": "Judah and all its towns will dwell there together, farmers and those who wander with their flocks.",
+      "dynamic": "The people of Judah and all its towns will live together there in peace—both farmers and shepherds moving with their flocks.",
+      "exegetical_note": "Paints harmonious rural-urban restoration across Judah: sedentary אִכָּרִים (‘farmers/plowmen’, H406, 7× OT, 3× in Jeremiah) living יַחְדָּו (‘together’, H3162b) alongside pastoralists moving freely with their sheep (וְנָסְעוּ בַּעֵדֶר, נָסַע I H5265 + עֵדֶר I H5739; Swete LXX Jer.38:24 singular ἅμα γεωργῷ, καὶ ἀρθήσεται ἐν ποιμνίῳ)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JER-31-P3",
+      "is_poetry": false,
+      "analytical": "For I have saturated [the] weary soul [life], and every languishing soul [life] I have filled!”",
+      "literary": "For I refresh the weary soul, and every drooping soul I fill with strength.”",
+      "dynamic": "For I will refresh every weary soul and completely satisfy everyone who is faint with hunger.”",
+      "exegetical_note": "Echoes v. 12 and v. 14 directly with prophetic perfects: Hiphil הִרְוֵיתִי (‘I have drenched/refreshed’, רָוָה H7301, 14× OT, 3× in Jeremiah) for נֶפֶשׁ עֲיֵפָה (‘weary/faint life’, H5889, 17× OT, sole occurrence in Jeremiah; Swete LXX Jer.38:25 πᾶσαν ψυχὴν διψῶσαν ‘every thirsty soul’) and Piel מִלֵּאתִי (‘I have filled’) for נֶפֶשׁ דָּאֲבָה (‘languishing life’, דָּאֵב H1669, 3× OT, 2× in Jeremiah [v. 12 and here]; Swete LXX πεινῶσαν ‘hungry’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JER-31-P3",
+      "is_poetry": false,
+      "analytical": "Upon this I awoke and looked, and my sleep was sweet to me.",
+      "literary": "At this I awoke and looked, and my sleep had been sweet to me.",
+      "dynamic": "At this point I woke up and looked around, and my sleep had been deeply refreshing to me.",
+      "exegetical_note": "Closes the vision before a Masoretic setumah with a rare, charming autobiographical vignette from Jeremiah himself (who ordinarily endured bitter sleepless dread over Judah’s doom): Hiphil הֱקִיצֹתִי (‘I awoke’, קוּץ I H6974, 23× OT, 3× in Jeremiah) and Qal עָרְבָה (‘was sweet/pleasant’, עָרַב III H6149, 7× OT, 2× in Jeremiah, distinct from עָרַב II ‘pledge’ in 30:21; Swete LXX Jer.38:26 καὶ ὁ ὕπνος μου ἡδύς μοι ἐγενήθη)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JER-31-P3",
+      "is_poetry": false,
+      "analytical": "“Behold, days [are] coming—declaration of YHWH—when I will sow [the] house of Israel and [the] house of Judah [with] seed of humankind and seed of beast.",
+      "literary": "“Look, days are coming—declares Yahweh—when I will sow the house of Israel and the house of Judah with the seed of humans and the seed of animals.",
+      "dynamic": "“Look, the days are coming, declares Yahweh, when I will plant the house of Israel and the house of Judah with a new harvest of both people and livestock.",
+      "exegetical_note": "Preceded by a Masoretic setumah, launches a series of prose ‘Days are coming’ oracles (vv. 27–30, 31–34, 38–40; Swete LXX Jer.38:27 adds διὰ τοῦτο ‘therefore’ and omits בֵּית twice). Uses agricultural seeding imagery (וְזָרַעְתִּי, זָרַע I H2232; cf. Hos 2:25 [EV 2:23] ‘I will sow her for myself in the land’) to promise repopulation of both human communities and herds across reunited Israel and Judah."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JER-31-P3",
+      "is_poetry": false,
+      "analytical": "And it will come-to-pass, just-as I watched over them to pluck-up, and to tear-down, and to overthrow, and to destroy, and to bring-harm, so I will watch over them to build and to plant—declaration of YHWH.",
+      "literary": "Just as I kept watch over them to uproot and tear down, to pull apart, ruin, and bring harm, so I will keep watch over them to build up and plant—declares Yahweh.",
+      "dynamic": "Just as I watched over them carefully to uproot and tear down, to overthrow, destroy, and bring disaster, so now I will watch over them to rebuild and replant, declares Yahweh.",
+      "exegetical_note": "Directly recalls Jeremiah’s inaugural call vision of the almond branch (שָׁקֵד / שֹׁקֵד ‘watching’, 1:11–12) and sixfold commission (1:10; cf. 18:7–9; 24:6): doubled שָׁקַד (‘watch vigilantly’, H8245, 12× OT, 5× in Jeremiah) pivots from five verbs of demolition (לִנְתוֹשׁ H5428, לִנְתוֹץ, לַהֲרֹס, לְהַאֲבִיד, לְהָרֵעַ [רָעַע H7489a]) to the two enduring verbs of grace—לִבְנוֹת וְלִנְטוֹעַ (‘to build and to plant’). Swete LXX (Jer.38:28) compresses the five destructive verbs to two: καθαιρεῖν καὶ κακοῦν."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JER-31-P3",
+      "is_poetry": false,
+      "analytical": "In those days they will no longer say, ‘Fathers have eaten sour-grapes, and [the] teeth of children are set-on-edge!’",
+      "literary": "In those days they will no longer say, ‘The fathers have eaten sour grapes, and the children’s teeth are set on edge.’",
+      "dynamic": "When those days arrive, people will no longer quote the proverb, ‘The parents ate sour grapes, and the children’s teeth are set on edge.’",
+      "exegetical_note": "Quotes the bitter exilic proverb also refuted at length by Ezekiel (Ezek 18:2), by which Judean exiles fatalistically blamed Manasseh’s or their parents’ sins for their own suffering. Features two rare terms occurring only in Jer 31:29–30 and Ezek 18:2 (plus Job 15:33 / Isa 18:5 for בֹּסֶר and Eccl 10:10 for קָהָה): בֹסֶר (‘unripe/sour grapes’, H1155, 4× OT, 2× in Jeremiah; Swete LXX Jer.38:29 ὄμφακα) and Qal תִּקְהֶינָה (‘are blunted / set on edge’, קָהָה H6949, 4× OT, 2× in Jeremiah; Swete LXX ᾑμωδίασαν)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JER-31-P3",
+      "is_poetry": false,
+      "analytical": "Rather, each-man for his own iniquity will die; every human who eats the sour-grapes—his own teeth will be set-on-edge.”",
+      "literary": "Instead, everyone will die for his own iniquity; whoever eats the sour grapes, his own teeth will be set on edge.”",
+      "dynamic": "Instead, each person will die for his own sin; anyone who eats sour grapes will have his own teeth set on edge.”",
+      "exegetical_note": "Closes the unit before a Masoretic setumah with sharp personal moral accountability (echoing Deut 24:16 and Ezek 18:4, 20), introduced by strong adversative כִּי אִם (H3588b+H518b, ‘rather/instead’; Swete LXX Jer.38:30 ἀλλ᾽ ἢ). By dismantling fatalistic blame-shifting, vv. 29–30 clear the ground for the inward renewal of the New Covenant (vv. 31–34)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "JER-31-P4",
+      "is_poetry": false,
+      "analytical": "“Behold, days [are] coming—declaration of YHWH—when I will cut [make] with [the] house of Israel and with [the] house of Judah a new covenant,",
+      "literary": "“Look, days are coming—declares Yahweh—when I will make a new covenant with the house of Israel and with the house of Judah,",
+      "dynamic": "“Look, the days are coming, declares Yahweh, when I will establish a new covenant with the house of Israel and the house of Judah.",
+      "exegetical_note": "Preceded by a Masoretic setumah, unveils the theological summit of Jeremiah (vv. 31–34) and the sole Old Testament occurrence of the exact phrase בְּרִית חֲדָשָׁה (‘a new covenant’, H1285 + H2319; Swete LXX Jer.38:31 διαθήκην καινήν). Uses the solemn covenant-making verb כָּרַת (‘cut/make’, H3772) for reunited Israel and Judah. Quoted directly in Heb 8:8 (SR-GNT: Ἰδοὺ, ἡμέραι ἔρχονται, λέγει Κύριος, καὶ συντελέσω, ἐπὶ τὸν οἶκον Ἰσραὴλ, καὶ ἐπὶ τὸν οἶκον Ἰούδα, διαθήκην καινήν) and echoed in Jesus’ Last Supper words (Luke 22:20; 1 Cor 11:25) and Paul’s ministry (2 Cor 3:6)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "JER-31-P4",
+      "is_poetry": false,
+      "analytical": "not like the covenant which I cut [made] with their fathers in [the] day of my taking-hold of their hand to bring them out from [the] land of Egypt—my covenant which they themselves broke, though I myself was a husband [master] to them—declaration of YHWH.",
+      "literary": "unlike the covenant I forged with their ancestors on the day I clasped their hand to bring them forth from the land of Egypt—a covenant they themselves shattered, even though I was a husband to them—declares Yahweh.",
+      "dynamic": "It will not be like the covenant I made with their ancestors on the day I took them by the hand to lead them out of the land of Egypt—a covenant they shattered, even though I was a faithful husband to them, declares Yahweh.",
+      "exegetical_note": "Contrasts the new covenant with the Mosaic Sinai covenant (Exod 19–24), warmly remembering how Yahweh took Israel by the hand (הֶחֱזִיקִי בְיָדָם) out of Egypt, yet lamenting that they broke (Hiphil הֵפֵרוּ from פָּרַר I H6565a) that covenant. Contains a celebrated textual/lexical divergence: MT וְאָנֹכִי בָּעַלְתִּי בָם uses Qal בָּעַל (‘be husband/lord/master to’, H1166, 16× OT, 2× in Jeremiah [3:14 and here]), whereas Swete LXX (Jer.38:32 καὶ ἐγὼ ἠμέλησα αὐτῶν ‘and I showed no concern for / disregarded them’)—followed verbatim in Heb 8:9 (SR-GNT: κἀγὼ ἠμέλησα αὐτῶν, λέγει Κύριος)—reflects either a variant Hebrew root בחל (‘loathe/reject’) or the Arabic cognate baʿala (‘be disgusted/weary with’)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "JER-31-P4",
+      "is_poetry": false,
+      "analytical": "For this [is] the covenant which I will cut [make] with [the] house of Israel after those days—declaration of YHWH: I will put [have put] my instruction [Torah] in their inward-part, and upon their heart I will write it; and I will be to them for God, and they themselves will be to me for a people.",
+      "literary": "For this is the covenant I will seal with the house of Israel after those days—declares Yahweh: I will place my law within their inmost being and inscribe it upon their hearts; I will be their God, and they will be my people.",
+      "dynamic": "Rather, this is the covenant I will make with the house of Israel after those days, declares Yahweh: I will place my instruction deep within them and write it directly on their hearts. I will be their God, and they will be my people.",
+      "exegetical_note": "Defines the transformative novelty of the New Covenant—not a different Torah, but the internalization of Yahweh’s singular תּוֹרָתִי (‘my instruction / Torah / law’, H8451) placed בְּקִרְבָּם (‘within their inward part’) and inscribed עַל־לִבָּם (‘upon their heart’, contrasting stone tablets of Exod 31:18 and echoed in 2 Cor 3:3), realizing Deut 6:6 and 30:6 so that the covenant formula (‘I will be their God, and they will be my people’) endures unbreakably! Note prophetic perfect נָתַתִּי (‘I have put / will put’). Swete LXX (Jer.38:33) pluralizes תּוֹרָתִי to νόμους μου (‘my laws’) and translates בְּקִרְבָּם as εἰς τὴν διάνοιαν αὐτῶν (‘into their mind’), followed closely in Heb 8:10 (SR-GNT: διδοὺς νόμους μου εἰς τὴν διάνοιαν αὐτῶν, καὶ ἐπὶ καρδίας αὐτῶν ἐπιγράψω αὐτούς) and with transposed order in Heb 10:16."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "JER-31-P4",
+      "is_poetry": false,
+      "analytical": "And they will no longer teach, each-man his neighbor and each-man his brother, saying, ‘Know YHWH!’—for all of them will know me, from [the] least of them even to [the] greatest of them—declaration of YHWH—for I will forgive their iniquity, and their sin I will remember no more.”",
+      "literary": "No longer will one teach his neighbor or another his brother, saying, ‘Know Yahweh!’—for all of them will know me, from smallest to greatest—declares Yahweh—because I will pardon their guilt, and their sin I will call to mind no more.”",
+      "dynamic": "No longer will anyone have to teach his neighbor or his brother, saying, ‘Come to know Yahweh,’ because every single one of them will already know me, from the least to the greatest, declares Yahweh. For I will forgive their wickedness and never remember their sins again.”",
+      "exegetical_note": "Contains two occurrences of H3068 (יְהוָה) and closes the New Covenant oracle before a Masoretic setumah. Crowns the promise with universal, unmediated knowledge of Yahweh (כִּי־כוּלָּם יֵדְעוּ אוֹתִי, plene spelling כוּלָּם ‘all of them’) grounded in decisive, irrevocable forgiveness: כִּי אֶסְלַח לַעֲוֺנָם וּלְחַטָּאתָם לֹא אֶזְכָּר־עוֹד (‘for I will forgive [סָלַח H5545] their iniquity [עָוֺן H5771], and their sin [חַטָּאת H2403] I will remember no more’). Swete LXX (Jer.38:34) renders אֶסְלַח as ἵλεως ἔσομαι (‘I will be merciful to’) and omits נְאֻם־יְהוָה; both Heb 8:11–12 (v. 12 SR-GNT: Ὅτι ἵλεως ἔσομαι ταῖς ἀδικίαις αὐτῶν, καὶ τῶν ἁμαρτιῶν αὐτῶν οὐ μὴ μνησθῶ ἔτι) and Heb 10:17 (καὶ τῶν ἁμαρτιῶν αὐτῶν, καὶ τῶν ἀνομιῶν αὐτῶν, οὐ μὴ μνησθήσομαι ἔτι) cite this climax to anchor Christ’s once-for-all sacrifice."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "JER-31-P5",
+      "is_poetry": true,
+      "analytical": "Thus says YHWH,\nwho gives [the] sun for light by-day,\n[the] fixed-ordinances of [the] moon and stars for light by-night,\nwho stirs-up the sea so-that its waves roar—YHWH of hosts [is] his name:",
+      "literary": "Thus says Yahweh,\nwho appoints the sun as daylight,\nand the set decrees of moon and stars for light at night,\nwho rouses the sea until its surges thunder—Yahweh of hosts is his name:",
+      "dynamic": "This is what Yahweh says,\nthe one who appoints the sun to give light by day\nand decrees the fixed order of the moon and stars to shine by night,\nwho stirs up the sea so that its waves roar—Yahweh of armies is his name:",
+      "exegetical_note": "Preceded by a Masoretic setumah, punctuated by a WLC paseq, and containing two occurrences of H3068 (יְהוָה). Shifts back into majestic creation poetry (vv. 35–37) guaranteeing Israel’s permanence by cosmic law! Crucially, Swete LXX reorders MT 31:35–37 inside Jer.38: MT 31:35 stands at Swete Jer.38:36, MT 31:36 at Jer.38:37, and MT 31:37 at Jer.38:35! Notice Qal participle רֹגַע (‘stirs up / disturbs’, רָגַע I H7280a—contrasting with homograph רָגַע II ‘give rest’ in v. 2!—and quoting Isa 51:15 רֹגַע הַיָּם וַיֶּהֱמוּ גַלָּיו יְהוָה צְבָאוֹת שְׁמוֹ verbatim; Swete Jer.38:36 reads καὶ κραυγὴν ἐν θαλάσσῃ ‘and a shout in the sea’ and Κύριος Παντοκράτωρ ὄνομα αὐτῷ)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "JER-31-P5",
+      "is_poetry": true,
+      "analytical": "“If these fixed-ordinances depart from before me—declaration of YHWH—\nthen also [the] offspring [seed] of Israel will cease from being a nation before me all the days!”",
+      "literary": "“Only if these decrees vanish from my sight—declares Yahweh—\nwould Israel’s offspring cease to endure as a nation before me for all time.”",
+      "dynamic": "“Only if this fixed cosmic order ever vanishes from before me, declares Yahweh,\nwould the descendants of Israel stop being a nation in my sight forever!”",
+      "exegetical_note": "Closes before a Masoretic setumah with an unbreakable cosmic oath: Israel’s survival as a covenant nation (זֶרַע יִשְׂרָאֵל … גּוֹי לְפָנַי) is as indestructible as הַחֻקִּים הָאֵלֶּה (‘these fixed ordinances’, H2706, echoing v. 35’s חֻקֹּת H2708 and Gen 8:22; cf. Jer 33:20–26). Pairs Qal יָמֻשׁוּ (‘depart/give way’, מוּשׁ I H4185, 20× OT, 2× in Jeremiah) with Qal יִשְׁבְּתוּ (‘cease/desist’, שָׁבַת H7673a). Corresponds to Swete LXX Jer.38:37 (Ἐὰν παύσωνται οἱ νόμοι οὗτοι ἀπὸ προσώπου μου…)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "JER-31-P5",
+      "is_poetry": true,
+      "analytical": "Thus says YHWH:\n“If [the] heavens above can be-measured\nand [the] foundations of [the] earth below can be-searched-out,\nthen I myself also will reject all [the] offspring of Israel for all that they have done—declaration of YHWH.”",
+      "literary": "Thus says Yahweh:\n“Only if the heights of heaven above could be measured,\nand earth’s foundations beneath could be sounded out,\nwould I cast aside all Israel’s descendants because of all they have done—declares Yahweh.”",
+      "dynamic": "This is what Yahweh says:\n“Only if the heavens above could ever be measured\nand the foundations of the earth below completely explored\nwould I ever reject all the descendants of Israel because of everything they have done, declares Yahweh.”",
+      "exegetical_note": "Preceded and followed by Masoretic setumah, punctuated by a WLC paseq, and containing two occurrences of H3068 (יְהוָה). Matches the cosmic impossibility of measuring the heavens (Niphal יִמַּדּוּ, מָדַד) and plumbing מוֹסְדֵי־אֶרֶץ (‘foundations of the earth’, H4146, 11× OT, 2× in Jeremiah; Niphal וְיֵחָקְרוּ ‘be searched out’, חָקַר H2713) with Yahweh’s refusal to reject (מָאַס I H3988a) Israel despite their sins (עַל־כָּל־אֲשֶׁר עָשׂוּ, עָשָׂה I H6213a; echoed in Rom 11:1–2). Stands earlier in Swete LXX at Jer.38:35, where Greek turns the conditional oath into an explicit negative pledge: καὶ ἐγὼ οὐκ ἀποδοκιμῶ τὸ γένος Ἰσραήλ (‘neither will I reject the race of Israel’)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "JER-31-P5",
+      "is_poetry": false,
+      "analytical": "“Behold, days [are] coming—declaration of YHWH—when the city will be-rebuilt for YHWH from [the] Tower of Hananel [to the] Gate of the Corner.",
+      "literary": "“Look, days are coming—declares Yahweh—when the city will be rebuilt for Yahweh from the Tower of Hananel to the Corner Gate.",
+      "dynamic": "“Look, the days are coming, declares Yahweh, when the city of Jerusalem will be rebuilt for Yahweh, stretching from the Tower of Hananel all the way to the Corner Gate.",
+      "exegetical_note": "Preceded by a Masoretic setumah, contains two occurrences of H3068 (יְהוָה), and preserves one of only two Masoretic qĕrê wĕlōʾ kĕtîb (‘read though not written’) instances in Jeremiah (31:38 and 50:29; WLC note n=a): Ketiv omits the participle completely (leaving bare הִנֵּה יָמִים), whereas Qere supplies בָּאִים (‘coming’, Qal active participle of בּוֹא H935, followed in all primary tiers and Swete LXX Jer.38:38 ἰδοὺ ἡμέραι ἔρχονται). Maps rebuilt Jerusalem counterclockwise along its northern wall from מִגְדַּל חֲנַנְאֵל (‘Tower of Hananel’, H2606, 4× OT, sole occurrence in Jeremiah; cf. Neh 3:1; 12:39; Zech 14:10, northeast) to שַׁעַר הַפִּנָּה (‘Corner Gate’, H6438, northwest; note MT omits preposition עַד ‘to’, supplied by Swete LXX ἕως)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "JER-31-P5",
+      "is_poetry": false,
+      "analytical": "And [the] line of measurement will go-out further straight-ahead over [the] hill of Gareb, and it will turn around to Goah.",
+      "literary": "And the measuring line will go out further, straight ahead to the hill of Gareb, and then turn toward Goah.",
+      "dynamic": "The measuring line will stretch straight ahead from there to the hill of Gareb and then curve around toward Goah.",
+      "exegetical_note": "Contains the third Masoretic Ketiv/Qere pair in ch. 31: Ketiv קוה (archaic spelling קָוֶה) vs. Qere קָו (‘measuring line’, קָו II H6957b, 12× OT, sole occurrence in Jeremiah, paired with הַמִּדָּה ‘measurement’, מִדָּה I H4060a; followed in primary tiers). Traces the expanding western/southwestern boundary over two otherwise unknown Jerusalem landmarks: גִּבְעַת גָּרֵב (‘hill of Gareb’, גִּבְעָה I H1389 + H1619, 3× OT, sole occurrence in Jeremiah) and the Hebrew hapax legomenon גֹּעָתָה (‘to Goah’, H1601, 1× OT, with directional-he; Swete LXX Jer.38:39 paraphrases וְנָסַב גֹּעָתָה obscurely as καὶ περικυκλωθήσεται κύκλῳ ἐξ ἐκλεκτῶν λίθων ‘and it will be encircled with choice stones’)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "JER-31-P5",
+      "is_poetry": false,
+      "analytical": "And all the valley of the corpses and the ashes, and all the terraced-fields as-far-as [the] Wadi Kidron, up-to [the] corner of [the] Gate of the Horses eastward, [will be] holiness to YHWH; it will not be-plucked-up and it will not be-overthrown anymore forever!”",
+      "literary": "And all the valley of corpses and ashes, with every terraced field extending to the Kidron Wadi and eastward to the corner of the Horse Gate, will be set apart as holy to Yahweh. Never again will it be uprooted or pulled down for all time.”",
+      "dynamic": "The entire valley where corpses and ashes are dumped, along with all the terraced fields extending to the Kidron Valley and on to the corner of the Horse Gate in the east, will be sacred to Yahweh. Never again will the city be uprooted or torn down!”",
+      "exegetical_note": "Punctuated by a WLC paseq, closes ch. 31 before a Masoretic setumah, and contains the fourth Masoretic Ketiv/Qere pair in ch. 31: Ketiv השרמות (transliterated untranslated in Swete LXX Jer.38:40 as ἁσαρημὼθ, also omitting MT’s ‘valley of corpses and ashes’!) vs. Qere הַשְּׁדֵמוֹת (‘the terraced fields / fields’, שְׁדֵמָה H7709, 6× OT, sole occurrence in Jeremiah; followed in primary tiers). Reaches a breathtaking climax of total sanctification: even the ritually defiled Hinnom/Topheth dumping ground (הָעֵמֶק הַפְּגָרִים וְהַדֶּשֶׁן, H6297 + H1880; cf. 7:31–32; 19:6) stretching to נַחַל קִדְרוֹן (‘Wadi Kidron’, נַחַל I H5158a + H6939, sole occurrence in Jeremiah) and שַׁעַר הַסּוּסִים (‘Horse Gate’, סוּס II H5483b; cf. 2 Kgs 11:16; Neh 3:28) is declared קֹדֶשׁ לַיהוָה (‘holy to Yahweh’—the exact inscription on the High Priest’s gold plate in Exod 28:36!), sealed against demolition forever (לֹא־יִנָּתֵשׁ וְלֹא־יֵהָרֵס, reversing 1:10 and echoing v. 28)."
+    }
+  ]
+}

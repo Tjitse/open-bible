@@ -1,0 +1,80 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 14,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-14-P1",
+      "title": "The Fool’s Denial, Universal Corruption, and Longing for Zion’s Salvation",
+      "start_verse": 1,
+      "end_verse": 7
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-14-P1",
+      "is_poetry": true,
+      "analytical": "For the choirmaster [music-director]. Of David.\n[The] fool has said in his heart, “There is no God.”\nThey have acted-corruptly; they have done abominable deeds;\nthere is no one doing good.",
+      "literary": "For the choirmaster. Of David.\nWithin his heart the fool declares, “There is no God.”\nCorrupt are they, their doings detestable;\nnot a single one practices good.",
+      "dynamic": "For the choir director. Of David.\nFools tell themselves, “There is no God.”\nThey live corrupt lives, and every deed is detestable;\nnot a single person does what is good.",
+      "exegetical_note": "Masoretic paragraph start; inline-heading poetic verse (MT 14:1–7 = EV 14:1–7 1:1, with English versions placing the opening rubric above v. 1; Swete 13:1–7). Psalm 14 contains 4 occurrences of יְהוָה (vv. 2, 4, 6, 7) and 3 of אֱלֹהִים (vv. 1, 2, 5); its Elohistic doublet in Book II, Psalm 53, replaces all 4 occurrences of יְהוָה with אֱלֹהִים and diverges sharply at 53:6 (cf. 14:5–6). Adjective נָבָל (BDB נָבָל I, ‘foolish, senseless, morally callous,’ H5036, 18× OT, 5× Psalms; Swete ἄφρων) denotes practical, arrogant disregard for God’s moral governance rather than mere intellectual lack (cf. 1 Sam 25:25; Isa 32:6), echoing 10:4 (אֵין אֱלֹהִים). Hiphil verbs הִשְׁחִיתוּ (שָׁחַת, H7843) and הִתְעִיבוּ (תַּעָב, H8581) govern עֲלִילָה (‘deed, conduct,’ H5949; Ps 53:2 reads עָוֶל ‘injustice’). Swete 13:1 appends οὐκ ἔστιν ἕως ἑνός from v. 3."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-14-P1",
+      "is_poetry": true,
+      "analytical": "YHWH from heaven has looked-down upon [the] sons of humankind,\nto see whether there-is one-acting-wisely,\none-seeking God.",
+      "literary": "From heaven Yahweh gazes down at the children of humankind,\nwatching to see if anyone shows wisdom,\nif any seek after God.",
+      "dynamic": "Yahweh gazes down from heaven at all humanity\nto see whether anyone has true understanding,\nanyone who truly seeks God.",
+      "exegetical_note": "Swete 13:2. Anthropomorphic judicial inspection echoing Gen 11:5 and 18:21: Hiphil הִשְׁקִיף (BDB שָׁקַף I, ‘lean out, look down from above,’ H8259, 22× OT, 4× Psalms; Swete διέκυψεν) scans בְּנֵי־אָדָם (‘humankind’). Hiphil participle מַשְׂכִּיל (BDB שָׂכַל I, ‘acting wisely, having moral insight,’ H7919; distinct from the superscription term) stands in apposition to דֹּרֵשׁ אֶת־אֱלֹהִים (‘one seeking God,’ דָּרַשׁ H1875)—defining true wisdom as seeking God. Swete 13:2 (εἰ ἔστιν συνίων ἢ ἐκζητῶν τὸν θεόν) directly underlies Paul’s indictment in Rom 3:11 (οὐκ ἔστιν συνίων, οὐκ ἔστιν ὁ ἐκζητῶν τὸν Θεόν). Doublet Ps 53:3 substitutes אֱלֹהִים for יְהוָה."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-14-P1",
+      "is_poetry": true,
+      "analytical": "The whole has turned-aside; together they have become-tainted;\nthere is no one doing good,\nthere is not even one.",
+      "literary": "Every one has veered off; all alike have soured;\nnone practices good—\nno, not a single one.",
+      "dynamic": "Everyone has wandered off; together they have gone rotten;\nnot a single person does what is good—\nno, not one.",
+      "exegetical_note": "Swete 13:3. Verdict of Yahweh’s heavenly survey: collective הַכֹּל סָר (‘all have turned aside,’ סוּר H5493; doublet Ps 53:4 reads כֻּלּוֹ סָג ‘every one has turned back’). Rare Niphal נֶאֱלָחוּ (אָלַח, H444, ‘become tainted, spoiled, morally sour’) occurs only 3 times in the OT (Job 15:16; Ps 14:3; 53:4; Swete ἠχρεώθησαν, ‘became useless’). Paul quotes vv. 1–3 via the Septuagint in Rom 3:10–12 (Οὐκ ἔστιν δίκαιος, οὐδὲ εἷς… Πάντες ἐξέκλιναν, ἅμα ἠχρεώθησαν· οὐκ ἔστιν ποιῶν χρηστότητα, οὐκ ἔστιν ἕως ἑνός). Major textual note: Swete LXX 13:3 (Codex Vaticanus) appends an eight-line composite catena directly after οὐκ ἔστιν ἕως ἑνός (τάφος ἀνεῳγμένος ὁ λάρυγξ αὐτῶν… οὐκ ἔστιν φόβος θεοῦ ἀπέναντι τῶν ὀφθαλμῶν αὐτῶν), compiled from Ps 5:10, 140:4, 10:7, Isa 59:7–8, and Ps 36:2 and imported back into the Greek Psalter from Paul’s citation chain in Rom 3:13–18; it is absent from MT 14:3 and MT 53:4 and therefore excluded from the primary tiers."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-14-P1",
+      "is_poetry": true,
+      "analytical": "Have they not known, all workers of iniquity,\n[those] devouring my people [as] they eat bread?\nYHWH they have not called-upon.",
+      "literary": "Do all these evildoers know nothing—\nthose who consume my people as casually as bread\nand never call on Yahweh?",
+      "dynamic": "Will all these evildoers never learn—\nthese people who devour my people as easily as eating bread,\nand never call on Yahweh?",
+      "exegetical_note": "Swete 13:4. Indignant rhetorical question (הֲלֹא יָדְעוּ, ‘Have they no sense/knowledge?’, Swete future οὐχὶ γνώσονται) targets כָּל־פֹּעֲלֵי אָוֶן (‘all workers of iniquity,’ echoing Ps 5:6; 6:9; doublet Ps 53:5 omits כָּל and replaces יְהוָה with אֱלֹהִים). Compressed syntax אֹכְלֵי עַמִּי אָכְלוּ לֶחֶם (‘who devour my people [as casually as] they eat bread,’ H398 + BDB עַם I, H5971 + H3899) vividly exposes predatory exploitation of God’s covenant community (cf. Mic 3:3), rooted in refusal to invoke Yahweh (BDB קָרָא I, H7121)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-14-P1",
+      "is_poetry": true,
+      "analytical": "There they dreaded a dread,\nfor God [is] in [the] generation of [the] righteous.",
+      "literary": "There they are gripped with overwhelming dread,\nfor God is present in the company of the righteous.",
+      "dynamic": "Look how terror suddenly overwhelms them,\nfor God stands with the company of the righteous.",
+      "exegetical_note": "Swete 13:5. Deictic adverb שָׁם (‘There!’, followed by a Masoretic paseq in WLC) points dramatically to the sudden panic seizing the oppressors, intensified by the cognate accusative פָּחֲדוּ פָחַד (‘they dreaded a dread,’ H6342 + BDB פַּחַד I, H6343). Swete 13:5 expands colon 1 with οὗ οὐκ ἦν φόβος (‘where there was no fear’), harmonizing with doublet Ps 53:6 (לֹא־הָיָה פָחַד), where the text diverges markedly from 14:5–6. Closing phrase בְּדוֹר צַדִּיק (BDB דּוֹר I, ‘generation, circle, company,’ H1755) assures God’s protective presence with the faithful."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-14-P1",
+      "is_poetry": true,
+      "analytical": "[The] counsel of [the] afflicted you would put-to-shame,\nyet YHWH [is] his refuge.",
+      "literary": "You try to disgrace the afflicted’s counsel,\nyet Yahweh remains his refuge.",
+      "dynamic": "You try to wreck the plans of the poor,\nbut Yahweh is their refuge.",
+      "exegetical_note": "Swete 13:6. Shifts directly into second-person plural address (Hiphil תָבִישׁוּ, בּוּשׁ H954, ‘put to shame, confound’) confronting the evildoers who mock the עֲצַת־עָנִי (‘counsel, plan, course of the afflicted/poor,’ H6098 + H6041). Concessive/adversative כִּי introduces the unassailable rebuttal: יְהוָה מַחְסֵהוּ (‘Yahweh is his refuge,’ מַחֲסֶה H4268, 20× OT, 12× Psalms; Swete ἐλπὶς αὐτοῦ). Doublet Ps 53:6 has no direct counterpart to this verse, reading instead of God scattering the bones of the besiegers."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-14-P1",
+      "is_poetry": true,
+      "analytical": "Who will give out-of Zion [the] salvation of Israel?\nWhen YHWH restores [the] fortunes [captivity] of his people,\nlet Jacob rejoice; let Israel be glad!",
+      "literary": "Oh, that Israel’s deliverance would rise from Zion!\nWhen Yahweh brings back his people’s fortunes,\nlet Jacob exult, and Israel be glad!",
+      "dynamic": "Oh, that Israel’s rescue would come forth from Zion!\nWhen Yahweh restores his people’s fortunes,\nJacob will rejoice and Israel will be filled with gladness!",
+      "exegetical_note": "Swete 13:7. Closes the psalm with a liturgical yearning for national deliverance. Idiomatic מִי יִתֵּן (‘Who will give?’ = ‘Oh, that…!’) looks toward מִצִּיּוֹן (‘out of Zion,’ H6726) for יְשׁוּעַת יִשְׂרָאֵל (‘the salvation of Israel’; doublet Ps 53:7 reads plural יְשֻׁעוֹת and replaces יְהוָה with אֱלֹהִים). Classic covenant restoration idiom שׁוּב שְׁבוּת (‘turn the turning / restore the fortunes,’ H7725 + H7622, cf. Deut 30:3; Job 42:10; Ps 126:1) is etymologically tied to שׁוּב (‘return, turn back’) though popularly associated in antiquity with שָׁבָה (‘take captive,’ hence Swete τὴν αἰχμαλωσίαν, ‘the captivity’). Parallel jussives יָגֵל יַעֲקֹב יִשְׂמַח יִשְׂרָאֵל seal the psalm in triumphant praise."
+    }
+  ]
+}

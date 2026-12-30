@@ -1,0 +1,236 @@
+{
+  "book_code": "JDG",
+  "book_name": "Judges",
+  "chapter": 2,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JDG-02-P1",
+      "title": "The Angel of Yahweh at Bochim",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "JDG-02-P2",
+      "title": "The Death of Joshua and a New Generation",
+      "start_verse": 6,
+      "end_verse": 10
+    },
+    {
+      "id": "JDG-02-P3",
+      "title": "Israel’s Cycle of Apostasy and the Raising of Judges",
+      "start_verse": 11,
+      "end_verse": 23
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JDG-02-P1",
+      "is_poetry": false,
+      "analytical": "And [the] angel [messenger] of YHWH went-up from Gilgal to Bochim, and he said, “I brought you [pl.] up from Egypt and brought you [pl.] into the land which I swore to your [pl.] fathers; and I said, ‘I will not break my covenant with you [pl.] forever;",
+      "literary": "Now the angel of Yahweh went up from Gilgal to Bochim and said, “I brought you up out of Egypt and led you into the land that I swore to your fathers; and I declared, ‘I will not annul my covenant with you forever;",
+      "dynamic": "Then the angel of Yahweh went up from Gilgal to Bochim and spoke to Israel: “I brought you out of Egypt and led you into the land I promised on oath to your ancestors, pledging, ‘I will not break my covenant with you, ever.",
+      "exegetical_note": "Opens the theological indictment that interprets ch. 1’s incomplete conquests. CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JUDGES 2: 23 strictly prose verses (0 line breaks), 363 WLC tokens, strictly 23× H3068 (יְהוָה: vv. 1, 4, 5, 7 [2×], 8, 10, 11, 12 [2×], 13, 14, 15 [3×], 16, 17, 18 [3×], 20, 22, 23), 0× H3069/H136, 6× H430 (אֱלֹהִים: 1× ‘God’ at v. 12 and 5× ‘gods’ at vv. 3, 12 [2×], 17, 19), 0 Ketiv/Qere pairs, 4 WLC paragraph starts (vv. 1, 2, 6, 11), 2 OSHB HTa mis-tags for H639 אַף ‘anger’ (vv. 14, 20), and 23/23 Swete LXX (B) alignment. Zero confirmed Qumran Judges fragments survive for Judges 2. CLASSIC OT ANGEL-THEOPHANY: מַלְאַךְ־יְהוָה (locked H4397 + H3068: OAV ‘angel [messenger] of YHWH,’ OLV/ODV ‘angel of Yahweh’) moves from Gilgal (headquarters of Joshua’s covenant renewal and conquest, Josh 4:19; 5:9–15) to Bochim (הַבֹּכִים, ‘the Weepers,’ anticipatory name explained in v. 5) and speaks seamlessly in Yahweh’s own first-person voice (‘I brought you up... my covenant’). Strikingly, Swete LXX (B) both expands the destination to ἐπὶ τὸν Κλαυθμῶνα καὶ ἐπὶ Βαιθὴλ καὶ ἐπὶ τὸν οἶκον Ἰσραήλ (‘to Weeping [Bochim] and to Bethel and to the house of Israel’) and inserts the prophetic messenger formula Τάδε λέγει Κύριος (‘Thus says the Lord’) to mediate the direct first-person speech. Note Hiphil yiqtol אַעֲלֶה functions as a retrospective past/preterite before wayyiqtol וָאָבִיא (Swete LXX [B] aorist Ἀνεβίβασα). Overrides automated OSHB gloss ‘split; divide’ on Hiphil אָפֵר (פָּרַר I, H6565, ‘break / annul’ a covenant; locked בְּרִית H1285). Contains H3068 #1 of 23 in ch. 2."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JDG-02-P1",
+      "is_poetry": false,
+      "analytical": "and you [pl.] shall not cut [make] a covenant with [the] inhabitants of this land; their altars you [pl.] shall tear-down.’ Yet you [pl.] have not heard [obeyed] my voice! What [is] this you [pl.] have done?",
+      "literary": "and as for you, you shall enter into no covenant with those who live in this land; you shall pull down their altars.’ Yet you have refused to heed my voice. What deed is this you have done?",
+      "dynamic": "For your part, you must make no treaty with the people living in this land, and you must tear down their altars.’ Yet you have refused to listen to my voice! Look at what you have done!",
+      "exegetical_note": "Second WLC paragraph start of ch. 2 (mid-speech setumah division emphasizing Israel’s broken stipulation). Directly recalls Sinai and Deuteronomic prohibitions (Exod 23:32; 34:12–13; Deut 7:2, 5), combining locked כָּרַת בְּרִית (H3772 + H1285, ‘cut/make a covenant’), locked מִזְבֵּחַ (H4196, ‘altar’), and archaic paragogic nun on תִּתֹּצוּן (Qal imperfect of נָתַץ H5422, ‘pull/tear down’). Idiomatic לֹא־שְׁמַעְתֶּם בְּקֹלִי (locked שָׁמַע H8085 + בְּ + קוֹל, ‘did not listen to / obey my voice’) climaxes in the stunned judicial question מַה־זֹּאת עֲשִׂיתֶם (‘What is this you have done?’—echoing Gen 3:13; 4:10). SWETE LXX (B) EXPANSION: Codex Vaticanus harmonizes with Exod 23:24 / Deut 7:5 by inserting οὐδὲ τοῖς θεοῖς αὐτῶν προσκυνήσετε, ἀλλὰ τὰ γλυπτὰ αὐτῶν συντρίψετε (‘nor shall you worship their gods, but you shall shatter their carved images’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JDG-02-P1",
+      "is_poetry": false,
+      "analytical": "So I also have said, ‘I will not drive them out from before your [pl.] face, and they shall become for you [pl.] [thorns in your] sides, and their gods shall become for you [pl.] a snare.’”",
+      "literary": "Therefore I also declare, ‘I will not drive them out ahead of you; instead, they shall prove thorns at your sides, and their gods shall be a trap to you.’”",
+      "dynamic": "So now I declare to you, ‘I will not drive these peoples out ahead of you; instead, they will become adversaries at your sides, and their gods will become a trap for you.’”",
+      "exegetical_note": "Pronounces the covenant sanction corresponding to Josh 23:13 and Num 33:55. Hebrew לְצִדִּים (H6654, lit. ‘for sides’) is a famous concise crux: either an ellipsis of the Torah/Joshua curse ‘thorns/scourges in your sides’ (לִצְנִינִם בְּצִדֵּיכֶם, Num 33:55; Josh 23:13), or derived from a homonymous root צוד meaning ‘adversaries / hunters / snares’ (cf. Swete LXX [B] εἰς συνοχάς ‘into straits/distresses’). Parallel מוֹקֵשׁ (H4170, ‘baited snare / trap’; Swete LXX [B] σκάνδαλον) directly echoes Exod 23:33; 34:12; Deut 7:16. Contains H430 #1 of 6 in ch. 2 (plural ‘their gods,’ overriding automated gloss ‘rulers; judges’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JDG-02-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when [the] angel [messenger] of YHWH spoke these words to all [the] sons of Israel, that the people lifted-up their voice and wept.",
+      "literary": "And when the angel of Yahweh spoke these words to all the sons of Israel, the people raised their voice aloud and wept.",
+      "dynamic": "When the angel of Yahweh finished speaking these words to all the Israelites, the people burst into loud weeping.",
+      "exegetical_note": "Hebrew idiom וַיִּשְׂאוּ הָעָם אֶת־קוֹלָם וַיִּבְכּוּ (‘and the people lifted up their voice and wept,’ collective singular הָעָם with plural verbs; overriding automated gloss ‘kinsman’ on H5971) expresses intense communal lament—yet notably produces emotional weeping without lasting covenant reform (cf. vv. 11–13). Uses locked מַלְאַךְ יְהוָה (H4397 + H3068) and דָּבָר (H1697, ‘words’). Contains H3068 #2 of 23 in ch. 2."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JDG-02-P1",
+      "is_poetry": false,
+      "analytical": "And they called [the] name of that place Bochim [Weepers]; and they sacrificed there to YHWH.",
+      "literary": "So they named that place Bochim, and there they offered sacrifices to Yahweh.",
+      "dynamic": "They named that place Bochim—meaning Weepers—and offered sacrifices there to Yahweh.",
+      "exegetical_note": "Explicitly supplies the etiological pun linking וַיִּבְכּוּ (‘and they wept,’ v. 4) to the place-name בֹּכִים (Bochim, H1066, Qal masculine plural participle of בָּכָה ‘Weepers’; translated directly by Swete LXX [B] as Κλαυθμῶνες ‘Places of Weeping’). Uses locked זָבַח (H2076, ‘sacrifice / slaughter for sacrifice’). Contains H3068 #3 of 23 in ch. 2."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JDG-02-P2",
+      "is_poetry": false,
+      "analytical": "And Joshua sent-away the people, and [the] sons of Israel went, each-man to his inheritance, to possess the land.",
+      "literary": "Now when Joshua had dismissed the people, the sons of Israel went each to his own inheritance to take possession of the land.",
+      "dynamic": "Now earlier, when Joshua dismissed the people, the Israelites had each gone to their own allotted territories to take possession of the land.",
+      "exegetical_note": "Third WLC paragraph start of ch. 2, introducing a deliberate chronological flashback (vv. 6–9) closely paralleling Josh 24:28–31! Having traced the political decline after Joshua’s death in 1:1–2:5, the narrator rewinds to Joshua’s final dismissal at Shechem in order to ground the cyclical theology of Judges (2:11–23) in generational apostasy. Piel וַיְשַׁלַּח (‘dismissed / sent away,’ H7971) functions pluperfectly in English context (OLV/ODV). Uses locked נַחֲלָה (H5159, ‘inheritance’) and אֶרֶץ (H776, ‘land’), overriding automated glosses on יְהוֹשֻׁעַ (H3091) and הָעָם (H5971). Swete LXX (B) trims וַיֵּלְכוּ בְנֵי־יִשְׂרָאֵל to singular καὶ ἦλθεν ἀνήρ (‘and each man went’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JDG-02-P2",
+      "is_poetry": false,
+      "analytical": "And the people served YHWH all [the] days of Joshua and all [the] days of the elders who prolonged days after Joshua, who had seen all the great work of YHWH which he had done for Israel.",
+      "literary": "The people served Yahweh throughout Joshua’s lifetime and throughout the days of the elders who survived him—those who had beheld every great work Yahweh had accomplished for Israel.",
+      "dynamic": "The people remained faithful in serving Yahweh throughout Joshua’s lifetime and throughout the lifetimes of the elders who outlived Joshua—those who had seen with their own eyes every great deed Yahweh had performed for Israel.",
+      "exegetical_note": "Closely parallels Josh 24:31, with one poignant lexical shift: where Josh 24:31 has אֲשֶׁר יָדְעוּ (‘who knew’ all Yahweh’s deeds), MT Judg 2:7 reads אֲשֶׁר רָאוּ (‘who saw’—eyewitness experience! Contrast Swete LXX [B] ὅσοι ἔγνωσαν ‘who knew,’ harmonizing back to Josh 24:31). Hebrew idiom הֶאֱרִיכוּ יָמִים אַחֲרֵי (‘prolonged days after,’ i.e., outlived) and locked עָבַד (H5647, ‘serve’ in covenantal worship) contrast with the next generation’s idolatry in vv. 11–13. Overrides automated glosses on הָעָם (H5971) and יְהוֹשֻׁעַ (H3091). Contains H3068 #4–5 of 23 in ch. 2."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JDG-02-P2",
+      "is_poetry": false,
+      "analytical": "And Joshua son of Nun, [the] servant of YHWH, died, a son of a hundred and ten years.",
+      "literary": "Then Joshua son of Nun, the servant of Yahweh, died at the age of one hundred and ten years.",
+      "dynamic": "Then Joshua son of Nun, the servant of Yahweh, died at one hundred and ten years old.",
+      "exegetical_note": "Parallels Josh 24:29 verbatim (save Josh’s opening temporal phrase). Like Moses (Deut 34:5; Josh 1:1), Joshua receives the supreme covenant title עֶבֶד יְהוָה (‘servant of Yahweh,’ locked עֶבֶד H5650)—a title bestowed on no subsequent judge in the book! Hebrew age idiom בֶּן־מֵאָה וָעֶשֶׂר שָׁנִים (‘son of a hundred and ten years’) matches Joseph’s ideal Egyptian lifespan (Gen 50:22, 26). Overrides automated OSHB glosses on יְהוֹשֻׁעַ (H3091) and נוּן (H5126, ‘Non’). Contains H3068 #6 of 23 in ch. 2."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JDG-02-P2",
+      "is_poetry": false,
+      "analytical": "And they buried him within [the] border of his inheritance, in Timnath-heres, in [the] hill-country of Ephraim, on [the] north of Mount Gaash.",
+      "literary": "And they buried him within the territory of his inheritance at Timnath-heres, in the hill country of Ephraim, north of Mount Gaash.",
+      "dynamic": "They buried him in the territory of his inheritance at Timnath-heres in the hill country of Ephraim, just north of Mount Gaash.",
+      "exegetical_note": "Parallels Josh 24:30, with a well-known toponymic metathesis: MT here (and Swete LXX [B] Θαμναθάρες) reads תִּמְנַת־חֶרֶס (Timnath-heres, ‘Portion of the Sun,’ H8556; cf. Mount Heres in 1:35), whereas Josh 19:50 and 24:30 read תִּמְנַת־סֶרַח (Timnath-serah, ‘Portion of Abundance’—transposing the consonants חרס / סרח, widely attributed either to local dialectical variation or early scribal euphemism distancing Joshua’s tomb from solar connotations). Uses locked נַחֲלָה (H5159, ‘inheritance’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JDG-02-P2",
+      "is_poetry": false,
+      "analytical": "And also all that generation were gathered to their [lit. his] fathers; and another generation arose after them who did not know YHWH, nor even the work which he had done for Israel.",
+      "literary": "That whole generation too was gathered to its fathers; after them rose another generation that knew neither Yahweh nor the work he had accomplished for Israel.",
+      "dynamic": "After that entire generation had also passed away and joined their ancestors, another generation grew up who neither knew Yahweh nor remembered the deeds he had done for Israel.",
+      "exegetical_note": "Pivotal tragic verse explaining the entire spiritual crisis of Judges: a single generational break in covenant memory! Hebrew funerary idiom נֶאֶסְפוּ אֶל־אֲבוֹתָיו (‘were gathered to his/their fathers,’ Niphal of אָסַף H622, echoing Gen 25:8; 49:33; Deut 32:50; note plural verb with collective singular הַדּוֹר and 3ms suffix אֲבוֹתָיו, smoothed to plural αὐτῶν in Swete LXX [B]) marks the close of the exodus-conquest era. In covenantal Hebrew, לֹא־יָדְעוּ אֶת־יְהוָה (‘did not know Yahweh,’ יָדַע H3045) signifies not mere intellectual ignorance but lack of covenantal loyalty and lived acknowledgment (cf. Exod 5:2; Hos 4:1, 6). Overrides corrupted automated Athbash gloss ‘Leb Qamay’ on וַיָּקָם (קוּם H6965, ‘arose’). Contains H3068 #7 of 23 in ch. 2."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JDG-02-P3",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel did the evil in [the] eyes of YHWH, and they served the Baals.",
+      "literary": "Then the sons of Israel did what was evil in the eyes of Yahweh and served the Baals.",
+      "dynamic": "Then the Israelites did what was evil in Yahweh’s eyes and worshiped the Baals.",
+      "exegetical_note": "Fourth WLC paragraph start of ch. 2, inaugurating the programmatic Deuteronomistic cycle refrain of Judges (2:11; 3:7, 12; 4:1; 6:1; 10:6; 13:1): וַיַּעֲשׂוּ בְנֵי־יִשְׂרָאֵל אֶת־הָרַע בְּעֵינֵי יְהוָה (‘and the sons of Israel did the evil in the eyes of Yahweh’; locked רַע H7451 and עָשָׂה H6213; overriding automated gloss ‘spring; partridge-spring’ on עַיִן H5869). Plural הַבְּעָלִים (locked H1168: ‘the Baals’; Swete LXX [B] τοῖς Βααλείμ) refers to the local Canaanite storm-and-fertility manifestations of Baal worshiped at regional sanctuaries across the land. Uses locked עָבַד (H5647, ‘serve / worship’). Contains H3068 #8 of 23 in ch. 2."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JDG-02-P3",
+      "is_poetry": false,
+      "analytical": "And they forsook YHWH, [the] God of their fathers, who brought them out from [the] land of Egypt, and they went after other gods from [the] gods of the peoples who [were] around them, and they bowed-down to them; and they provoked YHWH to-anger.",
+      "literary": "They forsook Yahweh, their fathers’ God who brought them out of Egypt, and pursued other gods drawn from the surrounding peoples; they bowed low before them and provoked Yahweh to anger.",
+      "dynamic": "They deserted Yahweh, their ancestors’ God who led them out of Egypt, and followed other gods—the deities of the neighboring peoples—bowing down before them and stirring Yahweh to anger.",
+      "exegetical_note": "Echoes the Decalogue’s opening self-identification (Exod 20:2–5; Deut 5:6–9; 6:14) to sharpen Israel’s ingratitude: they abandoned (וַיַּעַזְבוּ, עָזַב H5800, overriding erroneous automated homograph gloss ‘restore; repair’) the redeeming God of the Exodus for ‘other gods’ (אֱלֹהִים אֲחֵרִים) of neighboring peoples (הָעַמִּים, overriding automated gloss ‘kinsman’). Hiphil וַיַּכְעִסוּ (כָּעַס H3707, ‘provoked to vexation/anger’; Swete LXX [B] παρώργισαν) introduces the Deuteronomic indignation motif (cf. Deut 4:25; 32:16, 21). Contains H3068 #9–10 of 23 and H430 #2–4 of 6 in ch. 2 (1× ‘God’ + 2× ‘gods,’ overriding automated gloss ‘rulers; judges’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JDG-02-P3",
+      "is_poetry": false,
+      "analytical": "And they forsook YHWH and served Baal and the Ashtaroth.",
+      "literary": "So they forsook Yahweh and served Baal and the Ashtaroth.",
+      "dynamic": "They abandoned Yahweh to worship Baal and the Ashtaroth.",
+      "exegetical_note": "Concise 6-token summary pairing the male storm-deity הַבַּעַל (‘Baal,’ locked H1168) with the plural female fertility-and-war goddesses הָעַשְׁתָּרוֹת (‘the Ashtaroth,’ plural of Ashtoreth / Canaanite Astarte, H6252; Swete LXX [B] ταῖς Ἀστάρταις; overriding automated OSHB typo gloss ‘Asharoth’ and homograph gloss ‘restore; repair’ on וַיַּעַזְבוּ H5800). Note Swete LXX (B) replaces the divine name with pronoun αὐτόν (‘him’), while MT explicitly repeats אֶת־יְהוָה. Contains H3068 #11 of 23 in ch. 2."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JDG-02-P3",
+      "is_poetry": false,
+      "analytical": "And [the] anger of YHWH burned against Israel, and he gave them into [the] hand of plunderers and they plundered them; and he sold them into [the] hand of their enemies round-about, and they were no longer able to stand before [the] face of their enemies.",
+      "literary": "Then Yahweh’s anger blazed against Israel. He gave them over to raiders who despoiled them, and sold them into the grasp of the enemies encircling them, so that they could no longer hold their ground against their foes.",
+      "dynamic": "Yahweh’s anger burned against Israel. He handed them over to raiders who plundered them, and he sold them into the power of their surrounding enemies, so they could no longer hold their ground against their foes.",
+      "exegetical_note": "CRITICAL OSHB MORPHOLOGICAL OVERRIDE (1 of 4 HTa אַף mis-tags in Judges): Token #2 אַף (‘nostril / anger,’ H639) is mis-tagged morph ‘HTa’ (particle) in OSHB, whereas in the standard idiom וַיִּחַר־אַף יְהוָה (Qal חָרָה H2734 + noun אַף H639; Swete LXX [B] ὠργίσθη θυμῷ Κύριος) it is unmistakably the noun ‘anger’—translated ‘anger’ across all three tiers (same mis-tag recurs at 2:20; 3:8; 10:7). Pairing שֹׁסִים וַיָּשֹׁסּוּ (‘plunderers, and they plundered,’ שָׁסָה H8154 / שָׁסַס H8155) highlights relentless raiding, while וַיִּמְכְּרֵם (‘and he sold them,’ מָכַר H4376; Swete LXX [B] ἀπέδοτο) introduces a signature theological metaphor of Judges (cf. Deut 32:30; Judg 3:8; 4:2, 9; 10:7): Yahweh surrenders rebellious Israel like a debt-slave into foreign domination. Contains H3068 #12 of 23 in ch. 2."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JDG-02-P3",
+      "is_poetry": false,
+      "analytical": "In all [where] they went-out, [the] hand of YHWH was against them for evil [calamity], just-as YHWH had spoken and just-as YHWH had sworn to them; and it was exceedingly distressing to them.",
+      "literary": "Wherever they marched out, the hand of Yahweh was against them for calamity, just as Yahweh had spoken and just as Yahweh had sworn to them; and they were in severe distress.",
+      "dynamic": "Every time they marched out to battle, Yahweh’s hand stood against them to bring disaster, just as Yahweh had spoken and just as Yahweh had sworn to them, and they were plunged into terrible distress.",
+      "exegetical_note": "Inverts the holy-war promise of Deut 28:7 into the covenant curses of Lev 26:17, 37 and Deut 28:25: the same divine hand that once fought for Israel now stands ‘against them for calamity/harm’ (לְרָעָה, locked רַע H7451; Swete LXX [B] εἰς κακά). Emphatic threefold repetition of the Tetragrammaton יְהוָה (tokens #5, #11, #14; preserved 3× in all three tiers) insists that Israel’s defeats are not divine weakness but faithful execution of Yahweh’s sworn covenant warnings. Impersonal Qal wayyiqtol וַיֵּצֶר לָהֶם מְאֹד (צָרַר II, H3334, ‘it was cramped/distressing to them exceedingly’; Swete LXX [B] ἐξέθλιψεν αὐτοὺς σφόδρα ‘afflicted them severely’) depicts total straits. Contains H3068 #13–15 of 23 in ch. 2."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JDG-02-P3",
+      "is_poetry": false,
+      "analytical": "Then YHWH raised-up judges, and they saved [delivered] them from [the] hand of their plunderers.",
+      "literary": "Then Yahweh raised up judges, who delivered them from the hand of their plunderers.",
+      "dynamic": "Then Yahweh raised up judges who rescued them from the grip of their raiders.",
+      "exegetical_note": "Introduces the book’s eponymous office: שֹׁפְטִים (Qal plural participle of locked שָׁפַט H8199, ‘judges’). In Judges, a שֹׁפֵט is far more than a courtroom magistrate: like Phoenician-Punic suffetes, the term embraces charismatic military deliverance, vindication of the oppressed, and tribal governance—explicitly defined here by the paired Hiphil verb וַיּוֹשִׁיעוּם (יָשַׁע H3467, ‘and they saved/delivered them’). Kept strictly as ‘judges’ across all three tiers per glossary lock. Note Swete LXX (B) alters the subject of the second verb from plural judges to singular Κύριος (καὶ ἔσωσεν αὐτοὺς Κύριος ‘and the Lord saved them’). Overrides corrupted automated Athbash gloss ‘Leb Qamay’ on Hiphil וַיָּקֶם (קוּם H6965, ‘raised up’). Contains H3068 #16 of 23 in ch. 2."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JDG-02-P3",
+      "is_poetry": false,
+      "analytical": "Yet even to their judges they did not listen, for they prostituted-themselves after other gods and bowed-down to them; they turned-aside quickly from the way in which their fathers had walked, to obey [the] commandments of YHWH—they did not do so.",
+      "literary": "Yet even their judges they refused to heed; instead, they prostituted themselves to other gods and bowed low before them. Swiftly they strayed from the path their fathers had walked in obeying Yahweh’s commandments; they would not follow it.",
+      "dynamic": "Yet they refused to listen even to their judges; instead, they prostituted themselves to other gods and bowed down to them. They quickly strayed from the path of obedience to Yahweh’s commands that their ancestors had walked—they would not live that way.",
+      "exegetical_note": "Introduces the stark prophetic metaphor of covenant unfaithfulness as marital betrayal: זָנוּ אַחֲרֵי אֱלֹהִים אֲחֵרִים (Qal of זָנָה H2181, ‘prostituted themselves / played the harlot after other gods,’ echoing Exod 34:15–16; Deut 31:16; recurring at Judg 8:27, 33; Swete LXX [B] ἐξεπόρνευσαν). Infinitive absolute adverb מַהֵר (‘quickly,’ echoing Exod 32:8; Deut 9:12, 16) underscores how rapidly apostasy returned. Uses locked שָׁמַע (H8085), מִצְוָה (H4687, ‘commandments’; Swete LXX [B] τῶν λόγων ‘the words’), and overrides automated gloss ‘forasmuch as’ on כֵּן (H3651, ‘so / thus’). Contains H3068 #17 of 23 and H430 #5 of 6 (‘other gods’) in ch. 2."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JDG-02-P3",
+      "is_poetry": false,
+      "analytical": "And whenever YHWH raised-up judges for them, YHWH was with the judge and saved [delivered] them from [the] hand of their enemies all [the] days of the judge; for YHWH was moved-to-pity by their groaning from before their oppressors and their tormentors.",
+      "literary": "Every time Yahweh raised up judges for them, Yahweh stood with the judge and rescued them from their enemies’ grasp for all the judge’s days; for Yahweh took compassion on their groaning beneath those who oppressed and crushed them.",
+      "dynamic": "Whenever Yahweh raised up judges for them, Yahweh stayed with the judge and rescued them from the power of their enemies for as long as that judge lived, because Yahweh felt deep compassion at their groaning under those who oppressed and crushed them.",
+      "exegetical_note": "Iteratively summarizes Yahweh’s enduring compassion throughout the book using frequentative weqatal clauses (וְהָיָה ... וְהוֹשִׁיעָם, ‘would be ... and would deliver’). Niphal yiqtol יִנָּחֵם (נָחַם H5162, ‘was moved to pity / relented / had compassion’; Swete LXX [B] παρεκλήθη ‘was moved/appeased’) grounds deliverance not in Israel’s merit but in Yahweh’s visceral response to their ‘groaning’ (נַאֲקָתָם, H5009, the exact exodus-cry noun of Exod 2:24; 6:5!) under ‘their oppressors and crushers/tormentors’ (לֹחֲצֵיהֶם וְדֹחֲקֵיהֶם, H3905 + H1766). Preserves all 3× H3068 tokens (#18–20 of 23 in ch. 2) identically across all three tiers and overrides automated Athbash gloss ‘Leb Qamay’ on Hiphil הֵקִים (קוּם H6965)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JDG-02-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass upon [the] death of the judge [that] they would turn-back and act-more-corruptly than their fathers, to go after other gods to serve them and to bow-down to them; they did not let-fall [drop] [anything] from their practices and from their stubborn [hard] way.",
+      "literary": "Yet whenever the judge died, they turned back and acted more corruptly than their fathers, pursuing other gods to serve them and bow low before them; they would not let go of a single one of their deeds or their stubborn path.",
+      "dynamic": "Yet as soon as the judge died, they relapsed and behaved even more corruptly than their ancestors, chasing after other gods to worship and bow down to them. They refused to give up a single one of their evil practices or their stubborn ways.",
+      "exegetical_note": "Reveals that Judges is not a flat circle but a downward spiral: each relapse is worse than the previous generation—וְהִשְׁחִיתוּ מֵאֲבוֹתָם (comparative מִן + Hiphil of שָׁחַת H7843, ‘acted more corruptly than their fathers,’ echoing Gen 6:12; Deut 31:29). Striking idiom לֹא הִפִּילוּ מִמַּעַלְלֵיהֶם (Hiphil of נָפַל H5307, lit. ‘did not let fall [anything] from their deeds,’ i.e., ‘refused to drop/abandon any of their practices’; Swete LXX [B] οὐκ ἀπέριψαν ‘did not cast away’) pairs with דַּרְכָּם הַקָּשָׁה (‘their hard/stubborn way,’ H7186). Contains H430 #6 of 6 in ch. 2 (‘other gods’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JDG-02-P3",
+      "is_poetry": false,
+      "analytical": "So [the] anger of YHWH burned against Israel, and he said, “Because this nation has transgressed [crossed-over] my covenant which I commanded their fathers, and they have not listened to my voice,",
+      "literary": "So Yahweh’s anger blazed against Israel, and he declared, “Because this nation has violated the covenant I enjoined upon their fathers and refused to heed my voice,",
+      "dynamic": "So Yahweh’s anger burned against Israel, and he declared, “Because this nation has violated the covenant I laid down for their ancestors and has refused to obey my voice,",
+      "exegetical_note": "CRITICAL OSHB MORPHOLOGICAL OVERRIDE (2 of 4 HTa אַף mis-tags in Judges): Token #2 אַף (‘anger,’ H639) is again mis-tagged ‘HTa’ in OSHB inside וַיִּחַר־אַף יְהוָה (cf. 2:14; 3:8; 10:7); rendered strictly ‘anger’ across all three tiers (Swete LXX [B] ὠργίσθη θυμῷ Κύριος). Notice the poignant covenantal distancing: Yahweh calls Israel not עַמִּי (‘my people’) but הַגּוֹי הַזֶּה (‘this nation,’ locked גּוֹי H1471, normally reserved for Gentile nations!). Verb עָבְרוּ אֶת־בְּרִיתִי (‘crossed over / transgressed my covenant,’ עָבַר H5674 + locked בְּרִית H1285; Swete LXX [B] ἐγκατέλιπον ‘forsook’) echoes Deut 17:2 and Josh 7:11; 23:16. Contains H3068 #21 of 23 in ch. 2."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JDG-02-P3",
+      "is_poetry": false,
+      "analytical": "I also will not continue [add] to dispossess a single-man from before their face from among the nations which Joshua left when he died.”",
+      "literary": "I myself will no longer dispossess before them even one of the nations Joshua left when he died.”",
+      "dynamic": "I will no longer drive out ahead of them a single one of the nations that Joshua left behind when he died.”",
+      "exegetical_note": "Mirrors Israel’s refusal in v. 20 with emphatic divine reciprocity: גַּם־אֲנִי לֹא אוֹסִיף לְהוֹרִישׁ (‘I also will not add/continue to dispossess,’ Hiphil of יָסַף H3254 + לְהוֹרִישׁ H3423; Swete LXX [B] οὐ προσθήσω τοῦ ἐξᾶραι). Overrides automated homograph gloss ‘restore; repair’ on עָזַב (H5800, ‘left behind’). Closing temporal coordination עָזַב יְהוֹשֻׁעַ וַיָּמֹת (‘which Joshua left and he died,’ i.e., ‘left when he died’) is altered in Swete LXX (B) to ὧν κατέλιπεν Ἰησοῦς υἱὸς Ναυὴ ἐν τῇ γῇ· καὶ ἀφῆκεν (‘which Joshua son of Nun left in the land; and he left [them]’), dropping וַיָּמֹת. Direct divine speech closes here prior to the third-person narrator purpose clause in v. 22."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JDG-02-P3",
+      "is_poetry": false,
+      "analytical": "—in-order to test Israel by them, whether they [are] keeping [guarding] [the] way of YHWH to walk in them [it], just-as their fathers kept [it], or not.",
+      "literary": "This was to test Israel through them, to see whether they would keep the way of Yahweh by walking in it, just as their fathers kept it, or not.",
+      "dynamic": "He did this to test Israel through those nations—to see whether or not they would faithfully keep Yahweh’s way and walk in it, just as their ancestors had done.",
+      "exegetical_note": "Connects grammatically to v. 21 as a narrator-voiced theological purpose clause (shifting to third-person דֶּרֶךְ יְהוָה, ‘the way of Yahweh’). Piel infinitive נַסּוֹת (נָסָה H5254, ‘test / prove,’ cf. Deut 8:2; 13:3; Swete LXX [B] πειράσαι) reframes the surviving Canaanites as an ongoing covenant loyalty test (resumed in 3:1, 4). Uses locked שָׁמַר (H8104, ‘keep / guard’) twice. Notice MT’s subtle collective plural suffix לָלֶכֶת בָּם (‘to walk in them,’ treating singular דֶּרֶךְ as ‘ways’; retained literally with bracket clarification in OAV and smoothed to singular ‘in it’ in OLV/ODV, matching Swete LXX [B] ἐν αὐτῇ). Contains H3068 #22 of 23 in ch. 2."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JDG-02-P3",
+      "is_poetry": false,
+      "analytical": "So YHWH left these nations, so-as-not to dispossess them quickly, and he did not give them into [the] hand of Joshua.",
+      "literary": "Therefore Yahweh left those nations in place without driving them out hastily, and did not deliver them into Joshua’s hand.",
+      "dynamic": "That is why Yahweh left those nations there instead of driving them out all at once, and did not hand them over to Joshua.",
+      "exegetical_note": "Rounds off the theological prologue of ch. 2 by harmonizing Israel’s unfinished conquest under Joshua with Yahweh’s sovereign testing purpose (also recalling Exod 23:29–30 and Deut 7:22, where gradual conquest prevents the land from becoming desolate). Hiphil wayyiqtol וַיַּנַּח (נוּחַ II, H3240, ‘left / allowed to remain,’ overriding automated gloss ‘rest; repose’) is rendered as a future tense in Swete LXX (B) (καὶ ἀφήσει Κύριος ‘and the Lord will leave’), whereas MT narrates past providence leading into 3:1. Contains H3068 #23 of 23 in ch. 2."
+    }
+  ]
+}

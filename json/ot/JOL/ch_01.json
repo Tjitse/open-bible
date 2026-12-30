@@ -1,0 +1,209 @@
+{
+  "book_code": "JOL",
+  "book_name": "Joel",
+  "chapter": 1,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JOL-01-P1",
+      "title": "Superscription",
+      "start_verse": 1,
+      "end_verse": 1
+    },
+    {
+      "id": "JOL-01-P2",
+      "title": "Lament over the Devouring Locust Plague",
+      "start_verse": 2,
+      "end_verse": 12
+    },
+    {
+      "id": "JOL-01-P3",
+      "title": "Summons to Priests and People to Fast and Cry Out",
+      "start_verse": 13,
+      "end_verse": 20
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JOL-01-P1",
+      "is_poetry": false,
+      "analytical": "[The] word of YHWH which came to Joel son of Pethuel.",
+      "literary": "The word of Yahweh that came to Joel son of Pethuel.",
+      "dynamic": "This is the message from Yahweh that came to Joel son of Pethuel.",
+      "exegetical_note": "Opening Masoretic paragraph introducing the book with the classic prophetic heading דְּבַר־יְהוָה אֲשֶׁר הָיָה אֶל (‘the word of Yahweh that came to,’ H1697 + H3068 + H1961; exact parallel in Hos 1:1; Mic 1:1; Zeph 1:1). Unlike Hosea, Amos, Micah, and Zephaniah, Joel’s superscription lists no reigning kings, allowing the book’s locust-plague and Day of Yahweh liturgy to speak across eras while leaving its precise date debated between pre-exilic and early post-exilic Judah. The prophet’s name יוֹאֵל (Joel, H3100) means ‘Yahweh is God,’ paired with his otherwise unknown father פְּתוּאֵל (Pethuel, H6602; Swete Septuagint reads Βαθουήλ, ‘Bethuel’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JOL-01-P2",
+      "is_poetry": true,
+      "analytical": "Hear this, [you] elders,\nand give-ear, all inhabitants of the land!\nHas this happened in your days,\nor even in [the] days of your fathers?",
+      "literary": "Hear this, elders,\nand listen intently, all who dwell in the land!\nHas the like of this happened in your days,\nor in the days of your forebears?",
+      "dynamic": "Listen to this, you elders,\nand pay close attention, everyone living in the land!\nHas anything like this ever happened in your lifetime,\nor even in the days of your ancestors?",
+      "exegetical_note": "Launches the poetic oracle with a classic prophetic summons to attention pairing שִׁמְעוּ (‘hear,’ Qal imperative of שָׁמַע H8085) and וְהַאֲזִינוּ (‘give ear,’ Hiphil imperative of אָזַן H238; cf. Isa 1:2; Hos 5:1). Addressing both הַזְּקֵנִים (‘the elders / aged ones,’ H2205)—custodians of living communal memory—and כֹּל יוֹשְׁבֵי הָאָרֶץ (‘all inhabitants of the land,’ H3427 + H776), Joel frames the crisis as wholly unprecedented (הֶהָיְתָה זֹּאת, interrogative הֲ + Qal perfect of הָיָה H1961 + feminine demonstrative זֹּאת referring to the catastrophe). Swete Septuagint shifts the first pronoun to first person plural (ἐν ταῖς ἡμέραις ἡμῶν, ‘in our days’) and renders זֹּאת as plural τοιαῦτα (‘such things’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JOL-01-P2",
+      "is_poetry": true,
+      "analytical": "Concerning it, to your sons recount [it],\nand your sons to their sons,\nand their sons to another generation.",
+      "literary": "Recount it to your children,\nand your children to their children,\nand their children to the coming generation.",
+      "dynamic": "Tell your children all about what happened,\nlet your children pass the account on to their children,\nand let their children tell the generation that follows.",
+      "exegetical_note": "Employs emphatic staircase repetition across four generations (בְּנֵיכֶם ‘your sons/children’ → בְנֵיהֶם ‘their children’ → דּוֹר אַחֵר ‘another/following generation,’ H1121 + H1755 + H312). The Piel imperative סַפֵּרוּ (‘recount, narrate,’ סָפַר H5608) directly echoes Moses’ command concerning the Egyptian locust plague in Exodus 10:2, elevating Judah’s agricultural disaster into a permanent catechetical warning. The feminine singular suffix on עָלֶיהָ (‘concerning it’) looks back to זֹּאת in v. 2; Swete Septuagint uses plural ὑπὲρ αὐτῶν (‘concerning these things’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JOL-01-P2",
+      "is_poetry": true,
+      "analytical": "[The] remainder of the shearing-locust the swarming-locust has devoured,\nand [the] remainder of the swarming-locust the leaping-locust has devoured,\nand [the] remainder of the leaping-locust the consuming-locust has devoured.",
+      "literary": "What remained after the shearing locust, the swarming locust devoured;\nwhat remained after the swarming locust, the leaping locust devoured;\nwhat remained after the leaping locust, the consuming locust devoured.",
+      "dynamic": "What the shearing locust left behind, the swarming locust devoured;\nwhat the swarming locust left behind, the leaping locust devoured;\nand what the leaping locust left behind, the consuming locust devoured.",
+      "exegetical_note": "Presents the book’s celebrated fourfold locust catalogue in relentless, overlapping succession (יֶתֶר ‘remainder,’ H3499 + אָכַל ‘eat/devour,’ H398): (1) הַגָּזָם (‘shearing/cutting locust,’ H1501, from the root gzm ‘shear, cut off’); (2) הָאַרְבֶּה (‘swarming/migratory locust,’ H697, the standard Exodus plague term, Exod 10:4); (3) הַיֶּלֶק (‘leaping/lapping locust,’ H3218, often associated with the immature wingless nymph stage); and (4) הֶחָסִיל (‘consuming/stripping locust,’ H2625, from the root ḥsl ‘finish off, consume completely,’ cf. Deut 28:38). Interpreters debate whether these four nouns depict successive developmental stages of the desert locust (Schistocerca gregaria) or function as a poetic totality figure for wave upon wave of utter devastation; notably, the exact same four terms return in shifted order in 2:25. Swete Septuagint differentiates them as κάμπη (‘caterpillar’), ἀκρίς (‘locust’), βροῦχος (‘wingless locust’), and ἐρυσίβη (‘blight/mildew’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JOL-01-P2",
+      "is_poetry": true,
+      "analytical": "Awake, [you] drunkards, and weep,\nand wail, all drinkers of wine,\nover sweet-wine, for it has been cut-off from your mouth.",
+      "literary": "Rouse yourselves, you drunkards, and weep!\nWail, all drinkers of wine,\nover the sweet wine—it is cut away from your mouth.",
+      "dynamic": "Sober up, you drunkards, and weep!\nWail aloud, all you who drink wine,\nbecause the fresh sweet wine has been snatched right from your lips.",
+      "exegetical_note": "Opens a series of five apostrophes to distinct social groups (drunkards in v. 5, the land as maiden in v. 8, farmers and vinedressers in v. 11, and priests in v. 13). The Hiphil imperative הָקִיצוּ (‘awake,’ קוּץ H6974) shakes revelers out of stupor to mourn עָסִיס (‘sweet wine / freshly pressed juice,’ H6071, dramatically reversed in 4:18 [EV 3:18] when the mountains drip with sweet wine). The Niphal perfect נִכְרַת (‘has been cut off,’ כָּרַת H3772) links this secular deprivation with the far graver cultic cessation in vv. 9 and 16. Swete Septuagint expands the verse, rendering עַל־עָסִיס as εἰς μέθην (‘unto drunkenness’) and adding εὐφροσύνη καὶ χαρά (‘gladness and joy,’ borrowing from v. 16)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JOL-01-P2",
+      "is_poetry": true,
+      "analytical": "For a nation has come-up against my land,\nmighty and without number;\nits teeth [are the] teeth of a lion,\nand [the] fangs of a fierce-lion [belong] to it.",
+      "literary": "For a nation has surged onto my land,\nstrong and past all counting;\nits teeth are a lion’s teeth,\nand it bears the fangs of a lioness.",
+      "dynamic": "For a vast horde has marched up against my land,\npowerful and completely beyond counting;\nits teeth are like a lion’s teeth,\nand its jaws are like the fangs of a fierce lioness.",
+      "exegetical_note": "Personifies the locust swarm as a גוֹי (‘nation,’ H1471) marching up (עָלָה, H5927, standard military invasion verb) against אַרְצִי (‘my land,’ either Yahweh’s covenant territory or the prophet speaking on Judah’s behalf), initiating the book’s deliberate interplay between biological locust plague and invading army (expanded in ch. 2). The phrase עָצוּם וְאֵין מִסְפָּר (‘mighty and without number,’ H6099 + H369 + H4557) pairs with the fierce leonine couplet combining אַרְיֵה (‘lion,’ H738) and לָבִיא (‘lioness / fierce lion,’ H3833) alongside the rare poetic noun מְתַלְּעוֹת (‘fangs / jaw-teeth,’ H4973, occurring only here, Job 29:17, and Prov 30:14; Swete Septuagint reads αἱ μύλαι αὐτοῦ σκύμνου, ‘its molars are of a lion cub’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JOL-01-P2",
+      "is_poetry": true,
+      "analytical": "It has made my vine into a desolation,\nand my fig-tree into a splintered-stump;\nstripping it has stripped it [bare] and cast [it] away;\nits branches have turned-white.",
+      "literary": "It has reduced my vine to ruin\nand shattered my fig tree to splinters;\nit peeled its bark clean and tossed it aside,\nleaving its tendrils bleached white.",
+      "dynamic": "It has turned my grapevines into a wasteland\nand left my fig trees shattered and splintered;\nit stripped their bark clean and tossed it aside,\nleaving their twigs bleached white.",
+      "exegetical_note": "Vine (גֶּפֶן, H1612) and fig tree (תְּאֵנָה, H8384)—the classic emblems of Israelite peace and security (1 Kgs 5:5 [EV 4:25]; Mic 4:4)—lie ruined. The noun קְצָפָה (‘splintered stump / snapping,’ H7111) is a biblical hapax legomenon (Swete Septuagint συνκλασμόν, ‘shattering’). The emphatic infinitive absolute plus perfect חָשֹׂף חֲשָׂפָהּ (‘stripping it has stripped it bare,’ חָשַׂף H2834; LXX ἐρευνῶν ἐξηρεύνησεν misread the root as חָפַשׂ ‘search out’ by metathesis) captures how ravenous locusts chew even the green bark off woody shoots, causing the peeled twigs (שָׂרִיגֶיהָ, H8299) to bleach white (internal Hiphil הִלְבִּינוּ, לָבַן H3835) under the sun."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JOL-01-P2",
+      "is_poetry": true,
+      "analytical": "Wail like a virgin girded-with sackcloth\nfor [the] husband of her youth.",
+      "literary": "Lament like a young woman clothed in sackcloth\nfor the bridegroom of her youth.",
+      "dynamic": "Grieve aloud like a betrothed young woman dressed in sackcloth,\nmourning the bridegroom of her youth.",
+      "exegetical_note": "Opens with the biblical hapax verb אֱלִי (Qal feminine singular imperative of אָלָה II, ‘wail, lament,’ H421, cognate with Aramaic and Akkadian lament terms), addressed to personified feminine Zion or the land of Judah. Swete Septuagint renders θρήνησον πρὸς μέ (‘lament to me’), reading the consonants simultaneously as the verb and as אֵלַי (‘to me’). A בְּתוּלָה (‘virgin / betrothed maiden,’ H1330; LXX νύμφην ‘bride’) mourning בַּעַל נְעוּרֶיהָ (‘the husband/bridegroom of her youth,’ H1167 + H5271, since betrothal carried full legal marital status, cf. Deut 22:23–24) embodies sudden, agonizing loss right before promised joy."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JOL-01-P2",
+      "is_poetry": true,
+      "analytical": "Grain-offering and drink-offering have been cut-off from [the] house of YHWH;\nthe priests mourn, [the] ministers of YHWH.",
+      "literary": "Both grain offering and drink offering have vanished from the house of Yahweh;\nthe priests mourn—they who minister to Yahweh.",
+      "dynamic": "Grain offerings and drink offerings have vanished from the house of Yahweh;\nthe priests who serve Yahweh are plunged into mourning.",
+      "exegetical_note": "Moves from economic ruin to the deepest crisis of the chapter: the collapse of daily Temple liturgy. The Hophal perfect הָכְרַת (‘has been cut off,’ כָּרַת H3772, singular agreeing with the compound subject) signals the halting of the daily מִנְחָה (‘grain offering,’ H4503) and נֶסֶךְ (‘drink offering / libation,’ H5262) mandated alongside the morning and evening burnt offerings (Exod 29:40–41; Num 28:7–8). Without wheat, olive oil, and wine, covenant worship ceases, leaving הַכֹּהֲנִים מְשָׁרְתֵי יְהוָה (‘the priests, the ministers of Yahweh,’ H3548 + Piel participle of שָׁרַת H8334 + H3068) in mourning (אָבְלוּ, H56). Swete Septuagint renders אָבְלוּ as imperative πενθεῖτε (‘mourn!’) and reads θυσιαστηρίῳ (‘of the altar,’ cf. v. 13) in place of the second occurrence of Yahweh."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JOL-01-P2",
+      "is_poetry": true,
+      "analytical": "[The] field is devastated,\n[the] ground mourns;\nfor grain is devastated,\nnew-wine is dried-up, fresh-oil languishes.",
+      "literary": "Ravaged are the fields,\nand the ground itself mourns;\nthe grain lies ruined,\nthe new wine has dried away, the fresh oil fades.",
+      "dynamic": "The fields lie completely ruined,\nand the scorched ground mourns;\nthe grain harvest is wiped out,\nthe new wine has dried up, and the olive oil has failed.",
+      "exegetical_note": "Packs intense Hebrew assonance and grief into eleven clipped tokens: שֻׁדַּד שָׂדֶה (‘field is devastated,’ Pual of שָׁדַד H7703 + H7704, foreshadowing the wordplay of v. 15) and אָבְלָה אֲדָמָה (‘ground mourns,’ H56 + H127, echoing the mourning priests of v. 9). The classic covenant triad of agricultural blessing—דָּגָן (‘grain,’ H1715), תִּירוֹשׁ (‘new wine,’ H8492), and יִצְהָר (‘fresh olive oil,’ H3323; cf. Deut 7:13; 11:14; Hos 2:10 [EV 2:8])—lies shattered, setting up Yahweh’s direct verbal reversal of all three staples in 2:19. Notice the internal Hiphil הוֹבִישׁ (‘dried up,’ יָבֵשׁ H3001), which launches a recurring phonetic play with הֹבִישׁ (‘be ashamed/dismayed,’ בּוּשׁ H954) in vv. 11–12. Swete Septuagint renders אָבְלָה as imperative πενθείτω (‘let the earth mourn’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JOL-01-P2",
+      "is_poetry": true,
+      "analytical": "Be ashamed, [you] plowmen;\nwail, [you] vinedressers,\nover wheat and over barley,\nfor [the] harvest of [the] field has perished.",
+      "literary": "Hang your heads, you plowmen,\nwail, you keepers of the vines,\nfor wheat and for barley,\nbecause the harvest of the fields is gone.",
+      "dynamic": "Hang your heads in dismay, you farmers,\nand wail aloud, you vineyard workers;\nmourn for the wheat and the barley,\nbecause the entire harvest of the fields has perished.",
+      "exegetical_note": "Exploits the striking homophony between Hiphil of בּוּשׁ (‘be ashamed/dismayed,’ H954) and Hiphil of יָבֵשׁ (‘dry up,’ H3001): הֹבִישׁוּ אִכָּרִים (‘Be dismayed, farmers,’ H406; grammatically ambiguous between imperative and perfect) parallels הֵילִילוּ כֹּרְמִים (‘Wail, vinedressers,’ H3213 + H3755). Demonstrating the pun’s ambiguity, Swete Septuagint reads הֹבִישׁוּ from יָבֵשׁ as ἐξηράνθησαν γεωργοί (‘the farmers have withered’) and renders כֹּרְמִים as κτήματα (‘estates/possessions’). Both primary winter grain crops—חִטָּה (‘wheat,’ H2406) and שְׂעֹרָה (‘barley,’ H8184)—have perished (אָבַד, H6)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JOL-01-P2",
+      "is_poetry": true,
+      "analytical": "The vine is dried-up, and the fig-tree languishes;\npomegranate, also date-palm and apple-tree—\nall [the] trees of the field have withered;\nindeed, gladness has withered-away from [the] sons of humankind.",
+      "literary": "The vine is parched, the fig tree droops;\npomegranate, date palm, and apple tree—\nevery tree of the field has shriveled.\nTruly, gladness has dried up among humankind.",
+      "dynamic": "The grapevines have shriveled, and the fig trees droop;\nthe pomegranate, the date palm, and the apple tree—\nevery orchard tree in the countryside has dried up.\nTruly, all joy has withered away from human hearts.",
+      "exegetical_note": "Broadens the devastation from grain crops to every prized Judean fruit tree: גֶּפֶן (‘vine’), תְּאֵנָה (‘fig tree’), רִמּוֹן (‘pomegranate,’ H7416), תָּמָר (‘date palm,’ H8558), and תַּפּוּחַ (‘apple tree / fragrant orchard tree,’ H8598). The climax כִּי־הֹבִישׁ שָׂשׂוֹן מִן־בְּנֵי אָדָם (‘indeed, gladness has withered away from the sons of humankind,’ H3001 + H8342 + H120) caps the sustained pun of vv. 10–12 between יָבֵשׁ (‘wither’) and בּוּשׁ (‘be put to shame’): joy itself dries up like a scorched orchard! Swete Septuagint reads the final verb from בּוּשׁ as ὅτι ᾔσχυναν χαρὰν οἱ υἱοὶ τῶν ἀνθρώπων (‘for the sons of men have put joy to shame’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JOL-01-P3",
+      "is_poetry": true,
+      "analytical": "Gird [yourselves] and lament, [you] priests;\nwail, [you] ministers of [the] altar!\nCome, spend-the-night in sackcloth, [you] ministers of my God,\nfor grain-offering and drink-offering are withheld from [the] house of your God.",
+      "literary": "Bind on sackcloth and mourn, you priests;\nwail, you attendants of the altar!\nCome, keep vigil through the night in sackcloth, servants of my God,\nfor grain offering and drink offering are kept from the house of your God.",
+      "dynamic": "Dress in sackcloth and mourn, you priests;\nwail aloud, you who serve at the altar!\nCome and spend the entire night in sackcloth, you servants of my God,\nbecause grain offerings and drink offerings are kept from the house of your God.",
+      "exegetical_note": "Second Masoretic paragraph opening in chapter 1, turning from lament to liturgical action. The elliptical imperative חִגְרוּ (‘gird [yourselves with sackcloth],’ H2296; cf. Isa 32:11) is clarified two lines later by בַשַּׂקִּים (‘in sackcloth,’ H8242), while לִינוּ is the Qal imperative of לוּן I (‘lodge, pass the night,’ H3885, distinct from homograph לוּן II ‘murmur’; confirmed by Swete Septuagint ὑπνώσατε, ‘sleep/pass the night’). Notice the poignant shift in personal suffixes from אֱלֹהָי (‘my God,’ expressing the prophet’s own covenant bond; LXX simplifies to anarthrous θεῷ) to אֱלֹהֵיכֶם (‘your God’), reminding the priests of their sacred vocation even when נִמְנַע (‘is withheld,’ Niphal of מָנַע H4513) halts the altar’s daily offerings."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JOL-01-P3",
+      "is_poetry": true,
+      "analytical": "Consecrate a fast, proclaim a solemn-assembly;\ngather [the] elders,\nall inhabitants of the land, [to the] house of YHWH your God,\nand cry-out to YHWH.",
+      "literary": "Consecrate a fast; summon a solemn gathering.\nCall together the elders\nand everyone living in the land, to the house of Yahweh your God,\nand cry out to Yahweh.",
+      "dynamic": "Declare a sacred fast and call a solemn assembly!\nSummon the elders\nand everyone living in the land to the house of Yahweh your God,\nand cry out earnestly to Yahweh.",
+      "exegetical_note": "Calls for national penitential mobilization using sacred liturgical language: קַדְּשׁוּ־צוֹם (‘consecrate a fast,’ Piel imperative of קָדַשׁ H6942 + צוֹם H6685; echoed verbatim in 2:15 and inverted ironically as ‘consecrate war’ in 4:9 [EV 3:9]) and קִרְאוּ עֲצָרָה (‘proclaim a solemn assembly,’ H7121 + H6116, denoting a sacred convocation suspending ordinary labor, cf. Lev 23:36; Deut 16:8; Swete Septuagint renders θεραπείαν, ‘service/worship’). The construct noun phrase בֵּית יְהוָה functions as an adverbial accusative of direction (‘to the house of Yahweh’). Swete Septuagint omits the first occurrence of Yahweh (reading εἰς οἶκον θεοῦ ὑμῶν) and adds ἐκτενῶς (‘earnestly’) after κεκράξατε (‘cry out,’ זָעַק H2199)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JOL-01-P3",
+      "is_poetry": true,
+      "analytical": "Alas for the day!\nFor near [is the] day of YHWH,\nand like devastation from Shaddai [the Almighty] it will come.",
+      "literary": "Alas for that day!\nFor the Day of Yahweh draws near;\nit arrives like devastation from the Almighty.",
+      "dynamic": "Alas for that dreadful day!\nFor the Day of Yahweh is right at hand,\nand it will strike like sheer devastation from the Almighty.",
+      "exegetical_note": "Introduces the controlling theological motif of the entire book—יוֹם יְהוָה (‘the Day of Yahweh,’ H3117 + H3068), occurring five times across Joel’s four short chapters (1:15; 2:1, 11; 3:4 [EV 2:31]; 4:14 [EV 3:14]), the highest density in the Hebrew Bible. The anguished interjection אֲהָהּ (‘Alas!’, H162; tripled by Swete Septuagint as Οἴμοι οἴμοι οἴμοι) introduces the realization that the present locust calamity is the dread precursor of Yahweh’s cosmic reckoning. The closing line וּכְשֹׁד מִשַׁדַּי יָבוֹא (shared verbatim with Isa 13:6) creates an unforgettable Hebrew paronomasia linking שֹׁד (‘devastation, ruin,’ H7701, echoing שֻׁדַּד in v. 10) with the patriarchal divine title שַׁדַּי (‘Shaddai / the Almighty,’ H7706); the prefixed כְּ functions as kaph veritatis (‘indeed as devastation’). Swete Septuagint misses the divine epithet and renders ὡς ταλαιπωρία ἐκ ταλαιπωρίας (‘as misery upon misery’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JOL-01-P3",
+      "is_poetry": true,
+      "analytical": "Has not before our eyes food been cut-off,\nfrom [the] house of our God gladness and joy?",
+      "literary": "Has not our food been cut off right before our eyes,\nand joy and gladness from the house of our God?",
+      "dynamic": "Has not food been stripped away right before our very eyes,\nand joy and celebration banished from the house of our God?",
+      "exegetical_note": "Voices the community’s own liturgical lament in first-person plural (‘our eyes,’ ‘our God’), framing a rhetorical question (הֲלוֹא, ‘Has not…?’) that bridges daily sustenance (אֹכֶל ‘food,’ H400) with sacred festival delight (שִׂמְחָה וָגִיל ‘joy and gladness,’ H8057 + H1524), since Israel’s harvest feasts were celebrated joyfully in the Temple courts (Deut 12:7, 18; 16:11). Swete Septuagint drops the interrogative particle and shifts both suffixes to second-person plural (ὑμῶν, ‘your eyes ... your God’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JOL-01-P3",
+      "is_poetry": true,
+      "analytical": "[The] seeds have shriveled beneath their clods [or: shovels];\nstorehouses are desolated,\ngranaries are torn-down,\nfor grain has dried-up.",
+      "literary": "The seeds have shriveled beneath the clods;\nthe storehouses stand desolate,\nthe granaries are in ruins,\nfor the grain has dried up.",
+      "dynamic": "The planted seeds lie shriveled beneath the dry clods of earth;\nthe storehouses stand empty and desolate,\nand the granaries are crumbling into ruin,\nbecause the grain harvest has completely failed.",
+      "exegetical_note": "Contains an extraordinary cluster of four rare biblical hapax legomena describing the ruin of seedtime and storage: עָבְשׁוּ (‘shriveled/rotted,’ H5685), פְרֻדוֹת (‘seeds / separated kernels,’ H6507), מֶגְרְפֹתֵיהֶם (‘their clods’ or ‘their shovels/hoes,’ H4053, from גָּרַף ‘scoop, sweep’), and מַמְּגֻרוֹת (‘granaries,’ H4460, cognate with מְגוּרָה in Hag 2:19). Facing this rare agricultural vocabulary, Swete Septuagint diverges dramatically in the opening clause, reading ἐσκίρτησαν δαμάλεις ἐπὶ ταῖς φάτναις αὐτῶν (‘heifers leaped/staggered at their mangers,’ likely misreading פְרֻדוֹת as פָּרוֹת ‘cows’). The closing verb הֹבִישׁ (‘has dried up,’ H3001) once again echoes the phonetic pun with בּוּשׁ (‘fail/be put to shame’) from vv. 10–12."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JOL-01-P3",
+      "is_poetry": true,
+      "analytical": "How [the] beasts groan!\n[The] herds of cattle wander-in-confusion,\nfor [there is] no pasture for them;\neven [the] flocks of sheep bear-guilt [suffer-punishment].",
+      "literary": "How the beasts groan!\nThe herds of cattle wander in bewilderment,\nfor there is no pasture for them;\neven the flocks of sheep suffer ruin.",
+      "dynamic": "Listen to how the livestock groan!\nThe herds of cattle wander aimlessly in distress,\nbecause there is no pasture left for them to graze;\neven the flocks of sheep are wasting away.",
+      "exegetical_note": "Extends the lament to innocent domestic animals sharing in the covenant land’s devastation (cf. Hos 4:3; Jonah 3:7–8). Exclamatory מַה־נֶּאֶנְחָה (‘How they groan!’, Niphal of אָנַח H584) is followed by נָבֹכוּ (‘wander perplexed/bewildered,’ Niphal of בּוּךְ H943, cf. Exod 14:3) and the striking Niphal verb נֶאְשָׁמוּ (‘bear guilt / suffer the penalty of guilt,’ אָשַׁם H816), depicting flocks enduring the collateral ruin of judgment. Swete Septuagint diverges on all three verbs: it reads מַה־נָּנִיחַ (‘what shall we lay up for ourselves?’, τί ἀποθήσομεν ἑαυτοῖς;), reads נָבֹכוּ as בָּכוּ (‘wept,’ ἔκλαυσαν), and renders נֶאְשָׁמוּ as ἠφανίσθησαν (‘were destroyed/vanished,’ aligning either with the punitive sense of אָשַׁם or with נָשַׁמּוּ ‘were desolated’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JOL-01-P3",
+      "is_poetry": true,
+      "analytical": "To you, YHWH, I cry-out;\nfor fire has devoured [the] pastures of [the] wilderness,\nand flame has scorched all [the] trees of the field.",
+      "literary": "To you, Yahweh, I cry out,\nfor fire has devoured the pastures of the wilderness,\nand flame has scorched all the trees of the field.",
+      "dynamic": "To you, Yahweh, I cry out for help!\nFor blazing fire has consumed the wilderness pastures,\nand scorching flames have burned up every tree in the open country.",
+      "exegetical_note": "Model intercession in first-person singular (אֵלֶיךָ יְהוָה אֶקְרָא, H413 + H3068 + H7121) answering the call to cry out in v. 14. Both אֵשׁ (‘fire,’ H784) and לֶהָבָה (‘flame,’ H3852) with Piel לִהֲטָה (לָהַט H3857, ‘scorched/set ablaze’) evoke a severe drought and brushfires compounding the locust devastation—as well as the scorched-earth visual effect of locust swarms (expanded in 2:3). The phrase נְאוֹת מִדְבָּר (‘pastures of the wilderness,’ H4999 + H4057, steppe grazing lands) is rendered by Swete Septuagint as τὰ ὡραῖα τῆς ἐρήμου (‘the fair places of the desert,’ linking נְאוֹת to נָאוֶה ‘comely’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JOL-01-P3",
+      "is_poetry": true,
+      "analytical": "Even [the] beasts of [the] field pant for you,\nfor [the] watercourses have dried-up,\nand fire has devoured [the] pastures of the wilderness.",
+      "literary": "Even the wild beasts of the field pant for you,\nfor the streambeds have dried up,\nand fire has devoured the pastures of the wilderness.",
+      "dynamic": "Even the wild creatures of the countryside long desperately for you,\nfor the streambeds have completely dried up,\nand fire has consumed the open wilderness pastures.",
+      "exegetical_note": "Closes chapter 1 with creation itself joining the prophet’s prayer: even בַּהֲמוֹת שָׂדֶה (‘wild beasts of the field,’ H929 + H7704, taking collective feminine singular verb תַּעֲרוֹג) cry out to God. The rare poetic verb עָרַג (‘pant, long eagerly for,’ H6165) occurs elsewhere in the Hebrew Bible only in Psalm 42:2 [EV 42:1] of a deer panting for water streams (Swete Septuagint translates ἀνέβλεψαν πρὸς σέ, ‘looked up to you’). The dried אֲפִיקֵי מָיִם (‘watercourses / stream channels,’ H650 + H4325; LXX ἀφέσεις ὑδάτων) and burned נְאוֹת הַמִּדְבָּר set up a direct programmatic reversal in 2:22 (when wilderness pastures sprout green again) and 4:18 [EV 3:18] (when every watercourse of Judah flows with water)."
+    }
+  ]
+}

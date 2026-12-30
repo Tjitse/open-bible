@@ -1,0 +1,287 @@
+{
+  "book_code": "DEU",
+  "book_name": "Deuteronomy",
+  "chapter": 23,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DEU-23-P1",
+      "title": "Prohibition Against Marrying a Father’s Wife",
+      "start_verse": 1,
+      "end_verse": 1
+    },
+    {
+      "id": "DEU-23-P2",
+      "title": "Conditions for Entering the Assembly of Yahweh",
+      "start_verse": 2,
+      "end_verse": 9
+    },
+    {
+      "id": "DEU-23-P3",
+      "title": "Purity and Sanitation in the War Camp",
+      "start_verse": 10,
+      "end_verse": 15
+    },
+    {
+      "id": "DEU-23-P4",
+      "title": "Asylum for Escaped Slaves",
+      "start_verse": 16,
+      "end_verse": 17
+    },
+    {
+      "id": "DEU-23-P5",
+      "title": "Prohibitions Against Cult Prostitution and Interest",
+      "start_verse": 18,
+      "end_verse": 21
+    },
+    {
+      "id": "DEU-23-P6",
+      "title": "Faithfulness in Keeping Vows",
+      "start_verse": 22,
+      "end_verse": 24
+    },
+    {
+      "id": "DEU-23-P7",
+      "title": "Gleaning in a Neighbor’s Vineyard and Grainfield",
+      "start_verse": 25,
+      "end_verse": 26
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DEU-23-P1",
+      "is_poetry": false,
+      "analytical": "A man shall not take [the] wife of his father, and he shall not uncover [the] skirt [edge-of-garment] of his father.",
+      "literary": "A man shall not take his father’s wife, nor shall he uncover the edge of his father’s garment.",
+      "dynamic": "A man must never marry his father’s wife or violate his father’s marriage bed.",
+      "exegetical_note": "WLC paragraph start closing the marital-integrity laws of ch. 22 with an absolute incest prohibition barring a son from marrying or having sexual relations with his father’s wife (i.e., his stepmother, echoing Reuben’s sin with Bilhah in Gen 35:22; 49:4, Lev 18:8; 20:11, Deut 27:20, and directly confronted by Paul in 1 Cor 5:1). Concrete marital idiom וְלֹא יְגַלֶּה כְּנַף אָבִיו (Piel גָּלָה H1540 ‘uncover’ + כָּנָף H3671 ‘wing / skirt / edge of a garment,’ cf. Ruth 3:9; Ezek 16:8) depicts intruding beneath the protective cloak of a father’s marriage. CRITICAL TRIPLE SWETE LXX DISLOCATION & CHAPTER AUDIT: Deuteronomy 23 comprises 26 prose verses (0 poetic throughout), 339 WLC tokens, strictly 16× H3068 (יְהוָה: vv. 2, 3 [2×], 4 [2×], 6 [3×], 9, 15, 19 [2×], 21, 22 [2×], 24), 10× H430 (אֱלֹהֶיךָ ‘your God’: vv. 6 [3×], 15, 19 [2×], 21, 22 [2×], 24), 2× H113 (אֲדֹנָיו lowercase human ‘his master’ at 23:16#5, #10), 0× H3069/H136, 0 Ketiv/Qere pairs, 12 WLC paragraph starts (vv. 1, 2, 3, 4, 8, 9, 10, 16, 18, 22, 25, 26), and 23/26 populated Swete LXX entries exhibiting a TRIPLE alignment offset in the ingested Swete LXX dataset for Deuteronomy 23: (1) Global -1 shift—English Bibles and Swete LXX attach MT 23:1 to the end of ch. 22 as 22:30 (absent from both ch. 22 and ch. 23 of the ingested dataset), so slots 23:1, 23:3–11, and 23:13–23 hold Swete LXX texts for MT 23:2, 23:4–12, and 23:14–24 respectively; (2) Three unpopulated Swete LXX slots at 23:2 (LXX 23:2 = MT 23:3 מַמְזֵר), 23:12 (LXX 23:12 = MT 23:13 camp latrine), and 23:26 (tail of the -1 shift); (3) Explicit verse swap at 23:24–25—Swete LXX reverses MT 23:25 (vineyard) and MT 23:26 (standing grain), placing MT 23:26 in Swete LXX slot 23:24 and MT 23:25 in Swete LXX slot 23:25. All apparatus citations in this chapter align strictly to the true MT-matched Swete LXX verse! VERIFIED QUMRAN DSS & PAPYRUS BOUNDS FOR DEUTERONOMY 23 (DJD XIV; P.Ryl. 458): biblical scrolls 4QDeutⁱ (4Q36) strictly at 23:6–8, 23:12–16, and 23:22–26; 4QDeutᵍ (4Q34) strictly at 23:18–20; 4QDeutᶠ (4Q33) strictly at 23:19–25; 4QDeutᵏ² (4Q38a) strictly at 23:22–26; 4QDeutᵃ (4Q28) strictly at 23:26 ONLY; plus non-Qumran Egyptian Greek papyrus P.Ryl. 458 (Rahlfs 957, c. 150 BCE) at LXX 23:24–25 (= MT 23:25–26). All biblical Qumran scrolls are lacunose at 23:1–5, 23:9–11, and 23:17."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DEU-23-P2",
+      "is_poetry": false,
+      "analytical": "One wounded [by] crushing or cut-off [as to the] male-organ shall not enter into [the] assembly of YHWH.",
+      "literary": "No man who is wounded by crushing or severed in his male organ shall enter the assembly of Yahweh.",
+      "dynamic": "No man whose genitals have been crushed or severed may enter the assembly of Yahweh.",
+      "exegetical_note": "WLC paragraph start (English/LXX 23:1) opening the membership regulations for קְהַל יְהוָה (locked קָהָל H6951, ‘assembly / covenant congregation of Yahweh,’ recurring 6× in vv. 2–9). Contains TWO OT hapax legomena describing ritual/bodily mutilation—often self-inflicted in ancient Near Eastern pagan fertility cults (such as the galli devotees of Cybele/Atargatis) or imposed on royal court eunuchs: Qal passive participle פְצוּעַ־דַּכָּא (פָּצַע H6481 ‘wounded’ + hapax דַּכָּא H1795 ‘crushing’) and וּכְרוּת שָׁפְכָה (locked כָּרַת H3772 ‘cut off’ + hapax שָׁפְכָה H8212 ‘male organ / urinary duct’). SWETE LXX OFFSET NOTE: Aligned with Swete LXX 23:1 (stored at slot 23:1 in the ingested Swete LXX dataset due to the -1 chapter shift; slot 23:2 is unpopulated): Οὐκ εἰσελεύσονται θλαδίας οὐδὲ ἀποκεκομμένος εἰς ἐκκλησίαν Κυρίου. CANONICAL HORIZON: This exclusion from the liturgical assembly is later dramatically reversed in the eschatological covenant promise of Isa 56:3–5 (welcoming faithful eunuchs with a monument and name better than sons and daughters) and fulfilled in the baptism of the Ethiopian eunuch in Acts 8:27–39. Contains 1× H3068 (יְהוָה). All biblical Qumran scrolls are lacunose at 23:1–5."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DEU-23-P2",
+      "is_poetry": false,
+      "analytical": "One-born-of-a-forbidden-union [illegitimate-offspring] shall not enter into [the] assembly of YHWH; even a tenth generation shall not enter for him into [the] assembly of YHWH.",
+      "literary": "No one born of a forbidden union shall enter the assembly of Yahweh; not even in the tenth generation shall any of his line enter the assembly of Yahweh.",
+      "dynamic": "No one born of a forbidden union may enter the assembly of Yahweh; even down to the tenth generation, none of his descendants may enter the assembly of Yahweh.",
+      "exegetical_note": "WLC paragraph start (English/LXX 23:2) containing rare noun מַמְזֵר (H4464, occurring ONLY here and Zech 9:6 in the entire Hebrew Bible; etymology uncertain, likely denoting someone of mixed/forbidden parentage). Rather than using the modern derogatory English term ‘bastard,’ OLV and ODV render ‘one born of a forbidden union’—aligning with classical Jewish jurisprudence (m. Yevamot 4:13), which defined a מַמְזֵר specifically as the child of an incestuous or adulterous union forbidden under Lev 18 and 20 (linking directly back to 23:1), not merely a child born out of wedlock. SWETE LXX OFFSET NOTE: In the ingested Swete LXX dataset for Deuteronomy 23, slot 23:2 is unpopulated (missing LXX 23:2, which renders מַמְזֵר as ἐκ πόρνης ‘born of a prostitute’); note also that slot 23:3 belongs to MT 23:4 (Ammonite/Moabite), NOT MT 23:3! Contains 2× H3068 (יְהוָה, tokens #5 and #13). All biblical Qumran scrolls are lacunose at 23:1–5."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DEU-23-P2",
+      "is_poetry": false,
+      "analytical": "An Ammonite or a Moabite shall not enter into [the] assembly of YHWH; even a tenth generation shall not enter for them into [the] assembly of YHWH forever,",
+      "literary": "No Ammonite or Moabite shall enter the assembly of Yahweh; not even in the tenth generation shall any of their line ever enter the assembly of Yahweh,",
+      "dynamic": "No Ammonite or Moabite may enter the assembly of Yahweh; even down to the tenth generation, none of their descendants may ever enter the assembly of Yahweh,",
+      "exegetical_note": "WLC paragraph start (English/LXX 23:3) barring Ammonites (עַמּוֹנִי H5984) and Moabites (מוֹאָבִי H4125) from the covenant assembly עַד־עוֹלָם (‘forever,’ clarifying ‘even a tenth generation’ as a permanent exclusion; cf. Neh 13:1–3). CANONICAL TENSION WITH RUTH: Despite this statute (grounded in wilderness hostility, v. 5), the Book of Ruth celebrates Ruth the Moabitess’s faithful covenant inclusion as the great-grandmother of King David (Ruth 1:16; 4:13–22; Matt 1:5)—a tension traditionally resolved in rabbinic jurisprudence (m. Yevamot 8:3) by applying masculine singular עַמּוֹנִי וּמוֹאָבִי strictly to Ammonite and Moabite males, while canonically highlighting Yahweh’s grace toward covenant fidelity. SWETE LXX OFFSET NOTE: Aligned with Swete LXX 23:3 (stored at slot 23:3 due to the -1 shift): οὐκ εἰσελεύσεται Ἀμμανείτης οὐδὲ Μωαβείτης εἰς ἐκκλησίαν Κυρίου. Contains 2× H3068 (יְהוָה, tokens #6 and #14). All biblical Qumran scrolls are lacunose at 23:1–5."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DEU-23-P2",
+      "is_poetry": false,
+      "analytical": "because they did not meet you [pl.] with bread and with water on the road when you [pl.] came-out from Egypt, and because he hired against you [sg.] Balaam son of Beor from Pethor of Aram-naharaim to curse you [sg.].",
+      "literary": "because they did not come out to meet you with bread and water along the road when you departed from Egypt, and because they hired Balaam son of Beor from Pethor of Aram-naharaim against you to curse you.",
+      "dynamic": "because they failed to meet you with food and water on your journey out of Egypt, and because they hired Balaam son of Beor from Pethor in Aram-naharaim to curse you.",
+      "exegetical_note": "States the historical grounds for the exclusion of Ammon and Moab (English/LXX 23:4): denying basic ancient Near Eastern hospitality (Piel qatal לֹא־קִדְּמוּ, קָדַם H6923, ‘did not come forward to meet’; contrast 2:28–29 where the Moabites living in Ar (alongside the descendants of Esau in Seir) sold food and water for money rather than offering hospitable welcome) and hiring the Aramean diviner Balaam (Num 22–24). CRITICAL GLOSS OVERRIDE: Token #18 בְּעוֹר (H1160) is the personal proper name ‘Beor’ (Balaam’s father), overriding the automated OSHB etymological gloss ‘a burning; torch’; also overrides ‘forasmuch as’ on עַל (2×). GRAMMATICAL NUMBER SHIFT: MT shifts within the verse from 3cp + 2mp (‘they did not meet you [pl.]’) to 3ms singular שָׂכַר (‘he hired’—reflecting Balak/Moab specifically, Num 22:5; harmonized to 3cp plural ἐμισθώσαντο ‘they hired’ in Swete LXX 23:4 and OLV/ODV) + 2ms (‘against you [sg.]’). GEOGRAPHY & SWETE LXX OFFSET NOTE: Aligned with Swete LXX 23:4 (stored at slot 23:4), which omits מִפְּתוֹר (‘from Pethor,’ a town near the upper Euphrates) and renders אֲרַם נַהֲרַיִם (lit. ‘Aram of the Two Rivers,’ H763, cf. Gen 24:10) as ἐκ τῆς Μεσοποταμίας (‘from Mesopotamia’). All biblical Qumran scrolls are lacunose at 23:1–5."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DEU-23-P2",
+      "is_poetry": false,
+      "analytical": "Yet YHWH your [sg.] God was not willing to listen to Balaam, and YHWH your [sg.] God turned for you [sg.] the curse into a blessing, because YHWH your [sg.] God loved you [sg.].",
+      "literary": "Yet Yahweh your God refused to listen to Balaam; rather, Yahweh your God transformed the curse into a blessing for you, because Yahweh your God loved you.",
+      "dynamic": "Yet Yahweh your God refused to listen to Balaam. Instead, Yahweh your God turned the curse into a blessing for you, because Yahweh your God loved you.",
+      "exegetical_note": "Recalls Yahweh’s sovereign intervention in the Balaam oracles (Num 22–24; echoed in Josh 24:9–10; Neh 13:2; Mic 6:5), repeating the full covenant name יְהוָה אֱלֹהֶיךָ THREE times in a single verse (3× H3068 + 3× H430 ‘God,’ tokens #3–4, #9–10, #17–18) to spotlight divine fidelity. Locked שָׁמַע (H8085, ‘listen/heed’), הָפַךְ (H2015, ‘turn/overturn’), קְלָלָה (H7045, ‘curse’) vs. בְּרָכָה (H1293, ‘blessing’), and locked אָהַב (H157, ‘loved,’ anchoring election in love as in 4:37; 7:8; 10:15). SWETE LXX OFFSET NOTE: Aligned with Swete LXX 23:5 (stored at slot 23:5 due to the -1 shift), which renders singular הַקְּלָלָה as plural τὰς κατάρας (‘the curses’). Extant in 4QDeutⁱ (4Q36, beginning at 23:6–8)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DEU-23-P2",
+      "is_poetry": false,
+      "analytical": "You [sg.] shall not seek their peace [welfare] or their good [prosperity] all your [sg.] days forever.",
+      "literary": "You shall never pursue their peace or their good, all your days forever.",
+      "dynamic": "As long as you live, you must never seek to promote their peace or prosperity.",
+      "exegetical_note": "Applies standard ancient Near Eastern diplomatic treaty terminology (English/LXX 23:6): locked שָׁלוֹם (H7965, ‘peace/welfare’) paired with locked טוֹב (feminine טוֹבָה H2896, ‘good/prosperity/benefit’; Swete LXX εἰρηνικὰ ... καὶ συμφέροντα, echoed verbatim in Ezra 9:12 and contrasted starkly with Jeremiah’s exile instruction in Jer 29:7!) forbids entering mutual-assistance treaties with Ammon and Moab—NOT authorizing aggressive conquest (which 2:9 and 2:19 explicitly prohibit!). SWETE LXX OFFSET NOTE: Aligned with Swete LXX 23:6 (stored at slot 23:6 due to the -1 shift). Extant in 4QDeutⁱ (4Q36, 23:6–8)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DEU-23-P2",
+      "is_poetry": false,
+      "analytical": "You [sg.] shall not abhor an Edomite, for your [sg.] brother [is] he; you [sg.] shall not abhor an Egyptian, for a sojourner [resident-alien] you [sg.] were in his land.",
+      "literary": "You shall not abhor an Edomite, for he is your brother; you shall not abhor an Egyptian, for you were a resident alien in his land.",
+      "dynamic": "Do not despise an Edomite, because he is your relative; and do not despise an Egyptian, because you once lived as a resident alien in his land.",
+      "exegetical_note": "WLC paragraph start (English/LXX 23:7) displaying remarkable covenant magnanimity toward Israel’s two other historic rivals. Piel yiqtol לֹא־תְתַעֵב (תָּעַב H8581, ‘abhor / treat as an abomination,’ verbal cognate of locked תּוֹעֵבָה H8441; Swete LXX οὐ βδελύξῃ) forbids nursing ethnic hatred: Edom is honored as kin descending from Esau (אָחִיךָ הוּא, Gen 25:25–30; Deut 2:4), and even Egypt—the very ‘iron furnace’ of bondage (4:20)—is remembered with startling fairness for having first sheltered Jacob’s family as a locked גֵּר (H1616, ‘sojourner / resident alien,’ Gen 45–47; Swete LXX πάροικος). Locked אֶרֶץ (H776, ‘land’). SWETE LXX OFFSET NOTE: Aligned with Swete LXX 23:7 (stored at slot 23:7 due to the -1 shift). Extant in 4QDeutⁱ (4Q36, ending at 23:8)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DEU-23-P2",
+      "is_poetry": false,
+      "analytical": "Children who are born to them—a third generation may enter for them into [the] assembly of YHWH.",
+      "literary": "Of children born to them, the third generation may enter the assembly of Yahweh.",
+      "dynamic": "The third generation of children born to them may enter the assembly of Yahweh.",
+      "exegetical_note": "WLC paragraph start (English/LXX 23:8) opening full membership in קְהַל יְהוָה (locked קָהָל H6951) to Edomite and Egyptian immigrants by the third generation (דּוֹר שְׁלִישִׁי, Niphal יִוָּלְדוּ ‘who are born to them’)—demonstrating that Israel’s covenant assembly was defined by worship fidelity and assimilation rather than rigid racial exclusion. SWETE LXX OFFSET NOTE: Aligned with Swete LXX 23:8 (stored at slot 23:8 due to the -1 shift): υἱοὶ ἐὰν γενηθῶσιν αὐτοῖς, γενεᾷ τρίτῃ εἰσελεύσονται εἰς ἐκκλησίαν Κυρίου. Contains 1× H3068 (יְהוָה, token #10). All biblical Qumran scrolls are lacunose at 23:9–11."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DEU-23-P3",
+      "is_poetry": false,
+      "analytical": "When you [sg.] go-out [as] a camp against your [sg.] enemies, then you [sg.] shall keep-yourself from every evil thing.",
+      "literary": "When you go out in camp against your enemies, you shall guard yourself against every evil thing.",
+      "dynamic": "When you march out to camp against your enemies, you must keep yourself free from anything evil or defiling.",
+      "exegetical_note": "WLC paragraph start (English/LXX 23:9) introducing the military-camp sanctity statutes (vv. 10–15), grounded in the theology that Israel’s armed camp is a mobile sacred sphere in which Yahweh himself marches (v. 15; cf. Num 5:1–4; 1 Sam 21:6; 2 Sam 11:11). Locked מַחֲנֶה (H4264, ‘camp,’ adverbial accusative ‘as a camp / encamped,’ Swete LXX παρεμβαλεῖν), Niphal weqatal וְנִשְׁמַרְתָּ (locked שָׁמַר H8104, ‘keep/guard yourself’), and locked דָּבָר רָע (H1697 + H7451, ‘evil/unseemly thing,’ encompassing both moral misconduct and the ritual/sanitary defilements specified in vv. 11–15). Overrides OSHB ‘forasmuch as’ on עַל (H5921). SWETE LXX OFFSET NOTE: Aligned with Swete LXX 23:9 (stored at slot 23:9 due to the -1 shift). All biblical Qumran scrolls are lacunose at 23:9–11."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DEU-23-P3",
+      "is_poetry": false,
+      "analytical": "If there is among you [sg.] a man who is not clean because-of an occurrence of night, then he shall go-out to outside the camp; he shall not come into [the] midst of the camp.",
+      "literary": "If there is any man among you who is not clean because of a nocturnal emission, he shall go outside the camp; he shall not come back inside the camp.",
+      "dynamic": "If any man among you becomes ceremonially unclean because of a nighttime emission, he must go outside the camp and stay out.",
+      "exegetical_note": "Applies the priestly ritual-purity rule of Lev 15:16 specifically to Israel’s war camp (English/LXX 23:10): locked טָהוֹר (H2889, ‘clean/pure’) + OT hapax legomenon קָרֶה (H7137, ‘occurrence / mishap,’ in construct phrase מִקְּרֵה־לָיְלָה lit. ‘from an occurrence of night,’ a modest Hebrew idiom for nocturnal seminal emission; Swete LXX ἐκ ῥύσεως αὐτοῦ νυκτός ‘from his flow of night’). Locked מַחֲנֶה (H4264, 2×). SWETE LXX OFFSET & CODEX B ERROR NOTE: Aligned with Swete LXX 23:10 (stored at slot 23:10 due to the -1 shift), where Codex Vaticanus (B) suffers a scribal homoioteleuton slip—writing καὶ ἐξελεύσεται εἰς τὴν παρεμβολήν (‘and he shall go out into the camp’) by skipping ἔξω (‘outside’) and the entire closing clause לֹא יָבֹא אֶל־תּוֹךְ הַמַּחֲנֶה! All biblical Qumran scrolls are lacunose at 23:9–11."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DEU-23-P3",
+      "is_poetry": false,
+      "analytical": "And it shall be toward [the] turning of evening he shall wash in water, and at [the] going-down of the sun he may enter into [the] midst of the camp.",
+      "literary": "Then toward evening he shall bathe himself in water, and when the sun goes down he may come back into the camp.",
+      "dynamic": "As evening approaches, he must wash himself with water, and at sunset he may return to the camp.",
+      "exegetical_note": "Prescribes the standard one-day purification cycle matching Lev 15:16 (English/LXX 23:11): temporal idiom לִפְנוֹת־עֶרֶב (Qal infinitive construct פָּנָה H6437, lit. ‘at the turning of evening,’ cf. Gen 24:63; Exod 14:27), ritual bathing (יִרְחַץ בַּמָּיִם, רָחַץ H7364), and reentry at sunset (כְּבֹא הַשֶּׁמֶשׁ, marking the close of the impurity period). Locked מַחֲנֶה (H4264). SWETE LXX OFFSET NOTE: Aligned with Swete LXX 23:11 (stored at slot 23:11 due to the -1 shift, expanding ‘wash’ to λούσεται τὸ σῶμα αὐτοῦ ὕδατι ‘wash his body with water’); slot 23:12 itself is unpopulated. Extant in 4QDeutⁱ (4Q36, beginning at 23:12–16)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DEU-23-P3",
+      "is_poetry": false,
+      "analytical": "And a designated-place [lit. hand] shall be for you [sg.] outside the camp, and you [sg.] shall go-out there outside.",
+      "literary": "You shall also have a designated area outside the camp, and you shall go out there.",
+      "dynamic": "You must designate a latrine area outside the camp where you can go to relieve yourself.",
+      "exegetical_note": "Establishes sanitary field discipline far ahead of ancient military hygiene norms (English/LXX 23:12). IDIOMATIC NOUN (יָד): Feminine noun יָד (H3027, lit. ‘hand / side,’ here governing feminine verb תִּהְיֶה) bears the well-attested spatial sense ‘designated place / assigned space / site’ (cf. Num 2:17; Isa 56:5; Jer 6:3). Locked מַחֲנֶה (H4264) paired with directional שָׁמָּה חוּץ (‘thither outside’). SWETE LXX OFFSET NOTE: In the ingested Swete LXX dataset for Deuteronomy 23, slot 23:12 is unpopulated (missing LXX 23:12), while slot 23:13 belongs to MT 23:14 (trowel/peg), NOT MT 23:13! Extant in 4QDeutⁱ (4Q36, 23:12–16)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DEU-23-P3",
+      "is_poetry": false,
+      "analytical": "And a digging-peg [trowel] shall be for you [sg.] upon [among] your [sg.] gear, and it shall be when you [sg.] squat [sit] outside, then you [sg.] shall dig with it and turn-back and cover your [sg.] excrement.",
+      "literary": "And you shall have a trowel among your gear, and when you relieve yourself outside, you shall dig a hole with it and then turn back and cover your excrement.",
+      "dynamic": "Carry a small digging tool as part of your equipment. When you relieve yourself outside the camp, dig a hole with it and afterward cover up your waste.",
+      "exegetical_note": "Details hygienic waste disposal in the military camp (English/LXX 23:13). OT HAPAX LEGOMENON (אֲזֵנֶךָ, token #5): Masculine noun אָזֵן (H240, ‘implements / weapons / field gear’) occurs ONLY here in the entire Hebrew Bible; paired with יָתֵד (H3489, ‘peg / stake / digging-tool’; Swete LXX πάσσαλος), it equips every soldier with a compact entrenching peg. Notice Swete LXX 23:13 (stored at slot 23:13 due to the -1 shift) translates hapax עַל־אֲזֵנֶךָ as ἐπὶ τῆς ζώνης σου (‘upon your belt/girdle,’ perhaps associating it with אֵזוֹר ‘belt’ or specifying where the peg was carried) and euphemistically renders צֵאָתֶךָ (H6627, ‘your excrement’) as τὴν ἀσχημοσύνην σου (‘your indecency’). Qal infinitive construct בְּשִׁבְתְּךָ חוּץ (lit. ‘in your sitting outside’) is a modest euphemism for squatting to relieve oneself; note archaic plene 2ms spelling וְחָפַרְתָּה (‘and you shall dig,’ חָפַר H2658). Overrides OSHB ‘forasmuch as’ on עַל (H5921). Extant in 4QDeutⁱ (4Q36, 23:12–16)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DEU-23-P3",
+      "is_poetry": false,
+      "analytical": "For YHWH your [sg.] God [is] walking-about in [the] midst of your [sg.] camp to deliver you [sg.] and to give your [sg.] enemies before you [sg.]; therefore your [sg.] camp shall be holy, so that he does not see in you [sg.] anything indecent [lit. nakedness of a thing] and turn-away from behind you [sg.].",
+      "literary": "For Yahweh your God walks in the midst of your camp to rescue you and surrender your enemies to you. Therefore your camp shall be holy, so that he sees nothing indecent among you and does not turn back from you.",
+      "dynamic": "Yahweh your God himself walks among you in your camp to defend you and hand your enemies over to you. Keep your camp holy, so that he sees nothing indecent among you and does not turn back from you.",
+      "exegetical_note": "Provides the sublime theological rationale for camp purity (English/LXX 23:14): Hithpael active participle מִתְהַלֵּךְ (‘walking to and fro / moving about,’ הָלַךְ H1980) deliberately echoes Yahweh God walking in the Garden of Eden (Gen 3:8) and walking among Israel’s covenant dwelling (Lev 26:12; 2 Sam 7:6–7). Token #12 מַחֲנֶיךָ is spelled with plural suffix form while taking singular weqatal וְהָיָה and singular adjective קָדוֹשׁ (‘holy,’ collective ‘your camp’). KEY DEUTERONOMIC PHRASE (עֶרְוַת דָּבָר, tokens #17–18): Literally ‘nakedness of a thing/matter’ (עֶרְוָה H6172 + locked דָּבָר H1697; Swete LXX ἀσχημοσύνη πράγματος ‘indecency of a thing’), meaning ‘anything indecent/offensive’—the EXACT twin of the famous divorce phrase in 24:1! SWETE LXX OFFSET NOTE: Aligned with Swete LXX 23:14 (stored at slot 23:14 due to the -1 shift). Contains 1× H3068 (יְהוָה) and 1× H430 (אֱלֹהֶיךָ ‘your God’). Extant in 4QDeutⁱ (4Q36, 23:12–16)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DEU-23-P4",
+      "is_poetry": false,
+      "analytical": "You [sg.] shall not hand-over a slave to his master who escapes to you [sg.] from his master.",
+      "literary": "You shall not hand over to his master a slave who has escaped from his master to you.",
+      "dynamic": "If a slave escapes from his master and takes refuge with you, you must not hand him back to his master.",
+      "exegetical_note": "WLC paragraph start (English/LXX 23:15) enacting one of the most revolutionary humanitarian laws in the ancient world. Whereas every major ancient Near Eastern law code and international vassal treaty strictly mandated the capture and extradition of fugitive slaves under severe penalty (e.g., Code of Hammurabi §§15–19; Hittite treaties), Deuteronomy categorically forbids returning an escaped slave (Hiphil תַסְגִּיר, סָגַר H5462, ‘shut up / deliver over / extradite’; Niphal יִנָּצֵל, נָצַל H5337, ‘escapes / rescues himself’—primarily addressing foreign slaves fleeing cruel bondage across Israel’s borders into covenant territory, in resonance with Israel’s own Exodus escape from Egypt!). CRITICAL HUMAN-MASTER LOCK (2× H113): Tokens #5 and #10 (אֲדֹנָיו bis, morphological plural of honor for a single human slaveholder, H113 אָדוֹן) strictly denote a human ‘master’ (lowercase across all tiers—NEVER capitalized as divine ‘Lord’; Swete LXX τῷ κυρίῳ ... παρὰ τοῦ κυρίου αὐτοῦ). Locked עֶבֶד (H5650, ‘slave’). SWETE LXX OFFSET NOTE: Aligned with Swete LXX 23:15 (stored at slot 23:15 due to the -1 shift). Extant in 4QDeutⁱ (4Q36, ending at 23:16)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DEU-23-P4",
+      "is_poetry": false,
+      "analytical": "With you [sg.] he shall dwell in your [sg.] midst, in the place which he chooses in one of your [sg.] gates [towns], where [it is] good for him; you [sg.] shall not oppress him.",
+      "literary": "He shall dwell with you in your midst, in the place he chooses within one of your towns, wherever seems good to him; you shall not oppress him.",
+      "dynamic": "Let him live among you in whatever town he chooses, wherever he feels comfortable. Do not mistreat or exploit him.",
+      "exegetical_note": "Grants the escaped slave full freedom of residence and legal protection (English/LXX 23:16). RADICAL LITERARY ECHO OF SANCTUARY CENTRALIZATION: Clause בַּמָּקוֹם אֲשֶׁר־יִבְחַר בְּאַחַד שְׁעָרֶיךָ (‘in the place that he chooses in one of your towns/gates,’ מָקוֹם H4725 + בָּחַר H977 + שַׁעַר H8179) daringly repurposes the exact election formula used throughout chs. 12–26 for Yahweh’s sovereign choice of his central sanctuary (12:5, 14)! Just as Yahweh freely chooses where to dwell, the fugitive slave freely chooses where to settle (בַּטּוֹב לוֹ, locked טוֹב H2896, ‘where it is good for him / where he pleases’). Closing Hiphil prohibition לֹא תּוֹנֶנּוּ (יָנָה H3238, ‘you shall not oppress/exploit him’; Swete LXX οὐ θλίψεις αὐτόν) uses the exact verb protecting resident aliens in Exod 22:20 and Lev 19:33. SWETE LXX OFFSET NOTE: Aligned with Swete LXX 23:16 (stored at slot 23:16 due to the -1 shift, which reads μετὰ σοῦ κατοικήσει, ἐν ὑμῖν· κατοικήσει οὗ ἐὰν ἀρέσῃ αὐτῷ, οὐ θλίψεις αὐτόν). All biblical Qumran scrolls are lacunose at 23:17."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DEU-23-P5",
+      "is_poetry": false,
+      "analytical": "There shall not be a female-cult-prostitute from [the] daughters of Israel, and there shall not be a male-cult-prostitute from [the] sons of Israel.",
+      "literary": "There shall be no female cult prostitute among the daughters of Israel, nor shall there be a male cult prostitute among the sons of Israel.",
+      "dynamic": "No Israelite woman or man may ever serve as a shrine prostitute.",
+      "exegetical_note": "WLC paragraph start (English/LXX 23:17) outlawing Canaanite-style sacral/shrine prostitution among Israelite women and men. Gender-paired terms קְדֵשָׁה (H6948, feminine, cf. Gen 38:21–22; Hos 4:14) and קָדֵשׁ (H6945, masculine, cf. 1 Kgs 14:24; 15:12; 22:47; 2 Kgs 23:7)—derived ironically from the root קדשׁ (‘consecrated/devoted’ to a pagan cult)—denote ritual shrine attendants engaged in illicit sexual-cultic practices (explicitly linked to זוֹנָה ‘prostitute’ in v. 19). SWETE LXX OFFSET & DOUBLE-TRANSLATION NOTE: Aligned with Swete LXX 23:17 (stored at slot 23:17 due to the -1 shift), which famously preserves a DOUBLE translation of this single Hebrew verse—first rendering קְדֵשָׁה/קָדֵשׁ with general sexual terms (πόρνη / πορνεύων ‘prostitute / one practicing prostitution’) and then repeating the entire sentence with Hellenistic mystery-cult vocabulary (τελεσφόρος / τελισκόμενος ‘female/male cult initiate’)! Overrides automated gloss ‘Ēl persisteth’ on יִשְׂרָאֵל (2×). Extant in 4QDeutᵍ (4Q34, beginning at 23:18–20)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DEU-23-P5",
+      "is_poetry": false,
+      "analytical": "You [sg.] shall not bring [the] fee of a prostitute or [the] price of a dog [into the] house of YHWH your [sg.] God for any vow; for an abomination [detestable-thing] of YHWH your [sg.] God [are] both of them.",
+      "literary": "You shall not bring a prostitute’s hire or the price of a dog into the house of Yahweh your God to fulfill any vow, for both of them are an abomination to Yahweh your God.",
+      "dynamic": "Do not bring the earnings of a female or male prostitute into the house of Yahweh your God to fulfill any vow, because both are detestable to Yahweh your God.",
+      "exegetical_note": "Bans financing sanctuary vows (נֶדֶר H5088) from the proceeds of illicit sexual trade (English/LXX 23:18). LEXICAL IDIOM (מְחִיר כֶּלֶב): Paired in strict parallelism with אֶתְנַן זוֹנָה (‘fee/hire of a female prostitute,’ אֶתְנַן H868 + זוֹנָה H2181) and directly following v. 18’s קְדֵשָׁה/קָדֵשׁ pair, מְחִיר כֶּלֶב (lit. ‘price/wages of a dog,’ מְחִיר H4242 + כֶּלֶב H3611; Swete LXX ἄλλαγμα κυνός) is widely understood as a contemptuous Hebrew designation for a male cult prostitute (preserved concretely as ‘dog’ in OAV/OLV and unpacked cleanly as ‘male prostitute’ in ODV; compare the later moral usage of ‘dogs’ in Rev 22:15, alongside the secondary literal view barring trade proceeds from dogs). DOUBLE DIVINE NAME & LOCKS: Contains 2× H3068 (יְהוָה, #8 and #14), 2× H430 (אֱלֹהֶיךָ ‘your God,’ #9 and #15), and locked תּוֹעֵבָה (H8441, ‘abomination / detestable thing’); overrides OSHB ‘between’ on בֵּית (H1004a, ‘house of Yahweh’). SWETE LXX OFFSET NOTE: Aligned with Swete LXX 23:18 (stored at slot 23:18 due to the -1 shift). Extant in BOTH 4QDeutᵍ (4Q34, 23:18–20) and 4QDeutᶠ (4Q33, beginning at 23:19–25)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "DEU-23-P5",
+      "is_poetry": false,
+      "analytical": "You [sg.] shall not charge-interest to your [sg.] brother—interest of silver, interest of food, interest of anything which is lent-at-interest.",
+      "literary": "You shall not charge interest to your brother—interest on silver, interest on food, or interest on anything that may be lent at interest.",
+      "dynamic": "Do not charge interest on loans to a fellow Israelite, whether on money, food, or anything else on which interest is charged.",
+      "exegetical_note": "Expands the anti-usury laws of Exod 22:24 and Lev 25:36–37 from loans to the destitute to ALL loans among fellow Israelites (English/LXX 23:19). CRITICAL GLOSS OVERRIDE: Both Hiphil תַשִּׁיךְ (#2) and impersonal Qal יִשָּׁךְ (#12) derive from נָשַׁךְ (H5391, primary physical sense ‘bite,’ financial idiom ‘exact/charge interest,’ cognate with triple noun נֶשֶׁךְ H5392 ‘interest,’ lit. ‘something bitten off’ from the borrower’s livelihood; Swete LXX Οὐκ ἐκτοκιεῖς ... τόκον), overriding the raw automated OSHB gloss ‘bite; and they shall bite you fatally’! Notice that ancient Near Eastern subsistence loans carried crushing interest rates (often 20% on silver and 33% on grain in Mesopotamian codes like Hammurabi §88), which this statute abolishes within Israel’s covenant brotherhood. SWETE LXX OFFSET NOTE: Aligned with Swete LXX 23:19 (stored at slot 23:19 due to the -1 shift). Extant in BOTH 4QDeutᵍ (4Q34, ending at 23:20) and 4QDeutᶠ (4Q33, 23:19–25)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "DEU-23-P5",
+      "is_poetry": false,
+      "analytical": "To the foreigner you [sg.] may charge-interest, but to your [sg.] brother you [sg.] shall not charge-interest, so that YHWH your [sg.] God may bless you [sg.] in every outstretching of your [sg.] hand upon the land which you [sg.] [are] entering there to possess it.",
+      "literary": "To a foreigner you may charge interest, but to your brother you shall not, so that Yahweh your God may bless you in all the work of your hand in the land you are entering to possess.",
+      "dynamic": "You may charge interest on loans to a foreigner, but not to a fellow Israelite, so that Yahweh your God will bless all your endeavors in the land you are about to occupy.",
+      "exegetical_note": "Draws the classic Deuteronomic economic distinction (English/LXX 23:20, matching 15:3): interest-bearing commercial credit is permissible with a נָכְרִי (H5237, non-resident ‘foreigner’ or international merchant—distinct from the vulnerable resident alien גֵּר!), whereas fellow Israelites (אָחִיךָ) must receive interest-free support so Yahweh will bless (locked בָּרַךְ H1288) כֹּל מִשְׁלַח יָדֶךָ (‘every undertaking / outstretching of your hand,’ echoing 12:7, 18; 15:10; 28:8, 20). CRITICAL GLOSS OVERRIDE: Overrides OSHB ‘bite; bite fatally’ on both Hiphil תַשִּׁיךְ tokens (#2, #5, H5391 ‘charge interest’) and ‘forasmuch as’ on עַל (#13). Locked אֶרֶץ (H776, ‘land’). SWETE LXX OFFSET NOTE: Aligned with Swete LXX 23:20 (stored at slot 23:20 due to the -1 shift). Contains 1× H3068 (יְהוָה) and 1× H430 (אֱלֹהֶיךָ ‘your God’). Extant in 4QDeutᶠ (4Q33, 23:19–25)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "DEU-23-P6",
+      "is_poetry": false,
+      "analytical": "When you [sg.] vow a vow to YHWH your [sg.] God, you [sg.] shall not delay to pay it; for demanding YHWH your [sg.] God will demand it from you [sg.], and there would be sin in you [sg.].",
+      "literary": "When you make a vow to Yahweh your God, you shall not delay in fulfilling it; for Yahweh your God will surely require it of you, and sin would be charged to you.",
+      "dynamic": "When you make a vow to Yahweh your God, do not delay in fulfilling it, because Yahweh your God will certainly hold you to it, and you would be guilty of sin.",
+      "exegetical_note": "WLC paragraph start (English/LXX 23:21) governing voluntary religious vows (vv. 22–24, echoing Num 30:3 and later cited directly in Eccl 5:3–5). Piel לְשַׁלְּמוֹ (שָׁלַם H7999, ‘pay / fulfill / make complete’) forbids procrastination (Piel אָחַר H309), reinforced by the emphatic Qal infinitive absolute + yiqtol דָּרֹשׁ יִדְרְשֶׁנּוּ (‘demanding he will demand it / surely require it,’ Swete LXX ἐκζητῶν ἐκζητήσει). MORPHOLOGICAL MIS-TAG OVERRIDE: Token #14 מֵעִמָּךְ is erroneously tagged HR/R/Sp2fs in OSHB, whereas it is a standard masculine singular pausal form (2ms ‘from you’). DOUBLE DIVINE NAME: Contains 2× H3068 (יְהוָה, #4 and #12) and 2× H430 (אֱלֹהֶיךָ ‘your God,’ #5 and #13). SWETE LXX OFFSET NOTE: Aligned with Swete LXX 23:21 (stored at slot 23:21 due to the -1 shift). Extant in 4QDeutᶠ (4Q33, 23:19–25), 4QDeutⁱ (4Q36, beginning at 23:22–26), and 4QDeutᵏ² (4Q38a, beginning at 23:22–26)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "DEU-23-P6",
+      "is_poetry": false,
+      "analytical": "Yet if you [sg.] refrain from vowing, there shall not be sin in you [sg.].",
+      "literary": "Yet if you hold back from vowing, no sin will be charged to you.",
+      "dynamic": "However, if you choose not to make a vow, you commit no sin.",
+      "exegetical_note": "Clarifies the purely voluntary character of vows (English/LXX 23:22): Qal yiqtol תֶחְדַּל (חָדַל H2308, ‘cease / refrain / forbear’) assures worshipers that withholding a vow carries zero guilt (לֹא־יִהְיֶה בְךָ חֵטְא), reinforcing the wisdom counsel of Eccl 5:4 (‘better that you should not vow than that you should vow and not pay’). SWETE LXX OFFSET NOTE: Aligned with Swete LXX 23:22 (stored at slot 23:22 due to the -1 shift): ἐὰν δὲ μὴ θέλῃς εὔξασθαι, οὐκ ἔστιν ἐν σοὶ ἁμαρτία. Extant in 4QDeutᶠ (4Q33), 4QDeutⁱ (4Q36), and 4QDeutᵏ² (4Q38a)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "DEU-23-P6",
+      "is_poetry": false,
+      "analytical": "[The] utterance [what-goes-out] of your [sg.] lips you [sg.] shall keep and do, just as you [sg.] vowed to YHWH your [sg.] God—a freewill-offering which you [sg.] spoke with your [sg.] mouth.",
+      "literary": "Whatever goes forth from your lips you shall keep and carry out, just as you vowed freely to Yahweh your God with your own mouth.",
+      "dynamic": "You must carefully carry out whatever passes your lips, because you freely vowed it to Yahweh your God with your own mouth.",
+      "exegetical_note": "Seals the sanctity of spoken speech before God (English/LXX 23:23): מוֹצָא שְׂפָתֶיךָ (‘what goes forth from your lips,’ מוֹצָא H4161 + שָׂפָה H8193, cf. Num 30:3; Ps 89:35) paired with locked שָׁמַר (H8104) and עָשָׂה (H6213) binds the worshiper to honor any נְדָבָה (H5071, ‘freewill offering / voluntary gift,’ adverbial accusative ‘voluntarily’; Swete LXX δόμα ‘gift’) once spoken aloud. SWETE LXX OFFSET & SWAP ALERT: Aligned with Swete LXX 23:23 (stored at slot 23:23 due to the -1 shift, where Codex B reads τῷ θεῷ ‘to God,’ omitting Κύριος and σου); do not confuse Swete LXX slot 23:24 with MT 23:24—slot 23:24 holds Swete LXX 23:24, which corresponds to MT 23:26 (standing grain)! Contains 1× H3068 (יְהוָה, #7) and 1× H430 (אֱלֹהֶיךָ ‘your God,’ #8). Extant in 4QDeutᶠ (4Q33), 4QDeutⁱ (4Q36), and 4QDeutᵏ² (4Q38a)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "DEU-23-P7",
+      "is_poetry": false,
+      "analytical": "When you [sg.] enter into [the] vineyard of your [sg.] neighbor, then you [sg.] may eat grapes according-to your [sg.] appetite [soul] [to] your [sg.] fill, but into your [sg.] vessel [container] you [sg.] shall not put [any].",
+      "literary": "When you enter your neighbor’s vineyard, you may eat your fill of grapes, as many as you desire, but you shall not put any into your container.",
+      "dynamic": "When you enter your neighbor’s vineyard, you may eat all the grapes you want until you are full, but you must not put any into a basket to carry away.",
+      "exegetical_note": "WLC paragraph start (English 23:24) balancing generous hospitality to hungry travelers against property protection: idiomatic double apposition כְּנַפְשְׁךָ שָׂבְעֶךָ (locked נֶפֶשׁ H5315 ‘appetite/desire’ + שֹׂבַע H7648 ‘fill/satiety’) authorizes eating freely on the spot while forbidding commercial harvesting into a כְּלִי (H3627, ‘vessel / basket / bag’; Swete LXX ἄγγος). CRITICAL SWETE LXX VERSE SWAP: Whereas MT places the vineyard law first (23:25) and the standing-grain law second (23:26), Swete LXX REVERSES the two verses—placing standing grain first at Swete LXX 23:24 (slot 23:24) and vineyard second at Swete LXX 23:25 (slot 23:25: Ἐὰν δὲ εἰσέλθῃς εἰς τὸν ἀμπελῶνα τοῦ πλησίον σου, φάγῃ σταφυλὴν ὅσον ψυχήν σου ἐμπλησθῆναι, εἰς δὲ ἄγγος οὐκ ἐμβαλεῖς), which coincidentally aligns MT 23:25 with slot 23:25! Extant in 4QDeutᶠ (4Q33, ending at 23:25), 4QDeutⁱ (4Q36, 23:22–26), 4QDeutᵏ² (4Q38a, 23:22–26), and non-Qumran Egyptian Greek papyrus P.Ryl. 458 (Rahlfs 957, c. 150 BCE, extant across LXX 23:24–25 = MT 23:25–26)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "DEU-23-P7",
+      "is_poetry": false,
+      "analytical": "When you [sg.] enter into [the] standing-grain of your [sg.] neighbor, then you [sg.] may pluck heads-of-grain with your [sg.] hand, but a sickle you [sg.] shall not wield [swing] upon [the] standing-grain of your [sg.] neighbor.",
+      "literary": "When you enter your neighbor’s standing grain, you may pluck the heads of grain with your hand, but you shall not wield a sickle against your neighbor’s standing grain.",
+      "dynamic": "When you walk through your neighbor’s standing grain, you may pluck the heads of grain with your hands, but you must never swing a sickle through your neighbor’s grainfield.",
+      "exegetical_note": "WLC paragraph start (English 23:25) extending the traveler’s eating right to standing grain (קָמָה H7054, ‘standing grain’). RARE LEXICON & CRITICAL GLOSS OVERRIDES: (1) Feminine plural מְלִילֹת (H4425, OT hapax legomenon, ‘ripe heads/ears of grain’; Swete LXX στάχυς) overrides the misleadingly terse OSHB gloss ‘ear’; (2) Hiphil yiqtol תָנִיף (#10) comes from נוּף (H5130, ‘swing / wield / wave,’ here wielding a harvesting sickle חֶרְמֵשׁ H2770; Swete LXX δρέπανον οὐ μὴ ἐπιβάλῃς), overriding the erroneous automated OSHB homograph gloss ‘besprinkle; I have besprinkled my couch with myrrh’; also overrides ‘forasmuch as’ on עַל (#11). NEW TESTAMENT BACKGROUND: Directly cited as the lawful backdrop for Jesus’s disciples plucking and eating heads of grain as they walked through grainfields in Matt 12:1, Mark 2:23, and Luke 6:1—confirming that their action was fully authorized under Torah (the Pharisaic objection centered strictly on Sabbath work, not theft). CRITICAL SWETE LXX SWAP & EMPTY SLOT NOTE: Because Swete LXX reverses MT 23:25–26, this verse corresponds to Swete LXX 23:24 (stored at slot 23:24: Ἐὰν δὲ εἰσέλθῃς εἰς ἀμητὸν τοῦ πλησίον σου, καὶ συλλέξεις ἐν ταῖς χερσίν σου στάχυς, καὶ δρέπανον οὐ μὴ ἐπιβάλῃς ἐπ᾽ ἀμητὸν τοῦ πλησίον σου), leaving slot 23:26 unpopulated in the ingested Swete LXX dataset. Extant in 4QDeutᵃ (4Q28, archaic Hasmonean scroll beginning strictly at MT 23:26–24:8!), 4QDeutⁱ (4Q36, ending at 23:26), 4QDeutᵏ² (4Q38a, ending at 23:26), and non-Qumran Egyptian Greek papyrus P.Ryl. 458 (Rahlfs 957, c. 150 BCE, LXX 23:24–25 = MT 23:25–26)."
+    }
+  ]
+}

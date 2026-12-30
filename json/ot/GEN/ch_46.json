@@ -1,0 +1,335 @@
+{
+  "book_code": "GEN",
+  "book_name": "Genesis",
+  "chapter": 46,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "GEN-46-P1",
+      "title": "God’s Night Vision at Beersheba and Israel’s Descent into Egypt",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "GEN-46-P2",
+      "title": "The Seventy Members of the House of Jacob Who Came to Egypt",
+      "start_verse": 8,
+      "end_verse": 27
+    },
+    {
+      "id": "GEN-46-P3",
+      "title": "Reunion of Israel and Joseph in Goshen and Preparation to Meet Pharaoh",
+      "start_verse": 28,
+      "end_verse": 34
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "GEN-46-P1",
+      "is_poetry": false,
+      "analytical": "And Israel set out with all that [belonged] to him, and he came to Beersheba; and he slaughtered sacrifices to [the] God of his father Isaac.",
+      "literary": "So Israel set out with all that belonged to him and came to Beersheba, where he offered sacrifices to the God of his father Isaac.",
+      "dynamic": "So Israel set out on his journey with everything he owned. When he reached Beersheba, he offered sacrifices to the God of his father Isaac.",
+      "exegetical_note": "WLC opens a paragraph break launching Genesis 46 and Pericope 1 (vv. 1–7). DIVINE-NAME AUDIT FOR GENESIS 46: The Tetragrammaton (יהוה, H3068) does not occur anywhere in Genesis 46 (0×); instead אֱלֹהִים (‘God,’ H430) appears 3× (vv. 1, 2, 3) alongside articular הָאֵל (‘the God,’ H410, v. 3) in the Beersheba night theophany. VERIFIED JUDEAN DESERT MANUSCRIPT BOUNDS FOR GENESIS 46: ZERO Qumran Cave 1–11 biblical scrolls survive anywhere in Genesis 46. The ONLY Judean Desert biblical witness extant in this chapter is the non-Qumran Masada proto-MT fragment MasGen (Mas 1, Masada VI, Talmon, 1999; Herodian, late 1st c. BCE–1st c. CE), which preserves strictly 46:7–11 (lacunose at vv. 1–6 and vv. 12–34, including v. 27!). Override automated OSHB gloss ‘rulers; judges; divine ones; angels’ on לֵאלֹהֵי (H430). Stopping at Beersheba (בְּאֵרָה שָּׁבַע with directional heh)—the southern frontier sanctuary of Abraham (21:33) and Isaac (26:23–25), where Isaac had once been forbidden to enter Egypt (26:2)—Israel seeks covenant authorization through cognate Qal wayyiqtol + plural noun וַיִּזְבַּח זְבָחִים (‘slaughtered sacrifices,’ זָבַח H2076 + זֶבַח H2077). Swete LXX translates Beersheba as τὸ φρέαρ τοῦ ὅρκου (‘the well of the oath’), shifts וַיָּבֹא to plural ἦλθον, inserts ἐκεῖ (‘there’), and reads singular θυσίαν (‘sacrifice’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "GEN-46-P1",
+      "is_poetry": false,
+      "analytical": "And God spoke to Israel in visions of the night, and he said, “Jacob, Jacob!” And he said, “Behold me [Here I am].”",
+      "literary": "And God spoke to Israel in visions of the night and said, “Jacob, Jacob!” And he answered, “Here I am.”",
+      "dynamic": "During the night God spoke to Israel in a vision, calling, “Jacob! Jacob!” “Here I am,” Jacob replied.",
+      "exegetical_note": "CRITICAL OSHB HOMOGRAPH OVERRIDE: Feminine plural construct בְּמַרְאֹת (‘in visions of,’ מַרְאָה I H4759a) prints the erroneous homograph gloss H4759b (‘mirror’) in OSHB! Also override ‘rulers; judges; divine ones; angels’ on אֱלֹהִים (H430). Plural בְּמַרְאֹת הַלַּיְלָה (‘in visions of the night,’ rendered singular ἐν ὁράματι τῆς νυκτός in Swete LXX) marks the final patriarchal theophany in Genesis, reassuring the aged patriarch on the threshold of leaving Canaan. Notice the intimate shift from the narrator’s covenant name לְיִשְׂרָאֵל (‘to Israel’) to God’s doubled personal summons יַעֲקֹב יַעֲקֹב (‘Jacob, Jacob!’—an urgent vocal repetition echoing Abraham at Moriah in 22:11 and anticipating Moses at the burning bush in Exod 3:4). Jacob responds with the classic Hebrew cry of readiness הִנֵּנִי (‘Behold me / Here I am,’ H2009; rendered colloquially in Swete LXX as Τί ἐστιν; ‘What is it?’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "GEN-46-P1",
+      "is_poetry": false,
+      "analytical": "And he said, “I [am] the God, [the] God of your father; do not fear from going down to Egypt, for into a great nation I will make [set] you there.",
+      "literary": "Then he spoke: “I am God, the God of your father. Have no fear of going down to Egypt, for there I shall make of you a great nation.",
+      "dynamic": "God said, “I am God, the God of your father. Do not be afraid to go down to Egypt, because I will turn your family into a great nation there.",
+      "exegetical_note": "Override automated OSHB glosses on articular הָאֵל (‘the God,’ אֵל H410, recalling Bethel in 31:13; 35:1, 3) and אֱלֹהֵי (‘God of,’ H430). Emphatic pronoun אָנֹכִי (‘I’) launches a solemn self-revelation directly authorizing Israel’s migration to Egypt (contrasting with the specific famine restriction placed on Isaac in 26:2) and renewing Abraham’s foundational promise לְגוֹי גָּדוֹל (‘into a great nation,’ 12:2; 18:18). Note the unique Hebrew feminine-ending Qal infinitive construct מֵרְדָה (‘from going down,’ יָרַד H3381, GKC §69m) paired with directional מִצְרַיְמָה (‘to Egypt’). Whereas MT reads singular אָבִיךָ (‘of your father,’ referring to Isaac as in v. 1), Swete LXX generalizes to plural τῶν πατέρων σου (‘of your fathers’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "GEN-46-P1",
+      "is_poetry": false,
+      "analytical": "I myself will go down with you to Egypt, and I myself will also surely bring you up [going up]; and Joseph shall lay his hand upon your eyes.”",
+      "literary": "I myself will go down with you to Egypt, and I myself will also surely bring you back up again; and Joseph’s own hand shall close your eyes.”",
+      "dynamic": "I myself will go down to Egypt with you, and I will surely bring you back up again. And when you die, Joseph will close your eyes with his own hand.”",
+      "exegetical_note": "CRITICAL OSHB OVERRIDES: עַל (H5921) prints ‘forasmuch as,’ and dual עֵינֶיךָ (‘your eyes,’ עַיִן I H5869a) prints erroneous homograph gloss H5869b (‘spring; partridge-spring’)! Twin emphatic pronouns אָנֹכִי ... וְאָנֹכִי (‘I myself … and I myself’) guarantee God’s covenant presence outside Canaan, reinforced by a rare mixed-stem emphatic infinitive absolute construction joining Hiphil Yiqtol אַעַלְךָ (‘I will bring you up’) with adverb גַם and Qal infinitive absolute עָלֹה (‘also surely going up,’ עָלָה H5927; rendered εἰς τέλος ‘completely / at the end’ in Swete LXX)—a promise doubly fulfilled in Jacob’s funeral ascent to Machpelah (50:5–13) and Israel’s corporate Exodus out of Egypt. The concluding idiom וְיוֹסֵף יָשִׁית יָדוֹ עַל־עֵינֶיךָ (‘and Joseph shall put his hand upon your eyes,’ שִׁית H7896; Swete LXX plural τὰς χεῖρας ‘hands’) reflects the tender ancient custom whereby the most beloved surviving son closes his dying father’s eyelids (compare 50:1)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "GEN-46-P1",
+      "is_poetry": false,
+      "analytical": "And Jacob arose from Beersheba; and [the] sons of Israel carried Jacob their father, and their little-ones, and their wives in the wagons which Pharaoh had sent to carry him.",
+      "literary": "Then Jacob arose from Beersheba, and the sons of Israel carried their father Jacob, along with their little ones and their wives, in the wagons that Pharaoh had sent to carry him.",
+      "dynamic": "Then Jacob left Beersheba. The sons of Israel transported their father Jacob, their young children, and their wives in the wagons that Pharaoh had sent to carry him.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Qal wayyiqtol וַיָּקָם (‘and he arose,’ קוּם H6965) prints erroneous automated gloss ‘Leb Qamay.’ Notice the subtle transition in naming: בְנֵי־יִשְׂרָאֵל (‘the sons of Israel’) carry יַעֲקֹב אֲבִיהֶם (‘Jacob their father’), foreshadowing the corporate nation emerging from the patriarch’s family. Collective noun טַפָּם (‘their little ones / dependents,’ טַף H2945) travels with the wives and aged patriarch inside royal Egyptian עֲגָלוֹת (‘wagons / carts,’ H5699, recalling 45:19, 27). SWETE LXX DIVERGENCE: Instead of MT פַּרְעֹה (‘Pharaoh’), Swete LXX reads ἃς ἀπέστειλεν Ἰωσήφ (‘which Joseph had sent,’ harmonizing with 45:21, 27) and omits Jacob’s name before τὸν πατέρα αὐτῶν."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "GEN-46-P1",
+      "is_poetry": false,
+      "analytical": "And they took their livestock and their property which they had acquired in [the] land of Canaan, and they came to Egypt—Jacob and all his seed [offspring] with him:",
+      "literary": "They also took their livestock and the possessions they had acquired in the land of Canaan, and they came to Egypt—Jacob and all his offspring with him:",
+      "dynamic": "They also brought their livestock and all the possessions they had acquired in the land of Canaan. Thus Jacob and all his descendants came into Egypt:",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Proper geographic name כְּנַעַן (‘Canaan,’ H3667) prints erroneous homograph gloss ‘merchant; s.’ Cognate verbal phrase רְכוּשָׁם אֲשֶׁר רָכְשׁוּ (‘their property which they had acquired,’ רְכוּשׁ H7399 + רָכַשׁ H7408) echoes Abram’s departure from Haran (12:5) and Esau’s migration to Seir (36:6): despite Pharaoh’s offer in 45:20 to disregard their belongings, Israel’s household brings its pastoral wealth along. Locked glossary noun זַרְעוֹ (‘his seed / offspring,’ זֶרַע H2233) connects the migration directly to the Abrahamic covenant promises. Swete LXX translates מִקְנֵיהֶם (‘their livestock’) broadly as τὰ ὑπάρχοντα αὐτῶν (‘their goods’) and shifts plural וַיָּבֹאוּ (‘they came’) to singular εἰσῆλθεν Ἰακώβ."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "GEN-46-P1",
+      "is_poetry": false,
+      "analytical": "his sons and [the] sons of his sons with him, his daughters and [the] daughters of his sons, and all his seed [offspring] he brought with him to Egypt.",
+      "literary": "his sons and his sons’ sons with him, his daughters and his sons’ daughters—all his offspring he brought with him to Egypt.",
+      "dynamic": "he brought with him to Egypt his sons and grandsons, his daughters and granddaughters—indeed, all of his descendants.",
+      "exegetical_note": "VERIFIED MASADA MANUSCRIPT WITNESS (MasGen, Mas 1): Non-Qumran Herodian proto-MT scroll MasGen (Masada VI, Talmon, 1999; late 1st c. BCE–1st c. CE) becomes extant here and preserves strictly 46:7–11 (distinguished carefully from Qumran Cave 1–11 manuscripts). Locked glossary noun זַרְעוֹ (‘his seed / offspring,’ זֶרַע H2233). The fourfold generational merism—sons, grandsons, daughters, granddaughters—uses grammatical category plurals (בְּנֹתָיו and בְנוֹת בָּנָיו) encompassing both the two individually named women in the roster (Dinah, v. 15; Serah, v. 17) and any unnamed female descendants or daughters-in-law (compare 37:35). Fronted objects governed by Hiphil Qatal הֵבִיא (‘he brought’) emphasize Jacob’s patriarchal headship. Swete LXX inserts an extra μετ᾽ αὐτοῦ (‘with him’) after ‘daughters of his sons’ while omitting אִתּוֹ after ἤγαγεν."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "GEN-46-P2",
+      "is_poetry": false,
+      "analytical": "And these [are the] names of [the] sons of Israel who came [the ones coming] to Egypt, Jacob and his sons: [the] firstborn of Jacob, Reuben.",
+      "literary": "Now these are the names of the sons of Israel who came to Egypt, Jacob and his sons: Reuben, Jacob’s firstborn.",
+      "dynamic": "These are the names of the Israelites—Jacob and his sons—who came to Egypt: Reuben was Jacob’s firstborn.",
+      "exegetical_note": "WLC opens a setumah paragraph break launching Pericope 2 (vv. 8–27), the canonical seventy-member roster of Jacob’s house whose opening formula וְאֵלֶּה שְׁמוֹת בְּנֵי־יִשְׂרָאֵל הַבָּאִים מִצְרַיְמָה (‘And these are the names of the sons of Israel who came to Egypt’) is echoed verbatim in Exodus 1:1! Locked glossary noun בְּכֹר (‘firstborn,’ בְּכוֹר H1060) marks Reuben’s birth-order headship prior to the forfeiture oracle of 49:3–4. Including יַעֲקֹב וּבָנָיו (‘Jacob and his sons’) explains why Jacob himself is counted within Leah’s subtotal of 33 in v. 15 and the grand total of 70 in v. 27. Non-Qumran proto-MT MasGen (Mas 1, 46:7–11) is extant here."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "GEN-46-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Reuben: Hanoch, and Pallu, and Hezron, and Carmi.",
+      "literary": "The sons of Reuben: Hanoch, Pallu, Hezron, and Carmi.",
+      "dynamic": "Reuben’s sons were Hanoch, Pallu, Hezron, and Carmi.",
+      "exegetical_note": "All four Reubenite clan ancestors reappear in identical order in Exod 6:14; Num 26:5–6; and 1 Chr 5:3 (highlighting that Reuben’s offer of ‘my two sons’ in 42:37 was either selective or rhetorical). Hebrew חֲנוֹךְ (H2585) is rendered ‘Hanoch’ (harmonized with Midian’s son in 25:4) to distinguish Reuben’s firstborn from primeval Enoch (chs. 4–5). Swete LXX transcribes Ἑνὼχ καὶ Φαλλούδ, Ἁσρὼν καὶ Χαρμί (reading Φαλλούδ for MT פַּלּוּא). Non-Qumran proto-MT MasGen (Mas 1) is extant here."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "GEN-46-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Simeon: Jemuel, and Jamin, and Ohad, and Jachin, and Zohar, and Shaul, son of the Canaanite [woman].",
+      "literary": "The sons of Simeon: Jemuel, Jamin, Ohad, Jachin, Zohar, and Shaul, the son of a Canaanite woman.",
+      "dynamic": "Simeon’s sons were Jemuel, Jamin, Ohad, Jachin, Zohar, and Shaul, the son of a Canaanite woman.",
+      "exegetical_note": "Override automated OSHB etymological glosses on יָכִין (‘he will establish,’ H3199) and שָׁאוּל (‘asked,’ H7586). All six Simeonite names match Exod 6:15 verbatim, whereas later census rosters (Num 26:12–13; 1 Chr 4:24) omit Ohad and preserve clan-name variants Nemuel, Jarib, and Zerah. The matronymic בֶּן־הַכְּנַעֲנִית (‘son of the Canaanite woman,’ H3669, definite article denoting a well-known figure within the family, analogous to Judah’s Canaanite wife in 38:2) notes Shaul’s mixed parentage. Swete LXX transcribes יָכִין as Ἰαχείμ and שָׁאוּל as Σαμουήλ (‘Samuel’). Non-Qumran proto-MT MasGen (Mas 1) is extant here."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "GEN-46-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Levi: Gershon, Kohath, and Merari.",
+      "literary": "The sons of Levi: Gershon, Kohath, and Merari.",
+      "dynamic": "Levi’s sons were Gershon, Kohath, and Merari.",
+      "exegetical_note": "The three foundational Levitical clan progenitors (recurring identically in Exod 6:16; Num 3:17; 1 Chr 6:1), through whose middle branch Kohath both Moses and Aaron later descend (Exod 6:18–20). Note the compact asyndeton between Gershon and Kohath (preserved in Swete LXX Γηρσών, Καὰθ καὶ Μεραρεί). VERIFIED MASADA BOUNDARY: Non-Qumran proto-MT MasGen (Mas 1, extant strictly at 46:7–11) terminates at this verse; ZERO Qumran or Judean Desert biblical manuscripts survive for the remainder of Genesis 46 (vv. 12–34)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "GEN-46-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Judah: Er, and Onan, and Shelah, and Perez, and Zerah—now Er and Onan died in [the] land of Canaan—and [the] sons of Perez were Hezron and Hamul.",
+      "literary": "The sons of Judah: Er, Onan, Shelah, Perez, and Zerah—though Er and Onan died in the land of Canaan; and the sons of Perez were Hezron and Hamul.",
+      "dynamic": "Judah’s sons were Er, Onan, Shelah, Perez, and Zerah, although Er and Onan had died in the land of Canaan. Perez’s sons were Hezron and Hamul.",
+      "exegetical_note": "Override automated OSHB glosses on אוֹנָן (‘vigorous,’ H209), חָמוּל (‘spared,’ H2538), and כְּנַעַן (‘merchant; s,’ H3667). Clause-initial singular verb וַיָּמָת (‘and died’) governs compound subject עֵר וְאוֹנָן, explicitly recalling ch. 38 so readers see why Er and Onan are excluded from the 33-person Leah subtotal (v. 15), while Perez’s two sons Hezron and Hamul step into their place (providing 5 living Judahite descendants plus Judah = 6, and linking directly to David’s messianic line in Ruth 4:18–22). Because Perez was still young at the migration, many interpreters note that the seventy-member roster functions as an inclusive tribal-foundation census incorporating grandsons born in Egypt during Jacob’s lifetime. Swete LXX transcribes שֵׁלָה as Σηλώμ and חָמוּל as Ἰεμουήλ."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "GEN-46-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Issachar: Tola, and Puvah, and Job, and Shimron.",
+      "literary": "The sons of Issachar: Tola, Puvah, Job, and Shimron.",
+      "dynamic": "Issachar’s sons were Tola, Puvah, Job, and Shimron.",
+      "exegetical_note": "MT spells Issachar’s third son יוֹב (‘Job,’ H3102—completely distinct from Job of Uz, אִיּוֹב H347!), whereas SP (ישוב), Swete LXX (Ἰασούφ), Num 26:24, and 1 Chr 7:1 read יָשׁוּב (‘Jashub’), indicating an early orthographic contraction in MT Genesis (retained faithfully in the base text per Charter §5.2). Similarly, פֻוָּה (‘Puvah,’ H6312) appears as Puah in Num 26:23 and 1 Chr 7:1, and Swete LXX renders שִׁמְרוֹן as Ζαμβράμ."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "GEN-46-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Zebulun: Sered, and Elon, and Jahleel.",
+      "literary": "The sons of Zebulun: Sered, Elon, and Jahleel.",
+      "dynamic": "Zebulun’s sons were Sered, Elon, and Jahleel.",
+      "exegetical_note": "Override automated OSHB etymological gloss ‘wait for God!’ on יַחְלְאֵל (‘Jahleel,’ H3177). All three Zebulunite clan founders recur identically in Num 26:26. Swete LXX reads Ἁσρών (confusing אֵלוֹן with חֶצְרוֹן) and Ἁλοήλ."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "GEN-46-P2",
+      "is_poetry": false,
+      "analytical": "These [are the] sons of Leah whom she bore to Jacob in Paddan-aram, together with Dinah his daughter; all [the] persons [souls] of his sons and his daughters [were] thirty-three.",
+      "literary": "These are the sons of Leah whom she bore to Jacob in Paddan-aram, together with his daughter Dinah; all the persons, his sons and his daughters, numbered thirty-three.",
+      "dynamic": "These were the descendants of Leah whom she bore to Jacob in Paddan-aram, along with his daughter Dinah; his sons and daughters through Leah totaled thirty-three persons.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Regional name בְּפַדַּן אֲרָם (‘in Paddan-aram,’ H6307, upper Mesopotamia; Swete LXX ἐν Μεσοποταμίᾳ τῆς Συρίας) prints erroneous automated gloss ‘garden; field’ on both tokens! Locked glossary noun נֶפֶשׁ (H5315, collective singular ‘persons / souls’; Swete LXX πᾶσαι αἱ ψυχαί). EXACT MT ARITHMETIC FOR 33: Leah’s 6 sons (Reuben, Simeon, Levi, Judah, Issachar, Zebulun) + 23 living grandsons (4 + 6 + 3 + 3 [omitting dead Er & Onan] + 4 + 3) + 2 great-grandsons (Hezron, Hamul) + 1 daughter (Dinah) = 32 descendants; adding Jacob himself (head of the roster per v. 8 ‘Jacob and his sons’) gives precisely 33, reconciling seamlessly with the grand total of 70 (33 + 16 + 14 + 7 = 70 in v. 27) and the 66 traveling offspring (70 minus Jacob and Joseph’s 3 in Egypt, v. 26)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "GEN-46-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Gad: Ziphion, and Haggi, Shuni, and Ezbon, Eri, and Arodi, and Areli.",
+      "literary": "The sons of Gad: Ziphion, Haggi, Shuni, Ezbon, Eri, Arodi, and Areli.",
+      "dynamic": "Gad’s sons were Ziphion, Haggi, Shuni, Ezbon, Eri, Arodi, and Areli.",
+      "exegetical_note": "Override automated OSHB etymological glosses on גָד (‘fortunatus,’ H1410), צִפְיוֹן (‘gaze,’ H6837), and חַגִּי (‘festal,’ H2291). Notice MT’s rhythmic paired grouping of Gad’s seven sons without conjunction before Shuni and Eri (reflected in OAV). Compare Num 26:15–17, which lists Zephon, Ozni, and Arod for Ziphion, Ezbon, and Arodi; Swete LXX transcribes Σαφών, Ἁγγείς, Σαυνίς, Θασοβάν, Ἀηδίς, Ἀροηδίς, Ἀροηλείς."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "GEN-46-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Asher: Imnah, and Ishvah, and Ishvi, and Beriah, and Serah their sister; and [the] sons of Beriah: Heber and Malchiel.",
+      "literary": "The sons of Asher: Imnah, Ishvah, Ishvi, and Beriah, with Serah their sister; and the sons of Beriah: Heber and Malchiel.",
+      "dynamic": "Asher’s sons were Imnah, Ishvah, Ishvi, and Beriah, along with their sister Serah. Beriah’s sons were Heber and Malchiel.",
+      "exegetical_note": "CRITICAL OSHB GLOSS TRAP OVERRIDE: Asher’s daughter שֶׂרַח (‘Serah,’ H8294, sin + resh + het; Swete LXX Σάαρ; also Num 26:46; 1 Chr 7:30) prints the erroneous gloss ‘Sarah’ in OSHB, confusing her with matriarch שָׂרָה (H8283)! Also override automated glosses on יִמְנָה (‘the Yimnites,’ H3232) and מַלְכִּיאֵל (‘my king is Ēl,’ H4439). Alongside Dinah (v. 15), Serah is one of only two women individually named and tallied in the seventy-member roster, supplying the exact count of 16 for Zilpah’s line in v. 18 (Gad + 7 sons = 8; Asher + 4 sons + Serah + Beriah’s 2 sons = 8; total = 16)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "GEN-46-P2",
+      "is_poetry": false,
+      "analytical": "These [are the] sons of Zilpah, whom Laban gave to Leah his daughter; and she bore these to Jacob—sixteen persons [souls].",
+      "literary": "These are the descendants of Zilpah, whom Laban had given to his daughter Leah; she bore these to Jacob—sixteen persons in all.",
+      "dynamic": "These were the descendants of Zilpah, the servant Laban had given to his daughter Leah; altogether, she bore sixteen descendants to Jacob.",
+      "exegetical_note": "Recalls Laban’s wedding gift of Zilpah to Leah (29:24), pairing Leah’s maidservant directly with Leah (just as Bilhah follows Rachel in vv. 23–25). Locked glossary noun נָפֶשׁ (נֶפֶשׁ H5315, collective singular with numeral 16; Swete LXX δέκα ἓξ ψυχάς). Exact tally: Gad + 7 sons (8) + Asher + 4 sons + Serah + Beriah’s 2 sons (8) = 16."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "GEN-46-P2",
+      "is_poetry": false,
+      "analytical": "[The] sons of Rachel, wife of Jacob: Joseph and Benjamin.",
+      "literary": "The sons of Rachel, Jacob’s wife: Joseph and Benjamin.",
+      "dynamic": "The sons of Jacob’s wife Rachel were Joseph and Benjamin.",
+      "exegetical_note": "Among all four mothers in the chapter, Rachel alone receives the explicit honorific title אֵשֶׁת יַעֲקֹב (‘wife of Jacob,’ אִשָּׁה H802; Swete LXX γυναικὸς Ἰακώβ), reflecting Jacob’s enduring primary devotion to her (29:18–30; 44:27). Notice also MT’s crisp asyndetic opening without prefixed vav (Swete LXX inserts δέ)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "GEN-46-P2",
+      "is_poetry": false,
+      "analytical": "And there were born to Joseph in [the] land of Egypt—whom Asenath, daughter of Potiphera priest of On, bore to him—Manasseh and Ephraim.",
+      "literary": "To Joseph in the land of Egypt were born Manasseh and Ephraim, whom Asenath, daughter of Potiphera priest of On, bore to him.",
+      "dynamic": "In the land of Egypt, Manasseh and Ephraim were born to Joseph by Asenath, the daughter of Potiphera, priest of On.",
+      "exegetical_note": "Impersonal Niphal wayyiqtol 3ms וַיִּוָּלֵד (‘and there were born,’ יָלַד H3205) governs marked direct objects אֶת־מְנַשֶּׁה וְאֶת־אֶפְרָיִם (standard Hebrew passive syntax, compare 4:18; 21:5; 41:50). LANDMARK MT vs. SWETE LXX VARIANT (70 vs. 75 — PART 1 OF 3; see also vv. 22, 27): Whereas MT and SP list strictly Joseph’s two sons Manasseh and Ephraim here (yielding Rachel’s subtotal of 14 in v. 22 and the grand total of 70 in v. 27), Swete LXX appends FIVE additional descendants of Manasseh and Ephraim drawn from Num 26:29, 35 and 1 Chr 7:14, 20—Manasseh’s son Machir (by his Syrian concubine) and grandson Gilead, plus Ephraim’s sons Soutalaam (Shuthelah) and Taam (Tahan) and grandson Edem (Eran)—which directly drives the LXX/Acts 7:14 total of 75 in v. 27! Swete LXX also identifies אֹן (‘On,’ H204) as Ἡλίου πόλεως (‘Heliopolis’). No Qumran or Judean Desert biblical manuscript is extant here."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "GEN-46-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Benjamin: Bela, and Becher, and Ashbel, Gera, and Naaman, Ehi, and Rosh, Muppim, and Huppim, and Ard.",
+      "literary": "The sons of Benjamin: Bela, Becher, Ashbel, Gera, Naaman, Ehi, Rosh, Muppim, Huppim, and Ard.",
+      "dynamic": "Benjamin’s sons were Bela, Becher, Ashbel, Gera, Naaman, Ehi, Rosh, Muppim, Huppim, and Ard.",
+      "exegetical_note": "Override automated OSHB etymological gloss ‘young camel’ on בֶכֶר (‘Becher,’ H1071); by contrast, רֹאשׁ here is genuinely the personal proper name ‘Rosh’ (H7220, distinct from common noun רֹאשׁ H7218 ‘head’). MT groups all ten Benjaminites under the inclusive rubric בְּנֵי בִנְיָמִן (‘sons/descendants of Benjamin’), even though Num 26:38–40 and 1 Chr 8:1–5 classify Naaman and Ard as grandsons through Bela. SWETE LXX DIVERGENCE: Harmonizing toward Numbers 26 and 1 Chronicles 8, Swete LXX restructures v. 21 into three generations—three sons of Benjamin (Βάλα, Χόβωρ, Ἀσβήλ), six sons of Bela (Γηρά, Νοεμάν, Ἀγχείς, Ῥώς, Μαμφείν, Ὁφιμίν), and one son of Gera (Ἄραδ)—still naming ten Benjaminite descendants in total (3 + 6 + 1 = 10; 11 counting Benjamin himself). Combined with the eight Josephites implied by v. 20 (Joseph + 2 sons + 5 added descendants), the list names 19 Rachelite individuals, leaving Swete LXX’s tally of δέκα ὀκτώ (‘eighteen’) in v. 22 one short of the named total."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "GEN-46-P2",
+      "is_poetry": false,
+      "analytical": "These [are the] sons of Rachel who were born to Jacob; all [the] persons [souls] [were] fourteen.",
+      "literary": "These are the descendants of Rachel who were born to Jacob—fourteen persons in all.",
+      "dynamic": "These were the descendants of Rachel who were born to Jacob—fourteen persons in all.",
+      "exegetical_note": "Impersonal Pual Qatal 3ms יֻלַּד (‘was/were born,’ יָלַד H3205) governs plural בְּנֵי רָחֵל (compare 41:50; Swete LXX shifts to active οὓς ἐγέννησεν Ἰακώβ ‘whom Jacob fathered’). Locked glossary noun נֶפֶשׁ (H5315). Exact MT count: Joseph + 2 sons (3) + Benjamin + 10 sons (11) = 14. LANDMARK MT vs. SWETE LXX VARIANT (70 vs. 75 — PART 2 OF 3): Reflecting its five added Josephite descendants in v. 20 (8 including Joseph; plus Benjamin and his 10 named descendants in v. 21 = 19 individuals), Swete LXX reads δέκα ὀκτώ (‘eighteen’) here instead of MT/SP אַרְבָּעָה עָשָׂר (‘fourteen’)—a classic internal LXX arithmetic discrepancy of one (33 + 16 + 18 + 7 = 74, whereas vv. 26–27 give 66 + 9 = 75)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "GEN-46-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Dan: Hushim.",
+      "literary": "The sons of Dan: Hushim.",
+      "dynamic": "Dan’s son was Hushim.",
+      "exegetical_note": "Override automated OSHB etymological gloss ‘judge’ on דָן (H1835). Standard plural genealogical rubric וּבְנֵי (‘and the sons of,’ used conventionally even when only one son is listed, compare Num 26:8; 1 Chr 1:41; 2:8) introduces חֻשִׁים (‘Hushim,’ H2366; spelled שׁוּחָם ‘Shuham’ by metathesis in Num 26:42; Swete LXX Ἁσόμ), whose masculine plural ending reflects a tribal clan designation."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "GEN-46-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Naphtali: Jahzeel, and Guni, and Jezer, and Shillem.",
+      "literary": "The sons of Naphtali: Jahzeel, Guni, Jezer, and Shillem.",
+      "dynamic": "Naphtali’s sons were Jahzeel, Guni, Jezer, and Shillem.",
+      "exegetical_note": "Override automated OSHB etymological gloss ‘God divideth; apportioneth’ on יַחְצְאֵל (‘Jahzeel,’ H3183). All four Naphtalite clan heads recur in Num 26:48–49 and 1 Chr 7:13 (with minor spelling variants Jahziel and Shallum); Swete LXX transcribes Ἁσιὴλ καὶ Γωυνὶ καὶ Ἴσσααρ καὶ Συλλήμ."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "GEN-46-P2",
+      "is_poetry": false,
+      "analytical": "These [are the] sons of Bilhah, whom Laban gave to Rachel his daughter; and she bore these to Jacob—all [the] persons [souls] [were] seven.",
+      "literary": "These are the descendants of Bilhah, whom Laban had given to his daughter Rachel; she bore these to Jacob—seven persons in all.",
+      "dynamic": "These were the descendants of Bilhah, the servant Laban had given to his daughter Rachel; altogether, she bore seven descendants to Jacob.",
+      "exegetical_note": "Structurally mirrors Zilpah’s closing formula in v. 18, recalling Laban’s wedding gift of Bilhah to Rachel (29:29). Locked glossary noun נֶפֶשׁ (H5315). Exact count: Dan + Hushim (2) + Naphtali + 4 sons (5) = 7. Notice the deliberate heptadic architecture of MT’s four subtotals: Leah’s side (33 + 16 = 49 = 7×7) and Rachel’s side (14 + 7 = 21 = 3×7) combine to precisely 70 (10×7)!"
+    },
+    {
+      "verse": 26,
+      "pericope_id": "GEN-46-P2",
+      "is_poetry": false,
+      "analytical": "All the persons [souls] coming with [belonging to] Jacob to Egypt, those going forth from his thigh, apart from [the] wives of Jacob’s sons—all [the] persons [souls] [were] sixty-six.",
+      "literary": "All the persons belonging to Jacob who came into Egypt, who came forth from his loins, apart from the wives of Jacob’s sons—all these persons numbered sixty-six.",
+      "dynamic": "All the direct descendants of Jacob who traveled to Egypt—not counting the wives of his sons—totaled sixty-six persons.",
+      "exegetical_note": "Locked glossary noun נֶפֶשׁ (H5315, twice). Concrete Hebrew genealogical idiom יֹצְאֵי יְרֵכוֹ (‘those coming forth from his thigh/loins,’ יָרֵךְ H3409; Swete LXX οἱ ἐξελθόντες ἐκ τῶν μηρῶν αὐτοῦ, echoing 35:11 and anticipating Exod 1:5; Judg 8:30) restricts this count to Jacob’s biological descendants, explicitly excluding נְשֵׁי בְנֵי־יַעֲקֹב (‘the wives of Jacob’s sons’). Preposition לְיַעֲקֹב (‘belonging to Jacob’; Swete LXX μετὰ Ἰακώβ ‘with Jacob’) denotes lineage affiliation. EXACT MT ARITHMETIC: Taking the four maternal subtotals (33 + 16 + 14 + 7 = 70) and subtracting Jacob himself (counted in Leah’s 33) along with Joseph, Manasseh, and Ephraim (3 already residing in Egypt) leaves exactly 66 direct descendants who migrated down from Canaan."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "GEN-46-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Joseph who were born to him in Egypt [were] two persons [souls]; all the persons [souls] of [the] house of Jacob who came to Egypt [were] seventy.",
+      "literary": "And the sons of Joseph who were born to him in Egypt were two persons; all the persons of the house of Jacob who came into Egypt were seventy.",
+      "dynamic": "With the two sons born to Joseph in Egypt, the members of Jacob’s household who came to Egypt totaled seventy in all.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Construct בֵית (‘house / household,’ H1004a) prints homograph gloss H1004b (‘between’). Locked glossary noun נֶפֶשׁ (H5315, twice). Notice feminine singular Qatal with relative article הַבָּאָה (‘who came,’ agreeing with collective feminine הַנֶּפֶשׁ). MT & SP TOTAL OF 70: Adding Jacob (1) + Joseph (1) + Joseph’s 2 Egypt-born sons (2) to the 66 travelers of v. 26 yields precisely 70 (שִׁבְעִים, harmonized with MT Exod 1:5 and Deut 10:22)—the symbolic number of covenant fullness mirroring the 70 nations of Genesis 10. LANDMARK TEXT-CRITICAL VARIANT (70 vs. 75 — PART 3 OF 3) & VERIFIED DSS AUDIT: Swete LXX reads ψυχαὶ ἐννέα (‘nine persons’—reflecting Joseph’s 2 sons plus the 5 added descendants in v. 20 = 7 Egypt-born descendants, counted alongside Joseph and Jacob as 9 to reconcile 66 + 9 = 75) and totals ἑβδομήκοντα πέντε (‘seventy-five,’ matching LXX Exod 1:5 and Stephen’s quotation in Acts 7:14). STRICT MANUSCRIPT BOUNDARY NOTE: Genesis 46:27 is completely lacunose in ALL Qumran and Judean Desert biblical scrolls (non-Qumran MasGen / Mas 1 ends at 46:11!). However, early Hebrew textual attestation for 75 survives strictly at the parallel census verse Exod 1:5 in Qumran Cave 4 manuscripts 4QExodᵇ (4Q13, DJD XII, Cross, p. 85: חמש ושבעים נפש, ‘seventy-five souls’) and fragmentarily 4QGen-Exodᵃ (4Q1, DJD XII, Davila, frg. 17: [שבעים] וחמש), demonstrating that the LXX/Acts 7:14 figure of 75 rested on an authentic Second Temple Hebrew textual tradition alongside MT and SP’s 70."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "GEN-46-P3",
+      "is_poetry": false,
+      "analytical": "And Judah he sent before him to Joseph, to direct [show the way] before him to Goshen; and they came into [the] land of Goshen.",
+      "literary": "Now he sent Judah ahead of him to Joseph to show the way before him to Goshen, and they came into the land of Goshen.",
+      "dynamic": "Jacob sent Judah ahead of him to Joseph to get directions to Goshen, and soon they arrived in the region of Goshen.",
+      "exegetical_note": "WLC opens a setumah paragraph break launching Pericope 3 (vv. 28–34). CRITICAL OSHB HOMOGRAPH OVERRIDE: Hiphil infinitive construct לְהוֹרֹת (‘to direct / show the way,’ יָרָה III H3384b, cognate with תּוֹרָה) prints erroneous homograph gloss H3384a (‘shoot; pour; shoot with arrows’)! Fronted direct object וְאֶת־יְהוּדָה (‘and Judah’) publicly confirms Judah’s newly established leadership among the brothers following his substitutionary plea (44:18–34). SP reads להראות (‘to appear before him’), while Swete LXX renders συναντῆσαι αὐτῷ καθ᾽ Ἡρώων πόλιν εἰς γῆν Ῥαμεσσή (‘to meet him near Heroonpolis in the land of Rameses’—identifying the Goshen frontier approach with Pithom / Tell el-Maskhuta in Wadi Tumilat). Directional heh appears on both גֹּשְׁנָה and construct אַרְצָה גֹּשֶׁן."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "GEN-46-P3",
+      "is_poetry": false,
+      "analytical": "And Joseph harnessed his chariot and went up to meet Israel his father to Goshen; and he appeared to him, and he fell upon his neck and wept upon his neck continuously [a long while].",
+      "literary": "Joseph harnessed his chariot and went up to Goshen to meet his father Israel. He presented himself to him, fell upon his neck, and wept there a long while.",
+      "dynamic": "Joseph had his chariot harnessed and went up to Goshen to meet his father Israel. As soon as Joseph appeared before him, he threw his arms around his father’s neck and wept there for a long time.",
+      "exegetical_note": "Override automated OSHB gloss ‘forasmuch as’ on both tokens of עַל (H5921). Qal wayyiqtol וַיֶּאְסֹר (‘harnessed / hitched,’ אָסַר H631, here idiomatically causative of royal attendants; Swete LXX plural τὰ ἅρματα αὐτοῦ) + וַיַּעַל (‘went up,’ ascending toward the eastern Delta frontier) convey eager royal honor. Strikingly, Niphal wayyiqtol וַיֵּרָא אֵלָיו (‘he appeared / presented himself to him,’ רָאָה H7200; Swete LXX ὀφθεὶς αὐτῷ) is elsewhere in Genesis almost exclusively reserved for divine theophanies (12:7; 17:1; 18:1; 26:2; 35:9), investing this long-awaited reunion with solemn awe. Plural צַוָּארָיו (‘his neck,’ compare 33:4; 45:14) + adverb עוֹד (‘continuously / a long while,’ rendered κλαυθμῷ πίονι ‘with abundant weeping’ in Swete LXX) mark the fifth of seven weeping scenes in the Joseph novella. As in v. 28, Swete LXX reads καθ᾽ Ἡρώων πόλιν (‘near Heroonpolis’) for MT גֹּשְׁנָה."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "GEN-46-P3",
+      "is_poetry": false,
+      "analytical": "And Israel said to Joseph, “Let me die this time [now], after my seeing your face, because you [are] still alive!”",
+      "literary": "Then Israel said to Joseph, “Now let me die, since I have seen your face and know that you are still alive.”",
+      "dynamic": "Then Israel said to Joseph, “Now I am ready to die, since I have seen your face and know for myself that you are still alive.”",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Predicate adjective חָי (‘alive,’ H2416a; locked glossary vitality family) prints homograph gloss H2416b (‘kinsfolk’)! Cohortative אָמוּתָה (‘let me die / I am ready to die,’ מוּת H4191) + articular הַפָּעַם (‘this time / now,’ H6471; Swete LXX Ἀποθανοῦμαι ἀπὸ τοῦ νῦν) voices Israel’s serene Nunc Dimittis (anticipating Luke 2:29): the father who once swore to go down mourning to Sheol (37:35) now feels wholly fulfilled after beholding Joseph’s face (רְאוֹתִי אֶת־פָּנֶיךָ, echoing Jacob’s reconciled reunion with Esau in 33:10)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "GEN-46-P3",
+      "is_poetry": false,
+      "analytical": "And Joseph said to his brothers and to [the] house of his father, “I will go up and tell Pharaoh, and I will say to him, ‘My brothers and [the] house of my father, who [were] in [the] land of Canaan, have come to me.",
+      "literary": "Joseph said to his brothers and to his father’s household, “I will go up and report to Pharaoh, and say to him, ‘My brothers and my father’s household, who were in the land of Canaan, have come to me.",
+      "dynamic": "Then Joseph said to his brothers and to his father’s entire household, “I will go up and inform Pharaoh, telling him, ‘My brothers and my father’s household, who were living in the land of Canaan, have arrived here to join me.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDES: Both tokens of בֵּית (‘house / household,’ H1004a) print homograph gloss H1004b (‘between’), and כְּנַעַן (‘Canaan,’ H3667) prints ‘merchant; s.’ Paired first-person cohortatives וְאַגִּידָה ... וְאֹמְרָה (‘and let me tell … and let me say’) follow אֶעֱלֶה (‘I will go up’—court protocol for ascending to the sovereign’s residence). Swete LXX shortens the opening addressees by omitting וְאֶל־בֵּית אָבִיו (‘and to his father’s household’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "GEN-46-P3",
+      "is_poetry": false,
+      "analytical": "And the men [are] shepherds of flock[s], for men of livestock they have been; and their flocks and their herds and all that [belongs] to them they have brought.’",
+      "literary": "The men are shepherds, for they have been keepers of livestock, and they have brought their flocks and their herds and all that belongs to them.’",
+      "dynamic": "The men are shepherds; they have always raised livestock, and they have brought their flocks, their herds, and everything they own.’",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Qal active participle construct רֹעֵי (‘shepherds / tenders of,’ רָעָה H7462a) prints erroneous automated gloss ‘binding-house of the shepherds’! Joseph carefully pairs רֹעֵי צֹאן (‘shepherds of small livestock [sheep and goats],’ H6629) with the broader, more dignified occupational designation אַנְשֵׁי מִקְנֶה (‘men/keepers of livestock,’ H4735; Swete LXX ἄνδρες κτηνοτρόφοι), laying diplomatic groundwork for his explicit coaching in v. 34."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "GEN-46-P3",
+      "is_poetry": false,
+      "analytical": "And it shall be when Pharaoh calls to you and says, ‘What [is] your occupation [works]?’",
+      "literary": "When Pharaoh summons you and asks, ‘What is your occupation?’",
+      "dynamic": "When Pharaoh sends for you and asks, ‘What is your occupation?’",
+      "exegetical_note": "Classic conditional-procedural sequence וְהָיָה כִּי + Yiqtol יִקְרָא + Weqatal וְאָמַר (‘when Pharaoh calls for you and says’). Plural construct מַעֲשֵׂיכֶם (‘your deeds / works / occupation,’ מַעֲשֶׂה H4639; rendered singular Τί τὸ ἔργον ὑμῶν ἐστίν; in Swete LXX) anticipates Pharaoh’s verbatim question in 47:3."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "GEN-46-P3",
+      "is_poetry": false,
+      "analytical": "then you shall say, ‘Men of livestock have your servants been from our youth and until now, both we and also our fathers,’ in order that you may dwell in [the] land of Goshen—for an abomination of Egypt [the Egyptians] [is] every shepherd of flock[s].”",
+      "literary": "you shall answer, ‘Your servants have been keepers of livestock from our youth even until now, both we and our fathers,’ so that you may dwell in the land of Goshen, for every shepherd of flocks is an abomination to the Egyptians.”",
+      "dynamic": "answer him, ‘Your servants have been keepers of livestock from our youth right up to the present, just as our ancestors were.’ Then you will be allowed to settle in the region of Goshen, because the Egyptians detest all shepherds.”",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Qal active participle construct רֹעֵה (‘shepherd of,’ רָעָה H7462a) prints erroneous automated gloss ‘binding-house of the shepherds’! Joseph displays consummate pastoral statesmanship: coaching his brothers to describe themselves as אַנְשֵׁי מִקְנֶה (‘keepers of livestock’) while recognizing Egyptian agrarian and cultic disdain for Asiatic nomadic pastoralists (כִּי־תוֹעֲבַת מִצְרַיִם כָּל־רֹעֵה צֹאן, using תּוֹעֵבָה H8441 ‘abomination / ritual detestation,’ echoing Egyptian dining taboos in 43:32), he strategically secures the lush, autonomous eastern Delta frontier of Goshen—sheltering Israel from assimilation into Egypt’s urban temple culture. Ironically, the brothers blurt out רֹעֵה צֹאן directly in 47:3 anyway, yet Pharaoh still grants Goshen generously! Swete LXX again expands Goshen to ἐν γῇ Γέσεμ Ἀραβίᾳ (‘in the land of Gesem in Arabia,’ matching 45:10)."
+    }
+  ]
+}

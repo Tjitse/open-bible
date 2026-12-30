@@ -1,0 +1,233 @@
+{
+  "book_code": "DEU",
+  "book_name": "Deuteronomy",
+  "chapter": 18,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DEU-18-P1",
+      "title": "Provision for the Levitical Priests",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "DEU-18-P2",
+      "title": "Prohibition of Pagan Occult Practices",
+      "start_verse": 9,
+      "end_verse": 14
+    },
+    {
+      "id": "DEU-18-P3",
+      "title": "The Promise of a Prophet Like Moses",
+      "start_verse": 15,
+      "end_verse": 19
+    },
+    {
+      "id": "DEU-18-P4",
+      "title": "Discerning True and False Prophets",
+      "start_verse": 20,
+      "end_verse": 22
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DEU-18-P1",
+      "is_poetry": false,
+      "analytical": "There shall not be for the priests the Levites—[the] whole tribe of Levi—a portion and an inheritance with Israel; [the] food-offerings [gift-offerings] of YHWH and his inheritance they shall eat.",
+      "literary": "The Levitical priests—indeed, the whole tribe of Levi—shall have no portion or inheritance with Israel; they shall eat the food offerings of Yahweh and his inheritance.",
+      "dynamic": "The Levitical priests—in fact, the entire tribe of Levi—will receive no territorial share or inheritance among Israel. Instead, they will eat from the food offerings of Yahweh and the portions belonging to him.",
+      "exegetical_note": "WLC opens the first of five Masoretic paragraph breaks in Deuteronomy 18 (vv. 1, 3, 6, 9, 14), turning from the constitutional law of the king (17:14–20) to Israel’s sacred ministry—the Levitical priesthood (vv. 1–8) and the covenant prophet (vv. 15–22). CHAPTER AUDIT: Deuteronomy 18 comprises 22 prose verses (0 poetic verses), 304 WLC tokens, strictly 19× H3068 (יְהוָה at vv. 1, 2, 5 bis, 6, 7 bis, 9, 12 bis, 13, 14, 15, 16 bis, 17, 21, 22 bis), 0× H3069/H3050/H136, 10× H430 (אֱלֹהִים: 9× ‘God’ + 1× foreign ‘gods’ at 18:20#16), 0 Masoretic Ketiv/Qere pairs, 5 WLC paragraph starts (vv. 1, 3, 6, 9, 14), and 22/22 1:1 Swete LXX verse alignment. VERIFIED QUMRAN DSS BOUNDS FOR DEUTERONOMY 18 (DJD V, XIV): biblical scroll 4QDeutᶜ (4Q30) strictly at 18:1; biblical scroll 4QDeutᶠ (4Q33) strictly at 18:6–10 and 18:18–22; non-biblical messianic anthology 4Q175 (Testimonia, lines 5–8) quoting 18:18–19; all other Judaean Desert manuscripts are lacunose across ch. 18. CRITICAL OSHB OVERRIDES & LOCKS: (1) Token #12 אִשֵּׁי (locked plural construct of אִשֶּׁה H801, ‘food offerings / gift offerings,’ harmonized across Leviticus and Numbers) MUST override raw gloss ‘an offering made by fire’; (2) token #8 חֵלֶק (H2506a, ‘portion / share,’ echoed in 10:9; Num 18:20) overrides erroneous homograph gloss ‘smoothness; seductiveness’; (3) token #6 שֵׁבֶט (H7626, ‘tribe’) overrides ‘rod; staff’; (4) token #11 יִשְׂרָאֵל (H3478) overrides ‘Ēl persisteth.’ Distinctive Deuteronomic appositional title הַכֹּהֲנִים הַלְוִיִּם (‘the Levitical priests,’ matching 17:9, 18; 24:8) stands in apposition to כָּל־שֵׁבֶט לֵוִי (‘the whole tribe of Levi’). The closing object pair אִשֵּׁי יְהוָה וְנַחֲלָתוֹ (‘the food offerings of Yahweh and his inheritance’—i.e., the tithes and sacred revenues belonging to Yahweh) governs Qal yiqtol 3mp with paragogic nun יֹאכֵלוּן (‘they shall eat’), whereas Swete LXX construes נַחֲלָתוֹ as a nominal predicate pluralized to the Levites (καρπώματα Κυρίου ὁ κλῆρος αὐτῶν, φάγονται αὐτά ‘the offerings of the Lord are their inheritance; they shall eat them’). Contains H3068 (יְהוָה). Extant in biblical scroll 4QDeutᶜ (4Q30, its sole extant verse in ch. 18)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DEU-18-P1",
+      "is_poetry": false,
+      "analytical": "And an inheritance there shall not be to him in [the] midst of his brothers; YHWH, he [is] his inheritance, just as he spoke [promised] to him.",
+      "literary": "They shall have no inheritance among their brothers; Yahweh himself is their inheritance, just as he promised them.",
+      "dynamic": "They will have no land inheritance among their fellow tribes; Yahweh himself is their inheritance, just as he promised them.",
+      "exegetical_note": "Echoes Deut 10:9 and Yahweh’s solemn covenant promise to Aaron in Num 18:20 (‘I am your portion and your inheritance among the Israelites’; cf. Josh 13:14, 33). WLC employs collective 3ms singular suffixes throughout (לּוֹ ... אֶחָיו ... נַחֲלָתוֹ ... לוֹ) referring back to singular כָּל־שֵׁבֶט לֵוִי (‘the whole tribe of Levi,’ v. 1)—preserved literally in OAV and rendered naturally as collective plural in OLV/ODV; Swete LXX shifts the first half to plural (αὐτοῖς ... ἀδελφοῖς αὐτῶν) before reverting to singular (αὐτοῦ ... αὐτῷ). Emphatic resumptive pronoun הוּא in יְהוָה הוּא נַחֲלָתוֹ (‘Yahweh himself is his inheritance,’ locked נַחֲלָה H5159) highlights that Levi’s lack of farmland is not deprivation but supreme spiritual privilege. Contains H3068 (יְהוָה). (Zero extant verified biblical Qumran scrolls survive across 18:2–5.)"
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DEU-18-P1",
+      "is_poetry": false,
+      "analytical": "And this shall be [the] rightful-due [ordinance] of the priests from with the people, from with those slaughtering the sacrifice, whether ox or sheep [or goat]: one shall give to the priest the shoulder [foreleg], and the two cheeks [jowls], and the inner-stomach.",
+      "literary": "And this shall be the priests’ rightful due from the people, from those who offer a sacrifice, whether an ox or a sheep: they shall give to the priest the shoulder, both cheeks, and the inner stomach.",
+      "dynamic": "This is the rightful share due to the priests from anyone among the people who offers a sacrifice, whether an ox or a sheep: the worshiper must give the priest the shoulder, the jowls, and the inner stomach.",
+      "exegetical_note": "WLC opens the second Masoretic paragraph break of ch. 18 (v. 3), specifying the concrete sanctuary dues (מִשְׁפַּט הַכֹּהֲנִים ‘the rightful due of the priests,’ locked מִשְׁפָּט H4941; Swete LXX ἡ κρίσις τῶν ἱερέων) owed by worshipers offering a slaughtered sacrifice (זֹבְחֵי הַזֶּבַח, locked זֶבַח H2077; cf. 1 Sam 2:13). OSHB OVERRIDE: Token #6 הָעָם (H5971, ‘the people’) overrides automated gloss ‘kinsman.’ Three specific cuts are mandated from any ox (שׁוֹר) or small-flock animal (שֶׂה, sheep or goat): the shoulder/foreleg (הַזְּרֹעַ H2220; Swete LXX τὸν βραχίονα), the dual cheeks/jowls (וְהַלְּחָיַיִם H3895; LXX τὰ σιαγόνια), and the fourth/inner stomach (וְהַקֵּבָה, OT hapax H6896; Swete LXX τὸ ἔνυστρον, specifically the abomasum of ruminants). Complementing Lev 7:32–34 (which assigns the breast and right thigh of peace offerings to the priests), Deuteronomy secures priestly provision from general sacrificial or fellowship slaughter (note impersonal 3ms weqatal וְנָתַן ‘one shall give’ following plural זֹבְחֵי). (All biblical Qumran scrolls are lacunose across 18:2–5.)"
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DEU-18-P1",
+      "is_poetry": false,
+      "analytical": "[The] firstfruits [first-part] of your [sg.] grain, your [sg.] new-wine, and your [sg.] fresh-oil, and [the] firstfruits of [the] shearing of your [sg.] flock, you [sg.] shall give to him.",
+      "literary": "The firstfruits of your grain, your new wine, and your fresh oil, and the first of the fleece of your flock, you shall give to him.",
+      "dynamic": "You must also give him the firstfruits of your grain, your new wine, and your fresh oil, as well as the first wool sheared from your sheep.",
+      "exegetical_note": "Shifts from third-person description (v. 3) to direct 2ms covenant address (תִּתֶּן־לּוֹ ‘you shall give to him’), pairing Deuteronomy’s classic Mediterranean agricultural triad—grain (דָּגָן H1715), new wine (תִּירוֹשׁ H8492), and fresh oil (יִצְהָר H3323, echoing 7:13; 11:14; 12:17; 14:23)—with a distinctively Deuteronomic textile offering: רֵאשִׁית גֵּז צֹאנְךָ (‘the firstfruits of the shearing/fleece of your flock,’ locked רֵאשִׁית H7225 + גֵּז H1488; Swete LXX τὴν ἀπαρχὴν τῶν κουρῶν τῶν προβάτων σου), complementing the priestly agricultural firstfruits of Num 18:12 so that the landless priests are clothed as well as fed."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DEU-18-P1",
+      "is_poetry": false,
+      "analytical": "For him YHWH your [sg.] God has chosen out of all your [sg.] tribes, to stand to minister in [the] name of YHWH—he and his sons all the days.",
+      "literary": "For Yahweh your God has chosen him from among all your tribes to stand and minister in the name of Yahweh—both he and his sons for all days to come.",
+      "dynamic": "For Yahweh your God has chosen him and his descendants out of all your tribes to stand and minister in the name of Yahweh forever.",
+      "exegetical_note": "Grounds priestly material support directly in divine election (fronted בוֹ בָּחַר ‘him [Levi] Yahweh your God has chosen,’ locked בָּחַר H977; cf. 10:8). OSHB OVERRIDES: Token #5 אֱלֹהֶיךָ (H430, ‘your God’) overrides ‘rulers; judges’; token #7 שְׁבָטֶיךָ (H7626, ‘your tribes’) overrides ‘rods; staffs.’ MAJOR SWETE LXX EXPANSION: Whereas MT reads simply לַעֲמֹד לְשָׁרֵת בְּשֵׁם־יְהוָה הוּא וּבָנָיו כָּל־הַיָּמִים (‘to stand to minister in the name of Yahweh, he and his sons all the days’), Swete LXX expands the liturgy by adding ‘and to bless’ (λειτουργεῖν καὶ εὐλογεῖν ἐπὶ τῷ ὀνόματι αὐτοῦ, harmonizing directly with 10:8 and 21:5), supplies ἔναντι Κυρίου τοῦ θεοῦ (‘before the Lord God’) after ‘to stand,’ omits ‘your God’ after the first Κύριος, and replaces כָּל־הַיָּמִים (‘all the days / forever’) with ἐν τοῖς υἱοῖς Ἰσραήλ (‘among the sons of Israel’). Contains 2× H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DEU-18-P1",
+      "is_poetry": false,
+      "analytical": "And if the Levite comes from one of your [sg.] gates, from all Israel where he [is] sojourning there, and he comes with all [the] desire of his soul [being] to the place which YHWH will choose,",
+      "literary": "And if a Levite comes from any of your towns anywhere in Israel where he has been living, coming with all his heart’s desire to the place that Yahweh will choose,",
+      "dynamic": "If a Levite chooses to move from any of your towns anywhere in Israel where he has been living, and comes with wholehearted desire to the place Yahweh will choose,",
+      "exegetical_note": "WLC opens the third Masoretic paragraph break of ch. 18 (v. 6), establishing equal sanctuary access for provincial Levites displaced by the centralization of worship (ch. 12). CRITICAL SPLIT-SENSE OSHB OVERRIDE: Token #10 גָּר (Qal active participle of גּוּר I H1481a, ‘sojourning / residing,’ confirmed by Swete LXX παροικεῖ) MUST override the automated homograph gloss ‘dread; be afraid; stand in awe’ (from גּוּר III H1481c, which applies instead at 18:22#21!). Also overrides ‘Ēl persisteth’ on יִשְׂרָאֵל (H3478). בְּכָל־אַוַּת נַפְשׁוֹ (‘with all the desire of his soul,’ אַוָּה H185 + locked נֶפֶשׁ H5315, echoing 12:15, 20, 21) underscores voluntary relocation to הַמָּקוֹם אֲשֶׁר־יִבְחַר יְהוָה (‘the place that Yahweh will choose’—MT/LXX future יִבְחַר vs. SP perfect בחר ‘has chosen’; notably Swete LXX omits Κύριος at the very end of v. 6 and translates שְׁעָרֶיךָ ‘your gates’ idiomatically as τῶν πόλεων ‘the cities’). Syntactically, v. 6 forms the conditional protasis completed by v. 7. Contains H3068 (יְהוָה). VERIFIED DSS: 4QDeutᶠ (4Q33, DJD XIV) begins its first extant band in ch. 18 here (18:6–10)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DEU-18-P1",
+      "is_poetry": false,
+      "analytical": "then he shall minister in [the] name of YHWH his God, like all his brothers the Levites who [are] standing there before [the face of] YHWH.",
+      "literary": "then he may minister in the name of Yahweh his God, just like all his fellow Levites who stand there before Yahweh.",
+      "dynamic": "he may minister in the name of Yahweh his God, just like all his fellow Levites who serve there in the presence of Yahweh.",
+      "exegetical_note": "Supplies the legal apodosis to v. 6 via Piel weqatal וְשֵׁרֵת (שָׁרַת H8334, ‘then he shall/may minister’), guaranteeing any country Levite who relocates to the central sanctuary full ministerial standing alongside his resident brothers (כְּכָל־אֶחָיו הַלְוִיִּם הָעֹמְדִים שָׁם לִפְנֵי יְהוָה, echoing v. 5; compare the later historical tension during Josiah’s reform in 2 Kgs 23:9, where provincial priests were barred from the Jerusalem altar though permitted to share priestly food). Swete LXX expands final לִפְנֵי יְהוָה to ἐναντίον Κυρίου τοῦ θεοῦ σου (‘before the Lord your God’). Contains 2× H3068 (יְהוָה) and H430 (אֱלֹהָיו). Extant in 4QDeutᶠ (4Q33, 18:6–10)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DEU-18-P1",
+      "is_poetry": false,
+      "analytical": "Portion like portion they shall eat, apart-from [besides] his sales [proceeds] concerning the fathers [patrimony].",
+      "literary": "They shall eat equal portions, apart from whatever proceeds he has from the sale of his family property.",
+      "dynamic": "He will receive an equal share of the food to eat, in addition to whatever income he has from the sale of his family property.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDES & ANCESTRAL PROPERTY CRUX: Both tokens of חֵלֶק (#1, #2, H2506a, ‘portion / share’) override erroneous gloss ‘smoothness; seductiveness,’ and עַל (#6, H5921) overrides ‘forasmuch as.’ Distributive idiom חֵלֶק כְּחֵלֶק יֹאכֵלוּ (‘portion like portion they shall eat,’ i.e., equal shares of the sanctuary offerings) guarantees non-discriminatory support for the newly arrived Levite. The closing four-word clause לְבַד מִמְכָּרָיו עַל־הָאָבוֹת (lit. ‘apart from his sales upon/concerning the fathers’) is notoriously terse Hebrew: preposition לְבַד (‘apart from / besides’) lacks its usual separate מִן (perhaps fused haplographically with מִמְכָּרָיו from מִמְכָּר H4465 ‘sale/proceeds,’ cf. Lev 25:32–34 permitting Levites to sell and redeem houses in Levitical towns), while עַל־הָאָבוֹת denotes patrimony inherited from one’s ancestors. SWETE LXX: Renders μερίδα μεμερισμένην φάγεται, πλὴν τῆς πράσεως τῆς κατὰ πατριάν (‘he shall eat an allotted portion, apart from the sale according to his paternal estate’), shifting the verb to singular and confirming the patrimonial-sale sense—meaning private proceeds from selling a hometown family dwelling do not reduce his equal share of sanctuary food. Extant in 4QDeutᶠ (4Q33, 18:6–10)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DEU-18-P2",
+      "is_poetry": false,
+      "analytical": "When you [sg.] [are] coming into the land which YHWH your [sg.] God [is] giving to you [sg.], you [sg.] shall not learn to do according-to [the] abominations [detestable-things] of those nations.",
+      "literary": "When you enter the land that Yahweh your God is giving you, you shall not learn to imitate the abominations of those nations.",
+      "dynamic": "When you enter the land Yahweh your God is giving you, do not learn to copy the detestable customs of those nations.",
+      "exegetical_note": "WLC opens the fourth Masoretic paragraph break of ch. 18 (v. 9), introducing Israel’s comprehensive ban on Canaanite occultism (vv. 9–14) as the dark foil for the true prophet raised up by Yahweh (vv. 15–22). MORPHOLOGY ALERT: Token #10 לָךְ (‘to you’) is a standard 2ms pausal form automatedly mis-tagged Sp2fs in OSHB; rendered uniformly 2ms across all tiers. Uses locked תּוֹעֵבָה (H8441, ‘abominations / detestable practices’) and locked גּוֹי (H1471, ‘nations’); Qal yiqtol לֹא־תִלְמַד (‘you shall not learn,’ לָמַד H3925) warns against acquiring pagan ritual techniques as Israel takes possession of Canaan (echoing 12:29–31). Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). Extant in 4QDeutᶠ (4Q33, 18:6–10)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DEU-18-P2",
+      "is_poetry": false,
+      "analytical": "There shall not be found in [among] you [sg.] one causing his son or his daughter to pass-through the fire, one divining divinations, a soothsayer, or an omen-reader [augur], or a sorcerer,",
+      "literary": "No one shall be found among you who passes his son or daughter through the fire, or who practices divination, soothsaying, omen-reading, or sorcery,",
+      "dynamic": "No one among you may sacrifice his son or daughter in the fire, or practice divination, fortune-telling, reading omens, or sorcery,",
+      "exegetical_note": "Opens the Torah’s most comprehensive ninefold catalog of prohibited occult practices (five in v. 10, four in v. 11): (1) מַעֲבִיר בְּנוֹ־וּבִתּוֹ בָּאֵשׁ (‘one who makes his son or his daughter pass through the fire’—child sacrifice, echoing 12:31; Lev 18:21; 20:2–5; Swete LXX renders περικαθαίρων ... ἐν πυρί ‘purifying in fire’); (2) קֹסֵם קְסָמִים (‘one who practices divination,’ cognate Qal participle + plural noun from קָסַם H7080/H7081—note OSHB transposes Strong’s H7081 onto the verb and H7080 onto the noun; LXX μαντευόμενος μαντείαν); (3) מְעוֹנֵן (Poel participle of עָנַן H6049, ‘soothsayer / fortune-teller,’ harmonized with Lev 19:26; LXX κληδονιζόμενος); (4) וּמְנַחֵשׁ (Piel participle of נָחַשׁ H5172, ‘augur / interpreter of omens,’ harmonized with Gen 44:5; Lev 19:26; LXX οἰωνιζόμενος); and (5) וּמְכַשֵּׁף (Piel participle of כָּשַׁף H3784, ‘sorcerer,’ cf. Exod 7:11; 22:18). SWETE LXX CLAUSE SHIFT (18:10–11): Swete LXX closes v. 10 with dative plural φαρμακοῖς (‘with potions/spells’) without a conjunction, running it syntactically into ἐπαείδων ἐπαοιδήν (‘chanting an incantation’) at the opening of v. 11 and thereby merging categories 5 and 6. Extant in 4QDeutᶠ (4Q33, closing its first ch. 18 band 18:6–10; all biblical Qumran scrolls are lacunose across 18:11–17)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DEU-18-P2",
+      "is_poetry": false,
+      "analytical": "or a binder of a spell [charmer], or one consulting a medium-spirit [ghost] or a familiar-spirit [spiritist], or one inquiring of the dead.",
+      "literary": "or who casts spells, or consults a medium or a spiritist, or inquires of the dead.",
+      "dynamic": "or cast spells, or consult a medium or spiritist, or seek messages from the dead.",
+      "exegetical_note": "Completes the ninefold occult prohibition begun in v. 10 with four final categories focused on magical binding and necromancy: (6) חֹבֵר חָבֶר (cognate Qal participle + noun from חָבַר H2266/H2267, lit. ‘one who ties a magic knot / binds a spell,’ i.e., ‘charmer / caster of spells’; Swete LXX ἐπαείδων ἐπαοιδήν ‘chanting an incantation,’ continuing φαρμακοῖς from the end of LXX v. 10); (7) שֹׁאֵל אוֹב (‘one consulting a medium / ghost-spirit,’ H7592 + H178, harmonized with Lev 19:31; 20:6, 27; LXX ἐνγαστρίμυθος ‘ventriloquist/medium’); (8) וְיִדְּעֹנִי (‘or a spiritist / knowing-spirit,’ H3049, harmonized with Lev 19:31; 20:6, 27; LXX τερατοσκόπος ‘observer of prodigies’); and (9) וְדֹרֵשׁ אֶל־הַמֵּתִים (‘or one who inquires of the dead,’ דָּרַשׁ H1875 + מוּת H4191, explicit necromancy; cf. 1 Sam 28; Isa 8:19). Every attempt to manipulate hidden powers or extract knowledge outside Yahweh’s sovereign word is categorically barred. (Zero extant verified biblical Qumran scrolls survive across 18:11–17.)"
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DEU-18-P2",
+      "is_poetry": false,
+      "analytical": "For an abomination [detestable-thing] of YHWH [is] everyone doing these [things]; and on-account-of these abominations [detestable-things] YHWH your [sg.] God [is] dispossessing [driving-out] them from before your [sg.] face.",
+      "literary": "For anyone who commits these things is an abomination to Yahweh, and it is because of these abominations that Yahweh your God is driving them out ahead of you.",
+      "dynamic": "For anyone who does these things is detestable to Yahweh, and it is because of these detestable practices that Yahweh your God is driving those nations out ahead of you.",
+      "exegetical_note": "Doubles locked תּוֹעֵבָה (H8441, ‘abomination / detestable practice’) to declare that not merely the rites but the practitioner himself (כָּל־עֹשֵׂה אֵלֶּה) is offensive to Yahweh, and grounds Canaan’s dispossession (Hiphil participle מוֹרִישׁ, יָרַשׁ H3423, ‘is driving out / dispossessing’; causal preposition בִּגְלַל H1558 ‘because of / on account of’) explicitly in moral and spiritual judgment against child sacrifice and occultism rather than Israelite merit (echoing 9:4–5; Lev 18:24–28). SWETE LXX: Expands first יְהוָה to Κυρίῳ τῷ θεῷ σου (‘to the Lord your God’), shortens second יְהוָה אֱלֹהֶיךָ to bare Κύριος, and translates participle מוֹרִישׁ as future ἐξολεθρεύσει (‘will destroy’). Contains 2× H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DEU-18-P2",
+      "is_poetry": false,
+      "analytical": "Blameless [wholehearted] you [sg.] shall be with YHWH your [sg.] God.",
+      "literary": "You shall be blameless with Yahweh your God.",
+      "dynamic": "You must be completely blameless before Yahweh your God.",
+      "exegetical_note": "Pithy five-token covenant summons contrasting sharply with the fragmented loyalties of pagan divination (vv. 9–12). Fronted locked adjective תָּמִים (H8549, ‘blameless / whole / undivided,’ harmonized with Gen 6:9; 17:1; Josh 24:14) denotes wholehearted, uncompromised fidelity rather than sinless abstraction, paired with preposition עִם (‘with / before,’ Swete LXX ἐναντίον). Notably, Swete LXX translates תָּמִים here as τέλειος (‘complete / perfect’: τέλειος ἔσῃ ἐναντίον Κυρίου τοῦ θεοῦ σου), language echoed directly in Jesus’s Sermon on the Mount summons (Matt 5:48, ἔσεσθε οὖν ὑμεῖς τέλειοι). Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DEU-18-P2",
+      "is_poetry": false,
+      "analytical": "For these nations which you [sg.] [are] dispossessing—to soothsayers and to diviners they listen; but [as for] you [sg.], not so has YHWH your [sg.] God given [permitted] to you [sg.].",
+      "literary": "For these nations that you are about to dispossess listen to soothsayers and diviners; as for you, however, Yahweh your God has not granted you this.",
+      "dynamic": "These nations you are about to drive out listen to fortune-tellers and diviners, but Yahweh your God has not permitted you to follow such practices.",
+      "exegetical_note": "WLC opens the fifth and final Masoretic paragraph break of ch. 18 here (v. 14), marking the rhetorical hinge between the banned Canaanite diviners (vv. 9–13) and Yahweh’s gift of the covenant prophet (vv. 15–22). OSHB OVERRIDE: Token #15 כֵן (H3651, ‘so / thus’) overrides automated gloss ‘forasmuch as.’ Contrasts the nations who listen to soothsayers and diviners (אֶל־מְעֹנְנִים וְאֶל־קֹסְמִים יִשְׁמָעוּ, picking up two representative terms from v. 10 and using שָׁמַע אֶל ‘listen to’ to set up the exact antithesis אֵלָיו תִּשְׁמָעוּן ‘to him you shall listen’ in v. 15!) with emphatic fronted וְאַתָּה (‘but as for you’). Idiomatic לֹא כֵן נָתַן לְךָ (‘not thus has Yahweh your God given/permitted to you,’ נָתַן H5414 in the permissive/appointive sense ‘allow/assign’) prepares for what Yahweh HAS appointed for Israel in v. 15. Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DEU-18-P3",
+      "is_poetry": false,
+      "analytical": "A prophet from your [sg.] midst, from your [sg.] brothers, like me, YHWH your [sg.] God will raise-up for you [sg.]; to him you [pl.] shall listen—",
+      "literary": "Yahweh your God will raise up for you a prophet like me from among you, from your own brothers; to him you shall listen.",
+      "dynamic": "Yahweh your God will raise up for you a prophet like me from among your own fellow Israelites; you must listen to him.",
+      "exegetical_note": "LANDMARK PROMISE OF THE PROPHET LIKE MOSES (vv. 15–19): CRITICAL OSHB OVERRIDE: Token #5 יָקִים (Hiphil yiqtol 3ms of קוּם H6965, ‘will raise up’; Swete LXX ἀναστήσει) MUST override the corrupted automated gloss ‘Leb Qamay’! Fronted singular נָבִיא (H5030, ‘a prophet’) with doubled Israelite provenance מִקִּרְבְּךָ מֵאַחֶיךָ (‘from your midst, from your brothers’—Swete LXX compresses to ἐκ τῶν ἀδελφῶν σου, omitting מִקִּרְבְּךָ) and decisive comparison כָּמֹנִי (‘like me’) culminates in the solemn 2mp paragogic-nun imperative force אֵלָיו תִּשְׁמָעוּן (‘to him you shall listen,’ shifting abruptly from 2ms to collective 2mp in deliberate antithesis to v. 14’s listening to diviners). INSTITUTIONAL & MESSIANIC TRAJECTORY: In immediate Deuteronomic context, singular נָבִיא institutes an ongoing succession of covenant prophets mediating Yahweh’s word in place of pagan divination (vv. 20–22). Yet read canonically alongside Deut 34:10 (‘never again has a prophet arisen in Israel like Moses’), vv. 15–19 generated intense Second Temple messianic expectation of the eschatological Prophet like Moses: non-biblical Qumran anthology 4Q175 (Testimonia, DJD V, lines 5–8) pairs Deut 5:28–29 directly with Deut 18:18–19 (matching SP Exod 20:21b!) as a premier messianic proof-text, and the New Testament explicitly applies this oracle to Jesus Christ in Acts 3:22–23 (Peter’s temple address), Acts 7:37 (Stephen’s defense), the Transfiguration heavenly command (Mark 9:7, αὐτοῦ ἀκούετε echoing LXX αὐτοῦ ἀκούσεσθε), and the Johannine expectation of the Prophet (John 1:21, 25; 6:14; 7:40). Contains H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ). (All biblical Qumran scrolls are lacunose across 18:11–17; 4Q33 resumes at 18:18.)"
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DEU-18-P3",
+      "is_poetry": false,
+      "analytical": "according-to all that you [sg.] asked from with YHWH your [sg.] God at Horeb on [the] day of the assembly, saying, “Let me not add [continue] to hear the voice of YHWH my God, and this great fire let me not see anymore, so-that I may not die.”",
+      "literary": "This is just what you asked of Yahweh your God at Horeb on the day of the assembly, when you said, “Let me not hear the voice of Yahweh my God again, nor look upon this great fire anymore, lest I die.”",
+      "dynamic": "This matches exactly what you asked of Yahweh your God at Horeb on the day of the assembly, when you pleaded, “Let me not hear the voice of Yahweh my God again or see this great fire anymore, or I will die!”",
+      "exegetical_note": "Grounds the prophetic office historically in Israel’s terrified request for a human mediator at Mount Horeb (directly recalling Deut 5:23–27 and Exod 20:18–19; בְּיוֹם הַקָּהָל ‘on the day of the assembly,’ locked קָהָל H6951, echoing 9:10; 10:4). Notice MT casts Israel’s quoted plea in corporate first-person singular (אֹסֵף ... אֱלֹהָי ... אֶרְאֶה ... אָמוּת ‘Let me not continue ... my God ... let me not see ... lest I die’), preserving the unity of the covenant people, whereas Swete LXX shifts the entire quotation to first-person plural (λέγοντες Οὐ προσθήσομεν ... ὀψόμεθα ... ἀποθάνωμεν) and alters ‘my God’ to ‘your God’ (τοῦ θεοῦ σου). Contains 2× H3068 (יְהוָה) and 2× H430 (אֱלֹהֶיךָ, אֱלֹהָי)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DEU-18-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH said to me, “They have done-well [in] what they have spoken.",
+      "literary": "And Yahweh said to me, “They have spoken rightly in what they said.",
+      "dynamic": "Yahweh said to me, “What they have said is right.",
+      "exegetical_note": "Concise six-token verse opening Yahweh’s direct Horeb reply (vv. 17–20, closing at the end of v. 20). Hiphil qatal 3cp הֵיטִיבוּ (יָטַב H3190, adverbial idiomatic use ‘they have done well / spoken rightly in what they spoke’) echoes Deut 5:28 verbatim, confirming divine approval of Israel’s reverent plea for prophetic mediation. Swete LXX harmonizes further with 5:28 by expanding to Ὀρθῶς πάντα ὅσα ἐλάλησαν πρὸς σέ (‘Rightly is everything that they have spoken to you’). Contains H3068 (יְהוָה). (All biblical Qumran scrolls are lacunose across 18:11–17.)"
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DEU-18-P3",
+      "is_poetry": false,
+      "analytical": "A prophet I will raise-up for them from [the] midst of their brothers, like you [sg.], and I will put my words in his mouth, and he shall speak to them all that I command him.",
+      "literary": "I will raise up for them a prophet like you from among their own brothers; I will put my words in his mouth, and he shall speak to them everything that I command him.",
+      "dynamic": "I will raise up a prophet like you for them from among their fellow Israelites. I will place my words in his mouth, and he will declare to them everything I command him.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Token #2 אָקִים (Hiphil yiqtol 1cs of קוּם H6965, ‘I will raise up’; Swete LXX ἀναστήσω) overrides the corrupted automated gloss ‘Leb Qamay’! Continues Yahweh’s direct speech opened in v. 17, stating in God’s own voice the core definition of biblical prophecy: וְנָתַתִּי דְבָרַי בְּפִיו (‘I will put my words in his mouth,’ echoed in Jer 1:9; Isa 51:16; John 12:49–50; 17:8). VERIFIED DSS, SP & NT WITNESSES: (1) Extant in biblical scroll 4QDeutᶠ (4Q33, DJD XIV, resuming its second ch. 18 band 18:18–22); (2) quoted verbatim in Qumran parabiblical anthology 4Q175 (Testimonia, DJD V, lines 5–8), which joins Deut 5:28–29 directly to 18:18–19; (3) the Samaritan Pentateuch harmonistically inserts Deut 18:18–22 directly into Sinai at SP Exod 20:21b (a pre-Samaritan literary tradition also reflected by 4Q175!); (4) Swete LXX again compresses מִקֶּרֶב אֲחֵיהֶם to ἐκ τῶν ἀδελφῶν αὐτῶν and renders כָּל־אֲשֶׁר as καθότι ἄν; (5) directly cited in Acts 3:22 and 7:37 and echoed in John 1:21, 25; 6:14; 7:40."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DEU-18-P3",
+      "is_poetry": false,
+      "analytical": "And it shall be [that] the man who will not listen to my words which he speaks in my name—I myself will require [an accounting] from with him.",
+      "literary": "And whoever will not listen to my words that he speaks in my name, I myself will hold him accountable.",
+      "dynamic": "I myself will hold accountable anyone who refuses to listen to my words that the prophet speaks in my name.",
+      "exegetical_note": "Continues Yahweh’s direct speech (vv. 17–20), sealing prophetic authority with personal divine reckoning: emphatic 1cs pronoun אָנֹכִי paired with Qal yiqtol אֶדְרֹשׁ מֵעִמּוֹ (דָּרַשׁ H1875 + מֵעִם, lit. ‘I myself will seek/require [an accounting] from him,’ i.e., ‘hold him accountable,’ cf. Gen 9:5; Deut 23:22). KEY SWETE LXX & NT CITATION: Swete LXX supplies explicit subject ὁ προφήτης ἐκεῖνος (‘that prophet’) and renders אָנֹכִי אֶדְרֹשׁ מֵעִמּוֹ forcefully as ἐγὼ ἐκδικήσω ἐξ αὐτοῦ (‘I myself will exact vengeance from him’). In Acts 3:23, Peter cites this warning via the Septuagint tradition while conflating its sanction with Lev 23:29 (ἐξολεθρευθήσεται ἐκ τοῦ λαοῦ ‘shall be utterly destroyed from the people’). Extant in biblical scroll 4QDeutᶠ (4Q33, 18:18–22), quoted in non-biblical anthology 4Q175 (Testimonia, lines 5–8), and paralleled in SP Exod 20:21b."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "DEU-18-P4",
+      "is_poetry": false,
+      "analytical": "However, the prophet who acts-presumptuously to speak a word in my name which I have not commanded him to speak, or who speaks in [the] name of other gods—that prophet shall die.”",
+      "literary": "However, a prophet who presumes to speak a word in my name that I have not commanded him, or who speaks in the name of other gods—that prophet shall die.”",
+      "dynamic": "However, any prophet who presumes to speak a message in my name that I have not commanded him to speak, or who speaks in the name of other gods, must die.”",
+      "exegetical_note": "Closes Yahweh’s direct Horeb speech opened in v. 17 (confirmed by first-person בִּשְׁמִי ‘in my name’ and צִוִּיתִיו ‘I have not commanded him’). CRITICAL H430 LOCK: Token #16 אֱלֹהִים אֲחֵרִים (H430 + H312) designates pagan ‘other gods’ (strictly lowercase ‘gods,’ overriding automated gloss ‘rulers; judges; divine ones; angels’). Restrictive particle אַךְ (H389, ‘however / but’) and Hiphil yiqtol יָזִיד (זוּד H2102, ‘boil over / act presumptuously,’ echoing 1:43; 17:13; Swete LXX ἀσεβήσῃ ‘act impiously’) define two capital grounds for condemning a false prophet: unauthorized fabrication in Yahweh’s name (cf. Jer 14:14–15; 23:25–32; 28:15–17) or speaking in the name of foreign gods (linking back directly to the apostasy test of Deut 13:2–6). Extant in 4QDeutᶠ (4Q33, 18:18–22)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "DEU-18-P4",
+      "is_poetry": false,
+      "analytical": "And if you [sg.] say in your [sg.] heart, “How shall we know the word which YHWH has not spoken?”",
+      "literary": "You may say in your heart, “How can we know a word that Yahweh has not spoken?”",
+      "dynamic": "You may ask yourself, “How can we recognize a message that Yahweh has not spoken?”",
+      "exegetical_note": "Moses resumes his own direct address to Israel (2ms תֹאמַר בִּלְבָבֶךָ ‘you say in your heart,’ referring to Yahweh in the third person), anticipating the community’s practical epistemological dilemma (cf. identical interior-question framing in 7:17; 8:17; 9:4). Notice the natural shift from 2ms singular frame to collective 1cp inside the quotation (אֵיכָה נֵדַע ‘How shall we know?’; Swete LXX Πῶς γνωσόμεθα). Contains H3068 (יְהוָה). Extant in 4QDeutᶠ (4Q33, 18:18–22)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "DEU-18-P4",
+      "is_poetry": false,
+      "analytical": "When the prophet speaks in [the] name of YHWH and the word does not happen [come-to-be] and does not come [to-pass], that [is] the word which YHWH has not spoken; in presumption [insolence] the prophet has spoken it—you [sg.] shall not be-afraid [stand-in-dread] of him.",
+      "literary": "When a prophet speaks in the name of Yahweh, and the word does not happen or come true, that is a word Yahweh has not spoken. The prophet spoke it in presumption; do not be afraid of him.",
+      "dynamic": "If a prophet speaks in the name of Yahweh and what he foretells fails to happen or prove true, Yahweh did not speak that message. That prophet spoke on his own presumption; do not fear him.",
+      "exegetical_note": "Provides the empirical verification test complementing the theological orthodoxy test of Deut 13:2–6: while a verified sign can never validate idolatry (13:2–4), a prediction spoken in Yahweh’s name that fails to come about (וְלֹא־יִהְיֶה הַדָּבָר וְלֹא יָבוֹא, cf. 1 Kgs 22:28; Jer 28:9; note conditional repentance oracles such as Jer 18:7–10; Jonah 3) exposes presumptuous fabrication (בְּזָדוֹן H2087, cognate with יָזִיד in v. 20; Swete LXX ἐν ἀσεβείᾳ). CRITICAL SPLIT-SENSE VERIFICATION ON גּוּר (H1481): In direct contrast to 18:6#10 (גּוּר I H1481a, ‘sojourn/reside’), token #21 תָגוּר (לֹא תָגוּר מִמֶּנּוּ) IS genuine גּוּר III (H1481c, ‘be afraid of / stand in dread of / be intimidated by,’ matching Deut 1:17!). SWETE LXX VARIANT: Swete LXX interprets לֹא תָגוּר מִמֶּנּוּ legally as οὐκ ἀφέξεσθε αὐτοῦ (‘you shall not spare/abstain from him’), reading it as a charge not to shrink from enforcing the death sentence of v. 20. Contains 2× H3068 (יְהוָה). Extant in 4QDeutᶠ (4Q33, closing its ch. 18 extent 18:18–22)."
+    }
+  ]
+}

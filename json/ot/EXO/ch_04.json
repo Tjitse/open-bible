@@ -1,0 +1,308 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 4,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-04-P1",
+      "title": "Three Confirming Signs and the Appointment of Aaron",
+      "start_verse": 1,
+      "end_verse": 17
+    },
+    {
+      "id": "EXO-04-P2",
+      "title": "Return to Egypt and the Bridegroom of Blood",
+      "start_verse": 18,
+      "end_verse": 26
+    },
+    {
+      "id": "EXO-04-P3",
+      "title": "Aaron Meets Moses and Israel Believes",
+      "start_verse": 27,
+      "end_verse": 31
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-04-P1",
+      "is_poetry": false,
+      "analytical": "And Moses answered and said, “Yet behold, they will not believe me and they will not listen to my voice, for they will say, ‘YHWH has not appeared to you.’”",
+      "literary": "Then Moses replied, “What if they do not believe me or listen to my voice, for they will say, ‘Yahweh did not appear to you’?”",
+      "dynamic": "Moses answered, “What if they do not believe me or listen to what I say? They might say, ‘Yahweh never appeared to you.’”",
+      "exegetical_note": "WLC opens a paragraph break launching Exodus 4 and Moses’s third objection. DIVINE-NAME AUDIT FOR EXODUS 4: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs 17× (vv. 1, 2, 4, 5, 6, 10, 11 bis, 14, 19, 21, 22, 24, 27, 28, 30, 31), standalone H136 (אֲדֹנָי, ‘Lord’) occurs 2× (vv. 10, 13), and H430 (אֱלֹהִים, ‘God’) occurs 7× (vv. 5 4×, 16, 20, 27). VERIFIED QUMRAN DSS BOUNDS FOR EXODUS 4: 4QExodᵇ (4Q13) is strictly extant at 4:1 and 4:3–8; 4QGen-Exodᵃ (4Q1) is extant at 4:4–9 and 4:26–31; zero biblical Qumran scrolls survive at 4:2 or 4:10–25. TWO OSHB OVERRIDES: (1) וַיַּעַן is H6030a (עָנָה I, ‘answered’), NOT homograph H6030d (‘dwell’); (2) יַאֲמִינוּ is Hiphil of אָמַן (H539, locked glossary ‘believe’), NOT Qal (‘confirm; nourish’). Conditional particle וְהֵן (‘What if / Suppose,’ Swete LXX Ἐάν). Swete LXX substitutes ὁ θεός (‘God’) for MT יְהוָה and adds τί ἐρῶ πρὸς αὐτούς; (‘what shall I say to them?’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-04-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said to him, “What [is] this in your hand?” And he said, “A staff.”",
+      "literary": "Yahweh said to him, “What is that in your hand?” And he said, “A staff.”",
+      "dynamic": "Yahweh asked him, “What is that in your hand?” Moses replied, “A staff.”",
+      "exegetical_note": "SOLE MASORETIC KETIV/QERE PAIR IN EXODUS 1–15: consonantal Ketiv fuses interrogative מָה and demonstrative זֶה into one word מזה (cf. Isa 3:15; Mal 1:13), while Masoretic Qere (followed in primary tiers) divides them as מַה־זֶּה (‘What is this/that?’; Swete LXX Τί τοῦτό ἐστιν) with identical meaning. 2nd of 17× H3068 tokens in ch. 4 (יְהוָה). Locked glossary מַטֶּה (H4294, ‘staff’; 19× in Exod 1–15), the ordinary shepherd’s staff soon renamed ‘the staff of God’ (v. 20). Zero biblical Qumran scrolls survive at 4:2."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-04-P1",
+      "is_poetry": false,
+      "analytical": "And he said, “Throw it to [the] ground.” And he threw it to [the] ground, and it became a serpent; and Moses fled from before it.",
+      "literary": "He said, “Throw it on the ground.” So he threw it on the ground, and it became a serpent, and Moses fled from it.",
+      "dynamic": "He told him, “Throw it down on the ground.” So Moses threw it on the ground, and it turned into a serpent, and Moses fled from it.",
+      "exegetical_note": "Directional-he אַרְצָה (‘to the ground’). Locked glossary נָחָשׁ (H5175, ‘serpent’; Swete LXX ὄφις), distinct from תַּנִּין (H8577b, ‘great serpent/sea-monster,’ LXX δράκων) used before Pharaoh in 7:9–12. Verb וַיָּנָס (‘fled,’ נוּס H5127) with מִפָּנָיו (‘from before it’) underscores the startling reality of the first confirming sign. Extant in 4QExodᵇ (4Q13, 4:3–8)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-04-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Stretch out your hand and grasp [it] by its tail.” And he stretched out his hand and took hold of it, and it became a staff in his palm.",
+      "literary": "Then Yahweh said to Moses, “Reach out your hand and seize it by the tail.” So he reached out his hand and took hold of it, and it became a staff in his hand.",
+      "dynamic": "Then Yahweh said to Moses, “Reach out your hand and grab it by the tail.” So Moses reached out and caught hold of it, and it turned back into a staff in his hand.",
+      "exegetical_note": "3rd of 17× H3068 tokens in ch. 4 (יְהוָה). Notice the subtle verb shift from Qal imperative וֶאֱחֹז (אָחַז H270, ‘grasp/seize’) to Hiphil wayyiqtol וַיַּחֲזֶק (חָזַק H2388, ‘took firm hold of’—introducing the root that later drives the heart-hardening motif from v. 21 onward). Concrete noun בְּכַפּוֹ (‘in his palm/hollow of the hand,’ H3709) varies from יָד (‘hand,’ H3027); Swete LXX levels both to χείρ. Both 4QGen-Exodᵃ (4Q1, 4:4–9) and 4QExodᵇ (4Q13) are extant here."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-04-P1",
+      "is_poetry": false,
+      "analytical": "“In order that they may believe that YHWH, [the] God of their fathers, [the] God of Abraham, [the] God of Isaac, and [the] God of Jacob, has appeared to you.”",
+      "literary": "“This is so that they may believe that Yahweh, the God of their ancestors, the God of Abraham, the God of Isaac, and the God of Jacob, has appeared to you.”",
+      "dynamic": "“Perform this sign so they will believe that Yahweh, the God of their ancestors—the God of Abraham, the God of Isaac, and the God of Jacob—has really appeared to you.”",
+      "exegetical_note": "4th of 17× H3068 tokens in ch. 4 (יְהוָה), paired with 4× אֱלֹהֵי (H430, overriding OSHB gloss). Purpose clause לְמַעַן יַאֲמִינוּ (‘so that they may believe,’ Hiphil H539, overriding OSHB Qal gloss) resumes Yahweh’s speech directly after the narrative report in v. 4b and answers Moses’s exact objection from v. 1 (לֹא־נִרְאָה אֵלֶיךָ יְהוָה). Swete LXX adds σοι (‘believe you’) and omits Κύριος, reading simply ὁ θεὸς τῶν πατέρων αὐτῶν. Extant in 4Q1 and 4Q13."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-04-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said to him further, “Bring now your hand into your bosom.” And he brought his hand into his bosom; and he brought it out, and behold, his hand [was] afflicted with skin disease like snow.",
+      "literary": "Yahweh said to him further, “Put your hand inside your cloak.” So he put his hand inside his cloak; and when he drew it out, his hand was afflicted with a skin disease, white as snow.",
+      "dynamic": "Then Yahweh said to him, “Now put your hand inside your cloak.” Moses slipped his hand inside his cloak, and when he pulled it out, his hand was covered with a scaly skin disease, as white as snow.",
+      "exegetical_note": "5th of 17× H3068 tokens in ch. 4 (יְהוָה). CRITICAL LEXICAL LOCK: Pual feminine singular participle מְצֹרַעַת (צָרַע H6879, cognate with locked glossary צָרַעַת H6883; overriding OSHB gloss) denotes a scaly, chalky-white discoloring skin disorder (cf. Num 12:10; 2 Kgs 5:27)—NOT modern Hansen’s disease (Mycobacterium leprae), which neither strikes instantaneously with snow-white scaling nor infects woven garments and stone walls (Lev 13–14). Rendered strictly as ‘skin disease’ across all tiers. Notably, Swete LXX omits the disease participle altogether, reading simply ὡσεὶ χιών (‘like snow’). Noun חֵיק (H2436, ‘bosom / inner fold of the cloak above the belt’). Extant in 4Q1 and 4Q13."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-04-P1",
+      "is_poetry": false,
+      "analytical": "And he said, “Return your hand to your bosom.” And he returned his hand to his bosom; and he brought it out from his bosom, and behold, it had returned like his flesh.",
+      "literary": "Then he said, “Put your hand back inside your cloak.” So he put his hand back inside his cloak; and when he drew it out of his cloak, it was restored like the rest of his flesh.",
+      "dynamic": "He said, “Put your hand back inside your cloak.” So Moses put it back inside, and when he pulled it out again, it was completely restored, just like the rest of his flesh.",
+      "exegetical_note": "Threefold play on שׁוּב (H7725): Hiphil imperative הָשֵׁב and wayyiqtol וַיָּשֶׁב (‘put back / return’) culminate in Qal Qatal שָׁבָה (‘it returned / was restored’). Locked glossary בָּשָׂר (H1320, ‘flesh’). Swete LXX adds πάλιν (‘again’) and renders כִּבְשָׂרוֹ as εἰς τὴν χρόαν τῆς σαρκὸς αὐτῆς (‘to the color of his flesh,’ with feminine pronoun αὐτῆς in Codex B). Extant in 4Q1 and 4Q13."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-04-P1",
+      "is_poetry": false,
+      "analytical": "“And it shall be, if they will not believe you and will not listen to [the] voice of the first sign, then they will believe [the] voice of the latter sign.",
+      "literary": "“If they do not believe you or heed the voice of the first sign, they will believe the voice of the second sign.",
+      "dynamic": "“If they do not believe you or pay attention to the message of the first sign, they will believe the message of the second sign.",
+      "exegetical_note": "CRITICAL OSHB PAUSAL MIS-TAG: Token 5 לָךְ is tagged HR/Sp2fs, but is a standard Tiberian 2ms pausal form addressing Moses (‘believe you,’ matching 2ms לְקֹלֶךָ in v. 9). Override OSHB Qal gloss on both Hiphil occurrences of אָמַן (H539, ‘believe’). Vivid personifying idiom לְקֹל הָאֹת (‘the voice [testimony/message] of the sign’; Swete LXX τῆς φωνῆς τοῦ σημείου) treats each miracle as a speaking witness authenticating God’s messenger. Extant in 4Q1 and 4Q13 (4Q13 ends its ch. 4 coverage here)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-04-P1",
+      "is_poetry": false,
+      "analytical": "And it shall be, if they will not believe even these two signs and will not listen to your voice, then you shall take from [the] waters of the Nile and pour [them] out [on] the dry ground; and the waters which you take from the Nile—they shall become blood on the dry ground.”",
+      "literary": "And if they will not believe even these two signs or listen to your voice, you shall take some water from the Nile and pour it on the dry ground; and the water that you take from the Nile will become blood on the dry ground.”",
+      "dynamic": "And if they still do not believe even after these two signs and refuse to listen to you, take some water from the Nile and pour it onto the dry ground. The water you draw from the Nile will turn into blood right there on the dry ground.”",
+      "exegetical_note": "Third confirming sign, directly foreshadowing the First Plague against Egypt’s sacred river (7:14–25). Paragogic-nun on יִשְׁמְעוּן (‘listen’); Egyptian loanword הַיְאֹר (H2975, Eg. ʾitrw ‘river,’ specifically the Nile). Emphatic resumptive weqatal וְהָיוּ ... וְהָיוּ (‘and the waters ... they shall become’) highlights the dramatic transformation. MT pairs two feminine forms for ‘dry ground’: accusative of direction הַיַּבָּשָׁה (H3004) and rare בַּיַּבָּשֶׁת (H3006, elsewhere only Ps 95:5). Last extant verse of the opening ch. 4 fragment of 4QGen-Exodᵃ (4Q1, extant 4:4–9)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-04-P1",
+      "is_poetry": false,
+      "analytical": "And Moses said to YHWH, “Please, Lord, not a man of words [am] I, neither from yesterday nor from [the] day before yesterday, nor from since your speaking to your servant; for heavy of mouth and heavy of tongue [am] I.”",
+      "literary": "But Moses said to Yahweh, “Please, Lord, I am not a man of words, neither yesterday nor the day before, nor since you have spoken to your servant; for I am heavy of mouth and heavy of tongue.”",
+      "dynamic": "But Moses pleaded with Yahweh, “Please, Lord, I have never been an eloquent speaker—not in the past, and not even since you began speaking to your servant. My speech is slow and halting.”",
+      "exegetical_note": "Fourth objection of Moses, pairing יְהוָה (H3068, 6th of 17× in ch. 4) with the first standalone אֲדֹנָי in Exodus (H136, locked glossary ‘Lord’; 1st of 2× in ch. 4, 4× in Exod 1–15). Deferential entreaty בִּי (H994, ‘Please / Excuse me’; Swete LXX Δέομαι). Temporal idiom גַּם מִתְּמוֹל גַּם מִשִּׁלְשֹׁם (‘from yesterday and from the day before yesterday’ = ‘in the past’). THEMATIC PRE-ECHO: כְבַד־פֶּה וּכְבַד לָשׁוֹן (‘heavy of mouth and heavy of tongue,’ כָּבֵד H3515; Swete LXX ἰσχνόφωνος καὶ βραδύγλωσσος ‘thin-voiced and slow-tongued’) deploys the exact root later used for Pharaoh’s ‘heavy’/unresponsive heart (7:14; 8:11, 28; 9:7, 34; 10:1) and reversed in Yahweh’s weighty glory (14:4, 17–18). Zero biblical Qumran scrolls survive at 4:10–25."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-04-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said to him, “Who has placed a mouth for humankind? Or who makes [one] mute, or deaf, or seeing, or blind? [Is it] not I, YHWH?",
+      "literary": "Then Yahweh said to him, “Who has made the human mouth? Who makes one mute or deaf, seeing or blind? Is it not I, Yahweh?",
+      "dynamic": "Yahweh replied to him, “Who gave human beings a mouth? Who makes someone mute or deaf, able to see or blind? Is it not I, Yahweh?",
+      "exegetical_note": "Two occurrences of H3068 (יְהוָה, 7th and 8th of 17× in ch. 4; Swete LXX renders the second as ὁ θεός ‘God’). Override OSHB homograph gloss (‘desire’) on all four occurrences of conjunction אוֹ (H176, ‘or’). Verb שׂוּם (H7760, ‘place/make’) shifts from Qatal שָׂם (original creation of the human mouth) to Yiqtol יָשׂוּם (ongoing sovereign governance over human faculties). Four contrasting adjectives: אִלֵּם (‘mute’; Swete LXX δύσκωφον ‘hard of hearing’), חֵרֵשׁ (‘deaf’), פִקֵּחַ (‘seeing’), and עִוֵּר (‘blind’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-04-P1",
+      "is_poetry": false,
+      "analytical": "And now, go; and I myself will be with your mouth, and I will instruct you [in] what you shall speak.”",
+      "literary": "Go now, and I will be with your mouth and teach you what to speak.”",
+      "dynamic": "Now go! I myself will be with your mouth and teach you what to say.”",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: וְהוֹרֵיתִיךָ is Hiphil of יָרָה H3384b (‘teach, instruct,’ cognate with תּוֹרָה ‘Torah/instruction’), NOT homograph H3384a (‘shoot with arrows’)! Emphatic וְאָנֹכִי אֶהְיֶה עִם־פִּיךָ (‘I myself will be with your mouth’) applies the covenant presence promise of 3:12, 14 directly to Moses’s speech anxiety; Swete LXX paraphrases as ἀνοίξω τὸ στόμα σου (‘I will open your mouth’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-04-P1",
+      "is_poetry": false,
+      "analytical": "And he said, “Please, Lord, send now by [the] hand of [whomever] you will send.”",
+      "literary": "But he said, “Please, Lord, send someone else—whomever you choose.”",
+      "dynamic": "Still Moses pleaded, “Please, Lord, send someone else to do it.”",
+      "exegetical_note": "Fifth and bluntest objection of Moses, abandoning every excuse to beg off entirely. Second standalone אֲדֹנָי (H136, locked glossary ‘Lord’) in ch. 4 (0× H3068). Compact construct idiom before an unmarked relative clause: בְּיַד־תִּשְׁלָח (‘by the hand of [the one whom] you will send’ = ‘send someone else!’), explicitly paraphrased by Swete LXX as προχείρισαι δυνάμενον ἄλλον ὃν ἀποστελεῖς (‘appoint another capable person whom you will send’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-04-P1",
+      "is_poetry": false,
+      "analytical": "And [the] anger of YHWH burned against Moses, and he said, “[Is] not Aaron your brother the Levite [there]? I know that speaking he speaks; and also, behold, he [is] coming out to meet you, and when he sees you he will rejoice in his heart.",
+      "literary": "Then the anger of Yahweh burned against Moses, and he said, “Is there not Aaron, your brother, the Levite? I know that he can speak well. Even now he is coming out to meet you, and when he sees you, he will rejoice in his heart.",
+      "dynamic": "Then Yahweh’s anger burned against Moses, and he said, “What about your brother Aaron, the Levite? I know that he speaks well. In fact, he is already on his way to meet you, and he will be glad in his heart when he sees you.",
+      "exegetical_note": "9th of 17× H3068 tokens in ch. 4 (יְהוָה). Vivid idiom וַיִּחַר־אַף יְהוָה (lit. ‘the nose/nostril [anger] of YHWH burned,’ חָרָה H2734 + אַף H639). First mention of Aaron by name in Exodus; his epithet הַלֵּוִי (‘the Levite’) foreshadows Israel’s consecrated priestly lineage. Emphatic Piel infinitive absolute + Yiqtol דַבֵּר יְדַבֵּר הוּא (‘speaking he speaks’ = ‘he speaks fluently’; Swete LXX λαλῶν λαλήσει). Presentative participle הִנֵּה־הוּא יֹצֵא (‘he is already coming out’) shows Yahweh’s provident preparation."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-04-P1",
+      "is_poetry": false,
+      "analytical": "And you shall speak to him and put the words in his mouth; and I myself will be with your mouth and with his mouth, and I will instruct you [pl.] [in] what you [pl.] shall do.",
+      "literary": "You shall speak to him and put the words in his mouth; and I will be with your mouth and with his mouth, and will teach you both what you shall do.",
+      "dynamic": "You will speak to him and put the words in his mouth. I will be with your mouth and with his mouth, and I will teach both of you what to do.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: וְהוֹרֵיתִי is Hiphil of יָרָה H3384b (‘teach, instruct’), NOT homograph H3384a (‘shoot with arrows’)! Plural object אֶתְכֶם and 2mp Yiqtol with paragogic-nun תַּעֲשׂוּן (‘what you [both] shall do’) draw Moses and Aaron into joint partnership while keeping Yahweh’s אֶהְיֶה presence governing both mouths. Swete LXX adds μου (‘my words’) and again renders ‘be with your mouth’ as ἀνοίξω (‘I will open’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-04-P1",
+      "is_poetry": false,
+      "analytical": "And he shall speak for you to the people; and it shall be, he shall be to you for a mouth, and you shall be to him for God.",
+      "literary": "He shall speak for you to the people; he shall be a mouth for you, and you shall be as God to him.",
+      "dynamic": "He will speak to the people for you; he will serve as your spokesperson, and you will stand in the place of God to him.",
+      "exegetical_note": "Striking paradigm of prophetic delegation: Aaron serves as Moses’s פֶּה (‘mouth/spokesperson’), while Moses stands לֵאלֹהִים (‘as God,’ H430, overriding OSHB gloss) to Aaron as the channel of divine authority—directly paralleled in 7:1 (‘I have made you as God to Pharaoh, and Aaron your brother shall be your prophet’). Swete LXX softens לֵאלֹהִים into τὰ πρὸς τὸν θεόν (‘in things pertaining to God’). Override OSHB H5971 (‘kinsman’) on הָעָם (‘the people’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-04-P1",
+      "is_poetry": false,
+      "analytical": "And this staff you shall take in your hand, with which you shall do the signs.”",
+      "literary": "And take in your hand this staff, with which you shall perform the signs.”",
+      "dynamic": "And take this staff in your hand, because you will use it to perform the signs.”",
+      "exegetical_note": "Fronted direct object וְאֶת־הַמַּטֶּה הַזֶּה (‘this staff,’ locked glossary H4294) closes Yahweh’s burning-bush commission by placing symbolic focus on the shepherd’s staff now empowered for the signs (הָאֹתֹת). Swete LXX adds an explanatory gloss τὴν στραφεῖσαν εἰς ὄφιν (‘which was turned into a serpent’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-04-P2",
+      "is_poetry": false,
+      "analytical": "And Moses went and returned to Jether his father-in-law, and said to him, “Let me go, please, and return to my brothers who [are] in Egypt, and see whether they [are] still alive.” And Jethro said to Moses, “Go in peace.”",
+      "literary": "So Moses went back to his father-in-law Jether and said to him, “Please let me go and return to my kinsmen who are in Egypt, to see whether they are still alive.” And Jethro said to Moses, “Go in peace.”",
+      "dynamic": "Then Moses went back to his father-in-law Jethro and said to him, “Please let me return to my relatives in Egypt to see if they are still alive.” Jethro answered Moses, “Go in peace.”",
+      "exegetical_note": "WLC opens a paragraph break launching EXO-04-P2. TWO OSHB OVERRIDES: (1) יֶתֶר (H3500) is the personal name ‘Jether’ (shortened form of יִתְרוֹ ‘Jethro’ in the second half of the same verse), NOT common noun ‘abundance’; (2) חַיִּים (H2416a) is masculine plural adjective ‘alive,’ NOT ‘kinsfolk.’ Swete LXX harmonizes both names to Ἰοθόρ and appends an expansion recalling the king of Egypt’s death from 2:23 (μετὰ δὲ τὰς ἡμέρας τὰς πολλὰς ἐκείνας ἐτελεύτησεν ὁ βασιλεὺς Αἰγύπτου). Paired 1cs cohortatives אֵלֲכָה נָּא וְאָשׁוּבָה express respectful request for leave; Jethro replies with the classic farewell blessing לֵךְ לְשָׁלוֹם (‘Go in peace,’ שָׁלוֹם H7965 ‘wholeness, welfare’; LXX Βάδιζε ὑγιαίνων)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-04-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses in Midian, “Go, return [to] Egypt, for all the men who were seeking your life have died.”",
+      "literary": "Now Yahweh said to Moses in Midian, “Go back to Egypt, for all the men who were seeking your life are dead.”",
+      "dynamic": "While Moses was still in Midian, Yahweh said to him, “Go back to Egypt, because all the men who wanted to kill you are dead.”",
+      "exegetical_note": "10th of 17× H3068 tokens in ch. 4 (יְהוָה). Narrative wayyiqtol וַיֹּאמֶר ... בְּמִדְיָן supplies divine reassurance before departure (potentially anterior/pluperfect, confirming 2:23). Asyndetic imperatives לֵךְ שֻׁב (‘Go, return’). The reason clause כִּי־מֵתוּ כָּל־הָאֲנָשִׁים הַמְבַקְשִׁים אֶת־נַפְשֶׁךָ (Swete LXX τεθνήκασιν γὰρ πάντες οἱ ζητοῦντές σου τὴν ψυχήν) is directly echoed in Matt 2:20 when the angel tells Joseph to return with Jesus from Egypt—framing Christ’s infancy in explicit Moses typology."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-04-P2",
+      "is_poetry": false,
+      "analytical": "And Moses took his wife and his sons and mounted them upon the donkey, and returned to [the] land of Egypt; and Moses took [the] staff of God in his hand.",
+      "literary": "So Moses took his wife and his sons, put them on a donkey, and went back to the land of Egypt. And Moses took the staff of God in his hand.",
+      "dynamic": "So Moses took his wife and his sons, placed them on a donkey, and started back to Egypt. And he carried the staff of God in his hand.",
+      "exegetical_note": "Plural בָּנָיו (‘his sons’) anticipates both Gershom (2:22) and Eliezer (later named in 18:4). Singular articular הַחֲמֹר (‘the donkey,’ generic domestic mount) is pluralized by Swete LXX into τὰ ὑποζύγια (‘the pack animals’). Override OSHB H5921 (‘forasmuch as’) on עַל and H430 on הָאֱלֹהִים. Significant theological elevation: Moses’s shepherd crook (v. 2) is now designated מַטֵּה הָאֱלֹהִים (‘the staff of God’; Swete LXX τὴν ῥάβδον τὴν παρὰ τοῦ θεοῦ ‘the staff from God’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-04-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “In your going to return to Egypt, see [to] all the wonders which I have put in your hand, and do them before Pharaoh; yet I myself will strengthen [harden] his heart, so that he will not send away the people.",
+      "literary": "And Yahweh said to Moses, “When you go back to Egypt, see that you perform before Pharaoh all the wonders that I have put in your power. Yet I will harden his heart, so that he will not let the people go.",
+      "dynamic": "Yahweh told Moses, “When you arrive back in Egypt, make sure you perform before Pharaoh all the wonders I have given you the power to do. Even so, I will harden his heart, and he will refuse to let the people go.",
+      "exegetical_note": "11th of 17× H3068 tokens in ch. 4 (יְהוָה). FIRST OF TWENTY HARDNESS-OF-HEART CLAUSES IN EXODUS 4–14: Hebrew deploys three distinct roots—חָזַק (12×: strengthen/stiffen resolve), כָּבֵד (6×: make heavy/dull/unresponsive), and קָשָׁה (2×: make stiff/obstinate)—whereas Swete LXX levels most into σκληρύνω (14×; alongside βαρύνω 5× and κατισχύω 1×). Here Piel אֲחַזֵּק (חָזַק H2388, ‘strengthen [harden]’) previews Yahweh’s sovereign judicial hardening; across Plagues 1–5 (7:13–9:7) Pharaoh’s heart grows hard or he makes it heavy himself before Yahweh first executes active Piel hardening at Plague 6 (9:12). First occurrence of מוֹפֵת (H4159, ‘wonder, portent’; Swete LXX τέρατα). Override OSHB H5971 (‘kinsman’) on הָעָם."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-04-P2",
+      "is_poetry": false,
+      "analytical": "And you shall say to Pharaoh, ‘Thus says YHWH: Israel [is] my son, my firstborn.",
+      "literary": "Then you shall say to Pharaoh, ‘Thus says Yahweh: Israel is my firstborn son.",
+      "dynamic": "Then tell Pharaoh, ‘This is what Yahweh says: Israel is my firstborn son.",
+      "exegetical_note": "12th of 17× H3068 tokens in ch. 4 (יְהוָה). Prophetic messenger formula כֹּה אָמַר יְהוָה (‘Thus says YHWH/Yahweh’). Covenantal sonship declaration בְּנִי בְכֹרִי יִשְׂרָאֵל (‘my son, my firstborn, is Israel,’ locked glossary בְּכוֹר H1060; cf. Hos 11:1; Jer 31:9) establishes the theological ground of the Tenth Plague (11:4–5; 12:29): holding Yahweh’s firstborn son in bondage brings measure-for-measure judgment upon Egypt’s firstborn."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EXO-04-P2",
+      "is_poetry": false,
+      "analytical": "And I said to you, “Send away my son that he may serve me,” yet you refused to send him away. Behold, I [am] killing your son, your firstborn.’”",
+      "literary": "And I say to you, “Let my son go that he may serve me.” If you refuse to let him go, I will kill your firstborn son.’”",
+      "dynamic": "I told you, “Let my son go so he can worship me.” Yet you have refused to let him go, so I am going to kill your firstborn son.’”",
+      "exegetical_note": "OSHB MORPHOLOGY ALERT: Token 6 וְיַעַבְדֵנִי (‘that he may serve me,’ Qal jussive of purpose after Piel imperative שַׁלַּח) carries 1cs pronominal suffix -ēnî (‘me,’ confirmed by Swete LXX ἵνα μοι λατρεύσῃ), though OSHB mis-tags it Sp1cp. Narrative wayyiqtol וַתְּמָאֵן (‘yet you refused’) operates as a dramatic prophetic conditional (‘if/since you refuse,’ Swete LXX εἰ μὲν οὖν μὴ βούλει). Futurum instans participle הִנֵּה אָנֹכִי הֹרֵג (‘I am about to kill’). Note that Swete LXX softens אֶת־בְּנִי (‘my son’) into τὸν λαόν μου (‘my people’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EXO-04-P2",
+      "is_poetry": false,
+      "analytical": "And it happened on the way, at the lodging place, that YHWH met him and sought to put him to death.",
+      "literary": "On the way, at a lodging place, Yahweh met him and sought to put him to death.",
+      "dynamic": "At a lodging place along the way, Yahweh encountered him and was about to put him to death.",
+      "exegetical_note": "13th of 17× H3068 tokens in ch. 4 (יְהוָה). Opens the famously enigmatic night encounter of vv. 24–26. MT deliberately leaves the 3ms object suffix -hû (‘him’) unspecified on both וַיִּפְגְּשֵׁהוּ (‘met/encountered him’) and הֲמִיתוֹ (‘put him to death’), leaving open whether the target was Moses (most widely held, for neglecting covenant circumcision of his son under Gen 17:14 right before confronting Pharaoh over the firstborn in vv. 22–23) or Moses’s uncircumcised son; all tiers preserve MT’s ambiguous ‘him.’ Swete LXX eases the direct anthropomorphism by substituting ἄγγελος Κυρίου (‘an angel of the Lord’). Noun מָלוֹן (H4411, ‘night encampment / wayside lodging place’). Zero Qumran scrolls survive at 4:24–25."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EXO-04-P2",
+      "is_poetry": false,
+      "analytical": "Then Zipporah took a flint and cut off [the] foreskin of her son, and caused [it] to touch his feet, and said, “Surely a bridegroom of blood [are] you to me!”",
+      "literary": "Then Zipporah took a flint, cut off her son’s foreskin, touched his feet with it, and said, “Surely you are a bridegroom of blood to me!”",
+      "dynamic": "Quickly Zipporah took a sharp flint knife, cut off her son’s foreskin, and touched his feet with it. “Truly, you are a bridegroom of blood to me!” she said.",
+      "exegetical_note": "Zipporah (צִפֹּרָה H6855, ‘bird’) uses an archaic flint blade (צֹר H6864, cf. Josh 5:2–3). Three celebrated philological features: (1) Hiphil וַתַּגַּע (נָגַע H5060, ‘caused to touch / applied’) is the exact same verb used for applying apotropaic Passover blood to lintel and doorposts (12:22), linking circumcision blood directly to Passover deliverance; (2) לְרַגְלָיו (‘to his feet’) is a classic Hebrew euphemism for the genitals (cf. Isa 6:2; 7:20), while the masculine singular suffix leaves open whether she touched Moses, the child, or the attacking figure—all tiers retain concrete ‘his feet’; (3) חֲתַן־דָּמִים (‘a bridegroom of blood,’ intensive plural דָּמִים) connects Hebrew חָתָן (‘bridegroom / relative by marriage’) with Arabic cognate ḫatana (‘circumcise’), marking covenant blood-kinship. Swete LXX paraphrases freely: προσέπεσεν πρὸς τοὺς πόδας καὶ εἶπεν Ἔστη τὸ αἷμα τῆς περιτομῆς τοῦ παιδίου μου (‘she fell at his feet and said, “The blood of my child’s circumcision has stopped”’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EXO-04-P2",
+      "is_poetry": false,
+      "analytical": "So he let go from him. Then she said, “A bridegroom of blood,” with reference to the circumcision.",
+      "literary": "So he let him alone. Then she said, “A bridegroom of blood,” because of the circumcision.",
+      "dynamic": "So he let him go. It was because of the circumcision that she called him “a bridegroom of blood.”",
+      "exegetical_note": "CRITICAL TEXT-CRITICAL NOTE (CODEX B HOMOEOTELEUTON VS. 4Q1): Swete’s base manuscript in Exodus, Codex Vaticanus (B), omits 4:26 by homoeoteleuton—eye-skip from ...τοῦ παιδίου μου at the end of v. 25 to the identical ending of v. 26—accounting for the empty Swete LXX text here; other major LXX uncials (Codices A, F, M) retain v. 26 (καὶ ἀπῆλθεν ἀπ᾽ αὐτοῦ, διότι εἶπεν Ἔστη τὸ αἷμα τῆς περιτομῆς τοῦ παιδίου μου), and Qumran witness 4QGen-Exodᵃ (4Q1, resuming extant coverage at 4:26–31) directly confirms MT 4:26! OSHB MORPHOLOGY ALERT: Token 2 מִמֶּנּוּ is tagged HR/Sp1cp, since Tiberian מִמֶּנּוּ is homonymous for 3ms (‘from him’) and 1cp (‘from us’), but third-person narrative here unambiguously requires 3ms (‘from him’). Hapax feminine plural abstract לַמּוּלֹת (מוּלָה H4139, ‘with reference to / because of the circumcision’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EXO-04-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Aaron, “Go to meet Moses into the wilderness.” And he went and met him at [the] mountain of God, and kissed him.",
+      "literary": "Yahweh said to Aaron, “Go into the wilderness to meet Moses.” So he went and met him at the mountain of God and kissed him.",
+      "dynamic": "Meanwhile, Yahweh said to Aaron, “Go out into the wilderness to meet Moses.” So Aaron went, met Moses at the mountain of God, and kissed him in greeting.",
+      "exegetical_note": "WLC opens a paragraph break launching EXO-04-P3; 14th of 17× H3068 tokens in ch. 4 (יְהוָה). THREE OSHB OVERRIDES: (1) הַמִּדְבָּרָה is H4057a (מִדְבָּר + directional-he, ‘into the wilderness’), NOT homograph H4057b (‘mouth’); (2) הָאֱלֹהִים is H430 (‘God’); (3) וַיִּשַּׁק is H5401a (נָשַׁק I, ‘kissed’), NOT homograph H5401b (‘handle; be equipped with’). The verb פָּגַשׁ (וַיִּפְגְּשֵׁהוּ, ‘met him’) echoes v. 24 in sharp contrast—shifting from mortal confrontation to brotherly reunion at Horeb (fulfilling v. 14). Swete LXX pluralizes the kiss into κατεφίλησαν ἀλλήλους (‘they kissed one another’). Extant in 4QGen-Exodᵃ (4Q1, 4:26–31)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EXO-04-P3",
+      "is_poetry": false,
+      "analytical": "And Moses told Aaron all [the] words of YHWH [with] which he had sent him, and all the signs which he had commanded him.",
+      "literary": "And Moses told Aaron all the words of Yahweh with which he had sent him to speak, and all the signs that he had commanded him to do.",
+      "dynamic": "Then Moses told Aaron all the words Yahweh had sent him to speak, as well as all the signs he had commanded him to perform.",
+      "exegetical_note": "15th of 17× H3068 tokens in ch. 4 (יְהוָה). Compact relative clauses אֲשֶׁר שְׁלָחוֹ (‘[with] which he had sent him’) and אֲשֶׁר צִוָּהוּ (‘which he had commanded him’) exhibit natural Hebrew double-accusative ellipsis. Swete LXX replaces MT הָאֹתֹת (‘the signs’) with τὰ ῥήματα (‘the words’). Extant in 4QGen-Exodᵃ (4Q1)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EXO-04-P3",
+      "is_poetry": false,
+      "analytical": "And Moses and Aaron went and gathered all [the] elders of [the] sons of Israel.",
+      "literary": "Then Moses and Aaron went and assembled all the elders of Israel.",
+      "dynamic": "So Moses and Aaron went to Egypt and assembled all the elders of the Israelites.",
+      "exegetical_note": "Classic Hebrew compound-subject agreement: singular initial verb וַיֵּלֶךְ (‘went’) precedes ‘Moses and Aaron,’ followed by plural וַיַּאַסְפוּ (‘and they gathered’), directly executing Yahweh’s command in 3:16. Swete LXX omits כָּל (‘all’). Extant in 4QGen-Exodᵃ (4Q1)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "EXO-04-P3",
+      "is_poetry": false,
+      "analytical": "And Aaron spoke all the words which YHWH had spoken to Moses, and he did the signs in [the] eyes of the people.",
+      "literary": "Aaron spoke all the words that Yahweh had spoken to Moses and performed the signs before the people.",
+      "dynamic": "Aaron told them everything Yahweh had spoken to Moses, and he performed the signs right before the eyes of the people.",
+      "exegetical_note": "16th of 17× H3068 tokens in ch. 4 (יְהוָה; Swete LXX substitutes ὁ θεός ‘God’ and adds demonstrative ταῦτα ‘these words’). Override OSHB homograph H5869b (‘spring’) on לְעֵינֵי (H5869a, ‘in the eyes/sight of’) and H5971 (‘kinsman’) on הָעָם (‘the people’). The subject of 3ms וַיַּעַשׂ (‘and he performed’) is unexpressed—most immediately pointing to Aaron as subject of the preceding clause, though Moses was entrusted with the signs in vv. 2–9, 17; all tiers retain MT’s pronoun ‘he.’ Extant in 4QGen-Exodᵃ (4Q1)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "EXO-04-P3",
+      "is_poetry": false,
+      "analytical": "And the people believed; and they heard that YHWH had attended to [the] sons of Israel and that he had seen their affliction, and they bowed low and prostrated themselves.",
+      "literary": "And the people believed; and when they heard that Yahweh had attended to the people of Israel and that he had seen their affliction, they bowed their heads and worshiped.",
+      "dynamic": "The people believed! And when they heard that Yahweh was concerned about the Israelites and had seen their suffering, they bowed down and worshiped.",
+      "exegetical_note": "Final occurrence (17th of 17×) of H3068 in ch. 4 (יְהוָה; Swete LXX again substitutes ὁ θεός ‘God’). Override OSHB Qal gloss on Hiphil וַיַּאֲמֵן (אָמַן H539, locked glossary ‘believed’) and H5971 (‘kinsman’) on הָעָם. Directly overturning Moses’s fear in v. 1 (לֹא־יַאֲמִינוּ), collective singular הָעָם takes singular וַיַּאֲמֵן before shifting to plural verbs וַיִּשְׁמְעוּ (‘and they heard’), וַיִּקְּדוּ (‘bowed low/bowed their heads,’ קָדַד H6915), and Hishtaphel וַיִּשְׁתַּחֲוּוּ (‘prostrated themselves / worshiped,’ שָׁחָה H7812). NOTABLE SWETE LXX VARIANT: Swete LXX reads καὶ ἐχάρη (‘and rejoiced,’ reading וַיִּשְׂמְחוּ from שׂמח) instead of MT וַיִּשְׁמְעוּ (‘and they heard,’ from שׁמע)—a classic śin/shin and ḥet/ʿayin interchange. Verb פָקַד (‘attended to / visited’) echoes 3:16 and Joseph’s oath in Gen 50:24–25. Extant in 4QGen-Exodᵃ (4Q1)."
+    }
+  ]
+}

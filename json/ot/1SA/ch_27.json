@@ -1,0 +1,131 @@
+{
+  "book_code": "1SA",
+  "book_name": "1 Samuel",
+  "chapter": 27,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1SA-27-P1",
+      "title": "David Flees to Achish of Gath and Receives Ziklag",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "1SA-27-P2",
+      "title": "David Raids the Southern Peoples and Deceives Achish",
+      "start_verse": 8,
+      "end_verse": 12
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1SA-27-P1",
+      "is_poetry": false,
+      "analytical": "And David said to his heart, “Now I shall be swept-away one day by [the] hand of Saul; there-is nothing good for me except [that] escaping I should surely escape to [the] land of [the] Philistines; then Saul will despair of me, to seek me any-more in all [the] territory of Israel, and I shall escape from his hand.”",
+      "literary": "Then David spoke to his own heart: “One day I will surely be swept away at Saul’s hand. My best hope is to escape into Philistine land; then Saul will lose heart and stop hunting for me anywhere inside Israel’s borders, and I will slip free from his grasp.”",
+      "dynamic": "Yet David thought to himself, “One of these days Saul is going to catch me and wipe me out. The best thing I can do is escape to Philistine territory; then Saul will give up hunting for me anywhere within Israel’s borders, and I will slip out of his grasp.”",
+      "exegetical_note": "WLC paragraph start opening a darkly pragmatic chapter: David speaks אֶל־לִבּוֹ (‘to his own heart’) without consulting prophet, priest, or ephod—acting on the very exile dread he voiced in 26:19! CHAPTER 27 AUDIT & VERIFIED QUMRAN BOUNDS: 12 strictly prose verses (0 poetic verses, 0 line breaks), 209 WLC tokens, STRICTLY 0× H3068 (יְהוָה) and 0× H430 (אֱלֹהִים)—ZERO occurrences of the Divine Name (YHWH/Yahweh) across all three tiers (one of only two chapters in 1 Samuel, alongside ch. 31, where the narrator omits God’s name entirely!), 2 Masoretic Ketiv/Qere verses / 2 pairs (vv. 4, 8), 1 pausal 2ms token mis-tagged Sp2fs in OSHB (v. 5), 3 WLC paragraph starts (vv. 1, 5, 7), and 12/12 Swete LXX (Codex Vaticanus [B]) aligned. STRICT DSS BOUNDS: Only 4QSamᵃ (4Q51, DJD XVII) survives in ch. 27, strictly at vv. 1–2 and vv. 8–12 (absent from vv. 3–7). Niphal אֶסָּפֶה (‘I shall be swept away,’ סָפָה H5595) echoes the exact verb David applied to Saul in 26:10! Comparative idiom אֵין־לִי טוֹב כִּי (literally ‘there is nothing good for me except [that],’ Swete LXX [B] ἐὰν μή) precedes emphatic infinitive-absolute + yiqtol הִמָּלֵט אִמָּלֵט (מָלַט H4422, ‘surely escape’). Uses locked אֶרֶץ (H776, ‘land’) and טוֹב (H2896, ‘good’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1SA-27-P1",
+      "is_poetry": false,
+      "analytical": "So David rose-up and crossed-over, he and [the] six hundred men who [were] with him, to Achish son of Maoch, king of Gath.",
+      "literary": "So David arose and crossed over, he and the six hundred men who were with him, to Achish son of Maoch, king of Gath.",
+      "dynamic": "So David and the six hundred men with him moved across the border to Achish son of Maoch, king of Gath.",
+      "exegetical_note": "Closes the first extant band of 4QSamᵃ (4Q51, DJD XVII: 27:1–2; lacuna across vv. 3–7). Unlike his lone, terrified flight to Gath in 21:11–16 when he feigned madness, David now crosses over (וַיַּעֲבֹר) at the head of a formidable veteran force of six hundred armed warriors (שֵׁשׁ־מֵאוֹת אִישׁ, matching 23:13 and 25:13)—an invaluable mercenary contingent to a Philistine king! NUMERICAL VARIANT: Swete LXX (Codex Vaticanus [B]) reads οἱ τετρακόσιοι ἄνδρες (‘the four hundred men,’ consistent with its variant at 23:13) and transcribes Maoch (מָעוֹךְ H4582, called Maacah in 1 Kgs 2:39) as Ἀμμάχ (and Achish as Ἀγχούς). Uses locked מֶלֶךְ (H4428, ‘king’); overrides automated gloss trap ‘Leb Qamay’ on וַיָּקָם (H6965)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1SA-27-P1",
+      "is_poetry": false,
+      "analytical": "And David dwelt with Achish in Gath, he and his men, each-man and his household—David and his two wives, Ahinoam the Jezreelitess and Abigail wife of Nabal, the Carmelite-woman.",
+      "literary": "And David lived with Achish in Gath, he and his men, every man with his household—David and his two wives, Ahinoam of Jezreel and Abigail of Carmel, Nabal’s widow.",
+      "dynamic": "David and his men settled with Achish in Gath, each man bringing his own family. David brought his two wives as well—Ahinoam from Jezreel and Abigail from Carmel, the widow of Nabal.",
+      "exegetical_note": "4QSamᵃ absent (vv. 3–7). Bringing wives and households (אִישׁ וּבֵיתוֹ, strictly overriding automated OSHB gloss ‘between’ on H1004!) signaled to Achish that David’s defection was permanent rather than a temporary raid. Notice MT places the feminine gentilic הַכַּרְמְלִית (‘the Carmelite woman,’ H3762) in agreement with Abigail, whereas Swete LXX (B) attaches masculine τοῦ Καρμηλίου to Nabal and once again misreads הַיִּזְרְעֵאלִית (‘the Jezreelitess,’ H3159) as ἡ Ἰσραηλεῖτις (‘the Israelite woman,’ repeating its slip from 25:43!)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1SA-27-P1",
+      "is_poetry": false,
+      "analytical": "And it was reported to Saul that David had fled [to] Gath; and he did not add [continue] any-more to seek him.",
+      "literary": "When it was reported to Saul that David had fled to Gath, he no longer sought him.",
+      "dynamic": "When word reached Saul that David had fled to Gath, he stopped hunting for him.",
+      "exegetical_note": "MASORETIC KETIV/QERE: Ketiv writes יוסף (yōsēp, yiqtol or participle), whereas Qere vocalizes Qal qatal 3ms יָסַף (yāsap, ‘he did not continue / no longer sought,’ יָסַף H3254, matching Swete LXX [B] aorist οὐ προσέθετο); primary tiers follow Qere. David’s desperate calculation in v. 1 achieves its immediate tactical aim—Saul breaks off the chase permanently—yet entangles David in a dangerous Philistine vassalage (chs. 28–29)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1SA-27-P1",
+      "is_poetry": false,
+      "analytical": "And David said to Achish, “If, please, I have found favor in your eyes, let them give to me a place in one of [the] towns of the open-country, so-that I may dwell there; for why should your servant dwell in [the] royal city with you?”",
+      "literary": "David then said to Achish, “If I truly hold favor in your sight, grant me a place in one of the outlying country towns so I may settle there. Why should your servant reside beside you in the royal city?”",
+      "dynamic": "Then David said to Achish, “If I have found favor with you, please assign me a place in one of the outlying country towns where I can settle. Why should your servant live right here in the royal capital with you?”",
+      "exegetical_note": "WLC paragraph start. CRITICAL OSHB MORPHOLOGICAL OVERRIDE: Final token #23 עִמָּךְ (‘with you,’ spoken by David to male King Achish) is a pausal 2ms suffix mis-tagged HR/Sp2fs (feminine singular) in OSHB—disproved right inside the same verse by non-pausal masculine בְּעֵינֶיךָ (‘in your eyes’) and עַבְדְּךָ (‘your servant’)! Diplomatic deference masks keen tactical calculation: moving out of Achish’s royal capital (עִיר הַמַּמְלָכָה, locked מַמְלָכָה H4467) to a frontier town (עָרֵי הַשָּׂדֶה ‘towns of the open country’) frees David from Philistine court surveillance so he can operate independently along the Negeb border. Impersonal plural jussive יִתְּנוּ־לִי (‘let them give to me’) is polite courtly passive. Uses locked חֵן (H2580, ‘favor’) and עֶבֶד (H5650, ‘servant’); overrides automated gloss trap ‘spring’ on בְּעֵינֶיךָ (H5869)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1SA-27-P1",
+      "is_poetry": false,
+      "analytical": "So Achish gave to him on that day Ziklag; therefore Ziklag has belonged to [the] kings of Judah until this day.",
+      "literary": "That very day Achish assigned him Ziklag—which is why Ziklag belongs to Judah’s kings down to the present day.",
+      "dynamic": "Right on that day Achish turned Ziklag over to him—which is how Ziklag came to belong to the kings of Judah even to the present day.",
+      "exegetical_note": "Ziklag (צִקְלָג, H6860; Swete LXX [B] Σεκελάκ, a Negeb border town originally listed in Judah’s/Simeon’s southern allotment, Josh 15:31; 19:5) becomes David’s personal royal fiefdom by Philistine grant—explaining the narrator’s post-monarchy-division antiquarian note לְמַלְכֵי יְהוּדָה עַד הַיּוֹם הַזֶּה (‘to the kings of Judah to this day,’ locked מֶלֶךְ H4428; note Swete LXX [B] reads singular τῷ βασιλεῖ ‘to the king of Judea’ and omits ‘Achish’ in the first clause). Overrides automated gloss ‘forasmuch as’ on לָכֵן (H3651, ‘therefore’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1SA-27-P1",
+      "is_poetry": false,
+      "analytical": "And [the] number of the days which David dwelt in [the] country of [the] Philistines was days [a full year] and four months.",
+      "literary": "Now the length of time that David lived in the country of the Philistines was a year and four months.",
+      "dynamic": "David lived in Philistine territory for a full year and four months.",
+      "exegetical_note": "WLC paragraph start. CHRONOLOGICAL IDIOM & TEXTUAL VARIANT: MT reads יָמִים וְאַרְבָּעָה חֳדָשִׁים (literally ‘days and four months’), where anarthrous plural יָמִים (‘a full cycle of days’) is standard classical Hebrew idiom for ‘a full year’ (cf. Lev 25:29; Judg 17:10; 1 Sam 1:3, 21; 2:19)—yielding sixteen months total (preserved transparently as ‘days [a full year] and four months’ in OAV, ‘a year and four months’ in OLV/ODV). Swete LXX (Codex Vaticanus [B]) omits יָמִים altogether, reading simply τέσσαρας μῆνας (‘four months’), and misreads בִּשְׂדֵה (‘in the country/field of’) as ἐν ὁδῷ (‘on the road of’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1SA-27-P2",
+      "is_poetry": false,
+      "analytical": "And David and his men went-up and raided against the Geshurites and the Gizrites and the Amalekites; for those [were the] inhabitants of the land from of-old, [as] you come toward-Shur and as-far-as [the] land of Egypt.",
+      "literary": "Now David and his men went up and made raids against the Geshurites, the Gizrites, and the Amalekites—for these were the peoples who had inhabited the land from of old, stretching toward Shur and as far as the land of Egypt.",
+      "dynamic": "During that time, David and his men marched out to raid the Geshurites, the Gizrites, and the Amalekites. These tribes had inhabited that territory since ancient times, from the approaches of Shur all the way to the border of Egypt.",
+      "exegetical_note": "Opens the second extant band of 4QSamᵃ (4Q51, DJD XVII: 27:8–12). MASORETIC KETIV/QERE: Ketiv writes gentilic והגרזי (‘and the Girzites’), whereas Qere reads metathesized וְהַגִּזְרִי (‘and the Gizrites,’ H1511—likely a southern clan distinct from northern Gezer, though Swete LXX [B] drops this second group completely, listing only τὸν Γεσειρὶ καὶ ... τὸν Ἀμαληκείτην!); primary tiers follow Qere. Notice feminine plural pronoun and participle הֵנָּה יֹשְׁבוֹת (‘they [those populations] were the inhabitants of the land from antiquity,’ מֵעוֹלָם H5769) and geographic idiom בּוֹאֲךָ שׁוּרָה (‘as you enter toward Shur,’ cf. Gen 10:19; 25:18; Swete LXX [B] garbles מֵעוֹלָם בּוֹאֲךָ שׁוּרָה into ἀπὸ Γελαμψοὺρ τετειχισμένων!). Notably, these southern desert tribes were traditional enemies of Israel (cf. Josh 13:2; 1 Sam 15:7), allowing David to protect Judah’s southern flank while supplying Achish with plunder. Uses locked אֶרֶץ (H776, twice)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1SA-27-P2",
+      "is_poetry": false,
+      "analytical": "And David would strike the land, and he would not leave-alive man or woman; and he would take sheep and cattle and donkeys and camels and garments, and he would return and come to Achish.",
+      "literary": "Whenever David struck the land, he left neither man nor woman alive, but carried off sheep, cattle, donkeys, camels, and clothing; then he would return and come back to Achish.",
+      "dynamic": "Whenever David attacked a region, he left neither man nor woman alive, seizing their sheep, cattle, donkeys, camels, and clothing before returning to report to Achish.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII: 27:8–12). Iterative weqatal/yiqtol verb chain (וְהִכָּה ... וְלֹא יְחַיֶּה ... וְלָקַח, rendered with Greek imperfects ἔτυπτε ... οὐκ ἐζωογόνει ... ἐλάμβανεν in Swete LXX [B]) marks repeated habitual raids across the sixteen-month Ziklag stay. Piel יְחַיֶּה (חָיָה H2421, ‘keep/leave alive’) documents David’s ruthless scorched-earth operational security (explained frankly in v. 11) without editorial endorsement or mention of God. Uses locked אֶרֶץ (H776, ‘land’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1SA-27-P2",
+      "is_poetry": false,
+      "analytical": "And Achish would say, “Where [Against whom] did you [pl.] raid today?” And David would say, “Against [the] Negeb of Judah, and against [the] Negeb of the Jerahmeelites, and against [the] Negeb of the Kenites.”",
+      "literary": "When Achish asked, “Where have you made a raid today?” David would reply, “Against the Negeb of Judah,” or “Against the Negeb of the Jerahmeelites,” or “Against the Negeb of the Kenites.”",
+      "dynamic": "Achish would ask, “Where did you raid today?” And David would answer, “Against the Negeb of Judah,” or “Against the Negeb of the Jerahmeelites,” or “Against the Negeb of the Kenites.”",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII: 27:8–12). FAMOUS TEXTUAL & GRAMMATICAL CRUX: MT writes אַל־פְּשַׁטְתֶּם הַיּוֹם—using particle אַל (H408, ordinarily the negative ‘not,’ which is syntactically anomalous before Qal qatal פְּשַׁטְתֶּם!). Ancient witnesses uniformly read an interrogative: Swete LXX (Codex Vaticanus [B]) translates Ἐπὶ τίνα ἐπέθεσθε σήμερον; (‘Against whom did you make an attack today?’ reflecting Hebrew אֶל־מִי, while others connect MT אַל to dialectal/orthographic אָן ‘Where?’). Primary tiers render the unmistakable question (‘Where / Against whom did you raid today?’) while documenting MT אַל vs. Swete LXX (B) Ἐπὶ τίνα. David artfully names Israelite-allied clans in southern Judah (Jerahmeelites of Judah, 1 Chr 2:9, 25; Kenites, Judg 1:16; 1 Sam 15:6—garbled in Swete LXX [B] to Ἰεσμεγά and Κενεζεί) to convince Achish he is raiding his own countrymen! Overrides automated gloss ‘forasmuch as’ twice on עַל (H5921)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1SA-27-P2",
+      "is_poetry": false,
+      "analytical": "And neither man nor woman would David leave-alive to bring [to] Gath, saying, “Lest they report against us, saying, ‘Thus David has done!’” And such [was] his custom [practice] all the days which he dwelt in [the] country of [the] Philistines.",
+      "literary": "David left neither man nor woman alive to be brought back to Gath, thinking, “Lest they inform against us and say, ‘This is what David has done.’” Such was his custom all the time he lived in the country of the Philistines.",
+      "dynamic": "David never left a single man or woman alive to be brought back to Gath, reasoning, “Otherwise they might report on us and tell what David actually did.” That remained his regular practice the entire time he lived in Philistine territory.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII: 27:8–12). Explains David’s coldly calculated motive in v. 9: dead captives cannot expose his double game to Achish! Uses locked מִשְׁפָּט (H4941, here in its idiomatic sense ‘custom / regular practice,’ Swete LXX [B] τὸ δικαίωμα αὐτοῦ; note Swete also shifts the first verb to 1cs οὐκ ἐζωογόνησα ‘I did not spare alive’ and adds εἰς Γέθ inside the ‘lest’ clause). Overrides automated gloss ‘forasmuch as’ on עָלֵינוּ (H5921, ‘against us’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1SA-27-P2",
+      "is_poetry": false,
+      "analytical": "And Achish trusted in David, saying, “Making-himself-stink he has surely made-himself-stink among his people, in Israel; therefore he shall be to me as a servant forever.”",
+      "literary": "So Achish trusted David completely, thinking, “He has made himself utterly abhorrent among his own people Israel; so he shall stay bound to me as a servant forever.”",
+      "dynamic": "Achish completely trusted David, thinking to himself, “He has made himself utterly despised by his own people in Israel, so he will remain my servant forever.”",
+      "exegetical_note": "Closes the second extant band of 4QSamᵃ (4Q51, DJD XVII: 27:8–12) and brings ch. 27 to an ominous ironic climax: Achish’s total confidence in David (וַיַּאֲמֵן, locked Hiphil of אָמַן H539, ‘trusted/believed’; Swete LXX [B] adds σφόδρα ‘exceedingly’) directly sets up the excruciating dilemma of chs. 28–29, when Achish drafts David to march into battle against Israel! Vivid Hebrew infinitive-absolute idiom הַבְאֵשׁ הִבְאִישׁ (Hiphil of בָּאַשׁ H887, literally ‘stinking he has made himself stink’ = ‘made himself utterly loathsome/odious,’ cf. Gen 34:30; Exod 5:21; 1 Sam 13:4; Swete softens to ᾜσχυνται αἰσχυνόμενος ‘utterly disgraced’) pairs with locked עֶבֶד (H5650, ‘servant / vassal’) + עוֹלָם (‘forever’). Overrides automated gloss ‘kinsman’ on בְּעַמּוֹ (H5971, ‘among his people’)."
+    }
+  ]
+}

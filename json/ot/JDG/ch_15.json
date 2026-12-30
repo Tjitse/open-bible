@@ -1,0 +1,209 @@
+{
+  "book_code": "JDG",
+  "book_name": "Judges",
+  "chapter": 15,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JDG-15-P1",
+      "title": "Samson’s Foxes and Philistine Retaliation",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "JDG-15-P2",
+      "title": "Delivered by Judah and the Jawbone Victory at Lehi",
+      "start_verse": 9,
+      "end_verse": 17
+    },
+    {
+      "id": "JDG-15-P3",
+      "title": "The Spring at En-hakkore and Samson’s Judgeship",
+      "start_verse": 18,
+      "end_verse": 20
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JDG-15-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass after [some] days, in [the] days of [the] wheat harvest, that Samson visited his wife with a kid of [the] goats; and he said, “Let me go-in to my wife into the inner-chamber.” But her father did not permit him to go-in.",
+      "literary": "Some time afterward, during the wheat harvest, Samson brought a young goat to visit his wife, saying, “Let me enter the inner room to be with my wife.” Yet her father refused to let him inside.",
+      "dynamic": "Some time later, during the wheat harvest, Samson went to visit his wife, bringing a young goat as a gift. He said, “I want to go into the inner room to be with my wife.” But her father refused to let him go in.",
+      "exegetical_note": "WLC paragraph start resuming the Timnah drama in late spring—בִּימֵי קְצִיר־חִטִּים (‘in the days of wheat harvest,’ May–June, when dry standing crops were acutely vulnerable to fire, v. 5). CHAPTER 15 AUDIT & VERIFIED QUMRAN BOUNDS: 20 verses (19 prose verses + strictly 1 locked poetic verse: 15:16 [3 lines]), 321 WLC tokens, strictly 2× H3068 (יְהוָה: vv. 14, 18), 0× H3069/H136, 1× H430 (אֱלֹהִים capitalized ‘God’ at v. 19), 0 Masoretic Ketiv/Qere pairs, 2 WLC paragraph starts (vv. 1, 9), 1 OSHB Sp1cp mis-tag for 3ms מִמֶּנּוּ (v. 19), and 20/20 Swete LXX (Codex Vaticanus [B]) 1:1 aligned. Zero confirmed Qumran Judges fragments survive for Judges 15. Verb וַיִּפְקֹד (פָּקַד H6485, ‘visited,’ bringing a customary conjugal gift גְּדִי עִזִּים ‘a young goat,’ compare Gen 38:17) reflects a marriage arrangement in which the bride remained in her father’s household. Cohortative אָבֹאָה ... הֶחָדְרָה (‘let me go in to the inner chamber,’ חֶדֶר H2315 + directional -â; Swete LXX [B] εἰς τὸ ταμεῖον) expresses conjugal intent. Note Swete LXX (B) renders all 9× MT פְּלִשְׁתִּים exclusively as ἀλλόφυλοι throughout ch. 15 (plus 1 explicit-subject addition οἱ ἀλλόφυλοι in v. 10 = 10× total; Φυλιστιείμ = 0×)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JDG-15-P1",
+      "is_poetry": false,
+      "analytical": "And her father said, “Saying I said [thought] that hating you hated her, so I gave her to your companion. Is not her younger sister better [fairer] than she? Let her be, please, for you in her place.”",
+      "literary": "Her father replied, “I honestly believed you hated her utterly, so I gave her to your companion. Is her younger sister not fairer than she? Take her in her place instead, please.”",
+      "dynamic": "Her father explained, “I was convinced that you completely rejected her, so I gave her to your best man. Is her younger sister not even more attractive than she is? Please take her in her place.”",
+      "exegetical_note": "Two consecutive Qal infinitives absolute intensify the father’s nervous apology: אָמֹר אָמַרְתִּי (‘saying I said [in my heart],’ i.e., ‘I genuinely thought/assumed’) and שָׂנֹא שְׂנֵאתָהּ (‘hating you hated her’—the standard ancient Near Eastern and biblical legal idiom for spousal repudiation/divorce, compare Deut 22:13; 24:3; Swete LXX [B] Λέγων εἶπα ὅτι μισῶν ἐμίσησας αὐτήν). Offering the younger sister (אֲחֹתָהּ הַקְּטַנָּה, praised with locked טוֹבָה H2896 ‘better / fairer’) recalls Laban’s marital maneuvering in Gen 29:26–27."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JDG-15-P1",
+      "is_poetry": false,
+      "analytical": "And Samson said to them, “I am blameless this time regarding [the] Philistines when I [am] doing harm [evil] with them.”",
+      "literary": "Samson answered them, “This time I bear no guilt before the Philistines when I bring harm upon them.”",
+      "dynamic": "Samson declared to them, “This time I am completely blameless against the Philistines when I bring harm upon them!”",
+      "exegetical_note": "Niphal qatal נִקֵּיתִי (נָקָה H5352, ‘I am cleared / blameless / innocent’; Swete LXX [B] Ἠθῴωμαι) uses forensic self-exoneration language: having been provoked by the Philistine breach of marriage, Samson claims moral warrant for retaliation, pairing locked עָשָׂה (H6213) with locked רָעָה (רַע H7451, ‘harm / calamity / evil’). Plural recipient לָהֶם (‘to them’) addresses the father and his assembled household."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JDG-15-P1",
+      "is_poetry": false,
+      "analytical": "And Samson went and caught three hundred foxes, and took torches, and turned tail to tail, and placed one torch between [the] two tails in the middle.",
+      "literary": "Out Samson went and trapped three hundred foxes; gathering torches, he turned them tail to tail, setting a single torch midway between each pair of tails.",
+      "dynamic": "So Samson went out and caught three hundred foxes. Taking torches, he tied the foxes together tail to tail in pairs and fastened a torch right between each pair of tails.",
+      "exegetical_note": "Hebrew שׁוּעָלִים (שׁוּעָל H7776; Swete LXX [B] ἀλώπηκας) traditionally translates ‘foxes,’ though its lexical range in ancient Palestine readily encompasses pack-roaming golden jackals (Canis aureus), which are far easier to trap in large numbers than solitary red foxes. Hiphil וַיֶּפֶן (פָּנָה H6437, lit. ‘turned tail to tail’) paired with בַּתָּוֶךְ (‘in the middle’) depicts tethering the animals in pairs so that panic would drive them erratically across the fields rather than straight back into burrows. Swete LXX (B) explicitly adds καὶ ἔδησεν (‘and bound [it]’) at the close of the verse."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JDG-15-P1",
+      "is_poetry": false,
+      "analytical": "And he kindled fire in the torches and sent [them] loose into [the] standing-grain of [the] Philistines, and he burned-up from stacked-grain even to standing-grain, and even [the] olive orchards [vineyards of olive].",
+      "literary": "He kindled the torches and drove the foxes loose into the Philistines’ ripe grainfields, burning up stacked sheaves and standing grain alike, right down to the olive groves.",
+      "dynamic": "Then he lit the torches and turned the foxes loose in the Philistines’ grainfields. They burned up everything—the stacked sheaves, the standing grain, and even the vineyards and olive groves.",
+      "exegetical_note": "Hiphil וַיַּבְעֶר (בָּעַר H1197, ‘kindled / burned up,’ 2×) and intensive Piel וַיְשַׁלַּח (‘dispatched / sent loose’) unleash economic devastation across the Philistine agricultural heartland: מִגָּדִישׁ וְעַד־קָמָה (‘from stacked sheaves [גָּדִישׁ H1430] to standing grain [קָמָה H7054]’). Closing construct כֶּרֶם זָיִת literally reads ‘orchard/vineyard of olive’ (an idiom for olive groves, preserved in OAV/OLV; compare Swete LXX [B] ἕως ἀμπελῶνος καὶ ἐλαίας ‘even to vineyard and olive tree,’ reflected in ODV and treating the two nouns as an asyndetic pair of cash crops)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JDG-15-P1",
+      "is_poetry": false,
+      "analytical": "And [the] Philistines said, “Who did this?” And they said, “Samson, [the] son-in-law of the Timnite, because he took his wife and gave her to his companion.” And [the] Philistines went-up and burned her and her father with fire.",
+      "literary": "The Philistines demanded, “Who did this?” Word came back, “Samson, the Timnite’s son-in-law—because the father took away Samson’s wife and handed her to his best man.” So the Philistines marched up and consumed both her and her father in fire.",
+      "dynamic": "The Philistines asked, “Who did this?” Someone answered, “It was Samson, the Timnite’s son-in-law, because the Timnite took away his wife and gave her to his best man.” So the Philistines marched up and burned the woman and her father to death.",
+      "exegetical_note": "Devastating dramatic irony: the Philistine mob executes the exact fiery atrocity (וַיִּשְׂרְפוּ אוֹתָהּ וְאֶת־אָבִיהָ בָּאֵשׁ) that Samson’s Timnite wife had betrayed her husband in 14:15 to avoid! Note the rapid shift of third-person pronouns in the bystanders’ reply—‘he [the Timnite] took his [Samson’s] wife and gave her to his [Samson’s] companion’—clarified gracefully in OLV/ODV. Uses locked עָשָׂה (H6213, ‘did’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JDG-15-P1",
+      "is_poetry": false,
+      "analytical": "And Samson said to them, “If you act like this, surely I will be avenged on you, and afterward I will cease!”",
+      "literary": "Samson swore to them, “If this is how you deal with me, truly I will take vengeance on you; only afterward will I cease!”",
+      "dynamic": "Samson told them, “Since you have done a thing like this, I will not stop until I have taken full vengeance on you!”",
+      "exegetical_note": "Oath-like retaliation formula combining archaic paragogic-nun yiqtol תַּעֲשׂוּן (locked עָשָׂה H6213) with compound asseverative כִּי אִם (‘surely / I swear I will not stop until’; Swete LXX [B] ὅτι εἰ μήν) and Niphal qatal נִקַּמְתִּי (נָקַם H5358, ‘take vengeance / be avenged’; compare 16:28). Samson vows that his vengeance will escalate until accounts are settled, only then consenting to cease (אֶחְדָּל, חָדַל H2308)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JDG-15-P1",
+      "is_poetry": false,
+      "analytical": "And he struck them down, leg upon thigh—a great slaughter; and he went-down and dwelt in [the] cleft of [the] crag [rock] of Etam.",
+      "literary": "He fell upon them mercilessly—leg upon thigh, a massive slaughter—then retreated down into a fissure in the cliff of Etam.",
+      "dynamic": "He attacked them viciously, cutting them to pieces in a massive slaughter; then he went down and stayed in a cave in the cliff of Etam.",
+      "exegetical_note": "Colorfully brutal Hebrew martial idiom שׁוֹק עַל־יָרֵךְ (lit. ‘shin/lower-leg upon thigh,’ H7785 + H3409; Swete LXX [B] κνήμην ἐπὶ μηρόν, traditionally ‘hip and thigh’), depicting a ferocious, overwhelming rout that leaves limbs mangled and piled together, reinforced by cognate accusative מַכָּה גְדוֹלָה (‘a great blow/slaughter,’ H4347). Following the melee, Samson withdraws into Judah’s highland refuge, סְעִיף סֶלַע עֵיטָם (‘the cleft/fissure of the crag of Etam,’ סָעִיף H5585 + סֶלַע H5553; Swete LXX [B] ἐν τρυμαλιᾷ τῆς πέτρας Ἠτάμ)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JDG-15-P2",
+      "is_poetry": false,
+      "analytical": "And [the] Philistines went-up and encamped in Judah, and they spread-out in Lehi.",
+      "literary": "Then the Philistines came up and encamped in Judah, and they deployed in force at Lehi.",
+      "dynamic": "Then the Philistines marched up, set up camp in Judah, and spread out for a raid at Lehi.",
+      "exegetical_note": "WLC paragraph start (concise 6-token mobilization opening the Lehi battle). Niphal וַיִּנָּטְשׁוּ (נָטַשׁ H5203, ‘spread out / deployed in raiding bands,’ compare 2 Sam 5:18, 22; Swete LXX [B] ἐξερίφησαν) brings the Philistine army to בַּלֶּחִי (‘at Lehi,’ H3896, literally ‘the Jawbone’)—a proleptic geographic name anticipating Samson’s weapon in vv. 15–17! Notice Swete LXX (B) transliterates Λεύει here, yet translates Σιαγόνος (‘Jawbone’) in vv. 14 and 19."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JDG-15-P2",
+      "is_poetry": false,
+      "analytical": "And [the] men [lit. man] of Judah said, “Why have you come-up against us?” And they said, “To bind Samson we have come-up, to do to him just-as he did to us.”",
+      "literary": "The men of Judah demanded, “Why have you marched against us?” “We have come to tie up Samson,” they replied, “and to do to him just what he did to us.”",
+      "dynamic": "The men of Judah asked them, “Why have you marched against us?” They replied, “We have come to tie up Samson and pay him back for what he did to us.”",
+      "exegetical_note": "Collective singular אִישׁ יְהוּדָה (‘the man [i.e., men] of Judah’) takes plural verb וַיֹּאמְרוּ. The Philistine demand—לַעֲשׂוֹת לוֹ כַּאֲשֶׁר עָשָׂה לָנוּ (‘to do to him as he did to us,’ locked עָשָׂה H6213 2×)—establishes a mirror-image lex talionis refrain that Samson throws straight back in v. 11."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JDG-15-P2",
+      "is_poetry": false,
+      "analytical": "So three thousand men from Judah went-down to [the] cleft of [the] crag [rock] of Etam, and they said to Samson, “Do you not know that [the] Philistines [are] ruling over us? And what [is] this you have done to us?” And he said to them, “Just-as they did to me, thus I have done to them.”",
+      "literary": "So three thousand Judeans descended to the fissure in Etam’s cliff and confronted Samson: “Are you unaware that the Philistines rule over us? What have you brought upon us?” He answered them, “Whatever they did to me, the same I have done to them.”",
+      "dynamic": "So three thousand men from Judah went down to the cave in the cliff of Etam and confronted Samson: “Do you not realize that the Philistines rule over us? What have you done to us?” He answered them, “I only did to them what they did to me.”",
+      "exegetical_note": "A stinging indictment of Israel’s spiritual complacency: the premier tribe of Judah (contrast ch. 1!) fields 3,000 armed men not to rally behind Yahweh’s deliverer, but to arrest him and preserve comfortable subservience under foreign overlords—echoing 14:4 with locked מָשַׁל (H4910, מֹשְׁלִים בָּנוּ ‘ruling over us’; Swete LXX [B] future κυριεύσουσιν). Samson’s reply כַּאֲשֶׁר עָשׂוּ לִי כֵּן עָשִׂיתִי לָהֶם (locked עָשָׂה H6213 2×, plus 1× in Judah’s question) mirrors v. 10 word for word. Overrides automated OSHB gloss ‘forasmuch as’ on כֵּן (H3651, ‘thus / so’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JDG-15-P2",
+      "is_poetry": false,
+      "analytical": "And they said to him, “To bind you we have come-down, to give you into [the] hand of [the] Philistines.” And Samson said to them, “Swear to me that you yourselves will not fall-upon me.”",
+      "literary": "They replied, “We came down to bind you and surrender you to the Philistines.” Samson told them, “Give me your oath that you will not attack me yourselves.”",
+      "dynamic": "They told him, “We have come down to tie you up and hand you over to the Philistines.” Samson replied, “Swear to me that you will not attack me yourselves.”",
+      "exegetical_note": "Niphal imperative הִשָּׁבְעוּ לִי (‘Swear to me,’ שָׁבַע H7650) governs conjunction פֶּן (‘lest / that ... not’) with paragogic-nun yiqtol תִּפְגְּעוּן בִּי (פָּגַע H6293, ‘fall upon / attack / kill’; Swete LXX [B] συναντήσητε) and emphatic independent pronoun אַתֶּם (‘you yourselves’). Remarkably, Samson refuses to shed fellow Israelite blood, consenting to be bound by his own countrymen so long as they leave the killing to the Philistines."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JDG-15-P2",
+      "is_poetry": false,
+      "analytical": "And they spoke to him, saying, “No, for binding we will bind you and give you into their hand, and putting-to-death we will not put you to death.” So they bound him with two new ropes and brought him up from the crag [rock].",
+      "literary": "They gave their promise: “No—we will bind you tightly and turn you over to them, yet we shall certainly not put you to death.” With two brand-new ropes they lashed him fast and led him up out of the cliff.",
+      "dynamic": "“No!” they promised him. “We will only tie you up and hand you over to them; we will certainly not kill you.” So they bound him tightly with two brand-new ropes and led him up from the cliff.",
+      "exegetical_note": "Two emphatic infinitive-absolute constructions seal Judah’s solemn oath: Qal אָסֹר נֶאֱסָרְךָ (‘binding we will bind you,’ אָסַר H631) and Hiphil וְהָמֵת לֹא נְמִיתֶךָ (‘and putting to death we will not put you to death,’ מוּת H4191; Swete LXX [B] δεσμῷ δήσομέν σε ... θανάτῳ οὐ θανατώσομέν σε). The בִּשְׁנַיִם עֲבֹתִים חֲדָשִׁים (‘two new thick ropes,’ עֲבֹת H5688 + חָדָשׁ H2319; Swete LXX [B] καλωδίοις καινοῖς) directly foreshadow Samson’s second decoy to Delilah in 16:11–12."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JDG-15-P2",
+      "is_poetry": false,
+      "analytical": "He came as-far-as Lehi, and [the] Philistines shouted-a-warcry to meet him; and [the] Spirit of YHWH rushed-mightily upon him, and the ropes that [were] upon his arms became like flax that has burned in fire, and his bonds melted from off his hands.",
+      "literary": "As he approached Lehi, the Philistines surged forward with war cries. Suddenly the Spirit of Yahweh rushed mightily over him: the cords binding his arms turned like flax charred in flame, and the fetters melted from his wrists.",
+      "dynamic": "As he arrived at Lehi, the Philistines rushed toward him shouting in triumph. Suddenly the Spirit of Yahweh surged mightily upon him! The ropes around his arms turned like flax charred by fire, and the bindings simply melted away from his hands.",
+      "exegetical_note": "Contains H3068 #1 of 2 in ch. 15 within locked רוּחַ יְהוָה (H7307 + H3068), once again empowered by וַתִּצְלַח (צָלַח I H6743, matching 14:6, 19). Hiphil הֵרִיעוּ (רוּעַ H7321, ‘shouted a war-cry / triumphant shout’; Swete LXX [B] expands ἠλάλαξαν καὶ ἔδραμον ‘shouted and ran’) triggers instantaneous divine empowerment. The graphic simile—thick new cords snapping like burning flax (כַּפִּשְׁתִּים אֲשֶׁר בָּעֲרוּ בָאֵשׁ, פִּשְׁתֶּה H6593) and bonds melting (Niphal וַיִּמַּסּוּ, מָסַס H4549; Swete LXX [B] ἐτάκησαν) off his wrists—anticipates the burning-tow simile of 16:9."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JDG-15-P2",
+      "is_poetry": false,
+      "analytical": "And he found a fresh jawbone of a donkey, and he stretched-out his hand and took it, and he struck-down with it a thousand men.",
+      "literary": "Spotting a fresh donkey’s jawbone, he reached out, seized it, and felled a thousand men with it.",
+      "dynamic": "Finding the fresh jawbone of a donkey lying nearby, he reached down, grabbed it, and struck down a thousand men with it.",
+      "exegetical_note": "Adjective טְרִיָּה (טָרִי H2961, ‘fresh / moist / green’—still dense, weighty, and resilient rather than brittle and sun-bleached; Swete LXX [B] interprets ἐκρεριμμένην ‘cast aside / discarded’) describes an improvised weapon of stunning irony: a newly dead unclean carcass (once again crossing the Nazirite corpse boundary of Num 6:6!) defeats an entire Philistine force (אֶלֶף אִישׁ, ‘a thousand men’—echoing Shamgar’s oxgoad in 3:31)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JDG-15-P2",
+      "is_poetry": true,
+      "analytical": "And Samson said:\n“With [the] jawbone of the donkey—a heap, two heaps [a donkey-load, two loads]!\nWith [the] jawbone of the donkey I have struck-down a thousand men!”",
+      "literary": "Then Samson declared:\n“With a donkey’s jawbone—donkey-loads, mound upon double mound!\nWith a donkey’s jawbone I have felled a thousand men!”",
+      "dynamic": "Then Samson shouted in triumph:\n“With a donkey’s jawbone I stacked them by the donkey-load—piles upon piles!\nWith a donkey’s jawbone I struck down a thousand fighting men!”",
+      "exegetical_note": "Locked 3-line mixed prose-and-poetry verse (third of 4 poetic verses in Judg 13–16): line 1 prose introduction (וַיֹּאמֶר שִׁמְשׁוֹן) followed by Samson’s exuberant bicolon war-boast. CELEBRATED HEBREW PARONOMASIA: Colon 1 piles up three acoustic echoes of identical consonantal root חמר—בִּלְחִי הַחֲמוֹר חֲמוֹר חֲמֹרָתָיִם—punning brilliantly on חֲמוֹר I (‘donkey,’ H2543), חֲמוֹר II / חֲמֹרָה (‘heap / pile,’ H2565, plus dual חֲמֹרָתָיִם ‘two heaps / double mound’), and cognate חֹמֶר (‘donkey-load / dry measure’)! All three tiers preserve the vivid ‘donkey / heap / donkey-load’ pun rather than flattening it. SWETE LXX (B): Vocalizes the punning nouns as an emphatic verbal sequence, rendering ἐξαλείφων ἐξήλειψα αὐτούς (‘blotting out I blotted them out’). Theologically, notice that Samson’s vaunt centers entirely on first-person הִכֵּיתִי (‘I have struck down’) without mentioning Yahweh—until crippling thirst humbles him in v. 18."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JDG-15-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when he finished speaking, that he cast the jawbone from his hand, and he called that place Ramath-lehi [Height / Casting of the Jawbone].",
+      "literary": "Once he finished speaking, he flung the jawbone from his hand; so that place was named Ramath-lehi.",
+      "dynamic": "When he finished speaking, he tossed the jawbone aside, and that place was named Ramath-lehi.",
+      "exegetical_note": "Etiological toponym רָמַת לֶחִי (Ramath-lehi, H7437) sustains a clever double etymology: in standard Hebrew topography it means ‘Height/Hill of Lehi [Jawbone]’ (from רוּם ‘be high’), yet directly alongside Hiphil וַיַּשְׁלֵךְ (‘he cast/threw away’) it puns on poetic/Aramaic רָמָה (‘cast, hurl,’ Exod 15:1) as ‘Casting of the Jawbone’! Swete LXX (B) renders Ἀναίρεσις σιαγόνος (‘Slaying / Taking-up of the Jawbone’). Indefinite active וַיִּקְרָא (‘he called / one called’) translates cleanly as passive ‘was called’ in OLV/ODV."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JDG-15-P3",
+      "is_poetry": false,
+      "analytical": "And he was exceedingly thirsty, and he called to YHWH and said, “You yourself have given by [the] hand of your servant this great deliverance; and now shall I die of thirst and fall into [the] hand of the uncircumcised?”",
+      "literary": "A fierce thirst then seized him; crying out to Yahweh, he prayed, “By your servant’s hand you have won this mighty deliverance—must I now perish of thirst and collapse into the grip of the uncircumcised?”",
+      "dynamic": "Then Samson grew desperately thirsty, so he cried out to Yahweh: “You have accomplished this great victory through your servant! Am I now going to die of thirst and fall into the hands of these uncircumcised people?”",
+      "exegetical_note": "Contains H3068 #2 of 2 in ch. 15 (אֶל־יְהוָה). Marks the first of only two recorded prayers by Samson (the second being his dying plea in 16:28). In stark reversal of his self-congratulatory boast in v. 16, fronted pronoun אַתָּה (‘You yourself,’ overriding OSHB gloss ‘thou’) now credits Yahweh with הַתְּשׁוּעָה הַגְּדֹלָה הַזֹּאת (‘this great deliverance/victory,’ תְּשׁוּעָה H8668), and Samson humbles himself with locked עֶבֶד (H5650, עַבְדְּךָ ‘your servant’). SWETE LXX (B): Renders וַיִּקְרָא (‘he called’) as ἔκλαυσεν (‘he wept’—the same Greek rendering appearing at 16:28!) and נָתַתָּ (‘you gave’) as εὐδόκησας (‘you were well pleased’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JDG-15-P3",
+      "is_poetry": false,
+      "analytical": "And God split-open the hollow-basin [mortar] that [is] in Lehi, and waters came-forth from it; and he drank, and his spirit returned and he revived. Therefore he called its name En-hakkore [Spring of the Caller], which [is] in Lehi until this day.",
+      "literary": "God split open the hollow basin at Lehi, and water gushed forth from it. As he drank, his spirit came back to him and he revived; hence its name was called En-hakkore, still there at Lehi to this day.",
+      "dynamic": "Then God split open the hollow basin at Lehi, and water gushed out of it. Samson drank, his strength returned, and he revived. That is why the spring was named En-hakkore—the Spring of the One Who Called—and it is still there at Lehi to this day.",
+      "exegetical_note": "Contains the sole H430 (אֱלֹהִים, capitalized ‘God’) in ch. 15. CRITICAL OSHB MORPHOLOGICAL MIS-TAG: Token #8 מִמֶּנּוּ (mimmennû, ‘from it,’ referring to masculine singular הַמַּכְתֵּשׁ ‘the hollow basin/mortar,’ H4388) is wrongly tagged HR/Sp1cp (‘from us’) in OSHB, whereas context and Swete LXX (B) ἐξ αὐτοῦ confirm unambiguous 3ms ‘from it’! TOPONYM VS. JAWBONE CRUX: Because לֶחִי means both the place Lehi and ‘jawbone,’ older interpreters (reflected in OSHB tagging token #6 H3895 common noun vs. token #21 H3896 proper noun) imagined water springing from a tooth-socket in the jawbone; however, the closing note ‘which is in Lehi to this day’ and Swete LXX (B) τὸν λάκκον τὸν ἐν τῇ Σιαγόνι (‘the hollow/pit that is in Lehi’) confirm a rock-cut mortar-shaped depression in the terrain at Lehi. Locked רוּחַ (H7307, וַתָּשָׁב רוּחוֹ ‘his spirit/vitality returned,’ compare 1 Sam 30:12) precedes the etiological spring name עֵין הַקּוֹרֵא (En-hakkore, ‘Spring of the Caller,’ H5875; Swete LXX [B] Πηγὴ τοῦ ἐπικαλουμένου), linking directly to וַיִּקְרָא (‘he called’) in v. 18 (and also punning on homonym קוֹרֵא ‘partridge’—the source of OSHB’s quirk gloss ‘partridge-spring’ on עַיִן elsewhere!). Overrides automated OSHB gloss ‘forasmuch as’ on כֵּן (H3651)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JDG-15-P3",
+      "is_poetry": false,
+      "analytical": "And he judged Israel in [the] days of [the] Philistines twenty years.",
+      "literary": "Throughout twenty years in the Philistine era, Samson judged Israel.",
+      "dynamic": "Samson led Israel as judge for twenty years during the era of Philistine rule.",
+      "exegetical_note": "Standard concluding judge summary employing locked שָׁפַט (H8199, ‘judged / governed as charismatic deliverer-leader’; Swete LXX [B] ἔκρινεν). Its unexpected placement here—before the Gaza and Delilah narratives—and verbatim reprise at 16:31 (minus בִּימֵי פְלִשְׁתִּים ‘in the days of the Philistines’) give the Samson cycle a striking two-part architecture, framing ch. 16 as a somber, climactic sequel."
+    }
+  ]
+}

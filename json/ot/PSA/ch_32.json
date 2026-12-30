@@ -1,0 +1,128 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 32,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-32-P1",
+      "title": "The Beatitude of Forgiven Sin and Guileless Spirit",
+      "start_verse": 1,
+      "end_verse": 2
+    },
+    {
+      "id": "PSA-32-P2",
+      "title": "Silence Broken by Confession, Forgiveness, and Refuge",
+      "start_verse": 3,
+      "end_verse": 7
+    },
+    {
+      "id": "PSA-32-P3",
+      "title": "Instruction on the Way and Joy for the Upright in Heart",
+      "start_verse": 8,
+      "end_verse": 11
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-32-P1",
+      "is_poetry": true,
+      "analytical": "Of David. A Maskil.\nHow-blessed [is the one] lifted-off [of] rebellion [transgression],\ncovered [of] sin!",
+      "literary": "Of David. A Maskil.\nBlessed is the one whose rebellion is lifted off,\nwhose sin is covered from sight!",
+      "dynamic": "Of David. A Maskil.\nWhat deep joy belongs to the one whose rebellion is carried away,\nwhose sin is completely covered over!",
+      "exegetical_note": "Masoretic paragraph start; inline-heading poetic verse (MT 32:1–11 = EV 32:1–11, 1:1, with English versions placing the heading above v. 1; Swete 31:1–11). Penitential thanksgiving and wisdom psalm containing 4 occurrences of יְהוָה (vv. 2, 5, 10, 11) and 3 occurrences of סֶלָה (vv. 4, 5, 7). First of 13 superscriptions in the Psalter bearing מַשְׂכִּיל (‘Maskil,’ H4905, a contemplative or instructional poem, directly echoed by Hiphil אַשְׂכִּילְךָ in v. 8). Opens with beatitude אַשְׁרֵי (H835) over rhyming passive participles נְשׂוּי־פֶּשַׁע (irregular Qal passive participle of נָשָׂא, ‘lifted away, forgiven,’ H5375 + פֶּשַׁע ‘rebellion/transgression,’ H6588) and כְּסוּי חֲטָאָה (כָּסָה ‘covered over,’ H3680 + חֲטָאָה ‘sin,’ H2401, 8× OT). Quoted directly by Paul in Rom 4:7 (Μακάριοι, ὧν ἀφέθησαν αἱ ἀνομίαι καὶ ὧν ἐπεκαλύφθησαν αἱ ἁμαρτίαι.), following Swete 31:1 (Συνέσεως τῷ Δαυείδ. Μακάριοι ὧν ἀφέθησαν αἱ ἀνομίαι, καὶ ὧν ἐπεκαλύφθησαν αἱ ἁμαρτίαι.)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-32-P1",
+      "is_poetry": true,
+      "analytical": "How-blessed [is the] human to whom YHWH does not reckon iniquity,\nand in whose spirit [there is] no deceit!",
+      "literary": "Blessed is the mortal against whom Yahweh charges no guilt,\nand in whose spirit dwells no deceit!",
+      "dynamic": "What deep joy belongs to anyone whose guilt Yahweh does not hold against them,\nand whose inner spirit harbors no deceit!",
+      "exegetical_note": "Swete 31:2 (μακάριος ἀνὴρ οὗ οὐ μὴ λογίσηται Κύριος ἁμαρτίαν, οὐδέ ἐστιν ἐν τῷ στόματι αὐτοῦ δόλος.). 1st of 4× H3068 in ch. 32 (WLC note n=1 preserves Codex L’s pointing on רְמִיָּה). Completes the Exodus 34:7 sin triad across vv. 1–2 (פֶּשַׁע, חֲטָאָה, עָוֺן; all three return in v. 5) with accounting verb יַחְשֹׁב (חָשַׁב, ‘reckon, impute, charge to one’s account,’ H2803; cf. Gen 15:6)—the exact verse Paul links with Gen 15:6 in Rom 4:8 (Μακάριος ἀνὴρ, οὗ οὐ μὴ λογίσηται Κύριος ἁμαρτίαν.). Colon 2 pairs forgiveness with unfeigned candor: וְאֵין בְּרוּחוֹ רְמִיָּה (‘no deceit in his spirit,’ H7307 + H7423; Swete renders ἐν τῷ στόματι αὐτοῦ, ‘in his mouth’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-32-P2",
+      "is_poetry": true,
+      "analytical": "When I kept-silent, my bones wore-out\nthrough my roaring [groaning] all the day.",
+      "literary": "While I held my tongue, my very bones wore thin\nunder my agonized groaning through every hour of the day.",
+      "dynamic": "While I stayed silent about my sin, my bones wasted away\nas I groaned in anguish all day long.",
+      "exegetical_note": "Swete 31:3 (ὅτι ἐσίγησα, ἐπαλαιώθη τὰ ὀστᾶ μου ἀπὸ τοῦ κράζειν με ὅλην τὴν ἡμέραν.). Launches the autobiographical testimony (vv. 3–5). Hiphil הֶחֱרַשְׁתִּי (BDB חָרֵשׁ II, ‘keep silent,’ H2790b, refusing to confess) triggers deep psychosomatic decay: Qal בָּלוּ עֲצָמָי (בָּלָה, ‘wear out, waste away,’ H1086 + עֶצֶם H6106) amid relentless שְׁאָגָה (‘roaring, agonized groaning,’ H7581, echoing Ps 22:2)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-32-P2",
+      "is_poetry": true,
+      "analytical": "For by-day and [by] night your hand weighed-heavy upon me;\nmy vitality [moisture] was turned [dried-up] as-by [the] scorching-droughts of summer.\nSelah",
+      "literary": "Night and day your heavy hand bore down on me;\nmy life-sap parched away in summer’s scorching drought.\nSelah",
+      "dynamic": "For day and night your hand pressed heavily down on me;\nmy strength dried up like moisture in the scorching heat of summer.\nSelah",
+      "exegetical_note": "Swete 31:4 (ὅτι ἡμέρας καὶ νυκτὸς ἐβαρύνθη ἐπ᾽ ἐμὲ ἡ χείρ σου, ἐστράφην εἰς ταλαιπωρίαν ἐν τῷ ἐνπαγῆναι ἄκανθαν. διάψαλμα.). Vivid crux of oppressive divine conviction (Masoretic paseq after כִּי; ole-weyored after יָדֶךָ). יוֹמָם וָלַיְלָה תִּכְבַּד עָלַי יָדֶךָ (‘day and night your hand was heavy upon me,’ כָּבַד H3513 + יָד H3027) leads into two rare lexemes: לְשַׁדִּי (לָשָׁד/לְשַׁד, ‘juice, sap, moisture, vitality,’ H3955, occurring only 2× OT: Num 11:8 and here) and hapax legomenon בְּחַרְבֹנֵי קַיִץ (חֵרָבוֹן, ‘drought, scorching heat,’ BDB H2725, 1× OT + קַיִץ ‘summer,’ H7019), governed by Niphal נֶהְפַּךְ (‘was turned/changed,’ הָפַךְ H2015). Swete 31:4 diverges sharply (‘I was turned into misery while a thorn was driven in’), reading לְשֹׁד (‘into ruin’) and linking the final phrase to קוֹץ (‘thorn’). Closes with סֶלָה (‘Selah,’ H5542, 13th of 71 occurrences in Psalms; Swete διάψαλμα)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-32-P2",
+      "is_poetry": true,
+      "analytical": "My sin I made-known to you, and my iniquity I did not cover;\nI said, “I will confess concerning my rebellions [transgressions] to YHWH”—\nand you lifted-away [forgave] [the] guilt of my sin!\nSelah",
+      "literary": "Then I laid bare my sin to you and left no guilt concealed;\nI said, “To Yahweh I will confess my rebellions”—\nand you yourself lifted away the guilt of my sin!\nSelah",
+      "dynamic": "Then I laid my sin open before you and stopped hiding my guilt;\nI said, “I will confess all my rebellions to Yahweh”—\nand you forgave the crushing guilt of my sin!\nSelah",
+      "exegetical_note": "Swete 31:5 (τὴν ἁμαρτίαν μου ἐγνώρισα, καὶ τὴν ἀνομίαν μου οὐκ ἐκάλυψα· εἶπα Ἐξαγορεύσω κατ᾽ ἐμοῦ τὴν ἁμαρτίαν μου τῷ κυρίῳ, καὶ σὺ ἀφῆκας τὴν ἀσέβειαν τῆς καρδίας μου. διάψαλμα.). Breakthrough of repentance and pardon (2nd of 4× H3068 in ch. 32), gathering all three sin terms from vv. 1–2 (חַטָּאתִי H2403, עֲוֺנִי H5771, פְשָׁעַי H6588) and inverting their verbs: once the penitent stops covering guilt (לֹא־כִסִּיתִי, Piel כָּסָה H3680) and confesses (Hiphil אוֹדֶה, יָדָה H3034) to Yahweh, emphatic וְאַתָּה (‘and YOU!’) immediately answers with Qal נָשָׂאתָ (‘you lifted away/forgave,’ נָשָׂא H5375) עֲוֺן חַטָּאתִי (‘the guilt of my sin’). Closes with סֶלָה (‘Selah,’ H5542, 14th of 71 occurrences in Psalms; Swete διάψαλμα)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-32-P2",
+      "is_poetry": true,
+      "analytical": "Upon this [Therefore] let every faithful-one pray to you at [a] time of finding;\nsurely at [the] flooding-rush of mighty waters, to him they will not reach.",
+      "literary": "So let every devoted worshiper pray to you while there is time to find you;\neven when swirling torrents rise high, they will not touch him.",
+      "dynamic": "Because of this, let every devoted follower pray to you while you may be found;\neven when surging floodwaters rise high, they will never reach the one who prays.",
+      "exegetical_note": "Swete 31:6 (ὑπὲρ ταύτης προσεύξεται πᾶς ὅσιος πρὸς σὲ ἐν καιρῷ εὐθέτῳ· πλὴν ἐν κατακλυσμῷ ὑδάτων πολλῶν πρὸς αὐτὸν οὐκ ἐγγιοῦσιν.). Draws the universal lesson from v. 5 (Masoretic paseq after חָסִיד; ole-weyored after מְצֹא, athnach after רַבִּים): every חָסִיד (‘faithful/covenant-loyal one,’ H2623) should pray (Hithpael יִתְפַּלֵּל, פָּלַל H6419) לְעֵת מְצֹא (‘at a time of finding,’ i.e., while Yahweh may be found, cf. Isa 55:6; Swete ἐν καιρῷ εὐθέτῳ, ‘at an opportune time’). Rare noun שֶׁטֶף (‘flooding downpour, overflowing rush,’ H7858, 6× OT and sole occurrence in Psalms) paired with מַיִם רַבִּים (‘mighty waters,’ H4325 + H7227) depicts overwhelming judgment or distress that cannot reach (לֹא יַגִּיעוּ, Hiphil נָגַע H5060) the pardoned worshiper."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-32-P2",
+      "is_poetry": true,
+      "analytical": "You [are] a hiding-place for me; from trouble you guard me;\n[with] ringing-shouts of deliverance you surround me.\nSelah",
+      "literary": "You are my secret refuge; you shield me from distress,\nringing me round with jubilant cries of rescue.\nSelah",
+      "dynamic": "You are my secret place of shelter; you guard me from every trouble,\nand you surround me with ringing songs of rescue.\nSelah",
+      "exegetical_note": "Swete 31:7 (σύ μου εἶ καταφυγὴ ἀπὸ θλίψεως τῆς περιεχούσης με· τὸ ἀγαλλίαμά μου, λύτρωσαί με ἀπὸ τῶν κυκλωσάντων με. διάψαλμα.). Confident personal address (Masoretic paseq after אַתָּה; ole-weyored after תִּצְּרֵנִי, athnach after פַלֵּט) featuring crisp Hebrew alliteration in מִצַּר תִּצְּרֵנִי (‘from trouble/distress you guard me,’ צַר H6862 + נָצַר H5341) after סֵתֶר (‘hiding place,’ H5643). Colon 2 pairs hapax legomenon רָנֵּי (רֹן, ‘ringing cry/shout of joy,’ BDB H7438, 1× OT) with rare פַלֵּט (‘deliverance,’ H6405, only 2× OT: here and Ps 56:8) and Poel תְּסוֹבְבֵנִי (‘you surround me,’ סָבַב H5437, echoed in v. 10; Swete divides differently: ‘O my joy, redeem me from those encircling me’). Closes with סֶלָה (‘Selah,’ H5542, 15th of 71 occurrences in Psalms; Swete διάψαλμα)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-32-P3",
+      "is_poetry": true,
+      "analytical": "I will give-you-insight and I will instruct you in [the] way which you should go;\nI will counsel [you], upon you [being] my eye.",
+      "literary": "I will give you insight and show you the path to tread;\nI will advise you, keeping my eye on you.",
+      "dynamic": "I will give you wise insight and teach you the path you should walk;\nI will guide you with my watchful eye fixed on you.",
+      "exegetical_note": "Swete 31:8 (συνετιῶ σε καὶ συνβιβῶ σε ἐν ὁδῷ ταύτῃ ᾗ πορεύσῃ, ἐπιστηριῶ ἐπὶ σὲ τοὺς ὀφθαλμούς μου.). Wisdom-oracle pivot (Masoretic paseq after אַשְׂכִּילְךָ) whose speaker may be either Yahweh responding directly to v. 7 or the forgiven psalmist fulfilling the מַשְׂכִּיל (‘Maskil,’ v. 1) title—explicitly echoed here by Hiphil אַשְׂכִּילְךָ (שָׂכַל, ‘give insight/instruct,’ H7919)! Pairs וְאוֹרְךָ (Hiphil יָרָה, ‘teach,’ H3384) along דֶּרֶךְ־זוּ תֵלֵךְ (archaic poetic relative זוּ H2098) with cohortative אִיעֲצָה (יָעַץ, ‘counsel,’ H3289) and intimate circumstantial clause עָלֶיךָ עֵינִי (‘with my eye upon you,’ H5869)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-32-P3",
+      "is_poetry": true,
+      "analytical": "Do not be like a horse, like a mule—[there is] no understanding—\nwith bit and bridle its trappings [must be] to curb,\n[else] not drawing-near to you.",
+      "literary": "Do not prove senseless like a horse or a mule,\nwhose trappings demand bit and bridle to hold them in,\nor they refuse to come near you.",
+      "dynamic": "Do not behave like a stubborn horse or mule that has no understanding—\nanimals whose spirit must be reined in with bit and bridle,\nor they will never come close to you.",
+      "exegetical_note": "Swete 31:9 (μὴ γίνεσθε ὡς ἵππος καὶ ἡμίονος, οἷς οὐκ ἔστιν σύνεσις· ἐν χαλινῷ καὶ κημῷ τὰς σιαγόνας αὐτῶν ἄγξαι τῶν μὴ ἐγγιζόντων πρὸς σέ.). Earthy wisdom admonition (Masoretic paseq after תִּהְיוּ; ole-weyored after הָבִין, athnach after לִבְלוֹם) warning against willful resistance (אֵין הָבִין, Hiphil בִּין H995) like סוּס (‘horse,’ H5483) and פֶרֶד (‘mule,’ H6505). Colon 2–3 compresses two difficult terms: עֶדְיוֹ (עֲדִי, ‘ornament, trappings, harness,’ H5716, 14× OT; interpreted contextually as ‘its temper/trappings’ or rendered by Swete as τὰς σιαγόνας αὐτῶν, ‘their jaws’) governed by hapax legomenon לִבְלוֹם (בָּלַם, ‘curb, hold in,’ BDB H1102, 1× OT) with מֶתֶג־וָרֶסֶן (‘bit and bridle,’ H4964 + H7448), followed by terse בַּל קְרֹב אֵלֶיךָ (poetic negation בַּל H1077 + Qal infinitive קָרַב H7126, ‘otherwise it will not draw near to you’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-32-P3",
+      "is_poetry": true,
+      "analytical": "Many [are the] pains [sorrows] of the wicked-one,\nbut [as for] the one-trusting in YHWH—steadfast-love surrounds him!",
+      "literary": "Sharp pains multiply for the wicked,\nwhile steadfast love rings round whoever relies on Yahweh!",
+      "dynamic": "Many sorrows and pains afflict the wicked,\nbut unfailing love surrounds everyone who trusts in Yahweh!",
+      "exegetical_note": "Swete 31:10 (πολλαὶ αἱ μάστιγες τοῦ ἁμαρτωλοῦ, τὸν δὲ ἐλπίζοντα ἐπὶ Κύριον ἔλεος κυκλώσει.). 3rd of 4× H3068 in ch. 32 (ole-weyored after לָרָשָׁע, athnach after בַּיהוָה). Wisdom antithesis contrasting רַבִּים מַכְאוֹבִים (‘many pains/sorrows,’ H7227 + H4341; Swete μάστιγες, ‘scourges’) of the רָשָׁע (‘wicked,’ H7563) with the sheltering embrace of חֶסֶד (BDB חֶסֶד I, ‘steadfast love,’ H2617) surrounding (Poel יְסוֹבְבֶנּוּ, סָבַב H5437, echoing תְּסוֹבְבֵנִי in v. 7) הַבּוֹטֵחַ בַּיהוָה (‘the one trusting in Yahweh,’ H982)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-32-P3",
+      "is_poetry": true,
+      "analytical": "Be-glad in YHWH and exult, O righteous-ones,\nand shout-aloud-for-joy, all [the] upright of heart!",
+      "literary": "Rejoice in Yahweh and exult, all you righteous;\nraise ringing shouts, every upright heart!",
+      "dynamic": "Rejoice in Yahweh and celebrate, all you righteous people!\nLift up ringing shouts of joy, all whose hearts are upright!",
+      "exegetical_note": "Swete 31:11 (εὐφράνθητε ἐπὶ Κύριον καὶ ἀγαλλιᾶσθε, δίκαιοι· καὶ καυχᾶσθε, πάντες οἱ εὐθεῖς τῇ καρδίᾳ.). Exuberant liturgical finale (4th of 4× H3068 in ch. 32) chaining three joyful plural imperatives—שִׂמְחוּ (שָׂמַח, ‘be glad,’ H8055), וְגִילוּ (גִּיל, ‘exult,’ H1523), and Hiphil וְהַרְנִינוּ (BDB רָנַן, ‘ring out a joyful shout,’ H7442b)—directed to צַדִּיקִים (‘the righteous,’ H6662) and כָּל־יִשְׁרֵי־לֵב (‘all the upright in heart,’ H3477 + H3820), bringing the psalm’s journey from silent agony (vv. 3–4) to corporate jubilation to full circle and directly anticipating the opening call of Ps 33:1."
+    }
+  ]
+}

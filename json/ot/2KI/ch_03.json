@@ -1,0 +1,272 @@
+{
+  "book_code": "2KI",
+  "book_name": "2 Kings",
+  "chapter": 3,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2KI-03-P1",
+      "title": "Jehoram’s Reign Over Israel",
+      "start_verse": 1,
+      "end_verse": 3
+    },
+    {
+      "id": "2KI-03-P2",
+      "title": "The Campaign Against Moab and Elisha’s Prophecy",
+      "start_verse": 4,
+      "end_verse": 20
+    },
+    {
+      "id": "2KI-03-P3",
+      "title": "Moab’s Defeat and Mesha’s Sacrifice",
+      "start_verse": 21,
+      "end_verse": 27
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2KI-03-P1",
+      "is_poetry": false,
+      "analytical": "Now Jehoram son of Ahab became-king over Israel in Samaria in [the] eighteenth year of Jehoshaphat king of Judah, and he reigned twelve years.",
+      "literary": "Jehoram son of Ahab began reigning over Israel in Samaria in the eighteenth year of Jehoshaphat king of Judah, and he reigned twelve years.",
+      "dynamic": "Jehoram son of Ahab became king over Israel in Samaria in the eighteenth year of King Jehoshaphat of Judah, and he reigned for twelve years.",
+      "exegetical_note": "WLC paragraph start (first of 2 in ch. 3: vv. 1, 4). Chapter 3 overview: 27 prose verses (all prose with 0 poetic lines), 435 WLC tokens, 11× H3068 (vv. 2, 10, 11 [2×], 12, 13, 14, 15, 16, 17, 18), 0× H430, 0× H136, 1 Masoretic Ketiv/Qere pair (v. 24), 1 pausal 2ms suffix form (v. 13) addressing the king of Israel, and 27/27 Swete LXX (4 Kingdoms, Codex Vaticanus [B], kaige recension) aligned. No Qumran Dead Sea Scrolls fragments are extant for 2 Kings 3. Honors locked מָלַךְ (H4427) and מֶלֶךְ (H4428). Note the synchronism with Jehoshaphat’s eighteenth year (compare 1:17, which synchronizes the same accession with the second year of Jehoshaphat’s son Jehoram, commonly reconciled via a Judahite co-regency; Swete LXX already placed this notice at 1:18 and repeats it here, omitting בְּשֹׁמְרוֹן ‘in Samaria’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2KI-03-P1",
+      "is_poetry": false,
+      "analytical": "And he did the evil in [the] eyes of YHWH, only not like his father and like his mother; for he removed [the] pillar [standing-stone] of the Baal which his father had made.",
+      "literary": "He did what was evil in the eyes of Yahweh, though less than his father and mother, for he removed the sacred pillar of Baal that his father had made.",
+      "dynamic": "He did what Yahweh considered evil, though not to the same degree as his father and mother, for he tore down the sacred stone pillar of Baal that his father had made.",
+      "exegetical_note": "Contains H3068 #1 of 11 (יְהוָה). Honors locked lemmas עָשָׂה (H6213), רַע (H7451), מַצֵּבָה (H4676, ‘sacred pillar / standing-stone,’ singular in MT vs plural τὰς στήλας in Swete LXX), and בַּעַל (H1168, ‘Baal’). Overrides automated gloss ‘spring; partridge-spring’ on בְּעֵינֵי (H5869, Swete kaige ἐν ὀφθαλμοῖς). Restrictive particle רַק (Swete kaige πλὴν) qualifies the standard Omride evaluation: Jehoram curbed Ahab and Jezebel’s official Tyrian Baal cult (1 Kgs 16:31–32), though Baal worship survived in Samaria until Jehu’s purge (10:18–28)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2KI-03-P1",
+      "is_poetry": false,
+      "analytical": "Only to [the] sins of Jeroboam son of Nebat, who caused Israel to-sin, he clung; he did not turn-aside from it.",
+      "literary": "Yet he held fast to the sins of Jeroboam son of Nebat, who made Israel to sin; he never turned away from them.",
+      "dynamic": "Yet he clung to the sins of Jeroboam son of Nebat, who had led Israel into sin, and he refused to turn away from them.",
+      "exegetical_note": "Honors locked lemmas חַטָּאת (H2403, plural בְּחַטֹּאות ‘to the sins,’ whereas Swete LXX renders singular ἐν τῇ ἁμαρτίᾳ) and דָּבַק (H1692, Qal stative perfect דָּבֵק ‘he clung / held fast,’ Swete ἐκολλήθη). Feminine singular suffix מִמֶּנָּה (‘from it’) refers collectively to the entire institutional sin of Jeroboam’s golden-calf shrines at Bethel and Dan (1 Kgs 12:28–30). Notice Swete kaige πλὴν again for רַק."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2KI-03-P2",
+      "is_poetry": false,
+      "analytical": "Now Mesha king of Moab was a sheep-breeder, and he rendered to [the] king of Israel a hundred thousand lambs and a hundred thousand rams [of] wool.",
+      "literary": "Now Mesha king of Moab was a sheep breeder, and he paid tribute to the king of Israel: a hundred thousand lambs and the wool of a hundred thousand rams.",
+      "dynamic": "Now King Mesha of Moab raised sheep, and he had to pay the king of Israel a regular tribute of a hundred thousand lambs and the wool of a hundred thousand rams.",
+      "exegetical_note": "WLC paragraph start (second of 2 in ch. 3). Introduces Mesha (מֵישַׁע, Swete Μωσά), the historical ninth-century BCE Moabite king whose own victory inscription (the Mesha Stele, discovered at Dibon in 1868) recounts Moab’s subjugation under Omri and rebellion against his dynasty. Rare noun נֹקֵד (H5349, ‘sheep-breeder / herdsman-official,’ shared only with Amos 1:1; Swete transliterates νωκήθ) denotes an owner of vast royal flocks. Strictly overrides two homograph gloss errors: כָּרִים (H3733a, ‘lambs / fat sheep,’ Swete ἀρνῶν — not homograph H3733b ‘pasture’) and אֵילִים (H352a, ‘rams,’ Swete κριῶν — not ‘leader; chief’). Frequentative weqatal וְהֵשִׁיב (‘he regularly rendered as tribute’) governs צָמֶר (‘wool,’ H6785), modifying either the rams alone (‘rams in fleece,’ Swete κριῶν ἐπιπόκων) or both flocks. Swete inserts ἐν τῇ ἐπαναστάσει (‘in the uprising,’ apparently misreading Hebrew text)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2KI-03-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, upon [the] death of Ahab, that [the] king of Moab rebelled against [the] king of Israel.",
+      "literary": "But when Ahab died, the king of Moab rebelled against the king of Israel.",
+      "dynamic": "After Ahab died, however, the king of Moab rebelled against the king of Israel.",
+      "exegetical_note": "Resumes the opening historical notice of 1:1 (וַיִּפְשַׁע מוֹאָב בְּיִשְׂרָאֵל אַחֲרֵי מוֹת אַחְאָב) after the intervening Ahaziah and Elijah–Elisha narratives, shifting from national subjects (‘Moab against Israel’) to royal actors (‘king of Moab against king of Israel,’ locked מֶלֶךְ H4428). Moab’s revolt had begun immediately upon Ahab’s death during Ahaziah’s brief reign, leaving Jehoram to mount the reconquest."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2KI-03-P2",
+      "is_poetry": false,
+      "analytical": "So King Jehoram went-out in that day from Samaria and mustered all Israel.",
+      "literary": "So King Jehoram marched out of Samaria at that time and mustered all Israel.",
+      "dynamic": "So at that time King Jehoram marched out from Samaria and mobilized the entire army of Israel.",
+      "exegetical_note": "Honors locked מֶלֶךְ (H4428). Temporal idiom בַּיּוֹם הַהוּא (‘in that day / at that time’) signals prompt mobilization upon Jehoram’s accession; Qal wayyiqtol וַיִּפְקֹד (פָּקַד H6485, ‘mustered / inspected troops,’ Swete ἐπεσκέψατο) is standard military terminology for calling up the Israelite levy."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2KI-03-P2",
+      "is_poetry": false,
+      "analytical": "And he went and sent to Jehoshaphat king of Judah, saying, “[The] king of Moab has rebelled against me. Will you go with me against Moab to the battle?” And he said, “I will go-up; as I [am], so [are] you; as my people, so your people; as my horses, so your horses.”",
+      "literary": "He sent this appeal to Jehoshaphat king of Judah: “The king of Moab has rebelled against me. Will you march with me to war against Moab?” Jehoshaphat answered, “I will go up. I am as you are—my people as your people, my horses as your horses.”",
+      "dynamic": "He also sent this message to King Jehoshaphat of Judah: “The king of Moab has rebelled against me. Will you join me in marching to war against Moab?” Jehoshaphat replied, “I will go with you. I am as you are, my troops are your troops, and my horses are your horses.”",
+      "exegetical_note": "Overrides corrupted automated gloss ‘kinsman’ on כְּעַמִּי כְעַמֶּךָ (עַם H5971, ‘my people as your people,’ Swete ὡς ὁ λαός μου ὁ λαός σου). Jehoshaphat’s pledge of full coalition solidarity repeats verbatim his earlier treaty formula to Ahab before Ramoth-gilead (1 Kgs 22:4, כָּמוֹנִי כָמוֹךָ כְּעַמִּי כְעַמֶּךָ כְּסוּסַי כְּסוּסֶיךָ), underscoring the continuing Omride–Davidic alliance sealed by marriage (8:18, 26). Honors locked מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2KI-03-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “By which way shall we go-up?” And he said, “[By the] way of [the] wilderness of Edom.”",
+      "literary": "“Which way shall we march?” he asked. The answer came, “Through the wilderness of Edom.”",
+      "dynamic": "Then he asked, “Which route should we take for the attack?” The reply came, “Through the wilderness of Edom.”",
+      "exegetical_note": "Strictly overrides corrupted automated gloss ‘mouth’ on מִדְבַּר (מִדְבָּר H4057a, ‘wilderness / desert,’ Swete ἔρημον — not homograph H4057b ‘speech/mouth’). Rather than attacking Moab’s heavily fortified northern border across the Jordan and Arnon, the coalition elects a southern flanking march circling below the southern tip of the Dead Sea through Judah’s vassal territory of Edom (compare 1 Kgs 22:47). Note the unexpressed speakers (likely Jehoshaphat asking and Jehoram answering, or vice versa; Swete singular ἀναβῶ ‘shall I go up?’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2KI-03-P2",
+      "is_poetry": false,
+      "analytical": "So [the] king of Israel and [the] king of Judah and [the] king of Edom went, and they circled a journey of seven days; and there was no water for the camp or for the livestock that [were] at their feet.",
+      "literary": "So the king of Israel set out with the king of Judah and the king of Edom. After a looping seven-day march, no water remained for the camp or for the livestock trailing behind them.",
+      "dynamic": "So the kings of Israel, Judah, and Edom set out together. After marching by a roundabout route for seven days, there was no water left for the army or for the pack animals following them.",
+      "exegetical_note": "Honors locked lemmas מֶלֶךְ (H4428) and מַחֲנֶה (H4264, ‘camp / army encampment’). Note that Edom was governed by a Judahite-appointed deputy (1 Kgs 22:47), here styled ‘king of Edom’ alongside his overlords. Qal וַיָּסֹבּוּ (סָבַב H5437, ‘they circled / marched around,’ Swete ἐκύκλωσαν) traces the arid seven-day southern detour around the Dead Sea toward the Wadi Zered. Concrete idiom אֲשֶׁר בְּרַגְלֵיהֶם (‘which were at their feet,’ Swete τοῖς ἐν τοῖς ποσὶν αὐτῶν) denotes animals trailing in the army’s train (pack beasts and cattle for provisions; compare Exod 11:8; Judg 4:10)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2KI-03-P2",
+      "is_poetry": false,
+      "analytical": "And [the] king of Israel said, “Alas! For YHWH has summoned these three kings to give them into [the] hand of Moab!”",
+      "literary": "Then the king of Israel cried, “Alas! Yahweh has called these three kings together only to give them over into Moab’s hand.”",
+      "dynamic": "Then the king of Israel cried out, “Disaster! Yahweh has brought us three kings together only to hand us over to Moab!”",
+      "exegetical_note": "Contains H3068 #2 of 11 (יְהוָה) and honors locked מֶלֶךְ (H4428). Interjection אֲהָהּ (H162, ‘Alas!’, Swete Ὤ) expresses Jehoram’s fatalistic despair, blaming Yahweh for luring the three armies into a waterless trap (contrast Jehoshaphat’s immediate instinct to seek a prophet of Yahweh in v. 11). Swete LXX adds participle παρερχομένους (‘passing by’) after ‘three kings.’"
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2KI-03-P2",
+      "is_poetry": false,
+      "analytical": "And Jehoshaphat said, “Is there not here a prophet of YHWH, that we may inquire of YHWH through him?” And one of [the] servants of [the] king of Israel answered and said, “Here [is] Elisha son of Shaphat, who poured water upon [the] hands of Elijah.”",
+      "literary": "But Jehoshaphat asked, “Is there no prophet of Yahweh here, through whom we may seek Yahweh’s counsel?” One of the servants of the king of Israel spoke up: “Elisha son of Shaphat is here—the one who used to pour water over Elijah’s hands.”",
+      "dynamic": "But Jehoshaphat asked, “Is there no prophet of Yahweh here through whom we can seek guidance from Yahweh?” One of the king of Israel’s officers answered, “Elisha son of Shaphat is here—the one who used to pour water on the hands of Elijah.”",
+      "exegetical_note": "Contains H3068 #3–4 of 11 (2× יְהוָה, echoing Jehoshaphat’s identical plea before Micaiah in 1 Kgs 22:7). Grammatical note on מֵאוֹתוֹ: although sometimes parsed under accusative אֵת (H853), it is compound preposition מֵאֵת (‘from / through him,’ H854, Swete παρ᾽ αὐτοῦ). Overrides automated gloss ‘dwell’ on וַיַּעַן (עָנָה H6030, ‘answered’). Honors locked עֶבֶד (H5650) and מֶלֶךְ (H4428). Concrete idiomatic description אֲשֶׁר־יָצַק מַיִם עַל־יְדֵי אֵלִיָּהוּ (‘who poured water on the hands of Elijah’) vividly portrays Elisha’s former role as Elijah’s personal attendant and disciple (compare 1 Kgs 19:21). Notice Swete LXX erroneously reads υἱὸς Ἰωσαφάθ (‘son of Jehoshaphat’) for MT בֶּן־שָׁפָט (‘son of Shaphat’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2KI-03-P2",
+      "is_poetry": false,
+      "analytical": "And Jehoshaphat said, “There is with him [the] word of YHWH.” So [the] king of Israel and Jehoshaphat and [the] king of Edom went-down to him.",
+      "literary": "“The word of Yahweh is with him,” Jehoshaphat said. So the king of Israel, Jehoshaphat, and the king of Edom went down to him.",
+      "dynamic": "Jehoshaphat said, “The word of Yahweh is with him.” So the king of Israel, Jehoshaphat, and the king of Edom went down to meet Elisha.",
+      "exegetical_note": "Contains H3068 #5 of 11 (יְהוָה; Swete LXX omits Κυρίου here, reading simply Ἔστιν αὐτῷ ῥῆμα ‘there is a word with him,’ while adding βασιλεὺς Ἰούδα ‘king of Judah’ after Jehoshaphat). Grammatical note on אוֹתוֹ: as in 1:15 and 3:11, plene אוֹתוֹ represents preposition אֵת (‘with him,’ H854), not accusative H853. Honors locked דָּבָר (H1697, ‘word’) and מֶלֶךְ (H4428). Note the striking deference: rather than summoning Elisha to court (contrast Ahaziah in ch. 1), all three monarchs descend personally (וַיֵּרְדוּ) to the prophet."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2KI-03-P2",
+      "is_poetry": false,
+      "analytical": "And Elisha said to [the] king of Israel, “What [is there] to me and to you? Go to [the] prophets of your father and to [the] prophets of your mother!” And [the] king of Israel said to him, “No! For YHWH has summoned these three kings to give them into [the] hand of Moab.”",
+      "literary": "Elisha said to the king of Israel, “What do I have to do with you? Go to your father’s prophets and your mother’s prophets!” Yet the king of Israel pleaded, “No—it is Yahweh who has summoned these three kings to hand them over to Moab.”",
+      "dynamic": "Elisha said to the king of Israel, “What do I have to do with you? Go to the prophets of your father and the prophets of your mother!” “No!” the king of Israel pleaded. “It is Yahweh who has brought us three kings together only to hand us over to Moab!”",
+      "exegetical_note": "Contains H3068 #6 of 11 (יְהוָה) and honors locked מֶלֶךְ (H4428). Grammatical note: וָלָךְ (‘and to you’) is a pausal masculine singular form (2ms) spoken by Elisha to King Jehoram of Israel, not feminine singular (compare 2ms אָבִיךָ and אִמֶּךָ immediately following). Idiom מַה־לִּי וָלָךְ (‘What is there between me and you?’, Swete Τί ἐμοὶ καὶ σοί; compare 1 Kgs 17:18; John 2:4) sharply repudiates any complicity with Ahab and Jezebel’s idolatrous house (Swete omits ‘and to the prophets of your mother’). Negative plea אַל (‘No! / Do not speak so!’, Swete Μή) repeats Jehoram’s lament from v. 10."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2KI-03-P2",
+      "is_poetry": false,
+      "analytical": "And Elisha said, “[As] YHWH of hosts lives, before whom I stand, truly were it not [that] I lift-up [the] face of Jehoshaphat king of Judah, I would surely not look toward you nor see you.",
+      "literary": "Elisha replied, “As Yahweh of Hosts lives, in whose service I stand, were it not for my regard for Jehoshaphat king of Judah, I would neither glance at you nor acknowledge you.",
+      "dynamic": "Elisha answered, “As surely as Yahweh of Hosts lives, whom I serve, if I did not have respect for King Jehoshaphat of Judah, I would not even look at you or pay attention to you.",
+      "exegetical_note": "Contains H3068 #7 of 11 inside the locked divine title יְהוָה צְבָאוֹת (‘YHWH of hosts’ in OAV, ‘Yahweh of Hosts’ in OLV/ODV; locked צָבָא H6635; Swete kaige Κύριος τῶν δυνάμεων). Overrides automated gloss ‘kinsfolk’ on חַי (H2416, ‘living / lives’). Elisha’s oath echoes Elijah’s signature self-description ‘before whom I stand’ (1 Kgs 17:1; 18:15), signaling royal-court service to Israel’s true King. Idiom נֹשֵׂא פְּנֵי (‘lifting up the face of,’ Swete πρόσωπον ... λαμβάνω) means showing honor and favorable regard; paired oath particles אִם ... וְאִם convey emphatic negation (‘I would neither look toward you nor even acknowledge seeing you’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2KI-03-P2",
+      "is_poetry": false,
+      "analytical": "And now, bring for me a musician.” And it came-to-pass, as the musician played, that [the] hand of YHWH came upon him.",
+      "literary": "Now bring me a musician.” And as the musician played, the hand of Yahweh came upon him.",
+      "dynamic": "Now bring me a harpist.” While the musician was playing, the hand of Yahweh came upon Elisha,",
+      "exegetical_note": "Contains H3068 #8 of 11 (יַד־יְהוָה ‘the hand of YHWH / Yahweh,’ classic prophetic idiom for overpowering divine inspiration; compare 1 Kgs 18:46; Ezek 1:3; 3:14, 22). Piel participle מְנַגֵּן (נָגַן H5059, ‘one who plays a stringed instrument / musician / harpist,’ Swete ψάλλοντα) recalls prophetic music in 1 Sam 10:5 and David’s soothing lyre in 1 Sam 16:16, 23; music quiets Elisha’s indignation toward Jehoram and opens him to receive Yahweh’s oracle. Note the unusual weqatal וְהָיָה followed by temporal infinitive כְּנַגֵּן and wayyiqtol וַתְּהִי."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2KI-03-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “Thus says YHWH: ‘Make this torrent-valley [wadi] trenches [upon] trenches.’",
+      "literary": "and he declared, “Thus Yahweh says: ‘Make this dry valley full of trenches.’",
+      "dynamic": "and he declared, “Yahweh says: ‘Dig trenches all across this dry valley.’",
+      "exegetical_note": "Contains H3068 #9 of 11 (יְהוָה). Strictly overrides corrupted automated gloss ‘beam; rafter’ on גֵּבִים גֵּבִים (גֵּב H1356b, ‘cisterns / pools / trenches,’ Swete βοθύνους βοθύνους — not homograph H1356a ‘beam/board’); the Hebrew distributive repetition (‘trenches, trenches’) expresses ‘full of trenches / trench after trench.’ Qal infinitive absolute עָשֹׂה (locked עָשָׂה H6213) functions as an emphatic imperative, directing the troops to dig catchment basins in the dry seasonal watercourse (נַחַל H5158, ‘wadi / torrent-valley,’ Swete χειμάρρουν)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2KI-03-P2",
+      "is_poetry": false,
+      "analytical": "For thus says YHWH: ‘You shall not see wind, and you shall not see rain; yet that torrent-valley shall be filled [with] water, and you shall drink—you, and your cattle, and your beasts.’",
+      "literary": "For thus Yahweh says: ‘You shall see neither wind nor rain, yet this wadi will fill with water, and you shall drink—you, your livestock, and your pack beasts.’",
+      "dynamic": "For Yahweh says: ‘You will see neither wind nor rain, yet this valley will be filled with water, and you, your cattle, and your pack animals will all drink.’",
+      "exegetical_note": "Contains H3068 #10 of 11 (יְהוָה) and honors locked רוּחַ (H7307, here ‘wind,’ Swete πνεῦμα). Even without any visible storm clouds or local rainfall in the valley, flash-flood runoff from unseen highland rainstorms over the Edomite plateau (v. 20, ‘from the direction of Edom’) fills the dry wadi — timing and deliverance orchestrated by Yahweh’s word. Paired nouns מִקְנֶה (H4735, ‘livestock / herds for food,’ Swete κτήσεις) and בְּהֵמָה (H929, ‘beasts of burden / pack animals,’ Swete κτήνη) cover all animals accompanying the expedition."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2KI-03-P2",
+      "is_poetry": false,
+      "analytical": "And this [is] a light-thing in [the] eyes of YHWH; he will also give Moab into your hand.",
+      "literary": "And this is a small matter in Yahweh’s eyes; he will also deliver Moab into your hands.",
+      "dynamic": "And that is easy for Yahweh; he will also hand Moab over to you.",
+      "exegetical_note": "Contains H3068 #11 of 11 (יְהוָה). Overrides automated gloss ‘spring; partridge-spring’ on בְּעֵינֵי (H5869, Swete kaige ἐν ὀφθαλμοῖς). Niphal stative וְנָקַל (קָלַל H7043, masculine predicate before feminine demonstrative זֹאת, ‘is a slight/easy matter,’ Swete κοῦφος) underlines Yahweh’s effortless sovereignty: rescuing the army from thirst is merely the prelude to handing Moab over (weqatal וְנָתַן; Swete shifts to first-person παραδώσω ‘I will deliver’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2KI-03-P2",
+      "is_poetry": false,
+      "analytical": "And you shall strike every fortified city and every choice city, and every good tree you shall fell, and all springs of water you shall stop-up, and every good plot-of-land you shall mar with stones.”",
+      "literary": "You shall strike down every fortified city and every choice city, fell every good tree, stop up every spring of water, and spoil every fertile field with stones.”",
+      "dynamic": "You will conquer every fortified town and every major city. You will cut down every good tree, stop up all the water springs, and ruin every fertile field with stones.”",
+      "exegetical_note": "Detailed scorched-earth campaign prediction (fulfilled in v. 25): כָּל־עִיר מִבְצָר וְכָל־עִיר מִבְחוֹר (‘every fortified city and every choice city,’ Swete omits the second phrase), כָּל־עֵץ טוֹב (‘every good/fruit-bearing tree,’ locked טוֹב H2896), מַעְיְנֵי־מַיִם (‘springs of water,’ H4599), and כֹל הַחֶלְקָה הַטּוֹבָה (‘every good plot of land / fertile field,’ חֶלְקָה H2513). Rare Hiphil תַּכְאִבוּ (כָּאַב H3510, literally ‘cause pain to / damage / mar,’ Swete ἀχρειώσετε ‘make useless’) vividly depicts rendering arable fields unplowable by strewing rocks across them. Note the striking tension with Deut 20:19–20, which prohibits destroying fruit trees during siege warfare — here presented as an exceptional judgment oracle against rebellious Moab outside the promised land of Canaan."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2KI-03-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass in the morning, at [the] ascending of the grain-offering [offering], that behold, waters [were] coming from [the] way of Edom, and the land was filled [with] the waters.",
+      "literary": "In the morning, at the hour when the grain offering goes up, water suddenly came streaming from the direction of Edom, and the land filled with water.",
+      "dynamic": "The next morning, around the time of the morning offering, water suddenly came flowing from the direction of Edom, and the land was filled with water.",
+      "exegetical_note": "Honors locked lemmas מִנְחָה (H4503, ‘grain-offering / offering,’ Swete θυσίας; compare Elijah’s evening מִנְחָה in 1 Kgs 18:29, 36 — here morning sacrifice at dawn, Exod 29:38–42) and אֶרֶץ (H776, ‘land / ground’). Note the unusual grammar of וַתִּמָּלֵא הָאָרֶץ אֶת־הַמָּיִם, where accusative marker אֶת precedes the material complement (‘with the waters’) after a Niphal verb (compare Exod 1:7). The rush of water מִדֶּרֶךְ אֱדוֹם (‘from the direction of Edom’) fulfills v. 17 without local wind or rain."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2KI-03-P3",
+      "is_poetry": false,
+      "analytical": "Now all Moab heard that the kings had come-up to fight against them; so they were summoned-to-arms, from everyone girding-on a belt [armor] and upward, and they stood upon the border.",
+      "literary": "When all Moab heard that the kings had come up to fight them, every man able to buckle on armor, and upward, was rallied to arms, and they took their stand along the border.",
+      "dynamic": "Now all the Moabites had heard that the kings were marching up to fight against them, so every man old enough to put on armor and upward was called out, and they stationed themselves along the border.",
+      "exegetical_note": "Strictly overrides corrupted automated gloss ‘use as food; eat’ on Niphal infinitive לְהִלָּחֶם (לָחַם H3898a, ‘to fight / wage war,’ Swete πολεμεῖν — not homograph H3898b ‘eat’). Honors locked שָׁמַע (H8085) and מֶלֶךְ (H4428). Niphal וַיִּצָּעֲקוּ (צָעַק H6817, ‘were summoned / mustered by war-cry’) gathers מִכֹּל חֹגֵר חֲגֹרָה וָמַעְלָה (‘everyone able to strap on a war-belt/armor and upward,’ i.e., every able-bodied man of military age and older). Notice Swete LXX renders וָמַעְלָה as καὶ εἶπον Ὤ (‘and they said, “Alas!”’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2KI-03-P3",
+      "is_poetry": false,
+      "analytical": "And they rose-early in the morning, and the sun shone upon the waters, and Moab saw from opposite the waters red like the blood.",
+      "literary": "When they rose early in the morning and the sun shone on the water, the Moabites saw the water opposite them as red as blood.",
+      "dynamic": "When they got up early the next morning, the sun was shining on the water. From across the way, the Moabites saw the water looking as red as blood.",
+      "exegetical_note": "Overrides automated gloss ‘rosy’ on אֲדֻמִּים (אָדֹם H122, ‘red,’ Swete πυρρὰ ‘fiery red’). The morning sun reflecting off the water-filled trenches dug into reddish Edomite sandstone/clay creates a vivid optical illusion — heightened by subtle Hebrew wordplay linking אֲדֻמִּים (‘red’), דָּם (‘blood,’ H1818), and אֱדוֹם (‘Edom’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2KI-03-P3",
+      "is_poetry": false,
+      "analytical": "And they said, “Blood [is] this! Surely the kings have slain-one-another [laid-waste], and they have struck each-man his fellow! And now, to the plunder, Moab!”",
+      "literary": "“This is blood!” they cried. “The kings have surely fallen out and slaughtered one another! Now, Moab, to the plunder!”",
+      "dynamic": "“That is blood!” they exclaimed. “The kings must have turned on one another and slaughtered each other! Now to the plunder, Moab!”",
+      "exegetical_note": "Striking Hebrew paronomasia in הָחֳרֵב נֶחֶרְבוּ (Hophal infinitive absolute + Niphal perfect of חָרַב H2717, ‘have surely been devastated / slain one another,’ playing directly on חֶרֶב ‘sword’ — Swete LXX literally reads Αἷμα τοῦτο τῆς ῥομφαίας· ἐμαχέσαντο οἱ βασιλεῖς ‘This is blood of the sword; the kings have fought’). Knowing the valley was bone-dry and that the three-nation coalition (Israel, Judah, vassal Edom) was fragile, the Moabites assume mutiny and break ranks for שָׁלָל (‘plunder / spoil,’ H7998). Honors locked מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "2KI-03-P3",
+      "is_poetry": false,
+      "analytical": "And they came to [the] camp of Israel; and Israel arose and struck Moab, and they fled before them. And they struck into it, continually-striking Moab.",
+      "literary": "Yet when they reached the camp of Israel, the Israelites surged up and struck Moab, putting them to flight before them. Pressing forward into the land, they kept striking the Moabites down.",
+      "dynamic": "When the Moabites reached the Israelite camp, the Israelites jumped up and attacked them, sending them fleeing. Then the Israelites pushed forward into the land, striking down the Moabites as they went.",
+      "exegetical_note": "Masoretic Ketiv/Qere pair: Ketiv ויבו (‘and they entered [into it],’ defective spelling of וַיָּבֹאוּ from בּוֹא, closely mirrored by Swete LXX καὶ εἰσῆλθον εἰσπορευόμενοι καὶ τύπτοντες ‘and they entered, going in and striking’) vs Qere וַיַּכּוּ (‘and they struck [into it],’ Hiphil of נָכָה H5221, paired with infinitive וְהַכּוֹת ‘continually striking’); all three primary tiers follow Qere in conveying Israel’s relentless offensive blow into Moabite territory (feminine suffix בָהּ referring to the land of Moab). Honors locked מַחֲנֶה (H4264, ‘camp’) and overrides corrupted gloss ‘Leb Qamay’ on וַיָּקֻמוּ (קוּם H6965, ‘arose’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "2KI-03-P3",
+      "is_poetry": false,
+      "analytical": "And the cities they tore-down, and [upon] every good plot-of-land each-man threw his stone and they filled it, and every spring of water they stopped-up, and every good tree they felled, until [only] its stones were left in Kir-hareseth; and the slingers surrounded [it] and struck it.",
+      "literary": "They demolished the cities; onto every fertile field each man threw his stone until it was buried; they stopped up every spring and felled every good tree, until only its stones remained in Kir-hareseth; then the slingers closed around it and battered it.",
+      "dynamic": "They tore down the towns, and every soldier threw stones onto every fertile field until it was covered. They stopped up every spring and cut down every good tree, until only the stone walls of Kir-hareseth remained standing. Then the slingers surrounded the city and bombarded it.",
+      "exegetical_note": "Vividly narrates the systematic execution of Elisha’s prophecy in v. 19 using iterative imperfects (יַהֲרֹסוּ, יַשְׁלִיכוּ, יִסְתֹּמוּ, יַפִּילוּ) and repeating כָל־חֶלְקָה טוֹבָה (‘every good plot of land / fertile field,’ H2513 + locked טוֹב H2896). Difficult clause עַד־הִשְׁאִיר אֲבָנֶיהָ בַּקִּיר חֲרָשֶׂת (‘until one left its stones in Kir-hareseth,’ H7025, Moab’s southern highland fortress, modern Kerak) describes Moab reduced to a single stone-walled stronghold; Swete LXX takes קִיר חֲרָשֶׂת as a common noun phrase, rendering ἕως τοῦ καταλιπεῖν τοὺς λίθους τοῦ τοίχου καθῃρημένους (‘until leaving the stones of the wall torn down’). הַקַּלָּעִים (H7051, Swete σφενδονῆται) are elite stone-slingers assaulting the battlements."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "2KI-03-P3",
+      "is_poetry": false,
+      "analytical": "And [the] king of Moab saw that the battle was too-strong for him, so he took with him seven hundred men drawing [the] sword to break-through to [the] king of Edom, but they were not able.",
+      "literary": "Seeing that the battle was turning too fierce for him, the king of Moab took seven hundred swordsmen to break through toward the king of Edom, yet they could not.",
+      "dynamic": "When the king of Moab saw that the battle was too fierce for him, he took seven hundred swordsmen with him to try to break through the lines toward the king of Edom, but they failed.",
+      "exegetical_note": "Two grammatical notes in this verse: (1) מִמֶּנּוּ is ambiguous in consonantal/pointed form between 1cp (‘than us’) and 3ms, and here third-person narrative context unambiguously requires 3ms (‘too strong for him,’ confirmed by Swete ὑπὲρ αὐτὸν); (2) אוֹתוֹ is sometimes parsed as accusative H853, whereas here (as in 1:15; 3:12) it is preposition אֵת (‘with him,’ H854, Swete μεθ᾽ ἑαυτοῦ). Mesha’s desperate sortie of seven hundred swordsmen (שֹׁלֵף חֶרֶב, H8025 + H2719) targets the vassal king of Edom as the presumed weakest sector of the coalition siege lines. Honors locked מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "2KI-03-P3",
+      "is_poetry": false,
+      "analytical": "Then he took his firstborn son who was to reign in his place and offered him up [as] a burnt-offering upon the wall. And there came great wrath against Israel; so they withdrew from against him and returned to the land.",
+      "literary": "Then he took his firstborn son, who was to succeed him on the throne, and offered him up as a burnt offering upon the wall; and there came great wrath against Israel, so they withdrew from against him and returned to their own land.",
+      "dynamic": "Then he took his firstborn son, who was to succeed him as king, and offered him as a burnt offering on the city wall. And there came great wrath against Israel, so they withdrew from him and returned to their own land.",
+      "exegetical_note": "Honors locked lemmas בְּכוֹר (H1060, ‘firstborn’), מָלַךְ (H4427, ‘reign’), עֹלָה (H5930, ‘burnt offering,’ Swete ὁλοκαύτωμα), and אֶרֶץ (H776, ‘land’). Famous theological and historical crux on וַיְהִי קֶצֶף־גָּדוֹל עַל־יִשְׂרָאֵל (‘and there came great wrath against Israel,’ קֶצֶף H7110). The Hebrew narrator intentionally leaves the source of this ‘great wrath’ unspecified, and scholars weigh four main interpretive options: (1) divine wrath of Yahweh — elsewhere in the Hebrew Bible קֶצֶף almost exclusively denotes Yahweh’s own wrath (e.g., Num 1:53; 18:5; Josh 9:20), here perhaps provoked by Israel’s excessive devastation or by pushing Mesha into child sacrifice; (2) the furious morale and desperate counterattack of Moab’s defenders (or the wrath of Moab’s god Chemosh as perceived by the ancient participants — note the Mesha Stele’s own claim that Chemosh saved Moab from Israel); (3) intense indignation, horror, or revulsion falling upon the Israelite–Judahite coalition itself (compare Swete LXX, which softens קֶצֶף to μετάμελος μέγας ‘great regret/remorse’); or (4) an abrupt reverse caused by Edomite/Judahite disgust at the siege’s turn. Primary tiers preserve the terse, open Hebrew idiom faithfully without narrowing its ambiguity."
+    }
+  ]
+}

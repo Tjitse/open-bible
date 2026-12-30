@@ -1,0 +1,44 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 134,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-134-P1",
+      "title": "Nocturnal Temple Praise and Priestly Blessing From Zion",
+      "start_verse": 1,
+      "end_verse": 3
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-134-P1",
+      "is_poetry": true,
+      "analytical": "A song of the ascents.\nBehold, bless YHWH,\nall [you] servants of YHWH,\nwho-stand in [the] house of YHWH by nights!",
+      "literary": "A song of ascents.\nNow bless Yahweh,\nall you servants of Yahweh,\nwho stand watch in the house of Yahweh through the nights!",
+      "dynamic": "A pilgrim song of ascent.\nCome now, offer praise to Yahweh,\nall of you who serve Yahweh,\nwho stand on duty in the house of Yahweh throughout the night!",
+      "exegetical_note": "Masoretic paragraph start; MT 134:1 = EV 134:1 (Category B inline heading + opening poetry; MT=EV 1:1 throughout, Swete 133:1–3 shifts by −1: ᾨδὴ τῶν ἀναβαθμῶν. Ἰδοὺ δὴ εὐλογεῖτε τὸν κύριον, πάντες οἱ δοῦλοι Κυρίου, οἱ ἑστῶτες ἐν αὐλαῖς οἴκου θεοῦ ἡμῶν·). WLC marks a Masoretic paseq after הִנֵּה. Chapter 134 overview: 3 poetic verses (25 WLC tokens), 5 occurrences of H3068 יְהוָה (vv. 1 [3×], 2, 3), closing all 15 Songs of Ascents (Ps 120–134) in a night-watch antiphonal temple liturgy! Threefold staircase repetition of יְהוָה in v. 1 summons כָּל־עַבְדֵי יְהוָה (‘all servants of Yahweh,’ H5650)—specifically the priests and Levites performing continuous nocturnal sanctuary service (הָעֹמְדִים בְּבֵית־יְהוָה בַּלֵּילוֹת, H5975 + H1004 [override OSHB ‘between’!] + H3915; cf. 1 Chr 9:33). Notice Swete 133:1 transfers בַּלֵּילוֹת (ἐν ταῖς νυξίν) to the start of v. 2 and expands the third colon to ἐν αὐλαῖς οἴκου θεοῦ ἡμῶν (‘in the courts of the house of our God,’ harmonizing with Ps 135:2)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-134-P1",
+      "is_poetry": true,
+      "analytical": "Lift-up your hands [toward the] sanctuary [or: in holiness],\nand bless YHWH!",
+      "literary": "Lift your hands toward the sanctuary,\nand give blessing to Yahweh!",
+      "dynamic": "Raise your hands toward the sacred sanctuary,\nand praise Yahweh!",
+      "exegetical_note": "MT 134:2 = EV 134:2; Swete 133:2 (ἐν ταῖς νυξὶν ἐπάρατε χεῖρας ὑμῶν εἰς τὰ ἅγια, καὶ εὐλογεῖτε τὸν κύριον.). Fourth of 5 occurrences of H3068 יְהוָה in ch. 134. Qal imperative שְׂאוּ־יְדֵכֶם (‘lift up your hands,’ H5375 + H3027, standard posture of liturgical prayer and priestly benediction, cf. Lev 9:22; Ps 28:2; 63:5 [EV 63:4]) governs adverbial accusative קֹדֶשׁ (H6944)—either directional (‘toward the holy place/sanctuary,’ supported by Swete εἰς τὰ ἅγια and Ps 28:2) or modal (‘in holiness,’ echoing 1 Tim 2:8 ἐπαίροντας ὁσίους χεῖρας). Repeats Piel imperative וּבָרֲכוּ אֶת־יְהוָה (‘and bless Yahweh!,’ H1288 + H3068) from v. 1."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-134-P1",
+      "is_poetry": true,
+      "analytical": "May YHWH bless you from Zion,\nMaker of heavens and earth!",
+      "literary": "May Yahweh bless you out of Zion,\nwho made the heavens and the earth!",
+      "dynamic": "May Yahweh pour out his blessing upon you from Zion,\nhe who made both sky and earth!",
+      "exegetical_note": "MT 134:3 = EV 134:3; Swete 133:3 (εὐλογήσει σε Κύριος ἐκ Σιών, ὁ ποιήσας τὸν οὐρανὸν καὶ τὴν γῆν.). Fifth and final occurrence of H3068 יְהוָה in ch. 134 (and 51st of 51 H3068 occurrences across Ps 120–134!). Antiphonal priestly response shifting from plural address (vv. 1–2) to intimate singular 2ms יְבָרֶכְךָ (‘May [Yahweh] bless you,’ H1288, echoing the Aaronic Blessing of Num 6:24). Seals the entire 15-psalm Songs of Ascents collection in a deliberate canonical inclusio by fusing the Zion benediction of Ps 128:5 (יְבָרֶכְךָ יְהוָה מִצִּיּוֹן) with the Creator confession of Ps 121:2 and Ps 124:8 (עֹשֵׂה שָׁמַיִם וָאָרֶץ, H6213 + H8064 + H776)!"
+    }
+  ]
+}

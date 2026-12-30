@@ -1,0 +1,362 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 11,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-11-P1",
+      "title": "Fire at Taberah",
+      "start_verse": 1,
+      "end_verse": 3
+    },
+    {
+      "id": "NUM-11-P2",
+      "title": "The People Crave Meat and Despise Manna",
+      "start_verse": 4,
+      "end_verse": 9
+    },
+    {
+      "id": "NUM-11-P3",
+      "title": "Moses Laments His Burden",
+      "start_verse": 10,
+      "end_verse": 15
+    },
+    {
+      "id": "NUM-11-P4",
+      "title": "The Seventy Elders and the Promise of Meat",
+      "start_verse": 16,
+      "end_verse": 23
+    },
+    {
+      "id": "NUM-11-P5",
+      "title": "The Spirit Rests on the Seventy Elders",
+      "start_verse": 24,
+      "end_verse": 30
+    },
+    {
+      "id": "NUM-11-P6",
+      "title": "Quail and Plague at Kibroth-hattaavah",
+      "start_verse": 31,
+      "end_verse": 35
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-11-P1",
+      "is_poetry": false,
+      "analytical": "And the people were like those-complaining [of] evil [hardship] in [the] ears of YHWH; and YHWH heard, and his anger burned, and [the] fire of YHWH blazed among them and consumed [some] at [the] outskirts of the camp.",
+      "literary": "Now the people took to complaining of hardship in the hearing of Yahweh; and Yahweh heard, and his anger flared, and the fire of Yahweh blazed among them and devoured the outer edge of the camp.",
+      "dynamic": "Soon the people began complaining bitterly in Yahweh’s hearing about their hardships. When Yahweh heard them, his anger blazed, and fire from Yahweh broke out among them and burned down the outer edges of the camp.",
+      "exegetical_note": "WLC opens Numbers 11 with a paragraph start marking a sharp narrative shift: immediately after the majestic ordered departure and Ark Song of ch. 10, Israel relapses into wilderness murmuring. Rare Hithpolel participle כְּמִתְאֹנְנִים (אָנַן H596, occurring elsewhere only at Lam 3:39; prefixed כְּ of characterization) paired with רַע (‘evil / hardship / misfortune’; Swete LXX γογγύζων πονηρὰ ἔναντι Κυρίου ‘murmuring wickedly before the Lord’) triggers Yahweh’s fiery judgment. OSHB OVERRIDE: וַתִּבְעַר (בָּעַר H1197a, ‘burn / blaze’) prints erroneous homograph gloss ‘be brutish; be stupid’ (H1197b), setting up the place-name pun תַּבְעֵרָה in v. 3. Triple H3068 verified. CHAPTER AUDIT: Numbers 11 contains 35 prose verses (0 poetic), 549 WLC tokens, strictly 20× H3068 (יְהוָה at vv. 1 [3×], 2, 3, 10, 11, 16, 18 [2×], 20, 23 [2×], 24, 25, 29 [2×], 31, 33 [2×]), 1× human H113 (אֲדֹנִי at 11:28), 0× H430/H410, 0 Masoretic Ketiv/Qere pairs, 3 WLC paragraph starts (vv. 1, 16, 23), 1 defective 2ms אַתְּ (11:15), and 1 OSHB pausal 2ms→Sp2fs mis-tag (11:16 עִמָּךְ). VERIFIED QUMRAN DSS BOUNDS FOR NUMBERS 11: 4QLev-Numᵃ (4Q23, DJD XII, Proto-MT) is extant ONLY at 11:4–5 and 11:16–22; 4QNumᵇ (4Q27, DJD XII, Herodian) begins ONLY at 11:31 and is strictly extant at 11:31–35 (completely lacunose at 11:1–30); zero Qumran scrolls survive at 11:1–3, 11:6–15, or 11:23–30."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-11-P1",
+      "is_poetry": false,
+      "analytical": "Then the people cried-out to Moses, and Moses prayed [interceded] to YHWH, and the fire sank-down [died-down].",
+      "literary": "Then the people cried out to Moses, and Moses prayed to Yahweh, and the fire died down.",
+      "dynamic": "Then the people cried out to Moses for help, and when Moses prayed to Yahweh, the fire died down.",
+      "exegetical_note": "Establishes the classic wilderness intercession pattern (cf. 21:7): the people cry out (וַיִּצְעַק, צָעַק H6817), Moses mediates in Hithpael prayer (וַיִּתְפַּלֵּל, פָּלַל H6419; Swete LXX ηὔξατο), and the fire subsides (וַתִּשְׁקַע, שָׁקַע H8257, literally ‘sank down / subsided’; LXX ἐκόπασεν)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-11-P1",
+      "is_poetry": false,
+      "analytical": "So one called [the] name of that place Taberah [Burning], because [the] fire of YHWH had blazed among them.",
+      "literary": "So that place was named Taberah, because the fire of Yahweh had blazed among them.",
+      "dynamic": "So that place was named Taberah—which means burning—because the fire of Yahweh had burned among them.",
+      "exegetical_note": "Etiological wordplay linking the toponym תַּבְעֵרָה (‘Taberah,’ H8404; translated directly in Swete LXX as Ἐνπυρισμός ‘Conflagration/Burning’; also recalled in Deut 9:22) with Qal qatal בָעֲרָה (בָּעַר H1197a, ‘burned / blazed,’ strictly overriding automated OSHB homograph gloss ‘be brutish; be stupid’ H1197b). Indefinite 3ms וַיִּקְרָא functions impersonally (‘was called,’ matching LXX passive ἐκλήθη)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-11-P2",
+      "is_poetry": false,
+      "analytical": "Now the rabble that [was] in their midst craved a craving; and [the] sons of Israel also turned-back and wept, and said, “Who will feed us meat [flesh]?",
+      "literary": "And the rabble in their midst gave way to fierce craving; and the people of Israel also wept once more and said, “Who will give us meat to eat?",
+      "dynamic": "Then the rabble traveling among them were gripped by an intense craving, and the Israelites started weeping again and complaining, “If only we had meat to eat!",
+      "exegetical_note": "Opens the second crisis (vv. 4–35), instigated by the OT hapax legomenon הָאסַפְסֻף (H628, reduplicated diminutive/pejorative from אָסַף ‘gather,’ denoting the ‘rabble / mixed crowd’ of camp followers who left Egypt with Israel, cf. עֵרֶב רַב Exod 12:38; Swete LXX ὁ ἐπίμικτος). Cognate accusative הִתְאַוּוּ תַּאֲוָה (Hithpael אָוָה H183 + תַּאֲוָה H8378, ‘craved an intense craving’) directly foreshadows the grave site קִבְרוֹת הַתַּאֲוָה in v. 34. Auxiliary וַיָּשֻׁבוּ וַיִּבְכּוּ is idiomatic Hebrew for ‘wept again’ (note Swete LXX misread/re-vocalized שׁוּב as יָשַׁב, rendering καθίσαντες ἔκλαιον ‘sitting down they wept’). Rhetorical wish מִי יַאֲכִלֵנוּ בָּשָׂר (literally ‘Who will feed us meat?’) expresses exasperated longing. VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23, DJD XII) is extant at 11:4–5."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-11-P2",
+      "is_poetry": false,
+      "analytical": "We remember the fish that we used-to-eat in Egypt for-nothing, the cucumbers, and the melons, and the leeks, and the onions, and the garlic!",
+      "literary": "We remember the fish we ate in Egypt without cost—the cucumbers, the melons, the leeks, the onions, and the garlic!",
+      "dynamic": "We remember the fish we used to eat for free in Egypt, along with the cucumbers, melons, leeks, onions, and garlic.",
+      "exegetical_note": "Slave-nostalgia menu containing four OT hapax legomena—הַקִּשֻּׁאִים (H7180, ‘cucumbers’), הָאֲבַטִּחִים (H20, ‘watermelons / melons’), הַבְּצָלִים (H1211, ‘onions’), and הַשּׁוּמִים (H7762, ‘garlic’)—plus הֶחָצִיר (חָצִיר H2682b, strictly ‘leeks,’ overriding OSHB’s primary grass gloss H2682a; confirmed by Swete LXX τὰ πράσα). Bitter irony underscores חִנָּם (‘for free / at no cost,’ H2600; LXX δωρεάν): Israel forgets the brutal forced labor that paid for Egyptian rations. Iterative yiqtol נֹאכַל expresses customary past action (‘we used to eat’). 4QLev-Numᵃ (4Q23) is extant here (11:4–5)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-11-P2",
+      "is_poetry": false,
+      "analytical": "But now our appetite [soul] [is] dried-up; there-is nothing at-all except to the manna [are] our eyes!”",
+      "literary": "But now our appetite is parched; there is nothing at all before our eyes except this manna!”",
+      "dynamic": "But now we have lost our appetite; we never see anything at all except this manna!”",
+      "exegetical_note": "נַפְשֵׁנוּ יְבֵשָׁה (locked נֶפֶשׁ H5315, here in its root physical sense ‘throat / appetite / vitality’ + יָבֵשׁ H3002 ‘dried up / parched’; Swete LXX ἡ ψυχὴ ἡμῶν κατάξηρος) complains that monotony has withered their zest for life. TWO OSHB OVERRIDES: הַמָּן (מָן H4478, ‘the manna,’ also vv. 7, 9; cf. Exod 16:15, 31) prints erroneous interrogative gloss ‘What,’ and עֵינֵינוּ (עַיִן H5869, ‘our eyes’) prints ‘spring; partridge-spring.’"
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-11-P2",
+      "is_poetry": false,
+      "analytical": "Now the manna [was] like coriander seed, and its appearance [eye] [was] like [the] appearance of bdellium.",
+      "literary": "Now the manna resembled coriander seed, and its sheen was like the sheen of bdellium.",
+      "dynamic": "Now the manna resembled coriander seed and looked like fragrant resin.",
+      "exegetical_note": "Narrator’s parenthetical aside (vv. 7–9) exposing the ingratitude of v. 6 by describing the rich beauty and versatility of God’s daily bread (supplementing Exod 16:14, 31). זְרַע־גַּד (‘coriander seed,’ H1407; Swete LXX σπέρμα κορίου) describes its small round shape, while בְּדֹלַח (‘bdellium,’ H916, occurring elsewhere only in Eden’s treasures at Gen 2:12, denoting translucent pale aromatic resin; LXX κρυστάλλου ‘crystal’) evokes its luminous appearance. THREE OSHB OVERRIDES: הַמָּן (H4478, ‘manna’) prints ‘What,’ and both occurrences of עַיִן (H5869, here ‘appearance / sheen’) print ‘spring; partridge-spring.’"
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-11-P2",
+      "is_poetry": false,
+      "analytical": "The people went-about and gathered [it], and ground [it] in the handmills or pounded [it] in the mortar, and boiled [it] in the pot, and made it [into] cakes; and its taste was like [the] taste of rich-dainty of oil.",
+      "literary": "The people would go about and gather it, grind it with handmills or pound it in a mortar, boil it in a pot, and fashion it into cakes; and its flavor was like the flavor of rich cakes made with oil.",
+      "dynamic": "The people would go out and gather it, grind it in handmills or crush it in a mortar, boil it in a pot, and bake it into flatbreads. It tasted like pastry made with rich olive oil.",
+      "exegetical_note": "Iterative qatal/weqatal chain portrays Israel’s daily culinary preparation of manna across five verbs. TWO OSHB OVERRIDES: שָׁטוּ (שׁוּט H7751a, ‘went about / roamed’) prints erroneous homograph gloss ‘row’ (H7751b), and אוֹ (H176, ‘or’) prints ‘desire.’ Rare noun לְשַׁד (H3955, occurring elsewhere only in Ps 32:4 ‘moisture / vitality’) in לְשַׁד הַשָּׁמֶן denotes ‘the richness / cream / juicy dainty of oil’ (Swete LXX ἐνκρὶς ἐξ ἐλαίου ‘an oil-cake / pastry baked in oil,’ complementing Exod 16:31 ‘wafers made with honey’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-11-P2",
+      "is_poetry": false,
+      "analytical": "And when the dew descended upon the camp by night, the manna would descend upon it.",
+      "literary": "Whenever the dew descended upon the camp by night, the manna descended upon it.",
+      "dynamic": "Whenever the dew settled on the camp during the night, the manna came down with it.",
+      "exegetical_note": "Closes the narrator’s aside (vv. 7–9) emphasizing effortless daily provision right inside the camp (matching Exod 16:13–14). Override automated glosses ‘What’ on הַמָּן (H4478, ‘the manna’) and ‘forasmuch as’ on both occurrences of עַל (H5921; עָלָיו ‘upon it,’ i.e., upon the dew or upon the camp)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-11-P3",
+      "is_poetry": false,
+      "analytical": "And Moses heard the people weeping throughout their families [clans], each man at [the] entrance of his tent; and [the] anger of YHWH burned exceedingly, and in [the] eyes of Moses [it was] evil [displeasing].",
+      "literary": "Moses heard the people weeping clan by clan, each one at the entrance of his tent; and the anger of Yahweh burned fiercely, and in the eyes of Moses it was grievous.",
+      "dynamic": "Moses heard the people of every clan weeping together, each family at the entrance of its tent. Yahweh grew intensely angry, and Moses too was deeply troubled.",
+      "exegetical_note": "Resumes the narrative from v. 6: universal, orchestrated lament לְמִשְׁפְּחֹתָיו (‘by their clans,’ מִשְׁפָּחָה H4940; Swete LXX κατὰ δήμους αὐτῶν) at every tent doorway provokes both Yahweh’s blazing anger (וַיִּחַר־אַף יְהוָה מְאֹד) and Moses’s profound distress (וּבְעֵינֵי מֹשֶׁה רָע, literally ‘and in the eyes of Moses it was evil/displeasing’; override ‘spring’ on עַיִן H5869 and ‘kinsman’ on הָעָם H5971)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-11-P3",
+      "is_poetry": false,
+      "analytical": "And Moses said to YHWH, “Why have you done-evil [dealt-ill] to your servant? And why have I not found favor in your eyes, to lay [the] burden of all this people upon me?",
+      "literary": "So Moses said to Yahweh, “Why have you brought distress upon your servant? And why have I not found favor in your eyes, that you lay the burden of all this people upon me?",
+      "dynamic": "So Moses said to Yahweh, “Why have you treated your servant so harshly? Why have I lost your favor, that you lay the entire burden of all these people on me?",
+      "exegetical_note": "Opens Moses’s extraordinarily candid lament (vv. 11–15), anticipating Elijah (1 Kgs 19:4), Jeremiah (Jer 20:7–18), and Jonah (Jonah 4:3). Notably, the Levitical transport term מַשָּׂא (H4853, ‘load / carrying-burden’ throughout Num 4; Swete LXX τὴν ὁρμήν ‘the impulse/rush’) now shifts metaphorically to the crushing emotional and pastoral weight of leadership (echoed in v. 17). Note defective orthography מָצָתִי (for מָצָאתִי, cf. v. 15). Override ‘spring’ on בְּעֵינֶיךָ (H5869), ‘forasmuch as’ on עָלָי (H5921), and ‘kinsman’ on הָעָם (H5971)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-11-P3",
+      "is_poetry": false,
+      "analytical": "Did I conceive all this people, or did I give-birth-to them, that you should say to me, ‘Carry them in your bosom, as the nurse [foster-father] carries the nursing-child,’ to the ground [land] which you swore to their fathers?",
+      "literary": "Was it I who conceived all this people? Was it I who brought them forth, that you should say to me, ‘Carry them in your bosom, as a nurse carries an infant,’ to the land that you swore to their fathers?",
+      "dynamic": "Did I conceive all these people? Did I give birth to them, that you should tell me, ‘Carry them in your arms, as a nurse carries an infant,’ all the way to the land you promised on oath to their ancestors?",
+      "exegetical_note": "Daring maternal and wet-nurse imagery highlights Yahweh—not Moses—as Israel’s true parent (cf. Deut 1:31; 32:18; Isa 49:15; 66:13). Emphatic twin pronouns הֶאָנֹכִי ... אִם־אָנֹכִי (‘Was it I ... or was it I ...?’) underscore Moses’s helplessness. Qal active participle הָאֹמֵן (אָמַן H539, ‘attendant / nurse / foster-father’—same root as Niphal נֶאֱמָן ‘faithful’ at 12:7; Swete LXX τιθηνός) carries הַיֹּנֵק (‘the nursing infant,’ יָנַק H3243). Notice 2ms נִשְׁבַּעְתָּ (‘you swore’) confirms that the embedded quote of Yahweh’s charge closes before ‘to the land that you swore to their fathers.’ Override ‘forasmuch as’ on עַל (H5921, here directional ‘to / unto,’ matching LXX εἰς τὴν γῆν)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-11-P3",
+      "is_poetry": false,
+      "analytical": "From where [could there be] to me meat [flesh] to give to all this people? For they weep upon [before] me, saying, ‘Give to us meat [flesh], that we may eat!’",
+      "literary": "From where am I to obtain meat to give to all this people? For they weep against me and cry, ‘Give us meat, that we may eat!’",
+      "dynamic": "Where can I possibly get enough meat to feed all these people? They keep weeping at me and crying, ‘Give us meat to eat!’",
+      "exegetical_note": "Moses echoes the people’s exact demand (v. 4) in urgent direct speech with paragogic imperative תְּנָה (‘Give!’) and cohortative וְנֹאכֵלָה (‘that we may eat!’; Swete LXX Δὸς ἡμῖν κρέα ἵνα φάγωμεν). Override ‘forasmuch as’ on עָלַי (H5921, ‘before / against me’) and ‘kinsman’ on הָעָם (H5971)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-11-P3",
+      "is_poetry": false,
+      "analytical": "I am not able, I alone, to carry all this people, because [it is] too heavy for me.",
+      "literary": "I cannot bear all this people by myself; the weight is too heavy for me.",
+      "dynamic": "I cannot carry all these people by myself; the load is far too heavy for me.",
+      "exegetical_note": "Explicit emphatic pronoun אָנֹכִי לְבַדִּי (בַּד H905a, ‘I alone / by myself,’ echoed in Yahweh’s reply at v. 17) pairs with comparative כָבֵד מִמֶּנִּי (‘too heavy for me,’ directly recalling Jethro’s warning כָּבֵד מִמְּךָ in Exod 18:18; Swete LXX adds subject τὸ ῥῆμα τοῦτο ‘this matter’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-11-P3",
+      "is_poetry": false,
+      "analytical": "And if thus you [are] dealing with me, killing kill me, I pray, if I have found favor in your eyes, and let me not look upon my wretchedness [evil].”",
+      "literary": "If this is how you are dealing with me, please put me to death at once—if I have found favor in your eyes—so that I may not look upon my own misery.”",
+      "dynamic": "If this is how you are going to treat me, please kill me right now—if I have found any favor in your sight—and do not make me endure my own misery.”",
+      "exegetical_note": "GRAMMAR & MASORETIC NOTE: (1) Token 3 אַתְּ is a rare archaic defective spelling of the masculine singular 2ms pronoun אַתָּה (cf. Deut 5:27; Ezek 28:14; correctly parsed Pers-2ms in OSHB), reflecting the raw intensity of Moses’s plea. (2) Emphatic Qal imperative + infinitive absolute הָרְגֵנִי נָא הָרֹג (הָרַג H2026, literally ‘killing kill me, please!’; Swete LXX ἀπόκτεινόν με ἀναιρέσει) asks for immediate death as a mercy. (3) Token 14 אֶרְאֶה (רָאָה H7200) is mis-tagged Verb-Qal-InfConst in OSHB but is strictly 1cs Qal yiqtol governed by negative jussive אַל (‘let me not look upon’). (4) בְּרָעָתִי (‘my wretchedness / misery,’ LXX μου τὴν κάκωσιν) is traditionally listed among the eighteen tiqqune sopherim (‘emendations of the scribes’), conjectured to replace an original ‘your evil/calamity’ (בְּרָעָתֶךָ), though MT ‘my wretchedness’ fits Moses’s exhausted plea seamlessly."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-11-P4",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Gather to me seventy men from [the] elders of Israel, whom you know that they [are] [the] elders of the people and its officers; and take them to [the] tent of meeting, and let them take-their-stand there with you.",
+      "literary": "Then Yahweh said to Moses, “Gather for me seventy men from the elders of Israel, whom you know to be elders of the people and their officers; bring them to the tent of meeting, and let them stand stationed there with you.",
+      "dynamic": "Then Yahweh said to Moses, “Bring me seventy of Israel’s elders—men you know to be recognized elders and officials among the people. Have them come to the tent of meeting and stand there with you.",
+      "exegetical_note": "Second WLC paragraph start in Numbers 11: rather than rebuking Moses’s anguish, Yahweh grants practical relief by institutionalizing a seventy-elder council (שִׁבְעִים אִישׁ מִזִּקְנֵי יִשְׂרָאֵל, echoing the seventy elders at Sinai in Exod 24:1, 9, and later cited as the scriptural charter of the Sanhedrin) alongside administrative officers (שֹׁטְרָיו, שֹׁטֵר H7860; Swete LXX γραμματεῖς ‘scribes/officials’). Locked sanctuary title אֹהֶל מוֹעֵד (‘tent of meeting’). MORPHOLOGICAL MIS-TAG ALERT: Token 25 עִמָּךְ (‘with you’) is mis-tagged Prep + Suff-Pron-2fs in OSHB, but is strictly a pausal masculine singular 2ms pronoun addressing Moses (identical pausal mis-tag as 10:29, 32). VERIFIED QUMRAN DSS: 4QLev-Numᵃ (4Q23, DJD XII) begins its second extant Numbers 11 range here (11:16–22)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-11-P4",
+      "is_poetry": false,
+      "analytical": "And I will come-down and speak with you there; and I will withdraw [take-some] from the Spirit that [is] upon you and put [it] upon them; and they shall bear with you in [the] burden of the people, and you shall not bear [it] yourself alone.",
+      "literary": "I will come down and speak with you there, and I will draw from the Spirit that is upon you and place it upon them; and they shall share with you in bearing the burden of the people, so that you do not bear it alone.",
+      "dynamic": "I will come down and speak with you there. I will take some of the Spirit that rests on you and place it on them, so that they can share with you the burden of the people and you will not have to carry it alone.",
+      "exegetical_note": "First of five references in vv. 17–29 to the divine Spirit (הָרוּחַ, רוּחַ H7307, capitalized ‘Spirit’ throughout vv. 17–29, contrasting with lowercase ‘wind’ in v. 31; Swete LXX τοῦ πνεύματος). Rare verb וְאָצַלְתִּי (אָצַל H680, ‘withdraw / set apart / draw from,’ also v. 25; LXX ἀφελῶ) signifies sharing Moses’s charismatic endowment without diminishing Moses himself—like lighting seventy lamps from one flame (Sifre Num 93). Echoes Moses’s exact keywords from vv. 11, 14: מַשָּׂא הָעָם (‘burden of the people’) and לְבַדֶּךָ (‘alone,’ H905a). 4QLev-Numᵃ (4Q23) is extant here (11:16–22)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-11-P4",
+      "is_poetry": false,
+      "analytical": "And to the people you shall say, ‘Consecrate-yourselves for tomorrow, and you [pl.] shall eat meat [flesh]; for you have wept in [the] ears of YHWH, saying, “Who will feed us meat [flesh]? For [it was] good for us in Egypt!” Therefore YHWH will give to you meat [flesh], and you shall eat.",
+      "literary": "And to the people you shall say, ‘Consecrate yourselves for tomorrow, and you shall eat meat; for you have wept in the hearing of Yahweh, crying, “Who will give us meat to eat? It went well with us in Egypt!” Therefore Yahweh will give you meat, and you shall eat.",
+      "dynamic": "And tell the people, ‘Purify yourselves in preparation for tomorrow, because you are going to eat meat. Yahweh has heard your weeping as you cried, “If only we had meat to eat! We were better off in Egypt!” Now Yahweh will give you meat, and you will eat it.",
+      "exegetical_note": "Ominous ironic reversal of Sinai preparation: Hithpael imperative הִתְקַדְּשׁוּ (קָדַשׁ H6942, ‘consecrate/purify yourselves’; Swete LXX Ἁγνίσασθε)—the exact ritual command preceding theophany at Mount Sinai (Exod 19:10, 14, 22)—here summons Israel to face Yahweh’s severe answer to their craving. Double H3068 verified. Three-level speech nesting reflects Yahweh instructing Moses what to tell Israel while quoting Israel’s own cry from v. 4. 4QLev-Numᵃ (4Q23) is extant here (11:16–22)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-11-P4",
+      "is_poetry": false,
+      "analytical": "Not one day shall you [pl.] eat, and not two days, and not five days, and not ten days, and not twenty days,",
+      "literary": "Not one day shall you eat it, nor two days, nor five days, nor ten days, nor twenty days,",
+      "dynamic": "You will not eat it for just one day, or two days, or five, ten, or twenty days,",
+      "exegetical_note": "Rhetorical escalating sequence (1 → 2 → 5 → 10 → 20 days → a full month in v. 20) builds dread through paragogic nun verb תֹּאכְלוּן (‘you shall eat,’ emphatic archaic inflection) and fivefold negation לֹא ... וְלֹא. 4QLev-Numᵃ (4Q23) is extant here (11:16–22)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-11-P4",
+      "is_poetry": false,
+      "analytical": "but-until a month of days, until it comes-out from your nostrils and becomes to you for a loathsome-thing; because you have rejected YHWH who [is] in your midst, and have wept before him, saying, “Why [is] this [that] we came-out from Egypt?”’”",
+      "literary": "but for a full month of days, until it comes out from your nostrils and turns loathsome to you—because you have rejected Yahweh who dwells in your midst, and have wept before him, asking, “Why did we ever leave Egypt?”’”",
+      "dynamic": "but for an entire month, until it comes out of your nostrils and makes you sick with revulsion—because you have rejected Yahweh, who is right here among you, and have wept before him, asking, “Why did we ever leave Egypt?”’”",
+      "exegetical_note": "Names the true sin beneath Israel’s culinary complaint: rejecting the covenant God dwelling in their very midst (מְאַסְתֶּם אֶת־יְהוָה אֲשֶׁר בְּקִרְבְּכֶם). OSHB OVERRIDE: מְאַסְתֶּם (מָאַס H3988a, ‘reject / spurn’; Swete LXX ἠπειθήσατε ‘disobeyed’) prints erroneous homograph gloss ‘flow; run’ (H3988b). The OT hapax legomenon לְזָרָא (זָרָא H2214, ‘a loathsome/nauseating thing’; LXX εἰς χολέραν ‘to nausea/bile’) captures visceral surfeit turning gluttonous desire into revulsion. 4QLev-Numᵃ (4Q23) is extant here (11:16–22)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-11-P4",
+      "is_poetry": false,
+      "analytical": "And Moses said, “Six hundred thousand on-foot [is] the people in whose midst I [am]; and you have said, ‘Meat [flesh] I will give to them, and they shall eat [for] a month of days.’",
+      "literary": "Moses replied, “Six hundred thousand men on foot make up the people in whose midst I stand, yet you have said, ‘I will give them meat, and they shall eat for a full month!’",
+      "dynamic": "But Moses protested, “Here I am in the midst of six hundred thousand foot soldiers, and yet you say, ‘I will give them meat to eat for an entire month!’",
+      "exegetical_note": "Moses cites the rounded census figure of adult men on foot (שֵׁשׁ־מֵאוֹת אֶלֶף רַגְלִי, matching Exod 12:37 and the exact 603,550 of Num 1:46; 2:32; Swete LXX inserts πρὸς Κύριον ‘to the Lord’ after Μωυσῆς). MORPHOLOGICAL MIS-TAG ALERT: Token 16 וְאָכְלוּ (‘and they shall eat’) is mis-tagged Verb-Qal-Weqatal-1cp in OSHB, but is strictly 3cp agreeing with לָהֶם (‘to them,’ LXX φάγονται). 4QLev-Numᵃ (4Q23) is extant here (11:16–22)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-11-P4",
+      "is_poetry": false,
+      "analytical": "Shall flocks and herds be slaughtered for them, and [it] suffice [find] for them? Or shall all [the] fish of the sea be gathered for them, and [it] suffice for them?”",
+      "literary": "Could flocks and herds be slaughtered for them and suffice for them? Or could all the fish of the sea be gathered for them and suffice for them?”",
+      "dynamic": "Even if all the flocks and herds were slaughtered for them, would that be enough? Even if all the fish in the sea were caught for them, would that be enough?”",
+      "exegetical_note": "Parallel rhetorical questions contrasting Israel’s limited livestock (צֹאן וּבָקָר) and the boundless sea (כָּל־דְּגֵי הַיָּם) against human impossibility. Idiomatic Qal weqatal וּמָצָא לָהֶם (מָצָא H4672, literally ‘and find for them,’ idiomatically ‘suffice / be enough for them,’ 2×; cf. Josh 17:16; Judg 21:14; Swete LXX καὶ ἀρκέσει αὐτοῖς). VERIFIED QUMRAN DSS: final verse of 4QLev-Numᵃ (4Q23, DJD XII) extant range in Numbers 11 (11:16–22); zero Qumran scrolls survive at 11:23–30."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NUM-11-P4",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Is [the] hand of YHWH too-short? Now you shall see whether my word will happen-to [meet] you or not!”",
+      "literary": "Yahweh said to Moses, “Is the hand of Yahweh too short? Now you shall see whether my word comes true for you or not.”",
+      "dynamic": "Yahweh answered Moses, “Is Yahweh’s power limited? Now you will see for yourself whether my word comes true or not!”",
+      "exegetical_note": "Third and final WLC paragraph start in Numbers 11. Iconic rhetorical rebuke הֲיַד יְהוָה תִּקְצָר (literally ‘Is the hand of Yahweh too short?’—an idiom of diminished reach/power echoed directly in Isa 50:2 and 59:1; Swete LXX Μὴ χεὶρ Κυρίου οὐκ ἐξαρκέσει; ‘Will the hand of the Lord not suffice?’). Double H3068 verified. Qal yiqtol הֲיִקְרְךָ (קָרָה H7136, ‘meet / encounter / come true for you’; LXX ἐπικαταλήμψεται ‘overtake you’) depicts Yahweh’s spoken word as an active force that arrives and fulfills itself."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "NUM-11-P5",
+      "is_poetry": false,
+      "analytical": "So Moses went-out and spoke to the people the words of YHWH; and he gathered seventy men from [the] elders of the people and stationed them round-about the tent.",
+      "literary": "So Moses went out and spoke the words of Yahweh to the people; he gathered seventy men from the elders of the people and stationed them around the tent.",
+      "dynamic": "So Moses went out and reported Yahweh’s words to the people. He gathered seventy of the elders of the people and had them stand around the tent of meeting.",
+      "exegetical_note": "Moses promptly executes both halves of Yahweh’s directive from vv. 16–20: delivering the solemn warning to Israel and positioning the seventy elders around the perimeter of the Tent of Meeting (סְבִיבֹת הָאֹהֶל; Swete LXX κύκλῳ τῆς σκηνῆς). Override ‘kinsman’ on הָעָם (H5971, 2×)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "NUM-11-P5",
+      "is_poetry": false,
+      "analytical": "Then YHWH came-down in the cloud and spoke to him, and withdrew [took-some] from the Spirit that [was] upon him and put [it] upon [the] seventy men, the elders; and it came to pass, as the Spirit rested upon them, that they prophesied, and they did not continue [do-so-again].",
+      "literary": "Then Yahweh came down in the cloud and spoke to him; he drew from the Spirit that was upon him and placed it upon the seventy elders. And when the Spirit rested upon them, they prophesied—yet they did not do so again.",
+      "dynamic": "Then Yahweh came down in the cloud and spoke with Moses, and took some of the Spirit that was on Moses and placed it on the seventy elders. As soon as the Spirit rested on them, they began to prophesy, though they never did so again.",
+      "exegetical_note": "FAMOUS VERBAL CRUX (וְלֹא יָסָפוּ): Hithpael וַיִּתְנַבְּאוּ (נָבָא H5012, ‘prophesied,’ here visible Spirit-empowered ecstatic/inspired speech authenticating their new governing authority; cf. 1 Sam 10:5–13) is followed by וְלֹא יָסָפוּ, which admits two classical interpretations: (1) Primary reading from יָסַף (H3254, ‘add / continue / do again,’ matching exact Masoretic vocalization yāsāpû AND Swete LXX καὶ οὐκέτι προσέθεντο ‘and they did not continue any further’; cf. Deut 5:22 וְלֹא יָסָף): ‘they did not do so again’—the prophetic manifestation was a one-time public Spirit-credentialing rather than a permanent prophetic office; (2) Alternative reading linking the consonants to סוּף (H5486, ‘come to an end / cease,’ reflected in Targum Onkelos and Vulgate nec ultra cessaverunt): ‘and they did not cease’ (explaining why Eldad and Medad are still prophesying in vv. 26–27). All three tiers follow MT + Swete LXX (‘did not continue / never did so again’). Both occurrences of הָרוּחַ (H7307) are capitalized ‘Spirit.’ Override ‘forasmuch as’ on עַל (H5921, 3×)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "NUM-11-P5",
+      "is_poetry": false,
+      "analytical": "Now two men remained in the camp—[the] name of the one [was] Eldad and [the] name of the second [was] Medad—and the Spirit rested upon them; and they [were] among those-registered, yet they had not gone-out to the tent; and they prophesied in the camp.",
+      "literary": "Now two men had stayed behind in the camp—the name of the one was Eldad, and the name of the second was Medad—and the Spirit rested upon them. Though they were among those registered, they had not gone out to the tent, and they prophesied in the camp.",
+      "dynamic": "However, two of the men—one named Eldad and the other Medad—had remained in the camp. Even though they were on the list of registered elders, they had not gone out to the tent, yet the Spirit rested on them too, and they began to prophesy right there in the camp.",
+      "exegetical_note": "Introduces the rhyming pair אֶלְדָּד (‘Eldad,’ H419, ‘God has loved’) and מֵידָד (‘Medad,’ H4312; Swete LXX Μωδάδ). Circumstantial clause וְהֵמָּה בַּכְּתֻבִים (Qal passive participle of כָּתַב H3789, ‘among those written down / registered’; LXX τῶν καταγεγραμμένων) clarifies that they were legitimately appointed elders—not unauthorized outsiders—yet Yahweh’s Spirit operates freely beyond the sanctuary perimeter (הָאֹהֱלָה, directional he ‘to the tent’). Capitalize הָרוּחַ (‘Spirit’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "NUM-11-P5",
+      "is_poetry": false,
+      "analytical": "And the young-man ran and told Moses, and said, “Eldad and Medad [are] prophesying in the camp!”",
+      "literary": "A young man ran and reported to Moses, “Eldad and Medad are prophesying in the camp!”",
+      "dynamic": "A young man ran and reported to Moses, “Eldad and Medad are prophesying in the camp!”",
+      "exegetical_note": "Hebrew uses the generic/idiomatic definite article הַנַּעַר (‘the young man / attendant,’ נַעַר H5288; Swete LXX ὁ νεανίσκος) for an unnamed runner newly introduced into the scene (natural English indefinite ‘a young man’ in OLV/ODV). Participial מִתְנַבְּאִים highlights ongoing prophetic speech inside the camp."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "NUM-11-P5",
+      "is_poetry": false,
+      "analytical": "And Joshua son of Nun, minister [assistant] of Moses from his youth, answered and said, “My lord Moses, restrain them!”",
+      "literary": "Then Joshua son of Nun, Moses’s attendant since his youth, spoke up and said, “My lord Moses, restrain them!”",
+      "dynamic": "Joshua son of Nun, who had been Moses’s aide since his youth, spoke up and said, “My lord Moses, stop them!”",
+      "exegetical_note": "HUMAN HONORIFIC LOCK (H113): אֲדֹנִי מֹשֶׁה (אָדוֹן H113 + 1cs suffix, ‘My lord Moses’; Swete LXX Κύριε Μωυσῆ) is deferential human address—one of only two H113 occurrences in Num 1–12 (alongside Aaron at 12:11)—rendered strictly lowercase ‘my lord.’ THREE OSHB OVERRIDES: וַיַּעַן (עָנָה H6030a, ‘answered / spoke up’) prints erroneous homograph gloss ‘dwell’ (H6030d); יְהוֹשֻׁעַ (H3091, ‘Joshua’) and נוּן (H5126, ‘Nun,’ NOT ‘Non’). SWETE LXX INTERPRETIVE SHIFT: MT מִבְּחֻרָיו (‘from his youth,’ בְּחֻרוֹת H979, cf. Exod 33:11) is read by Swete LXX from the root בָּחַר (‘choose’) as ὁ ἐκλεκτός (‘his chosen one’). Joshua’s protective jealousy mirrors the disciples’ complaint in Mark 9:38 / Luke 9:49."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "NUM-11-P5",
+      "is_poetry": false,
+      "analytical": "And Moses said to him, “Are you jealous for my sake? Would-that all [the] people of YHWH [were] prophets, that YHWH would put his Spirit upon them!”",
+      "literary": "But Moses said to him, “Are you jealous for my sake? If only all the people of Yahweh were prophets, and Yahweh would place his Spirit upon them!”",
+      "dynamic": "But Moses replied, “Are you jealous on my behalf? I wish that all of Yahweh’s people were prophets, and that Yahweh would place his Spirit on every one of them!”",
+      "exegetical_note": "Moses’s magnanimous rebuke models true humility (anticipating 12:3): Piel participle הַמְקַנֵּא אַתָּה לִי (‘Are you zealous/jealous for my sake?’; Swete LXX Μὴ ζηλοῖς σὺ ἐμέ;) gives way to the optative idiom מִי יִתֵּן (literally ‘Who will give?’ = ‘Would that / Oh that’; LXX τίς δῴη), expressing a sweeping prophetic longing that reaches canonical fulfillment in Joel 2:28–29 [MT 3:1–2] and Pentecost (Acts 2:16–18). Double H3068 verified; capitalize רוּחוֹ (‘his Spirit’). Override ‘kinsman’ on עַם (H5971) and ‘forasmuch as’ on עֲלֵיהֶם (H5921)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "NUM-11-P5",
+      "is_poetry": false,
+      "analytical": "Then Moses returned [withdrew] to the camp, he and [the] elders of Israel.",
+      "literary": "Then Moses withdrew to the camp, he and the elders of Israel.",
+      "dynamic": "Then Moses and the elders of Israel returned to the camp.",
+      "exegetical_note": "Niphal וַיֵּאָסֵף (אָסַף H622, literally ‘gathered himself / withdrew’; Swete LXX ἀπῆλθεν ‘departed’) concludes the seventy-elders episode and returns Moses and the elders from the Tent of Meeting back into the camp just before the quail arrive."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "NUM-11-P6",
+      "is_poetry": false,
+      "analytical": "Then a wind went-forth from YHWH and swept quail from the sea, and let [them] drop beside [over] the camp, about a day’s journey on this side and about a day’s journey on that side, round-about the camp, and about two cubits above [the] face of the earth.",
+      "literary": "Now a wind went forth from Yahweh and drove quail from the sea, letting them drop over the camp, about a day’s journey on this side and a day’s journey on that side all around the camp, and about two cubits above the surface of the earth.",
+      "dynamic": "Then a wind sent by Yahweh swept in, driving quail from the sea and scattering them all around the camp—for about a day’s journey in every direction—flying about three feet above the ground.",
+      "exegetical_note": "VERIFIED QUMRAN DSS MILESTONE: 4QNumᵇ (4Q27, DJD XII, Herodian) begins its surviving Numbers text strictly at 11:31 (extant across 11:31–35 and 12:1–6, 8–11). SPLIT-LEXEME LOCK: וְרוּחַ (H7307) shifts here from divine ‘Spirit’ (vv. 17–29) to physical ‘a wind’ (lowercase; Swete LXX πνεῦμα), driving migratory quail (שַׂלְוִים, שְׂלָו H7958, Coturnix coturnix; LXX ὀρτυγομήτραν; cf. Exod 16:13; Ps 78:26–29; 105:40) in from the sea (Gulf of Aqaba / Red Sea). CRITICAL OSHB OVERRIDE: Dual וּכְאַמָּתַיִם (אַמָּה H520a, ‘about two cubits,’ roughly 3 feet / 0.9 m; LXX ὡσεὶ δίπηχυ) prints erroneous homograph gloss ‘foundation’ (H520b). The phrase ‘about two cubits above the surface of the ground’ depicts either exhausted birds skimming low enough to be netted effortlessly by hand (favored by ODV) or birds piled two cubits deep across the terrain (left open by OAV/OLV)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "NUM-11-P6",
+      "is_poetry": false,
+      "analytical": "And the people rose-up all that day and all the night and all [the] next day, and gathered the quail—the one gathering least gathered ten homers—and they spread [them] out thoroughly for themselves round-about the camp.",
+      "literary": "The people were up all that day and all night and all the next day gathering the quail—even the one who gathered least gathered ten homers—and they spread them out wide for themselves all around the camp.",
+      "dynamic": "All that day, all night, and all the next day, the people went out and gathered the quail. Even the person who collected the least gathered ten homers, and they spread them out to dry all around the camp.",
+      "exegetical_note": "Portrays frenzied, sleepless greed spanning thirty-six straight hours. TWO OSHB OVERRIDES: וַיָּקָם (קוּם H6965, ‘rose up / stayed up’) prints erroneous ‘Leb Qamay,’ and חֳמָרִים (חֹמֶר H2563, locked dry measure ‘homers’—ten homers equals roughly 2,200 liters or ~60 bushels; Swete LXX δέκα κόρους ‘ten kors’) prints generic ‘heap.’ Cognate infinitive absolute וַיִּשְׁטְחוּ ... שָׁטוֹחַ (שָׁטַח H7849, ‘spread them out thoroughly’; LXX ἔσφαξαν ἑαυτοῖς ψυγμούς ‘slaughtered/spread drying-places’) reflects the ancient Egyptian and Near Eastern practice of splitting and sun-drying salted waterfowl for storage. 4QNumᵇ (4Q27) is extant here (11:31–35)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "NUM-11-P6",
+      "is_poetry": false,
+      "analytical": "The meat [flesh] [was] still between their teeth, before it was chewed [cut-off], and [the] anger of YHWH burned against the people, and YHWH struck the people [with] a very great plague [blow].",
+      "literary": "The meat was still between their teeth, before it was chewed, when the anger of Yahweh flared against the people, and Yahweh struck the people with a very great plague.",
+      "dynamic": "But while the meat was still between their teeth, before it could even be chewed, Yahweh’s anger blazed against the people, and Yahweh struck them with a severe plague.",
+      "exegetical_note": "Swift covenant judgment fulfills the warning of v. 20 (cf. Ps 78:30–31; 106:14–15). Niphal יִכָּרֵת (כָּרַת H3772, literally ‘was cut off’) denotes either ‘before it was chewed/bitten through’ (all three tiers) or ‘before the supply was exhausted/consumed’ (matching Swete LXX πρὶν ἢ ἐκλείπειν ‘before it ran out’). Cognate idiom וַיַּךְ ... מַכָּה רַבָּה מְאֹד (נָכָה H5221 + מַכָּה H4347 ‘blow/plague/slaughter’ + רַב H7227 ‘very great,’ overriding automated OSHB gloss ‘chief’). Double H3068 verified. 4QNumᵇ (4Q27) is extant here (11:31–35)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "NUM-11-P6",
+      "is_poetry": false,
+      "analytical": "So one called the name of that place Kibroth-hattaavah [Graves of the Craving], because there they buried the people who had craved.",
+      "literary": "So that place was named Kibroth-hattaavah, because there they buried the people who had given themselves to craving.",
+      "dynamic": "So that place was named Kibroth-hattaavah—which means Graves of Craving—because there they buried the people who had given in to their craving.",
+      "exegetical_note": "Double etiological pun linking קִבְרוֹת הַתַּאֲוָה (‘Kibroth-hattaavah,’ H6914, literally ‘Graves of Craving’; Swete LXX Μνήματα τῆς ἐπιθυμίας) directly to קָבְרוּ (‘they buried,’ H6912) and Hithpael participle הַמִּתְאַוִּים (‘those who craved,’ אָוָה H183, closing the inclusio opened by הִתְאַוּוּ תַּאֲוָה in v. 4; cf. Num 33:16; Deut 9:22). Override ‘kinsman’ on הָעָם (H5971). 4QNumᵇ (4Q27) is extant here (11:31–35)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "NUM-11-P6",
+      "is_poetry": false,
+      "analytical": "From Kibroth-hattaavah the people set-out to Hazeroth, and they remained in Hazeroth.",
+      "literary": "From Kibroth-hattaavah the people set out for Hazeroth, and they remained at Hazeroth.",
+      "dynamic": "From Kibroth-hattaavah the people traveled on to Hazeroth, where they stayed for a time.",
+      "exegetical_note": "Brief itinerary bridge moving the camp from Kibroth-hattaavah to חֲצֵרוֹת (‘Hazeroth,’ H2698; Swete LXX Ἁσηρώθ; cf. Num 33:17; Deut 1:1), the setting for Miriam and Aaron’s challenge to Moses in ch. 12 (which concludes at 12:16 with their departure from Hazeroth to Paran). Override ‘kinsman’ on הָעָם (H5971). 4QNumᵇ (4Q27) is extant here (11:31–35)."
+    }
+  ]
+}

@@ -1,0 +1,554 @@
+{
+  "book_code": "LEV",
+  "book_name": "Leviticus",
+  "chapter": 14,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "LEV-14-P1",
+      "title": "Initial Purification Ritual Outside the Camp",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "LEV-14-P2",
+      "title": "Eighth-Day Sacrifices and Re-Admission",
+      "start_verse": 10,
+      "end_verse": 20
+    },
+    {
+      "id": "LEV-14-P3",
+      "title": "Graduated Provision for the Poor",
+      "start_verse": 21,
+      "end_verse": 32
+    },
+    {
+      "id": "LEV-14-P4",
+      "title": "Inspection and Remediation of Mildew in Houses",
+      "start_verse": 33,
+      "end_verse": 47
+    },
+    {
+      "id": "LEV-14-P5",
+      "title": "Purification of a Healed House and Master Colophon",
+      "start_verse": 48,
+      "end_verse": 57
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LEV-14-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "WLC opens Leviticus 14 with a paragraph break (first of 3 Masoretic paragraph divisions in ch. 14: vv. 1, 21, 33). DIVINE-NAME & CHAPTER AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 11× across Leviticus 14 (vv. 1, 11, 12, 16, 18, 23, 24, 27, 29, 31, 33); H430 (אֱלֹהִים) occurs 0×; Ketiv/Qere pairs occur 0×; all 57 verses are prose; Swete LXX aligns 1:1 across all 57 verses; and WLC contains 1 Pentateuchal Qere Perpetuum הִוא token (14:44#10) and 0 Sp1cp/Sp2fs mis-tags. VERIFIED QUMRAN DSS BOUNDS FOR LEVITICUS 14: 11QpaleoLevᵃ (11Q1, Paleo-Hebrew) is strictly extant at 14:16–21, 52, 54–55, and 57; 4QLev-Numᵃ (4Q23, DJD XII) is strictly extant at 14:22–34 and 40–54; 4QLevᵈ (4Q26, DJD XII) is strictly extant at 14:27–29 and 33–36; vv. 1–15, 37–39, and 56 lack verified Qumran witness bounds among these manuscripts. Unlike 13:1 and 14:33 (addressed to Moses and Aaron together), Yahweh here addresses Moses alone (Piel wayyiqtol וַיְדַבֵּר, H1696; Swete LXX Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων) to promulgate the purification liturgy for a healed skin-disease sufferer. First of 11× H3068 tokens."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LEV-14-P1",
+      "is_poetry": false,
+      "analytical": "“This shall be [the] instruction [law] of the one-afflicted-with-skin-disease on [the] day of his purification: then he shall be brought to the priest,",
+      "literary": "“This shall be the law for a person with a skin disease on the day of his purification: he shall be brought to the priest,",
+      "dynamic": "“This is the law for a person with an infectious skin disease on the day of his purification: he must be brought to the priest,",
+      "exegetical_note": "CRITICAL LEXICAL & GLOSS OVERRIDES: Pual passive participle הַמְּצֹרָע (צָרַע H6879; contrast Qal passive participle הַצָּרוּעַ in v. 3 and 13:44–45) is locked across Leviticus 13–14 as ‘one-afflicted-with-skin-disease’ (OAV) / ‘person with a skin disease’ (OLV) / ‘person with an infectious skin disease’ (ODV)—NEVER anachronistic ‘leper’ (automated OSHB gloss; Swete LXX τοῦ λεπροῦ), since biblical צָרַעַת is not modern Hansen’s disease. Automated OSHB gloss on טָהֳרָתוֹ (טׇהֳרָה H2893, ‘his purification / cleansing’) also erroneously includes ‘menstruation.’ Paired with locked תּוֹרָה (H8451, ‘instruction / law’; Swete LXX Οὗτος ὁ νόμος, omitting future תִּהְיֶה) and Hophal weqatal וְהוּבָא (בּוֹא H935, ‘shall be brought,’ harmonized with 13:2; cf. Mark 1:44 / Luke 5:14 where Jesus directs a healed sufferer to show himself to the priest in fulfillment of this exact statute)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LEV-14-P1",
+      "is_poetry": false,
+      "analytical": "and the priest shall go out to outside the camp, and the priest shall examine [him], and look, [if the] affliction of the skin-disease has been healed from the one-afflicted-with-skin-disease,",
+      "literary": "and the priest shall go outside the camp. The priest shall examine him, and if the case of skin disease is healed in the afflicted person,",
+      "dynamic": "and the priest must go outside the camp to examine him. If the infectious skin disease has healed in the afflicted person,",
+      "exegetical_note": "Because an unclean sufferer resided outside the wilderness camp (13:46), the officiating priest goes out to meet him אֶל־מִחוּץ לַמַּחֲנֶה (‘outside the camp,’ locked מַחֲנֶה H4264; Swete LXX ἔξω τῆς παρεμβολῆς). Crucially, Niphal qatal נִרְפָּא (רָפָא H7495, ‘has been healed’; Swete LXX ἰᾶται) establishes that physical recovery has ALREADY occurred prior to the ritual: Leviticus 14 prescribes ceremonial purification and community restoration, not medical therapy. Harmonizes locked נֶגַע (H5061, ‘affliction / case’) and locked צָרַעַת / צָרוּעַ (H6883 / H6879, ‘skin disease / afflicted person,’ overriding OSHB ‘leprosy / leper’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LEV-14-P1",
+      "is_poetry": false,
+      "analytical": "then the priest shall command, and [one] shall take for the one being-cleansed two live clean birds, and cedar-wood [wood of cedar], and scarlet of crimson-worm [scarlet yarn], and hyssop.",
+      "literary": "then the priest shall command them to take for the one to be cleansed two live clean birds, cedarwood, scarlet yarn, and hyssop.",
+      "dynamic": "the priest must order two live, clean birds, along with cedarwood, scarlet yarn, and hyssop, to be brought for the person being cleansed.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Feminine plural adjective חַיּוֹת (חַי H2416, ‘live / living’; Swete LXX ζῶντα) prints erroneous homograph gloss ‘kinsfolk’ across all 12 occurrences of H2416 in ch. 14! Piel weqatal וְצִוָּה (צָוָה H6680) governs impersonal 3ms וְלָקַח (‘and one shall take’—rendered plural λήμψονται ‘they shall take’ in Swete LXX) for הַמִּטַּהֵר (Hithpael participle of טָהֵר H2891 with assimilated taw, ‘the one being cleansed / to be cleansed’; contrast Swete LXX perfect τῷ κεκαθαρισμένῳ ‘the one already cleansed’). Generic צִפֳּרִים (צִפּוֹר H6833, ‘birds’—any ritually clean wild birds, טְהֹרוֹת H2889, distinct from sacrificial turtledoves/pigeons in v. 22) are combined with the same three aromatic/blood-red ritual elements used in the red-heifer corpse-purification rite of Num 19:6: cedarwood (עֵץ אֶרֶז, H6086 + H730), scarlet yarn (שְׁנִי תוֹלַעַת, H8144 + H8438, wool dyed with Kermes scale insect crimson; Swete LXX κεκλωσμένον κόκκινον ‘spun scarlet’), and hyssop (אֵזֹב H231, Syrian marjoram Origanum syriacum, cf. Exod 12:22; Ps 51:9)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LEV-14-P1",
+      "is_poetry": false,
+      "analytical": "And the priest shall command, and [one] shall slaughter the one bird into an earthenware vessel over living [running] water.",
+      "literary": "Then the priest shall command that one of the birds be slaughtered over an earthenware vessel containing running water.",
+      "dynamic": "The priest must then order one of the birds to be slaughtered over a clay pot holding fresh running water.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Preposition עַל (H5921, ‘over / upon’) prints ‘forasmuch as,’ and plural adjective חַיִּים (חַי H2416, ‘living / running [water]’) prints ‘kinsfolk.’ Impersonal 3ms וְשָׁחַט (שָׁחַט H7819, ‘slaughter’; Swete LXX plural σφάξουσιν ‘they shall slaughter’) directs the bird’s blood into a porous clay vessel (כְּלִי־חֶרֶשׂ, H3627 + H2789; Swete LXX ἄγγιον ὀστράκινον) filled with מַיִם חַיִּים (‘living/running water’ drawn from a flowing spring or stream, NOT stagnant cistern water; cf. 14:50–52; 15:13; Num 19:17; John 4:10), diluting the blood into a cleansing mixture symbolizing life overcoming the death-shadow of impurity."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LEV-14-P1",
+      "is_poetry": false,
+      "analytical": "As for the live bird, he shall take it, and the cedar-wood, and the scarlet of crimson-worm [scarlet yarn], and the hyssop, and he shall dip them and the live bird in [the] blood of the slaughtered bird over the living [running] water.",
+      "literary": "He shall take the live bird, together with the cedarwood, the scarlet yarn, and the hyssop, and dip them and the live bird in the blood of the bird that was slaughtered over the running water.",
+      "dynamic": "He must then take the live bird along with the cedarwood, the scarlet yarn, and the hyssop, and dip them and the live bird into the blood of the bird that was slaughtered over the running water.",
+      "exegetical_note": "FOUR OSHB OVERRIDES: All three tokens of חַי (H2416, הַחַיָּה bis ‘live’ and הַחַיִּים ‘living/running’) print ‘kinsfolk,’ and עַל (H5921, ‘over’) prints ‘forasmuch as.’ Preserves MT’s emphatic casus pendens opening (אֶת־הַצִּפֹּר הַחַיָּה יִקַּח אֹתָהּ, ‘As for the live bird, he shall take it’; echoed closely in Swete LXX) and its explicit double resumption (וְטָבַל אוֹתָם וְאֵת הַצִּפֹּר הַחַיָּה, ‘and dip them and the live bird,’ טָבַל H2881). The cedarwood handle, bound with scarlet yarn to the absorbent hyssop bunch, formed an effective ceremonial sprinkler alongside the live bird."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LEV-14-P1",
+      "is_poetry": false,
+      "analytical": "And he shall sprinkle upon the one being-cleansed from the skin-disease seven times, and he shall pronounce him clean, and he shall send-away the live bird over [the] face of the open-field.",
+      "literary": "And he shall sprinkle seven times on the one who is to be cleansed from the skin disease, and he shall pronounce him clean, and he shall let the live bird go into the open field.",
+      "dynamic": "He will sprinkle the blood seven times on the person being cleansed from the infectious skin disease, declare him clean, and release the live bird into the open countryside.",
+      "exegetical_note": "FIVE OSHB OVERRIDES: Hiphil weqatal וְהִזָּה (נָזָה H5137, ‘sprinkle’; Swete LXX περιρανεῖ) prints ‘spring; leap,’ both occurrences of עַל (H5921, ‘upon / over’) print ‘forasmuch as,’ הַצָּרַעַת (H6883, ‘skin disease’) prints ‘leprosy,’ and הַחַיָּה (H2416, ‘live’) prints ‘kinsfolk.’ Sevenfold sprinkling (שֶׁבַע פְּעָמִים, marking ritual completeness, cf. 4:6, 17; 8:11; 14:16, 27, 51) precedes declarative Piel וְטִהֲרוֹ (‘pronounce him clean,’ טָהֵר H2891; contrast Swete LXX stative καὶ καθαρὸς ἔσται ‘and he shall be clean’). Releasing the blood-dipped living bird into the open field (וְשִׁלַּח ... עַל־פְּנֵי הַשָּׂדֶה, Piel שָׁלַח H7971) dramatizes the banishment of impurity from the camp, vividly anticipating the Azazel scapegoat sent into the wilderness in Lev 16:10, 21–22."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LEV-14-P1",
+      "is_poetry": false,
+      "analytical": "And the one being-cleansed shall wash his garments, and shave all his hair, and bathe in the water, and he shall be clean; and afterward he may come into the camp, yet he shall dwell outside his tent seven days.",
+      "literary": "The one who is to be cleansed shall wash his clothes, shave off all his hair, and bathe in water, and he shall be clean. After that he may come into the camp, but he shall remain outside his tent for seven days.",
+      "dynamic": "The person being cleansed must wash his clothes, shave off all his hair, and bathe in water; then he will be ceremonially clean. After that he may return to the camp, but he must stay outside his own tent for seven days.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Piel וְכִבֶּס (כָּבַס H3526, ‘wash [clothes]’) prints ‘highway of fuller’s,’ and Piel וְגִלַּח (גָּלַח H1548, ‘shave’) prints ‘be bald.’ Strictly maintains the Torah’s verb distinction between laundering fabric (כָּבַס) and bathing the body (Qal וְרָחַץ, רָחַץ H7364). Notice the graded stages of restoration: after this initial outside-camp cleansing, the person is ‘clean’ (וְטָהֵר) enough to re-enter the camp (אֶל־הַמַּחֲנֶה), yet remains excluded from domestic intimacy inside his own tent (מִחוּץ לְאָהֳלוֹ) for a seven-day transitional threshold prior to full sanctuary access (vv. 9–20). NOTABLE SWETE LXX ADAPTATION: LXX renders MT לְאָהֳלוֹ (‘his tent’) as ἔξω τοῦ οἴκου αὐτοῦ (‘outside his house’), adapting the Sinai wilderness setting to settled life in the land."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LEV-14-P1",
+      "is_poetry": false,
+      "analytical": "And it shall be on the seventh day [that] he shall shave all his hair—his head and his beard and [the] eyebrows of his eyes—even all his hair he shall shave; and he shall wash his garments and bathe his flesh in the water, and he shall be clean.",
+      "literary": "On the seventh day he shall shave off all his hair—his head, his beard, and his eyebrows; he shall shave off all his hair. Then he shall wash his clothes and bathe his body in water, and he shall be clean.",
+      "dynamic": "On the seventh day he must shave off all his hair—his head, his beard, his eyebrows, and the rest of his hair. Then he must wash his clothes and bathe his body in water, and he will be clean.",
+      "exegetical_note": "SIX CRITICAL OSHB OVERRIDES: Both tokens of גָּלַח (H1548, ‘shave’) print ‘be bald,’ רֹאשׁוֹ (H7218, ‘his head’) prints ‘Rôsh,’ גַּבֹּת (גַּב H1354, ‘arches / brows’) prints ‘back; mound; bulwarks,’ עֵינָיו (עַיִן H5869, ‘his eyes’) prints ‘partridge-spring,’ and וְכִבֶּס (כָּבַס H3526, ‘wash [clothes]’) prints ‘highway of fuller’s.’ Together, גַּבֹּת עֵינָיו (lit. ‘the arches of his eyes’; Swete LXX τὰς ὀφρύας) unambiguously means ‘his eyebrows’—the sole occurrence of this anatomical idiom in the Hebrew Bible. Total removal of all hair (accentuated by repeating וְאֶת־כָּל־שְׂעָרוֹ יְגַלֵּחַ) symbolizes total rebirth from prior impurity (similar to Levitical consecration in Num 8:7). Notice Swete LXX turns both active shaving verbs into passive ξυρηθήσεται (‘he shall be shaved’) and renders בְּשָׂרוֹ (‘his flesh/body’) as τὸ σῶμα αὐτοῦ."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LEV-14-P2",
+      "is_poetry": false,
+      "analytical": "And on the eighth day he shall take two unblemished male-lambs, and one unblemished ewe-lamb, a daughter of her year [a year old], and three tenths [of an ephah] of fine-flour [as] a grain-offering mixed with the oil, and one log of oil.",
+      "literary": "On the eighth day he shall take two unblemished male lambs, and one unblemished ewe lamb a year old, and three-tenths of an ephah of fine flour for a grain offering mixed with oil, and one log of oil.",
+      "dynamic": "On the eighth day he must bring two male lambs without defect, one year-old ewe lamb without defect, three-tenths of an ephah of fine flour mixed with olive oil for a grain offering, and one log of oil.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Qal passive participle בְּלוּלָה (בָּלַל H1101a, ‘mixed / mingled [with oil]’; Swete LXX πεφυραμένης) prints erroneous homograph gloss ‘to give provender’ (H1101b). Introduces Pericope 2 (vv. 10–20, eighth-day sanctuary re-admission): the three animals—two unblemished male lambs (כְבָשִׂים תְּמִימִים, locked תָּמִים H8549; Swete LXX adds ἐνιαυσίους ‘a year old’ to match the ewe lamb) for the guilt/reparation and burnt offerings plus one year-old ewe lamb (כַבְשָׂה ... בַּת־שְׁנָתָהּ) for the sin/purification offering—correspond to three tenths of an ephah (שְׁלֹשָׁה עֶשְׂרֹנִים, ~6.6 liters total, one-tenth per lamb, cf. Num 15:4) of fine flour (סֹלֶת H5560) for a locked grain offering (מִנְחָה H4503). FIRST OF ONLY 5 OT OCCURRENCES OF לֹג (H3849, ‘log’—all 5 occur exclusively in Lev 14:10, 12, 15, 21, 24!): the smallest biblical liquid measure (one-twelfth of a hin, roughly 0.3 liters or 10 fluid ounces; Swete LXX translates κοτύλη ‘kotylē’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LEV-14-P2",
+      "is_poetry": false,
+      "analytical": "And the priest who cleanses shall cause-to-stand [present] the man who is being-cleansed and them before [the face of] YHWH [at the] entrance of [the] tent of meeting.",
+      "literary": "And the priest who cleanses him shall set the man who is to be cleansed and these things before Yahweh at the entrance of the tent of meeting.",
+      "dynamic": "The priest who performs the cleansing will present the man being cleansed along with these offerings before Yahweh at the entrance of the tent of meeting.",
+      "exegetical_note": "Second of 11× H3068 tokens (יְהוָה, ‘YHWH’ / ‘Yahweh’). Displays deliberate Hebrew stem paronomasia on the root טָהֵר (H2891): Piel active participle הַכֹּהֵן הַמְטַהֵר (‘the priest who cleanses / performs the cleansing’; Swete LXX ὁ καθαρίζων) stands directly beside Hithpael participle הָאִישׁ הַמִּטַּהֵר (‘the man who is being cleansed’; Swete LXX τὸν καθαριζόμενον). Hiphil weqatal וְהֶעֱמִיד (עָמַד H5975, ‘cause to stand / present’) stations both worshiper and offerings (וְאֹתָם) at the locked entrance of the tent of meeting (פֶּתַח אֹהֶל מוֹעֵד, H6607 + H168 + H4150; Swete LXX ἐπὶ τὴν θύραν τῆς σκηνῆς τοῦ μαρτυρίου), restoring the formerly exiled Israelite to the threshold of Yahweh’s presence."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LEV-14-P2",
+      "is_poetry": false,
+      "analytical": "And the priest shall take the one male-lamb and bring it near for a guilt-offering [reparation-offering], along with the log of oil, and he shall wave [elevate] them [as] a wave-offering [elevation-offering] before [the face of] YHWH.",
+      "literary": "The priest shall take one of the male lambs and offer it for a guilt offering, along with the log of oil, and wave them as a wave offering before Yahweh.",
+      "dynamic": "Then the priest will take one of the male lambs and present it as a reparation offering, together with the log of oil, and present them as a special offering before Yahweh.",
+      "exegetical_note": "Third of 11× H3068 tokens (יְהוָה). OSHB OVERRIDE: Hiphil weqatal וְהֵנִיף (נוּף H5130, ‘wave / elevate / present ritually’) includes erroneous gloss ‘besprinkle.’ Harmonizes locked אָשָׁם (H817, ‘guilt-offering [reparation-offering]’ in OAV, ‘guilt offering’ in OLV, ‘reparation offering’ in ODV; Swete LXX τῆς πλημμελίας; cf. 5:14–26; 7:1–7) and locked תְּנוּפָה (H8573, ‘wave-offering [elevation-offering]’ in OAV, ‘wave offering’ in OLV, ‘special offering’ in ODV; Swete LXX ἀφόρισμα, harmonized with 8:27, 29). Uniquely in the Torah, this guilt-offering lamb is waved ALIVE before Yahweh alongside the log of oil prior to slaughter (v. 13), likely compensating for the healed person’s prolonged deprivation from sanctuary worship and obligations during quarantine."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LEV-14-P2",
+      "is_poetry": false,
+      "analytical": "And he shall slaughter the male-lamb in [the] place where he slaughters the sin-offering [purification-offering] and the burnt-offering, in [the] holy place; for like the sin-offering, the guilt-offering [is]—it [belongs] to the priest; a holiness of holinesses [most holy] it [is].",
+      "literary": "And he shall slaughter the lamb in the place where the sin offering and the burnt offering are slaughtered, in the holy place; for the guilt offering, like the sin offering, belongs to the priest; it is most holy.",
+      "dynamic": "He will slaughter the lamb in the sacred area where the purification offering and the burnt offering are slaughtered, because the reparation offering, like the purification offering, belongs to the priest; it is most holy.",
+      "exegetical_note": "Directly echoes Lev 7:1–7 (especially 7:2, 6–7): the guilt-offering lamb is slaughtered in the courtyard north of the bronze altar (1:11; 6:18; בִּמְקוֹם הַקֹּדֶשׁ = the consecrated courtyard precinct, NOT the covered Holy Place inside the Tent), and its meat belongs exclusively to the officiating priest as superlative קֹדֶשׁ קָדָשִׁים (‘most holy,’ locked H6944 bis). Harmonizes locked חַטָּאת (H2403, ‘sin-offering [purification-offering]’ / ‘sin offering’ / ‘purification offering’), locked עֹלָה (H5930, ‘burnt offering’), and locked אָשָׁם (H817). NOTABLE SWETE LXX DIVERGENCES: LXX shifts singular וְשָׁחַט / יִשְׁחַט to plural σφάξουσιν / σφάζουσιν, reverses the order of burnt offering before sin offering (τὰ ὁλοκαυτώματα καὶ τὰ περὶ ἁμαρτίας), and inverts the comparison clause to ‘the sin offering is like the guilt offering.’"
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LEV-14-P2",
+      "is_poetry": false,
+      "analytical": "And the priest shall take from [the] blood of the guilt-offering, and the priest shall put [it] upon [the] lobe of [the] right ear of the one being-cleansed, and upon [the] thumb of his right hand, and upon [the] great-toe of his right foot.",
+      "literary": "The priest shall take some of the blood of the guilt offering, and the priest shall put it on the lobe of the right ear of the one to be cleansed, and on the thumb of his right hand, and on the big toe of his right foot.",
+      "dynamic": "The priest will take some of the blood from the reparation offering and apply it to the lobe of the right ear of the person being cleansed, to the thumb of his right hand, and to the big toe of his right foot.",
+      "exegetical_note": "THREE OSHB OVERRIDES: All three occurrences of עַל (H5921, ‘upon / on’) print ‘forasmuch as.’ REMARKABLE LITURGICAL PARALLEL WITH PRIESTLY ORDINATION (EXOD 29:20; LEV 8:23–24): Harmonized verbatim with 8:23–24, the officiating priest daubs blood onto the exact three right-side extremities anointed when Aaron and his sons were ordained—right ear lobe (תְּנוּךְ אֹזֶן ... הַיְמָנִית, H8571 + H241 + H3233; Swete LXX τὸν λοβὸν τοῦ ὠτὸς ... τοῦ δεξιοῦ), right thumb (בֹּהֶן יָדוֹ הַיְמָנִית, H931), and right big toe (בֹּהֶן רַגְלוֹ הַיְמָנִית). Just as ordination moved Aaron from ordinary status into priestly holiness, this extremity rite formally re-consecrates the formerly exiled sufferer into Israel’s ‘kingdom of priests’ (Exod 19:6)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LEV-14-P2",
+      "is_poetry": false,
+      "analytical": "Then the priest shall take from the log of oil and pour [it] upon [the] left palm of the priest;",
+      "literary": "Then the priest shall take some of the log of oil and pour it into the palm of his own left hand,",
+      "dynamic": "Next, the priest will take some of the log of oil and pour it into his own left palm,",
+      "exegetical_note": "OSHB OVERRIDE: Preposition עַל (H5921, ‘upon / into’) prints ‘forasmuch as.’ Notice Hebrew’s formal legal repetition of הַכֹּהֵן (‘the priest’) twice—including עַל־כַּף הַכֹּהֵן הַשְּׂמָאלִית (lit. ‘upon the left palm of the priest,’ retained transparently in OAV and clarified idiomatically as ‘his own left hand / palm’ in OLV/ODV; identical phrasing recurs in v. 26). Both MT and Swete LXX (ἐπὶ τὴν χεῖρα τοῦ ἱερέως τὴν ἀριστεράν) refer to the officiating priest’s own left palm (not a second priest’s hand, as vv. 16–17 immediately confirm with ‘his left palm,’ כַּפּוֹ הַשְּׂמָאלִית). Third of 5 OT occurrences of לֹג (H3849)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LEV-14-P2",
+      "is_poetry": false,
+      "analytical": "and the priest shall dip his right finger into [some of] the oil that [is] upon his left palm, and he shall sprinkle [some] of the oil with his finger seven times before [the face of] YHWH.",
+      "literary": "and the priest shall dip his right finger in the oil that is in his left palm and sprinkle some of the oil with his finger seven times before Yahweh.",
+      "dynamic": "dip his right finger into the oil in his left palm, and sprinkle some of the oil with his finger seven times before Yahweh.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 11QpaleoLevᵃ (11Q1, Paleo-Hebrew) is strictly extant across 14:16–21! Fourth of 11× H3068 tokens (יְהוָה). TWO OSHB OVERRIDES: עַל (H5921, ‘upon / in’) prints ‘forasmuch as,’ and Hiphil weqatal וְהִזָּה (נָזָה H5137, ‘sprinkle’) prints ‘spring; leap.’ Partitive מִן־הַשֶּׁמֶן (‘in/some of the oil,’ twice) governs dipping the right forefinger (אֶצְבָּעוֹ הַיְמָנִית, H676 + H3233) and sprinkling seven times toward the sanctuary before Yahweh (לִפְנֵי יְהוָה, echoing 4:6, 17 and 8:11), consecrating the oil before its application to the worshiper in vv. 17–18. Note Swete LXX omits the second ‘of the oil’ after ῥανεῖ."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LEV-14-P2",
+      "is_poetry": false,
+      "analytical": "And from [the] remainder of the oil that [is] upon his palm, the priest shall put upon [the] lobe of [the] right ear of the one being-cleansed, and upon [the] thumb of his right hand, and upon [the] great-toe of his right foot, upon [the] blood of the guilt-offering.",
+      "literary": "And some of the rest of the oil that is in his palm the priest shall put on the lobe of the right ear of the one to be cleansed, and on the thumb of his right hand, and on the big toe of his right foot, on top of the blood of the guilt offering.",
+      "dynamic": "Then the priest will apply some of the oil remaining in his palm to the lobe of the right ear of the person being cleansed, to the thumb of his right hand, and to the big toe of his right foot, right over the blood of the reparation offering.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 11QpaleoLevᵃ (11Q1, extant 14:16–21). FIVE OSHB OVERRIDES: All five occurrences of עַל (H5921, ‘upon / on / on top of’) print ‘forasmuch as.’ Noun יֶתֶר (H3499, ‘remainder / rest’) introduces the oil applied directly atop the guilt-offering blood (עַל דַּם הָאָשָׁם) on all three extremities—uniting sacrificial blood purification (v. 14) with joyful oil consecration (cf. 8:30). SWETE LXX HARMONIZATION: Swete LXX expands MT עַל דַּם הָאָשָׁם (‘upon the blood of the guilt offering’) to ἐπὶ τὸν τόπον τοῦ αἵματος τοῦ τῆς πλημμελίας (‘upon the place of the blood of the guilt offering’), harmonizing directly with the longer Hebrew wording in v. 28 (עַל־מְקוֹם דַּם הָאָשָׁם)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LEV-14-P2",
+      "is_poetry": false,
+      "analytical": "And the remaining-part of the oil that [is] upon [the] palm of the priest he shall put upon [the] head of the one being-cleansed; and the priest shall make-atonement for him before [the face of] YHWH.",
+      "literary": "And the rest of the oil that is in the priest’s palm he shall put on the head of the one to be cleansed. Thus the priest shall make atonement for him before Yahweh.",
+      "dynamic": "The rest of the oil in his palm the priest will put on the head of the person being cleansed. In this way the priest will make atonement for him before Yahweh.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 11QpaleoLevᵃ (11Q1, extant 14:16–21). Fifth of 11× H3068 tokens (יְהוָה). FOUR OSHB OVERRIDES: All three tokens of עַל (H5921, ‘upon / on / for’) print ‘forasmuch as,’ and רֹאשׁ (H7218, ‘head’) prints ‘Rôsh.’ Niphal participle הַנּוֹתָר (יָתַר H3498, ‘the remaining part’) directs the final drops of oil onto the worshiper’s head—recalling the anointing of Aaron’s head (8:12) and Psalm 23:5—followed by locked Piel וְכִפֶּר עָלָיו (כָּפַר H3722, ‘make atonement for him’) before Yahweh. Note Swete LXX supplies explicit subject ὁ ἱερεύς before ἐπιθήσει (‘shall put’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LEV-14-P2",
+      "is_poetry": false,
+      "analytical": "And the priest shall offer [do] the sin-offering [purification-offering] and make-atonement for the one being-cleansed from his uncleanness; and afterward he shall slaughter the burnt-offering.",
+      "literary": "Then the priest shall offer the sin offering and make atonement for the one to be cleansed from his uncleanness; and afterward he shall slaughter the burnt offering.",
+      "dynamic": "Then the priest will offer the purification offering to make atonement for the person being cleansed from his ceremonial impurity. After that, he will slaughter the burnt offering",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 11QpaleoLevᵃ (11Q1, extant 14:16–21). OSHB OVERRIDE: Preposition עַל (H5921, ‘for’) prints ‘forasmuch as.’ Cultic idiom וְעָשָׂה ... אֶת־הַחַטָּאת (עָשָׂה H6213, lit. ‘do/prepare/offer the sin/purification offering,’ referring to the year-old ewe lamb of v. 10) purifies the healed person explicitly מִטֻּמְאָתוֹ (‘from his uncleanness,’ locked טֻמְאָה H2932)—NOT from moral transgression, confirming the glossary lock ‘purification offering’ in ODV (and ‘sin-offering [purification-offering]’ in OAV)! TELLING SWETE LXX SHIFT: Swete LXX renders מִטֻּמְאָתוֹ as ἀπὸ τῆς ἁμαρτίας αὐτοῦ (‘from his sin’), inadvertently assimilating ritual impurity to the Greek wording of τὸ περὶ τῆς ἁμαρτίας earlier in the verse (and adds redundant τοῦ ἀκαθάρτου before τοῦ καθαριζομένου). Afterward the priest slaughters the second male lamb as the locked burnt offering (הָעֹלָה H5930)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LEV-14-P2",
+      "is_poetry": false,
+      "analytical": "And the priest shall cause-to-ascend [offer up] the burnt-offering and the grain-offering to the altar; and the priest shall make-atonement for him, and he shall be clean.",
+      "literary": "And the priest shall offer up the burnt offering and the grain offering on the altar. Thus the priest shall make atonement for him, and he shall be clean.",
+      "dynamic": "and offer up both the burnt offering and the grain offering on the altar. In this way the priest will make atonement for him, and he will be completely clean.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 11QpaleoLevᵃ (11Q1, extant 14:16–21). OSHB OVERRIDE: עָלָיו (H5921, ‘for him’) prints ‘forasmuch as.’ Preserves the vivid Hebrew cognate paronomasia between Hiphil weqatal וְהֶעֱלָה (עָלָה H5927, ‘cause to ascend / offer up’) and feminine noun הָעֹלָה (H5930, ‘the burnt offering [ascending offering]’), offered together with the three-tenths-ephah grain offering (הַמִּנְחָה H4503) upon the altar (הַמִּזְבֵּחָה with directional he). Final Qal weqatal וְטָהֵר (‘and he shall be clean’; Swete LXX passive καθαρισθήσεται) seals full restoration to Israel’s sanctuary worship. SWETE LXX PLUS: Swete LXX appends ἀπέναντι Κυρίου (‘before the Lord’) after ἐπὶ τὸ θυσιαστήριον; absent from MT (so no Divine Name appears in MT v. 20)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LEV-14-P3",
+      "is_poetry": false,
+      "analytical": "But if poor he [is], and his hand does not reach [cannot afford it], then he shall take one male-lamb [as] a guilt-offering for a wave-offering to make-atonement for him, and one tenth [of an ephah] of fine-flour mixed with the oil for a grain-offering, and a log of oil,",
+      "literary": "But if he is poor and cannot afford so much, then he shall take one male lamb for a guilt offering to be waved, to make atonement for him, and one-tenth of an ephah of fine flour mixed with oil for a grain offering, and a log of oil,",
+      "dynamic": "However, if he is poor and cannot afford all of this, he must bring one male lamb as a reparation offering to be presented as a special offering to make atonement for him, along with one-tenth of an ephah of fine flour mixed with olive oil for a grain offering, a log of oil,",
+      "exegetical_note": "Second Masoretic paragraph break in Leviticus 14 (introducing Pericope 3, vv. 21–32: compassionate economic relief for the poor). VERIFIED QUMRAN WITNESS: 11QpaleoLevᵃ (11Q1) concludes its middle ch. 14 block here (extant 14:16–21). TWO OSHB OVERRIDES: עָלָיו (H5921, ‘for him’) prints ‘forasmuch as,’ and Qal passive participle בָּלוּל (בָּלַל H1101a, ‘mixed [with oil]’) prints ‘to give provender.’ Combines adjective דַּל (H1800, ‘poor / destitute’) with idiomatic וְאֵין יָדוֹ מַשֶּׂגֶת (lit. ‘and his hand does not reach/attain,’ Hiphil participle of נָשַׂג H5381; parallel to 5:7, 11; 12:8; Swete LXX πένηται ἡ χεὶρ αὐτοῦ καὶ μὴ εὑρίσκῃ). The costly three-lamb requirement (v. 10) drops to a single guilt-offering lamb plus a proportionally reduced one-tenth ephah of fine flour (עִשָּׂרוֹן סֹלֶת אֶחָד, ~2.2 liters) and one log of oil (4th of 5 OT occurrences of לֹג H3849; Swete LXX adds μίαν ‘one’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LEV-14-P3",
+      "is_poetry": false,
+      "analytical": "and two turtledoves or two young-pigeons [sons of a dove], such as his hand can reach [afford]; and one shall be a sin-offering [purification-offering] and the other a burnt-offering.",
+      "literary": "and two turtledoves or two young pigeons, whichever he can afford; the one shall be a sin offering and the other a burnt offering.",
+      "dynamic": "and two turtledoves or two young pigeons, whichever he can afford—one for a purification offering and the other for a burnt offering.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, DJD XII) begins its Leviticus 14 coverage here (strictly extant 14:22–34 and 40–54). OSHB OVERRIDE: Conjunction אוֹ (H176, ‘or’) prints erroneous homograph gloss ‘desire.’ Substitutes two inexpensive birds—turtledoves (תֹרִים H8449) or young pigeons (בְּנֵי יוֹנָה, H1121 + H3123; harmonized verbatim with 1:14; 5:7; 12:8)—for the ewe lamb (sin/purification offering) and second male lamb (burnt offering) of v. 10, ensuring poverty never bars a healed Israelite from full restoration to worship. Note MT uses default masculine אֶחָד ... וְהָאֶחָד (as in 12:8), whereas Swete LXX uses feminine ἡ μία ... καὶ ἡ μία agreeing with Greek τρυγόνας."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LEV-14-P3",
+      "is_poetry": false,
+      "analytical": "And he shall bring them on the eighth day for his purification to the priest, to [the] entrance of [the] tent of meeting, before [the face of] YHWH.",
+      "literary": "On the eighth day he shall bring them for his purification to the priest, to the entrance of the tent of meeting, before Yahweh.",
+      "dynamic": "On the eighth day he must bring them for his purification to the priest at the entrance of the tent of meeting, before Yahweh.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:22–34). Sixth of 11× H3068 tokens (יְהוָה). OSHB OVERRIDE: לְטָהֳרָתוֹ (טׇהֳרָה H2893, ‘for his purification’) includes erroneous gloss ‘menstruation.’ Mirrors v. 11 cleanly: Hiphil weqatal וְהֵבִיא (בּוֹא H935) brings the poor worshiper’s offerings on the eighth day to the priest at the locked entrance of the tent of meeting (פֶּתַח אֹהֶל־מוֹעֵד; Swete LXX θύραν τῆς σκηνῆς τοῦ μαρτυρίου) before Yahweh."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "LEV-14-P3",
+      "is_poetry": false,
+      "analytical": "And the priest shall take [the] male-lamb of the guilt-offering and the log of oil, and the priest shall wave [elevate] them [as] a wave-offering [elevation-offering] before [the face of] YHWH.",
+      "literary": "And the priest shall take the lamb of the guilt offering and the log of oil, and the priest shall wave them as a wave offering before Yahweh.",
+      "dynamic": "The priest will take the lamb for the reparation offering and the log of oil, and present them as a special offering before Yahweh.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:22–34). Seventh of 11× H3068 tokens (יְהוָה). OSHB OVERRIDE: Hiphil weqatal וְהֵנִיף (נוּף H5130, ‘wave / elevate’) includes ‘besprinkle.’ Fifth and final occurrence of liquid measure לֹג (H3849, ‘log’; Swete LXX κοτύλη) in the entire Old Testament (all 5× in Lev 14:10, 12, 15, 21, 24). Mirrors v. 12 directly; note Swete LXX shifts its Greek rendering of locked תְּנוּפָה (H8573) from ἀφόρισμα (v. 12) to ἐπίθεμα here."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "LEV-14-P3",
+      "is_poetry": false,
+      "analytical": "And he shall slaughter [the] male-lamb of the guilt-offering, and the priest shall take from [the] blood of the guilt-offering and put [it] upon [the] lobe of [the] right ear of the one being-cleansed, and upon [the] thumb of his right hand, and upon [the] great-toe of his right foot.",
+      "literary": "And he shall slaughter the lamb of the guilt offering; and the priest shall take some of the blood of the guilt offering and put it on the lobe of the right ear of the one to be cleansed, and on the thumb of his right hand, and on the big toe of his right foot.",
+      "dynamic": "Then he will slaughter the lamb for the reparation offering, take some of its blood, and apply it to the lobe of the right ear of the person being cleansed, to the thumb of his right hand, and to the big toe of his right foot.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:22–34). THREE OSHB OVERRIDES: All three occurrences of עַל (H5921, ‘upon / on’) print ‘forasmuch as.’ Repeats the ordination-like extremity blood rite of v. 14 (and 8:23–24) in full detail, underscoring that the poor worshiper receives the exact same sacred dignity and full priestly consecration as the wealthy."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "LEV-14-P3",
+      "is_poetry": false,
+      "analytical": "And from the oil the priest shall pour upon [the] left palm of the priest;",
+      "literary": "And the priest shall pour some of the oil into the palm of his own left hand,",
+      "dynamic": "Next, the priest will pour some of the oil into his own left palm,",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:22–34). OSHB OVERRIDE: עַל (H5921, ‘upon / into’) prints ‘forasmuch as.’ Concise 8-token parallel to v. 15, fronting partitive וּמִן־הַשֶּׁמֶן (‘and from the oil’) before Qal yiqtol יִצֹק (יָצַק H3332, ‘shall pour’) and repeating formal legal phrasing כַּף הַכֹּהֵן הַשְּׂמָאלִית (‘the left palm of the priest,’ referring to the officiating priest’s own left palm)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "LEV-14-P3",
+      "is_poetry": false,
+      "analytical": "and the priest shall sprinkle with his right finger [some] of the oil that [is] upon his left palm seven times before [the face of] YHWH.",
+      "literary": "and the priest shall sprinkle with his right finger some of the oil that is in his left palm seven times before Yahweh.",
+      "dynamic": "and with his right finger he will sprinkle some of the oil from his left palm seven times before Yahweh.",
+      "exegetical_note": "DUAL VERIFIED QUMRAN WITNESSES: Both 4QLev-Numᵃ (4Q23, extant 14:22–34) and 4QLevᵈ (4Q26, DJD XII, strictly extant at 14:27–29 and 33–36) preserve text here! Eighth of 11× H3068 tokens (יְהוָה). TWO OSHB OVERRIDES: Hiphil weqatal וְהִזָּה (נָזָה H5137, ‘sprinkle’) prints ‘spring; leap,’ and עַל (H5921, ‘upon / in’) prints ‘forasmuch as.’ Condenses the dipping and sprinkling of v. 16 into a single brisk clause while preserving the identical sevenfold sprinkling before Yahweh."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "LEV-14-P3",
+      "is_poetry": false,
+      "analytical": "And the priest shall put [some] of the oil that [is] upon his palm upon [the] lobe of [the] right ear of the one being-cleansed, and upon [the] thumb of his right hand, and upon [the] great-toe of his right foot, upon [the] place of [the] blood of the guilt-offering.",
+      "literary": "And the priest shall put some of the oil that is in his palm on the lobe of the right ear of the one to be cleansed, and on the thumb of his right hand, and on the big toe of his right foot, in the place where the blood of the guilt offering was put.",
+      "dynamic": "He will then apply some of the oil from his palm to the lobe of the right ear of the person being cleansed, to the thumb of his right hand, and to the big toe of his right foot—on the exact same places where the blood of the reparation offering was applied.",
+      "exegetical_note": "DUAL VERIFIED QUMRAN WITNESSES: Both 4QLev-Numᵃ (4Q23, extant 14:22–34) and 4QLevᵈ (4Q26, extant 14:27–29) are extant here. FIVE OSHB OVERRIDES: All five occurrences of עַל (H5921, ‘upon / on / in’) print ‘forasmuch as.’ Parallel to v. 17, adding explicit noun מְקוֹם (מָקוֹם H4725, ‘place’) in עַל־מְקוֹם דַּם הָאָשָׁם (‘upon the place of the blood of the guilt offering’; Swete LXX ἐπὶ τὸν τόπον τοῦ αἵματος τοῦ τῆς πλημμελίας—the exact wording LXX retrojected back into v. 17!)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "LEV-14-P3",
+      "is_poetry": false,
+      "analytical": "And the remaining-part of the oil that [is] upon [the] palm of the priest he shall put upon [the] head of the one being-cleansed, to make-atonement for him before [the face of] YHWH.",
+      "literary": "And the rest of the oil that is in the priest’s palm he shall put on the head of the one to be cleansed, to make atonement for him before Yahweh.",
+      "dynamic": "The rest of the oil in his palm the priest will put on the head of the person being cleansed to make atonement for him before Yahweh.",
+      "exegetical_note": "DUAL VERIFIED QUMRAN WITNESSES: Both 4QLev-Numᵃ (4Q23, extant 14:22–34) and 4QLevᵈ (4Q26, concluding its first block at 14:27–29) are extant here. Ninth of 11× H3068 tokens (יְהוָה). FOUR OSHB OVERRIDES: All three tokens of עַל (H5921, ‘upon / on / for’) print ‘forasmuch as,’ and רֹאשׁ (H7218, ‘head’) prints ‘Rôsh.’ Mirrors v. 18 closely, substituting purpose infinitive לְכַפֵּר עָלָיו (‘to make atonement for him,’ Piel כָּפַר H3722) for the finite weqatal וְכִפֶּר עָלָיו הַכֹּהֵן in v. 18 (note Swete LXX harmonizes v. 29 back to the finite clause of v. 18: καὶ ἐξιλάσεται περὶ αὐτοῦ ὁ ἱερεύς)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "LEV-14-P3",
+      "is_poetry": false,
+      "analytical": "And he shall offer [do] the one of the turtledoves or of the young-pigeons [sons of the dove], from what his hand can reach [afford],",
+      "literary": "And he shall offer one of the turtledoves or young pigeons, whichever he can afford,",
+      "dynamic": "Then he will offer the turtledoves or the young pigeons that the person can afford—",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:22–34). OSHB OVERRIDE: Conjunction אוֹ (H176, ‘or’) prints erroneous homograph gloss ‘desire.’ Syntactically forms a continuous legal period with v. 31: ‘the one’ (הָאֶחָד) introduces the pair of birds (turtledoves תֹּרִים or young pigeons בְּנֵי הַיּוֹנָה) specified according to the worshiper’s means (מֵאֲשֶׁר תַּשִּׂיג יָדוֹ, Hiphil נָשַׂג H5381), whose dual ritual assignments follow directly in v. 31."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "LEV-14-P3",
+      "is_poetry": false,
+      "analytical": "even what his hand can reach [afford]—the one [as] a sin-offering [purification-offering] and the other [as] a burnt-offering, alongside the grain-offering; and the priest shall make-atonement for the one being-cleansed before [the face of] YHWH.",
+      "literary": "even whichever he can afford—the one for a sin offering and the other for a burnt offering, along with the grain offering; and the priest shall make atonement before Yahweh for the one who is to be cleansed.",
+      "dynamic": "one as a purification offering and the other as a burnt offering, together with the grain offering. In this way the priest will make atonement before Yahweh for the person being cleansed.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:22–34). Tenth of 11× H3068 tokens (יְהוָה). TWO OSHB OVERRIDES: Both occurrences of עַל (H5921, accompaniment ‘alongside / along with’ and ‘for’) print ‘forasmuch as.’ MT’s resumptive opening clause אֵת אֲשֶׁר־תַּשִּׂיג יָדוֹ (‘even what his hand can afford’) reinforces the economic concession of v. 30 before assigning one bird to the locked sin/purification offering (חַטָּאת H2403) and the other to the locked burnt offering (עֹלָה H5930) alongside the one-tenth-ephah grain offering (הַמִּנְחָה H4503). SWETE LXX MINUS: Swete LXX omits the repeated opening phrase אֵת אֲשֶׁר־תַּשִּׂיג יָדוֹ to streamline the syntax across vv. 30–31."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "LEV-14-P3",
+      "is_poetry": false,
+      "analytical": "This [is the] instruction [law] of him in whom [is] an affliction of skin-disease, whose hand cannot reach [afford the full offering] in his purification.”",
+      "literary": "This is the law for a person who has a case of skin disease and cannot afford the offerings for his purification.”",
+      "dynamic": "This is the law for someone who has had an infectious skin disease and cannot afford the regular offerings for purification.”",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:22–34). TWO OSHB OVERRIDES: Locked צָרַעַת (H6883, ‘skin disease’) prints ‘leprosy,’ and בְּטָהֳרָתוֹ (טׇהֳרָה H2893, ‘in his purification’) includes ‘menstruation.’ Formal Priestly subscription (locked תּוֹרָה H8451, ‘instruction / law’; Swete LXX οὗτος ὁ νόμος) closing both the poor-person accommodation (vv. 21–32) and Yahweh’s entire first speech to Moses opened in v. 2. Idiomatic אֲשֶׁר לֹא־תַשִּׂיג יָדוֹ (‘whose hand cannot reach,’ Hiphil נָשַׂג H5381) encapsulates the Torah’s consistent concern that ritual restoration remain accessible to the poor (cf. 5:7, 11; 12:8)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "LEV-14-P4",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses and to Aaron, saying:",
+      "literary": "Then Yahweh spoke to Moses and Aaron:",
+      "dynamic": "Then Yahweh spoke to Moses and Aaron:",
+      "exegetical_note": "Third and final Masoretic paragraph break in Leviticus 14, launching the legislation on fungal mildew in plastered stone houses (vv. 33–53) and the master summary colophon of chs. 13–14 (vv. 54–57). DUAL VERIFIED QUMRAN WITNESSES: Both 4QLev-Numᵃ (4Q23, extant 14:22–34) and 4QLevᵈ (4Q26, strictly extant at 14:33–36) preserve text here! Eleventh and final H3068 token (יְהוָה, ‘YHWH’ / ‘Yahweh’) in Leviticus 14. As in 13:1 (diagnostic inspection), Yahweh addresses BOTH Moses and Aaron because the Aaronic priests personally inspect and adjudicate contaminated houses."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "LEV-14-P4",
+      "is_poetry": false,
+      "analytical": "“When you enter into [the] land of Canaan, which I [am] giving to you for a possession, and I put an affliction of mildew [defiling-affliction] in a house of [the] land of your possession,",
+      "literary": "“When you come into the land of Canaan, which I am giving you for a possession, and I put a case of mildew in a house in the land of your possession,",
+      "dynamic": "“When you enter the land of Canaan, which I am giving you as your own possession, and I place a case of mildew in a house in that land,",
+      "exegetical_note": "DUAL VERIFIED QUMRAN WITNESSES: Both 4QLev-Numᵃ (4Q23, concluding its first ch. 14 block at 14:22–34) and 4QLevᵈ (4Q26, extant 14:33–36) are extant here. THREE CRITICAL OSHB OVERRIDES: Proper name כְּנַעַן (H3667, ‘Canaan’) prints common noun ‘merchant,’ locked צָרַעַת (H6883, ‘mildew [defiling-affliction]’ on masonry/plaster walls, NEVER ‘leprosy’) prints ‘leprosy,’ and בְּבֵית (בַּיִת H1004a, ‘in a house’) prints homograph ‘between’ (H1004b)—a trap recurring on ALL 31 occurrences of בַּיִת across vv. 34–55! Anticipates settled life in stone-and-plaster Canaanite dwellings (contrast wilderness tents in v. 8), framing the land explicitly as Yahweh’s covenant gift (אֲחֻזָּה H272, ‘possession,’ cf. Gen 17:8; 48:4) and attributing even household mildew to Yahweh’s sovereign providence (וְנָתַתִּי, ‘and I put’; note Swete LXX pluralizes ‘in the houses’ ἐν ταῖς οἰκίαις and renders Canaan as τῶν Χαναναίων ‘of the Canaanites’)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "LEV-14-P4",
+      "is_poetry": false,
+      "analytical": "then he to whom the house [belongs] shall come and declare [report] to the priest, saying, ‘Like an affliction [something like an affliction] has appeared to me in the house.’",
+      "literary": "then the one who owns the house shall come and tell the priest, ‘Something like a mark of mildew has appeared to me in my house.’",
+      "dynamic": "the owner of the house must go and report to the priest, ‘Something that looks like mildew has appeared in my house.’",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLevᵈ (4Q26, extant 14:33–36). TWO OSHB OVERRIDES: Both tokens of בַּיִת (H1004a, ‘house’) print ‘between.’ Notice the homeowner’s careful deference to priestly authority: instead of pronouncing a verdict himself, he uses comparative preposition כְּ in כְּנֶגַע נִרְאָה לִי בַּבָּיִת (‘Something like an affliction has appeared to me in the house’; Niphal qatal of רָאָה H7200; Swete LXX Ὥσπερ ἁφὴ ἑώραταί μου ἐν τῇ οἰκίᾳ), leaving official cultic diagnosis solely to the priest."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "LEV-14-P4",
+      "is_poetry": false,
+      "analytical": "And the priest shall command, and they shall clear-out [empty] the house before the priest enters to examine the affliction, so that all that [is] in the house may not become-unclean; and after that [so] the priest shall enter to examine the house.",
+      "literary": "Then the priest shall command that they empty the house before the priest goes in to examine the mark, so that all that is in the house may not become unclean; and afterward the priest shall go in to examine the house.",
+      "dynamic": "The priest must order the house to be emptied before he goes in to inspect the spot, so that nothing inside the house will become ceremonially unclean. Afterward, the priest will go in to examine the house.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLevᵈ (4Q26) concludes its Leviticus 14 coverage here (extant 14:33–36). FIVE OSHB OVERRIDES: All three tokens of בַּיִת (H1004a, ‘house’) print ‘between,’ Piel weqatal וּפִנּוּ (פָּנָה H6437, Piel ‘clear out / empty’; Swete LXX ἀποσκευάσαι ‘clear away furnishings’) prints Qal ‘turn; decline,’ and adverbial כֵּן (H3651, in וְאַחַר כֵּן ‘after that / afterward’) prints ‘forasmuch as.’ Demonstrates pragmatic economic mercy in the purity code: impurity does not attach to the house’s furnishings until the priest formally inspects and declares it suspect, allowing the household to salvage pottery, clothing, and food beforehand. Notice Swete LXX reads τὴν οἰκίαν (‘the house’) where MT first specifies אֶת־הַנֶּגַע (‘the affliction’)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "LEV-14-P4",
+      "is_poetry": false,
+      "analytical": "And he shall examine the affliction, and look, [if] the affliction [is] in [the] walls of the house—greenish or reddish depressions [sunken-streaks]—and their appearance [is] lower [deeper] than the wall,",
+      "literary": "He shall examine the mark, and if the mark is on the walls of the house with greenish or reddish depressions, and they appear to be deeper than the surface of the wall,",
+      "dynamic": "He must inspect the affected area. If the spots on the walls of the house are greenish or reddish depressions that appear to go deeper than the surface of the wall,",
+      "exegetical_note": "TWO OSHB OVERRIDES: הַבַּיִת (H1004a, ‘the house’) prints ‘between,’ and אוֹ (H176, ‘or’) prints ‘desire.’ OT HAPAX LEGOMENON: Feminine plural noun שְׁקַעֲרוּרֹת (H8258, from שָׁקַע ‘sink down’; Swete LXX κοιλάδας ‘hollows’) occurs ONLY here in the entire Hebrew Bible, describing corroded ‘depressions / sunken streaks’ in lime plaster discolored by reduplicated fungal hues יְרַקְרַקֹּת (‘greenish / yellowish-green,’ H3422) or אֲדַמְדַּמֹּת (‘reddish,’ H125)—matching the exact textile mold colors of 13:49! As in skin diagnostics (13:3), apparent depth beneath the wall surface (שָׁפָל מִן־הַקִּיר) indicates invasive fungal decay rather than superficial staining. MAJOR SWETE LXX MINUS: Swete LXX omits אוֹ אֲדַמְדַּמֹּת (‘or reddish’) completely, reading solely κοιλάδας χλωριζούσας (‘greenish hollows’). No verified Qumran scroll covers vv. 37–39."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "LEV-14-P4",
+      "is_poetry": false,
+      "analytical": "then the priest shall go out from the house to [the] entrance [doorway] of the house and shut-up [isolate] the house seven days.",
+      "literary": "then the priest shall go out of the house to the doorway of the house and shut up the house for seven days.",
+      "dynamic": "the priest must leave the house, stand at the doorway, and close the house up for seven days.",
+      "exegetical_note": "THREE OSHB OVERRIDES: All three tokens of בַּיִת (H1004a, ‘house’) print ‘between.’ Applies the identical seven-day diagnostic quarantine verb וְהִסְגִּיר (Hiphil of סָגַר H5462, ‘shut up / isolate’; Swete LXX ἀφοριεῖ, repeating explicit subject ὁ ἱερεύς) used for skin lesions (13:4) and fabrics (13:50), testing whether active moisture-fed fungal growth expands during the week."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "LEV-14-P4",
+      "is_poetry": false,
+      "analytical": "And the priest shall return on the seventh day and examine [it], and look, [if] the affliction has spread in [the] walls of the house,",
+      "literary": "And the priest shall return on the seventh day and examine it; if the mark has spread on the walls of the house,",
+      "dynamic": "On the seventh day the priest must return and inspect it again. If the mildew has spread on the walls of the house,",
+      "exegetical_note": "OSHB OVERRIDE: הַבָּיִת (H1004a, ‘the house’) prints ‘between.’ Qal weqatal וְשָׁב (שׁוּב H7725, ‘return’) brings the priest back on day seven to check whether the fungal mark has spread (Qal qatal פָּשָׂה, H6581, identical diagnostic verb across ch. 13). MAJOR SWETE LXX SCRIBAL ERROR (CODEX VATICANUS B): Swete LXX prints an accidental intrusive negative—καὶ ἰδοὺ οὐ διεχύθη ἡ ἁφή (‘and behold, the mark has NOT spread’!)—directly contradicting the immediate demolition/stone-removal order in v. 40; MT’s positive פָּשָׂה (‘has spread’) is indisputably original."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "LEV-14-P4",
+      "is_poetry": false,
+      "analytical": "then the priest shall command, and they shall pull-out the stones in which the affliction [is], and they shall cast them to outside the city, to an unclean place.",
+      "literary": "then the priest shall command that they tear out the stones in which the mark is and throw them into an unclean place outside the city.",
+      "dynamic": "the priest must order the affected stones to be torn out and dumped in an unclean place outside the city.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, DJD XII) resumes its Leviticus 14 coverage here (strictly extant 14:40–54). Piel weqatal 3cp וְחִלְּצוּ (חָלַץ H2502, ‘pull out / tear out’; Swete LXX ἐξελοῦσιν) and Hiphil 3cp וְהִשְׁלִיכוּ (שָׁלַךְ H7993, ‘cast / throw out’) mandate targeted structural remediation rather than immediate destruction. Notice the settled-land vocabulary shift from wilderness ‘camp’ (מַחֲנֶה, vv. 3, 8) to Canaanite ‘city / town’ (לָעִיר, עִיר H5892), with contaminated debris deposited at a designated ‘unclean place’ (מָקוֹם טָמֵא, cf. 4:12 ‘clean place’ for sacrificial ashes). Note Swete Codex B accidentally drops the relative words before ἔστιν ἡ ἁφή."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "LEV-14-P4",
+      "is_poetry": false,
+      "analytical": "And the house he shall have scraped on [the] inside all around; and they shall pour-out the plaster [dust] which they scraped-off to outside the city, to an unclean place.",
+      "literary": "And he shall have the inside of the house scraped all around, and the plaster that they scrape off they shall dump in an unclean place outside the city.",
+      "dynamic": "He must also have the entire inside of the house scraped down, and the plaster that is scraped off must be dumped in an unclean place outside the city.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:40–54). FOUR CRITICAL OSHB OVERRIDES: (1) Hiphil yiqtol יַקְצִעַ (קָצַע H7106, ‘cause to be scraped / scrape off’; Swete LXX ἀποξύσουσιν ‘they shall scrape off’) prints misleading homograph gloss ‘cornered; set in corners’ (from קָצַע II ‘corner,’ Ezek 46:22)—override strictly to ‘scrape off’! (2) Cognate Hiphil qatal הִקְצוּ (biform קָצָה H7096, ‘which they scraped off’; omitted by Swete LXX) prints unrelated ‘cut off peoples.’ (3–4) Both הַבַּיִת (‘the house’) and adverbial מִבַּיִת (‘from within / on the inside’; Swete LXX ἔσωθεν, matching 16:2; Exod 25:11) come from H1004a and print erroneous ‘between.’ Noun הֶעָפָר (עָפָר H6083, lit. ‘dust / dry earth’) denotes the lime-and-clay wall plaster/mortar (vv. 41, 42, 45)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "LEV-14-P4",
+      "is_poetry": false,
+      "analytical": "And they shall take other stones and bring [them] in place of the stones, and other plaster [mortar] he shall take and plaster the house.",
+      "literary": "Then they shall take other stones and put them in the place of those stones, and he shall take other plaster and replaster the house.",
+      "dynamic": "Then they must take new stones to replace the old ones, and use fresh plaster to replaster the house.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:40–54). OSHB OVERRIDE: הַבָּיִת (H1004a, ‘the house’) prints ‘between.’ Pairs plural workers replacing the masonry (וְלָקְחוּ ... וְהֵבִיאוּ אֶל־תַּחַת הָאֲבָנִים) with impersonal singular יִקַּח וְטָח (טוּחַ H2902, ‘coat / plaster,’ cf. Ezek 13:10–15; Swete LXX levels to plural λήμψονται καὶ ἐξαλείψουσιν). NOTABLE SWETE LXX EXPANSION: Swete LXX renders MT אֲבָנִים אֲחֵרוֹת (‘other stones’) as λίθους ἀπεξυσμένους στερεούς (‘scraped/dressed solid stones’)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "LEV-14-P4",
+      "is_poetry": false,
+      "analytical": "And if the affliction returns and breaks-out [sprouts] in the house after pulling-out the stones, and after scraping the house, and after being-plastered,",
+      "literary": "If the mark returns and breaks out in the house after the stones have been torn out and after the house has been scraped and replastered,",
+      "dynamic": "If the mildew comes back and breaks out in the house after the stones have been torn out and the house has been scraped and replastered,",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:40–54). THREE OSHB OVERRIDES: Both tokens of בַּיִת (H1004a, ‘house’) print ‘between,’ and Hiphil infinitive construct הִקְצוֹת (קָצָה H7096, ‘scraping [off],’ matching v. 41) prints ‘cut off peoples.’ Links three sequential temporal clauses governed by אַחַר / וְאַחֲרֵי: Piel חִלֵּץ (tagged 3ms qatal acting impersonally after אַחַר, ‘after one pulled out the stones’; Swete LXX infinitive μετὰ τὸ ἐξελεῖν), Hiphil infinitive הִקְצוֹת (‘after scraping the house’), and Niphal infinitive הִטּוֹחַ (טוּחַ H2902, ‘after being plastered’). Verb פָּרַח (H6524, ‘bud / sprout / break out’) echoes textile mold resurgence in 13:57."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "LEV-14-P4",
+      "is_poetry": false,
+      "analytical": "then the priest shall come and examine [it], and look, [if] the affliction has spread in the house, a malignant [destructive] mildew it [is] in the house; unclean it [is].",
+      "literary": "then the priest shall come and examine it. If the mark has spread in the house, it is a destructive mildew in the house; it is unclean.",
+      "dynamic": "the priest must come and inspect it. If the mildew has spread in the house, it is a destructive mildew in the house, and the house is unclean.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:40–54). SOLE PENTATEUCHAL QERE PERPETUUM הִוא IN LEVITICUS 14 (14:44#10: written consonantal הוא, pointed הִוא for 3fs agreeing with feminine צָרַעַת, followed immediately by masculine הוּא agreeing with masculine בַּיִת ‘the house is unclean’!). FOUR CRITICAL OSHB OVERRIDES: Both tokens of בַּבָּיִת (H1004a, ‘in the house’) print ‘between,’ locked צָרַעַת (H6883, ‘mildew’) prints ‘leprosy,’ and Hiphil feminine participle מַמְאֶרֶת (מָאַר H3992, ‘malignant / destructive’; Swete LXX ἔμμονος ‘persistent’) prints ‘excite hostility.’ Harmonizes locked phrase צָרַעַת מַמְאֶרֶת (‘malignant [destructive] mildew’ / ‘destructive mildew’) verbatim with its only other Leviticus occurrences at 13:51–52."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "LEV-14-P4",
+      "is_poetry": false,
+      "analytical": "And he shall tear-down the house—its stones and its timber and all [the] plaster [dust] of the house—and he shall bring [them] out to outside the city, to an unclean place.",
+      "literary": "He shall tear down the house—its stones, its timber, and all the plaster of the house—and carry them outside the city to an unclean place.",
+      "dynamic": "The house must be torn down—its stones, its timber, and all its plaster—and carried outside the city to an unclean place.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:40–54). TWO OSHB OVERRIDES: Both tokens of בַּיִת (H1004a, ‘house’) print ‘between.’ Just as incurable fabric mildew demands incineration (13:52, 57), persistent structural fungal rot demands total demolition (Qal weqatal וְנָתַץ, נָתַץ H5422, ‘pull down / tear down,’ impersonal 3ms—pluralized in Swete LXX καθελοῦσιν ... ἐξοίσουσιν) of masonry (אֲבָנָיו), wooden roof beams/lintels (עֵצָיו, H6086), and lime mortar (עֲפַר הַבָּיִת), removing the contaminated rubble outside the city. Note Swete LXX reverses MT’s order to ‘its timber and its stones’ (τὰ ξύλα αὐτῆς καὶ τοὺς λίθους αὐτῆς)."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "LEV-14-P4",
+      "is_poetry": false,
+      "analytical": "Moreover, the one entering into the house all [the] days of his shutting it up shall be unclean until the evening.",
+      "literary": "Anyone who enters the house while it is shut up shall be unclean until the evening.",
+      "dynamic": "Furthermore, anyone who enters the house at any time while it is closed up will be ceremonially unclean until evening.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:40–54). OSHB OVERRIDE: הַבַּיִת (H1004a, ‘the house’) prints ‘between.’ Idiomatic construct chain כָּל־יְמֵי הִסְגִּיר אֹתוֹ (lit. ‘all the days of [the priest’s] shutting it up,’ Hiphil of סָגַר H5462 functioning as a nominalized clause; Swete LXX passive πάσας τὰς ἡμέρας ἃς ἀφωρισμένη ἐστίν) imposes light evening-level uncleanness (יִטְמָא עַד־הָעָרֶב) for brief entry into a quarantined building, contrasting with the heavier laundry requirement for prolonged stays in v. 47."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "LEV-14-P4",
+      "is_poetry": false,
+      "analytical": "And the one lying-down [sleeping] in the house shall wash his garments, and the one eating in the house shall wash his garments.",
+      "literary": "And whoever sleeps in the house shall wash his clothes, and whoever eats in the house shall wash his clothes.",
+      "dynamic": "Anyone who sleeps in the house must wash his clothes, and anyone who eats in the house must wash his clothes.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:40–54). FOUR OSHB OVERRIDES: Both tokens of בַּבַּיִת (H1004a, ‘in the house’) print ‘between,’ and both tokens of יְכַבֵּס (כָּבַס H3526, ‘wash [clothes]’) print ‘highway of fuller’s.’ Lying down/sleeping (הַשֹּׁכֵב, שָׁכַב H7901) or sharing a meal (הָאֹכֵל, אָכַל H398) inside a quarantined house requires laundering one’s clothes (implying also evening impurity from v. 46). MAJOR SWETE LXX DOUBLE EXPANSION: Swete LXX explicitly appends καὶ ἀκάθαρτος ἔσται ἕως ἑσπέρας (‘and shall be unclean until evening’) TWICE—after both the sleeping clause and the eating clause—harmonizing overtly with v. 46 and ch. 15."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "LEV-14-P5",
+      "is_poetry": false,
+      "analytical": "But if entering the priest enters and examines [it], and look, the affliction has not spread in the house after being-plastered [as to] the house, then the priest shall pronounce the house clean, for the affliction has been healed.",
+      "literary": "But if the priest comes and inspects it, and the mark has not spread in the house after the house was replastered, then the priest shall pronounce the house clean, for the mark is healed.",
+      "dynamic": "However, if the priest comes back to inspect it and sees that the mildew has not spread in the house after it was replastered, he must declare the house clean, because the mildew is gone.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:40–54). THREE OSHB OVERRIDES: All three tokens of בַּיִת (H1004a, ‘house’) print ‘between.’ Opens Pericope 5 (vv. 48–57, house purification and master colophon) with emphatic infinitive absolute + finite verb בֹּא יָבֹא (‘entering he enters / indeed comes’; Swete LXX παραγενόμενος εἰσέλθῃ; note Swete LXX also doubles the negation οὐ διαχύσει οὐ διαχεῖται). Impersonal Niphal infinitive construct הִטֹּחַ (טוּחַ H2902) governs definite accusative אֶת־הַבָּיִת (‘after the house was replastered,’ same passive-plus-accusative syntax as 13:55–56). Remarkably, Niphal נִרְפָּא הַנָּגַע (‘the affliction has been healed,’ רָפָא H7495) uses the exact medical verb applied to healed human skin in 14:3, showing the deep conceptual unity between person and dwelling in Leviticus."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "LEV-14-P5",
+      "is_poetry": false,
+      "analytical": "And he shall take, to purify [decontaminate] the house, two birds, and cedar-wood, and scarlet of crimson-worm [scarlet yarn], and hyssop;",
+      "literary": "To purify the house he shall take two birds, cedarwood, scarlet yarn, and hyssop,",
+      "dynamic": "To purify the house, he must take two birds, cedarwood, scarlet yarn, and hyssop.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:40–54). TWO CRITICAL OSHB OVERRIDES: (1) Privative Piel infinitive construct לְחַטֵּא (חָטָא H2398, ‘to purify / decontaminate / purge of impurity’; Swete LXX ἀφαγνίσαι; identical privative Piel as 8:15 ‘purified the altar’ and v. 52) prints Qal gloss ‘miss; go wrong; sin’—confirming once again that חָטָא/חַטָּאת in Priestly ritual denotes cultic decontamination rather than moral guilt (an inanimate stone house cannot commit moral sin!). (2) הַבַּיִת (H1004a, ‘the house’) prints ‘between.’ MAJOR SWETE LXX HARMONIZATION: Where MT writes simply שְׁתֵּי צִפֳּרִים (‘two birds’), Swete LXX expands to δύο ὀρνίθια ζῶντα καθαρά (‘two live clean birds’), harmonizing verbatim with 14:4."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "LEV-14-P5",
+      "is_poetry": false,
+      "analytical": "and he shall slaughter the one bird into an earthenware vessel over living [running] water,",
+      "literary": "and he shall slaughter one of the birds over an earthenware vessel containing running water,",
+      "dynamic": "He will slaughter one of the birds over a clay pot holding fresh running water.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:40–54). TWO OSHB OVERRIDES: עַל (H5921, ‘over’) prints ‘forasmuch as,’ and חַיִּים (חַי H2416, ‘living / running [water]’) prints ‘kinsfolk.’ Mirrors the human outside-camp ritual of v. 5 virtually word for word, applying the same blood-and-running-water cleansing medium to the restored home."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "LEV-14-P5",
+      "is_poetry": false,
+      "analytical": "and he shall take the cedar-wood, and the hyssop, and the scarlet of crimson-worm [scarlet yarn], and the live bird, and dip them in [the] blood of the slaughtered bird and in the living [running] water, and sprinkle toward [on] the house seven times.",
+      "literary": "and he shall take the cedarwood, the hyssop, the scarlet yarn, and the live bird, and dip them in the blood of the slaughtered bird and in the running water, and sprinkle the house seven times.",
+      "dynamic": "Then he will take the cedarwood, the hyssop, the scarlet yarn, and the live bird, dip them into the blood of the slaughtered bird and the running water, and sprinkle the house seven times.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:40–54). FOUR OSHB OVERRIDES: Both tokens of חַי (H2416, הַחַיָּה ‘live’ and הַחַיִּים ‘living/running’) print ‘kinsfolk,’ Hiphil weqatal וְהִזָּה (נָזָה H5137, ‘sprinkle’) prints ‘spring; leap,’ and הַבַּיִת (H1004a, ‘the house’) prints ‘between.’ Preserves MT’s exact item order here (cedarwood, hyssop, scarlet yarn, live bird—reversing hyssop before scarlet yarn relative to vv. 4, 6, 49; echoed in v. 52). SWETE LXX HARMONIZATION: Swete LXX reorders MT’s list back to ‘cedarwood, scarlet yarn, hyssop, live bird’ (matching vv. 4, 6, 49) and renders וּבַמַּיִם הַחַיִּים (‘and in the running water’) as ἐφ᾽ ὕδατι ζῶντι (‘over running water,’ matching v. 6)."
+    },
+    {
+      "verse": 52,
+      "pericope_id": "LEV-14-P5",
+      "is_poetry": false,
+      "analytical": "Thus he shall purify [decontaminate] the house with [the] blood of the bird, and with the living [running] water, and with the live bird, and with the cedar-wood, and with the hyssop, and with the scarlet of crimson-worm [scarlet yarn].",
+      "literary": "Thus he shall purify the house with the blood of the bird, and with the running water, and with the live bird, and with the cedarwood, and with the hyssop, and with the scarlet yarn.",
+      "dynamic": "In this way he will purify the house using the bird’s blood, the running water, the live bird, the cedarwood, the hyssop, and the scarlet yarn.",
+      "exegetical_note": "DUAL VERIFIED QUMRAN WITNESSES: Both 4QLev-Numᵃ (4Q23, extant 14:40–54) and 11QpaleoLevᵃ (11Q1, Paleo-Hebrew, extant at 14:52, 54–55, 57) preserve text here! FOUR CRITICAL OSHB OVERRIDES: Privative Piel weqatal וְחִטֵּא (חָטָא H2398, ‘purify / decontaminate’; Swete LXX ἀφαγνιεῖ) prints Qal ‘sin,’ הַבַּיִת (H1004a, ‘the house’) prints ‘between,’ and both tokens of חַי (H2416, ‘living/running’ and ‘live’) print ‘kinsfolk.’ Recounts all six instrumental media (prefixed with sixfold בְּ) uniting blood, fresh water, living flight, incorruptible cedar, hyssop, and crimson dye. Minor Swete Codex B curiosity: LXX prints an orphaned article τοῦ after τοῦ ὀρνιθίου (τοῦ ὀρνιθίου τοῦ καὶ ἐν τῷ ὕδατι), likely a trace of an omitted participle ἐσφαγμένου (‘slaughtered’)."
+    },
+    {
+      "verse": 53,
+      "pericope_id": "LEV-14-P5",
+      "is_poetry": false,
+      "analytical": "And he shall send-away the live bird to outside the city, to [the] face of the open-field; thus he shall make-atonement for the house, and it shall be clean.",
+      "literary": "And he shall let the live bird go outside the city into the open field. So he shall make atonement for the house, and it shall be clean.",
+      "dynamic": "Then he will release the live bird outside the city into the open countryside. In this way he will make atonement for the house, and it will be clean.",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 4QLev-Numᵃ (4Q23, extant 14:40–54). THREE OSHB OVERRIDES: הַחַיָּה (H2416, ‘live’) prints ‘kinsfolk,’ עַל (H5921, ‘for’) prints ‘forasmuch as,’ and הַבַּיִת (H1004a, ‘the house’) prints ‘between.’ Mirrors the open-field bird release of v. 7 (וְשִׁלַּח ... אֶל־מִחוּץ לָעִיר אֶל־פְּנֵי הַשָּׂדֶה) and concludes with locked Piel וְכִפֶּר עַל־הַבַּיִת וְטָהֵר (‘and he shall make atonement for the house, and it shall be clean,’ כָּפַר H3722). Applying כִּפֶּר directly to a stone dwelling confirms its foundational Priestly sense of ritual purging/decontamination (cf. 8:15; 16:16, 20, 33). Because a house is not a personal worshiper, no eighth-day sanctuary sacrifices follow."
+    },
+    {
+      "verse": 54,
+      "pericope_id": "LEV-14-P5",
+      "is_poetry": false,
+      "analytical": "This [is] the instruction [law] for every affliction of skin-disease and for the scalp-infection,",
+      "literary": "This is the law for any case of skin disease and for an itch,",
+      "dynamic": "This is the law for every kind of infectious skin disease and for a scalp or beard infection,",
+      "exegetical_note": "DUAL VERIFIED QUMRAN WITNESSES: Both 4QLev-Numᵃ (4Q23, concluding its ch. 14 coverage at 14:40–54) and 11QpaleoLevᵃ (11Q1, Paleo-Hebrew, extant at 14:54–55, 57) are extant here! OSHB OVERRIDE: הַצָּרַעַת (H6883, ‘skin disease’) prints ‘leprosy.’ Launches the stately four-verse master colophon (vv. 54–57) summarizing BOTH Leviticus 13 and Leviticus 14 as one unified priestly manual (locked תּוֹרָה H8451, ‘instruction / law’; Swete LXX Οὗτος ὁ νόμος). Harmonizes locked נֶתֶק (H5424, 14th and final OT occurrence—13× in 13:30–37 plus here; Swete LXX θραύσματος) verbatim with ch. 13 as ‘scalp-infection’ (OAV) / ‘itch’ (OLV) / ‘scalp or beard infection’ (ODV)."
+    },
+    {
+      "verse": 55,
+      "pericope_id": "LEV-14-P5",
+      "is_poetry": false,
+      "analytical": "and for mildew of a garment and of a house,",
+      "literary": "for mildew in a garment or in a house,",
+      "dynamic": "for mildew in clothing or in a house,",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 11QpaleoLevᵃ (11Q1, extant 14:54–55). TWO CRITICAL OSHB OVERRIDES in this ultra-concise 3-token verse: locked צָרַעַת (H6883, ‘mildew,’ covering textiles in 13:47–59 and masonry walls in 14:33–53) prints ‘leprosy,’ and וְלַבָּיִת (בַּיִת H1004a, ‘and for a house’) prints ‘between.’ Summarizes the two non-human fungal domains of chs. 13–14 with strict word-count economy matching the 3-token Hebrew original."
+    },
+    {
+      "verse": 56,
+      "pericope_id": "LEV-14-P5",
+      "is_poetry": false,
+      "analytical": "and for a swelling, for an eruption, and for a bright-spot,",
+      "literary": "and for a swelling, an eruption, or a bright spot,",
+      "dynamic": "and for a swelling, a rash, or a bright spot,",
+      "exegetical_note": "Ultra-concise 3-token verse recapitulating verbatim the exact opening triad of human skin symptoms from 13:2 (creating a grand literary inclusio framing all 116 verses of Leviticus 13–14!): שְׂאֵת (H7613, ‘swelling’; Swete LXX οὐλῆς), סַפַּחַת (H5597, ‘eruption / rash’; LXX σημασίας), and בַּהֶרֶת (H934, ‘bright spot’; LXX τοῦ αὐγάζοντος). No verified Qumran manuscript preserves v. 56 (11Q1 preserves vv. 54–55 and 57)."
+    },
+    {
+      "verse": 57,
+      "pericope_id": "LEV-14-P5",
+      "is_poetry": false,
+      "analytical": "to teach [direct] on [the] day of the unclean and on [the] day of the clean; this [is the] instruction [law] of skin-disease [and mildew].”",
+      "literary": "to teach when something is unclean and when it is clean. This is the law for skin disease and mildew.”",
+      "dynamic": "to determine when something is unclean and when it is clean. This is the law concerning infectious skin diseases and mildew.”",
+      "exegetical_note": "VERIFIED QUMRAN WITNESS: 11QpaleoLevᵃ (11Q1, Paleo-Hebrew, extant at 14:57). TWO CRITICAL OSHB OVERRIDES: (1) Hiphil infinitive construct לְהוֹרֹת (יָרָה H3384b, ‘to teach / instruct / direct’; Swete LXX τοῦ ἐξηγήσασθαι ‘to expound/determine’) prints erroneous homograph gloss ‘shoot; pour; shoot with arrows’ (H3384a)! Crucially, Hebrew יָרָה (‘teach’) is the exact verbal root of תּוֹרָה (‘instruction / law,’ H8451) standing six words later—framing the closing line in unmistakable Priestly paronomasia fulfilling Aaron’s pedagogical mandate in 10:10–11. (2) Locked צָרַעַת (H6883, summarizing both human skin disease and fabric/house mildew across chs. 13–14) prints ‘leprosy.’ Idiomatic בְּיוֹם הַטָּמֵא וּבְיוֹם הַטָּהֹר (lit. ‘on the day of the unclean and on the day of the clean’; Swete LXX ᾗ ἡμέρᾳ ἀκάθαρτον καὶ ᾗ ἡμέρᾳ καθαρισθήσεται) means determining when a condition is unclean and when it is clean. Closes Yahweh’s second direct speech opened in v. 34."
+    }
+  ]
+}

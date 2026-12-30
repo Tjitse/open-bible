@@ -1,0 +1,167 @@
+{
+  "book_code": "1SA",
+  "book_name": "1 Samuel",
+  "chapter": 21,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1SA-21-P1",
+      "title": "David Receives Holy Bread and Goliath’s Sword at Nob",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "1SA-21-P2",
+      "title": "David Feigns Madness Before Achish of Gath",
+      "start_verse": 11,
+      "end_verse": 16
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1SA-21-P1",
+      "is_poetry": false,
+      "analytical": "And he rose and departed, and Jonathan went [into] the city.",
+      "literary": "Then David rose and departed, and Jonathan went back into the city.",
+      "dynamic": "Then David got up and left, while Jonathan returned to the city.",
+      "exegetical_note": "WLC paragraph start (MT 21:1 = EV 20:42b / Greek 20:43). CHAPTER 21 AUDIT, CRITICAL 1-VERSE SWETE VERSIFICATION SHIFT & VERIFIED QUMRAN BOUNDS: 16 strictly prose verses (0 poetic verses, 0 line breaks—including prose victory refrain 21:12), 282 WLC tokens, strictly 2× H3068 (יְהוָה: vv. 7, 8; YHWH in OAV, Yahweh in OLV/ODV), 0× H430 (אֱלֹהִים), 2 Masoretic Ketiv/Qere verses / 3 pairs (double K/Q at v. 12 + v. 14), and 3 WLC paragraph starts (vv. 1, 6, 10). CRITICAL VERSIFICATION & SWETE LXX SHIFT: Because MT assigns this brief parting sentence to 21:1 while English Bibles and Swete LXX attach it to the end of ch. 20 (EV 20:42b / LXX 20:43), MT 21:2–16 corresponds to EV 21:1–15, and Swete LXX numbers MT 21:2–16 as 21:1–15 (so Swete 21:15 corresponds to MT 21:16, and Greek does NOT omit MT 21:16!). Every Swete citation across ch. 21 below uses Swete’s printed verse numbering aligned accurately to MT. STRICT DSS BOUNDS: Only 4QSamᵇ (4Q52, DJD XVII, c. 250 BCE) survives in ch. 21, strictly at vv. 1–2 and vv. 4–9 (v. 3 and vv. 10–16 are lacunose); 4QSamᵃ (4Q51) is completely absent from ch. 21! Overrides automated gloss trap ‘Leb Qamay’ on וַיָּקָם (קוּם H6965)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1SA-21-P1",
+      "is_poetry": false,
+      "analytical": "And David came to-Nob to Ahimelech the priest; and Ahimelech trembled to meet David, and he said to him, “Why [are] you by yourself, and no man [is] with you?”",
+      "literary": "David arrived at Nob, coming to Ahimelech the priest; Ahimelech met him trembling and asked, “Why do you come alone, with no one at your side?”",
+      "dynamic": "David went to the priestly town of Nob to see Ahimelech the priest. Ahimelech came out trembling to meet him and asked, “Why are you completely alone, with no one else with you?”",
+      "exegetical_note": "EV 21:1; extant in 4QSamᵇ (4Q52, DJD XVII). CRITICAL OSHB MORPHOLOGICAL OVERRIDE: Closing prepositional suffix אִתָּךְ (‘with you,’ spoken by Ahimelech to male David) is a pausal 2ms form mis-tagged HR/Sp2fs (feminine singular) in OSHB; primary tiers render masculine singular accurately. Also overrides legacy gloss ‘thou’ on אַתָּה (H859). Nob (נֹב, with directional-he נֹבֶה; Swete LXX Νόμβα at 21:1) was the priestly sanctuary settlement just north of Jerusalem where the descendants of Eli ministered after Shiloh’s fall (22:11, 19). Ahimelech (אֲחִימֶלֶךְ, rendered Ἀβιμέλεχ ‘Abimelech’ in Swete LXX) trembles (וַיֶּחֱרַד, חָרַד H2729) because a royal commander arriving unescorted signaled political crisis. NEW TESTAMENT CROSS-REFERENCE: In Mark 2:25–26 (cf. Matt 12:3–4; Luke 6:3–4), Jesus cites this Nob episode ‘in the time of Abiathar the high priest’—naming Ahimelech’s son Abiathar (22:20), who escaped the Nob massacre and became David’s famous lifelong high priest (note also that the two names alternate in 2 Sam 8:17; 1 Chr 18:16)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1SA-21-P1",
+      "is_poetry": false,
+      "analytical": "And David said to Ahimelech the priest, “The king commanded me a matter and said to me, ‘Let not a man know anything [of] the matter about which I [am] sending you and which I have commanded you’; and the young-men I have directed to [a] place of such-and-such [unnamed].",
+      "literary": "David answered Ahimelech the priest, “The king has assigned me a task and ordered me, ‘No one must know a thing concerning the errand on which I send you or the charge I give you.’ As for my young men, I have arranged to meet them at a certain undisclosed spot.",
+      "dynamic": "David answered Ahimelech the priest, “The king has sent me on a secret mission and ordered me, ‘Make sure no one finds out anything about the task I am sending you to do or the orders I have given you.’ As for my men, I arranged to meet them at a specific location.",
+      "exegetical_note": "EV 21:2 (note 4QSamᵇ is lacunose at v. 3, resuming at v. 4). Rare Poel verb יוֹדַעְתִּי (‘I have directed/appointed,’ יָדַע H3045, tagged HVmp1cs) pairs with the fixed Hebrew placeholder idiom פְּלֹנִי אַלְמוֹנִי (‘such-and-such [an unnamed] place,’ H6423 + H492, cf. Ruth 4:1; 2 Kgs 6:8). Swete LXX (Swete LXX 21:2) supplies a double rendering of this idiom: ἐν τῷ τόπῳ τῷ λεγομένῳ Θεοῦ πίστις, Φελλανεὶ Μαεμωνεί (‘in the place called God’s Faithfulness, Phellanei Maemonei’). David’s fabrication about a secret royal errand later proves fatal to Nob (22:11–19, 22)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1SA-21-P1",
+      "is_poetry": false,
+      "analytical": "And now, what is-there under your hand? Give five [loaves of] bread into my hand, or whatever is found.”",
+      "literary": "What provisions do you have available? Hand me five loaves of bread, or whatever else is to be found.”",
+      "dynamic": "Now, what food do you have on hand? Please give me five loaves of bread, or whatever else is available.”",
+      "exegetical_note": "EV 21:3; 4QSamᵇ (4Q52) resumes here (extant across 21:4–9). Idiomatic תַּחַת־יָדְךָ (literally ‘under your hand’ = ‘available / at your disposal’) and elliptic numeral חֲמִשָּׁה־לֶחֶם (‘five [loaves of] bread,’ with ‘loaves’ understood, cf. 10:4; Swete LXX 21:3 renders πέντε ἄρτοι ‘five loaves’) pair with Niphal participle הַנִּמְצָא (‘what is found / on hand,’ מָצָא H4672)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1SA-21-P1",
+      "is_poetry": false,
+      "analytical": "And the priest answered David and said, “There-is no common bread under my hand, except holy bread there-is—if the young-men have kept-themselves at-least from woman.”",
+      "literary": "The priest replied to David, “No ordinary bread is at my disposal, only consecrated bread—so long as your young men have abstained from women.”",
+      "dynamic": "The priest replied to David, “I have no ordinary bread here, only consecrated bread—and you may have it only if your men have refrained from sexual relations with women.”",
+      "exegetical_note": "EV 21:4; 4QSamᵇ (4Q52) extant. Sharp priestly contrast between לֶחֶם חֹל (‘common/profane bread,’ חֹל H2455; Swete LXX 21:4 ἄρτοι βέβηλοι) and locked לֶחֶם קֹדֶשׁ (‘holy/consecrated bread,’ קֹדֶשׁ H6944; ἄρτοι ἅγιοι). Ahimelech invokes the standard Israelite ritual-purity rule regarding seminal emission (Exod 19:15; Lev 15:18; Deut 23:10–11; 2 Sam 11:11), treating David’s alleged military mission as consecrated holy-war service. Swete LXX adds an explicit apodosis καὶ φάγεται (‘then he may eat’) at the close."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1SA-21-P1",
+      "is_poetry": false,
+      "analytical": "And David answered the priest and said to him, “Surely women have been kept-back from us as yesterday [and] three-days-ago when I went-out; and [the] vessels [gear] of the young-men were holy, even-though it [is] a common journey—and how-much-more today will it be holy in the vessel!”",
+      "literary": "David answered the priest and said to him, “Indeed, women have been kept from us as always whenever I set out; the gear of the young men is consecrated even on an ordinary journey, and how much more today will their gear be consecrated!”",
+      "dynamic": "David assured the priest, “Yes, we have stayed away from women for the past three days, just as we always do when I go out on a campaign. My men keep themselves ritually pure even on an ordinary mission, so they are certainly pure today!”",
+      "exegetical_note": "WLC paragraph start (EV 21:5; 4QSamᵇ extant). Note that וְאַף כִּי (‘and how much more!’) here genuinely uses the adverbial particle אַף (H637, tagged HC/D — not H639 ‘anger’). Temporal idiom כִּתְמוֹל שִׁלְשֹׁם (‘as yesterday and the third day ago,’ H8543 + H8032) denotes either ‘for the last three days’ or ‘as always before.’ Noun כְּלִי (‘vessel / gear / equipment,’ H3627, twice: כְלֵי־הַנְּעָרִים and בַּכֶּלִי) is interpreted either concretely as the soldiers’ packs/weapons/garments (which had to stay clean to carry holy bread; Swete LXX 21:5 τὰ σκεύη μου) or euphemistically as the men’s bodies (cf. 1 Thess 4:4). David argues a fortiori (וְאַף כִּי): if his men observe purity even on a common mission (דֶּרֶךְ חֹל), all the more so today."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1SA-21-P1",
+      "is_poetry": false,
+      "analytical": "So the priest gave to him holy [bread], for there was no bread there except [the] bread of the Presence [face], which had been removed from before YHWH to put hot bread on [the] day it was taken-away.",
+      "literary": "So the priest handed over the consecrated bread, since no other bread remained besides the bread of the Presence, newly lifted from before Yahweh to make room for warm loaves that very day.",
+      "dynamic": "So the priest gave him the consecrated bread, because the only bread available was the bread of the Presence, which had just been removed from before Yahweh to be replaced with freshly baked loaves.",
+      "exegetical_note": "EV 21:6; 4QSamᵇ (4Q52) extant. Contains H3068 #1 of 2 in ch. 21 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Technical sanctuary phrase לֶחֶם הַפָּנִים (literally ‘bread of the face/Presence,’ Exod 25:30; Lev 24:5–9; Swete LXX 21:6 uses both ἄρτοι τῆς προθέσεως ‘loaves of presentation’ and ἄρτοι τοῦ προσώπου ‘loaves of the face’). Twelve freshly baked loaves (‘hot bread,’ לֶחֶם חֹם) were set on the golden table every Sabbath, and the removed loaves were reserved strictly for Aaron’s priestly sons (Lev 24:9)—making Ahimelech’s mercy in feeding starving fugitives the exact precedent Jesus cites in Matt 12:3–4, Mark 2:25–26, and Luke 6:3–4 to show that human need and covenant mercy stand above ceremonial restriction."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1SA-21-P1",
+      "is_poetry": false,
+      "analytical": "Now there [was] a man from [the] servants of Saul on that day, detained before YHWH, and his name [was] Doeg the Edomite, chief [mightiest] of the herdsmen who [belonged] to Saul.",
+      "literary": "One of Saul’s officials happened to be detained before Yahweh that day—an Edomite named Doeg, who stood foremost among Saul’s herdsmen.",
+      "dynamic": "Now one of Saul’s officials happened to be there at the sanctuary that day, detained before Yahweh for a ritual obligation. His name was Doeg the Edomite, the head of Saul’s herdsmen.",
+      "exegetical_note": "EV 21:7; 4QSamᵇ (4Q52) extant. Contains H3068 #2 of 2 in ch. 21 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Ominous narrative parenthesis planting the seed of Nob’s destruction (22:9–19; Ps 52 title). Niphal participle נֶעְצָר לִפְנֵי יְהוָה (‘detained/held before Yahweh,’ עָצַר H6113) probably refers to a vow, ritual quarantine, or Sabbath observance at the sanctuary; Swete LXX (21:7) double-renders both Greek συνεχόμενος and a Hebrew transliteration Νεεσσαράν! Notice two notable Swete divergences: (1) Δωὴκ ὁ Σύρος (‘Doeg the Syrian/Aramean,’ graphic ד/ר interchange ארמי for MT הָאֲדֹמִי ‘the Edomite,’ repeated in ch. 22); (2) νέμων τὰς ἡμιόνους (‘tending the mules’) for MT אַבִּיר הָרֹעִים (‘chief/mightiest of the herdsmen,’ אַבִּיר H47 + רֹעֶה H7473)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1SA-21-P1",
+      "is_poetry": false,
+      "analytical": "And David said to Ahimelech, “And is there not here under your hand a spear or a sword? For neither my sword nor my weapons [gear] did I take in my hand, because [the] matter of the king was urgent.”",
+      "literary": "Then David asked Ahimelech, “Is there no spear or sword anywhere at hand? I took neither my blade nor my gear with me, so pressing was the king’s errand.”",
+      "dynamic": "David also asked Ahimelech, “Do you happen to have a spear or a sword here? I did not bring my own sword or any other weapons with me, because the king’s mission was so urgent.”",
+      "exegetical_note": "EV 21:8; final extant verse of 4QSamᵇ (4Q52, DJD XVII) in ch. 21 (vv. 10–16 have no surviving Qumran witness). Rare interrogative negative וְאִין (‘and is there not?’, H371, hapax orthographic variant of אֵין/הַאֵין; Swete LXX 21:8 renders Ἴδε εἰ ἔστιν ‘See if there is’). Passive participle נָחוּץ (‘pressed/urgent,’ נָחַץ H5169, biblical hapax; Swete κατὰ σπουδήν) deepens David’s cover story."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1SA-21-P1",
+      "is_poetry": false,
+      "analytical": "And the priest said, “The sword of Goliath the Philistine, whom you struck-down in [the] Valley of Elah—behold, it [is] wrapped in the cloth behind the ephod! If you will take it for yourself, take [it], for there-is no other besides it here.” And David said, “There-is none like it; give it to me!”",
+      "literary": "The priest answered, “The sword of Goliath the Philistine—whom you felled in the Valley of Elah—lies wrapped inside a cloak behind the ephod. Should you wish to claim it, take it; nothing else is kept here.” David said, “Nothing matches it; hand it to me.”",
+      "dynamic": "The priest answered, “The sword of Goliath the Philistine, whom you killed in the Valley of Elah, is right here, wrapped in a cloth behind the ephod. If you want it, take it—it is the only weapon here.” “Nothing else comes close!” David exclaimed. “Give it to me.”",
+      "exegetical_note": "WLC paragraph start (EV 21:9). Strictly locks אֵפוֹד (‘ephod,’ H646) across all three tiers—here the sacred priestly garment/divinatory object housed at Nob (later carried to David by Abiathar in 23:6, 9; note Swete LXX 21:9 omits ‘behind the ephod’!). Qal passive participle לוּטָה (‘wrapped,’ לוּט H3874; Swete ἐνειλημένη) confirms Goliath’s trophy sword (17:51, 54) was dedicated and stored at the sanctuary. Dramatic irony intensifies in v. 11: David immediately flees into Goliath’s own hometown of Gath carrying Goliath’s sword!"
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1SA-21-P2",
+      "is_poetry": false,
+      "analytical": "And David rose and fled on that day from before [the face of] Saul, and he came to Achish, king of Gath.",
+      "literary": "That day David rose and fled from Saul, and he went to Achish, king of Gath.",
+      "dynamic": "So David fled from Saul that very day and went to King Achish of Gath.",
+      "exegetical_note": "EV 21:10. Overrides automated gloss trap ‘Leb Qamay’ on וַיָּקָם (קוּם H6965). Swete LXX (21:10) inserts καὶ ἔδωκεν αὐτὴν αὐτῷ (‘and he gave it to him’) before David’s departure and renders Achish as Ἀγχοὺς (‘Anchous’). Gath (גַּת) was one of the five Philistine pentapolis cities and the hometown of Goliath (17:4), making David’s desperate bid for political asylum there extraordinarily perilous."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1SA-21-P2",
+      "is_poetry": false,
+      "analytical": "And [the] servants of Achish said to him, “Is not this David, king of the land? Was it not to this [man] that they sang-in-response in the dances, saying, ‘Saul has struck-down his thousands, and David his ten-thousands’?”",
+      "literary": "Achish’s officials said to him, “Is this not David, king of that land? Was it not of him that they sang in the dances, ‘Saul has felled his thousands, and David his ten thousands’?”",
+      "dynamic": "But Achish’s officials asked him, “Is this not David, the king of his country? Is he not the one they celebrated in their dances, singing, ‘Saul has cut down his thousands, and David his tens of thousands’?”",
+      "exegetical_note": "EV 21:11. DOUBLE MASORETIC KETIV/QERE (both pairs inside the victory refrain quoted from 18:7): Pair 1: Ketiv באלפו (singular/defective) vs. Qere בַּאֲלָפָיו (plural ‘his thousands,’ אֶלֶף H505); Pair 2: Ketiv ברבבתו (singular/defective) vs. Qere בְּרִבְבֹתָיו (plural ‘his ten thousands,’ רְבָבָה H7233); primary tiers follow Qere on both pairs. Locked as prose narration since it is embedded within spoken prose dialogue (contrast poetic 18:7; repeated in prose at 29:5). Notably, Swete LXX (21:11) preserves this quotation verbatim (Ἐπάταξεν Σαοὺλ ἐν χιλιάσιν αὐτοῦ, καὶ Δαυεὶδ ἐν μυριάσιν αὐτοῦ). Remarkable dramatic irony: even Philistine courtiers already recognize David as מֶלֶךְ הָאָרֶץ (‘king of the land’)!"
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1SA-21-P2",
+      "is_poetry": false,
+      "analytical": "And David laid [placed] these words in his heart, and he feared exceedingly from before [the face of] Achish, king of Gath.",
+      "literary": "David laid those words deep in his heart and grew terribly afraid of King Achish of Gath.",
+      "dynamic": "David took their words to heart and became terrified of King Achish of Gath.",
+      "exegetical_note": "EV 21:12. Idiom שִׂים בְּלֵבָב (‘place in one’s heart’ = ‘take seriously / ponder with dread’) triggers David’s acute fear (וַיִּרָא מְאֹד, יָרֵא H3372). Swete LXX (21:12) matches MT closely. Psalm 34 (superscription) and Psalm 56 (superscription) both commemorate this desperate moment of capture and deliverance in Gath (the heading of Psalm 34 names ‘Abimelech,’ widely understood either as a dynastic Philistine royal title—compare Gen 20; 26—or as an echo of the sanctuary/Gath pairing in ch. 21)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1SA-21-P2",
+      "is_poetry": false,
+      "analytical": "So he altered his judgment [behavior] in their eyes, and he acted-mad in their hand [custody]; and he scratched-marks upon [the] doors of the gate and let his spittle run-down onto his beard.",
+      "literary": "So he disguised his sanity before their eyes and feigned madness while in their hands; he scratched marks on the doors of the gate and let his saliva run down onto his beard.",
+      "dynamic": "So he pretended to be insane right in front of them, acting like a madman while in their custody. He scribbled marks on the city gate doors and let drool run down his beard.",
+      "exegetical_note": "EV 21:13. KETIV/QERE #2 of 2 in ch. 21 (pair 3 of 3): Ketiv ויתו vs. Qere וַיְתָיו (Piel wayyiqtol of תָּוָה H8427, ‘made marks / scratched signs [like the letter taw]’ upon the gate doors; primary tiers follow Qere). Swete LXX (21:13) expands the scene and renders καὶ ἐτυμπάνιζεν (‘and he drummed/beat on the doors,’ reading root תָּפַף instead of תָּוָה). Overrides automated gloss traps on עֵינֵיהֶם (‘their eyes,’ H5869, not ‘spring’) and עַל (‘upon,’ H5921). Piel וַיְשַׁנּוֹ אֶת־טַעְמוֹ (‘altered his reason/judgment,’ שָׁנָה H8138 with anticipatory 3ms suffix + טַעַם H2940) pairs with Hithpoel וַיִּתְהֹלֵל (‘acted mad/deranged,’ הָלַל III H1984) and vivid רִירוֹ (‘his saliva/spittle,’ H7388, cf. Job 6:6)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1SA-21-P2",
+      "is_poetry": false,
+      "analytical": "Then Achish said to his servants, “Behold, you see a man acting-mad! Why do you bring him to me?",
+      "literary": "Achish turned to his officials, “Look, you see a man acting mad! Why bring him to me?",
+      "dynamic": "Achish turned to his officials and said, “Look at him—you can see the man is out of his mind! Why did you bring him to me?",
+      "exegetical_note": "EV 21:14. Hithpael participle מִשְׁתַּגֵּעַ (‘acting mad / raving,’ שָׁגַע H7696; Swete LXX 21:14 ἄνδρα ἐπίλημπτον ‘an epileptic / seized man’) begins a mocking threefold play on root שָׁגַע that continues twice in v. 16."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1SA-21-P2",
+      "is_poetry": false,
+      "analytical": "Am I lacking madmen, that you have brought this [fellow] to act-mad upon [before] me? Shall this [fellow] come into my house?”",
+      "literary": "Am I so short of madmen that you must bring this one to play the madman before me? Is such a fellow to enter my house?”",
+      "dynamic": "Do I have a shortage of madmen, that you had to bring this fellow here to put on a crazy display in front of me? Why would someone like him ever be allowed into my palace?”",
+      "exegetical_note": "EV 21:15. CRITICAL SWETE LXX ALIGNMENT NOTE: Although Swete LXX (B) has no separate verse numbered 21:16, this verse is NOT missing from Greek! Because of the 1-verse versification shift across ch. 21 (MT 21:1 = Swete 20:43), Swete LXX’s exact translation of MT 21:16 is numbered 21:15: ἐλαττοῦμαι ἐπιλήμπτων ἐγώ, ὅτι εἰσαγιόχατε αὐτὸν ἐπιλημπτεύεσθαι πρὸς μέ; οὗτος οὐκ εἰσελεύσεται εἰς οἰκίαν (‘Do I lack madmen, that you have brought him to behave like a madman before me? This man shall not enter [my] house!’). Construct adjective חֲסַר מְשֻׁגָּעִים (‘lacking madmen,’ חָסֵר H2638 + Pual participle מְשֻׁגָּעִים H7696) and contemptuous demonstrative הֲזֶה (‘this fellow!’) close David’s narrow escape from Gath."
+    }
+  ]
+}

@@ -1,0 +1,536 @@
+{
+  "book_code": "1CH",
+  "book_name": "1 Chronicles",
+  "chapter": 2,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1CH-02-P1",
+      "title": "The Sons of Israel",
+      "start_verse": 1,
+      "end_verse": 2
+    },
+    {
+      "id": "1CH-02-P2",
+      "title": "From Judah to David",
+      "start_verse": 3,
+      "end_verse": 17
+    },
+    {
+      "id": "1CH-02-P3",
+      "title": "Caleb and Hezron",
+      "start_verse": 18,
+      "end_verse": 24
+    },
+    {
+      "id": "1CH-02-P4",
+      "title": "The Descendants of Jerahmeel",
+      "start_verse": 25,
+      "end_verse": 41
+    },
+    {
+      "id": "1CH-02-P5",
+      "title": "The Descendants of Caleb and the Clans of Scribes",
+      "start_verse": 42,
+      "end_verse": 55
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1CH-02-P1",
+      "is_poetry": false,
+      "analytical": "These [are the] sons of Israel: Reuben, Simeon, Levi, and Judah, Issachar, and Zebulun,",
+      "literary": "These are the sons of Israel: Reuben, Simeon, Levi, Judah, Issachar, Zebulun,",
+      "dynamic": "These were the sons of Israel: Reuben, Simeon, Levi, Judah, Issachar, Zebulun,",
+      "exegetical_note": "WLC paragraph start (first of 14 in ch. 2: vv. 1, 3, 4, 5, 6, 7, 8, 21, 27, 31, 33, 47, 50, 54). Chapter 2 overview: 55 prose genealogical verses (535 WLC tokens), 1 occurrence of the Tetragrammaton (H3068 at v. 3; 0 H3069; 0 H430), 2 Masoretic Ketiv/Qere pairs (vv. 16, 55), and 55 of 55 verses aligned in Swete’s Septuagint (1 Paralipomena, Codex Vaticanus [LXX-B], non-kaige Old Greek profile). Begins the twelve-tribe roster of Israel (יִשְׂרָאֵל, H3478) with Leah’s six sons; Swete LXX expands the heading slightly to Ταῦτα τὰ ὀνόματα τῶν υἱῶν Ἰσραήλ (‘These are the names of the sons of Israel’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1CH-02-P1",
+      "is_poetry": false,
+      "analytical": "Dan, Joseph, and Benjamin, Naphtali, Gad, and Asher.",
+      "literary": "Dan, Joseph, Benjamin, Naphtali, Gad, and Asher.",
+      "dynamic": "Dan, Joseph, Benjamin, Naphtali, Gad, and Asher.",
+      "exegetical_note": "Completes the twelve sons in a distinctive sequence: Dan (Bilhah’s firstborn) stands before Rachel’s sons Joseph and Benjamin, followed by Bilhah’s second son Naphtali and Zilpah’s sons Gad and Asher (compare Gen 35:23–26; Exod 1:2–4)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1CH-02-P2",
+      "is_poetry": false,
+      "analytical": "[The] sons of Judah: Er, and Onan, and Shelah—three were born to him from [the] daughter of Shua the Canaanite-woman. And Er, [the] firstborn of Judah, was evil in [the] eyes of YHWH, and he put-him-to-death.",
+      "literary": "The sons of Judah were Er, Onan, and Shelah; these three were born to him by the daughter of Shua the Canaanite. Now Er, Judah’s firstborn, was evil in the sight of Yahweh, so he put him to death.",
+      "dynamic": "Judah’s sons were Er, Onan, and Shelah, all three born to him by the Canaanite woman, the daughter of Shua. But Er, Judah’s firstborn, was wicked in the sight of Yahweh, who put him to death.",
+      "exegetical_note": "WLC paragraph start, with a Masoretic paseq divider between עֵר and בְּכוֹר. Contains the sole occurrence of the Tetragrammaton (יְהוָה, H3068) in chs. 1–3, rendered as ‘YHWH’ (OAV) and ‘Yahweh’ (OLV/ODV). The idiom בְּעֵינֵי (עַיִן H5869) means ‘in the eyes/sight of’ (not the homograph ‘spring’), and בְּכוֹר (H1060, ‘firstborn’) and רַע (H7451, ‘evil’) are rendered consistently. Because Judah holds royal preeminence, the Chronicler begins the tribal genealogies with Judah rather than Reuben (compare 1 Chr 5:1–2), compressing Gen 38:2–7 while omitting Onan’s sin."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1CH-02-P2",
+      "is_poetry": false,
+      "analytical": "And Tamar his daughter-in-law bore to him Perez and Zerah. All [the] sons of Judah [were] five.",
+      "literary": "And Tamar his daughter-in-law bore him Perez and Zerah. Judah had five sons in all.",
+      "dynamic": "Judah’s daughter-in-law Tamar bore him Perez and Zerah, giving Judah five sons in all.",
+      "exegetical_note": "WLC paragraph start. Summarizes the birth of the twins Perez and Zerah (Gen 38:27–30) without recounting the Tamar narrative, bringing Judah’s immediate sons to five (כָּל־בְּנֵי יְהוּדָה חֲמִשָּׁה)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1CH-02-P2",
+      "is_poetry": false,
+      "analytical": "[The] sons of Perez: Hezron and Hamul.",
+      "literary": "The sons of Perez were Hezron and Hamul.",
+      "dynamic": "Perez was the father of Hezron and Hamul.",
+      "exegetical_note": "WLC paragraph start. Matches Gen 46:12 and Num 26:21 (חֶצְרוֹן H2696, חָמוּל H2538); Hezron forms the bridge to both the royal Davidic line (vv. 9–17) and the Caleb and Jerahmeel clans (vv. 18–55)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1CH-02-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Zerah: Zimri, and Ethan, and Heman, and Calcol, and Dara—all of them five.",
+      "literary": "The sons of Zerah were Zimri, Ethan, Heman, Calcol, and Dara—five in all.",
+      "dynamic": "Zerah’s sons were Zimri, Ethan, Heman, Calcol, and Dara—five in all.",
+      "exegetical_note": "WLC paragraph start. MT זִמְרִי (‘Zimri,’ H2174) corresponds to זַבְדִּי (‘Zabdi’) in Josh 7:1 (reflecting graphic mem/beth and resh/dalet interchange), and דָרַע (‘Dara,’ H1873) corresponds to דַּרְדַּע (‘Darda’) in 1 Kgs 5:11 [EV 4:31], where Ethan the Ezrahite, Heman, Calcol, and Darda appear as renowned sages surpassed by Solomon."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1CH-02-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Carmi: Achar, [the] troubler of Israel, who acted-unfaithfully in the devoted-thing.",
+      "literary": "The son of Carmi was Achar, the troubler of Israel, who acted unfaithfully regarding what was devoted to destruction.",
+      "dynamic": "Carmi’s son was Achar, the troubler of Israel, who acted unfaithfully by taking what was set apart for destruction.",
+      "exegetical_note": "WLC paragraph start. Notable Chronicler wordplay and theological keynote: MT intentionally alters the name עָכָן (‘Achan,’ Josh 7) to עָכָר (‘Achar,’ H5917) to match the Qal active participle עוֹכֵר (‘troubler,’ from עָכַר H5916; compare Josh 7:25–26, Valley of Achor; Swete LXX Ἀχὰρ ὁ ἐμποδοστάτης Ἰσραήλ). Introduces the Chronicler’s signature verb of covenant treachery, מָעַל (H4603, ‘act unfaithfully,’ recurring at 5:25; 9:1; 10:13), paired with חֵרֶם (H2764, ‘devoted thing / ban’). Carmi was Zimri’s son (Josh 7:1)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1CH-02-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Ethan: Azariah.",
+      "literary": "The son of Ethan was Azariah.",
+      "dynamic": "Ethan’s son was Azariah.",
+      "exegetical_note": "WLC paragraph start. Uses the standard genealogical plural construct בְּנֵי (‘sons of’) to introduce a single listed descendant, Azariah (עֲזַרְיָה H5838; OAV preserves plural morphology while OLV and ODV read ‘son’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1CH-02-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Hezron who were born to him: Jerahmeel, and Ram, and Chelubai.",
+      "literary": "The sons of Hezron who were born to him were Jerahmeel, Ram, and Chelubai.",
+      "dynamic": "The sons born to Hezron were Jerahmeel, Ram, and Chelubai.",
+      "exegetical_note": "Resumes the line of Perez through Hezron (v. 5). The unusual direct-object marker אֶת stands before the subjects of Niphal passive נוֹלַד (‘was born’). Chelubai (כְּלוּבָי, H3621) is an archaic gentilic-style variant of Caleb (כָּלֵב, vv. 18, 42); Swete LXX adds a fourth name, καὶ Ἀράμ, at the end."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1CH-02-P2",
+      "is_poetry": false,
+      "analytical": "And Ram fathered Amminadab, and Amminadab fathered Nahshon, chieftain [prince] of [the] sons of Judah.",
+      "literary": "Ram fathered Amminadab, and Amminadab fathered Nahshon, prince of the sons of Judah.",
+      "dynamic": "Ram was the father of Amminadab, and Amminadab was the father of Nahshon, the leader of the people of Judah.",
+      "exegetical_note": "Traces the central Messianic-Davidic spine from Ram to Jesse (vv. 10–12, paralleling Ruth 4:19–22). Renders נְשִׂיא (H5387) as ‘chieftain / prince / leader’ (distinct from the unrelated homograph ‘rising mist’; compare Num 1:7; 2:3; Swete LXX ἄρχοντα τοῦ οἴκου Ἰούδα ‘ruler of the house of Judah’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1CH-02-P2",
+      "is_poetry": false,
+      "analytical": "And Nahshon fathered Salma, and Salma fathered Boaz,",
+      "literary": "Nahshon fathered Salma, and Salma fathered Boaz,",
+      "dynamic": "Nahshon was the father of Salma, and Salma was the father of Boaz.",
+      "exegetical_note": "MT spells שַׂלְמָא (‘Salma,’ H8007; compare Ruth 4:20 שַׂלְמָה ‘Salmah’ and Ruth 4:21 שַׂלְמוֹן ‘Salmon’; Swete LXX harmonizes to Σαλμών)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1CH-02-P2",
+      "is_poetry": false,
+      "analytical": "and Boaz fathered Obed, and Obed fathered Jesse.",
+      "literary": "Boaz fathered Obed, and Obed fathered Jesse.",
+      "dynamic": "Boaz was the father of Obed, and Obed was the father of Jesse.",
+      "exegetical_note": "Parallels Ruth 4:21–22 (עוֹבֵד H5744, יִשָׁי H3448), leading directly to David’s immediate family (vv. 13–17)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1CH-02-P2",
+      "is_poetry": false,
+      "analytical": "And Jesse fathered his firstborn Eliab, and Abinadab the second, and Shimea the third,",
+      "literary": "Jesse fathered Eliab his firstborn, Abinadab the second, Shimea the third,",
+      "dynamic": "Jesse’s firstborn son was Eliab, his second was Abinadab, his third was Shimea,",
+      "exegetical_note": "MT writes אִישַׁי (‘Jesse,’ with prosthetic aleph, unique to this verse, vs יִשָׁי in v. 12) and שִׁמְעָא (‘Shimea,’ H8092, vs שַׁמָּה ‘Shammah’ in 1 Sam 16:9). Consistently renders בְּכוֹר (H1060) as ‘firstborn.’"
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1CH-02-P2",
+      "is_poetry": false,
+      "analytical": "Nethanel the fourth, Raddai the fifth,",
+      "literary": "Nethanel the fourth, Raddai the fifth,",
+      "dynamic": "his fourth son was Nethanel, his fifth was Raddai,",
+      "exegetical_note": "Names Jesse’s fourth and fifth sons (נְתַנְאֵל H5417, רַדַּי H7288; Swete LXX Ζαδδαί), who are unnamed in 1 Samuel 16."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1CH-02-P2",
+      "is_poetry": false,
+      "analytical": "Ozem the sixth, David the seventh.",
+      "literary": "Ozem the sixth, and David the seventh.",
+      "dynamic": "his sixth was Ozem, and his seventh was David.",
+      "exegetical_note": "Lists David (spelled plene דָּוִיד throughout Chronicles) as the seventh of Jesse’s sons—the number of completeness and election—contrasting with the eight sons of Jesse noted in 1 Sam 16:10–11; 17:12 (perhaps omitting a son who died without issue)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1CH-02-P2",
+      "is_poetry": false,
+      "analytical": "And their sisters [were] Zeruiah and Abigail. And [the] sons of Zeruiah: Abishai, and Joab, and Asahel—three.",
+      "literary": "Their sisters were Zeruiah and Abigail. The sons of Zeruiah were Abishai, Joab, and Asahel—three.",
+      "dynamic": "Their sisters were Zeruiah and Abigail. Zeruiah had three sons: Abishai, Joab, and Asahel.",
+      "exegetical_note": "Masoretic Ketiv/Qere pair: Ketiv ואחיתיהם (defective spelling ‘and their sisters’) vs Qere וְאַחְיוֹתֵיהֶם (plene feminine plural ‘and their sisters,’ H269); all three primary tiers follow Qere (sense identical). Swete LXX reads singular ἀδελφὴ αὐτῶν Σαρουιά (‘their sister Zeruiah’), omitting Abigail from this clause. MT spells Abishai defectively as אַבְשַׁי (H52, standard form Abishai) and preserves the proper name יוֹאָב (‘Joab,’ H3097)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1CH-02-P2",
+      "is_poetry": false,
+      "analytical": "And Abigail bore Amasa, and [the] father of Amasa [was] Jether the Ishmaelite.",
+      "literary": "Abigail bore Amasa, and the father of Amasa was Jether the Ishmaelite.",
+      "dynamic": "Abigail was the mother of Amasa, whose father was Jether the Ishmaelite.",
+      "exegetical_note": "Names Amasa’s father יֶתֶר הַיִּשְׁמְעֵאלִי (‘Jether the Ishmaelite,’ H3500, H3459; compare 2 Sam 17:25 MT, which calls him יִתְרָא הַיִּשְׂרְאֵלִי ‘Ithra the Israelite,’ though some Septuagint manuscripts of 2 Sam 17:25 read Jezreelite or Ishmaelite, while Codex Vaticanus reads Ἰσραηλείτης)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1CH-02-P3",
+      "is_poetry": false,
+      "analytical": "And Caleb son of Hezron fathered [children by] Azubah [his] wife and by Jerioth; and these [were] her sons: Jesher, and Shobab, and Ardon.",
+      "literary": "Caleb the son of Hezron fathered children by his wife Azubah and by Jerioth; and these were her sons: Jesher, Shobab, and Ardon.",
+      "dynamic": "Caleb son of Hezron had children by his wife Azubah and by Jerioth. Azubah’s sons were Jesher, Shobab, and Ardon.",
+      "exegetical_note": "Turns from the Davidic branch (Ram) to Hezron’s third son Caleb (Chelubai in v. 9). The Hebrew syntax הוֹלִיד אֶת־עֲזוּבָה אִשָּׁה וְאֶת־יְרִיעוֹת is compressed and unusual—literally placing the object/preposition marker אֶת before ‘Azubah, a wife, and Jerioth’ (compare Swete LXX ἐγέννησεν τὴν Γαζουβὰ γυναῖκα καὶ τὴν Ἐλιώθ)—allowing either ‘fathered children by his wife Azubah and by Jerioth’ or ‘fathered Jerioth by his wife Azubah.’ The feminine singular suffix in בָנֶיהָ (‘her sons’) is grammatically ambiguous between Azubah and Jerioth; OAV and OLV retain literal ‘her sons,’ while ODV follows the standard reading linking these three sons to Azubah (whose death follows in v. 19)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1CH-02-P3",
+      "is_poetry": false,
+      "analytical": "And Azubah died, and Caleb took for himself Ephrath, and she bore to him Hur.",
+      "literary": "When Azubah died, Caleb married Ephrath, who bore him Hur.",
+      "dynamic": "After Azubah died, Caleb married Ephrath, and she bore him Hur.",
+      "exegetical_note": "Introduces Caleb’s second marriage to Ephrath (אֶפְרָת H672, spelled Ephrathah in v. 50), mother of Hur (חוּר H2354), linking the Calebite branch to the Bethlehem / Ephrathah region (compare vv. 50–51)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1CH-02-P3",
+      "is_poetry": false,
+      "analytical": "And Hur fathered Uri, and Uri fathered Bezalel.",
+      "literary": "Hur fathered Uri, and Uri fathered Bezalel.",
+      "dynamic": "Hur was the father of Uri, and Uri was the father of Bezalel.",
+      "exegetical_note": "Connects the Judahite line of Caleb and Hur directly to Bezalel (בְּצַלְאֵל H1212), the Spirit-filled master craftsman of the wilderness Tabernacle (Exod 31:2; 35:30; 2 Chr 1:5), underscoring Judah’s worship heritage."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1CH-02-P3",
+      "is_poetry": false,
+      "analytical": "And afterward Hezron went-in to [the] daughter of Machir father of Gilead—and he took her when he [was] a son of sixty years—and she bore to him Segub.",
+      "literary": "Afterward Hezron went in to the daughter of Machir the father of Gilead, whom he married when he was sixty years old; and she bore him Segub.",
+      "dynamic": "Later, when Hezron was sixty years old, he married the daughter of Machir, the father of Gilead. He slept with her, and she bore him Segub.",
+      "exegetical_note": "WLC paragraph start. Records an intertribal alliance joining Judahite Hezron to the Transjordanian Manassite house of Machir (compare Num 32:39–41). The idiom בֶּן־שִׁשִּׁים שָׁנָה (‘son of sixty years’) means ‘sixty years old.’ Swete LXX renders Segub (שְׂגוּב H7687) as Σερούχ."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1CH-02-P3",
+      "is_poetry": false,
+      "analytical": "And Segub fathered Jair, and there were to him twenty and three cities in [the] land of Gilead.",
+      "literary": "Segub fathered Jair, who had twenty-three towns in the land of Gilead.",
+      "dynamic": "Segub was the father of Jair, who controlled twenty-three towns in the region of Gilead.",
+      "exegetical_note": "Explains how Jair—counted among Manasseh in Num 32:41 and Deut 3:14 through his maternal descent from Machir—also belonged genealogically to Judah through Hezron and Segub."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1CH-02-P3",
+      "is_poetry": false,
+      "analytical": "And Geshur and Aram took Havvoth-jair [the tent-villages of Jair] from them, with Kenath and its daughters [villages]—sixty cities. All these [were the] sons of Machir father of Gilead.",
+      "literary": "But Geshur and Aram took Havvoth-jair from them, along with Kenath and its surrounding villages—sixty towns in all. All these belonged to the descendants of Machir, the father of Gilead.",
+      "dynamic": "Later, Geshur and Aram captured the tent villages of Jair from them, along with Kenath and its surrounding villages—sixty towns altogether. All of these belonged to the descendants of Machir, the father of Gilead.",
+      "exegetical_note": "Hebrew חַוֺּת יָאִיר (‘Havvoth-jair,’ H2333, literally ‘tent-villages of Jair’) and בְּנֹתֶיהָ (‘its daughters,’ H1323, standard Hebrew geographic idiom for dependent surrounding villages) pair with Kenath (קְנָת H7079, compare Num 32:42) to total sixty towns in Bashan/Gilead (compare Josh 13:30; 1 Kgs 4:13). Singular verb וַיִּקַּח precedes the compound subject ‘Geshur and Aram.’"
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1CH-02-P3",
+      "is_poetry": false,
+      "analytical": "And after [the] death of Hezron in Caleb-ephrathah, then [the] wife of Hezron [was] Abijah, and she bore to him Ashhur father of Tekoa.",
+      "literary": "After the death of Hezron in Caleb-ephrathah, Abijah the wife of Hezron bore him Ashhur, the father of Tekoa.",
+      "dynamic": "After Hezron died in Caleb-ephrathah, his wife Abijah bore him Ashhur, who became the founder of Tekoa.",
+      "exegetical_note": "MT locates Hezron’s death at the place-name בְּכָלֵב אֶפְרָתָה (‘in Caleb-ephrathah,’ H3613), followed by the posthumous birth of Ashhur, founder of Tekoa (compare 1 Chr 4:5). Swete LXX reflects a different word division and verb—ἦλθεν Χαλὲβ εἰς Ἐφράθα (‘Caleb came to Ephrathah,’ reading בָּא כָלֵב אֶפְרָתָה)—while primary tiers follow the Masoretic Text faithfully."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1CH-02-P4",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Jerahmeel, [the] firstborn of Hezron, were: the firstborn Ram, and Bunah, and Oren, and Ozem, Ahijah.",
+      "literary": "The sons of Jerahmeel, the firstborn of Hezron, were Ram the firstborn, Bunah, Oren, Ozem, and Ahijah.",
+      "dynamic": "The sons of Jerahmeel, Hezron’s firstborn, were Ram (the oldest), Bunah, Oren, Ozem, and Ahijah.",
+      "exegetical_note": "Contains a Masoretic paseq divider within the opening heading. Traces the southern Judahite clans of Jerahmeel (vv. 25–41; compare 1 Sam 27:10). Consistently renders בְּכוֹר (H1060) as ‘firstborn.’ For the asyndetic fifth name אֲחִיָּה (‘Ahijah,’ H281), Swete LXX reads ἀδελφὸς αὐτοῦ (‘his brother,’ likely reflecting a variant אֲחִיו or אֲחִיהֶם)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1CH-02-P4",
+      "is_poetry": false,
+      "analytical": "And there was another wife to Jerahmeel, and her name [was] Atarah; she [was the] mother of Onam.",
+      "literary": "Jerahmeel also had another wife, whose name was Atarah; she was the mother of Onam.",
+      "dynamic": "Jerahmeel had another wife named Atarah, who was the mother of Onam.",
+      "exegetical_note": "Introduces Jerahmeel’s second wife Atarah (עֲטָרָה H5851, ‘crown’) and her son Onam (אוֹנָם H208; compare the Edomite/Horite name Onam in 1:40; Swete LXX renders Ὀζόμ)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1CH-02-P4",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Ram, [the] firstborn of Jerahmeel, were: Maaz, and Jamin, and Eker.",
+      "literary": "The sons of Ram, the firstborn of Jerahmeel, were Maaz, Jamin, and Eker.",
+      "dynamic": "The sons of Ram, Jerahmeel’s firstborn, were Maaz, Jamin, and Eker.",
+      "exegetical_note": "WLC paragraph start. Lists the three sons of Jerahmeel’s firstborn Ram (distinct from Hezron’s son Ram in v. 9; מַעַץ H4619, יָמִין H3226, עֵקֶר H6134)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1CH-02-P4",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Onam were: Shammai and Jada. And [the] sons of Shammai: Nadab and Abishur.",
+      "literary": "The sons of Onam were Shammai and Jada. The sons of Shammai were Nadab and Abishur.",
+      "dynamic": "Onam’s sons were Shammai and Jada, and Shammai’s sons were Nadab and Abishur.",
+      "exegetical_note": "Traces Onam’s two branches through Shammai (vv. 28–31, 34–41) and Jada (vv. 32–33)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1CH-02-P4",
+      "is_poetry": false,
+      "analytical": "And [the] name of [the] wife of Abishur [was] Abihail, and she bore to him Ahban and Molid.",
+      "literary": "The name of Abishur’s wife was Abihail, and she bore him Ahban and Molid.",
+      "dynamic": "Abishur’s wife was named Abihail, and she bore him Ahban and Molid.",
+      "exegetical_note": "Names Abishur’s wife Abihail (אֲבִיהָיִל H32) and her two sons Ahban (אַחְבָּן H257; Swete LXX Ἀχαβάρ) and Molid (מוֹלִיד H4140; Swete LXX Μωήλ)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "1CH-02-P4",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Nadab: Seled and Appaim; and Seled died without sons.",
+      "literary": "The sons of Nadab were Seled and Appaim; Seled died childless.",
+      "dynamic": "Nadab’s sons were Seled and Appaim, but Seled died without any children.",
+      "exegetical_note": "Compact verbless negation לֹא בָנִים (‘not sons,’ i.e., ‘without sons / childless,’ recurring in v. 32; Swete LXX οὐκ ἔχων τέκνα ‘not having children’)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "1CH-02-P4",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Appaim: Ishi. And [the] sons of Ishi: Sheshan. And [the] sons of Sheshan: Ahlai.",
+      "literary": "The son of Appaim was Ishi; the son of Ishi was Sheshan; and the child of Sheshan was Ahlai.",
+      "dynamic": "Appaim’s son was Ishi, Ishi’s son was Sheshan, and Sheshan’s child was Ahlai.",
+      "exegetical_note": "WLC paragraph start. Three consecutive clauses employ the formulaic plural construct בְּנֵי (‘sons/children of’) for single descendants; because v. 34 explicitly states that Sheshan had no sons but only daughters, Ahlai (אַחְלָי H304) is understood as Sheshan’s daughter (OLV and ODV therefore render ‘child’ while OAV preserves ‘sons’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "1CH-02-P4",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Jada, brother of Shammai: Jether and Jonathan; and Jether died without sons.",
+      "literary": "The sons of Jada, Shammai’s brother, were Jether and Jonathan; Jether died childless.",
+      "dynamic": "The sons of Jada, Shammai’s brother, were Jether and Jonathan, but Jether died without any children.",
+      "exegetical_note": "Returns to Onam’s second son Jada (v. 28); Swete LXX misreads אֲחִי שַׁמַּי (‘brother of Shammai’) as a first son named Ἀχεισαμάς."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "1CH-02-P4",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Jonathan: Peleth and Zaza. These were [the] sons of Jerahmeel.",
+      "literary": "The sons of Jonathan were Peleth and Zaza. These were the descendants of Jerahmeel.",
+      "dynamic": "Jonathan’s sons were Peleth and Zaza. These were the descendants of Jerahmeel.",
+      "exegetical_note": "WLC paragraph start. Provides a formal closing rubric for Jerahmeel’s main stem before the appendix tracing Sheshan’s daughter’s line (vv. 34–41)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "1CH-02-P4",
+      "is_poetry": false,
+      "analytical": "Now there were not to Sheshan sons, but rather daughters; and to Sheshan [there was] an Egyptian servant [slave], and his name [was] Jarha.",
+      "literary": "Now Sheshan had no sons, only daughters; and Sheshan had an Egyptian servant whose name was Jarha.",
+      "dynamic": "Now Sheshan had no sons, only daughters, but he had an Egyptian servant named Jarha.",
+      "exegetical_note": "Renders עֶבֶד (H5650) as ‘servant / slave’ (Swete LXX παῖς Αἰγύπτιος) and illustrates the Chronicler’s openness to faithful foreigners grafted into Israelite lineages (compare Caleb the Kenizzite, Obed-edom, and Jarha here). Swete LXX renders Jarha (יַרְחָע H3398) as Ἰωχήλ."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "1CH-02-P4",
+      "is_poetry": false,
+      "analytical": "And Sheshan gave his daughter to Jarha his servant [slave] for a wife, and she bore to him Attai.",
+      "literary": "So Sheshan gave his daughter to his servant Jarha in marriage, and she bore him Attai.",
+      "dynamic": "Sheshan gave his daughter in marriage to his servant Jarha, and she bore him a son named Attai.",
+      "exegetical_note": "By marrying his daughter to his Egyptian servant Jarha (עַבְדּוֹ, H5650), Sheshan preserved his Jerahmeelite inheritance and family line across thirteen succeeding generations (vv. 35–41)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "1CH-02-P4",
+      "is_poetry": false,
+      "analytical": "And Attai fathered Nathan, and Nathan fathered Zabad;",
+      "literary": "Attai fathered Nathan, and Nathan fathered Zabad;",
+      "dynamic": "Attai was the father of Nathan, and Nathan was the father of Zabad.",
+      "exegetical_note": "Opens the linear chain descending from Attai and Jarha (vv. 36–41), employing Hiphil Qatal הוֹלִיד / הֹלִיד (‘fathered,’ H3205) consistently."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "1CH-02-P4",
+      "is_poetry": false,
+      "analytical": "and Zabad fathered Ephlal, and Ephlal fathered Obed;",
+      "literary": "Zabad fathered Ephlal, and Ephlal fathered Obed;",
+      "dynamic": "Zabad was the father of Ephlal, and Ephlal was the father of Obed.",
+      "exegetical_note": "Continues the linear succession from Zabad through Ephlal (אֶפְלָל H654; Swete LXX Ἀφαμήλ) and Obed (עוֹבֵד H5744)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "1CH-02-P4",
+      "is_poetry": false,
+      "analytical": "and Obed fathered Jehu, and Jehu fathered Azariah;",
+      "literary": "Obed fathered Jehu, and Jehu fathered Azariah;",
+      "dynamic": "Obed was the father of Jehu, and Jehu was the father of Azariah.",
+      "exegetical_note": "Continues the line through Jehu (יֵהוּא H3058; Swete LXX reads Ἰησοῦν) and Azariah (עֲזַרְיָה H5838)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "1CH-02-P4",
+      "is_poetry": false,
+      "analytical": "and Azariah fathered Helez, and Helez fathered Eleasah;",
+      "literary": "Azariah fathered Helez, and Helez fathered Eleasah;",
+      "dynamic": "Azariah was the father of Helez, and Helez was the father of Eleasah.",
+      "exegetical_note": "Continues through Helez (חָלֶץ H2503; Swete LXX Χέλλης) and Eleasah (אֶלְעָשָׂה H501; Swete LXX Ἐμάς)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "1CH-02-P4",
+      "is_poetry": false,
+      "analytical": "and Eleasah fathered Sismai, and Sismai fathered Shallum;",
+      "literary": "Eleasah fathered Sismai, and Sismai fathered Shallum;",
+      "dynamic": "Eleasah was the father of Sismai, and Sismai was the father of Shallum.",
+      "exegetical_note": "Continues through Sismai (סִסְמָי H5581; Swete LXX Σοσομαί) and Shallum (שַׁלּוּם H7967)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "1CH-02-P4",
+      "is_poetry": false,
+      "analytical": "and Shallum fathered Jekamiah, and Jekamiah fathered Elishama.",
+      "literary": "Shallum fathered Jekamiah, and Jekamiah fathered Elishama.",
+      "dynamic": "Shallum was the father of Jekamiah, and Jekamiah was the father of Elishama.",
+      "exegetical_note": "Concludes the Jerahmeelite genealogy with Jekamiah (יְקַמְיָה H3359) and Elishama (אֱלִישָׁמָע H476), spanning roughly thirteen generations from Sheshan."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "1CH-02-P5",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Caleb, brother of Jerahmeel: Mesha his firstborn—he [was the] father of Ziph—and [the] sons of Mareshah father of Hebron.",
+      "literary": "The sons of Caleb, the brother of Jerahmeel, were Mesha his firstborn, who was the father of Ziph, and the sons of Mareshah, the father of Hebron.",
+      "dynamic": "The descendants of Caleb, Jerahmeel’s brother, included his firstborn Mesha, who was the founder of Ziph, and the sons of Mareshah, the founder of Hebron.",
+      "exegetical_note": "Resumes the genealogy of Caleb (Chelubai in v. 9; compare vv. 18–20). Throughout vv. 42–55, the construct idiom אֲבִי (‘father of’) before Judahite town names (Ziph, Hebron, Jorkeam, Beth-zur, Kiriath-jearim, Bethlehem, Beth-gader) signifies clan-head or town founder (OAV and OLV retain ‘father of’; ODV clarifies ‘founder of’). Swete LXX reads Μαρεισά for both Mesha (מֵישָׁע H4337) and Mareshah (מָרֵשָׁה H4762)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "1CH-02-P5",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Hebron: Korah, and Tappuah, and Rekem, and Shema.",
+      "literary": "The sons of Hebron were Korah, Tappuah, Rekem, and Shema.",
+      "dynamic": "Hebron’s sons were Korah, Tappuah, Rekem, and Shema.",
+      "exegetical_note": "Lists the four Calebite clans linked to the Hebron hill country (קֹרַח H7141, תַפֻּחַ H8599, רֶקֶם H7552, שָׁמַע H8087), overlapping with Judahite place-names in Joshua 15."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "1CH-02-P5",
+      "is_poetry": false,
+      "analytical": "And Shema fathered Raham, father of Jorkeam, and Rekem fathered Shammai.",
+      "literary": "Shema fathered Raham, the father of Jorkeam, and Rekem fathered Shammai.",
+      "dynamic": "Shema was the father of Raham, the founder of Jorkeam, and Rekem was the father of Shammai.",
+      "exegetical_note": "Jorkeam (יָרְקֳעָם H3421) is often associated with Jokdeam in the hill country of Judah (Josh 15:56); Swete LXX renders Ἰακλάν and connects it as father of Shammai."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "1CH-02-P5",
+      "is_poetry": false,
+      "analytical": "And [the] son of Shammai [was] Maon, and Maon [was the] father of Beth-zur.",
+      "literary": "The son of Shammai was Maon, and Maon was the father of Beth-zur.",
+      "dynamic": "Shammai’s son was Maon, and Maon was the founder of Beth-zur.",
+      "exegetical_note": "Links Maon (מָעוֹן H4584) to the strategic Judahite highland fortress Beth-zur (בֵּית־צוּר H1049, Josh 15:58; 2 Chr 11:7; Swete LXX reads Γεδσούρ)."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "1CH-02-P5",
+      "is_poetry": false,
+      "analytical": "And Ephah, concubine of Caleb, bore Haran, and Moza, and Gazez; and Haran fathered Gazez.",
+      "literary": "And Ephah, Caleb’s concubine, bore Haran, Moza, and Gazez; and Haran fathered Gazez.",
+      "dynamic": "Caleb’s concubine Ephah bore Haran, Moza, and Gazez; and Haran also became the father of a son named Gazez.",
+      "exegetical_note": "Records Caleb’s concubine Ephah (עֵיפָה H5891; Swete LXX Γαιφαήλ), noting both a son Gazez and a grandson of the same name (גָּזֵז H1495) born to Haran."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "1CH-02-P5",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Jahdai: Regem, and Jotham, and Geshan, and Pelet, and Ephah, and Shaaph.",
+      "literary": "The sons of Jahdai were Regem, Jotham, Geshan, Pelet, Ephah, and Shaaph.",
+      "dynamic": "Jahdai’s sons were Regem, Jotham, Geshan, Pelet, Ephah, and Shaaph.",
+      "exegetical_note": "WLC paragraph start. Inserts the clan of Jahdai (יָהְדָּי H3056; Swete LXX Ἰησοῦ), linked to the Calebite sphere by shared clan names Ephah and Shaaph (compare vv. 46, 49)."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "1CH-02-P5",
+      "is_poetry": false,
+      "analytical": "[The] concubine of Caleb, Maacah, bore Sheber and Tirhanah.",
+      "literary": "Maacah, Caleb’s concubine, bore Sheber and Tirhanah.",
+      "dynamic": "Maacah, another concubine of Caleb, bore Sheber and Tirhanah.",
+      "exegetical_note": "MT exhibits a grammatical anomaly, using the masculine Qatal verb יָלַד (‘fathered/bore’) with feminine subject Maacah (מַעֲכָה H4601; compare feminine wayyiqtol וַתֵּלֶד ‘and she bore’ in v. 49), either an archaic/unmarked gender agreement or taking Caleb as logical subject."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "1CH-02-P5",
+      "is_poetry": false,
+      "analytical": "And she bore Shaaph father of Madmannah, Sheva father of Machbenah and father of Gibea; and [the] daughter of Caleb [was] Achsah.",
+      "literary": "She also bore Shaaph, the father of Madmannah, and Sheva, the father of Machbenah and the father of Gibea; and the daughter of Caleb was Achsah.",
+      "dynamic": "She also bore Shaaph, the founder of Madmannah, and Sheva, the founder of Machbenah and Gibea. Caleb’s daughter was Achsah.",
+      "exegetical_note": "Continues Maacah’s offspring with feminine וַתֵּלֶד (‘and she bore’), linking Calebite clans to southern Judahite towns (Madmannah, Josh 15:31; Gibea, Josh 15:57) and recalling Caleb’s celebrated daughter Achsah (עַכְסָה H5915; compare Josh 15:16–19; Judg 1:12–15)."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "1CH-02-P5",
+      "is_poetry": false,
+      "analytical": "These were [the] sons of Caleb. [The] son of Hur, [the] firstborn of Ephrathah: Shobal father of Kiriath-jearim,",
+      "literary": "These were the descendants of Caleb. The sons of Hur, the firstborn of Ephrathah, were Shobal, the father of Kiriath-jearim,",
+      "dynamic": "These were Caleb’s descendants. The line of Hur, Ephrathah’s firstborn, included Shobal, the founder of Kiriath-jearim,",
+      "exegetical_note": "WLC paragraph start. Summarizes vv. 42–49 and opens the Ephrathah/Hur branch of Caleb (compare v. 19). MT uses singular construct בֶּן־חוּר (‘son/line of Hur’) collectively to introduce the three founders Shobal, Salma, and Hareph (vv. 50–51, a recurring Chronicler idiom; compare 3:19, 21, 23; Swete LXX renders plural υἱοὶ Ὣρ ‘sons of Hur’)."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "1CH-02-P5",
+      "is_poetry": false,
+      "analytical": "Salma father of Bethlehem, Hareph father of Beth-gader.",
+      "literary": "Salma, the father of Bethlehem, and Hareph, the father of Beth-gader.",
+      "dynamic": "Salma, the founder of Bethlehem, and Hareph, the founder of Beth-gader.",
+      "exegetical_note": "Names Hur’s other two clan-founders tied to Bethlehem (בֵּית־לָחֶם H1035) and Beth-gader (בֵּית־גָּדֵר H1013). Swete LXX expands the first clause by splitting Salma of Bethlehem into two founder-town pairs (Σαλωμὼν πατὴρ Βαιθά, Λαμμὼν πατὴρ Βαιθαλάεμ)."
+    },
+    {
+      "verse": 52,
+      "pericope_id": "1CH-02-P5",
+      "is_poetry": false,
+      "analytical": "And there were sons to Shobal father of Kiriath-jearim: Haroeh, half of the Menuhoth.",
+      "literary": "Shobal, the father of Kiriath-jearim, had descendants: Haroeh and half of the Menuhoth.",
+      "dynamic": "Shobal, the founder of Kiriath-jearim, was the ancestor of Haroeh and half of the Menuhoth.",
+      "exegetical_note": "The Westminster Leningrad Codex divides הָרֹאֶה with the definite article (‘the seer / the Haroeh,’ H7204; compare the variant spelling רְאָיָה ‘Reaiah’ in 1 Chr 4:2). חֲצִי הַמְּנֻחוֹת (‘half of the Menuhoth,’ H2679) pairs with ‘half of the Manahathites’ in v. 54, referring to the two divisions of the Judahite Manahath clan."
+    },
+    {
+      "verse": 53,
+      "pericope_id": "1CH-02-P5",
+      "is_poetry": false,
+      "analytical": "And [the] clans of Kiriath-jearim: the Ithrite, and the Puthite, and the Shumathite, and the Mishraite; from these went-forth the Zorathite and the Eshtaolite.",
+      "literary": "And the clans of Kiriath-jearim were the Ithrites, the Puthites, the Shumathites, and the Mishraites; from these came the Zorathites and the Eshtaolites.",
+      "dynamic": "The clans of Kiriath-jearim were the Ithrites, the Puthites, the Shumathites, and the Mishraites. From them descended the people of Zorah and Eshtaol.",
+      "exegetical_note": "Six collective singular articular gentilics (preserved literally in OAV and rendered as natural plurals in OLV/ODV) trace the Shephelah settlements of Zorah and Eshtaol back to Kiriath-jearim."
+    },
+    {
+      "verse": 54,
+      "pericope_id": "1CH-02-P5",
+      "is_poetry": false,
+      "analytical": "[The] sons of Salma: Bethlehem, and [the] Netophathites, Atroth-beth-joab, and half of the Manahathites, the Zorites.",
+      "literary": "The descendants of Salma were Bethlehem, the Netophathites, Atroth-beth-joab, half of the Manahathites, and the Zorites.",
+      "dynamic": "The descendants of Salma included the people of Bethlehem, the Netophathites, Atroth-beth-joab, half of the Manahathites, and the Zorites.",
+      "exegetical_note": "WLC paragraph start. Lists the Bethlehemite and Netophathite clans descended from Salma (v. 51), pairing ‘half of the Manahathites’ (חֲצִי הַמָּנַחְתִּי H2680) with v. 52."
+    },
+    {
+      "verse": 55,
+      "pericope_id": "1CH-02-P5",
+      "is_poetry": false,
+      "analytical": "And [the] clans of scribes, inhabitants of Jabez: Tirathites, Shimeathites, Sucathites. These [are] the Kenites, the [ones] coming from Hammath, father of [the] house of Rechab.",
+      "literary": "And the clans of the scribes who lived at Jabez were the Tirathites, the Shimeathites, and the Sucathites. These are the Kenites who came from Hammath, the father of the house of Rechab.",
+      "dynamic": "The clans of scribes living at Jabez were the Tirathites, the Shimeathites, and the Sucathites. They were the Kenites descended from Hammath, the ancestor of the Rechabite family.",
+      "exegetical_note": "Masoretic Ketiv/Qere pair: Ketiv ישבו (‘they dwelt,’ finite Qal Qatal 3cp) vs Qere יֹשְׁבֵי (‘inhabitants of / those living at [Jabez],’ Qal active participle masculine plural construct of יָשַׁב H3427, matched by Swete LXX κατοικοῦντες); all three primary tiers follow Qere. The construct בֵית (בַּיִת H1004) means ‘house of Rechab’ (not the homograph preposition ‘between’). Identifies these Judahite scribal guilds (סֹפְרִים H5608) settled at Jabez (יַעְבֵּץ H3258, anticipating 4:9–10) as Kenites linked to the house of Rechab (compare 2 Kgs 10:15; Jer 35:2–19)."
+    }
+  ]
+}

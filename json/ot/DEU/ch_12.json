@@ -1,0 +1,314 @@
+{
+  "book_code": "DEU",
+  "book_name": "Deuteronomy",
+  "chapter": 12,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DEU-12-P1",
+      "title": "Destroying Canaanite Shrines and Worshiping at the Chosen Place",
+      "start_verse": 1,
+      "end_verse": 14
+    },
+    {
+      "id": "DEU-12-P2",
+      "title": "Non-Sacrificial Meat Slaughter and Sacred Offerings",
+      "start_verse": 15,
+      "end_verse": 19
+    },
+    {
+      "id": "DEU-12-P3",
+      "title": "Slaughter Within Your Towns and the Prohibition of Blood",
+      "start_verse": 20,
+      "end_verse": 28
+    },
+    {
+      "id": "DEU-12-P4",
+      "title": "Warning Against Canaanite Syncretism and Child Sacrifice",
+      "start_verse": 29,
+      "end_verse": 31
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DEU-12-P1",
+      "is_poetry": false,
+      "analytical": "These [are] the statutes and the judgments [ordinances] which you [pl.] shall keep to do in the land which YHWH, [the] God of your [sg.] fathers, has given to you [sg.] to possess it, all the days that you [pl.] [are] alive upon the ground [soil].",
+      "literary": "These are the statutes and ordinances you shall take care to observe in the land Yahweh, the God of your fathers, has given you to possess, throughout all the days you live on the earth.",
+      "dynamic": "These are the statutes and decrees you must faithfully obey in the land Yahweh, the God of your ancestors, has given you to possess, for as long as you live on the earth.",
+      "exegetical_note": "WLC opens a major paragraph start launching the Deuteronomic Law Code (chapters 12–26) with the formal legal superscription אֵלֶּה הַחֻקִּים וְהַמִּשְׁפָּטִים (‘These are the statutes and the ordinances’; locked חֹק H2706 and מִשְׁפָּט H4941, echoing 4:1, 5; 5:1; 11:32). Verb תִּשְׁמְרוּן (locked שָׁמַר H8104) bears archaic paragogic nun (-ûn) and displays immediate Deuteronomic Numeruswechsel (2mp תִּשְׁמְרוּן → 2ms אֲבֹתֶיךָ לְךָ → 2mp אַתֶּם). Overrides automated OSHB homograph glosses ‘kinsfolk’ on חַיִּים (locked חַי H2416, ‘alive/living’), ‘forasmuch as’ on עַל (H5921), and ‘rulers; judges’ on אֱלֹהֵי (H430, ‘God’). Distinguishes אֶרֶץ (H776, ‘land’) from אֲדָמָה (H127, ‘ground/soil’ in OAV, idiomatic ‘earth’ in OLV/ODV). Swete LXX prefixes Καί, shifts ‘your fathers’ to τῶν πατέρων ἡμῶν (‘our fathers’), reads present δίδωσιν (‘is giving’) for MT qatal נָתַן (‘has given’), and renders לְרִשְׁתָּהּ (יָרַשׁ H3423) as ἐν κλήρῳ (‘as an inheritance’). Note chapter-division boundary: English Bibles and Swete LXX include an additional v. 32 at the close of ch. 12, which in MT/WLC opens ch. 13 as 13:1. CHAPTER AUDIT: Deuteronomy 12 comprises 31 prose verses (0 poetic), 520 WLC tokens, strictly 26× H3068 (יְהוָה), 26× H430 (אֱלֹהִים: 20× ‘God’ + 6× foreign ‘gods’ in vv. 2, 3, 30 [2×], 31 [2×]), 0 Ketiv/Qere pairs, 3 WLC paragraph starts (vv. 1, 20, 29), and 31/31 Swete LXX verse alignment. VERIFIED QUMRAN DSS BOUNDS FOR DEUTERONOMY 12 (DJD IX, XIV): 4QpaleoDeutʳ (4Q45, Paleo-Hebrew script) is extant strictly at 12:1–3, 5, 10–12, 22–23; and 4QDeutᶜ (4Q30) strictly at 12:18–19, 26, 30–31. All other Qumran manuscripts are lacunose in ch. 12."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DEU-12-P1",
+      "is_poetry": false,
+      "analytical": "Destroying you [pl.] shall destroy all the places where the nations whom you [pl.] [are] dispossessing served their gods there—upon the high mountains, and upon the hills, and under every luxuriant [spreading] tree.",
+      "literary": "You shall utterly destroy every place where the nations you are dispossessing served their gods—on the high mountains, on the hills, and beneath every leafy tree.",
+      "dynamic": "You must completely destroy every single place where the nations you are driving out worshiped their gods—on the high mountains, on the hills, and under every lush green tree.",
+      "exegetical_note": "Opens the centralization legislation with emphatic Piel infinitive absolute + finite yiqtol bearing paragogic nun אַבֵּד תְּאַבְּדוּן (אָבַד H6, ‘destroying you shall destroy’; Swete LXX ἀπωλίᾳ ἀπολεῖτε). Places plural הַמְּקֹמוֹת (‘all the places,’ מָקוֹם H4725—the proliferation of Canaanite high places) in stark thematic contrast with the singular chosen ‘place’ (הַמָּקוֹם) of v. 5. Qal participle יֹרְשִׁים (יָרַשׁ H3423) denotes dispossessing the previous inhabitants. Overrides automated gloss ‘rulers; judges’ on אֱלֹהֵיהֶם (H430, lowercase foreign ‘their gods’). The triad ‘upon the high mountains, upon the hills, and under every luxuriant tree’ (עֵץ רַעֲנָן, H6086 + H7488; Swete LXX δένδρου δασέος ‘thick/shady tree’) becomes a classic prophetic indictment formula for syncretistic fertility shrines (1 Kgs 14:23; 2 Kgs 16:4; Jer 2:20; Ezek 6:13). Extant in 4QpaleoDeutʳ (4Q45, 12:1–3)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DEU-12-P1",
+      "is_poetry": false,
+      "analytical": "And you [pl.] shall tear-down their altars, and shatter their pillars [standing-stones], and their Asherah-poles you [pl.] shall burn in the fire, and [the] carved-images of their gods you [pl.] shall hew-down, and you [pl.] shall wipe-out [destroy] their name from that place.",
+      "literary": "You shall tear down their altars and shatter their sacred pillars; you shall burn their Asherah poles with fire and cut down the carved images of their gods, and you shall wipe out their name from that place.",
+      "dynamic": "Tear down their altars, smash their sacred stone pillars, burn their Asherah poles in the fire, and hack down the carved idols of their gods, wiping out their very name from that place.",
+      "exegetical_note": "Parallels 7:5 with four cultic targets and two verbs carrying archaic paragogic nun (-ûn): altars (מִזְבּחֹתָם, locked H4196; WLC defective spelling) torn down (Piel נָתַץ H5422), sacred standing stones (מַצֵּבֹתָם, locked H4676) shattered (Piel שָׁבַר H7665), Asherah poles (אֲשֵׁרֵיהֶם H842; Swete LXX τὰ ἄλση ‘groves’) burned with fire (שָׂרַף H8313), and carved images (פְּסִילֵי H6456) of their gods (H430, lowercase ‘gods’) hewn down (Piel גָּדַע H1438). Strikingly, MT reverses the final two verbs relative to 7:5 (where Asherah poles are hewn down and carved images burned), whereas Swete LXX harmonizes 12:3 back to 7:5 (τὰ ἄλση αὐτῶν ἐκκόψετε, καὶ τὰ γλυπτὰ ... κατακαύσατε πυρί) and shifts closing וְאִבַּדְתֶּם (‘you shall wipe out their name’) to passive ἀπολεῖται (‘their name shall perish’). Erasing the pagan deities’ name (שְׁמָם) prepares directly for Yahweh placing his own name (שְׁמוֹ) at the chosen place in v. 5. 4QpaleoDeutʳ (4Q45) reaches the end of its first ch. 12 segment at 12:3."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DEU-12-P1",
+      "is_poetry": false,
+      "analytical": "You [pl.] shall not do thus to YHWH your [pl.] God.",
+      "literary": "You shall not do so to Yahweh your God.",
+      "dynamic": "You must never worship Yahweh your God in the way they do.",
+      "exegetical_note": "Five-token prohibition calibrated cleanly across all tiers, serving as the structural pivot between forbidden Canaanite pluralism (vv. 2–3) and centralized covenant worship (v. 5; echoed at v. 31). Qal yiqtol 2mp תַעֲשׂוּן (עָשָׂה H6213) bears paragogic nun (-ûn). Overrides automated OSHB glosses ‘forasmuch as’ on demonstrative כֵּן (H3651, ‘thus/so’) and ‘rulers; judges’ on אֱלֹהֵיכֶם (H430). Contains H3068 (יְהוָה, rendered YHWH in OAV and Yahweh in OLV/ODV). Swete LXX closely mirrors MT (οὐ ποιήσετε οὕτως Κυρίῳ τῷ θεῷ ὑμῶν)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DEU-12-P1",
+      "is_poetry": false,
+      "analytical": "Rather, to the place which YHWH your [pl.] God will choose out of all your [pl.] tribes to put his name there—to his dwelling-place you [pl.] shall seek, and you [sg.] shall come there,",
+      "literary": "Rather, seek the place Yahweh your God will choose from all your tribes to set his name there as his dwelling; to that place you shall come,",
+      "dynamic": "Instead, you must seek out the place Yahweh your God will choose from among all your tribes to establish his name as his dwelling place. That is where you must go,",
+      "exegetical_note": "LANDMARK CENTRALIZATION FORMULA (first of 20 sanctuary occurrences across chapters 12–26, plus 31:11). MAJOR TEXT-CRITICAL DIVIDE (MT/LXX vs. SP): Here and across all 21 sanctuary occurrences, MT and Swete LXX (ὃν ἂν ἐκλέξηται) read future/imperfect יִבְחַר (בָּחַר H977, ‘will choose’), leaving the central site unnamed in Moses’s farewell (later realized at Shiloh and Jerusalem/Mount Zion), whereas the Samaritan Pentateuch (SP) systematically reads perfect בחר (‘has [already] chosen’), pointing backward to Mount Gerizim near Shechem (cf. Gen 12:6–7; Deut 11:29; 27:4). NAME THEOLOGY & OT HAPAX: The infinitive לָשׂוּם אֶת־שְׁמוֹ שָׁם (‘to put his name there,’ echoing Akkadian royal monument formula šuma šakānu, asserting sovereign ownership while safeguarding divine transcendence) pairs with the OT hapax legomenon לְשִׁכְנוֹ (שֶׁכֶן H7933, ‘his dwelling/habitation,’ cognate with locked שָׁכַן H7931). Overrides automated gloss ‘rod; staff’ on locked שִׁבְטֵיכֶם (H7626, ‘your tribes’). SWETE LXX DIVERGENCE: Swete LXX reads ἐν μιᾷ τῶν πόλεων ὑμῶν (‘in one of your cities’) for MT מִכָּל־שִׁבְטֵיכֶם (‘out of all your tribes’), merges לְשִׁכְנוֹ into passive ἐπικληθῆναι (‘to be invoked’), shifts אֱלֹהֵיכֶם to 2ms σου, and omits closing 2ms וּבָאתָ שָׁמָּה (‘and you shall come there’). Contains H3068 and H430. Extant in 4QpaleoDeutʳ (4Q45, 12:5)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DEU-12-P1",
+      "is_poetry": false,
+      "analytical": "and you [pl.] shall bring there your [pl.] burnt-offerings and your [pl.] sacrifices, and your [pl.] tithes, and [the] contribution of your [pl.] hand, and your [pl.] vow-offerings, and your [pl.] freewill-offerings, and [the] firstlings of your [pl.] herd and of your [pl.] flock.",
+      "literary": "bringing there your burnt offerings and sacrifices, your tithes and the contribution of your hand, your vow offerings and freewill offerings, along with the firstborn of your herds and flocks.",
+      "dynamic": "and there you must bring your burnt offerings and sacrifices, your tithes and special contributions, your vow offerings, your freewill offerings, and the firstborn of your herds and flocks.",
+      "exegetical_note": "Enumerates seven sacred gifts restricted to the central sanctuary: burnt offerings (עֹלֹתֵיכֶם, locked H5930), sacrifices/fellowship offerings (זִבְחֵיכֶם, locked H2077), tithes (מַעְשְׂרֹתֵיכֶם, H4643), the contribution of your hand (תְּרוּמַת יֶדְכֶם, locked H8641), vow offerings (נִדְרֵיכֶם, H5088), freewill offerings (נִדְבֹתֵיכֶם, H5071), and the firstborn/firstlings (בְכֹרֹת, locked H1062) of herd (בָּקָר H1241) and flock (צֹאן H6629). SWETE LXX CODEX B MINUS: By classic homoioteleuton across repeated pronouns ὑμῶν, Swete LXX omits four items (‘your sacrifices, your tithes, the contribution of your hand, and your vow offerings’), jumping straight from τὰ ὁλοκαυτώματα ὑμῶν (‘your burnt offerings’) to τὰς ὁμολογίας ὑμῶν (‘your freewill offerings’) and τὰ πρωτότοκα (‘the firstborn’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DEU-12-P1",
+      "is_poetry": false,
+      "analytical": "And you [pl.] shall eat there before [the face of] YHWH your [pl.] God, and you [pl.] shall rejoice in every outstretching [undertaking] of your [pl.] hand—you [pl.] and your [pl.] households—in which YHWH your [sg.] God has blessed you [sg.].",
+      "literary": "There you shall eat before Yahweh your God, rejoicing—you and your households—in every undertaking of your hand with which Yahweh your God has blessed you.",
+      "dynamic": "There, in the presence of Yahweh your God, you and your families will eat and celebrate everything you put your hand to—all that Yahweh your God has blessed.",
+      "exegetical_note": "Establishes joyous communal feasting ‘before Yahweh’ (לִפְנֵי יְהוָה, H6440 + H3068) as the hallmark of Deuteronomic worship (cf. vv. 12, 18; 14:26; 16:11, 14; 26:11). Idiom בְּכֹל מִשְׁלַח יֶדְכֶם (H4916 + H3027, lit. ‘in every outstretching of your hand,’ i.e., every enterprise and harvest of one’s labor; Swete LXX ἐπὶ πᾶσιν οὗ ἂν τὴν χεῖρα ἐπιβάλητε) recurs in v. 18 and 15:10; 23:21; 28:8, 20. Overrides automated OSHB homograph gloss ‘between’ on וּבָתֵּיכֶם (בַּיִת H1004a, ‘your households’) and ‘rulers; judges’ on both H430 tokens. Exhibits Numeruswechsel at the closing relative clause (2mp אַתֶּם וּבָתֵּיכֶם → 2ms בֵּרַכְךָ יְהוָה אֱלֹהֶיךָ, locked בָּרַךְ H1288). Contains 2× H3068."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DEU-12-P1",
+      "is_poetry": false,
+      "analytical": "You [pl.] shall not do according to all that we [are] doing here today—each man whatever [is] right in his [own] eyes—",
+      "literary": "You shall not follow all the ways we practice here today, each man doing what is right in his own eyes,",
+      "dynamic": "You must not keep on doing things as we do here today, with each one doing whatever seems right in his own eyes,",
+      "exegetical_note": "Contrasts the unsettled wilderness/Transjordan interim (‘here today,’ פֹּה הַיּוֹם) with the settled order of centralized worship in Canaan. Qal yiqtol 2mp תַעֲשׂוּן carries archaic paragogic nun (-ûn). Overrides automated gloss ‘spring’ on בְּעֵינָיו (עַיִן H5869, ‘in his eyes’). The famous phrase אִישׁ כָּל־הַיָּשָׁר בְּעֵינָיו (‘each man whatever is right in his own eyes,’ יָשָׁר H3477; Swete LXX ἕκαστος τὸ ἀρεστὸν ἐνώπιον αὐτοῦ) becomes the tragic refrain of anarchy in Judg 17:6 and 21:25, and is deliberately inverted in v. 25 and v. 28 to ‘what is right in the eyes of Yahweh.’"
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DEU-12-P1",
+      "is_poetry": false,
+      "analytical": "for you [pl.] have not come until now to the resting-place and to the inheritance which YHWH your [sg.] God [is] giving to you [sg.].",
+      "literary": "because until now you have not entered the resting place and the inheritance Yahweh your God is giving you.",
+      "dynamic": "because you have not yet entered the place of rest and the inheritance that Yahweh your God is giving you.",
+      "exegetical_note": "Explains v. 8 by tying full sanctuary centralization to Israel’s arrival in the ‘resting place’ (הַמְּנוּחָה H4496; Swete LXX τὴν κατάπαυσιν, echoed in Ps 95:11; 132:8, 14; Heb 3:11–4:11) and locked ‘inheritance’ (הַנַּחֲלָה H5159). MORPHOLOGY NOTE: Token #14 לָךְ (‘to you’) is a standard masculine singular pausal form (2ms) automatedly mis-tagged Sp2fs in OSHB; it agrees with 2ms אֱלֹהֶיךָ (after 2mp בָּאתֶם via Numeruswechsel). Swete LXX reads ὁ θεὸς ἡμῶν (‘our God’) and levels the closing pronoun to 2mp ὑμῖν. Contains H3068 and H430."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DEU-12-P1",
+      "is_poetry": false,
+      "analytical": "But when you [pl.] cross over the Jordan and dwell in the land which YHWH your [pl.] God [is] causing you [pl.] to inherit, and he gives rest to you [pl.] from all your [pl.] enemies round-about, so that you [pl.] dwell [in] security,",
+      "literary": "Once you cross over the Jordan and dwell in the land Yahweh your God is granting you as an inheritance, and he gives you rest from every enemy on all sides so that you dwell securely,",
+      "dynamic": "When you cross the Jordan and settle in the land Yahweh your God is giving you to inherit, and he grants you rest from all your surrounding enemies so that you live securely,",
+      "exegetical_note": "Sets the historical threshold for centralization: crossing the Jordan, possessing the land via Hiphil participle מַנְחִיל (נָחַל H5157, ‘causing to inherit’), and receiving divine rest (Hiphil weqatal וְהֵנִיחַ from נוּחַ H5117, cognate with מְנוּחָה in v. 9) from all surrounding enemies (אֹיְבֵיכֶם מִסָּבִיב)—language echoed at the completion of Joshua’s conquest (Josh 21:44; 23:1) and explicitly fulfilled under David and Solomon prior to building the Jerusalem temple (2 Sam 7:1, 11; 1 Kgs 5:18 [Eng 5:4]; 8:56). Adverbial noun בֶּטַח (H983, ‘in security/safety’; Swete LXX μετὰ ἀσφαλίας) pictures covenant peace. Swete LXX again reads ὁ θεὸς ἡμῶν (‘our God’). Contains H3068 and H430. Extant in 4QpaleoDeutʳ (4Q45, 12:10–12)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DEU-12-P1",
+      "is_poetry": false,
+      "analytical": "then it shall be [that] the place which YHWH your [pl.] God will choose in it to cause his name to dwell there—thither you [pl.] shall bring all that I [am] commanding you [pl.]: your [pl.] burnt-offerings and your [pl.] sacrifices, your [pl.] tithes and [the] contribution of your [pl.] hand, and all [the] choicest of your [pl.] vow-offerings which you [pl.] vow to YHWH.",
+      "literary": "then there—at the place Yahweh your God will choose to make his name dwell—you shall bring all I command you: your burnt offerings and sacrifices, your tithes and the contribution of your hand, and all the choicest of your vow offerings pledged to Yahweh.",
+      "dynamic": "then you must bring everything I am commanding you to the place Yahweh your God will choose as a dwelling for his name: your burnt offerings and sacrifices, your tithes, your special contributions, and all the choicest offerings you have vowed to Yahweh.",
+      "exegetical_note": "Introduces the full Name Theology version of the centralization formula using Piel infinitive construct לְשַׁכֵּן שְׁמוֹ שָׁם (locked שָׁכַן H7931, ‘to make his name dwell there,’ occurring 6× in chapters 12–26: 12:11; 14:23; 16:2, 6, 11; 26:2), directly paralleling the Akkadian royal inscription idiom šuma šakānu while keeping Yahweh’s transcendent throne in heaven (cf. 26:15; 1 Kgs 8:27–29). Subtle Hebrew paronomasia links יִבְחַר (‘will choose,’ בָּחַר H977; SP past בחר ‘has chosen’) with cognate noun מִבְחַר (‘choicest/best,’ H4005) of Israel’s vow offerings. Swete LXX shifts אֱלֹהֵיכֶם to 2ms σου, inserts σήμερον (‘today’) after ‘command you,’ and renders the closing לַיהוָה (second H3068 token) as τῷ θεῷ (‘to God’). Contains 2× H3068 and H430. Extant in 4QpaleoDeutʳ (4Q45)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DEU-12-P1",
+      "is_poetry": false,
+      "analytical": "And you [pl.] shall rejoice before [the face of] YHWH your [pl.] God—you [pl.], and your [pl.] sons and your [pl.] daughters, and your [pl.] male-servants and your [pl.] female-servants, and the Levite who [is] within your [pl.] gates, because there is not to him a portion or inheritance with you [pl.].",
+      "literary": "And you shall rejoice before Yahweh your God—you and your sons and daughters, your male and female servants, and the Levite who is within your gates, because he has no portion or inheritance with you.",
+      "dynamic": "And rejoice in the presence of Yahweh your God—you, your sons and daughters, your male and female servants, and the Levites living in your towns, since they have no allotment or inheritance of land among you.",
+      "exegetical_note": "Expands the sanctuary fellowship meal of v. 7 into an explicitly inclusive social celebration uniting heads of households, children, male and female servants (עֶבֶד locked H5650; אָמָה H519), and the landless Levite (לֵוִי locked H3881) residing ‘within your gates’ (בְּשַׁעֲרֵיכֶם, locked Deuteronomic idiom for Israelite towns; 20× in chapters 12–26). CRITICAL GLOSS OVERRIDE: Noun חֵלֶק (H2506a, ‘portion/share,’ paired with locked נַחֲלָה H5159; recalling 10:9; Num 18:20) MUST override the automated OSHB homograph gloss ‘smoothness; seductiveness’ (from H2506b). Contains H3068 and H430. Swete LXX mirrors MT closely. 4QpaleoDeutʳ (4Q45) reaches the end of its 12:10–12 segment here."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DEU-12-P1",
+      "is_poetry": false,
+      "analytical": "Guard yourself lest you [sg.] offer-up your [sg.] burnt-offerings in any place that you [sg.] see,",
+      "literary": "Take heed not to offer your burnt offerings in just any place you see,",
+      "dynamic": "Be careful not to offer your burnt offerings at just any place you happen to see;",
+      "exegetical_note": "Shifts via Numeruswechsel from 2mp (vv. 10–12) to corporate 2ms across vv. 13–15, reinforcing centralization with the solemn warning Niphal imperative הִשָּׁמֶר לְךָ (‘guard yourself / take care,’ locked שָׁמַר H8104). Preserves the Hebrew cognate pairing of Hiphil תַּעֲלֶה (עָלָה H5927, ‘cause to ascend / offer up’) with עֹלֹתֶיךָ (‘your ascending/burnt offerings,’ locked H5930). Prohibits arbitrary local altar-building wherever a scenic hilltop or shrine site catches the eye (‘in any place that you see,’ בְּכָל־מָקוֹם אֲשֶׁר תִּרְאֶה). Swete LXX aligns closely with MT."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DEU-12-P1",
+      "is_poetry": false,
+      "analytical": "but rather in the place which YHWH will choose in one of your [sg.] tribes—there you [sg.] shall offer-up your [sg.] burnt-offerings, and there you [sg.] shall do all that I [am] commanding you [sg.].",
+      "literary": "only at the place Yahweh will choose within one of your tribes—there you shall present your burnt offerings, and there you shall carry out all that I command you.",
+      "dynamic": "offer them only at the place Yahweh will choose within one of your tribes. That is where you must present your burnt offerings and carry out everything I am commanding you.",
+      "exegetical_note": "Short form of the centralization formula (first of 11 short-form occurrences in chapters 12–26), specifying בְּאַחַד שְׁבָטֶיךָ (‘in one of your tribes,’ locked שֵׁבֶט H7626, overriding automated gloss ‘rod; staff’; SP reads past בחר ‘has chosen’). Doubly emphatic שָׁם ... וְשָׁם (‘there ... and there’) binds all sacrificial liturgy exclusively to the single divinely elected sanctuary. Swete LXX expands יְהוָה to Κύριος ὁ θεός σου (‘Yahweh your God’), shifts תַּעֲלֶה to 2mp ἀνοίσετε, and appends σήμερον (‘today’). Contains H3068."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DEU-12-P2",
+      "is_poetry": false,
+      "analytical": "However, in all [the] desire of your [sg.] soul [appetite] you [sg.] may slaughter and eat flesh [meat] according to [the] blessing of YHWH your [sg.] God which he has given to you [sg.] in all your [sg.] gates; the unclean and the clean may eat it, like the gazelle and like the deer.",
+      "literary": "Yet whenever your appetite desires, you may slaughter and eat meat within all your gates, in keeping with the blessing Yahweh your God has given you. Unclean and clean alike may eat it, as one eats gazelle and deer.",
+      "dynamic": "Nevertheless, whenever you crave meat, you may slaughter animals and eat meat in any of your towns, as generously as Yahweh your God has blessed you. Both the ceremonially unclean and the clean may eat it, just as you would eat gazelle or deer.",
+      "exegetical_note": "Introduces the crucial legal corollary of cult centralization: permission for non-sacrificial (‘profane’) meat slaughter within local towns (בְּכָל־שְׁעָרֶיךָ, ‘within all your gates’; Swete LXX ἐν πάσῃ πόλει ‘in every city’). Whereas Lev 17:3–4 required all wilderness slaughter of domestic livestock to occur at the Tabernacle entrance, settlement across a broad territory with a single sanctuary necessitates distinguishing secular food slaughter (זָבַח H2076 in its non-cultic sense ‘slaughter for meat’) from altar sacrifice. Because the meat is non-sacrificial, ritually unclean and clean persons (locked טָמֵא H2931 and טָהוֹר H2889) may eat it alike, just like clean wild game—the gazelle and the deer—which were never offered on the altar. CRITICAL GLOSS OVERRIDES: Noun כַּצְּבִי (צְבִי II H6643b, ‘gazelle’; Swete LXX δορκάδα) MUST override automated OSHB homograph gloss ‘beauty; honour’ (from H6643a), and restrictive particle רַק (H7535, ‘however/only’) MUST override ‘thin.’ Contains H3068 and H430."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DEU-12-P2",
+      "is_poetry": false,
+      "analytical": "Only the blood you [pl.] shall not eat; upon the earth [ground] you [sg.] shall pour it out like water.",
+      "literary": "Only the blood you shall not consume; pour it out upon the ground like water.",
+      "dynamic": "Only you must never eat the blood; pour it out on the ground like water.",
+      "exegetical_note": "Maintains the ancient creational and covenantal blood prohibition (Gen 9:4; Lev 3:17; 7:26–27; 17:10–14) even in non-sacrificial home slaughter: instead of dashing blood against an altar (v. 27), it is poured out reverently onto the ground like water (עַל־הָאָרֶץ תִּשְׁפְּכֶנּוּ כַּמָּיִם; שָׁפַךְ H8210). Exhibits rapid mid-verse Numeruswechsel from 2mp תֹאכֵלוּ to 2ms תִּשְׁפְּכֶנּוּ (Swete LXX levels both verbs to 2mp φάγεσθε / ἐκχεεῖτε). Overrides automated glosses ‘thin’ on רַק (H7535) and ‘forasmuch as’ on עַל (H5921)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DEU-12-P2",
+      "is_poetry": false,
+      "analytical": "You [sg.] may not eat within your [sg.] gates [the] tithe of your [sg.] grain and your [sg.] new-wine and your [sg.] fresh-oil, or [the] firstlings of your [sg.] herd and your [sg.] flock, or any of your [sg.] vow-offerings which you [sg.] vow, or your [sg.] freewill-offerings, or [the] contribution of your [sg.] hand;",
+      "literary": "Within your gates you may not eat the tithe of your grain, new wine, or fresh oil; nor the firstborn of your herd and flock; nor any vow offering you pledge, nor your freewill offerings, nor the contribution of your hand;",
+      "dynamic": "You must not eat in your own towns the tithe of your grain, new wine, or olive oil, nor the firstborn of your herds and flocks, nor any of the vow offerings you promise, nor your freewill offerings, nor your special contributions.",
+      "exegetical_note": "Guards against abusing the local-slaughter concession of v. 15 by consuming consecrated offerings at home. Legal idiom לֹא־תוּכַל (יָכֹל H3201, lit. ‘you are not able,’ i.e., ‘you are not permitted’) governs the classic Deuteronomic agricultural triad of Canaan—grain (דָּגָן H1715), new wine (תִּירוֹשׁ H8492), and fresh oil (יִצְהָר H3323, echoing 7:13; 11:14)—alongside firstborn livestock (בְכֹרֹת, locked H1062), vow offerings (נֶדֶר H5088), freewill offerings (נְדָבָה H5071), and the contribution of your hand (תְּרוּמַת יָדֶךָ, locked H8641). Swete LXX omits וְצֹאנֶךָ (‘and of your flock’) and shifts one verb (εὔξησθε) and one pronoun (ὑμῶν) to 2mp."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DEU-12-P2",
+      "is_poetry": false,
+      "analytical": "rather, before [the face of] YHWH your [sg.] God you [sg.] shall eat it, in the place which YHWH your [sg.] God will choose in it—you [sg.], and your [sg.] son and your [sg.] daughter, and your [sg.] male-servant and your [sg.] female-servant, and the Levite who [is] within your [sg.] gates—and you [sg.] shall rejoice before [the face of] YHWH your [sg.] God in every outstretching [undertaking] of your [sg.] hand.",
+      "literary": "but before Yahweh your God you shall eat them, at the place Yahweh your God will choose—you, your son and daughter, your male and female servant, and the Levite who is within your gates—rejoicing before Yahweh your God in every undertaking of your hand.",
+      "dynamic": "Instead, you must eat them in the presence of Yahweh your God at the place Yahweh your God will choose—you, your son and daughter, your male and female servant, and the Levites in your towns—and rejoice before Yahweh your God in everything you accomplish.",
+      "exegetical_note": "Reiterates the joyous sanctuary banquet (vv. 7, 12) in corporate 2ms, carrying three occurrences of the full covenant title יְהוָה אֱלֹהֶיךָ (3× H3068 + 3× H430). Collective singular suffix on תֹּאכְלֶנּוּ (‘eat it,’ referring back to each consecrated gift in v. 17) is preserved in OAV and rendered naturally ‘them’ in OLV/ODV. SP again reads perfect בחר (‘has chosen’). Notably, Swete LXX substitutes ὁ προσήλυτος (‘the resident alien/proselyte’) for MT הַלֵּוִי (‘the Levite,’ locked H3881), likely influenced by the triad ‘Levite, alien, orphan, widow’ elsewhere in Deuteronomy (e.g., 14:29; 16:11, 14). Extant in 4QDeutᶜ (4Q30, 12:18–19)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DEU-12-P2",
+      "is_poetry": false,
+      "analytical": "Guard yourself lest you [sg.] forsake [neglect] the Levite all your [sg.] days upon your [sg.] ground [land].",
+      "literary": "Guard yourself against neglecting the Levite all the days you live upon your land.",
+      "dynamic": "Be careful never to neglect the Levites for as long as you live in your land.",
+      "exegetical_note": "Because closing local shrines deprived village Levites of their former local altar income, Moses issues a dedicated pastoral safeguard on their behalf (echoed in 14:27; 18:1–8). CRITICAL GLOSS OVERRIDE: Qal yiqtol תַּעֲזֹב comes from עָזַב I (H5800a, ‘forsake / neglect / abandon’; Swete LXX μὴ ἐνκαταλίπῃς), overriding the automated OSHB homograph gloss ‘restore; repair’ (from H5800b). Locked noun אַדְמָתֶךָ (אֲדָמָה H127, ‘ground/land’) parallels v. 1. Swete LXX expands כָּל־יָמֶיךָ (‘all your days’) to πάντα τὸν χρόνον ὅσον ἐὰν ζῇς (‘all the time as long as you live’). Extant in 4QDeutᶜ (4Q30, ending its 12:18–19 segment)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "DEU-12-P3",
+      "is_poetry": false,
+      "analytical": "When YHWH your [sg.] God enlarges your [sg.] territory just as he spoke [promised] to you [sg.], and you [sg.] say, “Let me eat flesh [meat],” because your [sg.] soul [appetite] craves to eat flesh [meat], in all [the] desire of your [sg.] soul [appetite] you [sg.] may eat flesh [meat].",
+      "literary": "When Yahweh your God widens your borders, just as he spoke to you, and you say, “Let me eat meat,” because your appetite craves meat, you may eat meat as much as your appetite desires.",
+      "dynamic": "When Yahweh your God expands your territory just as he promised you, and you say, “I want to eat meat,” because you have a strong craving for it, you may eat as much meat as you wish.",
+      "exegetical_note": "WLC paragraph start opening a second, more detailed restatement of non-sacrificial meat slaughter (vv. 20–28), explicitly anticipating future territorial expansion (Hiphil יַרְחִיב from רָחַב H7337 + גְּבוּל H1366, ‘enlarges your territory/border,’ recalling Exod 34:24; Deut 11:24; 19:8). MORPHOLOGY NOTE: Token #9 לָךְ (‘to you’) is a standard 2ms pausal form automatedly mis-tagged Sp2fs in OSHB; it refers to masculine corporate Israel. Embedded cohortative אֹכְלָה בָשָׂר (‘Let me eat meat / I will eat meat’) pairs with cognate Piel תְאַוֶּה (אָוָה H183, ‘craves’) and noun אַוַּת (H185, ‘desire’) alongside locked נֶפֶשׁ (H5315, here ‘appetite/desire’). Contains H3068 and H430. Swete LXX closely follows MT."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "DEU-12-P3",
+      "is_poetry": false,
+      "analytical": "If the place which YHWH your [sg.] God will choose to put his name there is too far from you [sg.], then you [sg.] may slaughter from your [sg.] herd and from your [sg.] flock which YHWH has given to you [sg.], just as I have commanded you [sg.], and you [sg.] may eat within your [sg.] gates in all [the] desire of your [sg.] soul [appetite].",
+      "literary": "Should the place Yahweh your God will choose to set his name there lie too far from you, you may slaughter from the herd and flock Yahweh has given you, just as I commanded you, and eat within your gates to the full desire of your appetite.",
+      "dynamic": "If the place Yahweh your God chooses to establish his name is too far away from you, then you may slaughter animals from the herds and flocks that Yahweh has given you, following the instructions I have given you, and eat the meat in your own towns as much as you desire.",
+      "exegetical_note": "Directly links geographic distance from the single central sanctuary (כִּי־יִרְחַק מִמְּךָ הַמָּקוֹם, רָחַק H7368) to the authorization of local slaughter (וְזָבַחְתָּ, H2076) of cattle and sheep. Repeats the לָשׂוּם שְׁמוֹ שָׁם (‘to put his name there’) centralization formula (SP past בחר ‘has chosen’; Swete LXX ἐπικληθῆναι τὸ ὄνομα αὐτοῦ). Clause כַּאֲשֶׁר צִוִּיתִךָ (‘just as I have commanded you’) refers immediately to the blood-drainage ordinance of v. 16 (vv. 23–24), and was later cited in rabbinic jurisprudence as a scriptural anchor for detailed oral slaughter laws (shechitah). Swete LXX renders the second יְהוָה (second of 2× H3068) as ὁ θεός (‘God’). Contains 2× H3068 and H430."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "DEU-12-P3",
+      "is_poetry": false,
+      "analytical": "Just as the gazelle and the deer are eaten, so you [sg.] shall eat it; the unclean and the clean together may eat it.",
+      "literary": "As gazelle and deer are eaten, so you shall eat it; the unclean and the clean may dine on it together.",
+      "dynamic": "You may eat it just as you would eat gazelle or deer; both the ceremonially unclean and the clean may eat it together.",
+      "exegetical_note": "Echoes v. 15b, reinforcing that non-sacrificial domestic meat stands on the exact same ritual footing as clean wild game. Displays classic impersonal Niphal passive syntax: יֵאָכֵל (‘is eaten’) followed by definite nouns introduced by אֶת־ (אֶת־הַצְּבִי וְאֶת־הָאַיָּל). CRITICAL GLOSS OVERRIDES: הַצְּבִי (צְבִי II H6643b, ‘the gazelle’; Swete LXX ἡ δορκὰς) overrides automated homograph gloss ‘beauty; honour,’ and כֵּן (H3651, ‘so’) overrides ‘forasmuch as.’ Adverb יַחְדָּו (H3162, ‘together/alike’; Swete LXX ὡσαύτως) affirms that ritually unclean and clean Israelites may dine at the same ordinary table. Extant in 4QpaleoDeutʳ (4Q45, 12:22–23)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "DEU-12-P3",
+      "is_poetry": false,
+      "analytical": "Only be-firm [resolute] not to eat the blood, for the blood, it [is] the life [soul], and you [sg.] shall not eat the life [soul] with the flesh.",
+      "literary": "Hold firm only against eating the blood, for the blood is the life; you shall not eat the life together with the flesh.",
+      "dynamic": "Only be completely sure that you never eat the blood, because the blood is the life, and you must not consume the life along with the meat.",
+      "exegetical_note": "States the profound creational theology underlying Israel’s blood taboo: כִּי הַדָּם הוּא הַנָּפֶשׁ (‘for the blood is the life’; locked נֶפֶשׁ H5315, echoing Gen 9:4 and Lev 17:11, 14). Qal imperative חֲזַק (חָזַק H2388, lit. ‘be strong/firm/resolute,’ rendered πρόσεχε ἰσχυρῶς ‘take strict heed’ in Swete LXX) underscores absolute diligence (overriding automated gloss ‘thin’ on רַק H7535). Life belongs solely to the Creator and must never be consumed alongside the flesh (בָּשָׂר, locked H1320); Swete LXX renders the closing clause passively (οὐ βρωθήσεται ἡ ψυχὴ μετὰ τῶν κρεῶν ‘the life shall not be eaten with the meat’). 4QpaleoDeutʳ (4Q45) reaches the end of its ch. 12 extant text at 12:23."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "DEU-12-P3",
+      "is_poetry": false,
+      "analytical": "You [sg.] shall not eat it; upon the earth [ground] you [sg.] shall pour it out like water.",
+      "literary": "Do not consume it; pour it out upon the ground like water.",
+      "dynamic": "Do not eat it; pour it out on the ground like water.",
+      "exegetical_note": "Six-token verse calibrated cleanly across all tiers, repeating v. 16 verbatim except that both verbs stand consistently in 2ms (תֹּאכְלֶנּוּ ... תִּשְׁפְּכֶנּוּ, with 3ms pronominal suffixes referring back to ‘the blood’ in v. 23; Swete LXX pluralizes both to 2mp φάγεσθε / ἐκχεεῖτε). Overrides automated gloss ‘forasmuch as’ on עַל (H5921)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "DEU-12-P3",
+      "is_poetry": false,
+      "analytical": "You [sg.] shall not eat it, so that it may go-well for you [sg.] and for your [sg.] sons [children] after you [sg.], when you [sg.] do what [is] right in [the] eyes of YHWH.",
+      "literary": "Refrain from eating it, so that all may fare well for you and your children after you, as you do what is right in the eyes of Yahweh.",
+      "dynamic": "Do not eat it, so that things will go well for you and your children after you, because you are doing what is right in the sight of Yahweh.",
+      "exegetical_note": "Attaches Deuteronomy’s classic generational-blessing motive clause (לְמַעַן יִיטַב לְךָ וּלְבָנֶיךָ אַחֲרֶיךָ, יָטַב H3190; cf. 4:40; 5:29; 6:18) directly to obedience in the blood law. Deliberately reverses the warning of v. 8 against doing ‘whatever is right in his own eyes’ into doing הַיָּשָׁר בְּעֵינֵי יְהוָה (‘what is right in the eyes of Yahweh’; overriding automated gloss ‘spring’ on עֵינֵי H5869). Swete LXX harmonizes with v. 28 by expanding ‘what is right’ to τὸ καλὸν καὶ τὸ ἀρεστὸν (‘what is good and pleasing’) and adding τοῦ θεοῦ σου (‘your God’). Contains H3068."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "DEU-12-P3",
+      "is_poetry": false,
+      "analytical": "Only your [sg.] holy-things [sacred-gifts] which belong to you [sg.], and your [sg.] vow-offerings, you [sg.] shall take [carry] and go to the place which YHWH will choose.",
+      "literary": "Yet the holy offerings that belong to you and your vow offerings you shall take with you and bring to the place Yahweh will choose,",
+      "dynamic": "However, you must still take your dedicated offerings and your vow offerings and bring them to the place Yahweh will choose.",
+      "exegetical_note": "Balances the secular-slaughter concession of vv. 20–25 with a closing reminder that consecrated gifts (קָדָשֶׁיךָ, locked קֹדֶשׁ H6944, ‘your holy things / sacred gifts’ owed to God) and vow offerings (נְדָרֶיךָ H5088) must still be carried (נָשָׂא H5375) to the chosen sanctuary. Overrides automated gloss ‘thin’ on רַק (H7535). Short centralization formula (SP past בחר ‘has chosen’); Swete LXX expands to the longer formula Κύριος ὁ θεός σου ἐπικληθῆναι τὸ ὄνομα αὐτοῦ ἐκεῖ. Contains H3068. Extant in 4QDeutᶜ (4Q30, 12:26)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "DEU-12-P3",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall offer [make] your [sg.] burnt-offerings—the flesh and the blood—upon [the] altar of YHWH your [sg.] God; and [the] blood of your [sg.] sacrifices shall be poured-out upon [the] altar of YHWH your [sg.] God, and the flesh you [sg.] may eat.",
+      "literary": "presenting your burnt offerings—both flesh and blood—upon the altar of Yahweh your God. As for your other sacrifices, their blood shall be poured out upon the altar of Yahweh your God, while you may eat the flesh.",
+      "dynamic": "There you must present your burnt offerings—both the meat and the blood—on the altar of Yahweh your God. The blood of your other sacrifices must be poured out against the altar of Yahweh your God, while you may eat the meat.",
+      "exegetical_note": "Distinguishes the ritual disposition of the two chief altar offerings: for whole burnt offerings (עֹלֹתֶיךָ, locked H5930), both flesh and blood go entirely to the altar (עַל־מִזְבַּח יְהוָה, locked H4196); for fellowship sacrifices (זְבָחֶיךָ, locked H2077), the blood is poured out against/upon the altar (Niphal יִשָּׁפֵךְ, שָׁפַךְ H8210) while the worshiper eats the meat in joyous communion. SWETE LXX CODEX B MAJOR MINUS: By homoioteleuton jumping from the first ‘flesh’ to the second, Swete LXX omits both blood-and-altar clauses completely, reducing the entire 17-token verse to six Greek words (καὶ ποιήσεις τὰ ὁλοκαυτώματά σου· τὰ δὲ κρέα φάγῃ ‘and you shall offer your burnt offerings, and the meat you shall eat’). Contains 2× H3068 and 2× H430."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "DEU-12-P3",
+      "is_poetry": false,
+      "analytical": "Keep [be careful] and hear [obey] all these words which I [am] commanding you [sg.], so that it may go-well for you [sg.] and for your [sg.] sons [children] after you [sg.] forever, when you [sg.] do what [is] good and what [is] right in [the] eyes of YHWH your [sg.] God.",
+      "literary": "Take heed and obey all these words I command you, so that things may fare well for you and your children after you forever, as you do what is good and right in the eyes of Yahweh your God.",
+      "dynamic": "Be careful to obey all these instructions I am giving you, so that it will always go well for you and your children after you, because you are doing what is good and right in the sight of Yahweh your God.",
+      "exegetical_note": "Seals the centralization and slaughter ordinances (vv. 1–27) with an alliterative hendiadys of imperative + weqatal שְׁמֹר וְשָׁמַעְתָּ (locked שָׁמַר H8104 + שָׁמַע H8085, ‘be careful to listen/obey’; Swete LXX inserts a third verb καὶ ποιήσεις ‘and you shall do’). Expands the promise of v. 25 with עַד־עוֹלָם (‘forever,’ H5769) and pairs locked adjective הַטּוֹב (H2896, ‘good’) with הַיָּשָׁר (H3477, ‘right’) in the eyes of Yahweh your God (overriding automated gloss ‘spring’ on עֵינֵי H5869). Contains H3068 and H430."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "DEU-12-P4",
+      "is_poetry": false,
+      "analytical": "When YHWH your [sg.] God cuts-off the nations where you [sg.] [are] going there to dispossess them from before your [sg.] face, and you [sg.] dispossess them and dwell in their land,",
+      "literary": "When Yahweh your God cuts off from before you the nations you are entering to dispossess, and you dispossess them and settle in their land,",
+      "dynamic": "When Yahweh your God eliminates the nations ahead of you as you go in to dispossess them, and you drive them out and settle in their land,",
+      "exegetical_note": "WLC paragraph start opening the closing anti-syncretism warning (vv. 29–31), framing chapter 12 in an inclusio with vv. 2–4 and bridging seamlessly into the apostasy laws of chapter 13. Hiphil יַכְרִית (locked כָּרַת H3772, ‘cut off / eliminate’; Swete LXX ἐξολεθρεύσῃ) pairs with repeated יָרַשׁ (H3423, inf. const. לָרֶשֶׁת and weqatal וְיָרַשְׁתָּ, ‘dispossess’). Swete LXX expands ‘dispossess them’ to κληρονομῆσαι τὴν γῆν αὐτῶν (‘inherit their land’). Contains H3068 and H430."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "DEU-12-P4",
+      "is_poetry": false,
+      "analytical": "guard yourself lest you [sg.] be ensnared after them after their being-destroyed from before your [sg.] face, and lest you [sg.] inquire concerning their gods, saying, “How did these nations serve their gods, that I also may do so?”",
+      "literary": "guard yourself lest you be snared into following them once they are destroyed before you; and do not inquire after their gods, asking, “How did these nations serve their gods, that I too may do likewise?”",
+      "dynamic": "be careful not to fall into the trap of imitating them after they have been destroyed before you. Do not inquire about their gods and wonder, “How did these nations worship their gods? I will worship the same way.”",
+      "exegetical_note": "Warns against religious curiosity and syncretistic borrowing of conquered Canaanite rituals (an ancient Near Eastern temptation rooted in assuming local land-deities must be appeased in traditional local ways; cf. 2 Kgs 17:26–28). Niphal תִּנָּקֵשׁ (נָקַשׁ H5367, ‘be ensnared/trapped,’ echoing 7:16, 25; Swete LXX paraphrases μὴ ἐκζητήσῃς ἐπακολουθῆσαι ‘do not seek to follow’) pairs with Qal תִּדְרֹשׁ (דָּרַשׁ H1875, ‘inquire/seek,’ deliberately contrasting with the command of v. 5 to seek Yahweh’s dwelling!). Overrides automated glosses ‘rulers; judges’ on both tokens of אֱלֹהֵיהֶם (H430, lowercase foreign ‘their gods’) and ‘forasmuch as’ on כֵּן (H3651, ‘so/thus’). Note rhetorical interrogative אֵיכָה (‘How?’ H349) inside the quoted inner dialogue. Extant in 4QDeutᶜ (4Q30, 12:30–31)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "DEU-12-P4",
+      "is_poetry": false,
+      "analytical": "You [sg.] shall not do thus to YHWH your [sg.] God, for every abomination [detestable-thing] of YHWH which he hates they have done to their gods; for even their sons and their daughters they burn in the fire to their gods.",
+      "literary": "You shall not do so to Yahweh your God, for every abomination Yahweh hates they have performed for their gods; they even burn their sons and daughters in the fire to their gods.",
+      "dynamic": "You must never worship Yahweh your God in that way, because in worshiping their gods they practice every detestable thing that Yahweh hates—they even burn their own sons and daughters in the fire as offerings to their gods.",
+      "exegetical_note": "Forms a deliberate inclusio with v. 4 (‘You shall not do thus to Yahweh your God’; overriding automated gloss ‘forasmuch as’ on כֵּן H3651) and exposes the moral pinnacle of Canaanite cultic depravity: child sacrifice by fire (אֶת־בְּנֵיהֶם וְאֶת־בְּנֹתֵיהֶם יִשְׂרְפוּ בָאֵשׁ לֵאלֹהֵיהֶם, cf. 18:10; Lev 18:21; 20:2–5; 2 Kgs 16:3; 17:17; Jer 7:31; 19:5). Locked noun תּוֹעֲבַת יְהוָה (תּוֹעֵבָה H8441, ‘abomination/detestable thing of Yahweh’) is intensified by אֲשֶׁר שָׂנֵא (‘which he hates,’ שָׂנֵא H8130). Overrides automated gloss ‘rulers; judges’ across all three H430 tokens (1× ‘God’ + 2× lowercase foreign ‘their gods’). Contains 2× H3068; Swete LXX omits Κυρίῳ on the first occurrence (reading τῷ θεῷ σου alone). Extant in 4QDeutᶜ (4Q30). NUMBERING NOTE: MT/WLC closes chapter 12 at v. 31; the verse numbered 12:32 in English Bibles and Swete LXX opens MT chapter 13 as 13:1."
+    }
+  ]
+}

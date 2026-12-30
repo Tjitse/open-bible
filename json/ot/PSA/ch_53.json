@@ -1,0 +1,80 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 53,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-53-P1",
+      "title": "The Fool’s Denial, Universal Corruption, and Longing for Zion’s Deliverance",
+      "start_verse": 1,
+      "end_verse": 7
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-53-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster], according-to Mahalath. A Maskil [contemplative-poem] of David.",
+      "literary": "For the choirmaster, according to Mahalath. A Maskil of David.",
+      "dynamic": "For the choir director, according to Mahalath. A Maskil of David.",
+      "exegetical_note": "Masoretic paragraph start; MT 53:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 53:2–7 = EV 53:1–6; Swete 52:1–7 aligns 1:1 with MT). Elohistic Book II doublet of Psalm 14 (which placed its shorter title inline within poetic v. 1): Psalm 53 contains 0 occurrences of יְהוָה and 7 of אֱלֹהִים, replacing all 4 occurrences of יְהוָה in Psalm 14 with אֱלֹהִים and diverging sharply in v. 6 (cf. Ps 14:5–6). Enigmatic tune or liturgical rubric עַל־מָחֲלַת (‘according to Mahalath,’ מַחֲלַת H4257, recurring only at Ps 88:1; Swete 52:1 transliterates ὑπὲρ μαελέθ) may denote a mournful melody (‘sickness/suffering,’ from חָלָה) or flute/dance accompaniment (from חָלַל/מָחוֹל)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-53-P1",
+      "is_poetry": true,
+      "analytical": "[The] fool has said in his heart, “There is no God.”\nThey have acted-corruptly and done abominable injustice;\nthere is no one doing good.",
+      "literary": "Within his heart the fool declares, “There is no God.”\nCorrupt are they, committing detestable injustice;\nnot a single one practices good.",
+      "dynamic": "Fools tell themselves, “There is no God.”\nThey live corrupt lives and commit detestable injustice;\nnot a single person does what is good.",
+      "exegetical_note": "MT 53:2 [EV 53:1]; Swete 52:2 (Εἶπεν ἄφρων ἐν καρδίᾳ αὐτοῦ Οὐκ ἔστιν θεός. διέφθειραν καὶ ἐβδελύχθησαν ἐν ἀνομίαις, οὐκ ἔστιν ὁ ποιῶν ἀγαθόν.). Matches Ps 14:1 closely while introducing two real MT variants: coordinating conjunction וְ on וְהִתְעִיבוּ and noun עָוֶל (‘injustice, unrighteousness,’ H5766; Swete ἐν ἀνομίαις) in place of Ps 14:1’s עֲלִילָה (‘deed, conduct’). Adjective נָבָל (H5036; Swete ἄφρων) exposes practical moral defiance rather than mere theoretical atheism. Note that Swete 52:2 omits the closing οὐκ ἔστιν ἕως ἑνός that Swete 13:1 appended from v. 3."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-53-P1",
+      "is_poetry": true,
+      "analytical": "God from heaven has looked-down upon [the] sons of humankind,\nto see whether there-is one-acting-wisely,\none-seeking God.",
+      "literary": "From heaven God gazes down at the children of humankind,\nwatching to see if anyone shows wisdom,\nif any seek after God.",
+      "dynamic": "God gazes down from heaven at all humanity\nto see whether anyone has true understanding,\nanyone who truly seeks God.",
+      "exegetical_note": "MT 53:3 [EV 53:2]; Swete 52:3 (ὁ θεὸς ἐκ τοῦ οὐρανοῦ διέκυψεν ἐπὶ τοὺς υἱοὺς τῶν ἀνθρώπων, τοῦ ἰδεῖν εἰ ἔστιν συνίων ἢ ἐκζητῶν τὸν θεόν.). Elohistic counterpart to Ps 14:2, substituting אֱלֹהִים (‘God,’ H430) for יְהוָה at the opening of the verse. Hiphil הִשְׁקִיף (‘looked down,’ שָׁקַף H8259) inspects humankind for any מַשְׂכִּיל (‘one acting wisely,’ שָׂכַל H7919) who is דֹּרֵשׁ אֶת־אֱלֹהִים (‘seeking God,’ דָּרַשׁ H1875)—directly echoed in Paul’s indictment in Rom 3:11 (SR: οὐκ ἔστιν συνίων, οὐκ ἔστιν ὁ ἐκζητῶν τὸν Θεόν)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-53-P1",
+      "is_poetry": true,
+      "analytical": "Every-one of them has turned-back; together they have become-tainted;\nthere is no one doing good,\nthere is not even one.",
+      "literary": "Every one has fallen back; all alike have soured;\nnone practices good—\nno, not a single one.",
+      "dynamic": "Everyone has turned back; together they have gone rotten;\nnot a single person does what is good—\nno, not one.",
+      "exegetical_note": "MT 53:4 [EV 53:3]; Swete 52:4 (πάντες ἐξέκλιναν, ἅμα ἠχρεώθησαν, οὐκ ἔστιν ποιῶν ἀγαθόν, οὐκ ἔστιν ἕως ἑνός.). Parallel to Ps 14:3 with two distinct MT forms in colon 1: suffixed כֻּלּוֹ (‘the whole of it / every one of them’) + Qal סָג (סוּג, ‘turn back, fall away, backslide,’ H5472) instead of Ps 14:3’s הַכֹּל סָר (סוּר ‘turn aside’). Rare Niphal נֶאֱלָחוּ (אָלַח, ‘become tainted, spoiled,’ H444, only 3× OT: Job 15:16; Ps 14:3; 53:4) seals the verdict. Paul quotes vv. 2–4 (with Ps 14:1–3) via Greek in Rom 3:10–12 (SR: Οὐκ ἔστιν δίκαιος, οὐδὲ εἷς, οὐκ ἔστιν συνίων, οὐκ ἔστιν ὁ ἐκζητῶν τὸν Θεόν. Πάντες ἐξέκλιναν, ἅμα ἠχρεώθησαν· οὐκ ἔστιν ποιῶν χρηστότητα, οὐκ ἔστιν ἕως ἑνός). Major textual note: the eight-line composite catena paralleling Rom 3:13–18 (assembled from Ps 5:10; 140:4; 10:7; Isa 59:7–8; Ps 36:2) and appended into Swete LXX 13:3 (Ps 14:3) is completely absent from both MT 53:4 and Swete 52:4."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-53-P1",
+      "is_poetry": true,
+      "analytical": "Have they not known, workers of iniquity,\n[those] devouring my people [as] they eat bread?\nGod they have not called-upon.",
+      "literary": "Do these evildoers know nothing—\nthose who consume my people as casually as bread\nand never call on God?",
+      "dynamic": "Will these evildoers never learn—\nthese people who devour my people as easily as eating bread,\nand refuse to call out to God?",
+      "exegetical_note": "MT 53:5 [EV 53:4]; Swete 52:5 (οὐχὶ γνώσονται πάντες οἱ ἐργαζόμενοι τὴν ἀνομίαν, οἱ ἔσθοντες τὸν λαόν μου βρώσει ἄρτου; τὸν θεὸν οὐκ ἐπεκαλέσαντο.). Differs from doublet Ps 14:4 in two exact MT details: omits כָּל before פֹּעֲלֵי אָוֶן (‘workers of iniquity’—though Swete 52:5 retains πάντες) and replaces יְהוָה with אֱלֹהִים (‘God’) in colon 3."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-53-P1",
+      "is_poetry": true,
+      "analytical": "There they dreaded a dread [where] there-was no dread,\nfor God has scattered [the] bones of the one-encamping-against you;\nyou have put-[them]-to-shame, for God has rejected them.",
+      "literary": "There they are gripped with overwhelming dread where no dread was,\nfor God has scattered the bones of him who besieges you;\nyou have put them to shame, because God has rejected them.",
+      "dynamic": "There sheer terror overwhelms them where there was nothing to fear,\nfor God has scattered the bones of those who lay siege against you;\nyou have put them to utter shame, because God himself has rejected them.",
+      "exegetical_note": "MT 53:6 [EV 53:5]; Swete 52:6 (ἐκεῖ φοβηθήσονται φόβον οὗ οὐκ ἦν φόβος, ὅτι ὁ θεὸς διεσκόρπισεν ὀστᾶ ἀνθρωπαρέσκων· κατῃσχύνθησαν, ὅτι ὁ θεὸς ἐξουδένωσεν αὐτούς.). WLC marks a paseq after שָׁם. Marks the major textual divergence from doublet Ps 14:5–6—sharing striking consonantal echoes yet delivering a vivid military deliverance oracle (adding לֹא־הָיָה פָחַד ‘where there was no dread,’ which Swete 13:5 retroactively harmonized into Ps 14:5!). Piel פִּזַּר (‘scattered,’ פָּזַר H6340) + עַצְמוֹת חֹנָךְ (‘the bones of the one encamping against / besieging you,’ חָנָה H2583) pictures an annihilated invading army (note Swete ἀνθρωπαρέσκων ‘of men-pleasers’ read a different consonantal word). Note on morphology: final suffix -āk on חֹנָךְ is the pausal 2ms masculine suffix addressing Israel/the king (tagged Sp2fs in automated OSHB parsers, yet unambiguously 2ms, confirmed by immediately following 2ms Hiphil הֱבִשֹׁתָה ‘you have put to shame,’ בּוּשׁ H954; Swete shifts to passive κατῃσχύνθησαν ‘they were put to shame’). Closing verb מְאָסָם is BDB מָאַס I (‘has rejected them,’ H3988)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-53-P1",
+      "is_poetry": true,
+      "analytical": "Who will give out-of Zion [the] salvations of Israel?\nWhen God restores [the] fortunes [captivity] of his people,\nlet Jacob rejoice; let Israel be glad!",
+      "literary": "Oh, that Israel’s full deliverance would rise from Zion!\nWhen God brings back his people’s fortunes,\nlet Jacob exult, and Israel be glad!",
+      "dynamic": "Oh, that complete rescue for Israel would come forth from Zion!\nWhen God restores his people’s fortunes,\nJacob will rejoice and Israel will be filled with gladness!",
+      "exegetical_note": "MT 53:7 [EV 53:6]; Swete 52:7 (τίς δώσει ἐκ Σιὼν τὸ σωτήριον τοῦ Ἰσραήλ; ἐν τῷ ἀποστρέψαι Κύριον τὴν αἰχμαλωσίαν τοῦ λαοῦ αὐτοῦ ἀγαλλιάσεται Ἰακὼβ καὶ εὐφρανθήσεται Ἰσραήλ.). Parallels Ps 14:7 with two exact MT variants: intensive feminine plural יְשֻׁעוֹת (‘salvations / complete deliverance,’ H3444) instead of Ps 14:7’s singular יְשׁוּעַת, and Elohistic אֱלֹהִים (‘God’) in place of Ps 14:7’s יְהוָה (note Swete 52:7 harmonizes back to Κύριον). Retains the classic restoration idiom שׁוּב שְׁבוּת (‘restore the fortunes / turn back the captivity,’ H7725 + H7622; Swete τὴν αἰχμαλωσίαν)."
+    }
+  ]
+}

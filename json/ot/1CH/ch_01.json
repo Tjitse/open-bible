@@ -1,0 +1,527 @@
+{
+  "book_code": "1CH",
+  "book_name": "1 Chronicles",
+  "chapter": 1,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1CH-01-P1",
+      "title": "From Adam to Noah",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "1CH-01-P2",
+      "title": "The Descendants of Noah’s Sons",
+      "start_verse": 5,
+      "end_verse": 23
+    },
+    {
+      "id": "1CH-01-P3",
+      "title": "From Shem to Abraham",
+      "start_verse": 24,
+      "end_verse": 27
+    },
+    {
+      "id": "1CH-01-P4",
+      "title": "The Sons of Ishmael, Keturah, and Isaac",
+      "start_verse": 28,
+      "end_verse": 34
+    },
+    {
+      "id": "1CH-01-P5",
+      "title": "The Descendants of Esau and the Kings and Chiefs of Edom",
+      "start_verse": 35,
+      "end_verse": 54
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1CH-01-P1",
+      "is_poetry": false,
+      "analytical": "Adam, Seth, Enosh;",
+      "literary": "Adam, Seth, Enosh,",
+      "dynamic": "The human family line began with Adam, Seth, and Enosh,",
+      "exegetical_note": "WLC paragraph start (first of 24 in ch. 1: vv. 1, 5, 6, 8, 10, 11, 13, 17, 18, 24, 28, 29, 32, 33, 34, 35, 36, 37, 38, 40, 41, 42, 43, 52). Chapter 1 overview: 54 prose genealogical verses (422 WLC tokens), 0 occurrences of the Tetragrammaton (H3068) or Elohim (H430), 3 Masoretic Ketiv/Qere pairs (vv. 11, 46, 51), and 41 of 54 verses present in Swete’s Septuagint (1 Paralipomena, Codex Vaticanus [LXX-B], non-kaige Old Greek profile), which genuinely omits vv. 11–16 and 18–23, truncates v. 17, and transposes v. 48 into v. 51. Beginning Israel’s history with bare vertical names from Adam (אָדָם, H121) rather than Abraham, the Chronicler anchors Israel’s identity within the universal story of creation (compare Gen 5:3–6)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1CH-01-P1",
+      "is_poetry": false,
+      "analytical": "Kenan, Mahalalel, Jared;",
+      "literary": "Kenan, Mahalalel, Jared,",
+      "dynamic": "followed by Kenan, Mahalalel, and Jared,",
+      "exegetical_note": "Continues the bare ten-generation linear chain from Adam to Noah distilled from Gen 5:9–18, compressing each patriarch’s lifespan and narrative refrain into a single proper name (קֵינָן H7018, מַהֲלַלְאֵל H4111, יָרֶד H3382; Swete LXX Καινάν, Μαλελεήλ, Ἰάρεδ)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1CH-01-P1",
+      "is_poetry": false,
+      "analytical": "Enoch, Methuselah, Lamech;",
+      "literary": "Enoch, Methuselah, Lamech,",
+      "dynamic": "then Enoch, Methuselah, and Lamech,",
+      "exegetical_note": "Completes the pre-flood patriarchs before Noah (חֲנוֹךְ H2585, מְתוּשֶׁלַח H4968, לָמֶךְ H3929; compare Gen 5:21–28; Swete LXX Ἑνώχ, Μαθθουσάλα, Λάμεχ)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1CH-01-P1",
+      "is_poetry": false,
+      "analytical": "Noah; Shem, Ham, and Japheth.",
+      "literary": "Noah; Shem, Ham, and Japheth.",
+      "dynamic": "and Noah, the father of Shem, Ham, and Japheth.",
+      "exegetical_note": "Shifts abruptly without a verb from vertical father-to-son succession (vv. 1–4a) to Noah’s three horizontal sons (שֵׁם H8035, חָם H2526, וָיָפֶת H3315; compare Gen 5:32). Swete LXX explicitly clarifies the shift by inserting υἱοὶ Νῶε (‘sons of Noah’) before Shem, Ham, and Japheth."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1CH-01-P2",
+      "is_poetry": false,
+      "analytical": "[The] sons of Japheth: Gomer, and Magog, and Madai, and Javan, and Tubal, and Meshech, and Tiras.",
+      "literary": "The sons of Japheth were Gomer, Magog, Madai, Javan, Tubal, Meshech, and Tiras.",
+      "dynamic": "Japheth’s sons were Gomer, Magog, Madai, Javan, Tubal, Meshech, and Tiras.",
+      "exegetical_note": "WLC paragraph start. Opens the Chronicler’s abridged Table of Nations (vv. 5–23, drawn from Gen 10:2–29), treating the non-chosen lines of Japheth and Ham before narrowing to Shem. Swete LXX lists an eighth name, Ἐλεισά (Elishah), between Javan and Tubal (mirroring the Septuagint of Gen 10:2)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1CH-01-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Gomer: Ashkenaz, and Diphath, and Togarmah.",
+      "literary": "The sons of Gomer were Ashkenaz, Diphath, and Togarmah.",
+      "dynamic": "Gomer’s sons were Ashkenaz, Diphath, and Togarmah.",
+      "exegetical_note": "WLC paragraph start. MT reads דִיפַת (‘Diphath,’ H7384), a graphic dalet/resh variant of רִיפַת (‘Riphath’) in Gen 10:3; Swete LXX reads Ἐρειφάθ (reflecting Riphath). Primary tiers faithfully preserve the Masoretic form Diphath."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1CH-01-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Javan: Elishah, and Tarshish, [the] Kittim, and [the] Rodanim.",
+      "literary": "The sons of Javan were Elishah, Tarshish, the Kittim, and the Rodanim.",
+      "dynamic": "Javan’s sons were Elishah, Tarshish, the Kittim, and the Rodanim.",
+      "exegetical_note": "MT spells תַּרְשִׁישָׁה (Tarshish with final -āh) and רוֹדָנִים (‘Rodanim,’ H1721, referring to the inhabitants of Rhodes; compare Swete LXX Ῥόδιοι ‘Rhodians’), contrasting with the graphic dalet/resh variant דֹּדָנִים (‘Dodanim’) in Gen 10:4 MT."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1CH-01-P2",
+      "is_poetry": false,
+      "analytical": "[The] sons of Ham: Cush, and Egypt, Put, and Canaan.",
+      "literary": "The sons of Ham were Cush, Egypt, Put, and Canaan.",
+      "dynamic": "Ham’s sons were Cush, Egypt, Put, and Canaan.",
+      "exegetical_note": "WLC paragraph start. Strictly renders כְּנָעַן (H3667) as the proper name ‘Canaan’ (not the homonymous common noun ‘merchant’) and מִצְרַיִם (H4714) as ‘Egypt’ (transliterated Mizraim in older conventions; Swete LXX Μεστράιμ)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1CH-01-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Cush: Seba, and Havilah, and Sabta, and Raamah, and Sabteca. And [the] sons of Raamah: Sheba and Dedan.",
+      "literary": "The sons of Cush were Seba, Havilah, Sabta, Raamah, and Sabteca. The sons of Raamah were Sheba and Dedan.",
+      "dynamic": "Cush’s sons were Seba, Havilah, Sabta, Raamah, and Sabteca. Raamah’s sons were Sheba and Dedan.",
+      "exegetical_note": "Closely parallels Gen 10:7, showing the Chronicler’s late-Hebrew / Aramaizing preference for final aleph in סַבְתָּא (Sabta), רַעְמָא (Raamah), and סַבְתְּכָא (Sabteca) where Gen 10:7 writes final he on סַבְתָּה and רַעְמָה."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1CH-01-P2",
+      "is_poetry": false,
+      "analytical": "And Cush fathered Nimrod; he began to be a mighty-man [warrior] in the earth.",
+      "literary": "Cush fathered Nimrod, who was the first to become a mighty warrior on the earth.",
+      "dynamic": "Cush was also the father of Nimrod, who became the first mighty warrior on earth.",
+      "exegetical_note": "WLC paragraph start. Hiphil Qatal הֵחֵל comes from חָלַל IV (‘begin,’ H2490, strictly distinct from homograph חָלַל III ‘profane/defile’). Consistently renders גִּבּוֹר (H1368) as ‘mighty warrior.’ While the Chronicler omits the fuller Mesopotamian city list of Gen 10:9–12, Swete LXX harmonizes toward Gen 10:9 by expanding גִּבּוֹר to γίγας κυνηγὸς (‘a giant hunter’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1CH-01-P2",
+      "is_poetry": false,
+      "analytical": "And Egypt fathered [the] Ludim, and [the] Anamim, and [the] Lehabim, and [the] Naphtuhim,",
+      "literary": "Egypt fathered the Ludim, the Anamim, the Lehabim, the Naphtuhim,",
+      "dynamic": "Egypt was the ancestor of the Ludim, the Anamim, the Lehabim, the Naphtuhim,",
+      "exegetical_note": "WLC paragraph start. Masoretic Ketiv/Qere pair: Ketiv לודיים (plene gentilic plural Ludiyyim) vs Qere לוּדִים (‘Ludim,’ H3866, matching Gen 10:13); all three primary tiers follow Qere. Together with vv. 12–16, this verse is genuinely absent in Codex Vaticanus (Swete LXX-B), which moves directly from Nimrod (v. 10) to the truncated opening of Shem’s line (v. 17)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1CH-01-P2",
+      "is_poetry": false,
+      "analytical": "and [the] Pathrusim, and [the] Casluhim—from whom [the] Philistines went-forth—and [the] Caphtorim.",
+      "literary": "the Pathrusim, the Casluhim—from whom the Philistines came—and the Caphtorim.",
+      "dynamic": "the Pathrusim, the Casluhim (from whom the Philistines descended), and the Caphtorim.",
+      "exegetical_note": "Parallels Gen 10:14 verbatim. The relative clause אֲשֶׁר יָצְאוּ מִשָּׁם פְּלִשְׁתִּים (‘from whom the Philistines went forth’) stands immediately after the Casluhim in MT (compare Amos 9:7 and Jer 47:4, which link Philistine origins to Caphtor / Crete). Genuinely absent in Codex Vaticanus (Swete LXX-B), which omits vv. 11–16."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1CH-01-P2",
+      "is_poetry": false,
+      "analytical": "And Canaan fathered Sidon his firstborn, and Heth,",
+      "literary": "Canaan fathered Sidon his firstborn, and Heth,",
+      "dynamic": "Canaan was the father of Sidon his firstborn, and of Heth,",
+      "exegetical_note": "WLC paragraph start. Strictly renders כְּנַעַן (H3667) as the proper name ‘Canaan’ (not ‘merchant’) and consistently renders בְּכוֹר (H1060) as ‘firstborn.’ Genuinely absent in Codex Vaticanus (Swete LXX-B), which omits vv. 11–16."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1CH-01-P2",
+      "is_poetry": false,
+      "analytical": "and the Jebusite, and the Amorite, and the Girgashite,",
+      "literary": "and the Jebusites, the Amorites, the Girgashites,",
+      "dynamic": "as well as the ancestor of the Jebusites, the Amorites, the Girgashites,",
+      "exegetical_note": "Hebrew uses articular masculine singular gentilic nouns (הַיְבוּסִי, הָאֱמֹרִי, הַגִּרְגָּשִׁי) collectively for ethnic groups; OAV retains singular morphology while OLV and ODV render natural English plurals (compare Gen 10:16). Genuinely absent in Codex Vaticanus (Swete LXX-B), which omits vv. 11–16."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1CH-01-P2",
+      "is_poetry": false,
+      "analytical": "and the Hivite, and the Arkite, and the Sinite,",
+      "literary": "the Hivites, the Arkites, the Sinites,",
+      "dynamic": "the Hivites, the Arkites, the Sinites,",
+      "exegetical_note": "Continues the collective singular gentilics of northern Canaan and coastal Phoenicia from Gen 10:17 (הַחִוִּי H2340, הַעַרְקִי H6208, הַסִּינִי H5513). Genuinely absent in Codex Vaticanus (Swete LXX-B), which omits vv. 11–16."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1CH-01-P2",
+      "is_poetry": false,
+      "analytical": "and the Arvadite, and the Zemarite, and the Hamathite.",
+      "literary": "the Arvadites, the Zemarites, and the Hamathites.",
+      "dynamic": "the Arvadites, the Zemarites, and the Hamathites.",
+      "exegetical_note": "Completes the Canaanite gentilics (הָאַרְוָדִי H721, הַצְּמָרִי H6786, הַחֲמָתִי H2577), omitting the territorial summary of Gen 10:18b–20. Genuinely absent in Codex Vaticanus (Swete LXX-B), which omits vv. 11–16."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1CH-01-P2",
+      "is_poetry": false,
+      "analytical": "[The] sons of Shem: Elam, and Asshur, and Arpachshad, and Lud, and Aram, and Uz, and Hul, and Gether, and Meshech.",
+      "literary": "The sons of Shem were Elam, Asshur, Arpachshad, Lud, Aram, Uz, Hul, Gether, and Meshech.",
+      "dynamic": "Shem’s descendants were Elam, Asshur, Arpachshad, Lud, Aram, Uz, Hul, Gether, and Meshech.",
+      "exegetical_note": "WLC paragraph start. Compresses Gen 10:22–23 by appending Aram’s four sons (Uz, Hul, Gether, and Meshech—MT מֶשֶׁךְ H4902 for Gen 10:23 מַשׁ ‘Mash’) directly onto Shem’s list without repeating the heading ‘the sons of Aram.’ Severely truncated in Codex Vaticanus (Swete LXX-B), which reads only Υἱοὶ Σήμ· Αἰλὰμ καὶ Ἀσσοὺρ (‘The sons of Shem: Elam and Asshur’) before omitting vv. 18–23 and resuming at v. 24."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1CH-01-P2",
+      "is_poetry": false,
+      "analytical": "And Arpachshad fathered Shelah, and Shelah fathered Eber.",
+      "literary": "Arpachshad fathered Shelah, and Shelah fathered Eber.",
+      "dynamic": "Arpachshad was the father of Shelah, and Shelah was the father of Eber.",
+      "exegetical_note": "WLC paragraph start. Parallels Gen 10:24 MT directly (without the extra generation ‘Cainan’ found in Gen 10:24 LXX and Luke 3:36). Together with vv. 19–23, this verse is genuinely absent in Codex Vaticanus (Swete LXX-B)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1CH-01-P2",
+      "is_poetry": false,
+      "analytical": "And to Eber were born two sons: [the] name of the one [was] Peleg, because in his days the earth was divided; and [the] name of his brother [was] Joktan.",
+      "literary": "Two sons were born to Eber: one was named Peleg, for in his days the earth was divided, and his brother was named Joktan.",
+      "dynamic": "Eber had two sons. One was named Peleg, because the earth was divided during his lifetime, and his brother was named Joktan.",
+      "exegetical_note": "Preserves the explicit Hebrew paronomasia between פֶּלֶג (‘Peleg,’ H6389) and Niphal Qatal נִפְלְגָה (‘was divided,’ from פָּלַג H6385; compare Gen 10:25). Singular Pual Qatal יֻלַּד precedes compound subject שְׁנֵי בָנִים (‘two sons’), normal Hebrew verb-initial agreement. Genuinely absent in Codex Vaticanus (Swete LXX-B), which omits vv. 18–23."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1CH-01-P2",
+      "is_poetry": false,
+      "analytical": "And Joktan fathered Almodad, and Sheleph, and Hazarmaveth, and Jerah,",
+      "literary": "Joktan fathered Almodad, and Sheleph, and Hazarmaveth, and Jerah,",
+      "dynamic": "Joktan was the father of Almodad, Sheleph, Hazarmaveth, Jerah,",
+      "exegetical_note": "Opens Joktan’s thirteen Arabian-peninsula clans (vv. 20–23, paralleling Gen 10:26–29). Genuinely absent in Codex Vaticanus (Swete LXX-B), which omits vv. 18–23."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1CH-01-P2",
+      "is_poetry": false,
+      "analytical": "and Hadoram, and Uzal, and Diklah,",
+      "literary": "and Hadoram, and Uzal, and Diklah,",
+      "dynamic": "as well as Hadoram, Uzal, and Diklah,",
+      "exegetical_note": "Continues Joktan’s sons (הֲדוֹרָם H1913, אוּזָל H187, דִּקְלָה H1853; compare Gen 10:27). Genuinely absent in Codex Vaticanus (Swete LXX-B), which omits vv. 18–23."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1CH-01-P2",
+      "is_poetry": false,
+      "analytical": "and Ebal, and Abimael, and Sheba,",
+      "literary": "and Ebal, and Abimael, and Sheba,",
+      "dynamic": "along with Ebal, Abimael, and Sheba,",
+      "exegetical_note": "MT spells עֵיבָל (‘Ebal,’ H5858), differing slightly in its vowel letter from עוֹבָל (‘Obal’) in Gen 10:28. Genuinely absent in Codex Vaticanus (Swete LXX-B), which omits vv. 18–23."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1CH-01-P2",
+      "is_poetry": false,
+      "analytical": "and Ophir, and Havilah, and Jobab; all these [were the] sons of Joktan.",
+      "literary": "Ophir, Havilah, and Jobab. All these were the sons of Joktan.",
+      "dynamic": "Ophir, Havilah, and Jobab. All of these were sons of Joktan.",
+      "exegetical_note": "Concludes the Table of Nations (omitting the geographic boundary note of Gen 10:30–32). Genuinely absent in Codex Vaticanus (Swete LXX-B), which omits vv. 18–23."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1CH-01-P3",
+      "is_poetry": false,
+      "analytical": "Shem, Arpachshad, Shelah;",
+      "literary": "Shem, Arpachshad, Shelah,",
+      "dynamic": "The line from Shem continued through Arpachshad and Shelah,",
+      "exegetical_note": "WLC paragraph start, with a Masoretic paseq divider following שֵׁם. Distills the ten-generation post-flood lineage of Gen 11:10–26 into a crisp vertical column matching vv. 1–4. Codex Vaticanus (Swete LXX-B) resumes here after omitting vv. 18–23, opening directly with καὶ Ἀρφαξάδ, Σαλά (‘and Arpachshad, Sala’) without repeating Shem."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1CH-01-P3",
+      "is_poetry": false,
+      "analytical": "Eber, Peleg, Reu;",
+      "literary": "Eber, Peleg, Reu,",
+      "dynamic": "followed by Eber, Peleg, and Reu,",
+      "exegetical_note": "Continues the linear Shemite genealogy (עֵבֶר H5677, פֶּלֶג H6389, רְעוּ H7466; compare Gen 11:14–19; Swete LXX Ἔβερ, Φάλεχ, Ῥαγαύ)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1CH-01-P3",
+      "is_poetry": false,
+      "analytical": "Serug, Nahor, Terah;",
+      "literary": "Serug, Nahor, Terah,",
+      "dynamic": "then Serug, Nahor, and Terah,",
+      "exegetical_note": "Continues the vertical lineage down to Abraham’s father Terah (שְׂרוּג H8286, נָחוֹר H5152, תָּרַח H8646; compare Gen 11:20–26; Swete LXX Σερούχ, Ναχώρ, Θάρα)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1CH-01-P3",
+      "is_poetry": false,
+      "analytical": "Abram, he [is] Abraham.",
+      "literary": "Abram, that is, Abraham.",
+      "dynamic": "and Abram, who is also known as Abraham.",
+      "exegetical_note": "Compact nominal clause אַבְרָם הוּא אַבְרָהָם (H87, H1931, H85) encapsulates the covenant renaming of Gen 17:5 in three words. Swete LXX abbreviates the entire verse to the single name Ἀβραάμ."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1CH-01-P4",
+      "is_poetry": false,
+      "analytical": "[The] sons of Abraham: Isaac and Ishmael.",
+      "literary": "The sons of Abraham were Isaac and Ishmael.",
+      "dynamic": "Abraham was the father of Isaac and Ishmael.",
+      "exegetical_note": "WLC paragraph start. Places Isaac before Ishmael by covenant priority even though Ishmael was older, then follows the Chronicler’s regular structural pattern by tracing the non-elect lines (Ishmael, vv. 29–31; Keturah’s sons, vv. 32–33) before returning to Isaac (v. 34)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1CH-01-P4",
+      "is_poetry": false,
+      "analytical": "These [are] their generations: [the] firstborn of Ishmael, Nebaioth; and Kedar, and Adbeel, and Mibsam,",
+      "literary": "These are their generations: the firstborn of Ishmael, Nebaioth; then Kedar, Adbeel, Mibsam,",
+      "dynamic": "Here is the account of their descendants: Ishmael’s firstborn was Nebaioth, followed by Kedar, Adbeel, Mibsam,",
+      "exegetical_note": "WLC paragraph start. Consistently renders תּוֹלְדוֹת (H8435) as ‘generations / account’ and בְּכוֹר (H1060) as ‘firstborn,’ echoing Gen 25:12–13. Swete LXX omits the possessive suffix ‘their’ and joins ‘generations’ directly to ‘firstborn of Ishmael’ (αὗται δὲ αἱ γενέσεις πρωτοτόκου Ἰσμαήλ)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "1CH-01-P4",
+      "is_poetry": false,
+      "analytical": "Mishma, and Dumah, Massa, Hadad, and Tema,",
+      "literary": "Mishma, Dumah, Massa, Hadad, Tema,",
+      "dynamic": "Mishma, Dumah, Massa, Hadad, Tema,",
+      "exegetical_note": "Continues Ishmael’s twelve tribal sons (compare Gen 25:14–15). MT חֲדַד (‘Hadad,’ H2301) is a graphic dalet/resh variant of חֲדַר (‘Hadar’) found in some manuscripts of Gen 25:15; Swete LXX transcribes Χονδάν."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "1CH-01-P4",
+      "is_poetry": false,
+      "analytical": "Jetur, Naphish, and Kedemah. These [are] they, [the] sons of Ishmael.",
+      "literary": "Jetur, Naphish, and Kedemah. These are the sons of Ishmael.",
+      "dynamic": "Jetur, Naphish, and Kedemah. These were the sons of Ishmael.",
+      "exegetical_note": "Concludes the twelve Ishmaelite lines with the emphatic resumptive pronoun construction אֵלֶּה הֵם בְּנֵי יִשְׁמָעֵאל (‘these are they, the sons of Ishmael’; compare Gen 25:15–16, omitting the reference to their twelve encampments and chieftains)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "1CH-01-P4",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Keturah, concubine of Abraham: she bore Zimran, and Jokshan, and Medan, and Midian, and Ishbak, and Shuah. And [the] sons of Jokshan: Sheba and Dedan.",
+      "literary": "The sons of Keturah, Abraham’s concubine: she bore Zimran, Jokshan, Medan, Midian, Ishbak, and Shuah. The sons of Jokshan were Sheba and Dedan.",
+      "dynamic": "Keturah, Abraham’s concubine, bore him Zimran, Jokshan, Medan, Midian, Ishbak, and Shuah. Jokshan’s sons were Sheba and Dedan.",
+      "exegetical_note": "WLC paragraph start. MT opens with a compressed heading-plus-clause construction (‘And the sons of Keturah, concubine of Abraham: she bore...’; compare Gen 25:1–3, where Keturah is called ‘a wife,’ while Gen 25:6 refers to Abraham’s ‘concubines,’ פִּילַגְשִׁים H6370). Swete LXX reverses Sheba and Dedan (Δαιδὰν καὶ Σαβαί)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "1CH-01-P4",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Midian: Ephah, and Epher, and Hanoch, and Abida, and Eldaah. All these [were the] sons of Keturah.",
+      "literary": "The sons of Midian were Ephah, Epher, Hanoch, Abida, and Eldaah. All these were the descendants of Keturah.",
+      "dynamic": "Midian’s sons were Ephah, Epher, Hanoch, Abida, and Eldaah. All of these were descendants of Keturah.",
+      "exegetical_note": "WLC paragraph start. Matches Gen 25:4 closely, summarizing both sons and grandsons under כָּל־אֵלֶּה בְּנֵי קְטוּרָה (‘all these were the sons/descendants of Keturah’; חֲנוֹךְ H2585 is spelled Hanoch here, matching Gen 25:4)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "1CH-01-P4",
+      "is_poetry": false,
+      "analytical": "And Abraham fathered Isaac. [The] sons of Isaac: Esau and Israel.",
+      "literary": "Abraham fathered Isaac. The sons of Isaac were Esau and Israel.",
+      "dynamic": "Abraham was the father of Isaac, and Isaac’s sons were Esau and Israel.",
+      "exegetical_note": "WLC paragraph start. Characteristically, the Chronicler calls the covenant patriarch יִשְׂרָאֵל (‘Israel,’ H3478) rather than Jacob (a preference maintained throughout Chronicles except in the poetic citation at 1 Chr 16:13, 17). Swete LXX harmonizes toward Genesis by reading Ἰακὼβ καὶ Ἠσαύ (‘Jacob and Esau’), both substituting Jacob and reversing the birth order."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "1CH-01-P5",
+      "is_poetry": false,
+      "analytical": "[The] sons of Esau: Eliphaz, Reuel, and Jeush, and Jalam, and Korah.",
+      "literary": "The sons of Esau were Eliphaz, Reuel, Jeush, Jalam, and Korah.",
+      "dynamic": "Esau’s sons were Eliphaz, Reuel, Jeush, Jalam, and Korah.",
+      "exegetical_note": "WLC paragraph start. Compresses Esau’s sons by his three wives from Gen 36:4–5, 14 into a single five-name list before turning to the Edomite sub-clans, Seirite clans, kings, and chiefs (vv. 35–54)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "1CH-01-P5",
+      "is_poetry": false,
+      "analytical": "[The] sons of Eliphaz: Teman, and Omar, Zephi, and Gatam, Kenaz, and Timna, and Amalek.",
+      "literary": "The sons of Eliphaz were Teman, Omar, Zephi, Gatam, Kenaz, Timna, and Amalek.",
+      "dynamic": "Eliphaz’s descendants were Teman, Omar, Zephi, Gatam, Kenaz, Timna, and Amalek.",
+      "exegetical_note": "WLC paragraph start. MT spells צְפִי (‘Zephi,’ H6825, vs צְפוֹ ‘Zepho’ in Gen 36:11) and compresses Gen 36:12 (where Timna is Eliphaz’s concubine who bore Amalek) by listing וְתִמְנָע וַעֲמָלֵק directly in the series. Swete LXX clarifies the relationship by reading καὶ τῆς Θαμνὰ Ἀμαλήκ (‘and of Timna, Amalek’)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "1CH-01-P5",
+      "is_poetry": false,
+      "analytical": "[The] sons of Reuel: Nahath, Zerah, Shammah, and Mizzah.",
+      "literary": "The sons of Reuel were Nahath, Zerah, Shammah, and Mizzah.",
+      "dynamic": "Reuel’s sons were Nahath, Zerah, Shammah, and Mizzah.",
+      "exegetical_note": "WLC paragraph start. Parallels Gen 36:13 (נַחַת H5184, זֶרַח H2226, שַׁמָּה H8048, מִזָּה H4199; Swete LXX Νάχες, Ζάρες, Σομὲ καὶ Ὀμοζέ)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "1CH-01-P5",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Seir: Lotan, and Shobal, and Zibeon, and Anah, and Dishon, and Ezer, and Dishan.",
+      "literary": "The sons of Seir were Lotan, Shobal, Zibeon, Anah, Dishon, Ezer, and Dishan.",
+      "dynamic": "Seir’s sons were Lotan, Shobal, Zibeon, Anah, Dishon, Ezer, and Dishan.",
+      "exegetical_note": "WLC paragraph start. Lists the seven Horite clans of Seir integrated into Edom (compare Gen 36:20–21). Swete LXX lists six names, omitting Ezer and rendering Dishan as Ὠνάν."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "1CH-01-P5",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Lotan: Hori and Homam; and [the] sister of Lotan [was] Timna.",
+      "literary": "The sons of Lotan were Hori and Homam, and Lotan’s sister was Timna.",
+      "dynamic": "Lotan’s sons were Hori and Homam, and his sister was Timna.",
+      "exegetical_note": "MT spells הוֹמָם (‘Homam,’ H1950), a slight vowel-letter variation of הֵימָם (‘Hemam’) in Gen 36:22. Swete LXX adds Αἰλὰθ before Timna (Ναμνά)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "1CH-01-P5",
+      "is_poetry": false,
+      "analytical": "[The] sons of Shobal: Alian, and Manahath, and Ebal, Shephi, and Onam. And [the] sons of Zibeon: Aiah and Anah.",
+      "literary": "The sons of Shobal were Alian, Manahath, Ebal, Shephi, and Onam. The sons of Zibeon were Aiah and Anah.",
+      "dynamic": "Shobal’s sons were Alian, Manahath, Ebal, Shephi, and Onam. Zibeon’s sons were Aiah and Anah.",
+      "exegetical_note": "WLC paragraph start. Preserves the Chronicles spellings עַלְיָן (‘Alian,’ H5935, vs Gen 36:23 עַלְוָן ‘Alvan’) and שְׁפִי (‘Shephi,’ H8195, vs Gen 36:23 שְׁפוֹ ‘Shepho’), omitting the wilderness hot-springs anecdote about Anah in Gen 36:24."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "1CH-01-P5",
+      "is_poetry": false,
+      "analytical": "[The] sons of Anah: Dishon. And [the] sons of Dishon: Hamran, and Eshban, and Ithran, and Cheran.",
+      "literary": "The son of Anah was Dishon. The sons of Dishon were Hamran, Eshban, Ithran, and Cheran.",
+      "dynamic": "Anah’s son was Dishon, and Dishon’s sons were Hamran, Eshban, Ithran, and Cheran.",
+      "exegetical_note": "WLC paragraph start. Idiomatic plural construct בְּנֵי (‘sons of’) introduces a single listed son, Dishon (OAV keeps literal ‘sons’; OLV and ODV render ‘son’); Gen 36:25 also names Anah’s daughter Oholibamah. MT חַמְרָן (‘Hamran,’ H2566) is a dalet/resh variant of חֶמְדָּן (‘Hemdan’) in Gen 36:26."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "1CH-01-P5",
+      "is_poetry": false,
+      "analytical": "[The] sons of Ezer: Bilhan, and Zaavan, Jaakan. [The] sons of Dishon: Uz and Aran.",
+      "literary": "The sons of Ezer were Bilhan, Zaavan, and Jaakan. The sons of Dishon were Uz and Aran.",
+      "dynamic": "Ezer’s sons were Bilhan, Zaavan, and Jaakan. Dishon’s sons were Uz and Aran.",
+      "exegetical_note": "WLC paragraph start. Preserves the MT spellings יַעֲקָן (‘Jaakan,’ H3292, vs Gen 36:27 עֲקָן ‘Akan’; compare Beeroth Bene-jaakan in Deut 10:6) and דִישׁוֹן (‘Dishon,’ H1787, vs Gen 36:28 דִּישָׁן ‘Dishan’)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "1CH-01-P5",
+      "is_poetry": false,
+      "analytical": "And these [are] the kings who reigned in [the] land of Edom before [the] reigning of a king for [the] sons of Israel: Bela son of Beor, and [the] name of his city [was] Dinhabah.",
+      "literary": "Now these are the kings who reigned in the land of Edom before any king reigned over the sons of Israel: Bela the son of Beor, and the name of his city was Dinhabah.",
+      "dynamic": "These were the kings who ruled in the land of Edom before any king reigned over the Israelites: Bela son of Beor, whose capital city was Dinhabah.",
+      "exegetical_note": "WLC paragraph start. Consistently renders מֶלֶךְ (H4428) as ‘king’ and מָלַךְ (H4427) as ‘reign.’ The temporal infinitive construct clause לִפְנֵי מְלָךְ־מֶלֶךְ לִבְנֵי יִשְׂרָאֵל (‘before a king reigned over the sons of Israel,’ echoing Gen 36:31) is abbreviated in Swete LXX to Καὶ οὗτοι οἱ βασιλεῖς αὐτῶν (‘And these are their kings’), which also transcribes Bela as Βάλακ."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "1CH-01-P5",
+      "is_poetry": false,
+      "analytical": "And Bela died, and Jobab son of Zerah from Bozrah reigned in his place.",
+      "literary": "When Bela died, Jobab the son of Zerah from Bozrah reigned in his place.",
+      "dynamic": "When Bela died, Jobab son of Zerah, from Bozrah, succeeded him as king.",
+      "exegetical_note": "Continues the non-hereditary Edomite king list (vv. 43–51a, paralleling Gen 36:31–39), where no king is succeeded by his own son; Bozrah (בׇּצְרָה H1224, modern Buseirah) was a major highland stronghold of Edom."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "1CH-01-P5",
+      "is_poetry": false,
+      "analytical": "And Jobab died, and Husham from [the] land of the Temanite reigned in his place.",
+      "literary": "When Jobab died, Husham from the land of the Temanites reigned in his place.",
+      "dynamic": "When Jobab died, Husham from the land of the Temanites succeeded him as king.",
+      "exegetical_note": "Singular articular gentilic הַתֵּימָנִי (‘the Temanite,’ H8489) functions collectively for the people of Teman (compare Swete LXX ἐκ τῆς γῆς Θαιμανῶν ‘from the land of the Temanites’)."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "1CH-01-P5",
+      "is_poetry": false,
+      "analytical": "And Husham died, and Hadad son of Bedad—the [one] striking Midian in [the] field of Moab—reigned in his place; and [the] name of his city [was] Avith.",
+      "literary": "When Husham died, Hadad the son of Bedad, who defeated Midian in the country of Moab, reigned in his place; and the name of his city was Avith.",
+      "dynamic": "When Husham died, Hadad son of Bedad—the one who defeated Midian in the territory of Moab—succeeded him as king. His capital city was Avith.",
+      "exegetical_note": "Masoretic Ketiv/Qere pair: Ketiv עיות (Avoth/Ayoth) vs Qere עֲוִית (‘Avith,’ H5762, matching Gen 36:35); all three primary tiers follow Qere. Swete LXX renders the city name as Γεθθάιμ (Gittaim) and reads Βαράδ for Bedad."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "1CH-01-P5",
+      "is_poetry": false,
+      "analytical": "And Hadad died, and Samlah from Masrekah reigned in his place.",
+      "literary": "When Hadad died, Samlah from Masrekah reigned in his place.",
+      "dynamic": "When Hadad died, Samlah from Masrekah succeeded him as king.",
+      "exegetical_note": "Parallels Gen 36:36 verbatim. In Codex Vaticanus (Swete LXX-B), v. 47 breaks off mid-sentence after ‘reigned in his place’ (καὶ ἀπέθανεν Ἁδάδ, καὶ ἐβασίλευσεν ἀντ᾽ αὐτοῦ), omits v. 48, connects directly to Baal-hanan in v. 49, and relocates both Samlah of Masrekah and Shaul of Rehoboth into v. 51."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "1CH-01-P5",
+      "is_poetry": false,
+      "analytical": "And Samlah died, and Shaul from Rehoboth of the River reigned in his place.",
+      "literary": "When Samlah died, Shaul from Rehoboth by the River reigned in his place.",
+      "dynamic": "When Samlah died, Shaul from Rehoboth on the River succeeded him as king.",
+      "exegetical_note": "Parallels Gen 36:37. רְחֹבוֹת הַנָּהָר (‘Rehoboth of/by the River,’ H7344, H5104) designates a settlement on a major waterway, traditionally linked with the Euphrates or a Wadi/river on Edom’s border. Genuinely blank at this slot in Codex Vaticanus (Swete LXX-B) because LXX-B transposes both Samlah (v. 47b–48a) and Shaul (v. 48b–49a) into v. 51."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "1CH-01-P5",
+      "is_poetry": false,
+      "analytical": "And Shaul died, and Baal-hanan son of Achbor reigned in his place.",
+      "literary": "When Shaul died, Baal-hanan the son of Achbor reigned in his place.",
+      "dynamic": "When Shaul died, Baal-hanan son of Achbor succeeded him as king.",
+      "exegetical_note": "Parallels Gen 36:38. Because Codex Vaticanus (Swete LXX-B) breaks off v. 47 after ‘reigned in his place’ and transposes Samlah and Shaul to v. 51, Swete v. 49 reads simply Βαλαεννὼρ υἱὸς Ἀχοβώρ (‘Baal-hanan son of Achbor’) as the direct continuation of v. 47."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "1CH-01-P5",
+      "is_poetry": false,
+      "analytical": "And Baal-hanan died, and Hadad reigned in his place; and [the] name of his city [was] Pai, and [the] name of his wife [was] Mehetabel daughter of Matred, daughter of Me-zahab.",
+      "literary": "When Baal-hanan died, Hadad reigned in his place; the name of his city was Pai, and his wife’s name was Mehetabel, the daughter of Matred, the daughter of Me-zahab.",
+      "dynamic": "When Baal-hanan died, Hadad succeeded him as king. His capital city was Pai, and his wife was Mehetabel, the daughter of Matred and granddaughter of Me-zahab.",
+      "exegetical_note": "MT reads הֲדַד (‘Hadad,’ H1908) and פָּעִי (‘Pai,’ H6464), matching the Samaritan Pentateuch and Septuagint of Gen 36:39 against Gen 36:39 MT הֲדַר (‘Hadar’) and פָּעוּ (‘Pau’). Swete LXX adds υἱὸς Βαράδ (harmonizing with v. 46), renders Pai as Φόγωρ, and omits the wife’s genealogy."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "1CH-01-P5",
+      "is_poetry": false,
+      "analytical": "And Hadad died. And [the] chiefs of Edom were: chief Timna, chief Alvah, chief Jetheth,",
+      "literary": "And Hadad died. Now the chiefs of Edom were Chief Timna, Chief Alvah, Chief Jetheth,",
+      "dynamic": "Then Hadad died. The clan chiefs of Edom were Chief Timna, Chief Alvah, Chief Jetheth,",
+      "exegetical_note": "Masoretic Ketiv/Qere pair: Ketiv עליה (‘Aliah’) vs Qere עַלְוָה (‘Alvah,’ H5933, matching Gen 36:40); all three primary tiers follow Qere. Unlike Gen 36:39, Chronicles explicitly records Hadad’s death before introducing the eleven Edomite chiefs (אַלּוּף II H441, ‘clan chief / tribal leader,’ from אֶלֶף ‘clan/thousand,’ strictly distinct from homograph אַלּוּף I ‘tame/friend’; Swete LXX ἡγεμών). Codex Vaticanus (Swete LXX-B) inserts the transposed reigns of Samlah of Masrekah and Shaul of Rehoboth (vv. 47b–49a) here immediately after Hadad’s death."
+    },
+    {
+      "verse": 52,
+      "pericope_id": "1CH-01-P5",
+      "is_poetry": false,
+      "analytical": "chief Oholibamah, chief Elah, chief Pinon,",
+      "literary": "Chief Oholibamah, Chief Elah, Chief Pinon,",
+      "dynamic": "Chief Oholibamah, Chief Elah, Chief Pinon,",
+      "exegetical_note": "WLC paragraph start. Continues the eleven Edomite clan chiefs (אַלּוּף II H441; compare Gen 36:41). Oholibamah (אָהֳלִיבָמָה H173) also appears as the name of Esau’s wife (Gen 36:2) and here denotes an Edomite territorial clan."
+    },
+    {
+      "verse": 53,
+      "pericope_id": "1CH-01-P5",
+      "is_poetry": false,
+      "analytical": "chief Kenaz, chief Teman, chief Mibzar,",
+      "literary": "Chief Kenaz, Chief Teman, Chief Mibzar,",
+      "dynamic": "Chief Kenaz, Chief Teman, Chief Mibzar,",
+      "exegetical_note": "Continues the Edomite clan chiefs (קְנַז H7073, תֵּימָן H8487, מִבְצָר H4014; compare Gen 36:42; Swete LXX Κενέζ, Θαιμάν, Μαζάρ)."
+    },
+    {
+      "verse": 54,
+      "pericope_id": "1CH-01-P5",
+      "is_poetry": false,
+      "analytical": "chief Magdiel, chief Iram. These [are the] chiefs of Edom.",
+      "literary": "Chief Magdiel, and Chief Iram. These are the chiefs of Edom.",
+      "dynamic": "Chief Magdiel, and Chief Iram. These were the clan chiefs of Edom.",
+      "exegetical_note": "Completes the Edomite chieftain roster (compare Gen 36:43; Swete LXX renders Iram as Ζαφωείν) and closes the Chronicler’s universal prologue from Adam to Esau before turning exclusively to the twelve tribes of Israel in ch. 2."
+    }
+  ]
+}

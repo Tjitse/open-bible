@@ -1,0 +1,104 @@
+{
+  "book_code": "2CH",
+  "book_name": "2 Chronicles",
+  "chapter": 27,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2CH-27-P1",
+      "title": "Jotham’s Upright Reign, Building Works, and Victory over Ammon",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "2CH-27-P2",
+      "title": "Jotham’s Faithfulness, Summary, and Death",
+      "start_verse": 6,
+      "end_verse": 9
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2CH-27-P1",
+      "is_poetry": false,
+      "analytical": "[A] son of twenty and five years [was] Jotham when he became-king, and sixteen years he reigned in Jerusalem; and [the] name of his mother [was] Jerushah, daughter of Zadok.",
+      "literary": "Jotham was twenty-five years old when he began to reign, and he reigned sixteen years in Jerusalem. His mother’s name was Jerushah the daughter of Zadok.",
+      "dynamic": "Jotham was twenty-five years old when he became king, and he reigned in Jerusalem for sixteen years. His mother was Jerushah, the daughter of Zadok.",
+      "exegetical_note": "Masoretic paragraph start (1st of 2 in ch. 27: vv. 1, 6). Chapter 27 overview: 9 prose verses (129 Hebrew words), 4 occurrences of the Tetragrammaton (H3068: vv. 2 [2×], 3, 6), 1 occurrence of Elohim (H430: v. 6), zero occurrences of H3069, H3050, or H136, zero Ketiv/Qere variants, and 8/9 coverage in Swete’s Septuagint (Codex Vaticanus omits the repeated accession formula at v. 8). Parallels 2 Kgs 15:33. The queen mother’s name is spelled יְרוּשָׁה (‘Jerushah’, H3388, vs. יְרוּשָׁא in 2 Kgs 15:33); Swete’s Septuagint transcribes her father Zadok as Σαδώρ."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2CH-27-P1",
+      "is_poetry": false,
+      "analytical": "And he did the right [thing] in [the] eyes of YHWH, according-to all that Uzziah his father had done; only he did not enter into [the] temple of YHWH. Yet still the people were acting-corruptly.",
+      "literary": "And he did what was right in the eyes of Yahweh, according to all that his father Uzziah had done—only he did not enter the temple of Yahweh. Yet the people still acted corruptly.",
+      "dynamic": "He did what was right in the sight of Yahweh, just as his father Uzziah had done, except that he did not unlawfully enter the temple of Yahweh. Even so, the people continued their corrupt practices.",
+      "exegetical_note": "Parallels 2 Kgs 15:34–35, where the reservation concerns the unremoved high places. Chronicles instead turns רַק לֹא־בָא אֶל־הֵיכַל יְהוָה (‘only he did not enter the temple/main hall of Yahweh’, H1964) into a positive commendation: unlike his father Uzziah (26:16), Jotham never presumed to intrude into the sanctuary to burn incense. The closing clause וְעוֹד הָעָם מַשְׁחִיתִים (‘yet still the people were acting corruptly’, Hiphil participle of שָׁחַת H7843) summarizes the popular idolatry persisting despite the king’s personal faithfulness."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2CH-27-P1",
+      "is_poetry": false,
+      "analytical": "He built the Upper Gate of [the] house of YHWH, and on [the] wall of the Ophel he built extensively.",
+      "literary": "He built the Upper Gate of the house of Yahweh, and he did extensive building on the wall of the Ophel.",
+      "dynamic": "Jotham rebuilt the Upper Gate of the temple of Yahweh and carried out extensive construction along the wall of the Ophel.",
+      "exegetical_note": "Parallels 2 Kgs 15:35b on the Upper Gate (שַׁעַר בֵּית־יְהוָה הָעֶלְיוֹן, H8179 + H5945, likely linking the northern temple court toward the Benjamin approach) and adds Jotham’s extensive fortification (לָרֹב, ‘abundantly/extensively’, H7230) along the wall of הָעֹפֶל (‘the Ophel’, H6077; Swete Ὄπλα), the rising ridge connecting the City of David on the south to the Temple Mount on the north (cf. 33:14; Neh 3:26–27)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2CH-27-P1",
+      "is_poetry": false,
+      "analytical": "And cities he built in [the] hill-country of Judah, and in the wooded-heights he built fortresses and towers.",
+      "literary": "Moreover, he built cities in the hill country of Judah, and in the wooded hills he built fortresses and towers.",
+      "dynamic": "He also built fortified towns in the hill country of Judah, and in the wooded areas he constructed fortresses and watchtowers.",
+      "exegetical_note": "Verses 4–6 are unique to Chronicles. Plural חֳרָשִׁים (חֹרֶשׁ H2793, ‘woods / wooded heights’; Swete ἐν τοῖς δρυμοῖς) and Late Biblical Hebrew בִּירָנִיּוֹת (‘fortresses / fortified citadels’, H1003, cf. 17:12; Swete οἰκήσεις) depict defensive strongholds securing Judah’s interior highlands."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2CH-27-P1",
+      "is_poetry": false,
+      "analytical": "And he fought with [the] king of [the] sons of Ammon and prevailed over them; and [the] sons of Ammon gave to him in that year one hundred talents of silver, and ten thousand kors of wheat, and ten thousand of barley. This [the] sons of Ammon paid-back to him also in the second year and the third.",
+      "literary": "He also fought against the king of the Ammonites and prevailed over them. So the Ammonites gave him that year one hundred talents of silver, ten thousand kors of wheat, and ten thousand of barley. The Ammonites paid him this same tribute in the second year and in the third.",
+      "dynamic": "Jotham went to war against the king of the Ammonites and defeated them. That year the Ammonites paid him a tribute of one hundred talents of silver, ten thousand kors of wheat, and ten thousand kors of barley, and they paid him the same amount in the second and third years.",
+      "exegetical_note": "Niphal נִלְחַם (לָחַם H3898, ‘fought’) records Jotham’s successful Transjordanian campaign against Ammon, renewing the vassalage established under Uzziah (26:8). The massive annual tribute consisted of one hundred talents of silver (roughly 3,400 kilograms) plus ten thousand kors (כֹּר, H3734, a dry measure of about 220 liters each, totaling roughly 2.2 million liters) of wheat and an equal measure of barley. Hiphil הֵשִׁיבוּ (שׁוּב H7725, ‘returned / rendered in payment’) is technical fiscal language for recurring tribute (cf. 2 Kgs 3:4)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2CH-27-P2",
+      "is_poetry": false,
+      "analytical": "So Jotham grew-strong, because he established his ways before YHWH his God.",
+      "literary": "So Jotham became mighty, because he ordered his ways before Yahweh his God.",
+      "dynamic": "Thus Jotham grew powerful, because he steadfastly ordered his ways before Yahweh his God.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 2 in ch. 27). Concise theological summary contrasting Jotham with his father Uzziah (26:16): whereas Uzziah’s strength led to pride and ruin, Jotham’s strength (Hithpael וַיִּתְחַזֵּק, חָזַק H2388) rested on steadfastly establishing his ways (Hiphil הֵכִין, כּוּן H3559; Swete ἡτοίμασεν) before Yahweh his God. Jotham stands among the very few kings in Chronicles evaluated with no personal moral lapse."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2CH-27-P2",
+      "is_poetry": false,
+      "analytical": "Now [the] rest of [the] acts of Jotham, and all his wars and his ways, behold, they are written upon [the] Book of [the] Kings of Israel and Judah.",
+      "literary": "Now the rest of the acts of Jotham, and all his wars and his ways—indeed, they are written in the Book of the Kings of Israel and Judah.",
+      "dynamic": "The rest of the events of Jotham’s reign, including all his wars and deeds, are recorded in the Book of the Kings of Israel and Judah.",
+      "exegetical_note": "Standard Chronicler closing citation (paraphrasing 2 Kgs 15:36), listing Israel before Judah (מַלְכֵי־יִשְׂרָאֵל וִיהוּדָה, as in 20:34; 35:27; Swete reverses the order to ‘Judah and Israel,’ Ἰούδα καὶ Ἰσραήλ)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2CH-27-P2",
+      "is_poetry": false,
+      "analytical": "[A] son of twenty and five years he was when he became-king, and sixteen years he reigned in Jerusalem.",
+      "literary": "He was twenty-five years old when he began to reign, and he reigned sixteen years in Jerusalem.",
+      "dynamic": "He was twenty-five years old when he became king, and he reigned in Jerusalem for sixteen years.",
+      "exegetical_note": "Repeats Jotham’s accession age and sixteen-year reign from v. 1 almost verbatim, replacing the personal name ‘Jotham’ with the finite verb הָיָה (‘he was’) as a concluding regnal frame before his burial notice (v. 9). Codex Vaticanus—the base manuscript of Swete’s Septuagint—omits v. 8 entirely, avoiding the duplication of v. 1."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2CH-27-P2",
+      "is_poetry": false,
+      "analytical": "And Jotham lay-down with his fathers, and they buried him in [the] City of David; and Ahaz his son reigned in his place.",
+      "literary": "And Jotham slept with his fathers, and they buried him in the City of David; and Ahaz his son reigned in his place.",
+      "dynamic": "Then Jotham rested with his ancestors and was buried in the City of David, and his son Ahaz became king in his place.",
+      "exegetical_note": "Parallels 2 Kgs 15:38. Unlike his father Uzziah (26:23) and his son Ahaz (28:27), Jotham received full royal burial in the City of David (בְּעִיר דָּוִיד), reflecting his blameless record before Yahweh."
+    }
+  ]
+}

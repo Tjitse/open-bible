@@ -1,0 +1,344 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 34,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-34-P1",
+      "title": "The Replacement Stone Tablets and the Proclamation of Yahweh’s Name",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "EXO-34-P2",
+      "title": "The Renewal of the Covenant and Sacred Festivals",
+      "start_verse": 10,
+      "end_verse": 28
+    },
+    {
+      "id": "EXO-34-P3",
+      "title": "Moses’s Radiant Face and Veil",
+      "start_verse": 29,
+      "end_verse": 35
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-34-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Carve [hew] for yourself two tablets of stone like the first ones, and I will write upon the tablets the words which were upon the first tablets which you shattered.",
+      "literary": "Yahweh said to Moses, “Carve for yourself two stone tablets like the first ones, and I will write on the tablets the words that were on the first tablets, which you shattered.",
+      "dynamic": "Yahweh said to Moses, “Chisel out two stone tablets like the first ones, and I will write on them the same words that were on the first tablets you shattered.",
+      "exegetical_note": "WLC opens a paragraph break launching Exodus 34, initiating the covenant renewal after the Golden Calf crisis (chs. 32–33). DIVINE-NAME AUDIT: H3068 (יְהוָה) occurs 16× across Exodus 34 (vv. 1, 4, 5 bis, 6 ter, 10, 14, 23, 24, 26, 27, 28, 32, 34); standalone H136 (אֲדֹנָי) occurs 2× (both in v. 9); H430 (אֱלֹהִים) occurs 8×; H410 (אֵל) occurs 3× (vv. 6, 14 bis); H113 (אָדוֹן) occurs 1× (v. 23). VERIFIED QUMRAN BOUNDS: 4QpaleoExodᵐ (4Q22) spans 6:25–37:16, and 2QExodᵇ (2Q3) preserves a tiny excerpted scrap at 34:10; zero other Qumran Exodus scrolls are extant in ch. 34. Qal imperative פְּסָל־לְךָ (‘carve/hew for yourself,’ פָּסַל H6458 + dativus commodi) marks a subtle shift from 32:16: God himself fashioned the first set, whereas Moses must now chisel the blank replacement stones, though Yahweh still inscribes the words (weqatal וְכָתַבְתִּי ‘and I will write,’ כָּתַב H3789; note Deuteronomy 10:1–4). Piel qatal שִׁבַּרְתָּ (‘you shattered,’ שָׁבַר H7665) recalls 32:19. OSHB override: preposition עַל (H5921, bis) prints erroneous gloss ‘forasmuch as’ rather than ‘upon / on.’ Swete LXX (1:1 aligned throughout ch. 34) expands with an additional command before the writing clause: καὶ ἀνάβηθι πρὸς μὲ εἰς τὸ ὄρος (‘and come up to me onto the mountain’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-34-P1",
+      "is_poetry": false,
+      "analytical": "And be ready for the morning, and you shall go up in the morning to Mount Sinai, and station yourself for me there upon [the] top of the mountain.",
+      "literary": "Be ready by morning, and come up in the morning to Mount Sinai, and present yourself to me there on the top of the mountain.",
+      "dynamic": "Be ready by morning, then climb Mount Sinai at daybreak and present yourself to me there on the mountaintop.",
+      "exegetical_note": "OSHB OVERRIDE: Construct noun רֹאשׁ (H7218) erroneously prints proper-noun gloss ‘Rôsh’ instead of ‘top / summit,’ and עַל (H5921) prints ‘forasmuch as.’ Qal imperative וֶהְיֵה + Niphal participle נָכוֹן (כּוּן H3559 ‘be firm / prepared / ready’) parallels Israel’s three-day Sinai preparation in 19:11, 15. Sequential weqatal verbs וְעָלִיתָ (‘and you shall ascend,’ עָלָה H5927) and Niphal וְנִצַּבְתָּ (‘and you shall station yourself / take your stand,’ נָצַב H5324; Swete LXX στήσῃ μοι) summon Moses back to the summit alone, directly anticipating Yahweh’s reciprocating stance in v. 5 (וַיִּתְיַצֵּב)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-34-P1",
+      "is_poetry": false,
+      "analytical": "And a man [no one] shall not go up with you, and also let not a man [anyone] be seen on all the mountain; also the flock and the herd shall not graze in front of that mountain.”",
+      "literary": "No one shall come up with you, nor shall anyone be seen anywhere on the mountain; neither shall the flocks or the herds graze in front of that mountain.”",
+      "dynamic": "No one else may climb up with you or even be seen anywhere on the mountain; do not even let the flocks or herds graze near the base of that mountain.”",
+      "exegetical_note": "TWO OSHB OVERRIDES: (1) עִמָּךְ (H5973) is mis-tagged as 2fs suffix (Sp2fs), when it is a standard masculine singular pausal form (‘with you,’ addressing Moses); (2) Qal jussive יִרְעוּ (רָעָה H7462 ‘graze / pasture’) erroneously prints ‘binding-house of the shepherds.’ Intensifying the perimeter restrictions of 19:12–13, the quarantine here excludes even Aaron, the elders, and Joshua (contrast 24:9–13), underscoring Moses’s solitary mediatorial role after the camp’s apostasy. Note the alternation between permanent prohibition לֹא־יַעֲלֶה (לֹא + yiqtol) and urgent jussive prohibitions אַל־יֵרָא (Niphal of רָאָה H7200) and אַל־יִרְעוּ. Collective nouns הַצֹּאן (‘small livestock / flock,’ H6629) and הַבָּקָר (‘cattle / herd,’ H1241) take plural verb יִרְעוּ; preposition אֶל־מוּל (‘toward the front of / facing,’ H4136) is rendered πλησίον (‘near’) in Swete LXX."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-34-P1",
+      "is_poetry": false,
+      "analytical": "And he carved two tablets of stone like the first ones; and Moses rose-early in the morning and went up to Mount Sinai, just as YHWH had commanded him, and he took in his hand two tablets of stone.",
+      "literary": "So Moses carved two stone tablets like the first ones. He rose early in the morning and went up to Mount Sinai, just as Yahweh had commanded him, taking the two stone tablets in his hand.",
+      "dynamic": "So Moses chiseled out two stone tablets like the first ones. Early the next morning he climbed Mount Sinai, just as Yahweh had commanded him, carrying the two stone tablets in his hand.",
+      "exegetical_note": "Four sequential wayyiqtol verbs (וַיִּפְסֹל ‘he carved,’ Hiphil וַיַּשְׁכֵּם ‘he rose early,’ שָׁכַם H7925, וַיַּעַל ‘he went up,’ וַיִּקַּח ‘he took’) trace Moses’s prompt, exact compliance (כַּאֲשֶׁר צִוָּה יְהוָה אֹתוֹ, anticipating the recurring obedience refrain of chs. 39–40). Singular בְּיָדוֹ (‘in his hand,’ יָד H3027) mirrors 32:15 (contrast dual מִיָּדָיו Qere at 32:19); Swete LXX omits בְּיָדוֹ, reading simply καὶ ἔλαβεν Μωυσῆς τὰς δύο πλάκας τὰς λιθίνας (‘and Moses took the two stone tablets’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-34-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH descended in the cloud and stationed-himself with him there, and he proclaimed in [the] name of YHWH.",
+      "literary": "Yahweh descended in the cloud and stood with him there, and proclaimed the name of Yahweh.",
+      "dynamic": "Then Yahweh came down in the cloud, stood there with him, and proclaimed his own name, Yahweh.",
+      "exegetical_note": "Three wayyiqtol verbs carry a celebrated grammatical ambiguity regarding the unexpressed subject of the second and third clauses: (1) Yahweh remains the continuous subject across all three verbs—descending in the theophanic cloud (בֶּעָנָן, עָנָן H6051), taking his stand beside Moses (Hithpael וַיִּתְיַצֵּב, יָצַב H3320, reciprocating Moses’s stance in v. 2), and fulfilling his explicit promise in 33:19 (וְקָרָאתִי בְשֵׁם יְהוָה לְפָנֶיךָ ‘I will proclaim the name of Yahweh before you’); (2) alternatively, Moses could be the subject of וַיִּתְיַצֵּב (standing with Yahweh) and/or וַיִּקְרָא בְשֵׁם יְהוָה (invoking Yahweh’s name as in Gen 4:26; 12:8). Context—especially 33:19 and the continuation in v. 6 (וַיִּקְרָא יְהוָה יְהוָה)—strongly favors Yahweh as subject of all three verbs, preserved across the tiers. Swete LXX mirrors MT’s third-person ambiguity (καὶ παρέστη αὐτῷ ἐκεῖ, καὶ ἐκάλεσεν τῷ ὀνόματι Κυρίου)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-34-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH passed-by before his face, and he proclaimed, “YHWH, YHWH, a God compassionate and gracious, long of nostrils [slow to anger], and abounding in steadfast-love and faithfulness,",
+      "literary": "Yahweh passed before him and proclaimed, “Yahweh, Yahweh, a God compassionate and gracious, slow to anger, and abounding in steadfast love and faithfulness,",
+      "dynamic": "Yahweh passed in front of Moses and proclaimed, “Yahweh, Yahweh, a God compassionate and gracious, slow to anger, and rich in unfailing love and faithfulness,",
+      "exegetical_note": "Opening half of the Thirteen Attributes of Yahweh (vv. 6–7)—the Old Testament’s foundational creedal self-revelation of God’s character, echoed in Num 14:18, Neh 9:17, Ps 86:15, 103:8, 145:8, Joel 2:13, Jonah 4:2, and Nah 1:3. THREE OSHB OVERRIDES: (1) עַל (H5921) prints ‘forasmuch as’ (עַל־פָּנָיו = ‘before his face / before him’); (2) רַב (H7227) prints ‘chief’ rather than ‘abounding in / rich in’; (3) חֶסֶד (H2617a ‘steadfast love / covenant loyalty’) prints homograph H2617b (‘shame; reproach’). Verb וַיִּקְרָא (‘and he proclaimed’) has Yahweh as subject (fulfilling 33:19), opening with the emphatic doubled Tetragrammaton יְהוָה יְהוָה (separated by comma ‘YHWH, YHWH’ / ‘Yahweh, Yahweh’; contrast Swete LXX single κύριος ὁ θεὸς ‘the Lord God’). The divine attributes unfold systematically: אֵל (H410 ‘God’), רַחוּם (H7349 ‘compassionate,’ from רֶחֶם ‘womb,’ echoing 33:19b), חַנּוּן (H2587 ‘gracious,’ echoing 33:19a; Swete LXX renders οἰκτείρμων καὶ ἐλεήμων in the same order as MT 34:6, reversing the 33:19 verb sequence), the vivid idiom אֶרֶךְ אַפַּיִם (lit. ‘long of nostrils’ = ‘slow to anger,’ H750 + dual אַף H639; LXX μακρόθυμος), and the covenantal pair וְרַב־חֶסֶד וֶאֱמֶת (‘abounding in steadfast love and faithfulness/truth,’ H2617 + אֱמֶת H571; cf. John 1:14, 17 ‘full of grace and truth’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-34-P1",
+      "is_poetry": false,
+      "analytical": "keeping steadfast-love for thousands, lifting [forgiving] iniquity and transgression and sin; yet clearing he will not clear [the guilty], visiting [the] iniquity of fathers upon children and upon children’s children, to [the] third and to [the] fourth [generation].”",
+      "literary": "maintaining steadfast love for thousands, forgiving iniquity and transgression and sin, yet he will by no means clear the guilty, visiting the iniquity of the fathers on the children and the children’s children, to the third and the fourth generation.”",
+      "dynamic": "showing unfailing love to thousands of generations, forgiving iniquity, rebellion, and sin. Yet he will never leave the guilty unpunished, bringing the consequences of the parents’ iniquity upon their children and grandchildren, to the third and fourth generation.”",
+      "exegetical_note": "Second half of the Thirteen Attributes (parallel to Num 14:18 and the Decalogue’s covenant asymmetry in Exod 20:5–6). OSHB overrides: חֶסֶד (H2617a) prints ‘shame; reproach’ instead of ‘steadfast love,’ and עַל (H5921, 4×) prints ‘forasmuch as.’ Three Qal active participles frame God’s enduring action: (1) נֹצֵר חֶסֶד לָאֲלָפִים (‘guarding/maintaining steadfast love for thousands [of generations],’ נָצַר H5341; Swete LXX expands to καὶ δικαιοσύνην διατηρῶν καὶ ἔλεος εἰς χιλιάδας ‘keeping righteousness and mercy for thousands’); (2) נֹשֵׂא עָוֺן וָפֶשַׁע וְחַטָּאָה (‘lifting/bearing away [forgiving] iniquity, transgression, and sin,’ נָשָׂא H5375)—preserving the comprehensive Hebrew triad of moral crookedness/guilt (עָוֺן H5771), willful covenant rebellion (פֶּשַׁע H6588), and missing the mark (חַטָּאָה H2403); (3) פֹּקֵד (‘visiting / calling to account,’ פָּקַד H6485), introduced by the emphatic Piel infinitive absolute + yiqtol construction וְנַקֵּה לֹא יְנַקֶּה (נָקָה H5352 ‘acquit/clear,’ lit. ‘and clearing he will not clear,’ with unexpressed object supplied explicitly by Swete LXX as τὸν ἔνοχον ‘the guilty’). Note the staggering disproportion between mercy ‘to thousands’ (לָאֲלָפִים) and generational accountability ‘to the third and fourth’ (שִׁלֵּשִׁים H8029, רִבֵּעִים H7256; Swete LXX supplies γενεάν ‘generation’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-34-P1",
+      "is_poetry": false,
+      "analytical": "And Moses hurried and bowed-low to [the] earth and prostrated-himself.",
+      "literary": "And Moses quickly bowed low to the ground and worshiped.",
+      "dynamic": "Moses immediately bowed down to the ground in worship.",
+      "exegetical_note": "Three rapid wayyiqtol verbs capture Moses’s immediate reverential response to the proclamation of the Name: Piel וַיְמַהֵר (‘he hurried,’ מָהַר H4116, adverbially modifying the following verbs; Swete LXX participle σπεύσας), Qal וַיִּקֹּד (‘he bowed down low,’ קָדַד H6915) with directional-he אַרְצָה (‘toward the earth/ground,’ אֶרֶץ H776), and Hishtaphel/Hithpael וַיִּשְׁתָּחוּ (‘he prostrated himself in worship,’ שָׁחָה H7812; LXX προσεκύνησεν). The exact paired gesture קָדַד + שָׁחָה marks Israel’s awe at the Passover announcement (12:27) and now Moses’s adoration at the summit."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-34-P1",
+      "is_poetry": false,
+      "analytical": "And he said, “If now I have found favor in your eyes, O Lord, let the Lord please go in our midst, for a people stiff of neck it [is]; and forgive [pardon] our iniquity and our sin, and take us as your inheritance.”",
+      "literary": "He said, “If now I have found favor in your sight, O Lord, please let the Lord go in our midst, even though this is a stiff-necked people, and forgive our iniquity and our sin, and take us as your inheritance.”",
+      "dynamic": "He prayed, “If I have indeed found favor in your sight, Lord, please let the Lord travel right among us—even though this is a stubborn, stiff-necked people. Forgive our iniquity and our sin, and claim us as your own inheritance.”",
+      "exegetical_note": "DIVINE-TITLE LOCK: Both occurrences of standalone H136 אֲדֹנָי (tokens 7 and 10, the only two instances of H136 in Exod 28–40) are rendered ‘Lord’ across all three tiers (Swete LXX renders the second as ὁ κύριός μου ‘my Lord’). TWO OSHB OVERRIDES: בְּעֵינֶיךָ (עַיִן H5869a ‘eyes / sight’) prints ‘spring; partridge-spring,’ and עַם (H5971a ‘people’) prints ‘kinsman.’ Three theological milestones converge in Moses’s intercession: (1) Conjunction כִּי (‘for / even though’) introduces a bold pastoral paradox—Moses turns the very stubbornness (עַם־קְשֵׁה־עֹרֶף, cf. 32:9; 33:3, 5) that threatened to bar Yahweh’s presence into the urgent ground for why Israel needs Yahweh to accompany them; (2) Qal weqatal וְסָלַחְתָּ (סָלַח H5545 ‘forgive / pardon’) marks the FIRST occurrence in the Old Testament of this exclusively divine verb (all 47× in the OT take God alone as subject); (3) Qal weqatal וּנְחַלְתָּנוּ (נָחַל H5157 ‘take as an inheritance / possess,’ echoing 19:5 סְגֻלָּה) is paraphrased in Swete LXX as καὶ ἐσόμεθα σοί (‘and we shall be yours’). Notice Moses’s complete solidarity with Israel in first-person plural suffixes (‘our midst,’ ‘our iniquity,’ ‘our sin,’ ‘us’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-34-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “Behold, I [am] cutting [making] a covenant: in front of all your people I will do wonders [marvels] which have not been created in all the earth and among all the nations; and all the people in whose midst you [are] shall see the work of YHWH, for awesome [is] that which I [am] doing with you.",
+      "literary": "And he said, “Look, I am making a covenant. Before all your people I will perform marvels such as have never been created in all the earth or among any of the nations; and all the people among whom you live shall see the work of Yahweh, for awesome is what I am about to do with you.",
+      "dynamic": "Then Yahweh replied, “Look, I am making a covenant right now. Before all your people I will perform wonders that have never been created anywhere on earth or among any nation. All the people around you will see the work of Yahweh, for what I am about to do with you is truly awesome.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDES: (1) Niphal qatal נִבְרְאוּ (בָּרָא H1254a ‘create’—the SOLE occurrence of this uniquely divine creation verb in the entire book of Exodus!) erroneously prints homograph H1254b (‘be fat; to make yourself fat’); strictly locked as ‘created’ across all three tiers per Pentateuch glossary to preserve its cosmic resonance with Gen 1:1 (Swete LXX flattens to γέγονεν ‘have come to be’); (2) עִמָּךְ (token 33, H5973) is mis-tagged Sp2fs when it is 2ms pausal (‘with you,’ Moses); (3) עַם (H5971a, bis) prints ‘kinsman.’ Imminent Qal participle אָנֹכִי כֹּרֵת בְּרִית (‘I am cutting/making a covenant,’ כָּרַת H3772 + בְּרִית H1285) announces the immediate restoration of the shattered Sinai covenant. Niphal participles נִפְלָאֹת (פָּלָא H6381 ‘marvels / extraordinary deeds,’ LXX ἔνδοξα) and נוֹרָא (יָרֵא H3372 ‘awesome / fear-inspiring,’ LXX θαυμαστά) depict redemptive acts rivaling creation itself. VERIFIED QUMRAN WITNESS: 2QExodᵇ (2Q3, DJD III) preserves a tiny excerpted scrap containing words of 34:10 preceded directly by 19:9. Swete LXX supplies explicit speaker/addressee (Κύριος πρὸς Μωυσῆν) and adds σοι (‘with you’) after διαθήκην."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-34-P2",
+      "is_poetry": false,
+      "analytical": "Keep [guard] for yourself that which I [am] commanding you today: behold me driving out from before your face the Amorite, and the Canaanite, and the Hittite, and the Perizzite, and the Hivite, and the Jebusite.",
+      "literary": "Observe what I command you today. Look, I am driving out before you the Amorites, the Canaanites, the Hittites, the Perizzites, the Hivites, and the Jebusites.",
+      "dynamic": "Carefully obey everything I am commanding you today. See, I am going to drive out the Amorites, Canaanites, Hittites, Perizzites, Hivites, and Jebusites ahead of you.",
+      "exegetical_note": "OSHB OVERRIDE: Gentilic noun וְהַחִוִּי (חִוִּי H2340 ‘Hivite’) erroneously prints ‘villagers’ (an outdated etymological guess). Qal imperative שְׁמָר־לְךָ (‘keep/guard for yourself,’ שָׁמַר H8104) introduces the renewed covenant stipulations (vv. 11–26), which parallel key cultic provisions of the Covenant Code (23:14–33). Demonstrative + Qal active participle הִנְנִי גֹרֵשׁ (גָּרַשׁ H1644 ‘drive out’) conveys imminent divine action; collective singular gentilics denote the six pre-Israelite Canaanite peoples (cf. 3:8, 17; 23:23). TEXT-CRITICAL NOTE: Swete LXX harmonizes the list toward the full sevenfold roster of Deut 7:1 by inserting καὶ Γεργεσαῖον (‘and the Girgashite’) before the Jebusite, and shifts singular מִפָּנֶיךָ (‘before you’) to plural πρὸ προσώπου ὑμῶν."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-34-P2",
+      "is_poetry": false,
+      "analytical": "Guard yourself lest you cut [make] a covenant with [the] inhabitant of the land upon which you [are] coming, lest it become a snare in your midst.",
+      "literary": "Take care not to make a covenant with the inhabitants of the land to which you are going, or it will become a snare in your midst.",
+      "dynamic": "Be very careful never to make a treaty with the people living in the land where you are going, or they will become a deadly trap among you.",
+      "exegetical_note": "Niphal reflexive imperative הִשָּׁמֶר לְךָ (‘guard yourself / take care,’ שָׁמַר H8104) followed by double warning conjunction פֶּן (H6435) forbids any treaty (בְּרִית) with the collective יוֹשֵׁב הָאָרֶץ (‘inhabitant[s] of the land,’ יָשַׁב H3427; Swete LXX plural τοῖς ἐνκαθημένοις). Preposition עָלֶיהָ (עַל H5921, OSHB gloss ‘forasmuch as’) denotes entering upon/into the territory. Metaphorical noun מוֹקֵשׁ (H4170 ‘snare / bait-trap,’ echoed from 23:33; LXX πρόσκομμα ‘stumbling block’) warns that political treaties in the ancient Near East entailed mutual oath-swearing by each party’s deities, inevitably entangling Israel in syncretism."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-34-P2",
+      "is_poetry": false,
+      "analytical": "Rather, their altars you [pl.] shall tear down, and their sacred-pillars [standing-stones] you shall shatter, and its [their] Asherah-poles you shall cut down.",
+      "literary": "Instead, you shall tear down their altars, shatter their sacred pillars, and cut down their Asherah poles.",
+      "dynamic": "Instead, you must tear down their altars, smash their sacred stone pillars, and chop down their Asherah poles.",
+      "exegetical_note": "Adversative כִּי (‘rather / instead’ following the negative in v. 12) introduces three emphatic object-fronted commands with archaic paragogic nun endings (2mp yiqtol תִּתֹּצוּן from נָתַץ H5422 ‘tear down,’ Piel תְּשַׁבֵּרוּן from שָׁבַר H7665 ‘shatter,’ and תִּכְרֹתוּן from כָּרַת H3772 ‘cut down’—a deliberate verbal irony echoing כָּרַת בְּרִית in v. 12: instead of cutting a covenant, Israel must cut down the Canaanite cult poles!). Locked noun מַצֵּבָה (H4676 ‘sacred pillar / standing stone,’ LXX στήλας) pairs with אֲשֵׁרָיו (אֲשֵׁרָה H842, the FIRST occurrence of Asherah/Asherah poles in the Hebrew Bible; LXX τὰ ἄλση αὐτῶν ‘their sacred groves’). Notice MT’s 3ms suffix on אֲשֵׁרָיו (‘its Asherah poles’), reverting to the collective singular antecedent יוֹשֵׁב (‘inhabitant’) of v. 12 after the 3mp suffixes on מִזְבְּחֹתָם and מַצֵּבֹתָם. TEXT-CRITICAL NOTE: Swete LXX appends a fourth command harmonized from Deut 7:5: καὶ τὰ γλυπτὰ τῶν θεῶν αὐτῶν κατακαύσετε ἐν πυρί (‘and the carved images of their gods you shall burn with fire’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-34-P2",
+      "is_poetry": false,
+      "analytical": "For you shall not bow-down [prostrate-yourself] to another god, for YHWH—Jealous [is] his name; a jealous God he [is]—",
+      "literary": "For you shall not worship any other god, because Yahweh, whose name is Jealous, is a jealous God.",
+      "dynamic": "You must never worship any other god, for Yahweh—whose very name is Jealous—is a jealous God.",
+      "exegetical_note": "Two occurrences of אֵל (H410 ‘god / God’) frame the theological ground of Israel’s exclusive allegiance: Israel may not prostrate itself (Hishtaphel yiqtol תִּשְׁתַּחֲוֶה, שָׁחָה H7812) to אֵל אַחֵר (‘another god,’ contrasting with 20:3 plural אֱלֹהִים אֲחֵרִים). Intensive adjective קַנָּא (H7067 ‘jealous / zealous’) occurs 6× in the OT—all six in the Torah and exclusively of God (Exod 20:5; 34:14 bis; Deut 4:24; 5:9; 6:15)—expressing fierce covenantal devotion akin to marital fidelity rather than petty human envy. Remarkably, Yahweh’s covenantal exclusivity is elevated into a divine proper title: יְהוָה קַנָּא שְׁמוֹ (‘Yahweh—Jealous is his name’; Swete LXX ὁ γὰρ Κύριος ὁ θεὸς ζηλωτὸν ὄνομα, θεὸς ζηλωτής ἐστιν ‘for the Lord God is a jealous name, a jealous God’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-34-P2",
+      "is_poetry": false,
+      "analytical": "lest you cut [make] a covenant with [the] inhabitant of the land, and they prostitute-themselves after their gods and sacrifice to their gods, and one calls [invites] you, and you eat from his sacrifice,",
+      "literary": "Do not make a covenant with the inhabitants of the land, or when they prostitute themselves to their gods and sacrifice to their gods, someone will invite you, and you will eat from his sacrifice,",
+      "dynamic": "Do not make a treaty with the people living in that land. Otherwise, when they chase unfaithfully after their gods and offer sacrifices to them, they will invite you to join in, and you will eat from their sacrificial meals.",
+      "exegetical_note": "Conjunction פֶּן (‘lest,’ H6435) syntactically resumes the warning of v. 12 after the theological parenthesis of vv. 13–14. Verb זָנָה (H2181 ‘act as a prostitute / be unfaithful,’ weqatal וְזָנוּ; Swete LXX ἐκπορνεύσωσιν) makes its FIRST metaphorical appearance in Scripture for religious apostasy, pairing directly with the marital jealousy imagery of v. 14 (‘Jealous is his name’). Notice the vivid shift from plural verbs (וְזָנוּ, וְזָבְחוּ) to distributive singular (וְקָרָא לְךָ ‘and one invites you,’ מִזִּבְחוֹ ‘from his sacrifice,’ זֶבַח H2077), picturing concrete table-fellowship at a pagan sacrificial feast (cf. Num 25:2; 1 Cor 10:20–21). Both instances of אֱלֹהִים (H430) with plural suffixes clearly designate foreign ‘gods’ (overriding OSHB ‘rulers; judges’). Swete LXX expands τοῖς ἐνκαθημένοις with πρὸς ἀλλοφύλους (‘with foreigners’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-34-P2",
+      "is_poetry": false,
+      "analytical": "and you take from his daughters for your sons, and his daughters prostitute-themselves after their gods and cause your sons to prostitute-themselves after their gods.",
+      "literary": "and you will take some of their daughters for your sons, and their daughters will prostitute themselves to their gods and lead your sons to prostitute themselves to their gods.",
+      "dynamic": "Then you might take some of their daughters as wives for your sons, and when those daughters give themselves unfaithfully to their gods, they will lure your sons into chasing after their gods as well.",
+      "exegetical_note": "Continues the sequential weqatal chain of v. 15, tracing the downward progression from treaty (v. 15a) to sacrificial meals (v. 15b) to exogamous intermarriage (v. 16a) to generational apostasy (v. 16b). Notice the shift from Qal וְזָנוּ (‘they prostitute themselves’) to causative Hiphil וְהִזְנוּ (‘and they cause [your sons] to prostitute themselves,’ זָנָה H2181), with feminine plural suffix אֱלֹהֵיהֶן (‘their [fem.] gods,’ H430 bis, overriding OSHB ‘rulers; judges’). Singular 3ms suffix on מִבְּנֹתָיו (‘from his daughters’) refers back to the collective singular ‘inhabitant’ of v. 15. TEXT-CRITICAL NOTE: Swete LXX expands MT by inserting a reciprocal clause harmonized from Deut 7:3: καὶ τῶν θυγατέρων σου δῷς τοῖς υἱοῖς αὐτῶν (‘and give of your daughters to their sons’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-34-P2",
+      "is_poetry": false,
+      "analytical": "Gods of cast-metal you shall not make for yourself.",
+      "literary": "You shall not make for yourself gods of cast metal.",
+      "dynamic": "You must never make cast-metal gods for yourselves.",
+      "exegetical_note": "TWO OSHB OVERRIDES: (1) Construct phrase אֱלֹהֵי מַסֵּכָה (‘gods of cast metal / molten gods,’ H430 + מַסֵּכָה H4541a from נָסַךְ ‘pour out [metal]’) erroneously prints homograph H4541b (‘woven stuff; web; covering’)—the exact noun used for the Golden Calf (עֵגֶל מַסֵּכָה in 32:4, 8; Swete LXX θεοὺς χωνευτούς ‘molten gods’); (2) לָּךְ (token 5) is mis-tagged Sp2fs when it is 2ms pausal (‘for yourself’). This terse five-token prohibition directly addresses the recent Golden Calf sin while echoing 20:23."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-34-P2",
+      "is_poetry": false,
+      "analytical": "The pilgrim-festival of Unleavened-Bread you shall keep: seven days you shall eat unleavened-bread, as I commanded you, at [the] appointed-time of [the] month of Abib, for in [the] month of Abib you came out from Egypt.",
+      "literary": "Keep the Festival of Unleavened Bread: seven days you shall eat unleavened bread, as I commanded you, at the appointed time in the month of Abib, for in the month of Abib you came out from Egypt.",
+      "dynamic": "Celebrate the Festival of Unleavened Bread. Eat unleavened bread for seven days, just as I commanded you, at the appointed time in the month of Abib, because it was in the month of Abib that you left Egypt.",
+      "exegetical_note": "Virtually verbatim parallel to 23:15 (substituting explicit בְּחֹדֶשׁ הָאָבִיב ‘in the month of Abib’ for the pronominal בּוֹ (‘in it’) of 23:15, and relocating the empty-handed clause to v. 20b). Locked festival terminology: חַג (H2282 ‘pilgrim-festival / festival’), מַצּוֹת (H4682 ‘unleavened bread’), מוֹעֵד (H4150 ‘appointed time’), and חֹדֶשׁ הָאָבִיב (אָבִיב H24 ‘fresh young ears of barley,’ spring month corresponding to March–April; Swete LXX ἐν μηνὶ τῶν νέων ‘in the month of new things’). Relative אֲשֶׁר functions comparably to כַּאֲשֶׁר (‘as / just as’ in 23:15; LXX καθάπερ)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-34-P2",
+      "is_poetry": false,
+      "analytical": "Every first-opener of a womb [belongs] to me, and all your livestock that is male [lit. is-male], [the] first-opener of ox [herd] and sheep [flock].",
+      "literary": "All that first opens the womb is mine, including all your male livestock, the firstborn of herd and flock.",
+      "dynamic": "Every firstborn that opens the womb belongs to me—every male firstborn among your livestock, whether from your cattle or your flocks.",
+      "exegetical_note": "PHILOLOGICAL CRUX ON תִּזָּכָר (token 7): Masoretic Text points תִּזָּכָר as Niphal yiqtol 3fs/2ms, which OSHB tags under זָכַר H2142 (‘remember’), a sense unsuitable in this firstborn law. Parallel 13:12 (הַזְּכָרִים לַיהוָה ‘the males belong to Yahweh’) and Swete LXX (ἐμοὶ τὰ ἀρσενικά ‘mine are the males’) confirm the sense ‘male’—either analyzing MT תִּזָּכָר as a rare denominative Niphal from זָכָר (‘be male / be born male,’ BDB זָכַר II) or reflecting an ancient graphic interchange between תִּזָּכָר and articular noun הַזָּכָר (‘the male,’ supported by LXX and Vulgate). Construct פֶּטֶר רֶחֶם (‘first-opener of a womb,’ פֶּטֶר H6363 + רֶחֶם H7358) and collective livestock terms מִקְנֶה (H4735), שׁוֹר (H7794 ‘head of cattle / ox’), and שֶׂה (H7716 ‘one of the flock, sheep or goat’) align directly with 13:2, 12."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-34-P2",
+      "is_poetry": false,
+      "analytical": "And [the] first-opener of a donkey you shall ransom [redeem] with one-of-the-flock [a lamb or kid]; and if you do not ransom [it], then you shall break its neck. Every firstborn of your sons you shall ransom [redeem]. And none shall appear [before] my face empty-handed.",
+      "literary": "The firstborn of a donkey you shall redeem with a lamb, or if you do not redeem it, you shall break its neck. Every firstborn of your sons you shall redeem. And none shall appear before me empty-handed.",
+      "dynamic": "You must redeem the firstborn of a donkey with a lamb or young goat; if you do not redeem it, you must break its neck. You must redeem every firstborn among your sons. No one may appear before me empty-handed.",
+      "exegetical_note": "Combines the firstborn redemption law of 13:13 (substituting שֶׂה ‘lamb/kid’ redemption for unclean work-animal חֲמוֹר H2543 ‘donkey,’ with verb פָּדָה H6299 ‘ransom/redeem’ 3× and עָרַף H6202 ‘break the neck’—preventing human profit from an unredeemed animal belonging to Yahweh without shedding blood in altar sacrifice) with the pilgrimage stipulation of 23:15b (וְלֹא־יֵרָאוּ פָנַי רֵיקָם ‘and none shall appear before my face empty-handed,’ adverb רֵיקָם H7387). TEXT-CRITICAL NOTE: Swete LXX softens the harsh penalty וַעֲרַפְתּוֹ (‘you shall break its neck’) into a monetary commutation, τιμὴν δώσεις (‘you shall pay its value/price,’ mirroring its rendering at 13:13), and shifts impersonal plural יֵרָאוּ to 2ms οὐκ ὀφθήσῃ (‘you shall not appear’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-34-P2",
+      "is_poetry": false,
+      "analytical": "Six days you shall work, and on the seventh day you shall cease [rest]; in plowing-time and in harvest you shall cease [rest].",
+      "literary": "Six days you shall work, but on the seventh day you shall rest; even in plowing time and in harvest you shall rest.",
+      "dynamic": "Work for six days, but rest on the seventh day—even during the busiest seasons of plowing and harvesting, you must rest.",
+      "exegetical_note": "Reaffirms the weekly Sabbath command (cf. 20:9–10; 23:12; 31:15) with a decisive agrarian rider unique to this verse: בֶּחָרִישׁ וּבַקָּצִיר תִּשְׁבֹּת (‘in plowing time and in harvest you shall cease/rest,’ חָרִישׁ H2758 + קָצִיר H7105 + locked verb שָׁבַת H7673 ‘cease/rest’ bis). Even during the two highest-pressure windows of the agricultural year—autumn plowing after early rains and late-spring grain harvest—covenantal rest overrides economic urgency. Swete LXX renders both verbal forms with noun κατάπαυσις (‘cessation/rest’) and reads τῷ σπόρῳ (‘at sowing time’) for MT בֶּחָרִישׁ (‘plowing’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-34-P2",
+      "is_poetry": false,
+      "analytical": "And [the] pilgrim-festival of Weeks you shall observe [make] for yourself, [the] firstfruits of [the] harvest of wheat, and [the] pilgrim-festival of Ingathering [at the] turning [circuit] of the year.",
+      "literary": "You shall observe the Festival of Weeks, with the firstfruits of the wheat harvest, and the Festival of Ingathering at the turn of the year.",
+      "dynamic": "Celebrate the Festival of Weeks with the firstfruits of the wheat harvest, and celebrate the Festival of Ingathering at the turn of the agricultural year.",
+      "exegetical_note": "Completes the three annual pilgrimage festivals alongside Unleavened Bread (v. 18), paralleling 23:16. Crucially, this verse introduces the FIRST occurrence in Scripture of the title חַג שָׁבֻעֹת (‘Festival of Weeks,’ שָׁבוּעַ H7620 ‘seven-day period / week,’ later Shavuot/Pentecost, counted seven weeks from barley harvest to wheat firstfruits, בִּכּוּרֵי קְצִיר חִטִּים, H1061 + H7105 + H2406; cf. 23:16 ‘Festival of Harvest’). The autumn harvest festival, חַג הָאָסִיף (‘Festival of Ingathering,’ אָסִיף H614), falls at תְּקוּפַת הַשָּׁנָה (‘the turning/circuit of the year,’ תְּקוּפָה H8622 from נקף ‘go around,’ corresponding to 23:16 בְּצֵאת הַשָּׁנָה ‘at the going out of the year’; Swete LXX reads μεσοῦντος τοῦ ἐνιαυτοῦ ‘in the middle of the year,’ reckoning from the spring Nisan calendar, and renders לְךָ ‘for yourself’ as μοι ‘for me’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EXO-34-P2",
+      "is_poetry": false,
+      "analytical": "Three times in the year all your males shall appear [before the] face of the Lord YHWH, the God of Israel.",
+      "literary": "Three times in the year all your males shall appear before the Lord Yahweh, the God of Israel.",
+      "dynamic": "Three times every year all your men must appear before the Sovereign Yahweh, the God of Israel.",
+      "exegetical_note": "DIVINE-TITLE LOCK: Compound הָאָדֹן יְהוָה אֱלֹהֵי יִשְׂרָאֵל (articular H113 אָדוֹן + H3068 יְהוָה + H430 אֱלֹהִים, distinct from H136 + H3069) is locked as ‘the Lord YHWH, the God of Israel’ (OAV), ‘the Lord Yahweh, the God of Israel’ (OLV), and ‘the Sovereign Yahweh, the God of Israel’ (ODV), consistent with 23:17 (which omits ‘the God of Israel’). Swete LXX compresses the title to Κυρίου τοῦ θεοῦ Ἰσραήλ (‘the Lord the God of Israel’). Noun פְּעָמִים (פַּעַם H6471 ‘foot/beat/time’) denotes the three annual pilgrimages (Unleavened Bread, Weeks, Ingathering) required of כָּל־זְכוּרְךָ (collective זָכוּר H2138 ‘all your males’). Note the classic Masoretic syntax of Niphal יֵרָאֶה (‘shall appear / be seen’) governing direct object marker אֶת־פְּנֵי (‘the face of’): many grammarians note an older Qal vocalization (‘shall see the face of,’ i.e., visit the royal court) revocalized by Masoretic reverence into Niphal passive (‘appear before’), mirrored in LXX passive ὀφθήσεται."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EXO-34-P2",
+      "is_poetry": false,
+      "analytical": "For I will dispossess nations from before your face and enlarge your territory, and no man shall covet your land when you go up to appear [before the] face of YHWH your God three times in the year.",
+      "literary": "For I will dispossess nations before you and enlarge your borders, and no one shall covet your land when you go up to appear before Yahweh your God three times in the year.",
+      "dynamic": "For I will drive out the nations ahead of you and expand your borders, and no one will covet or invade your land while you travel up to appear before Yahweh your God three times each year.",
+      "exegetical_note": "Provides a unique covenantal assurance of homeland security for the three pilgrimage mandates of v. 23: leaving farms and borders undefended three times annually posed an obvious strategic vulnerability once Israel’s territory expanded (Hiphil אוֹרִישׁ from יָרַשׁ H3423 ‘dispossess’ + Hiphil weqatal וְהִרְחַבְתִּי from רָחַב H7337 ‘enlarge’ + גְּבוּל H1366 ‘border/territory’). Remarkably, the promise employs חָמַד (H2530 ‘covet/desire,’ LXX ἐπιθυμήσει)—the exact verb of the Tenth Commandment (20:17)—guaranteeing that Yahweh himself will restrain neighboring nations from coveting or seizing Israel’s land during their ascent (בַּעֲלֹתְךָ, עָלָה H5927) to the sanctuary. Niphal infinitive construct לֵרָאוֹת אֶת־פְּנֵי repeats the exact cultic idiom of v. 23."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EXO-34-P2",
+      "is_poetry": false,
+      "analytical": "You shall not slaughter with [lit. upon] leavened-bread [the] blood of my sacrifice, and [the] sacrifice of [the] pilgrim-festival of the Passover shall not remain-overnight until the morning.",
+      "literary": "You shall not offer the blood of my sacrifice with anything leavened, nor shall the sacrifice of the Festival of the Passover be left until the morning.",
+      "dynamic": "You must not offer the blood of my sacrifice alongside anything made with yeast, and none of the Passover festival sacrifice may be left overnight until morning.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Qal yiqtol יָלִין (לוּן H3885a ‘lodge / remain overnight’) erroneously prints homograph H3885b (‘murmur; cause to murmur’), and עַל (H5921 ‘upon / together with’) prints ‘forasmuch as.’ Parallel to 23:18, substituting explicit זֶבַח חַג הַפָּסַח (‘sacrifice of the Festival of the Passover,’ פֶּסַח H6453) for חֵלֶב־חַגִּי (‘fat of my festival offering’) in 23:18, linking the blood-slaughter prohibition (שָׁחַט H7819) alongside leavened bread (חָמֵץ H2557) directly to the Passover-Unleavened Bread complex (cf. 12:10). TEXT-CRITICAL NOTE: Swete LXX renders דַּם־זִבְחִי (‘blood of my sacrifice’) strangely as αἷμα θυμιαμάτων μου (‘blood of my incense offerings’), and renders יָלִין literally as κοιμηθήσεται (‘sleep / lie overnight’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EXO-34-P2",
+      "is_poetry": false,
+      "analytical": "[The] choicest [beginning] of [the] firstfruits of your ground you shall bring [to the] house of YHWH your God. You shall not boil a young-goat [kid] in [the] milk of its mother.”",
+      "literary": "The choicest of the firstfruits of your ground you shall bring to the house of Yahweh your God. You shall not boil a young goat in its mother’s milk.”",
+      "dynamic": "Bring the very best of the firstfruits from your soil to the house of Yahweh your God. You must not boil a young goat in its mother’s milk.”",
+      "exegetical_note": "OSHB OVERRIDE: Construct noun בֵּית (בַּיִת H1004a ‘house / temple’) erroneously prints homograph H1004b (‘between’). Verbatim parallel to 23:19 (and Deut 14:21b for the second clause), closing Yahweh’s renewed covenant speech opened at v. 10. Construct chain רֵאשִׁית בִּכּוּרֵי אַדְמָתְךָ (‘the first/choicest of the firstfruits of your ground,’ H7225 + H1061 + H127) honors Yahweh as sovereign landlord of Canaan’s soil. The concluding prohibition—לֹא־תְבַשֵּׁל גְּדִי בַּחֲלֵב אִמּוֹ (Piel בָּשַׁל H1310 ‘boil/cook,’ גְּדִי H1423 ‘young goat/kid,’ חָלָב H2461 ‘milk’)—forbids commingling life-giving maternal milk with the slaughter of its offspring (and possibly rejects a Canaanite fertility rite), later becoming the scriptural foundation of rabbinic kashrut separation of meat and dairy. Swete LXX renders ‘young goat’ as ἄρνα (‘lamb’) and reads οὐ προσοίσεις (‘you shall not offer/bring’) here, contrasting with οὐχ ἑψήσεις (‘you shall not boil’) in 23:19."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EXO-34-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Write for yourself these words, for according to [the] mouth of [in accordance with] these words I have cut [made] with you a covenant, and with Israel.”",
+      "literary": "And Yahweh said to Moses, “Write down these words, for in accordance with these words I have made a covenant with you and with Israel.”",
+      "dynamic": "Then Yahweh told Moses, “Write down all these words, for on the basis of these words I have made a covenant with you and with Israel.”",
+      "exegetical_note": "WLC opens a paragraph break marking the formal ratifying conclusion of the covenant renewal (vv. 27–28). Qal imperative כְּתָב־לְךָ (‘write for yourself,’ כָּתַב H3789) instructs Moses to record ‘these words’ (the covenant stipulations just spoken in vv. 10–26, analogous to the Book of the Covenant written by Moses in 24:4). Idiom עַל־פִּי (lit. ‘upon the mouth of,’ עַל H5921 [OSHB override: not ‘forasmuch as’] + פֶּה H6310 ‘mouth’) means ‘in accordance with / on the terms of.’ Qal qatal כָּרַתִּי (‘I have cut [made],’ כָּרַת H3772) functions as a performative perfect finalizing the renewed covenant ‘with you and with Israel’ (note the extraordinary mediatorial honor accorded Moses, named alongside the whole nation!). Swete LXX renders perfectly with perfect tense τέθειμαί σοι διαθήκην καὶ τῷ Ἰσραήλ."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EXO-34-P2",
+      "is_poetry": false,
+      "analytical": "And he was there with YHWH forty days and forty nights; bread he did not eat, and water he did not drink. And he wrote upon the tablets the words of the covenant, the Ten Words.",
+      "literary": "So he was there with Yahweh forty days and forty nights; he neither ate bread nor drank water. And he wrote on the tablets the words of the covenant, the Ten Words.",
+      "dynamic": "Moses remained there with Yahweh for forty days and forty nights without eating food or drinking water. And he wrote the terms of the covenant—the Ten Commandments—on the tablets.",
+      "exegetical_note": "Moses’s second forty-day, forty-night vigil on Sinai matches his first stay (24:18) and is here explicitly described as a supernatural complete fast (לֶחֶם לֹא אָכַל וּמַיִם לֹא שָׁתָה, cf. Deut 9:9, 18; 1 Kgs 19:8; Matt 4:2). GRAMMATICAL & CANONICAL CRUX: Wayyiqtol וַיִּכְתֹּב (‘and he wrote,’ כָּתַב H3789) has an unexpressed 3ms subject. Syntactically Moses is the subject of the preceding clauses (explicitly named Μωυσῆς in Swete LXX), yet 34:1 (‘I will write on the tablets the words that were on the first tablets’) and Deut 10:4 (‘And he [Yahweh] wrote on the tablets, in the same writing as before, the Ten Words’) explicitly identify Yahweh as the writer of the Ten Words on the stone tablets (whereas Moses wrote the stipulations of v. 27, presumably on a scroll). Retaining ‘he wrote’ preserves MT’s exact syntax without over-interpreting. This verse contains the FIRST canonical occurrence of the Hebrew title עֲשֶׂרֶת הַדְּבָרִים (‘the Ten Words,’ H6235 + H1697; also Deut 4:13; 10:4; Swete LXX τοὺς δέκα λόγους, whence English ‘Decalogue’). OSHB override: עַל (H5921) prints ‘forasmuch as.’"
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EXO-34-P3",
+      "is_poetry": false,
+      "analytical": "And it happened, when Moses came down from Mount Sinai—and [the] two tablets of the testimony [covenant-stipulation] [were] in Moses’s hand when he came down from the mountain—that Moses did not know that [the] skin of his face shone [sent out rays] because of his speaking with him.",
+      "literary": "When Moses came down from Mount Sinai, with the two tablets of the testimony in his hand as he came down from the mountain, Moses did not know that the skin of his face shone because he had been speaking with him.",
+      "dynamic": "When Moses came down from Mount Sinai carrying the two covenant tablets in his hand, he did not realize that the skin of his face was radiant from speaking with God.",
+      "exegetical_note": "FAMOUS PHILOLOGICAL & RECEPTION CRUX ON קָרַן (H7160): The Qal verb קָרַן occurs ONLY here and in vv. 30, 35 across the entire Old Testament (the lone Hiphil מַקְרִן in Ps 69:32 means ‘having horns’ of a bull). Denominative from קֶרֶן (H7161 ‘horn,’ which also denotes a ‘ray of light’ in Hab 3:4 קַרְנַיִם מִיָּדוֹ לוֹ ‘rays flashed from his hand,’ cognate with Akkadian qarnu for solar/lunar rays), קָרַן עוֹר פָּנָיו signifies that the skin of Moses’s face ‘sent out rays / shone’ with reflected divine glory from unmediated speech with Yahweh (בְּדַבְּרוֹ אִתּוֹ, Piel infinitive construct of דָּבַר H1696). ANCIENT VERSIONS & RECEPTION: (1) Swete LXX renders δεδόξασται ἡ ὄψις τοῦ χρώματος τοῦ προσώπου αὐτοῦ (‘the appearance of the complexion of his face was glorified / radiant’)—directly anchoring Paul’s midrash on Moses’s fading glory and veil in 2 Cor 3:7–18; (2) Aquila rendered κερατώδης (‘horn-like’) and Jerome’s Latin Vulgate translated cornuta esset facies sua (‘his face was horned’), inspiring centuries of Western iconography depicting a horned Moses (most famously Michelangelo’s marble sculpture in Rome). Locked phrase לֻחֹת הָעֵדֻת (‘tablets of the testimony,’ עֵדוּת H5715) echoes 31:18 and 32:15 (LXX omits הָעֵדֻת here and renders בְּיַד־מֹשֶׁה plural ἐπὶ τῶν χειρῶν Μωυσῆ ‘in Moses’s hands’)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "EXO-34-P3",
+      "is_poetry": false,
+      "analytical": "And Aaron and all [the] sons of Israel saw Moses, and behold, [the] skin of his face shone; and they feared from drawing-near to him.",
+      "literary": "When Aaron and all the people of Israel saw Moses, the skin of his face shone, and they were afraid to draw near to him.",
+      "dynamic": "When Aaron and all the Israelites saw Moses, they saw that the skin of his face was radiant, and they were afraid to approach him.",
+      "exegetical_note": "Deictic particle וְהִנֵּה (‘and behold / look’) shifts the narrative lens to Aaron and the Israelites’ stunned perspective as they perceive the radiant afterglow of Yahweh’s presence on Moses’s face (קָרַן עוֹר פָּנָיו, v. 29). Singular verb וַיַּרְא agrees with the first element of the compound subject (‘Aaron and all the sons of Israel’), followed by plural וַיִּירְאוּ (‘and they feared,’ יָרֵא H3372) + מִן + Qal infinitive construct מִגֶּשֶׁת (נָגַשׁ H5066 ‘draw near’)—mirroring Israel’s dread of divine glory at Sinai (20:18–19). TEXT-CRITICAL NOTE: Swete LXX reads πάντες οἱ πρεσβύτεροι Ἰσραήλ (‘all the elders of Israel’) where MT has וְכָל־בְּנֵי יִשְׂרָאֵל (‘and all the sons of Israel’), and repeats its signature rendering δεδοξασμένη ἡ ὄψις τοῦ χρώματος τοῦ προσώπου αὐτοῦ (‘the appearance of the complexion of his face was glorified’)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "EXO-34-P3",
+      "is_poetry": false,
+      "analytical": "And Moses called to them, and Aaron and all the chieftains [leaders] in the congregation turned back to him, and Moses spoke to them.",
+      "literary": "But Moses called to them, and Aaron and all the leaders of the congregation returned to him, and Moses spoke with them.",
+      "dynamic": "But Moses called out to them, so Aaron and all the leaders of the community came back to him, and Moses spoke with them.",
+      "exegetical_note": "OSHB OVERRIDE: Plural noun הַנְּשִׂאִים (נָשִׂיא H5387a ‘chieftains / tribal leaders,’ locked in Pentateuch glossary; Swete LXX οἱ ἄρχοντες) erroneously prints homograph H5387b (‘rising mist; vapour’). Wayyiqtol וַיָּשֻׁבוּ (‘and they turned back / returned,’ שׁוּב H7725) implies that Aaron and the leaders had recoiled in awe before Moses summoned them back (וַיִּקְרָא אֲלֵהֶם). Locked noun עֵדָה (H5712 ‘congregation / community’; LXX συναγωγῆς) introduces the structured communication hierarchy: first Aaron and the tribal chieftains (v. 31), then the entire nation (v. 32)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "EXO-34-P3",
+      "is_poetry": false,
+      "analytical": "And afterward all [the] sons of Israel drew near, and he commanded them all that YHWH had spoken with him on Mount Sinai.",
+      "literary": "Afterward all the people of Israel drew near, and he commanded them all that Yahweh had spoken with him on Mount Sinai.",
+      "dynamic": "Afterward all the Israelites came close, and Moses passed on to them every command Yahweh had given him on Mount Sinai.",
+      "exegetical_note": "OSHB OVERRIDE: Adverbial compound וְאַחֲרֵי־כֵן (‘and afterward,’ אַחַר H310 + כֵּן H3651) erroneously prints ‘forasmuch as’ for כֵּן. Niphal qatal נִגְּשׁוּ (‘they drew near,’ נָגַשׁ H5066) directly reverses the people’s fear of approaching in v. 30 (מִגֶּשֶׁת). Piel wayyiqtol וַיְצַוֵּם (‘and he commanded them,’ צָוָה H6680) takes double accusative (‘them’ + ‘all that Yahweh had spoken,’ Piel qatal דִּבֶּר H1696, encompassing both the renewed covenant stipulations and the Tabernacle instructions carried out immediately in chs. 35–40). Swete LXX harmonizes דִּבֶּר (‘had spoken’) to ἐνετείλατο (‘had commanded’), repeating the main verb."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "EXO-34-P3",
+      "is_poetry": false,
+      "analytical": "And Moses finished from speaking with them, and he put upon his face a veil.",
+      "literary": "When Moses had finished speaking with them, he put a veil over his face.",
+      "dynamic": "Once Moses finished speaking to them, he placed a veil over his face.",
+      "exegetical_note": "Noun מַסְוֶה (H4533 ‘veil / face-covering,’ Swete LXX κάλυμμα) occurs ONLY 3× in the entire Hebrew Bible—all in vv. 33–35 (distinct from Tabernacle inner veil פָּרֹכֶת H6532 and entrance screen מָסָךְ H4539). Notice the crucial temporal sequence: Moses spoke to Israel UNVEILED (so his radiant face authenticated the divine authority of Yahweh’s words), and only AFTER finishing his proclamation (Piel וַיְכַל מִדַּבֵּר, כָּלָה H3615 + מִן + דָּבַר) did he place the veil over his face for ordinary camp life (cf. Paul’s theological exposition of the veil in 2 Cor 3:13–16). OSHB override: עַל (H5921) prints ‘forasmuch as.’"
+    },
+    {
+      "verse": 34,
+      "pericope_id": "EXO-34-P3",
+      "is_poetry": false,
+      "analytical": "And whenever Moses went in before [the] face of YHWH to speak with him, he would remove the veil until his going out; and he would go out and speak to [the] sons of Israel that which he was commanded.",
+      "literary": "Whenever Moses went in before Yahweh to speak with him, he would remove the veil until he came out. And when he came out, he would tell the people of Israel what he had been commanded.",
+      "dynamic": "Whenever Moses went into Yahweh’s presence to speak with him, he would take off the veil until he came back out. Then he would come out and tell the Israelites whatever he had been commanded.",
+      "exegetical_note": "Frequentative/iterative grammar (בְּ + Qal infinitive construct וּבְבֹא + Hiphil yiqtol יָסִיר from סוּר H5493 ‘remove’ + weqatal chain וְיָצָא וְדִבֶּר) describes Moses’s recurring practice from this point onward (at the Tent of Meeting, cf. 33:7–11; 40:34–38): unveiled in Yahweh’s presence (reflected in Paul’s ‘whenever one turns to the Lord, the veil is removed,’ 2 Cor 3:16), remaining unveiled while delivering the divine message to Israel, and veiling himself afterward (v. 35). Rare Pual passive yiqtol יְצֻוֶּה (‘that which he was commanded,’ צָוָה H6680) functions as a divine passive, which Swete LXX converts to active ὅσα ἐνετείλατο αὐτῷ Κύριος (‘all that the Lord had commanded him’) while rendering the iterative aspect cleanly with Greek imperfects (εἰσεπορεύετο, περιῃρεῖτο, ἐλάλει)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "EXO-34-P3",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel would see [the] face of Moses, that [the] skin of Moses’s face shone; and Moses would put back the veil upon his face until his going in to speak with him.",
+      "literary": "The people of Israel would see the face of Moses, that the skin of Moses’s face shone; and Moses would put the veil back over his face until he went in to speak with him.",
+      "dynamic": "The Israelites would see that the skin of Moses’s face was radiant; then Moses would put the veil back over his face until the next time he went in to speak with God.",
+      "exegetical_note": "Closes Exodus 34 with continuing iterative weqatal verbs (וְרָאוּ ‘they would see,’ Hiphil וְהֵשִׁיב ‘he would put back / restore,’ שׁוּב H7725), forming an inclusio with v. 29 around the rare verb קָרַן (‘shone / sent out rays,’ H7160; Swete LXX compresses קָרַן עוֹר פְּנֵי מֹשֶׁה to ὅτι δεδόξασται ‘that it was glorified’). Each cycle of communion with Yahweh renewed the radiance on Moses’s face, demonstrating visibly to Israel that the covenant broken at the Golden Calf was wholly restored—setting the stage for the joyous, willing construction of Yahweh’s dwelling place in chs. 35–40. OSHB override: עַל (H5921) prints ‘forasmuch as.’"
+    }
+  ]
+}

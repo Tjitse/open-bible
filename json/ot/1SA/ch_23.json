@@ -1,0 +1,281 @@
+{
+  "book_code": "1SA",
+  "book_name": "1 Samuel",
+  "chapter": 23,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1SA-23-P1",
+      "title": "David Rescues Keilah and Escapes Through Oracle Inquiry",
+      "start_verse": 1,
+      "end_verse": 14
+    },
+    {
+      "id": "1SA-23-P2",
+      "title": "Jonathan Strengthens David’s Hand at Horesh",
+      "start_verse": 15,
+      "end_verse": 18
+    },
+    {
+      "id": "1SA-23-P3",
+      "title": "The Ziphites Betray David and the Rock of Escape",
+      "start_verse": 19,
+      "end_verse": 28
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1SA-23-P1",
+      "is_poetry": false,
+      "analytical": "And they reported to David, saying, “Behold, Philistines [are] fighting against Keilah, and they [are] plundering the threshing-floors!”",
+      "literary": "Word reached David: “Look, the Philistines are fighting against Keilah and plundering the threshing floors.”",
+      "dynamic": "Word reached David that the Philistines were attacking the town of Keilah and looting its threshing floors.",
+      "exegetical_note": "WLC paragraph start introducing David’s kingly defense of Israel even while hunted as an outlaw. CHAPTER 23 AUDIT & VERIFIED QUMRAN BOUNDS: 28 strictly prose verses (0 poetic verses, 0 line breaks), 436 WLC tokens, strictly 10× H3068 (יְהוָה: vv. 2 [2×], 4 [2×], 10, 11 [2×], 12, 18, 21; YHWH in OAV, Yahweh in OLV/ODV), 5× H430 (אֱלֹהִים: vv. 7, 10, 11, 14, 16), 1 Masoretic Ketiv/Qere verse / 1 pair (v. 5), 10 WLC paragraph starts (vv. 1, 3, 4, 5, 6, 10, 12, 13, 16, 19), and 27/28 Swete LXX (Codex Vaticanus [B]) aligned (v. 12 is telescoped into Swete 23:11, not absent from Greek). STRICT DSS BOUNDS: Only 4QSamᵇ (4Q52, DJD XVII, c. 250 BCE) survives in ch. 23, strictly at 23:8–20 and 23:22–23 (vv. 1–7, 21, and 24–28 are lacunose); 4QSamᵃ (4Q51) is completely absent from ch. 23! Strictly overrides automated OSHB gloss trap ‘eat’ on Niphal participle נִלְחָמִים (‘fighting,’ לָחַם I H3898). Keilah (קְעִילָה, Josh 15:44) was a fortified Judahite town in the Shephelah foothills, where raiding Philistines struck at harvest time to strip the exposed grain at the threshing floors (הַגֳּרָנוֹת, H1637)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1SA-23-P1",
+      "is_poetry": false,
+      "analytical": "So David inquired of YHWH, saying, “Shall I go and strike against these Philistines?” And YHWH said to David, “Go, and you shall strike against the Philistines and deliver Keilah.”",
+      "literary": "So David inquired of Yahweh, “Shall I go and strike these Philistines?” Yahweh answered David, “Go, strike the Philistines, and rescue Keilah.”",
+      "dynamic": "So David consulted Yahweh and asked, “Should I go and attack these Philistines?” Yahweh answered David, “Go, defeat the Philistines, and rescue Keilah.”",
+      "exegetical_note": "Contains H3068 #1 and #2 of 10 in ch. 23 (2× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Contrast with Saul is stark: while Saul massacred Yahweh’s priests at Nob (ch. 22), David faithfully consults Yahweh (וַיִּשְׁאַל דָּוִד בַּיהוָה) before acting, using the ephod brought by Abiathar (explained retrospectively in v. 6). Note an unmistakable scribal slip in Swete LXX (B) at the end of v. 2: καὶ πατάξεις τὴν Κεειλά (‘and you shall strike Keilah,’ accidentally repeating πατάξεις instead of rendering MT וְהוֹשַׁעְתָּ ‘and you shall save/deliver,’ יָשַׁע H3467)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1SA-23-P1",
+      "is_poetry": false,
+      "analytical": "But [the] men of David said to him, “Behold, we here in Judah [are] afraid; and how-much-more if we go [to] Keilah against [the] battle-lines of [the] Philistines!”",
+      "literary": "But David’s men said to him, “Look, we are afraid even here in Judah; how much more if we go to Keilah against the battle lines of the Philistines!”",
+      "dynamic": "David’s men protested, “We are already terrified of Saul right here in Judah! How much worse will it be if we march down to Keilah and face the Philistine army?”",
+      "exegetical_note": "WLC paragraph start. Note that וְאַף כִּי (‘and how much more if…’) here genuinely uses adverbial particle אַף (H637, tagged HC/D — not H639 ‘anger’). Noun מַעַרְכוֹת (‘battle lines / drawn-up ranks,’ מַעֲרָכָה H4634, echoing 17:8, 23; Swete LXX renders curiously εἰς τὰ σκῦλα ‘into the spoils’) underscores the men’s dread of fighting a two-front war against both Saul and Philistia."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1SA-23-P1",
+      "is_poetry": false,
+      "analytical": "So David added [proceeded] again to inquire of YHWH; and YHWH answered him and said, “Arise, go-down [to] Keilah, for I [am] giving [the] Philistines into your hand.”",
+      "literary": "David inquired of Yahweh once more, and Yahweh replied, “Arise, go down to Keilah, for I am surrendering the Philistines into your hand.”",
+      "dynamic": "So David consulted Yahweh a second time, and Yahweh reassured him: “Get ready and go down to Keilah, for I am going to hand the Philistines over to you.”",
+      "exegetical_note": "WLC paragraph start. Contains H3068 #3 and #4 of 10 in ch. 23 (2× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Overrides automated gloss trap ‘Leb Qamay’ on imperative קוּם (‘arise,’ H6965). Rather than forcing his fearful men blindly, David patiently seeks renewed divine confirmation, receiving the classic holy-war assurance participle נֹתֵן בְּיָדֶךָ (‘giving [them] into your hand,’ cf. Josh 6:2; Judg 4:7; 7:9)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1SA-23-P1",
+      "is_poetry": false,
+      "analytical": "So David and his men went [to] Keilah, and he fought against the Philistines, and he drove-off their livestock, and he struck among them a great blow [slaughter]; thus David delivered [the] inhabitants of Keilah.",
+      "literary": "So David and his men marched to Keilah, fought against the Philistines, drove off their livestock, and dealt them a heavy defeat. Thus David rescued the inhabitants of Keilah.",
+      "dynamic": "David and his men marched down to Keilah, attacked the Philistines, captured their livestock, and inflicted a crushing defeat on them. In this way David rescued the people of Keilah.",
+      "exegetical_note": "WLC paragraph start. SOLE MASORETIC KETIV/QERE IN CH. 23 (1 verse / 1 pair): Ketiv ואנשו (defective spelling) vs. Qere וַאֲנָשָׁיו (standard plene ‘and his men,’ אִישׁ H376); primary tiers follow Qere. Strictly overrides automated OSHB gloss trap ‘eat’ on Niphal וַיִּלָּחֶם (‘fought,’ לָחַם I H3898). Verb וַיִּנְהַג (‘drove off,’ נָהַג H5090) denotes driving captured Philistine baggage/plunder herds (מִקְנֵיהֶם, H4735). Cognate idiom מַכָּה גְדוֹלָה (‘a great blow/slaughter,’ cf. 19:8) is expanded in Swete LXX with καὶ ἔφυγον ἐκ προσώπου αὐτοῦ (‘and they fled before him’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1SA-23-P1",
+      "is_poetry": false,
+      "analytical": "And it happened when Abiathar, son of Ahimelech, fled to David [at] Keilah, an ephod came-down in his hand.",
+      "literary": "When Abiathar son of Ahimelech escaped to join David at Keilah, he brought an ephod down in his hand.",
+      "dynamic": "Now when Abiathar son of Ahimelech had escaped to join David at Keilah, he had brought the priestly ephod with him.",
+      "exegetical_note": "WLC paragraph start supplying a crucial retrospective narrator’s note that explains how David possessed the sanctuary oracle already used in vv. 2 and 4 and about to be summoned in v. 9. Strictly locks אֵפוֹד (‘ephod,’ H646) across all three tiers—here the high priest’s sacred divinatory vestment holding the Urim and Thummim (Exod 28:6–30; 1 Sam 14:3, 18; 30:7). MT’s terse syntax אֵפוֹד יָרַד בְּיָדוֹ (literally ‘an ephod went down in his hand’) is smoothed out by Swete LXX as καὶ αὐτὸς μετὰ Δαυεὶδ εἰς Κεειλὰ κατέβη, ἔχων ἐφοὺδ ἐν τῇ χειρὶ αὐτοῦ (‘and he went down with David to Keilah, having an ephod in his hand’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1SA-23-P1",
+      "is_poetry": false,
+      "analytical": "And it was reported to Saul that David had come [to] Keilah; and Saul said, “God has delivered [alienated] him into my hand, for he has shut-himself-in by coming into a city of double-doors [gates] and bar!”",
+      "literary": "When word reached Saul that David had entered Keilah, Saul boasted, “God has delivered him into my grip! He has trapped himself inside a town barred by double gates.”",
+      "dynamic": "When Saul received word that David was inside Keilah, he boasted, “God has handed him right over to me! He has trapped himself by entering a walled town with barred gates!”",
+      "exegetical_note": "Contains H430 #1 of 5 in ch. 23 (אֱלֹהִים: God). Tragic theological blindness: the king who just slaughtered Yahweh’s priests piously claims God has trapped David for him! Rare Piel verb נִכַּר (pointed from נָכַר H5234, ‘alienate / abandon / deliver over’) is rendered Πέπρακεν (‘has sold,’ reading מָכַר as in Judg 2:14; 3:8; 1 Sam 12:9) in Swete LXX. Phrase עִיר דְּלָתַיִם וּבְרִיחַ (‘a city of double-leaved gates [dual דְּלָתַיִם H1817] and crossbar [בְּרִיחַ H1280]’) describes a walled town that could trap a guerrilla band under siege."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1SA-23-P1",
+      "is_poetry": false,
+      "analytical": "And Saul summoned all the people for the war, to go-down [to] Keilah to besiege David and his men.",
+      "literary": "Saul called out the entire muster of the people for battle, intending to march down on Keilah and lay siege to David and his band.",
+      "dynamic": "So Saul mobilized his entire army for war, preparing to march down to Keilah and lay siege to David and his men.",
+      "exegetical_note": "First extant verse of 4QSamᵇ (4Q52, DJD XVII, c. 250 BCE) in ch. 23 (verified extant across 23:8–20 and 23:22–23; 4QSamᵃ is completely absent from ch. 23!). Piel wayyiqtol וַיְשַׁמַּע (‘summoned / called out by proclamation,’ שָׁמַע H8085, cf. 15:4) shows Saul mobilizing Israel’s entire national militia not against the Philistines raiding Keilah, but against the man who had just rescued Keilah!"
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1SA-23-P1",
+      "is_poetry": false,
+      "analytical": "Now David knew that against him Saul [was] plotting the evil [harm], and he said to Abiathar the priest, “Bring-near the ephod!”",
+      "literary": "Realizing Saul was devising harm against him, David instructed Abiathar the priest, “Fetch the ephod.”",
+      "dynamic": "When David discovered that Saul was plotting to destroy him, he told Abiathar the priest, “Bring out the ephod.”",
+      "exegetical_note": "4QSamᵇ (4Q52) extant. Strictly locks אֵפוֹד (‘ephod,’ H646) across all three tiers (Swete LXX adds Κυρίου ‘the ephod of the Lord’). Overrides automated gloss trap ‘forasmuch as’ on עָלָיו (‘against him,’ H5921). Interesting Hebrew homograph divergence: MT Hiphil participle מַחֲרִישׁ הָרָעָה uses חָרַשׁ I (H2790, ‘devise/forge/plot harm,’ cf. Prov 3:29; 6:14), whereas Swete LXX misread homograph חָרַשׁ II (‘be silent’) and rendered οὐ παρασιωπᾷ (‘Saul is not keeping silent concerning the harm’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1SA-23-P1",
+      "is_poetry": false,
+      "analytical": "And David said, “O YHWH, God of Israel, hearing your servant has heard that Saul [is] seeking to come to Keilah to destroy the city on-account-of me.",
+      "literary": "David prayed, “Yahweh, God of Israel, word has surely reached your servant that Saul plans to march against Keilah and ruin the town because of me.",
+      "dynamic": "Then David prayed, “O Yahweh, God of Israel, I have reliably heard that Saul plans to march on Keilah and destroy the town because of me.",
+      "exegetical_note": "WLC paragraph start (4QSamᵇ extant). Contains H3068 #5 of 10 and H430 #2 of 5 in ch. 23 (יְהוָה אֱלֹהֵי יִשְׂרָאֵל: O YHWH, God of Israel in OAV; O Yahweh, God of Israel in OLV/ODV). Emphatic infinitive absolute שָׁמֹעַ שָׁמַע (‘hearing has heard’ = ‘has surely heard’) introduces David’s poignant concern lest Keilah suffer the same brutal fate as Nob (22:19)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1SA-23-P1",
+      "is_poetry": false,
+      "analytical": "Will [the] lords [citizens] of Keilah surrender me into his hand? Will Saul come-down just as your servant has heard? O YHWH, God of Israel, report, please, to your servant!” And YHWH said, “He will come-down.”",
+      "literary": "Will Keilah’s townsmen hand me over to him? Will Saul really march down as I have heard? Yahweh, God of Israel, answer your servant, I ask.” Yahweh replied, “He will come down.”",
+      "dynamic": "Will the leaders of Keilah hand me over to him? And will Saul really come down as I have heard? O Yahweh, God of Israel, please tell your servant!” Yahweh answered, “He will come down.”",
+      "exegetical_note": "4QSamᵇ (4Q52) extant. Contains H3068 #6 and #7 of 10 and H430 #3 of 5 in ch. 23 (2× יְהוָה, 1× אֱלֹהִים). Civic phrase בַעֲלֵי קְעִילָה (‘lords/citizens/property-owners of Keilah,’ בַּעַל H1167 — human municipal leaders, NOT deity Baal H1168; cf. Judg 9:2). Classic window into Israelite binary oracle procedure (Urim and Thummim via the ephod): David asks two linked questions in his urgency, and Yahweh answers only one question at a time (‘He will come down,’ יֵרֵד), compelling David to put the remaining question individually in v. 12! SWETE LXX TELESCOPING: Swete LXX (B) telescopes MT 23:11–12 into a single verse at 23:11 (εἰ ἀποκλεισθήσεται; ... Ἀποκλεισθήσεται ‘Will it be shut up/surrendered? ... It will be surrendered’), which explains why MT 23:12 has no separate verse entry in Swete’s numbering."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1SA-23-P1",
+      "is_poetry": false,
+      "analytical": "Then David said, “Will [the] lords [citizens] of Keilah surrender me and my men into [the] hand of Saul?” And YHWH said, “They will surrender [you].”",
+      "literary": "Then David asked, “Will the townsmen of Keilah surrender me and my men into Saul’s hand?” And Yahweh said, “They will surrender you.”",
+      "dynamic": "Then David asked, “Will the leaders of Keilah hand me and my men over to Saul?” Yahweh answered, “They will hand you over.”",
+      "exegetical_note": "WLC paragraph start (4QSamᵇ extant). Contains H3068 #8 of 10 in ch. 23 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Single-word divine answer יַסְגִּירוּ (‘they will surrender [you],’ Hiphil סָגַר H5462) exemplifies both the crisp yes/no nature of ephod divination and Yahweh’s conditional foreknowledge (what Keilah’s terrified citizens would do if David stayed, knowing Saul had just razed Nob). SWETE LXX ALIGNMENT: Although Swete LXX (B) has no separate verse numbered 23:12, this oracle is NOT absent from Greek—Swete LXX (B) telescopes MT 23:11–12 into a single verse at 23:11 (ending καὶ εἶπεν Κύριος Ἀποκλεισθήσεται)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1SA-23-P1",
+      "is_poetry": false,
+      "analytical": "So David and his men—about six hundred men—arose and went-out from Keilah, and they walked-about wherever they could walk-about; and to Saul it was reported that David had escaped from Keilah, so he ceased to go-out.",
+      "literary": "So David and his band, roughly six hundred strong, set out from Keilah and roamed wherever refuge could be found. Once word reached Saul that David had slipped out of Keilah, he abandoned the campaign.",
+      "dynamic": "So David and his men—now numbering about six hundred—got up and left Keilah immediately, moving from place to place wherever they could find refuge. When Saul heard that David had escaped from Keilah, he called off his expedition.",
+      "exegetical_note": "WLC paragraph start (4QSamᵇ extant). Overrides automated gloss trap ‘Leb Qamay’ on וַיָּקָם (קוּם H6965). NUMERICAL VARIANT: MT reports David’s band has grown from 400 (22:2) to כְּשֵׁשׁ־מֵאוֹת אִישׁ (‘about 600 men,’ matching 25:13; 27:2; 30:9), whereas Swete LXX (B) reads ὡς τετρακόσιοι (‘about 400,’ harmonizing backward with 22:2). Evocative Hebrew idiom of uncertain exile וַיִּתְהַלְּכוּ בַּאֲשֶׁר יִתְהַלָּכוּ (Hithpael הָלַךְ repeated: literally ‘they walked about wherever they walked about,’ cf. 2 Sam 15:20) captures David’s precarious fugitive life—sparing Keilah from Saul’s vengeance by evacuating in time."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1SA-23-P1",
+      "is_poetry": false,
+      "analytical": "And David stayed in the wilderness in the strongholds, and he stayed in the hill-country in [the] wilderness of Ziph; and Saul sought him all the days, but God did not give him into his hand.",
+      "literary": "David kept to the desert strongholds, dwelling in the rugged hills of the wilderness of Ziph. Day after day Saul hunted for him, yet God never surrendered him into Saul’s hand.",
+      "dynamic": "David stayed hidden in the desert strongholds and in the rugged hill country of the wilderness of Ziph. Day after day Saul hunted for him, yet God never allowed Saul to capture him.",
+      "exegetical_note": "4QSamᵇ (4Q52) extant. Contains H430 #4 of 5 in ch. 23 (אֱלֹהִים: God; Swete LXX reads Κύριος ‘Lord’). Thematic summary sentence spanning the wilderness chapters: despite Saul’s relentless pursuit (כָּל־הַיָּמִים ‘all the days / continually’), divine providence shields the future king (וְלֹא־נְתָנוֹ אֱלֹהִים בְּיָדוֹ, echoing Saul’s empty boast in v. 7 in direct reversal!). Ziph (זִיף, H2128) lay southeast of Hebron overlooking the arid Judean Desert (Swete LXX adds ἐν Μασερὲμ and ἐν τῇ γῇ τῇ αὐχμώδει ‘in the parched land’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1SA-23-P2",
+      "is_poetry": false,
+      "analytical": "And David saw that Saul had come-out to seek his life [soul], while David [was] in [the] wilderness of Ziph at Horesh.",
+      "literary": "David became aware that Saul had marched out to hunt him down; at that time David was at Horesh in the wilderness of Ziph.",
+      "dynamic": "While David was staying at Horesh in the wilderness of Ziph, he learned that Saul had marched out to hunt him down.",
+      "exegetical_note": "4QSamᵇ (4Q52) extant. Toponym בַּחֹרְשָׁה (‘at Horesh,’ חֹרְשָׁה H2793, literally ‘wooded place / thicket,’ modern Khirbet Khoreisa south of Hebron) is consistently rendered ἐν τῇ καινῇ (‘in the New [place]’) across vv. 15, 16, 18, 19 in Swete LXX due to a classic graphic ד/ר interchange (reading חֲדָשָׁה ‘new’ for חֹרְשָׁה)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1SA-23-P2",
+      "is_poetry": false,
+      "analytical": "Then Jonathan, son of Saul, arose and went to David [at] Horesh, and he strengthened his hand in God.",
+      "literary": "Then Saul’s son Jonathan made his way to David at Horesh and steadied his hand in God.",
+      "dynamic": "Then Saul’s son Jonathan went out to find David at Horesh and encouraged him to find fresh strength in God.",
+      "exegetical_note": "WLC paragraph start (4QSamᵇ extant). Contains H430 #5 of 5 in ch. 23 (בֵּאלֹהִים: in God; Swete LXX renders ἐν Κυρίῳ ‘in the Lord’). Overrides automated gloss trap ‘Leb Qamay’ on וַיָּקָם (קוּם H6965). Deeply moving covenant idiom וַיְחַזֵּק אֶת־יָדוֹ בֵּאלֹהִים (Piel חָזַק H2388 + יָד H3027, literally ‘and he made strong his hand in God,’ cf. Judg 9:24; Isa 35:3; Ezra 6:22) captures Jonathan’s spiritual ministry at David’s lowest hour: while Saul’s whole army cannot locate David, loyal Jonathan finds him directly to steady his faith in God’s promises."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1SA-23-P2",
+      "is_poetry": false,
+      "analytical": "And he said to him, “Do not fear, for [the] hand of Saul my father will not find you; and you will reign over Israel, and I myself will be second to you—and Saul my father also knows thus!”",
+      "literary": "“Fear nothing,” he told him, “for my father Saul’s hand will never reach you. You will reign over Israel, and I will stand second beside you—Saul my father knows this well himself.”",
+      "dynamic": "“Do not be afraid,” Jonathan told him. “My father Saul will never lay a hand on you. You are going to be king over Israel, and I will serve right beside you as your second-in-command. Even my father Saul knows this is true.”",
+      "exegetical_note": "4QSamᵇ (4Q52) extant. Overrides automated OSHB gloss traps on אַתָּה (‘you,’ H859, not ‘thou’), עַל (‘over,’ H5921, not ‘forasmuch as’), and כֵּן (‘thus/so,’ H3651, not ‘forasmuch as’). Locks מָלַךְ (‘reign,’ H4427). Crown prince Jonathan’s astonishing self-abnegation peaks here: he freely yields the throne to David and gladly embraces the role of מִשְׁנֶה (‘second in rank / deputy,’ H4932; Swete LXX εἰς δεύτερον, cf. Gen 41:43; Esth 10:3)—a noble vision tragically cut short on Mount Gilboa (31:2)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1SA-23-P2",
+      "is_poetry": false,
+      "analytical": "And the two of them cut a covenant before YHWH; and David stayed at Horesh, while Jonathan went to his house.",
+      "literary": "There before Yahweh the two of them sealed a covenant. David stayed on at Horesh, while Jonathan turned back to his own home.",
+      "dynamic": "So the two of them renewed their solemn covenant before Yahweh. Then David stayed on at Horesh, while Jonathan went back home.",
+      "exegetical_note": "4QSamᵇ (4Q52) extant. Contains H3068 #9 of 10 in ch. 23 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Locks כָּרַת בְּרִית (‘cut/make a covenant,’ H3772 + H1285). Quiet, understated tragedy: this third covenant ceremony (after 18:3 and 20:16, 42) is the last time David and Jonathan ever see each other alive in the biblical narrative."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1SA-23-P3",
+      "is_poetry": false,
+      "analytical": "Then Ziphites went-up to Saul to-Gibeah, saying, “Is not David hiding-himself with us in the strongholds at Horesh, on [the] hill of Hachilah, which [is] south [at the right-hand] of the wasteland [Jeshimon]?",
+      "literary": "Then men of Ziph climbed up to Saul at Gibeah to report, “David is hiding right in our midst—in the strongholds of Horesh, on Hachilah’s hill south of Jeshimon!",
+      "dynamic": "Soon afterward, some men from Ziph went up to Saul at Gibeah and reported, “David is hiding right in our territory among the strongholds at Horesh, on the hill of Hachilah south of Jeshimon!",
+      "exegetical_note": "WLC paragraph start opening the Ziphite betrayal (4QSamᵇ extant; directly commemorated in the superscription of Psalm 54!). Though fellow Judahites, the Ziphites proactively inform Saul (contrast Jonathan’s loyalty in vv. 16–18). Directional idiom מִימִין הַיְשִׁימוֹן (literally ‘from the right hand of the wasteland,’ facing east = ‘south of Jeshimon,’ יְשִׁימוֹן H3452 denoting the barren eastern desert slope above the Dead Sea; Swete LXX transliterates τοῦ Ἰεσσαιμού and adds ἐν Νεσσαρά)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1SA-23-P3",
+      "is_poetry": false,
+      "analytical": "And now, according-to all [the] desire of your soul, O king, to come-down, come-down! And ours [it shall be] to surrender him into [the] hand of the king.”",
+      "literary": "So come down, Your Majesty, as swiftly as your soul desires, and leave it to us to deliver him into the king’s grip.”",
+      "dynamic": "So come down whenever it pleases you, Your Majesty, and leave it to us to hand him right over to you!”",
+      "exegetical_note": "Final verse of the first 4QSamᵇ (4Q52) segment in ch. 23 (23:8–20; v. 21 is lacunose, then 4Q52 resumes at vv. 22–23). Sycophantic court phrasing לְכָל־אַוַּת נַפְשְׁךָ (‘according to all the desire of your soul,’ אַוָּה H185, cf. Deut 12:15) flatters Saul’s obsession, promising ‘ours is to surrender him’ (וְלָנוּ הַסְגִּירוֹ, Hiphil infinitive of סָגַר H5462 echoing the Keilah threat in vv. 11–12; Swete LXX renders perfect κεκλείκασιν ‘they have shut him up’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1SA-23-P3",
+      "is_poetry": false,
+      "analytical": "And Saul said, “Blessed [be] you to YHWH, for you have had-compassion upon me!",
+      "literary": "Saul replied, “Blessed are you to Yahweh, because you have taken pity on me!",
+      "dynamic": "Saul replied, “May Yahweh bless you for having such pity on me!",
+      "exegetical_note": "Contains H3068 #10 of 10 in ch. 23 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV; note 4QSamᵇ is lacunose at v. 21). Overrides automated gloss traps on עָלָי (‘upon me,’ H5921) and אַתֶּם (‘you,’ H859). Biting moral irony: Saul pronounces a pious covenant blessing (בְּרוּכִים אַתֶּם לַיהוָה, בָּרַךְ H1288, cf. Ruth 2:20; 1 Sam 15:13) over treacherous informers while echoing his earlier self-pity in 22:8 (‘for you have felt compassion/pity [חֲמַלְתֶּם, חָמַל H2550] for me’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1SA-23-P3",
+      "is_poetry": false,
+      "analytical": "Go, please, make-sure further, and know and see his place where his foot is, [and] who has seen him there; for it has been told [one said] to me [that] being-crafty he is very crafty.",
+      "literary": "Go now and verify things further; trace the very spot his feet tread and learn who has glimpsed him there—word reaches me that he is extraordinarily cunning.",
+      "dynamic": "Please go back and verify everything carefully. Find out exactly where he keeps moving and who has actually seen him there, because people tell me he is extremely cunning.",
+      "exegetical_note": "4QSamᵇ (4Q52) resumes for its final two verses in ch. 23 (23:22–23; vv. 24–28 have no surviving Qumran witness). Impersonal 3ms perfect כִּי אָמַר אֵלַי (‘for one has said to me’ = ‘I am told’) introduces the emphatic infinitive absolute עָרוֹם יַעְרִם הוּא (Qal inf. abs. + Qal yiqtol of עָרַם H6191, ‘being crafty he acts very craftily’—the exact root describing the shrewd serpent of Gen 3:1; Swete LXX renders μή ποτε πανουργεύσηται ‘lest he act craftily’ and reads ἐν τάχει ‘swiftly’ for MT מִי ‘who’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1SA-23-P3",
+      "is_poetry": false,
+      "analytical": "So see and know concerning all the hiding-places where he hides-himself there, and return to me with certainty, and I will go with you; and it shall be, if he is in the land, then I will search-out him among all [the] clans [thousands] of Judah.”",
+      "literary": "Scout out and note every cover where he conceals himself, and bring back certain word; then I will march beside you, and if he remains anywhere in the land, I will comb every clan of Judah to find him.”",
+      "dynamic": "Scout out every single hiding place he uses and come back to me with solid facts. Then I will march with you, and if he is anywhere in the region, I will track him down through every clan in Judah.”",
+      "exegetical_note": "Final extant verse of 4QSamᵇ (4Q52, DJD XVII) in ch. 23 (23:22–23). Phrase אֶל־נָכוֹן (Niphal participle of כּוּן H3559, ‘to a fixed/certain [report]’ = ‘with reliable certainty’; Swete LXX omits this middle clause) pairs with tribal-military noun אַלְפֵי יְהוּדָה (‘thousands/clans of Judah,’ אֶלֶף H505, cf. 10:19; Mic 5:1). Piel וְחִפַּשְׂתִּי (‘I will search thoroughly / comb out,’ חָפַשׂ H2664) highlights Saul’s obsessive determination."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1SA-23-P3",
+      "is_poetry": false,
+      "analytical": "So they arose and went to-Ziph ahead of Saul; now David and his men [were] in [the] wilderness of Maon, in the Arabah, to [the] south [right-hand] of the wasteland [Jeshimon].",
+      "literary": "They departed ahead of Saul for Ziph. By then David and his companions were down in the wilderness of Maon, in the Arabah plain south of Jeshimon.",
+      "dynamic": "So they set out for Ziph ahead of Saul. By this time David and his men had moved down into the wilderness of Maon, in the desert valley south of Jeshimon.",
+      "exegetical_note": "Overrides automated gloss trap ‘Leb Qamay’ on וַיָּקוּמוּ (קוּם H6965). Maon (מָעוֹן, H4584, modern Tell Maʿin just south of Ziph; Swete LXX Μαάν) introduces the region that will also set the stage for Nabal and Abigail in ch. 25. Geographic noun בָּעֲרָבָה (‘in the Arabah / desert plain,’ עֲרָבָה H6160) was misread by Swete LXX as עֶרֶב (‘evening’) and translated καθ᾽ ἑσπέραν (‘toward evening’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1SA-23-P3",
+      "is_poetry": false,
+      "analytical": "And Saul and his men went to seek [him]; and they reported to David, so he went-down [to] the crag [rock] and stayed in [the] wilderness of Maon. And Saul heard, and he pursued after David [into the] wilderness of Maon.",
+      "literary": "Saul set out with his men to hunt him down. Alerted to the move, David retreated to the rocky crag and stayed in Maon’s wilderness. Hearing that, Saul pressed the chase into the wilderness of Maon.",
+      "dynamic": "Saul and his troops marched out to hunt for him. When word reached David, he moved down to a rocky crag and stayed in the wilderness of Maon. As soon as Saul heard this, he pursued David right into the wilderness of Maon.",
+      "exegetical_note": "Noun הַסֶּלַע (‘the rock/crag/cliff,’ סֶלַע H5553; Swete LXX τὴν πέτραν) anticipates the dramatic memorial name סֶלַע הַמַּחְלְקוֹת in v. 28—a steep, defensible limestone ridge in the broken ravines of the Judean Desert."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1SA-23-P3",
+      "is_poetry": false,
+      "analytical": "And Saul was going on this side of the mountain, and David and his men on that side of the mountain; and David was hurrying-in-alarm to get-away from before [the face of] Saul, while Saul and his men [were] encircling David and his men to seize them.",
+      "literary": "Saul swept down one flank of the mountain while David and his men skirted the opposite flank. David scrambled in alarm to outrun Saul, as Saul’s force closed a ring around them to seize them.",
+      "dynamic": "Saul was advancing along one side of the mountain while David and his men hurried along the opposite side. David was scrambling desperately to escape, because Saul and his troops were closing in around them to capture them.",
+      "exegetical_note": "Peak narrative suspense crafted with razor-sharp parallelism: מִצַּד הָהָר מִזֶּה ... מִצַּד הָהָר מִזֶּה (‘on this side of the mountain … on that side of the mountain’). Niphal participle נֶחְפָּז (‘hurrying in panic/alarm,’ חָפַז H2648; Swete LXX renders σκεπαζόμενος ‘taking cover’) collides with active participle עֹטְרִים (‘encircling / crowning round like a ring,’ עָטַר H5849; Swete παρενέβαλον ‘encamped against’)—leaving David moments away from capture."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1SA-23-P3",
+      "is_poetry": false,
+      "analytical": "Then a messenger came to Saul, saying, “Hurry and come, for Philistines have raided upon the land!”",
+      "literary": "Just then a courier reached Saul with the cry, “Come quickly! The Philistines have launched a raid across the land!”",
+      "dynamic": "At that very moment a messenger rushed up to Saul and shouted, “Come back immediately! The Philistines have launched a raid on the land!”",
+      "exegetical_note": "Split-second providential rescue fulfilling v. 14 (‘God did not give him into his hand’) without overt miracle: an ordinary human messenger (מַלְאָךְ, H4397; Swete LXX ἄγγελος) arrives just before the trap snaps shut. Verb פָשְׁטוּ (‘raided / spread out for plunder,’ פָּשַׁט H6584, cf. 27:8; 30:1, 14) forces Saul to abandon his private vendetta and attend to Israel’s actual defense. Overrides automated gloss trap ‘forasmuch as’ on עַל (‘upon/against,’ H5921)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1SA-23-P3",
+      "is_poetry": false,
+      "analytical": "So Saul turned-back from pursuing after David and went to meet [the] Philistines; therefore they called that place Rock of Escape [Sela-hammahlekoth].",
+      "literary": "So Saul turned away from hunting David and marched off to confront the Philistines. For that reason men named that place the Rock of Escape.",
+      "dynamic": "So Saul broke off his pursuit of David and marched back to fight the Philistines. That is why that place is called the Rock of Escape.",
+      "exegetical_note": "Overrides automated gloss traps on עַל (‘on/for,’ H5921) and כֵּן (‘thus/so,’ H3651). Celebrated etiological toponym סֶלַע הַמַּחְלְקוֹת (Sela-hammahlekoth, H5555) plays on root חָלַק (‘divide/part’ and also ‘be smooth / slip away / escape’): hence ‘Rock of Escape’ or ‘Rock of Divisions/Partings’ (where Saul and David parted ways; Swete LXX renders Πέτρα ἡ μερισθεῖσα ‘the Divided Rock’). VERSIFICATION BOUNDARY NOTE: In both MT and Swete LXX, ch. 23 concludes here at v. 28, and David’s move to En-gedi opens ch. 24 (MT 24:1); English Bibles attach MT 24:1 to ch. 23 as EV 23:29, shifting EV 24:1–22 by 1 verse relative to MT 24:2–23."
+    }
+  ]
+}

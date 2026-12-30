@@ -1,0 +1,251 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 139,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-139-P1",
+      "title": "Yahweh’s Intimate Knowledge of Every Step and Word",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "PSA-139-P2",
+      "title": "Nowhere Beyond Yahweh’s Presence and Sight",
+      "start_verse": 7,
+      "end_verse": 12
+    },
+    {
+      "id": "PSA-139-P3",
+      "title": "Wondrously Woven in the Womb and Recorded in God’s Scroll",
+      "start_verse": 13,
+      "end_verse": 18
+    },
+    {
+      "id": "PSA-139-P4",
+      "title": "Loyal Opposition to the Wicked and Prayer for a Searched Heart",
+      "start_verse": 19,
+      "end_verse": 24
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-139-P1",
+      "is_poetry": true,
+      "analytical": "For the director [choirmaster]. Of David. A psalm [melody].\nYHWH, you have searched me and known [me]!",
+      "literary": "For the choirmaster. A psalm of David.\nYahweh, you have searched me thoroughly and known me!",
+      "dynamic": "For the choir director. A psalm of David.\nYahweh, you have examined me deeply and know me completely!",
+      "exegetical_note": "Masoretic paragraph start; MT 139:1 = EV 139:1 (Category B inline heading + opening poetry, 1:1 MT=EV throughout, while EV detaches the superscription above v. 1; Swete 138:1–24 shifts chapter numbering by −1). Chapter 139 overview: 24 poetic verses (177 WLC tokens), 3 occurrences of H3068 יְהוָה (vv. 1, 4, 21), 1 occurrence of H7585 שְׁאוֹל (‘Sheol,’ v. 8), 2 Masoretic Ketiv/Qere pairs (vv. 6, 16 [famous ולא/וְלוֹ crux!]), and 1 false pausal Sp2fs tag (v. 18 עִמָּךְ, masculine 2ms). First of 3 occurrences of H3068 יְהוָה in ch. 139. Opening verb חֲקַרְתַּנִי (חָקַר ‘search through, explore, probe deeply,’ H2713; cf. mining imagery in Job 28:3) forms a tight inclusio with the closing prayer חָקְרֵנִי (‘Search me!’) in v. 23. Swete 138:1 reads (Εἰς τὸ τέλος· ψαλμὸς τῷ Δαυείδ. Κύριε, ἐδοκίμασάς με καὶ ἔγνως με·)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-139-P1",
+      "is_poetry": true,
+      "analytical": "You—you know my sitting-down and my rising-up;\nyou discern my thought from afar.",
+      "literary": "You yourself know my sitting down and my rising up;\nfrom far off you perceive my very thoughts.",
+      "dynamic": "You know every time I sit down and every time I stand up;\neven from far away you understand my every thought.",
+      "exegetical_note": "MT 139:2 = EV 139:2; Swete 138:2 (σὺ ἔγνως τὴν καθέδραν μου καὶ τὴν ἔγερσίν μου, σὺ συνῆκας πάντας τοὺς διαλογισμούς μου ἀπὸ μακρόθεν·). Override erroneous automated OSHB gloss ‘Leb Qamay’ on Qal infinitive construct וְקוּמִי (קוּם ‘rise up,’ H6965). Emphatic pronoun אַתָּה (‘you yourself’) opens a daily totality merism שִׁבְתִּי וְקוּמִי (‘my sitting and my rising,’ יָשַׁב H3427 + קוּם H6965; cf. Deut 6:7). Rare Aramaizing noun לְרֵעִי (BDB רֵעַ III ‘purpose, aim, thought,’ H7454, appearing only here and v. 17 in the OT; Swete τοὺς διαλογισμούς μου) is governed by Qal בַּנְתָּה (בִּין ‘discern, perceive,’ H995) with directional לְ."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-139-P1",
+      "is_poetry": true,
+      "analytical": "My path [journeying] and my lying-down you winnow [sift],\nand [with] all my ways you are-intimately-acquainted.",
+      "literary": "You sift out my journeying and my lying down,\nand every path I walk is well known to you.",
+      "dynamic": "You trace my daily travels and my nightly rest;\nyou know every single habit and path of my life.",
+      "exegetical_note": "MT 139:3 = EV 139:3; Swete 138:3 (τὴν τρίβον μου καὶ τὴν σχοῖνόν μου ἐξιχνίασας, καὶ πάσας τὰς ὁδούς μου πρόιδες,). Second daily-life merism pairs אָרְחִי (‘my walking/path,’ H734) and hapax infinitive/noun וְרִבְעִי (BDB רָבַע II ‘lying down to rest,’ H7252). Piel זֵרִיתָ (זָרָה ‘winnow, sift out,’ H2219—or cognate with Aramaic/Syriac ‘measure out’; Swete ἐξιχνίασας ‘tracked out’) pictures Yahweh carefully winnowing every movement like grain on a threshing floor. Hiphil הִסְכַּנְתָּה (BDB סָכַן I Hiphil ‘be thoroughly familiar with, acquainted with,’ H5532; override OSHB ‘be of use’) stresses deep, personal familiarity."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-139-P1",
+      "is_poetry": true,
+      "analytical": "For there is not a word on my tongue,\nbehold, YHWH, you know all of it!",
+      "literary": "Before a single word forms on my tongue,\nbehold, Yahweh, you know the whole of it!",
+      "dynamic": "Even before a word takes shape on my tongue,\nlook—Yahweh, you already know every part of it!",
+      "exegetical_note": "MT 139:4 = EV 139:4; Swete 138:4 (ὅτι οὐκ ἔστιν λόγος ἄδικος ἐν γλώσσῃ μου· ἰδού, Κύριε, σὺ ἔγνως πάντα). Second of 3 occurrences of H3068 יְהוָה in ch. 139. Emphatic negative clause כִּי אֵין מִלָּה בִּלְשׁוֹנִי (using poetic/Aramaizing מִלָּה ‘word, speech,’ H4405, common in Job) followed by exclamatory הֵן (‘behold!’) expresses pre-verbal omniscience: before a word even forms on the tongue, Yahweh knows כֻלָּהּ (‘the whole of it,’ 3fs agreeing with feminine מִלָּה). Notice Swete 138:4 inserts ἄδικος (‘unjust word,’ turning the clause into a claim of innocence) and carries πάντα forward to v. 5."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-139-P1",
+      "is_poetry": true,
+      "analytical": "Behind and before you hem-me-in,\nand you lay upon me your palm.",
+      "literary": "Behind and before you enclose me,\nand place your palm upon me.",
+      "dynamic": "You hem me in from behind and in front,\nand rest your guiding hand upon me.",
+      "exegetical_note": "MT 139:5 = EV 139:5; Swete 138:5 (τὰ ἔσχατα καὶ τὰ ἀρχαῖα· σὺ ἔπλασάς με καὶ ἔθηκας ἐπ᾽ ἐμὲ τὴν χεῖρά σου.). Override OSHB ‘eastward’ on קֶדֶם (‘front, before,’ H6924) and ‘forasmuch as’ on עַל (H5921). Qal צַרְתָּנִי (H6696) illustrates a notable BDB homonym pair: spatial merism אָחוֹר וָקֶדֶם (‘behind and before,’ H268 + H6924) strongly favors BDB צוּר II (‘confine, besiege, hem in, enclose,’ followed in main tiers), whereas Swete 138:5 reads ἔπλασάς με (‘you formed/molded me,’ reflecting BDB צוּר IV ‘fashion’ while joining אָחוֹר וָקֶדֶם as ‘last things and first things’ to v. 4!). Archaic plene 2ms suffix -kâ on כַּפֶּכָה (‘your palm/hand,’ H3709) conveys both inescapable restraint and protective care."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-139-P1",
+      "is_poetry": true,
+      "analytical": "[Too] wonderful [is such] knowledge beyond me;\nit is set-too-high—I am not able [to attain] to it.",
+      "literary": "Such knowledge is far too wondrous for me;\nit is lofty—I cannot reach it.",
+      "dynamic": "Knowledge like this is far too wonderful for me to fathom;\nit towers so high that I cannot grasp it.",
+      "exegetical_note": "MT 139:6 = EV 139:6; Swete 138:6 (ἐθαυμαστώθη ἡ γνῶσίς σου ἐξ ἐμοῦ· ἐκραταιώθη, οὐ μὴ δύνωμαι πρὸς αὐτήν.). MASORETIC KETIV/QERE (#1 of 5 in Batch B24): Token 1 prints Ketiv פלאיה (consonantal spelling) vs. Qere פְּלִיאָה (feminine singular adjective from פִּלְאִי ‘wonderful, extraordinary, beyond comprehension,’ H6383, matching feminine דַעַת ‘knowledge,’ H1847; cf. Judg 13:18). Primary tiers follow Qere פְּלִיאָה. Comparative מִן on מִמֶּנִּי (‘too [wonderful] for me’) pairs with Niphal נִשְׂגְּבָה (שָׂגַב ‘be set unattainably high,’ H7682) and elliptical לֹא־אוּכַל לָהּ (‘I am not equal to it / cannot grasp it,’ H3201)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-139-P2",
+      "is_poetry": true,
+      "analytical": "Where can I go from your Spirit?\nAnd where from your presence [face] can I flee?",
+      "literary": "Where could I go away from your Spirit?\nWhere could I flee from your presence?",
+      "dynamic": "Where could I ever escape from your Spirit?\nWhere could I run to get away from your presence?",
+      "exegetical_note": "MT 139:7 = EV 139:7; Swete 138:7 (ποῦ πορευθῶ ἀπὸ τοῦ πνεύματός σου; καὶ ἀπὸ τοῦ προσώπου σου ποῦ φύγω;). Launches the omnipresence meditation (vv. 7–12) with twin rhetorical questions introduced by אָנָה (‘whither/where?’, H575) and deliberative Qal yiqtols אֵלֵךְ (‘go,’ H3212) and אֶבְרָח (‘flee,’ H1272). Synonymous parallelism equates רוּחֶךָ (‘your Spirit,’ H7307; Swete πνεύματός σου) with פָּנֶיךָ (‘your face/presence,’ H6440)—God’s active, inescapable personal presence throughout the cosmos."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-139-P2",
+      "is_poetry": true,
+      "analytical": "If I ascend [the] heavens, there [are] you;\nand [if] I spread-out [my bed in] Sheol, behold you [are there]!",
+      "literary": "If I climb up to the heavens, you are there;\nif I spread my bed in Sheol, look—you are there!",
+      "dynamic": "If I climb all the way up to the heavens, you are there;\nif I lie down in the depths of Sheol, even there you are present!",
+      "exegetical_note": "MT 139:8 = EV 139:8; Swete 138:8 (ἐὰν ἀναβῶ εἰς τὸν οὐρανόν, σὺ εἶ ἐκεῖ· ἐὰν καταβῶ εἰς τὸν ᾅδην, πάρει·). HARD LOCK H7585 שְׁאוֹל (#1 of 2 in Batch B24): Rendered strictly ‘Sheol’ across ALL three tiers (Swete ᾅδην ‘Hades’). Vertical cosmic merism spans from the highest heavens (Aramaicizing hapax verb אֶסַּק from נָסַק ‘ascend,’ H5266; cf. Dan 3:22) to the lowest underworld (Hiphil cohortative וְאַצִּיעָה from יָצַע ‘spread out a couch/bed,’ H3331; Swete smooths to καταβῶ ‘descend’; cf. Amos 9:2; Job 26:6). Even Sheol, traditionally viewed as remote from temple worship (Ps 6:6; 88:6), lies completely open to Yahweh’s sovereign presence (הִנֶּךָּ ‘behold, you!’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-139-P2",
+      "is_poetry": true,
+      "analytical": "[If] I lift [the] wings of dawn,\n[if] I dwell at [the] farthest-end of [the] sea,",
+      "literary": "If I take up the wings of the dawn\nand settle at the farthest rim of the sea,",
+      "dynamic": "If I ride the wings of the morning sunrise\nand make my home at the farthest edge of the western sea,",
+      "exegetical_note": "MT 139:9 = EV 139:9; Swete 138:9 (ἐὰν ἀναλάβω τὰς πτέρυγάς μου κατ᾽ ὀρθὸν καὶ κατασκηνώσω εἰς τὰ ἔσχατα τῆς θαλάσσης,). Pairs a horizontal east-to-west cosmic merism with the vertical heaven-to-Sheol merism of v. 8: כַנְפֵי־שָׁחַר (‘wings of the dawn,’ H3671 + H7837—evoking the swift rays of sunrise racing from the eastern horizon; cf. Mal 3:20) to בְּאַחֲרִית יָם (‘the farthest extremity of the western sea,’ H319 + H3220). Notice Swete 138:9 parses שָׁחַר adverbially as κατ᾽ ὀρθόν (‘straight ahead / at daybreak’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-139-P2",
+      "is_poetry": true,
+      "analytical": "even there your hand would lead me,\nand your right-hand would grasp me.",
+      "literary": "even there your hand will guide me,\nand your right hand will hold me fast.",
+      "dynamic": "even there your hand will guide me safely,\nand your right hand will keep a firm hold on me.",
+      "exegetical_note": "MT 139:10 = EV 139:10; Swete 138:10 (καὶ γὰρ ἐκεῖ ἡ χείρ σου ὁδηγήσει με, καὶ καθέξει με ἡ δεξιά σου.). Apodosis of v. 9 (גַּם־שָׁם ‘even there’) transforms the awe of inescapable omniscience into warm pastoral reassurance: Hiphil תַנְחֵנִי (נָחָה ‘lead, guide,’ H5148, echoed in the closing prayer וּנְחֵנִי of v. 24) and Qal וְתֹאחֲזֵנִי (אָחַז ‘take hold of, hold fast,’ H270; cf. Ps 73:23), both 3fs agreeing with feminine יָדְךָ (‘your hand’) and יְמִינֶךָ (‘your right hand’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-139-P2",
+      "is_poetry": true,
+      "analytical": "And [if] I say, “Surely darkness will strike [crush] me,\nand night [become] the light around me,”",
+      "literary": "If I say, “Surely darkness will crush me,\nand night will be light around me,”",
+      "dynamic": "Even if I say, “Surely the darkness will crush and hide me,\nand the light around me will turn into night,”",
+      "exegetical_note": "MT 139:11 = EV 139:11; Swete 138:11 (καὶ εἶπα Ἄρα σκότος καταπατήσει με, καὶ νὺξ φωτισμὸς ἐν τῇ τρυφῇ μου·). Rare verb יְשׁוּפֵנִי (BDB שׁוּף ‘bruise, crush, strike,’ H7779—occurring only 4× across 3 OT verses: Gen 3:15 [2×], Job 9:17, and here; corroborated directly by Swete καταπατήσει με ‘will trample/crush me’!). Many philologists note an Aramaic/semantic nuance ‘cover/envelop/conceal’ in context of darkness; primary tiers preserve the locked glossary sense ‘crush/strike’ (ODV pairing ‘crush and hide’). Notice Swete 138:11 misread preposition בַּעֲדֵנִי (‘around me,’ H1157) as noun בְּעֶדְנִי (‘in my delight,’ ἐν τῇ τρυφῇ μου)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-139-P2",
+      "is_poetry": true,
+      "analytical": "even darkness does not grow-dark from you,\nand night like the day shines;\nas [is] the darkness, so [is] the light.",
+      "literary": "even darkness is not dark to you,\nand the night shines bright as the day;\nto you, dark and light are one and the same.",
+      "dynamic": "even the thickest darkness is not dark to you,\nand the night shines as brightly as the day;\nto you, darkness is just the same as light.",
+      "exegetical_note": "MT 139:12 = EV 139:12; Swete 138:12 (ὡς τὸ σκότος αὐτῆς, οὕτως καὶ τὸ φῶς αὐτῆς.). Override erroneous automated OSHB gloss ‘herb’ (homograph אוֹרָה II, 2 Kgs 4:39) on כָּאוֹרָה (BDB אוֹרָה I ‘light,’ H219!). Emphatic cognate verb לֹא־יַחְשִׁיךְ (‘does not darken / obscure,’ Hiphil חָשַׁךְ H2821) and correlative כַּחֲשֵׁיכָה כָּאוֹרָה (‘like darkness, like light,’ H2825 + H219) affirm that darkness poses zero obstacle to the Creator of light (Gen 1:3–5; Job 12:22; Dan 2:22). TEXTUAL NOTE: Codex Vaticanus (Swete 138:12) omits the first two clauses of v. 12, preserving only the final correlative clause (with 3fs pronoun αὐτῆς referring back to νύξ in v. 11)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-139-P3",
+      "is_poetry": true,
+      "analytical": "For you—you created [formed] my kidneys [inward-parts];\nyou wove-me-together in [the] womb of my mother.",
+      "literary": "For it was you who formed my inward parts;\nyou wove me together in my mother’s womb.",
+      "dynamic": "For you yourself created my innermost being;\nyou wove me together inside my mother’s womb.",
+      "exegetical_note": "MT 139:13 = EV 139:13; Swete 138:13 (ὅτι σὺ ἐκτήσω τοὺς νεφρούς μου, Κύριε, ἀντελάβου μου ἐκ γαστρὸς μητρός μου.). Grounds Yahweh’s total knowledge (vv. 1–12) in his intimate creation of the psalmist before birth (vv. 13–16). Qal קָנִיתָ (קָנָה H7069—in divine creation contexts ‘create, bring into being, possess,’ cf. Gen 14:19, 22; Deut 32:6; Prov 8:22; Swete ἐκτήσω ‘acquired/possessed’) governs כִלְיֹתָי (‘my kidneys,’ H3629, Hebrew seat of deepest emotion and conscience). Qal תְּסֻכֵּנִי is BDB סָכַךְ II (‘weave together, knit together,’ H5526, explicitly citing Ps 139:13 alongside Job 10:11—distinct from homograph סָכַךְ I ‘cover, screen’ in Ps 140:8; Swete renders ἀντελάβου ‘helped/took hold of’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-139-P3",
+      "is_poetry": true,
+      "analytical": "I will give-thanks-to you because [with] awesome-things I am wonderfully-distinguished;\nwondrous [are] your works,\nand my soul [is] knowing [it] exceedingly.",
+      "literary": "I give thanks to you, for awesomely and wondrously I was made;\nmarvelous are your works,\nand my soul knows it beyond doubt.",
+      "dynamic": "I praise you because I have been crafted with awe-inspiring wonder;\nyour works are marvelous,\nand deep within myself I know this completely.",
+      "exegetical_note": "MT 139:14 = EV 139:14; Swete 138:14 (ἐξομολογήσομαί σοι, ὅτι φοβερῶς ἐθαυμαστώθης· θαυμάσια τὰ ἔργα σου, καὶ ἡ ψυχή μου γινώσκει σφόδρα.). Override OSHB ‘throw’ on Hiphil אוֹדְךָ (יָדָה H3034, ‘give thanks’) and ‘forasmuch as’ on עַל (H5921). Adverbial Niphal participle נוֹרָאוֹת (‘awesomely, in awesome fashion,’ יָרֵא H3372) modifies 1cs Niphal נִפְלֵיתִי (orthographic variant merging פָּלָה H6395 ‘be set apart/distinguished’ with פָּלָא H6381 ‘be wonderfully made,’ creating tight paronomasia with נִפְלָאִים ‘wondrous’ in colon 2!). Notice Swete 138:14 vocalizes as 2ms נִפְלֵאתָ (φοβερῶς ἐθαυμαστώθης ‘you are fearfully wondrous’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-139-P3",
+      "is_poetry": true,
+      "analytical": "My bony-frame was not hidden from you\nwhen I was made in the secret-place,\nintricately-woven in [the] depths of [the] earth.",
+      "literary": "My frame was not hidden from you\nwhen I was fashioned in the secret place,\nintricately embroidered in the depths of the earth.",
+      "dynamic": "My developing frame was never hidden from your sight\nwhile I was being shaped in secret,\nintricately woven together as if in the hidden depths of the earth.",
+      "exegetical_note": "MT 139:15 = EV 139:15; Swete 138:15 (οὐκ ἐκρύβη τὸ ὀστοῦν μου ἀπὸ σοῦ ὃ ἐποίησας ἐν κρυφῇ, καὶ ἡ ὑπόστασίς μου ἐν τοῖς κατωτάτω τῆς γῆς·). Noun עָצְמִי (עֹצֶם ‘bony frame, skeleton, substance,’ H6108; Swete τὸ ὀστοῦν μου) was never concealed (Niphal נִכְחַד, כָּחַד H3582) during gestation. Rare Pual verbs עֻשֵּׂיתִי (עָשָׂה ‘be made/fashioned,’ H6213, unique Pual in the OT!) and רֻקַּמְתִּי (רָקַם ‘be variegated, embroidered in multicolored needlework,’ H7551—the same artisan root used for the Tabernacle tapestry in Exod 26:36!) portray fetal development as exquisite textile artistry. Phrase בְּתַחְתִּיּוֹת אָרֶץ (‘in the lowest parts of the earth,’ H8482 + H776) serves as a poetic metaphor for the dark, hidden depths of the mother’s womb (cf. Job 1:21; Gen 2:7)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-139-P3",
+      "is_poetry": true,
+      "analytical": "My unformed-substance [embryo] your eyes saw,\nand upon your scroll all of them were written—\ndays [that] were formed, and for him [was] one among them.",
+      "literary": "Your eyes beheld my unformed substance,\nand in your scroll all of them were written—\nthe days that were shaped, with even one of them belonging to him.",
+      "dynamic": "Your eyes saw my unformed body before I took shape,\nand every one of my days was already recorded in your scroll—\ndays shaped in advance, when even a single one belonged to him.",
+      "exegetical_note": "MT 139:16 = EV 139:16; Swete 138:16 (τὸ ἀκατέργαστόν σου εἴδοσαν οἱ ὀφθαλμοί μου, καὶ ἐπὶ τὸ βιβλίον σου πάντες γραφήσονται· ἡμέρας πλασθήσονται, καὶ οὐδεὶς ἐν αὐτοῖς.). WLC marks a paseq divider after גָּלְמִי. Override OSHB ‘spring’ on עֵינֶיךָ (‘your eyes,’ H5869) and ‘forasmuch as’ on עַל (H5921). Hapax legomenon גָּלְמִי (גֹּלֶם ‘embryo, rolled-up unformed substance,’ H1564; Swete τὸ ἀκατέργαστον, though Swete oddly reverses the suffixes to σου ... μου!). FAMOUS MASORETIC KETIV/QERE CRUX (#2 of 5 in Batch B24, matching the pair at Ps 100:3!): Token 10 prints Ketiv ולא (‘and not [one of them],’ i.e., ‘when as yet there was not one of them [in existence],’ corroborated directly by Swete καὶ οὐδεὶς ἐν αὐτοῖς!) vs. Qere וְלוֹ (‘and for him / to him [was] one among them,’ i.e., either 3ms enallage for God—‘to him belonged each/the choicest one among them’—or referring back to masc. sg. גָּלְמִי/סִפְרְךָ). Primary tiers strictly follow Masoretic Qere וְלוֹ per Charter rule while preserving both Ketiv ולא and Qere וְלוֹ verbatim here."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-139-P3",
+      "is_poetry": true,
+      "analytical": "And to me, how precious [are] your thoughts, God!\nHow vast [are] their sums!",
+      "literary": "How precious your thoughts are to me, God!\nHow immense is their full count!",
+      "dynamic": "How deeply precious your thoughts are to me, God!\nHow vast and countless is their total!",
+      "exegetical_note": "MT 139:17 = EV 139:17; Swete 138:17 (ἐμοὶ δὲ λίαν ἐτιμήθησαν οἱ φίλοι σου, ὁ θεός· λίαν ἐκραταιώθησαν αἱ ἀρχαὶ αὐτῶν·). Override THREE automated OSHB/homograph traps: (1) רֵעֶיךָ is BDB רֵעַ III (‘your thoughts, purposes,’ H7454, echoing v. 2—contrast Swete οἱ φίλοι σου ‘your friends,’ which misread homograph רֵעַ II!); (2) עָצְמוּ is BDB עָצַם I (‘be mighty, vast, numerous,’ H6105—NOT OSHB’s erroneous homograph עָצַם II ‘shut the eyes’!); (3) רָאשֵׁיהֶם is plural of רֹאשׁ (‘sum, total, head-count,’ H7218—NOT OSHB’s ‘Rôsh’!). Exclamatory מַה־יָּקְרוּ (‘how precious/weighty,’ יָקַר H3365; cf. Ps 36:8) addresses אֵל (‘God,’ H410)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-139-P3",
+      "is_poetry": true,
+      "analytical": "[Should] I count them, more than sand they would multiply;\nI have awakened, and still I [am] with you!",
+      "literary": "Were I to count them, they would outnumber the grains of sand;\nI awaken, and still I stand with you!",
+      "dynamic": "If I tried to count them, they would outnumber the grains of sand;\nand when I wake up, I am still right here with you!",
+      "exegetical_note": "MT 139:18 = EV 139:18; Swete 138:18 (ἐξαριθμήσομαι αὐτοὺς καὶ ὑπὲρ ἄμμον πληθυνθήσονται· ἐξηγέρθην, καὶ ἔτι εἰμὶ μετὰ σοῦ.). CRITICAL FALSE Sp2fs PAUSAL TAG: Token 6 עִמָּךְ (‘with you,’ H5973; override OSHB ‘from with’) is tagged Sp2fs in OSHB solely due to its pausal vocalization, whereas it is unequivocally MASCULINE 2ms addressing God (Yahweh)! Qal yiqtol אֶסְפְּרֵם (סָפַר ‘count,’ H5608) + comparative מֵחוֹל (‘more than sand,’ H2344) + archaic paragogic -ûn on יִרְבּוּן (רָבָה H7235) evokes uncountable abundance. Hiphil הֱקִיצֹתִי (קוּץ ‘awake,’ H6974) expresses waking either from night’s sleep into God’s unbroken presence (cf. Ps 3:6; 17:15) or from overwhelmed contemplation of God’s infinite thoughts."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PSA-139-P4",
+      "is_poetry": true,
+      "analytical": "If only you would slay, God, [the] wicked-one!\nAnd men of bloodshed, depart from me—",
+      "literary": "If only you would slay the wicked, God!\nDepart from me, you men of bloodshed—",
+      "dynamic": "If only you would put the wicked to death, God!\nGet far away from me, you bloodthirsty men—",
+      "exegetical_note": "MT 139:19 = EV 139:19; Swete 138:19 (ἐὰν ἀποκτείνῃς ἁμαρτωλούς, ὁ θεός· ἄνδρες αἱμάτων, ἐκκλίνατε ἀπ᾽ ἐμοῦ.). WLC marks a paseq divider after אֱלוֹהַּ. Dramatic rhetorical shift from quiet wonder (vv. 1–18) to passionate covenant loyalty (vv. 19–22), likely motivated by false accusations or temptation from violent foes that prompt the self-examination prayer of vv. 23–24. Conditional particle אִם serves as an urgent optative wish (‘O that / if only!’, cf. Ps 81:9; 95:7), governing rare Aramaizing verb תִּקְטֹל (קָטַל ‘slay,’ H6991, elsewhere only Job 13:15; 24:14) and archaic poetic divine title אֱלוֹהַּ (‘God [Eloah],’ H433). Plural construct אַנְשֵׁי דָמִים (‘men of bloods/bloodshed,’ H376 + H1818; cf. Ps 5:7; 55:24) is dismissed with Qal imperative סוּרוּ (‘turn aside, depart!’, H5493)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PSA-139-P4",
+      "is_poetry": true,
+      "analytical": "who speak-of you for wicked-scheme,\n[who] lift-up for emptiness [in vain]—your adversaries!",
+      "literary": "those who speak of you with wicked intent,\nyour adversaries who take your name in vain!",
+      "dynamic": "they invoke your name with malicious schemes;\nyour enemies misuse your name in worthless oaths!",
+      "exegetical_note": "MT 139:20 = EV 139:20; Swete 138:20 (ὅτι ἔρεις εἰς διαλογισμόν· λήμψονται εἰς ματαιότητα τὰς πόλεις σου.). Compressed, textually challenging verse: (1) Qal יֹאמְרֻךָ (אָמַר H559 with direct suffix, ‘speak of/against you,’ or linked by some philologists to Aram. מרא ‘rebel against you’) pairs with לִמְזִמָּה (‘for wicked scheme/evil intent,’ H4209); (2) defective Qal qatal נָשֻׂא (for נָשְׂאוּ, נָשָׂא ‘lift up, take [your name],’ H5375) + לַשָּׁוְא (‘in vain, to falsehood,’ H7723) directly echoes the Third Commandment (Exod 20:7); (3) עָרֶיךָ is rare BDB עָר II (‘your adversaries, foes,’ H6145, occurring elsewhere only 1 Sam 28:16—whereas Swete 138:20 misread homograph עִיר and translated τὰς πόλεις σου ‘your cities’!)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PSA-139-P4",
+      "is_poetry": true,
+      "analytical": "Do I not hate those-hating you, YHWH,\nand at those-rising-up-against you feel-loathing?",
+      "literary": "Do I not hate those who hate you, Yahweh,\nand abhor those who rise up against you?",
+      "dynamic": "Yahweh, do I not hate everyone who hates you,\nand feel utter revulsion toward those who rebel against you?",
+      "exegetical_note": "MT 139:21 = EV 139:21; Swete 138:21 (οὐχὶ τοὺς μισοῦντάς σε, Κύριε, ἐμίσησα, καὶ ἐπὶ τοῖς ἐχθροῖς σου ἐξετηκόμην;). Third and final occurrence of H3068 יְהוָה in ch. 139; WLC marks a paseq divider after יְהוָה. Covenant-loyalty rhetoric (cf. 2 Chr 19:2) aligns the psalmist’s allegiance wholly with Yahweh against God’s defiant enemies (מְשַׂנְאֶיךָ ‘those who hate you,’ H8130, and hapax תְּקוֹמְמֶיךָ ‘those who rise up against you,’ H8618; Hithpolel אֶתְקוֹטָט from קוּט ‘feel loathing, abhor,’ H6962)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "PSA-139-P4",
+      "is_poetry": true,
+      "analytical": "[With] completeness of hatred I hate them;\nenemies they have become to me.",
+      "literary": "I hate them with complete hatred;\nthey have become my own enemies.",
+      "dynamic": "I hold them in complete hatred;\nthey have become my enemies too.",
+      "exegetical_note": "MT 139:22 = EV 139:22; Swete 138:22 (τέλειον μῖσος ἐμίσουν αὐτούς, εἰς ἐχθροὺς ἐγένοντό μοι.). Emphatic construct תַּכְלִית שִׂנְאָה (‘completeness/utmost limit of hatred,’ H8503 + H8135) paired with Qal שְׂנֵאתִים (‘I hate them,’ stative qatal) expresses uncompromised repudiation of militant ungodliness—immediately submitted to God’s own searching scrutiny in vv. 23–24 so no hidden sin or bitterness lingers in the psalmist’s own heart."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "PSA-139-P4",
+      "is_poetry": true,
+      "analytical": "Search me, God, and know my heart;\ntest me and know my disquieting-thoughts,",
+      "literary": "Search my heart and know it, God;\ntest me and discern my anxious thoughts,",
+      "dynamic": "Search me completely, God, and know my heart;\ntest me and examine my anxious thoughts,",
+      "exegetical_note": "MT 139:23 = EV 139:23; Swete 138:23 (δοκίμασόν με, ὁ θεός, καὶ γνῶθι τὴν καρδίαν μου· ἔτασόν με καὶ γνῶθι τὰς τρίβους μου·). Converts the indicative confession of v. 1 (חֲקַרְתַּנִי וַתֵּדָע ‘you have searched me and known’) into a humble, voluntary imperative inclusio: חָקְרֵנִי אֵל וְדַע לְבָבִי (‘Search me, God, and know my heart,’ H2713 + H410 + H3045 + H3824), reinforced by assaying verb בְּחָנֵנִי (בָּחַן ‘examine, test like metal,’ H974; cf. Ps 17:3; 26:2). Rare plural noun שַׂרְעַפָּי (‘my disquieting/anxious thoughts,’ H8312, occurring elsewhere only at Ps 94:19; note Swete renders τὰς τρίβους μου ‘my paths’) lays even inner restlessness bare before God."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "PSA-139-P4",
+      "is_poetry": true,
+      "analytical": "and see if a way of grief [hurt] [is] in me,\nand lead me in [the] way of everlasting!",
+      "literary": "and see whether any path of grief lies within me,\nand guide me upon the everlasting path!",
+      "dynamic": "and see if there is any hurtful path within me,\nand guide me along the everlasting way!",
+      "exegetical_note": "MT 139:24 = EV 139:24; Swete 138:24 (καὶ ἴδε εἰ ἴδες ἀνομίας ἐν ἐμοί, καὶ ὁδήγησόν με ἐν ὁδῷ αἰωνίᾳ.). Notable BDB homonym nuance on token 4 עֹצֶב (H6090): primary tiers follow BDB עֹצֶב I (‘pain, grief, hurt’ → ‘a grievous/hurtful way,’ i.e., a path that brings moral injury and sorrow), while noting BDB עֹצֶב II (‘idol’ → ‘any idolatrous way,’ echoed by OSHB’s automated gloss and harmonized conceptually with Swete ἀνομίας ‘way of lawlessness’). Closing imperative וּנְחֵנִי (נָחָה ‘lead me,’ H5148, echoing v. 10 תַנְחֵנִי) asks to walk בְּדֶרֶךְ עוֹלָם (‘in the everlasting/ancient way,’ H1870 + H5769; cf. Jer 6:16; Ps 1:6)."
+    }
+  ]
+}

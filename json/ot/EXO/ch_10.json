@@ -1,0 +1,284 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 10,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-10-P1",
+      "title": "Eighth Plague: Locusts Devour the Land",
+      "start_verse": 1,
+      "end_verse": 20
+    },
+    {
+      "id": "EXO-10-P2",
+      "title": "Ninth Plague: Palpable Darkness Over Egypt",
+      "start_verse": 21,
+      "end_verse": 29
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-10-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Go in to Pharaoh; for I [myself] have made-heavy [dull] his heart and [the] heart of his servants, in order to set these signs of mine in his midst,",
+      "literary": "Then Yahweh said to Moses, “Go in to Pharaoh, for I have made his heart heavy, and the hearts of his officials, so that I may display these signs of mine among them,",
+      "dynamic": "Then Yahweh said to Moses, “Go back to Pharaoh, for I have made his heart and the hearts of his officials unresponsive so that I may display these miraculous signs of mine among them,",
+      "exegetical_note": "WLC opens a paragraph break launching the eighth plague (locusts). DIVINE-NAME AUDIT FOR EXODUS 10: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs 21× (vv. 1, 2, 3, 7, 8, 9, 10, 11, 12, 13, 16, 17, 18, 19, 20, 21, 24, 25, 26 bis, 27), and H430 (אֱלֹהִים, ‘God’) occurs 7× (vv. 3, 7, 8, 16, 17, 25, 26); standalone H136 and H3050 occur 0×. VERIFIED QUMRAN DSS BOUNDS FOR EXODUS 10: 4QpaleoGen-Exodˡ (4Q11, DJD IX) is strictly extant at 10:1–5; 4QpaleoExodᵐ (4Q22, DJD IX) is strictly extant at 10:1–12 and 10:19–29; 4QExodᶜ (4Q14) preserves scattered fragments in chs. 7–11; 4Q1 and 4Q13 are wholly lacunose in ch. 10. HARDNESS-OF-HEART ROOT LOCK: Answering 9:34 (‘he made his heart heavy—he and his officials’), Yahweh here claims sovereign judicial oversight using emphatic pronoun אֲנִי + Hiphil Qatal הִכְבַּדְתִּי (כָּבַד H3513, ‘I have made heavy/dull’—the sole occurrence in Exodus with Yahweh as subject of כָּבַד!). Swete LXX levels this into ἐσκλήρυνα (‘I hardened’) and pluralizes singular בְּקִרְבּוֹ (‘in his/its [Egypt’s] midst’) to ἐπ᾽ αὐτούς (‘upon them’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-10-P1",
+      "is_poetry": false,
+      "analytical": "and in order that you [sg.] may recount in [the] ears of your son and your son’s son how I dealt-harshly [made-mockery] with Egypt, and my signs that I placed among them—and you [pl.] shall know that I [am] YHWH.”",
+      "literary": "and so that you may recount to your son and your grandson how harshly I dealt with the Egyptians, and the signs I performed among them—so that all of you may know that I am Yahweh.”",
+      "dynamic": "and so that you can tell your children and grandchildren how severely I dealt with the Egyptians and the miraculous signs I performed among them. Then all of you will know that I am Yahweh.”",
+      "exegetical_note": "OSHB GLOSS TRAP OVERRIDE: Automated OSHB glosses mis-tag Hithpael Qatal הִתְעַלַּלְתִּי (עָלַל H5953a, ‘dealt harshly/severely with; made mockery/sport of,’ cf. 1 Sam 6:6; Swete LXX ἐμπέπαιχα ‘mocked / made sport of’) with homograph H5953b (‘act; play the child’)! Notice the pedagogical shift from singular תְּסַפֵּר (‘you [Moses / each Israelite parent] shall recount,’ echoing 9:16 סַפֵּר) to plural וִידַעְתֶּם (‘and you [all Israel across generations] shall know that I am Yahweh’; Swete LXX pluralizes διηγήσησθε as well), initiating Exodus’s catechetical memory tradition (cf. 12:26–27; 13:8, 14). TEXT-CRITICAL WITNESSES: Both 4Q11 and 4Q22 are extant here; pre-Samaritan 4Q22 and SP insert an expansion (10:2b) scripting Yahweh’s locust-warning speech to Moses ahead of vv. 3–6."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-10-P1",
+      "is_poetry": false,
+      "analytical": "And Moses and Aaron went in to Pharaoh and said to him, “Thus says YHWH, [the] God of the Hebrews: ‘Until when have you refused to humble-yourself before me? Send away my people, that they may serve me.",
+      "literary": "So Moses and Aaron went in to Pharaoh and said to him, “Thus says Yahweh, the God of the Hebrews: ‘How long will you refuse to humble yourself before me? Let my people go, that they may serve me.",
+      "dynamic": "So Moses and Aaron went to Pharaoh and said to him, “This is what Yahweh, the God of the Hebrews, says: ‘How long will you refuse to humble yourself before me? Let my people go so that they may worship me.",
+      "exegetical_note": "OSHB GLOSS TRAP OVERRIDE: Automated OSHB glosses mis-tag Niphal infinitive construct לֵעָנֹת (עָנָה II H6031b, ‘humble oneself / submit’; Swete LXX ἐντραπῆναι ‘show deference/reverence’) with homograph H6031a (‘be occupied; busied with’)! Poetic justice governs the root: in 1:11–12 Egypt used Piel עָנָה II to afflict and humble Israel; now Yahweh demands that the proud oppressor humble himself (לֵעָנֹת) before him! Also override OSHB gloss traps on אֱלֹהֵי (H430) and עַמִּי (H5971). Singular verb וַיָּבֹא precedes the compound subject ‘Moses and Aaron’ (standard Hebrew concord) before shifting to plural וַיֹּאמְרוּ. Both 4Q11 and 4Q22 are extant here."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-10-P1",
+      "is_poetry": false,
+      "analytical": "For if you [are] refusing to send away my people, behold, I [am] bringing tomorrow locusts into your territory.",
+      "literary": "For if you refuse to let my people go, tomorrow I am about to bring locusts into your territory.",
+      "dynamic": "If you refuse to let my people go, tomorrow I will bring locusts into your country.",
+      "exegetical_note": "Collective masculine singular אַרְבֶּה (H697, ‘locusts,’ the migratory desert locust Schistocerca gregaria, renowned across the ancient Near East for darkening the sky and stripping fields bare) paired with imminent Hiphil participle מֵבִיא (‘about to bring’). Swete LXX expands with ταύτην τὴν ὥραν (‘at this hour’), πολλήν (‘abundant’), and πάντα (‘all [your borders]’). Both 4Q11 and 4Q22 are extant here."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-10-P1",
+      "is_poetry": false,
+      "analytical": "And it shall cover [the] eye [surface] of the land, so that one will not be able to see the land; and it shall devour [the] remainder of the escaped-remnant that is left to you from the hail, and it shall devour every tree that sprouts for you from the field.",
+      "literary": "They will cover the surface of the land, so that no one will be able to see the ground; they will devour the remnant of what escaped, which is left to you from the hail, and they will devour every tree of yours that grows in the field.",
+      "dynamic": "They will cover the entire surface of the land so thickly that no one will be able to see the ground. They will devour whatever little survived the hail, and strip every tree growing in your fields.",
+      "exegetical_note": "OSHB GLOSS TRAP OVERRIDE: Automated OSHB glosses mis-tag עֵין (עַיִן H5869a, ‘eye,’ idiomatically ‘visible surface/face of the land,’ cf. v. 15 and Num 22:5, 11; Swete LXX τὴν ὄψιν τῆς γῆς) with homograph H5869b (‘spring’)! Indefinite 3ms וְלֹא יוּכַל לִרְאֹת (‘so that one will not be able to see’) is shifted by Swete LXX to 2ms οὐ δυνήσῃ (‘you will not be able’). The triple remnant phrase יֶתֶר הַפְּלֵטָה הַנִּשְׁאֶרֶת (‘the remainder of the escaped remnant left over’) points directly back to the late-ripening wheat and spelt spared in 9:32. 4Q11 (concluding its ch. 10 coverage at 10:5) and 4Q22 are both extant here."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-10-P1",
+      "is_poetry": false,
+      "analytical": "And your houses and [the] houses of all your servants and [the] houses of all [the] Egyptians shall be filled—such as your fathers and [the] fathers of your fathers have not seen from [the] day of their being upon the ground until this day.’” And he turned and went out from with Pharaoh.",
+      "literary": "They will fill your houses, the houses of all your officials, and the houses of every Egyptian—a sight neither your ancestors nor their fathers before them have ever seen, from the day they first lived on this land until today.’” Then Moses turned and left Pharaoh’s court.",
+      "dynamic": "They will swarm into your palaces, the homes of all your officials, and the houses of every Egyptian—a disaster worse than anything your ancestors or their ancestors have ever seen, from the day they first settled in the land until today.’” Then Moses turned around and walked out from Pharaoh’s presence.",
+      "exegetical_note": "Override OSHB gloss traps H1004 (‘between’) on all three occurrences of בַּיִת (‘houses’) and H5921 (‘forasmuch as’) on עַל (‘upon’). Locked glossary אֲדָמָה (H127, ‘ground’). Construct chain אֲבֹתֶיךָ וַאֲבוֹת אֲבֹתֶיךָ (‘your fathers and the fathers of your fathers’) stretches back across Egypt’s unbroken dynastic memory. Dramatically reversing court protocol, Moses neither waits for Pharaoh’s reply nor awaits dismissal, but simply turns (וַיִּפֶן, Qal of פָּנָה H6437) and walks out (singular וַיֵּצֵא; Swete LXX supplies explicit subject Μωυσῆς), triggering the unprecedented dissent of Pharaoh’s own officials in v. 7. 4Q22 is extant here."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-10-P1",
+      "is_poetry": false,
+      "analytical": "And [the] servants of Pharaoh said to him, “Until when shall this [man] be a snare to us? Send away the men, that they may serve YHWH their God! Do you not yet know that Egypt is ruined [has perished]?”",
+      "literary": "Then Pharaoh’s officials said to him, “How long shall this man be a snare to us? Let the men go, that they may serve Yahweh their God. Do you not yet realize that Egypt is ruined?”",
+      "dynamic": "Pharaoh’s officials pleaded with him, “How long will this man be a deadly trap to us? Let the men go so that they may worship Yahweh their God! Do you not yet realize that Egypt is completely ruined?”",
+      "exegetical_note": "Unprecedented fracture in Pharaoh’s court: his own officials echo Yahweh’s opening question עַד־מָתַי (‘How long?,’ v. 3) and label Moses (contemptuous demonstrative זֶה ‘this fellow’; Swete LXX neuter τοῦτο ‘this thing’) a מוֹקֵשׁ (H4170, ‘snare/lure/trap’; Swete LXX σκῶλον ‘thorn/stumbling-block’). Crucially, their wording הָאֲנָשִׁים (‘the men’) plants the partial-release compromise Pharaoh attempts in v. 11, while perfective Qatal אָבְדָה מִצְרָיִם (‘Egypt has perished / is already ruined’) confesses total national collapse. Swete LXX omits the Tetragrammaton יְהוָה, reading simply τῷ θεῷ αὐτῶν (‘their God’). 4Q22 is extant here."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-10-P1",
+      "is_poetry": false,
+      "analytical": "So Moses and Aaron were brought back to Pharaoh, and he said to them, “Go, serve YHWH your God! Who and who [exactly are] the ones going?”",
+      "literary": "So Moses and Aaron were brought back to Pharaoh, and he said to them, “Go, serve Yahweh your God. But who exactly are the ones who are going?”",
+      "dynamic": "So Moses and Aaron were brought back to Pharaoh, and he told them, “Go and worship Yahweh your God. Just tell me—who exactly is going?”",
+      "exegetical_note": "Classic Hebrew impersonal Hophal syntax: singular passive וַיּוּשַׁב (שׁוּב H7725, ‘it was caused to return’) retains definite object markers אֶת־מֹשֶׁה וְאֶת־אַהֲרֹן (Swete LXX converts to active plural ἀπέστρεψαν ‘they brought back’). Reduplicated interrogative מִי וָמִי (literally ‘who and who?’) probes for an itemized list so Pharaoh can keep families as leverage. Swete LXX again omits יְהוָה, printing τῷ θεῷ ὑμῶν (‘your God’). 4Q22 is extant here."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-10-P1",
+      "is_poetry": false,
+      "analytical": "And Moses said, “With our young and with our old we will go; with our sons and with our daughters, with our flocks and with our herds we will go, for we have a pilgrim-festival of YHWH.”",
+      "literary": "Moses replied, “We will go with our young and with our old; we will go with our sons and our daughters, with our flocks and our herds, for we must hold a festival to Yahweh.”",
+      "dynamic": "Moses answered, “We are going with everyone—our young and our old, our sons and our daughters, and our flocks and herds—because we must celebrate a festival to Yahweh.”",
+      "exegetical_note": "Three sweeping merisms (‘young and old,’ ‘sons and daughters,’ ‘flocks and herds’) framed by doubled נֵלֵךְ (‘we will go’) reject every partial bargain: Israel’s worship belongs to the whole covenant community together with its livestock. Locked Pentateuch glossary term חַג (H2282, ‘pilgrim-festival / festival’; Swete LXX ἑορτή), echoing 5:1 and anticipating Passover in 12:14 and 13:6. 4Q22 is extant here."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-10-P1",
+      "is_poetry": false,
+      "analytical": "And he said to them, “So may YHWH be with you, just as I send away you and your little-ones! See, for evil [is] directly-before your faces!",
+      "literary": "He answered them, “May Yahweh truly be with you if I ever release you and your little ones! Clearly evil is right in front of you.",
+      "dynamic": "Pharaoh retorted, “You will certainly need Yahweh with you if I ever let you take your women and children! Clearly you have some evil scheme in mind.",
+      "exegetical_note": "Sarcastic royal malediction employing jussive יְהִי כֵן יְהוָה עִמָּכֶם (‘So may Yahweh be with you, just as I let you and your dependents go’—meaning ‘Not at all!’; override OSHB H3651 ‘forasmuch as’ on כֵּן). Collective noun טַף (H2945, ‘little ones / dependents,’ denoting children and women; Swete LXX ἀποσκευήν). The closing warning רְאוּ כִּי רָעָה נֶגֶד פְּנֵיכֶם (‘Look, for evil is right before your faces,’ locked glossary רַע H7451) carries a biting double sense: both accusing Moses of sinister intent (plotting permanent escape) and threatening imminent harm. 4Q22 is extant here."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-10-P1",
+      "is_poetry": false,
+      "analytical": "Not so! Go now, the men, and serve YHWH, for that [is what] you [are] seeking!” And [one] drove them out from before [the] face of Pharaoh.",
+      "literary": "Not so! Go now, you men, and serve Yahweh, for that is what you were asking.” And they were driven out from Pharaoh’s presence.",
+      "dynamic": "No! Only you men may go and worship Yahweh, since that is what you asked for.” With that, Moses and Aaron were driven out of Pharaoh’s presence.",
+      "exegetical_note": "Blunt rejection לֹא כֵן (‘Not so!,’ overriding OSHB H3651 ‘forasmuch as’ on כֵּן) restricts departure strictly to הַגְּבָרִים (גֶּבֶר H1397, ‘the adult males’), retaining families as royal hostages. Feminine singular suffix אֹתָהּ (‘that [very thing]’) refers neutrally to the requested worship (Swete LXX τοῦτο, omitting יְהוָה for τῷ θεῷ). Singular active Piel וַיְגָרֶשׁ (גָּרַשׁ H1644, ‘drove out/expelled’) has an indefinite subject equivalent to passive ‘they were driven out’ (Swete LXX plural ἐξέβαλον)—ironically anticipating 11:1 and 12:39, where the exact same verb describes Egypt driving all Israel out in panic! 4Q22 is extant here."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-10-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Stretch out your hand over [the] land of Egypt for the locusts, that it may come up over [the] land of Egypt and devour every plant of the land—all that the hail has left-behind.”",
+      "literary": "Then Yahweh said to Moses, “Stretch out your hand over the land of Egypt for the locusts, so that they may come up over the land of Egypt and devour every plant in the land—everything that the hail has left.”",
+      "dynamic": "Then Yahweh said to Moses, “Stretch out your hand over Egypt so that the locusts will swarm across the land and devour every plant—everything the hail left behind.”",
+      "exegetical_note": "WLC opens a paragraph break for the execution of the eighth plague. Prepositional phrase בָּאַרְבֶּה (‘for / to bring the locusts’) governs singular collective verbs וְיַעַל (jussive of עָלָה H5927, ‘let it come up’) and וְיֹאכַל (‘and devour’). Override OSHB H5921 (‘forasmuch as’) on עַל (‘over’). Swete LXX adds καὶ πάντα τὸν καρπὸν τῶν ξύλων (‘and all the fruit of the trees,’ harmonizing with v. 15). 4Q22 is extant here (lacunose in vv. 13–18 before resuming at v. 19)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-10-P1",
+      "is_poetry": false,
+      "analytical": "And Moses stretched out his staff over [the] land of Egypt, and YHWH drove an east wind across the land all that day and all the night; the morning came, and the east wind had carried the locusts.",
+      "literary": "So Moses stretched out his staff over the land of Egypt, and Yahweh drove an east wind across the land all that day and all that night; when morning came, the east wind had brought the locusts.",
+      "dynamic": "So Moses stretched out his staff over the land of Egypt, and Yahweh sent an east wind blowing across the land all that day and all that night. By morning, the east wind had brought in the locusts.",
+      "exegetical_note": "Piel נִהַג (נָהַג H5090, ‘drove/herded’) portrays Yahweh directing the desert east wind (רוּחַ קָדִים, H7307 + H6921, sweeping from Arabia/Sinai; note masculine verb concord נָשָׂא with רוּחַ) like a flock. MAJOR SWETE LXX DIVERGENCE: Swete LXX translates MT’s east wind (רוּחַ קָדִים) as ἄνεμον νότον (‘south wind’—the exact same directional shift repeated at 14:21!), alters עַל־אֶרֶץ מִצְרַיִם to εἰς τὸν οὐρανόν (‘toward heaven’), and omits יְהוָה before ἐπήγαγεν. Vivid parataxis הַבֹּקֶר הָיָה וְרוּחַ הַקָּדִים נָשָׂא (‘morning came, and the east wind had lifted/borne’) heightens the sudden dawn horror."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-10-P1",
+      "is_poetry": false,
+      "analytical": "And the locusts came up over all [the] land of Egypt and settled in every border [territory] of Egypt—very heavy [dense]; before it there had never been such locusts like it, and after it there will never be so.",
+      "literary": "The locusts came up over all the land of Egypt and settled throughout all the territory of Egypt in an exceedingly dense swarm; before them there had never been such locusts, nor will there ever be again.",
+      "dynamic": "The locusts invaded all of Egypt and settled across the entire country in a swarm so dense that nothing like it had ever been seen before, nor will anything like it ever happen again.",
+      "exegetical_note": "Adjective כָּבֵד מְאֹד (‘very heavy/dense,’ H3515) sustains the כָּבֵד leitmotif linking Egypt’s heavy plagues (8:20; 9:3, 18, 24) with Pharaoh’s heavy heart (10:1). Override OSHB H3651 (‘forasmuch as’) on both occurrences of כֵּן (‘so/such’). The double incomparability formula (‘before it there was never... and after it there will never be,’ later echoed in Joel 2:2) marks this locust invasion as historically unmatched in Egypt."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-10-P1",
+      "is_poetry": false,
+      "analytical": "And it covered [the] eye [surface] of all the land, and the land grew-dark; and it devoured every plant of the land and all [the] fruit of the trees that the hail had left-over; and not any green-thing remained on [the] trees or among [the] plants of the field in all [the] land of Egypt.",
+      "literary": "They covered the surface of the whole land until the land was darkened, and they devoured all the plants of the land and all the fruit of the trees that the hail had left; nothing green remained on the trees or among the plants of the field throughout all the land of Egypt.",
+      "dynamic": "They covered the surface of the entire ground until the land itself turned dark. They ate every plant in the land and all the fruit on the trees that had survived the hail. Not a single green thing remained on any tree or plant in the fields anywhere in Egypt.",
+      "exegetical_note": "Override OSHB homograph H5869b (‘spring’) on עֵין (H5869a, ‘surface,’ literally ‘eye’). Foreshadowing Plague 9, וַתֶּחְשַׁךְ הָאָרֶץ (‘and the land grew dark,’ Qal of חָשַׁךְ H2821) turns the very landscape black under seething locusts—SWETE LXX DIVERGENCE: Swete LXX reads καὶ ἐφθάρη ἡ γῆ (‘and the land was ruined/corrupted’), evidently reading שָׁחַת (‘corrupt/destroy’) in place of חָשַׁךְ! Paired Hiphil הוֹתִיר (‘had left over’) and Niphal לֹא־נוֹתַר (‘nothing remained,’ both from יָתַר H3498) underscore total ecological devastation (recalled in Ps 105:34–35)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-10-P1",
+      "is_poetry": false,
+      "analytical": "And Pharaoh hastened to summon Moses and Aaron, and he said, “I have sinned against YHWH your God and against you.",
+      "literary": "Then Pharaoh hurriedly summoned Moses and Aaron and said, “I have sinned against Yahweh your God and against you.",
+      "dynamic": "Pharaoh immediately summoned Moses and Aaron and said, “I have sinned against Yahweh your God and against you.",
+      "exegetical_note": "Piel וַיְמַהֵר (מָהַר H4116, ‘hastened/acted urgently’) captures Pharaoh’s alarm as Egypt’s surviving harvest disappears. His confession goes beyond 9:27 by acknowledging guilt both against Yahweh (לַיהוָה אֱלֹהֵיכֶם) and against Moses and Aaron personally (וְלָכֶם), implicitly retracting their abrupt expulsion in v. 11."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-10-P1",
+      "is_poetry": false,
+      "analytical": "And now, forgive [lit. lift/bear], please, my sin only this time, and entreat YHWH your God, that he may turn-away from upon me only this death!”",
+      "literary": "So now please forgive my sin just this once, and plead with Yahweh your God only to lift this deadly plague from me.”",
+      "dynamic": "Now please forgive my sin just this once, and plead with Yahweh your God to take away this deadly plague from me.”",
+      "exegetical_note": "Idiom נָשָׂא חַטָּאת (‘lift/carry away sin’ = ‘forgive,’ locked glossary חַטָּאת H2403, cf. Gen 50:17). Notice MT’s shift from singular imperative שָׂא (addressing Moses as primary intercessor) to plural וְהַעְתִּירוּ (addressing Moses and Aaron together), whereas Swete LXX levels both into plural προσδέξασθε ... προσεύξασθε. Override OSHB H7535 (‘thin’) on רַק (‘only’) and H5921 (‘forasmuch as’) on מֵעָלַי (‘from upon me’). Pharaoh’s phrase הַמָּוֶת הַזֶּה (‘this death,’ denoting famine and ruin; Swete LXX τὸν θάνατον τοῦτον) ominously foreshadows the literal death of Egypt’s firstborn in ch. 12."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-10-P1",
+      "is_poetry": false,
+      "analytical": "And he went out from with Pharaoh and entreated YHWH.",
+      "literary": "So Moses left Pharaoh and pleaded with Yahweh.",
+      "dynamic": "So Moses left Pharaoh’s presence and pleaded with Yahweh.",
+      "exegetical_note": "Crisp 6-token narrative report with implicit singular subject (Moses—explicitly supplied by Swete LXX Μωυσῆς, which also substitutes τὸν θεόν ‘God’ for MT יְהוָה). Qal wayyiqtol וַיֶּעְתַּר (עָתַר H6279, ‘entreated/prayed’) echoes Pharaoh’s Hiphil request הַעְתִּירוּ in v. 17."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-10-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH turned a very strong sea-wind [west wind], and it lifted the locusts and drove them into [the] Sea of Reeds [Red Sea]; not one locust remained in all [the] territory of Egypt.",
+      "literary": "And Yahweh turned the wind into a very strong west wind, which lifted the locusts and drove them into the Sea of Reeds; not a single locust remained anywhere in the territory of Egypt.",
+      "dynamic": "Yahweh shifted the wind into a powerful west wind that swept up the locusts and drove them into the Red Sea. Not a single locust was left anywhere in the entire land of Egypt.",
+      "exegetical_note": "FIRST CANONICAL OCCURRENCE OF יַם־סוּף (יָמָּה סּוּף, ‘Sea of Reeds’ / ‘Red Sea’): סוּף (H5488, Egyptian loanword ṯwf ‘reeds/papyrus rushes,’ identical to the Nile reeds where Moses was hidden in 2:3, 5) combines with directional יָמָּה (‘to the sea of’) to designate the reed-bordered eastern water barrier, famously translated τὴν ἐρυθρὰν θάλασσαν (‘the Red Sea’) in Swete LXX (preserved as ‘Red Sea’ in ODV, matching Exod 23:31). Notice רוּחַ־יָם (literally ‘sea-wind,’ Swete LXX ἄνεμον ἀπὸ θαλάσσης = ‘west wind’ from Canaan’s orientation toward the Mediterranean!), directly reversing the east wind of v. 13, while forceful וַיִּתְקָעֵהוּ (תָּקַע H8628, ‘thrust/drove’) previews Egypt’s own drowning in the Sea of Reeds (chs. 14–15). VERIFIED DSS: 4QpaleoExodᵐ (4Q22, DJD IX) resumes extant attestation from 10:19 through 10:29."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-10-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH strengthened [hardened] the heart of Pharaoh, and he did not send away [the] sons of Israel.",
+      "literary": "But Yahweh hardened Pharaoh’s heart, and he would not let the Israelites go.",
+      "dynamic": "But Yahweh hardened Pharaoh’s heart, and he refused to let the Israelites go.",
+      "exegetical_note": "HARDNESS-OF-HEART ROOT LOCK: Piel wayyiqtol וַיְחַזֵּק (חָזַק H2388, ‘strengthened/hardened,’ with Yahweh as active subject; Swete LXX ἐσκλήρυνεν), continuing the judicial hardening arc begun in 9:12 and repeated at 10:27 and 11:10. 4Q22 is extant here."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-10-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Stretch out your hand toward the heavens, that there may be darkness over [the] land of Egypt—and let one feel [palpable] darkness.”",
+      "literary": "Then Yahweh said to Moses, “Stretch out your hand toward the sky, so that darkness may cover Egypt—a thick, palpable darkness.”",
+      "dynamic": "Then Yahweh said to Moses, “Stretch out your hand toward the sky so that darkness will spread over Egypt—a darkness thick enough to touch.”",
+      "exegetical_note": "WLC opens a paragraph break launching the unannounced ninth plague (climax of the third triad, directly striking at Egypt’s supreme solar deity Ra / Amon-Ra and Pharaoh as ‘Son of Ra,’ while unmaking the light of Day 1 in Gen 1:2–4!). Locked glossary חֹשֶׁךְ (H2822, ‘darkness’) and שָׁמַיִם (H8064, ‘heavens/sky’). Override OSHB H5921 (‘forasmuch as’) on עַל. Grammatical crux: וְיָמֵשׁ חֹשֶׁךְ is best parsed as Hiphil jussive of מָשַׁשׁ (H4959, ‘feel/grope’) with indefinite subject (‘so that one may feel darkness,’ i.e., ‘palpable darkness’), solidly confirmed by Swete LXX ψηλαφητὸν σκότος (‘darkness that can be felt’). 4Q22 is extant here."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-10-P2",
+      "is_poetry": false,
+      "analytical": "And Moses stretched out his hand toward the heavens, and there was darkness of thick-gloom in all [the] land of Egypt [for] three days.",
+      "literary": "So Moses stretched out his hand toward the sky, and there was thick, pitch darkness in all the land of Egypt for three days.",
+      "dynamic": "So Moses stretched out his hand toward the sky, and total, pitch-black darkness covered the entire land of Egypt for three days.",
+      "exegetical_note": "Superlative construct chain חֹשֶׁךְ־אֲפֵלָה (‘darkness of thick gloom,’ H2822 + H653; Swete LXX amplifies to three nouns: σκότος γνόφος θύελλα ‘darkness, gloom, tempest’). Moses stretches out יָדוֹ (‘his hand,’ without mention of the staff, matching v. 21). Three full days (שְׁלֹשֶׁת יָמִים) of paralyzing gloom ironically answer the three-day wilderness worship journey Pharaoh repeatedly refused (3:18; 5:3; 8:23 [Eng. 8:27]). 4Q22 is extant here."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EXO-10-P2",
+      "is_poetry": false,
+      "analytical": "They did not see—a man his brother—and they did not rise—a man from his place—[for] three days; yet for all [the] sons of Israel there was light in their dwellings.",
+      "literary": "No one could see another, and no one moved from his place for three days; yet throughout their dwellings the Israelites had light.",
+      "dynamic": "No one could see anyone else, and no one could even leave his place for three days. Yet all the Israelites had light in the places where they lived.",
+      "exegetical_note": "OSHB GLOSS TRAP OVERRIDE: Automated OSHB glosses print the Jeremiah atbash cipher ‘Leb Qamay’ on קָמוּ (קוּם H6965, ‘rose up / got up’)! Reciprocal idiom אִישׁ אֶת־אָחִיו (‘a man his brother’ = ‘one another’) pairs with distributive אִישׁ מִתַּחְתָּיו (‘anyone from beneath himself / from his spot’; Swete LXX paraphrases ἐκ τῆς κοίτης αὐτοῦ ‘from his bed’ and repeats τρεῖς ἡμέρας twice). Dramatic creation contrast (Gen 1:3–4): locked glossary אוֹר (H216, ‘light’—its sole occurrence in Exodus!) illumines Israel’s מוֹשְׁבֹתָם (‘dwellings/settlements,’ H4186) while Egypt sits immobilized in darkness. 4Q22 is extant here."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EXO-10-P2",
+      "is_poetry": false,
+      "analytical": "And Pharaoh called to Moses and said, “Go, serve YHWH; only let your flocks and your herds be left-behind [stayed]; even your little-ones may go with you.”",
+      "literary": "Then Pharaoh summoned Moses and said, “Go, serve Yahweh; only your flocks and your herds shall remain behind. Even your little ones may go with you.”",
+      "dynamic": "Then Pharaoh summoned Moses and said, “Go and worship Yahweh. Even your women and children may go with you; only leave your flocks and herds behind.”",
+      "exegetical_note": "Pharaoh’s fourth and final attempted compromise (following 8:21, 24; 10:11): he finally yields the טַף (‘dependents / little ones’), yet still attempts to hold Israel’s flocks and herds as economic collateral via Hophal Yiqtol יֻצָּג (יָצַג H3322, ‘be left stationed/kept behind’; override OSHB H7535 ‘thin’ on רַק ‘only’). Swete LXX harmonizes by adding καὶ Ἀαρών (‘and Aaron’) and τῷ θεῷ ὑμῶν (‘your God’). 4Q22 is extant here."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EXO-10-P2",
+      "is_poetry": false,
+      "analytical": "And Moses said, “You also must put into our hand sacrifices and burnt-offerings, that we may prepare [offer them] to YHWH our God.",
+      "literary": "But Moses said, “You must also let us have sacrifices and burnt offerings, that we may offer them to Yahweh our God.",
+      "dynamic": "But Moses replied, “You must also let us take animals for sacrifices and burnt offerings to present to Yahweh our God.",
+      "exegetical_note": "Locked Pentateuch glossary terms זֶבַח (H2077, ‘sacrifice,’ communal slaughter-offering) and עֹלָה (H5930, ‘burnt offering,’ wholly consumed on the altar; Swete LXX reverses the pair to ὁλοκαυτώματα καὶ θυσίας), paired with cultic עָשָׂה (H6213, ‘prepare/offer’ sacrifices, cf. Exod 29:38). Emphatic גַּם־אַתָּה תִּתֵּן בְּיָדֵנוּ (‘You yourself must also put into our hand’) either demands Pharaoh’s permission to take sacrificial animals or boldly asserts that Pharaoh himself must furnish them—ironically anticipating Egypt’s eager gifts in 12:35–36. 4Q22 is extant here."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EXO-10-P2",
+      "is_poetry": false,
+      "analytical": "And our livestock also shall go with us—not a hoof shall be left-behind! For from it we shall take to serve YHWH our God, and we ourselves do not know with what we shall serve YHWH until our coming there.”",
+      "literary": "Our livestock must go with us as well; not a single hoof will remain behind, because we must choose from them to serve Yahweh our God, and we do not know what we must use to serve Yahweh until we arrive there.”",
+      "dynamic": "Our livestock must come with us too; not a single hoof will be left behind. We must choose animals from our own herds and flocks to worship Yahweh our God, and we will not know what Yahweh requires for worship until we arrive there.”",
+      "exegetical_note": "Memorable synecdoche לֹא תִשָּׁאֵר פַּרְסָה (‘not a hoof shall remain,’ H6541 פַּרְסָה; Swete LXX ὁπλήν) declares absolute, non-negotiable emancipation. MORPHOLOGICAL NOTE: מִמֶּנּוּ is identically pointed for 3ms (‘from it’) and 1cp (‘from us’); although automated OSHB tags it Sp1cp, context and Swete LXX (ἀπ᾽ αὐτῶν ‘from them’) confirm the 3ms collective referent ‘from it [our livestock].’ Adverbial accusative מַה־נַּעֲבֹד (‘with what we shall serve/worship’) underscores total obedience to Yahweh’s forthcoming Sinai revelation. Swete LXX expands the second יְהוָה to Κυρίῳ τῷ θεῷ ἡμῶν (‘the Lord our God’). 4Q22 is extant here."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EXO-10-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH strengthened [hardened] the heart of Pharaoh, and he was not willing to send them away.",
+      "literary": "But Yahweh hardened Pharaoh’s heart, and he was not willing to let them go.",
+      "dynamic": "But Yahweh hardened Pharaoh’s heart, and he refused to let them go.",
+      "exegetical_note": "HARDNESS-OF-HEART ROOT LOCK: Piel wayyiqtol וַיְחַזֵּק (חָזַק H2388, ‘strengthened/hardened,’ Yahweh as subject; Swete LXX ἐσκλήρυνεν) pairs with לֹא אָבָה (אָבָה H14, ‘was not willing / refused’; Swete LXX οὐκ ἐβουλήθη), sealing the end of all nine warning plagues before the fatal tenth blow. 4Q22 is extant here."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EXO-10-P2",
+      "is_poetry": false,
+      "analytical": "And Pharaoh said to him, “Go from upon me [my presence]! Guard [take heed to] yourself—do not add to see my face, for on [the] day of your seeing my face you shall die!”",
+      "literary": "Then Pharaoh said to him, “Get away from me! Take care never to see my face again, for on the day you see my face you shall die.”",
+      "dynamic": "Pharaoh snapped at him, “Get out of my sight! Make sure you never see my face again, for the day you see my face, you will die!”",
+      "exegetical_note": "Pharaoh’s enraged ultimatum בְּיוֹם רְאֹתְךָ פָנַי תָּמוּת (‘on the day you see my face you shall die’) audaciously echoes God’s Edenic warning in Gen 2:17 (בְּיוֹם אֲכָלְךָ מִמֶּנּוּ מוֹת תָּמוּת)—the mortal monarch arrogating divine power over life and death moments before Yahweh claims Egypt’s firstborn! Locked glossary שָׁמַר (H8104, Niphal imperative הִשָּׁמֶר לְךָ ‘guard yourself / take care’). Note the Masoretic vocalization אֶל־תֹּסֶף (negative particle אַל H408 pointed with segol before maqqef). Override OSHB H5921 (‘forasmuch as’) on מֵעָלָי. 4Q22 is extant here."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EXO-10-P2",
+      "is_poetry": false,
+      "analytical": "And Moses said, “Rightly you have spoken; I will not add again to see your face.”",
+      "literary": "Moses said, “As you say! I will never see your face again.”",
+      "dynamic": "Moses replied, “Just as you say—I will never see your face again.”",
+      "exegetical_note": "Override OSHB H3651 (‘forasmuch as’) on affirmative adverb כֵּן (‘rightly / just so’; Swete LXX concise Εἴρηκας ‘You have said it’). Moses’s icy, ironic acceptance seals the breakdown of diplomacy: he finishes pronouncing the tenth plague in this very audience (11:4–8, departing in burning anger at 11:8b) and never appears before Pharaoh again (even in 12:31 Pharaoh sends word by night begging Israel to leave). 4Q22 is extant here."
+    }
+  ]
+}

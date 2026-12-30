@@ -1,0 +1,608 @@
+{
+  "book_code": "EZK",
+  "book_name": "Ezekiel",
+  "chapter": 16,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EZK-16-P1",
+      "title": "Jerusalem the Abandoned Foundling Rescued and Adorned",
+      "start_verse": 1,
+      "end_verse": 14
+    },
+    {
+      "id": "EZK-16-P2",
+      "title": "Jerusalem’s Unfaithfulness, Idolatry, and Child Sacrifice",
+      "start_verse": 15,
+      "end_verse": 34
+    },
+    {
+      "id": "EZK-16-P3",
+      "title": "Sentence of Judgment by Her Former Lovers",
+      "start_verse": 35,
+      "end_verse": 43
+    },
+    {
+      "id": "EZK-16-P4",
+      "title": "Worse Than Samaria and Sodom",
+      "start_verse": 44,
+      "end_verse": 58
+    },
+    {
+      "id": "EZK-16-P5",
+      "title": "Covenant Broken, Yet an Everlasting Covenant Established",
+      "start_verse": 59,
+      "end_verse": 63
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EZK-16-P1",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to me, saying:",
+      "literary": "And the word of Yahweh came to me, saying:",
+      "dynamic": "The word of Yahweh came to me:",
+      "exegetical_note": "Standard Ezekielian word-event formula וַיְהִי דְבַר־יְהוָה אֵלַי לֵאמֹר (H1697 + H3068; Swete LXX Καὶ ἐγένετο λόγος Κυρίου πρὸς μὲ λέγων), introducing the longest single oracle in the book (63 verses)—an extended prophetic allegory tracing Jerusalem from abandoned foundling to royal bride, brazen adulteress, condemned convict, and finally recipient of an everlasting covenant."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EZK-16-P1",
+      "is_poetry": false,
+      "analytical": "“Son of man, make-known to Jerusalem her abominations,",
+      "literary": "“Son of man, confront Jerusalem with her abominations,",
+      "dynamic": "“Mortal, force Jerusalem to face all her detestable deeds,",
+      "exegetical_note": "Hiphil imperative הוֹדַע (יָדַע H3045, ‘make known / confront’, echoed in 20:4; 22:2; Swete LXX διαμάρτυραι ‘testify thoroughly against’) initiates a formal courtroom indictment cataloging Jerusalem’s תּוֹעֲבוֹת (‘abominations’, H8441)—a term recurring 9× across ch. 16."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EZK-16-P1",
+      "is_poetry": false,
+      "analytical": "and say, ‘Thus says Lord YHWH to Jerusalem: Your origins and your birth [were] from [the] land of the Canaanite; your father [was] the Amorite, and your mother a Hittite.",
+      "literary": "and say, ‘Thus says the Lord Yahweh to Jerusalem: Your origin and your birth are from the land of the Canaanites; your father was an Amorite, and your mother was a Hittite.",
+      "dynamic": "and tell her, ‘This is what Sovereign Yahweh says to Jerusalem: Your roots and your birth come straight from the land of Canaan; your father was an Amorite, and your mother was a Hittite.",
+      "exegetical_note": "Shatters Jerusalem’s ethnic pride at the outset with the Ezekiel-exclusive noun מְכֹרֹתַיִךְ (מְכוּרָה H4351, ‘origin / place of digging/quarrying’, occurring strictly 3× OT—all 3 in Ezekiel: 16:3; 21:35; 29:14; Swete LXX Ἡ ῥίζα σου ‘your root’) paired with מֹלְדֹתַיִךְ (‘your birth/nativity’, H4138). Historically, pre-Davidic Jebusite Jerusalem arose within Canaanite, Amorite, and Hittite territory (Josh 10:5; 2 Sam 24:16–23); spiritually, the taunt declares that Jerusalem’s behavior proves her true parentage is pagan Canaan rather than faithful Abraham. Contains compound אֲדֹנָי יְהוִה (H136 + H3069)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EZK-16-P1",
+      "is_poetry": false,
+      "analytical": "And [as for] your birth, on [the] day you were-born, your navel-cord was not cut, and in water you were not washed for cleansing, and salted you were not salted, and swaddled you were not swaddled.",
+      "literary": "As for your birth, on the day you entered the world your umbilical cord went uncut; you were not bathed in water to make you clean, nor salted down, nor bound in swaddling bands.",
+      "dynamic": "When you were born, no one cut your umbilical cord, no one washed you clean with water, no one rubbed your skin with salt, and no one wrapped you in swaddling bands.",
+      "exegetical_note": "Catalogs four standard ancient Near Eastern neonatal rites cruelly withheld from the exposed newborn: (1) cutting the umbilical cord (שָׁרֵּךְ, שֹׁר H8270, occurring strictly 2× OT: Prov 3:8 and Ezek 16:4; rare Pual כָרַּת with dagesh in resh; Swete LXX misread שֹׁר as שֹׁד ‘breasts’, rendering οὐκ ἔδησας τοὺς μαστούς σου); (2) washing לְמִשְׁעִי (‘for cleansing’, מִשְׁעִי H4935, OT hapax legomenon, cognate with Akkadian mesû ‘wash/cleanse’; omitted in Swete LXX); (3) rubbing with antiseptic salt to toughen newborn skin (Hophal inf. abs. + Hophal perf. וְהָמְלֵחַ לֹא הֻמְלַחַתְּ, BDB מָלַח III H4414b ‘salt’, distinct from מָלַח I H4414a ‘tear away/dissipate’ in Isa 51:6); and (4) wrapping in swaddling bands (Hophal inf. abs. + Pual perf. וְהָחְתֵּל לֹא חֻתָּלְתְּ, חָתַל H2853, occurring strictly twice in the OT—both right here in v. 4)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EZK-16-P1",
+      "is_poetry": false,
+      "analytical": "No eye spared [pitied] you to do for you one of these, to have-compassion upon you; rather, you were-thrown-out upon [the] face of the open-field in [the] loathing of your life [person], on [the] day you were-born.",
+      "literary": "No eye spared you a glance of pity to perform even one of these acts out of compassion; instead, you were flung out upon the bare open field, despised in your very life on the day you were born.",
+      "dynamic": "No one looked on you with pity or cared enough to do a single one of those things for you. Instead, you were tossed out into an open field, despised and unwanted on the very day you were born.",
+      "exegetical_note": "Depicts infant exposure in the open countryside (וַתֻּשְׁלְכִי אֶל־פְּנֵי הַשָּׂדֶה, Hophal of שָׁלַךְ H7993) with the OT hapax legomenon בְּגֹעַל (גֹּעַל H1604, ‘loathing/abhorrence’, cognate with verb גָּעַל H1602 at 16:45; Swete LXX τῇ σκολιότητι ‘in the crookedness/perversity’). Notice how the compassionate triad of עַיִן (‘eye’), חוּס (‘spare/pity’, H2347), and חָמַל (‘compassion’, H2550) deliberately mirrors the stern judgment refrain of 5:11; 7:4, 9; 8:18; 9:10."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EZK-16-P1",
+      "is_poetry": false,
+      "analytical": "Then I passed-by over you and saw you kicking [weltering] in your blood, and I said to you, “In your blood, live!” Yes, I said to you, “In your blood, live!”",
+      "literary": "Then I passed by you and saw you thrashing in your blood, and I said to you, “In your blood, live!” Yes, I said to you, “In your blood, live!”",
+      "dynamic": "Then I passed by and saw you kicking helplessly in your own birth blood, and right there in your blood I spoke to you: “Live!” Yes, as you lay in your blood I commanded you: “Live!”",
+      "exegetical_note": "Portrays Yahweh’s sovereign, unmerited election in unforgettable sensory detail: Hithpolel participle מִתְבּוֹסֶסֶת (בּוּס H947, ‘kicking/flailing/weltering’; Swete LXX πεφυρμένην ‘defiled/smeared’) in plural בְּדָמָיִךְ (‘in your birth-blood’, H1818), answered by the doubled life-creating imperative וָאֹמַר לָךְ בְּדָמַיִךְ חֲיִי (‘and I said to you, “In your blood, live!”’, חָיָה H2421)—echoing the ancient Near Eastern adoption formula spoken over a rescued foundling. Textual witness: Swete LXX prints the fiat only once and renders it nominally as Ἐκ τοῦ αἵματός σου ζωή (‘Out of your blood, life’), whereas MT’s emphatic doubling intensifies Yahweh’s sheer delight in giving life."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EZK-16-P1",
+      "is_poetry": false,
+      "analytical": "A myriad, like [the] growth of the field, I made you; and you increased and grew-tall and entered into [the] ornament of ornaments: [your] breasts were-formed and your hair sprouted, yet you [were] naked and bare.",
+      "literary": "I made you thrive like a plant of the field; and you grew up and grew tall and came into the full bloom of beauty. Your breasts took form and your hair sprouted, yet still you were naked and bare.",
+      "dynamic": "I made you flourish like a wild plant in the field. You grew up, became tall, and blossomed into full womanhood: your breasts took shape and your hair grew in—yet you were still completely naked and bare.",
+      "exegetical_note": "Traces the foundling’s growth from infancy to young womanhood. MT opens with רְבָבָה (‘myriad / abundant growth’, H7233; Swete LXX reads imperative πληθύνου ‘multiply!’, reflecting רְבִי attached to the close of v. 6). The idiom בַּעֲדִי עֲדָיִים (‘into the ornament of ornaments’, i.e., finest bloom/maturity, עֲדִי H5716) was misread by Swete LXX as בְּעָרֵי עָרִים (εἰς πόλεις πόλεων ‘into cities of cities’). Candid physical maturation (שָׁדַיִם נָכֹנוּ וּשְׂעָרֵךְ צִמֵּחַ, H7699 + H3559 + H8181 + H6779) contrasts sharply with her continued vulnerability in the alliterative hendiadys עֵרֹם וְעֶרְיָה (‘naked and bare’, H5903 + H6181, recurring at vv. 22, 39 and 23:29)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EZK-16-P1",
+      "is_poetry": false,
+      "analytical": "Then I passed-by over you and saw you, and behold, your time [was the] time of love; and I spread-out my garment-hem [wing] over you and covered your nakedness, and I swore [an oath] to you and entered into a covenant with you—declaration of Lord YHWH—and you became mine.",
+      "literary": "When I passed by you again and looked upon you, your season had arrived—the season for love. So I draped the hem of my robe over you to shield your nakedness; I pledged my oath to you and bound myself in covenant with you, declares the Lord Yahweh, and you became mine.",
+      "dynamic": "Later I passed by and saw that you had reached the age for love. So I spread the fold of my cloak over you to cover your nakedness; I pledged my solemn oath to you and entered into a marriage covenant with you, declares Sovereign Yahweh, and you became mine.",
+      "exegetical_note": "Enacts the ancient Near Eastern betrothal gesture וָאֶפְרֹשׂ כְּנָפִי עָלַיִךְ (‘and I spread my wing/garment-hem over you’, כָּנָף H3671; compare Ruth 3:9; Deut 23:1; Swete LXX plural τὰς πτέρυγάς μου ‘my wings’) at עֵת דֹּדִים (‘the time of love’, plural of abstract affection דּוֹד H1730; Swete LXX misreads καιρὸς καταλυόντων ‘time of those lodging’). Combines oath (שָׁבַע H7650) and covenant (בְּרִית H1285) into the intimate bridal climax וַתִּהְיִי לִי (‘and you became mine’—evoking Sinai as Israel’s wedding day, compare Jer 2:2; Hos 2:21–22). Contains compound אֲדֹנָי יְהוִה (H136 + H3069)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EZK-16-P1",
+      "is_poetry": false,
+      "analytical": "And I bathed you in water, and I rinsed-off your blood from-upon you, and I anointed you with oil.",
+      "literary": "Then I bathed you with water, washed your blood off you, and anointed you with oil.",
+      "dynamic": "I bathed you with water, washed every trace of blood from your body, and anointed you with fragrant oil.",
+      "exegetical_note": "Reverses the neglect of v. 4 through bridal purification—washing (רָחַץ H7364), rinsing away birth-blood (שָׁטַף H7857 + דָּמַיִךְ H1818), and applying cosmetic oil (BDB סוּךְ I H5480, occurring 9× OT and strictly once in Ezekiel; Swete LXX ἔχρισα). Compare the NT bridal cleansing echo in Eph 5:26 (καθαρίσας τῷ λουτρῷ τοῦ ὕδατος)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EZK-16-P1",
+      "is_poetry": false,
+      "analytical": "And I clothed you [with] embroidered-cloth, and I shod you [with] fine-leather [tachash], and I wrapped you in fine-linen, and I covered you [with] silk.",
+      "literary": "I clothed you in embroidered cloth and put sandals of fine leather on your feet; I wrapped you in fine linen and draped you in silk.",
+      "dynamic": "I dressed you in richly embroidered robes, put sandals of the finest leather on your feet, wrapped you in fine linen, and draped you in costly silk.",
+      "exegetical_note": "Presents four luxury materials that deliberately recall the Tabernacle hangings and priestly vestments of Exod 25–28: רִקְמָה (‘embroidered/variegated cloth’, H7553, 8× in Ezekiel out of 12× OT), BDB תַּחַשׁ I (H8476, occurring 14× OT—13× in Exod/Num for the outer Tabernacle covering and strictly once in the Prophets right here! Historically linked to dugong/sea-cow hide [Arabic tuḫas] or Egyptian ṯḥs ‘tanned/beaded leather’, rendered ὑάκινθον ‘violet-dyed leather’ in Swete LXX), BDB שֵׁשׁ III (‘byssus / fine linen’, H8336b, distinct from שֵׁשׁ II ‘alabaster’ and שֵׁשׁ I ‘six’), and מֶשִׁי (‘silk / fine sheer fabric’, H4897, occurring strictly twice in the entire OT—both here in ch. 16: vv. 10 and 13; Swete LXX τριχάπτῳ ‘fine gauze’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EZK-16-P1",
+      "is_poetry": false,
+      "analytical": "And I adorned you [with] ornaments: I put bracelets upon your hands [wrists] and a chain [necklace] upon your neck,",
+      "literary": "I adorned you with jewelry: I put bracelets on your wrists and a necklace around your neck;",
+      "dynamic": "I adorned you with splendid jewelry, placing bracelets on your wrists and a fine chain around your neck.",
+      "exegetical_note": "Continues the royal bridal endowment with cognate accusative וָאֶעְדֵּךְ עֶדִי (‘I adorned you with ornaments’, עָדָה H5710 + עֲדִי H5716), BDB צָמִיד I (‘bracelets’, H6781a, distinct from צָמִיד II ‘vessel cover’ in Num 19:15; compare Gen 24:22, 47), and רָבִיד (‘chain/necklace’, H7242, occurring strictly twice in the entire OT: Gen 41:42 on Joseph’s neck and right here in Ezek 16:11)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EZK-16-P1",
+      "is_poetry": false,
+      "analytical": "and I put a ring upon your nose, and earrings upon your ears, and a crown of splendor upon your head.",
+      "literary": "I put a ring in your nose, earrings in your ears, and a crown of splendor upon your head.",
+      "dynamic": "I put a jewel ring in your nose, earrings on your ears, and a magnificent crown upon your head.",
+      "exegetical_note": "Completes the bridal adornment with נֶזֶם עַל־אַפֵּךְ (‘a nose ring’, H5141 + H639; compare Gen 24:47; Isa 3:21), עֲגִילִים (‘earrings/hoops’, עָגִיל H5694, occurring strictly twice in the entire OT: Num 31:50 and Ezek 16:12; Swete LXX τροχίσκους), and עֲטֶרֶת תִּפְאֶרֶת (‘a crown of splendor/glory’, H5850 + H8597; compare Isa 62:3; Prov 4:9; 16:31)—signaling Jerusalem’s elevation as queen."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EZK-16-P1",
+      "is_poetry": false,
+      "analytical": "Thus you were-adorned [with] gold and silver, and your attire [was] fine-linen and silk and embroidered-cloth; choice-flour and honey and oil you ate, and you grew-beautiful exceedingly, exceedingly, and you advanced to royalty [queenship].",
+      "literary": "So you were adorned with gold and silver, and your clothing was of fine linen, silk, and embroidered cloth. You ate choice flour, honey, and oil; you grew exceedingly beautiful and rose to royal splendor.",
+      "dynamic": "So you were decked out in gold and silver, dressed in fine linen, silk, and embroidered robes. Your diet was choice flour, honey, and olive oil. You grew breathtakingly beautiful and rose to become a queen.",
+      "exegetical_note": "Contains two Masoretic Ketiv/Qere pairs: (1) Ketiv ששי (possibly archaic form or plural/construct ‘my fine linen’) vs. Masoretic Qere שֵׁשׁ (‘fine linen’, BDB שֵׁשׁ III H8336b; Swete LXX βύσσινα); and (2) Ketiv אכלתי (preserving the archaic 2fs suffix -tî, a recurring morphological hallmark across ch. 16: vv. 13, 18, 22, 31 bis, 43 bis, 47, 51) vs. standard Masoretic Qere אָכָלְתְּ (‘you ate’, אָכַל H398). Her royal fare—סֹלֶת וּדְבַשׁ וָשֶׁמֶן (‘choice flour, honey, and oil’, H5560 + H1706 + H8081)—echoes both the Promised Land’s bounty and the grain-offering ingredients of Lev 2, while BDB צָלַח II (H6743b) in וַתִּצְלְחִי לִמְלוּכָה (‘and you advanced to royalty/queenship’, H4410; omitted in Swete LXX) alludes to Jerusalem’s Davidic-Solomonic golden age."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EZK-16-P1",
+      "is_poetry": false,
+      "analytical": "And a name [renown] went-forth for you among the nations because-of your beauty, for perfect [complete] it [was] through my splendor that I had set upon you—declaration of Lord YHWH.",
+      "literary": "Your fame spread among the nations on account of your beauty, for it was flawless through the majesty I had laid upon you, declares the Lord Yahweh.",
+      "dynamic": "Your fame spread among the nations because of your beauty, for it was made flawless by the majesty I bestowed upon you, declares Sovereign Yahweh.",
+      "exegetical_note": "Marks the pinnacle of Yahweh’s grace before the tragic turn in v. 15: Jerusalem’s international renown (שֵׁם, H8034; compare 1 Kgs 10:1–9; Lam 2:15) rested solely on beauty made כָּלִיל (‘perfect/complete’, H3632) by בַּהֲדָרִי אֲשֶׁר־שַׂמְתִּי עָלַיִךְ (‘my splendor that I had set upon you’, הָדָר H1926)—wholly derivative, never self-generated. Contains compound אֲדֹנָי יְהוִה (H136 + H3069)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EZK-16-P2",
+      "is_poetry": false,
+      "analytical": "Yet you trusted in your beauty and played-the-prostitute upon [the strength of] your name [renown], and you poured-out your harlotries upon every passerby—to him it belonged!",
+      "literary": "But you trusted in your own beauty and played the prostitute because of your renown, pouring out your harlotries upon every passerby—yours to whoever came along!",
+      "dynamic": "Yet you put your trust in your own beauty, used your fame to play the prostitute, and lavished your favors on every passerby—handing yourself over to anyone who wanted you!",
+      "exegetical_note": "Triggers the catastrophic reversal: trusting in beauty rather than the Giver (בָּטַח H982) turns royal fame into brazen promiscuity. Introduces Ezekiel’s exclusive plural noun תַּזְנוּת (‘harlotries / acts of prostitution’, H8457)—occurring strictly 20× in the entire Hebrew Bible, ALL 20× in Ezekiel (9× in ch. 16 and 11× in ch. 23, counting Qere; Swete LXX πορνείαν). The terse, shocking closing exclamation לוֹ־יֶהִי (‘to him it became / his it might be!’, omitted in Swete LXX) dramatizes her indiscriminate availability."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EZK-16-P2",
+      "is_poetry": false,
+      "analytical": "And you took from your garments and made for yourself multi-colored [patched] high-places and played-the-prostitute upon them—things that have not come and will not be!",
+      "literary": "You took some of your garments and made for yourself multicolored high places, and played the prostitute upon them—such things should never happen, nor ever be!",
+      "dynamic": "You took some of your fine robes to drape multicolored canopies over pagan shrines and prostituted yourself on them—shameful deeds that should never have happened and must never happen again!",
+      "exegetical_note": "Portrays Jerusalem turning her bridal wardrobe into draped cult shrines—בָּמוֹת טְלֻאוֹת (‘patched / multi-colored high places’, בָּמָה H1116 + Qal passive participle of טָלָא H2921, occurring 8× OT and strictly once in Ezekiel; Swete LXX εἴδωλα ῥαπτά ‘stitched idols’; compare the woven hangings for Asherah in 2 Kgs 23:7). The abrupt closing cry לֹא בָאוֹת וְלֹא יִהְיֶה (‘[things] not coming and it will not be’, i.e., unheard-of enormities that ought never to exist; Swete LXX καὶ οὐ μὴ εἰσέλθῃς οὐδὲ μὴ γένηται) voices horrified divine indignation."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EZK-16-P2",
+      "is_poetry": false,
+      "analytical": "And you took [the] vessels [articles] of your splendor—from my gold and from my silver that I had given to you—and made for yourself male images and played-the-prostitute with them.",
+      "literary": "You also took your splendid jewelry of my gold and my silver, which I had given you, and made for yourself male images, and played the prostitute with them.",
+      "dynamic": "You even took the magnificent jewelry made of my own gold and silver that I had given you, used it to make male idol figures, and prostituted yourself with them.",
+      "exegetical_note": "Sharpens the betrayal with emphatic 1cs possessives מִזְּהָבִי וּמִכַּסְפִּי (‘from my gold and from my silver’, compare Hos 2:10). The striking phrase צַלְמֵי זָכָר (‘male images’, צֶלֶם H6754 + זָכָר H2145; Swete LXX εἰκόνας ἀρσενικάς) denotes sculpted figurines of male Canaanite deities (such as Baal) or phallic fertility emblems—vividly fusing cultic idolatry with sexual infidelity."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EZK-16-P2",
+      "is_poetry": false,
+      "analytical": "And you took your embroidered garments and covered them, and my oil and my incense you set before them.",
+      "literary": "You took your embroidered garments to clothe them, and set my oil and my incense before them.",
+      "dynamic": "You draped those idols in your own embroidered robes and offered my oil and my incense before them.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv reads archaic 2fs נתתי (-tî), whereas Masoretic Qere (followed here) reads standard 2fs נָתַתְּ (‘you set/placed’, נָתַן H5414; Swete LXX ἔθηκας). Mirrors ancient Near Eastern ritual dressing of cult statues (compare Jer 10:9) and misappropriation of Yahweh’s sacred anointing oil and incense (שַׁמְנִי וּקְטָרְתִּי, H8081 + H7004)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EZK-16-P2",
+      "is_poetry": false,
+      "analytical": "And my bread that I had given to you—choice-flour and oil and honey [with which] I had fed you—even it you set before them for a soothing aroma; and so it was—declaration of Lord YHWH.",
+      "literary": "Even my bread that I gave you—the choice flour, oil, and honey with which I fed you—you set before them as a pleasing aroma; and so it happened, declares the Lord Yahweh.",
+      "dynamic": "Even the food I provided for you—the fine flour, olive oil, and honey I fed you—you placed before them as a fragrant sacrifice. That is really what happened, declares Sovereign Yahweh.",
+      "exegetical_note": "Deploys priestly Pentateuchal sacrifice vocabulary לְרֵיחַ נִיחֹחַ (‘for a soothing/pleasing aroma’, H7381 + H5207; compare Lev 1:9; 2:2; Ezek 6:13; 20:28, 41) to expose the perversion of Israel’s grain offerings (vv. 13, 19) to pagan deities. The solemn terse close וַיֶּהִי נְאֻם אֲדֹנָי יְהוִה (‘and so it came to pass, declares the Lord Yahweh’, H136 + H3069) pauses in stunned testimony to the reality of the crime (Swete LXX links καὶ ἐγένετο into v. 20)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EZK-16-P2",
+      "is_poetry": false,
+      "analytical": "Moreover, you took your sons and your daughters whom you had borne to me, and you sacrificed them to them to be-devoured! Was [it] too-little of your harlotries,",
+      "literary": "And you took your sons and your daughters whom you had borne to me, and you sacrificed them to those images to be devoured! Were your harlotries not enough,",
+      "dynamic": "Worse still, you took your sons and daughters—the very children you had borne to me—and sacrificed them as food to be devoured by those idols! Were your acts of prostitution not already wicked enough,",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv reads singular מתזנתך (‘of your harlotry’), whereas Masoretic Qere (followed here) reads plural מִתַּזְנוּתָיִךְ (‘of your harlotries’, תַּזְנוּת H8457; Swete LXX ὡς μικρὰ ἐξεπόρνευσας). Reaches the moral abyss of Judah’s apostasy: sacrificing covenant children—אֲשֶׁר יָלַדְתְּ לִי (‘whom you bore to me’, emphasizing Yahweh’s paternal claim!)—by ritual slaughter (זָבַח H2076) לֶאֱכוֹל (‘to be devoured [by fire/the idols]’, compare 23:37; Jer 7:31; 19:5; 2 Kgs 21:6)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EZK-16-P2",
+      "is_poetry": false,
+      "analytical": "that you slaughtered my sons and gave them by causing them to-pass-through to them [the idols]?",
+      "literary": "that you slaughtered my children and handed them over, causing them to pass through the fire to those idols?",
+      "dynamic": "that you had to slaughter my own children and offer them up to the fire for those idols?",
+      "exegetical_note": "Heightens v. 20 with unambiguous sacrificial butcher-verb וַתִּשְׁחֲטִי (שָׁחַט H7819a, ‘slaughter’, used of temple victims) directed at בָּנָי (‘my sons/children’—note Swete LXX softens to τὰ τέκνα σου ‘your children’!). The technical Hiphil infinitive בְּהַעֲבִיר (עָבַר H5674, ‘causing to pass through [fire]’) invokes the forbidden Molech/Topheth rite condemned in Lev 18:21; Deut 18:10; 2 Kgs 23:10; Ezek 20:26, 31 (Swete LXX ἀποτροπιάζεσθαι ‘offer as an apotropaic sacrifice’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EZK-16-P2",
+      "is_poetry": false,
+      "analytical": "And in [addition to] all your abominations and your harlotries, you did not remember [the] days of your youth, when you were naked and bare, kicking [weltering] in your blood you were.",
+      "literary": "And amid all your abominations and your harlotries, you did not remember the days of your youth, when you were naked and bare, thrashing in your blood.",
+      "dynamic": "Through all your vile practices and acts of prostitution, you never once remembered the days of your youth, when you lay naked and bare, kicking helplessly in your own blood.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv reads archaic 2fs זכרתי (-tî), whereas Masoretic Qere (followed here) reads standard 2fs זָכַרְתְּ (‘you remembered’, זָכַר H2142; identical K/Q at v. 43). Note initial וְאֵת is preposition אֵת (‘with / alongside / in addition to’, H854; Swete LXX παρὰ πᾶσαν). Diagnoses covenant amnesia—failing to remember (לֹא זָכַרְתְּ) her rescue in vv. 6–7—which will stand in poignant contrast to Yahweh’s gracious remembering (וְזָכַרְתִּי אֲנִי) in v. 60. Swete LXX read closing הָיִית (‘you were’) as חָיִית (‘you lived’, ἔζησας)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EZK-16-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass after all your wickedness—woe, woe to you!—declaration of Lord YHWH,",
+      "literary": "And after all your wickedness—woe, woe to you! declares the Lord Yahweh—",
+      "dynamic": "And as if all that wickedness were not enough—woe, woe to you! declares Sovereign Yahweh—",
+      "exegetical_note": "Interrupts the historical indictment with a burst of grief and horror—the doubled exclamation אוֹי אוֹי לָךְ (‘woe, woe to you!’, H188, omitted in Swete LXX)—as the allegory pivots from religious syncretism (vv. 15–22) to shameless foreign political entanglements (vv. 23–34). Contains compound אֲדֹנָי יְהוִה (H136 + H3069)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EZK-16-P2",
+      "is_poetry": false,
+      "analytical": "that you built for yourself a vaulted-mound and made for yourself a lofty-shrine in every public-square.",
+      "literary": "you built for yourself a vaulted shrine and made yourself a lofty platform in every public square.",
+      "dynamic": "you built yourself a vaulted pagan shrine and erected a raised platform in every town square.",
+      "exegetical_note": "Pairs two architectural terms of illicit public cult sites: גֶּב (גַּב H1354, ‘vaulted mound / raised chamber’, where WLC marks n=1 on the Leningrad Codex segol vocalization גֶּב vs. גַּבֵּךְ in vv. 31, 39; Swete LXX interprets functionally as οἴκημα πορνικόν ‘brothel’) and BDB רָמָה I (‘lofty platform / high shrine’, H7413, occurring 5× OT—4× right here in ch. 16: vv. 24, 25, 31, 39, plus 1 Sam 22:6; Swete LXX ἔκθεμα ‘booth/display’) erected in every רְחוֹב (‘broad public square’, H7339)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EZK-16-P2",
+      "is_poetry": false,
+      "analytical": "At every head of [a] road you built your lofty-shrine, and you made-abominable your beauty, and you spread-wide your legs to every passerby, and you multiplied your harlotries.",
+      "literary": "At the head of every street you built your lofty platform and disgraced your beauty, spreading your legs to every passerby and multiplying your harlotries.",
+      "dynamic": "At the head of every busy road you constructed your shrine, defiled your beauty, offered your body to every passerby, and multiplied your acts of prostitution.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv reads singular תזנתך (‘your harlotry’), whereas Masoretic Qere (followed here) reads plural תַּזְנוּתָיִךְ (‘your harlotries’, H8457). Uses stark, unflinching prophetic shock-rhetoric: Piel וַתְּתַעֲבִי (תָּעַב H8581, ‘you made abominable/disgraced’ your beauty) and Piel וַתְּפַשְּׂקִי אֶת־רַגְלַיִךְ (‘you spread wide your legs/feet’, פָּשַׂק H6589, occurring strictly twice in the OT: Prov 13:3 of opening lips wide, and here; Swete LXX διήγαγες τὰ σκέλη σου) at every crossroads (רֹאשׁ דֶּרֶךְ, compare Gen 38:14, 21; Jer 3:2)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EZK-16-P2",
+      "is_poetry": false,
+      "analytical": "And you played-the-prostitute with [the] sons of Egypt, your neighbors, great of flesh, and you multiplied your harlotry to provoke me to-anger.",
+      "literary": "You also played the prostitute with the Egyptians, your lustful neighbors, great of flesh, multiplying your harlotry to provoke me to anger.",
+      "dynamic": "You prostituted yourself with the Egyptians, your lustful, virile neighbors, multiplying your unfaithfulness just to provoke me to anger.",
+      "exegetical_note": "Indicts Judah’s recurring diplomatic alliances with Egypt (compare Isa 30:1–5; Jer 2:18, 36; Ezek 17:15; 23:19–21). The striking construct phrase גִּדְלֵי בָשָׂר (‘great of flesh’, גָּדֵל H1432 + בָּשָׂר H1320; Swete LXX τοὺς μεγαλοσάρκους) combines political/military stature with blunt anatomical caricature (made explicit in 23:20) to satirize Judah’s infatuation with Egyptian power."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EZK-16-P2",
+      "is_poetry": false,
+      "analytical": "And behold, I stretched-out my hand against you and reduced your allotted-portion, and I gave you to [the] appetite [desire] of those hating you—[the] daughters of [the] Philistines, who were humiliated [ashamed] at your way of lewdness.",
+      "literary": "So I stretched out my hand against you and reduced your allotted portion, and handed you over to the greed of your enemies, the daughters of the Philistines, who were themselves shocked at your lewd conduct.",
+      "dynamic": "So I stretched out my hand against you, cut back your territory, and handed you over to the mercy of your enemies—the Philistine cities—who were themselves appalled by your shameless conduct.",
+      "exegetical_note": "Recalls past disciplinary losses—וָאֶגְרַע חֻקֵּךְ (‘I reduced your allotted portion/territory’, גָּרַע H1639 + חֹק H2706; Swete LXX ἐξαρῶ τὰ νόμιμά σου ‘I will remove your statutes’)—likely alluding to Philistine annexations of Judean Shephelah towns during Ahaz’s reign (2 Chr 28:18) or Sennacherib’s 701 BCE transfer of Judean territory to Philistine rulers. With biting irony, even pagan בְּנוֹת פְּלִשְׁתִּים (‘daughters [i.e., cities] of the Philistines’) were humiliated (Niphal הַנִּכְלָמוֹת, כָּלַם H3637) by Jerusalem’s זִמָּה (BDB זִמָּה I ‘lewdness/depravity’, H2154, 14× in Ezekiel out of 29× OT)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EZK-16-P2",
+      "is_poetry": false,
+      "analytical": "Yet you played-the-prostitute with [the] sons of Assyria, because of your not being-satisfied; yes, you played-the-prostitute with them, and still you were not satisfied.",
+      "literary": "You also played the prostitute with the Assyrians, because you were insatiable; yes, you played the prostitute with them, and still you were not satisfied.",
+      "dynamic": "Still unsatisfied, you prostituted yourself with the Assyrians; you threw yourself at them as well, and even then you could not get enough.",
+      "exegetical_note": "Traces Judah’s geopolitical vassalage to Assyria (especially under Ahaz and Manasseh, 2 Kgs 16:7–18; 21:1–9; compare Ezek 23:5–12), highlighting her insatiable appetite via cognate שָׂבְעָתֵךְ (‘your satiety’, H7654, 6× OT) and שָׂבָעַתְּ (‘you were satisfied’, H7646). Note Swete LXX curiously renders בְּנֵי אַשּׁוּר as τὰς θυγατέρας Ἀσσούρ (‘the daughters of Asshur’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EZK-16-P2",
+      "is_poetry": false,
+      "analytical": "And you multiplied your harlotry to a land of Canaan [trade], to Chaldea; and even with this you were not satisfied!",
+      "literary": "Then you multiplied your harlotry even further to a land of merchants, to Chaldea; and even with this you were not satisfied!",
+      "dynamic": "Then you carried your unfaithfulness all the way to Babylon, that land of merchants—and even with that you were not satisfied!",
+      "exegetical_note": "Completes the imperial triad (Egypt, Assyria, Babylon) with the evocative double-meaning phrase אֶל־אֶרֶץ כְּנַעַן כַּשְׂדִּימָה (‘to a land of Canaan/trade, toward Chaldea’, H3667 + H3778 with directional he). In Ezekiel and late Hebrew, כְּנַעַן doubles as ‘merchant/trade’ (explicitly glossed in 17:4 as אֶרֶץ כְּנַעַן עִיר רֹכְלִים ‘a land of trade, a city of merchants’; compare Zeph 1:11; Prov 31:24), characterizing Neo-Babylonia as a bustling commercial empire while linking Jerusalem’s end back to her ‘Canaanite’ beginnings in v. 3! Swete LXX reads πρὸς γῆν Χαλδαίων (‘to the land of the Chaldeans’), omitting כְּנַעַן and rendering תַּזְנוּתֵךְ as τὰς διαθήκας σου (‘your covenants/treaties’)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "EZK-16-P2",
+      "is_poetry": false,
+      "analytical": "How weak [sick] [is] your heart—declaration of Lord YHWH—in your doing all these things, [the] deed of an imperious woman-prostitute!",
+      "literary": "How feeble is your heart, declares the Lord Yahweh, that you do all these things, the deeds of a brazen, imperious prostitute!",
+      "dynamic": "How utterly weak your heart has grown, declares Sovereign Yahweh, to do all these things—acting like a shameless, brazen prostitute!",
+      "exegetical_note": "Exclaims over Jerusalem’s moral pathology using two rare terms: Qal passive participle אֲמֻלָה (אָמַל H535, ‘languishing/weak/feverish’; compare Akkadian amālu/emēlu ‘be sick’ or libbātu ‘passion/rage’) governing the rare feminine noun לִבָּתֵךְ (לִבָּה H3826, ‘heart’, occurring 7× OT and strictly once in Ezekiel; Swete LXX misread לִבָּתֵךְ as לְבִתֵּךְ ‘your daughter’, rendering τί διαθῶ τὴν θυγατέρα σου), and the OT hapax legomenon שַׁלָּטֶת (שַׁלֶּטֶת H7986, ‘imperious / domineering / brazen’, from root √šlṭ ‘have mastery’). Contains compound אֲדֹנָי יְהוִה (H136 + H3069)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "EZK-16-P2",
+      "is_poetry": false,
+      "analytical": "In your building your vaulted-mound at [the] head of every road, and your lofty-shrine you made in every public-square, yet you were not like the prostitute, in scorning hire [payment]!",
+      "literary": "Building your vaulted shrine at the head of every street and making your lofty platform in every public square—yet you were not even like a prostitute, for you scorned payment!",
+      "dynamic": "You built your vaulted shrine at the head of every road and erected your raised platform in every public square—yet you were not even like an ordinary prostitute, because you actually scorned taking payment!",
+      "exegetical_note": "Contains two Masoretic Ketiv/Qere pairs preserving archaic 2fs -tî in the Ketiv: (1) Ketiv עשיתי vs. Qere עָשִׂית (‘you made’, H6213); and (2) Ketiv הייתי vs. Qere הָיִית (‘you were’, H1961). Unveils a devastating ironic twist: unlike commercial prostitutes who ply their trade for survival wages (אֶתְנָן H868), Jerusalem scorned payment (Piel infinitive לְקַלֵּס, קָלַס H7046, occurring strictly 4× OT: 2 Kgs 2:23; Ezek 16:31; 22:5; Hab 1:10; Swete LXX omits negation לֹא and reads συνάγουσα μισθώματα ‘collecting wages’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "EZK-16-P2",
+      "is_poetry": false,
+      "analytical": "The adulterous wife! Instead-of her husband she takes strangers!",
+      "literary": "O adulterous wife, who takes in strangers instead of her husband!",
+      "dynamic": "What an adulterous wife—welcoming strangers in place of her own husband!",
+      "exegetical_note": "Interrupts with a stark exclamatory portrait: הָאִשָּׁה הַמְּנָאָפֶת (‘the adulterous wife’, Piel participle of נָאַף H5003) who takes זָרִים (‘strangers / foreign lovers’, BDB זוּר I H2114a; Swete LXX reads μισθώματα ‘wages’) תַּחַת אִישָׁהּ (‘instead of / while under the covenant authority of her husband’, compare Num 5:19–20, 29)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "EZK-16-P2",
+      "is_poetry": false,
+      "analytical": "To all prostitutes they give a fee [gift], yet you yourself gave your gifts to all your lovers and bribed them to come to you from-all-around for your harlotries.",
+      "literary": "Gifts are given to all prostitutes, but you gave your gifts to all your lovers, bribing them to come to you from every side for your harlotries!",
+      "dynamic": "Ordinarily, men pay fees to prostitutes—but you lavished gifts on all your lovers, bribing them to come to you from every direction for your illicit affairs!",
+      "exegetical_note": "Stacks three extraordinary lexical rarities to satirize Judah’s humiliating tribute payments to foreign powers (compare 2 Kgs 16:8; Hos 8:9): OT hapax legomenon נֵדֶה (H5078, ‘fee/gift’, Akkadian nidnu), OT hapax legomenon BDB נָדָן I (H5083, ‘gifts’, distinct from homograph נָדָן II H5084 ‘sheath’ in 1 Chr 21:27), and the ultra-rare verb וַתִּשְׁחֳדִי (שָׁחַד H7809, ‘bribe’, occurring strictly twice in the entire OT: Job 6:22 and right here in Ezek 16:33)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "EZK-16-P2",
+      "is_poetry": false,
+      "analytical": "So [the] opposite has been in you from [other] women in your harlotries—for after you none has-played-the-prostitute—and in your giving hire when hire was not given to you; thus you have become [the] opposite!",
+      "literary": "So you were the exact opposite of other women in your harlotries: no one solicited you to play the prostitute, and you gave payment while no payment was given to you—truly you were the opposite!",
+      "dynamic": "In your prostitution you were the complete opposite of every other woman: nobody chased after you, and instead of receiving a fee, you paid them! You turned everything completely upside down!",
+      "exegetical_note": "Frames the satire with the rare noun הֵפֶךְ (‘the reverse / opposite / perversity’, H2016; Swete LXX διεστραμμένον ‘perverted’), which occurs strictly twice in the entire OT—both right here in v. 34! The Pual perfect וְאַחֲרַיִךְ לֹא זוּנָּה (literally ‘and after you it has not been prostituted’, זָנָה H2181) states that no one pursued her first—she chased foreign empires and paid them tribute (אֶתְנָן, H868) for the privilege of servitude."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "EZK-16-P3",
+      "is_poetry": false,
+      "analytical": "Therefore, O prostitute, hear [the] word of YHWH!",
+      "literary": "Therefore, O prostitute, hear the word of Yahweh!",
+      "dynamic": "Therefore, you prostitute, listen to the word of Yahweh!",
+      "exegetical_note": "Delivers the terse five-word courtroom summons (לָכֵן זוֹנָה שִׁמְעִי דְּבַר־יְהוָה, H2181 + H3068; Swete LXX Διὰ τοῦτο, πόρνη, ἄκουε λόγον Κυρίου) launching the verdict section, followed immediately by a Masoretic petuchah for dramatic courtroom silence."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "EZK-16-P3",
+      "is_poetry": false,
+      "analytical": "Thus says Lord YHWH: Because your lust [effusion] was poured-out and your nakedness was uncovered in your harlotries with your lovers and with all [the] detestable-idols of your abominations, and according-to [the] blood of your sons whom you gave to them,",
+      "literary": "Thus says the Lord Yahweh: Because your lust was poured out and your nakedness was uncovered in your harlotries with your lovers, and with all your detestable, abominable idols, and because of the blood of your children whom you gave to them,",
+      "dynamic": "This is what Sovereign Yahweh says: Because you poured out your shameless lust and exposed your nakedness in your affairs with your lovers and with all your detestable, vile idols—and because of the blood of your own children whom you sacrificed to them—",
+      "exegetical_note": "Contains the famous lexical crux הִשָּׁפֵךְ נְחֻשְׁתֵּךְ (‘the pouring out of your lust/effusion’): BDB assigns נְחֻשְׁתֵּךְ here as the sole OT occurrence of homograph נְחֹשֶׁת II (H5178b, ‘lust / harlotry / effusion’, distinct from 139× of נְחֹשֶׁת I H5178a ‘copper/bronze’); comparative Semitists also link it to Akkadian nuḫšu (‘lavish abundance / wealth’ squandered on lovers, compare Swete LXX ἐξέχεας τὸν χαλκόν σου ‘you poured out your bronze/money’). Recaps all three indictments—foreign alliances, גִּלּוּלֵי תוֹעֲבוֹתַיִךְ (‘detestable idols of your abominations’, H1544 + H8441), and child-sacrifice bloodshed (דְמֵי בָנַיִךְ). Contains compound אֲדֹנָי יְהֹוִה (H136 + H3069)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "EZK-16-P3",
+      "is_poetry": false,
+      "analytical": "therefore behold, I [am] gathering all your lovers to whom you were-pleasing, and all whom you loved along-with all whom you hated; and I will gather them against you from-all-around, and I will uncover your nakedness to them, so-that they will see all your nakedness.",
+      "literary": "therefore see, I am gathering every lover to whom you brought delight—all whom you loved alongside all whom you hated. I will assemble them around you from every quarter and expose your nakedness before them, so that they may gaze on all your nakedness.",
+      "dynamic": "therefore watch: I am gathering all the lovers to whom you gave pleasure—every one you loved as well as every one you hated. I will assemble them against you from every direction and expose your nakedness right in front of them, so they will stare at all your shame.",
+      "exegetical_note": "Executes poetic justice (measure-for-measure lex talionis): the very nations Jerusalem courted (and later alienated—compare Zedekiah’s breach of loyalty to Babylon!) are summoned by Yahweh’s challenge formula (הִנְנִי מְקַבֵּץ) to turn upon her. Uses BDB עָרַב III (‘be sweet/pleasing’, H6149, occurring 7× OT and strictly once in Ezekiel, distinct from עָרַב I ‘mix’ [reflected in Swete LXX ἐπεμίγης ‘you mingled’] and עָרַב II ‘pledge’). Stripping her bare reverses her shameless self-exposure in v. 36 (compare Hos 2:5, 12; Nah 3:5)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "EZK-16-P3",
+      "is_poetry": false,
+      "analytical": "And I will judge you [with the] judgments of adulteresses and women-who-shed blood, and I will give you [over to] blood of fury and jealousy.",
+      "literary": "I will pass upon you the sentence of adulteresses and of women who shed blood, and I will bring upon you the blood of fury and jealousy.",
+      "dynamic": "I will pass on you the legal sentence reserved for adulteresses and murderers, bringing upon you bloodshed fueled by my wrath and fierce jealousy.",
+      "exegetical_note": "Applies the dual capital sentences of Torah—for adultery (Lev 20:10; Deut 22:22) and for shedding innocent blood (Gen 9:6; Num 35:30–33, specifically the child sacrifices of vv. 20–21)—before surrendering her to דַּם חֵמָה וְקִנְאָה (‘blood of fury and jealousy’, H1818 + H2534 + H7068; Swete LXX ἐν αἵματι θυμοῦ καὶ ζήλου), uniting Yahweh’s outraged covenant fidelity with lethal judgment."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "EZK-16-P3",
+      "is_poetry": false,
+      "analytical": "And I will give you into their hand, and they will tear-down your vaulted-mound and demolish your lofty-shrines; and they will strip you of your garments, and take [the] vessels [articles] of your splendor, and leave you naked and bare.",
+      "literary": "I will also hand you over to them, and they will tear down your vaulted shrine and demolish your lofty platforms; they will strip you of your clothing, take away your splendid jewelry, and leave you naked and bare.",
+      "dynamic": "I will hand you over to their power, and they will tear down your vaulted shrine and demolish your raised platforms. They will strip off your fine clothes, carry away your splendid jewelry, and leave you completely naked and bare.",
+      "exegetical_note": "Reverses vv. 10–13 and v. 24 point by point: Jerusalem’s shrines are demolished (הָרַס H2040 + נָתַץ H5422), her bridal garments stripped (Hiphil וְהִפְשִׁיטוּ, פָּשַׁט H6584), her royal jewels looted (כְּלֵי תִפְאַרְתֵּךְ, matching v. 17), and she is left back in the exact helpless state of vv. 7 and 22—עֵירֹם וְעֶרְיָה (‘naked and bare’, H5903 + H6181). Strongly echoed in the NT judgment of Babylon the harlot in Rev 17:16 (ἠρημωμένην ποιήσουσιν αὐτὴν καὶ γυμνήν … καὶ αὐτὴν κατακαύσουσιν ἐν πυρί)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "EZK-16-P3",
+      "is_poetry": false,
+      "analytical": "And they will bring-up against you an assembly, and they will stone you with stones and hack you to-pieces with their swords.",
+      "literary": "Then they will bring up a mob against you; they will stone you with stones and cut you to pieces with their swords.",
+      "dynamic": "They will summon a mob against you to stone you with rocks and hack you to pieces with their swords.",
+      "exegetical_note": "Blends the communal stoning penalty for adultery (קָהָל ‘assembly’, H6951 + רָגַם H7275, compare Deut 22:21–24) with military execution by sword—featuring the OT hapax legomenon Piel וּבִתְּקוּךְ (בָּתַק H1333, ‘hack/cut to pieces’; Swete LXX κατασφάξουσίν σε ‘they will slaughter you’)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "EZK-16-P3",
+      "is_poetry": false,
+      "analytical": "And they will burn your houses with fire and execute [do] acts-of-judgment upon you before [the] eyes of many women; and I will cause you to-cease from playing-the-prostitute, and also hire [payment] you will not give any-more.",
+      "literary": "They will put your houses to the torch and carry out sentences upon you in full view of many women; thus I will end your harlotry, and you will never again bestow payment on lovers.",
+      "dynamic": "They will set fire to your houses and carry out public judgments against you while many women look on. I will put a permanent stop to your prostitution, and you will never pay off lovers again.",
+      "exegetical_note": "Breaks through the bridal allegory to Jerusalem’s literal fiery ruin in 586 BCE—burning her houses (וְשָׂרְפוּ בָתַּיִךְ בָּאֵשׁ, compare 2 Kgs 25:9; Rev 17:16) and executing שְׁפָטִים (‘punitive acts of judgment’, H8201; compare 5:10, 15; 14:21) before ‘many women’ (representing the surrounding nations, vv. 46–57). Hiphil וְהִשְׁבַּתִּיךְ (שָׁבַת H7673, ‘cause to cease’) terminates both her idolatry and her humiliating tribute payments (אֶתְנַן, H868)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "EZK-16-P3",
+      "is_poetry": false,
+      "analytical": "So I will cause my fury to-rest upon you, and my jealousy will depart from you; and I will be-quiet and will not be-angry any-more.",
+      "literary": "Then I will settle my fury upon you, and my jealousy will turn away from you; I will be calm and will be angry no longer.",
+      "dynamic": "Then my fury against you will finally be spent, and my fierce jealousy will subside. I will grow calm and will not be angry with you anymore.",
+      "exegetical_note": "Echoes 5:13 almost verbatim via Hiphil וַהֲנִחֹתִי חֲמָתִי בָּךְ (‘I will cause my fury to rest / vent my fury upon you’, נוּחַ H5117 + חֵמָה H2534), followed by the departure of קִנְאָתִי (‘my jealousy’, H7068) and calm rest (שָׁקַט H8252). Rather than implying sudden leniency, the exhaustion of wrath clears the ground for the sobering comparison (vv. 44–58) and unexpected grace (vv. 60–63) to come."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "EZK-16-P3",
+      "is_poetry": false,
+      "analytical": "Because you did not remember [the] days of your youth, and you raged against me in all these things, therefore I also—behold!—have brought [given] your way upon [your] head—declaration of Lord YHWH. And have you not committed [done] this lewdness on-top-of all your abominations?",
+      "literary": "Because you did not remember the days of your youth, but enraged me with all these things, see—I have brought your conduct down upon your own head, declares the Lord Yahweh. Have you not added lewdness on top of all your other abominations?",
+      "dynamic": "Because you failed to remember the days of your youth and provoked me to anger with all these deeds, I am now bringing the full consequences of your conduct down upon your own head, declares Sovereign Yahweh. Have you not piled shameless depravity on top of all your other detestable practices?",
+      "exegetical_note": "Contains two Masoretic Ketiv/Qere pairs preserving archaic 2fs -tî in the Ketiv: (1) Ketiv זכרתי vs. Qere זָכַרְתְּ (‘you remembered’, H2142; identical to v. 22); and (2) Ketiv עשיתי vs. Qere עָשִׂית (‘you committed/did’, H6213). Features the ultra-rare exclamatory particle הֵא (‘behold! / see!’, H1887), occurring strictly twice in the entire Hebrew Bible (Gen 47:23 and right here in Ezek 16:43; Swete LXX ἰδού). The closing clause וְלֹא עָשִׂית אֶת־הַזִּמָּה עַל כָּל־תּוֹעֲבֹתָיִךְ is a grammatical crux: read either as an unmarked rhetorical question (‘Have you not committed lewdness on top of all your abominations?’, followed here, matching the parallel sense of Swete LXX καὶ οὕτως ἐποίησας ‘and thus you committed’) or as a result clause (‘so that you will not commit lewdness anymore’). Contains compound אֲדֹנָי יְהוִה (H136 + H3069)."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "EZK-16-P4",
+      "is_poetry": false,
+      "analytical": "Behold, everyone quoting-a-proverb will quote-a-proverb against you, saying, “Like her mother, [so is] her daughter!”",
+      "literary": "See, everyone who uses proverbs will quote this proverb against you: “Like her mother, so is her daughter!”",
+      "dynamic": "Everyone who likes to quote proverbs will turn this saying against you: “Her daughter takes right after her mother!”",
+      "exegetical_note": "Opens the ‘three sisters’ section (vv. 44–58) with cognate BDB מָשַׁל II (‘use a proverb’, H4911b, distinct from מָשַׁל I ‘be like’ and מָשַׁל III ‘rule’) citing the pithy two-word folk proverb כְּאִמָּה בִּתָּהּ (literally ‘like her mother, her daughter’, H517 + H1323; Swete LXX splits the proverb across the verse boundary: Καθὼς ἡ μήτηρ, [v. 44] / καὶ ἡ θυγάτηρ [v. 45])—looping straight back to Jerusalem’s ‘Hittite mother’ in v. 3."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "EZK-16-P4",
+      "is_poetry": false,
+      "analytical": "[The] daughter of your mother [are] you, loathing her husband and her sons; and [the] sister of your sisters [are] you, who loathed their husbands and their sons! Your mother [was] a Hittite and your father an Amorite.",
+      "literary": "You are indeed the daughter of your mother, who loathed her husband and her children; and you are the sister of your sisters, who loathed their husbands and their children. Your mother was a Hittite, and your father was an Amorite.",
+      "dynamic": "You are truly your mother’s daughter, who despised her husband and her children—and you are just like your sisters, who also despised their husbands and their children! Your mother was a Hittite, and your father was an Amorite.",
+      "exegetical_note": "Reprises the root of v. 5’s hapax גֹּעַל (‘loathing’) in finite and participial verb גָּעַל (‘abhor/loathe’, H1602, occurring 10× OT, twice right here in v. 45; Swete LXX ἀπωσαμένη ‘thrusting away’). Notice the poetic inversion of v. 3’s closing words: here ‘your mother a Hittite’ comes first (with plural 2fp suffixes אִמְּכֶן / וַאֲבִיכֶן encompassing all three sisters) to drive home the proverb of v. 44."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "EZK-16-P4",
+      "is_poetry": false,
+      "analytical": "And your older [greater] sister [is] Samaria, she and her daughters, who dwells on your left [north]; and your younger [smaller] sister, who dwells on your right [south], [is] Sodom and her daughters.",
+      "literary": "Your elder sister is Samaria, who lives with her daughters to the north of you; and your younger sister, who lives to the south of you, is Sodom with her daughters.",
+      "dynamic": "Your older sister is Samaria, living with her surrounding towns to the north of you; and your younger sister, living with her surrounding towns to the south of you, is Sodom.",
+      "exegetical_note": "Names the two notorious sisters using standard Hebrew eastward geographic orientation: standing in Jerusalem facing the rising sun, עַל־שְׂמֹאולֵךְ (‘on your left’, H8040) is north—Samaria (שֹׁמְרוֹן, H8111), capital of the larger Northern Kingdom destroyed in 722 BCE—while מִימִינֵךְ (‘on your right’, H3225) is south—Sodom (סְדֹם, H5467), the smaller Dead Sea city overthrown in Gen 19. In Hebrew urban idiom, ‘her daughters’ (בְּנוֹתֶיהָ) designates each metropolis’s dependent satellite towns and villages."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "EZK-16-P4",
+      "is_poetry": false,
+      "analytical": "Yet not [merely] in their ways did you walk, nor [only] according-to their abominations did you do; as [if that were] a mere trifle, you acted-more-corruptly than they in all your ways!",
+      "literary": "Yet you were not content merely to walk in their ways or to copy their abominations; as if that were a slight matter, you became even more corrupt than they in all your ways!",
+      "dynamic": "Yet you did not merely follow in their footsteps and imitate their detestable practices—as if that were far too small a thing, you surpassed them in corruption in everything you did!",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv reads archaic 2fs עשיתי (-tî), whereas Masoretic Qere (followed here) reads standard 2fs עָשִׂית (‘you acted/did’, H6213). Features the OT hapax legomenon קָט (H6985, ‘only / mere trifle’) paired with כִּמְעַט (‘as a little thing’, H4592; Swete LXX παρὰ μικρόν ‘within a little’) to underscore how swiftly and outrageously Jerusalem outstripped both Samaria and Sodom in depravity (Hiphil וַתַּשְׁחִתִי, שָׁחַת H7843)."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "EZK-16-P4",
+      "is_poetry": false,
+      "analytical": "[As] I live—declaration of Lord YHWH—Sodom your sister, she and her daughters, has certainly not done as you have done, you and your daughters!",
+      "literary": "As I live, declares the Lord Yahweh, your sister Sodom and her daughters have never done as you and your daughters have done!",
+      "dynamic": "By my own life, declares Sovereign Yahweh, your sister Sodom and her towns never did anything as wicked as you and your towns have done!",
+      "exegetical_note": "Seals the astonishing comparative verdict with Yahweh’s solemn self-oath חַי־אָנִי נְאֻם אֲדֹנָי יְהוִה (H2416 + H5002 + H136 + H3069) and emphatic oath-negation אִם (‘certainly not!’, H518). Compare Jesus’ sobering NT echo comparing unrepentant Capernaum unfavorably with Sodom in Matt 11:24 (γῇ Σοδόμων ἀνεκτότερον ἔσται ἐν ἡμέρᾳ κρίσεως ἢ σοί)."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "EZK-16-P4",
+      "is_poetry": false,
+      "analytical": "Behold, this was [the] iniquity of Sodom your sister: pride, satiety of bread, and untroubled ease belonged to her and to her daughters, yet [the] hand of [the] poor and needy she did not strengthen.",
+      "literary": "See, this was the guilt of your sister Sodom: she and her daughters lived in arrogance, sated with bread, and settled into complacent ease, yet she never upheld the hand of the afflicted and the destitute.",
+      "dynamic": "Now look at what the sin of your sister Sodom really was: she and her towns lived in arrogance, gorged on abundant food and lulled in untroubled ease, yet she refused to lift a hand for the poor and the destitute.",
+      "exegetical_note": "Delivers one of Scripture’s most celebrated diagnoses of social sin: עֲוֺן סְדֹם (‘the iniquity of Sodom’, H5771) is traced to גָּאוֹן (‘arrogance/pride’, H1347), the OT hapax legomenon שִׂבְעַת־לֶחֶם (‘satiety/excess of bread’, שִׂבְעָה H7653, distinct from שׇׂבְעָה H7654), and שַׁלְוַת הַשְׁקֵט (‘carefree, undisturbed ease’, שַׁלְוָה H7962 + Hiphil inf. abs. of שָׁקַט H8252), paired with callous refusal to strengthen the hand of the poor and needy (וְיַד־עָנִי וְאֶבְיוֹן לֹא הֶחֱזִיקָה, H6041 + H34 + H2388)—before v. 50 adds their crowning ‘abomination’."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "EZK-16-P4",
+      "is_poetry": false,
+      "analytical": "And they grew-haughty and committed [did] an abomination before me; so I removed them when [as] I saw [it].",
+      "literary": "They grew haughty and committed an abomination before me; therefore I swept them away when I saw it.",
+      "dynamic": "They grew arrogant and committed a detestable abomination right in my sight, so I swept them away as soon as I saw it.",
+      "exegetical_note": "Links Sodom’s haughtiness (גָּבַהּ H1361) directly to תוֹעֵבָה (‘an abomination’, H8441; Swete LXX plural ἀνομήματα)—uniting the social heartlessness of v. 49 with the predatory sexual violence of Gen 19:4–11 (compare Lev 18:22). The terse ending כַּאֲשֶׁר רָאִיתִי (‘when/as I saw [it]’, compare Gen 18:21 ‘I will go down to see’) signals swift divine inspection and removal (וָאָסִיר, סוּר H5493). A Masoretic setumah closes v. 50."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "EZK-16-P4",
+      "is_poetry": false,
+      "analytical": "And Samaria did not sin like half of your sins; rather, you multiplied your abominations more-than they, and you made your sisters appear-righteous by all your abominations that you have committed [done].",
+      "literary": "Samaria did not commit even half your sins; you have multiplied your abominations far more than they, and have made your sisters appear righteous by all the abominations you have committed.",
+      "dynamic": "Samaria did not commit even half the sins you have! You have piled up far more detestable deeds than both of them, making your sisters look righteous by comparison with all the vile things you have done.",
+      "exegetical_note": "Contains two Masoretic Ketiv/Qere pairs: (1) Ketiv singular אחותך (‘your sister’) vs. Masoretic Qere plural אֲחוֹתַיִךְ (‘your sisters’, אָחוֹת H269; supported by Swete LXX τὰς ἀδελφάς σου); and (2) Ketiv archaic 2fs עשיתי (-tî) vs. Qere עָשִׂית (‘you committed/did’, H6213). Uses declarative Piel וַתְּצַדְּקִי (צָדַק H6663, ‘you declared/made appear righteous’; Swete LXX ἐδικαίωσας)—compare Jer 3:11 (‘faithless Israel has shown herself more righteous than treacherous Judah’)."
+    },
+    {
+      "verse": 52,
+      "pericope_id": "EZK-16-P4",
+      "is_poetry": false,
+      "analytical": "You also, bear your disgrace—you who interceded [argued] for your sister! Because-of your sins in which you acted-more-abominably than they, they are-more-righteous than you! So you also, be-ashamed and bear your disgrace, in your making your sisters appear-righteous!",
+      "literary": "Bear your own disgrace, then, since you have argued a favorable verdict for your sisters! Because of your sins, in which you acted more abominably than they, they are more righteous than you. So be ashamed and bear your disgrace, for you have made your sisters look righteous!",
+      "dynamic": "So accept your own humiliation, since your behavior has practically pleaded the defense for your sisters! Your sins have been so much more revolting than theirs that they look innocent beside you. Hang your head in shame and carry your disgrace, for you have made your sisters look righteous!",
+      "exegetical_note": "Executes stinging forensic irony with Piel פִּלַּלְתְּ (פָּלַל H6419, ‘intervene / mediate / plead a judgment’, occurring 84× OT and strictly once in Ezekiel; Swete LXX paraphrases ἔφθειρας ‘you corrupted’): Jerusalem’s towering guilt unintentionally serves as defense counsel for Samaria and Sodom! Pairs the shame-vocabulary refrain of vv. 52, 54, 61, 63—כְּלִמָּה (‘disgrace/ignominy’, H3639, 13× in Ezekiel out of 30× OT) and בּוּשׁ (‘be ashamed’, H954). Note collective singular לַאֲחוֹתֵךְ in the first clause balanced by rare plural אַחְיוֹתֵךְ (‘your sisters’) at the close."
+    },
+    {
+      "verse": 53,
+      "pericope_id": "EZK-16-P4",
+      "is_poetry": false,
+      "analytical": "Yet I will restore their fortunes—[the] fortunes of Sodom and her daughters, and [the] fortunes of Samaria and her daughters—and [the] fortunes of your own captives in their midst,",
+      "literary": "Yet I will restore their fortunes—the fortunes of Sodom and her daughters, and the fortunes of Samaria and her daughters—and I will restore the fortunes of your own captives in their midst,",
+      "dynamic": "Yet I will restore their fortunes—the fortunes of Sodom and her towns, and the fortunes of Samaria and her towns—and I will bring back the fortunes of your own captives right in their midst,",
+      "exegetical_note": "Contains three Masoretic Ketiv/Qere pairs on the classic Hebrew restoration idiom שׁוּב שְׁבוּת (‘restore the fortunes / turn the captivity’, שׁוּב H7725 + שְׁבוּת H7622; Swete LXX ἀποστρέψω τὰς ἀποστροφάς): Ketiv reads שבית (3×: שבית, שבית, ושבית, reflecting šĕbît ‘captivity’) whereas Masoretic Qere (followed here) reads שְׁבוּת, שְׁבוּת, וּשְׁבוּת (‘fortunes/restoration’—note the opening שְׁבִיתְהֶן [H7622] retains the -ît spelling without Qere, and closing שְׁבִיתַיִךְ is the distinct noun H7628a ‘your captives’). Shockingly, Yahweh places Jerusalem’s own restoration on the same humbling footing as long-destroyed Sodom and Samaria!"
+    },
+    {
+      "verse": 54,
+      "pericope_id": "EZK-16-P4",
+      "is_poetry": false,
+      "analytical": "so-that you may bear your disgrace and be-humiliated because-of all that you have done, in your consoling them.",
+      "literary": "in order that you may bear your disgrace and be put to shame for all that you have done, becoming a consolation to them.",
+      "dynamic": "so that you will bear your disgrace and feel the full shame of everything you have done—providing them with bitter comfort.",
+      "exegetical_note": "Exposes the humbling psychology of v. 53: being restored alongside Sodom and Samaria strips away every shred of Jerusalem’s spiritual snobbery, turning her into a source of ironic comfort for her sisters (Piel infinitive בְּנַחֲמֵךְ אֹתָן ‘in your consoling them’, נָחַם H5162; Swete LXX reads ἐν τῷ παροργίσαι με ‘in provoking me to anger’). WLC marks a textual note (n=v) on וְנִכְלַמְתְּ indicating a vowel reading difference between the Leningrad Codex and BHS."
+    },
+    {
+      "verse": 55,
+      "pericope_id": "EZK-16-P4",
+      "is_poetry": false,
+      "analytical": "And your sisters—Sodom and her daughters will return to their former-state, and Samaria and her daughters will return to their former-state, and you and your daughters will return to your former-state.",
+      "literary": "And your sisters—Sodom and her daughters will return to their former state, Samaria and her daughters will return to their former state, and you and your daughters will return to your former state.",
+      "dynamic": "Your sisters Sodom and her towns will be restored to what they once were, Samaria and her towns will be restored to what they once were, and you and your towns will be restored to what you once were.",
+      "exegetical_note": "Repeats the rare noun קַדְמָה (‘former state / antiquity’, H6927, occurring strictly 6× OT—4× in Ezekiel: 3× right here and once at 36:11) three times to seal the startling equality of all three sisters in restoration. Textual witness: Swete LXX omits the middle clause וְשֹׁמְרוֹן וּבְנוֹתֶיהָ תָּשֹׁבְןָ לְקַדְמָתָן (‘and Samaria and her daughters will return to their former state’), a classic homoioteleuton caused by the scribe’s eye jumping from the first לְקַדְמָתָן to the second."
+    },
+    {
+      "verse": 56,
+      "pericope_id": "EZK-16-P4",
+      "is_poetry": false,
+      "analytical": "And was not Sodom your sister for a byword [report] in your mouth in [the] day of your pride,",
+      "literary": "Was not your sister Sodom a byword on your lips in the day of your pride,",
+      "dynamic": "Did you not sneer at your sister Sodom and toss her name around as a byword back in the days of your arrogance,",
+      "exegetical_note": "Turns the knife on Jerusalem’s former self-righteousness with rhetorical וְלוֹא (‘and was not …?’, plene spelling): Sodom had been a smug לִשְׁמוּעָה בְּפִיךְ (‘a report/byword in your mouth’, שְׁמוּעָה H8052 + פֶּה H6310) during בְּיוֹם גְּאוֹנָיִךְ (‘the day of your pride’, plural intensive of גָּאוֹן H1347, echoing Sodom’s own sin in v. 49!)."
+    },
+    {
+      "verse": 57,
+      "pericope_id": "EZK-16-P4",
+      "is_poetry": false,
+      "analytical": "before your wickedness was-uncovered, as [at the] time of [the] reproach of [the] daughters of Aram and all around her, [and the] daughters of [the] Philistines, who despise you from-all-around?",
+      "literary": "before your own wickedness was laid bare? Now you have become an object of scorn to the daughters of Aram and all her neighbors, and to the daughters of the Philistines—those who despise you on every side.",
+      "dynamic": "before your own wickedness was exposed? Now you yourself have become an object of mockery to the cities of Aram and all her neighbors, and to the Philistine cities that treat you with contempt on every side.",
+      "exegetical_note": "Contrasts Jerusalem’s smug past with her present humiliation before surrounding neighbors. MT reads בְּנוֹת־אֲרָם (‘daughters of Aram/Syria’, H758, supported by Swete LXX θυγατέρων Συρίας; some medieval Hebrew manuscripts and the Syriac Peshitta read the graphically close variant אֱדוֹם ‘Edom’, fitting Judean hostility with Edom in 25:12–14 and 35:1–15). Closes with the Ezekiel-exclusive participle הַשָּׁאטוֹת (BDB שׁוּט II H7590, ‘treat with despite/contempt’, occurring strictly 3× in the entire OT—all 3 in Ezekiel: 16:57; 28:24, 26; Swete LXX paraphrases τῶν περιεχουσῶν ‘who surround’)."
+    },
+    {
+      "verse": 58,
+      "pericope_id": "EZK-16-P4",
+      "is_poetry": false,
+      "analytical": "Your lewdness and your abominations—you yourself have borne them—declaration of YHWH.",
+      "literary": "You must bear the penalty of your lewdness and your abominations, declares Yahweh.",
+      "dynamic": "You are now bearing the full weight of your depravity and your detestable deeds, declares Yahweh.",
+      "exegetical_note": "Emphatically fronts the twin indictment nouns (זִמָּתֵךְ וְאֶת־תּוֹעֲבוֹתַיִךְ, H2154 + H8441) before emphatic pronoun אַתְּ נְשָׂאתִים (‘you yourself have borne them’, נָשָׂא H5375—combining guilt and its consequences). Closes with the rare shorter formula נְאֻם יְהוָה (H3068) and a Masoretic setumah before the climactic covenant finale (vv. 59–63)."
+    },
+    {
+      "verse": 59,
+      "pericope_id": "EZK-16-P5",
+      "is_poetry": false,
+      "analytical": "For thus says Lord YHWH: And I will deal [do] with you just-as you have done, who despised an oath to break a covenant.",
+      "literary": "For thus says the Lord Yahweh: I will deal with you just as you have done, you who despised the oath by breaking the covenant.",
+      "dynamic": "For this is what Sovereign Yahweh says: I will deal with you exactly as you deserve, because you despised your solemn oath and broke the covenant.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv reads 2fs ועשית (‘and you have done’), whereas Masoretic Qere (followed here and confirmed by Swete LXX καὶ ποιήσω) reads 1cs וְעָשִׂיתִי (‘and I will do / deal with you’, עָשָׂה H6213). Recalls Jerusalem’s marriage-covenant oath of v. 8—now broken through contempt (בָּזִית אָלָה לְהָפֵר בְּרִית, בָּזָה H959 + אָלָה H423 + Hiphil of BDB פָּרַר I H6565a ‘break/nullify’ + בְּרִית H1285, anticipating Zedekiah’s broken treaty-oath in 17:16–19). Contains compound אֲדֹנָי יְהוִה (H136 + H3069)."
+    },
+    {
+      "verse": 60,
+      "pericope_id": "EZK-16-P5",
+      "is_poetry": false,
+      "analytical": "Yet I myself will remember my covenant with you in [the] days of your youth, and I will raise-up [establish] for you an everlasting covenant.",
+      "literary": "Yet I myself will call to mind my covenant with you from the days of your youth, and confirm for you an everlasting covenant.",
+      "dynamic": "Yet I myself will remember the covenant I forged with you back in your youth, and I will establish an enduring covenant with you.",
+      "exegetical_note": "Delivers one of the most breathtaking theological pivots in the Hebrew Bible: emphatic וְזָכַרְתִּי אֲנִי (‘Yet I myself will remember!’, H2142 + H589) directly reverses Jerusalem’s forgetfulness in vv. 22 and 43! Yahweh unilaterally transforms the shattered youth-covenant into a permanent בְּרִית עוֹלָם (‘everlasting covenant’, H1285 + H5769; Swete LXX διαθήκην αἰώνιον; compare Gen 9:16; 17:7; Isa 55:3; Jer 32:40; Ezek 37:26; Heb 13:20)."
+    },
+    {
+      "verse": 61,
+      "pericope_id": "EZK-16-P5",
+      "is_poetry": false,
+      "analytical": "Then you will remember your ways and be-humiliated when you receive your sisters—those older [greater] than you along-with those younger [smaller] than you—and I will give them to you as daughters, though not from [on account of] your covenant.",
+      "literary": "Then you will remember your ways and be ashamed when you receive your sisters, both the elder and the younger; and I will give them to you as daughters, though not on account of your covenant.",
+      "dynamic": "Then you will remember your past behavior and be deeply humbled when you welcome your older and younger sisters back—and I will give them to you as daughters, not because of any covenant you kept.",
+      "exegetical_note": "Portrays healed, humbled Zion receiving both Samaria (‘the elder’) and Sodom (‘the younger’, v. 46) as her own ‘daughters’ (לְבָנוֹת, H1323—Swete LXX misread לְבָנוֹת ‘as daughters’ as infinitive לִבְנוֹת ‘for building’, rendering εἰς οἰκοδομήν!). Crucially, the closing negation וְלֹא מִבְּרִיתֵךְ (‘and not from/by virtue of your covenant’) underscores that this astonishing reconciliation flows strictly from Yahweh’s new everlasting covenant (v. 60), never from Jerusalem’s forfeited claims."
+    },
+    {
+      "verse": 62,
+      "pericope_id": "EZK-16-P5",
+      "is_poetry": false,
+      "analytical": "And I myself will establish my covenant with you, and you will know that I [am] YHWH,",
+      "literary": "I myself will establish my covenant with you, and you will know that I am Yahweh,",
+      "dynamic": "I myself will establish my covenant with you, and then you will know that I am Yahweh,",
+      "exegetical_note": "Doubles down on sovereign unilateral grace with emphatic Hiphil וַהֲקִימוֹתִי אֲנִי (‘I myself will establish/confirm’, קוּם H6965b + אֲנִי H589), culminating in the feminine singular recognition formula וְיָדַעַתְּ כִּי־אֲנִי יְהוָה (H3045 + H3068)—here triggered not by destruction, as in earlier oracles, but by unmerited covenant mercy!"
+    },
+    {
+      "verse": 63,
+      "pericope_id": "EZK-16-P5",
+      "is_poetry": false,
+      "analytical": "so-that you may remember and be-ashamed, and there will never again be for you an opening of [the] mouth because-of your disgrace, when I make-atonement for you for all that you have done—declaration of Lord YHWH.’”",
+      "literary": "so that you may call it all to mind and be ashamed, never again opening your mouth for your disgrace, once I make atonement for you for everything you have done, declares the Lord Yahweh.’”",
+      "dynamic": "so that you will remember everything, feel deep shame, and never open your mouth to boast again because of your past disgrace, once I have forgiven and atoned for all that you have done, declares Sovereign Yahweh.’”",
+      "exegetical_note": "Brings ch. 16 to an awe-filled gospel crescendo: forgiven grace produces humble, self-silencing awe rather than pride! Features the Ezekiel-exclusive noun פִּתְחוֹן (‘opening’, H6610, occurring strictly twice in the entire OT—both in Ezekiel: here in פִּתְחוֹן פֶּה ‘opening of the mouth’ of humbled silence, and in 29:21 of restored prophetic boldness; compare Paul’s verdict in Rom 3:19 ἵνα πᾶν στόμα φραγῇ ‘so that every mouth may be silenced’). The Piel infinitive בְּכַפְּרִי־לָךְ (כָּפַר H3722a, ‘when I make atonement/cover over for you’; Swete LXX ἐν τῷ ἐξιλάσκεσθαί μέ σοι) uniquely makes Yahweh himself—rather than any human priest or sacrifice—the sole agent of Jerusalem’s cleansing! Contains compound אֲדֹנָי יְהוִה (H136 + H3069) and closes with a Masoretic setumah."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "book_code": "EZK",
+  "book_name": "Ezekiel",
+  "chapter": 15,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EZK-15-P1",
+      "title": "Parable of the Useless Vine Wood",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "EZK-15-P2",
+      "title": "Jerusalem Given Over to the Fire",
+      "start_verse": 6,
+      "end_verse": 8
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EZK-15-P1",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to me, saying:",
+      "literary": "And the word of Yahweh came to me, saying:",
+      "dynamic": "The word of Yahweh came to me:",
+      "exegetical_note": "Standard Ezekielian word-event formula וַיְהִי דְבַר־יְהוָה אֵלַי לֵאמֹר (H1697 + H3068; Swete LXX Καὶ ἐγένετο λόγος Κυρίου πρὸς μὲ λέγων), introducing a brief, biting wisdom-parable (vv. 1–8) that subverts Israel’s cherished national emblem of the vine (Ps 80:9–17; Isa 5:1–7; Jer 2:21)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EZK-15-P1",
+      "is_poetry": false,
+      "analytical": "“Son of man, how [what] is [the] wood of the vine [better] than any wood—the vine-branch that has been among [the] trees of the forest?",
+      "literary": "“Son of man, how is the wood of the vine better than any other wood—the vine branch that grows among the trees of the forest?",
+      "dynamic": "“Mortal, how is the wood of a grapevine any better than the wood of any other branch among the trees of the forest?",
+      "exegetical_note": "Opens with a piercing rhetorical question using comparative מִן (מַה־יִּהְיֶה עֵץ־הַגֶּפֶן מִכָּל־עֵץ, ‘how is the wood of the vine superior to any other wood?’, גֶּפֶן H1612 + עֵץ H6086). Appositional הַזְּמוֹרָה (‘the vine-branch / shoot’, H2156, occurring strictly 5× OT: Num 13:23; Isa 17:10; Ezek 8:17; 15:2; Nah 2:3; omitted in Swete LXX) focuses attention squarely on the gnarled, crooked wood of a vine stripped of fruit: if a grapevine produces no grapes, its timber cannot rival forest trees like cedar or oak."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EZK-15-P1",
+      "is_poetry": false,
+      "analytical": "Is wood taken from it to make into any-work, or do they take from it a peg to hang upon it any vessel?",
+      "literary": "Is wood taken from it to make anything useful? Or do people make a peg from it on which to hang any vessel?",
+      "dynamic": "Can anyone take wood from a vine to craft anything useful? Can they even whittle a peg from it to hang a household utensil on?",
+      "exegetical_note": "Presses the practical absurdity with two rhetorical questions (הֲ ... אִם): neither structural carpentry (לַעֲשׂוֹת לִמְלָאכָה, ‘to fashion into any crafted work’, H4399) nor even a simple wall-peg (יָתֵד, H3489, sole occurrence in Ezekiel; compare Isa 22:23–25; Swete LXX πάσσαλον) can be carved from crooked, fibrous vine wood. Note that WLC’s automated morphology tags מִמֶּנּוּ here as 1cp (‘from us’), but the homographic form is unambiguously 3ms (‘from it’, referring to masculine עֵץ־הַגֶּפֶן, confirmed by עָלָיו ‘upon it’ and Swete LXX ἐξ αὐτῆς)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EZK-15-P1",
+      "is_poetry": false,
+      "analytical": "Behold, to the fire it is-given for fuel [devouring]: its two ends the fire has devoured, and its middle has been-charred! Is it fit for any-work?",
+      "literary": "Look, it is fed to the flames for fuel; fire has consumed both its ends, and its middle is charred! Is it suited for any craft?",
+      "dynamic": "Look, it is only fit to be thrown into the fire as fuel! Once the flames have burned away both ends and charred the middle, can it possibly be useful for anything?",
+      "exegetical_note": "Escalates the parable from natural uselessness to active burning: the vine wood is handed over לָאֵשׁ ... לְאָכְלָה (‘to the fire for fuel/devouring’, אׇכְלָה H402, occurring 10× in Ezekiel out of 18× OT). Niphal נָחָר (BDB חָרַר I H2787, ‘be scorched/charred’, 4× in Ezekiel out of 11× OT) depicts the blackened core, while interrogative הֲיִצְלַח (BDB צָלַח II H6743b, ‘be fit/useful/prosper’, distinct from homograph צָלַח I H6743a ‘rush’) invites an emphatic ‘no!’ Curiously, Swete LXX paraphrases שְׁנֵי קְצוֹתָיו (‘its two ends’) as τὴν κατ᾽ ἐνιαυτὸν κάθαρσιν (‘its annual pruning’). Compare Jesus’ NT appropriation of burning fruitless vine branches in John 15:6 (ὡς τὸ κλῆμα … εἰς τὸ πῦρ βάλλουσιν, καὶ καίεται)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EZK-15-P1",
+      "is_poetry": false,
+      "analytical": "Behold, while it was intact [whole], it could not be-made into any-work; how-much-less when fire has devoured it and it has been-charred, can it still be-made into any-work?",
+      "literary": "See, when it was intact, it could not be fashioned into any craft; how much less, once flames have consumed it and charred it, can it ever be shaped into anything useful!",
+      "dynamic": "If it was completely useless even when it was whole, how much less can it ever be made into anything useful after fire has burned and charred it!",
+      "exegetical_note": "Clinches the a fortiori logic (אַף כִּי, ‘how much less!’, H637 + H3588, mirroring 14:21): even when תָמִים (‘intact/unblemished’, H8549; Swete LXX ὁλοκλήρου)—before the 597 BCE deportation scorched Judah’s ‘ends’ (the Northern Kingdom and the first Judean exiles)—Jerusalem had no intrinsic timber value apart from bearing covenant fruit; now half-charred, it is beyond repair. A Masoretic setumah closes the parable before its direct application in v. 6."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EZK-15-P2",
+      "is_poetry": false,
+      "analytical": "Therefore, thus says Lord YHWH: Just-as [the] wood of the vine among [the] wood [trees] of the forest, which I have handed-over to the fire for consuming [fuel], so I have given [the] inhabitants of Jerusalem.",
+      "literary": "Therefore, thus says the Lord Yahweh: Just as the wood of the vine among the trees of the forest, which I have handed over to the flames for fuel, so have I handed over the inhabitants of Jerusalem.",
+      "dynamic": "Therefore, this is what Sovereign Yahweh says: Just as I have handed over the wood of the vine among the forest trees to be burned as fuel in the fire, so I have handed over the inhabitants of Jerusalem.",
+      "exegetical_note": "Decodes the parable bluntly with correlative כַּאֲשֶׁר ... כֵּן (‘just as … so’) and doubled Qatal נְתַתִּיו ... נָתַתִּי (‘which I have given … so have I given’, נָתַן H5414)—using the prophetic perfect to treat the surrender of יֹשְׁבֵי יְרוּשָׁלִָם (‘the inhabitants of Jerusalem’, H3427 + H3389) to Nebuchadnezzar’s flames as an already sealed decree. Contains compound אֲדֹנָי יְהוִה (H136 + H3069; Swete LXX adds imperative εἰπόν ‘say’ after διὰ τοῦτο)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EZK-15-P2",
+      "is_poetry": false,
+      "analytical": "And I will set my face against them: from the fire they have come-out, yet the fire will devour them! And you will know that I [am] YHWH, when I set my face against them.",
+      "literary": "I will set my face against them: though they have stepped out of the fire, the fire will still consume them! And you will know that I am Yahweh when I set my face against them.",
+      "dynamic": "I will set my face against them. They may have escaped from one fire, yet the fire will consume them all the same! Then you will know that I am Yahweh when I turn my face against them.",
+      "exegetical_note": "Frames the verse in a chilling inclusio of Levitical judgment—וְנָתַתִּי אֶת־פָּנַי בָּהֶם (‘I will set my face against them’) and בְּשׂוּמִי אֶת־פָּנַי בָּהֶם (‘when I set my face against them’, compare 14:8; Lev 17:10; 20:3). The stark proverb-like core מֵהָאֵשׁ יָצָאוּ וְהָאֵשׁ תֹּאכְלֵם (‘from the fire they have come out, yet the fire will devour them’, Swete LXX future ἐξελεύσονται) shatters the false confidence of Jerusalem’s remnant who survived the 597 BCE crisis (the first ‘fire’) only to face total conflagration in 586 BCE. Contains the recognition formula (H3068; Swete LXX 3rd person ἐπιγνώσονται)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EZK-15-P2",
+      "is_poetry": false,
+      "analytical": "And I will make [give] the land a desolation, because they have acted-unfaithfully [with] treachery—declaration of Lord YHWH.”",
+      "literary": "And I will turn the land into a desolation, because they have broken faith in treachery, declares the Lord Yahweh.”",
+      "dynamic": "I will turn the land into a barren wasteland, because they have committed blatant treachery against me, declares Sovereign Yahweh.”",
+      "exegetical_note": "Pronounces the final verdict of שְׁמָמָה (‘desolation/wasteland’, H8077; Swete LXX εἰς ἀφανισμόν) grounded in the priestly covenant-treachery cognate יַעַן מָעֲלוּ מַעַל (מָעַל H4603 + BDB מַעַל I H4604, linking directly back to 14:13 and Lev 26:40). Contains compound אֲדֹנָי יְהוִה (H136 + H3069) and closes with a Masoretic petuchah before the monumental Jerusalem allegory of ch. 16."
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 59,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-59-P1",
+      "title": "Deliver Me From Bloodthirsty Ambushers",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "PSA-59-P2",
+      "title": "Prowling Like Dogs by Night, Yet God Is My Stronghold",
+      "start_verse": 7,
+      "end_verse": 11
+    },
+    {
+      "id": "PSA-59-P3",
+      "title": "Scatter Them by Your Might That All Earth May Know Your Rule",
+      "start_verse": 12,
+      "end_verse": 16
+    },
+    {
+      "id": "PSA-59-P4",
+      "title": "Singing at Dawn to God My Fortress and Steadfast Love",
+      "start_verse": 17,
+      "end_verse": 18
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-59-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster], “Do Not Destroy.” Of David. A Miktam, when Saul sent and they watched the house to put him to death.",
+      "literary": "For the choirmaster, to the tune of “Do Not Destroy.” A Miktam of David, when Saul sent men to watch the house in order to kill him.",
+      "dynamic": "For the choir director, to the tune of “Do Not Destroy.” A Miktam of David, written when Saul sent men to stake out his house and kill him.",
+      "exegetical_note": "Masoretic paragraph start; MT 59:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 59:2–18 = EV 59:1–17; Swete 58:1–18 aligns 1:1 with MT). Fourth of the five Davidic מִכְתָּם (H4387) psalms (Ps 56–60) and third sharing the melodic rubric אַל־תַּשְׁחֵת (‘Do Not Destroy,’ H516; cf. Ps 57:1; 58:1; 75:1). Contains 3 occurrences of יְהוָה (vv. 4, 6, 9), 1 occurrence of אֲדֹנָי (v. 12), 2 occurrences of סֶלָה (vv. 6, 14), and 2 Masoretic Ketiv/Qere pairs (vv. 11, 16). The historical setting recalls 1 Sam 19:11, when Saul’s emissaries surrounded David’s house overnight and Michal lowered him through the window. Swete 58:1: Εἰς τὸ τέλος· μὴ διαφθείρῃς· τῷ Δαυεὶδ εἰς στηλογραφίαν, ὁπότε ἀπέστειλεν Σαοὺλ καὶ ἐφύλαξεν τὸν οἶκον αὐτοῦ τοῦ θανατῶσαι αὐτόν."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-59-P1",
+      "is_poetry": true,
+      "analytical": "Deliver me from my enemies, my God;\nfrom those-rising-up-against me set me on-high.",
+      "literary": "Deliver me from my foes, my God;\nlift me to high ground above those rising against me.",
+      "dynamic": "Rescue me from my enemies, my God;\nlift me safely out of reach of those who attack me.",
+      "exegetical_note": "MT 59:2 [EV 59:1]; Swete 58:2 (Ἐξελοῦ με ἐκ τῶν ἐχθρῶν μου, ὁ θεός, καὶ ἐκ τῶν ἐπανιστανομένων ἐπ᾽ ἐμὲ λύτρωσαί με.). With Masoretic paseq in WLC. Hiphil imperative הַצִּילֵנִי (נָצַל, ‘deliver, snatch away,’ H5337) pairs with Piel תְּשַׂגְּבֵנִי (שָׂגַב, ‘set securely on high,’ H7682—anticipating its cognate noun מִשְׂגָּב ‘stronghold’ in vv. 10, 17, 18). Hithpolel participle מִתְקוֹמְמַי (‘those rising up against me,’ קוּם H6965) depicts aggressive assailants."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-59-P1",
+      "is_poetry": true,
+      "analytical": "Deliver me from workers of iniquity,\nand from men of bloods [bloodshed] save me.",
+      "literary": "Pull me free from those who work malice,\nand rescue me from men steeped in blood.",
+      "dynamic": "Rescue me from those who practice evil,\nand save me from murderous enemies.",
+      "exegetical_note": "MT 59:3 [EV 59:2]; Swete 58:3 (ῥῦσαί με ἐκ τῶν ἐργαζομένων τὴν ἀνομίαν, καὶ ἐξ ἀνδρῶν αἱμάτων σῶσόν με.). Repeats הַצִּילֵנִי (‘deliver me’) from v. 2 in chiasm with Hiphil imperative הוֹשִׁיעֵנִי (‘save me,’ יָשַׁע H3467), framing the Psalter’s standard pair פֹּעֲלֵי אָוֶן (‘workers of iniquity,’ H6466 + H205) and אַנְשֵׁי דָמִים (‘men of bloodshed,’ H376 + H1818; cf. Ps 55:24)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-59-P1",
+      "is_poetry": true,
+      "analytical": "For behold, they have lain-in-wait for my life [soul];\nfierce-ones band-together against me—\nnot [for] my transgression and not [for] my sin, YHWH.",
+      "literary": "Look how they crouch in ambush for my life;\nruthless men gather against me—\nwithout rebellion or sin on my part, Yahweh.",
+      "dynamic": "Look—they are lying in ambush to take my life;\nviolent men band together against me,\nthrough no rebellion or sin of mine, Yahweh.",
+      "exegetical_note": "MT 59:4 [EV 59:3]; Swete 58:4 (ὅτι ἰδοὺ ἐθήρευσαν τὴν ψυχήν μου, ἐπέθεντο ἐπ᾽ ἐμὲ κραταιοί· οὔτε ἡ ἀνομία μου οὔτε ἡ ἁμαρτία μου, Κύριε.). 1st of 3× H3068 (יְהוָה) in ch. 59. Verb אָרְבוּ (אָרַב, ‘lie in ambush,’ H693) pairs with יָגוּרוּ from BDB גּוּר II (‘stir up strife, band together in hostility,’ H1481; cf. Ps 56:7—distinct from גּוּר III ‘dread’ mis-glossed in OSHB; Swete ἐπέθεντο ‘set upon me’), highlighting the speaker’s innocence of פֶּשַׁע (‘transgression/rebellion,’ H6588) and חַטָּאת (‘sin,’ H2403) toward his attackers."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-59-P1",
+      "is_poetry": true,
+      "analytical": "Without guilt [of mine] they run and ready-themselves;\nawake to meet me and see!",
+      "literary": "For no fault of mine they rush to take their stand;\narouse yourself, come to meet me, and see!",
+      "dynamic": "Though I have done nothing wrong, they sprint into position to strike;\nrouse yourself, come to my side, and look!",
+      "exegetical_note": "MT 59:5 [EV 59:4]; Swete 58:5 (ἄνευ ἀνομίας ἔδραμον καὶ κατεύθυνα· ἐξεγέρθητι εἰς συνάντησίν μου καὶ ἴδε,). Prepositional phrase בְּלִי־עָוֺן (‘without guilt/iniquity’ on my part, H1097 + H5771) completes the protestation of v. 4, contrasting the enemies’ swift mobilization (יְרוּצוּן וְיִכּוֹנָנוּ, Qal רוּץ with paragogic nun + Hithpolel כּוּן ‘station/ready themselves,’ H3559; Swete 1cs κατεύθυνα ‘I directed’) with the urgent summons עוּרָה לִקְרָאתִי וּרְאֵה (‘awake to meet me and see!’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-59-P1",
+      "is_poetry": true,
+      "analytical": "And you, YHWH God of Hosts, God of Israel,\nawake to visit [call-to-account] all the nations;\ndo not show-favor-to any wicked traitors.\nSelah",
+      "literary": "You, Yahweh God of Hosts, God of Israel,\narouse yourself to call all the nations to account;\nspare none who practice wicked treachery.\nSelah",
+      "dynamic": "You, Yahweh, God of Hosts, God of Israel,\nrise up to hold all the nations accountable;\nshow no mercy to any treacherous schemers.\nSelah",
+      "exegetical_note": "MT 59:6 [EV 59:5]; Swete 58:6 (καὶ σύ, Κύριε ὁ θεὸς τῶν δυνάμεων, ὁ θεὸς Ἰσραήλ, πρόσχες τοῦ ἐπισκέψασθαι πάντα τὰ ἔθνη, μὴ οἰκτειρήσῃς πάντας τοὺς ἐργαζομένους τὴν ἀνομίαν. διάψαλμα.). 2nd of 3× H3068 (יְהוָה) and 1st of 2× סֶלָה (H5542) in ch. 59, with Masoretic paseq in WLC. Employs the hallmark Elohistic-Psalter title יְהוָה־אֱלֹהִים צְבָאוֹת (‘Yahweh God of Hosts,’ retaining absolute אֱלֹהִים before צְבָאוֹת rather than construct אֱלֹהֵי; cf. Ps 80:5, 20; 84:9) coupled with אֱלֹהֵי יִשְׂרָאֵל (‘God of Israel’). Broadens the personal crisis to universal divine judgment: Hiphil imperative הָקִיצָה (קוּץ, ‘awake, stir up,’ H6974) לִפְקֹד (‘to visit / call to account,’ H6485) כָּל־הַגּוֹיִם (‘all the nations’) and all בֹּגְדֵי אָוֶן (‘wicked traitors / treacherous evildoers,’ בָּגַד H898 + H205)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-59-P2",
+      "is_poetry": true,
+      "analytical": "They return at the evening;\nthey growl like the dog and go-around [the] city.",
+      "literary": "They drift back with the evening,\ngrowling like dogs as they circle the city.",
+      "dynamic": "Every evening they come back again,\nsnarling like stray dogs as they prowl through the city.",
+      "exegetical_note": "MT 59:7 [EV 59:6]; Swete 58:7 (ἐπιστρέψουσιν εἰς ἑσπέραν καὶ λιμώξουσιν ὡς κύων, καὶ κυκλώσουσιν πόλιν.). First occurrence of the psalm’s eerie nocturnal refrain (reappearing in v. 15). Compares the stalking foes to scavenging street dogs (כַכָּלֶב, collective ‘like dogs,’ H3611) that howl/snarl (יֶהֱמוּ, הָמָה H1993; note Swete λιμώξουσιν ‘will go hungry’) and prowl around (Poel יְסוֹבְבוּ, H5437) the city after nightfall."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-59-P2",
+      "is_poetry": true,
+      "analytical": "Behold, they belch-forth with their mouth;\nswords [are] on their lips,\n[saying,] “For who [is] listening?”",
+      "literary": "Hear the venom gushing from their mouths!\nBlades lie along their lips,\nas they scoff, “Who is there to listen?”",
+      "dynamic": "Listen to the venom pouring from their mouths!\nTheir lips are armed with swords,\nas they sneer, “Who is going to hear us?”",
+      "exegetical_note": "MT 59:8 [EV 59:7]; Swete 58:8 (ἰδοὺ ἀποφθέγξονται ἐν τῷ στόματι αὐτῶν, καὶ ῥομφαία ἐν τοῖς χείλεσιν αὐτῶν· ὅτι τίς ἤκουσεν;). With Masoretic paseq in WLC. Hiphil יַבִּיעוּן (נָבַע, ‘pour forth, gush, belch out’ malicious talk, H5042, with paragogic nun; cf. Ps 94:4) leads into the stark metaphor חֲרָבוֹת בְּשִׂפְתוֹתֵיהֶם (‘swords are on their lips,’ cf. Ps 55:22; 57:5) and their cynical dismissal of divine accountability: כִּי־מִי שֹׁמֵעַ (‘For who is listening?’ cf. Ps 10:11; 94:7)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-59-P2",
+      "is_poetry": true,
+      "analytical": "But you, YHWH, laugh at them;\nyou mock at all [the] nations.",
+      "literary": "Yet you, Yahweh, laugh them to scorn;\nyou deride all the nations.",
+      "dynamic": "But you, Yahweh, laugh right at them;\nyou mock all those hostile nations.",
+      "exegetical_note": "MT 59:9 [EV 59:8]; Swete 58:9 (καὶ σύ, Κύριε, ἐκγελάσῃ αὐτούς, ἐξουδενώσεις πάντα τὰ ἔθνη.). 3rd of 3× H3068 (יְהוָה) in ch. 59. Emphatic וְאַתָּה יְהוָה (‘But you, Yahweh!’) directly echoes the royal laughter of Ps 2:4 (שָׂחַק ‘laugh,’ H7832 + לָעַג ‘mock, deride,’ H3932; cf. Ps 37:13), turning the conspirators’ boast in v. 8 back upon their heads."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-59-P2",
+      "is_poetry": true,
+      "analytical": "[Because-of] his strength [or: O my strength], toward you I will keep-watch,\nfor God [is] my stronghold.",
+      "literary": "My Strength, toward you I keep my watch,\nfor God is my high fortress.",
+      "dynamic": "My Strength, I keep my eyes fixed on you,\nfor God is my safe fortress.",
+      "exegetical_note": "MT 59:10 [EV 59:9]; Swete 58:10 (τὸ κράτος μου πρὸς σὲ φυλάξω, ὅτι θεὸς ἀντιλήμπτωρ μου εἶ.). First occurrence of the closing refrain (paired with v. 18). Notable textual variant on the opening word: WLC/MT prints עֻזּוֹ (‘his strength,’ 3ms suffix—producing difficult syntax ‘Because of his [the foe’s] strength, toward you I will watch’), whereas the twin refrain at v. 18, several Hebrew manuscripts, Swete 58:10 (τὸ κράτος μου ‘my strength’), Peshitta, and Vulgate read 1cs vocative עֻזִּי (‘O my Strength!’—differing only by final ו vs. י, the exact same orthographic variation occurring in the Ketiv/Qere of v. 11 immediately following!). OAV remains transparent to MT עֻזּוֹ while OLV/ODV adopt the parallel vocative ‘O my Strength.’ מִשְׂגַּבִּי (‘my stronghold / high fortress,’ H4869) echoes verb תְּשַׂגְּבֵנִי in v. 2."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-59-P2",
+      "is_poetry": true,
+      "analytical": "[The] God of my steadfast-love will come-to-meet me;\nGod will cause me to look [in triumph] upon my watchful-foes.",
+      "literary": "The God of my steadfast love will come to meet me;\nGod will let me gaze victorious over my foes.",
+      "dynamic": "My God of unfailing love will come to meet me;\nGod will let me gaze in triumph over my enemies.",
+      "exegetical_note": "MT 59:11 [EV 59:10]; Swete 58:11 (ὁ θεός μου, τὸ ἔλεος αὐτοῦ προφθάσει με· ὁ θεός μου δείξει μοι ἐν τοῖς ἐχθροῖς μου.). Contains the 1st of 2 Masoretic Ketiv/Qere pairs in ch. 59: Ketiv חסדו (‘God of his steadfast love,’ reflected in Swete ὁ θεός μου, τὸ ἔλεος αὐτοῦ ‘my God, his mercy’) vs. Qere חַסְדִּי (‘the God of my steadfast love,’ H2617—matching v. 18 אֱלֹהֵי חַסְדִּי; primary tiers follow Qere). Piel יְקַדְּמֵנִי (קָדַם, ‘go before, come to meet,’ H6923) pairs with Hiphil יַרְאֵנִי בְשֹׁרְרָי (‘will let me look upon my foes,’ idiom for gazing in vindicated triumph, cf. Ps 54:9; 118:7)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-59-P3",
+      "is_poetry": true,
+      "analytical": "Do not slay them, lest my people forget;\nmake them wander by your might and bring them down,\nour shield, Lord!",
+      "literary": "Do not slay them, or my people may forget;\nsend them reeling by your power and cast them down,\nLord, our shield!",
+      "dynamic": "Do not kill them outright, or my people might forget;\nsend them staggering by your power and bring them low,\nour Lord and our shield!",
+      "exegetical_note": "MT 59:12 [EV 59:11]; Swete 58:12 (μὴ ἀποκτείνῃς αὐτούς, μή ποτε ἐπιλάθωνται τοῦ νόμου σου· διασκόρπισον αὐτοὺς ἐν τῇ δυνάμει σου καὶ κατάγαγε αὐτούς, ὁ ὑπερασπιστής μου κύριε.). Sole occurrence of אֲדֹנָי (H136) in ch. 59, with Masoretic paseq in WLC. Rather than quick death that fades from memory, the royal speaker asks that the foes be left staggering as a living warning (Hiphil imperative הֲנִיעֵמוֹ, נוּעַ ‘cause to totter/wander,’ H5128, echoing Cain’s wandering in Gen 4:12–14) בְחֵילְךָ (‘by your might/army,’ H2428) so that עַמִּי (‘my people’—note Swete substitutes τοῦ νόμου σου ‘your law’) will not forget God’s justice. Closes with protective title מָגִנֵּנוּ אֲדֹנָי (‘our shield, Lord,’ H4043 + H136; Swete reads 1cs ὁ ὑπερασπιστής μου ‘my protector’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-59-P3",
+      "is_poetry": true,
+      "analytical": "[For the] sin of their mouth, [the] word of their lips,\nlet them be caught in their pride,\nand for [the] cursing and for [the] lying [that] they recount.",
+      "literary": "Because of the sin on their mouths, the talk of their lips,\nmay their own arrogance snare them,\nfor the curses and deceit they keep speaking.",
+      "dynamic": "For every sinful word that leaves their mouths and lips,\nlet them be ensnared in their own arrogance,\nfor the curses and falsehoods they keep repeating.",
+      "exegetical_note": "MT 59:13 [EV 59:12]; Swete 58:13 (ἁμαρτίαν στόματος αὐτῶν, λόγον χειλέων αὐτῶν, καὶ συνλημφθήτωσαν ἐν τῇ ὑπερηφανίᾳ αὐτῶν· καὶ ἐξ ἀρᾶς καὶ ψεύδους διαγγελήσονται). Compressed opening nominatives חַטַּאת־פִּימוֹ דְּבַר־שְׂפָתֵימוֹ (‘the sin of their mouth, the word of their lips’) function causally or as exclamatory indictments leading into Niphal jussive-sense וְיִלָּכְדוּ בִגְאוֹנָם (‘let them be caught/trapped in their pride,’ לָכַד H3920 + גָּאוֹן H1347), reinforced by מֵאָלָה וּמִכַּחַשׁ יְסַפֵּרוּ (‘for the cursing [H423] and lying [H3585] that they tell’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-59-P3",
+      "is_poetry": true,
+      "analytical": "Consume [them] in wrath, consume [them] so they-are-no-more,\nthat they may know that God [is] ruling in Jacob\nto [the] ends of the earth.\nSelah",
+      "literary": "Sweep them away in fury; end them until none remain,\nso all may recognize that God reigns in Jacob\nto the farthest reaches of the earth.\nSelah",
+      "dynamic": "Bring them to an end in your wrath; wipe them out until they are gone,\nso that all will know that God reigns over Jacob\nand to the farthest ends of the earth.\nSelah",
+      "exegetical_note": "MT 59:14 [EV 59:13]; Swete 58:14 (συντέλειαι, ἐν ὀργῇ συντελείας, καὶ οὐ μὴ ὑπάρξουσιν· ⸆ καὶ γνώσονται ὅτι ὁ θεὸς τοῦ Ἰακὼβ δεσπόζει τῶν περάτων τῆς γῆς. διάψαλμα.). 2nd of 2× סֶלָה (H5542) in ch. 59. Doubled Piel imperative כַּלֵּה בְחֵמָה כַּלֵּה (כָּלָה, ‘bring to an end, consume,’ H3615 + חֵמָה ‘wrath,’ H2534) moves from the prolonged humiliation of v. 12 to final extirpation (וְאֵינֵמוֹ ‘and they are no more’), with universal missional goal: וְיֵדְעוּ (‘that people may know’) that אֱלֹהִים מֹשֵׁל בְּיַעֲקֹב לְאַפְסֵי הָאָרֶץ (‘God rules in Jacob to the ends of the earth,’ cf. 1 Sam 17:46; Ps 83:19; note Swete joins ‘of Jacob’ to ‘God’ and makes ‘the ends of the earth’ the object of δεσπόζει)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-59-P3",
+      "is_poetry": true,
+      "analytical": "And they return at the evening;\nthey growl like the dog and go-around [the] city.",
+      "literary": "And they drift back with the evening,\ngrowling like dogs as they circle the city.",
+      "dynamic": "Every evening they come back again,\nsnarling like stray dogs as they prowl through the city.",
+      "exegetical_note": "MT 59:15 [EV 59:14]; Swete 58:15 (ἐπιστρέψουσιν εἰς ἑσπέραν καὶ λιμώξουσιν ὡς κύων, καὶ κυκλώσουσιν πόλιν·). Reprises the refrain of v. 7 verbatim (adding initial conjunction וְ), now ironized after v. 14: the once-menacing ambushers are reduced to famished scavengers wandering the night."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-59-P3",
+      "is_poetry": true,
+      "analytical": "They roam-about to eat;\nif they are not satisfied, then they growl [or: pass-the-night].",
+      "literary": "They roam about scavenging for food;\nif they are not filled, they growl.",
+      "dynamic": "They prowl around scavenging for scraps;\nif they do not get their fill, they snarl in frustration.",
+      "exegetical_note": "MT 59:16 [EV 59:15]; Swete 58:16 (αὐτοὶ διασκορπισθήσονται τοῦ φαγεῖν, ἐὰν δὲ χορτασθῶσιν, καὶ γογγύσουσιν.). Contains the 2nd of 2 Masoretic Ketiv/Qere pairs in ch. 59: Ketiv ינועון (Qal ‘they wander’) vs. Qere יְנִיעוּן (Hiphil ‘they roam about, wander to and fro,’ נוּעַ H5128 with paragogic nun—echoing הֲנִיעֵמוֹ in v. 12; primary tiers follow Qere). Final verb וַיָּלִינוּ can be parsed either as Hiphil of BDB לוּן II (‘murmur, grumble, growl,’ H3885—note OSHB tags Qal on H3885b, though BDB לוּן II attests only Niphal and Hiphil; matching Swete γογγύσουσιν ‘they will grumble,’ though Swete drops negative לֹא!) or as Qal of BDB לוּן I (‘pass the night,’ staying out hungry all night; noted in OAV)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-59-P4",
+      "is_poetry": true,
+      "analytical": "But as-for me, I will sing of your strength,\nand I will shout-for-joy at the morning of your steadfast-love,\nfor you have been a stronghold for me\nand a place-of-refuge in [the] day of distress for me.",
+      "literary": "Yet I will celebrate your strength in song;\nat daybreak I will shout aloud of your steadfast love,\nfor you have proved my high fortress\nand a safe retreat in my day of anguish.",
+      "dynamic": "But as for me, I will sing of your power;\nevery morning I will celebrate your unfailing love aloud,\nfor you have been my safe fortress\nand my refuge on the day of my trouble.",
+      "exegetical_note": "MT 59:17 [EV 59:16]; Swete 58:17 (ἐγὼ δὲ ᾄσομαι τῇ δυνάμει σου, καὶ ἀγαλλιάσομαι τὸ πρωὶ τὸ ἔλεός σου· ὅτι ἐγενήθης ἀντιλήμπτωρ μου καὶ καταφυγὴ ἐν ἡμέρᾳ θλίψεως.). With Masoretic paseq in WLC. Emphatic וַאֲנִי (‘But as for me!’) sets sunrise worship (לַבֹּקֶר ‘in the morning,’ H1242) directly against the enemies’ evening prowling (לָעֶרֶב, vv. 7, 15). Piel אֲרַנֵּן (רָנַן, ‘ring out joyfully, sing aloud,’ H7442—NOT ‘overcome’ as automated OSHB glosses report) celebrates חַסְדֶּךָ (‘your steadfast love,’ H2617), grounding praise in מִשְׂגָּב (‘stronghold,’ H4869) and מָנוֹס (‘place of flight/refuge,’ H4498) בְּיוֹם צַר־לִי (‘in the day of my distress,’ צָרַר/צַר H6862—NOT ‘pebble; flint’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-59-P4",
+      "is_poetry": true,
+      "analytical": "My strength, to you I will sing-praise,\nfor God [is] my stronghold, [the] God of my steadfast-love.",
+      "literary": "My Strength, to you I raise my song,\nfor God is my high fortress, the God of my steadfast love.",
+      "dynamic": "My Strength, I will sing praises to you,\nfor God is my safe fortress, the God who shows me unfailing love.",
+      "exegetical_note": "MT 59:18 [EV 59:17]; Swete 58:18 (βοηθός μου, σοὶ ψαλῶ, ὁ θεός μου· ὅτι ἀντιλήμπτωρ μου εἶ, ὁ θεός μου, τὸ ἔλεός μου.). Climactic finale transforming the refrain of v. 10: unambiguous 1cs עֻזִּי (‘My Strength!’) shifts from anxious watching (אֶשְׁמֹרָה, v. 10) to joyful song (אֲזַמֵּרָה, זָמַר H2167), uniting מִשְׂגַּבִּי (‘my stronghold,’ H4869) with אֱלֹהֵי חַסְדִּי (‘the God of my steadfast love,’ H2617, matching Qere in v. 11)."
+    }
+  ]
+}

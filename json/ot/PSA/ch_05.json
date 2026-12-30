@@ -1,0 +1,146 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 5,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-05-P1",
+      "title": "Morning Cry to the Sovereign King",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "PSA-05-P2",
+      "title": "God’s Hatred of Evil and Access Through Steadfast Love",
+      "start_verse": 5,
+      "end_verse": 8
+    },
+    {
+      "id": "PSA-05-P3",
+      "title": "Guidance Against Treacherous Foes and Joy for Those Who Take Refuge",
+      "start_verse": 9,
+      "end_verse": 13
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-05-P1",
+      "is_poetry": false,
+      "analytical": "For the choirmaster [music-director], for the Nehiloth [flutes]. A psalm of David.",
+      "literary": "For the choirmaster, for the Nehiloth. A psalm of David.",
+      "dynamic": "For the choir director, to be accompanied on the Nehiloth. A psalm of David.",
+      "exegetical_note": "Masoretic paragraph start; MT 5:1 [EV heading] (MT 5:2–13 = EV 5:1–12; Swete LXX 5:1–13 matches MT 1:1). Psalm 5 is a morning temple prayer containing 5 occurrences of יְהוָה (vv. 2, 4, 7, 9, 13) and 1 Masoretic Ketiv/Qere pair (v. 9). Articular הַנְּחִילוֹת (‘the Nehiloth,’ H5155) is an OT hapax legomenon: most likely wind instruments or flutes (from חָלִיל, ‘flute,’ contrasting with stringed נְגִינוֹת in 4:1) or an ancient melody name. Swete LXX renders ὑπὲρ τῆς κληρονομούσης (‘concerning her who inherits’), deriving the noun from נָחַל (‘inherit’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-05-P1",
+      "is_poetry": true,
+      "analytical": "[To] my words give-ear, YHWH;\ndiscern [consider] my groaning [murmuring].",
+      "literary": "Bend your ear to my words, Yahweh;\nperceive my quiet groaning.",
+      "dynamic": "Listen closely to my words, Yahweh;\nattend to my deepest groaning.",
+      "exegetical_note": "MT 5:2 [EV 5:1]. Pairs lengthened Hiphil imperative הַאֲזִינָה (‘give ear,’ אָזַן H238) and lengthened Qal imperative בִּינָה (‘discern, attend closely,’ בִּין H995) around vocative יְהוָה (H3068, followed by a Masoretic paseq in WLC). הֲגִיגִי (‘my murmuring, groaning, quiet musing,’ הָגִיג H1901, from הָגָה) occurs only twice in the OT—here and Ps 39:4 (Swete LXX τῆς κραυγῆς μου, ‘my cry’), capturing unspoken sighs alongside spoken אֲמָרַי (‘my words,’ H561)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-05-P1",
+      "is_poetry": true,
+      "analytical": "Attend to [the] voice of my cry-for-help, my King and my God,\nfor to you I pray.",
+      "literary": "Heed the sound of my cry for help, my King and my God,\nfor it is to you that I pray.",
+      "dynamic": "Hear the sound of my plea for help, my King and my God,\nbecause to you alone I offer my prayer.",
+      "exegetical_note": "MT 5:3 [EV 5:2]. Masculine noun שַׁוְעִי (‘my cry for help,’ H7773) is an OT hapax legomenon (counterpart to feminine שַׁוְעָה, H7775). Addressing Yahweh as מַלְכִּי וֵאלֹהָי (‘my King and my God,’ followed by a WLC paseq) frames the prayer as a subject’s morning audience before the divine sovereign’s court (cf. Ps 44:5; 84:4). Emphatic fronted אֵלֶיךָ before Hithpael yiqtol אֶתְפַּלָּל (פָּלַל, H6419, ‘pray, intercede’) stresses exclusive appeal to Yahweh (Swete LXX adds vocative Κύριε at the verse’s close)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-05-P1",
+      "is_poetry": true,
+      "analytical": "YHWH, [in the] morning you hear my voice;\n[in the] morning I set-in-order [my plea] for you and keep-watch.",
+      "literary": "Yahweh, at daybreak you hear my voice;\nat daybreak I arrange my plea before you and keep watch.",
+      "dynamic": "Yahweh, each morning you hear my voice;\neach morning I present my request before you and wait expectantly.",
+      "exegetical_note": "MT 5:4 [EV 5:3]. Anaphoric adverbial בֹּקֶר ... בֹּקֶר (‘morning ... morning,’ H1242; Swete LXX τὸ πρωὶ ... τὸ πρωὶ) anchors the psalm in the dawn hour of Israel’s morning sanctuary liturgy and royal judicial hearings (cf. 2 Sam 15:2; Jer 21:12). Objectless Qal yiqtol אֶעֱרָךְ (עָרַךְ, H6186, ‘arrange, set in order’) resonates both with laying out the morning sacrifice on the altar (Lev 1:7) and with presenting an orderly legal case in court (Job 13:18; 23:4), followed by Piel yiqtol וַאֲצַפֶּה (צָפָה I, H6822, ‘watch out intently like a sentinel,’ cf. Hab 2:1). WLC notes an accent difference between Codex Leningradensis and BHS here."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-05-P2",
+      "is_poetry": true,
+      "analytical": "For not a God delighting-in wickedness [are] you;\nevil will not sojourn-with you.",
+      "literary": "You are no God who relishes wickedness;\nevil may not sojourn beside you.",
+      "dynamic": "For you are not a God who takes pleasure in wickedness;\nno evil person is welcome as a guest in your presence.",
+      "exegetical_note": "MT 5:5 [EV 5:4]. Two Masoretic paseq markers accentuate the solemn declaration of God’s moral holiness (אֵל, H410). Construct verbal adjective חָפֵץ רֶשַׁע (‘delighting in wickedness,’ H2655 + H7562) contrasts sharply with the righteous person’s delight in Yahweh’s Torah (1:2). Qal yiqtol יְגֻרְךָ derives from BDB גּוּר I (‘sojourn, abide as a guest,’ H1481; distinct from גּוּר II ‘stir up strife’ and גּוּר III ‘dread’), evoking temple hospitality (cf. Ps 15:1; 61:5; Swete LXX παροικήσει σοι πονηρευόμενος, ‘nor will an evildoer dwell beside you’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-05-P2",
+      "is_poetry": true,
+      "analytical": "[The] boastful will not station-themselves before your eyes;\nyou hate all workers of iniquity.",
+      "literary": "The arrogant cannot remain before your eyes;\nyou hate every doer of iniquity.",
+      "dynamic": "The arrogant cannot stand in your sight;\nyou detest everyone who practices wrongdoing.",
+      "exegetical_note": "MT 5:6 [EV 5:5]. Qal active participle הוֹלְלִים derives from BDB הָלַל II (‘be boastful, arrogant,’ H1984; distinct from הָלַל I ‘shine’ and from the Piel sense ‘praise’ within הָלַל II; cf. Ps 73:3; 75:5), barred from standing in courtly attendance (יִתְיַצְּבוּ, Hithpael יָצַב H3320) before God’s gaze (לְנֶגֶד עֵינֶיךָ, preposition נֶגֶד H5048 + עַיִן H5869). Colon 2 introduces the recurring Psalter phrase כָּל־פֹּעֲלֵי אָוֶן (‘all workers of iniquity/trouble,’ פָּעַל H6466 + אָוֶן H205; Swete LXX πάντας τοὺς ἐργαζομένους τὴν ἀνομίαν, adding vocative Κύριε), which recurs at 6:9."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-05-P2",
+      "is_poetry": true,
+      "analytical": "You destroy speakers of falsehood;\na man of bloodshed and deceit YHWH abhors.",
+      "literary": "You destroy everyone who utters falsehood;\nYahweh abhors the man of blood and deceit.",
+      "dynamic": "You bring ruin upon those who speak lies;\nYahweh despises violent and deceitful people.",
+      "exegetical_note": "MT 5:7 [EV 5:6]. Piel yiqtol תְּאַבֵּד (אָבַד, H6, ‘destroy, cause to perish’) shifts from 2ms address in colon 1 to 3ms divine assertion in colon 2 with יְהוָה (H3068) and Piel yiqtol יְתָעֵב (תָּעַב, H8581, ‘abhor, regard as an abomination’; Swete LXX βδελύσσεται). Plural אִישׁ־דָּמִים (‘a man of bloods,’ H1818) is the standard Hebrew idiom for one stained with violent bloodshed (cf. 2 Sam 16:7–8; Ps 26:9), paired with מִרְמָה (‘deceit, treachery,’ H4820). WLC marks a paseq divider after כָזָב."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-05-P2",
+      "is_poetry": true,
+      "analytical": "But I, in [the] abundance of your steadfast-love, will enter your house;\nI will bow-down toward [the] temple of your holiness in your fear.",
+      "literary": "Yet in your abundant steadfast love I will come to your house;\nwith reverent awe I will bow toward your sacred temple.",
+      "dynamic": "Yet I, by the greatness of your steadfast love, will enter your house;\nin deep reverence I will bow in worship toward your sacred sanctuary.",
+      "exegetical_note": "MT 5:8 [EV 5:7]. Emphatic disjunctive וַאֲנִי (‘But I’) contrasts the worshiper’s access with the exclusion of the wicked (vv. 5–7)—grounded not in personal merit alone but in רֹב חַסְדְּךָ (‘the abundance of your steadfast love’). First of 127 Psalter occurrences of חֶסֶד (‘steadfast love, covenant faithfulness,’ H2617; Swete LXX τοῦ ἐλέου σου). Hishtaphel yiqtol אֶשְׁתַּחֲוֶה (שָׁחָה, H7812, ‘bow down in prostration’) turns toward הֵיכַל־קָדְשְׁךָ (‘your holy temple/palace,’ הֵיכָל H1964—a term already applied to the Shiloh sanctuary in 1 Sam 1:9; 3:3 and later to Solomon’s temple) בְּיִרְאָתֶךָ (‘in fear/reverence of you,’ objective genitive)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-05-P3",
+      "is_poetry": true,
+      "analytical": "YHWH, lead me in your righteousness because-of my watchers [lurking-foes];\nmake-straight before me your way.",
+      "literary": "Yahweh, guide me in your righteousness because of watchers seeking my harm;\nstraighten your path before me.",
+      "dynamic": "Yahweh, guide me along your righteous path because of enemies waiting to trap me;\nmake your way clear and level ahead of me.",
+      "exegetical_note": "MT 5:9 [EV 5:8]. Masoretic Ketiv/Qere (#1 of 68 in Psalms): Ketiv הושר (reflecting an archaic waw-initial Hiphil imperative spelling of the root wšr) vs. Qere הַיְשַׁר (standard Hiphil imperative of יָשַׁר, H3474, ‘make straight, level’); primary tiers follow the Qere. Vocative יְהוָה (H3068, followed by a Masoretic paseq) anchors the petition for guidance (נְחֵנִי, נָחָה H5148) in God’s saving righteousness (צְדָקָה, H6666). Plural שׁוֹרְרָי (‘my watchers, lurking foes,’ שׁוֹרֵר H8324) occurs 5 times in the OT—all 5 in Psalms (5:9; 27:11; 54:7; 56:3; 59:11). Notably, Swete LXX reverses the final pronouns: κατεύθυνον ἐνώπιόν σου τὴν ὁδόν μου (‘make my way straight before you’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-05-P3",
+      "is_poetry": true,
+      "analytical": "For there-is-no reliability in his mouth;\ntheir inward-part [is] destruction;\nan open grave [is] their throat;\n[with] their tongue they make-smooth [flatter].",
+      "literary": "For no reliable word rests in their mouth;\ntheir inner core is utter ruin;\ntheir throat is like an open tomb;\nthey smooth their tongues with flattery.",
+      "dynamic": "For not a word from their mouth can be trusted;\ntheir inner thoughts are full of ruin;\ntheir throat is a gaping grave,\nand their tongues drip with smooth deceit.",
+      "exegetical_note": "MT 5:10 [EV 5:9]. Four stark anatomical clauses indict treacherous speech: mouth (פֶּה), inward core (קֶרֶב), throat (גָּרוֹן, H1627), and tongue (לָשׁוֹן). MT uses distributive 3ms בְּפִיהוּ (‘in his mouth,’ i.e., in the mouth of any one of them) before shifting immediately to 3mp suffixes (קִרְבָּם, גְּרוֹנָם, לְשׁוֹנָם), whereas Swete LXX harmonizes all four to plural αὐτῶν. Niphal feminine participle נְכוֹנָה (כּוּן, H3559, ‘something firm, reliable, truthful’) contrasts with plural הַוּוֹת (‘chasm, destruction, ruin,’ H1942) and Hiphil yiqtol יַחֲלִיקוּן (BDB חָלַק II ‘make smooth, flatter,’ H2505, with archaic paragogic nun; distinct from חָלַק I ‘divide’). Paul quotes the second half verbatim from Swete LXX in Rom 3:13 (Τάφος ἀνεῳγμένος ὁ λάρυγξ αὐτῶν, ταῖς γλώσσαις αὐτῶν ἐδολιοῦσαν), a clause that also entered the composite catena of Swete Ps 13:3 [MT 14:3]."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-05-P3",
+      "is_poetry": true,
+      "analytical": "Declare-them-guilty, O God;\nlet them fall from their own counsels;\nin [the] abundance of their transgressions thrust-them-out,\nfor they have rebelled against you.",
+      "literary": "Pronounce them guilty, O God;\nlet their own plots bring them down;\nbanish them for their many transgressions,\nbecause they rebelled against you.",
+      "dynamic": "Declare them guilty, O God;\nlet their own plots bring about their downfall;\ndrive them out for all their many crimes,\nbecause they have rebelled against you.",
+      "exegetical_note": "MT 5:11 [EV 5:10]. Hiphil imperative הַאֲשִׁימֵם (‘declare them guilty, hold them liable,’ אָשַׁם H816) is the sole Hiphil occurrence of this verb in the entire Old Testament (Swete LXX κρῖνον αὐτούς, ‘judge them’). מֹעֲצוֹתֵיהֶם (‘their counsels, schemes,’ מוֹעֵצָה H4156, 7× OT, 2× Psalms) asks that their conspiracies recoil upon themselves (cf. 7:16–17), while Hiphil imperative הַדִּיחֵמוֹ (נָדַח, H5080, ‘thrust out, banish,’ with poetic 3mp suffix -êmô) grounds the verdict in rebellion against God (מָרָה, H4784). Final pausal בָךְ is masculine singular addressing God (despite its pausal vocalization resembling feminine forms; Swete LXX adds vocative Κύριε). WLC preserves a paseq after אֱלֹהִים."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-05-P3",
+      "is_poetry": true,
+      "analytical": "And let all who-take-refuge in you rejoice;\nforever let them ring-out-in-song,\nand spread-shelter over them,\nso that lovers of your name may exult in you.",
+      "literary": "Yet let everyone who seeks refuge in you rejoice;\nlet them ring out in glad song forever.\nStretch your shelter over them,\nso those loving your name may exult in you.",
+      "dynamic": "But let everyone who takes refuge in you be filled with joy;\nlet them sing out in gladness forever.\nSpread your protection over them,\nso that all who love your name may celebrate in you.",
+      "exegetical_note": "MT 5:12 [EV 5:11]. Echoes the beatitude of 2:12 (כָּל־חוֹסֵי בָךְ, ‘all who take refuge in you,’ חָסָה H2620, with pausal 2ms suffix בָךְ). Three exuberant verbs of joy—שָׂמַח (‘rejoice’), Piel רָנַן (‘ring out in joyful cry,’ H7442), and עָלַץ (‘exult,’ H5970, 8× OT, 4× Psalms)—frame Hiphil yiqtol/jussive וְתָסֵךְ עָלֵימוֹ from BDB סָכַךְ I (‘overshadow, screen, spread protective cover over,’ H5526; distinct from סָכַךְ II ‘weave’). Swete LXX renders this sheltering verb as κατασκηνώσεις ἐν αὐτοῖς (‘you will dwell/tabernacle among them’), evoking God’s sanctuary presence."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-05-P3",
+      "is_poetry": true,
+      "analytical": "For you—you bless [the] righteous-one, YHWH;\nlike the large-shield, [with] favor you surround him.",
+      "literary": "For it is you, Yahweh, who bless the righteous;\nyour favor encircles them like a broad shield.",
+      "dynamic": "For surely you bless the righteous, Yahweh;\nyour favor wraps around them like a massive shield.",
+      "exegetical_note": "MT 5:13 [EV 5:12]. Emphatic אַתָּה (‘you yourself’) and vocative יְהוָה (H3068) seal the psalm in confident assurance. Articular כַּצִּנָּה derives from BDB צִנָּה III (‘large full-body shield,’ H6793, distinct from צִנָּה I ‘hook’ and צִנָּה II ‘coolness’; larger than the round buckler מָגֵן in 3:4). Qal yiqtol תַּעְטְרֶנּוּ (עָטַר, H5849, ‘surround, encircle’—contrast Piel ‘crown’ in 8:6) takes a double accusative with רָצוֹן (‘favor, goodwill,’ H7522), portraying divine favor encircling the righteous like body armor. Swete LXX generalizes the final pronoun to 1cp: ἐστεφάνωσας ἡμᾶς (‘you crowned us’)."
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "book_code": "DAN",
+  "book_name": "Daniel",
+  "chapter": 5,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DAN-05-P1",
+      "title": "Belshazzar’s Feast, the Profaned Vessels, and the Handwriting on the Wall",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "DAN-05-P2",
+      "title": "The Wise Men’s Failure and the Queen’s Counsel",
+      "start_verse": 8,
+      "end_verse": 12
+    },
+    {
+      "id": "DAN-05-P3",
+      "title": "Daniel Summoned Before Belshazzar",
+      "start_verse": 13,
+      "end_verse": 16
+    },
+    {
+      "id": "DAN-05-P4",
+      "title": "Daniel’s Indictment of Belshazzar’s Arrogance",
+      "start_verse": 17,
+      "end_verse": 24
+    },
+    {
+      "id": "DAN-05-P5",
+      "title": "The Inscription Deciphered and the Fall of Babylon",
+      "start_verse": 25,
+      "end_verse": 30
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DAN-05-P1",
+      "is_poetry": false,
+      "analytical": "Belshazzar the king made a great feast for a thousand of his nobles, and in-front-of the thousand he [was] drinking wine.",
+      "literary": "King Belshazzar threw a grand banquet for a thousand of his nobles, and drank wine openly before the thousand.",
+      "dynamic": "King Belshazzar hosted a lavish banquet for a thousand of his nobles and drank wine right before the crowd.",
+      "exegetical_note": "MT and EV versification align identically throughout chapter 5 (5:1–30; note that EV 5:31 corresponds to MT 6:1). Historical Neo-Babylonian cuneiform records identify בֵּלְשַׁאצַּר (Akkadian Bēl-šar-uṣur, ‘Bel protect the king’, H1113) as the eldest son and coregent of King Nabonidus, entrusted with royal rule in Babylon during Nabonidus’s ten-year residence in Teima. Aramaic לְחֶם רַב (‘a great feast’, H3900) is held for רַבְרְבָנוֹהִי אֲלַף (‘a thousand of his nobles/lords’, H7261 + H506), with Belshazzar drinking openly לָקֳבֵל אַלְפָּא (‘in front of / opposite the thousand’, H6903). MAJOR GREEK RECENSION NOTE: Swete Old Greek (Dan 5:1) prefixes an entire editorial prologue summarizing the whole feast, the praise of idols, the hand writing ‘Manē, Phares, Thekel’, and its meaning before restarting the chapter (‘King Baltasar made a great banquet for his companions’, raising the guests to 2,000), whereas Theodotion (Dat 5:1) follows MT’s concise opening closely."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DAN-05-P1",
+      "is_poetry": false,
+      "analytical": "Belshazzar commanded, under [the] taste of the wine, to bring [the] vessels of gold and silver which Nebuchadnezzar his father had brought-out from the temple which [was] in Jerusalem, that might drink from them the king and his nobles, his consorts and his concubines.",
+      "literary": "Heated by the wine, Belshazzar gave orders to bring the gold and silver vessels that his father Nebuchadnezzar had carried off from the temple in Jerusalem, so the king and his nobles, his royal consorts and concubines, could drink from them.",
+      "dynamic": "As the wine took hold, Belshazzar ordered servants to bring in the gold and silver vessels that his predecessor Nebuchadnezzar had taken from Jerusalem’s temple, so that he, his nobles, his wives, and his concubines could drink from them.",
+      "exegetical_note": "The Aramaic idiom בִּטְעֵם חַמְרָא (‘under the taste/influence of the wine’, H2942 + H2562; Theodotion Dat 5:2 ἐν τῇ γεύσει τοῦ οἴνου, ‘in the tasting of the wine’) captures wine-emboldened sacrilege (Swete Old Greek Dan 5:2 interprets ‘and his heart was lifted up’). Calling Nebuchadnezzar אֲבוּהִי (‘his father’, H2; also vv. 11, 13, 18) reflects standard Semitic royal idiom for ‘predecessor / ancestor’ (compare Assyrian annals calling Jehu ‘son of Omri’, or Belshazzar’s possible maternal link through Nebuchadnezzar’s line). Note the rare Akkadian court loanwords שֵׁגְלָתֵהּ (‘his royal consorts / wives’, H7695) and לְחֵנָתֵהּ (‘his concubines’, H3904; omitted by Swete Old Greek, preserved by Theodotion)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DAN-05-P1",
+      "is_poetry": false,
+      "analytical": "Then they brought [the] vessels of gold which they had brought-out from the temple of [the] house of God which [was] in Jerusalem, and drank from them the king and his nobles, his consorts and his concubines.",
+      "literary": "So they brought the vessels of gold taken from the sanctuary—the house of God in Jerusalem—and the king drank from them along with his nobles, his consorts, and his concubines.",
+      "dynamic": "So the gold vessels taken from God’s temple in Jerusalem were brought in, and the king, his nobles, his wives, and his concubines drank from them.",
+      "exegetical_note": "Notice that MT here specifies only מָאנֵי דַהֲבָא (‘the vessels of gold’, H3984 + H1722), whereas Theodotion (Dat 5:3) harmonizes with v. 2 by adding ‘and of silver’ (καὶ τὰ ἀργυρᾶ), and Swete Old Greek (Dan 5:3) compresses the entire verse to six words (‘And they were brought, and they drank from them’). The stacked designation הֵיכְלָא דִּי־בֵית אֱלָהָא דִּי בִירוּשְׁלֶם (‘the sanctuary of the house of God in Jerusalem’) heightens the sacrilege of treating consecrated vessels (cf. 1:2) as banquet cups."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DAN-05-P1",
+      "is_poetry": false,
+      "analytical": "They drank the wine and praised [the] gods of gold and silver, bronze, iron, wood, and stone.",
+      "literary": "They drank the wine and sang praise to gods of gold, silver, bronze, iron, wood, and stone.",
+      "dynamic": "As they drank the wine, they hailed gods made of gold, silver, bronze, iron, wood, and stone.",
+      "exegetical_note": "Pael perfect שַׁבַּחוּ (שְׁבַח H7624, ‘praised’—the exact verb Nebuchadnezzar reserved for the King of heaven in 4:31, 34!) is here lavished on a sixfold catalogue of inanimate materials: gold, silver, bronze, iron, wood, and stone (deliberately echoing the metals of the statue in ch. 2 and contrasting with the slight reversal ‘silver and gold’ in v. 23). Swete Old Greek (Dan 5:4) paraphrases as ‘their handmade idols’ and adds ‘and they did not bless the eternal God who holds authority over their breath’, whereas Theodotion (Dat 5:4) reproduces all six materials verbatim."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DAN-05-P1",
+      "is_poetry": false,
+      "analytical": "In that very moment came-forth fingers of a human hand, and [they were] writing opposite the lampstand upon [the] plaster of [the] wall of [the] palace of the king; and the king [was] seeing [the] palm of the hand which [was] writing.",
+      "literary": "In that very instant, fingers of a human hand came forth and began writing directly across from the lampstand on the plaster wall of the royal palace. The king watched the palm of that hand as it wrote.",
+      "dynamic": "All at once, human fingers materialized and began writing on the plaster wall of the king’s palace, right opposite the lampstand. The king stared at the moving hand as it wrote.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv נפקו (3mp Peal perfect) vs. Qere נְפַקָה (3fp Peal perfect of נְפַק H5312, ‘came forth’, agreeing strictly with feminine plural אֶצְבְּעָן ‘fingers’, H677), followed here in the primary text. The eerie apparition occurs בַּהּ־שַׁעֲתָה (‘in that very moment’, H8160, mirroring 4:30) right לָקֳבֵל נֶבְרַשְׁתָּא (‘opposite the lampstand’, Persian/Aramaic hapax H5043) on the whitewashed plaster (גִּירָא H1528, archaeology confirms white-plastered throne rooms in Nebuchadnezzar’s palace at Babylon!) so that every stroke is unmistakably illuminated. Aramaic פַּס יְדָה (‘palm/back of the hand’, H6447 + H3028; also v. 24) is rendered τοὺς ἀστραγάλους τῆς χειρός (‘the knuckles/joints of the hand’) in Theodotion (Dat 5:5). Qumran scroll 4QDanᵃ (4Q112) preserves fragments spanning vv. 5–7."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DAN-05-P1",
+      "is_poetry": false,
+      "analytical": "Then [as for] the king, his brightness changed upon him, and his thoughts alarmed him, and [the] joints of his loins [were] being-loosened, and his knees one against another [were] knocking.",
+      "literary": "At that, the king’s face drained pale and terror seized his thoughts; the knots of his loins went slack, and his knees knocked one against the other.",
+      "dynamic": "Instantly the king turned pale and panic gripped his mind; strength drained from his hips, and his knees knocked together.",
+      "exegetical_note": "Graphic physical collapse punctuates the king’s terror in four escalating clauses: (1) זִיוֺהִי שְׁנוֹהִי (‘his brightness/color changed upon him’, H2122 + H8133); (2) רַעיֹנֹהִי יְבַהֲלוּנֵּהּ (‘his thoughts alarmed him’, H7476 + H927); (3) קִטְרֵי חַרְצֵהּ מִשְׁתָּרַיִן (literally ‘the knots/joints of his loins were loosened’, H7001 + H2783 + Hithpaal participle of שְׁרֵא H8271—creating a brilliant Aramaic pun with Daniel’s skill in ‘loosing knots’ [מְשָׁרֵא קִטְרִין, solving riddles] in vv. 12 and 16!); and (4) אַרְכֻבָּתֵהּ דָּא לְדָא נָקְשָׁן (‘his knees were knocking one against another’, H755 + H5368). Swete Old Greek (Dan 5:6) omits the physical collapse of hips and knees, stating instead that the king rose up staring at the writing while his companions kept boasting around him, whereas Theodotion (Dat 5:6) preserves all four clauses faithfully."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DAN-05-P1",
+      "is_poetry": false,
+      "analytical": "The king [was] calling with might to bring-in the enchanters, the Chaldeans, and the determiners-of-fate. The king answered and said to [the] wise-men of Babylon, “Any man who reads this writing and its interpretation declares to me, purple he will wear, and a chain of gold upon his neck, and [as] third in the kingdom he will rule.”",
+      "literary": "The king shouted aloud to summon the enchanters, Chaldeans, and astrologers. He announced to Babylon’s wise men: “Any man who reads this writing and discloses its interpretation to me will be dressed in royal purple, wear a gold chain around his neck, and govern as third in the kingdom.”",
+      "dynamic": "The king cried out to bring in the enchanters, Chaldeans, and astrologers. “Whoever can read this writing and tell me what it means,” he declared to Babylon’s wise men, “will be robed in purple, wear a gold collar around his neck, and hold the third-highest post in the kingdom!”",
+      "exegetical_note": "Double Masoretic Ketiv/Qere: (1) Ketiv כשדיא vs. Qere כַּשְׂדָּאֵי (‘the Chaldeans’, H3779, as in 4:4); and (2) Ketiv והמונכא vs. Qere וְהַמְנִיכָא (‘and a chain/necklace’, Old Persian loanword H2002; Greek μανιάκης; recurring in vv. 16, 29). Both Qere forms are followed in the primary text. Three royal honors are promised: purple robes (אַרְגְּוָנָא H711), a gold torque/chain, and the rank תַלְתִּי בְמַלְכוּתָא (‘third [ruler] in the kingdom’, H8523; cf. תַלְתָּא in vv. 16, 29). Historically, because Nabonidus remained first king and Belshazzar held second rank as coregent in Babylon, third place was the highest office Belshazzar could bestow (an alternate reading takes תַלְתִּי as ‘one of a triumvirate’ or ‘over a third part’, as in Swete Old Greek Dan 5:7 τοῦ τρίτου μέρους, whereas Theodotion Dat 5:7 reads τρίτος … ἄρξει, ‘will rule as third’). A Masoretic setumah break follows v. 7."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DAN-05-P2",
+      "is_poetry": false,
+      "analytical": "Then [were] coming-in all [the] wise-men of the king, yet they [were] not able the writing to read, nor its interpretation to make-known to the king.",
+      "literary": "All the king’s wise men hurried in, yet none could decipher the script or reveal its interpretation to the king.",
+      "dynamic": "Every one of the king’s wise men came in, yet none could read the inscription or explain its meaning to the king.",
+      "exegetical_note": "Double Masoretic Ketiv/Qere: (1) Ketiv עללין vs. Qere עָלִּין (Peal active participle of עֲלַל H5954, ‘coming in’, identical to 4:4); and (2) Ketiv ופשרא (‘and the interpretation’) vs. Qere וּפִשְׁרֵהּ (‘and its interpretation’, H6591 + 3ms suffix). Both Qere forms are followed in the primary text. Not only could the sages not decipher the message’s meaning (פִּשְׁרֵהּ), they could not even read (לְמִקְרֵא, H7123) the unvocalized consonantal script or enigmatic characters on the plaster. Theodotion (Dat 5:8) mirrors MT, while Swete Old Greek (Dan 5:8) omits ‘to read’."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DAN-05-P2",
+      "is_poetry": false,
+      "analytical": "Then King Belshazzar [was] exceedingly alarmed, and his brightness [was] changing upon him, and his nobles [were] thrown-into-perplexity.",
+      "literary": "At this, King Belshazzar grew deeply shaken; his face drained paler still, and bewilderment swept through his nobles.",
+      "dynamic": "At this, King Belshazzar became even more terrified and grew paler still, while his nobles were completely bewildered.",
+      "exegetical_note": "Three participles depict mounting panic: Hithpaal מִתְבָּהַל (‘deeply alarmed’, H927), Peal שָׁנַיִן (‘changing / growing pale’, H8133), and Hithpaal hapax מִשְׁתַּבְּשִׁין (שְׁבַשׁ H7672, ‘perplexed / thrown into confusion’). Swete Old Greek (Dan 5:9) completely replaces this verse with the king summoning the queen and showing her the sign, whereas Theodotion (Dat 5:9) follows MT verbatim."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DAN-05-P2",
+      "is_poetry": false,
+      "analytical": "The queen, because of [the] words of the king and his nobles, to [the] house of the banquet entered. The queen answered and said, “O king, to ages live! Let not your thoughts alarm you, and let not your brightness be changed!",
+      "literary": "Hearing the uproar of the king and his nobles, the queen entered the banquet hall and spoke: “O king, live forever! Do not let your thoughts terrify you, and do not let your face grow pale.",
+      "dynamic": "Hearing the commotion of the king and his nobles, the queen entered the banquet hall. “May the king live forever!” she said. “Do not let your thoughts alarm you, and do not look so pale!",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv עללת vs. Qere עַלַּת (3fs Peal perfect of geminate עֲלַל H5954, ‘entered’), followed here in the primary text. Because Belshazzar’s own wives and concubines were already present at the feast (vv. 2–3) and this woman speaks with authoritative memory of Nebuchadnezzar’s reign (vv. 11–12), מַלְכְּתָא (‘the queen’, H4433) denotes the queen mother (compare Nitocris in Herodotus 1.188 or Nabonidus’s wife/mother). Swete Old Greek (Dan 5:10) condenses the entrance and opening greeting into a brief narration (‘Then the queen reminded him about Daniel, who was from the captivity of Judea’), whereas Theodotion (Dat 5:10) tracks MT closely. Qumran scroll 4QDanᵇ (4Q113) preserves fragments spanning vv. 10–12."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DAN-05-P2",
+      "is_poetry": false,
+      "analytical": "There is a man in your kingdom in whom [is] [the] spirit of holy gods; and in [the] days of your father illumination and insight and wisdom like [the] wisdom of gods was found in him; and King Nebuchadnezzar your father appointed him chief of magicians, enchanters, Chaldeans, [and] determiners-of-fate—your father, O king—",
+      "literary": "A man lives in your realm who carries the spirit of the holy gods. In your father’s days, illumination, discernment, and wisdom matching that of the gods were found in him. King Nebuchadnezzar your father—your own father, O king—named him chief over the magicians, enchanters, Chaldeans, and astrologers,",
+      "dynamic": "There is a man in your kingdom who possesses the spirit of the holy gods. During your predecessor’s reign, he displayed remarkable clarity, discernment, and godlike wisdom. King Nebuchadnezzar—your very own predecessor, O king—set him over the magicians, enchanters, Chaldeans, and astrologers,",
+      "exegetical_note": "The queen mother invokes the exact designation Nebuchadnezzar used in 4:5–6, 15: רוּחַ אֱלָהִין קַדִּישִׁין (‘spirit of the holy gods’, H7308 + H426 + H6922; Theodotion Dat 5:11 again renders singular πνεῦμα θεοῦ). Three luminous nouns describe Daniel’s gift: נַהִירוּ (‘illumination / light’, H5094, the abstract feminine noun occurring only here and v. 14; cognate with נְהִיר / Qere נְהוֹרָא in 2:22, also tagged H5094), שָׂכְלְתָנוּ (‘insight / discernment’, H7924), and חָכְמָה כְּחָכְמַת־אֱלָהִין (‘wisdom like the wisdom of the gods’, H2452). The emphatic closing apposition אֲבוּךְ מַלְכָּא (‘your father, O king’, absent in OG and Th) underscores Belshazzar’s neglect of his dynasty’s greatest counselor."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DAN-05-P2",
+      "is_poetry": false,
+      "analytical": "inasmuch as an extraordinary spirit and knowledge and insight—interpreting dreams and declaring riddles and untying knots—was found in him, in Daniel, whom the king set his name Belteshazzar. Now let Daniel be called, and the interpretation he will declare.”",
+      "literary": "since an extraordinary spirit was found in him, along with knowledge and perception to interpret dreams, unravel riddles, and untie knots—this Daniel, whom the king called Belteshazzar. Summon Daniel now, and he will set forth the interpretation.”",
+      "dynamic": "because he had an extraordinary spirit, deep knowledge, and the insight to interpret dreams, unlock riddles, and untangle knotty mysteries—this Daniel, whom the king renamed Belteshazzar. Call him in now, and he will reveal what it means.”",
+      "exegetical_note": "Notice the queen mother’s pointed Aramaic pun: Daniel excels at מְשָׁרֵא קִטְרִין (literally ‘untying knots’ = ‘solving difficult problems’, Pael participle of שְׁרֵא H8271 + H7001), playfully echoing Belshazzar’s own loosened ‘joints/knots’ (קִטְרֵי … מִשְׁתָּרַיִן) in v. 6! Note also Aramaic hapax אֲחִידָן (‘riddles / enigmas’, H280, cognate with Hebrew חִידָה) and רוּחַ יַתִּירָה (‘an extraordinary / surpassing spirit’, H7308 + H3493, recurring in 6:4). Swete Old Greek (Dan 5:12) abbreviates heavily, while Theodotion (Dat 5:12) preserves all three interpretive skills closely. A Masoretic petuchah paragraph break follows v. 12."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DAN-05-P3",
+      "is_poetry": false,
+      "analytical": "Then Daniel was brought-in before the king. The king answered and said to Daniel, “Are you that Daniel, who [is] from [the] sons of the exile of Judah, whom the king my father brought from Judah?",
+      "literary": "So Daniel was led before the king, and the king addressed him: “Are you that Daniel—one of Judah’s exiles, brought out of Judah by the king my father?",
+      "dynamic": "So Daniel was brought before the king, who asked him, “Are you Daniel, one of the Judean captives my predecessor brought here from Judah?",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv אנתה vs. Qere אַנְתְּ (‘you’, H607), followed here in the primary text. Hophal perfect הֻעַל (עֲלַל H5954, ‘was brought in’) introduces Belshazzar’s noticeably condescending greeting: omitting both Daniel’s royal title and Babylonian court name, he emphasizes twice that Daniel is merely one of the captive exiles (מִן־בְּנֵי גָלוּתָא דִּי יְהוּד … מִן־יְהוּד, H1123 + H1547 + H3061; compare the envious officials’ echo in 6:14). Swete Old Greek (Dan 5:13) breaks off right after ‘and said to him’, omitting both the king’s question and all of vv. 14–15, whereas Theodotion (Dat 5:13) tracks MT faithfully."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DAN-05-P3",
+      "is_poetry": false,
+      "analytical": "And I have heard concerning you that [the] spirit of gods [is] in you, and illumination and insight and surpassing wisdom has been found in you.",
+      "literary": "Word has reached me that the spirit of the gods dwells in you, and that illumination, discernment, and surpassing wisdom reside in you.",
+      "dynamic": "I am told that the spirit of the gods lives in you, and that you have rare clarity, discernment, and unmatched wisdom.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv עליך vs. Qere עֲלָךְ (‘concerning you’, H5922), followed here in the primary text. MAJOR GREEK RECENSION DIVERGENCE: Verses 5:14–15 are empty in Swete Old Greek (Dan 5:14–15), which leaps directly from v. 13’s speech introduction to v. 16, whereas Theodotion (Dat 5:14–15) and Qumran manuscripts (4QDanᵃ, 4QDanᵇ) preserve these verses closely matching MT. Subtly, Belshazzar drops the adjective קַדִּישִׁין (‘holy’) from the queen mother’s praise (v. 11), saying only רוּחַ אֱלָהִין (‘spirit of the gods’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DAN-05-P3",
+      "is_poetry": false,
+      "analytical": "And now have been brought-in before me the wise-men, the enchanters, that this writing they might read and its interpretation make-known to me; yet they [are] not able [the] interpretation of the matter to declare.",
+      "literary": "Just now the wise men and enchanters were brought into my presence to read this writing and disclose its interpretation, yet they failed to show what the message means.",
+      "dynamic": "Just now the wise men and enchanters were brought before me to read this writing and explain what it means, but they were unable to interpret the message.",
+      "exegetical_note": "Hophal 3mp perfect הֻעַלּוּ (עֲלַל H5954, ‘have been brought in’) pairs with historic-present Peal participle וְלָא־כָהֲלִין (‘and they are not able’, כְּהַל H3546) and Haphel infinitive לְהַחֲוָיָה (חֲוָא H2324, ‘to declare’). Absent in Swete Old Greek (Dan 5:15); extant in Theodotion (Dat 5:15, adding γαζαρηνοί ‘astrologers’) and Qumran scroll 4QDanᵇ."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DAN-05-P3",
+      "is_poetry": false,
+      "analytical": "But I have heard concerning you that you are able interpretations to interpret and knots to untie. Now, if you are able the writing to read and its interpretation to make-known to me, purple you will wear, and a chain of gold upon your neck, and [as] third in the kingdom you will rule.”",
+      "literary": "Yet I have heard that you can render interpretations and untie knots. If you succeed in reading this inscription and revealing its interpretation to me, you will be dressed in royal purple, wear a gold chain around your neck, and govern as third in the kingdom.”",
+      "dynamic": "I have heard, however, that you can interpret signs and untangle knotty mysteries. If you can read this writing and explain its meaning to me, you will be robed in purple, wear a gold collar around your neck, and hold the third-highest post in the kingdom.”",
+      "exegetical_note": "Quadruple Masoretic Ketiv/Qere: (1) Ketiv עליך vs. Qere עֲלָךְ (‘concerning you’, H5922); (2) Ketiv תוכל vs. Qere תִיכּוּל (2ms Peal imperfect of יְכֵל H3202, ‘you are able’, plene Aramaic vocalization distinguishing it from Hebrew תּוּכַל); (3) Ketiv תוכל vs. Qere תִּכוּל (same verb, defective vocalization); and (4) Ketiv והמונכא vs. Qere וְהַמְנִיכָא (‘and a chain/necklace’, H2002, as in v. 7). All four Qere forms are followed in the primary text. Notice the cognate paronomasia פִּשְׁרִין לְמִפְשַׁר (‘interpretations to interpret’, H6591 + H6590) alongside וְקִטְרִין לְמִשְׁרֵא (‘and knots to untie’, H7001 + H8271), and the variant ordinal spelling תַלְתָּא (‘third’, H8531; cf. תַלְתִּי in v. 7 and תַּלְתָּא in v. 29). Swete Old Greek (Dan 5:16) resumes here concisely; Theodotion (Dat 5:16) tracks MT closely. A Masoretic petuchah paragraph break closes v. 16."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DAN-05-P4",
+      "is_poetry": false,
+      "analytical": "Then Daniel answered and said before the king, “Your gifts to yourself let be, and your rewards to another give; nevertheless, the writing I will read for the king, and the interpretation I will make-known to him.",
+      "literary": "Then Daniel spoke before the king: “Keep your gifts for yourself, and bestow your rewards on someone else. Still, I will read the writing for the king and disclose its interpretation to him.",
+      "dynamic": "Then Daniel answered the king, “Keep your gifts for yourself, and give your rewards to someone else! Nevertheless, I will read the writing for the king and tell him what it means.",
+      "exegetical_note": "Daniel’s principled detachment contrasts starkly with mercenary court diviners: jussive Peal imperfect לֶהֶוְיָן (3fp agreeing with feminine plural מַתְּנָתָךְ ‘your gifts’, H4978) and Peal imperative הַב (‘give!’, יְהַב H3052) with Persian loanword נְבָזְבְּיָתָךְ (‘your rewards / largesse’, H5023; cf. 2:6) decline payment for an oracle of doom. MAJOR GREEK RECENSION DIVERGENCE: Swete Old Greek (Dan 5:17) omits Daniel’s refusal and the entire Nebuchadnezzar flashback (vv. 18–22), jumping straight to Daniel reading the inscription (‘It has been numbered, reckoned, taken away’), whereas Theodotion (Dat 5:17) closely matches MT."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DAN-05-P4",
+      "is_poetry": false,
+      "analytical": "As for you, O king: the God, the Most-High, the kingdom and the greatness and the honor and the majesty gave to Nebuchadnezzar your father.",
+      "literary": "O king, the Most High God bestowed the kingdom—along with greatness, glory, and majesty—upon your father Nebuchadnezzar.",
+      "dynamic": "O king, the Most High God gave sovereignty, greatness, glory, and majesty to your predecessor Nebuchadnezzar.",
+      "exegetical_note": "Double Masoretic Ketiv/Qere: (1) Ketiv אנתה vs. Qere אַנְתְּ (‘you’, H607); and (2) Ketiv עליא vs. Qere עִלָּאָה (‘the Most High’, H5943). Both Qere forms are followed in the primary text. MAJOR GREEK RECENSION DIVERGENCE: Verses 5:18–22 are completely absent from Swete Old Greek (Dan 5:18–22 are empty slots), which bypasses the entire historical lesson of Nebuchadnezzar’s humbling; Theodotion (Dat 5:18–22) preserves all five verses closely matching MT, corroborated by Qumran fragments (4QDanᵃ in vv. 18–19; 4QDanᵇ in vv. 19–22). Fronted casus pendens אַנְתְּ מַלְכָּא (‘As for you, O king’) prepares for the sharp rhetorical resumption in v. 22 (‘Yet you, his son, O Belshazzar…’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DAN-05-P4",
+      "is_poetry": false,
+      "analytical": "And because of the greatness which he gave to him, all the peoples, nations, and tongues were trembling and fearing from before him: whomever he willed he was slaying, and whomever he willed he was keeping-alive, and whomever he willed he was raising-up, and whomever he willed he was humbling.",
+      "literary": "Because of the greatness God conferred on him, every people, nation, and language trembled in dread before him. He executed whomever he pleased and spared whomever he pleased; he lifted high whomever he pleased and brought low whomever he pleased.",
+      "dynamic": "Because of the greatness God bestowed on him, people of every nation and language trembled in fear before him. Those he wanted to put to death, he put to death; those he wanted to spare, he spared; those he wanted to promote, he promoted; and those he wanted to humble, he humbled.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv זאעין vs. Qere זָיְעִין (Peal active participle of hollow verb זוּעַ H2112, ‘trembling’, replacing internal aleph with yod; recurring in 6:27), followed here in the primary text. Four rhythmic periphrastic clauses (דִּי־הֲוָה צָבֵא הֲוָא …) portray Nebuchadnezzar’s absolute earthly power over life, death, elevation, and abasement (קָטֵל, מַחֵא, מָרִים, מַשְׁפִּיל). Notably, Aphel participle מַחֵא from חֲיָא (H2418, ‘keeping alive’) was misread by Theodotion (Dat 5:19) as homographic מְחָא (‘strike’), yielding ἔτυπτεν (‘he struck’)! Absent in Swete Old Greek (Dan 5:19)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "DAN-05-P4",
+      "is_poetry": false,
+      "analytical": "But when his heart was lifted-up and his spirit grew-hardened so-as-to act-presumptuously, he was brought-down from [the] throne of his kingdom, and the honor they removed from him.",
+      "literary": "Yet when his heart swelled with pride and his spirit hardened into arrogance, he was deposed from his royal throne and stripped of his splendor.",
+      "dynamic": "Yet when his heart became arrogant and his spirit grew hardened with pride, he was deposed from his royal throne and stripped of his glory.",
+      "exegetical_note": "Peal perfects רִם (‘was lifted up’, H7313) and תִּקְפַת (‘grew strong/hardened’, H8631) culminate in Haphel infinitive לַהֲזָדָה (זוּד H2103, ‘to act presumptuously / insolently’, sole Aramaic occurrence in the OT). Divine reversal follows via Hophal passive הָנְחַת (נְחַת H5182, ‘was brought down / deposed’) from כָּרְסֵא מַלְכוּתֵהּ (‘his royal throne’, H3764) and impersonal plural Haphel הֶעְדִּיוּ (עֲדָא H5709, ‘they removed’ = passive ‘was taken away’). Absent in Swete Old Greek (Dan 5:20); faithfully rendered in Theodotion (Dat 5:20)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "DAN-05-P4",
+      "is_poetry": false,
+      "analytical": "And from [the] sons of humankind he was driven, and his heart with the beast was made-like, and with the wild-donkeys [was] his dwelling; grass like oxen they fed him, and with [the] dew of [the] heavens his body was drenched, until he knew that [the] Most-High God [is] ruler in [the] kingdom of humankind, and whomever he wills he sets-up over it.",
+      "literary": "Driven out from human company, he was given the mind of a beast and made his home with wild donkeys. He fed on grass like cattle, his body soaked beneath heaven’s dew, until he acknowledged that the Most High God holds sway over the kingdom of humankind and appoints over it whomever he chooses.",
+      "dynamic": "Forced out of human society, his mind turned beastlike and he lived beside wild donkeys. He ate grass like cattle and lay drenched in sky-born dew, until he admitted that the Most High God rules over every human kingdom and sets over it whomever he pleases.",
+      "exegetical_note": "Triple Masoretic Ketiv/Qere: (1) Ketiv שוי (Peil passive perfect ‘was made equal/like’) vs. Qere שַׁוִּיְו (3mp Pael impersonal active of שְׁוָה H7739, ‘they made [it] like’ = passive, matching the following impersonal 3mp יְטַעֲמוּנֵּהּ); (2) Ketiv עליא vs. Qere עִלָּאָה (‘the Most High’, H5943); and (3) Ketiv עליה vs. Qere עֲלַהּ (‘over it’, H5922 + 3fs suffix). All three Qere forms are followed in the primary text. Recapitulating chapter 4 (4:22, 29–30), Daniel adds the vivid desert detail וְעִם־עֲרָדַיָּא מְדוֹרֵהּ (‘and with the wild donkeys was his dwelling’, H6167; Theodotion Dat 5:21 μετὰ ὀνάγρων). Note again Aramaic עִשְׂבָּא (‘grass / herbage’, H6212). Absent in Swete Old Greek (Dan 5:21); preserved in Theodotion (Dat 5:21) and Qumran scroll 4QDanᵇ."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "DAN-05-P4",
+      "is_poetry": false,
+      "analytical": "And you, his son, O Belshazzar, have not humbled your heart, even-though all this you knew!",
+      "literary": "Yet you—Belshazzar, his son—never humbled your heart, even knowing every word of this;",
+      "dynamic": "Yet you, his successor, Belshazzar, have not humbled your heart, even though you knew all of this!",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv ואנתה vs. Qere וְאַנְתְּ (‘and you’, H607), followed here in the primary text. Daniel springs the prophetic trap set in v. 18: Haphel perfect לָא הַשְׁפֵּלְתְּ לִבְבָךְ (‘you have not humbled your heart’, שְׁפַל H8214 + H3825, echoing Nebuchadnezzar’s final lesson in 4:34) is compounded by concessive כָּל־קֳבֵל דִּי כָל־דְּנָה יְדַעְתָּ (‘even though you knew all this’—making Belshazzar’s blasphemy willful rather than ignorant). Absent in Swete Old Greek (Dan 5:22); extant in Theodotion (Dat 5:22, adding ‘before God’) and Qumran scroll 4QDanᵇ."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "DAN-05-P4",
+      "is_poetry": false,
+      "analytical": "Instead, against [the] Lord of [the] heavens you have lifted-yourself-up, and the vessels of his house they brought before you, and you and your nobles, your consorts and your concubines, [were] drinking wine from them; and [the] gods of silver and gold, bronze, iron, wood, and stone, which [are] not seeing and not hearing and not knowing, you have praised—but the God in whose hand [is] your breath, and to whom [belong] all your ways, you have not glorified!",
+      "literary": "instead, you have exalted yourself against the Lord of heaven. You had the vessels of his house carried into your presence, and drank wine from them—you, your nobles, your consorts, and your concubines. You sang praise to gods of silver, gold, bronze, iron, wood, and stone—sightless, deaf, and uncomprehending—while denying honor to the God who holds your breath in his hand and governs every path you take.",
+      "dynamic": "Instead, you have set yourself up in arrogance against the Lord of heaven. You had the vessels from his temple brought to you, and you and your nobles, your wives, and your concubines drank wine from them. You praised the gods of silver and gold, bronze, iron, wood, and stone—gods that cannot see, hear, or understand—while you failed to honor the God who holds your very breath in his hand and governs all your ways!",
+      "exegetical_note": "Triple Masoretic Ketiv/Qere: (1) Ketiv קדמיך vs. Qere קָדָמָךְ (‘before you’, H6925); (2) Ketiv ואנתה vs. Qere וְאַנְתְּ (‘and you’, H607); and (3) Ketiv ורברבניך vs. Qere וְרַבְרְבָנָךְ (‘and your nobles’, H7261—unambiguously demonstrating that the Masoretic Aramaic Qere -āk suffix preserves the plural -ayk). All three Qere forms are followed in the primary text. Hithpolel perfect הִתְרוֹמַמְתָּ (רוּם H7313, ‘you have exalted yourself’) indicts Belshazzar before מָרֵא־שְׁמַיָּא (‘the Lord of heaven’, H4756 + H8065, sole occurrence of this title in Daniel). The mocking polemic against senseless idols (‘which do not see or hear or know’, echoing Deut 4:28 and Ps 115:4–7) sharpens the contrast with the living Creator who holds נִשְׁמְתָךְ (‘your life-breath’, H5396, sole Aramaic occurrence in the OT; cognate with Gen 2:7 נִשְׁמַת חַיִּים) in his hand. Swete Old Greek (Dan 5:23) resumes here with a condensed indictment, while Theodotion (Dat 5:23) closely tracks MT."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "DAN-05-P4",
+      "is_poetry": false,
+      "analytical": "Then from before him was sent the palm of the hand, and this writing was inscribed.",
+      "literary": "For that, the palm of the hand was dispatched from his presence, and this writing was inscribed.",
+      "dynamic": "Therefore the hand was sent from his presence, and this inscription was written on the wall.",
+      "exegetical_note": "MAJOR GREEK RECENSION DIVERGENCE: Verses 5:24–25 are empty in Swete Old Greek (Dan 5:24–25), because OG already inserted the wall inscription in its prologue (5:1) and at 5:17; Theodotion (Dat 5:24–25) preserves both verses faithfully matching MT. Two solemn Peil passives—שְׁלִיַחַ (‘was sent’, שְׁלַח H7972) and רְשִׁים (‘was inscribed’, רְשַׁם H7560)—explicitly trace the disembodied פַּסָּא דִי־יְדָא (‘palm of the hand’, v. 5) back to the presence (מִן־קֳדָמוֹהִי) of the offended Lord of heaven."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "DAN-05-P5",
+      "is_poetry": false,
+      "analytical": "And this [is] the writing which was inscribed: ‘Mene, Mene, Tekel, and Parsin.’",
+      "literary": "And these are the words traced out: ‘Mene, Mene, Tekel, and Parsin.’",
+      "dynamic": "This is the message that was inscribed: ‘Mene, Mene, Tekel, and Parsin.’",
+      "exegetical_note": "FAMOUS ARAMAIC WORDPLAY CRUX: The four unvocalized words written on the plaster—מְנֵא מְנֵא תְּקֵל וּפַרְסִין (mĕnēʾ, mĕnēʾ, tĕqēl, ûparsîn)—operate brilliantly on three overlapping levels of Imperial Aramaic philology: (1) Metrological nouns naming weights/coinage in descending value: a mina (מְנֵא, H4484, repeated for emphasis or tallying), a shekel (תְּקֵל, H8625, 1/50th or 1/60th of a mina), and half-minas / two halves (פַּרְסִין, plural of פְּרֵס H6537)—perhaps satirically contrasting the diminishing stature of Neo-Babylonian monarchs; (2) Passive verbal roots unlocked by Daniel’s inspired interpretation in vv. 26–28: ‘numbered’ (מְנָא H4483), ‘weighed’ (תְּקַל H8625), and ‘divided’ (פְּרַס H6537); and (3) A biting double-entendre on פְּרֵס / פָּרַס (‘divided’ / ‘Persia’) in v. 28. Notably, both Swete Old Greek (at 5:1 Μανή, φαρές, θεκέλ and 5:17; Dan 5:25 itself is empty) and Theodotion (Dat 5:25 Μανή, θεκέλ, φαρές) record only three terms, omitting the doubled ‘Mene’ and reading singular ‘Phares’."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "DAN-05-P5",
+      "is_poetry": false,
+      "analytical": "This [is] [the] interpretation of the matter: Mene—God has numbered your kingdom and brought it to completion;",
+      "literary": "Here is the interpretation of each word: Mene—God has reckoned your kingdom and brought it to a close;",
+      "dynamic": "Here is what those words mean: Mene—God has tallied up your reign and brought it to a close;",
+      "exegetical_note": "Daniel deciphers מְנֵא via Peal perfect מְנָה (מְנָא H4483, ‘has numbered / reckoned’), pairing it with Haphel perfect וְהַשְׁלְמַהּ (שְׁלַם H8000, ‘and has completed / brought it to an end’). The twofold ‘Mene’ of v. 25 may underlie the double action of numbering and terminating. Both Swete Old Greek (Dan 5:26, resuming here) and Theodotion (Dat 5:26) align with MT’s sense."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "DAN-05-P5",
+      "is_poetry": false,
+      "analytical": "Tekel—you have been weighed in the scales and have been found lacking;",
+      "literary": "Tekel—you have been weighed upon the scales and found lacking;",
+      "dynamic": "Tekel—you have been placed on the scales and found too light;",
+      "exegetical_note": "Daniel unpacks תְּקֵל via 2ms Peil passive perfect תְּקִילְתָּה (תְּקַל H8625, ‘you have been weighed’; cognate with Hebrew שָׁקַל) in the dual balances (מֹאזַנְיָא H3977; cf. Job 31:6; Ps 62:10 [EV 62:9]) and Hithpeel passive וְהִשְׁתְּכַחַתְּ חַסִּיר (‘and you have been found lacking / deficient’, H7912 + H2627). Swete Old Greek (Dan 5:27) drops the scales imagery entirely (‘cut short and completed’), whereas Theodotion (Dat 5:27) preserves the weighing metaphor (applying it to the kingdom rather than the king personally)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "DAN-05-P5",
+      "is_poetry": false,
+      "analytical": "Peres—your kingdom has been divided and given to [the] Medes and Persians.”",
+      "literary": "Peres—your kingdom has been split apart and handed over to the Medes and Persians.”",
+      "dynamic": "Peres—your empire has been split in two and turned over to the Medes and Persians.”",
+      "exegetical_note": "Shifting from plural פַּרְסִין (‘Parsin’, v. 25) to singular פְּרֵס (‘Peres’, H6537), Daniel springs the climax of the double pun: Peil passive perfect פְּרִיסַת (‘has been divided’, same consonantal root פ־ר־ס) simultaneously announces the kingdom’s partition and names its conquerors, לְמָדַי וּפָרָס (‘to the Medes and Persians’, H4076 + H6540—echoing פְּרֵס directly in פָּרָס!). Both Swete Old Greek (Dan 5:28) and Theodotion (Dat 5:28) closely match the verdict."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "DAN-05-P5",
+      "is_poetry": false,
+      "analytical": "Then Belshazzar commanded, and they clothed Daniel [with] purple, and [put] a chain of gold upon his neck, and made-proclamation concerning him that he should be ruling [as] third in the kingdom.",
+      "literary": "At Belshazzar’s order, they dressed Daniel in royal purple, fastened a gold chain around his neck, and issued a proclamation naming him third in authority over the kingdom.",
+      "dynamic": "Then, at Belshazzar’s command, Daniel was dressed in royal purple, a gold chain was placed around his neck, and he was proclaimed the third highest ruler in the kingdom.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv והמונכא vs. Qere וְהַמְנִיכָא (‘and a chain/necklace’, H2002, third and final occurrence, matching vv. 7, 16), followed here in the primary text. Despite hearing his own death warrant, Belshazzar honors his public oath (v. 16) with royal protocol—Haphel perfects הַלְבִּישׁוּ (‘clothed’, H3848) and הַכְרִזוּ (‘made proclamation’, Persian-cognate verb כְּרַז H3745, cf. כָרוֹזָא ‘herald’ in 3:4)—conferring a third-rank investiture that will outlast the Neo-Babylonian Empire by only hours. Both Swete Old Greek (Dan 5:29) and Theodotion (Dat 5:29) match MT closely."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "DAN-05-P5",
+      "is_poetry": false,
+      "analytical": "In that very night was slain Belshazzar, the Chaldean king.",
+      "literary": "In that very night, Belshazzar, the Chaldean king, was put to death.",
+      "dynamic": "That very night, Babylon’s king, Belshazzar, was cut down.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv כשדיא vs. Qere כַשְׂדָּאָה (‘the Chaldean’, H3779, singular emphatic gentilic vocalization), followed here in the primary text. Notice the slight orthographic metathesis בֵּלְאשַׁצַּר (for usual בֵּלְשַׁאצַּר) and austere Peil passive perfect קְטִיל (‘was slain’, H6992). Babylon fell to Cyrus’s forces on October 12, 539 BCE (the Nabonidus Chronicle confirms the city was taken by Ugbaru/Gubaru without a prolonged siege, and Greek historians Herodotus 1.191 and Xenophon Cyropaedia 7.5 likewise place Babylon’s capture during a nocturnal festival). Swete Old Greek (Dan 5:30) omits explicit mention of Belshazzar’s death (‘the interpretation came upon King Baltasar, and the kingdom was taken from the Chaldeans and given to the Medes and Persians’), whereas Theodotion (Dat 5:30) preserves ἀναιρέθη (‘was slain’). A Masoretic petuchah paragraph break closes chapter 5; note that EV 5:31 corresponds to MT 6:1."
+    }
+  ]
+}

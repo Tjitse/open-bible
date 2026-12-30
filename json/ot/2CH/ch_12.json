@@ -1,0 +1,167 @@
+{
+  "book_code": "2CH",
+  "book_name": "2 Chronicles",
+  "chapter": 12,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2CH-12-P1",
+      "title": "Shishak’s Invasion and Judah’s Humbling",
+      "start_verse": 1,
+      "end_verse": 12
+    },
+    {
+      "id": "2CH-12-P2",
+      "title": "Summary of Rehoboam’s Reign and Death",
+      "start_verse": 13,
+      "end_verse": 16
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2CH-12-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-be when [the] kingdom of Rehoboam was-established and when he had-grown-strong, he forsook the law of YHWH, and all Israel with him.",
+      "literary": "When the rule of Rehoboam was established and he had grown strong, he abandoned the law of Yahweh, and all Israel with him.",
+      "dynamic": "Once Rehoboam’s royal authority was firmly established and he had grown strong, he abandoned the law of Yahweh, and all Israel followed him.",
+      "exegetical_note": "Masoretic paragraph start (1st of 6 in ch. 12: vv. 1, 2, 5, 9, 13, 15). Chapter 12 overview: 16 prose verses (253 Hebrew words), 11 occurrences of the Tetragrammaton (H3068: vv. 1, 2, 5, 6, 7 [2×], 9, 11, 12, 13, 14), zero occurrences of Elohim (H430), H3069, H3050, or H136, zero Ketiv/Qere variants, and full 16/16 coverage in Swete’s Septuagint. Infinitive כְּהָכִין (Hiphil of כּוּן H3559) functions intransitively or passively (‘when [the kingdom] was established’; Swete ὡς ἡτοιμάσθη), paired with nominalized וּכְחֶזְקָתוֹ (‘and at his growing strong’, חֶזְקָה H2393). Verb עָזַב (H5800, ‘forsook/abandoned’) introduces the chapter’s keynote theme (cf. v. 5). Swete’s Septuagint renders singular תּוֹרַת יְהוָה (‘law/instruction of Yahweh’, H8451) as plural τὰς ἐντολὰς Κυρίου (‘the commandments of the Lord’). Chronicles designates the southern realm ‘all Israel’ to underscore its covenantal continuity."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2CH-12-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-be in the fifth year of King Rehoboam, Shishak king of Egypt came-up against Jerusalem, because they had acted-unfaithfully against YHWH,",
+      "literary": "In the fifth year of King Rehoboam, Shishak king of Egypt marched up against Jerusalem, because they had been unfaithful to Yahweh,",
+      "dynamic": "In the fifth year of King Rehoboam’s reign, Shishak king of Egypt marched against Jerusalem because the people had been unfaithful to Yahweh.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 6 in ch. 12). Parallels 1 Kgs 14:25 while supplying the Chronicler’s characteristic theological explanation כִּי מָעֲלוּ בַּיהוָה (‘because they had acted unfaithfully/treacherously against Yahweh’, מָעַל H4603; Swete ὅτι ἥμαρτον ἐναντίον Κυρίου, ‘because they sinned before the Lord’). Shishak (שִׁישַׁק H7895; Swete Σουσακείμ) is identified with Pharaoh Shoshenq I of Egypt’s Twenty-Second Dynasty (c. 925 BCE), whose triumphal relief at Karnak records his campaign across Judah and Israel."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2CH-12-P1",
+      "is_poetry": false,
+      "analytical": "with a thousand and two-hundred chariots and with sixty thousand horsemen; and there was no number to the people who came with him from Egypt: Libyans, Sukkiim, and Cushites.",
+      "literary": "with twelve hundred chariots and sixty thousand horsemen. The people who came with him from Egypt were without number—Libyans, Sukkiim, and Cushites.",
+      "dynamic": "He came with twelve hundred chariots, sixty thousand horsemen, and a countless force of troops who marched with him from Egypt—Libyans, Sukkiim, and Cushites.",
+      "exegetical_note": "Verses 3–8 are unique to Chronicles (absent from 1 Kgs 14). Collective רֶכֶב (H7393, ‘chariots/chariotry’) pairs with פָּרָשִׁים (H6571, ‘horsemen/chariot-warriors’; Swete ἵππων, ‘horses’). Three African allied contingents accompany Shishak: לוּבִים (‘Libyans’, H3864; Shoshenq I himself came of Libyan ancestry), hapax סֻכִּיִּים (‘Sukkiim’, H5525; Swete interprets as Τρωγλοδύται, ‘Troglodytes’ along the Red Sea coast, possibly linked to Egyptian Tkt desert scouts), and כוּשִׁים (‘Cushites’, H3569; Nubians/Ethiopians, Swete Αἰθίοπες)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2CH-12-P1",
+      "is_poetry": false,
+      "analytical": "And he captured the cities of fortifications which belonged to Judah, and came as-far-as Jerusalem.",
+      "literary": "He captured the fortified cities of Judah and came as far as Jerusalem.",
+      "dynamic": "He captured the fortified cities of Judah and advanced all the way to Jerusalem.",
+      "exegetical_note": "Construct phrase עָרֵי הַמְּצֻרוֹת (‘the fortified cities’, literally ‘cities of the fortifications’, מְצוּרָה H4694) poignantly recalls Rehoboam’s recently built network of fifteen Judahite fortresses in 11:5–12, showing that fortifications alone cannot defend a king who abandons Yahweh. Swete’s Septuagint reads plural κατεκράτησαν (‘they took control of’) before shifting back to singular ἦλθεν (‘he came’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2CH-12-P1",
+      "is_poetry": false,
+      "analytical": "Now Shemaiah the prophet came to Rehoboam and [the] officials of Judah who had gathered-themselves to Jerusalem from before Shishak, and he said to them, “Thus has said YHWH: ‘You have forsaken me, and also I have forsaken you into [the] hand of Shishak.’”",
+      "literary": "Then Shemaiah the prophet came to Rehoboam and to the officials of Judah who had gathered at Jerusalem because of Shishak, and said to them, “Thus says Yahweh: ‘You have abandoned me, so I also have abandoned you to the hand of Shishak.’”",
+      "dynamic": "Then the prophet Shemaiah came to Rehoboam and the leaders of Judah, who had assembled in Jerusalem to escape Shishak, and said to them, “This is what Yahweh says: ‘You have abandoned me, so I also have abandoned you into the hands of Shishak.’”",
+      "exegetical_note": "Masoretic paragraph start (3rd of 6 in ch. 12). Shemaiah the prophet (שְׁמַעְיָה הַנָּבִיא H8098 + H5030, previously active in 11:2) delivers a classic measure-for-measure prophetic indictment built on emphatic pronouns and the repeated verb עָזַב (H5800): אַתֶּם עֲזַבְתֶּם אֹתִי וְאַף־אֲנִי עָזַבְתִּי אֶתְכֶם (‘You have forsaken me, so I also have forsaken you’). Here וְאַף carries genuine adverbial force (אַף H637, ‘also/indeed’, contrasting with the homonymous noun אַף H639 ‘anger’ in v. 12). Swete’s Septuagint shifts the second Qal qatal into future tense (κἀγὼ ἐνκαταλείψω ὑμᾶς, ‘and I will abandon you’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2CH-12-P1",
+      "is_poetry": false,
+      "analytical": "Then [the] officials of Israel and the king humbled-themselves, and they said, “Righteous [is] YHWH.”",
+      "literary": "Then the officials of Israel and the king humbled themselves and said, “Yahweh is righteous.”",
+      "dynamic": "Then the leaders of Israel and the king humbled themselves and declared, “Yahweh is in the right.”",
+      "exegetical_note": "Immediate response enacting the covenantal principle of 7:14 through the Chronicler’s signature Niphal verb וַיִּכָּנְעוּ (‘humbled themselves’, כָּנַע H3665; Swete ᾐσχύνθησαν, ‘were put to shame’). Their brief judicial confession צַדִּיק יְהוָה (‘Yahweh is righteous’, צַדִּיק H6662) acknowledges the justice of Yahweh’s covenant discipline (cf. Exod 9:27; Neh 9:33)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2CH-12-P1",
+      "is_poetry": false,
+      "analytical": "And when YHWH saw that they had humbled-themselves, [the] word of YHWH came to Shemaiah, saying, “They have humbled-themselves; I will not destroy them, and I will give to them [as] a little for deliverance, and my wrath shall not be-poured-out on Jerusalem by [the] hand of Shishak.",
+      "literary": "When Yahweh saw that they had humbled themselves, the word of Yahweh came to Shemaiah, saying, “They have humbled themselves. I will not destroy them, but I will grant them a small measure of deliverance, and my wrath will not be poured out upon Jerusalem by the hand of Shishak.",
+      "dynamic": "When Yahweh saw that they had humbled themselves, the word of Yahweh came to Shemaiah: “Because they have humbled themselves, I will not destroy them. I will grant them a limited measure of deliverance, and my fury will not be poured out on Jerusalem through Shishak.",
+      "exegetical_note": "Preserves both occurrences of H3068 (יְהוָה: וּבִרְאוֹת יְהוָה and דְבַר־יְהוָה). Idiomatic כִּמְעַט לִפְלֵיטָה (מְעַט H4592 + פְּלֵיטָה H6413, ‘escape/deliverance’) admits two nuances: quantitative (‘some measure of / a partial deliverance’, matching Swete ὡς μικρὸν εἰς σωτηρίαν and the vassalage qualified in v. 8) or temporal (‘shortly / in a little while’). Verb תִתַּךְ (Qal yiqtol of נָתַךְ H5413, ‘be poured out’) with חֲמָתִי (‘my wrath/heat’, H2534) recurs in 34:21, 25. Swete’s Septuagint omits the final phrase בְּיַד־שִׁישָׁק (‘by the hand of Shishak’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2CH-12-P1",
+      "is_poetry": false,
+      "analytical": "Nevertheless they shall become servants to him, so that they may know my service and [the] service of [the] kingdoms of the lands.”",
+      "literary": "Nevertheless, they will become his servants, so that they may know my service and the service of the kingdoms of the lands.”",
+      "dynamic": "Even so, they will become his subjects so that they may discover what it means to serve me compared with serving the kingdoms of other lands.”",
+      "exegetical_note": "Initial כִּי (H3588) after the negative promises of v. 7 carries adversative force (‘nevertheless/however’). Sharp pedagogical wordplay links לַעֲבָדִים (‘as servants/vassals’, עֶבֶד H5650) with repeated עֲבוֹדָה (H5656, ‘service’): contrasting the liberating covenant service of Yahweh with oppressive foreign vassalage (cf. Deut 28:47–48). Swete’s Septuagint renders plural מַמְלְכוֹת הָאֲרָצוֹת (‘kingdoms of the lands’) in the singular (τῆς βασιλείας τῆς γῆς)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2CH-12-P1",
+      "is_poetry": false,
+      "analytical": "So Shishak king of Egypt came-up against Jerusalem, and he took the treasures of [the] house of YHWH and the treasures of [the] house of the king—everything he took! And he took the shields of gold which Solomon had made.",
+      "literary": "So Shishak king of Egypt marched up against Jerusalem and took away the treasures of the house of Yahweh and the treasures of the king’s house. He took away everything. He also took away the shields of gold that Solomon had made.",
+      "dynamic": "So Shishak king of Egypt marched on Jerusalem and carried off the treasures of the temple of Yahweh and the treasures of the royal palace. He took everything, including the gold shields that Solomon had made.",
+      "exegetical_note": "Masoretic paragraph start (4th of 6 in ch. 12). Rejoins the parallel account of 1 Kgs 14:25–26. Fronted accusative אֶת־הַכֹּל לָקָח (‘everything he took!’) emphasizes the total depletion of Solomonic wealth (the 300 golden shields of 9:16; מָגֵן H4043, Swete θυρεούς). Swete’s Septuagint omits עַל־יְרוּשָׁלִַם (‘against Jerusalem’) at the start of the verse."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2CH-12-P1",
+      "is_poetry": false,
+      "analytical": "And King Rehoboam made in their place shields of bronze, and he committed [them] into [the] hand of [the] commanders of the runners who guarded [the] doorway of [the] house of the king.",
+      "literary": "King Rehoboam made shields of bronze in their place and entrusted them to the commanders of the royal guard who watched over the doorway of the king’s house.",
+      "dynamic": "In their place King Rehoboam made bronze shields and entrusted them to the commanders of the royal guard stationed at the entrance of the palace.",
+      "exegetical_note": "Parallels 1 Kgs 14:27. Bronze (נְחֹשֶׁת H5178) replacing Solomonic gold visually symbolizes Judah’s diminished splendor. Participle הָרָצִים (Qal active participle of רוּץ H7323, literally ‘the runners’; Swete παρατρεχόντων) denotes the elite royal bodyguard who escorted the king’s chariot and guarded the palace entrance. Remarkably, Swete’s Septuagint inserts Σουσακείμ as the subject of the second verb (κατέστησεν ἐπ᾽ αὐτὸν Σουσακεὶμ ἄρχοντας παρατρεχόντων, ‘Shishak appointed over him commanders of the guards’), reinterpreting the guards as an Egyptian garrison."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2CH-12-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-be as-often-as the king entered [the] house of YHWH, the runners came and carried them, and brought them back to [the] guardroom of the runners.",
+      "literary": "Whenever the king went into the house of Yahweh, the guards came and carried them, and afterward returned them to the guardroom.",
+      "dynamic": "Whenever the king went to the temple of Yahweh, the guards would come out carrying the shields and afterward return them to the guardroom.",
+      "exegetical_note": "Parallels 1 Kgs 14:28. Temporal idiom מִדֵּי־בוֹא (literally ‘from the sufficiency of entering’, דַּי H1767) expresses habitual repetition (‘as often as / whenever’). Noun תָּא (H8372, ‘chamber/guardroom’) designates the secure alcove where the ceremonial shields were stored. Swete’s Septuagint markedly paraphrases the second half (εἰσεπορεύοντο οἱ φυλάσσοντες καὶ οἱ παρατρέχοντες καὶ οἱ ἐπιστρέφοντες εἰς ἀπάντησιν τῶν παρατρεχόντων)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2CH-12-P1",
+      "is_poetry": false,
+      "analytical": "And when he humbled-himself, [the] anger of YHWH turned-back from him, so as not to destroy [him] completely; and moreover in Judah there were good things.",
+      "literary": "And when he humbled himself, the anger of Yahweh turned away from him, so as not to bring complete destruction. Moreover, there were good things in Judah.",
+      "dynamic": "Because Rehoboam humbled himself, Yahweh turned his anger away from him and withheld complete destruction. Indeed, there were still good things in Judah.",
+      "exegetical_note": "Unique to Chronicles. The word אַף here is unmistakably the masculine noun ‘anger’ (H639, construct with יְהוָה: אַף־יְהוָה, ‘the anger of Yahweh’; corroborated by Swete ἀπεστράφη ἀπ᾽ αὐτοῦ ὀργὴ Κυρίου, ‘the wrath of the Lord turned away from him’), not the homonymous adverb ‘also/indeed’ (H637, as in v. 5). Preposition מִמֶּנּוּ is third-person masculine singular (‘from him’, referring to Rehoboam), matching Swete ἀπ᾽ αὐτοῦ. Adverbial לְכָלָה (‘to complete destruction/annihilation’, כָּלָה H3617) confirms the sparing of Jerusalem. Singular verb הָיָה precedes its plural subject דְּבָרִים טוֹבִים (‘good things/conditions’, H1697 + H2896; Swete plural ἦσαν λόγοι ἀγαθοί), reflecting standard Hebrew verb-initial agreement."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2CH-12-P2",
+      "is_poetry": false,
+      "analytical": "So King Rehoboam strengthened-himself in Jerusalem and reigned. For Rehoboam [was] a son of forty and one years when he became-king, and seventeen years he reigned in Jerusalem, the city which YHWH had chosen to put his name there out-of all [the] tribes of Israel. And [the] name of his mother [was] Naamah the Ammonitess.",
+      "literary": "So King Rehoboam established himself in Jerusalem and reigned. Rehoboam was forty-one years old when he began to reign, and he reigned seventeen years in Jerusalem, the city that Yahweh had chosen out of all the tribes of Israel to put his name there. His mother’s name was Naamah the Ammonite.",
+      "dynamic": "King Rehoboam consolidated his rule in Jerusalem and continued to reign. He was forty-one years old when he became king, and he reigned seventeen years in Jerusalem, the city Yahweh had chosen from all the tribes of Israel as the place for his name. His mother’s name was Naamah, an Ammonite woman.",
+      "exegetical_note": "Masoretic paragraph start (5th of 6 in ch. 12). Parallels 1 Kgs 14:21, opening with the Chronicler’s transitional Hithpael וַיִּתְחַזֵּק (‘strengthened/established himself’, חָזַק H2388). Preserves the Deuteronomic election formula of Jerusalem as the city chosen by Yahweh לָשׂוּם אֶת־שְׁמוֹ שָׁם (‘to set his name there’, cf. Deut 12:5; 2 Chr 6:6) and notes Rehoboam’s foreign maternal lineage (נַעֲמָה הָעַמֹּנִית, H5279 + H5985)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2CH-12-P2",
+      "is_poetry": false,
+      "analytical": "And he did the evil, because he did not fix his heart to seek YHWH.",
+      "literary": "And he did evil, for he did not set his heart to seek Yahweh.",
+      "dynamic": "He did what was evil because he did not commit his heart to seeking Yahweh.",
+      "exegetical_note": "Concise theological verdict summing up Rehoboam’s reign through two signature Chronicler verbs: Hiphil הֵכִין (‘fix/prepare/set’, כּוּן H3559; Swete κατεύθυνεν, ‘directed’) and לִדְרוֹשׁ (‘to seek’, דָּרַשׁ H1875; cf. 19:3; 30:19; Ezra 7:10). Unlike 1 Kgs 14:22–24, which details Judah’s high places and cultic sins, Chronicles traces apostasy directly to an unsteadfast heart."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2CH-12-P2",
+      "is_poetry": false,
+      "analytical": "Now [the] acts of Rehoboam, the first and the last, are they not written in [the] records of Shemaiah the prophet and of Iddo the seer, for genealogical-enrollment? And [there were] wars of Rehoboam and Jeroboam all the days.",
+      "literary": "Now the acts of Rehoboam, from first to last, are they not written in the chronicles of Shemaiah the prophet and of Iddo the seer, by genealogies? And there were continual wars between Rehoboam and Jeroboam.",
+      "dynamic": "As for the other events of Rehoboam’s reign, from beginning to end, are they not written in the records of the prophet Shemaiah and the seer Iddo, arranged by genealogies? There was continual warfare between Rehoboam and Jeroboam throughout Rehoboam’s reign.",
+      "exegetical_note": "Masoretic paragraph start (6th of 6 in ch. 12). Replaces the ‘Book of the Chronicles of the Kings of Judah’ (1 Kgs 14:29) with prophetic archives: Shemaiah the prophet (הַנָּבִיא H5030) and Iddo the seer (עִדּוֹ הַחֹזֶה H5714 + H2374; Swete Ἀδώ). Rare Hithpael infinitive לְהִתְיַחֵשׂ (‘for genealogical enrollment/by genealogies’, יָחַשׂ H3187) describes the archival format; Swete paraphrases with καὶ πράξεις αὐτοῦ (‘and his deeds’). Nominal clause וּמִלְחֲמוֹת רְחַבְעָם וְיָרָבְעָם כָּל־הַיָּמִים summarizes ongoing border hostilities (cf. 1 Kgs 14:30)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2CH-12-P2",
+      "is_poetry": false,
+      "analytical": "And Rehoboam lay-down with his fathers and was buried in [the] City of David, and Abijah his son reigned in his place.",
+      "literary": "And Rehoboam slept with his fathers and was buried in the City of David, and Abijah his son reigned in his place.",
+      "dynamic": "Rehoboam rested with his ancestors and was buried in the City of David, and his son Abijah succeeded him as king.",
+      "exegetical_note": "Parallels 1 Kgs 14:31, substituting the full theophoric name אֲבִיָּה (‘Abijah’, H29, ‘Yah[weh] is my father’) for the shorter form אֲבִיָּם (‘Abijam’) used in Kings. Idiom וַיִּשְׁכַּב עִם־אֲבֹתָיו (‘lay down/slept with his fathers’, שָׁכַב H7901) is the standard royal death formula; Swete’s Septuagint expands it to ἀπέθανεν ... καὶ ἐτάφη (‘died and was buried’)."
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "book_code": "LEV",
+  "book_name": "Leviticus",
+  "chapter": 19,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "LEV-19-P1",
+      "title": "The Call to Holiness: Parents, Sabbaths, Idols, and Peace Offerings",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "LEV-19-P2",
+      "title": "Gleanings, Social Justice, and Loving Your Neighbor as Yourself",
+      "start_verse": 9,
+      "end_verse": 18
+    },
+    {
+      "id": "LEV-19-P3",
+      "title": "Forbidden Mixtures, a Betrothed Servant Woman, and New Orchards",
+      "start_verse": 19,
+      "end_verse": 25
+    },
+    {
+      "id": "LEV-19-P4",
+      "title": "Pagan Practices Forbidden; Reverence for Sanctuary and Elders",
+      "start_verse": 26,
+      "end_verse": 32
+    },
+    {
+      "id": "LEV-19-P5",
+      "title": "Love for the Resident Alien and Honest Measures",
+      "start_verse": 33,
+      "end_verse": 37
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LEV-19-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "WLC opens a major paragraph break inaugurating Leviticus 19, the theological and ethical heart of the Holiness Code (chs. 17–26) and of the entire book of Leviticus, uniting every commandment of the Decalogue with daily agrarian compassion, courtroom justice, worship purity, and neighbor-love (v. 18, extended to the resident alien in v. 34). DIVINE-NAME & CHAPTER AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 22× across Leviticus 19 (vv. 1, 2, 3, 4, 5, 8, 10, 12, 14, 16, 18, 21, 22, 24, 25, 28, 30, 31, 32, 34, 36, 37), including 16× in the rhythmic covenantal refrain אֲנִי יְהוָה (‘I am Yahweh’ / ‘I am Yahweh your God’); H430 (אֱלֹהִים) occurs 12×—11× denoting Israel’s one ‘God’ and 1× denoting pagan ‘gods’ at 19:4#5 (the sole plural pagan occurrence in Lev 16–27!); Ketiv/Qere pairs occur 0×; Pentateuchal Qere Perpetuum הִוא occurs 2× (vv. 8, 20); all 37 verses are prose; and Swete LXX aligns 1:1 across all 37 verses. VERIFIED QUMRAN DSS BOUNDS FOR LEVITICUS 19: 11Q1 (11QpaleoLevᵃ) is strictly extant at 19:1–4; 4Q23 (4QLev-Numᵃ, DJD XII) strictly at 19:3–8; 1Q3 (1QpaleoLev-Num, DJD I) strictly at 19:30–34; and 4Q26a (4QLevᵉ, DJD XII) strictly at 19:34–37; ZERO Qumran or Masada fragments survive at 19:9–29 (including 19:18 and 19:26). First of 22× H3068 tokens; 11Q1 is extant here."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LEV-19-P1",
+      "is_poetry": false,
+      "analytical": "“Speak to all [the] congregation of [the] sons of Israel, and you shall say to them, ‘Holy you shall be, for holy [am] I, YHWH your God.",
+      "literary": "“Speak to all the congregation of the people of Israel and say to them, ‘You shall be holy, for I, Yahweh your God, am holy.",
+      "dynamic": "“Speak to the entire Israelite community and tell them, ‘Be holy, because I, Yahweh your God, am holy.",
+      "exegetical_note": "OSHB OVERRIDE: Token 15 אֱלֹהֵיכֶם (H430, ‘your God,’ first of 12× H430 tokens in ch. 19) prints erroneous gloss ‘rulers; judges; divine ones; angels.’ THEMATIC BANNER OF THE HOLINESS CODE: Uniquely in Leviticus, Moses is commanded to address כָּל־עֲדַת בְּנֵי־יִשְׂרָאֵל (‘all the congregation of the sons of Israel,’ locked עֵדָה H5712; Swete LXX omits כָּל and renders τῇ συναγωγῇ), emphasizing that holiness is NOT a priestly monopoly but the vocation of every Israelite in family, farm, courtroom, and marketplace. Fronted adjective קְדֹשִׁים תִּהְיוּ כִּי קָדוֹשׁ אֲנִי יְהוָה אֱלֹהֵיכֶם (locked קָדוֹשׁ H6918, ‘holy’; Swete LXX Ἅγιοι ἔσεσθε, ὅτι ἐγὼ ἅγιος Κύριος ὁ θεὸς ὑμῶν) echoes 11:44–45 and is quoted directly in 1 Pet 1:16 as the abiding ethical charter of God’s people. Second of 22× H3068 tokens and first of 16× אֲנִי יְהוָה refrains in ch. 19. DSS WITNESS: 11Q1 (11QpaleoLevᵃ) is extant here."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LEV-19-P1",
+      "is_poetry": false,
+      "analytical": "Each [person], his mother and his father you [pl.] shall fear [revere], and my Sabbaths you shall keep; I [am] YHWH your God.",
+      "literary": "Every one of you shall revere his mother and his father, and you shall keep my Sabbaths. I am Yahweh your God.",
+      "dynamic": "Every one of you must revere his mother and father, and you must keep my Sabbaths. I am Yahweh your God.",
+      "exegetical_note": "OSHB OVERRIDE: Token 10 אֱלֹהֵיכֶם (H430, ‘your God’) prints ‘rulers; judges; divine ones; angels.’ Immediately translates the call to holiness into the two pillars of covenant home life, echoing the Fifth and Fourth Commandments in remarkable form: (1) MT places mother BEFORE father (אִמּוֹ וְאָבִיו, deliberately reversing Exod 20:12 to safeguard maternal dignity—note Swete LXX harmonizes back to πατέρα ... καὶ μητέρα!) and replaces כָּבַד (‘honor’) with locked verb יָרֵא (H3372, ‘fear / revere,’ the very awe normally directed toward God and his sanctuary, vv. 14, 30, 32); (2) pairs parental reverence directly with keeping locked שַׁבְּתֹתַי (שַׁבָּת H7676, ‘my Sabbaths,’ echoed in v. 30 and 26:2). Third of 22× H3068 tokens and second of 16× אֲנִי יְהוָה refrains. DSS WITNESSES: Both 11Q1 (11QpaleoLevᵃ, extant 19:1–4) and 4Q23 (4QLev-Numᵃ, extant 19:3–8) attest this verse."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LEV-19-P1",
+      "is_poetry": false,
+      "analytical": "Do not turn to the worthless-idols, and gods of cast-metal you shall not make for yourselves; I [am] YHWH your God.",
+      "literary": "Do not turn to idols, and do not make for yourselves cast metal gods. I am Yahweh your God.",
+      "dynamic": "Do not turn to worthless idols or make cast metal gods for yourselves. I am Yahweh your God.",
+      "exegetical_note": "THREE CRITICAL OSHB OVERRIDES & SOLE PLURAL ‘GODS’ IN LEV 16–27: (1) Token 5 וֵאלֹהֵי (H430) is the ONLY occurrence of אֱלֹהִים among all 49 tokens in Lev 16–27 that denotes pagan ‘gods’ rather than Israel’s one God (contrasting with token 12 אֱלֹהֵיכֶם ‘your God’ at clause end, where OSHB also prints ‘rulers; judges; angels’); (2) token 6 מַסֵּכָה (H4541) prints erroneous homograph gloss ‘woven stuff; web’ instead of ‘molten / cast metal’ (from נָסַךְ ‘pour out molten metal’; Swete LXX θεοὺς χωνευτούς, echoing Exod 34:17!). Opening jussive אַל־תִּפְנוּ אֶל־הָאֱלִילִים employs mocking noun אֱלִילִים (H457, ‘worthless idols / nonentities,’ paronomastic with אֵל ‘God’ and אַל ‘not / nothing’; Swete LXX εἰδώλοις), echoing the First and Second Commandments. Fourth of 22× H3068 tokens and third of 16× אֲנִי יְהוָה refrains. DSS WITNESSES: Both 11Q1 (last extant verse in ch. 19) and 4Q23 are extant here."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LEV-19-P1",
+      "is_poetry": false,
+      "analytical": "And when you sacrifice a sacrifice of peace-offerings to YHWH, for your acceptance you shall sacrifice it.",
+      "literary": "And when you offer a sacrifice of peace offerings to Yahweh, you shall offer it so that you may be accepted.",
+      "dynamic": "When you sacrifice a fellowship offering to Yahweh, you must offer it in a way that will be accepted on your behalf.",
+      "exegetical_note": "Moves directly from rejecting idols (v. 4) to proper covenant fellowship meals with Yahweh (vv. 5–8), recapitulating the peace-offering regulations of Lev 7:15–18. Combines Qal תִזְבְּחוּ with cognate noun זֶבַח (H2076 / H2077, ‘sacrifice’) and locked plural שְׁלָמִים (H8002, ‘peace-offerings’ in OAV/OLV, ‘fellowship offering’ in ODV; Swete LXX θυσίαν σωτηρίου ‘sacrifice of well-being/salvation’). Prepositional phrase לִרְצֹנְכֶם (רָצוֹן H7522, ‘for your acceptance / so that you may be accepted,’ cf. 1:3; 22:19, 29) makes ritual compliance essential to divine acceptance. SWETE LXX SCRIBAL CORRUPTION: Swete LXX Codex Vaticanus prints δεκάτην ὑμῶν (‘your tenth/tithe’), a famous inner-Greek corruption of original δεκτήν (‘acceptable’). Fifth of 22× H3068 tokens. DSS WITNESS: 4Q23 (4QLev-Numᵃ) is extant here."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LEV-19-P1",
+      "is_poetry": false,
+      "analytical": "On [the] day of your sacrifice it shall be eaten, and on the next-day; and that-which-remains until [the] third day shall be burned in the fire.",
+      "literary": "It shall be eaten on the day you sacrifice it or on the next day, and whatever remains until the third day shall be burned with fire.",
+      "dynamic": "It must be eaten on the day you sacrifice it or on the following day; anything left over until the third day must be burned in fire.",
+      "exegetical_note": "Specifies the two-day sacred eating window (בְּיוֹם זִבְחֲכֶם ... וּמִמָּחֳרָת, matching vow and freewill peace offerings in 7:16–17; contrast thanksgiving offerings limited to one day in 7:15; 22:30). Niphal participle וְהַנּוֹתָר (יָתַר H3498, ‘that which remains over’) left to day three must be completely destroyed by fire (בָּאֵשׁ יִשָּׂרֵף, Niphal of שָׂרַף H8313) rather than decaying or being put to common use. Swete LXX mirrors MT 1:1. DSS WITNESS: 4Q23 (4QLev-Numᵃ) is extant here."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LEV-19-P1",
+      "is_poetry": false,
+      "analytical": "And if being-eaten it is eaten on the third day, a foul-thing [tainted-meat] [is] it; it shall not be accepted.",
+      "literary": "If it is eaten at all on the third day, it is tainted; it shall not be accepted.",
+      "dynamic": "If any of it is eaten at all on the third day, it is tainted and unfit; the offering will not be accepted.",
+      "exegetical_note": "Emphatic Niphal infinitive absolute + Niphal yiqtol הֵאָכֹל יֵאָכֵל (‘being eaten it is eaten’ / ‘is eaten at all,’ mirrored by Swete LXX βρώσει βρωθῇ) brands any third-day meat with the rare technical cultic term פִּגּוּל (H6292, ‘tainted / foul / rejected meat’—occurring only 4× in the OT: Lev 7:18; 19:7; Isa 65:4; Ezek 4:14; Swete LXX ἄθυτον ‘unfit for sacrifice’). Niphal yiqtol לֹא יֵרָצֶה employs homograph רָצָה I (H7521, ‘be accepted favorably,’ contrasting with רָצָה II ‘pay off / make amends’ in Lev 26:34, 41, 43). DSS WITNESS: 4Q23 (4QLev-Numᵃ) is extant here."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LEV-19-P1",
+      "is_poetry": false,
+      "analytical": "And the one eating it shall bear his iniquity, because [the] holy-thing of YHWH he has profaned; and that soul [person] shall be cut-off from his kin [peoples].",
+      "literary": "Everyone who eats it shall bear his iniquity, because he has profaned what is holy to Yahweh, and that person shall be cut off from his people.",
+      "dynamic": "Anyone who eats it will be held responsible for his guilt, because he has desecrated what is holy to Yahweh; that person must be cut off from his people.",
+      "exegetical_note": "OSHB GLOSS NOTE: Token 12 מֵעַמֶּיהָ (plural of עַם H5971 with 3fs suffix agreeing with feminine הַנֶּפֶשׁ) means ‘from his/its people [kin],’ matching the standard Levitical karet formula. Notice MT’s morphologically plural construct participle וְאֹכְלָיו (lit. ‘its eaters’) functioning idiomatically with distributive singular predicates (עֲוֺנוֹ יִשָּׂא ... חִלֵּל; Swete LXX renders singular ὁ δὲ ἔσθων αὐτό in clause 1 but plural αἱ ψυχαὶ αἱ ἔσθουσαι in clause 2). Locked Piel חִלֵּל (חָלַל III H2490, ‘profaned / desecrated’; Swete LXX ἐβεβήλωσεν) defines the core offense: treating קֹדֶשׁ יְהוָה (locked קֹדֶשׁ H6944, ‘the holy thing of Yahweh’) as ordinary food incurs locked excision וְנִכְרְתָה (כָּרַת H3772). Pentateuchal Qere Perpetuum הַהִוא stands at token 11. Sixth of 22× H3068 tokens. DSS WITNESS: 4Q23 (4QLev-Numᵃ) is extant here (last extant verse of 4Q23 in ch. 19)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LEV-19-P2",
+      "is_poetry": false,
+      "analytical": "And in your [pl.] reaping [the] harvest of your [pl.] land, you [sg.] shall not finish [the] edge [corner] of your field to reap, and [the] gleaning of your harvest you shall not glean.",
+      "literary": "When you reap the harvest of your land, you shall not reap your field right up to its edge, nor shall you gather the gleanings of your harvest.",
+      "dynamic": "When you reap the harvest of your land, do not harvest all the way to the edges of your field, and do not gather the gleanings left behind from your harvest.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Both occurrences of verb קָצַר (H7114b, token 1 וּבְקֻצְרְכֶם ‘when you reap’ and token 9 לִקְצֹר ‘to reap’) print erroneous homograph gloss ‘be short; shorten’ (H7114a). Pivots seamlessly from sanctuary sacrifice (vv. 5–8) to concrete economic solidarity with the vulnerable (vv. 9–10, repeated in 23:22 and expanded in Deut 24:19–22; vividly illustrated in Ruth 2). Notice the engaging shift from corporate 2mp protasis (‘when you [pl.] reap the harvest of your [pl.] land’) to personal 2ms landowner obligations (‘your [sg.] field ... your [sg.] harvest’). Leaving פְּאַת שָׂדְךָ (‘the edge/corner of your field,’ foundation of rabbinic peʾah charity law) and the fallen stalks (cognate לֶקֶט ... תְלַקֵּט) protects the dignity of the poor by letting them harvest their own food rather than beg. (ZERO Qumran or Masada fragments are extant across 19:9–29.)"
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LEV-19-P2",
+      "is_poetry": false,
+      "analytical": "And your vineyard you shall not strip-bare, and [the] fallen-grapes of your vineyard you shall not glean; for the poor and for the sojourner [resident-alien] you shall leave them; I [am] YHWH your God.",
+      "literary": "And you shall not strip your vineyard bare, nor shall you gather the fallen grapes of your vineyard; you shall leave them for the poor and for the resident alien. I am Yahweh your God.",
+      "dynamic": "Do not strip your vineyard bare or pick up the fallen grapes of your vineyard; leave them for the poor and for the resident alien. I am Yahweh your God.",
+      "exegetical_note": "THREE OSHB OVERRIDES: Token 3 תְעוֹלֵל (Poel of עָלַל H5953, ‘glean / strip bare a vineyard a second time’; Swete LXX ἐπανατρυγήσεις) prints erroneous gloss ‘act; play the child’; token 10 תַּעֲזֹב (Qal of עָזַב H5800a, ‘leave’) prints homograph gloss ‘restore; repair’ (H5800b); and token 14 אֱלֹהֵיכֶם (H430, ‘your God’) prints ‘rulers; judges; angels.’ Features OT hapax noun פֶּרֶט (H6528, ‘fallen / scattered grapes’; Swete LXX τοὺς ῥῶγας). Pairs Israel’s two landless classes—the poor (הֶעָנִי H6041) and the locked resident alien (הַגֵּר H1616; Swete LXX τῷ προσηλύτῳ)—anchoring agrarian generosity directly in Yahweh’s sovereign ownership of the land. Seventh of 22× H3068 tokens and fourth of 16× אֲנִי יְהוָה refrains."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LEV-19-P2",
+      "is_poetry": false,
+      "analytical": "You [pl.] shall not steal, and you shall not deal-deceitfully, and you shall not lie, each against his fellow-citizen [neighbor].",
+      "literary": "You shall not steal, you shall not deal falsely, and you shall not lie to one another.",
+      "dynamic": "You must not steal, you must not cheat, and you must not lie to one another.",
+      "exegetical_note": "Echoes the Eighth and Ninth Commandments (Exod 20:15–16) in rapid staccato 2mp prohibitions: גָּנַב (H1589, ‘steal’), Piel כָּחַשׁ (H3584, ‘deny falsely / cheat / deal deceitfully,’ cf. Lev 6:2 [MT 5:21]), and Piel שָׁקַר (H8266, ‘deal falsely / lie’) directed אִישׁ בַּעֲמִיתוֹ (‘each against his fellow citizen / neighbor,’ locked עָמִית H5997; Swete LXX renders the third clause οὐ συκοφαντήσει ἕκαστος τὸν πλησίον ‘each shall not falsely accuse his neighbor’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LEV-19-P2",
+      "is_poetry": false,
+      "analytical": "And you [pl.] shall not swear by my name to falsehood, and so profane [the] name of your [sg.] God; I [am] YHWH.",
+      "literary": "You shall not swear by my name falsely, and so profane the name of your God. I am Yahweh.",
+      "dynamic": "You must not swear falsely by my name, for that would desecrate the name of your God. I am Yahweh.",
+      "exegetical_note": "OSHB OVERRIDE: Token 8 אֱלֹהֶיךָ (H430, ‘your God’) prints ‘rulers; judges; angels.’ Echoes the Third Commandment (Exod 20:7; cf. Matt 5:33), binding truthful speech directly to the holiness of Yahweh’s name: Niphal תִשָּׁבְעוּ בִשְׁמִי לַשָּׁקֶר (‘swear by my name for falsehood,’ שָׁבַע H7650 + שֶׁקֶר H8267) leads inevitably to resultative Piel weqatal וְחִלַּלְתָּ (locked חָלַל III H2490, ‘and so profane,’ shifting sharply from 2mp to direct 2ms address!). SWETE LXX DIVERGENCE: Swete LXX converts the result clause into a second negated plural command (καὶ οὐ βεβηλώσετε ‘and you shall not profane’) and expands final אֲנִי יְהוָה with ὁ θεὸς ὑμῶν (‘your God’). Eighth of 22× H3068 tokens and fifth of 16× אֲנִי יְהוָה refrains."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LEV-19-P2",
+      "is_poetry": false,
+      "analytical": "You shall not oppress your neighbor, and you shall not rob; [the] wages of a hired-worker shall not remain-overnight with you until morning.",
+      "literary": "You shall not oppress your neighbor or rob him; the wages of a hired worker shall not stay with you overnight until morning.",
+      "dynamic": "You must not exploit your neighbor or rob him. You must not hold back the wages of a hired worker overnight until morning.",
+      "exegetical_note": "OSHB OVERRIDE: Token 8 תָלִין (Qal yiqtol 3fs of לוּן H3885a, ‘lodge / remain overnight,’ agreeing with feminine פְּעֻלַּת; Swete LXX κοιμηθήσεται ‘shall sleep’) prints erroneous homograph gloss ‘murmur; cause to murmur’ (H3885b). First occurrence in Leviticus 19 of locked ethical noun רֵעַ (H7453, ‘neighbor / fellow,’ recurring in vv. 16, 18; Swete LXX τὸν πλησίον). Paired verbs עָשַׁק (H6231, ‘oppress / extort / defraud’) and גָּזַל (H1497, ‘rob / seize by force’) culminate in protecting day-laborers (שָׂכִיר H7916) who depended on each day’s earnings (פְּעֻלָּה H6468) to feed their families that evening—paralleled in Deut 24:14–15 and echoed in Jas 5:4."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LEV-19-P2",
+      "is_poetry": false,
+      "analytical": "You shall not curse a deaf [person], and before [the face of] a blind [person] you shall not put a stumbling-block, but you shall fear your God; I [am] YHWH.",
+      "literary": "You shall not curse the deaf or put a stumbling block before the blind, but you shall fear your God. I am Yahweh.",
+      "dynamic": "You must not curse a deaf person or place a stumbling block in front of a blind person; instead, revere your God. I am Yahweh.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Token 2 תְקַלֵּל (Piel of קָלַל H7043, ‘curse / revile’) prints Qal gloss ‘be slight; swift; trifling’; token 10 מֵּאֱלֹהֶיךָ (H430, ‘your God’) prints ‘rulers; judges; angels.’ Safeguards those who cannot detect or retaliate against hidden malice—the deaf (חֵרֵשׁ H2795) cannot hear a spoken curse, and the blind (עִוֵּר H5787) cannot see an obstacle (מִכְשׁוֹל H4383; Swete LXX σκάνδαλον, later broadened in Jewish and Pauline ethics to forbidding misleading advice or spiritual entrapment, cf. Rom 14:13; Deut 27:18). Crucially, the sanction rests on וְיָרֵאתָ מֵּאֱלֹהֶיךָ (‘and you shall fear your God,’ locked יָרֵא H3372): even when no human witness knows, Yahweh hears and sees! Swete LXX inserts Κύριον before τὸν θεόν σου and adds ὁ θεὸς ὑμῶν at verse end. Ninth of 22× H3068 tokens and sixth of 16× אֲנִי יְהוָה refrains."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LEV-19-P2",
+      "is_poetry": false,
+      "analytical": "You [pl.] shall not do injustice in the judgment; you [sg.] shall not lift [the] face of [the] poor, and you shall not honor [the] face of [the] great; in righteousness you shall judge your fellow-citizen [neighbor].",
+      "literary": "You shall commit no injustice in judgment; you shall not favor the poor or defer to the powerful, but judge your neighbor with righteousness.",
+      "dynamic": "Do not pervert justice when judging a case; do not show partiality to the poor or favoritism to the powerful, but judge your fellow citizen fairly.",
+      "exegetical_note": "Articulates the Torah’s uncompromising standard of blind judicial impartiality (cf. Exod 23:2–3, 6–8; Deut 1:17; 16:19; Jas 2:1–9): forbidding BOTH sentimental favoritism toward the weak (לֹא־תִשָּׂא פְנֵי־דָל, lit. ‘do not lift up the face of the poor,’ נָשָׂא פָנִים being the Hebrew idiom for partiality; Swete LXX οὐ λήμψῃ πρόσωπον πτωχοῦ) AND sycophantic deference to the powerful (וְלֹא תֶהְדַּר פְּנֵי גָדוֹל, using הָדַר H1921 ‘honor / defer to’—the very verb positively commanded toward elders outside the courtroom in v. 32!). Notice the shift from corporate 2mp (לֹא־תַעֲשׂוּ עָוֶל בַּמִּשְׁפָּט, repeated verbatim in v. 35) to individual judge 2ms (תִשָּׂא ... תֶהְדַּר ... תִּשְׁפֹּט) judging locked עֲמִיתֶךָ (H5997) in righteousness (בְּצֶדֶק H6664)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LEV-19-P2",
+      "is_poetry": false,
+      "analytical": "You shall not go [about as] a slanderer among your kin [peoples]; you shall not stand against [by] [the] blood of your neighbor; I [am] YHWH.",
+      "literary": "You shall not go about as a slanderer among your people, and you shall not stand against the blood of your neighbor. I am Yahweh.",
+      "dynamic": "Do not go about spreading slander among your people, and do not endanger your neighbor’s life or stand idly by when his life is at stake. I am Yahweh.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Token 4 בְּעַמֶּיךָ (plural of עַם H5971 with 2ms suffix, ‘among your people / kin’) prints singular ‘kinsman,’ and token 7 עַל (H5921, ‘against / by / over’) prints ‘forasmuch as.’ Pairs two lethal threats to community solidarity: (1) הָלַךְ רָכִיל (‘go about as a slanderer / talebearer,’ רָכִיל H7400, cogn. רֹכֵל ‘peddler,’ depicting a malicious gossip peddling ruinous rumors; Swete LXX πορεύσῃ δόλῳ ‘walk with deceit’); and (2) לֹא תַעֲמֹד עַל־דַּם רֵעֶךָ (lit. ‘you shall not stand over/against the blood of your neighbor,’ locked רֵעַ H7453), which encompasses both bearing hostile capital witness/profiting from a neighbor’s death AND standing passively by when a neighbor’s life is in mortal peril (famous basis of Jewish duty-to-rescue law). Swete LXX adds ὁ θεὸς ὑμῶν at clause end. Tenth of 22× H3068 tokens and seventh of 16× אֲנִי יְהוָה refrains."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LEV-19-P2",
+      "is_poetry": false,
+      "analytical": "You shall not hate your brother in your heart; reproving you shall reprove your fellow-citizen [neighbor], and you shall not bear sin on-account-of him.",
+      "literary": "You shall not hate your brother in your heart, but you shall surely reprove your neighbor, so that you do not bear sin because of him.",
+      "dynamic": "Do not harbor hatred against your brother in your heart. Instead, honestly confront your neighbor when he wrongs you, so that you will not incur guilt because of him.",
+      "exegetical_note": "OSHB OVERRIDE: Token 12 עָלָיו (עַל H5921, ‘because of him / on his account’) prints ‘forasmuch as.’ Penetrates from outward speech (v. 16) straight into inward motivation—בִּלְבָבֶךָ (‘in your heart,’ לֵבָב H3824; Swete LXX τῇ διανοίᾳ σου ‘in your mind’), anticipating Jesus’s teaching on heart-anger in Matt 5:21–26. Emphatic Hiphil infinitive absolute + yiqtol הוֹכֵחַ תּוֹכִיחַ (יָכַח H3198, ‘reproving you shall reprove’ / ‘surely reprove’; Swete LXX ἐλεγμῷ ἐλέγξεις) commands candid, restorative confrontation (cf. Matt 18:15; Luke 17:3) rather than festering silent resentment. Final clause וְלֹא־תִשָּׂא עָלָיו חֵטְא (‘and you shall not bear sin on account of him,’ חֵטְא H2399) warns both against incurring personal guilt through hidden malice and against becoming complicit by failing to warn a brother in error."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LEV-19-P2",
+      "is_poetry": false,
+      "analytical": "You shall not take-vengeance and you shall not keep [a grudge against] [the] sons of your people, but you shall love [show-love to] your neighbor as yourself; I [am] YHWH.",
+      "literary": "You shall not take vengeance or bear a grudge against your own people, but you shall love your neighbor as yourself. I am Yahweh.",
+      "dynamic": "Do not seek revenge or hold a grudge against anyone among your people; instead, love your neighbor as yourself. I am Yahweh.",
+      "exegetical_note": "CANONICAL SUMMIT OF BIBLICAL ETHICS — LOVE YOUR NEIGHBOR AS YOURSELF: OSHB gloss note on token 7 עַמֶּךָ (עַם H5971, ‘your people,’ printed ‘kinsman’). Prohibits both outward retaliation (לֹא־תִקֹּם, נָקַם H5358 ‘take vengeance’; Swete LXX οὐκ ἐκδικᾶταί σου ἡ χείρ ‘your hand shall not avenge’) and inward lingering resentment (וְלֹא־תִטֹּר, נָטַר H5201 ‘keep [wrath] / bear a grudge,’ elliptical idiom as in Jer 3:5; Ps 103:9; Swete LXX οὐ μηνιεῖς), crowning the entire ethical sequence with וְאָהַבְתָּ לְרֵעֲךָ כָּמוֹךָ (‘and you shall love your neighbor as yourself,’ locked אָהַב H157 + locked רֵעַ H7453). CRUCIAL HEBREW SYNTAX: Unlike usual direct-object אָהַב אֶת־, the dative construction אָהַב + לְ occurs ONLY three times in the entire Old Testament—here (19:18), its exact twin for the resident alien (19:34), and Hiram’s treaty loyalty to David (1 Kgs 5:15)—signifying concrete, active covenantal care and practical goodwill rather than mere private emotion! Likewise, כָּמוֹךָ carries rich dual force: both adverbial (‘love him as you love yourself’) and substantive (‘for he is a fellow human being like yourself’). Verbatim Swete LXX καὶ ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν is cited by Jesus as the second great commandment summing up the Law and the Prophets (Matt 22:39; Mark 12:31; Luke 10:27), by Paul as the fulfillment of the entire Torah (Rom 13:9; Gal 5:14), and by James as the ‘royal law’ (Jas 2:8). Eleventh of 22× H3068 tokens and eighth of 16× אֲנִי יְהוָה refrains. (Zero Qumran scrolls are extant at 19:18.)"
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LEV-19-P3",
+      "is_poetry": false,
+      "analytical": "My statutes you [pl.] shall keep: your [sg.] livestock you shall not cause-to-mate [with] two-kinds; your field you shall not sow [with] two-kinds; and a garment of two-kinds, mixed-fabric, shall not come-up upon you.",
+      "literary": "You shall keep my statutes. You shall not let your livestock breed with a different kind; you shall not sow your field with two kinds of seed, nor shall you wear a garment woven of two kinds of material.",
+      "dynamic": "You must keep my statutes. Do not crossbreed two different kinds of livestock, do not plant your field with two kinds of seed, and do not wear clothing woven from two different kinds of material.",
+      "exegetical_note": "OSHB OVERRIDE: Token 17 עָלֶיךָ (עַל H5921, ‘upon you’) prints ‘forasmuch as.’ Opens the second major half of Leviticus 19 with the programmatic summons אֶת־חֻקֹּתַי תִּשְׁמֹרוּ (‘You shall keep my statutes,’ locked חֻקָּה H2708; Swete LXX singular Τὸν νόμον μου). Threefold dual noun כִּלְאַיִם (H3610, ‘two different kinds’—occurring only here and Deut 22:9) guards God’s creational order of distinct ‘kinds’ (לְמִינוֹ, Gen 1:11–25) across animal husbandry (Hiphil תַרְבִּיעַ from רָבַע H7250 ‘mate’), agriculture (שָׂדְךָ ‘your field’—note Swete LXX harmonizes to ἀμπελῶνά σου ‘your vineyard’ after Deut 22:9!), and textiles via rare noun שַׁעַטְנֵז (H8162, ‘mixed fabric,’ probably an Egyptian loanword occurring ONLY here and Deut 22:11 where it is explicitly defined as wool and linen together; Swete LXX κίβδηλον ‘adulterated/counterfeit’). Only the high priest’s ephod and Tabernacle curtains legitimately blended wool and linen, reserving mixed fabric for sacred space."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LEV-19-P3",
+      "is_poetry": false,
+      "analytical": "And a man, when he lies with a woman [with] an emission [lying] of seed, and she [is] a female-servant designated [betrothed] to a man, and ransomed she has not been ransomed, or freedom has not been given to her—an inquiry [judicial-penalty] there shall be; they shall not be put-to-death, because she was not freed.",
+      "literary": "If a man lies with a female servant designated for another man, and she has not yet been ransomed or given her freedom, a judicial penalty shall be imposed; they shall not be put to death, because she was not free.",
+      "dynamic": "If a man has sexual relations with a servant woman who is pledged to another man, and she has not yet been ransomed or granted her freedom, there must be a judicial inquiry and penalty. However, they must not be put to death, because she had not been set free.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Token 10 נֶחֱרֶפֶת (Niphal participle of חָרַף H2778b, ‘designated / betrothed / promised [to a man]’; Swete LXX διαπεφυλαγμένη ‘reserved’) prints erroneous homograph gloss ‘reproach; taunt’ (H2778a); token 15 אוֹ (H176, ‘or’) prints ‘desire.’ WLC opens a paragraph break for this specialized casuistic case (vv. 20–22), mediating between the sexual ethics of ch. 18 and the full adultery penalty of 20:10 / Deut 22:22–24. Pentateuchal Qere Perpetuum וְהִוא stands at token 8. Features Hophal infinitive absolute + Niphal qatal of locked פָּדָה (H6299, וְהָפְדֵּה לֹא נִפְדָּתָה ‘has not been ransomed at all’), OT hapax noun חֻפְשָׁה (H2668, ‘freedom’) + Pual hapax חֻפָּשָׁה (H2666, ‘was set free’), and OT hapax legal noun בִּקֹּרֶת (H1244, from בָּקַר ‘inquire / examine’—denoting a formal judicial inquiry, penalty, or compensation; Swete LXX ἐπισκοπὴ ἔσται αὐτοῖς ‘there shall be an investigation/visitation for them’; rabbinic tradition interpreted it as scourging). Because the betrothed maidservant had not yet received full emancipated legal status, the capital sanction does not apply, and the offending man must still bring an expiatory reparation offering (vv. 21–22)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LEV-19-P3",
+      "is_poetry": false,
+      "analytical": "And he shall bring his guilt-offering [reparation-offering] to YHWH, to [the] entrance of [the] tent of meeting—a ram of a guilt-offering [reparation-offering].",
+      "literary": "He shall bring his guilt offering to Yahweh, to the entrance of the tent of meeting, a ram for a guilt offering.",
+      "dynamic": "The man must bring a ram as his reparation offering to Yahweh at the entrance of the tent of meeting.",
+      "exegetical_note": "OSHB OVERRIDE: Token 9 אֵיל (אַיִל H352, ‘ram’) prints erroneous homograph gloss ‘leader; chief.’ Requires the offending man to present locked אָשָׁם (H817, ‘guilt-offering [reparation-offering]’ in OAV, ‘guilt offering’ in OLV, ‘reparation offering’ in ODV—the sole passage in Lev 16–27 where אָשָׁם occurs, 3× across vv. 21–22; Swete LXX κριὸν πλημμελίας) at the locked entrance of the tent of meeting (פֶּתַח אֹהֶל מוֹעֵד, H6607 + H168 + H4150; Swete LXX τῆς σκηνῆς τοῦ μαρτυρίου), treating violation of another man’s betrothed servant as both a civil wrong and a covenant trespass against Yahweh (cf. Lev 5:14–6:7). Twelfth of 22× H3068 tokens."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LEV-19-P3",
+      "is_poetry": false,
+      "analytical": "And the priest shall make-atonement for him with [the] ram of the guilt-offering [reparation-offering] before [the face of] YHWH for his sin which he sinned, and it shall be forgiven to him from his sin which he sinned.",
+      "literary": "And the priest shall make atonement for him with the ram of the guilt offering before Yahweh for the sin that he has committed, and he shall be forgiven for the sin that he has committed.",
+      "dynamic": "With the ram of the reparation offering, the priest will make atonement for him before Yahweh for the sin he has committed, and his sin will be forgiven.",
+      "exegetical_note": "THREE OSHB OVERRIDES: Token 4 בְּאֵיל (אַיִל H352, ‘with the ram’) prints ‘leader; chief,’ and both occurrences of עַל (H5921, tokens 2 and 8, ‘for him / for’) print ‘forasmuch as.’ Unites four locked Levitical salvation terms in a single verse: Piel וְכִפֶּר (כָּפַר H3722, ‘make atonement’), אָשָׁם (H817, ‘guilt / reparation offering’), חַטָּאת (H2403, here moral ‘sin’ with cognate Qal qatal חָטָא ‘sinned’), and the SOLE occurrence in Lev 16–27 of locked God-only verb סָלַח (H5545, Niphal weqatal וְנִסְלַח לוֹ ‘and it shall be forgiven him [by Yahweh]’; Swete LXX ἀφεθήσεται αὐτῷ). Thirteenth of 22× H3068 tokens."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LEV-19-P3",
+      "is_poetry": false,
+      "analytical": "And when you come into the land and plant any tree of food, then you shall count-as-uncircumcised its uncircumcised-thing, its fruit; three years it shall be to you uncircumcised—it shall not be eaten.",
+      "literary": "When you come into the land and plant any kind of tree for food, you shall regard its fruit as uncircumcised; for three years it shall be uncircumcised to you—it shall not be eaten.",
+      "dynamic": "When you enter the land and plant any kind of fruit tree, you must treat its fruit as forbidden. For three years it will be off-limits to you; it must not be eaten.",
+      "exegetical_note": "WLC opens a paragraph break introducing the five-year fruit-tree ordinance (vv. 23–25), the earliest legislation looking directly ahead to settled agrarian life in Canaan (וְכִי־תָבֹאוּ אֶל־הָאָרֶץ, where Swete LXX adds ἣν Κύριος ὁ θεὸς δίδωσιν ὑμῖν ‘which the Lord God gives you’). BOLD HORTICULTURAL METAPHOR: MT deploys three cognate forms of the circumcision root—denominative Qal weqatal וַעֲרַלְתֶּם (עָרֵל H6188, ‘count as uncircumcised/foreskin’), noun עָרְלָתוֹ (עׇרְלָה H6190, ‘its foreskin / uncircumcised fruit,’ in apposition with אֶת־פִּרְיוֹ ‘its fruit’), and plural adjective עֲרֵלִים (H6189, ‘uncircumcised / forbidden’)—extending Israel’s covenant sign of consecration even to the orchards of the promised land! Swete LXX demetaphorizes to περικαθαριεῖτε τὴν ἀκαθαρσίαν αὐτοῦ ... ἀπερικάθαρτος (‘purge away its uncleanness ... unpurged’). OAV and OLV retain the vivid ‘uncircumcised’ imagery; ODV conveys the practical force (‘forbidden / off-limits’) clearly."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "LEV-19-P3",
+      "is_poetry": false,
+      "analytical": "And in the fourth year all its fruit shall be holiness of praises [rejoicings] to YHWH.",
+      "literary": "And in the fourth year all its fruit shall be holy, an offering of praise to Yahweh.",
+      "dynamic": "In the fourth year, all its fruit will be set apart as an offering of praise to Yahweh.",
+      "exegetical_note": "Consecrates the fourth year’s entire harvest to Yahweh via the joyful construct phrase קֹדֶשׁ הִלּוּלִים לַיהוָה (locked קֹדֶשׁ H6944 ‘holiness / holy’ + rare plural noun הִלּוּלִים H1974 ‘praises / festive rejoicings,’ occurring ONLY here and Judg 9:27 of grape-harvest festivity; Swete LXX ἅγιος αἰνετὸς τῷ κυρίῳ ‘holy, praiseworthy to the Lord’). Just as firstborn children and firstborn livestock belong to Yahweh, the first usable crop of every orchard is returned to the Creator in celebratory thanksgiving before humans partake in year five (v. 25). Fourteenth of 22× H3068 tokens."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "LEV-19-P3",
+      "is_poetry": false,
+      "analytical": "And in the fifth year you shall eat its fruit, to add [increase] for you its yield; I [am] YHWH your God.",
+      "literary": "And in the fifth year you may eat of its fruit, so that its yield may increase for you. I am Yahweh your God.",
+      "dynamic": "Then in the fifth year you may eat its fruit, so that your harvest will be all the richer. I am Yahweh your God.",
+      "exegetical_note": "OSHB OVERRIDE: Token 11 אֱלֹהֵיכֶם (H430, ‘your God’) prints ‘rulers; judges; angels.’ In year five the orchard’s fruit enters ordinary enjoyment, accompanied by a covenant promise that harmonizes divine blessing with sound Mediterranean arboriculture: Hiphil infinitive לְהוֹסִיף לָכֶם תְּבוּאָתוֹ (יָסַף H3254 ‘increase / add’ + תְּבוּאָה H8393 ‘yield / produce’; Swete LXX πρόσθεμα ὑμῖν τὰ γενήματα αὐτοῦ) promises greater long-term abundance (removing early blossoms in years 1–3 strengthens root and branch growth in young fruit trees). Fifteenth of 22× H3068 tokens and ninth of 16× אֲנִי יְהוָה refrains."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "LEV-19-P4",
+      "is_poetry": false,
+      "analytical": "You shall not eat upon [with] the blood; you shall not practice-divination, and you shall not practice-soothsaying.",
+      "literary": "You shall not eat anything with the blood; you shall not practice divination or soothsaying.",
+      "dynamic": "You must not eat any meat with the blood still in it. Do not practice divination or fortune-telling.",
+      "exegetical_note": "OSHB OVERRIDE: Token 3 עַל (H5921, ‘with / upon / over’) prints erroneous gloss ‘forasmuch as.’ MAJOR SWETE LXX TEXT-CRITICAL DIVERGENCE: MT לֹא תֹאכְלוּ עַל־הַדָּם (‘you shall not eat with/over the blood’) directly echoes the blood prohibition of Lev 17:10–14 and the exact idiom of Saul’s exhausted soldiers eating meat ‘with the blood’ (עַל־הַדָּם, 1 Sam 14:32–34), while its immediate pairing with occult verbs here also evokes ancient Near Eastern rites of eating over a blood-pit to summon underworld spirits (cf. Homer, Odyssey 11). Strikingly, Swete LXX reads Μὴ ἔσθετε ἐπὶ τῶν ὀρέων (‘Do not eat upon the mountains’!), evidently reading or misreading consonantal על הדם as על ההרים (‘upon the mountains,’ echoing Ezekiel’s polemic against high-place idol feasts in Ezek 18:6, 11, 15; 22:9). Paired occult verbs Piel תְנַחֲשׁוּ (נָחַשׁ H5172, ‘practice divination / read omens,’ cf. Gen 44:5; Deut 18:10) and Poel תְעוֹנֵנוּ (עָנַן H6049, ‘practice soothsaying / interpret clouds or times’; Swete LXX οἰωνιεῖσθε οὐδὲ ὀρνιθοσκοπήσεσθε ‘practice augury or bird-omen divination’) forbid seeking hidden knowledge apart from Yahweh. (Zero Qumran scrolls are extant at 19:26.)"
+    },
+    {
+      "verse": 27,
+      "pericope_id": "LEV-19-P4",
+      "is_poetry": false,
+      "analytical": "You [pl.] shall not round-off [the] edge [side] of your [pl.] head, and you [sg.] shall not mar [destroy] [the] edge [corner] of your [sg.] beard.",
+      "literary": "You shall not round off the edges of your hair, nor mar the corners of your beard.",
+      "dynamic": "Do not cut the hair at the sides of your head or shave off the edges of your beard.",
+      "exegetical_note": "OSHB OVERRIDE: Token 4 רֹאשְׁכֶם (רֹאשׁ H7218, ‘your head’) prints erroneous proper-name gloss ‘Rôsh.’ Pairs Hiphil 2mp לֹא תַקִּפוּ (נָקַף H5362, ‘round off / cut in a circle’) applied to פְּאַת רֹאשְׁכֶם (‘the side/temple edge of your head’; Swete LXX σισόην, a pagan tonsure or round lock of hair) with Hiphil 2ms לֹא תַשְׁחִית (שָׁחַת H7843, ‘mar / destroy’) applied to פְּאַת זְקָנֶךָ (‘the edges of your beard’). Placed immediately between divination (v. 26) and mourning lacerations for the dead (v. 28; cf. Lev 21:5; Deut 14:1; Jer 9:26), the command separates Israel from Canaanite and Arabian cultic mourning and dedicatory hair-cutting rituals."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "LEV-19-P4",
+      "is_poetry": false,
+      "analytical": "And an incision [gash] for a dead-person [soul] you shall not put in your flesh, and a writing of incised-marking [tattoo] you shall not put on yourselves; I [am] YHWH.",
+      "literary": "You shall not make any cuts in your flesh for the dead, nor put any tattooed marks on yourselves. I am Yahweh.",
+      "dynamic": "Do not cut your bodies for the dead or put tattoo marks on yourselves. I am Yahweh.",
+      "exegetical_note": "Forbids two permanent bodily mutilation/marking practices associated with pagan mortuary cults and deity branding: (1) שֶׂרֶט לָנֶפֶשׁ (‘gashes/incisions for the dead,’ שֶׂרֶט H8296 + locked נֶפֶשׁ H5315 used specifically for a deceased person/corpse, as in 21:1, 11; 22:4; Swete LXX ἐντομίδας ἐπὶ ψυχῇ, compare Baal’s prophets gashing themselves in 1 Kgs 18:28 and Ugaritic mourning rites for dead Baal); and (2) כְּתֹבֶת קַעֲקַע (‘incised/tattooed writing or mark,’ combining OT hapax כְּתֹבֶת H3793 ‘writing’ with OT hapax קַעֲקַע H7085 ‘incision / tattoo’; Swete LXX γράμματα στικτά ‘punctured letters’). Israel’s bodies belong exclusively to Yahweh and need no pagan grief-scars or slave-brands of foreign deities. Swete LXX expands final אֲנִי יְהוָה with ὁ θεὸς ὑμῶν. Sixteenth of 22× H3068 tokens and tenth of 16× אֲנִי יְהוָה refrains."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "LEV-19-P4",
+      "is_poetry": false,
+      "analytical": "Do not profane your daughter to cause-her-to-be-a-prostitute, so-that the land shall not play-the-prostitute and the land be filled [with] depravity [wickedness].",
+      "literary": "Do not profane your daughter by making her a prostitute, so that the land does not fall into prostitution and become full of depravity.",
+      "dynamic": "Do not degrade your daughter by turning her into a prostitute, or the land will sink into prostitution and be filled with depravity.",
+      "exegetical_note": "Employs locked Piel jussive אַל־תְּחַלֵּל (חָלַל III H2490, ‘do not profane / desecrate / degrade’; Swete LXX οὐ βεβηλώσεις), elevating a daughter’s bodily and moral dignity to the realm of sacred holiness! Hiphil infinitive לְהַזְנוֹתָהּ (זָנָה H2181, ‘to cause her to engage in prostitution’) prohibits fathers from exploiting daughters either economically or in Canaanite fertility cults (cf. Deut 23:17–18), warning through cognate Qal תִזְנֶה that household exploitation spreads covenant unfaithfulness across the entire land until it overflows with locked זִמָּה (H2154, ‘depravity / wicked scheme,’ echoing 18:17; Swete LXX ἀνομίας ‘lawlessness’). Last verse in the 19:9–29 Qumran lacuna."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "LEV-19-P4",
+      "is_poetry": false,
+      "analytical": "My Sabbaths you shall keep, and my sanctuary you shall fear [revere]; I [am] YHWH.",
+      "literary": "You shall keep my Sabbaths and revere my sanctuary. I am Yahweh.",
+      "dynamic": "You must keep my Sabbaths and revere my sanctuary. I am Yahweh.",
+      "exegetical_note": "Resumes the Sabbath anchor of v. 3 and pairs sacred TIME (locked שַׁבְּתֹתַי ‘my Sabbaths,’ H7676) with sacred SPACE (locked מִקְדָּשִׁי ‘my sanctuary,’ H4720; Swete LXX plural τῶν ἁγίων μου ‘my holy things’), forming an exact twin of Lev 26:2 (which frames the blessings and curses). Locked verb יָרֵא (H3372, ‘fear / revere’) deliberately binds reverence for parents (v. 3), God (vv. 14, 32), and God’s dwelling place (v. 30) into one seamless ethic of holy awe. Seventeenth of 22× H3068 tokens and eleventh of 16× אֲנִי יְהוָה refrains. DSS WITNESS: Verified Paleo-Hebrew Qumran scroll 1Q3 (1QpaleoLev-Num, DJD I, strictly extant at 19:30–34) begins its Leviticus 19 attestation here."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "LEV-19-P4",
+      "is_poetry": false,
+      "analytical": "Do not turn to the mediums [ghost-spirits], and to the necromancers [knowing-spirits] do not seek, to become-unclean by them; I [am] YHWH your God.",
+      "literary": "Do not turn to mediums or seek out spiritists, so as to be defiled by them. I am Yahweh your God.",
+      "dynamic": "Do not turn to mediums or consult spiritists, for you will be defiled by them. I am Yahweh your God.",
+      "exegetical_note": "OSHB OVERRIDE: Token 13 אֱלֹהֵיכֶם (H430, ‘your God’) prints ‘rulers; judges; angels’ (and note token 4 הָאֹבֹת H178 prints homograph ‘skin-bottle’ before ‘necromancer; ghost’). Deliberately echoes the opening syntax of v. 4 (אַל־תִּפְנוּ אֶל־ ‘do not turn to...’), placing necromancy alongside idolatry as direct spiritual defilement (לְטָמְאָה בָהֶם, cf. the capital and karet penalties in 20:6, 27 and Saul’s tragic consultation at Endor in 1 Sam 28). Paired terms הָאֹבֹת (אוֹב H178, ‘mediums / spirits of the dead’; Swete LXX ἐνγαστριμύθοις ‘ventriloquists’) and הַיִּדְּעֹנִים (יִדְּעֹנִי H3049, from יָדַע ‘know,’ ‘spiritists / familiar spirits / necromancers’; Swete LXX τοῖς ἐπαοιδοῖς ‘enchanters’) always appear together in Israel’s anti-necromancy legislation (cf. Deut 18:11). Eighteenth of 22× H3068 tokens and twelfth of 16× אֲנִי יְהוָה refrains. DSS WITNESS: 1Q3 (1QpaleoLev-Num) is extant here."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "LEV-19-P4",
+      "is_poetry": false,
+      "analytical": "Before [the face of] gray-hair you shall rise-up, and you shall honor [the] face of an aged [elderly] person, and you shall fear your God; I [am] YHWH.",
+      "literary": "You shall rise before the gray-headed and honor the presence of an elderly person, and you shall fear your God. I am Yahweh.",
+      "dynamic": "Stand up in the presence of the gray-haired, show honor to the elderly, and revere your God. I am Yahweh.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Token 3 תָּקוּם (Qal yiqtol 2ms of קוּם H6965, ‘rise / stand up’) prints bizarre cipher-gloss ‘Leb Qamay’ (an atbash entry for Babylon from Jer 51:1!); token 8 מֵּאֱלֹהֶיךָ (H430, ‘your God’) prints ‘rulers; judges; angels.’ Employs warm Hebrew metonymy שֵׂיבָה (H7872, ‘gray hair / hoary head,’ Swete LXX πολιοῦ) paired with זָקֵן (H2205, ‘old / elderly person,’ Swete LXX πρεσβυτέρου), commanding concrete physical courtesy (‘stand up before’ and ‘honor the face/presence of,’ rehabilitating verb הָדַר H1921 which v. 15 forbade in courtroom favoritism!). Like v. 14 (protecting the deaf and blind), respect for the elderly is anchored directly in וְיָרֵאתָ מֵּאֱלֹהֶיךָ (‘fear your God’). Swete LXX adds ὁ θεὸς ὑμῶν at clause end. Nineteenth of 22× H3068 tokens and thirteenth of 16× אֲנִי יְהוָה refrains. DSS WITNESS: 1Q3 (1QpaleoLev-Num) is extant here."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "LEV-19-P5",
+      "is_poetry": false,
+      "analytical": "And when a sojourner [resident-alien] sojourns with you [sg.] in your [pl.] land, you [pl.] shall not mistreat [oppress] him.",
+      "literary": "When a resident alien lives with you in your land, you shall not mistreat him.",
+      "dynamic": "When a resident alien lives with you in your land, you must not mistreat him.",
+      "exegetical_note": "OSHB OVERRIDE: Token 2 יָגוּר (Qal yiqtol 3ms of גּוּר H1481a, ‘sojourns / resides as a resident alien’) prints erroneous homograph gloss ‘dread; be afraid’ (H1481c). WLC opens the final paragraph break of Leviticus 19 (vv. 33–37), elevating Israel’s treatment of vulnerable immigrants and marketplace honesty into the closing climax of the chapter. Cognate phrase יָגוּר אִתְּךָ גֵּר (locked גֵּר H1616, ‘sojourner / resident alien’; Swete LXX προσήλυτος) + Hiphil לֹא תוֹנוּ (יָנָה H3238, ‘do not mistreat / exploit / wrong,’ echoing Exod 22:21 [MT 22:20]; 23:9; Swete LXX οὐ θλίψετε ‘you shall not afflict’) forbids both economic exploitation and verbal or legal abuse. DSS WITNESS: 1Q3 (1QpaleoLev-Num) is extant here."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "LEV-19-P5",
+      "is_poetry": false,
+      "analytical": "Like a native-born among you shall the sojourner [resident-alien] who sojourns with you be to you, and you shall love [show-love to] him as yourself, for sojourners [resident-aliens] you were in [the] land of Egypt; I [am] YHWH your God.",
+      "literary": "The resident alien who lives with you shall be to you as the native-born among you, and you shall love him as yourself, for you were resident aliens in the land of Egypt. I am Yahweh your God.",
+      "dynamic": "Treat the resident alien living among you as one of your native-born citizens, and love him as yourself, for you yourselves were resident aliens in the land of Egypt. I am Yahweh your God.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Token 6 הַגָּר (Qal active participle of גּוּר H1481a, ‘who sojourns / resides’) prints erroneous homograph gloss ‘dread; be afraid’ (H1481c); token 18 אֱלֹהֵיכֶם (H430, ‘your God’) prints ‘rulers; judges; angels.’ TWIN LOVE COMMAND — RADICAL UNIVERSALIZATION OF 19:18: Whereas 19:18 applied neighbor-love within Israel (בְּנֵי עַמֶּךָ), 19:34 extends the EXACT SAME rare dative command וְאָהַבְתָּ לוֹ כָּמוֹךָ (‘and you shall love him as yourself,’ locked אָהַב H157 + לְ; Swete LXX καὶ ἀγαπήσεις αὐτὸν ὡς σεαυτόν) verbatim to הַגֵּר הַגָּר אִתְּכֶם (‘the resident alien who sojourns with you,’ granting full civic parity כְּאֶזְרָח מִכֶּם ‘as the native-born among you,’ Swete LXX ὁ αὐτόχθων)! Grounds this extraordinary social ethic in Israel’s own lived historical memory of vulnerability and deliverance (כִּי־גֵרִים הֱיִיתֶם בְּאֶרֶץ מִצְרָיִם, cf. Deut 10:19), laying the direct Old Testament foundation for Jesus’s Parable of the Good Samaritan (Luke 10:25–37). Twentieth of 22× H3068 tokens and fourteenth of 16× אֲנִי יְהוָה refrains. DOUBLE DSS WITNESS: Both 1Q3 (1QpaleoLev-Num, extant 19:30–34) and 4Q26a (4QLevᵉ, DJD XII, extant 19:34–37) overlap at this landmark verse!"
+    },
+    {
+      "verse": 35,
+      "pericope_id": "LEV-19-P5",
+      "is_poetry": false,
+      "analytical": "You shall not do injustice in the judgment—in the linear-measure, in the weight, or in the liquid-measure.",
+      "literary": "You shall do no injustice in judgment, in measures of length or weight or quantity.",
+      "dynamic": "Do not use dishonest standards when measuring length, weight, or volume.",
+      "exegetical_note": "OSHB OVERRIDE: Token 5 בַּמִּדָּה (מִדָּה H4060a, ‘in linear measurement / length’) prints erroneous homograph gloss ‘tribute’ (H4060b). Repeats the exact opening words of the courtroom command in v. 15 (לֹא־תַעֲשׂוּ עָוֶל בַּמִּשְׁפָּט ‘you shall do no injustice in judgment’), extending judicial integrity directly into everyday marketplace trade across all three measurement domains: linear length (מִדָּה H4060), mass/weight (מִשְׁקָל H4948), and dry/liquid capacity (rare noun מְשׂוּרָה H4884; Swete LXX ἐν μέτροις καὶ ἐν σταθμίοις καὶ ἐν ζυγοῖς ‘in measures, in weights, and in balances’). DSS WITNESS: 4Q26a (4QLevᵉ, extant 19:34–37) is extant here."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "LEV-19-P5",
+      "is_poetry": false,
+      "analytical": "Balances of righteousness [justice], stones [weights] of righteousness, an ephah of righteousness, and a hin of righteousness shall be to you; I [am] YHWH your God, who brought you out from [the] land of Egypt.",
+      "literary": "You shall have just balances, just weights, a just ephah, and a just hin. I am Yahweh your God, who brought you out of the land of Egypt.",
+      "dynamic": "You must use accurate scales, honest weights, an honest ephah, and an honest hin. I am Yahweh your God, who brought you out of the land of Egypt.",
+      "exegetical_note": "OSHB OVERRIDE: Token 13 אֱלֹהֵיכֶם (H430, ‘your God,’ twelfth and final H430 token in ch. 19) prints ‘rulers; judges; angels.’ Fourfold rhythmic cadence of צֶדֶק (H6664, ‘righteousness / justice / accuracy’) sanctifies commercial equipment: two-pan scales (dual מֹאזְנֵי צֶדֶק H3976), standard stone balance-weights (אַבְנֵי־צֶדֶק, lit. ‘stones of righteousness,’ cf. Deut 25:13–15; Prov 11:1; 16:11), the dry-grain ephah (אֵיפָה H374, ~22 liters), and the liquid hin (הִין H1969, ~3.6 liters—note Swete LXX condenses ‘ephah’ and ‘hin’ into a single χοῦς δίκαιος ‘just chous-measure’!). Remarkably, Yahweh attaches the grand Exodus self-revelation formula (אֲשֶׁר־הוֹצֵאתִי אֶתְכֶם מֵאֶרֶץ מִצְרָיִם, cf. Exod 20:2; Lev 11:45; 25:38; 26:13) to honest market scales—proclaiming that economic integrity is an essential expression of redeemed covenant freedom. Twenty-first of 22× H3068 tokens and fifteenth of 16× אֲנִי יְהוָה refrains. DSS WITNESS: 4Q26a (4QLevᵉ) is extant here."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "LEV-19-P5",
+      "is_poetry": false,
+      "analytical": "And you shall keep all my statutes and all my judgments, and you shall do them; I [am] YHWH.’”",
+      "literary": "And you shall observe all my statutes and all my judgments, and do them. I am Yahweh.’”",
+      "dynamic": "So carefully observe all my statutes and all my rulings, and put them into practice. I am Yahweh.’”",
+      "exegetical_note": "Closes the Holiness Code’s centerpiece chapter with an emphatic inclusio uniting both key Torah pairs—כָּל־חֻקֹּתַי (‘all my statutes,’ locked חֻקָּה H2708) and כָּל־מִשְׁפָּטַי (‘all my judgments,’ locked מִשְׁפָּט H4941)—paired with active obedience וַעֲשִׂיתֶם אֹתָם (‘and do them,’ echoing 18:4–5, 26, 30 and 19:19): holiness is never merely theoretical knowledge, but embodied covenant practice. SWETE LXX NOTE: Swete LXX renders plural חֻקֹּתַי as singular τὸν νόμον μου (‘my law’) and expands the climactic final refrain אֲנִי יְהוָה to ἐγώ εἰμι Κύριος ὁ θεὸς ὑμῶν (‘I am the Lord your God’). Twenty-second and final H3068 token and sixteenth אֲנִי יְהוָה refrain in ch. 19, closing the nested divine quotation opened in 19:2. DSS WITNESS: 4Q26a (4QLevᵉ) is extant here."
+    }
+  ]
+}

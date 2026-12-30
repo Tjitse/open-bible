@@ -1,0 +1,203 @@
+{
+  "book_code": "GEN",
+  "book_name": "Genesis",
+  "chapter": 33,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "GEN-33-P1",
+      "title": "The Reconciliation of Jacob and Esau and the Journey to Succoth",
+      "start_verse": 1,
+      "end_verse": 17
+    },
+    {
+      "id": "GEN-33-P2",
+      "title": "Safe Arrival at Shechem and the Altar El-Elohe-Israel",
+      "start_verse": 18,
+      "end_verse": 20
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "GEN-33-P1",
+      "is_poetry": false,
+      "analytical": "And Jacob lifted up his eyes and looked, and behold, Esau [was] coming, and with him four hundred men; and he divided the children among Leah and among Rachel and among the two maidservants.",
+      "literary": "Jacob lifted up his eyes and looked, and behold, Esau was coming, with four hundred men accompanying him. So he divided the children among Leah, Rachel, and the two maidservants.",
+      "dynamic": "Jacob looked up and saw Esau approaching with his four hundred men. Quickly he divided the children among Leah, Rachel, and the two servant women.",
+      "exegetical_note": "Opens the climactic reunion of the estranged twins (Pericope 1, vv. 1–17; note: WLC carries no formal petuḥah or setumah marker at 32:33, continuing directly into Jacob’s gaze). Divine-name note: Yahweh’s personal name (H3068) does not appear anywhere in Genesis 33 (0× across chs. 33–36), with אֱלֹהִים (4×) and אֵל (1×) governing the chapter’s theology of grace and reconciliation. Verified DSS/Judean Desert bounds: zero Qumran Cave 1–11 biblical Genesis scrolls survive in Genesis 33; only the Bar Kokhba refuge-cave proto-MT manuscript Mur 1 (Wadi Murabbaʿat, DJD II, late 1st / early 2nd c. CE—distinct from Qumran scrolls) preserves fragmentary proto-MT text at 33:1. Override four automated OSHB gloss traps: עֵינָיו (‘his eyes,’ H5869a עַיִן I, NOT H5869b ‘spring’) and all three tokens of preposition עַל (‘among/to,’ H5921, NOT ‘forasmuch as’). Visual focalizer וַיִּשָּׂא ... עֵינָיו וַיַּרְא וְהִנֵּה (‘lifted up his eyes and saw, and behold,’ echoing 18:2; 22:13) shifts straight into Qal wayyiqtol וַיַּחַץ (‘and he divided,’ חָצָה H2673, echoing 32:8). Swete LXX expands ‘Esau’ with ὁ ἀδελφὸς αὐτοῦ (‘his brother’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "GEN-33-P1",
+      "is_poetry": false,
+      "analytical": "And he put the maidservants and their children first, and Leah and her children behind [after], and Rachel and Joseph hindmost [last].",
+      "literary": "He placed the maidservants with their children in front, Leah with her children behind them, and Rachel with Joseph last of all.",
+      "dynamic": "He put the two servant women and their children in front, Leah and her children behind them, and Rachel and Joseph at the very rear.",
+      "exegetical_note": "Jacob’s protective tactical formation painfully exposes the emotional hierarchy inside his household (which will later fuel the sibling rivalry of Genesis 37): Bilhah and Zilpah with their four sons stand רִאשֹׁנָה (‘first,’ H7223, most exposed), Leah and her children stand אַחֲרֹנִים (‘behind / after,’ H314), and beloved Rachel and her lone child Joseph stand אַחֲרֹנִים (‘hindmost / last’—MT repeats the exact same plural adjective twice for graded placement; Swete LXX distinguishes them as ὀπίσω ‘behind’ and ἐσχάτους ‘last’). Notice that Rachel is listed before Joseph here, contrasting strikingly with v. 7 where Joseph steps forward ahead of Rachel."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "GEN-33-P1",
+      "is_poetry": false,
+      "analytical": "And he himself passed over before their faces, and bowed down to the ground seven times, until his drawing near to his brother.",
+      "literary": "He himself went on ahead of them and bowed down to the ground seven times as he approached his brother.",
+      "dynamic": "Jacob himself walked out ahead of them all, bowing low to the ground seven times as he drew near his brother.",
+      "exegetical_note": "Disjunctive pronoun וְהוּא עָבַר לִפְנֵיהֶם (‘And he himself went on ahead of them,’ Qal Qatal of עָבַר H5674) redeems Jacob’s courage: despite his freshly dislocated hip (32:26, 32), he places his own limping body in front of his entire family to absorb whatever wrath Esau brings. His sevenfold prostration—וַיִּשְׁתַּחוּ אַרְצָה שֶׁבַע פְּעָמִים (‘bowed down to the earth seven times,’ Hishtaphel/Hithpael of שָׁחָה H7812 + directional אַרְצָה)—mirrors the exact royal vassal protocol attested across the Amarna Letters (14th c. BCE Canaanite rulers bowing ‘seven times and seven times’ before Pharaoh), visually reversing Isaac’s stolen blessing of 27:29 (‘may your mother’s sons bow down to you’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "GEN-33-P1",
+      "is_poetry": false,
+      "analytical": "And Esau ran to meet him, and embraced him, and fell upon his neck, and kissed him; and they wept.",
+      "literary": "But Esau ran to meet him, embraced him, fell upon his neck, and kissed him; and they wept together.",
+      "dynamic": "But Esau ran to meet him, threw his arms around him, fell on his neck, and kissed him. And both of them wept.",
+      "exegetical_note": "STUNNING RECONCILIATION CLIMAX & MASORETIC PUNCTA EXTRAORDINARIA: Override automated OSHB homograph gloss H5401b (‘handle; be equiped with’) on Qal wayyiqtol וַׄיִּׄשָּׁׄקֵׄהׄוּׄ (‘and he kissed him,’ H5401a נָשַׁק I) and ‘forasmuch as’ on עַל (H5921, ‘upon’). Five rapid-fire wayyiqtols—וַיָּרָץ (‘ran,’ רוּץ H7323), Piel וַיְחַבְּקֵהוּ (‘embraced him,’ חָבַק H2263), וַיִּפֹּל עַל־צַוָּארָו (‘fell upon his neck,’ cf. 45:14; 46:29; echoed in the prodigal father’s welcome in Luke 15:20), וַׄיִּׄשָּׁׄקֵׄהׄוּׄ (‘kissed him’), and plural וַיִּבְכּוּ (‘and they wept,’ בָּכָה H1058; Swete LXX καὶ ἔκλαυσαν ἀμφότεροι, ‘and both wept,’ while transposing ‘kissed’ ahead of ‘fell on his neck’)—dissolve twenty years of fratricidal dread in an instant. MASORETIC TEXTUAL LANDMARK: WLC preserves six supralinear dots (puncta extraordinaria—one of fifteen classic dotted passages in the Hebrew Bible) above every consonant of וַׄיִּׄשָּׁׄקֵׄהׄוּׄ. Originally scribal marks of textual/marginal note, these dots sparked two famous classical Jewish interpretations (Genesis Rabbah 78:9): one suspicious reading wondered whether Esau intended to bite rather than kiss (punning נָשַׁק ‘kiss’ vs. נָשַׁךְ ‘bite’), while Rabbi Yannai and others insisted the dots highlight that Esau kissed his brother with astonishing, wholehearted sincerity."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "GEN-33-P1",
+      "is_poetry": false,
+      "analytical": "And he lifted up his eyes and saw the women and the children, and said, “Who [are] these to [with] you?” And he said, “The children whom God has graciously-given [to] your servant.”",
+      "literary": "Then Esau lifted up his eyes and saw the women and the children, and asked, “Who are these with you?” Jacob answered, “The children whom God has graciously given your servant.”",
+      "dynamic": "Then Esau looked up, saw the women and children, and asked, “Who are all these people with you?” Jacob replied, “These are the children God has graciously given to your servant.”",
+      "exegetical_note": "THREE CRITICAL OSHB OVERRIDES: (1) עֵינָיו (‘his eyes,’ H5869a עַיִן I) prints H5869b ‘spring’; (2) token 12 לָּךְ (‘to/with you’) is mis-tagged HR/Sp2fs in OSHB, whereas it is a standard Tiberian 2ms pausal suffix (-āk) addressing Jacob (identical error at vv. 9 and 11); (3) Qal Qatal 3ms חָנַן (‘has been gracious to / graciously given,’ H2603a חָנַן I, cognate with locked glossary חֵן H2580 ‘favor’; Swete LXX ἠλέησεν ‘showed mercy’) prints absurd homograph gloss H2603b (‘be loathsome’)! Taking a double accusative (‘the children’ + ‘your servant’), חָנַן marks a quiet spiritual shift: Jacob attributes his entire family not to his own shrewdness or rivalry (chs. 29–30), but solely to God’s unmerited grace."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "GEN-33-P1",
+      "is_poetry": false,
+      "analytical": "Then the maidservants drew near, they and their children, and bowed down.",
+      "literary": "Then the maidservants approached, they and their children, and bowed down.",
+      "dynamic": "Then the two servant women and their children came forward and bowed low before Esau.",
+      "exegetical_note": "Feminine plural Qal wayyiqtol וַתִּגַּשְׁןָ (‘and they drew near,’ נָגַשׁ H5066) and Hishtaphel wayyiqtol 3fp וַתִּשְׁתַּחֲוֶיןָ (‘and they bowed down,’ שָׁחָה H7812), reinforced by emphatic feminine plural pronoun הֵנָּה (‘they themselves’), depict the orderly procession mirroring Jacob’s arrangement in v. 2."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "GEN-33-P1",
+      "is_poetry": false,
+      "analytical": "And Leah also drew near and her children, and they bowed down; and afterward Joseph and Rachel drew near, and they bowed down.",
+      "literary": "Leah likewise approached with her children, and they bowed down; and last of all Joseph and Rachel came forward and bowed down.",
+      "dynamic": "Next Leah and her children came forward and bowed low. Finally, Joseph and Rachel came forward and bowed low as well.",
+      "exegetical_note": "Grammatical and literary artistry in the closing procession: feminine singular Qal wayyiqtol וַתִּגַּשׁ agrees with Leah as the first subject before shifting to masculine plural וַיִּשְׁתַּחֲווּ for the mixed-gender group. Strikingly, the final clause uses masculine singular Niphal Qatal נִגַּשׁ (‘drew near’) and places יוֹסֵף וְרָחֵל (‘Joseph and Rachel’) in REVERSE order from v. 2 (‘Rachel and Joseph’)—a subtle narrative foreshadowing of Joseph’s future preeminence (some classical commentators also note young Joseph stepping protectively in front of his mother). Primary tiers preserve MT’s exact order ‘Joseph and Rachel,’ whereas Swete LXX harmonizes to Ῥαχὴλ καὶ Ἰωσήφ (‘Rachel and Joseph,’ matching v. 2)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "GEN-33-P1",
+      "is_poetry": false,
+      "analytical": "And he said, “Who [What] to you [is] all this camp [company] which I met?” And he said, “To find favor in [the] eyes of my lord.”",
+      "literary": "Esau asked, “What do you mean by all this company that I met?” Jacob answered, “To find favor in the sight of my lord.”",
+      "dynamic": "Esau asked, “What was the meaning of all those herds and droves I met along the way?” Jacob answered, “To win the favor of my lord.”",
+      "exegetical_note": "Override automated OSHB homograph gloss H5869b (‘spring’) on בְּעֵינֵי (‘in the eyes/sight of,’ H5869a). Idiomatic interrogative מִי לְךָ (‘Who/What to you [is]...?’ = ‘What do you mean by...?’; Swete LXX Τί ταῦτά σοί ἐστιν) refers to כָּל־הַמַּחֲנֶה הַזֶּה (‘all this camp/company,’ מַחֲנֶה H4264—echoing Mahanaim in 32:3, 8, 11, and designating the staggered waves of gift-droves and servants Esau encountered, פָּגָשְׁתִּי, echoing 32:18!). Jacob replies concisely with locked glossary חֵן (H2580, ‘favor’): לִמְצֹא־חֵן בְּעֵינֵי אֲדֹנִי (‘to find favor in the eyes of my lord,’ repeating his diplomatic refrain from 32:6)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "GEN-33-P1",
+      "is_poetry": false,
+      "analytical": "And Esau said, “There is plenty to me, my brother; let what [is] yours be to you.”",
+      "literary": "But Esau said, “I have plenty, my brother; keep what belongs to you.”",
+      "dynamic": "But Esau replied, “I already have plenty, my brother. Keep what belongs to you.”",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) adjective רָב (‘much/plenty,’ H7227a; Swete LXX πολλά) carries automated homograph gloss H7227b (‘chief’); (2) token 10 לָךְ (‘to you / yours’) is mis-tagged HR/Sp2fs in OSHB, whereas it is a standard Tiberian 2ms pausal suffix (-āk) addressing Jacob (identical to vv. 5 and 11). Esau’s warm, magnanimous reply—addressing Jacob affectionately as אָחִי (‘my brother,’ cutting right through Jacob’s stiff ‘my lord / your servant’ formality!)—and his modest confession יֶשׁ־לִי רָב (‘I have plenty’) set up Jacob’s even fuller theological response in v. 11 (יֶשׁ־לִי־כֹל, ‘I have everything’). Jussive יְהִי לְךָ אֲשֶׁר־לָךְ (‘let what is yours remain yours’) graciously declines the tribute."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "GEN-33-P1",
+      "is_poetry": false,
+      "analytical": "And Jacob said, “No, please! If now I have found favor in your eyes, then take my gift [tribute] from my hand; for therefore I have seen your face, like seeing [the] face of God, and you have accepted me favorably.",
+      "literary": "Jacob said, “No, please! If indeed I have found favor in your sight, then accept my present from my hand; for truly, to see your face is like seeing the face of God, now that you have received me with favor.",
+      "dynamic": "“No, please!” Jacob insisted. “If I truly have found favor in your eyes, please accept this gift from my hand. Seeing your face has been like seeing the face of God, now that you have welcomed me so warmly.",
+      "exegetical_note": "Override three automated OSHB gloss traps: בְּעֵינֶיךָ (‘in your eyes,’ H5869a, NOT ‘spring’) and BOTH tokens of עַל־כֵּן (‘therefore / because,’ H5921 + H3651, printing ‘forasmuch as’). LOCKED GLOSSARY TERMS: חֵן (H2580, ‘favor’) and מִנְחָתִי (H4503, ‘my present/gift,’ echoing 32:14, 19, 21, 22). BREATHTAKING PENIEL CALLBACK: Compound idiom כִּי עַל־כֵּן (‘for truly / forasmuch as,’ cf. 18:5; 19:8) introduces the emotional and theological summit of the entire Jacob–Esau narrative—רָאִיתִי פָנֶיךָ כִּרְאֹת פְּנֵי אֱלֹהִים וַתִּרְצֵנִי (‘I have seen your face, like seeing the face of God, and you have received me favorably,’ רָצָה H7521 ‘be pleased with / accept favorably’; Swete LXX ὡς ἄν τις ἴδοι πρόσωπον θεοῦ, καὶ εὐδοκήσεις με). Directly recalling פְּנִיאֵל (‘Face of God,’ 32:31) and answering his anxious monologue in 32:21 (‘appease his face ... see his face ... lift up my face’), Jacob recognizes Esau’s astonishing grace as a living reflection of the merciful God he just encountered at the Jabbok."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "GEN-33-P1",
+      "is_poetry": false,
+      "analytical": "Take, please, my blessing [gift] which has been brought to you, because God has been gracious to me and because there is everything to me.” And he urged him, and he took [it].",
+      "literary": "Please accept my blessing that has been brought to you, for God has dealt graciously with me and I have everything.” So he urged him, and he accepted it.",
+      "dynamic": "Please accept the gift that has been brought to you, for God has been deeply gracious to me, and I have everything I need.” Jacob kept urging him until Esau accepted it.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) token 7 לָךְ (‘to you’) is mis-tagged HR/Sp2fs in OSHB, whereas it is a standard Tiberian 2ms pausal suffix (-āk) addressing Esau; (2) Qal Qatal 3ms + 1cs suffix חַנַּנִי (‘has been gracious to me,’ H2603a חָנַן I; Swete LXX ἠλέησέν με) prints absurd homograph gloss H2603b (‘be loathsome’)! SYMBOLIC REVERSAL OF GENESIS 27: Having called his droves מִנְחָתִי (‘my present/gift’) in v. 10, Jacob now deliberately switches to בִּרְכָתִי (‘my blessing,’ בְּרָכָה H1293, used concretely for a generous gift [cf. Josh 15:19; 1 Sam 25:27], yet unmistakably recalling the stolen blessing of 27:35–36!). Per translator lock, OAV renders ‘my blessing [gift],’ OLV preserves concrete ‘my blessing,’ and ODV renders ‘the gift’ while documenting בִּרְכָתִי here. By returning a tangible share of his blessing—and topping Esau’s יֶשׁ־לִי רָב (‘I have plenty,’ v. 9) with יֶשׁ־לִי־כֹל (‘I have everything!’)—Jacob seals true restitution; in ancient Near Eastern etiquette, accepting a gift (וַיִּפְצַר־בּוֹ וַיִּקָּח, ‘he pressed him, and he took it,’ פָּצַר H6484) formally ratifies peace."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "GEN-33-P1",
+      "is_poetry": false,
+      "analytical": "And he said, “Let us set out and go, and I will go in front of [alongside] you.”",
+      "literary": "Then Esau said, “Let us set out on our journey, and I will go ahead of you.”",
+      "dynamic": "Then Esau said, “Let us break camp and get moving—I will lead the way just ahead of you.”",
+      "exegetical_note": "Paired Qal cohortatives 1cp נִסְעָה וְנֵלֵכָה (‘Let us pull up tent-pegs / set out and walk on,’ נָסַע H5265 + יָלַךְ H3212) followed by Qal cohortative/Yiqtol 1cs וְאֵלְכָה לְנֶגְדֶּךָ (‘and I will go in front of / alongside you,’ נֶגֶד H5048, denoting either marching ahead as protective vanguard or traveling side-by-side at matching pace; Swete LXX simplifies to Ἀπάραντες πορευθῶμεν ἐπ᾽ εὐθεῖαν, ‘Setting out, let us travel straight ahead’). Esau’s genuine eagerness to escort his brother back to Seir immediately tests Jacob’s prudence and true destination (vv. 13–17)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "GEN-33-P1",
+      "is_poetry": false,
+      "analytical": "And he said to him, “My lord knows that the children [are] tender, and the flocks and the herds giving-suck [are] upon me [my care]; and if they drive them hard one day, then all the flocks will die.",
+      "literary": "But Jacob said to him, “My lord knows that the children are frail, and that the nursing flocks and herds are a care to me; if they are driven hard for even a single day, all the flocks will die.",
+      "dynamic": "But Jacob replied, “My lord knows how fragile the children are, and I have to look after the nursing flocks and herds. If they are pushed too hard for even one day, all the animals will die.",
+      "exegetical_note": "Override automated OSHB gloss ‘forasmuch as’ on עָלָי (‘upon me / a responsibility to me,’ H5921). Jacob politely declines traveling at the rapid pace of Esau’s 400 seasoned men by pointing to two vulnerable groups: הַיְלָדִים רַכִּים (‘the children are tender/delicate,’ adjective רַךְ H7390—the same root used of Leah’s eyes in 29:17; Joseph is roughly six or seven years old) and nursing livestock—feminine plural Qal active participle עָלוֹת (‘giving suck / nursing,’ עוּל H5763; Swete LXX λοχεύονται ‘are bearing young’). Conditional weqatal with impersonal 3cp subject וּדְפָקוּם (‘and if one drives them hard / beats them on,’ דָּפַק H1849; Swete LXX shifts to 1cs ἐὰν οὖν καταδιώξω ‘if I drive them’) concludes with result weqatal וָמֵתוּ כָּל־הַצֹּאן (‘then all the flocks will die’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "GEN-33-P1",
+      "is_poetry": false,
+      "analytical": "Please let my lord pass over before his servant, and I myself will lead-myself-gently at my slow-pace, according to [the] foot [pace] of the property [livestock] which [is] before me and according to [the] foot [pace] of the children, until I come to my lord to Seir.”",
+      "literary": "Please let my lord go on ahead of his servant, while I move along gently at the pace of the livestock before me and at the pace of the children, until I come to my lord in Seir.”",
+      "dynamic": "Please go on ahead of your servant, my lord. I will travel along slowly at the pace of the herds ahead of me and the children, until I reach my lord in Seir.”",
+      "exegetical_note": "Tactful jussive יַעֲבָר־נָא אֲדֹנִי לִפְנֵי עַבְדּוֹ (‘Please let my lord pass on ahead of his servant’) pairs with rare Hithpael cohortative וַאֲנִי אֶתְנָהֲלָה (‘and I will lead myself gently / move along,’ נָהַל H5095, the shepherd verb of Ps 23:2) + לְאִטִּי (‘at my gentle pace,’ אַט H328) + idiomatic לְרֶגֶל (‘at the foot/pace of,’ רֶגֶל H7272; Swete LXX κατὰ σχολὴν ... καὶ κατὰ πόδα). Notably, הַמְּלָאכָה (H4399, normally ‘work/occupation’) here carries its concrete pastoral sense ‘property / livestock’ (matching Exod 22:7, 10). Subtle narrative irony closes the speech: Jacob promises to follow Esau שֵׂעִירָה (‘to Seir,’ directional he), yet once Esau departs (v. 16), Jacob turns away to Succoth and Canaan—preserving peaceful distance between the two brothers, whose paths next cross at Isaac’s burial (35:29)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "GEN-33-P1",
+      "is_poetry": false,
+      "analytical": "And Esau said, “Let me leave, please, with you [some] of the people who [are] with me.” And he said, “Why [is] this? Let me find favor in [the] eyes of my lord.”",
+      "literary": "Esau said, “Then let me leave with you some of the people who are with me.” But Jacob replied, “What need is there for that? Only let me find favor in the sight of my lord.”",
+      "dynamic": "Esau offered, “At least let me leave some of my men with you as an escort.” “Why go to that trouble?” Jacob replied. “Just let me continue to enjoy my lord’s favor.”",
+      "exegetical_note": "TWO automated OSHB homograph traps must be overridden: הָעָם (‘the people,’ H5971a, NOT H5971b ‘kinsman’) and בְּעֵינֵי (‘in the eyes/sight of,’ H5869a, NOT H5869b ‘spring’). Hiphil cohortative אַצִּיגָה־נָּא (‘Please let me station/leave,’ יָצַג H3322; Swete LXX Καταλείψω) reflects Esau’s generous offer of an armed escort. Jacob declines with consummate Near Eastern politeness: rhetorical לָמָּה זֶּה (‘Why is this? / What need is there?’) followed by cohortative אֶמְצָא־חֵן בְּעֵינֵי אֲדֹנִי (‘Let me simply find favor in the eyes of my lord,’ locked glossary חֵן H2580; LXX paraphrases ἱκανὸν ὅτι εὗρον χάριν ‘it is enough that I have found favor’), signaling that Esau’s goodwill itself is all the assurance Jacob asks."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "GEN-33-P1",
+      "is_poetry": false,
+      "analytical": "So Esau returned on that day to his way toward Seir.",
+      "literary": "So Esau started back that very day on his way to Seir.",
+      "dynamic": "So that very day Esau headed back on his way to Seir.",
+      "exegetical_note": "Concise six-word closure of the encounter: Qal wayyiqtol וַיָּשָׁב (‘and he returned,’ שׁוּב H7725) בַּיּוֹם הַהוּא (‘on that day’) לְדַרְכּוֹ שֵׂעִירָה (‘on his way toward Seir,’ directional he on שֵׂעִיר H8165; Swete LXX εἰς τὴν ὁδὸν αὐτοῦ εἰς Σηείρ). Both brothers part in unmarred peace—clearing the way for Jacob’s entry into Canaan (vv. 17–20) and Esau’s settlement in Edom (ch. 36)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "GEN-33-P1",
+      "is_poetry": false,
+      "analytical": "And Jacob journeyed to Succoth, and built for himself a house, and for his livestock he made shelters [booths]; therefore he called [the] name of the place Succoth.",
+      "literary": "But Jacob journeyed to Succoth, and built himself a house and made shelters for his livestock; therefore the name of that place is called Succoth.",
+      "dynamic": "Jacob, however, traveled on to Succoth, where he built a house for himself and made shelters for his livestock. That is why the place was named Succoth.",
+      "exegetical_note": "Override four automated OSHB gloss traps: בָּיִת (‘a house,’ H1004a, NOT H1004b ‘between’), סֻכֹּת (‘shelters/booths,’ H5521, NOT ‘thicket’), and BOTH tokens of עַל־כֵּן (‘therefore,’ H5921 + H3651, printing ‘forasmuch as’). Disjunctive וְיַעֲקֹב נָסַע סֻכֹּתָה (‘And Jacob—for his part—journeyed to Succoth,’ directional he) marks Jacob turning northwest toward the Jordan Valley rather than south to Seir. Building a permanent בָּיִת (‘house,’ contrasting with patriarchal tents) alongside woven branch סֻכֹּת (‘shelters/booths,’ H5521) for his livestock (מִקְנֵהוּ) indicates a prolonged stay of several seasons at סֻכּוֹת (Succoth, H5523, ‘Shelters/Booths,’ identified with Tell Deir ʿAlla in Transjordan near the confluence of the Jabbok and Jordan; cf. Josh 13:27; Judg 8:5). Swete LXX translates both common noun and place name as Σκηναί (‘Tents/Tabernacles’). Qal Qatal קָרָא (‘he called,’ or impersonal ‘one called / is called’) establishes the site’s etiology."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "GEN-33-P2",
+      "is_poetry": false,
+      "analytical": "And Jacob came whole [safely] [to the] city of Shechem, which [is] in [the] land of Canaan, on his coming from Paddan-aram; and he encamped before [the] face of the city.",
+      "literary": "And Jacob arrived safely at the city of Shechem, which is in the land of Canaan, on his return from Paddan-aram, and he camped before the city.",
+      "dynamic": "When Jacob returned from Paddan-aram, he arrived safely at the city of Shechem in the land of Canaan and set up camp just outside the city.",
+      "exegetical_note": "WLC opens a setumah (ס) paragraph break (following the x-samekh marker closing 33:17) launching Pericope 2 (vv. 18–20), Jacob’s re-entry into Canaan after twenty years. Override three automated OSHB gloss traps: proper name כְּנַעַן (‘Canaan,’ H3667a, NOT ‘merchant’) and BOTH tokens of פַּדַּן אֲרָם (‘Paddan-aram,’ H6307, printing ‘garden; field’; Swete LXX Μεσοποταμίας Συρίας). MAJOR PHILOLOGICAL & VERSIONAL CRUX ON שָׁלֵם (šālēm, H8003): Primary tiers follow MT’s Masoretic vocalization and syntax taking masculine singular adjective שָׁלֵם adverbially as ‘whole / intact / safely’ (OAV ‘whole [safely],’ OLV/ODV ‘safely’)—directly fulfilling Jacob’s Bethel vow ‘so that I return in peace [בְשָׁלוֹם]’ (28:21) and echoing the cognate root of locked glossary שָׁלוֹם (H7965), despite his limping hip! By contrast, Swete LXX (εἰς Σαλὴμ πόλιν Σικίμων, ‘to Salem, a city of Shechem,’ cf. Peshitta and modern village Salim roughly 4 miles east of ancient Shechem/Tell Balata) reads שָׁלֵם as a proper city name. Returning to שְׁכֶם (Shechem, where Abraham erected his very first Canaanite altar in 12:6–7), Jacob pitches camp אֶת־פְּנֵי הָעִיר (‘before the face of / east of the city,’ חָנָה H2583)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "GEN-33-P2",
+      "is_poetry": false,
+      "analytical": "And he bought the plot of the field where he had pitched his tent from [the] hand of [the] sons of Hamor, father of Shechem, for a hundred qesitahs [pieces of silver].",
+      "literary": "From the sons of Hamor, the father of Shechem, he bought the plot of land where he had pitched his tent for a hundred pieces of silver.",
+      "dynamic": "For a hundred pieces of silver, he bought the plot of land where he had pitched his tent from the sons of Hamor, the father of Shechem.",
+      "exegetical_note": "Just as Abraham secured his sole legal foothold in Canaan by purchasing the cave of Machpelah (ch. 23), Jacob buys חֶלְקַת הַשָּׂדֶה (‘the plot/portion of the field,’ חֶלְקָה H2513a—distinct from homograph H2513b ‘smooth part’ in 27:16) where he pitched his tent—the very parcel later remembered as Joseph’s burial site (Josh 24:32) and the backdrop of Jesus’s conversation at Jacob’s well (John 4:5–6). Purchasing from בְּנֵי־חֲמוֹר אֲבִי שְׁכֶם (‘the sons of Hamor, father of Shechem’—Swete LXX omits ‘sons of,’ reading simply παρὰ Ἐμμώρ) introduces the exact ruling family central to the tragedy of Genesis 34. Rare monetary noun קְשִׂיטָה (qĕśîṭâ, H7192, occurring ONLY here, Josh 24:32, and Job 42:11) denotes an archaic weighed unit of silver or metal of uncertain exact mass; Swete LXX translates it as ἑκατὸν ἀμνῶν (‘a hundred lambs,’ echoing its similar gloss on מֹנִים in 31:7, 41)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "GEN-33-P2",
+      "is_poetry": false,
+      "analytical": "And he erected [set up] there an altar and called it El-Elohe-Israel [God, the God of Israel].",
+      "literary": "There he erected an altar and called it El-Elohe-Israel.",
+      "dynamic": "There he set up an altar and named it El-Elohe-Israel.",
+      "exegetical_note": "Completing the chapter with a solemn act of worship on newly purchased Canaanite soil, Jacob uses an unusual verb for an altar—Hiphil wayyiqtol וַיַּצֶּב (‘and he erected/set up,’ נָצַב H5324, the verb ordinarily paired with a מַצֵּבָה ‘pillar,’ cf. 28:18; 35:14, 20, rather than בָּנָה ‘built,’ cf. 12:7; 26:25)—perhaps hinting at a stone altar-pillar memorial. Naming the altar אֵל אֱלֹהֵי יִשְׂרָאֵל (El-Elohe-Israel, literally ‘El [God], the God of Israel,’ H410 + H430 + H3478) marks Jacob’s first personal embrace of his new Peniel name יִשְׂרָאֵל (32:29) and testifies that the God of his fathers is now unmistakably his own God (echoing his Bethel vow in 28:21; though he has not yet ascended to Bethel itself, which God commands in 35:1). Swete LXX avoids the Hebrew double divine title by converting וַיִּקְרָא־לוֹ (‘and called it’) into worship invocation: καὶ ἐπεκαλέσατο τὸν θεὸν Ἰσραήλ (‘and he called upon the God of Israel’)."
+    }
+  ]
+}

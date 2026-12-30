@@ -1,0 +1,122 @@
+{
+  "book_code": "EZR",
+  "book_name": "Ezra",
+  "chapter": 1,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EZR-01-P1",
+      "title": "The Edict of Cyrus",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "EZR-01-P2",
+      "title": "The Return of the Exiles and the Temple Vessels",
+      "start_verse": 5,
+      "end_verse": 11
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EZR-01-P1",
+      "is_poetry": false,
+      "analytical": "And in [the] first year of Cyrus king of Persia, for [the] completion of [the] word of YHWH from [the] mouth of Jeremiah, YHWH stirred-up the spirit of Cyrus king of Persia, and he caused a voice [proclamation] to pass-through all his kingdom, and also in writing, saying:",
+      "literary": "In the first year of Cyrus, king of Persia, so that the word of Yahweh from the mouth of Jeremiah might be fulfilled, Yahweh roused the spirit of Cyrus, king of Persia; and he sent a proclamation throughout his whole kingdom, and set it down in writing as well:",
+      "dynamic": "In the first year of King Cyrus of Persia, in order to fulfill the word of Yahweh spoken through Jeremiah, Yahweh awakened the spirit of King Cyrus of Persia to send out a proclamation across his entire empire—and to record it in writing as well:",
+      "exegetical_note": "Masoretic paragraph start (first of 4 in ch. 1: vv. 1, 7, 10, 11). Chapter 1 overview: 11 prose verses (186 Hebrew tokens), 6 occurrences of the Tetragrammaton (H3068: vv. 1 [2×], 2, 3, 5, 7), 7 occurrences of אֱלֹהִים (H430: vv. 2, 3 [3×], 4, 5, 7), zero occurrences of H3069, H3050, or H136, zero Masoretic Ketiv/Qere pairs, and full 11/11 alignment in Swete’s Septuagint (2 Esdras 1:1–11). Verses 1–3a duplicate the closing edict of 2 Chr 36:22–23 almost verbatim, with minor variants: here מִפִּי יִרְמְיָה (‘from the mouth of Jeremiah,’ short form of the prophet’s name) corresponds to בְּפִי יִרְמְיָהוּ in 2 Chr 36:22. Cyrus’s first regnal year over Babylon corresponds to 538 BCE following Babylon’s fall in 539 BCE. Qal infinitive construct לִכְלוֹת (כָּלָה H3615, ‘be complete / fulfilled’) recalls Jeremiah’s seventy-year oracle (Jer 25:11–12; 29:10). Hiphil qatal הֵעִיר (עוּר H5782, ‘stirred up / roused’) attributes the imperial decree directly to divine sovereignty; Hiphil wayyiqtol וַיַּעֲבֶר־קוֹל (עָבַר H5674 + קוֹל H6963, lit. ‘caused a voice to pass through’) denotes a herald’s oral proclamation backed by a written edict (בְּמִכְתָּב H4385). Hebrew מַלְכוּת (H4438) denotes ‘kingdom / reign.’ Swete LXX (2 Esdras 1:1) omits both occurrences of Κύριος, reading τοῦ τελεσθῆναι ἀπὸ στόματος Ἰερεμίου, ἐξήγειρεν τὸ πνεῦμα Κύρου."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EZR-01-P1",
+      "is_poetry": false,
+      "analytical": "“Thus says Cyrus king of Persia: All [the] kingdoms of the earth YHWH, God of the heavens, has given to me; and he has charged upon me to build for him a house in Jerusalem, which [is] in Judah.",
+      "literary": "“Thus declares Cyrus, king of Persia: All the kingdoms of the earth Yahweh, the God of heaven, has given to me; and he himself has commissioned me to build a house for him in Jerusalem, which lies in Judah.",
+      "dynamic": "“King Cyrus of Persia issues this decree: Yahweh, the God of heaven, has handed all the kingdoms of the earth over to me, and he has tasked me with building a temple for him in Jerusalem in Judah.",
+      "exegetical_note": "Opens Cyrus’s royal proclamation (vv. 2–4) with the classic messenger formula כֹּה אָמַר (‘Thus says,’ matching Achaemenid royal inscriptions such as the Behistun formula). Combines the covenant name יְהוָה (H3068) with the Persian-era imperial title אֱלֹהֵי הַשָּׁמָיִם (‘God of the heavens / God of heaven,’ H430 + H8064; parallel to Aramaic אֱלָהּ שְׁמַיָּא in chs. 5–7 and Hebrew אֱלֹהֵי הַשָּׁמַיִם in Neh 1:4–5; 2:4; Jon 1:9). Hebrew מַמְלָכָה (H4467) denotes ‘kingdom’ and בַּיִת (H1004) ‘house / temple.’ Qal qatal פָקַד עָלַי (פָּקַד H6485, ‘charged / appointed upon me’) carries emphatic fronting with independent pronoun וְהוּא (‘and he himself’). Swete LXX (2 Esdras 1:2) omits both τῆς γῆς (‘of the earth’) and Κύριος, reading Πάσας τὰς βασιλείας ἔδωκέν μοι ὁ θεὸς τοῦ οὐρανοῦ."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EZR-01-P1",
+      "is_poetry": false,
+      "analytical": "Whoever among you [is] of all his people, may his God be with him, and let him go-up to Jerusalem, which [is] in Judah, and let him build the house of YHWH, God of Israel—he [is] the God who [is] in Jerusalem.",
+      "literary": "Anyone among you from all his people—may his God be with him; let him ascend to Jerusalem in Judah and build the house of Yahweh, the God of Israel—he is the God in Jerusalem.",
+      "dynamic": "If anyone among you belongs to his people, may their God be with them. Let them travel up to Jerusalem in Judah and rebuild the temple of Yahweh, the God of Israel—the God who is in Jerusalem.",
+      "exegetical_note": "Three coordinated Qal jussives govern the royal authorization: יְהִי (‘may be,’ הָיָה H1961), וְיַעַל (‘and let him go up,’ עָלָה H5927, the standard term for pilgrimage ascent to Jerusalem), and וְיִבֶן (‘and let him build,’ בָּנָה H1129). Compared with 2 Chr 36:23 (which reads יְהוָה אֱלֹהָיו עִמּוֹ וְיָעַל ‘may Yahweh his God be with him, and let him go up’ and ends the book there), Ezra reads יְהִי אֱלֹהָיו עִמּוֹ (‘may his God be with him’) and continues the edict through v. 4. The appositional clause הוּא הָאֱלֹהִים אֲשֶׁר בִּירוּשָׁלִָם (‘he is the God who is in Jerusalem’) reflects Persian diplomatic acknowledgment of local sanctuary deities while affirming to Judean readers that Israel’s God is uniquely God. Swete LXX (2 Esdras 1:3) ends abruptly at εἰς Ἰερουσαλήμ, omitting the entire second half of the verse (likely via scribal eye-skip between the two occurrences of בִּירוּשָׁלִָם)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EZR-01-P1",
+      "is_poetry": false,
+      "analytical": "And every survivor [who remains], from all the places where he [is] sojourning there, let [the] men of his place support him with silver and with gold and with goods and with livestock, along-with the freewill-offering for [the] house of God which [is] in Jerusalem.”",
+      "literary": "And wherever any survivor still sojourns, let the men of that place uphold him with silver and gold, with goods and livestock, in addition to the freewill offering for the house of God in Jerusalem.”",
+      "dynamic": "And wherever any survivor still lives as an exile, let the local people send them on their way with silver, gold, supplies, and livestock, over and above the freewill offering for the house of God in Jerusalem.”",
+      "exegetical_note": "Niphal participle הַנִּשְׁאָר (שָׁאַר H7604, ‘the one remaining / survivor’) designates the remnant of Judean exiles across Babylonia. Qal active participle גָר derives strictly from גּוּר I (H1481, ‘sojourn / reside as a resident alien,’ confirmed by Swete LXX παροικεῖ), distinct from homograph גּוּר III (‘dread / be afraid’). Piel yiqtol יְנַשְּׂאוּהוּ (נָשָׂא H5375, ‘lift up / support / furnish with supplies,’ cf. 1 Kgs 9:11; Esth 9:3) carries jussive force, authorizing local neighbors (likely fellow exiles staying in Babylonia as well as local residents) to supply traveling provisions alongside the voluntary temple gift (הַנְּדָבָה H5071, ‘freewill offering’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EZR-01-P2",
+      "is_poetry": false,
+      "analytical": "Then [the] heads of the fathers’ [houses] of Judah and Benjamin arose, and the priests and the Levites—everyone [whose] spirit God stirred-up to go-up to build the house of YHWH which [is] in Jerusalem.",
+      "literary": "Then the heads of the fathers’ houses of Judah and Benjamin rose up, together with the priests and the Levites—everyone whose spirit God had roused to ascend and build the house of Yahweh in Jerusalem.",
+      "dynamic": "Then the family heads of Judah and Benjamin, together with the priests and the Levites—everyone whose spirit God had awakened—set out to make the journey to Jerusalem and rebuild the temple of Yahweh.",
+      "exegetical_note": "The returnees are identified by the traditional post-exilic social unit רָאשֵׁי הָאָבוֹת (“heads of the fathers’ houses,” רֹאשׁ H7218 + אָב H1) of the former southern kingdom tribes, Judah and Benjamin, together with the priests (כֹּהֵן H3548) and Levites (לֵוִי H3881). Verb וַיָּקוּמוּ (קוּם H6965, ‘arose / set out’) marks decisive action. The asyndetic relative clause לְכֹל הֵעִיר הָאֱלֹהִים אֶת־רוּחוֹ (‘everyone whose spirit God stirred up,’ Hiphil עוּר H5782 + רוּחַ H7307) deliberately repeats the exact verb and phrase used of Cyrus in v. 1, attributing both the king’s decree and the exiles’ response to God’s initiative. Swete LXX (2 Esdras 1:5) omits Κυρίου in τὸν οἶκον τὸν ἐν Ἰερουσαλήμ."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EZR-01-P2",
+      "is_poetry": false,
+      "analytical": "And all [those] around them strengthened their hands with vessels of silver, with gold, with goods, and with livestock, and with precious-things, apart from all [that was] freely-offered.",
+      "literary": "All their neighbors strengthened their hands with vessels of silver, with gold, with possessions, with livestock, and with prized gifts—in addition to everything offered freely.",
+      "dynamic": "Everyone around them stepped in to help with silver vessels, gold, provisions, livestock, and fine treasures, over and above everything given freely.",
+      "exegetical_note": "The idiomatic Piel phrase חִזְּקוּ בִידֵיהֶם (חָזַק H2388 + יָד H3027, lit. ‘strengthened with/in their hands’) means to encourage and furnish practical support (compare 1 Sam 23:16; Neh 2:18; 6:9). Plural noun מִגְדָּנוֹת (H4030, ‘precious things / costly gifts,’ cf. Gen 24:53; 2 Chr 21:3; 32:23; Swete LXX ξενίοις ‘gifts of hospitality’) pairs with silver, gold, goods (רְכוּשׁ H7399), and livestock (בְּהֵמָה H929), echoing the Exodus motif of Israel departing laden with neighbors’ silver and gold (Exod 12:35–36). Final phrase לְבַד עַל־כָּל־הִתְנַדֵּב uses the Hithpael infinitive construct of נָדַב (H5068, ‘offer freely’) substantively to denote voluntary offerings for the temple."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EZR-01-P2",
+      "is_poetry": false,
+      "analytical": "And the king Cyrus brought-out the vessels of [the] house of YHWH, which Nebuchadnezzar had brought-out from Jerusalem and had put in [the] house of his gods.",
+      "literary": "King Cyrus also brought forth the vessels of the house of Yahweh—the very vessels Nebuchadnezzar had brought forth from Jerusalem and set inside the house of his gods.",
+      "dynamic": "At the same time, King Cyrus brought out the vessels from Yahweh’s temple—the very ones Nebuchadnezzar had taken from Jerusalem and stored in the temple of his own gods.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 4 in ch. 1). Deliberate verbal reversal repeats Hiphil qatal הוֹצִיא (יָצָא H3318, ‘brought out’): Cyrus now brings out the sacred temple vessels (כְּלֵי בֵית־יְהוָה, H3627 + H1004 + H3068) that Nebuchadnezzar had brought out from Jerusalem in 597 and 586 BCE and deposited in his Babylonian temple treasury (2 Kgs 24:13; 25:13–15; 2 Chr 36:7, 10, 18; Dan 1:2; Jer 27:16–22). Plural-form אֱלֹהָיו (H430) refers to Nebuchadnezzar’s Babylonian deities or specifically his patron deity Marduk (whose temple Esagila stood in Babylon; Swete LXX renders singular θεοῦ αὐτοῦ and again omits Κυρίου after οἴκου). Returning the intact vessels establishes visible continuity between the First and Second Temples."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EZR-01-P2",
+      "is_poetry": false,
+      "analytical": "And Cyrus king of Persia brought them out by [the] hand of Mithredath the treasurer, and he counted them out to Sheshbazzar, the prince of Judah.",
+      "literary": "Cyrus, king of Persia, had them brought out under the hand of Mithredath the treasurer, who tallied them for Sheshbazzar, the prince of Judah.",
+      "dynamic": "King Cyrus of Persia placed Mithredath the treasurer in charge of bringing them out, and Mithredath inventoried them for Sheshbazzar, the leader of Judah.",
+      "exegetical_note": "Introduces authentic Achaemenid Persian administrative terminology: the treasurer’s name מִתְרְדָת (Mithredath, H4990, Old Persian Mithradāta, ‘given by Mithra’) and his official title הַגִּזְבָּר (H1489, Old Persian ganzabara, ‘treasurer’; Swete LXX corrupts the title into a gentilic Τασβαρηνοῦ). Prepositional phrase עַל־יַד (‘by the hand of / under the charge of’) denotes official delegated execution. Title הַנָּשִׂיא derives strictly from נָשִׂיא I (H5387, ‘prince / tribal leader / chief,’ confirmed by Swete LXX ἄρχοντι τοῦ Ἰούδα), distinct from homograph נָשִׂיא II (‘rising mist / vapor’). Sheshbazzar (שֵׁשְׁבַּצַּר H8339, Babylonian name, titled ‘governor’ [פֶּחָה] in 5:14) is often linked by scholars to Shenazzar, son of exiled King Jehoiachin (1 Chr 3:18), though his exact relation to Zerubbabel remains debated."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EZR-01-P2",
+      "is_poetry": false,
+      "analytical": "And these [were] their number: basins of gold, thirty; basins of silver, one thousand; knives [or: censers], nine and twenty;",
+      "literary": "Their tally was as follows: thirty gold basins, one thousand silver basins, twenty-nine knives,",
+      "dynamic": "This was the inventory: thirty gold basins, one thousand silver basins, twenty-nine knives,",
+      "exegetical_note": "Contains two rare vessel nouns occurring nowhere else in the Hebrew Bible: אֲגַרְטְלֵי (construct plural of אֲגַרְטָל H105, ‘basin / charger / libation vessel,’ likely a Persian or Aramaic loanword; Swete LXX remarkably misreads or corrupts the unfamiliar word as Κυρίῳ ‘for the Lord’!) and מַחֲלָפִים (H4252, traditionally ‘knives’ for temple slaughter, or ‘censers / replacement vessels,’ connected in Jewish tradition with חָלַף ‘pass through / cut’; Swete LXX guesses παρηγμένα ‘things brought past’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EZR-01-P2",
+      "is_poetry": false,
+      "analytical": "bowls of gold, thirty; bowls of silver of-a-second-sort, four hundred and ten; other vessels, one thousand.",
+      "literary": "thirty gold bowls, four hundred ten silver bowls of a second grade, and one thousand other vessels.",
+      "dynamic": "thirty gold bowls, four hundred ten silver bowls of a secondary grade, and one thousand other articles.",
+      "exegetical_note": "Masoretic paragraph start (3rd of 4 in ch. 1). Noun כְּפוֹר (H3713, ‘bowl / covered cup,’ also in 1 Chr 28:17 and Ezra 8:27) is transliterated in Swete LXX as κεφφουρῆς. The difficult plural noun מִשְׁנִים (מִשְׁנֶה H4932, ‘double / second / secondary’) modifying silver bowls likely indicates a second grade, secondary size, or matching sets of bowls; Swete LXX omits the modifier and reads only ἕξ (‘six’) instead of MT’s 410."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EZR-01-P2",
+      "is_poetry": false,
+      "analytical": "All [the] vessels of gold and of silver [were] five thousand and four hundred; the whole Sheshbazzar brought-up with [the] being-brought-up of the exiles from Babylon to Jerusalem.",
+      "literary": "In all, the vessels of gold and silver numbered five thousand four hundred. Sheshbazzar carried all of these up when the exiles were led up from Babylon to Jerusalem.",
+      "dynamic": "Altogether, the gold and silver items totaled five thousand four hundred. Sheshbazzar took every one of them along when the exiles made their return from Babylon to Jerusalem.",
+      "exegetical_note": "Masoretic paragraph start (4th of 4 in ch. 1). The itemized figures in vv. 9–10 total 2,499 (30 + 1,000 + 29 + 30 + 410 + 1,000), whereas v. 11 states a grand total of 5,400 (חֲמֵשֶׁת אֲלָפִים וְאַרְבַּע מֵאוֹת, confirmed verbatim by Swete LXX πεντακισχίλια καὶ τετρακόσια). Most commentators conclude that vv. 9–10 enumerate only the larger or principal named vessels while v. 11 gives the complete inventory including smaller utensils, though textual numeral variation in transmission is also possible. Wordplay on עָלָה (H5927) links Hiphil הֶעֱלָה (‘brought up’) with Niphal infinitive construct הֵעָלוֹת (‘being brought up’), presenting the return of the exiles (הַגּוֹלָה H1473, a defining collective term in Ezra–Nehemiah) as a solemn ascent to Zion. Swete LXX omits Sheshbazzar’s name in the closing clause."
+    }
+  ]
+}

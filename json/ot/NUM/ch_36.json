@@ -1,0 +1,146 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 36,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-36-P1",
+      "title": "The Appeal of the Gileadite Leaders Regarding Inheritance",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "NUM-36-P2",
+      "title": "Yahweh’s Ruling on Tribal Marriage and Inheritance",
+      "start_verse": 5,
+      "end_verse": 9
+    },
+    {
+      "id": "NUM-36-P3",
+      "title": "Compliance of Zelophehad’s Daughters and Closing Colophon of Numbers",
+      "start_verse": 10,
+      "end_verse": 13
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-36-P1",
+      "is_poetry": false,
+      "analytical": "And [the] heads of the fathers’ [houses] of [the] clan of [the] sons of Gilead son of Machir, son of Manasseh, from [the] clans of [the] sons of Joseph, drew-near; and they spoke before Moses and before the chieftains [leaders], [the] heads of [the] fathers’ [houses] of [the] sons of Israel.",
+      "literary": "Now the heads of the ancestral houses of the clan of the sons of Gilead son of Machir, son of Manasseh, from the clans of the sons of Joseph, approached and spoke before Moses and before the leaders, the heads of the ancestral houses of the people of Israel.",
+      "dynamic": "Then the heads of the ancestral families from the clan of Gilead son of Machir, son of Manasseh—one of the clans of Joseph—came forward and spoke before Moses and the tribal leaders who headed the ancestral families of Israel.",
+      "exegetical_note": "WLC opens the sole Masoretic paragraph break of Numbers 36 (v. 1), closing the grand literary frame opened in ch. 27 (vv. 1–11) by resolving the tribal-inheritance tension raised by the precedent of Zelophehad’s five daughters. CHAPTER AUDIT: Numbers 36 contains 13 prose verses (0 poetic verses), 212 WLC tokens, strictly 6× H3068 (יְהוָה at vv. 2 [2×], 5, 6, 10, 13), 2× H113 (אֲדֹנִי lowercase human polite address ‘my lord’ to Moses at v. 2 bis), 0× H3069/H3050/H136/H430/H410, 0 Masoretic Ketiv/Qere pairs, 0 Pentateuchal Qere Perpetuum הִוא tokens, and 100% 1:1 Swete LXX verse alignment (13/13). VERIFIED JUDAEAN DESERT / QUMRAN DSS BOUNDS FOR NUMBERS 36: 4QNumᵇ (4Q27, DJD XII, pre-Samaritan) is strictly extant ONLY at 36:1–2 and 36:4–7 (lacunose at vv. 3 and 8–13); 1QpaleoLev-Num (1Q3, DJD I, Paleo-Hebrew) is strictly extant ONLY at 36:7–8; MurGen-Exod-Num (Mur1, DJD II, Proto-MT, c. 75–125 CE) is strictly extant ONLY at 36:7–11; vv. 3 and 12–13 lack verified extant Judaean Desert witnesses (4Q23, 4Q121, 2Q6–2Q9, XHev/Se2, and 5/6Hev1a are completely lacunose across ch. 36). FOUR OSHB OVERRIDES: Both tokens of רָאשֵׁי (#2, #19, H7218, ‘heads of’) print ‘Rôsh’; יוֹסֵף (#13, H3130, ‘Joseph’) prints etymology ‘he adds; increases’; locked הַנְּשִׂאִים (#18, נָשִׂיא H5387, ‘chieftains / leaders’) prints homograph ‘rising mist; vapour.’ Deliberate verbal echo of 27:1–2 (וַתִּקְרַבְנָה → וַיִּקְרְבוּ ‘approached / drew near,’ קָרַב H7126; same Manassite lineage traced to Joseph). SWETE LXX PLUS: Swete LXX inserts καὶ ἔναντι Ἐλεαζὰρ τοῦ ἱερέως (‘and before Eleazar the priest’) immediately after Moses, harmonizing directly with 27:2. VERIFIED DSS: 4QNumᵇ (4Q27, 36:1–2)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-36-P1",
+      "is_poetry": false,
+      "analytical": "And they said, “YHWH commanded my lord to give the land as an inheritance by lot to [the] sons of Israel, and my lord was commanded by YHWH to give [the] inheritance of Zelophehad our brother to his daughters.",
+      "literary": "They said, “Yahweh commanded my lord to give the land for an inheritance by lot to the people of Israel, and my lord was commanded by Yahweh to give the inheritance of our brother Zelophehad to his daughters.",
+      "dynamic": "They said, “Yahweh commanded my lord to allot the land as an inheritance to the Israelites by casting lots, and my lord was also commanded by Yahweh to give the inheritance of our kinsman Zelophehad to his daughters.",
+      "exegetical_note": "DOUBLE H3068 (#1 & #2 of 6× in ch. 36) & DOUBLE HUMAN H113 (‘my lord’): Both tokens of אֲדֹנִי (#3 אֶת־אֲדֹנִי, #13 וַאדֹנִי, from אָדוֹן H113 + 1cs suffix, NEVER divine אֲדֹנָי H136!) express courtly, deferential human address to Moses—locked strictly lowercase ‘my lord’ across all three tiers (matching 32:25, 27; Swete LXX renders the first Τῷ κυρίῳ ἡμῶν ‘our lord’ and the second τῷ κυρίῳ ‘the lord’). Notice the respectful diplomatic framing: before raising any objection, the Gileadite clan heads affirm both prior divine decrees—national land allotment by lot (בְּגוֹרָל H1486, chs. 26:55; 33:54; 34:13) and the daughters’ rightful succession to Zelophehad אָחִינוּ (‘our brother / kinsman,’ ch. 27:1–11). Grammatically, clause 2b features a notable Pual passive construction with agentive preposition בְּ: וַאדֹנִי צֻוָּה בַיהוָה (‘and my lord was commanded by Yahweh,’ whereas Swete LXX levels to active συνέταξεν Κύριος). Opens the leaders’ appeal (vv. 2–4). VERIFIED DSS: 4QNumᵇ (4Q27, closing its 36:1–2 band; lacunose at v. 3)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-36-P1",
+      "is_poetry": false,
+      "analytical": "Now [if] they become wives to one of [the] sons of [the other] tribes of [the] sons of Israel, then their inheritance will be withdrawn [diminished] from [the] inheritance of our fathers and will be added to [the] inheritance of the tribe into which they belong, and from [the] allotted-portion [lot] of our inheritance it will be withdrawn [diminished].",
+      "literary": "But if they marry into another of the tribes of the people of Israel, then their inheritance will be taken away from the inheritance of our fathers and added to the inheritance of the tribe into which they marry; so it will be taken away from our allotted inheritance.",
+      "dynamic": "Now suppose they marry men from one of the other Israelite tribes; then their inheritance will be taken away from our ancestral inheritance and added to the inheritance of the tribe they marry into. In that way, part of our allotted inheritance will be lost to us.",
+      "exegetical_note": "OSHB OVERRIDE: Token 13 עַל (H5921, ‘to / upon’) prints ‘forasmuch as.’ SYNONYMOUS TRIBAL DOUBLETS: Pairs BOTH locked tribal nouns within a single verse—שִׁבְטֵי (#4, שֵׁבֶט H7626) and הַמַּטֶּה (#15, מַטֶּה H4294)—confirming their complete synonymity as ‘tribe’ throughout Wave N3 (Swete LXX translates both identically as φυλή). Rhetorically, the Gileadite elders echo the exact Niphal verb גָּרַע (H1639, ‘be withdrawn / diminished / taken away,’ 2× here: וְנִגְרְעָה and יִגָּרֵעַ) that Zelophehad’s daughters themselves invoked in 27:4 (‘Why should our father’s name be withdrawn from his clan?’): preserving Zelophehad’s line through exogamous marriage risks diminishing the permanent territorial allotment (מִגֹּרַל נַחֲלָתֵנוּ, H1486 + locked H5159) of Manasseh itself. (Zero extant verified Qumran witnesses survive at v. 3; 4Q27 is lacunose here.)"
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-36-P1",
+      "is_poetry": false,
+      "analytical": "And when the Jubilee comes for [the] sons of Israel, then their inheritance will be added to [the] inheritance of the tribe into which they belong, and from [the] inheritance of [the] tribe of our fathers their inheritance will be withdrawn [diminished].”",
+      "literary": "And when the Jubilee of the people of Israel comes, their inheritance will be added to the inheritance of the tribe into which they marry, and their inheritance will be taken away from the inheritance of our ancestral tribe.”",
+      "dynamic": "Even when the Year of Jubilee arrives for the Israelites, their land will remain permanently added to the tribe they married into, and their inheritance will be lost from the inheritance of our ancestral tribe.”",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES & SOLE JUBILEE REFERENCE IN NUMBERS: (1) Token 3 הַיֹּבֵל (יוֹבֵל H3104, ‘the Jubilee’) prints raw etymological gloss ‘ram; ram’s horn; cornet’—overridden and locked to ‘the Jubilee’ (harmonized with Lev 25:10–54; Swete LXX ἡ ἄφεσις ‘the release’), marking the ONLY occurrence of יוֹבֵל in the entire book of Numbers! (2) Token 8 עַל (H5921, ‘to / upon’) prints ‘forasmuch as.’ The elders’ legal insight is incisive: under Lev 25:10–28, the fiftieth-year Jubilee restores ancestral land alienated by poverty sale, NOT property lawfully inherited through marriage by children belonging to another tribe; thus, once the Jubilee arrives, any transfer through intertribal marriage would be permanently ratified rather than undone! Notice 3ms Niphal yiqtol יִגָּרַע preceding feminine singular subject נַחֲלָתָן (standard Hebrew gender non-concord when the verb precedes the subject). Closes the Gileadite leaders’ speech opened in v. 2. VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) resumes its second extant band in ch. 36 here (36:4–7)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-36-P2",
+      "is_poetry": false,
+      "analytical": "Then Moses commanded [the] sons of Israel according-to [the] mouth [word] of YHWH, saying, “Rightly [the] tribe of [the] sons of Joseph [are] speaking.",
+      "literary": "Then Moses commanded the people of Israel at Yahweh’s word: “The tribe of the sons of Joseph speaks rightly.",
+      "dynamic": "Then at Yahweh’s command Moses gave this directive to the Israelites: “What the tribe of the descendants of Joseph says is right.",
+      "exegetical_note": "Third of 6× H3068 (יְהוָה) occurrences in Numbers 36. THREE OSHB OVERRIDES: Token 6 עַל (H5921, ‘at / according to [the word of Yahweh]’) prints ‘forasmuch as’; token 10 כֵּן (H3651, ‘right / rightly’; Swete LXX Οὕτως) prints ‘forasmuch as’; token 13 יוֹסֵף (H3130, ‘Joseph’) prints ‘he adds; increases.’ Deliberate, balanced judicial symmetry unites the two ends of Zelophehad’s case: just as Yahweh validated the five daughters’ petition in 27:7 (כֵּן בְּנוֹת צְלָפְחָד דֹּבְרֹת ‘The daughters of Zelophehad speak rightly’), he now equally validates the tribal concern of the clan leaders (כֵּן מַטֵּה בְנֵי־יוֹסֵף דֹּבְרִים, collective singular מַטֵּה taking plural participle דֹּבְרִים)—harmonizing individual female inheritance rights with long-term tribal land stability. Opens Moses’s prophetic proclamation (vv. 5–9). VERIFIED DSS: 4QNumᵇ (4Q27, 36:4–7)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-36-P2",
+      "is_poetry": false,
+      "analytical": "This [is] the word which YHWH has commanded concerning [the] daughters of Zelophehad, saying, ‘To the one good in their eyes they may become wives; only into [a] clan of [the] tribe of their father they shall become wives.",
+      "literary": "This is what Yahweh has commanded concerning the daughters of Zelophehad: ‘Let them marry whoever seems good to them, provided they marry within a clan of their father’s tribe.",
+      "dynamic": "This is what Yahweh has commanded concerning the daughters of Zelophehad: ‘They may marry anyone they please, provided they marry within a clan of their father’s tribe.",
+      "exegetical_note": "Fourth of 6× H3068 (יְהוָה) occurrences in Numbers 36. OSHB OVERRIDE: Token 10 בְּעֵינֵיהֶם (עַיִן I H5869a, ‘in their eyes / sight’) prints erroneous homograph gloss ‘spring; partridge-spring.’ GRAMMATICAL NOTE: Exactly as in 27:7, WLC uses classical Biblical Hebrew masculine-for-feminine plural suffixes on בְּעֵינֵיהֶם (‘in their eyes’) and אֲבִיהֶם (‘their father’) directly alongside explicit 3fp verbs תִּהְיֶינָה (‘they shall become [wives],’ 2×); all three tiers render cleanly as feminine referring to the five daughters. Remarkably, Yahweh’s ruling safeguards BOTH personal agency—לַטּוֹב בְּעֵינֵיהֶם (‘whomever is good in their own eyes / whomever they think best,’ locked טוֹב H2896; Swete LXX Οὗ ἀρέσκει ἐναντίον αὐτῶν)—AND tribal territorial integrity (אַךְ לְמִשְׁפַּחַת מַטֵּה אֲבִיהֶם ‘only within a clan of their father’s tribe’). Opens the nested divine decree running through v. 9. VERIFIED DSS: 4QNumᵇ (4Q27, 36:4–7)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-36-P2",
+      "is_poetry": false,
+      "analytical": "So an inheritance of [the] sons of Israel shall not pass-around [transfer] from tribe to tribe; for [the] sons of Israel shall cling [cleave], each man, to [the] inheritance of [the] tribe of his fathers.",
+      "literary": "The inheritance of the people of Israel shall not be transferred from one tribe to another, for every one of the people of Israel shall hold fast to the inheritance of the tribe of his fathers.",
+      "dynamic": "No inheritance in Israel may pass from one tribe to another, for every Israelite must hold fast to the inheritance of his ancestral tribe.",
+      "exegetical_note": "TRIPLE VERIFIED JUDAEAN DESERT WITNESS: Extant simultaneously in 4QNumᵇ (4Q27, DJD XII, pre-Samaritan, reaching its final extant verse in Numbers here!), 1QpaleoLev-Num (1Q3, DJD I, Paleo-Hebrew, strictly extant in Wave N3 ONLY at 36:7–8), AND MurGen-Exod-Num (Mur1, DJD II, Proto-MT, strictly extant in ch. 36 ONLY at 36:7–11)! Grounding tribal land stability in covenant fidelity, the decree pairs Qal yiqtol לֹא־תִסֹּב (סָבַב H5437, ‘shall not circulate / pass around / be transferred’; Swete LXX περιστραφήσεται) with locked verb יִדְבְּקוּ (דָּבַק H1692, ‘cling / hold fast’; Swete LXX προσκολληθήσονται)—the very verb of marital covenant union in Gen 2:24 and loyalty to Yahweh in Deut 10:20; 11:22—here expressing Israel’s enduring attachment to the divinely allotted ancestral land (locked נַחֲלָה H5159)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-36-P2",
+      "is_poetry": false,
+      "analytical": "And every daughter possessing [inheriting] an inheritance from [the] tribes of [the] sons of Israel shall become wife to one from [a] clan of [the] tribe of her father, in-order-that [the] sons of Israel may possess [inherit], each man, [the] inheritance of his fathers.",
+      "literary": "Every daughter who possesses an inheritance in any tribe of the people of Israel shall marry someone from a clan of her father’s tribe, so that the people of Israel may each possess the inheritance of his fathers.",
+      "dynamic": "Every daughter who inherits land in any Israelite tribe must marry someone from a clan of her father’s tribe, so that every Israelite will preserve the inheritance of his ancestors.",
+      "exegetical_note": "Generalizes the specific ruling for Zelophehad’s five daughters (v. 6) into permanent national statute for every inheriting daughter across all twelve tribes (כָל־בַּת יֹרֶשֶׁת נַחֲלָה, Qal active participle of יָרַשׁ H3423 + locked נַחֲלָה H5159), mirroring the identical individual-to-national legal progression of 27:7–8! Note that this endogamy requirement applies ONLY to female heirs who inherit ancestral land (not to Israelite women generally). Swete LXX renders both יֹרֶשֶׁת and יִירְשׁוּ with the kinship-succession verb ἀγχιστεύω and shifts singular תִּהְיֶה לְאִשָּׁה to plural ἔσονται γυναῖκες. DOUBLE VERIFIED DSS: Both 1QpaleoLev-Num (1Q3, closing its 36:7–8 band) and MurGen-Exod-Num (Mur1, 36:7–11) attest v. 8 (4Q27 is lacunose across vv. 8–13)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-36-P2",
+      "is_poetry": false,
+      "analytical": "So an inheritance shall not pass-around [transfer] from one tribe to another tribe, for [the] tribes of [the] sons of Israel shall cling [cleave], each one, to its own inheritance.’”",
+      "literary": "Thus no inheritance shall be transferred from one tribe to another tribe, for each of the tribes of the people of Israel shall hold fast to its own inheritance.’”",
+      "dynamic": "No inheritance may be transferred from one tribe to another, because each of the Israelite tribes must hold fast to its own inheritance.’”",
+      "exegetical_note": "Creates an emphatic legal inclusio with v. 7—repeating לֹא־תִסֹּב נַחֲלָה (‘no inheritance shall pass around / be transferred,’ H5437) and locked יִדְבְּקוּ (‘shall cling / hold fast,’ H1692), while elevating the subject from individual Israelites (v. 7) to the corporate tribes as a whole (מַטּוֹת בְּנֵי יִשְׂרָאֵל; note Swete LXX omits מַטּוֹת, reading simply οἱ υἱοὶ Ἰσραήλ). Closes both the nested divine decree opened in v. 6 and Moses’s speech opened in v. 5. VERIFIED JUDAEAN DESERT WITNESS: MurGen-Exod-Num (Mur1, DJD II, 36:7–11)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-36-P3",
+      "is_poetry": false,
+      "analytical": "Just as YHWH commanded Moses, so [the] daughters of Zelophehad did.",
+      "literary": "The daughters of Zelophehad did just as Yahweh had commanded Moses.",
+      "dynamic": "The daughters of Zelophehad obeyed everything Yahweh had commanded Moses.",
+      "exegetical_note": "Fifth of 6× H3068 (יְהוָה) occurrences in Numbers 36. OSHB OVERRIDE: Token 6 כֵּן (H3651, ‘so / thus’) prints erroneous gloss ‘forasmuch as.’ Celebrates the five sisters’ faithful compliance with the supreme Priestly obedience refrain כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה כֵּן עָשׂוּ (locked צָוָה H6680 + עָשָׂה H6213; Swete LXX ὃν τρόπον συνέταξεν Κύριος Μωυσῇ, οὕτως ἐποίησαν), previously applied to Moses and Aaron (Exod 7:6; Num 1:54; 27:22) and now honoring five courageous daughters of the new generation poised to enter Canaan. VERIFIED JUDAEAN DESERT WITNESS: MurGen-Exod-Num (Mur1, 36:7–11)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-36-P3",
+      "is_poetry": false,
+      "analytical": "For Mahlah, Tirzah, and Hoglah, and Milcah, and Noah, [the] daughters of Zelophehad, became wives to [the] sons of their father’s brothers [uncles].",
+      "literary": "Mahlah, Tirzah, Hoglah, Milcah, and Noah, the daughters of Zelophehad, married the sons of their paternal uncles.",
+      "dynamic": "Mahlah, Tirzah, Hoglah, Milcah, and Noah—the daughters of Zelophehad—all married sons of their father’s brothers.",
+      "exegetical_note": "TWO OSHB OVERRIDES & EXACT MT NAME-ORDER SHIFT: Token 3 תִרְצָה (H8656, proper name ‘Tirzah’) prints ‘pleasure; beauty’; token 4 וְחָגְלָה (H2295, proper name ‘Hoglah’) prints ‘partridge.’ Preserves the exact MT five-daughter order here—Mahlah, Tirzah, Hoglah, Milcah, Noah—where Tirzah and Noah exchange second and fifth positions relative to 26:33, 27:1, and Josh 17:3 (Mahlah, Noah, Hoglah, Milcah, Tirzah; rabbinic commentators read this variation as signaling all five sisters’ equal dignity and standing). SWETE LXX VARIANT: Swete LXX reorders the list differently, moving Mahlah to the end: Θερσὰ καὶ Ἑγλὰ καὶ Μελχὰ καὶ Νουὰ καὶ Μααλά (‘Tirzah, Hoglah, Milcah, Noah, and Mahlah’). Marrying בְּנֵי דֹדֵיהֶן (‘the sons of their paternal uncles,’ i.e., their first cousins on their father’s side, דּוֹד H1730; Swete LXX τοῖς ἀνεψιοῖς αὐτῶν) keeps Zelophehad’s estate within the closest branch of his clan. VERIFIED JUDAEAN DESERT WITNESS: MurGen-Exod-Num (Mur1, DJD II) reaches its final extant verse in Numbers here (36:7–11; zero verified extant Judaean Desert witnesses survive at vv. 12–13)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-36-P3",
+      "is_poetry": false,
+      "analytical": "Into [the] clans of [the] sons of Manasseh son of Joseph they became wives, and their inheritance remained with [upon] [the] tribe of [the] clan of their father.",
+      "literary": "They married into the clans of the sons of Manasseh son of Joseph, and their inheritance remained in the tribe of their father’s clan.",
+      "dynamic": "They married within the clans of the descendants of Manasseh son of Joseph, so their inheritance remained in the tribe of their father’s clan.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Token 5 יוֹסֵף (H3130, ‘Joseph’) prints etymology ‘he adds; increases’; token 10 עַל (H5921, ‘with / in / upon’) prints ‘forasmuch as.’ Completes the narrative resolution with morphologically explicit 3fp suffixes (נַחֲלָתָן ‘their inheritance,’ אֲבִיהֶן ‘their father,’ contrasting with the 3mp suffixes of v. 6): the five sisters’ claim is permanently fulfilled when Joshua allots them their promised territory in Canaan alongside their Manassite kinsmen (Josh 17:3–6), closing the narrative arc of Numbers on a quiet note of faith, equity, and confident anticipation of entering the land. (Zero extant verified Judaean Desert witnesses survive at vv. 12–13.)"
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-36-P3",
+      "is_poetry": false,
+      "analytical": "These [are] the commandments and the judgments [ordinances] which YHWH commanded by [the] hand of Moses to [for] [the] sons of Israel in [the] plains of Moab by [the] Jordan [at] Jericho.",
+      "literary": "These are the commandments and the ordinances that Yahweh commanded through Moses for the people of Israel on the plains of Moab by the Jordan at Jericho.",
+      "dynamic": "These are the commands and regulations that Yahweh gave through Moses to the Israelites on the plains of Moab by the Jordan across from Jericho.",
+      "exegetical_note": "Sixth and final H3068 (יְהוָה) occurrence in Numbers 36—completing all 396× H3068 tokens across all 1,289 verses of the Book of Numbers! OSHB OVERRIDE: Token 14 עַל (H5921, ‘by / beside’) prints ‘forasmuch as.’ SOLEMN CLOSING COLOPHON OF NUMBERS: Deliberately mirrors the closing colophon of Leviticus (Lev 27:34: ‘These are the commandments that Yahweh commanded Moses for the people of Israel on Mount Sinai’), charting the entire forty-year geographical and redemptive arc of Numbers from Sinai (Num 1:1) to the threshold of Canaan—בְּעַרְבֹת מוֹאָב עַל יַרְדֵּן יְרֵחוֹ (‘on the plains of Moab by the Jordan at Jericho,’ harmonized with 26:3, 63; 33:48, 50; 35:1) and handing off directly to Moses’s farewell discourses in Deut 1:1. Pairs locked הַמִּצְוֺת (H4687, ‘the commandments’) and locked הַמִּשְׁפָּטִים (H4941, ‘the judgments/ordinances’) transmitted בְּיַד־מֹשֶׁה (‘by the hand of / through Moses’). SWETE LXX PLUS: Swete LXX expands MT’s legal doublet into a triad by adding καὶ τὰ δικαιώματα (‘and the statutes’—αὗται αἱ ἐντολαὶ καὶ τὰ δικαιώματα καὶ τὰ κρίματα, echoing Lev 26:46) and renders עַרְבֹת מוֹאָב as ἐπὶ δυσμῶν Μωάβ (‘west of Moab,’ as in 35:1). (Zero extant verified Judaean Desert witnesses survive at vv. 12–13.)"
+    }
+  ]
+}

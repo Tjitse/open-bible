@@ -1,0 +1,392 @@
+{
+  "book_code": "1CH",
+  "book_name": "1 Chronicles",
+  "chapter": 12,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1CH-12-P1",
+      "title": "Warriors Who Joined David at Ziklag and the Stronghold",
+      "start_verse": 1,
+      "end_verse": 23
+    },
+    {
+      "id": "1CH-12-P2",
+      "title": "The Tribes Mustered to Make David King at Hebron",
+      "start_verse": 24,
+      "end_verse": 41
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "Now these [are] the [ones] coming to David at Ziklag, while [he was] still shut-up from before Saul son of Kish; and they [were] among the mighty-men, helpers of the war,",
+      "literary": "Now these are the men who came to David at Ziklag, while he was still kept at a distance because of Saul son of Kish. They were among the mighty warriors who helped him in war.",
+      "dynamic": "These are the warriors who came to David at Ziklag while he was still forced to keep clear of Saul son of Kish. They belonged to the elite warriors who fought alongside him,",
+      "exegetical_note": "WLC paragraph start (first of 21 in ch. 12: vv. 1, 10, 15, 17, 19, 20, and 24–38). Chapter 12 overview: 41 verses in MT (495 WLC tokens; 40 verses in English versification and Swete’s Septuagint because MT vv. 4–5 are combined as v. 4 in Greek and English numbering, shifting MT vv. 6–41 to Swete LXX and English vv. 5–40), 1 occurrence of the Tetragrammaton (H3068, v. 24), 3 occurrences of אֱלֹהִים (H430: vv. 18, 19, 23), 4 Masoretic Ketiv/Qere pairs (vv. 3, 6, 16, 19), and 1 poetic oracle (v. 19 [EV 12:18]). All 41 MT verses are represented across Swete LXX 12:1–40 (Codex Vaticanus [LXX-B]). Qal passive participle עָצוּר (עָצַר H6113, ‘shut up / restricted / kept back,’ Swete LXX συνεχομένου) recalls David’s exile at Ziklag (1 Sam 27:6). Consistently renders גִּבּוֹר (H1368, ‘mighty warrior’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "armed with [the] bow, using-the-right-hand and using-the-left-hand with the stones and with the arrows with the bow, from [the] brothers of Saul, from Benjamin:",
+      "literary": "They were armed with bows and could use both the right hand and the left to sling stones and shoot arrows with the bow; they were Saul’s kinsmen from Benjamin:",
+      "dynamic": "warriors skilled at using both the right hand and the left to sling stones and shoot arrows from the bow. They were kinsmen of Saul from the tribe of Benjamin:",
+      "exegetical_note": "Paired Hiphil denominative participles מַיְמִינִים וּמַשְׂמִאלִים (‘using the right hand and using the left hand,’ יָמַן H3231 and שָׂמַאל H8041) celebrate the renowned ambidexterity of Benjaminite slingers and archers (compare Judg 20:16; Swete LXX σφενδονῆται ἐν λίθοις καὶ τόξοις). Strikingly, Saul’s own tribal kinsmen (מֵאֲחֵי שָׁאוּל מִבִּנְיָמִן) rally to David even while Saul still lives."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "the chief, Ahiezer, and Joash, [the] sons of Shemaah the Gibeathite; and Jeziel and Pelet, [the] sons of Azmaveth; and Beracah, and Jehu the Anathothite;",
+      "literary": "Ahiezer was chief, then Joash, the sons of Shemaah the Gibeathite; Jeziel and Pelet, the sons of Azmaveth; Beracah, Jehu the Anathothite,",
+      "dynamic": "Ahiezer was their chief, along with Joash—sons of Shemaah from Gibeah; Jeziel and Pelet, the sons of Azmaveth; Beracah; Jehu from Anathoth;",
+      "exegetical_note": "Masoretic Ketiv/Qere pair: Ketiv ויזואל (‘and Jezuel’) vs Qere וִיזִיאֵל (‘and Jeziel,’ H3149; Swete LXX Ἰωήλ); all three English renderings follow Qere. MT prefixes the definite article to הַשְּׁמָעָה (‘Shemaah,’ H8094) and reads plural בְּנֵי (‘sons of,’ whereas Swete LXX reads singular ὁ υἱὸς Ἀμά). Strictly renders הָרֹאשׁ (רֹאשׁ H7218) as ‘the chief.’"
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "and Ishmaiah the Gibeonite, a mighty-man among the Thirty and over the Thirty;",
+      "literary": "Ishmaiah the Gibeonite, a mighty warrior among the Thirty and a leader over the Thirty;",
+      "dynamic": "Ishmaiah from Gibeon, a mighty warrior among the Thirty and a leader over them;",
+      "exegetical_note": "Both Swete LXX (12:4) and standard English versification combine MT vv. 4 and 5 into a single v. 4 (καὶ Σαμαίας ὁ Γαβαωνείτης δυνατὸς ἐν τοῖς τριάκοντα καὶ ἐπὶ τῶν τριάκοντα, Ἰερμίας καὶ Ἰεζὴλ καὶ Ἰωανὰν καὶ Ἰωαζαβὰβ ὁ Γαδαραθειείμ), shifting all subsequent MT verse numbers (vv. 6–41) one verse ahead of Greek and English numbering (vv. 5–40). Consistently renders גִּבּוֹר (H1368, ‘mighty warrior’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "and Jeremiah, and Jahaziel, and Johanan, and Jozabad the Gederathite;",
+      "literary": "Jeremiah, Jahaziel, Johanan, Jozabad the Gederathite,",
+      "dynamic": "Jeremiah, Jahaziel, Johanan, and Jozabad from Gederah;",
+      "exegetical_note": "Forms the second half of v. 4 in English versification and Swete LXX (12:4b: Ἰερμίας καὶ Ἰεζὴλ καὶ Ἰωανὰν καὶ Ἰωαζαβὰβ ὁ Γαδαραθειείμ). Gentilic הַגְּדֵרָתִי (‘the Gederathite,’ H1452) derives from Gederah in the Judean Shephelah (Josh 15:36)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "Eluzai, and Jerimoth, and Bealiah, and Shemariah, and Shephatiah the Haruphite;",
+      "literary": "Eluzai, Jerimoth, Bealiah, Shemariah, Shephatiah the Haruphite,",
+      "dynamic": "Eluzai, Jerimoth, Bealiah, Shemariah, and Shephatiah the Haruphite;",
+      "exegetical_note": "Masoretic Ketiv/Qere pair (EV 12:5): Ketiv החריפי (‘the Hariphite,’ reflected in Swete LXX 12:5 ὁ Χαραιφεί; compare Hariph in Neh 7:24; 10:20) vs Qere הַחֲרוּפִי (‘the Haruphite,’ H2741); all three English renderings follow Qere. Notably, בְּעַלְיָה (‘Bealiah,’ H1183) combines בַּעַל (‘lord/master’) with יָהּ (‘Yahweh is Lord’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "Elkanah, and Isshiah, and Azarel, and Joezer, and Jashobeam, the Korahites;",
+      "literary": "Elkanah, Isshiah, Azarel, Joezer, and Jashobeam, the Korahites;",
+      "dynamic": "Elkanah, Isshiah, Azarel, Joezer, and Jashobeam, who were Korahites;",
+      "exegetical_note": "Corresponds to EV and Swete LXX 12:6 (Ἠλκανὰ καὶ Ἰησουνεὶ καὶ Ὀζρειὴλ καὶ Ἰωζάρα, Καινὰ καὶ Σοβοκὰμ καὶ οἱ Κορεῖται, where Greek expands the names slightly). The Korahites (הַקָּרְחִים H7145) represent either a Judahite clan (1 Chr 2:43) or the famous Levitical clan of Korah (1 Chr 9:19)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "and Joelah and Zebadiah, [the] sons of Jeroham, from Gedor.",
+      "literary": "and Joelah and Zebadiah, the sons of Jeroham of Gedor.",
+      "dynamic": "and Joelah and Zebadiah, the sons of Jeroham from Gedor.",
+      "exegetical_note": "Corresponds to EV and Swete LXX 12:7 (καὶ Ἐλιὰ καὶ Ζαβιδιὰ υἱοὶ Ῥαὰμ καὶ οἱ τοῦ Γεδώρ). MT prefixes the definite article to the town name הַגְּדוֹר (‘Gedor,’ H1446, in the Judean hill country; compare Josh 15:58; 1 Chr 4:4)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "And from the Gadites they separated-themselves to David to the stronghold toward [the] wilderness, mighty-men of the valor, men of [the] army for the battle, arraying large-shield and spear; and [the] faces of a lion [were] their faces, and like gazelles upon the mountains for swiftness:",
+      "literary": "From the Gadites there went over to David at the stronghold in the wilderness mighty warriors of valor, seasoned men of battle, adept with large shield and spear—with faces like lions and swift as gazelles on the mountains:",
+      "dynamic": "Some Gadites also defected to David at his wilderness stronghold—mighty, seasoned warriors ready for battle, skilled with shield and spear. Their faces were as fierce as lions, and they were as swift as gazelles on the mountains:",
+      "exegetical_note": "Corresponds to EV and Swete LXX 12:8 (καὶ ἀπὸ τοῦ Γεδδεὶ ἐχωρίσθησαν πρὸς Δαυεὶδ ἀπὸ τῆς ἐρήμου... καὶ πρόσωπον λέοντος πρόσωπα αὐτῶν, καὶ κοῦφοι ὡς δορκάδες ἐπὶ τῶν ὀρέων τῷ τάχει). Consistently renders בָּדַל (Niphal נִבְדְּלוּ ‘separated themselves / went over,’ H914), גִּבּוֹר (H1368), חַיִל (H2428), and צָבָא (H6635). Strictly renders מִדְבָּרָה (‘toward the wilderness,’ מִדְבָּר H4057 + directional heh), צִנָּה (‘large shield,’ צִנָּה III H6793, distinct from ‘coolness’), and כִצְבָאיִם (‘like gazelles,’ צְבִי II H6643, distinct from ‘beauty / honor’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "Ezer the chief, Obadiah the second, Eliab the third,",
+      "literary": "Ezer the chief, Obadiah second, Eliab third,",
+      "dynamic": "Ezer was the chief, Obadiah second, Eliab third,",
+      "exegetical_note": "WLC paragraph start (EV and Swete LXX 12:9: Ἄζα ὁ ἄρχων, Ἀβδειὰ ὁ δεύτερος, Ἐλιὰβ ὁ τρίτος). Opens the ranked roster of eleven Gadite commanders (vv. 10–14). Strictly renders הָרֹאשׁ (רֹאשׁ H7218) as ‘the chief.’"
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "Mishmannah the fourth, Jeremiah the fifth,",
+      "literary": "Mishmannah fourth, Jeremiah fifth,",
+      "dynamic": "Mishmannah was fourth, Jeremiah fifth,",
+      "exegetical_note": "Corresponds to EV and Swete LXX 12:10 (Μασεμμανὴ ὁ τέταρτος, Ἰερεμειὰ ὁ πέμπτος). Continues the ranked Gadite officer roll."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "Attai the sixth, Eliel the seventh,",
+      "literary": "Attai sixth, Eliel seventh,",
+      "dynamic": "Attai was sixth, Eliel seventh,",
+      "exegetical_note": "Corresponds to EV and Swete LXX 12:11 (Ἐθοὶ ὁ ἕκτος, Ἐλιὰβ ὁ ἕβδομος, where Swete repeats Eliab in place of MT אֱלִיאֵל ‘Eliel,’ H447)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "Johanan the eighth, Elzabad the ninth,",
+      "literary": "Johanan eighth, Elzabad ninth,",
+      "dynamic": "Johanan was eighth, Elzabad ninth,",
+      "exegetical_note": "Corresponds to EV and Swete LXX 12:12 (Ἰωὰν ὁ ὄγδοος, Ἐλιαζὲρ ὁ ἔνατος, where Greek reads Eliazer for MT אֶלְזָבָד ‘Elzabad,’ H443)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "Jeremiah the tenth, Machbannai [the] eleventh.",
+      "literary": "Jeremiah was the tenth, and Machbannai the eleventh.",
+      "dynamic": "Jeremiah was tenth, and Machbannai eleventh.",
+      "exegetical_note": "Corresponds to EV and Swete LXX 12:13 (Ἰερεμειὰ ὁ δέκατος, Μελχαβανναὶ ὁ ἑνδέκατος). Note that Jeremiah appears twice in the Gadite list (fifth in v. 11 as יִרְמְיָה and tenth here with the longer theophoric spelling יִרְמְיָהוּ). עַשְׁתֵּי עָשָׂר (H6249 + H6240) is the standard Hebrew compound for ‘eleventh.’"
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "These [were] from [the] sons of Gad, chiefs of the army: one for a hundred [was] the least, and the greatest for a thousand.",
+      "literary": "These Gadites were officers of the army; the least was a match for a hundred, and the greatest for a thousand.",
+      "dynamic": "These Gadites were army commanders; the least of them was equal to a hundred soldiers, and the greatest was equal to a thousand.",
+      "exegetical_note": "WLC paragraph start (EV and Swete LXX 12:14: οὗτοι ἐκ τῶν υἱῶν Γὰδ ἄρχοντες τῆς στρατιᾶς, εἷς τοῖς ἑκατὸν μικρὸς καὶ μέγας τοῖς χιλίοις). The terse idiom אֶחָד לְמֵאָה הַקָּטָן וְהַגָּדוֹל לְאָלֶף can denote either military command (‘the least over a hundred, the greatest over a thousand’) or heroic prowess (‘one was a match for a hundred, the greatest for a thousand’; compare Lev 26:8). Consistently renders צָבָא (H6635, ‘army’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "These [are] they who crossed the Jordan in the first month when it [was] overflowing upon all its banks; and they put-to-flight all [the inhabitants of] the valleys, to the east and to the west.",
+      "literary": "These are the men who crossed the Jordan in the first month, when it was overflowing all its banks, and put to flight all those in the valleys, to the east and to the west.",
+      "dynamic": "These were the men who crossed the Jordan River during the first month, when it was flooding over all its banks, and drove out everyone living in the valleys both to the east and to the west.",
+      "exegetical_note": "Masoretic Ketiv/Qere pair (EV and Swete LXX 12:15): Ketiv גדיתיו (morphological spelling variant) vs Qere גְּדוֹתָיו (‘its banks,’ feminine plural construct of גָּדָה H1415 with 3ms suffix, matched by Swete LXX 12:15 πεπληρωκὼς ἐπὶ πᾶσαν κρηπῖδα αὐτοῦ); all three English renderings follow Qere (sense identical). Crossing the Jordan in the first month (Nisan, during spring snowmelt floods) deliberately echoes Israel’s crossing under Joshua (Josh 3:15). Hiphil wayyiqtol וַיַּבְרִיחוּ (בָּרַח H1272, ‘put to flight / chase away’) uses metonymic הָעֲמָקִים (‘the valleys’) for their inhabitants (explicitly supplied in Swete LXX 12:15 τοὺς κατοικοῦντας αὐλῶνας)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "And [some] from [the] sons of Benjamin and Judah came unto the stronghold to David.",
+      "literary": "Some of the men of Benjamin and Judah also came to the stronghold to David.",
+      "dynamic": "Other men from Benjamin and Judah also came to join David at the stronghold.",
+      "exegetical_note": "WLC paragraph start (EV and Swete LXX 12:16). Partitive מִן־בְּנֵי (‘some of the sons of’) introduces a joint Benjaminite and Judahite delegation arriving at David’s wilderness stronghold (לַמְצָד H4679). Swete LXX 12:16 paraphrases or misreads לַמְצָד as εἰς βοήθειαν τοῦ Δαυείδ (‘to the help of David’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "And David went out before them and answered and said to them, “If for peace you have come to me to help me, there shall be to me toward you a heart for union; but if to betray me to my adversaries, with no violence in my palms, may [the] God of our fathers see and rebuke!”",
+      "literary": "David went out to meet them and said, “If you have come to me in peace to help me, my heart will be bound to yours; but if you have come to betray me to my adversaries, though there is no violence in my hands, then may the God of our fathers see and rebuke you.”",
+      "dynamic": "David went out to meet them and said, “If you have come in peace to help me, my heart will be united with yours. But if you have come to betray me to my enemies—even though my hands are innocent of any wrong—may the God of our ancestors see it and judge you.”",
+      "exegetical_note": "Corresponds to EV and Swete LXX 12:17. Consistently renders שָׁלוֹם (H7965, ‘peace’), חָמָס (H2555, ‘violence / wrong’), and אֱלֹהִים (H430, ‘God’). Strictly renders וַיַּעַן from עָנָה I (H6030, ‘answered / spoke up,’ distinct from ‘dwell’) and לְצָרַי from צַר II (H6862, ‘my adversaries / foes,’ distinct from ‘flint’). David’s oath closes with twin jussives יֵרֶא ... וְיוֹכַח (‘may he see ... and rebuke/adjudge,’ רָאָה H7200 and Hiphil יָכַח H3198). Swete LXX 12:17 renders בְּלֹא חָמָס בְּכַפַּי as οὐκ ἐν ἀληθείᾳ χειρός (‘not in truth of hand’) and reads τῶν πατέρων ὑμῶν (‘of your fathers’) for MT אֲבוֹתֵינוּ (‘of our fathers’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": true,
+      "analytical": "And [the] Spirit clothed Amasai, chief of the officers [captains], [and he said]:\n“To you, David,\nand with you, son of Jesse!\nPeace, peace to you,\nand peace to your helper,\nfor your God has helped you!”\nAnd David received them and set them among [the] chiefs of the troop.",
+      "literary": "Then the Spirit clothed Amasai, chief of the captains, and he cried out:\n“Yours we are, David,\nand with you, son of Jesse!\nPeace, peace to you,\nand peace to those who help you,\nfor your God helps you!”\nSo David received them and appointed them among the chiefs of the troop.",
+      "dynamic": "Then the Spirit came upon Amasai, chief of the officers, and he declared:\n“We are yours, David,\nand we stand with you, son of Jesse!\nPeace—peace to you,\nand peace to all who help you,\nfor your God helps you!”\nSo David welcomed them and made them leaders over his troops.",
+      "exegetical_note": "WLC paragraph start, bounded on both sides by Masoretic paragraph breaks (EV and Swete LXX 12:18). Masoretic Ketiv/Qere pair: Ketiv השלושים (‘the Thirty,’ reflected in Swete LXX 12:18 ἄρχοντα τῶν τριάκοντα) vs Qere הַשָּׁלִישִׁים (‘the captains / officers,’ identical to the Ketiv/Qere at 11:11); all three English renderings follow Qere. Formatted as 7 poetic lines (opening narrative frame, five rhythmic parallel cola of Amasai’s Spirit-inspired loyalty oracle, and closing narrative frame), forming the exact positive counterpart to Israel’s later secession cry against ‘David ... son of Jesse’ in 1 Kgs 12:16. The vivid metaphor וְרוּחַ לָבְשָׁה אֶת־עֲמָשַׂי (‘and the Spirit clothed Amasai,’ רוּחַ H7307 + לָבַשׁ H3847) echoes Gideon (Judg 6:34) and anticipates Zechariah (2 Chr 24:20). MT omits a verb of speaking (supplied in Swete LXX 12:18 καὶ εἶπεν) and uses a collective singular participle לְעֹזְרֶךָ (‘to your helper[s],’ Swete LXX τοῖς βοηθοῖς σου). Swete LXX 12:18 reads Πορεύου καὶ ὁ λαός σου, Δαυεὶδ υἱὸς Ἰεσσαί (‘Go forth, you and your people, David son of Jesse’), vocalizing לְךָ as imperative ‘go!’ and וְעִמְּךָ as ‘and your people.’ Consistently renders שָׁלוֹם (H7965, ‘peace’) and אֱלֹהִים (H430, ‘God’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "And from Manasseh [some] fell-away to David when he came with [the] Philistines against Saul for the battle—yet they did not help them, for in counsel [the] lords [rulers] of [the] Philistines sent him away, saying, “At [the price of] our heads he will fall-away to his master Saul!”",
+      "literary": "Some of the men of Manasseh also deserted to David when he came with the Philistines for battle against Saul—yet they did not help them, for the lords of the Philistines took counsel and sent him away, saying, “At the peril of our heads he will desert to his master Saul.”",
+      "dynamic": "Some men from Manasseh also defected to David when he marched with the Philistines to fight Saul. Yet David and his men did not help the Philistines, because the Philistine rulers conferred together and sent him away, saying, “It will cost us our heads if he defects back to his master Saul!”",
+      "exegetical_note": "WLC paragraph start (EV and Swete LXX 12:19). Military idiom נָפַל עַל / אֶל (‘fall away / defect to’) frames the Manassite defection during David’s aborted campaign with Achish (1 Sam 29). MT וְלֹא עֲזָרֻם (‘yet they did not help them,’ Swete LXX 12:19 καὶ οὐκ ἐβοήθησαν αὐτοῖς) leaves the plural pronouns syntactically compressed, referring to David and his men not aiding the Philistines (as explained by the following clause ‘sent him away,’ though some read the Manassites as subject). Consistently renders סֶרֶן (H5633, ‘lord / ruler of the Philistines,’ distinct from אָדוֹן H113 ‘master’ used of Saul). Beth pretii בְּרָאשֵׁינוּ (‘at the cost/peril of our heads,’ רֹאשׁ H7218) directly echoes 1 Sam 29:4; Swete LXX 12:19 expands to Ἐν ταῖς κεφαλαῖς τῶν ἀνδρῶν ἐκείνων (‘at the heads of those men’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "When he went to Ziklag, there fell-away to him from Manasseh: Adnah, and Jozabad, and Jediael, and Michael, and Jozabad, and Elihu, and Zillethai—chiefs of the thousands belonging to Manasseh.",
+      "literary": "As he went to Ziklag, these men of Manasseh deserted to him: Adnah, Jozabad, Jediael, Michael, Jozabad, Elihu, and Zillethai, chiefs of the thousands that were in Manasseh.",
+      "dynamic": "As David was returning to Ziklag, these men from Manasseh defected to him: Adnah, Jozabad, Jediael, Michael, Jozabad, Elihu, and Zillethai, each a commander of a thousand troops from Manasseh.",
+      "exegetical_note": "Corresponds to EV and Swete LXX 12:20 (ἐν τῷ πορευθῆναι αὐτὸν εἰς Σωγλὰμ προσεχώρησαν αὐτῷ ἀπὸ Μανασσὴ Ἐδνὰ καὶ Τωζαβὰθ καὶ Ῥωδιὴλ καὶ Μειχαὴλ καὶ Ἰωσαβαὶθ καὶ Ἐλιμοὺθ καὶ Σεμαθεί). Both MT and Swete LXX list two distinct Manassite commanders named Jozabad (יוֹזָבָד H3107)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "And they helped with David against the raiding-band, for mighty-men of valor [were] all of them, and they became commanders in the army.",
+      "literary": "They helped David against the band of raiders, for they were all mighty warriors of valor, and they became commanders in the army.",
+      "dynamic": "They fought alongside David against the raiding band, for all of them were valiant fighting men, and they became commanders in his army.",
+      "exegetical_note": "Corresponds to EV and Swete LXX 12:21. עַל־הַגְּדוּד (‘against the raiding band,’ H1416) alludes to the Amalekite raiders who sacked Ziklag (1 Sam 30); Swete LXX 12:21 curiously transliterates the Hebrew noun as ἐπὶ τὸν γεδδούρ. Consistently renders גִּבּוֹר (H1368), חַיִל (H2428), שַׂר (H8269, ‘commander’), and צָבָא (H6635, ‘army’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1CH-12-P1",
+      "is_poetry": false,
+      "analytical": "For day by day [men] would come to David to help him, until [it was] a great camp, like a camp of God.",
+      "literary": "For from day to day men kept coming to David to help him, until there was a great army, like an army of God.",
+      "dynamic": "Day after day more men kept coming to help David, until he had a vast army, like the army of God.",
+      "exegetical_note": "Corresponds to EV and Swete LXX 12:22 (ὅτι ἡμέραν ἐξ ἡμέρας ἤρχοντο πρὸς Δαυεὶδ εἰς δύναμιν μεγάλην ὡς δύναμις θεοῦ). Iterative yiqtol יָבֹאוּ expresses continual arrival. Consistently renders מַחֲנֶה (H4264, ‘camp / host’) and אֱלֹהִים (H430, ‘God’): כְּמַחֲנֵה אֱלֹהִים (‘like a camp/army of God’) evokes both the heavenly host (compare Mahanaim in Gen 32:2–3) and the Hebrew superlative of grandeur (‘a mighty army’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1CH-12-P2",
+      "is_poetry": false,
+      "analytical": "Now these [are the] numbers of [the] chiefs of the [troops] equipped for the army [who] came to David at Hebron to turn [the] kingdom of Saul over to him, according to [the] mouth [word] of YHWH:",
+      "literary": "These are the numbers of the leaders of the armed troops who came to David at Hebron to turn the kingdom of Saul over to him, according to the word of Yahweh:",
+      "dynamic": "These are the numbers of the leaders of the armed troops who came to David at Hebron to turn Saul’s kingdom over to him, just as Yahweh had commanded:",
+      "exegetical_note": "WLC paragraph start (EV and Swete LXX 12:23). Contains the sole occurrence of the Tetragrammaton (H3068) in ch. 12, rendered YHWH (OAV) and Yahweh (OLV/ODV) in כְּפִי יְהוָה (‘according to the mouth/word of Yahweh,’ Swete LXX 12:23 κατὰ τὸν λόγον Κυρίου). The infinitive לְהָסֵב מַלְכוּת שָׁאוּל (‘to turn the kingdom of Saul over,’ Hiphil סָבַב H5437 + מַלְכוּת H4438) directly echoes 10:14, uniting divine decree with national consensus. Renders Qal passive participle הֶחָלוּץ from חָלַץ II (H2502, ‘equipped / armed for war,’ overriding ‘draw off’). Swete LXX 12:23 reads τὰ ὀνόματα (‘the names’) where MT reads מִסְפְּרֵי (‘the numbers’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1CH-12-P2",
+      "is_poetry": false,
+      "analytical": "[the] sons of Judah, bearers of large-shield and spear: six thousand and eight hundred, equipped for [the] army.",
+      "literary": "The men of Judah bearing shield and spear were six thousand eight hundred armed troops.",
+      "dynamic": "From Judah came six thousand eight hundred armed warriors carrying shields and spears.",
+      "exegetical_note": "WLC paragraph start (first of 14 consecutive tribal paragraph markers across vv. 25–38; EV and Swete LXX 12:24: υἱοὶ Ἰούδα θυρεωφόροι καὶ δορατοφόροι ἓξ χιλιάδες καὶ ὀκτακόσιοι δυνατοὶ παρατάξεως). Strictly renders צִנָּה (H6793, ‘large shield,’ overriding ‘coolness’) and חֲלוּצֵי צָבָא (‘equipped for the army,’ H2502 + H6635). Judah’s relatively modest muster reflects the fact that Judah had already crowned David seven years earlier (2 Sam 2:4)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1CH-12-P2",
+      "is_poetry": false,
+      "analytical": "From [the] sons of Simeon, mighty-men of valor for the army: seven thousand and one hundred.",
+      "literary": "Of the Simeonites, mighty warriors of valor for war: seven thousand one hundred.",
+      "dynamic": "From Simeon came seven thousand one hundred mighty warriors ready for battle.",
+      "exegetical_note": "WLC paragraph start (EV and Swete LXX 12:25: τῶν υἱῶν Συμεὼν δυνατοὶ ἰσχύος εἰς παράταξιν ἑπτὰ χιλιάδες καὶ ἑκατόν). Consistently renders גִּבּוֹר (H1368), חַיִל (H2428), and צָבָא (H6635)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1CH-12-P2",
+      "is_poetry": false,
+      "analytical": "From [the] sons of Levi: four thousand and six hundred.",
+      "literary": "Of the Levites: four thousand six hundred.",
+      "dynamic": "From the tribe of Levi came four thousand six hundred.",
+      "exegetical_note": "WLC paragraph start (EV and Swete LXX 12:26: τῶν υἱῶν Λευεὶ τετρακισχίλιοι ἑξακόσιοι). MT attaches the definite article to the tribal name הַלֵּוִי (‘the Levite / Levi,’ H3878)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1CH-12-P2",
+      "is_poetry": false,
+      "analytical": "And Jehoiada [was] the ruler [prince] for Aaron, and with him three thousand and seven hundred;",
+      "literary": "And Jehoiada was the ruler of the house of Aaron, and with him were three thousand seven hundred.",
+      "dynamic": "Jehoiada, the leader of the Aaronic priests, brought three thousand seven hundred men with him,",
+      "exegetical_note": "WLC paragraph start (EV and Swete LXX 12:27: καὶ Τωαδὰς ὁ ἡγούμενος τῷ Ἀαρών, καὶ μετ᾽ αὐτοῦ τρεῖς χιλιάδες καὶ ἑπτακόσιοι). Strictly preserves proper name יְהוֹיָדָע (‘Jehoiada,’ H3077) and renders נָגִיד (H5057, ‘ruler / leader’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1CH-12-P2",
+      "is_poetry": false,
+      "analytical": "and Zadok, a young-man, a mighty-man of valor, and [of] his father’s house twenty and two commanders.",
+      "literary": "Also Zadok, a young man mighty in valor, and twenty-two commanders from his own father’s house.",
+      "dynamic": "and Zadok, a valiant young warrior, came with twenty-two commanders from his ancestral house.",
+      "exegetical_note": "WLC paragraph start (EV and Swete LXX 12:28: καὶ Σαδὼκ νέος δυνατὸς ἰσχύι, καὶ τῆς πατρικῆς οἰκίας αὐτοῦ ἄρχοντες εἴκοσι δύο). Highlights the early loyalty of the young priest Zadok (צָדוֹק H6659, future high priest under David and Solomon) alongside twenty-two commanders (שָׂרִים H8269) from his ancestral house (בֵּית־אָבִיו, בַּיִת H1004)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "1CH-12-P2",
+      "is_poetry": false,
+      "analytical": "And from [the] sons of Benjamin, [the] brothers of Saul: three thousand; for until now the majority of them [were] keeping [the] guard [allegiance] of [the] house of Saul.",
+      "literary": "Of the Benjaminites, the kinsmen of Saul: three thousand, for until then the majority of them had kept their allegiance to the house of Saul.",
+      "dynamic": "From Benjamin, Saul’s own tribe, came three thousand men, because up to that time most of them had remained loyal to Saul’s house.",
+      "exegetical_note": "WLC paragraph start (EV and Swete LXX 12:29: καὶ τῶν υἱῶν Βενιαμεὶν τῶν ἀδελφῶν Σαοὺλ τρεῖς χιλιάδες· καὶ ἔτι τὸ πλεῖστον αὐτῶν ἀπεσκόπει τὴν φυλακὴν οἴκου Σαούλ). Cognate idiom שֹׁמְרִים מִשְׁמֶרֶת (שָׁמַר H8104 + מִשְׁמֶרֶת H4931, ‘keeping the guard/charge’) explains why Benjamin sent a smaller contingent to Hebron."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "1CH-12-P2",
+      "is_poetry": false,
+      "analytical": "And from [the] sons of Ephraim: twenty thousand and eight hundred, mighty-men of valor, men of names [renown] in [the] house of their fathers.",
+      "literary": "Of the Ephraimites: twenty thousand eight hundred mighty warriors of valor, men of renown in their ancestral houses.",
+      "dynamic": "From Ephraim came twenty thousand eight hundred mighty warriors, famous men in their ancestral clans.",
+      "exegetical_note": "WLC paragraph start (EV and Swete LXX 12:30: καὶ ἀπὸ υἱῶν Ἐφράιμ εἴκοσι χιλιάδες καὶ ὀκτακόσιοι, δυνατοὶ ἰσχύι, ἄνδρες ὀνομαστοὶ κατ᾽ οἴκους πατριῶν αὐτῶν). Idiom אַנְשֵׁי שֵׁמוֹת (‘men of names,’ i.e., men of distinction/renown) pairs with גִּבּוֹר (H1368) and חַיִל (H2428)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "1CH-12-P2",
+      "is_poetry": false,
+      "analytical": "And from [the] half-tribe of Manasseh: eighteen thousand who were designated by names to come to make David king.",
+      "literary": "Of the half-tribe of Manasseh: eighteen thousand who were expressly named to come and make David king.",
+      "dynamic": "From the western half-tribe of Manasseh came eighteen thousand men who were designated by name to come and make David king.",
+      "exegetical_note": "WLC paragraph start (EV and Swete LXX 12:31: καὶ ἀπὸ τοῦ ἡμίσους φυλῆς Μανασσὴ δέκα ὀκτὼ χιλιάδες, καὶ οἳ ὠνομάσθησαν ἐν ὀνόματι τοῦ βασιλεῦσαι τὸν Δαυείδ). Consistently renders מַטֶּה (H4294, ‘tribe’) and מָלַךְ (H4427, Hiphil ‘make king’). Niphal Qatal נִקְּבוּ בְּשֵׁמוֹת (נָקַב H5344, ‘marked off / designated by name’) denotes official tribal selection (compare Num 1:17; 1 Chr 16:41)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "1CH-12-P2",
+      "is_poetry": false,
+      "analytical": "And from [the] sons of Issachar, knowers of understanding for the times, to know what Israel should do: their chiefs [were] two hundred, and all their brothers [were] at their mouth [command].",
+      "literary": "Of Issachar, men who had understanding of the times, to know what Israel ought to do: two hundred chiefs, and all their kinsmen were under their command.",
+      "dynamic": "From Issachar came leaders who understood the times and knew what Israel ought to do: two hundred chiefs, with all their kinsmen under their command.",
+      "exegetical_note": "WLC paragraph start (EV and Swete LXX 12:32: καὶ ἀπὸ τῶν υἱῶν Ἰσσαχὰρ γινώσκοντες σύνεσιν εἰς τοὺς καιρούς, γινώσκοντες τί ποιήσαι Ἰσραήλ, διακόσιοι, καὶ πάντες ἀδελφοὶ αὐτῶν μετ᾽ αὐτῶν). Celebrated wisdom characterization יוֹדְעֵי בִינָה לַעִתִּים (‘knowers of understanding for the times,’ H3045 + H998 + H6256) depicts political and spiritual discernment of Israel’s historical moment. Idiom עַל־פִּיהֶם (‘at their mouth,’ i.e., ‘under their command’) is simplified in Swete LXX 12:32 to μετ᾽ αὐτῶν (‘with them’)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "1CH-12-P2",
+      "is_poetry": false,
+      "analytical": "From Zebulun, [those] going-out to [the] army, arraying battle with all weapons of battle: fifty thousand, and to draw-up-in-order [help] without a heart and a heart.",
+      "literary": "Of Zebulun: fifty thousand seasoned troops going out to war, arrayed for battle with all weapons of war, ready to hold the battle line without a divided heart.",
+      "dynamic": "From Zebulun came fifty thousand experienced troops ready for battle with every kind of weapon, prepared to fight in formation with undivided loyalty.",
+      "exegetical_note": "WLC paragraph start (EV and Swete LXX 12:33). Two notable linguistic cruces: (1) infinitive וְלַעֲדֹר (עָדַר II H5737, distinct from the homograph ‘hoe’) functions either as a Late Biblical Hebrew spelling of עָרַךְ (‘draw up / keep battle order,’ compare v. 39 עֹדְרֵי מַעֲרָכָה) or as an Aramaism for עָזַר (‘to help,’ reflected in Swete LXX 12:33 βοηθῆσαι τῷ Δαυείδ); (2) בְּלֹא־לֵב וָלֵב (literally ‘without a heart and a heart,’ compare Ps 12:3 [EV 12:2]) is a concrete Hebrew idiom for ‘without a divided/double heart,’ rendered in Swete LXX 12:33 as οὐ χεροκένως (‘not empty-handed’)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "1CH-12-P2",
+      "is_poetry": false,
+      "analytical": "And from Naphtali: a thousand commanders, and with them with large-shield and spear thirty and seven thousand.",
+      "literary": "Of Naphtali: one thousand commanders, and with them thirty-seven thousand armed with shield and spear.",
+      "dynamic": "From Naphtali came one thousand commanders, accompanied by thirty-seven thousand troops armed with shields and spears.",
+      "exegetical_note": "WLC paragraph start (EV and Swete LXX 12:34: καὶ ἀπὸ Νεφθαλεὶ ἄρχοντες χίλιοι, καὶ μετ᾽ αὐτῶν ἐν θυρεοῖς καὶ δόρασιν τριάκοντα ἑπτὰ χιλιάδες). Consistently renders שַׂר (H8269, ‘commander’) and strictly renders צִנָּה (H6793, ‘large shield,’ overriding ‘coolness’)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "1CH-12-P2",
+      "is_poetry": false,
+      "analytical": "And from the Danites, arraying battle: twenty-eight thousand and six hundred.",
+      "literary": "Of the Danites, arrayed for battle: twenty-eight thousand six hundred.",
+      "dynamic": "From Dan came twenty-eight thousand six hundred warriors ready for battle.",
+      "exegetical_note": "WLC paragraph start (EV and Swete LXX 12:35). MT tallies 28,600 (שֵׁשׁ מֵאוֹת), whereas Swete LXX 12:35 reads 28,800 (εἴκοσι ὀκτὼ χιλιάδες καὶ ὀκτακόσιοι)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "1CH-12-P2",
+      "is_poetry": false,
+      "analytical": "And from Asher, [those] going-out to [the] army to array battle: forty thousand.",
+      "literary": "Of Asher, seasoned troops going out to war, ready to draw up for battle: forty thousand.",
+      "dynamic": "From Asher came forty thousand experienced troops ready for battle.",
+      "exegetical_note": "WLC paragraph start (EV and Swete LXX 12:36). MT reads infinitive לַעֲרֹךְ מִלְחָמָה (‘to draw up / array battle,’ עָרַךְ H6186), whereas Swete LXX 12:36 reads βοηθῆσαι εἰς πόλεμον (‘to help in war,’ reflecting לַעֲזֹר). Consistently renders צָבָא (H6635, ‘army’)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "1CH-12-P2",
+      "is_poetry": false,
+      "analytical": "And from across the Jordan, from the Reubenites and the Gadites and [the] half-tribe of Manasseh, with all weapons of [the] army of battle: a hundred and twenty thousand.",
+      "literary": "From beyond the Jordan, of the Reubenites, the Gadites, and the half-tribe of Manasseh, with all weapons of war for battle: one hundred twenty thousand.",
+      "dynamic": "And from east of the Jordan—the Reubenites, the Gadites, and the eastern half-tribe of Manasseh—came one hundred twenty thousand troops armed with every kind of weapon for war.",
+      "exegetical_note": "WLC paragraph start (EV and Swete LXX 12:37: καὶ ἐκ πέραν τοῦ Ἰορδάνου ἀπὸ Ῥουβὴν καὶ Γαδδεὶ καὶ ἀπὸ τοῦ ἡμίσους φυλῆς Μανασσὴ ἐν πᾶσιν σκεύεσιν πολεμικοῖς ἑκατὸν εἴκοσι χιλιάδες). Completes the twelve-tribe national panorama with the Transjordanian tribes (consistently rendering שֵׁבֶט H7626, ‘tribe,’ contrasting with מַטֶּה in v. 32)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "1CH-12-P2",
+      "is_poetry": false,
+      "analytical": "All these, men of war, keeping [battle]-rank with a whole heart, came to Hebron to make David king over all Israel; and also all [the] rest of Israel [were of] one heart to make David king.",
+      "literary": "All these men of war, arrayed in battle order, came to Hebron with a whole heart to make David king over all Israel; and all the rest of Israel were likewise of one mind to make David king.",
+      "dynamic": "All these warriors, arrayed in battle formation, came to Hebron with an undivided heart to make David king over all Israel. All the rest of Israel was also of one heart to make David king.",
+      "exegetical_note": "Corresponds to EV and Swete LXX 12:38 (πάντες οὗτοι ἄνδρες πολεμισταὶ παρατασσόμενοι παράταξιν ἐν ψυχῇ εἰρηνικῇ, καὶ ἦλθον εἰς Χεβρὼν τοῦ βασιλεῦσαι τὸν Δαυεὶδ ἐπὶ πάντα Ἰσραήλ· καὶ ὁ κατάλοιπος Ἰσραὴλ ψυχὴ μία τοῦ βασιλεῦσαι τὸν Δαυείδ). Introduces the Chronicler’s signature phrase בְּלֵבָב שָׁלֵם (‘with a whole / undivided heart,’ לֵבָב H3824 + שָׁלֵם H8003, recurring at 28:9; 29:9, 19; Swete LXX ἐν ψυχῇ εἰρηνικῇ), paired with לֵב אֶחָד (‘one heart’) and עֹדְרֵי מַעֲרָכָה (‘keeping battle rank,’ compare v. 34). שֵׁרִית is a contracted spelling of שְׁאֵרִית (H7611, ‘rest / remainder’). Consistently renders מָלַךְ (H4427, Hiphil ‘make king’)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "1CH-12-P2",
+      "is_poetry": false,
+      "analytical": "And they were there with David three days, eating and drinking, for their brothers had prepared for them.",
+      "literary": "They were there with David for three days, eating and drinking, for their kinsmen had made preparation for them.",
+      "dynamic": "They stayed there with David for three days, eating and drinking, because their fellow Israelites had prepared provisions for them.",
+      "exegetical_note": "Corresponds to EV and Swete LXX 12:39 (καὶ ἦσαν ἐκεῖ ἡμέρας τρεῖς ἐσθίοντες καὶ πίνοντες, ὅτι ἡτοίμασαν οἱ ἀδελφοὶ αὐτῶν). Three days of covenantal feasting celebrate David’s unanimous coronation at Hebron."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "1CH-12-P2",
+      "is_poetry": false,
+      "analytical": "And also those near to them, as far as Issachar and Zebulun and Naphtali, [were] bringing bread on donkeys, and on camels, and on mules, and on oxen—food of flour, fig-cakes, and raisin-clusters, and wine and oil, and oxen and flocks in abundance—for joy [was] in Israel.",
+      "literary": "Moreover, their neighbors from as far away as Issachar and Zebulun and Naphtali brought food on donkeys, camels, mules, and oxen—abundant supplies of flour, fig cakes, clusters of raisins, wine, oil, cattle, and sheep—for there was joy in Israel.",
+      "dynamic": "In addition, their neighbors from as far away as Issachar, Zebulun, and Naphtali brought food on donkeys, camels, mules, and oxen—abundant supplies of flour, fig cakes, raisin clusters, wine, olive oil, cattle, and sheep—for there was great joy throughout Israel.",
+      "exegetical_note": "Corresponds to EV and Swete LXX 12:40 (καὶ οἱ ὁμοροῦντες αὐτοῖς ἕως Ἰσσαχὰρ καὶ Ζαβουλὼν καὶ Νεφθαλεὶ ἔφερον αὐτοῖς ἐπὶ τῶν καμήλων καὶ τῶν ὄνων καὶ τῶν ἡμιόνων καὶ ἐπὶ τῶν μόσχων βρώματα, ἄλευρα, παλάθας, σταφίδας, οἶνον καὶ ἔλαιον, μόσχους καὶ πρόβατα εἰς πλῆθος, ὅτι εὐφροσύνη ἐν Ἰσραήλ; Greek places camels before donkeys and combines לֶחֶם and מַאֲכָל into βρώματα). Even the distant northern Galilean tribes (Issachar, Zebulun, Naphtali) supply the Hebron banquet, culminating in the Chronicler’s recurring keynote כִּי שִׂמְחָה בְּיִשְׂרָאֵל (‘for there was joy in Israel,’ שִׂמְחָה H8057; compare 1 Chr 15:25; 29:9, 22)."
+    }
+  ]
+}

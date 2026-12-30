@@ -1,0 +1,356 @@
+{
+  "book_code": "PRO",
+  "book_name": "Proverbs",
+  "chapter": 3,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PRO-03-P1",
+      "title": "Faithful Instruction and Enduring Favor",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "PRO-03-P2",
+      "title": "Wholehearted Trust and Honoring Yahweh",
+      "start_verse": 5,
+      "end_verse": 10
+    },
+    {
+      "id": "PRO-03-P3",
+      "title": "Yahweh’s Fatherly Discipline and the Priceless Worth of Wisdom",
+      "start_verse": 11,
+      "end_verse": 18
+    },
+    {
+      "id": "PRO-03-P4",
+      "title": "Cosmic Wisdom and Fearless Security",
+      "start_verse": 19,
+      "end_verse": 26
+    },
+    {
+      "id": "PRO-03-P5",
+      "title": "Neighborly Equity and Yahweh’s Verdict on the Humble and the Scoffers",
+      "start_verse": 27,
+      "end_verse": 35
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PRO-03-P1",
+      "is_poetry": true,
+      "analytical": "My son, my instruction [Torah] do not forget,\nand my commandments let your heart guard;",
+      "literary": "My son, lose none of my instruction,\nand guard my commandments within your heart;",
+      "dynamic": "My son, never forget my teaching,\nand let your heart hold fast to my commands;",
+      "exegetical_note": "Masoretic paragraph start (1st of 4 in ch. 3: vv. 1, 5, 11, 19). Chapter 3 overview: 35 poetic verses organized into alternating admonition-and-promise couplets (vv. 1–12), a beatitude hymn praising Wisdom as a tree of life (vv. 13–18), cosmic creation through Wisdom paired with fearless security (vv. 19–26), and neighborly ethics culminating in Yahweh’s verdict (vv. 27–35). Contains 9 occurrences of יְהוָה (vv. 5, 7, 9, 11, 12, 19, 26, 32, 33), 1 of אֱלֹהִים (v. 4), 1 idiomatic אֵל (‘power,’ v. 27), 5 Masoretic Ketiv/Qere pairs (vv. 15, 27, 28, 30, 34), and two Swete LXX couplet additions (vv. 16, 22). No Dead Sea Scrolls fragments survive for ch. 3. תּוֹרָתִי (‘my instruction/teaching,’ H8451; Swete LXX ἐμῶν νομίμων) and מִצְוֺתַי (‘my commandments,’ H4687) echo Deuteronomic covenant vocabulary (Deut 6:6–9), calling the לֵב (‘heart,’ H3820) to active vigilance (Qal jussive יִצֹּר, נָצַר H5341)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PRO-03-P1",
+      "is_poetry": true,
+      "analytical": "for length of days and years of life\nand peace [wholeness] they will add to you.",
+      "literary": "for many days and long years of life,\njoined with peace, they will multiply for you.",
+      "dynamic": "for they will add length of days, full years of life,\nand deep peace to your life.",
+      "exegetical_note": "Promises the classic covenant triad of flourishing life: אֹרֶךְ יָמִים (‘length of days,’ H753 + H3117; cf. Deut 30:20; Prov 3:16), שְׁנוֹת חַיִּים (‘years of life,’ H8141 + H2416), and שָׁלוֹם (‘peace, wholeness, thriving well-being,’ H7965; Swete LXX εἰρήνην). Note that final pausal לָךְ (‘to you’) is grammatically second-person masculine singular addressing בְּנִי (‘my son’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PRO-03-P1",
+      "is_poetry": true,
+      "analytical": "Steadfast-love and faithfulness [truth]—let them not forsake you;\nbind them upon your neck,\nwrite them upon [the] tablet of your heart.",
+      "literary": "May steadfast love and faithfulness never leave you;\nfasten them close about your neck;\ninscribe them upon the tablet of your heart.",
+      "dynamic": "Never let unfailing love and faithfulness leave you;\ntie them around your neck\nand carve them deep onto the tablet of your heart.",
+      "exegetical_note": "A resonant poetic tricolon (MT marks oleh-weyored after יַעַזְבֻךָ and atnach after גַּרְגְּרוֹתֶיךָ) uniting Israel’s premier covenant pair חֶסֶד וֶאֱמֶת (‘steadfast love and faithfulness,’ H2617a + H571; cf. Exod 34:6; Ps 85:11 [Eng. 85:10]) with two graphic metaphors of total devotion: binding them externally around the neck (קָשְׁרֵם עַל־גַּרְגְּרוֹתֶיךָ, echoing 1:9 and Deut 6:8) and inscribing them internally on the לוּחַ לִבֶּךָ (‘tablet of your heart,’ H3871 + H3820, anticipating Jer 31:33 and 2 Cor 3:3). Swete LXX omits the third colon (‘write them on the tablet of your heart’), moving directly to καὶ εὑρήσεις χάριν (‘and you will find favor’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PRO-03-P1",
+      "is_poetry": true,
+      "analytical": "And find favor [grace] and good insight [repute]\nin [the] eyes of God and humankind.",
+      "literary": "Thus you will earn favor and sound renown\nbefore both God and humankind.",
+      "dynamic": "Then you will enjoy favor and respect\nfrom God and people alike.",
+      "exegetical_note": "Imperative with prefixed waw (וּמְצָא, מָצָא H4672) following imperatives expresses assured consequence (‘so you will find’). שֵׂכֶל־טוֹב (‘good insight / sound prudence / favorable esteem,’ H7922 + H2896; cf. 13:15; Ps 111:10) stands paired with חֵן (‘favor, grace,’ H2580) before אֱלֹהִים וְאָדָם (‘God and humanity,’ H430 + H120—sole occurrence of אֱלֹהִים in ch. 3; echoed in 1 Sam 2:26 and Luke 2:52, χάριτι παρὰ Θεῷ καὶ ἀνθρώποις). Swete LXX paraphrases the verse as καὶ προνοοῦ καλὰ ἐνώπιον Κυρίου καὶ ἀνθρώπων (‘and take thought for honorable things before the Lord and people’), directly echoed by Paul in 2 Cor 8:21 (προνοοῦμεν γὰρ καλὰ, οὐ μόνον ἐνώπιον Κυρίου, ἀλλὰ καὶ ἐνώπιον ἀνθρώπων) and Rom 12:17 (προνοούμενοι καλὰ ἐνώπιον πάντων ἀνθρώπων)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PRO-03-P2",
+      "is_poetry": true,
+      "analytical": "Trust in [toward] YHWH with all your heart,\nand upon your [own] understanding do not lean;",
+      "literary": "Place your whole heart’s trust in Yahweh,\nand lean no weight on your own understanding;",
+      "dynamic": "Trust Yahweh with your whole heart,\nand stop staking everything on your own insight.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 4 in ch. 3) and first of 9 occurrences of יְהוָה (H3068) in ch. 3 (vv. 5, 7, 9, 11, 12, 19, 26, 32, 33). Qal imperative בְּטַח (בָּטַח H982, ‘trust, rely securely’) paired with בְּכָל־לִבֶּךָ (‘with all your heart,’ echoing the Shema of Deut 6:5) forbids autonomous self-reliance: Niphal jussive אַל־תִּשָּׁעֵן (שָׁעַן H8172, ‘do not lean/prop yourself upon’) pictures putting one’s full weight on a brittle staff (cf. Isa 36:6). Proverbs extols pursuing בִּינָה (‘understanding,’ H998) throughout chs. 1–4, yet warns sharply here that human understanding detached from Yahweh collapses. Swete LXX renders the second colon ἐπὶ δὲ σῇ σοφίᾳ μὴ ἐπαίρου (‘do not be lifted up/boast in your own wisdom’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PRO-03-P2",
+      "is_poetry": true,
+      "analytical": "in all your ways know him,\nand he will make-straight your paths.",
+      "literary": "in every road you take, know him,\nand he himself will make your course run true.",
+      "dynamic": "Seek to know him in everything you do,\nand he will clear the way straight before you.",
+      "exegetical_note": "Qal imperative דָעֵהוּ (יָדַע H3045, ‘know him’) encompasses far more than polite mental acknowledgment: in Hebrew covenant idiom it calls for intimate awareness, relational submission, and obedient regard for Yahweh in every sphere of conduct (כָּל־דְּרָכֶיךָ, ‘all your ways,’ H1870). Emphatic personal pronoun וְהוּא (‘and he himself’) underscores that Yahweh personally clears obstacles and levels the road (Piel יְיַשֵּׁר, יָשַׁר H3474, ‘make straight, smooth, level’; cf. Isa 40:3; 45:2). Swete LXX shifts the object suffix to feminine Wisdom (γνώριζε αὐτήν, ἵνα ὀρθοτομῇ τὰς ὁδούς σου, ‘make her known, that she may cut straight your roads’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PRO-03-P2",
+      "is_poetry": true,
+      "analytical": "Do not be wise in your [own] eyes;\nfear YHWH and turn-aside from evil.",
+      "literary": "Never deem yourself wise in your own sight;\nfear Yahweh and turn aside from evil.",
+      "dynamic": "Never consider yourself wise in your own eyes;\nrevere Yahweh and walk away from evil.",
+      "exegetical_note": "Second of 9 occurrences of יְהוָה (H3068) in ch. 3. Warns against intellectual arrogance—חָכָם בְּעֵינֶיךָ (‘wise in your own eyes,’ H2450 + H5869; cf. 26:12; Isa 5:21; Swete LXX μὴ ἴσθι φρόνιμος παρὰ σεαυτῷ, echoed directly by Paul in Rom 12:16, Μὴ γίνεσθε φρόνιμοι παρʼ ἑαυτοῖς). The positive remedy unites covenantal piety and ethical action—יְרָא אֶת־יְהוָה (‘fear Yahweh,’ יָרֵא H3372) and סוּר מֵרָע (‘turn aside from evil,’ סוּר H5493 + H7451)—the exact twofold hallmark of Job (Job 1:1; 28:28)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PRO-03-P2",
+      "is_poetry": true,
+      "analytical": "Healing let it be to your navel [body’s-core],\nand refreshment [moistening] to your bones.",
+      "literary": "It will bring healing to your body\nand refreshment to your very bones.",
+      "dynamic": "This will bring healing deep within your body\nand fresh vitality to your bones.",
+      "exegetical_note": "Concrete anatomical imagery depicts the holistic vitality flowing from reverent obedience (v. 7): hapax noun רִפְאוּת (‘healing,’ H7500) to שָׁרֶּךָ (שֹׁר H8270, literally ‘your navel / umbilical cord,’ used by synecdoche for the body’s core and life-center; Swete LXX renders τῷ σώματί σου, ‘to your body,’ which some connect to שְׁאֵרְךָ ‘your flesh’), paired with שִׁקּוּי (‘refreshing drink, moistening, marrow-nourishment,’ H8250, occurring elsewhere only at Hos 2:7; cf. variant H8249 at Ps 102:10 [Eng. 102:9] and cognate Pual verb שָׁקָה at Job 21:24) for עַצְמוֹתֶיךָ (‘your bones,’ H6106, representing one’s deepest structural vigor)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PRO-03-P2",
+      "is_poetry": true,
+      "analytical": "Honor YHWH from your wealth,\nand from [the] firstfruits [first-part] of all your produce,",
+      "literary": "Give honor to Yahweh out of your substance,\nand from the firstfruits of all you produce;",
+      "dynamic": "Honor Yahweh with your wealth\nand with the very best of everything you produce;",
+      "exegetical_note": "Third of 9 occurrences of יְהוָה (H3068) in ch. 3. Piel imperative כַּבֵּד (כָּבַד H3513, ‘give weight to, honor’) turns trust from inward posture (vv. 5–7) into tangible stewardship: dedicating a portion of one’s הוֹן (‘wealth, substance,’ H1952) and רֵאשִׁית כָּל־תְּבוּאָתֶךָ (‘firstfruits of all your produce/yield,’ H7225 + H8393, echoing the Torah’s firstfruits offerings in Exod 23:19; Deut 26:2–10). Swete LXX moralizes the wealth explicitly as ἀπὸ σῶν δικαίων πόνων (‘from your righteous labors’) and καρπῶν δικαιοσύνης (‘fruits of righteousness’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PRO-03-P2",
+      "is_poetry": true,
+      "analytical": "and your storehouses will be filled [with] plenty,\nand [with] new-wine your wine-vats will burst.",
+      "literary": "then abundance will pack your storehouses full,\nand fresh wine will burst past the rims of your vats.",
+      "dynamic": "then your barns will bulge with abundance,\nand your presses will spill over with new wine.",
+      "exegetical_note": "Promises agricultural abundance in terms echoing the covenant blessings of Deut 28:8 (using the same rare plural noun אֲסָמֶיךָ ‘your storehouses/barns,’ אָסָם H618, occurring only in Deut 28:8 and here!). Niphal יִמָּלְאוּ (‘will be filled,’ מָלֵא H4390) with שָׂבָע (‘plenty, abundance,’ H7647) pairs with Qal יִפְרֹצוּ (פָּרַץ H6555, literally ‘burst out, break forth’) of יְקָבֶיךָ (‘your wine-vats/presses,’ H3342) brimming with תִּירוֹשׁ (‘new wine, fresh grape must,’ H8492)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PRO-03-P3",
+      "is_poetry": true,
+      "analytical": "[The] discipline of YHWH, my son, do not reject,\nand do not loathe his reproof;",
+      "literary": "My son, never cast off Yahweh’s discipline,\nand do not recoil from his reproof;",
+      "dynamic": "My son, never brush off Yahweh’s discipline,\nand do not grow bitter under his correction,",
+      "exegetical_note": "Masoretic paragraph start (3rd of 4 in ch. 3) and fourth of 9 occurrences of יְהוָה (H3068) in ch. 3. Guards vv. 9–10 against a naive prosperity theology: hardship is not proof of abandonment, for Yahweh himself administers formative מוּסָר (‘discipline,’ H4148) and תּוֹכַחְתּוֹ (‘his reproof/correction,’ H8433). Note Qal jussive תִּמְאָס comes from מָאַס I (H3988, ‘reject, despise’) and תָּקֹץ from קוּץ (H6973, ‘feel loathing/weariness toward’). Swete LXX reads Υἱέ, μὴ ὀλιγώρει παιδείας Κυρίου, μηδὲ ἐκλύου ὑπ᾽ αὐτοῦ ἐλεγχόμενος (‘Son, do not make light of the Lord’s discipline, nor lose heart when reproved by him’), quoted almost verbatim in Heb 12:5 (with Υἱέ μου, ‘My son’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PRO-03-P3",
+      "is_poetry": true,
+      "analytical": "for whom YHWH loves he reproves,\neven like a father [reproves] a son [in whom] he delights.",
+      "literary": "for the one Yahweh loves, he sets right,\nlike a father reproving a son who brings him delight.",
+      "dynamic": "because Yahweh corrects those he loves,\njust as a father disciplines a cherished son.",
+      "exegetical_note": "Fifth of 9 occurrences of יְהוָה (H3068) in ch. 3 (cf. Job 5:17; Deut 8:5). Hiphil יוֹכִיחַ (יָכַח H3198, ‘reproves, corrects’) is carried over by poetic ellipsis into colon 2, where Masoretic vocalization points consonantal וכאב as preposition + noun וּכְאָב (‘and like a father’) paired with יִרְצֶה (רָצָה H7521, ‘delights in, favors’). By contrast, the Old Greek read consonantal וכאב as a Piel verb יְכַאֵב (כָּאַב, ‘causes pain, afflicts/scourges’), yielding Swete LXX ὃν γὰρ ἀγαπᾷ Κύριος ἐλέγχει, μαστιγοῖ δὲ πάντα υἱὸν ὃν παραδέχεται (‘for whom the Lord loves he reproves, and he scourges every son whom he receives’). Heb 12:6 quotes this LXX tradition verbatim except for reading παιδεύει (‘disciplines,’ matching Codex Alexandrinus [A] and later LXX witnesses) in place of Vaticanus [B] and the original hand of Sinaiticus [א] (ἐλέγχει)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PRO-03-P3",
+      "is_poetry": true,
+      "analytical": "Blessed [How-happy] [is the] human [who] has found wisdom,\nand [the] human [who] obtains understanding;",
+      "literary": "Blessed is anyone who comes upon wisdom,\nand the soul who draws out understanding;",
+      "dynamic": "How fortunate is the person who discovers wisdom,\nthe one who gains true understanding;",
+      "exegetical_note": "Launches a luminous six-verse encomium to personified Wisdom (vv. 13–18), framed in inclusio by אַשְׁרֵי (‘Blessed / How fortunate,’ H835; Swete LXX μακάριος, echoing Ps 1:1 and Matt 5:3–11) here and its cognate passive participle מְאֻשָּׁר (‘counted blessed’) at v. 18. Generic אָדָם (‘human being, person,’ H120) opens the beatitude to all. Note that יָפִיק is Hiphil yiqtol 3ms of פּוּק II (H6329, ‘draws out, obtains, gains’; cf. 8:35; 12:2; 18:22)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PRO-03-P3",
+      "is_poetry": true,
+      "analytical": "for better [is] her profit [trade-gain] than [the] profit of silver,\nand more than fine-gold [is] her yield.",
+      "literary": "for the profit she brings is better than silver,\nand her yield surpasses fine gold.",
+      "dynamic": "for the gain she brings is worth far more than silver,\nand her return outweighs the finest gold.",
+      "exegetical_note": "Applies commercial and agricultural imagery to Wisdom’s worth: סַחַר (‘merchandise, trading profit,’ H5504/H5505) and תְּבוּאָה (‘produce, revenue, yield,’ H8393) surpass both כָּסֶף (‘silver,’ H3701) and poetic חָרוּץ (‘fine gold,’ BDB חָרוּץ V, H2742d, cognate with Akkadian ḫurāṣu and Greek χρυσός; cf. 8:10, 19; 16:16; Ps 68:14 [Eng. 68:13])."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PRO-03-P3",
+      "is_poetry": true,
+      "analytical": "More precious [is] she than corals [jewels],\nand all your delights cannot compare with her.",
+      "literary": "She outvalues the finest red coral;\nnot one treasure you crave can rival her.",
+      "dynamic": "She is far more precious than prized jewels,\nand nothing your heart could wish for can match her value.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv writes מפניים (an orthographic variant with double yod), whereas Qere reads standard מִפְּנִינִים (‘than corals/precious jewels,’ פָּנִין H6443; Swete LXX λίθων πολυτελῶν, ‘precious stones’; cf. Job 28:18; Prov 8:11; 31:10; Lam 4:7, where the ruddy glow points to red coral); the translation follows Qere. חֲפָצֶיךָ (‘your delights/desired treasures,’ חֵפֶץ H2656) cannot equal (יִשְׁווּ, שָׁוָה H7737) Wisdom’s worth. Swete LXX expands the verse substantially into four clauses (οὐκ ἀντιτάξεται αὐτῇ οὐδὲν πονηρόν. εὔγνωστός ἐστιν πᾶσιν τοῖς ἐγγίζουσιν αὐτῇ, πᾶν δὲ τίμιον οὐκ ἄξιον αὐτῆς ἐστιν)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PRO-03-P3",
+      "is_poetry": true,
+      "analytical": "Length of days [is] in her right-hand;\nin her left-hand [are] riches and honor.",
+      "literary": "She carries long days in her right hand,\nand wealth with honor in her left.",
+      "dynamic": "In her right hand she holds a long life;\nin her left hand she holds wealth and honor.",
+      "exegetical_note": "A regal chiastic portrait of Lady Wisdom bearing gifts like an enthroned queen (possibly echoing ancient Near Eastern iconography of Egyptian Maʿat holding the ankh of life in her hand): the place of highest dignity, her right hand (בִּימִינָהּ, H3225), holds אֹרֶךְ יָמִים (‘length of days,’ echoing v. 2), while her left hand (בִּשְׂמֹאולָהּ, H8040) offers עֹשֶׁר וְכָבוֹד (‘riches and honor,’ H6239 + H3519; cf. 1 Kgs 3:13). After this verse, Swete LXX inserts an extra poetic couplet (numbered 3:16[1]): ἐκ τοῦ στόματος αὐτῆς ἐκπορεύεται δικαιοσύνη, νόμον δὲ καὶ ἔλεον ἐπὶ γλώσσης φορεῖ (‘out of her mouth proceeds righteousness, and she carries law and mercy upon her tongue’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PRO-03-P3",
+      "is_poetry": true,
+      "analytical": "Her ways [are] ways of pleasantness,\nand all her paths [are] peace [wholeness].",
+      "literary": "Pleasantness marks all her ways,\nand peace runs down her every path.",
+      "dynamic": "Her ways are filled with delight,\nand every single one of her paths leads to peace.",
+      "exegetical_note": "Pairs נֹעַם (‘pleasantness, delightfulness, gracious harmony,’ H5278; Swete LXX ὁδοὶ καλαί, ‘noble/good ways’) with שָׁלוֹם (‘peace, wholeness, flourishing well-being,’ H7965; LXX ἐν εἰρήνῃ). In synagogue liturgy, this verse is famously chanted as the Torah scroll is returned to the ark, uniting Wisdom and Torah as the path of peace."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PRO-03-P3",
+      "is_poetry": true,
+      "analytical": "A tree of life [is] she to those-grasping onto her,\nand those-holding-fast to her—[each] is counted-blessed.",
+      "literary": "To all who clasp her, she is a tree of life;\neach one who clings to her is counted blessed.",
+      "dynamic": "She is a tree of life to everyone who grasps her;\nall who hold firmly to her are truly blessed.",
+      "exegetical_note": "Climaxes the beatitude hymn (vv. 13–18) with the primeval Edenic image עֵץ־חַיִּים (‘a tree of life,’ H6086 + H2416; cf. Gen 2:9; 3:22, 24; recurring in Prov 11:30; 13:12; 15:4 and fulfilled in Rev 2:7; 22:2): Wisdom restores vitality and flourishing communion with God to all who seize her (Hiphil participle הַמַּחֲזִיקִים, חָזַק H2388) and keep a firm grip on her (Qal participle תֹמְכֶיהָ, תָּמַךְ H8551). Distributive singular Pual participle מְאֻשָּׁר (אָשַׁר H833, ‘each one is called blessed/fortunate’) forms a precise lexical inclusio with אַשְׁרֵי in v. 13. Swete LXX renders colon 2 as καὶ τοῖς ἐπερειδομένοις ἐπ᾽ αὐτὴν ὡς ἐπὶ Κύριον (‘and to those leaning upon her as upon the Lord’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PRO-03-P4",
+      "is_poetry": true,
+      "analytical": "YHWH by wisdom founded [the] earth;\nhe established [the] heavens by understanding;",
+      "literary": "Through wisdom Yahweh grounded the earth;\nthrough understanding he braced the heavens;",
+      "dynamic": "Yahweh used wisdom to build the earth’s foundation,\nand understanding to shape and steady the skies;",
+      "exegetical_note": "Masoretic paragraph start (4th of 4 in ch. 3) and sixth of 9 occurrences of יְהוָה (H3068) in ch. 3. Elevates Wisdom from practical human skill to cosmic architecture, anticipating 8:22–31: fronted subject יְהוָה founded (יָסַד H3245, architectural verb of laying foundations; cf. Job 38:4; Ps 104:5) the earth בְּחָכְמָה (‘by wisdom,’ instrumental beth) and established (Polel כּוֹנֵן, כּוּן H3559) the heavens בִּתְבוּנָה (‘by understanding,’ H8394). Because the same wisdom structures both creation and ethics, living wisely aligns a person with the grain of the universe."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PRO-03-P4",
+      "is_poetry": true,
+      "analytical": "by his knowledge [the] deeps [abysses] were split-open,\nand [the] clouds drip dew.",
+      "literary": "through his knowledge the great deeps split wide,\nand the high clouds let fall their dew.",
+      "dynamic": "by his knowledge the watery depths broke open,\nand the skies let fall the refreshing dew.",
+      "exegetical_note": "Completes the cosmic triad (wisdom, understanding, knowledge) by celebrating God’s ongoing hydrological provision: Niphal נִבְקָעוּ (בָּקַע H1234, ‘were split/broken open,’ echoing Gen 7:11) releases life-giving subterranean springs from the תְּהוֹמוֹת (‘deeps, subterranean waters,’ תְּהוֹם H8415; Swete LXX ἄβυσσοι), while the שְׁחָקִים (‘clouds, upper skies,’ H7834) continuously distill (Qal yiqtol יִרְעֲפוּ, רָעַף H7491, ‘drip, trickle’) טָל (‘dew,’ H2919), vital for sustaining agriculture through dry Levantine summers."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PRO-03-P4",
+      "is_poetry": true,
+      "analytical": "My son, let them not depart from your eyes;\nguard sound-wisdom and discretion,",
+      "literary": "My son, never let these drift from your eyes;\nguard sound wisdom and good discretion,",
+      "dynamic": "My son, never let these drift out of your sight;\nhold tightly to sound wisdom and discretion,",
+      "exegetical_note": "Bridges the cosmic hymn (vv. 19–20) directly into personal daily guidance (vv. 21–26): plural jussive אַל־יָלֻזוּ (לוּז H3868, ‘let them not turn aside/slip away’) points forward cataphorically to תֻּשִׁיָּה (‘sound wisdom, effective competence,’ defective spelling of תּוּשִׁיָּה H8454) and מְזִמָּה (‘discretion,’ H4209)—mirroring the warning in 4:21. Swete LXX renders the first verb as second-person singular μὴ παραρυῇς (‘do not drift away,’ cf. Heb 2:1)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "PRO-03-P4",
+      "is_poetry": true,
+      "analytical": "and they will be life to your soul [living-being]\nand favor [grace] for your neck.",
+      "literary": "and life will fill your very soul,\nwith grace to wear about your neck.",
+      "dynamic": "and they will bring life to your whole being\nand adorn your neck with grace.",
+      "exegetical_note": "Echoes 1:9 and 3:3: sound wisdom and discretion become חַיִּים (‘life,’ H2416) for the inner נֶפֶשׁ (‘soul, vital being,’ H5315) and outward חֵן (‘grace, ornament of favor,’ H2580) around the גַּרְגְּרֹתֶיךָ (‘neck,’ H1621). Immediately after this couplet, Swete LXX adds a doublet repeating 3:8 (numbered 3:22[1]): ἔσται δὲ ἴασις ταῖς σαρξί σου, καὶ ἐπιμέλεια τοῖς σοῖς ὀστέοις (‘and there will be healing for your flesh, and care for your bones’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "PRO-03-P4",
+      "is_poetry": true,
+      "analytical": "Then you will walk in security [on] your way,\nand your foot will not strike [stumble].",
+      "literary": "Then you will tread your road securely,\nand your foot will meet no stumbling block.",
+      "dynamic": "Then you will walk your path in confidence and safety,\nand your foot will never stumble.",
+      "exegetical_note": "Promises surefooted progress along life’s road (לָבֶטַח, ‘in security,’ H983; Swete LXX πεποιθὼς ἐν εἰρήνῃ, ‘confident in peace’). Qal תִגּוֹף (נָגַף H5062, ‘strike against a stone, stub, stumble’; cf. Ps 91:12; Prov 4:12) vividly evokes safe travel across rocky Judean trails."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "PRO-03-P4",
+      "is_poetry": true,
+      "analytical": "If you lie-down, you will not dread,\nand you will lie-down, and sweet will be your sleep.",
+      "literary": "Stretch out to sleep, and no dread will find you;\nlie down, and restful sweetness will fill your sleep.",
+      "dynamic": "When you lie down at night, you will have nothing to fear;\nyou will rest, and your sleep will be peaceful and sweet.",
+      "exegetical_note": "Extends daytime safety (v. 23) into nighttime rest: Qal תִּשְׁכַּב (שָׁכַב H7901, ‘lie down’) frees the wise from nocturnal dread (תִפְחָד, פָּחַד H6342), yielding sleep that is עָרְבָה (Qal weqatal 3fs of verb עָרַב III, H6149, ‘be sweet, pleasant,’ cf. Jer 31:26; Eccl 5:11 [Eng. 5:12]). Swete LXX misread or varied the first verb as תֵּשֵׁב (‘sit’), rendering ἐὰν γὰρ κάθῃ, ἄφοβος ἔσῃ (‘for if you sit, you will be fearless’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "PRO-03-P4",
+      "is_poetry": true,
+      "analytical": "Do not fear sudden dread,\nor [the] storm [ruin] of [the] wicked when it comes;",
+      "literary": "Fear no terror that arrives unannounced,\nnor the tempest of the wicked breaking in;",
+      "dynamic": "Do not be afraid of sudden panic,\nor of the ruin that sweeps over the wicked when it arrives;",
+      "exegetical_note": "Addresses unanticipated crisis: פַּחַד פִּתְאֹם (‘sudden terror/panic,’ H6343 + H6597) and שֹׁאַת רְשָׁעִים (‘storm/ruin of the wicked,’ שׁוֹאָה H7722, echoing 1:27). The construct phrase שֹׁאַת רְשָׁעִים can signify either the devastating ruin that overtakes the wicked (objective genitive) or the violent onslaught unleashed by wicked assailants (subjective genitive, echoed by Swete LXX ὁρμὰς ἀσεβῶν ἐπερχομένας, ‘oncoming assaults of the ungodly’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "PRO-03-P4",
+      "is_poetry": true,
+      "analytical": "for YHWH will be [as] your confidence [at your side],\nand he will keep your foot from capture [the snare].",
+      "literary": "because Yahweh himself will stand at your side as confidence,\nguarding your foot clear of any snare.",
+      "dynamic": "for Yahweh himself will stand as your confidence,\nand he will keep your foot safe from every snare.",
+      "exegetical_note": "Seventh of 9 occurrences of יְהוָה (H3068) in ch. 3, anchoring the fearlessness of vv. 23–25 directly in Yahweh’s personal presence. בְכִסְלֶךָ (כֶּסֶל H3689 with beth essentiae) carries a striking dual nuance: ‘your confidence/trust’ (cf. Job 8:14; 31:24; Ps 78:7) as well as anatomical ‘your loins/flank/side’ (‘Yahweh will be at your side’). Hapax noun לֶכֶד (‘capture, trap, snare,’ H3921, from לָכַד ‘seize, capture’) pairs with וְשָׁמַר (‘and he will guard/keep,’ שָׁמַר H8104). Swete LXX generalizes the first colon as ἐπὶ πασῶν ὁδῶν σου (‘over all your ways’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "PRO-03-P5",
+      "is_poetry": true,
+      "analytical": "Do not withhold good from its rightful-owners,\nwhen it is in [the] power of your hand to do [it].",
+      "literary": "Refuse no good to its rightful owners,\nwhenever your hand holds the power to help.",
+      "dynamic": "Do not hold back good from those who deserve it,\nwhen you have the power in your hand to help.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv writes plural/dual ידיך (‘your hands’), while Qere reads singular יָדְךָ (‘your hand,’ יָד H3027, matching Swete LXX ἡ χείρ σου and the standard Hebrew idiom); the translation follows Qere. Opens a rapid fivefold series of neighborly prohibitions (אַל in vv. 27–31) illustrating practical righteousness. בְּעָלָיו (‘its owners/possessors,’ בַּעַל H1167) refers to anyone with a rightful moral or material claim—whether wages owed, charity due to the needy (LXX ἐνδεῆ), or deserved kindness. Crucially, לְאֵל יָדְךָ uses אֵל (H410) in its archaic idiom meaning ‘power, ability’ (‘in the power of your hand,’ cf. Gen 31:29; Deut 28:32; Neh 5:5; Mic 2:1), NOT as a divine name."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "PRO-03-P5",
+      "is_poetry": true,
+      "analytical": "Do not say to your neighbor, “Go, and come-back,\nand tomorrow I will give,” when it is with you.",
+      "literary": "Never answer your neighbor, “Leave and come again;\ntomorrow I will give it”—when you have it at hand.",
+      "dynamic": "Never tell your neighbor, “Go away and come back later;\nI will give it to you tomorrow,” when you already have it on hand.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv writes plural לרעיך (‘to your neighbors’), while Qere reads singular לְרֵעֲךָ (‘to your neighbor,’ רֵעַ H7453, matching singular רֵעֲךָ in v. 29); the translation follows Qere. Note that closing pausal אִתָּךְ (‘with you / in your possession’) is second-person masculine singular addressing the son, not feminine. Directly applies Torah law against delaying a day laborer’s wages or a neighbor’s needed relief overnight (Lev 19:13; Deut 24:14–15). Swete LXX appends a closing line echoing Prov 27:1: οὐ γὰρ οἶδας τί τέξεται ἡ ἐπιοῦσα (‘for you do not know what the coming day will bring forth’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "PRO-03-P5",
+      "is_poetry": true,
+      "analytical": "Do not plow [devise] against your neighbor evil,\nwhile he is dwelling in security beside you.",
+      "literary": "Never plow evil against the neighbor\nwho lives at peace beside your door.",
+      "dynamic": "Do not scheme to harm your neighbor,\nwho lives in trusting security right beside you.",
+      "exegetical_note": "Qal jussive תַּחֲרֹשׁ derives from חָרַשׁ I (H2790, ‘plow, engrave, fabricate, devise/plot,’ cf. 6:14; 14:22; Hos 10:13; Swete LXX μὴ τεκτήνῃ, ‘do not craft/contrive’), picturing treacherous scheming as secretly plowing furrows of malice against a neighbor who dwells לָבֶטַח (‘in trusting security,’ H983) right beside you (pausal second-person masculine singular אִתָּךְ, as in vv. 2, 28)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "PRO-03-P5",
+      "is_poetry": true,
+      "analytical": "Do not contend with a person without-cause,\nif he has not dealt you evil.",
+      "literary": "Start no quarrel with a person without cause,\nwhere no injury has been dealt to you.",
+      "dynamic": "Do not drag someone into a dispute for no reason,\nwhen they have done you no wrong.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv preserves the older orthographic form תרוב, while Qere reads standard Qal jussive תָּרִיב (רִיב H7378, ‘contend, quarrel, bring a legal dispute’); the translation follows Qere. Coupled with חִנָּם (‘without cause, gratuitously,’ H2600; Swete LXX μάτην) and Qal גְמָלְךָ (גָּמַל H1580, ‘dealt out/inflicted upon you’), the proverb forbids frivolous litigation and groundless hostility."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "PRO-03-P5",
+      "is_poetry": true,
+      "analytical": "Do not envy a man of violence,\nand do not choose any of his ways;",
+      "literary": "Never envy the man of violence,\nnor choose to walk in any of his ways;",
+      "dynamic": "Do not envy a violent person,\nand never choose to follow any of his ways;",
+      "exegetical_note": "Closes the fivefold neighbor-ethic sequence (vv. 27–31) by confronting the hidden temptation behind injustice: Piel תְּקַנֵּא (קָנָא H7065, ‘be jealous/envious of,’ cf. 23:17; 24:1, 19; Ps 37:1) toward an אִישׁ חָמָס (‘man of violence,’ H376 + H2555) who appears to prosper through brutality. Swete LXX renders colon 1 as μὴ κτήσῃ κακῶν ἀνδρῶν ὀνείδη (‘do not acquire the reproaches of wicked men’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "PRO-03-P5",
+      "is_poetry": true,
+      "analytical": "for an abomination of YHWH [is the] devious-one,\nbut with [the] upright [is] his intimate-counsel.",
+      "literary": "for the twisted soul is Yahweh’s abomination,\nyet the upright share his intimate counsel.",
+      "dynamic": "for Yahweh finds the devious person detestable,\nbut he takes the upright into his close confidence.",
+      "exegetical_note": "Eighth of 9 occurrences of יְהוָה (H3068) in ch. 3, launching four climactic antitheses (vv. 32–35) explaining why violent ways are never enviable. First appearance in Proverbs of the forceful cultic-ethical verdict תוֹעֲבַת יְהוָה (‘an abomination of Yahweh,’ H8441, occurring 11 times in Proverbs; Swete LXX ἀκάθαρτος ἔναντι Κυρίου, ‘unclean before the Lord’) against the נָלוֹז (‘devious/crooked one,’ Niphal participle לוּז H3868). In breathtaking contrast, Yahweh shares his סוֹד (‘intimate council, confidential fellowship,’ H5475; cf. Job 29:4; Ps 25:14; Jer 23:18) with the יְשָׁרִים (‘upright,’ H3477). Note Swete LXX’s curious negative ἐν δὲ δικαίοις οὐ συνεδριάζει (‘does not sit in council with the righteous,’ taking the subject as the lawless man rather than Yahweh)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "PRO-03-P5",
+      "is_poetry": true,
+      "analytical": "[The] curse of YHWH [is] on [the] house of [the] wicked,\nbut [the] dwelling of [the] righteous he blesses.",
+      "literary": "A curse from Yahweh rests on the house of the wicked,\nbut on the righteous homestead he confers his blessing.",
+      "dynamic": "Yahweh’s curse rests upon the household of the wicked,\nbut he pours his blessing on the home of the righteous.",
+      "exegetical_note": "Ninth and final occurrence of יְהוָה (H3068) in ch. 3. Contrasts מְאֵרַת יְהוָה (‘the curse of Yahweh,’ מְאֵרָה H3994; cf. Deut 28:20; Mal 2:2) resting on the בֵּית רָשָׁע (‘house of the wicked,’ H1004 + H7563) with Yahweh’s active blessing (Piel יְבָרֵךְ, בָּרַךְ H1288) upon the humble pastoral נָוֶה (‘dwelling, homestead, abode,’ H5116; Swete LXX ἐπαύλεις, ‘homesteads/folds’) of the צַדִּיקִים (‘righteous,’ H6662)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "PRO-03-P5",
+      "is_poetry": true,
+      "analytical": "Surely toward the scoffers he himself scoffs,\nbut to [the] humble he gives favor [grace].",
+      "literary": "Scoffers he answers with his own scoffing,\nyet to the humble he extends his favor.",
+      "dynamic": "He mocks those who mock,\nyet he pours out favor upon the humble.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv writes ולעניים (עֲנִיִּים, ‘to the poor/afflicted,’ H6041), whereas Qere reads וְלַעֲנָוִים (עֲנָוִים, ‘to the humble/lowly,’ H6035, recurring in identical K/Q pairs at 14:21 and 16:19); the translation follows Qere. Concessive/emphatic אִם with pronoun הוּא (referring to Yahweh from v. 33) creates a sharp Hebrew pun: toward the לֵצִים (‘scoffers,’ H3887) he himself יָלִיץ (‘scoffs/mocks,’ Hiphil of the same root לוּץ; cf. Ps 18:27 [Eng. 18:26]). Swete LXX renders Κύριος ὑπερηφάνοις ἀντιτάσσεται, ταπεινοῖς δὲ δίδωσιν χάριν (‘The Lord opposes the proud, but gives grace to the humble’)—quoted verbatim in the New Testament at both Jas 4:6 and 1 Pet 5:5 with Ὁ Θεὸς (‘God’) in place of Κύριος."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "PRO-03-P5",
+      "is_poetry": true,
+      "analytical": "Honor [Glory] [the] wise will inherit,\nbut fools—[each] lifts-up dishonor [disgrace].",
+      "literary": "Honor is the heritage of the wise,\nwhile fools hoist disgrace as their prize.",
+      "dynamic": "The wise will come into an inheritance of honor,\nbut fools earn only public disgrace.",
+      "exegetical_note": "Closes ch. 3 with a crisp antithesis between כָּבוֹד (‘honor, glory,’ H3519, inherited via Qal יִנְחָלוּ, נָחַל H5157) and קָלוֹן (‘dishonor, ignominy, public shame,’ H7036). Colon 2 presents a classic grammatical crux: plural כְּסִילִים (‘fools,’ H3684) stands beside singular Hiphil participle מֵרִים (רוּם H7311, ‘lifts up, exalts, carries off’). Taken distributively, each fool ‘lifts up / promotes’ disgrace (ironically gaining shame as his ‘exaltation,’ echoed by Swete LXX οἱ δὲ ἀσεβεῖς ὕψωσαν ἀτιμίαν, ‘but the ungodly exalted dishonor’); alternatively, קָלוֹן may be read as subject (‘disgrace exalts fools’)."
+    }
+  ]
+}

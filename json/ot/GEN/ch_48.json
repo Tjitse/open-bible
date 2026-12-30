@@ -1,0 +1,221 @@
+{
+  "book_code": "GEN",
+  "book_name": "Genesis",
+  "chapter": 48,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "GEN-48-P1",
+      "title": "Jacob’s Adoption of Ephraim and Manasseh and Remembrance of Rachel",
+      "start_verse": 1,
+      "end_verse": 12
+    },
+    {
+      "id": "GEN-48-P2",
+      "title": "Jacob’s Crossed Hands, the Poetic Shepherd-Redeemer Blessing, and the Shechem Portion",
+      "start_verse": 13,
+      "end_verse": 22
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "GEN-48-P1",
+      "is_poetry": false,
+      "analytical": "And it came to pass after these things [words] that [one] said to Joseph, “Behold, your father [is] sick.” So he took his two sons with him—Manasseh and Ephraim.",
+      "literary": "After these things, word was brought to Joseph, “Your father is ill.” So he took with him his two sons, Manasseh and Ephraim.",
+      "dynamic": "Some time after these events, Joseph received word that his father was ill, so he set out taking his two sons, Manasseh and Ephraim, with him.",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 1 (vv. 1–12), opening the first of Jacob’s two great deathbed testament scenes (ch. 48 for Joseph’s house; ch. 49 for all twelve sons). DIVINE-NAME AUDIT: The Tetragrammaton (H3068) does not appear anywhere in Genesis 48 (0×); אֱלֹהִים (‘God,’ H430) occurs 6× (vv. 9, 11, 15 bis, 20, 21), alongside locked patriarchal title אֵל שַׁדַּי (‘God Almighty,’ H410 + H7706) in v. 3. VERIFIED QUMRAN DSS BOUNDS FOR GENESIS 48: Two Cave 4 biblical scrolls preserve proto-MT portions of this chapter—4QGenᶠ (4Q6, DJD XII, Davila, 1994; Hasmonean c. 100–50 BCE: single leather sheet strictly extant at 48:1–11) and 4QGen-Exodᵃ (4Q1, DJD XII; Hasmonean c. 125–100 BCE: strictly extant at 48:2–4 and 48:15–22); zero biblical Qumran scrolls survive in 48:12–14 (non-biblical Reworked Pentateuch 4Q364 [4QRPᵇ, DJD XIII, frg. 12] overlaps 48:14–15). Classic Genesis transition formula וַיְהִי אַחֲרֵי הַדְּבָרִים הָאֵלֶּה (compare 15:1; 22:1, 20; 39:7; 40:1) leads into indefinite 3ms Qal wayyiqtol וַיֹּאמֶר (‘and [someone] said,’ rendered passively in Swete LXX as ἀπηγγέλη ‘it was reported’) + Qal active participle חֹלֶה (‘is sick/ill,’ חָלָה H2470). Notice that the narrator initially lists the boys in natural birth order—Manasseh first, then Ephraim—setting up Jacob’s startling reversal in vv. 5 and 14. Swete LXX concludes v. 1 by adding ἦλθεν πρὸς Ἰακώβ (‘he came to Jacob’). Verified DSS witness: 4QGenᶠ (4Q6) is extant here."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "GEN-48-P1",
+      "is_poetry": false,
+      "analytical": "And [one] told Jacob and said, “Behold, your son Joseph [is] coming to you.” And Israel strengthened himself and sat up upon the bed.",
+      "literary": "When it was told to Jacob, “Look, your son Joseph has come to you,” Israel gathered his strength and sat up on the bed.",
+      "dynamic": "When Jacob was informed, “Your son Joseph is here to see you,” Israel summoned his remaining strength and sat up on his bed.",
+      "exegetical_note": "Override automated OSHB gloss ‘forasmuch as’ on preposition עַל (‘upon,’ H5921). Indefinite 3ms Hiphil wayyiqtol וַיַּגֵּד (‘and [one] told / it was reported,’ נָגַד H5046; Swete LXX passive ἀπηγγέλη ... λέγοντες) introduces Qal active participle בָּא (‘is coming / has arrived,’ בּוֹא H935). Observe the deliberate intra-verse name shift: frail ‘Jacob’ receives the announcement, yet the moment he acts in covenant authority—rallying via Hithpael וַיִּתְחַזֵּק (‘strengthened himself,’ חָזַק H2388) and sitting up on הַמִּטָּה (‘the bed,’ H4296, echoing 47:31)—the narrator immediately calls him יִשְׂרָאֵל (‘Israel’). VERIFIED QUMRAN DSS WITNESSES: BOTH 4QGenᶠ (4Q6, extant 48:1–11) and 4QGen-Exodᵃ (4Q1, extant 48:2–4, 15–22) preserve text here."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "GEN-48-P1",
+      "is_poetry": false,
+      "analytical": "And Jacob said to Joseph, “God Almighty [El Shaddai] appeared to me at Luz in [the] land of Canaan and blessed me,",
+      "literary": "And Jacob said to Joseph, “God Almighty appeared to me at Luz in the land of Canaan and blessed me,",
+      "dynamic": "Jacob spoke to Joseph: “God Almighty appeared to me at Luz in the land of Canaan and blessed me.",
+      "exegetical_note": "LOCKED PENTATEUCH DIVINE TITLE: Compound אֵל שַׁדַּי (ʾēl šadday, H410 + H7706) is locked strictly as ‘God Almighty’ across all three tiers per glossary_pentateuch.json (OAV noting ‘[El Shaddai]’); this is its fifth and final compound appearance in Genesis (17:1; 28:3; 35:11; 43:14; 48:3; cf. Exod 6:3 and standalone שַׁדַּי in 49:25). As in 28:3 and 35:11, Swete LXX translates אֵל שַׁדַּי simply as ὁ θεός μου (‘my God’). Override automated OSHB homograph gloss H3667b (‘merchant; s’) on proper noun כְּנָעַן (‘Canaan,’ H3667a). Niphal Qatal נִרְאָה (‘appeared,’ רָאָה H7200) and locked glossary verb וַיְבָרֶךְ (‘and blessed,’ בָּרַךְ H1288) recall the Bethel/Luz covenant appearances (28:13–19; 35:6–12), grounding Jacob’s adoption of Joseph’s sons directly in God’s foundational promise. Verified DSS witnesses: BOTH 4QGenᶠ (4Q6) and 4QGen-Exodᵃ (4Q1) are extant here."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "GEN-48-P1",
+      "is_poetry": false,
+      "analytical": "and he said to me, ‘Behold me, making you fruitful, and I will multiply you and make [give] you into an assembly of peoples, and I will give this land to your seed after you [as] an everlasting possession.’",
+      "literary": "and he said to me, ‘See, I am making you fruitful and will multiply you, and I will make of you an assembly of peoples, and I will give this land to your offspring after you for an everlasting possession.’",
+      "dynamic": "He declared to me, ‘Look, I will make you fruitful and increase your numbers greatly; I will turn you into a great community of peoples, and I will give this land to your offspring after you as a permanent possession.’",
+      "exegetical_note": "Override automated OSHB homograph gloss H5971b (‘kinsman’) on עַמִּים (‘peoples,’ עַם H5971a). Presentative + Hiphil active participle הִנְנִי מַפְרְךָ (‘Behold me, making you fruitful,’ פָּרָה H6509) subtly anticipates the name of Ephraim (אֶפְרָיִם, 41:52) before unfolding three sequential weqatal covenant pledges: וְהִרְבִּיתִךָ (‘and I will multiply you,’ רָבָה H7235), וּנְתַתִּיךָ לִקְהַל עַמִּים (‘and I will make you an assembly of peoples,’ echoing 28:3 and 35:11; pluralized in Swete LXX as συναγωγὰς ἐθνῶν ‘assemblies of nations’), and וְנָתַתִּי אֶת־הָאָרֶץ הַזֹּאת לְזַרְעֲךָ אַחֲרֶיךָ אֲחֻזַּת עוֹלָם (locked Pentateuch glossary noun זֶרַע H2233 ‘seed / offspring’ + ‘an everlasting possession,’ echoing God’s Abrahamic pledge in 17:8; Swete LXX inserts σοι ‘to you and to your seed’). Verified DSS witnesses: BOTH 4QGenᶠ (4Q6) and 4QGen-Exodᵃ (4Q1, concluding its 48:2–4 block) preserve extant text here."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "GEN-48-P1",
+      "is_poetry": false,
+      "analytical": "And now, your two sons who were born to you in [the] land of Egypt before my coming to you to Egypt—to me [belong] they! Ephraim and Manasseh, like Reuben and Simeon, shall be mine.",
+      "literary": "So now, your two sons born to you in the land of Egypt before I came to you in Egypt are mine; Ephraim and Manasseh shall be mine, even as Reuben and Simeon are.",
+      "dynamic": "Now, therefore, the two sons born to you here in Egypt before I arrived belong to me as my own sons; Ephraim and Manasseh will stand as mine just as Reuben and Simeon do.",
+      "exegetical_note": "FORMAL LEGAL ADOPTION & PRIMOGENITURE TRANSFER: Emphatic nominal decree לִי־הֵם (‘to me belong they / they are mine!’) elevates Joseph’s two Egypt-born sons into full tribal patriarchy alongside Jacob’s eldest two sons—כִּרְאוּבֵן וְשִׁמְעוֹן יִהְיוּ־לִי (‘like Reuben and Simeon they shall be mine’). Two historic outcomes unfold in a single sentence: (1) because Reuben forfeited his birthright (35:22; 49:3–4; 1 Chr 5:1–2), Jacob awards Joseph the firstborn’s double territorial inheritance by making his two sons two full tribes of Israel; (2) without fanfare, Jacob ALREADY places Ephraim ahead of Manasseh, foreshadowing the crossed-hands reversal of v. 14! Temporal preposition + Qal infinitive construct עַד־בֹּאִי (‘up to / before my coming,’ matching Swete LXX πρὸ τοῦ με ἐλθεῖν) draws a clean legal boundary for v. 6. Verified DSS witness: 4QGenᶠ (4Q6, extant 48:1–11) preserves text here."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "GEN-48-P1",
+      "is_poetry": false,
+      "analytical": "And your offspring [progeny] whom you have begotten [may beget] after them shall be yours; under [the] name of their brothers they shall be called in their inheritance.",
+      "literary": "As for any offspring born to you after them, they shall be yours; they shall be reckoned under the name of their brothers in their inheritance.",
+      "dynamic": "Any additional children born to you after them will belong to you, and they will receive their inheritance under the names of their two older brothers.",
+      "exegetical_note": "Override automated OSHB gloss ‘forasmuch as’ on preposition עַל (‘under / by,’ H5921). Feminine collective noun וּמוֹלַדְתְּךָ (‘and your offspring / progeny,’ מוֹלֶדֶת H4138) + Hiphil Qatal הוֹלַדְתָּ (‘whom you have begotten / may beget,’ יָלַד H3205, functioning with future-potential force as in Swete LXX ἃ δ᾽ ἂν γεννήσῃς) restricts Jacob’s direct adoption strictly to Ephraim and Manasseh so that Israel’s tribal roster remains fixed (since Levi receives no territorial allotment, Ephraim and Manasseh maintain twelve landed tribes!). Any subsequent sons of Joseph—none are recorded in Scripture—would be legally enrolled עַל שֵׁם אֲחֵיהֶם ... בְּנַחֲלָתָם (‘under the name of their brothers in their inheritance,’ נַחֲלָה H5159). Swete LXX omits לְךָ יִהְיוּ (‘they shall be yours’). Verified DSS witness: 4QGenᶠ (4Q6) is extant here."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "GEN-48-P1",
+      "is_poetry": false,
+      "analytical": "And as for me, in my coming from Paddan, Rachel died upon me [to my sorrow] in [the] land of Canaan on the way, while [there was] yet a stretch of land to come to Ephrath; and I buried her there on [the] way to Ephrath—that [is], Bethlehem.”",
+      "literary": "As for me, when I was coming from Paddan, Rachel died, to my grief, in the land of Canaan along the road—with still some distance remaining to Ephrath. There I buried her beside the road to Ephrath, which is Bethlehem.”",
+      "dynamic": "As for me, when I was journeying back from Paddan, to my deep grief Rachel died along the road in the land of Canaan, while we were still some distance from Ephrath; so I buried her there beside the road to Ephrath, which is Bethlehem.”",
+      "exegetical_note": "THREE CRITICAL OSHB OVERRIDES: (1) proper geographic name מִפַּדָּן (‘from Paddan,’ shortened form of Paddan-aram, H6307; Swete LXX ἐκ Μεσοποταμίας τῆς Συρίας) prints ‘garden; field’; (2) preposition עָלַי (‘upon me / to my sorrow,’ dativus incommodi expressing piercing personal bereavement, H5921) prints ‘forasmuch as’; (3) proper name כְּנַעַן (‘Canaan,’ H3667a) prints ‘merchant; s.’ Pentateuchal Qere Perpetuum הִוא (consonantal הוא vocalized feminine hîʾ, ‘that is,’ H1931) closes the verse. Suddenly breaking from legal terminology into raw, lifelong tenderness, fronted וַאֲנִי (‘And as for me!’) reveals the emotional heartbeat behind Jacob’s adoption of Joseph’s sons: Rachel’s premature roadside death cut off the line of his beloved wife (35:16–20), so adopting her two grandsons honors her memory in Israel’s permanent tribal heritage. Rare distance idiom כִּבְרַת־אֶרֶץ (‘a stretch/distance of land,’ כִּבְרָה H3530, occurring elsewhere only in 35:16 and 2 Kgs 5:19) is rendered in Swete LXX with a curious conflated gloss κατὰ τὸν ἱππόδρομον χαβραθά (‘near the racecourse Chabratha’), while LXX also inserts ἡ μήτηρ σου (‘your mother’) after Rachel. Verified DSS witness: 4QGenᶠ (4Q6) is extant here."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "GEN-48-P1",
+      "is_poetry": false,
+      "analytical": "And Israel saw [the] sons of Joseph, and he said, “Who [are] these?”",
+      "literary": "When Israel noticed Joseph’s sons, he asked, “Who are these?”",
+      "dynamic": "Then Israel caught sight of Joseph’s sons and asked, “Who are these boys?”",
+      "exegetical_note": "Both physical reality and formal ceremony converge in Israel’s crisp two-word question מִי־אֵלֶּה (‘Who are these?’; expanded in Swete LXX to Τίνες σοι οὗτοι ‘Who are these to you?’): v. 10 immediately explains that his aging eyes could dimly perceive figures standing beside Joseph without distinguishing their features, while in ancient Near Eastern adoption rites a formal identification query confirmed the legal identity of the adoptees before pronouncing the blessing (compare Isaac’s query in 27:18). Verified DSS witness: 4QGenᶠ (4Q6) is extant here."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "GEN-48-P1",
+      "is_poetry": false,
+      "analytical": "And Joseph said to his father, “They [are] my sons, whom God has given to me in this [place].” And he said, “Take [bring] them, please, to me, that I may bless them.”",
+      "literary": "Joseph answered his father, “They are my sons, whom God has given me here.” And he said, “Bring them to me, please, so that I may bless them.”",
+      "dynamic": "Joseph replied to his father, “They are the sons whom God has given me here in Egypt.” Israel said, “Please bring them over to me so that I may bless them.”",
+      "exegetical_note": "Override automated OSHB gloss ‘rulers; judges; divine ones; angels’ on אֱלֹהִים (‘God,’ H430, first of 6× in ch. 48). Joseph’s grateful reply בָּנַי הֵם אֲשֶׁר־נָתַן־לִי אֱלֹהִים בָּזֶה (‘They are my sons, whom God has given me here [lit. in this place],’ Swete LXX ἐνταῦθα) echoes Jacob’s own pious confession to Esau at the Jabbok (33:5). Qal imperative + entreaty particle קָחֶם־נָא אֵלַי (‘Take/bring them to me, please,’ לָקַח H3947) + Piel cohortative וַאֲבָרֲכֵם (‘so that I may bless them,’ locked Pentateuch glossary verb בָּרַךְ H1288) prepares the solemn laying-on of hands; Swete LXX explicitly supplies Ἰακώβ as speaker of the second clause. Verified DSS witness: 4QGenᶠ (4Q6) is extant here."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "GEN-48-P1",
+      "is_poetry": false,
+      "analytical": "Now [the] eyes of Israel were heavy [dim] from old-age; he was not able to see. So he brought them near to him, and he kissed them and embraced them.",
+      "literary": "Now the eyes of Israel were dim with old age, so that he could not see. Joseph brought them close to him, and he kissed them and embraced them.",
+      "dynamic": "Now Israel’s eyesight had grown so dim with old age that he could barely see. When Joseph brought the boys close to him, Israel kissed them and held them in his arms.",
+      "exegetical_note": "TWO CRITICAL OSHB HOMOGRAPH OVERRIDES: (1) dual construct וְעֵינֵי (‘and the eyes of,’ עַיִן I H5869a) prints automated homograph gloss H5869b (‘spring; partridge-spring; dragon-spring’)! (2) Qal wayyiqtol וַיִּשַּׁק (‘and he kissed,’ נָשַׁק I H5401a, taking preposition לְ; Swete LXX ἐφίλησεν) prints automated homograph gloss H5401b (‘handle; be equipped with’)! Vav-disjunctive circumstantial clause וְעֵינֵי יִשְׂרָאֵל כָּבְדוּ מִזֹּקֶן (‘Now Israel’s eyes were heavy/dim from old age,’ כָּבֵד H3513 + hapax noun זֹקֶן H2207 ‘old age’) deliberately recalls blind Isaac in 27:1—yet sets up an unforgettable contrast: whereas blind Isaac was deceived into reversing the blessing, dim-eyed Israel will cross his hands with penetrating prophetic clarity (vv. 14, 19)! Hiphil וַיַּגֵּשׁ (נָגַשׁ H5066) leads into tender Piel וַיְחַבֵּק (‘and embraced them,’ חָבַק H2263, recalling Esau’s embrace in 33:4). Verified DSS witness: 4QGenᶠ (4Q6) is extant here."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "GEN-48-P1",
+      "is_poetry": false,
+      "analytical": "And Israel said to Joseph, “To see your face I never expected [imagined], and behold, God has caused me to see also your seed!”",
+      "literary": "And Israel said to Joseph, “I never expected to see your face again, yet look, God has let me see your offspring as well!”",
+      "dynamic": "Israel said to Joseph, “I never dared hope to see your face again, and now God has even let me see your children!”",
+      "exegetical_note": "Override automated OSHB gloss ‘rulers; judges; divine ones; angels’ on אֱלֹהִים (‘God,’ H430, 2nd of 6× in ch. 48). Fronted archaic Qal infinitive construct רְאֹה פָנֶיךָ (‘To see your face,’ רָאָה H7200) pairs with rare Piel Qatal לֹא פִלָּלְתִּי (‘I never supposed / expected / dared imagine,’ פָּלַל H6419, sole OT occurrence with this nuance; curiously misread by Swete LXX as οὐκ ἐστερήθην ‘I was not deprived of your face’!). Graceful Hebrew polyptoton pairs opening Qal רְאֹה (‘to see’) with causative Hiphil הֶרְאָה אֹתִי אֱלֹהִים (‘God has caused me to see’) + locked Pentateuch glossary noun זַרְעֶךָ (‘your seed / your offspring,’ זֶרַע H2233), marveling at grace overflowing beyond twenty-two years of grief. VERIFIED QUMRAN DSS BOUND: 4QGenᶠ (4Q6, DJD XII) concludes its single extant Genesis 48 sheet (48:1–11) right here."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "GEN-48-P1",
+      "is_poetry": false,
+      "analytical": "And Joseph brought them out from beside [between] his knees, and he bowed himself down with his nostrils [face] to the earth.",
+      "literary": "Then Joseph drew them back from his father’s knees, and he bowed himself with his face to the ground.",
+      "dynamic": "Then Joseph gently removed the boys from between Israel’s knees and bowed low with his face to the ground.",
+      "exegetical_note": "Prepositional phrase מֵעִם בִּרְכָּיו (‘from beside/between his [Israel’s] knees,’ בֶּרֶךְ H1290) reflects the solemn ancient Near Eastern adoption gesture of setting children upon or between the adopting parent’s knees (compare 30:3 and 50:23). TEXTUAL VARIANT (MT SINGULAR vs. SP/LXX PLURAL): MT reads 3ms Hishtaphel wayyiqtol וַיִּשְׁתַּחוּ לְאַפָּיו אָרְצָה (‘and he [Joseph] bowed down with his face [lit. nostrils, אַף H639] to the earth’)—honoring his aged father with deep filial gratitude—whereas SP and Swete LXX (προσεκύνησαν αὐτῷ ‘they bowed down to him’) pluralize the verb to include the two boys; primary tiers follow MT. VERIFIED DSS LACUNA NOTE: Zero biblical Qumran scrolls survive in 48:12–14."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "GEN-48-P2",
+      "is_poetry": false,
+      "analytical": "And Joseph took both of them—Ephraim with his right-hand, at [the] left of Israel, and Manasseh with his left-hand, at [the] right of Israel—and brought [them] near to him.",
+      "literary": "And Joseph took both of them—Ephraim in his right hand toward Israel’s left, and Manasseh in his left hand toward Israel’s right—and brought them close to him.",
+      "dynamic": "Joseph then positioned both boys—guiding Ephraim with his right hand toward Israel’s left, and Manasseh with his left hand toward Israel’s right—and brought them close to his father.",
+      "exegetical_note": "Opens Pericope 2 (vv. 13–22) with meticulous spatial choreography: facing his seated father, Joseph leads the younger boy Ephraim with his own right hand so Ephraim stands squarely before Israel’s left hand, while guiding the firstborn Manasseh with his own left hand directly opposite Israel’s right hand (יָמִין H3225)—the universal ancient Near Eastern hand of honor, strength, and primogeniture blessing—anticipating an effortless transfer of birthright. Hiphil wayyiqtol וַיַּגֵּשׁ (‘and brought [them] near,’ נָגַשׁ H5066; Swete LXX supplies direct object αὐτούς) sets the stage for the dramatic reversal of v. 14. Zero biblical Qumran scrolls survive in 48:12–14."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "GEN-48-P2",
+      "is_poetry": false,
+      "analytical": "And Israel stretched out his right-hand and laid [it] upon [the] head of Ephraim—though he [was] the younger—and his left-hand upon [the] head of Manasseh; he crossed his hands [or: guided his hands knowingly], even though Manasseh [was] the firstborn.",
+      "literary": "Yet Israel stretched out his right hand and laid it on the head of Ephraim, though he was the younger, and his left hand on the head of Manasseh, crossing his hands, even though Manasseh was the firstborn.",
+      "dynamic": "Yet Israel reached out his right hand and placed it on the head of Ephraim, the younger son, while laying his left hand on Manasseh’s head—deliberately crossing his hands even though Manasseh was the firstborn.",
+      "exegetical_note": "FOUR CRITICAL OSHB OVERRIDES: (1) SOLE OT PIEL CRUX שִׂכֵּל אֶת־יָדָיו (שָׂכַל H7919): automated OSHB prints Qal/Hiphil gloss ‘be prudent; circumspect’ (H7919a), whereas Piel שִׂכֵּל (H7919b, cognate with Arabic šakala ‘intertwine, braid, cross’) means physically ‘crossing his hands’—confirmed decisively by Swete LXX ἐναλλὰξ τὰς χεῖρας (‘crossing his hands’) and context (vv. 13, 17–18), while simultaneously resonating by deliberate paronomasia with שָׂכַל (‘act insightfully / knowingly,’ cf. v. 19 ‘I know, my son, I know!’); (2–3) BOTH occurrences of רֹאשׁ (‘head,’ H7218) print erroneous proper name ‘Rôsh’; (4) BOTH occurrences of עַל (‘upon,’ H5921) print ‘forasmuch as.’ Locked Pentateuch glossary noun הַבְּכוֹר (‘the firstborn,’ בְּכוֹר H1060) completes Genesis’s recurring motif of divine election overturning human primogeniture (Abel over Cain, Isaac over Ishmael, Jacob over Esau, Perez over Zerah, and now Ephraim over Manasseh). Concessive כִּי (‘even though / although Manasseh was the firstborn’) is omitted entirely in Swete LXX. VERIFIED DSS NOTE: Zero biblical Qumran scrolls survive in 48:12–14 (non-biblical Reworked Pentateuch 4Q364 [4QRPᵇ, DJD XIII, frg. 12] overlaps 48:14–15)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "GEN-48-P2",
+      "is_poetry": true,
+      "analytical": "And he blessed Joseph and said:\n“The God before whom my fathers walked,\nAbraham and Isaac,\nthe God who shepherds [has shepherded] me\nfrom my continuance [all my life] until this day,",
+      "literary": "Then he blessed Joseph and said:\n“The God in whose presence my fathers walked,\nAbraham and Isaac,\nthe God who has shepherded me\nthroughout my life until this day,",
+      "dynamic": "Then Israel blessed Joseph with these words:\n“The God before whom my ancestors walked faithfully,\nAbraham and Isaac,\nthe God who has been my shepherd\nthroughout my entire life to this very day,",
+      "exegetical_note": "LOCKED POETIC BLESSING (is_poetry: true across vv. 15–16, with explicit cola lineation for USFM \\q1/\\q2 export). THREE CRITICAL OSHB OVERRIDES: (1) articular Qal active participle הָרֹעֶה (‘who has shepherded [me],’ רָעָה H7462) prints automated place-name gloss ‘binding-house of the shepherds’! This is the VERY FIRST passage in the entire Bible to name God as personal Shepherd—anticipating 49:24, Ps 23:1, 80:2, Ezek 34, and John 10:11 (softened in Swete LXX to ὁ κύριος ὁ τρέφων με ‘the Lord who nourishes me’); (2–3) BOTH tokens of הָאֱלֹהִים (‘the God,’ H430, 3rd and 4th of 6× in ch. 48) print ‘rulers; judges; divine ones; angels.’ TEXTUAL VARIANT: Primary tiers follow MT וַיְבָרֶךְ אֶת־יוֹסֵף (‘and he blessed Joseph’—recognizing that Israel blesses Joseph himself in and through his two adopted sons!), whereas Swete LXX smooths to plural ηὐλόγησεν αὐτούς (‘he blessed them’). Hithpael Qatal הִתְהַלְּכוּ ... לְפָנָיו (‘walked before him,’ הָלַךְ H1980, recalling Enoch 5:22, Noah 6:9, and Abraham 17:1; Swete LXX ᾧ εὐηρέστησαν ‘whom they pleased’) pairs with rare temporal idiom מֵעוֹדִי (‘from my continuance / ever since I have existed,’ עוֹד H5750; Swete LXX ἐκ νεότητος ‘from youth’). VERIFIED QUMRAN DSS WITNESS: 4QGen-Exodᵃ (4Q1, DJD XII, Hasmonean c. 125–100 BCE) resumes its second extant Genesis 48 block across 48:15–22 (non-biblical Reworked Pentateuch 4Q364 frg. 12 also overlaps 48:14–15)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "GEN-48-P2",
+      "is_poetry": true,
+      "analytical": "the angel [messenger] who redeems [has redeemed] me from all evil—\nmay he bless the boys;\nand let my name be called in them,\nand [the] name of my fathers Abraham and Isaac,\nand let them teem [like fish] into a multitude in [the] midst of the earth.”",
+      "literary": "the angel who has redeemed me from all evil—\nmay he bless the boys;\nmay my name be called in them,\nand the name of my fathers Abraham and Isaac,\nand may they teem into a multitude in the midst of the earth.”",
+      "dynamic": "and the angel who has rescued me from every harm—\nmay he bless these boys!\nMay my name be carried on through them,\nalong with the names of my ancestors Abraham and Isaac,\nand may their descendants increase into a thriving multitude across the earth.”",
+      "exegetical_note": "LOCKED POETIC BLESSING CONCLUDES (is_poetry: true; five balanced cola). CRITICAL OSHB OVERRIDE: articular Qal active participle הַגֹּאֵל (‘who has redeemed [me],’ גָּאַל H1350; Swete LXX ὁ ῥυόμενός με) prints noun gloss ‘redemption’! This marks the VERY FIRST appearance in Scripture of the kinsman-redeemer title גֹּאֵל applied to God/the theophanic Angel (recalling Jacob’s decisive divine encounters at Bethel 31:11–13 and Peniel 32:25–31, and inaugurating the redemption theme of Exod 6:6; 15:13; Isa 41:14; 43:1). PROFOUND GRAMMATICAL UNITY: The grand threefold subject across vv. 15–16 (הָאֱלֹהִים … הָאֱלֹהִים … הַמַּלְאָךְ) governs a SINGULAR 3ms Piel jussive verb יְבָרֵךְ (‘may he bless,’ locked glossary בָּרַךְ H1288—NEVER plural ‘they’!), uniting the God of the fathers, the lifelong Shepherd, and the redeeming Angel as ONE divine Agent! OT HAPAX LEGOMENON: Qal Yiqtol 3mp וְיִדְגּוּ (דָּגָה H1711, sole occurrence in the entire Hebrew Bible, denominative from דָּג ‘fish’ H1709) literally means ‘may they spawn/teem like fish’ into a multitude (לָרֹב, רֹב H7230; Swete LXX πληθυνθείησαν εἰς πλῆθος πολύ)—vividly expressing explosive covenant fertility across the land (בְּקֶרֶב הָאָרֶץ, echoing 1:28 and anticipating Exod 1:7). Swete LXX adds demonstrative ταῦτα (‘these children’). Verified DSS witness: 4QGen-Exodᵃ (4Q1, extant 48:15–22) preserves text here."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "GEN-48-P2",
+      "is_poetry": false,
+      "analytical": "And Joseph saw that his father was laying [the] hand of his right-side upon [the] head of Ephraim, and it was evil [displeasing] in his eyes; so he grasped [the] hand of his father to remove it from upon [the] head of Ephraim onto [the] head of Manasseh.",
+      "literary": "When Joseph saw that his father was setting his right hand upon the head of Ephraim, it was displeasing in his eyes; so he grasped his father’s hand to lift it away from Ephraim’s head onto Manasseh’s head.",
+      "dynamic": "When Joseph noticed that his father had placed his right hand on Ephraim’s head, he was deeply displeased, so he took hold of his father’s hand to move it from Ephraim’s head over to Manasseh’s head.",
+      "exegetical_note": "THREE CRITICAL OSHB OVERRIDES: (1) ALL THREE tokens of רֹאשׁ (‘head,’ H7218) print erroneous proper name ‘Rôsh’; (2) בְּעֵינָיו (‘in his eyes,’ עַיִן I H5869a) prints homograph gloss H5869b (‘spring; partridge-spring’); (3) ALL THREE tokens of preposition עַל / מֵעַל (‘upon / from upon / onto,’ H5921) print ‘forasmuch as.’ Qal Yiqtol כִּי־יָשִׁית (‘that he was laying / keeping laid,’ שִׁית H7896) captures ongoing action during the benediction. Hebrew idiom וַיֵּרַע בְּעֵינָיו (‘and it was evil/displeasing in his eyes,’ רָעַע H7489; Swete LXX βαρὺ αὐτῷ κατεφάνη ‘it appeared grievous to him’) drives Joseph to take respectful hold (וַיִּתְמֹךְ, תָּמַךְ H8551) of his father’s hand to lift and shift it (Hiphil infinitive לְהָסִיר, סוּר H5493), assuming dim-eyed Jacob had simply erred. Verified DSS witness: 4QGen-Exodᵃ (4Q1) is extant here."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "GEN-48-P2",
+      "is_poetry": false,
+      "analytical": "And Joseph said to his father, “Not so, my father! For this [is] the firstborn; put your right-hand upon his head.”",
+      "literary": "And Joseph said to his father, “Not so, my father, for this one is the firstborn; place your right hand upon his head.”",
+      "dynamic": "Joseph protested to his father, “Not like that, Father! This one is the firstborn—place your right hand on his head.”",
+      "exegetical_note": "Override three automated OSHB glosses: adverb כֵן (‘so / thus,’ H3651) and preposition עַל (‘upon,’ H5921) both print ‘forasmuch as,’ while רֹאשׁוֹ (‘his head,’ H7218) prints ‘Rôsh.’ Locked Pentateuch glossary noun הַבְּכֹר (‘the firstborn,’ בְּכוֹר H1060; Swete LXX ὁ πρωτότοκος) anchors Joseph’s dutiful defense of conventional primogeniture (Qal imperative שִׂים ‘put/lay,’ שׂוּם H7760). Verified DSS witness: 4QGen-Exodᵃ (4Q1) is extant here."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "GEN-48-P2",
+      "is_poetry": false,
+      "analytical": "But his father refused and said, “I know, my son, I know! He also shall become a people, and he also shall grow-great; yet indeed, his younger brother shall grow-greater than he, and his seed shall become [the] fullness of the nations.”",
+      "literary": "Yet his father refused and answered, “I know, my son, I know! He as well will become a people, and he as well will grow great; yet indeed his younger brother will grow greater than he, and his offspring will become the fullness of nations.”",
+      "dynamic": "Yet his father refused and said, “I know, my son, I know! Manasseh too will become a people, and he too will become great; all the same, his younger brother will surpass him in greatness, and his descendants will grow into a multitude of nations.”",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) MORPHOLOGICAL MIS-TAG ON TOKEN 18: מִמֶּנּוּ (‘than he,’ מִן H4480) is automatically mis-tagged HR/Sp1cp (‘from us’) in OSHB, whereas Hebrew מִמֶּנּוּ serves both 1cp and 3ms, and here unequivocally carries comparative 3ms force (‘greater than he [Manasseh],’ confirmed by Swete LXX μείζων αὐτοῦ ἔσται)! (2) לְּעָם (‘into a people,’ עַם H5971a) prints homograph gloss H5971b (‘kinsman’). Piel wayyiqtol וַיְמָאֵן (‘refused,’ מָאֵן H3985) + emphatic doubled Qatal יָדַעְתִּי בְנִי יָדַעְתִּי (‘I know, my son, I know!’) reveal that the physically dim-eyed patriarch acts with unclouded prophetic authority. Strong adversative וְאוּלָם (‘nevertheless / yet indeed,’ H199) introduces locked glossary noun זַרְעוֹ (‘his seed / offspring,’ H2233) and the sweeping prophetic phrase מְלֹא־הַגּוֹיִם (‘the fullness / multitude of nations,’ מְלֹא H4393 + גּוֹי H1471; Swete LXX εἰς πλῆθος ἐθνῶν, echoed conceptually by Paul’s τὸ πλήρωμα τῶν ἐθνῶν in Rom 11:25)—historically fulfilled when Ephraim became the preeminent leading tribe of Northern Israel (Josh 17:14–18; 1 Kgs 11:26; Hos 5–11). Verified DSS witness: 4QGen-Exodᵃ (4Q1) is extant here."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "GEN-48-P2",
+      "is_poetry": false,
+      "analytical": "And he blessed them on that day, saying, “By you Israel will bless, saying, ‘May God make you like Ephraim and like Manasseh.’” Thus he set Ephraim before Manasseh.",
+      "literary": "So he blessed them that day, saying, “By you Israel will pronounce blessing, saying, ‘May God make you like Ephraim and like Manasseh.’” Thus he put Ephraim ahead of Manasseh.",
+      "dynamic": "So Israel blessed them that day with these words: “When Israelites pronounce a blessing, they will invoke your names and say, ‘May God make you like Ephraim and like Manasseh.’” In this way, he placed Ephraim ahead of Manasseh.",
+      "exegetical_note": "Override automated OSHB gloss ‘rulers; judges; divine ones; angels’ on אֱלֹהִים (‘God,’ H430, 5th of 6× in ch. 48). Prose framing around a brief proverbial benediction (is_poetry: false per poetic lock). TEXTUAL VARIANT: MT reads singular 2ms pronoun בְּךָ (‘by you’—addressing Joseph directly or each son distributively) with active Piel יְבָרֵךְ (‘Israel will pronounce blessing,’ locked glossary בָּרַךְ H1288), whereas SP (בכם) and Swete LXX (Ἐν ὑμῖν εὐλογηθήσεται Ἰσραήλ ‘In you [pl.] Israel will be blessed’) harmonize to 2mp and passive voice (compare 12:3; 22:18); primary tiers follow MT. Jacob’s closing benediction יְשִׂמְךָ אֱלֹהִים כְּאֶפְרַיִם וְכִמְנַשֶּׁה (‘May God make you like Ephraim and like Manasseh’) became an enduring liturgical formula still spoken by Jewish parents over their sons every Sabbath eve. The narrator’s final line וַיָּשֶׂם אֶת־אֶפְרַיִם לִפְנֵי מְנַשֶּׁה permanently ratifies the younger brother’s precedence. Verified DSS witness: 4QGen-Exodᵃ (4Q1) is extant here."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "GEN-48-P2",
+      "is_poetry": false,
+      "analytical": "And Israel said to Joseph, “Behold, I [am] about-to-die, but God will be with you [pl.] and will bring you [pl.] back to [the] land of your [pl.] fathers.",
+      "literary": "Then Israel said to Joseph, “See, I am about to die, yet God will be with you and will return you to the land of your fathers.",
+      "dynamic": "Then Israel told Joseph, “Look, I am about to die, yet God will remain with all of you and will bring you back to the land of your ancestors.",
+      "exegetical_note": "Override automated OSHB gloss ‘rulers; judges; divine ones; angels’ on אֱלֹהִים (‘God,’ H430, 6th and final occurrence in ch. 48). Presentative + Qal active participle הִנֵּה אָנֹכִי מֵת (‘Behold, I am about to die,’ futurum instans, echoed by Joseph in 50:5 and 50:24) transitions into a sweeping national horizon: though speaking directly to Joseph (singular), Israel suddenly shifts all three pronominal suffixes to 2nd-person masculine PLURAL—עִמָּכֶם (‘with you all’), אֶתְכֶם (‘you all’), and אֲבֹתֵיכֶם (‘your fathers’; faithfully preserved in Swete LXX ὑμῶν/ὑμᾶς)—transmitting God’s Beersheba return promise (46:3–4) to the entire future people of Israel. Verified DSS witness: 4QGen-Exodᵃ (4Q1) is extant here."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "GEN-48-P2",
+      "is_poetry": false,
+      "analytical": "And I—I have given to you one mountain-slope [ridge / Heb. šĕkem, pun on Shechem] above your brothers, which I took from [the] hand of the Amorite with my sword and with my bow.”",
+      "literary": "And I myself grant you one mountain slope above your brothers, which I took from the hand of the Amorites with my sword and with my bow.”",
+      "dynamic": "In addition, I am granting you one extra portion—the ridge of Shechem—above your brothers, territory that I wrested from the Amorites with my sword and my bow.”",
+      "exegetical_note": "Override automated OSHB gloss ‘forasmuch as’ on comparative preposition עַל (‘above / more than,’ H5921). FAMOUS PARONOMASIA & HISTORICAL CRUX (שְׁכֶם אַחַד): Common noun שְׁכֶם (H7926, ‘shoulder, mountain-slope, ridge,’ and figuratively ‘portion’) deliberately puns on the central hill-country city of Shechem (שְׁכֶם, H7927), located right inside Joseph’s future tribal heartland where Joseph’s bones are later laid to rest (Josh 24:32; echoed directly in John 4:5!). Swete LXX translates the proper toponym explicitly: σίκιμα ἐξαίρετον (‘Shechem as a choice portion’). Because Jacob peacefully purchased his Shechem parcel from Hamor’s sons (33:19) and sternly condemns Simeon and Levi’s treacherous assault on Shechem (34:30; 49:5–7), his striking claim אֲשֶׁר לָקַחְתִּי מִיַּד הָאֱמֹרִי בְּחַרְבִּי וּבְקַשְׁתִּי (‘which I took from the hand of the Amorite with my sword and with my bow’; collective gentilic הָאֱמֹרִי H567, plural Ἀμορραίων in Swete LXX) points either to an unrecorded defensive skirmish securing his parcel against Amorite raiders or to prophetic corporate identification in which the dying patriarch Israel speaks on behalf of his nation’s future conquest of Canaan. VERIFIED QUMRAN DSS BOUND: 4QGen-Exodᵃ (4Q1, DJD XII) concludes its extant Genesis 48 block (48:15–22) right here."
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "book_code": "2SA",
+  "book_name": "2 Samuel",
+  "chapter": 2,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2SA-02-P1",
+      "title": "David Anointed King over Judah at Hebron",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "2SA-02-P2",
+      "title": "Ish-bosheth Made King over Israel",
+      "start_verse": 8,
+      "end_verse": 11
+    },
+    {
+      "id": "2SA-02-P3",
+      "title": "Battle at the Pool of Gibeon and the Death of Asahel",
+      "start_verse": 12,
+      "end_verse": 32
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2SA-02-P1",
+      "is_poetry": false,
+      "analytical": "And it happened after this that David inquired of YHWH, saying, “Shall I go-up into one of [the] cities of Judah?” And YHWH said to him, “Go-up.” And David said, “To where shall I go-up?” And he said, “To Hebron.”",
+      "literary": "After this, David inquired of Yahweh, saying, “Shall I go up into one of the cities of Judah?” And Yahweh said to him, “Go up.” Then David asked, “Where shall I go up?” And he answered, “To Hebron.”",
+      "dynamic": "After this, David sought guidance from Yahweh, asking, “Should I go up to one of the towns of Judah?” Yahweh answered him, “Go up.” David asked, “Which town should I go to?” And he replied, “To Hebron.”",
+      "exegetical_note": "WLC paragraph start (1st of 5 in ch. 2: vv. 1, 5, 8, 10, 12). Contains 2× H3068 (#1–2 of 4 in ch. 2: YHWH in OAV, Yahweh in OLV/ODV). CHAPTER 2 AUDIT & VERIFIED QUMRAN BOUNDS: 32 prose verses (strictly 0 poetic verses), 516 WLC tokens, strictly 4× H3068 (vv. 1 [2×], 5, 6), 0× H3069, 1× H430 (v. 27), 1 Masoretic Ketiv/Qere pair (v. 23), and 32/32 Swete LXX (Codex Vaticanus [B], Old Greek ββ section) aligned. STRICT DSS BOUNDS: 4QSamᵃ (4Q51, DJD XVII) is the sole Qumran witness extant in ch. 2, attested ONLY at 2:5–16, 2:25–27, and 2:29–32 (not extant at 2:1–4, 2:17–24, or 2:28). Oracular verb idiom וַיִּשְׁאַל דָּוִד בַּיהוָה (‘inquired by/of Yahweh,’ שָׁאַל H7592 + בְּ) recalls David’s consultation via Abiathar’s priestly ephod and Urim (1 Sam 23:9–12; 30:7–8); directional-he חֶבְרֹנָה (‘to Hebron’) directs David to Judah’s ancient patriarchal capital (Gen 23; Josh 14:13–15; 1 Sam 30:31). Strictly overrides OSHB ‘forasmuch as’ on כֵן (H3651)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2SA-02-P1",
+      "is_poetry": false,
+      "analytical": "So David went-up there, and also his two wives, Ahinoam the Jezreelitess and Abigail [the] wife of Nabal the Carmelite.",
+      "literary": "So David went up there, along with his two wives, Ahinoam of Jezreel and Abigail the widow of Nabal of Carmel.",
+      "dynamic": "So David moved up to Hebron with his two wives, Ahinoam of Jezreel and Abigail, the widow of Nabal from Carmel.",
+      "exegetical_note": "Links directly back to 1 Sam 25:42–43 and 30:5, naming David’s two wives who accompanied him out of Ziklag—Ahinoam the Jezreelitess (from Judean Jezreel, Josh 15:56; note Swete LXX [B] confuses the gentilic as Ἰσραηλεῖτις ‘Israelitess’!) and Abigail, still identified honorably as אֵשֶׁת נָבָל הַכַּרְמְלִי (‘wife/widow of Nabal the Carmelite’), reflecting her inherited standing in the southern Judean clan of Caleb."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2SA-02-P1",
+      "is_poetry": false,
+      "analytical": "And his men who [were] with him David brought-up, each man and his household, and they dwelt in [the] cities of Hebron.",
+      "literary": "David also brought up the men who were with him, each one with his household, and they settled in the towns of Hebron.",
+      "dynamic": "David also brought his fighting men along, each with his own household, and they settled in the towns surrounding Hebron.",
+      "exegetical_note": "Fronted object וַאֲנָשָׁיו אֲשֶׁר־עִמּוֹ (‘and his men who were with him’) emphasizes that David’s loyal six-hundred-man band (1 Sam 27:2; 30:9) transitioned intact from Philistine exile into Judean territory. Plural construct בְּעָרֵי חֶבְרוֹן (‘in the towns/satellite villages of Hebron’) denotes the highland town network depending on Hebron as regional center."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2SA-02-P1",
+      "is_poetry": false,
+      "analytical": "And [the] men of Judah came, and they anointed David there as king over [the] house of Judah. And they told David, saying, “[It was the] men of Jabesh-gilead who buried Saul.”",
+      "literary": "Then the men of Judah came, and there they anointed David king over the house of Judah. When they informed David, saying, “It was the men of Jabesh-gilead who buried Saul,”",
+      "dynamic": "Then the men of Judah came to Hebron and anointed David there as king over the house of Judah. When David was told that the men of Jabesh-gilead had given Saul a proper burial,",
+      "exegetical_note": "Records David’s second anointing (וַיִּמְשְׁחוּ, מָשַׁח H4886)—publicly acclaimed by Judah’s elders at Hebron (between Samuel’s private anointing in 1 Sam 16:13 and all Israel’s anointing in 2 Sam 5:3). Immediately transitions to the report of Jabesh-gilead’s courageous rescue and burial of Saul’s remains from Beth-shan (1 Sam 31:11–13), setting up David’s first diplomatic overture across the Jordan. Strictly overrides OSHB ‘forasmuch as’ on עַל (H5921) and ‘asked’ on שָׁאוּל (H7586)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2SA-02-P1",
+      "is_poetry": false,
+      "analytical": "So David sent messengers to [the] men of Jabesh-gilead and said to them, “Blessed [be] you by YHWH, because you have done this steadfast-love [kindness] with your lord, with Saul, and have buried him.",
+      "literary": "David sent messengers to the men of Jabesh-gilead and said to them, “May you be blessed by Yahweh, because you have shown this loyal kindness to your lord, to Saul, and have buried him.",
+      "dynamic": "he sent messengers to the people of Jabesh-gilead with this word: “May Yahweh bless you for showing such loyal kindness to your master Saul by giving him an honorable burial.",
+      "exegetical_note": "WLC paragraph start (2nd of 5 in ch. 2) and opening verse of 4QSamᵃ (4Q51) attestation in ch. 2 (2:5–16). Contains H3068 #3 of 4 in ch. 2 (לַיהוָה, lamed of agent after Qal passive ptc. בְּרֻכִים ‘blessed by Yahweh,’ locked H1288; compare Ruth 2:20; 1 Sam 23:21). Locked lemma חֶסֶד (H2617, ‘steadfast love / loyal kindness’): David commends Jabesh-gilead’s covenant devotion to Saul (who had saved their city from Nahash in 1 Sam 11) with gracious political statesmanship. Note Swete LXX (B) renders אַנְשֵׁי as τοὺς ἡγουμένους (‘the leaders’) and adds τοῦ θεοῦ (‘the mercy of God’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2SA-02-P1",
+      "is_poetry": false,
+      "analytical": "And now, may YHWH do with you steadfast-love and faithfulness; and I also will do with you this good-thing, because you have done this thing.",
+      "literary": "Now may Yahweh show you steadfast love and faithfulness; and I too will repay you with goodness, because you have done this deed.",
+      "dynamic": "Now may Yahweh show you his unfailing love and faithfulness, and I myself will also treat you generously for what you have done.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, 2:5–16). Contains H3068 #4 of 4 in ch. 2 (יְהוָה). Classic covenantal pair חֶסֶד וֶאֱמֶת (‘steadfast love and faithfulness,’ locked H2617 + H571; echoing Exod 34:6 and Gen 24:27, 49) governs jussive יַעַשׂ (‘may [Yahweh] do/show’), echoed by David’s own triple repetition of עָשָׂה (‘do/show’): Yahweh will show חֶסֶד, David will show הַטּוֹבָה הַזֹּאת (‘this good thing / royal favor,’ treaty language for alliance!), because they did הַדָּבָר הַזֶּה (‘this deed’). Note that Swete LXX (B) translates וְגַם here (and in v. 7) as καί γε—the only 2× καί γε appears inside the Old Greek ββ section (2 Sam 1:1–11:1) before its heavy kaige concentration from 11:2 onward."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2SA-02-P1",
+      "is_poetry": false,
+      "analytical": "And now, let your hands be strong, and be sons of valor, for your lord Saul is dead, and also me [the] house of Judah has anointed as king over them.”",
+      "literary": "Now therefore let your hands be strong, and be men of valor; for your lord Saul is dead, and the house of Judah has anointed me king over them.”",
+      "dynamic": "So take courage now and stand strong as men of valor! Your master Saul is dead, and the house of Judah has already anointed me as their king.”",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, 2:5–16). Idiom תֶּחֱזַקְנָה יְדֵיכֶם (‘let your hands be strong,’ jussive of חָזַק H2388) paired with locked בְּנֵי־חַיִל (‘sons/men of valor,’ H2428) offers dignified encouragement while concluding with a pointed political invitation: fronted emphatic object וְגַם־אֹתִי (‘and ME too’) highlights that Judah has already anointed David as Saul’s rightful successor—inviting Transjordanian Jabesh-gilead to align with Hebron rather than Mahanaim. Strictly overrides OSHB ‘forasmuch as’ on עֲלֵיהֶם (H5921)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2SA-02-P2",
+      "is_poetry": false,
+      "analytical": "Now Abner son of Ner, commander of [the] army which [belonged] to Saul, took Ish-bosheth son of Saul and brought-him-across [to] Mahanaim,",
+      "literary": "Meanwhile, Abner son of Ner, commander of Saul’s army, had taken Saul’s son Ish-bosheth and brought him across to Mahanaim,",
+      "dynamic": "Meanwhile, Abner son of Ner, the commander of Saul’s army, had taken Saul’s son Ish-bosheth across the Jordan to Mahanaim.",
+      "exegetical_note": "WLC paragraph start (3rd of 5 in ch. 2) and extant in 4QSamᵃ (4Q51, 2:5–16). Locked military title שַׂר־צָבָא (‘commander of the army,’ H8269 + H6635). NAME & POLEMIC NOTE (אִישׁ בֹּשֶׁת): Saul’s surviving fourth son is called ‘Ish-bosheth’ (‘Man of Shame,’ H378; Swete LXX [B] Ἰεβόσθε in ch. 2, later confused with Μεμφιβόσθε in ch. 3!) throughout 2 Samuel—a pious scribal dysphemism replacing the theophoric element בַּעַל (‘lord/Baal’) in his original historical name אֶשְׁבַּעַל (‘Eshbaal,’ ‘Man of Baal/Lord’), preserved intact in 1 Chr 8:33 and 9:39 (exact parallel to Jerubbaal/Jerubbesheth in 2 Sam 11:21 and Merib-baal/Mephibosheth). Hiphil וַיַּעֲבִרֵהוּ (‘brought him across [the Jordan]’) moves Saul’s rump court safely east of the Philistine-occupied Jezreel valley to Mahanaim in Gilead."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2SA-02-P2",
+      "is_poetry": false,
+      "analytical": "and he made-him-king over Gilead and over the Ashurites and over Jezreel and over Ephraim and over Benjamin and over Israel—all of it.",
+      "literary": "and he made him king over Gilead, over the Ashurites, over Jezreel, over Ephraim, over Benjamin, and over all Israel.",
+      "dynamic": "There he made him king over Gilead, the Ashurites, Jezreel, Ephraim, Benjamin, and indeed over all Israel.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, 2:5–16). GEOGRAPHICAL CRUX (הָאֲשׁוּרִי, H805): MT reads ‘the Ashurites’ (gentilic with definite article), which most historians identify as a slight orthographic variant for ‘the Asherites’ (הָאֲשֵׁרִי, tribe of Asher in western Galilee, cf. Judg 1:32) or ‘the Geshurites’ (הַגְּשׁוּרִי, northeast of Galilee, attested by Syriac and Vulgate; compare Swete LXX [B] Θασειρεί, and Swete’s Ἰσραήλ for MT יִזְרְעֶאל ‘Jezreel’). Notice MT’s alternation between prepositions אֶל (3×, here equivalent to עַל) and עַל (3×, overriding OSHB ‘forasmuch as’) before closing with the sweeping northern claim עַל־יִשְׂרָאֵל כֻּלֹּה (‘over all Israel’—pointing to the sharp political divide with ‘the house of Judah’ in v. 10)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2SA-02-P2",
+      "is_poetry": false,
+      "analytical": "A son of forty years [was] Ish-bosheth son of Saul when he became-king over Israel, and two years he reigned; only [the] house of Judah were after David.",
+      "literary": "Ish-bosheth son of Saul was forty years old when he began to reign over Israel, and he reigned two years. But the house of Judah followed David.",
+      "dynamic": "Saul’s son Ish-bosheth was forty years old when he became king over Israel, and he reigned for two years. The house of Judah, however, remained loyal to David.",
+      "exegetical_note": "WLC paragraph start (4th of 5 in ch. 2) and extant in 4QSamᵃ (4Q51, 2:5–16). Standard royal accession notice (בֶּן־אַרְבָּעִים שָׁנָה ‘forty years old,’ literally ‘a son of forty years’). CHRONOLOGICAL NOTE: Ish-bosheth’s 2-year reign stands immediately beside David’s 7 years and 6 months in Hebron (v. 11; 5:5). Historians commonly explain the five-year gap as the time Abner needed to reconquer the central hill country from Philistine control (1 Sam 31:7) before formally enthroning Ish-bosheth over all the northern territories, or as an interval following Ish-bosheth’s assassination before the northern elders covenanted with David (ch. 5). Restrictive particle אַךְ (‘only/however’) highlights Judah’s solitary allegiance (הָיוּ אַחֲרֵי דָוִד ‘were behind/after David’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2SA-02-P2",
+      "is_poetry": false,
+      "analytical": "And [the] number of the days that David was king in Hebron over [the] house of Judah was seven years and six months.",
+      "literary": "And the length of time that David was king in Hebron over the house of Judah was seven years and six months.",
+      "dynamic": "David reigned in Hebron over the house of Judah for a total of seven years and six months.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, 2:5–16). Matches the summary chronology in 2 Sam 5:5 (seven years and six months in Hebron + thirty-three years in Jerusalem = forty-year reign, rounded to seven years in 1 Kgs 2:11 and 1 Chr 29:27). Idiom מִסְפַּר הַיָּמִים (‘the number of the days’ = ‘length of time’) uses יָמִים in its broad temporal sense."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2SA-02-P3",
+      "is_poetry": false,
+      "analytical": "And Abner son of Ner and [the] servants of Ish-bosheth son of Saul went-out from Mahanaim to Gibeon.",
+      "literary": "Then Abner son of Ner and the servants of Ish-bosheth son of Saul marched out from Mahanaim to Gibeon.",
+      "dynamic": "One day Abner son of Ner marched out from Mahanaim to Gibeon with the troops of Saul’s son Ish-bosheth.",
+      "exegetical_note": "WLC paragraph start (5th of 5 in ch. 2) and extant in 4QSamᵃ (4Q51, 2:5–16). Launches Israel’s tragic civil war narrative (vv. 12–32). Military verb וַיֵּצֵא (‘went out [to campaign]’) paired with directional-he גִּבְעוֹנָה (‘to Gibeon,’ modern el-Jib, a strategic Benjaminite highland town ~6 miles northwest of Jerusalem guarding the border between Benjamin and Judah) shows Abner probing southward from Mahanaim. Here עַבְדֵי (‘servants,’ locked H5650) denotes royal military retainers/troops."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2SA-02-P3",
+      "is_poetry": false,
+      "analytical": "And Joab son of Zeruiah and [the] servants of David went-out and met them by [the] pool of Gibeon together; and they sat-down, these on [one side of] the pool from here, and those on [the other side of] the pool from there.",
+      "literary": "And Joab son of Zeruiah and the servants of David marched out and encountered them at the pool of Gibeon. There they sat down together—one group on this side of the pool, and the other on that side.",
+      "dynamic": "Joab son of Zeruiah marched out with David’s troops and confronted them at the pool of Gibeon. The two forces halted and sat down on opposite sides of the pool.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, 2:5–16). Introduces Joab son of Zeruiah (David’s sister, 1 Chr 2:16; cf. 1 Sam 26:6), who becomes the dominating military figure of David’s reign. Excavations at el-Jib (Gibeon) uncovered a massive Iron Age cylindrical rock-cut water shaft/pool (בְּרֵכַת גִּבְעוֹן, H1295, ~37 feet across) with an interior spiral staircase—an evocative archaeological backdrop for this tense standoff. Swete LXX (B) explicitly adds ἐκ Χεβρών (‘from Hebron’) after ‘went out.’"
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2SA-02-P3",
+      "is_poetry": false,
+      "analytical": "And Abner said to Joab, “Let the young-men arise, please, and compete [play] before us.” And Joab said, “Let them arise.”",
+      "literary": "Then Abner said to Joab, “Let the young men get up and engage in combat before us.” And Joab answered, “Let them get up.”",
+      "dynamic": "Abner called across to Joab, “Let some of the young warriors come forward and engage in hand-to-hand combat before us.” “Let them come forward,” Joab replied.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, 2:5–16). Grim martial euphemism: Piel jussive וִישַׂחֲקוּ (שָׂחַק H7832, literally ‘let them play / sport’; Swete LXX [B] παιξάτωσαν) refers to lethal representative single combat between selected champions—a well-attested ancient Near Eastern and Mediterranean custom intended either to decide a standoff without full tribal bloodshed or to open battle (compare David and Goliath in 1 Sam 17:8–9). Notice that Abner’s proposal here becomes the exact provocation Joab later blames in v. 27."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2SA-02-P3",
+      "is_poetry": false,
+      "analytical": "So they arose and crossed-over by number: twelve for Benjamin and for Ish-bosheth son of Saul, and twelve from [the] servants of David.",
+      "literary": "So they stood up and stepped forward by count: twelve for Benjamin and Ish-bosheth son of Saul, and twelve from the servants of David.",
+      "dynamic": "So twelve men stepped forward for Benjamin and Saul’s son Ish-bosheth, and twelve men from David’s troops went out to meet them.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, 2:5–16). Verb וַיַּעַבְרוּ בְמִסְפָּר (‘passed forward by count/number’) evokes formal military muster (compare Jer 33:13). Pairing exactly twelve Benjaminites (Saul’s own tribe) against twelve Judean champions gives the contest symbolic weight, foreshadowing the broader struggle over the twelve tribes."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2SA-02-P3",
+      "is_poetry": false,
+      "analytical": "And each man seized [the] head of his opponent, and his sword [was] in [the] side of his opponent, and they fell together; therefore that place was called Helkath-hazzurim, which [is] in Gibeon.",
+      "literary": "And each man grasped his opponent by the head and thrust his sword into his opponent’s side, so that they fell down together. Therefore that place was named Helkath-hazzurim, which is in Gibeon.",
+      "dynamic": "Each man grabbed his opponent by the head and drove his sword into the other’s side, so all twenty-four fell dead together. That is why the place in Gibeon became known as Helkath-hazzurim.",
+      "exegetical_note": "Final verse of the first 4QSamᵃ (4Q51) segment in ch. 2 (2:5–16). Vivid verbless clause וְחַרְבּוֹ בְּצַד רֵעֵהוּ (‘and his sword [plunged] into the side of his companion/opponent,’ רֵעַ H7453—a poignant term meaning ‘fellow/neighbor,’ underscoring the horror of Israelites slaughtering one another!) captures the simultaneous mutual slaughter. PLACE-NAME ETYMOLOGY (חֶלְקַת הַצֻּרִים, H2521): Transliterated ‘Helkath-hazzurim,’ meaning ‘Field of Flint-Blades/Knives’ (from צוּר II ‘flint knife,’ Exod 4:25; Josh 5:2) or ‘Field of Sides/Flanks’ (emending to הַצְּדָדִים) or ‘Field of Rocks’; Swete LXX (B) renders Μερὶς τῶν ἐπιβούλων (‘Portion of the Plotters/Adversaries,’ reading צָרִים). Impersonal 3ms active וַיִּקְרָא functions idiomatically as passive (‘it was called’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2SA-02-P3",
+      "is_poetry": false,
+      "analytical": "And the battle was exceedingly fierce on that day, and Abner and [the] men of Israel were defeated before [the] servants of David.",
+      "literary": "And the battle was very fierce that day, and Abner and the men of Israel were routed before the servants of David.",
+      "dynamic": "A ferocious battle broke out that day, and Abner and the men of Israel were defeated by David’s troops.",
+      "exegetical_note": "With the representative duel ending in a bloody stalemate, full battle erupts: feminine adjective קָשָׁה עַד־מְאֹד (‘hard/fierce to the utmost,’ Swete LXX [B] σκληρὸς ὥστε λίαν) pairs with standard Niphal battle-rout verb וַיִּנָּגֶף (נָגַף H5062, ‘was struck down / routed,’ singular verb agreeing with the first subject Abner before compound ‘and the men of Israel’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2SA-02-P3",
+      "is_poetry": false,
+      "analytical": "Now [the] three sons of Zeruiah were there: Joab and Abishai and Asahel; and Asahel [was] swift in his feet like one of the gazelles which [are] in the field.",
+      "literary": "Now the three sons of Zeruiah were there: Joab, Abishai, and Asahel. And Asahel was as swift of foot as a wild gazelle in the open field.",
+      "dynamic": "The three sons of Zeruiah—Joab, Abishai, and Asahel—were all there. Asahel was as swift on his feet as a wild gazelle running across the open countryside.",
+      "exegetical_note": "Introduces the three formidable nephews of David through his sister Zeruiah (1 Chr 2:16)—always identified by matronymic rather than their unnamed father (though his tomb in Bethlehem is noted in v. 32). Simile קַל בְּרַגְלָיו כְּאַחַד הַצְּבָיִם (‘light/swift in his feet like one of the gazelles,’ H7031 + H6643; Swete LXX [B] ὡσεὶ μία δορκάς) poignantly echoes the fallen gazelle imagery of David’s lament (הַצְּבִי, 1:19)—foreshadowing Asahel’s imminent fate."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2SA-02-P3",
+      "is_poetry": false,
+      "analytical": "And Asahel pursued after Abner, and he did not turn to go to the right or to the left from after Abner.",
+      "literary": "Asahel pursued Abner relentlessly, turning neither to the right nor to the left from following after Abner.",
+      "dynamic": "Asahel chased straight after Abner, refusing to veer to the right or to the left as he hunted him down.",
+      "exegetical_note": "Classic Hebrew merism of single-minded persistence—וְלֹא־נָטָה לָלֶכֶת עַל־הַיָּמִין וְעַל־הַשְּׂמֹאול (‘did not turn aside to go to the right or to the left,’ compare Deut 5:32; 1 Sam 6:12; overriding OSHB ‘forasmuch as’ on both occurrences of עַל H5921). Asahel’s ambitious tunnel vision—seeking the ultimate trophy of killing the opposing general—blinds him to veteran Abner’s deadly danger."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2SA-02-P3",
+      "is_poetry": false,
+      "analytical": "Then Abner turned behind him and said, “[Is] this you, Asahel?” And he said, “I [am].”",
+      "literary": "Then Abner looked back behind him and asked, “Is that you, Asahel?” And he answered, “It is I.”",
+      "dynamic": "Abner glanced over his shoulder and called out, “Is that you, Asahel?” “Yes, it is!” Asahel answered.",
+      "exegetical_note": "Interrogative phrase הַאַתָּה זֶה עֲשָׂהאֵל (combining interrogative הֲ, 2ms pronoun אַתָּה, and enclitic demonstrative זֶה, literally ‘Is this really you, Asahel?’—exact syntax of Isaac’s question in Gen 27:21, 24!) receives the crisp one-word reply אָנֹכִי (‘I [am]’). The exchange reveals that Abner and Zeruiah’s sons knew one another personally from Saul’s earlier campaigns."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2SA-02-P3",
+      "is_poetry": false,
+      "analytical": "And Abner said to him, “Turn-aside for yourself to your right or to your left, and seize for yourself one of the young-men and take for yourself his armor.” Yet Asahel was not willing to turn-aside from after him.",
+      "literary": "So Abner said to him, “Turn aside to your right or to your left, catch one of the young warriors, and take his armor for yourself.” But Asahel refused to turn aside from pursuing him.",
+      "dynamic": "Abner urged him, “Turn off to your right or left, capture one of the young soldiers, and claim his armor as your prize!” But Asahel refused to break off his pursuit.",
+      "exegetical_note": "Three ethical datives (לְךָ 3×: ‘turn for yourself … seize for yourself … take for yourself’) convey Abner’s urgent, almost paternal attempt to spare the young runner while offering him a realistic battlefield trophy: חֲלִצָתוֹ (‘his stripped battle-gear/armor,’ H2488, occurring elsewhere only at Judg 14:19; Swete LXX [B] τὴν πανοπλίαν αὐτοῦ ‘his full armor’). Strictly overrides OSHB ‘forasmuch as’ on עַל (2×) and ‘desire’ on אוֹ (H176 ‘or’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2SA-02-P3",
+      "is_poetry": false,
+      "analytical": "And Abner spoke again yet more to Asahel, “Turn-aside for yourself from after me! Why should I strike you to-the-ground? And how then could I lift my face to Joab your brother?”",
+      "literary": "Once more Abner warned Asahel, “Turn aside from following me! Why should I strike you to the ground? How then could I ever face your brother Joab?”",
+      "dynamic": "Abner warned Asahel a second time: “Stop chasing me! Why force me to strike you down to the ground? How could I ever look your brother Joab in the face again?”",
+      "exegetical_note": "Abner’s final plea exposes the tragic foresight of ancient Israelite blood-vengeance law (Num 35:19–27): killing Joab’s younger brother—even in lawful combat—would ignite an implacable blood feud with Israel’s fiercest commander (fulfilled fatally at Hebron’s gate in 3:27!). Idiom אֶשָּׂא פָנַי אֶל (‘lift up my face toward’ = ‘look in the face without shame/fear,’ compare Gen 4:7; Job 11:15). Note Swete LXX (B) omits ‘your brother’ at the end of v. 22 and attaches a confused plus at the start of v. 23."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2SA-02-P3",
+      "is_poetry": false,
+      "analytical": "Yet he refused to turn-aside. So Abner struck him with [the] butt-end of the spear into the abdomen, and the spear came-out from behind him, and he fell there and died in-his-place. And it happened [that] everyone who came to the place where Asahel had fallen and died stood-still.",
+      "literary": "But he refused to turn aside. Therefore Abner struck him in the belly with the butt end of his spear, so that the spear came out behind him; and he fell there and died on the spot. And all who came to the place where Asahel had fallen and died stood still.",
+      "dynamic": "Still Asahel refused to turn back. So Abner thrust the butt end of his spear backward into Asahel’s stomach, and the shaft came clean out through his back. He collapsed and died right on the spot, and everyone who reached the place where Asahel lay dead came to a halt.",
+      "exegetical_note": "MASORETIC KETIV/QERE (#1 of 1 in ch. 2): Ketiv תחתו (defective spelling of preposition תַּחַת + 3ms suffix) vs. Qere תַּחְתָּיו (plene plural-form preposition ‘in his place / right on the spot,’ H8478; compare 2 Sam 3:12; 16:8). Primary tiers strictly follow the Masoretic Qere. Tactical detail בְּאַחֲרֵי הַחֲנִית (‘with the rear/butt end of the spear,’ probably fitted with a pointed bronze counterweight spike used to plant spears upright in the ground, cf. 1 Sam 26:7) struck Asahel in הַחֹמֶשׁ (‘the belly / abdomen / fifth rib,’ H2570; Swete LXX [B] τὴν ψόαν ‘the loin/groin’)—the EXACT anatomical target by which Joab will later assassinate both Abner (3:27) and Amasa (20:10)! Note Swete LXX (B) opens v. 23 with a small doublet (‘And where are these things? Turn back to Joab your brother’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "2SA-02-P3",
+      "is_poetry": false,
+      "analytical": "But Joab and Abishai pursued after Abner; and the sun went-down as they came to [the] hill of Ammah, which [is] before [the] face of Giah [on the] way of [the] wilderness of Gibeon.",
+      "literary": "But Joab and Abishai pursued Abner. As the sun was going down, they reached the hill of Ammah, which faces Giah along the road toward the wilderness of Gibeon.",
+      "dynamic": "Joab and Abishai, however, kept chasing Abner. Just as the sun was setting, they reached the hill of Ammah, across from Giah on the road leading toward the wilderness of Gibeon.",
+      "exegetical_note": "While passing soldiers freeze in shock over Asahel’s body (v. 23), his two older brothers press the pursuit relentlessly until sunset (circumstantial clause וְהַשֶּׁמֶשׁ בָּאָה ‘as the sun was setting,’ בּוֹא H935 ‘go in/set’). Toponyms גִּבְעַת אַמָּה (‘hill of Ammah,’ H522) and גִיחַ (‘Giah,’ H1520, meaning ‘gushing spring’; Swete LXX [B] Γαί) occur only here in the OT, marking the rugged eastern descent from Gibeon toward the Jordan valley."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "2SA-02-P3",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Benjamin gathered-themselves-together behind Abner and became one tight-band, and they stood upon [the] top of a single hill.",
+      "literary": "There the Benjaminites rallied behind Abner, forming a single compact band, and took their stand on the crest of a hill.",
+      "dynamic": "There the men of Benjamin rallied behind Abner, closing ranks into a single tight unit, and took their stand on the crest of a hill.",
+      "exegetical_note": "Resumes 4QSamᵃ (4Q51) attestation across 2:25–27! Rare noun אֲגֻדָּה (H92, occurring only 4× in the OT: ‘bunch of hyssop’ Exod 12:22, ‘straps/yoke-bands’ Isa 58:6, ‘cosmic vault’ Amos 9:6, and here military ‘tightly bound band/phalanx’; Swete LXX [B] εἰς συνάντησιν μίαν ‘into one gathering/encounter’) depicts the scattered Benjaminites regrouping on defensible high ground (עַל רֹאשׁ־גִּבְעָה אֶחָת, overriding OSHB ‘forasmuch as’ on עַל and ‘Rôsh’ on רֹאשׁ)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "2SA-02-P3",
+      "is_poetry": false,
+      "analytical": "Then Abner called to Joab and said, “Forever shall [the] sword devour? Do you not know that bitterness will be in the end? And until when will you not say to the people to turn-back from after their brothers?”",
+      "literary": "Then Abner called out to Joab and said, “Will the sword devour forever? Do you not know that the end will be bitter? How long before you order the troops to turn back from pursuing their brothers?”",
+      "dynamic": "Abner shouted down to Joab, “Must the sword keep devouring forever? Do you not realize this will only end in bitter tragedy? How long before you order your men to stop hunting down their own kinsmen?”",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, 2:25–27). Abner’s gripping rhetorical triad—(1) personified metaphor הֲלָנֶצַח תֹּאכַל חֶרֶב (‘Shall the sword devour forever?’, אָכַל H398 + נֶצַח H5331; compare 2 Sam 11:25; Jer 2:30; note Swete LXX [B] renders לָנֶצַח as εἰς νῖκος ‘to victory/utterly’), (2) feminine adjective מָרָה (‘bitterness/bitter trouble,’ H4751) in the aftermath (בָּאַחֲרוֹנָה), and (3) poignant appeal to kinship (אֲחֵיהֶם ‘their brothers’; Swete LXX τῶν ἀδελφῶν ἡμῶν ‘our brothers’)—exposes the tragedy of Israelite civil war. Strictly overrides OSHB ‘kinsman’ on לָעָם (H5971 ‘to the people/troops’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "2SA-02-P3",
+      "is_poetry": false,
+      "analytical": "And Joab said, “[As] God lives, surely if you had not spoken, surely then from the morning the people would have gone-up, each man from after his brother!”",
+      "literary": "And Joab answered, “As God lives, if you had not spoken, surely the people would not have withdrawn from pursuing their brothers until morning!”",
+      "dynamic": "Joab shouted back, “As God lives, if you had not spoken, my men would not have stopped pursuing their kinsmen until morning!”",
+      "exegetical_note": "Final verse of the second 4QSamᵃ (4Q51) segment in ch. 2 (2:25–27). Contains the SOLE occurrence of H430 (הָאֱלֹהִים ‘God’) in ch. 2 (note Swete LXX [B] reads Ζῇ Κύριος ‘As the Lord lives’). FAMOUS SYNTACTIC AMBIGUITY: Joab’s counterfactual oath כִּי לוּלֵא דִּבַּרְתָּ כִּי אָז מֵהַבֹּקֶר נַעֲלָה הָעָם (literally ‘if you had not spoken, then by/from morning the people would have withdrawn’) permits two diametrically opposite readings depending on which speech of Abner Joab means: (1) ‘if you had not challenged us this morning [v. 14], the troops would have gone home peacefully from the very start of the morning’ (reflecting literal מֵהַבֹּקֶר ‘from the morning’ in OAV); or (2) ‘if you had not spoken just now [to ask for a truce, v. 26], my men would not have broken off pursuit until morning’ (taking Niphal נַעֲלָה + מֵהַבֹּקֶר idiomatically as ‘withdrawn only by morning,’ reflected in OLV/ODV). Both senses underscore Joab’s icy defiance."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "2SA-02-P3",
+      "is_poetry": false,
+      "analytical": "So Joab blew with the ram’s-horn [shofar], and all the people halted, and they did not pursue again after Israel, nor did they continue any longer to fight.",
+      "literary": "So Joab blew the ram’s horn, and all the troops came to a halt; they pursued Israel no further, nor did they continue fighting.",
+      "dynamic": "Then Joab sounded the ram’s horn, and all his troops stopped immediately; they broke off the chase after Israel and fought no more.",
+      "exegetical_note": "Locked instrument term שׁוֹפָר (H7782, ‘ram’s horn’—blown to signal military halt, compare 2 Sam 18:16; 20:22). Note that Swete LXX (B) translates שׁוֹפָר here (and in 6:15) as σάλπιγγι (‘trumpet’), contrasting with its kaige rendering κερατίνη (‘horn-trumpet’) in 2 Sam 15:10; 18:16; 20:1, 22. Strictly overrides OSHB ‘kinsman’ on הָעָם (H5971)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "2SA-02-P3",
+      "is_poetry": false,
+      "analytical": "And Abner and his men marched through the Arabah all that night, and they crossed the Jordan and walked [through] all the Bithron and came [to] Mahanaim.",
+      "literary": "Abner and his men marched through the Arabah all that night; they crossed the Jordan, marched through all the Bithron, and arrived at Mahanaim.",
+      "dynamic": "Abner and his men marched all through that night down the Jordan rift valley, crossed the Jordan River, traveled through the entire gorge of Bithron, and made it back to Mahanaim.",
+      "exegetical_note": "Resumes 4QSamᵃ (4Q51) attestation across 2:29–32! Traces Abner’s grueling nocturnal retreat east across the Jordan rift valley (הָעֲרָבָה, H6160; Swete LXX [B] curiously renders εἰς δυσμάς ‘toward the west’ by confusion with עֶרֶב ‘evening/west’!) and up through the hapax geographical district הַבִּתְרוֹן (‘the Bithron,’ H1338, from בָּתַר ‘cut in two’ = ‘the Cleft/Ravine,’ probably Wadi Ajlun or a steep Transjordanian gorge ascending toward Mahanaim; Swete LXX paraphrases ὅλην τὴν παρατείνουσαν ‘the whole adjacent region’ and translates Mahanaim as ‘the camp’)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "2SA-02-P3",
+      "is_poetry": false,
+      "analytical": "And Joab returned from after Abner and gathered all the people; and there were missing from [the] servants of David nineteen men besides Asahel.",
+      "literary": "When Joab turned back from pursuing Abner and assembled all the troops, nineteen of David’s servants were missing, in addition to Asahel.",
+      "dynamic": "When Joab broke off his pursuit of Abner and mustered all his men, they found that nineteen of David’s soldiers were missing, in addition to Asahel.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, 2:29–32). Niphal wayyiqtol וַיִּפָּקְדוּ (פָּקַד H6485, ‘were found missing at muster,’ compare Num 31:49; 1 Sam 25:7). Notice MT splits the proper name עֲשָׂה־אֵל across two tokens (H6214 + H410, literally ‘God has made’; never confuse the theophoric element אֵל here with standalone divine titles!). TEXTUAL NOTE: Swete LXX (B) omits ‘and Asahel’ at the end of v. 30 and erroneously attaches καὶ Ἀσαήλ to the opening of v. 31, creating an impossible reading where the dead Asahel helps strike down Benjaminites!"
+    },
+    {
+      "verse": 31,
+      "pericope_id": "2SA-02-P3",
+      "is_poetry": false,
+      "analytical": "But [the] servants of David had struck-down from Benjamin and among [the] men of Abner three hundred and sixty men [who] died.",
+      "literary": "But the servants of David had struck down three hundred and sixty men from Benjamin and from Abner’s forces, and all of them died.",
+      "dynamic": "David’s troops, however, had struck down three hundred and sixty men from Benjamin and Abner’s forces.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, 2:29–32). Starkly lopsided casualty ratio—20 dead for Judah (v. 30) versus 360 for Benjamin and Abner’s ranks—demonstrates the seasoned combat superiority of David’s veteran band over Ish-bosheth’s levies, previewing the prolonged decline of Saul’s house summarized in 3:1. Note the slightly paratactic Hebrew ending שְׁלֹשׁ־מֵאוֹת וְשִׁשִּׁים אִישׁ מֵתוּ (‘three hundred and sixty men died’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "2SA-02-P3",
+      "is_poetry": false,
+      "analytical": "And they took-up Asahel and buried him in [the] tomb of his father, which [was in] Bethlehem; and Joab and his men walked all the night, and it dawned for them at Hebron.",
+      "literary": "Then they carried Asahel and buried him in his father’s tomb, which was in Bethlehem. And Joab and his men marched all night long, and day broke upon them at Hebron.",
+      "dynamic": "They carried Asahel’s body to Bethlehem and buried him in his father’s tomb. Then Joab and his men marched all through the night and arrived in Hebron at daybreak.",
+      "exegetical_note": "Final verse of 4QSamᵃ (4Q51) attestation in ch. 2 (2:29–32). Honors Asahel with ancestral burial in his father’s tomb (בְּקֶבֶר אָבִיו, H6913 ‘tomb/burial place,’ strictly distinct from Sheol) at Bethlehem (David’s and Zeruiah’s native town, ~10 miles south of Gibeon and ~15 miles north of Hebron). Impersonal Qal wayyiqtol וַיֵּאֹר לָהֶם (אוֹר H215, ‘and it grew light / dawned for them’; Swete LXX [B] διέφαυσεν αὐτοῖς) closes the bloody day-and-night campaign with somber dawn over Hebron."
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 7,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-07-P1",
+      "title": "Cry for Rescue and Oath of Innocence",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "PSA-07-P2",
+      "title": "Summons to the Righteous Judge of the Nations",
+      "start_verse": 7,
+      "end_verse": 12
+    },
+    {
+      "id": "PSA-07-P3",
+      "title": "The Wicked Self-Destruct; Thanksgiving to Yahweh Most High",
+      "start_verse": 13,
+      "end_verse": 18
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-07-P1",
+      "is_poetry": false,
+      "analytical": "A Shiggaion of David, which he sang to YHWH concerning [the] words [affair] of Cush, a Benjaminite.",
+      "literary": "A Shiggaion of David, sung to Yahweh concerning the words of Cush the Benjaminite.",
+      "dynamic": "A Shiggaion of David, which he sang to Yahweh regarding the matter of Cush, a Benjaminite.",
+      "exegetical_note": "Masoretic paragraph start; MT 7:1 [EV heading] (MT 7:2–18 = EV 7:1–17; Swete LXX 7:1–18 matches MT 1:1). Psalm 7 contains 8 occurrences of יְהוָה (including 1 inside this standalone prose superscription—the first of 4 Psalm headings containing the Tetragrammaton, alongside 18:1, 36:1, and 102:1—plus vv. 2, 4, 7, 9 [2×], 18 [2×]) and 1 occurrence of סֶלָה (v. 6). Rare musical/poetic term שִׁגָּיוֹן (‘Shiggaion,’ H7692) appears only twice in the OT (here and plural שִׁגְיֹנוֹת in Hab 3:1; Swete LXX ψαλμός), frequently connected to Akkadian šigû (‘lamentation psalm’) or Hebrew שָׁגָה (‘reel, wander’), suggesting passionate, shifting rhythm. Cush the Benjaminite (כּוּשׁ בֶּן־יְמִינִי, H3568 + H1145; LXX Χουσεὶ υἱοῦ Ἰεμενεί) is unmentioned in Samuel–Kings—either an otherwise unrecorded Saulide opponent who slandered David (עַל־דִּבְרֵי, ‘concerning the words/affair of’) or a cryptic designation for Saul or Shimei (cf. 1 Sam 24; 26; 2 Sam 16:5–13)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-07-P1",
+      "is_poetry": true,
+      "analytical": "YHWH my God, in you I have taken-refuge;\nsave me from all my pursuers and deliver me,",
+      "literary": "Yahweh my God, I seek my refuge in you;\nsave me from every pursuer and set me free,",
+      "dynamic": "Yahweh my God, I take refuge in you;\nsave me from all who are hunting me down, and rescue me,",
+      "exegetical_note": "MT 7:2 [EV 7:1]. Opens with intimate covenant address יְהוָה אֱלֹהַי (‘Yahweh my God,’ H3068 + H430, recurring at v. 4) and Qal qatal חָסִיתִי (‘I have taken refuge,’ חָסָה H2620; Swete LXX ἤλπισα, ‘I have hoped’). Paired Hiphil imperatives הוֹשִׁיעֵנִי (‘save me,’ H3467) and הַצִּילֵנִי (‘deliver/snatch me away,’ נָצַל H5337) seek sanctuary protection from רֹדְפַי (‘those pursuing me,’ רָדַף H7291)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-07-P1",
+      "is_poetry": true,
+      "analytical": "lest he tear like a lion my soul,\nripping-apart while there-is-no deliverer.",
+      "literary": "lest like a lion he shred my soul,\nripping me apart with no deliverer near.",
+      "dynamic": "or else he will maul me like a lion,\ntearing my life to shreds with no one around to save me.",
+      "exegetical_note": "MT 7:3 [EV 7:2]. Shifts from plural pursuers (v. 2) to a singular chief adversary (יִטְרֹף, Qal yiqtol 3ms of טָרַף, H2963, ‘tear prey, maul’), imaged as a predatory lion (כְּאַרְיֵה, H738). Qal active participle פֹּרֵק (פָּרַק, H6561, ‘tear apart, rip away,’ 10× OT, 2× Psalms) intensifies the helpless plight alongside וְאֵין מַצִּיל (‘and there is no deliverer,’ Hiphil ptc נָצַל H5337). Swete LXX reads פֹּרֵק in its Aramaic sense ‘redeemer/deliverer’: μὴ ὄντος λυτρουμένου μηδὲ σώζοντος (‘there being neither one who redeems nor one who saves’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-07-P1",
+      "is_poetry": true,
+      "analytical": "YHWH my God, if I have done this,\nif there is injustice in my palms,",
+      "literary": "Yahweh my God, if such a deed is mine,\nif injustice clings to my open palms,",
+      "dynamic": "Yahweh my God, if I am guilty of what they claim,\nif my hands are stained with injustice,",
+      "exegetical_note": "MT 7:4 [EV 7:3]. Launches a formal forensic oath of self-imprecation (vv. 4–6; cf. Job 31; 1 Sam 24:12), repeating יְהוָה אֱלֹהַי (H3068 + H430). Feminine demonstrative זֹאת (‘this’) refers to the unspecified slanderous accusation leveled against David, while עָוֶל בְּכַפָּי (‘injustice/wrongdoing in my palms,’ H5766 + H3709; Swete LXX ἀδικία ἐν χερσίν μου) recalls David’s protestation to Saul in 1 Sam 24:12."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-07-P1",
+      "is_poetry": true,
+      "analytical": "if I have repaid the-one-at-peace-with-me [with] evil,\nand [if] I have plundered [stripped] my adversary without-cause,",
+      "literary": "if I have repaid my ally with evil,\nor plundered my foe without cause,",
+      "dynamic": "if I have repaid a trusted friend with harm,\nor robbed an enemy without reason,",
+      "exegetical_note": "MT 7:5 [EV 7:4]. Noted syntactic and lexical crux in colon 2. Colon 1 continues the conditional oath: אִם־גָּמַלְתִּי שׁוֹלְמִי רָע (‘if I have repaid the one at peace with me with evil,’ גָּמַל H1580 + Qal ptc of שָׁלֵם H7999, ‘my ally’). In colon 2, wayyiqtol with paragogic -â וָאֲחַלְּצָה (Piel of BDB חָלַץ I, H2502) admits three principal construals: (1) continuing the negative oath using the sense ‘draw off, strip, plunder’ (matching Syriac/Aramaic usage): ‘or plundered my foe without cause (רֵיקָם, H7387)’—adopted in the primary tiers; (2) a parenthetical adversative concession using the standard Hebrew Piel sense ‘deliver, rescue’ (as in 6:5): ‘when instead I rescued the one who was my foe without cause’ (evoking David sparing Saul in 1 Sam 24 and 26); and (3) Swete LXX taking colon 2 as the start of the curse apodosis: ἀποπέσοιμι ἄρα ἀπὸ τῶν ἐχθρῶν μου κενός (‘then let me fall away empty from my enemies’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-07-P1",
+      "is_poetry": true,
+      "analytical": "let [the] enemy pursue my soul and overtake [it],\nand trample to the earth my life,\nand lay my glory in the dust.\nSelah",
+      "literary": "then let an enemy hunt down my soul and seize it,\ncrush my life down into the earth,\nand cast my glory low into the dust.\nSelah",
+      "dynamic": "then let an enemy hunt me down and catch me,\ntrample my life into the dirt,\nand leave my honor buried in the dust.\nSelah",
+      "exegetical_note": "MT 7:6 [EV 7:5]. Apodosis of the self-imprecatory oath (vv. 4–5). Opening verb יִרַדֹּף (רָדַף, H7291) displays an extraordinary Masoretic hybrid pointing fusing Qal יִרְדֹּף and intensive Piel יְרַדֵּף (‘pursue relentlessly’). Three parallel synonyms for the psalmist’s whole personal existence—נַפְשִׁי (‘my soul/life’), חַיָּי (‘my life,’ H2416), and כְבוֹדִי (‘my glory/honor/inner self,’ H3519)—are surrendered to pursuit, overtaking (Hiphil jussive וְיַשֵּׂג, נָשַׂג H5381), trampling (רָמַס, H7429), and burial in the dust (Hiphil jussive יַשְׁכֵּן, שָׁכַן H7931, ‘cause to dwell/settle’). Sole occurrence of סֶלָה (H5542; Swete LXX διάψαλμα) in Psalm 7; WLC marks two paseq dividers here."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-07-P2",
+      "is_poetry": true,
+      "analytical": "Arise, YHWH, in your anger!\nLift-yourself-up against [the] outbursts-of-fury of my adversaries,\nand awake for me; judgment you have commanded.",
+      "literary": "Rise, Yahweh, in your anger!\nLift yourself against the raging outbursts of my foes;\nstir awake on my behalf; you have decreed judgment.",
+      "dynamic": "Rise up, Yahweh, in your righteous anger!\nStand up against the raging fury of my enemies;\nawake on my behalf—you have already decreed justice.",
+      "exegetical_note": "MT 7:7 [EV 7:6]. Stanza 2 summons Yahweh to convene the heavenly court, opening with קוּמָה יְהוָה (echoing 3:8 and Num 10:35; followed by a WLC paseq). Niphal imperative הִנָּשֵׂא (נָשָׂא, H5375, ‘lift yourself up’) confronts עַבְרוֹת צוֹרְרָי (‘outbursts of fury of my foes,’ עֶבְרָה H5678; Swete LXX reads ἐν τοῖς πέρασι, ‘in the borders/ends,’ from consonantal עֵבֶר). Lengthened Qal imperative וְעוּרָה (עוּר, H5782, ‘rouse yourself, awake’) appeals to מִשְׁפָּט צִוִּיתָ (‘judgment you have commanded/ordained,’ H4941 + H6680; LXX adds vocative Κύριε ὁ θεός μου)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-07-P2",
+      "is_poetry": true,
+      "analytical": "And let [the] assembly of peoples surround you,\nand over it to the height return!",
+      "literary": "Let a congregation of peoples encircle you;\nabove them return to the heights.",
+      "dynamic": "Let all the assembled nations gather around you,\nand take your place high above them on your throne.",
+      "exegetical_note": "MT 7:8 [EV 7:7]. Expands David’s personal trial into a cosmic assize: עֲדַת לְאֻמִּים (‘the assembly of peoples,’ H5712 + H3816) encircles the divine Judge (Poel jussive תְּסוֹבְבֶךָּ, סָבַב H5437). Lengthened Qal imperative שׁוּבָה (‘return!’ שׁוּב H7725; Swete LXX ἐπίστρεψον) bids Yahweh return above the assembly (עָלֶיהָ, feminine agreeing with עֵדָה) to לַמָּרוֹם (‘the height,’ H4791, his transcendent judicial throne; some modern readers compare שְׁבָה ‘sit enthroned’ from יָשַׁב, though MT and LXX both firmly preserve שׁוּבָה)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-07-P2",
+      "is_poetry": true,
+      "analytical": "YHWH judges peoples;\njudge [vindicate] me, YHWH, according-to my righteousness and according-to my integrity [that is] upon me.",
+      "literary": "Yahweh renders judgment for the peoples;\nvindicate me, Yahweh, by my righteousness, by the integrity within me.",
+      "dynamic": "Yahweh judges all the peoples of the earth;\nclear my name, Yahweh, by my righteousness and integrity.",
+      "exegetical_note": "MT 7:9 [EV 7:8]. Contains 2 occurrences of יְהוָה (H3068) paired with twin forensic verbs: Qal yiqtol יָדִין (דִּין, H1777, ‘executes justice for / judges’ the nations) and Qal imperative שָׁפְטֵנִי (שָׁפַט, H8199, ‘judge, vindicate me’). The claim כְּצִדְקִי וּכְתֻמִּי עָלָי (‘according to my righteousness and my integrity that is upon/within me,’ צֶדֶק H6664 + תֹּם H8537; Swete LXX κατὰ τὴν ἀκακίαν μου) asserts innocence regarding the specific false charge of vv. 4–5 rather than sinless perfection."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-07-P2",
+      "is_poetry": true,
+      "analytical": "Please let [the] evil of [the] wicked come-to-an-end,\nand establish [the] righteous-one,\nfor [the] one-testing hearts and kidneys [inmost-parts] [is] a righteous God.",
+      "literary": "Bring wicked harm to its close,\nand anchor the righteous securely,\nyou righteous God who probes heart and inmost depths.",
+      "dynamic": "Put an end to the wickedness of evil people,\nand make the righteous stand secure,\nfor you, the righteous God, examine hearts and deepest motives.",
+      "exegetical_note": "MT 7:10 [EV 7:9]. Qal jussive יִגְמָר־נָא (גָּמַר, H1584, ‘come to an end, cease’) belongs to a verb occurring 5 times in the OT—all 5 exclusively in Psalms (7:10; 12:2; 57:3; 77:9; 138:8). Polel yiqtol וּתְכוֹנֵן (כּוּן, H3559) pleads for God to ‘establish firmly’ the righteous. Colon 3 grounds judicial fairness in divine omniscience: Qal active participle בֹּחֵן (בָּחַן, H974, ‘assay, test, scrutinize,’ as metal is tested in fire) probes both לִבּוֹת (‘hearts,’ seat of mind and will) and כְּלָיוֹת (‘kidneys,’ H3629, Hebrew anatomical seat of deepest affections and hidden motives; Swete LXX καρδίας καὶ νεφρούς; cf. Jer 11:20; 17:10). WLC marks a paseq divider in v. 10; notably, Swete LXX omits צַדִּיק at the end of v. 10 and transfers it as δικαία to the opening of v. 11."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-07-P2",
+      "is_poetry": true,
+      "analytical": "My shield [is] upon [rests-with] God,\nwho-saves [the] upright of heart.",
+      "literary": "My shield rests on God alone,\nwho rescues hearts that are upright.",
+      "dynamic": "God himself is my shield and defense,\nthe one who rescues all whose hearts are upright.",
+      "exegetical_note": "MT 7:11 [EV 7:10]. Unusual idiom מָגִנִּי עַל־אֱלֹהִים (‘my shield is upon God,’ מָגֵן H4043, cf. 3:4) conveys that God carries and bears the psalmist’s defense (compare Ps 62:8 עַל־אֱלֹהִים יִשְׁעִי, ‘my salvation rests upon God’). Swete LXX connects final צַדִּיק from v. 10 to open v. 11: δικαία ἡ βοήθειά μου παρὰ τοῦ θεοῦ (‘Righteous is my help from God’). Hiphil participle מוֹשִׁיעַ (‘savior/deliverer,’ H3467) describes God’s enduring character toward יִשְׁרֵי־לֵב (‘the upright of heart,’ יָשָׁר H3477 + לֵב H3820)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-07-P2",
+      "is_poetry": true,
+      "analytical": "God [is] a righteous judge,\nand a God expressing-indignation every day.",
+      "literary": "A righteous judge is God,\na God filled with indignation day by day.",
+      "dynamic": "God is a just and righteous judge,\na God who feels holy indignation against evil every day.",
+      "exegetical_note": "MT 7:12 [EV 7:11]. Pairs אֱלֹהִים (‘God,’ H430) with אֵל (‘God,’ H410) and Qal active participle זֹעֵם (זָעַם, H2194, 12× OT, sole Psalter occurrence, ‘be indignant, denounce in wrath’). Strikingly, Swete LXX reads consonantal אֵל as negative particle אַל (‘not’) and adds attributes of forbearance: ὁ θεὸς κριτὴς δίκαιος καὶ ἰσχυρὸς καὶ μακρόθυμος, μὴ ὀργὴν ἐπάγων καθ᾽ ἑκάστην ἡμέραν (‘God is a righteous judge, strong and patient, not bringing wrath upon every day’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-07-P3",
+      "is_poetry": true,
+      "analytical": "If he does not turn-back, his sword he sharpens;\nhis bow he has trodden [bent] and readied it.",
+      "literary": "Should a foe refuse to turn back, he whets his sword;\nhe draws his bow and sets it ready.",
+      "dynamic": "If the wicked refuse to repent, God sharpens his sword;\nhe has already bent his bow and aimed it.",
+      "exegetical_note": "MT 7:13 [EV 7:12]. Compact Hebrew syntax leaves the 3ms subjects implicit, creating a dramatic contrast: ‘if he [the unrepentant aggressor] does not turn back [repent, יָשׁוּב], he [God the warrior-judge] sharpens his sword (יִלְטוֹשׁ, לָטַשׁ H3913, 5× OT, 2× Psalms).’ Swete LXX clarifies the switch of subject with 2pl ἐὰν μὴ ἐπιστραφῆτε (‘if you do not turn back’). Qal qatal דָרַךְ (H1869, literally ‘tread upon’ the bow with one’s foot to brace and string it) pairs with Polel wayyiqtol וַיְכוֹנְנֶהָ (כּוּן, H3559, ‘make firm/aim it’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-07-P3",
+      "is_poetry": true,
+      "analytical": "And for him [against him] he has prepared weapons of death;\nhis arrows into burning-ones [fiery-shafts] he makes.",
+      "literary": "Against him he prepares lethal weapons;\nhis arrows he forges into flaming shafts.",
+      "dynamic": "He has prepared his deadly weapons of judgment;\nhe fashions his arrows into blazing fire-shafts.",
+      "exegetical_note": "MT 7:14 [EV 7:13]. Prepositional לוֹ (‘for himself’ or ‘against him,’ i.e., the unrepentant enemy) accompanies Hiphil qatal הֵכִין (כּוּן, H3559) and כְּלֵי־מָוֶת (‘weapons/instruments of death,’ H3627 + H4194). In colon 2, חִצָּיו לְדֹלְקִים יִפְעָל (חֵץ H2671 + Qal participle of דָּלַק H1814, ‘burn, blaze, hotly pursue’ + פָּעַל H6466) depicts God fashioning his arrows into flaming shafts (cf. Eph 6:16; Swete LXX renders τοῖς καιομένοις, ‘for those who are burning’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-07-P3",
+      "is_poetry": true,
+      "analytical": "Look! He is-in-labor-with iniquity,\nand conceives trouble,\nand gives-birth-to falsehood.",
+      "literary": "Look! The wicked is in labor with evil,\nconceives mischief,\nand gives birth to deceit.",
+      "dynamic": "Look at the wicked person: he writhes in labor with evil,\nconceives destructive trouble,\nand gives birth to nothing but lies.",
+      "exegetical_note": "MT 7:15 [EV 7:14]. Attention particle הִנֵּה (‘Look!’) shifts the spotlight back to the wicked accuser through a grotesque three-stage childbirth metaphor (cf. Job 15:35; Isa 59:4; Jas 1:15). Piel yiqtol יְחַבֶּל derives from BDB חָבַל I (‘writhe, twist in birth-pangs, be in labor with,’ H2254; Swete LXX ὠδίνησεν; distinct from חָבַל II ‘act corruptly’), followed by weqatal וְהָרָה (‘conceives,’ הָרָה H2029) with עָמָל (‘trouble, mischief,’ H5999) and weqatal וְיָלַד (‘gives birth to,’ יָלַד H3205) with שָׁקֶר (‘falsehood, deception,’ H8267)—portraying malice as self-consuming and barren of real triumph."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-07-P3",
+      "is_poetry": true,
+      "analytical": "A pit he dug and excavated it,\nand he fell into [the] pitfall he makes.",
+      "literary": "He digs a pit and scoops it deep,\nyet tumbles into the pitfall of his own making.",
+      "dynamic": "He digs a deep pit and hollows it out,\nthen tumbles right into the trap he built himself.",
+      "exegetical_note": "MT 7:16 [EV 7:15]. Classic wisdom motif of poetic boomerang retribution (cf. Ps 9:16; Prov 26:27; Eccl 10:8). Fronted object בּוֹר (‘pit, cistern,’ H953) takes two emphatic digging verbs—Qal qatal כָּרָה (BDB כָּרָה I, H3738) and wayyiqtol וַיַּחְפְּרֵהוּ (BDB חָפַר I, H2658)—highlighting painstaking malicious effort that collapses instantly as he falls (וַיִּפֹּל) into שַׁחַת (‘pit, trap,’ H7845, asyndetic relative clause יִפְעָל, ‘which he makes’; Swete LXX future ἐνπεσεῖται)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-07-P3",
+      "is_poetry": true,
+      "analytical": "His trouble will return upon his own head,\nand upon [the] crown-of-his-head his violence will come-down.",
+      "literary": "His mischief turns back onto his head;\ndown on the crown of his head his own violence descends.",
+      "dynamic": "The trouble he plotted rebounds onto his own head,\nand his own violence crashes down on his skull.",
+      "exegetical_note": "MT 7:17 [EV 7:16]. Chiastic couplet completes the boomerang verdict of v. 16: עֲמָלוֹ (‘his trouble/mischief,’ echoing v. 15) returns (יָשׁוּב, H7725) upon רֹאשׁוֹ (‘his head’), while חֲמָסוֹ (‘his violence,’ חָמָס H2555; Swete LXX ἡ ἀδικία αὐτοῦ) descends (יֵרֵד, יָרַד H3381) squarely onto קָדְקֳדוֹ (‘the crown of his head,’ קָדְקֹד H6936, 11× OT, 2× Psalms)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-07-P3",
+      "is_poetry": true,
+      "analytical": "I will give-thanks to YHWH according-to his righteousness,\nand I will sing-praise [make-melody] to [the] name of YHWH Most-High.",
+      "literary": "I will offer thanks to Yahweh for his righteousness,\nand make melody to the name of Yahweh Most High.",
+      "dynamic": "I will thank Yahweh for his perfect justice,\nand sing out praises honoring Yahweh Most High’s name.",
+      "exegetical_note": "MT 7:18 [EV 7:17]. Contains 2 occurrences of יְהוָה (H3068), resolving the entire lament in a vow of praise. Hiphil yiqtol אוֹדֶה (יָדָה, H3034, ‘give thanks, publicly acknowledge’; Swete LXX ἐξομολογήσομαι) pairs with Piel cohortative וַאֲזַמְּרָה (זָמַר, H2167, ‘sing praise with stringed music’; LXX ψαλῶ). Just as David appealed to his own integrity in v. 9 (כְּצִדְקִי), he now praises Yahweh כְּצִדְקוֹ (‘according to his righteousness’). First of 22 Psalter occurrences of the exalted divine epithet עֶלְיוֹן (BDB עֶלְיוֹן II ‘Most High,’ H5945; LXX τοῦ ὑψίστου; cf. Gen 14:18–22)."
+    }
+  ]
+}

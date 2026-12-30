@@ -1,0 +1,314 @@
+{
+  "book_code": "EZK",
+  "book_name": "Ezekiel",
+  "chapter": 34,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EZK-34-P1",
+      "title": "Woe to the Self-Serving Shepherds of Israel",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "EZK-34-P2",
+      "title": "Yahweh Himself Will Shepherd His Flock",
+      "start_verse": 11,
+      "end_verse": 16
+    },
+    {
+      "id": "EZK-34-P3",
+      "title": "Judgment Between Fat Sheep and Lean Sheep",
+      "start_verse": 17,
+      "end_verse": 22
+    },
+    {
+      "id": "EZK-34-P4",
+      "title": "One Shepherd, My Servant David, and the Covenant of Peace",
+      "start_verse": 23,
+      "end_verse": 31
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EZK-34-P1",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to me, saying:",
+      "literary": "And the word of Yahweh came to me, saying:",
+      "dynamic": "The word of Yahweh came to me:",
+      "exegetical_note": "Standard prophetic word-event introduction וַיְהִי דְבַר־יְהוָה אֵלַי לֵאמֹר (H1697 + H3068; Swete LXX Καὶ ἐγένετο λόγος Κυρίου πρὸς μὲ λέγων), launching Ezekiel’s celebrated shepherd oracle (paralleling Jer 23:1–6; Zech 11:4–17) in the immediate aftermath of Jerusalem’s fall."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EZK-34-P1",
+      "is_poetry": false,
+      "analytical": "“Son of man, prophesy against [the] shepherds of Israel; prophesy and say to them, to the shepherds, ‘Thus says Lord YHWH: Woe [to the] shepherds of Israel who have been shepherding [feeding] themselves! Should not the flock [be what] the shepherds shepherd [tend]?",
+      "literary": "“Son of man, prophesy against the shepherds of Israel; prophesy and say to them, to those shepherds, ‘Thus says the Lord Yahweh: Woe to the shepherds of Israel who have been tending only themselves! Should not shepherds tend the flock?",
+      "dynamic": "“Mortal, prophesy against the shepherds of Israel; prophesy and say to those shepherds, ‘This is what Sovereign Yahweh says: Woe to the shepherds of Israel who only look after themselves! Should shepherds not look after their flock?",
+      "exegetical_note": "In ancient Near Eastern and Israelite royal ideology, ‘shepherd’ (Qal participle of BDB רָעָה I H7462b, ‘pasture, tend, shepherd’, 156× OT / 32× EZK—used 6× in this single verse!) is the standard metaphor for kings and civil rulers (cf. 2 Sam 5:2; 7:7; Jer 23:1–4). Opens the woe oracle (הוֹי H1945) under compound אֲדֹנָי יְהוִה (H136 + H3069; Leningrad Codex has a paseq between אָמַר ׀ אֲדֹנָי and WLC note n=1 on כֹּה). Pronominal אוֹתָם (‘themselves’, Swete LXX ἑαυτούς) functions reflexively, exposing rulers who exploited office solely for self-enrichment."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EZK-34-P1",
+      "is_poetry": false,
+      "analytical": "The fat you eat, and the wool you wear; the fatling [plump-one] you slaughter, [yet] the flock you do not shepherd [tend].",
+      "literary": "You devour the fat, dress yourselves in the wool, and butcher the well-fed sheep, yet you leave the flock untended.",
+      "dynamic": "You feast on the fat, wrap yourselves in the wool, and butcher the plumpest sheep, yet you refuse to look after the flock.",
+      "exegetical_note": "Exposes predatory rule through three fronted objects: הַחֵלֶב (‘the fat’, BDB חֵלֶב I H2459, the richest portion—and in priestly law reserved exclusively for Yahweh on the altar, Lev 3:17; 7:23–25), הַצֶּמֶר (‘the wool’, H6785), and הַבְּרִיאָה (‘the fat/plump animal’, H1277, 13× OT / 1× EZK). Notable textual variant in Swete LXX: Codex Vaticanus reads τὸ γάλα (‘the milk’, vocalizing unpointed חלב as חָלָב H2461 instead of MT חֵלֶב ‘fat’) and adds μου (‘my sheep’) in the closing clause."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EZK-34-P1",
+      "is_poetry": false,
+      "analytical": "The weak [ones] you have not strengthened, and the sick [one] you have not healed, and for the broken [one] you have not bound-up, and the driven-away [one] you have not brought-back, and the lost [one] you have not sought; rather, with force you have ruled [dominated] them and with harshness.",
+      "literary": "The frail you have not fortified, the ailing you have not cured, and the broken you have not bandaged; the driven-off you have not led home, nor sought out the lost—instead, you have dominated them with force and ruthless rigor.",
+      "dynamic": "You have done nothing to strengthen the frail, nurse the sick, or bandage the injured. You have not brought home the sheep that wandered off or gone looking for the lost. Instead, you have bullied them with brutal force and cruelty.",
+      "exegetical_note": "Indicts five specific pastoral failures—all systematically reversed by Yahweh himself in v. 16: the weak (Niphal participle הַנַּחְלוֹת, BDB חָלָה I H2470a), the sick (Qal participle הַחוֹלָה, H2470a), the fractured/injured (הַנִּשְׁבֶּרֶת, שָׁבַר H7665; חָבַשׁ H2280 ‘bind up’), the strayed/driven away (הַנִּדַּחַת, נָדַח H5080), and the lost (הָאֹבֶדֶת, אָבַד H6). The closing charge וּבְחָזְקָה רְדִיתֶם אֹתָם וּבְפָרֶךְ (‘with force you ruled them and with ruthlessness’) pairs חָזְקָה (H2394, 6× OT / 1× EZK), royal verb BDB רָדָה I (H7287a, ‘dominate/rule’, 24× OT / 2× EZK—distinct from רָדָה II ‘scrape out’), and the rare noun פֶּרֶךְ (‘ruthless rigor’, H6531, strictly 6× OT: Exod 1:13, 14 of Egyptian slavery; Lev 25:43, 46, 53 forbidding Israelites to rule fellow countrymen בְּפָרֶךְ; and here), branding Judah’s kings as new Pharaohs over their own people. Swete LXX renders the final clause differently: καὶ τὸ ἰσχυρὸν κατειργάσασθε μόχθῳ (‘and the strong you subdued with toil’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EZK-34-P1",
+      "is_poetry": false,
+      "analytical": "So they were-scattered from lack of a shepherd, and they became for food [devouring] to every wild-beast of the field; and they were-scattered.",
+      "literary": "So they were scattered for lack of a shepherd and became food for every wild beast of the field; yes, they were scattered.",
+      "dynamic": "So my sheep scattered because they had no shepherd, and when they scattered they became prey for every wild animal in the open country.",
+      "exegetical_note": "The lament מִבְּלִי רֹעֶה (‘for lack of a shepherd’, H1097 + H7462b) echoes Num 27:17 and 1 Kgs 22:17 and is echoed directly in the Gospels when Jesus looks on the crowds in compassion (Matt 9:36, ὡσεὶ πρόβατα μὴ ἔχοντα ποιμένα; Mark 6:34, ὡς πρόβατα μὴ ἔχοντα ποιμένα). Ezekiel’s favorite noun אָכְלָה (‘food/devouring’, H402, 18× OT / 10× EZK) portrays foreign empires as predatory beasts. Note MT repeats וַתְּפוּצֶינָה (‘and they were scattered’, BDB פּוּץ I H6327a) at the close of the verse; Swete LXX omits the second occurrence (and joins it as the opening verb of v. 6)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EZK-34-P1",
+      "is_poetry": false,
+      "analytical": "My flock wandered across all the mountains and upon every high hill; and upon all [the] face of the earth my flock was-scattered, with no-one searching and no-one seeking.",
+      "literary": "My flock wandered across every mountain and over every high hill; across the entire face of the earth my flock was scattered, with no one searching for them and no one seeking them.",
+      "dynamic": "My sheep wandered over all the mountains and across every high hill. They were scattered over the whole face of the earth, with no one searching for them and no one going after them.",
+      "exegetical_note": "Employs the poignant verb שָׁגָה (‘wander astray’, H7686, 21× OT / 2× EZK; Swete LXX uses διεσπάρη ‘was scattered’ twice) across the high-place topography of Israel and then out over כָּל־פְּנֵי הָאָרֶץ (‘the entire face of the earth’)—depicting the Babylonian diaspora. Closes with stark parallel negation וְאֵין דּוֹרֵשׁ וְאֵין מְבַקֵּשׁ (‘with none searching and none seeking’, דָּרַשׁ H1875 + Piel בָּקַשׁ H1245; Swete LXX οὐκ ἦν ὁ ἐκζητῶν οὐδὲ ὁ ἀποστρέφων ‘there was none seeking out nor turning them back’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EZK-34-P1",
+      "is_poetry": false,
+      "analytical": "Therefore, O shepherds, hear [the] word of YHWH:",
+      "literary": "Therefore, you shepherds, hear the word of Yahweh:",
+      "dynamic": "Therefore, you shepherds, listen to the word of Yahweh:",
+      "exegetical_note": "Introduces the formal indictment oath (v. 8) with the prophetic summons לָכֵן רֹעִים שִׁמְעוּ אֶת־דְּבַר יְהוָה (H3068; Swete LXX διὰ τοῦτο, ποιμένες, ἀκούσατε λόγον Κυρίου), repeated in v. 9 to heighten solemnity before the sentence of deposition in v. 10."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EZK-34-P1",
+      "is_poetry": false,
+      "analytical": "As I live—declaration of Lord YHWH—surely because my flock has become for plunder, and my flock has become for food [devouring] to every wild-beast of the field from there-being-no shepherd, and my shepherds have not searched-for my flock, rather the shepherds have shepherded [fed] themselves, while my flock they have not shepherded [tended]—",
+      "literary": "As I live, declares the Lord Yahweh, surely because my flock has become plunder and food for every wild beast of the field for lack of a shepherd—and because my shepherds have not searched for my flock, but those shepherds have tended themselves instead of tending my flock—",
+      "dynamic": "As surely as I live, declares Sovereign Yahweh, because my sheep have been carried off as plunder and left as prey for every wild animal in the open country for lack of a true shepherd—and because my shepherds never searched for my flock, looking after themselves instead of looking after my sheep—",
+      "exegetical_note": "Sweeping causal protasis (resolved by v. 10) sealed under compound אֲדֹנָי יְהוִה (H136 + H3069) with two paseq strokes in Leningrad Codex (נְאֻם ׀ אֲדֹנָי and צֹאנִי ׀ לָבַז). Notice the passionate fourfold repetition of צֹאנִי (‘my flock’) alongside רֹעַי (‘my shepherds’): Israel’s rulers were merely stewards of a flock that belonged strictly to Yahweh. Pairs בַּז (‘plunder/spoil’, H957, 24× OT / 11× EZK) and אָכְלָה (‘food/devouring’, H402, 18× OT / 10× EZK). A Masoretic setumah separates this oath-indictment from the formal sentence in vv. 9–10."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EZK-34-P1",
+      "is_poetry": false,
+      "analytical": "therefore, O shepherds, hear [the] word of YHWH:",
+      "literary": "therefore, you shepherds, hear the word of Yahweh:",
+      "dynamic": "therefore, you shepherds, listen to the word of Yahweh:",
+      "exegetical_note": "Resumes the summons of v. 7 with articular vocative הָרֹעִים (‘O shepherds!’) and Tetragrammaton יְהוָה (H3068) to introduce the sentence of dismissal in v. 10. Swete LXX abbreviates v. 9 drastically to ἀντὶ τούτου, ποιμένες (‘because of this, shepherds’), omitting שִׁמְעוּ דְּבַר־יְהוָה."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EZK-34-P1",
+      "is_poetry": false,
+      "analytical": "Thus says Lord YHWH: Behold-me against the shepherds! And I will require my flock from their hand, and I will make-them-cease from shepherding a flock; and the shepherds will no longer shepherd [feed] themselves, and I will deliver my flock from their mouth, so-that they will not be to them for food [devouring]!",
+      "literary": "Thus says the Lord Yahweh: Look, I am against the shepherds! I will demand my flock from their hands and remove them from tending sheep; no longer will those shepherds tend themselves, for I will rescue my flock from their mouths so that they will no longer be food for them!",
+      "dynamic": "This is what Sovereign Yahweh says: I am turning directly against these shepherds! I will call them to account for my flock and strip them of their role as shepherds. Never again will they gorge themselves; I will rescue my sheep from their jaws so they can no longer devour them!",
+      "exegetical_note": "Delivers the courtroom verdict under compound אֲדֹנָי יְהוִה (H136 + H3069) with the classic challenge formula הִנְנִי אֶל־הָרֹעִים (‘Behold, I am against the shepherds!’, H2005; Ezekiel’s standard interchange of אֶל for עַל). Reverses their negligence with forensic accountability (וְדָרַשְׁתִּי אֶת־צֹאנִי מִיָּדָם ‘I will demand my flock from their hand’, דָּרַשׁ H1875; cf. 33:6), forced removal (Hiphil וְהִשְׁבַּתִּים ‘I will cause them to cease’, שָׁבַת H7673), and vivid rescue מִפִּיהֶם (‘from their mouth’, like a shepherd snatching a lamb from a lion’s jaws, cf. Amos 3:12; 1 Sam 17:35; Swete LXX ἐκ τοῦ στόματος αὐτῶν). Followed by a Masoretic setumah."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EZK-34-P2",
+      "is_poetry": false,
+      "analytical": "For thus says Lord YHWH: Behold-me—I [myself]!—and I will search-for my flock and seek-them-out.",
+      "literary": "For thus says the Lord Yahweh: Look—I, even I myself, will search for my flock and watch carefully over them.",
+      "dynamic": "For this is what Sovereign Yahweh says: I myself will go out searching for my sheep and personally watch over them.",
+      "exegetical_note": "Opens the breathtaking turn from judgment to divine pastoral grace under compound אֲדֹנָי יְהוִה (H136 + H3069) with the emphatically doubled self-reference הִנְנִי־אָנִי (‘Behold me—I myself!’, repeated at v. 20; Swete LXX simply Ἰδοὺ ἐγώ). Pairs דָּרַשׁ (H1875, ‘search out’) with the rare Piel verb בָּקַר (‘seek out, carefully inspect, look after’, H1239, strictly 7× OT / 2× EZK: vv. 11–12; Swete LXX ἐπισκέψομαι ‘I will watch over/visit’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EZK-34-P2",
+      "is_poetry": false,
+      "analytical": "Like [the] seeking-out of a shepherd [for] his flock on [the] day of his being in [the] midst of his scattered sheep, so I will seek-out my flock, and I will deliver them from all the places where they were-scattered on a day of cloud and thick-darkness.",
+      "literary": "As a shepherd watches over his flock on the day he stands among his scattered sheep, so I will watch over my flock and rescue them from every place where they were scattered on a day of cloud and dense darkness.",
+      "dynamic": "Just as a shepherd watches over his flock when he stands among his scattered sheep, so I will watch over my sheep and rescue them from all the places where they were scattered on that day of dark clouds and gloom.",
+      "exegetical_note": "Contains the biblical hapax noun בַּקָּרָה (‘seeking out / pastoral inspection’, H1243, strictly 1× OT, cognate with בָּקַר in vv. 11–12) and the rare Niphal participle נִפְרָשׁוֹת (‘scattered / spread abroad’, BDB פָּרַשׁ I H6567a, 4× OT / 1× EZK; Swete LXX διακεχωρισμένων). The evocative phrase בְּיוֹם עָנָן וַעֲרָפֶל (‘on a day of cloud and thick darkness’, H6051 + H6205, 15× OT / 1× EZK; echoing Deut 4:11; Joel 2:2; Zeph 1:15) portrays Jerusalem’s 586 BCE downfall as a dark storm from which Yahweh now gathers his dispersed flock (note Swete LXX anticipates γνόφος καὶ νεφέλη in the first clause as well)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EZK-34-P2",
+      "is_poetry": false,
+      "analytical": "And I will bring-them-out from the peoples, and I will gather-them from the lands, and I will bring-them to their [own] soil [ground]; and I will shepherd [graze] them upon [the] mountains of Israel, in the ravines [stream-channels] and in all [the] inhabited-places of the land.",
+      "literary": "I will bring them out from among the peoples, gather them from the lands, and bring them home to their own soil; I will graze them on the mountains of Israel, through the ravines, and across every settled place in the land.",
+      "dynamic": "I will bring them out from among the nations, gather them from every foreign country, and lead them home to their own land. I will pasture them on the mountains of Israel, beside the stream valleys, and in every settled place throughout the land.",
+      "exegetical_note": "Reprises Exodus liberation verbs (Hiphil וְהוֹצֵאתִים ‘I will bring them out’, יָצָא H3318 + Piel וְקִבַּצְתִּים ‘I will gather them’, קָבַץ H6908 + Hiphil וַהֲבִיאֹתִים ‘I will bring them home’, בּוֹא H935; cf. 11:17; 20:34, 41; 36:24) to restore Israel to אַדְמָתָם (‘their own soil’, H127) and pasture them along הָרֵי יִשְׂרָאֵל (‘the mountains of Israel’, אֶל for עַל), the אֲפִיקִים (‘stream channels / wooded ravines’, H650, 19× OT / 7× EZK; Swete LXX ταῖς φάραγξιν), and all מוֹשְׁבֵי הָאָרֶץ (‘settled habitations of the land’, H4186)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EZK-34-P2",
+      "is_poetry": false,
+      "analytical": "In a good pasture I will shepherd [graze] them, and on [the] mountains of [the] height of Israel will be their grazing-fold; there they will lie-down in a good grazing-fold, and a rich [fat] pasture they will graze upon [the] mountains of Israel.",
+      "literary": "I will pasture them in rich grazing land, and their fold will rest on the mountain heights of Israel; there they will lie down in a good pastureland and feed on lush meadows across the mountains of Israel.",
+      "dynamic": "I will feed them in lush pasture, and their grazing grounds will be on the mountain heights of Israel. There they will lie down in fertile grazing land and feed in rich meadows across the mountains of Israel.",
+      "exegetical_note": "Lavishes idyllic pastoral abundance on the restored homeland, pairing מִרְעֶה (‘pasture’, H4829, 13× OT / 4× EZK: vv. 14 [bis], 18 [bis]) with BDB נָוֶה I (‘pastoral abode / grazing fold’, H5116a, 34× OT / 3× EZK [35× OT across H5116a/b]; Swete LXX αἱ μάνδραι ‘the sheepfolds’ and ἐν τρυφῇ ἀγαθῇ ‘in good delight’) and the restful verb רָבַץ (‘lie down securely’, H7257, 30× OT / 4× EZK; compare Ps 23:2). Notice the elevated phrase הָרֵי מְרוֹם־יִשְׂרָאֵל (‘the mountains of Israel’s height’, מָרוֹם H4791; compare 17:23; 20:40)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EZK-34-P2",
+      "is_poetry": false,
+      "analytical": "I [myself] will shepherd [tend] my flock, and I [myself] will make-them-lie-down—declaration of Lord YHWH.",
+      "literary": "I myself will shepherd my flock, and I myself will bring them to rest, declares the Lord Yahweh.",
+      "dynamic": "I myself will shepherd my flock, and I myself will give them a safe place to rest, declares Sovereign Yahweh.",
+      "exegetical_note": "Doubled emphatic subject pronoun אֲנִי ... וַאֲנִי (‘I myself ... and I myself’) underscores Yahweh’s personal assumption of Israel’s royal shepherd office (Ps 23:1–2; Isa 40:11), sealed under compound אֲדֹנָי יְהוִה (H136 + H3069). Swete LXX expands slightly by inserting the recognition formula καὶ γνώσονται ὅτι ἐγώ εἰμι Κύριος before τάδε λέγει κύριος Κύριος."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EZK-34-P2",
+      "is_poetry": false,
+      "analytical": "The lost [one] I will seek, and the driven-away [one] I will bring-back, and for the broken [one] I will bind-up, and the sick [one] I will strengthen; yet the fat [one] and the strong [one] I will destroy—I will shepherd it with justice!",
+      "literary": "The lost I will seek out, the driven-off I will lead home, the broken I will bandage, and the ailing I will fortify; yet the sleek and the mighty I will wipe out—I will shepherd my flock with justice!",
+      "dynamic": "I will go looking for the lost and bring home those that wandered off; I will bandage the injured and build up the frail. Yet the sleek and the powerful I will wipe out—I will shepherd my flock with true justice!",
+      "exegetical_note": "Directly reverses the negligence indicted in v. 4 in exact chiastic order (lost, strayed, broken, sick/weak)—the Old Testament charter echoed verbatim in Jesus’ mission statement in Luke 19:10 (Ἦλθεν γὰρ ὁ Υἱὸς τοῦ Ἀνθρώπου ζητῆσαι καὶ σῶσαι τὸ ἀπολωλός) and Luke 15:4 (πορεύεται ἐπὶ τὸ ἀπολωλός). Famous MT vs. Swete LXX divergence on the fifth clause: MT reads וְאֶת־הַשְּׁמֵנָה וְאֶת־הַחֲזָקָה אַשְׁמִיד (‘yet the fat and the strong I will destroy’, Hiphil of שָׁמַד H8045, targeting the bullying elite immediately condemned in vv. 17–22), whereas Swete LXX reads καὶ τὸ ἰσχυρὸν φυλάξω (‘and the strong I will guard/preserve’, reflecting אֶשְׁמֹר ‘I will guard’ instead of MT אַשְׁמִיד and omitting הַשְּׁמֵנָה). MT’s harsher reading coheres directly with closing אֶרְעֶנָּה בְמִשְׁפָּט (‘I will shepherd her [the flock] with justice’, H4941)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EZK-34-P3",
+      "is_poetry": false,
+      "analytical": "And [as for] you, my flock, thus says Lord YHWH: Behold-me judging between sheep and sheep, [between] the rams and the male-goats!",
+      "literary": "And as for you, my flock, thus says the Lord Yahweh: Look, I am about to judge between one sheep and another, between the rams and the male goats!",
+      "dynamic": "Now as for you, my flock, this is what Sovereign Yahweh says: I am going to judge between one sheep and another, and between the rams and the male goats!",
+      "exegetical_note": "Shifts the spotlight from wicked kings (vv. 1–16) to oppressive elites inside the community itself (vv. 17–22), using rare 2nd-fem-pl pronoun אַתֵּנָה (for grammatically feminine צֹאן ‘flock’) and compound אֲדֹנָי יְהוִה (H136 + H3069). Pairs שֶׂה (‘individual sheep or goat’, H7716) with the dominant males of the herd: BDB אַיִל I (‘ram’, H352a—distinct from אַיִל II ‘pilaster’, אַיִל III ‘leader’, and אַיִל IV ‘terebinth’) and עַתּוּד (‘he-goat’, H6260, 29× OT / 3× EZK; Swete LXX κριῶν καὶ τράγων). Directly echoed in Jesus’ eschatological separation scene in Matt 25:32–33 (ὥσπερ ὁ ποιμὴν ἀφορίζει τὰ πρόβατα ἀπὸ τῶν ἐρίφων)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EZK-34-P3",
+      "is_poetry": false,
+      "analytical": "Is [it] too-little for you [that] the good pasture you graze, yet [the] rest of your pastures you must-trample with your feet, and [the] settled [clear] water you drink, yet the remaining [waters] with your feet you must-foul?",
+      "literary": "Is it too small a thing for you to graze on the good pasture, that you must also trample what remains of your pastures underfoot—and to drink the settled water, that you must also foul what is left with your feet?",
+      "dynamic": "Is it not enough for you to graze on the best pasture, without trampling the rest of the grass underfoot? Is it not enough to drink the clearest water, without muddying what is left with your hooves?",
+      "exegetical_note": "Indicts gratuitous economic cruelty—not merely taking the best for oneself, but deliberately ruining what remains for the poor. Features the biblical hapax construct מִשְׁקַע־מַיִם (‘settled/clarified water’, H4950, strictly 1× OT; Swete LXX τὸ καθεστηκὸς ὕδωρ) paired with the rare verb רָפַס (‘foul/muddy by stamping’, H7515, strictly 3× OT / 2× EZK: 32:2; 34:18; Prov 25:26, here spelled with sin תִּרְפֹּשׂוּן and paragogic nun) and רָמַס (‘trample’, H7429)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EZK-34-P3",
+      "is_poetry": false,
+      "analytical": "And [must] my flock graze [on the] trampling of your feet, and [the] fouled-water of your feet must they drink?",
+      "literary": "Must my flock graze on what your feet have trampled and drink what your feet have fouled?",
+      "dynamic": "Must my sheep be forced to eat what your feet have trampled and drink the muddy water your hooves have fouled?",
+      "exegetical_note": "Drives home v. 18’s indictment with two terse cognate nouns: מִרְמָס (‘trampled ground / what is trampled’, H4823, 7× OT / 1× EZK; Swete LXX τὰ πατήματα) and the biblical hapax מַרְפֵּשׂ (‘muddied/fouled water’, H4833, strictly 1× OT, cognate with רָפַס in v. 18; Swete LXX τὸ τεταραγμένον ὕδωρ). A Masoretic setumah separates this indictment from the sentence in vv. 20–22."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EZK-34-P3",
+      "is_poetry": false,
+      "analytical": "Therefore thus says Lord YHWH to them: Behold-me—I [myself]!—and I will judge between a fat sheep and a lean sheep!",
+      "literary": "Therefore thus says the Lord Yahweh to them: Look—I myself will judge between the plump sheep and the gaunt sheep!",
+      "dynamic": "Therefore this is what Sovereign Yahweh says to them: I myself will judge between the sleek, well-fed sheep and the scrawny sheep!",
+      "exegetical_note": "Repeats compound אֲדֹנָי יְהוִה (H136 + H3069) and emphatic הִנְנִי־אָנִי (‘Behold me—I myself!’, matching v. 11). Contrasts two exceptionally rare feminine adjectives modifying שֶׂה: the hapax spelling בִּרְיָה (‘fat/plump’, H1274, strictly 1× OT, cognate with בָּרִיא H1277 in v. 3) and רָזָה (‘lean/gaunt’, H7330, strictly 2× OT: Num 13:20 and here; Swete LXX renders ἰσχυροῦ … ἀσθενοῦς ‘strong … weak’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EZK-34-P3",
+      "is_poetry": false,
+      "analytical": "Because with side and with shoulder you shove, and with your horns you gore all the weak [ones], until you have scattered them to the outside,",
+      "literary": "Because you jostle with flank and shoulder and gore all the frail sheep with your horns until you have scattered them outside,",
+      "dynamic": "Because you shove the weak aside with your flanks and shoulders and butt them with your horns until you drive them away,",
+      "exegetical_note": "Vivid barn-yard imagery for social aggression against vulnerable fellow Israelites: הָדַף (‘thrust/shove’, H1920, 11× OT / 1× EZK) with flank (צַד H6654) and shoulder (כָּתֵף H3802), and Piel נָגַח (‘butt/gore’, H5055, 11× OT / 1× EZK; compare Exod 21:28–32; Dan 8:4) with horns (קֶרֶן H7161) until the weak (הַנַּחְלוֹת, echoing v. 4) are driven out (Hiphil הֲפִיצוֹתֶם, BDB פּוּץ I H6327a; omitted along with אֶל־הַחוּצָה in Swete LXX)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EZK-34-P3",
+      "is_poetry": false,
+      "analytical": "therefore I will save my flock, and they will no longer be for plunder; and I will judge between sheep and sheep.",
+      "literary": "I will rescue my flock, and they will no longer be plunder; I will judge between one sheep and another.",
+      "dynamic": "I will save my sheep, and they will never again be treated as prey. I will judge between one sheep and another.",
+      "exegetical_note": "Promises active intervention with the covenant salvation verb Hiphil הוֹשַׁעְתִּי (יָשַׁע H3467, ‘save/deliver’; Swete LXX σώσω), ending Israel’s vulnerability as בַּז (‘plunder’, H957, reversing v. 8) and resuming the judicial refrain שָׁפַטְתִּי בֵּין שֶׂה לָשֶׂה (echoing v. 17; Swete LXX renders κριοῦ πρὸς κριόν ‘ram against ram’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EZK-34-P4",
+      "is_poetry": false,
+      "analytical": "And I will raise-up over them one shepherd, and he will shepherd [tend] them—my servant David; he will shepherd [tend] them, and he will be to them for a shepherd.",
+      "literary": "I will raise up over them a single shepherd to tend them—my servant David; he will tend them himself and serve as their shepherd.",
+      "dynamic": "Then I will appoint one single shepherd over them—my servant David—and he will look after them. He will shepherd them and be their true shepherd.",
+      "exegetical_note": "The messianic summit of the chapter (reappearing in 37:24–25): Yahweh will raise up (Hiphil וַהֲקִמֹתִי, קוּם H6965; Swete LXX ἀναστήσω) רֹעֶה אֶחָד (‘one shepherd’, H7462b + H259—healing the ancient schism between Israel and Judah and replacing all failed shepherds), explicitly identified as עַבְדִּי דָוִיד (‘my servant David’, H5650 + H1732; compare 2 Sam 7:8–16; Jer 23:5; 30:9; Hos 3:5). Directly claimed and fulfilled by Jesus in John 10:11, 14, 16 (Ἐγώ εἰμι ὁ ποιμὴν ὁ καλός … καὶ γενήσονται μία ποίμνη, εἷς ποιμήν) and echoed in Heb 13:20 (τὸν Ποιμένα τῶν προβάτων τὸν μέγαν), 1 Pet 2:25, and 1 Pet 5:4 (τοῦ ἀρχιποίμενος). Note Ezekiel’s characteristic plene spelling דָוִיד here (contrast defective דָוִד in v. 24)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EZK-34-P4",
+      "is_poetry": false,
+      "analytical": "And I, YHWH, will be to them for God, and my servant David [will be] prince in their midst; I, YHWH, have spoken.",
+      "literary": "I, Yahweh, will be their God, and my servant David will be prince among them; I, Yahweh, have spoken.",
+      "dynamic": "I, Yahweh, will be their God, and my servant David will be prince among them. I, Yahweh, have spoken.",
+      "exegetical_note": "Contains two occurrences of the Tetragrammaton יְהוָה (H3068) and the covenant formula אֶהְיֶה לָהֶם לֵאלֹהִים (‘I will be God to them’, H430). Significantly, David bears Ezekiel’s preferred royal title נָשִׂיא (BDB נָשִׂיא I H5387a, ‘prince/chieftain’, 130× OT / 37× EZK—distinct from נָשִׂיא II ‘rising mist’; Swete LXX ἄρχων, omitting עַבְדִּי ‘my servant’), underscoring that the ideal Davidic ruler governs in humble fidelity under Yahweh’s supreme kingship (compare 37:24–25; 44:3; 45:7–22). Sealed with the emphatic divine guarantee אֲנִי יְהוָה דִּבַּרְתִּי (‘I, Yahweh, have spoken’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EZK-34-P4",
+      "is_poetry": false,
+      "analytical": "And I will cut [make] for them a covenant of peace, and I will make evil wild-beasts cease from the land; and they will dwell in the wilderness in security, and they will sleep in the forests.",
+      "literary": "I will cut a covenant of peace for them and clear the land of vicious beasts, so that they may settle safely in the wilderness and sleep soundly in the forests.",
+      "dynamic": "I will establish a covenant of peace with them and drive every dangerous wild animal out of the land, so that my people can live safely even in the open wilderness and sleep undisturbed in the forests.",
+      "exegetical_note": "Introduces the celebrated בְּרִית שָׁלוֹם (‘covenant of peace’, H1285 + H7965; compare Num 25:12; Isa 54:10; Ezek 37:26; cut with כָּרַת H3772; notable variant in Swete LXX, which reads τῷ Δαυεὶδ ‘with David’ for MT לָהֶם ‘for/with them’). Directly evokes the blessing promises of Lev 26:6 (וְהִשְׁבַּתִּי חַיָּה רָעָה מִן־הָאָרֶץ) and Hos 2:20 [EV 2:18], depicting Edenic security (בֶּטַח H983, 42× OT / 11× EZK) even in the most perilous habitats: BDB מִדְבָּר II (‘wilderness’, H4057b) and BDB יַעַר I (‘forest’, H3293a—distinct from יַעַר II ‘honeycomb’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EZK-34-P4",
+      "is_poetry": false,
+      "analytical": "And I will make [give] them and [the] surroundings of my hill a blessing; and I will cause the rain to come-down in its season—rains of blessing they will be!",
+      "literary": "I will make both them and the grounds surrounding my hill a blessing, sending down the rain in its due season—rains of blessing they will be!",
+      "dynamic": "I will make them and the countryside around my sacred hill a source of blessing. I will send rain down right in season—generous rains filled with blessing!",
+      "exegetical_note": "Echoes the Abrahamic calling of Gen 12:2 (וֶהְיֵה בְּרָכָה) by declaring both the restored people and סְבִיבוֹת גִּבְעָתִי (‘the surroundings of my hill’—Zion/Mount Moriah, H5439 + H1389; Swete LXX simplifies to περικύκλῳ τοῦ ὄρους μου ‘around my mountain’, omitting the first בְּרָכָה) a blessing (BDB בְּרָכָה I H1293). Promises timely seasonal rain (BDB גֶּשֶׁם II H1653, 35× OT / 6× EZK; echoing Lev 26:4; Deut 11:14) in the memorable phrase גִּשְׁמֵי בְרָכָה (‘showers of blessing’, Swete LXX ὑετὸν εὐλογίας)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EZK-34-P4",
+      "is_poetry": false,
+      "analytical": "And [the] tree of the field will yield [give] its fruit, and the land will yield [give] its produce, and they will be upon their soil in security; and they will know that I [am] YHWH when I break [the] bars of their yoke and deliver them from [the] hand of those who enslave them.",
+      "literary": "The trees of the countryside will bear their fruit, and the land will give up its harvest, so that they live securely on their own soil; then they will know that I am Yahweh when I shatter the bars of their yoke and rescue them from the grip of those who enslaved them.",
+      "dynamic": "The trees of the countryside will bear their fruit and the earth will yield its crops, and my people will live securely in their own land. Then they will know that I am Yahweh when I snap the bars of their yoke and rescue them from the grip of those who made them slaves.",
+      "exegetical_note": "Woven directly from Lev 26:4 and 26:13: agricultural fertility (עֵץ הַשָּׂדֶה … פִּרְיוֹ ‘tree of the field … its fruit’ + יְבוּלָהּ ‘its produce’, H2981, 13× OT / 1× EZK; Swete LXX τὴν ἰσχὺν αὐτῆς ‘its strength’) merges with a new Exodus liberation—שִׁבְרִי אֶת־מֹטוֹת עֻלָּם (‘when I break the bars of their yoke’, מוֹטָה H4133, 12× OT / 2× EZK + עֹל H5923; compare Jer 28:10–13) from הָעֹבְדִים בָּהֶם (‘those who work with / enslave them’, עָבַד בְּ H5647; Swete LXX τῶν καταδουλωσαμένων αὐτούς)—culminating in the recognition formula (H3068)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EZK-34-P4",
+      "is_poetry": false,
+      "analytical": "And they will no longer be plunder to the nations, and [the] wild-beast of the earth will not devour them; and they will dwell in security, with no-one making-[them]-tremble.",
+      "literary": "Never again will they be plunder for the nations, nor will the wild beasts of the earth devour them; they will dwell in safety, with no one to strike terror in them.",
+      "dynamic": "Never again will they be plundered by foreign nations or devoured by wild animals. They will live in complete safety, with no one left to terrify them.",
+      "exegetical_note": "Reverses vv. 5 and 8 decisively (בַּז H957 ‘plunder’ + חַיַּת הָאָרֶץ ‘wild beast of the earth’) and echoes the classic covenant peace benediction וְיָשְׁבוּ לָבֶטַח וְאֵין מַחֲרִיד (‘and they will dwell in security with no one terrifying [them]’, Hiphil participle of חָרַד H2729; Lev 26:6; Mic 4:4; Ezek 39:26; Swete LXX οὐκ ἔσται ὁ ἐκφοβῶν αὐτούς)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EZK-34-P4",
+      "is_poetry": false,
+      "analytical": "And I will raise-up for them a planting for renown [a name], and they will no longer be swept-away of famine in the land, and they will no longer bear [the] insult of the nations.",
+      "literary": "I will establish for them a renowned planting; never again will they be carried off by famine in the land, nor ever again bear the scorn of the nations.",
+      "dynamic": "I will establish for them a land renowned for its lush harvests; never again will they be wiped out by famine in the land or endure the mockery of the nations.",
+      "exegetical_note": "Notable MT vs. Swete LXX variant: MT promises מַטָּע לְשֵׁם (‘a planting for a name / renowned plantation’, מַטָּע H4302, 6× OT / 3× EZK: 17:7; 31:4; 34:29 + שֵׁם H8034—either lush Edenic fertility celebrated worldwide or a messianic plant echoing Isa 11:1; 60:21), whereas Swete LXX reads φυτὸν εἰρήνης (‘a plant of peace’, reflecting לְשָׁלוֹם for MT לְשֵׁם). The vivid passive construct אֲסֻפֵי רָעָב (‘gathered/swept away by famine’, אָסַף H622 + רָעָב H7458) pairs with ending כְּלִמַּת הַגּוֹיִם (‘the reproach/insult of the nations’, כְּלִמָּה H3639, 30× OT / 13× EZK—anticipating 36:6, 15, 30)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "EZK-34-P4",
+      "is_poetry": false,
+      "analytical": "And they will know that I, YHWH their God, [am] with them, and they—my people, [the] house of Israel—declaration of Lord YHWH.",
+      "literary": "Then they will know that I, Yahweh their God, am with them, and that they, the house of Israel, are my people, declares the Lord Yahweh.",
+      "dynamic": "Then they will know that I, Yahweh their God, am right there with them, and that they, the people of Israel, truly belong to me, declares Sovereign Yahweh.",
+      "exegetical_note": "Unites the recognition formula (יְהוָה אֱלֹהֵיהֶם, H3068 + H430), the Emmanuel presence promise אִתָּם (‘with them’, BDB אֵת II H854—omitted in Swete LXX), and the covenant belonging formula וְהֵמָּה עַמִּי בֵּית יִשְׂרָאֵל (‘and they are my people, the house of Israel’), sealed with compound אֲדֹנָי יְהוִה (H136 + H3069; two Tetragrammaton tokens in this verse)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "EZK-34-P4",
+      "is_poetry": false,
+      "analytical": "And you, my flock, [the] flock of my pasture—humankind [mortals] [are] you; I [am] your God—declaration of Lord YHWH.’”",
+      "literary": "And you are my flock, the flock of my pasture—you are human beings, and I am your God, declares the Lord Yahweh.’”",
+      "dynamic": "You are my flock, the sheep of my pasture—you are my human people, and I am your God, declares Sovereign Yahweh.’”",
+      "exegetical_note": "Explicitly decodes the entire chapter’s sustained shepherd allegory with tender intimacy: צֹאנִי צֹאן מַרְעִיתִי (‘my flock, the flock of my pasture’, מַרְעִית H4830, 10× OT / 1× EZK; compare Pss 74:1; 79:13; 95:7; 100:3), followed by the blunt identification אָדָם אַתֶּם (‘human beings/mortals are you’, H120—omitted in Swete LXX!), where Ezekiel shifts mid-verse from 2nd-fem-pl אַתֵּן (matching grammatically feminine צֹאן) to 2nd-masc-pl אַתֶּם (matching human Israel). Sealed with אֲנִי אֱלֹהֵיכֶם (H430) and compound אֲדֹנָי יְהוִה (H136 + H3069), followed by a Masoretic petuchah."
+    }
+  ]
+}

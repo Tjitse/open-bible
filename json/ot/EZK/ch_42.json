@@ -1,0 +1,203 @@
+{
+  "book_code": "EZK",
+  "book_name": "Ezekiel",
+  "chapter": 42,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EZK-42-P1",
+      "title": "The Sacred Chambers for the Priests",
+      "start_verse": 1,
+      "end_verse": 14
+    },
+    {
+      "id": "EZK-42-P2",
+      "title": "Measurements of the Five-Hundred-Reed Outer Precinct",
+      "start_verse": 15,
+      "end_verse": 20
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EZK-42-P1",
+      "is_poetry": false,
+      "analytical": "Then he brought me out to the outer court, the way toward the north, and he brought me to the chamber which [was] opposite the restricted-yard and which [was] opposite the building on the north,",
+      "literary": "Then he led me out into the outer court by way of the north and brought me to the block of chambers opposite the restricted yard and opposite the western building on the north side,",
+      "dynamic": "Then the man led me out into the outer courtyard toward the north and brought me to the set of chambers standing across from the restricted yard and the western building on the north side.",
+      "exegetical_note": "Opens ch. 42 (Masoretic paragraph start) as the guide moves Ezekiel from the sanctuary proper into הֶחָצֵר הַחִיצוֹנָה (‘the outer court’, BDB חָצֵר I H2691a + חִיצוֹן H2435; note Swete LXX again reads τὴν αὐλὴν τὴν ἐσωτέραν ‘the inner court’) to inspect the northern block of priestly chambers (collective singular הַלִּשְׁכָּה H3957; Swete LXX ἐξέδραι πέντε ‘five chambers’) flanking הַגִּזְרָה (‘the restricted yard’, H1508) and הַבִּנְיָן (‘the building’, H1146)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EZK-42-P1",
+      "is_poetry": false,
+      "analytical": "along [the] front of [the] length of [the] hundred cubits [at] [the] north doorway, and the width [was] fifty cubits.",
+      "literary": "whose front measured a hundred cubits in length on the north entrance side, and fifty cubits in width.",
+      "dynamic": "This northern block of chambers was a hundred cubits long on the side facing the north entrance and fifty cubits wide.",
+      "exegetical_note": "Gives the overall 100 × 50 cubit footprint of the northern priestly chamber complex (matching the 100-cubit east-west length of the temple/yard in 41:13; note unusual construct syntax אַמּוֹת הַמֵּאָה ‘cubits of the hundred’, smoothed in Swete LXX to ἐπὶ πήχεις ἑκατὸν μῆκος πρὸς βορρᾶν)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EZK-42-P1",
+      "is_poetry": false,
+      "analytical": "Opposite the twenty [cubits] which [belonged] to the inner court, and opposite [the] pavement which [belonged] to the outer court, [was] gallery facing gallery in three-stories.",
+      "literary": "Across from the twenty-cubit space of the inner court and the pavement of the outer court, gallery stood opposite gallery in three stories.",
+      "dynamic": "On one side these chambers faced the twenty-cubit open space of the inner courtyard, and on the other side they faced the stone pavement of the outer courtyard, with galleries rising opposite one another in three stories.",
+      "exegetical_note": "Anchors the two parallel rows of priestly chambers directly between the 20-cubit sanctuary separation space (הָעֶשְׂרִים, 41:10) on the south and the outer court’s stone pavement (רִצְפָה H7531a, 7× OT / 5× EZK, distinct from BDB רִצְפָּה I H7531b ‘glowing coal’; 40:17–18) on the north, structured as tiered galleries (אַתִּיק H862b, 5× OT / 5× EZK; Swete LXX στοαὶ τρισσαί ‘threefold porticoes’) in three stories (בַּשְּׁלִשִׁים)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EZK-42-P1",
+      "is_poetry": false,
+      "analytical": "And before the chambers [was] a walkway of ten cubits width toward the inside, a way of one cubit; and their doorways [faced] toward the north.",
+      "literary": "In front of the chambers was an inner walkway ten cubits wide and a passage of one cubit, and their doorways faced north.",
+      "dynamic": "Running along the front of the chambers was an interior walkway ten cubits wide with a path of one cubit, and the doorways of the chambers faced north.",
+      "exegetical_note": "Describes the interior corridor (מַהֲלָךְ H4109, occurring strictly 4× in the OT: Neh 2:6; Ezek 42:4; Jonah 3:3, 4; Swete LXX περίπατος) separating the two chamber rows. Major MT vs. LXX crux: MT reads דֶּרֶךְ אַמָּה אֶחָת (‘a way of one cubit’), whereas Swete LXX reads ἐπὶ πήχεις ἑκατὸν τὸ μῆκος (‘a hundred cubits in length’, reflecting אֹרֶךְ מֵאָה אַמָּה matching the 100-cubit block length of v. 2!); primary tiers follow MT while recording the striking LXX architectural reading."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EZK-42-P1",
+      "is_poetry": false,
+      "analytical": "And the upper chambers [were] shortened [narrower], for galleries took-away [ate] from them more than from the lowest and from the middle-ones of [the] building.",
+      "literary": "The upper chambers were narrower than those below, since the galleries cut more space from them than from the lower and middle stories of the building.",
+      "dynamic": "The rooms on the top floor were narrower than those below, because the galleries took up more space on the upper level than on the ground and middle stories of the building.",
+      "exegetical_note": "Uses BDB קָצֵר I (H7114a, ‘be short/narrow’, 15× OT / 1× EZK; distinct from קָצַר II H7114b ‘reap/harvest’) and an architectural idiom of אָכַל (יוֹכְלוּ ‘consume / take space away from’, H398) to depict a stepped ziggurat-like setback where each higher gallery (אַתִּיקִים H862b) rests on the roof slab of the story beneath it, narrowing the upper rooms—the exact inverse of the temple’s side chambers in 41:7!"
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EZK-42-P1",
+      "is_poetry": false,
+      "analytical": "For three-storied [were] they, and there-were not to them pillars like [the] pillars of the courts; therefore it was set-back [withdrawn] from the lowest and from the middle-ones from the ground.",
+      "literary": "For they were three stories high and had no pillars like the pillars of the courts; therefore the upper chambers were set back from the lower and middle stories upward from the ground.",
+      "dynamic": "Because the chambers rose three stories without supporting pillars like those in the courtyards, the upper floors had to be stepped back from the lower and middle levels rising from the ground.",
+      "exegetical_note": "Supplies the structural reason for the setback: these three-storied blocks (מְשֻׁלָּשׁוֹת, Pual participle of BDB שָׁלַשׁ I H8027, 9× OT / 1× EZK) lacked freestanding courtyard columns (עַמּוּדִים H5982, 111× OT / 3× EZK) and therefore had to be stepped back/recessed (נֶאֱצַל, Niphal of אָצַל H680, ‘withdraw/reserve/recess’, 5× OT / 1× EZK; Swete LXX ἐξείχοντο) from the lower tiers."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EZK-42-P1",
+      "is_poetry": false,
+      "analytical": "And a wall which [was] on the outside corresponding-to the chambers, toward the outer court in-front-of the chambers—its length [was] fifty cubits.",
+      "literary": "And an outer wall ran parallel to the chambers toward the outer court, in front of the chambers, fifty cubits long.",
+      "dynamic": "Outside the chambers, a screening wall ran parallel to them along the side facing the outer courtyard for a length of fifty cubits.",
+      "exegetical_note": "Adds a 50-cubit exterior privacy/boundary wall (גָּדֵר H1447, 11× OT / 3× EZK; note Swete LXX misreads גָּדֵר as φῶς ‘light/opening’ here and in v. 10!) screening the 50-cubit open forecourt beside the shorter outer chamber row (explained in v. 8)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EZK-42-P1",
+      "is_poetry": false,
+      "analytical": "For [the] length of the chambers which [belonged] to the outer court [was] fifty cubits, and behold, facing the main-hall [temple] [it was] a hundred cubits.",
+      "literary": "For the length of the chambers bordering the outer court was fifty cubits, whereas those facing the main hall measured a hundred cubits.",
+      "dynamic": "That was because the chambers bordering the outer courtyard were only fifty cubits long, while the inner row facing the main hall was a full hundred cubits long.",
+      "exegetical_note": "Clarifies the asymmetrical two-row layout: the inner row fronting the temple main hall (עַל־פְּנֵי הַהֵיכָל) ran the full 100 cubits, while the outer row bordering the outer court ran 50 cubits, with the 50-cubit screening wall of v. 7 completing the 100-cubit outer line (Swete LXX summarizes τὸ πᾶν πηχῶν ἑκατόν ‘the whole, a hundred cubits’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EZK-42-P1",
+      "is_poetry": false,
+      "analytical": "And beneath these chambers [was] the entrance from the east, as one enters them from the outer court.",
+      "literary": "Below these chambers was an entrance on the east side, as one goes into them from the outer court.",
+      "dynamic": "Beneath these chambers was an entrance on the east end, allowing access into them from the outer courtyard.",
+      "exegetical_note": "Contains two Masoretic Ketiv/Qere pairs: (1) a classic word-division variant, Ketiv ומתחתה לשכות (with anarthrous לשכות) vs. Qere וּמִתַּחַת הַלְּשָׁכוֹת (‘and beneath the chambers’, shifting final ה to form the definite article הַ); and (2) Ketiv המבוא (noun מָבוֹא H3996, ‘the entrance’) vs. Qere הַמֵּבִיא (Hiphil participle/substantive of בּוֹא H935, ‘the entrance / way bringing in’); primary tiers follow Qere. Swete LXX renders αἱ θύραι τῶν ἐξεδρῶν τούτων τῆς εἰσόδου τῆς πρὸς ἀνατολάς (‘the doors of these chambers of the eastern entrance’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EZK-42-P1",
+      "is_poetry": false,
+      "analytical": "In [the] thickness [width] of [the] wall of the court toward the east, facing the restricted-yard and facing the building, [were] chambers,",
+      "literary": "Along the width of the court wall toward the east, facing the restricted yard and facing the western building, were chambers,",
+      "dynamic": "Along the wide courtyard wall on the east side, facing the restricted yard and the western building, stood another block of chambers,",
+      "exegetical_note": "Transitions to the twin southern priestly chamber block, employing the rare construct noun גֶּדֶר (H1444, occurring strictly 2× in the OT: Prov 24:31 and Ezek 42:10; with paseq at בְּרֹחַב ׀ גֶּדֶר in WLC). Famous text-critical crux: MT reads דֶּרֶךְ הַקָּדִים (‘toward the east’), whereas Swete LXX reads τὰ πρὸς νότον κατὰ πρόσωπον τοῦ νότου (‘toward the south, facing the south’, reflecting דֶּרֶךְ הַדָּרוֹם)—matching vv. 11–13, which explicitly identify these as the south chambers opposite the north chambers! Primary tiers preserve MT while highlighting the compelling LXX directional reading."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EZK-42-P1",
+      "is_poetry": false,
+      "analytical": "and a way before them [was] like [the] appearance of the chambers which [were] toward the north—as their length, so their width—and all their exits, and according-to their arrangements [ordinances] and according-to their doorways.",
+      "literary": "with a walkway in front of them just like the appearance of the chambers on the north—matching them in length and width, with all their exits, their arrangements, and their doorways.",
+      "dynamic": "with a walkway running in front of them identical to the chambers on the north side—the exact same length and width, and the same exits, design, and doorways.",
+      "exegetical_note": "Confirms mirror symmetry between the southern and northern priestly blocks using Ezekiel’s technical vocabulary: מוֹצָאֵיהֶן (BDB מוֹצָא I H4161, ‘exits’), מִשְׁפְּטֵיהֶן (‘arrangements/specifications’, H4941), and פִּתְחֵיהֶן (‘doorways’). Note the brief shift from masculine suffix לִפְנֵיהֶם to feminine suffixes matching feminine לְשָׁכוֹת throughout the rest of the verse."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EZK-42-P1",
+      "is_poetry": false,
+      "analytical": "And like [the] doorways of the chambers which [were] toward the south [was] a doorway at [the] head of [the] way, [the] way directly-before the matching wall toward the east as one enters them.",
+      "literary": "And matching the doorways of the chambers on the south was a doorway at the head of the walkway—the passage directly in front of the corresponding wall toward the east as one enters them.",
+      "dynamic": "Just like the doorways of the southern chambers, there was an entrance at the head of the walkway, along the passage running beside the matching wall from the east as one enters them.",
+      "exegetical_note": "Specifies the eastern access portal to the southern priestly chambers using BDB גְּדֵרָה I (H1448, ‘wall’, 11× OT / 1× EZK) modified by the OT hapax legomenon הָגִין (הֲגִינָה H1903, 1× OT / 1× EZK, ‘appropriate / matching / corresponding’). Swete LXX diverges sharply here, paraphrasing הַגְּדֶרֶת הֲגִינָה as φῶς διαστήματος καλάμου (‘an opening of a reed’s space’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EZK-42-P1",
+      "is_poetry": false,
+      "analytical": "Then he said to me, “The north chambers [and] the south chambers which [are] facing the restricted-yard—they [are] the chambers of holiness, where the priests who [are] near to YHWH will eat [the] most-holy things; there they will deposit [the] most-holy things—the grain-offering and the sin-offering and the guilt-offering—for the place [is] holy.",
+      "literary": "Then he said to me, “The north and south chambers fronting the restricted yard are the holy chambers in which the priests who draw near to Yahweh will eat the most holy offerings. There they are to set aside the most holy offerings—the grain offering, the sin offering, and the guilt offering—because this place is holy.",
+      "dynamic": "Then he told me, “The north and south chambers facing the restricted yard are the sacred chambers where the priests who approach Yahweh will eat the most holy offerings. They will keep the most holy offerings there—the grain, purification, and reparation offerings—because the place is holy.",
+      "exegetical_note": "Delivers the guide’s liturgical interpretation of both blocks—containing ch. 42’s sole Tetragrammaton יְהוָה (H3068) and two WLC paseqs (לִשְׁכוֹת ׀ הַצָּפוֹן and לַיהוָה ׀ קָדְשֵׁי). Designates the chambers for the Zadokite priests (אֲשֶׁר־קְרוֹבִים לַיהוָה ‘who are near to Yahweh’; Swete LXX explicitly inserts υἱοὶ Σαδδούκ ‘sons of Zadok’!) to consume and store the three Levitical most holy offerings (קָדְשֵׁי הַקֳּדָשִׁים, compare Lev 2:3; 6:17–18, 25–26; 7:1–6): הַמִּנְחָה (‘grain offering’), הַחַטָּאת (‘sin/purification offering’, H2403b), and הָאָשָׁם (‘guilt/reparation offering’, H817)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EZK-42-P1",
+      "is_poetry": false,
+      "analytical": "When the priests enter, they will not go-out from the holy-place to the outer court, and there they will deposit their garments in which they minister, for holiness [are] they; and they will put-on other garments and approach what [belongs] to the people.”",
+      "literary": "When the priests enter, they must not go out from the holy place to the outer court, but there they must lay aside the vestments in which they minister, because those vestments are holy. Only after dressing in other garments may they go near the area assigned to the people.”",
+      "dynamic": "When the priests have finished serving inside, they must not go out from the sacred area into the outer courtyard until they leave behind the vestments they wore in ministry, because those garments are holy. They must change into other clothes before going near the area open to the people.”",
+      "exegetical_note": "Establishes the priestly vestment-change ordinance (expanded in 44:19) to prevent contagious holiness from endangering the laity (compare Exod 29:37; Hag 2:12). Features a Masoretic Ketiv/Qere pair: Ketiv ילבשו (Qal Yiqtol 3mp, ‘they put on’) vs. Qere וְלָבְשׁוּ (Weqatal 3cp, ‘and they will put on’); primary tiers follow Qere. Note BDB בֶּגֶד II (H899b ‘garment’, 215× OT / 14× EZK, distinct from בֶּגֶד I ‘treachery’) and feminine pronouns בָהֶן/הֵנָּה agreeing with plural garments by sense."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EZK-42-P2",
+      "is_poetry": false,
+      "analytical": "Now he finished [the] measurements of the inner house and brought me out by [the] way of the gate whose face [was] toward the east, and measured it round-about, round-about.",
+      "literary": "When he had finished measuring the interior of the temple complex, he led me out by way of the gate facing east and measured the entire area all around.",
+      "dynamic": "After finishing the measurements of the inner temple complex, he led me out through the gate facing east and measured the outer perimeter all the way around.",
+      "exegetical_note": "Marks the architectural hinge from the interior precinct (chs. 40–42:14) to the outer boundary perimeter (vv. 15–20), employing Piel כָּלָה (BDB כָּלָה I H3615, ‘complete/finish’) and a Masoretic paseq at סָבִיב ׀ סָבִיב. Swete LXX concludes with τὸ ὑπόδειγμα τοῦ οἴκου κυκλόθεν ἐν διατάξει (‘the plan of the house round about in order’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EZK-42-P2",
+      "is_poetry": false,
+      "analytical": "He measured [the] east side [wind] with the measuring reed: five hundred reeds with the measuring reed round-about.",
+      "literary": "He measured the east side with the measuring reed: five hundred reeds by the measuring reed all around.",
+      "dynamic": "He measured the east side with the measuring reed: it came to five hundred reeds by the measuring reed.",
+      "exegetical_note": "Famous Ketiv/Qere and MT vs. LXX metrological crux! First, MT carries a crucial K/Q: Ketiv אמות (‘cubits’, BDB אַמָּה II H520a, yielding impossible ‘five cubits of reeds’) vs. Qere מֵאוֹת (‘hundreds’, BDB מֵאָה I H3967, ‘five hundred reeds’); primary tiers follow Qere. Second, whereas MT Qere across vv. 16–19 gives 500 reeds (~3,000 cubits, nearly a mile per side!), Swete LXX omits ‘reeds’ in v. 16 (πεντακοσίους ἐν τῷ καλάμῳ τοῦ μέτρου) and explicitly specifies ‘five hundred cubits’ in v. 17 (πήχεις πεντακοσίους) and v. 20 (πεντακοσίων πηχῶν)—matching the exact 500 × 500 cubit total summed across ch. 40 and restated in 45:2! Note Ezekiel’s idiom רוּחַ הַקָּדִים (‘wind/quarter of the east’, H7307)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EZK-42-P2",
+      "is_poetry": false,
+      "analytical": "He measured [the] north side [wind]: five hundred reeds with the measuring reed round-about.",
+      "literary": "He measured the north side: five hundred reeds by the measuring reed all around.",
+      "dynamic": "He measured the north side: it was five hundred reeds by the measuring reed.",
+      "exegetical_note": "Measures the northern perimeter (רוּחַ הַצָּפוֹן, BDB צָפוֹן I H6828) as 500 reeds in MT, whereas Swete LXX explicitly reads πήχεις πεντακοσίους ἐν τῷ καλάμῳ τοῦ μέτρου (‘five hundred cubits with the measuring reed’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EZK-42-P2",
+      "is_poetry": false,
+      "analytical": "The south side [wind] he measured: five hundred reeds with the measuring reed.",
+      "literary": "He measured the south side: five hundred reeds by the measuring reed.",
+      "dynamic": "He measured the south side: it was five hundred reeds by the measuring reed.",
+      "exegetical_note": "Measures the southern perimeter (רוּחַ הַדָּרוֹם, H1864, 17× OT / 13× EZK) in MT (note object-fronted syntax אֵת רוּחַ הַדָּרוֹם מָדָד), whereas Swete LXX reverses vv. 18–19 so the surveyor turns counter-clockwise to the west first (πρὸς θάλασσαν in v. 18, πρὸς νότον in v. 19)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EZK-42-P2",
+      "is_poetry": false,
+      "analytical": "He turned to [the] west [sea] side [wind]; he measured five hundred reeds with the measuring reed.",
+      "literary": "Then he turned to the west side and measured five hundred reeds by the measuring reed.",
+      "dynamic": "Finally, he turned to the west side and measured it: five hundred reeds by the measuring reed.",
+      "exegetical_note": "Completes the four-sided perimeter survey at the western quarter (רוּחַ הַיָּם ‘quarter of the sea’), matching MT’s sequence east–north–south–west (contrast Swete LXX’s east–north–west–south circuit)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EZK-42-P2",
+      "is_poetry": false,
+      "analytical": "On four sides [winds] he measured it; a wall [belonged] to it round-about, round-about—length five hundred and width five hundred—to separate between the holy and [the] common.",
+      "literary": "He measured it on all four sides. It had a wall all around, five hundred long and five hundred wide, to divide the holy from the common.",
+      "dynamic": "So he measured all four sides of the precinct. It was enclosed by a surrounding wall, five hundred units long and five hundred units wide, to separate what is holy from what is common.",
+      "exegetical_note": "Sums up the entire architectural blueprint (chs. 40–42) in its supreme theological purpose: לְהַבְדִּיל בֵּין הַקֹּדֶשׁ לְחֹל (‘to separate between the holy and the common’, Hiphil of the creation and priestly verb בָּדַל H914, 42× OT / 3× EZK [compare Gen 1:4–7; Lev 10:10] + חֹל H2455, 7× OT / 4× EZK; compare 44:23). Notice MT intentionally leaves the 500 × 500 figure unitless here (with paseq at סָבִיב ׀ סָבִיב), while Swete LXX supplies πηχῶν (‘cubits’) and renders the closing phrase τοῦ διαστέλλειν ἀνὰ μέσον τῶν ἁγίων καὶ ἀνὰ μέσον τοῦ προτειχίσματος (‘to distinguish between the sanctuary and the outer rampart’)."
+    }
+  ]
+}

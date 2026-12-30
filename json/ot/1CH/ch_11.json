@@ -1,0 +1,452 @@
+{
+  "book_code": "1CH",
+  "book_name": "1 Chronicles",
+  "chapter": 11,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1CH-11-P1",
+      "title": "David Anointed King at Hebron",
+      "start_verse": 1,
+      "end_verse": 3
+    },
+    {
+      "id": "1CH-11-P2",
+      "title": "David Captures Jerusalem",
+      "start_verse": 4,
+      "end_verse": 9
+    },
+    {
+      "id": "1CH-11-P3",
+      "title": "David’s Mighty Warriors",
+      "start_verse": 10,
+      "end_verse": 47
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1CH-11-P1",
+      "is_poetry": false,
+      "analytical": "And all Israel assembled to David at Hebron, saying, “Behold, your bone and your flesh [are] we.",
+      "literary": "Then all Israel gathered to David at Hebron and said, “Truly, we are your bone and your flesh.",
+      "dynamic": "Then all Israel gathered to David at Hebron and said, “We are your own flesh and blood.",
+      "exegetical_note": "WLC paragraph start (first of 26 in ch. 11: vv. 1, 4, 10, 11, 22, and 26–46). Chapter 11 overview: 47 prose verses (520 WLC tokens), 7 occurrences of the Tetragrammaton (H3068: vv. 2, 3 bis, 9, 10, 14, 18), 2 occurrences of אֱלֹהִים (H430: vv. 2, 19), 4 Masoretic Ketiv/Qere pairs (vv. 11, 17, 20, 44), and 47 of 47 verses aligned in Swete’s Septuagint (1 Paralipomena, Codex Vaticanus [LXX-B]). Bypassing David’s seven-year reign in Hebron and the civil war with Ish-bosheth (2 Sam 1–4), the Chronicler moves directly from Saul’s death to כָל־יִשְׂרָאֵל (‘all Israel,’ Swete LXX πᾶς Ἰσραήλ) uniting behind David (compare 2 Sam 5:1 ‘all the tribes of Israel’). Consistently renders בָּשָׂר (H1320, ‘flesh’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1CH-11-P1",
+      "is_poetry": false,
+      "analytical": "Also yesterday, also three-days-ago, even when Saul was king, you [were] the [one] leading-out and the [one] bringing-in Israel; and YHWH your God said to you, ‘You shall shepherd my people Israel, and you shall be ruler [prince] over my people Israel.’”",
+      "literary": "Even in days gone by, while Saul was king, it was you who led Israel out and brought them in; and Yahweh your God said to you, ‘You will shepherd my people Israel, and you will be ruler over my people Israel.’”",
+      "dynamic": "Even in the past, while Saul was still king, you were the one who led Israel out to battle and brought them back. And Yahweh your God told you, ‘You will shepherd my people Israel, and you will become ruler over my people Israel.’”",
+      "exegetical_note": "Triple emphatic גַּם (H1571, ‘both yesterday and the day before, even when...’) underscores David’s proven military leadership (‘leading out and bringing in,’ Hiphil participles of יָצָא H3318 and בּוֹא H935). Renders H3068 as YHWH (OAV) and Yahweh (OLV/ODV), renders מֶלֶךְ (H4428, ‘king’) and נָגִיד (H5057, ‘ruler / prince’), and renders תִרְעֶה from רָעָה I (H7462, ‘shepherd,’ Swete LXX ποιμανεῖς). Swete LXX curiously reads καὶ εἶπεν Ἰσραήλ Κύριός σοι, intruding Ἰσραήλ and omitting אֱלֹהֶיךָ (‘your God’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1CH-11-P1",
+      "is_poetry": false,
+      "analytical": "And all [the] elders of Israel came to the king at Hebron, and David cut [made] for them a covenant in Hebron before YHWH; and they anointed David for king over Israel, according to [the] word of YHWH by [the] hand of Samuel.",
+      "literary": "So all the elders of Israel came to the king at Hebron, and David made a covenant with them at Hebron before Yahweh. And they anointed David king over Israel, according to the word of Yahweh by Samuel.",
+      "dynamic": "So all the elders of Israel came to David at Hebron, and he made a covenant with them there before Yahweh. Then they anointed David king over Israel, just as Yahweh had promised through Samuel.",
+      "exegetical_note": "Contains two occurrences of H3068 (rendered YHWH in OAV and Yahweh in OLV/ODV), consistently rendering כָּרַת + בְּרִית (H3772 + H1285, ‘cut / make a covenant’), מֶלֶךְ (H4428, ‘king’), and דָּבָר (H1697, ‘word’). The closing fulfillment clause כִּדְבַר יְהוָה בְּיַד־שְׁמוּאֵל (‘according to the word of Yahweh by the hand of Samuel,’ Swete LXX κατὰ τὸν λόγον Κυρίου διὰ χειρὸς Σαμουήλ) is unique to Chronicles (absent in 2 Sam 5:3), tying David’s accession explicitly to Samuel’s prophetic anointing (1 Sam 16)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1CH-11-P2",
+      "is_poetry": false,
+      "analytical": "And David and all Israel went to Jerusalem—that [is], Jebus—and there [were] the Jebusites, [the] inhabitants of the land.",
+      "literary": "Then David and all Israel marched to Jerusalem, that is, Jebus, where the Jebusites, the inhabitants of the land, lived.",
+      "dynamic": "Then David and all Israel marched against Jerusalem, which was then called Jebus, where the Jebusites, the native inhabitants of the land, were living.",
+      "exegetical_note": "WLC paragraph start. Chronicles expands 2 Sam 5:6 (‘the king and his men’) to דָּוִיד וְכָל־יִשְׂרָאֵל (‘David and all Israel’), making the capture of Jerusalem a unified national achievement; Swete LXX assimilates back toward Samuel (ὁ βασιλεὺς καὶ ἄνδρες αὐτοῦ). Collective singular הַיְבוּסִי (‘the Jebusites’) stands in apposition to plural construct participle יֹשְׁבֵי הָאָרֶץ (‘inhabitants of the land,’ אֶרֶץ H776)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1CH-11-P2",
+      "is_poetry": false,
+      "analytical": "And [the] inhabitants of Jebus said to David, “You shall not come here.” Yet David captured [the] stronghold of Zion—that [is], [the] City of David.",
+      "literary": "The inhabitants of Jebus said to David, “You will not enter here.” Nevertheless, David captured the stronghold of Zion, that is, the City of David.",
+      "dynamic": "The people of Jebus told David, “You are not getting in here!” Yet David captured the fortress of Zion, which became the City of David.",
+      "exegetical_note": "MT omits the Jebusite taunt concerning the blind and the lame (compare 2 Sam 5:6, 8). Renders מְצֻדַת (מְצוּדָה II, H4686, ‘stronghold / fortress,’ Swete LXX περιοχήν), distinct from the homograph ‘hunting net.’"
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1CH-11-P2",
+      "is_poetry": false,
+      "analytical": "And David said, “Everyone striking-down a Jebusite first shall be for chief and for commander.” And Joab son of Zeruiah went up first, and he became for chief.",
+      "literary": "David had said, “Whoever strikes down a Jebusite first will be chief and commander.” So Joab son of Zeruiah went up first and became chief.",
+      "dynamic": "David had declared, “Whoever is first to strike down the Jebusites will become chief and commander.” Joab son of Zeruiah led the attack first, so he became the chief commander.",
+      "exegetical_note": "Unique Chronicles narrative detail (compare 2 Sam 5:8, which mentions the water shaft without naming Joab): explains how יוֹאָב (‘Joab,’ H3097, son of David’s sister Zeruiah) attained supreme military leadership as רֹאשׁ (‘chief / head,’ H7218) and שַׂר (‘commander,’ H8269; Swete LXX εἰς ἄρχοντα καὶ εἰς στρατηγόν)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1CH-11-P2",
+      "is_poetry": false,
+      "analytical": "And David dwelt in the stronghold; therefore they called it [the] City of David.",
+      "literary": "Then David lived in the stronghold; therefore it was called the City of David.",
+      "dynamic": "David then took up residence in the fortress, and for that reason it was named the City of David.",
+      "exegetical_note": "MT uses בַּמְצָד (‘in the stronghold,’ H4679) and impersonal plural קָרְאוּ־לוֹ (‘they called it’), whereas 2 Sam 5:9 and Swete LXX (ἐκάλεσεν αὐτήν) read singular ‘he called it.’"
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1CH-11-P2",
+      "is_poetry": false,
+      "analytical": "And he built the city all-around, from the Millo and unto the surrounding-circuit; and Joab revived [restored] [the] remainder of the city.",
+      "literary": "He built up the city all around, from the Millo to the surrounding wall, and Joab restored the rest of the city.",
+      "dynamic": "He built up the city all around, from the Millo terraces to the outer perimeter, while Joab repaired the rest of the city.",
+      "exegetical_note": "Consistently renders בָּנָה (H1129, ‘build’). הַמִּלּוֹא (‘the Millo,’ H4407, from מָלֵא ‘fill’) refers to the stepped stone retaining terraces on the eastern slope of Jerusalem. The Late Biblical Hebrew Piel yiqtol יְחַיֶּה (from חָיָה H2421, literally ‘keep alive / revive’) carries the architectural sense ‘restore / repair’ (compare Neh 3:34 [EV 4:2]). Swete LXX diverges sharply, omitting both the Millo and Joab and reading instead καὶ ἐπολέμησεν καὶ ἔλαβεν τὴν πόλιν (‘and he fought and took the city’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1CH-11-P2",
+      "is_poetry": false,
+      "analytical": "And David went going and growing-great, and YHWH of Hosts [was] with him.",
+      "literary": "And David grew greater and greater, for Yahweh of Hosts was with him.",
+      "dynamic": "David grew more and more powerful, because Yahweh of Hosts was with him.",
+      "exegetical_note": "Hebrew paired infinitives absolute הָלוֹךְ וְגָדוֹל (‘going and growing great’) express continuous increase. Preserves the divine epithet יְהוָה צְבָאוֹת (H3068 + H6635: YHWH of Hosts in OAV, Yahweh of Hosts in OLV/ODV; note 2 Sam 5:10 reads יְהוָה אֱלֹהֵי צְבָאוֹת). Swete LXX renders Κύριος Παντοκράτωρ (‘Lord Almighty’), a consistent Old Greek signature of 1 Paralipomena (compare 17:7, 24)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Now these [are the] chiefs of the mighty-men whom David had, the [ones] strengthening-themselves with him in his kingdom, with all Israel, to make him king, according to [the] word of YHWH concerning Israel.",
+      "literary": "Now these are the chiefs of David’s mighty warriors, who gave him strong support in his kingdom, together with all Israel, to make him king, according to the word of Yahweh concerning Israel.",
+      "dynamic": "These are the leaders of David’s mighty warriors, who stood firmly with him in his kingdom alongside all Israel to make him king, just as Yahweh had promised concerning Israel.",
+      "exegetical_note": "WLC paragraph start. Programmatic Chronicler introduction (absent from 2 Sam 23:8) relocating the roster of David’s elite warriors from the closing appendix of Samuel to David’s enthronement. Hithpael participle הַמִּתְחַזְּקִים (חָזַק H2388, ‘show oneself strong / give strong support’) highlights collaborative national loyalty. Consistently renders גִּבּוֹר (H1368, ‘mighty warrior’), מַלְכוּת (H4438, ‘kingdom’), מָלַךְ (H4427, Hiphil ‘make king’), דָּבָר (H1697, ‘word’), and H3068 (YHWH/Yahweh)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "And this [is the] number of the mighty-men whom David had: Jashobeam son of a Hachmonite, chief of the officers [captains]; he brandished his spear over three hundred slain at one time.",
+      "literary": "This is the roll of David’s mighty warriors: Jashobeam, a Hachmonite, was chief of the captains; he wielded his spear against three hundred slain at one time.",
+      "dynamic": "Here is the roster of David’s mighty warriors: Jashobeam the Hachmonite was chief of the officers; he wielded his spear against three hundred men and killed them in a single encounter.",
+      "exegetical_note": "WLC paragraph start. Masoretic Ketiv/Qere pair: Ketiv השלושים (‘the Thirty,’ H7970, reflected in Swete LXX πρῶτος τῶν τριάκοντα ‘first of the Thirty’) vs Qere הַשָּׁלִישִׁים (‘the officers / captains / third-rank royal adjutants,’ שָׁלִישׁ H7991, overriding the homograph ‘sistrum’; identical Ketiv/Qere recurs at 12:19); all three English renderings follow Qere. Jashobeam son of a Hachmonite (יָשָׁבְעָם בֶּן־חַכְמוֹנִי, H3434, H2453; compare 2 Sam 23:8 ‘Josheb-basshebeth a Tahchemonite’) wields his spear (חֲנִיתוֹ, Swete LXX ῥομφαίαν ‘sword’) against three hundred slain (חָלָל H2491, overriding ‘profaned’; compare eight hundred in 2 Sam 23:8)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "And after him [was] Eleazar son of Dodo the Ahohite; he [was] among [the] three mighty-men.",
+      "literary": "Next to him was Eleazar son of Dodo the Ahohite, who was one of the three mighty warriors.",
+      "dynamic": "Next to him was Eleazar son of Dodo the Ahohite, one of the three elite warriors.",
+      "exegetical_note": "Eleazar son of Dodo the Ahohite (אֶלְעָזָר בֶּן־דּוֹדוֹ הָאֲחוֹחִי; compare 2 Sam 23:9 Qere דּוֹדוֹ / Ketiv דדי) stands second in the elite trio (בִּשְׁלוֹשָׁה הַגִּבֹּרִים, Swete LXX ἐν τοῖς τρισὶν δυνατοῖς)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "He was with David at Pas-dammim, and the Philistines were gathered there for the battle; and a plot of the field was full of barley, and the people fled from before [the] Philistines.",
+      "literary": "He was with David at Pas-dammim when the Philistines were gathered there for battle. There was a plot of ground full of barley, and the troops fled before the Philistines.",
+      "dynamic": "He was with David at Pas-dammim where the Philistines had assembled for battle. There was a field full of barley there, and the Israelite troops fled before the Philistines.",
+      "exegetical_note": "Pas-dammim (בַּפַּס דַּמִּים H6450, Swete LXX ἐν Φασοδομή) corresponds to Ephes-dammim in 1 Sam 17:1. Between נֶאֱסְפוּ־שָׁם (‘were gathered there,’ retained in Leningrad Codex) and וַתְּהִי חֶלְקַת הַשָּׂדֶה (‘and there was a plot of the field’), Chronicles abridges—or reflects an early scribal skip across—2 Sam 23:9–11, merging Eleazar’s stand with that of Shammah son of Agee and reading שְׂעוֹרִים (‘barley,’ Swete LXX κριθῶν) in place of 2 Sam 23:11 ‘lentils.’"
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "And they took-their-stand in [the] midst of the plot and delivered it, and they struck down [the] Philistines; and YHWH saved [wrought] a great deliverance.",
+      "literary": "But they took their stand in the middle of the plot, defended it, and struck down the Philistines; and Yahweh brought about a great victory.",
+      "dynamic": "Yet they took their stand in the middle of that field, defended it, and struck down the Philistines, and Yahweh won a great victory.",
+      "exegetical_note": "MT uses plural wayyiqtol verbs וַיִּתְיַצְּבוּ ... וַיַּצִּילוּהָ וַיַּכּוּ (‘they took their stand ... delivered it ... struck down’), depicting David and Eleazar fighting side by side; Swete LXX (ἔστη ... ἔσωσεν ... ἐπάταξεν) and 2 Sam 23:12 use singular verbs. Cognate accusative וַיּוֹשַׁע יְהוָה תְּשׁוּעָה גְדוֹלָה (H3467 + H3068 + H8668, literally ‘and YHWH saved a great deliverance’) honors H3068 as YHWH (OAV) and Yahweh (OLV/ODV)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "And three from the thirty chief-[men] went down to the rock, to David, to [the] cave of Adullam, while [an] encampment of [the] Philistines [was] encamping in [the] Valley of Rephaim.",
+      "literary": "Three of the thirty chief men went down to the rock to David, at the cave of Adullam, while a Philistine camp was pitched in the Valley of Rephaim.",
+      "dynamic": "Three of the thirty chief warriors went down to the rock to meet David at the cave of Adullam, while a Philistine army was camped in the Valley of Rephaim.",
+      "exegetical_note": "Collective singular appositive רֹאשׁ (‘chief [men],’ H7218; Swete LXX τριάκοντα ἀρχόντων) modifies הַשְּׁלוֹשִׁים (‘the thirty’). MT reads עַל־הַצֻּר (‘to the rock,’ Swete LXX εἰς τὴν πέτραν) where 2 Sam 23:13 reads אֶל־קָצִיר (‘at harvest time’). Consistently renders מַחֲנֶה (H4264, ‘camp’). Swete LXX translates עֵמֶק רְפָאִים (‘Valley of Rephaim,’ southwest of Jerusalem) as κοιλάδι τῶν γιγάντων (‘Valley of the Giants’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "And David [was] then in the stronghold, and [a] garrison of [the] Philistines [was] then in Bethlehem.",
+      "literary": "David was then in the stronghold, and a garrison of the Philistines was then at Bethlehem.",
+      "dynamic": "At that time David was in the stronghold, and a Philistine garrison was stationed in Bethlehem.",
+      "exegetical_note": "Renders בַּמְּצוּדָה (‘in the stronghold,’ H4686, distinct from ‘hunting net’) and נְצִיב (‘garrison / military outpost,’ H5333, Swete LXX σύστεμα), matching 2 Sam 23:14."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "And David longed and said, “Who will give-me-to-drink water from [the] cistern of Bethlehem which [is] at the gate?”",
+      "literary": "David sighed with longing and said, “If only someone would bring me water to drink from the cistern of Bethlehem that stands by the gate!”",
+      "dynamic": "David longed for water and said, “Oh, that someone would bring me a drink of water from the well by the gate of Bethlehem!”",
+      "exegetical_note": "Masoretic Ketiv/Qere pair: Ketiv ויתאו (defective apocopated Hithpael wayyiqtol of אָוָה H183 ‘long / desire,’ compare 2 Sam 23:15 וַיִּתְאַוֶּה) vs Qere וַיִּתְאָיו (plene spelling with yod; Swete LXX ἐπεθύμησεν); all three English renderings follow Qere (sense identical). Interrogative מִי יַשְׁקֵנִי (‘Who will give me to drink?’) functions idiomatically as an ardent wish. בּוֹר (H953) denotes a rock-cut cistern or well."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "So the three broke-through into [the] camp of [the] Philistines and drew water from [the] cistern of Bethlehem which [is] at the gate, and they carried [it] and brought [it] to David; yet David was not willing to drink it, and he poured it out as a drink-offering to YHWH.",
+      "literary": "Then the three broke through the camp of the Philistines, drew water from the well of Bethlehem that was by the gate, and carried it and brought it to David. But David would not drink it; he poured it out as a drink offering to Yahweh.",
+      "dynamic": "So the three warriors broke through the Philistine camp, drew water from the well by the gate of Bethlehem, and carried it back to David. Yet David refused to drink it; instead, he poured it out as an offering to Yahweh.",
+      "exegetical_note": "Consistently renders מַחֲנֶה (H4264, ‘camp’) and H3068 (rendered YHWH in OAV and Yahweh in OLV/ODV; Swete LXX τῷ κυρίῳ). Chronicles uses Piel wayyiqtol וַיְנַסֵּךְ (‘poured out as a libation / drink offering,’ נָסַךְ H5258, Swete LXX ἔσπεισεν) where 2 Sam 23:16 uses Hiphil וַיַּסֵּךְ."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "And he said, “Far-be-it to me before my God from doing this! Shall I drink [the] blood of these men at [the price of] their lives? For at [the risk of] their lives they brought it.” And he was not willing to drink it. These [things] [the] three mighty-men did.",
+      "literary": "He said, “Far be it from me before my God to do this! Should I drink the blood of these men at the risk of their lives? For at the risk of their lives they brought it.” Therefore he refused to drink it. These deeds the three mighty warriors performed.",
+      "dynamic": "He declared, “Far be it from me before my God to do such a thing! Could I drink the blood of these men at the cost of their lives? For they risked their very lives to bring it!” So he refused to drink it. Such were the exploits of the three mighty warriors.",
+      "exegetical_note": "MT substitutes מֵאֱלֹהַי (‘before my God,’ אֱלֹהִים H430, Swete LXX ὁ θεός) for יְהוָה of 2 Sam 23:17. Twice repeats בְנַפְשׁוֹתָם (beth pretii with נֶפֶשׁ H5315 ‘life / living self,’ ‘at the cost/risk of their lives,’ Swete LXX ἐν ψυχαῖς αὐτῶν), likening the perilous water to sacred blood forbidden for consumption (Lev 17:10–14). Consistently renders עָשָׂה (H6213, ‘do’) and גִּבּוֹר (H1368, ‘mighty warrior’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "And Abishai brother of Joab—he was chief of the Three; and he brandished his spear over three hundred slain, and to him [was] a name among the Three.",
+      "literary": "Now Abishai, the brother of Joab, was chief of the Three. He wielded his spear against three hundred slain and won a name among the Three.",
+      "dynamic": "Abishai, the brother of Joab, was chief of the Three. He wielded his spear against three hundred men and killed them, winning renown among the Three.",
+      "exegetical_note": "High-impact Masoretic Ketiv/Qere pair: Ketiv ולא (‘and he did NOT [have] a name among the Three,’ negative particle לֹא) vs Qere וְלוֹ (‘and to him [was] a name / he won renown among the Three,’ preposition לְ with 3ms suffix, matching Swete LXX καὶ οὗτος ἦν ὀνομαστὸς ἐν τοῖς τρισίν and 2 Sam 23:18 וְלוֹ־שֵׁם); all three English renderings strictly follow Qere. MT spells Abishai defectively as אַבְשַׁי (H52, as in 2:16) and refers to ‘the Three’ (הַשְּׁלוֹשָׁה, which some interpreters compare with ‘the Thirty’ given the statement in v. 21 that he did not attain to the original Three). Swete LXX again renders חֲנִיתוֹ (‘his spear’) as ῥομφαίαν (‘sword’) and adds ἐν καιρῷ ἑνί (‘at one time’). The Leningrad Codex marks a minor cantillation variant on הוּא."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Of the Three, by two [doubly] he was honored, and he became to them for a commander; yet unto the Three he did not attain.",
+      "literary": "Of the Three he was doubly honored and became their commander, yet he did not attain to the Three.",
+      "dynamic": "He held double honor among the Three and served as their commander, yet he did not attain to the rank of the original Three.",
+      "exegetical_note": "Crux phrase מִן־הַשְּׁלוֹשָׁה בַשְּׁנַיִם נִכְבָּד (‘of the Three, by two [i.e., doubly / above the other two] he was honored,’ Swete LXX ἀπὸ τῶν τριῶν ὑπὲρ τοὺς δύο ἔνδοξος), corresponding to 2 Sam 23:19 מִן־הַשְּׁלוֹשָׁה הֲכִי נִכְבָּד (‘was he not most honored of the Three?’—a close consonantal divergence between הֲכִי and בַשְּׁנַיִם). Consistently renders שַׂר (H8269, ‘commander’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Benaiah son of Jehoiada, son of a man of valor, great of deeds, from Kabzeel—he struck down [the] two Ariels [lion-like heroes] of Moab; and he went down and struck down the lion in [the] midst of the pit on a day of the snow.",
+      "literary": "Benaiah son of Jehoiada was a valiant man of Kabzeel, a doer of mighty deeds; he struck down two Ariels of Moab. He also went down and struck down a lion in a pit on a snowy day.",
+      "dynamic": "Benaiah son of Jehoiada, a valiant warrior from Kabzeel who accomplished great exploits, struck down two lion-like champions of Moab. He also went down into a pit on a snowy day and killed a lion.",
+      "exegetical_note": "WLC paragraph start. Strictly preserves proper name יְהוֹיָדָע (‘Jehoiada,’ H3077) and renders חַיִל (H2428, ‘valor,’ in בֶּן־אִישׁ־חַיִל ‘son of a valiant man,’ i.e., a man of valor; compare 2 Sam 23:20). The epithet שְׁנֵי אֲרִיאֵל מוֹאָב (H739, Swete LXX τοὺς δύο ἀριὴλ Μωάβ) means ‘two lion-like heroes of Moab’ (or ‘two sons of Ariel of Moab,’ juxtaposing אֲרִיאֵל with הָאֲרִי ‘the lion’ in the next clause)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "And he struck down the Egyptian man, a man of stature, five by the cubit; and in [the] hand of the Egyptian [was] a spear like a beam of weavers; and he went down to him with the rod [club], and he wrenched the spear from [the] hand of the Egyptian and killed him with his [own] spear.",
+      "literary": "He also struck down an Egyptian, a man of great stature, five cubits tall. In the Egyptian’s hand was a spear like a weaver’s beam, but Benaiah went down to him with a club, wrenched the spear from the Egyptian’s hand, and killed him with his own spear.",
+      "dynamic": "He also struck down an Egyptian warrior of imposing stature, five cubits tall. The Egyptian carried a spear as thick as a weaver’s beam, but Benaiah went down against him with only a club, tore the spear out of the Egyptian’s hand, and killed him with his own spear.",
+      "exegetical_note": "Renders אִישׁ מִדָּה (‘man of stature / measure,’ מִדָּה I H4060, overriding the homograph ‘tribute’) and חָמֵשׁ בָּאַמָּה (‘five cubits [tall],’ אַמָּה H520, roughly seven and a half feet, overriding ‘foundation’). Chronicles specifies both the giant’s height and the weaver’s-beam comparison (כִּמְנוֹר אֹרְגִים, echoing Goliath in 1 Sam 17:7 and 1 Chr 20:5), details absent in 2 Sam 23:21. Swete LXX renders ἄνδρα ὁρατὸν πεντάπηχυν (‘a notable man five cubits tall’). Consistently renders שֵׁבֶט (H7626, ‘rod / staff / club’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "These [things] Benaiah son of Jehoiada did, and to him [was] a name among [the] three mighty-men.",
+      "literary": "These things Benaiah son of Jehoiada did, and he won a name alongside the three mighty warriors.",
+      "dynamic": "These were the deeds of Benaiah son of Jehoiada, and he gained renown alongside the three mighty warriors.",
+      "exegetical_note": "Uses the longer spelling בְּנָיָהוּ (H1141, compared with בְּנָיָה in v. 22) and repeats the formula of v. 20 (וְלוֹ־שֵׁם בִּשְׁלוֹשָׁה הַגִּבֹּרִים, Swete LXX καὶ τούτῳ ὄνομα ἐν τοῖς τρισὶν τοῖς δυνατοῖς)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Beyond the Thirty, behold, he [was] honored, yet unto the Three he did not attain; and David set him over his bodyguard.",
+      "literary": "He was indeed more honored than the Thirty, yet he did not attain to the Three. And David appointed him over his bodyguard.",
+      "dynamic": "He was held in greater honor than the Thirty, though he did not match the rank of the Three. David placed him in charge of his personal guard.",
+      "exegetical_note": "Comparative מִן־הַשְּׁלוֹשִׁים with emphatic הִנּוֹ (‘behold him / indeed he,’ H2005 + 3ms suffix; Swete LXX ὑπὲρ τοὺς τριάκοντα ἔνδοξος οὗτος). מִשְׁמַעְתּוֹ (H4928, from שָׁמַע ‘hear / obey’) denotes the king’s loyal personal bodyguard (compare 2 Sam 23:23; Swete LXX renders πατριὰν αὐτοῦ ‘his clan’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Now [the] mighty-men of the forces [were]: Asahel brother of Joab; Elhanan son of Dodo of Bethlehem;",
+      "literary": "The mighty warriors of the armies were: Asahel the brother of Joab, Elhanan son of Dodo of Bethlehem,",
+      "dynamic": "The mighty warriors of the army were: Asahel the brother of Joab, Elhanan son of Dodo from Bethlehem,",
+      "exegetical_note": "WLC paragraph start (the first of 21 consecutive Masoretic paragraph markers across vv. 26–46, formatting the warriors’ roster as a formal military roll). Plural construct phrase וְגִבּוֹרֵי הַחֲיָלִים (‘and mighty warriors of the forces,’ H1368 + H2428, Swete LXX δυνατοὶ τῶν δυνάμεων) introduces the extended list paralleling 2 Sam 23:24–39 and expanding it by sixteen additional warriors in vv. 41b–47."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Shammoth the Harorite, Helez the Pelonite,",
+      "literary": "Shammoth the Harorite, Helez the Pelonite,",
+      "dynamic": "Shammoth the Harorite, Helez the Pelonite,",
+      "exegetical_note": "WLC paragraph start. MT reads שַׁמּוֹת הַהֲרוֹרִי (‘Shammoth the Harorite,’ H8054, H2033; compare 2 Sam 23:25 ‘Shammah the Harodite’ and 1 Chr 27:8 ‘Shamhuth the Izrahite’) and חֶלֶץ הַפְּלוֹנִי (‘Helez the Pelonite,’ H2503, H6397; compare 2 Sam 23:26 ‘the Paltite’)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Ira son of Ikkesh the Tekoite, Abiezer the Anathothite,",
+      "literary": "Ira son of Ikkesh the Tekoite, Abiezer the Anathothite,",
+      "dynamic": "Ira son of Ikkesh from Tekoa, Abiezer from Anathoth,",
+      "exegetical_note": "WLC paragraph start. Matches 2 Sam 23:26–27 (compare 1 Chr 27:9, 12, where both Ira the Tekoite and Abiezer the Anathothite command monthly military divisions)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Sibbecai the Hushathite, Ilai the Ahohite,",
+      "literary": "Sibbecai the Hushathite, Ilai the Ahohite,",
+      "dynamic": "Sibbecai the Hushathite, Ilai the Ahohite,",
+      "exegetical_note": "WLC paragraph start. Sibbecai (סִבְּכַי H5444, also in 2 Sam 21:18; 1 Chr 20:4; 27:11) corresponds to ‘Mebunnai’ in 2 Sam 23:27; Ilai (עִילַי H5866, Swete LXX Ἠλεί) corresponds to ‘Zalmon’ in 2 Sam 23:28."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Maharai the Netophathite, Heled son of Baanah the Netophathite,",
+      "literary": "Maharai the Netophathite, Heled son of Baanah the Netophathite,",
+      "dynamic": "Maharai from Netophah, Heled son of Baanah from Netophah,",
+      "exegetical_note": "WLC paragraph start. MT spells חֵלֶד (‘Heled,’ H2466; compare ‘Heleb’ in 2 Sam 23:29 and ‘Heldai’ in 1 Chr 27:15); Maharai also commands the tenth monthly division in 1 Chr 27:13."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Ithai son of Ribai from Gibeah of [the] sons of Benjamin, Benaiah the Pirathonite,",
+      "literary": "Ithai son of Ribai from Gibeah of the Benjaminites, Benaiah the Pirathonite,",
+      "dynamic": "Ithai son of Ribai from Gibeah in Benjamin, Benaiah from Pirathon,",
+      "exegetical_note": "WLC paragraph start. MT spells אִיתַי (‘Ithai,’ H863; compare ‘Ittai’ in 2 Sam 23:29). Benaiah the Pirathonite (distinguished from Benaiah son of Jehoiada in v. 22) later commands the eleventh monthly division in 1 Chr 27:14."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Hurai from [the] wadis of Gaash, Abiel the Arbathite,",
+      "literary": "Hurai from the brooks of Gaash, Abiel the Arbathite,",
+      "dynamic": "Hurai from the valleys of Gaash, Abiel from Beth-arabah,",
+      "exegetical_note": "WLC paragraph start. MT reads חוּרַי (‘Hurai,’ H2360; Swete LXX Οὑρεί; compare ‘Hiddai’ in 2 Sam 23:30, daleth/resh interchange) and אֲבִיאֵל (‘Abiel,’ H22; compare ‘Abi-albon’ in 2 Sam 23:31). נַחֲלֵי גָעַשׁ (‘wadis / brooks of Gaash,’ H5158 + H1608) is transliterated in Swete LXX as ναχαλεὶ Γάας."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Azmaveth the Baharumite, Eliahba the Shaalbonite,",
+      "literary": "Azmaveth the Baharumite, Eliahba the Shaalbonite,",
+      "dynamic": "Azmaveth from Bahurim, Eliahba from Shaalbon,",
+      "exegetical_note": "WLC paragraph start. Gentilic הַבַּחֲרוּמִי (‘the Baharumite,’ H978, from Bahurim; compare metathesized ‘Barhumite’ in 2 Sam 23:31). Swete LXX renders Ἀζβὼν ὁ Βεερμείν, Σαμαβὰ ὁ Ὁμεί."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "[the] sons of Hashem the Gizonite, Jonathan son of Shagee the Hararite,",
+      "literary": "the sons of Hashem the Gizonite, Jonathan son of Shagee the Hararite,",
+      "dynamic": "the sons of Hashem the Gizonite, Jonathan son of Shagee the Hararite,",
+      "exegetical_note": "WLC paragraph start. MT reads בְּנֵי הָשֵׁם הַגִּזוֹנִי (‘the sons of Hashem the Gizonite,’ H2044, H1493; compare 2 Sam 23:32 ‘sons of Jashen’—Swete LXX reads singular Βενναίας ὁ Σομολογεννουνείν) and יוֹנָתָן בֶּן־שָׁגֵה הַהֲרָרִי (‘Jonathan son of Shagee the Hararite,’ H7681, H2043 ‘hill-country man / Hararite’)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Ahiam son of Sacar the Hararite, Eliphal son of Ur,",
+      "literary": "Ahiam son of Sacar the Hararite, Eliphal son of Ur,",
+      "dynamic": "Ahiam son of Sacar the Hararite, Eliphal son of Ur,",
+      "exegetical_note": "WLC paragraph start. MT reads שָׂכָר (‘Sacar,’ H7940; compare ‘Sharar’ in 2 Sam 23:33) and אֱלִיפַל בֶּן־אוּר (‘Eliphal son of Ur,’ H465, H218; compare ‘Eliphelet son of Ahasbai’ in 2 Sam 23:34)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Hepher the Mecherathite, Ahijah the Pelonite,",
+      "literary": "Hepher the Mecherathite, Ahijah the Pelonite,",
+      "dynamic": "Hepher the Mecherathite, Ahijah the Pelonite,",
+      "exegetical_note": "WLC paragraph start. MT reads חֵפֶר הַמְּכֵרָתִי (‘Hepher the Mecherathite,’ H2660, H4382) and אֲחִיָּה הַפְּלֹנִי (‘Ahijah the Pelonite,’ H281, H6397; compare 2 Sam 23:34, which lists Eliam son of Ahithophel the Gilonite in this slot)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Hezro the Carmelite, Naarai son of Ezbai,",
+      "literary": "Hezro the Carmelite, Naarai son of Ezbai,",
+      "dynamic": "Hezro from Carmel, Naarai son of Ezbai,",
+      "exegetical_note": "WLC paragraph start. Matches 2 Sam 23:35 Ketiv חצרו (‘Hezro’; Qere חֶצְרַי ‘Hezrai’) and reads נַעֲרַי בֶּן־אֶזְבָּי (‘Naarai son of Ezbai,’ H5293, H229) where 2 Sam 23:35 reads ‘Paarai the Arbite.’"
+    },
+    {
+      "verse": 38,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Joel brother of Nathan, Mibhar son of Hagri,",
+      "literary": "Joel the brother of Nathan, Mibhar son of Hagri,",
+      "dynamic": "Joel the brother of Nathan, Mibhar son of Hagri,",
+      "exegetical_note": "WLC paragraph start. MT reads יוֹאֵל אֲחִי נָתָן (‘Joel brother of Nathan’; Swete LXX reads υἱὸς Ναθάν ‘son of Nathan,’ matching 2 Sam 23:36 ‘Igal son of Nathan of Zobah’) and מִבְחָר בֶּן־הַגְרִי (‘Mibhar son of Hagri,’ H4006, H1905; compare 2 Sam 23:36 ‘Bani the Gadite’)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Zelek the Ammonite, Naharai the Berothite, [the] armor-bearer of Joab son of Zeruiah,",
+      "literary": "Zelek the Ammonite, Naharai the Berothite, the armor-bearer of Joab son of Zeruiah,",
+      "dynamic": "Zelek the Ammonite, Naharai from Beeroth, who was the armor-bearer of Joab son of Zeruiah,",
+      "exegetical_note": "WLC paragraph start. Matches 2 Sam 23:37 (compare Ketiv נשאי / Qere נֹשֵׂא ‘bearer’ there with singular participle נֹשֵׂא כְּלֵי יוֹאָב here, Swete LXX αἴρων σκεύη). Zelek the Ammonite illustrates the presence of loyal non-Israelite warriors in David’s inner guard."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Ira the Ithrite, Gareb the Ithrite,",
+      "literary": "Ira the Ithrite, Gareb the Ithrite,",
+      "dynamic": "Ira the Ithrite, Gareb the Ithrite,",
+      "exegetical_note": "WLC paragraph start. Matches 2 Sam 23:38 verbatim. The Ithrites (הַיִּתְרִי H3505) were a clan of Kiriath-jearim (1 Chr 2:53)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Uriah the Hittite, Zabad son of Ahlai,",
+      "literary": "Uriah the Hittite, Zabad son of Ahlai,",
+      "dynamic": "Uriah the Hittite, Zabad son of Ahlai,",
+      "exegetical_note": "WLC paragraph start. Whereas 2 Sam 23:39 concludes the roster with Uriah the Hittite and a summary total of thirty-seven, Chronicles seamlessly extends the roll with sixteen additional warriors (vv. 41b–47), many from Transjordanian tribes (Reuben, Moab, Aroer, Ashtaroth)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Adina son of Shiza the Reubenite, a chief of the Reubenites, and with him thirty,",
+      "literary": "Adina son of Shiza the Reubenite, a leader of the Reubenites, and thirty with him,",
+      "dynamic": "Adina son of Shiza the Reubenite, a leader of the Reubenites who had thirty men under him,",
+      "exegetical_note": "WLC paragraph start. Marks a distinctive Transjordanian contingent in the Chronicler’s expanded list: Adina (עֲדִינָא H5721) is רֹאשׁ לָראוּבֵנִי (‘a chief of the Reubenites,’ H7218) with וְעָלָיו שְׁלוֹשִׁים (‘and beside/with him thirty,’ Swete LXX καὶ ἐπ᾽ αὐτῷ τριάκοντα)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Hanan son of Maacah, and Joshaphat the Mithnite,",
+      "literary": "Hanan son of Maacah, Joshaphat the Mithnite,",
+      "dynamic": "Hanan son of Maacah, Joshaphat the Mithnite,",
+      "exegetical_note": "WLC paragraph start. Joshaphat’s gentilic הַמִּתְנִי (‘the Mithnite,’ H4981, Swete LXX ὁ Βαιθανεί) occurs only here in the Old Testament."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Uzzia the Ashterathite, Shama and Jeiel [the] sons of Hotham the Aroerite,",
+      "literary": "Uzzia the Ashterathite, Shama and Jeiel the sons of Hotham the Aroerite,",
+      "dynamic": "Uzzia from Ashtaroth, Shama and Jeiel the sons of Hotham from Aroer,",
+      "exegetical_note": "WLC paragraph start. Masoretic Ketiv/Qere pair: Ketiv ויעואל (‘and Jeuel’) vs Qere וִיעִיאֵל (‘and Jeiel,’ H3273, Swete LXX Ἰειά; compare the identical Ketiv/Qere at 9:35); all three English renderings follow Qere. Both Ashtaroth (Bashan) and Aroer (Reuben/Gad) are Transjordanian towns."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Jediael son of Shimri, and Joha his brother the Tizite,",
+      "literary": "Jediael son of Shimri and his brother Joha the Tizite,",
+      "dynamic": "Jediael son of Shimri and his brother Joha the Tizite,",
+      "exegetical_note": "WLC paragraph start. Gentilic הַתִּיצִי (‘the Tizite,’ H8491, Swete LXX ὁ Ἰεασεί) is a hapax legomenon of uncertain geographic identification."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Eliel the Mahavite, and Jeribai and Joshaviah [the] sons of Elnaam, and Ithmah the Moabite,",
+      "literary": "Eliel the Mahavite, Jeribai and Joshaviah the sons of Elnaam, Ithmah the Moabite,",
+      "dynamic": "Eliel the Mahavite, Jeribai and Joshaviah the sons of Elnaam, Ithmah the Moabite,",
+      "exegetical_note": "WLC paragraph start. MT reads הַמַּחֲוִים (plural gentilic or clan designation, H4233, Swete LXX ὁ Μιεί, traditionally rendered ‘the Mahavite’) and closes with another loyal non-Israelite warrior, Ithmah the Moabite (יִתְמָה הַמּוֹאָבִי H3495, H4125)."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "1CH-11-P3",
+      "is_poetry": false,
+      "analytical": "Eliel, and Obed, and Jaasiel the Mezobaite.",
+      "literary": "Eliel, Obed, and Jaasiel the Mezobaite.",
+      "dynamic": "Eliel, Obed, and Jaasiel from Zobah.",
+      "exegetical_note": "Concludes the Chronicler’s expanded warrior roster. The unique designation הַמְּצֹבָיָה (H4677, Swete LXX ὁ Μειναβειά) combines the definite article with a place-name element traditionally vocalized as ‘the Mezobaite’ or interpreted as ‘of Zobah’ (מִצּוֹבָה)."
+    }
+  ]
+}

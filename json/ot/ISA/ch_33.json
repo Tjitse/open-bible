@@ -1,0 +1,251 @@
+{
+  "book_code": "ISA",
+  "book_name": "Isaiah",
+  "chapter": 33,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "ISA-33-P1",
+      "title": "Woe to the Destroyer and Prayer to Yahweh Exalted",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "ISA-33-P2",
+      "title": "The Land Mourns and Yahweh Rises in Consuming Fire",
+      "start_verse": 7,
+      "end_verse": 12
+    },
+    {
+      "id": "ISA-33-P3",
+      "title": "Who Can Dwell with the Consuming Fire?",
+      "start_verse": 13,
+      "end_verse": 16
+    },
+    {
+      "id": "ISA-33-P4",
+      "title": "The King in His Beauty and Zion’s Unshakable Peace",
+      "start_verse": 17,
+      "end_verse": 24
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "ISA-33-P1",
+      "is_poetry": true,
+      "analytical": "Woe [to you], destroyer, though you [were] not destroyed,\nand treacherous-one, though they did not deal-treacherously with him!\nWhen you finish destroying, you will be destroyed;\nwhen you complete dealing-treacherously, they will deal-treacherously with you.",
+      "literary": "Woe to you who devastate yet have never been devastated,\nyou who deal falsely when no one has dealt falsely with you!\nOnce your devastation ends, you will be devastated;\nonce your treachery is done, others will betray you.",
+      "dynamic": "Woe to you, ruthless destroyer, who have never been destroyed yourself,\nand treacherous betrayer, whom no one has ever betrayed!\nThe moment you finish destroying, you yourself will be destroyed;\nthe moment you finish betraying, others will betray you in return!",
+      "exegetical_note": "Opens the sixth and culminating woe-oracle of chs. 28–33 with fierce poetic lex talionis pairing שָׁדַד (‘destroy / devastate’, H7703, four times including rare Qal passive תּוּשַּׁד ‘you will be destroyed’) and בָּגַד (‘deal treacherously / betray’, H898, four times). Note the sudden person shift from third-person בוֹ (‘with him’) to second-person pausal בָךְ (‘with you’, pointed feminine singular in MT) and the biblical hapax כַּנְּלֹתְךָ (tagged נָלָה H5239 ‘complete’, parallel to Hiphil כַּהֲתִמְךָ from תָּמַם H8552, often understood as a variant or cognate of כָּלָה ‘finish’). Swete LXX closes with a striking simile not in MT: ὡς σὴς ἐφ᾽ ἱματίου οὕτως ἡττήσονται (‘like a moth on a garment, so they will be worsted’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "ISA-33-P1",
+      "is_poetry": true,
+      "analytical": "YHWH, be-gracious to us; for you we have waited!\nBe their arm every morning,\nalso our salvation in [the] time of distress.",
+      "literary": "Yahweh, show us grace; for you we wait.\nBe their arm at every morning’s break,\nour salvation in the day of distress.",
+      "dynamic": "Yahweh, show us your grace; we have placed our hope in you!\nBe their strong arm morning by morning,\nand our deliverance in the hour of trouble.",
+      "exegetical_note": "Shifts abruptly into communal liturgical prayer addressing יְהוָה (‘Yahweh’, H3068) with חָנֵּנוּ (חָנַן I H2603, ‘be gracious to us’) and Piel קִוִּינוּ (קָוָה H6960, ‘we wait eagerly’). Masoretic text features a classic prophetic pronoun shift (enallage) from first-person plural (‘us / we / our’) to third-person plural זְרֹעָם (‘their arm’, H2220—referring to Zion’s defenders, though some ancient versions harmonize to ‘our arm’). Remarkably, Swete LXX misread זְרֹעָם (‘their arm’) as זַרְעָם (‘their seed’), rendering ἐγενήθη τὸ σπέρμα τῶν ἀπειθούντων εἰς ἀπώλειαν (‘the seed of the disobedient came to ruin’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "ISA-33-P1",
+      "is_poetry": true,
+      "analytical": "At [the] sound of tumult, peoples have fled;\nat your rising-up, nations have scattered.",
+      "literary": "At the sound of the roar, peoples take flight;\nat your rising, nations disperse.",
+      "dynamic": "At the sound of your thunderous voice, peoples flee in panic;\nwhen you rise in majesty, whole nations scatter!",
+      "exegetical_note": "Celebrates Yahweh’s theophanic intervention using prophetic perfects נָדְדוּ (‘flee / retreat’, H5074) and נָפְצוּ (‘scatter / shatter’, H5310). קוֹל הָמוֹן (‘sound of tumult / roar’, H6963 + H1995) pairs with rare feminine noun רֹמֵמֻת (‘uprising / majestic ascent’, H7427, occurring only here in the Hebrew Bible; Swete LXX paraphrases both phrases with τοῦ φόβου ‘of terror’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "ISA-33-P1",
+      "is_poetry": true,
+      "analytical": "And your spoil will be gathered [like the] gathering of the locust;\nlike [the] rushing of locust-swarms, [one] rushes upon it.",
+      "literary": "Your plunder will be stripped as the caterpillar strips,\nlike a rush of locusts swarming over it.",
+      "dynamic": "Invaders, your plunder will be stripped bare like fields stripped by caterpillars;\npeople will swarm over it like rushing locusts!",
+      "exegetical_note": "Turns directly on the routed invaders (second-person plural שְׁלַלְכֶם ‘your spoil’, H7998) with two vivid insect similes: Pual וְאֻסַּף (‘will be gathered’, H622) with cognate אֹסֶף הֶחָסִיל (‘the gathering/stripping of the young locust/caterpillar’, H625 + H2625), followed by two biblical hapax nouns—מַשָּׁק (‘rushing’, H4944) and גֵּבִים (‘locust swarms’, H1357)—reinforced by cognate Qal participle שׁוֹקֵק (שָׁקַק H8264, ‘rushing about’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "ISA-33-P1",
+      "is_poetry": true,
+      "analytical": "Exalted [is] YHWH, for [he is] dwelling on-high;\nhe has filled Zion [with] justice and righteousness.",
+      "literary": "Exalted stands Yahweh, for he inhabits the height;\nwith justice and righteousness he has filled Zion.",
+      "dynamic": "Yahweh is exalted high above all, for he makes his home in the heights;\nhe has filled Zion to overflowing with justice and righteousness.",
+      "exegetical_note": "Praises יְהוָה (‘Yahweh’, H3068) with Isaiah’s hallmark Niphal participle נִשְׂגָּב (‘exalted / set high’, שָׂגַב H7682, recalling 2:11, 17; 12:4; Swete LXX renders ἅγιος ὁ θεὸς ‘Holy is God’). Dwelling in מָרוֹם (‘the height’, H4791, echoed in 33:16 and 57:15), Yahweh fills Zion (Piel מִלֵּא H4390) with the covenant pair מִשְׁפָּט וּצְדָקָה (‘justice and righteousness’, H4941 + H6666, directly connecting back to 32:16)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "ISA-33-P1",
+      "is_poetry": true,
+      "analytical": "And he will be [the] stability of your times,\na storehouse of salvations, wisdom, and knowledge;\n[the] fear of YHWH—that [is] his treasure.",
+      "literary": "He will be the steadfastness of your times,\na rich storehouse of salvation, wisdom, and knowledge;\nthe fear of Yahweh—that is his treasure.",
+      "dynamic": "He himself will be the sure foundation of your times,\na rich abundance of deliverance, wisdom, and knowledge;\nreverence for Yahweh is the city’s greatest treasure.",
+      "exegetical_note": "Weaves together royal and wisdom themes with terse Hebrew syntax: masculine וְהָיָה (‘and he will be’, with Yahweh as subject, or impersonal ‘and there will be’) governs אֱמוּנַת עִתֶּיךָ (‘the faithfulness/stability of your times’, H530 + H6256, addressing Zion or the Judean king) and חֹסֶן יְשׁוּעֹת (‘store/wealth of salvations’, H2633 + plural H3444) alongside חָכְמַת וָדָעַת (‘wisdom and knowledge’, H2451 + H1847, retaining an archaic construct ending -at on חָכְמַת). The climax declares יִרְאַת יְהוָה הִיא אוֹצָרוֹ (‘the fear of Yahweh—that is his/its treasure’, H3374 + H3068 + H214), contrasting spiritual wealth with the royal treasuries later boasted of in 39:2."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "ISA-33-P2",
+      "is_poetry": true,
+      "analytical": "Behold, their valiant-ones cry-out in-the-street;\n[the] messengers of peace weep bitterly.",
+      "literary": "Look, their champions cry out in the open street;\nthe messengers of peace shed bitter tears.",
+      "dynamic": "Look, Jerusalem’s bravest heroes cry out openly in the streets,\nand the ambassadors sent to negotiate peace weep bitterly!",
+      "exegetical_note": "Opens a lament over diplomatic betrayal (vv. 7–9), vividly recalling Sennacherib’s broken agreement after exacting tribute from Hezekiah (2 Kgs 18:14–17). The biblical hapax אֶרְאֶלָּם (H691, usually vocalized ‘their heroes / valiant ones’, cognate with אֲרִיאֵל in 29:1–2 and 2 Sam 23:20; Swete LXX interprets via fear, ἐν τῷ φόβῳ ὑμῶν) parallels מַלְאֲכֵי שָׁלוֹם (‘messengers/envoys of peace’, H4397 + H7965) who weep bitterly (מַר יִבְכָּיוּן, H4751 + archaic paragogic nun on בָּכָה H1058)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "ISA-33-P2",
+      "is_poetry": true,
+      "analytical": "Highways are desolated,\n[the] one-passing-along [the] path has ceased;\nhe has broken [the] covenant, he has despised cities,\nhe has not regarded mortal-man.",
+      "literary": "The highways stand empty;\nthe wayfarer is gone from the path.\nHe has shattered the covenant, scorned the towns,\nand counted mortal life as nothing.",
+      "dynamic": "The highways lie completely deserted;\nnot a single traveler dares to walk the road.\nThe invader breaks his treaty, shows contempt for towns,\nand holds human life as worthless.",
+      "exegetical_note": "Depicts total civic collapse under a perfidious aggressor: Niphal נָשַׁמּוּ (‘are desolated’, שָׁמֵם H8074) over מְסִלּוֹת (‘highways’, H4546), while עֹבֵר אֹרַח (‘the passer along the path / wayfarer’, H5674 + H734) has ceased (שָׁבַת H7673). Three staccato Qatal verbs indict the enemy: הֵפֵר בְּרִית (‘he broke the treaty/covenant’, H6565 + H1285), מָאַס עָרִים (‘he despised cities’, מָאַס I H3988 + H5892), and לֹא חָשַׁב אֱנוֹשׁ (‘he did not regard mortal humanity’, H2803 + H582)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "ISA-33-P2",
+      "is_poetry": true,
+      "analytical": "[The] land mourns [and] languishes;\nLebanon is put-to-shame [and] decays;\nSharon has become like the desert-plain,\nand Bashan and Carmel shake-off [their leaves].",
+      "literary": "The land grieves and wastes away;\nLebanon is shamed and fades;\nSharon has turned to arid plain,\nand Bashan and Carmel shake bare their boughs.",
+      "dynamic": "The whole land mourns and wastes away;\nLebanon hangs its head in shame and withers;\nfertile Sharon turns into an arid wasteland,\nand Bashan and Carmel strip themselves bare of leaves.",
+      "exegetical_note": "Portrays the four proverbially lush regions of the land sharing in Judah’s grief—an ecological devastation explicitly reversed in 35:2. Notice אָרֶץ (‘land’, common gender) takes both masculine אָבַל (‘mourns’, H56) and feminine Pulal אֻמְלְלָה (‘languishes’, H535); Lebanon fades (קָמַל H7060, recurring only at 19:6), Sharon becomes like הָעֲרָבָה (‘the desert-plain / Arabah’, H6160), and Bashan and Carmel shake off their foliage (Qal participle נֹעֵר, H5287; Swete LXX reads Γαλειλαία ‘Galilee’ in place of בָּשָׁן ‘Bashan’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "ISA-33-P2",
+      "is_poetry": true,
+      "analytical": "“Now I will arise,” says YHWH;\n“now I will exalt-myself,\nnow I will be lifted-up!",
+      "literary": "“Now I will rise,” declares Yahweh;\n“now I will exalt myself,\nnow I will be lifted high!",
+      "dynamic": "“Now I will rise up!” declares Yahweh.\n“Now I will display my majesty!\nNow I will lift myself on high!",
+      "exegetical_note": "Interrupts the lament with a thunderous triple anaphora—עַתָּה ... עַתָּה ... עַתָּה (‘Now ... now ... now!’, H6258)—spoken by יְהוָה (‘Yahweh’, H3068). The three first-person verbs escalate in resonance: Qal אָקוּם (‘I will arise’, H6965), rare Hithpolel אֵרוֹמָם (‘I will exalt myself’, רוּם H7311 with assimilated taw), and Niphal אֶנָּשֵׂא (‘I will be lifted up’, נָשָׂא H5375, echoing the throne-room majesty of 6:1)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "ISA-33-P2",
+      "is_poetry": true,
+      "analytical": "You conceive chaff, you give-birth-to stubble;\nyour breath [spirit] [is] fire [that] will devour you.",
+      "literary": "Chaff is what you conceive, stubble what you bear;\nyour very breath is a fire that will consume you.",
+      "dynamic": "All your grand plans conceive dried grass and give birth to worthless stubble;\nyour own fierce breath turns into fire that consumes you!",
+      "exegetical_note": "Uses ironic birth imagery (תַּהֲרוּ חֲשַׁשׁ תֵּלְדוּ קַשׁ ‘you conceive dried grass/chaff, you bear stubble’, H2029 + H2842 + H3205 + H7179; compare 26:18; 59:4) to mock the invaders’ self-destructive fury: their own raging רוּחַ (‘breath / spirit’, H7307) becomes the very אֵשׁ (‘fire’, H784) that devours (אָכַל H398) them. Swete LXX replaces the first clause with νῦν ὄψεσθε, νῦν αἰσθηθήσεσθε (‘now you will see, now you will perceive’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "ISA-33-P2",
+      "is_poetry": true,
+      "analytical": "And peoples will become burnings of lime,\nthorns cut-down [that] in the fire are kindled.”",
+      "literary": "The peoples will be burned to lime,\nlike cut thorns set ablaze in the fire.”",
+      "dynamic": "The hostile nations will be burned down to white lime,\nlike cut thornbushes blazing up in the fire.”",
+      "exegetical_note": "Completes Yahweh’s fire oracle with two incineration similes: מִשְׂרְפוֹת שִׂיד (‘burnings of lime / lime-kilns’, H4955 + H7875, limestone calcined to white powder; compare Amos 2:1) and קוֹצִים כְּסוּחִים (‘cut-off thorns’, H6975 + passive participle of כָּסַח H3683, recurring only at Ps 80:17 [EV 80:16]) ignited (יִצַּתּוּ, יָצַת H3341) in fire."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "ISA-33-P3",
+      "is_poetry": true,
+      "analytical": "“Hear, [you] far-off-ones, what I have done,\nand know, [you] near-ones, my might!”",
+      "literary": "“Listen to what I have done, you who stand afar;\nknow my mighty strength, you who are close at hand!”",
+      "dynamic": "“Listen to what I have done, you nations far away;\nand recognize my mighty power, you who stand near!”",
+      "exegetical_note": "Opens a new liturgical movement summoning the whole world through the spatial merism רְחוֹקִים (‘those far off’, H7350) and קְרוֹבִים (‘those near’, H7138) to witness Yahweh’s deeds and acknowledge (וּדְעוּ, יָדַע H3045) his גְּבוּרָה (‘might / valor’, H1369). Swete LXX converts both imperatives into futures: Ἀκούσονται ... γνώσονται (‘they will hear ... they will know’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "ISA-33-P3",
+      "is_poetry": true,
+      "analytical": "Sinners in Zion are in-dread;\ntrembling has seized [the] godless:\n“Who for us can sojourn [with] a consuming fire?\nWho for us can sojourn [with] everlasting burnings?”",
+      "literary": "Dread fills the sinners inside Zion;\ntrembling lays hold of the godless:\n“Which of us can abide with a consuming fire?\nWhich of us can abide with everlasting burnings?”",
+      "dynamic": "The sinners inside Zion are gripped with terror,\nand sudden trembling seizes the godless:\n“Who among us can live near a consuming fire?\nWho among us can survive beside flames that burn forever?”",
+      "exegetical_note": "Shifts abruptly to terror inside Jerusalem itself: חַטָּאִים (‘sinners’, H2400) and חֲנֵפִים (‘godless / profane ones’, H2611) recoil from the fiery holiness of Yahweh dwelling in Zion (compare 31:9). Their twin questions intentionally echo temple-entrance liturgies (Ps 15:1; 24:3), using גּוּר I (‘sojourn / dwell as a guest’, H1481, with ethic/partitive dative לָנוּ ‘among us’) alongside אֵשׁ אוֹכֵלָה (‘consuming fire’, H784 + H398, echoing Deut 4:24; 9:3; and Heb 12:29 πῦρ καταναλίσκον) and מוֹקְדֵי עוֹלָם (‘everlasting burnings / burning hearths’, H4168 + H5769). Note that Swete LXX read יָגוּר as if from נָגַד (‘tell / announce’), translating τίς ἀναγγελεῖ ὑμῖν ὅτι πῦρ καίεται; (‘who will report to you that fire is burning?’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "ISA-33-P3",
+      "is_poetry": true,
+      "analytical": "[The one] walking [in] righteous-deeds and speaking uprightness,\nrejecting gain from oppressions,\nshaking his palms from grasping a bribe,\nstopping his ear from hearing [of] bloodshed,\nand shutting his eyes from looking upon evil—",
+      "literary": "Whoever walks in right deeds and speaks upright words,\nwho spurns profit gained by oppression,\nwho shakes a bribe clear from his palms,\nwho seals his ears against tales of bloodshed\nand closes his eyes against looking at evil—",
+      "dynamic": "The one who lives with integrity and speaks the plain truth,\nwho refuses to profit from extortion,\nwho brushes away every offered bribe from his hands,\nwho plugs his ears against talk of murder\nand closes his eyes against tempting evil—",
+      "exegetical_note": "Answers v. 14 in the classical priestly torah-entrance style of Ps 15:2–5 and 24:4 using six active Qal participles: walking in plural צְדָקוֹת (‘righteous deeds’, H6666), speaking מֵישָׁרִים (‘uprightness / equity’, H4339), rejecting (מֹאֵס, מָאַס I H3988) בֶצַע מַעֲשַׁקּוֹת (‘unjust gain of extortion’, H1215 + H4642), shaking out (נֹעֵר H5287) his palms against a שֹּׁחַד (‘bribe’, H7810), stopping (אֹטֵם H331) his ear from דָּמִים (‘bloodshed’, H1818), and tightly shutting (עֹצֵם, עָצַם II H6105) his eyes against evil (רָע H7451)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "ISA-33-P3",
+      "is_poetry": true,
+      "analytical": "he will dwell [on the] heights;\nstrongholds of crags [will be] his secure-height;\nhis bread [is] given,\nhis waters [are] sure [faithful].",
+      "literary": "that person will inhabit the lofty heights;\nhigh rocky citadels will be his stronghold;\nhis bread will be provided,\nand his waters will remain unfailing.",
+      "dynamic": "that person will live safely on the heights!\nImpregnable rocky crags will be his fortress;\nhis daily bread will always be provided,\nand his supply of water will never fail.",
+      "exegetical_note": "Promises that the person of moral integrity shares Yahweh’s own lofty sanctuary—מְרוֹמִים יִשְׁכֹּן (‘he will dwell on the heights’, H4791 + H7931, echoing Yahweh שֹׁכֵן מָרוֹם in v. 5)—protected within מְצָדוֹת סְלָעִים (‘rocky fastnesses’, H4679 + H5553) as his מִשְׂגָּב (‘high refuge’, H4869). In defiance of Assyrian siege warfare, two Niphal participles seal his survival: לַחְמוֹ נִתָּן (‘his bread is given’, H5414) and מֵימָיו נֶאֱמָנִים (‘his waters are faithful/unfailing’, אָמַן H539)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "ISA-33-P4",
+      "is_poetry": true,
+      "analytical": "A king in his beauty your eyes will behold;\nthey will see a land of far-distances.",
+      "literary": "Your eyes will look upon a king arrayed in beauty;\nthey will gaze across a land of wide horizons.",
+      "dynamic": "Your own eyes will see the king in all his royal splendor;\nyou will look out across a wide, unbounded land!",
+      "exegetical_note": "Opens the final celebratory vision (vv. 17–24) with anarthrous מֶלֶךְ בְּיָפְיוֹ (‘a king in his beauty’, H4428 + H3308; Swete LXX βασιλέα μετὰ δόξης ‘a king with glory’)—contrasting Hezekiah’s sackcloth humiliation (37:1) and pointing ahead both to the righteous monarch (32:1) and to Yahweh as King (v. 22). Instead of claustrophobic siege walls, the redeemed gaze upon אֶרֶץ מַרְחַקִּים (‘a land of far distances / wide horizons’, H776 + H4801)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "ISA-33-P4",
+      "is_poetry": true,
+      "analytical": "Your heart will muse-on [the] terror:\n“Where [is] the-one counting? Where [is] the-one weighing?\nWhere [is] the-one counting the towers?”",
+      "literary": "Your heart will recall that past dread:\n“Where is the one who tallied? Where is the one who weighed?\nWhere is the one who numbered the towers?”",
+      "dynamic": "Your mind will look back on the vanished terror and ask:\n“Where is the officer who counted our tribute? Where is the one who weighed our silver?\nWhere is the commander who surveyed our defense towers?”",
+      "exegetical_note": "Memories of siege dread (יֶהְגֶּה אֵימָה ‘muses/murmurs over the terror’, הָגָה H1897 + H367) dissolve into triumphant rhetorical mockery—triple אַיֵּה (‘Where is...?’, H346)—over vanished Assyrian officials: the tribute scribe (סֹפֵר H5608), the silver weigher (שֹׁקֵל H8254), and the siege engineer tallying Jerusalem’s towers (הַמִּגְדָּלִים H4026). The apostle Paul famously echoes this threefold cadence via the Septuagint in 1 Cor 1:20 (Ποῦ σοφός; Ποῦ γραμματεύς;)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "ISA-33-P4",
+      "is_poetry": true,
+      "analytical": "An insolent [barbarous] people you will not see—\na people deep of lip beyond hearing,\nof stammering tongue, without understanding.",
+      "literary": "No more will you see that defiant people,\na people of speech too deep to decipher,\nof a stammering tongue past all comprehension.",
+      "dynamic": "Never again will you have to face those arrogant invaders,\na foreign people whose harsh speech is impossible to grasp,\nspeaking a gibbering tongue that makes no sense to you.",
+      "exegetical_note": "Directly reverses the foreign-tongue threat of 28:11. The biblical hapax Niphal participle נוֹעָז (יָעַז H3267, ‘fierce / insolent / barbarous’, likely cognate with עָזַז) characterizes the occupying army, whose language is עִמְקֵי שָׂפָה מִשְּׁמוֹעַ (‘deep of lip beyond hearing/comprehending’, H6012 + H8193, compare Ezek 3:5–6) and נִלְעַג לָשׁוֹן (‘stammering/unintelligible of tongue’, Niphal of לָעַג H3932, echoing 28:11) with אֵין בִּינָה (‘no understanding’, H998)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "ISA-33-P4",
+      "is_poetry": true,
+      "analytical": "Gaze-upon Zion, [the] city of our appointed-festivals!\nYour eyes will see Jerusalem, an undisturbed [at-ease] habitation,\na tent [that] will not wander,\nwhose stakes will not be pulled-up forever, and none of its cords will be snapped.",
+      "literary": "Gaze upon Zion, city of our sacred feasts!\nYour eyes will see Jerusalem, an undisturbed dwelling,\na tent that will never wander away,\nnone of its pegs uprooted forever, none of its cords snapped.",
+      "dynamic": "Gaze upon Zion, the city of our sacred festivals!\nYour eyes will look upon Jerusalem as a tranquil home,\na steadfast tent that will never be packed up and moved;\nnot one of its tent pegs will ever be pulled out, nor any of its ropes ever snap.",
+      "exegetical_note": "Summons the worshipper with prophetic imperative חֲזֵה (‘gaze upon’, H2372) to view Zion as קִרְיַת מוֹעֲדֵנוּ (‘the city of our appointed times/festivals’, H7151 + H4150; Swete LXX renders τὸ σωτήριον ἡμῶν ‘our salvation’). Reclaiming נָוֶה שַׁאֲנָן (‘undisturbed habitation’, H5116 + H7600, echoing 32:18), Isaiah unites nomad imagery with temple permanence: an אֹהֶל (‘tent’, H168) that will never migrate (hapax צָעַן H6813), whose pegs (יְתֵדֹתָיו H3489) are never pulled up (יִסַּע H5265) and whose ropes (חֲבָלָיו, חֶבֶל I H2256) never snap (Niphal יִנָּתֵקוּ H5423)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "ISA-33-P4",
+      "is_poetry": true,
+      "analytical": "But rather, there [the] Majestic-One, YHWH, [will be] for us,\na place of rivers, canals wide of both-hands [broad],\nupon which no fleet of rowing will go,\nand a majestic ship will not cross it.",
+      "literary": "Instead, there the Majestic One, Yahweh, will be ours—\na realm of wide rivers and expansive canals,\non which no oared galley may sail,\nand no majestic vessel may cross.",
+      "dynamic": "Instead, Yahweh himself in all his majesty will be there for us—\nour mighty defense like broad rivers and wide waterways,\nwhere no enemy warship driven by oars can sail,\nand no proud vessel can ever cross!",
+      "exegetical_note": "Answers Jerusalem’s seeming geographic vulnerability: unlike Nile-girded Thebes or Euphrates-fed Babylon, Zion has no great river—yet אַדִּיר יְהוָה (‘Yahweh the Majestic One’, H117 + H3068) himself is her broad waterway (נְהָרִים H5104 + יְאֹרִים H2975, idiomatically רַחֲבֵי יָדָיִם ‘wide on both hands/sides’). In stinging irony, the adjective אַדִּיר (‘majestic’) reappears at the verse’s close: no oar-driven galley (אֳנִי־שַׁיִט, H590 + H7885, ‘rowing / oars’, recurring only in Ketiv שיט at 28:15 [Qere שׁוֹט]) or צִי אַדִּיר (‘majestic ship’, H6716 + H117) can breach Yahweh’s waters."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "ISA-33-P4",
+      "is_poetry": true,
+      "analytical": "For YHWH [is] our judge,\nYHWH [is] our lawgiver,\nYHWH [is] our king;\nhe will save us!",
+      "literary": "For Yahweh is our judge,\nYahweh is our lawgiver,\nYahweh is our king;\nhe himself will save us.",
+      "dynamic": "For Yahweh is our judge,\nYahweh is our lawgiver,\nYahweh is our king—\nhe himself will rescue us!",
+      "exegetical_note": "Reaches the theological crest of the chapter with a triple confession naming יְהוָה (‘Yahweh’, H3068) three times across three royal-judicial offices: שֹׁפְטֵנוּ (‘our judge’, H8199), מְחֹקְקֵנוּ (‘our lawgiver / commander’, Poel participle of חָקַק H2710, compare Gen 49:10; Deut 33:21), and מַלְכֵּנוּ (‘our king’, H4428), culminating in emphatic pronoun הוּא יוֹשִׁיעֵנוּ (‘he himself will save us’, Hiphil of יָשַׁע H3467)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "ISA-33-P4",
+      "is_poetry": true,
+      "analytical": "Your ropes hang-loose;\nthey cannot make-firm [the] base of their mast, they cannot spread [a] sail [banner].\nThen prey [and] abundant spoil will be divided;\n[even the] lame will loot [the] plunder.",
+      "literary": "Your tackle hangs slack;\nthey cannot steady the base of the mast nor unfurl a sail.\nThen rich plunder and booty will be shared out;\neven the lame will seize the spoil.",
+      "dynamic": "Enemy ship, your rigging hangs slack and useless!\nYour ropes cannot steady the mast or unfurl a single sail.\nThen vast piles of spoil and booty will be divided up,\nand even the lame will carry off their share of plunder!",
+      "exegetical_note": "Extends the maritime image of v. 21 into a dramatic shipwreck: contrasting Zion’s unbreakable tent cords (חֲבָלָיו, v. 20), the enemy vessel’s rigging (חֲבָלָיִךְ ‘your cords/ropes’, חֶבֶל I H2256, addressing the hostile nation in feminine singular before shifting to third-person plural תָּרְנָם ‘their mast’, H8650) falls slack (Niphal נִטְּשׁוּ H5203), unable to brace its mast-socket (כֵן H3653) or spread its sail (נֵס H5251). While some read vv. 23a as Zion’s own weakness overcome by Yahweh, the contrast with the enemy warship in v. 21 strongly favors the crippled invader whose vast loot (עַד־שָׁלָל מַרְבֶּה, rare עַד H5706 ‘prey’ + H7998 + H4766) is apportioned (Pual חֻלַּק, חָלַק I H2505) so abundantly that even the lame (פִּסְחִים H6455, anticipating 35:6) plunder (בָּזְזוּ בַז H962 + H957)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "ISA-33-P4",
+      "is_poetry": true,
+      "analytical": "And no inhabitant will say, “I am sick”;\nthe people dwelling in her [will be] lifted-of [forgiven] iniquity.",
+      "literary": "No resident will ever say, “I am ill”;\nthe people dwelling inside her will have their iniquity lifted away.",
+      "dynamic": "No resident of Zion will ever say, “I am sick”;\nfor the people living there will have all their guilt forgiven.",
+      "exegetical_note": "Closes ch. 33 by rooting physical wholeness directly in divine forgiveness: no שָׁכֵן (‘inhabitant / neighbor’, H7934) complains חָלִיתִי (‘I am sick / weak’, H2470; Swete LXX Κοπιῶ ‘I am weary’) because the people dwelling in Zion (הַיֹּשֵׁב בָּהּ) are נְשֻׂא עָוֺן (construct Qal passive participle of נָשָׂא H5375 ‘lifted/borne away’ + עָוֺן H5771 ‘iniquity/guilt’, recalling Exod 34:7 and Ps 32:1)."
+    }
+  ]
+}

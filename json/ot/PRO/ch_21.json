@@ -1,0 +1,314 @@
+{
+  "book_code": "PRO",
+  "book_name": "Proverbs",
+  "chapter": 21,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PRO-21-P1",
+      "title": "The King’s Heart in Yahweh’s Hand, Justice, and Diligence",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "PRO-21-P2",
+      "title": "Peaceful Homes, Righteous Judgment, and the Assembly of the Shades",
+      "start_verse": 9,
+      "end_verse": 18
+    },
+    {
+      "id": "PRO-21-P3",
+      "title": "Wise Stewardship, Guarded Speech, and the Upright Path",
+      "start_verse": 19,
+      "end_verse": 29
+    },
+    {
+      "id": "PRO-21-P4",
+      "title": "No Counsel Against Yahweh; Victory Belongs to Yahweh",
+      "start_verse": 30,
+      "end_verse": 31
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PRO-21-P1",
+      "is_poetry": true,
+      "analytical": "Channels of water [is the] heart of a king in [the] hand of YHWH;\ntoward everything that he delights-in, he turns it.",
+      "literary": "Like water channels in Yahweh’s hand sits a king’s heart;\nhe steers its course wherever he delights.",
+      "dynamic": "A king’s heart runs like an irrigation channel in Yahweh’s hand;\nhe guides its flow wherever he pleases.",
+      "exegetical_note": "Masoretic paragraph start (1st of 2 paragraph starts in ch. 21: vv. 1, 31) and 1st of 5 occurrences of יְהוָה (H3068) framing ch. 21 in a theological inclusio (vv. 1–3 and vv. 30–31). Chapter 21 overview: 31 poetic verses balancing royal and divine sovereignty, social justice, domestic peace, and stewardship; contains 0 occurrences of שְׁאוֹל, 2 Masoretic Ketiv/Qere verses / 3 pairs (v. 19 and double K/Q v. 29), and 1:1 Swete LXX alignment throughout except a genuine Codex Vaticanus omission at v. 5 and shortened vv. 10, 18. Concrete agrarian metaphor: פַּלְגֵי־מַיִם (‘irrigation channels/streams of water,’ H6388 + H4325; cf. Ps 1:3) redirected effortlessly by a farmer’s foot or hoe illustrates how effortlessly Yahweh steers (Hiphil יַטֶּנּוּ, נָטָה H5186) even the most absolute monarch’s mind."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PRO-21-P1",
+      "is_poetry": true,
+      "analytical": "Every way of a man [is] right in his [own] eyes,\nbut [the] weigher of hearts [is] YHWH.",
+      "literary": "Every path looks upright in a person’s own sight,\nyet Yahweh weighs the hearts.",
+      "dynamic": "People believe every path they choose is right,\nbut Yahweh weighs the true motives of the heart.",
+      "exegetical_note": "Second of 5 occurrences of יְהוָה (H3068) in ch. 21 and a close twin of 16:2—varying ‘all the ways’ (כָּל־דַּרְכֵי) to singular ‘every way’ (כָּל־דֶּרֶךְ), ‘pure’ (זַךְ) to ‘right/straight’ (יָשָׁר, H3477), and ‘spirits’ (רוּחוֹת) to ‘hearts’ (לִבּוֹת, H3826). Qal participle תֹכֵן (תָּכַן H8505, ‘measuring, weighing, testing’) confronts human self-deception with Yahweh’s exact appraisal (cf. 17:3; 24:12)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PRO-21-P1",
+      "is_poetry": true,
+      "analytical": "To do righteousness and justice\n[is] more-chosen to YHWH than sacrifice.",
+      "literary": "Practicing righteousness and justice\nYahweh chooses far above sacrifice.",
+      "dynamic": "Doing what is righteous and just\npleases Yahweh far more than offering sacrifices.",
+      "exegetical_note": "Third of 5 occurrences of יְהוָה (H3068) in ch. 21, uniting Wisdom ethics with Israel’s prophetic core (1 Sam 15:22; Isa 1:11–17; Hos 6:6; Amos 5:21–24; Mic 6:6–8; Prov 15:8; 21:27). Qal infinitive construct עֲשֹׂה (‘doing,’ H6213) of צְדָקָה וּמִשְׁפָּט (‘righteousness and justice,’ H6666 + H4941—the covenant pair of Gen 18:19!) is Niphal participle נִבְחָר (בָּחַר H977, ‘chosen, preferred, more acceptable’) to Yahweh above ritual זָבַח (‘sacrifice,’ H2077)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PRO-21-P1",
+      "is_poetry": true,
+      "analytical": "Loftiness of eyes and a proud [wide] heart—\n[the] lamp [or: tillage] of [the] wicked [is] sin.",
+      "literary": "Lofty eyes and an arrogant heart—\nthe very lamp of the wicked—are sheer sin.",
+      "dynamic": "Arrogant eyes and a proud heart—\nthe guiding lamp of the wicked—are nothing but sin.",
+      "exegetical_note": "Links רוּם־עֵינַיִם (‘loftiness/haughtiness of eyes,’ H7312 + H5869; cf. 6:17) and רְחַב־לֵב (‘wide/arrogant heart,’ H7342 + H3820; cf. Ps 101:5) to a well-known lexical crux in colon 2: MT points נִר (related both to נִיר I ‘lamp, light, dominion’ in 1 Kgs 11:36; 15:4; 2 Kgs 8:19—supported by Swete LXX λαμπτὴρ δὲ ἀσεβῶν ἁμαρτία, ‘the lamp of the ungodly is sin’—and to homograph נִיר II H5215 ‘freshly plowed/tilled land,’ yielding the metaphorical sense ‘even the plowing/enterprise of the wicked is sin’). All three tiers render the ‘lamp’ sense transparently while recording the ‘tillage’ homograph."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PRO-21-P1",
+      "is_poetry": true,
+      "analytical": "[The] plans of [the] diligent [lead] surely to abundance,\nbut everyone acting-hastily [comes] surely to want.",
+      "literary": "A diligent worker’s schemes end surely in plenty,\nyet all who rush headlong find only want.",
+      "dynamic": "Careful planning by diligent people leads steadily to plenty,\nbut rushing recklessly leads straight to poverty.",
+      "exegetical_note": "Crisp antithetic couplet reinforced by balanced emphatic particle אַךְ (‘surely, only,’ H389) and end-rhyme מוֹתָר (‘abundance, surplus,’ H4195) versus מַחְסוֹר (‘want, poverty,’ H4270): contrasts the forethought of the חָרוּץ (‘diligent, sharp,’ H2742; cf. 10:4; 12:24) with every impulsive אָץ (‘one who hastens,’ אוּץ H213; cf. 19:2). Swete LXX structural note: genuine empty slot / omission in Swete Codex Vaticanus (Pro.21:5 is completely blank in LXX-B!)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PRO-21-P1",
+      "is_poetry": true,
+      "analytical": "[The] making of treasures by a tongue of falsehood\n[is] a driven-away vapor [for] those-seeking death.",
+      "literary": "Fortunes stacked up by a lying tongue\nare windblown vapor to those chasing death.",
+      "dynamic": "Piling up wealth through a lying tongue\nis like chasing drifting vapor straight into death.",
+      "exegetical_note": "Pairs concrete הֶבֶל (‘vapor, breath, futility,’ H1892—one of 3 occurrences in Proverbs alongside 13:11 and 31:30, anticipating Ecclesiastes!) modified by Niphal participle נִדָּף (נָדַף H5086, ‘driven away, blown by the wind’) with Piel participle plural מְבַקְשֵׁי־מָוֶת (‘those seeking death,’ בָּקַשׁ H1245 + H4194). Swete LXX reads ἐπὶ παγίδας θανάτου (‘unto snares of death’), reflecting a Hebrew Vorlage reading מוֹקְשֵׁי מָוֶת (‘snares of death’) for MT מְבַקְשֵׁי־מָוֶת."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PRO-21-P1",
+      "is_poetry": true,
+      "analytical": "[The] violence of [the] wicked drags them away,\nbecause they have refused to do justice.",
+      "literary": "Their own violence drags the wicked off,\nfor they refuse to practice justice.",
+      "dynamic": "The wicked are dragged to ruin by their own violence,\nbecause they stubbornly refuse to practice justice.",
+      "exegetical_note": "Self-rebounding retribution: שֹׁד־רְשָׁעִים (‘the violence/havoc of the wicked,’ H7701) sweeps them off—Qal יְגוֹרֵם (גָּרַר H1641, ‘drags them away,’ as in a dragnet; cf. Hab 1:15; Swete LXX ἐπιξενωθήσεται ‘will lodge with’ derived it instead from גּוּר ‘sojourn’)—because they stubbornly refused (Piel מֵאֲנוּ, מָאֵן H3985) to practice מִשְׁפָּט (‘justice,’ H4941)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PRO-21-P1",
+      "is_poetry": true,
+      "analytical": "Crooked [is the] way of a guilty man,\nbut [as for the] pure, upright [is] his conduct.",
+      "literary": "Twisted runs the path of one weighed down with guilt,\nyet upright stand the deeds of the pure.",
+      "dynamic": "A guilty person’s path twists and turns,\nbut the conduct of the pure is straight and honest.",
+      "exegetical_note": "Contains two striking Hebrew hapax legomena in colon 1: reduplicated adjective הֲפַכְפַּךְ (‘twisted, thoroughly crooked,’ H2019, from הָפַךְ) and rare adjective וָזָר (‘laden with guilt, criminal,’ H2054, cognate with Arabic wazara ‘bear a burden of guilt’). Colon 2 contrasts the זַךְ (‘pure, clean,’ H2134), whose פָּעֳלוֹ (‘conduct,’ H6467, echoing 20:11) is יָשָׁר (‘straight, upright,’ H3477)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PRO-21-P2",
+      "is_poetry": true,
+      "analytical": "Better [is it] to dwell upon a corner of a roof\nthan [with] a wife of contentions and a shared house.",
+      "literary": "Far better to perch on an open roof corner\nthan share a home with a contentious wife.",
+      "dynamic": "Living out on the corner of an open rooftop is far better\nthan sharing a house with a constantly quarreling wife.",
+      "exegetical_note": "Repeated nearly verbatim at 25:24 and closely paired with v. 19 below. Prefers an exposed פִּנַּת־גָּג (‘corner of a flat roof,’ H6438 + H1406) over sharing a בֵית חָבֶר (‘shared/common house,’ H1004 + H2267; Swete LXX ἐν οἴκῳ κοινῷ) with an אֵשֶׁת מִדְיָנִים (‘wife of contentions,’ H802 + H4079; contrast 18:22; 19:14; 31:10–31)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PRO-21-P2",
+      "is_poetry": true,
+      "analytical": "[The] soul [appetite] of a wicked-person craves evil;\nhis neighbor is not shown-mercy in his eyes.",
+      "literary": "A wicked soul craves evil;\nhis own neighbor finds no mercy in his sight.",
+      "dynamic": "Wicked people hunger for evil,\nand even their own neighbors receive no compassion from them.",
+      "exegetical_note": "Piel אִוְּתָה (אָוָה H183, ‘craves, longs for’) exposes the inward appetite (נֶפֶשׁ, H5315) of the רָשָׁע for רָע (‘evil, harm’), resulting in merciless cruelty toward רֵעֵהוּ (‘his neighbor,’ H7453)—Hophal לֹא־יֻחַן (חָנַן I H2603, ‘is not shown favor/mercy’). Swete LXX compresses the entire verse into a single clause (ψυχὴ ἀσεβοῦς οὐκ ἐλεηθήσεται ὑπ᾽ οὐδενὸς τῶν ἀνθρώπων, ‘the soul of an ungodly person will receive mercy from no one’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PRO-21-P2",
+      "is_poetry": true,
+      "analytical": "At [the] punishing of a scoffer, a simple-one becomes-wise;\nand at instructing a wise-person, he receives knowledge.",
+      "literary": "Punish a scoffer, and the naive grows wise;\ninstruct the wise, and he takes in knowledge.",
+      "dynamic": "When a scoffer pays the penalty, the naive learn wisdom;\nwhen a wise person receives instruction, he gladly takes in knowledge.",
+      "exegetical_note": "Closely parallels 19:25 across Proverbs’ character taxonomy: temporal Qal infinitive construct בַּעְנָשׁ (עָנַשׁ H6064, ‘when [a scoffer] is fined/punished’; Leningrad Codex distinctive vocalization בַּעְנָשׁ) teaches the פֶּתִי (‘simple, naive one,’ H6612) to become wise (יֶחְכַּם), while Hiphil infinitive construct בְּהַשְׂכִּיל (שָׂכַל H7919, ‘when instruction is given to’ a wise person) yields immediate reception of knowledge (יִקַּח־דָּעַת)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PRO-21-P2",
+      "is_poetry": true,
+      "analytical": "[The] Righteous-One considers [the] house of a wicked-person,\noverthrowing [the] wicked to ruin.",
+      "literary": "The Righteous One examines a wicked household,\nhurling the wicked down to collapse.",
+      "dynamic": "The Righteous One scrutinizes the household of the wicked\nand brings the wicked tumbling down to ruin.",
+      "exegetical_note": "Well-known grammatical crux regarding the subject צַדִּיק (‘Righteous One’ vs. ‘a righteous person,’ H6662). Because both Hiphil participle מַשְׂכִּיל (שָׂכַל H7919, ‘considers, observes intently’) and Piel participle מְסַלֵּף (סָלַף H5557, ‘overthrows, subverts’) share a single unmarked masculine singular subject, taking צַדִּיק as an epithet for God (‘the Righteous One’; cf. Job 34:17; Isa 24:16) yields smooth Hebrew syntax without shifting subjects mid-verse; an alternative reading renders ‘a righteous person observes the house of the wicked [and sees God] overthrow the wicked to ruin’ (cf. Swete LXX συνίει δίκαιος καρδίας ἀσεβῶν καὶ φαυλίζει ἀσεβεῖς ἐν κακοῖς)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PRO-21-P2",
+      "is_poetry": true,
+      "analytical": "One-shutting his ear from [the] cry of [the] poor—\neven he will cry-out and will not be-answered.",
+      "literary": "One who plugs his ears at the poor’s distress\nwill cry out himself and hear no reply.",
+      "dynamic": "Anyone who plugs his ears against the cry of the poor\nwill one day cry out for help and receive no answer.",
+      "exegetical_note": "Poetic justice echoing Exod 22:22–26 and Prov 1:28: Qal participle אֹטֵם (אָטַם H331, ‘shutting tight, stopping up,’ cf. 17:28) his ear against זַעֲקַת־דָּל (‘the distress cry of the poor,’ H2201 + H1800) guarantees measure-for-measure silence—emphatic גַּם־הוּא (‘he himself also’) will cry out (יִקְרָא) and meet Niphal לֹא יֵעָנֶה (עָנָה I H6030, ‘will not be answered’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PRO-21-P2",
+      "is_poetry": true,
+      "analytical": "A gift in secret subdues anger,\nand a bribe in the bosom, fierce wrath.",
+      "literary": "A private gift checks anger,\nand a bribe tucked in the fold softens fierce rage.",
+      "dynamic": "A quiet gift given in private cools down anger,\nand a bribe slipped into a robe can calm even fierce fury.",
+      "exegetical_note": "Candid observation of human psychology (not moral approval of bribery, explicitly condemned in 17:23; cf. 17:8; 18:16): a מַתָּן בַּסֵּתֶר (‘gift in secret,’ H4976 + H5643) subdues/averts (hapax verb יִכְפֶּה, כָּפָה H3711, ‘bends, subdues’) anger (אָף, H639), just as a שֹׁחַד בַּחֵק (‘bribe in the bosom/garment-fold,’ H7810 + H2436, echoing 17:23) pacifies חֵמָה עַזָּה (‘fierce wrath,’ H2534 + H5794). Swete LXX moralizes colon 2 into δώρων δὲ ὁ φειδόμενος θυμὸν ἐγείρει ἰσχυρόν (‘whoever spares gifts stirs up strong anger’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PRO-21-P2",
+      "is_poetry": true,
+      "analytical": "Joy to the righteous [is] doing justice,\nbut terror [ruin] to workers of iniquity.",
+      "literary": "Justice carried out delights the righteous,\nyet strikes terror into workers of malice.",
+      "dynamic": "Seeing justice carried out brings delight to the righteous,\nbut it strikes terror into those who do evil.",
+      "exegetical_note": "Contrasts the opposite reactions provoked by עֲשׂוֹת מִשְׁפָּט (‘doing/executing justice,’ H6213 + H4941, echoing v. 3): to the צַדִּיק (‘righteous’) it brings שִׂמְחָה (‘joy, gladness,’ H8057), whereas to פֹעֲלֵי אָוֶן (‘workers of iniquity,’ H6466 + H205, echoing 10:29) it brings מְחִתָּה (‘shattering terror, ruin,’ H4288)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PRO-21-P2",
+      "is_poetry": true,
+      "analytical": "A person wandering from [the] way of insight\nin [the] assembly of [the] shades [of the dead] will rest.",
+      "literary": "One who drifts off the path of insight\nlies down in the assembly of the shades.",
+      "dynamic": "Anyone who strays off the path of wisdom\nwill come to rest in the company of the departed.",
+      "exegetical_note": "Grim ironic contrast pairing Qal participle תּוֹעֶה (תָּעָה H8582, ‘wandering, straying’) from דֶּרֶךְ הַשְׂכֵּל (‘the way of insight/prudence,’ Hiphil infinitive absolute of שָׂכַל H7919 used substantively) with Qal יָנוּחַ (נוּחַ H5117, ‘will come to rest’) in קְהַל רְפָאִים (‘the assembly of the shades/departed,’ H6951 + H7496; cf. 2:18; 9:18; Job 26:5; Ps 88:11 [Eng. 88:10]). Swete LXX renders רְפָאִים as γιγάντων (‘in the assembly of giants,’ conflating underworld rĕpāʾîm H7496 with the ancient giant clan H7497)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PRO-21-P2",
+      "is_poetry": true,
+      "analytical": "A man of want [will be] one-loving pleasure;\none-loving wine and oil will not grow-rich.",
+      "literary": "One fond of revelry ends in want;\none fond of wine and oil never grows rich.",
+      "dynamic": "Anyone who chases a life of luxury will end up in poverty;\nthose who indulge in fine wine and rich oils will never grow wealthy.",
+      "exegetical_note": "Contrasts lavish self-indulgence with prudent stewardship (directly juxtaposed with the prudent household store of oil in v. 20): אֹהֵב שִׂמְחָה (‘one who loves festivity/pleasure,’ H157 + H8057) becomes an אִישׁ מַחְסוֹר (‘person of want,’ H4270), and one devoted to luxury banquet fare—יַיִן־וָשֶׁמֶן (‘wine and perfumed/fine oil,’ H3196 + H8081)—will never prosper (Hiphil לֹא יַעֲשִׁיר, עָשַׁר H6238)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PRO-21-P2",
+      "is_poetry": true,
+      "analytical": "A ransom for the righteous [is] a wicked-person,\nand in-place-of [the] upright, a treacherous-one.",
+      "literary": "A wicked person serves as ransom for the righteous;\na treacherous one stands in the upright’s place.",
+      "dynamic": "The wicked end up paying the price in place of the righteous,\nand the treacherous take the fall meant for the upright.",
+      "exegetical_note": "Restates 11:8 using the vivid exchange noun כֹּפֶר (‘ransom, substitute price,’ כֹּפֶר I H3724; cf. Isa 43:3) and preposition תַחַת (‘in place of,’ H8478): in the providential reversal of moral order, calamity meant for the צַדִּיק (‘righteous’) and יְשָׁרִים (‘upright’) falls instead upon the רָשָׁע (‘wicked’) and בּוֹגֵד (‘treacherous,’ H898). Swete LXX Pro.21:18 renders only colon 1 (περικάθαρμα δὲ δικαίου ἄνομος, ‘the lawless is an offscouring/ransom for the righteous’) and omits colon 2."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PRO-21-P3",
+      "is_poetry": true,
+      "analytical": "Better [is] dwelling in a land of wilderness\nthan [with] a wife of contentions and vexation.",
+      "literary": "Far better to dwell out in barren wilderness\nthan alongside a contentious, vexing wife.",
+      "dynamic": "It is far better to live alone out in the desert\nthan with a quarrelsome, ill-tempered wife.",
+      "exegetical_note": "Masoretic Ketiv/Qere (1st of 2 K/Q verses in ch. 21): Ketiv writes מדונים (מְדוֹנִים, ‘quarrels’), whereas Qere reads מִדְיָנִים (‘contentions,’ H4079—the same recurring K/Q seen with Ketiv מדונים at 18:19; 23:29; 25:24; 26:21; 27:15, and with Ketiv מדנים at 6:14); all three primary tiers follow Qere. Intensifies v. 9 by moving from an exposed roof corner all the way out into an אֶרֶץ־מִדְבָּר (‘wilderness/desert land,’ H776 + H4057) to escape relentless domestic strife and כָּעַס (‘vexation, fretfulness,’ H3708)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PRO-21-P3",
+      "is_poetry": true,
+      "analytical": "Desirable treasure and oil [are] in [the] dwelling of a wise-person,\nbut a fool of a person swallows it up.",
+      "literary": "Prized stores and oil fill the home of the wise,\nyet a fool gulps them down.",
+      "dynamic": "A wise person’s home holds precious stores and abundant oil,\nbut a fool squanders everything he gets.",
+      "exegetical_note": "Balances the warning against extravagant oil consumption in v. 17 by praising prudent household reserves (Masoretic paseq after אוֹצָר in Leningrad Codex): אוֹצָר נֶחְמָד וָשֶׁמֶן (‘precious/desirable store and olive oil,’ H214 + Niphal participle of חָמַד H2530 + H8081) stay stocked in the נָוֶה (‘dwelling,’ H5116) of the wise, whereas a כְסִיל אָדָם (‘foolish person,’ echoing 15:20) immediately gulps it down (Piel יְבַלְּעֶנּוּ, בָּלַע H1104). Swete LXX omits ‘and oil’ and reads ἐπὶ στόματος σοφοῦ (‘upon the mouth of the wise’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PRO-21-P3",
+      "is_poetry": true,
+      "analytical": "One-pursuing righteousness and steadfast-love\nwill find life, righteousness, and honor.",
+      "literary": "One who runs after righteousness and steadfast love\ngains life, righteousness, and honor.",
+      "dynamic": "Whoever pursues righteousness and unfailing love\nwill discover life, vindication, and honor.",
+      "exegetical_note": "Active pursuit (Qal participle רֹדֵף, רָדַף H7291) of צְדָקָה וָחָסֶד (‘righteousness and steadfast love,’ H6666 + H2617a) yields a threefold harvest: חַיִּים (‘life’), צְדָקָה (‘righteousness’—used deliberately in its complementary sense of vindication and covenant blessing; Swete LXX omits the repeated noun, reading ζωὴν καὶ δόξαν ‘life and glory’), and כָבוֹד (‘honor,’ H3519)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "PRO-21-P3",
+      "is_poetry": true,
+      "analytical": "A city of mighty-warriors a wise-person scales,\nand brings-down [the] stronghold of its confidence.",
+      "literary": "One wise person climbs the warriors’ city walls,\ntoppling the fortress that held its trust.",
+      "dynamic": "A wise strategist can scale a city defended by warriors\nand tear down the fortress in which it puts its trust.",
+      "exegetical_note": "Illustrates Proverbs’ recurring principle that wisdom surpasses brute military force (cf. 24:5–6; Eccl 9:14–16): a single חָכָם (‘wise person’) ascends/scales (עָלָה, H5927) an עִיר גִּבֹּרִים (‘city of mighty warriors,’ H5892 + H1368) and brings tumbling down (Hiphil wayyiqtol וַיֹּרֶד, יָרַד H3381) the עֹז מִבְטֶחָה (‘stronghold of its confidence,’ H5797 + H4009—feminine suffix referring to the city)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "PRO-21-P3",
+      "is_poetry": true,
+      "analytical": "One-guarding his mouth and his tongue\nguards from troubles his life [soul].",
+      "literary": "One who keeps watch on mouth and tongue\nspares his own life from distress.",
+      "dynamic": "Anyone who watches his mouth and controls his tongue\nprotects his own life from endless trouble.",
+      "exegetical_note": "Compact parallel to 13:3 and 18:21 built on emphatic repetition of Qal participle שֹׁמֵר (שָׁמַר H8104, ‘keeping, guarding’): guarding פִּיו וּלְשׁוֹנוֹ (‘his mouth and his tongue,’ H6310 + H3956) directly safeguards נַפְשׁוֹ (‘his life/soul’) from צָרוֹת (‘distresses, troubles,’ H6869)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "PRO-21-P3",
+      "is_poetry": true,
+      "analytical": "Insolent, haughty—“Scoffer” [is] his name,\nacting in [the] fury of arrogance.",
+      "literary": "Insolent and haughty—“Scoffer” names him,\nacting out his blazing arrogance.",
+      "dynamic": "Proud, arrogant people earn the name “Scoffer,”\nfor they act with reckless, overbearing insolence.",
+      "exegetical_note": "Provides Proverbs’ clearest lexical profile of the לֵץ (‘scoffer,’ H3887)—the most hardened antagonist on the wisdom spectrum: he is branded זֵד (‘insolent, presumptuous,’ H2086) and rare יָהִיר (‘haughty, puffed up,’ H3093, attested elsewhere only at Hab 2:5), acting בְּעֶבְרַת זָדוֹן (‘in the overflowing fury of arrogance,’ H5678 + H2087)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "PRO-21-P3",
+      "is_poetry": true,
+      "analytical": "[The] craving of a sluggard puts him to death,\nfor his hands have refused to work.",
+      "literary": "A sluggard’s own appetite deals him death,\nsince his hands refuse any toil.",
+      "dynamic": "A lazy person’s own cravings become the death of him,\nbecause his hands refuse to do any work.",
+      "exegetical_note": "Forms a linked two-verse pair with v. 26 (through catchword תַּאֲוָה ‘craving, desire,’ H8378): the עָצֵל (‘sluggard,’ H6102) is consumed by appetites that literally prove fatal (Hiphil תְּמִיתֶנּוּ, מוּת H4191) because his own hands stubbornly refuse (Piel מֵאֲנוּ, מָאֵן H3985, echoing v. 7) to labor (לַעֲשׂוֹת, H6213)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "PRO-21-P3",
+      "is_poetry": true,
+      "analytical": "All the day he craves a craving,\nbut a righteous-person gives and does not withhold.",
+      "literary": "The whole day through he craves and pines,\nyet the righteous pours out freely without reserve.",
+      "dynamic": "He spends the whole day consumed with greedy desires,\nwhile the righteous give generously without holding back.",
+      "exegetical_note": "Carries forward the unnamed subject of v. 25 (the sluggard, though Swete LXX supplies ἀσεβής ‘the ungodly’): Hithpael perfect הִתְאַוָּה plus cognate accusative תַאֲוָה (אָוָה H183 + H8378, echoing Num 11:4) portrays insatiable all-day craving, sharply contrasted with the open-handed צַדִּיק (‘righteous’) who gives freely (יִתֵּן) and does not hold back (לֹא יַחְשֹׂךְ, חָשַׂךְ H2820)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "PRO-21-P3",
+      "is_poetry": true,
+      "analytical": "[The] sacrifice of [the] wicked [is an] abomination;\nhow-much more when with evil-intent he brings it!",
+      "literary": "The sacrifice of the wicked is an abomination—\nfar worse when offered with a scheming mind!",
+      "dynamic": "The sacrifice of the wicked is already detestable—\nhow much worse when they offer it with corrupt motives!",
+      "exegetical_note": "Echoes 15:8a and v. 3 above while sharpening the condemnation with a fortiori אַף כִּי (‘how much more!’): even an outwardly standard זֶבַח רְשָׁעִים (‘sacrifice of the wicked,’ H2077 + H7563) is a תּוֹעֵבָה (‘abomination,’ H8441; Swete LXX supplies Κυρίῳ ‘to the Lord’), and bringing it (Hiphil יְבִיאֶנּוּ, distributive singular) בְזִמָּה (‘with wicked scheme / corrupt motive,’ H2154—as if bribing God to bless a crime) compounds the offense."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "PRO-21-P3",
+      "is_poetry": true,
+      "analytical": "A witness of lies will perish,\nbut a hearing man will speak enduringly.",
+      "literary": "A lying witness will come to ruin;\none who listens speaks words that endure.",
+      "dynamic": "A lying witness will come to ruin,\nbut an attentive person’s testimony will stand the test of time.",
+      "exegetical_note": "Echoes 19:9 in colon 1 (עֵד־כְּזָבִים יֹאבֵד, ‘a witness of lies will perish,’ H5707 + H3577 + H6), then contrasts the perjurer with an אִישׁ שׁוֹמֵעַ (‘a hearing/attentive person,’ H8085—one who carefully hears the facts and heeds truth): he will speak לָנֶצַח (‘enduringly, with lasting credibility, without being silenced,’ H5331; Swete LXX φυλασσόμενος λαλήσει, ‘will speak guardedly’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "PRO-21-P3",
+      "is_poetry": true,
+      "analytical": "A wicked man hardens [makes-bold] his face,\nbut an upright-person—he discerns [considers] his way.",
+      "literary": "A wicked person sets a brazen face,\nwhile the upright examines his own course.",
+      "dynamic": "A wicked person puts on a brazen front,\nbut an upright person thoughtfully examines his path.",
+      "exegetical_note": "Double Masoretic Ketiv/Qere (2nd of 2 K/Q verses in ch. 21, carrying 2 pairs—one of only 4 multi-K/Q verses in Proverbs; Masoretic paseq after הוּא): (1) Ketiv writes Hiphil יכין (יָכִין, כּוּן H3559, ‘establishes, makes firm,’ reflecting kaf/bet interchange), whereas Qere reads Qal יָבִין (בִּין H995, ‘considers, discerns,’ matching Swete LXX συνίει); (2) Ketiv writes plural דרכיו (דְּרָכָיו, ‘his ways,’ matching Swete LXX τὰς ὁδοὺς αὐτοῦ), whereas Qere reads singular דַּרְכּוֹ (‘his way,’ H1870). All three primary tiers follow both Qere readings. Colon 1 uses Hiphil הֵעֵז (עָזַז H5810) בְּפָנָיו (‘hardens/makes brazen his face,’ cf. 7:13) to contrast shameless bluster with humble self-examination."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "PRO-21-P4",
+      "is_poetry": true,
+      "analytical": "There-is no wisdom, and there-is no understanding,\nand there-is no counsel against YHWH.",
+      "literary": "No wisdom exists, no understanding,\nno counsel that can stand against Yahweh.",
+      "dynamic": "No human wisdom, no sharp understanding,\nand no clever strategy can ever stand against Yahweh.",
+      "exegetical_note": "Fourth of 5 occurrences of יְהוָה (H3068) in ch. 21 (followed by a Masoretic petuchah before v. 31), uniting with v. 31 to close the chapter in a majestic inclusio with vv. 1–3. Stacks a solemn triple negative אֵין (‘there is none,’ H369) across Proverbs’ three premier intellectual nouns—חָכְמָה (‘wisdom,’ H2451), תְּבוּנָה (‘understanding,’ H8394), and עֵצָה (‘counsel, strategic plan,’ H6098)—declaring all human ingenuity powerless לְנֶגֶד יְהוָה (‘over against / in opposition to Yahweh,’ H5048 + H3068). Swete LXX curiously alters ‘against Yahweh’ to πρὸς τὸν ἀσεβῆ (‘for the ungodly’) and substitutes ἀνδρία (‘courage’) for ‘understanding’."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "PRO-21-P4",
+      "is_poetry": true,
+      "analytical": "A horse [is] made-ready for [the] day of battle,\nbut to YHWH [belongs] the victory [deliverance].",
+      "literary": "Warhorses stand harnessed for the battle day,\nyet deliverance belongs wholly to Yahweh.",
+      "dynamic": "The cavalry stands outfitted for battle,\nyet triumph belongs to Yahweh alone.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 2 paragraph starts in ch. 21, following the petuchah after v. 30) and 5th and final occurrence of יְהוָה (H3068) in ch. 21. Balances prudent human preparation—Hophal participle מוּכָן (כּוּן H3559, ‘made ready, equipped’) of the premier ancient war instrument, the סוּס (‘warhorse,’ H5483; cf. Ps 20:8 [Eng. 20:7]; 33:17)—with absolute theological humility: articular הַתְּשׁוּעָה (‘the victory, deliverance,’ H8668) belongs wholly to Yahweh (וְלַיהוָה, lamed of possession; Swete LXX παρὰ δὲ Κυρίου ἡ βοήθεια, ‘from the Lord comes help’)."
+    }
+  ]
+}

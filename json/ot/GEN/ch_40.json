@@ -1,0 +1,236 @@
+{
+  "book_code": "GEN",
+  "book_name": "Genesis",
+  "chapter": 40,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "GEN-40-P1",
+      "title": "Pharaoh’s Cupbearer and Baker Confined with Joseph",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "GEN-40-P2",
+      "title": "The Dreams of the Vine and the Three Baskets Interpreted",
+      "start_verse": 9,
+      "end_verse": 19
+    },
+    {
+      "id": "GEN-40-P3",
+      "title": "Fulfillment on Pharaoh’s Birthday and the Cupbearer’s Forgetfulness",
+      "start_verse": 20,
+      "end_verse": 23
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "GEN-40-P1",
+      "is_poetry": false,
+      "analytical": "And it came to pass after these things [words] that [the] cupbearer of [the] king of Egypt and the baker sinned [offended] against their lord, against [the] king of Egypt.",
+      "literary": "Some time after these events, the cupbearer of the king of Egypt and his baker offended their lord, the king of Egypt.",
+      "dynamic": "Some time later, the royal cupbearer and the royal baker offended their master, the king of Egypt.",
+      "exegetical_note": "WLC opens a paragraph break launching Genesis 40 (Pericope 1, vv. 1–8) with the transitional marker וַיְהִי אַחַר הַדְּבָרִים הָאֵלֶּה (echoing 39:7). DIVINE-NAME AUDIT: The Tetragrammaton יְהוָה (H3068) does not occur anywhere in Genesis 40 (0× across chs. 40–48), while אֱלֹהִים (H430) appears once in Joseph’s prison confession at v. 8. VERIFIED DSS BOUNDS FOR GENESIS 40: Qumran Cave 4 manuscript 4QGen-Exodᵃ (4Q1, DJD XII, Hasmonean c. 125–100 BCE) preserves extant proto-MT text here at 40:1 (closing its ch. 39–40 fragment); zero biblical scrolls survive for vv. 2–11 and 14–17; 4QGenᶜ (4Q3, DJD XII, Herodian c. 20–68 CE) preserves vv. 12–13, 18–20, and 23; and 4QGenᵉ (4Q5, DJD XII, c. 50–25 BCE) preserves vv. 18–23. Override automated OSHB gloss ‘irrigation; drink; drinking-vessels; butlership’ on מַשְׁקֵה (מַשְׁקֶה H4945 ‘cupbearer,’ from Hiphil שָׁקָה ‘give to drink’; Swete LXX already expands both titles to ἀρχιοινοχόος ‘chief cupbearer’ and ἀρχισιτοποιός ‘chief baker,’ anticipating v. 2). Qal Qatal חָטְאוּ (חָטָא H2398 ‘sin, offend’) here denotes a court or political offense—possibly suspected tampering with the royal table, contrasting with Joseph’s moral-theological use of the same verb in 39:9."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "GEN-40-P1",
+      "is_poetry": false,
+      "analytical": "And Pharaoh was furious against his two officers [courtiers], against [the] chief of the cupbearers and against [the] chief of the bakers.",
+      "literary": "And Pharaoh was furious with his two officials, the chief cupbearer and the chief baker,",
+      "dynamic": "Pharaoh became angry with these two court officials—his chief cupbearer and his chief baker—",
+      "exegetical_note": "Override automated OSHB glosses on preposition עַל (3×, H5921 ‘against/with,’ NOT ‘forasmuch as’) and הַמַּשְׁקִים (מַשְׁקֶה H4945 ‘the cupbearers,’ NOT ‘irrigation; butlership’). Qal wayyiqtol וַיִּקְצֹף (קָצַף H7107 ‘be wrathful, furious’; Swete LXX ὠργίσθη) marks severe royal anger over a breach of palace trust. As with Potiphar in 39:1, סָרִיסָיו (סָרִיס H5631; Swete LXX εὐνούχοις) serves as a standard court title for high palace officers—here שַׂר הַמַּשְׁקִים (‘chief of the cupbearers,’ a trusted confidant who oversaw royal wine and tasting, cf. Neh 1:11) and שַׂר הָאוֹפִים (‘chief of the bakers’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "GEN-40-P1",
+      "is_poetry": false,
+      "analytical": "and he put them in [the] custody of [the] house of [the] captain of the guard, into the prison, [the] place where Joseph [was] bound [confined] there.",
+      "literary": "and he placed them in custody in the house of the captain of the guard, inside the prison, the very place where Joseph was confined.",
+      "dynamic": "and he had them locked up in custody at the house of the captain of the guard, in the very same prison where Joseph was being held.",
+      "exegetical_note": "FOUR AUTOMATED OSHB GLOSS OVERRIDES: בֵּית (2×, H1004a ‘house,’ NOT ‘between’), הַטַבָּחִים (טַבָּח H2876 ‘guardsmen/bodyguard,’ NOT ‘cook’; note WLC defective dagesh omission in טַבָּחִים here vs. טַּבָּחִים in v. 4), and הַסֹּהַר (H5470 ‘prison,’ NOT ‘roundness’). Noun מִשְׁמָר (H4929 ‘custody, guardhouse, detention,’ from שָׁמַר ‘keep/guard’) indicates that the royal prison (בֵּית הַסֹּהַר; Swete LXX τὸ δεσμωτήριον) stood within the official compound of שַׂר הַטַּבָּחִים (‘captain of the guard,’ Potiphar’s exact office from 37:36 and 39:1—though Swete LXX replaces ‘captain of the guard’ with ἀρχιδεσμοφύλακι ‘chief jailer,’ harmonizing with 39:21). Note the resumptive Hebrew adverb שָׁם (‘there’) closing the relative clause אֲשֶׁר יוֹסֵף אָסוּר שָׁם."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "GEN-40-P1",
+      "is_poetry": false,
+      "analytical": "And [the] captain of the guard appointed Joseph with them, and he ministered to [attended] them; and they were days [some time] in custody.",
+      "literary": "The captain of the guard assigned Joseph to attend them, and he waited on them; and they remained in custody for some time.",
+      "dynamic": "The captain of the guard assigned Joseph to serve them, and he looked after their needs while they remained in custody for some time.",
+      "exegetical_note": "Override automated OSHB gloss ‘cook; guardsman’ on הַטַּבָּחִים (טַבָּח H2876 ‘the guard’; Swete LXX reads ὁ ἀρχιδεσμώτης ‘chief jailer’ and reverses the objects so the two prisoners are placed under Joseph). Remarkably, שַׂר הַטַּבָּחִים (‘the captain of the guard’—Potiphar himself, or his office) assigns (וַיִּפְקֹד, Qal wayyiqtol of פָּקַד H6485) Joseph to act as personal attendant (וַיְשָׁרֶת, Piel of שָׁרַת H8334, the exact dignified verb used of Joseph serving Potiphar in 39:4) to these high-ranking political prisoners. Unqualified plural יָמִים (‘days,’ יוֹם H3117) idiomatically denotes an extended, indefinite span (‘some time,’ cf. 24:55; Lev 25:29)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "GEN-40-P1",
+      "is_poetry": false,
+      "analytical": "And both of them dreamed a dream—each man his own dream in one night, each man according to [the] interpretation of his dream—the cupbearer and the baker who [belonged] to [the] king of Egypt, who [were] bound [confined] in the prison.",
+      "literary": "That same night both men dreamed—the cupbearer and the baker of Egypt’s king, confined in the prison—each man with his own dream, and each carrying its own interpretation.",
+      "dynamic": "One night, both the cupbearer and the baker of the king of Egypt, who were locked up in the prison, had a dream—each man his own dream, and each with its own distinct interpretation.",
+      "exegetical_note": "FOUR AUTOMATED OSHB GLOSS OVERRIDES: (1) locked Pentateuch glossary verb וַיַּחַלְמוּ (חָלַם H2492b ‘dream,’ cognate with noun חֲלוֹם H2472 ‘dream’) carries corrupted homograph gloss H2492a (‘be healthy; strong’); (2) הַמַּשְׁקֶה (H4945 ‘the cupbearer,’ NOT ‘irrigation; butlership’); (3) בְּבֵית (H1004a ‘house,’ NOT ‘between’); (4) הַסֹּהַר (H5470 ‘prison,’ NOT ‘roundness’). First canonical occurrence of locked Pentateuch noun פִּתְרוֹן (H6623 ‘interpretation,’ occurring only 5× in the entire OT—all in Gen 40–41: 40:5, 8, 12, 18; 41:11; Swete LXX renders כְּפִתְרוֹן here as ὅρασις ‘vision,’ shifting to διασάφησις and σύγκρισις in vv. 8, 12, 18). Paired dreams on a single night (שְׁנֵיהֶם … בְּלַיְלָה אֶחָד) echo Joseph’s own paired dreams in ch. 37 and anticipate Pharaoh’s paired dreams in ch. 41, signaling providential design."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "GEN-40-P1",
+      "is_poetry": false,
+      "analytical": "And Joseph came to them in the morning and looked at them, and behold, they [were] dejected [troubled].",
+      "literary": "When Joseph came to them in the morning, he looked at them and saw that they were troubled.",
+      "dynamic": "When Joseph came in to see them the next morning, he noticed that they looked deeply troubled.",
+      "exegetical_note": "Dramatic presentative וְהִנָּם (‘and behold, they…,’ הֵן H2005 with 3mp suffix) aligns the reader’s vantage point with Joseph’s observant, compassionate gaze. Qal active participle זֹעֲפִים (זָעַף H2196 ‘be vexed, downcast, gloomy, agitated’; Swete LXX τεταραγμένοι, ‘disturbed/troubled’) elsewhere depicts sullen distress (1 Kgs 20:43) and haggard faces (Dan 1:10)—here capturing acute dread over ominous, undeciphered dreams."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "GEN-40-P1",
+      "is_poetry": false,
+      "analytical": "So he asked [the] officers [courtiers] of Pharaoh who [were] with him in [the] custody of [the] house of his master, saying, “Why [are] your faces gloomy [bad] today?”",
+      "literary": "So he asked Pharaoh’s officials who were with him in custody in his master’s house, “Why are your faces so downcast today?”",
+      "dynamic": "So he asked these officials of Pharaoh who were in custody with him at his master’s house, “Why do you look so grim today?”",
+      "exegetical_note": "Override automated OSHB homograph gloss H1004b (‘between’) on בֵּית (בַּיִת H1004a ‘house’). The narrator’s quiet detail בְמִשְׁמַר בֵּית אֲדֹנָיו (‘in the custody of his master’s house’) underscores Joseph’s extraordinary character: even while unjustly confined under his own former master, he notices and cares about the distress of his fellow detainees. Idiom פְּנֵיכֶם רָעִים (literally ‘your faces are bad/evil,’ פָּנִים H6440 + רַע H7451; Swete LXX σκυθρωπά, ‘gloomy/sad,’ echoed in Neh 2:2 and Luke 24:17) denotes visible grief or anxiety upon the face."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "GEN-40-P1",
+      "is_poetry": false,
+      "analytical": "And they said to him, “A dream we have dreamed, and an interpreter there is not [for] it.” And Joseph said to them, “Do not interpretations [belong] to God? Recount [them], please, to me.”",
+      "literary": "They answered him, “We have dreamed a dream, and there is no one to interpret it.” Joseph replied, “Do interpretations not belong to God? Recount them to me, please.”",
+      "dynamic": "They replied, “We each had a dream, and there is no one here to interpret it.” Joseph said to them, “Do interpretations not belong to God? Please tell me your dreams.”",
+      "exegetical_note": "TWO AUTOMATED OSHB GLOSS OVERRIDES: (1) locked Pentateuch glossary verb חָלַמְנוּ (חָלַם H2492b ‘we have dreamed,’ cognate with חֲלוֹם H2472) prints corrupted homograph gloss H2492a (‘be healthy; strong’); (2) לֵאלֹהִים (אֱלֹהִים H430 ‘God,’ the sole divine name in Genesis 40) prints ‘rulers; judges; angels.’ FIRST CANONICAL OCCURRENCE OF LOCKED VERB פָּתַר (וּפֹתֵר, Qal active participle, H6622 ‘interpret,’ cognate with Akkadian pašāru ‘loosen/solve a dream’; ALL 9 OT occurrences stand exclusively in Gen 40–41: 40:8, 16, 22; 41:8, 12 [2×], 13, 15 [2×]), paired with plural פִּתְרֹנִים (פִּתְרוֹן H6623 ‘interpretations’; Swete LXX ὁ συγκρίνων … ἡ διασάφησις). Cut off in prison from Egypt’s professional temple dream-readers (ḥarṭummîm, cf. 41:8) and their technical dream manuals, the courtiers despair; Joseph responds with the theological anchor of chs. 40–41—rhetorical הֲלוֹא לֵאלֹהִים פִּתְרֹנִים (‘Do not interpretations belong to God?’—anticipating 41:16 and Dan 2:28)—affirming that genuine revelation comes from God alone rather than divinatory craft."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "GEN-40-P2",
+      "is_poetry": false,
+      "analytical": "So [the] chief of the cupbearers recounted his dream to Joseph and said to him, “In my dream, behold, a vine [was] before my face [before me];",
+      "literary": "So the chief cupbearer told his dream to Joseph and said to him, “In my dream, behold, there was a vine before me,",
+      "dynamic": "So the chief cupbearer recounted his dream to Joseph: “In my dream, there was a grapevine right in front of me,",
+      "exegetical_note": "Opens Pericope 2 (vv. 9–19), juxtaposing the two royal dreams and Joseph’s opposite verdicts. Override automated OSHB gloss ‘irrigation; drink; butlership’ on הַמַּשְׁקִים (מַשְׁקֶה H4945 ‘the cupbearers’). Vivid dream-recital syntax בַּחֲלוֹמִי וְהִנֵּה־גֶפֶן לְפָנָי (prepositional frame + vav-apodosis with demonstrative הִנֵּה, mirrored by the baker in v. 16 and Pharaoh in 41:17; Swete LXX drops הִנֵּה, reading Ἐν τῷ ὕπνῳ μου ἦν ἄμπελος) conveys immediacy. Grape cultivation and wine-pressing were prominent features of Middle and New Kingdom Egyptian estate life."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "GEN-40-P2",
+      "is_poetry": false,
+      "analytical": "and on the vine [were] three branches [shoots]; and it, as [though] budding, its blossom went up, [and] its clusters ripened [into] grapes.",
+      "literary": "and from the vine rose three branches. Just as it budded, its blossom sprang open, and its clusters ripened into grapes.",
+      "dynamic": "and on the vine were three branches. The moment it budded, blossoms burst open, and its clusters quickly ripened into full grapes.",
+      "exegetical_note": "Compressed, asyndetic Hebrew clauses capture dreamlike botanical acceleration from shoot to ripe fruit in a single sweep: feminine pronoun וְהִיא (agreeing with גֶּפֶן ‘vine’) + temporal comparative participle כְפֹרַחַת (פָּרַח H6524 ‘as it was budding’) + Qal Qatal עָלְתָה נִצָּהּ (‘its blossom shot up,’ נֵץ H5322, with feminine verb agreeing ad sensum with collective or feminine-variant blossom) + Hiphil Qatal הִבְשִׁילוּ (בָּשַׁל H1310 ‘ripened,’ double accusative with עֲנָבִים ‘into grapes’; Swete LXX πέπειροι οἱ βότρυες σταφυλῆς). Rare noun שָׂרִיגִם (שָׂרִיג H8299 ‘vine-branches/shoots,’ only here, v. 12, and Joel 1:7; Swete LXX πυθμένες ‘stems/shoots’) introduces the numeric triad (שְׁלֹשָׁה) decoded in v. 12."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "GEN-40-P2",
+      "is_poetry": false,
+      "analytical": "And [the] cup of Pharaoh [was] in my hand; and I took the grapes and squeezed them out into [the] cup of Pharaoh, and I put the cup upon [the] palm of Pharaoh.”",
+      "literary": "Pharaoh’s cup was in my hand; so I took the grapes, pressed them into Pharaoh’s cup, and placed the cup into Pharaoh’s palm.”",
+      "dynamic": "Pharaoh’s cup was right in my hand, so I took the grapes, squeezed their juice into Pharaoh’s cup, and placed the cup into Pharaoh’s hand.”",
+      "exegetical_note": "CRITICAL TRIPLE OSHB HOMOGRAPH OVERRIDE: ALL THREE occurrences of feminine noun כּוֹס (וְכוֹס, כּוֹס, הַכּוֹס; כּוֹס H3563a ‘cup,’ Swete LXX ποτήριον) carry the notorious automated homograph gloss H3563b (‘owl’—derived from Lev 11:17; Deut 14:16; Ps 102:7)! Also override automated gloss ‘forasmuch as’ on עַל (H5921). OT HAPAX LEGOMENON: Qal wayyiqtol וָאֶשְׂחַט (שָׂחַט H7818 ‘squeeze/press out’; Swete LXX ἐξέθλιψα) appears ONLY here in the entire Hebrew Bible—evoking freshly pressed grape must offered in Egyptian royal and temple ritual. Notice the courtly shift from בְּיָדִי (‘in my hand,’ יָד H3027) to deferential עַל־כַּף פַּרְעֹה (‘upon Pharaoh’s open palm,’ כַּף H3709, echoed in v. 21; Swete LXX flattens to plural εἰς τὰς χεῖρας)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "GEN-40-P2",
+      "is_poetry": false,
+      "analytical": "And Joseph said to him, “This [is] its interpretation: the three branches, three days [are] they.",
+      "literary": "Then Joseph said to him, “This is its interpretation: the three branches are three days.",
+      "dynamic": "Joseph told him, “Here is the interpretation: the three branches represent three days.",
+      "exegetical_note": "Locked Pentateuch glossary noun פִּתְרֹנוֹ (פִּתְרוֹן H6623 ‘its interpretation’; Swete LXX ἡ σύγκρισις αὐτοῦ). The crisp, authoritative formula זֶה פִּתְרֹנוֹ (‘This is its interpretation’) recurs verbatim in the baker’s verdict at v. 18 (and anticipates Dan 2:36; 5:26). Tripartite verbless identification שְׁלֹשֶׁת הַשָּׂרִגִים שְׁלֹשֶׁת יָמִים הֵם (with resumptive 3mp pronoun הֵם as copula) decodes the three vine-shoots directly as three days (cf. 41:26–27). Verified DSS witness: Qumran Cave 4 manuscript 4QGenᶜ (4Q3, DJD XII, Herodian c. 20–68 CE) preserves extant proto-MT text across 40:12–13 (and 18–20, 23)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "GEN-40-P2",
+      "is_poetry": false,
+      "analytical": "Within three days more, Pharaoh will lift up your head and restore you to your office [post]; and you will put [the] cup of Pharaoh in his hand, according to the former custom when you were his cupbearer.",
+      "literary": "In three days more, Pharaoh will lift up your head and restore you to your post; you shall once more place Pharaoh’s cup into his hand, according to the former custom when you served as his cupbearer.",
+      "dynamic": "Within three days, Pharaoh will lift up your head in pardon and reinstate you to your post, and you will again place Pharaoh’s cup into his hand just as you used to do when you were his cupbearer.",
+      "exegetical_note": "FOUR AUTOMATED OSHB GLOSS OVERRIDES: (1) רֹאשֶׁךָ (רֹאשׁ H7218 ‘your head,’ NOT proper name ‘Rôsh’); (2) כוֹס (כּוֹס H3563a ‘cup,’ NOT H3563b ‘owl’); (3) מַשְׁקֵהוּ (מַשְׁקֶה H4945 ‘his cupbearer,’ NOT ‘irrigation; butlership’); (4) עַל (H5921 ‘to/upon,’ NOT ‘forasmuch as’). MASTER HEBREW WORDPLAY (נָשָׂא רֹאשׁ, vv. 13, 19, 20): Idiom יִשָּׂא פַרְעֹה אֶת־רֹאשֶׁךָ (‘Pharaoh will lift up your head,’ נָשָׂא H5375 + רֹאשׁ H7218) here expresses favorable royal reckoning, pardon, and restoration to honor (cf. 2 Kgs 25:27; Jer 52:31; Swete LXX translates interpretively μνησθήσεται Φαραὼ τῆς ἀρχῆς σου, ‘Pharaoh will remember your office,’ losing the dark pun that Joseph twists in v. 19 by adding מֵעָלֶיךָ, ‘from off you’). Note כַּנֶּךָ (כֵּן H3653 ‘base, pedestal, office/post’) and locked Pentateuch glossary noun מִשְׁפָּט (H4941, here denoting established ‘custom/manner’ in כַּמִּשְׁפָּט הָרִאשׁוֹן). Verified DSS witness: 4QGenᶜ (4Q3) is extant here."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "GEN-40-P2",
+      "is_poetry": false,
+      "analytical": "Only remember me with yourself when it goes well with you, and do, please, loyal-kindness [steadfast-love] with me, and make mention of me to Pharaoh, and bring me out from this house.",
+      "literary": "Only remember me when all goes well with you, and please deal in loyal kindness with me: speak of me to Pharaoh, and bring me out of this house.",
+      "dynamic": "Only remember me when things go well for you again. Please show me loyal kindness—mention my name to Pharaoh and help bring me out of this prison!",
+      "exegetical_note": "THREE CRITICAL OSHB OVERRIDES: (1) PAUSAL MORPHOLOGY BUG: token 7 לָךְ (‘with you,’ in כַּאֲשֶׁר יִיטַב לָךְ) is mis-tagged HR/Sp2fs (2nd feminine singular) in OSHB, whereas it is a standard Tiberian 2ms pausal suffix (-āk) addressing the male chief cupbearer (matching regular non-pausal 2ms אִתְּךָ at token 4 and all four 2ms verbs in the verse); (2) locked Pentateuch glossary noun חָסֶד (pausal of חֶסֶד H2617a ‘loyal kindness / steadfast love’; Swete LXX ἔλεος) prints corrupted homograph gloss H2617b (‘shame; reproach’); (3) הַבַּיִת (בַּיִת H1004a ‘the house,’ here designating בֵּית הַסֹּהַר ‘the prison,’ Swete LXX τοῦ ὀχυρώματος) prints H1004b ‘between.’ Urgent pleading syntax כִּי אִם + precative Qatal זְכַרְתַּנִי (‘Only remember me!’) launches a poignant wordplay on זָכַר (H2142): Qal זְכַרְתַּנִי (‘remember me’) progresses to causative Hiphil וְהִזְכַּרְתַּנִי (‘make mention of me / bring me to mind’ before Pharaoh)—an appeal bitterly overturned in v. 23 (וְלֹא־זָכַר … וַיִּשְׁכָּחֵהוּ)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "GEN-40-P2",
+      "is_poetry": false,
+      "analytical": "For stolen I was stolen from [the] land of the Hebrews; and here also I have not done anything that they should put me into the pit [dungeon].”",
+      "literary": "For I was truly stolen away from the land of the Hebrews; and here as well I have done nothing to warrant being thrown into the pit.”",
+      "dynamic": "For I was forcibly kidnapped from the land of the Hebrews, and even here I have done nothing wrong to deserve being thrown into this dungeon.”",
+      "exegetical_note": "Rare emphatic Pual infinitive absolute + Pual Qatal גֻנֹּב גֻּנַּבְתִּי (גָּנַב H1589 ‘stolen I was stolen’; mirrored by Swete LXX cognate dative κλοπῇ ἐκλάπην) protests total innocence without naming his brothers’ guilt, while אֶרֶץ הָעִבְרִים (‘the land of the Hebrews’) designates Canaan as the homeland of Abraham’s Hebrew clan (cf. 14:13; 39:14, 17). CRITICAL LEXICAL & THEOLOGICAL NOTE ON בַּבּוֹר (בּוֹר H953 ‘pit, cistern, dungeon’; Swete LXX εἰς τὸν λάκκον τοῦτον, adding demonstrative ‘this’): First, בּוֹר directly echoes the empty Dothan cistern (הַבּוֹר, 37:20, 22, 24, 28, 29) into which Joseph’s brothers threw him, linking his two unjust confinements and anticipating 41:14 when Pharaoh brings him up from the pit. Second, across the Hebrew Bible בּוֹר (‘the Pit’) serves as a classic poetic parallel and synonym for שְׁאוֹל (‘Sheol,’ the subterranean realm of the dead—cf. Ps 28:1; 30:4; 88:5; Isa 14:15; 38:18): while grieving Jacob expects to descend to Sheol (שְׁאֹלָה, 37:35) believing Joseph dead, Joseph lies consigned to a literal ‘pit’—a living grave from which God will soon raise him."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "GEN-40-P2",
+      "is_poetry": false,
+      "analytical": "And [the] chief of the bakers saw that he had interpreted favorably [lit. good], and he said to Joseph, “I also—in my dream, behold, three baskets of white-bread [or: wickerwork] [were] upon my head;",
+      "literary": "When the chief baker saw that he had interpreted favorably, he said to Joseph, “I also had a dream: behold, there were three baskets of white bread on my head,",
+      "dynamic": "When the chief baker saw how favorably Joseph had interpreted the dream, he said to Joseph, “I had a dream too: there were three baskets of white bread stacked on my head.",
+      "exegetical_note": "Override automated OSHB glosses on עַל (H5921 ‘upon,’ NOT ‘forasmuch as’) and רֹאשִׁי (רֹאשׁ H7218 ‘my head,’ NOT proper name ‘Rôsh’). Locked Pentateuch glossary verb פָּתָר (pausal Qal Qatal of פָּתַר H6622 ‘interpret’) paired with fronted adverbial טוֹב (‘good/favorably,’ H2896; Swete LXX ὀρθῶς, ‘rightly/accurately’) reveals why the baker held back until hearing the cupbearer’s promising outcome. OT HAPAX LEGOMENON חֹרִי (סַלֵּי חֹרִי, H2751): two primary philological derivations are attested—(1) ‘white bread / fine wheaten cake’ (BDB H2751, linked to Aramaic חָוָר ‘white’ and supported by Swete LXX κανᾶ χονδριτῶν, ‘baskets of fine-wheat cakes’ and Vulgate canistra farinae), adopted in primary tiers; or (2) ‘openwork / perforated wicker baskets’ (from חוֹר ‘hole,’ reflected in Targum Onqelos). Swete LXX expands MT’s compressed אַף־אֲנִי בַּחֲלוֹמִי by supplying ἴδον ἐνύπνιον, καὶ ᾤμην … αἴρειν (‘I saw a dream, and thought I was carrying…’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "GEN-40-P2",
+      "is_poetry": false,
+      "analytical": "and in the uppermost basket [there was] of every kind of food of Pharaoh, [the] work of a baker; and the birds [were] eating them out of the basket from upon my head.”",
+      "literary": "and in the uppermost basket were all sorts of baked goods for Pharaoh, yet the birds were eating them out of the basket upon my head.”",
+      "dynamic": "In the top basket were all kinds of baked delicacies for Pharaoh, but the birds kept eating them right out of the basket on my head.”",
+      "exegetical_note": "Override automated OSHB glosses on מֵעַל (עַל H5921 ‘from upon,’ NOT ‘forasmuch as’) and רֹאשִׁי (רֹאשׁ H7218 ‘my head,’ NOT ‘Rôsh’). Adjective הָעֶלְיוֹן (עֶלְיוֹן H5945 ‘the uppermost’; Swete LXX τῷ ἐπάνω) illustrates the ordinary spatial sense of the same adjective used as a divine title in אֵל עֶלְיוֹן (‘God Most High,’ 14:18–22). Note the ominous contrast between the two dreams: whereas the cupbearer actively resumed his service (v. 11), the baker stands helpless while collective הָעוֹף (‘the birds’; Swete LXX expands to τὰ πετεινὰ τοῦ οὐρανοῦ, ‘the birds of the sky’) continuously devour (Qal active participle אֹכֵל) Pharaoh’s royal pastries (מַעֲשֵׂה אֹפֶה, ‘work of a baker’)—Egyptian tomb art depicts royal bakers balancing stacked bread trays directly atop their heads."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "GEN-40-P2",
+      "is_poetry": false,
+      "analytical": "And Joseph answered and said, “This [is] its interpretation: the three baskets, three days [are] they.",
+      "literary": "Joseph answered and said, “This is its interpretation: the three baskets are three days.",
+      "dynamic": "Joseph replied, “Here is the interpretation: the three baskets represent three days.",
+      "exegetical_note": "CRITICAL OSHB HOMOGRAPH OVERRIDE: Qal wayyiqtol וַיַּעַן (עָנָה H6030a ‘and he answered’; Swete LXX ἀποκριθείς) prints corrupted homograph gloss H6030d (‘dwell’). Locked Pentateuch glossary noun פִּתְרֹנוֹ (פִּתְרוֹן H6623 ‘its interpretation’). Joseph reproduces the opening cadence of v. 12 word-for-word (זֶה פִּתְרֹנוֹ … שְׁלֹשֶׁת יָמִים הֵם), creating chilling symmetry immediately before pronouncing the grim reversal of v. 19—proving courageous prophetic honesty rather than court flattery. Verified DSS witnesses: BOTH Qumran Cave 4 manuscripts 4QGenᶜ (4Q3, DJD XII: extant at vv. 12–13, 18–20, 23) and 4QGenᵉ (4Q5, DJD XII: extant at vv. 18–23) preserve proto-MT text here."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "GEN-40-P2",
+      "is_poetry": false,
+      "analytical": "Within three days more, Pharaoh will lift up your head from off you, and hang you upon a tree [stake]; and the birds will eat your flesh from off you.”",
+      "literary": "In three days more, Pharaoh will lift up your head—from off you—and hang you on a tree; and the birds shall eat your flesh from off you.”",
+      "dynamic": "Within three days, Pharaoh will lift up your head—right off your body—and hang you on a stake, and the birds will devour the flesh right off you.”",
+      "exegetical_note": "FOUR AUTOMATED OSHB GLOSS OVERRIDES: רֹאשְׁךָ (רֹאשׁ H7218 ‘your head,’ NOT ‘Rôsh’) and עַל (3×, H5921, in מֵעָלֶיךָ [2×] and עַל־עֵץ, NOT ‘forasmuch as’). MACABRE PUN CLIMAX (נָשָׂא רֹאשׁ, echoing v. 13): Joseph repeats the exact seven Hebrew words that signaled pardon for the cupbearer (בְּעוֹד שְׁלֹשֶׁת יָמִים יִשָּׂא פַרְעֹה אֶת־רֹאשְׁךָ), then overturns them with a single compound preposition מֵעָלֶיךָ (‘from off you’; Swete LXX ἀφελεῖ … ἀπὸ σοῦ, ‘will take away from you’)—meaning beheading! Qal weqatal וְתָלָה אוֹתְךָ עַל־עֵץ (‘and hang/impale you on a tree/wooden stake,’ תָּלָה H8518 + עֵץ H6086; Swete LXX κρεμάσει … ἐπὶ ξύλου) describes public exposure of the executed corpse as carrion for scavenger birds (locked glossary בָּשָׂר H1320 ‘flesh’; cf. Deut 21:22–23; Josh 8:29)—an ultimate terror in Egyptian mortuary belief, which treasured bodily preservation for the afterlife. Verified DSS witnesses: BOTH 4QGenᶜ (4Q3) and 4QGenᵉ (4Q5) preserve extant text here (with 4QGenᵉ exhibiting minor orthographic/textual variation around this verse)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "GEN-40-P3",
+      "is_poetry": false,
+      "analytical": "And it came to pass on the third day, [the] day of [the] being born of Pharaoh [Pharaoh’s birthday], that he made a feast for all his servants; and he lifted up [the] head of [the] chief of the cupbearers and [the] head of [the] chief of the bakers in [the] midst of his servants.",
+      "literary": "Now on the third day, which was Pharaoh’s birthday, he held a banquet for all his servants, and among his servants he lifted up the head of the chief cupbearer and the head of the chief baker.",
+      "dynamic": "Three days later, on Pharaoh’s birthday, he hosted a banquet for all his officials, and before his assembled court he lifted up the head of the chief cupbearer and the head of the chief baker:",
+      "exegetical_note": "Opens Pericope 3 (vv. 20–23). Override automated OSHB glosses on רֹאשׁ (2×, H7218 ‘head,’ NOT ‘Rôsh’) and הַמַּשְׁקִים (H4945 ‘the cupbearers,’ NOT ‘irrigation; butlership’). RARE HEBREW SYNTAX: יוֹם הֻלֶּדֶת אֶת־פַּרְעֹה (literally ‘the day of giving birth to Pharaoh,’ Hophal infinitive construct of יָלַד H3205 with impersonal passive and retained direct-object marker אֶת, cf. Ezek 16:4–5; Swete LXX ἡμέρα γενέσεως … Φαραώ) is the sole explicit birthday banquet in the Old Testament (royal birthday amnesties are well documented in Egyptian decrees, including the Rosetta Stone). THIRD AND FINAL APPEARANCE OF THE נָשָׂא רֹאשׁ PUN: The narrator applies the exact same ambiguous idiom וַיִּשָּׂא אֶת־רֹאשׁ to both courtiers together before the court (בְּתוֹךְ עֲבָדָיו; Swete LXX ἐμνήσθη τῆς ἀρχῆς, ‘remembered the office of’ both)—merging pardon (v. 13) and decapitation (v. 19) into one haunting judicial reckoning immediately unpacked in vv. 21–22. Verified DSS witnesses: BOTH 4QGenᶜ (4Q3) and 4QGenᵉ (4Q5) preserve extant text here."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "GEN-40-P3",
+      "is_poetry": false,
+      "analytical": "And he restored [the] chief of the cupbearers to his cupbearing [office], and he put the cup upon [the] palm of Pharaoh;",
+      "literary": "He restored the chief cupbearer to his position as cupbearer, so that he placed the cup into Pharaoh’s palm;",
+      "dynamic": "he restored the chief cupbearer to his post, so that the man once again placed the cup into Pharaoh’s hand,",
+      "exegetical_note": "FIVE AUTOMATED OSHB GLOSS OVERRIDES: (1) הַכּוֹס (כּוֹס H3563a ‘the cup,’ Swete LXX τὸ ποτήριον—fifth and final occurrence of the corrupted H3563b ‘owl’ gloss in Genesis 40!); (2–3) הַמַּשְׁקִים (‘the cupbearers’) and מַשְׁקֵהוּ (‘his office of cupbearer / cupbearing,’ both מַשְׁקֶה H4945; Swete LXX τὴν ἀρχὴν αὐτοῦ, ‘his office’); (4–5) עַל (2×, H5921, NOT ‘forasmuch as’). Note the swift unmarked subject shift characteristic of concise Hebrew narrative: Pharaoh is the subject of Hiphil וַיָּשֶׁב (‘and he restored’), whereas the reinstated cupbearer is the subject of וַיִּתֵּן (‘and he placed the cup upon Pharaoh’s palm,’ echoing v. 11 verbatim). Verified DSS witness: Qumran Cave 4 manuscript 4QGenᵉ (4Q5, DJD XII) preserves extant text across vv. 21–22 (whereas 4QGenᶜ is lacunose for vv. 21–22 before resuming at v. 23)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "GEN-40-P3",
+      "is_poetry": false,
+      "analytical": "but [the] chief of the bakers he hanged, just as Joseph had interpreted to them.",
+      "literary": "but the chief baker he hanged, just as Joseph had interpreted to them.",
+      "dynamic": "but he hanged the chief baker—exactly as Joseph had interpreted their dreams for them.",
+      "exegetical_note": "Sharp vav-disjunctive fronted object וְאֵת שַׂר הָאֹפִים תָּלָה (‘but the chief baker he hanged/impaled,’ Qal Qatal of תָּלָה H8518; Swete LXX ἐκρέμασεν) heightens the stark reversal from v. 21. Locked Pentateuch glossary verb פָּתַר (H6622 ‘had interpreted’; Swete LXX συνέκρινεν) confirms Joseph’s declaration in v. 8 that dream interpretation belongs to God alone—establishing the exact prophetic credibility that will summon Joseph to Pharaoh’s throne room in 41:12–15. Verified DSS witness: 4QGenᵉ (4Q5, DJD XII) is extant here."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "GEN-40-P3",
+      "is_poetry": false,
+      "analytical": "Yet [the] chief of the cupbearers did not remember Joseph, and he forgot him.",
+      "literary": "The chief cupbearer, however, did not remember Joseph; he forgot him.",
+      "dynamic": "Still, the chief cupbearer failed to remember Joseph; instead, he completely forgot about him.",
+      "exegetical_note": "Override automated OSHB gloss ‘irrigation; drink; butlership’ on הַמַּשְׁקִים (מַשְׁקֶה H4945 ‘the cupbearers’). Poignant narrative understatement closes Genesis 40 in stark anticlimax: pairing negative Qal Qatal וְלֹא־זָכַר (זָכַר H2142 ‘did not remember,’ shattering Joseph’s urgent double appeal זְכַרְתַּנִי … וְהִזְכַּרְתַּנִי in v. 14) with positive Qal wayyiqtol וַיִּשְׁכָּחֵהוּ (שָׁכַח H7911 ‘and forgot him’; Swete LXX ἀλλὰ ἐπελάθετο αὐτοῦ) leaves Joseph confined in the dungeon for two full silent years (41:1). Yet in God’s hidden providence, the cupbearer’s ingratitude holds Joseph in place until Pharaoh’s crisis dreams elevate him directly to vizier of Egypt rather than a merely released slave. Verified DSS witnesses: BOTH Qumran Cave 4 manuscripts 4QGenᶜ (4Q3, DJD XII) and 4QGenᵉ (4Q5, DJD XII) preserve extant proto-MT text here."
+    }
+  ]
+}

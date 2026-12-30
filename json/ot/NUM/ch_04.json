@@ -1,0 +1,476 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 4,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-04-P1",
+      "title": "The Duties of the Kohathites",
+      "start_verse": 1,
+      "end_verse": 20
+    },
+    {
+      "id": "NUM-04-P2",
+      "title": "The Duties of the Gershonites",
+      "start_verse": 21,
+      "end_verse": 28
+    },
+    {
+      "id": "NUM-04-P3",
+      "title": "The Duties of the Merarites",
+      "start_verse": 29,
+      "end_verse": 33
+    },
+    {
+      "id": "NUM-04-P4",
+      "title": "The Census of the Levitical Workforce",
+      "start_verse": 34,
+      "end_verse": 49
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-04-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses and to Aaron, saying:",
+      "literary": "Yahweh spoke to Moses and Aaron, saying:",
+      "dynamic": "Then Yahweh spoke to Moses and Aaron and said:",
+      "exegetical_note": "WLC opens Numbers 4 with a paragraph start addressing both Moses and Aaron together because Aaron and his priestly sons must personally pack the most holy furnishings before the Kohathites enter (vv. 5–15). CHAPTER AUDIT: Numbers 4 contains 49 prose verses (0 poetic), 668 WLC tokens, strictly 8× H3068 (יְהוָה at vv. 1, 17, 21, 37, 41, 45, 49 [2×]), 0× H430 (אֱלֹהִים), 0 Masoretic Ketiv/Qere pairs, 5 WLC paragraph starts (vv. 1, 17, 21, 29, 38), 7× תַּחַשׁ (‘fine leather’), the sole שֵׁבֶט in Num 1–12 (v. 18), and a major systematic Swete LXX age harmonization (changing all 7× MT ‘30–50’ to ‘25–50’). VERIFIED QUMRAN DSS BOUNDS FOR NUMBERS 4: 4QLev-Numᵃ (4Q23, DJD XII, Proto-MT) is extant ONLY at 4:1–12, 40–49; 2QNumᵃ (2Q6, DJD III) is extant ONLY at 4:1–3; 4QLXXNum (4Q121 / Rahlfs 803, DJD IX) is extant ONLY at 4:1, 5–9, 11–16; 4QNumᵇ (4Q27) is completely lacunose across Numbers 3–4 (beginning only at 11:31)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-04-P1",
+      "is_poetry": false,
+      "analytical": "“Lift-up [take a census of] [the] head of [the] sons of Kohath from [the] midst of [the] sons of Levi, by their families [clans], by [the] house of their fathers,",
+      "literary": "“Take a census of the sons of Kohath from among the sons of Levi, by their clans and their ancestral houses,",
+      "dynamic": "“Take a census of the Kohathite branch of the Levites, organized by their clans and ancestral families,",
+      "exegetical_note": "Although Kohath was Levi’s second son (3:17), chapter 4 places the Kohathites first by liturgical rank because they carry the most holy sanctuary furnishings (v. 4). Note the Qal infinitive absolute נָשֹׂא (H5375, also v. 22) functioning as a solemn imperative in the census idiom ‘lift up the head of’ (רֹאשׁ H7218, overriding automated gloss ‘Rôsh’; Swete LXX Λάβε τὸ κεφάλαιον)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-04-P1",
+      "is_poetry": false,
+      "analytical": "from a son of thirty years and upward, and up to a son of fifty years, everyone entering [coming to] the service [tour-of-duty], to do work in [the] tent of meeting.",
+      "literary": "from thirty years old and upward, up to fifty years old, all who enter the service to do the work in the tent of meeting.",
+      "dynamic": "counting every man from thirty to fifty years of age who is eligible to enter active duty and perform work at the tent of meeting.",
+      "exegetical_note": "MAJOR SWETE LXX AGE HARMONIZATION: Across all seven age-range occurrences in chapter 4 (vv. 3, 23, 30, 35, 39, 43, 47), MT reads ‘from thirty years old ... to fifty years old’ (מִבֶּן שְׁלֹשִׁים שָׁנָה ... וְעַד בֶּן־חֲמִשִּׁים שָׁנָה), whereas Swete LXX systematically alters ALL SEVEN to ‘twenty-five to fifty’ (ἀπὸ εἴκοσι καὶ πέντε ἐτῶν ... ἕως πεντήκοντα ἐτῶν), harmonizing chapter 4 with Num 8:24 (‘from twenty-five years old and upward’). Traditional exegesis reconciles MT’s two figures by taking age 25 (8:24) as entry into five years of preparatory apprenticeship and age 30 (4:3) as full heavy-duty transport service (later lowered to 20 under David’s stationary temple in 1 Chr 23:24–27). Note military root צָבָא (H6635) used cultically for a Levite’s ‘tour of duty’ (Swete LXX λειτουργεῖν). 2QNumᵃ (2Q6) ends its extant Numbers 4 text here (4:1–3)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-04-P1",
+      "is_poetry": false,
+      "analytical": "This [is] [the] service [work] of [the] sons of Kohath in [the] tent of meeting: [the] holiness of the holy-things [the most holy things].",
+      "literary": "This is the service of the sons of Kohath in the tent of meeting: the most holy things.",
+      "dynamic": "This is the service assigned to the Kohathites at the tent of meeting: the care of the most holy objects.",
+      "exegetical_note": "Superlative construct קֹדֶשׁ הַקֳּדָשִׁים (H6944, ‘the most holy things’; Swete LXX ἅγιον τῶν ἁγίων) here designates not solely the inner chamber but the entire inventory of consecrated sanctuary furniture cataloged in vv. 5–15."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-04-P1",
+      "is_poetry": false,
+      "analytical": "When the camp sets-out, Aaron and his sons shall come-in, and they shall take-down the curtain [inner-veil] of the screen and cover with it the ark of the testimony.",
+      "literary": "When the camp is to set out, Aaron and his sons shall go in and take down the screening curtain and cover the ark of the testimony with it.",
+      "dynamic": "Whenever the camp is ready to move, Aaron and his sons must go inside, take down the shielding inner curtain, and cover the ark of the testimony with it.",
+      "exegetical_note": "Harmonized verbatim with Exod 35:12; 39:34: פָּרֹכֶת הַמָּסָךְ (H6532 + H4539, ‘the screening curtain’ OLV, ‘the shielding inner curtain’ ODV; Swete LXX τὸ καταπέτασμα τὸ συσκιάζον) separates the Most Holy Place from the Holy Place (Exod 26:31–33) and serves as the innermost shroud over אֲרֹן הָעֵדֻת (‘the ark of the testimony’). Thus the Kohathites never even glimpse the uncovered Ark (v. 20). 4QLXXNum (4Q121) resumes extant coverage at 4:5–9."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-04-P1",
+      "is_poetry": false,
+      "analytical": "And they shall put upon it a covering of tahash-skin [fine-leather], and they shall spread a cloth entirely of blue over-the-top, and they shall put-in-place its poles.",
+      "literary": "Then they shall put on it a covering of fine leather, and spread over that a cloth entirely of blue, and put its poles in place.",
+      "dynamic": "Next, they must place a covering of fine leather over it, spread a solid blue cloth on top of that, and insert its carrying poles.",
+      "exegetical_note": "First of 7× תַּחַשׁ (H8476) in Numbers (all in ch. 4: vv. 6, 8, 10, 11, 12, 14, 25), locked as ‘fine leather’ in OLV/ODV (‘tahash-skin [fine-leather]’ in OAV) to harmonize with Exod 25:5; 26:14; 35:7, 23; 39:34; etymological proposals include Egyptian tḥs (‘tanned/beaded leather’), Arabic tuḫas (‘dugong / marine mammal’), and Swete LXX δέρμα ὑακίνθινον (‘blue-dyed skin’). Uniquely among all sanctuary furnishings, the Ark receives its royal solid blue cloth (בֶגֶד־כְּלִיל תְּכֵלֶת, H899 + H3632 + H8504) on the OUTSIDE above the leather so the Ark remains visibly distinct on the march. Note בַּדָּיו (H905c, ‘its carrying poles,’ overriding automated homograph gloss ‘separation / alone’); since Exod 25:15 states the poles stayed in the Ark’s rings, וְשָׂמוּ בַּדָּיו here denotes positioning/adjusting the poles through the wraps for transport."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-04-P1",
+      "is_poetry": false,
+      "analytical": "And upon [the] table of the face [Presence] they shall spread a cloth of blue, and put upon it the plates, and the ladles [incense-dishes], and the bowls, and [the] pitchers [flagons] of the drink-offering; and [the] bread of continuity [the regular bread] shall be upon it.",
+      "literary": "And over the table of the Presence they shall spread a blue cloth and put on it the plates, the ladles, the bowls, and the pitchers for the drink offering; the regular bread shall also remain on it.",
+      "dynamic": "Over the table of the Presence they must spread a blue cloth and place on it the plates, the incense dishes, the bowls, and the pitchers for pouring drink offerings; the continual bread must remain on the table as well.",
+      "exegetical_note": "All four golden table vessels harmonize strictly with Exod 25:29, preserving Hebrew’s swapped final order here: הַקְּעָרֹת (H7086, ‘plates’), הַכַּפֹּת (H3709, ‘ladles / incense dishes,’ overriding automated gloss ‘palm’), הַמְּנַקִּיֹּת (H4518, ‘bowls’), and קְשׂוֹת הַנָּסֶךְ (H7184 + H5262, ‘pitchers for the drink offering’). Even while traveling, לֶחֶם הַתָּמִיד (‘the regular/continual bread,’ Exod 25:30; Lev 24:5–9) remains upon שֻׁלְחַן הַפָּנִים (‘the table of the Presence’). Note Swete LXX renders בֶּגֶד תְּכֵלֶת (‘blue cloth’) here as ἱμάτιον ὁλοπόρφυρον (‘an all-purple cloth’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-04-P1",
+      "is_poetry": false,
+      "analytical": "And they shall spread upon them a cloth of scarlet [crimson-yarn], and cover it with a covering of tahash-skin [fine-leather], and put-in-place its poles.",
+      "literary": "Then they shall spread over them a scarlet cloth, and cover it with a covering of fine leather, and put its poles in place.",
+      "dynamic": "Then they must spread a scarlet cloth over these items, cover everything with a covering of fine leather, and insert the carrying poles.",
+      "exegetical_note": "The Table of the Presence uniquely receives a double fabric wrap—inner blue cloth (v. 7) plus outer scarlet cloth (בֶּגֶד תּוֹלַעַת שָׁנִי, H8438 + H8144; Swete LXX ἱμάτιον κόκκινον)—beneath the weatherproof fine-leather cover (מִכְסֵה עוֹר תָּחַשׁ)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-04-P1",
+      "is_poetry": false,
+      "analytical": "And they shall take a cloth of blue and cover [the] lampstand of the light-bearer [light], and its lamps, and its wick-trimmers [tongs], and its trays [firepans], and all its vessels of oil with which they minister to it.",
+      "literary": "They shall take a blue cloth and cover the lampstand for the light, with its lamps, its wick trimmers, its trays, and all the oil vessels with which it is served.",
+      "dynamic": "They must take a blue cloth and cover the lampstand for the light, along with its lamps, its wick trimmers, its trays, and all the oil containers used in tending it.",
+      "exegetical_note": "Harmonized verbatim with Exod 25:38; 35:14; 39:37: מְנֹרַת הַמָּאוֹר (‘the lampstand for the light,’ H4501 + H3974; never ‘candlestick’), נֵרֹתֶיהָ (‘its lamps’), מַלְקָחֶיהָ (‘its wick trimmers / tongs,’ H4457 dual), מַחְתֹּתֶיהָ (‘its trays / snuff dishes,’ H4289), and כְּלֵי שַׁמְנָהּ (‘its oil vessels’). Note feminine singular pronominal suffixes referring back to מְנֹרָה."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-04-P1",
+      "is_poetry": false,
+      "analytical": "And they shall put it and all its utensils into a covering of tahash-skin [fine-leather], and they shall put [it] upon the carrying-frame [pole-bar].",
+      "literary": "And they shall put it and all its utensils inside a covering of fine leather and place it on a carrying frame.",
+      "dynamic": "Then they must wrap the lampstand and all its accessories in a covering of fine leather and set them on a carrying frame.",
+      "exegetical_note": "Because the golden lampstand had no built-in rings or poles (Exod 25:31–39), it is transported on הַמּוֹט (H4132, ‘the carrying frame / bar,’ also v. 12; Swete LXX ἐπ᾽ ἀναφορέων ‘on carrying poles’), overriding automated OSHB gloss ‘shaking.’"
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-04-P1",
+      "is_poetry": false,
+      "analytical": "And upon [the] altar of gold they shall spread a cloth of blue, and cover it with a covering of tahash-skin [fine-leather], and put-in-place its poles.",
+      "literary": "Over the golden altar they shall spread a blue cloth and cover it with a covering of fine leather, and put its poles in place.",
+      "dynamic": "Over the golden altar of incense they must spread a blue cloth, cover it with a covering of fine leather, and insert its carrying poles.",
+      "exegetical_note": "Designates the golden incense altar inside the Holy Place (מִזְבַּח הַזָּהָב, Exod 30:1–5; 39:38), wrapped identically in blue cloth and fine leather before its carrying poles (בַּדָּיו, H905c) are inserted. 4QLXXNum (4Q121) resumes extant coverage at 4:11–16."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-04-P1",
+      "is_poetry": false,
+      "analytical": "And they shall take all [the] utensils of the ministry with which they minister in the sanctuary, and put [them] into a cloth of blue, and cover them with a covering of tahash-skin [fine-leather], and put [them] upon the carrying-frame [pole-bar].",
+      "literary": "And they shall take all the utensils of ministry with which they minister in the sanctuary, and put them in a blue cloth and cover them with a covering of fine leather, and place them on a carrying frame.",
+      "dynamic": "They must gather all the remaining utensils used for ministry in the sanctuary, wrap them in a blue cloth, cover them with a covering of fine leather, and place them on a carrying frame.",
+      "exegetical_note": "Rare masculine noun הַשָּׁרֵת (H8335, ‘ministry / service,’ occurring only here and 2 Chr 24:14) paired with cognate Piel verb יְשָׁרְתוּ (H8334, ‘they minister’). Again override OSHB ‘shaking’ on הַמּוֹט (H4132, ‘carrying frame’). 4QLev-Numᵃ (4Q23) concludes its first Numbers 4 block here (4:1–12, resuming at 4:40–49)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-04-P1",
+      "is_poetry": false,
+      "analytical": "And they shall clear-the-fatty-ashes-from the altar, and spread upon it a cloth of purple.",
+      "literary": "And they shall remove the ashes from the altar and spread a purple cloth over it.",
+      "dynamic": "They must clear the fatty ashes from the bronze altar and spread a purple cloth over it.",
+      "exegetical_note": "CRITICAL OSHB TRAP: Privative Piel Weqatal וְדִשְּׁנוּ (H1878, from דֶּשֶׁן ‘fatty ashes’; harmonized with Exod 27:3 לְדַשְּׁנוֹ) means ‘remove the fatty ashes from,’ strictly overriding automated gloss ‘be fat; grow fat.’ The bronze burnt-offering altar uniquely receives a royal purple cloth (בֶּגֶד אַרְגָּמָן, H713). Swete LXX curiously paraphrases וְדִשְּׁנוּ as καὶ τὸν καλυπτῆρα ἐπιθήσει ἐπὶ τὸ θυσιαστήριον (‘and he shall put the cover upon the altar’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-04-P1",
+      "is_poetry": false,
+      "analytical": "And they shall put upon it all its utensils with which they minister upon it: the firepans, the forks, and the shovels, and the sprinkling-basins—all [the] utensils of the altar; and they shall spread upon it a covering of tahash-skin [fine-leather], and put-in-place its poles.",
+      "literary": "And they shall place on it all the utensils of the altar with which they minister at it: the firepans, the meat forks, the shovels, and the sprinkling basins—all the utensils of the altar. And they shall spread on it a covering of fine leather, and put its poles in place.",
+      "dynamic": "Then they must place on it all the utensils used in serving at the altar—the firepans, the meat forks, the shovels, and the sprinkling basins, every utensil belonging to the altar—spread a covering of fine leather over it, and insert its carrying poles.",
+      "exegetical_note": "Altar utensils harmonized verbatim with Exod 27:3; 38:3: הַמַּחְתֹּת (‘firepans’), הַמִּזְלָגֹת (‘meat forks’), הַיָּעִים (‘shovels’), and הַמִּזְרָקֹת (‘sprinkling basins’). MAJOR TEXT-CRITICAL EXPANSION: MT omits the bronze washbasin (כִּיּוֹר, Exod 30:18; 38:8) from chapter 4’s packing list, whereas Swete LXX and SP insert a full additional clause at the end of v. 14: καὶ λήμψονται ἱμάτιον πορφυροῦν καὶ συνκαλύψουσιν τὸν λουτῆρα καὶ τὴν βάσιν αὐτοῦ, καὶ ἐμβαλοῦσιν αὐτὸ εἰς κάλυμμα δερμάτινον ὑακίνθινον, καὶ ἐπιθήσουσιν ἐπὶ ἀναφορεῖς (‘and they shall take a purple cloth and cover the basin and its stand, and put it into a blue-dyed leather covering, and place it on carrying poles’). Also note Swete LXX lists τὰς φιάλας (‘sprinkling basins’) third and puts τὸν καλυπτῆρα (‘the cover’) fourth where MT lists ‘shovels’ then ‘sprinkling basins.’ Primary tiers follow MT faithfully while documenting the major LXX/SP plus transparently."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-04-P1",
+      "is_poetry": false,
+      "analytical": "And when Aaron and his sons have finished covering the holy-things and all [the] utensils of the holy-things as the camp sets-out, then afterward [the] sons of Kohath shall come to carry [them]; but they shall not touch the holy-things, or they will die. These [are] [the] carrying-duty [burden] of [the] sons of Kohath in [the] tent of meeting.",
+      "literary": "When Aaron and his sons have finished covering the sanctuary and all the furnishings of the sanctuary, as the camp sets out, after that the sons of Kohath shall come to carry them, but they shall not touch the holy things, or they will die. These are the things of the tent of meeting that the sons of Kohath are to carry.",
+      "dynamic": "After Aaron and his sons have finished covering the sacred objects and all their accessories when the camp prepares to move, the Kohathites are to come in and carry them. However, they must not touch the sacred objects themselves, or they will die. These are the items from the tent of meeting that the Kohathites are responsible for carrying.",
+      "exegetical_note": "Establishes the strict two-stage safety protocol: priests pack (vv. 5–14), and only afterward (וְאַחֲרֵי־כֵן, overriding automated gloss ‘forasmuch as’ on כֵן H3651) may the Kohathites enter to carry the wrapped objects on poles and frames (and by hand on their shoulders, Num 7:9; violated fatally by Uzzah in 2 Sam 6:6–7). Sequential וָמֵתוּ (‘and they shall die,’ i.e., ‘or they will die’; Swete LXX ἵνα μὴ ἀποθάνωσιν) expresses inevitable lethal consequence of touching uncovered holiness."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-04-P1",
+      "is_poetry": false,
+      "analytical": "And [the] oversight [charge] of Eleazar son of Aaron the priest [is] [the] oil of the light-bearer [light], and [the] incense of the fragrant-spices, and [the] regular grain-offering, and [the] oil of the anointing—[the] oversight [charge] of all the dwelling-place [tabernacle] and all that [is] in it, in [the] sanctuary and in its furnishings.”",
+      "literary": "And Eleazar son of Aaron the priest shall have charge of the oil for the light, the fragrant incense, the regular grain offering, and the anointing oil, with the oversight of the whole tabernacle and all that is in it, of the sanctuary and its vessels.”",
+      "dynamic": "Eleazar son of Aaron the priest is in charge of the olive oil for the light, the fragrant incense, the regular grain offering, and the anointing oil. He also holds overall responsibility for the entire tabernacle and everything in it, including the sanctuary and all its furnishings.”",
+      "exegetical_note": "Names four precious liturgical consumables directly supervised by Eleazar—oil for the lampstand (Exod 27:20), compounded fragrant incense (Exod 30:34–38), the daily regular grain offering (Exod 29:40; Lev 6:13 [Eng. 6:20]), and the sacred anointing oil (Exod 30:22–33)—alongside overall oversight (פְּקֻדָּה, H6486; Swete LXX ἐπίσκοπος / ἐπισκοπή) of the whole tabernacle. Closes Yahweh’s first speech of chapter 4 (vv. 2–16). 4QLXXNum (4Q121) concludes its extant Numbers 4 coverage here (4:11–16)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-04-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses and to Aaron, saying:",
+      "literary": "Yahweh spoke to Moses and Aaron, saying:",
+      "dynamic": "Then Yahweh spoke to Moses and Aaron and said:",
+      "exegetical_note": "WLC paragraph start introducing a solemn pastoral warning to Moses and Aaron to safeguard the Kohathites from fatal exposure to holiness (vv. 17–20)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-04-P1",
+      "is_poetry": false,
+      "analytical": "“Do not let [the] tribe [branch] of [the] families [clans] of the Kohathites be cut-off from [the] midst of the Levites,",
+      "literary": "“Do not let the tribe of the clans of the Kohathites be destroyed from among the Levites,",
+      "dynamic": "“Make sure that the Kohathite branch of clans is not wiped out from among the Levites.",
+      "exegetical_note": "SOLE OCCURRENCE OF שֵׁבֶט (H7626) IN NUMBERS 1–12: Everywhere else in Num 1–12 (35×), ‘tribe’ is expressed by מַטֶּה (H4294); uniquely here שֵׁבֶט designates a Levitical sub-branch (the Kohathite clans) rather than one of the twelve tribes (overriding automated gloss ‘rod; staff’; Swete LXX τῆς φυλῆς τὸν δῆμον). Causative Hiphil jussive אַל־תַּכְרִיתוּ (‘do not cause to be cut off,’ H3772) holds Moses and Aaron directly responsible if priestly negligence brings lethal wrath upon the Kohathites."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-04-P1",
+      "is_poetry": false,
+      "analytical": "but do this for them, that they may live and not die when they approach [the] holiness of the holy-things [the most holy things]: Aaron and his sons shall come-in and appoint them, each man [lit. a man, a man] to his service [work] and to his carrying-duty [burden].",
+      "literary": "but deal thus with them, that they may live and not die when they come near to the most holy things: Aaron and his sons shall go in and appoint each of them to his task and to what he is to carry.",
+      "dynamic": "Instead, do this for them so that they will live and not die when they approach the most holy objects: Aaron and his sons must go in first and assign each man to his specific duty and to what he is to carry.",
+      "exegetical_note": "The affirmative-negative pair וְחָיוּ וְלֹא יָמֻתוּ (‘that they may live and not die’; cf. Gen 42:2; Deut 33:6) underscores that priestly supervision is a life-preserving act of mercy. Distributive אִישׁ אִישׁ (‘each man individually’) ensures orderly priest-directed assignment to both עֲבֹדָתוֹ (‘his service/task’) and מַשָּׂאוֹ (‘his load/carrying duty’; Swete LXX condenses the pair to ἕκαστον κατὰ τὴν ἀναφορὰν αὐτοῦ)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-04-P1",
+      "is_poetry": false,
+      "analytical": "And they shall not come-in to look-upon [them] even for a swallowing [a single moment]—the holy-things—or they will die.”",
+      "literary": "But they shall not go in to look on the holy things even for a moment, or they will die.”",
+      "dynamic": "They must never go inside even for a brief moment to gaze upon the sacred objects, or they will die.”",
+      "exegetical_note": "HAPAX IDIOM כְּבַלַּע אֶת־הַקֹּדֶשׁ (Piel inf. const. of בָּלַע H1104 ‘swallow’ with comparative כְּ): literally ‘like a swallowing [of] the holy things.’ Two well-known philological readings exist: (1) temporal idiom ‘for the space of a swallow,’ i.e., ‘even for an instant / a single blink’ (strongly supported by Swete LXX ἰδεῖν ἐξάπινα τὰ ἅγια ‘to see the holy things for an instant’ and followed in main tiers); or (2) verbal sense ‘while the holy things are being swallowed up [wrapped / put out of sight]’ by the priests. Either way, unauthorized sight of uncovered holiness is fatal (cf. 1 Sam 6:19). Closes the second speech of chapter 4 (vv. 18–20)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-04-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Yahweh spoke to Moses, saying:",
+      "dynamic": "Then Yahweh spoke to Moses and said:",
+      "exegetical_note": "WLC paragraph start introducing the census and transport assignments of the Gershonites (vv. 21–28) and continuing seamlessly through the Merarites (vv. 29–33)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-04-P2",
+      "is_poetry": false,
+      "analytical": "“Lift-up [take a census of] [the] head of [the] sons of Gershon, they also, by [the] house of their fathers, by their families [clans].",
+      "literary": "“Take a census of the sons of Gershon also, by their ancestral houses and by their clans.",
+      "dynamic": "“Take a census of the Gershonites as well, organized by their ancestral families and their clans.",
+      "exegetical_note": "Mirrors v. 2 with emphatic גַּם־הֵם (‘they also’; Swete LXX καὶ τούτους) and reversed order ‘by their ancestral houses, by their clans’ (matching 3:15). Infinitive absolute נָשֹׂא again functions as an imperative."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NUM-04-P2",
+      "is_poetry": false,
+      "analytical": "From a son of thirty years and upward, up to a son of fifty years, you shall muster [list] them: everyone entering [coming] to serve a tour-of-duty [lit. wage military-service], to perform service [work] in [the] tent of meeting.",
+      "literary": "From thirty years old and upward, up to fifty years old, you shall list them, all who enter to perform duty, to do service in the tent of meeting.",
+      "dynamic": "Register every man from thirty to fifty years of age who is eligible to serve a tour of duty and do the work at the tent of meeting.",
+      "exegetical_note": "Second of 7× MT ‘30–50’ age limits in chapter 4 (Swete LXX again shifts to ‘25–50’: ἀπὸ πέντε καὶ εἰκοσαετοῦς ... ἕως πεντηκονταετοῦς; see v. 3). Features double cognate accusatives לִצְבֹא צָבָא לַעֲבֹד עֲבֹדָה (H6633 + H6635 and H5647 + H5656, literally ‘to serve a military-service, to work a work’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "NUM-04-P2",
+      "is_poetry": false,
+      "analytical": "This [is] [the] service [work] of [the] families [clans] of the Gershonites, to serve [work] and for carrying-duty [burden]:",
+      "literary": "This is the service of the clans of the Gershonites, in serving and in carrying:",
+      "dynamic": "This is the work assigned to the Gershonite clans—both their general service and what they are to carry:",
+      "exegetical_note": "Six-token heading defining the Gershonite mandate under the twin poles לַעֲבֹד וּלְמַשָּׂא (‘to serve and to carry’; Swete LXX λειτουργεῖν καὶ αἴρειν)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "NUM-04-P2",
+      "is_poetry": false,
+      "analytical": "they shall carry [the] curtains of the dwelling-place [tabernacle], and [the] tent of meeting, its covering, and [the] covering of fine-leather [tahash] that [is] upon it over-the-top, and [the] screen of [the] entrance of [the] tent of meeting,",
+      "literary": "they shall carry the curtains of the tabernacle and the tent of meeting with its covering and the covering of fine leather that is on top of it, and the screen for the entrance of the tent of meeting,",
+      "dynamic": "they are to carry the curtains of the tabernacle, the outer tent of meeting, its covering and the outer covering of fine leather on top of it, the screen for the entrance of the tent of meeting,",
+      "exegetical_note": "Seventh and final occurrence of תַּחַשׁ (H8476, locked as ‘fine leather’) in Numbers (here articular הַתַּחַשׁ without עוֹר; Swete LXX τὸ κάλυμμα τὸ ὑακίνθινον). Clarifies 3:25 by naming יְרִיעֹת הַמִּשְׁכָּן (‘the curtains of the tabernacle,’ i.e., the ten inner linen tapestry panels of Exod 26:1), the goats’-hair tent (‘tent of meeting’ here designating the outer tent layer), its red-dyed ram-skin covering, its fine-leather top covering, and the entrance screen."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "NUM-04-P2",
+      "is_poetry": false,
+      "analytical": "and [the] hangings of the courtyard, and [the] screen of [the] entrance of [the] gate of the courtyard that [is] around the dwelling-place [tabernacle] and around the altar, and their cords, and all [the] utensils [accessories] of their service, and everything that is to be done for them—so they shall serve.",
+      "literary": "the hangings of the courtyard, and the screen for the entrance of the gate of the courtyard that is around the tabernacle and the altar, and their cords, and all the accessories for their service; and whatever is to be done with them, they shall perform.",
+      "dynamic": "the hangings of the courtyard, the screen for the entrance of the courtyard gate surrounding the tabernacle and the altar, their cords, and all the equipment used in their service. They are to perform every task connected with these items.",
+      "exegetical_note": "Override automated gloss ‘settled abode; village’ on הֶחָצֵר (H2691a, ‘courtyard’). Notice the exact repetition of the Swete LXX slip seen at 3:26: MT וְאֵת מֵיתְרֵיהֶם (‘and their cords,’ H4340) is rendered καὶ τὰ περισσά (‘and the surplus/remaining things,’ confusing מֵיתָר ‘cord’ with root יָתַר ‘remain over’), and Swete LXX also condenses the courtyard-gate clause. Niphal yiqtol יֵעָשֶׂה (‘is to be done’) with resumptive Weqatal וְעָבָדוּ (‘they shall serve/perform’) encompasses all maintenance and rigging of the textiles."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "NUM-04-P2",
+      "is_poetry": false,
+      "analytical": "At [the] mouth [command] of Aaron and his sons shall be all [the] service [work] of [the] sons of the Gershonites, regarding all their carrying-duty [burden] and regarding all their service [work]; and you [pl.] shall appoint to them as a guard-duty [charge] all their carrying-duty [burden].",
+      "literary": "All the service of the sons of the Gershonites shall be at the command of Aaron and his sons, in all that they are to carry and in all that they have to do; and you shall assign to their charge all that they are to carry.",
+      "dynamic": "All the service of the Gershonites—both everything they carry and all the work they do—must be directed by Aaron and his sons. You are to assign them full responsibility for everything they are to transport.",
+      "exegetical_note": "Hebrew עַל־פִּי אַהֲרֹן וּבָנָיו (literally ‘at the mouth of Aaron and his sons’; Swete LXX κατὰ στόμα Ἀαρὼν καὶ τῶν υἱῶν αὐτοῦ) places Gershonite transport strictly under priestly command. Note plural Weqatal וּפְקַדְתֶּם (‘you [pl., i.e., Moses, Aaron, and the priests] shall assign’; Swete LXX shifts to singular ἐπισκέψῃ ‘you shall register them by name’)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "NUM-04-P2",
+      "is_poetry": false,
+      "analytical": "This [is] [the] service [work] of [the] families [clans] of [the] sons of the Gershonites in [the] tent of meeting, and their guard-duty [charge] [is] under [the] hand of Ithamar son of Aaron the priest.",
+      "literary": "This is the service of the clans of the sons of the Gershonites in the tent of meeting, and their guard duty is to be under the direction of Ithamar son of Aaron the priest.",
+      "dynamic": "This is the work assigned to the Gershonite clans at the tent of meeting, and their duties are to be carried out under the supervision of Ithamar son of Aaron the priest.",
+      "exegetical_note": "Assigns day-to-day operational oversight (בְּיַד, literally ‘in the hand of’; Swete LXX ἐν χειρί) of the Gershonites—and of the Merarites in v. 33—to Aaron’s younger surviving son Ithamar (who likewise led the tabernacle inventory in Exod 38:21 and supervises the wagon allocation in Num 7:8), complementing Eleazar’s oversight of Kohath and the sacred vessels (3:32; 4:16)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "NUM-04-P3",
+      "is_poetry": false,
+      "analytical": "[As for] [the] sons of Merari, by their families [clans], by [the] house of their fathers, you shall muster [list] them.",
+      "literary": "As for the sons of Merari, you shall list them by their clans and their ancestral houses;",
+      "dynamic": "As for the Merarites, you must register them by their clans and ancestral families.",
+      "exegetical_note": "WLC paragraph start introducing the Merarites (vv. 29–33) as the direct continuation of Yahweh’s speech opened at v. 21 (with no new speech-intro formula; 2ms verb תִּפְקֹד continues addressing Moses, whereas Swete LXX uses plural imperative ἐπισκέψασθε)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "NUM-04-P3",
+      "is_poetry": false,
+      "analytical": "From a son of thirty years and upward, and up to a son of fifty years, you shall muster [list] them, everyone entering [coming to] the service [tour-of-duty], to perform [the] service [work] of [the] tent of meeting.",
+      "literary": "from thirty years old and upward, up to fifty years old, you shall list them, everyone who enters the service to do the work of the tent of meeting.",
+      "dynamic": "Count every man from thirty to fifty years of age who is eligible to enter active duty and perform the work of the tent of meeting.",
+      "exegetical_note": "Third of 7× MT ‘30–50’ age limits in chapter 4 (Swete LXX again harmonizes to ‘25–50’; see v. 3). Mirrors vv. 3 and 23."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "NUM-04-P3",
+      "is_poetry": false,
+      "analytical": "And this [is] [the] guard-duty [charge] of their carrying-duty [burden], for all their service [work] in [the] tent of meeting: [the] frames [upright-boards] of the dwelling-place [tabernacle], and its crossbars, and its pillars, and its bases,",
+      "literary": "And this is what they are charged to carry, as the whole of their service in the tent of meeting: the frames of the tabernacle, with its crossbars, pillars, and bases,",
+      "dynamic": "This is what they are responsible for carrying as part of their work for the tent of meeting: the upright frames of the tabernacle, its crossbars, its posts, and its bases,",
+      "exegetical_note": "Harmonized verbatim with Exod 35:11; 39:33 and Num 3:36 (frames, crossbars, pillars/posts, bases). Notice Swete LXX adds a lengthy harmonizing expansion at the end of v. 31 naming the veil, its bases and pillars, and the entrance screen of the tent (καὶ τὸ κατακάλυμμα, καὶ αἱ βάσεις αὐτῶν καὶ οἱ στύλοι αὐτῶν, καὶ τὸ κατακάλυμμα τῆς θύρας τῆς σκηνῆς), absent from MT."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "NUM-04-P3",
+      "is_poetry": false,
+      "analytical": "and [the] pillars of the courtyard all-around, and their bases, and their pegs, and their cords, with all their utensils [accessories] and for all their service [work]; and by names [item by item] you [pl.] shall assign [the] items [utensils] of [the] guard-duty [charge] of their carrying-duty [burden].",
+      "literary": "and the pillars around the courtyard with their bases, pegs, and cords, with all their accessories and all their service; and you shall assign by name the items that they are charged to carry.",
+      "dynamic": "along with the posts surrounding the courtyard, their bases, their tent pegs, their cords, and all their hardware and related equipment. Assign by name each specific item they are responsible for carrying.",
+      "exegetical_note": "Override automated gloss ‘settled abode; village’ on הֶחָצֵר (H2691a, ‘courtyard’). Phrase וּבְשֵׁמֹת תִּפְקְדוּ (‘and by names you [pl.] shall assign’) requires an explicit piece-by-piece accountability roster so not a single bronze peg, silver base, or timber frame is lost in transit. Swete LXX again expands the verse by inserting the pillars and bases of the courtyard-gate screen (καὶ τοὺς στύλους τοῦ καταπετάσματος τῆς πύλης τῆς αὐλῆς καὶ τὰς βάσεις αὐτῶν)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "NUM-04-P3",
+      "is_poetry": false,
+      "analytical": "This [is] [the] service [work] of [the] families [clans] of [the] sons of Merari, for all their service [work] in [the] tent of meeting, under [the] hand of Ithamar son of Aaron the priest.”",
+      "literary": "This is the service of the clans of the sons of Merari, the whole of their service in the tent of meeting, under the direction of Ithamar son of Aaron the priest.”",
+      "dynamic": "This is the work assigned to the Merarite clans for all their service at the tent of meeting, under the supervision of Ithamar son of Aaron the priest.”",
+      "exegetical_note": "Parallels v. 28 verbatim for the Merarites under Ithamar’s direction, closing Yahweh’s third and final direct speech in chapter 4 (vv. 22–33)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "NUM-04-P4",
+      "is_poetry": false,
+      "analytical": "So Moses and Aaron and [the] chieftains [leaders] of the congregation mustered [listed] [the] sons of the Kohathites by their families [clans] and by [the] house of their fathers,",
+      "literary": "And Moses and Aaron and the leaders of the congregation listed the sons of the Kohathites, by their clans and their ancestral houses,",
+      "dynamic": "So Moses, Aaron, and the leaders of the community registered the Kohathites by their clans and ancestral families,",
+      "exegetical_note": "Shifts from divine command (vv. 1–33) to narrative execution (vv. 34–49). Override automated OSHB gloss ‘rising mist; vapour’ on וּנְשִׂיאֵי (H5387a, ‘leaders’) and ‘between’ on בֵית (H1004). Locked term הָעֵדָה (‘congregation’ OAV/OLV, ‘community’ ODV; Swete LXX harmonizes to Ἰσραήλ, matching v. 46)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "NUM-04-P4",
+      "is_poetry": false,
+      "analytical": "from a son of thirty years and upward, and up to a son of fifty years, everyone entering [coming to] the service [tour-of-duty], for service [work] in [the] tent of meeting.",
+      "literary": "from thirty years old and upward, up to fifty years old, everyone who could enter the service, for work in the tent of meeting.",
+      "dynamic": "every man from thirty to fifty years of age who was eligible to enter active duty for work at the tent of meeting.",
+      "exegetical_note": "Fourth of 7× MT ‘30–50’ age limits in chapter 4 (Swete LXX again shifts to ‘25–50’; see v. 3)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "NUM-04-P4",
+      "is_poetry": false,
+      "analytical": "And those-mustered of them by their families [clans] were two thousand, seven hundred and fifty.",
+      "literary": "And those listed of them by their clans were two thousand, seven hundred and fifty.",
+      "dynamic": "Those registered among them by their clans numbered two thousand, seven hundred and fifty.",
+      "exegetical_note": "TEXT-CRITICAL ALERT (VATICANUS B NUMERICAL SLIP): MT reads אַלְפַּיִם שְׁבַע מֵאוֹת וַחֲמִשִּׁים (‘2,750’), which aligns cleanly with the grand total in v. 48 (2,750 Kohath + 2,630 Gershon [v. 40] + 3,200 Merari [v. 44] = 8,580 exact). By contrast, Swete LXX (Codex Vaticanus B) suffers a scribal slip of 500 here, reading δισχίλιοι διακόσιοι πεντήκοντα (‘2,250’) while still retaining the exact MT grand total of 8,580 in v. 48 (parallel to Vaticanus slips at 1:33; 2:21, 26; 3:34)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "NUM-04-P4",
+      "is_poetry": false,
+      "analytical": "These [were] those-mustered of [the] families [clans] of the Kohathites, everyone serving in [the] tent of meeting, whom Moses and Aaron mustered [listed] at [the] mouth [command] of YHWH by [the] hand of Moses.",
+      "literary": "These were those listed of the clans of the Kohathites, all who served in the tent of meeting, whom Moses and Aaron listed according to the command of Yahweh through Moses.",
+      "dynamic": "This was the total number of the Kohathite clans eligible to serve at the tent of meeting, whom Moses and Aaron registered at the command of Yahweh given through Moses.",
+      "exegetical_note": "Standard compliance colophon combining עַל־פִּי יְהוָה (‘at the command [lit. mouth] of Yahweh’) with בְּיַד־מֹשֶׁה (‘through [lit. by the hand of] Moses’; repeated in vv. 45, 49)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "NUM-04-P4",
+      "is_poetry": false,
+      "analytical": "And those-mustered of [the] sons of Gershon, by their families [clans] and by [the] house of their fathers,",
+      "literary": "And those listed of the sons of Gershon, by their clans and their ancestral houses,",
+      "dynamic": "Those registered among the Gershonites, by their clans and ancestral families,",
+      "exegetical_note": "WLC paragraph start (the fifth and final paragraph break in Numbers 4) and six-token verbless heading introducing the Gershonite census tally (vv. 38–41; Swete LXX supplies passive verb ἐπεσκέπησαν ‘were listed’)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "NUM-04-P4",
+      "is_poetry": false,
+      "analytical": "from a son of thirty years and upward, and up to a son of fifty years, everyone entering [coming to] the service [tour-of-duty], for service [work] in [the] tent of meeting—",
+      "literary": "from thirty years old and upward, up to fifty years old, everyone who could enter the service, for work in the tent of meeting—",
+      "dynamic": "every man from thirty to fifty years of age who was eligible to enter active duty for work at the tent of meeting—",
+      "exegetical_note": "Fifth of 7× MT ‘30–50’ age limits in chapter 4 (Swete LXX again shifts to ‘25–50’; see v. 3). Mirrors v. 35 verbatim."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "NUM-04-P4",
+      "is_poetry": false,
+      "analytical": "those-mustered of them by their families [clans], by [the] house of their fathers, were two thousand and six hundred and thirty.",
+      "literary": "those listed of them by their clans and their ancestral houses were two thousand, six hundred and thirty.",
+      "dynamic": "those registered among them by their clans and ancestral families numbered two thousand, six hundred and thirty.",
+      "exegetical_note": "Gershon’s active workforce of 2,630 represents roughly 35% of the 7,500 total Gershonite males aged one month and upward (3:22). 4QLev-Numᵃ (4Q23, DJD XII) resumes its extant Numbers 4 coverage here across 4:40–49."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "NUM-04-P4",
+      "is_poetry": false,
+      "analytical": "These [were] those-mustered of [the] families [clans] of [the] sons of Gershon, everyone serving in [the] tent of meeting, whom Moses and Aaron mustered [listed] at [the] mouth [command] of YHWH.",
+      "literary": "These were those listed of the clans of the sons of Gershon, all who served in the tent of meeting, whom Moses and Aaron listed according to the command of Yahweh.",
+      "dynamic": "This was the total number of the Gershonite clans eligible to serve at the tent of meeting, whom Moses and Aaron registered at the command of Yahweh.",
+      "exegetical_note": "Unlike vv. 37 and 45, MT ends cleanly at עַל־פִּי יְהוָה (‘at the command of Yahweh’) without adding ‘through Moses,’ whereas Swete LXX harmonizes by adding ἐν χειρὶ Μωυσῆ (‘by the hand of Moses’)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "NUM-04-P4",
+      "is_poetry": false,
+      "analytical": "And those-mustered of [the] families [clans] of [the] sons of Merari, by their families [clans], by [the] house of their fathers,",
+      "literary": "And those listed of the clans of the sons of Merari, by their clans and their ancestral houses,",
+      "dynamic": "Those registered among the Merarite clans, by their clans and ancestral families,",
+      "exegetical_note": "Parallels v. 38 verbatim for the Merarites (again verbless in MT; Swete LXX supplies Ἐπεσκέπησαν)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "NUM-04-P4",
+      "is_poetry": false,
+      "analytical": "from a son of thirty years and upward, and up to a son of fifty years, everyone entering [coming to] the service [tour-of-duty], for service [work] in [the] tent of meeting—",
+      "literary": "from thirty years old and upward, up to fifty years old, everyone who could enter the service, for work in the tent of meeting—",
+      "dynamic": "every man from thirty to fifty years of age who was eligible to enter active duty for work at the tent of meeting—",
+      "exegetical_note": "Sixth of 7× MT ‘30–50’ age limits in chapter 4 (Swete LXX again shifts to ‘25–50’; see v. 3). Mirrors vv. 35 and 39 verbatim."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "NUM-04-P4",
+      "is_poetry": false,
+      "analytical": "those-mustered of them by their families [clans] were three thousand and two hundred.",
+      "literary": "those listed of them by their clans were three thousand, two hundred.",
+      "dynamic": "those registered among them by their clans numbered three thousand, two hundred.",
+      "exegetical_note": "Six-token verse recording 3,200 active Merarites—the largest adult workforce of the three Levitical branches (more than half of Merari’s 6,200 males in 3:34), fitting their massive burden of carrying the Tabernacle’s timber frames, crossbars, pillars, and metal bases. Swete LXX adds κατ᾽ οἴκους πατριῶν αὐτῶν (‘by their ancestral houses’) to match v. 40."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "NUM-04-P4",
+      "is_poetry": false,
+      "analytical": "These [were] those-mustered of [the] families [clans] of [the] sons of Merari, whom Moses and Aaron mustered [listed] at [the] mouth [command] of YHWH by [the] hand of Moses.",
+      "literary": "These were those listed of the clans of the sons of Merari, whom Moses and Aaron listed according to the command of Yahweh through Moses.",
+      "dynamic": "This was the total number of the Merarite clans whom Moses and Aaron registered at the command of Yahweh given through Moses.",
+      "exegetical_note": "Parallels v. 37 verbatim (omitting ‘all who served in the tent of meeting’ in both MT and Swete LXX)."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "NUM-04-P4",
+      "is_poetry": false,
+      "analytical": "All those-mustered whom Moses and Aaron and [the] chieftains [leaders] of Israel mustered [listed]—the Levites—by their families [clans] and by [the] house of their fathers,",
+      "literary": "All those listed of the Levites, whom Moses and Aaron and the leaders of Israel listed by their clans and their ancestral houses,",
+      "dynamic": "So Moses, Aaron, and the leaders of Israel registered all the Levites by their clans and ancestral families,",
+      "exegetical_note": "Grand-total summary opening (vv. 46–49) bringing together Moses, Aaron, and נְשִׂיאֵי יִשְׂרָאֵל (‘the leaders of Israel,’ H5387a, overriding OSHB gloss ‘rising mist’). Note the direct object אֶת־הַלְוִיִּם standing in apposition to כָּל־הַפְּקֻדִים."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "NUM-04-P4",
+      "is_poetry": false,
+      "analytical": "from a son of thirty years and upward, and up to a son of fifty years, everyone entering [coming] to perform [the] service of labor [ministry] and [the] service of carrying-duty [burden] in [the] tent of meeting—",
+      "literary": "from thirty years old and upward, up to fifty years old, everyone who could enter to do the work of service and the work of carrying in the tent of meeting—",
+      "dynamic": "every man from thirty to fifty years of age who was eligible to enter and perform the work of ministry and the work of carrying for the tent of meeting—",
+      "exegetical_note": "Seventh and final MT ‘30–50’ age limit in chapter 4 (Swete LXX completes its 7-for-7 harmonization to ‘25–50’; see v. 3). Emphatic triple-עֲבֹדָה pairing לַעֲבֹד עֲבֹדַת עֲבֹדָה וַעֲבֹדַת מַשָּׂא (literally ‘to work the service of service and the service of carrying’; Swete LXX τὸ ἔργον τῶν ἔργων καὶ τὰ ἔργα τὰ αἰρόμενα) distinguishes stationary sanctuary maintenance from wilderness transport."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "NUM-04-P4",
+      "is_poetry": false,
+      "analytical": "those-mustered of them were eight thousand and five hundred and eighty.",
+      "literary": "those listed of them were eight thousand, five hundred and eighty.",
+      "dynamic": "those registered totaled eight thousand, five hundred and eighty men.",
+      "exegetical_note": "Exact arithmetic sum of MT’s three Levitical workforce subtotals: 2,750 Kohathites (v. 36) + 2,630 Gershonites (v. 40) + 3,200 Merarites (v. 44) = 8,580. Notice Swete LXX retains 8,580 here despite its 500-man scribal slip (2,250) at v. 36, confirming MT’s numbers as original."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "NUM-04-P4",
+      "is_poetry": false,
+      "analytical": "At [the] mouth [command] of YHWH he mustered [listed] them by [the] hand of Moses, each man [lit. a man, a man] over his service [work] and over his carrying-duty [burden]; and thus were his mustered-ones [assigned tasks], just as YHWH had commanded Moses.",
+      "literary": "According to the command of Yahweh through Moses they were listed, each one with his task of serving or carrying; thus they were listed by him, as Yahweh had commanded Moses.",
+      "dynamic": "At the command of Yahweh through Moses, each man was registered and assigned his specific duty of serving and carrying; they were counted just as Yahweh had commanded Moses.",
+      "exegetical_note": "Closes Numbers 4 with both H3068 tokens preserved across all three tiers (עַל־פִּי יְהוָה ... אֲשֶׁר־צִוָּה יְהוָה אֶת־מֹשֶׁה). MT has impersonal active 3ms פָּקַד (‘one listed them / they were listed’) followed by the compressed passive participle וּפְקֻדָיו (literally ‘and his listed-ones / those listed by him,’ i.e., ‘thus they were listed’). Swete LXX smooths to passive verb καὶ ἐπεσκέπησαν (‘and they were registered’); 4QLev-Numᵃ (4Q23, Proto-MT) is extant through this closing verse (4:40–49)."
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 92,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-92-P1",
+      "title": "Sabbath Song of Thanksgiving for Yahweh’s Great Works",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "PSA-92-P2",
+      "title": "The Fleeting Flourishing of the Wicked and Yahweh’s Exalted Reign",
+      "start_verse": 7,
+      "end_verse": 10
+    },
+    {
+      "id": "PSA-92-P3",
+      "title": "Exalted Strength and Enduring Fruitfulness of the Righteous",
+      "start_verse": 11,
+      "end_verse": 16
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-92-P1",
+      "is_poetry": false,
+      "analytical": "A psalm [melody], a song for [the] day of the Sabbath.",
+      "literary": "A psalm. A song for the Sabbath day.",
+      "dynamic": "A psalm—a song written for the Sabbath.",
+      "exegetical_note": "Masoretic paragraph start; MT 92:1 [EV heading] (sole standalone prose superscription in Batch B17, shifting English verse numbers by −1 throughout the psalm: MT 92:2–16 = EV 92:1–15; Swete 91:1–16 aligns 1:1 with MT; Swete 91:1 Ψαλμὸς ᾠδῆς, εἰς τὴν ἡμέραν τοῦ σαββάτου.). The only psalm in the entire Hebrew Psalter explicitly designated in MT for לְיוֹם הַשַּׁבָּת (‘the Sabbath day,’ H3117 + H7676; Mishnah Tamid 7:4 attests its regular Levitical recitation in the Second Temple). Fittingly, the Tetragrammaton יְהוָה (H3068) occurs exactly seven times across the psalm (vv. 2, 5, 6, 9, 10, 14, 16), with the fourth occurrence forming the central axis at v. 9!"
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-92-P1",
+      "is_poetry": true,
+      "analytical": "Good [it is] to give-thanks to YHWH,\nand to make-melody to your name, O Most-High,",
+      "literary": "How good it is to offer thanks to Yahweh,\nto make music to your name, Most High,",
+      "dynamic": "It is good to give thanks to Yahweh\nand to sing praises to your name, Most High,",
+      "exegetical_note": "MT 92:2 [EV 92:1]; Swete 91:2 (Ἀγαθὸν τὸ ἐξομολογεῖσθαι τῷ κυρίῳ, καὶ ψάλλειν τῷ ὀνόματί σου, Ὕψιστε·). First of 7 occurrences of H3068 יְהוָה in Psalm 92. Opening adjective טוֹב (‘good,’ H2896) resonates with creation’s Sabbath appraisal (Gen 1:31; 2:1–3), paired with Hiphil infinitive לְהֹדוֹת (יָדָה, ‘give thanks, praise,’ H3034—not Qal ‘throw/cast’) and Piel לְזַמֵּר (זָמַר, ‘make music, sing praise,’ H2167) to עֶלְיוֹן (‘Most High,’ H5945, echoing Ps 91:1, 9)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-92-P1",
+      "is_poetry": true,
+      "analytical": "to declare in the morning your steadfast-love,\nand your faithfulness in the nights,",
+      "literary": "to herald your steadfast love at daybreak,\nand your faithfulness through every night,",
+      "dynamic": "to proclaim your unfailing love each morning\nand your faithfulness throughout the night,",
+      "exegetical_note": "MT 92:3 [EV 92:2]; Swete 91:3 (τοῦ ἀναγγέλλειν τὸ πρωὶ τὸ ἔλεός σου, καὶ τὴν ἀλήθειάν σου κατὰ νύκτα,). Hiphil infinitive לְהַגִּיד (נָגַד, ‘declare, proclaim,’ H5046) forms an explicit inclusio with לְהַגִּיד in the closing verse (v. 16). Pairs Israel’s classic covenant virtues—חַסְדֶּךָ (‘your steadfast love,’ BDB חֶסֶד I H2617—never homograph ‘shame’) and אֱמוּנָתְךָ (‘your faithfulness,’ H530)—across the daily liturgical merism בַּבֹּקֶר (‘in the morning,’ H1242, echoing Ps 90:14) and plural בַּלֵּילוֹת (‘in the nights,’ H3915)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-92-P1",
+      "is_poetry": true,
+      "analytical": "upon [a] ten-stringed-instrument and upon [a] harp,\nupon resounding-melody with [a] lyre.",
+      "literary": "to the music of the ten-stringed lute and the harp,\nto the resonant melody of the lyre.",
+      "dynamic": "accompanied by the ten-stringed lute and the harp,\nand by the rich melody of the lyre.",
+      "exegetical_note": "MT 92:4 [EV 92:3]; Swete 91:4 (ἐν δεκαχόρδῳ ψαλτηρίῳ μετ᾽ ᾠδῆς ἐν κιθάρᾳ·). Threefold poetic preposition עֲלֵי (‘upon, to the accompaniment of,’ H5921) marshals temple stringed instruments: עָשׂוֹר (‘ten-stringed instrument,’ H6218; cf. Ps 33:2; 144:9), נָבֶל (BDB נֵבֶל II, ‘harp, lute,’ H5035—never homograph נֵבֶל I ‘skin-bottle/jar’!), and כִּנּוֹר (‘lyre,’ H3658) paired with rare musical noun הִגָּיוֹן (‘resounding music, solemn melody,’ H1902; cf. Ps 9:17; Swete μετ᾽ ᾠδῆς ‘with song’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-92-P1",
+      "is_poetry": true,
+      "analytical": "For you have made-me-glad, O YHWH, by your work;\nin [the] deeds of your hands I will sing-for-joy.",
+      "literary": "For you have gladdened me, Yahweh, by your deeds;\nover the works of your hands I ring out in joy.",
+      "dynamic": "For you have filled me with gladness, Yahweh, through what you have done;\nI sing with joy over the works of your hands.",
+      "exegetical_note": "MT 92:5 [EV 92:4]; Swete 91:5 (ὅτι εὔφρανάς με, Κύριε, ἐν τῷ ποιήματί σου, καὶ ἐν τοῖς ἔργοις τῶν χειρῶν σου ἀγαλλιάσομαι.). Second of 7 occurrences of H3068 יְהוָה in ch. 92. Directly answers Moses’ prayer in Ps 90:14–17, uniting Piel שִׂמַּחְתַּנִי (‘you have made me glad,’ H8055), פָעֳלֶךָ (‘your work,’ H6467; cf. Ps 90:16), מַעֲשֵׂי יָדֶיךָ (‘the works of your hands,’ H4639 + H3027; cf. Ps 90:17), and Piel אֲרַנֵּן (BDB רָנַן, ‘give a ringing cry / ring out in joy,’ H7442—not automated gloss ‘overcome’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-92-P1",
+      "is_poetry": true,
+      "analytical": "How great are your works, O YHWH!\nExceedingly deep are your thoughts!",
+      "literary": "How mighty are your deeds, Yahweh!\nHow unfathomably deep are your purposes!",
+      "dynamic": "How magnificent are your works, Yahweh!\nHow extraordinarily deep are your designs!",
+      "exegetical_note": "MT 92:6 [EV 92:5]; Swete 91:6 (ὡς ἐμεγαλύνθη τὰ ἔργα σου, Κύριε, σφόδρα ἐβαρύνθησαν οἱ διαλογισμοί σου.). Third of 7 occurrences of H3068 יְהוָה in ch. 92. Two stative Qatals—גָּדְלוּ (‘are great,’ H1431) and עָמְקוּ (‘are deep,’ H6009; Swete ἐβαρύνθησαν ‘are weighty/profound’)—celebrate both creation and the subtle moral governance of Yahweh’s מַחְשְׁבֹתֶיךָ (‘your thoughts, plans, designs,’ H4284; contrasted with vain human thoughts in Ps 94:11)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-92-P2",
+      "is_poetry": true,
+      "analytical": "A brutish man does not know,\nand a fool does not discern this:",
+      "literary": "A senseless person cannot know,\nand a fool cannot understand this:",
+      "dynamic": "A dull-minded person fails to grasp this,\nand a fool cannot understand it:",
+      "exegetical_note": "MT 92:7 [EV 92:6]; Swete 91:7 (ἀνὴρ ἄφρων οὐ γνώσεται, καὶ ἀσύνετος οὐ συνήσει ταῦτα.). Pairs two wisdom-tradition designations for spiritual insensibility—אִישׁ־בַּעַר (‘a brutish/senseless man,’ H376 + H1198; cf. Ps 73:22; 94:8) and כְּסִיל (‘dullard, fool,’ H3684)—who fail to discern (בִּין H995) the moral truth announced in v. 8 (זֹאת ‘this’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-92-P2",
+      "is_poetry": true,
+      "analytical": "when [the] wicked sprout like grass,\nand all workers of iniquity blossom,\n[it is] for their being-destroyed forever and ever.",
+      "literary": "though the wicked spring up like meadow grass\nand every doer of evil breaks into bloom,\nthey are marked for ruin for all eternity.",
+      "dynamic": "though the wicked spring up like wild grass\nand all evildoers seem to blossom,\nit is only so that they may be destroyed forever.",
+      "exegetical_note": "MT 92:8 [EV 92:7]; Swete 91:8 (ἐν τῷ ἀνατεῖλαι τοὺς ἁμαρτωλοὺς ὡς χόρτον, καὶ διέκυψαν πάντες οἱ ἐργαζόμενοι τὴν ἀνομίαν, ὅπως ἂν ἐξολεθρευθῶσιν εἰς τὸν αἰῶνα τοῦ αἰῶνος.). WLC marks a Masoretic paseq after רְשָׁעִים in this tricolon. Botanical verbs פָּרַח (‘sprout, bud,’ H6524—ironically reapplied to the enduring palm-tree righteousness of vv. 13–14!) and Hiphil צוּץ (‘blossom,’ H6692; cf. Ps 90:6) expose the wickedness of פֹּעֲלֵי אָוֶן (‘workers of iniquity,’ H6466 + H205) as mere transient grass headed for Niphal לְהִשָּׁמְדָם (שָׁמַד, ‘be exterminated, destroyed,’ H8045) עֲדֵי־עַד (‘forever and ever,’ H5703 + H5704)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-92-P2",
+      "is_poetry": true,
+      "analytical": "Yet you [are] on-high\nforever, O YHWH!",
+      "literary": "Yet you, Yahweh,\nare on high forever!",
+      "dynamic": "But you, Yahweh,\nreign exalted forever!",
+      "exegetical_note": "MT 92:9 [EV 92:8]; Swete 91:9 (σὺ δὲ Ὕψιστος εἰς τὸν αἰῶνα, Κύριε.). Architectural summit of Psalm 92: this four-token poetic pivot stands at the exact midpoint of the 15 poetic verses (7 verses preceding, 7 verses following) and carries the fourth (central) of the psalm’s seven occurrences of H3068 יְהוָה! Noun מָרוֹם (‘height, on high,’ H4791; Swete Ὕψιστος ‘Most High’) functions as an exalted predicate declaring Yahweh’s unassailable sovereignty above all human rise and fall."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-92-P2",
+      "is_poetry": true,
+      "analytical": "For behold, your enemies, O YHWH,\nfor behold, your enemies shall perish;\nall workers of iniquity shall be-scattered.",
+      "literary": "Look—your enemies, Yahweh,\nlook how your enemies will vanish;\nevery worker of iniquity will scatter apart.",
+      "dynamic": "Look! Your enemies, Yahweh—\nlook how your enemies will perish!\nEvery evildoer will be scattered to the winds.",
+      "exegetical_note": "MT 92:10 [EV 92:9]; Swete 91:10 (ὅτι ἰδοὺ οἱ ἐχθροί σου ἀπολοῦνται, καὶ διασκορπισθήσονται πάντες οἱ ἐργαζόμενοι τὴν ἀνομίαν.). WLC marks a Masoretic paseq after אֹיְבֶיךָ; fifth of 7 occurrences of H3068 יְהוָה in ch. 92. Classic Canaanite/Hebrew staircase (climactic) tricolon—mirroring Judg 5:3 and Ps 93:3—suspends the predicate across colon 1 before landing on Qal יֹאבֵדוּ (אָבַד, ‘perish,’ H6) and Hithpael יִתְפָּרְדוּ (פָּרַד, ‘be separated, scattered,’ H6504). Notice Swete compresses the staircase repetition into two clauses, omitting the first colon’s vocative Κύριε."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-92-P3",
+      "is_poetry": true,
+      "analytical": "And you have exalted like [a] wild-ox my horn;\nI am drenched [anointed] with fresh oil.",
+      "literary": "You have lifted high my horn like that of a wild ox;\nI am anointed with fresh oil.",
+      "dynamic": "You have raised my horn high like the strength of a wild ox;\nyou have poured fresh, fragrant oil over me.",
+      "exegetical_note": "MT 92:11 [EV 92:10]; Swete 91:11 (καὶ ὑψωθήσεται ὡς μονοκέρωτος τὸ κέρας μου, καὶ τὸ γῆράς μου ἐν ἐλαίῳ πίονι·). Vivid emblem of vigor and vindication: Hiphil wayyiqtol וַתָּרֶם (רוּם, ‘lift up, exalt,’ H7311) lifts קַרְנִי (‘my horn,’ H7161) like that of the mighty רְאֵים (‘wild ox,’ aurochs, H7214; Swete μονοκέρωτος ‘unicorn’). Crucial homograph and textual note: בַּלֹּתִי is Qal 1cs of BDB בָּלַל I (‘mingle, moisten, drench [with oil],’ H1101—here stative/intransitive ‘I am drenched/anointed,’ never homograph בָּלַל II ‘give provender’!) with שֶׁמֶן רַעֲנָן (‘fresh/luxuriant oil,’ H8081 + H7488, festive emblem of Sabbath joy; cf. Ps 23:5). Swete τὸ γῆράς μου (‘my old age’) read consonantal בלתי from בָּלָה (‘wear out, grow old’), anticipating שֵׂיבָה in v. 15."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-92-P3",
+      "is_poetry": true,
+      "analytical": "And my eye has looked [in triumph] upon my foes;\nconcerning those-rising-up against me—evildoers—my ears hear.",
+      "literary": "My eye has seen the downfall of my foes;\nmy ears hear the doom of the wicked who rise against me.",
+      "dynamic": "My eyes have watched the defeat of those who lay in wait for me;\nmy ears have heard the downfall of the wicked who rose up against me.",
+      "exegetical_note": "MT 92:12 [EV 92:11]; Swete 91:12 (καὶ ἐπεῖδεν ὁ ὀφθαλμός μου ἐν τοῖς ἐχθροῖς μου, καὶ ἐν τοῖς ἐπανισταμένοις ἐπ᾽ ἐμὲ πονηρευομένοις εἰσακούσεται τὸ οὖς μου.). Pregnant Hebrew idioms נָבַט בְּ (‘look upon [in vindication/triumph],’ H5027; cf. Ps 54:9) and שָׁמַע בְּ (‘hear [the fate of],’ H8085) frame biblical hapax בְּשׁוּרָי (‘upon my lurking foes/watchers,’ H7790) parallel to בַּקָּמִים עָלַי מְרֵעִים (‘those rising against me, evildoers,’ קוּם H6965—not ‘Leb Qamay’—plus Hiphil participle רָעַע H7489)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-92-P3",
+      "is_poetry": true,
+      "analytical": "[The] righteous like the date-palm shall sprout [flourish];\nlike a cedar in Lebanon he shall grow-great.",
+      "literary": "The righteous thrive like the date palm;\nthey rise tall like a cedar on Lebanon.",
+      "dynamic": "The righteous will flourish like a thriving date palm;\nthey will grow tall and mighty like a cedar of Lebanon.",
+      "exegetical_note": "MT 92:13 [EV 92:12]; Swete 91:13 (δίκαιος ὡς φοίνιξ ἀνθήσει, ὡς ἡ κέδρος ἡ ἐν τῷ Λιβάνῳ πληθυνθήσεται.). Deliberately reclaims the verb פָּרַח (‘sprout, flourish,’ H6524) from the ephemeral grass-like wicked of v. 8: instead of short-lived weeds, the צַדִּיק (‘righteous one,’ H6662) thrives like two enduring, stately, and prized trees of Israel’s landscape—the date palm (תָּמָר, H8558) and the towering cedar of Lebanon (אֶרֶז בַּלְּבָנוֹן, H730 + H3844), growing strong (יִשְׂגֶּה, שָׂגָה H7685; cf. Job 8:11)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-92-P3",
+      "is_poetry": true,
+      "analytical": "Transplanted in [the] house of YHWH,\nin [the] courts of our God they shall flourish.",
+      "literary": "Rooted in the house of Yahweh,\nthey blossom in the courts of our God.",
+      "dynamic": "Firmly planted in the house of Yahweh,\nthey will thrive in the courts of our God.",
+      "exegetical_note": "MT 92:14 [EV 92:13]; Swete 91:14 (πεφυτευμένοι ἐν τῷ οἴκῳ Κυρίου ἐν ταῖς αὐλαῖς τοῦ θεοῦ ἡμῶν ἐξανθήσουσιν·). Sixth of 7 occurrences of H3068 יְהוָה in ch. 92. Qal passive participle שְׁתוּלִים (שָׁתַל, ‘transplant,’ H8362; echoing Ps 1:3) pictures worshippers rooted inside temple fellowship—בְּבֵית יְהוָה (‘in the house of Yahweh,’ H1004, not ‘between’) and בְּחַצְרוֹת אֱלֹהֵינוּ (‘in the courts of our God,’ H2691 + H430; cf. Ps 96:8)—where they flourish (Hiphil יַפְרִיחוּ, פָּרַח H6524)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-92-P3",
+      "is_poetry": true,
+      "analytical": "Still they will bear-fruit in gray-haired-old-age;\nrich-with-sap and verdant they shall be,",
+      "literary": "Even in gray-haired age they still yield fruit,\nrich with living sap and lushly verdant,",
+      "dynamic": "Even in gray-haired old age they will keep bearing fruit,\nremaining vibrant, fresh, and full of vitality,",
+      "exegetical_note": "MT 92:15 [EV 92:14]; Swete 91:15 (τότε πληθυνθήσονται ἐν γήρει πίονι, καὶ εὐπαθοῦντες ἔσονται·). Qal yiqtol with paragogic nun יְנוּבוּן (נוּב, ‘bear fruit, produce,’ H5107) defies the decay of בְּשֵׂיבָה (‘in hoary/gray-haired old age,’ H7872). Twin botanical adjectives דְּשֵׁנִים (‘fat, rich with sap,’ H1879) and רַעֲנַנִּים (‘fresh, luxuriant, verdant,’ H7488—echoing the fresh oil of v. 11!) portray lifelong spiritual vitality nourished in Yahweh’s presence."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-92-P3",
+      "is_poetry": true,
+      "analytical": "to declare that upright [is] YHWH:\nmy Rock, and [there is] no unrighteousness in him.",
+      "literary": "to proclaim that Yahweh is upright:\nmy Rock, with no injustice in him.",
+      "dynamic": "to proclaim that Yahweh is completely upright:\nhe is my Rock, and there is no injustice in him at all.",
+      "exegetical_note": "MT 92:16 [EV 92:15]; Swete 91:16 (τοῦ ἀναγγεῖλαι ὅτι εὐθὴς Κύριος ὁ θεός μου, καὶ οὐκ ἔστιν ἀδικία ἐν αὐτῷ.). Seventh and culminating occurrence of H3068 יְהוָה in Psalm 92. Masoretic Ketiv/Qere verse (second of 2 in Batch B17): Ketiv עלתה (defective spelling) vs. Qere עַוְלָתָה (עֶוֶל, ‘injustice, unrighteousness’ with archaic feminine/poetic ending -ātâ, H5766); primary tiers follow the Qere. Opening לְהַגִּיד (‘to declare,’ H5046) seals the inclusio with v. 3, while the confession יָשָׁר יְהוָה צוּרִי וְלֹא־עַוְלָתָה בּוֹ directly echoes the Song of Moses in Deut 32:4 (הַצּוּר ... אֵל אֱמוּנָה וְאֵין עָוֶל צַדִּיק וְיָשָׁר הוּא)!"
+    }
+  ]
+}

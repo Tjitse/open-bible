@@ -1,0 +1,221 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 19,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-19-P1",
+      "title": "The Ordinance of the Red Heifer and Its Ashes",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "NUM-19-P2",
+      "title": "Purification from Corpse Impurity",
+      "start_verse": 11,
+      "end_verse": 22
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-19-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses and to Aaron, saying:",
+      "literary": "Then Yahweh spoke to Moses and Aaron:",
+      "dynamic": "Then Yahweh spoke to Moses and Aaron:",
+      "exegetical_note": "WLC opens the sole Masoretic paragraph break of Numbers 19 (v. 1) following the priestly-maintenance statutes of ch. 18 (which answered Israel’s fear of death near the sanctuary in 17:27–28). CHAPTER AUDIT: Numbers 19 contains 22 prose verses (0 poetic), 346 WLC tokens, strictly 4× H3068 (יְהוָה at vv. 1, 2, 13, 20), 0× H3069/H3050/H136/H430/H410, 0 Masoretic Ketiv/Qere pairs, 3 Pentateuchal Qere Perpetuum הִוא tokens (vv. 9, 13, 20), 0 Sp2fs/Sp1cp mis-tags, and 100% 1:1 Swete LXX verse alignment (22/22). VERIFIED JUDAEAN DESERT / QUMRAN DSS BOUNDS FOR NUMBERS 19: 4QNumᵇ (4Q27, DJD XII, Herodian, pre-Samaritan) is strictly extant ONLY at 19:1–6; 5/6HevNumᵃ (5/6Hev1a, DJD XXXVIII, c. 50–68 CE, Proto-MT) is strictly extant ONLY at 19:2–4; all verses 19:7–22 lack verified extant biblical Qumran/Judaean Desert witnesses (4Q23, 4Q121, 1Q3, 2Q6–2Q9, and Mur1 are completely lacunose in ch. 19). Although Yahweh addresses both Moses and Aaron jointly here (Piel wayyiqtol וַיְדַבֵּר, H1696; Swete LXX Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν καὶ Ἀαρὼν λέγων), the rite itself is assigned to Aaron’s son Eleazar (vv. 3–4) so the high priest avoids corpse-ritual defilement (cf. Lev 21:10–12). First of 4× H3068 tokens in ch. 19."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-19-P1",
+      "is_poetry": false,
+      "analytical": "“This [is the] statute of the law [instruction] which YHWH has commanded, saying: Speak to [the] sons of Israel, that they may take [bring] to you a red heifer [cow], unblemished [complete], in which there is no blemish [defect], upon which a yoke has not gone up.",
+      "literary": "“This is the statute of the law that Yahweh has commanded: Speak to the people of Israel, and have them bring you a red heifer—unblemished, with no defect in her, on which no yoke has ever been laid.",
+      "dynamic": "“This is the regulation of the law that Yahweh has commanded: Tell the Israelites to bring you a red cow without any defect or blemish, one that has never worn a yoke.",
+      "exegetical_note": "TWO OSHB OVERRIDES: (1) Feminine adjective אֲדֻמָּה (אָדֹם H122, ‘red’) prints narrow gloss ‘rosy’; (2) עָלֶיהָ (עַל H5921, ‘upon her’) prints ‘forasmuch as.’ The solemn legislative heading זֹאת חֻקַּת הַתּוֹרָה (‘this is the statute of the law/instruction,’ locked H2708 + H8451, recurring at Num 31:21; Swete LXX Αὕτη ἡ διαστολὴ τοῦ νόμου) introduces the singular rite of the פָּרָה אֲדֻמָּה (‘red heifer / young cow,’ H6510 + H122; Swete LXX δάμαλιν πυρρὰν ἄμωμον). Its blood-red color evokes vibrant life set over against the pallor of death; locked תְּמִימָה (H8549, ‘complete / unblemished’) is immediately reinforced by אֲשֶׁר אֵין־בָּהּ מוּם (‘in which there is no blemish,’ H3971) and by never having borne a yoke (עֹל H5923, reserving the animal wholly from profane labor; cf. Deut 21:3; 1 Sam 6:7). Notice 2ms אֵלֶיךָ (‘to you,’ Moses) despite the dual address in v. 1. The New Testament explicitly cites the red heifer rite as a type of Christ’s superior purification of the conscience (Heb 9:13–14). Second of 4× H3068 tokens. VERIFIED DSS: Both 4QNumᵇ (4Q27, 19:1–6) and 5/6HevNumᵃ (5/6Hev1a, 19:2–4) are extant at v. 2."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-19-P1",
+      "is_poetry": false,
+      "analytical": "And you [pl.] shall give her to Eleazar the priest, and [one] shall bring her out to outside the camp, and [one] shall slaughter her before him [in his presence].",
+      "literary": "Give her to Eleazar the priest; she shall be led outside the camp and slaughtered before him.",
+      "dynamic": "Give her to Eleazar the priest. Someone must lead her outside the camp and slaughter her in his presence.",
+      "exegetical_note": "Plural weqatal וּנְתַתֶּם (‘you [pl.] shall give,’ נָתַן H5414; smoothed to 2ms δώσεις in Swete LXX) shifts back to Moses and Aaron (or Israel), handing the heifer over to Eleazar (אֶלְעָזָר H499, Aaron’s senior surviving son and designated successor) so Aaron’s high-priestly holiness remains uncompromised (Lev 21:10–12). Both following 3ms weqatal verbs—Hiphil וְהוֹצִיא (‘and [one] shall bring out,’ יָצָא H3318) and Qal וְשָׁחַט (‘and [one] shall slaughter,’ שָׁחַט H7819)—are impersonal, as confirmed by לְפָנָיו (‘before him,’ i.e., in Eleazar’s presence) and by Swete LXX plural ἐξάξουσιν … σφάξουσιν (‘they shall lead out … they shall slaughter’). Swete LXX also adds εἰς τόπον καθαρόν (‘into a clean place’), harmonizing with v. 9. Uniquely among Israel’s purification offerings, even the slaughter occurs אֶל־מִחוּץ לַמַּחֲנֶה (‘outside the camp,’ locked מַחֲנֶה H4264; cf. Heb 13:11–12). VERIFIED DSS: 4Q27 and 5/6Hev1a are both extant at v. 3."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-19-P1",
+      "is_poetry": false,
+      "analytical": "And Eleazar the priest shall take [some] of her blood with his finger, and he shall sprinkle toward [the] front of [the] face of [the] tent of meeting [some] of her blood seven times.",
+      "literary": "Then Eleazar the priest shall take some of her blood on his finger and sprinkle part of it seven times directly toward the front of the tent of meeting.",
+      "dynamic": "Then Eleazar the priest must take some of her blood on his finger and sprinkle it seven times toward the front of the tent of meeting.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Hiphil weqatal וְהִזָּה (נָזָה H5137, ‘sprinkle’; Swete LXX ῥανεῖ) prints homograph gloss ‘spring; leap.’ Locked אֹהֶל־מוֹעֵד (‘tent of meeting,’ H168 + H4150; Swete LXX τῆς σκηνῆς τοῦ μαρτυρίου ‘tent of the testimony’) is linked ritually to this outside-the-camp slaughter by the sevenfold blood sprinkling אֶל־נֹכַח פְּנֵי (‘directly toward the front of,’ H5227 + H6440), paralleling the sevenfold purification-offering sprinklings inside the sanctuary in Lev 4:6, 17 and 16:14. Swete LXX omits both הַכֹּהֵן (‘the priest’) and בְּאֶצְבָּעוֹ (‘with his finger,’ H676). VERIFIED DSS: 4Q27 (19:1–6) and 5/6Hev1a (19:2–4, final extant verse in ch. 19) are both extant at v. 4."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-19-P1",
+      "is_poetry": false,
+      "analytical": "And [one] shall burn the heifer in his eyes [sight]: her hide, and her flesh, and her blood, along with her dung, he shall burn.",
+      "literary": "The heifer shall be burned before his eyes; her hide, her flesh, and her blood, along with her dung, are to be burned.",
+      "dynamic": "While Eleazar watches, the entire cow must be burned—her hide, her flesh, her blood, and even her dung.",
+      "exegetical_note": "TWO OSHB OVERRIDES: (1) לְעֵינָיו (‘in his eyes/sight,’ עַיִן I H5869a) prints erroneous homograph ‘spring; partridge-spring’; (2) עַל (‘together with / along with,’ H5921) prints ‘forasmuch as.’ As in v. 3, impersonal 3ms וְשָׂרַף … יִשְׂרֹף (שָׂרַף H8313, ‘burn’; Swete LXX plural κατακαύσουσιν followed by passive κατακαυθήσεται) indicates that an assistant incinerates the carcass while Eleazar supervises (לְעֵינָיו). Unlike standard purification offerings whose blood was drained at the sanctuary altar before burning hide, flesh, and dung outside the camp (Exod 29:14; Lev 4:11–12), here even the heifer’s remaining blood (וְאֶת־דָּמָהּ) is consumed in the fire so that the life-bearing potency of blood becomes permanently infused into the ashes. VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 5 (5/6Hev1a is lacunose from v. 5 onward)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-19-P1",
+      "is_poetry": false,
+      "analytical": "And the priest shall take cedar-wood [wood of cedar], and hyssop, and scarlet of crimson-worm [scarlet yarn], and cast [them] into [the] midst of [the] burning of the heifer.",
+      "literary": "The priest shall take cedarwood, hyssop, and scarlet yarn and cast them into the flames of the burning heifer.",
+      "dynamic": "The priest must then take cedarwood, hyssop, and scarlet yarn and toss them into the fire where the cow is burning.",
+      "exegetical_note": "The officiating priest casts into the fire the exact triad of purifying elements mandated for cleansing healed skin disease in Lev 14:4, 6: cedarwood (עֵץ אֶרֶז, H6086 + H730, fragrant enduring timber), hyssop (אֵזוֹב H231, Syrian marjoram Origanum syriacum, used for ritual sprinkling in Exod 12:22 and v. 18), and scarlet yarn (שְׁנִי תוֹלָעַת, H8144 + H8438, wool dyed blood-red with Kermes insect dye; Swete LXX κόκκινον). All three symbolize vitality and purgation blended directly into שְׂרֵפַת הַפָּרָה (‘the burning of the heifer,’ H8316). Swete LXX again shifts singular Hiphil weqatal וְהִשְׁלִיךְ (שָׁלַךְ H7993, ‘cast / throw’) to plural ἐμβαλοῦσιν. VERIFIED DSS: 4QNumᵇ (4Q27) reaches its final extant verse of Numbers 19 at v. 6 (vv. 7–22 lack verified Qumran biblical witnesses)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-19-P1",
+      "is_poetry": false,
+      "analytical": "Then the priest shall wash his garments, and he shall bathe his flesh in water, and afterward he shall come into the camp; yet the priest shall be unclean until the evening.",
+      "literary": "Then the priest shall wash his clothes and bathe his body in water, and afterward he may enter the camp; yet the priest shall remain unclean until evening.",
+      "dynamic": "Afterward, the priest must wash his clothes and bathe his body in water. He may then return to the camp, but he will remain ceremonially unclean until evening.",
+      "exegetical_note": "Initiates the celebrated ritual paradox of the red heifer (vv. 7, 8, 10, 21): the very substance that purifies the corpse-defiled renders every clean participant who prepares, burns, gathers, or sprinkles it ritually unclean until sunset (וְטָמֵא הַכֹּהֵן עַד־הָעָרֶב, Qal weqatal of טָמֵא H2930). Hebrew distinguishes Piel כָּבַס (H3526, ‘wash/launder garments,’ בְּגָדָיו H899) from Qal רָחַץ (H7364, ‘bathe flesh/body,’ בְּשָׂרוֹ H1320; Swete LXX πλυνεῖ … λούσεται τὸ σῶμα αὐτοῦ). Having washed outside the camp, the priest may re-enter the camp (אֶל־הַמַּחֲנֶה, locked H4264) while awaiting sunset to resume sanctuary service (cf. Lev 16:26, 28)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-19-P1",
+      "is_poetry": false,
+      "analytical": "And the one burning her shall wash his garments in water, and bathe his flesh in water, and he shall be unclean until the evening.",
+      "literary": "The one who burned her shall also wash his clothes in water and bathe his body in water, and he shall be unclean until evening.",
+      "dynamic": "The man who burned the cow must also wash his clothes in water and bathe his body in water, and he too will remain ceremonially unclean until evening.",
+      "exegetical_note": "Substantival Qal participle וְהַשֹּׂרֵף אֹתָהּ (‘and the one burning her,’ שָׂרַף H8313) confirms that an attendant distinct from Eleazar carried out the cremation (v. 5), yet incurs the exact same temporary evening-length impurity as the officiating priest (v. 7) and the attendant who burns the Day of Atonement sin offerings outside the camp (Lev 16:28). Swete LXX omits the first בַּמַּיִם (‘in water,’ H4325), reflecting stylistic condensation."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-19-P1",
+      "is_poetry": false,
+      "analytical": "And a clean man shall gather [the] ashes of the heifer, and deposit [them] outside the camp in a clean place; and it shall be for [the] congregation of [the] sons of Israel for safekeeping, for water of impurity [cleansing-from-impurity]—a sin-offering [purification-offering] it [is].",
+      "literary": "Then a clean man shall collect the ashes of the heifer and store them in a clean place outside the camp, held in reserve for the congregation of the people of Israel to prepare the water for impurity. It is a purification offering.",
+      "dynamic": "Then a man who is ceremonially clean must gather the ashes of the cow and store them in a clean place outside the camp. They must be kept in reserve for the Israelite community to make the water of cleansing. It is a purification offering.",
+      "exegetical_note": "CRITICAL LEXICAL LOCKS & QERE PERPETUUM: (1) מֵי נִדָּה (מַיִם H4325 + נִדָּה H5079, occurring 5× in ch. 19 at vv. 9, 13, 20, 21 bis, plus 31:23) is an objective genitive meaning ‘water for removing ritual impurity / water of cleansing’—NEVER ‘impure water’ (Swete LXX ὕδωρ ῥαντισμοῦ ‘water of sprinkling’). (2) חַטָּאת הִוא (locked H2403 + Pentateuchal Qere Perpetuum 3fs הִוא, written הוא; Swete LXX ἅγνισμά ἐστιν ‘it is a purification’) explicitly classifies the red heifer rite as a ‘purification offering’ (the purgative dimension of חַטָּאת, cf. Lev 4:24; 5:9; Num 19:17). (3) Hiphil weqatal וְהִנִּיחַ (tagged יָנַח H3240, Hiphil B of נוּחַ) means ‘deposit / store’ the ashes (אֵפֶר H665; Swete LXX σποδόν, echoed in Heb 9:13 σποδὸς δαμάλεως) in a ritually clean repository (בְּמָקוֹם טָהוֹר, H4725 + H2889) outside the camp לְמִשְׁמֶרֶת (‘for safekeeping / in reserve,’ H4931) for the entire congregation (locked עֵדָה H5712). Feminine singular וְהָיְתָה (‘and it shall be’) refers collectively to the ash-store or back to feminine הַפָּרָה / חַטָּאת."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-19-P1",
+      "is_poetry": false,
+      "analytical": "And the one gathering [the] ashes of the heifer shall wash his garments, and he shall be unclean until the evening; and it shall be to [the] sons of Israel and to the sojourner [resident-alien] who sojourns in their midst for a perpetual statute.",
+      "literary": "The man who collects the ashes of the heifer must wash his clothes and remain unclean until evening. This shall be a perpetual statute for both the people of Israel and the resident alien living among them.",
+      "dynamic": "The man who gathers the ashes of the cow must also wash his clothes and remain ceremonially unclean until evening. This is to be a permanent regulation both for the Israelites and for the foreigners living among them.",
+      "exegetical_note": "CRITICAL OSHB SPLIT-HOMOGRAPH OVERRIDE: Participle הַגָּר (גּוּר I H1481a, ‘who sojourns / resides,’ paired with locked גֵּר H1616, ‘sojourner / resident alien’) prints erroneous homograph gloss H1481c (‘dread; be afraid; stand in awe,’ which within Num 13–24 applies only at Num 22:3!). Like the priest (v. 7) and burner (v. 8), the clean gatherer (הָאֹסֵף, אָסַף H622) washes his clothes and becomes unclean until evening (notice no explicit body-bathing clause is repeated here). The closing formula לְחֻקַּת עוֹלָם (‘for a perpetual statute / permanent regulation,’ H2708 + H5769; Swete LXX νόμιμον αἰώνιον) extends equal ritual obligation and access to resident aliens (Swete LXX τοῖς προσκειμένοις προσηλύτοις), matching the one-law principle of Num 15:15–16, 29."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-19-P2",
+      "is_poetry": false,
+      "analytical": "The one touching [the] dead [body] of any human person [soul of humankind], then he shall be unclean seven days.",
+      "literary": "Whoever touches the dead body of any human being shall be unclean for seven days.",
+      "dynamic": "Anyone who touches the dead body of any human being will be ceremonially unclean for seven days.",
+      "exegetical_note": "Launches Pericope 2 (vv. 11–22), detailing the occasions and remedies of corpse impurity (טֻמְאַת מֵת), the most potent ritual defilement in Israel’s purity system (seven full days, contrasting with one-day animal-carcass impurity in Lev 11:24–40). Substantival Qal participle הַנֹּגֵעַ (נָגַע H5060, ‘the one touching’) acts as casus pendens followed by apodosis vav in וְטָמֵא (‘then he shall be unclean,’ טָמֵא H2930). Phrase בְּמֵת לְכָל־נֶפֶשׁ אָדָם (lit. ‘a dead [one] of any soul of humankind,’ H4191 + H5315 + H120; Swete LXX τοῦ τεθνηκότος πάσης ψυχῆς ἀνθρώπου) uses locked נֶפֶשׁ in its concrete sense of ‘person / lifeless human body’ (cf. Lev 21:1, 11; Num 6:6; 9:6–7)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-19-P2",
+      "is_poetry": false,
+      "analytical": "He shall purify-himself with it on the third day, and on the seventh day he shall be clean; but if he does not purify-himself on the third day, then on the seventh day he shall not be clean.",
+      "literary": "He shall purify himself with it on the third day and on the seventh day, and then he will be clean; if he fails to purify himself on the third day and on the seventh day, he will not be clean.",
+      "dynamic": "That person must purify himself with the water of cleansing on the third day and on the seventh day, and then he will be clean. However, if he fails to purify himself on the third day and on the seventh day, he will not be clean.",
+      "exegetical_note": "CRITICAL PRIVATIVE VERB OVERRIDE: Hithpael yiqtol יִתְחַטָּא (twice here, plus vv. 13, 20; חָטָא H2398) prints Qal gloss ‘miss; go wrong; sin,’ yet in Piel (v. 19) and Hithpael it functions privatively as ‘de-sin / purify oneself from ritual impurity’ (Swete LXX ἁγνισθήσεται / ἀφαγνισθῇ; cf. Num 8:21; 31:19–20). Prepositional phrase בוֹ (‘with it’) refers back to the water of cleansing (v. 9). Syntactically, the Masoretic zaqef qatan accent divides after ‘on the third day’ (‘purify himself on the third day, and on the seventh day he shall be clean,’ preserved structurally in OAV), whereas v. 19 explicitly mandates sprinkling on BOTH the third day and the seventh day (reflected in Swete LXX inserting καί before καθαρὸς ἔσται and adding καὶ τῇ ἡμέρᾳ τῇ ἑβδόμῃ in the conditional clause, followed for clarity in OLV/ODV). Both purification stages are mandatory: skipping Day 3 invalidates Day 7."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-19-P2",
+      "is_poetry": false,
+      "analytical": "Everyone touching [the] dead [body], [the] person of the human who dies, and does not purify-himself, has defiled [the] dwelling-place [tabernacle] of YHWH, and that person [soul] shall be cut off from Israel; because water of impurity [cleansing-from-impurity] was not tossed [sprinkled] upon him, unclean he shall be—still his uncleanness [is] in him.",
+      "literary": "Anyone who touches a corpse—the dead body of any human being—and fails to purify himself defiles the tabernacle of Yahweh, and that person shall be cut off from Israel. Because the water for impurity was not sprinkled on him, he remains unclean; his uncleanness is still on him.",
+      "dynamic": "Anyone who touches a human corpse and fails to undergo purification defiles the tabernacle of Yahweh, and that person must be cut off from Israel. Because the water of cleansing was not sprinkled on him, he remains ceremonially unclean, and his impurity is still on him.",
+      "exegetical_note": "OSHB OVERRIDE & GRAMMATICAL NOTES: עָלָיו (עַל H5921, ‘upon him’) prints ‘forasmuch as’; privative Hithpael יִתְחַטָּא (חָטָא H2398, ‘purify himself’) overrides Qal ‘sin’; הַהִוא is Pentateuchal Qere Perpetuum 3fs (written הוא, agreeing with feminine הַנֶּפֶשׁ ‘that person,’ locked H5315). Rare Qal passive qatal זֹרַק (זָרַק H2236, ‘was tossed / dashed / sprinkled,’ also v. 20; Swete LXX περιεραντίσθη) stands in masculine singular governing collective mass-noun מֵי נִדָּה (locked ‘water for impurity / water of cleansing’). The severe karet penalty (Niphal weqatal וְנִכְרְתָה, locked כָּרַת H3772, ‘be cut off’; Swete LXX ἐκτριβήσεται) underscores the priestly theology of Lev 15:31 and 16:16: neglected corpse impurity pollutes Yahweh’s tabernacle (locked מִשְׁכַּן יְהוָה, H4908 + H3068; contrast מִקְדַּשׁ יְהוָה ‘sanctuary’ in v. 20) even from afar, threatening divine presence in the camp. Third of 4× H3068 tokens in ch. 19."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-19-P2",
+      "is_poetry": false,
+      "analytical": "This [is] the law [instruction]: a human, when he dies in a tent, everyone coming into the tent and everything that [is] in the tent shall be unclean seven days.",
+      "literary": "This is the law regarding a person who dies in a tent: all who enter the tent and everything inside it shall be unclean for seven days.",
+      "dynamic": "This is the law when someone dies inside a tent: everyone who enters the tent and everything inside the tent will be ceremonially unclean for seven days.",
+      "exegetical_note": "Introduces the law of enclosed-space corpse contamination (later systematized in Jewish jurisprudence as tumʾat ohel, ‘tent impurity’) with the formal heading זֹאת הַתּוֹרָה (‘this is the law/instruction,’ locked H8451) and casus pendens אָדָם כִּי־יָמוּת בְּאֹהֶל (‘when a person dies in a tent,’ אֹהֶל H168). Reflecting settled post-wilderness dwellings, Swete LXX updates all three occurrences of אֹהֶל to οἰκία (‘house’—ἐν τῇ οἰκίᾳ … εἰς τὴν οἰκίαν … ἐν τῇ οἰκίᾳ; cf. v. 18). Death’s ritual contagion fills the enclosed airspace, contaminating both persons who enter (כָּל־הַבָּא) and all persons or unsealed items inside (וְכָל־אֲשֶׁר בָּאֹהֶל)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-19-P2",
+      "is_poetry": false,
+      "analytical": "And every open vessel which has no bound cover [fastened lid] upon it—unclean it [is].",
+      "literary": "Every open vessel without a cover fastened down on it is unclean.",
+      "dynamic": "Every open container that does not have a lid tied tightly over it will also be unclean.",
+      "exegetical_note": "CRITICAL OSHB HOMOGRAPH OVERRIDE: Noun צָמִיד (H6781b, ‘lid / cover,’ from צָמַד ‘bind/fasten’) prints erroneous homograph H6781a (‘bracelet’)! Paired in construct/apposition with פָּתִיל (H6616, ‘cord / twisted fastening’), צָמִיד פָּתִיל denotes a cover secured with a cord or seal (Swete LXX ὅσα οὐχὶ δεσμὸν καταδέδεται ἐν αὐτῷ ‘whatever does not have a fastening bound on it’). Also override עָלָיו (עַל H5921, ‘upon it,’ glossed ‘forasmuch as’). While an open vessel (כְּלִי פָתוּחַ, H3627 + Qal passive participle of פָּתַח H6605) absorbs corpse miasma, a tightly sealed container shields its contents from defilement."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-19-P2",
+      "is_poetry": false,
+      "analytical": "And anyone who touches upon [the] face of the field one-slain of [a] sword, or a dead [body], or a bone of a human, or a grave, shall be unclean seven days.",
+      "literary": "Anyone out in the open field who touches a person slain by the sword, a dead body, a human bone, or a grave shall be unclean for seven days.",
+      "dynamic": "Anyone out in the open field who touches someone killed by the sword, a dead body, a human bone, or a grave will be ceremonially unclean for seven days.",
+      "exegetical_note": "THREE OSHB OVERRIDES: (1) Construct adjective חֲלַל (חָלָל I H2491a, ‘slain / pierced,’ here בַּחֲלַל־חֶרֶב ‘one slain by the sword,’ H2719; Swete LXX τραυματίου ‘mortally wounded / slain’) prints erroneous homograph H2491b (‘profaned’)! (2) All 3× tokens of conjunction אוֹ (H176, ‘or’) print homograph ‘desire.’ (3) עַל (H5921, ‘upon / on’) prints ‘forasmuch as.’ Extends corpse impurity from enclosed tents (v. 14) to the open countryside (עַל־פְּנֵי הַשָּׂדֶה, lit. ‘upon the face of the field,’ H7704), encompassing violent death, natural death, skeletal remains (עֶצֶם אָדָם, H6106 + H120), and tombs/graves (קֶבֶר H6913; cf. the concern over unmarked graves in Luke 11:44)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-19-P2",
+      "is_poetry": false,
+      "analytical": "And they shall take for the unclean [person] [some] of [the] dust [ashes] of [the] burning of the sin-offering [purification-offering], and [one] shall put upon it living [running] water into a vessel.",
+      "literary": "For the unclean person, some of the ashes from the burned purification offering are to be taken and placed in a vessel, with running water poured over them.",
+      "dynamic": "For the unclean person, someone must take some of the ashes from the burned purification offering, place them in a container, and pour fresh running water over them.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) Plural adjective חַיִּים (חַי H2416, ‘living / running [water]’; Swete LXX ὕδωρ ζῶν) prints erroneous homograph ‘kinsfolk’! As in Lev 14:5, 50–52 and 15:13, מַיִם חַיִּים signifies flowing spring or stream water (never stagnant cistern water), symbolizing active life overpowering the grip of death. (2) עָלָיו (עַל H5921, ‘upon it’) prints ‘forasmuch as.’ Here the red-heifer ash (אֵפֶר in vv. 9–10) is termed עֲפַר שְׂרֵפַת הַחַטָּאת (‘dust/ashes of the burning of the purification offering,’ locked עָפָר H6083 + שְׂרֵפָה H8316 + חַטָּאת H2403; Swete LXX τῆς σποδιᾶς τῆς κατακεκαυμένης τοῦ ἁγνισμοῦ). Note the rapid Hebrew shift from impersonal 3cp וְלָקְחוּ (‘they shall take’) to impersonal 3ms וְנָתַן (‘and one shall put/pour,’ leveled to plural ἐκχεοῦσιν in Swete LXX)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-19-P2",
+      "is_poetry": false,
+      "analytical": "And a clean man shall take hyssop and dip [it] in the water, and sprinkle [it] upon the tent, and upon all the vessels, and upon the persons [souls] who were there, and upon the one touching the bone, or the slain [one], or the dead [body], or the grave.",
+      "literary": "Then a clean man shall take hyssop, dip it into the water, and sprinkle the tent, all its vessels, and everyone who was inside, as well as anyone who touched the bone, the slain person, the dead body, or the grave.",
+      "dynamic": "Then a ceremonially clean man must take hyssop, dip it into the water, and sprinkle it over the tent, all the furnishings, and the people who were inside, as well as anyone who touched a human bone, someone killed by violence, a corpse, or a grave.",
+      "exegetical_note": "FOUR OSHB OVERRIDES: (1) Hiphil weqatal וְהִזָּה (נָזָה H5137, ‘sprinkle’; Swete LXX περιρανεῖ) prints ‘spring; leap’; (2) בֶחָלָל (חָלָל I H2491a, ‘the slain [person]’) prints ‘profaned’; (3) 3× אוֹ (H176, ‘or’) prints ‘desire’; (4) 4× עַל (H5921, ‘on / upon’) prints ‘forasmuch as.’ Hebrew places the subject אִישׁ טָהוֹר (‘a clean man’) stylistically after the opening two verbs וְלָקַח אֵזוֹב וְטָבַל בַּמַּיִם (‘and shall take hyssop and dip in the water’; טָבַל H2881). The leafy stalks of hyssop (אֵזוֹב H231) hold liquid like a natural brush (cf. Exod 12:22; Lev 14:4, 6; Ps 51:7[9] ‘Purge me with hyssop, and I shall be clean’). Plural הַנְּפָשׁוֹת (locked נֶפֶשׁ H5315) denotes the living people present in the tent. Swete LXX again updates הָאֹהֶל to τὸν οἶκον (‘the house’) and adds τοῦ ἀνθρωπίνου (‘human’ bone)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-19-P2",
+      "is_poetry": false,
+      "analytical": "And the clean [person] shall sprinkle upon the unclean [person] on the third day and on the seventh day, and purify him on the seventh day; and he [the purified one] shall wash his garments and bathe in water, and he shall be clean at the evening.",
+      "literary": "The clean person shall sprinkle the unclean person on the third day and on the seventh day, completing his purification on the seventh day; then the one being purified shall wash his clothes and bathe in water, and at evening he shall be clean.",
+      "dynamic": "The clean person must sprinkle the unclean person on the third day and on the seventh day, completing his purification on the seventh day. Then the person who was unclean must wash his clothes and bathe in water, and at evening he will be clean.",
+      "exegetical_note": "CRITICAL SWETE LXX CONTRADICTION ALERT: MT closes unambiguously with וְטָהֵר בָּעָרֶב (‘and he shall be clean at evening,’ Qal weqatal of טָהֵר H2891), marking the joyful completion of the formerly defiled person’s seven-day restoration! Swete LXX mechanically assimilates this clause to vv. 7, 8, 10, 21, and 22, writing καὶ ἀκάθαρτος ἔσται ἕως ἑσπέρας (‘and he shall be unclean until evening’)—directly contradicting the Masoretic text. THREE LEXICAL/OSHB OVERRIDES: (1) וְהִזָּה (נָזָה H5137, ‘sprinkle’) prints ‘spring; leap’; (2) עַל (H5921, ‘upon’) prints ‘forasmuch as’; (3) Piel weqatal וְחִטְּאוֹ (חָטָא H2398 + 3ms suffix; Swete LXX passive ἀφαγνισθήσεται) is privative ‘purify him / complete his purgation,’ NOT Qal ‘sin.’ Note the implicit Hebrew subject switch after וְחִטְּאוֹ: the clean sprinkler purifies the defiled person on Day 7, and then the purified person washes his own clothes, bathes in water, and becomes clean at sundown (made explicit for clarity in OLV/ODV and bracketed in OAV)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-19-P2",
+      "is_poetry": false,
+      "analytical": "But a man who becomes-unclean and does not purify-himself, then that person [soul] shall be cut off from [the] midst of the assembly, because [the] sanctuary of YHWH he has defiled; water of impurity [cleansing-from-impurity] was not tossed [sprinkled] upon him—unclean he [is].",
+      "literary": "But anyone who becomes unclean and does not purify himself—that person shall be cut off from the assembly, for he has defiled the sanctuary of Yahweh. Because the water for impurity has not been sprinkled on him, he is unclean.",
+      "dynamic": "However, if anyone becomes unclean and fails to undergo purification, that person must be cut off from the assembly, because he has defiled the sanctuary of Yahweh. Since the water of cleansing has not been sprinkled on him, he remains unclean.",
+      "exegetical_note": "Reinforces the karet sanction of v. 13 with three purposeful lexical shifts: (1) מִתּוֹךְ הַקָּהָל (‘from the midst of the assembly,’ locked קָהָל H6951; vs. מִיִּשְׂרָאֵל in v. 13); (2) מִקְדַּשׁ יְהוָה (‘the sanctuary of YHWH/Yahweh,’ H4720; Swete LXX plural τὰ ἅγια Κυρίου; vs. מִשְׁכַּן יְהוָה ‘tabernacle’ in v. 13); and (3) concise verbless declaration טָמֵא הוּא (‘he is unclean’). Features Pentateuchal Qere Perpetuum 3fs הַהִוא (written הוא, token 8), privative Hithpael יִתְחַטָּא (חָטָא H2398, ‘purify himself’), Qal passive זֹרַק (זָרַק H2236, ‘was sprinkled’), locked מֵי נִדָּה (‘water for impurity / water of cleansing’), and OSHB override עָלָיו (עַל H5921, ‘upon him’). Fourth and final H3068 token in ch. 19."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-19-P2",
+      "is_poetry": false,
+      "analytical": "And it shall be to them for a perpetual statute: and the one sprinkling [the] water of the impurity [cleansing-from-impurity] shall wash his garments, and the one touching [the] water of the impurity [cleansing-from-impurity] shall be unclean until the evening.",
+      "literary": "This shall stand as a perpetual statute for them: whoever sprinkles the water for impurity must wash his clothes, and anyone who touches the water for impurity shall remain unclean until evening.",
+      "dynamic": "This is to be a permanent regulation for them: the person who sprinkles the water of cleansing must wash his clothes, and anyone who touches the water of cleansing will be ceremonially unclean until evening.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Hiphil construct participle מַזֵּה (נָזָה H5137, ‘the one sprinkling’; Swete LXX ὁ περιραίνων) prints ‘spring; leap.’ Both occurrences of מֵי הַנִּדָּה here carry the definite article on הַנִּדָּה (locked ‘water for impurity / water of cleansing,’ H4325 + H5079). While MT reads 3mp לָּהֶם (‘for them’), Swete LXX shifts to direct 2mp ὑμῖν (‘for you’). The verse returns full circle to the red-heifer paradox (vv. 7–10): even the clean officiant who applies the purifying water incurs laundry-requiring contact, and anyone who handles or touches the water becomes ritually unclean until sunset—dramatizing how powerfully this rite confronts and absorbs the realm of death."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-19-P2",
+      "is_poetry": false,
+      "analytical": "And everything that the unclean [person] touches shall be unclean, and the person [soul] touching [it] shall be unclean until the evening.”",
+      "literary": "Anything the unclean person touches becomes unclean, and the person who touches that shall remain unclean until evening.”",
+      "dynamic": "Anything that an unclean person touches becomes unclean, and anyone who touches that item will be ceremonially unclean until evening.”",
+      "exegetical_note": "Closes Yahweh’s red-heifer discourse opened at v. 2 with a graduated secondary-contagion rule: anything touched by the seven-day corpse-defiled person (הַטָּמֵא, H2931) becomes unclean, and any person (וְהַנֶּפֶשׁ הַנֹּגַעַת, feminine singular participle and yiqtol תִּטְמָא agreeing with feminine נֶפֶשׁ H5315; Swete LXX ἡ ψυχὴ ἡ ἁπτομένη) who then touches that contaminated object or person incurs lesser one-day impurity until evening—a chain of corpse-impurity transmission later invoked directly in Haggai’s priestly interrogation (Hag 2:13)."
+    }
+  ]
+}

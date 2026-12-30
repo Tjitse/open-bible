@@ -1,0 +1,230 @@
+{
+  "book_code": "JOS",
+  "book_name": "Joshua",
+  "chapter": 11,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JOS-11-P1",
+      "title": "The Northern Coalition at the Waters of Merom and Capture of Hazor",
+      "start_verse": 1,
+      "end_verse": 15
+    },
+    {
+      "id": "JOS-11-P2",
+      "title": "Summary of the Conquest and Subjugation of the Anakim",
+      "start_verse": 16,
+      "end_verse": 23
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JOS-11-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when Jabin king of Hazor heard, that he sent to Jobab king of Madon, and to [the] king of Shimron, and to [the] king of Achshaph,",
+      "literary": "Once news reached Jabin king of Hazor, he sent word to Jobab king of Madon, as well as to the kings of Shimron and Achshaph,",
+      "dynamic": "When Jabin king of Hazor heard what had happened, he sent messengers to Jobab king of Madon, to the kings of Shimron and Achshaph,",
+      "exegetical_note": "WLC opens the first of four Masoretic paragraph breaks in Joshua 11 (vv. 1, 6, 10, 21), shifting focus from the completed southern campaign (ch. 10) to the formidable northern alliance led by Hazor. CHAPTER AUDIT, SWETE LXX & VERIFIED QUMRAN BOUNDS FOR JOSHUA 11: 23 strictly prose verses (0 line breaks), 409 WLC tokens, strictly 9× H3068 (יְהוָה: vv. 6, 8, 9, 12, 15 [2×], 20 [2×], 23), 0× H3069, 0× H430, 0× H136, 0 Ketiv/Qere pairs, and 23/23 Swete LXX populated. Verified Qumran DSS bounds (DJD XIV): ZERO archaeologically provenanced Qumran biblical fragments survive in Joshua 11 (neither 4QJoshᵃ nor 4QJoshᵇ covers ch. 11). Overrides automated OSHB etymological gloss ‘one who is intelligent’ on proper name יָבִין (‘Jabin,’ H2985—likely a dynastic royal title of Hazor’s rulers, cf. Jdg 4:2 and Bronze Age Mari correspondence naming Ibni-Adad of Hazor!). Notice Swete LXX spells the northern names Ἰαβείς (Jabin), Ἰωράβ (Jobab), Μαρρών (Madon), Συμοών (Shimron), and Ἀζείφ (Achshaph). Uses locked שָׁמַע (H8085) and מֶלֶךְ (H4428, 4×)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JOS-11-P1",
+      "is_poetry": false,
+      "analytical": "and to the kings who [were] in [the] north in the hill-country, and in the Arabah south of Chinneroth, and in the lowland [Shephelah], and in [the] heights of Dor on [the] west [lit. sea];",
+      "literary": "to the kings occupying the northern highlands, the Arabah south of Chinneroth, the lowland, and Dor’s coastal heights facing west;",
+      "dynamic": "and to the northern kings in the hill country, in the Jordan Valley south of Lake Chinnereth, in the western foothills, and in the highlands of Dor along the Mediterranean coast;",
+      "exegetical_note": "Maps the northern coalition’s geographic reach from Upper Galilee down through the Jordan Rift south of Chinneroth (כִּנֲרוֹת, the Sea of Galilee) westward to the coastal ridge of Dor. CRITICAL OSHB OVERRIDE: Token #10 וּבְנָפוֹת is plural construct of נָפָה II (H5299, ‘heights / uplands / coastal ridge’ of Dor, cf. 12:23; 1 Kgs 4:11; Swete LXX transliterates Φεναεδδώρ), strictly overriding corrupted automated OSHB homograph gloss ‘sieve’ (נָפָה I)! Notice Swete LXX replaces MT מִצְּפוֹן (‘from the north’) with τοὺς κατὰ Σιδῶνα τὴν μεγάλην (‘those near Great Sidon’). Uses locked מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JOS-11-P1",
+      "is_poetry": false,
+      "analytical": "to the Canaanite on [the] east and on [the] west [lit. sea], and the Amorite, and the Hittite, and the Perizzite, and the Jebusite in the hill-country, and the Hivite below Hermon in [the] land of Mizpah.",
+      "literary": "to the Canaanites east and west; to the Amorites, Hittites, Perizzites, and Jebusites holding the hill country; and to the Hivites living beneath Hermon in the land of Mizpah.",
+      "dynamic": "as well as to the Canaanites in the east and west, the Amorites, Hittites, Perizzites, and Jebusites in the hill country, and the Hivites below Mount Hermon in the region of Mizpah.",
+      "exegetical_note": "Enumerates six Canaanite peoples rallying under Hazor’s banner, from coastal and Jordan-valley Canaanites to the Hivites beneath snow-capped Mount Hermon in אֶרֶץ הַמִּצְפָּה (‘the land of Mizpah,’ overriding OSHB gloss ‘outlook-point’ on H4709). Note Swete LXX reorders the gentilics (placing Hittites instead of Hivites at the end) and misreads/renders חֶרְמוֹן (‘Hermon’) as τὴν ἔρημον (‘the wilderness’). Uses locked אֶרֶץ (H776)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JOS-11-P1",
+      "is_poetry": false,
+      "analytical": "And they came-out—they and all their camps [armies] with them—a vast people, like the sand which [is] upon [the] lip [shore] of the sea for multitude, with horses and chariots exceedingly many.",
+      "literary": "Out they marched with every camp of theirs—a multitude vast as the grains of sand lining the sea’s edge—with horses and chariots in enormous numbers.",
+      "dynamic": "They marched out with all their combined armies—a massive force as countless as the grains of sand along the seashore, equipped with huge numbers of horses and chariots.",
+      "exegetical_note": "Heightens dramatic tension before the decisive northern battle: Israel’s lightly armed foot soldiers face not only a coalition ‘like the sand on the seashore’ (כַּחוֹל אֲשֶׁר עַל־שְׂפַת־הַיָּם, lit. ‘lip of the sea,’ reversing the patriarchal blessing simile of Gen 22:17 onto Canaan’s forces!), but also technologically superior Bronze Age chariot warfare (collective singulars וְסוּס וָרֶכֶב ‘horses and chariotry,’ the first chariot army Israel confronts west of the Jordan!). Strictly overrides automated OSHB glosses ‘kinsman’ on עַם (H5971), ‘chief’ on רָב (H7227, 2×), and ‘forasmuch as’ on עַל (H5921). Uses locked מַחֲנֶה (H4264)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JOS-11-P1",
+      "is_poetry": false,
+      "analytical": "And all these kings met-by-appointment, and came and encamped together at [the] Waters of Merom to fight with Israel.",
+      "literary": "Every one of these kings assembled by agreement; arriving together, they pitched camp by the Waters of Merom to fight Israel.",
+      "dynamic": "All these kings joined forces, marched together, and made camp by the Waters of Merom to wage war against Israel.",
+      "exegetical_note": "Niphal וַיִּוָּעֲדוּ (יָעַד H3259, ‘assembled by appointment / joined forces’) brings the entire northern alliance to מֵי מֵרוֹם (‘the Waters of Merom,’ an upland Galilean plateau spring/stream northwest of Hazor near modern Meirun/Marun er-Ras; Swete LXX τοῦ ὕδατος Μαρρών). CRITICAL OSHB OVERRIDE: Token #11 לְהִלָּחֵם is Niphal infinitive construct of לָחַם I (H3898, ‘to fight’), strictly overriding corrupted automated gloss ‘use as food; eat.’ Uses locked מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JOS-11-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Joshua, “Do not fear because-of them, for tomorrow about this time I [am] giving all of them [up as] slain-ones before Israel; their horses you [sg.] shall hamstring, and their chariots you [sg.] shall burn with fire.”",
+      "literary": "Yahweh spoke to Joshua: “Do not fear them, for by this hour tomorrow I will yield them all up slain before Israel; their horses you shall hamstring, and their chariots you shall burn with fire.”",
+      "dynamic": "Then Yahweh told Joshua, “Do not be afraid of them, because by this time tomorrow I will hand every one of them over to Israel as dead men. You must hamstring their horses and set their chariots on fire.”",
+      "exegetical_note": "WLC opens the second Masoretic paragraph break of Joshua 11 with Yahweh’s decisive war oracle. CRITICAL OSHB OVERRIDE: Token #16 חֲלָלִים is plural of חָלָל I (H2491, ‘slain / pierced dead’; Swete LXX τετροπωμένους ‘put to flight/routed’), strictly overriding corrupted automated homograph gloss ‘profaned’ (חָלָל II)! Notice the stark anti-militaristic command: Piel תְּעַקֵּר (עָקַר H6131, ‘hamstring,’ severing the hock tendon to permanently disable warhorses from cavalry use; Swete LXX νευροκοπήσεις) and burning the chariots (תִּשְׂרֹף בָּאֵשׁ) prevent Israel from adopting Canaanite chariot warfare, directly honoring Deut 17:16 and reinforcing reliance on Yahweh alone (cf. Ps 20:7 [MT 20:8]; 2 Sam 8:4). Uses locked יָרֵא (H3372) and H3068. Contains 1× H3068 (יְהוָה, 1st of 9× in ch. 11)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JOS-11-P1",
+      "is_poetry": false,
+      "analytical": "So Joshua came, and all [the] people of war with him, upon them at [the] Waters of Merom suddenly, and they fell upon them.",
+      "literary": "Taking them unawares, Joshua and his entire fighting force bore down on them at the Waters of Merom and swept against them.",
+      "dynamic": "So Joshua and his entire fighting force launched a surprise attack on them at the Waters of Merom and swept down upon them.",
+      "exegetical_note": "Mirrors Joshua’s signature surprise tactics from Gibeon (10:9, פִּתְאֹם H6597, ‘suddenly’; Swete LXX ἐξάπινα): striking the chariot coalition while encamped in the rugged Upper Galilean uplands neutralizes their chariot advantage before they can deploy on open plains (Swete LXX explicitly adds ἐν τῇ ὀρεινῇ ‘in the hill country’). Strictly overrides automated OSHB glosses ‘kinsman’ on עַם (H5971) and ‘forasmuch as’ on עֲלֵיהֶם / עַל (H5921)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JOS-11-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH gave them into [the] hand of Israel, and they struck them and pursued them as-far-as Great Sidon, and as-far-as Misrephoth-mayim, and as-far-as [the] Valley of Mizpeh eastward; and they struck them until not leaving to them a survivor.",
+      "literary": "Yahweh placed them in Israel’s hand. The Israelites routed them and gave chase as far as Great Sidon and Misrephoth-mayim, and eastward to the Valley of Mizpeh—striking them down until not one survivor remained.",
+      "dynamic": "Yahweh handed them over to Israel, who defeated them and chased them all the way northwest to Great Sidon and Misrephoth-mayim, and eastward to the Valley of Mizpeh. They struck them down until not a single survivor was left.",
+      "exegetical_note": "Traces the rout fanning out in two directions across northern Canaan: northwest to the Phoenician metropolis צִידוֹן רַבָּה (‘Great Sidon,’ strictly overriding OSHB gloss ‘chief’ on רַבָּה H7227) and coastal Misrephoth-mayim (‘Burnings of Water,’ perhaps Khirbet el-Musheirefeh south of Tyre; Swete LXX Μασερών), and eastward to בִּקְעַת מִצְפֶּה (‘the Valley of Mizpeh’ at the base of Mount Hermon; Swete LXX Μασσώχ). Uses locked H3068. Contains 1× H3068 (יְהוָה, 2nd of 9× in ch. 11)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JOS-11-P1",
+      "is_poetry": false,
+      "analytical": "And Joshua did to them just-as YHWH had said to him: their horses he hamstrung, and their chariots he burned with fire.",
+      "literary": "Joshua dealt with them according to Yahweh’s word: their horses he hamstrung, and their chariots he consumed in fire.",
+      "dynamic": "Joshua carried out Yahweh’s exact instructions: he hamstrung their horses and set their chariots on fire.",
+      "exegetical_note": "Immediate, faithful obedience echoing v. 6 verbatim (Piel עִקֵּר ‘hamstrung’ + Qal שָׂרַף בָּאֵשׁ ‘burned with fire’; Swete LXX ἐνετείλατο ‘commanded’ for MT אָמַר ‘said’). Uses locked עָשָׂה (H6213) and H3068. Contains 1× H3068 (יְהוָה, 3rd of 9× in ch. 11)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JOS-11-P1",
+      "is_poetry": false,
+      "analytical": "And Joshua turned-back at that time and captured Hazor, and its king he struck with the sword; for Hazor formerly—it [was the] head of all these kingdoms.",
+      "literary": "At that time Joshua doubled back, seized Hazor, and struck down its king with the sword—for in earlier times Hazor stood as the head of all those kingdoms.",
+      "dynamic": "At that same time, Joshua turned back, captured Hazor, and killed its king with the sword, because Hazor had formerly been the leading city of all those kingdoms.",
+      "exegetical_note": "WLC opens the third Masoretic paragraph break of Joshua 11. CRITICAL OSHB OVERRIDE: Token #16 רֹאשׁ is common noun ‘head / chief city’ (H7218; Swete LXX ἄρχουσα ‘ruler’), strictly overriding corrupted automated gloss ‘Rôsh’! Historical note: Tel Hazor in the Huleh Valley was indeed the preeminent Late Bronze Age Canaanite city-state (~200 acres, roughly ten times the size of Jerusalem or Megiddo, prominent in both the Mari and Amarna diplomatic archives), explaining why it alone among the northern tell cities was put to the torch (vv. 11, 13). Uses locked מֶלֶךְ (H4428) and מַמְלָכָה (H4467, ‘kingdoms’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JOS-11-P1",
+      "is_poetry": false,
+      "analytical": "And they struck every living-being that [was] in it by [the] mouth [edge] of [the] sword, devoting-[them]-to-destruction; there was not left any breath [thing that breathed]; and Hazor he burned with fire.",
+      "literary": "Every living person inside they put to the sword, devoting them to destruction until not a thing with breath remained; and Hazor itself he put to the fire.",
+      "dynamic": "They put every person inside to the sword, completely destroying them until nothing that breathed was left alive, and Joshua burned Hazor to the ground.",
+      "exegetical_note": "Unites three locked conquest terms in solemn succession: כָּל־הַנֶּפֶשׁ (locked נֶפֶשׁ H5315, ‘every living being/person’), adverbial Hiphil infinitive absolute הַחֲרֵם (locked חָרַם H2763, ‘devoting to destruction’), and כָּל־נְשָׁמָה (locked נְשָׁמָה H5397, ‘anything that breathed,’ echoing Deut 20:16 and Josh 10:40). Notice the burning of Hazor aligns with the massive Late Bronze conflagration layer uncovered at Tel Hazor (Swete LXX pluralizes the final verb to ἐνέπρησαν ‘they burned’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JOS-11-P1",
+      "is_poetry": false,
+      "analytical": "And all [the] cities of these kings, and all their kings, Joshua captured, and he struck them by [the] mouth [edge] of [the] sword—he devoted them to destruction, just-as Moses [the] servant of YHWH had commanded.",
+      "literary": "Every city belonging to those kings, along with the kings themselves, Joshua seized and put to the sword, devoting them to destruction—precisely as Moses, Yahweh’s servant, had commanded.",
+      "dynamic": "Joshua captured all the towns of those kings along with their kings, put them to the sword, and completely destroyed them, just as Yahweh’s servant Moses had ordered.",
+      "exegetical_note": "Anchors the northern conquest directly in Torah compliance: כַּאֲשֶׁר צִוָּה מֹשֶׁה עֶבֶד יְהוָה (‘just as Moses the servant of Yahweh had commanded,’ Deut 7:2; 20:16–17). Uses locked מֶלֶךְ (H4428, 2×), חָרַם (H2763, ‘devoted to destruction’), עֶבֶד (H5650, ‘servant’), and H3068. Contains 1× H3068 (יְהוָה, 4th of 9× in ch. 11)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JOS-11-P1",
+      "is_poetry": false,
+      "analytical": "Only all the cities standing upon their mounds [tells] Israel did not burn, except Hazor alone—[that] Joshua burned.",
+      "literary": "As for the cities rising upon their mounds, Israel burned none of them—Hazor alone excepted, which Joshua put to the torch.",
+      "dynamic": "However, Israel did not burn any of the cities built on their mounds, except Hazor—that was the only city Joshua burned.",
+      "exegetical_note": "Crucial historical and archaeological clarification: הֶעָרִים הָעֹמְדוֹת עַל־תִּלָּם (‘the cities standing upon their tells/mounds,’ תֵּל H8510, the ancient Near Eastern layered settlement mound; Swete LXX τὰς κεχωματισμένας ‘built on embankments/mounds’) were deliberately preserved intact for Israelite habitation in accordance with Deut 6:10–11 (‘great and good cities that you did not build’)! Across the entire book of Joshua, ONLY three cities are explicitly burned: Jericho (6:24), Ai (8:28), and Hazor alone in the north (11:11, 13). Note Swete LXX reads ἐνέπρησεν Ἰσραήλ (‘Israel burned’) instead of MT שָׂרַף יְהוֹשֻׁעַ (‘Joshua burned’). Strictly overrides automated OSHB gloss ‘forasmuch as’ on עַל (H5921)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JOS-11-P1",
+      "is_poetry": false,
+      "analytical": "And all [the] spoil of these cities and the livestock [the] sons of Israel took-as-plunder for themselves; only all the humankind [people] they struck by [the] mouth [edge] of [the] sword until destroying them—they did not leave any breath [thing that breathed].",
+      "literary": "The sons of Israel claimed all the plunder and livestock of those cities for themselves; only every human being they put to the sword until they were obliterated, leaving nothing that drew breath.",
+      "dynamic": "The Israelites took all the plunder and livestock from those towns for themselves, though they put all the people to the sword until they were wiped out, leaving no one breathing.",
+      "exegetical_note": "Distinguishes property from population just as at Ai (8:2, 27; cf. Deut 20:14): whereas Jericho alone had been consecrated wholly as firstfruits to Yahweh’s treasury (6:17–19), here Israel plunders the material spoil (שָׁלָל H7998) and livestock (בְּהֵמָה H929; note Swete LXX omits ‘and the livestock’). Uses locked אָדָם (H120, כָּל־הָאָדָם ‘every human being / all the people’) and locked נְשָׁמָה (H5397, כָּל־נְשָׁמָה ‘anything that breathed’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JOS-11-P1",
+      "is_poetry": false,
+      "analytical": "Just-as YHWH had commanded Moses his servant, so Moses had commanded Joshua, and so Joshua did; he did not turn-aside a word [thing] from all that YHWH had commanded Moses.",
+      "literary": "Whatever Yahweh had commanded Moses his servant, Moses in turn charged Joshua, and Joshua carried it out; not a single word did he omit of everything Yahweh had commanded Moses.",
+      "dynamic": "Just as Yahweh had commanded his servant Moses, Moses had instructed Joshua, and Joshua carried it all out. He did not leave a single detail undone from everything Yahweh had commanded Moses.",
+      "exegetical_note": "Climactic chain of unbroken covenant fidelity linking Part I of Joshua back to Joshua’s inaugural commissioning (1:7–8): Yahweh → Moses his servant → Joshua, sealed by לֹא־הֵסִיר דָּבָר (‘he did not turn aside / omit a single word,’ Hiphil סוּר H5493 + locked דָּבָר H1697). Note Swete LXX closes with ὧν συνέταξεν αὐτῷ Μωυσῆς (‘of all that Moses commanded him’) instead of MT אֲשֶׁר־צִוָּה יְהוָה אֶת־מֹשֶׁה (‘which Yahweh commanded Moses’). Strictly overrides automated OSHB gloss ‘forasmuch as’ on כֵּן and וְכֵן (H3651). Uses locked עֶבֶד (H5650), עָשָׂה (H6213), and H3068. DOUBLE DIVINE NAME: Contains 2× H3068 (יְהוָה, 5th–6th of 9× in ch. 11)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JOS-11-P2",
+      "is_poetry": false,
+      "analytical": "So Joshua took all this land: the hill-country, and all the Negeb, and all [the] land of Goshen, and the lowland [Shephelah], and the Arabah, and [the] hill-country of Israel and its lowland,",
+      "literary": "In this way Joshua seized that entire land: the hill country, the whole Negeb, the entire land of Goshen, the lowland, the Arabah, and Israel’s hill country with its lowland—",
+      "dynamic": "So Joshua took possession of that entire land: the southern hill country, the whole Negeb, the entire district of Goshen, the western foothills, the Jordan Valley, and the hill country of Israel along with its foothills—",
+      "exegetical_note": "Opens the panoramic conquest summary (vv. 16–23) surveying the land’s topographical belts from south to north: Judah’s hill country, the Negeb, southern Judean Goshen (אֶרֶץ הַגֹּשֶׁן, matching 10:41—NOT Egyptian Goshen!), the Shephelah, the Arabah (Jordan Rift), and the central/northern ‘hill country of Israel and its lowland.’ Morphological note: Token #22 וּשְׁפֵלָתֹה (‘and its lowland’) preserves the archaic 3ms pronominal suffix spelling -ōh with heh (instead of standard vav -ô). Notice Swete LXX transliterates הַנֶּגֶב as Ἄδεβ and renders הָעֲרָבָה as τὴν πρὸς δυσμαῖς (‘that toward the west’). Uses locked אֶרֶץ (H776, 2×)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JOS-11-P2",
+      "is_poetry": false,
+      "analytical": "from the Mount Halak [lit. smooth mountain] that goes-up [toward] Seir, even to Baal-gad in [the] Valley of Lebanon below Mount Hermon; and all their kings he captured, and he struck them and put-them-to-death.",
+      "literary": "stretching from Mount Halak, ascending toward Seir, up to Baal-gad in Lebanon’s valley at the base of Mount Hermon. All their kings he seized, struck down, and executed.",
+      "dynamic": "stretching from Mount Halak, climbing toward Seir in the south, all the way to Baal-gad in the Valley of Lebanon at the foot of Mount Hermon in the north. He captured all their kings, defeated them, and put them to death.",
+      "exegetical_note": "Defines the complete south-to-north axis of conquered Canaan: from הָהָר הֶחָלָק (‘Mount Halak,’ lit. ‘the smooth/bare mountain,’ Jebel Halaq in the southern Negeb rising toward Edomite Seir; strictly overriding automated OSHB gloss ‘flattery’ on H2510; Swete LXX ὄρους Ἁχέλ) to בַּעַל גָּד (‘Baal-gad’ in the Biqa Valley of Lebanon beneath Mount Hermon; cf. 12:7; 13:5). Uses locked מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JOS-11-P2",
+      "is_poetry": false,
+      "analytical": "Many days Joshua made war with all these kings.",
+      "literary": "For many days Joshua carried on war against all those kings.",
+      "dynamic": "Joshua fought against all those kings over a long span of time.",
+      "exegetical_note": "Vital chronological realism: although chs. 10–11 narrate the southern and northern campaigns with brisk literary compression, the narrator explicitly notes that the conquest spanned יָמִים רַבִּים (‘many days / a long time,’ strictly overriding automated OSHB gloss ‘chief’ on רַבִּים H7227; comparing Caleb’s chronological markers in 14:7, 10 indicates roughly five to seven years of campaigning!). Uses locked עָשָׂה (H6213) and מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JOS-11-P2",
+      "is_poetry": false,
+      "analytical": "There was not a city that made-peace with [the] sons of Israel except the Hivite, [the] inhabitants of Gibeon; the whole [all] they took in battle.",
+      "literary": "Not one city entered into peace with the sons of Israel except the Hivites of Gibeon; all the rest were taken in battle.",
+      "dynamic": "Not a single city made peace with the Israelites except the Hivites living in Gibeon; Israel took every other city in battle.",
+      "exegetical_note": "Retrospectively spotlights Gibeon (ch. 9) as the sole Canaanite community to negotiate peace (Hiphil הִשְׁלִימָה, שָׁלֵם H7999), setting up the theological explanation of Canaanite resistance in v. 20. MAJOR SWETE LXX VARIANT: Swete LXX omits the entire Gibeon exception and reads simply οὐκ ἦν πόλις ἣν οὐκ ἔλαβεν Ἰσραήλ (‘There was no city that Israel did not take’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JOS-11-P2",
+      "is_poetry": false,
+      "analytical": "For from YHWH it was to strengthen [harden] their heart to meet [in] battle with Israel, in-order-to devote-them-to-destruction, so-that there might not be favor [mercy] to them, but in-order-to destroy them, just-as YHWH had commanded Moses.",
+      "literary": "For this came from Yahweh—to stiffen their hearts so they would march out to meet Israel in battle, only to be devoted to destruction without mercy and wiped out, precisely as Yahweh had commanded Moses.",
+      "dynamic": "For Yahweh himself hardened their hearts to fight against Israel, so that he might completely destroy them without showing mercy, wiping them out just as Yahweh had directed Moses.",
+      "exegetical_note": "Echoes the Pentateuch’s judicial-hardening theology (Pharaoh in Exod 4:21; 7:3; 9:12; Sihon in Deut 2:30): Piel infinitive לְחַזֵּק אֶת־לִבָּם (‘to strengthen/harden their heart,’ חָזַק H2388; Swete LXX κατισχῦσαι αὐτῶν τὴν καρδίαν) attributes the Canaanite kings’ stubborn refusal to sue for peace (unlike Gibeon, v. 19) to Yahweh’s sovereign judicial decree bringing their long-foretold iniquity to judgment (Gen 15:16; Deut 9:4–5). Rare noun תְּחִנָּה (‘favor / mercy / plea for grace,’ H8467; Swete LXX ἔλεος) pairs with locked חָרַם (H2763, ‘devote to destruction’) and H3068. DOUBLE DIVINE NAME: Contains 2× H3068 (יְהוָה, 7th–8th of 9× in ch. 11)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JOS-11-P2",
+      "is_poetry": false,
+      "analytical": "And Joshua came at that time and cut-off the Anakim from the hill-country—from Hebron, from Debir, from Anab, and from all [the] hill-country of Judah, and from all [the] hill-country of Israel; with their cities Joshua devoted them to destruction.",
+      "literary": "At that time Joshua came and cut off the Anakim from the highlands—from Hebron, Debir, and Anab, and throughout all the hill country of Judah and Israel. Together with their cities, Joshua devoted them to destruction.",
+      "dynamic": "During that time Joshua also moved against the Anakim and wiped them out from the hill country—from Hebron, Debir, Anab, and all the hills of Judah and Israel. Joshua completely destroyed them along with their towns.",
+      "exegetical_note": "WLC opens the fourth and final Masoretic paragraph break of Joshua 11, resolving the Pentateuch’s greatest trauma: the terrifying giant-statured Anakim (הָעֲנָקִים H6062, strictly overriding automated OSHB etymological gloss ‘neck; long-necked’), whose fearsome reputation had paralyzed Israel’s previous generation at Kadesh-barnea (Num 13:22, 28, 33; Deut 1:28; 9:2)! Note the narrator’s retrospective geographical naming of both ‘hill country of Judah’ and ‘hill country of Israel’ (Swete LXX reverses the order and reads ἐκ παντὸς γένους Ἰσραήλ ‘from every race of Israel’). Compare Caleb’s later individual consolidation of Hebron in 14:12–15; 15:13–14. Uses locked כָּרַת (H3772, ‘cut off’) and חָרַם (H2763, ‘devoted to destruction’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JOS-11-P2",
+      "is_poetry": false,
+      "analytical": "There were not left Anakim in [the] land of [the] sons of Israel; only in Gaza, in Gath, and in Ashdod did they remain.",
+      "literary": "Not a single Anakite remained in the land of the sons of Israel; only in Gaza, Gath, and Ashdod did any survive.",
+      "dynamic": "No Anakim remained anywhere in the territory of the Israelites; a remnant survived only in Gaza, Gath, and Ashdod.",
+      "exegetical_note": "Crucial canonical foreshadowing: the surviving Anakim pockets in the Philistine coastal plain—Gaza, Gath (strictly overriding automated OSHB etymological gloss ‘wine-press’ on proper toponym גַּת H1661!), and Ashdod—directly anticipate the Philistine giant Goliath of Gath and his giant kin in 1 Sam 17:4 and 2 Sam 21:15–22! MAJOR SWETE LXX VARIANT: Swete LXX omits Gath entirely, listing only Gaza and Ashdod (ἐν Γάζῃ καὶ ἐν Ἀσελδώ). Uses locked אֶרֶץ (H776)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JOS-11-P2",
+      "is_poetry": false,
+      "analytical": "So Joshua took all the land, according-to all that YHWH had spoken to Moses, and Joshua gave it as an inheritance to Israel according-to their divisions by their tribes; and the land was-quiet [had rest] from war.",
+      "literary": "Thus Joshua took possession of the entire land, in accord with all that Yahweh had spoken to Moses, and he granted it to Israel as an inheritance distributed by their tribes. Then the land grew quiet from war.",
+      "dynamic": "Thus Joshua captured the entire land, just as Yahweh had promised Moses, and he gave it to Israel as their inheritance, divided among their tribes. And at last the land rested from war.",
+      "exegetical_note": "Majestic conclusion to Part I of Joshua (chs. 1–11, the conquest of Canaan), serving simultaneously as a literary bridge into Part II (chs. 13–21, tribal allotment of the land—explicitly clarifying in 13:1–7 that much local consolidation still remained!). Unites locked אֶרֶץ (H776, 2×), נַחֲלָה (H5159, ‘inheritance’), שֵׁבֶט (H7626, ‘tribes,’ strictly overriding automated OSHB gloss ‘rod; staff; club’), and H3068. Closes with the tranquil covenant refrain וְהָאָרֶץ שָׁקְטָה מִמִּלְחָמָה (‘and the land was quiet / had rest from war,’ שָׁקַט H8252; Swete LXX κατέπαυσεν πολεμουμένη), echoed in 14:15 and repeatedly throughout the Book of Judges (Jdg 3:11, 30; 5:31; 8:28). Contains 1× H3068 (יְהוָה, 9th of 9× in ch. 11)."
+    }
+  ]
+}

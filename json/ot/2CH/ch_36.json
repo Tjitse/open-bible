@@ -1,0 +1,236 @@
+{
+  "book_code": "2CH",
+  "book_name": "2 Chronicles",
+  "chapter": 36,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2CH-36-P1",
+      "title": "The Reigns of Jehoahaz, Jehoiakim, and Jehoiachin",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "2CH-36-P2",
+      "title": "Zedekiah’s Rebellion, the Fall of Jerusalem, and the Seventy-Year Exile",
+      "start_verse": 11,
+      "end_verse": 21
+    },
+    {
+      "id": "2CH-36-P3",
+      "title": "The Edict of Cyrus King of Persia",
+      "start_verse": 22,
+      "end_verse": 23
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2CH-36-P1",
+      "is_poetry": false,
+      "analytical": "Then [the] people of the land took Jehoahaz son of Josiah and made him king in-place-of his father in Jerusalem.",
+      "literary": "The people of the land took Jehoahaz the son of Josiah and made him king in his father’s place in Jerusalem.",
+      "dynamic": "Then the people of the land took Josiah’s son Jehoahaz and made him king in Jerusalem in place of his father.",
+      "exegetical_note": "Masoretic paragraph start (1st of 7 in ch. 36: vv. 1, 5, 9, 11, 20, 22, 23). Chapter 36 overview: 23 prose verses (366 Hebrew words), 16 occurrences of the Tetragrammaton (H3068: vv. 5, 7, 9, 10, 12 [2×], 13, 14, 15, 16, 18, 21, 22 [2×], 23 [2×]), 10 occurrences of Elohim (H430: vv. 5, 12, 13 [2×], 15, 16, 18, 19, 23 [2×]), zero occurrences of H3069, H3050, or H136, 1 Masoretic Ketiv/Qere verse (v. 17), and full 23/23 alignment in Swete’s Septuagint (2 Paralipomena 36, Codex Vaticanus, which adds bracketed Kings-harmonizing blocks at 36:2 [1]–[3], 36:4 [1], and 36:5 [1]–[4]). Parallels 2 Kgs 23:30b (609 BCE). The ‘people of the land’ (עַם־הָאָרֶץ, the influential landed Judean citizenry) installed the younger son Jehoahaz (יְהוֹאָחָז H3059, shortened to Joahaz יוֹאָחָז in vv. 2 and 4; also called Shallum in 1 Chr 3:15; Jer 22:11) ahead of his older brother Eliakim. Swete harmonizes toward 2 Kgs 23:30 by adding καὶ ἔχρισαν αὐτὸν (‘and anointed him’) and omitting ‘in Jerusalem.’"
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2CH-36-P1",
+      "is_poetry": false,
+      "analytical": "[A] son of twenty and three years [was] Joahaz at his becoming-king, and three months he reigned in Jerusalem.",
+      "literary": "Jehoahaz was twenty-three years old when he began to reign, and he reigned three months in Jerusalem.",
+      "dynamic": "Jehoahaz was twenty-three years old when he became king, and he reigned in Jerusalem for three months.",
+      "exegetical_note": "Parallels 2 Kgs 23:31a. Uses the contracted theophoric spelling יוֹאָחָז (‘Joahaz,’ H3099; compare full יְהוֹאָחָז in v. 1). Major Septuagint textual note: immediately after v. 2, Swete’s Septuagint (Codex Vaticanus) inserts three bracketed expansion verses (36:2 [1]–[3]) harmonized from 2 Kgs 23:31b–33a—recording his mother Hamutal (Ἀβειτὰλ) daughter of Jeremiah of Libnah ([1]), the Deuteronomistic verdict that he did evil in the sight of the Lord like all his fathers ([2]), and Pharaoh Neco placing him in bonds at Riblah (Δαβλαθὰ) in the land of Hamath to keep him from reigning in Jerusalem ([3]). MT Chronicles omits these details, moving briskly through Judah’s final four kings."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2CH-36-P1",
+      "is_poetry": false,
+      "analytical": "And [the] king of Egypt deposed him in Jerusalem, and fined the land a hundred talents of silver and a talent of gold.",
+      "literary": "Then the king of Egypt deposed him in Jerusalem and laid on the land a tribute of a hundred talents of silver and a talent of gold.",
+      "dynamic": "The king of Egypt deposed him in Jerusalem and imposed a tribute on the land of a hundred talents of silver and a talent of gold.",
+      "exegetical_note": "Parallels 2 Kgs 23:33b. Hiphil וַיְסִירֵהוּ (סוּר H5493, ‘removed/deposed him’) reads ‘in Jerusalem’ (בִּירוּשָׁלִָם, i.e., removed him from the throne in Jerusalem; Swete harmonizes with v. 4 by rendering μετήγαγεν αὐτὸν ὁ βασιλεὺς εἰς Αἴγυπτον ‘led him away to Egypt’). Verb וַיַּעֲנֹשׁ (עָנַשׁ H6064, ‘fined / levied an indemnity upon’) exacts roughly 3.4 metric tons (7,500 pounds) of silver and 34 kilograms (75 pounds) of gold (כִּכָּר H3603, ‘talent’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2CH-36-P1",
+      "is_poetry": false,
+      "analytical": "And [the] king of Egypt made Eliakim his brother king over Judah and Jerusalem, and turned [changed] his name [to] Jehoiakim; and Joahaz his brother Neco took and brought him to Egypt.",
+      "literary": "And the king of Egypt made Eliakim his brother king over Judah and Jerusalem, and changed his name to Jehoiakim. But Neco took Jehoahaz his brother and carried him to Egypt.",
+      "dynamic": "The king of Egypt installed Eliakim, Jehoahaz’s brother, as king over Judah and Jerusalem, and changed his name to Jehoiakim. Meanwhile, Neco took his brother Jehoahaz and carried him off to Egypt.",
+      "exegetical_note": "Parallels 2 Kgs 23:34. Renaming a vassal king (Hiphil וַיַּסֵּב, סָבַב H5437, lit. ‘turned about his name’) asserted imperial suzerainty, here shifting the generic prefix of Eliakim (‘God raises up,’ H471) to the covenant prefix of Jehoiakim (‘Yahweh raises up,’ H3079). Notice the directional he on מִצְרָיְמָה (‘to Egypt’). Major Septuagint textual note: Swete’s Septuagint expands the close of v. 4 with καὶ ἀπέθανεν ἐκεῖ (‘and he died there’) and then appends a bracketed expansion verse (36:4 [1]) harmonized from 2 Kgs 23:35, narrating how Jehoiakim paid the silver and gold to Pharaoh by taxing the land and exacting assessed amounts from the people of the land."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2CH-36-P1",
+      "is_poetry": false,
+      "analytical": "[A] son of twenty and five years [was] Jehoiakim at his becoming-king, and eleven years he reigned in Jerusalem; and he did the evil in [the] eyes of YHWH his God.",
+      "literary": "Jehoiakim was twenty-five years old when he began to reign, and he reigned eleven years in Jerusalem. He did what was evil in the eyes of Yahweh his God.",
+      "dynamic": "Jehoiakim was twenty-five years old when he became king, and he reigned in Jerusalem for eleven years. He did what was evil in the sight of Yahweh his God.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 7 in ch. 36). Contains H3068 #1 of 16 (יְהוָה) and H430 #1 of 10 (אֱלֹהָיו ‘his God’). Parallels 2 Kgs 23:36–37 (609–598 BCE). Major Septuagint textual note: Swete’s Septuagint expands v. 5 with Jehoiakim’s mother (Ζεχωρὰ daughter of Neriah of Ramah, compare Zebudah daughter of Pedaiah of Rumah in 2 Kgs 23:36) and then inserts four bracketed expansion verses (36:5 [1]–[4]) harmonized from 2 Kgs 24:1–4—recounting Nebuchadnezzar’s invasion and Jehoiakim’s three-year vassalage and rebellion ([1]), the Lord unleashing Chaldeans and raiding bands of Syrians, Moabites, Ammonites, and Samaria according to the prophets ([2]), the Lord’s wrath against Judah because of Manasseh’s sins ([3]), and innocent blood filling Jerusalem ([4], which Swete uniquely attributes to Jehoiakim himself, ᾧ ἐξέχεεν Ἰωακείμ, and ends unexpectedly with καὶ οὐκ ἠθέλησεν Κύριος ἐξολεθρεῦσαι αὐτούς, ‘and the Lord did not wish to destroy them,’ diverging from 2 Kgs 24:4 ‘was unwilling to forgive’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2CH-36-P1",
+      "is_poetry": false,
+      "analytical": "Against him Nebuchadnezzar king of Babylon came-up, and bound him in bronze-fetters to lead him to Babylon.",
+      "literary": "Against him came up Nebuchadnezzar king of Babylon and bound him in chains of bronze to take him to Babylon.",
+      "dynamic": "King Nebuchadnezzar of Babylon marched against him and bound him in bronze chains to take him away to Babylon.",
+      "exegetical_note": "Fronted עָלָיו (‘against him’) underscores direct retribution on Jehoiakim. Nebuchadnezzar II (נְבוּכַדְנֶאצַּר H5019, Akkadian Nabû-kudurri-uṣur, reigned 605–562 BCE) bound him בַּנְחֻשְׁתַּיִם (‘in bronze fetters,’ dual of נְחֹשֶׁת H5178, echoing Manasseh’s capture in 33:11). Crucially, MT employs a Hiphil infinitive of purpose לְהֹלִיכוֹ בָּבֶלָה (‘in order to carry him to Babylon,’ יָלַךְ H3212), stating Nebuchadnezzar’s intention without asserting that Jehoiakim arrived alive—leaving room for his death prior to deportation (compare 2 Kgs 24:6; Jer 22:18–19; 36:30). Swete converts the infinitive into a completed finite action: καὶ ἀπήγαγεν αὐτὸν εἰς Βαβυλῶνα (‘and led him away to Babylon’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2CH-36-P1",
+      "is_poetry": false,
+      "analytical": "And some of [the] vessels of [the] house of YHWH Nebuchadnezzar brought to Babylon, and put them in his temple [palace] in Babylon.",
+      "literary": "Nebuchadnezzar also carried part of the vessels of the house of Yahweh to Babylon and put them in his palace in Babylon.",
+      "dynamic": "Nebuchadnezzar also carried off some of the sacred vessels from the temple of Yahweh to Babylon and placed them in his temple there.",
+      "exegetical_note": "Contains H3068 #2 of 16 (יְהוָה). Partitive וּמִכְּלֵי (‘and some of the vessels,’ כְּלִי H3627; Swete μέρος τῶν σκευῶν) initiates the Chronicler’s three-stage inventory of the sacred temple vessels removed to Babylon (here in 605/598 BCE, again in v. 10 in 597 BCE, and completely in v. 18 in 586 BCE—setting up their dramatic return under Cyrus in Ezra 1:7–11; compare Dan 1:2). Noun בְּהֵיכָלוֹ (הֵיכָל H1964, Swete ἐν τῷ ναῷ αὐτοῦ) can denote either Nebuchadnezzar’s royal ‘palace’ or his chief ‘temple’ (the Esagila sanctuary of Marduk in Babylon; compare Dan 1:2 ‘the house of his god’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2CH-36-P1",
+      "is_poetry": false,
+      "analytical": "Now [the] rest of [the] acts of Jehoiakim, and his abominations which he did, and what was found against him—behold, they [are] written upon [the] book of [the] kings of Israel and Judah; and Jehoiachin his son reigned in-place-of him.",
+      "literary": "Now the rest of the acts of Jehoiakim, the abominations that he did, and what was found against him—indeed, they are written in the Book of the Kings of Israel and Judah. And Jehoiachin his son reigned in his place.",
+      "dynamic": "As for the rest of the events of Jehoiakim’s reign, the detestable practices he committed, and all the charges found against him—they are recorded in the Book of the Kings of Israel and Judah. Then his son Jehoiachin succeeded him as king.",
+      "exegetical_note": "Parallels 2 Kgs 24:5–6, adding ‘his abominations’ (תֹעֲבֹתָיו H8441) and ‘what was found against him’ (הַנִּמְצָא עָלָיו, Niphal participle of מָצָא H4672, denoting incriminating offenses or guilt; omitted by Swete). Notably, MT Chronicles omits any burial notice for Jehoiakim (harmonizing with Jer 22:18–19), whereas Swete’s Septuagint inserts a death-and-burial expansion: καὶ ἐκοιμήθη Ἰωακεὶμ μετὰ τῶν πατέρων αὐτοῦ, καὶ ἐτάφη ἐν γανοζαὴ μετὰ τῶν πατέρων αὐτοῦ (‘and Jehoiakim slept with his fathers and was buried in Ganozae’—transliterating Hebrew גַּן עֻזָּא, ‘the garden of Uzza,’ burial site of Manasseh and Amon in 2 Kgs 21:18, 26). Swete spells Jehoiachin as Ἰεχονίας (‘Jeconiah’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2CH-36-P1",
+      "is_poetry": false,
+      "analytical": "[A] son of eight years [was] Jehoiachin at his becoming-king, and three months and ten days he reigned in Jerusalem; and he did the evil in [the] eyes of YHWH.",
+      "literary": "Jehoiachin was eight years old when he became king, and he reigned three months and ten days in Jerusalem. He did what was evil in the eyes of Yahweh.",
+      "dynamic": "Jehoiachin was eight years old when he became king, and he reigned in Jerusalem for three months and ten days. He did what was evil in the sight of Yahweh.",
+      "exegetical_note": "Masoretic paragraph start (3rd of 7 in ch. 36). Contains H3068 #3 of 16 (יְהוָה). Well-known numerical crux: both the Masoretic Text and Swete’s Septuagint (Ὀκτὼ ἐτῶν) here state that Jehoiachin (יְהוֹיָכִין H3078) was ‘eight years old’ (שְׁמוֹנֶה שָׁנִים) at accession, whereas parallel 2 Kgs 24:8 gives ‘eighteen years old’ (שְׁמֹנֶה עֶשְׂרֵה שָׁנָה—historically supported by 2 Kgs 24:15 mentioning Jehoiachin’s wives and by Babylonian ration tablets listing his five sons by 592 BCE). The discrepancy reflects an early scribal loss of the word ‘ten’ (עֶשְׂרֵה) before Chronicles’ transmission; the main translation renders the Masoretic Text faithfully as ‘eight.’ Chronicles also supplies the exact reign length ‘three months and ten days’ (Dec 598 – Mar 597 BCE, versus rounded ‘three months’ in 2 Kgs 24:8)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2CH-36-P1",
+      "is_poetry": false,
+      "analytical": "And at [the] turn of the year King Nebuchadnezzar sent and brought him to Babylon, with [the] precious vessels of [the] house of YHWH, and made Zedekiah his brother king over Judah and Jerusalem.",
+      "literary": "In the spring of the year King Nebuchadnezzar sent and brought him to Babylon, with the precious vessels of the house of Yahweh, and made his brother Zedekiah king over Judah and Jerusalem.",
+      "dynamic": "In the spring, King Nebuchadnezzar sent for him and had him brought to Babylon along with the treasured vessels from the temple of Yahweh. Then he appointed Jehoiachin’s relative Zedekiah as king over Judah and Jerusalem.",
+      "exegetical_note": "Contains H3068 #4 of 16 (יְהוָה). Temporal idiom לִתְשׁוּבַת הַשָּׁנָה (‘at the turn/return of the year,’ תְּשׁוּבָה H8666; Swete ἐπιστρέφοντος τοῦ ἐνιαυτοῦ) denotes springtime—the opening of the military campaigning season (March 597 BCE, corroborated by the Babylonian Chronicle, which dates Jerusalem’s surrender to 2 Adar = March 16, 597 BCE). Construct phrase כְּלֵי חֶמְדַּת בֵּית־יְהוָה (‘vessels of desirability / precious vessels of the house of Yahweh,’ חֶמְדָּה H2532) marks the second Babylonian temple plunder. Hebrew אָחִיו (‘his brother,’ H251) is used in its broader Semitic sense of ‘kinsman/relative,’ since Zedekiah (Mattaniah) was actually Jehoiachin’s paternal uncle (Josiah’s son, 2 Kgs 24:17; explicitly clarified by Swete as ἀδελφὸν τοῦ πατρὸς αὐτοῦ ‘his father’s brother’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2CH-36-P2",
+      "is_poetry": false,
+      "analytical": "[A] son of twenty and one year[s] [was] Zedekiah at his becoming-king, and eleven years he reigned in Jerusalem.",
+      "literary": "Zedekiah was twenty-one years old when he began to reign, and he reigned eleven years in Jerusalem.",
+      "dynamic": "Zedekiah was twenty-one years old when he became king, and he reigned in Jerusalem for eleven years.",
+      "exegetical_note": "Masoretic paragraph start (4th of 7 in ch. 36). Parallels 2 Kgs 24:18 (597–586 BCE), introducing Judah’s final Davidic monarch before the exile. Zedekiah (צִדְקִיָּהוּ H6667, ‘Yahweh is my righteousness,’ Swete Σεδεκίας) was the throne name given to Josiah’s youngest son Mattaniah upon his installation by Nebuchadnezzar (2 Kgs 24:17)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2CH-36-P2",
+      "is_poetry": false,
+      "analytical": "And he did the evil in [the] eyes of YHWH his God; he did not humble-himself from before Jeremiah the prophet, [who spoke] from [the] mouth of YHWH.",
+      "literary": "He did what was evil in the eyes of Yahweh his God. He did not humble himself before Jeremiah the prophet, who spoke from the mouth of Yahweh.",
+      "dynamic": "He did what was evil in the sight of Yahweh his God, and he refused to humble himself before the prophet Jeremiah, who spoke directly from the mouth of Yahweh.",
+      "exegetical_note": "Contains H3068 #5 and #6 of 16 (יְהוָה) and H430 #2 of 10 (אֱלֹהָיו ‘his God’). Parallels 2 Kgs 24:19 while adding the Chronicler’s defining moral diagnosis: לֹא נִכְנַע (‘he did not humble himself,’ Niphal of כָּנַע H3665; Swete οὐκ ἐνετράπη)—directly contrasting Zedekiah’s obstinacy with Manasseh’s repentance (33:12) and Josiah’s contrition (34:27). Elliptical מִפִּי יְהוָה (‘from the mouth of Yahweh,’ compare 35:22; Jer 37–38) underscores that rejecting Jeremiah was rejecting Yahweh himself."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2CH-36-P2",
+      "is_poetry": false,
+      "analytical": "And also against King Nebuchadnezzar he rebelled, who had made him swear by God; and he stiffened his neck and hardened his heart from turning to YHWH, God of Israel.",
+      "literary": "He also rebelled against King Nebuchadnezzar, who had made him swear by God. He stiffened his neck and hardened his heart against turning to Yahweh, the God of Israel.",
+      "dynamic": "He also rebelled against King Nebuchadnezzar, who had made him swear an oath of loyalty in God’s name. He became stubborn and hardened his heart, refusing to return to Yahweh, the God of Israel.",
+      "exegetical_note": "Contains H3068 #7 of 16 (יְהוָה) and H430 #3 and #4 of 10 (בֵּאלֹהִים ‘by God’ and אֱלֹהֵי ‘God of Israel’). Expands 2 Kgs 24:20b by noting that Zedekiah’s political rebellion (מָרָד H4775) violated a solemn vassal oath sworn in God’s name (Hiphil הִשְׁבִּיעוֹ בֵּאלֹהִים, שָׁבַע H7650—precisely the sacrilegious oath-breaking condemned at length in Ezek 17:13–19). Paired Deuteronomic-prophetic idioms וַיֶּקֶשׁ אֶת־עָרְפּוֹ (‘stiffened his neck,’ Hiphil קָשָׁה H7185 + עֹרֶף H6203; compare 30:8; Jer 17:23) and וַיְאַמֵּץ אֶת־לְבָבוֹ (‘hardened his heart,’ Piel אָמַץ H553; compare Deut 2:30) portray willful refusal to repent (מִשּׁוּב, שׁוּב H7725)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2CH-36-P2",
+      "is_poetry": false,
+      "analytical": "Moreover, all [the] chiefs of the priests and the people acted exceedingly unfaithfully, according-to all [the] abominations of the nations; and they defiled [the] house of YHWH which he had consecrated in Jerusalem.",
+      "literary": "Moreover, all the leading priests and the people acted more and more unfaithfully, imitating all the abominations of the nations, and they defiled the house of Yahweh that he had consecrated in Jerusalem.",
+      "dynamic": "Furthermore, all the leaders of the priests and the people grew more and more unfaithful, copying all the detestable practices of the surrounding nations and defiling the temple of Yahweh that he had consecrated in Jerusalem.",
+      "exegetical_note": "Contains H3068 #8 of 16 (יְהוָה). Extends culpability beyond the throne to all the leading priests (שָׂרֵי הַכֹּהֲנִים; Swete expands to οἱ ἔνδοξοι Ἰούδα καὶ οἱ ἱερεῖς ‘the nobles of Judah and the priests’) and the entire populace, invoking the Chronicler’s signature sin vocabulary: הִרְבּוּ לִמְעָול־מַעַל (‘multiplied to act unfaithfully [with] unfaithfulness,’ Hiphil רָבָה H7235 + cognate Qal infinitive and noun of מָעַל H4603/H4604, denoting covenant treachery). Textual orthography note: the Westminster Leningrad Codex preserves the anomalous spelling לִמְעָול (retaining both qamets-hatuf and vav without a formal Ketiv/Qere note, whereas the BHS critical edition records a Ketiv/Qere normalizing the form to לִמְעֹל/לִמְעוֹל). Piel וַיְטַמְּאוּ (טָמֵא H2930, ‘defiled/polluted,’ compare Ezek 8) directly reverses Yahweh’s consecration (Hiphil הִקְדִּישׁ, קָדַשׁ H6942) of the Jerusalem sanctuary."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2CH-36-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH, God of their fathers, sent to them by [the] hand of his messengers, rising-early and sending, because he had-compassion upon his people and upon his dwelling-place.",
+      "literary": "Yet Yahweh, the God of their fathers, sent word to them again and again through his messengers, because he had compassion on his people and on his dwelling place.",
+      "dynamic": "Time and again, Yahweh, the God of their ancestors, sent warnings to them through his messengers, because he felt deep compassion for his people and for his dwelling place.",
+      "exegetical_note": "Contains H3068 #9 of 16 (יְהוָה) and H430 #5 of 10 (אֱלֹהֵי ‘God of their fathers’). The paired infinitives absolute הַשְׁכֵּם וְשָׁלוֹחַ (Hiphil שָׁכַם H7925 ‘rising early’ + Qal שָׁלַח H7971 ‘sending’; Swete ὀρθρίζων καὶ ἀποστέλλων) form a signature Jeremianic idiom expressing tireless, urgent persistence (compare Jer 7:25; 25:4; 26:5; 29:19; 35:15; 44:4). Verb חָמַל (H2550, ‘had compassion / spared’) explains Yahweh’s patience toward both ‘his people’ (עַמּוֹ) and ‘his dwelling place’ (מְעוֹנוֹ, מָעוֹן H4583, referring to the temple; Swete τοῦ ἁγιάσματος αὐτοῦ ‘his sanctuary’)—setting up a chilling contrast with Nebuchadnezzar’s pitiless ‘did not have compassion’ (לֹא חָמַל) in v. 17."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2CH-36-P2",
+      "is_poetry": false,
+      "analytical": "But they kept mocking the messengers of God, and despising his words, and scoffing at his prophets, until [the] wrath of YHWH rose-up against his people, until [there was] no remedy.",
+      "literary": "But they continually mocked the messengers of God, despised his words, and scoffed at his prophets, until the wrath of Yahweh rose up against his people beyond all healing.",
+      "dynamic": "Yet they mocked God’s messengers, despised his words, and ridiculed his prophets, until the wrath of Yahweh rose up against his people beyond any remedy.",
+      "exegetical_note": "Contains H3068 #10 of 16 (יְהוָה) and H430 #6 of 10 (הָאֱלֹהִים ‘God’). Periphrastic וַיִּהְיוּ plus three vivid participles depicts habitual, unrepentant scorn: hapax Hiphil participle מַלְעִבִים (לָעַב H3931, ‘mocking/jeering,’ Swete μυκτηρίζοντες ‘sneering’), Qal participle בוֹזִים (בָּזָה H959, ‘despising’), and rare Hithpalpel participle מִתַּעְתְּעִים (תָּעַע H8591, ‘scoffing/ridiculing,’ Swete ἐμπαίζοντες). The stark closing phrase עַד־לְאֵין מַרְפֵּא (‘until there was no healing/remedy,’ מַרְפֵּא H4832; Swete ἕως οὐκ ἦν ἴαμα) poignantly reverses the great covenant healing promise of 2 Chr 7:14 (‘and I will heal [רָפָא] their land’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2CH-36-P2",
+      "is_poetry": false,
+      "analytical": "Therefore he brought-up against them the king of [the] Chaldeans, and he slew their young-men with the sword in [the] house of their sanctuary, and had no compassion upon young-man or virgin, old-man or aged; all of [them] he gave into his hand.",
+      "literary": "So he brought up against them the king of the Chaldeans, who slew their young men with the sword in the house of their sanctuary and had no compassion upon young man or virgin, old man or aged; all of them he gave into his hand.",
+      "dynamic": "So God brought the king of the Chaldeans against them. He put their young men to the sword right inside their sanctuary, sparing neither young man nor young woman, neither the elderly nor the feeble. God handed all of them over to him.",
+      "exegetical_note": "Sole Masoretic Ketiv/Qere verse in ch. 36: Ketiv כשדיים (longer gentilic spelling) vs Qere כַּשְׂדִּים (‘Chaldeans,’ standard plural gentilic, H3778); the main text follows the Qere. Opens with Yahweh as sovereign subject of Hiphil וַיַּעַל (‘brought up,’ עָלָה H5927), shifts to the Chaldean king as subject of the massacre (note the grim reversal of חָמַל in v. 15: לֹא חָמַל ‘had no compassion’), and returns to God as sovereign subject of the closing clause הַכֹּל נָתַן בְּיָדוֹ (‘he gave all into his hand’). Adjective יָשֵׁשׁ (H3486, ‘very aged / feeble’) is a biblical hapax legomenon completing the total-population merism (young man/virgin, old/aged; compare Lam 2:21). Curiously, Swete’s Septuagint misreads בָּחוּר (‘young man’) as ‘Zedekiah’ (οὐκ ἐφείσατο τοῦ Σεδεκίου)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2CH-36-P2",
+      "is_poetry": false,
+      "analytical": "And all [the] vessels of [the] house of God, the great and the small, and [the] treasures of [the] house of YHWH, and [the] treasures of the king and his officials—all [of these] he brought [to] Babylon.",
+      "literary": "And all the vessels of the house of God, great and small, and the treasures of the house of Yahweh, and the treasures of the king and of his officials, all these he brought to Babylon.",
+      "dynamic": "He carried off to Babylon all the vessels from the temple of God, both large and small, along with the treasures of the temple of Yahweh and the treasuries of the king and his officials.",
+      "exegetical_note": "Contains H3068 #11 of 16 (יְהוָה) and H430 #7 of 10 (הָאֱלֹהִים ‘God’). Completes the Chronicler’s temple-vessel sequence begun in vv. 7 and 10. Whereas 2 Kgs 25:13–17 details the Babylonians breaking up the massive bronze pillars and Sea for scrap metal, Chronicles intentionally emphasizes that all the sacred vessels ‘great and small’ (הַגְּדֹלִים וְהַקְּטַנִּים) were transported whole to Babylon—preserving continuity for the vessels’ restoration in Ezra 1:7–11."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2CH-36-P2",
+      "is_poetry": false,
+      "analytical": "And they burned the house of God and tore-down [the] wall of Jerusalem, and all its palaces they burned with fire, and all its precious vessels [they gave] to destruction.",
+      "literary": "And they burned the house of God and broke down the wall of Jerusalem and burned all its palaces with fire and destroyed all its precious vessels.",
+      "dynamic": "They set fire to the temple of God, tore down the walls of Jerusalem, burned all its palaces to the ground, and destroyed everything of value in it.",
+      "exegetical_note": "Contains H430 #8 of 10 (בֵּית הָאֱלֹהִים ‘the house of God’; Swete τὸν οἶκον Κυρίου). Compresses the catastrophe of August 586 BCE (compare 2 Kgs 25:8–10; Jer 52:12–14) into four devastating clauses: burning the temple, demolishing Jerusalem’s fortifications (Piel וַיְנַתְּצוּ H5422), torching all its citadels/palaces (אַרְמְנוֹתֶיהָ, אַרְמוֹן H759; Swete τὰς βάρεις αὐτῆς ‘its fortified towers’), and utterly destroying every remaining treasured object (כְּלֵי מַחֲמַדֶּיהָ H3627 + H4261, governed by the elliptical Hiphil infinitive לְהַשְׁחִית ‘to destroy / unto destruction,’ שָׁחַת H7843)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2CH-36-P2",
+      "is_poetry": false,
+      "analytical": "And he carried-into-exile the remnant from the sword to Babylon; and they became servants to him and to his sons until [the] reigning of [the] kingdom of Persia,",
+      "literary": "He took into exile in Babylon those who had escaped from the sword, and they became servants to him and to his sons until the establishment of the kingdom of Persia,",
+      "dynamic": "Nebuchadnezzar carried into exile in Babylon the survivors who had escaped the sword, and they became servants to him and his descendants until the rise of the Persian Empire.",
+      "exegetical_note": "Masoretic paragraph start (5th of 7 in ch. 36). Apocopated Hiphil וַיֶּגֶל (גָּלָה H1540, ‘carried into exile’) transports הַשְּׁאֵרִית מִן־הַחֶרֶב (‘the remnant from the sword,’ H7611 + H2719) to Babylon, echoing Jeremiah’s prophecy that the nations would serve Nebuchadnezzar, his son, and his grandson (Jer 27:7). Late Biblical Hebrew מַלְכוּת פָּרָס (‘the kingdom of Persia,’ H4438 + H6539) anticipates Babylon’s fall to Cyrus in 539 BCE (note Swete reads ἕως βασιλείας Μήδων ‘until the kingdom of the Medes’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2CH-36-P2",
+      "is_poetry": false,
+      "analytical": "to fulfill [the] word of YHWH by [the] mouth of Jeremiah, until the land had enjoyed its sabbaths; all [the] days of its desolation it kept-sabbath, to fulfill seventy years.",
+      "literary": "to fulfill the word of Yahweh spoken by the mouth of Jeremiah, until the land had made up for its Sabbaths; throughout all the days of its desolation it kept Sabbath, until seventy years were fulfilled.",
+      "dynamic": "This fulfilled the word of Yahweh spoken through Jeremiah, until the land had enjoyed its Sabbath rests. Throughout all the years of its desolation, the land rested until the seventy years were completed.",
+      "exegetical_note": "Contains H3068 #12 of 16 (יְהוָה). Masterful theological synthesis fusing Jeremiah’s seventy-year exile oracle (Jer 25:11–12; 29:10) with the sabbatical-year covenant sanctions of Lev 26:34–35, 43. Verb רָצְתָה derives from רָצָה II (H7521, ‘paid off / made good / enjoyed’ its arrears of neglected sabbatical rests, שַׁבְּתוֹתֶיהָ H7676; Swete προσδέξασθαι). Rare Hophal infinitive construct הָשַּׁמָּה (שָׁמֵם H8074, ‘its being made desolate’) pairs with Qal שָׁבָתָה (שָׁבַת H7673, ‘it kept Sabbath / rested’) to cast the exile not merely as ruin, but as a restorative sabbatical pause preparing for rebirth. Notice the unusual plene Piel infinitive spelling לְמַלֹּאות (מָלֵא H4390, twice)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2CH-36-P3",
+      "is_poetry": false,
+      "analytical": "Now in [the] first year of Cyrus king of Persia, to complete [the] word of YHWH by [the] mouth of Jeremiah, YHWH stirred-up the spirit of Cyrus king of Persia, and he caused a proclamation to pass throughout all his kingdom, and also in writing, saying,",
+      "literary": "Now in the first year of Cyrus king of Persia, to bring to fulfillment the word of Yahweh spoken by the mouth of Jeremiah, Yahweh roused the spirit of Cyrus king of Persia, so that he issued a proclamation throughout all his kingdom and also set it in writing:",
+      "dynamic": "In the first year of King Cyrus of Persia, in order to fulfill the word of Yahweh spoken through Jeremiah, Yahweh stirred the spirit of King Cyrus of Persia to issue a proclamation throughout his entire realm and to put it in writing:",
+      "exegetical_note": "Masoretic paragraph start (6th of 7 in ch. 36). Contains H3068 #13 and #14 of 16 (יְהוָה). Nearly verbatim parallel to Ezra 1:1 (which reads מִפִּי יִרְמְיָה ‘from the mouth of Jeremiah’ vs Chronicles’ בְּפִי יִרְמְיָהוּ ‘by the mouth of Jeremiah’). Cyrus II (‘the Great,’ כּוֹרֶשׁ H3566, Old Persian Kūruš) conquered Babylon in October 539 BCE; his ‘first year’ over Babylon began in 538 BCE, matching the historical policy of temple restoration attested on the Cyrus Cylinder. Hiphil הֵעִיר (עוּר H5782, ‘roused/stirred up’) echoes Isaiah’s prophecies of Cyrus (Isa 41:2, 25; 45:1, 13; compare Jer 51:11), and idiomatic וַיַּעֲבֶר־קוֹל (lit. ‘caused a voice to pass’) denotes an empire-wide oral herald alongside an official written edict (בְּמִכְתָּב H4385). Note Swete drops the first mention of Cyrus (Ἔτους πρώτου βασιλέως Περσῶν) while retaining κύρου mid-verse."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2CH-36-P3",
+      "is_poetry": false,
+      "analytical": "“Thus says Cyrus king of Persia: All [the] kingdoms of the earth YHWH, God of the heavens, has given to me, and he has appointed upon me to build for him a house in Jerusalem, which [is] in Judah. Whoever [is] among you of all his people—[may] YHWH his God [be] with him, and let him go-up!”",
+      "literary": "“Thus says Cyrus king of Persia: All the kingdoms of the earth has Yahweh, the God of heaven, given to me, and he has charged me to build a house for him in Jerusalem, which is in Judah. Whoever among you is of all his people—may Yahweh his God be with him, and let him go up!”",
+      "dynamic": "“This is the decree of King Cyrus of Persia: Yahweh, the God of heaven, has given me all the kingdoms of the earth, and he has commissioned me to build a temple for him in Jerusalem in Judah. Anyone among you who belongs to his people—may Yahweh his God be with him, and let him go up!”",
+      "exegetical_note": "Masoretic paragraph start (7th of 7 in ch. 36). Contains H3068 #15 and #16 of 16 (יְהוָה) and H430 #9 and #10 of 10 (אֱלֹהֵי / אֱלֹהָיו). Virtually identical to Ezra 1:2–3a, yet deliberately ends mid-sentence on the jussive-force verb וְיָעַל (‘and let him go up!’ עָלָה H5927—the pilgrimage verb of ascent to Zion), making this verse the dramatic, open-ended climax of the entire Hebrew Bible (Tanakh). Cyrus adopts the Persian-era imperial title אֱלֹהֵי הַשָּׁמַיִם (‘the God of heaven,’ H430 + H8064) and acknowledges Yahweh’s sovereign commission (פָקַד עָלַי, H6485, ‘charged/appointed me’). Textual note: in the closing blessing, MT 2 Chr 36:23 reads the Tetragrammaton יְהוָה אֱלֹהָיו עִמּוֹ (‘[may] Yahweh his God [be] with him’), whereas parallel Ezra 1:3 reads jussive יְהִי אֱלֹהָיו עִמּוֹ (‘may his God be with him’); notably, Swete’s Septuagint here aligns with Ezra 1:3, rendering ἔσται ὁ θεός αὐτοῦ μετ᾽ αὐτοῦ, καὶ ἀναβήτω (‘his God will be with him, and let him go up’)."
+    }
+  ]
+}

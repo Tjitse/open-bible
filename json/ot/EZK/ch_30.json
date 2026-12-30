@@ -1,0 +1,269 @@
+{
+  "book_code": "EZK",
+  "book_name": "Ezekiel",
+  "chapter": 30,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EZK-30-P1",
+      "title": "The Day of Yahweh Against Egypt and Her Allies",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "EZK-30-P2",
+      "title": "Nebuchadnezzar’s Sword and the Dried Nile Streams",
+      "start_verse": 10,
+      "end_verse": 12
+    },
+    {
+      "id": "EZK-30-P3",
+      "title": "Judgment Upon Egypt’s Idols and Great Cities",
+      "start_verse": 13,
+      "end_verse": 19
+    },
+    {
+      "id": "EZK-30-P4",
+      "title": "The Broken Arms of Pharaoh",
+      "start_verse": 20,
+      "end_verse": 26
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EZK-30-P1",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to me, saying:",
+      "literary": "And the word of Yahweh came to me, saying:",
+      "dynamic": "Then the word of Yahweh came to me:",
+      "exegetical_note": "Introduces an undated compilation of four crisp judgment oracles against Egypt and her African-Mediterranean allies (vv. 1–19), bridging the dated oracles of 29:17 and 30:20. Standard prophetic reception formula with H3068 (Swete LXX Καὶ ἐγένετο λόγος Κυρίου πρὸς μὲ λέγων)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EZK-30-P1",
+      "is_poetry": false,
+      "analytical": "“Son of man, prophesy and say, ‘Thus says Lord YHWH: Wail, “Alas for the day!”",
+      "literary": "“Son of man, prophesy and say, ‘Thus says the Lord Yahweh: Howl, “Alas, the day!”",
+      "dynamic": "“Mortal, prophesy and proclaim, ‘This is what Sovereign Yahweh says: Wail aloud, “Alas, what a day!”",
+      "exegetical_note": "Combines compound אֲדֹנָי יְהוִה (H136 + H3069) with Hiphil imperative הֵילִילוּ (‘wail/howl’, יָלַל H3213, 30× OT / 2× EZK) and the biblical hapax interjection הָהּ (‘Alas!’, H1929, strictly 1× OT—a shortened phonetic variant of אֲהָהּ in Joel 1:15 אֲהָהּ לַיּוֹם; Swete LXX Ὢ ὢ ἡμέρα)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EZK-30-P1",
+      "is_poetry": false,
+      "analytical": "For near [is] a day—yes, near [is] a day for YHWH! A day of cloud, a time of nations it will be.",
+      "literary": "For a day draws close—Yahweh’s own day draws close! A day draped in cloud, the appointed hour of the nations it will be.",
+      "dynamic": "For the day is drawing near—Yahweh’s day is right at hand! It will be a day of storm clouds, the appointed hour of reckoning for the nations.",
+      "exegetical_note": "Invokes the classic prophetic Day of Yahweh motif (קָרוֹב יוֹם לַיהוָה, H3068; cf. Isa 13:6; Joel 1:15; 2:1–2; Zeph 1:14–15; Ezek 13:5), characterizing it as יוֹם עָנָן (‘a day of cloud’, BDB עָנָן I H6051—theophanic storm-gloom, omitted in Swete LXX) and עֵת גּוֹיִם (‘a time/hour of judgment for the nations’, עֵת H6256; Swete LXX πέρας ἐθνῶν ‘end of the nations’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EZK-30-P1",
+      "is_poetry": false,
+      "analytical": "And a sword will come upon Egypt, and there will be writhing-anguish in Cush when [the] slain fall in Egypt; and they will carry-off her multitude [wealth], and her foundations will be-torn-down.",
+      "literary": "A sword will strike Egypt, and convulsive anguish will grip Cush as the fallen drop in Egypt; her wealth will be hauled off, and her foundations ripped away.",
+      "dynamic": "A sword will strike Egypt, and terror will grip Cush when the slain collapse across Egypt. Her vast wealth will be hauled off, and her very foundations will be ripped apart.",
+      "exegetical_note": "Sends shockwaves southward from Egypt’s carnage into Cush (BDB כּוּשׁ I H3568a, Nubia) using the rare reduplicated noun חַלְחָלָה (‘writhing anguish/convulsion’, H2479, strictly 4× OT: Isa 21:3; Nah 2:11; Ezek 30:4, 9; Swete LXX ταραχή). Pairs collective חָלָל (BDB חָלָל I H2491a ‘slain’) with Egypt’s plundered הָמוֹן (‘multitude/wealth’, H1995a—omitted in Swete LXX) and demolished יְסוֹדֹתֶיהָ (‘her foundations’, יְסוֹד H3247, 20× OT / 2× EZK)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EZK-30-P1",
+      "is_poetry": false,
+      "analytical": "Cush and Put and Lud, and all the mixed-company, and Cub, and [the] sons of [the] land of the covenant, with them by the sword will fall.",
+      "literary": "Cush and Put and Lud, and all the mixed peoples, and Cub, and the people of the allied land will fall with them by the sword.",
+      "dynamic": "Cush, Put, and Lud, along with all the foreign mercenaries, Cub, and the people of Egypt’s allied lands will fall beside them by the sword.",
+      "exegetical_note": "Lists Egypt’s multinational mercenary and vassal coalition: Cush (H3568a), Put (פּוּט H6316, 7× OT / 3× EZK—Libya/Cyrenaica), Lud (לוּד H3865, 5× OT / 2× EZK—Lydian mercenaries from western Anatolia; cf. 27:10), כָּל־הָעֶרֶב (‘all the mixed company / foreign auxiliaries’, BDB עֵרֶב I H6154a, strictly 6× OT: Exod 12:38; Neh 13:3; Jer 25:20, 24; 50:37; Ezek 30:5), the biblical hapax place-name כּוּב (‘Cub’, H3552, strictly 1× OT—Swete LXX reads Λίβυες ‘Libyans’, reflecting consonantal לוב for כוב!), and בְּנֵי אֶרֶץ הַבְּרִית (‘the sons of the land of the covenant’—either Egypt’s treaty-allies or Judean exiles/mercenaries settled in Egypt). Notably, Swete LXX opens with Πέρσαι καὶ Κρῆτες (‘Persians and Cretans’) for Cush and Put, omits אֶרֶץ (‘land’) in τῶν υἱῶν τῆς διαθήκης μου (‘the sons of my covenant’, adding a 1cs possessive pronoun), and adds ἐν αὐτῇ (‘in her’). Closed by a Masoretic petuchah."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EZK-30-P1",
+      "is_poetry": false,
+      "analytical": "Thus says YHWH: And those-who-uphold Egypt will fall, and [the] pride of her strength will go-down; from Migdol [to] Syene by the sword they will fall in her—declaration of Lord YHWH.",
+      "literary": "Thus says Yahweh: Those who uphold Egypt will fall, and her proud strength will sink low; from Migdol clear to Syene they will drop inside her borders by the sword, declares the Lord Yahweh.",
+      "dynamic": "This is what Yahweh says: All who prop up Egypt will collapse, and her proud might will be brought down. From Migdol to Syene they will fall inside her borders by the sword, declares Sovereign Yahweh.",
+      "exegetical_note": "Frames this brief oracle with BOTH simple יְהוָה (H3068: כֹּה אָמַר יְהוָה—omitted in Swete LXX) and compound אֲדֹנָי יְהוִה (H136 + H3069: נְאֻם אֲדֹנָי יְהוִה). Reprises 29:10’s north-to-south merism מִמִּגְדֹּל סְוֵנֵה (‘from Migdol to Syene’, H4024b + H5482, 2nd of 2× OT!) while targeting סֹמְכֵי מִצְרַיִם (‘those who support/uphold Egypt’, סָמַךְ H5564, 48× OT / 2× EZK) and גְּאוֹן עֻזָּהּ (‘the pride of her strength’, גָּאוֹן H1347 + עֹז H5797, echoing 24:21; 30:18; 33:28)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EZK-30-P1",
+      "is_poetry": false,
+      "analytical": "And they will be-desolated in [the] midst of desolated lands, and his cities in [the] midst of ruined cities will be.",
+      "literary": "They will lie desolate amid desolated lands, and her cities will sit amid ruined cities.",
+      "dynamic": "Egypt will lie desolate among desolate countries, and her cities will lie in ruins among ruined cities.",
+      "exegetical_note": "Echoes 29:12 almost verbatim—Niphal וְנָשַׁמּוּ (‘they will be desolated’, שָׁמֵם H8074) amid אֲרָצוֹת נְשַׁמּוֹת (‘desolated lands’) and עָרִים נַחֲרָבוֹת (‘ruined cities’, Niphal part. BDB חָרֵב II H2717b; contrast Hophal מָחֳרָבוֹת in 29:12). Note MT’s unexpected 3ms suffix on וְעָרָיו (‘and his cities’—referring to Pharaoh/Egypt as a masculine people; Swete LXX levels to plural αἱ πόλεις αὐτῶν)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EZK-30-P1",
+      "is_poetry": false,
+      "analytical": "And they will know that I [am] YHWH, when I set [give] fire in Egypt and all her helpers are broken.",
+      "literary": "Then they will know that I am Yahweh, when I set fire to Egypt and all her helpers are shattered.",
+      "dynamic": "Then they will know that I am Yahweh, when I ignite fire across Egypt and shatter every one of her allies.",
+      "exegetical_note": "Links the H3068 recognition formula to divine fire (בְּתִתִּי־אֵשׁ בְּמִצְרַיִם, anticipating vv. 14, 16) and the shattering (Niphal וְנִשְׁבְּרוּ) of כָּל־עֹזְרֶיהָ (‘all her helpers/allies’, BDB עָזַר I H5826, 81× OT / 2× EZK: 30:8; 32:21)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EZK-30-P1",
+      "is_poetry": false,
+      "analytical": "On that day messengers will go-out from before me in ships to terrify unsuspecting [secure] Cush; and writhing-anguish will be among them on [the] day of Egypt—for look, it is coming!",
+      "literary": "On that day couriers will speed forth from my presence in ships to startle complacent Cush; convulsive anguish will overtake them on Egypt’s day—for look, it comes!",
+      "dynamic": "On that day messengers sent out from my presence will speed upriver in ships to strike terror into complacent Cush. Panic and anguish will seize them on Egypt’s day of doom—for it is surely coming!",
+      "exegetical_note": "Dispatches swift Nile-going messengers בַּצִּים (‘in ships’, BDB צִי I H6716, strictly 4× OT: Num 24:24; Isa 33:21; Ezek 30:9; Dan 11:30—distinct from homograph צִי II ‘desert-dweller’; note Swete LXX renders σπεύδοντες ‘hastening’!) to startle כּוּשׁ בֶּטַח (‘Cush in security / unsuspecting Cush’, BDB בֶּטַח I H983) with חַלְחָלָה (‘writhing anguish’, H2479, 2nd of 2× EZK—forming an inclusio with v. 4!). Closes with urgent feminine participle כִּי הִנֵּה בָּאָה (‘for look, it [the doom] is coming!’, matching 7:5–6) and a Masoretic setumah."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EZK-30-P2",
+      "is_poetry": false,
+      "analytical": "Thus says Lord YHWH: And I will put-an-end-to [make-cease] the multitude [wealth] of Egypt by [the] hand of Nebuchadrezzar, king of Babylon.",
+      "literary": "Thus says the Lord Yahweh: I will bring Egypt’s teeming wealth to an end through Nebuchadrezzar, king of Babylon.",
+      "dynamic": "This is what Sovereign Yahweh says: I will put an end to Egypt’s vast hordes and wealth by the hand of King Nebuchadrezzar of Babylon.",
+      "exegetical_note": "Opens the second subunit of ch. 30 with compound אֲדֹנָי יְהוִה (H136 + H3069; Swete LXX κύριος Κύριος), explicitly naming Nebuchadrezzar (H5019) as Yahweh’s agent to bring Hiphil וְהִשְׁבַּתִּי (‘I will make cease / put an end to’, שָׁבַת H7673a) upon הֲמוֹן מִצְרַיִם (‘the multitude/horde/wealth of Egypt’, H1995a)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EZK-30-P2",
+      "is_poetry": false,
+      "analytical": "He and his people with him, [the] most-ruthless of nations, [are] being-brought to destroy the land; and they will draw [empty-out] their swords against Egypt and fill the land [with the] slain.",
+      "literary": "He along with his troops—most ruthless among the nations—will be marched in to ruin the country; they will bare their swords against Egypt and fill the countryside with the slain.",
+      "dynamic": "He and his army with him—the most ruthless of all nations—are being brought in to devastate the land. They will unsheathe their swords against Egypt and cover the country with the dead.",
+      "exegetical_note": "Characterizes Babylon’s troops by Ezekiel’s fixed epithet עָרִיצֵי גוֹיִם (‘the most ruthless of nations’, עָרִיץ H6184, 20× OT / 4× EZK: 28:7; 30:11; 31:12; 32:12; Swete LXX λοιμοὶ ἀπὸ ἐθνῶν ‘plagues from the nations’), passively brought by divine summons (Hophal participle מוּבָאִים, בּוֹא H935) to unsheathe swords (וְהֵרִיקוּ חַרְבוֹתָם, Hiphil רִיק H7324 ‘empty [from the scabbard]’, matching 28:7) and fill the land with collective חָלָל (BDB חָלָל I H2491a)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EZK-30-P2",
+      "is_poetry": false,
+      "analytical": "And I will make [give] [the] Nile-streams dry-ground, and I will sell the land into [the] hand of evil [men]; and I will make-desolate [the] land and its fullness by [the] hand of foreigners—I, YHWH, have spoken!",
+      "literary": "I will parch the Nile streams into dry ground and sell the land to the wicked; I will lay waste the country and its fullness by foreign hands. I, Yahweh, have spoken.",
+      "dynamic": "I will dry up the streams of the Nile and sell the country into the hands of wicked men; I will devastate the land and everything in it through foreign invaders. I, Yahweh, have spoken!",
+      "exegetical_note": "Strikes at Egypt’s lifeblood with an unmistakable Exodus reversal: וְנָתַתִּי יְאֹרִים חָרָבָה (‘I will turn the Nile streams into dry ground’, חָרָבָה H2724, strictly 8× OT / sole EZK occurrence—the exact word for the parted Red Sea floor in Exod 14:21 and the Jordan bed in Josh 3:17!). Pairs וּמָכַרְתִּי ... בְּיַד־רָעִים (‘sell into the hand of evil men’, מָכַר H4376 + BDB רַע I H7451a; omitted in Swete LXX) with devastation by זָרִים (‘foreigners’, BDB זוּר I H2114a), sealed by the solemn divine signature אֲנִי יְהוָה דִּבַּרְתִּי (H3068) and a Masoretic setumah."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EZK-30-P3",
+      "is_poetry": false,
+      "analytical": "Thus says Lord YHWH: And I will destroy detestable-idols [dung-idols] and make worthless-idols [no-gods] cease from Noph [Memphis]; and a prince from [the] land of Egypt there will not be anymore; and I will put fear in [the] land of Egypt.",
+      "literary": "Thus says the Lord Yahweh: I will destroy the detestable idols and silence the worthless images in Memphis; no native prince will ever rise again from Egypt’s soil, and I will plant dread across the land of Egypt.",
+      "dynamic": "This is what Sovereign Yahweh says: I will smash the detestable idols and wipe out the worthless images of Memphis. Never again will a native prince rule over the land of Egypt, and I will fill Egypt with sheer dread.",
+      "exegetical_note": "Launches the third subunit—a sweeping cultic and geographic judgment across Egypt’s great sanctuaries (vv. 13–19)—under compound אֲדֹנָי יְהוִה (H136 + H3069; Swete LXX κύριος Κύριος). Pairs Ezekiel’s signature contemptuous term גִּלּוּלִים (‘detestable idols / dung-idols’, H1544, 48× OT / 39× EZK!) with אֱלִילִים (‘worthless idols / no-gods’, H457, 20× OT / sole occurrence in Ezekiel!) in נֹף (Noph = Memphis, H5297, strictly 7× OT / 2× EZK: 30:13, 16; Swete LXX Μέμφεως—curiously LXX translates גִּלּוּלִים and אֱלִילִים as μεγιστᾶνας and ἄρχοντας ‘magnates and rulers’, misreading אֵלִים ‘mighty ones’, and omits the final clause about fear!). The end of a native נָשִׂיא (‘prince’, BDB נָשִׂיא I H5387a) foretells Egypt’s long succession of foreign overlords (Persian, Greek, Roman)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EZK-30-P3",
+      "is_poetry": false,
+      "analytical": "And I will make Pathros desolate, and I will set fire in Zoan, and I will execute judgments in No [Thebes].",
+      "literary": "I will lay Pathros waste, set fire to Zoan, and carry out judgment upon Thebes.",
+      "dynamic": "I will turn Pathros into a wasteland, set fire to Zoan, and carry out my judgments against Thebes.",
+      "exegetical_note": "Sweeps through three emblematic regional centers: פַּתְרוֹס (Pathros, H6624, Upper Egypt; cf. 29:14), צֹעַן (Zoan = Tanis, H6814, strictly 7× OT / sole EZK occurrence; Swete LXX Τάνιν—northeastern Delta capital remembered from the Exodus plagues in Ps 78:12, 43!), and נֹא (No = Egyptian niwt ‘the City’, i.e., Thebes, H4996, strictly 5× OT / 3× EZK: 30:14, 15, 16; Swete LXX Διοσπόλει ‘Diospolis’, city of Amon-Zeus), judged by שְׁפָטִים (‘acts of judgment’, H8201, echoing Exod 12:12)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EZK-30-P3",
+      "is_poetry": false,
+      "analytical": "And I will pour-out my fury upon Sin, [the] stronghold of Egypt, and I will cut-off the multitude of No [Thebes].",
+      "literary": "I will empty my fury over Pelusium, Egypt’s fortress wall, and cut down Thebes’s multitude.",
+      "dynamic": "I will pour out my fury on Pelusium, the fortress guarding Egypt, and wipe out the teeming crowds of Thebes.",
+      "exegetical_note": "Targets סִין מָעוֹז מִצְרָיִם (‘Sin, the stronghold of Egypt’, BDB סִין I H5512a, strictly 2× OT—both here and v. 16, distinct from סִין II Wilderness of Sin—classical Pelusium [Greek pēlos ‘mud/clay’, matching Aramaic sîn], guarding Egypt’s northeastern Mediterranean frontier; Swete LXX renders Σάιν ‘Sais’ here and Συήνη ‘Syene’ in v. 16). Cutting off הֲמוֹן נֹא (‘the multitude of No/Thebes’, H1995a + H4996; Swete LXX oddly reads Μέμφεως) likely embeds a sharp prophetic wordplay on Thebes’s supreme deity Amon (אָמוֹן, cf. Jer 46:25; Nah 3:8)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EZK-30-P3",
+      "is_poetry": false,
+      "analytical": "And I will set fire in Egypt; writhing, Sin will writhe, and No [Thebes] will be [ready] to be-breached-open, and Noph [Memphis]—adversaries by-day!",
+      "literary": "I will kindle fire in Egypt; Pelusium will twist in agony, Thebes will be torn open, and Memphis will face foes by day.",
+      "dynamic": "I will ignite fire across Egypt! Pelusium will writhe in agony, the walls of Thebes will be breached, and Memphis will face enemies day after day.",
+      "exegetical_note": "Contains ch. 30’s sole Masoretic Ketiv/Qere pair: Ketiv תחיל (by-form yiqtol of חִיל) vs. Qere תָּחוּל (‘she will writhe’, BDB חוּל I H2342a, strictly 2× EZK—paired here with cognate infinitive absolute חוּל תָּחוּל ‘writhe in agony’; primary tiers follow Qere). Announces the breaching of No/Thebes (לְהִבָּקֵעַ, Niphal בָּקַע H1234) and closes with the famously terse nominal phrase וְנֹף צָרֵי יוֹמָם (‘and Noph [Memphis]: adversaries/foes [BDB צַר III H6862c] by day [H3119]’—signifying constant daily siege or attackers striking boldly in broad daylight; Swete LXX diverges sharply to καὶ διαχυθήσεται ὕδατα ‘and waters will be poured out’, apparently reading consonantal נפץ מים)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EZK-30-P3",
+      "is_poetry": false,
+      "analytical": "[The] young-men of Aven [On] and Pi-beseth by the sword will fall, and they [the cities] into captivity will go.",
+      "literary": "The young men of On and Pi-beseth will fall by the sword, and the cities themselves will go into captivity.",
+      "dynamic": "The young men of Heliopolis and Bubastis will fall by the sword, and their inhabitants will be marched off into captivity.",
+      "exegetical_note": "Pairs two major Lower Egyptian cult centers: (1) אָוֶן (‘Aven’, H206, strictly 2× OT: Amos 1:5; Ezek 30:17), a biting prophetic vocalization pun repointing אֹן (‘On’, Heliopolis—seat of the sun-god Re, confirmed by Swete LXX Ἡλίου πόλεως!) as ʾāwen (‘wickedness/idolatry/nothingness’); and (2) biblical hapax פִּי־בֶסֶת (‘Pi-beseth’, H6364, strictly 1× OT—Egyptian Per-Bastet, Greek Bubastis, Swete LXX Βουβάστου, cult center of the cat-goddess Bastet). Feminine plural וְהֵנָּה (‘and they [fem.]’) refers to the feminine cities themselves (or their surviving women, as Swete LXX paraphrases αἱ γυναῖκες)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EZK-30-P3",
+      "is_poetry": false,
+      "analytical": "And in Tehaphnehes [Tahpanhes] the day will grow-dark when I break there the yoke-bars of Egypt, and [the] pride of her strength will cease in her; she—a cloud will cover her, and her daughters [towns] into captivity will go.",
+      "literary": "At Tahpanhes daylight will darken when I shatter Egypt’s yoke-bars there, silencing her proud strength; a shroud of cloud will cover her, and her daughter-towns will walk into captivity.",
+      "dynamic": "At Tahpanhes the daylight will turn to darkness when I smash Egypt’s yoke of power there, bringing her proud strength to an end. A dark cloud will cover her, and her surrounding towns will be dragged into captivity.",
+      "exegetical_note": "Concludes the city roll call at תְּחַפְנְחֵס (‘Tehaphnehes’, H8471, 7× OT / sole EZK occurrence—unique Ezekiel vocalization of the eastern Delta fortress spelled תַּחְפַּנְחֵס Tahpanhes in Jer 43:7–9; 44:1; 46:14 and K תחפנס / Q תַּחְפַּנְחֵס in Jer 2:16, Greek Daphne, Swete LXX Τάφναις). Notably, MT spells the verb חָשַׂךְ with sin (‘restrain/withhold’), which WLC tags under H2821 (חָשַׁךְ ‘grow dark’, confirmed by Swete LXX συσκοτάσει ἡ ἡμέρα ‘the day will grow dark’ and parallel עָנָן יְכַסֶּנָּה ‘a cloud will cover her’, BDB עָנָן I H6051 + BDB כָּסָה I H3680). For MT מֹטוֹת מִצְרַיִם (‘the yoke-bars of Egypt’, מוֹטָה H4133; cf. 34:27), Swete LXX reads τὰ σκῆπτρα (‘the scepters’, reading מַטּוֹת). Feminine בְנוֹתֶיהָ (BDB בַּת I H1323 ‘daughters’) denotes dependent satellite villages."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EZK-30-P3",
+      "is_poetry": false,
+      "analytical": "Thus I will execute judgments in Egypt; and they will know that I [am] YHWH.’”",
+      "literary": "So I will execute judgments upon Egypt; then they will know that I am Yahweh.’”",
+      "dynamic": "In this way I will carry out my judgments against Egypt, and they will know that I am Yahweh.’”",
+      "exegetical_note": "Seals the entire undated Day-of-Yahweh compilation (vv. 1–19) with שְׁפָטִים (‘acts of judgment’, H8201, echoing v. 14 and Exod 12:12), the H3068 recognition formula, and a Masoretic petuchah."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EZK-30-P4",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass in [the] eleventh year, in the first [month], on [the] seventh [day] of the month, [the] word of YHWH came to me, saying:",
+      "literary": "In the eleventh year, in the first month, on the seventh day of the month, the word of Yahweh came to me, saying:",
+      "dynamic": "On the seventh day of the first month of the eleventh year, the word of Yahweh came to me:",
+      "exegetical_note": "Dates the fourth Egypt oracle to the eleventh year of exile, Nisan 7 (April 29, 587 BCE)—just three months before Jerusalem’s walls were breached, shortly after Babylonian forces drove Pharaoh Hophra’s relief expedition back to Egypt (Jer 37:5–8). Standard formula with H3068 and BDB חֹדֶשׁ I (H2320)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EZK-30-P4",
+      "is_poetry": false,
+      "analytical": "“Son of man, the arm of Pharaoh, king of Egypt, I have broken; and look, it has not been bound-up to apply healing-remedies, to place a bandage to bind it up, to strengthen it to grasp the sword.",
+      "literary": "“Son of man, I have shattered the arm of Pharaoh king of Egypt; look, it has never been bound up for healing, nor dressed with a splint-wrap to regain strength to grip a sword.",
+      "dynamic": "“Mortal, I have already broken the arm of Pharaoh king of Egypt! Look, no one has bound it up to apply healing remedies or wrapped it in a splint so it could regain strength to wield a sword.",
+      "exegetical_note": "Employs a vivid ancient Near Eastern surgical metaphor for Hophra’s recent military repulse: singular זְרוֹעַ (‘arm’, H2220—Swete LXX pluralizes τοὺς βραχίονας) stands broken (שָׁבָרְתִּי, prophetic/historical Qatal) and left untended—neither bound (Pual חֻבְּשָׁה, חָבַשׁ H2280) with רְפֻאוֹת (‘healing remedies/medicines’, רְפֻאָה H7499, strictly 3× OT: Jer 30:13; 46:11; Ezek 30:21!) nor wrapped in biblical hapax חִתּוּל (‘bandage/splint-wrap’, H2848, strictly 1× OT; Swete LXX μάλαγμα ‘poultice’) so as to regain strength (חָזַק H2388) to wield a sword (תָּפַשׂ H8610). Closed by a Masoretic setumah."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EZK-30-P4",
+      "is_poetry": false,
+      "analytical": "Therefore thus says Lord YHWH: Look, I [am] against Pharaoh, king of Egypt, and I will break his arms—the strong [one] and the broken [one]—and I will cause the sword to fall from his hand.",
+      "literary": "Therefore thus says the Lord Yahweh: Look, I am against Pharaoh king of Egypt, and I will snap both of his arms—the sound one alongside the one already cracked—and knock the sword from his grasp.",
+      "dynamic": "Therefore this is what Sovereign Yahweh says: I am setting myself against Pharaoh king of Egypt! I will smash both of his arms—the sound one as well as the broken one—and force the sword to drop from his grasp.",
+      "exegetical_note": "Escalates from one broken arm (v. 21) to total military incapacitation under compound אֲדֹנָי יְהֹוִה (H136 + H3069; with WLC paseq): Yahweh will break plural זְרֹעֹתָיו (‘his arms’), both הַחֲזָקָה (‘the strong/uninjured one’, H2389) and הַנִּשְׁבָּרֶת (‘the already broken one’, Niphal part. שָׁבַר H7665; Swete LXX oddly renders τοὺς τεταμένους ‘the outstretched ones’), causing his sword to drop from his hand (Hiphil וְהִפַּלְתִּי, נָפַל H5307)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EZK-30-P4",
+      "is_poetry": false,
+      "analytical": "And I will scatter Egypt among the nations and disperse them through the lands.",
+      "literary": "I will disperse the Egyptians among the nations and winnow them across the lands.",
+      "dynamic": "I will drive the Egyptians out among the nations, scattering them across foreign lands.",
+      "exegetical_note": "Repeats the classic exile couplet from 29:12 (Hiphil BDB פּוּץ I H6327a + Piel זָרָה H2219; repeated again in v. 26 to bracket the Babylon-vs.-Pharaoh arms contrast in vv. 24–25)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EZK-30-P4",
+      "is_poetry": false,
+      "analytical": "And I will strengthen the arms of [the] king of Babylon and put my sword in his hand; and I will break the arms of Pharaoh, and he will groan [the] groans of a mortally-wounded [man] before him.",
+      "literary": "I will brace the arms of Babylon’s king and place my own sword in his grip, while I shatter Pharaoh’s arms so he groans before him like a dying soldier.",
+      "dynamic": "I will give strength to the arms of the king of Babylon and place my own sword into his hand, while I shatter Pharaoh’s arms so that he groans before him like a dying warrior.",
+      "exegetical_note": "Contrasts Yahweh’s sovereign empowerment of Babylon (Piel וְחִזַּקְתִּי ‘strengthen’, H2388, placing חַרְבִּי ‘my own sword’ in his hand) with Pharaoh’s humiliating collapse. Features an extraordinary Exodus-reversing cognate idiom: וְנָאַק נַאֲקוֹת חָלָל (‘groan the groans of a pierced/mortally wounded man’, rare verb נָאַק H5008, strictly 2× OT: Job 24:12; Ezek 30:24 + noun נְאָקָה H5009, strictly 4× OT: Exod 2:24; 6:5; Judg 2:18; Ezek 30:24—the very word for Israel’s groaning under Egyptian bondage in Exodus, now turned back upon Pharaoh himself!). Notably, Swete LXX omits the entire second half (from וְשָׁבַרְתִּי onward) and substitutes a plunder clause borrowed from 29:19."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EZK-30-P4",
+      "is_poetry": false,
+      "analytical": "And I will strengthen the arms of [the] king of Babylon, while [the] arms of Pharaoh will fall; and they will know that I [am] YHWH, when I put my sword in [the] hand of [the] king of Babylon and he stretches it out against [the] land of Egypt.",
+      "literary": "Yes, I will nerve the arms of Babylon’s king, while Pharaoh’s arms drop limp; then they will know that I am Yahweh, when I place my sword in the hand of Babylon’s king and he extends it out against Egypt’s land.",
+      "dynamic": "Yes, I will make the arms of the king of Babylon strong, while Pharaoh’s arms fall limp at his sides. Then they will know that I am Yahweh, when I place my sword in the king of Babylon’s hand and he brandishes it over the land of Egypt.",
+      "exegetical_note": "Doubles down on v. 24 using Hiphil וְהַחֲזַקְתִּי (‘strengthen’, H2388, varying v. 24’s Piel) juxtaposed with תִּפֹּלְנָה (‘will fall/drop limp’). The gesture וְנָטָה אוֹתָהּ אֶל־אֶרֶץ מִצְרָיִם (‘and he stretches it [my sword] out against the land of Egypt’, נָטָה H5186) deliberately evokes Moses stretching out his hand/staff over Egypt in the Exodus plagues (Exod 7:19; 8:5; 9:22; 10:12, 21), leading to the H3068 recognition formula."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EZK-30-P4",
+      "is_poetry": false,
+      "analytical": "And I will scatter Egypt among the nations and disperse them through the lands; and they will know that I [am] YHWH.”",
+      "literary": "I will disperse the Egyptians among the nations and winnow them across the lands; then they will know that I am Yahweh.”",
+      "dynamic": "I will drive the Egyptians out among the nations, scattering them across foreign lands. Then they will know that I am Yahweh.”",
+      "exegetical_note": "Closes the fourth Egypt oracle and ch. 30 with a verbatim reprise of v. 23’s exile couplet (וַהֲפִצוֹתִי ... וְזֵרִיתִי אוֹתָם, varying v. 23’s suffixed וְזֵרִיתִם with independent אוֹתָם), the H3068 recognition formula (Swete LXX adds πάντες ‘all’), and a Masoretic setumah."
+    }
+  ]
+}

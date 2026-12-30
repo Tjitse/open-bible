@@ -1,0 +1,149 @@
+{
+  "book_code": "1CH",
+  "book_name": "1 Chronicles",
+  "chapter": 10,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1CH-10-P1",
+      "title": "The Death of Saul on Mount Gilboa",
+      "start_verse": 1,
+      "end_verse": 12
+    },
+    {
+      "id": "1CH-10-P2",
+      "title": "Saul’s Unfaithfulness and the Transfer of the Kingdom",
+      "start_verse": 13,
+      "end_verse": 14
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1CH-10-P1",
+      "is_poetry": false,
+      "analytical": "Now [the] Philistines fought against Israel, and [the] man of Israel fled from before [the] Philistines, and they fell slain on Mount Gilboa.",
+      "literary": "Now the Philistines fought against Israel, and the men of Israel fled before the Philistines and fell slain on Mount Gilboa.",
+      "dynamic": "The Philistines went to war against Israel. The Israelite soldiers fled before them, and many fell dead on Mount Gilboa.",
+      "exegetical_note": "WLC paragraph start (first of 5 in ch. 10: vv. 1, 5, 6, 8, 11). Chapter 10 overview: 14 prose narrative verses (204 WLC tokens), 3 occurrences of the Tetragrammaton (H3068, all in vv. 13–14), 1 occurrence of אֱלֹהִים (H430, v. 10 plural ‘their gods’), 0 Masoretic Ketiv/Qere pairs, and 14 of 14 verses aligned in Swete’s Septuagint (1 Paralipomena, Codex Vaticanus [LXX-B], non-kaige Old Greek rendering Philistines consistently as ἀλλόφυλοι). Opening the narrative body of Chronicles with Saul’s final battle (parallel 1 Sam 31:1–13), MT uses finite Qatal נִלְחֲמוּ (Niphal of לָחַם ‘fight,’ H3898, distinct from the homograph ‘eat’) and collective singular אִישׁ־יִשְׂרָאֵל (‘man of Israel’; Swete LXX omits the explicit subject before ἔφυγον). Renders חֲלָלִים (H2491, ‘slain / pierced,’ Swete LXX τραυματίαι), distinguishing it from the homograph ‘profaned.’"
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1CH-10-P1",
+      "is_poetry": false,
+      "analytical": "And [the] Philistines pressed-close after Saul and after his sons; and [the] Philistines struck down Jonathan, and Abinadab, and Malchi-shua, [the] sons of Saul.",
+      "literary": "The Philistines pressed hard after Saul and his sons, and the Philistines struck down Jonathan, Abinadab, and Malchi-shua, the sons of Saul.",
+      "dynamic": "The Philistines closed in on Saul and his sons, killing Saul’s sons Jonathan, Abinadab, and Malchi-shua.",
+      "exegetical_note": "Hiphil wayyiqtol וַיַּדְבְּקוּ from דָּבַק (H1692, basic sense ‘cling / hold fast,’ in Hiphil with אַחֲרֵי ‘press closely in pursuit / overtake’; Swete LXX κατεδίωξαν). MT uses the shorter spelling יוֹנָתָן (‘Jonathan,’ H3129) rather than יְהוֹנָתָן (1 Sam 31:2), and records the same three slain sons of Saul (compare 1 Chr 8:33; 9:39)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1CH-10-P1",
+      "is_poetry": false,
+      "analytical": "And the battle grew-heavy against Saul, and the shooters with the bow found him, and he writhed [was wounded] from the shooters.",
+      "literary": "The battle bore heavily upon Saul; the archers overtook him, and he was wounded by the archers.",
+      "dynamic": "The fighting raged fiercely around Saul. The Philistine archers found him and wounded him severely.",
+      "exegetical_note": "MT pairs Hiphil active participle הַמּוֹרִים (‘the shooters / archers,’ from יָרָה H3384) with Qal active participle הַיּוֹרִים at the end of the clause (whereas 1 Sam 31:3 uses Hiphil twice and adds מְאֹד ‘greatly’). Wayyiqtol וַיָּחֶל derives from חוּל (H2342, ‘writhe in anguish/pain’) or חָלָה (‘be wounded/weakened’); Swete LXX renders plural ἐπόνεσαν ἀπὸ τῶν τόξων (‘they were distressed by the bows’) and adds καὶ πόνοις earlier in the verse."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1CH-10-P1",
+      "is_poetry": false,
+      "analytical": "And Saul said to [the] bearer of his armor, “Draw your sword and pierce me with it, lest these uncircumcised-ones come and deal-wantonly with me.” But [the] bearer of his armor was not willing, for he feared greatly. So Saul took the sword and fell upon it.",
+      "literary": "Then Saul said to his armor-bearer, “Draw your sword and pierce me through with it, lest these uncircumcised men come and make cruel sport of me.” But his armor-bearer would not do it, for he was deeply afraid. So Saul took the sword and fell upon it.",
+      "dynamic": "Saul told his armor-bearer, “Draw your sword and run me through, before these uncircumcised Philistines come and torture me.” But his armor-bearer refused because he was terrified. So Saul took his own sword and fell on it.",
+      "exegetical_note": "Hithpael weqatal וְהִתְעַלְּלוּ from עָלַל (H5953, ‘deal wantonly / make brutal sport of / abuse,’ Swete LXX ἐμπαίξωσίν μοι). Compared with 1 Sam 31:4, Chronicles omits וּדְקָרֻנִי (‘and pierce me’) from Saul’s fear clause, focusing directly on humiliation by the Philistines. Consistently renders יָרֵא (H3372, ‘fear / be afraid’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1CH-10-P1",
+      "is_poetry": false,
+      "analytical": "And [the] bearer of his armor saw that Saul was dead, and he also fell upon the sword and died.",
+      "literary": "When his armor-bearer saw that Saul was dead, he also fell upon the sword and died.",
+      "dynamic": "When his armor-bearer saw that Saul was dead, he fell on the sword as well and died.",
+      "exegetical_note": "WLC paragraph start. MT reads definite עַל־הַחֶרֶב (‘upon the sword’) and omits עִמּוֹ (‘with him,’ compare 1 Sam 31:5 ‘upon his sword and died with him’). Swete LXX harmonizes to ἐπὶ τὴν ῥομφαίαν αὐτοῦ (‘upon his sword’) while omitting the final verb וַיָּמֹת (‘and he died’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1CH-10-P1",
+      "is_poetry": false,
+      "analytical": "So Saul died, and his three sons, and all his house together died.",
+      "literary": "Thus Saul died, and his three sons, and all his house died together.",
+      "dynamic": "So Saul, his three sons, and his entire royal household perished together.",
+      "exegetical_note": "WLC paragraph start. Striking Chronicler theological compression: whereas 1 Sam 31:6 lists Saul’s armor-bearer and all his men on that same day, Chronicles replaces them with וְכָל־בֵּיתוֹ יַחְדָּו מֵתוּ (‘and all his house died together,’ בַּיִת H1004 ‘house / dynasty’), portraying Gilboa as the decisive end of Saul’s royal dynasty (even though surviving descendants appear in 1 Chr 8:33–40; 9:39–44). Swete LXX expands with ἐν τῇ ἡμέρᾳ ἐκείνῃ (‘on that day’) from 1 Sam 31:6."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1CH-10-P1",
+      "is_poetry": false,
+      "analytical": "And all [the] man of Israel who [were] in the valley saw that they had fled and that Saul and his sons were dead, and they forsook their cities and fled; and [the] Philistines came and dwelt in them.",
+      "literary": "When all the men of Israel who were in the valley saw that the army had fled and that Saul and his sons were dead, they abandoned their cities and fled; and the Philistines came and lived in them.",
+      "dynamic": "When all the Israelites living in the valley saw that the army had fled and that Saul and his sons were dead, they abandoned their towns and ran away. Then the Philistines moved in and occupied them.",
+      "exegetical_note": "MT simplifies 1 Sam 31:7 (‘on the other side of the valley and on the other side of the Jordan’) to אֲשֶׁר־בָּעֵמֶק (‘who were in the valley,’ i.e., the Jezreel Valley). Wayyiqtol וַיַּעַזְבוּ is Qal of עָזַב I (H5800, ‘forsake / abandon,’ Swete LXX κατέλειπον), distinct from the homograph ‘restore.’ Swete LXX supplies explicit Ἰσραήλ as subject of ἔφυγεν (‘that Israel had fled’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1CH-10-P1",
+      "is_poetry": false,
+      "analytical": "And it came to pass on the next-day that [the] Philistines came to strip the slain, and they found Saul and his sons fallen on Mount Gilboa.",
+      "literary": "The next day, when the Philistines came to strip the slain, they found Saul and his sons fallen on Mount Gilboa.",
+      "dynamic": "The next day, when the Philistines came to strip the bodies of the dead, they found Saul and his sons lying dead on Mount Gilboa.",
+      "exegetical_note": "WLC paragraph start. Piel infinitive construct לְפַשֵּׁט (פָּשַׁט H6584, ‘strip [corpses of weapons and armor],’ Swete LXX τοῦ σκυλεύειν) paired with הַחֲלָלִים (‘the slain,’ H2491). Unlike 1 Sam 31:8, MT omits the numeral ‘three’ before בָּנָיו (‘his sons’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1CH-10-P1",
+      "is_poetry": false,
+      "analytical": "And they stripped him and took his head and his armor, and they sent throughout [the] land of [the] Philistines all-around to herald-news to their idols and to the people.",
+      "literary": "They stripped him, took his head and his armor, and sent messengers throughout the land of the Philistines to bring the tidings to their idols and to the people.",
+      "dynamic": "They stripped Saul’s body, took his head and his armor, and sent messengers throughout Philistine territory to announce the victory to their idols and their people.",
+      "exegetical_note": "Where 1 Sam 31:9 states that they cut off Saul’s head and sent news ‘to the house of their idols,’ Chronicles softens the verb to וַיִּשְׂאוּ אֶת־רֹאשׁוֹ (‘and they took / carried off his head,’ רֹאשׁ H7218) and states that they heralded tidings (לְבַשֵּׂר, Piel of בָּשַׂר H1319, Swete LXX εὐαγγελίσασθαι) directly to their idols (עֲצַבֵּיהֶם, עָצָב H6091, Swete LXX τοῖς εἰδώλοις αὐτῶν). The Leningrad Codex retains the unpointed spirantized pe on פְלִשְׁתִּים after construct בְאֶרֶץ־."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1CH-10-P1",
+      "is_poetry": false,
+      "analytical": "And they put his armor [in the] house of their gods, and his skull they fastened [in the] house of Dagon.",
+      "literary": "They placed his armor in the temple of their gods, and they fastened his skull in the temple of Dagon.",
+      "dynamic": "They put his armor in the temple of their gods and fastened his skull in the temple of Dagon.",
+      "exegetical_note": "MT uses plural אֱלֹהֵיהֶם (‘their gods,’ H430; Swete LXX singular θεοῦ αὐτῶν ‘their god’) rather than ‘the temple of Ashtaroth’ (1 Sam 31:10), omits the public display of Saul’s corpse on the wall of Beth-shan, and specifies that they fastened (תָקְעוּ, Qal Qatal of תָּקַע H8628, ‘drive in / pin / fasten’; Swete LXX ἔθηκαν ‘placed’) his skull (גֻּלְגָּלְתּוֹ, גֻּלְגֹּלֶת H1538, Swete LXX τὴν κεφαλὴν αὐτοῦ) in the temple (בֵּית, H1004) of Dagon (דָּגוֹן H1712)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1CH-10-P1",
+      "is_poetry": false,
+      "analytical": "And all Jabesh-gilead heard all that [the] Philistines had done to Saul.",
+      "literary": "When all Jabesh-gilead heard all that the Philistines had done to Saul,",
+      "dynamic": "When all the people of Jabesh-gilead heard everything the Philistines had done to Saul,",
+      "exegetical_note": "WLC paragraph start. Collective geographic phrase כֹּל יָבֵישׁ גִּלְעָד (‘all Jabesh-gilead,’ i.e., all the inhabitants of the Transjordanian town Saul had rescued in 1 Sam 11; Swete LXX explicitly renders πάντες οἱ κατοικοῦντες Γαλαάδ and adds καὶ τῷ Ἰσραήλ ‘and to Israel’ at the end of the verse). Consistently renders שָׁמַע (H8085, ‘hear’) and עָשָׂה (H6213, ‘do’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1CH-10-P1",
+      "is_poetry": false,
+      "analytical": "And every man of valor arose, and they took [the] corpse of Saul and [the] corpses of his sons, and they brought them to Jabesh, and they buried their bones under the terebinth in Jabesh, and they fasted seven days.",
+      "literary": "all the valiant men arose, took the body of Saul and the bodies of his sons, and brought them to Jabesh. They buried their bones under the terebinth in Jabesh and fasted seven days.",
+      "dynamic": "all their valiant warriors set out, recovered the bodies of Saul and his sons, and brought them back to Jabesh. There they buried their bones under the terebinth tree and fasted for seven days.",
+      "exegetical_note": "Consistently renders חַיִל (H2428, ‘valor / strength,’ in כָּל־אִישׁ חַיִל ‘every man of valor’). MT employs the Late Biblical Hebrew noun גּוּפָה (H1480, ‘body / corpse,’ its sole OT verse, replacing classical גְּוִיָּה in 1 Sam 31:12), omits the night march to Beth-shan and the burning of the corpses recorded in 1 Sam 31:12, and substitutes הָאֵלָה (‘the terebinth / oak,’ H424, Swete LXX τὴν δρῦν) for 1 Sam 31:13 הָאֶשֶׁל (‘the tamarisk tree’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1CH-10-P2",
+      "is_poetry": false,
+      "analytical": "So Saul died in his unfaithfulness which he acted-unfaithfully against YHWH, concerning [the] word of YHWH which he did not keep, and also for asking of a medium to inquire,",
+      "literary": "So Saul died for his unfaithfulness in which he acted unfaithfully against Yahweh, because of the word of Yahweh that he did not keep, and also because he consulted a medium to seek guidance,",
+      "dynamic": "Saul died because of his unfaithfulness to Yahweh: he did not keep the word of Yahweh, and he even consulted a medium for guidance",
+      "exegetical_note": "The Chronicler’s signature theological verdict on Saul (vv. 13–14, unique to Chronicles), uniting three thematic keynotes: (1) cognate accusative בְּמַעֲלוֹ אֲשֶׁר מָעַל (‘in his unfaithfulness in which he acted unfaithfully,’ H4604 + H4603, linking Saul’s ruin directly with Achar [2:7], the Transjordanian tribes [5:25], and Judah’s exile [9:1]); (2) failure to keep (שָׁמַר H8104) the word (דָּבָר H1697) of Yahweh (H3068 bis, rendered YHWH in OAV and Yahweh in OLV/ODV; recall 1 Sam 13 and 15); and (3) asking (לִשְׁאוֹל, a poignant pun on Saul’s own name שָׁאוּל!) of a medium (בָּאוֹב, אוֹב H178 ‘medium / necromancer,’ overriding the homograph ‘skin-bottle’; recall 1 Sam 28) to inquire (לִדְרוֹשׁ, דָּרַשׁ H1875). Swete LXX renders בָּאוֹב as ἐν τῷ ἐνγαστριμύθῳ (‘of the medium’) and adds an interpretive clause recalling 1 Sam 28:15–19: καὶ ἀπεκρίνατο αὐτῷ Σαμουὴλ ὁ προφήτης (‘and Samuel the prophet answered him’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1CH-10-P2",
+      "is_poetry": false,
+      "analytical": "and he did not inquire of YHWH; therefore he put him to death and turned the kingship over to David son of Jesse.",
+      "literary": "and did not inquire of Yahweh. Therefore he put him to death and turned the kingdom over to David son of Jesse.",
+      "dynamic": "instead of seeking guidance from Yahweh. Therefore he put Saul to death and turned the kingdom over to David son of Jesse.",
+      "exegetical_note": "Completes the stark contrast of דָּרַשׁ (H1875, ‘seek / inquire of’): Saul sought a medium (v. 13) and did not inquire of Yahweh (H3068, rendered YHWH in OAV and Yahweh in OLV/ODV; Swete LXX Κύριον). Strikingly, the Chronicler attributes Saul’s death directly to divine sovereignty with Hiphil wayyiqtol וַיְמִיתֵהוּ (‘so he put him to death,’ מוּת H4191, Swete LXX ἀπέκτεινεν αὐτόν) and Hiphil וַיַּסֵּב (‘and turned over,’ סָבַב H5437) the kingship (הַמְּלוּכָה H4410, anticipating 12:24) to David son of Jesse."
+    }
+  ]
+}

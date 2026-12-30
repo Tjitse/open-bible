@@ -1,0 +1,173 @@
+{
+  "book_code": "LEV",
+  "book_name": "Leviticus",
+  "chapter": 17,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "LEV-17-P1",
+      "title": "Centralization of Animal Slaughter and Prohibition of Goat-Demon Sacrifices",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "LEV-17-P2",
+      "title": "The Prohibition Against Eating Blood and the Theology of Blood Atonement",
+      "start_verse": 10,
+      "end_verse": 12
+    },
+    {
+      "id": "LEV-17-P3",
+      "title": "Draining the Blood of Hunted Game and Eating Carcasses",
+      "start_verse": 13,
+      "end_verse": 16
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LEV-17-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying,",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "WLC opens a major paragraph break inaugurating Leviticus 17—the structural bridge connecting the sacrificial and purification legislation of chs. 1–16 with the Holiness Code of chs. 18–26 through a focused theology of sacred slaughter and lifeblood. DIVINE-NAME AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 9× across Leviticus 17 (vv. 1, 2, 4 [2×], 5 [2×], 6 [2×], 9); H430 (אֱלֹהִים) occurs 0×, 0 Ketiv/Qere pairs occur, all 16 verses are prose (0 poetic verses), and Swete LXX aligns 1:1 across all 16 verses. VERIFIED QUMRAN DSS BOUNDS FOR LEVITICUS 17: 11QpaleoLevᵃ (11Q1, Paleo-Hebrew) is strictly extant only at 17:1–5 (directly supporting shorter MT against the expansion in 17:4); 4QLevᵈ (4Q26, DJD XII) is strictly extant only at 17:2–11 (agreeing with SP and Swete LXX in the major 17:4 expansion and preserving 17:11); zero extant Qumran witnesses survive at 17:12–16. Concise 5-token speech-introduction formula (וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹר; Swete LXX Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων); first of 9× H3068 tokens."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LEV-17-P1",
+      "is_poetry": false,
+      "analytical": "“Speak to Aaron and to his sons and to all [the] sons of Israel, and you shall say to them, ‘This [is] the word [matter] that YHWH has commanded, saying:",
+      "literary": "“Speak to Aaron and to his sons and to all the people of Israel, and say to them, ‘This is the thing that Yahweh has commanded:",
+      "dynamic": "“Speak to Aaron, to his sons, and to all the Israelites, and tell them, ‘This is what Yahweh has commanded:",
+      "exegetical_note": "VERIFIED QUMRAN DSS: Both 11QpaleoLevᵃ (11Q1, extant 17:1–5) and 4QLevᵈ (4Q26, DJD XII, extant 17:2–11) are extant here. Uniquely addresses both the priesthood (Aaron and his sons) and the entire lay nation (all the people of Israel) simultaneously—because centralized slaughter and blood reverence bind priests and laity alike. Solemn legal heading זֶה הַדָּבָר אֲשֶׁר־צִוָּה יְהוָה (locked דָּבָר H1697 ‘word / matter / command’ + Piel qatal צִוָּה H6680 + second of 9× H3068 tokens; Swete LXX Τοῦτο τὸ ῥῆμα ὃ ἐνετείλατο Κύριος) introduces the first legislative decree (vv. 3–7; the second decree is freshly introduced by Moses in v. 8)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LEV-17-P1",
+      "is_poetry": false,
+      "analytical": "Any man whatever [man by man] from [the] house of Israel who slaughters an ox or a lamb or a goat in the camp, or who slaughters [it] outside the camp,",
+      "literary": "If anyone of the house of Israel slaughters an ox or a lamb or a goat in the camp, or slaughters it outside the camp,",
+      "dynamic": "If any Israelite slaughters an ox, a lamb, or a goat either inside the camp or outside the camp,",
+      "exegetical_note": "VERIFIED QUMRAN DSS: Both 11Q1 (17:1–5) and 4Q26 (17:2–11) are extant here. FOUR OSHB OVERRIDES: מִבֵּית (בַּיִת H1004, ‘from the house of’) prints ‘between,’ and all three tokens of conjunction אוֹ (H176, ‘or’) print ‘desire.’ Distributive gemination אִישׁ אִישׁ (lit. ‘man, man’ = ‘anyone whatsoever,’ recurring in vv. 8, 10, 13; Swete LXX Ἄνθρωπος ἄνθρωπος) establishes universal legal accountability for slaughtering (שָׁחַט H7819) any of the three sacrificial domesticates—ox (שׁוֹר H7794), lamb/sheep (כֶּשֶׂב H3775), or goat (עֵז H5795)—anywhere in or around the wilderness camp (מַחֲנֶה H4264). TEXT-CRITICAL VARIANT: Against MT (and 11Q1), Swete LXX (together with SP and 4Q26) harmonistically adds ἢ τῶν προσηλύτων ἢ τῶν προσκειμένων ἐν ὑμῖν (‘or of the sojourners or of those residing among you’), anticipating the inclusion of resident aliens in vv. 8, 10, 13."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LEV-17-P1",
+      "is_poetry": false,
+      "analytical": "and has not brought it to [the] entrance of [the] tent of meeting to bring-near an offering to YHWH before [the] dwelling-place [tabernacle] of YHWH, blood [bloodguilt] shall be reckoned to that man; blood he has shed, and that man shall be cut-off from [the] midst of his people.",
+      "literary": "and does not bring it to the entrance of the tent of meeting to present it as an offering to Yahweh before the tabernacle of Yahweh, bloodguilt shall be charged to that man. He has shed blood, and that man shall be cut off from among his people.",
+      "dynamic": "instead of bringing it to the entrance of the tent of meeting to present it as an offering to Yahweh before Yahweh’s tabernacle, that person will be held guilty of bloodshed. He has shed blood and must be cut off from his people.",
+      "exegetical_note": "MAJOR TEXT-CRITICAL SPLIT (4Q26 / SP / SWETE LXX vs. MT / 11Q1): Here 4QLevᵈ (4Q26, DJD XII, extant 17:2–11), the Samaritan Pentateuch (SP), and Swete LXX share a massive ~25-word (28 words in Swete LXX) harmonizing expansion after ‘tent of meeting’: ὥστε ποιῆσαι αὐτὸ εἰς ὁλοκαύτωμα ἢ σωτήριον Κυρίῳ δεκτὸν εἰς ὀσμὴν εὐωδίας, καὶ ὃς ἂν σφάξῃ ἔξω καὶ ἐπὶ τὴν θύραν τῆς σκηνῆς τοῦ μαρτυρίου μὴ ἐνέγκῃ αὐτό (‘to make it a burnt offering or peace offering to the Lord, acceptable as a pleasing aroma, and whoever slaughters outside and does not bring it to the entrance of the tent of meeting...’). By contrast, the Paleo-Hebrew scroll 11QpaleoLevᵃ (11Q1, extant 17:1–5) directly confirms the shorter MT translated above; Swete LXX also shifts הָאִישׁ הַהוּא (‘that man’) at verse end to ἡ ψυχὴ ἐκείνη (‘that person/soul’). OSHB OVERRIDE: עַמּוֹ (עַם H5971, ‘his people’) prints ‘kinsman.’ Double H3068 verse (third and fourth of 9× tokens), uniting locked אֹהֶל מוֹעֵד (‘tent of meeting’), קָרְבָּן (‘offering,’ H7133), מִשְׁכָּן (‘tabernacle,’ H4908), חָשַׁב (Niphal יֵחָשֵׁב ‘shall be reckoned/imputed,’ H2803), and the Niphal karet excision penalty וְנִכְרַת (locked כָּרַת H3772 ‘cut off’). During Israel’s compact wilderness encampment, unsanctified slaughter of sacrificial livestock is branded דָּם שָׁפָךְ (‘he has shed blood,’ incurring bloodguilt as if taking life unlawfully); once Israel settles far from the central sanctuary in Canaan, Deut 12:15–24 explicitly permits non-sacrificial domestic slaughter provided the blood is poured out on the ground."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LEV-17-P1",
+      "is_poetry": false,
+      "analytical": "This is so that [the] sons of Israel may bring their sacrifices that they [are] sacrificing upon [the] face of the open field, and bring them to YHWH, to [the] entrance of [the] tent of meeting, to the priest, and sacrifice them [as] sacrifices of peace-offerings to YHWH.",
+      "literary": "This is so that the people of Israel may bring their sacrifices that they sacrifice in the open field, that they may bring them to Yahweh, to the priest at the entrance of the tent of meeting, and sacrifice them as sacrifices of peace offerings to Yahweh.",
+      "dynamic": "This rule is so that the Israelites will bring to Yahweh the sacrifices they have been offering in the open fields—bringing them to the priest at the entrance of the tent of meeting and sacrificing them to Yahweh as fellowship offerings.",
+      "exegetical_note": "VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1) ends its extant Leviticus 17 coverage here (17:1–5; lacunose across 17:6–16), while 4QLevᵈ (4Q26, 17:2–11) continues. OSHB OVERRIDE: עַל (H5921, in עַל־פְּנֵי הַשָּׂדֶה ‘upon the face of the open field’) prints ‘forasmuch as.’ Double H3068 verse (fifth and sixth of 9× tokens). Purpose conjunction לְמַעַן אֲשֶׁר (‘in order that / so that’) explains the pastoral aim of vv. 3–4: redirecting Israel’s existing habit of slaughtering animals in the open countryside (participial אֲשֶׁר הֵם זֹבְחִים ‘which they have been sacrificing’) to Yahweh’s authorized priest at the tent of meeting as locked זִבְחֵי שְׁלָמִים (H2077 + H8002, OAV ‘sacrifices of peace-offerings,’ OLV ‘sacrifices of peace offerings,’ ODV ‘fellowship offerings’; Swete LXX θυσίαν σωτηρίου), eliminating illicit rural shrines."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LEV-17-P1",
+      "is_poetry": false,
+      "analytical": "And the priest shall dash [toss] the blood upon [the] altar of YHWH [at the] entrance of [the] tent of meeting, and turn the fat into smoke for a soothing aroma to YHWH.",
+      "literary": "And the priest shall dash the blood against the altar of Yahweh at the entrance of the tent of meeting and offer the fat up in smoke as a pleasing aroma to Yahweh.",
+      "dynamic": "The priest is to splash the blood against the altar of Yahweh at the entrance of the tent of meeting and burn the fat as a pleasing aroma to Yahweh.",
+      "exegetical_note": "VERIFIED QUMRAN DSS: 4QLevᵈ (4Q26, extant 17:2–11; 11Q1 is lacunose from v. 6 onward). TWO OSHB OVERRIDES: עַל (H5921, ‘upon / against’) prints ‘forasmuch as,’ and Hiphil weqatal וְהִקְטִיר (קָטַר H6999, ‘turn into fragrant altar smoke / burn’; Swete LXX ἀνοίσει) erroneously prints ‘incense.’ Double H3068 verse (seventh and eighth of 9× tokens). Summarizes the exact peace-offering altar procedure of Lev 3:2–5: the priest dashes/splashes the lifeblood (זָרַק H2236, Swete LXX adds κύκλῳ ‘all around’) against Yahweh’s bronze altar and turns the visceral fat (חֵלֶב H2459) into smoke for the locked רֵיחַ נִיחֹחַ לַיהוָה (OAV ‘soothing aroma,’ OLV/ODV ‘pleasing aroma’; Swete LXX εἰς ὀσμὴν εὐωδίας Κυρίῳ), ensuring that both blood and fat—which belong solely to Yahweh (3:16–17)—are handled rightly."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LEV-17-P1",
+      "is_poetry": false,
+      "analytical": "And they shall no longer sacrifice their sacrifices to the goat-demons [satyrs] after whom they [are] prostituting themselves. A statute forever this shall be for them throughout their generations.’",
+      "literary": "So they shall no more offer their sacrifices to the goat-demons, after whom they prostitute themselves. This shall be a perpetual statute for them throughout their generations.’",
+      "dynamic": "They must no longer offer their sacrifices to the goat-demons to whom they have prostituted themselves. This will be a lasting statute for them for all generations to come.’",
+      "exegetical_note": "VERIFIED QUMRAN DSS: 4QLevᵈ (4Q26, extant 17:2–11). CRITICAL SPLIT-HOMOGRAPH DISTINCTION — לַשְּׂעִירִם (שָׂעִיר H8163c, ‘GOAT-DEMONS / SATYRS’): Whereas all 14 occurrences of שָׂעִיר in Lev 16:5–26 denote ordinary sacrificial ‘male goats’ (H8163b), here שְׂעִירִם (lit. ‘hairy ones’) unmistakably designates desert ‘goat-demons / goat-idols’ (H8163c; cf. 2 Chr 11:15; Isa 13:21; 34:14)—hairy satyr-like wilderness spirits venerated in ancient Near Eastern popular religion (Swete LXX demythologizes the term as τοῖς ματαίοις ‘to the vain/worthless things’). Present participle זֹנִים אַחֲרֵיהֶם (זָנָה H2181, ‘prostituting themselves after’; Swete LXX ἐκπορνεύουσιν ὀπίσω αὐτῶν) invokes the covenant-marriage metaphor for idolatrous apostasy (Exod 34:15–16; Lev 20:5–6), revealing the urgent historical threat behind the ban on open-field slaughter in v. 5. Closes the first decree of Moses’s speech (opened in v. 2) with locked חֻקַּת עוֹלָם (‘a perpetual/lasting statute’); note Swete LXX shifts 3mp לָהֶם לְדֹרֹתָם (‘for them throughout their generations’) to 2mp ὑμῖν εἰς τὰς γενεὰς ὑμῶν (‘for you throughout your generations’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LEV-17-P1",
+      "is_poetry": false,
+      "analytical": "And to them you shall say, ‘Any man whatever from [the] house of Israel or from the sojourner who sojourns in their midst who offers up a burnt-offering or a sacrifice",
+      "literary": "And you shall say to them, ‘Anyone of the house of Israel, or of the sojourners who reside among them, who offers up a burnt offering or a sacrifice",
+      "dynamic": "And tell them, ‘Any Israelite or any resident alien living among them who offers a burnt offering or a sacrifice",
+      "exegetical_note": "VERIFIED QUMRAN DSS: 4QLevᵈ (4Q26, extant 17:2–11). THREE OSHB OVERRIDES: מִבֵּית (בַּיִת H1004, ‘from the house of’) prints ‘between’; Qal yiqtol יָגוּר (גּוּר H1481a, ‘sojourns / resides’) prints homograph ‘dread; be afraid’ (H1481c); and אוֹ (H176, ‘or’) prints ‘desire.’ Fronted prepositional address וַאֲלֵהֶם תֹּאמַר (‘and to them you [Moses, 2ms] shall say’) opens the second embedded decree (vv. 8–16), explicitly expanding the centralized-sanctuary requirement beyond meat-slaughter (vv. 3–7) to EVERY burnt offering (locked עֹלָה H5930) or sacrifice (זָבַח H2077) offered by either a native Israelite or a locked sojourner/resident alien (גֵּר H1616; Swete LXX τῶν υἱῶν τῶν προσηλύτων τῶν προσκειμένων ἐν ὑμῖν). Hiphil yiqtol יַעֲלֶה (עָלָה H5927, ‘causes to ascend / offers up’) matches the root of עֹלָה."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LEV-17-P1",
+      "is_poetry": false,
+      "analytical": "and does not bring it to [the] entrance of [the] tent of meeting to offer [make] it to YHWH, then that man shall be cut-off from his kin [people].",
+      "literary": "and does not bring it to the entrance of the tent of meeting to offer it to Yahweh, that man shall be cut off from his people.",
+      "dynamic": "and does not bring it to the entrance of the tent of meeting to sacrifice it to Yahweh must be cut off from his people.",
+      "exegetical_note": "VERIFIED QUMRAN DSS: 4QLevᵈ (4Q26, extant 17:2–11). Ninth and final H3068 token (לַיהוָה) in Leviticus 17. Parallels v. 4 directly: any unauthorized sacrifice outside the locked tent of meeting incurs the Niphal karet excision penalty וְנִכְרַת ... מֵעַמָּיו (locked כָּרַת H3772 ‘cut off’ + plural עַמִּים from עַם H5971 with 3ms suffix, literally ‘from his kinspeople / kin,’ Swete LXX singular ἐκ τοῦ λαοῦ αὐτοῦ). Cultic infinitive לַעֲשׂוֹת (עָשָׂה H6213, ‘to prepare / offer / sacrifice’; Swete LXX ποιῆσαι) carries its technical Levitical sacrificial force (cf. 16:9, 24)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LEV-17-P2",
+      "is_poetry": false,
+      "analytical": "And any man whatever from [the] house of Israel or from the sojourner who sojourns in their midst who eats any blood, I will set my face against the living-being [person] who eats the blood, and I will cut him [her] off from [the] midst of his [her] people.",
+      "literary": "If anyone of the house of Israel or of the sojourners who reside among them eats any blood, I will set my face against the person who eats the blood and will cut that person off from among his people.",
+      "dynamic": "If any Israelite or any resident alien living among them eats any blood, I will set my face against the person who eats blood and cut that person off from the people.",
+      "exegetical_note": "VERIFIED QUMRAN DSS: 4QLevᵈ (4Q26, extant 17:2–11). THREE OSHB OVERRIDES: מִבֵּית (H1004, ‘from the house of’) prints ‘between’; הַגָּר (גּוּר H1481a, ‘who sojourns / resides’) prints ‘dread; be afraid’; and עַמָּהּ (עַם H5971, ‘his/her people’) prints ‘kinsman.’ Escalating from the passive karet formula of vv. 4 and 9 (וְנִכְרַת), Yahweh now intervenes personally in dramatic first-person divine speech: וְנָתַתִּי פָנַי בַּנֶּפֶשׁ ... וְהִכְרַתִּי אֹתָהּ (‘I will set my face against that person ... and I will cut them off,’ Hiphil of locked כָּרַת H3772; Swete LXX ἐπιστήσω τὸ πρόσωπόν μου ... καὶ ἀπολῶ αὐτήν)—the unmistakable idiom of direct divine judicial hostility (recurring in Lev 20:3, 5, 6; 26:17). Notice the feminine singular participle הָאֹכֶלֶת and 3fs suffixes אֹתָהּ / עַמָּהּ agree grammatically with feminine noun נֶפֶשׁ (locked H5315, ‘living being / person’), applying equally to men and women, native Israelites and resident aliens (cf. Gen 9:4; Lev 3:17; 7:26–27)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LEV-17-P2",
+      "is_poetry": false,
+      "analytical": "For [the] life [nepeš] of the flesh [is] in the blood, and I myself have given it to you upon the altar to make-atonement for your lives; for the blood—it makes-atonement by [virtue of] the life.",
+      "literary": "For the life of the flesh is in the blood, and I have given it to you on the altar to make atonement for your lives; for it is the blood that makes atonement by the life.",
+      "dynamic": "For the life of a creature is in its blood, and I have given it to you to make atonement for yourselves on the altar; it is the blood, because of the life in it, that makes atonement.",
+      "exegetical_note": "THEOLOGICAL CORNERSTONE OF BIBLICAL BLOOD ATONEMENT: VERIFIED QUMRAN DSS: 4QLevᵈ (4Q26, DJD XII) reaches its final extant verse in ch. 17 here (17:2–11; 11Q1 is lacunose across 17:6–16). TWO OSHB OVERRIDES: Both tokens of עַל (H5921, ‘upon / for’) print ‘forasmuch as.’ PENTATEUCHAL QERE PERPETUUM: Token #5 הִוא (written הוא, pointed הִוא, 3fs) agrees with feminine נֶפֶשׁ (‘life / living self,’ H5315). Notice the emphatic independent pronoun וַאֲנִי (‘and I myself’): sacrificial blood is not a human bribe offered to coerce God, but Yahweh’s own gracious gift placed upon the altar for human atonement (locked כָּפַר H3722). CRITICAL SYNTAX OF FINAL CLAUSE (כִּי־הַדָּם הוּא בַּנֶּפֶשׁ יְכַפֵּר): Emphatic resumptive pronoun הוּא highlights ‘the blood itself,’ while preposition בְּ in בַּנֶּפֶשׁ admits two classic grammatical parses: (1) beth instrumenti (instrumental—‘by means of / by virtue of the life [that is in it],’ directly supported by 17:11a ‘the life of the flesh is in the blood’ and 17:14 ‘its blood is with its life’); and (2) beth pretii (price / substitution—‘at the price of / in exchange for the life’), explicitly adopted by Swete LXX ἀντὶ τῆς ψυχῆς (‘in place of the life/soul’; Swete LXX also harmonizes 11a to v. 14 by reading πάσης σαρκὸς αἷμα αὐτοῦ ἐστιν ‘of all flesh is its blood’). Forms the direct Old Testament anchor for Heb 9:22 (‘without the shedding of blood there is no forgiveness’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LEV-17-P2",
+      "is_poetry": false,
+      "analytical": "Therefore I have said to [the] sons of Israel: No living-being [person] from among you shall eat blood, and the sojourner who sojourns in your midst shall not eat blood.",
+      "literary": "Therefore I have said to the people of Israel: No person among you shall eat blood, nor shall any sojourner who resides among you eat blood.",
+      "dynamic": "That is why I have told the Israelites: None of you may eat blood, nor may any resident alien living among you eat blood.",
+      "exegetical_note": "THREE OSHB OVERRIDES: Compound conjunction עַל־כֵּן (H5921 + H3651, ‘therefore / for this reason’; Swete LXX διὰ τοῦτο) prints ‘forasmuch as’ on both tokens, and הַגָּר (גּוּר H1481a, ‘who sojourns / resides’) prints ‘dread; be afraid.’ Draws the direct ethical consequence from the blood-atonement charter of v. 11: because blood carries God-given life (נֶפֶשׁ) consecrated solely for the altar, consumption of blood is strictly forbidden both to every Israelite (כָּל־נֶפֶשׁ ... לֹא־תֹאכַל, universal negation) and to every resident alien (locked גֵּר H1616) dwelling in Israel’s midst—a universal moral boundary later affirmed for Gentile believers at the Jerusalem Council (Acts 15:20, 29). (Zero extant Qumran witnesses survive across 17:12–16.)"
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LEV-17-P3",
+      "is_poetry": false,
+      "analytical": "And any man whatever from [the] sons of Israel or from the sojourner who sojourns in their midst who hunts a catch [game] of wild-animal or bird that may be eaten shall pour out its blood and cover it with the dust.",
+      "literary": "Any one of the people of Israel, or of the sojourners who reside among them, who hunts any wild animal or bird that may be eaten shall pour out its blood and cover it with dust.",
+      "dynamic": "Any Israelite or any resident alien living among them who hunts any wild animal or bird that is permitted for food must drain out its blood and cover it with dust.",
+      "exegetical_note": "WLC opens the second paragraph break of ch. 17, extending blood reverence beyond domesticated sacrificial herds (vv. 3–9) to wild game. FOUR CRITICAL OSHB OVERRIDES: הַגָּר (גּוּר H1481a, ‘sojourns / resides’) prints ‘dread; be afraid’; Qal yiqtol יָצוּד (צוּד H6679a, ‘hunts’; paired with cognate accusative צֵיד H6718 ‘catch / game’; Swete LXX θηρεύσῃ θήρευμα) erroneously prints homograph ‘supply oneself with provisions’; חַיָּה (H2416c, ‘wild animal’) prints ‘kinsfolk’; and אוֹ (H176, ‘or’) prints ‘desire.’ Non-sacrificial clean wild animals (e.g., deer, gazelle, Deut 12:15) and permitted birds (אֲשֶׁר יֵאָכֵל, Niphal ‘that may be eaten’ per Lev 11) cannot be brought to the altar, yet their lifeblood must still be returned reverently to the Creator by draining it out (וְשָׁפַךְ, H8210) and covering it (Piel וְכִסָּהוּ, H3680) with locked עָפָר (‘dust,’ H6083; Swete LXX τῇ γῇ ‘with the earth’; cf. Gen 4:10; Job 16:18; Ezek 24:7–8)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LEV-17-P3",
+      "is_poetry": false,
+      "analytical": "For [as for the] life of all flesh, its blood [is] in [with] its life; and I said to [the] sons of Israel: [The] blood of any flesh you shall not eat, for [the] life of all flesh—its blood [is] it; everyone who eats it shall be cut-off.",
+      "literary": "For the life of every creature—its blood is its life. Therefore I have said to the people of Israel: You shall not eat the blood of any creature, for the life of every creature is its blood; whoever eats it shall be cut off.",
+      "dynamic": "Because the life of every creature is bound up in its blood, I have told the Israelites: You must never eat the blood of any creature, for the life of every creature is its blood; anyone who eats it must be cut off.",
+      "exegetical_note": "PENTATEUCHAL QERE PERPETUUM: Token #21 הִוא (written הוא, pointed הִוא, 3fs) agrees with feminine נֶפֶשׁ (‘life,’ H5315). Reinforces v. 11 with a solemn twofold aphorism anchoring the universal blood prohibition: first, the densely phrased כִּי־נֶפֶשׁ כָּל־בָּשָׂר דָּמוֹ בְנַפְשׁוֹ הוּא (lit. ‘for [the] life of all flesh, its blood is in/with/as its life,’ where בְּ functions either as beth essentiae ‘equivalent to its life’ or accompaniment ‘bound up with its life,’ directly clarifying בַּנֶּפֶשׁ in v. 11; Swete LXX simplifies both clauses identically to ἡ γὰρ ψυχὴ πάσης σαρκὸς αἷμα αὐτοῦ ἐστιν); and second, the stark equation כִּי נֶפֶשׁ כָּל־בָּשָׂר דָּמוֹ הִוא (‘for the life of all flesh is its blood’). Concluding verdict כָּל־אֹכְלָיו יִכָּרֵת (construct plural participle + 3ms suffix ‘all its eaters’ governing singular Niphal verb יִכָּרֵת, locked כָּרַת H3772 ‘shall be cut off’) seals the prohibition unconditionally."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LEV-17-P3",
+      "is_poetry": false,
+      "analytical": "And every living-being [person] who eats a carcass [what died naturally] or what was torn [by wild beasts], whether among the native-born or among the sojourner, shall wash his garments and bathe in water and be unclean until the evening; then he shall be clean.",
+      "literary": "And every person who eats what dies of itself or what is torn by beasts, whether native-born or a sojourner, shall wash his clothes and bathe himself in water and be unclean until the evening; then he shall be clean.",
+      "dynamic": "Anyone, whether native-born or resident alien, who eats an animal found dead or torn by wild beasts must wash his clothes and bathe in water; he will remain ceremonially unclean until evening, and then he will be clean.",
+      "exegetical_note": "Addresses animals whose blood was never properly drained because they died naturally (נְבֵלָה H5038, ‘carcass / what dies of itself’; Swete LXX θνησιμαῖον) or were mauled by predators (טְרֵפָה H2966, ‘what is torn by wild beasts’; Swete LXX θηριάλωτον). While Exod 22:31 (MT 22:30) and Deut 14:21 prohibit Israelites from intentionally eating such meat (and Lev 22:8 forbids priests absolutely), Lev 17:15—consistent with Lev 11:39–40—provides the ritual purification remedy for inadvertent or survival consumption, applying identically to the native-born (אֶזְרָח H249) and the locked sojourner/resident alien (גֵּר H1616): laundering garments (כָּבַס H3526), bathing (רָחַץ H7364), and remaining locked unclean (טָמֵא H2930) until sundown (עַד־הָעֶרֶב). Note the grammatical gender shift from feminine subject נֶפֶשׁ (governing 3fs תֹּאכַל) to masculine singular verbs and suffix (וְכִבֶּס בְּגָדָיו וְרָחַץ ... וְטָמֵא ... וְטָהֵר) by sense."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LEV-17-P3",
+      "is_poetry": false,
+      "analytical": "But if he does not wash [his garments] and does not bathe his flesh, then he shall bear his iniquity.’”",
+      "literary": "But if he does not wash them or bathe his body, he shall bear his iniquity.’”",
+      "dynamic": "But if he does not wash his clothes and bathe his body, he will bear the guilt of his wrongdoing.’”",
+      "exegetical_note": "Concludes Leviticus 17 and closes both the embedded Mosaic proclamation (opened in v. 8) and Yahweh’s outer speech (opened in v. 2). Refusing to perform the accessible evening-purification rite of v. 15 transforms remediable ritual defilement into culpable moral guilt: וְנָשָׂא עֲוֺנוֹ (Qal weqatal of נָשָׂא H5375 ‘lift / bear’ + עָוֺן H5771 ‘iniquity / guilt / liability to punishment’; Swete LXX λήμψεται ἀνόμημα αὐτοῦ; cf. Lev 5:1, 17; 7:18; 19:8), jeopardizing the purity of the camp and sanctuary. Notice Swete LXX explicitly fills out the elliptical Hebrew verbs by supplying τὰ ἱμάτια (‘the clothes’) after πλύνῃ and ὕδατι (‘with water’) after λούσηται."
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "book_code": "1SA",
+  "book_name": "1 Samuel",
+  "chapter": 16,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1SA-16-P1",
+      "title": "Samuel Anoints David at Bethlehem",
+      "start_verse": 1,
+      "end_verse": 13
+    },
+    {
+      "id": "1SA-16-P2",
+      "title": "The Harmful Spirit on Saul and David’s Service with the Lyre",
+      "start_verse": 14,
+      "end_verse": 23
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1SA-16-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Samuel, “Until when [are] you mourning over Saul, while I have rejected him from reigning over Israel? Fill your horn [with] oil and go; I will send you to Jesse the Bethlehemite, for I have seen [provided] among his sons for myself a king.”",
+      "literary": "Yahweh said to Samuel, “How long will you mourn over Saul, now that I have cast him off from reigning over Israel? Fill your horn with oil and go on your way; I am sending you to Jesse the Bethlehemite, for I have selected a king for myself from among his sons.”",
+      "dynamic": "Yahweh said to Samuel, “How long will you go on grieving for Saul, now that I have rejected him as king over Israel? Fill your horn with oil and set out; I am sending you to Jesse of Bethlehem, because I have selected one of his sons to be king for myself.”",
+      "exegetical_note": "WLC paragraph start (1st of 5 in ch. 16: vv. 1, 3, 13, 14, 17). CHAPTER 16 AUDIT & VERIFIED QUMRAN BOUNDS: 23 verses (all prose), 373 WLC tokens, strictly 16× H3068 (יְהוָה: vv. 1, 2 [2×], 4, 5, 6, 7 [2×], 8, 9, 10, 12, 13, 14 [2×], 18; YHWH in OAV, Yahweh in OLV/ODV), 3× H430 (אֱלֹהִים: vv. 15, 16, 23), 0 Masoretic Ketiv/Qere pairs, and 23/23 Swete LXX (Codex Vaticanus [B]) aligned. STRICT DSS BOUNDS: 4QSamᵇ (4Q52, DJD XVII, c. 250 BCE) is extant strictly at 16:1–11; 4QSamᵃ (4Q51) is completely absent in ch. 16 (never cite 4QSamᵃ for ch. 16!). LEXICAL NOTES: Contains H3068 #1 of 16. Connects immediately to 15:35 via מִתְאַבֵּל (‘mourning,’ אָבַל H56). Overrides OSHB ‘thou’ (H859) and ‘forasmuch as’ (עַל H5921). Notice the anointing vessel shifts from Saul’s fragile clay flask (פַּךְ 10:1) to a durable animal horn (קֶרֶן H7161, echoing Hannah’s royal ‘horn of his anointed one’ in 2:10!). Verb רָאִיתִי (‘I have seen/provided for myself,’ cf. Gen 22:8) introduces the chapter’s keynote of divine ‘seeing’ (vv. 6–7, 12, 17–18) and links directly back to the genealogy of Jesse of Bethlehem in Ruth 4:17–22."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1SA-16-P1",
+      "is_poetry": false,
+      "analytical": "And Samuel said, “How can I go? If Saul hears, then he will kill me.” And YHWH said, “A heifer of [the] herd you shall take in your hand, and you shall say, ‘To sacrifice to YHWH I have come.’",
+      "literary": "Samuel asked, “How can I go? If Saul hears of it, he will kill me.” Yahweh replied, “Take a heifer from the herd with you and say, ‘I have come to sacrifice to Yahweh.’",
+      "dynamic": "Samuel protested, “How can I go? If Saul finds out, he will kill me!” Yahweh instructed him, “Take a young cow with you and say, ‘I have come to offer a sacrifice to Yahweh.’",
+      "exegetical_note": "Extant in 4QSamᵇ (4Q52, DJD XVII: 16:1–11). Contains 2× H3068 (#2–3 of 16). Samuel’s candid fear (‘and Saul will hear and kill me,’ weqatal conditional sequence וְשָׁמַע ... וַהֲרָגָנִי) signals Saul’s dangerous paranoia well before the Nob massacre of ch. 22. Yahweh provides a genuine, lawful pretext—a sacrificial fellowship meal with a heifer (עֶגְלַת בָּקָר, literally ‘young cow of the herd’)—protecting both prophet and future king from premature treason charges while conducting real worship at Bethlehem."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1SA-16-P1",
+      "is_poetry": false,
+      "analytical": "And you shall invite Jesse to the sacrifice, and I myself will make-known to you that which you shall do; and you shall anoint for me him whom I name [say] to you.”",
+      "literary": "Invite Jesse to the sacrifice, and I will show you what you shall do; and you shall anoint for me the one whom I indicate to you.”",
+      "dynamic": "Invite Jesse to the sacrifice, and I will let you know what to do. You are to anoint for me the one I point out to you.”",
+      "exegetical_note": "WLC paragraph start (2nd of 5 in ch. 16). Extant in 4QSamᵇ (4Q52, 16:1–11). Emphatic pronoun וְאָנֹכִי (‘and I myself’) underscores Yahweh’s sole initiative in choosing Israel’s next monarch—withholding the son’s identity until the climactic reveal in v. 12. MORPHOLOGICAL NOTE: Automated OSHB mis-tags the 2ms object suffix on Hiphil אוֹדִיעֲךָ (‘I will make known to you,’ יָדַע H3045) as Sp2mp, though it is unambiguously singular addressed to Samuel (matching 2ms תַּעֲשֶׂה, וּמָשַׁחְתָּ, אֵלֶיךָ)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1SA-16-P1",
+      "is_poetry": false,
+      "analytical": "And Samuel did that which YHWH spoke, and he came [to] Bethlehem. And [the] elders of the city came-trembling to meet him, and he [or: they] said, “[Is] your coming peace?”",
+      "literary": "Samuel did what Yahweh commanded and came to Bethlehem. The elders of the town came trembling to meet him and asked, “Do you come in peace?”",
+      "dynamic": "Samuel carried out Yahweh’s instructions and traveled to Bethlehem. The town elders came out trembling to meet him and asked, “Do you bring peace?”",
+      "exegetical_note": "Extant in 4QSamᵇ (4Q52, 16:1–11). Contains H3068 #4 of 16. Verb וַיֶּחֶרְדוּ (חָרַד H2729, ‘trembled / hurried in alarm’) reveals the awe and dread surrounding the aged prophet’s sudden, unannounced visit—perhaps after reports of Samuel’s dramatic rupture with Saul and execution of Agag (ch. 15). Note MT’s singular speech verb וַיֹּאמֶר (‘and he [one of them / collectively] said’) corresponds to plural εἶπαν (‘and they said’) in Swete LXX (B), which also appends the archaic title ὁ βλέπων (‘the seer,’ cf. 9:9) onto the elders’ anxious greeting שָׁלֹם בּוֹאֶךָ (‘[Is] your coming shalom/peace?’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1SA-16-P1",
+      "is_poetry": false,
+      "analytical": "And he said, “Peace! To sacrifice to YHWH I have come. Consecrate-yourselves and come with me to the sacrifice.” And he consecrated Jesse and his sons and invited them to the sacrifice.",
+      "literary": "He answered, “In peace. I have come to sacrifice to Yahweh. Consecrate yourselves and come with me to the sacrifice.” Then he consecrated Jesse and his sons and invited them to the sacrifice.",
+      "dynamic": "“Yes, in peace,” Samuel assured them. “I have come to offer a sacrifice to Yahweh. Consecrate yourselves and join me at the sacrifice.” He also consecrated Jesse and his sons and invited them to the sacrificial meal.",
+      "exegetical_note": "Extant in 4QSamᵇ (4Q52, 16:1–11). Contains H3068 #5 of 16. Obeys locked H6942 קָדַשׁ (Hithpael imperative הִתְקַדְּשׁוּ ‘consecrate yourselves’ + Piel וַיְקַדֵּשׁ ‘and he consecrated’—ritual purification by washing and abstinence prior to a sacred fellowship meal, cf. Exod 19:10–15). Samuel quietly separates Jesse’s household for private consecration while keeping the town elders occupied with preparations. Swete LXX (B) translates וּבָאתֶם אִתִּי בַּזָּבַח freely as καὶ εὐφράνθητε μετ᾽ ἐμοῦ σήμερον (‘and rejoice with me today’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1SA-16-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when they came, that he looked-at Eliab and said, “Surely before YHWH [stands] his anointed-one!”",
+      "literary": "When they arrived, he looked at Eliab and thought, “Surely Yahweh’s anointed one stands before him.”",
+      "dynamic": "When they arrived, Samuel caught sight of Eliab and thought to himself, “Surely this man standing before Yahweh is his anointed one!”",
+      "exegetical_note": "Extant in 4QSamᵇ (4Q52, 16:1–11). Contains H3068 #6 of 16 and locked H4899 מָשִׁיחַ (‘anointed-one’ in OAV, ‘anointed one’ in OLV/ODV; Swete LXX [B] χριστὸς αὐτοῦ). Samuel’s inner monologue (וַיֹּאמֶר ‘and he said [in his heart]’) immediately reveals that even Israel’s greatest prophet is still dazzled by impressive royal stature—the very trait that had marked Saul in 9:2 and 10:23! Firstborn אֱלִיאָב (Eliab, H446, ‘my God is father’) will reappear as David’s irritable eldest brother on the Elah battlefield (17:28)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1SA-16-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Samuel, “Do not look at his appearance or at [the] height of his stature, for I have rejected him; for [it is] not what humankind sees—for humankind sees to the eyes, while YHWH sees to the heart.”",
+      "literary": "But Yahweh said to Samuel, “Do not fix your gaze on his appearance or his towering stature, for I have rejected him. For it is not as mortals see: human beings see what is before the eyes, but Yahweh sees into the heart.”",
+      "dynamic": "But Yahweh told Samuel, “Pay no attention to his handsome face or his towering build, because I have rejected him. I do not judge the way people do: human beings see only what meets their eyes, while Yahweh looks deep into the heart.”",
+      "exegetical_note": "Extant in 4QSamᵇ (4Q52, DJD XVII: 16:1–11 — NOT 4QSamᵃ, which is absent in ch. 16!). Contains 2× H3068 (#7–8 of 16). Overrides automated OSHB ‘spring’ trap on לַעֵינַיִם (עַיִן H5869, ‘to the eyes’). THEOLOGICAL CENTERPIECE OF 1 SAMUEL: Directly answers 13:14 (‘a man according to his heart’) by rebuking Samuel’s attraction to physical imposingness (גְּבֹהַּ קוֹמָתוֹ ‘height of his stature,’ echoing Saul’s height in 9:2; 10:23) with verb מְאַסְתִּיהוּ (‘I have rejected/passed over him,’ the same root מָאַס H3988 used of Saul in 15:23, 26; 16:1!). Notice MT’s famously compressed syntax כִּי לֹא אֲשֶׁר יִרְאֶה הָאָדָם (literally ‘for not what humankind sees’—filled out explicitly in Swete LXX [B] ὅτι οὐχ ὡς ἐμβλέψεται ἄνθρωπος, ὄψεται ὁ θεός ‘for not as a human looks will God see’), contrasting human appraisal limited to what meets the physical eyes (לַעֵינַיִם, Swete εἰς πρόσωπον ‘at the face’) with Yahweh’s penetrating scrutiny of the inner character, will, and loyalty (לַלֵּבָב ‘to the heart,’ H3824)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1SA-16-P1",
+      "is_poetry": false,
+      "analytical": "Then Jesse called to Abinadab and made him pass before Samuel; and he said, “Neither this-one has YHWH chosen.”",
+      "literary": "Then Jesse called Abinadab and had him pass before Samuel. But Samuel said, “Yahweh has not chosen this one either.”",
+      "dynamic": "Next Jesse called Abinadab and brought him forward before Samuel, but Samuel said, “Yahweh has not chosen this one either.”",
+      "exegetical_note": "Extant in 4QSamᵇ (4Q52, 16:1–11). Contains H3068 #9 of 16 (Swete LXX [B] renders ὁ θεός ‘God’). Begins the dramatic folkloric-theological procession of Jesse’s sons passing (Hiphil וַיַּעֲבִרֵהוּ ‘made him pass’) in descending birth order, with Samuel introducing the verb of sovereign election בָּחַר (H977, ‘choose,’ repeated in vv. 9–10 and echoed in 2 Sam 6:21; Ps 78:70). Second son אֲבִינָדָב (Abinadab, H41, ‘my father is noble’) later marches with Eliab and Shammah in Saul’s army (17:13)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1SA-16-P1",
+      "is_poetry": false,
+      "analytical": "Then Jesse made Shammah pass; and he said, “Neither this-one has YHWH chosen.”",
+      "literary": "Then Jesse had Shammah pass by. And Samuel said, “Yahweh has not chosen this one either.”",
+      "dynamic": "Then Jesse presented Shammah, and Samuel said, “Nor has Yahweh chosen this one.”",
+      "exegetical_note": "Extant in 4QSamᵇ (4Q52, 16:1–11). Contains H3068 #10 of 16. Third son שַׁמָּה (Shammah, H8048; spelled Shimea in 1 Chr 2:13 and Shimeah in 2 Sam 13:3, father of Jonadab and Jonathan the giant-slayer in 2 Sam 21:21) likewise receives the terse refrain גַּם־בָּזֶה לֹא־בָחַר יְהוָה, building suspense toward the unexpected youngest son."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1SA-16-P1",
+      "is_poetry": false,
+      "analytical": "Thus Jesse made seven of his sons pass before Samuel; and Samuel said to Jesse, “YHWH has not chosen [any] among these.”",
+      "literary": "In this way Jesse had seven of his sons pass before Samuel, and Samuel said to Jesse, “Yahweh has not chosen any of these.”",
+      "dynamic": "Jesse brought seven of his sons in turn before Samuel, yet Samuel told Jesse, “Yahweh has not chosen any of these.”",
+      "exegetical_note": "Extant in 4QSamᵇ (4Q52, 16:1–11). Contains H3068 #11 of 16. Seven sons pass by—the traditional number of completeness—yet David will stand as the unexpected eighth (consistent with 17:12 ‘Jesse had eight sons’; compare 1 Chr 2:13–15, which lists seven total sons with David seventh, likely omitting an unnamed son who died childless)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1SA-16-P1",
+      "is_poetry": false,
+      "analytical": "And Samuel said to Jesse, “Are the young-men complete [all here]?” And he said, “Still there remains the youngest [smallest], and behold, [he is] shepherding among the flock.” And Samuel said to Jesse, “Send and fetch him, for we will not sit-down [around the table] until his coming here.”",
+      "literary": "Then Samuel asked Jesse, “Are all your sons here?” He answered, “There still remains the youngest, and he is tending the sheep.” Samuel said to Jesse, “Send and bring him, for we will not sit down to eat until he arrives here.”",
+      "dynamic": "Then Samuel asked Jesse, “Are these all the sons you have?” “There is still the youngest,” Jesse replied, “out in the fields tending the sheep.” Samuel told Jesse, “Send for him right away! We will not sit down to the meal until he gets here.”",
+      "exegetical_note": "Extant in 4QSamᵇ (4Q52, DJD XVII: 16:1–11 — final verse of ch. 16 surviving in 4QSamᵇ!). Jesse did not even bother summoning הַקָּטָן (‘the smallest/youngest,’ H6996—recalling Israel’s recurring motif of the overlooked younger brother: Isaac, Jacob, Joseph, Gideon, and now David!). His vocation רֹעֶה בַּצֹּאן (‘shepherding among the flock’) supplies the foundational ANE and biblical metaphor for Israel’s ideal messianic king (2 Sam 5:2; 7:8; Ps 78:70–72; Ezek 34:23). Rare verb לֹא־נָסֹב (סָבַב H5437, literally ‘we will not turn/circle around [the banquet table],’ Swete LXX [B] οὐ μὴ κατακλιθῶμεν ‘we will not recline’) halts the entire sacrificial feast until the shepherd boy arrives."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1SA-16-P1",
+      "is_poetry": false,
+      "analytical": "So he sent and brought him in; and he [was] ruddy, with handsome [beautiful] eyes and good of appearance. And YHWH said, “Arise, anoint him, for this [is] he!”",
+      "literary": "So he sent and brought him in. Now he was ruddy, with fine eyes and a handsome appearance. And Yahweh said, “Arise, anoint him, for this is the one!”",
+      "dynamic": "So Jesse sent for him and brought him in. He had a healthy ruddy complexion, bright handsome eyes, and a striking appearance. Then Yahweh said, “Get up and anoint him—this is the one!”",
+      "exegetical_note": "Contains H3068 #12 of 16. Overrides automated OSHB traps on עֵינַיִם (H5869, ‘eyes,’ NOT ‘spring’) and קוּם (H6965, ‘arise,’ NOT ‘Leb Qamay’). Vivid threefold portrait—אַדְמוֹנִי (‘ruddy / reddish-brown / glowing complexion,’ H132, elsewhere only of Esau in Gen 25:25 and David again in 17:42; Swete LXX [B] πυρράκης), יְפֵה עֵינַיִם (‘beautiful/bright of eyes’), and טוֹב רֹאִי (‘good of appearance,’ H7210)—balances v. 7: David is not chosen because of height, yet his appearance shines with vitality. Narrative artistry in MT withholds David’s personal name until the anointing moment in v. 13 (whereas Swete LXX [B] inserts Δαυείδ early: Ἀνάστα καὶ χρίσον τὸν Δαυείδ, ὅτι οὗτος ἀγαθός ἐστιν ‘Arise and anoint David, for this one is good’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1SA-16-P1",
+      "is_poetry": false,
+      "analytical": "And Samuel took the horn of oil and anointed him in [the] midst of his brothers; and [the] Spirit of YHWH rushed-mightily upon David from that day and onward. And Samuel arose and went to Ramah.",
+      "literary": "Then Samuel took the horn of oil and anointed him in the midst of his brothers; and the Spirit of Yahweh rushed powerfully upon David from that day onward. Then Samuel arose and went to Ramah.",
+      "dynamic": "So Samuel took the horn of oil and anointed him right there in the presence of his brothers. From that day forward, the Spirit of Yahweh came powerfully upon David. Then Samuel set out and returned to Ramah.",
+      "exegetical_note": "WLC paragraph start (3rd of 5 in ch. 16). Contains H3068 #13 of 16. Overrides OSHB ‘Leb Qamay’ on וַיָּקָם (H6965). CLIMACTIC FIRST NAMING OF DAVID: Only as the oil flows and the Spirit descends does MT pronounce the name דָּוִד (David, H1732, ‘beloved’ or ‘commander/chieftain’). Dynamic verb וַתִּצְלַח (צָלַח II H6743, ‘rushed/leaped mightily upon,’ Swete LXX [B] ἐφήλατο; previously used of temporary charismatic empowerment on Othniel, Samson, and Saul in Judg 14:6, 19; 15:14; 1 Sam 10:6, 10; 11:6) is uniquely qualified here by מֵהַיּוֹם הַהוּא וָמָעְלָה (‘from that day and upward/onward’—marking an enduring royal endowment that remains with David!). Preposition בְּקֶרֶב אֶחָיו (‘in the midst of his brothers’) can also suggest ‘from among his brothers,’ noting the secrecy of the Bethlehem rite."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1SA-16-P2",
+      "is_poetry": false,
+      "analytical": "Now [the] Spirit of YHWH departed from with Saul, and a harmful [distressing] spirit from YHWH terrified [tormented] him.",
+      "literary": "Now the Spirit of Yahweh had departed from Saul, and a harmful spirit from Yahweh tormented him.",
+      "dynamic": "Meanwhile, the Spirit of Yahweh had left Saul, and a troubling spirit from Yahweh began tormenting him.",
+      "exegetical_note": "WLC paragraph start (4th of 5 in ch. 16). Contains 2× H3068 (#14–15 of 16). PIVOTAL THEOLOGICAL CONTRAST: Directly juxtaposes David’s Spirit-anointing (v. 13) with Saul’s spiritual dispossession (סָרָה ‘turned aside/departed,’ סוּר H5493, echoing Samson in Judg 16:20 and David’s plea in Ps 51:13). THEOLOGICAL CRUX (רוּחַ־רָעָה מֵאֵת יְהוָה): Obeys locked phrasing (‘harmful spirit from YHWH/Yahweh’ in OAV/OLV, ‘troubling spirit from Yahweh’ in ODV). Adjective רָעָה (H7451) here signifies an injurious, distressing, or tormenting spirit—not moral evil in God, but a judicial spirit of affliction permitted and dispatched within Yahweh’s absolute sovereignty (compare Judg 9:23; 1 Kgs 22:19–23). Piel verb וּבִעֲתַתּוּ (בָּעַת H1204, ‘terrified/assailed with dread/tormented’; Swete LXX [B] ἔπνιγεν ‘choked/strangled’) captures dark psychological anguish and fits of terror."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1SA-16-P2",
+      "is_poetry": false,
+      "analytical": "And [the] servants of Saul said to him, “Behold, please, a harmful spirit of God [is] terrifying [tormenting] you.",
+      "literary": "Saul’s servants said to him, “Look now, a harmful spirit from God is tormenting you.",
+      "dynamic": "Saul’s attendants said to him, “Look, a troubling spirit from God is tormenting you.",
+      "exegetical_note": "Contains H430 #1 of 3 in ch. 16 (רוּחַ־אֱלֹהִים רָעָה ‘a harmful spirit of/from God’; Swete LXX [B] reads πνεῦμα Κυρίου πονηρόν ‘an evil spirit of the Lord’). Saul’s courtiers recognize the divine origin of his distress—using the same Piel root בָּעַת (participle מְבַעִתֶּךָ ‘is terrifying/tormenting you’) as the narrator in v. 14—yet seek musical therapy rather than spiritual repentance."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1SA-16-P2",
+      "is_poetry": false,
+      "analytical": "Let our lord speak, please—your servants [are] before you—let them seek a man knowing [how to] play on the lyre; and it shall come-to-pass, when a harmful spirit of God is upon you, that he will play with his hand, and it will be well for you.”",
+      "literary": "Let our lord now command your servants who stand before you to seek out a man who is skilled in playing the lyre; and when the harmful spirit from God is upon you, he will play it with his hand, and you will be well.”",
+      "dynamic": "Your Majesty, give the word to your servants standing here before you, and we will search for someone skilled at playing the lyre. Whenever the troubling spirit from God comes over you, he will play his instrument, and you will feel better.”",
+      "exegetical_note": "Contains H430 #2 of 3 in ch. 16. MORPHOLOGICAL TRAP OVERRIDE: Pausal prepositional suffix לָךְ (‘for you’) at the end of the verse is mis-tagged Sp2fs in OSHB (HR/Sp2fs), but is unequivocally pausal 2ms addressed by the courtiers to King Saul! Overrides OSHB ‘forasmuch as’ on עָלֶיךָ (H5921). Instrument הַכִּנּוֹר (‘the lyre,’ H3658, Swete LXX [B] κινύρα—a small portable stringed lyre played by hand, NOT a large modern concert harp) was famed in the ancient Near East both for soothing troubled minds and accompanying prophetic inspiration (cf. 10:5; 2 Kgs 3:15). Note Swete LXX (B) omits ‘of God’ here and adds καὶ ἀναπαύσει σε (‘and it will give you rest’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1SA-16-P2",
+      "is_poetry": false,
+      "analytical": "And Saul said to his servants, “See [provide], please, for me a man doing-well to play, and bring [him] to me.”",
+      "literary": "So Saul said to his servants, “Provide for me a man who can play well, and bring him to me.”",
+      "dynamic": "So Saul told his attendants, “Find me someone who plays well, and bring him to me.”",
+      "exegetical_note": "WLC paragraph start (5th of 5 in ch. 16). Subtle narrative irony connects Saul’s command רְאוּ־נָא לִי (‘see/provide for me,’ verb רָאָה H7200) directly back to Yahweh’s words in v. 1 (רָאִיתִי ... לִי ‘I have seen/provided for myself a king’): unknowingly, Saul’s search for a court musician draws Yahweh’s newly anointed successor straight into his own palace!"
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1SA-16-P2",
+      "is_poetry": false,
+      "analytical": "Then one of the young-men answered and said, “Behold, I have seen a son of Jesse the Bethlehemite knowing [how to] play, and a mighty-man of valor [strength], and a man of war, and discerning of speech [word], and a man of [handsome] form, and YHWH [is] with him.”",
+      "literary": "One of the young men spoke up and said, “I have seen a son of Jesse the Bethlehemite—one skilled at playing, a man of valor, a warrior, discerning in speech, of fine presence, and Yahweh is with him.”",
+      "dynamic": "One of the young attendants answered, “I know a son of Jesse of Bethlehem who is a gifted musician. He is also a brave warrior, well-spoken, handsome, and above all, Yahweh is with him.”",
+      "exegetical_note": "Contains H3068 #16 of 16 in ch. 16 (completing the chapter total). Remarkably rich sixfold royal profile of David—uniting artistic mastery (יֹדֵעַ נַגֵּן ‘knowing how to play’), locked H1368 + H2428 גִּבּוֹר חַיִל (‘a mighty man of valor/standing,’ directly fulfilling Saul’s recruitment habit noted at 14:52!), martial prowess (אִישׁ מִלְחָמָה ‘man of war’), verbal wisdom (נְבוֹן דָּבָר ‘discerning of speech,’ Niphal participle of בִּין H995), handsome bearing (אִישׁ תֹּאַר ‘man of form,’ H8389), and the climactic covenant blessing וַיהוָה עִמּוֹ (‘and Yahweh is with him,’ echoing 3:19 of Samuel and recurring across David’s rise in 17:37; 18:12, 14, 28!). Note Swete LXX (B) renders גִּבּוֹר חַיִל as ἀνὴρ συνετός (‘a discerning man’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1SA-16-P2",
+      "is_poetry": false,
+      "analytical": "So Saul sent messengers to Jesse and said, “Send to me David your son, who [is] with the flock.”",
+      "literary": "Therefore Saul sent messengers to Jesse, saying, “Send me your son David, who is with the sheep.”",
+      "dynamic": "So Saul sent messengers to Jesse with the order: “Send me your son David, the one out with the sheep.”",
+      "exegetical_note": "Saul personally summons David (דָּוִד) straight from tending the flock (אֲשֶׁר בַּצֹּאן, echoing v. 11)—fulfilling Samuel’s earlier warning that Israel’s king would requisition their sons into royal service (8:11), yet providentially positioning David inside the royal court to learn statesmanship and military life."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1SA-16-P2",
+      "is_poetry": false,
+      "analytical": "And Jesse took a donkey [laden with] bread and a skin of wine and one kid of [the] goats, and he sent [them] by [the] hand of David his son to Saul.",
+      "literary": "Jesse took a donkey laden with bread, a skin of wine, and a young goat, and sent them to Saul by his son David.",
+      "dynamic": "Jesse loaded a donkey with bread, a wineskin, and a young goat, and sent them as a gift to Saul with his son David.",
+      "exegetical_note": "Traditional court-homage gift (compare 10:3–4; 17:17–18; 25:18). TEXTUAL / VOCALIZATION VARIANT: MT points consonantal חמר as חֲמוֹר לֶחֶם (‘a donkey [laden with] bread,’ H2543, elliptical construct), whereas Swete LXX (B) transliterates γόμορ ἄρτων (‘a homer [dry measure] of loaves,’ reflecting alternative vocalization חֹמֶר H2563!). Primary tiers follow MT while documenting Swete’s crisp alternative vocalization."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1SA-16-P2",
+      "is_poetry": false,
+      "analytical": "And David came to Saul and stood before him; and he loved him greatly, and he became for him a bearer of weapons [armor-bearer].",
+      "literary": "So David came to Saul and entered his service. Saul loved him greatly, and David became his armor-bearer.",
+      "dynamic": "David arrived at Saul’s court and entered his service. Saul came to love him deeply and appointed him as his personal armor-bearer.",
+      "exegetical_note": "Court idiom וַיַּעֲמֹד לְפָנָיו (‘and he stood before him’ = ‘entered his royal attendance/service,’ repeated in v. 22, cf. Deut 1:38; 1 Kgs 10:8). Deep personal tragedy begins here: Saul genuinely ‘loved him greatly’ (וַיֶּאֱהָבֵהוּ מְאֹד)—making his later jealous descent into murderous hatred (18:8–11) all the more poignant. Appointment as נֹשֵׂא כֵלִים (‘armor-bearer,’ echoing Jonathan’s devoted companion in 14:1–14) was a position of supreme personal trust. Note that the tension between David’s permanent court service here (vv. 21–22) and Saul’s inquiry about David’s lineage in 17:55–58 is famously absent in the shorter ch. 17 of Swete LXX (B)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1SA-16-P2",
+      "is_poetry": false,
+      "analytical": "And Saul sent to Jesse, saying, “Let David stand, please, before me, for he has found favor in my eyes.”",
+      "literary": "Then Saul sent word to Jesse, saying, “Let David stay in attendance before me, for he has won favor in my eyes.”",
+      "dynamic": "Then Saul sent another message to Jesse: “Please let David stay in my service, for I am very pleased with him.”",
+      "exegetical_note": "Overrides automated OSHB ‘spring’ trap on בְּעֵינָי (‘in my eyes/sight,’ H5869). Jussive יַעֲמָד־נָא (‘let him stand/remain in attendance, please’) with covenantal idiom מָצָא חֵן בְּעֵינָי (‘he has found favor/grace in my eyes,’ H2580, echoing Ruth 2:2, 10, 13; 1 Sam 1:18) confirms David’s rapid rise in royal affection."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1SA-16-P2",
+      "is_poetry": false,
+      "analytical": "And it used-to-come-to-pass, whenever [the] spirit of God was upon [to] Saul, that David would take the lyre and play with his hand, and relief would come to Saul, and it would be well with him, and the harmful spirit would depart from upon him.",
+      "literary": "Whenever the spirit from God came upon Saul, David would take the lyre and play it with his hand; then relief would come to Saul, he would feel well, and the harmful spirit would depart from him.",
+      "dynamic": "From then on, whenever the spirit from God came over Saul, David would pick up his lyre and play. Relief would wash over Saul, he would feel well again, and the troubling spirit would leave him.",
+      "exegetical_note": "Contains H430 #3 of 3 in ch. 16 (רוּחַ־אֱלֹהִים ‘spirit of God’—omitting ‘harmful’ in clause 1 [whereas Swete LXX (B) explicitly inserts πνεῦμα πονηρόν ‘an evil spirit’] before naming it רוּחַ הָרָעָה ‘the harmful spirit’ at the close!). Overrides OSHB ‘forasmuch as’ on מֵעָלָיו (H5921). Iterative weqatal chain (וְהָיָה ... וְלָקַח ... וְנִגֵּן ... וְרָוַח ... וְסָרָה) depicts a recurring pattern of musical deliverance. Subtle Hebrew paronomasia links רוּחַ (‘spirit,’ H7307) with verb וְרָוַח (רָוַח H7304, ‘grew wide / breathed freely / found relief,’ Swete ἀνέψυχεν ‘was refreshed’)—closing the chapter on a poignant tableau in which the Spirit-anointed shepherd brings temporary peace to the tormented, Spirit-forsaken king."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 1,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-01-P1",
+      "title": "The Two Ways: The Flourishing Righteous and the Perishing Wicked",
+      "start_verse": 1,
+      "end_verse": 6
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-01-P1",
+      "is_poetry": true,
+      "analytical": "Blessed [How-happy] [is] the man\nwho has not walked in [the] counsel of [the] wicked,\nand in [the] way of sinners has not stood,\nand in [the] seat [assembly] of scoffers has not sat;",
+      "literary": "Blessed is the one\nwho does not walk in wicked counsel,\nnor stand on the path of sinners,\nnor sit where scoffers gather;",
+      "dynamic": "How fortunate is the one\nwho refuses advice from the wicked,\ndoes not linger where sinners tread,\nand never joins the company of mockers;",
+      "exegetical_note": "Masoretic paragraph start (opening of Book I and of the entire five-book Psalter, Sēper Tĕhillîm). Book and Psalm 1 overview: Psalms spans 150 chapters, 2,527 MT verses, and 19,589 WLC Hebrew tokens accented with the Masoretic poetic system (taʿămê ʾĕmet), organized into five books closing with doxologies (41:14; 72:18–19; 89:53; 106:48; 150:1–6) and attested more extensively among the Judean Desert scrolls than any other biblical book (notably 11QPsᵃ for Books IV–V). MT Psalms 1–8 align 1:1 with Swete LXX (Codex Vaticanus) before LXX merges MT 9–10 into LXX 9; Psalm 1 is untitled (MT = EV 1:1–6) and contains 2 occurrences of יְהוָה (vv. 2, 6). The opening beatitude אַשְׁרֵי (pl. const. of אֶשֶׁר, H835, 45× OT, 26× Psalms; Swete LXX ΜΑΚΑΡΙΟΣ) congratulates covenantal flourishing and is never applied to God (unlike passive participle בָּרוּךְ, H1288). Articular הָאִישׁ (‘the man,’ H376) is generic masculine for any faithful individual. Three gnomic qatals—הָלַךְ (‘walked’), עָמָד (‘stood’), and יָשָׁב (‘sat’)—trace a descending progression of entanglement across three social spheres: עֵצָה (‘counsel,’ H6098), דֶּרֶךְ (‘way/path,’ H1870), and מוֹשָׁב (‘seat/gathering,’ H4186), with לֵצִים (‘scoffers/mockers,’ from לוּץ H3887, 27× OT, 2× Psalms; LXX λοιμῶν, ‘pestilent ones’). WLC notes a Masoretic paseq divider and an accentuation difference between Codex Leningradensis and BHS in v. 1."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-01-P1",
+      "is_poetry": true,
+      "analytical": "rather, in [the] instruction [Torah] of YHWH [is] his delight,\nand on his instruction he meditates [murmurs] day and night.",
+      "literary": "instead, their delight lies in Yahweh’s instruction,\nand over his instruction they meditate by day and by night.",
+      "dynamic": "instead, they find their joy in the teaching of Yahweh,\nand reflect on his instruction day and night.",
+      "exegetical_note": "Strong adversative כִּי אִם (‘rather / instead’) pivots from what the faithful avoid to what animates them. First of 687 occurrences of the Tetragrammaton יְהוָה (H3068) in Psalms (plus 8 compound occurrences pointed יְהוִה under H3069 = 695 total, alongside 43× shortened יָהּ under H3050). In Masoretic Qere Perpetuum, יְהוָה is vocalized for liturgical reading as ʾădōnāy (whence Swete LXX Κυρίου and the traditional English small-caps convention), while preserving the personal covenant name Yahweh directly reflects the Hebrew consonants. תּוֹרָה (‘instruction, teaching, law,’ H8451, 36× Psalms; LXX νόμῳ) denotes God’s revealed covenantal guidance rather than mere legal code, paired with חֶפְצוֹ (‘his delight/pleasure,’ H2656; LXX τὸ θέλημα αὐτοῦ). Qal yiqtol יֶהְגֶּה (הָגָה I, H1897, 25× OT, 10× Psalms; LXX μελετήσει) literally means ‘murmur, mutter softly, recite aloud in reflection’—forming a deliberate lexical bridge to 2:1, where rebellious peoples ‘murmur/plot’ (יֶהְגּוּ) emptiness, binding Psalms 1 and 2 as a paired introduction to the Psalter."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-01-P1",
+      "is_poetry": true,
+      "analytical": "And he will be like a tree transplanted beside channels of water,\nwhich yields its fruit in its season,\nand its leaf does not wither;\nand all that he does he brings-to-prosperity [prospers].",
+      "literary": "Such a one is like a tree transplanted by channels of water,\nyielding fruit when its season comes,\nwhose leaf never withers;\nall that they do comes to fruition.",
+      "dynamic": "They will thrive like a tree transplanted beside flowing water channels,\nbearing its fruit right on time\nwith foliage that never withers;\neverything they undertake succeeds.",
+      "exegetical_note": "Qal passive participle שָׁתוּל (שָׁתַל, H8362, 10× OT, 2× Psalms; Swete LXX πεφυτευμένον) denotes a tree deliberately ‘transplanted’ into cultivated soil beside פַּלְגֵי מָיִם (‘channels/canals of water,’ פֶּלֶג I, H6388, 10× OT, 4× Psalms; LXX τὰς διεξόδους τῶν ὑδάτων)—an intentional irrigation network rather than a chance wild stream (cf. Jer 17:8; Ezek 47:12). Qal yiqtol יִבּוֹל derives from נָבֵל (‘wither, fade, droop,’ H5034, distinct from homograph נָבַל II ‘be foolish’). The closing clause וְכֹל אֲשֶׁר־יַעֲשֶׂה יַצְלִיחַ (Hiphil of צָלֵחַ II, H6743, 65× OT, 4× Psalms, ‘advance, prosper, bring to successful issue’; distinct from צָלַח I ‘rush’) may construe either the person as transitive subject (‘brings to success’) or the tree/undertaking intransitively (‘prospers,’ cf. LXX passive κατευοδωθήσεται). WLC marks a paseq divider within the verse."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-01-P1",
+      "is_poetry": true,
+      "analytical": "Not so [are] the wicked;\nrather, [they are] like the chaff which wind drives-away.",
+      "literary": "Not so with the wicked;\ninstead, they are like chaff driven off by the wind.",
+      "dynamic": "Not so for the wicked!\nThey are nothing but weightless chaff scattered by the wind.",
+      "exegetical_note": "Abrupt negation לֹא־כֵן הָרְשָׁעִים shatters the verdant tree portrait with a stark agricultural contrast: מֹץ (‘chaff,’ H4671, 8× OT, 2× Psalms; Swete LXX ὁ χνοῦς), the dry, weightless husk blown from the threshing floor when grain is winnowed in the evening breeze (רוּחַ, H7307, feminine governing 3fs Qal yiqtol תִּדְּפֶנּוּ from נָדַף, H5086, 9× OT, 3× Psalms). Swete LXX expands both halves of the verse, doubling the negation and adding a concluding prepositional phrase: οὐχ οὕτως οἱ ἀσεβεῖς, οὐχ οὕτως, ἀλλ᾽ ἢ ὡς ὁ χνοῦς ὃν ἐκριπτεῖ ὁ ἄνεμος ἀπὸ προσώπου τῆς γῆς (‘Not so the ungodly, not so, but rather like the chaff which the wind flings from the face of the earth’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-01-P1",
+      "is_poetry": true,
+      "analytical": "Therefore [the] wicked will not stand [rise] in the judgment,\nnor sinners in [the] congregation of [the] righteous.",
+      "literary": "For this reason the wicked will not rise in the judgment,\nnor sinners within the righteous congregation.",
+      "dynamic": "Because of this, the wicked will not hold their ground in the judgment,\nnor will sinners have any place in the gathering of the righteous.",
+      "exegetical_note": "Inferential עַל־כֵּן (‘therefore’) draws the judicial consequence of the chaff metaphor. Qal yiqtol לֹא־יָקֻמוּ (קוּם, H6965, ‘rise, stand up, endure’) denotes failing to hold one’s footing or stand acquitted in הַמִּשְׁפָּט (‘the judgment,’ H4941, with definite article pointing to God’s decisive forensic verdict; Swete LXX renders future οὐκ ἀναστήσονται, a verb that also acquired resurrection resonance in later Jewish and Christian reading). The single verb governs both cola by ellipsis: sinners cannot remain within עֲדַת צַדִּיקִים (‘the congregation/assembly of the righteous,’ עֵדָה H5712; Swete LXX ἐν βουλῇ δικαίων, echoing v. 1 βουλῇ). WLC preserves a Masoretic paseq in this verse."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-01-P1",
+      "is_poetry": true,
+      "analytical": "For YHWH [is] knowing [the] way of [the] righteous,\nbut [the] way of [the] wicked will perish.",
+      "literary": "For Yahweh knows the path the righteous take,\nyet the path the wicked follow comes to ruin.",
+      "dynamic": "For Yahweh closely guards the road of righteous people,\nwhile the wicked follow a road that ends in ruin.",
+      "exegetical_note": "Concluding כִּי clause anchors the psalm’s two ways in Yahweh’s personal governance. Qal active participle יוֹדֵעַ (יָדַע, H3045; Swete LXX γινώσκει) expresses continuous, relational care and covenantal watchfulness rather than bare cognitive awareness (cf. Gen 18:19; Amos 3:2). In stark chiastic reversal, דֶּרֶךְ רְשָׁעִים (‘the way of the wicked’) is left without a divine subject and ends with the single ominous verb תֹּאבֵד (Qal yiqtol 3fs of אָבַד, H6, ‘perish, be lost, come to ruin’; LXX ἀπολεῖται). The exact pairing of דֶּרֶךְ and אָבַד recurs at Ps 2:12 (וְתֹאבְדוּ דֶרֶךְ), framed by the matching beatitude אַשְׁרֵי (1:1; 2:12) that welds Psalms 1 and 2 into a unified doorway to the Psalter."
+    }
+  ]
+}

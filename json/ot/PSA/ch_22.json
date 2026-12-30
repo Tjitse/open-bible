@@ -1,0 +1,317 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 22,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-22-P1",
+      "title": "Cry of Abandonment and Appeal to the God of Israel’s Fathers",
+      "start_verse": 1,
+      "end_verse": 12
+    },
+    {
+      "id": "PSA-22-P2",
+      "title": "Encircled by Foes and Poured Out Near Death",
+      "start_verse": 13,
+      "end_verse": 22
+    },
+    {
+      "id": "PSA-22-P3",
+      "title": "Vow of Praise in the Great Assembly and Universal Reign of Yahweh",
+      "start_verse": 23,
+      "end_verse": 32
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-22-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster], according-to “The Doe of the Dawn.” A psalm of David.",
+      "literary": "For the choirmaster, to the tune of “The Doe of the Dawn.” A psalm of David.",
+      "dynamic": "For the choir director, to the melody of “The Doe of the Dawn.” A psalm of David.",
+      "exegetical_note": "Masoretic paragraph start; standalone prose superscription (MT 22:1 [EV heading], shifting English versification by one throughout: MT 22:2–32 = EV 22:1–31; Swete 21:1–32). Landmark lament-to-universal-praise psalm containing 6 occurrences of יְהוָה (vv. 9, 20, 24, 27, 28, 29), 1 occurrence of אֲדֹנָי (v. 31), and major New Testament citations (vv. 2, 8–9, 19 in the Passion narratives; v. 23 in Heb 2:12). Cryptic musical cue עַל־אַיֶּלֶת הַשַּׁחַר (‘upon/to The Doe of the Dawn,’ H365 + H7837) likely designates a familiar tune; Swete 21:1 renders Εἰς τὸ τέλος, ὑπὲρ τῆς ἀντιλήμψεως τῆς ἑωθινῆς· ψαλμὸς τῷ Δαυείδ. (‘concerning the morning help’), linking the consonants to אֱיָלוּת (‘strength/help’) in v. 20."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-22-P1",
+      "is_poetry": true,
+      "analytical": "My God, my God, why have you forsaken me?\n[Why are you] far from my salvation, [from the] words of my roaring?",
+      "literary": "My God, my God, why have you deserted me?\nWhy so distant from delivering me, from the words of my roaring?",
+      "dynamic": "My God, my God, why have you abandoned me?\nWhy do you remain so far from rescuing me, so distant from my anguished cries?",
+      "exegetical_note": "EV 22:1; Swete 21:2 (Ὁ θεὸς ὁ θεός μου, πρόσχες μοι· ἵνα τί ἐγκατέλιπές με; μακρὰν ἀπὸ τῆς σωτηρίας μου οἱ λόγοι τῶν παραπτωμάτων μου.). Opening cry of dereliction (אֵלִי אֵלִי לָמָה עֲזַבְתָּנִי, BDB עָזַב I, ‘forsake, abandon,’ H5800) spoken by Jesus from the cross in Aramaic in Matt 27:46 (Ἐλωί, Ἐλωί, λεμὰ σαβαχθάνι; … Θεέ μου, Θεέ μου, ἵνα τί με ἐγκατέλιπες;) and Mark 15:34 (εἰς τί ἐγκατέλιπές με;). Compressed colon 2 omits the repeated interrogative: רָחוֹק מִישׁוּעָתִי דִּבְרֵי שַׁאֲגָתִי (‘far from my deliverance, [from] the words of my roaring/groaning,’ H7350 + H3444 + H7581). Notice Swete 21:2 inserts πρόσχες μοι (‘attend to me’) and renders שַׁאֲגָתִי as τῶν παραπτωμάτων μου (‘of my transgressions,’ confusing the root with שְׁגִיאָה ‘error’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-22-P1",
+      "is_poetry": true,
+      "analytical": "My God, I call by-day, and you do not answer,\nand [by] night, and [there is] no stillness [rest] for me.",
+      "literary": "My God, I call through the daylight, yet you give no reply;\nthrough the night as well, yet no stillness comes to me.",
+      "dynamic": "My God, I call out to you all day long, but you do not answer;\nI cry through the night, and still I find no relief.",
+      "exegetical_note": "EV 22:2; Swete 21:3 (ὁ θεός μου, κεκράξομαι ἡμέρας πρὸς σὲ καὶ οὐκ εἰσακούσῃ, καὶ νυκτός, καὶ οὐκ εἰς ἄνοιαν ἐμοί.). Unceasing lament merism (יוֹמָם ‘by day,’ H3119 // וְלַיְלָה ‘and by night,’ H3915) met by divine silence (וְלֹא תַעֲנֶה, BDB עָנָה I, ‘answer,’ H6030—overturned only at v. 22). Rare feminine noun דוּמִיָּה (‘silence, quiet repose, respite,’ H1747, occurring only 4× OT, all in Psalms: 22:3; 39:3; 62:2; 65:2) portrays unrelieved agitation; Swete misconstrues it as εἰς ἄνοιαν (‘for folly’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-22-P1",
+      "is_poetry": true,
+      "analytical": "Yet you [are] holy,\nenthroned-upon [the] praises of Israel.",
+      "literary": "Yet holy are you,\nenthroned amidst the praises of Israel.",
+      "dynamic": "Yet you are the Holy One,\nreigning from the throne of Israel’s praise.",
+      "exegetical_note": "EV 22:3; Swete 21:4 (σὺ δὲ ἐν ἁγίοις κατοικεῖς, ὁ ἔπαινος Ἰσραήλ.). Emphatic וְאַתָּה (‘Yet you’) initiates the first theological contrast in the lament (paired with וְאָנֹכִי in v. 7 and וְאַתָּה in v. 20). Construct participle יוֹשֵׁב תְּהִלּוֹת יִשְׂרָאֵל (Qal יָשַׁב, ‘sit, be enthroned,’ H3427 + תְּהִלָּה H8416) echoes the sanctuary formula יֹשֵׁב הַכְּרֻבִים (‘enthroned upon the cherubim,’ 1 Sam 4:4; Ps 80:2; 99:1), boldly depicting Israel’s worship as Yahweh’s royal throne. Swete divides the syntax differently: ‘you dwell in the sanctuary, O praise of Israel.’"
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-22-P1",
+      "is_poetry": true,
+      "analytical": "In you our fathers trusted;\nthey trusted, and you delivered them.",
+      "literary": "In you our forebears trusted;\nthey trusted, and you brought them to safety.",
+      "dynamic": "Our ancestors put their trust in you;\nthey trusted in you, and you rescued them.",
+      "exegetical_note": "EV 22:4; Swete 21:5 (ἐπὶ σοὶ ἤλπισαν οἱ πατέρες ἡμῶν, ἤλπισαν καὶ ἐρύσω αὐτούς). Launches a threefold drumbeat of בָּטַח (‘trust,’ H982, twice in v. 5 and again in v. 6), anchoring the sufferer’s plea in Israel’s saving history. Rhetorical repetition (בָּטְחוּ … בָּטְחוּ) culminates in Piel wayyiqtol וַתְּפַלְּטֵמוֹ (‘and you delivered them,’ H6403, bearing archaic poetic 3mp suffix -ēmô)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-22-P1",
+      "is_poetry": true,
+      "analytical": "To you they cried-out and were delivered;\nin you they trusted and were not put-to-shame.",
+      "literary": "To you they raised their cry and escaped;\nin you they trusted and suffered no disgrace.",
+      "dynamic": "They cried out to you and escaped danger;\nthey trusted in you and were never disappointed.",
+      "exegetical_note": "EV 22:5; Swete 21:6 (πρὸς σὲ ἐκέκραξαν καὶ ἐσώθησαν, ἐπὶ σοὶ ἤλπισαν καὶ οὐ κατῃσχύνθησαν.). Symmetric four-verb bicolon echoing Israel’s cry in Egypt (זָעַק, H2199; cf. Exod 2:23), Niphal rescue (וְנִמְלָטוּ, מָלַט H4422), and vindication from covenantal disgrace (לֹא־בוֹשׁוּ, בּוּשׁ H954, ‘not put to shame / disappointed’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-22-P1",
+      "is_poetry": true,
+      "analytical": "But I [am] a worm and not a man,\na reproach of humankind and despised of [the] people.",
+      "literary": "As for me, I am a worm and no man—\na reproach to humankind, disdained by the people.",
+      "dynamic": "But I am treated like a worm, not even a human being—\nscorned by everyone and despised by the crowd.",
+      "exegetical_note": "EV 22:6; Swete 21:7 (ἐγὼ δέ εἰμι σκώληξ καὶ οὐκ ἄνθρωπος, ὄνειδος ἀνθρώπου καὶ ἐξουδένημα λαοῦ.). Emphatic pronoun וְאָנֹכִי (‘But I,’ H595) contrasts starkly with וְאַתָּה (v. 4) and the rescued ancestors (vv. 5–6). תוֹלַעַת (‘worm,’ H8438, specifically the crimson kermes grub crushed underfoot; cf. Job 25:6; Isa 41:14) voices utter degradation, paired with חֶרְפַּת אָדָם (‘reproach of humankind,’ H2781 + H120) and passive participle בְזוּי עָם (‘despised of people,’ בָּזָה H959, directly overturned in v. 25 and echoed in Isa 53:3)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-22-P1",
+      "is_poetry": true,
+      "analytical": "All those-seeing me mock at me;\nthey open-wide with [the] lip, they shake [the] head:",
+      "literary": "Everyone who beholds me ridicules me;\nthey part their lips in derision and wag their heads:",
+      "dynamic": "Everyone who sees me jeers at me;\nthey sneer with curled lips and shake their heads in scorn:",
+      "exegetical_note": "EV 22:7; Swete 21:8 (πάντες οἱ θεωροῦντές με ἐξεμυκτήρισάν με, ἐλάλησαν ἐν χείλεσιν, ἐκίνησαν κεφαλήν). Three Hiphil verbs dramatize public derision: יַלְעִגוּ (‘mock, deride,’ H3932), unique gesture יַפְטִירוּ בְשָׂפָה (פָּטַר, ‘split/open wide the lip’ in a sneer, H6362; Swete ἐλάλησαν ἐν χείλεσιν, ‘spoke with their lips’), and יָנִיעוּ רֹאשׁ (‘shake/wag the head,’ H5128 + H7218), directly echoed by passersby at the crucifixion in Matt 27:39 (κινοῦντες τὰς κεφαλὰς αὐτῶν; cf. Mark 15:29)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-22-P1",
+      "is_poetry": true,
+      "analytical": "“Roll [your burden] to YHWH—let him deliver him!\nLet him rescue him, for he delights in him!”",
+      "literary": "“He rolled his burden onto Yahweh—let him rescue him;\nlet him deliver him, since he takes pleasure in him!”",
+      "dynamic": "“He relied on Yahweh, so let him rescue him!\nLet him save this man, since he takes such delight in him!”",
+      "exegetical_note": "EV 22:8; Swete 21:9 (Ἤλπισεν ἐπὶ κύριον, ῥυσάσθω αὐτόν· σωσάτω αὐτόν, ὅτι θέλει αὐτόν). Sarcastic taunt of the mockers (1st of 6× H3068 in ch. 22), echoed closely by the chief priests at the cross in Matt 27:43 (Πέποιθεν ἐπὶ τὸν Θεόν, ῥυσάσθω νῦν εἰ θέλει αὐτόν). Opening גֹּל (גָּלַל, ‘roll [one’s burden/cause] onto,’ H1556, cf. Ps 37:5; Prov 16:3) is identical in form to both Qal 2ms imperative and Qal infinitive absolute functioning as a finite 3ms past verb (‘he rolled/committed himself,’ matching Swete Ἤλπισεν ‘he trusted’). Pairs Piel jussive יְפַלְּטֵהוּ (‘let him deliver him,’ H6403, mocking v. 5) with Hiphil jussive יַצִּילֵהוּ (‘let him rescue him,’ H5337) and חָפֵץ בּוֹ (‘he delights in him,’ H2654, cf. Ps 18:20)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-22-P1",
+      "is_poetry": true,
+      "analytical": "Yet you [are] the-one-drawing-me-forth from [the] womb,\nthe-one-making-me-trust upon [the] breasts of my mother.",
+      "literary": "Yet you it was who pulled me from the womb,\nwho taught me trust upon my mother’s breasts.",
+      "dynamic": "Yet you are the one who brought me safely from the womb;\nyou made me feel safe at my mother’s breast.",
+      "exegetical_note": "EV 22:9; Swete 21:10 (ὅτι σὺ εἶ ὁ ἐκσπάσας με ἐκ γαστρός, ἡ ἐλπίς μου ἀπὸ μαστῶν τῆς μητρός μου). Intimate birth metaphor countering the mockers’ scorn: Qal participle גֹחִי (גִּיחַ, ‘draw/bring forth,’ H1518; Swete ὁ ἐκσπάσας με) casts God as midwife drawing the newborn מִבָּטֶן (‘from the womb,’ H990). Hiphil participle מַבְטִיחִי (בָּטַח, ‘cause to trust, keep secure,’ H982) links personal lifelong trust directly back to the ancestral faith of vv. 5–6."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-22-P1",
+      "is_poetry": true,
+      "analytical": "Upon you I was cast from [the] womb;\nfrom [the] belly [womb] of my mother my God [are] you.",
+      "literary": "Into your arms I was cast from birth;\nsince leaving my mother’s womb, my God are you.",
+      "dynamic": "From the moment of my birth I was placed into your care;\nfrom my mother’s womb you have been my God.",
+      "exegetical_note": "EV 22:10; Swete 21:11 (ἐπὶ σὲ ἐπερίφην ἐκ μήτρας, ἐκ κοιλίας μητρός μου θεός μου εἶ σύ). Hophal qatal הָשְׁלַכְתִּי (שָׁלַךְ, ‘be cast/placed upon,’ H7993) evokes the ancient family custom of laying a newborn onto the father’s knees for legal recognition and lifelong protection (cf. Gen 30:3; Job 3:12), grounding the personal bond אֵלִי אָתָּה (‘you are my God,’ H410, recalling v. 2). Note that Swete 21:11 absorbs the opening clause of MT v. 12 (μὴ ἀποστῇς ἀπ᾽ ἐμοῦ, ὅτι θλίψις ἐγγύς) into the end of v. 11."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-22-P1",
+      "is_poetry": true,
+      "analytical": "Do not be-far from me, for distress [is] near,\nfor [there is] no helper.",
+      "literary": "Stay not distant from me, for anguish is close at hand,\nand no helper stands near.",
+      "dynamic": "Do not keep your distance from me, for trouble is close at hand,\nand there is no one else to help.",
+      "exegetical_note": "EV 22:11; Swete 21:11b–12 (μὴ ἀποστῇς ἀπ᾽ ἐμοῦ, ὅτι θλίψις ἐγγύς, / ὅτι οὐκ ἔστιν ὁ βοηθῶν.). First direct imperative petition of the psalm, contrasting urgent spatial opposites: negative jussive אַל־תִּרְחַק (‘do not be far,’ רָחַק H7368, echoing רָחוֹק in v. 2 and recurring in v. 20) against צָרָה קְרוֹבָה (‘distress is near,’ BDB צָרָה I H6869 + H7138) and אֵין עוֹזֵר (‘there is no helper,’ עָזַר H5826)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-22-P2",
+      "is_poetry": true,
+      "analytical": "Many bulls have surrounded me;\nmighty-ones of Bashan have encircled me.",
+      "literary": "Many bulls ring me round;\nmighty bulls of Bashan close me in.",
+      "dynamic": "Herds of bulls close in around me;\nmighty bulls of Bashan hem me in on every side.",
+      "exegetical_note": "EV 22:12; Swete 21:13 (περιεκύκλωσάν με μόσχοι πολλοί, ταῦροι πίονες περιέσχον με). Launches the predator-encirclement lament (vv. 13–22) with chiastic framing (סְבָבוּנִי H5437 // Piel כִּתְּרוּנִי ‘encircle,’ H3803). אַבִּירֵי בָשָׁן (‘mighty ones [bulls] of Bashan,’ H47 + H1316) evokes the fierce, prime cattle raised on the lush plateau east of Galilee as a metaphor for ruthless enemies (cf. Deut 32:14; Amos 4:1; Swete generalizes as ταῦροι πίονες, ‘fat bulls’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-22-P2",
+      "is_poetry": true,
+      "analytical": "They open-wide against me their mouth,\n[like] a lion tearing and roaring.",
+      "literary": "They fling their mouths wide against me,\nlike a lion ripping and roaring over its prey.",
+      "dynamic": "They gape at me with jaws wide open,\nlike a roaring lion ready to tear its prey.",
+      "exegetical_note": "EV 22:13; Swete 21:14 (ἤνοιξαν ἐπ᾽ ἐμὲ τὸ στόμα αὐτῶν, ὡς λέων ὁ ἁρπάζων καὶ ὠρυόμενος.). Vivid predator metaphor pairing פָּצוּ עָלַי פִּיהֶם (‘open wide their mouth against me,’ H6475 + H6310) with an implied simile (explicitly marked by Swete ὡς): אַרְיֵה טֹרֵף וְשֹׁאֵג (‘a tearing/ravening and roaring lion,’ H738 + H2963 + H7580, ironically inverting the psalmist’s own שַׁאֲגָתִי ‘my roaring’ from v. 2)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-22-P2",
+      "is_poetry": true,
+      "analytical": "Like water I am poured-out,\nand all my bones have separated-themselves;\nmy heart has become like wax,\nmelted in [the] midst of my inward-parts.",
+      "literary": "Like water I am spilled away,\nand every bone of mine has come undone;\nmy heart has grown like wax,\nmelted deep inside my frame.",
+      "dynamic": "My life drains away like spilled water,\nand every bone in my body is pulled out of joint;\nmy heart has turned to wax,\nmelting away deep inside me.",
+      "exegetical_note": "EV 22:14; Swete 21:15 (ὡσεὶ ὕδωρ ἐξεχύθην καὶ διεσκορπίσθη πάντα τὰ ὀστᾶ μου, ἐγενήθη ἡ καρδία μου ὡσεὶ κηρὸς τηκόμενος ἐν μέσῳ τῆς κοιλίας μου.). Visceral four-colon portrait of bodily dissolution: Niphal נִשְׁפַּכְתִּי (‘I am poured out like water,’ H8210, an image of terminal collapse, cf. 2 Sam 14:14), Hithpael וְהִתְפָּרְדוּ (פָּרַד, ‘separated, pulled out of joint,’ H6504) of עַצְמוֹתָי (‘my bones,’ H6106), and לִבִּי כַּדּוֹנָג (‘my heart like wax,’ H3820 + H1749) with Niphal נָמֵס (‘melted,’ H4549) inside מֵעָי (‘my inward parts,’ H4578)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-22-P2",
+      "is_poetry": true,
+      "analytical": "My strength has dried-up like a potsherd,\nand my tongue is made-to-cling [to] my jaws;\nand in [the] dust of death you lay me.",
+      "literary": "My vigor is parched dry like broken clay,\nand my tongue adheres fast to my jaws;\ndown to death’s dust you consign me.",
+      "dynamic": "My strength has withered like baked clay,\nand my tongue sticks dry to the roof of my mouth;\nyou lay me down in the dust of death.",
+      "exegetical_note": "EV 22:15; Swete 21:16 (ἐξηράνθη ὡσεὶ ὄστρακον ἡ ἰσχύς μου, καὶ ἡ γλῶσσά μου κεκόλληται τῷ λάρυγγί μου, καὶ εἰς χοῦν θανάτου κατήγαγές με.). Intense dehydration and mortality imagery (Masoretic paseq after כַּחֶרֶשׂ, ‘potsherd,’ H2789). כֹּחִי (BDB כֹּחַ II, ‘strength, power,’ H3581, matching Swete ἡ ἰσχύς μου) is sometimes conjectured as metathesized חִכִּי (‘my palate’), though MT and LXX concur. Dual מַלְקוֹחָי (BDB מַלְקוֹחַ II, ‘jaws,’ H4455, distinct from מַלְקוֹחַ I ‘booty’) occurs only here in the OT, paired with Hophal participle מֻדְבָּק (דָּבַק, ‘caused to cleave,’ H1692; Swete τῷ λάρυγγί μου). Rare verb תִּשְׁפְּתֵנִי (שָׁפַת, ‘set, lay,’ H8239, 5× OT across 4 verses: 2 Kgs 4:38; Ezek 24:3 [2×]; Isa 26:12; Ps 22:16) places the sufferer in עֲפַר־מָוֶת (‘the dust of death,’ H6083 + H4194, echoing Gen 3:19)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-22-P2",
+      "is_poetry": true,
+      "analytical": "For dogs have surrounded me;\na company of evildoers has encircled me—\nlike a lion [they are at] my hands and my feet.",
+      "literary": "For dogs close in around me;\na crowd of evildoers hems me round;\nthey have pierced my hands and my feet.",
+      "dynamic": "A pack of dogs closes in around me;\na gang of evildoers hems me in—\nthey have pierced my hands and my feet.",
+      "exegetical_note": "EV 22:16; Swete 21:17 (ὅτι ἐκύκλωσάν με κύνες πολλοί, συναγωγὴ πονηρευομένων περιέσχον με· ὤρυξαν χεῖράς μου καὶ πόδας.). Tricolon structured by ole-weyored and athnach containing one of the foremost textual cruces in the Old Testament. Following כְּלָבִים (‘dogs,’ scavenging packs, H3611; Swete adds πολλοί) and עֲדַת מְרֵעִים (‘assembly/band of evildoers,’ H5712 + Hiphil ptc. רָעַע H7489), the MT consonantal text reads כָּאֲרִי יָדַי וְרַגְלָי (‘like a lion [are] my hands and my feet,’ preposition כְּ + אֲרִי H738)—syntactically verbless and elliptical, preserved transparently in the literal rendering. By contrast, the Naḥal Ḥever Hebrew manuscript 5/6ḤevPs (XḤev/Se 4, c. 50–68 CE; note that 4QPsᶠ breaks off before this word and 1QPs is not extant here) reads the verbal form כארו (‘they pierced/dug,’ 3cp Qal qatal from כּוּר/כָּרָה H3738, differing from MT solely in final waw vs. yod), directly corroborating Swete 21:17 ὤρυξαν χεῖράς μου καὶ πόδας (‘they dug/pierced my hands and feet,’ alongside Peshitta and Vulgate), which the literary and contemporary renderings adopt."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-22-P2",
+      "is_poetry": true,
+      "analytical": "I can count all my bones;\nthey—they gaze, they gloat upon me.",
+      "literary": "Every single bone of mine I can number;\nthey fix their gaze on me and gloat.",
+      "dynamic": "I can count every single one of my bones,\nwhile they stare at me and gloat over my suffering.",
+      "exegetical_note": "EV 22:17; Swete 21:18 (ἐξηρίθμησαν πάντα τὰ ὀστᾶ μου· αὐτοὶ δὲ κατενόησαν καὶ ἐπεῖδόν με.). Piel modal yiqtol אֲסַפֵּר (‘I can count,’ H5608; Swete reads 3pl ἐξηρίθμησαν, ‘they counted’) evokes extreme emaciation or skeletal exposure (עַצְמוֹתָי, recalling v. 15). Asyndetic verbs יַבִּיטוּ יִרְאוּ־בִי (Hiphil נָבַט ‘stare, look intently,’ H5027 + רָאָה בְּ, idiom for hostile gloating, H7200) highlight the tormentors’ cold spectacle."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PSA-22-P2",
+      "is_poetry": true,
+      "analytical": "They divide my garments for themselves,\nand over my clothing they cast a lot.",
+      "literary": "They apportion my garments among themselves,\nand over my robe they throw the lot.",
+      "dynamic": "They split up my garments among themselves\nand throw lots to claim my clothing.",
+      "exegetical_note": "EV 22:18; Swete 21:19 (διεμερίσαντο τὰ ἱμάτιά μου ἑαυτοῖς, καὶ ἐπὶ τὸν ἱματισμόν μου ἔβαλον κλῆρον.). Treated as already dead, the sufferer watches foes apportion his belongings: Piel יְחַלְּקוּ (BDB חָלַק I, ‘divide, apportion,’ H2505) of בְגָדַי (‘my garments,’ H899) parallels יַפִּילוּ גוֹרָל (‘cast a lot,’ Hiphil נָפַל H5307 + גּוֹרָל H1486) over לְבוּשִׁי (‘my clothing/robe,’ H3830). Swete 21:19 is quoted verbatim in John 19:24 and echoed in Matt 27:35 (διεμερίσαντο τὰ ἱμάτια αὐτοῦ βάλλοντες κλῆρον; cf. Mark 15:24; Luke 23:34)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PSA-22-P2",
+      "is_poetry": true,
+      "analytical": "But you, YHWH, do not be-far;\nmy strength, to my help hasten!",
+      "literary": "Yet you, Yahweh, keep not your distance;\nmy strength, hasten quickly to my aid!",
+      "dynamic": "But you, Yahweh, do not stay far away!\nYou are my strength—hurry to help me!",
+      "exegetical_note": "EV 22:19; Swete 21:20 (σὺ δέ, Κύριε, μὴ μακρύνῃς τὴν βοήθειάν μου, εἰς τὴν ἀντίλημψίν μου πρόσχες.). Urgent return to direct petition (2nd of 6× H3068 in ch. 22), resuming אַל־תִּרְחָק (‘do not be far,’ H7368) from v. 12. Vocative אֱיָלוּתִי (‘my strength/succor,’ H360, hapax legomenon cognate with אֱיָל in Ps 88:5; Swete βοήθειάν μου) pairs with paragogic imperative חוּשָׁה (BDB חוּשׁ I, ‘hasten, hurry,’ H2363, distinct from חוּשׁ II ‘feel/enjoy’) toward לְעֶזְרָתִי (‘to my help,’ H5833)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PSA-22-P2",
+      "is_poetry": true,
+      "analytical": "Deliver from [the] sword my soul [life],\nfrom [the] hand [power] of [the] dog my only-one [precious-life].",
+      "literary": "Snatch my soul from the sword’s edge,\nmy sole cherished life from the grip of the dog.",
+      "dynamic": "Rescue my life from the sword;\nsave my one precious life from the jaws of these dogs.",
+      "exegetical_note": "EV 22:20; Swete 21:21 (ῥῦσαι ἀπὸ ῥομφαίας τὴν ψυχήν μου, καὶ ἐκ χειρὸς κυνὸς τὴν μονογενῆ μου). Paragogic Hiphil imperative הַצִּילָה (‘deliver,’ H5337) governs two parallel objects: נַפְשִׁי (‘my soul/life,’ H5315) and poetic feminine יְחִידָתִי (‘my only/irreplaceable one,’ from יָחִיד H3173; Swete τὴν μονογενῆ μου, recurring in Ps 35:17). Concrete יַד־כֶּלֶב (‘hand/power of the dog,’ H3027 + H3611) recalls the surrounding pack of v. 17."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "PSA-22-P2",
+      "is_poetry": true,
+      "analytical": "Save me from [the] mouth of [the] lion,\nand from [the] horns of wild-oxen—you have answered me!",
+      "literary": "Rescue me from the lion’s jaws!\nAmid the horns of wild oxen, you have answered me!",
+      "dynamic": "Save me from the mouth of the lion!\nEven as the horns of wild oxen closed in—you have answered me!",
+      "exegetical_note": "EV 22:21; Swete 21:22 (σῶσόν με ἐκ στόματος λέοντος, καὶ ἀπὸ κεράτων μονοκερώτων τὴν ταπείνωσίν μου.). Dramatic structural turning point of the entire psalm. Summoning the lion (v. 14) and רֵמִים (רְאֵם, ‘wild oxen / aurochs,’ H7214, echoing the bulls of v. 13; Swete μονοκερώτων), the lament breaks open on a single decisive qatal verb: עֲנִיתָנִי (BDB עָנָה I, ‘you have answered me!’ H6030), reversing the painful silence of v. 3 (וְלֹא תַעֲנֶה) and launching the thanksgiving hymn (vv. 23–32). Swete vocalizes the consonants as a noun from עָנָה III (‘affliction’), reading τὴν ταπείνωσίν μου (‘[save] my lowliness’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "PSA-22-P3",
+      "is_poetry": true,
+      "analytical": "I will recount your name to my brothers;\nin [the] midst of [the] assembly I will praise you.",
+      "literary": "To my brothers I will recount your name;\namid the gathered company I will praise you.",
+      "dynamic": "I will proclaim your name to my brothers and sisters;\nin the heart of the gathered assembly I will sing your praise.",
+      "exegetical_note": "EV 22:22; Swete 21:23 (διηγήσομαι τὸ ὄνομά σου τοῖς ἀδελφοῖς μου, ἐν μέσῳ ἐκκλησίας ὑμνήσω σε.). Opens the thanksgiving vow (vv. 23–32) with twin Piel cohortatives: אֲסַפְּרָה (‘I will recount/declare,’ H5608, redeeming the same verb used for counting bones in v. 18) and אֲהַלְלֶךָּ (BDB הָלַל II, ‘I will praise you,’ H1984) inside קָהָל (‘assembly, congregation,’ H6951; Swete ἐκκλησίας). Quoted directly in Heb 2:12 (Ἀπαγγελῶ τὸ ὄνομά σου τοῖς ἀδελφοῖς μου, ἐν μέσῳ ἐκκλησίας ὑμνήσω σε)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "PSA-22-P3",
+      "is_poetry": true,
+      "analytical": "You-who-fear YHWH, praise him!\nAll [the] seed [offspring] of Jacob, honor him!\nAnd stand-in-awe of him, all [the] seed [offspring] of Israel!",
+      "literary": "You who fear Yahweh, lift praise to him!\nAll you seed of Jacob, ascribe glory to him;\nstand in awe before him, entire lineage of Israel!",
+      "dynamic": "All you who revere Yahweh, praise him!\nAll you descendants of Jacob, honor him!\nStand in reverent awe of him, all you descendants of Israel!",
+      "exegetical_note": "EV 22:23; Swete 21:24 (οἱ φοβούμενοι Κύριον, αἰνέσατε αὐτόν· ἅπαν τὸ σπέρμα Ἰακώβ, δοξάσατε αὐτόν, φοβηθήτωσαν αὐτὸν ἅπαν τὸ σπέρμα Ἰσραήλ.). Exuberant threefold liturgical summons to Israel (3rd of 6× H3068; Masoretic paseq after יְהוָה), stacking Piel הַלְלוּהוּ (‘praise him,’ H1984), Piel כַּבְּדוּהוּ (‘honor/glorify him,’ H3513), and Qal imperative וְגוּרוּ מִמֶּנּוּ (BDB גּוּר III, ‘stand in awe,’ H1481; suffix מִמֶּנּוּ is 3ms ‘of him,’ matching Swete αὐτόν, not 1cp ‘of us’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "PSA-22-P3",
+      "is_poetry": true,
+      "analytical": "For he has not despised and has not abhorred [the] affliction of [the] afflicted-one,\nand he has not hidden his face from him,\nbut when he cried-out to him, he heard.",
+      "literary": "For he has neither disdained nor spurned the suffering of the lowly,\nnor did he veil his face from him;\nwhen he called out to him, he gave ear.",
+      "dynamic": "For he has neither despised nor turned away in disgust from the suffering of the afflicted;\nhe has not hidden his face from him,\nbut listened the moment he cried out for help.",
+      "exegetical_note": "EV 22:24; Swete 21:25 (ὅτι οὐκ ἐξουδένωσεν οὐδὲ προσώχθισεν τῇ δεήσει τοῦ πτωχοῦ, οὐδὲ ἀπέστρεψεν τὸ πρόσωπον αὐτοῦ ἀπ᾽ ἐμοῦ, καὶ ἐν τῷ κεκραγέναι με πρὸς αὐτὸν εἰσήκουσέν μου.). Theological ground of the call to praise: לֹא־בָזָה (‘he has not despised,’ H959) directly reverses בְזוּי עָם (‘despised by people’) in v. 7, paired with ritual-loathing verb שִׁקַּץ (‘abhorred, detested,’ H8262) and hapax עֱנוּת (‘affliction,’ H6039, forming wordplay with עָנִי H6041; Swete renders δεήσει ‘petition’). Preposition מִמֶּנּוּ is 3ms (‘from him,’ matching וּבְשַׁוְּעוֹ ‘when he cried out,’ Piel שָׁוַע H7768; Swete shifts to 1cs ἀπ᾽ ἐμοῦ / με)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "PSA-22-P3",
+      "is_poetry": true,
+      "analytical": "From you [comes] my praise in a great assembly;\nmy vows I will fulfill before those-who-fear him.",
+      "literary": "Out of you rises my praise in the vast assembly;\nmy pledged vows I will pay before those who revere him.",
+      "dynamic": "You are the source of my praise in the great assembly;\nI will fulfill my vows before all who revere him.",
+      "exegetical_note": "EV 22:25; Swete 21:26 (παρὰ σοῦ ὁ ἔπαινός μου ἐν ἐκκλησίᾳ μεγάλῃ, τὰς εὐχάς μου ἀποδώσω ἐνώπιον τῶν φοβουμένων αὐτόν.). Returns to 2ms address (מֵאִתְּךָ, ‘from you,’ H854) for תְהִלָּתִי (‘my song of praise,’ H8416, recalling v. 4) in קָהָל רָב (‘a great assembly,’ H6951 + H7227), then pledges sacrificial thanksgiving vows (נְדָרַי אֲשַׁלֵּם, H5088 + Piel שָׁלַם H7999; cf. Lev 7:16) preparing for the communal thank-offering feast in v. 27."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "PSA-22-P3",
+      "is_poetry": true,
+      "analytical": "[The] humble will eat and be-satisfied;\nthose-who-seek him will praise YHWH;\nmay your heart live forever!",
+      "literary": "The lowly will dine and have their fill;\nall who seek after him will give praise to Yahweh.\nMay your heart live on forever!",
+      "dynamic": "The humble will feast and be completely satisfied;\nthose who seek him will burst into praise of Yahweh.\nMay your hearts live forever!",
+      "exegetical_note": "EV 22:26; Swete 21:27 (φάγονται πένητες καὶ ἐμπλησθήσονται, καὶ αἰνέσουσιν Κύριον οἱ ἐκζητοῦντες αὐτόν· ζήσονται αἱ καρδίαι αὐτῶν εἰς αἰῶνα αἰῶνος.). Pictures the votive peace-offering meal (יֹאכְלוּ … וְיִשְׂבָּעוּ, H398 + H7646) shared with עֲנָוִים (‘the humble/afflicted,’ H6035; Masoretic paseq) and דֹּרְשָׁיו (‘those who seek him,’ H1875; 4th of 6× H3068). Closing jussive יְחִי לְבַבְכֶם לָעַד (‘may your heart live forever!’ חָיָה H2421 + לֵבָב H3824) shifts warmly to 2mp direct liturgical blessing (Swete smooths to 3pl αὐτῶν)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "PSA-22-P3",
+      "is_poetry": true,
+      "analytical": "All [the] ends of [the] earth will remember and turn to YHWH,\nand all [the] families of [the] nations will bow-down before you.",
+      "literary": "The farthest rims of the earth will call to mind and return to Yahweh;\nevery kindred of the nations will prostrate itself before you.",
+      "dynamic": "Every distant corner of the earth will remember and turn back to Yahweh,\nand all the families of the nations will bow down in worship before you.",
+      "exegetical_note": "EV 22:27; Swete 21:28 (μνησθήσονται καὶ ἐπιστραφήσονται πρὸς Κύριον πάντα τὰ πέρατα τῆς γῆς, καὶ προσκυνήσουσιν ἐνώπιον αὐτοῦ πᾶσαι αἱ πατριαὶ τῶν ἐθνῶν). Expands praise from Israel (v. 24) to the entire world (5th of 6× H3068; Masoretic paseq after יִזְכְּרוּ). כָּל־אַפְסֵי־אָרֶץ (‘all the ends of the earth,’ H657 + H776, echoing Ps 2:8) parallels כָּל־מִשְׁפְּחוֹת גּוֹיִם (‘all the families of the nations,’ H4940 + H1471, recalling the Abrahamic blessing of Gen 12:3). MT shifts directly to 2ms לְפָנֶיךָ (‘before you’), whereas Swete harmonizes to 3ms ἐνώπιον αὐτοῦ."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "PSA-22-P3",
+      "is_poetry": true,
+      "analytical": "For to YHWH [belongs] the kingship,\nand [he is] ruling over the nations.",
+      "literary": "For royal dominion belongs to Yahweh,\nand over the nations he holds sway.",
+      "dynamic": "For royal sovereignty belongs to Yahweh alone,\nand he reigns over all the nations.",
+      "exegetical_note": "EV 22:28; Swete 21:29 (ὅτι τοῦ κυρίου ἡ βασιλεία, καὶ αὐτὸς δεσπόζει τῶν ἐθνῶν.). Concise enthronement confession (6th of 6× H3068 in ch. 22), grounding universal homage in Yahweh’s cosmic kingship: הַמְּלוּכָה (‘the kingship, royalty,’ H4410; cf. Obad 21) and active participle וּמֹשֵׁל (‘and [he is] ruling,’ H4910, matching Swete αὐτὸς δεσπόζει) over הַגּוֹיִם (‘the nations,’ H1471)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "PSA-22-P3",
+      "is_poetry": true,
+      "analytical": "All [the] thriving [lit. fat-ones] of [the] earth have eaten and bowed-down;\nbefore him will kneel all those-going-down [to the] dust,\nand [even the one who] has not kept-alive his own soul [life].",
+      "literary": "All who thrive on the earth have eaten and bowed low;\neveryone descending to the dust will kneel before him—\neven the one who could not preserve his own soul.",
+      "dynamic": "All the prosperous on earth will feast and bow in worship;\nall who are destined for the dust will kneel before him—\neven those powerless to keep themselves alive.",
+      "exegetical_note": "EV 22:29; Swete 21:30 (ἔφαγον καὶ προσεκύνησαν πάντες οἱ πίονες τῆς γῆς, ἐνώπιον αὐτοῦ προπεσοῦνται πάντες οἱ καταβαίνοντες εἰς τὴν γῆν· καὶ ἡ ψυχή μου αὐτῷ ζῇ.). Complex tricolon uniting the mighty and the mortal in universal homage (Masoretic paseq after וַיִּשְׁתַּחֲוּוּ, which retains an unusual dagesh in waw in Codex Leningradensis). אָכְלוּ וַיִּשְׁתַּחֲוּוּ (prophetic qatal + wayyiqtol, matching Swete ἔφαγον) extends the thank-offering feast (v. 27) to דִּשְׁנֵי־אֶרֶץ (‘the fat/prosperous ones of the earth,’ H1879), balanced by יוֹרְדֵי עָפָר (‘all who go down to the dust,’ H3381 + H6083, echoing v. 16). Colon 3, וְנַפְשׁוֹ לֹא חִיָּה (literally ‘and his life he has not kept alive,’ Piel חָיָה H2421), describes mortals unable to preserve their own lives; Swete 21:30 (with Peshitta and Jerome) reflects an alternative Hebrew vocalization/division וְנַפְשִׁי לוֹ חָיָה (‘and my soul lives for him,’ καὶ ἡ ψυχή μου αὐτῷ ζῇ), linking directly into v. 31."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "PSA-22-P3",
+      "is_poetry": true,
+      "analytical": "Seed [Posterity] will serve him;\nit will be told concerning [the] Lord to the [coming] generation.",
+      "literary": "Offspring will serve him;\nit will be recounted of the Lord to the generation ahead.",
+      "dynamic": "Future descendants will serve him;\nthey will tell the coming generation all about the Lord.",
+      "exegetical_note": "EV 22:30; Swete 21:31 (καὶ τὸ σπέρμα μου δουλεύσει αὐτῷ· ἀναγγελήσεται τῷ κυρίῳ γενεὰ ἡ ἐρχομένη). Anarthrous זֶרַע (‘offspring, posterity,’ H2233; Swete adds 1cs pronoun ‘my seed’) introduces intergenerational witness, employing Pual יְסֻפַּר (‘it will be recounted/told,’ H5608, echoing vv. 18, 23) with לַאדֹנָי (אֲדֹנָי, ‘Lord,’ H136, sole occurrence in ch. 22; preposition לְ ‘concerning’) and לַדּוֹר (‘to the [coming] generation,’ H1755). Notice Swete draws the opening verb of v. 32 (יָבֹאוּ) backward to modify דּוֹר as γενεὰ ἡ ἐρχομένη (‘the coming generation’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "PSA-22-P3",
+      "is_poetry": true,
+      "analytical": "They will come and declare his righteousness\nto a people [yet] to-be-born, that he has done [it].",
+      "literary": "They will arrive and announce his righteousness\nto a people still unborn, declaring that he has acted!",
+      "dynamic": "They will come and announce his saving righteousness\nto a people not yet born, declaring what he has accomplished!",
+      "exegetical_note": "EV 22:31; Swete 21:32 (καὶ ἀναγγελοῦσιν τὴν δικαιοσύνην αὐτοῦ λαῷ τῷ τεχθησομένῳ, ὃν ἐποίησεν ὁ κύριος.). Climactic closing bicolon announcing צִדְקָתוֹ (‘his righteousness / saving faithfulness,’ H6666) to עַם נוֹלָד (‘a people yet to be born,’ Niphal participle of יָלַד, H3205). The psalm finishes on the stark, objectless clause כִּי עָשָׂה (‘that he has done [it] / acted,’ Qal qatal of עָשָׂה, H6213; cf. Ps 37:5; 52:11)—an open-ended triumph of deliverance that Swete closes with ὃν ἐποίησεν ὁ κύριος (‘whom the Lord has made’)."
+    }
+  ]
+}

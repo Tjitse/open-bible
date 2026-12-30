@@ -1,0 +1,206 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 83,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-83-P1",
+      "title": "Cry Against the Conspiracy to Erase Israel",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "PSA-83-P2",
+      "title": "The Ten-Nation Alliance Against God’s People",
+      "start_verse": 6,
+      "end_verse": 9
+    },
+    {
+      "id": "PSA-83-P3",
+      "title": "Appeal to God’s Ancient Victories Over Midian and Canaan",
+      "start_verse": 10,
+      "end_verse": 13
+    },
+    {
+      "id": "PSA-83-P4",
+      "title": "Prayer for Tempest Judgment That All May Know Yahweh Alone",
+      "start_verse": 14,
+      "end_verse": 19
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-83-P1",
+      "is_poetry": false,
+      "analytical": "A song, a psalm [melody] of Asaph.",
+      "literary": "A song, a psalm of Asaph.",
+      "dynamic": "A song and psalm of Asaph.",
+      "exegetical_note": "Masoretic paragraph start; MT 83:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 83:2–19 = EV 83:1–18; Swete 82:1–19 aligns 1:1 with MT). Swete 82:1 reads ᾨδὴ ψαλμοῦ τῷ Ἀσάφ. Final psalm of both the Asaph collection (Ps 73–83) and the entire Elohistic Psalter (Ps 42–83; 3× אֱלֹהִים in vv. 2, 13, 14; 1× אֵל in v. 2; 1× סֶלָה in v. 9), remarkably culminating in 2× יְהוָה (H3068) at vv. 17, 19 to bridge directly into the Yahwistic appendix of Book III (Ps 84–89)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-83-P1",
+      "is_poetry": true,
+      "analytical": "God, let there be no stillness [quiet] to you;\ndo not keep-silent, and do not remain-quiet, God [El]!",
+      "literary": "God, let no silence rest upon you;\nkeep neither mute nor idle, God!",
+      "dynamic": "God, do not let silence hold you back!\nDo not stay quiet or stand idle, God!",
+      "exegetical_note": "MT 83:2 [EV 83:1]; Swete 82:2 (Ὁ θεός, τίς ὁμοιωθήσεταί σοι; μὴ σιγήσῃς μηδὲ καταπραύνῃς, ὁ θεός·). Pausal 2ms suffix לָךְ (‘to you,’ addressing God) is mis-tagged Sp2fs in OSHB—translate strictly masculine! Stacks three urgent negative pleas against divine inaction framed by אֱלֹהִים and אֵל: אַל־דֳּמִי־לָךְ (דְּמִי ‘stillness, quiet, rest,’ H1824; contrast Swete τίς ὁμοιωθήσεταί σοι; ‘who shall be likened to you?’ reading from root דָּמָה ‘resemble’), Qal jussive אַל־תֶּחֱרַשׁ (חָרַשׁ ‘be silent/deaf,’ H2790), and Qal jussive וְאַל־תִּשְׁקֹט (שָׁקַט ‘be quiet, inactive,’ H8252)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-83-P1",
+      "is_poetry": true,
+      "analytical": "For behold, your enemies are-in-uproar,\nand those-hating you have lifted-up [the] head.",
+      "literary": "See how your enemies surge in tumult,\nand your haters lift their heads in pride.",
+      "dynamic": "Look how your enemies are roaring in tumult,\nand those who hate you have raised their heads in defiance!",
+      "exegetical_note": "MT 83:3 [EV 83:2]; Swete 82:3 (ὅτι ἰδοὺ οἱ ἐχθροί σου ἤχησαν, καὶ οἱ μισοῦντές σε ἦραν κεφαλήν·). Notice Israel’s foes are immediately framed as God’s own enemies (אוֹיְבֶיךָ / מְשַׂנְאֶיךָ). Qal יֶהֱמָיוּן (הָמָה ‘roar, be boisterous, make tumult,’ H1993, with archaic paragogic nun; cf. Ps 2:1; 46:7) pairs with the defiance idiom נָשְׂאוּ רֹאשׁ (‘lifted up the head,’ H5375 + H7218—never automated OSHB gloss ‘Rôsh’!; cf. Judg 8:28; Zech 2:4)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-83-P1",
+      "is_poetry": true,
+      "analytical": "Against your people they lay-crafty counsel,\nand they conspire-together against your treasured-ones.",
+      "literary": "Against your people they devise crafty schemes,\nand plot together against your sheltered ones.",
+      "dynamic": "They weave shrewd conspiracies against your people,\nand plot together against those you treasure and shelter.",
+      "exegetical_note": "MT 83:4 [EV 83:3]; Swete 82:4 (ἐπὶ τὸν λαόν σου κατεπανουργεύσαντο γνώμην, καὶ ἐβουλεύσαντο κατὰ τῶν ἁγίων σου·). Pairs Hiphil יַעֲרִימוּ סוֹד (עָרַם ‘act shrewdly/craftily,’ H6191 + סוֹד ‘secret council/plot,’ H5475) with Hithpael וְיִתְיָעֲצוּ (יָעַץ ‘consult together, conspire,’ H3289). Tender epithet צְפוּנֶיךָ (Qal passive participle צָפַן ‘hide, treasure up, shelter,’ H6845; cf. Ps 27:5; 31:21; rendered τῶν ἁγίων σου ‘your holy ones’ in Swete) portrays Israel as God’s hidden treasure."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-83-P1",
+      "is_poetry": true,
+      "analytical": "They have said, “Come, and let us efface [wipe-out] them from [being] a nation,\nand let [the] name of Israel not be-remembered any-more!”",
+      "literary": "They say, “Come, let us blot them out from nationhood,\nso that Israel’s name will be recalled no more!”",
+      "dynamic": "They declare, “Come, let us blot them out so they are no longer a nation,\nand let the very name of Israel be forgotten forever!”",
+      "exegetical_note": "MT 83:5 [EV 83:4]; Swete 82:5 (εἶπαν Δεῦτε καὶ ἐξολεθρεύσωμεν αὐτοὺς ἐξ ἔθνους, καὶ οὐ μὴ μνησθῇ τὸ ὄνομα Ἰσραὴλ ἔτι·). Quotes the coalition’s genocidal intent: Hiphil cohortative וְנַכְחִידֵם (כָּחַד ‘hide, efface, annihilate,’ H3582) with privative מִן in מִגּוֹי (‘from being a nation,’ cf. Jer 48:2), paired with Niphal jussive וְלֹא־יִזָּכֵר (‘and let not be remembered’) שֵׁם־יִשְׂרָאֵל עוֹד (‘the name of Israel any more’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-83-P2",
+      "is_poetry": true,
+      "analytical": "For they have consulted-together [with one] heart in-union;\nagainst you a covenant they cut [make]:",
+      "literary": "For they conspire together with one mind;\nagainst you they form a covenant alliance:",
+      "dynamic": "With a single heart they plot in unison,\nand forge a hostile treaty directly against you:",
+      "exegetical_note": "MT 83:6 [EV 83:5]; Swete 82:6 (ὅτι ἐβουλεύσαντο ἐν ὁμονοίᾳ ἐπὶ τὸ αὐτό, κατὰ σοῦ διαθήκην διέθεντο,). Niphal נוֹעֲצוּ (יָעַץ, H3289) takes adverbial accusative לֵב יַחְדָּו (‘with one heart/mind together,’ Swete ἐν ὁμονοίᾳ). Strikingly, the anti-Israel alliance is exposed as עָלֶיךָ בְּרִית יִכְרֹתוּ (‘against you [God] they cut a covenant,’ כָּרַת בְּרִית H3772 + H1285)—a counter-covenant challenging Yahweh’s own covenant with Israel."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-83-P2",
+      "is_poetry": true,
+      "analytical": "[the] tents of Edom and [the] Ishmaelites,\nMoab and [the] Hagrites,",
+      "literary": "the encampments of Edom alongside the Ishmaelites,\nMoab together with the Hagrites,",
+      "dynamic": "the tent-dwellers of Edom and the Ishmaelites,\nMoab and the Hagrites,",
+      "exegetical_note": "MT 83:7 [EV 83:6]; Swete 82:7 (τὰ σκηνώματα τῶν Ἰδουμαίων καὶ οἱ Ἰσμαηλεῖται, Μωὰβ καὶ οἱ Ἁγγαρηνοί,). Opens a symbolic ten-nation roster encircling Israel from every compass point (vv. 7–9). Begins in the southeast and eastern desert with אָהֳלֵי אֱדוֹם (‘the tents [nomadic encampments] of Edom’), יִשְׁמְעֵאלִים (‘Ishmaelites,’ H3459), Moab, and הַגְרִים (‘Hagrites,’ H1905—eastern Transjordanian nomads defeated by Reuben and Gad in 1 Chr 5:10, 19–20)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-83-P2",
+      "is_poetry": true,
+      "analytical": "Gebal and Ammon and Amalek,\nPhilistia with [the] inhabitants of Tyre.",
+      "literary": "Gebal, Ammon, and Amalek,\nPhilistia with the citizens of Tyre.",
+      "dynamic": "Gebal, Ammon, and Amalek,\nand Philistia alongside the people of Tyre.",
+      "exegetical_note": "MT 83:8 [EV 83:7]; Swete 82:8 (Ναιβὰλ καὶ Ἀμμὼν καὶ Ἀμαλήκ, καὶ ἀλλόφυλοι μετὰ τῶν κατοικούντων Τύρον·). Continues the geographic sweep around Israel: גְּבָל (‘Gebal,’ H1381—either the northern Edomite highland region Gebalene south of the Dead Sea, or Phoenician Byblos; Codex B Swete transcribes Ναιβάλ), Ammon (east), Amalek (south), Philistia (southwest coast), and Tyre (northwest Phoenician coast)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-83-P2",
+      "is_poetry": true,
+      "analytical": "Also Assyria has joined-itself with them;\nthey have become an arm [support] to [the] sons of Lot.\nSelah",
+      "literary": "Even Assyria has allied with them,\nlending its arm of strength to the sons of Lot.\nSelah",
+      "dynamic": "Even Assyria has allied itself with them,\nlending its military strength to the descendants of Lot.\nSelah",
+      "exegetical_note": "MT 83:9 [EV 83:8]; Swete 82:9 (καὶ γὰρ καὶ Ἀσσοὺρ συνπαρεγένετο μετ᾽ αὐτῶν, ἐγενήθησαν εἰς ἀντίλημψιν τοῖς υἱοῖς Λώτ. διάψαλμα.). Completes the tenfold coalition with distant imperial Assyria (אַשּׁוּר, H804). Niphal נִלְוָה is BDB לָוָה I (‘join oneself to, ally with,’ H3867—NOT homograph לָוָה II ‘borrow’ printed in automated OSHB glosses!). זְרוֹעַ (‘arm,’ H2220; Swete εἰς ἀντίλημψιν ‘for support’) denotes military backing for בְנֵי־לוֹט (‘sons of Lot,’ i.e., Moab and Ammon; Gen 19:36–38; Deut 2:9, 19). Sole סֶלָה (H5542; Swete διάψαλμα) in Psalm 83."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-83-P3",
+      "is_poetry": true,
+      "analytical": "Do to them as [to] Midian,\nas [to] Sisera, as [to] Jabin at [the] Wadi Kishon,",
+      "literary": "Strike them down just as you dealt with Midian,\nlike Sisera and Jabin beside the Wadi Kishon,",
+      "dynamic": "Deal with them just as you dealt with Midian,\nand with Sisera and Jabin by the Kishon River—",
+      "exegetical_note": "MT 83:10 [EV 83:9]; Swete 82:10 (ποίησον αὐτοῖς ὡς τῇ Μαδιὰμ καὶ τῷ Σεισαρά, ὡς ὁ Ἰαβεὶν ἐν τῷ χειμάρρῳ Κεισών·). Transitions from lament to historical petition by invoking two classic Judges-era deliverances: Gideon’s routing of Midian (Judg 7–8; elaborated in v. 12) and Deborah and Barak’s victory over the Canaanite general Sisera and King Jabin of Hazor at נַחַל קִישׁוֹן (‘Wadi/Torrent Kishon,’ H5158 + H7028; Judg 4–5)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-83-P3",
+      "is_poetry": true,
+      "analytical": "[who] were-destroyed at En-dor;\nthey became dung for the ground.",
+      "literary": "who were wiped out at En-dor,\nand became dung upon the ground.",
+      "dynamic": "those who were crushed at En-dor,\nand left rotting like refuse on the soil.",
+      "exegetical_note": "MT 83:11 [EV 83:10]; Swete 82:11 (ἐξολεθρεύθησαν ἐν Ἀενδώρ, ἐγενήθησαν ὡς κόπρος τῇ γῇ.). Preserves a localized Jezreel Valley tradition connecting the Kishon rout (Judg 4–5) with עֵין־דֹּאר (‘En-dor,’ H5874, situated immediately south of Mount Tabor near Taanach and Megiddo). דֹּמֶן (‘dung, refuse,’ H1828; cf. 2 Kgs 9:37; Jer 8:2) paired with אֲדָמָה (‘ground,’ H127) signifies the supreme shame of unburied battle corpses."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-83-P3",
+      "is_poetry": true,
+      "analytical": "Make them—their nobles—like Oreb and like Zeeb,\nand like Zebah and like Zalmunna, all their princes,",
+      "literary": "Turn their chiefs into the likes of Oreb and Zeeb,\nand all their royal rulers into Zebah and Zalmunna,",
+      "dynamic": "Make their noble leaders fall like Oreb and Zeeb,\nand all their commanders perish like Zebah and Zalmunna—",
+      "exegetical_note": "MT 83:12 [EV 83:11]; Swete 82:12 (θοῦ τοὺς ἄρχοντας αὐτῶν ὡς τὸν Ὠρὴβ καὶ Ζὴβ καὶ Ζέβεε καὶ Σελμανά, πάντας τοὺς ἄρχοντας αὐτῶν,). Double poetic 3mp suffix ־מוֹ in שִׁיתֵמוֹ נְדִיבֵמוֹ (‘make them, [even] their nobles,’ anticipatory pronoun + apposition; repeated on נְסִיכֵמוֹ). Recalls the four slain Midianite commanders from Gideon’s campaign: princes Oreb (‘Raven’) and Zeeb (‘Wolf’) (Judg 7:25) and kings Zebah and Zalmunna (Judg 8:5–21). נְסִיכֵמוֹ is BDB נָסִיךְ II (‘princes, vassal rulers,’ H5257; cf. Josh 13:21; Mic 5:4—not homograph ‘libation’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-83-P3",
+      "is_poetry": true,
+      "analytical": "who said, “Let us take-possession for ourselves\nof [the] pastures of God!”",
+      "literary": "who declared, “Let us seize for ourselves\nthe pasturelands of God!”",
+      "dynamic": "those who boasted, “Let us take over for ourselves\nthe rich pasturelands of God!”",
+      "exegetical_note": "MT 83:13 [EV 83:12]; Swete 82:13 (οἵτινες εἶπαν Κληρονομήσωμεν ἑαυτοῖς τὸ θυσιαστήριον τοῦ θεοῦ.). Cohortative נִירֲשָׁה (יָרַשׁ ‘take possession of, dispossess,’ H3423) with reflexive לָּנוּ exposes the invaders’ hubris in laying claim to נְאוֹת אֱלֹהִים (‘the pastures/habitations of God,’ H4999 + H430—evoking Israel’s land as the flock’s pasture belonging to its Shepherd, Ps 80:2; 79:13; note Swete renders τὸ θυσιαστήριον τοῦ θεοῦ ‘the altar/sanctuary of God’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-83-P4",
+      "is_poetry": true,
+      "analytical": "My God, make them like whirling-dust [tumbleweed],\nlike stubble before [the] wind!",
+      "literary": "My God, spin them away like rolling wheels,\nlike stubble swept across the wind!",
+      "dynamic": "My God, scatter them like whirling tumbleweed,\nlike dry chaff driven before the wind!",
+      "exegetical_note": "MT 83:14 [EV 83:13]; Swete 82:14 (ὁ θεός μου, θοῦ αὐτοὺς ὡς τροχόν, ὡς καλάμην κατὰ πρόσωπον ἀνέμου.). Personal invocation אֱלֹהַי (‘my God’) launches a storm-and-wildfire judgment sequence (vv. 14–16). גַּלְגַּל (‘wheel, whirling chaff/tumbleweed,’ H1534; Swete ὡς τροχόν ‘like a wheel’; cf. Isa 17:13) pairs with קַשׁ (‘stubble, chaff,’ H7179) swept helplessly לִפְנֵי־רוּחַ (‘before the wind,’ H7307)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-83-P4",
+      "is_poetry": true,
+      "analytical": "Like fire [that] burns a forest,\nand like a flame [that] sets-ablaze mountains,",
+      "literary": "As fire devours woodland trees,\nand flame scorches the mountainsides,",
+      "dynamic": "Just as wildfire tears through a forest,\nand roaring flames set entire mountains ablaze,",
+      "exegetical_note": "MT 83:15 [EV 83:14]; Swete 82:15 (ὡσεὶ πῦρ ὃ διαφλέξει δρυμόν, ὡς εἰ φλὸξ κατακαύσαι ὄρη,). Two automated OSHB homograph traps appear back-to-back here: Qal תִּבְעַר is BDB בָּעַר I (‘burn, consume,’ H1197—NOT ‘be brutish’!), and יָעַר is BDB יַעַר I (‘forest, woodland,’ H3293—NOT ‘honeycomb’!). Paired with Piel תְּלַהֵט (לָהַט ‘set ablaze, scorch,’ H3857) consuming wooded mountainsides."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-83-P4",
+      "is_poetry": true,
+      "analytical": "so pursue them with your tempest,\nand with your whirlwind terrify them!",
+      "literary": "so chase them down with your roaring gale,\nand drive them into panic with your whirlwind!",
+      "dynamic": "pursue them with your fierce tempest,\nand fill them with terror in your stormwind!",
+      "exegetical_note": "MT 83:16 [EV 83:15]; Swete 82:16 (οὕτως καταδιώξεις αὐτοὺς ἐν τῇ καταιγίδι σου, καὶ ἐν τῇ ὀργῇ σου ταράξεις αὐτούς.). Demonstrative adverb כֵּן (‘so, thus,’ H3651—NOT automated gloss ‘forasmuch as’!) applies the fire simile of v. 15 to theophanic storm judgment: סַעַר (‘tempest, gale,’ H5591) and סוּפָה (‘whirlwind, stormwind,’ H5492—NOT automated proper-noun gloss ‘Suphah’!; Swete translates freely ἐν τῇ ὀργῇ σου ‘in your wrath’) paired with Piel תְבַהֲלֵם (בָּהַל ‘terrify, throw into panic,’ H926)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-83-P4",
+      "is_poetry": true,
+      "analytical": "Fill their faces [with] dishonor,\nthat they may seek your name, YHWH!",
+      "literary": "Cover their faces in disgrace,\nso that they turn to seek your name, Yahweh!",
+      "dynamic": "Cover their faces with utter shame,\nso that they may seek your name, Yahweh!",
+      "exegetical_note": "MT 83:17 [EV 83:16]; Swete 82:17 (πλήρωσον τὰ πρόσωπα αὐτῶν ἀτιμίας, καὶ ζητήσουσιν τὸ ὄνομά σου, Κύριε.). First of 2 climactic occurrences of יְהוָה (H3068) in Psalm 83 (alongside v. 19), marking the dramatic breakthrough of the covenant name at the very close of the Elohistic Psalter. Strikingly, the psalm’s imprecation opens onto a universal doxological aim: Piel מַלֵּא פְנֵיהֶם קָלוֹן (‘fill their faces with dishonor/ignominy,’ H7036) aims at Piel jussive וִיבַקְשׁוּ שִׁמְךָ יְהוָה (‘so that they may seek your name, Yahweh’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-83-P4",
+      "is_poetry": true,
+      "analytical": "Let them be-ashamed and be-terrified forever-and-ever,\nand let them be-disgraced and perish,",
+      "literary": "May shame and terror overtake them forever;\nmay they crumble in disgrace and vanish,",
+      "dynamic": "Let them be disgraced and terrified forevermore;\nlet them be put to utter shame and perish,",
+      "exegetical_note": "MT 83:18 [EV 83:17]; Swete 82:18 (αἰσχυνθήτωσαν καὶ ταραχθήτωσαν εἰς τὸν αἰῶνα τοῦ αἰῶνος, καὶ ἐντραπήτωσαν καὶ ἀπολέσθωσαν·). Four rapid imprecatory verbs—בּוּשׁ (‘be ashamed,’ H954), Niphal בָּהַל (‘be terrified/dismayed,’ H926), חָפֵר (‘be abashed/disgraced,’ H2659), and אָבַד (‘perish,’ H6)—reinforced by superlative temporal phrase עֲדֵי־עַד (‘forever and ever, in perpetuity,’ H5703 + H5704; cf. Ps 92:8; 132:12, 14)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PSA-83-P4",
+      "is_poetry": true,
+      "analytical": "and let them know that you—your name [is] YHWH—you alone\n[are] Most-High over all the earth!",
+      "literary": "that they may learn that you—Yahweh by name—\nalone stand Most High over every land on earth!",
+      "dynamic": "so they will finally realize that you alone, called Yahweh,\nreign as Most High over the entire world!",
+      "exegetical_note": "MT 83:19 [EV 83:18]; Swete 82:19 (καὶ γνώτωσαν ὅτι ὄνομά σοι Κύριος, σὺ μόνος εἶ Ὕψιστος ἐπὶ πᾶσαν τὴν γῆν.). Second of 2 occurrences of יְהוָה (H3068) in Psalm 83—the grand finale of the entire Elohistic Psalter (Ps 42–83)! Emphatic double apposition כִּי־אַתָּה שִׁמְךָ יְהוָה לְבַדֶּךָ (‘that you—your name is YHWH—you alone’) proclaims Israel’s covenant God as supreme עֶלְיוֹן (‘Most High,’ H5945) עַל־כָּל־הָאָרֶץ (‘over all the earth,’ answering the universal-sovereignty cry of Ps 82:8)."
+    }
+  ]
+}

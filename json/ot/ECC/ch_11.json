@@ -1,0 +1,113 @@
+{
+  "book_code": "ECC",
+  "book_name": "Ecclesiastes",
+  "chapter": 11,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "ECC-11-P1",
+      "title": "Bold Venture Amid Life’s Uncertainties",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "ECC-11-P2",
+      "title": "Rejoice in the Light of Youth Before the Days of Darkness",
+      "start_verse": 7,
+      "end_verse": 10
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "ECC-11-P1",
+      "is_poetry": false,
+      "analytical": "Send-forth [cast] your bread upon [the] face of the waters, for in [the] abundance of the days you will-find it.",
+      "literary": "Send your bread across the face of the waters, for in the fullness of days you will recover it.",
+      "dynamic": "Send your bread out upon the waters, for after many days you will find it returning to you.",
+      "exegetical_note": "Masoretic chapter start (sole paragraph break in ch. 11). Chapter 11 overview: 10 prose verses, 143 WLC tokens, zero Masoretic Ketiv/Qere pairs, 2 occurrences of articular הָאֱלֹהִים (H430: vv. 5, 9), 2 occurrences of הֶבֶל (H1892: vv. 8, 10), zero occurrences of the Tetragrammaton, and zero extant Qumran manuscripts. Piel imperative שַׁלַּח (שָׁלַח H7971, ‘send forth, dispatch, cast’; Swete LXX Ἀπόστειλον) opens a famous enigmatic proverb deliberately kept concrete across all tiers. Two complementary ancient Near Eastern readings illumine the metaphor: (1) bold maritime commerce—dispatching grain or goods across the sea for eventual return (בְרֹב הַיָּמִים, ‘after many days’); and (2) unstinting generosity—giving away one’s food without calculating immediate return (paralleling Egyptian wisdom in the Instruction of Ankhsheshonq, ‘Do a good deed and throw it in the water; when it dries you will find it’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "ECC-11-P1",
+      "is_poetry": false,
+      "analytical": "Give [a] portion to seven, and even to eight, for you do not know what calamity [evil] will-be upon the earth.",
+      "literary": "Share out a portion to seven—indeed, even to eight—for you have no knowledge of what calamity may visit the earth.",
+      "dynamic": "Divide your portion among seven, or even eight, because you have no idea what disaster may strike upon the earth.",
+      "exegetical_note": "Employs the classic graded numerical proverb ‘seven, and even eight’ (לְשִׁבְעָה וְגַם לִשְׁמוֹנָה; cf. Mic 5:4; Job 5:19; Prov 30:15–31; Swete LXX τοῖς ἑπτὰ καί γε τοῖς η᾽). Noun חֵלֶק (H2506, ‘portion, share,’ distinct from homograph ‘smoothness’) matches both readings of v. 1: diversifying ventures across multiple ships or spreading openhanded generosity widely because mortals cannot foresee what רָעָה (‘disaster/calamity,’ H7451) may strike the earth."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "ECC-11-P1",
+      "is_poetry": false,
+      "analytical": "If the clouds are-filled with rain, upon the earth they empty [it]; and if [a] tree falls toward the south or toward the north—[the] place where the tree falls, there it will-be.",
+      "literary": "Once clouds fill heavy with rain, they pour it out upon the earth; and whether a tree drops southward or northward, right where the tree lands, there it stays.",
+      "dynamic": "When the clouds fill with rain, they pour it out upon the earth; and whether a tree falls toward the south or toward the north, right where it falls, there it remains.",
+      "exegetical_note": "Two vivid pictures of inexorable natural necessity beyond human manipulation: rain-laden clouds (הֶעָבִים H5645) inevitably pour out (Hiphil יָרִיקוּ, רוּק H7324) their load, and a felled tree remains motionless where it drops—linking south and north (בַּדָּרוֹם ... בַּצָּפוֹן, echoing 1:6). Grammatical note: closing verb יְהוּא is a rare Aramaizing Qal yiqtol 3ms of הָוָא/הָוָה (‘be,’ H1933, with anomalous quiescent aleph and u-vocalization, corroborated by Swete LXX ἐκεῖ ἔσται ‘there it will be’—distinct from any sense of ‘fall’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "ECC-11-P1",
+      "is_poetry": false,
+      "analytical": "[One] watching [the] wind will not sow, and [one] looking at the clouds will not reap.",
+      "literary": "Whoever keeps watch on the wind will never sow, and whoever scans the clouds will never reap.",
+      "dynamic": "Anyone who keeps watching the wind will never sow seed, and anyone who stares at the clouds will never bring in a harvest.",
+      "exegetical_note": "Draws the practical lesson from v. 3: waiting for guaranteed risk-free weather leads to total paralysis. Qal participles שֹׁמֵר (‘watching/observing,’ שָׁמַר H8104) and רֹאֶה (‘looking at,’ רָאָה H7200) govern agricultural yiqtols יִזְרָע (‘sow,’ זָרַע H2232) and יִקְצוֹר—crucially from homograph קָצַר II (H7114, ‘reap, harvest,’ confirmed by Swete LXX οὐ θερίσει, NOT קָצַר I ‘be short/shorten’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "ECC-11-P1",
+      "is_poetry": false,
+      "analytical": "Just-as you do not know what [is the] way of the wind [spirit]—like [the] bones in [the] womb of the pregnant-woman [full-one]—so you do not know the work of God, who makes the whole [all things].",
+      "literary": "Just as you cannot trace the path of the wind—nor how bones form inside the womb of one carrying a child—neither can you fathom the doing of God, Maker of all.",
+      "dynamic": "Just as you cannot trace the path of the wind or understand how a baby’s bones take shape in a pregnant mother’s womb, so you cannot fathom the work of God, the Maker of all things.",
+      "exegetical_note": "Crowns the agricultural uncertainty of vv. 1–4 with profound creation theology (articular הָאֱלֹהִים H430, 1st of 2 divine references in ch. 11, echoing 3:11; 8:17). The compressed Hebrew comparison מַה־דֶּרֶךְ הָרוּחַ כַּעֲצָמִים בְּבֶטֶן הַמְּלֵאָה (Swete LXX τίς ἡ ὁδὸς τοῦ πνεύματος ὡς ὀστᾶ ἐν γαστρὶ κυοφορούσης) intentionally holds two rich senses together via polyvalent רוּחַ (H7307, ‘wind/breath/spirit’): (1) two parallel natural mysteries—the path of the wind and the formation of bones inside the pregnant womb (literally ‘the full one,’ הַמְּלֵאָה H4392); or (2) a single embryological mystery—how the life-breath enters the bones inside the womb (cf. Ps 139:13–15)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "ECC-11-P1",
+      "is_poetry": false,
+      "analytical": "In the morning sow your seed, and toward evening do not let-rest your hand, for you do not know which will-succeed—this or that, or whether both of them alike [will be] good.",
+      "literary": "Sow your seed at daybreak, and at dusk keep your hand active; for you cannot know which venture will thrive—this one or the other, or whether the two will flourish equally well.",
+      "dynamic": "Sow your seed in the morning, and do not hold back your hand in the evening, because you never know which effort will prosper—this one or that one, or whether both will turn out equally well.",
+      "exegetical_note": "Concludes 11:1–6 with energetic, faithful diligence in the face of uncertainty. Hiphil jussive אַל־תַּנַּח יָדֶךָ (‘do not let your hand rest/drop,’ יָנַח H3240; cf. 10:4) pairs with Qal yiqtol יִכְשָׁר (כָּשֵׁר H3787, ‘succeed/prosper,’ echoing the Qere הַכְשֵׁר in 10:10; Swete LXX στοιχήσει). Textual note: WLC retains the Leningrad Codex unexpected spelling יוֹדֵע (lacking the usual furtive patach beneath final ayin), agreeing with both BHS and BHQ. Idiom כְּאֶחָד (‘as one / alike / equally’) expresses the hopeful possibility that both sowings may thrive."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "ECC-11-P2",
+      "is_poetry": false,
+      "analytical": "And sweet [is] the light, and good for the eyes to see the sun.",
+      "literary": "Sweet is the light, and welcome to the eyes is the sight of the sun.",
+      "dynamic": "Light is sweet, and it is a wonderful thing for the eyes to look upon the sun.",
+      "exegetical_note": "Opens Qoheleth’s seventh and final commendation of life and joy (11:7–10), which flows directly into the elegiac poem of old age and death (12:1–7). Adjective מָתוֹק (H4966, ‘sweet,’ Swete LXX γλυκύ) joins טוֹב (‘good/pleasant,’ H2896) in celebrating sheer sensory existence—seeing הַשָּׁמֶשׁ (‘the sun,’ H8121) with living eyes (עַיִן H5869, ‘eyes,’ distinct from ‘spring’), reversing the bleak note of 6:5 and preparing for the darkening of sun and light in 12:2. Notice Swete’s Aquilanic σὺν τὸν ἥλιον rendering אֶת־הַשָּׁמֶשׁ."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "ECC-11-P2",
+      "is_poetry": false,
+      "analytical": "For if many years humankind lives, in all of them let him rejoice, yet let him remember [the] days of the darkness, for many they will-be—all that comes [is] vapor.",
+      "literary": "Should a mortal live for many years, let him delight in them all; yet let him bear in mind the days of darkness, for many they will be. Everything approaching is vapor.",
+      "dynamic": "Even if a person lives for many years, they should rejoice in every single one of them—yet also remember that the days of darkness will be many. Everything that is coming is fleeting vapor.",
+      "exegetical_note": "Pairs two jussives—יִשְׂמָח (‘let him rejoice,’ שָׂמַח H8055) and וְיִזְכֹּר (‘and let him remember,’ זָכַר H2142, directly foreshadowing וּזְכֹר ‘Remember!’ in 12:1)—holding joyous living and candid awareness of death (‘the days of darkness,’ יְמֵי הַחֹשֶׁךְ, H2822; Swete LXX τὰς ἡμέρας τοῦ σκότους, cf. 6:4; Job 10:21–22) in lucid balance. Closing pronouncement כָּל־שֶׁבָּא הָבֶל (‘all that comes is vapor,’ Qal qatal בָּא with present/imminent force + הֶבֶל H1892, 1st of 2 occurrences in ch. 11) warns that every future turn remains fleeting and ungraspable."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "ECC-11-P2",
+      "is_poetry": false,
+      "analytical": "Rejoice, young-man, in your youth, and let your heart cheer you in [the] days of your prime [young-manhood], and walk in [the] ways of your heart and in [the] sight of your eyes; yet know that concerning all these God will-bring you into the judgment.",
+      "literary": "Take joy, young man, while you are young, and let your heart gladden you through the days of your prime. Follow where your heart leads and where your eyes delight—yet know this: over all these things God will summon you to judgment.",
+      "dynamic": "Rejoice, young man, while you are young, and let your heart fill you with gladness in the prime of your youth. Follow the desires of your heart and whatever delights your eyes—yet never forget that God will bring you into judgment for all of these things.",
+      "exegetical_note": "Direct wisdom address to בָּחוּר (‘young man,’ H970; Swete LXX νεανίσκε), pairing two rare abstract plurals for youth—יַלְדוּתֶיךָ (‘your youth,’ H3208) and בְחוּרוֹתֶךָ (‘your prime/young manhood,’ H979, recurring verbatim in 12:1). Hiphil jussive וִיטִיבְךָ לִבְּךָ (יָטַב H3190, ‘let your heart do you good / cheer you’) and bold Piel imperative וְהַלֵּךְ בְּדַרְכֵי לִבְּךָ וּבְמַרְאֵי עֵינֶיךָ (‘walk in the ways of your heart and the sight of your eyes’) deliberately push against ascetic gloom—so boldly that Swete LXX softened MT by adding ἄμωμος and a negative particle (καὶ περιπάτει ἐν ὁδοῖς ἄμωμος καὶ μὴ ἐν ὁράσει ὀφθαλμῶν σου, ‘walk blameless in the ways and not in the sight of your eyes,’ echoing Num 15:39!). MT retains the full daring tension: embrace youthful joy freely, yet always responsibly before articular הָאֱלֹהִים (‘God,’ H430, 2nd of 2 in ch. 11), who brings every choice בַּמִּשְׁפָּט (‘into the judgment,’ H4941, linking 3:17 with the epilogue’s finale in 12:14)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "ECC-11-P2",
+      "is_poetry": false,
+      "analytical": "And remove vexation from your heart, and put-away pain [evil] from your flesh, for the youth and the prime-of-life [dark-hair / dawn] [are] vapor.",
+      "literary": "Cast vexation from your heart, and ward trouble away from your flesh; for youth and life’s early dawn are vapor.",
+      "dynamic": "Clear away anxiety from your heart and keep trouble far from your body, for youth and the prime of life vanish like fleeting vapor.",
+      "exegetical_note": "Transitional exhortation bridging ch. 11 directly into 12:1. Two Hiphil imperatives—וְהָסֵר (סוּר H5493, ‘remove’) כַּעַס (‘vexation/anxiety/anger,’ H3708) from your heart and וְהַעֲבֵר (עָבַר H5674, ‘make pass away’) רָעָה (‘pain/trouble/evil,’ H7451) from your בָּשָׂר (‘flesh/body,’ H1320)—urge freeing one’s brief youth from needless grief and harm. Old Testament hapax הַשַּׁחֲרוּת (H7839) carries rich double etymological resonance: from שַׁחַר (‘dawn,’ hence ‘dawn/prime of life’) or from שָׁחֹר (‘black,’ hence ‘black-haired youth,’ poignantly contrasting with the white-blossoming almond hair of old age in 12:5; Swete LXX translates ἡ ἄνοια ‘folly’). Contains the 2nd of 2 occurrences of הֶבֶל (‘vapor,’ H1892) in ch. 11 (35th of 38 in Ecclesiastes)."
+    }
+  ]
+}

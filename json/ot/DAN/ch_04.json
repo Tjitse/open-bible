@@ -1,0 +1,347 @@
+{
+  "book_code": "DAN",
+  "book_name": "Daniel",
+  "chapter": 4,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DAN-04-P1",
+      "title": "Nebuchadnezzar’s Alarming Dream and the Summoning of Daniel",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "DAN-04-P2",
+      "title": "The Vision of the Great Tree and the Watcher’s Decree",
+      "start_verse": 7,
+      "end_verse": 15
+    },
+    {
+      "id": "DAN-04-P3",
+      "title": "Daniel’s Interpretation and Call to Righteousness",
+      "start_verse": 16,
+      "end_verse": 24
+    },
+    {
+      "id": "DAN-04-P4",
+      "title": "Nebuchadnezzar’s Boast and Seven Periods of Humbling",
+      "start_verse": 25,
+      "end_verse": 30
+    },
+    {
+      "id": "DAN-04-P5",
+      "title": "Nebuchadnezzar’s Restoration and Praise of the King of Heaven",
+      "start_verse": 31,
+      "end_verse": 34
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DAN-04-P1",
+      "is_poetry": false,
+      "analytical": "I, Nebuchadnezzar, was at-ease in my house and flourishing in my palace.",
+      "literary": "I, Nebuchadnezzar, was tranquil in my house and thriving in my palace.",
+      "dynamic": "I, Nebuchadnezzar, was living securely in my home and thriving in my palace.",
+      "exegetical_note": "VERSIFICATION OFFSET: MT 4:1–34 correspond to English Bible (EV) 4:4–37 (a +3 shift throughout the chapter because Nebuchadnezzar’s encyclical greeting and opening doxology occupy MT 3:31–33 = EV 4:1–3). Aramaic first-person royal testimony continues directly from 3:33. Notice the subtle botanical irony of רַעְנַן (‘flourishing / luxuriant’, H7487—an adjective characteristically applied to verdant trees, foreshadowing the colossal tree of vv. 7–19) paired with שְׁלֵה (‘at ease / tranquil’, H7954, echoing שְׁלֵוְתָךְ in v. 24). Swete Old Greek (Dan 4:1) prefixes a regnal date absent from MT (‘In the eighteenth year of the reign of Nebuchadnezzar’) and substitutes ‘upon my throne’ (ἐπὶ τοῦ θρόνου μου) for בְּהֵיכְלִי (‘in my palace’, H1965), whereas Theodotion (Dat 4:1) follows MT closely while omitting ‘in my palace’."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DAN-04-P1",
+      "is_poetry": false,
+      "analytical": "A dream I saw, and it made me afraid; and imaginings upon my bed and [the] visions of my head alarmed me.",
+      "literary": "A dream I saw that filled me with dread; the imaginings on my bed and the visions in my head terrified me.",
+      "dynamic": "I had a dream that frightened me; brooding thoughts as I lay on my bed and the visions in my mind left me shaken.",
+      "exegetical_note": "Corresponds to EV 4:5. The Aramaic Pael imperfects וִידַחֲלִנַּנִי (דְּחַל H1763, ‘made me afraid’) and יְבַהֲלֻנַּנִי (בְּהַל H927, ‘alarmed / terrified me’, both carrying energic nun before the 1cs suffix) express vivid past-progressive distress. Hapax noun הַרְהֹרִין (‘imaginings / nocturnal fancies’, H2031) stands parallel to חֶזְוֵי רֵאשִׁי (‘visions of my head’, H2376 + H7217; cf. 2:28; 4:7, 10; 7:1, 15). Swete Old Greek (Dan 4:2) condenses the verse sharply (‘I saw a dream and grew fearful, and dread fell upon me’), whereas Theodotion (Dat 4:2) renders every clause closely."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DAN-04-P1",
+      "is_poetry": false,
+      "analytical": "And by me a decree was set to bring-in before me all [the] wise-men of Babylon, that [the] interpretation of the dream they might make-known to me.",
+      "literary": "So I issued a decree summoning all Babylon’s wise men before me to disclose the dream’s interpretation.",
+      "dynamic": "So I issued an order to bring all the wise men of Babylon before me so that they could explain the meaning of the dream.",
+      "exegetical_note": "Corresponds to EV 4:6. MAJOR GREEK RECENSION DIVERGENCE: Verses 4:3–6 (EV 4:6–9) are completely absent from Swete Old Greek (Dan 4:3–6 are empty slots), which moves straight from the king’s fright in 4:2 to the tree vision in 4:7 and delays introducing Daniel until 4:15; by contrast, Theodotion (Dat 4:3–6) preserves all four verses closely matching the Masoretic Aramaic text. The royal passive formula וּמִנִּי שִׂים טְעֵם (‘and by me a decree was issued’, Peil passive of שׂוּם H7761 + H2942; cf. 3:29; 6:27) governs Haphel infinitive לְהַנְעָלָה (nasalized form of עֲלַל H5954, ‘to bring in’) with Aramaic object-marker לְ־ before כֹל חַכִּימֵי בָבֶל."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DAN-04-P1",
+      "is_poetry": false,
+      "analytical": "Then [were] coming-in the magicians, the enchanters, the Chaldeans, and the determiners-of-fate; and the dream I [was] telling before them, yet its interpretation they [were] not making-known to me.",
+      "literary": "Then the magicians, enchanters, Chaldeans, and astrologers filed in. I told them the dream, yet they did not disclose its interpretation to me.",
+      "dynamic": "Then the magicians, enchanters, Chaldeans, and astrologers entered. I told them the dream, yet they could not explain what it meant.",
+      "exegetical_note": "Corresponds to EV 4:7. Double Masoretic Ketiv/Qere: (1) Ketiv עללין vs. Qere עָלִּין (Peal active participle of geminate עֲלַל H5954, ‘coming in’, assimilated geminate form; recurring in 5:8); and (2) Ketiv כשדיא vs. Qere כַּשְׂדָּאֵי (‘the Chaldeans’, H3779, standard emphatic gentilic plural vocalization; cf. 2:5, 10; 5:7). Both Qere forms are followed in the primary text. Unlike chapter 2, Nebuchadnezzar here freely tells the dream (וְחֶלְמָא אָמַר אֲנָה קֳדָמֵיהוֹן), yet all four Babylonian diviner guilds—חַרְטֻמַיָּא (‘magicians’, H2749), אָשְׁפַיָּא (‘enchanters’, H826), כַּשְׂדָּאֵי (‘Chaldeans’), and גָזְרַיָּא (‘determiners of fate / astrologers’, H1505)—still fail. Absent in Swete Old Greek (Dan 4:4); fully preserved in Theodotion (Dat 4:4)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DAN-04-P1",
+      "is_poetry": false,
+      "analytical": "And at last came-in before me Daniel, whose name [is] Belteshazzar according-to [the] name of my god, and in whom [is] [the] spirit of holy gods; and the dream before him I told:",
+      "literary": "At last Daniel entered my presence—called Belteshazzar after the name of my god, a man filled with the spirit of the holy gods—and I laid the dream before him:",
+      "dynamic": "Finally Daniel came before me—called Belteshazzar after my god, a man endowed with the spirit of the holy gods—and I recounted the dream to him:",
+      "exegetical_note": "Corresponds to EV 4:8. Aramaic adverbial phrase וְעַד אָחֳרֵין (‘and at last’, H5705 + H318) introduces Daniel’s entrance. Nebuchadnezzar connects Daniel’s Babylonian court name בֵּלְטְשַׁאצַּר (H1096; historically Akkadian Balāṭ-šarra-uṣur, ‘protect the king’s life’) by popular etymology to the chief Babylonian deity Bel (Marduk, ‘according to the name of my god’). The phrase רוּחַ־אֱלָהִין קַדִּישִׁין (‘spirit of [the] holy gods’, H7308 + plural H426 + plural H6922; recurring in vv. 6, 15 and 5:11) reflects polytheistic Babylonian idiom in the king’s mouth (though grammatically comparable to Hebrew plural of majesty, ‘Spirit of the holy God’, which Theodotion adopts here as πνεῦμα θεοῦ ἅγιον). Absent in Swete Old Greek (Dan 4:5); preserved in Theodotion (Dat 4:5) and supported in the Aramaic tradition attested by Qumran fragments of 4QDanᵈ (4Q115)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DAN-04-P1",
+      "is_poetry": false,
+      "analytical": "“O Belteshazzar, chief of the magicians, since I know that [the] spirit of holy gods [is] in you and no mystery troubles you, [as for the] visions of my dream which I saw—also its interpretation tell!",
+      "literary": "“Belteshazzar, chief of the magicians, I know well that the spirit of the holy gods rests in you and no mystery baffles you. Tell me the visions of the dream I saw and its interpretation.",
+      "dynamic": "“Belteshazzar, chief of the magicians, I know the spirit of the holy gods lives in you and no mystery stumps you. Listen to the vision I saw in my dream and explain what it means.",
+      "exegetical_note": "Corresponds to EV 4:9. Nebuchadnezzar addresses Daniel by his high court title רַב חַרְטֻמַיָּא (‘chief of the magicians’, H7229 + H2749; cf. 2:48; 5:11) and invokes the Persian loanword רָז (‘mystery’, H7328—its ninth and final appearance in Daniel) with the Aramaic hapax Peal participle אָנֵס (אֲנַס H598, ‘constrains / oppresses / baffles’). The closing Aramaic clause חֶזְוֵי חֶלְמִי דִי־חֲזֵית וּפִשְׁרֵהּ אֱמַר is syntactically terse (literally ‘the visions of my dream which I saw, and its interpretation tell’—either fronting ‘the visions of my dream’ as a casus pendens introducing vv. 7–14 or supplying a verb of hearing, as Theodotion Dat 4:6 does with ἄκουσον, ‘hear the vision of the dream’). Absent in Swete Old Greek (Dan 4:6)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DAN-04-P2",
+      "is_poetry": false,
+      "analytical": "Now [the] visions of my head upon my bed I was seeing, and behold, a tree in [the] midst of the earth, and its height [was] great!",
+      "literary": "These were the visions of my head as I lay on my bed: I looked, and there stood a tree at the heart of the earth, towering to a great height.",
+      "dynamic": "This is what I saw in the visions running through my mind as I lay on my bed: a tree stood at the center of the earth, soaring skyward.",
+      "exegetical_note": "Corresponds to EV 4:10. Periphrastic Aramaic imperfective חָזֵה הֲוֵית (‘I was watching/seeing’, H2370 + H1934) with presentative particle וַאֲלוּ (‘and behold/look’, H431) opens the dream narrative (identical pattern to 2:31 and 7:2). The cosmic world-tree (אִילָן H363, occurring exclusively in Daniel 4 in the OT) standing בְּגוֹא אַרְעָא (‘in the midst of the earth’) draws on classical ancient Near Eastern royal imagery of the sovereign as a sheltering cosmic tree (compare Ezekiel’s cedar allegory for Assyria and Egypt in Ezek 31:3–14). Swete Old Greek (Dan 4:7) resumes here with a free recension (‘I was sleeping on my bed, and look, a tall tree growing on the earth, and its sight was great, and there was no other like it’), whereas Theodotion (Dat 4:7) closely mirrors MT."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DAN-04-P2",
+      "is_poetry": false,
+      "analytical": "The tree grew-great and became-strong, and its height reached to [the] heavens, and its visibility to [the] end of all the earth.",
+      "literary": "The tree grew vast and mighty; its height reached the heavens, and it stood in view to the farthest rim of the earth.",
+      "dynamic": "The tree grew immense and strong; its height climbed to the heavens, and it could be seen to the farthest edge of the world.",
+      "exegetical_note": "Corresponds to EV 4:11. Paired Peal perfects רְבָה … וּתְקִף (‘grew great and became strong’, H7236 + H8631) shift to vivid descriptive imperfect יִמְטֵא (מְטָא H4291, ‘reached / attained’) to portray ongoing cosmic expansion. Aramaic חֲזוֹתֵהּ (‘its visibility / sight’, H2379; cf. v. 17) is rendered τὸ κύτος αὐτοῦ (‘its expanse / bulk’) in Theodotion (Dat 4:8). Swete Old Greek (Dan 4:8) expands mythopoetically, adding that its expanse reached the clouds and that ‘the sun and the moon dwelt in it and gave light to all the earth’."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DAN-04-P2",
+      "is_poetry": false,
+      "analytical": "Its foliage [was] fair and its fruit abundant, and food for all [was] in it; under it found-shade [the] beast of the field, and in its boughs dwelt [the] birds of [the] heavens, and from it was fed all flesh.",
+      "literary": "Its leafage was fair, its fruit plentiful, with food enough for every creature. Wild beasts sheltered in its shade, birds of the heavens nested in its boughs, and all flesh drew nourishment from it.",
+      "dynamic": "Its leaves were lush and lovely, its fruit plentiful, offering food for all. Wild animals rested in its shade, birds of the sky nested in its branches, and every living creature fed from it.",
+      "exegetical_note": "Corresponds to EV 4:12. Masoretic Ketiv/Qere: Ketiv ידרון (3mp Peal imperfect) vs. Qere יְדוּרָן (3fp Peal imperfect of דּוּר H1753, ‘dwelt’, agreeing grammatically with feminine plural צִפֲּרֵי ‘birds’, H6853), followed here in the primary text. Note Aphel imperfect תַּטְלֵל (טְלַל H2927, ‘found shade’) with collective feminine singular חֵיוַת בָּרָא (‘beasts of the field’, H2423 + H1251), and Hithpeel passive imperfect יִתְּזִין (זוּן H2110, ‘was fed / nourished’) with כָּל־בִּשְׂרָא (‘all flesh’, H1321). Swete Old Greek (Dan 4:9) adds that its branches stretched ‘about thirty stadia in length’, whereas Theodotion (Dat 4:9) closely mirrors MT."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DAN-04-P2",
+      "is_poetry": false,
+      "analytical": "I was seeing in [the] visions of my head upon my bed, and behold, a watcher and a holy-one from [the] heavens descending!",
+      "literary": "As I watched the visions of my head on my bed, a watcher—a holy one—came descending from the heavens.",
+      "dynamic": "As I continued watching the visions in my mind on my bed, an angelic watcher, a holy one, came down from heaven.",
+      "exegetical_note": "Corresponds to EV 4:13. KEY ANGELOLOGICAL TERM: Aramaic עִיר וְקַדִּישׁ (‘a watcher and a holy one’, H5894 + H6922; singular Peal participle נָחִת ‘descending’, H5182, proves this is a hendiadys denoting a single wakeful heavenly being). Derived from √עור (‘be awake / watchful’), עִיר occurs exclusively in Daniel 4 (vv. 10, 14, 20) within the Hebrew Bible and became prominent in Second Temple Jewish literature (e.g., 1 Enoch) for the vigilant angelic order of the heavenly court. Swete Old Greek (Dan 4:10) translates ἄγγελος ἀπεστάλη ἐν ἰσχύι (‘an angel was sent in strength’), whereas Theodotion (Dat 4:10) transliterates the Aramaic term directly as εἲρ καὶ ἅγιος (‘an ir and a holy one’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DAN-04-P2",
+      "is_poetry": false,
+      "analytical": "He [was] calling with might and thus saying: ‘Hew-down the tree and cut-off its boughs; strip-off its foliage and scatter its fruit! Let the beast flee from under it, and the birds from its boughs!",
+      "literary": "He cried out with power and spoke: ‘Fell the tree and hack away its boughs; shake off its leafage and scatter its fruit. Drive the beasts from beneath it and the birds from its branches.",
+      "dynamic": "He shouted in a mighty voice, ‘Cut the tree down and hack off its branches! Strip away its leaves and scatter its fruit! Drive the wild animals from beneath it and send the birds fleeing from its branches.",
+      "exegetical_note": "Corresponds to EV 4:14. Four staccato masculine plural imperatives addressed to unseen heavenly executors enact the tree’s dismantling: Peal גֹּדּוּ (גְּדַד H1414, ‘hew down’), Pael קַצִּצוּ (קְצַץ H7113, ‘cut/lop off’), Aphel אַתַּרוּ (נְתַר H5426, ‘shake/strip off’), and Pael בַדַּרוּ (בְּדַר H921, ‘scatter’). Jussive Peal imperfect תְּנֻד (נוּד H5111, ‘let [the beasts] flee’) reverses the protective shelter of v. 9. Swete Old Greek (Dan 4:11) abbreviates the four commands to two and inserts an explanatory clause (‘for it has been commanded by the Most High to uproot and render it useless’), whereas Theodotion (Dat 4:11) preserves all four imperatives."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DAN-04-P2",
+      "is_poetry": false,
+      "analytical": "Nevertheless, [the] stump of its roots in the earth leave, and with a band of iron and bronze in the tender-grass of the field; and with [the] dew of [the] heavens let him be drenched, and with the beast [be] his portion in [the] grass of the earth.",
+      "literary": "Only spare the stump of its roots in the earth, ringed with iron and bronze amid the tender growth of the open field. Let the dew of heaven drench him, and let him share the meadow’s grass with the beasts.",
+      "dynamic": "Still, leave the stump and its roots in the ground, banded with iron and bronze among the fresh grass of the field. Let heaven’s dew soak him, and let his lot be out in the grass of the earth with the wild animals.",
+      "exegetical_note": "Corresponds to EV 4:15. Adversative בְּרַם (‘nevertheless / yet’, H1297) introduces mercy within judgment: עִקַּר שָׁרְשׁוֹהִי (‘the stump of its roots’, H6136 + H8330) is spared (Peal imperative שְׁבֻקוּ, שְׁבַק H7662). Mid-verse, the imagery glides seamlessly from the iron-and-bronze-banded tree stump (בֶאֱסוּר דִּי־פַרְזֶל וּנְחָשׁ, H613—evoking both a protective metal ring around a stump and the fetters of an afflicted madman) directly to the human king himself (3ms Hithpaal imperfect יִצְטַבַּע from צְבַע H6647, showing Aramaic sibilant metathesis and emphatic assimilation צט, ‘let him be drenched/wet’). Note that בַּעֲשַׂב (‘in the grass/herbage’, Aramaic עֲשַׂב H6212, paired with דִתְאָא ‘tender grass’ H1883; OG/Th χόρτος) refers to field vegetation. Swete Old Greek (Dan 4:12) simplifies the iron-and-bronze band (deferring fetters to its expansion in v. 14) and adds ‘in the mountains … like an ox’, whereas Theodotion (Dat 4:12) follows MT closely."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DAN-04-P2",
+      "is_poetry": false,
+      "analytical": "Let his heart from humankind be changed, and a heart of a beast be given to him; and seven periods-of-time let pass over him.",
+      "literary": "Transform his mind from human reason and grant him a beast’s mind instead, until seven cycles of time pass over him.",
+      "dynamic": "Strip away his human mind and give him the mind of a wild animal, until seven full periods pass over him.",
+      "exegetical_note": "Corresponds to EV 4:16. Masoretic Ketiv/Qere: Ketiv אנושא vs. Qere אֲנָשָׁא (‘humankind / human’, H606, standard Aramaic vocalization; recurring in v. 14), followed here in the primary text. Aramaic לְבַב (‘heart’, H3825) encompasses reason, will, and intellect—hence ‘mind’ (parallel to מַנְדַּע ‘reason’ in vv. 31, 33). Impersonal plural Pael יְשַׁנּוֹן (‘they shall change’ = passive ‘let [his heart] be changed’, שְׁנָא H8133) balances Hithpeel passive יִתְיְהִב (‘let [a beast’s heart] be given’, יְהַב H3052). KEY CHRONOLOGICAL PHRASE: שִׁבְעָה עִדָּנִין (‘seven periods of time / seasons’, H7655 + H5732; recurring in vv. 20, 22, 29; cf. 7:25) designates a divinely fixed cycle of completeness—traditionally understood as seven years (rendered explicitly ἑπτὰ ἔτη, ‘seven years’, in Swete Old Greek Dan 4:13, whereas Theodotion Dat 4:13 preserves MT’s ἑπτὰ καιροί, ‘seven times/seasons’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DAN-04-P2",
+      "is_poetry": false,
+      "analytical": "By [the] decree of watchers [is] the sentence, and by [the] word of holy-ones the decision; to [the] end that the living may know that [the] Most-High [is] ruler in [the] kingdom of humankind, and to whomever he wills he gives it, and [the] lowliest of humans he sets-up over it.’",
+      "literary": "By decree of the watchers this sentence stands, and by word of the holy ones this verdict is declared—so that all who live may recognize that the Most High holds sway over the kingdom of humankind, bestows it on whomever he chooses, and raises even the lowliest of mortals to rule over it.’",
+      "dynamic": "The angelic watchers decree this verdict, and the holy ones declare this ruling, so that everyone alive will know the Most High rules over every human kingdom—he hands it to whomever he pleases and puts even the humblest of people in charge of it.’",
+      "exegetical_note": "Corresponds to EV 4:17. Triple Masoretic Ketiv/Qere: (1) Ketiv עליא vs. Qere עִלָּאָה (‘the Most High’, H5943); (2) Ketiv אנושא vs. Qere אֲנָשָׁא (‘humankind’, H606); and (3) Ketiv עליה vs. Qere עֲלַהּ (‘over it’, H5922 + 3fs suffix agreeing with feminine מַלְכוּת). All three Qere forms are followed in the primary text. The angelic council’s proclamation pairs גְּזֵרַת עִירִין (‘decree of the watchers’, H1510 + H5894) with מֵאמַר קַדִּישִׁין (‘word of the holy ones’, H3983 + H6922) and Persian loanword פִּתְגָמָא (‘sentence / decree’, H6600) with שְׁאֵלְתָא (‘judicial decision / matter’, H7595)—clarified in v. 21 as the decree of the Most High himself. Note the rare Hebrew plural form אֲנָשִׁים embedded in Aramaic (וּשְׁפַל אֲנָשִׁים, ‘the lowliest of humans’, H8215 + H606). Swete Old Greek (Dan 4:14) dramatically diverges here, omitting the heavenly council clause and inserting a long narrative expansion describing the tree felled in a single day, its branches scattered to every wind, and the king bound in bronze fetters in prison before waking in terror; Theodotion (Dat 4:14) closely reflects MT."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DAN-04-P2",
+      "is_poetry": false,
+      "analytical": "This dream I saw, I, King Nebuchadnezzar; and you, O Belteshazzar, the interpretation tell, inasmuch as all [the] wise-men of my kingdom [are] not able to make-known the interpretation to me; but you [are] able, for [the] spirit of holy gods [is] in you.”",
+      "literary": "This is the dream I saw—I, King Nebuchadnezzar. Now tell me its interpretation, Belteshazzar, since every wise man in my realm has failed to disclose it to me. Yet you can, for the spirit of the holy gods resides in you.”",
+      "dynamic": "This was my dream—I, King Nebuchadnezzar, saw it. Now explain what it means, Belteshazzar, since none of the wise men in my kingdom can uncover its meaning for me. But you can, because the spirit of the holy gods lives within you.”",
+      "exegetical_note": "Corresponds to EV 4:18. Double Masoretic Ketiv/Qere: Ketiv ואנתה vs. Qere וְאַנְתְּ (‘and you’, 2ms pronoun H607) occurs twice in this verse; both Qere forms are followed in the primary text. Notice the deliberate lexical variation for ‘able’: Peal plural participle יָכְלִין (יְכֵל H3202, of the Babylonian wise men’s inability) contrasts with Peal singular participle כָּהֵל (כְּהַל H3546, of Daniel’s Spirit-given ability; cf. 2:26; 5:8, 15). Swete Old Greek (Dan 4:15) breaks out of direct speech into third-person summary (‘Rising early from my bed, I summoned Daniel, chief of the sages … and he showed me its entire interpretation’), whereas Theodotion (Dat 4:15) tracks MT closely (substituting Daniel’s Hebrew name in the second address)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DAN-04-P3",
+      "is_poetry": false,
+      "analytical": "Then Daniel, whose name [was] Belteshazzar, was appalled for about one moment, and his thoughts alarmed him. The king answered and said, “Belteshazzar, let not the dream and the interpretation alarm you.” Belteshazzar answered and said, “My lord, [may] the dream [be] for those-who-hate you, and its interpretation for your foes!",
+      "literary": "Then Daniel, called Belteshazzar, stood stunned for a brief moment, shaken by his own thoughts. The king spoke to him: “Belteshazzar, do not let the dream or its interpretation trouble you.” Belteshazzar replied: “My lord, if only the dream fell on those who hate you, and its interpretation on your adversaries!",
+      "dynamic": "Then Daniel, also known as Belteshazzar, froze in dismay for a moment, deeply unsettled by his thoughts. The king urged him, “Belteshazzar, do not let the dream or its meaning frighten you.” Belteshazzar answered, “My lord, I wish this dream applied to your enemies and its meaning to those who plot against you!",
+      "exegetical_note": "Corresponds to EV 4:19. Triple Masoretic Ketiv/Qere: (1) Ketiv מראי vs. Qere מָרִי (‘my lord’, H4756, recurring in v. 21); (2) Ketiv לשנאיך vs. Qere לְשָׂנְאָךְ (‘for those who hate you’, Peal participle of שְׂנֵא H8131); and (3) Ketiv לעריך vs. Qere לְעָרָךְ (‘for your foes’, H6146; both 2ms plural suffixes show the standard Masoretic Aramaic contraction of -ayk to -āk, matching OG/Th plurals τοῖς μισοῦσίν σε and τοῖς ἐχθροῖς σου). All three Qere forms are followed in the primary text. Ithpoel perfect אֶשְׁתּוֹמַם (שְׁמַם H8075, ‘was appalled / stunned’) lasts כְּשָׁעָה חֲדָה (‘for about one moment / brief while’, H8160—in Biblical Aramaic שָׁעָה denotes a short interval rather than a sixty-minute hour, though OG/Th translate ὥραν μίαν). Daniel’s courteous apotropaic wish (‘may the dream be for your enemies’) demonstrates genuine loyalty and pastoral gravity before delivering the shattering verdict. Swete Old Greek (Dan 4:16) dramatizes Daniel trembling, growing pale, shaking his head, and answering ‘in a gentle voice’, while omitting the king’s reassuring prompt (Theodotion Dat 4:16 also omits the king’s prompt here)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DAN-04-P3",
+      "is_poetry": false,
+      "analytical": "The tree which you saw, which grew-great and became-strong, and its height reached to [the] heavens, and its visibility to all the earth,",
+      "literary": "The tree you saw, which towered vast and mighty so that its height met the heavens and lay open to sight across the entire earth,",
+      "dynamic": "That tree you saw—the one that grew enormous and strong, climbing to the heavens in full view of the whole earth,",
+      "exegetical_note": "Corresponds to EV 4:20. Daniel begins his formal interpretation by recapitulating the dream’s details (vv. 17–18 echoing vv. 8–9) before revealing the identification in v. 19. Notice subtle variation from v. 8: לְכָל־אַרְעָא (‘to all the earth’) omits סוֹף (‘end of’). Swete Old Greek (Dan 4:17) jumps straight to the identification (‘The tree planted in the earth … is you, O king’), whereas Theodotion (Dat 4:17) maintains MT’s dramatic suspense."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DAN-04-P3",
+      "is_poetry": false,
+      "analytical": "and its foliage [was] fair and its fruit abundant, and food for all [was] in it; under it dwelt [the] beast of the field, and in its boughs nested [the] birds of [the] heavens—",
+      "literary": "whose leafage was fair and fruit plentiful, bearing food for every creature, beneath which wild beasts made their home and in whose boughs the birds of heaven nested—",
+      "dynamic": "with lush foliage and plentiful fruit providing food for all, under which wild animals lived and in whose branches birds of the sky nested—",
+      "exegetical_note": "Corresponds to EV 4:21. Notice Daniel’s elegant lexical variation on v. 9: תְּדוּר (דּוּר H1753, ‘dwelt’) shifts from the birds to the beasts (replacing תַּטְלֵל ‘found shade’), while the birds take יִשְׁכְּנָן (3fp Peal imperfect of שְׁכַן H7932, ‘nested / lodged’). Swete Old Greek (Dan 4:18) turns this verse directly into an interpretation of global imperial dominion (‘all nations and languages to the ends of the earth serve you’), while Theodotion (Dat 4:18) tracks MT."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DAN-04-P3",
+      "is_poetry": false,
+      "analytical": "you [are] it, O king, who have grown-great and become-strong; and your greatness has grown-great and reached to [the] heavens, and your dominion to [the] end of the earth.",
+      "literary": "that tree is you, O king! You have grown vast and mighty; your greatness rises to the heavens, and your dominion spans to the farthest edge of the earth.",
+      "dynamic": "that tree is you, O king! You have grown great and mighty; your greatness has increased until it reaches the sky, and your dominion stretches to the ends of the earth.",
+      "exegetical_note": "Corresponds to EV 4:22. Masoretic Ketiv/Qere: Ketiv אנתה vs. Qere אַנְתְּ (‘you’, H607), followed here in the primary text. The blunt copula אַנְתְּ־הוּא מַלְכָּא (‘you are it, O king’, echoing 2:38 and Nathan’s prophetic confrontation of David in 2 Sam 12:7) unpacks the tree’s height as Nebuchadnezzar’s רְבוּתָךְ (‘your greatness’, H7238) and its global visibility as שָׁלְטָנָךְ (‘your dominion’, H7985). Swete Old Greek (Dan 4:19) expands heavily with an explicit theological indictment of Nebuchadnezzar’s arrogance against the Holy One and his devastation of the Jerusalem temple (‘because you made desolate the house of the living God for the sins of the consecrated people’), whereas Theodotion (Dat 4:19) closely follows MT."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "DAN-04-P3",
+      "is_poetry": false,
+      "analytical": "And as-for-that the king saw a watcher and a holy-one descending from [the] heavens and saying, ‘Hew-down the tree and destroy it, nevertheless [the] stump of its roots in the earth leave, and with a band of iron and bronze in the tender-grass of the field, and with [the] dew of [the] heavens let him be drenched, and with [the] beast of the field [be] his portion until seven periods-of-time pass over him’—",
+      "literary": "And because the king saw a watcher—a holy one—come down from the heavens and command, ‘Fell the tree and ruin it, yet spare the stump of its roots in the earth, ringed with iron and bronze amid the tender growth of the open field; let heaven’s dew drench him, and let him share the company of the field’s beasts until seven cycles of time pass over him’—",
+      "dynamic": "You also saw an angelic watcher, a holy one, descend from heaven and order, ‘Cut the tree down and destroy it, but keep the stump and its roots in the ground, banded with iron and bronze in the fresh field grass. Let heaven’s dew soak him, and let him live among the wild animals until seven full periods pass over him’—",
+      "exegetical_note": "Corresponds to EV 4:23. Daniel condenses vv. 10–13 into a single subordinate summary clause (וְדִי חֲזָה מַלְכָּא, ‘and whereas the king saw’), replacing the three detailing verbs of v. 11 with Pael imperative וְחַבְּלוּהִי (חֲבַל H2255, ‘and destroy it’). As in v. 10, Swete Old Greek (Dan 4:20) translates עִיר וְקַדִּישׁ as ἄγγελος ἐν ἰσχύι (‘an angel in strength’) and abbreviates the quotation, whereas Theodotion (Dat 4:20) preserves εἲρ καὶ ἅγιον and mirrors MT closely."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "DAN-04-P3",
+      "is_poetry": false,
+      "analytical": "this [is] the interpretation, O king, and [the] decree of [the] Most-High it [is], which has come upon my lord the king:",
+      "literary": "here is the interpretation, O king—the verdict decreed by the Most High, now fallen upon my lord the king:",
+      "dynamic": "here is what it means, O king: the Most High has issued a decree that now confronts you, my lord the king.",
+      "exegetical_note": "Corresponds to EV 4:24. Double Masoretic Ketiv/Qere: (1) Ketiv עליא vs. Qere עִלָּאָה (‘the Most High’, H5943); and (2) Ketiv מראי vs. Qere מָרִי (‘my lord’, H4756, as in v. 16). Both Qere forms are followed in the primary text. Crucially, Daniel clarifies that what the king heard as ‘the decree of the watchers’ (v. 14) is in ultimate authority גְזֵרַת עִלָּאָה (‘the decree of the Most High’, H1510 + H5943), which has now ‘reached / come upon’ (Peal perfect מְטָת, מְטָא H4291) the monarch. Swete Old Greek (Dan 4:21) paraphrases dramatically (‘the Most High and his angels are bearing down upon you’), whereas Theodotion (Dat 4:21) matches MT."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "DAN-04-P3",
+      "is_poetry": false,
+      "analytical": "and you they [will be] driving from humankind, and with [the] beast of the field will be your dwelling, and grass like oxen to you they will feed, and with [the] dew of [the] heavens you they [will be] drenching, and seven periods-of-time will pass over you, until you know that [the] Most-High [is] ruler in [the] kingdom of humankind, and to whomever he wills he gives it.",
+      "literary": "They will drive you out from human company to live among the beasts of the field; you will feed on grass like cattle and lie drenched beneath the dew of heaven. Seven cycles of time will roll over you until you acknowledge that the Most High holds sway over the kingdom of humankind and grants it to whomever he chooses.",
+      "dynamic": "You will be forced out of human society to live alongside wild animals. You will eat grass like cattle and be soaked by the dew from the sky. Seven full periods will pass over you until you recognize that the Most High rules over every human kingdom and hands it to whomever he pleases.",
+      "exegetical_note": "Corresponds to EV 4:25. Three impersonal 3mp active forms function as reverent Aramaic divine passives: Peal participle טָרְדִין (טְרַד H2957, ‘driving away’), Pael imperfect יְטַעֲמוּן (טְעַם H2939, ‘making to eat / feeding’, paired with Aramaic עִשְׂבָּא ‘grass / herbage’ H6212 and כְתוֹרִין ‘like oxen’ H8450), and Pael participle מְצַבְּעִין (צְבַע H6647, ‘drenching’). Note that עִלָּיָא (‘the Most High’, H5943) appears here without a Masoretic K/Q mark (unlike vv. 14, 21, 31). Swete Old Greek (Dan 4:22) condenses to ‘they will lead you away to prison and send you to a desolate place’, whereas Theodotion (Dat 4:22) tracks MT closely."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "DAN-04-P3",
+      "is_poetry": false,
+      "analytical": "And as-for-that they commanded to leave [the] stump of [the] roots of the tree: your kingdom to you [will be] enduring from [the time] that you know that [the] heavens [are] ruling.",
+      "literary": "Yet since they ordered the tree’s root-stump spared, your kingdom will stand assured for you from the moment you confess that Heaven rules.",
+      "dynamic": "Because the order spared the tree’s stump and roots, your throne will be kept safe for you once you acknowledge that Heaven rules.",
+      "exegetical_note": "Corresponds to EV 4:26. MILESTONE THEOLOGICAL METONYMY: The clause דִּי שַׁלִּטִן שְׁמַיָּא (literally ‘that the heavens are ruling’, plural adjective H7990 agreeing with plural noun שְׁמַיָּא H8065) is the earliest unambiguous biblical instance of ‘Heaven’ standing alone as a reverential surrogate for God—directly anticipating the Gospel of Matthew’s ‘kingdom of heaven’ and Luke 15:18 (‘sinned against heaven’). Adjective קַיָּמָה (‘enduring / standing firm’, H7011) guarantees preservation of the throne upon Nebuchadnezzar’s repentance. Swete Old Greek (Dan 4:23) expands with ‘the place of your throne will be preserved for you … they will scourge you … the Lord lives in heaven’, whereas Theodotion (Dat 4:23) renders closely (‘from when you recognize heavenly authority’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "DAN-04-P3",
+      "is_poetry": false,
+      "analytical": "Therefore, O king, let my counsel be-pleasing to you: and your sins by righteousness break-off, and your iniquities by showing-mercy to [the] oppressed, if perhaps there may be a lengthening to your tranquility.”",
+      "literary": "So then, O king, welcome my counsel: break free from your sins by doing right, and from your wrongs by showing compassion to the oppressed. Perhaps then your quiet prosperity will be prolonged.”",
+      "dynamic": "So, O king, please take my advice to heart: break away from your sins by doing what is right, and abandon your injustices by showing mercy to the poor and oppressed. Perhaps your peace and prosperity will be extended.”",
+      "exegetical_note": "Corresponds to EV 4:27. Double Masoretic Ketiv/Qere: (1) Ketiv עליך vs. Qere עֲלָךְ (‘to you’, H5922); and (2) Ketiv וחטיך (plural ‘and your sins’) vs. Qere וַחֲטָאָךְ (Aramaic 2ms plural suffix contraction -ayk to -āk, matching parallel plural וַעֲוָיָתָךְ ‘and your iniquities’ and OG/Th plural τὰς ἁμαρτίας σου). Both Qere forms are followed in the primary text. Notice the crisp Aramaic wordplay in מַלְכָּא מִלְכִּי (‘O king [malkāʾ], my counsel [milkî]’, H4430 + H4431). KEY LEXICAL CRUX: Peal imperative פְרֻק (פְּרַק H6562) fundamentally means ‘tear away / break off’ (renouncing sins through righteous deeds, בְּצִדְקָה H6665, paired with בְּמִחַן עֲנָיִן ‘by showing mercy to the poor/oppressed’, H2604 + H6033); in later Aramaic, however, פְּרַק also carries the sense ‘redeem / ransom’ and צִדְקָה narrows to ‘almsgiving’, reflected in both Swete Old Greek and Theodotion (Dat 4:24 τὰς ἁμαρτίας σου ἐν ἐλεημοσύναις λύτρωσαι, ‘redeem your sins with acts of charity’). Closing שְׁלֵוְתָךְ (‘your tranquility / prosperity’, H7963) forms an inclusio with שְׁלֵה (‘at ease’) in v. 1."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "DAN-04-P4",
+      "is_poetry": false,
+      "analytical": "All-of-it came upon Nebuchadnezzar the king.",
+      "literary": "Every word of this overtook King Nebuchadnezzar.",
+      "dynamic": "Every bit of this happened to King Nebuchadnezzar.",
+      "exegetical_note": "Corresponds to EV 4:28. The royal encyclical shifts abruptly from first-person autobiography (vv. 1–24) to third-person narration (vv. 25–30) during the period of the king’s madness, before resuming first-person testimony upon his restoration (vv. 31–34). A Masoretic petuchah paragraph break follows v. 25, setting this terse fulfillment headline apart from the twelve-month narrative that follows. Swete Old Greek (Dan 4:25) recasts the verse (‘At the conclusion of the words, when Nebuchadnezzar heard the judgment of the vision, he kept the words in his heart’), whereas Theodotion (Dat 4:25) matches MT verbatim."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "DAN-04-P4",
+      "is_poetry": false,
+      "analytical": "At [the] end of twelve months, upon [the] palace of the kingdom of Babylon he was walking-about.",
+      "literary": "Twelve months later, he was strolling along the roof of Babylon’s royal palace.",
+      "dynamic": "Twelve months later, as the king was walking on the roof of the royal palace in Babylon,",
+      "exegetical_note": "Corresponds to EV 4:29. Twelve full months (יַרְחִין תְּרֵי־עֲשַׂר, H3393 + H8648 + H6236) granted gracious space for repentance after Daniel’s counsel (v. 24). Preposition עַל before הֵיכַל מַלְכוּתָא דִּי בָבֶל (‘upon the royal palace of Babylon’, H1965 + H4437) paired with Pael participle מְהַלֵּךְ (‘walking about’, H1981) indicates strolling along the elevated palace terrace or flat roof overlooking his monumental city (Swete Old Greek Dan 4:26 expands to ‘walking upon the walls of the city in all his glory and pacing upon its towers’, whereas Theodotion Dat 4:26 mirrors MT)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "DAN-04-P4",
+      "is_poetry": false,
+      "analytical": "The king answered and said, “Is not this Babylon the Great, which I have built for a house of royalty by [the] might of my power and for [the] honor of my majesty?”",
+      "literary": "The king spoke out, “Is this not Babylon the Great—which I myself built as my royal seat, by the strength of my power and for the splendor of my majesty?”",
+      "dynamic": "He declared proudly, “Look at great Babylon! Have I not built this royal capital myself, through my own mighty strength, to showcase my glorious majesty?”",
+      "exegetical_note": "Corresponds to EV 4:30. Nebuchadnezzar’s hubristic rhetorical question (הֲלָא דָא־הִיא בָּבֶל רַבְּתָא, ‘Is not this Babylon the Great?’—echoed in Rev 14:8; 17:5; 18:2) vividly mirrors Neo-Babylonian cuneiform building inscriptions in which Nebuchadnezzar II boasts of rebuilding Babylon’s walls, palaces, and Ishtar Gate as his royal residence (לְבֵית מַלְכוּ). Three clustered first-person self-exaltations—אֲנָה (‘I myself’), בִּתְקַף חִסְנִי (‘by the might of my power’, H8632 + H2632), and וְלִיקָר הַדְרִי (‘and for the glory of my majesty’, H3367 + H1923)—usurp the glory belonging to the Most High alone. Both Swete Old Greek (Dan 4:27, declarative rather than interrogative) and Theodotion (Dat 4:27, preserving the question) retain the boast closely."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "DAN-04-P4",
+      "is_poetry": false,
+      "analytical": "While [the] word [was] still in [the] mouth of the king, a voice from [the] heavens fell: “To you [they are] saying, O Nebuchadnezzar the king: the kingdom has passed-away from you!",
+      "literary": "The boast had not left the king’s lips when a voice dropped out of heaven: “Hear this decree, King Nebuchadnezzar: your kingdom has passed from your grasp!",
+      "dynamic": "Before the words had even left his mouth, a voice dropped from heaven: “King Nebuchadnezzar, this verdict is for you: your royal rule has been taken away!",
+      "exegetical_note": "Corresponds to EV 4:31. Dramatic immediacy: קָל מִן־שְׁמַיָּא נְפַל (‘a voice fell from heaven’, H7032 + H5308) interrupts the king mid-boast, employing the impersonal heraldic address לָךְ אָמְרִין (‘to you they are saying’ = ‘to you it is declared’, echoing the royal herald of 3:4!). Peal perfect עֲדָת (עֲדָא H5709, ‘has passed away / departed’) pronounces instant deposition. Swete Old Greek (Dan 4:28) inserts a lengthy expansion announcing that ‘a despised man in your house’ will seize the throne, glory, and luxury ‘until sunrise’, whereas Theodotion (Dat 4:28) aligns tightly with MT."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "DAN-04-P4",
+      "is_poetry": false,
+      "analytical": "And from humankind you they [are] driving, and with [the] beast of the field [is] your dwelling; grass like oxen to you they will feed, and seven periods-of-time will pass over you, until you know that [the] Most-High [is] ruler in [the] kingdom of humankind, and to whomever he wills he gives it.”",
+      "literary": "You will be driven from human company to dwell with the beasts of the field; you will eat grass like cattle, and seven cycles of time will roll over you until you acknowledge that the Most High holds sway over the kingdom of humankind and grants it to whomever he chooses.”",
+      "dynamic": "You will be forced out of human society to live among the wild animals; you will eat grass like cattle, and seven full periods will pass over you until you recognize that the Most High rules over every human kingdom and hands it to whomever he pleases.”",
+      "exegetical_note": "Corresponds to EV 4:32. Masoretic Ketiv/Qere: Ketiv עליך vs. Qere עֲלָךְ (‘over you’, H5922), followed here in the primary text. The heavenly sentence repeats Daniel’s warning in v. 22 almost verbatim (omitting only the dew clause, which reappears in v. 30). Qumran scroll 4QDanᵃ (4Q112) preserves fragments spanning vv. 29–30 closely supporting the Aramaic text. Swete Old Greek (Dan 4:29) specifies ‘the angels will pursue you for seven years’ and repeats that another will occupy his house of luxury, whereas Theodotion (Dat 4:29) mirrors MT closely."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "DAN-04-P4",
+      "is_poetry": false,
+      "analytical": "In that very moment the word was fulfilled upon Nebuchadnezzar: and from humankind he was driven, and grass like oxen he ate, and with [the] dew of [the] heavens his body was drenched, until his hair like eagles grew-long and his nails like birds.",
+      "literary": "That very instant the sentence overtook Nebuchadnezzar: driven from human company, he fed on grass like cattle, his body soaked by heaven’s dew, until his hair grew long like eagles’ feathers and his nails like birds’ claws.",
+      "dynamic": "At that very instant the verdict came true for Nebuchadnezzar. Driven out from human society, he ate grass like cattle, soaked through by dew from the sky, until his hair grew as long as an eagle’s feathers and his nails like a bird’s claws.",
+      "exegetical_note": "Corresponds to EV 4:33. Aramaic בַּהּ־שַׁעֲתָא (‘in that very moment’, H8160) pairs with Peal 3fs perfect סָפַת (סוּף H5487, ‘was brought to fulfillment / completed’) and Peil passive טְרִיד (‘was driven’, H2957). The vivid bestial similes—שַׂעְרֵהּ כְּנִשְׁרִין (‘his hair like eagles [or griffon-vultures]’, H8177 + H5403) and טִפְרוֹהִי כְצִפְּרִין (‘his nails like birds’, H2953 + H6853)—depict severe zoanthropy (boanthropy / lycanthropy) reducing imperial hubris to feral exposure. Swete Old Greek (Dan 4:30) expands into an extensive first-person confession of seven years of bondage, prayer, eagle-wings hair and lion-like claws, and an angelic call to serve the holy God of heaven, whereas Theodotion (Dat 4:30) closely reflects MT (reading ‘hair like lions’ and ‘nails like birds’)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "DAN-04-P5",
+      "is_poetry": true,
+      "analytical": "And at [the] end of the days, I, Nebuchadnezzar, lifted my eyes to [the] heavens, and my reason returned to me;\nand the Most-High I blessed, and [the] Living-One of [the] age I praised and glorified:\nfor his dominion [is] an everlasting dominion,\nand his kingdom [is] with generation and generation.",
+      "literary": "When those days drew to a close, I, Nebuchadnezzar, raised my eyes toward heaven, and my sanity came back to me.\nI blessed the Most High; I praised and glorified the One who lives forever:\nhis dominion stands everlasting,\nhis kingdom abides through generation upon generation.",
+      "dynamic": "When the appointed days drew to a close, I, Nebuchadnezzar, raised my eyes toward heaven, and my sanity returned.\nThen I blessed the Most High; I praised and glorified the One who lives forever:\nhis dominion is everlasting,\nhis kingdom endures through every generation.",
+      "exegetical_note": "Corresponds to EV 4:34. Masoretic Ketiv/Qere: Ketiv ולעליא vs. Qere וּלְעִלָּאָה (‘and the Most High’, H5943), followed here in the primary text. MAJOR GREEK RECENSION DIVERGENCE: Swete Old Greek omits vv. 31–32 entirely (Dan 4:31–32 are empty slots; OG transfers a rewritten confession and encyclical into 4:34), whereas Theodotion (Dat 4:31–32) preserves both verses faithfully matching MT. First-person speech resumes (‘I, Nebuchadnezzar’) as the humbled monarch looks upward (עַיְנַי לִשְׁמַיָּא נִטְלֵת, Peal perfect of נְטַל H5191), his מַנְדְּעִי (‘reason / understanding’, H4486) returns, and he breaks into a poetic doxology (vv. 31b–32) invoking חַי עָלְמָא (‘him who lives forever’, H2417 + H5957) with a chiastic mirror of 3:33 (EV 4:3)—inverting kingdom/dominion into dominion/kingdom."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "DAN-04-P5",
+      "is_poetry": true,
+      "analytical": "And all [the] inhabitants of the earth as nothing are accounted,\nand according-to his will he does with [the] host of [the] heavens and [the] inhabitants of the earth;\nand there is no-one who can strike against his hand,\nor say to him, “What have you done?”",
+      "literary": "Every dweller on earth counts as nothing;\nhe works his will among heaven’s armies and among the dwellers of earth.\nNo one can check his hand\nor demand of him, “What have you done?”",
+      "dynamic": "All earth’s peoples are reckoned as nothing;\nhe accomplishes his will among heaven’s armies and among the peoples of the earth.\nNo one can hold back his hand\nor challenge him, “What have you done?”",
+      "exegetical_note": "Corresponds to EV 4:35. Double Masoretic Ketiv/Qere: (1) Ketiv דארי vs. Qere דָּיְרֵי (‘inhabitants of’, construct Peal participle of דּוּר H1753); and (2) Ketiv ודארי vs. Qere וְדָיְרֵי (‘and [the] inhabitants of’). Both Qere forms are followed in the primary text. The poetic strophe unites prophetic themes from Isa 40:17 (כְּלָה חֲשִׁיבִין, ‘accounted as nothing’, H3809 + H2804), Isa 43:13, and Job 9:12. The vivid Aramaic idiom יְמַחֵא בִידֵהּ (Pael imperfect of מְחָא H4223, literally ‘strike against his hand’ = ‘stay / restrain / arrest his hand’) affirms God’s irresistible sovereignty over both חֵיל שְׁמַיָּא (‘the host/army of heaven’, H2429) and all earthly dwellers. Empty in Swete Old Greek (Dan 4:32); fully preserved in Theodotion (Dat 4:32)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "DAN-04-P5",
+      "is_poetry": false,
+      "analytical": "At that very time my reason returned to me; and for [the] honor of my kingdom, my majesty and my splendor returned to me; and me my counselors and my nobles sought, and upon my kingdom I was re-established, and surpassing greatness was added to me.",
+      "literary": "In that same hour my reason returned; for the honor of my kingdom, my royal majesty and radiance came back to me. My counselors and nobles sought me out again; I was set back upon my throne, and even greater stature was added to me.",
+      "dynamic": "At that very moment my sanity returned, and my royal honor, majesty, and radiance were restored for my kingdom’s glory. My advisers and nobles sought me out, I was placed back on my throne, and even greater eminence was granted to me.",
+      "exegetical_note": "Corresponds to EV 4:36. Prose narrative resumes to complete the restoration promised in v. 23. Notice the cluster of divine passives: two Hophal perfects—הָתְקְנַת (תְּקַן H8627, ‘I was set in order / re-established’, 1cs sense matching Theodotion ἐκραταιώθην though morphologically 3fs) and הוּסְפַת (יְסַף H3255, 3fs ‘was added’, agreeing with feminine רְבוּ)—accompanied by the return of הַדְרִי וְזִוִי (‘my majesty and my brightness/splendor’, H1923 + H2122; the very splendor that had deserted him and would later desert Belshazzar in 5:6, 9). Pael imperfect יְבַעוֹן (בְּעָא H1156) depicts his הַדָּבְרַי וְרַבְרְבָנַי (‘counselors and nobles’, H1907 + H7261) eagerly seeking him out. Swete Old Greek (Dan 4:33) condenses the entire verse into fifteen words (‘At that time my kingdom was restored to me and my glory was given back to me’), whereas Theodotion (Dat 4:33) follows MT closely."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "DAN-04-P5",
+      "is_poetry": false,
+      "analytical": "Now I, Nebuchadnezzar, [am] praising and extolling and glorifying [the] King of [the] heavens, for all his works [are] truth and his ways [are] justice; and those who walk in pride he is able to humble.",
+      "literary": "Now I, Nebuchadnezzar, praise, exalt, and glorify the King of heaven: all his deeds are truth, all his paths are justice—and those who walk in arrogance he is well able to bring low.",
+      "dynamic": "Now I, Nebuchadnezzar, praise, exalt, and glorify the King of heaven, for every deed he does is true and every path he takes is just—and he has power to bring down anyone who walks in arrogance.",
+      "exegetical_note": "Corresponds to EV 4:37. Nebuchadnezzar’s final words in the Book of Daniel culminate in three piled participles—Pael מְשַׁבַּח (‘praising’, H7624), Polel מְרוֹמֵם (‘extolling’, H7313), and Pael מְהַדַּר (‘glorifying / honoring’, H1922)—directed to מֶלֶךְ שְׁמַיָּא (‘the King of heaven’, H4430 + H8065, a divine title unique in the Hebrew Bible). The confession קְשֹׁט … דִּין (‘truth … justice’, H7187 + H1780) echoes Moses’ song (Deut 32:4), and the closing maxim (וְדִי מַהְלְכִין בְּגֵוָה יָכִל לְהַשְׁפָּלָה, ‘those who walk in pride he is able to humble’, H1981 + H1467 + Haphel infinitive of שְׁפַל H8214) distills the moral of chapters 4–5 (directly recalled by Daniel before Belshazzar in 5:22!). Swete Old Greek (Dan 4:34) appends a massive four-paragraph expansion encompassing a creation confession, a vow of lifelong sacrifice, a death decree against blasphemers, and the royal encyclical (placed by MT at 3:31–33), whereas Theodotion (Dat 4:34) matches MT closely. A Masoretic petuchah break closes the chapter."
+    }
+  ]
+}

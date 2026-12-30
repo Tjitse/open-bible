@@ -1,0 +1,245 @@
+{
+  "book_code": "JDG",
+  "book_name": "Judges",
+  "chapter": 4,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JDG-04-P1",
+      "title": "Oppression under Jabin and Sisera",
+      "start_verse": 1,
+      "end_verse": 3
+    },
+    {
+      "id": "JDG-04-P2",
+      "title": "Deborah and Barak Rout Sisera’s Army",
+      "start_verse": 4,
+      "end_verse": 16
+    },
+    {
+      "id": "JDG-04-P3",
+      "title": "Jael Slays Sisera and Jabin Is Subdued",
+      "start_verse": 17,
+      "end_verse": 24
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JDG-04-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel again [added to] did the evil in [the] eyes of YHWH, now [that] Ehud [was] dead.",
+      "literary": "Again the sons of Israel did what was evil in the eyes of Yahweh after Ehud had died.",
+      "dynamic": "After Ehud died, the Israelites once again did what was evil in Yahweh’s eyes.",
+      "exegetical_note": "Resumes the cyclical pattern directly from Ehud’s death (bridging over the Shamgar notice in 3:31; recall the added line of Swete LXX [B] at 3:30). CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JUDGES 4: 24 strictly prose verses (0 line breaks), 422 WLC tokens, strictly 8× H3068 (יְהוָה: vv. 1, 2, 3, 6, 9, 14 [2×], 15), 0× H3069/H136, 2× H430 (אֱלֹהִים: both capitalized ‘God’ at vv. 6, 23), 1 Ketiv/Qere pair (v. 11), 3 WLC paragraph starts (vv. 1, 4, 13), 1 OSHB Sp2fs mis-tag for pausal 2ms עִמָּךְ (v. 9), 1 OSHB H5774 homograph mis-tag on וַיָּעַף (v. 21), and 24/24 Swete LXX (B) alignment. Zero confirmed Qumran Judges fragments survive for Judges 4. Circumstantial clause וְאֵהוּד מֵת (‘now Ehud was dead’) illustrates the book’s rule stated in 2:19: relapse follows immediately upon a judge’s death. Overrides automated gloss ‘spring; partridge-spring’ on עַיִן (H5869). Contains H3068 #1 of 8 in ch. 4."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JDG-04-P1",
+      "is_poetry": false,
+      "analytical": "So YHWH sold them into [the] hand of Jabin king of Canaan, who reigned in Hazor; and [the] commander of his army [host] [was] Sisera, and he [was] dwelling in Harosheth-hagoyim.",
+      "literary": "So Yahweh sold them into the power of Jabin king of Canaan, who ruled in Hazor; Sisera, who dwelt in Harosheth-hagoyim, was the commander of his army.",
+      "dynamic": "So Yahweh sold them into the power of King Jabin of Canaan, who ruled from Hazor. The commander of his army was Sisera, who was based at Harosheth-hagoyim.",
+      "exegetical_note": "Reprises the ‘sold into the hand’ metaphor (וַיִּמְכְּרֵם, 2:14; 3:8). Jabin (יָבִין, H2985, ‘He discerns’) appears to have been a dynastic royal title for kings of Hazor (חָצוֹר, H2674, northern Galilee’s preeminent Canaanite metropolis; cf. the earlier Jabin of Hazor defeated in Josh 11:1–11). Uses locked historical-glossary pair שַׂר־צְבָאוֹ (שַׂר H8269 + צָבָא H6635, ‘commander of his army/host’; Swete LXX [B] ὁ ἄρχων τῆς δυνάμεως αὐτοῦ). Sisera (סִיסְרָא, H5516, a non-Semitic name) held his garrison at חֲרֹשֶׁת הַגּוֹיִם (Harosheth-hagoyim, lit. ‘Harosheth of the Nations,’ H2800 + locked גּוֹי H1471; Swete LXX [B] Ἁρεισὼθ τῶν ἐθνῶν), located near the western Jezreel/Kishon corridor. Overrides automated gloss ‘merchant; s’ on כְּנָעַן (H3667). Contains H3068 #2 of 8 in ch. 4."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JDG-04-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel cried-out to YHWH, for nine hundred chariots of iron [belonged] to him, and he oppressed [the] sons of Israel with force [cruelly] twenty years.",
+      "literary": "Then the sons of Israel cried out to Yahweh, for he had nine hundred chariots of iron and had cruelly oppressed the sons of Israel for twenty years.",
+      "dynamic": "Then the Israelites cried out to Yahweh for help, because Sisera commanded nine hundred iron-fitted chariots and had brutally oppressed the Israelites for twenty years.",
+      "exegetical_note": "Escalating crisis: twenty years of brutal domination (בְּחָזְקָה, ‘with force/severity,’ H2394; Swete LXX [B] κατὰ κράτος) backed by nine hundred iron-fitted war chariots (רֶכֶב־בַּרְזֶל, recalling the lowland chariotry Judah could not dislodge in 1:19 and foreshadowing the Kishon mud-trap celebrated in ch. 5!). Verb וַיִּצְעֲקוּ (צָעַק H6817, by-form of זָעַק in 3:9, 15) and לָחַץ (H3905, ‘squeezed / oppressed,’ cf. 1:34; 2:18) emphasize Israel’s utter military helplessness. Hebrew לוֹ (‘to him’) and הוּא (‘he’) are grammatically ambiguous: Jabin is the sovereign ruler, while Sisera is the immediately preceding proper name and field commander (cf. vv. 7, 13; reflected in ODV). Contains H3068 #3 of 8 in ch. 4."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JDG-04-P2",
+      "is_poetry": false,
+      "analytical": "Now Deborah, a woman, a prophetess, [the] wife of Lappidoth—she [was] judging Israel at that time.",
+      "literary": "At that time Deborah, a prophetess and wife of Lappidoth, was judging Israel.",
+      "dynamic": "At that time Deborah, a prophetess and the wife of Lappidoth, was serving as Israel’s judge.",
+      "exegetical_note": "Second WLC paragraph start of ch. 4, introducing the sole female judge and sole prophet-judge in the book of Judges. Deborah (דְּבוֹרָה, H1683, ‘Honeybee’) bears the double office אִשָּׁה נְבִיאָה (‘a prophetess,’ H5031, standing in the lineage of Miriam [Exod 15:20] and later Huldah [2 Kgs 22:14]; Swete LXX [B] γυνὴ προφῆτις) and active feminine participle הִיא שֹׁפְטָה (locked שָׁפַט H8199, ‘she was judging Israel’). Notably, אֵשֶׁת לַפִּידוֹת (‘wife of Lappidoth,’ H3941; Swete LXX [B] γυνὴ Λαφειδώθ) can also be read idiomatically as ‘a woman of torches / fiery woman’ (since לַפִּידוֹת is the feminine plural of לַפִּיד ‘torch/flame,’ creating an arresting pair with ‘Barak’ = ‘Lightning’ in v. 6!). Primary tiers retain the standard personal-name reading ‘wife of Lappidoth’ in continuity with 4:17 (‘wife of Heber’) and Swete LXX (B)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JDG-04-P2",
+      "is_poetry": false,
+      "analytical": "And she used-to-sit beneath [the] Palm of Deborah, between Ramah and Bethel, in [the] hill-country of Ephraim; and [the] sons of Israel went-up to her for justice [judgment].",
+      "literary": "She used to sit beneath the Palm of Deborah between Ramah and Bethel in the Ephraimite hill country, and the sons of Israel would go up to her for judgment.",
+      "dynamic": "She held court beneath the Palm of Deborah between Ramah and Bethel in the hill country of Ephraim, and the Israelites came up to her to have their disputes decided.",
+      "exegetical_note": "Gives the clearest portrait in Judges of the judicial (as opposed to purely martial) dimension of a judge’s office: Deborah sits beneath a renowned landmark tree, תֹּמֶר דְּבוֹרָה (‘the Palm of Deborah,’ H8560; cf. the Oak of Weeping near Bethel for Rebekah’s nurse Deborah in Gen 35:8), and Israelites ascend to her לַמִּשְׁפָּט (locked מִשְׁפָּט H4941, ‘for justice / judicial decision’; Swete LXX [B] εἰς κρίσιν). Note Swete LXX (B) misreads הָרָמָה (‘Ramah’) as τῆς Βαμά (‘Bamah’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JDG-04-P2",
+      "is_poetry": false,
+      "analytical": "And she sent and summoned Barak son of Abinoam from Kedesh-naphtali, and she said to him, “Has not YHWH, [the] God of Israel, commanded, ‘Go and march [draw-along] to Mount Tabor, and take with you [sg.] ten thousand men from [the] sons of Naphtali and from [the] sons of Zebulun,",
+      "literary": "She sent and summoned Barak son of Abinoam from Kedesh-naphtali and said to him, “Has not Yahweh, the God of Israel, commanded you, ‘Go, deploy to Mount Tabor, and take with you ten thousand men from the sons of Naphtali and the sons of Zebulun,",
+      "dynamic": "She sent word and summoned Barak son of Abinoam from Kedesh in Naphtali, and told him, “Has not Yahweh, the God of Israel, commanded you, ‘Go and deploy your troops on Mount Tabor, taking ten thousand fighters from the tribes of Naphtali and Zebulun,",
+      "exegetical_note": "Deborah exercises prophetic and military authority, summoning Barak (בָּרָק, H1301, ‘Lightning-flash’) from Kedesh-naphtali (קֶדֶשׁ נַפְתָּלִי, H6943, northern Galilean city of refuge, Josh 20:7). Rhetorical prophetic question הֲלֹא צִוָּה יְהוָה אֱלֹהֵי־יִשְׂרָאֵל (‘Has not Yahweh, the God of Israel, commanded?’—Swete LXX [B] adds σοι ‘to you’) frames the divine oracle running across vv. 6–7. Notice the deliberate lexical hinge on Qal מָשַׁךְ (H4900): Barak is told וּמָשַׁכְתָּ (‘march / deploy / draw along’ to Mount Tabor, an isolated 1,800-foot dome overlooking the Jezreel plain where Canaanite chariots could not climb!), and in v. 7 Yahweh responds with the exact same root וּמָשַׁכְתִּי (‘and I will draw out’ Sisera to the Kishon!). Contains H3068 #4 of 8 and H430 #1 of 2 (‘God’) in ch. 4."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JDG-04-P2",
+      "is_poetry": false,
+      "analytical": "and I will draw-out to you [sg.], to [the] wadi [torrent-valley] Kishon, Sisera, [the] commander of [the] army [host] of Jabin, and his chariotry and his multitude, and I will give him into your [sg.] hand’?”",
+      "literary": "and I will draw out Sisera, the commander of Jabin’s army, to meet you at the wadi Kishon with his chariots and his multitude, and I will deliver him into your hand’?”",
+      "dynamic": "and I will lure Sisera, the commander of Jabin’s army, along with his chariots and troops, down to the Kishon River to meet you, and I will hand him over to you’?”",
+      "exegetical_note": "Completes Yahweh’s prophetic battle plan begun in v. 6. Repeats root מָשַׁךְ (H4900, וּמָשַׁכְתִּי ‘and I will draw out / lure’; Swete LXX [B] ἐπάξω ‘I will lead against’) to portray Yahweh personally baiting Sisera’s heavy iron chariotry onto the flood-prone flats of נַחַל קִישׁוֹן (‘wadi/torrent Kishon,’ H5158 + H7028; Swete LXX [B] χειμάρρουν Κεισών ‘winter-torrent Kishon’), setting up the cloudburst rout celebrated in 5:20–21! Uses locked שַׂר (H8269) + צָבָא (H6635) and הֲמוֹנוֹ (H1995, ‘his noisy host / multitude / troops’). Closes both inner and outer quotation marks cleanly."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JDG-04-P2",
+      "is_poetry": false,
+      "analytical": "And Barak said to her, “If you [fem. sg.] will go with me, then I will go; but if you [fem. sg.] will not go with me, I will not go.”",
+      "literary": "Barak answered her, “If you go with me, I shall go; yet if you will not go with me, I shall not go.”",
+      "dynamic": "Barak replied to her, “If you come with me, I will go; but if you refuse to come with me, I will not go.”",
+      "exegetical_note": "Barak’s conditional reply (symmetric 2fs תֵּלְכִי עִמִּי ... לֹא תֵלְכִי עִמִּי) insists on Deborah’s prophetic presence in the field—perhaps reflecting genuine awe of Yahweh’s spokeswoman, yet betraying hesitation to act on Yahweh’s bare promise alone (compare Heb 11:32, which still honors Barak’s eventual faith). NOTABLE SWETE LXX (B) EXPANSION: Codex Vaticanus inserts a pious explanatory excuse at the end of Barak’s speech—ὅτι οὐκ οἶδα τὴν ἡμέραν ἐν ᾗ εὐοδοῖ τὸν ἄγγελον Κύριος μετ᾽ ἐμοῦ (‘for I do not know the day on which the Lord prospers his angel with me’)—to clarify why Barak wanted the prophetess beside him."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JDG-04-P2",
+      "is_poetry": false,
+      "analytical": "And she said, “Going I will surely go with you [sg.]; nevertheless, your [sg.] glory [honor] will not be upon the way on which you [sg.] [are] going, for into [the] hand of a woman YHWH will sell Sisera.” And Deborah arose and went with Barak to Kedesh.",
+      "literary": "“I shall certainly go with you,” she replied; “yet no glory shall be yours upon this road you are taking, for Yahweh will sell Sisera into a woman’s hand.” So Deborah rose and traveled with Barak to Kedesh.",
+      "dynamic": "“I will certainly go with you,” she answered. “However, the honor for this expedition will not belong to you, because Yahweh is going to sell Sisera into the hand of a woman.” So Deborah got up and went with Barak to Kedesh.",
+      "exegetical_note": "CRITICAL OSHB MORPHOLOGICAL OVERRIDE (1 of 14 pausal 2ms Sp2fs mis-tags in Judges): Token #4 עִמָּךְ (‘with you,’ H5973) is mis-tagged HR/Sp2fs (2nd feminine singular!) in OSHB, whereas Deborah is unmistakably speaking to BARAK (male)—it is a standard Masoretic PAUSAL 2ms suffix (with athnach/pause), confirmed immediately by 2ms תִּפְאַרְתְּךָ (‘your glory’) and 2ms אַתָּה (‘you’) in the very same sentence! Rendered strictly masculine singular (‘you [sg.]’ / ‘you’) across all three tiers. Emphatic infinitive absolute הָלֹךְ אֵלֵךְ (‘going I will surely go’) precedes strong adversative אֶפֶס כִּי (‘nevertheless / only that,’ H657 + H3588; Swete LXX [B] πλὴν γίνωσκε ὅτι ‘yet know that’). Prophetic irony peaks in בְיַד־אִשָּׁה יִמְכֹּר יְהוָה אֶת־סִיסְרָא (‘into the hand of a woman Yahweh will sell Sisera’—reversing Yahweh’s ‘selling’ of Israel in v. 2! Barak naturally imagines Deborah, yet the prophecy lands on Jael in v. 21!). Notice Swete LXX (B) reads ἐκ Κάδης (‘from Kedesh’) against MT directional קֶדְשָׁה (‘to Kedesh’). Overrides automated Athbash gloss ‘Leb Qamay’ on וַתָּקָם (H6965) and ‘forasmuch as’ on עַל (H5921). Contains H3068 #5 of 8 in ch. 4."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JDG-04-P2",
+      "is_poetry": false,
+      "analytical": "And Barak summoned Zebulun and Naphtali to Kedesh, and ten thousand men went-up at his feet; and Deborah went-up with him.",
+      "literary": "And Barak summoned Zebulun and Naphtali to Kedesh, and ten thousand men marched up at his heels; and Deborah went up with him.",
+      "dynamic": "There Barak mustered the troops of Zebulun and Naphtali to Kedesh; ten thousand men marched up behind him, and Deborah accompanied him.",
+      "exegetical_note": "Hiphil וַיַּזְעֵק (זָעַק H2199, ‘called out / mustered’ for war, contrasting with Israel’s distress cry in 3:9, 15 and echoed by Sisera’s muster in v. 13). Idiom וַיַּעַל בְּרַגְלָיו (‘went up at his feet,’ i.e., ‘followed closely on foot / at his heels,’ cf. Exod 11:8; Judg 5:15; 8:5; Swete LXX [B] ἀνέβησαν κατὰ πόδας αὐτοῦ) portrays an infantry force climbing Mount Tabor against Sisera’s wheeled chariots. Note Swete LXX (B) again reads ἐκ Κάδης (‘from Kedesh’) vs MT directional קֶדְשָׁה (‘to Kedesh’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JDG-04-P2",
+      "is_poetry": false,
+      "analytical": "Now Heber the Kenite had separated himself from Kain, from [the] sons of Hobab, [the] father-in-law of Moses, and had pitched his tent as-far-as [the] oak [terebinth] in Zaanannim, which [is] beside Kedesh.",
+      "literary": "Now Heber the Kenite had parted company with the Kenites—the descendants of Hobab, Moses’s father-in-law—and stretched his tent as far as the oak at Zaanannim, beside Kedesh.",
+      "dynamic": "Now Heber the Kenite had split off from the rest of the Kenites—the descendants of Hobab, Moses’s brother-in-law—and had pitched his tent by the great oak in Zaanannim, near Kedesh.",
+      "exegetical_note": "Masterful narrative foreshadowing introducing the Kenite clan whose tent will become Sisera’s fatal trap (vv. 17–21), linking back to the Kenite migration of 1:16! MASORETIC KETIV/QERE (1 of 1 in ch. 4): Token #13 reads Ketiv בצענים (defective spelling) vs Qere בְּצַעֲנַנִּים (Bəṣaʿănannîm, ‘in Zaanannim,’ matching Josh 19:33 אֵלוֹן בְּצַעֲנַנִּים). Primary tiers strictly follow Qere (‘Zaanannim’); strikingly, Swete LXX (B) reads the consonants through the verb root בצע (‘covet / gain greedily’) and translates δρυὸς πλεονεκτούντων (‘oak of the greedy’)! Hebrew חֹתֵן (H2859) denotes a male relative by marriage—rendered ‘father-in-law’ in OAV/OLV (following MT’s uniform gloss with 1:16) and ‘brother-in-law’ in ODV (reflecting Num 10:29 where Hobab is son of Reuel/Jethro, Moses’s father-in-law). Note מִקַּיִן (‘from Kain,’ collective eponym of the Kenites, H7017) and אֵלוֹן (‘oak / terebinth,’ H436)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JDG-04-P2",
+      "is_poetry": false,
+      "analytical": "And they told Sisera that Barak son of Abinoam had gone-up [to] Mount Tabor.",
+      "literary": "When it was reported to Sisera that Barak son of Abinoam had gone up to Mount Tabor,",
+      "dynamic": "When word reached Sisera that Barak son of Abinoam had marched up onto Mount Tabor,",
+      "exegetical_note": "Impersonal 3mp Hiphil וַיַּגִּדוּ (‘and they told,’ rendered passively in OLV/ODV and Swete LXX [B] ἀνηγγέλη ‘it was reported’) hints at intelligence reaching Sisera—possibly even via Heber’s treaty-linked household just introduced in v. 11 (cf. v. 17 ‘peace between Jabin and the house of Heber’!)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JDG-04-P2",
+      "is_poetry": false,
+      "analytical": "And Sisera summoned all his chariotry—nine hundred chariots of iron—and all the people [troops] who [were] with him, from Harosheth-hagoyim to [the] wadi [torrent-valley] Kishon.",
+      "literary": "Sisera summoned all his chariots—nine hundred chariots of iron—and all the troops who were with him, from Harosheth-hagoyim to the wadi Kishon.",
+      "dynamic": "Sisera called out his entire chariot force—all nine hundred iron-fitted chariots—along with all the troops under his command, marching them from Harosheth-hagoyim to the Kishon River.",
+      "exegetical_note": "Third and final WLC paragraph start of ch. 4. Mirrors Barak’s muster (וַיַּזְעֵק, v. 10) with Sisera’s overwhelming counter-mobilization (וַיַּזְעֵק, v. 13), rolling nine hundred iron chariots directly into the Kishon valley—unwittingly marching straight into the trap Yahweh foretold in v. 7! Overrides automated gloss ‘kinsman’ on הָעָם (H5971, ‘the people / troops’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JDG-04-P2",
+      "is_poetry": false,
+      "analytical": "And Deborah said to Barak, “Arise! For this [is] the day in which YHWH has given Sisera into your [sg.] hand. Has not YHWH gone-out before your [sg.] face?” So Barak went-down from Mount Tabor, and ten thousand men after him.",
+      "literary": "Then Deborah said to Barak, “Arise! For this is the day on which Yahweh has delivered Sisera into your hand. Has not Yahweh marched out before you?” So Barak charged down from Mount Tabor with ten thousand men behind him.",
+      "dynamic": "Then Deborah said to Barak, “Move out! This is the very day Yahweh has handed Sisera over to you! Has not Yahweh himself marched out ahead of you?” So Barak charged down Mount Tabor, with ten thousand fighters following right behind him.",
+      "exegetical_note": "Deborah gives the prophetic battle signal: imperative קוּם (‘Arise!,’ overriding automated Athbash gloss ‘Leb Qamay’ on H6965), prophetic perfect נָתַן יְהוָה (‘Yahweh has given’), and the classic Divine Warrior assurance הֲלֹא יְהוָה יָצָא לְפָנֶיךָ (‘Has not Yahweh gone out before you?,’ echoing Deut 9:3; 2 Sam 5:24; rendered assertively in Swete LXX [B] as future ὅτι Κύριος ἐξελεύσεται ἔμπροσθέν σου ‘for the Lord will go out before you’). Preserves both H3068 tokens (#6–7 of 8 in ch. 4) identically across all three tiers."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JDG-04-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH threw-into-panic [routed] Sisera and all the chariotry and all the camp by [the] mouth [edge] of [the] sword before Barak; and Sisera got-down from upon the chariot and fled on his feet.",
+      "literary": "And Yahweh threw Sisera, all his chariots, and his entire army into panic before the edge of the sword ahead of Barak; and Sisera climbed down from his chariot and fled on foot.",
+      "dynamic": "Yahweh threw Sisera, all his chariots, and his entire army into panic before Barak’s advancing swords, so Sisera abandoned his chariot and fled on foot.",
+      "exegetical_note": "Pivotal holy-war verb וַיָּהָם יְהוָה (Qal wayyiqtol of הָמַם H2000, ‘threw into noisy confusion / panicked / routed’; Swete LXX [B] ἐξέστησεν ‘threw into terror/panic’) directly echoes Yahweh’s Red Sea rout of Pharaoh’s chariots (Exod 14:24) and the hailstorm rout at Beth-horon (Josh 10:10)—explained poetically in 5:20–21 as a sudden heavens-sent cloudburst flooding the Kishon and miring Sisera’s iron chariots! Uses locked מַחֲנֶה (H4264, ‘camp / army’). Ironic reversal: the mighty chariot-lord descends from his single war chariot (הַמֶּרְכָּבָה, H4818) to flee בְּרַגְלָיו (‘on his feet’) while Israel’s foot-soldiers triumph! Overrides automated gloss ‘forasmuch as’ on מֵעַל (H5921). Contains H3068 #8 of 8 in ch. 4."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JDG-04-P2",
+      "is_poetry": false,
+      "analytical": "And Barak pursued after the chariotry and after the camp as-far-as Harosheth-hagoyim; and all [the] camp of Sisera fell by [the] mouth [edge] of [the] sword; not even one remained.",
+      "literary": "Barak pursued the chariots and the army as far as Harosheth-hagoyim, and all Sisera’s host fell beneath the edge of the sword; not even one remained.",
+      "dynamic": "Barak chased the chariots and army all the way back to Harosheth-hagoyim, and Sisera’s entire force fell by the sword; not one soldier survived.",
+      "exegetical_note": "Total annihilation of Sisera’s host (כָּל־מַחֲנֵה סִיסְרָא, locked מַחֲנֶה H4264; Swete LXX [B] πᾶσα παρεμβολὴ Σεισαρά) ends with emphatic totality idiom לֹא נִשְׁאַר עַד־אֶחָד (‘not even unto one remained,’ echoing Exod 14:28 of Pharaoh’s drowned army!). Yet Sisera himself has vanished—turning the narrative spotlight directly toward Heber’s tent."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JDG-04-P3",
+      "is_poetry": false,
+      "analytical": "Now Sisera had fled on his feet to [the] tent of Jael, [the] wife of Heber the Kenite, for [there was] peace between Jabin king of Hazor and [the] house of Heber the Kenite.",
+      "literary": "Meanwhile Sisera had fled on foot to the tent of Jael, wife of Heber the Kenite, for peace held between Jabin king of Hazor and Heber the Kenite’s house.",
+      "dynamic": "Meanwhile, Sisera had fled on foot to the tent of Jael, the wife of Heber the Kenite, because King Jabin of Hazor and the clan of Heber the Kenite were on peaceful terms.",
+      "exegetical_note": "Disjunctive subject-first clause וְסִיסְרָא נָס (‘Meanwhile Sisera had fled’) synchronizes Sisera’s flight with Barak’s pursuit in v. 16. Introduces Jael (יָעֵל, H3278, ‘Mountain Goat / Ibex’) and explains why the desperate Canaanite general trusted her tent: there was locked שָׁלוֹם (H7965, ‘peace / treaty-amity’) between Jabin and Heber’s house (recalling the setup in v. 11). Note Swete LXX (B) translates Heber’s name twice (transliteration + Greek gloss: Χάβερ ἑταίρου ‘Heber, companion,’ playing on Hebrew חָבֵר ‘associate/ally’). Overrides automated gloss ‘between’ on בֵּית (H1004, ‘house’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JDG-04-P3",
+      "is_poetry": false,
+      "analytical": "And Jael went-out to meet Sisera, and she said to him, “Turn-aside, my lord, turn-aside to me; do not be-afraid.” So he turned-aside to her into the tent, and she covered him with the rug [thick-coverlet].",
+      "literary": "Jael stepped out to greet Sisera and urged him, “Turn in, my lord, turn in to me; fear nothing.” So he turned in to her inside the tent, and she threw a heavy coverlet over him.",
+      "dynamic": "Jael stepped out to meet Sisera and called to him, “Come in, my lord, come right in here! Do not be afraid.” So he went into her tent, and she covered him with a heavy blanket.",
+      "exegetical_note": "Jael’s insistent hospitality—doubled cohortative-style imperative סוּרָה אֲדֹנִי סוּרָה אֵלַי (‘Turn aside, my lord, turn aside to me!’) plus reassuring אַל־תִּירָא (locked יָרֵא H3372, ‘do not fear’)—disarms the exhausted general completely. Features the hapax legomenon בַּשְּׂמִיכָה (H8063, BDB ‘rug / thick coverlet’; Swete LXX [B] ἐπιβολαίῳ ‘covering/mantle’), hiding Sisera from view while lulling him into warm drowsiness."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JDG-04-P3",
+      "is_poetry": false,
+      "analytical": "And he said to her, “Give me to drink, pray, a little water, for I am thirsty.” So she opened the skin-bottle of milk and gave him to drink, and she covered him.",
+      "literary": "“Pray give me a sip of water,” he asked her, “for I am parched with thirst.” So she untied a milk-skin, let him drink, and covered him over once more.",
+      "dynamic": "“Please, let me have a little water to drink,” he told her. “I am parched.” So she opened a goatskin of milk, gave him a drink, and covered him back up.",
+      "exegetical_note": "Classic dramatic enrichment (celebrated poetically in 5:25, ‘Water he asked, milk she gave; in a bowl fit for nobles she brought curds’): Sisera begs for a sip of water (Hiphil 2fs imperative הַשְׁקִינִי־נָא, שָׁקָה H8248), and Jael exceeds his request with rich, sleep-inducing milk from a skin-bottle (נֹאוד הֶחָלָב, H4997, plene WLC orthography; Swete LXX [B] τὸν ἀσκὸν τοῦ γάλακτος) before tucking him securely back beneath the heavy rug."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JDG-04-P3",
+      "is_poetry": false,
+      "analytical": "And he said to her, “Stand [at the] entrance of the tent, and it shall come-to-pass, if a man comes and asks you [fem. sg.] and says, ‘Is there a man here?’ then you [fem. sg.] shall say, ‘No.’”",
+      "literary": "“Stand watch at the tent opening,” he told her. “Should anyone come and question you, ‘Is any man here?’ answer, ‘No.’”",
+      "dynamic": "Then he instructed her, “Stand guard at the entrance of the tent. If anyone comes by and asks you, ‘Is there anyone in there?’ tell them, ‘No.’”",
+      "exegetical_note": "Subtle grammatical nuance in WLC: token #3 עֲמֹד (‘Stand!’) is morphologically 2ms imperative (HVqv2ms, or infinitive absolute serving as blunt imperative) addressed by Sisera to a woman (Jael), immediately followed by unambiguously feminine singular forms וּשְׁאֵלֵךְ (‘and asks you [fem. sg.]’) and וְאָמַרְתְּ (‘and you [fem. sg.] shall say’)—a recognized classical Hebrew phenomenon conveying curt, urgent command (GKC §110k, §113bb). Ironic foreshadowing: Sisera instructs Jael to declare אָיִן (‘Nobody / Nothing!’), and moments later her tent really will hold no living man!"
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JDG-04-P3",
+      "is_poetry": false,
+      "analytical": "Then Jael, [the] wife of Heber, took a tent peg and put the hammer in her hand, and she came to him stealthily [softly], and drove [thrust] the peg into his temple, and it sank-down into the ground; now he [was] fast-asleep and grew-faint [exhausted], and he died.",
+      "literary": "Then Jael, Heber’s wife, reached for a tent peg and took a mallet in her hand; stealing quietly over to him, she drove the peg straight through his temple until it sank deep into the earth—for he lay fast asleep and spent. So he died.",
+      "dynamic": "But Jael, the wife of Heber, picked up a tent peg and a mallet, crept quietly over to him while he lay fast asleep from exhaustion, and drove the peg right through his temple and down into the ground; and he died.",
+      "exegetical_note": "Unflinching prose climax matching the domestic tools a Kenite tent-woman knew by heart (putting up and staking down the nomadic tent: יְתַד הָאֹהֶל ‘tent peg,’ H3489, and הַמַּקֶּבֶת ‘mallet/hammer,’ H4718). Rich lexical echoes tie chs. 1–4 together: וַתִּתְקַע (‘and drove/thrust,’ תָּקַע H8628, same verb as Ehud’s dagger in 3:21 and shofar in 3:27!) and rare וַתִּצְנַח (‘and it sank down / penetrated’ into the ground, צָנַח H6795, same rare verb used of Achsah sliding from her donkey in 1:14; Swete LXX [B] διεξῆλθεν ‘passed right through’). CRITICAL OSHB HOMOGRAPH OVERRIDE: Token #23 וַיָּעַף is tagged H5774 (עוּף ‘fly; hover’) in OSHB, whereas in context after נִרְדָּם (‘fast asleep,’ Niphal of רָדַם H7290) it is unambiguously from עָיֵף / עוּף (‘grow faint / exhausted / swoon,’ BDB H5888, confirmed by Swete LXX [B] ἐξεστὼς ἐσκοτώθη ‘stunned, he grew dark / blacked out’—zero avian meaning!)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JDG-04-P3",
+      "is_poetry": false,
+      "analytical": "And behold, Barak [was] pursuing Sisera! And Jael went-out to meet him, and she said to him, “Come, and I will show you [sg.] the man whom you [sg.] [are] seeking.” So he came-in to her, and behold, Sisera [was] fallen, dead, and the peg [was] in his temple!",
+      "literary": "And behold, Barak came up in pursuit of Sisera! Jael stepped out to greet him and called, “Come; let me show you the man you seek.” He followed her inside, and there lay Sisera—fallen dead, the tent peg driven through his temple!",
+      "dynamic": "Just then Barak arrived in pursuit of Sisera. Jael stepped out to meet him and said, “Come inside—let me show you the man you are chasing.” When he went in with her, there lay Sisera, fallen dead, with the tent peg driven through his temple!",
+      "exegetical_note": "Fulfils Deborah’s prophecy of v. 9 down to the final detail! Double וְהִנֵּה (‘and behold ... and behold’) frames Barak’s breathless arrival and stunned discovery, deliberately mirroring Jael’s earlier exit to meet Sisera (וַתֵּצֵא יָעֵל לִקְרָאתוֹ, cf. v. 18) and echoing the discovery of slain Eglon in 3:25 (סִיסְרָא נֹפֵל מֵת ‘Sisera fallen dead,’ Swete LXX [B] Σεισαρὰ ῥεριμμένος νεκρός ‘Sisera flung down dead’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JDG-04-P3",
+      "is_poetry": false,
+      "analytical": "So God subdued on that day Jabin king of Canaan before [the] sons of Israel.",
+      "literary": "Thus on that day God subdued Jabin king of Canaan before the sons of Israel.",
+      "dynamic": "On that day God subdued King Jabin of Canaan before the Israelites.",
+      "exegetical_note": "Attributes ultimate credit neither to Barak nor even to Deborah or Jael alone, but directly to אֱלֹהִים (‘God,’ H430 #2 of 2 in ch. 4; overriding automated gloss ‘rulers; judges’). Causative Hiphil וַיַּכְנַע (כָּנַע H3665, ‘humbled / subdued’; Swete LXX [B] ἐτρόπωσεν ‘put to flight/routed’) elevates the passive Niphal of 3:30 (‘Moab was subdued’) into active divine victory. Overrides automated gloss ‘merchant; s’ on כְּנָעַן (H3667)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JDG-04-P3",
+      "is_poetry": false,
+      "analytical": "And [the] hand of [the] sons of Israel went going and growing-hard against Jabin king of Canaan, until they cut-off [destroyed] Jabin king of Canaan.",
+      "literary": "And the hand of the sons of Israel grew steadily heavier against Jabin king of Canaan, until they completely cut off Jabin king of Canaan.",
+      "dynamic": "And the power of the Israelites pressed ever harder against King Jabin of Canaan until they destroyed King Jabin of Canaan completely.",
+      "exegetical_note": "Closes the prose Deborah-Barak narrative (before the celebratory Song of Deborah opens in ch. 5) with a classic Hebrew progressive idiom: וַתֵּלֶךְ ... הָלוֹךְ וְקָשָׁה (finite הָלַךְ + infinitive absolute הָלוֹךְ + feminine adjective קָשָׁה H7186 ‘hard/severe,’ literally ‘went going and hard,’ i.e., ‘grew continually harder/heavier’; Swete LXX [B] ἐπορεύετο ... πορευομένη καὶ σκληρυνομένη; cf. Gen 8:3; 26:13; 2 Sam 3:1). Concludes with locked Hiphil הִכְרִיתוּ (כָּרַת H3772, ‘cut off / exterminated’; Swete LXX [B] ἐξωλέθρευσαν) and the solemn full-title repetition ‘Jabin king of Canaan’ twice in one verse. Overrides automated glosses on עַל (H5921) and כְּנָעַן (H3667)."
+    }
+  ]
+}

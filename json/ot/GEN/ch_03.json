@@ -1,0 +1,251 @@
+{
+  "book_code": "GEN",
+  "book_name": "Genesis",
+  "chapter": 3,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "GEN-03-P1",
+      "title": "The Serpent’s Craftiness and the Eating of the Fruit",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "GEN-03-P2",
+      "title": "Hiding in the Garden and Yahweh’s Interrogation",
+      "start_verse": 8,
+      "end_verse": 13
+    },
+    {
+      "id": "GEN-03-P3",
+      "title": "Poetic Oracles of Curse, Enmity, and Toil",
+      "start_verse": 14,
+      "end_verse": 19
+    },
+    {
+      "id": "GEN-03-P4",
+      "title": "Naming Eve, Garments of Skin, and Exile East of Eden",
+      "start_verse": 20,
+      "end_verse": 24
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "GEN-03-P1",
+      "is_poetry": false,
+      "analytical": "Now the serpent was shrewd [crafty] more than any wild-animal of the field which YHWH God had made. And he said to the woman, “Indeed, [is it] that God said, ‘You [pl.] shall not eat from any tree of the garden’?”",
+      "literary": "Now the serpent was more crafty than any wild beast of the field that Yahweh God had made. And he said to the woman, “Did God really say, ‘You shall not eat from any tree of the garden’?”",
+      "dynamic": "Now the serpent was the craftiest of all the wild animals of the field that Yahweh God had made. He said to the woman, “Did God actually say, ‘You must not eat from any tree in the garden’?”",
+      "exegetical_note": "The vav-disjunctive clause וְהַנָּחָשׁ הָיָה (‘Now the serpent was’) opens a new scene with an unmistakable Hebrew paronomasia linking 2:25’s עֲרוּמִּים (H6174, ‘naked’) directly to 3:1’s עָרוּם (H6175, ‘shrewd, crafty’; BDB H6175; Swete LXX φρονιμώτατος, ‘most shrewd/intelligent’). Although עָרוּם carries positive wisdom nuance across Proverbs (e.g., Prov 12:16, 23; 14:8), here it acquires sinister subtlety (cf. Job 5:12; 15:5). Crucially, the narrator classifies the serpent (נָחָשׁ, H5175) among the wild beasts of the field (חַיַּת הַשָּׂדֶה, H2416c, overriding the automated OSHB homograph gloss ‘kinsfolk’) that יְהוָה אֱלֹהִים (‘Yahweh God’) had made, rejecting dualistic rivalry. Notice the subtle dialogue shift: throughout 3:1b–5, both the serpent and the woman drop the covenant name יְהוָה and speak only of אֱלֹהִים (‘God’). The incredulous particle אַף כִּי (‘indeed that…?’) functions as a rhetorical question twisting 2:16’s generous permission into an ambiguous universal ban (לֹא ... מִכֹּל, ‘not from any’ or ‘not from every’) with plural verb תֹאכְלוּ (‘you [pl.]’); Qumran witness 4QGenᵏ (4Q10, extant for 3:1–2) prefixes an explicit interrogative ה (האף, cf. Swete LXX Τί ὅτι). In Swete’s LXX edition (following Codex Alexandrinus), MT 2:25 (καὶ ἦσαν οἱ δύο γυμνοί...) stands at the opening of 3:1 rather than being omitted."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "GEN-03-P1",
+      "is_poetry": false,
+      "analytical": "And the woman said to the serpent, “From [the] fruit of [the] tree[s] of the garden we may eat;",
+      "literary": "And the woman said to the serpent, “We may eat from the fruit of the trees of the garden,",
+      "dynamic": "The woman answered the serpent, “We may eat fruit from the trees in the garden,",
+      "exegetical_note": "The woman fronts the prepositional phrase מִפְּרִי עֵץ־הַגָּן (‘from the fruit of the trees of the garden’; singular עֵץ is collective) before modal 1cp Yiqtol נֹאכֵל (‘we may eat’). While correcting the serpent’s exaggeration, she subtly contracts Yahweh God’s generous grant of 2:16 by omitting both כֹּל (‘every’) and the emphatic infinitive absolute אָכֹל (‘freely/surely eat’). Swete LXX harmonizes back toward 2:16 by inserting παντός (Ἀπὸ παντὸς ξύλου τοῦ παραδείσου, ‘from every tree of the garden’). Fragmentary Qumran witness 4QGenᵏ (4Q10) extends into 3:2."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "GEN-03-P1",
+      "is_poetry": false,
+      "analytical": "but from [the] fruit of the tree which [is] in [the] midst of the garden, God said, ‘You [pl.] shall not eat from it, and you [pl.] shall not touch it, lest you [pl.] die.’”",
+      "literary": "but from the fruit of the tree that is in the midst of the garden, God said, ‘You shall not eat from it, nor shall you touch it, lest you die.’”",
+      "dynamic": "yet about the fruit of the tree in the middle of the garden, God said, ‘Do not eat from it, and do not even touch it, or you will die.’”",
+      "exegetical_note": "The woman’s paraphrase exhibits three subtle divergences from 2:17: (1) she omits the tree’s title (‘knowledge of good and evil’), designating it merely by location (בְּתוֹךְ־הַגָּן, ‘in the midst of the garden’, cf. 2:9); (2) she adds the protective prohibition וְלֹא תִגְּעוּ בּוֹ (‘nor shall you touch it’, Qal Yiqtol of נָגַע, H5060); and (3) she softens Yahweh God’s emphatic death-sentence מוֹת תָּמוּת (‘you shall surely die’) into the cautionary clause פֶּן־תְּמֻתוּן (‘lest you die’, preserving the archaic 2mp paragogic nun suffix -ûn, echoed immediately by the serpent in 3:4). Like the serpent in 3:1, she uses bare אֱלֹהִים (‘God’) and plural verbs. Grammatical alert: although OSHB tags מִמֶּנּוּ as HR/Sp1cp (‘from us’), Hebrew מִמֶּנּוּ is homonymous for 3ms and 1cp; here the antecedent is unambiguously masculine singular הָעֵץ (‘the tree’), requiring 3ms ‘from it’ (matching Swete LXX ἀπ᾽ αὐτοῦ; contrast genuine 1cp מִמֶּנּוּ ‘of us’ in 3:22)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "GEN-03-P1",
+      "is_poetry": false,
+      "analytical": "And the serpent said to the woman, “Not dying shall you [pl.] die!",
+      "literary": "Then the serpent said to the woman, “You shall surely not die;",
+      "dynamic": "The serpent told the woman, “You certainly will not die!",
+      "exegetical_note": "The serpent issues a flat contradiction of Yahweh God’s warning in 2:17 (מוֹת תָּמוּת), echoing the woman’s archaic plural paragogic nun (תְּמֻתוּן) from 3:3. Hebrew syntax normally places the negative particle לֹא between the infinitive absolute and finite verb; fronting לֹא directly before the infinitive absolute (לֹא־מוֹת תְּמֻתוּן; cf. Ps 49:8; Amos 9:8) produces an unusually sharp, mocking negation of the entire quoted formula (Swete LXX Οὐ θανάτῳ ἀποθανεῖσθε)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "GEN-03-P1",
+      "is_poetry": false,
+      "analytical": "For God [is] knowing that in [the] day of your [pl.] eating from it, then your [pl.] eyes will be opened, and you [pl.] will become like God [or: gods], knowing good and evil.”",
+      "literary": "for God knows that on the day you eat from it, your eyes will be opened, and you will be like God, knowing good and evil.”",
+      "dynamic": "For God knows that the very day you eat from it, your eyes will be opened, and you will become like God, knowing good and evil.”",
+      "exegetical_note": "The serpent impugns God’s motives by attributing the prohibition to divine jealousy (Qal active participle יֹדֵעַ, ‘knows’, followed by temporal infinitive construct בְּיוֹם אֲכָלְכֶם מִמֶּנּוּ echoing 2:17, with Niphal weqatal וְנִפְקְחוּ from פָּקַח, H6491, ‘be opened’—used idiomatically of eyes, overriding the automated OSHB homograph gloss ‘spring’ on עַיִן, H5869). In וִהְיִיתֶם כֵּאלֹהִים יֹדְעֵי טוֹב וָרָע, the masculine plural construct participle יֹדְעֵי (‘knowing’) may modify either the plural subject ‘you’ (‘like God, knowing good and evil’, retained in the main tiers) or plural אֱלֹהִים (‘like gods / divine beings who know good and evil’, as reflected in Swete LXX ὡς θεοί, γινώσκοντες καλὸν καὶ πονηρόν; cf. 3:22 ‘like one of us’). The merism טוֹב וָרָע (‘good and evil’, H2896 + H7451) promises autonomous moral and judicial discernment."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "GEN-03-P1",
+      "is_poetry": false,
+      "analytical": "And the woman saw that the tree [was] good for food, and that it [was] a desire [delight] to the eyes, and the tree [was] desirable to give-insight [make wise]; and she took from its fruit and ate, and she gave also to her husband [who was] with her, and he ate.",
+      "literary": "When the woman saw that the tree was good for food, pleasing to the eyes, and desirable to give insight, she took from its fruit and ate; she also gave to her husband who was with her, and he ate.",
+      "dynamic": "When the woman saw that the tree’s fruit looked good to eat, was pleasing to the eyes, and was desirable for gaining wisdom, she picked some of its fruit and ate it. She also gave some to her husband, who was right there with her, and he ate it.",
+      "exegetical_note": "The woman’s threefold appraisal ironically mirrors both God’s creative ‘saw that it was good’ refrain (1:4–31) and 2:9’s description of Eden’s trees (נֶחְמָד לְמַרְאֶה וְטוֹב לְמַאֲכָל), adding a crucial third lure: desirable לְהַשְׂכִּיל (Hiphil infinitive construct of שָׂכַל, H7919, ‘to give insight / make wise’, paired with תַּאֲוָה, H8378, ‘delight/object of desire’, and Niphal participle נֶחְמָד, H2530, ‘desirable’; Swete LXX reads ὡραῖόν ἐστιν τοῦ κατανοῆσαι, ‘attractive to contemplate’). Five brisk wayyiqtol verbs drive the transgression without delay (וַתֵּרֶא ... וַתִּקַּח ... וַתֹּאכַל ... וַתִּתֵּן ... וַיֹּאכַל). The concise prepositional phrase עִמָּהּ (‘with her’) reveals that her husband stood silently beside her throughout the exchange, abdicating his calling to guard the garden (2:15). Where MT concludes with singular וַיֹּאכַל (‘and he ate’), Swete LXX harmonizes to plural καὶ ἔφαγον (‘and they ate’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "GEN-03-P1",
+      "is_poetry": false,
+      "analytical": "And the eyes of both of them were opened, and they knew that they [were] naked; and they sewed-together fig leafage [leaves] and made for themselves loincloths [girdles].",
+      "literary": "At once the eyes of both were opened, and they knew themselves to be naked; so they stitched fig leaves together and fashioned loincloths for themselves.",
+      "dynamic": "At once both of their eyes were opened, and they realized they were naked. So they sewed fig leaves together and made coverings for their waists.",
+      "exegetical_note": "The serpent’s prediction in 3:5 comes true with devastating irony: their eyes are indeed opened (Niphal wayyiqtol וַתִּפָּקַחְנָה, H6491), and they immediately ‘know’ (וַיֵּדְעוּ)—not godlike autonomy, but their own exposed vulnerability. Crucially, the narrator shifts from 2:25’s עֲרוּמִּים (H6174, unashamed nakedness) to the cognate form עֵירֻמִּם (H5903, recurring in 3:10, 11 and Deut 28:48 for stripped, shameful nakedness), shattering the innocence of 2:25. Using rare Qal verb תָּפַר (H8609, ‘sew together’, 4× OT) with collective singular עֲלֵה תְאֵנָה (‘fig leaves’), they fashion flimsy חֲגֹרֹת (H2290, ‘girdles/loincloths’; Swete LXX περιζώματα), an inadequate human covering later replaced by Yahweh God’s durable garments of skin (3:21)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "GEN-03-P2",
+      "is_poetry": false,
+      "analytical": "And they heard the sound [voice] of YHWH God walking-about in the garden at the breeze [wind] of the day; and the man and his wife hid-themselves from [the] presence [face] of YHWH God in [the] midst of [the] tree[s] of the garden.",
+      "literary": "And they heard the sound of Yahweh God walking about in the garden in the cool breeze of the day, and the man and his wife hid themselves from Yahweh God’s presence among the trees of the garden.",
+      "dynamic": "Then they heard the sound of Yahweh God walking in the garden in the evening breeze, and the man and his wife hid from Yahweh God’s presence among the trees of the garden.",
+      "exegetical_note": "The covenant compound יְהוָה אֱלֹהִים (‘Yahweh God’) returns twice after being avoided throughout 3:1b–5. The Hithpael participle מִתְהַלֵּךְ (‘walking to and fro’, H1980) evokes intimate sanctuary fellowship—the exact verb later describing Yahweh’s presence walking among Israel in the Tabernacle camp (Lev 26:12; Deut 23:15; 2 Sam 7:6–7)—modifying either Yahweh God directly or קוֹל (‘sound/footsteps/voice’, H6963). The temporal phrase לְרוּחַ הַיּוֹם (H7307 + H3117) is traditionally understood as the refreshing late-afternoon Mediterranean breeze (BDB H7307; Swete LXX τὸ δειλινόν, ‘late afternoon/evening’). A prominent comparative ancient Near Eastern alternative reads רוּחַ as ‘storm-wind’ and הַיּוֹם via Akkadian ūmu (‘storm-tempest’), rendering ‘in the wind of the storm’ as a judicial theophany; the main tiers retain the classical breeze reading supported by early versions while recognizing the solemnity of Yahweh’s approach. Singular Hithpael וַיִּתְחַבֵּא (‘hid himself’, H2244) precedes the compound subject הָאָדָם וְאִשְׁתּוֹ by normal Hebrew agreement (Swete LXX plural ἐκρύβησαν), and singular עֵץ functions collectively (‘among the trees’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "GEN-03-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH God called to the man and said to him, “Where [are] you?”",
+      "literary": "Then Yahweh God called to the man and said to him, “Where are you?”",
+      "dynamic": "Yahweh God called out to the man, “Where are you?”",
+      "exegetical_note": "Yahweh God initiates the judicial-pastoral encounter by addressing the man specifically (singular הָאָדָם and 2ms interrogative אַיֶּכָּה, ‘Where are you?’, H335). Like the analogous question to Cain in 4:9 (‘Where is Abel your brother?’), this is not a request for missing information but a summons calling the hiding creature out into honest accountability. Swete LXX supplies a vocative proper name: Ἀδάμ, ποῦ εἶ; (‘Adam, where are you?’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "GEN-03-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “Your sound [voice] I heard in the garden, and I feared, because naked [am] I, and I hid-myself.”",
+      "literary": "He answered, “Your sound I heard in the garden, and I grew afraid, for I was naked—so I hid myself.”",
+      "dynamic": "He replied, “I heard your sound in the garden, and I felt afraid because I was naked, so I hid.”",
+      "exegetical_note": "The man’s reply centers anxiously on himself through four first-person markers (שָׁמַעְתִּי ... וָאִירָא ... אָנֹכִי ... וָאֵחָבֵא) while fronting אֶת־קֹלְךָ (‘your sound/voice’). Verb וָאִירָא (Qal wayyiqtol of יָרֵא, H3372) marks the first appearance of fear in Scripture—alienation now replaces the unashamed intimacy of 2:25. Once again עֵירֹם (H5903) expresses exposed shame rather than 2:25’s innocent עָרוֹם (H6174), and the man uses Niphal וָאֵחָבֵא (‘I hid myself’, H2244, varying 3:8’s Hithpael). Swete LXX harmonizes back to 3:8 by inserting περιπατοῦντος (‘of you walking’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "GEN-03-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “Who declared [told] to you that naked [are] you? From the tree which I commanded you not to eat from it, have you eaten?”",
+      "literary": "He said, “Who told you that you are naked? The tree I commanded you not to eat from—have you eaten from it?”",
+      "dynamic": "“Who told you that you were naked?” he asked. “Have you eaten from the tree I commanded you not to eat from?”",
+      "exegetical_note": "Two penetrating judicial questions expose the root of the man’s sudden shame: Hiphil Qatal הִגִּיד (נָגַד, H5046, ‘declare/tell’) followed by an emphatically fronted interrogative prepositional phrase (הֲמִן־הָעֵץ, ‘Have you from the tree…?’) holding the incriminating verb אָכָלְתָּ (‘have you eaten?’) until the final word. Negated infinitive construct לְבִלְתִּי אֲכָל (‘not to eat’, H1115) echoes the solemn charge of 2:17 (צִוִּיתִיךָ, Piel of צָוָה, H6680). Grammatical alert: OSHB tags מִמֶּנּוּ as HR/Sp1cp (‘from us’), but the antecedent is masculine singular הָעֵץ (‘the tree’), requiring homonymous 3ms ‘from it’ (Swete LXX ἀπ᾽ αὐτοῦ; Swete also inserts τούτου μόνου, ‘this alone’). Fragmentary Cave 1 witness 1QGen (1Q1, extant for 3:11–14) begins here and aligns closely with the proto-Masoretic text."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "GEN-03-P2",
+      "is_poetry": false,
+      "analytical": "And the man said, “The woman whom you gave [to be] with me—she gave to me from the tree, and I ate.”",
+      "literary": "And the man said, “The woman whom you gave to be with me—she gave me from the tree, and I ate.”",
+      "dynamic": "The man replied, “The woman you gave to be with me—she was the one who gave me fruit from the tree, and so I ate.”",
+      "exegetical_note": "The man’s defense is a study in fractured solidarity and blame-shifting. Contrast his jubilant ‘bone of my bones’ poem in 2:23 with this detached casus pendens (הָאִשָּׁה אֲשֶׁר נָתַתָּה עִמָּדִי, ‘The woman whom you gave to be with me’; preposition עִמָּדִי, H5978), which subtly implicates God himself via a pointed repetition of נָתַן (‘give’, H5414): ‘you gave’ (plene Qatal נָתַתָּה) leads directly to resumptive emphatic הִוא נָתְנָה־לִּי (‘she gave to me’, where הִוא exhibits the standard Pentateuchal archaic spelling hwʾ vocalized hîʾ for 3fs). His own culpability shrinks to a single closing word: וָאֹכֵל (‘and I ate’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "GEN-03-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH God said to the woman, “What [is] this you have done?” And the woman said, “The serpent deceived [beguiled] me, and I ate.”",
+      "literary": "Then Yahweh God said to the woman, “What is this that you have done?” And the woman said, “The serpent deceived me, and I ate.”",
+      "dynamic": "Then Yahweh God asked the woman, “What is this you have done?” The woman answered, “The serpent deceived me, and I ate.”",
+      "exegetical_note": "Yahweh God’s exclamation מַה־זֹּאת עָשִׂית (‘What is this you have done?’, with feminine demonstrative זֹּאת functioning as neuter; cf. 4:10; 12:18) is an expression of solemn judicial dismay rather than a neutral query. Like the man in 3:12, the woman fronts another culprit (הַנָּחָשׁ, ‘the serpent’) before her brief confession וָאֹכֵל (‘and I ate’), using Hiphil Qatal הִשִּׁיאַנִי from נָשָׁא (H5377, ‘beguile, deceive’; Swete LXX ἠπάτησέν με, later echoed in 2 Cor 11:3 and 1 Tim 2:14). Unlike the human pair, the serpent receives no interrogation before sentence is pronounced in 3:14."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "GEN-03-P3",
+      "is_poetry": true,
+      "analytical": "And YHWH God said to the serpent,\n“Because you have done this,\ncursed [are] you above all the livestock\nand above every wild-animal of the field;\nupon your belly you shall go,\nand dust you shall eat all [the] days of your life.",
+      "literary": "Then Yahweh God said to the serpent,\n“Because you have done this,\ncursed are you beyond all livestock\nand beyond every wild beast of the field;\non your belly you shall crawl,\nand dust you shall eat all the days of your life.",
+      "dynamic": "Then Yahweh God said to the serpent,\n“Because you have done this,\nyou stand cursed above all the livestock\nand every wild animal of the field.\nOn your belly you will crawl,\nand eat dust all the days of your life.",
+      "exegetical_note": "Opening the poetic judicial oracles (3:14–19), Yahweh God bypasses interrogation and pronounces the passive participle אָרוּר (‘cursed’, H779) directly upon the serpent—standing in stark contrast to the human pair, neither of whom is directly called אָרוּר (in 3:17 the ground is cursed). The preposition מִן in מִכָּל־הַבְּהֵמָה וּמִכֹּל חַיַּת הַשָּׂדֶה may be read either comparatively (‘more cursed than all livestock and wild beasts’) or separatively (‘banished under curse from among all livestock and wild beasts’). Rare noun גָּחוֹן (H1512, ‘belly’ of reptiles, occurring only here and Lev 11:42) is expanded by Swete LXX into ἐπὶ τῷ στήθει σου καὶ τῇ κοιλίᾳ (‘upon your chest and belly’). Eating עָפָר (‘dust’, H6083; Swete LXX γῆν) is a classic ancient Near Eastern idiom for utter humiliation and subjugation (cf. Ps 72:9; Isa 65:25; Mic 7:17). Note that automated OSHB glosses conflate homograph H2416b (‘kinsfolk’) onto both חַיַּת (‘wild animal’) and חַיֶּיךָ (‘your life’). Cave 1 fragment 1QGen (1Q1, extant for 3:11–14) concludes its Genesis 3 text here."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "GEN-03-P3",
+      "is_poetry": true,
+      "analytical": "And enmity I will set between you and between the woman,\nand between your seed and between her seed;\nhe shall strike [crush] you [on the] head,\nand you shall strike him [on the] heel.”",
+      "literary": "Enmity I will set between you and the woman,\nbetween your offspring and her offspring;\nhe shall crush your head,\nand you shall strike his heel.”",
+      "dynamic": "I will place hostility between you and the woman,\nand between your offspring and hers;\nhe will crush your head,\nand you will strike his heel.”",
+      "exegetical_note": "Fronting the rare noun אֵיבָה (‘enmity, implacable hostility’, H342, 5× OT; cf. Num 35:21–22; Ezek 25:15) before Qal Yiqtol אָשִׁית (שִׁית, H7896, ‘set/put’), Yahweh decrees a permanent breach shattering the serpent’s brief alliance with the woman. Collective singular זֶרַע (‘seed/offspring’, H2233) governs masculine singular pronoun הוּא (‘he’), spanning ongoing generational conflict while remaining grammatically open to an individual representative champion—a nuance strikingly accentuated by Swete LXX, which renders neuter σπέρματος yet switches deliberately to masculine singular pronoun αὐτός (‘he’). The twin closing cola deploy the exact same rare verb שׁוּף (H7779, 4× OT: twice here, plus Job 9:17 ‘crushes me with a tempest’ and Ps 139:11; BDB ‘bruise’) with double accusatives (person + anatomical target: רֹאשׁ ‘head’ vs. עָקֵב ‘heel’, H6119). While OAV preserves the repeated verb (‘strike [crush] ... strike’), OLV and ODV reflect the lethal asymmetry between a head-crushing blow and a venomous heel-strike (cf. Rom 16:20). Swete LXX curiously translates both instances of שׁוּף with τηρήσει / τηρήσεις (‘watch / lie in wait for’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "GEN-03-P3",
+      "is_poetry": true,
+      "analytical": "To the woman he said,\n“Multiplying I will multiply your painful-toil and your conception;\nin pain you shall bring-forth children.\nAnd toward your husband [shall be] your desire,\nand he shall rule over you.”",
+      "literary": "To the woman he said,\n“I will greatly multiply your painful toil and your pregnancy;\nin pain you shall bear children.\nToward your husband shall be your desire,\nand he shall rule over you.”",
+      "dynamic": "To the woman he said,\n“I will greatly increase your painful toil in childbearing;\nin pain you will give birth to children.\nYet your desire will be for your husband,\nand he will rule over you.”",
+      "exegetical_note": "Opening a new Masoretic paragraph without a conjunction (אֶל־הָאִשָּׁה אָמַר, ‘To the woman he said’), the oracle leaves the woman herself uncursed (no אָרוּר) while announcing severe distress in her two primary spheres of blessing—childbearing and marital partnership. Hiphil infinitive absolute intensification הַרְבָּה אַרְבֶּה (רָבָה, H7235, ‘multiplying I will multiply’) governs the hendiadys עִצְּבוֹנֵךְ וְהֵרֹנֵךְ (‘your painful toil and your conception/pregnancy’, H6093 + H2032, 3× OT; Swete LXX translates הֵרוֹן as τὸν στεναγμόν σου, ‘your groaning’, reading a different root), reinforced by cognate בְּעֶצֶב (‘in pain’, H6089). Crucially, rare noun עִצָּבוֹן (H6093, only 3× in the entire OT) links the woman’s painful toil here directly to the man’s painful toil over the cursed ground in 3:17 and Lamech’s hope for relief at Noah’s birth in 5:29. Rare noun תְּשׁוּקָה (H8669, ‘desire/longing’, only 3× OT) occurs elsewhere in Song 7:11 (affectionate relational longing: ‘his desire is for me’) and in nearly identical syntax in Gen 4:7 (וְאֵלֶיךָ תְּשׁוּקָתוֹ וְאַתָּה תִּמְשָׁל־בּוֹ, where sin’s aggressive urge seeks mastery over Cain, paired with the same verb מָשַׁל, H4910, ‘rule over’); Swete LXX renders ἡ ἀποστροφή σου (‘your turning [back]’), suggesting a link to שׁוּב (‘turn’). In contrast to the harmonious mutuality of 2:18 and 2:23–24, 3:16 diagnoses the tragic relational tension and power struggle introduced by transgression."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "GEN-03-P3",
+      "is_poetry": true,
+      "analytical": "And to Adam he said,\n“Because you listened to [the] voice of your wife and ate from the tree which I commanded you, saying, ‘You shall not eat from it,’\ncursed [is] the ground on your account;\nin painful-toil you shall eat [of] it\nall [the] days of your life.",
+      "literary": "And to Adam he said,\n“Because you listened to the voice of your wife and ate from the tree about which I commanded you, ‘You shall not eat from it,’\ncursed is the ground because of you;\nin painful toil you shall eat of it\nall the days of your life.",
+      "dynamic": "Then to Adam he said,\n“Because you listened to your wife and ate from the tree about which I commanded you, ‘You must not eat from it,’\nthe ground is cursed on your account;\nthrough painful toil you will eat from it\nall the days of your life.",
+      "exegetical_note": "Introducing a new Masoretic paragraph, וּלְאָדָם drops the definite article under prefixed לְ and is the first occurrence tagged as proper name ‘Adam’ (H121) in OSHB (cf. 2:20b; 3:21). The causal indictment pairs שָׁמַע לְקוֹל (‘obey/listen to the voice of’) with the verbatim command of 2:17; as in 3:3 and 3:11, מִמֶּנּוּ must be read as 3ms ‘from it’ (antecedent הָעֵץ, ‘the tree’; Swete LXX ἀπ᾽ αὐτοῦ), overriding the automated OSHB Sp1cp tag. In the poetic verdict that follows, the passive participle אֲרוּרָה (‘cursed’, H779) falls not upon Adam personally but upon הָאֲדָמָה (‘the ground’, H127), shattering the harmony between אָדָם and אֲדָמָה (2:7) and tying his sustenance to the exact same rare noun בְּעִצָּבוֹן (‘in painful toil’, H6093) pronounced over the woman in 3:16a (and echoed in 5:29), alongside the refrain כֹּל יְמֵי חַיֶּיךָ (‘all the days of your life’, 3:14; overriding OSHB homograph gloss ‘kinsfolk’ on חַיֶּיךָ). Where MT reads בַּעֲבוּרֶךָ (‘because of you / on your account’, H5668), Swete LXX reads ἐν τοῖς ἔργοις σου (‘in your labors’), reflecting a consonantal dalet/resh interchange (בעבודך for בעבורך)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "GEN-03-P3",
+      "is_poetry": true,
+      "analytical": "And thorn and thistle it shall cause-to-sprout for you,\nand you shall eat the plant-life [herbs] of the field.",
+      "literary": "Thorns and thistles shall it sprout for you,\nand the plants of the field you shall eat.",
+      "dynamic": "It will sprout thorns and thistles for you,\nand you will eat the plants of the field.",
+      "exegetical_note": "The poetic bicolon deepens the ground’s resistance to human cultivation. Collective singular nouns קוֹץ (‘thorns’, H6975) and rare דַּרְדַּר (‘thistles’, H1863, occurring elsewhere in the OT only at Hos 10:8) are fronted before 3fs Hiphil Yiqtol תַּצְמִיחַ (צָמַח, H6779, subject הָאֲדָמָה, ‘the ground’)—a bitter ironic inversion of 2:9, where Yahweh God caused every delightful fruit tree to sprout (וַיַּצְמַח). Grammatical alert: although OSHB tags לָךְ as HR/Sp2fs (‘for you [fem.]’), Yahweh is addressing Adam in masculine singular throughout 3:17–19; לָךְ is the standard Tiberian 2ms pausal form of לְךָ occurring at the major disjunctive accent atnaḥ (cf. 2ms verbs וְאָכַלְתָּ, 3:18b, and תֹּאכַל, 3:19). Being reduced to עֵשֶׂב הַשָּׂדֶה (‘the plants of the field’, H6212 + H7704; cf. 2:5) marks a sharp downgrade from Eden’s lush orchard trees (2:9, 16)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "GEN-03-P3",
+      "is_poetry": true,
+      "analytical": "By [the] sweat of your nostrils [face] you shall eat bread,\nuntil your returning to the ground, for from it you were taken;\nfor dust [are] you,\nand to dust you shall return.”",
+      "literary": "By the sweat of your brow you shall eat bread\nuntil you return to the ground, for from it you were taken;\nfor dust you are,\nand to dust you shall return.”",
+      "dynamic": "By the sweat of your brow you will eat your bread\nuntil you return to the ground, since from it you were taken;\nfor dust you are,\nand to dust you will return.”",
+      "exegetical_note": "The oracle culminates in a haunting reversal of 2:7. Hapax legomenon זֵעָה (‘sweat’, H2188) stands in construct with dual אַפֶּיךָ (‘your nostrils/face’, H639; Swete LXX τοῦ προσώπου σου), painfully recalling the very nostrils (בְּאַפָּיו) into which Yahweh God breathed the breath of life (2:7). Across 3:17–19 the verb אָכַל (‘eat’) tolls five times: illicit eating turns daily bread (לֶחֶם, H3899—food gained only through arduous processing) into lifelong labor. Infinitive construct שׁוּבְךָ (‘your returning’, H7725) and Pual Qatal לֻקָּחְתָּ (‘you were taken’, H3947, resumed in 3:23) bring the אָדָם/אֲדָמָה motif full circle before sealing the decree with an austere chiastic bicolon: כִּי־עָפָר אַתָּה / וְאֶל־עָפָר תָּשׁוּב (‘for dust you are, and to dust you shall return’; H6083, whereas Swete LXX collapses both אֲדָמָה and עָפָר into γῆ, ‘earth’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "GEN-03-P4",
+      "is_poetry": false,
+      "analytical": "And the man called [the] name of his wife Eve [Ḥawwâ], because she was [to become] [the] mother of all living.",
+      "literary": "And the man named his wife Eve, because she was the mother of all the living.",
+      "dynamic": "Adam named his wife Eve, because she would become the mother of all who live.",
+      "exegetical_note": "Placed immediately after the dust-and-death sentence of 3:19, the man’s naming of his wife is an arresting gesture of hope embracing the ongoing promise of human offspring (3:15–16). Proper name חַוָּה (Ḥawwâ, English ‘Eve’, H2332, occurring elsewhere in the OT only at 4:1) is explained by Hebrew paronomastic folk-etymology linking it to חָי (‘living’, H2416a, overriding the automated OSHB homograph gloss ‘kinsfolk’; cf. archaic Semitic root ḥwy, ‘live’). Swete LXX translates the name’s sense directly as Ζωή (‘Life’: ὅτι αὕτη μήτηρ πάντων τῶν ζώντων). Archaic Pentateuchal pronoun הִוא (spelled hwʾ, vocalized hîʾ for 3fs) pairs with retrospective/prospective Qatal הָיְתָה (‘was / became / was to become’, viewed from the narrator’s vantage point)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "GEN-03-P4",
+      "is_poetry": false,
+      "analytical": "And YHWH God made for Adam [man] and for his wife tunics of skin, and he clothed them.",
+      "literary": "And Yahweh God made garments of skin for Adam and for his wife, and clothed them.",
+      "dynamic": "Then Yahweh God made garments of animal skin for Adam and his wife, and he clothed them.",
+      "exegetical_note": "Amidst judgment, Yahweh God performs an intimate act of protective care, replacing the couple’s fragile fig-leaf loincloths (3:7) with durable כָּתְנוֹת עוֹר (‘tunics of skin/hide’, H3801 + H5785; Swete LXX χιτῶνας δερματίνους) and personally clothing them (Hiphil wayyiqtol וַיַּלְבִּשֵׁם, H3847). Significantly, כְּתֹנֶת (‘tunic’, 29× OT) is later the standard Pentateuchal term for the full-length priestly tunics worn by Aaron and his sons (Exod 28:4, 39; Lev 8:13), subtly extending Eden’s sanctuary imagery, while עוֹר (‘hide/skin’) implies the first animal death to cover human shame. As in 2:20b and 3:17, MT vocalizes לְאָדָם without the definite article, signaling proper name usage (‘Adam’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "GEN-03-P4",
+      "is_poetry": false,
+      "analytical": "And YHWH God said, “Behold, the man has become like one of us, to know good and evil; and now, lest he stretch-out his hand and take also from the tree of life and eat and live forever—”",
+      "literary": "Then Yahweh God said, “Behold, the man has become like one of us, knowing good and evil; and now, lest he stretch out his hand, take also from the tree of life, eat, and live forever—”",
+      "dynamic": "Then Yahweh God said, “Look, the man has become like one of us, knowing good and evil. And now, what if he reaches out his hand, takes from the tree of life as well, eats from it, and lives forever—”",
+      "exegetical_note": "A fresh Masoretic paragraph opens with Yahweh God addressing the heavenly council (or in royal self-deliberation, echoing 1:26’s plural ‘let us make’). Crucially, this is the sole occurrence in Genesis 3 where מִמֶּנּוּ genuinely carries its 1cp sense (‘like one of us’, כְּאַחַד מִמֶּנּוּ; Swete LXX ὡς εἷς ἐξ ἡμῶν)—contrasting with homonymous 3ms ‘from it’ in 3:3, 11, and 17. The serpent’s half-truth (3:5) has been tragically realized: humanity has seized autonomous knowledge of good and evil (לָדַעַת טוֹב וָרָע), yet in a fallen state eternal life (עֵץ הַחַיִּים, overriding OSHB homograph gloss ‘kinsfolk’ on הַחַיִּים; וָחַי לְעֹלָם, H2425 + H5769) would lock humanity permanently inside sin and alienation. Syntactically, the speech breaks off abruptly in dramatic Hebrew aposiopesis after וְעַתָּה פֶּן (‘And now, lest…—’, preserved across all three tiers with an em-dash), leaving the urgent sentence completed not by words but by decisive expulsion in 3:23. Note that a recently proposed unassigned Qumran fragment join to 4QGenᵇ (4Q2) has been tentatively linked to 3:22–24, though it remains highly fragmentary and scholarly attribution is debated."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "GEN-03-P4",
+      "is_poetry": false,
+      "analytical": "And YHWH God sent him out from [the] garden of Eden, to work [till] the ground from which he was taken.",
+      "literary": "Therefore Yahweh God sent him out from the garden of Eden to work the ground from which he had been taken.",
+      "dynamic": "So Yahweh God sent him away from the garden of Eden to cultivate the ground from which he had been taken.",
+      "exegetical_note": "The aposiopesis of 3:22 is resolved immediately by decisive action through an ironic play on the verb שָׁלַח (H7971): to prevent the man from ‘stretching out’ (Qal יִשְׁלַח) his hand to the tree of life, Yahweh God ‘sent him out’ (Piel וַיְשַׁלְּחֵהוּ) from the garden of Eden (rendered by Swete LXX as ἐκ τοῦ παραδείσου τῆς τρυφῆς, ‘from the garden of delight’, unpacking the Hebrew resonance of עֵדֶן, H5731/H5730). Reversing the sanctuary placement of 2:15, his vocation returns to working the cursed arable ground (לַעֲבֹד אֶת־הָאֲדָמָה, H5647 + H127, with Pual Qatal לֻקַּח ‘he was taken’, echoing 2:5, 2:7, and 3:19)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "GEN-03-P4",
+      "is_poetry": false,
+      "analytical": "And he drove-out the man, and he stationed [caused to dwell] at [the] east of [the] garden of Eden the cherubim and the flame of the sword turning-back-and-forth, to guard [keep] the way of [to] the tree of life.",
+      "literary": "So he drove the man out; east of the garden of Eden he stationed the cherubim, and the flame of a whirling sword, to guard the way to the tree of life.",
+      "dynamic": "He drove the man out, and on the east side of the garden of Eden he stationed the cherubim along with a flaming, whirling sword to guard the way to the tree of life.",
+      "exegetical_note": "Intensifying 3:23’s ‘sent out’ (שָׁלַח) into forceful Piel וַיְגָרֶשׁ (‘he drove out’, H1644), the chapter closes with rich sanctuary symbolism anticipating Israel’s Tabernacle. Hiphil וַיַּשְׁכֵּן (‘stationed / caused to dwell’, from שָׁכַן, H7931, root of מִשְׁכָּן, ‘Tabernacle’) installs the guardians at the eastern threshold (מִקֶּדֶם, the same eastward orientation as the Tabernacle and Temple entrance): הַכְּרֻבִים (‘the cherubim’, H3742—composite winged throne-guardians cognate with Akkadian kāribu/kurību, later woven into the Tabernacle veil and hammered atop the Ark in Exod 25:18–22; 26:31) and לַהַט הַחֶרֶב הַמִּתְהַפֶּכֶת (‘the flame of the whirling/revolving sword’, rare construct לַהַט, H3858, 2× OT, plus Hithpael feminine participle of הָפַךְ, H2015, ‘turning back and forth’). Purpose infinitive לִשְׁמֹר (‘to guard’, H8104) completes a poignant inclusio with 2:15: having failed to guard Eden’s sanctuary, the man is now barred by celestial guards from the way to the tree of life (עֵץ הַחַיִּים, overriding OSHB homograph gloss ‘kinsfolk’). Against MT, where וַיַּשְׁכֵּן directly governs the cherubim, Swete LXX supplies αὐτόν as object of κατῴκισεν (‘settled him [Adam] opposite the garden of delight’) and adds a second verb καὶ ἔταξεν (‘and stationed the cherubim’)."
+    }
+  ]
+}

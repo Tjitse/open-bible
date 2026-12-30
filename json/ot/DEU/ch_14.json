@@ -1,0 +1,308 @@
+{
+  "book_code": "DEU",
+  "book_name": "Deuteronomy",
+  "chapter": 14,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DEU-14-P1",
+      "title": "Children of Yahweh and Forbidden Mourning Rites",
+      "start_verse": 1,
+      "end_verse": 2
+    },
+    {
+      "id": "DEU-14-P2",
+      "title": "Clean and Unclean Land Animals",
+      "start_verse": 3,
+      "end_verse": 8
+    },
+    {
+      "id": "DEU-14-P3",
+      "title": "Clean and Unclean Water Creatures",
+      "start_verse": 9,
+      "end_verse": 10
+    },
+    {
+      "id": "DEU-14-P4",
+      "title": "Clean and Unclean Winged Creatures, Carcasses, and Young Goats",
+      "start_verse": 11,
+      "end_verse": 21
+    },
+    {
+      "id": "DEU-14-P5",
+      "title": "Annual Tithes at the Chosen Place",
+      "start_verse": 22,
+      "end_verse": 27
+    },
+    {
+      "id": "DEU-14-P6",
+      "title": "The Triennial Tithe for the Vulnerable",
+      "start_verse": 28,
+      "end_verse": 29
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DEU-14-P1",
+      "is_poetry": false,
+      "analytical": "Sons [children] [are] you [pl.] to YHWH your [pl.] God; you [pl.] shall not gash [cut] yourselves and you [pl.] shall not put [make] a bald-spot between your [pl.] eyes for [the] dead.",
+      "literary": "You are the children of Yahweh your God. You shall not cut yourselves or shave the front of your heads for the dead.",
+      "dynamic": "You are the children of Yahweh your God. Do not slash yourselves or shave the hair above your foreheads when mourning for the dead.",
+      "exegetical_note": "WLC opens a paragraph start grounding Israel’s dietary and funerary holiness directly in divine filiation: בָּנִים אַתֶּם לַיהוָה אֱלֹהֵיכֶם (‘you are children [sons] of Yahweh your God,’ cf. Exod 4:22; Deut 32:6). Hithpolel לֹא תִתְגֹּדְדוּ (גָּדַד H1413, ‘cut/gash oneself,’ cf. Lev 19:28; 1 Kgs 18:28; Ugaritic KTU 1.5 VI describing El gashing his body in mourning for Baal) and placing a bald spot בֵּין עֵינֵיכֶם (‘between your eyes,’ i.e., shaving the front hairline; cf. Lev 21:5) prohibit Canaanite bloodletting mourning customs. OSHB OVERRIDES: אֱלֹהֵיכֶם (‘your God,’ H430) prints ‘rulers; judges,’ and עֵינֵיכֶם (‘your eyes,’ H5869) prints ‘spring; partridge-spring.’ SWETE LXX MINUS: Codex Vaticanus B completely omits לֹא תִתְגֹּדְדוּ (‘you shall not cut yourselves’), jumping straight from ‘children of the Lord your God’ to the forehead-shaving ban. CHAPTER AUDIT: Deuteronomy 14 comprises 29 prose verses (0 poetic), 351 WLC tokens, strictly 11× H3068 (יְהוָה: vv. 1, 2 [2×], 21, 23 [2×], 24 [2×], 25, 26, 29), 10× H430 (אֱלֹהִים, all ‘God’), 0 Ketiv/Qere pairs, 2 pausal 2ms forms mis-tagged Sp2fs (vv. 27, 29), 1 Pentateuchal Qere Perpetuum 3fs הַהִוא (14:28), 6 WLC paragraph starts (vv. 1, 3, 9, 11, 22, 28), and a major Swete LXX -1 offset across 14:14–29 triggered by Codex B’s omission of 14:14 (raven). VERIFIED QUMRAN DSS BOUNDS FOR DEUTERONOMY 14 (DJD I, IX): 4QpaleoDeutʳ (4Q45, Paleo-Hebrew) strictly at 14:1–2, 4–5, 19, 21–22, 26–29; 1QDeutᵃ (1Q4) strictly at 14:21–26; all Qumran scrolls are lacunose at 14:3, 6–18, 20. Extant here in 4QpaleoDeutʳ (4Q45)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DEU-14-P1",
+      "is_poetry": false,
+      "analytical": "For a holy people [are] you [sg.] to YHWH your [sg.] God, and you [sg.] YHWH has chosen to be to him for a people of treasured-possession [private-treasure] out of all the peoples who [are] upon [the] face of the ground.",
+      "literary": "For you are a people holy to Yahweh your God; from among all peoples on the face of the earth, Yahweh has chosen you to be his own treasured possession.",
+      "dynamic": "For you are a holy people belonging to Yahweh your God. Out of all the peoples on the face of the earth, Yahweh has chosen you to be his own treasured possession.",
+      "exegetical_note": "Shifts via Deuteronomic Numeruswechsel from 2mp (v. 1) to corporate 2ms (אַתָּה ... בְּךָ), echoing 7:6 nearly verbatim (omitting only אֱלֹהֶיךָ after the second יְהוָה, which Swete LXX supplies harmonistically as ὁ θεός σου). Anchors Israel’s daily diet in election theology using locked Pentateuch gem סְגֻלָּה (H5459, ‘treasured possession / private crown treasure,’ harmonized with Exod 19:5; Deut 7:6; 26:18; Swete LXX λαὸν περιούσιον, echoed in Titus 2:14 and 1 Pet 2:9). OSHB OVERRIDES: all three occurrences of עַם (H5971, ‘people/peoples’) print ‘kinsman,’ עַל (H5921, ‘upon/on’) prints ‘forasmuch as,’ and אֱלֹהֶיךָ (H430) prints ‘rulers; judges.’ Locked אֲדָמָה (H127, ‘ground’) is preserved in OAV and rendered ‘face of the earth’ in OLV/ODV (harmonized with 7:6). Contains H3068 #2–3 of 11. Extant in 4QpaleoDeutʳ (4Q45, 14:1–2)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DEU-14-P2",
+      "is_poetry": false,
+      "analytical": "You [sg.] shall not eat any abomination [detestable-thing].",
+      "literary": "You shall not eat any abomination.",
+      "dynamic": "You must not eat any detestable thing.",
+      "exegetical_note": "WLC paragraph start introducing the dietary code (vv. 3–21, parallel to Lev 11). Whereas Leviticus 11 uses the specialized priestly dietary noun שֶׁקֶץ (H8263, ‘detestable thing’) and reserves תּוֹעֵבָה for moral/sexual violations (Lev 18, 20), Deuteronomy places unclean food directly under its signature covenant-offense term תּוֹעֵבָה (locked H8441, ‘abomination / detestable thing’; Swete LXX βδέλυγμα), uniting ritual diet with covenant loyalty. Notice that 2ms תֹאכַל (shifted to 2mp φάγεσθε in Swete LXX) gives way immediately to 2mp תֹּאכֵלוּ throughout vv. 4–21a. All Qumran scrolls are lacunose at 14:3."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DEU-14-P2",
+      "is_poetry": false,
+      "analytical": "This [is] the beast [animal] which you [pl.] may eat: ox, sheep of [the] sheep, and goat of [the] goats,",
+      "literary": "These are the animals you may eat: the ox, the sheep, the goat,",
+      "dynamic": "These are the land animals you may eat: the ox, the sheep, the goat,",
+      "exegetical_note": "Unlike Leviticus 11 (which states the anatomical rule first and lists only excluded species), Deuteronomy 14 opens positively by cataloging ten clean edible quadrupeds across vv. 4–5: three domestic ruminants here followed by seven wild ruminants in v. 5. Collective feminine singular הַבְּהֵמָה (H929, ‘beast/animal,’ encompassing both livestock and wild hoofed game) introduces the three domestic species: שׁוֹר (‘ox / head of cattle,’ H7794), שֵׂה כְשָׂבִים (lit. ‘one of the flock of sheep,’ H7716 + H3775), and שֵׂה עִזִּים (lit. ‘one of the flock of goats,’ H7716 + H5795; Swete LXX μόσχον ἐκ βοῶν, καὶ ἀμνὸν ἐκ προβάτων, καὶ χίμαρον ἐξ αἰγῶν). Qal yiqtol תֹּאכֵלוּ carries permissive modal force (‘you may eat’). Extant in 4QpaleoDeutʳ (4Q45, 14:4–5)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DEU-14-P2",
+      "is_poetry": false,
+      "analytical": "deer, and gazelle, and roebuck [fallow-deer], and wild-goat [ibex], and addax [pygarg], and antelope [oryx], and mountain-sheep.",
+      "literary": "the deer, the gazelle, the roebuck, the wild goat, the addax, the antelope, and the mountain sheep.",
+      "dynamic": "the deer, the gazelle, the fallow deer, the wild goat, the addax, the antelope, and the mountain sheep.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: וּצְבִי (‘and gazelle,’ צְבִי H6643b, paired with אַיָּל ‘deer’ at 12:15, 22; 15:22) prints erroneous homograph H6643a gloss ‘beauty; honour.’ Enumerates seven permissible wild ruminants, five of which are Torah hapaxes (and three—אַקּוֹ, דִישֹׁן, זָמֶר—are absolute OT hapaxes): אַיָּל (H354, ‘deer’), צְבִי (H6643b, ‘gazelle’), יַחְמוּר (H3180, ‘roebuck / fallow deer,’ also 1 Kgs 5:3), אַקּוֹ (H689, ‘wild goat / ibex’), דִישֹׁן (H1788, ‘addax / pygarg’), תְּאוֹ (H8377, ‘antelope / oryx,’ also Isa 51:20), and זָמֶר (H2169, ‘mountain sheep / chamois’). Exact ancient species identifications for the five rare wild ungulates remain approximate. SWETE LXX CONDENSATION: Swete LXX reduces the seven Hebrew wild animals to only five (ἔλαφον καὶ δορκάδα καὶ πύγαργον, ὄρυγα καὶ καμηλοπάρδαλιν), curiously rendering זָמֶר as καμηλοπάρδαλιν (‘giraffe’). Extant in 4QpaleoDeutʳ (4Q45, 14:4–5; lacunose 14:6–18)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DEU-14-P2",
+      "is_poetry": false,
+      "analytical": "And every beast [animal] parting a hoof and cleaving a cleft of two hooves, bringing-up [chewing] cud among the beasts—it you [pl.] may eat.",
+      "literary": "Any animal that divides the hoof, having a hoof split cleanly in two, and chews the cud—that animal you may eat.",
+      "dynamic": "You may eat any land animal that has completely split hooves divided in two and chews the cud.",
+      "exegetical_note": "States the dual cumulative taxonomic criterion for clean quadrupeds, harmonized closely with Lev 11:3: feminine singular participles מַפְרֶסֶת פַּרְסָה (‘parting a hoof,’ פָּרַס H6536 + פַּרְסָה H6541), וְשֹׁסַעַת שֶׁסַע שְׁתֵּי פְרָסוֹת (‘and cleaving a cleft of two hooves,’ שָׁסַע H8156 + שֶׁסַע H8157—explicitly adding cardinal שְׁתֵּי ‘two,’ reflected in Swete LXX δύο χηλῶν at both Deut 14:6 and Lev 11:3), and מַעֲלַת גֵּרָה (‘bringing up [chewing] cud,’ עָלָה H5927 + גֵּרָה H1625). Both anatomical traits must coincide to qualify a land animal as clean. All Qumran scrolls are lacunose at 14:6–18."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DEU-14-P2",
+      "is_poetry": false,
+      "analytical": "However, this you [pl.] shall not eat from those bringing-up the cud or from those parting the cloven hoof: the camel, and the hare, and the rock-hyrax [rock-badger], because bringing-up cud they [are], yet a hoof they have not parted—unclean [ritually-impure] they [are] to you [pl.].",
+      "literary": "However, among those that chew the cud or have a cloven hoof, you shall not eat the camel, the hare, or the rock hyrax; though they chew the cud, they do not divide the hoof, so they are unclean to you.",
+      "dynamic": "However, you must not eat animals that only chew the cud or only have split hooves. You must not eat the camel, the hare, or the rock hyrax: though they chew the cud, they do not have split hooves; they are ceremonially unclean for you.",
+      "exegetical_note": "OSHB OVERRIDE: Restrictive אַךְ (H389, ‘however / yet’) prints ‘surely.’ Harmonized verbatim with Lev 11:4–6 while consolidating the first three boundary-case quadrupeds into a single verse: the camel (הַגָּמָל H1581), the hare (הָאַרְנֶבֶת H768), and the rock hyrax (הַשָּׁפָן H8227, Procavia capensis—avoiding archaic ‘coney’). ORDER VARIATION VS. LEV 11:5–6: Whereas MT Leviticus lists rock hyrax before hare, MT Deuteronomy places hare before rock hyrax—matching the exact Greek sequence (δασύποδα καὶ χοιρογρύλλιον) in Swete LXX here and in Lev 11:5–6! ZOOLOGICAL PHENOMENOLOGY: Although hares and rock hyraxes lack four-chambered ruminant stomachs in modern anatomy, ancient Near Eastern observers grouped their constant sideways jaw-chewing motion (and the hare’s practice of refection/cecotrophy) phenomenologically under מַעֲלֵה גֵרָה (‘chewing the cud’). Locked adjective טָמֵא (H2931, ‘unclean / ceremonially unclean’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DEU-14-P2",
+      "is_poetry": false,
+      "analytical": "And the pig [swine], because parting a hoof it [is], yet not [chewing] cud—unclean it [is] to you [pl.]; from their flesh you [pl.] shall not eat, and their carcass you [pl.] shall not touch.",
+      "literary": "And the pig, because it divides the hoof yet does not chew the cud, is unclean to you. You shall not eat of their flesh, nor touch their carcasses.",
+      "dynamic": "And the pig, though it has a split hoof, does not chew the cud; it is unclean for you. You must not eat their meat, and you must not touch their carcasses.",
+      "exegetical_note": "Harmonized verbatim with Lev 11:7–8. Presents the reverse boundary case: הַחֲזִיר (H2386, ‘pig / swine’; Swete LXX τὸν ὗν) possesses true cloven hooves but does not ruminate. Note MT’s terse ellipsis וְלֹא גֵרָה (‘and not cud,’ omitting the rare Niphal verb יִגָּר of Lev 11:7; Swete LXX supplies both the cloven-cleft phrase and verb μηρυκισμὸν οὐ μαρυκᾶται). Plural suffixes on מִבְּשָׂרָם (‘from their flesh,’ locked בָּשָׂר H1320) and וּבְנִבְלָתָם (‘their carcass,’ נְבֵלָה H5038) close the quadruped unit by applying the consumption and carcass-contact bans to all four unclean species of vv. 7–8."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DEU-14-P3",
+      "is_poetry": false,
+      "analytical": "This you [pl.] may eat from all that [is] in the waters: everything that has [to it] fin and scale you [pl.] may eat.",
+      "literary": "Among all that live in the waters, you may eat these: anything with fins and scales.",
+      "dynamic": "Of all the creatures living in the water, you may eat anything that has fins and scales.",
+      "exegetical_note": "WLC paragraph start introducing the aquatic realm (vv. 9–10, a concise parallel to Lev 11:9–12). Preserves the exact two-part anatomical criterion of Lev 11:9: collective singular סְנַפִּיר (H5579, ‘fin,’ occurring only here, v. 10, and Lev 11:9, 10, 12; Swete LXX plural πτερύγια) and קַשְׂקֶשֶׂת (H7193, ‘scale’; Swete LXX plural λεπίδες), permitting scaled finfish from both seas and freshwater streams."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DEU-14-P3",
+      "is_poetry": false,
+      "analytical": "And everything that does not have [there is not to it] fin and scale you [pl.] shall not eat; unclean it [is] to you [pl.].",
+      "literary": "But anything lacking fins and scales you shall not eat; it is unclean to you.",
+      "dynamic": "But you must not eat anything without fins and scales; it is unclean for you.",
+      "exegetical_note": "Condenses Lev 11:10–12 into a single crisp rule excluding shellfish, crustaceans, eels, catfish, and marine mammals. Unlike Lev 11:10–12 (which labels forbidden water creatures שֶׁקֶץ ‘detestable thing’), Deuteronomy streamlines the taxonomy by applying locked טָמֵא (H2931, ‘unclean’; Swete LXX plural ἀκάθαρτα) uniformly across land, water, and winged insects (vv. 7, 8, 10, 19)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DEU-14-P4",
+      "is_poetry": false,
+      "analytical": "Every clean bird you [pl.] may eat.",
+      "literary": "You may eat any clean bird.",
+      "dynamic": "You may eat any clean bird.",
+      "exegetical_note": "WLC paragraph start opening the avian regulations (vv. 11–20, parallel to Lev 11:13–23). Unlike Leviticus 11:13 (which begins directly with the prohibited list), Deuteronomy 14:11 opens with a positive permissive summary using צִפּוֹר (H6833, ‘bird,’ paired with locked טָהוֹר H2889 ‘clean’; Swete LXX Πᾶν ὄρνεον καθαρὸν), forming an inclusio with v. 20 (כָּל־עוֹף טָהוֹר)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DEU-14-P4",
+      "is_poetry": false,
+      "analytical": "And this [is] what you [pl.] shall not eat from them: the eagle [griffon-vulture], and the bearded-vulture [lammergeier], and the black-vulture [osprey];",
+      "literary": "But these are the ones you shall not eat: the eagle, the bearded vulture, the black vulture,",
+      "dynamic": "But these are the birds you must not eat: the eagle, the bearded vulture, the black vulture,",
+      "exegetical_note": "Harmonized verbatim with Lev 11:13: הַנֶּשֶׁר (H5404, ‘eagle / griffon vulture,’ Gyps fulvus; Swete LXX τὸν ἀετόν), הַפֶּרֶס (H6538, lit. ‘breaker [of bones],’ bearded vulture / lammergeier, Gypaetus barbatus; Swete LXX τὸν γρύπα), and הָעָזְנִיָּה (H5822, black vulture / osprey; Swete LXX τὸν ἁλιάετον ‘sea-eagle’). As in Leviticus 11, the excluded flying species across vv. 12–18 consist predominantly of raptors, carrion scavengers, nocturnal hunters, and fish-eating waterbirds; exact modern zoological identifications for several rare Hebrew bird names remain uncertain."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DEU-14-P4",
+      "is_poetry": false,
+      "analytical": "and the buzzard [kite], and the falcon, and the kite according to its kind;",
+      "literary": "the buzzard, the falcon, and the kite according to its kind,",
+      "dynamic": "the buzzard, the falcon, and every kind of kite,",
+      "exegetical_note": "CELEBRATED GRAPHIC ד/ר DOUBLET (VS. LEV 11:14): Whereas MT Lev 11:14 lists two raptors (הַדָּאָה ‘red kite’ and הָאַיָּה ‘falcon,’ yielding 20 prohibited flying creatures), MT Deut 14:13 lists three (yielding 21): OT hapax הָרָאָה (H7201, ‘buzzard / kite,’ an ancient graphical dalet/resh interchange with דָּאָה), הָאַיָּה (H344, ‘falcon’), and הַדַּיָּה (H1772, ‘kite,’ cf. Isa 34:15) qualified by locked מִין (H4327, ‘according to its kind’). Confirming the doublet diagnosis, Samaritan Pentateuch reads הַדָּאָה and omits וְהַדַּיָּה, and Swete LXX likewise lists only two birds (τὸν γύπα καὶ τὸν ἴκτινα καὶ τὰ ὅμοια αὐτῷ). All three MT terms are translated faithfully here while harmonized with Lev 11:14. Swete LXX remains 1:1 aligned through 14:13 before shifting by -1 at 14:14."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DEU-14-P4",
+      "is_poetry": false,
+      "analytical": "and every raven according to its kind;",
+      "literary": "every raven according to its kind,",
+      "dynamic": "every kind of raven,",
+      "exegetical_note": "CRITICAL SWETE LXX CODEX VATICANUS MINUS & -1 OFFSET TRIGGER (14:14–29): MT אֵת כָּל־עֹרֵב לְמִינוֹ (עֹרֵב H6158, ‘raven,’ encompassing corvids; locked מִין H4327, harmonized verbatim with Lev 11:15) is confirmed by Samaritan Pentateuch and later Greek manuscripts (e.g., Codex Alexandrinus πάντα κόρακα). However, just as in Lev 11:15, Swete LXX (Codex Vaticanus B base) completely OMITS the raven clause here! Consequently, every subsequent Swete LXX verse number in ch. 14 shifts by -1 relative to MT across 14:14–29: LXX 14:14 begins with the ostrich, owl, and gull of MT 14:15 (καὶ στρουθὸν καὶ γλαῦκα καὶ λάρον), LXX 14:28 aligns with MT 14:29, and MT 14:29 has no corresponding numbered Swete LXX verse."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DEU-14-P4",
+      "is_poetry": false,
+      "analytical": "and the ostrich [daughter-of-the-desert], and the nighthawk [short-eared-owl], and the sea-gull, and the hawk according to its kind;",
+      "literary": "the ostrich, the nighthawk, the seagull, the hawk according to its kind,",
+      "dynamic": "the ostrich, the nighthawk, the seagull, every kind of hawk,",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: הַנֵּץ (H5322) prints erroneous homograph gloss ‘flower’—must be overridden to ‘hawk’ (cf. Job 39:26; Lev 11:16)! Harmonized verbatim with Lev 11:16: בַּת הַיַּעֲנָה (H1323 + H3284, lit. ‘daughter of the desert,’ ‘ostrich’), הַתַּחְמָס (H8464, ‘nighthawk,’ occurring only here and Lev 11:16), הַשָּׁחַף (H7828, ‘seagull,’ only here and Lev 11:16), and הַנֵּץ (‘hawk’) with locked לְמִינֵהוּ (‘according to its kind’). SWETE LXX OFFSET & REORDERING: Because Swete LXX B omitted MT 14:14 (raven), the first three birds of MT 14:15 stand in LXX 14:14 (στρουθόν, γλαῦκα, λάρον), while the hawk (ἱέρακα καὶ τὰ ὅμοια αὐτῷ) is transposed down into LXX 14:16!"
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DEU-14-P4",
+      "is_poetry": false,
+      "analytical": "the little-owl, and the great-owl [screech-owl], and the barn-owl [water-hen];",
+      "literary": "the little owl, the great owl, the barn owl,",
+      "dynamic": "the little owl, the great owl, the barn owl,",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) הַיַּנְשׁוּף (H3244, ‘great owl / screech-owl,’ cf. Lev 11:17; Isa 34:11) prints etymological guess ‘strident’; (2) הַתִּנְשָׁמֶת (H8580, pausal form of תִּנְשֶׁמֶת, ‘barn owl / white owl,’ harmonized verbatim with Lev 11:18) prints ‘ibis; water-hen; lizard; chameleon’ (the same Hebrew word denotes a puffing lizard/chameleon in Lev 11:30, NOT here!). Paired with הַכּוֹס (H3563b, ‘little owl,’ cf. Ps 102:7). Notice that unlike Lev 11:17, Deuteronomy moves הַשָּׁלָךְ (‘cormorant’) down to v. 17. SWETE LXX OFFSET: Swete LXX rearranges these birds across LXX 14:15 (εἶβιν ‘ibis’), 14:16 (νυκτικόρακα ‘night-raven/little owl’), and 14:17 (πορφυρίωνα ‘purple swamphen’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DEU-14-P4",
+      "is_poetry": false,
+      "analytical": "and the desert-owl [pelican], and the carrion-vulture [Egyptian-vulture], and the cormorant;",
+      "literary": "the desert owl, the carrion vulture, the cormorant,",
+      "dynamic": "the desert owl, the carrion vulture, the cormorant,",
+      "exegetical_note": "Harmonized verbatim with Lev 11:17–18: הַקָּאָת (H6893, ‘desert owl’ or ‘pelican,’ inhabiting arid ruins in Ps 102:7; Isa 34:11; Zeph 2:14), הָרָחָמָה (H7360, ‘carrion vulture / Egyptian vulture,’ Neophron percnopterus—spelled here with final -āh versus masculine רָחָם in Lev 11:18), and הַשָּׁלָךְ (H7994, ‘cormorant / plunging fisher,’ moved here from Lev 11:17). SWETE LXX OFFSET: Swete LXX scatters these three birds across LXX 14:15 (κύκνον ‘swan’ for carrion vulture), 14:16 (καταράκτην ‘cormorant’), and 14:17 (πελεκᾶνα ‘pelican’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DEU-14-P4",
+      "is_poetry": false,
+      "analytical": "and the stork, and the heron according to its kind, and the hoopoe, and the bat.",
+      "literary": "the stork, the heron according to its kind, the hoopoe, and the bat.",
+      "dynamic": "the stork, every kind of heron, the hoopoe, and the bat.",
+      "exegetical_note": "Harmonized verbatim with Lev 11:19, completing the roster of prohibited flying creatures: הַחֲסִידָה (H2624, ‘stork’), הָאֲנָפָה (H601, ‘heron’—overriding generic OSHB gloss ‘unclean bird’—with locked לְמִינָהּ ‘according to its kind’), הַדּוּכִיפַת (H1744, ‘hoopoe,’ Upupa epops), and הָעֲטַלֵּף (H5847, ‘bat’). As in Lev 11:19, grouping the bat under flying creatures reflects Hebrew phenomenological classification by habitat and flight rather than modern Linnaean taxonomy. SWETE LXX OFFSET: Swete LXX distributes these four across LXX 14:15 (ἀρωδιόν ‘heron’), 14:16 (ὔποπα ‘hoopoe’), and 14:17 (χαραδριόν ‘plover’ and νυκτερίδα ‘bat’); note that Swete LXX 14:18 aligns with MT 14:19."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DEU-14-P4",
+      "is_poetry": false,
+      "analytical": "And every swarming-thing of the flying-creatures—unclean it [is] to you [pl.]; they shall not be eaten.",
+      "literary": "And all winged swarming creatures are unclean to you; they shall not be eaten.",
+      "dynamic": "All winged insects are unclean for you; they must not be eaten.",
+      "exegetical_note": "Addresses winged insects (שֶׁרֶץ הָעוֹף, H8318 + H5775, lit. ‘swarming thing of flying creatures’; locked טָמֵא H2931 ‘unclean’), condensing Lev 11:20–23 by stating the general prohibition without enumerating the four permitted leaping locusts of Lev 11:21–22 (though v. 20 immediately allows ‘every clean winged creature’). SWETE LXX OFFSET: Corresponds to LXX 14:18 (πάντα τὰ ἑρπετὰ τῶν πετεινῶν ἀκάθαρτα ὑμῖν ἐστιν, οὐ φάγεσθε ἀπ᾽ αὐτῶν, shifting Niphal passive לֹא יֵאָכֵלוּ to active 2mp ‘you shall not eat from them’). VERIFIED DSS WITNESS: 4QpaleoDeutʳ (4Q45) resumes briefly here at 14:19 (lacunose at 14:20)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "DEU-14-P4",
+      "is_poetry": false,
+      "analytical": "Every clean flying-creature [bird] you [pl.] may eat.",
+      "literary": "You may eat any clean winged creature.",
+      "dynamic": "You may eat any clean winged creature.",
+      "exegetical_note": "Closes the avian/winged section as a positive inclusio with v. 11, shifting from specific צִפּוֹר (‘bird,’ v. 11) to broader עוֹף (H5775, ‘flying creature / winged creature,’ paired with locked טָהוֹר H2889 ‘clean’). This broader term encompasses all unlisted clean birds and, read canonically alongside Lev 11:21–22, leaves room for clean leaping orthopterans. SWETE LXX OFFSET: Corresponds to LXX 14:19 (πᾶν πετεινὸν καθαρὸν φάγεσθε). All Qumran scrolls are lacunose at 14:20."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "DEU-14-P4",
+      "is_poetry": false,
+      "analytical": "You [pl.] shall not eat any carcass [anything that dies of itself]; to the sojourner [resident-alien] who [is] in your [sg.] gates you [sg.] may give it so that he may eat it, or sell [it] to a foreigner, for a holy people [are] you [sg.] to YHWH your [sg.] God. You [sg.] shall not boil a young-goat [kid] in [the] milk of its mother.",
+      "literary": "You shall not eat anything that dies of itself. You may give it to the resident alien who is within your gates, that he may eat it, or you may sell it to a foreigner; for you are a holy people to Yahweh your God. You shall not boil a young goat in its mother’s milk.",
+      "dynamic": "You must not eat anything that dies naturally. You may give it to a resident alien living in your towns to eat, or you may sell it to a foreigner, because you are a holy people belonging to Yahweh your God. You must not boil a young goat in its mother’s milk.",
+      "exegetical_note": "THREE OSHB OVERRIDES: אוֹ (H176, ‘or’) prints ‘desire,’ עַם (H5971, ‘people’) prints ‘kinsman,’ and אֱלֹהֶיךָ (H430, ‘your God’) prints ‘rulers; judges.’ Combines two closing holiness statutes anchored in the refrain of v. 2 (‘for you are a holy people to Yahweh your God,’ shifting via Numeruswechsel from 2mp תֹאכְלוּ to 2ms throughout the rest of the verse). (1) CARCASS LAW: Unbled meat of an animal that dies naturally (נְבֵלָה H5038) is forbidden to covenant Israel yet may be given freely to a local גֵּר (locked H1616, ‘sojourner / resident alien,’ who has not taken on Israel’s full priestly holiness obligations; compare Lev 17:15, where both native and alien who eat carcass meat must wash until evening) or sold (Qal infinitive absolute מָכֹר functioning imperatively) to a non-resident נָכְרִי (‘foreigner,’ H5237). (2) KID IN MOTHER’S MILK: Verbatim third canonical occurrence of לֹא־תְבַשֵּׁל גְּדִי בַּחֲלֵב אִמּוֹ (harmonized with Exod 23:19; 34:26), honoring the creational sanctity separating maternal nourishment from slaughter and rejecting pagan fertility magic—the scriptural foundation for rabbinic meat-and-dairy separation in kashrut. SWETE LXX OFFSET: Corresponds to LXX 14:20, which renders גְּדִי (‘young goat’) as ἄρνα (‘lamb,’ identical to LXX Exod 23:19; 34:26) and shifts ‘you may give it’ to passive δοθήσεται. Contains H3068 #4 of 11. VERIFIED DSS WITNESSES: Extant in BOTH 1QDeutᵃ (1Q4, 14:21–26) and 4QpaleoDeutʳ (4Q45, 14:21–22)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "DEU-14-P5",
+      "is_poetry": false,
+      "analytical": "Tithing you [sg.] shall surely tithe all [the] yield [produce] of your [sg.] seed that comes-forth [from] the field, year by year.",
+      "literary": "You shall faithfully tithe all the produce of your seed that the field yields year by year.",
+      "dynamic": "Be sure to set aside a tenth of all the harvest your fields produce year after year.",
+      "exegetical_note": "WLC paragraph start launching Deuteronomy’s tithe legislation (vv. 22–29), which complements the Levitical/Numbers tithe laws (Lev 27:30–33; Num 18:21–32—harmonized in Jewish halakhah as the annual ‘second tithe’ brought to Jerusalem in years 1, 2, 4, and 5, paired with the poor tithe in years 3 and 6 in vv. 28–29). Emphatic Piel infinitive absolute + finite yiqtol עַשֵּׂר תְּעַשֵּׂר (עָשַׂר H6237, ‘tithing you shall surely tithe,’ replicated by Swete LXX Δεκάτην ἀποδεκατώσεις at LXX 14:21) governs locked זֶרַע (H2233, ‘seed’) and distributive reduplication שָׁנָה שָׁנָה (‘year by year’). SWETE LXX OFFSET: Corresponds to LXX 14:21. Extant in BOTH 1QDeutᵃ (1Q4, 14:21–26) and 4QpaleoDeutʳ (4Q45, 14:21–22)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "DEU-14-P5",
+      "is_poetry": false,
+      "analytical": "And you [sg.] shall eat before YHWH your [sg.] God, in the place which he will choose to cause his name to dwell there, [the] tithe of your [sg.] grain, your [sg.] new-wine, and your [sg.] fresh-oil, and [the] firstlings of your [sg.] herd and your [sg.] flock, in order that you [sg.] may learn to fear [revere] YHWH your [sg.] God all the days.",
+      "literary": "Before Yahweh your God, at the place he will choose to make his name dwell, you shall eat the tithe of your grain, new wine, and fresh oil, along with the firstlings of your herd and flock, so that you may learn to revere Yahweh your God always.",
+      "dynamic": "You must eat the tenth of your grain, new wine, and olive oil, along with the firstborn of your herds and flocks, in the presence of Yahweh your God at the place he will choose to make his name dwell. In this way you will learn to revere Yahweh your God always.",
+      "exegetical_note": "OSHB OVERRIDES: Plural וּבְכֹרֹת (locked H1062, here ‘firstlings / firstborn animals,’ harmonized with Gen 4:4) prints ‘right of first-born’; both tokens of אֱלֹהֶיךָ (H430) print ‘rulers; judges.’ Unites Deuteronomy’s central sanctuary Name Theology (בַּמָּקוֹם אֲשֶׁר־יִבְחַר לְשַׁכֵּן שְׁמוֹ שָׁם, Piel locked שָׁכַן H7931 ‘to make his name dwell there,’ paralleling Akkadian šuma šakānu; contrast Samaritan Pentateuch past perfect בחר ‘has chosen’ pointing to Mount Gerizim) with joyful liturgical pedagogy: eating the annual Mediterranean triad (grain, new wine, fresh oil, cf. 7:13) and firstlings in sacred fellowship teaches Israel לְיִרְאָה אֶת־יְהוָה (‘to fear/revere Yahweh,’ locked יָרֵא H3372) כָּל־הַיָּמִים (‘all the days / always’). SWETE LXX OFFSET: Corresponds to LXX 14:22, which paraphrases לְשַׁכֵּן שְׁמוֹ as ἐπικληθῆναι τὸ ὄνομα αὐτοῦ (‘for his name to be called’) and inserts οἴσετε (‘you shall bring’) before the tithe list. Contains H3068 #5–6 of 11. Extant in 1QDeutᵃ (1Q4, 14:21–26)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "DEU-14-P5",
+      "is_poetry": false,
+      "analytical": "And if the way [distance] is too-great for you [sg.], so that you [sg.] are not able to carry it, because the place is too-far from you [sg.] which YHWH your [sg.] God will choose to put his name there, when YHWH your [sg.] God blesses you [sg.],",
+      "literary": "If the distance is too great for you to carry the tithe, because the place Yahweh your God will choose to set his name is too far away when Yahweh your God blesses you,",
+      "dynamic": "However, if the journey is too long for you and you cannot carry your tithe because the place Yahweh your God will choose to put his name is too far away—when Yahweh your God has richly blessed you—",
+      "exegetical_note": "Provides practical economic accommodation for worshipers living far from the single central sanctuary (parallel to the profane-slaughter distance clause of 12:21). Uses the alternate centralization verb לָשׂוּם שְׁמוֹ שָׁם (‘to put/place his name there,’ שׂוּם H7760, recurring at 12:5, 21; contrast SP past בחר ‘has chosen’). Closing temporal/causal clause כִּי יְבָרֶכְךָ יְהוָה אֱלֹהֶיךָ (locked בָּרַךְ H1288, ‘when/because Yahweh your God blesses you’) explains why the tithe produce becomes too abundant and heavy to transport in kind! SWETE LXX OFFSET: Corresponds to LXX 14:23, which harmonizes לָשׂוּם שְׁמוֹ to the same ἐπικληθῆναι τὸ ὄνομα αὐτοῦ used in v. 23. Contains H3068 #7–8 of 11 and 2× H430 (‘God’). Extant in 1QDeutᵃ (1Q4, 14:21–26)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "DEU-14-P5",
+      "is_poetry": false,
+      "analytical": "then you [sg.] shall give [exchange it] for the silver, and bind-up the silver in your [sg.] hand, and go to the place which YHWH your [sg.] God will choose [in it];",
+      "literary": "then you shall exchange it for silver, bind up the silver in your hand, and go to the place that Yahweh your God will choose;",
+      "dynamic": "then you may exchange the tithe for silver, tie up the silver securely in your hand, and travel to the place that Yahweh your God will choose.",
+      "exegetical_note": "Authorizes converting bulky agricultural produce into portable precious metal via the beth of price (beth pretii) in וְנָתַתָּה בַּכָּסֶף (‘give/exchange [it] for silver,’ כֶּסֶף H3701). Verb וְצַרְתָּ (צָרַר H6887, ‘bind up / tie securely’) reflects the pre-coinage ancient Near Eastern practice of wrapping weighed silver fragments (Hacksilber) in a tied cloth pouch carried in hand (cf. 2 Kgs 5:23; 12:11). Notice the idiomatic resumptive preposition בּוֹ (‘in it’) with verb בָּחַר (‘choose’). SWETE LXX OFFSET: Corresponds to LXX 14:24 (καὶ ἀποδώσῃ αὐτὰ ἀργυρίου, καὶ λήμψῃ τὸ ἀργύριον ἐν ταῖς χερσίν σου). Contains H3068 #9 of 11 and H430 (‘God’). Extant in 1QDeutᵃ (1Q4, 14:21–26)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "DEU-14-P5",
+      "is_poetry": false,
+      "analytical": "and you [sg.] shall give [spend] the silver for everything that your [sg.] soul [appetite] desires—for cattle, or for sheep, or for wine, or for strong-drink, or for anything that your [sg.] soul [appetite] asks of you [sg.]—and you [sg.] shall eat there before YHWH your [sg.] God and rejoice, you [sg.] and your [sg.] household.",
+      "literary": "there spend the silver on whatever your appetite desires—oxen or sheep, wine or strong drink, or anything your appetite asks of you—and eat before Yahweh your God and rejoice, you and your household.",
+      "dynamic": "There you may use the silver to buy whatever you desire—cattle, sheep, wine, or fermented drink, or anything else your appetite craves—and eat it there in the presence of Yahweh your God and celebrate, you and your household.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: וּבֵיתֶךָ (‘and your household,’ בַּיִת H1004a) prints erroneous homograph gloss ‘between’; also override ‘rulers; judges’ on אֱלֹהֶיךָ (H430). Celebrates sacred feasting before Yahweh with strikingly joyful freedom: locked נֶפֶשׁ (H5315, twice here: ‘soul / appetite / desire’) paired with Piel אָוָה (H183, ‘desire’) and שָׁאַל (H7592, ‘ask/crave’) authorizes purchasing cattle (בָּקָר), flock animals (צֹאן), wine (יַיִן H3196), and fermented grain/date beer (שֵׁכָר H7941, ‘strong drink / fermented drink’) to eat and rejoice (שָׂמַח H8055) as an entire household. MAJOR SWETE LXX OFFSET & CODEX B MINUS: Corresponds to LXX 14:25, where Codex Vaticanus B completely OMITS the entire itemized list ‘for cattle, or sheep, or wine, or strong drink, or anything your appetite asks’ (reading only ‘give silver for whatever your soul desires’) and reads ὁ υἱός σου (‘your son’) for בֵיתֶךָ (‘your household’). Contains H3068 #10 of 11. Extant in BOTH 1QDeutᵃ (1Q4, ending its ch. 14 segment at 14:26) and 4QpaleoDeutʳ (4Q45, resuming 14:26–29)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "DEU-14-P5",
+      "is_poetry": false,
+      "analytical": "And the Levite who [is] in your [sg.] gates—you [sg.] shall not forsake [neglect] him, because he has no [there is not to him] portion or inheritance with you [sg.].",
+      "literary": "And you shall not neglect the Levite who is within your gates, for he has no portion or inheritance with you.",
+      "dynamic": "And do not neglect the Levites living in your towns, because they have no land allotment or inheritance of their own among you.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES & PAUSAL MIS-TAG: (1) Qal yiqtol תַעַזְבֶנּוּ belongs to עָזַב I (H5800a, ‘forsake / neglect,’ cf. 12:19), NOT automated homograph H5800b gloss ‘restore; repair’! (2) חֵלֶק (H2506a, ‘portion / share,’ paired with locked נַחֲלָה H5159 ‘inheritance,’ echoing 10:9; 12:12; Num 18:20) prints erroneous homograph H2506b gloss ‘smoothness; seductiveness’! (3) MORPHOLOGY NOTE: Token #11 עִמָּךְ (‘with you’) is a standard 2ms pausal form automatedly mis-tagged Sp2fs in OSHB; it addresses corporate masculine Israel. Locked לֵוִי (H3881, ‘Levite’) and Deuteronomic idiom בִּשְׁעָרֶיךָ (‘within your gates,’ i.e., in your local towns). SWETE LXX OFFSET: Corresponds to LXX 14:26, which omits the negative command לֹא תַעַזְבֶנּוּ (‘you shall not neglect him’) and syntax-links ‘and the Levite’ directly onto the rejoicing household of LXX 14:25! Extant in 4QpaleoDeutʳ (4Q45, 14:26–29)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "DEU-14-P6",
+      "is_poetry": false,
+      "analytical": "At [the] end of three years you [sg.] shall bring-out all [the] tithe of your [sg.] yield in that year and deposit [lay-up] [it] in your [sg.] gates.",
+      "literary": "At the close of every three years, bring out the entire tithe of that year’s yield and store it within your gates.",
+      "dynamic": "At the end of every third year, bring out the full tenth of that year’s harvest and store it in your towns.",
+      "exegetical_note": "WLC paragraph start instituting the triennial charity tithe (vv. 28–29; cf. 26:12–15, where the third year is titled שְׁנַת הַמַּעֲשֵׂר ‘the year of tithing’—stored locally in every town rather than carried to the central sanctuary). Hiphil weqatal וְהִנַּחְתָּ (נוּחַ / יָנַח H3240, ‘deposit / lay up / store,’ overriding Qal OSHB gloss ‘rest; be quiet’) mandates local communal provisioning. PENTATEUCHAL QERE PERPETUUM: Token #10 הַהִוא (‘that [year]’) is written consonantal ההוא and pointed הַהִוא for 3fs agreeing with feminine שָׁנָה. SWETE LXX OFFSET: Corresponds to LXX 14:27 (μετὰ τρία ἔτη ἐξοίσεις πᾶν τὸ ἐπιδέκατον τῶν γενημάτων σου). Extant in 4QpaleoDeutʳ (4Q45, 14:26–29)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "DEU-14-P6",
+      "is_poetry": false,
+      "analytical": "And the Levite—because he has no portion or inheritance with you [sg.]—and the sojourner [resident-alien], and the fatherless [orphan], and the widow who [are] in your [sg.] gates shall come, and they shall eat and be satisfied, in order that YHWH your [sg.] God may bless you [sg.] in every work of your [sg.] hand which you [sg.] do.",
+      "literary": "Then the Levite—having no portion or inheritance with you—along with the resident alien, the fatherless, and the widow within your gates shall come, eat, and be satisfied, so that Yahweh your God may bless you in every work your hands undertake.",
+      "dynamic": "Then the Levites—since they have no land allotment or inheritance of their own among you—along with the resident aliens, the orphans, and the widows living in your towns may come and eat until they are full. In this way Yahweh your God will bless you in all the work that you do.",
+      "exegetical_note": "OSHB OVERRIDES & PAUSAL MIS-TAG: חֵלֶק (H2506a, ‘portion / share’) prints ‘smoothness; seductiveness,’ אֱלֹהֶיךָ (H430, ‘your God’) prints ‘rulers; judges,’ and Token #8 עִמָּךְ (‘with you’) is a standard 2ms pausal form mis-tagged Sp2fs in OSHB. Establishes Israel’s decentralized social safety net for four landless vulnerable groups: the Levite (לֵוִי H3881), resident alien (גֵּר H1616), fatherless/orphan (יָתוֹם H3490), and widow (אַלְמָנָה H490)—explicitly linking covenant generosity to Yahweh’s continuing economic blessing (לְמַעַן יְבָרֶכְךָ יְהוָה אֱלֹהֶיךָ, locked בָּרַךְ H1288). SWETE LXX OFFSET TERMINUS: Because Codex Vaticanus B omitted MT 14:14 (raven), Swete LXX aligns this final verse at LXX 14:28 (καὶ ἐλεύσεται ὁ Λευείτης ... καὶ ὁ προσήλυτος καὶ ὁ ὀρφανὸς καὶ ἡ χήρα ...), leaving MT 14:29 without a matching numbered LXX verse before 1:1 alignment resumes cleanly at 15:1. Contains H3068 #11 of 11. Extant in 4QpaleoDeutʳ (4Q45, 14:26–29)."
+    }
+  ]
+}

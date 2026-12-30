@@ -1,0 +1,287 @@
+{
+  "book_code": "1KI",
+  "book_name": "1 Kings",
+  "chapter": 9,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1KI-09-P1",
+      "title": "Yahweh’s Second Appearance to Solomon",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "1KI-09-P2",
+      "title": "Solomon’s Cession of Twenty Cities to Hiram",
+      "start_verse": 10,
+      "end_verse": 14
+    },
+    {
+      "id": "1KI-09-P3",
+      "title": "Solomon’s Forced Labor and Building Projects",
+      "start_verse": 15,
+      "end_verse": 25
+    },
+    {
+      "id": "1KI-09-P4",
+      "title": "Solomon’s Fleet at Ezion-geber",
+      "start_verse": 26,
+      "end_verse": 28
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1KI-09-P1",
+      "is_poetry": false,
+      "analytical": "And it came to pass, when Solomon had finished building [the] house of YHWH and [the] house of the king and all [the] desire of Solomon which he delighted to do,",
+      "literary": "When Solomon had finished building the house of Yahweh and the king’s house and all that he desired to accomplish,",
+      "dynamic": "When Solomon finished building the temple of Yahweh, the royal palace, and everything else he had set his heart on constructing,",
+      "exegetical_note": "WLC paragraph start (1st of 5 in ch. 9: vv. 1, 2, 10, 14, 23). CHAPTER 9 WITNESS & STRUCTURAL SUMMARY: 28 prose verses, 472 WLC tokens, 10× H3068 (יְהוָה at vv. 1, 2, 3, 8, 9×2, 10, 15, 25×2), 0× H3069, and 2 Masoretic Ketiv/Qere pairs (vv. 9, 18). No Qumran biblical manuscript preserves any portion of ch. 9. SWETE LXX RELOCATION NOTE: Swete 3 Kgs aligns closely with MT across 9:1–14 and 9:26–28, while relocating the bulk of 9:15–22 into 3 Kgs 10:23–25 (and placing 9:24a at the close of 3 Kgs 9:9; see notes at vv. 9 and 15–25). כָּל־חֵשֶׁק שְׁלֹמֹה אֲשֶׁר חָפֵץ (‘all the desire of Solomon which he delighted [to do],’ H2837 + H2654; Swete LXX πᾶσαν τὴν πραγματείαν, ‘all the undertaking’) summarizes his twenty-year building program (cf. v. 10)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1KI-09-P1",
+      "is_poetry": false,
+      "analytical": "that YHWH appeared to Solomon a second-time, just as he had appeared to him at Gibeon.",
+      "literary": "Yahweh appeared to Solomon a second time, as he had appeared to him at Gibeon.",
+      "dynamic": "Yahweh appeared to Solomon a second time, just as he had previously appeared to him at Gibeon.",
+      "exegetical_note": "WLC paragraph start (2nd of 5 in ch. 9). Syntactically completes the temporal clause opened in v. 1 (וַיְהִי כְּכַלּוֹת ... וַיֵּרָא). Explicitly links this dream-theophany (cf. 2 Chr 7:12 ‘by night’) to Solomon’s inaugural dream at Gibeon (1 Kgs 3:5), forming a structural frame around the golden era of his reign (chs. 3–10) before his later apostasy (11:9)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1KI-09-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said to him, “I have heard your prayer and your supplication which you have made before me; I have consecrated this house which you have built, to put my name there forever, and my eyes and my heart shall be there all the days.",
+      "literary": "And Yahweh said to him, “I have heard your prayer and the supplication you have offered before me; I have consecrated this house which you built, setting my name there forever, and my eyes and my heart shall abide there through all the days.",
+      "dynamic": "Yahweh said to him, “I have heard the prayer and plea you offered before me. I have consecrated this temple you built by placing my name there forever, and my eyes and my heart will always watch over it.",
+      "exegetical_note": "Direct divine answer to Solomon’s dedication prayer (8:28–29, 52): Yahweh takes up Solomon’s own terms (תְּפִלָּה, תְּחִנָּה, לָשׂוּם־שְׁמִי שָׁם) and seals the sanctuary with Hiphil הִקְדַּשְׁתִּי (‘I have consecrated / set apart as holy,’ קָדַשׁ H6942). Vivid covenant anthropomorphism עֵינַי וְלִבִּי (‘my eyes and my heart’) pledges attentive watchfulness and loyal affection. Swete LXX inserts πεποίηκά σοι κατὰ πᾶσαν τὴν προσευχήν σου (‘I have done for you according to all your prayer’) before ‘I have consecrated.’"
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1KI-09-P1",
+      "is_poetry": false,
+      "analytical": "And as for you—if you walk before me just as David your father walked, in integrity of heart and in uprightness, to do according to all that I have commanded you, [and] my statutes and my ordinances you keep,",
+      "literary": "And as for you, if you walk before me as David your father walked, with wholeness of heart and uprightness, doing all that I have commanded you and keeping my statutes and my ordinances,",
+      "dynamic": "As for you, if you walk faithfully before me as your father David did—with an undivided, upright heart—doing everything I have commanded you and obeying my statutes and ordinances,",
+      "exegetical_note": "Emphatic fronted pronoun וְאַתָּה (‘And as for you’) initiates the conditional covenant charge (vv. 4–5). בְּתָם־לֵבָב וּבְיֹשֶׁר (‘in integrity/wholeness of heart and in uprightness,’ תֹּם H8537 + יֹשֶׁר H3476; Swete LXX ἐν ὁσιότητι καρδίας καὶ ἐν εὐθύτητι) echoes 3:6 and 8:61. Note Swete reads 3ms αὐτῷ (‘commanded him [David]’) against MT 2ms צִוִּיתִיךָ (‘commanded you’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1KI-09-P1",
+      "is_poetry": false,
+      "analytical": "then I will establish [the] throne of your kingdom over Israel forever, just as I spoke concerning David your father, saying, ‘There shall not be cut off for you a man from upon [the] throne of Israel.’",
+      "literary": "then I will establish the throne of your kingdom over Israel forever, as I spoke concerning your father David, saying, ‘Never shall a man of yours be cut off from the throne of Israel.’",
+      "dynamic": "then I will establish your royal throne over Israel forever, just as I promised your father David when I said, ‘You will never lack a descendant on the throne of Israel.’",
+      "exegetical_note": "Reaffirms the Davidic covenant promise cited by David (2:4) and Solomon (8:25): Hiphil וַהֲקִמֹתִי (‘I will establish,’ קוּם H6965) paired with Niphal לֹא־יִכָּרֵת (‘shall not be cut off,’ כָּרַת H3772, starkly reversed into Hiphil וְהִכְרַתִּי ‘I will cut off’ in v. 7!). Swete LXX renders מֵעַל כִּסֵּא יִשְׂרָאֵל as ἡγούμενος ἐν Ἰσραήλ (‘a ruler in Israel’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1KI-09-P1",
+      "is_poetry": false,
+      "analytical": "If turning, you indeed turn back—you and your sons—from after me, and do not keep my commandments [and] my statutes which I have set before you, and you go and serve other gods and bow down to them,",
+      "literary": "But if you truly turn away from following me—you or your children—and do not keep my commandments and my statutes that I have set before you, but go and serve other gods and worship them,",
+      "dynamic": "However, if you or your descendants ever turn away from following me, fail to keep the commands and statutes I have placed before you, and go off to serve and worship other gods,",
+      "exegetical_note": "Stark covenant warning pivoting from 2ms Solomon (vv. 4–5) to 2mp ‘you and your sons’ (אַתֶּם וּבְנֵיכֶם), underscored by emphatic Qal infinitive absolute + imperfect with paragogic nun אִם־שׁוֹב תְּשֻׁבוּן (‘if turning, you indeed turn back’). מִצְוֺתַי חֻקֹּתַי (‘my commandments, my statutes,’ asyndetic; H4687 + H2708). Swete LXX explicitly inserts Μωυσῆς (‘which Moses gave before you’) against MT’s first-person נָתַתִּי (‘which I have set before you’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1KI-09-P1",
+      "is_poetry": false,
+      "analytical": "then I will cut off Israel from upon [the] face of the ground which I gave to them, and the house which I have consecrated for my name I will cast away from before my face; and Israel shall become a proverb and a taunt among all the peoples.",
+      "literary": "then I will cut off Israel from the face of the land I gave them, and the house I consecrated for my name I will cast away from my presence; and Israel shall become a proverb and a sharp taunt among all the peoples.",
+      "dynamic": "then I will uproot Israel from the land I gave them, and I will reject this temple that I consecrated for my name. Israel will become an object of scorn and ridicule among all the nations.",
+      "exegetical_note": "Deliberate verbal reversal of v. 5 (לֹא־יִכָּרֵת) and v. 3 (הִקְדַּשְׁתִּי): even the consecrated Temple offers no automatic immunity against idolatry (anticipating Jer 7:4–14 and the 586 BCE destruction in 2 Kgs 25). לְמָשָׁל וְלִשְׁנִינָה (‘a proverb/byword and a sharp taunt,’ H4912 + H8148) directly quotes Deut 28:37 (Swete LXX εἰς ἀφανισμὸν καὶ εἰς λάλημα, ‘for desolation and for talk’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1KI-09-P1",
+      "is_poetry": false,
+      "analytical": "And this house shall be exalted—[yet] everyone passing by it shall be appalled and shall hiss, and they shall say, ‘On account of what has YHWH done thus to this land and to this house?’",
+      "literary": "And though this house now stands exalted, every passerby will stare aghast and hiss, asking, ‘Why has Yahweh done this to this land and this house?’",
+      "dynamic": "And though this temple now stands in high renown, everyone who passes by will recoil in shock and hiss in dismay, asking, ‘Why has Yahweh done something like this to this land and to this temple?’",
+      "exegetical_note": "FAMOUS TEXTUAL CRUX: MT reads וְהַבַּיִת הַזֶּה יִהְיֶה עֶלְיוֹן (‘and this house shall be high/exalted,’ H5945, supported verbatim by Swete LXX ὁ οἶκος οὗτος ἔσται ὁ ὑψηλός). Parallel 2 Chr 7:21 clarifies the concessive sense with אֲשֶׁר הָיָה עֶלְיוֹן (‘which was exalted’), while Syriac Peshitta, Old Latin, and Targum read or interpret לְעִיִּין (‘a heap of ruins,’ cf. Mic 3:12). Primary tiers preserve MT עֶלְיוֹן with concessive syntax. The passersby’s question echoes Deut 29:23–27 [EV 29:24–28]; שָׁרַק (‘hiss/whistle’ in shocked derision, H8319; cf. Jer 19:8)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1KI-09-P1",
+      "is_poetry": false,
+      "analytical": "And they shall say, ‘Because they forsook YHWH their God who brought out their fathers from [the] land of Egypt, and laid hold on other gods and bowed down to them and served them; therefore YHWH has brought upon them all this evil.’”",
+      "literary": "Then they will say, ‘Because they abandoned Yahweh their God who brought their fathers out of the land of Egypt, and took hold of other gods, bowing down to them and serving them. Therefore Yahweh has brought all this disaster upon them.’”",
+      "dynamic": "And people will answer, ‘Because they abandoned Yahweh their God, who brought their ancestors out of Egypt, and clung to other gods, bowing down to them and serving them—that is why Yahweh has brought all this calamity on them.’”",
+      "exegetical_note": "MASORETIC KETIV/QERE: Ketiv וישתחו (defective 3mp without final waw or sg. ‘and he bowed down’) vs. Qere וַיִּשְׁתַּחֲווּ (3mp ‘and they bowed down,’ matching surrounding plural verbs and Swete LXX προσεκύνησαν); primary tiers follow Qere. Both occurrences of יְהוָה (H3068) are preserved across all three tiers (Swete LXX omits the second Κύριος and expands ‘Egypt’ with ἐξ οἴκου δουλείας, ‘out of the house of bondage’). SWETE LXX RELOCATION: immediately at the close of 9:9, Swete inserts MT 9:24a (‘Then Solomon brought up Pharaoh’s daughter from the City of David to his house which he built for himself in those days’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1KI-09-P2",
+      "is_poetry": false,
+      "analytical": "And it came to pass at [the] end of twenty years, in which Solomon had built the two houses—[the] house of YHWH and [the] house of the king—",
+      "literary": "At the end of twenty years, in which Solomon had built the two houses, the house of Yahweh and the king’s house,",
+      "dynamic": "At the end of the twenty years it took Solomon to build those two great buildings—the temple of Yahweh and the royal palace—",
+      "exegetical_note": "WLC paragraph start (3rd of 5 in ch. 9). Twenty years equals seven years for the Temple (6:38) plus thirteen years for the royal palace complex (7:1). Opens a single complex sentence completed in v. 11b (אָז יִתֵּן)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1KI-09-P2",
+      "is_poetry": false,
+      "analytical": "Hiram king of Tyre had supplied Solomon with timber of cedars and with timber of cypresses and with gold, according to all his desire—then King Solomon gave to Hiram twenty cities in [the] land of Galilee.",
+      "literary": "since Hiram king of Tyre had supplied Solomon with cedar and cypress timber and gold, as much as he desired, King Solomon gave to Hiram twenty cities in the land of Galilee.",
+      "dynamic": "because King Hiram of Tyre had supplied Solomon with all the cedar timber, cypress wood, and gold he wanted, King Solomon gave Hiram twenty towns in the region of Galilee.",
+      "exegetical_note": "Distinctive Piel usage of נָשָׂא (נִשָּׂא, H5375, ‘supplied / furnished / supported,’ cf. Ezra 1:4; Swete LXX ἀντελάβετο, ‘assisted’). אָז יִתֵּן (‘then he gave,’ prefix conjugation after אָז with past narrative force, cf. 8:1). אֶרֶץ הַגָּלִיל (‘the land of Galilee,’ lit. ‘the circuit/district,’ H1551, cf. Josh 20:7): ceding twenty border towns in northwestern Galilee settled Solomon’s debt to Tyre (parallel 2 Chr 8:2 records Hiram later giving towns back to Solomon)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1KI-09-P2",
+      "is_poetry": false,
+      "analytical": "And Hiram went out from Tyre to see the cities which Solomon had given him, and they were not right in his eyes.",
+      "literary": "When Hiram came from Tyre to see the cities that Solomon had given him, they did not please him.",
+      "dynamic": "Hiram traveled out from Tyre to inspect the towns Solomon had given him, and he was not pleased with them.",
+      "exegetical_note": "Idiom וְלֹא יָשְׁרוּ בְּעֵינָיו (‘and they were not straight/right in his eyes,’ יָשַׁר H3474; Swete LXX οὐκ ἤρεσεν αὐτῷ, ‘it did not please him’): the rocky inland Galilean hill towns held little commercial value to the maritime Phoenician king compared with Tyre’s massive shipments of cedar and gold."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1KI-09-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “What [are] these cities which you have given me, my brother?” And he called them [the] land of Cabul until this day.",
+      "literary": "So he said, “What kind of cities are these that you have given me, my brother?” So he called them the land of Cabul to this day.",
+      "dynamic": "He asked, “What kind of towns are these that you have given me, my brother?” So he named that district the Land of Cabul, the name it still bears today.",
+      "exegetical_note": "Treaty diplomacy term אָחִי (‘my brother,’ H251) addresses Solomon as an equal royal peer even while voicing sharp disappointment. אֶרֶץ כָּבוּל (‘Land of Cabul,’ H3521, a real border site of Asher in Josh 19:27): the narrator plays on its sound as popular etymology—either Hebrew kĕ-bal (‘as good as nothing / worthless’) or Phoenician ‘unpleasing’ (Josephus, Antiquities 8.142). Swete LXX renders Ὅριον (‘Boundary/Border,’ perhaps reading גְּבוּל ‘border’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1KI-09-P2",
+      "is_poetry": false,
+      "analytical": "And Hiram had sent to the king a hundred and twenty talents of gold.",
+      "literary": "Now Hiram had sent to the king one hundred and twenty talents of gold.",
+      "dynamic": "Hiram had sent the king one hundred twenty talents of gold.",
+      "exegetical_note": "WLC paragraph start (4th of 5 in ch. 9). Pluperfect contextual force (explaining why Hiram felt shortchanged by the twenty Galilean towns in vv. 11–13): 120 talents (כִּכָּר H3603, ~34 kg per talent) amounted to roughly 4 metric tons (over 9,000 pounds) of gold—the exact same sum brought later by the Queen of Sheba (10:10)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1KI-09-P3",
+      "is_poetry": false,
+      "analytical": "And this [is the] account of the forced-labor which King Solomon raised to build [the] house of YHWH and his own house and the Millo and [the] wall of Jerusalem and Hazor and Megiddo and Gezer.",
+      "literary": "Now this is the record of the forced labor that King Solomon levied to construct the house of Yahweh, his own palace, the Millo, the wall of Jerusalem, and Hazor, Megiddo, and Gezer.",
+      "dynamic": "Here is the record of the forced labor that King Solomon conscripted to build the temple of Yahweh, his own palace, the Millo, the wall of Jerusalem, and the fortified cities of Hazor, Megiddo, and Gezer.",
+      "exegetical_note": "SWETE LXX RELOCATION BLOCK (vv. 15–25): MT 9:15–25 are NOT absent from Greek; Swete 3 Kgs relocates 9:15 and 9:17–22 into 3 Kgs 10:23–25 (where 10:23 reads ‘Assour, Madian [for Megiddo], Gazer, Upper Baithoram, and Iethermath’), places 9:24a at 9:9, and incorporates parallels to 9:16 and 9:25 in its Miscellanies. דְבַר־הַמַּס (‘account of the forced labor / corvée,’ H4522). הַמִּלּוֹא (‘the Millo,’ lit. ‘filling/terracing,’ H4407; Swete 10:23 τὴν ἄκραν ‘the citadel’) refers to the stepped retaining fill on Jerusalem’s eastern ridge (cf. 2 Sam 5:9; 1 Kgs 11:27). Hazor, Megiddo, and Gezer form the famous triad of strategic Iron Age gateway fortresses."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1KI-09-P3",
+      "is_poetry": false,
+      "analytical": "Pharaoh king of Egypt had gone up and captured Gezer and burned it with fire, and the Canaanites dwelling in the city he had killed, and he gave it [as] a dowry to his daughter, wife of Solomon.",
+      "literary": "Pharaoh king of Egypt had gone up and captured Gezer and burned it with fire, and had killed the Canaanites who lived in the city, and had given it as a dowry to his daughter, Solomon’s wife;",
+      "dynamic": "Earlier, Pharaoh king of Egypt had marched up, captured Gezer, burned it down, killed its Canaanite inhabitants, and presented the city as a wedding gift to his daughter, Solomon’s wife.",
+      "exegetical_note": "Historical parenthetical explaining how Gezer—still Canaanite in Josh 16:10 and Judg 1:29—passed into Solomon’s possession: Pharaoh (widely identified chronologically with Siamun of Egypt’s Twenty-first Dynasty) conquered the Philistine-Canaanite stronghold and transferred it as שִׁלֻּחִים (‘parting gift / bridal dowry,’ H7964, cf. Mic 1:14) to his daughter (3:1). In Swete 3 Kgs, this Gezer notice appears outside ch. 9 within its Solomon miscellany rather than inside 10:23–25."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1KI-09-P3",
+      "is_poetry": false,
+      "analytical": "and Solomon built Gezer and Lower Beth-horon,",
+      "literary": "so Solomon rebuilt Gezer and Lower Beth-horon,",
+      "dynamic": "Solomon then rebuilt Gezer, along with Lower Beth-horon,",
+      "exegetical_note": "וַיִּבֶן (‘built/rebuilt/fortified,’ בָּנָה H1129). Lower Beth-horon (בֵּית חֹרֹן תַּחְתּוֹן) guarded the vital western ascent from the coastal plain toward Jerusalem (Josh 10:10–11). In Swete’s relocated 3 Kgs 10:23, the Greek specifies τὴν Βαιθωρὰμ τὴν ἀνωτέρω (‘Upper Beth-horon’); parallel 2 Chr 8:5 names both Upper and Lower Beth-horon."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1KI-09-P3",
+      "is_poetry": false,
+      "analytical": "and Baalath and Tadmor in the wilderness, in the land,",
+      "literary": "along with Baalath and Tadmor in the wilderness, within the land,",
+      "dynamic": "Baalath, and Tadmor in the wilderness within the land,",
+      "exegetical_note": "MASORETIC KETIV/QERE (MAJOR GEOGRAPHIC CRUX): Ketiv תמר (‘Tamar,’ an oasis fortress in the Judean Negev wilderness, cf. Ezek 47:19; 48:28, fitting the closing geographic apposition בַּמִּדְבָּר בָּאָרֶץ, ‘in the wilderness, in the land [of Judah/Israel]’) vs. Qere תַּדְמֹר (‘Tadmor,’ i.e., Palmyra in the Syrian desert, harmonized with 2 Chr 8:4 ‘Tadmor in the wilderness’); primary tiers strictly follow Masoretic Qere (‘Tadmor’). Relocated Swete 3 Kgs 10:23 reads τὴν Ἰεθερμάθ (reflecting a conflated/corrupted form of Tamar/Tadmor). Baalath lay in Danite territory near Gezer and Beth-horon (Josh 19:44)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1KI-09-P3",
+      "is_poetry": false,
+      "analytical": "and all the store-cities which belonged to Solomon, and the cities for the chariots, and the cities for the horsemen, and [the] desire of Solomon which he desired to build in Jerusalem and in Lebanon and in all [the] land of his dominion.",
+      "literary": "and all the store cities that Solomon had, and the cities for his chariots, and the cities for his horsemen, and whatever Solomon desired to build in Jerusalem, in Lebanon, and in all the land of his dominion.",
+      "dynamic": "as well as all of Solomon’s supply cities, his chariot cities, his cavalry centers, and whatever else he wanted to build in Jerusalem, in Lebanon, and throughout his entire realm.",
+      "exegetical_note": "עָרֵי הַמִּסְכְּנוֹת (‘store-cities / supply depots,’ H4543, echoing Exod 1:11). Cognate noun-verb construction חֵשֶׁק שְׁלֹמֹה אֲשֶׁר חָשַׁק (‘the desire of Solomon which he desired,’ H2837 + H2836, cf. v. 1). Relocated in Swete 3 Kgs 10:23b–24a (omitting Lebanon and reading ἐν πάσῃ τῇ γῇ, ‘in all the land’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1KI-09-P3",
+      "is_poetry": false,
+      "analytical": "All the people who were left from the Amorites, the Hittites, the Perizzites, the Hivites, and the Jebusites, who [were] not of [the] sons of Israel—",
+      "literary": "All the people who were left of the Amorites, the Hittites, the Perizzites, the Hivites, and the Jebusites, who were not of the people of Israel—",
+      "dynamic": "There remained non-Israelite populations from the Amorites, Hittites, Perizzites, Hivites, and Jebusites—",
+      "exegetical_note": "Lists five pre-Israelite Canaanite peoples (cf. Josh 9:1; 11:3; Deut 7:1). In relocated Swete 3 Kgs 10:24, the Greek expands MT’s five peoples to the full canonical seven by adding the Canaanite (Χαναναίου) and the Girgashite (Γεργεσαίου). Pendens subject completed by v. 21."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1KI-09-P3",
+      "is_poetry": false,
+      "analytical": "their sons who were left after them in the land, whom [the] sons of Israel had not been able to devote-to-destruction—Solomon raised them up to forced-labor of a slave until this day.",
+      "literary": "their descendants who were left after them in the land, whom the sons of Israel were unable to devote to destruction—these Solomon conscripted for forced slave labor, and so they are to this day.",
+      "dynamic": "their descendants who were still living in the land, whom the Israelites had been unable to destroy completely—and Solomon drafted them into permanent forced labor, as remains the case to this day.",
+      "exegetical_note": "לְהַחֲרִימָם (‘to devote them to destruction,’ Hiphil חָרַם H2763, the sacred ban of Deut 7:2; 20:17; Josh 11:11–12). לְמַס־עֹבֵד (‘to forced labor of a slave / permanent serfdom,’ H4522 + H5647, cf. Gen 49:15; Josh 16:10; relocated Swete 3 Kgs 10:24 εἰς φόρον, ‘for tribute/forced service’). Closing pre-exilic editorial notice עַד הַיּוֹם הַזֶּה (‘until this day’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1KI-09-P3",
+      "is_poetry": false,
+      "analytical": "But of [the] sons of Israel Solomon did not make a slave, for they [were] the men of war, and his servants, and his commanders, and his officers, and [the] commanders of his chariots and his horsemen.",
+      "literary": "But of the sons of Israel Solomon made no slaves; they were the warriors, his officials, his commanders, his captains, and the commanders of his chariots and his horsemen.",
+      "dynamic": "Solomon did not reduce any Israelites to forced slavery; instead, they served as his fighting men, court officials, officers, royal captains, and commanders of his chariot forces and horsemen.",
+      "exegetical_note": "Distinguishes permanent slave-labor (עָבֶד, imposed on Canaanite remnants in v. 21, in line with Lev 25:39–46) from the rotational one-month-in-three timber levy earlier imposed on Israelites (5:27–28 [EV 5:13–14]; though cf. 11:28; 12:4 showing Israelite resentment nonetheless!). שָׁלִשָׁיו (‘his captains / chariot-adjutants / elite officers,’ H7991, originally the third warrior in a chariot crew). Relocated in Swete 3 Kgs 10:25."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1KI-09-P3",
+      "is_poetry": false,
+      "analytical": "These [were the] commanders of the deputies who [were] over the work for Solomon: five hundred and fifty, those having-dominion over the people doing the work.",
+      "literary": "These were the chief officers over Solomon’s work—five hundred and fifty who directed the people carrying out the labor.",
+      "dynamic": "There were five hundred fifty chief supervisors in charge of Solomon’s construction projects, overseeing the people who performed the labor.",
+      "exegetical_note": "WLC paragraph start (5th of 5 in ch. 9). שָׂרֵי הַנִּצָּבִים (‘commanders of the deputies / chief supervisors,’ H8269 + Niphal ptc. נָצַב H5324); participle הָרֹדִים (‘having dominion / supervising,’ רָדָה H7287). MT’s 550 chief supervisors compare with 3,300 lower-tier overseers in 5:30 [EV 5:16] (sum 3,850, matching the exact total of 3,600 + 250 in 2 Chr 2:18 and 8:10). Not included in Swete’s relocated block at 10:23–25 (compare 3 Kgs 2:35h)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1KI-09-P3",
+      "is_poetry": false,
+      "analytical": "However, Pharaoh’s daughter went up from [the] City of David to her house which he had built for her; then he built the Millo.",
+      "literary": "But Pharaoh’s daughter went up from the City of David to her own house that Solomon had built for her; then he built the Millo.",
+      "dynamic": "As soon as Pharaoh’s daughter moved up from the City of David to the private palace Solomon had built for her, he proceeded to build the Millo.",
+      "exegetical_note": "Restrictive/temporal particle אַךְ (‘however / as soon as,’ H389). Marks the completion of the palace promised for Pharaoh’s daughter in 3:1 and described in 7:8 (2 Chr 8:11 adds a cultic rationale that she should not dwell near the ark in David’s house). As noted at v. 9, Swete 3 Kgs relocates v. 24a directly to the end of 9:9."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1KI-09-P3",
+      "is_poetry": false,
+      "analytical": "And three times in the year Solomon offered-up burnt-offerings and peace-offerings upon the altar which he had built to YHWH, and burning-incense with it which [was] before YHWH; so he completed the house.",
+      "literary": "Three times each year Solomon offered burnt offerings and peace offerings upon the altar he had built to Yahweh, burning fragrant smoke upon the altar before Yahweh; thus he completed the house.",
+      "dynamic": "Three times each year Solomon presented burnt offerings and fellowship offerings on the altar he had built for Yahweh, burning incense before Yahweh as well. In this way he brought the temple work to completion.",
+      "exegetical_note": "Three annual pilgrim festivals required by Torah (Exod 23:14–17; Deut 16:16: Unleavened Bread, Weeks, and Booths). Frequentative weqatal וְהֶעֱלָה (‘used to offer up’) followed by Hiphil infinitive absolute וְהַקְטֵיר (‘and burning incense / sending up sacrificial smoke,’ קָטַר H6999) functioning as finite continuation; the compact clause אִתּוֹ אֲשֶׁר לִפְנֵי יְהוָה refers to the altar standing before Yahweh. Closing Piel וְשִׁלַּם אֶת־הַבָּיִת (‘so he completed/finished the house,’ שָׁלֵם H7999) seals the Temple establishment. Both occurrences of יְהוָה (H3068) are preserved across all three tiers."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1KI-09-P4",
+      "is_poetry": false,
+      "analytical": "And a fleet King Solomon made at Ezion-geber, which [is] near Eloth on [the] shore of [the] Sea of Reeds, in [the] land of Edom.",
+      "literary": "King Solomon built a fleet of ships at Ezion-geber, which is near Eloth on the shore of the Red Sea, in the land of Edom.",
+      "dynamic": "King Solomon also constructed a fleet of ships at Ezion-geber, near Eloth on the shore of the Red Sea in the territory of Edom.",
+      "exegetical_note": "Collective noun אֳנִי (‘fleet of ships,’ H590; Swete LXX renders singular ναῦν, ‘a ship,’ contrasting plural אֳנִיּוֹת in v. 27). Ezion-geber and Eloth (Elath) stood at the northern head of the Gulf of Aqaba, Israel’s Red Sea maritime outlet gained through David’s subjugation of Edom (2 Sam 8:14). יַם־סוּף (‘Sea of Reeds / Red Sea,’ H3220 + H5488): fascinatingly, Swete LXX reads τῆς ἐσχάτης θαλάσσης (‘the farthest sea’), vocalizing סוֹף (‘end’) instead of סוּף (‘reeds’)!"
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1KI-09-P4",
+      "is_poetry": false,
+      "analytical": "And Hiram sent in the fleet his servants—men of ships, knowing the sea—with [the] servants of Solomon.",
+      "literary": "And Hiram sent with the fleet his servants—skilled shipmen who knew the sea—together with the servants of Solomon.",
+      "dynamic": "Hiram supplied the fleet with experienced sailors from among his own men—mariners who knew the sea—to sail alongside Solomon’s crew.",
+      "exegetical_note": "Joint Israelite-Phoenician maritime venture: landlocked Israel supplied the Edomite port access, while Tyre contributed אַנְשֵׁי אֳנִיּוֹת יֹדְעֵי הַיָּם (‘men of ships, knowing the sea,’ i.e., expert navigators). Swete LXX expands slightly with ἄνδρας ναυτικοὺς ἐλαύνειν εἰδότας θάλασσαν (‘seafaring men skilled in rowing/sailing the sea’)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1KI-09-P4",
+      "is_poetry": false,
+      "analytical": "And they came to Ophir and took from there gold, four hundred and twenty talents, and they brought [it] to King Solomon.",
+      "literary": "They sailed to Ophir, took from there four hundred and twenty talents of gold, and delivered it to King Solomon.",
+      "dynamic": "They sailed to Ophir, acquired four hundred twenty talents of gold there, and delivered it to King Solomon.",
+      "exegetical_note": "אוֹפִירָה (‘to Ophir,’ directional he; Swete LXX Σωφηρά): famed gold-producing port along the Red Sea or Indian Ocean littoral (commonly placed in southwestern Arabia, East Africa/Punt, or western India). NUMERICAL VARIANT: MT reports 420 talents of gold (~14 metric tons), whereas Swete LXX reads 120 talents (ἑκατὸν εἴκοσι, echoing 9:14 and 10:10) and 2 Chr 8:18 reads 450 talents; primary tiers faithfully preserve MT’s 420 talents."
+    }
+  ]
+}

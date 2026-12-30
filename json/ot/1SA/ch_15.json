@@ -1,0 +1,344 @@
+{
+  "book_code": "1SA",
+  "book_name": "1 Samuel",
+  "chapter": 15,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1SA-15-P1",
+      "title": "Yahweh’s Mandate Against Amalek and Saul’s Incomplete Obedience",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "1SA-15-P2",
+      "title": "Samuel Confronts Saul and Delivers Yahweh’s Rejection Oracle",
+      "start_verse": 10,
+      "end_verse": 23
+    },
+    {
+      "id": "1SA-15-P3",
+      "title": "The Torn Robe, the Execution of Agag, and Samuel’s Grief",
+      "start_verse": 24,
+      "end_verse": 35
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1SA-15-P1",
+      "is_poetry": false,
+      "analytical": "And Samuel said to Saul, “Me YHWH sent to anoint you as king over his people, over Israel; and now, listen to [the] voice of [the] words of YHWH.",
+      "literary": "Samuel said to Saul, “I am the one whom Yahweh sent to anoint you king over his people, over Israel; now, then, listen to the voice of Yahweh’s words.",
+      "dynamic": "Samuel said to Saul, “I am the one Yahweh sent to anoint you as king over his people Israel. So now listen carefully to the message from Yahweh.",
+      "exegetical_note": "WLC paragraph start (1st of 12 in ch. 15: vv. 1, 2, 4, 10, 16, 17, 20, 24, 27, 32, 33, 34). CHAPTER 15 AUDIT & VERIFIED QUMRAN BOUNDS: 35 verses (2 locked poetic verses at vv. 22–23 totaling 9 cola [5+4] + 33 prose verses, with v. 33 strictly prose), 529 WLC tokens, strictly 28× H3068 (יְהוָה: vv. 1 [2×], 2, 10, 11, 13 [2×], 15, 16, 17, 18, 19 [2×], 20 [2×], 21, 22 [2×], 23, 24, 25, 26 [2×], 28, 30, 31, 33, 35; YHWH in OAV, Yahweh in OLV/ODV), 3× H430 (אֱלֹהִים: vv. 15, 21, 30), 1 Masoretic Ketiv/Qere verse (v. 16), and 35/35 Swete LXX (Codex Vaticanus [B]) aligned. STRICT DSS BOUNDS: 4QSamᵃ (4Q51, DJD XVII) is extant strictly at 15:20–21 and 24–32; 4QSamᵇ (4Q52, DJD XVII) is extant strictly at 15:18 (neither scroll survives for vv. 22–23). LEXICAL NOTES: Contains 2× H3068 (#1–2 of 28). Fronted emphatic pronoun אֹתִי (‘Me’) establishes Samuel’s prophetic credentials over the monarch. Imperative שְׁמַע לְקוֹל דִּבְרֵי יְהוָה (‘listen to the voice of the words of Yahweh’) introduces the thematic keynote of ch. 15—listening/heeding (שָׁמַע) and voice (קוֹל), recurring in vv. 14, 19, 20, 22, 24. Overrides OSHB ‘forasmuch as’ on עַל (H5921)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1SA-15-P1",
+      "is_poetry": false,
+      "analytical": "Thus says YHWH of Hosts: ‘I have attended-to [visited/called-to-account] that which Amalek did to Israel, how he set [himself] against him on the way when he came-up from Egypt.",
+      "literary": "Thus says Yahweh of Hosts: ‘I will punish what Amalek did to Israel in opposing them on the way when they came up out of Egypt.",
+      "dynamic": "This is what Yahweh of Hosts declares: ‘I am holding Amalek to account for what they did to Israel, ambushing them along the road as they came up out of Egypt.",
+      "exegetical_note": "WLC paragraph start (2nd of 12 in ch. 15). Contains H3068 #3 of 28 in the locked sovereign compound יְהוָה צְבָאוֹת (H3068 + H6635, ‘YHWH of Hosts’ in OAV, ‘Yahweh of Hosts’ in OLV/ODV; 4th of 5 occurrences in 1SA: 1:3, 11; 4:4; 15:2; 17:45; Swete LXX [B] Κύριος σαβαώθ). Judicial verb פָּקַדְתִּי (פָּקַד H6485, ‘I have attended to / called to account / marked for reckoning’; Swete Νῦν ἐκδικήσω ‘Now I will avenge’) directly executes the ancient Torah mandate of Exod 17:8–16 and Deut 25:17–19 against Amalek’s treacherous attack on Israel’s stragglers after the Exodus. Idiomatic שָׂם לוֹ (‘set [himself] against him’ = ‘lay in wait / opposed him,’ H7760) captures the ambush."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1SA-15-P1",
+      "is_poetry": false,
+      "analytical": "Now go and strike Amalek, and devote-to-destruction all that belongs to him, and do not spare him; rather put-to-death from man to woman, from child even to nursing-infant, from ox even to sheep, from camel even to donkey.’”",
+      "literary": "Now go and strike Amalek, and devote to destruction all that they have. Do not spare them, but put to death both man and woman, child and infant, ox and sheep, camel and donkey.’”",
+      "dynamic": "Now go and attack the Amalekites, and completely destroy everything that belongs to them. Show them no mercy; put to death men and women, children and infants, cattle and sheep, camels and donkeys.’”",
+      "exegetical_note": "Obeys locked H2763 חָרַם (‘devote-to-destruction’ in OAV, ‘devote to destruction’ in OLV, ‘completely destroy’ in ODV)—placing an enemy under the irrevocable covenantal ban (חֵרֶם, cf. Deut 7:2; 20:16–18; Josh 6:17–21) in which no human plunder or royal aggrandizement may be kept. Notice the shift from 2ms imperatives (לֵךְ, וְהִכִּיתָה, תַחְמֹל, וְהֵמַתָּה) to 2mp וְהַחֲרַמְתֶּם (‘and you [all Israel] shall devote to destruction’), implicating the whole army alongside Saul. Four comprehensive merisms (‘man to woman,’ ‘child to infant,’ ‘ox to sheep,’ ‘camel to donkey’) emphasize absolute totality. Overrides OSHB ‘forasmuch as’ on עָלָיו (H5921). Swete LXX (B) inserts a doublet translating חָרַם twice and curiously transliterating a form of חֵרֶם as proper name Ἰερείμ (also at v. 8)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1SA-15-P1",
+      "is_poetry": false,
+      "analytical": "And Saul summoned the people and mustered them in Telaim: two-hundred thousand foot-soldiers, and ten thousand [men] with [the] men of Judah.",
+      "literary": "So Saul summoned the troops and mustered them at Telaim: two hundred thousand foot soldiers, and ten thousand men of Judah.",
+      "dynamic": "So Saul called out the army and mustered them at Telaim: two hundred thousand foot soldiers, along with ten thousand men from Judah.",
+      "exegetical_note": "WLC paragraph start (3rd of 12 in ch. 15). Piel wayyiqtol וַיְשַׁמַּע (שָׁמַע H8085, ‘made hear / summoned by proclamation,’ cf. 23:8) assembles the levy at בַּטְּלָאִים (‘at Telaim,’ H2923—literally ‘at the lambs,’ probably Telem in southern Judah near the Negev, Josh 15:24; Swete LXX [B] substitutes ἐν Γαλγάλοις ‘at Gilgal’ and inflates the census to 400,000 and 30,000!). As in 11:8, Judah is counted separately alongside Israel—an early historiographical foreshadowing of the north-south distinction. Note אֶת before אִישׁ יְהוּדָה functions either as object marker or preposition ‘with’ (H854)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1SA-15-P1",
+      "is_poetry": false,
+      "analytical": "And Saul came as-far-as [the] city of Amalek, and he lay-in-ambush in the valley [wadi].",
+      "literary": "Saul advanced to the city of Amalek and set an ambush in the valley.",
+      "dynamic": "Saul marched to the city of Amalek and set up an ambush in the dry riverbed.",
+      "exegetical_note": "MORPHOLOGICAL NOTE: Apocopated Hiphil wayyiqtol וַיָּרֶב is grammatically a contracted form of אָרַב (‘lie in wait / set an ambush,’ H693, matching Swete LXX [B] ἐνήδρευσεν ‘lay in ambush’ and Targum/Peshitta), even though automated OSHB parses it under homograph רִיב (H7378, ‘contend/strive’). Noun נַחַל (H5158, ‘wadi / seasonal torrent-valley / dry riverbed’) describes the rugged Negev ravines ideal for concealment. Swete reads plural τῶν πόλεων (‘the cities of Amalek’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1SA-15-P1",
+      "is_poetry": false,
+      "analytical": "And Saul said to the Kenite[s], “Go, turn-aside, go-down from [the] midst of [the] Amalekite[s], lest I sweep-you-away with him; for you showed steadfast-love [kindness] with all [the] sons of Israel when they came-up from Egypt.” So [the] Kenite[s] turned-aside from [the] midst of Amalek.",
+      "literary": "Then Saul said to the Kenites, “Go, withdraw, come down from among the Amalekites, lest I destroy you along with them; for you showed kindness to all the Israelites when they came up out of Egypt.” So the Kenites withdrew from among the Amalekites.",
+      "dynamic": "Saul sent word to the Kenites, “Move away! Leave the Amalekites at once, so that I do not sweep you away along with them; for you showed loyal kindness to all the Israelites when they came up out of Egypt.” So the Kenites pulled back from among the Amalekites.",
+      "exegetical_note": "Collective singular gentilics הַקֵּינִי (‘the Kenites,’ H7017) and עֲמָלֵקִי (‘the Amalekites,’ H6003) govern plural imperatives (לְכוּ סֻּרוּ רְדוּ) alongside 2ms suffix (אֹסִפְךָ, from אָסַף H622 ‘gather/sweep away,’ overriding OSHB ‘thou’ on אַתָּה H859). The Kenites—kin of Moses’ Midianite father-in-law Jethro/Hobab (Judg 1:16; 4:11; Num 10:29–32)—had extended covenantal חֶסֶד (‘steadfast love / loyal kindness,’ H2617, Swete LXX [B] ἔλεος) to Israel during the wilderness journey, contrasting sharply with Amalek’s treachery (v. 2)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1SA-15-P1",
+      "is_poetry": false,
+      "analytical": "And Saul struck Amalek from Havilah [as] you go [toward] Shur, which [is] east [lit. upon the face] of Egypt.",
+      "literary": "Then Saul struck down the Amalekites from Havilah all the way to Shur, which is east of Egypt.",
+      "dynamic": "Then Saul attacked and defeated the Amalekites all the way from Havilah to Shur, near the eastern border of Egypt.",
+      "exegetical_note": "Geographic horizon מֵחֲוִילָה בּוֹאֲךָ שׁוּר (‘from Havilah as you go toward Shur,’ echoing Gen 25:18 of Ishmaelite/desert nomadic range; Swete LXX [B] misreads שׁוּר as Ἀσσούρ ‘Asshur’) spans the vast arid belt across northern Arabia and the Sinai approaches down to Egypt’s eastern frontier (עַל־פְּנֵי מִצְרָיִם ‘facing/east of Egypt,’ overriding OSHB ‘forasmuch as’ on עַל H5921)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1SA-15-P1",
+      "is_poetry": false,
+      "analytical": "And he captured Agag king of Amalek alive, and all the people he devoted-to-destruction by [the] edge [lit. mouth] of [the] sword.",
+      "literary": "He took Agag king of the Amalekites alive, and all the people he devoted to destruction with the edge of the sword.",
+      "dynamic": "He captured King Agag of the Amalekites alive, while putting all the rest of the people to death with the sword.",
+      "exegetical_note": "Overrides automated OSHB ‘kinsfolk’ trap on חָי (H2416, ‘alive’). Capturing Agag (אֲגַג H90, possibly a dynastic royal title for Amalekite kings, cf. Num 24:7; Esth 3:1 ‘Haman the Agagite’) alive directly breaks the absolute mandate of v. 3, even though Saul executes the ban (הֶחֱרִים, locked H2763 ‘devoted to destruction’) against the rest of the Amalekite warriors and people לְפִי־חָרֶב (‘by the mouth/edge of the sword’). Swete LXX (B) again inserts transliterated Ἰερείμ (cf. v. 3)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1SA-15-P1",
+      "is_poetry": false,
+      "analytical": "And Saul and the people spared Agag and [the] best of the sheep and the cattle and the fatlings [second-born] and the lambs and all that was good, and they were not willing to devote-them-to-destruction; yet all the property [lit. work/goods] despised and worthless, it they devoted-to-destruction.",
+      "literary": "But Saul and the troops spared Agag and the best of the sheep, the oxen, the fatlings, the lambs, and all that was valuable, and were unwilling to devote them to destruction. Everything that was despised and worthless, however, they devoted to destruction.",
+      "dynamic": "Saul and his troops spared Agag along with the finest sheep and cattle, the fat calves and lambs, and everything else of value; they refused to destroy them completely. Only what was poor and worthless did they wipe out.",
+      "exegetical_note": "Exposes the self-serving hypocrisy behind Saul’s disobedience: verb וַיַּחְמֹל (‘spared,’ חָמַל H2550) explicitly violates v. 3’s prohibition לֹא תַחְמֹל (‘do not spare’), and notice MT puts ‘Saul’ first as full co-agent with ‘the people’ (whereas in vv. 15, 21 Saul tries to shift blame solely onto the troops!). Overrides OSHB ‘forasmuch as’ on all 4× עַל (H5921). Obeys locked H2763 חָרַם (2×). LEXICAL NOTES: הַמִּשְׁנִים (H4932, ‘second-born / fatlings / choice animals’; Swete LXX [B] ἐδεσμάτων ‘delicacies’) pairs with הַכָּרִים (‘lambs/fatted rams,’ H3733; Swete ἀμπελώνων ‘vineyards’); הַמְּלָאכָה (H4399, ‘property/livestock/goods,’ cf. Gen 33:14; Exod 22:7) is qualified by two vivid rare participles, mixed form נְמִבְזָה (‘despised,’ H5240 from בָּזָה) and נָמֵס (‘worthless/wasted/refuse,’ H4549 from מָסַס/מָאַס)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1SA-15-P2",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to Samuel, saying,",
+      "literary": "Then the word of Yahweh came to Samuel:",
+      "dynamic": "Then this message from Yahweh came to Samuel:",
+      "exegetical_note": "WLC paragraph start (4th of 12 in ch. 15). Contains H3068 #4 of 28 in ch. 15. Classic prophetic revelation formula וַיְהִי דְּבַר־יְהוָה אֶל־שְׁמוּאֵל (‘And the word of Yahweh came to Samuel,’ echoing Gen 15:1; 1 Sam 3:7, 21) signals an immediate judicial verdict from heaven before Saul can even boast of victory."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1SA-15-P2",
+      "is_poetry": false,
+      "analytical": "“I regret [grieve] that I made Saul king, for he has turned-back from after me, and my words he has not carried-out [established].” And it burned [grieved/angered] to Samuel, and he cried-out to YHWH all the night.",
+      "literary": "“I regret having set Saul as king, for he has turned away from following me and has not fulfilled my words.” And Samuel was deeply distressed, and he cried out to Yahweh all night long.",
+      "dynamic": "“I regret making Saul king, for he has turned away from following me and has failed to carry out my instructions.” Samuel was deeply troubled by this, and he cried out to Yahweh all night long.",
+      "exegetical_note": "Contains H3068 #5 of 28 in ch. 15. Overrides OSHB ‘Leb Qamay’ on הֵקִים (Hiphil qatal of קוּם H6965, ‘carried out / fulfilled / established,’ directly echoed by Saul’s false boast הֲקִימֹתִי in v. 13!). THEOLOGICAL CRUX (נִחַמְתִּי): Niphal qatal of נָחַם (H5162, ‘I regret / grieve,’ echoing Gen 6:6–7 and framing ch. 15 alongside v. 35; Swete LXX [B] Παρακέκλημαι) expresses genuine divine sorrow and relational change of course in response to Saul’s apostasy—to be read in canonical dialectic with the affirmation of v. 29 that God does not capriciously vacillate like mortal humans. Impersonal וַיִּחַר לִשְׁמוּאֵל (חָרָה H2734, literally ‘it burned to Samuel’ = ‘was deeply distressed/grieved/angered,’ Swete ἠθύμησεν ‘was despondent’) reveals Samuel’s heartbroken pastoral intercession throughout the night."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1SA-15-P2",
+      "is_poetry": false,
+      "analytical": "And Samuel rose-early to meet Saul in the morning; and it was told to Samuel, saying, “Saul came to Carmel, and behold, [he is] setting-up for himself a monument [lit. hand], and he turned-around and passed-on and went-down [to] Gilgal.”",
+      "literary": "Samuel rose early in the morning to meet Saul. It was told to Samuel, “Saul went to Carmel, and behold, he has set up a monument for himself; then he turned, passed on, and went down to Gilgal.”",
+      "dynamic": "Early the next morning Samuel set out to find Saul, and someone informed him, “Saul went to Carmel and erected a victory monument for himself there. Then he turned around and headed down to Gilgal.”",
+      "exegetical_note": "Carmel (הַכַּרְמֶלָה H3760, modern Khirbet el-Kirmil south of Hebron in the Judean hills—NOT Mount Carmel in northern Israel!) lies directly along the return route from the Amalekite Negev. Striking self-glorification detail מַצִּיב לוֹ יָד (‘setting up a monument [lit. hand/stele] for himself,’ cf. 2 Sam 18:18 Absalom’s pillar; Isa 56:5) exposes Saul’s thirst for royal acclaim even while violating Yahweh’s ban! Note Swete LXX (B) confuses the subjects (making Samuel arrive at Carmel and reporting it to Saul) and adds ‘turned the chariot’ (τὸ ἅρμα) before descending to Gilgal."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1SA-15-P2",
+      "is_poetry": false,
+      "analytical": "And Samuel came to Saul, and Saul said to him, “Blessed [be] you to YHWH! I have carried-out [established] the word of YHWH.”",
+      "literary": "When Samuel came to Saul, Saul said to him, “Blessed be you by Yahweh! I have carried out the word of Yahweh.”",
+      "dynamic": "When Samuel reached Saul, Saul greeted him, “May Yahweh bless you! I have carried out Yahweh’s command.”",
+      "exegetical_note": "Contains 2× H3068 (#6–7 of 28 in ch. 15). Overrides OSHB ‘thou’ (H859) and ‘Leb Qamay’ on הֲקִימֹתִי (קוּם H6965, ‘I have carried out / fulfilled’—deliberately contradicting Yahweh’s own verdict וְאֶת־דְּבָרַי לֹא הֵקִים ‘he has NOT carried out my words’ in v. 11!). SWETE LXX (B) PLUS: Opens v. 13 with an extra scene absent in MT: ‘…to Saul, and behold, he was offering up a burnt offering to the Lord, the firstfruits of the spoil which he had brought from Amalek.’"
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1SA-15-P2",
+      "is_poetry": false,
+      "analytical": "And Samuel said, “Then what [is] this bleating [lit. voice] of the sheep in my ears, and [the] sound [voice] of the cattle which I [am] hearing?”",
+      "literary": "Samuel replied, “Then what is this bleating of sheep reaching my ears, and this lowing of cattle that I hear?”",
+      "dynamic": "“Then what is this bleating of sheep in my ears,” Samuel demanded, “and the lowing of cattle that I hear?”",
+      "exegetical_note": "Devastating ironic wordplay on קוֹל (‘voice/sound,’ H6963) and שָׁמַע (‘hear/listen,’ H8085): Saul was commanded to ‘listen to the voice (קוֹל) of Yahweh’ (v. 1), yet the ‘voice (קוֹל) of the sheep and cattle’ that Samuel hears (שֹׁמֵעַ) immediately exposes Saul’s boast as a lie."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1SA-15-P2",
+      "is_poetry": false,
+      "analytical": "And Saul said, “From [the] Amalekite[s] they brought them, for the people spared [the] best of the sheep and the cattle in-order to sacrifice to YHWH your God; and the rest we have devoted-to-destruction.”",
+      "literary": "Saul said, “They have brought them from the Amalekites; for the troops spared the best of the sheep and of the cattle to sacrifice to Yahweh your God, and the rest we have devoted to destruction.”",
+      "dynamic": "Saul answered, “The soldiers brought them back from the Amalekites. The troops spared the finest sheep and cattle to sacrifice to Yahweh your God, but we completely destroyed everything else.”",
+      "exegetical_note": "Contains H3068 #8 of 28 and H430 #1 of 3 in ch. 15 (לַיהוָה אֱלֹהֶיךָ ‘to Yahweh YOUR God’). Notice three revealing shifts in Saul’s defense: (1) impersonal plural ‘they brought them’ (הֱבִיאוּם) and blaming ‘the people’ (הָעָם) for sparing the livestock—contradicting v. 9 (‘Saul and the people’)—while claiming collective credit ‘we devoted to destruction’ (הֶחֱרַמְנוּ, locked H2763) for the rest; (2) pious pretext ‘to sacrifice’; and (3) tellingly addressing Yahweh as ‘your God’ (אֱלֹהֶיךָ, repeated in vv. 21 and 30!), revealing Saul’s growing spiritual alienation from Yahweh. Overrides OSHB ‘forasmuch as’ on עַל (H5921). Swete LXX (B) alters the verbs to 1cs ‘I brought’ (ἤνεγκα) and ‘I destroyed’ (ἐξωλέθρευσα)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1SA-15-P2",
+      "is_poetry": false,
+      "analytical": "And Samuel said to Saul, “Stop [let-go]! And let me tell you what YHWH spoke to me last-night [the night].” And he said to him, “Speak.”",
+      "literary": "Then Samuel said to Saul, “Stop! Let me tell you what Yahweh spoke to me last night.” And Saul said to him, “Speak.”",
+      "dynamic": "“Enough!” Samuel interrupted Saul. “Let me tell you what Yahweh said to me last night.” “Speak,” Saul replied.",
+      "exegetical_note": "WLC paragraph start (5th of 12 in ch. 15). Contains H3068 #9 of 28 in ch. 15. MASORETIC KETIV/QERE (sole K/Q pair in ch. 15): Closing speech verb transmits Ketiv ויאמרו (3mp plural ‘and they said’) vs. Qere וַיֹּאמֶר (3ms singular ‘and he [Saul] said to him,’ matching Swete LXX [B] καὶ εἶπεν αὐτῷ). Primary tiers strictly follow the Masoretic Qere. Abrupt Hiphil imperative הֶרֶף (רָפָה H7503, ‘let go / cease / stop!’) cuts short Saul’s excuses."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1SA-15-P2",
+      "is_poetry": false,
+      "analytical": "And Samuel said, “Though small [little] you [were] in your own eyes, [are] you not head of [the] tribes of Israel? And YHWH anointed you as king over Israel.",
+      "literary": "Samuel said, “Even though you were small in your own eyes, are you not the head of the tribes of Israel? Yahweh anointed you king over Israel.",
+      "dynamic": "Samuel said, “Even though you once saw yourself as insignificant, did you not become the head of the tribes of Israel? Yahweh himself anointed you king over Israel!",
+      "exegetical_note": "WLC paragraph start (6th of 12 in ch. 15). Contains H3068 #10 of 28 in ch. 15. Overrides automated OSHB traps on אַתָּה (H859, NOT ‘thou’), בְּעֵינֶיךָ (H5869, ‘in your eyes,’ NOT ‘spring’), רֹאשׁ (H7218, ‘head,’ NOT ‘Rôsh’), and עַל (H5921, ‘over,’ NOT ‘forasmuch as’). Recalls Saul’s humble protest at his selection in 9:21 (‘smallest of the tribes of Benjamin… least of all clans’), now turned against him: as Yahweh’s anointed sovereign (רֹאשׁ שִׁבְטֵי יִשְׂרָאֵל), Saul cannot hide behind the troops’ wishes. Note Swete LXX (B) reads ἐνώπιον αὐτοῦ (‘before him’) instead of MT בְּעֵינֶיךָ (‘in your own eyes’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1SA-15-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH sent you on a mission [way] and said, ‘Go and devote-to-destruction the sinners, Amalek, and fight against him until their finishing them.’",
+      "literary": "And Yahweh sent you on a mission and said, ‘Go, devote to destruction those sinners, the Amalekites, and fight against them until they are utterly consumed.’",
+      "dynamic": "Yahweh sent you on a clear mission, saying, ‘Go and completely destroy those wicked Amalekites; fight against them until they are wiped out.’",
+      "exegetical_note": "Extant in 4QSamᵇ (4Q52, DJD XVII: 15:18 — sole verse of ch. 15 surviving in 4QSamᵇ!). Contains H3068 #11 of 28 in ch. 15. Overrides OSHB ‘eat’ trap on וְנִלְחַמְתָּ (לָחַם H3898, ‘fight’). Obeys locked H2763 חָרַם (‘devote to destruction’). Explicit moral characterization אֶת־הַחַטָּאִים אֶת־עֲמָלֵק (‘the sinners, Amalek’; Swete LXX [B] adds εἰς ἐμέ ‘those sinning against me’) grounds the ban in Amalek’s persistent covenantal wickedness (v. 2; Deut 25:18). Idiomatic closing infinitive עַד כַּלּוֹתָם אֹתָם (literally ‘until their [Israel’s] finishing them [Amalek]’ = ‘until they are completely consumed’; Swete 2ms ἕως συντελέσῃς αὐτούς ‘until you finish them’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1SA-15-P2",
+      "is_poetry": false,
+      "analytical": "And why did you not listen to [the] voice of YHWH, but swooped upon the plunder and did what is evil in [the] eyes of YHWH?”",
+      "literary": "Why then did you refuse to heed Yahweh’s voice, swooping instead upon the plunder to do what is evil in Yahweh’s eyes?”",
+      "dynamic": "Why, then, did you refuse to obey Yahweh’s voice? Why did you pounce greedily on the plunder and do what is evil in Yahweh’s sight?”",
+      "exegetical_note": "Contains 2× H3068 (#12–13 of 28 in ch. 15). Overrides OSHB ‘spring’ trap on בְּעֵינֵי (H5869). Vivid verb וַתַּעַט (עִיט H5860, ‘swooped/pounced like a bird of prey’) echoes the exact Qere verb used of the famished soldiers in 14:32—stripping away Saul’s pious sacrificial pretext and exposing raw greed. Classic Deuteronomistic verdict וַתַּעַשׂ הָרַע בְּעֵינֵי יְהוָה (‘and you did what was evil in the eyes of Yahweh’) places Saul under the same indictment as faithless Israel in Judges."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1SA-15-P2",
+      "is_poetry": false,
+      "analytical": "And Saul said to Samuel, “Indeed I have listened to [the] voice of YHWH, and I went on the way which YHWH sent me, and I brought Agag king of Amalek, and Amalek I devoted-to-destruction!",
+      "literary": "Saul protested to Samuel, “I have indeed obeyed the voice of Yahweh! I went on the mission on which Yahweh sent me; I brought back Agag king of Amalek, and I devoted the Amalekites to destruction.",
+      "dynamic": "Saul insisted to Samuel, “But I did obey Yahweh! I carried out the mission Yahweh sent me on. I brought back King Agag of Amalek, and I completely destroyed the Amalekites!",
+      "exegetical_note": "WLC paragraph start (7th of 12 in ch. 15). Extant in 4QSamᵃ (4Q51, DJD XVII: 15:20–21). Contains 2× H3068 (#14–15 of 28 in ch. 15). Rare asseverative/conjunctive opening אֲשֶׁר (‘indeed / surely,’ contrasting with causal אֲשֶׁר in v. 15; see BDB אֲשֶׁר 8c) introduces Saul’s stunningly self-deluded reply: in the very same breath he asserts he obeyed Yahweh and admits he brought Agag back alive! Obeys locked H2763 חָרַם. NOTE SWETE LXX (B) DIVERGENCE: Instead of MT’s ‘I listened to the voice of Yahweh,’ Swete reads Διὰ τὸ ἀκοῦσαί με τῆς φωνῆς τοῦ λαοῦ (‘Because I listened to the voice of the people’—harmonizing prematurely with Saul’s confession in v. 24!)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1SA-15-P2",
+      "is_poetry": false,
+      "analytical": "But the people took from the plunder sheep and cattle, [the] choicest [first-part] of the devoted-thing [ban], to sacrifice to YHWH your God in Gilgal.”",
+      "literary": "Yet the troops took from the plunder sheep and oxen, the best of the things devoted to destruction, to sacrifice to Yahweh your God at Gilgal.”",
+      "dynamic": "It was the soldiers who took sheep and cattle from the plunder—the choicest of the things set apart for destruction—to sacrifice to Yahweh your God at Gilgal.”",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, 15:20–21). Contains H3068 #16 of 28 and H430 #2 of 3 in ch. 15 (לַיהוָה אֱלֹהֶיךָ ‘to Yahweh YOUR God,’ repeating v. 15; Swete LXX [B] softens to θεοῦ ἡμῶν ‘our God’). Striking oxymoron רֵאשִׁית הַחֵרֶם (‘the choicest/firstfruits [H7225] of the devoted-thing [locked H2764]’) exposes the theological contradiction: what is placed under חֵרֶם already belongs exclusively to Yahweh for total destruction (Lev 27:28–29) and cannot be repurposed as an animal peace-offering banquet (זֶבַח) for the worshipers!"
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1SA-15-P2",
+      "is_poetry": true,
+      "analytical": "And Samuel said:\n“Is [there] delight to YHWH in burnt-offerings and sacrifices\nas in listening to [the] voice of YHWH?\nBehold, listening [is] better than sacrifice,\nto pay-heed [is better] than [the] fat of rams!",
+      "literary": "Then Samuel declared:\n“Does Yahweh find as much pleasure in burnt offerings and sacrifices\nas in heeding Yahweh’s voice?\nHear this: heeding outweighs sacrifice,\nand close attention surpasses the fat of rams.",
+      "dynamic": "Then Samuel replied:\n“Do burnt offerings and sacrifices truly please Yahweh\nas much as heeding Yahweh’s own voice?\nKnow this: heeding him counts for more than sacrifice,\nand paying close heed outweighs the choice fat of rams.",
+      "exegetical_note": "LOCKED POETIC ORACLE (vv. 22–23; exact 5-line cola division here: prose intro + 2 bicola, verified against WLC atnach/zaqef accents; note neither 4QSamᵃ nor 4QSamᵇ survives for vv. 22–23). Contains 2× H3068 (#17–18 of 28 in ch. 15). Programmatic prophetic principle later echoed across the Prophets and Psalms (Hos 6:6; Isa 1:11–17; Mic 6:6–8; Ps 40:7–9; 51:18–19; Mark 12:33): cultic rituals (עֹלוֹת ‘burnt offerings,’ H5930; זְבָחִים ‘sacrifices,’ H2077; חֵלֶב אֵילִים ‘fat of rams,’ the richest altar portion, Lev 3:3–5, 16) never substitute for wholehearted responsiveness to Yahweh’s word—anchored in parallel verbs שְׁמֹעַ (‘listening/heeding,’ H8085) and Hiphil לְהַקְשִׁיב (‘paying close heed / inclining the ear,’ H7181). Notice Swete LXX (B) renders both clauses cleanly with ἀκοή (‘hearing’) and ἐπακρόασις (‘attentive listening’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1SA-15-P2",
+      "is_poetry": true,
+      "analytical": "For [the] sin of divination [is] rebellion,\nand iniquity and household-idols [teraphim] [is] stubborn-presumption;\nbecause you have rejected the word of YHWH,\nand he has rejected you from [being] king.”",
+      "literary": "For rebellion is itself the sin of divination,\nand stubborn arrogance mirrors iniquity and household idols.\nSince you have spurned the word of Yahweh,\nhe has spurned you from ruling as king.”",
+      "dynamic": "Defiance is as grave as the sin of divination,\nand willful arrogance rivals wickedness and household gods.\nSince you have cast aside Yahweh’s word,\nhe has cast you aside as king.”",
+      "exegetical_note": "LOCKED POETIC ORACLE (exact 4-line cola division: 2 bicola, closing Samuel’s 9-line poem). Contains H3068 #19 of 28 in ch. 15. Startling prophetic equation treats willful royal disobedience as spiritual idolatry: מֶרִי (‘rebellion/defiance,’ H4805) equals חַטַּאת־קֶסֶם (‘the sin of divination,’ H7081, forbidden in Deut 18:10—tragically foreshadowing Saul’s necromancy at Endor in ch. 28!), while rare Hiphil infinitive הַפְצַר (פָּצַר H6484, ‘pushing/stubborn presumption/arrogance’) equals אָוֶן וּתְרָפִים (‘iniquity/wickedness [H205] and household idols [teraphim, locked H8655]’; Swete LXX [B] misunderstood תְּרָפִים via Greek homophony as θεραπείαν ‘healing/service’!). Climactic lex talionis bicolon repeats verb מָאַס (‘reject/spurn,’ H3988): מָאַסְתָּ ... וַיִּמְאָסְךָ (‘you have spurned… he has spurned you from being king,’ מִמֶּלֶךְ, Swete expanding ‘from being king over Israel’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1SA-15-P3",
+      "is_poetry": false,
+      "analytical": "And Saul said to Samuel, “I have sinned, for I have transgressed [the] mouth [command] of YHWH and your words, because I feared the people and listened to their voice.",
+      "literary": "Then Saul said to Samuel, “I have sinned, for I have transgressed the command of Yahweh and your words, because I feared the troops and listened to their voice.",
+      "dynamic": "Then Saul admitted to Samuel, “I have sinned. I disobeyed Yahweh’s command and your instructions because I was afraid of the soldiers and gave in to what they wanted.",
+      "exegetical_note": "WLC paragraph start (8th of 12 in ch. 15). Extant in 4QSamᵃ (4Q51, DJD XVII: 15:24–32). Contains H3068 #20 of 28 in ch. 15. Saul finally utters חָטָאתִי (‘I have sinned,’ H2398), yet even in confession exposes his fatal leadership flaw: rather than fearing Yahweh, he feared the crowd (יָרֵאתִי אֶת־הָעָם) and obeyed ‘their voice’ (בְּקוֹלָם) instead of ‘the voice of Yahweh’ (v. 22). Idiomatic עָבַרְתִּי אֶת־פִּי־יְהוָה (‘I crossed over / transgressed the mouth [= command] of Yahweh’) recalls Num 14:41; 22:18."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1SA-15-P3",
+      "is_poetry": false,
+      "analytical": "And now, lift [forgive], please, my sin, and return with me so-that I may bow-down [worship] to YHWH.”",
+      "literary": "Now therefore, please pardon my sin and return with me, that I may worship Yahweh.”",
+      "dynamic": "Now please forgive my sin and come back with me so that I can worship Yahweh.”",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, 15:24–32). Contains H3068 #21 of 28 in ch. 15. Imperative שָׂא נָא אֶת־חַטָּאתִי (נָשָׂא H5375, literally ‘lift/carry away my sin’ = ‘forgive/pardon,’ cf. Gen 50:17; Exod 10:17) is addressed to Samuel rather than Yahweh—showing Saul seeking quick ceremonial restoration (וְאֶשְׁתַּחֲוֶה לַיהוָה, Hishtaphel of חָוָה H7812, ‘bow down in worship’; Swete LXX [B] adds τῷ θεῷ σου ‘your God’). Contrast David’s unreserved repentance in 2 Sam 12:13 and Ps 51."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1SA-15-P3",
+      "is_poetry": false,
+      "analytical": "And Samuel said to Saul, “I will not return with you; for you have rejected the word of YHWH, and YHWH has rejected you from being king over Israel.”",
+      "literary": "But Samuel answered Saul, “I will not go back with you; since you have spurned the word of Yahweh, Yahweh has spurned you from ruling as king over Israel.”",
+      "dynamic": "Samuel answered Saul, “I will not go back with you. Because you cast aside Yahweh’s word, Yahweh has cast you aside as king over Israel.”",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, 15:24–32). Contains 2× H3068 (#22–23 of 28 in ch. 15). MORPHOLOGICAL TRAP OVERRIDE: Pausal suffix on עִמָּךְ (‘with you’) is mis-tagged Sp2fs in OSHB (HR/Sp2fs), but is unequivocally pausal 2ms addressed to King Saul! Overrides OSHB ‘forasmuch as’ on עַל (H5921). Samuel echoes his poetic verdict of v. 23 in stark prose, confirming that the dynastic sentence is irreversible."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1SA-15-P3",
+      "is_poetry": false,
+      "analytical": "And Samuel turned-around to go, and he [Saul] seized [the] hem [wing] of his robe, and it tore.",
+      "literary": "As Samuel turned to go away, Saul grasped the hem of his robe, and it tore.",
+      "dynamic": "As Samuel turned to walk away, Saul grabbed the edge of Samuel’s robe, and it ripped.",
+      "exegetical_note": "WLC paragraph start (9th of 12 in ch. 15). Extant in 4QSamᵃ (4Q51, 15:24–32). MT leaves the subject of וַיַּחֲזֵק (‘and he seized’) implicit—syntactically allowing Saul grasping Samuel’s robe (מְעִילוֹ H4598, explicitly clarified by Swete LXX [B] ἐκράτησεν Σαοὺλ τοῦ πτερυγίου τῆς διπλοίδος αὐτοῦ ‘Saul seized the hem of his mantle,’ which matches the prophetic sign-action of v. 28; contrast the rare reading where Samuel tears Saul’s robe). The ripped כְּנַף־מְעִיל (‘edge/wing of the robe,’ H3671) becomes a lived prophetic symbol—ironically recurring when David cuts off the corner of Saul’s own robe in 24:5–6 and later when Ahijah tears Jeroboam’s new cloak in 1 Kgs 11:30–31!"
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1SA-15-P3",
+      "is_poetry": false,
+      "analytical": "And Samuel said to him, “YHWH has torn [the] kingdom of Israel from upon you today, and has given it to your neighbor who is better than you.",
+      "literary": "Then Samuel said to him, “Yahweh has ripped the kingdom of Israel away from you today and handed it to a neighbor better than you.",
+      "dynamic": "Samuel declared to him, “Today Yahweh has torn the kingdom of Israel away from you and given it to someone else—a neighbor who is better than you.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, 15:24–32). Contains H3068 #24 of 28 in ch. 15. Overrides OSHB ‘forasmuch as’ on מֵעָלֶיךָ (H5921). Prophetic perfects קָרַע (‘has torn’) and וּנְתָנָהּ (‘and has given it’; Swete LXX [B] future δώσει ‘will give’) announce the transfer of royal legitimacy as already accomplished in heaven’s court. Anonymous designation לְרֵעֲךָ הַטּוֹב מִמֶּךָּ (‘to your neighbor/fellow [H7453] who is better than you’) directly prepares for the anointing of David in ch. 16—echoing Saul’s own bitter admission in 24:18 (‘You are more righteous than I’) and David’s explicit citation in 28:17."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1SA-15-P3",
+      "is_poetry": false,
+      "analytical": "And also [the] Glory [Eminence / Enduring-One] of Israel will not lie and will not relent, for not a human [is] he to relent.”",
+      "literary": "Furthermore, the Glory of Israel will neither deal falsely nor relent, for he is no mortal who should relent.”",
+      "dynamic": "And the Splendor of Israel does not lie or go back on his word, for he is not a mortal human being who changes his mind.”",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, 15:24–32). UNIQUE DIVINE EPITHET & THEOLOGICAL DIALECTIC: Hapax divine title נֵצַח יִשְׂרָאֵל (נֵצַח H5331, ‘eminence, splendor, glory, enduring strength,’ cf. 1 Chr 29:11; Swete LXX [B] misread consonantal נצח as verb חצה ‘divide,’ rendering καὶ διαιρεθήσεται Ἰσραὴλ εἰς δύο ‘and Israel shall be divided in two’!). Echoing Balaam’s oracle in Num 23:19, Samuel declares that Yahweh will neither deal falsely (יְשַׁקֵּר, Piel of שָׁקַר H8266) nor relent/change his mind (יִנָּחֵם, Niphal of נָחַם H5162, 2×). Standing deliberately between v. 11 (‘I regret [נִחַמְתִּי]’) and v. 35 (‘Yahweh regretted [נִחָם]’), this verse distinguishes divine relational grief over sin (vv. 11, 35) from fickle human vacillation or deceitful backtracking (v. 29): Saul’s plea cannot overturn Yahweh’s irrevocable decree."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "1SA-15-P3",
+      "is_poetry": false,
+      "analytical": "And he said, “I have sinned! Now honor me, please, before [the] elders of my people and before Israel, and return with me so-that I may bow-down [worship] to YHWH your God.”",
+      "literary": "Saul said, “I have sinned; yet honor me now before the elders of my people and before Israel, and return with me, that I may worship Yahweh your God.”",
+      "dynamic": "“I have sinned,” Saul pleaded. “Still, please honor me in front of the elders of my people and before all Israel; come back with me so that I may worship Yahweh your God.”",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, 15:24–32). Contains H3068 #25 of 28 and H430 #3 of 3 in ch. 15 (לַיהוָה אֱלֹהֶיךָ ‘to Yahweh YOUR God,’ completing the three occurrences of H430 in ch. 15—all spoken by Saul to distance himself from Yahweh!). Saul’s true priority surfaces unmistakably in Piel imperative כַּבְּדֵנִי נָא (‘honor me, please,’ H3513): even after hearing his kingdom is torn away, he begs to preserve public face before the elders rather than seeking genuine brokenhearted repentance."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "1SA-15-P3",
+      "is_poetry": false,
+      "analytical": "So Samuel returned after Saul, and Saul bowed-down [worshiped] to YHWH.",
+      "literary": "So Samuel turned back after Saul, and Saul worshiped Yahweh.",
+      "dynamic": "So Samuel went back with Saul, and Saul bowed in worship to Yahweh.",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, 15:24–32). Contains H3068 #26 of 28 in ch. 15. Samuel relents on the pastoral/political gesture of accompanying Saul—not revoking the divine rejection, but preventing immediate civil chaos while also returning to Gilgal to execute the unfulfilled ban on Agag (vv. 32–33)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "1SA-15-P3",
+      "is_poetry": false,
+      "analytical": "Then Samuel said, “Bring-near to me Agag king of Amalek.” And Agag came to him cheerfully [or: delicately / trembling], and Agag said, “Surely [the] bitterness of death has turned-aside!”",
+      "literary": "Then Samuel said, “Bring Agag king of the Amalekites here to me.” Agag came to him confidently, saying to himself, “Surely the bitterness of death is past.”",
+      "dynamic": "Then Samuel ordered, “Bring King Agag of the Amalekites here to me.” Agag walked up to him in high spirits, thinking, “Surely the threat of a bitter death has passed!”",
+      "exegetical_note": "WLC paragraph start (10th of 12 in ch. 15). Extant in 4QSamᵃ (4Q51, 15:24–32 — final verse of ch. 15 surviving in 4QSamᵃ). FAMOUS LEXICAL CRUX: Adverbial plural מַעֲדַנֹּת (H4574) has three classical philological readings: (1) ‘cheerfully / delicately / confidently’ (from עֵדֶן ‘delight,’ adopted in primary tiers to fit Agag’s relieved exclamation); (2) ‘trembling / hesitantly’ (reflected in Swete LXX [B] τρέμων ‘trembling,’ linked to Arabic/Semitic root ‘totter’); or (3) ‘in chains / fetters’ (metathesis of מַעֲנַדּוֹת, cf. Job 38:31). Likewise, Agag’s words אָכֵן סָר מַר־הַמָּוֶת (‘Surely the bitterness of death has turned aside/passed!’) contrast sharply with Swete LXX (B) Εἰ οὕτως πικρὸς ὁ θάνατος; (‘Is death really so bitter?’). MT simply reads וַיֹּאמֶר אֲגָג (‘and Agag said,’ understood as inner speech in OLV/ODV)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "1SA-15-P3",
+      "is_poetry": false,
+      "analytical": "And Samuel said, “Just-as your sword has bereaved women, so your mother shall be bereaved among women.” And Samuel hewed-in-pieces Agag before YHWH in Gilgal.",
+      "literary": "Samuel said, “Just as your sword has left women bereaved, so your mother shall be bereaved among women.” And Samuel hacked Agag to pieces before Yahweh at Gilgal.",
+      "dynamic": "Samuel declared, “Just as your sword has left mothers childless, so your own mother will be left childless among women!” And Samuel cut Agag to pieces before Yahweh at Gilgal.",
+      "exegetical_note": "WLC paragraph start (11th of 12 in ch. 15). Strictly prose (per Pass 0 poetry lock) embedding a rhythmic judicial talion pronouncement. Contains H3068 #27 of 28 in ch. 15. Overrides automated OSHB ‘forasmuch as’ trap on כֵּן (‘so/thus,’ H3651). Exact measure-for-measure justice pairs Piel שִׁכְּלָה (‘bereaved [of children],’ שָׁכַל H7921) with Qal תִּשְׁכַּל (‘shall be bereaved’): Agag is executed not out of caprice, but as a violent raider responsible for mass bloodshed. Hapax legomenon Piel וַיְשַׁסֵּף (שָׁסַף H8158, ‘hewed/hacked in pieces’; Swete LXX [B] ἔσφαξεν ‘slaughtered’) takes place לִפְנֵי יְהוָה בַּגִּלְגָּל (‘before Yahweh at Gilgal’) as a solemn judicial fulfillment of the sacred ban Saul had refused to carry out."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "1SA-15-P3",
+      "is_poetry": false,
+      "analytical": "Then Samuel went to Ramah; and Saul went-up to his house [at] Gibeah of Saul.",
+      "literary": "Then Samuel departed for Ramah, and Saul went up to his house at Gibeah of Saul.",
+      "dynamic": "Then Samuel returned home to Ramah, while Saul went up to his residence at Gibeah of Saul.",
+      "exegetical_note": "WLC paragraph start (12th of 12 in ch. 15). Overrides OSHB ‘between’ trap on בֵּיתוֹ (‘his house,’ H1004). Marks the physical and spiritual parting of prophet and king: Samuel returns to his ancestral seat at Ramah (directional-he הָרָמָתָה, Swete LXX [B] Ἁρμαθάιμ), while Saul ascends to his own royal town גִּבְעַת שָׁאוּל (‘Gibeah of Saul,’ cf. 11:4)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "1SA-15-P3",
+      "is_poetry": false,
+      "analytical": "And Samuel did not add [again] to see Saul until [the] day of his death, for Samuel mourned over Saul; and YHWH regretted that he had made Saul king over Israel.",
+      "literary": "Samuel never saw Saul again to the day of his death, for Samuel mourned for Saul. And Yahweh regretted having set Saul as king over Israel.",
+      "dynamic": "Samuel never went to see Saul again for the rest of his life, though he continued to grieve for Saul. And Yahweh regretted having made Saul king over Israel.",
+      "exegetical_note": "Contains H3068 #28 of 28 in ch. 15 (completing the chapter total). Overrides OSHB ‘forasmuch as’ on עַל (H5921). Idiom לֹא־יָסַף לִרְאוֹת (‘did not add to see’ = ‘never again went to visit/see officially,’ reconciling smoothly with Saul’s uninvited pursuit to Naioth in 19:24) seals the rupture of Samuel’s prophetic ministry to Saul. Forms a solemn literary inclusio with v. 11 through both Samuel’s enduring grief (Hithpael הִתְאַבֵּל ‘mourned,’ אָבַל H56, picked up directly in 16:1!) and Yahweh’s sorrowful verdict וַיהוָה נִחָם (‘and Yahweh regretted,’ נָחַם H5162, Swete LXX [B] μετεμελήθη)."
+    }
+  ]
+}

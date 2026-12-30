@@ -1,0 +1,164 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 17,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-17-P1",
+      "title": "Appeal for Vindication from an Examined Heart",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "PSA-17-P2",
+      "title": "Plea for Shelter Beneath Yahweh’s Wings from Predatory Foes",
+      "start_verse": 6,
+      "end_verse": 12
+    },
+    {
+      "id": "PSA-17-P3",
+      "title": "Cry for Intervention and Satisfaction in Yahweh’s Presence",
+      "start_verse": 13,
+      "end_verse": 15
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-17-P1",
+      "is_poetry": true,
+      "analytical": "A prayer of David.\nHear, O YHWH, righteousness [a just cause];\nattend to my ringing-cry;\ngive-ear to my prayer from [lit. in] no lips of deceit.",
+      "literary": "A prayer of David.\nHear a righteous plea, O Yahweh;\npay heed to my ringing cry;\nopen your ear to my prayer from lips without deceit.",
+      "dynamic": "A prayer of David.\nYahweh, hear my plea for justice;\npay close attention to my cry for help.\nListen to my prayer, for it comes from honest lips.",
+      "exegetical_note": "Masoretic paragraph start; inline-heading poetic verse (MT 17:1–15 = EV 17:1–15 1:1, with English versions setting the opening rubric above v. 1; Swete 16:1–15). Psalm 17 is the first of five psalms titled תְּפִלָּה (‘prayer,’ H8605; alongside Ps 86; 90; 102; 142) and contains 3 occurrences of יְהוָה (vv. 1, 13, 14) and 2 Masoretic Ketiv/Qere pairs (vv. 11, 14). Three urgent imperatives with paragogic he—שִׁמְעָה (‘hear,’ H8085), הַקְשִׁיבָה (‘attend,’ H7181), and הַאֲזִינָה (BDB אָזַן I, ‘give ear,’ H238)—appeal to Yahweh (followed by a Masoretic paseq) on behalf of anarthrous צֶדֶק (‘righteousness / a just cause,’ H6664; Swete 16:1 adds a possessive pronoun, τῆς δικαιοσύνης μου). Pairs רִנָּתִי (BDB רִנָּה I, ‘my ringing cry,’ H7440) with בְּלֹא שִׂפְתֵי מִרְמָה (BDB מִרְמָה I, ‘deceit,’ H4820; Swete οὐκ ἐν χείλεσιν δολίοις)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-17-P1",
+      "is_poetry": true,
+      "analytical": "From before your face let my verdict go-forth;\nlet your eyes look-upon uprightness [equity].",
+      "literary": "Let my verdict go out from before you;\nlet your eyes gaze straight upon equity.",
+      "dynamic": "Issue your verdict to vindicate me;\nlook carefully with your own eyes at what is right.",
+      "exegetical_note": "Swete 16:2. Judicial imagery seeking a verdict directly from Yahweh’s court: מִלְּפָנֶיךָ (‘from before your face / presence,’ H6440) fronts מִשְׁפָּטִי (‘my judgment / legal vindication,’ H4941) with jussive-force yiqtol יֵצֵא (‘let go forth,’ H3318). Colon 2 pairs עֵינֶיךָ (BDB עַיִן I, ‘your eyes,’ H5869) with Qal 3fp תֶּחֱזֶינָה (BDB חָזָה I, ‘gaze upon, perceive,’ H2372) and abstract plural מֵישָׁרִים (‘uprightness, equity,’ H4339, 19× OT, 7× Psalms). Notably, Swete 16:2 shifts the possessive to 1cs (οἱ ὀφθαλμοί μου ἰδέτωσαν εὐθύτητας, ‘let my eyes see uprightness’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-17-P1",
+      "is_poetry": true,
+      "analytical": "You have tested my heart, you have visited [me] by night;\nyou have refined [smelted] me—you will not find [anything];\nI have purposed: my mouth will not transgress.",
+      "literary": "You have probed my heart, inspecting me by night;\nyou have refined me in the crucible and found nothing amiss;\nI have resolved that my mouth will not transgress.",
+      "dynamic": "You have examined my heart and tested me through the night;\nyou have put me through the refiner’s fire and found no hidden wrong.\nI am determined that my mouth will never sin.",
+      "exegetical_note": "Swete 16:3. Three forensic-metallurgical Qal qatals invite divine scrutiny: בָּחַנְתָּ (‘you have examined/probed,’ H974; followed by לִבִּי and a Masoretic paseq), פָּקַדְתָּ לַּיְלָה (‘you have visited/inspected by night,’ H6485 + H3915—when secret thoughts surface unguarded), and צְרַפְתַּנִי (‘you have smelted/refined me,’ H6884, echoing metal-assay imagery in Ps 12:7; 26:2; 66:10). Major syntactic crux in colon 3: Masoretic athnach sits on תִּמְצָא and vocalizes זַמֹּתִי as 1cs Qal qatal of זָמַם (‘I have purposed/resolved,’ H2161, 13× OT, 3× Psalms), yielding ‘you find nothing; I have resolved that my mouth will not transgress’ (primary tiers). Alternatively, revocalizing זִמָּתִי (‘my evil scheme’) links it back to colon 2 (‘you find no wicked scheme in me’), matching Swete 16:3 (καὶ οὐχ εὑρέθη ἐν ἐμοὶ ἀδικία), which then carries בַּל־יַעֲבָר־פִּי into v. 4 as ὅπως ἂν μὴ λαλήσῃ τὸ στόμα μου."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-17-P1",
+      "is_poetry": true,
+      "analytical": "As-for [the] deeds of humankind, by [the] word of your lips\nI have kept-watch-against [avoided] [the] paths of [the] violent-one.",
+      "literary": "As for human deeds, by the word of your lips\nI have steered clear of the paths of the violent.",
+      "dynamic": "Concerning the ways people act, guided by the words from your lips,\nI have kept myself far from the paths of violent people.",
+      "exegetical_note": "Swete 16:4. Introduces human conduct with לְ of reference on פְּעֻלּוֹת אָדָם (‘deeds/works of humanity,’ H6468, 14× OT, 3× Psalms + H120) and grounds ethical restraint בִּדְבַר שְׂפָתֶיךָ (‘by the word of your lips,’ H1697 + H8193). Emphatic pronoun אֲנִי governs שָׁמַרְתִּי (BDB שָׁמַר I, ‘keep watch against / avoid,’ H8104) over אָרְחוֹת פָּרִיץ (‘paths of the violent one/brigand,’ H734 + H6530—פָּרִיץ occurs only 6× OT and solely here in Psalms, cf. Isa 35:9; Jer 7:11; Ezek 18:10). Swete 16:4 attaches the end of v. 3 to this verse and renders פָּרִיץ adjectivally as ὁδοὺς σκληράς (‘hard/harsh ways’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-17-P1",
+      "is_poetry": true,
+      "analytical": "Holding-fast [have been] my steps to your tracks;\nmy feet have not slipped.",
+      "literary": "My steps have clung fast to your tracks;\nmy footsteps have never given way.",
+      "dynamic": "I have kept walking straight along your paths,\nand my feet have not stumbled once.",
+      "exegetical_note": "Swete 16:5. Opens with Qal infinitive absolute תָּמֹךְ (תָּמַךְ, ‘grasp, hold fast, uphold,’ H8551, 21× OT, 4× Psalms) functioning idiomatically in place of a finite assertion continuing David’s protestation of integrity from vv. 3–4 (matching the finite Niphal qatal בַּל־נָמוֹטּוּ ‘have not tottered/slipped,’ H4131, in colon 2). Alternatively, תָּמֹךְ can carry imperative force (‘Hold fast my steps in your tracks, that my feet may not slip’), the construal adopted by Swete 16:5 (κατάρτισαι τὰ διαβήματά μου ἐν ταῖς τρίβοις σου, ἵνα μὴ σαλευθῇ τὰ διαβήματά μου). Pairs poetic אֲשֻׁרַי (‘my steps,’ H838, 9× OT, 6× Psalms; echoed in v. 11) with בְּמַעְגְּלוֹתֶיךָ (‘in your wagon-tracks/paths,’ H4570, 16× OT, 4× Psalms) and פְעָמָי (‘my footsteps/feet,’ H6471)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-17-P2",
+      "is_poetry": true,
+      "analytical": "I—I have called-upon you, for you answer me, O God;\nincline your ear to me, hear my utterance.",
+      "literary": "I call to you, for you answer me, O God;\nturn your ear toward me and hear my utterance.",
+      "dynamic": "I call out to you, O God, knowing you will answer me;\nbend down your ear and listen to what I say.",
+      "exegetical_note": "Swete 16:6. Pivots from David’s declaration of innocence (vv. 1–5) to an urgent appeal for protective deliverance (vv. 6–12). Emphatic אֲנִי־קְרָאתִיךָ (‘I call/have called upon you,’ BDB קָרָא I, H7121) expresses settled confidence in כִי־תַעֲנֵנִי (BDB עָנָה I, ‘for you answer me,’ H6030; Swete aorist ἐπήκουσάς μου) addressed to אֵל (BDB אֵל II, ‘God,’ H410). Colon 2 stacks two tender anthropomorphic imperatives: Hiphil apocopated הַט־אָזְנְךָ (נָטָה, ‘bend/incline your ear,’ H5186 + H241) and Qal שְׁמַע אִמְרָתִי (‘hear my utterance/speech,’ H8085 + H565)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-17-P2",
+      "is_poetry": true,
+      "analytical": "Show-wondrously [set-apart] your acts-of-steadfast-love,\nO savior of those-taking-refuge from those-rising-up, by your right-hand.",
+      "literary": "Make marvelous your steadfast love,\nO rescuer, by your right hand, of those who shelter from attackers.",
+      "dynamic": "Show the wonder of your unfailing love;\nby your strong right hand, rescue those who shelter in you from their foes.",
+      "exegetical_note": "Swete 16:7. Hiphil imperative הַפְלֵה derives from פָּלָה (‘distinguish, set apart marvelously,’ H6395, 7× OT, 3× Psalms, closely allied in sense to פָּלָא ‘make wondrous’; Swete θαυμάστωσον) governing intensive plural חֲסָדֶיךָ (BDB חֶסֶד I, ‘your deeds of steadfast love,’ H2617). Colon 2 addresses God as מוֹשִׁיעַ חוֹסִים (‘savior of those taking refuge,’ H3467 + H2620) against Hithpolel participle מִמִּתְקוֹמְמִים (‘those rising up in hostility,’ קוּם H6965). Closing prepositional phrase בִּימִינֶךָ (BDB יָמִין I, ‘your right hand,’ H3225) may be construed instrumentally with מוֹשִׁיעַ (‘who saves by your right hand,’ primary tiers) or as object of hostility with מִמִּתְקוֹמְמִים (‘from those who rebel against your right hand,’ as in Swete 16:7 ἐκ τῶν ἀνθεστηκότων τῇ δεξιᾷ σου)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-17-P2",
+      "is_poetry": true,
+      "analytical": "Keep me like [the] pupil, [the] daughter of [the] eye;\nin [the] shadow of your wings hide me",
+      "literary": "Guard me as the pupil of the eye;\nshelter me beneath the shadow of your wings",
+      "dynamic": "Protect me like the precious apple of your eye;\nhide me safely in the shadow of your wings",
+      "exegetical_note": "Swete 16:8. Combines two of the Old Testament’s most tender images of divine protection. Colon 1 fuses a striking double Hebrew idiom: אִישׁוֹן (‘pupil,’ H380, occurring only 5× OT: Deut 32:10; Ps 17:8; Prov 7:2, 9; 20:20—literally ‘little man,’ from the tiny reflection visible in another’s pupil) apposed to בַּת־עָיִן (BDB בַּת I + עַיִן I, ‘daughter of the eye,’ H1323 + H5869, cf. Lam 2:18; Swete ὡς κόραν ὀφθαλμοῦ, ‘like the pupil/maiden of the eye’), capturing instinctive, vigilant care (reflected in the traditional English idiom ‘apple of the eye’). Colon 2’s בְּצֵל כְּנָפֶיךָ (‘in the shadow of your wings,’ H6738 + H3671; echoed in Ps 36:8; 57:2; 63:8) evokes both a mother bird sheltering her chicks (Deut 32:11; Ruth 2:12; Matt 23:37) and the outstretched wings of the sanctuary cherubim overshadowing the Ark."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-17-P2",
+      "is_poetry": true,
+      "analytical": "from [the] face of wicked-ones who have despoiled me,\nmy enemies in soul [deadly intent] who close-in against me.",
+      "literary": "from the wicked who violently assail me,\nmy deadly foes who encircle me.",
+      "dynamic": "from the wicked people who violently attack me,\nfrom deadly enemies who are closing in all around me.",
+      "exegetical_note": "Swete 16:9. Syntactically completes the plea of v. 8 (‘hide me from...’). Features the archaic poetic relative particle זוּ (‘who, which,’ H2098, 15× OT, 10× Psalms) introducing Qal qatal שַׁדּוּנִי (שָׁדַד, ‘deal violently with, despoil, ravage,’ H7703, 57× OT, 2× Psalms). In colon 2, אֹיְבַי בְּנֶפֶשׁ (‘my enemies in appetite/soul,’ H341 + H5315) idiomatically means ‘my deadly/ravenous enemies’ seeking my life (compare Ezek 25:6, 15; Swete reads τὴν ψυχήν μου as direct object of περιέσχον), paired with Hiphil יַקִּיפוּ (BDB נָקַף II, ‘surround, encircle,’ H5362, 19× OT, 4× Psalms)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-17-P2",
+      "is_poetry": true,
+      "analytical": "Their fat [heart] they have shut-up;\n[with] their mouth they have spoken in arrogance.",
+      "literary": "They have closed up their callous hearts;\nwith their mouths they speak in arrogance.",
+      "dynamic": "They have closed their hearts to all compassion,\nand their mouths pour out arrogant boasts.",
+      "exegetical_note": "Swete 16:10. Vivid anatomical metaphor for moral insensibility: both nouns carry the archaic poetic 3mp pronominal suffix -mô—חֶלְבָּמוֹ (BDB חֵלֶב I, ‘their fat,’ H2459, 6× Psalms; Swete τὸ στέαρ αὐτῶν συνέκλεισαν) and פִּימוֹ (‘their mouth,’ H6310). Closing up one’s ‘fat’—the fatty tissue encasing the inward organs/heart (cf. Ps 73:7; 119:70)—signifies a hardened, pitiless heart impervious to empathy, immediately paired with speech בְגֵאוּת (‘in pride/arrogance,’ H1348, 8× OT, 3× Psalms; Swete ὑπερηφανίαν)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-17-P2",
+      "is_poetry": true,
+      "analytical": "[At] our steps now they have surrounded us;\ntheir eyes they set to cast-[us]-down to the ground.",
+      "literary": "They have tracked our steps and now surround us;\nthey fix their gaze to hurl us to the earth.",
+      "dynamic": "They have tracked us down and now close in around us;\nthey watch eagerly for a chance to throw us to the ground.",
+      "exegetical_note": "Swete 16:11. Masoretic Ketiv/Qere (#1 of 2 in ch. 17): token 3 displays Ketiv סבבוני (‘they have surrounded me,’ 1cs suffix, matching Swete 16:11 περιεκύκλωσάν με) vs. Qere סְבָבוּנוּ (‘they have surrounded us,’ 1cp suffix, harmonizing with opening 1cp אַשֻּׁרֵינוּ ‘our steps,’ H838—expanding the circle of danger to David and his faithful companions). Primary tiers follow the Masoretic Qere. In colon 2, עֵינֵיהֶם יָשִׁיתוּ לִנְטוֹת בָּאָרֶץ (BDB עַיִן I + שִׁית + נָטָה H5186) is a terse idiom admitting two senses: transitive ‘they fix their eyes to throw [us] down to the ground’ (primary tiers) or intransitive ‘they set their eyes to crouch/turn aside [in ambush] in the land’ (compare Swete ἐκκλῖναι ἐν τῇ γῇ)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-17-P2",
+      "is_poetry": true,
+      "analytical": "His likeness [is] like a lion [that] longs to tear-[prey],\nand like a young-lion crouching [sitting] in hiding-places.",
+      "literary": "He resembles a lion hungry to rend its prey,\na young lion crouching in shadowed coverts.",
+      "dynamic": "Each foe is like a lion hungry to rip its prey apart,\nlike a young lion crouching in ambush.",
+      "exegetical_note": "Swete 16:12. Sudden poetic zoom from the plural pack (vv. 9–11) to a single archetypal predator (3ms suffixes). Opening noun דִּמְיֹנוֹ (דִּמְיוֹן, ‘likeness, resemblance,’ H1825, cognate with דָּמָה) is an Old Testament hapax legomenon (1× OT); Swete 16:12 reads a plural verb instead (ὑπέλαβόν με, ‘they took me / supposed me’). Verb יִכְסוֹף (כָּסַף, ‘long eagerly for,’ H3700, 6× OT, 2× Psalms) pairs with לִטְרוֹף (‘to tear/rend prey,’ H2963), while colon 2 parallels אַרְיֵה (‘lion,’ H738) with כְּפִיר (‘young lion,’ H3715) crouching בְּמִסְתָּרִים (‘in hiding places / coverts,’ H4565, 10× OT, 4× Psalms, cf. Ps 10:8–9)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-17-P3",
+      "is_poetry": true,
+      "analytical": "Arise, O YHWH! Confront his face, bring-him-down;\ndeliver my soul from [the] wicked-one by your sword,",
+      "literary": "Rise up, O Yahweh! Intercept him and force him down;\nfree my life from the wicked by your sword,",
+      "dynamic": "Rise up, Yahweh! Confront him and bring him to his knees!\nRescue my life from the wicked with your sword,",
+      "exegetical_note": "Swete 16:13. Opens the climactic counterattack plea (vv. 13–15; 2nd of 3× H3068 in ch. 17) with a rapid volley of four imperatives (three with paragogic he, echoing v. 1): קוּמָה (‘Arise!’—the holy-war battle cry of Num 10:35; Ps 3:8; 7:7), קַדְּמָה פָנָיו (‘confront his face / intercept him,’ H6923 + H6440), Hiphil הַכְרִיעֵהוּ (‘make him bow/kneel down,’ H3766; Swete ὑποσκέλισον αὐτούς ‘trip them up’), and Piel פַּלְּטָה (‘deliver, bring to safety,’ H6403). Closing noun חַרְבֶּךָ (‘your sword,’ H2719, paralleled by יָדְךָ ‘your hand’ in v. 14) functions as an adverbial accusative of instrument (‘by your sword,’ primary tiers), though some construe it appositionally to רָשָׁע (‘from the wicked, [who is] your sword,’ i.e., an instrument of divine testing; compare Swete ῥομφαίαν σου)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-17-P3",
+      "is_poetry": true,
+      "analytical": "from men [by] your hand, O YHWH,\nfrom men of [this] fleeting-world, whose portion [is] in [this] life,\nand [with] your stored-treasure you fill their belly;\nthey are satisfied [with] sons, and they leave their surplus to their little-ones.",
+      "literary": "from mortals by your hand, O Yahweh,\nfrom people of the passing age whose share belongs to this life alone.\nTheir bellies you fill from your stored-up wealth;\nthey are sated with children and pass their surplus to their young.",
+      "dynamic": "rescue me by your hand, Yahweh, from such mortals,\nfrom people of this passing world whose only reward is in this life.\nYou fill their bellies with the good things you have stored up;\nthey have plenty of children and leave their surplus wealth to their little ones.",
+      "exegetical_note": "Swete 16:14. Notoriously dense syntactic crux continuing פַּלְּטָה (‘deliver me’) from v. 13 (3rd of 3× H3068 in ch. 17; Masoretic paseq after יָדְךָ). Doubles מִמְתִים (מַת, ‘men, mortals,’ H4962, 22× OT, 4× Psalms) with instrumental יָדְךָ (‘by your hand,’ H3027, parallel to חַרְבֶּךָ in v. 13) and מֵחֶלֶד (חֶלֶד, ‘fleeting duration, transient world,’ H2465, occurring only 5× OT: Job 11:17; Ps 17:14; 39:6; 49:2; 89:48), defining them as people whose חֶלְקָם (BDB חֵלֶק I, ‘portion, allotted share,’ H2506) lies solely בַּחַיִּים (BDB חַי I, ‘in [this earthly] life,’ H2416). Masoretic Ketiv/Qere (#2 of 2 in ch. 17): token 8 displays Ketiv וצפינך (noun צָפִין, H6840) vs. Qere וּצְפוּנְךָ (Qal passive participle of צָפַן, ‘your treasured/stored-up provision,’ H6845; Swete τῶν κεκρυμμένων σου); both carry the same ironic sense of material abundance (primary tiers follow Qere). Colon 4 contrasts earthly satiety (יִשְׂבְּעוּ בָנִים, ‘satisfied with sons/children,’ leaving יִתְרָם ‘their surplus,’ BDB יֶתֶר I H3499, to עוֹלְלֵיהֶם ‘their little ones,’ H5768) with David’s beatific satisfaction in v. 15. Curiously, Swete 16:14 (Codex Vaticanus) reads ἐχορτάσθησαν ὑείων (‘they were glutted with swine’s flesh’—a striking inner-Greek/textual divergence from υἱῶν ‘sons’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-17-P3",
+      "is_poetry": true,
+      "analytical": "As-for me, in righteousness I will gaze-upon your face;\nI will be satisfied, upon awaking, [with] your likeness [form].",
+      "literary": "As for me, in righteousness I will gaze upon your face;\nupon awaking, your very likeness will satisfy me.",
+      "dynamic": "As for me, because I am vindicated, I will see your face;\nwhen I awake, seeing your likeness will satisfy me completely.",
+      "exegetical_note": "Swete 16:15. Radiant climax contrasting emphatic אֲנִי (‘As for me’) against the worldly satiety of v. 14 through deliberate lexical echoes: צֶדֶק (‘righteousness / vindicated cause,’ forming an inclusio with v. 1), אֶחֱזֶה (BDB חָזָה I, ‘gaze upon,’ H2372, echoing v. 2), and cohortative אֶשְׂבְּעָה (‘I will be satisfied,’ H7646, inverting יִשְׂבְּעוּ in v. 14). Rare noun תְּמוּנָתֶךָ (‘your form, likeness,’ H8544, 10× OT, sole Psalms occurrence) directly recalls Num 12:8, where Moses uniquely gazes upon ‘the form of Yahweh’ (תְּמֻנַת יְהוָה). Hiphil infinitive construct בְהָקִיץ (BDB קִיץ I, ‘upon awaking,’ H6974, 23× OT, 7× Psalms) evokes both morning awakening in the sanctuary after the night vigil of v. 3 and, at a deeper canonical horizon, awakening from the sleep of death into God’s unveiled presence (cf. Dan 12:2; Swete 16:15 paraphrases ἐν τῷ ὀφθῆναι τὴν δόξαν σου, ‘when your glory appears’)."
+    }
+  ]
+}

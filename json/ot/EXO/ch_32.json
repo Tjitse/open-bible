@@ -1,0 +1,356 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 32,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-32-P1",
+      "title": "The Golden Calf and the Syncretistic Festival",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "EXO-32-P2",
+      "title": "Yahweh’s Wrath and Moses’s First Intercession",
+      "start_verse": 7,
+      "end_verse": 14
+    },
+    {
+      "id": "EXO-32-P3",
+      "title": "Moses Descends, Shatters the Tablets, and Confronts Aaron",
+      "start_verse": 15,
+      "end_verse": 24
+    },
+    {
+      "id": "EXO-32-P4",
+      "title": "The Zeal of the Levites",
+      "start_verse": 25,
+      "end_verse": 29
+    },
+    {
+      "id": "EXO-32-P5",
+      "title": "Moses’s Plea for Atonement and the Plague",
+      "start_verse": 30,
+      "end_verse": 35
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-32-P1",
+      "is_poetry": false,
+      "analytical": "And the people saw that Moses delayed to come down from the mountain, and the people assembled against Aaron and said to him, “Arise, make for us gods [or: a god] who will go before our face, for this Moses, the man who brought us up from [the] land of Egypt—we do not know what has become of him.”",
+      "literary": "When the people saw that Moses delayed coming down from the mountain, the people gathered around Aaron and said to him, “Come, make us gods who will go before us; as for this Moses, the man who brought us up out of the land of Egypt, we do not know what has happened to him.”",
+      "dynamic": "When the people saw how long Moses was taking to come down from the mountain, they crowded around Aaron and demanded, “Come on, make gods for us to lead the way! As for this fellow Moses, the man who brought us up out of Egypt, we have no idea what has happened to him.”",
+      "exegetical_note": "WLC opens a paragraph break launching the Golden Calf crisis immediately after Yahweh hands Moses the two stone tablets (31:18). DIVINE-NAME AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 13× across Exodus 32 (vv. 5, 7, 9, 11 [2×], 14, 26, 27, 29, 30, 31, 33, 35); H430 (אֱלֹהִים) occurs 9× (vv. 1, 4, 8, 11, 16 [2×], 23, 27, 31); H113 (אָדוֹן) occurs 1× (v. 22, human address ‘my lord’); zero H3069, H3050, H136, or H410 occur in ch. 32. KETIV/QERE AUDIT: One Masoretic K/Q pair occurs at 32:19 (מידו / מִיָּדָיו). POETRY AUDIT: Strictly 32:18 is marked poetic (4-line parity). VERIFIED QUMRAN DSS BOUNDS FOR EXODUS 32: 4QpaleoExodᵐ (4Q22, DJD IX) preserves fragmentary portions across ch. 32 within its 6:25–37:16 span (notably sharing SP’s Deut 9:20 Aaron-intercession insertion after 32:10); no other verified Qumran Exodus scroll is extant in ch. 32. FIVE OSHB GLOSS OVERRIDES: (1) Polel qatal בֹשֵׁשׁ (‘delayed, lingered,’ בּוּשׁ H954; only 2× OT in Polel: here and Judg 5:28; Swete LXX κεχρόνικεν) prints ‘be ashamed’; (2) both tokens of הָעָם (‘the people,’ H5971a) print ‘kinsman’; (3) עַל (‘against / around,’ H5921, conveying hostile mob pressure with Niphal וַיִּקָּהֵל; Swete LXX συνέστη ἐπί) prints ‘forasmuch as’; (4) Qal imperative קוּם (‘Arise / Come,’ H6965) prints ‘Leb Qamay’; (5) אֱלֹהִים (‘gods,’ H430) prints ‘rulers; judges; divine ones; angels.’ Crucially, Hebrew pairs אֱלֹהִים with plural yiqtol יֵלְכוּ (‘who will go’; Swete LXX θεοὺς οἳ προπορεύσονται), exposing the people’s syncretistic clamor for visible guiding deities (or a visible divine emblem) in place of the absent mediator, whom they dismiss contemptuously as זֶה מֹשֶׁה הָאִישׁ (‘this Moses, the man’; cf. Acts 7:40)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-32-P1",
+      "is_poetry": false,
+      "analytical": "And Aaron said to them, “Tear off [the] rings of gold which [are] in [the] ears of your wives, your sons, and your daughters, and bring [them] to me.”",
+      "literary": "And Aaron said to them, “Take off the gold rings that are in the ears of your wives, your sons, and your daughters, and bring them to me.”",
+      "dynamic": "Aaron told them, “Take off the gold earrings that your wives, your sons, and your daughters are wearing, and bring them to me.”",
+      "exegetical_note": "Piel imperative פָּרְקוּ (‘tear off, pull off,’ פָּרַק H6561; Swete LXX Περιέλεσθε) calls for the gold jewelry acquired when Israel plundered Egypt (3:22; 12:35–36)—gold that Yahweh had just designated for the Tabernacle sanctuary (25:3; 35:22) is here diverted into idolatry. Notice that נִזְמֵי הַזָּהָב (‘gold rings,’ נֶזֶם H5141, denoting either nose rings or earrings) is explicitly qualified by בְּאָזְנֵי (‘in the ears of’; Swete LXX τὰ ἐνώτια τὰ χρυσᾶ). MT lists wives, sons, and daughters (נְשֵׁיכֶם בְּנֵיכֶם וּבְנֹתֵיכֶם), whereas Swete LXX omits ‘your sons’ (τῶν γυναικῶν ὑμῶν καὶ θυγατέρων)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-32-P1",
+      "is_poetry": false,
+      "analytical": "So all the people tore off from themselves the rings of gold which [were] in their ears, and they brought [them] to Aaron.",
+      "literary": "So all the people took off the gold rings that were in their ears and brought them to Aaron.",
+      "dynamic": "So all the people took off their gold earrings and brought them to Aaron.",
+      "exegetical_note": "OSHB OVERRIDE: הָעָם (‘the people,’ H5971a) prints ‘kinsman.’ Reflexive Hithpael wayyiqtol וַיִּתְפָּרְקוּ (‘tore off from themselves,’ פָּרַק H6561) emphasizes eager, immediate compliance—contrasting sharply with the passive evasion Aaron will later invent in v. 24. Notice how the collective subject כָּל־הָעָם (‘all the people’) governs plural verbs and plural suffixes (בְּאָזְנֵיהֶם ‘in their ears,’ showing the men wore earrings alongside wives and children, or summarizing the whole community; Swete LXX agrees closely)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-32-P1",
+      "is_poetry": false,
+      "analytical": "And he took [it] from their hand, and he formed [fashioned] it with the graving-tool, and he made it a calf of cast-metal. And they said, “These [are] your gods [or: your god], O Israel, who brought you up from [the] land of Egypt!”",
+      "literary": "He received the gold from their hand, fashioned it with a graving tool, and made it into a cast calf. Then they said, “These are your gods, O Israel, who brought you up out of the land of Egypt!”",
+      "dynamic": "Aaron took the gold from them, shaped it with an engraving tool, and cast it into the statue of a calf. Then the people shouted, “Israel, these are your gods, who brought you up out of the land of Egypt!”",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) מַסֵּכָה (‘cast metal / molten image,’ H4541a, from נָסַךְ ‘pour out [molten metal]’; Swete LXX μόσχον χωνευτόν) prints erroneous homograph gloss H4541b (‘woven stuff; web; covering’)! (2) אֱלֹהֶיךָ (‘your gods,’ H430) prints ‘rulers; judges; divine ones; angels.’ PHILOLOGICAL CRUX ON וַיָּצַר אֹתוֹ בַּחֶרֶט: Two classical parses exist—(a) following OSHB morphology (Qal wayyiqtol of locked H3335 יָצַר ‘form, fashion’ + H2747 חֶרֶט ‘graving tool / stylus,’ 2× OT: here and Isa 8:1) and Swete LXX (ἔπλασεν αὐτὰ ἐν τῇ γραφίδι), meaning Aaron shaped a wooden or wax core or chased the cast metal with an engraving tool; (b) reading Qal wayyiqtol of צוּר II (‘bind, tie up’) + חֶרֶט II (‘cloth bag,’ cf. 2 Kgs 5:23 חֲרִטִים), meaning he tied up the gold in a pouch before casting. Main tiers follow OSHB and Swete LXX. PLURAL SYNTAX FOR A SINGLE CALF: Though עֵגֶל מַסֵּכָה (‘a calf of cast metal,’ עֵגֶל H5695) is singular, the people’s acclamation uses plural demonstrative אֵלֶּה (‘These’) and plural verb הֶעֱלוּךָ (‘who brought you up’; Swete LXX plural Οὗτοι οἱ θεοί σου ... οἵτινες ἀνεβίβασάν σε), foreshadowing Jeroboam’s twin calves in 1 Kgs 12:28 and exposing syncretism even if intended as a pedestal or emblem for Yahweh. Note Swete LXX shifts plural וַיֹּאמְרוּ (‘they said’) to singular καὶ εἶπεν (‘and he said,’ attributing the acclamation to Aaron himself)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-32-P1",
+      "is_poetry": false,
+      "analytical": "And Aaron saw [this], and he built an altar before its face; and Aaron proclaimed and said, “A pilgrim-festival to YHWH tomorrow!”",
+      "literary": "When Aaron saw this, he built an altar before it, and Aaron proclaimed, “Tomorrow shall be a festival to Yahweh!”",
+      "dynamic": "When Aaron saw how they responded, he built an altar in front of the calf and announced, “Tomorrow will be a festival to Yahweh!”",
+      "exegetical_note": "DIVINE NAME: First of 13× H3068 (יְהוָה) in Exodus 32. Locked Pentateuch vocabulary: בָּנָה (‘built,’ H1129), מִזְבֵּחַ (‘altar,’ H4196), and חַג (‘pilgrim-festival / festival,’ H2282; Swete LXX Ἑορτὴ τοῦ κυρίου αὔριον). Aaron’s proclamation חַג לַיהוָה מָחָר (‘A festival to Yahweh tomorrow!’) starkly illuminates the nature of Israel’s apostasy: rather than explicitly renouncing Yahweh’s name, Aaron attempts to co-opt and channel the crowd’s bull-calf iconography into Yahwistic worship—directly violating the Second Commandment’s ban on carved or cast images (20:4, 23)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-32-P1",
+      "is_poetry": false,
+      "analytical": "And they rose early on the next day, and they offered up burnt-offerings and brought near peace-offerings; and the people sat down to eat and to drink, and they rose up to make-sport [revel].",
+      "literary": "So they rose early the next morning and offered burnt offerings and brought peace offerings; and the people sat down to eat and drink, and rose up to revel.",
+      "dynamic": "Early the next morning the people got up, offered burnt offerings, and presented fellowship offerings. Then they sat down to eat and drink, and got up to indulge in wild revelry.",
+      "exegetical_note": "TWO OSHB OVERRIDES: (1) הָעָם (‘the people,’ H5971a) prints ‘kinsman’; (2) וַיָּקֻמוּ (‘and they rose up,’ קוּם H6965) prints ‘Leb Qamay.’ Locked sacrificial terms עֹלֹת (‘burnt offerings,’ H5930) and שְׁלָמִים (‘peace offerings’ in OAV/OLV, ‘fellowship offerings’ in ODV, H8002; Swete LXX θυσίαν σωτηρίου ‘sacrifice of salvation’) show the people parodying the very covenant ratification meal they had celebrated with Yahweh in 24:5–11! Notice the pairing of Qal infinitive construct לֶאֱכֹל (‘to eat’) with Qal infinitive absolute וְשָׁתוֹ (‘and drinking’) before Piel infinitive construct לְצַחֵק (‘to make sport, laugh, play, revel,’ צָחַק H6711; Swete LXX παίζειν, quoted directly by Paul in 1 Cor 10:7). Across Genesis (26:8; 39:14, 17), Piel צָחַק carries unmistakable sensual and licentious overtones alongside boisterous feasting, anticipating Moses’s dismay at the people’s unrestrained chaos in v. 25. Swete LXX keeps singular verbs for the opening sacrifices (ὀρθρίσας ... ἀνεβίβασεν ... προσήνεγκεν, continuing Aaron as subject from v. 5)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-32-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, “Go, descend! For your people whom you brought up from [the] land of Egypt have acted corruptly.",
+      "literary": "Then Yahweh spoke to Moses, “Go, go down, for your people, whom you brought up out of the land of Egypt, have acted corruptly.",
+      "dynamic": "Then Yahweh said to Moses, “Go down at once, because your people, whom you brought up out of Egypt, have corrupted themselves.",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 2 (vv. 7–14), shifting abruptly back to the summit of Sinai. DIVINE NAME: Second of 13× H3068 in ch. 32. OSHB OVERRIDE: עַמְּךָ (‘your people,’ H5971a) prints ‘kinsman.’ Twin asyndetic imperatives לֶךְ־רֵד (‘Go, go down!’) convey urgent crisis (Swete LXX expands to Βάδιζε τὸ τάχος ἐντεῦθεν, κατάβηθι ‘Go quickly from here, descend!’). Piel qatal שִׁחֵת (שָׁחַת H7843, ‘acted corruptly / ruined themselves,’ recalling pre-Flood corruption in Gen 6:11–12; Swete LXX ἠνόμησεν ‘acted lawlessly’) stands beside a chilling relational distancing: Yahweh calls Israel עַמְּךָ אֲשֶׁר הֶעֱלֵיתָ (‘your people whom you brought up’), detaching himself from covenant ownership—language Moses will boldly turn right back upon Yahweh in v. 11 (‘your people whom you brought out’). Yahweh’s speech continues through v. 8."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-32-P2",
+      "is_poetry": false,
+      "analytical": "They have turned aside quickly from the way which I commanded them; they have made for themselves a calf of cast-metal, and they have bowed down to it and sacrificed to it, and they have said, ‘These [are] your gods, O Israel, who brought you up from [the] land of Egypt!’”",
+      "literary": "They have quickly turned aside from the way that I commanded them; they have made for themselves a cast calf, bowed down to it, sacrificed to it, and declared, ‘These are your gods, O Israel, who brought you up out of the land of Egypt!’”",
+      "dynamic": "How quickly they have turned away from the path I commanded them to follow! They have cast a metal calf for themselves, bowed down to it, offered sacrifices to it, and declared, ‘Israel, these are your gods, who brought you up out of the land of Egypt!’”",
+      "exegetical_note": "TWO OSHB OVERRIDES: (1) מַסֵּכָה (‘cast metal,’ H4541a) prints ‘woven stuff; web; covering’; (2) אֱלֹהֶיךָ (‘your gods,’ H430) prints ‘rulers; judges; divine ones; angels.’ Piel infinitive absolute מַהֵר (‘quickly, speedily,’ H4118) underscores the breathtaking speed of Israel’s apostasy—barely forty days after swearing ‘All that Yahweh has spoken we will do’ (24:3, 7). Notice the indictment moves from sin against the Decalogue (‘the way I commanded them’) through manufacture (עָשׂוּ), worship (וַיִּשְׁתַּחֲווּ, Hishtaphel of חָוָה/שָׁחָה H7812), sacrifice (וַיִּזְבְּחוּ), and idolatrous confession. SWETE LXX DIVERGENCE: Swete LXX renders צִוִּיתִם (‘I commanded them’) as second-person ἐνετείλω αὐτοῖς (‘you commanded them’), omits both מַסֵּכָה (‘of cast metal’) and וַיִּזְבְּחוּ־לוֹ (‘and sacrificed to it’), and breaks the verse right after καὶ εἶπαν (‘and said’), printing the quoted acclamation as LXX 32:9. Closes Yahweh’s first speech begun in v. 7."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-32-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “I have seen this people, and behold, it [is] a stiff-necked people.",
+      "literary": "And Yahweh said to Moses, “I have seen this people, and indeed they are a stiff-necked people.",
+      "dynamic": "Then Yahweh added to Moses, “I have watched these people closely, and I see how stubborn and stiff-necked they are.",
+      "exegetical_note": "DIVINE NAME: Third of 13× H3068 in ch. 32. OSHB OVERRIDE: Both tokens of עַם (‘people,’ H5971a) print ‘kinsman.’ FIRST CANONICAL OCCURRENCE OF עַם־קְשֵׁה־עֹרֶף (‘a stiff-necked people,’ קָשֶׁה H7186 ‘hard/stiff’ + עֹרֶף H6203 ‘nape/back of the neck’)—a vivid agricultural metaphor of an intractable ox that tenses its neck muscles to resist the yoke and goad (recurring at 33:3, 5; 34:9; Deut 9:6, 13; Acts 7:51). MAJOR SWETE LXX OMISSION: Swete LXX omits MT 32:9 entirely (its v. 9 text consists solely of the concluding quote from MT 32:8, Οὗτοι οἱ θεοί σου, Ἰσραήλ..., jumping straight to MT 32:10). Yahweh’s second speech continues into v. 10."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-32-P2",
+      "is_poetry": false,
+      "analytical": "And now, let me alone, that my anger may burn against them and I may consume them; and I will make you into a great nation.”",
+      "literary": "Now leave me alone, so that my wrath may blaze against them and I may consume them; and from you I will make a great nation.”",
+      "dynamic": "Now leave me alone, so that my fierce anger may blaze against them and destroy them. Then I will make you into a great nation.”",
+      "exegetical_note": "THEOLOGICAL PARADOX & TEXT-CRITICAL EXPANSION: Hiphil imperative with paragogic he הַנִּיחָה לִּי (‘leave me alone / let go of me,’ נוּחַ/יָנַח H3240; Swete LXX ἔασόν με) implies that Moses’s intercessory grip actually restrains Yahweh’s judgment—a divine invitation disguised as a dismissal! Yahweh’s offer וְאֶעֱשֶׂה אוֹתְךָ לְגוֹי גָּדוֹל (‘and I will make you into a great nation,’ locked גּוֹי H1471) deliberately echoes the Abrahamic promise of Gen 12:2 (וְאֶעֶשְׂךָ לְגוֹי גָּדוֹל), testing whether Moses will accept personal elevation as a second Abraham or stake everything on Israel’s survival. Concrete idiom וְיִחַר־אַפִּי (lit. ‘and let my nostril/nose burn,’ חָרָה H2734 + אַף H639) expresses blazing divine indignation. VERIFIED QUMRAN DSS & SP EXPANSION: Between 32:10 and 32:11, both 4QpaleoExodᵐ (4Q22, DJD IX) and the Samaritan Pentateuch (SP) insert a harmonized expansion drawn from Deut 9:20 stating that Yahweh was also intensely angry with Aaron and ready to destroy him, and Moses interceded for Aaron too. MT and Swete LXX lack this addition. Closes Yahweh’s speech begun in v. 9."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-32-P2",
+      "is_poetry": false,
+      "analytical": "And Moses implored [the] face of YHWH his God and said, “Why, O YHWH, should your anger burn against your people, whom you brought out from [the] land of Egypt with great power and with a strong hand?",
+      "literary": "But Moses implored Yahweh his God and said, “O Yahweh, why does your anger burn against your people, whom you brought out of the land of Egypt with great power and with a mighty hand?",
+      "dynamic": "But Moses pleaded with Yahweh his God, “Yahweh, why should your anger blaze against your own people, whom you rescued from the land of Egypt with such great power and a mighty hand?",
+      "exegetical_note": "DIVINE NAME: Fourth and fifth of 13× H3068 in ch. 32 (both tokens preserved in OAV/OLV/ODV), alongside H430 אֱלֹהָיו (‘his God,’ overriding OSHB ‘rulers; judges’). THREE CRITICAL OSHB OVERRIDES: (1) Piel wayyiqtol וַיְחַל (‘implored, entreated the favor of,’ חָלָה II H2470, lit. ‘softened/stroked the face of’; Swete LXX ἐδεήθη) prints Qal gloss ‘be weak; sick’; (2) בְּכֹחַ (‘with power / might,’ H3581a; Swete LXX ἐν ἰσχύι) prints erroneous homograph gloss H3581b (‘chameleon’)! (3) בְּעַמֶּךָ (‘against your people,’ H5971a) prints ‘kinsman.’ Moses immediately reverses Yahweh’s distancing formula from v. 7: Israel is not ‘Moses’s people,’ but עַמֶּךָ אֲשֶׁר הוֹצֵאתָ (‘your people whom you brought out’). Note Swete LXX renders וּבְיָד חֲזָקָה (‘and with a strong hand’) as ἐν τῷ βραχίονί σου τῷ ὑψηλῷ (‘with your uplifted arm’). Moses’s intercession continues through v. 13."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-32-P2",
+      "is_poetry": false,
+      "analytical": "Why should [the] Egyptians say, saying, ‘With evil [intent] he brought them out, to kill them in the mountains and to consume them from upon [the] face of the ground’? Turn back from [the] burning of your anger, and relent concerning the evil [disaster] against your people.",
+      "literary": "Why should the Egyptians say, ‘With evil intent he brought them out, to kill them in the mountains and to consume them from the face of the earth’? Turn back from your blazing anger and relent concerning this disaster against your people.",
+      "dynamic": "Why let the Egyptians say, ‘He led them out with evil intent, just to slaughter them in the mountains and wipe them off the face of the earth’? Turn away from your fierce anger, and relent from bringing this disaster upon your people!",
+      "exegetical_note": "THREE OSHB OVERRIDES: Both tokens of עַל (מֵעַל ‘from upon,’ עַל ‘concerning,’ H5921) print ‘forasmuch as,’ and לְעַמֶּךָ (‘for/against your people,’ H5971a) prints ‘kinsman.’ Moses’s second argument appeals to Yahweh’s international reputation among the nations (מִצְרַיִם here collective ‘Egyptians,’ Swete LXX οἱ Αἰγύπτιοι; note Moses begins with rhetorical לָמָּה ‘Why?’, softened by Swete LXX to μή ποτε ‘lest ever’). Observe the poignant Hebrew paronomasia on locked H7451 רָעָה: the Egyptians will accuse Yahweh of acting בְּרָעָה (‘with evil intent’), so Moses pleads that Yahweh relent concerning הָרָעָה (‘the evil / calamity / disaster’) decreed against his people! Niphal imperative וְהִנָּחֵם (‘and relent / grieve / turn back in compassion,’ נָחַם H5162; Swete LXX ἵλεως γενοῦ ‘become propitious/merciful’) anticipates Yahweh’s response in v. 14. Locked H127 אֲדָמָה (‘ground’ in OAV; idiomatic ‘face of the earth’ in OLV/ODV matching common English idiom for פְּנֵי הָאֲדָמָה)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-32-P2",
+      "is_poetry": false,
+      "analytical": "Remember Abraham, Isaac, and Israel, your servants, to whom you swore by yourself, and you spoke to them, ‘I will multiply your seed like [the] stars of the heavens, and all this land of which I have spoken I will give to your seed, and they shall inherit [it] forever.’”",
+      "literary": "Remember Abraham, Isaac, and Israel, your servants, to whom you swore by your own self, and said to them, ‘I will multiply your offspring like the stars of heaven, and all this land that I have promised I will give to your offspring, and they shall inherit it forever.’”",
+      "dynamic": "Remember your servants Abraham, Isaac, and Israel! You swore to them by your own self and promised, ‘I will make your offspring as numerous as the stars in the sky, and I will give all this land I promised to your offspring, and it will be their inheritance forever.’”",
+      "exegetical_note": "CRITICAL OSHB MORPHOLOGICAL MIS-TAG: Token 9 בָּךְ (‘by yourself,’ בְּ + 2ms pausal suffix) is mis-tagged HR/Sp2fs (feminine singular) in OSHB; it is unambiguously masculine singular pausal addressing God (Swete LXX κατὰ σεαυτοῦ ‘by yourself,’ recalling Gen 22:16 ‘By myself I have sworn’ and echoed in Heb 6:13). Moses’s third and decisive plea invokes the unconditional patriarchal oath (זְכֹר ‘Remember!’ H2142 + locked עֲבָדֶיךָ ‘your servants’ H5650 + locked זֶרַע ‘seed / offspring’ H2233 bis + locked הַשָּׁמָיִם ‘the heavens / sky’ H8064 + locked הָאָרֶץ ‘the land’ H776). TEXTUAL VARIANT: MT deliberately uses the covenant name וּלְיִשְׂרָאֵל (‘and Israel,’ uniting the nation’s name with its patriarch!), whereas Swete LXX harmonizes to the standard triad καὶ Ἰακώβ (‘and Jacob’). Note also that Swete LXX shifts first-person אָמַרְתִּי (‘I spoke’) to second-person εἶπας (‘you said’) and omits the second ‘to your seed.’ Closes Moses’s intercession begun in v. 11."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-32-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH relented concerning the evil [disaster] which he had spoken to do to his people.",
+      "literary": "And Yahweh relented from the disaster that he had spoken of bringing on his people.",
+      "dynamic": "So Yahweh relented and did not bring on his people the disaster he had threatened.",
+      "exegetical_note": "DIVINE NAME: Sixth of 13× H3068 in ch. 32. TWO OSHB OVERRIDES: עַל (‘concerning,’ H5921) prints ‘forasmuch as,’ and לְעַמּוֹ (‘to his people,’ H5971a) prints ‘kinsman’—and note the quiet theological restoration: after calling Israel ‘your people’ in v. 7, the narrator once again calls Israel עַמּוֹ (‘his people’)! Niphal wayyiqtol וַיִּנָּחֶם (‘relented / was moved to compassion,’ נָחַם H5162) directly answers Moses’s imperative וְהִנָּחֵם in v. 12: Yahweh does not change in moral character or covenant faithfulness, but responds genuinely to prophetic intercession by turning from threatened annihilation (cf. Joel 2:13; Jonah 3:10; Amos 7:3, 6). Swete LXX softens the anthropopathy to καὶ ἱλάσθη Κύριος περιποιῆσαι τὸν λαὸν αὐτοῦ (‘and the Lord was propitiated to preserve his people’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-32-P3",
+      "is_poetry": false,
+      "analytical": "And Moses turned and went down from the mountain, and [the] two tablets of the testimony [were] in his hand—tablets written on both their sides; on this [side] and on that [side] they [were] written.",
+      "literary": "Then Moses turned and went down from the mountain with the two tablets of the testimony in his hand, tablets that were written on both sides; on the front and on the back they were written.",
+      "dynamic": "Then Moses turned and went down the mountain, carrying the two covenant tablets in his hand. They were inscribed on both sides, front and back.",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 3 (vv. 15–24), Moses’s descent from Sinai. Locked Pentateuch term עֵדוּת (‘testimony’ in OAV/OLV, ‘covenant tablets’ in ODV, H5715; Swete LXX τοῦ μαρτυρίου) links directly back to 31:18 (לֻחֹת הָעֵדֻת). Writing on both faces (מִשְּׁנֵי עֶבְרֵיהֶם מִזֶּה וּמִזֶּה, lit. ‘from their two sides, from this and from this’) left no blank surface for human tampering or unauthorized additions, reflecting ancient Near Eastern suzerainty treaty conventions. Notice that MT uses singular בְּיָדוֹ (‘in his hand’) here before shifting to dual Qere מִיָּדָיו (‘from his hands’) in v. 19; Swete LXX harmonizes proactively to plural ἐν ταῖς χερσὶν αὐτοῦ (‘in his hands’) and adds λίθιναι (‘of stone,’ harmonizing with 31:18)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-32-P3",
+      "is_poetry": false,
+      "analytical": "And the tablets—[the] work of God [were] they; and the writing—[the] writing of God [was] it, engraved upon the tablets.",
+      "literary": "The tablets were the work of God, and the writing was the writing of God, engraved upon the tablets.",
+      "dynamic": "The tablets themselves were the work of God, and the writing on them was God’s own writing, deeply engraved into the stone.",
+      "exegetical_note": "THREE OSHB OVERRIDES: Both tokens of אֱלֹהִים (‘God,’ H430) print ‘rulers; judges; divine ones; angels,’ and עַל (‘upon,’ H5921) prints ‘forasmuch as.’ Emphatic verbless clauses with independent resumptive pronouns הֵמָּה (‘they’) and הוּא (‘it’) heighten the priceless sacredness of these first tablets right before Moses shatters them in v. 19 (contrast 34:1, where Moses must quarry the replacement tablets himself!). Hapax legomenon Qal passive participle חָרוּת (‘engraved, incised,’ חָרַת H2801; Swete LXX κεκολαμμένη) occurs nowhere else in the Hebrew Bible (later celebrated in rabbinic midrash through wordplay between ḥārût ‘engraved’ and ḥērût ‘freedom’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-32-P3",
+      "is_poetry": false,
+      "analytical": "And Joshua heard [the] sound of the people in their shouting, and he said to Moses, “[The] sound of war [is] in the camp!”",
+      "literary": "When Joshua heard the noise of the people as they shouted, he said to Moses, “There is a sound of war in the camp!”",
+      "dynamic": "When Joshua heard the uproar of the people shouting, he said to Moses, “It sounds like the noise of battle in the camp!”",
+      "exegetical_note": "OSHB OVERRIDE: הָעָם (‘the people,’ H5971a) prints ‘kinsman.’ Joshua (יְהוֹשֻׁעַ H3091, Swete LXX Ἰησοῦς)—who had accompanied Moses partway up Sinai (24:13) and had commanded Israel’s defense against Amalek (17:9–13)—naturally interprets the roar below through a soldier’s ears. Rare noun בְּרֵעֹה (‘in its/their shouting,’ רֵעַ H7452, from רוּעַ ‘raise a shout’; only 3× OT: here, Mic 4:9, Job 36:33) displays the archaic 3ms suffix -ōh (written with he rather than vav, cf. פְרָעֹה in v. 25; Swete LXX plural participle κραζόντων ‘shouting’). Locked Pentateuch term מַחֲנֶה (‘camp,’ H4264)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-32-P3",
+      "is_poetry": true,
+      "analytical": "And he said,\n“There is not a sound of shouting of victory,\nand there is not a sound of shouting of defeat;\na sound of singing I [am] hearing!”",
+      "literary": "But he said,\n“Not the sound of shouting in victory,\nnor the sound of crying in defeat—\nthe sound of singing is what I hear.”",
+      "dynamic": "Moses replied,\n“That is not the sound of shouts of victory,\nand it is not the sound of cries of defeat;\nwhat I hear is the sound of singing.”",
+      "exegetical_note": "HARD POETRY LOCK & MASTERFUL TRIPLE PUN (עָנָה H6030): Sole poetic verse in Exodus 28–40 (formatted as poetry with strict 4-line parity across OAV, OLV, and ODV: prose speech introduction plus three rhythmic parallel cola). THREE CRITICAL OSHB OVERRIDES: All three tokens of עָנָה (H6030) print erroneous homograph gloss H6030d (‘dwell’)! In reality, MT builds an extraordinary homographic triple pun using identical consonants (ענות) across all three cola: (1) Qal infinitive construct עֲנוֹת גְּבוּרָה (‘shouting/answering of might/victory,’ גְּבוּרָה H1369); (2) Qal infinitive construct עֲנוֹת חֲלוּשָׁה (‘shouting of defeat/weakness,’ OT hapax חֲלוּשָׁה H2476, from חָלַשׁ ‘weaken/overwhelm’ in 17:13); and (3) a decisive shift in vocalization to Piel infinitive construct עַנּוֹת (with dagesh forte in nun, עָנָה IV ‘sing antiphonally / chant in revelry,’ cf. Miriam’s antiphonal song in 15:21!). SWETE LXX DIVERGENCE: Swete LXX renders all three forms with ἐξαρχόντων (‘of those leading [a chorus]’) and adds οἴνου (‘of wine’) in the third colon (ἀλλὰ φωνὴν ἐξαρχόντων οἴνου ἐγὼ ἀκούω ‘rather, the sound of those leading a song of wine I hear’), making the drunken festal carousing explicit."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-32-P3",
+      "is_poetry": false,
+      "analytical": "And it came to pass, as soon as he drew near to the camp and saw the calf and [the] dances, that Moses’s anger burned, and he threw the tablets from his hands and shattered them beneath the mountain.",
+      "literary": "As soon as he came near the camp and saw the calf and the dancing, Moses’s anger blazed, and he threw the tablets out of his hands and shattered them at the foot of the mountain.",
+      "dynamic": "As Moses approached the camp and saw the calf and the dancing, he burned with anger. He hurled the tablets from his hands and smashed them to pieces at the foot of the mountain.",
+      "exegetical_note": "MASORETIC KETIV/QERE HARD LOCK (מִיָּדָיו / מידו): Masoretic Ketiv writes defective singular מידו (‘from his hand,’ echoing singular בְּיָדוֹ in v. 15), whereas the traditional read text (Qere) vocalizes dual מִיָּדָיו (‘from his hands,’ omitting medial yod in archaic orthography). Following Charter §5.2, all three tiers adopt the Qere (‘from his hands’), which is directly confirmed by Swete LXX plural ἀπὸ τῶν χειρῶν αὐτοῦ (‘from his hands’; note LXX also expands ‘the tablets’ to τὰς δύο πλάκας ‘the two tablets’). CRITICAL OSHB MORPHOLOGICAL MIS-TAG: Token 11 אַף is mis-tagged HTa (affirmative particle ‘also/indeed’) in OSHB; it is unmistakably the noun אַף (‘anger/nose,’ H639) governing the idiom וַיִּחַר־אַף מֹשֶׁה (‘and Moses’s anger burned’), echoing Yahweh’s own burning anger in v. 10! Moses’s shattering of the tablets (Piel וַיְשַׁבֵּר ‘broke into pieces,’ שָׁבַר H7665) is no mere fit of temper: in ancient Near Eastern legal practice, smashing a treaty document publicly signified that the vassal had already broken the covenant. Locked מַחֲנֶה (‘camp,’ H4264)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-32-P3",
+      "is_poetry": false,
+      "analytical": "And he took the calf which they had made, and he burned [it] in the fire and ground [it] until it was fine [powder], and he scattered [it] upon [the] face of the water and caused [the] sons of Israel to drink [it].",
+      "literary": "Then he took the calf that they had made, burned it with fire, ground it to powder, scattered it on the surface of the water, and made the people of Israel drink it.",
+      "dynamic": "Then he took the calf they had made, burned it in the fire, and ground it into fine powder. He scattered the dust on the water and forced the Israelites to drink it.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (‘upon / on,’ H5921) prints ‘forasmuch as.’ Four relentless sequential verbs dismantle the idol completely: שָׂרַף (‘burned [melted/calcined] in the fire,’ H8313—whether burning a gilded wooden core or melting down solid gold), טָחַן (‘ground’ until Qal qatal דָּק ‘it was fine/pulverized,’ דָּקַק H1854), זָרָה (‘scattered,’ H2219; cf. Deut 9:21, where Moses casts the dust into the mountain brook descending from Sinai), and Hiphil וַיַּשְׁקְ (‘made them drink,’ שָׁקָה H8248). Forcing Israel to ingest the powdered remains of their shattered deity both exposes the impotence of idols (reduced to dust and human waste) and recalls the covenant-infidelity ordeal of bitter water in Num 5:17–24. Swete LXX renders עַל־פְּנֵי הַמַּיִם as ὑπὸ τὸ ὕδωρ (‘under/into the water’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-32-P3",
+      "is_poetry": false,
+      "analytical": "And Moses said to Aaron, “What did this people do to you, that you have brought upon them a great sin?”",
+      "literary": "And Moses said to Aaron, “What did this people do to you that you have brought such a great sin upon them?”",
+      "dynamic": "Moses demanded of Aaron, “What did these people ever do to you, that you led them into such a terrible sin?”",
+      "exegetical_note": "TWO OSHB OVERRIDES: הָעָם (‘the people,’ H5971a) prints ‘kinsman,’ and עָלָיו (‘upon it/them,’ H5921) prints ‘forasmuch as.’ Moses’s piercing rhetorical question—echoing Abimelech’s rebuke to Abraham in Gen 20:9—cuts straight to leadership responsibility: Aaron cannot pass blame to the mob, because he actively ‘brought upon them’ (Hiphil הֵבֵאתָ) חֲטָאָה גְדֹלָה (‘a great sin,’ H2401 + H1419; an idiom recurring in vv. 30–31 and elsewhere in the ANE specifically for grave breach of covenant or marital fidelity). Notice MT’s collective singular suffix עָלָיו (‘upon it [the people]’), which Swete LXX pluralizes to ἐπ᾽ αὐτούς (‘upon them’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-32-P3",
+      "is_poetry": false,
+      "analytical": "And Aaron said, “Let not [the] anger of my lord burn; you yourself know the people, that they [are set] on evil.",
+      "literary": "And Aaron said, “Do not let my lord’s anger burn; you yourself know this people, that they are bent on evil.",
+      "dynamic": "Aaron replied, “Do not be angry, my lord! You know yourself how bent on evil these people are.",
+      "exegetical_note": "HUMAN H113 LOCK (‘my lord’): Aaron addresses his younger brother Moses deferentially as אֲדֹנִי (‘my lord,’ H113 אָדוֹן + 1cs suffix—strictly lowercase across all three tiers, never confused with divine H136 אֲדֹנָי; Swete LXX κύριε). CRITICAL OSHB MORPHOLOGICAL MIS-TAG & GLOSS OVERRIDE: Token 5 אַף is again mis-tagged HTa (affirmative particle) in OSHB when it is unambiguously noun H639 אַף (‘anger/nose’) with jussive אַל־יִחַר (‘let not burn’); token 10 הָעָם (‘the people,’ H5971a) prints ‘kinsman.’ Concrete predicate clause כִּי בְרָע הוּא (lit. ‘that in evil [is] it,’ locked H7451 רַע) depicts Israel as steeped in or inclined toward evil (Swete LXX paraphrases τὸ ὅρμημα τοῦ λαοῦ τούτου ‘the headlong impulse of this people,’ and adds πρὸς Μωυσῆν ‘to Moses’). Aaron’s defense continues through v. 24."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EXO-32-P3",
+      "is_poetry": false,
+      "analytical": "And they said to me, ‘Make for us gods who will go before our face; for this Moses, the man who brought us up from [the] land of Egypt—we do not know what has become of him.’",
+      "literary": "For they said to me, ‘Make us gods who will go before us; as for this Moses, the man who brought us up out of the land of Egypt, we do not know what has happened to him.’",
+      "dynamic": "They said to me, ‘Make gods for us to lead the way! As for this fellow Moses, the man who brought us up out of Egypt, we have no idea what has happened to him.’",
+      "exegetical_note": "OSHB OVERRIDE: אֱלֹהִים (‘gods,’ H430) prints ‘rulers; judges; divine ones; angels.’ Aaron repeats the people’s demand from v. 1 almost verbatim—still retaining plural אֱלֹהִים + plural יֵלְכוּ (‘gods who will go’) and the disparaging reference to ‘this Moses, the man’—while subtly omitting their opening imperative קוּם (‘Arise!’) and keeping the spotlight on their restlessness rather than his own complicity (Swete LXX matches v. 1 nearly word for word)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EXO-32-P3",
+      "is_poetry": false,
+      "analytical": "So I said to them, ‘Whoever has gold, tear [it] off from yourselves!’ And they gave [it] to me, and I threw it into the fire, and out came this calf!”",
+      "literary": "So I said to them, ‘Let any who have gold take it off.’ They gave it to me, and I threw it into the fire, and out came this calf!”",
+      "dynamic": "So I told them, ‘Whoever has any gold, take it off!’ They handed it to me, I threw it into the fire, and out came this calf!”",
+      "exegetical_note": "OSHB MORPHOLOGICAL ALERT: Token 8 וָאַשְׁלִכֵהוּ (‘and I threw it,’ Hiphil wayyiqtol 1cs of שָׁלַךְ H7993) is tagged with suffix Sp3mp in OSHB, whereas the suffix -ēhû is unambiguously 3ms (‘it,’ referring to singular collective זָהָב ‘gold’). Aaron’s feeble, comically evasive excuse—condensed to a bare ‘I threw it into the fire, and out came [וַיֵּצֵא] this calf!’—blatantly erases his own deliberate craftsmanship with the graving tool, his casting of the idol, and his altar-building proclamation in vv. 4–5 (Swete LXX agrees closely, merely omitting the object pronoun on ἔρριψα). Closes Aaron’s reply begun in v. 22."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EXO-32-P4",
+      "is_poetry": false,
+      "analytical": "And Moses saw the people, that they [were] broken-loose [out of control]—for Aaron had let them break loose to [be] a derision among those who rise against them.",
+      "literary": "When Moses saw that the people had broken loose—for Aaron had let them run wild, becoming a derision among their foes—",
+      "dynamic": "Moses saw that the people were completely out of control, because Aaron had let them run wild and become a laughingstock to their enemies.",
+      "exegetical_note": "FOUR CRITICAL OSHB OVERRIDES: (1–2) Both Qal passive participle פָרֻעַ (‘broken loose, unrestrained, out of control’) and Qal qatal פְרָעֹה (‘he had let them break loose,’ with archaic 3ms suffix -ōh, cf. בְּרֵעֹה in v. 17) come from פָּרַע II (H6544b, ‘let loose, unbind, run wild’; Swete LXX διεσκέδασται / διεσκέδασεν ‘scattered/dispersed’), NEVER OSHB homograph gloss H6544a (‘act as leader; lead’)! (3) הָעָם (‘the people,’ H5971a) prints ‘kinsman.’ (4) בְּקָמֵיהֶם (‘among those rising against them / their foes,’ Qal active participle of קוּם H6965) prints ‘Leb Qamay’! OT HAPAX LEGOMENON: Feminine noun לְשִׁמְצָה (‘for derision / whispered scorn / mockery,’ H8103; Swete LXX ἐπίχαρμα ‘object of malicious gloating’) occurs strictly here in the Old Testament (related to שֶׁמֶץ ‘whisper’ in Job 4:12; 26:14). Notice OLV uses an em-dash here to bridge smoothly into Moses’s decisive action in v. 26 (just as Hebrew links the circumstantial observation directly to the action of v. 26)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EXO-32-P4",
+      "is_poetry": false,
+      "analytical": "Then Moses stood in [the] gate of the camp and said, “Who [is] for YHWH? To me!” And all [the] sons of Levi gathered themselves to him.",
+      "literary": "Moses stood in the gate of the camp and said, “Who is on Yahweh’s side? Come to me!” And all the sons of Levi gathered around him.",
+      "dynamic": "So Moses stood at the entrance to the camp and shouted, “Whoever is for Yahweh, come to me!” And all the Levites rallied to him.",
+      "exegetical_note": "DIVINE NAME: Seventh of 13× H3068 in ch. 32. Locked מַחֲנֶה (‘camp,’ H4264). Moses’s terse, verbless rallying cry מִי לַיהוָה אֵלָי (lit. ‘Who [is] to/for YHWH? Unto me!’) forces an immediate covenantal dividing line (Swete LXX supplies an imperative verb: Τίς πρὸς Κύριον; ἴτω πρὸς μέ ‘Who is for the Lord? Let him come to me!’). Niphal wayyiqtol וַיֵּאָסְפוּ (‘gathered themselves,’ אָסַף H622) records the unanimous response of כָּל־בְּנֵי לֵוִי (‘all the sons of Levi,’ Moses’s and Aaron’s own tribe), inaugurating Levi’s decisive transformation from the violent curse of Gen 49:5–7 into consecrated covenant guardians (v. 29; Deut 33:8–11; Mal 2:4–6)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EXO-32-P4",
+      "is_poetry": false,
+      "analytical": "And he said to them, “Thus says YHWH, [the] God of Israel: ‘Put each man his sword upon his thigh; pass through and return from gate to gate in the camp, and kill each man his brother, and each man his companion, and each man his neighbor [relative].’”",
+      "literary": "And he said to them, “Thus says Yahweh, the God of Israel: ‘Each of you, fasten your sword to your side; go back and forth through the camp from gate to gate, and kill—each one his brother, his companion, and his neighbor.’”",
+      "dynamic": "He told them, “This is what Yahweh, the God of Israel, says: ‘Each of you, strap a sword to your side. Go back and forth through the camp from one gate to the other, and kill your own brothers, friends, and neighbors.’”",
+      "exegetical_note": "DIVINE NAME: Eighth of 13× H3068 in ch. 32, paired with H430 אֱלֹהֵי (‘God of,’ overriding OSHB ‘rulers; judges’) in the solemn prophetic messenger formula כֹּה־אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל (‘Thus says Yahweh, the God of Israel,’ recalling 5:1). OSHB OVERRIDE: עַל (‘upon / on,’ H5921) prints ‘forasmuch as.’ Locked מַחֲנֶה (‘camp,’ H4264). The execution order enforces the death penalty for brazen idolatry stipulated in the Covenant Code (22:20 [MT 22:19]) without nepotism or partiality across every circle of kinship and intimacy: אָחִיו (‘his brother,’ H251), רֵעֵהוּ (‘his companion/friend,’ H7453), and קְרֹבוֹ (‘his near one / neighbor / relative,’ H7138). SWETE LXX OMISSION: Swete LXX preserves only the first and third terms (τὸν ἀδελφὸν αὐτοῦ ... τὸν ἔγγιστα αὐτοῦ), omitting רֵעֵהוּ."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EXO-32-P4",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Levi did according to [the] word of Moses; and there fell from the people on that day about three thousand men.",
+      "literary": "The sons of Levi did according to the word of Moses, and that day about three thousand men of the people fell.",
+      "dynamic": "The Levites carried out Moses’s command, and about three thousand of the people died that day.",
+      "exegetical_note": "OSHB OVERRIDE: הָעָם (‘the people,’ H5971a) prints ‘kinsman.’ Locked Pentateuch noun דָּבָר (‘word,’ H1697; Swete LXX καθὰ ἐλάλησεν αὐτοῖς Μωυσῆς ‘as Moses spoke to them’). Singular Qal wayyiqtol וַיִּפֹּל (‘and there fell,’ נָפַל H5307) governs the collective quantified subject כִּשְׁלֹשֶׁת אַלְפֵי אִישׁ (‘about three thousand men,’ out of a camp numbering over six hundred thousand adult men in 12:37; 38:26—signifying targeted judicial judgment against unrepentant ringleaders rather than wholesale extermination). Notice the striking canonical contrast in Acts 2:41, where at Pentecost—traditionally linked to the giving of the law at Sinai—about three thousand lives are saved."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EXO-32-P4",
+      "is_poetry": false,
+      "analytical": "And Moses said, “Fill your hand [ordain yourselves] today for YHWH—for each man [has been] against his son and against his brother—so that he may bestow upon you today a blessing.”",
+      "literary": "And Moses said, “Today you have been ordained to Yahweh’s service—each one even at the cost of his son and brother—so that he may grant you a blessing today.”",
+      "dynamic": "Then Moses told them, “Today you have been dedicated to Yahweh’s service—even at the cost of your own sons and brothers—so that he may grant you a blessing today.”",
+      "exegetical_note": "DIVINE NAME: Ninth of 13× H3068 in ch. 32. OSHB OVERRIDE: עֲלֵיכֶם (‘upon you,’ H5921) prints ‘forasmuch as.’ ORDINATION IDIOM & VERBAL CRUX: Technical priestly idiom מִלֵּא יָד (‘fill the hand,’ i.e., install/ordain into sacred office, matching 28:41; 29:9, 29, 33, 35) appears in MT as Qal imperative plural מִלְאוּ יֶדְכֶם (‘Fill your hand / Ordain yourselves!’—preserved literally in OAV), whereas Swete LXX reads aorist indicative Ἐπληρώσατε τὰς χεῖρας ὑμῶν (‘You have filled [consecrated] your hands,’ treating the Levites’ costly loyalty just performed in vv. 27–28 as the very act that ordained them, reflected idiomatically in OLV/ODV). The concise elliptical clause כִּי אִישׁ בִּבְנוֹ וּבְאָחִיו (‘for each man [acted] against his son and against his brother,’ echoed in Moses’s blessing of Levi in Deut 33:9) explains why Yahweh grants them בְּרָכָה (‘a blessing,’ H1293)—overturning Jacob’s ancient curse upon Levi’s scattered sword (Gen 49:5–7) into sacred guardianship of Israel’s sanctuary."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "EXO-32-P5",
+      "is_poetry": false,
+      "analytical": "And it came to pass on the next day that Moses said to the people, “You yourselves have sinned a great sin; and now I will go up to YHWH—perhaps I can make-atonement on behalf of your sin.”",
+      "literary": "The next day Moses said to the people, “You have sinned a great sin. And now I will go up to Yahweh; perhaps I can make atonement for your sin.”",
+      "dynamic": "The next day Moses said to the people, “You have committed a terrible sin. Now I will go back up to Yahweh; perhaps I can make atonement for your sin.”",
+      "exegetical_note": "DIVINE NAME: Tenth of 13× H3068 in ch. 32 (note Swete LXX replaces MT אֶל־יְהוָה with πρὸς τὸν θεόν ‘to God’!). OSHB OVERRIDE: הָעָם (‘the people,’ H5971a) prints ‘kinsman.’ Emphatic independent pronoun אַתֶּם (‘You yourselves’) opens the solemn indictment חֲטָאתֶם חֲטָאָה גְדֹלָה (‘you have sinned a great sin,’ echoing v. 21). Locked Piel cohortative אֲכַפְּרָה (‘make atonement / cover over,’ כָּפַר H3722; Swete LXX ἐξιλάσωμαι) paired with humble adverb אוּלַי (‘perhaps,’ H194; Swete LXX converts to purpose clause ἵνα) underscores that atonement for high-handed covenant treason cannot be presumed—it rests wholly upon Yahweh’s sovereign mercy. Locked H2403 חַטַּאתְכֶם (‘your sin’)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "EXO-32-P5",
+      "is_poetry": false,
+      "analytical": "So Moses returned to YHWH and said, “Ah! This people has sinned a great sin, and they have made for themselves gods of gold.",
+      "literary": "So Moses returned to Yahweh and said, “Ah, this people has sinned a great sin; they have made gods of gold for themselves.",
+      "dynamic": "So Moses went back up to Yahweh and cried out, “Oh, what a terrible sin these people have committed! They have made gods of gold for themselves.",
+      "exegetical_note": "DIVINE NAME: Eleventh of 13× H3068 in ch. 32. TWO OSHB OVERRIDES: הָעָם (‘the people,’ H5971a) prints ‘kinsman,’ and אֱלֹהֵי (‘gods of,’ H430) prints ‘rulers; judges; divine ones; angels.’ Urgent particle of entreaty אָנָּא (‘Ah! / Alas! / Please!,’ H577; Swete LXX Δέομαι, κύριε ‘I beseech you, Lord’) launches Moses’s agonized confession without a trace of Aaron’s excuses: he names Israel’s offense directly as אֱלֹהֵי זָהָב (‘gods of gold,’ echoing the prohibition of 20:23 ‘gods of gold you shall not make for yourselves’). Moses’s plea continues directly into the famous broken sentence of v. 32."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "EXO-32-P5",
+      "is_poetry": false,
+      "analytical": "And now, if you will lift [forgive] their sin—and if not, blot me out, please, from your scroll [book] which you have written.”",
+      "literary": "But now, if you will forgive their sin—and if not, please blot me out of your book that you have written.”",
+      "dynamic": "Now, please, if you will forgive their sin—but if not, then blot my name out of the book you have written.”",
+      "exegetical_note": "CELEBRATED APOSIOPESIS & CRITICAL OSHB OVERRIDE: (1) OSHB OVERRIDE: Qal imperative + 1cs suffix מְחֵנִי (‘blot me out / wipe me out,’ מָחָה I H4229a; Swete LXX ἐξάλειψόν με) prints erroneous homograph gloss H4229b (‘full of marrow’)! (2) RHETORICAL APOSIOPESIS LOCK: MT deliberately leaves the first conditional clause unfinished—וְעַתָּה אִם־תִּשָּׂא חַטָּאתָם וְאִם־אַיִן (‘And now, if you will lift/forgive [נָשָׂא H5375] their sin—and if not...’)—dropping the expected apodosis (‘forgive!’ or ‘well and good!’) in raw emotional intensity. All three tiers faithfully preserve MT’s poignant silence with an em-dash (—). TEXT-CRITICAL DIVERGENCE: Both the Samaritan Pentateuch (adding imperative שא) and Swete LXX (εἰ μὲν ἀφεῖς αὐτοῖς τὴν ἁμαρτίαν αὐτῶν, ἄφες ‘if you forgive them their sin, forgive!’) smooth the grammar by supplying the missing imperative. Moses offers to surrender his own place in Yahweh’s heavenly register of the living (סֵפֶר H5612, cf. Ps 69:28 [MT 69:29]; Dan 12:1; Mal 3:16; Rev 3:5; 20:12) for the sake of guilty Israel—a self-sacrificial intercession directly echoed by Paul in Rom 9:3. Closes Moses’s plea begun in v. 31."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "EXO-32-P5",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Whoever has sinned against me, him I will blot out from my scroll [book].",
+      "literary": "But Yahweh said to Moses, “Whoever has sinned against me, I will blot out of my book.",
+      "dynamic": "Yahweh answered Moses, “Whoever has sinned against me is the one I will blot out of my book.",
+      "exegetical_note": "DIVINE NAME: Twelfth of 13× H3068 in ch. 32. CRITICAL OSHB OVERRIDE: Qal yiqtol 1cs + 3ms suffix אֶמְחֶנּוּ (‘I will blot him out,’ מָחָה I H4229a; Swete LXX ἐξαλείψω αὐτούς) prints erroneous homograph gloss H4229b (‘full of marrow’)! Yahweh declines Moses’s offer of vicarious erasure and affirms individual moral accountability (anticipating Deut 24:16; Ezek 18:4, 20): Moses’s own sinless standing cannot erase the guilt of unrepentant rebels (pointing forward canonically to a greater Mediator). Note Swete LXX omits לִי (‘against me’) and pluralizes the object suffix to αὐτούς (‘them’). Yahweh’s response continues into v. 34."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "EXO-32-P5",
+      "is_poetry": false,
+      "analytical": "And now, go, lead the people to [the place] of which I spoke to you; behold, my angel will go before your face. Yet in [the] day of my visiting, I will visit upon them their sin.”",
+      "literary": "Now go, lead the people to the place about which I have spoken to you; see, my angel shall go before you. Yet on the day of my reckoning, I will hold them to account for their sin.”",
+      "dynamic": "Now go and lead the people to the place I told you about. My angel will go ahead of you. However, when the time comes for me to call them to account, I will punish them for their sin.”",
+      "exegetical_note": "CRITICAL OSHB MORPHOLOGICAL MIS-TAG & GLOSS OVERRIDES: (1) Token 9 לָךְ (‘to you,’ לְ + 2ms pausal suffix) is mis-tagged HR/Sp2fs (feminine singular) in OSHB; it is unambiguously masculine singular addressing Moses! (2) הָעָם (‘the people,’ H5971a) prints ‘kinsman,’ and עֲלֵיהֶם (‘upon them,’ H5921) prints ‘forasmuch as.’ Note the elliptical relative אֶל אֲשֶׁר־דִּבַּרְתִּי לָךְ (lit. ‘to which I spoke to you,’ where Swete LXX supplies τὸν τόπον ‘the place,’ along with κατάβηθι ‘go down’ and τοῦτον ‘this’). Yahweh’s mention of מַלְאָכִי (‘my angel,’ H4397; cf. 23:20–23) subtly signals the looming crisis of withdrawn personal presence that dominates Exodus 33! Emphatic paronomasia וּבְיוֹם פָּקְדִי וּפָקַדְתִּי (Qal infinitive construct + Qal weqatal of פָּקַד H6485 ‘attend to / visit [in judgment]’; Swete LXX ᾗ δ᾽ ἂν ἡμέρᾳ ἐπισκέπτωμαι, ἐπάξω ‘on whichever day I inspect, I will bring upon’) warns that deferred mercy is not forgotten justice. Locked H2403 חַטָּאתָם (‘their sin’). Closes Yahweh’s reply begun in v. 33."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "EXO-32-P5",
+      "is_poetry": false,
+      "analytical": "And YHWH struck the people with a plague, because they had made the calf which Aaron had made.",
+      "literary": "Then Yahweh sent a plague upon the people, because they had made the calf that Aaron made.",
+      "dynamic": "Then Yahweh struck the people with a plague because of what they had done with the calf that Aaron had made.",
+      "exegetical_note": "DIVINE NAME: Thirteenth and final H3068 in Exodus 32. TWO OSHB OVERRIDES: הָעָם (‘the people,’ H5971a) prints ‘kinsman,’ and עַל (‘because of,’ H5921) prints ‘forasmuch as.’ Qal wayyiqtol וַיִּגֹּף (‘struck / smote with a plague,’ נָגַף H5062, cognate with מַגֵּפָה ‘plague’; Swete LXX ἐπάταξεν) delivers an immediate first installment of the divine visitation announced in v. 34. Observe the biting, intentional redundancy of MT’s closing double relative clause—עַל אֲשֶׁר עָשׂוּ אֶת־הָעֵגֶל אֲשֶׁר עָשָׂה אַהֲרֹן (lit. ‘because they made the calf which Aaron made’)—which refuses to absolve either party: the people demanded and commissioned the idol, and Aaron crafted it (Swete LXX smooths to περὶ τῆς ποιήσεως τοῦ μόσχου οὗ ἐποίησεν Ἀαρών ‘concerning the making of the calf which Aaron made’)."
+    }
+  ]
+}

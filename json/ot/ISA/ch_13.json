@@ -1,0 +1,227 @@
+{
+  "book_code": "ISA",
+  "book_name": "Isaiah",
+  "chapter": 13,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "ISA-13-P1",
+      "title": "Superscription and Mustering of Yahweh’s Army",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "ISA-13-P2",
+      "title": "Terror of the Approaching Day of Yahweh",
+      "start_verse": 6,
+      "end_verse": 16
+    },
+    {
+      "id": "ISA-13-P3",
+      "title": "The Medes and the Eternal Desolation of Babylon",
+      "start_verse": 17,
+      "end_verse": 22
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "ISA-13-P1",
+      "is_poetry": false,
+      "analytical": "An oracle [burden] of Babylon which Isaiah son of Amoz saw [in vision].",
+      "literary": "The oracle concerning Babylon that Isaiah son of Amoz saw.",
+      "dynamic": "This is the prophetic oracle concerning Babylon that Isaiah son of Amoz saw in a vision.",
+      "exegetical_note": "Prose superscription introducing the collection of oracles against the nations (chs. 13–23). The noun מַשָּׂא (H4853, from נָשָׂא ‘lift / carry’) carries a deliberate resonance between ‘burden’ and ‘solemn prophetic pronouncement’ (recurring across chs. 13–23 and 30:6). Qal perfect חָזָה (‘saw in vision’, H2372) echoes the opening superscription of 1:1 and 2:1; the Septuagint translates Ὅρασις ἣν εἶδεν Ἠσαίας υἱὸς Ἀμὼς κατὰ Βαβυλῶνος (‘A vision which Isaiah son of Amoz saw against Babylon’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "ISA-13-P1",
+      "is_poetry": true,
+      "analytical": "Upon a bare mountain lift-up a banner;\nraise a voice to them,\nwave a hand, so-that they may enter\n[the] doorways of [the] nobles.",
+      "literary": "Raise a banner on a windswept summit;\nshout aloud to them,\nbeckon with your hand, so they march through\nthe portals of the nobles.",
+      "dynamic": "Raise a battle banner on a windswept hilltop;\nshout out to them,\nwave your hand to signal them forward\ninto the gates of the nobles.",
+      "exegetical_note": "Three brisk imperatives summon Yahweh’s instrument of judgment: Qal שְׂאוּ (נָשָׂא H5375) with נֵס (‘signal banner / standard’, H5251, recalling 5:26; 11:10, 12), Hiphil הָרִימוּ (רוּם H7311), and Hiphil הָנִיפוּ (נוּף H5130). The rare Niphal participle נִשְׁפֶּה (שָׁפָה H8192, ‘swept bare / windswept’) pictures a treeless summit visible from afar. Construct פִּתְחֵי נְדִיבִים (‘entrances / gates of the nobles’, פֶּתַח H6607 + נָדִיב H5081) denotes Babylon’s proud palace portals; the Septuagint reads פִּתְחֵי as an imperative verb, rendering ἀνοίξατε, οἱ ἄρχοντες (‘open, O rulers’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "ISA-13-P1",
+      "is_poetry": true,
+      "analytical": "I myself have commanded my consecrated-ones;\nalso I have summoned my mighty-warriors for my anger,\n[the] exultant-ones of my majesty.",
+      "literary": "I myself have commanded my consecrated ones;\nI have also summoned my mighty warriors to execute my anger,\nthose who exult in my triumph.",
+      "dynamic": "I myself have given orders to my consecrated warriors;\nI have summoned my mighty fighters to carry out my wrath,\nwarriors who exult in my majesty.",
+      "exegetical_note": "Emphatic pronoun אֲנִי (‘I myself’) introduces Yahweh’s voice as Commander of sacred war. Pual participle מְקֻדָּשָׁי (קָדַשׁ H6942, ‘my consecrated / set-apart ones’) reflects ancient Israelite holy-war terminology in which troops were ritually consecrated before battle (compare Jer 6:4; Joel 4:9 [EV 3:9]). The parallel construct עַלִּיזֵי גַּאֲוָתִי (עַלִּיז H5947 + גַּאֲוָה H1346) can denote warriors exulting in Yahweh’s triumph or proudly exultant troops; the Septuagint interprets negatively as χαίροντες ἅμα καὶ ὑβρίζοντες (‘rejoicing and acting insolently’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "ISA-13-P1",
+      "is_poetry": true,
+      "analytical": "[The] sound of a tumult on the mountains,\n[the] likeness of a numerous people!\n[The] sound of [an] uproar of kingdoms, of nations being-gathered:\nYHWH of hosts [is] mustering an army of battle!",
+      "literary": "A roar of tumult rolls down the mountains,\nlike the surge of a vast crowd!\nAn uproar of kingdoms, of nations assembling:\nYahweh of hosts is marshaling a force for war!",
+      "dynamic": "Listen to the roar of a tumult on the mountains,\nlike the thunder of a vast crowd!\nListen to the uproar of kingdoms and nations assembling:\nYahweh of armies is marshaling a force for war!",
+      "exegetical_note": "Exclamatory קוֹל (‘sound / hark!’, H6963) opens two surging lines pairing הָמוֹן (‘tumult / roaring crowd’, H1995) with שְׁאוֹן (‘uproar / din’, H7588). The climax plays deliberately on the same root צָבָא (H6635): יְהוָה צְבָאוֹת (‘Yahweh of hosts / armies’, H3068 + H6635; Septuagint Κύριος σαβαώθ) is Piel participle מְפַקֵּד (‘mustering / inspecting’, פָּקַד H6485) a צְבָא מִלְחָמָה (‘host / army of war’, H6635 + H4421)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "ISA-13-P1",
+      "is_poetry": true,
+      "analytical": "Coming from a land of distance,\nfrom [the] end of the heavens—\nYHWH and [the] weapons of his indignation,\nto ruin all the earth.",
+      "literary": "From a far-off country they advance,\nfrom the outer rim of the skies—\nYahweh with the weapons of his fury,\nto lay waste the entire earth.",
+      "dynamic": "They march from a far-off country,\nfrom the furthest rim of the sky—\nYahweh and the instruments of his fury,\ncoming to devastate the entire earth.",
+      "exegetical_note": "Plural participle בָּאִים (‘coming’, בּוֹא H935) sweeps from geopolitical geography (מֵאֶרֶץ מֶרְחָק ‘from a distant land’) to cosmic horizon (מִקְצֵה הַשָּׁמָיִם ‘from the end of the heavens’). The invading coalition is styled כְּלֵי זַעְמוֹ (‘weapons / instruments of his indignation’, כְּלִי H3627 + זַעַם H2195; compare Jer 50:25), commissioned לְחַבֵּל (Piel infinitive of חָבַל H2254, ‘to ruin / wreck’) כָּל־הָאָרֶץ (‘the whole earth / land’, which here bears both regional Babylonian and cosmic Day-of-Yahweh scope; Septuagint πᾶσαν τὴν οἰκουμένην ‘the whole inhabited world’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "ISA-13-P2",
+      "is_poetry": true,
+      "analytical": "Wail, for near [is the] day of YHWH!\nLike devastation from [the] Almighty [Shaddai] it will come.",
+      "literary": "Howl aloud—the day of Yahweh stands near!\nLike ruin from the Almighty it sweeps in.",
+      "dynamic": "Wail aloud, for the day of Yahweh is at hand!\nIt approaches like devastation from the Almighty.",
+      "exegetical_note": "Introduces the terrifying Day of Yahweh (יוֹם יְהוָה, compare 2:12; Amos 5:18–20) with Hiphil imperative הֵילִילוּ (‘wail / howl’, יָלַל H3213). The second line preserves a striking Hebrew paronomasia repeated verbatim in Joel 1:15: כְּשֹׁד מִשַּׁדַּי (kĕšōd miššadday, ‘like devastation from Shaddai’, שֹׁד H7701 + שַׁדַּי H7706), linking the archaic divine title Shaddai (‘Almighty’) with unstoppable ruin (Septuagint συντριβὴ παρὰ τοῦ θεοῦ ‘shattering from God’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "ISA-13-P2",
+      "is_poetry": true,
+      "analytical": "Therefore all hands will drop-limp,\nand every heart of mortal-man will melt.",
+      "literary": "Because of it, every hand will drop slack,\nand every mortal heart will dissolve.",
+      "dynamic": "Because of this, every hand will fall limp,\nand every human heart will melt in fear.",
+      "exegetical_note": "Physical collapse and inward terror mirror one another across the bicolon: Qal imperfect תִּרְפֶּינָה (רָפָה H7503, ‘sink down / grow slack’) governs dual יָדַיִם (‘hands’), while Niphal imperfect יִמָּס (מָסַס H4549, ‘melt / dissolve’, compare Josh 2:11; Ezek 21:12) governs לְבַב אֱנוֹשׁ (‘the heart of frail humanity’, H3824 + H582; Septuagint πᾶσα ψυχὴ ἀνθρώπου δειλιάσει ‘every human soul will turn cowardly’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "ISA-13-P2",
+      "is_poetry": true,
+      "analytical": "And they will be dismayed; pangs and birth-throes will seize [them],\nlike the woman-giving-birth they will writhe;\neach-man at his neighbor they will stare-aghast,\nfaces of flames [are] their faces!",
+      "literary": "Panic grips them; spasms and birth-throes seize them,\nwrithing like a woman about to deliver;\nneighbor stares speechless at neighbor,\ntheir faces burning like flame.",
+      "dynamic": "Terror will grip them; spasms and labor pains will seize them,\nand they will writhe like a woman giving birth.\nThey will stare at one another in stunned horror,\ntheir faces flushed like flame.",
+      "exegetical_note": "Pairs two nouns of childbirth anguish—צִירִים (צִיר IV H6735, ‘spasms / pangs’, compare 1 Sam 4:19; Isa 21:3) and חֲבָלִים (‘birth throes’, H2256)—with archaic paragogic-nun imperfects יֹאחֵזוּן (אָחַז H270) and יְחִילוּן (חוּל H2342, ‘writhe’). Interestingly, the Septuagint misread the homograph צִירִים as צִיר II (‘envoys / messengers’), translating ταραχθήσονται οἱ πρέσβεις (‘the envoys will be thrown into confusion’). The closing nominal clause פְּנֵי לְהָבִים פְּנֵיהֶם (‘faces of flames are their faces’, לַהַב H3851) portrays feverish, heat-flushed panic."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "ISA-13-P2",
+      "is_poetry": true,
+      "analytical": "Behold, [the] day of YHWH comes—\ncruel, with both fury and burning of anger—\nto make the earth [into] a horror,\nand its sinners he will annihilate from it.",
+      "literary": "Look—the day of Yahweh advances,\nmerciless, blazing with rage and burning anger,\nto turn the earth into a wasteland\nand wipe its sinners off it.",
+      "dynamic": "Look, the day of Yahweh is arriving—\nmerciless, filled with wrath and blazing anger—\nto turn the land into a wasteland\nand wipe its sinners off its face.",
+      "exegetical_note": "Presentative הִנֵּה (H2009) announces the arrival of יוֹם־יְהוָה, characterized by the stark adjective אַכְזָרִי (‘cruel / merciless’, H394; Septuagint ἀνίατος ‘incurable / relentless’) paired with עֶבְרָה (‘overflowing fury’, H5678) and חֲרוֹן אָף (‘burning anger’, H2740 + H639). The purpose clause balances Qal infinitive לָשׂוּם ... לְשַׁמָּה (‘to make [the earth] a horror / waste’, H8047) with Hiphil imperfect יַשְׁמִיד (שָׁמַד H8045, ‘annihilate’) directed specifically against חַטָּאֶיהָ (‘its sinners’, H2400)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "ISA-13-P2",
+      "is_poetry": true,
+      "analytical": "For [the] stars of the heavens and their constellations will not flash their light;\nthe sun has grown-dark in its going-forth,\nand [the] moon will not cause its light to shine.",
+      "literary": "The stars of the sky and their constellations will withhold their glow;\nthe sun will blacken the moment it rises,\nand the moon will cast no radiance.",
+      "dynamic": "For the stars of the sky and their constellations will stop shining;\nthe sun will turn dark as soon as it rises,\nand the moon will fail to shed its light.",
+      "exegetical_note": "Cosmic de-creation imagery accompanies the Day of Yahweh (compare Joel 2:10; 4:15 [EV 3:15]; Matt 24:29; Mark 13:24). Plural כְסִילֵיהֶם (‘their constellations’, כְּסִיל H3685, literally ‘their Orions’, from Orion as the brightest winter constellation; Septuagint ὁ Ὠρείων καὶ πᾶς ὁ κόσμος τοῦ οὐρανοῦ ‘Orion and all the array of heaven’) takes Hiphil יָהֵלּוּ (הָלַל I H1984, ‘flash / shine’, cognate with הֵילֵל in 14:12). Prophetic perfect חָשַׁךְ (‘has grown dark’, H2821) intensifies the certainty of the eclipse בְּצֵאתוֹ (‘at its rising / going forth’), paired with Hiphil יַגִּיהַ (נָגַהּ H5050)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "ISA-13-P2",
+      "is_poetry": true,
+      "analytical": "And I will visit upon [the] world evil,\nand upon [the] wicked their iniquity;\nand I will cause-to-cease [the] pride of [the] arrogant,\nand [the] haughtiness of [the] ruthless I will bring-low.",
+      "literary": "I will bring judgment upon the world for its evil,\nand upon the wicked for their guilt;\nI will silence the arrogance of the proud\nand cast down the swagger of tyrants.",
+      "dynamic": "I will call the world to account for its evil,\nand punish the wicked for their guilt.\nI will put an end to the arrogance of the proud,\nand humble the conceit of ruthless tyrants.",
+      "exegetical_note": "Yahweh’s first-person judgment returns directly. The idiom פָּקַד עַל (‘visit [evil/iniquity] upon’, H6485) holds the entire habitable world (תֵּבֵל H8398; Septuagint τῇ οἰκουμένῃ ὅλῃ) accountable for רָעָה (‘evil’, H7451) and רְשָׁעִים (‘the wicked’, H7563) for עֲוֺנָם (‘their iniquity’, H5771). Chiastic parallelism pairs Hiphil weqatal הִשְׁבַּתִּי (שָׁבַת H7673, ‘cause to cease’) with Hiphil imperfect אַשְׁפִּיל (שָׁפֵל H8213, ‘bring low’), targeting the arrogance (גָּאוֹן H1347 // גַּאֲוָה H1346) of זֵדִים (‘the presumptuous’, H2086) and עָרִיצִים (‘tyrants / ruthless ones’, H6184)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "ISA-13-P2",
+      "is_poetry": true,
+      "analytical": "I will make mortal-man rarer than refined-gold,\nand humankind than [the] pure-gold of Ophir.",
+      "literary": "I will make a mortal scarcer than refined gold,\na human being harder to find than pure gold of Ophir.",
+      "dynamic": "I will make human survivors rarer than pure gold,\nscarcer than the finest gold of Ophir.",
+      "exegetical_note": "Hiphil imperfect אוֹקִיר (יָקַר H3365, ‘make precious / scarce / rare’) uses the rarity of luxury gold to express catastrophic depopulation (compare 4:1; 24:6). Parallel nouns אֱנוֹשׁ (‘mortal man’, H582) and אָדָם (‘humankind’, H120) stand beside two rare terms for top-grade gold: פָּז (‘refined gold’, H6337) and כֶּתֶם אוֹפִיר (‘pure gold of Ophir’, H3800 + H211, famed from Solomon’s maritime trade in 1 Kgs 9:28; 10:11). The Septuagint paraphrases οἱ καταλελιμμένοι (‘those left behind’) as more honored than unrefined gold or the stone of Souphir."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "ISA-13-P2",
+      "is_poetry": true,
+      "analytical": "Therefore [the] heavens I will make-tremble,\nand the earth will quake from its place,\nin [the] fury of YHWH of hosts,\nand in [the] day of [the] burning of his anger.",
+      "literary": "So I will set the heavens shuddering,\nand the earth will reel from its place\nunder the wrath of Yahweh of hosts,\non the day his anger blazes.",
+      "dynamic": "Therefore I will make the heavens shudder,\nand the earth will shake loose from its place\nat the wrath of Yahweh of armies,\non the day of his blazing anger.",
+      "exegetical_note": "Cosmic trembling pairs Hiphil אַרְגִּיז (רָגַז H7264, ‘cause to tremble / agitate’) with Qal תִּרְעַשׁ (רָעַשׁ H7493, ‘quake / shake’)—the exact verbal pair ironically flung back at Babylon’s fallen king in 14:16 (מַרְגִּיז הָאָרֶץ מַרְעִישׁ מַמְלָכוֹת), exposing his claim to shake kingdoms as a pale parody of Yahweh’s cosmic sovereignty. Note the prophetic shift from first-person אַרְגִּיז (‘I will make tremble’) to third-person יְהוָה צְבָאוֹת (‘Yahweh of hosts / armies’, H3068 + H6635) and אַפּוֹ (‘his anger’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "ISA-13-P2",
+      "is_poetry": true,
+      "analytical": "And it will be like a hunted gazelle,\nand like a flock with none gathering:\neach-man to his people they will turn,\nand each-man to his land they will flee.",
+      "literary": "Then, like a startled gazelle,\nlike a flock left without a gatherer,\neveryone will head back to his own people,\neach fleeing home to his own country.",
+      "dynamic": "Like a hunted gazelle\nor scattered sheep with no shepherd to gather them,\nevery foreigner will turn back to his own people,\neach fleeing to his own homeland.",
+      "exegetical_note": "Cosmopolitan Babylon’s diverse foreign merchants, mercenaries, and vassals scatter in panic (compare Jer 50:16; 51:9). The noun צְבִי (H6643) here is homograph צְבִי II (‘gazelle’; Septuagint δορκάδιον), modified by Hophal participle מֻדָּח (נָדַח H5080, ‘chased / driven out’)—forming an artistic pun with צְבִי I (‘splendor / jewel’) applied to Babylon in v. 19. Impersonal וְהָיָה (‘and it will be’) transitions into distributive plural clauses with אִישׁ (‘each one’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "ISA-13-P2",
+      "is_poetry": true,
+      "analytical": "Everyone who is found will be pierced-through,\nand everyone who is swept-up will fall by the sword.",
+      "literary": "Anyone discovered will be run through with steel,\nand anyone rounded up will die by the sword.",
+      "dynamic": "Anyone who is found will be run through,\nand everyone captured will fall by the sword.",
+      "exegetical_note": "Two parallel Niphal participles depict inescapable urban slaughter: הַנִּמְצָא (‘the one found’, מָצָא H4672) paired with Niphal imperfect יִדָּקֵר (דָּקַר H1856, ‘be pierced / run through’), and הַנִּסְפֶּה (‘the one swept up / overtaken’, סָפָה H5595; Septuagint οἵτινες συνηγμένοι εἰσίν ‘those who are gathered together’, reading from אָסַף) paired with יִפּוֹל בֶּחָרֶב (‘will fall by the sword’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "ISA-13-P2",
+      "is_poetry": true,
+      "analytical": "And their little-children will be dashed-in-pieces before their eyes;\ntheir houses will be plundered,\nand their wives will be lain-with [ravished].",
+      "literary": "Their young children will be shattered before their very eyes;\ntheir homes will be stripped bare,\nand their wives violated.",
+      "dynamic": "Their infants will be dashed to pieces right before their eyes;\ntheir homes will be looted,\nand their wives will be violated.",
+      "exegetical_note": "Unflinchingly portrays the atrocities of ancient Near Eastern siege warfare (compare 2 Kgs 8:12; Ps 137:9; Hos 14:1; Nah 3:10) through Pual יְרֻטְּשׁוּ (רָטַשׁ H7376, ‘dashed in pieces’) and Niphal יִשַּׁסּוּ (שָׁסַס H8155, ‘plundered’). The final verb carries a classic Masoretic euphemistic Ketiv/Qere: Ketiv writes תשגלנה (from the coarse verb שָׁגַל H7693, ‘be brutally ravished / violated’, recurring in Deut 28:30; Jer 3:2; Zech 14:2), whereas Qere substitutes the more restrained Niphal imperfect תִּשָּׁכַבְנָה (שָׁכַב H7901, ‘be lain with / ravished’; Septuagint τὰς γυναῖκας αὐτῶν ἕξουσιν ‘they will take/have their wives’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "ISA-13-P3",
+      "is_poetry": true,
+      "analytical": "Behold, I [am] rousing against them Media [the Medes],\nwho do not value silver,\nand gold—they do not delight in it.",
+      "literary": "Look—I am rousing the Medes against them,\na people indifferent to silver,\nwho care nothing for gold.",
+      "dynamic": "Look, I am stirring up the Medes to march against them—\nwarriors who cannot be bought with silver\nand have no desire for gold.",
+      "exegetical_note": "Names the historical instrument of Babylon’s downfall: מָדָי (‘Media / the Medes’, H4074; Septuagint τοὺς Μήδους), an Iranian highland people known to eighth-century Assyria and later joined with Persia under Cyrus in the conquest of Babylon in 539 BCE (compare Isa 21:2; Jer 51:11, 28). Hiphil participle מֵעִיר (עוּר H5782, ‘rousing / stirring up’) underscores Yahweh’s sovereign agency over imperial coalitions. Their indifference to silver (כֶּסֶף, Qal חָשַׁב H2803) and gold (זָהָב, Qal חָפֵץ H2654) means Babylon’s vast wealth cannot ransom or bribe them off."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "ISA-13-P3",
+      "is_poetry": true,
+      "analytical": "And bows will dash young-men in pieces;\nand [on the] fruit of [the] womb they will have no compassion;\nupon children their eye will not look-with-pity.",
+      "literary": "Their bows will cut down the youth;\nthey will withhold all pity from the unborn,\nand their gaze will never spare a child.",
+      "dynamic": "Their bows will cut down the young men;\nthey will show no compassion for babies in the womb,\nand their eyes will show no pity toward children.",
+      "exegetical_note": "Feminine plural קְשָׁתוֹת (‘bows’, H7198) serves as grammatical subject of Piel imperfect 3fp תְּרַטַּשְׁנָה (רָטַשׁ H7376, ‘dash in pieces / cut down’, echoing v. 16), vividly picturing Median archery shattering Babylon’s youth (נְעָרִים H5288). Parallel verbs לֹא יְרַחֵמוּ (Piel רָחַם H7355, ‘have compassion’) and לֹא־תָחוּס עֵינָם (Qal חוּס H2347, ‘pity / spare’) emphasize total, pitiless conquest over פְּרִי־בֶטֶן (‘fruit of the womb’) and בָּנִים (‘children’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "ISA-13-P3",
+      "is_poetry": true,
+      "analytical": "And Babylon, [the] splendor of kingdoms,\n[the] beauty of [the] pride of [the] Chaldeans,\nwill become like God’s overthrowing of Sodom and Gomorrah.",
+      "literary": "So Babylon, the crown jewel of kingdoms,\nthe radiant boast of the Chaldeans,\nwill share the fate of Sodom and Gomorrah—overthrown by God.",
+      "dynamic": "And Babylon, the radiant jewel of kingdoms,\nthe proud splendor of the Chaldeans,\nwill become like Sodom and Gomorrah when God overthrew them.",
+      "exegetical_note": "Applies the ironic pun צְבִי מַמְלָכוֹת (‘splendor / jewel of kingdoms’, צְבִי I H6643, answering the hunted gazelle צְבִי II of v. 14) and תִּפְאֶרֶת גְּאוֹן כַּשְׂדִּים (‘beauty of the pride of the Chaldeans’, H8597 + H1347 + H3778) to the doomed metropolis. The verbal noun מַהְפֵּכָה (‘overthrow’, H4114) followed by subjective genitive אֱלֹהִים (‘God’, H430) and direct object markers אֶת־סְדֹם וְאֶת־עֲמֹרָה invokes the archetype of total, irreversible divine judgment from Gen 19:24–25 (compare Deut 29:22; Isa 1:9; Amos 4:11; Jer 50:40)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "ISA-13-P3",
+      "is_poetry": true,
+      "analytical": "She will not be inhabited forever,\nand she will not be dwelt-in from generation to generation;\nand an Arab will not pitch-his-tent there,\nand shepherds will not cause [their flocks] to lie-down there.",
+      "literary": "No soul will inhabit her ever again,\nnor dwell there age after age;\nno Arab will raise a tent on her dust,\nno shepherd will bed down a flock within her.",
+      "dynamic": "It will never be inhabited again,\nnor settled from generation to generation;\nno desert nomad will pitch a tent there,\nand no shepherds will bring their flocks to rest there.",
+      "exegetical_note": "Four cascading negations depict permanent abandonment (echoed in Jer 50:39–40). Feminine Qal imperfects תֵשֵׁב (יָשַׁב H3427) and תִשְׁכֹּן (שָׁכַן H7931) are used passively of a city (‘be inhabited / settled’). The form יַהֵל is a rare contracted Piel imperfect of אָהַל (‘pitch a tent’, H167, with syncopated aleph for יְאַהֵל), paired with עֲרָבִי (‘Arab / steppe nomad’, H6163; Septuagint Ἄραβες) and Hiphil יַרְבִּצוּ (רָבַץ H7257, ‘make [flocks] lie down’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "ISA-13-P3",
+      "is_poetry": true,
+      "analytical": "But desert-creatures will lie-down there,\nand their houses will be filled [with] howling-owls;\nand ostriches will dwell there,\nand hairy-ones [wild goats / goat-demons] will dance there.",
+      "literary": "Instead, desert beasts will stretch out there,\nand their houses will ring with howling owls;\nostriches will nest there,\nand wild goats will leap there.",
+      "dynamic": "Instead, desert beasts will stretch out there,\nand its ruined houses will fill with howling owls;\nostriches will make their homes there,\nand wild goats will leap among the rubble.",
+      "exegetical_note": "Reverses v. 20 by repeating רָבַץ (‘lie down’) and שָׁכַן (‘dwell’) for four eerie inhabitants of deserted ruins (compare Isa 34:14; Zeph 2:14): צִיִּים (‘desert wild beasts’, H6728), the onomatopoeic hapax אֹחִים (‘howling creatures / eagle-owls’, H255; Septuagint ἤχου ‘echo / noise’), בְּנוֹת יַעֲנָה (‘ostriches’ or desert owls, H1323 + H3284; Septuagint σειρῆνες ‘sirens’), and שְׂעִירִים (‘hairy ones’, H8163, denoting both wild goats and eerie goat-demons or satyrs of ancient Near Eastern desert folklore, compare Lev 17:7; Septuagint δαιμόνια ‘demons’) dancing (Piel רָקַד H7540) in the ruins."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "ISA-13-P3",
+      "is_poetry": true,
+      "analytical": "And hyenas will answer-back in its widowed-citadels [fortresses],\nand jackals in [the] palaces of delight.\nAnd near to come [is] her time,\nand her days will not be prolonged.",
+      "literary": "Hyenas will trade calls across her strongholds,\nand jackals haunt her halls of delight.\nHer hour approaches fast,\nand her days will not stretch out.",
+      "dynamic": "Hyenas will cry out in its ruined strongholds,\nand jackals will prowl its pleasure palaces.\nHer appointed hour is close at hand,\nand her days will not be stretched out.",
+      "exegetical_note": "Qal weqatal עָנָה (עָנָה I H6030, ‘answer / cry back and forth’, singular before plural subject אִיִּים H338, ‘hyenas / howling desert beasts’) pairs with תַּנִּים (‘jackals’, תַּן H8577a, distinct from sea-monsters תַּנִּין H8577b) occupying הֵיכְלֵי עֹנֶג (‘palaces of luxury / delight’, H1964 + H6027). Remarkably, the Masoretic Text spells בְּאַלְמנוֹתָיו as if from אַלְמָנָה (‘widows’, H490), a mocking phonological variant or intentional wordplay on אַרְמְנוֹתָיו (‘its citadels / fortresses’, H759; compare Ezek 19:7; Septuagint ἐν τοῖς οἴκοις αὐτῶν). The closing bicolon seals the oracle’s urgency: עִתָּהּ (‘her appointed time’) is near, and her days will not be drawn out (Niphal מָשַׁךְ H4900)."
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "book_code": "EST",
+  "book_name": "Esther",
+  "chapter": 3,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EST-03-P1",
+      "title": "Haman’s Promotion, Mordecai’s Refusal, and the Casting of Pur",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "EST-03-P2",
+      "title": "Haman’s Plot and the Royal Edict of Extermination",
+      "start_verse": 8,
+      "end_verse": 15
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EST-03-P1",
+      "is_poetry": false,
+      "analytical": "After these things King Ahasuerus magnified Haman, son of Hammedatha the Agagite, and advanced him, and set his seat above all the officials who [were] with him.",
+      "literary": "After these things King Ahasuerus promoted Haman son of Hammedatha, the Agagite, and advanced him, setting his seat above all the officials who were with him.",
+      "dynamic": "Some time later, King Ahasuerus honored Haman son of Hammedatha, the Agagite, elevating him to the highest seat of authority above all the other royal officials.",
+      "exegetical_note": "Masoretic paragraph start (1st of 2 in ch. 3: vv. 1, 8). Chapter 3 overview: 15 prose verses, zero occurrences of any divine name or title (H3068, H430, H136), 1 Ketiv/Qere pair (v. 4), and full alignment in Swete LXX-B (15/15) with Addition B appended after v. 13. Stark narrative irony links אַחַר הַדְּבָרִים הָאֵלֶּה (‘After these things,’ H310 + H1697) directly to Mordecai’s unrewarded saving of the king’s life (2:23): instead of honoring Mordecai, the king magnifies (Piel גִּדַּל H1431) and exalts (Piel וַיְנַשְּׂאֵהוּ H5375) הָמָן בֶּן־הַמְּדָתָא הָאֲגָגִי (Haman son of Hammedatha the Agagite, H2001 + H4099 + H91). The gentilic הָאֲגָגִי recalls Agag king of the Amalekites spared by King Saul son of Kish (1 Sam 15), setting up an ancestral confrontation between the Benjaminite line of Kish (2:5) and the historic enemy of Israel (Exod 17:8–16; Deut 25:17–19). Swete LXX renders הָאֲגָגִי as Βουγαῖος (Bugaean) here and at 9:10, and as Μακεδών (Macedonian) in 9:24 and Addition E."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EST-03-P1",
+      "is_poetry": false,
+      "analytical": "And all [the] servants of the king who [were] at [the] gate of the king [were] kneeling and prostrating-themselves to Haman, for thus the king had commanded concerning him; but Mordecai would not kneel and would not prostrate-himself.",
+      "literary": "All the king’s servants at the king’s gate bowed down and paid homage to Haman, for so the king had commanded concerning him. But Mordecai would neither bow down nor pay homage.",
+      "dynamic": "All the king’s attendants at the royal gate knelt down and paid homage to Haman, because the king had ordered them to do so. Mordecai, however, refused to kneel or bow down to him.",
+      "exegetical_note": "Pairs Qal כָּרַע (‘kneel/bow down,’ H3766) with Hishtaphel שָׁחָה (‘prostrate oneself / pay homage,’ H7812)—Persian court proskynesis. Habitual participles for the courtiers (כֹּרְעִים וּמִשְׁתַּחֲוִים) contrast sharply with Mordecai’s resolute habitual imperfects (לֹא יִכְרַע וְלֹא יִשְׁתַּחֲוֶה). Canonical MT deliberately refrains from stating a single explicit theological motive here, linking Mordecai’s refusal in v. 4 simply to his identity as a Jew—encompassing both ancestral refusal of a Benjaminite to bow to an Amalekite Agagite and conscientious resistance to quasi-divine veneration (explicitly articulated later in Swete LXX Addition C)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EST-03-P1",
+      "is_poetry": false,
+      "analytical": "And [the] servants of the king who [were] at [the] gate of the king said to Mordecai, “Why [are] you transgressing the command of the king?”",
+      "literary": "Then the king’s servants at the king’s gate asked Mordecai, “Why do you disobey the king’s command?”",
+      "dynamic": "The attendants at the king’s gate questioned Mordecai: “Why are you defying the king’s order?”",
+      "exegetical_note": "Qal participle עוֹבֵר (עָבַר H5674, ‘passing over / transgressing’) governs מִצְוַת הַמֶּלֶךְ (‘the king’s command,’ H4687), framing Mordecai’s refusal as persistent civil insubordination. Compare Vashti’s earlier disobedience to the king’s command in 1:12, 15."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EST-03-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, as they spoke unto him day after day and he did not listen unto them, that they told Haman, to see whether [the] words of Mordecai would stand, for he had told them that he [was] a Jew.",
+      "literary": "As they spoke to him day after day and he would not listen to them, they informed Haman, to see whether Mordecai’s stance would hold, for he had told them that he was a Jew.",
+      "dynamic": "Day after day they confronted him, yet he refused to listen. Finally they reported him to Haman to see whether Mordecai’s defiance would be tolerated, for he had told them that he was a Jew.",
+      "exegetical_note": "Masoretic Ketiv/Qere: the consonantal Ketiv writes באמרם (בְּאָמְרָם, ‘when they spoke,’ with preposition בְּ), whereas the Masoretic Qere reads כְּאָמְרָם (‘as they spoke,’ with preposition כְּ, H559). The text here follows the Qere. The whole clause וַיְהִי כְּאָמְרָם אֵלָיו יוֹם וָיוֹם וְלֹא שָׁמַע אֲלֵיהֶם closely echoes Joseph’s daily steadfastness in Gen 39:10 (‘as she spoke to Joseph day after day, he did not listen to her’). Interrogative הֲיַעַמְדוּ דִּבְרֵי מָרְדֳּכַי (‘whether Mordecai’s words/grounds would stand,’ עָמַד H5975 + דָּבָר H1697) tests whether Jewish identity exempts him from bowing. Note Late Biblical Hebrew relative אֲשֶׁר functioning as conjunction ‘that’ (cf. 2:10)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EST-03-P1",
+      "is_poetry": false,
+      "analytical": "And Haman saw that Mordecai was not kneeling and not prostrating-himself to him, and Haman was filled [with] fury.",
+      "literary": "When Haman saw that Mordecai would neither bow down nor pay homage to him, Haman was filled with fury.",
+      "dynamic": "When Haman saw for himself that Mordecai neither knelt nor paid him homage, he was filled with rage.",
+      "exegetical_note": "Niphal וַיִּמָּלֵא הָמָן חֵמָה (‘and Haman was filled with fury,’ מָלֵא H4390 + חֵמָה H2534) mirrors King Ahasuerus’s burning fury in 1:12 and foreshadows Haman’s renewed rage in 5:9—exposing both men as ruled by wounded pride."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EST-03-P1",
+      "is_poetry": false,
+      "analytical": "Yet he disdained in his eyes to stretch-out a hand against Mordecai alone, for they had told him [of] the people of Mordecai; so Haman sought to destroy all the Jews who [were] in all [the] kingdom of Ahasuerus, [the] people of Mordecai.",
+      "literary": "Yet he thought it beneath him to lay hands on Mordecai alone, for they had told him who Mordecai’s people were; so Haman sought to destroy all the Jews throughout the whole kingdom of Ahasuerus, the people of Mordecai.",
+      "dynamic": "Because he had learned which people Mordecai belonged to, Haman deemed it beneath him to eliminate Mordecai alone. Instead, he sought a way to annihilate all the Jews—Mordecai’s entire people—throughout the kingdom of Ahasuerus.",
+      "exegetical_note": "Qal וַיִּבֶז בְּעֵינָיו (בָּזָה H959 + עַיִן H5869, ‘it was contemptible in his eyes / he disdained’) combines with לִשְׁלֹח יָד בְּ (‘to lay a hand on / kill,’ H7971 + H3027; cf. 2:21) to depict Haman’s disproportionate megalomania: personal offense escalates instantly into empire-wide genocide (Hiphil לְהַשְׁמִיד, שָׁמַד H8045, ‘to exterminate/annihilate’). The emphatic apposition עַם מָרְדֳּכָי (‘the people of Mordecai,’ H5971) frames the crisis as an existential assault on the entire Jewish people."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EST-03-P1",
+      "is_poetry": false,
+      "analytical": "In the first month—that [is], [the] month of Nisan—in [the] twelfth year of King Ahasuerus, one cast Pur—that [is], the lot—before Haman from day to day and from month to month, [until] the twelfth [month]—that [is], [the] month of Adar.",
+      "literary": "In the first month, which is the month of Nisan, in the twelfth year of King Ahasuerus, they cast Pur—that is, the lot—before Haman, day by day and month by month, until it fell on the twelfth month, which is the month of Adar.",
+      "dynamic": "In the first month—the month of Nisan—during the twelfth year of King Ahasuerus’s reign, a lot called Pur was cast in Haman’s presence to select a day and a month. The lot fell on the twelfth month, the month of Adar.",
+      "exegetical_note": "Dates the plot to Nisan (March/April) of Xerxes’ twelfth year (474 BCE, five years after Esther’s coronation in 2:16). Impersonal third-person singular Hiphil הִפִּיל (נָפַל H5307, ‘one cast [before Haman],’ i.e., court diviners) introduces פּוּר (Pur, H6332, from Akkadian pūru ‘stone/lot’), immediately glossed for Hebrew readers as הוּא הַגּוֹרָל (‘that is, the lot,’ H1486; cf. 9:24, 26), establishing the etiology of the festival of Purim. MT’s abrupt syntax omits the verb before ‘the twelfth, which is the month of Adar’ (אֲדָר H143, February/March; Swete LXX supplies ‘and the lot fell on the fourteenth of the month which is Adar’). Without explicitly naming God, MT highlights the quiet irony of hidden providence (cf. Prov 16:33): the lot cast in the first month falls eleven full months later in the twelfth month, granting ample time for deliverance."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EST-03-P2",
+      "is_poetry": false,
+      "analytical": "And Haman said to King Ahasuerus, “There is a certain people, scattered and dispersed among the peoples in all [the] provinces of your kingdom; and their laws [are] different from every [other] people, and the laws of the king they are not doing; and for the king it is not fitting to tolerate them.",
+      "literary": "Then Haman said to King Ahasuerus, “There is a certain people scattered and dispersed among the peoples in all the provinces of your kingdom. Their laws are different from those of every other people, and they do not keep the king’s laws; so it brings the king no benefit to tolerate them.",
+      "dynamic": "Then Haman approached King Ahasuerus and said, “There is a certain people scattered and dispersed among the populations across every province of your empire. Their laws differ from those of every other people, and they refuse to obey the king’s laws. It does the king no good to leave them alone.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 2 in ch. 3). Haman artfully conceals the Jews’ name behind the vague opening יֶשְׁנוֹ עַם־אֶחָד (‘there is a certain/one people,’ H3426 + H5971 + H259), weaving half-truth with venomous slander: alliterative Pual participles מְפֻזָּר וּמְפֹרָד (‘scattered and separated/dispersed,’ פָּזַר H6340 + פָּרַד H6504) and distinct דָּתֵיהֶם (‘their laws,’ H1881, contrasting Jewish Torah observance with דָּתֵי הַמֶּלֶךְ ‘the king’s laws’) are twisted into a sweeping accusation of treason. Late Biblical Hebrew אֵין־שֹׁוֶה (שָׁוָה H7737) means ‘it is not fitting/worthwhile,’ and Hiphil לְהַנִּיחָם (יָנַח/נוּחַ H3240) means ‘to leave them alone / tolerate them.’"
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EST-03-P2",
+      "is_poetry": false,
+      "analytical": "If upon the king [it is] good, let it be written to destroy them, and ten thousand talent[s] of silver I will weigh-out upon [the] hands of those doing the work, to bring unto [the] treasuries of the king.”",
+      "literary": "If it pleases the king, let it be decreed that they be destroyed, and I will weigh out ten thousand talents of silver into the hands of those who manage the king’s affairs, to be deposited in the royal treasuries.”",
+      "dynamic": "If it pleases the king, let a decree be issued for their destruction, and I will pay ten thousand talents of silver to the officials in charge of royal revenues to deposit into the king’s treasuries.”",
+      "exegetical_note": "Echoes Memucan’s court deference formula אִם־עַל־הַמֶּלֶךְ טוֹב (‘if it pleases the king,’ 1:19). Niphal יִכָּתֵב (‘let it be written/decreed,’ H3789) governs Piel לְאַבְּדָם (אָבַד H6, ‘to destroy/exterminate them’). Haman’s staggering bribe of עֲשֶׂרֶת אֲלָפִים כִּכַּר־כֶּסֶף (‘ten thousand talents of silver,’ H6235 + H505 + H3603 + H3701—roughly 340 metric tons, about two-thirds of the entire Persian Empire’s annual silver tribute as reported by Herodotus 3.95) is to be weighed out (אֶשְׁקוֹל, H8254) to עֹשֵׂי הַמְּלָאכָה (‘those carrying out the royal business,’ i.e., fiscal administrators) for גִּנְזֵי הַמֶּלֶךְ (‘the king’s treasuries,’ Persian loanword גֶּנֶז H1595, Old Persian ganza)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EST-03-P2",
+      "is_poetry": false,
+      "analytical": "And the king removed his signet-ring from upon his hand and gave it to Haman, son of Hammedatha the Agagite, adversary of the Jews.",
+      "literary": "So the king took his signet ring from his hand and gave it to Haman son of Hammedatha, the Agagite, the enemy of the Jews.",
+      "dynamic": "So the king slipped his signet ring off his finger and handed it to Haman son of Hammedatha, the Agagite, the enemy of the Jews.",
+      "exegetical_note": "Removing טַבַּעְתּוֹ (‘his signet ring,’ H2885) and handing it to Haman delegates full sovereign sealing power (cf. Gen 41:42, where Pharaoh confers his signet ring on Joseph—here darkly inverted as Ahasuerus never even asks which people Haman intends to annihilate). Introduces Haman’s ominous recurring epithet צֹרֵר הַיְּהוּדִים (‘adversary/enemy/persecutor of the Jews,’ Qal active participle of צָרַר H6887; also 8:1; 9:10, 24)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EST-03-P2",
+      "is_poetry": false,
+      "analytical": "And the king said to Haman, “The silver [is] given to you, and the people [also], to do with them as [is] good in your eyes.”",
+      "literary": "And the king said to Haman, “The silver is yours, and the people also, to do with them as seems good to you.”",
+      "dynamic": "The king told Haman, “Keep the money, and do whatever you think best with those people.”",
+      "exegetical_note": "Masculine pausal note: the vocalized form לָךְ (‘to you’) in הַכֶּסֶף נָתוּן לָךְ is a standard Hebrew pausal masculine singular pronominal suffix addressing Haman (not feminine, despite sharing its vocalization with the feminine form), confirmed by the unequivocally masculine singular בְּעֵינֶיךָ (‘in your eyes’) closing the same sentence. The idiom ‘the silver is given to you’ (Qal passive participle נָתוּן H5414) can express either polite royal refusal (‘keep your silver,’ cf. Abraham and Ephron in Gen 23:11 and Swete LXX Τὸ μὲν ἀργύριον ἔχε ‘keep the silver’) or carte blanche granting Haman both the people and their confiscated silver (cf. Esther’s later words in 7:4, ‘we have been sold’). Singular בּוֹ (‘with it [the people]’) refers collectively to הָעָם."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EST-03-P2",
+      "is_poetry": false,
+      "analytical": "And [the] scribes of the king were summoned in the first month, on [the] thirteenth day of it; and it was written according-to all that Haman commanded unto [the] satraps of the king, and unto the governors who [were] over province by province, and unto [the] officials of people by people—province by province according-to its script and people by people according-to its language; in [the] name of King Ahasuerus it was written, and sealed with [the] signet-ring of the king.",
+      "literary": "Then the king’s scribes were summoned on the thirteenth day of the first month, and an edict was written according to all that Haman commanded to the king’s satraps, to the governors over every province, and to the officials of every people—to every province in its own script and to every people in its own language. It was written in the name of King Ahasuerus and sealed with the king’s signet ring.",
+      "dynamic": "On the thirteenth day of the first month, the royal scribes were summoned and wrote out Haman’s exact orders to the king’s satraps, the governors of every province, and the officials of every people, using each province’s script and each people’s language. The edict was issued in the name of King Ahasuerus and sealed with his signet ring.",
+      "exegetical_note": "The date—the thirteenth day of the first month (13 Nisan, the very eve of Passover, Exod 12:6)—casts chilling historical irony over the decree of extermination, turning the season of Israel’s exodus redemption into a day of terror. Lists three tiers of Achaemenid administration: אֲחַשְׁדַּרְפְּנֵי־הַמֶּלֶךְ (‘the king’s satraps,’ Old Persian xšaçapāvan, H323; cf. Ezra 8:36), הַפַּחוֹת (‘the governors,’ Akkadian loanword, H6346), and שָׂרֵי עַם וָעָם (‘the officials of every people,’ H8269). Once written in the king’s name and sealed with his signet ring (וְנֶחְתָּם בְּטַבַּעַת הַמֶּלֶךְ, Niphal of חָתַם H2856 + H2885), the decree became irrevocable under Persian law (cf. 8:8)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EST-03-P2",
+      "is_poetry": false,
+      "analytical": "And letters were sent by [the] hand of the couriers unto all [the] provinces of the king, to destroy, to kill, and to annihilate all the Jews, from youth even unto old-man, little-children and women, in one day—on [the] thirteenth of [the] twelfth month, that [is], [the] month of Adar—and to plunder their spoil.",
+      "literary": "Dispatches were sent by couriers to all the king’s provinces with orders to destroy, to kill, and to annihilate all the Jews—young and old, little children and women—in a single day, the thirteenth day of the twelfth month, which is the month of Adar, and to plunder their possessions.",
+      "dynamic": "Royal couriers carried the letters across every province of the empire, ordering everyone to destroy, kill, and wipe out all the Jews—young and old, women and children—on a single day, the thirteenth day of the twelfth month, the month of Adar, and to seize their property as plunder.",
+      "exegetical_note": "Niphal infinitive absolute וְנִשְׁלוֹחַ (שָׁלַח H7971, ‘and there was a sending / letters were sent’) launches the Persian royal relay couriers (הָרָצִים, ‘the runners,’ רוּץ H7323). Three cumulative verbs of total extermination—לְהַשְׁמִיד לַהֲרֹג וּלְאַבֵּד (‘to destroy, to kill, and to annihilate,’ H8045 + H2026 + H6; echoed verbatim in the counter-edict at 8:11)—target every demographic category (מִנַּעַר וְעַד־זָקֵן טַף וְנָשִׁים, H5288 + H2205 + H2945 + H802) and authorize looting (וּשְׁלָלָם לָבוֹז, H7998 + H962; contrast the Jews’ refusal to take plunder in 9:10, 15–16). Swete LXX-B appends Addition B (7 Greek segments, 245 words) directly after MT 3:13, purporting to quote the full Greek text of Artaxerxes’ edict to the 127 provinces: portraying the king as a benevolent guardian of peace advised by his ‘second father’ Haman, condemning the Jews as an antisocial nation opposed to all peoples and royal laws, and ordering their root-and-branch slaughter without mercy on the fourteenth of Adar (note LXX-B’s date ‘fourteenth’ vs. MT’s ‘thirteenth’). Canonical MT contains no verbatim edict text, and the text here follows MT strictly."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EST-03-P2",
+      "is_poetry": false,
+      "analytical": "A copy of the writing, to be given [as] law in every province and province, [was] published to all the peoples, to be ready for this day.",
+      "literary": "A copy of the document was to be issued as law in every province and proclaimed publicly to all the peoples, so that they would be ready for that day.",
+      "dynamic": "Copies of the decree were ordered to be enacted as law in every province and announced openly to every people, so that everyone would stand ready when that day arrived.",
+      "exegetical_note": "פַּתְשֶׁגֶן (‘copy / transcript,’ H6572, Old Persian patičagna, Hebrew orthographic variant of Imperial Aramaic פַּרְשֶׁגֶן in Ezra 4:11, 23; 5:6; 7:11; cf. Esth 4:8; 8:13) paired with Qal passive participle גָּלוּי (גָּלָה H1540, ‘uncovered / published openly’) ensured eleven months of public anticipation so local populations would stand עֲתִדִים (‘ready/prepared,’ H6264) for the appointed day of slaughter."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EST-03-P2",
+      "is_poetry": false,
+      "analytical": "The couriers went-out hastened by [the] word of the king, and the decree was given in Susa the citadel. And the king and Haman sat-down to drink, while the city of Susa was thrown-into-confusion.",
+      "literary": "The couriers went out in haste by the king’s command, and the decree was issued in Susa the citadel. Then the king and Haman sat down to drink, while the city of Susa was plunged into dismay.",
+      "dynamic": "The couriers sped out in haste at the king’s command, and the decree was proclaimed in the citadel of Susa. Then the king and Haman sat down to drink, while the city of Susa reeled in bewilderment.",
+      "exegetical_note": "Qal passive participle דְחוּפִים (דָּחַף H1765, ‘driven / hastened,’ cf. 6:12; 8:14; 2 Chr 26:20) underscores the ruthless efficiency of the imperial post. The chapter closes with one of the sharpest moral contrasts in biblical narrative: inside שׁוּשַׁן הַבִּירָה (‘Susa the citadel’), the king and Haman casually sit down to drink (יָשְׁבוּ לִשְׁתּוֹת, H3427 + H8354, echoing the reckless banqueting of ch. 1), while outside, הָעִיר שׁוּשָׁן (‘the city of Susa,’ the broader populace) is left bewildered and dismayed (Niphal נָבוֹכָה, בּוּךְ H943; cf. Exod 14:3)—setting up the exact antithetical reversal of 8:15, when ‘the city of Susa shouted and rejoiced.’"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+# Pass 2 Independent Adversarial Fidelity & Clean-Room Audit — Gospel of John, Chapter 9
+
+- **Input Draft:** `translations/nt/JHN/drafts/ch_09.json` (`translator_model`: `Gemini Neon (High)`)
+- **Canonical Output:** `translations/nt/JHN/ch_09.json` (`auditor_model`: `Gemini Helium (High)`)
+- **Base Text & References:** `data/nt/JHN/ch_09.json` (SR-GNT, 41 verses, 689 tokens, 28 Byzantine diffs), `data/nt/JHN/glossary.json` (64 locked lemmas), `data/nt/JHN/major_variants_guide.json` (`VAR-9.35`, `VAR-9.38-39a`), `CHARTER.md`
+- **Audit Verdict:** **PASS** (after **46 field edits across 34 verses** addressing verbal aspect, particles, emphatic pronouns, lexical boundaries, and clean-room rephrasing of ESV/NIV/NRSV/NASB/NLT echoes)
+
+## 1. Automated Verification Summary
+| Check | Result |
+|---|---|
+| JSON validity & schema (`book_code, chapter, translator_model, auditor_model, pericopes, verses`) | PASS |
+| Verse count & continuity | 41 / 41 contiguous (`9:1–41`) |
+| Pericope coverage | 5 contiguous pericopes (`P1: 1–12`, `P2: 13–17`, `P3: 18–23`, `P4: 24–34`, `P5: 35–41`) |
+| `byzantine_only` flags | PASS (all 41 verses `false`) |
+| Straight ASCII quotes (`'`, `"`) | 0 across all tiers, `exegetical_note` entries, and pericope titles |
+| Balanced `[ ]`, `( )`, curly quotes `‘ ’` / `“ ”` | PASS (0 mismatches; `end_sq=0`, `end_dq=0`, `bad_depth=0` across all 3 tiers) |
+| English-to-Greek word count ratio (`0.65x–2.80x`) | **0 warnings** — OAV `1.00x–2.09x` (avg `1.34x`), OLV `0.89x–2.14x` (avg `1.32x`), ODV `1.00x–2.00x` (avg `1.40x`) |
+
+## 2. Critical Variant, Structural & Glossary Verification
+- **`VAR-9.35` (John 9:35):** PASS. All three tiers render SR-GNT `τὸν Υἱὸν τοῦ Ἀνθρώπου` as `the Son of Man` (locked glossary `#26`) and omit Byzantine `αὐτῷ` after `εἶπεν`. `exegetical_note` documents `P66, P75, ℵ, B, D, W, syr^s, cop^sa,ly,mae`, the liturgical substitution `τὸν υἱὸν τοῦ θεοῦ` (`A, L, Θ, Ψ, f1, f13, 33, 𝔐, Old Latin, Vulgate, syr^p,h`), and the link to the Son of Man’s judicial role in 5:27 and 9:39.
+- **`VAR-9.38-39a` (John 9:38–39a):** PASS. Included in full across all three tiers matching both SR-GNT and Byzantine. Both `9:38` and `9:39` `exegetical_note` entries document the major early omission in `P75, ℵ*, W, 0124*, Old Latin (b, l*), cop^ly, Diatessaron` alongside the eye-skip vs. early baptismal-liturgy hypotheses.
+- **Locked Johannine lemmas verified:** `φῶς` (`#5`, `9:5`), `πιστεύω` (`#8`, `9:18, 35–36, 38`), `κόσμος` (`#10`, `9:5, 39`), `γινώσκω / οἶδα` (`#11`, 11× `οἶδα` in `9:12, 20–21, 24–25, 29–31`), `δόξα` (`#16`, `9:24`), `βλέπω / ὁράω` (`#17`, `9:1, 7, 15, 19, 21, 25, 37, 39, 41`), `θεωρέω` (`#49`, `9:8` — kept `observed`), `Ἰουδαῖος` (`#21`, authorities in `9:18, 22`), `μένω` (`#23`, `9:41` — avoided `remain` in `9:5`), `εὑρίσκω` (`#25`, `9:35`), `υἱὸς τοῦ ἀνθρώπου` (`#26`, `9:35`), `σημεῖον` (`#27`, `9:16`), `ἐγώ εἰμι` (`#28`, ironical echo `9:9`), `αἰών` (`#29`, `9:32` — `Since time began`, removing `world` collision with `κόσμος`), `κρίμα` (`#35`, `9:39`), `μαθητής` (`#41`, `9:2, 27–28`), `τηρέω` (`#47`, `9:16`), `πέμπω / ἀποστέλλω` (`#48`, `9:4, 7`), `ἔργον` (`#50`, `9:3–4`), `ὀφθαλμός / τυφλός` (`#51`, throughout), `δίδωμι` (`#53`, `9:24`), `ἁμαρτία` (`#56`, `9:34, 41`), `λαλέω / λέγω` (`#60`, `9:21, 29, 37` vs. `9:6, 17, 22`), `υἱός` (`#63`, human son `9:19–20`).
+- **Key SR-GNT vs. Byzantine checks confirmed:** `9:4` plural `Ἡμᾶς` (`we/us`), `9:6` hyperbaton `αὐτοῦ τὸν πηλὸν ἐπὶ τοὺς ὀφθαλμούς` (omits Byz `τοῦ τυφλοῦ`), `9:8` `προσαίτης` (`beggar`, not Byz `τυφλός`), `9:9` fuller `ἄλλοι ἔλεγον, Οὐχί, ἀλλὰ ὅμοιος αὐτῷ ἐστιν`, `9:11` omits Byz `καὶ εἶπεν` and `τὴν κολυμβήθραν τοῦ`, `9:12` `Καὶ εἶπαν`, `9:14` `ἐν ᾗ ἡμέρᾳ`, `9:16` anarthrous `παρὰ Θεοῦ`, `9:17` includes `οὖν`, `9:20` omits Byz `αὐτοῖς`, `9:23` compound `ἐπερωτήσατε`, `9:25` omits Byz `καὶ εἶπεν`, `9:26` omits Byz `πάλιν`, `9:28` includes `Καὶ`, `9:30` `τὸ θαυμαστόν`, `9:31` asyndetic `Οἴδαμεν`, `9:35` omits Byz `αὐτῷ` and reads `Υἱὸν τοῦ Ἀνθρώπου`, `9:36` parenthetical `ἔφη`, `9:37` asyndetic `Εἶπεν`, `9:40` asyndetic `Ἤκουσαν`, `9:41` omits Byz `οὖν`.
+
+## 3. Itemized Audit Changes (46 Field Edits Across 34 Verses)
+
+| Verse | Tier(s) | Issue Found | Fix Applied |
+|---|---|---|---|
+| **9:1** | OLV | Dropped `Καὶ` and echoed NIV `As he went along` | `And as he walked onward, he saw a man who had been blind from birth.` |
+| **9:2** | OLV | Near-verbatim ESV/NRSV/NASB echo (`asked him ... that he was born blind`) | `His disciples questioned him, ‘Rabbi, who sinned—this man or his parents—that he would be born blind?’` |
+| **9:3** | OLV, ODV | OLV echoed KJV/NKJV `made manifest`; ODV echoed ESV `displayed` | OLV: `Jesus answered, ‘Neither this man nor his parents sinned; rather, it happened so that God’s works might be revealed in him.`; ODV: `...might be shown openly in his life.` |
+| **9:4** | OLV | Verbatim ESV/NRSV echo | `While daylight lasts, we must carry on the works of the One who sent me; night is approaching, when no one is able to work.` |
+| **9:5** | OLV, ODV | OLV verbatim ESV/NIV/NRSV echo (avoided `remain` to prevent `μένω` collision) | OLV: `While I am present in the world, I am the light of the world.’`; ODV: `So long as I am here in the world, I am the light of the world.’` |
+| **9:6** | OLV, ODV | OLV used `spoken` (`λαλέω`) for `εἰπὼν` (`λέγω`); ODV softened `ἐκ τοῦ πτύσματος` | OLV: `After saying these things, he spat on the ground, made clay from the saliva, and spread the clay over his eyes.`; ODV: `After saying this, Jesus spat on the ground, made clay from his saliva, and rubbed it over the man’s eyes.` |
+| **9:7** | OLV | Echoed ESV (`Go, wash in the pool of Siloam ... So he went and washed and came back seeing`) | `And he said to him, ‘Go, wash in the pool of Siloam’ (a name translated ‘Sent’). So he departed, washed, and returned seeing.` |
+| **9:8** | OLV, ODV | Flattened imperfect `ἔλεγον` with ingressive `began to say` / `started asking`; OLV echoed ESV/NIV | OLV: `So the neighbors and those who had previously observed him—for he was a beggar—were saying, ‘Is this not the one who used to sit and beg?’`; ODV: `His neighbors and others who had often noticed him before as a beggar kept asking, ‘Isn’t this the man who sat begging every day?’` |
+| **9:10** | OLV, ODV | OLV verbatim ESV/NRSV & flattened imperfect `Ἔλεγον`; ODV flattened imperfect | OLV: `So they were saying to him, ‘How were your eyes opened?’`; ODV: `So they kept asking him, ‘How did your eyes get opened?’` |
+| **9:11** | OLV, ODV | OLV echoed ESV (`The man called Jesus ... anointed my eyes ... received my sight`); ODV ingressive `began to see` for aorist `ἀνέβλεψα` | OLV: `He replied, ‘The man named Jesus made clay, spread it over my eyes, and told me, “Go to Siloam and wash.” So I went off, washed, and gained my sight.’`; ODV: `...So I went, washed, and suddenly I could see!’` |
+| **9:12** | OLV, ODV | OLV dropped `Καὶ` and flattened historical present `Λέγει`; ODV rendered distal `ἐκεῖνος` as `this man` | OLV: `And they asked him, ‘Where is that man?’ He says, ‘I do not know.’`; ODV: `‘Where is that man?’ they asked him. ‘I don’t know,’ he answered.` |
+| **9:13** | OLV | Near-verbatim ESV/NRSV echo | `They escorted him—the man who had once been blind—before the Pharisees.` |
+| **9:14** | OLV | Close to ESV (`Now it was a Sabbath day when Jesus made...`) | `Now it was a Sabbath on the day Jesus made the clay and opened his eyes.` |
+| **9:15** | OLV | Ingressive `began questioning` for durative imperfect `ἠρώτων`; dropped `δέ` | `So the Pharisees also kept questioning him again about how he had received sight. And he said to them, ‘He put clay upon my eyes, and I washed, and I see.’` |
+| **9:16** | OLV | Flattened second imperfect `ἔλεγον` (`Others said`) & echoed ESV | `So some of the Pharisees were saying, ‘This man is not from God, because he does not keep the Sabbath.’ Others were saying, ‘How can a sinful man perform signs such as these?’ And there was a rift among them.` |
+| **9:17** | OAV, OLV | OAV muted emphatic fronted `Σὺ`; OLV used `spoke` (`λαλέω`) for `Λέγουσιν` (`λέγω`) | OAV: `They say therefore to the blind [man] again, ‘You—what do you say concerning him, because he opened your eyes?’ And he said, ‘He is a prophet.’`; OLV: `So they turned to the blind man again and said, ‘What do you say about him, since it was your eyes he opened?’ He answered, ‘He is a prophet.’` |
+| **9:18** | OLV | `however` misrendered inferential `οὖν`; `refused` slightly intensified `Οὐκ ἐπίστευσαν` | `So the Judean authorities did not believe concerning him that he had been blind and had received sight, until they summoned the parents of the man who had received his sight.` |
+| **9:19** | OAV | Emphatic `ὑμεῖς` not made explicit | `And they questioned them, saying, ‘Is this [one] your son, whom you yourselves say that he was born blind? How therefore does he see just-now?’` |
+| **9:20** | OLV | Verbatim ESV/NRSV; dropped `οὖν` and `καὶ εἶπαν` | `So his parents replied and said, ‘We know that this is our son, and that he was born blind.` |
+| **9:21** | OLV | Close to ESV; lost emphatic `ἡμεῖς` and reordered `αὐτὸς ἡλικίαν ἔχει, αὐτὸν ἐρωτήσατε` | `Yet how he now sees we do not know, nor do we ourselves know who opened his eyes. He is of age—ask him; he himself will speak on his own behalf.’` |
+| **9:22** | OLV | Slight ESV cadence echo (`His parents said these things because they feared...`) | `His parents said these things because they were afraid of the Judean authorities, for those authorities had already agreed that anyone who confessed him as the Messiah would be expelled from the synagogue.` |
+| **9:24** | OAV, OLV | Muted emphatic `ἡμεῖς`; OLV echoed ESV/NRSV word order | OAV: `...we ourselves know that this man is a sinner.’`; OLV: `So they summoned the man who had been blind a second time and said to him, ‘Give glory to God! We ourselves know that this man is a sinner.’` |
+| **9:25** | OLV, ODV | OLV verbatim ESV/NRSV; ODV verbatim NIV/NLT (`One thing I do know: I was blind, and now I see`) | OLV: `He replied, ‘Whether he is a sinner I do not know; one thing I know for certain—having been blind, I now see.’`; ODV: `‘Whether he is a sinner or not, I cannot say,’ the man replied. ‘Only one thing is clear to me: before I was blind, and right now I can see!’` |
+| **9:26** | OLV | Verbatim ESV/NRSV | `So they asked him, ‘What did he do to you? How did he open your eyes?’` |
+| **9:27** | OLV | Near-verbatim ESV & muted interrogative `Μὴ` | `He answered them, ‘I already told you, and you refused to listen. Why do you want to hear it once more? Surely you do not wish to become his disciples too?’` |
+| **9:29** | OAV, OLV | Muted emphatic `Ἡμεῖς`; OLV verbatim ESV/NRSV | OAV: `We ourselves know that to Moses God has spoken; but this [one], we do not know from-where he is.’`; OLV: `We ourselves know that God has spoken to Moses; yet as for this fellow, we have no knowledge of where he comes from.’` |
+| **9:30** | OAV, OLV | Muted emphatic `ὑμεῖς` | OAV: `...that you yourselves do not know from-where he is, and [yet] he opened my eyes!`; OLV: `...that you yourselves do not know where he comes from, and yet he opened my eyes!` |
+| **9:32** | OLV | Echoed ESV (`Since the world began`) & used `world` for `αἰῶνος` (risking `κόσμος` collision) | `Since time began it has never been heard that anyone opened the eyes of one born blind.` |
+| **9:33** | OLV | Verbatim ESV/NIV/NRSV | `Were this man not from God, he would be unable to do a single thing.’` |
+| **9:34** | OLV | Exact ESV echo (`born ... in sins, and would you teach us? And they cast him out.`) | `They answered him, ‘You were born entirely in sins—and do you presume to teach us?’ And they threw him out.` |
+| **9:35** | OLV | Exact ESV verbatim (`Jesus heard that they had cast him out...`) | `Jesus heard that they had thrown him out; so finding him, he asked, ‘Do you believe in the Son of Man?’` |
+| **9:36** | OLV | Light ESV echo (`He answered, ‘And who is he, sir...`) | `He replied, ‘And who is he, sir,’ he said, ‘so that I may believe in him?’` |
+| **9:38** | OLV | Dropped `δὲ` and echoed ESV/NRSV | `And he declared, ‘I believe, Lord,’ and he worshiped him.` |
+| **9:41** | OLV | Near-verbatim ESV/NRSV (`If you were blind, you would have no sin; but now that you say...`) | `Jesus answered them, ‘If you were blind, you would have no sin; yet now you say, “We see”—your sin remains.’` |

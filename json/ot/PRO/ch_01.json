@@ -1,0 +1,326 @@
+{
+  "book_code": "PRO",
+  "book_name": "Proverbs",
+  "chapter": 1,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PRO-01-P1",
+      "title": "Title, Purpose, and Motto of the Proverbs",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "PRO-01-P2",
+      "title": "A Father’s Warning Against Violent Companions",
+      "start_verse": 8,
+      "end_verse": 19
+    },
+    {
+      "id": "PRO-01-P3",
+      "title": "Lady Wisdom’s Public Summons and Rebuke",
+      "start_verse": 20,
+      "end_verse": 33
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PRO-01-P1",
+      "is_poetry": false,
+      "analytical": "[The] proverbs of Solomon, son of David, king of Israel:",
+      "literary": "The proverbs of Solomon, son of David, king of Israel:",
+      "dynamic": "The proverbs of Solomon, son of David and king of Israel:",
+      "exegetical_note": "Masoretic paragraph start (1st of 3 in ch. 1: vv. 1, 8, 20). Book and Chapter 1 overview: Proverbs comprises 31 chapters and 915 verses accented with the Masoretic poetic accent system (taʿămê ʾĕmet), opening with this prose superscription (1:1; only 1:1, 25:1, 30:1, and 31:1 are pure prose headings) before unfolding 32 poetic verses in ch. 1 (2 occurrences of יְהוָה at vv. 7, 29; 1 occurrence of שְׁאוֹל at v. 12; 1 Masoretic Ketiv/Qere at v. 27; and 1 Old Greek omission in Swete LXX-B at v. 16). Among the Dead Sea Scrolls, no Qumran fragments survive for 1:1–26; only 4Q102 (4QProvᵃ, DJD XVI) preserves portions of 1:27–2:1. Plural construct מִשְׁלֵי (מָשָׁל H4912; Swete LXX ΠΑΡΟΙΜΙΑΙ) designates concise wisdom sayings, comparisons, and extended didactic discourses (cf. 1 Kgs 5:12 [Eng. 4:32], attributing 3,000 proverbs to Solomon). The title introduces both the prologue (1:1–7) and the book as a whole, though later sub-collections also include sayings of the wise (22:17–24:34), Hezekiah’s scribes (25:1), Agur (30:1), and Lemuel’s mother (31:1)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PRO-01-P1",
+      "is_poetry": true,
+      "analytical": "To know wisdom and discipline [instruction],\nto discern [understand] [the] utterances of understanding;",
+      "literary": "for knowing wisdom and discipline,\nfor discerning words of understanding;",
+      "dynamic": "given so that people may gain wisdom and discipline,\nand grasp sayings full of understanding;",
+      "exegetical_note": "Launches the purpose chain of infinitives with prefixed לְ (vv. 2, 3, 4, 6) defining the book’s pedagogical goal. חָכְמָה (‘wisdom,’ H2451; Swete LXX σοφίαν) denotes practical skill in living rightly within God’s ordered world, paired with מוּסָר (‘discipline, moral instruction, correction,’ H4148; LXX παιδείαν, occurring 30 times in Proverbs). In the second colon, Hiphil infinitive לְהָבִין (בִּין H995) plays directly on its cognate noun בִינָה (‘understanding, discernment,’ H998; LXX φρονήσεως)—equipping the learner to recognize and interpret insightful speech (אִמְרֵי, H561)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PRO-01-P1",
+      "is_poetry": true,
+      "analytical": "to receive [take] [the] discipline of acting-wisely,\nrighteousness and justice and equity [uprightness];",
+      "literary": "for receiving instruction in wise conduct—\nrighteousness, justice, and equity;",
+      "dynamic": "to acquire training in wise and prudent living—\nin righteousness, justice, and fairness;",
+      "exegetical_note": "Hiphil infinitive absolute הַשְׂכֵּל (שָׂכַל H7919) functions nominally in construct after מוּסַר (‘discipline of acting wisely / prudent insight’). The second colon defines wise conduct through a foundational ethical triad: צֶדֶק (‘righteousness, right order,’ H6664), מִשְׁפָּט (‘justice, sound judgment,’ H4941), and plural מֵישָׁרִים (‘equity, uprightness, level dealing,’ H4339)—recurring verbatim in 2:9 and demonstrating that biblical wisdom is inseparable from covenant morality. Swete LXX paraphrases the opening colon as δέξασθαί τε στροφὰς λόγων (‘to receive turns of words’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PRO-01-P1",
+      "is_poetry": true,
+      "analytical": "to give to [the] simple [naive-ones] prudence,\nto a youth knowledge and discretion.",
+      "literary": "to bestow prudence on the simple,\nand equip the young with knowledge and discretion.",
+      "dynamic": "to give prudence to the inexperienced,\nand knowledge and sound judgment to the young.",
+      "exegetical_note": "Names the primary audience of chapters 1–9: plural פְּתָאיִם (פְּתִי H6612, from פָּתָה ‘be wide open, easily persuaded’) are not hardened fools but unformed, impressionable youths who still stand open to formation (Swete LXX ἀκάκοις, ‘the guileless’). עָרְמָה (‘prudence, shrewd discernment,’ H6195; LXX πανουργίαν) shares the root of the serpent’s craftiness in Gen 3:1, yet in Proverbs (1:4; 8:5, 12) it is thoroughly positive—streetwise alertness that spots traps before walking into them. Similarly, מְזִמָּה (‘discretion, thoughtful planning,’ H4209; LXX ἔννοιαν) carries positive ethical force throughout Proverbs 1–8 (contrast wicked ‘schemes’ in 12:2; 14:17; 24:8)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PRO-01-P1",
+      "is_poetry": true,
+      "analytical": "Let [the] wise-person hear and add learning,\nand [let] a discerning-person acquire guidance [wise-steering],",
+      "literary": "Let the wise attend and deepen their learning,\nand let the discerning obtain wise guidance,",
+      "dynamic": "Let the wise also listen and grow further in learning,\nand let those with discernment gain sound direction,",
+      "exegetical_note": "Interrupts the infinitive chain with a parenthetical finite couplet showing that Proverbs serves veteran learners as well as youths: Qal yiqtol יִשְׁמַע paired with shortened Hiphil jussive וְיוֹסֶף (יָסַף H3254) urges the חָכָם (‘wise person,’ H2450) to increase לֶקַח (‘learning, received instruction,’ H3948). In colon 2, Niphal participle נָבוֹן (בִּין H995, ‘discerning person’) pairs with the rare nautical noun תַּחְבֻּלוֹת (‘guidance, wise steering, sound strategy,’ H8458, related to חֹבֵל ‘helmsman’ and חֶבֶל ‘rope’; Swete LXX κυβέρνησιν, ‘piloting/steering’), governed by קָנָה (‘acquire, obtain,’ H7069)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PRO-01-P1",
+      "is_poetry": true,
+      "analytical": "to discern [understand] a proverb and a figure [allusive-saying],\n[the] words of [the] wise and their riddles.",
+      "literary": "to fathom a proverb and a sharp saying—\nthe words of the wise and their riddles.",
+      "dynamic": "so that they may fathom proverbs and pointed figures of speech,\nthe sayings of the wise and their riddles.",
+      "exegetical_note": "Resumes the purpose infinitives (לְהָבִין, echoing v. 2) to catalog four wisdom literary forms: מָשָׁל (‘proverb, comparative maxim,’ H4912; Swete LXX παραβολὴν), rare מְלִיצָה (‘allusive figure, sharp epigram,’ H4426, occurring elsewhere only at Hab 2:6; LXX σκοτεινὸν λόγον, ‘obscure saying’), דִּבְרֵי חֲכָמִים (‘words of the wise,’ H1697 + H2450, later serving as a collection title at 22:17), and חִידֹתָם (‘their riddles, enigmatic sayings,’ חִידָה H2420; LXX αἰνίγματα; cf. 1 Kgs 10:1, where the Queen of Sheba tests Solomon with riddles)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PRO-01-P1",
+      "is_poetry": true,
+      "analytical": "[The] fear of YHWH [is the] beginning [first-principle] of knowledge;\nwisdom and discipline fools [morally-obstinate-fools] have despised.",
+      "literary": "The fear of Yahweh is the beginning of knowledge;\nwisdom and discipline fools hold in contempt.",
+      "dynamic": "The fear of Yahweh is the very foundation of knowledge,\nbut fools look down on wisdom and discipline.",
+      "exegetical_note": "Programmatic motto of Proverbs (paired in inclusio with 9:10 and echoing Job 28:28; Ps 111:10) and first of 87 occurrences of the Tetragrammaton יְהוָה (H3068) in Proverbs (2 in ch. 1: vv. 7, 29; traditionally recited as ʾădōnāy in Masoretic Qere Perpetuum). יִרְאַת יְהוָה (‘the fear of Yahweh,’ H3374 + H3068, occurring 14 times in Proverbs) is not servile panic but covenantal awe, humble reverence, and responsive allegiance to the Creator. רֵאשִׁית (H7225) encompasses both chronological ‘beginning’ and qualitative ‘first principle / choicest part.’ אֱוִילִים (אֱוִיל H191) denotes morally stubborn fools who actively despise (gnomic qatal בָּזוּ, בּוּז H936) both wisdom and corrective discipline. Swete LXX preserves a striking double translation blending Ps 111:10 (LXX 110:10) with Prov 1:7: Ἀρχὴ σοφίας φόβος θεοῦ, σύνεσις δὲ ἀγαθὴ πᾶσι τοῖς ποιοῦσιν αὐτήν· εὐσέβεια δὲ εἰς θεὸν ἀρχὴ αἰσθήσεως, σοφίαν δὲ καὶ παιδείαν ἀσεβεῖς ἐξουθενήσουσιν."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PRO-01-P2",
+      "is_poetry": true,
+      "analytical": "Hear, my son, [the] discipline [instruction] of your father,\nand do not forsake [the] instruction [Torah] of your mother;",
+      "literary": "Listen, my son, to your father’s discipline,\nand do not abandon your mother’s instruction,",
+      "dynamic": "Listen closely, my son, to your father’s correction,\nand never turn away from your mother’s teaching,",
+      "exegetical_note": "Masoretic paragraph start (2nd of 3 in ch. 1), opening the first of ten paternal lectures in chapters 1–7 with the signature vocative בְּנִי (‘my son,’ H1121). Remarkably, paternal מוּסָר (‘discipline,’ H4148) stands in full poetic equality with maternal תּוֹרָה (‘instruction, teaching,’ H8451; Swete LXX θεσμοὺς μητρός σου, ‘ordinances of your mother’), reflecting the central educational authority of both parents in the Israelite household (cf. 6:20; 31:1, 26; Exod 20:12). Qal jussive אַל־תִּטֹּשׁ (נָטַשׁ H5203) warns against leaving or casting aside this formative heritage."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PRO-01-P2",
+      "is_poetry": true,
+      "analytical": "for a wreath of favor [grace] [are] they for your head,\nand pendants [necklaces] for your neck.",
+      "literary": "for they are a garland of grace upon your head\nand pendants adorning your neck.",
+      "dynamic": "for their guidance will crown your head like a graceful wreath\nand drape your neck like a prized necklace.",
+      "exegetical_note": "Parental instruction is portrayed not as a restrictive yoke but as festive royal adornment: לִוְיַת חֵן (‘a wreath/garland of grace,’ H3880 + H2580, recurring at 4:9; Swete LXX στέφανον χαρίτων) and plural עֲנָקִים (‘neck-pendants, necklaces,’ H6060; LXX κλοιὸν χρύσεον, ‘golden collar’). Plural גַּרְגְּרֹתֶיךָ (גַּרְגְּרוֹת H1621, ‘neck/throat’) is a distinctively poetic noun used only in Proverbs (1:9; 3:3, 22; 6:21). Masoretic punctuation places a paseq divider after הֵם (‘they’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PRO-01-P2",
+      "is_poetry": true,
+      "analytical": "My son, if sinners entice you,\ndo not consent.",
+      "literary": "My son, if sinners seek to entice you,\nrefuse to yield.",
+      "dynamic": "My son, when wicked people try to lure you in,\nrefuse to go along with them.",
+      "exegetical_note": "Piel yiqtol יְפַתּוּךָ (פָּתָה H6601, ‘entice, seduce, persuade’) plays directly on the root of פְּתִי (‘simple/naive one,’ v. 4): impressionable youths are prime targets for peer seduction by חַטָּאִים (‘sinners, habitual wrongdoers,’ H2400; Swete LXX ἄνδρες ἀσεβεῖς, ‘ungodly men’). The crisp prohibition אַל־תֹּבֵא (defective spelling of תֹּאבֶה, Qal jussive of אָבָה H14, ‘be willing, consent’) states the chapter’s decisive moral boundary."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PRO-01-P2",
+      "is_poetry": true,
+      "analytical": "If they say, “Come with us:\nlet us lie-in-wait for blood,\nlet us lurk-in-ambush for [the] innocent without-cause;",
+      "literary": "If they say, “Come with us:\nlet us lie in wait for blood,\nlet us ambush the innocent without cause;",
+      "dynamic": "Suppose they urge you, “Come join us!\nLet us lie in wait to shed blood;\nlet us set a trap for an innocent victim for no reason.",
+      "exegetical_note": "A dramatic poetic tricolon (marked in MT by oleh-weyored after אִתָּנוּ and atnach after לְדָם) opening the direct speech of violent predators (vv. 11–14). Two first-person plural cohortatives—נֶאֶרְבָה (אָרַב H693, ‘let us lie in wait’) and נִצְפְּנָה (צָפַן H6845, ‘let us hide/lurk in ambush’)—reveal premeditated violence against the נָקִי (‘innocent,’ H5355) done חִנָּם (‘without cause, gratuitously,’ H2600; Swete LXX ἀδίκως, ‘unjustly’). Both verbs will boomerang sharply upon the ambushers themselves in v. 18."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PRO-01-P2",
+      "is_poetry": true,
+      "analytical": "let us swallow them like Sheol, alive,\nand whole [sound], like those-going-down [to the] pit;",
+      "literary": "let us swallow them down alive like Sheol—\nintact, like those descending to the pit;",
+      "dynamic": "We will swallow them alive, just as Sheol does—\nswallow them whole, like those who sink down into the pit!",
+      "exegetical_note": "First of 9 occurrences of שְׁאוֹל (Sheol, H7585; Swete LXX ᾅδης, ‘Hades’) in Proverbs (1:12; 5:5; 7:27; 9:18; 15:11, 24; 23:14; 27:20; 30:16), denoting the subterranean realm of the dead pictured as an insatiable devouring mouth (cf. Num 16:30–33; Isa 5:14; Prov 27:20; 30:16). תְמִימִים (תָּמִים H8549, ‘whole, sound, intact’) here stresses victims cut down in full health and vigor, paralleled by יוֹרְדֵי בוֹר (‘those going down to the pit,’ H3381 + H953, standard poetic synonym for the grave/underworld; cf. Ps 28:1; 30:4 [Eng. 30:3]). Swete LXX paraphrases the second colon as καὶ ἄρωμεν αὐτοῦ τὴν μνήμην ἐκ γῆς (‘and let us remove his memory from the earth’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PRO-01-P2",
+      "is_poetry": true,
+      "analytical": "all precious wealth we will find,\nwe will fill our houses [with] plunder;",
+      "literary": "we will seize all kinds of precious wealth\nand fill our houses with plunder;",
+      "dynamic": "We will lay hands on every kind of priceless treasure\nand pack our homes with loot!",
+      "exegetical_note": "Exposes the real lure behind violent camaraderie: rapid enrichment through הוֹן יָקָר (‘precious wealth,’ H1952 + H3368) and שָׁלָל (‘plunder, spoil,’ H7998; Swete LXX σκύλων), terms normally associated with warfare here turned against peaceful neighbors (contrast Wisdom’s honest wealth in 3:14–16; 8:18–21)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PRO-01-P2",
+      "is_poetry": true,
+      "analytical": "your lot you will cast in our midst;\none purse there will be for all of us.”",
+      "literary": "cast your lot in our midst;\nwe will share one purse among us all.”",
+      "dynamic": "Throw in your share with ours,\nand we will all divide from one common purse.”",
+      "exegetical_note": "Closes the sinners’ recruitment pitch (vv. 11–14) with a seductive promise of egalitarian brotherhood: casting one’s גּוֹרָל (‘lot, allotted share,’ H1486; Hiphil תַּפִּיל, נָפַל H5307) into a single shared כִּיס (‘money-bag, purse,’ H3599; Swete LXX doubles the image with βαλλάντιον ... καὶ μαρσίππιον ἓν, ‘one purse and one pouch’). The gang offers counterfeit fellowship to replace the true family community of vv. 8–9."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PRO-01-P2",
+      "is_poetry": true,
+      "analytical": "My son, do not walk in [the] way with them;\nhold-back your foot from their path,",
+      "literary": "My son, do not walk along the road with them;\nhold your foot back from their pathway,",
+      "dynamic": "My son, do not set out on the road with them;\nkeep your feet off their trail,",
+      "exegetical_note": "Introduces the pervasive Two Ways metaphor of Proverbs: דֶּרֶךְ (‘way, road, course of life,’ H1870) and נָתִיב (‘path, beaten track,’ H5410; Swete LXX ὁδῷ ... τρίβων). Negative jussive אַל־תֵּלֵךְ (‘do not walk,’ יָלַךְ H3212) pairs with crisp imperative מְנַע (‘withhold, hold back,’ מָנַע H4513) to urge immediate physical and moral separation."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PRO-01-P2",
+      "is_poetry": true,
+      "analytical": "for their feet toward evil run,\nand they hasten to shed [pour-out] blood.",
+      "literary": "for their feet race toward evil,\nand they rush to shed blood.",
+      "dynamic": "because their feet hurry toward evil,\nand they are eager to shed blood.",
+      "exegetical_note": "Genuine Old Greek / Swete LXX-B omission: this entire verse is absent from Codex Vaticanus and the earliest Greek witnesses (one of nine genuine LXX-B blanks in Proverbs: 1:16; 4:7; 8:33; 11:4; 13:6; 21:5; 22:6; 23:23; 24:23), though Hexaplaric Greek manuscripts later supplied it from MT. The Hebrew couplet closely parallels Isa 59:7 (רַגְלֵיהֶם לָרַע יָרֻצוּ וִימַהֲרוּ לִשְׁפֹּךְ דָּם נָקִי, echoed in Rom 3:15, Ὀξεῖς οἱ πόδες αὐτῶν, ἐκχέαι αἷμα). Qal יָרוּצוּ (רוּץ H7323, ‘run’) and Piel יְמַהֲרוּ (מָהַר H4116, ‘hasten’) expose the violent momentum hidden beneath the gang’s smooth promise of easy gain."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PRO-01-P2",
+      "is_poetry": true,
+      "analytical": "For in-vain [for-nothing] is spread the net\nin [the] eyes of every owner of a wing [winged-creature];",
+      "literary": "For a net is spread out to no avail\nin plain sight of every winged bird;",
+      "dynamic": "After all, it is pointless to spread out a trap\nwhile the birds are watching right there.",
+      "exegetical_note": "A celebrated proverbial crux hinging on חִנָּם (‘in vain, for nothing, without cause,’ H2600—echoing v. 11 with sharp wordplay!) and Pual participle מְזֹרָה (זָרָה H2219, ‘spread out, strewn,’ governing הָרָשֶׁת ‘the net,’ H7568). Two major interpretations fit the Hebrew: (1) Even a bird (בַּעַל כָּנָף, literally ‘owner of a wing,’ H1167 + H3671) has sense enough to shun a net laid in plain view, so spreading it before its eyes is futile—making violent men (v. 18) blinder than birds as they rush into their own destruction; (2) alternatively, birds still dive for scattered bait despite seeing the net, picturing fools lured by greed. Swete LXX reads the line quite differently: οὐ γὰρ ἀδίκως ἐκτείνεται δίκτυα πτερωτοῖς (‘for not unjustly are nets stretched out for winged creatures’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PRO-01-P2",
+      "is_poetry": true,
+      "analytical": "Yet they for their [own] blood lie-in-wait;\nthey lurk-in-ambush for their [own] lives [souls].",
+      "literary": "Yet their own blood is what they stalk in secret;\nit is their own lives they ambush.",
+      "dynamic": "Yet these criminals lie in ambush for their own blood;\nthey are setting a trap for their own lives.",
+      "exegetical_note": "Poetic justice turns the predators’ own boast from v. 11 directly back on their heads using the exact same verbs—אָרַב (‘lie in wait,’ H693) and צָפַן (‘lurk in ambush,’ H6845). By stalking innocent blood, they become their own fatal prey (נַפְשֹׁתָם, נֶפֶשׁ H5315, ‘their lives’). Swete LXX expands the couplet into an explanatory moral maxim: αὐτοὶ γὰρ οἱ φόνου μετέχοντες θησαυρίζουσιν ἑαυτοῖς κακά, ἡ δὲ καταστροφὴ ἀνδρῶν παρανόμων κακή (‘for those who share in murder store up evils for themselves, and the overthrow of lawless men is evil’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PRO-01-P2",
+      "is_poetry": true,
+      "analytical": "Thus [are the] paths of everyone grasping unjust-gain:\nthe life [soul] of its possessors it takes.",
+      "literary": "So end the roads of all who grasp at crooked profit:\nit robs its very owners of their life.",
+      "dynamic": "That is the end awaiting everyone who chases dishonest profit:\nsuch greed claims the very life of those who hold it.",
+      "exegetical_note": "Closes Lecture I with a summarizing verdict anchored in cognate paronomasia: Qal participle בֹּצֵעַ (בָּצַע H1214, ‘cutting off, grasping violently’) governing its cognate noun בָּצַע (‘unjust gain, dishonest profit,’ H1215). In colon 2, singular יִקָּח (לָקַח H3947) has בָּצַע (‘unjust gain’) as its subject and plural-of-mastery בְּעָלָיו (‘its owners/possessors,’ בַּעַל H1167 with 3ms suffix) as object—ironically, the very treasure they thought they owned ends up possessing and claiming their life (נֶפֶשׁ H5315)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PRO-01-P3",
+      "is_poetry": true,
+      "analytical": "Wisdom [intensive-plural] in the street cries-aloud;\nin the open-squares she gives her voice.",
+      "literary": "Out in the street Wisdom’s cry rings forth;\nacross the broad plazas she sounds her voice.",
+      "dynamic": "Wisdom shouts out in the open streets;\nshe lifts her voice in the public squares.",
+      "exegetical_note": "Masoretic paragraph start (3rd of 3 in ch. 1), introducing personified Lady Wisdom in her first great public address (1:20–33; cf. 8:1–36; 9:1–6). Hebrew employs the intensive feminine plural form חָכְמוֹת (H2454, recurring at 9:1; 24:7; Ps 49:4 [Eng. 49:3]; OSHB also tags construct חַכְמוֹת ‘wisest of [women]’ at 14:1 under H2454, though it functions there as a feminine plural adjective of H2450) construed with feminine singular verbs (תָּרֹנָּה, רָנַן H7442, ‘cries aloud, rings out’; תִּתֵּן קוֹלָהּ, ‘gives/raises her voice’) to convey supreme, all-encompassing Wisdom. Unlike esoteric cults hidden in private chambers, Wisdom proclaims her message publicly in the חוּץ (‘street, outside,’ H2351) and רְחֹבוֹת (‘broad civic plazas,’ H7339; Swete LXX Σοφία ἐν ἐξόδοις ὑμνεῖται, ἐν δὲ πλατείαις παρρησίαν ἄγει)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PRO-01-P3",
+      "is_poetry": true,
+      "analytical": "At [the] head of [the] bustling [streets] she calls;\nat [the] entrances of [the] gates in the city her utterances she speaks:",
+      "literary": "Where bustling avenues converge, she calls;\nwhere the city gates open, she speaks her words:",
+      "dynamic": "At the busiest street corners she calls out;\nin the gateways of the city she delivers her message:",
+      "exegetical_note": "Locates Lady Wisdom at the vibrant civic center of ancient Israelite life: בְּרֹאשׁ הֹמִיּוֹת (‘at the head of the bustling/noisy thoroughfares,’ feminine plural participle of הָמָה H1993, ‘roar, hum, teem with crowds’) and פִּתְחֵי שְׁעָרִים (‘entrances of the city gates,’ H6607 + H8179), where elders held court and merchants traded. Swete LXX read consonantal המיות as חֹמוֹת (‘walls’), rendering ἐπ᾽ ἄκρων δὲ τειχέων κηρύσσεται (‘on the tops of walls she is proclaimed’), and expands the gate reference into a double clause (πύλαις δυναστῶν ... πύλαις πόλεως)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "PRO-01-P3",
+      "is_poetry": true,
+      "analytical": "“Until when, O simple-ones, will you love simplicity [naivety],\nand scoffers delight-for-themselves [in] scoffing,\nand fools [dull-fools] hate knowledge?",
+      "literary": "“How long will you keep loving simplicity, you simple ones?\nHow long will scoffers savor their own mockery,\nand fools detest knowledge?",
+      "dynamic": "“How long will you naive people cling to your naivety?\nHow long will scoffers relish their mockery,\nand fools hate true knowledge?",
+      "exegetical_note": "Opens Lady Wisdom’s prophetic-style summons (vv. 22–33) with an escalating poetic tricolon (MT marks oleh-weyored after תְּאֵהֲבוּ, paseq after פֶתִי, and atnach after לָהֶם) addressing all three ascending tiers of Proverbs’ folly taxonomy: impressionable פְּתָיִם (‘simple/naive ones,’ H6612, addressed directly in second person with cognate play on פֶתִי ‘simplicity/naivety’), cynical לֵצִים (‘scoffers, mockers,’ H3887, paired with cognate לָצוֹן ‘scoffing,’ H3944, and ethical dative לָהֶם), and thick-headed כְּסִילִים (‘fools,’ H3684) who actively hate knowledge (דָעַת, H1847). Swete LXX substantially recasts the opening colon into a conditional promise (Ὅσον ἂν χρόνον ἄκακοι ἔχωνται τῆς δικαιοσύνης, οὐκ αἰσχυνθήσονται, ‘As long as the guileless hold fast to righteousness, they will not be put to shame’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "PRO-01-P3",
+      "is_poetry": true,
+      "analytical": "Turn-back at my reproof;\nlook, I will pour-out to you my spirit,\nI will make-known my words to you.",
+      "literary": "Turn around when I reprove you!\nLook—I will let my spirit pour forth to you;\nmy words I will declare plainly to you.",
+      "dynamic": "Respond to my warning and turn back!\nSee—I will pour out my heart and mind to you\nand make my words plain to you.",
+      "exegetical_note": "A climactic tricolon (oleh-weyored after לְתוֹכַחְתִּי, atnach after רוּחִי) pairing a call to repentance (תָּשׁוּבוּ, Qal modal yiqtol of שׁוּב H7725, ‘turn back,’ governed by תּוֹכֵחָה H8433, ‘reproof/correction’) with two generous first-person cohortatives: Hiphil אַבִּיעָה (נָבַע H5042, ‘bubble forth, gush like a spring’) of רוּחִי (‘my spirit/mind/thoughts,’ H7307; Swete LXX ἐμῆς πνοῆς ῥῆσιν, ‘an utterance of my breath’) and Hiphil אוֹדִיעָה (יָדַע H3045, ‘make known’). Wisdom’s rebuke is not rejection; it opens the door to abundant revelation."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "PRO-01-P3",
+      "is_poetry": true,
+      "analytical": "Because I called and you refused,\nI stretched-out my hand and [there was] no one paying-heed,",
+      "literary": "Because I summoned you, yet you refused,\nstretched out my hand, yet not one ear attended,",
+      "dynamic": "Because I called to you and you refused to answer,\nI reached out my hand and no one listened,",
+      "exegetical_note": "Introduces the indictment clause with prophetic יַעַן (‘because, inasmuch as,’ H3282; cf. Isa 65:12; 66:4; Jer 7:13). Wisdom’s outstretched hand (נָטִיתִי יָדִי, H5186 + H3027, a vivid gesture of public appeal—paraphrased by Swete LXX as ἐξέτεινον λόγους, ‘I stretched out words’) met stubborn refusal (Piel wayyiqtol וַתְּמָאֵנוּ, מָאֵן H3985) and total indifference (וְאֵין מַקְשִׁיב, Hiphil participle קָשַׁב H7181)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "PRO-01-P3",
+      "is_poetry": true,
+      "analytical": "and you neglected [dismissed] all my counsel,\nand my reproof you were not willing [to accept],",
+      "literary": "and you brushed aside all my counsel,\nrefusing to accept my reproof,",
+      "dynamic": "and you ignored every piece of my counsel,\nwanting nothing to do with my correction,",
+      "exegetical_note": "Qal wayyiqtol וַתִּפְרְעוּ derives from פָּרַע III (H6544b, ‘let go, neglect, dismiss unheeded,’ cf. 4:15; 8:33; 13:18; 15:32; Swete LXX ἀκύρους ἐποιεῖτε, ‘you made void’). The second colon repeats the refusal verb אָבָה (H14, ‘be willing, consent,’ echoing v. 10 and returning in v. 30): those who eagerly consented to sinners’ enticement refused Wisdom’s counsel (עֵצָה H6098) and reproof (תּוֹכֵחָה H8433)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "PRO-01-P3",
+      "is_poetry": true,
+      "analytical": "I also at your calamity will laugh;\nI will mock at [the] coming of your dread,",
+      "literary": "I in turn will laugh over your ruin;\nI will jeer when dread comes upon you—",
+      "dynamic": "I in turn will laugh when disaster overtakes you;\nI will mock when what you dread closes in—",
+      "exegetical_note": "Emphatic גַּם־אֲנִי (‘I also / I in turn’) introduces the sentence answering יַעַן (‘because’) in v. 24. Wisdom’s stark irony—אֶשְׂחָק (‘I will laugh,’ שָׂחַק H7832) and אֶלְעַג (‘I will mock,’ לָעַג H3932; echoing Yahweh’s derision of rebellious rulers in Ps 2:4; 37:13)—dramatizes the inexorable moral order: those who scoffed at wisdom (v. 22) face derision when אֵיד (‘calamity, ruin,’ H343) and פַּחַד (‘dread, terror,’ H6343) arrive."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "PRO-01-P3",
+      "is_poetry": true,
+      "analytical": "at [the] coming like a storm of your dread,\nand your calamity like a whirlwind comes,\nat [the] coming upon you of distress and anguish.",
+      "literary": "when dread breaks over you like a storm,\nand your ruin rolls in like a whirlwind—\nwhen anguish and distress close in on you.",
+      "dynamic": "when panic crashes down on you like a tempest\nand disaster rushes in like a whirlwind,\nwhen distress and agony engulf you.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv writes כשאוה (archaic orthographic variant with aleph) while Qere reads כְשׁוֹאָה (‘like a devastating storm/tempest,’ שׁוֹאָה H7722; Swete LXX ἄφνω θόρυβος, ‘sudden tumult’); the translation follows Qere. The verified Qumran witness 4Q102 (4QProvᵃ, DJD XVI) begins here, preserving fragmentary Hebrew across 1:27–2:1 in close agreement with MT. Structured as a dramatic poetic tricolon (paseq after בְּבֹא, atnach after יֶאֱתֶה), the verse pairs שׁוֹאָה with סוּפָה (‘whirlwind, storm-wind,’ H5492), elevated Aramaizing verb יֶאֱתֶה (אָתָה H857, ‘comes’), and the alliterative hendiadys צָרָה וְצוּקָה (‘distress and anguish,’ H6869 + H6695; cf. Isa 30:6; Zeph 1:15). Swete LXX appends a fourth clause (ἢ ὅταν ἔρχηται ὑμῖν ὄλεθρος, ‘or when destruction comes upon you’)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "PRO-01-P3",
+      "is_poetry": true,
+      "analytical": "Then they will call-to me, and I will not answer;\nthey will seek-me-eagerly, and they will not find me,",
+      "literary": "Then they will cry to me, and gain no answer;\nthey will seek me earnestly, yet never find me.",
+      "dynamic": "Then they will cry out to me, yet I will not answer;\nthey will search frantically for me, yet never find me,",
+      "exegetical_note": "Marks a chilling rhetorical shift from direct second-person address (‘you,’ vv. 22–27) to third-person distance (‘they,’ vv. 28–32), accented by three emphatic energic-nun suffixes (יִקְרָאֻנְנִי, יְשַׁחֲרֻנְנִי, יִמְצָאֻנְנִי). Piel שָׁחַר (H7836, ‘seek early/diligently,’ related to ‘dawn’) depicts desperate last-minute searching, mirroring prophetic warnings that delayed cries cannot undo entrenched rebellion (cf. Isa 1:15; Jer 11:11; Mic 3:4; Amos 8:11–12). Note Qal אֶעֱנֶה comes from עָנָה I (H6030, ‘answer’). Extant in 4Q102 (1:27–2:1)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "PRO-01-P3",
+      "is_poetry": true,
+      "analytical": "because they hated knowledge\nand [the] fear of YHWH they did not choose;",
+      "literary": "Since knowledge was a thing they hated,\nand the fear of Yahweh they refused to choose,",
+      "dynamic": "for they despised knowledge\nand refused to choose the fear of Yahweh.",
+      "exegetical_note": "Second of 2 occurrences of יְהוָה (H3068) in ch. 1, binding Lady Wisdom’s rejection directly back to the book’s opening motto (1:7): rejecting Wisdom’s public voice is rejecting יִרְאַת יְהוָה (‘the fear of Yahweh,’ H3374 + H3068). Crucially, the verb בָחָרוּ (בָּחַר H977, ‘choose’) underscores that the fear of Yahweh is not merely a passing emotion but a deliberate moral choice. Swete LXX replaces ‘fear of Yahweh’ with τὸν δὲ λόγον τοῦ κυρίου (‘the word of the Lord’). Extant in 4Q102 (1:27–2:1)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "PRO-01-P3",
+      "is_poetry": true,
+      "analytical": "they were not willing for my counsel;\nthey spurned all my reproof.",
+      "literary": "they turned their backs upon my counsel\nand treated every rebuke of mine with contempt.",
+      "dynamic": "They would not listen to my advice\nand treated all my correction with scorn.",
+      "exegetical_note": "Recapitulates v. 25 in third-person verdict form: לֹא־אָבוּ (‘they were not willing/did not consent,’ אָבָה H14) and Qal נָאֲצוּ (נָאַץ H5006, ‘spurned, treated with contempt’; Swete LXX ἐμυκτήριζον, ‘turned up their noses at / sneered at’) against Wisdom’s עֵצָה (‘counsel,’ H6098) and תּוֹכֵחָה (‘reproof,’ H8433). Extant in 4Q102 (1:27–2:1)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "PRO-01-P3",
+      "is_poetry": true,
+      "analytical": "So they will eat from [the] fruit of their way,\nand from their [own] schemes they will be sated.",
+      "literary": "So they will taste the yield their road produces,\nand be sated on their own designs.",
+      "dynamic": "So they will eat whatever harvest their conduct yields\nand have more than their fill of their own schemes.",
+      "exegetical_note": "Articulates the classic Wisdom principle of act–consequence reciprocity: those who rejected Wisdom’s עֵצָה (‘counsel,’ vv. 25, 30) are force-fed to excess (יִשְׂבָּעוּ, שָׂבַע H7646, ‘be sated/surfeited’) on their own מֹעֲצוֹת (‘schemes, devices,’ מוֹעֵצָה H4156, cognate noun formed with contrasting negative sense; Swete LXX renders τῆς ἑαυτῶν ἀσεβείας, ‘of their own ungodliness’). Extant in 4Q102 (1:27–2:1)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "PRO-01-P3",
+      "is_poetry": true,
+      "analytical": "For [the] turning-away of [the] simple will kill them,\nand [the] complacency [ease] of fools will destroy them;",
+      "literary": "For the simple perish by their own straying,\nand easy indifference brings fools to ruin;",
+      "dynamic": "For the wayward drifting of the naive leads to their death,\nand the smug complacency of fools ruins them.",
+      "exegetical_note": "Diagnoses the fatal mechanism behind self-inflicted ruin: מְשׁוּבָה (‘turning away, waywardness, apostasy,’ H4878—playing directly against the call תָּשׁוּבוּ ‘turn back!’ in v. 23!) slays the פְּתָיִם (‘simple/naive,’ H6612), while שַׁלְוָה (‘careless ease, complacency,’ H7962) destroys the כְּסִילִים (‘fools,’ H3684; Piel תְּאַבְּדֵם, אָבַד H6). Swete LXX radically diverges here, rendering ἀνθ᾽ ὧν γὰρ ἠδίκουν νηπίους φονευθήσονται, καὶ ἐξετασμὸς ἀσεβεῖς ὀλεῖ (‘for because they wronged the simple they will be slain, and scrutiny will destroy the ungodly’). Extant in 4Q102 (1:27–2:1)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "PRO-01-P3",
+      "is_poetry": true,
+      "analytical": "but [the] one listening to me will dwell [in] security,\nand will be at-ease from dread of evil.”",
+      "literary": "but the one who heeds me will abide secure,\nand live undisturbed by fear of calamity.”",
+      "dynamic": "Yet anyone who listens to me will live in safety\nand rest securely, free from the terror of disaster.”",
+      "exegetical_note": "Closes Lady Wisdom’s discourse on a luminous note of grace and hope: singular Qal participle שֹׁמֵעַ (‘one who listens,’ שָׁמַע H8085) stands in sharp contrast to the rebellious crowd, promised quiet security (יִשְׁכָּן־בֶּטַח, H7931 + H983; Swete LXX κατασκηνώσει ἐπ᾽ ἐλπίδι, ‘will encamp in hope’) and Palel weqatal וְשַׁאֲנַן (שָׁאַן H7599, ‘will rest at ease, be tranquil’) beyond the reach of פַּחַד רָעָה (‘dread of evil/disaster,’ H6343 + H7451—directly answering the dread that overtakes mockers in vv. 26–27). Extant in 4Q102 (1:27–2:1)."
+    }
+  ]
+}

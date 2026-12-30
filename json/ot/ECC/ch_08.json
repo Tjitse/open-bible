@@ -1,0 +1,182 @@
+{
+  "book_code": "ECC",
+  "book_name": "Ecclesiastes",
+  "chapter": 8,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "ECC-08-P1",
+      "title": "Wisdom Before the King and the Limits of Human Mastery",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "ECC-08-P2",
+      "title": "Delayed Justice, the Fear of God, and the Commendation of Joy",
+      "start_verse": 9,
+      "end_verse": 15
+    },
+    {
+      "id": "ECC-08-P3",
+      "title": "The Unfathomable Work of God Under the Sun",
+      "start_verse": 16,
+      "end_verse": 17
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "ECC-08-P1",
+      "is_poetry": false,
+      "analytical": "Who [is] like the wise-person? And who knows [the] interpretation of [a] matter? [The] wisdom of [a] human makes-shine his face, and [the] hardness [sternness] of his face is-changed.",
+      "literary": "Who compares with the wise? Who knows how to interpret a matter? Wisdom brightens a person’s face, and a stern countenance is softened.",
+      "dynamic": "Who can compare with the wise person? Who knows how to interpret the meaning of things? Wisdom lights up a person’s face and softens its harshness.",
+      "exegetical_note": "Masoretic chapter start (sole paragraph break in ch. 8; 17 prose verses, 281 WLC tokens, zero Masoretic Ketiv/Qere pairs, 5 occurrences of אֱלֹהִים H430 [3 articular at vv. 12, 15, 17; 2 anarthrous at vv. 2, 13], 3 occurrences of הֶבֶל H1892 [v. 10 and twice in v. 14], zero occurrences of the Tetragrammaton, and zero extant Qumran manuscripts). Swete LXX versification note: Swete Ecc.7:30b already translates MT 8:1a (Τίς οἶδεν σοφούς; καὶ τίς οἶδεν λύσιν ῥήματος;, reading ‘who knows the wise?’ rather than MT uncontracted כְּהֶחָכָם ‘like the wise person’), so Swete Ecc.8:1 opens at MT 8:1b (σοφία ἀνθρώπου φωτιεῖ πρόσωπον αὐτοῦ, καὶ ἀναιδὴς προσώπῳ αὐτοῦ μισηθήσεται). Aramaic loanword פֵּשֶׁר (pēšer, H6592, ‘interpretation, solution’) occurs here for its sole appearance in Biblical Hebrew (common in Aramaic Daniel and Qumran pesharim). Hiphil תָּאִיר (אוֹר H215, ‘makes shine,’ echoing Num 6:25) pairs with Aramaizing Pual יְשֻׁנֶּא (שָׁנָא/שָׁנָה H8132, ‘is changed/softened,’ modifying עֹז פָּנָיו ‘sternness/hardness of face,’ H5797; cf. Deut 28:50—whereas Swete read Niphal יִשָּׂנֵא ‘will be hated,’ μισηθήσεται)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "ECC-08-P1",
+      "is_poetry": false,
+      "analytical": "I [say]: [the] mouth [command] of [a] king keep, and on account of [the] oath of God.",
+      "literary": "My word is this: heed the king’s decree, for the sake of the oath of God.",
+      "dynamic": "Here is my counsel: obey the king’s command, because of the solemn oath you swore before God.",
+      "exegetical_note": "Opens with stark elliptical first-person pronoun אֲנִי (‘I [say/counsel]’; omitted by Swete LXX, which reads στόμα βασιλέως φύλαξον, καὶ περὶ λόγου ὅρκου θεοῦ μὴ σπουδάσῃς·—also pulling MT 8:3a אַל־תִּבָּהֵל into the close of Swete Ecc.8:2!). Idiomatic פִּי־מֶלֶךְ (‘mouth of a king,’ פֶּה H6310) denotes the monarch’s spoken decree (cf. Gen 45:21; Prov 16:10). Causal phrase וְעַל דִּבְרַת שְׁבוּעַת אֱלֹהִים (‘and on account of the oath of God,’ דִּבְרָה H1700 + שְׁבוּעָה H7621 + anarthrous אֱלֹהִים H430, 1st of 2 anarthrous occurrences in ch. 8 alongside v. 13) refers to the loyalty oath sworn in God’s name to the ruler (cf. 2 Chr 36:13; Ezek 17:13–19)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "ECC-08-P1",
+      "is_poetry": false,
+      "analytical": "Do not be-hasty from his face [presence] to go; do not take-a-stand in an evil [dangerous] matter, for all that he delights-in he does;",
+      "literary": "Do not rush to withdraw from his sight, nor plant your feet behind an evil cause; he carries out whatever he desires,",
+      "dynamic": "Do not rush out of the king’s presence in panic, and do not align yourself with a reckless cause, because he does whatever he pleases.",
+      "exegetical_note": "Niphal jussive אַל־תִּבָּהֵל (‘do not be hasty/alarmed,’ בָּהַל H926; cf. 5:1; 7:9) links asyndetically with Qal yiqtol תֵּלֵךְ (‘to go/depart from his presence’; note Swete LXX moved μὴ σπουδάσῃς into v. 2, leaving v. 3 as ἀπὸ προσώπου αὐτοῦ πορεύσῃ, μὴ στῇς ἐν λόγῳ πονηρῷ). Political prudence counsels against both rash withdrawal from court and standing firm (אַל־תַּעֲמֹד, עָמַד H5975) in an evil or seditious affair (בְּדָבָר רָע), because an autocrat acts at sovereign discretion (כָּל־אֲשֶׁר יַחְפֹּץ יַעֲשֶׂה, חָפֵץ H2654; cf. Ps 115:3)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "ECC-08-P1",
+      "is_poetry": false,
+      "analytical": "inasmuch-as [the] word of [a] king [is] supreme-authority [mastery], and who will-say to him, “What are you doing?”",
+      "literary": "since a king’s word bears royal mastery; who can ask him, “What are you doing?”",
+      "dynamic": "For a king’s word carries supreme power, and who dares ask him, “What are you doing?”",
+      "exegetical_note": "Introduces Late Hebrew / Aramaizing noun שִׁלְטוֹן (H7983, ‘mastery, supreme authority,’ cognate with שָׁלַט; occurring only here and v. 8 in the Old Testament; Swete LXX καθὼς βασιλεὺς ἐξουσιάζων). The closing rhetorical challenge וּמִי יֹאמַר־לוֹ מַה־תַּעֲשֶׂה (‘and who can say to him, “What are you doing?”’) uses classic language of unaccountable sovereignty elsewhere applied to God himself (Job 9:12; Isa 45:9; Dan 4:32 [EV 4:35])."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "ECC-08-P1",
+      "is_poetry": false,
+      "analytical": "[One] keeping [a] command will not know [experience] an evil thing, and [the] time and procedure [judgment] [the] heart of [a] wise-person will-know;",
+      "literary": "One who guards a command meets no harm, and a wise heart discerns both the appointed hour and the right procedure;",
+      "dynamic": "Whoever obeys a command will stay out of trouble, and a wise mind knows both the right time and the right way to act.",
+      "exegetical_note": "Pairs traditional royal-wisdom obedience (שׁוֹמֵר מִצְוָה, מִצְוָה H4687, ‘command/decree,’ whether royal edict or divine precept; Swete LXX ὁ φυλάσσων ἐντολήν) with discerning timing: וְעֵת וּמִשְׁפָּט (‘time and proper procedure/judgment,’ עֵת H6256 + מִשְׁפָּט H4941; Swete καιρὸν κρίσεως) functions as a hendiadys (‘the right time and manner’) known to the wise heart (לֵב חָכָם)—a wisdom principle that Qoheleth immediately qualifies in vv. 6–8."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "ECC-08-P1",
+      "is_poetry": false,
+      "analytical": "for to every matter [business] there-is [a] time and [a] procedure [judgment], though [for] [the] misery [evil] of humankind [lies] heavy upon him.",
+      "literary": "for every affair has its hour and its procedure, even though human misery weighs heavily upon every mortal.",
+      "dynamic": "Indeed, there is a proper time and way for every undertaking, even though human trouble weighs heavily upon everyone.",
+      "exegetical_note": "Echoes 3:1 and 3:17 verbatim in לְכָל־חֵפֶץ יֵשׁ עֵת וּמִשְׁפָּט (‘for every matter there is a time and a judgment/way,’ חֵפֶץ H2656). The second כִּי introduces a sobering concession (‘though/yet’): רָעַת הָאָדָם רַבָּה עָלָיו (‘the misery/trouble of humanity lies heavy upon him,’ רָעָה H7451 + רַבָּה H7227, mirroring 6:1). Remarkably, Swete LXX translates ὅτι γνῶσις τοῦ ἀνθρώπου πολλὴ ἐπ᾽ αὐτόν (‘for the knowledge of man is great upon him’), reflecting a classic graphical confusion of resh and dalet (reading דַּעַת ‘knowledge’ in place of MT רָעַת ‘misery/trouble’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "ECC-08-P1",
+      "is_poetry": false,
+      "analytical": "For he does not know what will-be; for how [when] it will-be, who can-tell him?",
+      "literary": "He has no knowledge of what lies ahead; who can declare to him how it will unfold?",
+      "dynamic": "For no one knows what the future holds; after all, who can tell anyone how things will turn out?",
+      "exegetical_note": "Explains why v. 6’s burden weighs so heavily despite v. 5’s wisdom ideal: mortals lack foresight into future outcomes (מַה־שֶּׁיִּהְיֶה, echoed from 3:22 and 6:12; Swete LXX τί τὸ ἐσόμενον). Conjunction כַּאֲשֶׁר (‘how/when,’ Swete καθώς) precedes Hiphil יַגִּיד (נָגַד H5046, ‘declare/tell’): no human counselor can predict the unfolding of future events."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "ECC-08-P1",
+      "is_poetry": false,
+      "analytical": "There-is-not [a] human having-mastery over the spirit [wind] to restrain the spirit [wind], and there-is-not mastery over [the] day of death, and there-is-not discharge in the battle [war], nor will wickedness deliver its practitioner [master].",
+      "literary": "No mortal holds mastery over the spirit to keep the spirit imprisoned, nor rules the day of death; there is no release from battle, and wickedness will never rescue the one who wields it.",
+      "dynamic": "No one has power over the breath of life to hold it back, and no one rules over the day of death. There is no discharge from that battle, and wickedness will never rescue those who practice it.",
+      "exegetical_note": "Turns the royal mastery vocabulary of v. 4 (שִׁלְטוֹן H7983, paired here with cognate adjective שַׁלִּיט H7989; Swete LXX ἐξουσιάζων ... ἐξουσία) back upon all mortals—kings included—listing four inexorable boundaries. In clause 1, אֵין אָדָם שַׁלִּיט בָּרוּחַ לִכְלוֹא אֶת־הָרוּחַ (כָּלָא H3607, ‘restrain/hold back/imprison’; Swete πνεῦμα twice), polyvalent רוּחַ (H7307) carries rich dual resonance: (1) ‘the life-breath/spirit’ that no mortal can retain when death arrives (linking tightly with clause 2’s ‘day of death,’ בְּיוֹם הַמָּוֶת, cf. 12:7), and (2) ‘the wind’ that no human can imprison (cf. 1:6; Prov 30:4). Rare military noun מִשְׁלַחַת (H4917, ‘discharge/furlough/release,’ Swete ἀποστολή) means no exemption exists in the battle of mortality (or wartime conscription), and Piel יְמַלֵּט (מָלַט H4422, ‘deliver/rescue’) denies escape to the practitioner (בְּעָלָיו ‘its owner/master,’ H1167) of רֶשַׁע (‘wickedness,’ H7562)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "ECC-08-P2",
+      "is_poetry": false,
+      "analytical": "All this I have-seen, even giving [applying] my heart to every deed that has-been-done under the sun—[a] time when the human exercises-dominion over [another] human to his hurt [evil].",
+      "literary": "I saw all of this as I turned my heart to every deed carried out under the sun—a time when one human rules over another to his harm.",
+      "dynamic": "I saw all of this as I turned my mind to everything done under the sun—there is a time when one person lords it over another to their own harm.",
+      "exegetical_note": "Transitional summary bridging royal power (8:1–8) to systemic injustice (8:9–15). Employs Late Biblical Hebrew infinitive absolute וְנָתוֹן (נָתַן H5414, ‘and giving/applying’) continuing finite Qal qatal רָאִיתִי (cf. 4:2; 9:11; Swete LXX finite καὶ ἔδωκα). Repeats root שָׁלַט (H7980, ‘rule/dominate,’ echoing vv. 4, 8): שָׁלַט הָאָדָם בְּאָדָם לְרַע לוֹ (‘one person rules over another to his hurt,’ Swete τοῦ κακῶσαι αὐτόν), where the 3ms suffix לוֹ deliberately allows both senses—harming the oppressed victim and ultimately bringing ruin upon the tyrant himself."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "ECC-08-P2",
+      "is_poetry": false,
+      "analytical": "And then I saw wicked-ones buried—and they had come-in and from [the] holy place they used-to-walk—yet they were-forgotten in the city where they had done so. Also this [is] vapor.",
+      "literary": "Then I watched the wicked borne to their graves—those who came and went from the sacred precinct—yet they faded from memory in the city where they had acted so. This too is vapor.",
+      "dynamic": "Then I saw wicked people given honorable burials—people who used to come and go from the holy place—and they were soon forgotten in the very city where they had lived like that. This, too, is fleeting vapor.",
+      "exegetical_note": "Notorious textual and syntactic crux introduced by Late Hebrew/Aramaic adverb וּבְכֵן (‘and then/so then,’ occurring elsewhere in the Old Testament only in Esth 4:16; Swete LXX καὶ τότε). In MT, רְשָׁעִים קְבֻרִים וָבָאוּ וּמִמְּקוֹם קָדוֹשׁ יְהַלֵּכוּ depicts the wicked receiving burial (Qal passive participle קְבֻרִים, קָבַר H6912) after freely coming and going (בָּאוּ + Piel iterative יְהַלֵּכוּ) from the sacred precinct (מָקוֹם קָדוֹשׁ, the Temple or courtroom), followed by Hithpael וְיִשְׁתַּכְּחוּ (שָׁכַח H7911, ‘and they were forgotten’—or ‘their crimes were forgotten’) in the city where they acted so (אֲשֶׁר כֵּן־עָשׂוּ). Crucially, Swete LXX (καὶ ἐπῃνέθησαν ἐν τῇ πόλει) and several Hebrew manuscripts reflect a one-letter graphical variant (ב for כ): Hithpael וְיִשְׁתַּבְּחוּ (שָׁבַח H7623, ‘and they were praised’ in the city!). Primary text follows MT ‘were forgotten,’ while noting the prominent LXX variant. Contains the 1st of 3 occurrences of הֶבֶל (‘vapor,’ H1892) in ch. 8."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "ECC-08-P2",
+      "is_poetry": false,
+      "analytical": "Because [the] sentence [decree] of an evil deed is not executed speedily, therefore [the] heart of [the] sons of humanity is-filled within them to do evil.",
+      "literary": "Because the verdict against a wicked deed is not swiftly carried out, the heart of humanity grows full within them to do evil.",
+      "dynamic": "When the sentence for a crime is not carried out quickly, human hearts grow emboldened to keep on doing evil.",
+      "exegetical_note": "Penetrating psychological observation on delayed justice. Features the Persian loanword פִתְגָם (pitgām, H6599, Old Persian patigāma ‘decree, edict, judicial sentence’—appearing only twice in Biblical Hebrew [here and Esth 1:20] alongside 6 times in Biblical Aramaic; Swete LXX ἀντίρρησις ‘contradiction/answer’). Negated Niphal participle אֵין־נַעֲשָׂה (‘is not executed/carried out’) + adverb מְהֵרָה (‘speedily,’ H4120) explains why מָלֵא לֵב ... בָּהֶם (‘their heart is full within them,’ מָלֵא H4390; Swete ἐπληροφορήθη, i.e., ‘emboldened/fully set,’ cf. Esth 7:5) to persist in wrongdoing."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "ECC-08-P2",
+      "is_poetry": false,
+      "analytical": "Though [a] sinner does evil [a] hundred [times] and prolongs [his life] for himself, yet also I know that it will-be good for those-fearing God, who fear before his face [presence];",
+      "literary": "Though a sinner commits wrong a hundred times and stretches out his life, still I know good awaits those who fear God, who hold themselves in awe before him;",
+      "dynamic": "Even though a sinner commits a hundred crimes and still lives a long life, I nevertheless know that it will go well for those who fear God—those who stand in reverent awe before him.",
+      "exegetical_note": "Concessive אֲשֶׁר (‘though’) frames a deliberate clash between empirical delay and theological confession (8:12–13). Construct numeral מְאַת (מֵאָה H3967, ‘a hundred [times],’ elliptical for מְאַת פְּעָמִים; Swete LXX reads ἀπὸ τότε ‘from then,’ apparently vocalizing מאת as מֵאָז/מֵעֵת) pairs with Hiphil participle וּמַאֲרִיךְ לוֹ (‘and prolongs [his days] for himself,’ אָרַךְ H748; cf. 7:15). Adversative כִּי גַּם־יוֹדֵעַ אָנִי (‘yet I also know’) affirms traditional covenant wisdom concerning יִרְאֵי הָאֱלֹהִים (‘those who fear God,’ articular H430, 2nd of 5 divine references in ch. 8) who revere מִלְּפָנָיו (‘before his face,’ echoing 3:14)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "ECC-08-P2",
+      "is_poetry": false,
+      "analytical": "but good will not be for the wicked-person, and he will not prolong days—like the shadow—because he is not fearing before God.",
+      "literary": "yet no good awaits the wicked, nor will he lengthen his days—fleeting as a shadow—because he holds no awe before God.",
+      "dynamic": "Yet it will not go well with the wicked; like a fleeting shadow, their days will not last, because they have no reverent fear before God.",
+      "exegetical_note": "Completes the theological confession of v. 12 with anarthrous אֱלֹהִים (‘God,’ H430—2nd of 2 anarthrous occurrences in ch. 8, and the 8th and final anarthrous occurrence across the entire book of Ecclesiastes!). The vivid simile וְלֹא־יַאֲרִיךְ יָמִים כַּצֵּל (‘nor will he prolong his days, [which are] like a shadow,’ צֵל H6738; Swete LXX ἐν σκιᾷ ‘in a shadow’) evokes either life’s evanescence (as in 6:12; Ps 102:12; Job 14:2) or an evening shadow that stretches briefly only to vanish at sundown."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "ECC-08-P2",
+      "is_poetry": false,
+      "analytical": "There-is [a] vapor that is-done upon the earth: that there-are righteous-ones whom [there] reaches [befalls] according-to [the] deed of the wicked, and there-are wicked-ones whom [there] reaches [befalls] according-to [the] deed of the righteous. I said that also this [is] vapor.",
+      "literary": "Here is a vapor playing out upon the earth: the righteous receive what matches the deeds of the wicked, and the wicked receive what matches the deeds of the righteous. I concluded that this too is vapor.",
+      "dynamic": "Still, there is a baffling, vapor-like puzzle that takes place on earth: righteous people get what the deeds of the wicked deserve, and wicked people get what the deeds of the righteous deserve. I concluded that this, too, is fleeting vapor.",
+      "exegetical_note": "Immediately sets stubborn earthly reality beside the creed of vv. 12–13 without erasing either—holding faith and observation in candid tension. Framed as an inclusio by two occurrences of הֶבֶל (‘vapor,’ H1892, 2nd and 3rd of 3 in ch. 8; Swete LXX ματαιότης twice), punctuated by a WLC paseq between the two inverted cases. Hiphil active participle מַגִּיעַ (נָגַע H5060, ‘reaches, overtakes, befalls’; Swete φθάνει) portrays outcomes landing on the wrong recipients: כְּמַעֲשֵׂה הָרְשָׁעִים (‘according to the deed of the wicked’) falling on the righteous (צַדִּיקִים H6662), and vice versa."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "ECC-08-P2",
+      "is_poetry": false,
+      "analytical": "So I praised—I—joy, because there-is nothing good [better] for humankind under the sun except to eat and to drink and to rejoice; and this will-accompany him in his toil [the] days of his life that God has given to him under the sun.",
+      "literary": "So I praised gladness, because a person holds nothing better under the sun than to eat, drink, and take joy—and this will travel beside him through his toil, across the days of life God grants him under the sun.",
+      "dynamic": "So I commended joy, because there is nothing better for people under the sun than to eat, drink, and be glad. That joy will stay beside them through their hard labor for all the days of life God grants them under the sun.",
+      "exegetical_note": "Fifth of Qoheleth’s seven recurring joy refrains (cf. 2:24–26; 3:12–13, 22; 5:17–19; 9:7–10; 11:7–10). Two critical homograph distinctions govern this verse: (1) Piel qatal וְשִׁבַּחְתִּי comes from שָׁבַח II (H7623b, ‘praise, commend,’ matching 4:2 and Swete LXX καὶ ἐπῄνεσα ἐγώ—distinct from שָׁבַח I ‘soothe/still’); and (2) Qal yiqtol יִלְוֶנּוּ comes from לָוָה I (H3867a, ‘accompany, join, stay with,’ confirmed by Swete συμπροσέσται αὐτῷ—distinct from לָוָה II ‘borrow/lend’). Note also Swete’s Aquilanic σὺν τὴν εὐφροσύνην for אֶת־הַשִּׂמְחָה (‘joy,’ H8057). Framed by doubled תַּחַת הַשָּׁמֶשׁ (‘under the sun’) and anchored in articular הָאֱלֹהִים (‘God,’ H430)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "ECC-08-P3",
+      "is_poetry": false,
+      "analytical": "When I gave [set] my heart to know wisdom and to see the task [occupation] that is-done upon the earth—for also by day and by night sleep with his eyes one does not see—",
+      "literary": "When I set my heart to know wisdom and to survey the occupation carried on upon the earth—where neither by day nor by night do one’s eyes see sleep—",
+      "dynamic": "When I devoted my mind to understanding wisdom and examining all the relentless activity going on upon the earth—where people go day and night without ever letting their eyes see sleep—",
+      "exegetical_note": "Temporal protasis (כַּאֲשֶׁר נָתַתִּי אֶת־לִבִּי, ‘when I applied my heart,’ echoing 1:13, 17) whose main clause arrives in v. 17 (וְרָאִיתִי ‘then I saw’). The parenthetical clause כִּי גַם בַּיּוֹם וּבַלַּיְלָה שֵׁנָה בְּעֵינָיו אֵינֶנּוּ רֹאֶה (literally ‘for both by day and by night sleep with his eyes he does not see’; Swete LXX ὅτι καὶ ἐν ἡμέρᾳ καὶ ἐν νυκτὶ ὕπνον ὀφθαλμοῖς αὐτοῦ οὐκ ἔστιν βλέπων) vividly portrays either the sleepless preoccupation (הָעִנְיָן H6045) of driven humanity (cf. 2:23; 5:11) or the sage’s own exhaustive, sleepless quest for comprehension."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "ECC-08-P3",
+      "is_poetry": false,
+      "analytical": "then I saw all [the] work of God, that humankind is not able to find-out the work that is-done under the sun; however-much humankind may-toil to seek, yet he will not find-out; and even if the wise-person says [claims] to know, he is not able to find-out.",
+      "literary": "then I saw the whole work of God: no human can grasp the work unfolding under the sun. However hard a mortal labors in searching, he will never find it; even if the wise claim to know, they cannot find it.",
+      "dynamic": "then I saw everything God does, and I realized that no human being can ever fathom what is happening under the sun. No matter how hard anyone labors to search it out, they will never discover it; even if a wise person claims to understand, they cannot fathom it.",
+      "exegetical_note": "Resounding epistemological climax of chapter 8 (tied with 4:8 as the longest verse in Ecclesiastes at 31 WLC tokens), echoing 3:11 and 7:23–24. Three negated occurrences of מָצָא (H4672: לִמְצוֹא, וְלֹא יִמְצָא, לִמְצֹא, ‘find out/fathom’) hammer home the absolute limit of mortal intellect before articular הָאֱלֹהִים (‘God,’ H430, 5th of 5 occurrences in ch. 8). Rare Late Hebrew compound conjunction בְּשֶׁל אֲשֶׁר (H7945, ‘however much / in spite of how much’; cf. Jonah 1:7, 12; Swete LXX ὅσα ἄν) intensifies human toil (יַעֲמֹל). Swete LXX versification note: Swete Ecc.8:17 appends MT 9:1a at its close (ὅτι σύμπαν τοῦτο ἔδωκα εἰς καρδίαν μου, καὶ καρδίᾳ μου σύμπαν ἴδον τοῦτο·), while also displaying Aquilanic σὺν τὸ ποίημα for אֶת־הַמַּעֲשֶׂה."
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "book_code": "1SA",
+  "book_name": "1 Samuel",
+  "chapter": 11,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1SA-11-P1",
+      "title": "Nahash Threatens Jabesh-gilead and Saul Delivers Them",
+      "start_verse": 1,
+      "end_verse": 11
+    },
+    {
+      "id": "1SA-11-P2",
+      "title": "Saul’s Kingship Renewed at Gilgal",
+      "start_verse": 12,
+      "end_verse": 15
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1SA-11-P1",
+      "is_poetry": false,
+      "analytical": "Then Nahash the Ammonite went-up and encamped against Jabesh-gilead; and all [the] men of Jabesh said to Nahash, “Cut [make] a covenant with us, and we will serve you.”",
+      "literary": "Now Nahash the Ammonite marched up and encamped against Jabesh-gilead. All the men of Jabesh appealed to Nahash, “Make a treaty with us, and we will serve you.”",
+      "dynamic": "Then Nahash the Ammonite marched up and laid siege to Jabesh-gilead. All the men of Jabesh said to him, “Make a treaty with us, and we will become your subjects.”",
+      "exegetical_note": "First WLC paragraph start of ch. 11 (vv. 1, 11, 14). CHAPTER 11 AUDIT & VERIFIED QUMRAN BOUNDS: 15 prose verses (0 poetic verses), 257 WLC tokens, strictly 4× H3068 (יְהוָה: vv. 7, 13, 15 [2×]; 0× H3069, 0× H136), 1× H430 (אֱלֹהִים: v. 6), 2 Ketiv/Qere verses (vv. 6, 9), 0 OSHB Sp2fs mis-tags, and 15/15 Swete LXX (Codex Vaticanus [B]) aligned. Confirmed Qumran 4QSamᵃ (4Q51, DJD XVII) attestation in ch. 11 is strictly bounded to vv. 1–2 and 7–12 ONLY (zero extant fragments on vv. 3–6, 13–15). TEXT-CRITICAL BRIDGE FROM 10:27: Swete LXX (B) opens 11:1 with Καὶ ἐγενήθη ὡς μετὰ μῆνα (‘And it came to pass about a month later,’ reflecting Hebrew וַיְהִי כְּמוֹ חֹדֶשׁ)—the exact closing temporal bridge of the famous ~4-line Nahash backstory preserved in 4QSamᵃ (4Q51) between 10:27 and 11:1 (see 10:27 note). Uses locked כָּרַת (H3772) + בְּרִית (H1285, ‘cut/make a covenant/treaty’) and locked עָבַד (H5647, ‘serve’), overriding ‘forasmuch as’ on עַל (H5921). Recall the deep kinship tie between Jabesh-gilead and Benjamin established in Judg 21:8–14."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1SA-11-P1",
+      "is_poetry": false,
+      "analytical": "And Nahash the Ammonite said to them, “On this [condition] I will cut [a covenant] with you [pl.]: by boring-out [putting-out] for you [pl.] every right eye, and I will set it [as] a reproach upon all Israel.”",
+      "literary": "Nahash the Ammonite replied, “I will strike a treaty with you on a single term: that I gouge out the right eye of every one of you and brand all Israel with disgrace.”",
+      "dynamic": "But Nahash the Ammonite answered them, “I will make a treaty with you on one condition only: that I gouge out the right eye of every man among you, bringing disgrace on all Israel.”",
+      "exegetical_note": "Within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 11:1–2). Uses locked כָּרַת (H3772, elliptical ‘make [a covenant]’; Swete LXX [B] explicitly supplies διαθήκην) and overrides automated OSHB glosses ‘spring; partridge-spring’ on עֵין (H5869, ‘eye’) and ‘forasmuch as’ on עַל (H5921). Infinitive construct בִּנְקוֹר (נָקַר H5365, ‘bore out / put out’; Swete LXX [B] ἐξορύξαι) carried both tactical and psychological intent: since a warrior’s shield held in the left hand covered the left eye, disabling the right eye neutralized Israelite soldiers while branding all Israel with חֶרְפָּה (H2781, ‘reproach / disgrace’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1SA-11-P1",
+      "is_poetry": false,
+      "analytical": "And [the] elders of Jabesh said to him, “Leave-off from us seven days, and let us send messengers throughout all [the] territory of Israel; and if there [is] no one delivering us, then we will come-out to you.”",
+      "literary": "“Allow us seven days,” the elders of Jabesh answered him, “so that we may dispatch messengers throughout Israel’s territory. Should no rescuer come forward, we will surrender to you.”",
+      "dynamic": "The elders of Jabesh replied, “Give us seven days so we can send messengers throughout all the territory of Israel. If no one comes to rescue us, we will surrender to you.”",
+      "exegetical_note": "Not extant in 4QSamᵃ (vv. 3–6 lacunose). Hiphil imperative הֶרֶף (רָפָה H7503, ‘let go / grant respite’; Swete LXX [B] Ἄνες). Note Swete LXX (B) reads οἱ ἄνδρες Ἰαβείς (‘the men of Jabesh’) for MT זִקְנֵי יָבֵישׁ (‘the elders of Jabesh’) and plural πρὸς ὑμᾶς (‘to you [pl.]’) for MT singular אֵלֶיךָ (‘to you’). Nahash’s arrogant grant of seven days reflects his contempt for Israel’s fractured tribal unity."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1SA-11-P1",
+      "is_poetry": false,
+      "analytical": "So the messengers came [to] Gibeah of Saul and spoke the words in [the] ears of the people; and all the people lifted-up their voice and wept.",
+      "literary": "When the messengers reached Gibeah of Saul and spoke this news aloud before the people, all the people raised a cry and wept.",
+      "dynamic": "When the messengers arrived at Gibeah of Saul and reported the threat to the people, everyone broke down and wept aloud.",
+      "exegetical_note": "גִּבְעַת שָׁאוּל (‘Gibeah of Saul,’ Swete LXX [B] εἰς Γαβαὰ πρὸς Σαούλ ‘to Gibeah to Saul’)—fittingly the first town approached because of Benjamin’s ancestral marriage ties with Jabesh-gilead (Judg 21:12–14) as well as Saul’s recent selection at Mizpah. Uses locked דָּבָר (H1697, ‘words / matters’) and overrides automated gloss ‘kinsman’ on הָעָם (H5971, 2×)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1SA-11-P1",
+      "is_poetry": false,
+      "analytical": "And behold, Saul [was] coming behind the oxen from the field; and Saul said, “What [is the matter] with the people, that they are weeping?” So they recounted to him [the] words of [the] men of Jabesh.",
+      "literary": "Just then Saul came walking in from the field behind the oxen. “What troubles the people, that they are weeping?” he asked; and they recounted to him what the men of Jabesh had said.",
+      "dynamic": "Just then Saul came walking in from the fields behind his oxen. “What is wrong with the people?” he asked. “Why are they crying?” So they told him what the men of Jabesh had reported.",
+      "exegetical_note": "Vivid domestic portrait of Israel’s newly chosen king still farming his land (אַחֲרֵי הַבָּקָר מִן־הַשָּׂדֶה, ‘behind the oxen from the field’). REMARKABLE SWETE LXX (B) MISREADING: Codex Vaticanus renders MT אַחֲרֵי הַבָּקָר (‘behind the cattle/oxen’) as μετὰ τὸ πρωὶ (‘after the morning’), mistaking unvocalized בקר (bāqār, ‘oxen’) for bōqer (‘morning’)! Uses locked דָּבָר (H1697) and overrides automated gloss ‘kinsman’ on עַם (H5971)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1SA-11-P1",
+      "is_poetry": false,
+      "analytical": "And [the] Spirit of God rushed-powerfully upon Saul when he heard these words, and his anger burned exceedingly.",
+      "literary": "As Saul heard these words, the Spirit of God surged over him, and fierce anger blazed up within him.",
+      "dynamic": "When Saul heard their message, the Spirit of God rushed powerfully upon him, and fierce anger blazed within him.",
+      "exegetical_note": "KETIV/QERE (1 Sam 11:6): Consonantal Ketiv reads בשמעו (bĕšomʿô, ‘in his hearing’), whereas Masoretic Qere reads כְּשָׁמְעוֹ (kĕšomʿô, ‘when he heard,’ preposition בְּ/כְּ interchange; Swete LXX [B] ὡς ἤκουσεν). Primary tiers strictly follow Qere. Contains the sole H430 occurrence of ch. 11 (רוּחַ־אֱלֹהִים ‘Spirit of God,’ pairing locked רוּחַ H7307 and אֱלֹהִים H430; note Swete LXX [B] reads πνεῦμα Κυρίου ‘Spirit of the Lord’!), plus locked שָׁמַע (H8085) and דָּבָר (H1697). Overrides automated OSHB homograph gloss ‘prosper’ on צָלַח I (H6743a, ‘rushed powerfully upon,’ matching 10:6, 10) and ‘forasmuch as’ on עַל (H5921). Just as in Judges (3:10; 6:34; 14:6, 19), charismatic Spirit-empowerment immediately turns a quiet farmer into a decisive deliverer."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1SA-11-P1",
+      "is_poetry": false,
+      "analytical": "So he took a yoke of oxen and cut it in pieces and sent [them] throughout all [the] territory of Israel by [the] hand of the messengers, saying, “Whoever does not come-out after Saul and after Samuel, thus shall it be done to his oxen!” And [the] dread of YHWH fell upon the people, and they came-out as one man.",
+      "literary": "Taking a yoke of oxen, he carved them into pieces and dispatched them by messengers across all Israel’s territory, declaring, “Whoever fails to march out behind Saul and behind Samuel—thus it will be done to his oxen!” Then the dread of Yahweh struck the people, and they rallied as a single man.",
+      "dynamic": "He took a pair of oxen, cut them into pieces, and sent the pieces by messengers throughout the entire territory of Israel with this warning: “This is what will happen to the oxen of anyone who does not march out behind Saul and Samuel!” The dread of Yahweh fell over the people, and they rallied together as one.",
+      "exegetical_note": "QUMRAN DSS WITNESS (VERIFIED EXTANT BOUNDS): 4QSamᵃ (4Q51, DJD XVII) resumes extant attestation across 11:7–12! Contains H3068 #1 of 4 in ch. 11 (פַּחַד־יְהוָה ‘the dread of Yahweh,’ OAV ‘YHWH,’ OLV/ODV ‘Yahweh’; Swete LXX [B] ἔκστασις Κυρίου) and locked עָשָׂה (H6213). Saul’s dramatic summons deliberately evokes the grim tribal muster of Judg 19:29—only now sanctified by uniting his own authority with Samuel’s (‘after Saul and after Samuel’) and rallying Israel כְּאִישׁ אֶחָד (‘as one man,’ compare Judg 20:1, 8, 11). Minor Swete LXX (B) graphic variant: ἐβόησαν (‘they cried out,’ reading ויצעקו) for MT וַיֵּצְאוּ (‘they came out’). Overrides automated glosses ‘forasmuch as’ on עַל (H5921) and ‘kinsman’ on הָעָם (H5971)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1SA-11-P1",
+      "is_poetry": false,
+      "analytical": "And he mustered them at Bezek; and [the] sons of Israel were three hundred thousand, and [the] men [lit. man] of Judah thirty thousand.",
+      "literary": "He reviewed their ranks at Bezek: there were three hundred thousand from the sons of Israel and thirty thousand men of Judah.",
+      "dynamic": "When Saul mustered them at Bezek, there were three hundred thousand warriors from Israel and thirty thousand from Judah.",
+      "exegetical_note": "Within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 11:7–12). Bezek (modern Khirbet Ibziq, about 12 miles west of Jabesh-gilead across the Jordan) provides an ideal staging ground for a night march across the river. MAJOR NUMERICAL & TOPONYM VARIANT IN SWETE LXX (B): Codex Vaticanus reads Ἀβιέζεκ ἐν Βαμὰ (corrupting Bezek) and doubles the forces to 600,000 for Israel and 70,000 for Judah (ἑξακοσίας χιλιάδας… ἑβδομήκοντα χιλιάδας) against MT’s 300,000 and 30,000. Note also that Hebrew אֶלֶף (H505) can signify a military troop/contingent as well as a literal thousand, and the separate census listing of Israel and Judah anticipates later monarchic administrative divisions."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1SA-11-P1",
+      "is_poetry": false,
+      "analytical": "And they said to the messengers who had come, “Thus you [pl.] shall say to [the] men [lit. man] of Jabesh-gilead: ‘Tomorrow there shall be deliverance for you [pl.] at [the] heat of the sun.’” So the messengers came and told [the] men of Jabesh, and they rejoiced.",
+      "literary": "They instructed the visiting messengers, “Tell the men of Jabesh-gilead this: ‘Tomorrow, as the sun grows hot, deliverance will be yours.’” When the messengers arrived and brought the news to the men of Jabesh, they rejoiced.",
+      "dynamic": "They told the messengers who had come, “Tell the people of Jabesh-gilead, ‘By the time the sun grows hot tomorrow, you will be rescued.’” When the messengers returned and delivered this word to the men of Jabesh, they were overjoyed.",
+      "exegetical_note": "Within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 11:7–12). KETIV/QERE (1 Sam 11:9): Consonantal Ketiv reads בחם (bĕḥōm, ‘in the heat’), whereas Masoretic Qere reads כְּחֹם (kĕḥōm, ‘at/when the heat [of the sun],’ exact same בְּ/כְּ interchange as v. 6; Swete LXX [B] διαθερμάναντος τοῦ ἡλίου). Primary tiers strictly follow Qere. Preserves archaic paragogic-nun 2mp תֹאמְרוּן (‘you shall say’) and plural וַיֹּאמְרוּ (‘they said,’ Saul and his commanders; Swete LXX [B] singular εἶπεν). תְּשׁוּעָה (H8668, ‘deliverance / victory’) reappears at the climax in v. 13."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1SA-11-P1",
+      "is_poetry": false,
+      "analytical": "And [the] men of Jabesh said, “Tomorrow we will come-out to you [pl.], and you [pl.] may do to us according-to all that [is] good in your [pl.] eyes.”",
+      "literary": "Then the men of Jabesh sent reply, “Tomorrow we will march out to you; deal with us however you see fit.”",
+      "dynamic": "Then the men of Jabesh sent word to the Ammonites: “Tomorrow we will surrender to you, and you may do with us whatever you please.”",
+      "exegetical_note": "Within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 11:7–12). Clever wartime ruse to lull the besieging Ammonites into relaxing their night watch! Uses locked עָשָׂה (H6213) and locked טוֹב (H2896), overriding automated gloss ‘spring’ on בְּעֵינֵיכֶם (H5869, ‘in your eyes’). Swete LXX (B) explicitly supplies the addressees πρὸς Ναὰς τὸν Ἀμμανείτην (‘to Nahash the Ammonite’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1SA-11-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass on the next-day that Saul set the people [in] three divisions [heads]; and they came into [the] midst of the camp in the morning watch, and they struck Ammon until [the] heat of the day; and it came-to-pass [that] the ones remaining were scattered, so that not two of them were left together.",
+      "literary": "The next day Saul split the force into three columns. During the morning watch they burst right into the camp and cut down Ammon until the midday heat; the survivors dispersed so thoroughly that not two of them remained side by side.",
+      "dynamic": "The next day Saul organized his troops into three divisions. During the last watch before dawn, they burst into the middle of the Ammonite camp and kept striking them down until the heat of midday. The survivors scattered so completely that no two of them stayed together.",
+      "exegetical_note": "Second WLC paragraph start of ch. 11, within verified extant bounds of 4QSamᵃ (4Q51, DJD XVII, 11:7–12). Classic Israelite three-column tactical assault (שְׁלֹשָׁה רָאשִׁים, literally ‘three heads/divisions,’ overriding automated gloss ‘Rôsh’ on רֹאשׁ H7218; compare Gideon in Judg 7:16 and Abimelech in Judg 9:43!) launched during אַשְׁמֹרֶת הַבֹּקֶר (‘the morning watch,’ roughly 2:00–6:00 a.m., the final third of the ancient Israelite night; compare Exod 14:24). Uses locked מַחֲנֶה (H4264, ‘camp’) and overrides automated gloss ‘kinsman’ on הָעָם (H5971). Jabesh-gilead never forgot this rescue, risking their lives decades later to retrieve Saul’s body from Beth-shean (1 Sam 31:11–13)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1SA-11-P2",
+      "is_poetry": false,
+      "analytical": "Then the people said to Samuel, “Who [is] the one saying, ‘Shall Saul reign over us?’ Give the men, and let us put-them-to-death!”",
+      "literary": "Afterward the people demanded of Samuel, “Who was it that sneered, ‘Shall Saul reign over us?’ Hand those men over so we may execute them!”",
+      "dynamic": "Then the people demanded of Samuel, “Who were the ones who asked, ‘Should Saul reign over us?’ Hand those men over so we can put them to death!”",
+      "exegetical_note": "Final extant verse of 4QSamᵃ (4Q51, DJD XVII) in ch. 11 (vv. 7–12). Uses locked מָלַךְ (H4427, ‘reign’) and overrides automated glosses ‘kinsman’ on הָעָם (H5971) and ‘forasmuch as’ on עָלֵינוּ (H5921). Recalls the scornful dissenters of 10:27: MT frames their taunt as an unmarked incredulous question שָׁאוּל יִמְלֹךְ עָלֵינוּ (‘Shall Saul reign over us?’), whereas Swete LXX (B) explicitly inserts a negative particle (ὅτι Σαοὺλ οὐ βασιλεύσει ἡμῶν ‘Saul shall not reign over us’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1SA-11-P2",
+      "is_poetry": false,
+      "analytical": "But Saul said, “Not a man shall be put-to-death on this day, for today YHWH has worked deliverance in Israel.”",
+      "literary": "“Not a single man will be put to death today,” Saul declared, “for today Yahweh has brought deliverance to Israel.”",
+      "dynamic": "But Saul declared, “No one is to be put to death today, because today Yahweh has won a great victory for Israel.”",
+      "exegetical_note": "Contains H3068 #2 of 4 in ch. 11 (יְהוָה: OAV ‘YHWH,’ OLV/ODV ‘Yahweh’) and locked עָשָׂה (H6213, ‘worked / wrought’). Saul’s noblest hour of royal magnanimity—refusing domestic vengeance and giving all credit for Jabesh-gilead’s תְּשׁוּעָה (‘deliverance,’ H8668, echoing v. 9) to Yahweh (compare David’s later clemency in 2 Sam 19:22[23]). NOTABLE SWETE LXX (B) DIVERGENCE: Codex Vaticanus curiously attributes this speech to Samuel (καὶ εἶπεν Σαμουήλ) rather than MT Saul (וַיֹּאמֶר שָׁאוּל)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1SA-11-P2",
+      "is_poetry": false,
+      "analytical": "Then Samuel said to the people, “Come and let us go [to] Gilgal, and let us renew there the kingship.”",
+      "literary": "Samuel then urged the people, “Come, let us head to Gilgal and renew the kingship there.”",
+      "dynamic": "Then Samuel said to the people, “Come, let us go to Gilgal and reaffirm the kingship there.”",
+      "exegetical_note": "Third and final WLC paragraph start of ch. 11 (not extant in 4QSamᵃ). Piel cohortative וּנְחַדֵּשׁ (חָדַשׁ H2318, ‘let us renew / inaugurate anew’; Swete LXX [B] ἐγκαινίσωμεν) harmoniously links Saul’s private anointing (10:1) and Mizpah lot selection (10:17–24) with this triumphant national ratification at historic Gilgal (compare Josh 4–5; 1 Sam 10:8; overriding automated OSHB glosses ‘kinsman’ on הָעָם H5971 and ‘circle’ on הַגִּלְגָּל H1537)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1SA-11-P2",
+      "is_poetry": false,
+      "analytical": "So all the people went [to] Gilgal, and there they made Saul king before YHWH at Gilgal; and they sacrificed there sacrifices [of] peace-offerings before YHWH, and Saul and all [the] men of Israel rejoiced there exceedingly.",
+      "literary": "So the entire people traveled to Gilgal, where they installed Saul as king before Yahweh at Gilgal. There they slaughtered peace offerings before Yahweh, and Saul and all the men of Israel celebrated with great joy.",
+      "dynamic": "So all the people went to Gilgal, where they made Saul king before Yahweh. They offered fellowship offerings there before Yahweh, and Saul and all the Israelites celebrated with great joy.",
+      "exegetical_note": "Contains H3068 #3 and #4 of 4 in ch. 11 (2× לִפְנֵי יְהוָה ‘before Yahweh’: OAV ‘YHWH,’ OLV/ODV ‘Yahweh’), plus locked מָלַךְ (H4427, Hiphil וַיַּמְלִכוּ ‘made king’), locked זֶבַח (H2077, ‘sacrifices’), and locked שֶׁלֶם (H8002, ‘peace offerings / fellowship offerings’). Overrides automated glosses ‘kinsman’ on הָעָם (H5971) and ‘circle’ on הַגִּלְגָּל (H1537, 2×). NOTABLE SWETE LXX (B) DIVERGENCE: Codex Vaticanus replaces MT’s ‘they made Saul king’ with καὶ ἔχρισεν Σαμουὴλ ἐκεῖ τὸν Σαοὺλ εἰς βασιλέα (‘and Samuel anointed Saul king there’), and substitutes Samuel for Saul in the closing rejoicing clause (εὐφράνθη Σαμουὴλ καὶ πᾶς Ἰσραὴλ)."
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "book_code": "1SA",
+  "book_name": "1 Samuel",
+  "chapter": 18,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1SA-18-P1",
+      "title": "Jonathan’s Covenant with David",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "1SA-18-P2",
+      "title": "The Women’s Victory Refrain and Saul’s Jealousy",
+      "start_verse": 6,
+      "end_verse": 9
+    },
+    {
+      "id": "1SA-18-P3",
+      "title": "Saul’s Spear and the Broken Promise of Merab",
+      "start_verse": 10,
+      "end_verse": 19
+    },
+    {
+      "id": "1SA-18-P4",
+      "title": "Michal’s Bride-Price and David’s Rising Renown",
+      "start_verse": 20,
+      "end_verse": 30
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1SA-18-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when he finished speaking to Saul, that [the] soul of Jonathan was bound to [the] soul of David; and Jonathan loved him as his own soul.",
+      "literary": "As soon as David had finished speaking to Saul, Jonathan’s soul became bound to David’s soul, and Jonathan loved him as his very own life.",
+      "dynamic": "As soon as David finished talking with Saul, Jonathan felt a deep, lasting bond with David, and he loved him as deeply as his own life.",
+      "exegetical_note": "WLC paragraph start opening the 5-verse MT plus (18:1–5) ABSENT from the shorter Old Greek of Swete LXX (Codex Vaticanus [B]). Primary tiers translate MT faithfully without brackets. CHAPTER 18 AUDIT & VERIFIED QUMRAN BOUNDS: 30 verses (29 prose + strictly 1 poetic verse at 18:7 with exact 3/3/3 lines), 432 WLC tokens, strictly 4× H3068 (יְהוָה: vv. 12, 14, 17, 28; YHWH in OAV, Yahweh in OLV/ODV), 1× H430 (אֱלֹהִים at v. 10), 4 Masoretic Ketiv/Qere pairs (vv. 1, 6, 7, 9), 9 WLC paragraph starts (vv. 1, 6, 10, 14, 17, 18, 25, 28, 30), and 19/30 Swete LXX aligned, with 11 shorter-OG missing verses (vv. 1–5, 10–11, 17–19, 30). STRICT DSS BOUNDS: Only 4QSamᵃ (4Q51, DJD XVII) at vv. 4–5 and 1QSam (1Q7, DJD I) at vv. 17–18 survive in ch. 18 (not extant elsewhere in ch. 18). MASORETIC KETIV/QERE (18:1): Ketiv writes ויאהבו (short 3ms suffix spelling) while Qere reads וַיֶּאֱהָבֵהוּ (‘and he loved him,’ full suffix form, H157); primary tiers follow Qere. Niphal נִקְשְׁרָה (קָשַׁר H7194, ‘was bound/knit together’) paired with נֶפֶשׁ (‘soul/life/vital self,’ H5315) echoes Gen 44:30 (Jacob’s soul bound up with Benjamin’s) and Lev 19:18 (‘love … as yourself’), depicting covenantal devotion and political solidarity."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1SA-18-P1",
+      "is_poetry": false,
+      "analytical": "And Saul took him on that day, and did not permit [give] him to return [to the] house of his father.",
+      "literary": "From that day onward Saul kept David with him and would not let him return to his father’s house.",
+      "dynamic": "From that day on, Saul kept David in his service permanently and would not let him go back home to his father’s household.",
+      "exegetical_note": "Part of the 18:1–5 MT plus absent from Swete LXX (Codex Vaticanus [B]). Marks David’s permanent transition from occasional court musician commuting back to Bethlehem (17:15) to full-time royal retainer. Idiomatic Qal נָתַן + לְ + infinitive (וְלֹא נְתָנוֹ לָשׁוּב, literally ‘and did not give him to return’) means ‘did not permit him to return.’ Strictly overrides automated OSHB gloss trap ‘between’ on בֵּית (H1004, ‘house’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1SA-18-P1",
+      "is_poetry": false,
+      "analytical": "And Jonathan and David cut a covenant, because of his love for him as his own soul.",
+      "literary": "Then Jonathan sealed a covenant with David, because he loved him as his very own life.",
+      "dynamic": "And Jonathan entered into a solemn covenant with David, because he loved him as much as his own life.",
+      "exegetical_note": "Part of the 18:1–5 MT plus absent from Swete LXX (Codex Vaticanus [B]). Classical covenant idiom כָּרַת בְּרִית (‘cut a covenant,’ locked בְּרִית H1285) uses singular verb וַיִּכְרֹת before compound subject ‘Jonathan and David,’ highlighting Crown Prince Jonathan’s royal initiative in forging a binding pact of loyalty (later renewed in 20:8, 16; 23:18) grounded in covenantal love (אַהֲבָה H160, which carries both deep personal affection and ancient Near Eastern treaty-loyalty overtones)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1SA-18-P1",
+      "is_poetry": false,
+      "analytical": "And Jonathan stripped-off the robe which [was] upon him and gave it to David, and his battle-garments, and even-unto his sword and even-unto his bow and even-unto his belt.",
+      "literary": "Jonathan stripped off the robe he was wearing and gave it to David, along with his tunic, and even his sword, his bow, and his belt.",
+      "dynamic": "Jonathan took off the royal robe he was wearing and handed it to David, together with his tunic—even his sword, his bow, and his belt.",
+      "exegetical_note": "NOTABLE WITNESS SPLIT: Part of the 18:1–5 block ABSENT from Swete LXX (Codex Vaticanus [B]), yet EXTANT in 4QSamᵃ (4Q51, DJD XVII: 18:4–5)! Profound royal transfer symbolism: unlike Saul’s failed attempt to fit David in his armor (17:38–39), Jonathan willingly divests himself (Hithpael וַיִּתְפַּשֵּׁט, פָּשַׁט H6584) of his princely robe (מְעִיל H4598—evoking Saul’s torn robe of kingship in 15:27–28!), battle tunic (מַדָּיו H4055), sword, bow, and belt (חָגוֹר H2290), effectively recognizing David as Israel’s rightful heir (compare 23:17). Triple emphatic וְעַד (‘and even to’) accentuates the completeness of the gift. Overrides automated gloss ‘forasmuch as’ on עָלָיו (H5921)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1SA-18-P1",
+      "is_poetry": false,
+      "analytical": "And David went-out; wherever Saul sent him, he acted-wisely [succeeded]; and Saul set him over [the] men of war, and it was good in [the] eyes of all the people and also in [the] eyes of [the] servants of Saul.",
+      "literary": "Wherever Saul sent him, David went out and acted wisely and succeeded; so Saul placed him over the fighting men, and this pleased all the people as well as Saul’s own officials.",
+      "dynamic": "David went out on every mission Saul assigned him and succeeded wisely in all of them. So Saul put him in command of the fighting troops, a move that delighted all the people and Saul’s own officers alike.",
+      "exegetical_note": "Closes both the 18:1–5 block absent from Swete LXX (Codex Vaticanus [B]) and the extant 4QSamᵃ (4Q51, DJD XVII: 18:4–5) band in ch. 18! Introduces the controlling Leitwort of ch. 18: locked Hiphil שָׂכַל (יַשְׂכִּיל H7919, ‘act wisely / succeed / prosper,’ recurring at vv. 14, 15, 30—combining shrewd prudence with Yahweh-blessed success, echoing Josh 1:7–8). Strictly overrides THREE automated OSHB gloss traps: עַל (‘forasmuch as’ → over), בְּעֵינֵי (2×, ‘spring; partridge-spring’ → in the eyes of, H5869), and הָעָם (‘kinsman’ → the people, H5971)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1SA-18-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, at their coming-in, when David returned from striking-down the Philistine, that the women came-out from all [the] cities of Israel to sing and [with] the dances, to meet Saul the king, with tambourines, with joy, and with three-stringed-instruments [sistrums].",
+      "literary": "As the troops were returning home, when David came back from striking down the Philistine, the women came out from all the towns of Israel singing and dancing to meet King Saul, with tambourines, joyful shouts, and musical instruments.",
+      "dynamic": "As the army marched home after David had killed the Philistine, women poured out from every town in Israel singing and dancing to welcome King Saul, playing tambourines and other instruments with joyful celebration.",
+      "exegetical_note": "WLC paragraph start where Swete LXX (Codex Vaticanus [B]) resumes after omitting 18:1–5! MASORETIC KETIV/QERE (18:6): Ketiv writes לשור (variant hollow-root spelling) while Qere reads לָשִׁיר (‘to sing,’ שִׁיר H7891); primary tiers follow Qere. Musical instrumentation echoes Israel’s ancient victory-dance tradition led by women (Exod 15:20 Miriam; Judg 11:34): תֻּפִּים (‘tambourines/frame-drums,’ H8596) and the hapax musical-instrument sense of שָׁלִשִׁים (H7991, distinct from the military-officer and dry-measure senses of the same root; from ‘three’: likely triangular sistrums, three-stringed lutes, or castanets; Swete LXX κυμβάλοις ‘cymbals’). MAJOR OG MINUS: Swete LXX (B) omits both ‘when David returned from striking down the Philistine’ and ‘to meet King Saul,’ reading simply ‘the dancing women came out to meet David from all the cities of Israel.’"
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1SA-18-P2",
+      "is_poetry": true,
+      "analytical": "And the women who were making-merry sang-antiphonally and said,\n“Saul has struck-down his thousands,\nand David his ten-thousands!”",
+      "literary": "The celebrating women answered one another in song,\n“Saul has felled his thousands,\nand David his ten thousands!”",
+      "dynamic": "As the women celebrated, they traded this refrain back and forth,\n“Saul has cut down his thousands,\nand David his tens of thousands!”",
+      "exegetical_note": "LOCKED POETIC VERSE (3/3/3 lines: prose introduction + synonymous victory bicolon; sole poetic verse in 1SA 17–19; recall prose refrain echoes at 21:12 and 29:5). MASORETIC KETIV/QERE (18:7): Ketiv writes defective singular באלפו (‘his thousand’) while Qere reads plural בַּאֲלָפָיו (‘his thousands,’ H505, balancing plural בְּרִבְבֹתָיו ‘his ten thousands’ and matching Swete LXX ἐν χιλιάσιν αὐτοῦ); primary tiers follow Qere. CRITICAL OSHB GLOSS OVERRIDE: Qal wayyiqtol וַתַּעֲנֶינָה (homograph עָנָה IV H6030, ‘sang antiphonally / answered in song,’ identical to Exod 15:21; Swete LXX ἐξῆρχον ‘led the chorus’) strictly overrides the erroneous automated gloss ‘dwell’! In classical Hebrew poetic parallelism (1,000 // 10,000, cf. Deut 32:30; Ps 91:7), the paired lines jointly celebrate Israel’s king and champion—yet Saul hears only humiliating comparison."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1SA-18-P2",
+      "is_poetry": false,
+      "analytical": "And it burned [angered] to Saul exceedingly, and this saying [word] was evil [displeasing] in his eyes; and he said, “They have ascribed [given] to David ten-thousands, and to me they have ascribed the thousands; and what more [can be] his except the kingship?”",
+      "literary": "Saul grew fiercely angry, for this refrain displeased him greatly. He said, “To David they have ascribed ten thousands, while to me they have ascribed mere thousands! What more remains for him except the kingdom itself?”",
+      "dynamic": "Saul flew into a rage, deeply stung by their song. “They credit David with tens of thousands,” he muttered, “and credit me with only thousands! What else is left for him to take except the throne itself?”",
+      "exegetical_note": "Impersonal idiom וַיִּחַר לְשָׁאוּל מְאֹד (literally ‘it burned to Saul exceedingly,’ חָרָה H2734) paired with וַיֵּרַע בְּעֵינָיו (‘was evil/displeasing in his eyes,’ strictly overriding automated OSHB gloss ‘spring; partridge-spring’ on בְּעֵינָיו H5869!) marks the irreversible psychological fracture of Saul’s reign. Particle אַךְ (H389, genuine HTa ‘only/except’) sharpens his brooding conclusion: הַמְּלוּכָה (‘the kingship/royalty,’ H4410)—unwittingly confirming Samuel’s earlier word (15:28). NOTABLE OG MINUS: Swete LXX (B) omits both the opening anger clause and the closing clause ‘and what more can he have except the kingship?’"
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1SA-18-P2",
+      "is_poetry": false,
+      "analytical": "And Saul was eyeing [watching-jealously] David from that day and onward.",
+      "literary": "So from that day forward, Saul watched David with an envious eye.",
+      "dynamic": "From that day forward, Saul watched David with growing suspicion and envy.",
+      "exegetical_note": "MASORETIC KETIV/QERE (18:9): Ketiv writes defective עון while Qere reads active participle עוֹיֵן (‘eyeing / looking askance with envy,’ denominative verb עין H5770—hapax legomenon in the entire Hebrew Bible; rendered vividly by Swete LXX [B] ὑποβλεπόμενος ‘looking suspiciously from underneath’). Periphrastic וַיְהִי … עוֹיֵן expresses continuous, obsessive fixation from that turning point onward (מֵהַיּוֹם הַהוּא וָהָלְאָה)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1SA-18-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass on the next-day that a harmful spirit [from] God rushed-mightily upon Saul, and he prophesied [raved-ecstatically] in [the] midst of the house, while David [was] playing-music with his hand as day by day; and the spear [was] in [the] hand of Saul.",
+      "literary": "On the very next day, a harmful spirit from God rushed upon Saul, and he prophesied in the midst of the house while David was playing music with his hand, just as he did day by day. Saul held his spear in his hand.",
+      "dynamic": "The very next day, a harmful spirit from God came rushing upon Saul, and he prophesied in a frenzy inside the house while David played music for him as he did each day. Saul had his spear in his hand.",
+      "exegetical_note": "WLC paragraph start opening the 2-verse MT plus (18:10–11) ABSENT from Swete LXX (Codex Vaticanus [B]). Primary tiers translate MT faithfully without brackets. Contains the sole occurrence of H430 (אֱלֹהִים) in ch. 18: רוּחַ אֱלֹהִים רָעָה (‘a harmful spirit from God,’ H7307 + H430 + H7451—denoting a distressing, injurious spirit dispatched within divine sovereignty, continuing 16:14–16, 23 and recurring at 19:9). Striking tragic reversal: verb וַתִּצְלַח (‘rushed powerfully,’ צָלַח H6743) is the exact verb earlier describing Yahweh’s Spirit empowering Saul (10:6, 10; 11:6) and David (16:13), and Hithpael וַיִּתְנַבֵּא (locked נָבָא H5012, ‘prophesied’—here in dark ecstatic raving) grimly parodies Saul’s Spirit-filled prophesying in 10:10–11. Strictly overrides automated OSHB gloss ‘between’ on הַבַּיִת (H1004, ‘the house’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1SA-18-P3",
+      "is_poetry": false,
+      "analytical": "And Saul hurled the spear and said [thought], “I will strike [pin] into David and into the wall.” But David turned-aside from before his face twice.",
+      "literary": "And Saul hurled the spear, thinking, “I will impale David against the wall!” Yet twice David evaded him.",
+      "dynamic": "Suddenly Saul threw the spear, thinking to himself, “I will nail David straight to the wall!” Yet David dodged out of his way twice.",
+      "exegetical_note": "Second verse of the 18:10–11 MT plus absent from Swete LXX (Codex Vaticanus [B]). Hiphil wayyiqtol וַיָּטֶל (טוּל H2904, ‘hurled/cast’) introduces Saul’s recurring weapon of paranoia (compare 19:9–10; 20:33). Verb וַיֹּאמֶר (‘and he said’) expresses unspoken murderous intent (‘thought to himself,’ compare vv. 17, 21), and Hiphil אַכֶּה בְדָוִד וּבַקִּיר (literally ‘strike into David and into the wall’) conveys impaling him against the palace wall. Notice the summary compression of פַּעֲמָיִם (‘twice’)—foreshadowing a further spear attack in 19:9–10."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1SA-18-P3",
+      "is_poetry": false,
+      "analytical": "And Saul feared from before [the] face of David, because YHWH was with him, while from with Saul he had departed.",
+      "literary": "Saul feared David, because Yahweh was with him yet had withdrawn from Saul.",
+      "dynamic": "Saul grew deeply afraid of David, because Yahweh was with David and had withdrawn from Saul.",
+      "exegetical_note": "Contains H3068 #1 of 4 in ch. 18 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Swete LXX (Codex Vaticanus [B]) resumes here, yet omits the entire explanatory clause ‘because Yahweh was with him and had departed from Saul’ (reading simply καὶ ἐφοβήθη Σαοὺλ ἀπὸ προσώπου Δαυείδ). Theological hinge of the Saul–David tragedy: Saul’s dread is rooted in his clear perception that Yahweh’s active presence has shifted from him (סָר ‘departed,’ echoing 16:14) to David (16:13, 18)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1SA-18-P3",
+      "is_poetry": false,
+      "analytical": "So Saul removed him from with himself and appointed him for himself [as] commander of a thousand; and he went-out and came-in before the people.",
+      "literary": "Therefore Saul removed David from his presence and appointed him commander of a thousand, and he marched out and came in at the head of the troops.",
+      "dynamic": "So Saul sent David away from his personal court and made him commander of a thousand soldiers, and David led the troops out to battle and back again.",
+      "exegetical_note": "Sharp Hebrew wordplay on root סוּר (H5493): because Yahweh had departed (סָר, v. 12) from Saul, Saul removed (Hiphil וַיְסִרֵהוּ) David from his personal entourage—yet his demotion backfires! Appointed שַׂר־אָלֶף (locked שַׂר H8269, ‘commander of a thousand’; Swete LXX χιλίαρχον), David now ‘goes out and comes in before the people’ (וַיֵּצֵא וַיָּבֹא לִפְנֵי הָעָם—the classic Deuteronomic idiom for royal military leadership, cf. Num 27:17; Deut 31:2; 2 Sam 5:2). Strictly overrides automated OSHB gloss ‘kinsman’ on הָעָם (H5971)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1SA-18-P3",
+      "is_poetry": false,
+      "analytical": "And David was acting-wisely [succeeding] in all his ways, and YHWH [was] with him.",
+      "literary": "And David acted wisely and succeeded in all his undertakings, for Yahweh was with him.",
+      "dynamic": "In everything he undertook, David acted wisely and prospered, because Yahweh was with him.",
+      "exegetical_note": "WLC paragraph start containing H3068 #2 of 4 in ch. 18 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Second occurrence of locked שָׂכַל (Hiphil participle מַשְׂכִּיל H7919, ‘acting wisely / succeeding’; Swete LXX συνίων ‘showing insight/prudence’; compare vv. 5, 15, 30), directly grounded in the refrain וַיהוָה עִמּוֹ (‘and Yahweh was with him,’ echoing Gen 39:2–3 of Joseph). Note defective plural spelling דָּרְכָו (‘his ways,’ without yod—an orthographic variant without formal Ketiv/Qere marking in OSHB)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1SA-18-P3",
+      "is_poetry": false,
+      "analytical": "And Saul saw that he [was] acting-wisely [succeeding] exceedingly, and he stood-in-dread from before his face.",
+      "literary": "When Saul saw how wisely and successfully he acted, he stood in dread of him.",
+      "dynamic": "When Saul saw how remarkably wise and successful David was, he felt an even deeper dread of him.",
+      "exegetical_note": "Escalates Saul’s fear from יָרֵא (v. 12) to the rarer, starker verb וַיָּגָר (homograph גּוּר III H1481, ‘dread, shrink in terror from,’ cf. Num 22:3; Swete LXX εὐλαβεῖτο ‘was wary/afraid of’). Repeats locked שָׂכַל (מַשְׂכִּיל מְאֹד H7919, 3rd of 4× in ch. 18): every success by David deepens Saul’s terror."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1SA-18-P3",
+      "is_poetry": false,
+      "analytical": "But all Israel and Judah [were] loving David, for he [was] going-out and coming-in before their face.",
+      "literary": "Yet all Israel and Judah loved David, because he marched out and came in before them.",
+      "dynamic": "Meanwhile, all of Israel and Judah loved David, because he personally led them out to battle and brought them safely home.",
+      "exegetical_note": "Singular participle אֹהֵב (‘loving,’ H157) treats ‘all Israel and Judah’ (compare 17:52) as a unified body united in affection and political allegiance to David—standing in stark contrast to Saul’s growing dread (v. 15). Repeats the leadership idiom יוֹצֵא וָבָא לִפְנֵיהֶם (echoing v. 13; Swete LXX reverses the verb pair to εἰσεπορεύετο καὶ ἐξεπορεύετο ‘came in and went out’ and reads ‘before the people’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1SA-18-P3",
+      "is_poetry": false,
+      "analytical": "And Saul said to David, “Behold my eldest [great] daughter Merab; her I will give to you for a wife; only be for me a son of valor and fight [the] battles of YHWH.” For Saul had said [thought], “Let not my hand be against him, but let [the] hand of [the] Philistines be against him.”",
+      "literary": "Then Saul said to David, “Here is my eldest daughter Merab; I will give her to you in marriage. Only serve me as a valiant warrior and fight the battles of Yahweh.” For Saul thought to himself, “Let my own hand not strike him, but let the hand of the Philistines fall upon him.”",
+      "dynamic": "Then Saul told David, “Here is my oldest daughter Merab. I will give her to you as your wife—only prove yourself a brave warrior for me and fight the battles of Yahweh.” For Saul was thinking, “I will not lift my own hand against him; let the Philistines finish him off instead.”",
+      "exegetical_note": "WLC paragraph start containing H3068 #3 of 4 in ch. 18 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). LANDMARK WITNESS SPLIT: Opens the 3-verse Merab episode (18:17–19) ABSENT from Swete LXX (Codex Vaticanus [B]), yet EXTANT in 1QSam (1Q7, DJD I: 18:17–18)—the ONLY extant fragment of 1 Samuel from Qumran Cave 1, confirming that this MT block circulated in ancient Hebrew scrolls! Cynical piety: Saul invokes מִלְחֲמוֹת יְהוָה (‘the battles of Yahweh,’ cf. 25:28) and בֶּן־חַיִל (locked חַיִל H2428, ‘man/son of valor’) while secretly plotting David’s death in combat (a wicked strategy David himself will tragically mirror against Uriah in 2 Sam 11!). Strictly overrides automated OSHB gloss ‘eat’ on Niphal imperative וְהִלָּחֵם (לָחַם I H3898, ‘fight’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1SA-18-P3",
+      "is_poetry": false,
+      "analytical": "And David said to Saul, “Who [am] I, and who [are] my kinsfolk [life]—[the] clan of my father in Israel—that I should be son-in-law to the king?”",
+      "literary": "And David replied to Saul, “Who am I, and what is my family or my father’s clan in Israel, that I should become son-in-law to the king?”",
+      "dynamic": "David answered Saul, “Who am I, and what standing do my family and my father’s clan have in Israel, that I should become the king’s son-in-law?”",
+      "exegetical_note": "WLC paragraph start inside the 18:17–19 block absent from Swete LXX (Codex Vaticanus [B]), and closing the sole extant 1 Samuel band of 1QSam (1Q7, DJD I: 18:17–18). RARE LEXICAL FEATURE (חַיַּי H2416): This verse is the single canonical occurrence where BDB homograph חַי III (‘kinsfolk/community/family’—which automated OSHB glosses wrongly propagate onto hundreds of ‘living/life’ tokens!) genuinely fits syntax and parallelism, standing directly beside מִשְׁפַּחַת אָבִי (‘my father’s clan’); OAV retains ‘[life]’ alongside ‘kinsfolk’ to show the formal overlap with חַיִּים. David’s self-deprecating court formula מִי אָנֹכִי (‘Who am I?’) echoes Exod 3:11 and foreshadows 2 Sam 7:18."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1SA-18-P3",
+      "is_poetry": false,
+      "analytical": "Yet it came-to-pass at [the] time of giving Merab, daughter of Saul, to David, that she was given to Adriel the Meholathite for a wife.",
+      "literary": "Yet when the time came for Saul’s daughter Merab to be given to David, she was given instead as wife to Adriel the Meholathite.",
+      "dynamic": "Yet when the time arrived for Saul’s daughter Merab to be given to David, she was married off to Adriel of Meholah instead.",
+      "exegetical_note": "Closes the 3-verse Merab block (18:17–19) absent from Swete LXX (Codex Vaticanus [B]). Saul quietly reneges on his royal promise (already pledged to Goliath’s slayer in 17:25 and explicitly repeated in 18:17), giving Merab to עַדְרִיאֵל הַמְּחֹלָתִי (Adriel the Meholathite, from Abel-meholah in the Jordan Valley; compare 2 Sam 21:8, where Adriel’s five sons by Merab [MT reads Michal there] figure in the Gibeonite reckoning). Passive Niphal נִתְּנָה (‘she was given’) highlights Saul’s casual breach of faith."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1SA-18-P4",
+      "is_poetry": false,
+      "analytical": "Now Michal, daughter of Saul, loved David; and they reported [it] to Saul, and the matter was right [straight] in his eyes.",
+      "literary": "Now Michal, Saul’s daughter, loved David; when this was reported to Saul, the matter pleased him.",
+      "dynamic": "Now Saul’s daughter Michal fell in love with David. When Saul was informed of this, he was pleased by the news.",
+      "exegetical_note": "Swete LXX (Codex Vaticanus [B]) resumes here after omitting vv. 17–19! Striking canonical distinction: Michal (מִיכַל H4324; Swete LXX Μελχόλ) is the only woman in biblical narrative explicitly described by the narrator as loving a man with the verb אָהַב (‘loved,’ וַתֶּאֱהַב; compare the beloved’s self-expression in Song 1:7; 3:1–4)—intensifying the pathos of Saul immediately weaponizing his own daughter’s affection as a trap (v. 21). Idiom וַיִּשַׁר הַדָּבָר בְּעֵינָיו (literally ‘the thing was straight/right in his eyes,’ יָשַׁר H3474) strictly overrides automated OSHB gloss ‘spring; partridge-spring’ on בְּעֵינָיו (H5869)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1SA-18-P4",
+      "is_poetry": false,
+      "analytical": "And Saul said [thought], “I will give her to him, and let her become to him for a snare, and let [the] hand of [the] Philistines be against him.” So Saul said to David, “By two [a second time] you shall become-son-in-law to me today.”",
+      "literary": "Saul thought to himself, “I will give her to him so that she may become a snare to him, and so that the hand of the Philistines may fall upon him.” Therefore Saul said to David, “A second time you have the chance today to become my son-in-law.”",
+      "dynamic": "Saul thought to himself, “I will give her to him to serve as a trap, so that the Philistines will be the ones to bring him down.” So Saul told David, “Today you have a second opportunity to become my son-in-law.”",
+      "exegetical_note": "Saul views his daughter as a מוֹקֵשׁ (‘bait/snare/trap,’ H4170; Swete LXX σκάνδαλον). Second half of the verse (בִּשְׁתַּיִם תִּתְחַתֵּן בִּי הַיּוֹם, literally ‘by two [offers/daughters] you shall become son-in-law to me today,’ Hithpael חָתַן H2859) presupposes the broken Merab offer of vv. 17–19; accordingly, Swete LXX (Codex Vaticanus [B]) omits the entire second sentence and renders the preceding clause ‘and the hand of the Philistines was upon Saul’ (καὶ ἦν ἐπὶ Σαοὺλ χεὶρ ἀλλοφύλων)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1SA-18-P4",
+      "is_poetry": false,
+      "analytical": "And Saul commanded his servants, “Speak to David in secrecy [privately], saying, ‘Behold, the king delights in you, and all his servants love you; and now, become-son-in-law to the king.’”",
+      "literary": "Then Saul instructed his servants, “Speak privately to David and tell him, ‘Look, the king delights in you, and all his servants love you; now therefore become the king’s son-in-law.’”",
+      "dynamic": "Then Saul instructed his attendants, “Speak privately with David and tell him, ‘Look, the king is pleased with you, and all his officials love you. Go ahead and become the king’s son-in-law.’”",
+      "exegetical_note": "Saul resorts to covert flattery (בַּלָּט ‘in secrecy/privately,’ H3909; Swete LXX λάθρα) through courtiers, exploiting David’s genuine popularity (‘all his servants love you,’ echoing v. 5) to mask his deadly plot. Note defective plural spelling עֲבָדָו (‘his servants,’ without yod; no formal K/Q tag in OSHB). Hithpael imperative הִתְחַתֵּן בַּמֶּלֶךְ (‘make yourself son-in-law to the king’) recurs as the controlling legal verb through v. 27."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1SA-18-P4",
+      "is_poetry": false,
+      "analytical": "And [the] servants of Saul spoke in [the] ears of David these words. And David said, “[Is] it a light-thing in your eyes to become-son-in-law to the king, when I [am] a poor man and lightly-esteemed?”",
+      "literary": "So Saul’s servants spoke these words in David’s hearing. But David said, “Does it seem a small matter in your sight to become the king’s son-in-law, seeing that I am a poor man of little standing?”",
+      "dynamic": "Saul’s officials passed this message directly to David. “Do you think becoming the king’s son-in-law is some trivial matter?” David replied. “I am a poor man with no prominent standing.”",
+      "exegetical_note": "Crisp Hebrew paronomasia between two related roots: interrogative Niphal הַנְקַלָּה (קָלַל H7043, ‘is it a light/trivial thing?’) and Niphal participle נִקְלֶה (קָלָה H7034, ‘lightly esteemed / of humble rank,’ paired with רָשׁ ‘poor/in want,’ H7326)—David tactfully points out that a humble Bethlehem shepherd cannot pay a royal bride-price (מֹהַר), drawing Saul’s trap into the open! Strictly overrides automated OSHB gloss ‘spring; partridge-spring’ on בְעֵינֵיכֶם (H5869)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1SA-18-P4",
+      "is_poetry": false,
+      "analytical": "And [the] servants of Saul reported to him, saying, “According-to these words David spoke.”",
+      "literary": "And Saul’s servants reported back to him, saying, “This is what David said.”",
+      "dynamic": "Saul’s officials went back and reported to him exactly what David had said.",
+      "exegetical_note": "Brief transitional report (כַּדְּבָרִים הָאֵלֶּה דִּבֶּר דָּוִד, literally ‘according to these words David spoke’) setting up Saul’s gruesome counteroffer in v. 25."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1SA-18-P4",
+      "is_poetry": false,
+      "analytical": "And Saul said, “Thus you shall say to David: ‘There is no desire to the king for a bride-price, except for a hundred foreskins of [the] Philistines, to take-vengeance on [the] enemies of the king.’” Now Saul planned to cause David to fall by [the] hand of [the] Philistines.",
+      "literary": "Then Saul replied, “Say this to David: ‘The king asks for no bride-price except a hundred Philistine foreskins, to take vengeance on the king’s enemies.’” Now Saul was scheming to bring about David’s downfall by the hand of the Philistines.",
+      "dynamic": "Saul told them, “Go back and tell David, ‘The king wants no bride-price except a hundred Philistine foreskins, as vengeance against the king’s enemies.’” Saul’s real scheme was to have David killed at the hands of the Philistines.",
+      "exegetical_note": "WLC paragraph start revealing the macabre terms of Saul’s trap. Legal noun מֹהַר (H4119, ‘bride-price/marriage gift’ paid by a groom’s family to the bride’s father, cf. Gen 34:12; Exod 22:16; Swete LXX δόματι ‘gift’) is waived in favor of 100 Philistine foreskins (עָרְלוֹת H6190)—an indisputable proof of dead Philistine warriors, since Israel’s Semitic neighbors generally practiced circumcision while Aegean-origin Philistines did not (cf. 17:26). Narrator exposes Saul’s true calculation via Qal חָשַׁב (‘devised/plotted,’ H2803) + Hiphil לְהַפִּיל (‘to make David fall [in battle],’ נָפַל H5307)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1SA-18-P4",
+      "is_poetry": false,
+      "analytical": "And his servants reported to David these words, and the matter was right [straight] in [the] eyes of David to become-son-in-law to the king; and the days had not yet been fulfilled.",
+      "literary": "When his servants relayed these words to David, the proposal pleased David—to become the king’s son-in-law—and before the allotted days had expired,",
+      "dynamic": "When the officials delivered this message to David, he gladly accepted the terms for becoming the king’s son-in-law. Before the allotted time had even run out,",
+      "exegetical_note": "Mirrors the exact idiom of v. 20, וַיִּשַׁר הַדָּבָר בְּעֵינֵי דָוִד (‘and the matter was right/pleasing in David’s eyes,’ overriding automated OSHB gloss ‘spring; partridge-spring’ on בְּעֵינֵי H5869!). Closing temporal clause וְלֹא מָלְאוּ הַיָּמִים (‘and the days were not yet full/expired’—meaning David acted swiftly well ahead of Saul’s deadline, setting up the verb pun with וַיְמַלְאוּם in v. 27) is omitted in Swete LXX (Codex Vaticanus [B])."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1SA-18-P4",
+      "is_poetry": false,
+      "analytical": "So David arose and went—he and his men—and struck-down among the Philistines two-hundred men; and David brought their foreskins, and they counted-them-out-in-full to the king, to become-son-in-law to the king. And Saul gave to him Michal his daughter for a wife.",
+      "literary": "David rose and went, he and his men, and struck down two hundred men among the Philistines; David brought their foreskins and presented them in full number to the king so that he might become the king’s son-in-law. Then Saul gave him his daughter Michal in marriage.",
+      "dynamic": "David set out with his men and killed two hundred Philistines. He brought back their foreskins and counted out the entire double price before the king so he could become his son-in-law. Then Saul gave him his daughter Michal as his wife.",
+      "exegetical_note": "MAJOR NUMERICAL VARIANT: MT reads מָאתַיִם אִישׁ (‘two hundred men’—David exuberantly doubles Saul’s demand of one hundred!), whereas Swete LXX (Codex Vaticanus [B]) reads ἑκατὸν ἄνδρας (‘one hundred men,’ matching David’s later retrospective claim in 2 Sam 3:14, ‘whom I betrothed at the price of a hundred Philistine foreskins’) and omits וַיְמַלְאוּם (‘and they counted them out in full’). Primary tiers follow MT. Piel וַיְמַלְאוּם (מָלֵא H4390, ‘paid/counted them out in full’) puns directly on Qal מָלְאוּ in v. 26 (‘the days had not yet filled up’). Strictly overrides automated OSHB gloss trap ‘Leb Qamay’ on וַיָּקָם (קוּם H6965, ‘arose’)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1SA-18-P4",
+      "is_poetry": false,
+      "analytical": "And Saul saw and knew that YHWH [was] with David, and [that] Michal, daughter of Saul, loved him.",
+      "literary": "When Saul saw and realized that Yahweh was with David, and that his own daughter Michal loved him,",
+      "dynamic": "Saul saw clearly and realized that Yahweh was with David, and that his own daughter Michal truly loved him.",
+      "exegetical_note": "WLC paragraph start containing H3068 #4 of 4 in ch. 18 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Doubles the verbs of perception (וַיַּרְא … וַיֵּדַע ‘saw and knew’) as Saul faces an inescapable double blow: divine favor (Yahweh is with David) and domestic allegiance (his own daughter Michal loves David, mirroring Jonathan’s love in v. 1 and Israel’s love in v. 16!). NOTABLE OG VARIANT: Swete LXX (Codex Vaticanus [B]) drops ‘and knew’ and replaces ‘and Michal, Saul’s daughter, loved him’ with καὶ πᾶς Ἰσραὴλ ἠγάπα αὐτόν (‘and all Israel loved him’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1SA-18-P4",
+      "is_poetry": false,
+      "analytical": "Then Saul added to fear from before [the] face of David still-more; and Saul was an enemy [hostile] to David all the days.",
+      "literary": "Saul grew still more afraid of David, and Saul became David’s enemy continually.",
+      "dynamic": "So Saul grew even more terrified of David and remained his bitter enemy for the rest of his days.",
+      "exegetical_note": "Rare Qal infinitive construct לֵרֹא (יָרֵא H3372, ‘to fear,’ unique spelling in MT) governed by auxiliary Hiphil וַיֹּאסֶף … עוֹד (‘added still more’) marks the climax of Saul’s paranoia (vv. 12, 15, 29). Participial predicate וַיְהִי שָׁאוּל אֹיֵב אֶת־דָּוִד כָּל־הַיָּמִים (‘and Saul was being hostile to David all the days’)—omitted entirely in Swete LXX (Codex Vaticanus [B])—casts a dark shadow over the remainder of 1 Samuel."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "1SA-18-P4",
+      "is_poetry": false,
+      "analytical": "And [the] commanders of [the] Philistines went-out [to battle]; and it came-to-pass, as-often-as they went-out, David acted-wisely [succeeded] more than all [the] servants of Saul, and his name became exceedingly prized [precious].",
+      "literary": "Whenever the commanders of the Philistines marched out to battle, David acted more wisely and succeeded more than all the other officers of Saul, so that his name grew deeply esteemed.",
+      "dynamic": "Whenever the Philistine commanders launched raids, David proved wiser and more successful than any of Saul’s other officers, and his reputation grew enormously.",
+      "exegetical_note": "WLC paragraph start closing ch. 18 — the 11th and final verse in ch. 18 ABSENT from the shorter Old Greek of Swete LXX (Codex Vaticanus [B]). Primary tiers translate MT faithfully without brackets. Rounds out the chapter with the 4th and final occurrence of locked שָׂכַל (Qal שָׂכַל H7919, ‘acted wisely / succeeded,’ matching Hiphil vv. 5, 14, 15; only Qal occurrence of שָׂכַל in the OT!), contrasting שָׂרֵי פְלִשְׁתִּים (locked שַׂר H8269, ‘commanders of the Philistines’) with David’s unmatched renown (וַיִּיקַר שְׁמוֹ מְאֹד, יָקַר H3365 ‘became exceedingly precious/esteemed’). Temporal idiom מִדֵּי צֵאתָם (literally ‘from the sufficiency of their going out’ = ‘as often as they marched out,’ cf. 1:7)."
+    }
+  ]
+}

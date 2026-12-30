@@ -1,0 +1,254 @@
+{
+  "book_code": "2KI",
+  "book_name": "2 Kings",
+  "chapter": 2,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2KI-02-P1",
+      "title": "Elijah Taken Up into Heaven",
+      "start_verse": 1,
+      "end_verse": 18
+    },
+    {
+      "id": "2KI-02-P2",
+      "title": "Elisha Heals the Spring at Jericho",
+      "start_verse": 19,
+      "end_verse": 22
+    },
+    {
+      "id": "2KI-02-P3",
+      "title": "The Youths at Bethel",
+      "start_verse": 23,
+      "end_verse": 25
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when YHWH was-about-to-take-up Elijah in the whirlwind to the heavens, that Elijah and Elisha went from Gilgal.",
+      "literary": "When Yahweh was about to carry Elijah up to heaven in a whirlwind, Elijah and Elisha departed from Gilgal.",
+      "dynamic": "When Yahweh was about to take Elijah up to heaven in a whirlwind, Elijah and Elisha set out from Gilgal.",
+      "exegetical_note": "WLC paragraph start (first of 2 in ch. 2: vv. 1, 23). Chapter 2 overview: 25 prose verses (all prose with 0 poetic lines, including v. 12), 427 WLC tokens, 13× H3068 (vv. 1, 2 [2×], 3, 4 [2×], 5, 6 [2×], 14, 16, 21, 24), 1× H430 (v. 14), 0× H136, 1 Masoretic Ketiv/Qere pair (v. 16), 3 pausal 2ms suffix forms (vv. 9 [2×], 10) addressing Elisha, and 25/25 Swete LXX (4 Kingdoms, Codex Vaticanus [B], kaige recension) aligned. No Qumran Dead Sea Scrolls fragments are extant for 2 Kings 2. Contains H3068 #1 of 13 (יְהוָה). Hiphil infinitive construct בְּהַעֲלוֹת (‘when causing to ascend,’ עָלָה H5927) frames the entire narrative from the outset; סְעָרָה (H5591, ‘whirlwind / tempest,’ Swete συνσεισμῷ) is standard theophanic storm imagery (compare Job 38:1; Ezek 1:4), and הַשָּׁמָיִם (locked H8064) stands as adverbial accusative of direction (‘to heaven,’ Swete ὡς εἰς τὸν οὐρανόν ‘as into heaven’). Notice MT הַגִּלְגָּל (‘Gilgal,’ likely highland Gilgal north of Bethel since v. 2 descends to Bethel), whereas Swete LXX reads ἐξ Ἰερειχώ (‘from Jericho’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And Elijah said to Elisha, “Stay, please, here, for YHWH has sent me as-far-as Bethel.” And Elisha said, “[As] YHWH lives and [as] your life [soul] lives, I will surely not leave you!” And they went-down [to] Bethel.",
+      "literary": "Elijah said to Elisha, “Stay here, I ask you, for Yahweh has sent me to Bethel.” Yet Elisha answered, “As Yahweh lives, and as your soul lives, I will not forsake you.” So they went down to Bethel.",
+      "dynamic": "Elijah said to Elisha, “Please stay here, for Yahweh has sent me to Bethel.” But Elisha replied, “As surely as Yahweh lives and as you live, I will not leave you.” So they went down to Bethel together.",
+      "exegetical_note": "Contains H3068 #2–3 of 13 (2× יְהוָה; Swete LXX renders the first as ὁ θεός ‘God’ and the second as Κύριος). Strictly overrides two automated gloss corruptions in Elisha’s solemn oath חַי־יְהוָה וְחֵי־נַפְשְׁךָ אִם־אֶעֶזְבֶךָּ: חַי (H2416, ‘living / lives’ — not homograph ‘kinsfolk’) and אֶעֶזְבֶךָּ (עָזַב H5800a, ‘leave / forsake’ — not homograph H5800b ‘restore; repair’). Conditional particle אִם introduces an emphatic negative oath (‘if I leave you [may God punish me]’ = ‘I will surely not leave you’). Honors locked נֶפֶשׁ (H5315, ‘soul / life / self’). Descending verb וַיֵּרְדוּ (‘they went down,’ Swete singular ἦλθεν ‘he came’) supports locating this Gilgal in the Ephraimite highlands above Bethel."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of the prophets who [were at] Bethel came-out to Elisha and said to him, “Do you know that today YHWH [is] taking your master from over your head?” And he said, “I also know [it]; keep-silent!”",
+      "literary": "The sons of the prophets at Bethel came out to Elisha and asked, “Do you know that today Yahweh is taking your master from above you?” “I know it as well,” he replied; “say nothing.”",
+      "dynamic": "The company of prophets at Bethel came out to Elisha and asked him, “Do you know that Yahweh is going to take your master away from you today?” “Yes, I know,” Elisha replied. “Do not speak of it.”",
+      "exegetical_note": "Contains H3068 #4 of 13 (יְהוָה). בְנֵי־הַנְּבִיאִים (‘sons of the prophets,’ Swete οἱ υἱοὶ τῶν προφητῶν) is the standard Hebrew guild idiom for prophetic disciples/communities gathered around Elijah and Elisha at Bethel, Jericho, and Gilgal. Idiomatic מֵעַל רֹאשֶׁךָ (‘from over your head,’ overriding automated gloss ‘Rôsh’ on H7218) reflects the posture of disciples seated at a master’s feet (compare Deut 33:3; Acts 22:3) and denotes removing a guiding head/authority. Imminent active participle לֹקֵחַ (‘is about to take,’ H3947) echoes Gen 5:24 (Enoch). Hiphil imperative הֶחֱשׁוּ (חָשָׁה H2814, ‘be silent / keep quiet’) conveys both solemn reverence and Elisha’s grief."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And Elijah said to him, “Elisha, stay, please, here, for YHWH has sent me [to] Jericho.” And he said, “[As] YHWH lives and [as] your life [soul] lives, I will surely not leave you!” And they came [to] Jericho.",
+      "literary": "Elijah said to him, “Elisha, stay here, I ask you, for Yahweh has sent me to Jericho.” Yet he answered, “As Yahweh lives, and as your soul lives, I will not forsake you.” So they arrived at Jericho.",
+      "dynamic": "Then Elijah said to him, “Elisha, please stay here, for Yahweh has sent me to Jericho.” And Elisha replied, “As surely as Yahweh lives and as you live, I will not leave you.” So they went on to Jericho.",
+      "exegetical_note": "Contains H3068 #5–6 of 13 (2× יְהוָה). Second stage of the threefold loyalty test (Gilgal → Bethel → Jericho → Jordan), retracing Israel’s conquest itinerary in reverse order toward the Transjordan where Moses departed (Deut 34). Overrides automated glosses ‘kinsfolk’ on חַי (H2416) and ‘restore; repair’ on אֶעֶזְבֶךָּ (H5800a, ‘leave / abandon’). Honors locked נֶפֶשׁ (H5315)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of the prophets who [were] in Jericho drew-near to Elisha and said to him, “Do you know that today YHWH [is] taking your master from over your head?” And he said, “I also know [it]; keep-silent!”",
+      "literary": "The sons of the prophets at Jericho approached Elisha and asked, “Do you know that today Yahweh is taking your master from above you?” “I know it as well,” he replied; “say nothing.”",
+      "dynamic": "The company of prophets at Jericho approached Elisha and asked him, “Do you know that Yahweh is going to take your master away from you today?” “Yes, I know,” he answered. “Do not speak of it.”",
+      "exegetical_note": "Contains H3068 #7 of 13 (יְהוָה). Parallels v. 3 almost verbatim, varying the opening verb to וַיִּגְּשׁוּ (‘drew near,’ נָגַשׁ H5066) and using preposition בִּירִיחוֹ (‘in Jericho’). Notice Swete LXX displays two signature kaige recension markers here: ἐπάνωθεν for מֵעַל (‘from over’) and Καί γε for גַּם (‘also’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And Elijah said to him, “Stay, please, here, for YHWH has sent me to the Jordan.” And he said, “[As] YHWH lives and [as] your life [soul] lives, I will surely not leave you!” And the two of them went-on.",
+      "literary": "Then Elijah said to him, “Stay here, I ask you, for Yahweh has sent me to the Jordan.” Yet he answered, “As Yahweh lives, and as your soul lives, I will not forsake you.” So the two of them pressed onward.",
+      "dynamic": "Then Elijah said to him, “Please stay here, for Yahweh has sent me to the Jordan.” And Elisha replied, “As surely as Yahweh lives and as you live, I will not leave you.” So the two of them walked on together.",
+      "exegetical_note": "Contains H3068 #8–9 of 13 (2× יְהוָה). Third and final test of devotion before the Jordan crossing; הַיַּרְדֵּנָה carries directional he (‘toward the Jordan’). Dual שְׁנֵיהֶם (‘the two of them,’ Swete ἀμφότεροι) recurs as a poignant structural refrain in vv. 6, 7, 8, and 11 until the fiery chariot separates them. Overrides automated glosses ‘kinsfolk’ on חַי (H2416) and ‘restore; repair’ on אֶעֶזְבֶךָּ (H5800a)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And fifty men from [the] sons of the prophets went and stood opposite from afar, while the two of them stood by the Jordan.",
+      "literary": "Fifty men from the sons of the prophets followed and stood opposite them from afar, while the two waited by the Jordan.",
+      "dynamic": "Fifty men from the company of prophets followed and stood watching at a distance, while Elijah and Elisha stood beside the Jordan River.",
+      "exegetical_note": "Establishes fifty prophetic witnesses (חֲמִשִּׁים אִישׁ מִבְּנֵי הַנְּבִיאִים) stationed מִנֶּגֶד מֵרָחוֹק (‘opposite from afar,’ Swete ἐξ ἐναντίας μακρόθεν) to attest both the miraculous Jordan crossing (vv. 8, 14) and Elisha’s succession (v. 15). Hebrew circumstantial syntax וּשְׁנֵיהֶם עָמְדוּ (‘while the two of them stood’) contrasts the distant observers with the two prophets at the river’s edge."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And Elijah took his mantle and rolled-[it]-up and struck the waters, and they were divided to this side and to that side; and the two of them crossed-over on the dry-ground.",
+      "literary": "Then Elijah took his mantle, rolled it tight, and struck the waters; they parted to either side, and the two crossed over on dry ground.",
+      "dynamic": "Then Elijah took his cloak, rolled it up, and struck the water with it. The water parted to the right and to the left, and the two of them walked across on dry ground.",
+      "exegetical_note": "אַדַּרְתּוֹ (אַדֶּרֶת H155, ‘his mantle / prophetic cloak,’ Swete μηλωτὴν ‘sheepskin mantle’) is the emblematic garment cast over Elisha at his call (1 Kgs 19:19); Qal wayyiqtol וַיִּגְלֹם (גָּלַם H1563, hapax verb, ‘rolled up / folded together’) prepares it like a staff. Niphal וַיֵּחָצוּ (חָצָה H2673, ‘were divided in two’) and בֶּחָרָבָה (חָרָבָה H2724, ‘on the dry ground,’ Swete ἐν ἐρήμῳ ‘in a dry/desert place’) deliberately echo Moses parting the Red Sea (Exod 14:21) and Joshua parting the Jordan in the exact same region (Josh 3:17)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when they had crossed-over, that Elijah said to Elisha, “Ask what I shall do for you before I am taken from you.” And Elisha said, “Let there be, please, a double-portion [mouth of two] of your spirit upon me.”",
+      "literary": "Once they had crossed, Elijah said to Elisha, “Ask what I may do for you before I am taken from you.” Elisha answered, “Please let a double portion of your spirit come upon me.”",
+      "dynamic": "When they had crossed over, Elijah said to Elisha, “Tell me what I can do for you before I am taken away from you.” Elisha replied, “Please let me inherit a double share of your spirit.”",
+      "exegetical_note": "Grammatical note (2×): both לָּךְ (‘for you’) and מֵעִמָּךְ (‘from with you’) are pausal masculine singular forms (2ms) spoken by Elijah to Elisha, not feminine singular (see also v. 10). Crucially, פִּי־שְׁנַיִם (literally ‘a mouth/measure of two,’ Swete διπλᾶ) is the exact legal inheritance formula of Deut 21:17 denoting the firstborn son’s double share — two parts of the paternal estate — rather than twice Elijah’s personal power; Elisha asks to be recognized as Elijah’s primary prophetic heir and spiritual firstborn (compare ‘My father, my father!’ in v. 12). Honors locked עָשָׂה (H6213) and רוּחַ (H7307, ‘spirit’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And he said, “You have made-hard to ask; if you see me being-taken from you, it shall be so for you, and if not, it shall not be.”",
+      "literary": "“You have asked a difficult thing,” Elijah replied. “Yet if you see me as I am taken from you, it will be yours; if not, it will not be.”",
+      "dynamic": "Elijah replied, “You have asked for something difficult. Yet if you see me when I am taken from you, it will be granted to you; if not, it will not happen.”",
+      "exegetical_note": "Grammatical note: מֵאִתָּךְ (‘from with you’) is a pausal 2ms suffix addressing Elisha, not feminine singular (compare non-pausal 2ms לְךָ immediately following in the same verse). Hiphil הִקְשִׁיתָ לִשְׁאוֹל (‘you have made hard in asking,’ קָשָׁה H7185) acknowledges that bestowing the prophetic spirit belongs solely to Yahweh, not Elijah himself. Rare passive participle לֻקָּח (lacking preformative mem, either Qal passive or Pual participle of לָקַח H3947, ‘being taken,’ Swete ἀναλαμβανόμενον) makes spiritual perception of the heavenly departure the confirming sign."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, [as] they [were] walking, walking and speaking, that behold, a chariot of fire and horses of fire! And they separated between the two of them, and Elijah went-up in the whirlwind to the heavens.",
+      "literary": "As they walked on conversing together, suddenly a chariot of fire and horses of fire divided them, and Elijah ascended in a whirlwind into heaven.",
+      "dynamic": "As they walked along talking together, suddenly a chariot of fire and horses of fire appeared and separated the two of them, and Elijah went up into heaven in a whirlwind.",
+      "exegetical_note": "Idiom הֹלְכִים הָלוֹךְ וְדַבֵּר (participle + paired infinitives absolute) vividly conveys unbroken, unhurried conversation right up to the sudden irruption of וְהִנֵּה (‘and behold!’). Collective רֶכֶב־אֵשׁ וְסוּסֵי אֵשׁ (‘chariot/chariotry of fire and horses of fire,’ Swete singular ἅρμα πυρὸς καὶ ἵππος πυρός; compare 6:17) separates the pair (plural verb וַיַּפְרִדוּ ‘and they separated’), while Elijah ascends specifically בַּסְעָרָה (‘in the whirlwind,’ H5591, Swete ἐν συνσεισμῷ ὡς εἰς τὸν οὐρανόν) to הַשָּׁמָיִם (locked H8064). Notice the text never claims Elijah rode inside the chariot; the fiery war-chariot escorts and divides them as the storm-wind carries him heavenward."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And Elisha [was] seeing, and he [was] crying-out, “My father, my father! [The] chariots of Israel and its horsemen!” And he saw him no more. Then he took-hold of his garments and tore them into two torn-pieces.",
+      "literary": "As Elisha watched, he cried aloud, “My father, my father! The chariots of Israel and its horsemen!” And he saw him no more. Then he seized his own garments and tore them in two pieces.",
+      "dynamic": "Elisha saw this and cried out, “My father, my father! The chariots of Israel and its horsemen!” Then he saw Elijah no more. Elisha gripped his own clothes and tore them in two.",
+      "exegetical_note": "Formatted strictly as prose (narrative cry, echoed verbatim by King Jehoash at Elisha’s deathbed in 13:14). Circumstantial participles רֹאֶה (‘seeing,’ fulfilling v. 10’s sign) and Piel מְצַעֵק (‘crying out repeatedly,’ צָעַק H6817) frame the renowned exclamation אָבִי אָבִי רֶכֶב יִשְׂרָאֵל וּפָרָשָׁיו (‘My father, my father! The chariots of Israel and its horsemen!’; collective singular רֶכֶב H7393 ‘chariotry/chariots’ + plural פָּרָשָׁיו ‘its horsemen,’ Swete ἅρμα Ἰσραὴλ καὶ ἱππεὺς αὐτοῦ), acclaiming Elijah as the prophetic father whose intercession and heavenly host defended Israel far more mightily than earthly cavalry (compare 6:17). Tearing his garments into two pieces (לִשְׁנַיִם קְרָעִים, H7168) both expresses deep mourning and clears the way to take up Elijah’s mantle (v. 13)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And he lifted-up the mantle of Elijah which had fallen from upon him, and he returned and stood upon [the] bank [lip] of the Jordan.",
+      "literary": "He lifted up the mantle of Elijah that had fallen from him, turned back, and stood on the bank of the Jordan.",
+      "dynamic": "He picked up the cloak that had fallen from Elijah, went back, and stood on the bank of the Jordan River.",
+      "exegetical_note": "Hiphil וַיָּרֶם (רוּם H7311, ‘lifted up,’ Swete ὕψωσεν) marks the physical transfer of Elijah’s prophetic authority via אַדֶּרֶת אֵלִיָּהוּ (‘the mantle of Elijah,’ H155). Swete LXX reads ἣ ἔπεσεν ἐπάνωθεν Ἐλεισαῖε (‘which fell from above upon Elisha,’ using kaige ἐπάνωθεν) and omits וַיָּשָׁב (‘and returned’). Concrete שְׂפַת הַיַּרְדֵּן (‘lip/edge of the Jordan,’ H8193, Swete τοῦ χείλους) brings Elisha back to the exact river crossing of v. 8."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And he took the mantle of Elijah which had fallen from upon him and struck the waters, and said, “Where [is] YHWH, [the] God of Elijah?” Even he—he struck the waters, and they were divided to this side and to that side; and Elisha crossed-over.",
+      "literary": "Taking the mantle of Elijah that had fallen from him, he struck the waters and cried, “Where is Yahweh, the God of Elijah?” When he too struck the waters, they parted to either side, and Elisha crossed over.",
+      "dynamic": "Then he took the cloak that had fallen from Elijah, struck the water, and cried out, “Where is Yahweh, the God of Elijah?” When he too struck the water, it parted to the right and to the left, and Elisha crossed over.",
+      "exegetical_note": "Contains H3068 #10 of 13 (יְהוָה) and the chapter’s sole H430 (אֱלֹהֵי אֵלִיָּהוּ ‘the God of Elijah’; Swete omits Κύριος, reading Ποῦ ὁ θεὸς Ἠλειού). Famous syntactic crux on אַף־הוּא (genuine adverbial אַף H637 + pronoun הוּא ‘even he / he too’): Masoretic cantillation places the athnach directly under אֵלִיָּהוּ, detaching אַף־הוּא to open the second clause (‘He also—he struck the waters…,’ explaining the resumptive repetition of וַיַּכֶּה אֶת־הַמַּיִם). By contrast, Swete LXX leaves אַף־הוּא untranslated at the end of the question as the enigmatic transliteration ἀφφώ (Ποῦ ὁ θεὸς Ἠλειοὺ ἀφφώ; — possibly reflecting Hebrew אֵפוֹא ‘then / indeed’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of the prophets who [were] at Jericho saw him from opposite and said, “[The] spirit of Elijah has rested upon Elisha!” And they came to meet him and bowed-down to him to the ground.",
+      "literary": "When the sons of the prophets at Jericho saw him from a distance, they declared, “The spirit of Elijah rests upon Elisha!” They went out to meet him and bowed low to the earth before him.",
+      "dynamic": "When the company of prophets from Jericho, who were watching, saw what happened, they declared, “The spirit of Elijah now rests on Elisha!” They went to meet him and bowed down to the ground before him.",
+      "exegetical_note": "Honors locked רוּחַ (H7307, ‘spirit’) and אֶרֶץ (H776, directional אָרְצָה ‘to the ground’). Qal perfect נָחָה (נוּחַ H5117, ‘has settled/rested,’ Swete Ἐπαναπέπαυται) deliberately recalls Num 11:25–26, where Moses’s spirit rested upon the seventy elders (and later Isa 11:2), confirming Elisha’s authorized succession before the fifty witnesses. Their prostration (וַיִּשְׁתַּחֲווּ־לוֹ אָרְצָה) acknowledges him as their new prophetic master."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And they said to him, “Behold, please, there are with your servants fifty men, sons of valor; let them go, please, and seek your master, lest [the] Spirit of YHWH has lifted him up and cast him upon one of the mountains or into one of the valleys.” And he said, “You shall not send [them].”",
+      "literary": "They urged him, “See, your servants have fifty capable men with us. Let them go and search for your master; perhaps the Spirit of Yahweh has swept him up and cast him onto some mountain or into one of the valleys.” But he said, “Do not send them.”",
+      "dynamic": "They said to him, “Look, your servants have fifty strong men here. Please let them go and search for your master. Perhaps the Spirit of Yahweh has lifted him up and dropped him on some mountain or in some valley.” “No,” Elisha replied, “do not send them.”",
+      "exegetical_note": "Contains H3068 #11 of 13 (רוּחַ יְהוָה, ‘Spirit of YHWH / Yahweh,’ honoring locked רוּחַ H7307 — echoing Obadiah’s anxiety about the Spirit whisking Elijah away in 1 Kgs 18:12). Masoretic Ketiv/Qere pair: Ketiv הגיאות (consonantal spelling) vs Qere הַגֵּאָיוֹת (‘the valleys,’ H1516); all three primary tiers follow Qere (‘the valleys / some valley’). Notice Swete LXX expands the list to three locations: ἐν τῷ Ἰορδάνῃ ἢ ἐφ᾽ ἓν τῶν ὀρέων ἢ ἐφ᾽ ἕνα τῶν βουνῶν (‘in the Jordan, or upon one of the mountains, or upon one of the hills’). Honors locked עֶבֶד (H5650, ‘servants’) and חַיִל (H2428, בְּנֵי־חַיִל ‘sons of valor / capable strong men’), and overrides corrupted automated gloss ‘desire’ on conjunction אוֹ (H176, ‘or’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And they urged him until shame [he was embarrassed], and he said, “Send [them].” So they sent fifty men, and they sought three days, and they did not find him.",
+      "literary": "Still they pressed him until he was shamed into yielding, and he said, “Send them.” So they sent fifty men, who searched for three days yet never found him.",
+      "dynamic": "Yet they kept pressing him until he was embarrassed to refuse, so he said, “Send them.” They sent fifty men, who searched for three days without finding him.",
+      "exegetical_note": "Idiom וַיִּפְצְרוּ־בוֹ עַד־בֹּשׁ (‘they pressed him to the point of shame/embarrassment,’ פָּצַר H6484 + Qal infinitive construct בֹּשׁ H954; Swete παρεβιάσαντο αὐτὸν ἕως οὗ ᾐσχύνετο; compare Judg 3:25; 2 Kgs 8:11) depicts persistent importunity until further refusal would seem discourteous or suspicious. Their fruitless three-day search (שְׁלֹשָׁה־יָמִים) conclusively verifies before all witnesses that Elijah’s translation into heaven was final."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2KI-02-P1",
+      "is_poetry": false,
+      "analytical": "And they returned to him while he [was] staying in Jericho, and he said to them, “Did I not say to you, ‘Do not go’?”",
+      "literary": "When they returned to him at Jericho, where he had stayed, he said to them, “Did I not tell you, ‘Do not go’?”",
+      "dynamic": "When they returned to Elisha, who was staying in Jericho, he said to them, “Did I not tell you not to go?”",
+      "exegetical_note": "Circumstantial clause וְהוּא יֹשֵׁב בִּירִיחוֹ (‘while he was remaining/staying in Jericho,’ יָשַׁב H3427) transitions smoothly from Elijah’s departure to Elisha’s inaugural public miracle at Jericho (vv. 19–22). Swete LXX omits the opening verb וַיָּשֻׁבוּ אֵלָיו (‘and they returned to him’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2KI-02-P2",
+      "is_poetry": false,
+      "analytical": "And [the] men of the city said to Elisha, “Behold, please, [the] situation [dwelling-place] of the city [is] good, as my lord sees; but the waters [are] bad [evil], and the land causes-miscarriage [bereaves].”",
+      "literary": "Then the men of the city spoke to Elisha: “As my lord can see, the setting of this city is good; yet the water is bad, and the land causes miscarriage.”",
+      "dynamic": "Then the men of the city said to Elisha, “Look, our lord, this city is in a good location, as you can see, but the water is bad and the land causes miscarriages and fails to produce.”",
+      "exegetical_note": "Honors locked טוֹב (H2896, ‘good’), רַע (H7451, ‘bad / harmful’), and אֶרֶץ (H776, ‘land’). Piel feminine participle מְשַׁכָּלֶת (שָׁכַל H7921, ‘causing miscarriage / bereaving of offspring or fruit,’ Swete ἀτεκνουμένη ‘childless/bereft of children’) applies both to barrenness/crop blight (compare Mal 3:11) and to human or livestock miscarriage — widely linked to the ancient curse placed upon the rebuilding of Jericho (Josh 6:26; 1 Kgs 16:34). Note deferential address אֲדֹנִי (‘my lord,’ H113, singular despite plural speakers; Swete ὁ κύριος)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2KI-02-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “Take for me a new bowl and put salt there.” And they brought [it] to him.",
+      "literary": "“Bring me a new bowl,” he told them, “and put salt inside it.” So they brought it to him.",
+      "dynamic": "Elisha said, “Bring me a new bowl and put salt in it.” So they brought it to him.",
+      "exegetical_note": "צְלֹחִית (H6746, hapax legomenon, Swete ὑδρίσκην ‘small pitcher/jar’) denotes a fresh, ritually unused clay bowl or dish (חֲדָשָׁה ‘new,’ compare Num 19:2; 1 Sam 6:7). Paradoxically, salt (מֶלַח H4417) ordinarily renders water brackish and soil barren (compare Judg 9:45), yet serves in Israel’s ritual life as the emblem of purity and enduring covenant (Lev 2:13; Num 18:19), underscoring that Yahweh’s word — not the physical substance — heals the spring."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2KI-02-P2",
+      "is_poetry": false,
+      "analytical": "And he went-out to [the] spring [outlet] of the waters and threw salt there, and said, “Thus says YHWH: ‘I have healed these waters; there shall not be from there any-more death or miscarriage [bereaving].’”",
+      "literary": "Then he walked out to the spring of the waters, threw the salt into it, and declared, “Thus Yahweh says: ‘I have healed these waters; neither death nor miscarriage shall come from here again.’”",
+      "dynamic": "Then he went out to the spring, threw the salt into it, and declared, “Yahweh says: ‘I have purified this water. Never again will it cause death or miscarriage.’”",
+      "exegetical_note": "Contains H3068 #12 of 13 (יְהוָה). מוֹצָא הַמַּיִם (‘outlet/source of the waters,’ H4161, Swete διέξοδον τῶν ὑδάτων) is traditionally identified with Ain es-Sultan (‘Elisha’s Spring’) at ancient Tell es-Sultan (Jericho). Piel perfect רִפִּאתִי (רָפָא H7495, ‘I have healed,’ written with defective aleph; Swete perfect Ἴαμαι) functions as a prophetic performative perfect: Yahweh’s decree instantaneously reverses מָוֶת וּמְשַׁכָּלֶת (‘death and miscarriage/barrenness,’ H4194 + H7921), echoing Moses’s sweetening of the bitter waters of Marah (Exod 15:23–26)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2KI-02-P2",
+      "is_poetry": false,
+      "analytical": "So the waters were healed until this day, according-to [the] word of Elisha which he spoke.",
+      "literary": "So the waters remain healed to this day, true to the word that Elisha spoke.",
+      "dynamic": "And the water has remained pure to this day, just as Elisha had spoken.",
+      "exegetical_note": "Niphal wayyiqtol וַיֵּרָפוּ (רָפָא H7495, ‘were healed’) confirms the lasting miracle with the Deuteronomistic etiological formula עַד הַיּוֹם הַזֶּה (‘until this day’). Honors locked דָּבָר (H1697, ‘word’); just as Ahaziah died ‘according to the word of Yahweh which Elijah had spoken’ (1:17), Jericho’s spring is healed ‘according to the word of Elisha which he spoke,’ validating Elisha’s prophetic authority."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2KI-02-P3",
+      "is_poetry": false,
+      "analytical": "And he went-up from there [to] Bethel; and while he [was] going-up on the way, young boys came-out from the city and mocked at him and said to him, “Go-up, baldhead! Go-up, baldhead!”",
+      "literary": "From there he went up to Bethel. As he was ascending the road, young boys came out of the town and jeered at him, calling out, “Go up, baldhead! Go up, baldhead!”",
+      "dynamic": "From there Elisha went up to Bethel. As he was walking along the road, a group of young boys came out of the town and jeered at him, shouting, “Go on up, baldhead! Go on up, baldhead!”",
+      "exegetical_note": "WLC paragraph start (second of 2 in ch. 2). Phrase נְעָרִים קְטַנִּים (‘young boys / lads,’ נַעַר H5288 + קָטָן H6996, Swete παιδάρια μικρὰ; paralleled by יְלָדִים in v. 24) covers a broad age range in biblical Hebrew from young children to youths/adolescents (compare 1 Kgs 3:7 where Solomon calls himself נַעַר קָטֹן, and 1 Sam 16:11; 2 Kgs 5:14) and is rendered faithfully without flattening into toddlers or sensationalizing. Bethel was the northern center of Jeroboam’s golden-calf cult (1 Kgs 12:28–33). Their double taunt עֲלֵה קֵרֵחַ (‘Go up, baldhead!’, H5927 + H7142, Hithpael וַיִּתְקַלְּסוּ ‘mocked/derided,’ H7046; Swete omits the second φαλακρέ) mocks both Elisha’s baldness (contrasting with hairy Elijah, 1:8) and Elijah’s ascent (עָלָה, 2:11) — insolently bidding Yahweh’s new prophet to disappear as his master did."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "2KI-02-P3",
+      "is_poetry": false,
+      "analytical": "And he turned behind him and saw them and cursed them in [the] name of YHWH; and two she-bears came-out from the forest and tore-open forty-two boys from among them.",
+      "literary": "Turning around, he looked at them and cursed them in the name of Yahweh. At once two she-bears came out of the forest and tore apart forty-two of the youths.",
+      "dynamic": "Elisha turned around, looked at them, and called down a curse on them in the name of Yahweh. Then two female bears came out of the woods and mauled forty-two of the youths.",
+      "exegetical_note": "Contains H3068 #13 of 13 (בְּשֵׁם יְהוָה ‘in the name of YHWH / Yahweh’). Strictly overrides corrupted automated gloss ‘honeycomb’ on הַיַּעַר (יַעַר H3293a, ‘the forest / woods,’ Swete τοῦ δρυμοῦ — not homograph H3293b ‘honeycomb’). Feminine numeral שְׁתַּיִם and feminine plural verbs וַתֵּצֶאנָה ... וַתְּבַקַּעְנָה specify two female bears (דֻּבִּים H1677, epicene plural, notorious in Scripture for ferocity when guarding cubs; compare 2 Sam 17:8; Hos 13:8). Piel וַתְּבַקַּעְנָה (בָּקַע H1234, ‘tore open / mauled,’ Swete ἀνέρρηξαν) does not explicitly state whether the forty-two youths (יְלָדִים H3206, Swete παῖδας) died, though the severity of the mauling manifests the covenant curse of Lev 26:21–22 (wild beasts sent against those who despise Yahweh’s word) right beside the healing miracle of vv. 19–22."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "2KI-02-P3",
+      "is_poetry": false,
+      "analytical": "And he went from there to Mount Carmel, and from there he returned [to] Samaria.",
+      "literary": "From there he went on to Mount Carmel, and from there he returned to Samaria.",
+      "dynamic": "From Bethel, Elisha went on to Mount Carmel, and from there he returned to Samaria.",
+      "exegetical_note": "Brief itinerary note closing Elisha’s inaugural circuit: he visits Mount Carmel (הַר הַכַּרְמֶל, Elijah’s historic site of triumph in 1 Kgs 18 and Elisha’s own retreat in 4:25) before returning to the northern capital Samaria (שֹׁמְרוֹן, adverbial accusative of destination), positioning him for his public confrontation with the Omride court in ch. 3."
+    }
+  ]
+}

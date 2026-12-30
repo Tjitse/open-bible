@@ -1,0 +1,401 @@
+{
+  "book_code": "JER",
+  "book_name": "Jeremiah",
+  "chapter": 23,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JER-23-P1",
+      "title": "Woe to Faithless Shepherds and Promise of the Righteous Branch",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "JER-23-P2",
+      "title": "Shattered Heart over Profane Prophets",
+      "start_verse": 9,
+      "end_verse": 15
+    },
+    {
+      "id": "JER-23-P3",
+      "title": "False Visions, Yahweh’s Council, and Omnipresent Sight",
+      "start_verse": 16,
+      "end_verse": 24
+    },
+    {
+      "id": "JER-23-P4",
+      "title": "Straw Dreams Versus the Fire and Hammer of Yahweh’s Word",
+      "start_verse": 25,
+      "end_verse": 32
+    },
+    {
+      "id": "JER-23-P5",
+      "title": "The Ban on Mocking the ‘Burden of Yahweh’",
+      "start_verse": 33,
+      "end_verse": 40
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JER-23-P1",
+      "is_poetry": false,
+      "analytical": "Woe [to] shepherds destroying and scattering [the] flock of my pasture—declaration of YHWH!",
+      "literary": "Woe to the shepherds who ruin and scatter the flock of my pasture—declares Yahweh.",
+      "dynamic": "Woe to the shepherds who are destroying and scattering the sheep of my pasture, declares Yahweh!",
+      "exegetical_note": "Closes the royal-house dossier (21:11–23:8) with a prose oracle contrasting Judah’s failed ‘shepherds’ (רֹעִים, Qal participle רָעָה I H7462b ‘pasture, tend’, distinct from רָעָה II ‘associate with’; standard ancient Near Eastern royal title, continuing 22:22 and echoed at length in Ezek 34) with the coming righteous Davidic Branch (vv. 5–6). Note rare מַרְעִיתִי (‘my pasture’, H4830, 10× OT, 3× in Jeremiah; Swete LXX changes the 1cs suffix to 3mp τῆς νομῆς αὐτῶν ‘their pasture’ and omits נְאֻם־יְהוָה) and Hiphil participle מְפִצִים (‘scattering’, פּוּץ I H6327a, distinct from פּוּץ II ‘overflow’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JER-23-P1",
+      "is_poetry": false,
+      "analytical": "Therefore thus says YHWH, God of Israel, concerning the shepherds who-shepherd my people: “You have scattered my flock and driven them away, and you have not attended-to them; behold me attending-to [punishing] upon you [the] evil of your deeds—declaration of YHWH.",
+      "literary": "Therefore thus says Yahweh, the God of Israel, concerning the shepherds who shepherd my people: “You yourselves have scattered my flock and driven them off; you have not attended to them. Look, I am coming to attend to you for your evil doings—declares Yahweh.",
+      "dynamic": "Therefore, this is what Yahweh, the God of Israel, says about the shepherds who are supposed to care for my people: “You have scattered my flock and driven them away, and you have failed to look after them. Watch! I am about to pay you back for your wicked deeds, declares Yahweh.",
+      "exegetical_note": "Contains two occurrences of H3068 (יְהוָה; Swete LXX omits both אֱלֹהֵי יִשְׂרָאֵל and the closing נְאֻם־יְהוָה). Pivots on a biting Hebrew wordplay on the polysemous verb פָּקַד (H6485, ‘attend to, look after, inspect, punish’): because the royal shepherds וְלֹא פְקַדְתֶּם אֹתָם (‘have not attended to / cared for them’), Yahweh declares הִנְנִי פֹקֵד עֲלֵיכֶם (‘Look, I am attending to / calling you to account for the evil of your deeds’; Swete LXX splits the pun into οὐκ ἐπεσκέψασθε vs. ἐκδικῶ). Notice the emphatic independent pronoun אַתֶּם (‘You!’) contrasting with וַאֲנִי (‘And I myself!’) in v. 3."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JER-23-P1",
+      "is_poetry": false,
+      "analytical": "And I myself will gather [the] remnant of my flock from all the lands where I drove them, and I will bring them back to their pasture, and they will be-fruitful and multiply.",
+      "literary": "Then I myself will gather the remnant of my flock from every country where I drove them; I will return them to their pasture, where they will be fruitful and multiply.",
+      "dynamic": "Then I myself will gather the surviving remnant of my flock from every land where I have driven them and bring them home to their own pasture, where they will be fruitful and multiply!",
+      "exegetical_note": "Shifts decisively with emphatic וַאֲנִי (‘And I myself’) as Yahweh personally reclaims the shepherd’s staff: Piel אֲקַבֵּץ (‘I will gather’, H6908) שְׁאֵרִית צֹאנִי (‘the remnant of my flock’, H7611; Swete LXX demetaphorizes צֹאנִי to τοῦ λαοῦ μου ‘my people’) back to נְוֵהֶן (‘their pasture/fold’, נָוֶה I H5116a, distinct from homograph נָוֶה II ‘dwelling’; feminine plural suffixes אֶתְהֶן and נְוֵהֶן agree with collective feminine צֹאן). Culminates in the primeval creation-and-patriarchal blessing וּפָרוּ וְרָבוּ (‘and they will be fruitful and multiply’, פָּרָה H6509 + רָבָה I H7235a, echoing Gen 1:28; 9:1; 35:11)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JER-23-P1",
+      "is_poetry": false,
+      "analytical": "And I will raise-up over them shepherds, and they will shepherd them; and they will fear no more, and they will not be-dismayed, and they will not be-missing—declaration of YHWH.”",
+      "literary": "I will raise up shepherds over them who will tend them; no longer will they tremble or be dismayed, and not one will be missing—declares Yahweh.”",
+      "dynamic": "I will appoint faithful shepherds over them to care for them; they will never again live in terror or dismay, and not a single one will go missing, declares Yahweh.”",
+      "exegetical_note": "Closes the shepherd section before a Masoretic setumah with a third, redemptive use of פָּקַד (H6485)—Niphal וְלֹא יִפָּקֵדוּ (‘nor will any be missing/lacking [at muster]’, echoing 1 Sam 25:7; Num 31:49; omitted in Swete LXX), completing v. 2’s wordplay! Faithful under-shepherds (רֹעִים וְרָעוּם, cf. 3:15) will banish both fear (יָרֵא H3372) and panic/dismay (Niphal חָתַת H2865)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JER-23-P1",
+      "is_poetry": false,
+      "analytical": "Behold, days [are] coming—declaration of YHWH—when I will raise-up for David a righteous Branch [sprout]; and a king will reign and act-wisely, and he will do justice and righteousness in the land.",
+      "literary": "Look, days are coming—declares Yahweh—when I will raise up for David a righteous Branch. He will reign as king and govern wisely, practicing justice and righteousness in the land.",
+      "dynamic": "Watch! A time is coming, declares Yahweh, when I will raise up a righteous Branch from David’s line. He will rule as a wise king, securing justice and righteousness everywhere in the land.",
+      "exegetical_note": "Preceded by a Masoretic setumah, delivers one of the towering messianic prose oracles of the Old Testament (vv. 5–6, reprised and applied to Jerusalem in 33:14–16), directly answering Coniah’s dynastic sentence in 22:30. Introduces the technical messianic title צֶמַח צַדִּיק (‘a righteous Branch / Sprout’, צֶמַח H6780, 12× OT, 2× in Jeremiah [here and 33:15]; compare Isa 4:2; 11:1; Zech 3:8; 6:12). Swete LXX renders צֶמַח צַדִּיק as ἀνατολὴν δικαίαν (‘a righteous Rising/Dawn/Shoot’), wording directly echoed in Zechariah’s Benedictus in Luke 1:78 (SR-GNT ἀνατολὴ ἐξ ὕψους, ‘the rising dawn from on high’). Note Hiphil וְהִשְׂכִּיל from שָׂכַל I (‘act prudently/wisely, prosper’, H7919a, distinct from שָׂכַל II ‘lay crosswise’) and the royal ideal of 22:3, 15 fulfilled at last: מִשְׁפָּט וּצְדָקָה בָּאָרֶץ (‘justice and righteousness in the land’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JER-23-P1",
+      "is_poetry": false,
+      "analytical": "In his days Judah will be-saved, and Israel will dwell in safety; and this [is] his name by which one will call him: “YHWH Is Our Righteousness.”",
+      "literary": "In his days Judah will be delivered, and Israel will live in safety; and this is the name people will call him: “Yahweh Is Our Righteousness.”",
+      "dynamic": "During his reign, Judah will be rescued and Israel will live in complete security. And this is the name he will be given: “Yahweh Is Our Righteousness.”",
+      "exegetical_note": "Punctuated by a WLC paseq and closing before a Masoretic setumah, crowns the royal cycle (21:1–23:6) with a breathtaking reversal of Judah’s last king’s name! Zedekiah (צִדְקִיָּהוּ, 21:1, ‘Yahweh is my righteousness’) proved tragically vacillating and helpless, whereas the coming Davidic Branch fulfills the inverted communal throne name יְהוָה צִדְקֵנוּ (‘YHWH Is Our Righteousness’ / ‘Yahweh Is Our Righteousness’, H3068 + צֶדֶק H6664; compare 33:16 where Jerusalem itself receives the same title, and NT canonical reception in 1 Cor 1:30, SR-GNT δικαιοσύνη ‘righteousness’). Note that impersonal 3ms Qal יִקְרְאוֹ (‘one will call him’ = ‘he will be called’) is read differently by Swete LXX, which takes יְהוָה as the subject of the verb and compresses the title into a proper name: ὃ καλέσει αὐτὸν Κύριος Ἰωσέδεκ (‘which the Lord will call him: Iosedek’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JER-23-P1",
+      "is_poetry": false,
+      "analytical": "Therefore, behold, days [are] coming—declaration of YHWH—when they will no longer say, “As YHWH lives, who brought-up [the] sons of Israel from [the] land of Egypt,”",
+      "literary": "Therefore look, days are coming—declares Yahweh—when no one will say anymore, “As Yahweh lives, who brought the Israelites up from Egypt’s land,”",
+      "dynamic": "Therefore, watch—the days are coming, declares Yahweh, when people will no longer swear an oath saying, “As surely as Yahweh lives, who brought the Israelites up out of the land of Egypt,”",
+      "exegetical_note": "Preceded by a Masoretic setumah and containing two occurrences of H3068 (יְהוָה), reprises the New Exodus oath of 16:14–15 verbatim to anchor the messianic Branch promise (vv. 5–6) in cosmic redemption. Text-critical note: while Swete’s digitized LXX aligns Jer 23:7–8 numerically right here after v. 6 (reading τὸν οἶκον Ἰσραὴλ ‘the house of Israel’ for MT בְּנֵי יִשְׂרָאֵל), in Codex Vaticanus (LXX-B) and the Old Greek manuscript order these two verses stand transposed to the very end of the chapter after 23:40, concluding the entire royal and prophetic judgment block with a note of restoration."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JER-23-P1",
+      "is_poetry": false,
+      "analytical": "but rather, “As YHWH lives, who brought-up and who brought [the] seed of [the] house of Israel from [the] land of [the] north and from all the lands where I drove them;” and they will dwell upon their own ground.",
+      "literary": "but instead, “As Yahweh lives, who brought up and led back the offspring of Israel’s house from the northern land and from every land where I had driven them.” Then they will settle on their own soil.",
+      "dynamic": "but instead they will say, “As surely as Yahweh lives, who brought the descendants of the house of Israel up and led them home from the land of the north and from every country where I had scattered them.” Then they will live securely in their own land.",
+      "exegetical_note": "Closes the entire royal-house collection (21:11–23:8) before a Masoretic setumah. Even the supreme foundational rescue of Israel’s past—the Exodus from Egypt (v. 7)—will be eclipsed by the coming regathering of זֶרַע בֵּית יִשְׂרָאֵל (‘the seed/offspring of the house of Israel’) from מֵאֶרֶץ צָפוֹנָה (‘the land of the north’, with archaic locative -â retained even after מִן) and every land of exile back onto אַדְמָתָם (‘their own soil/ground’, H127). Notice MT’s vivid shift to divine first-person הִדַּחְתִּים (‘where I drove them’, H5080) inside the people’s oath, whereas Swete LXX smooths both verbs into consistent 3ms (συνήγαγεν ἅπαν τὸ σπέρμα Ἰσραὴλ … οὗ ἐξῶσεν αὐτοὺς … καὶ ἀπεκατέστησεν αὐτούς ‘who gathered all the seed of Israel … where he drove them … and restored them’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JER-23-P2",
+      "is_poetry": true,
+      "analytical": "Concerning the prophets:\nMy heart is broken within me;\nall my bones shake [grow-soft]!\nI have become like a drunken man,\nand like a strong-man whom wine has overcome,\nbecause of YHWH and because of [the] words of his holiness!",
+      "literary": "Concerning the prophets:\nMy heart lies broken inside me;\nevery bone of mine quivers.\nI am like one drunk,\nlike a mighty man mastered by wine,\nbefore Yahweh and before his holy words.",
+      "dynamic": "Concerning the prophets:\nMy heart is shattered inside me;\nevery bone in my body is trembling!\nI stagger like a drunkard,\nlike a strong man overpowered by wine,\nbecause of Yahweh and because of his holy words!",
+      "exegetical_note": "Preceded by a Masoretic setumah (with WLC note c marking an accent divergence between Codex Leningradensis L and BHS), opens the great anti-prophet dossier (23:9–40) with the brief rubric לַנְּבִאִים (‘Concerning the prophets’, Swete LXX Ἐν τοῖς προφήταις) launching a 16-verse poetic cycle (vv. 9–24). Features a crucial BDB homonym: Qal qatal רָחֲפוּ from רָחַף I (‘grow soft, relax, shake’, H7363a, sole OT occurrence of homonym I; Swete LXX ἐσαλεύθη ‘were shaken’), completely distinct from homograph רָחַף II (‘hover, brood’, H7363b, 2× OT in Gen 1:2; Deut 32:11). Notice the raw physical overwhelm of genuine revelation—staggering like a גֶּבֶר (‘strong man’) whom wine has overrun (עֲבָרוֹ יָיִן, H5674 + H3196)—contrasting starkly with the breezy self-confidence of Jerusalem’s false prophets. Swete LXX renders שִׁכּוֹר (‘drunken’) as συντετριμμένος (‘crushed’) and דִּבְרֵי קָדְשׁוֹ (‘his holy words’) as εὐπρεπείας δόξης αὐτοῦ (‘the majesty of his glory’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JER-23-P2",
+      "is_poetry": true,
+      "analytical": "For [of] adulterers the land is full;\nfor because of a curse the land mourns,\n[the] pastures of [the] wilderness have dried-up;\nand their course has become evil,\nand their might [is] not right!",
+      "literary": "For the land teems with adulterers;\nunder a curse the land mourns,\nand the grazing grounds of the desert are parched.\nThe course they run is wicked,\nand their strength is not upright.",
+      "dynamic": "For the land is overrun with adulterers;\nbecause of the covenant curse, the land itself mourns,\nand the wilderness pastures have dried up.\nThe path they race down is wicked,\nand their power is misused for wrong!",
+      "exegetical_note": "Links moral/covenantal adultery (מְנָאֲפִים, Piel participle נָאַף H5003; omitted by Swete LXX, which also misreads אָלָה ‘curse’ as pronoun אֵלֶּה, ἀπὸ προσώπου τούτων ‘because of these’) directly to ecological drought under the covenant curse (אָלָה H423; compare Hos 4:2–3; Jer 12:4): נְאוֹת מִדְבָּר (‘pastures of the wilderness’, H4999 [12× OT] + מִדְבָּר II H4057b). Note BDB homonym מְרוּצָתָם (‘their running / course’, מְרוּצָה I H4794, 4× OT, 2× in Jeremiah [8:6; 23:10], distinct from hapax מְרֻצָה II H4835 ‘crushing’ in 22:17; Swete LXX renders ὁ δρυμὸς αὐτῶν ‘their thicket/forest’) and adjective כֵּן I (‘right/veritable’, H3651a: לֹא־כֵן ‘not right’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JER-23-P2",
+      "is_poetry": true,
+      "analytical": "For both prophet and priest are-profane;\neven in my house I have found their wickedness—\ndeclaration of YHWH.",
+      "literary": "For prophet and priest alike are profane;\nright in my own house I have discovered their wickedness—\ndeclares Yahweh.",
+      "dynamic": "For both prophet and priest are utterly godless;\neven right inside my own temple I have uncovered their wickedness—\ndeclares Yahweh!",
+      "exegetical_note": "Unmasks corruption at the very center of Israel’s worship: both נָבִיא (‘prophet’) and כֹּהֵן (‘priest’) חָנֵפוּ (‘are profane / defiled / godless’, חָנֵף H2610, 11× OT, 5× in Jeremiah; Swete LXX ἐμολύνθησαν ‘were polluted’), bringing their wickedness right inside בְּבֵיתִי (‘my house’, the Jerusalem temple, echoing 7:11 and foreshadowing Ezek 8)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JER-23-P2",
+      "is_poetry": true,
+      "analytical": "Therefore their way will become to them like slippery-places;\nin the gloom they will be-thrust-down and will fall in it;\nfor I will bring upon them disaster,\n[the] year of their visitation—declaration of YHWH.",
+      "literary": "Therefore their path will turn slippery beneath them;\ninto thick gloom they will be shoved and fall;\nfor I will bring calamity upon them\nin the year of their reckoning—declares Yahweh.",
+      "dynamic": "Therefore, the path ahead of them will turn dangerously slippery;\nthey will be shoved into pitch darkness and crash down there,\nfor I will bring disaster upon them\nin the year of their reckoning, declares Yahweh.",
+      "exegetical_note": "Closely echoes the imprecatory imagery of Ps 35:6 with three rare words: כַּחֲלַקְלַקּוֹת (‘like slippery places’, H2519, 4× OT, sole occurrence in Jeremiah), בָּאֲפֵלָה (‘in thick gloom/darkness’, H653, 10× OT, sole occurrence in Jeremiah), and Niphal יִדַּחוּ (‘they will be thrust/driven down’, דָּחַח H1760b, 1× OT hapax legomenon in BDB, by-form of דָּחָה H1760a [10× OT; 11× combined]; Swete LXX ὑποσκελισθήσονται ‘they will be tripped up’). Seals their doom with Jeremiah’s recurring reckoning formula שְׁנַת פְּקֻדָּתָם (‘the year of their visitation/reckoning’, H6486; cf. 11:23; 48:44)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JER-23-P2",
+      "is_poetry": true,
+      "analytical": "And among [the] prophets of Samaria I saw unsavoriness:\nthey prophesied by the Baal\nand led my people Israel astray!",
+      "literary": "Among Samaria’s prophets I saw something unseemly:\nthey prophesied in Baal’s name\nand caused my people Israel to stray.",
+      "dynamic": "Among the prophets of Samaria I saw something repulsive:\nthey prophesied in the name of Baal\nand led my people Israel astray!",
+      "exegetical_note": "Closes before a Masoretic setumah, establishing a devastating lesser-to-greater comparison (vv. 13–14, mirroring 3:6–11): Samaria’s northern prophets practiced תִפְלָה (‘unsavoriness / offensive folly / unseemliness’, H8604, only 3× OT: Job 1:22; 24:12; here; Swete LXX ἀνομήματα ‘lawless deeds’) by prophesying openly בַבַּעַל (‘by Baal’, H1168a), yet Jerusalem’s prophets in v. 14 prove even more horrifying because they commit treachery while invoking Yahweh’s own name!"
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JER-23-P2",
+      "is_poetry": true,
+      "analytical": "Yet among [the] prophets of Jerusalem I have seen a horrible-thing:\ncommitting-adultery and walking in the falsehood,\nand they strengthen [the] hands of evildoers,\nso-that none turns-back, each-man from his wickedness!\nThey have all become to me like Sodom,\nand her inhabitants like Gomorrah!",
+      "literary": "Yet among Jerusalem’s prophets I have seen a thing appalling:\nadultery and walking in falsehood;\nthey brace the hands of those who do evil,\nso that none turns back from his wickedness.\nTo me they are all like Sodom,\nand her residents like Gomorrah.",
+      "dynamic": "Yet among the prophets of Jerusalem I have seen something truly horrifying:\nthey commit adultery and live by lies,\nand they encourage evildoers\nso that not a single person turns away from wickedness!\nEvery one of them has become like Sodom to me,\nand the residents of Jerusalem like Gomorrah!",
+      "exegetical_note": "Preceded and followed by Masoretic setumah markings, escalates from Samaria’s ‘unsavoriness’ (v. 13) to Jerusalem’s שַׁעֲרוּרָה (‘horrible / appallingly repulsive thing’, H8186, 4× OT: Hos 6:10 and 3× in Jeremiah [5:30; 18:13; here]; Swete LXX φρικτά). Twin infinitives absolute נָאוֹף וְהָלֹךְ בַּשֶּׁקֶר (‘committing adultery and walking in falsehood’) combine with Piel וְחִזְּקוּ יְדֵי מְרֵעִים (‘they strengthen the hands of evildoers’, רָעַע I H7489a, distinct from רָעַע II ‘break’; Swete LXX reads χειρῶν πολλῶν ‘hands of many’), blocking repentance and reducing Zion’s leadership to Sodom and Gomorrah (compare Isa 1:9–10; Jer 20:16)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JER-23-P2",
+      "is_poetry": true,
+      "analytical": "Therefore thus says YHWH of hosts concerning the prophets:\n“Behold me feeding them wormwood,\nand I will make them drink water of poison;\nfor from with [the] prophets of Jerusalem\nprofaneness has gone-out to all the land.”",
+      "literary": "Therefore thus says Yahweh of hosts concerning the prophets:\n“Look, I will make them eat wormwood\nand drink down poisoned water;\nfor out from Jerusalem’s prophets\ndefilement has spread over all the land.”",
+      "dynamic": "Therefore, this is what Yahweh of armies says about the prophets:\n“Watch! I am about to feed them bitter wormwood\nand make them drink poisoned water,\nfor godless corruption has spread from the prophets of Jerusalem\nacross the entire land!”",
+      "exegetical_note": "Bounded by a Masoretic setumah before and a petuchah after, pronounces the exact poison-sentence of 9:14 [EV 9:15] (cf. 8:14) specifically upon Jerusalem’s prophets: לַעֲנָה (‘wormwood’, H3939, 8× OT, 2× in Jeremiah) and מֵי־רֹאשׁ (‘water of poison/venomous herb’, רֹאשׁ II H7219, 12× OT, 3× in Jeremiah, distinct from רֹאשׁ I H7218 ‘head’; Swete LXX ὕδωρ πικρόν ‘bitter water’ and omits צְבָאוֹת). Features the WLC hapax legomenon חֲנֻפָּה (‘profaneness / ungodliness / pollution’, H2613, 1× OT, noun from חָנֵף in v. 11; Swete LXX μολυσμός ‘defilement’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JER-23-P3",
+      "is_poetry": true,
+      "analytical": "Thus says YHWH of hosts:\n“Do not listen to [the] words of the prophets who-are-prophesying to you;\nthey [are] filling you with emptiness!\nA vision of their own heart they speak,\nnot from [the] mouth of YHWH,",
+      "literary": "Thus says Yahweh of hosts:\n“Do not heed the words of the prophets who prophesy to you;\nthey feed you on empty vapor.\nThe vision they utter comes from their own heart,\nnot from the mouth of Yahweh.",
+      "dynamic": "This is what Yahweh of armies says:\n“Do not listen to what these prophets are prophesying to you;\nthey are filling your heads with empty delusions!\nThe visions they preach come straight out of their own imagination,\nnot from the mouth of Yahweh.",
+      "exegetical_note": "Preceded by a Masoretic petuchah and containing two occurrences of H3068 (יְהוָה, opening with יְהוָה צְבָאוֹת, Swete LXX Κύριος Παντοκράτωρ), exposes the self-generated source of false prophecy: Hiphil participle מַהְבִּלִים (‘making deluded / filling with empty breath/vapor’, from הָבַל H1891, only 5× OT, 2× in Jeremiah: 2:5 and here, cognate with הֶבֶל ‘vapor/emptiness’). Their message is merely חֲזוֹן לִבָּם (‘a vision of their own heart/mind’, H2377 + H3820), never spoken מִפִּי יְהוָה (‘from the mouth of Yahweh’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JER-23-P3",
+      "is_poetry": true,
+      "analytical": "saying continually to those-spurning me,\n‘YHWH has spoken: Peace will be to you!’\nand [to] everyone walking in [the] stubbornness of his heart they say,\n‘Disaster will not come upon you!’ ”",
+      "literary": "Again and again they tell those who spurn me,\n‘Yahweh has spoken: All will be peace for you!’\nand to each one marching in a stubborn heart they say,\n‘No calamity will overtake you.’ ”",
+      "dynamic": "They keep telling those who despise me,\n‘Yahweh promises that all will go well for you!’\nAnd to everyone marching in the stubbornness of their own heart they promise,\n‘No calamity will ever touch you!’ ”",
+      "exegetical_note": "Unpacks the signature false-prophetic slogan of Jeremiah’s opponents—שָׁלוֹם יִהְיֶה לָכֶם (‘Peace/well-being will be yours!’, echoing 6:14; 8:11; 14:13)—peddled directly to לִמְנַאֲצַי (‘those who spurn/despise me’, Piel participle נָאַץ H5006; Swete LXX expands to τοῖς ἀπωθουμένοις τὸν λόγον Κυρίου ‘those rejecting the word of the Lord’) and everyone persisting בִּשְׁרִרוּת לִבּוֹ (‘in the stubbornness of his heart’, שְׁרִירוּת H8307, 10× OT, 8× in Jeremiah!). Notice intensive participle + infinitive absolute אֹמְרִים אָמוֹר (‘saying continually’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JER-23-P3",
+      "is_poetry": true,
+      "analytical": "For who has stood in [the] council of YHWH,\nso-that he might see and hear his word?\nWho has paid-attention to his word and heard?",
+      "literary": "Who among them has stood in Yahweh’s council\nso as to see and hear his word?\nWho has given ear to his word and heeded it?",
+      "dynamic": "For which of them has actually stood in the heavenly council of Yahweh\nto see and hear his true word?\nWho among them has paid careful attention to his message and truly listened?",
+      "exegetical_note": "Closes before a Masoretic setumah by naming the decisive credential of a true prophet: standing בְּסוֹד יְהוָה (‘in the intimate council/deliberation of Yahweh’, סוֹד H5475; compare 1 Kgs 22:19–22; Isa 6:1–8; Amos 3:7; Job 15:8; Swete LXX ἐν ὑποστήματι Κυρίου). Contains the sole Masoretic Ketiv/Qere pair in ch. 23: Ketiv דברי (dĕbārî, 1cs ‘my word’) vs. Qere דְּבָרוֹ (dĕbārô, 3ms ‘his word’, followed here, matching the first דְּבָרוֹ in the same verse and Swete LXX τὸν λόγον αὐτοῦ)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JER-23-P3",
+      "is_poetry": true,
+      "analytical": "Behold, [the] storm of YHWH—fury has gone-out!\nAnd a whirling tempest\nupon [the] head of [the] wicked will whirl-down!",
+      "literary": "Look! Yahweh’s storm—his fury has broken loose,\na tempest whirling on itself;\nit will spin down upon the wicked’s head.",
+      "dynamic": "Watch! The storm of Yahweh bursts out in fury—\na swirling whirlwind\ncrashing down straight onto the heads of the wicked!",
+      "exegetical_note": "Preceded by a Masoretic setumah and punctuated by a WLC paseq, erupts into a two-verse storm-theophany (vv. 19–20, virtually identical to 30:23–24) answering the false prophets’ hollow cry of ‘Peace!’ (v. 17). Pairs feminine סַעֲרַת יְהוָה (‘storm of Yahweh’, H5591b) and masculine סַעַר (‘tempest’, H5591a) with twin forms of חוּל I (‘whirl, swirl down’, H2342a, distinct from חוּל II ‘be firm’): Hithpolel participle מִתְחוֹלֵל (‘whirling’) and Qal yiqtol יָחוּל (‘will whirl down’; Swete LXX renders the storm as σεισμός ‘earthquake/shaking’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JER-23-P3",
+      "is_poetry": true,
+      "analytical": "The anger of YHWH will not turn-back\nuntil his doing and until his establishing [the] purposes of his heart;\nin [the] latter-part of the days\nyou will understand it clearly!",
+      "literary": "Yahweh’s anger will not turn back\nuntil he fulfills and establishes the designs of his heart;\nwhen the latter days arrive,\nyou will grasp it clearly.",
+      "dynamic": "The fierce anger of Yahweh will not turn back\nuntil he has fully carried out the purposes of his heart.\nIn the days to come,\nyou will understand this all too clearly!",
+      "exegetical_note": "Declares Yahweh’s unshakable resolve to fulfill מְזִמּוֹת לִבּוֹ (‘the purposes/plans of his heart’, H4209 + H3820)—directly countering the false prophets’ self-invented ‘vision of their own heart’ (v. 16)! Note the eschatological horizon formula בְּאַחֲרִית הַיָּמִים (‘in the latter days / days to come’, H319 + H3117; cf. 30:24; 48:47; 49:39) paired with intensive Hithpolel + cognate noun תִּתְבּוֹנְנוּ בָהּ בִּינָה (‘you will discern it with discernment / understand it clearly’, בִּין H995 + בִּינָה H998; Swete LXX shifts to 3mp νοήσουσιν αὐτό ‘they will understand it’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JER-23-P3",
+      "is_poetry": true,
+      "analytical": "I did not send the prophets,\nyet they themselves ran;\nI did not speak to them,\nyet they themselves prophesied!",
+      "literary": "I did not send these prophets,\nyet still they ran;\nI uttered nothing to them,\nyet still they prophesied.",
+      "dynamic": "I never sent these prophets,\nyet off they ran anyway!\nI never spoke a word to them,\nyet they prophesied anyway!",
+      "exegetical_note": "Returns sharply to Yahweh’s first-person verdict with a crisp four-line antithesis contrasting uncommissioned haste (וְהֵם רָצוּ, ‘yet they ran’, רוּץ H7323) and self-appointed speech (וְהֵם נִבָּאוּ, Niphal נָבָא H5012) against divine sending (שָׁלַח I H7971a) and speech (דָּבַר H1696)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JER-23-P3",
+      "is_poetry": true,
+      "analytical": "And if they had stood in my council,\nthen they would have caused my people to hear my words,\nand would have turned them back from their evil way\nand from [the] evil of their deeds!",
+      "literary": "Yet had they stood inside my council,\nthey would have made my people hear my words,\nturning them back from their wicked road\nand from their evil doings.",
+      "dynamic": "Had they truly stood in my heavenly council,\nthey would have proclaimed my genuine words to my people,\nturning them back from their wicked ways\nand from their evil deeds!",
+      "exegetical_note": "Closes before a Masoretic setumah with the definitive test of authentic prophecy: standing בְּסוֹדִי (‘in my council’, echoing v. 18) inevitably produces ethical confrontation that turns people back (Hiphil וִישִׁבוּם, שׁוּב H7725) from sin—never soothing reassurance in rebellion (v. 17). Notice Swete LXX reads the second clause as conditional καὶ εἰ ἤκουσαν τῶν λόγων μου (‘and if they had heard my words’) rather than MT’s causative Hiphil וְיַשְׁמִעוּ דְבָרַי אֶת־עַמִּי (‘they would have caused my people to hear my words’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JER-23-P3",
+      "is_poetry": true,
+      "analytical": "Am I a God from nearby—declaration of YHWH—\nand not a God from afar?",
+      "literary": "Am I a God close by—declares Yahweh—\nand not a God far off?",
+      "dynamic": "Am I only a God who sees up close, declares Yahweh,\nand not a God who sees from far away?",
+      "exegetical_note": "Preceded by a Masoretic setumah, opens a majestic two-verse affirmation of divine omnipresence and inescapable scrutiny (vv. 23–24). Crucially, MT opens with the interrogative prefix הֲ- (הַאֱלֹהֵי מִקָּרֹב אָנִי … וְלֹא אֱלֹהֵי מֵרָחֹק, ‘Am I a God only from near, and not a God from afar?’), refuting the false prophets’ assumption that Yahweh is localized or out of reach (v. 24). By contrast, Swete LXX omits the interrogative (and נְאֻם־יְהוָה), turning the line into a declarative statement of divine immanence: θεὸς ἐγγίζων ἐγώ εἰμι, καὶ οὐχὶ θεὸς πόρρωθεν (‘I am a God who draws near, and not a God from afar’—compare Paul’s echo at the Areopagus in Acts 17:27, SR-GNT οὐ μακρὰν ἀπὸ ἑνὸς ἑκάστου ἡμῶν ‘not far from each one of us’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JER-23-P3",
+      "is_poetry": true,
+      "analytical": "Can a man hide-himself in the secret-places\nand I not see him?—declaration of YHWH.\nDo I not fill the heavens and the earth?—\ndeclaration of YHWH.",
+      "literary": "Can someone slip into hiding places\nwhere I would not see him?—declares Yahweh.\nDo I not fill the heavens and the earth?—\ndeclares Yahweh.",
+      "dynamic": "Can anyone hide in secret places\nwhere I cannot see them? declares Yahweh.\nDo I not fill both heaven and earth?—\ndeclares Yahweh!",
+      "exegetical_note": "Contains two occurrences of H3068 (יְהוָה; Swete LXX omits the first נְאֻם־יְהוָה) and concludes the poetic cycle (vv. 9–24) with one of Scripture’s clearest confessions of God’s cosmic omnipresence (compare 1 Kgs 8:27; Ps 139:7–12). Pairs Niphal יִסָּתֵר (‘hide oneself’, סָתַר H5641) with its cognate plural בַּמִּסְתָּרִים (‘in secret places’, מִסְתָּר H4565, 10× OT, 3× in Jeremiah) before sealing the argument with אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ אֲנִי מָלֵא (‘Do I not fill the heavens and the earth?’, H8064 + H776 + H4390)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JER-23-P4",
+      "is_poetry": false,
+      "analytical": "I have heard what the prophets have said who-prophesy in my name falsehood, saying, “I have dreamed, I have dreamed!”",
+      "literary": "I have heard what the prophets have said who prophesy lies in my name, saying, “I have dreamed, I have dreamed!”",
+      "dynamic": "I have heard what these prophets are saying when they prophesy lies in my name, claiming, “I had a dream! I had a dream!”",
+      "exegetical_note": "Transitions into crisp prophetic prose (vv. 25–40) confronting the vogue of self-styled dream-prophets (compare Deut 13:2–6 [EV 13:1–5]; Jer 27:9; 29:8). Notice the breathless doubled Qal qatal חָלַמְתִּי חָלָמְתִּי (‘I have dreamed, I have dreamed!’, from חָלַם II H2492b ‘dream’, distinct from homograph חָלַם I ‘be healthy/strong’; Swete LXX renders with cognate accusative Ἠνυπνιασάμην ἐνύπνιον ‘I dreamed a dream’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JER-23-P4",
+      "is_poetry": false,
+      "analytical": "Until when? Is [this] in [the] heart of the prophets, prophets of the falsehood and prophets of [the] deceit of their own heart,",
+      "literary": "How long will this persist within the hearts of the prophets who prophesy falsehood—prophets of their own heart’s deceit—",
+      "dynamic": "How long will this go on in the hearts of these lying prophets—these prophets who preach the delusions of their own minds?",
+      "exegetical_note": "Exposes the psychological mechanism of false prophecy via the compressed rhetorical question עַד־מָתַי הֲיֵשׁ בְּלֵב הַנְּבִאִים (‘How long? Is there [any end to this] in the heart of the prophets?’; Swete LXX supplies ἔσται ‘will it be’). Brands them נְבִיאֵי תַּרְמִת לִבָּם (‘prophets of the deceit/delusion of their own heart’, תַּרְמִית H8649b, 5× OT, 3× in Jeremiah [8:5; 14:14; here], distinct from place-name תָּרְמָה H8649a in Judg 9:31; Swete LXX renders τὰ θελήματα καρδίας αὐτῶν ‘the wishes/desires of their own heart’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JER-23-P4",
+      "is_poetry": false,
+      "analytical": "who-are-devising to cause my people to forget my name by their dreams which they recount each-man to his neighbor, just-as their fathers forgot my name for the Baal?",
+      "literary": "who scheme to make my people forget my name by their dreams that they tell one another, just as their ancestors forgot my name for Baal?",
+      "dynamic": "With the dreams they tell one another, they are plotting to make my people forget my name, just as their ancestors forgot my name for the sake of Baal!",
+      "exegetical_note": "Identifies the deadly theological outcome of fabricated dream-oracles: Hiphil לְהַשְׁכִּיחַ אֶת־עַמִּי שְׁמִי (‘to make my people forget my name’, שָׁכַח H7911)—erasing Yahweh’s true covenant character as thoroughly as past Baal worship (בַּבָּעַל, H1168a) did. Intriguingly, Swete LXX translates the first שְׁמִי (‘my name’) as τοῦ νόμου μου (‘my law’), while keeping τοῦ ὀνόματός μου (‘my name’) in the second clause."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JER-23-P4",
+      "is_poetry": false,
+      "analytical": "The prophet with whom [is] a dream, let him recount a dream; and he with whom my word [is], let him speak my word [in] truth! What [is there] to the straw with the grain?—declaration of YHWH.",
+      "literary": "Let the prophet with a dream recount a dream, and let the one with my word deliver my word in truth! What place has straw beside grain?—declares Yahweh.",
+      "dynamic": "Let any prophet who has a dream just tell it as a dream, but let the one who actually has my word speak my word faithfully! What does chaff have in common with solid grain? declares Yahweh.",
+      "exegetical_note": "Draws an unforgettable agricultural contrast via two crisp jussives—יְסַפֵּר (‘let him tell [a mere dream]’) versus יְדַבֵּר דְּבָרִי אֱמֶת (‘let him speak my word in truth/faithfully’, H571)—culminating in the proverbial question מַה־לַתֶּבֶן אֶת־הַבָּר (‘What has straw to do with winnowed grain?’, תֶּבֶן H8401 + בָּר III H1250a ‘grain, wheat’, 14× OT, sole occurrence in Jeremiah, distinct from homograph בָּר ‘field’; Swete LXX τί τὸ ἄχυρον πρὸς τὸν σῖτον, omitting נְאֻם־יְהוָה)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JER-23-P4",
+      "is_poetry": false,
+      "analytical": "Is not thus my word like the fire—declaration of YHWH—and like a forge-hammer [that] shatters a rock?",
+      "literary": "Is my word not like fire—declares Yahweh—like a hammer shattering rock?",
+      "dynamic": "Is not my word like a blazing fire, declares Yahweh, and like a sledgehammer that shatters solid rock?",
+      "exegetical_note": "Closes before a Masoretic setumah with one of the most iconic metaphors for divine revelation in the Bible (compare Jer 5:14; 20:9; and NT canonical echo in Heb 4:12, SR-GNT Ζῶν γὰρ ὁ λόγος τοῦ Θεοῦ, καὶ ἐνεργὴς, καὶ τομώτερος). Pairs consuming fire (כָּאֵשׁ) with rare פַּטִּישׁ (‘forge-hammer / sledgehammer’, H6360, only 3× OT: Isa 41:7; here; Jer 50:23; Swete LXX πέλυξ ‘axe/pickaxe’) wielding intensive Poel יְפֹצֵץ (‘shatters / smashes to pieces’, פָּצַץ / פּוּץ H6327d, 2× OT: here in Poel and Job 16:12 in Pilpel) against solid crag-rock (סָלַע, H5553)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JER-23-P4",
+      "is_poetry": false,
+      "analytical": "Therefore, behold me against the prophets—declaration of YHWH—who-steal my words, each-man from with his neighbor!",
+      "literary": "Therefore look, I stand against the prophets—declares Yahweh—who steal my words, each from his neighbor.",
+      "dynamic": "Therefore, watch! I stand against those prophets, declares Yahweh, who steal my words from one another!",
+      "exegetical_note": "Preceded by a Masoretic setumah, launches a solemn triple ‘Behold, I am against…’ indictment (vv. 30, 31, 32). Targets prophetic plagiarists—Piel participle מְגַנְּבֵי דְבָרַי (‘those who steal my words’, גָּנַב H1589) from one another instead of receiving them from Yahweh’s council (vv. 18, 22). Crucial Swete LXX text-critical note: vv. 30 and 31 are completely absent in Swete LXX (Codex Vaticanus base), where Swete 23:32 fuses v. 30’s opening (διὰ τοῦτο ἰδοὺ ἐγὼ πρὸς τοὺς προφήτας) straight into v. 32’s body (τοὺς προφητεύοντας ἐνύπνια ψευδῆ)—a textbook homoioarcton eye-skip across the threefold הִנְנִי עַל־ opening of vv. 30–32."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "JER-23-P4",
+      "is_poetry": false,
+      "analytical": "Behold me against the prophets—declaration of YHWH—who-take their own tongue and utter a declaration!",
+      "literary": "Look, I am against the prophets—declares Yahweh—who take up their own tongues and pronounce, “He declares!”",
+      "dynamic": "Watch! I stand against those prophets, declares Yahweh, who simply wag their own tongues and solemnly announce, “Thus he declares!”",
+      "exegetical_note": "Second of the triple ‘Behold, I am against…’ verdicts (vv. 30–32; absent from Swete LXX by homoioarcton eye-skip, see v. 30 note). Contains the WLC hapax legomenon verb וַיִּנְאֲמוּ (‘and they utter a prophetic oracle’, Qal wayyiqtol of נָאַם H5001, 1× OT!) paired sarcastically with its cognate noun נְאֻם (‘declaration/utterance’, H5002): false prophets ‘take their own tongue’ (הַלֹּקְחִים לְשׁוֹנָם) and mimic the sacred prophetic signature נְאֻם־יְהוָה without any word from God."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "JER-23-P4",
+      "is_poetry": false,
+      "analytical": "Behold me against those-prophesying dreams of falsehood—declaration of YHWH—and they recount them and lead my people astray by their lies and by their reckless-boasting; yet I myself did not send them and did not command them, and profiting they do not profit this people—declaration of YHWH.",
+      "literary": "Look, I stand against those who prophesy false dreams—declares Yahweh—who spread them and mislead my people with their falsehoods and reckless boasting, though I neither sent nor commissioned them; they bring no benefit at all to this people—declares Yahweh.",
+      "dynamic": "Watch! I stand against those who prophesy lying dreams, declares Yahweh, spreading them around and misleading my people with their lies and reckless boasting! I never sent them and never authorized them, and they do this people no good whatsoever, declares Yahweh.",
+      "exegetical_note": "Third and fullest of the triple ‘Behold, I am against…’ verdicts, containing two occurrences of H3068 (יְהוָה; both נְאֻם־יְהוָה omitted in Swete LXX, which also fuses v. 30’s διὰ τοῦτο ἰδοὺ ἐγὼ πρὸς τοὺς προφήτας onto this verse and reads negated καὶ οὐ διηγοῦντο αὐτά). Features the WLC hapax legomenon וּבְפַחֲזוּתָם (‘and by their recklessness / extravagant boasting’, פַּחֲזוּת H6350, 1× OT, from פָּחַז ‘be wanton/reckless’, cf. Gen 49:4; Zeph 3:4; Swete LXX ἐν τοῖς πλάνοις αὐτῶν ‘in their deceptions’), closed by emphatic Hiphil infinitive absolute + yiqtol וְהוֹעֵיל לֹא־יוֹעִילוּ (‘profiting they do not profit’, יָעַל I H3276)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "JER-23-P5",
+      "is_poetry": false,
+      "analytical": "And when this people, or the prophet, or a priest, asks you, saying, “What [is the] burden [oracle] of YHWH?” then you will say to them, “What burden [oracle]? And I will cast you off—declaration of YHWH.”",
+      "literary": "Now when this people, or a prophet, or a priest asks you, “What is the burden of Yahweh?” you will say to them, “What burden? I will cast you off—declares Yahweh.”",
+      "dynamic": "Now whenever these people, or a prophet, or a priest mockingly asks you, “What is the burden of Yahweh today?” tell them, “What burden? I am about to cast you off, declares Yahweh!”",
+      "exegetical_note": "Contains two occurrences of H3068 (יְהוָה) and launches a sustained, biting wordplay (vv. 33–40) on מַשָּׂא (H4853, 65× OT: BDB homonym מַשָּׂא II ‘load, burden’ [38×, H4853a] versus מַשָּׂא III ‘prophetic utterance, oracle’ [27×, H4853b], both derived from נָשָׂא ‘lift up’; Swete LXX λῆμμα ‘what is taken up / oracle-load’). Mockers derisively asked Jeremiah what gloomy ‘burden/oracle’ Yahweh had sent now! Famous textual crux in Yahweh’s retort: MT vocalizes אֶת־מַה־מַשָּׂא (‘What burden?!’, with awkward accusative marker אֶת before interrogative מַה, followed faithfully here), whereas Swete LXX (Ὑμεῖς ἐστε τὸ λῆμμα, ‘You are the burden!’) and the Vulgate redivide the identical unvocalized consonants אתמהמשא as אַתֶּם הַמַּשָּׂא (‘You yourselves are the burden!’), preparing directly for וְנָטַשְׁתִּי אֶתְכֶם (‘and I will cast you off / abandon you’, נָטַשׁ H5203; Swete LXX ῥάξω ὑμᾶς ‘I will hurl you down’)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "JER-23-P5",
+      "is_poetry": false,
+      "analytical": "And [as for] the prophet and the priest and the people who says, “[The] burden [oracle] of YHWH,” I will punish that man and his house.",
+      "literary": "And as for the prophet, priest, or one of the people who says, “The burden of Yahweh,” I will punish that person and his household.",
+      "dynamic": "As for any prophet, priest, or citizen who keeps saying, “The burden of Yahweh,” I will punish that person and their entire household!",
+      "exegetical_note": "Extends the ban on the scoffing catchphrase מַשָּׂא יְהוָה (‘burden/oracle of Yahweh’, H4853b) to prophet, priest, and layperson alike, invoking judicial visitation וּפָקַדְתִּי (‘I will visit/punish’, פָּקַד H6485; Swete LXX ἐκδικήσω) upon both the offender and his entire household (בֵּיתוֹ)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "JER-23-P5",
+      "is_poetry": false,
+      "analytical": "Thus you will say, each-man to his neighbor and each-man to his brother, “What has YHWH answered?” and “What has YHWH spoken?”",
+      "literary": "This is what each of you will say to his neighbor and each to his brother: “What has Yahweh answered?” or “What has Yahweh spoken?”",
+      "dynamic": "Instead, this is what you must ask one another, neighbor to neighbor and brother to brother: “What answer has Yahweh given?” or “What has Yahweh spoken?”",
+      "exegetical_note": "Contains two occurrences of H3068 (יְהוָה). Replaces the mocking double-entendre ‘burden of Yahweh’ with reverent, unambiguous inquiry verbs: מֶה־עָנָה יְהוָה (‘What has Yahweh answered?’, עָנָה I H6030b ‘answer, respond’, distinct from עָנָה IV ‘sing’) and וּמַה־דִּבֶּר יְהוָה (‘and what has Yahweh spoken?’, Piel דָּבַר H1696)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "JER-23-P5",
+      "is_poetry": false,
+      "analytical": "And “[the] burden [oracle] of YHWH” you will mention no more, for the burden [oracle] will become to each-man his own word; and you have overturned [the] words of [the] living God, YHWH of hosts, our God!",
+      "literary": "Speak no more of “the burden of Yahweh,” for each person’s own word will become his burden—because you have distorted the words of the living God, Yahweh of hosts, our God.",
+      "dynamic": "Never again use the phrase “the burden of Yahweh,” because every person’s own careless word will become a heavy burden against them! For you have twisted the words of the living God, Yahweh of armies, our God.",
+      "exegetical_note": "Contains two occurrences of H3068 (יְהוָה), culminating in the solemn confessional title אֱלֹהִים חַיִּים יְהוָה צְבָאוֹת אֱלֹהֵינוּ (‘the living God, Yahweh of hosts, our God’—compare 10:10; Deut 5:26; 1 Sam 17:26). Sharpens the pun on הַמַּשָּׂא (H4853b): anyone treating God’s word as a punchline will find his own reckless speech (דְּבָרוֹ) crushing him as a real ‘burden’, because וַהֲפַכְתֶּם (‘you have overturned/perverted’, הָפַךְ H2015) the words of the living God! Note Swete LXX omits the entire second half (וַהֲפַכְתֶּם … אֱלֹהֵינוּ), transferring only ὁ θεὸς ἡμῶν into v. 37. Note also an OSHB morphological tagging quirk: תִזְכְּרוּ (‘you [pl.] will mention’) is unequivocally 2mp despite being tagged HVqi2ms in WLC/OSHB."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "JER-23-P5",
+      "is_poetry": false,
+      "analytical": "Thus you will say to the prophet: “What has YHWH answered you?” and “What has YHWH spoken?”",
+      "literary": "Thus you will say to the prophet: “What has Yahweh answered you?” and “What has Yahweh spoken?”",
+      "dynamic": "This is how you must ask a prophet: “What answer has Yahweh given you?” or “What has Yahweh spoken?”",
+      "exegetical_note": "Contains two occurrences of H3068 (יְהוָה), applying v. 35’s proper speech-etiquette specifically to addressing a prophet (הַנָּבִיא). Note that Swete LXX severely condenses this verse into a single brief question: καὶ διὰ τί ἐλάλησεν Κύριος ὁ θεὸς ἡμῶν; (‘And why has the Lord our God spoken?’)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "JER-23-P5",
+      "is_poetry": false,
+      "analytical": "But if “[the] burden [oracle] of YHWH” you say, therefore thus says YHWH: “Because of your saying this word, ‘[The] burden [oracle] of YHWH,’ when I sent to you, saying, ‘You will not say, [The] burden [oracle] of YHWH,’",
+      "literary": "But if you still say, “The burden of Yahweh,” therefore thus says Yahweh: “Because you have spoken this phrase, ‘The burden of Yahweh,’ when I sent word to you saying, ‘You must not say, The burden of Yahweh,’",
+      "dynamic": "Yet if you insist on saying, “The burden of Yahweh,” then this is what Yahweh says: “Because you keep repeating that phrase, ‘The burden of Yahweh,’ even after I sent word forbidding you to say, ‘The burden of Yahweh,’",
+      "exegetical_note": "Contains four occurrences of H3068 (יְהוָה—the highest concentration in ch. 23, driving home the gravity of profaning the divine name through the threefold repetition of מַשָּׂא יְהוָה, H4853b). Swete LXX omits the opening conditional clause וְאִם־מַשָּׂא יְהוָה תֹּאמֵרוּ, jumping directly to διὰ τοῦτο τάδε λέγει Κύριος ὁ θεὸς ἡμῶν (‘Therefore thus says the Lord our God’)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "JER-23-P5",
+      "is_poetry": false,
+      "analytical": "therefore behold me—and forgetting I will forget you, and I will cast off you and the city which I gave to you and to your fathers from before my face!",
+      "literary": "therefore, look, I will surely forget you and cast you away from my presence—both you and the city that I gave to you and your ancestors!",
+      "dynamic": "watch! I will utterly forget you and hurl you away from my presence—both you and this very city that I gave to you and your ancestors!",
+      "exegetical_note": "Unleashes the climactic phonetic pun closing the מַשָּׂא wordplay (vv. 33–40)! MT reads וְנָשִׁיתִי אֶתְכֶם נָשֹׁא: Qal weqatal of נָשָׁה II (‘forget’, H5382, 6× OT, sole occurrence in Jeremiah, followed here: ‘I will surely forget you’, echoing their sin of forgetting Yahweh’s name in v. 27 and preparing for ‘never be forgotten’ in v. 40) paired with orthographically striking infinitive absolute נָשֹׁא (tagged under homograph נָשָׁא II H5377 [‘deceive’] in WLC, while BDB lists נָשָׁא III [‘forget’] cross-referencing נָשָׁה II; here it functions morphologically as the infinitive absolute of נָשָׁה II while simultaneously sounding identical to נָשָׂא H5375 ‘lift up / carry’—the very root of מַשָּׂא ‘burden’!). Tellingly, Swete LXX reads the verb directly from נָשָׂא as λαμβάνω καὶ ῥάσσω ὑμᾶς (‘I lift up and hurl you down’), completing the image of Yahweh lifting up his rebellious people like a despised load and flinging them out of his presence!"
+    },
+    {
+      "verse": 40,
+      "pericope_id": "JER-23-P5",
+      "is_poetry": false,
+      "analytical": "And I will put upon you an everlasting reproach and an everlasting disgrace, which will not be-forgotten.”",
+      "literary": "And I will lay upon you an unending reproach and lasting disgrace that will never be forgotten.”",
+      "dynamic": "I will bring everlasting disgrace and perpetual humiliation upon you—a shame that will never be forgotten!”",
+      "exegetical_note": "Closes the chapter before a Masoretic setumah with a stinging ironic reversal of v. 39: Yahweh will ‘forget’ them (נָשָׁה), yet their disgrace אֲשֶׁר לֹא תִשָּׁכֵחַ (‘will never be forgotten’, Niphal שָׁכַח H7911; echoing 20:11). Features the WLC hapax legomenon וּכְלִמּוּת (‘and disgrace / ignominy’, כְּלִמּוּת H3640, 1× OT, intensifying חֶרְפַּת עוֹלָם ‘everlasting reproach’, H2781 + H5769). Text-critical note: in Codex Vaticanus (LXX-B) and the Old Greek order of Jeremiah, MT 23:7–8 (the New Exodus restoration oath) stand directly after this verse (whereas Swete’s digitized edition aligns 23:7–8 numerically after v. 6; see v. 7 note)."
+    }
+  ]
+}

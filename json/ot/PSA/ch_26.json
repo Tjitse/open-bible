@@ -1,0 +1,137 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 26,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-26-P1",
+      "title": "Appeal for Vindication and Separation from the Deceitful",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "PSA-26-P2",
+      "title": "Ritual Purity and Devotion to Yahweh’s Dwelling",
+      "start_verse": 6,
+      "end_verse": 8
+    },
+    {
+      "id": "PSA-26-P3",
+      "title": "Plea for Redemption and Praise in the Great Assemblies",
+      "start_verse": 9,
+      "end_verse": 12
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-26-P1",
+      "is_poetry": true,
+      "analytical": "Of David.\nJudge [Vindicate] me, YHWH, for I in my integrity have walked,\nand in YHWH I have trusted—I will not slip.",
+      "literary": "Of David.\nDefend my cause, Yahweh, for my life has kept its integrity;\nin Yahweh I trust without slipping.",
+      "dynamic": "Of David.\nVindicate me, Yahweh, for I have lived a life of integrity;\nI have placed my trust in Yahweh and will not falter.",
+      "exegetical_note": "Masoretic paragraph start; inline-heading poetic verse (MT 26:1–12 = EV 26:1–12, 1:1, with English versions placing the heading above v. 1; Swete 25:1–12). Psalm of declared innocence and temple loyalty containing 6 occurrences of יְהוָה (vv. 1 [2×], 2, 6, 8, 12) and 1 Masoretic Ketiv/Qere pair (v. 2); Masoretic paseq after לְדָוִד. Imperative שָׁפְטֵנִי (שָׁפַט, ‘judge, vindicate,’ H8199) requests covenantal acquittal grounded in בְּתֻמִּי (‘in my integrity/wholeness,’ תֹּם H8537, forming an inclusio with v. 11) and unwavering trust (בָּטַח H982; לֹא אֶמְעָד, מָעַד ‘slip, falter,’ H4571). Swete 25:1 (Τοῦ Δαυείδ. Κρῖνόν με, Κύριε, ὅτι ἐγὼ ἐν ἀκακίᾳ μου ἐπορεύθην, καὶ ἐπὶ τῷ κυρίῳ ἐλπίζων οὐ μὴ σαλευθῶ.)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-26-P1",
+      "is_poetry": true,
+      "analytical": "Examine me, YHWH, and test me;\nrefine [smelt] my kidneys and my heart.",
+      "literary": "Examine me, Yahweh, and assay me;\nrefine my inmost parts and my heart.",
+      "dynamic": "Examine me closely, Yahweh, and put me to the proof;\ntest my deepest motives and my mind in the refiner’s fire.",
+      "exegetical_note": "Swete 25:2 (δοκίμασόν με, Κύριε, καὶ πείρασόν με, πύρωσον τοὺς νεφρούς μου καὶ τὴν καρδίαν μου.). Sole Masoretic Ketiv/Qere in ch. 26 (3rd of 6× H3068): token 4 preserves Ketiv צרופה (plene spelling) vs. Qere צָרְפָה (standard Qal imperative 2ms with paragogic -â of צָרַף, ‘smelt, refine, assay,’ H6884); primary renderings follow the Masoretic Qere. Chains three judicial-metallurgical imperatives—בְּחָנֵנִי (בָּחַן H974), וְנַסֵּנִי (Piel נָסָה H5254), and צָרְפָה (H6884)—inviting divine scrutiny over כִלְיוֹתַי וְלִבִּי (‘my kidneys and my heart,’ H3629 + H3820, Hebrew merism for deep emotion/conscience and intellect/will; cf. Ps 7:10; Jer 17:10)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-26-P1",
+      "is_poetry": true,
+      "analytical": "For your steadfast-love [is] before my eyes,\nand I have walked-continually in your faithfulness [truth].",
+      "literary": "Your steadfast love stands constantly in my sight,\nand my steps follow steadily in your faithfulness.",
+      "dynamic": "Your unfailing love is always right before my eyes,\nand I shape my daily life by your faithfulness.",
+      "exegetical_note": "Swete 25:3 (ὅτι τὸ ἔλεός σου κατέναντι τῶν ὀφθαλμῶν μού ἐστιν, καὶ εὐηρέστησα ἐν τῇ ἀληθείᾳ σου.). Pairs the classic covenantal duo חַסְדְּךָ (‘your steadfast love,’ BDB חֶסֶד I H2617) and אֲמִתֶּךָ (‘your faithfulness/truth,’ H571; cf. Ps 25:10). Hithpael weqatal וְהִתְהַלַּכְתִּי (הָלַךְ H1980) conveys habitual, ongoing conduct (rendered by Swete as εὐηρέστησα, ‘I was well-pleasing,’ echoing LXX Gen 5:22, 24)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-26-P1",
+      "is_poetry": true,
+      "analytical": "I have not sat with men of falsehood [emptiness],\nand with those-concealing-themselves [dissemblers] I do not go-in.",
+      "literary": "I refuse a seat among deceitful men,\nnor do I keep company with those who mask themselves.",
+      "dynamic": "I refuse to sit in council with deceitful people,\nand I will not keep company with two-faced schemers.",
+      "exegetical_note": "Swete 25:4 (οὐκ ἐκάθισα μετὰ συνεδρίου ματαιότητος, καὶ μετὰ παρανομούντων οὐ μὴ εἰσέλθω·). Echoes the opening beatitude of Ps 1:1 with יָשַׁב (‘sit,’ H3427) and בּוֹא (‘enter, associate with,’ H935). מְתֵי־שָׁוְא (‘men of emptiness/deceit,’ H4962 + H7723) parallels Niphal participle נַעֲלָמִים (עָלַם, ‘be concealed, hide oneself,’ H5956), vividly characterizing dissemblers who mask their real intentions (rendered broadly by Swete as παρανομούντων, ‘lawbreakers’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-26-P1",
+      "is_poetry": true,
+      "analytical": "I have hated [the] assembly of evildoers,\nand with [the] wicked I will not sit.",
+      "literary": "I despise the assembly of evildoers;\namong the wicked I take no seat.",
+      "dynamic": "I detest the gathering of those who do evil,\nand I will never take a seat among the wicked.",
+      "exegetical_note": "Swete 25:5 (ἐμίσησα ἐκκλησίαν πονηρευομένων, καὶ μετὰ ἀσεβῶν οὐ μὴ καθίσω.). Chiastically frames vv. 4–5 with יָשַׁב (‘sit,’ H3427) at beginning and end. קְהַל מְרֵעִים (‘assembly of evildoers,’ קָהָל H6951 + Hiphil participle BDB רָעַע I H7489) sets up a sharp lexical antithesis with בְּמַקְהֵלִים (‘in the worshiping assemblies,’ H4721) at v. 12."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-26-P2",
+      "is_poetry": true,
+      "analytical": "I will wash in innocence my palms,\nand I will go-around your altar, YHWH,",
+      "literary": "In innocence I cleanse my palms\nand circle your altar, Yahweh,",
+      "dynamic": "I wash my hands as a sign of my innocence\nand join the procession around your altar, Yahweh,",
+      "exegetical_note": "Swete 25:6 (νίψομαι ἐν ἀθῴοις τὰς χεῖράς μου, καὶ κυκλώσω τὸ θυσιαστήριόν σου·). 4th of 6× H3068 in ch. 26 (omitted in Swete 25:6). Combines ritual ablution (רָחַץ H7364 + כַּף ‘palms,’ H3709; cf. Exod 30:17–21; Deut 21:6) with moral purity (בְּנִקָּיוֹן, ‘in innocence,’ BDB נִקָּיוֹן H5356, 4× OT in this sense: Gen 20:5; Ps 26:6; 73:13; Hos 8:5). Poel cohortative וַאֲסֹבְבָה (סָבַב H5437) evokes liturgical circumambulation of מִזְבַּחֲךָ (‘your altar,’ H4196)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-26-P2",
+      "is_poetry": true,
+      "analytical": "to make-heard with [a] voice of thanksgiving,\nand to recount all your wondrous-deeds.",
+      "literary": "lifting a ringing voice of thanksgiving\nand telling of all your marvelous works.",
+      "dynamic": "raising my voice aloud in a song of gratitude\nand telling everyone about all the wonders you have done.",
+      "exegetical_note": "Swete 25:7 (τοῦ ἀκοῦσαι φωνὴν αἰνέσεως, καὶ διηγήσασθαι πάντα τὰ θαυμάσιά σου.). Grammatical continuation of v. 6 via twin infinitives of purpose: syncopated Hiphil infinitive construct לַשְׁמִעַ (for לְהַשְׁמִיעַ, שָׁמַע H8085, ‘cause to be heard, proclaim’; Swete reads Qal τοῦ ἀκοῦσαι, ‘to hear’) with בְּקוֹל תּוֹדָה (‘with a voice of thanksgiving,’ H6963 + H8426, evoking the thank-offering liturgy of Lev 7:12–15) and Piel וּלְסַפֵּר (‘to recount,’ H5608) כָּל־נִפְלְאוֹתֶיךָ (‘all your wondrous works,’ Niphal participle פָּלָא H6381)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-26-P2",
+      "is_poetry": true,
+      "analytical": "YHWH, I have loved [the] habitation of your house,\nand [the] place of [the] dwelling-tabernacle of your glory.",
+      "literary": "Yahweh, I cherish the dwelling of your house,\nthe place where your glory abides.",
+      "dynamic": "Yahweh, I deeply love the house where you live—\nthe sacred place where your glorious presence dwells.",
+      "exegetical_note": "Swete 25:8 (Κύριε, ἠγάπησα εὐπρεπίαν οἴκου σου καὶ τόπον σκηνώματος δόξης σου.). 5th of 6× H3068 in ch. 26. Balances שָׂנֵאתִי (‘I hate,’ v. 5) with passionate אָהַבְתִּי (‘I love,’ H157), piling up four sanctuary nouns: מְעוֹן (‘habitation, refuge,’ H4583; Swete εὐπρεπίαν, ‘beauty’), בֵּיתֶךָ (‘your house,’ H1004), מְקוֹם (‘place,’ H4725), and מִשְׁכַּן כְּבוֹדֶךָ (‘dwelling/tabernacle of your glory,’ H4908 + H3519, echoing Exod 40:34–35)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-26-P3",
+      "is_poetry": true,
+      "analytical": "Do not gather [sweep-away] with sinners my soul,\nnor with men of bloodshed my life,",
+      "literary": "Do not gather my soul away with sinners,\nnor sweep my life away with men of blood,",
+      "dynamic": "Do not sweep me away in judgment alongside sinners,\nor end my life with those given to bloodshed—",
+      "exegetical_note": "Swete 25:9 (μὴ συναπολέσῃς μετὰ ἀσεβῶν τὴν ψυχήν μου, καὶ μετὰ ἀνδρῶν αἱμάτων τὴν ζωήν μου·). Negative jussive אַל־תֶּאֱסֹף (אָסַף, ‘gather in, remove, sweep away,’ H622; cf. 1 Sam 15:6; contrasting with welcoming יַאַסְפֵנִי in Ps 27:10) petitions Yahweh not to lump the worshiper’s fate (נַפְשִׁי // חַיָּי, H5315 // H2416) with חַטָּאִים (‘sinners,’ H2400) and אַנְשֵׁי דָמִים (‘men of bloodshed,’ H376 + plural H1818; cf. Ps 5:7)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-26-P3",
+      "is_poetry": true,
+      "analytical": "in whose hands [is] wicked-scheming,\nand their right-hand is full of bribery.",
+      "literary": "men whose hands carry out dark plots,\nwhose right hands overflow with bribes.",
+      "dynamic": "people whose hands carry out corrupt schemes,\nand whose right hands are stuffed with bribes.",
+      "exegetical_note": "Swete 25:10 (ὧν ἐν χερσὶν ἀνομίαι, ἡ δεξιὰ αὐτῶν ἐπλήσθη δώρων.). Vivid contrast with the worshiper’s washed palms in v. 6: their hands (בִּידֵיהֶם, H3027) hold זִמָּה (‘evil device, wicked scheme,’ H2154) and their right hand (יְמִינָם, H3225) overflows with שֹּׁחַד (‘bribe, corrupt payment,’ H7810, explicitly condemned in Exod 23:8 and Deut 16:19)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-26-P3",
+      "is_poetry": true,
+      "analytical": "But as-for-me, in my integrity I will walk;\nransom [redeem] me and be-gracious-to me!",
+      "literary": "Yet I will hold to my path of integrity;\nransom me and show me favor!",
+      "dynamic": "As for me, I am determined to live with integrity;\nrescue me and show me your mercy!",
+      "exegetical_note": "Swete 25:11 (ἐγὼ δὲ ἐν ἀκακίᾳ μου ἐπορεύθην· λύτρωσαί με καὶ ἐλέησόν με.). Emphatic וַאֲנִי (‘But as for me’) closes the integrity inclusio with v. 1 (בְּתֻמִּי אֵלֵךְ, H8537 + יָלַךְ H3212, shifting from past qatal in v. 1 to resolute yiqtol), yet immediately grounds hope not in self-sufficiency but in divine grace: פְּדֵנִי (‘ransom/redeem me,’ פָּדָה H6299) וְחָנֵּנִי (‘and be gracious to me,’ חָנַן H2603)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-26-P3",
+      "is_poetry": true,
+      "analytical": "My foot has stood on level-ground;\nin [the] assemblies I will bless YHWH.",
+      "literary": "My foot stands steady on even ground;\namong the worshiping assemblies I will bless Yahweh.",
+      "dynamic": "Now my feet stand secure on level ground;\nin the gathered assemblies I will bless Yahweh.",
+      "exegetical_note": "Swete 25:12 (ὁ γὰρ πούς μου ἔστη ἐν εὐθύτητι· ἐν ἐκκλησίαις εὐλογήσω σε, Κύριε.). 6th of 6× H3068 in ch. 26. Resolves the pledge of v. 1 (‘I will not slip’) with confident qatal עָמְדָה בְמִישׁוֹר (‘stands on level ground / uprightness,’ עָמַד H5975 + מִישׁוֹר H4334). Rare plural בְּמַקְהֵלִים (‘in the assemblies/choirs,’ H4721, occurring only 2× OT, both in Psalms: here masc. pl. and Ps 68:27 fem. pl. בְּמַקְהֵלוֹת) directly overturns קְהַל מְרֵעִים (‘assembly of evildoers,’ v. 5), crowning the psalm with public blessing of Yahweh (Piel בָּרַךְ H1288)."
+    }
+  ]
+}

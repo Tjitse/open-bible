@@ -1,0 +1,254 @@
+{
+  "book_code": "2SA",
+  "book_name": "2 Samuel",
+  "chapter": 24,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2SA-24-P1",
+      "title": "David’s Census and Confession",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "2SA-24-P2",
+      "title": "Gad’s Oracle and the Pestilence",
+      "start_verse": 11,
+      "end_verse": 17
+    },
+    {
+      "id": "2SA-24-P3",
+      "title": "The Altar on Araunah’s Threshing Floor",
+      "start_verse": 18,
+      "end_verse": 25
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2SA-24-P1",
+      "is_poetry": false,
+      "analytical": "And again [the] anger of YHWH burned against Israel, and he incited David against them, saying, “Go, count Israel and Judah.”",
+      "literary": "Again the anger of Yahweh burned against Israel, and he incited David against them, saying, “Go, number Israel and Judah.”",
+      "dynamic": "Once again the anger of Yahweh burned against Israel, and he moved David against them, saying, “Go and take a census of Israel and Judah.”",
+      "exegetical_note": "WLC paragraph start opening the closing census-and-altar narrative (parallel 1 Chr 21:1–27), forming a chiastic bookend with the famine of 2 Sam 21:1–14 (Hiphil Wayyiqtol וַיֹּסֶף + לַחֲרוֹת, ‘again burned’; first of 18 H3068 occurrences in ch. 24). CRITICAL GRAMMATICAL NOTE: Some automated morphological parsers mis-tag אַף (H639) as an affirmation particle (‘also/indeed’), whereas it is unambiguously the construct noun אַף (‘nostril, anger’) governing יְהוָה, matching Swete LXX (B) ὀργὴν Κύριος and the identical idiom in 2 Sam 6:7 and 12:5. THEOLOGICAL PARALLEL WITH 1 CHR 21:1: Whereas MT 2 Sam 24:1 attributes the overarching judgment directly to Yahweh’s burning anger—with Hiphil וַיָּסֶת (סוּת H5496, ‘incite, instigate’) taking Yahweh (or an unspecified subject) as actor—parallel 1 Chr 21:1 states that ‘an adversary [Satan, שָׂטָן] stood up against Israel and incited David.’ Samuel emphasizes ultimate divine sovereignty over national chastisement, while Chronicles highlights the adversarial secondary agent. QUMRAN NOTE: 24:1–15 is completely lacunose in 4QSamᵃ (4Q51), which resumes only at 24:16."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2SA-24-P1",
+      "is_poetry": false,
+      "analytical": "And the king said to Joab, [the] commander of the army who [was] with him, “Go-about, please, through all [the] tribes of Israel, from Dan even to Beersheba, and muster the people, so-that I may-know [the] number of the people.”",
+      "literary": "So the king said to Joab, the commander of the army who was with him, “Go now through all the tribes of Israel, from Dan to Beersheba, and muster the people, that I may know the number of the people.”",
+      "dynamic": "So the king commanded Joab, the army commander who was with him, “Travel through all the tribes of Israel, from Dan to Beersheba, and register the people, so that I may know how many there are.”",
+      "exegetical_note": "Military vocabulary underscores the martial nature of the census: שַׂר־הַחַיִל (locked H8269 + H2428, ‘commander of the army’), שׁוּט־נָא (Qal imperative of שׁוּט H7751, ‘roam, go to and fro,’ overriding OSHB gloss ‘row’), שִׁבְטֵי יִשְׂרָאֵל (locked H7626, ‘tribes of Israel’), and Qal 2mp imperative וּפִקְדוּ (פָּקַד H6485, ‘muster, enroll for military service,’ shifting from 2ms שׁוּט to 2mp to include Joab’s officers; Swete LXX [B] levels to singular ἐπίσκεψαι). The merism ‘from Dan to Beersheba’ spans Israel’s northernmost to southernmost borders (cf. Judg 20:1; 2 Sam 3:10; 17:11). Overrides OSHB gloss ‘kinsman’ on הָעָם (H5971)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2SA-24-P1",
+      "is_poetry": false,
+      "analytical": "And Joab said to the king, “May YHWH your God add to the people like them and like them a hundred times, while [the] eyes of my lord the king [are] seeing! Yet my lord the king—why does he delight in this matter?”",
+      "literary": "But Joab said to the king, “May Yahweh your God add to the people a hundredfold what they are, while my lord the king watches with his own eyes! Yet why does my lord the king take pleasure in this matter?”",
+      "dynamic": "Joab replied to the king, “May Yahweh your God multiply the people a hundred times over while my lord the king lives to see it! Yet why does my lord the king want to do such a thing?”",
+      "exegetical_note": "WLC paragraph start; second of 18 H3068 occurrences in ch. 24 (OAV ‘YHWH’, OLV/ODV ‘Yahweh’). Joab’s deferential protest opens with a Hiphil jussive blessing (וְיוֹסֵף יְהוָה אֱלֹהֶיךָ, יָסַף H3254, ‘may Yahweh your God add’) and the idiomatic doubling כָּהֵם וְכָהֵם מֵאָה פְעָמִים (‘like them and like them a hundred times,’ i.e., a hundredfold; cf. Deut 1:11; Swete LXX [B] ἑκατονταπλασίονα), paired with a circumstantial participial clause (‘while the eyes of my lord the king are seeing’). In ancient Israelite theology, numbering the fighting force without divine warrant or ransom money (Exod 30:12) implied self-reliant trust in military manpower rather than Yahweh (cf. 1 Chr 21:3, where Joab explicitly asks why David would bring guilt upon Israel)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2SA-24-P1",
+      "is_poetry": false,
+      "analytical": "Yet [the] word of the king was-strong [prevailed] over Joab and over [the] commanders of the army. So Joab and [the] commanders of the army went-out from before the king to muster the people, Israel.",
+      "literary": "But the king’s word prevailed over Joab and over the commanders of the army. So Joab and the commanders of the army went out from the presence of the king to muster the people of Israel.",
+      "dynamic": "Yet the king’s order overruled Joab and the army commanders. So Joab and the army commanders left the king’s presence to register the people of Israel.",
+      "exegetical_note": "Qal Wayyiqtol וַיֶּחֱזַק (חָזַק H2388, ‘be strong, prevail’) expresses David’s unyielding royal insistence (Swete LXX [B] ὑπερίσχυσεν). Notice the appositional double accusative אֶת־הָעָם אֶת־יִשְׂרָאֵל (‘the people, namely Israel’; cf. Swete B τὸν λαὸν Ἰσραήλ) and the alternation of prepositions אֶל־יוֹאָב וְעַל שָׂרֵי הֶחָיִל (locked שַׂר H8269 ‘commander’, חַיִל H2428 ‘army’). Overrides OSHB gloss ‘kinsman’ on הָעָם (H5971)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2SA-24-P1",
+      "is_poetry": false,
+      "analytical": "And they crossed-over the Jordan and encamped in Aroer, [on the] south [right] of the city which [is] in [the] midst of the wadi of Gad, and toward Jazer.",
+      "literary": "They crossed the Jordan and encamped at Aroer, south of the city that is in the middle of the valley of Gad, and on toward Jazer.",
+      "dynamic": "They crossed the Jordan River and set up camp at Aroer, south of the town in the middle of the valley of Gad, and then continued on toward Jazer.",
+      "exegetical_note": "Begins a detailed counterclockwise geographical circuit across David’s kingdom (vv. 5–7, absent from 1 Chr 21:4), starting in Transjordan. Feminine construct יְמִין (H3225, ‘right hand’) denotes ‘south’ from an eastward-facing orientation. Aroer stood on the northern rim of the Arnon gorge (Deut 2:36; Josh 13:16), overlooking the unnamed town ‘in the middle of the wadi’ (נַחַל H5158). Note the unusual definite article on הַגָּד (‘the Gad,’ i.e., the Gadite territory/valley, matching Swete LXX [B] τῆς φάραγγος Γὰδ; some scholars read ‘toward Gad,’ linking with וְאֶל־יַעְזֵר ‘and toward Jazer,’ which Swete B corrupts to καὶ Ἐλιέζερ)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2SA-24-P1",
+      "is_poetry": false,
+      "analytical": "And they came to Gilead and to [the] land of Tahtim-hodshi; and they came to Dan-jaan and around to Sidon,",
+      "literary": "Then they came to Gilead and to the land of Tahtim-hodshi; and they came to Dan-jaan and circled around to Sidon,",
+      "dynamic": "From there they traveled through Gilead to the region of Tahtim-hodshi, then went on to Dan-jaan and looped around toward Sidon.",
+      "exegetical_note": "Two famous geographical cruces on the northern arc of the census route (directive -āh suffixes on הַגִּלְעָדָה ‘to Gilead’ and דָּנָה ‘to Dan’): (1) אֶרֶץ תַּחְתִּים חָדְשִׁי (‘the land of Tahtim-hodshi,’ H8483) occurs only here; Lucianic Greek witnesses preserve Χεττιεὶμ Καδής (‘[land of the] Hittites toward Kadesh’ on the Orontes), while Swete LXX (B) reads Θαβασὼν ἥ ἐστιν Ναδασαί; (2) דָּנָה יַּעַן (‘Dan-jaan,’ H1842, a hapax form of northern Dan near the Phoenician frontier; Swete B Δὰν Εἰδὰν καὶ Οὐδάν; some conjecture יַעַר ‘Dan of the Forest’ or ‘from Dan to Ijon’). Primary tiers preserve MT’s toponyms faithfully without speculative emendation."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2SA-24-P1",
+      "is_poetry": false,
+      "analytical": "and they came [to the] fortress of Tyre and all [the] cities of the Hivite and the Canaanite; and they went-out to [the] Negev of Judah, [to] Beersheba.",
+      "literary": "and came to the fortress of Tyre and to all the cities of the Hivites and the Canaanites; then they went out to the Negev of Judah, to Beersheba.",
+      "dynamic": "Next they went to the fortified city of Tyre and through all the towns of the Hivites and the Canaanites, and finally they came down to Beersheba in the Negev of Judah.",
+      "exegetical_note": "Completes the perimeter from Phoenician Tyre (מִבְצַר־צֹר, ‘fortress of Tyre,’ H4013 + H6865; Swete LXX [B] transliterates מִבְצָר as Μάψαρ Τύρου) southward along the western flank through Hivite and Canaanite enclaves (collective singular gentilics הַחִוִּי וְהַכְּנַעֲנִי) down to Beersheba in the southern Negev of Judah (נֶגֶב יְהוּדָה, H5045)—marking the southern terminus stipulated in v. 2."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2SA-24-P1",
+      "is_poetry": false,
+      "analytical": "So they went-about through all the land, and came at [the] end of nine months and twenty days [to] Jerusalem.",
+      "literary": "So when they had gone through all the land, they came back to Jerusalem at the end of nine months and twenty days.",
+      "dynamic": "After traveling through the entire country, they returned to Jerusalem at the end of nine months and twenty days.",
+      "exegetical_note": "Resumes Qal verb שׁוּט (וַיָּשֻׁטוּ H7751, ‘roam, go to and fro,’ echoing David’s mandate שׁוּט־נָא in v. 2; overrides OSHB gloss ‘row’; Swete LXX [B] περιώδευσαν ‘made a circuit’). Adverbial accusative of goal יְרוּשָׁלִָם (‘to Jerusalem’) closes the nearly ten-month survey. Note that parallel 1 Chr 21:4–6 omits the itinerary and duration while remarking that Joab deliberately left Levi and Benjamin uncounted because the king’s decree was abhorrent to him."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2SA-24-P1",
+      "is_poetry": false,
+      "analytical": "And Joab gave [the] number of [the] mustering of the people to the king; and Israel was eight hundred thousand valiant men drawing [the] sword, and [the] men of Judah [were] five hundred thousand men.",
+      "literary": "And Joab gave the tally of the muster of the people to the king: in Israel there were eight hundred thousand valiant men who drew the sword, and the men of Judah were five hundred thousand.",
+      "dynamic": "Joab presented the census figures of the people to the king: Israel had eight hundred thousand able-bodied warriors ready to draw the sword, and Judah had five hundred thousand men.",
+      "exegetical_note": "Feminine Qal Wayyiqtol וַתְּהִי agrees with יִשְׂרָאֵל treated as a territory/collective body. The phrase אִישׁ־חַיִל שֹׁלֵף חֶרֶב (locked חַיִל H2428 ‘valor/strength’ + Qal participle of שָׁלַף H8025 ‘drawing the sword’) confirms this was a military conscription tally (Swete LXX [B] adds μαχητῶν ‘fighting men’ after Judah’s figure). NUMERICAL COMPARISON WITH 1 CHR 21:5: MT and Swete LXX (B) here report 800,000 for Israel and 500,000 for Judah (1,300,000 total), whereas 1 Chr 21:5 gives 1,100,000 for Israel and 470,000 for Judah (noting in 21:6 that Levi and Benjamin were excluded). Scholars also discuss the range of אֶלֶף (H505), which denotes both ‘thousand’ and a clan/military contingent."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2SA-24-P1",
+      "is_poetry": false,
+      "analytical": "And [the] heart of David struck him after thus he had-counted the people. And David said to YHWH, “I have-sinned greatly [in] what I have-done! And now, O YHWH, please cause-to-pass-away [the] iniquity of your servant, for I have-acted very foolishly.”",
+      "literary": "But David’s heart struck him after he had numbered the people. And David said to Yahweh, “I have sinned deeply in what I have done! Now, O Yahweh, please take away your servant’s iniquity, for I have acted in utter folly.”",
+      "dynamic": "After David had counted the people, his conscience struck him deeply, and he said to Yahweh, “I have sinned terribly in doing this! Now, Yahweh, please forgive the guilt of your servant, for I have acted with great folly.”",
+      "exegetical_note": "Third and fourth H3068 occurrences in ch. 24 (2×: OAV ‘YHWH’, OLV/ODV ‘Yahweh’). Vivid Hebrew idiom וַיַּךְ לֵב־דָּוִד אֹתוֹ (‘and David’s heart struck him,’ H5221 + H3820; cf. 1 Sam 24:6) conveys acute moral conviction immediately upon receiving the report—before any prophet arrives. David confesses using three classic penitential terms: חָטָאתִי (חָטָא H2398, ‘I have sinned’), עֲוֺן (עָוֺן H5771, ‘iniquity, guilt’), and Niphal Qatal נִסְכַּלְתִּי (סָכַל H5528, ‘I have acted foolishly,’ echoing Saul’s confession in 1 Sam 26:21). His plea הַעֲבֶר־נָא (Hiphil imperative of עָבַר H5674, literally ‘cause to pass away’) echoes Nathan’s absolution in 2 Sam 12:13 (יְהוָה הֶעֱבִיר חַטָּאתְךָ). Note unusual syntax אַחֲרֵי־כֵן סָפַר (literally ‘after so he counted,’ i.e., ‘after he had counted’; Swete LXX [B] μετὰ τὸ ἀριθμῆσαι)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2SA-24-P2",
+      "is_poetry": false,
+      "analytical": "And David rose in the morning; and [the] word of YHWH had-come to Gad the prophet, [the] seer [visionary] of David, saying,",
+      "literary": "When David arose in the morning, the word of Yahweh had come to Gad the prophet, David’s seer, saying,",
+      "dynamic": "When David got up the next morning, the word of Yahweh had already come to Gad the prophet, David’s seer, saying,",
+      "exegetical_note": "WLC paragraph start; fifth of 18 H3068 occurrences in ch. 24 (OAV ‘YHWH’, OLV/ODV ‘Yahweh’). Subject-first Qatal clause וּדְבַר־יְהוָה הָיָה indicates an anterior/pluperfect revelation (‘had come’ overnight before David rose). Gad (first active during David’s outlaw days in 1 Sam 22:5) carries the rare dual title הַנָּבִיא חֹזֵה דָוִד (‘the prophet, David’s seer’; חֹזֶה locked H2374, OAV ‘seer [visionary]’, OLV/ODV ‘seer’; Swete LXX [B] τὸν προφήτην τὸν ὁρῶντα Δαυείδ)—linking institutional prophecy with royal visionary counsel."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2SA-24-P2",
+      "is_poetry": false,
+      "analytical": "“Go and speak to David: ‘Thus has YHWH said: Three [things] I am-laying upon you; choose for yourself one from them, and I will-do [it] to you.’”",
+      "literary": "“Go and say to David, ‘Thus says Yahweh: Three things I set before you; choose one of them, and I will execute it upon you.’”",
+      "dynamic": "“Go and tell David, ‘This is what Yahweh says: I am placing three options before you. Choose one of them for yourself, and I will carry it out against you.’”",
+      "exegetical_note": "WLC paragraph start; sixth of 18 H3068 occurrences in ch. 24 (OAV ‘YHWH’, OLV/ODV ‘Yahweh’). GRAMMATICAL NOTE: The closing form לָּךְ (‘to you’) carries a pausal qamets vocalization that automated parsers sometimes confuse with a 2nd-person feminine singular suffix, yet it is strictly pausal 2nd-person masculine singular addressed to David (matching preceding עָלֶיךָ and לְךָ and Swete LXX [B] σοι). Opening Qal infinitive absolute הָלוֹךְ functions imperatively (‘Go!’, GKC §113bb), followed by Weqatal וְדִבַּרְתָּ. Qal participle נוֹטֵל (נָטַל H5190, ‘lift up, impose, hold out’; Swete LXX [B] αἴρω) parallels נֹטֶה (‘stretching out, offering’) in 1 Chr 21:10."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2SA-24-P2",
+      "is_poetry": false,
+      "analytical": "So Gad came to David and told him, and said to him, “Shall seven years of famine come to you in your land? Or three months of your fleeing before your adversaries while he pursues you? Or shall there be three days of pestilence in your land? Now know and see what word I shall-return [to] my sender.”",
+      "literary": "So Gad came to David and told him, and said to him, “Shall seven years of famine come to you in your land? Or will you flee three months before your foes while they pursue you? Or shall there be three days of pestilence in your land? Now consider closely and decide what reply I shall carry back to the one who sent me.”",
+      "dynamic": "So Gad came to David, delivered the message, and asked him, “Will you have seven years of famine in your land, or three months of fleeing from your enemies while they pursue you, or three days of pestilence in your land? Now think it over and decide what answer I should take back to the one who sent me.”",
+      "exegetical_note": "FAMOUS NUMERICAL VARIANT (SEVEN YEARS vs THREE YEARS): MT reads שֶׁבַע שָׁנִים (‘seven years’ of famine), faithfully preserved across all three primary tiers. By contrast, Swete LXX (B) reads τρία ἔτη (‘three years,’ matching parallel 1 Chr 21:12 שָׁלוֹשׁ שָׁנִים), creating a symmetrical triad of three years, three months, and three days (note that 24:1–15 is lacunose in 4QSamᵃ [4Q51]). In option two, singular pronoun and participle וְהוּא רֹדְפֶךָ (‘while he pursues you,’ OAV) resume plural צָרֶיךָ (‘your adversaries’) collectively (OLV/ODV ‘while they pursue you’; Swete B pluralizes to καὶ ἔσονται διώκοντές σε). Note the double imperative דַּע וּרְאֵה (‘know and see,’ i.e., consider carefully) and messenger idiom הֵשִׁיב דָּבָר (‘bring back word/answer’ to שֹׁלְחִי ‘him who sent me’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2SA-24-P2",
+      "is_poetry": false,
+      "analytical": "And David said to Gad, “Great distress [is] to me! Let us fall, please, into [the] hand of YHWH, for great [are] his mercies; but into [the] hand of man let me not fall.”",
+      "literary": "Then David said to Gad, “I am in great distress. Let us fall into the hand of Yahweh, for his mercies are great; but let me not fall into the hand of man.”",
+      "dynamic": "David replied to Gad, “I am in deep anguish. Let us fall into the hands of Yahweh, for his compassion is great, but do not let me fall into human hands.”",
+      "exegetical_note": "WLC paragraph start; seventh of 18 H3068 occurrences in ch. 24 (OAV ‘YHWH’, OLV/ODV ‘Yahweh’). KETIV/QERE PAIR: Ketiv רחמו (defective spelling) / Qere רַחֲמָיו (plene plural, ‘his mercies/compassions,’ H7356, agreeing with masculine plural predicate adjective רַבִּים ‘great/abundant’); primary tiers follow MT Qere (Swete LXX [B] πολλοὶ οἱ οἰκτειρμοὶ αὐτοῦ σφόδρα). Notice David’s poignant shift from 1st-person plural cohortative נִפְּלָה־נָּא (‘let us fall,’ identifying himself in solidarity with Israel) to 1st-person singular cohortative אַל־אֶפֹּלָה (‘let me not fall’; Swete B smooths both to 1cs ἐμπεσοῦμαι ... ἐμπέσω). David leaves the choice between famine and pestilence to Yahweh’s mercy, ruling out human military pursuit (אָדָם locked H120)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2SA-24-P2",
+      "is_poetry": false,
+      "analytical": "So YHWH sent [gave] a pestilence upon Israel from the morning even until [the] appointed-time; and there died from the people, from Dan even to Beersheba, seventy thousand men.",
+      "literary": "So Yahweh sent a pestilence upon Israel from the morning until the appointed time; and seventy thousand men of the people died, from Dan to Beersheba.",
+      "dynamic": "So Yahweh sent a pestilence across Israel from that morning until the appointed time, and seventy thousand men of the nation died, from Dan to Beersheba.",
+      "exegetical_note": "Eighth of 18 H3068 occurrences in ch. 24 (OAV ‘YHWH’, OLV/ODV ‘Yahweh’). The temporal limit מֵהַבֹּקֶר וְעַד־עֵת מוֹעֵד (‘from the morning until the appointed time,’ locked מוֹעֵד H4150) is notably compressed in MT (meaning either the end of the three-day term, the fixed hour of evening sacrifice, or the moment decreed by God’s relenting in v. 16). Swete LXX (B) expands the verse substantially: ‘And David chose pestilence [θάνατον] for himself; and it was the days of wheat harvest, and the Lord sent pestilence in Israel from morning until the hour of dinner [ἕως ὥρας ἀρίστου]; and the plague began among the people...’ The geographic span ‘from Dan to Beersheba’ tragically echoes David’s census command in v. 2. 4QSamᵃ (4Q51) remains lacunose through 24:15, becoming extant at 24:16."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2SA-24-P2",
+      "is_poetry": false,
+      "analytical": "And when the angel stretched-out his hand [toward] Jerusalem to destroy it, YHWH relented concerning the calamity, and said to the angel who was-destroying among the people, “Enough! Now slacken your hand.” And [the] angel of YHWH was beside [the] threshing-floor of Araunah the Jebusite.",
+      "literary": "When the angel stretched out his hand toward Jerusalem to destroy it, Yahweh relented of the calamity and said to the angel bringing destruction among the people, “Enough! Withdraw your hand now.” And the angel of Yahweh was standing beside the threshing floor of Araunah the Jebusite.",
+      "dynamic": "When the angel stretched out his hand over Jerusalem to destroy it, Yahweh relented from the disaster and said to the angel bringing destruction on the people, “It is enough! Pull back your hand now.” At that moment the angel of Yahweh was beside the threshing floor of Araunah the Jebusite.",
+      "exegetical_note": "Ninth and tenth H3068 occurrences in ch. 24 (2×: OAV ‘YHWH’, OLV/ODV ‘Yahweh’; מַלְאַךְ יְהוָה locked H4397 + H3068). KETIV/QERE PAIR: Ketiv האורנה (‘the Awarnah/Ornah,’ closer to 1 Chr 21:15 אָרְנָן ‘Ornan’ and Swete LXX [B] Ὀρνά) / Qere הָאֲרַוְנָה (‘the Araunah,’ H728; the prefixed definite article may preserve a Hurrian/Hittite title meaning ‘the lord’); primary tiers follow MT Qere. Niphal Wayyiqtol וַיִּנָּחֶם (נָחַם H5162, ‘be grieved, relent’) expresses God’s compassionate withholding of further judgment (רָעָה locked H7451, here ‘calamity, disaster’). MAJOR QUMRAN WITNESS (4QSamᵃ / 4Q51): 4QSamᵃ (4Q51, DJD XVII) becomes extant here (24:16–22) and famously preserves the longer vision matching 1 Chr 21:16 (and Josephus, Ant. 7.327), depicting David lifting up his eyes and seeing the angel of Yahweh standing between earth and heaven with drawn sword stretched out over Jerusalem, while David and the elders clothed in sackcloth fall upon their faces. Primary tiers translate MT faithfully."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2SA-24-P2",
+      "is_poetry": false,
+      "analytical": "And David spoke to YHWH when he saw the angel who was-striking among the people, and he said, “Behold, I myself have-sinned, and I myself have-acted-perversely; yet these sheep—what have they done? Let your hand, please, be against me and against [the] house of my father.”",
+      "literary": "When David saw the angel who was striking the people, he spoke to Yahweh and said, “See, I myself have sinned, and I myself have acted wickedly. Yet these sheep—what have they done? Please let your hand be against me and against my father’s house.”",
+      "dynamic": "When David saw the angel striking down the people, he pleaded with Yahweh, “Look, I am the one who has sinned; I am the one who has done wrong! But these sheep—what have they done? Please let your hand strike me and my father’s house instead.”",
+      "exegetical_note": "WLC paragraph start; eleventh of 18 H3068 occurrences in ch. 24 (OAV ‘YHWH’, OLV/ODV ‘Yahweh’). Emphatic doubled independent pronoun אָנֹכִי ... וְאָנֹכִי (‘I myself have sinned, and I myself have acted perversely/wickedly,’ Hiphil Qatal of עָוָה H5753; Swete LXX [B] Ἰδοὺ ἐγώ εἰμι ἠδίκησα) underscores David’s full assumption of royal culpability. Calling Israel הַצֹּאן (‘these sheep,’ H6629) invokes the shepherd-king covenant vocation first conferred upon David in 2 Sam 5:2 and 7:7–8, offering himself and his dynastic house (בֵּית אָבִי) as target of the divine hand (jussive תְּהִי נָא יָדְךָ בִּי). Extant in 4QSamᵃ (4Q51, 24:16–22)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2SA-24-P3",
+      "is_poetry": false,
+      "analytical": "And Gad came to David on that day and said to him, “Go-up, erect for YHWH an altar on [the] threshing-floor of Araunah the Jebusite.”",
+      "literary": "And Gad came that day to David and said to him, “Go up, raise an altar to Yahweh on the threshing floor of Araunah the Jebusite.”",
+      "dynamic": "That same day Gad came to David and told him, “Go up and build an altar to Yahweh on the threshing floor of Araunah the Jebusite.”",
+      "exegetical_note": "WLC paragraph start opening the culminating consecration of the future Temple site; twelfth of 18 H3068 occurrences in ch. 24 (OAV ‘YHWH’, OLV/ODV ‘Yahweh’). KETIV/QERE PAIR: Ketiv ארניה (‘Aranyah’) / Qere אֲרַוְנָה (‘Araunah,’ H728; Swete LXX [B] Ὀρνά); primary tiers follow MT Qere. Imperative עֲלֵה (‘go up’) reflects topography: Araunah’s threshing floor sat on the rocky ridge rising north of the City of David (later identified as Mount Moriah, site of Solomon’s Temple, 2 Chr 3:1; cf. 1 Chr 22:1). Hiphil imperative הָקֵם (קוּם H6965, ‘erect, raise up’; overrides OSHB gloss ‘Leb Qamay’) governs מִזְבֵּחַ (locked H4196, ‘altar’). Extant in 4QSamᵃ (4Q51, 24:16–22)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2SA-24-P3",
+      "is_poetry": false,
+      "analytical": "So David went-up according-to [the] word of Gad, just-as YHWH had-commanded.",
+      "literary": "So David went up at Gad’s word, as Yahweh had commanded.",
+      "dynamic": "So David went up, following Gad’s instructions, just as Yahweh had commanded.",
+      "exegetical_note": "Thirteenth of 18 H3068 occurrences in ch. 24 (OAV ‘YHWH’, OLV/ODV ‘Yahweh’). Concise obedience formula כִּדְבַר־גָּד כַּאֲשֶׁר צִוָּה יְהוָה (Piel Qatal of צָוָה H6680; Swete LXX [B] adds pronoun αὐτῷ, ‘had commanded him’) aligns prophetic word directly with divine command. Extant in 4QSamᵃ (4Q51, 24:16–22)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2SA-24-P3",
+      "is_poetry": false,
+      "analytical": "And Araunah looked-down and saw the king and his servants crossing-over toward him; and Araunah went-out and bowed-down to the king, his face [nostrils] to-the-ground.",
+      "literary": "When Araunah looked down, he saw the king and his servants approaching him. So Araunah went out and paid homage to the king with his face to the ground.",
+      "dynamic": "When Araunah looked out and saw the king and his officials approaching him, he came forward and bowed down before the king with his face to the ground.",
+      "exegetical_note": "Hiphil Wayyiqtol וַיַּשְׁקֵף (שָׁקַף H8259, ‘look down from an elevation’) confirms the threshing floor’s elevated ridge overlooking the approach from the City of David (Swete LXX [B] διέκυψεν). Compare parallel 1 Chr 21:20, where Ornan turns back, sees the angel while threshing wheat, and hides with his four sons. Court prostration idiom וַיִּשְׁתַּחוּ ... אַפָּיו אָרְצָה pairs Hithpael (Hishtaphel) of שָׁחָה (H7812) with dual אַפָּיו (H639, literally ‘his nostrils/face’) and directive אָרְצָה (‘to the ground’; cf. Gen 19:1; 1 Sam 24:9). Extant in 4QSamᵃ (4Q51, 24:16–22)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2SA-24-P3",
+      "is_poetry": false,
+      "analytical": "And Araunah said, “Why has my lord the king come to his servant?” And David said, “To buy from you the threshing-floor, to build an altar to YHWH, so-that the plague may-be-restrained from upon the people.”",
+      "literary": "And Araunah said, “Why has my lord the king come to his servant?” David said, “To buy the threshing floor from you, to build an altar to Yahweh, so that the plague may be held back from the people.”",
+      "dynamic": "Araunah asked, “Why has my lord the king come to his servant?” David replied, “To buy your threshing floor so that I can build an altar to Yahweh, and the plague on the people may be halted.”",
+      "exegetical_note": "Fourteenth of 18 H3068 occurrences in ch. 24 (OAV ‘YHWH’, OLV/ODV ‘Yahweh’). David’s formal legal negotiation recalls Abraham’s purchase of the Cave of Machpelah from Ephron the Hittite (Gen 23:4–16): he insists on purchasing (קָנָה H7069) the site outright to build (בָּנָה locked H1129) an altar (מִזְבֵּחַ locked H4196) to Yahweh. Niphal Yiqtol with conjunctive waw וְתֵעָצַר (עָצַר H6113, ‘be restrained, checked, halted’) expresses purpose/result (‘so that the plague [הַמַּגֵּפָה H4046] may be held back’); Swete LXX (B) renders it prematurely as a past indicative (καὶ συνεσχέθη ἡ θραῦσις, ‘and the plague was stayed’), anticipating v. 25. Extant in 4QSamᵃ (4Q51, 24:16–22)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2SA-24-P3",
+      "is_poetry": false,
+      "analytical": "And Araunah said to David, “Let my lord the king take and offer-up what [is] good in his eyes! Look: the oxen for the burnt-offering, and the threshing-sledges and [the] yokes [equipment] of the oxen for the wood.",
+      "literary": "Then Araunah said to David, “Let my lord the king take and offer up what seems good to him. Here are the oxen for the burnt offering, and the threshing sledges and the yokes of the oxen for the wood.",
+      "dynamic": "Araunah said to David, “Let my lord the king take and offer up whatever seems good to him. Look, here are the oxen for the burnt offering, and the threshing sledges and wooden yokes of the oxen for firewood.",
+      "exegetical_note": "KETIV/QERE PAIR: Ketiv בעינו (defective) / Qere בְּעֵינָיו (plene dual, ‘in his eyes’); primary tiers follow MT Qere (Swete LXX [B] ἐν ὀφθαλμοῖς αὐτοῦ, which also adds τῷ κυρίῳ ‘to the Lord’ after ‘offer up’). Jussive pair יִקַּח וְיַעַל (Qal of לָקַח + Hiphil of עָלָה) reflects generous ancient Near Eastern bargaining etiquette (again paralleling Ephron in Gen 23:11). Araunah offers both the cattle (הַבָּקָר H1241) for the burnt offering (עֹלָה locked H5930) and the heavy timber threshing sledges (הַמֹּרִגִּים H4173; Swete B οἱ τροχοί ‘the wheels’) and ox gear/yokes (כְּלֵי הַבָּקָר) as fuel. Direct speech continues into v. 23a. Concludes the extant 24:16–22 span of 4QSamᵃ (4Q51)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2SA-24-P3",
+      "is_poetry": false,
+      "analytical": "All [this], O king [or: Araunah the king], Araunah gives to the king.” And Araunah said to the king, “May YHWH your God accept you.”",
+      "literary": "All this, O king, Araunah gives to the king.” And Araunah said to the king, “May Yahweh your God accept you.”",
+      "dynamic": "All of this, Your Majesty, Araunah gives to the king.” And Araunah added to the king, “May Yahweh your God look favorably upon you.”",
+      "exegetical_note": "Fifteenth of 18 H3068 occurrences in ch. 24 (OAV ‘YHWH’, OLV/ODV ‘Yahweh’). FAMOUS SYNTACTIC CRUX ON הַכֹּל נָתַן אֲרַוְנָה הַמֶּלֶךְ לַמֶּלֶךְ: Three classic explanations exist for הַמֶּלֶךְ standing right after אֲרַוְנָה: (1) vocative ‘O king’ inside Araunah’s continued speech (with performative Qatal נָתַן, ‘hereby gives,’ adopted in OLV/ODV and marked with an alternate gloss in OAV); (2) an appositional royal title ‘Araunah the king,’ preserving memory of Araunah as the former Jebusite ruler of Jerusalem (cf. articular הָאֲרַוְנָה in v. 16); or (3) scribal dittography of the following לַמֶּלֶךְ, noting that Swete LXX (B) omits the first הַמֶּלֶךְ altogether (τὰ πάντα ἔδωκεν Ὀρνὰ τῷ βασιλεῖ, as do Syriac and Targum). Araunah’s closing blessing invokes the cultic acceptance verb רָצָה (יִרְצֶךָ H7521, ‘accept favorably,’ used of sacrifices in Lev 1:4; 22:27; Swete B εὐλογήσαι σε ‘bless you’). Not extant in 4QSamᵃ (4Q51)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "2SA-24-P3",
+      "is_poetry": false,
+      "analytical": "But the king said to Araunah, “No, rather buying I will-buy [it] from you at a price; and I will not offer-up to YHWH my God burnt-offerings without-cost.” So David bought the threshing-floor and the oxen for silver, fifty shekels.",
+      "literary": "But the king said to Araunah, “No, I will surely buy it from you at a price; I will not offer up to Yahweh my God burnt offerings without cost.” So David bought the threshing floor and the oxen for fifty shekels of silver.",
+      "dynamic": "But the king answered Araunah, “No, I insist on buying it from you at full price. I will not present burnt offerings to Yahweh my God at no cost to myself.” So David purchased the threshing floor and the oxen for fifty shekels of silver.",
+      "exegetical_note": "WLC paragraph start; sixteenth of 18 H3068 occurrences in ch. 24 (OAV ‘YHWH’, OLV/ODV ‘Yahweh’). Emphatic Qal infinitive absolute + Yiqtol קָנוֹ אֶקְנֶה (קָנָה H7069, ‘I will surely buy’) pairs with adverb חִנָּם (H2600, ‘gratuitously, without cost, for nothing’; Swete LXX [B] δωρεάν) and locked עֹלָה (H5930, ‘burnt offering’) to establish the enduring principle of costly, wholehearted worship—and to secure uncontested legal title to the future Temple mount (compare Abraham’s refusal of Ephron’s free gift in Gen 23:13). PRICE COMPARISON WITH 1 CHR 21:25: MT and Swete LXX (B) (σίκλων πεντήκοντα) record fifty shekels of silver (בְּכֶסֶף שְׁקָלִים חֲמִשִּׁים) specifically for the threshing floor and oxen, whereas 1 Chr 21:25 records six hundred shekels of gold by weight for ‘the site’ (הַמָּקוֹם)—commonly harmonized as an initial purchase of the threshing floor and animals versus the broader Temple complex grounds, or recognized as an independent textual figure."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "2SA-24-P3",
+      "is_poetry": false,
+      "analytical": "And David built there an altar to YHWH, and offered-up burnt-offerings and peace-offerings. And YHWH let-himself-be-entreated for the land, and the plague was-restrained from upon Israel.",
+      "literary": "And David built there an altar to Yahweh and offered up burnt offerings and peace offerings. So Yahweh heeded the entreaty for the land, and the plague was held back from Israel.",
+      "dynamic": "There David built an altar to Yahweh and offered burnt offerings and fellowship offerings. Then Yahweh answered prayer on behalf of the land, and the plague upon Israel came to an end.",
+      "exegetical_note": "Seventeenth and eighteenth (final) H3068 occurrences in ch. 24 (2×: OAV ‘YHWH’, OLV/ODV ‘Yahweh’), closing the Book of 2 Samuel. Combines locked cultic terms בָּנָה (H1129, ‘build’), מִזְבֵּחַ (H4196, ‘altar’), עֹלָה (H5930, ‘burnt offering’), and שֶׁלֶם (H8002, OAV ‘peace-offerings’, OLV ‘peace offerings’, ODV ‘fellowship offerings’). Niphal tolerative Wayyiqtol וַיֵּעָתֵר יְהוָה לָאָרֶץ (עָתַר H6279, ‘let himself be entreated / heeded the entreaty for the land’) forms a deliberate verbal inclusio with 2 Sam 21:14 (וַיֵּעָתֵר אֱלֹהִים לָאָרֶץ), sealing the four-chapter appendix (2 Sam 21–24) in mercy and consecrated worship. ANCIENT WITNESSES: Parallel 1 Chr 21:26 adds that Yahweh answered David with fire from heaven upon the altar of burnt offering, whereas Swete LXX (B) inserts an editorial bridge toward 1 Kings after ‘peace offerings’: ‘and Solomon afterward enlarged the altar, because it was small at first’ (καὶ προσέθηκεν Σαλωμὼν ἐπὶ τὸ θυσιαστήριον ἐπ᾽ ἐσχάτῳ, ὅτι μικρὸν ἦν ἐν πρώτοις)."
+    }
+  ]
+}

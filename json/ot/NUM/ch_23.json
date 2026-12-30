@@ -1,0 +1,299 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 23,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-23-P1",
+      "title": "Balaam’s First Oracle at Bamoth-baal",
+      "start_verse": 1,
+      "end_verse": 12
+    },
+    {
+      "id": "NUM-23-P2",
+      "title": "Balaam’s Second Oracle from Mount Pisgah",
+      "start_verse": 13,
+      "end_verse": 26
+    },
+    {
+      "id": "NUM-23-P3",
+      "title": "Balak Leads Balaam to the Summit of Peor",
+      "start_verse": 27,
+      "end_verse": 30
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-23-P1",
+      "is_poetry": false,
+      "analytical": "And Balaam said to Balak, “Build for me in this [place] seven altars, and prepare for me in this [place] seven bulls and seven rams.”",
+      "literary": "Balaam instructed Balak, “Build seven altars for me here, and ready seven bulls and seven rams on this spot.”",
+      "dynamic": "Balaam said to Balak, “Build seven altars for me right here, and prepare seven bulls and seven rams for me.”",
+      "exegetical_note": "WLC opens the sole Masoretic paragraph start of Numbers 23 (v. 1), continuing immediately from the ascent to Bamoth-baal in 22:41. CHAPTER AUDIT: Numbers 23 contains 30 verses (11 poetic at vv. 7–10, 18–24; 19 prose), 389 WLC tokens, strictly 8× H3068 (יְהוָה at vv. 3, 5, 8, 12, 16, 17, 21, 26), 0× H3069/H3050/H136, 3× H430 (אֱלֹהִים at vv. 4, 21, 27), 4× H410 (אֵל at vv. 8, 19, 22, 23), 1 Masoretic Ketiv/Qere pair (v. 13), 1 pausal 2ms Sp2fs mis-tag (v. 3), and 100% 1:1 Swete LXX verse alignment (30/30). VERIFIED JUDAEAN DESERT / QUMRAN DSS BOUNDS FOR NUMBERS 23: 4QNumᵇ (4Q27, DJD XII, Herodian, pre-Samaritan) is strictly extant ONLY at 23:1–4, 13–15, 21–22, and 27–30; 4QLev-Numᵃ (4Q23) and all other Qumran/Judaean Desert biblical scrolls are completely lacunose throughout Numbers 23. TWO OSHB OVERRIDES: (1) בָּלָק (H1111) prints etymological gloss ‘devastator’ instead of proper name ‘Balak’; (2) אֵילִים (אַיִל H352, ‘rams’; Swete LXX κριούς) prints homograph gloss ‘leader; chief.’ Repeating בָזֶה (‘in this [place],’ H2088; LXX ἐνταῦθα) and the sacred sevenfold number—seven altars (locked מִזְבֵּחַ H4196; LXX βωμούς, distinguishing pagan/high-place altars from Israel’s θυσιαστήριον), seven young bulls (פָּר H6499; LXX μόσχους), and seven rams—reflects ancient Near Eastern ritual preparation aimed at inducing a favorable divine omen (cf. Job 42:8; 1 Chr 15:26). Extant in 4QNumᵇ (4Q27, 23:1–4)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-23-P1",
+      "is_poetry": false,
+      "analytical": "And Balak did just as Balaam had spoken; and Balak and Balaam offered-up a bull and a ram on [each] altar.",
+      "literary": "Balak carried out what Balaam had spoken, and together Balak and Balaam offered up a bull and a ram on each altar.",
+      "dynamic": "Balak did just as Balaam instructed, and together Balak and Balaam offered a bull and a ram on each altar.",
+      "exegetical_note": "Singular Hiphil wayyiqtol וַיַּעַל (‘and he offered up,’ עָלָה H5927, cognate with עֹלָה ‘burnt offering’ in v. 3) governs the compound subject בָּלָק וּבִלְעָם (‘Balak and Balaam,’ standard Hebrew agreement with the first subject; Swete LXX drops the repeated names, reading simply καὶ ἀνήνεγκεν μόσχον καὶ κριὸν ἐπὶ τὸν βωμόν). Singular definite בַּמִּזְבֵּחַ (‘on the altar’) functions distributively (‘on each altar,’ i.e., one bull and one ram per altar across all seven altars). Override ‘leader; chief’ on וָאַיִל (H352, ‘and a ram’) and ‘devastator’ on בָּלָק (H1111). Extant in 4QNumᵇ (4Q27, 23:1–4)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-23-P1",
+      "is_poetry": false,
+      "analytical": "And Balaam said to Balak, “Station-yourself beside your burnt-offering, and let me go; perhaps YHWH will happen to meet me, and [the] word of whatever he shows me I will tell to you.” And he went [to] a bare-height.",
+      "literary": "Balaam told Balak, “Keep watch beside your burnt offering while I step aside; perhaps Yahweh will meet me, and whatever he discloses to me I will report to you.” Then he walked to a bare hilltop.",
+      "dynamic": "Then Balaam told Balak, “Stay here beside your burnt offering while I go off alone. Perhaps Yahweh will come to meet me, and whatever he reveals to me, I will report to you.” So Balaam went up to a barren hilltop.",
+      "exegetical_note": "First of 8× H3068 tokens in Numbers 23 (יְהוָה: YHWH in OAV / Yahweh in OLV and ODV; note Swete LXX renders ὁ θεός ‘God’). CRITICAL MORPHOLOGICAL MIS-TAG: Token 16 לָךְ (‘to you’) is tagged Sp2fs in OSHB, but it is a standard PAUSAL 2nd masculine singular form (Balaam addressing King Balak—never translate as feminine!). Override ‘forasmuch as’ on עַל (H5921, ‘beside’) and ‘devastator’ on לְבָלָק (H1111). Niphal yiqtol יִקָּרֵה paired with infinitive construct לִקְרָאתִי (קָרָה H7136 + קִרְאָה H7125, ‘will happen to meet me’) reflects Balaam’s uncertain divinatory expectation (אוּלַי ‘perhaps,’ H194), contrasting with Yahweh’s sovereign initiative in v. 4. Rare noun שֶׁפִי (H8205, ‘bare height / barren hilltop,’ adverbial accusative of direction, BDB H8205; cf. Isa 41:18; Jer 3:2) denotes an exposed ridge suited for solitary observation. MAJOR SWETE LXX PLUS: Swete LXX expands the close substantially—καὶ παρέστη Βαλὰκ ἐπὶ τῆς θυσίας αὐτοῦ· καὶ Βαλαὰμ ἐπορεύθη ἐπερωτῆσαι τὸν θεόν, καὶ ἐπορεύθη εὐθεῖαν (‘and Balak stood beside his sacrifice, and Balaam went to inquire of God, and he went straight on,’ rendering שֶׁפִי as εὐθεῖαν ‘straightway’). Extant in 4QNumᵇ (4Q27, 23:1–4)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-23-P1",
+      "is_poetry": false,
+      "analytical": "And God met with Balaam, and he [Balaam] said to him, “The seven altars I have arranged, and I have offered-up a bull and a ram on [each] altar.”",
+      "literary": "When God met Balaam, Balaam said to him, “I have set the seven altars in order and offered a bull and a ram on each altar.”",
+      "dynamic": "There God met Balaam, and Balaam said to him, “I have prepared the seven altars and offered a bull and a ram on each altar.”",
+      "exegetical_note": "First of 3× H430 tokens (אֱלֹהִים, ‘God’; vv. 4, 21, 27), overriding OSHB ‘rulers; judges; divine ones.’ Apocopated Niphal wayyiqtol וַיִּקָּר (קָרָה H7136, ‘met with’; Swete LXX ἐφάνη ‘appeared to’) echoes Balaam’s tentative יִקָּרֵה in v. 3: God confronts him unbidden. Although MT leaves the subject of וַיֹּאמֶר אֵלָיו (‘and he said to him’) unstated, the fronted emphatic boast אֶת־שִׁבְעַת הַמִּזְבְּחֹת עָרַכְתִּי (‘the seven altars I have set in order,’ עָרַךְ H6186) identifies Balaam as speaker (made explicit in Swete LXX καὶ εἶπεν πρὸς αὐτὸν Βαλαάμ)—notice how Balaam takes personal credit for Balak’s lavish sacrifices (cf. v. 2) in a futile attempt to obligate God. Override ‘leader; chief’ on וָאַיִל (H352). Final verse of the opening extant block of 4QNumᵇ (4Q27, 23:1–4); 4Q27 is completely lacunose across vv. 5–12."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-23-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH put a word in [the] mouth of Balaam and said, “Return to Balak, and thus you shall speak.”",
+      "literary": "Yahweh placed a word in Balaam’s mouth and directed him, “Go back to Balak and speak these words.”",
+      "dynamic": "Then Yahweh placed a message in Balaam’s mouth and told him, “Go back to Balak, and speak this exact message.”",
+      "exegetical_note": "Second of 8× H3068 tokens in Numbers 23 (יְהוָה: YHWH in OAV / Yahweh in OLV and ODV; Swete LXX again writes ὁ θεός ‘God’). Ignoring Balaam’s sacrificial boast (v. 4) completely, Yahweh asserts absolute prophetic control: וַיָּשֶׂם יְהוָה דָּבָר בְּפִי בִלְעָם (‘and YHWH put a word in Balaam’s mouth,’ שׂוּם H7760 + locked דָּבָר H1697 + פֶּה H6310; Swete LXX ἐνέβαλεν ‘cast/put into,’ recalling Exod 4:15 and Deut 18:18). Override ‘devastator’ on בָּלָק (H1111). All biblical Qumran/Judaean Desert scrolls are lacunose at vv. 5–12."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-23-P1",
+      "is_poetry": false,
+      "analytical": "And he returned to him, and behold, [he was] standing beside his burnt-offering, he and all [the] officials [princes] of Moab.",
+      "literary": "So Balaam returned and found Balak standing beside his burnt offering, accompanied by all the officials of Moab.",
+      "dynamic": "So Balaam returned to Balak and found him still standing beside his burnt offering, along with all the officials of Moab.",
+      "exegetical_note": "Presentative particle וְהִנֵּה with Niphal participle נִצָּב (נָצַב H5324, ‘standing / stationed’) captures the dramatic tableau as Balaam descends to find Balak and the entire Moabite royal court (כָּל־שָׂרֵי מוֹאָב, שַׂר H8269) waiting expectantly beside the smoking burnt offering (locked עֹלָה H5930; Swete LXX plural τῶν ὁλοκαυτωμάτων ‘burnt offerings’). Override ‘forasmuch as’ on עַל (H5921). SWETE LXX PLUS: Swete LXX appends καὶ ἐγενήθη πνεῦμα θεοῦ ἐπ᾽ αὐτῷ (‘and the Spirit of God came upon him’) at the close of v. 6, harmonizing Balaam’s first oracle with 24:2; primary tiers follow MT."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-23-P1",
+      "is_poetry": true,
+      "analytical": "And he lifted-up his oracle [discourse] and said:\n“From Aram Balak led [brought] me,\n[the] king of Moab, from [the] mountains of [the] east:\n‘Come, curse for me Jacob,\nand come, denounce Israel!’",
+      "literary": "Then Balaam raised his oracle and spoke:\n“From Aram Balak led me here,\nMoab’s king from the eastern ridges:\n‘Come, lay a curse on Jacob for me;\ncome, denounce Israel!’",
+      "dynamic": "Then Balaam uttered his oracle:\n“Balak brought me all the way from Aram,\nthe king of Moab summoned me from the eastern mountains:\n‘Come, curse Jacob for me!\nCome, denounce Israel!’",
+      "exegetical_note": "POETIC ORACLE #1 BEGINS (23:7–10, 4 poetic verses; 5-line split matching prose rubric + two parallel bicola). First of 7× occurrences of the distinctive Balaam formula וַיִּשָּׂא מְשָׁלוֹ וַיֹּאמַר (‘and he took up his oracle/discourse and said,’ מָשָׁל H4912, Swete LXX τὴν παραβολὴν αὐτοῦ; recurring at 23:18; 24:3, 15, 20, 21, 23—accounting for 7 of 8 Torah instances of מָשָׁל!). Archaic poetic prefix conjugation יַנְחֵנִי (Hiphil of נָחָה H5148, ‘led/brought me’) functions as a narrative preterite (LXX aorist μετεπέμψατό με ‘sent for me’), naming Balaam’s homeland אֲרָם (‘Aram,’ H758; LXX Μεσοποταμίας) and הַרְרֵי־קֶדֶם (‘the mountains of the east,’ archaic poetic plural construct of הָרָר H2042 + קֶדֶם H6924). Notice the tightly balanced imperative bicolon with paragogic he (לְכָה אָרָה־לִּי … וּלְכָה זֹעֲמָה), pairing locked אָרַר (H779, ‘curse’) with זָעַם (H2194, ‘denounce / express indignation against’) across the classic poetic parallel pair יַעֲקֹב // יִשְׂרָאֵל (‘Jacob // Israel,’ anchoring all four major Balaam oracles). Override ‘devastator’ on בָלָק (H1111)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-23-P1",
+      "is_poetry": true,
+      "analytical": "How shall I curse [whom] God [El] has not cursed?\nAnd how shall I denounce [whom] YHWH has not denounced?",
+      "literary": "How shall I curse those God has not cursed?\nHow denounce those Yahweh has not denounced?",
+      "dynamic": "How can I curse those whom God has not cursed?\nHow can I denounce those whom Yahweh has not denounced?",
+      "exegetical_note": "Second verse of Oracle #1 (2 balanced cola), containing the 3rd of 8× H3068 tokens (יְהוָה: YHWH in OAV / Yahweh in OLV and ODV) in synonymous parallelism with the 1st of 4× poetic H410 tokens (אֵל ‘God [El],’ vv. 8, 19, 22, 23). CRITICAL OSHB HOMOGRAPH OVERRIDE: Token 2 Qal yiqtol אֶקֹּב derives from נָקַב II (H5344, ‘curse / execrate,’ synonymous with Qal Qatal + 3ms suffix קַבֹּה from קָבַב H6895 immediately following), strictly overriding the automated OSHB gloss ‘pierce; bore; prick off’! Interrogative מָה (‘what? / how?’ H4100) introduces an asyndetic relative clause (literally ‘how can I curse—God has not cursed him?’), shattering Balak’s pagan assumption that ritual technique can coerce the divine will. TEXTUAL NOTE: Swete LXX reverses the divine names, rendering Κύριος in colon 1 and ὁ θεός in colon 2 (τί ἀράσωμαι ὃν μὴ καταρᾶται Κύριος; ἢ τί καταράσωμαι ὃν μὴ καταρᾶται ὁ θεός;), while MT builds purposefully from general אֵל to Israel’s covenant name יְהוָה."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-23-P1",
+      "is_poetry": true,
+      "analytical": "For from [the] top of [the] crags [rocks] I see him,\nand from [the] hills I behold him;\nbehold, a people dwelling in-isolation [alone],\nand among the nations it does not reckon-itself!",
+      "literary": "From the crown of the crags I see them,\nfrom the ridges I look down on them:\na people who dwell apart,\nreckoned not among the nations!",
+      "dynamic": "From the rocky peaks I see them,\nfrom the high hills I watch them:\nhere is a people who live apart,\nnot counting themselves among the nations.",
+      "exegetical_note": "Third verse of Oracle #1 (4 cola forming two balanced bicola). TWO OSHB OVERRIDES: (1) מֵרֹאשׁ (רֹאשׁ H7218, ‘from the top/summit’) prints erroneous proper-name gloss ‘Rôsh’; (2) עָם (H5971, ‘people’) prints ‘kinsman.’ Poetic verb אֲשׁוּרֶנּוּ (שׁוּר H7789, ‘I behold/gaze upon him,’ recurring at 24:17) parallels אֶרְאֶנּוּ (רָאָה H7200, ‘I see him’), shifting from Balaam’s vantage point atop Moab’s cliffs (צֻרִים H6697 // גְּבָעוֹת H1389) to a theological verdict on Israel’s covenantal election: הֶן־עָם לְבָדָד יִשְׁכֹּן (‘a people dwelling alone/apart,’ בָּדָד H910 + locked שָׁכַן H7931; cf. Deut 33:28) and Hithpael יִתְחַשָּׁב (locked חָשַׁב H2803, ‘reckon/count itself’ among locked גּוֹיִם H1471 ‘the nations’; Swete LXX passive οὐ συλλογισθήσεται ‘shall not be reckoned’). Israel’s uniqueness is not political insignificance but holy separation unto Yahweh (Exod 19:5–6)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-23-P1",
+      "is_poetry": true,
+      "analytical": "Who has counted [the] dust of Jacob,\nor [the] number of [a] fourth-part of Israel?\nLet my soul [life] die [the] death of [the] upright,\nand let my end be like his!”",
+      "literary": "Who has tallied the dust of Jacob,\nor numbered a fourth of Israel?\nMay my soul die the death of the upright,\nmy final end be like theirs!”",
+      "dynamic": "Who can count the dust-like multitude of Jacob,\nor number even a quarter of Israel?\nMay I die the death of the upright,\nand may my final end be like theirs!”",
+      "exegetical_note": "Climax and close of Oracle #1 (4 cola). Locked glossary עֲפַר יַעֲקֹב (‘the dust of Jacob,’ עָפָר H6083; Swete LXX interprets as τὸ σπέρμα Ἰακώβ ‘the seed of Jacob’) directly echoes Yahweh’s patriarchal promise to Abraham and Jacob that their offspring would be innumerable as the dust of the earth (Gen 13:16; 28:14). LEXICAL CRUX (וּמִסְפָּר אֶת־רֹבַע יִשְׂרָאֵל): MT noun מִסְפָּר (‘number,’ H4557, standing in elliptical parallel to מִי מָנָה ‘who has counted?’—note SP/LXX read verb מִי סָפַר / τίς ἐξαριθμήσεται ‘who shall number?’) governs רֹבַע (H7255, traditionally ‘fourth part / quarter,’ evoking one of Israel’s four tribal camp divisions arrayed around the Tabernacle in Num 2; an Akkadian cognate turbuʾtu ‘dust cloud’ has also been proposed to sharpen parallelism with עָפָר; Swete LXX renders δήμους ‘clans/peoples’). In the closing couplet, Balaam utters a poignant jussive wish using locked נַפְשִׁי (H5315, ‘my soul/life’) and יְשָׁרִים (‘the upright,’ H3477, evoking Israel’s poetic covenant title יְשֻׁרוּן Jeshurun in Deut 32:15; 33:5, 26; LXX δικαίων ‘righteous’): אַחֲרִיתִי (‘my end / latter state / posterity,’ H319; LXX τὸ σπέρμα μου ‘my offspring’)—tragic irony given Balaam’s eventual violent death fighting against Israel (Num 31:8)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-23-P1",
+      "is_poetry": false,
+      "analytical": "And Balak said to Balaam, “What have you done to me? To curse my enemies I took you, and behold, blessing you have blessed [them]!”",
+      "literary": "Balak burst out to Balaam, “What have you done to me? I brought you here to curse my foes, yet instead you have richly blessed them!”",
+      "dynamic": "Balak protested to Balaam, “What have you done to me? I brought you here to curse my enemies, yet instead you have completely blessed them!”",
+      "exegetical_note": "Balak’s stunned rebuke juxtaposes his hired purpose לָקֹב אֹיְבַי (‘to curse my enemies,’ קָבַב H6895 + אֹיֵב H341) with the post-positioned infinitive absolute construction בֵּרַכְתָּ בָרֵךְ (locked בָּרַךְ H1288, literally ‘you have blessed, blessing!’—intensive Hebrew syntax emphasizing continual or utter blessing; Swete LXX εὐλόγηκας εὐλογίαν, echoed again in 24:10). Override ‘devastator’ on בָּלָק (H1111)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-23-P1",
+      "is_poetry": false,
+      "analytical": "And he answered and said, “Must I not keep [take care] to speak that which YHWH puts in my mouth?”",
+      "literary": "Balaam replied, “Must I not be careful to speak only what Yahweh places in my mouth?”",
+      "dynamic": "Balaam replied, “Must I not be careful to speak only what Yahweh puts in my mouth?”",
+      "exegetical_note": "Fourth of 8× H3068 tokens in Numbers 23 (יְהוָה: YHWH in OAV / Yahweh in OLV and ODV; Swete LXX again writes ὁ θεός ‘God’ and supplies Βαλαὰμ πρὸς Βαλάκ). CRITICAL OSHB HOMOGRAPH OVERRIDE: Token 1 וַיַּעַן is עָנָה I (H6030a, ‘answered’), strictly overriding automated homograph gloss ‘dwell’ (H6030d)! Emphatic rhetorical הֲלֹא (‘must I not?’) fronts the relative object clause (resumed by accusative אֹתוֹ) before locked אֶשְׁמֹר (שָׁמַר H8104, ‘keep / take care’; LXX φυλάξω), echoing Balaam’s prior disclaimer in 22:38 and Yahweh’s command in 23:5."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-23-P2",
+      "is_poetry": false,
+      "analytical": "And Balak said to him, “Come, I pray, with me to another place from where you may see him—only his edge [outskirts] you will see, and all of him you will not see—and curse him for me from there.”",
+      "literary": "Balak urged him, “Come now with me to another vantage point where you can see them. You will catch sight of only the nearest edge, never the whole camp; curse them for me from there.”",
+      "dynamic": "Then Balak said to him, “Please come with me to another lookout where you can see them—you will see only the outer edge of their camp, not all of them—and curse them for me from there.”",
+      "exegetical_note": "MASORETIC KETIV / QERE LOCK (sole K/Q pair in Numbers 23): Token 4 exhibits consonantal Ketiv לך (unextended Qal imperative 2ms לֵךְ ‘go/come’) versus traditional Masoretic Qere לְכָה (Qal imperative 2ms + cohortative paragogic he, matching לְכָה־נָּא throughout Balak’s appeals in 22:6, 11, 17; 23:27); primary tiers follow the Masoretic Qere per Charter §5.2, confirmed by SP (לכה) and Swete LXX (Δεῦρο ἔτι μετ᾽ ἐμοῦ). Also note an OSHB tagging glitch on token 5 נָּא (‘please / now,’ properly H4994), mis-linked in raw data to lemma יָלַךְ (H3212). Superstitiously assuming that viewing Israel’s overwhelming numbers unnerved Balaam (v. 10), Balak moves him to see אֶפֶס קָצֵהוּ (‘only its outer edge,’ restrictive adverb אֶפֶס H657 + קָצֶה H7097; note Swete LXX awkwardly inserts a negative in ἐξ ὧν οὐκ ὄψῃ αὐτὸν ἐκεῖθεν ‘from which you shall not see him from there,’ then corrects with ἀλλ᾽ ἢ μέρος τι αὐτοῦ ὄψῃ ‘except a certain part of him’). Rare suffixed imperative וְקָבְנוֹ (קָבַב H6895 + energic nun + 3ms suffix) repeats Balak’s demand. VERIFIED DSS: 4QNumᵇ (4Q27) resumes its second extant block in ch. 23 right here (23:13–15)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-23-P2",
+      "is_poetry": false,
+      "analytical": "And he took him [to the] field of Zophim [Watchers], to [the] summit of Pisgah, and he built seven altars and offered-up a bull and a ram on [each] altar.",
+      "literary": "So he brought Balaam to the field of Zophim, at the summit of Pisgah, where he built seven altars and offered a bull and a ram on each altar.",
+      "dynamic": "So Balak brought him to the field of Zophim, on the summit of Mount Pisgah, where he built seven altars and offered a bull and a ram on each altar.",
+      "exegetical_note": "TWO OSHB OVERRIDES: (1) רֹאשׁ (H7218, ‘summit/top’) prints ‘Rôsh’; (2) וָאַיִל (H352, ‘and a ram’) prints ‘leader; chief.’ Toponym שְׂדֵה צֹפִים (‘field of Zophim / field of the Watchers,’ צָפָה H6822/H6839; Swete LXX translates as ἀγροῦ σκοπιάν ‘a lookout of the field’) sits on רֹאשׁ הַפִּסְגָּה (‘the summit of Pisgah,’ the northwestern Moabite ridge overlooking the Dead Sea and Jordan plain from which Moses himself will view Canaan in Deut 3:27; 34:1; Swete LXX translates הַפִּסְגָּה as Λελαξευμένου ‘the hewn rock’). Extant in 4QNumᵇ (4Q27, 23:13–15)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-23-P2",
+      "is_poetry": false,
+      "analytical": "And he said to Balak, “Station-yourself here beside your burnt-offering, while I myself meet [him] over-there.”",
+      "literary": "Balaam told Balak, “Remain here beside your burnt offering while I seek a meeting over there.”",
+      "dynamic": "Balaam said to Balak, “Stay here beside your burnt offering while I go over there to meet him.”",
+      "exegetical_note": "Deictic adverb כֹּה (H3541) appears twice with spatial contrast (‘here … over there’), contrasting Balak’s station beside the burnt offering (locked עֹלָה H5930; override ‘forasmuch as’ on עַל H5921 and ‘devastator’ on בָּלָק H1111) with Balaam’s solitary prophetic encounter (emphatic pronoun וְאָנֹכִי + Niphal yiqtol אִקָּרֶה from קָרָה H7136, literally ‘while I myself will be met / seek an encounter over there,’ without naming the divine party explicitly; Swete LXX paraphrases ἐγὼ δὲ πορεύσομαι ἐπερωτῆσαι τὸν θεόν ‘and I will go to inquire of God’). Final verse of 4QNumᵇ’s second extant block (4Q27, 23:13–15); 4Q27 is lacunose across vv. 16–20."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-23-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH met with Balaam and put a word in his mouth, and he said, “Return to Balak, and thus you shall speak.”",
+      "literary": "Yahweh met Balaam and placed a word in his mouth: “Go back to Balak and speak these words.”",
+      "dynamic": "Yahweh met Balaam, put a message in his mouth, and said, “Go back to Balak and deliver this message.”",
+      "exegetical_note": "Fifth of 8× H3068 tokens in Numbers 23 (יְהוָה: YHWH in OAV / Yahweh in OLV and ODV; Swete LXX again writes ὁ θεός ‘God’). Unlike v. 4, Balaam does not even venture to boast of his seven altars here—Yahweh immediately meets him (וַיִּקָּר, קָרָה H7136; LXX συνήντησεν) and places his sovereign word (locked דָּבָר H1697) directly in Balaam’s mouth, mirroring v. 5 word for word. Override ‘devastator’ on בָּלָק (H1111). All biblical Qumran scrolls are lacunose across vv. 16–20."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-23-P2",
+      "is_poetry": false,
+      "analytical": "And he came to him, and behold, he [was] standing beside his burnt-offering, and [the] officials [princes] of Moab [were] with him. And Balak said to him, “What has YHWH spoken?”",
+      "literary": "Returning to him, Balaam found Balak still waiting beside his burnt offering, with Moab’s officials around him. “What has Yahweh spoken?” Balak asked.",
+      "dynamic": "When Balaam came back, Balak was still standing beside his burnt offering with the officials of Moab. Balak asked him, “What did Yahweh say?”",
+      "exegetical_note": "Sixth of 8× H3068 tokens in Numbers 23 (יְהוָה: YHWH in OAV / Yahweh in OLV and ODV; Swete LXX Κύριος). Tellingly, the Moabite king himself now invokes Israel’s covenant God by name (מַה־דִּבֶּר יְהוָה, ‘What has Yahweh spoken?’), implicitly acknowledging who governs the oracle. Notice suffixed demonstrative particle וְהִנּוֹ (‘and behold, he [was],’ H2009 + 3ms, varying וְהִנֵּה … הוּא of v. 6). Override ‘forasmuch as’ on עַל (H5921) and ‘devastator’ on בָּלָק (H1111)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-23-P2",
+      "is_poetry": true,
+      "analytical": "And he lifted-up his oracle [discourse] and said:\n“Rise, Balak, and hear;\ngive-ear to me, son of Zippor!",
+      "literary": "Then Balaam raised his oracle and spoke:\n“Stand up, Balak, and listen;\ngive ear to me, son of Zippor!",
+      "dynamic": "Then Balaam uttered his oracle:\n“Rise up, Balak, and listen!\nPay close attention to me, son of Zippor!",
+      "exegetical_note": "POETIC ORACLE #2 BEGINS (23:18–24, 7 poetic verses; 3-line split matching prose rubric + opening summons bicolon). THREE OSHB OVERRIDES: (1) קוּם (H6965, ‘rise’) prints Athbash cipher ‘Leb Qamay’; (2) בָּלָק (H1111) prints ‘devastator’; (3) צִפֹּר (H6834) prints etymological gloss ‘bird; sparrow’ instead of proper name ‘Zippor.’ Archaic poetic features crowd this opening couplet: pausal imperative וּשֲׁמָע (locked שָׁמַע H8085, ‘and hear’); Hiphil imperative with paragogic he הַאֲזִינָה (אָזַן H238, ‘give ear’); rare poetic preposition עָדַי (‘unto/to me,’ עַד H5704 + 1cs, which Swete LXX misreads as noun עֵד ‘witness,’ rendering ἐνώτισαι μάρτυς ‘give ear, witness!’); and the archaic case-ending construct בְּנוֹ צִפֹּר (‘son of Zippor,’ matching בְּנוֹ בְעֹר in 24:3, 15 and חַיְתוֹ־אֶרֶץ in Gen 1:24)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-23-P2",
+      "is_poetry": true,
+      "analytical": "Not a man [is] God, that he should lie,\nnor a son of humankind, that he should change-his-mind [relent].\nHas he said, and will he not do [it]?\nOr has he spoken, and will he not fulfill it?",
+      "literary": "No man is God, to utter falsehood,\nnor son of humankind, to change his mind.\nDoes he speak and fail to act,\nor voice a word and fail to make it stand?",
+      "dynamic": "God is not a human being, that he would lie,\nnor a mortal, that he would change his mind.\nDoes he ever promise and fail to act?\nDoes he ever speak and fail to carry it out?",
+      "exegetical_note": "Second verse of Oracle #2 (4 cola forming two antithetic-rhetorical bicola) and one of the foundational theological axioms of the Old Testament (echoed nearly verbatim in 1 Sam 15:29 and Mal 3:6; cf. Titus 1:2; Heb 6:18). Contains the 2nd of 4× poetic H410 tokens (אֵל ‘God’) and overrides automated OSHB cipher ‘Leb Qamay’ on Hiphil yiqtol יְקִימֶנָּה (קוּם H6965, ‘establish / confirm / fulfill it’). Fronted negation לֹא אִישׁ אֵל (‘not a man is God’) paired with בֶן־אָדָם (‘son of humankind / mortal,’ locked אָדָם H120) rejects Balak’s pagan attempt to manipulate God across altars: God neither deceives (Piel כָּזַב H3576, ‘lie’) nor wavers fickly (Hithpael נָחַם H5162, ‘change his mind / relent’—contrast Swete LXX’s passive softening οὐχ ὡς ἄνθρωπος ὁ θεὸς διαρτηθῆναι, οὐδὲ ὡς υἱὸς ἀνθρώπου ἀπειληθῆναι ‘not like a man is God to be misled, nor like a son of man to be threatened’). Note that token 8 הַהוּא (OSHB-tagged with definite article HTd) is syntactically interrogative הֲ + pronoun הוּא (‘Has he said…?’; confirmed by Swete LXX οὐχὶ ποιήσει;)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-23-P2",
+      "is_poetry": true,
+      "analytical": "Behold, [a command] to bless I have received;\nand he has blessed, and I cannot turn it back!",
+      "literary": "Mark this: my charge is to bless;\nhe has blessed, and I cannot turn it back.",
+      "dynamic": "Look, I have received a command to bless;\nhe has already blessed them, and I cannot reverse it.",
+      "exegetical_note": "Third verse of Oracle #2 (6 Hebrew tokens; 2 balanced cola). Locked בָּרַךְ (H1288, ‘bless’) appears twice—first as Piel infinitive absolute בָרֵךְ functioning as nominalized object of לָקָחְתִּי (‘I have received [a charge] to bless’), then as 3ms Piel Qatal וּבֵרֵךְ (‘and he [God] has blessed’). TEXTUAL VARIANT: Primary tiers follow MT’s 3ms וּבֵרֵךְ (grounding the irrevocability of the blessing directly in God’s completed decree), whereas Samaritan Pentateuch (ואברך) and Swete LXX (εὐλογήσω, καὶ οὐ μὴ ἀποστρέψω ‘I will bless, and I will by no means turn it back’) read 1cs (‘I will bless’). Feminine suffix on Hiphil אֲשִׁיבֶנָּה (שׁוּב H7725, ‘turn it back / revoke it’) refers back to the implicit feminine noun בְּרָכָה (‘blessing’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-23-P2",
+      "is_poetry": true,
+      "analytical": "He has not beheld iniquity [misfortune] in Jacob,\nnor has he seen trouble [misery] in Israel;\nYHWH his God [is] with him,\nand [the] shout [acclamation] of a king [is] among him.",
+      "literary": "He looks on no misfortune in Jacob,\nhe sees no trouble in Israel;\nYahweh their God is with them,\nand the shout of a king echoes among them.",
+      "dynamic": "He sees no disaster in Jacob,\nand observes no calamity in Israel;\nYahweh their God is right there with them,\nand the royal battle shout echoes in their midst.",
+      "exegetical_note": "Fourth verse of Oracle #2 (4 cola), containing the 7th of 8× H3068 tokens (יְהוָה: YHWH in OAV / Yahweh in OLV and ODV) and 2nd of 3× H430 tokens (אֱלֹהָיו ‘his/their God,’ overriding OSHB ‘rulers; judges; divine ones’). DOUBLE LEXICAL NUANCE (אָוֶן // עָמָל): Both nouns carry a classic Hebrew semantic duality between moral evil (‘iniquity / wickedness,’ H205 + H5999) and experienced calamity (‘misfortune / trouble / misery,’ cf. Job 4:8; 5:6; Ps 10:7; 90:10). OLV and ODV foreground the protective sense (‘misfortune / trouble / disaster,’ aligned with Swete LXX οὐκ ἔσται μόχθος ἐν Ἰακώβ, οὐδὲ ὀφθήσεται πόνος ἐν Ἰσραήλ ‘there shall be no toil in Jacob, nor shall distress be seen in Israel’—no curse-induced ruin overhangs Israel), while OAV preserves the moral/experiential duality transparently (‘iniquity [misfortune] // trouble [misery]’). The closing colon וּתְרוּעַת מֶלֶךְ בּוֹ (‘and the shout/acclamation of a king is among him,’ תְּרוּעָה H8643, cultic trumpet blast and royal battle-acclamation, cf. Num 10:5–9; 1 Sam 4:5; Ps 47:1 [MT 2]; Swete LXX τὰ ἔνδοξα ἀρχόντων ‘the glories of rulers’) celebrates Yahweh’s enthroned kingship inside Israel’s camp while anticipating Israel’s coming earthly monarchy in 24:7 and 24:17. VERIFIED DSS: 4QNumᵇ (4Q27) resumes its third extant block in ch. 23 here (23:21–22)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-23-P2",
+      "is_poetry": true,
+      "analytical": "God [is] bringing-them-out from Egypt;\nlike [the] towering-horns [strength] of a wild-ox [belongs] to him.",
+      "literary": "God brings them forth from Egypt;\nthe towering horns of a wild ox are theirs.",
+      "dynamic": "God himself is bringing them out of Egypt;\nthey possess the towering strength of a wild ox.",
+      "exegetical_note": "Fifth verse of Oracle #2 (6 Hebrew tokens; 2 balanced cola; repeated almost verbatim with singular suffix מוֹצִיאוֹ at 24:8), containing the 3rd of 4× poetic H410 tokens (אֵל ‘God’). Hiphil participle מוֹצִיאָם (יָצָא H3318, ‘is bringing them out’) portrays the Exodus as an ongoing, unstoppable march from Egypt to Canaan (note the poetic shift from plural suffix -ām to collective singular לוֹ ‘for him [Israel]’). LEXICAL LOCK (כְּתוֹעֲפֹת רְאֵם): Rare feminine plural תּוֹעָפֹת (H8443, 4× OT: Num 23:22; 24:8; Job 22:25; Ps 95:4 ‘mountain peaks’) signifies ‘towering peaks / towering horns / eminence’ (BDB H8443), paired with רְאֵם (H7214, 9× OT: the formidable extinct Near Eastern aurochs, Bos primigenius, strictly locked as ‘wild ox’—NEVER ‘unicorn’!). Swete LXX renders ὡς δόξα μονοκέρωτος αὐτῷ (‘like the glory of a unicorn to him’), the Greek rendering that entered the Vulgate (unicornis) and older English Bibles. Final verse of 4QNumᵇ’s third extant block (4Q27, 23:21–22); 4Q27 is lacunose across vv. 23–26."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NUM-23-P2",
+      "is_poetry": true,
+      "analytical": "For [there is] no omen [enchantment] against [or: in] Jacob,\nand no divination against [or: in] Israel;\nat this time it shall be said of [to] Jacob\nand of [to] Israel, ‘What has God worked [done]!’",
+      "literary": "No omen holds sway against Jacob,\nno divination touches Israel;\nin due time it will be said of Jacob\nand of Israel, ‘What has God accomplished!’",
+      "dynamic": "No sorcery can prevail against Jacob,\nand no divination can harm Israel;\nnow people will exclaim of Jacob\nand of Israel, ‘Look at what God has done!’",
+      "exegetical_note": "Sixth verse of Oracle #2 (4 cola), containing the 4th and final poetic H410 token in Numbers 23 (אֵל ‘God’). Pairs the 1st of ONLY 2× OT occurrences of noun נַחַשׁ (H5173, ‘omen / enchantment / sorcery,’ both exclusive to Balaam: here and 24:1) with קֶסֶם (H7081, ‘divination,’ recalling 22:7). PREPOSITIONAL CRUX (בְּיַעֲקֹב // בְּיִשְׂרָאֵל): Preposition בְּ supports two rich readings—adversative ‘against’ (‘no enchantment/divination works against Israel,’ directly answering Balak’s plot; foregrounded in OLV/ODV) or locative ‘in’ (‘there is no occult divination practiced in Israel,’ echoed by Swete LXX ἐν Ἰακώβ … ἐν Ἰσραήλ, because God openly reveals his deeds instead of requiring pagan omens; both senses marked in OAV). Similarly, לְיַעֲקֹב וּלְיִשְׂרָאֵל can mean ‘concerning/of Jacob’ (spectators marveling at Israel’s deliverance) or ‘to Jacob’ (God declaring his deeds to Israel at the due time, כָּעֵת, LXX κατὰ καιρόν). The immortal exclamation מַה־פָּעַל אֵל (פָּעַל H6466, ‘What has God wrought!’—historically chosen as the first official telegraph message transmitted by Samuel Morse in 1844) celebrates Yahweh’s unassailable saving acts."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "NUM-23-P2",
+      "is_poetry": true,
+      "analytical": "Behold, a people like a lioness rises,\nand like a lion lifts-itself-up;\nit does not lie-down until it eats prey,\nand [the] blood of [the] slain it drinks.”",
+      "literary": "Look—a people rises like a lioness,\nlike a lion it rears itself high;\nit will not rest till it devours its prey\nand drinks the blood of the slain.”",
+      "dynamic": "Look, this people rises up like a lioness,\nrearing high like a fierce lion;\nit will not rest until it devours its prey\nand drinks the blood of the slain.”",
+      "exegetical_note": "Climax and close of Oracle #2 (4 cola). THREE OSHB OVERRIDES: (1) עָם (H5971, ‘people’) prints ‘kinsman’; (2) יָקוּם (קוּם H6965, ‘rises’) prints Athbash cipher ‘Leb Qamay’; (3) חֲלָלִים (חָלָל H2491a, ‘the slain / killed in battle’; Swete LXX τραυματιῶν ‘wounded/slain’) prints homograph gloss ‘profaned’ (H2491b)! The leonine pair לָבִיא (H3833, ‘lioness / fierce lion’; LXX σκύμνος ‘cub’) and אֲרִי (H738, ‘lion’; LXX λέων)—reversed in 24:9—deliberately echoes Jacob’s royal blessing on Judah (Gen 49:9), portraying Israel as an unstoppable predator roused to battle (Hithpael יִתְנַשָּׂא, נָשָׂא H5375, ‘lifts itself up’; LXX γαυριωθήσεται ‘exults proudly’). Notice the chilling poetic warning to Balak: Israel’s conquest (eating טֶרֶף ‘prey,’ H2964, and drinking blood of the slain—purely figurative lion-hunt imagery, never violating Lev 17:10–14) is irreversible."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "NUM-23-P2",
+      "is_poetry": false,
+      "analytical": "And Balak said to Balaam, “Neither cursing shall you curse him, nor blessing shall you bless him!”",
+      "literary": "Balak pleaded with Balaam, “Neither curse them nor bless them at all!”",
+      "dynamic": "Then Balak cried out to Balaam, “If you will not curse them, at least do not bless them either!”",
+      "exegetical_note": "Balak’s desperate damage-control plea employs doubled גַּם … לֹא (‘neither … nor’) combined with twin infinitive absolutes: קֹב לֹא תִקֳּבֶנּוּ (‘cursing you shall not curse him,’ pairing inf. abs. of קָבַב H6895 with yiqtol of נָקַב II H5344—overriding automated OSHB gloss ‘pierce; bore; prick off’!) and בָּרֵךְ לֹא תְבָרֲכֶנּוּ (‘blessing you shall not bless him,’ locked בָּרַךְ H1288; Swete LXX Οὔτε κατάραις καταράσῃ μοι αὐτόν, οὔτε εὐλογῶν μὴ εὐλογήσῃς αὐτόν). Override ‘devastator’ on בָּלָק (H1111)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "NUM-23-P2",
+      "is_poetry": false,
+      "analytical": "And Balaam answered and said to Balak, “Did I not speak to you, saying, ‘All that YHWH speaks, that I must do’?”",
+      "literary": "Balaam answered Balak, “Did I not tell you plainly, ‘Whatever Yahweh speaks, I must do’?”",
+      "dynamic": "Balaam replied to Balak, “Did I not already warn you, ‘I must do everything that Yahweh tells me’?”",
+      "exegetical_note": "Eighth and final H3068 token in Numbers 23 (יְהוָה: YHWH in OAV / Yahweh in OLV and ODV; Swete LXX again writes ὁ θεός ‘God’). CRITICAL OSHB HOMOGRAPH OVERRIDE: Token 1 וַיַּעַן is עָנָה I (H6030a, ‘answered’; Swete LXX ἀποκριθείς), overriding automated homograph gloss ‘dwell’ (H6030d)! Override ‘devastator’ on בָּלָק (H1111). Balaam repeats his self-exonerating refrain (cf. 22:18, 38; 23:12), intensifying לְדַבֵּר (‘speak’) in v. 12 to אֶעֱשֶׂה (‘I must do / perform,’ locked עָשָׂה H6213)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "NUM-23-P3",
+      "is_poetry": false,
+      "analytical": "And Balak said to Balaam, “Come, I pray, let me take you to another place; perhaps it will be right in [the] eyes of God, and you shall curse him for me from there.”",
+      "literary": "Balak urged Balaam, “Come now, let me bring you to one more spot. Perhaps God will be pleased to let you curse them for me from there.”",
+      "dynamic": "Then Balak said to Balaam, “Please come with me to one more place. Perhaps it will please God to let you curse them for me from there.”",
+      "exegetical_note": "Third and final H430 token in Numbers 23 (articular הָאֱלֹהִים ‘God’; overriding OSHB ‘rulers; judges; divine ones’). Also override ‘spring; partridge-spring’ on בְּעֵינֵי (עַיִן H5869, idiom יִישַׁר בְּעֵינֵי ‘be right/pleasing in the eyes of,’ יָשַׁר H3474; Swete LXX εἰ ἀρέσει τῷ θεῷ) and ‘devastator’ on בָּלָק (H1111). Unable to abandon his fixation, Balak tries a third sacred vantage point (repeating לְכָה־נָּא ‘come now’ with cohortative אֶקָּחֲךָ ‘let me take you’ and weqatal וְקַבֹּתוֹ ‘and you shall curse him,’ קָבַב H6895). VERIFIED DSS: 4QNumᵇ (4Q27) resumes its final extant block in ch. 23 here (23:27–30)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "NUM-23-P3",
+      "is_poetry": false,
+      "analytical": "And Balak took Balaam [to the] summit of Peor, which overlooks [the] face of the wasteland [Jeshimon].",
+      "literary": "So Balak took Balaam to the summit of Peor, which overlooks the wasteland.",
+      "dynamic": "So Balak led Balaam to the peak of Mount Peor, overlooking the barren wilderness.",
+      "exegetical_note": "THREE OSHB OVERRIDES: (1) רֹאשׁ (H7218, ‘summit/top’) prints ‘Rôsh’; (2) עַל (H5921, ‘over’) prints ‘forasmuch as’; (3) בָּלָק (H1111) prints ‘devastator.’ Toponym רֹאשׁ הַפְּעוֹר (‘the summit of Peor,’ H6465; Swete LXX κορυφὴν τοῦ Φογώρ) casts a dark canonical shadow: though Balaam cannot curse Israel from Peor, the very next chapter (Num 25:1–5; 31:16) reveals that Israel will succumb to Moabite idolatry and immorality at Baal of Peor through Balaam’s own counsel! Niphal participle הַנִּשְׁקָף (‘overlooking / leaning out over,’ שָׁקַף H8259) paired with הַיְשִׁימֹן (‘the wasteland / Jeshimon,’ H3452; LXX τὴν ἔρημον) mirrors the identical geographical formula of Pisgah in 21:20. Extant in 4QNumᵇ (4Q27, 23:27–30)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "NUM-23-P3",
+      "is_poetry": false,
+      "analytical": "And Balaam said to Balak, “Build for me in this [place] seven altars, and prepare for me in this [place] seven bulls and seven rams.”",
+      "literary": "Balaam instructed Balak, “Build seven altars for me here, and ready seven bulls and seven rams on this spot.”",
+      "dynamic": "Balaam said to Balak, “Build seven altars for me here, and prepare seven bulls and seven rams for me.”",
+      "exegetical_note": "Verbatim repetition of 23:1 (16 identical WLC tokens; Swete LXX replaces ἐνταῦθα of 23:1 with ὧδε ‘here’), completing the dramatic triad of sevenfold altar sites (Bamoth-baal, Pisgah, Peor—twenty-one altars, twenty-one bulls, and twenty-one rams in total!). Override ‘devastator’ on בָּלָק (H1111) and ‘leader; chief’ on אֵילִים (H352, ‘rams’). Extant in 4QNumᵇ (4Q27, 23:27–30)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "NUM-23-P3",
+      "is_poetry": false,
+      "analytical": "And Balak did just as Balaam had said, and he offered-up a bull and a ram on [each] altar.",
+      "literary": "Balak carried out what Balaam had said, offering up a bull and a ram on each altar.",
+      "dynamic": "So Balak did as Balaam instructed and offered a bull and a ram on each altar.",
+      "exegetical_note": "Closes Numbers 23 by echoing v. 2 with two subtle narrative variations: verb אָמַר (‘said’) replaces דִּבֶּר (‘spoke’), and Balak alone (no longer ‘Balak and Balaam,’ v. 2) offers the bull and ram on each altar (distributive singular בַּמִּזְבֵּחַ; Swete LXX καὶ ἀνήνεγκεν μόσχον καὶ κριὸν ἐπὶ τὸν βωμόν)—foreshadowing Balaam’s decisive abandonment of divinatory omens at the opening of 24:1. Override ‘devastator’ on בָּלָק (H1111) and ‘leader; chief’ on וָאַיִל (H352). Extant in 4QNumᵇ (4Q27, 23:27–30, continuing directly into 24:1–10)."
+    }
+  ]
+}

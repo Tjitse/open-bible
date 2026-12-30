@@ -1,0 +1,326 @@
+{
+  "book_code": "2CH",
+  "book_name": "2 Chronicles",
+  "chapter": 32,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2CH-32-P1",
+      "title": "Sennacherib’s Invasion and Hezekiah’s Defense Preparations",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "2CH-32-P2",
+      "title": "Sennacherib’s Taunts, Hezekiah’s Prayer, and Yahweh’s Deliverance",
+      "start_verse": 9,
+      "end_verse": 23
+    },
+    {
+      "id": "2CH-32-P3",
+      "title": "Hezekiah’s Illness, Pride, Wealth, Waterworks, and Death",
+      "start_verse": 24,
+      "end_verse": 33
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2CH-32-P1",
+      "is_poetry": false,
+      "analytical": "After these things and [this] faithfulness, Sennacherib king of Assyria came; and he entered into Judah and encamped against the fortified cities, and he said [intended] to break-into them for himself.",
+      "literary": "After these deeds and this faithfulness, Sennacherib king of Assyria came and invaded Judah and encamped against the fortified cities, intending to breach them for himself.",
+      "dynamic": "After all these faithful acts of Hezekiah, King Sennacherib of Assyria invaded Judah. He laid siege to its fortified cities, determined to breach their walls and conquer them.",
+      "exegetical_note": "Masoretic paragraph start (1st of 5 in ch. 32: vv. 1, 9, 20, 21, 24). Chapter 32 overview: 33 prose verses (549 Hebrew words), 9 occurrences of the Tetragrammaton (H3068: vv. 8, 11, 16, 17, 21, 22, 23, 24, 26), 15 occurrences of Elohim (H430: vv. 8, 11, 13, 14 [2×], 15, 16, 17 [3×], 19 [2×], 21, 29, 31), zero occurrences of H3069, H3050, or H136, 1 Masoretic Ketiv/Qere pair (v. 21), and full 33/33 alignment in Swete’s Septuagint. Parallels 2 Kgs 18:13 (cf. Isa 36:1) at the onset of Sennacherib’s 701 BCE western campaign, though Chronicles notably omits Hezekiah’s tribute payment from 2 Kgs 18:14–16. The opening hendiadys הַדְּבָרִים וְהָאֱמֶת הָאֵלֶּה (‘these deeds and faithfulness’, H1697 + H571) deliberately links this crisis to Hezekiah’s faithful temple reforms in 31:20–21 (וְהָאֱמֶת), framing the Assyrian invasion as a supreme test of trust. Idiomatic וַיֹּאמֶר לְבִקְעָם אֵלָיו (‘said/purposed to cleave them open to himself’, בָּקַע H1234) denotes breaching city walls in siege warfare (Swete εἶπεν προκαταλαβέσθαι αὐτάς, ‘thought to capture them’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2CH-32-P1",
+      "is_poetry": false,
+      "analytical": "And Hezekiah saw that Sennacherib had come and [that] his face [was set] for the war against Jerusalem.",
+      "literary": "When Hezekiah saw that Sennacherib had come and that his face was set to make war against Jerusalem,",
+      "dynamic": "When Hezekiah realized that Sennacherib had arrived and was determined to attack Jerusalem,",
+      "exegetical_note": "Verses 2–8 are unique to Chronicles, expanding the defensive preparations behind 2 Kgs 20:20 and Isa 22:8–11. The nominal clause וּפָנָיו לַמִּלְחָמָה (‘and his face [was] for the war’, פָּנִים H6440 + מִלְחָמָה H4421) is a vivid Hebrew idiom for resolute military intent (cf. 2 Kgs 12:18; Jer 42:15; Swete καὶ τὸ πρόσωπον αὐτοῦ τοῦ πολεμῆσαι)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2CH-32-P1",
+      "is_poetry": false,
+      "analytical": "And he took-counsel with his commanders and his mighty-warriors to stop-up the waters of the springs that [were] outside the city; and they helped him.",
+      "literary": "he took counsel with his commanders and his mighty warriors to stop up the waters of the springs that were outside the city, and they supported him.",
+      "dynamic": "he consulted with his military officers and elite warriors about blocking the springs outside the city, and they backed his plan.",
+      "exegetical_note": "Reciprocal Niphal וַיִּוָּעַץ (‘consulted together’, יָעַץ H3289) mirrors Hezekiah’s collaborative leadership in 30:2. Plural הָעֲיָנוֹת (עַיִן H5869, ‘springs’) refers to water sources outside the eastern walls—principally the Gihon spring (v. 30)—to deny drinking water to the besieging Assyrian army (סָתַם H5640, ‘stop up / conceal’). Swete’s Septuagint translates שָׂרָיו (‘his officials/commanders’, H8269) as τῶν πρεσβυτέρων αὐτοῦ (‘his elders’) and renders the closing verb singular (συνεπίσχυσεν)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2CH-32-P1",
+      "is_poetry": false,
+      "analytical": "And many people were gathered, and they stopped-up all the springs and the stream flowing in [the] midst of the land, saying, “Why should [the] kings of Assyria come and find abundant waters?”",
+      "literary": "So a great multitude of people assembled, and they stopped up all the springs and the stream that flowed through the land, saying, “Why should the kings of Assyria come and find abundant water?”",
+      "dynamic": "A large crowd gathered and blocked all the springs as well as the stream flowing through the countryside. They said, “Why should the kings of Assyria arrive here and find plenty of water?”",
+      "exegetical_note": "The collective singular עַם־רָב (‘many people’) governs plural Niphal וַיִּקָּבְצוּ (‘assembled’) and Qal וַיִּסְתְּמוּ (‘stopped up’); Swete’s Septuagint recasts both verbs as singular with Hezekiah as subject (συνήγαγεν ... ἐνέφραξεν). Noun הַנַּחַל הַשּׁוֹטֵף (‘the flowing wadi/stream’, נַחַל H5158 + שָׁטַף H7857) probably denotes the surface channel carrying Gihon’s overflow down the Kidron Valley prior to its underground diversion (v. 30). Notice MT reads בְּתוֹךְ־הָאָרֶץ (‘through the midst of the land’) and plural מַלְכֵי אַשּׁוּר (‘the kings of Assyria’, referring broadly to Assyrian imperial rulers or Sennacherib and his vassal commanders, cf. Isa 10:8), whereas Swete reads διὰ τῆς πόλεως (‘through the city’), singular βασιλεὺς Ἀσσοὺρ, and adds καὶ κατισχύσῃ (‘and grow strong’) at the close."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2CH-32-P1",
+      "is_poetry": false,
+      "analytical": "And he strengthened-himself and built all the broken-down wall, and he raised [it] up to the towers, and on the outside another wall; and he strengthened the Millo [in the] City of David, and he made weapons in abundance and shields.",
+      "literary": "He took courage, rebuilt every broken section of the wall, and raised it to the height of the towers, with a second wall outside it. He also reinforced the Millo in the City of David and fashioned a great store of weapons and shields.",
+      "dynamic": "Hezekiah worked with determination, repairing every breached section of the wall and building it up to the towers. He also constructed a second outer wall, reinforced the supporting terraces of the City of David, and produced a large stockpile of weapons and shields.",
+      "exegetical_note": "Hithpael וַיִּתְחַזַּק (‘strengthened himself / took courage’, חָזַק H2388), echoed immediately by Piel וַיְחַזֵּק (‘fortified/strengthened’) and imperative חִזְקוּ in v. 7, plays deliberately on Hezekiah’s own name (יְחִזְקִיָּהוּ, ‘Yahweh strengthens’). The clause וַיַּעַל עַל־הַמִּגְדָּלוֹת (Hiphil עָלָה H5927 + עַל + מִגְדָּל H4026) is syntactically compressed, meaning either ‘raised [the wall] up to the towers’ or, by slight transposition, ‘raised towers upon it’ (Swete condenses to καὶ πύργους, ‘and towers’). The phrase וְלַחוּצָה הַחוֹמָה אַחֶרֶת (‘and outside, another wall’; Swete προτείχισμα ἄλλο) exhibits Late Biblical Hebrew syntax in pairing an articular noun with an anarthrous adjective and corresponds to the defensive outer wall and broad fortification attested in Isa 22:9–11. הַמִּלּוֹא (‘the Millo’, H4407; Swete τὸ ἀνάλημμα) denotes the stepped stone-and-earth supporting terraces on the eastern slope of the City of David (cf. 1 Chr 11:8). Collective שֶׁלַח (H7973) refers to throwing-weapons or missiles such as javelins."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2CH-32-P1",
+      "is_poetry": false,
+      "analytical": "And he appointed commanders of wars over the people, and he gathered them to himself to [the] square of [the] gate of the city, and he spoke to their heart, saying,",
+      "literary": "He appointed combat commanders over the people, gathered them in the square at the city gate, and spoke reassurance to their hearts, saying,",
+      "dynamic": "He appointed military commanders over the people, gathered them in the open square at the city gate, and spoke these encouraging words to them:",
+      "exegetical_note": "Plural construct שָׂרֵי מִלְחָמוֹת (‘commanders of battles/wars’, שַׂר H8269 + מִלְחָמָה H4421) designates field officers over the citizen militia. The assembly place רְחוֹב שַׁעַר הָעִיר (‘the broad plaza of the city gate’, רְחֹב H7339; cf. 29:4) is rendered by Swete’s Septuagint as τῆς πύλης τῆς φάραγγος (‘the Valley Gate’), reflecting a Hebrew reading הַגַּיְא rather than MT הָעִיר. The idiom וַיְדַבֵּר עַל־לְבָבָם (‘spoke upon/to their heart’, לֵבָב H3824) means to speak tenderly, persuasively, and courageously (cf. 30:22; Isa 40:2)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2CH-32-P1",
+      "is_poetry": false,
+      "analytical": "“Be strong and be courageous! Do not fear and do not be dismayed from before [the] king of Assyria and from before all the multitude that [is] with him, for with us [there is one] greater than [what is] with him.",
+      "literary": "“Be strong and courageous! Do not fear or be crushed in spirit before the king of Assyria and the whole throng with him, for one greater stands with us than with him.",
+      "dynamic": "“Stay strong and take courage! Do not panic or lose heart over the king of Assyria and the massive army he has brought—the one on our side is far greater than everything on his.",
+      "exegetical_note": "Hezekiah’s exhortation (vv. 7–8a) intentionally echoes Moses’ commissioning of Joshua and David’s charge to Solomon (Deut 31:6–7; Josh 1:9; 1 Chr 22:13; 28:20) alongside Jahaziel’s holy-war oracle in 2 Chr 20:15, 17: twin imperatives חִזְקוּ וְאִמְצוּ (‘be strong and courageous’, H2388 + H553) paired with twin negated jussives אַל־תִּירְאוּ וְאַל־תֵּחַתּוּ (‘do not fear and do not be shattered/dismayed’, H3372 + H2865). The closing comparative clause כִּי־עִמָּנוּ רַב מֵעִמּוֹ uses singular adjective רַב (‘great/much’, H7227; cf. 2 Kgs 6:16; Swete plural πλείονες, ‘more’), preparing for the explicit contrast in v. 8."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2CH-32-P1",
+      "is_poetry": false,
+      "analytical": "With him [is an] arm of flesh, but with us [is] YHWH our God to help us and to fight our battles.” And the people leaned upon [the] words of Hezekiah king of Judah.",
+      "literary": "With him is an arm of flesh, yet Yahweh our God is with us to aid us and to fight our battles.” So the people rested their trust on the words of Hezekiah king of Judah.",
+      "dynamic": "Only human strength backs him, but Yahweh our God stands with us to help us and fight our battles.” The people relied firmly on the words of King Hezekiah of Judah.",
+      "exegetical_note": "Concludes Hezekiah’s address. Construct זְרוֹעַ בָּשָׂר (‘an arm of flesh’, H2220 + H1320; Swete plural βραχίονες σάρκινοι) symbolizes frail mortal force as opposed to divine power (cf. Isa 31:3; Jer 17:5). By contrast, עִמָּנוּ יְהוָה אֱלֹהֵינוּ (‘with us is Yahweh our God’) evokes both Israel’s holy-war confession (Deut 20:4) and Isaiah’s Immanuel sign (‘God with us’, Isa 7:14; 8:10). Niphal וַיִּסָּמְכוּ (סָמַךְ H5564, ‘leaned/relied upon’; Swete κατεθάρσησεν, ‘gained boldness’) depicts the people resting their full weight on Hezekiah’s faith-filled words (cf. Isa 26:3)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2CH-32-P2",
+      "is_poetry": false,
+      "analytical": "After this, Sennacherib king of Assyria sent his servants to Jerusalem—while he [was] against Lachish, and all his dominion [forces] with him—to Hezekiah king of Judah and to all Judah who [were] in Jerusalem, saying,",
+      "literary": "After this, while Sennacherib king of Assyria lay before Lachish with all his royal forces, he sent his servants to Jerusalem to Hezekiah king of Judah and to all Judah who were in Jerusalem, saying,",
+      "dynamic": "After this, while King Sennacherib of Assyria and his entire imperial force were besieging Lachish, he sent his officers to Jerusalem with this message for King Hezekiah and all the people of Judah in Jerusalem:",
+      "exegetical_note": "Masoretic paragraph start (2nd of 5 in ch. 32). Parallels 2 Kgs 18:17 (Isa 36:2), condensing the three high Assyrian envoys (Tartan, Rab-saris, and Rabshakeh) into עֲבָדָיו (‘his servants/officers’, H5650). The circumstantial clause וְהוּא עַל־לָכִישׁ וְכָל־מֶמְשַׁלְתּוֹ עִמּוֹ places Sennacherib at the major Judean fortress of Lachish (לָכִישׁ H3923), whose brutal siege in 701 BCE is famously depicted on the stone reliefs from Sennacherib’s Southwest Palace at Nineveh. Abstract מֶמְשָׁלָה (‘dominion/rule’, H4475) here bears concrete military force (‘his imperial army’, matching Swete πᾶσα ἡ στρατεία). Preposition עַל (‘against/to’) is used in Late Biblical Hebrew interchange with אֶל."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2CH-32-P2",
+      "is_poetry": false,
+      "analytical": "“Thus says Sennacherib king of Assyria: Upon what [are] you trusting, while dwelling in siege in Jerusalem?",
+      "literary": "“Thus says Sennacherib king of Assyria: Upon what are you relying as you sit out the siege in Jerusalem?",
+      "dynamic": "“This is what King Sennacherib of Assyria says: What gives you such confidence that you remain locked inside Jerusalem under siege?",
+      "exegetical_note": "Opens Sennacherib’s propaganda speech (vv. 10–15; cf. 2 Kgs 18:19–35). The Assyrian monarch opens with the royal messenger formula כֹּה אָמַר (‘Thus says...’), mimicking prophetic authority. The paired participles בֹּטְחִים וְיֹשְׁבִים בְּמָצוֹר (‘trusting and sitting/remaining in siege’, בָּטַח H982 + מָצוֹר H4692; Swete ἐν τῇ περιοχῇ) mock Judah’s stubborn refusal to capitulate."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2CH-32-P2",
+      "is_poetry": false,
+      "analytical": "Is not Hezekiah misleading you, to give you over to die by famine and by thirst, saying, ‘YHWH our God will deliver us from [the] palm of [the] king of Assyria’?",
+      "literary": "Is Hezekiah not misleading you, giving you over to die of famine and thirst, when he declares, ‘Yahweh our God will deliver us from the grasp of the king of Assyria’?",
+      "dynamic": "Is Hezekiah not misleading you and condemning you to die of hunger and thirst by claiming, ‘Yahweh our God will rescue us from the grip of the king of Assyria’?",
+      "exegetical_note": "Hiphil participle מַסִּית (‘inciting/misleading’, סוּת H5496; Swete ἀπατᾷ, ‘deceives’) parallels 2 Kgs 18:32. Sennacherib’s threat of death by famine and thirst (בְּרָעָב וּבְצָמָא, H7458 + H6772) ironically highlights the psychological stakes of siege warfare even after Hezekiah’s waterworks (vv. 3–4, 30). Noun כַּף (‘palm/grasp’, H3709) varies the repeated יָד (‘hand’) of vv. 13–15, 17, and 22."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2CH-32-P2",
+      "is_poetry": false,
+      "analytical": "Is it not this Hezekiah [who] removed his high-places and his altars, and said to Judah and to Jerusalem, saying, ‘Before one altar you shall bow-down, and upon it you shall burn-offerings’?",
+      "literary": "Is this not the very Hezekiah who removed his high places and his altars, ordering Judah and Jerusalem, ‘You will bow down before one altar, and upon it you will burn offerings’?",
+      "dynamic": "Was it not this very Hezekiah who tore down his high places and altars, telling Judah and Jerusalem, ‘You must worship before a single altar and burn offerings on it alone’?",
+      "exegetical_note": "Parallels 2 Kgs 18:22 (Isa 36:7). Sennacherib exploits Hezekiah’s Deuteronomic cult centralization (31:1; cf. Deut 12:5–14), misconstruing the demolition of local shrines (בָּמוֹת H1116) and altars as an affront that diminished Yahweh’s worship. Hiphil תַּקְטִירוּ (קָטַר H6999, ‘turn into sacrificial smoke / burn offerings’) refers broadly to altar sacrifices and incense. Swete’s Septuagint omits the opening interrogative הֲלֹא, reverses the pair to τὰ θυσιατήρια αὐτοῦ καὶ τὰ ὑψηλὰ αὐτοῦ (‘his altars and his high places’), and renders ‘before this altar’ (τοῦ θυσιαστηρίου τούτου)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2CH-32-P2",
+      "is_poetry": false,
+      "analytical": "Do you not know what I and my fathers have done to all [the] peoples of the lands? Were [the] gods of [the] nations of the lands at-all able to deliver their land from my hand?",
+      "literary": "Are you unaware of what I and my fathers have done to all the peoples of the lands? Were the gods of the nations of those lands in any way able to deliver their land from my hand?",
+      "dynamic": "Do you not know what I and my predecessors have done to all the peoples of other lands? Were any of the gods of those nations able to rescue their lands from my power?",
+      "exegetical_note": "Parallels 2 Kgs 18:33–35 and 19:11–13. The emphatic infinitive absolute construction הֲיָכוֹל יָכְלוּ (‘being able, were they able?’; יָכֹל H3201; mirrored literally by Swete μὴ δυνάμενοι ἠδύναντο) intensifies Sennacherib’s scornful denial. ‘My fathers’ (אֲבוֹתַי) refers to the preceding Neo-Assyrian conquerors (Tiglath-pileser III, Shalmaneser V, and Sennacherib’s father Sargon II). Swete reads τὸν λαὸν αὐτῶν (‘their people’) in place of MT אֶת־אַרְצָם (‘their land’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2CH-32-P2",
+      "is_poetry": false,
+      "analytical": "Who among all [the] gods of these nations that my fathers devoted-to-destruction [was there] who was able to deliver his people from my hand, that your God should be able to deliver you from my hand?",
+      "literary": "Which of all the gods of those nations—nations my fathers consigned to utter destruction—could deliver his people from my hand, that your God could deliver you from my hand?",
+      "dynamic": "Which of all the gods of those nations that my predecessors completely destroyed was ever able to rescue his people from my grasp? How then could your God possibly rescue you from my power?",
+      "exegetical_note": "Hiphil הֶחֱרִימוּ (‘devoted to destruction / utterly annihilated’, חָרַם H2763; cf. 2 Kgs 19:11) co-opts Israel’s own sacred-war vocabulary for Assyrian imperial devastation. Conjunction כִּי introduces a scornful consequential clause (‘that your God should be able...’). Note that here (as in v. 17) אֱלֹהֵיכֶם takes singular יוּכַל, contrasting with the plural verb in v. 15."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2CH-32-P2",
+      "is_poetry": false,
+      "analytical": "And now, let not Hezekiah deceive you, and let him not mislead you like this, and do not believe him; for no god of any nation or kingdom is able to deliver his people from my hand or from [the] hand of my fathers—how much less shall your God deliver you from my hand!”",
+      "literary": "Therefore, do not let Hezekiah deceive you or lead you astray like this, and put no trust in him; for no god of any nation or kingdom can deliver his people from my hand or from the hand of my fathers—how much less will your God deliver you from my hand!”",
+      "dynamic": "So do not let Hezekiah deceive you or trick you like this! Do not believe a word he says. No god of any nation or kingdom has ever been able to rescue his people from me or from my predecessors—how much less will your God rescue you from my hand!”",
+      "exegetical_note": "Concludes Sennacherib’s speech with three negated jussives (אַל־יַשִּׁיא ‘let him not deceive’, נָשָׁא H5377; אַל־יַסִּית ‘let him not mislead’, סוּת H5496; אַל־תַּאֲמִינוּ ‘do not believe/trust’, אָמַן H539). Notice the rare singular noun אֱלוֹהַ (H433, ‘god’) used generically for any national deity. The climax אַף כִּי אֱלֹהֵיכֶם לֹא־יַצִּילוּ features the genuine adverbial particle אַף (H637, ‘indeed / also’, distinct from the homograph noun אַף H639 ‘anger’) paired with כִּי after a negative premise to yield a sharp a fortiori inference: ‘how much less!’ (cf. 6:18; Job 9:14). Remarkably, MT pairs אֱלֹהֵיכֶם (‘your God’) with plural Hiphil לֹא־יַצִּילוּ (‘will not deliver’), subtly capturing the pagan king’s polytheistic perspective on Israel’s deity (Swete smooths to singular ὁ θεὸς ὑμῶν οὐ μὴ σώσει)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2CH-32-P2",
+      "is_poetry": false,
+      "analytical": "And still more his servants spoke against YHWH God and against Hezekiah his servant.",
+      "literary": "And his servants spoke even more against Yahweh God and against his servant Hezekiah.",
+      "dynamic": "Sennacherib’s officers continued to speak even more contemptuously against Yahweh God and against his servant Hezekiah.",
+      "exegetical_note": "A terse narrative summary pairing עֲבָדָיו (‘his [Sennacherib’s] servants’) in stark theological antithesis against יְהוָה הָאֱלֹהִים (‘Yahweh God’, H3068 + articular H430) and יְחִזְקִיָּהוּ עַבְדּוֹ (‘Hezekiah his [Yahweh’s] servant’). The title ‘his servant’ aligns Hezekiah with Moses and David (cf. 1:3; 6:15–16)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2CH-32-P2",
+      "is_poetry": false,
+      "analytical": "And letters he wrote to taunt YHWH, [the] God of Israel, and to speak against him, saying, “Like [the] gods of [the] nations of the lands who did not deliver their people from my hand, so [the] God of Hezekiah will not deliver his people from my hand.”",
+      "literary": "He also wrote letters to taunt Yahweh, the God of Israel, and to speak against him, saying, “Just as the gods of the nations of the lands have not delivered their people from my hand, so the God of Hezekiah will not deliver his people from my hand.”",
+      "dynamic": "Sennacherib also wrote letters mocking Yahweh, the God of Israel, and defying him with these words: “Just as the gods of the other nations could not rescue their peoples from my grasp, neither will the God of Hezekiah rescue his people from my hand.”",
+      "exegetical_note": "Parallels 2 Kgs 19:14 (Isa 37:14), where Hezekiah spreads Sennacherib’s written ultimatum before Yahweh in the temple. Plural סְפָרִים (‘letters/documents’, H5612; Swete singular βιβλίον) is fronted for emphasis. Piel infinitive לְחָרֵף (חָרַף H2778, ‘to reproach/taunt/insult’) echoes the exact charge of blasphemy in 2 Kgs 19:4, 16, 22–23. Notice the grammatical contrast inside the quoted letter: plural הִצִּילוּ for the foreign gods versus singular יַצִּיל for אֱלֹהֵי יְחִזְקִיָּהוּ (‘the God of Hezekiah’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2CH-32-P2",
+      "is_poetry": false,
+      "analytical": "And they called-out with [a] loud voice in Judean to [the] people of Jerusalem who [were] upon the wall, to frighten them and to terrify them, in order that they might capture the city.",
+      "literary": "They called out loudly in the tongue of Judah to the people of Jerusalem standing on the wall, aiming to frighten and dismay them so that they might seize the city.",
+      "dynamic": "The Assyrian officers shouted loudly in Hebrew to the people of Jerusalem stationed on the wall, trying to frighten and demoralize them so they could capture the city.",
+      "exegetical_note": "Parallels 2 Kgs 18:26–28. Adverbial gentilic יְהוּדִית (‘in Judean’, H3066; Swete Ἰουδαιστὶ) denotes the Hebrew dialect of Judah—deliberately chosen over diplomatic Aramaic to wage psychological warfare directly against the defenders on the walls (cf. Neh 13:24). Paired Piel infinitives לְיָרְאָם (‘to frighten them’, יָרֵא H3372) and וּלְבַהֲלָם (‘to terrify/dismay them’, בָּהַל H926) express strategic terror; Swete’s Septuagint curiously corrupts or misreads them as τοῦ βοηθῆσαι αὐτοῖς καὶ κατασπάσαι (‘to help them and pull down’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2CH-32-P2",
+      "is_poetry": false,
+      "analytical": "And they spoke against [the] God of Jerusalem as against [the] gods of [the] peoples of the earth—[the] work of [the] hands of humankind.",
+      "literary": "And they spoke of the God of Jerusalem as they spoke of the gods of the peoples of the earth, which are the work of human hands.",
+      "dynamic": "They spoke about the God of Jerusalem just as they spoke about the gods of the other nations of the earth—mere idols made by human hands.",
+      "exegetical_note": "Preposition אֶל here carries the force of עַל (‘concerning/against’, directly parallel to כְּעַל ‘as concerning’). The polemical apposition מַעֲשֵׂה יְדֵי הָאָדָם (‘the work of human hands’, H4639 + H3027 + H120) summarizes the core theology of Hezekiah’s temple prayer in 2 Kgs 19:18 (Isa 37:19; cf. Deut 4:28; Ps 115:4; 135:15): Sennacherib’s fatal blunder was equating the living Creator with manufactured idols."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2CH-32-P2",
+      "is_poetry": false,
+      "analytical": "And Hezekiah the king and Isaiah son of Amoz the prophet prayed concerning this, and they cried-out [to] the heavens.",
+      "literary": "Then Hezekiah the king and Isaiah the prophet, the son of Amoz, prayed because of this and cried out to heaven.",
+      "dynamic": "Because of this, King Hezekiah and the prophet Isaiah son of Amoz prayed and cried out to heaven for help.",
+      "exegetical_note": "Masoretic paragraph start (3rd of 5 in ch. 32). Chronicles condenses the entire prophetic exchange and prayer of 2 Kgs 19:1–34 (Isa 37:1–35) into a single joint intercession by king and prophet (יְשַׁעְיָהוּ בֶן־אָמוֹץ הַנָּבִיא, previously cited as Uzziah’s royal historian in 26:22 and again in 32:32). Singular Hithpael וַיִּתְפַּלֵּל (‘prayed’, פָּלַל H6419) agrees with the first subject, shifting to plural וַיִּזְעֲקוּ (‘cried out’, זָעַק H2199; Swete singular ἐβόησεν) with directional accusative הַשָּׁמָיִם (‘to heaven’, a reverent metonymy for God’s dwelling, cf. 6:21; 20:9)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2CH-32-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH sent [an] angel, and he wiped-out every mighty-warrior of valor and ruler and commander in [the] camp of [the] king of Assyria. So he returned with shame of face to his land; and he entered [the] house of his god, and [some] of those coming-forth from his inward-parts struck him down there with the sword.",
+      "literary": "Then Yahweh sent an angel who wiped out every valiant warrior, leader, and commander in the camp of the king of Assyria. He retreated to his own land disgraced; and when he entered the house of his god, some born of his own body struck him down there with the sword.",
+      "dynamic": "Then Yahweh sent an angel who wiped out every fighting warrior, officer, and commander in the camp of the king of Assyria. So Sennacherib withdrew to his own land in utter disgrace. And when he entered the temple of his god, some of his own sons cut him down there with the sword.",
+      "exegetical_note": "Masoretic paragraph start (4th of 5 in ch. 32). Parallels 2 Kgs 19:35–37 (Isa 37:36–38), omitting the specific count of 185,000 dead and emphasizing instead the annihilation (Hiphil וַיַּכְחֵד, כָּחַד H3582) of Assyria’s military leadership (גִּבּוֹר חַיִל וְנָגִיד וְשָׂר). Idiom בְּבֹשֶׁת פָּנִים (‘with shame of face’, H1322 + H6440) depicts public humiliation (cf. Ps 44:16; Dan 9:7). Masoretic Ketiv/Qere on the phrase ‘some of his own offspring’: the Ketiv writes ומיציאו (defective/anomalous spelling ending in vav), whereas the Qere reads וּמִיצִיאֵי (masculine plural construct of the hapax noun יָצִיא H3329 with partitive מִן, ‘and some of those who came forth from [his inward parts/body]’, מֵעֶה H4578; Swete τῶν ἐξελθόντων ἐκ κοιλίας αὐτοῦ). The translation follows the Qere. Chronicles telescopes Sennacherib’s 701 BCE retreat directly into his assassination at Nineveh in 681 BCE—carried out by his sons Adrammelech and Sharezer in the temple of Nisroch (2 Kgs 19:37)—to underscore poetic justice: his own god’s temple could not save him."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2CH-32-P2",
+      "is_poetry": false,
+      "analytical": "Thus YHWH saved Hezekiah and [the] inhabitants of Jerusalem from [the] hand of Sennacherib king of Assyria and from [the] hand of all, and he guided them on-every-side.",
+      "literary": "So Yahweh saved Hezekiah and the inhabitants of Jerusalem from the hand of Sennacherib king of Assyria and from the hand of all their enemies, and he cared for them on every side.",
+      "dynamic": "So Yahweh rescued Hezekiah and the people of Jerusalem from King Sennacherib of Assyria and from all their other enemies, watching over them on every side.",
+      "exegetical_note": "Directly fulfills Hezekiah’s faith declaration (v. 8) and refutes Sennacherib’s repeated taunt ‘from my hand’ (vv. 13–15, 17). MT Piel וַיְנַהֲלֵם (נָהַל H5095, ‘guided/cared for/led gently like a shepherd’, cf. Ps 23:2; Isa 40:11) paired with מִסָּבִיב (‘on every side’) is notably rendered in Swete’s Septuagint as καὶ κατέπαυσεν αὐτοὺς κυκλόθεν (‘and gave them rest on every side’), reflecting a slightly different Hebrew Vorlage reading וַיָּנַח לָהֶם (from נוּחַ, a favorite Chronicler rest formula in 14:6; 15:15; 20:30). The translation follows MT וַיְנַהֲלֵם. A Masoretic paseq divider stands within this verse."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2CH-32-P2",
+      "is_poetry": false,
+      "analytical": "And many were bringing [an] offering to YHWH to Jerusalem, and precious-gifts to Hezekiah king of Judah; and he was exalted in [the] eyes of all the nations from after that.",
+      "literary": "Many brought tribute to Yahweh in Jerusalem and costly gifts to Hezekiah king of Judah, and from that time onward he stood exalted in the eyes of all the nations.",
+      "dynamic": "Many people brought offerings to Jerusalem for Yahweh and valuable gifts for King Hezekiah of Judah. From that time onward, he was highly honored by all the surrounding nations.",
+      "exegetical_note": "Participle מְבִיאִים conveys ongoing international tribute and pilgrimage after the Assyrian miracle, pairing cultic מִנְחָה (‘offering/gift/tribute’, H4503) for Yahweh with royal מִגְדָּנוֹת (‘choice/precious gifts’, H4030; cf. 21:3; Ezra 1:6) for Hezekiah. Assimilated Hithpael וַיִּנַּשֵּׂא (‘was lifted up / exalted’, נָשָׂא H5375; Swete ὑπερήρθη) marks the pinnacle of Hezekiah’s prestige—just before his test of pride in vv. 24–26 and 31."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "2CH-32-P3",
+      "is_poetry": false,
+      "analytical": "In those days Hezekiah fell-sick to [the point of] dying; and he prayed to YHWH, and he spoke to him and [a] wondrous-sign he gave to him.",
+      "literary": "In those days Hezekiah fell gravely ill, near to death. He prayed to Yahweh, who spoke to him and granted him a wondrous sign.",
+      "dynamic": "Around that time Hezekiah became deathly ill. He prayed to Yahweh, who answered him and gave him a miraculous sign.",
+      "exegetical_note": "Masoretic paragraph start (5th of 5 in ch. 32). Condenses the full narrative of 2 Kgs 20:1–11 (Isa 38:1–22) into a single verse. Idiom וַיֹּאמֶר לוֹ (‘and he spoke to him’) signifies Yahweh’s gracious verbal response (Swete καὶ ἐπήκουσεν αὐτῷ, ‘and he listened to him’). Noun מוֹפֵת (‘wonder/portent/sign’, H4159; Swete σημεῖον) alludes to the shadow retreating ten steps on the stairway of Ahaz (2 Kgs 20:8–11), which directly motivates the Babylonian embassy in v. 31."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "2CH-32-P3",
+      "is_poetry": false,
+      "analytical": "But not according-to [the] benefit upon him did Hezekiah make-return, for his heart became-lofty; and wrath came upon him and upon Judah and Jerusalem.",
+      "literary": "Yet Hezekiah did not respond as befitted the kindness shown to him, for his heart grew haughty; so wrath came upon him and upon Judah and Jerusalem.",
+      "dynamic": "Yet Hezekiah did not respond with gratitude for the favor shown to him, because his heart became proud. As a result, divine wrath fell upon him and upon Judah and Jerusalem.",
+      "exegetical_note": "Unique Chronicler theological interpretation of Hezekiah’s lapse (connected in Kings to his boastful display of treasures to the Babylonian envoys, 2 Kgs 20:12–18; cf. v. 31). Noun גְּמוּל (‘benefit/dealing/recompense’, H1576) with Hiphil הֵשִׁיב (‘return/repay’, cf. Ps 116:12) highlights ingratitude. The diagnosis כִּי גָבַהּ לִבּוֹ (‘for his heart grew lofty/proud’, גָּבַהּ H1361) verbally echoes Uzziah’s downfall in 26:16, while קֶצֶף (‘wrath’, H7110; Swete ὀργὴ) is Chronicles’ characteristic noun for covenant judgment (19:2, 10; 24:18; 29:8)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "2CH-32-P3",
+      "is_poetry": false,
+      "analytical": "Then Hezekiah humbled-himself for [the] loftiness of his heart—he and [the] inhabitants of Jerusalem—so [the] wrath of YHWH did not come upon them in [the] days of Hezekiah.",
+      "literary": "Then Hezekiah humbled himself over the arrogance of his heart, along with the inhabitants of Jerusalem, so Yahweh’s wrath did not fall upon them in the days of Hezekiah.",
+      "dynamic": "Then Hezekiah humbled himself over the pride of his heart, along with the people of Jerusalem, so Yahweh’s wrath did not strike them during Hezekiah’s lifetime.",
+      "exegetical_note": "Unlike Uzziah (26:16–21), Hezekiah responds to impending judgment with Chronicles’ defining verb of repentance: Niphal וַיִּכָּנַע (‘humbled himself’, כָּנַע H3665; echoing 7:14; 12:6–7, 12 and foreshadowing Manasseh’s dramatic humbling in 33:12, 19). Preposition בְּ in בְּגֹבַהּ לִבּוֹ is causal/referential (‘concerning/for the pride of his heart’; Swete ἀπὸ τοῦ ὕψους, ‘from the pride’). The deferral of judgment ‘in the days of Hezekiah’ aligns with 2 Kgs 20:19. Swete’s Septuagint reads ὀργὴ θεοῦ (‘wrath of God’) where MT has קֶצֶף יְהוָה (‘wrath of Yahweh’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "2CH-32-P3",
+      "is_poetry": false,
+      "analytical": "And Hezekiah had riches and honor very abundantly; and treasuries he made for himself for silver and for gold and for precious stone[s] and for spices and for shields and for all articles of desire,",
+      "literary": "Hezekiah possessed abundant riches and honor, and he built treasuries for silver and gold, for precious stones, spices, shields, and every kind of costly article,",
+      "dynamic": "Hezekiah possessed immense wealth and honor. He built treasuries to hold his silver, gold, precious gems, spices, shields, and all sorts of valuable articles.",
+      "exegetical_note": "The paired formula עֹשֶׁר וְכָבוֹד (‘riches and honor/glory’, H6239 + H3519) links Hezekiah to Chronicles’ premier faithful monarchs David, Solomon, and Jehoshaphat (1 Chr 29:12, 28; 2 Chr 1:11–12; 17:5; 18:1). The inventory of storehouses (אֹצָרוֹת H214) mirrors the treasures Hezekiah later displayed to the Babylonian envoys in 2 Kgs 20:13 (silver, gold, spices, armory items; Swete renders וּלְמָגִנִּים ‘for shields’ as ὁπλοθήκας, ‘armories’). Collective אֶבֶן יְקָרָה denotes precious stones, and כְּלֵי חֶמְדָּה (H3627 + H2532) denotes luxury vessels and costly objects."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "2CH-32-P3",
+      "is_poetry": false,
+      "analytical": "and storehouses for [the] yield of grain and new-wine and fresh-oil, and stalls for every kind of livestock, and flocks for the folds.",
+      "literary": "storehouses also for the yield of grain, new wine, and fresh oil, and stalls for all kinds of livestock, and flocks for the folds.",
+      "dynamic": "He also built storehouses for the harvests of grain, new wine, and olive oil, stalls for every kind of livestock, and flocks to fill his sheepfolds.",
+      "exegetical_note": "Noun מִסְכְּנוֹת (‘storehouses/supply-depots’, H4543; rendered πόλεις ‘cities’ in Swete by assimilation to ‘store-cities’ in 8:4; 17:12) housed the Deuteronomic covenant triad of agricultural abundance: דָּגָן וְתִירוֹשׁ וְיִצְהָר (‘grain, new wine, and fresh oil’, Deut 7:13; 11:14; 2 Chr 31:5). Distributive repetition לְכָל־בְּהֵמָה וּבְהֵמָה means ‘for every kind of livestock.’ The closing phrase וַעֲדָרִים לָאֲוֵרוֹת (‘and flocks for the folds/stalls’, עֵדֶר H5739 + hapax variant אֲוֵרָה H220, a metathesis of אֻרְוָה H723 ‘stall’ earlier in the verse) shifts smoothly toward Hezekiah’s livestock acquisitions in v. 29; Swete inverts the nouns to read καὶ μάνδρας εἰς τὰ ποίμνια (‘and folds for the flocks’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "2CH-32-P3",
+      "is_poetry": false,
+      "analytical": "And cities he made for himself, and possessions of flocks and herds in abundance; for God had given to him very abundant wealth.",
+      "literary": "He also established towns for himself and acquired vast flocks and herds, for God had granted him abundant possessions.",
+      "dynamic": "He built towns as well and acquired vast flocks of sheep and herds of cattle, for God had blessed him with immense wealth.",
+      "exegetical_note": "Verb עָשָׂה (‘made/provided’) with עָרִים (‘cities/towns’) refers to establishing royal estate towns or pastoral depots (Swete ἃς ᾠκοδόμησεν, ‘which he built’). The summary attributes Hezekiah’s prosperity directly to God (אֱלֹהִים H430; Swete Κύριος), using רְכוּשׁ (‘wealth/goods/possessions’, H7399; cf. 21:14; 31:3)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "2CH-32-P3",
+      "is_poetry": false,
+      "analytical": "And this-same Hezekiah stopped-up [the] upper outlet of [the] waters of Gihon, and he directed them straight downward westward to [the] City of David. And Hezekiah prospered in all his work.",
+      "literary": "It was this same Hezekiah who sealed the upper outlet of the waters of Gihon and guided them straight downward to the west side of the City of David; and Hezekiah prospered in all his undertakings.",
+      "dynamic": "It was also Hezekiah who sealed off the upper outlet of the Gihon spring and channeled its water straight down to the west side of the City of David. Indeed, Hezekiah succeeded in everything he undertook.",
+      "exegetical_note": "Summarizes Jerusalem’s celebrated late eighth-century hydraulic engineering feat (cf. 2 Kgs 20:20; Isa 22:11). Emphatic וְהוּא יְחִזְקִיָּהוּ highlights Hezekiah’s personal initiative in sealing (סָתַם H5640) the upper surface discharge (מוֹצָא H4161) of the Gihon spring (גִּיחוֹן H1521, Jerusalem’s perennial karst spring in the Kidron Valley; Swete accidentally writes Σειὼν, ‘Zion’) and channeling its waters (Piel וַיַּישְּׁרֵם, יָשַׁר H3474, ‘led straight’) downward to the western side of the City of David—the 533-meter rock-cut Siloam Tunnel feeding the Pool of Siloam inside the city’s fortifications, commemorated by the famous paleo-Hebrew Siloam Inscription discovered in 1880. Hiphil וַיַּצְלַח (צָלַח H6743, ‘prospered/succeeded’) seals Hezekiah’s public works with the Chronicler’s stamp of covenant blessing (cf. 31:21)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "2CH-32-P3",
+      "is_poetry": false,
+      "analytical": "And so in [the matter of the] envoys of [the] princes of Babylon, who were sent to him to inquire about the wondrous-sign that had happened in the land, God left him, to test him, to know all [that was] in his heart.",
+      "literary": "Yet when the envoys of the princes of Babylon were sent to him to inquire about the wondrous sign that had occurred in the land, God withdrew from him to test him and to know all that was in his heart.",
+      "dynamic": "However, when the envoys from the rulers of Babylon arrived to inquire about the miraculous sign that had taken place in the land, God withdrew from him to test him and find out everything that was in his heart.",
+      "exegetical_note": "Alludes briefly to the embassy of Merodach-baladan recorded in 2 Kgs 20:12–19 (Isa 39:1–8), explaining it theologically as a divine test. Construct בִּמְלִיצֵי (‘in [the matter of] the envoys/spokesmen’, Hiphil participle of לוּץ H3887, ‘interpreter/ambassador’, cf. Gen 42:23; Swete τοῖς πρεσβύταις) designates the Babylonian diplomats, while מוֹפֵת (‘wondrous sign’, H4159) refers back to the retreating sundial shadow of v. 24 (2 Kgs 20:8–11). Crucially, verb עֲזָבוֹ is עָזַב I (H5800, ‘left/forsook/withdrew from him’; Swete ἐγκατέλιπεν αὐτὸν Κύριος, substituting ‘Lord’ for MT הָאֱלֹהִים), NOT the homograph ‘repair’. The purpose clause לְנַסּוֹתוֹ לָדַעַת כָּל־בִּלְבָבוֹ (‘to test him, to know all that was in his heart’, נָסָה H5254) directly echoes Israel’s wilderness testing in Deut 8:2. A Masoretic paseq divider stands within this verse."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "2CH-32-P3",
+      "is_poetry": false,
+      "analytical": "Now [the] rest of [the] acts of Hezekiah and his deeds-of-steadfast-love, behold, they [are] written in [the] Vision of Isaiah son of Amoz the prophet, in [the] Book of [the] Kings of Judah and Israel.",
+      "literary": "As for the rest of the history of Hezekiah and his devout deeds, they are recorded in the Vision of Isaiah the prophet, son of Amoz, in the Book of the Kings of Judah and Israel.",
+      "dynamic": "The rest of the events of Hezekiah’s reign and all his faithful deeds are recorded in the Vision of the prophet Isaiah son of Amoz within the Book of the Kings of Judah and Israel.",
+      "exegetical_note": "Plural וַחֲסָדָיו is חֶסֶד I (H2617, ‘deeds of steadfast love / covenant loyalty / devout deeds’, matching Josiah in 35:26 and Neh 13:14; Swete τὸ ἔλεος αὐτοῦ)—never the rare homograph ‘reproach’. The source citation ‘the Vision of Isaiah son of Amoz the prophet’ (חָזוֹן H2377) echoes the superscription of Isa 1:1 and appears to recognize the Isaiah narratives (Isa 36–39) as embedded within the larger ‘Book of the Kings of Judah and Israel’ (Swete inserts καὶ to list them as two separate works)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "2CH-32-P3",
+      "is_poetry": false,
+      "analytical": "And Hezekiah lay-down with his fathers, and they buried him in [the] ascent of [the] tombs of [the] sons of David; and honor all Judah and [the] inhabitants of Jerusalem did to him at his death. And Manasseh his son reigned in his place.",
+      "literary": "So Hezekiah slept with his fathers, and they buried him on the ascent of the tombs of the sons of David; and all Judah and the inhabitants of Jerusalem paid him honor at his death. Then Manasseh his son reigned in his place.",
+      "dynamic": "Hezekiah rested with his ancestors, and they buried him in the place of highest honor among the tombs of David’s descendants. All Judah and the people of Jerusalem paid tribute to him at his death. Then his son Manasseh became king in his place.",
+      "exegetical_note": "Parallels 2 Kgs 20:21 while adding Hezekiah’s distinguished burial notice. Construct בְּמַעֲלֵה קִבְרֵי בְנֵי־דָוִיד (‘in the ascent/upper section of the tombs of the sons of David’, מַעֲלֶה H4608; Swete ἐν ἀναβάσει τάφων) denotes an elevated, honored section of the Davidic necropolis, reinforced by the unique national tribute וְכָבוֹד עָשׂוּ־לוֹ בְמוֹתוֹ (‘and they showed him honor at his death’, Swete doublet δόξαν καὶ τιμὴν). This grand finale sets up a dramatic contrast with the immediate apostasy of his twelve-year-old successor Manasseh in ch. 33."
+    }
+  ]
+}

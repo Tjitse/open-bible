@@ -1,0 +1,188 @@
+{
+  "book_code": "EZK",
+  "book_name": "Ezekiel",
+  "chapter": 25,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EZK-25-P1",
+      "title": "Oracle Against Ammon",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "EZK-25-P2",
+      "title": "Oracle Against Moab",
+      "start_verse": 8,
+      "end_verse": 11
+    },
+    {
+      "id": "EZK-25-P3",
+      "title": "Oracle Against Edom",
+      "start_verse": 12,
+      "end_verse": 14
+    },
+    {
+      "id": "EZK-25-P4",
+      "title": "Oracle Against Philistia",
+      "start_verse": 15,
+      "end_verse": 17
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EZK-25-P1",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to me, saying:",
+      "literary": "And the word of Yahweh came to me, saying:",
+      "dynamic": "Then the word of Yahweh came to me:",
+      "exegetical_note": "Opens Ezekiel’s Oracles Against the Nations (chs. 25–32), pivoting from the siege of Jerusalem (ch. 24) to the seven surrounding nations—beginning in ch. 25 with Judah’s four immediate neighbors arranged clockwise from northeast to southwest: Ammon, Moab, Edom, and Philistia. Standard prophetic reception formula וַיְהִי דְבַר־יְהוָה אֵלַי לֵאמֹר (H3068; Swete LXX Καὶ ἐγένετο λόγος Κυρίου πρὸς μὲ λέγων)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EZK-25-P1",
+      "is_poetry": false,
+      "analytical": "“Son of man, set your face toward [the] sons of Ammon and prophesy against them,",
+      "literary": "“Son of man, set your face toward the Ammonites and prophesy against them,",
+      "dynamic": "“Mortal, turn your face toward the people of Ammon and prophesy against them.",
+      "exegetical_note": "Uses Ezekiel’s signature commissioning formula בֶּן־אָדָם שִׂים פָּנֶיךָ אֶל־ (‘son of man, set your face toward’, H1121 + H120 + BDB שׂוּם I H7760a + H6440; cf. 6:2; 13:17; 21:2, 7) paired with Niphal imperative וְהִנָּבֵא (‘and prophesy’, נָבָא H5012, 37× EZK). בְּנֵי עַמּוֹן (‘sons of Ammon’, עַמּוֹן H5983, 106× OT / 7× EZK; Swete LXX τοὺς υἱοὺς Ἀμμών) is the regular Hebrew gentilic for the Ammonite kingdom east of the Jordan."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EZK-25-P1",
+      "is_poetry": false,
+      "analytical": "and say to [the] sons of Ammon, ‘Hear [the] word of Lord YHWH! Thus says Lord YHWH: Because of your saying, “Aha!” against my sanctuary when it was-profaned, and against [the] ground of Israel when it was-desolated, and against [the] house of Judah when they went into the exile,",
+      "literary": "and say to the Ammonites, ‘Hear the word of the Lord Yahweh! Thus says the Lord Yahweh: Because you cried, “Aha!” over my sanctuary when it stood profaned, over the land of Israel when it lay desolate, and over the house of Judah as they went off into exile,",
+      "dynamic": "Tell the Ammonites, ‘Listen to the word of Sovereign Yahweh! This is what Sovereign Yahweh says: Because you gloated and shouted, “Aha!” when my sanctuary was desecrated, when the land of Israel was laid waste, and when the people of Judah were marched off into exile,",
+      "exegetical_note": "Stacks compound אֲדֹנָי יְהוִה (H136 + H3069) twice (Swete LXX Κύριος) and indicts Ammon’s malicious schadenfreude using the taunting interjection הֶאָח (‘Aha!’, H1889, strictly 12× OT / 3× EZK: 25:3; 26:2; 36:2; Swete LXX renders verbally as ἐπεχάρητε ‘you rejoiced over’). Note the 2fs pronominal suffix on infinitive אָמְרֵךְ (addressing Ammon personified as a feminine land/city, continuing through v. 4 before switching to 2ms in vv. 6–7). Three covenant spheres are mocked: מִקְדָּשִׁי (‘my sanctuary’, H4720) with Niphal נִחָל (BDB חָלַל III H2490c ‘profane/defile’, distinct from חָלַל I ‘pierce’ and חָלַל II ‘play the pipe’); אַדְמַת יִשְׂרָאֵל (‘ground/soil of Israel’, H127) with Niphal נָשַׁמָּה (שָׁמֵם H8074); and בֵּית יְהוּדָה (‘house of Judah’) going בַּגּוֹלָה (‘into exile’, גּוֹלָה H1473, 43× OT / 11× EZK)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EZK-25-P1",
+      "is_poetry": false,
+      "analytical": "therefore look, I [am] giving you to [the] sons of [the] east for a possession, and they will set-up their encampments in you and place in you their dwellings; they themselves will eat your fruit, and they themselves will drink your milk.",
+      "literary": "therefore look, I am handing you over to the peoples of the east as a possession, and they will pitch their encampments among you and set up their dwellings in your midst; they themselves will eat your fruit, and they themselves will drink your milk.",
+      "dynamic": "therefore I am handing you over to the desert tribes of the east as their possession. They will pitch their camps in your territory and set up their tents among you; they are the ones who will eat your fruit and drink your milk.",
+      "exegetical_note": "Announces poetic reversal via בְּנֵי־קֶדֶם (‘sons/peoples of the east’, nomadic Arab tribes of the Syro-Arabian steppe; Swete LXX τοῖς υἱοῖς Κέδεμ) receiving Ammon לְמוֹרָשָׁה (‘for a possession’, מוֹרָשָׁה H4181, strictly 9× OT / 7× EZK—a favorite Ezekelian inheritance term). Features the sole Piel occurrence of יָשַׁב (H3427) in the OT (וְיִשְּׁבוּ ‘they will pitch/establish’), governing rare טִירוֹתֵיהֶם (‘their circular tent-encampments’, טִירָה H2918, strictly 7× OT / 2× EZK), paired with מִשְׁכְּנֵיהֶם (‘their dwellings/tents’, מִשְׁכָּן H4908). Emphatic doubled pronoun הֵמָּה (‘they themselves’) sharpens the dispossession; note Swete LXX reads τὴν πιότητά σου (‘your fatness’), vocalizing consonantal חלבך as חֶלְבֵּךְ (‘fat’) rather than MT חֲלָבֵךְ (‘your milk’, H2461)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EZK-25-P1",
+      "is_poetry": false,
+      "analytical": "And I will make [give] Rabbah into a pasture of camels, and [the] sons of Ammon into a resting-place of flock[s]; and you [pl.] will know that I [am] YHWH.",
+      "literary": "I will turn Rabbah into camel pasture and Ammon’s territory into a resting place for flocks; then you will know that I am Yahweh.",
+      "dynamic": "I will turn your capital Rabbah into a camel pasture and the land of Ammon into a grazing ground for flocks. Then you will know that I am Yahweh.",
+      "exegetical_note": "Turns Ammon’s proud royal capital רַבָּה (‘Rabbah’, H7237, 15× OT / 2× EZK—modern Amman; Swete LXX τὴν πόλιν τοῦ Ἀμμών ‘the city of Ammon’) into נְוֵה גְמַלִּים (‘a pasture/abode for camels’, BDB נָוֶה I H5116a ‘pasture/abode of flocks’, distinct from נָוֶה II ‘abiding’, + גָּמָל H1581, sole occurrence in Ezekiel) and the whole Ammonite territory into מִרְבַּץ־צֹאן (‘a resting-place for flocks’, מַרְבֵּץ H4769, strictly 2× OT: Ezek 25:5 and Zeph 2:15!). Closes the first Ammonite oracle with the recognition formula וִידַעְתֶּם כִּי־אֲנִי יְהוָה (H3068) and a Masoretic setumah."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EZK-25-P1",
+      "is_poetry": false,
+      "analytical": "For thus says Lord YHWH: Because of your clapping [of] hand and your stamping with foot, and you rejoiced with all your contempt in soul against [the] ground of Israel,",
+      "literary": "For thus says the Lord Yahweh: Because you clapped palm to palm and stamped your foot, exulting with deep scorn in your soul over the land of Israel,",
+      "dynamic": "For this is what Sovereign Yahweh says: Because you clapped in mockery and stamped your feet, gloating with sheer contempt in your heart over the ruin of Israel’s land,",
+      "exegetical_note": "Opens a second, sharper indictment of Ammon with compound אֲדֹנָי יְהוִה (H136 + H3069), shifting to 2ms suffixes. Pairs two vivid gestures of gloating triumph: rare מַחְאֲךָ יָד (‘your clapping of hand’, מָחָא H4222, strictly 3× OT: Isa 55:12; Ps 98:8; Ezek 25:6; Swete LXX ἐκρότησας τὴν χεῖρά σου) and וְרַקְעֲךָ בְּרָגֶל (‘and your stamping with foot’, רָקַע H7554, 11× OT / 2× EZK, echoing Ezekiel’s own grief-gesture in 6:11!). Introduces the uniquely Ezekelian noun שְׁאָט (‘contempt/malice/scorn’, H7589, strictly 3× OT—all three in Ezekiel: 25:6, 15; 36:5), intensified by בְּנֶפֶשׁ (‘in soul / with all your being’, H5315)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EZK-25-P1",
+      "is_poetry": false,
+      "analytical": "therefore look, I have stretched-out my hand against you, and I will give you for plunder to the nations, and I will cut you off from the peoples, and I will make you perish from the lands; I will destroy you, and you will know that I [am] YHWH.’”",
+      "literary": "therefore look, I have stretched out my hand against you. I will give you as spoil to the nations, sever you from the peoples, and make you vanish from the lands; I will destroy you, and you will know that I am Yahweh.’”",
+      "dynamic": "therefore I have stretched out my hand against you. I will hand you over to the nations as plunder, cut you off from among the peoples, and wipe you out from the countries of the earth. I will destroy you completely, and then you will know that I am Yahweh.’”",
+      "exegetical_note": "Contains ch. 25’s first Masoretic Ketiv/Qere pair: Ketiv לבג (H897, biblical hapax—either a scribal graphic confusion of ז and ג or an Aramaic/Persian loanword meaning ‘portion/food’, accompanied by WLC note n=1) vs. Qere לְבַז (‘for plunder/spoil’, בַּז H957, 25× OT / 12× EZK; Swete LXX εἰς διαρπαγήν; primary tiers follow Qere). Employs emphatic prophetic perfect הִנְנִי נָטִיתִי אֶת־יָדִי (‘look, I have stretched out my hand’, נָטָה H5186) followed by a hammering four-verb climax—וּנְתַתִּיךָ, וְהִכְרַתִּיךָ (כָּרַת H3772), וְהַאֲבַדְתִּיךָ (אָבַד H6), and asyndetic Hiphil אַשְׁמִידְךָ (‘I will destroy you’, שָׁמַד H8045; Swete LXX renders adverbially ἀπωλείᾳ). Closes with H3068 recognition formula and a Masoretic setumah."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EZK-25-P2",
+      "is_poetry": false,
+      "analytical": "“Thus says Lord YHWH: Because of Moab and Seir saying, ‘Look! Like all the nations [is the] house of Judah!’",
+      "literary": "“Thus says the Lord Yahweh: Because Moab and Seir say, ‘Look, the house of Judah is just like all the other nations!’",
+      "dynamic": "“This is what Sovereign Yahweh says: Because Moab and Seir have mocked, ‘Look, the people of Judah are no different from any other nation!’",
+      "exegetical_note": "Launches the oracle against Moab (מוֹאָב H4124, 181× OT / 3× EZK) with compound אֲדֹנָי יְהוִה (H136 + H3069). MT pairs מוֹאָב וְשֵׂעִיר (‘Moab and Seir’, שֵׂעִיר H8165a—the Edomite hill country to Moab’s south), whereas Swete LXX omits Seir and adds Israel: εἶπεν Μωάβ Ἰδοὺ οὐχ ὃν τρόπον πάντα τὰ ἔθνη οἶκος Ἰσραὴλ καὶ Ἰούδα; (‘Moab said, “Is not the house of Israel and Judah just like all the nations?”’). Moab’s crime is theological blasphemy: boasting that Judah’s fall proves Israel’s covenant election and Yahweh’s sovereignty are illusory."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EZK-25-P2",
+      "is_poetry": false,
+      "analytical": "therefore look, I [am] opening [the] flank [shoulder] of Moab from the cities—from his cities at his frontier—[the] glory of [the] land: Beth-jeshimoth, Baal-meon, and Kiriathaim,",
+      "literary": "therefore look, I am laying open the flank of Moab, stripping away the cities on its frontier, the glory of the land—Beth-jeshimoth, Baal-meon, and Kiriathaim—",
+      "dynamic": "therefore I am tearing open the exposed flank of Moab and stripping away its frontier cities—the pride of the land: Beth-jeshimoth, Baal-meon, and Kiriathaim.",
+      "exegetical_note": "Contains ch. 25’s second Masoretic Ketiv/Qere pair: Ketiv וקריתמה vs. Qere וְקִרְיָתָיְמָה (‘and Kiriathaim’, H7156, 7× OT / 1× EZK—a purely orthographic K/Q inserting the dual yod before directional/paragogic -āh; primary tiers follow Qere). Announces military breach of כֶּתֶף מוֹאָב (‘the shoulder/flank of Moab’, כָּתֵף H3802 + BDB פָּתַח I H6605a ‘open’, distinct from פָּתַח II ‘engrave’), stripping its prized western plateau border strongholds (צְבִי אֶרֶץ ‘glory/splendor of the land’, BDB צְבִי I H6643a ‘beauty/glory’, distinct from צְבִי II ‘gazelle’): בֵּית הַיְשִׁימֹת (‘Beth-jeshimoth’, H1020, strictly 4× OT: Num 33:49; Josh 12:3; 13:20; Ezek 25:9), בַּעַל מְעוֹן (‘Baal-meon’, H1186, strictly 3× OT: Num 32:38; 1 Chr 5:8; Ezek 25:9), and Kiriathaim. Note Swete LXX transliterates Beth-jeshimoth as οἶκον Θασιμούθ and misconstrues the next two names as ἐπαναγωγῆς πόλεως παραθαλασσίας (‘above the city by the sea’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EZK-25-P2",
+      "is_poetry": false,
+      "analytical": "to [the] sons of [the] east along-with [the] sons of Ammon, and I will give it for a possession, in-order-that [the] sons of Ammon will not be-remembered among the nations.",
+      "literary": "and I will hand it over to the peoples of the east, along with the Ammonites, as a possession, so that among the nations the Ammonites will be remembered no more.",
+      "dynamic": "I will hand Moab’s territory over to the tribes of the east, along with Ammon, as their possession, so that Ammon will be completely forgotten among the nations.",
+      "exegetical_note": "Links Moab’s fate directly to Ammon’s (v. 4): Moab’s breached flank is handed over לִבְנֵי־קֶדֶם עַל־בְּנֵי עַמּוֹן (‘to the peoples of the east in addition to / along with the Ammonites’) לְמוֹרָשָׁה (‘as a possession’, H4181). Note the feminine singular suffix on וּנְתַתִּיהָ (referring to Moab’s land/flank) and the 3fs Niphal verb תִזָּכֵר (זָכַר H2142) treating בְּנֵי־עַמּוֹן collectively as a feminine nation (Swete LXX omits בַּגּוֹיִם ‘among the nations’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EZK-25-P2",
+      "is_poetry": false,
+      "analytical": "And on Moab I will execute judgments, and they will know that I [am] YHWH.”",
+      "literary": "So I will execute judgments on Moab, and they will know that I am Yahweh.”",
+      "dynamic": "I will carry out decisive judgments against Moab, and then they will know that I am Yahweh.”",
+      "exegetical_note": "Seals the Moab oracle with Ezekiel’s classic Exodus-echoing judicial idiom עָשָׂה שְׁפָטִים (‘execute acts of judgment’, BDB עָשָׂה I H6213a + שֶׁפֶט H8201, 16× OT / 10× EZK; cf. Exod 12:12; Ezek 5:10, 15; 11:9; 16:41; Swete LXX ποιήσω ἐκδίκησιν) and the H3068 recognition formula, closing with a Masoretic setumah."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EZK-25-P3",
+      "is_poetry": false,
+      "analytical": "“Thus says Lord YHWH: Because of Edom acting in avenging vengeance against [the] house of Judah, and they incurred-guilt grievously and took-vengeance on them,",
+      "literary": "“Thus says the Lord Yahweh: Because Edom acted with vengeful malice against the house of Judah and incurred grievous guilt by taking revenge on them,",
+      "dynamic": "“This is what Sovereign Yahweh says: Because Edom acted out of ruthless vengeance against the people of Judah and brought heavy guilt on themselves by taking revenge on them,",
+      "exegetical_note": "Opens the Edom oracle (אֱדוֹם H123, 100× OT / 7× EZK; Swete LXX ἡ Ἰδουμαία) with compound אֲדֹנָי יְהוִה (H136 + H3069) and intensifies Edom’s betrayal during Jerusalem’s fall in 586 BCE (cf. Obad 10–14; Ps 137:7; Lam 4:21–22; Ezek 35) through two cognate emphatic pairs: בִּנְקֹם נָקָם (‘in avenging vengeance’, נָקַם H5358 + נָקָם H5359) echoed by Niphal וְנִקְּמוּ בָהֶם, and finite verb + infinitive absolute וַיֶּאְשְׁמוּ אָשׁוֹם (‘they incurred grievous guilt’, אָשַׁם H816, 35× OT / 4× EZK; Swete LXX ἐμνησικάκησαν ‘they bore a grudge’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EZK-25-P3",
+      "is_poetry": false,
+      "analytical": "therefore thus says Lord YHWH: I will stretch-out my hand against Edom, and I will cut-off from her humankind and beast, and I will make her a waste; from Teman and as-far-as Dedan by the sword they will fall.",
+      "literary": "therefore thus says the Lord Yahweh: I will stretch out my hand against Edom, cutting off both human and beast from it and turning it into a desolation; they will fall beneath the sword from Teman as far as Dedan.",
+      "dynamic": "therefore this is what Sovereign Yahweh says: I will raise my hand against Edom and wipe out both people and livestock from the land. I will reduce it to a wasteland; from Teman all the way to Dedan they will fall by the sword.",
+      "exegetical_note": "Repeats compound אֲדֹנָי יְהוִה (H136 + H3069) and pronounces total depopulation (אָדָם וּבְהֵמָה ‘human and beast’, H120 + H929; cf. 14:13, 17, 19, 21) and חָרְבָּה (‘ruin/desolation’, H2723, 42× OT / 14× EZK). The geographical merism מִתֵּימָן וּדְדָנֶה (‘from Teman even to Dedan’, BDB תֵּימָן II H8487, 11× OT / 1× EZK + דְּדָן H1719a with directional -āh, 10× OT / 3× EZK) spans Edom from its northern/central heartland to the Arabian caravan oasis bordering its southern frontier. Notably, Swete LXX reads καὶ ἐκ Θαιμὰν διωκόμενοι (‘and pursued from Teman’), apparently misreading consonantal ודדנה as a form of נָדַד (‘flee/be chased’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EZK-25-P3",
+      "is_poetry": false,
+      "analytical": "And I will lay [give] my vengeance upon Edom by [the] hand of my people Israel, and they will act in Edom according-to my anger and according-to my fury; and they will know my vengeance—declaration of Lord YHWH.”",
+      "literary": "I will enact my vengeance against Edom by the hand of my people Israel; they will deal with Edom in keeping with my anger and my fury, and Edom will know my vengeance, declares the Lord Yahweh.”",
+      "dynamic": "I will execute my vengeance on Edom through the hand of my people Israel. They will deal with Edom in keeping with my fierce anger and fury, and Edom will come to know my vengeance, declares Sovereign Yahweh.”",
+      "exegetical_note": "Uniquely among ch. 25’s four oracles, Yahweh appoints בְּיַד עַמִּי יִשְׂרָאֵל (‘by the hand of my people Israel’) as the direct instrument of his נִקְמָתִי (‘my vengeance’, נְקָמָה H5360, 27× OT / 5× EZK, framing the verse in inclusio), mirroring Edom’s own vengefulness in v. 12 with exact lex talionis according to אַפִּי וְכַחֲמָתִי (‘my anger and my fury’, BDB אַף I H639 + חֵמָה H2534, 33× EZK). Replaces the standard recognition formula with וְיָדְעוּ אֶת־נִקְמָתִי (‘and they will know my vengeance’) + נְאֻם אֲדֹנָי יְהוִה (H5002 + H136 + H3069; Swete LXX λέγει Κύριος), closing with a Masoretic petuchah."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EZK-25-P4",
+      "is_poetry": false,
+      "analytical": "“Thus says Lord YHWH: Because of [the] Philistines acting in vengeance, and they took-vengeance [with] vengeance in contempt in soul for destruction [with] an enmity of antiquity [everlasting],",
+      "literary": "“Thus says the Lord Yahweh: Because the Philistines acted in vengeance and took revenge with deep malice of soul, intent on destruction out of perpetual enmity,",
+      "dynamic": "“This is what Sovereign Yahweh says: Because the Philistines acted out of bitter vengeance and took revenge with ruthless contempt in their hearts, intent on destruction out of an age-old hatred,",
+      "exegetical_note": "Launches the fourth oracle against פְּלִשְׁתִּים (‘Philistines’, H6430; consistently rendered οἱ ἀλλόφυλοι ‘the foreigners’ in Swete LXX) with compound אֲדֹנָי יְהוִה (H136 + H3069). Intensifies the crime with three forms of √nqm (בִּנְקָמָה ... וַיִּנָּקְמוּ נָקָם), the uniquely Ezekelian בִּשְׁאָט בְּנֶפֶשׁ (‘with contempt of soul’, H7589, 2nd of 3× OT; cf. v. 6), לְמַשְׁחִית (‘for destruction’, H4889, 11× OT / 4× EZK), and אֵיבַת עוֹלָם (‘ancient/perpetual enmity’, אֵיבָה H342, strictly 5× OT: Gen 3:15; Num 35:21, 22; Ezek 25:15; 35:5—echoing primordial hostility!)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EZK-25-P4",
+      "is_poetry": false,
+      "analytical": "therefore thus says Lord YHWH: Look, I [am] stretching-out my hand against [the] Philistines, and I will cut-off [the] Cherethites, and I will make-perish [the] remnant of [the] shore of the sea.",
+      "literary": "therefore thus says the Lord Yahweh: Look, I am stretching out my hand against the Philistines, and I will cut off the Cherethites and wipe out what remains along the seacoast.",
+      "dynamic": "therefore this is what Sovereign Yahweh says: I am stretching out my hand against the Philistines. I will cut off the Cherethites and wipe out the surviving remnant along the seacoast.",
+      "exegetical_note": "Features compound אֲדֹנָי יְהוִה (H136 + H3069) and a striking paronomasia: וְהִכְרַתִּי אֶת־כְּרֵתִים (‘I will cut off [kārat] the Cherethites [Kĕrētîm]’, כָּרַת H3772 + כְּרֵתִי H3774, 10× OT / 1× EZK; cf. the same pun in Zeph 2:5). The Cherethites were a southern Philistine coastal group linked with Crete (Swete LXX explicitly translates Κρῆτας ‘Cretans’; cf. 1 Sam 30:14; 2 Sam 8:18). Pairs with שְׁאֵרִית חוֹף הַיָּם (‘the remnant of the seacoast’, שְׁאֵרִית H7611 + rare חוֹף H2348, strictly 7× OT / 1× EZK; Swete LXX τοὺς καταλοίπους τοὺς κατοικοῦντας τὴν παραλίαν)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EZK-25-P4",
+      "is_poetry": false,
+      "analytical": "And I will execute on them great acts-of-vengeance with rebukes of fury; and they will know that I [am] YHWH, when I lay [give] my vengeance upon them.”",
+      "literary": "I will carry out mighty acts of vengeance upon them with wrathful chastisements; then they will know that I am Yahweh when I bring my vengeance down upon them.”",
+      "dynamic": "I will carry out tremendous acts of vengeance against them with furious punishment; and when I bring my vengeance down on them, they will know that I am Yahweh.”",
+      "exegetical_note": "Climaxes the chapter’s vengeance motif with plural נְקָמוֹת גְּדֹלוֹת (‘great acts of vengeance’, H5360) executed בְּתוֹכְחוֹת חֵמָה (‘with furious rebukes/chastisements’, תּוֹכֵחָה H8433b + חֵמָה H2534; cf. 5:15; notably Swete LXX omits בְּתוֹכְחוֹת חֵמָה altogether). Seals all four land-neighbor oracles with the H3068 recognition formula וְיָדְעוּ כִּי־אֲנִי יְהוָה linked to בְּתִתִּי אֶת־נִקְמָתִי בָּם, closing with a Masoretic setumah."
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "book_code": "2KI",
+  "book_name": "2 Kings",
+  "chapter": 25,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2KI-25-P1",
+      "title": "The Siege and Fall of Jerusalem; Zedekiah Captured",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "2KI-25-P2",
+      "title": "The Burning of the Temple, Plunder, and Exile of Judah",
+      "start_verse": 8,
+      "end_verse": 21
+    },
+    {
+      "id": "2KI-25-P3",
+      "title": "Gedaliah’s Governorship, Assassination, and Flight to Egypt",
+      "start_verse": 22,
+      "end_verse": 26
+    },
+    {
+      "id": "2KI-25-P4",
+      "title": "Jehoiachin Released and Honored in Babylon",
+      "start_verse": 27,
+      "end_verse": 30
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2KI-25-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass in the ninth year of his reigning, in the tenth month, on [the] tenth of the month, Nebuchadnezzar king of Babylon came—he and all his army—against Jerusalem, and encamped against it, and they built against it a siege-wall all-around.",
+      "literary": "Now in the ninth year of his reign, in the tenth month, on the tenth day of the month, Nebuchadnezzar king of Babylon marched with his entire army against Jerusalem; he encamped against it, and they erected a siege wall all around it.",
+      "dynamic": "So in the ninth year of Zedekiah’s reign, on the tenth day of the tenth month, King Nebuchadnezzar of Babylon marched against Jerusalem with his entire army. He encamped outside the city and built siege walls all around it.",
+      "exegetical_note": "WLC paragraph start (first of 5 in ch. 25: vv. 1, 8, 23, 25, 27). Chapter 25 overview: 30 prose verses (0 poetic lines), 508 WLC tokens, 4× H3068 (vv. 9, 13 [2×], 16), 0× H430, 0× H136, 1 Masoretic Ketiv/Qere pair (v. 17), and 29/30 Swete LXX (4 Kingdoms 25, Codex Vaticanus [B], kaige recension) aligned, with v. 10 genuinely absent from Codex Vaticanus. Parallels Jer 52:4–34 (compare Jer 39:1–10). The tenth day of the tenth month (10 Tebeth, January 588 BCE; omitted in Swete LXX, which skips בֶּעָשׂוֹר לַחֹדֶשׁ) became an annual fast day of national mourning (Zech 8:19; compare Ezek 24:1–2). Technical military noun דָּיֵק (H1785, Swete περίτειχος ‘encircling wall’) denotes an earthen rampart and circumvallation line built around Jerusalem to cut off all supplies."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2KI-25-P1",
+      "is_poetry": false,
+      "analytical": "And the city came into the siege until [the] eleventh year of King Zedekiah.",
+      "literary": "Thus the city remained under siege until the eleventh year of King Zedekiah.",
+      "dynamic": "The city remained under siege until the eleventh year of King Zedekiah’s reign.",
+      "exegetical_note": "Jerusalem endured roughly eighteen months of Babylonian blockade (January 588 – July 586 BCE; compare Lachish Ostracon IV documenting the fall of neighboring Judean outposts). Note that Swete LXX pulls the opening date phrase of MT v. 3 (ἐνάτῃ τοῦ μηνός ‘on the ninth of the month’) back to close v. 2."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2KI-25-P1",
+      "is_poetry": false,
+      "analytical": "On [the] ninth of the month, then the famine grew-severe in the city, and there was no bread for [the] people of the land.",
+      "literary": "On the ninth day of the month the famine grew fierce within the city, and there was no bread left for the people of the land.",
+      "dynamic": "By the ninth day of the fourth month, the famine in the city had grown so severe that there was no food left for the common people.",
+      "exegetical_note": "MT tersely states בְּתִשְׁעָה לַחֹדֶשׁ (‘on the ninth of the month’), omitting the month number preserved in parallel Jer 39:2 and 52:6 (‘in the fourth month’ = 9 Tammuz, July 586 BCE; note ODV makes the month explicit for clarity while OAV/OLV preserve MT’s concise wording). Qal wayyiqtol וַיֶּחֱזַק (‘grew strong/severe,’ חָזַק H2388) introduces the agonizing starvation lamented throughout Lamentations (Lam 2:11–12, 20; 4:4–10)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2KI-25-P1",
+      "is_poetry": false,
+      "analytical": "Then the city was breached, and all [the] men of war [fled] by night [by the] way of [the] gate between the two-walls which [was] by [the] king’s garden—though [the] Chaldeans [were] against the city all-around—and he went [by the] way of the Arabah.",
+      "literary": "Then the city was breached, and all the warriors fled by night along the way of the gate between the two walls by the king’s garden—though the Chaldeans surrounded the city on every side—and the king went along the way of the Arabah.",
+      "dynamic": "Then the city wall was breached. Although the Chaldeans had Jerusalem surrounded, all the fighting men fled by night through the gate between the two walls near the king’s garden, and the king escaped toward the Jordan Valley.",
+      "exegetical_note": "Niphal וַתִּבָּקַע (בָּקַע H1234, ‘was split open / breached,’ Swete ἐρράγη) marks the collapse of Jerusalem’s northern defenses. Notice MT’s dramatic syntactic ellipsis: ‘and all the men of war by night...’ omits the finite verb ‘fled’ preserved in parallel Jer 52:7 (יִבְרְחוּ; Swete here supplies ἐξῆλθον ‘went out’), bracketed transparently in OAV as [fled]. Dual הַחֹמֹתַיִם (‘the two walls’) by ‘the king’s garden’ (גַּן הַמֶּלֶךְ, Neh 3:15) locates the escape route at the southeastern corner near the Pool of Siloam, descending east toward הָעֲרָבָה (‘the Arabah,’ the Jordan Rift Valley, H6160). Notice the sudden singular verb וַיֵּלֶךְ (‘and he went’—focusing on King Zedekiah, matching Swete ἐπορεύθη; compare plural in Jer 52:7)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2KI-25-P1",
+      "is_poetry": false,
+      "analytical": "And [the] army of [the] Chaldeans pursued after the king and overtook him in [the] plains of Jericho; and all his army scattered from him.",
+      "literary": "Yet the Chaldean force pursued after the king and overtook him on the plains of Jericho, and his whole army dispersed from him.",
+      "dynamic": "But the Chaldean army pursued the king and overtook him in the plains of Jericho, where his entire force scattered and abandoned him.",
+      "exegetical_note": "Ironically, the last Davidic king was captured in עַרְבוֹת יְרֵחוֹ (‘the plains of Jericho,’ H6160 + H3405, Swete transliterates ἀραβὼθ Ἰερειχώ)—the exact gateway where Joshua had first entered the Promised Land centuries earlier (Josh 4:13; 5:10). Notice Swete kaige literalism ἐπάνωθεν αὐτοῦ for מֵעָלָיו (‘from him’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2KI-25-P1",
+      "is_poetry": false,
+      "analytical": "And they seized the king and brought him up to [the] king of Babylon to-Riblah; and they pronounced judgment with him.",
+      "literary": "They seized the king and brought him up to the king of Babylon at Riblah, where they pronounced judgment upon him.",
+      "dynamic": "They seized the king and brought him up to the king of Babylon at Riblah, where sentence was passed upon him.",
+      "exegetical_note": "Directional he on רִבְלָתָה (‘to Riblah,’ Swete corrupted to Ἰερδεβλάθαν) returns the narrative to the Syrian headquarters on the Orontes where Pharaoh Neco had imprisoned Zedekiah’s full brother Jehoahaz twenty-three years earlier (23:33). Legal idiom וַיְדַבְּרוּ אִתּוֹ מִשְׁפָּט (‘and they spoke judgment with him,’ מִשְׁפָּט H4941; Swete singular ἐλάλησεν ‘he spoke,’ harmonizing with Nebuchadnezzar as judge) denotes a formal royal tribunal trying a treaty-breaking vassal."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2KI-25-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Zedekiah they slaughtered before his eyes; and [the] eyes of Zedekiah he blinded, and bound him in bronze-fetters, and brought him [to] Babylon.",
+      "literary": "They slaughtered the sons of Zedekiah right before his eyes; then he blinded Zedekiah’s eyes, bound him in bronze fetters, and led him away to Babylon.",
+      "dynamic": "They slaughtered Zedekiah’s sons right before his eyes. Then the king of Babylon gouged out Zedekiah’s eyes, bound him in bronze shackles, and took him away to Babylon.",
+      "exegetical_note": "לְעֵינָיו and עֵינֵי (עַיִן H5869) denote ‘eyes’ (not the homograph ‘spring’). Notice the shift in MT from plural שָׁחֲטוּ (‘they slaughtered,’ Swete singular ἔσφαξεν) to singular Piel עִוֵּר (‘he blinded,’ H5786, Swete ἐξετύφλωσεν): Nebuchadnezzar ordered the execution of the royal heirs as the final image burned into Zedekiah’s memory before inflicting the standard Mesopotamian punishment of blinding for oath-breaking vassals (compare Samson in Judg 16:21). Dual בַנְחֻשְׁתַּיִם (נְחֹשֶׁת H5178) denotes a pair of heavy bronze leg-fetters. Together, this tragedy reconciled two seemingly paradoxical prophecies: Jeremiah foretold Zedekiah would see the king of Babylon eye to eye and go to Babylon (Jer 32:4–5; 34:3), while Ezekiel foretold he would be brought to Babylon yet never see it (Ezek 12:13)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2KI-25-P2",
+      "is_poetry": false,
+      "analytical": "And in the fifth month, on [the] seventh of the month—that [was the] nineteenth year of King Nebuchadnezzar king of Babylon—Nebuzaradan, captain of [the] guard, servant of [the] king of Babylon, came [to] Jerusalem.",
+      "literary": "In the fifth month, on the seventh day of the month—that was the nineteenth year of King Nebuchadnezzar, king of Babylon—Nebuzaradan, captain of the guard and servant of the king of Babylon, entered Jerusalem.",
+      "dynamic": "On the seventh day of the fifth month, in the nineteenth year of King Nebuchadnezzar of Babylon, Nebuzaradan, the commander of the imperial guard and a senior official of the king of Babylon, arrived in Jerusalem.",
+      "exegetical_note": "WLC paragraph start (second of 5 in ch. 25). Dates the systematic demolition of Jerusalem to 7 Ab (August 586 BCE; compare Jer 52:12 ‘tenth day,’ reflecting either arrival vs. completion of the three-day conflagration or a numerical variant—both remembered in Jewish tradition around Tisha B’Av). Nebuzaradan (נְבוּזַרְאֲדָן H5018, Akkadian Nabû-zēr-iddina, ‘Nabu has given offspring,’ attested in Neo-Babylonian court prism lists as chief imperial steward/guard commander) holds the title רַב־טַבָּחִים (‘captain of the guard / imperial executioners,’ lit. ‘chief of the butchers,’ H7227 + H2876, rendered literally by Swete as ὁ ἀρχιμάγειρος ‘chief cook’; compare Potiphar in Gen 37:36). Where MT calls him עֶבֶד מֶלֶךְ־בָּבֶל (‘servant of the king of Babylon’), Swete reads ἑστὼς ἐνώπιον βασιλέως Βαβυλῶνος (‘standing before the king of Babylon,’ matching Jer 52:12)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2KI-25-P2",
+      "is_poetry": false,
+      "analytical": "And he burned [the] house of YHWH, and [the] house of the king, and all [the] houses of Jerusalem; and every great house he burned with fire.",
+      "literary": "He set fire to the house of Yahweh, the king’s house, and all the houses of Jerusalem; every prominent house he burned with fire.",
+      "dynamic": "He set fire to the temple of Yahweh, the royal palace, and all the houses of Jerusalem, burning every important building to the ground.",
+      "exegetical_note": "Contains H3068 #1 of 4 in ch. 25 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). בֵּית / בָּתֵּי (4×, H1004) denotes ‘house/houses/temple’ (not ‘between’). Four hundred years after Solomon dedicated it (1 Kgs 8), the First Temple—along with the royal palace and every prominent residence (כָּל־בֵּית גָּדוֹל, lit. ‘every great house’ or ‘every noble’s house’)—was reduced to ashes, fulfilling Yahweh’s warning at the temple’s dedication (1 Kgs 9:7–8) and Huldah’s oracle (2 Kgs 22:16–17). Crucially, Swete LXX (Codex Vaticanus) ends v. 9 with καὶ πᾶν οἶκον ἐνέπρησεν ὁ ἀρχιμάγειρος (‘and every house the captain of the guard burned’), omitting גָּדוֹל and substituting ὁ ἀρχιμάγειρος for MT בָּאֵשׁ (‘with fire’)—the exact scribal trigger that caused the loss of v. 10 in LXX-B."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2KI-25-P2",
+      "is_poetry": false,
+      "analytical": "And [the] walls of Jerusalem all-around, all [the] army of [the] Chaldeans who [were with the] captain of [the] guard tore-down.",
+      "literary": "And the entire Chaldean army with the captain of the guard tore down the walls surrounding Jerusalem.",
+      "dynamic": "The entire Chaldean army under the captain of the guard then tore down the walls surrounding Jerusalem.",
+      "exegetical_note": "GENUINE CODEX VATICANUS (LXX-B) OMISSION: This entire verse—recording the dismantling of Jerusalem’s defensive walls (חוֹמֹת יְרוּשָׁלִַם סָבִיב, H2346 + H5422) by the Chaldean force—is genuinely absent from Swete’s Septuagint base text, Codex Vaticanus (LXX-B), whereas it stands securely in the Masoretic Text, parallel Jer 52:14, and other Greek recensions (including Codex Alexandrinus and the Lucianic text). The omission in Codex Vaticanus almost certainly arose from classic scribal homoioteleuton: because LXX-B ended v. 9 with ὁ ἀρχιμάγειρος (‘the captain of the guard’), the scribe’s eye skipped directly over v. 10 (which likewise ends with רַב־טַבָּחִים / ὁ ἀρχιμάγειρος) straight into v. 11. Notice MT’s terse relative clause אֲשֶׁר רַב־טַבָּחִים omits the preposition אֶת (‘with,’ explicitly present in Jer 52:14 and bracketed in OAV)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2KI-25-P2",
+      "is_poetry": false,
+      "analytical": "And [the] rest of the people who were left in the city, and the deserters who had deserted to the king of Babylon, and [the] rest of the multitude, Nebuzaradan captain of [the] guard exiled.",
+      "literary": "Then Nebuzaradan the captain of the guard deported the remnant of the people left in the city, the deserters who had gone over to the king of Babylon, and the rest of the populace.",
+      "dynamic": "Nebuzaradan, the captain of the guard, then deported the rest of the people remaining in the city, those who had surrendered to the king of Babylon, and the remainder of the population.",
+      "exegetical_note": "Qal idiom הַנֹּפְלִים אֲשֶׁר נָפְלוּ עַל־הַמֶּלֶךְ בָּבֶל (נָפַל H5307, lit. ‘those falling who fell over to the king of Babylon,’ Swete τοὺς ἐνπεπτωκότας) denotes Judean defectors who surrendered during the siege (as Jeremiah urged in Jer 21:9; 38:19; notice the unusual double determination הַמֶּלֶךְ בָּבֶל in construct). MT יֶתֶר הֶהָמוֹן (‘the rest of the multitude/populace,’ H1995) contrasts with parallel Jer 52:15 יֶתֶר הָאָמוֹן (‘the rest of the artisans/master craftsmen,’ differing by a single aleph/he letter; Swete’s puzzling τοῦ στηρίγματος ‘of the support/prop’ reflects a reading connected to אָמַן ‘be firm’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2KI-25-P2",
+      "is_poetry": false,
+      "analytical": "But from [the] poorest-class of the land, [the] captain of [the] guard left-behind [some] for vinedressers and for plowmen.",
+      "literary": "Yet from the poorest of the land the captain of the guard left behind some to serve as vinedressers and plowmen.",
+      "dynamic": "However, the captain of the guard left behind some of the poorest people of the land to tend the vineyards and farm the fields.",
+      "exegetical_note": "וּמִדַּלַּת (דַּלָּה II, H1803) means ‘the poorest class’ (Swete τῶν πτωχῶν; compare 24:14), distinct from homograph דַּלָּה I (‘hair; thrum’). Babylon avoided turning Judah into an unproductive wasteland by leaving impoverished rural peasants as tenant vinedressers (כֹּרְמִים H3755) and field-tillers (יֹגְבִים, rare participle from גּוּב/יָגַב H1461 occurring only here and Jer 52:16; transliterated in Swete as ταβείν)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2KI-25-P2",
+      "is_poetry": false,
+      "analytical": "And [the] pillars of bronze which [were in the] house of YHWH, and the stands, and the sea of bronze which [was] in [the] house of YHWH, [the] Chaldeans shattered, and they carried their bronze to-Babylon.",
+      "literary": "The pillars of bronze belonging to the house of Yahweh, the stands, and the bronze Sea that stood in the house of Yahweh, the Chaldeans shattered and hauled their bronze away to Babylon.",
+      "dynamic": "The Chaldeans broke up the bronze pillars belonging to the temple of Yahweh, along with the movable stands and the bronze Sea inside the temple of Yahweh, and hauled all the bronze away to Babylon.",
+      "exegetical_note": "Contains H3068 #2 and #3 of 4 in ch. 25 (יְהוָה—both occurrences preserved across all three tiers). בֵּית / בְּבֵית (H1004) denotes ‘house/temple’ (not ‘between’). Having already stripped the temple’s gold fittings in 597 BCE (24:13), the Babylonians now systematically dismantle the monumental bronze architectural masterpieces cast by Hiram of Tyre for Solomon (1 Kgs 7:15–39): the twin pillars Jachin and Boaz (עַמּוּדֵי הַנְּחֹשֶׁת), the ten wheeled bronze stands (הַמְּכֹנוֹת H4350, transliterated by Swete as τοὺς μεχωνὼθ), and the colossal bronze Sea (יָם הַנְּחֹשֶׁת). Notice the solemn omission of any mention of the Ark of the Covenant, which quietly disappears from the historical record here."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2KI-25-P2",
+      "is_poetry": false,
+      "analytical": "And the pots and the shovels and the snuffers and the dishes and all [the] vessels of bronze with which they ministered, they took-away.",
+      "literary": "They also carried off the pots, the shovels, the snuffers, the incense dishes, and every bronze vessel with which they ministered.",
+      "dynamic": "They also carried off the bronze pots, shovels, wick trimmers, incense dishes, and every bronze utensil used in the temple service.",
+      "exegetical_note": "Catalogs the sacred bronze liturgical equipment originally itemized at Solomon’s temple construction (1 Kgs 7:40, 45; compare Jer 52:18): הַסִּירֹת (סִיר I H5518, ‘pots / ash-cauldrons,’ Swete τοὺς λέβητας—distinct from homograph סִיר II ‘thorn; hook’), הַיָּעִים (יָע H3257, ‘ash-shovels,’ transliterated in Swete as τὰ ἰαμεὶν), הַמְזַמְּרוֹת (מְזַמְּרָה H4212, ‘snuffers / lamp-wick trimmers’), and הַכַּפּוֹת (כַּף H3709, lit. ‘hollows/palms,’ i.e., ‘incense dishes/spoons’). Piel yiqtol יְשָׁרְתוּ (שָׁרַת H8334, Swete λειτουργοῦσιν) conveys habitual past action (‘with which they used to minister’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2KI-25-P2",
+      "is_poetry": false,
+      "analytical": "And the firepans and the sprinkling-bowls—what [was of] gold [as] gold and what [was of] silver [as] silver—[the] captain of [the] guard took-away.",
+      "literary": "The firepans and the sprinkling bowls—whatever was of gold as gold, and whatever was of silver as silver—the captain of the guard carried away.",
+      "dynamic": "The captain of the guard also seized the censers and sprinkling bowls, whether made of pure gold or solid silver.",
+      "exegetical_note": "הַמַּחְתּוֹת (מַחְתָּה H4289, ‘firepans / censers,’ Swete τὰ πυρεῖα) and הַמִּזְרָקוֹת (מִזְרָק H4219, ‘sprinkling bowls / basins,’ Swete τὰς φιάλας) were the remaining precious-metal cultic utensils. The idiomatic Hebrew repetition אֲשֶׁר זָהָב זָהָב וַאֲשֶׁר־כֶּסֶף כָּסֶף (lit. ‘what was gold, gold, and what was silver, silver’) emphasizes either pure solid-metal value (as opposed to merely plated bronze) or Nebuzaradan’s meticulous confiscation by precious-metal bullion weight (Swete condenses to τὰς χρυσᾶς καὶ τὰς ἀργυρᾶς ‘the golden and the silver ones’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2KI-25-P2",
+      "is_poetry": false,
+      "analytical": "The two pillars, the one sea, and the stands which Solomon had made for [the] house of YHWH—there was no weight [measure] for [the] bronze of all these vessels.",
+      "literary": "As for the two pillars, the one Sea, and the stands that Solomon had fashioned for the house of Yahweh, the bronze of all these vessels was beyond weighing.",
+      "dynamic": "As for the two pillars, the single Sea, and the movable stands that Solomon had made for the temple of Yahweh, the bronze from all these objects was too massive to weigh.",
+      "exegetical_note": "Contains H3068 #4 of 4 in ch. 25 (יְהוָה—the final occurrence of the Divine Name in the entire Book of Kings!). Deliberately echoes 1 Kgs 7:47 (‘the weight of the bronze was not ascertained’), framing Solomon’s glorious temple inauguration and its heartbreaking Babylonian dismantling in an exact literary inclusio. Notice MT’s fronted casus pendens list (‘the pillars, two; the sea, the one; and the stands...’) followed by לֹא־הָיָה מִשְׁקָל (‘there was no weight,’ H4948, Swete οὐκ ἦν σταθμὸς)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2KI-25-P2",
+      "is_poetry": false,
+      "analytical": "Eighteen cubits [was the] height of the one pillar, and [a] capital upon it [of] bronze, and [the] height of the capital [was] three cubits; and latticework and pomegranates [were] upon the capital all-around, the whole [of] bronze; and like these [belonged] to the second pillar, upon the latticework.",
+      "literary": "Eighteen cubits was the height of the one pillar, crowned with a capital of bronze; the height of the capital was three cubits, encircled with latticework and pomegranates, all of bronze; and the second pillar was fashioned alike with latticework.",
+      "dynamic": "Each pillar stood eighteen cubits high, topped with a bronze capital three cubits high, decorated all around with bronze latticework and pomegranates. The second pillar matched the first, with the same latticework design.",
+      "exegetical_note": "Masoretic Ketiv/Qere pair: Ketiv אמה (singular ‘cubit’) vs Qere אַמּוֹת (plural ‘cubits’ after the numeral שָׁלֹשׁ ‘three,’ conforming to standard Hebrew syntax for numbers 3–10, matching Swete τριῶν πήχεων); all three primary tiers follow Qere. אַמָּה / אַמּוֹת (H520) here denotes the unit of length ‘cubit(s)’ (roughly 18 inches / 45 cm each, giving ~27 feet for each pillar shaft), not ‘foundation.’ Notably, MT here gives the capital (כֹּתֶרֶת H3805, transliterated by Swete as χωθὰρ) height as ‘three cubits,’ whereas 1 Kgs 7:16 and parallel Jer 52:22 state ‘five cubits’ (likely a textual variant or different measurement excluding the two-cubit floral crown). Notice Swete’s garbled transliterations σακαχαρθαὶ (for שְׂבָכָה וְרִמֹּנִים ‘latticework and pomegranates’) and γαβαχά (for final הַשְּׂבָכָה ‘the latticework’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2KI-25-P2",
+      "is_poetry": false,
+      "analytical": "And [the] captain of [the] guard took Seraiah [the] chief priest, and Zephaniah [the] second priest, and [the] three keepers of the threshold;",
+      "literary": "Then the captain of the guard took Seraiah the chief priest, Zephaniah the second priest, and the three keepers of the threshold;",
+      "dynamic": "The captain of the guard then arrested Seraiah the chief priest, Zephaniah the deputy priest, and the three temple gatekeepers.",
+      "exegetical_note": "Seraiah (שְׂרָיָה H8304, father of Jehozadak and ancestor of the post-exilic scribe Ezra, 1 Chr 6:14–15 [MT 5:40–41]; Ezra 7:1) bears the title כֹּהֵן הָרֹאשׁ (‘the chief/head priest’; רֹאשׁ H7218 is the common noun ‘head/chief,’ not a proper name). His deputy Zephaniah (צְפַנְיָהוּ H6846, כֹּהֵן מִשְׁנֶה ‘second priest,’ compare Jer 21:1; 29:25; misrendered υἱὸν τῆς δευτερώσεως ‘son of the second order’ in Swete) and the three ‘keepers of the threshold’ (שֹׁמְרֵי הַסַּף, compare 23:4) formed the senior temple leadership."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2KI-25-P2",
+      "is_poetry": false,
+      "analytical": "and from the city he took one court-official who was overseer over [the] men of war, and five men of those seeing [the] face of the king who were found in the city, and the secretary of [the] commander of the army, the one mustering [the] people of the land, and sixty men from [the] people of the land who were found in the city.",
+      "literary": "and from the city he took one officer who was set in charge over the men of war, five men from those who saw the king’s face found in the city, the secretary of the army commander who mustered the people of the land, and sixty men of the people of the land found in the city.",
+      "dynamic": "From the city he also seized an officer who commanded the fighting men, five royal advisors found in the city, the secretary of the army commander who was responsible for conscripting the people of the land, and sixty men from the people of the land found in the city.",
+      "exegetical_note": "Crucially illustrates the broad semantic range of סָרִיס (H5631, Swete εὐνοῦχον): here this סָרִיס is expressly identified as פָקִיד עַל־אַנְשֵׁי הַמִּלְחָמָה (‘overseer/officer in command over the men of war’), demonstrating that the title (Akkadian ša rēši) frequently denoted a high military or administrative officer rather than strictly a castrated palace eunuch (compare 23:11; 24:12, 15). Idiomatic רֹאֵי פְנֵי־הַמֶּלֶךְ (‘those who see the king’s face,’ compare Esth 1:14) denotes the king’s inner privy council (MT ‘five men,’ versus ‘seven men’ in Jer 52:25). Notice the unusual definite article on הַסֹּפֵר in construct chain הַסֹּפֵר שַׂר הַצָּבָא (‘the secretary of the commander of the army,’ Swete τὸν γραμματέα τοῦ ἄρχοντος τῆς δυνάμεως), followed by Hiphil participle הַמַּצְבִּא (צָבָא H6633, ‘who mustered/conscripted’ military levies from עַם הָאָרֶץ)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2KI-25-P2",
+      "is_poetry": false,
+      "analytical": "And Nebuzaradan captain of [the] guard took them and led them to [the] king of Babylon to-Riblah.",
+      "literary": "Nebuzaradan the captain of the guard took them and led them to the king of Babylon at Riblah.",
+      "dynamic": "Nebuzaradan, the captain of the guard, took all of them and brought them before the king of Babylon at Riblah.",
+      "exegetical_note": "Seventy-two leading religious, military, and civic figures of Jerusalem (vv. 18–19) are marched north to Nebuchadnezzar’s Syrian tribunal at Riblah (רִבְלָתָה, Swete Δεβλάθα) to answer for the rebellion."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2KI-25-P2",
+      "is_poetry": false,
+      "analytical": "And [the] king of Babylon struck them down and put-them-to-death at Riblah in [the] land of Hamath. So Judah went-into-exile from upon its ground.",
+      "literary": "There at Riblah in the land of Hamath the king of Babylon struck them down and put them to death. So Judah went into exile from upon its own soil.",
+      "dynamic": "There at Riblah in the land of Hamath, the king of Babylon had them executed. So Judah went into exile, away from its own land.",
+      "exegetical_note": "The haunting closing epitaph וַיִּגֶל יְהוּדָה מֵעַל אַדְמָתוֹ (‘So Judah went into exile from upon its ground/land,’ Qal גָּלָה H1540 + אֲדָמָה H127; Swete passive ἀπῳκίσθη Ἰούδας ἐπάνωθεν τῆς γῆς αὐτοῦ) repeats almost verbatim the tragic epitaph spoken over the northern kingdom in 17:23 (‘So Israel went into exile from upon its ground’). With both kingdoms uprooted, the Deuteronomistic history of the divided monarchy reaches its stark climax."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2KI-25-P3",
+      "is_poetry": false,
+      "analytical": "And [as for] the people who remained in [the] land of Judah, whom Nebuchadnezzar king of Babylon had left-behind, he appointed over them Gedaliah son of Ahikam, son of Shaphan.",
+      "literary": "Over the people remaining in the land of Judah, whom Nebuchadnezzar king of Babylon had left behind, he appointed Gedaliah son of Ahikam, son of Shaphan.",
+      "dynamic": "As for the people left behind in the land of Judah by King Nebuchadnezzar of Babylon, he appointed Gedaliah son of Ahikam, the grandson of Shaphan, as governor over them.",
+      "exegetical_note": "Gedaliah (גְּדַלְיָהוּ H1436, ‘Yahweh is great,’ Swete Γοδολίαν) belonged to the distinguished scribal family of Shaphan—Josiah’s royal secretary who had read the discovered Torah scroll to the king (22:8–10)—and was the son of Ahikam, who had rescued Jeremiah from execution under Jehoiakim (Jer 26:24). Their family’s pro-submission realism made Gedaliah Babylon’s ideal choice to govern the ruined province from Mizpah (expanded extensively in Jer 40:5–41:18)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2KI-25-P3",
+      "is_poetry": false,
+      "analytical": "And all [the] commanders of the forces—they and the men—heard that [the] king of Babylon had appointed Gedaliah; and they came to Gedaliah to Mizpah: namely, Ishmael son of Nethaniah, and Johanan son of Kareah, and Seraiah son of Tanhumeth the Netophathite, and Jaazaniah son of the Maacathite, they and their men.",
+      "literary": "When all the commanders of the forces and their men heard that the king of Babylon had appointed Gedaliah, they came to Gedaliah at Mizpah: Ishmael son of Nethaniah, Johanan son of Kareah, Seraiah son of Tanhumeth the Netophathite, and Jaazaniah son of the Maacathite, together with their men.",
+      "dynamic": "When all the Judean army commanders and their troops learned that the king of Babylon had appointed Gedaliah as governor, they came to him at Mizpah. Among them were Ishmael son of Nethaniah, Johanan son of Kareah, Seraiah son of Tanhumeth the Netophathite, and Jaazaniah son of the Maacathite, along with their men.",
+      "exegetical_note": "WLC paragraph start (third of 5 in ch. 25). שָׂרֵי הַחֲיָלִים (‘commanders of the forces,’ H8269 + H2428) refers to Judean field officers who had stayed outside Jerusalem during the siege (Jer 40:7). Mizpah (הַמִּצְפָּה H4709, Tell en-Nasbeh, ~8 miles north of Jerusalem; Swete Μασσηφάθ) escaped Babylonian destruction and served as the provincial administrative seat. Parallel Jer 40:8 gives fuller family names (including Jezaniah/Jaazaniah and the Netophathite’s kin from Netophah near Bethlehem). Note Swete’s minor name variants Ἰωνὰ υἱὸς Καρὴθ (for Johanan son of Kareah) and Ὀζονίας υἱὸς τοῦ Ἀχαθεί (for Jaazaniah son of the Maacathite)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "2KI-25-P3",
+      "is_poetry": false,
+      "analytical": "And Gedaliah swore to them and to their men and said to them, “Do not fear from [the] servants of the Chaldeans; dwell in the land and serve [the] king of Babylon, and it shall be well for you.”",
+      "literary": "Gedaliah swore an oath to them and to their men, saying, “Do not fear the Chaldean officials; dwell in the land and serve the king of Babylon, and it will go well with you.”",
+      "dynamic": "Gedaliah gave his solemn oath to assure them and their men: “Do not be afraid of the Babylonian officials. Settle in the land and serve the king of Babylon, and all will go well for you.”",
+      "exegetical_note": "Renders יָרֵא (H3372, ‘fear / be afraid’) and עָבַד (H5647, ‘serve’). Gedaliah’s sworn reassurance directly echoes the prophetic counsel of Jeremiah (Jer 27:11; 40:9): peaceful submission to Babylon offered the surviving remnant a viable future in the land. Notice that Swete LXX renders מֵעַבְדֵי הַכַּשְׂדִּים (‘from the servants/officials of the Chaldeans’) as πάροδον τῶν Χαλδαίων (‘the passing/approach of the Chaldeans’), apparently misreading dalet as resh (מֵעֲבֹר)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "2KI-25-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass in the seventh month, Ishmael son of Nethaniah, son of Elishama, of [the] seed of royalty, came—and ten men with him—and they struck-down Gedaliah, and he died, and the Judeans and the Chaldeans who were with him at Mizpah.",
+      "literary": "Yet in the seventh month, Ishmael son of Nethaniah, son of Elishama—of the royal lineage—came with ten men and struck down Gedaliah so that he died, together with the Judeans and the Chaldeans who were with him at Mizpah.",
+      "dynamic": "But in the seventh month, Ishmael son of Nethaniah and grandson of Elishama—a member of the royal line—came with ten men and assassinated Gedaliah, along with the Judeans and the Chaldeans who were with him at Mizpah.",
+      "exegetical_note": "WLC paragraph start (fourth of 5 in ch. 25). The seventh month (Tishri, roughly two months after the temple’s destruction—whether autumn 586 BCE or a subsequent year; commemorated later as the Fast of Gedaliah, Zech 7:5; 8:19) shattered the last hope of orderly Judean life in the land. Ishmael’s Davidic lineage (מִזֶּרַע הַמְּלוּכָה, lit. ‘of the seed of royalty,’ H2233; Swete corrupts his name to Μαναὴλ and omits ‘ten’) fueled his nationalist resentment against a non-Davidic governor backed by Babylon, aided by King Baalis of Ammon (Jer 40:14; 41:1–3). Notice הַיְּהוּדִים (‘the Judeans,’ H3064) standing side by side with the Babylonian garrison."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "2KI-25-P3",
+      "is_poetry": false,
+      "analytical": "Then all the people arose, from small even to great, and [the] commanders of the forces, and came [to] Egypt; for they feared from [the] face of [the] Chaldeans.",
+      "literary": "Then all the people, from least to greatest, along with the commanders of the forces, rose up and went to Egypt, for they were afraid of the Chaldeans.",
+      "dynamic": "Then all the people, from the humblest to the highest, together with the army commanders, fled to Egypt out of terror of the Chaldeans.",
+      "exegetical_note": "Hebrew וַיָּקֻמוּ (קוּם H6965) means ‘they arose.’ Notice Swete’s kaige markers τῶν δυνάμεων (‘of the forces’) and ἀπὸ προσώπου (‘from the face of’ for מִפְּנֵי). Theologically, this panic-stricken flight back into Egypt—explicitly defying Jeremiah’s final warning (Jer 42–43)—dramatically reverses the Exodus and fulfills the climactic covenant curse of Deut 28:68, bringing Israel’s story full circle back to the house of bondage."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "2KI-25-P4",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass in [the] thirty-seventh year of [the] exile of Jehoiachin king of Judah, in [the] twelfth month, on [the] twenty-seventh of the month, Evil-merodach king of Babylon, in [the] year of his becoming-king, lifted-up [the] head of Jehoiachin king of Judah from [the] house of prison.",
+      "literary": "Now in the thirty-seventh year of the exile of Jehoiachin king of Judah, in the twelfth month, on the twenty-seventh day of the month, Evil-merodach king of Babylon, in the year he became king, lifted up the head of Jehoiachin king of Judah from prison.",
+      "dynamic": "In the thirty-seventh year of the exile of King Jehoiachin of Judah, on the twenty-seventh day of the twelfth month, King Evil-merodach of Babylon—in the year he took the throne—showed favor to King Jehoiachin of Judah, lifting up his head and releasing him from prison.",
+      "exegetical_note": "WLC paragraph start (fifth of 5 in ch. 25). Opens the unforgettable final epilogue of the entire Book of Kings (vv. 27–30; parallel Jer 52:31–34). Dated precisely to 27 Adar in the thirty-seventh year of Jehoiachin’s 597 BCE captivity—late March 561 BCE (compare Jer 52:31 ‘twenty-fifth day,’ likely marking decree vs. execution). Evil-merodach (אֱוִיל מְרֹדַךְ H192, Swete Εὐειαλμαρωδὲκ) renders Akkadian Amēl-Marduk (‘man of Marduk’), son and successor of Nebuchadnezzar II who reigned 562–560 BCE (note the playful Hebrew vocalization suggesting אֱוִיל ‘fool’). The royal amnesty idiom נָשָׂא אֶת־רֹאשׁ (‘lifted up the head of,’ רֹאשׁ H7218) deliberately echoes Gen 40:13, 20, where Pharaoh ‘lifted up the head’ of his imprisoned cupbearer in restoration to court favor (compare also Joseph’s own prison release). MT compresses the release directly into מִבֵּית כֶּלֶא (‘from the house of prison,’ בַּיִת H1004), whereas Swete (matching Jer 52:31) supplies the explicit verb καὶ ἐξήγαγεν αὐτὸν (‘and brought him out’)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "2KI-25-P4",
+      "is_poetry": false,
+      "analytical": "And he spoke good-things with him, and set his throne above [the] throne of the kings who [were] with him in Babylon.",
+      "literary": "He spoke graciously with him and set his throne higher than the throne of the kings who were with him in Babylon.",
+      "dynamic": "He spoke favorably to him and placed him on a higher throne than all the other kings held with him in Babylon.",
+      "exegetical_note": "Diplomatic idiom דִּבֶּר אִתּוֹ טֹבוֹת (‘spoke good things with him,’ H1696 + H2896, Swete ἐλάλησεν μετ᾽ αὐτοῦ ἀγαθά) signifies formal royal goodwill and treaty-like benevolence (compare Jer 12:6; 32:42). Setting Jehoiachin’s throne/seat (כִּסְאוֹ, H3678) above ‘the throne’ (collective singular כִּסֵּא; Swete plural τῶν θρόνων) of the other deposed vassal monarchs held at Babylon’s court restored visible dignity to the surviving Davidic king."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "2KI-25-P4",
+      "is_poetry": false,
+      "analytical": "And he changed [the] garments of his imprisonment, and ate bread continually before him all [the] days of his life.",
+      "literary": "So Jehoiachin put off his prison garments and ate bread continually in the king’s presence as long as he lived.",
+      "dynamic": "So Jehoiachin shed his prison clothes and ate regularly at the king’s own table for the remainder of his life.",
+      "exegetical_note": "Notice the late Aramaized spelling וְשִׁנָּא (final aleph for classical he, שָׁנָה H8132, ‘changed’); חַיָּיו (חַיִּים H2416) means ‘his life’ (not the homograph ‘kinsfolk’). Changing out of prison garments (בִּגְדֵי כִלְאוֹ) echoes Joseph’s elevation from Pharaoh’s dungeon (Gen 41:14), while eating bread continually before the king (אָכַל לֶחֶם תָּמִיד לְפָנָיו) recalls David’s covenant kindness to Mephibosheth (2 Sam 9:7, 13)—subtly signaling that Yahweh’s grace toward David’s house had not vanished even in exile."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "2KI-25-P4",
+      "is_poetry": false,
+      "analytical": "And [as for] his allowance, a continual allowance was given to him from the king, a portion of a day in its day, all [the] days of his life.",
+      "literary": "And for his allowance, a continual allowance was granted him from the king, a daily portion for each day, as long as he lived.",
+      "dynamic": "And the king provided him with a steady allowance, one portion for each day, until the end of his life.",
+      "exegetical_note": "חַיָּו is the defective spelling of חַיָּיו (‘his life,’ H2416, compare v. 29; not the homograph ‘kinsfolk’). The resonant closing phrase אֲרֻחַת תָּמִיד (‘a continual/regular allowance,’ H737 + H8548, Swete ἑστιατορεία διὰ παντός ‘perpetual provision,’ adding ἐξ οἴκου ‘from the house of the king’) paired with דְּבַר־יוֹם בְּיוֹמוֹ (‘a day’s portion in its day,’ echoing the daily manna provision of Exod 16:4) receives remarkable extrabiblical corroboration from the Babylonian Ration Tablets excavated near the Ishtar Gate (dated 592 BCE), which record regular royal oil allocations for ‘Yaʾūkin, king of the land of Yahūdu,’ and his five sons. Thus 2 Kings ends not with final extinction, but with a quiet, persistent spark of hope: the Davidic line—through whom later Scripture traces Zerubbabel and the Messianic promise (1 Chr 3:17–19; Matt 1:11–12)—survives by unmerited grace."
+    }
+  ]
+}

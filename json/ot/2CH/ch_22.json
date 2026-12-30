@@ -1,0 +1,131 @@
+{
+  "book_code": "2CH",
+  "book_name": "2 Chronicles",
+  "chapter": 22,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2CH-22-P1",
+      "title": "Ahaziah’s Wicked Reign and Death under Jehu",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "2CH-22-P2",
+      "title": "Athaliah’s Usurpation and the Rescue of Joash",
+      "start_verse": 10,
+      "end_verse": 12
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2CH-22-P1",
+      "is_poetry": false,
+      "analytical": "And [the] inhabitants of Jerusalem made Ahaziah his youngest son king in-his-place, for the raiding-band that came with the Arabians to the camp had killed all the older-[sons]; so Ahaziah son of Jehoram king of Judah became-king.",
+      "literary": "And the inhabitants of Jerusalem made Ahaziah his youngest son king in his place, for the band of raiders that came with the Arabians to the camp had killed all the older sons. Thus Ahaziah son of Jehoram, king of Judah, became king.",
+      "dynamic": "The inhabitants of Jerusalem made Ahaziah, Jehoram’s youngest son, king in his place, because the raiding band that had come to the camp with the Arabs had killed all his older brothers. So Ahaziah son of Jehoram became king of Judah.",
+      "exegetical_note": "Masoretic paragraph start (1st of 2 in ch. 22: vv. 1, 2). Chapter 22 overview: 12 prose verses (243 Hebrew words), 3 occurrences of the Tetragrammaton (H3068: vv. 4, 7, 9), 2 occurrences of Elohim (H430: vv. 7, 12), zero occurrences of H3069, H3050, or H136, zero Masoretic Ketiv/Qere pairs, and full 12/12 alignment in Swete’s Septuagint. Identifies Ahaziah (אֲחַזְיָהוּ, H274) with Jehoahaz of 21:17, explaining why the youngest son succeeded: the raiding band (הַגְּדוּד, H1416) that came with the Arabians to the camp (לַמַּחֲנֶה, H4264) had slain all the older sons (הָרִאשֹׁנִים, H7223). Notably, Swete’s Septuagint renders בָעַרְבִים לַמַּחֲנֶה as οἱ Ἄραβες οἱ Ἀλειμαζονεῖς (‘the Arabs, the Alimazoneis’—an obscure Greek corruption possibly reflecting the Meunites, compare 14:15 LXX Ἀμαζονεῖς)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2CH-22-P1",
+      "is_poetry": false,
+      "analytical": "A son of forty and two years [was] Ahaziah at his becoming-king, and one year he reigned in Jerusalem; and [the] name of his mother [was] Athaliah, daughter of Omri.",
+      "literary": "Ahaziah was forty-two years old when he became king, and he reigned one year in Jerusalem. His mother’s name was Athaliah, the daughter of Omri.",
+      "dynamic": "Ahaziah was forty-two years old when he became king, and he reigned in Jerusalem for one year. His mother was Athaliah, a granddaughter of Omri.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 2 in ch. 22). Famous numerical textual crux: MT reads בֶּן־אַרְבָּעִים וּשְׁתַּיִם שָׁנָה (‘forty-two years old’), which this translation faithfully renders without silently harmonizing. Because Ahaziah’s father Jehoram began reigning at 32 and died after 8 years at age 40 (21:5, 20), an accession age of 42 would make Ahaziah two years older than his own father. Parallel 2 Kgs 8:26 reads עֶשְׂרִים וּשְׁתַּיִם (‘twenty-two years old’), which fits Jehoram’s lifespan and is widely recognized as the historically original figure (attested also in Syriac and some Greek manuscripts), while Swete’s Septuagint (Codex Vaticanus) reads ὢν εἴκοσι ἐτῶν (‘twenty years old,’ omitting ‘two’). The MT figure 42 likely arose either from an early scribal confusion of Hebrew numeral signs for 20 (כ) and 40 (מ) or from a copyist counting the 42-year dynastic span of the house of Omri from Omri’s accession to Ahaziah’s death (a traditional rabbinic explanation). Athaliah is called בַּת־עָמְרִי (‘daughter of Omri’) in the broad dynastic sense of ‘granddaughter / female descendant’ of the dynasty’s founder (21:6 identifies her as Ahab’s daughter; compare 2 Kgs 8:26)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2CH-22-P1",
+      "is_poetry": false,
+      "analytical": "He also walked in [the] ways of [the] house of Ahab, for his mother was his counselor to act-wickedly.",
+      "literary": "He also walked in the ways of the house of Ahab, for his mother was his counselor in doing wickedly.",
+      "dynamic": "He also followed the ways of the house of Ahab, because his mother advised him to do wicked things.",
+      "exegetical_note": "Parallel 2 Kgs 8:27, expanded uniquely by Chronicles with the causal indictment כִּי אִמּוֹ הָיְתָה יוֹעַצְתּוֹ לְהַרְשִׁיעַ (‘for his mother was his counselor to act wickedly’). Feminine active participle יוֹעַצְתּוֹ (יָעַץ H3289, ‘his adviser / counselor’) pairs with Hiphil infinitive לְהַרְשִׁיעַ (רָשַׁע H7561, ‘to act wickedly’; Swete’s Septuagint σύμβουλος τοῦ ἁμαρτάνειν), spotlighting the queen mother Athaliah’s dominant political and religious influence at court."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2CH-22-P1",
+      "is_poetry": false,
+      "analytical": "And he did the evil in [the] eyes of YHWH, like [the] house of Ahab, for they were counselors to him after [the] death of his father, to his destruction.",
+      "literary": "He did what was evil in the eyes of Yahweh, just like the house of Ahab; for after his father’s death they served as his counselors, bringing about his ruin.",
+      "dynamic": "He did what was evil in the sight of Yahweh, just like the house of Ahab; for after his father’s death they became his advisers, leading to his ruin.",
+      "exegetical_note": "Covenant-evaluation idiom בְּעֵינֵי יְהוָה (‘in the eyes of Yahweh,’ H3068). Phrase לְמַשְׁחִית לוֹ (מַשְׁחִית H4889, ‘to his ruin / destruction’; Swete’s Septuagint τοῦ ἐξολεθρεῦσαι αὐτόν) foreshadows Ahaziah’s imminent demise alongside the house of Ahab in vv. 7–9. Notice the emphatic independent pronoun הֵמָּה (‘they,’ referring to the Omride relatives) repeating the counsel motif of v. 3 and v. 5."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2CH-22-P1",
+      "is_poetry": false,
+      "analytical": "He also walked in their counsel, and he went with Jehoram son of Ahab, king of Israel, to the battle against Hazael king of Aram at Ramoth-gilead; and the Arameans struck Joram.",
+      "literary": "He also followed their counsel and went with Jehoram the son of Ahab, king of Israel, to make war against Hazael king of Aram at Ramoth-gilead. And the Arameans wounded Joram.",
+      "dynamic": "He followed their advice as well and joined Joram son of Ahab, king of Israel, in going to war against Hazael king of Aram at Ramoth-gilead. There the Arameans wounded Joram,",
+      "exegetical_note": "Parallel 2 Kgs 8:28. Particle אֶת before יְהוֹרָם is the preposition ‘with’ (H854), not the direct-object marker. MT alternates in the very same verse between the full form יְהוֹרָם (‘Jehoram,’ H3088) and contracted יוֹרָם (‘Joram,’ H3141) for Ahab’s son (retained literally in the formal renderings and standardized to ‘Joram’ in the dynamic rendering to distinguish Israel’s king from Ahaziah’s father Jehoram of Judah). Gentilic הָרַמִּים (H7421) is an apheretic shortened spelling of הָאֲרַמִּים (‘the Arameans’; compare anarthrous אֲרַמִּים in 2 Kgs 8:28); Swete’s Septuagint mistakes it for a participle of רָמָה (‘shoot’) and renders οἱ τοξόται (‘the archers’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2CH-22-P1",
+      "is_poetry": false,
+      "analytical": "And he returned to be-healed in Jezreel because-of the wounds which they had struck him in Ramah when he fought with Hazael king of Aram. And Azariah [Ahaziah] son of Jehoram king of Judah went-down to see Jehoram son of Ahab in Jezreel, because he [was] sick.",
+      "literary": "So he returned to Jezreel to recover from the wounds struck upon him at Ramah while fighting Hazael king of Aram. And Azariah son of Jehoram, king of Judah, went down to visit Jehoram son of Ahab in Jezreel, because he was sick.",
+      "dynamic": "and he returned to Jezreel to recover from the wounds they had inflicted on him at Ramah while fighting Hazael king of Aram. Then Ahaziah son of Jehoram, king of Judah, went down to Jezreel to visit Joram son of Ahab, because he was incapacitated by his wounds.",
+      "exegetical_note": "Parallel 2 Kgs 8:29, containing three notable textual features: (1) MT reads כִּי הַמַּכִּים (‘because of the wounds,’ with masculine-ending plural of מַכָּה H4347), whereas 2 Kgs 8:29 and Swete’s Septuagint (ἀπὸ τῶν πληγῶν) read מִן־הַמַּכִּים (‘from the wounds’); (2) MT writes the plene spelling חֲזָהאֵל for Hazael (H2371) and shortened הָרָמָה (‘Ramah,’ H7414) for Ramoth-gilead; (3) most remarkably, MT writes וַעֲזַרְיָהוּ (‘and Azariah,’ H5838) instead of אֲחַזְיָהוּ (‘Ahaziah,’ H274)—a well-known scribal interchange of visually similar consonants (or assimilation to the brother named Azariah in 21:2), whereas Swete’s Septuagint (Ὀχοζείας), Syriac, Vulgate, 2 Kgs 8:29, and the surrounding verses (vv. 1–2, 7–11) all read ‘Ahaziah.’ The formal renderings faithfully retain MT ‘Azariah’ (with bracketed clarification in the analytical rendering), while the dynamic rendering clarifies to ‘Ahaziah’ for narrative continuity. Niphal infinitive בְּהִלָּחֲמוֹ derives from לָחַם II (H3898, ‘fight,’ not ‘eat’). Notice also that Swete’s Septuagint twice misreads ‘Jezreel’ (יִזְרְעֶאל) as Ἰσραήλ (‘Israel’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2CH-22-P1",
+      "is_poetry": false,
+      "analytical": "And from God was [the] downfall of Ahaziah in coming to Joram; for when he came, he went-out with Jehoram to [meet] Jehu son of Nimshi, whom YHWH had anointed to cut-off [the] house of Ahab.",
+      "literary": "Now Ahaziah’s downfall came from God through his visit to Joram; for upon arriving, he went out with Jehoram to meet Jehu son of Nimshi, whom Yahweh had anointed to cut off the house of Ahab.",
+      "dynamic": "It was God who brought about Ahaziah’s downfall through his visit to Joram. When Ahaziah arrived, he went out with Joram to meet Jehu son of Nimshi, whom Yahweh had anointed to wipe out the house of Ahab.",
+      "exegetical_note": "Hapax legomenon תְּבוּסָה (H8395, from בּוּס ‘trample down,’ hence ‘down-treading / ruin / downfall’; Swete’s Septuagint καταστροφή) expresses the Chronicler’s explicit theology of divine providence governing Ahaziah’s fateful visit (compare 10:15; 25:20). MT again alternates יוֹרָם and יְהוֹרָם in one verse. Jehu is termed ‘son [i.e., grandson] of Nimshi’ (compare 2 Kgs 9:2 ‘son of Jehoshaphat son of Nimshi’); כָּרַת (H3772, Hiphil לְהַכְרִית ‘to cut off’) echoes Elijah’s doom oracle against Ahab (1 Kgs 21:21)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2CH-22-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, as Jehu was executing-judgment with [the] house of Ahab, that he found [the] officials of Judah and [the] sons of [the] brothers of Ahaziah, ministering to Ahaziah, and he killed them.",
+      "literary": "And while Jehu was executing judgment on the house of Ahab, he found the officials of Judah and the sons of Ahaziah’s brothers, who attended Ahaziah, and he killed them.",
+      "dynamic": "While Jehu was carrying out judgment against the house of Ahab, he encountered the officials of Judah and the nephews of Ahaziah who were serving Ahaziah, and he put them to death.",
+      "exegetical_note": "Niphal infinitive construct כְּהִשָּׁפֵט (שָׁפַט H8199, ‘entering into / executing judgment’; Swete’s Septuagint ὡς ἐξεδίκησεν ‘as he avenged / executed vengeance’) interprets Jehu’s bloody coup (2 Kgs 9–10) as divine judicial retribution. Because Ahaziah’s own brothers had already been killed in the Arabian raid (21:17; 22:1), Chronicles carefully specifies בְּנֵי אֲחֵי אֲחַזְיָהוּ (‘the sons of Ahaziah’s brothers,’ i.e., his nephews; contrast 2 Kgs 10:13 ‘brothers/kinsmen of Ahaziah’ and Swete’s Septuagint τοὺς ἀδελφοὺς Ὀχοζεία). Piel participle מְשָׁרְתִים (שָׁרַת H8334, ‘attending / serving’) describes their royal court entourage."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2CH-22-P1",
+      "is_poetry": false,
+      "analytical": "And he sought Ahaziah, and they captured him while he [was] hiding-himself in Samaria, and brought him to Jehu and put him to death; and they buried him, for they said, “He [is the] son of Jehoshaphat, who sought YHWH with all his heart.” And [there was] no [one] for [the] house of Ahaziah to retain strength for [the] kingdom.",
+      "literary": "He searched for Ahaziah, and they captured him while he was hiding in Samaria, and brought him to Jehu and put him to death. They buried him, for they said, “He is the son of Jehoshaphat, who sought Yahweh with all his heart.” And the house of Ahaziah had no one with the strength to hold the kingdom.",
+      "dynamic": "Then Jehu searched for Ahaziah, and his men captured him while he was hiding in Samaria. They brought him to Jehu and executed him. Still, they gave him a burial, saying, “He is the grandson of Jehoshaphat, who sought Yahweh with all his heart.” After this, no one in the house of Ahaziah had the strength to hold on to the kingdom.",
+      "exegetical_note": "Summarizes Ahaziah’s capture and death concisely compared with 2 Kgs 9:27–28 (where Ahaziah flees via Beth-haggan, is struck at the ascent of Gur, dies at Megiddo, and is carried to Jerusalem for burial); ‘Samaria’ (שֹׁמְרוֹן, H8111) here may denote the northern kingdom’s territory as a whole (Swete’s Septuagint unexpectedly reads ἰατρευόμενον ‘being treated / healed’ for MT Hithpael participle מִתְחַבֵּא ‘hiding himself’). Notice the signature Chronicler tribute to Jehoshaphat using דָּרַשׁ (H1875, ‘seek [Yahweh] with all his heart’) and the distinctive Late Biblical Hebrew idiom עָצַר כֹּחַ (עָצַר H6113 + כֹּחַ H3581 ‘strength,’ meaning ‘retain power / have capacity’; compare 1 Chr 29:14; 2 Chr 13:20; 20:37)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2CH-22-P2",
+      "is_poetry": false,
+      "analytical": "Now Athaliah, mother of Ahaziah, saw that her son was-dead, and she arose and destroyed all [the] seed [offspring] of the kingdom belonging-to [the] house of Judah.",
+      "literary": "Now when Athaliah the mother of Ahaziah saw that her son was dead, she rose up and wiped out all the royal offspring of the house of Judah.",
+      "dynamic": "When Athaliah, the mother of Ahaziah, saw that her son was dead, she immediately set out to destroy the entire royal line of the house of Judah.",
+      "exegetical_note": "Parallel 2 Kgs 11:1. Critical lexical note on וַתְּדַבֵּר: rather than the common verb דָּבַר II (‘speak’), this Piel form is דָּבַר I (H1696, ‘subdue / destroy / wipe out,’ cognate with דֶּבֶר ‘pestilence’ and matching the semantic parallel וַתְּאַבֵּד ‘and she destroyed’ in 2 Kgs 11:1 as well as Swete’s Septuagint καὶ ἀπώλεσεν ‘and she destroyed’). Preserves זֶרַע (H2233, ‘seed / offspring’) and מַמְלָכָה (H4467, ‘kingdom / royal’). Chronicles adds לְבֵית יְהוּדָה (‘of the house of Judah’), heightening the existential threat to the Davidic covenant promise (21:7)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2CH-22-P2",
+      "is_poetry": false,
+      "analytical": "But Jehoshabeath, daughter of the king, took Joash son of Ahaziah and stole him from [the] midst of [the] sons of the king who were being-put-to-death, and put him and his nurse in [the] chamber of the beds. Thus Jehoshabeath, daughter of King Jehoram, wife of Jehoiada the priest—for she was [the] sister of Ahaziah—hid him from [the] face of Athaliah, so that she did not put him to death.",
+      "literary": "But Jehoshabeath, the daughter of the king, took Joash the son of Ahaziah and stole him away from among the king’s sons who were about to be put to death, and put him and his nurse in a bedchamber. Thus Jehoshabeath, the daughter of King Jehoram and wife of Jehoiada the priest—for she was the sister of Ahaziah—hid him from Athaliah, so that she did not put him to death.",
+      "dynamic": "But Jehoshabeath, the daughter of King Jehoram, took Ahaziah’s young son Joash and secretly rescued him from among the royal princes who were about to be slaughtered, placing him and his nurse in a bedroom storeroom. Because Jehoshabeath—who was the wife of Jehoiada the priest—was Ahaziah’s sister, she kept Joash hidden from Athaliah, so Athaliah could not kill him.",
+      "exegetical_note": "Parallel 2 Kgs 11:2. Chronicles spells the princess’s name יְהוֹשַׁבְעַת (‘Jehoshabeath,’ H3090, vs. יְהוֹשֶׁבַע ‘Jehosheba’ in 2 Kgs 11:2) and uniquely reveals that she was אֵשֶׁת יְהוֹיָדָע הַכֹּהֵן (‘the wife of Jehoiada the priest’), explaining how she had direct access to shelter the infant prince inside the temple complex. Hophal participle הַמּוּמָתִים (מוּת H4191, ‘those being put to death / marked for slaughter’) captures the desperate urgency of the rescue. Phrase חֲדַר הַמִּטּוֹת (‘chamber of the beds,’ Swete’s Septuagint ταμεῖον κλινῶν) likely denotes an interior palace or temple storeroom for bedding and mattresses. Note the long parenthetical identification interrupting וַתַּסְתִּירֵהוּ (‘and she hid him’) and its complement מִפְּנֵי עֲתַלְיָהוּ (‘from the face of Athaliah’; Swete’s Septuagint repeats καὶ ἔκρυψεν αὐτόν to resume the syntax)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2CH-22-P2",
+      "is_poetry": false,
+      "analytical": "And he was with them in [the] house of God, hiding-himself six years, while Athaliah [was] reigning over the land.",
+      "literary": "And he remained with them six years, hidden in the house of God, while Athaliah reigned over the land.",
+      "dynamic": "Joash stayed hidden with them in the temple of God for six years, while Athaliah ruled over the land.",
+      "exegetical_note": "Reads בְּבֵית הָאֱלֹהִים (‘in the house of God,’ replacing בֵּית יְהוָה of 2 Kgs 11:3). MT plural אִתָּם (‘with them,’ i.e., Jehoshabeath and Jehoiada; contrast 2 Kgs 11:3 singular אִתָּהּ ‘with her’ and Swete’s Septuagint μετ᾽ αὐτοῦ ‘with him’) underscores the priestly couple’s joint guardianship. Feminine active participle מֹלֶכֶת (מָלַךְ H4427, ‘reigning’) marks the six-year usurpation of Athaliah, the only woman to rule Judah, while the sole surviving heir of David grew safely inside the sanctuary."
+    }
+  ]
+}

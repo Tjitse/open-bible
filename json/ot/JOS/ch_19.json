@@ -1,0 +1,512 @@
+{
+  "book_code": "JOS",
+  "book_name": "Joshua",
+  "chapter": 19,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JOS-19-P1",
+      "title": "The Allotment of Simeon",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "JOS-19-P2",
+      "title": "The Allotment of Zebulun",
+      "start_verse": 10,
+      "end_verse": 16
+    },
+    {
+      "id": "JOS-19-P3",
+      "title": "The Allotment of Issachar",
+      "start_verse": 17,
+      "end_verse": 23
+    },
+    {
+      "id": "JOS-19-P4",
+      "title": "The Allotment of Asher",
+      "start_verse": 24,
+      "end_verse": 31
+    },
+    {
+      "id": "JOS-19-P5",
+      "title": "The Allotment of Naphtali",
+      "start_verse": 32,
+      "end_verse": 39
+    },
+    {
+      "id": "JOS-19-P6",
+      "title": "The Allotment of Dan",
+      "start_verse": 40,
+      "end_verse": 48
+    },
+    {
+      "id": "JOS-19-P7",
+      "title": "Joshua’s Inheritance and the Completion of the Land Division",
+      "start_verse": 49,
+      "end_verse": 51
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JOS-19-P1",
+      "is_poetry": false,
+      "analytical": "And the second lot went-forth for Simeon, for [the] tribe of [the] sons of Simeon according-to their clans; and their inheritance was in [the] midst of [the] inheritance of [the] sons of Judah.",
+      "literary": "Then the second lot came out for Simeon, for the tribal clans of Simeon; their inheritance lay inside the inheritance of Judah’s sons.",
+      "dynamic": "The second lot fell to the tribe of Simeon, allotted by its clans. Their ancestral land lay inside the territory already assigned to the tribe of Judah.",
+      "exegetical_note": "WLC opens the first of seven Masoretic paragraph breaks in Joshua 19 (vv. 1, 10, 17, 24, 32, 40, 49—one for each of the final six tribes plus Joshua’s personal inheritance). CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JOSHUA 19: 51 strictly prose verses (0 poetic verses, 0 line breaks), 485 WLC tokens, strictly 2× H3068 (יְהוָה: vv. 50, 51), 0× H3069/H430/H136/H410, 2 Ketiv/Qere pairs (vv. 22, 29), 7 WLC paragraph starts (vv. 1, 10, 17, 24, 32, 40, 49), and 51/51 Swete LXX aligned (with major LXX variants/additions at 19:47–48). Zero archaeologically provenanced Qumran biblical manuscripts survive for Joshua 19. Simeon’s absorption within Judah’s Negeb district (vv. 1, 9; echoing 15:26–32, 42 and 1 Chr 4:28–33) fulfills Jacob’s poetic oracle that Simeon would be ‘divided in Jacob and scattered in Israel’ (Gen 49:7). Locked glossary terms: גּוֹרָל (‘lot,’ H1486), מַטֵּה (‘tribe,’ H4294, overriding ‘staff; rod’), and נַחֲלָה (‘inheritance,’ H5159)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JOS-19-P1",
+      "is_poetry": false,
+      "analytical": "And they had in their inheritance: Beersheba, and Sheba, and Moladah,",
+      "literary": "They received in their inheritance Beersheba, Sheba, Moladah,",
+      "dynamic": "Their inheritance included Beersheba, Sheba, Moladah,",
+      "exegetical_note": "Opens Simeon’s first group of southern Negeb towns (vv. 2–6; cf. Judah’s Negeb list in 15:26–32). Textual/counting note: MT’s pair בְּאֵר־שֶׁבַע וְשֶׁבַע (‘Beersheba, and Sheba’) yields fourteen town names across vv. 2–6 against the summary total ‘thirteen cities’ in v. 6—suggesting either that וְשֶׁבַע is an explanatory doublet/dittography for Beersheba (absent in 1 Chr 4:28) or an alternate vocalization of ‘Shema’ (שְׁמָע in 15:26, supported by Swete LXX Βηρσάβεε καὶ Σάμαα)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JOS-19-P1",
+      "is_poetry": false,
+      "analytical": "and Hazar-shual, and Balah, and Ezem,",
+      "literary": "Hazar-shual, Balah, and Ezem,",
+      "dynamic": "Hazar-shual, Balah, and Ezem,",
+      "exegetical_note": "Three Negeb settlements paralleled in Judah’s register (15:28–29) and 1 Chr 4:28–29: Hazar-shual (חֲצַר שׁוּעָל, H2705, ‘Village of the Fox’), Balah (בָּלָה, H1088, corresponding to Baalah in 15:29 and Bilhah in 1 Chr 4:29), and Ezem (עָצֶם, H6107, pausal vocalization of עֶצֶם)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JOS-19-P1",
+      "is_poetry": false,
+      "analytical": "and Eltolad, and Bethul, and Hormah,",
+      "literary": "Eltolad, Bethul, and Hormah,",
+      "dynamic": "Eltolad, Bethul, and Hormah,",
+      "exegetical_note": "Continues the Negeb town list: Eltolad (אֶלְתּוֹלַד, H513; ‘Tolad’ in 1 Chr 4:29), Bethul (בְּתוּל, H1329; ‘Chesil’ in 15:30 and ‘Bethuel’ in 1 Chr 4:30), and Hormah (חָרְמָה, H2767, overriding automated OSHB gloss ‘asylum’; ancient Zephath devoted to destruction in Num 21:3; Judg 1:17)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JOS-19-P1",
+      "is_poetry": false,
+      "analytical": "and Ziklag, and Beth-marcaboth, and Hazar-susah,",
+      "literary": "and Ziklag, Beth-marcaboth, and Hazar-susah,",
+      "dynamic": "along with Ziklag, Beth-marcaboth, and Hazar-susah,",
+      "exegetical_note": "Three southwestern border settlements: Ziklag (צִקְלַג, H6860, later granted to David by Achish of Gath in 1 Sam 27:6), Beth-marcaboth (בֵּית־הַמַּרְכָּבוֹת, H1024, overriding automated gloss ‘place of chariots’; corresponds to Madmannah in 15:31), and Hazar-susah (חֲצַר סוּסָה, H2701, literally ‘Enclosure of the Mare’; ‘Hazar-susim’ in 1 Chr 4:31, corresponding to Sansannah in 15:31)—names suggestive of royal chariot/horse relay stations on the trade route toward Egypt."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JOS-19-P1",
+      "is_poetry": false,
+      "analytical": "and Beth-lebaoth, and Sharuhen—thirteen cities and their villages;",
+      "literary": "Beth-lebaoth, and Sharuhen—thirteen towns with their villages;",
+      "dynamic": "Beth-lebaoth, and Sharuhen—thirteen towns in all, with their surrounding villages;",
+      "exegetical_note": "Closes Simeon’s first group of thirteen towns (see v. 2 note on the Beersheba/Sheba doublet): Beth-lebaoth (בֵּית לְבָאוֹת, H1034, overriding automated gloss ‘place of lioness’; ‘Lebaoth’ in 15:32 and ‘Beth-biri’ in 1 Chr 4:31) and Sharuhen (שָׁרוּחֶן, H8287, a famed Hyksos fortress besieged by Pharaoh Ahmose I, corresponding to Shilhim in 15:32 and Shaaraim in 1 Chr 4:31; Swete LXX translates καὶ οἱ ἀγροὶ αὐτῶν ‘and their fields,’ reading שָׂדוֹתֵיהֶן)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JOS-19-P1",
+      "is_poetry": false,
+      "analytical": "Ain, Rimmon, and Ether, and Ashan—four cities and their villages,",
+      "literary": "also Ain, Rimmon, Ether, and Ashan—four towns with their villages,",
+      "dynamic": "and also Ain, Rimmon, Ether, and Ashan—four towns with their surrounding villages,",
+      "exegetical_note": "Lists Simeon’s second group of four towns (matching 15:32, 42 and 1 Chr 4:32). Notice MT counts עַיִן (‘Ain,’ H5871) and רִמּוֹן (‘Rimmon,’ H7417) separately to total four cities (alongside Ether and Ashan), whereas Neh 11:29 merges them into compound ‘En-rimmon’ (reflected in Swete LXX’s Ἐρεμμών, which then inserts Θαλχά ‘Tochen’ [cf. 1 Chr 4:32] to preserve the count of four)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JOS-19-P1",
+      "is_poetry": false,
+      "analytical": "and all the villages which [were] around these cities as-far-as Baalath-beer, Ramah of [the] Negeb [South]. This [is the] inheritance of [the] tribe of [the] sons of Simeon according-to their clans.",
+      "literary": "together with all the villages around these towns as far as Baalath-beer, Ramah of the Negeb. This was the inheritance of the tribe of the sons of Simeon according to their clans.",
+      "dynamic": "along with all the surrounding villages extending as far as Baalath-beer, also known as Ramah of the Negeb. This was the ancestral land of the tribe of Simeon, allotted by its clans.",
+      "exegetical_note": "Extends Simeon’s pastoral village network to Baalath-beer (בַּעֲלַת בְּאֵר, H1192, overriding automated gloss ‘mistress of a well’; called Baal in 1 Chr 4:33), further specified in apposition as רָאמַת נֶגֶב (‘Ramah of the Negeb / Ramath-negeb,’ H7414 + H5045, cf. 1 Sam 30:27). Locked glossary terms: נַחֲלַת (‘inheritance,’ H5159) and מַטֵּה (‘tribe,’ H4294)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JOS-19-P1",
+      "is_poetry": false,
+      "analytical": "Out-of [the] portion [measured-tract] of [the] sons of Judah [was the] inheritance of [the] sons of Simeon, for [the] share of [the] sons of Judah was too-large for them; so [the] sons of Simeon received-[their]-inheritance in [the] midst of their inheritance.",
+      "literary": "Simeon’s inheritance was drawn from Judah’s portion, because Judah’s share proved too large for them; so Simeon’s sons received an inheritance within the inheritance of Judah.",
+      "dynamic": "Simeon’s ancestral land was carved out of Judah’s territory because Judah’s share was larger than they needed; so the Simeonites received their inheritance right inside Judah’s borders.",
+      "exegetical_note": "Explains the exceptional enclave status of Simeon (cf. 19:1): Judah’s vast southern expanse proved רַב מֵהֶם (‘too large for them,’ comparative מִן). THREE CRITICAL OSHB OVERRIDES: (1) מֵחֶבֶל (חֶבֶל I H2256, ‘from the measured tract / portion’) strictly overrides homograph gloss ‘pain; pang’; (2) חֵלֶק (חֵלֶק II H2506, ‘share/portion’) strictly overrides ‘smoothness; seductiveness’; (3) רַב (H7227, ‘large/great’) overrides ‘chief.’"
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JOS-19-P2",
+      "is_poetry": false,
+      "analytical": "And the third lot came-up for [the] sons of Zebulun according-to their clans; and [the] border of their inheritance extended as-far-as Sarid.",
+      "literary": "Then the third lot came up for the sons of Zebulun according to their clans, and their inherited border extended to Sarid.",
+      "dynamic": "The third lot came up for the tribe of Zebulun, by its clans. The boundary of their inheritance reached as far as Sarid.",
+      "exegetical_note": "WLC opens the second Masoretic paragraph break of ch. 19, introducing the northern Galilean tribe of Zebulun (vv. 10–16), situated in the fertile Lower Galilee hills between Mount Carmel and the Sea of Galilee. Anchor point שָׂרִיד (‘Sarid,’ H8301, identified with Tel Shadud on the northern edge of the Jezreel Valley; Swete LXX transcribes Ἐσεδεκγωλά, reading a dalet/resh shift as in v. 12 Σεδδούκ) serves as the pivot from which the border runs both west (v. 11) and east (vv. 12–14)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JOS-19-P2",
+      "is_poetry": false,
+      "analytical": "And their border went-up seaward [westward] and [to] Maralah, and touched Dabbesheth, and touched the torrent-valley [wadi] which [is] before [east-of] Jokneam.",
+      "literary": "Their border ascended westward to Maralah, touched Dabbesheth, and reached the brook that lies east of Jokneam.",
+      "dynamic": "From there their border went westward to Maralah, reached Dabbesheth, and extended to the wadi facing Jokneam.",
+      "exegetical_note": "Traces Zebulun’s southwestern border from Sarid westward along the edge of the Jezreel Valley past Maralah (מַרְעֲלָה, H4831) and Dabbesheth (דַּבָּשֶׁת, H1708, overriding automated OSHB gloss ‘hump’; Swete LXX reads Βαιθαραβά) to the wadi (הַנַּחַל, the Kishon stream) facing Jokneam (יָקְנְעָם, H3362, Tel Yoqneam at the Carmel pass, overriding ‘forasmuch as’ on עַל H5921)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JOS-19-P2",
+      "is_poetry": false,
+      "analytical": "Then it turned from Sarid eastward toward [the] rising of the sun to [the] border of Chisloth-tabor, and went-forth to Daberath, and went-up [to] Japhia.",
+      "literary": "Then it turned from Sarid eastward toward the sunrise to the border of Chisloth-tabor, went out to Daberath, and ascended to Japhia.",
+      "dynamic": "Returning to Sarid, the border ran eastward toward the sunrise as far as the border of Chisloth-tabor, continued to Daberath, and climbed up to Japhia.",
+      "exegetical_note": "Resumes from pivot point Sarid going east (קֵדְמָה מִזְרַח הַשֶּׁמֶשׁ, emphatic pleonasm ‘eastward toward the rising of the sun’) to Chisloth-tabor (כִּסְלֹת תָּבֹר, H3696, modern Iksal on the western flank of Mount Tabor), Daberath (הַדָּבְרַת, H1705, modern Daburiyya, later an Issacharite Levitical town in 21:28), and Japhia (יָפִיעַ, H3309, modern Yafa southwest of Nazareth). Overrides ‘forasmuch as’ on עַל (H5921)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JOS-19-P2",
+      "is_poetry": false,
+      "analytical": "And from there it passed-over eastward toward [the] sunrise to Gath-hepher, to Eth-kazin, and went-forth [to] Rimmon, which bends [curves] toward Neah.",
+      "literary": "From there it passed eastward toward the sunrise to Gath-hepher and Eth-kazin, and went out to Rimmon, curving toward Neah.",
+      "dynamic": "From there it continued eastward to Gath-hepher and Eth-kazin, then ran on to Rimmon and curved toward Neah.",
+      "exegetical_note": "Follows Zebulun’s eastern ridge past Gath-hepher (גִּתָּה חֵפֶר with directive הָ, H1662, overriding automated gloss ‘wine-press of digging’—later famed as the hometown of the prophet Jonah in 2 Kgs 14:25), Eth-kazin (עִתָּה קָצִין, H6278, with directive הָ), and Galilean Rimmon (רִמּוֹן, H7417, modern Rummanah, distinct from Simeonite Rimmon in 19:7). Rare Pual participle הַמְּתֹאָר (תָּאַר H8388, ‘which is marked/curved/bent toward’ Neah [הַנֵּעָה, H5269]) is transliterated by Swete LXX as a proper town name (Ἁμαθάρ)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JOS-19-P2",
+      "is_poetry": false,
+      "analytical": "And the border turned-around it on [the] north [to] Hannathon; and its outgoings [limits] were [at the] Valley of Iphtah-el—",
+      "literary": "Then the border turned around it on the north to Hannathon, and it reached its terminus at the Valley of Iphtah-el—",
+      "dynamic": "Then the border swung around Neah on the north to Hannathon and ended at the Valley of Iphtah-el.",
+      "exegetical_note": "Completes Zebulun’s northern arc past Hannathon (חַנָּתֹן, H2615, modern Tel Hannaton in the Beit Netofa Valley, attested in the Amarna letters as Ḫinnatuni) to גֵּי יִפְתַּח־אֵל (‘the Valley of Iphtah-el,’ H1516 + H3317, overriding automated gloss ‘God openeth’; modern Wadi el-Malik, marking the junction with Asher in 19:27)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JOS-19-P2",
+      "is_poetry": false,
+      "analytical": "and Kattath, and Nahalal, and Shimron, and Idalah, and Bethlehem—twelve cities and their villages.",
+      "literary": "along with Kattath, Nahalal, Shimron, Idalah, and Bethlehem—twelve towns with their villages.",
+      "dynamic": "Zebulun’s territory also included Kattath, Nahalal, Shimron, Idalah, and Bethlehem—twelve towns in all, with their surrounding villages.",
+      "exegetical_note": "Appends five interior towns of Zebulun: Kattath (קַטָּת, H7005; likely Kitron of Judg 1:30), Nahalal (נַהֲלָל, H5096; Levitical city in 21:35), Shimron (שִׁמְרוֹן, H8110; royal Canaanite city from 11:1; 12:20), Idalah (יִדְאֲלָה, H3030), and Galilean Bethlehem (בֵּית לָחֶם, H1035, modern Beit Lahm northwest of Nazareth—distinct from Bethlehem of Judah, and likely the hometown of judge Ibzan in Judg 12:8–10). Notice the summary count ‘twelve cities’ (omitted in Swete LXX, which also corrupts Idalah to Ἰερειχώ) encompasses key towns named across vv. 10–15."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JOS-19-P2",
+      "is_poetry": false,
+      "analytical": "This [is the] inheritance of [the] sons of Zebulun according-to their clans—these cities and their villages.",
+      "literary": "Such was the inheritance of Zebulun’s sons, by their clans—these towns and their villages.",
+      "dynamic": "This was the ancestral land of the tribe of Zebulun, allotted by its clans—these towns and their surrounding villages.",
+      "exegetical_note": "Standard tribal closing formula pairing locked נַחֲלַת (‘inheritance,’ H5159) with הֶעָרִים הָאֵלֶּה וְחַצְרֵיהֶן (‘these cities and their villages,’ H5892 + H2691)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JOS-19-P3",
+      "is_poetry": false,
+      "analytical": "For Issachar the fourth lot went-forth, for [the] sons of Issachar according-to their clans.",
+      "literary": "The fourth lot came out for Issachar, for the sons of Issachar according to their clans.",
+      "dynamic": "The fourth lot fell to the tribe of Issachar, allotted by its clans.",
+      "exegetical_note": "WLC opens the third Masoretic paragraph break of ch. 19, introducing Issachar (vv. 17–23), whose fertile territory spanned the eastern Jezreel Valley and Lower Galilee plateau from Mount Tabor down to the Jordan. Fronted prepositional phrase לְיִשָּׂשכָר יָצָא הַגּוֹרָל הָרְבִיעִי (‘For Issachar came out the fourth lot,’ locked גּוֹרָל H1486) varies the standard opening word order (cf. 19:32, 40)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JOS-19-P3",
+      "is_poetry": false,
+      "analytical": "And their territory [border] was toward Jezreel, and Chesulloth, and Shunem,",
+      "literary": "Their territory included Jezreel, Chesulloth, Shunem,",
+      "dynamic": "Their allotted region covered Jezreel, Chesulloth, and Shunem,",
+      "exegetical_note": "Unlike most tribal descriptions that separate border lines from town lists, Issachar’s allotment (vv. 18–22) weaves towns directly into its territorial extent (גְּבוּלָם): Jezreel (יִזְרְעֶאלָה with directive הָ, H3157, overriding automated gloss ‘God soweth,’ later a winter royal residence of Israel’s kings in 1 Kgs 18:45; 21:1), Chesulloth (הַכְּסוּלֹת, H3694, cf. Chisloth-tabor in 19:12), and Shunem (שׁוּנֵם, H7766, home of Abishag and the Shunammite woman in 1 Kgs 1:3; 2 Kgs 4:8)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JOS-19-P3",
+      "is_poetry": false,
+      "analytical": "and Hapharaim, and Shion, and Anaharath,",
+      "literary": "Hapharaim, Shion, and Anaharath,",
+      "dynamic": "Hapharaim, Shion, and Anaharath,",
+      "exegetical_note": "Three towns in eastern Lower Galilee and the Jezreel plain: Hapharaim (חֲפָרַיִם, H2663, attested in Pharaoh Shoshenq I’s Karnak campaign list), Shion (שִׁיאֹן, H7866), and Anaharath (אֲנָחֲרַת, H588, attested in Thutmose III’s and Amenhotep II’s Egyptian lists, modern Tel Rekhesh)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JOS-19-P3",
+      "is_poetry": false,
+      "analytical": "and Rabbith, and Kishion, and Ebez,",
+      "literary": "Rabbith, Kishion, and Ebez,",
+      "dynamic": "Rabbith, Kishion, and Ebez,",
+      "exegetical_note": "Continues Issachar’s town register: Rabbith (הָרַבִּית, H7245, with definite article; Swete LXX Δαβειρών reflects a resh/dalet interchange), Kishion (קִשְׁיוֹן, H7191, later a Levitical city in 21:28), and Ebez (אָבֶץ, H77, pausal vocalization of אֶבֶץ)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JOS-19-P3",
+      "is_poetry": false,
+      "analytical": "and Remeth, and En-gannim, and En-haddah, and Beth-pazzez.",
+      "literary": "as well as Remeth, En-gannim, En-haddah, and Beth-pazzez.",
+      "dynamic": "as well as Remeth, En-gannim, En-haddah, and Beth-pazzez.",
+      "exegetical_note": "Four Issacharite towns: Remeth (רֶמֶת, H7432, overriding automated gloss ‘Heights; Ramôth’; corresponding to Levitical Jarmuth in 21:29 and Ramoth in 1 Chr 6:73), En-gannim (עֵין־גַּנִּים, H5873, ‘Spring of Gardens,’ modern Jenin, Levitical city in 21:29), En-haddah (עֵין חַדָּה, H5876), and Beth-pazzez (בֵּית פַּצֵּץ, H1048, overriding ‘place of dispersion’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JOS-19-P3",
+      "is_poetry": false,
+      "analytical": "And the border touched Tabor, and Shahazimah, and Beth-shemesh; and [the] outgoings [limits] of their border were [at] the Jordan—sixteen cities and their villages.",
+      "literary": "The border also reached Tabor, Shahazimah, and Beth-shemesh, and their border ended at the Jordan—sixteen towns with their villages.",
+      "dynamic": "Their border touched Tabor, Shahazimah, and Beth-shemesh, and ended at the Jordan River—sixteen towns in all, with their surrounding villages.",
+      "exegetical_note": "MASORETIC KETIV/QERE (19:22, #25 of 32 pairs in Joshua): Ketiv writes ושחצומה (‘and Shahazumah’) while Qere reads וְשַׁחֲצִימָה (‘and Shahazimah,’ H7831—a classic waw/yod orthographic interchange); all primary tiers follow Qere ‘Shahazimah’ (Swete LXX diverges to ἐπὶ Σαλεὶμ κατὰ θάλασσαν). Pairs Mount Tabor (תָּבוֹר, H8396) with northern Beth-shemesh (בֵּית שֶׁמֶשׁ, H1053, overriding automated gloss ‘sun-temple,’ distinct from Judahite Beth-shemesh in 15:10 and Naphtalite Beth-shemesh in 19:38). Notice the exact tally of sixteen towns across vv. 18–22 (13 in vv. 18–21 plus Tabor, Shahazimah, and Beth-shemesh in v. 22 = 16; Swete LXX omits the summary count)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JOS-19-P3",
+      "is_poetry": false,
+      "analytical": "This [is the] inheritance of [the] tribe of [the] sons of Issachar according-to their clans—the cities and their villages.",
+      "literary": "Such was the inheritance of the tribe of Issachar’s sons, by their clans—these towns and their villages.",
+      "dynamic": "This was the ancestral land of the tribe of Issachar, allotted by its clans—these towns and their surrounding villages.",
+      "exegetical_note": "Standard tribal closing formula pairing locked נַחֲלַת (‘inheritance,’ H5159) and מַטֵּה (‘tribe,’ H4294) with הֶעָרִים וְחַצְרֵיהֶן (‘the cities and their villages,’ H5892 + H2691)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JOS-19-P4",
+      "is_poetry": false,
+      "analytical": "And the fifth lot went-forth for [the] tribe of [the] sons of Asher according-to their clans.",
+      "literary": "Then the fifth lot came out for the tribe of the sons of Asher according to their clans.",
+      "dynamic": "The fifth lot fell to the tribe of Asher, allotted by its clans.",
+      "exegetical_note": "WLC opens the fourth Masoretic paragraph break of ch. 19, turning to Asher (vv. 24–31), whose fertile coastal strip and western Galilean hills stretched from Mount Carmel northward toward Phoenician Tyre and Sidon (cf. Jacob’s blessing of rich food in Gen 49:20 and Moses’s blessing in Deut 33:24–25). Locked גּוֹרָל (‘lot,’ H1486) and מַטֵּה (‘tribe,’ H4294)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JOS-19-P4",
+      "is_poetry": false,
+      "analytical": "And their territory [border] was Helkath, and Hali, and Beten, and Achshaph,",
+      "literary": "Their territory included Helkath, Hali, Beten, Achshaph,",
+      "dynamic": "Their allotted region covered Helkath, Hali, Beten, and Achshaph,",
+      "exegetical_note": "Four towns along Asher’s southern inland edge bordering the plain of Acco: Helkath (חֶלְקַת, H2520, overriding automated gloss ‘portion; possession,’ later a Levitical city in 21:31), Hali (חֲלִי, H2482), Beten (בֶּטֶן, H991), and Achshaph (אַכְשָׁף, H407, royal Canaanite city from 11:1; 12:20)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JOS-19-P4",
+      "is_poetry": false,
+      "analytical": "and Allammelech, and Amad, and Mishal; and it touched Carmel on-the-west [seaward] and Shihor-libnath.",
+      "literary": "Allammelech, Amad, and Mishal. On the west it touched Carmel and Shihor-libnath,",
+      "dynamic": "Allammelech, Amad, and Mishal. On the west, the border touched Mount Carmel and Shihor-libnath.",
+      "exegetical_note": "Continues Asher’s southern boundary with Allammelech (אַלַמֶּלֶךְ, H487), Amad (עַמְעָד, H6008), and Mishal (מִשְׁאָל, H4861, Levitical city in 21:30), reaching Mount Carmel (כַּרְמֶל, H3760) toward the Mediterranean (הַיָּמָּה) and Shihor-libnath (שִׁיחוֹר לִבְנָת, H7884, probably the Crocodile River / Nahal Taninim or Kishon south of Carmel, sharing Asher’s frontier with Manasseh, cf. 17:10)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JOS-19-P4",
+      "is_poetry": false,
+      "analytical": "Then it turned toward [the] rising of the sun [to] Beth-dagon, and touched Zebulun and [the] Valley of Iphtah-el northward [to] Beth-emek and Neiel, and went-forth to Cabul on [the] left [north],",
+      "literary": "then turned toward the sunrise to Beth-dagon, touched Zebulun and the Valley of Iphtah-el northward to Beth-emek and Neiel, and went out to Cabul on the north,",
+      "dynamic": "From there it turned eastward to Beth-dagon, met Zebulun and the Valley of Iphtah-el, ran northward to Beth-emek and Neiel, and extended north to Cabul,",
+      "exegetical_note": "Traces Asher’s eastern inland boundary bordering Zebulun: Beth-dagon (בֵּית דָּגֹן, H1016, overriding automated gloss ‘house; temple of Dagon,’ northern Galilean site distinct from Judahite Beth-dagon in 15:41), Valley of Iphtah-el (cf. 19:14, overriding ‘God openeth’), Beth-emek (בֵּית הָעֵמֶק, H1025, overriding ‘valley-house’), Neiel (נְעִיאֵל, H5272), and Cabul (כָּבוּל, H3521, modern Kabul southeast of Acco, later giving its name to the district Solomon ceded to Hiram of Tyre in 1 Kgs 9:13). Directional idiom: מִשְּׂמֹאל (literally ‘on the left,’ H8040) means ‘on the north’ when facing the rising sun (converse of ‘right hand = south’ in 17:7)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JOS-19-P4",
+      "is_poetry": false,
+      "analytical": "and Ebron, and Rehob, and Hammon, and Kanah, as-far-as Great Sidon.",
+      "literary": "continuing to Ebron, Rehob, Hammon, and Kanah, as far as Great Sidon.",
+      "dynamic": "continuing through Ebron, Rehob, Hammon, and Kanah, all the way up to Great Sidon.",
+      "exegetical_note": "Pushes Asher’s northern claim into southern Phoenicia: Ebron (עֶבְרֹן, H5683—note parallel Levitical lists in Josh 21:30 and 1 Chr 6:74 read עַבְדּוֹן ‘Abdon,’ a classic resh/dalet graphic interchange), Rehob (רְחֹב, H7340), Hammon (חַמּוֹן, H2540, overriding automated gloss ‘hot’), northern Kanah (קָנָה, H7071, modern Qana southeast of Tyre), up to צִידוֹן רַבָּה (‘Great Sidon,’ H6721 + H7227, overriding ‘chief,’ the premier Phoenician port city, cf. 11:8; 13:6)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JOS-19-P4",
+      "is_poetry": false,
+      "analytical": "Then the border turned [to] Ramah, and as-far-as [the] fortified city of Tyre; then the border turned [to] Hosah, and its outgoings [limits] were at-the-sea from [the] tract [region] of Achzib;",
+      "literary": "Then the border turned to Ramah, reaching the fortified city of Tyre; then the border turned to Hosah and ended at the sea in the region of Achzib—",
+      "dynamic": "Then the border turned back toward Ramah and reached the fortified city of Tyre, turned again to Hosah, and ended at the Mediterranean Sea near the coastal district of Achzib.",
+      "exegetical_note": "MASORETIC KETIV/QERE (19:29, #26 of 32 pairs in Joshua): Ketiv writes yiqtol/wayyiqtol ויהיו while Qere reads standard boundary-formula weqatal וְהָיוּ (‘and they were,’ H1961, matching plural תֹצְאֹתָיו); primary tiers follow Qere. Traces the northwestern frontier past Galilean Ramah (הָרָמָה, H7414), עִיר מִבְצַר־צֹר (‘the fortified city of Tyre,’ H5892 + H4013 + H6865—marking the earliest biblical mention of famed Phoenician Tyre!), and Hosah (חֹסָה, H2621, overriding automated gloss ‘refuge,’ Assyrian Ušu/Palaetyrus on the mainland opposite island Tyre). CRITICAL OSHB OVERRIDE & TEXTUAL NOTE: Phrase מֵחֶבֶל אַכְזִיבָה (‘from the region/tract of Achzib,’ H2256 + H392) strictly overrides homograph gloss ‘pain; pang’ on חֶבֶל; many scholars note that Swete LXX ἀπὸ Λὲβ καὶ Ἐχοζόβ and Judg 1:31 suggest an original place name מַחֲלֵב (‘Mahalab’ and Achzib), while MT vocalizes standard geographic חֶבֶל (‘coastal tract/region’)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JOS-19-P4",
+      "is_poetry": false,
+      "analytical": "and Ummah, and Aphek, and Rehob—twenty-two cities and their villages.",
+      "literary": "also Ummah, Aphek, and Rehob—twenty-two towns with their villages.",
+      "dynamic": "The territory also included Ummah, Aphek, and Rehob—twenty-two towns in all, with their surrounding villages.",
+      "exegetical_note": "Concludes Asher’s register with Ummah (עֻמָה, H5981—likely Acco [עַכּוֹ] of Judg 1:31 via graphic corruption of כ to מ, reflected partially in Swete LXX Ἀρχώβ), Aphek (אֲפֵק, H663, Tel Afek / Kurdane in the Acco plain, cf. Judg 1:31), and Rehob (רְחֹב, H7340, distinct from or summarizing the town in v. 28). Note that Swete LXX omits the summary count ‘twenty-two cities and their villages.’"
+    },
+    {
+      "verse": 31,
+      "pericope_id": "JOS-19-P4",
+      "is_poetry": false,
+      "analytical": "This [is the] inheritance of [the] tribe of [the] sons of Asher according-to their clans—these cities and their villages.",
+      "literary": "Such was the inheritance of the tribe of Asher’s sons, by their clans—these towns and their villages.",
+      "dynamic": "This was the ancestral land of the tribe of Asher, allotted by its clans—these towns and their surrounding villages.",
+      "exegetical_note": "Standard tribal closing formula pairing locked נַחֲלַת (‘inheritance,’ H5159) and מַטֵּה (‘tribe,’ H4294) with הֶעָרִים הָאֵלֶּה וְחַצְרֵיהֶן (‘these cities and their villages’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "JOS-19-P5",
+      "is_poetry": false,
+      "analytical": "For [the] sons of Naphtali the sixth lot went-forth, for [the] sons of Naphtali according-to their clans.",
+      "literary": "The sixth lot came out for the sons of Naphtali, for the sons of Naphtali according to their clans.",
+      "dynamic": "The sixth lot fell to the tribe of Naphtali, allotted by its clans.",
+      "exegetical_note": "WLC opens the fifth Masoretic paragraph break of ch. 19, introducing Naphtali (vv. 32–39), whose territory occupied eastern Upper and Lower Galilee along the upper Jordan Valley and western shore of the Sea of Chinnereth (Galilee). Locked גּוֹרָל (‘lot,’ H1486)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "JOS-19-P5",
+      "is_poetry": false,
+      "analytical": "And their border was from Heleph, from [the] oak in Zaanannim, and Adami-nekeb, and Jabneel, as-far-as Lakkum; and its outgoings [limits] were [at] the Jordan.",
+      "literary": "Their border ran from Heleph, from the oak in Zaanannim, past Adami-nekeb and Jabneel as far as Lakkum, and ended at the Jordan.",
+      "dynamic": "Their border began at Heleph and the great oak tree in Zaanannim, ran past Adami-nekeb and Jabneel to Lakkum, and ended at the Jordan River.",
+      "exegetical_note": "Traces Naphtali’s southern boundary from western Lower Galilee eastward to the Jordan south of the Sea of Galilee: Heleph (חֵלֶף, H2501), אֵלוֹן בְּצַעֲנַנִּים (‘the oak/terebinth in Zaanannim,’ H438 + H6815, landmark tree later marking the camp of Heber the Kenite in Judg 4:11), Adami-nekeb (אֲדָמִי הַנֶּקֶב, H129 + H5346, overriding automated gloss ‘pass’—taken either as one hyphenated site or two adjacent towns), Galilean Jabneel (יַבְנְאֵל, H2995, overriding ‘Ēl causeth to build,’ modern Tell en-Naam), and Lakkum (לַקּוּם, H3946, near the Jordan)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "JOS-19-P5",
+      "is_poetry": false,
+      "analytical": "Then the border turned westward [seaward] [to] Aznoth-tabor, and went-forth from there to Hukkok; and it touched Zebulun on-the-south, and Asher it touched on-the-west [sea], and Judah [at] the Jordan toward [the] rising of the sun [east].",
+      "literary": "Then the border turned westward to Aznoth-tabor and went out from there to Hukkok; it touched Zebulun on the south, Asher on the west, and Judah at the Jordan on the east.",
+      "dynamic": "Then the border turned westward to Aznoth-tabor and extended from there to Hukkok, touching Zebulun on the south, Asher on the west, and Judah at the Jordan on the east.",
+      "exegetical_note": "Traces the western return past Aznoth-tabor (אַזְנוֹת תָּבוֹר, H243, overriding automated gloss ‘peaks’) and Hukkok (חוּקֹקָה, H2712, modern Yaquq northwest of the Sea of Galilee), then summarizes three bordering neighbors. FAMOUS TEXTUAL/GEOGRAPHICAL CRUX: MT reads וּבִיהוּדָה הַיַּרְדֵּן מִזְרַח הַשָּׁמֶשׁ (‘and at Judah on the Jordan toward the rising of the sun’), even though the tribe of Judah lay far to the south! Scholars explain this either as an early scribal gloss/dittography (note Swete LXX completely omits ‘Judah,’ reading simply καὶ ὁ Ἰορδάνης ἀπ᾽ ἀνατολῶν ἡλίου ‘and the Jordan toward the sunrise’) or as a reference to the Jairite/Judahite clan holdings in Havvoth-jair across the Jordan (cf. 1 Chr 2:21–23, where Hezron of Judah married Machir’s daughter); primary tiers translate MT transparently while flagging the LXX shorter text here."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "JOS-19-P5",
+      "is_poetry": false,
+      "analytical": "And [the] fortified cities [were]: Ziddim, Zer, and Hammath, Rakkath, and Chinnereth,",
+      "literary": "The fortified cities were Ziddim, Zer, Hammath, Rakkath, Chinnereth,",
+      "dynamic": "Their fortified cities were Ziddim, Zer, Hammath, Rakkath, Chinnereth,",
+      "exegetical_note": "Opens Naphtali’s list of nineteen fortified cities (עָרֵי מִבְצָר, H5892 + H4013; Swete LXX misreads הַצִּדִּים צֵר as τῶν Τυρίων, Τύρος ‘of the Tyrians, Tyre’!), moving northward along the Sea of Galilee: Ziddim (הַצִּדִּים, H6661), Zer (צֵר, H6863), Hammath (חַמַּת, H2575, overriding automated gloss ‘hot,’ famed for the hot springs south of Tiberias, Levitical Hammoth-dor in 21:32), Rakkath (רַקַּת, H7557, near Tiberias), and Chinnereth (כִּנָּרֶת, H3672, Tel Kinrot on the northwestern shore, giving its name to the Sea of Chinnereth/Galilee)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "JOS-19-P5",
+      "is_poetry": false,
+      "analytical": "and Adamah, and Ramah, and Hazor,",
+      "literary": "Adamah, Ramah, and Hazor,",
+      "dynamic": "Adamah, Ramah, and Hazor,",
+      "exegetical_note": "Three northern Galilean fortresses: Adamah (אֲדָמָה, H128, overriding automated common-noun gloss ‘ground; land; tilled’), Galilean Ramah (הָרָמָה, H7414, overriding ‘the Height,’ modern er-Rameh in Upper Galilee), and Hazor (חָצוֹר, H2674, Tel Hazor in the Huleh Valley, formerly ‘head of all those kingdoms’ in 11:10)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "JOS-19-P5",
+      "is_poetry": false,
+      "analytical": "and Kedesh, and Edrei, and En-hazor,",
+      "literary": "Kedesh, Edrei, and En-hazor,",
+      "dynamic": "Kedesh, Edrei, and En-hazor,",
+      "exegetical_note": "Three Upper Galilean fortified sites: Kedesh (קֶדֶשׁ, H6943, overriding automated gloss ‘sanctuary’; appointed a northern city of refuge in 20:7 and Levitical city in 21:32), Galilean Edrei (אֶדְרֶעִי, H154, distinct from Og’s Transjordan Edrei in 12:4), and En-hazor (עֵין חָצוֹר, H5877)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "JOS-19-P5",
+      "is_poetry": false,
+      "analytical": "and Iron, and Migdal-el, Horem, and Beth-anath, and Beth-shemesh—nineteen cities and their villages.",
+      "literary": "as well as Iron, Migdal-el, Horem, Beth-anath, and Beth-shemesh—nineteen towns with their villages.",
+      "dynamic": "Iron, Migdal-el, Horem, Beth-anath, and Beth-shemesh—nineteen towns in all, with their surrounding villages.",
+      "exegetical_note": "Completes Naphtali’s fortified city list: Iron (יִרְאוֹן, H3375, modern Yaron), Migdal-el (מִגְדַּל־אֵל, H4027, overriding automated gloss ‘tower of God’), Horem (חֳרֵם, H2765, overriding ‘sacred’), Beth-anath (בֵּית־עֲנָת, H1043, named after the Canaanite goddess Anat; remained Canaanite in Judg 1:33), and Naphtalite Beth-shemesh (בֵּית שָׁמֶשׁ, H1053, overriding ‘sun-temple,’ also unconquered in Judg 1:33). Note MT lists sixteen names across vv. 35–38 against the closing total ‘nineteen cities’ (reflecting border towns from vv. 33–34 or lost entries; Swete LXX omits the summary total)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "JOS-19-P5",
+      "is_poetry": false,
+      "analytical": "This [is the] inheritance of [the] tribe of [the] sons of Naphtali according-to their clans—the cities and their villages.",
+      "literary": "Such was the inheritance of the tribe of Naphtali’s sons, by their clans—these towns and their villages.",
+      "dynamic": "This was the ancestral land of the tribe of Naphtali, allotted by its clans—these towns and their surrounding villages.",
+      "exegetical_note": "Standard tribal closing formula pairing locked נַחֲלַת (‘inheritance,’ H5159) and מַטֵּה (‘tribe,’ H4294) with הֶעָרִים וְחַצְרֵיהֶן (‘the cities and their villages’; Swete LXX omits the final phrase)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "JOS-19-P6",
+      "is_poetry": false,
+      "analytical": "For [the] tribe of [the] sons of Dan according-to their clans the seventh lot went-forth.",
+      "literary": "The seventh lot came out for the tribe of the sons of Dan according to their clans.",
+      "dynamic": "The seventh and final lot fell to the tribe of Dan, allotted by its clans.",
+      "exegetical_note": "WLC opens the sixth Masoretic paragraph break of ch. 19, turning to the seventh and final Shiloh allotment: Dan (vv. 40–48), initially assigned the fertile coastal plain and Shephelah lowlands wedged between Judah, Benjamin, Ephraim, and the Philistine coast before migrating to the far north (v. 47; Judg 18). Overrides automated etymological gloss ‘judge’ on דָן (‘Dan,’ H1835); locked גּוֹרָל (‘lot,’ H1486) and מַטֵּה (‘tribe,’ H4294)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "JOS-19-P6",
+      "is_poetry": false,
+      "analytical": "And [the] territory [border] of their inheritance was Zorah, and Eshtaol, and Ir-shemesh,",
+      "literary": "The territory of their inheritance included Zorah, Eshtaol, Ir-shemesh,",
+      "dynamic": "Their inherited region covered Zorah, Eshtaol, and Ir-shemesh,",
+      "exegetical_note": "Opens Dan’s Shephelah towns in the Sorek Valley—the exact homeland of Samson in Judg 13:2, 25; 16:31: Zorah (צָרְעָה, H6881, also listed with Judah in 15:33), Eshtaol (אֶשְׁתָּאוֹל, H847), and Ir-shemesh (עִיר שָׁמֶשׁ, H5905, overriding automated gloss ‘city of the sun; -god,’ equivalent to Judahite Beth-shemesh in 15:10)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "JOS-19-P6",
+      "is_poetry": false,
+      "analytical": "and Shaalabbin, and Aijalon, and Ithlah,",
+      "literary": "Shaalabbin, Aijalon, and Ithlah,",
+      "dynamic": "Shaalabbin, Aijalon, and Ithlah,",
+      "exegetical_note": "Three towns guarding the Aijalon Valley approach from the coastal plain toward the central hills: Shaalabbin (שַׁעֲלַבִּין, H8169, overriding automated gloss ‘foxes’; spelled Shaalbim in Judg 1:35 and 1 Kgs 4:9), Aijalon (אַיָּלוֹן, H357, overriding ‘Deer,’ famed from Joshua’s cosmic command in 10:12 and later a Levitical city in 21:24; Swete LXX misreads Ἀμμών), and Ithlah (יִתְלָה, H3494)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "JOS-19-P6",
+      "is_poetry": false,
+      "analytical": "and Elon, and Timnah, and Ekron,",
+      "literary": "Elon, Timnah, and Ekron,",
+      "dynamic": "Elon, Timnah, and Ekron,",
+      "exegetical_note": "Three towns along the Philistine frontier: Elon (אֵילוֹן, H356, cf. 1 Kgs 4:9), Timnah (תִּמְנָתָה with petrified directive הָ, H8553, overriding automated gloss ‘portion; territory,’ Tel Batash in the Sorek Valley, setting of Samson’s marriage in Judg 14:1–2), and Ekron (עֶקְרוֹן, H6138, Tel Miqne, northernmost city of the Philistine pentapolis, cf. 13:3; 15:45)."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "JOS-19-P6",
+      "is_poetry": false,
+      "analytical": "and Eltekeh, and Gibbethon, and Baalath,",
+      "literary": "Eltekeh, Gibbethon, and Baalath,",
+      "dynamic": "Eltekeh, Gibbethon, and Baalath,",
+      "exegetical_note": "Three northern Shephelah/coastal towns: Eltekeh (אֶלְתְּקֵה, H514, Levitical city in 21:23 and site of Sennacherib’s 701 BCE battle against Egypt), Gibbethon (גִּבְּתוֹן, H1405, overriding automated gloss ‘mound; height,’ Levitical city in 21:23 and later contested Philistine fortress in 1 Kgs 15:27; 16:15), and Baalath (בַּעֲלָת, H1191, later fortified by Solomon in 1 Kgs 9:18)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "JOS-19-P6",
+      "is_poetry": false,
+      "analytical": "and Jehud, and Bene-berak, and Gath-rimmon,",
+      "literary": "and Jehud, Bene-berak, and Gath-rimmon,",
+      "dynamic": "along with Jehud, Bene-berak, and Gath-rimmon,",
+      "exegetical_note": "Three coastal plain cities near the Yarkon basin (east of modern Tel Aviv): Jehud (יְהֻד, H3055, modern Yehud; Swete LXX reads Ἁζώρ), Bene-berak (בְנֵי־בְרַק, H1139, modern Bnei Brak, Sennacherib’s Banai-barqa), and Gath-rimmon (גַּת־רִמּוֹן, H1667, Levitical city in 21:24)."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "JOS-19-P6",
+      "is_poetry": false,
+      "analytical": "and Me-jarkon, and Rakkon, with the border opposite Joppa.",
+      "literary": "Me-jarkon, and Rakkon, together with the territory facing Joppa.",
+      "dynamic": "as well as Me-jarkon and Rakkon, together with the territory facing Joppa.",
+      "exegetical_note": "Marks Dan’s maritime frontage along the Yarkon River: Me-jarkon (מֵי הַיַּרְקוֹן, H4313, ‘Waters of the Yarkon’; Swete LXX reads ἀπὸ θαλάσσης Ἰερακών), Rakkon (הָרַקּוֹן, H7542, Tel Qasile / Tell er-Reqeit near the river mouth), bordering the territory opposite the ancient port city of Joppa (יָפוֹ, H3305, modern Jaffa; note that Joppa itself lay just outside Dan’s control)."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "JOS-19-P6",
+      "is_poetry": false,
+      "analytical": "Now [the] territory of [the] sons of Dan went-out from them [slipped-away]; so [the] sons of Dan went-up and fought with Leshem, and captured it, and struck it with [the] edge [mouth] of [the] sword, and possessed it, and dwelt in it; and they called Leshem Dan, after [the] name of Dan their father.",
+      "literary": "When Dan’s sons lost their allotted territory, they marched north to attack Leshem. They seized the city, put it to the sword’s edge, claimed possession, and settled there, calling Leshem Dan after their ancestor Dan.",
+      "dynamic": "However, when the Danites could not hold on to their allotted territory, they marched north and attacked Leshem. They captured the city, put its inhabitants to the sword, took possession of it, and settled there, renaming Leshem Dan after their ancestor Dan.",
+      "exegetical_note": "Condenses Dan’s famous northward migration narrated in detail in Judg 18:1–29. Opening idiom וַיֵּצֵא גְבוּל־בְּנֵי־דָן מֵהֶם (literally ‘and the border/territory of the sons of Dan went out from them’) denotes losing hold of their coastal territory under Amorite/Philistine pressure (cf. Judg 1:34), driving them north to capture Leshem (לֶשֶׁם, H3959—spelled Laish [לַיִשׁ] in Judg 18:7, 29, modern Tel Dan at the headwaters of the Jordan) and rename it Dan. CRITICAL OSHB OVERRIDE: Niphal wayyiqtol וַיִּלָּחֲמוּ (לָחַם I H3898, ‘fought / did battle’) strictly overrides the erroneous homograph automated gloss ‘use as food; eat’ (לָחַם II)! Also overrides ‘judge’ on דָּן (H1835). MAJOR SWETE LXX VARIANT: Swete LXX diverges sharply from MT here—it omits the opening Danite loss clause, surprisingly assigns the campaign to ‘the sons of Judah’ (οἱ υἱοὶ Ἰούδα) fighting Λαχείς (‘Lachish,’ corrupted from Laish/Leshem) and naming it Λασεννδάκ, and then appends a plus [1] paralleling Judg 1:35 (‘and the Amorites persisted in dwelling in Elom and Salamein, and the hand of Ephraim weighed heavy on them, and they became tributary to them’); primary tiers strictly follow MT."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "JOS-19-P6",
+      "is_poetry": false,
+      "analytical": "This [is the] inheritance of [the] tribe of [the] sons of Dan according-to their clans—these cities and their villages.",
+      "literary": "Such was the inheritance of the tribe of Dan’s sons, by their clans—these towns and their villages.",
+      "dynamic": "This was the ancestral land of the tribe of Dan, allotted by its clans—these towns and their surrounding villages.",
+      "exegetical_note": "Standard tribal closing formula pairing locked נַחֲלַת (‘inheritance,’ H5159) and מַטֵּה (‘tribe,’ H4294) with הֶעָרִים הָאֵלֶּה וְחַצְרֵיהֶן (‘these cities and their villages’). MAJOR SWETE LXX PLUS: After closing v. 48, Swete LXX adds a lengthy historical notice [1] closely paralleling Judg 1:34 (‘and the sons of Dan did not drive out the Amorites who pressed them into the hill country, for the Amorites did not allow them to come down into the valley, and they squeezed the border of their portion away from them’)—explaining in Greek what MT’s terse opening clause in v. 47 (‘went out from them’) presupposed!"
+    },
+    {
+      "verse": 49,
+      "pericope_id": "JOS-19-P7",
+      "is_poetry": false,
+      "analytical": "When they finished apportioning-as-inheritance the land by its borders, then [the] sons of Israel gave an inheritance to Joshua son of Nun in their midst.",
+      "literary": "Once the land had been completely apportioned by its borders, Israel’s sons awarded an inheritance in their midst to Joshua son of Nun.",
+      "dynamic": "After the Israelites finished dividing the land into its tribal territories, they granted an inheritance among themselves to Joshua son of Nun.",
+      "exegetical_note": "WLC opens the seventh and final Masoretic paragraph break of ch. 19, creating a deliberate literary inclusio with Caleb’s opening allotment in 14:6–15: the two faithful spies from Kadesh-barnea (Num 14:6–9, 30) frame the entire Cisjordan distribution—Caleb receiving his inheritance first, while Joshua humbly waits until every last tribe has received its share! Overrides automated OSHB glosses on יְהוֹשֻׁעַ (H3091, ‘is salvation; is opulence’) and נוּן (H5126, ‘Non’)."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "JOS-19-P7",
+      "is_poetry": false,
+      "analytical": "According-to [the] mouth [command] of YHWH they gave to him the city which he asked—Timnath-serah in [the] hill-country of Ephraim; and he built the city and dwelt in it.",
+      "literary": "Following Yahweh’s command, they granted him the city he asked for—Timnath-serah amid Ephraim’s hill country; there he rebuilt the city and settled within it.",
+      "dynamic": "Just as Yahweh had commanded, they gave him the town he requested—Timnath-serah in the hill country of Ephraim. He rebuilt the town and made his home there.",
+      "exegetical_note": "Contains 1× H3068 (יְהוָה, #1 of 2 in ch. 19, token #3; Swete LXX renders τοῦ θεοῦ ‘of God’) in the decree formula עַל־פִּי יְהוָה (literally ‘upon the mouth of Yahweh,’ overriding ‘forasmuch as’ on עַל H5921; echoing 15:13; 17:4). TOPONYM VARIANT: Joshua’s town תִּמְנַת־סֶרַח (‘Timnath-serah,’ H8556, modern Khirbet Tibnah in Ephraim, where Joshua is buried in 24:30) appears in Judg 2:9 as תִּמְנַת־חֶרֶס (‘Timnath-heres,’ literally ‘Portion of the Sun,’ echoed by Swete LXX Θαμαρχάρης here—a classic metathesis of consonants סרח/חרס, perhaps altered in MT to avoid solar-cult associations; override automated OSHB gloss ‘territory of the Sun’). Locked בָּנָה (‘build/rebuild,’ H1129)."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "JOS-19-P7",
+      "is_poetry": false,
+      "analytical": "These [are] the inheritances which Eleazar the priest and Joshua son of Nun and [the] heads of the fathers [ancestral-houses] of [the] tribes of [the] sons of Israel apportioned by lot in Shiloh before YHWH, at [the] entrance of [the] tent of meeting. So they finished dividing the land.",
+      "literary": "Such were the inheritances that Eleazar the priest, Joshua son of Nun, and the heads of the ancestral households across Israel’s tribes assigned by lot before Yahweh at Shiloh, beside the doorway of the tent of meeting. So ended their work of dividing the land.",
+      "dynamic": "These were the ancestral territories that Eleazar the priest, Joshua son of Nun, and the heads of the ancestral families of the Israelite tribes assigned by lot at Shiloh in the presence of Yahweh, at the doorway of the tent of meeting. With that, they finished dividing the land.",
+      "exegetical_note": "Grand formal colophon closing the entire Cisjordan allotment narrative (chs. 14–19), forming a structural inclusio with 14:1 and echoing Num 34:17–18. Contains 1× H3068 (יְהוָה, #2 of 2 in ch. 19, token #18). Packed with locked glossary vocabulary: הַנְּחָלֹת (‘inheritances,’ H5159), הַכֹּהֵן (‘the priest,’ H3548), מַטּוֹת (‘tribes,’ H4294), גּוֹרָל (‘lot,’ H1486), and אֹהֶל מוֹעֵד (‘tent of meeting,’ H168 + H4150; Swete LXX τῆς σκηνῆς τοῦ μαρτυρίου). TWO CRITICAL OSHB OVERRIDES: (1) רָאשֵׁי (‘heads of,’ רֹאשׁ H7218) strictly overrides automated proper-name gloss ‘Rôsh’; (2) Piel infinitive מֵחַלֵּק (חָלַק I H2505, ‘from dividing/apportioning’) strictly overrides homograph gloss ‘be smooth; slippery’ (note Swete LXX replaces the final clause with καὶ ἐπορεύθησαν ἐμβατεῦσαι τὴν γῆν ‘and they went to take possession of the land,’ echoing 19:49)."
+    }
+  ]
+}

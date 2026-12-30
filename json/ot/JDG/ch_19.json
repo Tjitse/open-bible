@@ -1,0 +1,293 @@
+{
+  "book_code": "JDG",
+  "book_name": "Judges",
+  "chapter": 19,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JDG-19-P1",
+      "title": "The Levite, His Concubine, and the Journey from Bethlehem",
+      "start_verse": 1,
+      "end_verse": 15
+    },
+    {
+      "id": "JDG-19-P2",
+      "title": "Hospitality and Atrocity at Gibeah",
+      "start_verse": 16,
+      "end_verse": 30
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JDG-19-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass in those days, when there [was] no king in Israel, that there was a Levite man sojourning in [the] remote-flanks of [the] hill-country of Ephraim; and he took for himself a concubine woman from Bethlehem [of] Judah.",
+      "literary": "In those days, when there was no king in Israel, there was a certain Levite sojourning in the remote hill country of Ephraim, who took for himself a concubine from Bethlehem in Judah.",
+      "dynamic": "In those days, when Israel had no king, a Levite living in the remote hill country of Ephraim took a concubine from Bethlehem in Judah.",
+      "exegetical_note": "Sole WLC paragraph start of ch. 19, launching the closing three-chapter tragedy with the third occurrence of the Judges epilogue refrain (וּמֶלֶךְ אֵין בְּיִשְׂרָאֵל, matching 17:6; 18:1; 21:25; locked מֶלֶךְ H4428). CHAPTER 19 AUDIT & VERIFIED QUMRAN BOUNDS: 30 prose verses (0 poetic verses), 529 WLC tokens, strictly 1× H3068 (יְהוָה at v. 18; 0× H3069, 0× H136, 0× H430), 2 Ketiv/Qere verses (vv. 3, 25), 1 pausal 2ms Sp2fs OSHB mis-tag (v. 20), 1 WLC paragraph start (v. 1), and 30/30 Swete LXX (Codex Vaticanus [B]) coverage. Confirmed Qumran Judges attestation in ch. 19 is strictly limited to 4QJudgᵇ (4Q50, DJD XIV) on vv. 5–7 ONLY (zero extant Qumran fragments for vv. 1–4 or 8–30). SWETE LXX (B) VERSE-BOUNDARY SHIFT: Swete attaches MT 19:1a (‘In those days there was no king in Israel’) to the end of 18:31, so Swete 19:1 opens directly with Καὶ ἐγένετο ἀνὴρ Λευείτης (‘And there was a Levite man’). Uses locked לֵוִי (H3881) and overrides automated OSHB homograph gloss ‘dread; be afraid’ on גָּר (גּוּר I H1481, ‘sojourning as a resident alien’; Swete LXX [B] παροικῶν; linking geographically to the Bethlehem Levite of 17:7–9). בְּיַרְכְּתֵי הַר־אֶפְרַיִם (H3411, literally ‘in the remote flanks/recesses of Mount Ephraim’; Swete LXX [B] ἐν μηροῖς ὄρους Ἐφράιμ) pairs with אִשָּׁה פִילֶגֶשׁ (H802 + H6370, ‘concubine / secondary wife’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JDG-19-P1",
+      "is_poetry": false,
+      "analytical": "And his concubine was-unfaithful [played the harlot] against him, and she went-away from him to [the] house of her father, to Bethlehem [of] Judah; and she was there [a period of] days—four months.",
+      "literary": "But his concubine was unfaithful to him, and she left him and went to her father’s house in Bethlehem in Judah, and she stayed there for a period of four months.",
+      "dynamic": "However, his concubine was unfaithful to him. She left him and returned to her father’s house in Bethlehem in Judah, where she stayed for four months.",
+      "exegetical_note": "MAJOR TEXT-CRITICAL CRUX: MT reads וַתִּזְנֶה עָלָיו פִּילַגְשׁוֹ (Qal wayyiqtol of זָנָה H2181, ‘was unfaithful / played the harlot against him,’ overriding automated glosses ‘forasmuch as’ on עָלָיו H5921 and ‘between’ on בֵּית H1004). Ancient Greek witnesses diverge sharply: Swete LXX (Codex Vaticanus [B]) reads καὶ ἐπορεύθη ἀπ᾽ αὐτοῦ ἡ παλλακὴ αὐτοῦ (‘and his concubine went away from him’), whereas Codex Alexandrinus (LXX-A) famously reads ὠργίσθη αὐτῷ (‘grew angry with him,’ often compared by philologists to Akkadian zenû ‘be angry’ or Hebrew זָנַח ‘spurn/reject’). Primary tiers translate MT faithfully while documenting both Greek traditions. The closing temporal apposition יָמִים אַרְבָּעָה חֳדָשִׁים (lit. ‘days, four months’; Swete LXX [B] ἡμέρας δ᾽ μηνῶν) denotes ‘a space of four months’—forming a haunting numerical inclusio with the four months Benjamin’s survivors spend at the Rock of Rimmon in 20:47."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JDG-19-P1",
+      "is_poetry": false,
+      "analytical": "And her husband arose and went after her to speak upon [to] her heart, to bring her back; and his young-man [attendant] [was] with him, and a pair of donkeys. And she brought him [into the] house of her father; and [the] father of the young-woman saw him and rejoiced to meet him.",
+      "literary": "Then her husband arose and went after her to speak tenderly to her heart and bring her back, taking with him his attendant and a pair of donkeys. And she brought him into her father’s house; and when the young woman’s father saw him, he rejoiced to meet him.",
+      "dynamic": "Then her husband set out after her to speak gently with her and win her back, bringing his servant and two donkeys with him. She welcomed him into her father’s house, and when her father saw him, he was delighted to meet him.",
+      "exegetical_note": "KETIV/QERE #16 (Judg 19:3): Consonantal Ketiv reads להשיבו (lăhăšîbô, 3ms suffix, literally ‘to bring him/it back’—either a scribal slip or referring to his own heart/mind), whereas Masoretic Qere reads לַהֲשִׁיבָהּ (lăhăšîbāh, 3fs suffix, ‘to bring her back,’ supported by Swete LXX [B] τοῦ ἐπιστρέψαι αὐτὴν αὐτῷ). Primary tiers strictly follow Qere. The tender Hebrew idiom לְדַבֵּר עַל־לִבָּהּ (‘to speak upon/to her heart,’ compare Gen 34:3; 50:21; Ruth 2:13; Hos 2:14[16]) conveys persuasive, conciliatory speech. Note that here the narrator calls the Levite אִישָׁהּ (‘her husband,’ H376)—a warm relational term that will chill starkly into אֲדוֹנֶיהָ (‘her master/lord’) in vv. 26–27! Overrides automated OSHB glosses ‘Leb Qamay’ (Athbash trap on וַיָּקָם H6965), ‘forasmuch as’ (עַל H5921), and ‘between’ (בֵּית H1004)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JDG-19-P1",
+      "is_poetry": false,
+      "analytical": "And his father-in-law, [the] father of the young-woman, prevailed-upon [detained] him, and he stayed with him three days; and they ate and they drank, and they lodged [spent-the-night] there.",
+      "literary": "His father-in-law, the young woman’s father, urged him to stay, so he remained with him three days; they ate and drank, and they lodged there.",
+      "dynamic": "Her father, his father-in-law, warmly pressed him to stay, so he remained there for three days, eating, drinking, and spending the nights there.",
+      "exegetical_note": "וַיֶּחֱזַק־בּוֹ (‘prevailed upon / held fast to him,’ חָזַק H2388 + בְּ) portrays extravagant ancient Near Eastern hospitality from חֹתְנוֹ (‘his father-in-law,’ Qal participle of חָתַן H2859, overriding automated gloss ‘make oneself a daughter’s husband’). CRITICAL OSHB HOMOGRAPH OVERRIDE (recurring throughout ch. 19 at vv. 4, 6, 7, 9 [2×], 10, 11, 13, 15 [2×], 20): automated OSHB glosses mislabel לוּן (H3885) as ‘murmur; cause to murmur’ (homograph לוּן II), whereas every occurrence here is unequivocally לוּן I (‘lodge / spend the night’; Swete LXX [B] αὐλίζομαι)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JDG-19-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass on the fourth day that they rose-early in the morning, and he arose to go; and [the] father of the young-woman said to his son-in-law, “Sustain your heart [with] a morsel of bread, and afterward you [pl.] may go.”",
+      "literary": "On the fourth day they rose early in the morning, and he got up to depart; but the young woman’s father said to his son-in-law, “Refresh your heart with a morsel of bread, and afterward you may go.”",
+      "dynamic": "On the fourth morning they got up early, and the Levite prepared to leave. But the young woman’s father said to his son-in-law, “Strengthen yourself with a bite of bread first, and then you can be on your way.”",
+      "exegetical_note": "QUMRAN DSS WITNESS (VERIFIED EXTANT BOUNDS): 4QJudgᵇ (4Q50, DJD XIV) preserves fragmentary attestation across Judg 19:5–7, aligning closely with the MT hospitality sequence. סְעָד לִבְּךָ פַּת־לֶחֶם (‘sustain/refresh your heart with a morsel of bread,’ סָעַד H5582 + פַּת H6595; Swete LXX [B] Στήρισόν σου τὴν καρδίαν ψωμῷ ἄρτου) directly echoes Abraham’s courteous hospitality in Gen 18:5. Notice the subtle number shift from plural וַיַּשְׁכִּימוּ (‘they rose early’) to singular וַיָּקָם (‘he got up’) and back to plural תֵּלֵכוּ (‘you [pl.] may go’). Overrides automated Athbash gloss ‘Leb Qamay’ on וַיָּקָם (H6965)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JDG-19-P1",
+      "is_poetry": false,
+      "analytical": "So they sat-down, and the two of them ate together and drank; and [the] father of the young-woman said to the man, “Be-willing, please, and lodge [spend-the-night], and let your heart be-glad [merry].”",
+      "literary": "So the two of them sat down and ate and drank together. Then the young woman’s father said to the man, “Please agree to stay the night, and let your heart be merry.”",
+      "dynamic": "So the two men sat down and ate and drank together. Then the young woman’s father urged him, “Please agree to spend the night and enjoy yourself.”",
+      "exegetical_note": "Within the extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 19:5–7). Narrative irony sharpens as the two men dine alone (שְׁנֵיהֶם יַחְדָּו, ‘the two of them together’; compare v. 8), while the concubine never speaks a word across the entire chapter. Hiphil imperative הוֹאֶל־נָא (יָאַל II H2974, ‘please consent / be willing’; Swete LXX [B] Ἄγε δὴ) pairs with וְלִין (לוּן I H3885, ‘spend the night,’ overriding OSHB ‘murmur’) and the jussive idiom וְיִטַב לִבֶּךָ (‘let your heart be glad/merry,’ recurring in v. 9 and echoed grimly in v. 22)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JDG-19-P1",
+      "is_poetry": false,
+      "analytical": "And the man arose to go, but his father-in-law pressed upon him, so he turned-back and lodged [spent-the-night] there.",
+      "literary": "When the man rose to depart, his father-in-law pressed him strongly, so he turned back and lodged there again.",
+      "dynamic": "The Levite got up to leave, but his father-in-law insisted so strongly that he turned back and spent another night there.",
+      "exegetical_note": "Final verse of the first extant cluster of 4QJudgᵇ (4Q50, DJD XIV, 19:5–7). וַיִּפְצַר־בּוֹ (‘pressed/urged him strongly,’ פָּצַר H6484; Swete LXX [B] ἐβιάσατο αὐτόν) plants the first deliberate lexical echo of Lot pressing the angels inside his house in Gen 19:3—foreshadowing the Sodom-like night awaiting them in Gibeah! Note Swete LXX (B) renders MT וַיָּשָׁב (‘and he turned back,’ שׁוּב H7725) as καὶ ἐκάθισεν (‘and he sat down,’ reading וַיֵּשֶׁב from יָשַׁב). Overrides automated glosses on וַיָּקָם (H6965), חֹתְנוֹ (H2859), and וַיָּלֶן (לוּן I H3885)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JDG-19-P1",
+      "is_poetry": false,
+      "analytical": "And he rose-early in the morning on the fifth day to go, and [the] father of the young-woman said, “Sustain, please, your heart, and linger [tarry] until [the] declining of the day.” So the two of them ate.",
+      "literary": "On the fifth day he rose early in the morning to depart, and the young woman’s father said, “Please refresh your heart, and linger until the day declines.” So the two of them ate together.",
+      "dynamic": "On the fifth morning he again rose early to leave, but the young woman’s father said, “Please have something to strengthen yourself, and wait until the afternoon.” So the two men sat down to eat.",
+      "exegetical_note": "Hithpalpel imperative וְהִתְמַהְמְהוּ (‘and linger/tarry,’ מָהַהּ H4102, 2mp) followed by עַד־נְטוֹת הַיּוֹם (‘until the stretching/declining of the day,’ Qal infinitive construct of נָטָה H5186, i.e., past midday when shadows lengthen) delays departure fatally into late afternoon! Intriguingly, Swete LXX (B) renders וְהִתְמַהְמְהוּ as καὶ στράτευσον (‘and camp/march’). Again וַיֹּאכְלוּ שְׁנֵיהֶם (‘the two of them ate’) underscores the drawn-out hospitality between the two men."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JDG-19-P1",
+      "is_poetry": false,
+      "analytical": "And the man arose to go—he and his concubine and his young-man [attendant]—and his father-in-law, [the] father of the young-woman, said to him, “Behold, please, the day has sunk [waned] toward evening; lodge [spend-the-night], please! Behold, [it is the] declining [encamping] of the day; lodge here and let your heart be-glad [merry], and you [pl.] shall rise-early tomorrow for your [pl.] journey, and you [sg.] shall go to your tent [home].”",
+      "literary": "When the man rose to depart—he, his concubine, and his attendant—his father-in-law, the young woman’s father, said to him, “Behold, the day is already sinking toward evening; please stay the night. See, the day is nearly spent; lodge here and let your heart be glad, and tomorrow rise early for your journey and head for your home.”",
+      "dynamic": "When the Levite finally got up to leave with his concubine and his servant, his father-in-law said to him, “Look, the day is already fading toward evening. Please stay the night! See, the day is almost over; stay here and enjoy yourself, and tomorrow you can get an early start on your journey and head home.”",
+      "exegetical_note": "The father’s affectionate delay peaks in two vivid temporal idioms: רָפָה הַיּוֹם לַעֲרֹב (‘the day has sunk/relaxed toward evening,’ רָפָה H7503 + עָרַב H6150) and the striking metaphor חֲנוֹת הַיּוֹם (‘the encamping/declining of the day,’ Qal infinitive construct of חָנָה H2583, picturing daylight pitching camp for the night!). SWETE LXX (B) CONDENSATION: Codex Vaticanus omits MT’s middle clause לִינוּ־נָא הִנֵּה חֲנוֹת הַיּוֹם, jumping directly from εἰς τὴν ἑσπέραν to αὐλίσθητι ὧδε (‘lodge here’). Closing phrase לְאֹהָלֶךָ (‘to your tent,’ H168) uses the traditional Israelite idiom for ‘home’ (compare 7:8; 20:8). Overrides automated glosses on וַיָּקָם (H6965), חֹתְנוֹ (H2859), and both imperatives of לוּן I (H3885)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JDG-19-P1",
+      "is_poetry": false,
+      "analytical": "But the man was not willing to lodge [spend-the-night]; so he arose and went, and came as-far-as opposite Jebus—that [is], Jerusalem; and with him [was] a pair of saddled donkeys, and his concubine [was] with him.",
+      "literary": "But the man would not spend the night; he rose and departed, and arrived opposite Jebus (that is, Jerusalem). With him were two saddled donkeys, and his concubine was also with him.",
+      "dynamic": "But the man refused to stay another night. He set out and traveled until he came opposite Jebus, which is Jerusalem, taking his two saddled donkeys and his concubine with him.",
+      "exegetical_note": "Leaving Bethlehem in late afternoon brings the small party about five miles north along the central ridge road to עַד־נֹכַח יְבוּס הִיא יְרוּשָׁלִָם (‘opposite Jebus—that is, Jerusalem,’ H2982 + H3389, echoing 1:8, 21; note the Masoretic qere perpetuum vocalization of יְרוּשָׁלִָם for Yĕrûšālayim). Qal passive participle חֲבוּשִׁים (חָבַשׁ H2280, ‘saddled / strapped with packs’; Swete LXX [B] ἐπισεσαγμένων) specifies packed travel mounts. Overrides automated glosses on לָלוּן (לוּן I H3885) and וַיָּקָם (H6965)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JDG-19-P1",
+      "is_poetry": false,
+      "analytical": "They [were] beside Jebus, and the day had gone-far-down exceedingly; and the young-man [attendant] said to his lord [master], “Come, please, and let us turn-aside to this city of the Jebusite, and let us lodge [spend-the-night] in it.”",
+      "literary": "When they were near Jebus and the day was far spent, the attendant said to his master, “Come, please, let us turn aside into this city of the Jebusites and spend the night in it.”",
+      "dynamic": "By the time they were near Jebus, the day was almost gone, so the servant said to his master, “Please, let us stop at this Jebusite city and spend the night here.”",
+      "exegetical_note": "Verbless circumstantial opening הֵם עִם־יְבוּס (‘They [were] beside Jebus’; Swete LXX [B] supplies verb καὶ ἤλθοσαν ‘and they came’) pairs with the rare clause וְהַיּוֹם רַד מְאֹד (‘and the day had sunk very low / was far spent,’ Qal qatal רַד from רָדַד H7286 or apocopated יָרַד, overriding automated OSHB gloss ‘beat out; beat down’; Swete LXX [B] προβεβήκει σφόδρα ‘had far advanced’). The attendant respectfully addresses the Levite as אֲדֹנָיו (‘his master/lord,’ H113) and urges turning into Jebusite Jerusalem with cohortative וְנָסוּרָה (‘let us turn aside’) and וְנָלִין (לוּן I H3885, overriding OSHB ‘murmur’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JDG-19-P1",
+      "is_poetry": false,
+      "analytical": "And his lord [master] said to him, “We will not turn-aside to a foreign city, which [is] not from [the] sons of Israel here; rather, we will pass-on as-far-as Gibeah.”",
+      "literary": "But his master said to him, “We will not turn aside into a city of foreigners who do not belong to the sons of Israel; we will push on to Gibeah.”",
+      "dynamic": "His master replied, “No, we will not stop in a foreign city where the people are not Israelites. We will push on to Gibeah.”",
+      "exegetical_note": "Searing dramatic irony drives the entire epilogue: the Levite assumes that a non-Israelite Canaanite town (עִיר נָכְרִי, Jebusite Jerusalem) is unsafe while an Israelite town—Gibeah of Benjamin (גִּבְעָה H1390, overriding automated gloss ‘hill,’ later the royal hometown of King Saul!)—will offer covenantal brotherhood, yet Israelite Gibeah turns out to be a new Sodom! Grammatical note on הֵנָּה (H2008): either the local adverb ‘here’ (supported by Swete LXX [B] ὧδε, ‘in which there are none of the sons of Israel here’; reflected in OAV) or feminine/collective pronoun referring to the city’s inhabitants (reflected in OLV/ODV)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JDG-19-P1",
+      "is_poetry": false,
+      "analytical": "And he said to his young-man [attendant], “Come, and let us draw-near to one of the places, and we will lodge [spend-the-night] in Gibeah or in Ramah.”",
+      "literary": "And he said to his attendant, “Come, let us push on to one of those towns and spend the night either in Gibeah or in Ramah.”",
+      "dynamic": "He added to his servant, “Come on, let us try to reach one of those nearby towns and spend the night in Gibeah or Ramah.”",
+      "exegetical_note": "Both Benjaminite ridge towns lay just north of Jerusalem along the watershed route: Gibeah (modern Tell el-Ful, roughly three miles north of Jerusalem) and Ramah (modern er-Ram, two miles farther north). Overrides three automated OSHB gloss traps in a single short verse: ‘murmur’ on וְלַנּוּ (לוּן I H3885), ‘hill’ / ‘the Height’ on proper names בַגִּבְעָה (H1390) and בָרָמָה (H7414), and ‘desire’ on conjunction אוֹ (H176, ‘or’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JDG-19-P1",
+      "is_poetry": false,
+      "analytical": "So they passed-on and went-forward, and the sun went-down [lit. went-in] upon them beside Gibeah, which [belongs] to Benjamin.",
+      "literary": "So they pressed on and continued their journey, and the sun went down on them near Gibeah, which belongs to Benjamin.",
+      "dynamic": "So they pressed on, and the sun set on them just as they came near Gibeah in the territory of Benjamin.",
+      "exegetical_note": "Idiomatic וַתָּבֹא לָהֶם הַשֶּׁמֶשׁ (literally ‘and the sun went in for them,’ בּוֹא H935, standard Hebrew idiom for sunset; Swete LXX [B] ἔδυ ὁ ἥλιος) drops darkness over the travelers right beside הַגִּבְעָה אֲשֶׁר לְבִנְיָמִן (‘Gibeah which belongs to Benjamin,’ H1390 + H1144), sealing their fate inside Benjaminite territory."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JDG-19-P1",
+      "is_poetry": false,
+      "analytical": "And they turned-aside there to go-in to lodge [spend-the-night] in Gibeah; and he went-in and sat-down in [the] open-square of the city, and there [was] no man taking them into the house to lodge [spend-the-night].",
+      "literary": "They turned aside there to enter and spend the night in Gibeah. He went in and sat down in the open square of the city, for no one took them into his house to spend the night.",
+      "dynamic": "They turned off the road to go into Gibeah for the night. The Levite went in and sat down in the town square, but no one invited them into a home for the night.",
+      "exegetical_note": "Sitting in בִּרְחוֹב הָעִיר (‘the open square/plaza of the city,’ H7339; Swete LXX [B] ἐν τῇ πλατείᾳ τῆς πόλεως) echoes the exact nightfall peril of Sodom’s town square in Gen 19:2! In ancient Near Eastern ethics, leaving a fellow Israelite stranded after dark without anyone ‘gathering/welcoming them into a house’ (וְאֵין אִישׁ מְאַסֵּף־אוֹתָם הַבַּיְתָה, Piel participle of אָסַף H622) constituted a glaring moral failure. Note MT’s shift from plural וַיָּסֻרוּ (‘they turned aside’) to singular וַיָּבֹא וַיֵּשֶׁב (‘he entered and sat,’ focusing on the Levite), whereas Swete LXX (B) harmonizes to plural εἰσῆλθον καὶ ἐκάθισαν. Overrides automated glosses on both occurrences of לָלוּן (לוּן I H3885), בַּגִּבְעָה (H1390), and הַבַּיְתָה (H1004)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JDG-19-P2",
+      "is_poetry": false,
+      "analytical": "And behold, an old man [was] coming from his work from the field in the evening; now the man [was] from [the] hill-country of Ephraim, and he [was] sojourning in Gibeah, whereas [the] men of the place [were] Benjaminites.",
+      "literary": "Then behold, an old man came in from his work in the field at evening. Now this man was from the hill country of Ephraim and was sojourning in Gibeah, whereas the men of the place were Benjaminites.",
+      "dynamic": "Just then an elderly man came in from working in the fields at evening. He too was from the hill country of Ephraim and was living as a temporary resident in Gibeah, while the native townspeople were Benjaminites.",
+      "exegetical_note": "Presentative וְהִנֵּה (‘And behold!’) introduces the sole hospitable figure in Gibeah—and sharpens the indictment of Benjamin with a direct structural echo of Lot in Sodom (Gen 19:9): the only person willing to shelter travelers is not a native citizen, but a fellow sojourner (גָר, גּוּר I H1481, overriding automated gloss ‘dread; be afraid’; Swete LXX [B] παρῴκει) from the Levite’s own highland region of Ephraim! The closing contrastive disjunctive clause וְאַנְשֵׁי הַמָּקוֹם בְּנֵי יְמִינִי (‘whereas the men of the place were Benjaminites,’ H1145) explicitly sets the local population apart."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JDG-19-P2",
+      "is_poetry": false,
+      "analytical": "And he lifted-up his eyes and saw the wayfaring [traveling] man in [the] open-square of the city; and the old man said, “Where are you going, and from where do you come?”",
+      "literary": "He lifted up his eyes and saw the traveler in the open square of the city; and the old man asked, “Where are you going, and where do you come from?”",
+      "dynamic": "He looked up and noticed the traveler sitting in the town square, so the old man asked him, “Where are you headed, and where have you come from?”",
+      "exegetical_note": "Classic biblical recognition idiom וַיִּשָּׂא עֵינָיו וַיַּרְא (‘lifted up his eyes and saw,’ overriding automated gloss ‘spring’ on עֵינָיו H5869; compare Gen 18:2) introduces הָאִישׁ הָאֹרֵחַ (‘the wayfaring/traveling man,’ Qal active participle of אָרַח H732; Swete LXX [B] τὸν ὁδοιπόρον ἄνδρα). The old man’s twin questions אָנָה תֵלֵךְ וּמֵאַיִן תָּבוֹא (‘Where are you going, and from where do you come?’) open the traditional hospitality inquiry."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JDG-19-P2",
+      "is_poetry": false,
+      "analytical": "And he said to him, “We [are] passing-through from Bethlehem [of] Judah to [the] remote-flanks of [the] hill-country of Ephraim; from there [am] I, and I went to Bethlehem [of] Judah, and [to the] house of YHWH I [am] going, and there [is] no man taking me into the house.",
+      "literary": "He answered him, “We are traveling from Bethlehem in Judah to the remote hill country of Ephraim. I am from there; I went to Bethlehem in Judah, and now I am going to the house of Yahweh, yet no one will take me into his house.",
+      "dynamic": "He answered, “We are traveling from Bethlehem in Judah to the remote hill country of Ephraim, where I live. I went down to Bethlehem in Judah, and now I am on my way to the house of Yahweh, yet no one here will take me in for the night.",
+      "exegetical_note": "Contains the SOLE occurrence of H3068 (יְהוָה) in the entire 30 verses of ch. 19 (OAV ‘YHWH,’ OLV/ODV ‘Yahweh’). TEXT-CRITICAL CRUX: MT reads וְאֶת־בֵּית יְהוָה אֲנִי הֹלֵךְ (‘and to the house of YHWH I am going,’ with adverbial/directional אֶת indicating destination—i.e., the central sanctuary at Shiloh in Ephraim, compare 18:31; 21:19). By contrast, Swete LXX (Codex Vaticanus [B]) reads καὶ εἰς τὸν οἶκόν μου ἐγὼ πορεύομαι (‘and to my own house I am going,’ reflecting a Hebrew Vorlage reading בֵּיתִי ‘my house’ rather than בֵּית יְהוָה—perhaps arising from an early graphic confusion of final yod and abbreviated Tetragrammaton, or harmonization with v. 29). Primary tiers translate MT faithfully and note Swete LXX (B) transparently. Overrides automated gloss ‘between’ on both occurrences of בַּיִת (H1004)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JDG-19-P2",
+      "is_poetry": false,
+      "analytical": "And both straw and fodder there-is for our donkeys, and also bread and wine there-is for me and for your maidservant and for the young-man [attendant] with your servants; there-is no lack of any thing [matter].”",
+      "literary": "We have both straw and fodder for our donkeys, as well as bread and wine for me, for your maidservant, and for the young man who is with your servants; there is no lack of anything.”",
+      "dynamic": "We have plenty of straw and feed for our donkeys, and bread and wine for myself, your maidservant, and the young attendant with us. We do not lack a single thing.”",
+      "exegetical_note": "The Levite reassures the old man that they will not be a financial burden, listing animal provender (תֶּבֶן ‘chopped straw,’ H8401 + מִסְפּוֹא ‘fodder,’ H4554) and provisions (לֶחֶם וָיַיִן ‘bread and wine’). Using deferential Near Eastern courtly courtesy, he refers to his concubine as אֲמָתֶךָ (‘your maidservant,’ H519) and to his party as עֲבָדֶיךָ (locked עֶבֶד H5650, ‘your servants’). Closes with locked דָּבָר (H1697, אֵין מַחְסוֹר כָּל־דָּבָר ‘no lack of anything’; Swete LXX [B] οὐκ ἔστιν ὑστέρημα παντὸς πράγματος)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JDG-19-P2",
+      "is_poetry": false,
+      "analytical": "And the old man said, “Peace [be] to you [ms.]! Only, all your [ms.] need [be] upon me; only, in the open-square do not lodge [spend-the-night].”",
+      "literary": "The old man said, “Peace be to you! Only let all your needs rest upon me; do not spend the night in the open square.”",
+      "dynamic": "The old man replied, “Peace to you! Let me take care of everything you need; whatever you do, do not spend the night in the town square.”",
+      "exegetical_note": "CRITICAL OSHB MORPHOLOGICAL MIS-TAG: Token #5 לָךְ (lāk, ‘to you’) is tagged HR/Sp2fs (feminine singular) by OSHB SOLELY because of its pausal qamets vocalization! The old man is unequivocally addressing the male Levite—confirmed immediately within the same sentence by 2ms מַחְסוֹרְךָ (‘your need,’ Sp2ms) and 2ms jussive אַל־תָּלַן (‘do not spend the night,’ Vqj2ms; overriding OSHB ‘murmur’ on לוּן I H3885). Uses locked שָׁלוֹם (H7965, ‘peace’) and overrides automated gloss ‘forasmuch as’ on עָלָי (H5921, ‘upon me / my charge’). His emphatic double רַק (‘only ... only!’) betrays his fearful knowledge of what happens after dark in Gibeah’s square (compare Lot’s urgency in Gen 19:2–3; Swete LXX [B] renders the prohibition strongly as οὐ μὴ αὐλισθήσῃ)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JDG-19-P2",
+      "is_poetry": false,
+      "analytical": "So he brought him into his house, and mixed-fodder [gave-provender] for the donkeys; and they washed their feet, and they ate and they drank.",
+      "literary": "So he brought him into his house and gave fodder to the donkeys; and they washed their feet, and ate and drank.",
+      "dynamic": "So he brought him into his house and fed the donkeys. After the travelers washed their feet, they ate and drank together.",
+      "exegetical_note": "Features the rare verbal form וַיָּבָול (Qal wayyiqtol of בָּלַל H1101, ‘mixed fodder / gave provender,’ unusual plene WLC orthography read wayyābōl; Swete LXX [B] renders freely καὶ τόπον ἐποίησεν τοῖς ὄνοις ‘and made a place for the donkeys’). Washing dusty travelers’ feet (וַיִּרְחֲצוּ רַגְלֵיהֶם) and sharing a meal complete the classic ancient Near Eastern hospitality rite (Gen 18:4; 19:2; 24:32). Overrides automated gloss ‘between’ on לְבֵיתוֹ (H1004)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JDG-19-P2",
+      "is_poetry": false,
+      "analytical": "While they [were] making their heart glad [merry], behold, [the] men of the city—men, sons of worthlessness [scoundrels]—surrounded the house, pounding-violently on the door; and they spoke to the old man, [the] owner [master] of the house, saying, “Bring-out the man who came into your house, that we may know him!”",
+      "literary": "While they were making their hearts merry, behold, the men of the city—worthless men—surrounded the house, pounding violently on the door. They called out to the old man, the master of the house, saying, “Bring out the man who entered your house, so that we may know him!”",
+      "dynamic": "While they were relaxing and enjoying themselves, some wicked scoundrels from the city surrounded the house and began pounding violently on the door. They shouted to the old man who owned the house, “Bring out the man who came into your house so we can have sex with him!”",
+      "exegetical_note": "The Sodom nightmare of Genesis 19:4–5 is reenacted inside Israel itself! Opening circumstantial clause הֵמָּה מֵיטִיבִים אֶת־לִבָּם (‘while they were making their heart merry’) shatters instantly with וְהִנֵּה (‘behold!’). Uses locked historical-glossary lemma בְּלִיַּעַל (H1100, in emphatic apposition אַנְשֵׁי בְנֵי־בְלִיַּעַל ‘men, sons of worthlessness / scoundrels’; Swete LXX [B] υἱοὶ παρανόμων ‘sons of lawbreakers’; recurring at 20:13). Hithpael participle מִתְדַּפְּקִים (דָּפַק H1849, ‘pounding/beating violently’) captures the mob’s escalating fury at the door. Their demand הוֹצֵא אֶת־הָאִישׁ ... וְנֵדָעֶנּוּ (‘Bring out the man ... that we may know him!’) echoes Gen 19:5 almost verbatim—where יָדַע (H3045, ‘know’; Swete LXX [B] ἵνα γνῶμεν αὐτόν) unmistakably denotes violent sexual assault (confirmed immediately by vv. 24–25). Preserving ‘know him’ in OAV/OLV and rendering the plain sense soberly and transparently in ODV matches GEN 19:5. Overrides automated glosses ‘between’ on הַבַּיִת/בֵּיתְךָ (H1004) and ‘forasmuch as’ on עַל (H5921)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JDG-19-P2",
+      "is_poetry": false,
+      "analytical": "And the man, [the] owner [master] of the house, went-out to them and said to them, “No, my brothers! Do not act-wickedly, please! Since this man has come into my house, do not do this disgraceful-outrage [folly]!",
+      "literary": "The man, the master of the house, went out to them and said, “No, my brothers, please do not act so wickedly! Now that this man has entered my house, do not commit this outrageous folly.",
+      "dynamic": "The owner of the house stepped outside and pleaded with them, “No, my brothers, please do not do something so wicked! This man is a guest in my house—do not commit such a disgraceful outrage!",
+      "exegetical_note": "Direct verbal parallel to Lot’s plea in Gen 19:7: אַל־אַחַי אַל־תָּרֵעוּ נָא (‘No, my brothers, please do not act wickedly,’ Hiphil jussive of רָעַע H7489; Swete LXX [B] Μή, ἀδελφοί, μὴ κακοποιήσητε δὴ). The host brands the mob’s demand הַנְּבָלָה הַזֹּאת (‘this outrageous folly / disgraceful outrage,’ נְבָלָה H5039; Swete LXX [B] τὴν ἀφροσύνην ταύτην)—the grave covenantal term for a heinous sexual or sacred violation that tears Israel’s moral fabric apart (compare Gen 34:7; Deut 22:21; Josh 7:15; Judg 20:6, 10; 2 Sam 13:12). MORPHOLOGICAL DETAIL: WLC token #18 אַל־בֵּיתִי (‘into my house’) is vocalized with pathach as a variant spelling of preposition אֶל (H413; OSHB lists strong H413 with tag HTn, though syntax is unmistakably directional ‘into my house’). Uses locked עָשָׂה (H6213) and overrides automated gloss ‘between’ on בַּיִת (H1004)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JDG-19-P2",
+      "is_poetry": false,
+      "analytical": "Behold, my virgin daughter and his concubine—let me bring them out, please, and humble [violate] them, and do to them [what is] good in your [pl.] eyes; but to this man you shall not do this thing [matter] of disgraceful-outrage [folly].”",
+      "literary": "Behold, my virgin daughter and his concubine—let me bring them out to you. Violate them and do to them whatever is good in your eyes, but do not commit this outrageous folly against this man.”",
+      "dynamic": "Look, here are my virgin daughter and his concubine. Let me bring them out to you right now—abuse them and do whatever you please with them, but do not commit such a vile outrage against this man!”",
+      "exegetical_note": "Echoing—and grimly worsening—Lot’s morally compromised counter-offer in Gen 19:8, the host offers not only his own virgin daughter (בִתִּי הַבְּתוּלָה, H1330) but also his guest’s concubine (וּפִילַגְשֵׁהוּ). Scripture records this appalling bargain with stark objectivity without endorsing it. CRITICAL OSHB HOMOGRAPH OVERRIDE: Piel imperative וְעַנּוּ derives from עָנָה II (H6031, ‘humble / violate / ravish,’ compare Gen 34:2; Deut 22:24, 29; 2 Sam 13:12, 14; Swete LXX [B] ταπεινώσατε), overriding automated OSHB gloss ‘be occupied; busied with’ (עָנָה III)! Note the bitter irony of הַטּוֹב בְּעֵינֵיכֶם (locked טוֹב H2896, ‘what is good in your eyes,’ overriding ‘spring’ on H5869), foreshadowing the book’s closing indictment ‘everyone did what was right in his own eyes’ (21:25)! Note also MT’s masculine plural pronominal suffixes אוֹתָם (2×) and לָהֶם referring to the two women (common Hebrew masculine-for-feminine plural suffixing; Swete LXX [B] uses feminine αὐτάς/αὐταῖς). Uses locked עָשָׂה (H6213) and דָּבָר (H1697)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JDG-19-P2",
+      "is_poetry": false,
+      "analytical": "But the men were not willing to listen to him; so the man seized his concubine and brought [her] out to them outside. And they knew her and abused [dealt-wantonly-with] her all the night until the morning; and they let her go as the dawn ascended.",
+      "literary": "Yet the men refused to listen to him. So the man took hold of his concubine and thrust her outside to them; they knew her and abused her through the entire night until morning, and as dawn rose they let her go.",
+      "dynamic": "When the men refused to listen to him, the Levite grabbed his concubine and pushed her outside to them. They raped and brutally abused her all night long until morning, and at daybreak they finally let her go.",
+      "exegetical_note": "KETIV/QERE #17 (Judg 19:25): Consonantal Ketiv reads בעלות (băʿălôt, ‘at the rising of dawn’), while Masoretic Qere reads כַּעֲלוֹת (kaʿălôt, ‘as the dawn ascended / when dawn broke,’ supported by Swete LXX [B] ὡς ἀνέβη τὸ πρωί). Primary tiers strictly follow Qere. Unlike Gen 19:10—where angelic guests intervened to pull Lot back inside—here no angel appears, and the Levite himself seizes his concubine (וַיַּחֲזֵק הָאִישׁ בְּפִילַגְשׁוֹ, Hiphil of חָזַק H2388, stark contrast to the father’s affectionate חָזַק in v. 4!) and thrusts her outside to save himself. Hithpael וַיִּתְעַלְּלוּ־בָהּ (עָלַל I H5953, ‘abused / treated cruelly / dealt wantonly with,’ compare 1 Sam 31:4; Swete LXX [B] ἐνέπαιζον ἐν αὐτῇ) overrides automated OSHB gloss ‘play the child’—and its same root עָלַל will return with grim poetic justice when Israel ‘gleans’ fleeing Benjamin in 20:45! Uses locked שָׁמַע (H8085)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JDG-19-P2",
+      "is_poetry": false,
+      "analytical": "And the woman came at [the] turning [approach] of the morning, and she fell [at the] doorway of [the] house of the man where her lord [master] [was] there, until the light [of day].",
+      "literary": "As morning approached, the woman came and collapsed at the doorway of the man’s house where her master was, and lay there until it was light.",
+      "dynamic": "Just as morning was approaching, the woman staggered back and collapsed at the doorway of the house where her master was staying, and she lay there until daylight.",
+      "exegetical_note": "Devastating shift in narrative nomenclature: the man introduced as אִישָׁהּ (‘her husband,’ v. 3) is now starkly titled אֲדוֹנֶיהָ (‘her lord / her master,’ H113 plural of majesty with 3fs suffix, repeated in v. 27!), emphasizing cold hierarchy and broken marital protection (Swete LXX [B] softens this back to ὁ ἀνήρ ‘her husband’). לִפְנוֹת הַבֹּקֶר (‘at the turning/approach of morning,’ פָּנָה H6437; compare Exod 14:27) closes on locked אוֹר (H216, עַד־הָאוֹר ‘until the light [of day]’; Swete LXX [B] ἕως τοῦ διαφῶσαι), marking the tragic passage from night’s terror into daylight’s exposure. Overrides automated gloss ‘between’ on בֵּית (H1004)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JDG-19-P2",
+      "is_poetry": false,
+      "analytical": "And her lord [master] arose in the morning, and opened [the] doors of the house, and went-out to go on his way; and behold, the woman, his concubine, [was] fallen [at the] doorway of the house, with her hands upon the threshold!",
+      "literary": "In the morning her master got up, opened the doors of the house, and stepped out to continue his journey; and behold, there lay the woman, his concubine, fallen at the doorway of the house, with her hands upon the threshold.",
+      "dynamic": "In the morning her master got up, opened the doors of the house, and stepped outside to continue his journey—and there lay his concubine collapsed in the doorway, with her hands resting on the threshold.",
+      "exegetical_note": "One of the most haunting visual images in all of Scripture: after apparently sleeping undisturbed indoors, אֲדֹנֶיהָ (‘her master,’ H113; Swete LXX [B] again renders ὁ ἀνὴρ αὐτῆς ‘her husband’) opens the doors merely ‘to go on his way’ (לָלֶכֶת לְדַרְכּוֹ), only to find her fallen at the doorway with וְיָדֶיהָ עַל־הַסַּף (‘and her hands upon the threshold,’ H5592; Swete LXX [B] ἐπὶ τὸ πρόθυρον)—a silent, frozen gesture of reaching for shelter that was never opened to her. Overrides automated glosses ‘Leb Qamay’ (וַיָּקָם H6965), ‘between’ (הַבַּיִת H1004, 2×), and ‘forasmuch as’ (עַל H5921)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JDG-19-P2",
+      "is_poetry": false,
+      "analytical": "And he said to her, “Arise, and let us go!”—but there [was] no one answering. So he took her upon the donkey, and the man arose and went to his place.",
+      "literary": "He said to her, “Get up, and let us go!” But there was no answer. Then he lifted her onto the donkey, and the man set out and returned to his home.",
+      "dynamic": "He said to her, “Get up! Let us go.” But there was no answer. So he hoisted her onto his donkey and set out for home.",
+      "exegetical_note": "CHILLING AMBIGUITY & SWETE LXX (B) PLUS: After the callous two-word command קוּמִי וְנֵלֵכָה (‘Get up, and let us go!’), MT states simply וְאֵין עֹנֶה (‘and there was no one answering,’ Qal active participle of עָנָה I H6030, overriding automated homograph gloss ‘dwell’!)—leaving it hauntingly unstated whether she was already dead at the threshold or died along the road. Swete LXX (Codex Vaticanus [B]) explicitly resolves MT’s ambiguity by adding ὅτι ἦν νεκρά (‘for she was dead’) immediately after καὶ οὐκ ἀπεκρίθη! Primary tiers preserve MT’s stark restraint without adding the Greek gloss. Overrides automated glosses ‘Leb Qamay’ on קוּמִי / וַיָּקָם (H6965) and ‘forasmuch as’ on עַל (H5921)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JDG-19-P2",
+      "is_poetry": false,
+      "analytical": "And he came to his house, and took the knife [cleaver], and laid-hold of his concubine, and cut her up according-to her bones [limb-by-limb] into twelve pieces, and sent her throughout all [the] territory of Israel.",
+      "literary": "When he entered his house, he took a knife, laid hold of his concubine, cut her limb by limb into twelve pieces, and sent her out across the whole territory of Israel.",
+      "dynamic": "When he reached his home, he took a butcher’s knife, seized his concubine, cut her body limb by limb into twelve pieces, and sent them throughout all the territory of Israel.",
+      "exegetical_note": "Shocking covenantal summons steeped in inverted sacrificial vocabulary: הַמַּאֲכֶלֶת (H3979, ‘the slaughtering knife / cleaver’; Swete LXX [B] τὴν ῥομφαίαν ‘the sword’) occurs in the Torah ONLY in Abraham’s binding of Isaac on Mount Moriah (Gen 22:6, 10), while Piel וַיְנַתְּחֶהָ ... נְתָחִים (נָתַח H5408 + נֵתַח H5409) is the technical priestly verb for cutting a sacrificial animal into portions at the joints (Exod 29:17; Lev 1:6, 12)—later echoed when Saul dismembers a yoke of oxen to summon the twelve tribes to rescue Jabesh-gilead in 1 Sam 11:7! Note MT’s singular feminine suffix וַיְשַׁלְּחֶהָ (‘sent her,’ Swete LXX [B] plural αὐτά ‘them’) keeps her ravaged personhood tragically before the reader. Overrides automated gloss ‘between’ on בֵּיתוֹ (H1004)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JDG-19-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass [that] everyone who saw [it] said, “Never has [anything] like this happened or been seen from [the] day [the] sons of Israel came-up from [the] land of Egypt until this day! Set [your mind] for yourselves upon it, take-counsel, and speak!”",
+      "literary": "And everyone who saw it said, “Never has anything like this happened or been seen since the day the sons of Israel came up from the land of Egypt until this day! Set your minds on it, take counsel, and speak!”",
+      "dynamic": "Everyone who saw it exclaimed, “Nothing like this has ever happened or been seen since the day the Israelites came up out of the land of Egypt until now! Think carefully about it, take counsel together, and decide what must be done!”",
+      "exegetical_note": "Frequentative weqatal וְהָיָה כָל־הָרֹאֶה וְאָמַר (‘and it happened that everyone who saw it said’) portrays the shockwave rolling through every Israelite tribe, measured against the foundational Exodus horizon (מֵאֶרֶץ מִצְרַיִם, locked אֶרֶץ H776). The closing triple imperative שִׂימוּ־לָכֶם עָלֶיהָ עֻצוּ וְדַבֵּרוּ (‘Set [your heart/mind] upon it, take counsel, and speak!’—with ellipsed לֵב after שִׂים, reflected in Swete LXX [B] θέσθε ὑμῖν αὐτοὶ ἐπ᾽ αὐτὴν βουλὴν καὶ λαλήσατε; overriding automated gloss ‘forasmuch as’ on עָלֶיהָ H5921) acts as an urgent national call to assembly—note that Codex Alexandrinus (LXX-A) inserts a longer speech placing these words in the mouth of the Levite’s messengers, whereas Swete LXX (B) agrees closely with MT."
+    }
+  ]
+}

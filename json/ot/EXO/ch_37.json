@@ -1,0 +1,296 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 37,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-37-P1",
+      "title": "Bezalel Crafts the Ark and the Atonement Cover",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "EXO-37-P2",
+      "title": "The Table for the Bread of the Presence",
+      "start_verse": 10,
+      "end_verse": 16
+    },
+    {
+      "id": "EXO-37-P3",
+      "title": "The Golden Lampstand",
+      "start_verse": 17,
+      "end_verse": 24
+    },
+    {
+      "id": "EXO-37-P4",
+      "title": "The Altar of Incense, Anointing Oil, and Fragrant Incense",
+      "start_verse": 25,
+      "end_verse": 29
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-37-P1",
+      "is_poetry": false,
+      "analytical": "And Bezalel made the ark [chest] [of] acacia wood: two cubits and a half [was] its length, and a cubit and a half its breadth, and a cubit and a half its height.",
+      "literary": "Bezalel made the ark of acacia wood. Two and a half cubits was its length, a cubit and a half its breadth, and a cubit and a half its height.",
+      "dynamic": "Bezalel then constructed the ark of acacia wood, two and a half cubits long, a cubit and a half wide, and a cubit and a half high.",
+      "exegetical_note": "WLC opens a paragraph break launching the fabrication of the four sacred interior furnishings (Ark, Table, Lampstand, Incense Altar, plus anointing oil and incense), fulfilling the blueprints of Exod 25:10–39 and 30:1–5, 22–35. DIVINE-NAME AUDIT: Neither H3068 (יְהוָה), H430 (אֱלֹהִים), H410 (אֵל), H136 (אֲדֹנָי), H3069, nor H3050 occurs anywhere in Exodus 37 (0× each—a pure artisan construction chapter). Contains 1 Masoretic Ketiv/Qere pair at 37:8 and 0 poetic verses. VERIFIED QUMRAN DSS BOUNDS FOR EXODUS 37: 4QpaleoExodᵐ (4Q22, DJD IX, spanning 6:25–37:16) confirms the MT/SP sequence through 37:16 and breaks off at 37:16; ZERO verified biblical Qumran scrolls are extant for 37:17–29 (4Q17 begins only at 38:18; 4Q11, 4Q21, 2Q3, 4Q13, and 4Q14 are non-extant across ch. 37). CRITICAL SWETE LXX REARRANGEMENT ALERT: In Swete LXX, ch. 37 (LXX 37:1–21) narrates the Tabernacle curtains, courtyard, and Levitical audit (MT 36:8–9, 35–38; 38:9–23), whereas the true Greek counterpart to MT 37:1–24 stands in Swete LXX ch. 38 (LXX 38:1–17), MT 37:25–28 (the Golden Incense Altar) is completely omitted in LXX chs. 36–39, and MT 37:29 stands at LXX 38:25! OSHB OVERRIDE (3×): אַמָּה (H520a, ‘cubit,’ ~45 cm / 18 in) prints homograph gloss ‘foundation.’ Notably, this is the sole furnishing in chs. 36–38 where chief artisan בְּצַלְאֵל (‘Bezalel,’ H1212) is named explicitly as subject—honoring the supreme sanctity of הָאָרֹן (‘the ark [chest],’ H727; 2.5 × 1.5 × 1.5 cubits, ~1.13 × 0.68 × 0.68 m; matching 25:10). Swete LXX 38:1 condenses radically to Καὶ ἐποίησεν Βεσελεὴλ τὴν κιβωτόν (‘And Bezalel made the ark’), omitting both the acacia wood and all cubit dimensions."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-37-P1",
+      "is_poetry": false,
+      "analytical": "And he overlaid it [with] pure gold from within [inside] and from outside, and he made for it a molding [rim] of gold all around.",
+      "literary": "He overlaid it with pure gold inside and outside, and made a gold molding all around it.",
+      "dynamic": "He overlaid it with pure gold, both inside and outside, and crafted a decorative gold molding all around its rim.",
+      "exegetical_note": "TWO OSHB OVERRIDES: (1) Piel wayyiqtol וַיְצַפֵּהוּ (‘and he overlaid it,’ צָפָה H6823) prints ‘lay out the rug’; (2) מִבַּיִת (‘from within / inside,’ בַּיִת H1004a) prints homograph gloss H1004b (‘between’). Directly fulfills 25:11 with locked זָהָב טָהוֹר (‘pure gold’) and זֵר זָהָב (‘molding [rim] of gold,’ H2213). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 38:2 (καὶ κατεχρύσωσεν αὐτὴν χρυσίῳ καθαρῷ ἔσωθεν καὶ ἔξωθεν)—preserving MT’s inside-then-outside sequence (unlike LXX 25:10, which reversed them) while omitting the gold molding."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-37-P1",
+      "is_poetry": false,
+      "analytical": "And he cast for it four rings of gold on its four feet [lower-corners]: two rings on its one side, and two rings on its second side.",
+      "literary": "He cast four rings of gold for it on its four feet—two rings on one side and two rings on the other.",
+      "dynamic": "He cast four gold rings for it and attached them to its four feet, with two rings on one side and two rings on the opposite side.",
+      "exegetical_note": "OSHB OVERRIDE (3×): Preposition עַל (‘on,’ H5921) prints ‘forasmuch as.’ Directly fulfills 25:12 with metallurgical verb וַיִּצֹק (יָצַק H3332, ‘cast’ molten gold), פַּעֲמֹתָיו (‘its feet / lower base-corners,’ H6471), and צַלְעוֹ (‘its side / flank,’ H6763). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 38:3 (καὶ ἐχώνευσεν αὐτῇ τέσσαρες δακτυλίους χρυσοῦς, δύο ἐπὶ τὸ κλίτος τὸ ἓν καὶ δύο ἐπὶ τὸ κλίτος τὸ δεύτερον, omitting ‘on its four feet’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-37-P1",
+      "is_poetry": false,
+      "analytical": "And he made poles of acacia wood and overlaid them [with] gold.",
+      "literary": "He made poles of acacia wood and overlaid them with gold.",
+      "dynamic": "He made carrying poles of acacia wood and overlaid them with gold.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) בַּדֵּי (‘poles,’ בַּד II H905b) prints homograph gloss H905a (‘separation; alone’); (2) וַיְצַף (‘and he overlaid,’ צָפָה H6823) prints ‘lay out the rug.’ Verbatim fulfillment of 25:13. SWETE LXX LOCATION: Swete LXX omits the Ark poles here and merges both the Ark poles and the Table poles into a single summary verse later at Swete LXX 38:11 (καὶ τοὺς διωστῆρας τῆς κιβωτοῦ καὶ τῆς τραπέζης ἐποίησεν, καὶ κατεχρύσωσεν αὐτοὺς χρυσίῳ)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-37-P1",
+      "is_poetry": false,
+      "analytical": "And he put [brought] the poles into the rings on [the] sides of the ark, to carry the ark.",
+      "literary": "And he slid the poles into the rings along the sides of the ark, to carry the ark.",
+      "dynamic": "Then he inserted the poles through the rings on the sides of the ark so it could be carried.",
+      "exegetical_note": "TWO OSHB OVERRIDES: הַבַּדִּים (‘the poles,’ H905b) prints ‘separation; alone,’ and עַל (‘on,’ H5921) prints ‘forasmuch as.’ Mirrors 25:14 (omitting closing בָּהֶם ‘with them’ and omitting the ritual statutes of 25:15–16 regarding permanent insertion and placing the testimony tablets inside, deferred to 40:20). SWETE LXX LOCATION: Parallel notice stands at Swete LXX 38:4 (εὐρεῖς τοῖς διωστῆρσιν ὥστε αἴρειν αὐτὴν ἐν αὐτοῖς, describing the rings as wide enough for the carrying poles)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-37-P1",
+      "is_poetry": false,
+      "analytical": "And he made an atonement-cover [propitiatory] of pure gold: two cubits and a half [was] its length, and a cubit and a half its breadth.",
+      "literary": "He made an atonement cover of pure gold. Two and a half cubits was its length, and a cubit and a half its breadth.",
+      "dynamic": "He crafted an atonement cover of pure gold, two and a half cubits long and a cubit and a half wide.",
+      "exegetical_note": "OSHB OVERRIDE (2×): אַמָּה (H520a, ‘cubit’) prints homograph gloss ‘foundation.’ CHARTER LOCK: כַּפֹּרֶת (H3727, from כָּפַר ‘make atonement / cover sin’) is rendered ‘atonement-cover [propitiatory]’ (OAV) and ‘atonement cover’ (OLV/ODV), matching 25:17 and 30:6 rather than defaulting to Tyndale’s traditional ‘mercy seat’ (derived from Luther’s Gnadenstuhl), while documenting its canonical Septuagint equivalent ἱλαστήριον echoed in Rom 3:25 and Heb 9:5. SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 38:5 (καὶ ἐποίησεν τὸ ἱλαστήριον ἐπάνωθεν τῆς κιβωτοῦ ἐκ χρυσίου, omitting both ‘pure’ and the exact cubit dimensions)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-37-P1",
+      "is_poetry": false,
+      "analytical": "And he made two cherubim of gold; [of] hammered work he made them, at [from] the two ends of the atonement-cover:",
+      "literary": "And he made two cherubim of gold; he made them of hammered work, at the two ends of the atonement cover:",
+      "dynamic": "Then he crafted two cherubim of hammered gold at the two ends of the atonement cover:",
+      "exegetical_note": "Directly fulfills 25:18, harmonizing locked כְּרֻבִים (‘cherubim,’ H3742, winged guardians of sacred space echoing Gen 3:24) and מִקְשָׁה (‘hammered work,’ H4749, cold-forged repoussé gold beaten seamlessly from the solid atonement-cover ingot). SWETE LXX LOCATION: Swete LXX 38:6 condenses to καὶ τοὺς δύο χερουβεὶμ χρυσοῦς (‘and the two golden cherubim’), omitting ‘hammered work.’"
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-37-P1",
+      "is_poetry": false,
+      "analytical": "one cherub at [the] end on this [side] and one cherub at [the] end on that [side]; out of [one piece with] the atonement-cover he made the cherubim at its two ends.",
+      "literary": "one cherub at one end and the second at the other; he made the cherubim of one piece with the atonement cover at its two ends.",
+      "dynamic": "one cherub at one end and the second cherub at the other end, forming the cherubim out of one solid piece with the atonement cover at both ends.",
+      "exegetical_note": "MASORETIC KETIV / QERE HARD LOCK (SOLE K/Q PAIR IN CH. 37): Token 15 writes Ketiv קצוותו (archaic defective plural + 3ms suffix with double consonantal vav glide) and reads Qere קְצוֹתָיו (‘its [two] ends,’ feminine plural קְצוֹת + 3ms suffix -āw, matching plene קְצוֹתָיו in the blueprint at 25:19 and the identical K/Q pair at 39:4). Primary tiers strictly follow the Masoretic Qere (‘at its two ends’). Note the grammatical gender shift where masculine suffix -āw refers ad sensum to feminine הַכַּפֹּרֶת (‘the atonement cover,’ H3727), and prepositional phrase מִן־הַכַּפֹּרֶת (‘out of the atonement cover’) confirms seamless single-piece construction. SWETE LXX LOCATION: The true Greek parallel stands at Swete LXX 38:7 (χεροὺβ ἕνα ἐπὶ τὸ ἄκρον τοῦ ἱλαστηρίου καὶ χεροὺβ ἕνα ἐπὶ τὸ ἄκρον τοῦ ἱλαστηρίου τὸν δεύτερον—never confuse this with Swete LXX 37:8, which describes courtyard pillars!)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-37-P1",
+      "is_poetry": false,
+      "analytical": "And the cherubim were spreading-out wings upward, overshadowing [shielding] with their wings over the atonement-cover, with their faces each toward the other [lit. a man toward his brother]; toward the atonement-cover were [the] faces of the cherubim.",
+      "literary": "The cherubim spread their wings upward, overshadowing the atonement cover with them; they faced each other, their faces turned toward the atonement cover.",
+      "dynamic": "The cherubim had their wings spread upward, overshadowing the atonement cover with them. They faced each other, looking down toward the atonement cover.",
+      "exegetical_note": "OSHB OVERRIDE: Preposition עַל (‘over,’ H5921) prints ‘forasmuch as.’ Directly fulfills 25:20 with Qal active participles פֹּרְשֵׂי (‘spreading out,’ H6566) and סֹכְכִים (‘overshadowing / shielding,’ H5526), paired with Hebrew reciprocal idiom אִישׁ אֶל־אָחִיו (lit. ‘a man toward his brother,’ meaning ‘facing one another’). Notice MT omits the divine rendezvous promise of 25:21–22 (which belongs to the blueprint speech rather than fabrication). SWETE LXX LOCATION: Swete LXX 38:8 condenses the entire verse into a single participial phrase: σκιάζοντα ταῖς πτέρυξιν αὐτῶν ἐπὶ τὸ ἱλαστήριον (‘overshadowing the atonement cover with their wings,’ omitting the upward spread and downward-turned faces)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-37-P2",
+      "is_poetry": false,
+      "analytical": "And he made the table [of] acacia wood: two cubits [was] its length, and a cubit its breadth, and a cubit and a half its height.",
+      "literary": "He made the table of acacia wood. Two cubits was its length, a cubit its breadth, and a cubit and a half its height.",
+      "dynamic": "Next, he made the table of acacia wood, two cubits long, one cubit wide, and a cubit and a half high.",
+      "exegetical_note": "WLC opens a paragraph break launching the fabrication of the second furnishing—the שֻׁלְחָן (‘table,’ H7979) for the bread of the Presence, directly fulfilling 25:23–29. OSHB OVERRIDE (3×): אַמָּה (H520a, ‘cubit’) prints homograph gloss ‘foundation.’ Its dimensions (~90 × 45 × 68 cm / ~36 × 18 × 27 in) share the Ark’s exact 1.5-cubit height. SWETE LXX LOCATION & MATERIAL VARIANT: Parallel Greek stands at Swete LXX 38:9 (Καὶ ἐποίησεν τὴν τράπεζαν τὴν προκειμένην ἐκ χρυσίου καθαροῦ ‘And he made the table of presentation out of pure gold’), consistently omitting acacia wood, cubit dimensions, rim, and molding to match the solid-gold table in LXX 25:22."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-37-P2",
+      "is_poetry": false,
+      "analytical": "And he overlaid it [with] pure gold, and he made for it a molding [rim] of gold all around.",
+      "literary": "He overlaid it with pure gold and made a molding of gold around it.",
+      "dynamic": "He overlaid it with pure gold and attached a decorative gold molding all around its edge.",
+      "exegetical_note": "OSHB OVERRIDE: Piel wayyiqtol וַיְצַף (‘and he overlaid,’ צָפָה H6823) prints ‘lay out the rug.’ Verbatim fulfillment of 25:24 with locked זָהָב טָהוֹר (‘pure gold’) and זֵר זָהָב (‘molding [rim] of gold,’ H2213). Omitted in Swete LXX 38 (since LXX 38:9 already described the table as solid pure gold)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-37-P2",
+      "is_poetry": false,
+      "analytical": "And he made for it a rim [border-frame] of a handbreadth all around, and he made a molding [rim] of gold for its rim [border-frame] all around.",
+      "literary": "And he made a rim a handbreadth wide around it, and a molding of gold around the rim.",
+      "dynamic": "He made a rim a handbreadth wide all around it and put a gold molding around that rim.",
+      "exegetical_note": "Verbatim fulfillment of 25:25, matching locked architectural terms מִסְגֶּרֶת (‘rim / border-frame,’ H4526), טֹפַח (‘handbreadth,’ H2948, ~7.5 cm / ~3 in, one-sixth of a cubit), and זֵר־זָהָב (‘molding of gold,’ H2213). Omitted in Swete LXX 38."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-37-P2",
+      "is_poetry": false,
+      "analytical": "And he cast for it four rings of gold, and he put the rings on [the] four corners that [belonged] to its four legs [feet].",
+      "literary": "He cast four gold rings for it and fastened them to the four corners at its four legs.",
+      "dynamic": "He cast four gold rings for the table and fastened them to the four corners where its four legs were.",
+      "exegetical_note": "OSHB OVERRIDE: Preposition עַל (‘on,’ H5921) prints ‘forasmuch as.’ Mirrors 25:26 closely while sharpening the verb from general ‘make’ (25:26 וְעָשִׂיתָ) to technical metal-casting וַיִּצֹק (יָצַק H3332, ‘he cast,’ matching the Ark rings in v. 3 and Swete LXX 38:10 ἐχώνευσεν). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 38:10 (καὶ ἐχώνευσεν αὐτῇ τέσσαρες δακτυλίους, δύο ἐπὶ τοῦ κλίτους τοῦ ἑνὸς καὶ δύο ἐπὶ τοῦ κλίτους τοῦ δευτέρου, paraphrasing the ring placement symmetrically like the Ark in LXX 38:3)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-37-P2",
+      "is_poetry": false,
+      "analytical": "Close beside the rim [border-frame] were the rings, [as] holders [lit. houses] for the poles to carry the table.",
+      "literary": "Close to the rim were the rings, as holders for the poles to carry the table.",
+      "dynamic": "The rings were set close to the rim to serve as holders for the poles used to carry the table.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) בָּתִּים (‘holders / housings,’ lit. ‘houses,’ בַּיִת H1004a, matching 25:27 and 36:34) prints homograph gloss H1004b (‘between’); (2) לַבַּדִּים (‘for the poles,’ בַּד II H905b) prints homograph gloss H905a (‘separation; alone’). Verbatim fulfillment of 25:27. SWETE LXX LOCATION: Condensed into the closing clause of Swete LXX 38:10 (εὐρεῖς ὥστε αἴρειν τοῖς διωστῆρσιν ἐν αὐτοῖς ‘wide so as to carry it with the poles in them’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-37-P2",
+      "is_poetry": false,
+      "analytical": "And he made the poles [of] acacia wood and overlaid them [with] gold, to carry the table.",
+      "literary": "He made the poles of acacia wood and overlaid them with gold, to carry the table.",
+      "dynamic": "He made the carrying poles of acacia wood and overlaid them with gold for carrying the table.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) הַבַּדִּים (‘the poles,’ H905b) prints ‘separation; alone’; (2) וַיְצַף (‘and he overlaid,’ צָפָה H6823) prints ‘lay out the rug.’ Fulfills 25:28 while replacing the finite passive וְנִשָּׂא־בָם אֶת־הַשֻּׁלְחָן of 25:28 with crisp purpose infinitive לָשֵׂאת אֶת־הַשֻּׁלְחָן (‘to carry the table,’ matching vv. 5, 14). SWETE LXX LOCATION: Combined with the Ark poles at Swete LXX 38:11 (καὶ τοὺς διωστῆρας τῆς κιβωτοῦ καὶ τῆς τραπέζης ἐποίησεν, καὶ κατεχρύσωσεν αὐτοὺς χρυσίῳ)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-37-P2",
+      "is_poetry": false,
+      "analytical": "And he made the utensils that [were] upon the table—its plates, and its ladles [incense-dishes], and its bowls, and the pitchers [flagons] with which libations [drink-offerings] are poured—[of] pure gold.",
+      "literary": "And he made the utensils for the table of pure gold—its plates, its ladles, its bowls, and its pitchers with which to pour drink offerings.",
+      "dynamic": "Then he made the utensils for the table out of pure gold—its plates, its incense dishes, and its bowls and pitchers for pouring drink offerings.",
+      "exegetical_note": "TWO OSHB OVERRIDES: (1) עַל (‘upon / for,’ H5921) prints ‘forasmuch as’; (2) כַּפֹּתָיו (כַּף H3709, ‘its ladles / shallow incense dishes,’ matching 25:29) prints anatomical gloss ‘hollow; flat of the hand.’ Lists all four pure-gold table implements of 25:29—קְעָרֹת (‘plates,’ H7086), כַּפֹּת (‘ladles / incense dishes,’ H3709), מְנַקִּיֹּת (‘bowls,’ H4518), and הַקְּשָׂוֺת (‘the pitchers / flagons,’ H7184)—while inverting the final pair from ‘pitchers and bowls’ in 25:29 to ‘bowls and pitchers’ (note also definite article on הַקְּשָׂוֺת without possessive suffix, and omission of the liturgical rule of 25:30 for setting out the bread of the Presence). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 38:12 (τά τε τρυβλία καὶ τὰς θυίσκας καὶ τοὺς κυάθους καὶ τὰ σπόνδια, ἐν οἷς σπείσει ἐν αὐτοῖς, χρυσᾶ—restoring the pitcher-then-bowl order of 25:29). CRITICAL QUMRAN BOUNDARY: Paleo-Hebrew scroll 4QpaleoExodᵐ (4Q22, DJD IX) terminates its extant text here at 37:16; ZERO verified Qumran biblical manuscripts survive for 37:17–29!"
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-37-P3",
+      "is_poetry": false,
+      "analytical": "And he made the lampstand [of] pure gold; [of] hammered work he made the lampstand—its base and its shaft, its cups, its buds [calyxes], and its blossoms [petals] were out of [one piece with] it.",
+      "literary": "He made the lampstand of pure gold. He made the lampstand of hammered work: its base, its shaft, its cups, its buds, and its blossoms were of one piece with it.",
+      "dynamic": "Next, he made the lampstand of pure gold, hammering out the entire lampstand—its base, central shaft, decorative cups, buds, and blossoms—from a single piece of gold.",
+      "exegetical_note": "WLC opens a paragraph break launching the third furnishing—the pure-gold מְנוֹרָה (‘lampstand,’ locked H4501, never ‘candlestick’), directly fulfilling 25:31–39 (switching the Niphal passive תֵּעָשֶׂה of 25:31 to active 3ms עָשָׂה ‘he made’). Preserves the complete Edenic almond-tree anatomy locked in 25:31: יָרֵךְ (‘base,’ H3409), קָנֶה (‘shaft,’ H7070), גְּבִיעַ (‘cups,’ H1375), כַּפְתֹּר (‘buds / calyxes,’ H3730), and פֶּרַח (‘blossoms / petals,’ H6525), all forged seamlessly as מִקְשָׁה (‘hammered work,’ H4749). SWETE LXX LOCATION: Swete LXX 38:13–14 condenses MT 37:17–18 substantially (Καὶ ἐποίησεν τὴν λυχνίαν ἣ φωτίζει χρυσῆν, στερεὰν τὸν καυλόν, καὶ τοὺς καλαμίσκους ἐξ ἀμφοτέρων τῶν μερῶν αὐτῆς). Zero verified Qumran scrolls are extant from 37:17 through the end of ch. 37."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-37-P3",
+      "is_poetry": false,
+      "analytical": "And six branches [were] going out from its sides: three branches of [the] lampstand from its one side, and three branches of [the] lampstand from its second side;",
+      "literary": "Six branches extended from its sides—three branches of the lampstand from one side and three branches of the lampstand from the other:",
+      "dynamic": "Six branches extended from its sides—three lampstand branches from one side and three lampstand branches from the other.",
+      "exegetical_note": "Verbatim parallel to 25:32, detailing the six lateral קָנִים (‘branches,’ H7070) flanking the central shaft to form the iconic seven-branched Menorah. SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 38:15 (ἐκ τῶν καλαμίσκων αὐτῆς οἱ βλαστοὶ ἐξέχοντες, τρεῖς ἐκ τούτου καὶ τρεῖς ἐκ τούτου, ἐξισούμενοι ἀλλήλοις ‘equal to one another’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-37-P3",
+      "is_poetry": false,
+      "analytical": "three cups shaped-like-almond-blossoms on the one branch, a bud [calyx] and a blossom [petal], and three cups shaped-like-almond-blossoms on the next [lit. one] branch, a bud [calyx] and a blossom [petal]—so for the six branches going out from the lampstand.",
+      "literary": "three cups shaped like almond blossoms, each with bud and blossom, on one branch, and three cups shaped like almond blossoms, each with bud and blossom, on the next branch—so for the six branches extending from the lampstand.",
+      "dynamic": "Each branch had three cups shaped like almond blossoms, each with a bud and a blossom—three on one branch and three on the next, and so on for all six branches extending from the lampstand.",
+      "exegetical_note": "OSHB OVERRIDE: Particle כֵּן (‘so / thus,’ H3651) prints ‘forasmuch as.’ Directly fulfills 25:33 with Pual participle מְשֻׁקָּדִים (‘shaped like almond blossoms,’ H8246, evoking spring vigilance and the Tree of Life) and distributive pairing בַּקָּנֶה הָאֶחָד ... בְּקָנֶה אֶחָד (note second phrase drops the definite article versus the double articular construction in 25:33). SWETE LXX LOCATION: Condensed and paraphrased in Swete LXX 38:16 (καρυωτὰ ἐξ αὐτῶν ‘nut-shaped out of them’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-37-P3",
+      "is_poetry": false,
+      "analytical": "And on the lampstand [itself] [were] four cups shaped-like-almond-blossoms, [with] its buds [calyxes] and its blossoms [petals],",
+      "literary": "And on the lampstand itself there were four cups shaped like almond blossoms, with their buds and blossoms,",
+      "dynamic": "On the central shaft of the lampstand there were four cups shaped like almond blossoms, with their buds and blossoms,",
+      "exegetical_note": "Verbatim fulfillment of 25:34 (six tokens), specifying four almond-blossom cups along the central vertical stem (הַמְּנֹרָה) to yield twenty-two floral cups across the entire Menorah (18 on the six lateral branches + 4 on the central shaft). SWETE LXX LOCATION: Heavily condensed into Swete LXX 38:16."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-37-P3",
+      "is_poetry": false,
+      "analytical": "and a bud [calyx] under [the] two branches out of [one piece with] it, and a bud [calyx] under [the] two branches out of it, and a bud [calyx] under [the] two branches out of it, for the six branches going out from it.",
+      "literary": "and a bud of one piece with it under the first pair of branches, a bud of one piece with it under the second pair of branches, and a bud of one piece with it under the third pair of branches—for the six branches extending from it.",
+      "dynamic": "with a bud of one piece with the lampstand beneath the first pair of branches, a bud beneath the second pair, and a bud beneath the third pair—supporting all six branches extending from it.",
+      "exegetical_note": "Fulfills the solemn threefold repetition of 25:35 specifying one integral calyx-bud (כַּפְתֹּר H3730) supporting each opposing branch-pair along the stem, ending crisply with feminine pronoun מִמֶּנָּה (‘from it,’ varying מִן־הַמְּנֹרָה in 25:35). Omitted as a separate enumeration in Swete LXX 38:16."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-37-P3",
+      "is_poetry": false,
+      "analytical": "Their buds [calyxes] and their branches were out of [one piece with] it; all of it [was] one hammered work of pure gold.",
+      "literary": "Its buds and branches were of one piece with it, all of it one hammered work of pure gold.",
+      "dynamic": "Both the buds and the branches were formed out of the lampstand itself, the entire stand hammered from one solid piece of pure gold.",
+      "exegetical_note": "Directly fulfills 25:36, retaining the rare feminine-form plural קְנֹתָם (‘their branches,’ H7070) and the climactic craftsmanship summary כֻּלָּהּ מִקְשָׁה אַחַת זָהָב טָהוֹר (‘all of it one hammered work of pure gold’). SWETE LXX LOCATION: Echoed at the close of Swete LXX 38:16 (στερεὸν ὅλον χρυσοῦν ‘wholly solid gold’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EXO-37-P3",
+      "is_poetry": false,
+      "analytical": "And he made its lamps seven, and its wick-trimmers [tongs], and its trays [firepans], [of] pure gold.",
+      "literary": "And he made its seven lamps, its wick trimmers, and its trays of pure gold.",
+      "dynamic": "He also made its seven oil lamps, its wick trimmers, and its trays out of pure gold.",
+      "exegetical_note": "Combines the fabrication clauses of 25:37a and 25:38 into a single brisk sentence (omitting the operational lighting charge of 25:37b), preserving the locked Menorah tending tools from 25:38: נֵרֹת (‘lamps,’ H5216), dual מַלְקָחַיִם (‘wick trimmers [tongs],’ H4457), and מַחְתֹּת (‘trays [firepans / snuff-dishes],’ H4289). SWETE LXX LOCATION: Parallel Greek stands at Swete LXX 38:17 (καὶ ἑπτὰ λύχνους ἐπ᾽ αὐτῆς χρυσοῦς, καὶ τὰς λαβίδας αὐτῆς χρυσᾶς, καὶ τὰς ἐπαρυστρίδας αὐτῶν χρυσᾶς)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EXO-37-P3",
+      "is_poetry": false,
+      "analytical": "[Of] a talent of pure gold he made it and all its utensils.",
+      "literary": "He made it and all its utensils out of a talent of pure gold.",
+      "dynamic": "He used a full talent of pure gold to make the lampstand and all its accessories.",
+      "exegetical_note": "Directly fulfills 25:39 (with explicit 3ms qatal עָשָׂה ‘he made’), recording the staggering single כִּכָּר (‘talent,’ H3603, ~34 kg / ~75 pounds) of pure solid gold invested in the lampstand and its implements (כֵּלִים H3627). SWETE LXX OMISSION: Swete LXX ch. 38 omits this talent-weight summary (moving directly from LXX 38:17 to the Tabernacle hardware summary at LXX 38:18–21)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EXO-37-P4",
+      "is_poetry": false,
+      "analytical": "And he made [the] altar of the incense [of] acacia wood: a cubit [was] its length and a cubit its width—square—and two cubits [was] its height; out of it [of one piece with it] were its horns.",
+      "literary": "He made the altar of incense of acacia wood. A cubit was its length and a cubit its breadth—it was square—and two cubits was its height; its horns were of one piece with it.",
+      "dynamic": "Next, he made the altar of incense out of acacia wood. It was square—one cubit long and one cubit wide—and two cubits high, with horns fashioned of one piece with the altar itself.",
+      "exegetical_note": "WLC opens a paragraph break launching the fabrication of the fourth golden interior furnishing—מִזְבַּח הַקְּטֹרֶת (‘the altar of incense,’ locked H4196 + H7004), directly fulfilling 30:1–5. CRITICAL OSHB OVERRIDES & MORPHOLOGICAL CORRECTION: (1) All three tokens of אַמָּה (H520a, ‘cubit’: אַמָּה bis + dual אַמָּתַיִם) print homograph gloss ‘foundation’; (2) token 14 מִמֶּנּוּ (H4480) is mis-tagged in OSHB as 1cp suffix (‘from us,’ HR/Sp1cp) instead of homographic 3ms suffix (‘out of it / of one piece with it,’ HR/Sp3ms, matching 30:2 and 38:2!). MAJOR TEXT-CRITICAL CRUX — COMPLETE SWETE LXX OMISSION (37:25–28): Swete LXX omits the entire fabrication of the Golden Incense Altar (MT 37:25–28) from chs. 36–39, even though Swete LXX preserves its blueprint at 30:1–10 and its placement and use at 40:5 and 40:24–25 (MT 40:26–27)! (Contrast SP, which includes both the blueprint relocated after 26:35 and the execution here; 4Q22 already broke off at 37:16 and is non-extant here.)"
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EXO-37-P4",
+      "is_poetry": false,
+      "analytical": "And he overlaid it [with] pure gold—its top [lit. roof], and its walls [sides] all around, and its horns; and he made for it a molding [rim] of gold all around.",
+      "literary": "He overlaid it with pure gold—its top, its sides all around, and its horns—and made a gold molding all around it.",
+      "dynamic": "He overlaid its top, all its sides, and its horns with pure gold, and put a decorative gold molding all around its rim.",
+      "exegetical_note": "OSHB OVERRIDE: Piel wayyiqtol וַיְצַף (‘and he overlaid,’ צָפָה H6823) prints ‘lay out the rug.’ Verbatim fulfillment of 30:3, retaining solid flat-top noun גַּגּוֹ (lit. ‘its roof / top,’ H1406), walls קִירֹתָיו (H7023), integral horns קַרְנֹתָיו (H7161), and locked זֵר זָהָב (‘molding [rim] of gold,’ H2213). Omitted in Swete LXX (37:25–28)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EXO-37-P4",
+      "is_poetry": false,
+      "analytical": "And two rings of gold he made for it from beneath its molding [rim], upon its two flanks [sides], upon its two sides, as holders [lit. houses] for poles to carry it with them.",
+      "literary": "He made two gold rings for it beneath its molding on its two flanks, on its two opposite sides, as holders for poles with which to carry it.",
+      "dynamic": "He made two gold rings for it beneath the molding on its two opposite sides to serve as holders for the poles used to carry it.",
+      "exegetical_note": "FOUR OSHB OVERRIDES: (1) Both occurrences of עַל (‘upon / on,’ H5921) print ‘forasmuch as’; (2) לְבָתִּים (‘as holders / housings,’ lit. ‘houses,’ בַּיִת H1004a, matching 30:4 and 37:14) prints homograph gloss H1004b (‘between’); (3) לְבַדִּים (‘for poles,’ בַּד II H905b) prints homograph gloss H905a (‘separation; alone’). Mirrors 30:4 closely (fitting two gold rings to the compact one-cubit-square altar rather than four), smoothly omitting the finite clause וְהָיָה (‘and it shall be’) of 30:4 before לְבָתִּים. Omitted in Swete LXX (37:25–28)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EXO-37-P4",
+      "is_poetry": false,
+      "analytical": "And he made the poles [of] acacia wood and overlaid them [with] gold.",
+      "literary": "And he made the poles of acacia wood and overlaid them with gold.",
+      "dynamic": "He made the carrying poles out of acacia wood and overlaid them with gold.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) הַבַּדִּים (‘the poles,’ H905b) prints ‘separation; alone’; (2) וַיְצַף (‘and he overlaid,’ צָפָה H6823) prints ‘lay out the rug.’ Verbatim fulfillment of 30:5 (omitting the operational incense-burning liturgy of 30:6–10). Concludes the four-verse incense-altar execution block (37:25–28) completely absent from Swete LXX chs. 36–39."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EXO-37-P4",
+      "is_poetry": false,
+      "analytical": "And he made the oil of the anointing, holiness [sacred], and the incense of the fragrant-spices, pure, [the] work of a perfumer.",
+      "literary": "He also made the sacred anointing oil and the pure fragrant incense, the work of a perfumer.",
+      "dynamic": "He also made the sacred anointing oil and the pure fragrant incense, blended with the skill of a master perfumer.",
+      "exegetical_note": "Compacts the two elaborate aromatic recipes of Exod 30:22–38 into a single concluding sentence closing the interior-sanctuary construction chapter: שֶׁמֶן הַמִּשְׁחָה קֹדֶשׁ (‘the sacred anointing oil,’ H8081 + H4888 + locked H6944, summarizing 30:23–25) and קְטֹרֶת הַסַּמִּים טָהוֹר (‘the pure fragrant incense,’ locked H7004 + H5561 + H2889—note masculine adjective טָהוֹר standing in apposition to feminine קְטֹרֶת, echoing the masculine predicates of 30:35!), both crafted as מַעֲשֵׂה רֹקֵחַ (‘work of a perfumer / compounder,’ H4639 + Qal active participle of רָקַח H7543). SWETE LXX LOCATION: Swete LXX re-enters here at LXX 38:25 (οὗτος ἐποίησεν τὸ ἔλαιον τῆς χρίσεως τὸ ἅγιον καὶ τὴν σύνθεσιν τοῦ θυμιάματος, καθαρὸν ἔργον μυρεψοῦ ‘This man made the holy anointing oil and the composition of the incense, a pure work of a perfumer’), placing it after the Bronze Altar (LXX 38:22–24) and right before the Bronze Basin (LXX 38:26–27)."
+    }
+  ]
+}

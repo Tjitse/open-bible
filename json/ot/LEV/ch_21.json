@@ -1,0 +1,245 @@
+{
+  "book_code": "LEV",
+  "book_name": "Leviticus",
+  "chapter": 21,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "LEV-21-P1",
+      "title": "Holiness, Mourning, and Marriage Regulations for the Priests",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "LEV-21-P2",
+      "title": "Stricter Consecration and Marriage Laws for the High Priest",
+      "start_verse": 10,
+      "end_verse": 15
+    },
+    {
+      "id": "LEV-21-P3",
+      "title": "Physical Defects Disqualifying Priests from Altar Service",
+      "start_verse": 16,
+      "end_verse": 24
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LEV-21-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, “Speak to the priests, [the] sons of Aaron, and you shall say to them: ‘For a dead-person [corpse] none [he] shall defile himself among his kin [people],",
+      "literary": "And Yahweh said to Moses, “Speak to the priests, the sons of Aaron, and say to them: ‘No one shall make himself unclean for a dead person among his people,",
+      "dynamic": "Yahweh said to Moses, “Speak to the priests, the sons of Aaron, and tell them: ‘A priest must not make himself ceremonially unclean for any dead person among his people,",
+      "exegetical_note": "WLC opens the first of three Masoretic paragraph breaks in Leviticus 21 (vv. 1, 10, 16), advancing from Israel’s national holiness (chs. 18–20) to the heightened holiness required of the Aaronide priesthood (chs. 21–22). DIVINE-NAME & CHAPTER AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 8× across Leviticus 21 (vv. 1, 6, 8, 12, 15, 16, 21, 23), including 4× in the Holiness Code refrain אֲנִי יְהוָה (vv. 8, 12, 15, 23); H430 (אֱלֹהִים, ‘God’) occurs 10× (vv. 6 [3×], 7, 8, 12 [2×], 17, 21, 22); 1 Masoretic Ketiv/Qere pair occurs at 21:5; 1 OSHB Sp2fs pausal 2ms mis-tag occurs at 21:8#10; all 24 verses are prose (0 poetic verses); and Swete LXX aligns 1:1 across all 24 verses. VERIFIED QUMRAN DSS BOUNDS FOR LEVITICUS 21: 4QLevᵉ (4Q26a, DJD XII) is strictly extant at 21:1–4, 9–12, 21–24; 11QpaleoLevᵃ (11Q1, Paleo-Hebrew) is strictly extant only at 21:6–11[12] (lacunose at 21:1–5 and 21:13–24); 4QLevᵇ (4Q24, DJD XII) is strictly extant at 21:17–20 and 21:24; 1QpaleoLev-Num (1Q3, DJD I) is strictly extant at 21:24; ZERO verified Qumran manuscripts survive at 21:5 or 21:13–16. Unusual triple use of אָמַר (וַיֹּאמֶר ... אֱמֹר ... וְאָמַרְתָּ) opens Yahweh’s first speech (vv. 1–15; first of 8× H3068 tokens). Technical priestly shorthand לְנֶפֶשׁ (locked נֶפֶשׁ H5315, short for נֶפֶשׁ מֵת in v. 11, cf. 19:28; 22:4; Num 6:6) denotes ‘a dead person / corpse’; Hithpael yiqtol 3ms לֹא־יִטַּמָּא (טָמֵא H2930, distributive singular; Swete LXX pluralizes οὐ μιανθήσονται and adds λέγων) regulates contact with death among בְּעַמָּיו (plural of עַם H5971 with 3ms suffix, properly ‘his kin / his people’). VERIFIED QUMRAN DSS: 4Q26a (4QLevᵉ) attests 21:1–4."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LEV-21-P1",
+      "is_poetry": false,
+      "analytical": "except for his near-flesh [blood-relative] who [is] closest to him—for his mother, and for his father, and for his son, and for his daughter, and for his brother,",
+      "literary": "except for his closest blood relatives—his mother, his father, his son, his daughter, his brother,",
+      "dynamic": "except for his closest blood relatives—his mother or father, his son or daughter, his brother,",
+      "exegetical_note": "VERIFIED QUMRAN DSS: 4Q26a (4QLevᵉ, extant 21:1–4) attests this verse. Compound exception כִּי אִם (‘except for’) limits permitted priestly corpse-defilement strictly to שְׁאֵרוֹ הַקָּרֹב אֵלָיו (‘his near flesh / closest blood relative,’ שְׁאֵר H7607 + קָרוֹב H7138, matching the kinship vocabulary of 18:6, 12–13): five immediate blood relatives—notably naming his mother (לְאִמּוֹ) before his father (וּלְאָבִיו, matching 19:3; Swete LXX inverts to πατρὶ καὶ μητρί ‘father and mother’ and pluralizes ‘sons and daughters’!). Because a priest’s wife is bound by marriage rather than consanguinity (שְׁאֵר), ancient Jewish and modern commentators alike debate whether a wife is implicitly included (cf. Ezek 24:15–18) or excluded under v. 4."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LEV-21-P1",
+      "is_poetry": false,
+      "analytical": "and for his sister, the virgin, who [is] near to him, who has not belonged to a man [husband]—for her he may defile himself.",
+      "literary": "or his virgin sister who is near to him because she has had no husband; for her he may make himself unclean.",
+      "dynamic": "or his unmarried virgin sister who depends on him because she has no husband; for her he may make himself unclean.",
+      "exegetical_note": "VERIFIED QUMRAN DSS: 4Q26a (4QLevᵉ, extant 21:1–4) attests this verse. Adds a sixth permitted relative—an unmarried virgin sister (הַבְּתוּלָה, בְּתוּלָה H1330; Swete LXX παρθένῳ) who remains ‘near to him’ (הַקְּרוֹבָה אֵלָיו, still under the paternal household’s care, explicitly clarified by אֲשֶׁר לֹא־הָיְתָה לְאִישׁ ‘who has not belonged to a husband,’ whereas a married sister’s burial falls to her husband’s family). Closing Hithpael yiqtol לָהּ יִטַּמָּא carries permissive legal force (‘for her he may defile himself’; Swete LXX broadens לָהּ to plural ἐπὶ τούτοις ‘for these’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LEV-21-P1",
+      "is_poetry": false,
+      "analytical": "He shall not defile himself, [being] a husband [or: leader] among his kin, to profane himself.",
+      "literary": "He shall not defile himself as a husband among his people and so profane himself.",
+      "dynamic": "As a leader among his people, he must not make himself unclean and so profane himself.",
+      "exegetical_note": "VERIFIED QUMRAN DSS: 4Q26a (4QLevᵉ, extant 21:1–4) concludes this fragment here. FAMOUS LEXICAL & TEXTUAL CRUX (5-TOKEN VERSE): Concise MT לֹא יִטַּמָּא בַּעַל בְּעַמָּיו לְהֵחַלּוֹ pairs Hithpael יִטַּמָּא with Niphal infinitive construct of locked חָלַל III (H2490, לְהֵחַלּוֹ ‘so as to profane himself’) around the ambiguous anarthrous noun בַּעַל (H1167, ‘husband / owner / lord / prominent citizen’). Three classical readings compete: (1) ‘as a husband among his people’ (i.e., barring corpse-defilement for relatives acquired only through marriage—in-laws beyond the blood kin of vv. 2–3, or even a wife in some stricter readings, reflected in OLV); (2) ‘as a leader / chief / prominent citizen among his people’ (a priest’s sacred standing prohibits ordinary communal mourning defilement, reflected in ODV and noted in OAV); (3) SWETE LXX DIVERGENCE: Swete LXX reads οὐ μιανθήσεται ἐξάπινα ἐν τῷ λαῷ αὐτοῦ εἰς βεβήλωσιν αὐτοῦ (‘he shall not defile himself suddenly among his people to his profanation’), apparently rendering בַּעַל via an Aramaic/Hebrew reading such as בְּעַגָל or בְּפֶתַע (‘suddenly’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LEV-21-P1",
+      "is_poetry": false,
+      "analytical": "They shall not make-bald a bald-spot on their head, and [the] edge of their beard they shall not shave-off, and in their flesh they shall not cut a gash [incision].",
+      "literary": "They shall not make bald patches on their heads, nor shave off the edges of their beards, nor make any cuts in their flesh.",
+      "dynamic": "Priests must not shave bald spots on their heads, trim off the edges of their beards, or make cuts in their bodies.",
+      "exegetical_note": "OSHB OVERRIDE: Token 4 בְּרֹאשָׁם (רֹאשׁ H7218, ‘on their head[s]’) prints erroneous proper-noun gloss ‘Rôsh.’ MASORETIC KETIV / QERE (1 OF 1 IN LEVITICUS 21): At token 2, the consonantal Ketiv reads singular יקרחה (likely a scribal assimilation of final vav to the final he of the immediately following cognate accusative קָרְחָה ‘baldness,’ or an archaic collective/energetic singular), while the Masoretic Qere reads 3mp Qal yiqtol יִקְרְחוּ (קָרַח H7139, ‘they shall [not] make bald’). Primary tiers strictly follow the Masoretic Qere, which matches the plural verbs and suffixes throughout the verse (בְּרֹאשָׁם, יְגַלֵּחוּ, בִּבְשָׂרָם, יִשְׂרְטוּ) and is corroborated by SP (יקרחו) and Swete LXX (plural οὐ ξυρηθήσεσθε ‘you shall not be shaved’). SWETE LXX PLUS: Swete LXX adds ἐπὶ νεκρῷ (‘for a dead person’), harmonizing with 19:28 and 21:1. Prohibits three Canaanite bereavement self-mutilation rites (parallel to 19:27–28; Deut 14:1; Ezek 44:20): shaving bald spots (קָרַח + קָרְחָה H7144), shaving beard edges (פֵּאָה H6285 + זָקָן H2206 + Piel גָּלַח H1548), and gashing the flesh (שָׂרַט H8295 + שֶׂרֶט H8296). Note ZERO verified Qumran manuscripts are extant at 21:5 (11Q1 and 4Q26a are both lacunose here)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LEV-21-P1",
+      "is_poetry": false,
+      "analytical": "Holy they shall be to their God, and they shall not profane [the] name of their God; for the food-offerings [gift-offerings] of YHWH—[the] bread [food] of their God—they [are] presenting [bringing-near], and they shall be holiness [holy].",
+      "literary": "They shall be holy to their God and shall not profane the name of their God; for they offer the food offerings of Yahweh, the bread of their God—therefore they shall be holy.",
+      "dynamic": "They must be holy to their God and must not profane the name of their God. Because they are the ones who present the food offerings of Yahweh, the food of their God, they must remain holy.",
+      "exegetical_note": "FOUR CRITICAL OSHB OVERRIDES: All three occurrences of אֱלֹהֵיהֶם (H430, ‘their God,’ tokens 3, 7, 13—first three of 10× H430 in ch. 21) print ‘rulers; judges; divine ones; angels’; and token 10 אִשֵּׁי (CHARTER LOCK אִשֶּׁה H801, ‘food offerings’) mis-prints lemma אִשָּׁה and outdated gloss ‘an offering made by fire.’ Second of 8× H3068 tokens (אִשֵּׁי יְהוָה). VERIFIED QUMRAN DSS: 11QpaleoLevᵃ (11Q1, Paleo-Hebrew, strictly extant at 21:6–11[12]) begins its Leviticus 21 attestation here. Directly explains the locked sense of אִשֶּׁה (‘food offering’) by apposing it immediately to לֶחֶם אֱלֹהֵיהֶם (‘the bread/food of their God,’ לֶחֶם H3899—standard sacrificial idiom for altar portions presented at Yahweh’s table, recurring in vv. 8, 17, 21, 22; cf. Num 28:2; Mal 1:7, without implying divine hunger [Ps 50:12–13]; Swete LXX avoids the anthropomorphism by translating δῶρα τοῦ θεοῦ αὐτῶν ‘the gifts of their God’!). Pairs locked חָלַל III (יְחַלְּלוּ, ‘profane’) with closing nominal predicate וְהָיוּ קֹדֶשׁ (lit. ‘and they shall be holiness,’ קֹדֶשׁ H6944)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LEV-21-P1",
+      "is_poetry": false,
+      "analytical": "A woman [who is] a prostitute or [and] a defiled [profaned] woman they shall not take, and a woman divorced [driven-out] from her husband they shall not take, for holy [is] he to his God.",
+      "literary": "They shall not marry a prostitute or a defiled woman, nor shall they marry a woman divorced from her husband, for the priest is holy to his God.",
+      "dynamic": "Priests must not marry a prostitute, a woman who has been defiled, or a woman divorced from her husband, because a priest is holy to his God.",
+      "exegetical_note": "OSHB OVERRIDE: Token 14 לֵאלֹהָיו (H430, ‘to his God,’ fourth of 10× in ch. 21) prints ‘rulers; judges; divine ones; angels.’ VERIFIED QUMRAN DSS: 11Q1 (11QpaleoLevᵃ, extant 21:6–11[12]) attests this verse. Restricts priestly marriage to preserve the ritual dignity and unquestioned lineage of the altar ministry, barring three categories (note conjunctive וְ in זֹנָה וַחֲלָלָה carries disjunctive or hendiadys force): a prostitute (זֹנָה H2181), a defiled/profaned woman (locked חֲלָלָה H2491, first of 2× [here and v. 14], cognate with חָלַל III, denoting a woman sexually violated or disqualified from priestly purity; Swete LXX βεβηλωμένην), and a woman divorced from her husband (Qal passive participle גְּרוּשָׁה from גָּרַשׁ H1644 ‘driven out / divorced’; Swete LXX ἐκβεβλημένην). Motive clause shifts from 3mp to distributive 3ms כִּי־קָדֹשׁ הוּא לֵאלֹהָיו (‘for he is holy to his God’); note Swete LXX omits the second לֹא יִקָּחוּ and expands לֵאלֹהָיו to τῷ κυρίῳ θεῷ αὐτοῦ (‘to the Lord his God’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LEV-21-P1",
+      "is_poetry": false,
+      "analytical": "And you [ms.] shall treat him as holy, for the bread [food] of your God he [is] presenting [bringing-near]; holy he shall be to you [ms.], for holy [am] I, YHWH, who sanctifies [makes-holy] you [pl.].",
+      "literary": "You shall treat him as holy, for he offers the bread of your God; he shall be holy to you, for I, Yahweh, who make you holy, am holy.",
+      "dynamic": "You must regard the priest as holy, because he offers the food of your God. Treat him as holy, because I, Yahweh, who set you apart as holy, am holy.",
+      "exegetical_note": "CRITICAL OSHB MORPHOLOGICAL CORRECTION (Sp2fs PAUSAL 2ms MIS-TAG): Token 10 לָּךְ (‘to you’) is erroneously tagged HR/Sp2fs (feminine singular!) in OSHB, whereas it is a standard pausal masculine singular (2ms) suffix addressing corporate Israel (matching 2ms Piel weqatal וְקִדַּשְׁתּוֹ ‘you shall treat him as holy’ and 2ms אֱלֹהֶיךָ ‘your God’ in the exact same verse!). OSHB OVERRIDE: Token 5 אֱלֹהֶיךָ (H430, ‘your God,’ fifth of 10× in ch. 21) prints ‘rulers; judges; divine ones; angels.’ Third of 8× H3068 tokens and first of 4× אֲנִי יְהוָה refrains in ch. 21 (vv. 8, 12, 15, 23). VERIFIED QUMRAN DSS: 11Q1 (11QpaleoLevᵃ, extant 21:6–11[12]) attests this verse. Declarative Piel וְקִדַּשְׁתּוֹ (locked קָדַשׁ H6942, ‘regard/treat him as holy’) momentarily turns to the whole Israelite community, obligating the laity to respect and enforce priestly purity (cf. v. 24), anchored in Yahweh’s own holiness and sanctifying work (מְקַדִּשְׁכֶם, echoing 20:8). SWETE LXX DIVERGENCE: Swete LXX shifts וְקִדַּשְׁתּוֹ to 3ms ἁγιάσει (‘he shall sanctify’), adds Κυρίου (‘of the Lord your God’), omits לָּךְ, and changes final 2mp מְקַדִּשְׁכֶם to 3mp αὐτούς (‘them’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LEV-21-P1",
+      "is_poetry": false,
+      "analytical": "And [the] daughter of any priest—if she profanes-herself by playing-the-prostitute, her father she [is] profaning; with fire she shall be burned.",
+      "literary": "And the daughter of any priest, if she profanes herself by prostitution, profanes her father; she shall be burned with fire.",
+      "dynamic": "If a priest’s daughter profanes herself by turning to prostitution, she profanes her father; she must be burned with fire.",
+      "exegetical_note": "CRITICAL LEXICAL LOCK — תֵחֵל (חָלַל III vs. חָלַל IV): Token 5 Niphal yiqtol 3fs תֵחֵל (H2490) belongs decisively to locked חָלַל III (‘profanes herself / defiles herself’), NOT homograph חָלַל IV (‘begins to,’ which takes Hiphil vocalization תָּחֵל), confirmed by (1) the Masoretic Niphal pointing תֵחֵל, (2) Swete LXX ἐὰν βεβηλωθῇ τοῦ ἐκπορνεῦσαι (‘if she is profaned by prostituting herself’), and (3) the deliberate root wordplay with Piel active participle מְחַלֶּלֶת (‘she profanes [her father],’ also חָלַל III) in the very next clause (though a minor scholarly hypothesis explores חָלַל IV ‘begins to practice prostitution’). VERIFIED QUMRAN DSS: BOTH 11Q1 (11QpaleoLevᵃ, extant 21:6–11[12]) AND 4Q26a (4QLevᵉ, extant 21:9–12) attest this verse! Fronting אֶת־אָבִיהָ emphasizes that her violation desecrates her father’s sacred priestly office (Swete LXX softens to τὸ ὄνομα τοῦ πατρὸς αὐτῆς ‘the name of her father’). Niphal yiqtol בָּאֵשׁ תִּשָּׂרֵף (‘she shall be burned with fire,’ שָׂרַף H8313) is only the second burning penalty in Leviticus (cf. 20:14; Gen 38:24)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LEV-21-P2",
+      "is_poetry": false,
+      "analytical": "And the priest who [is] highest [great] among his brothers, upon whose head [the] oil of the anointing has been poured and whose hand has been filled [ordained] to wear the garments—his head [hair] he shall not let-hang-loose, and his garments he shall not tear.",
+      "literary": "The priest who is highest among his brothers, on whose head the anointing oil has been poured and who has been consecrated to wear the garments, shall not leave his hair disheveled or tear his garments.",
+      "dynamic": "The high priest, the one among his brothers on whose head the anointing oil has been poured and who has been ordained to wear the sacred garments, must not leave his hair unkempt or tear his clothes in mourning.",
+      "exegetical_note": "WLC opens the second Masoretic paragraph break of Leviticus 21 (Pericope 2, vv. 10–15). FOUR CRITICAL OSHB OVERRIDES: Token 6 עַל (H5921, ‘upon’) prints ‘forasmuch as’; tokens 7 and 17 רֹאשׁוֹ (רֹאשׁ H7218, ‘his head [hair]’) print ‘Rôsh’; and token 19 יִפְרָע (פָּרַע H6544b, ‘let [hair] hang loose / unkempt’) prints unrelated homograph H6544a ‘act as leader; lead’! VERIFIED QUMRAN DSS: BOTH 11Q1 (11QpaleoLevᵃ, extant 21:6–11[12]) AND 4Q26a (4QLevᵉ, extant 21:9–12) attest this verse. CANONICAL LANDMARK: First biblical occurrence of the title הַכֹּהֵן הַגָּדוֹל (‘the high priest,’ lit. ‘the great[est] priest among his brothers,’ מֵאֶחָיו; Swete LXX ὁ ἱερεὺς ὁ μέγας), defined by his two inaugural rites from Exod 29 / Lev 8: Hophal יוּצַק (‘has been poured,’ יָצַק H3332) of the anointing oil (שֶׁמֶן הַמִּשְׁחָה, H8081 + H4888) and the ordination idiom וּמִלֵּא אֶת־יָדוֹ (impersonal Piel weqatal ‘has filled his hand,’ i.e., ‘has been ordained/installed,’ cf. Exod 28:41; Lev 8:33) to wear the high-priestly vestments (הַבְּגָדִים). Codifies permanently for every high priest the bereavement ban first given to Aaron in Lev 10:6: neither letting hair hang loose (פָּרַע; SWETE LXX INTERPRETATION: οὐκ ἀποκιδαρώσει ‘shall not take off the turban’) nor tearing garments (פָּרַם H6533)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LEV-21-P2",
+      "is_poetry": false,
+      "analytical": "And near [to] any dead-persons [corpses] he shall not go-in; for his father or [and] for his mother he shall not defile himself.",
+      "literary": "He shall not go near any dead body, nor make himself unclean even for his father or for his mother.",
+      "dynamic": "He must not go near any dead body, nor make himself ceremonially unclean even for his own father or mother.",
+      "exegetical_note": "OSHB OVERRIDE: Token 1 וְעַל (עַל H5921, ‘near / to [any dead body]’) prints ‘forasmuch as.’ VERIFIED QUMRAN DSS: BOTH 11Q1 (11QpaleoLevᵃ, extant 21:6–11[12]) AND 4Q26a (4QLevᵉ, extant 21:9–12) attest this verse. Explicitly spells out the shorthand לְנֶפֶשׁ of v. 1 as כָּל־נַפְשֹׁת מֵת (lit. ‘any souls/persons of a dead one,’ plural construct נַפְשֹׁת H5315 + Qal participle מֵת H4191 ‘dead’; cf. Num 6:6 for the Nazirite; Swete LXX singular πάσῃ ψυχῇ τετελευτηκυίᾳ). Whereas ordinary priests are granted compassionate exception for six closest blood kin (vv. 2–3), the high priest’s supreme consecration bars corpse-defilement even for his own father or mother (here naming father before mother, contrasting with v. 2)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LEV-21-P2",
+      "is_poetry": false,
+      "analytical": "And from the sanctuary he shall not go-out, and he shall not profane the sanctuary of his God, for [the] consecration [crown] of [the] oil of [the] anointing of his God [is] upon him; I [am] YHWH.",
+      "literary": "He shall not go out of the sanctuary, nor profane the sanctuary of his God, for the consecration of the anointing oil of his God is upon him. I am Yahweh.",
+      "dynamic": "He must not leave the sanctuary or profane the sanctuary of his God, because the consecration of his God’s anointing oil rests upon him. I am Yahweh.",
+      "exegetical_note": "THREE OSHB OVERRIDES: Both occurrences of אֱלֹהָיו (H430, ‘his God,’ tokens 9 and 14—sixth and seventh of 10× in ch. 21) print ‘rulers; judges; divine ones; angels,’ and token 15 עָלָיו (עַל H5921, ‘upon him’) prints ‘forasmuch as.’ Fourth of 8× H3068 tokens and second of 4× אֲנִי יְהוָה refrains in ch. 21. VERIFIED QUMRAN DSS: 4Q26a (4QLevᵉ, extant 21:9–12) concludes this fragment here, while 11Q1 (11QpaleoLevᵃ) terminates at the bottom-column boundary of 21:11[12]. Echoes Lev 10:7 directly: the high priest must not abandon sanctuary service to join a funeral procession (which would profane [חָלַל III] מִקְדַּשׁ אֱלֹהָיו, H4720), because he bears נֵזֶר שֶׁמֶן מִשְׁחַת אֱלֹהָיו (‘the consecration [crown] of the anointing oil of his God,’ נֵזֶר H5145—the exact term designating both the high priest’s sacred gold diadem in Exod 29:6 / Lev 8:9 and the Nazirite’s consecrated head in Num 6:7; Swete LXX paraphrases τὸ ἅγιον ἔλαιον τὸ χριστὸν τοῦ θεοῦ ‘the holy anointed oil of God’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LEV-21-P2",
+      "is_poetry": false,
+      "analytical": "And he shall take a wife in her virginity.",
+      "literary": "He shall take a wife in her virginity.",
+      "dynamic": "He must marry a woman who is a virgin.",
+      "exegetical_note": "SOLE 4-TOKEN VERSE IN LEVITICUS 16–27 (וְהוּא אִשָּׁה בִבְתוּלֶיהָ יִקָּח): Fronts independent pronoun וְהוּא (‘And he [specifically, the high priest]’) to introduce his stricter marital standard compared with ordinary priests (v. 7). Plural-of-abstraction noun בְּתוּלִים (H1331, ‘virginity,’ בִבְתוּלֶיהָ ‘in her virginity’) designates a woman who has never previously been married. SWETE LXX PLUS: Swete LXX expands MT by inserting ἐκ τοῦ γένους αὐτοῦ (‘from his own kin/people’), harmonizing anticipatorily with v. 14. Note ZERO verified Qumran manuscripts are extant at 21:13–16."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LEV-21-P2",
+      "is_poetry": false,
+      "analytical": "A widow, or [and] a divorced-woman, or [and] a defiled [profaned] woman, [or] a prostitute—these he shall not take; rather, only a virgin from his own kin [people] he shall take [as] a wife,",
+      "literary": "A widow, or a divorced woman, or a defiled woman, or a prostitute—these he shall not marry; he shall take as his wife only a virgin from his own people,",
+      "dynamic": "He must not marry a widow, a divorced woman, a woman who has been defiled, or a prostitute; he must marry only a virgin from his own people,",
+      "exegetical_note": "Expands the three marital exclusions of ordinary priests (v. 7) by adding אַלְמָנָה (H490, ‘a widow’; compare Ezek 44:22, which later allows a priest’s widow) alongside גְּרוּשָׁה (‘divorced woman,’ H1644), locked חֲלָלָה (‘defiled / profaned woman,’ H2491, second of 2× in Leviticus), and asyndetic זֹנָה (‘prostitute,’ H2181; Swete LXX supplies καί before πόρνην), all resumed emphatically by demonstrative אֶת־אֵלֶּה (‘these’). Positive rule כִּי אִם־בְּתוּלָה מֵעַמָּיו (‘only a virgin from his own kin/people,’ עַם H5971 plural with suffix) ensures an Israelite bride of unimpeachable covenant standing (interpreted in rabbinic halakhah as any Israelite woman of legitimate descent, and in stricter Second Temple circles such as Philo as a woman of priestly lineage)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LEV-21-P2",
+      "is_poetry": false,
+      "analytical": "so-that he shall not profane his seed [offspring] among his kin [people]; for I [am] YHWH who sanctifies [makes-holy] him.’”",
+      "literary": "that he may not profane his offspring among his people; for I am Yahweh who makes him holy.’”",
+      "dynamic": "so that he will not profane his children among his people, because I am Yahweh who sets him apart as holy.’”",
+      "exegetical_note": "Fifth of 8× H3068 tokens and third of 4× אֲנִי יְהוָה refrains in ch. 21. States the dynastic purpose of vv. 13–14: preventing any disqualifying taint (locked חָלַל III, וְלֹא־יְחַלֵּל) upon the high priest’s hereditary lineage (זַרְעוֹ, locked זֶרַע H2233 ‘seed / offspring’) among his people (בְּעַמָּיו, עַם H5971 plural), sealed by Yahweh’s personal sanctifying guarantee מְקַדְּשׁוֹ (Piel active participle of קָדַשׁ H6942 + 3ms suffix, ‘who sanctifies / makes him holy’; Swete LXX ὁ ἁγιάζων αὐτόν). Closes Yahweh’s first speech opened in 21:1."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LEV-21-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "WLC opens the third and final Masoretic paragraph break of Leviticus 21 (Pericope 3, vv. 16–24), introducing a distinct divine speech addressed directly to Aaron concerning physical defects among his descendants. Standard 5-token speech formula (sixth of 8× H3068 tokens; Swete LXX Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων). Note ZERO verified Qumran manuscripts are extant at 21:13–16."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LEV-21-P3",
+      "is_poetry": false,
+      "analytical": "“Speak to Aaron, saying: ‘No man from your seed [offspring] throughout their generations in whom there is a defect [blemish] shall draw-near to present [bring-near] [the] bread [food] of his God.",
+      "literary": "“Speak to Aaron: ‘None of your offspring throughout their generations who has a physical defect shall approach to offer the bread of his God.",
+      "dynamic": "“Tell Aaron: ‘None of your descendants in future generations who has a physical defect may come near to offer the food of his God.",
+      "exegetical_note": "OSHB OVERRIDE: Token 16 אֱלֹהָיו (H430, ‘his God,’ eighth of 10× in ch. 21) prints ‘rulers; judges; divine ones; angels.’ VERIFIED QUMRAN DSS: 4QLevᵇ (4Q24, DJD XII, strictly extant at 21:17–20 and 21:24) begins its Leviticus 21 attestation here. Opens Yahweh’s second speech (vv. 17–23). Features sharp root wordplay in לֹא יִקְרַב לְהַקְרִיב (Qal yiqtol + Hiphil infinitive construct of קָרַב H7126, ‘shall not draw near to bring near [offer]’) governing לֶחֶם אֱלֹהָיו (‘the bread/food of his God,’ echoing vv. 6, 8; Swete LXX again softens to τὰ δῶρα τοῦ θεοῦ αὐτοῦ ‘the gifts of his God’ and shifts 3mp לְדֹרֹתָם to 2mp εἰς τὰς γενεὰς ὑμῶν). First of 5× occurrences in vv. 17–23 of locked noun מוּם (H3971, ‘defect / blemish’; Swete LXX μῶμος; vv. 17, 18, 21 [2×], 23), mirroring the parallel wholeness requirement for sacrificial animals in Lev 22:17–25."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LEV-21-P3",
+      "is_poetry": false,
+      "analytical": "For any man in whom [is] a defect [blemish] shall not draw-near: a blind man, or lame, or mutilated-in-face [disfigured], or having-a-limb-too-long,",
+      "literary": "For no one who has a defect shall draw near: no man who is blind or lame, or who has a disfigured face or a limb too long,",
+      "dynamic": "No man who has any physical defect may come near—no one who is blind or lame, or who has a disfigured face or an overgrown limb,",
+      "exegetical_note": "CRITICAL HOMOGRAPH OVERRIDE — חָרֻם (חָרַם II, H2763b, HAPAX LEGOMENON!): Token 14 Qal passive participle חָרֻם prints erroneous OSHB homograph gloss ‘ban; devote; exterminate’ (חָרַם I, as in 27:28–29!), whereas here it is exclusively hapax homograph חָרַם II (‘mutilated / disfigured in the face / flat-nosed / slit-nosed’; BDB H2763b)—confirmed decisively by Swete LXX κολοβόριν (‘with a mutilated/shortened nose’)! THREE ADDITIONAL OSHB OVERRIDES: All three tokens of conjunction אוֹ (H176, ‘or,’ tokens 11, 13, 15) print ‘desire.’ VERIFIED QUMRAN DSS: 4Q24 (4QLevᵇ, extant 21:17–20) attests this verse. Begins a twelvefold catalog of visible physical defects (vv. 18–20): (1) עִוֵּר (‘blind,’ H5787), (2) פִסֵּחַ (‘lame,’ H6455; Swete LXX reverses order to χωλός ἢ τυφλός ‘lame or blind’), (3) חָרֻם (‘disfigured/mutilated face’), and (4) שָׂרוּעַ (Qal passive participle of שָׂרַע H8311, ‘extended / having a limb disproportionately long,’ paired with stunted קָלוּט in 22:23; Swete LXX interprets ὠτότμητος ‘with slit/cut ears’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LEV-21-P3",
+      "is_poetry": false,
+      "analytical": "or a man in whom there is a fracture [injury] of foot or a fracture [injury] of hand,",
+      "literary": "or a man who has a crippled foot or a crippled hand,",
+      "dynamic": "or anyone with a crippled foot or a crippled hand,",
+      "exegetical_note": "TWO OSHB OVERRIDES: Both tokens of conjunction אוֹ (H176, ‘or,’ tokens 1 and 8) print erroneous homograph gloss ‘desire.’ VERIFIED QUMRAN DSS: 4Q24 (4QLevᵇ, extant 21:17–20) attests this verse. Lists defects 5 and 6 in the twelvefold catalog: שֶׁבֶר רָגֶל (‘fracture / crippling injury of a foot,’ שֶׁבֶר H7667 + רֶגֶל H7272) or שֶׁבֶר יָד (‘fracture / crippling injury of a hand,’ יָד H3027). Note Swete LXX inverts the pair to σύντριμμα χειρὸς ἢ σύντριμμα ποδός (‘a crushing/fracture of a hand or a fracture of a foot’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LEV-21-P3",
+      "is_poetry": false,
+      "analytical": "or hunchbacked, or dwarfed [withered], or [having] a defect [cloudiness] in his eye, or an itching-disease, or scabs, or crushed testicles.",
+      "literary": "or a hunchback or a dwarf, or a man with a defect in his eye, or an itching disease, or scabs, or crushed testicles.",
+      "dynamic": "or anyone who is hunchbacked or dwarfed, or who has a cloudy defect in his eye, a chronic skin rash, running scabs, or crushed testicles.",
+      "exegetical_note": "SEVEN OSHB OVERRIDES: All six tokens of conjunction אוֹ (H176, ‘or,’ tokens 1, 3, 5, 8, 10, 12) print erroneous homograph gloss ‘desire,’ and token 7 בְּעֵינוֹ (עַיִן H5869, ‘in his eye’) prints ‘spring; partridge-spring; dragon-spring.’ VERIFIED QUMRAN DSS: 4Q24 (4QLevᵇ, extant 21:17–20) concludes this fragment here. Completes the twelvefold catalog with defects 7–12, rich in OT hapax legomena and rare medical nouns: (7) גִּבֵּן (H1384, OT hapax, ‘hunchbacked / crook-backed’; Swete LXX κυρτός); (8) דַּק (H1851, lit. ‘thin / small’: ‘dwarfed / withered / emaciated’; Swete LXX ἔφηλος ‘freckled / having an eye spot’); (9) תְּבַלֻּל בְּעֵינוֹ (H8400, OT hapax from בָּלַל ‘mix/blur’: ‘a blurring / cloudiness / cataract-like defect in his eye’; Swete LXX πτίλος τοὺς ὀφθαλμούς ‘bleary-eyed’); (10) גָּרָב (H1618, only here, 22:22, Deut 28:27: ‘itching skin disease / eczema’; Swete LXX ψώρα ἀγρία); (11) יַלֶּפֶת (H3217, only here and 22:22: ‘scabs / scaly skin eruption’; Swete LXX λιχήν); and (12) מְרוֹחַ אָשֶׁךְ (double OT hapax H4790 + H810: ‘crushed testicles,’ cf. Deut 23:2 [Eng 23:1]; Swete LXX μόνορχις ‘having one testicle’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LEV-21-P3",
+      "is_poetry": false,
+      "analytical": "No man in whom [is] a defect [blemish] from [the] seed [offspring] of Aaron the priest shall approach to present [bring-near] the food-offerings [gift-offerings] of YHWH; a defect [is] in him—the bread [food] of his God he shall not approach to present [bring-near].",
+      "literary": "No man of the offspring of Aaron the priest who has a defect shall come near to offer the food offerings of Yahweh; since he has a defect, he shall not come near to offer the bread of his God.",
+      "dynamic": "No descendant of Aaron the priest who has a physical defect may approach the altar to present the food offerings of Yahweh. Because he has a defect, he must not approach to offer the food of his God.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: Token 13 אִשֵּׁי (CHARTER LOCK אִשֶּׁה H801, ‘food offerings,’ matching v. 6) prints lemma אִשָּׁה and gloss ‘an offering made by fire’; and token 19 אֱלֹהָיו (H430, ‘his God,’ ninth of 10× in ch. 21) prints ‘rulers; judges; divine ones; angels.’ Seventh of 8× H3068 tokens (אִשֵּׁי יְהוָה; NOTABLE SWETE LXX DIVERGENCE: Swete LXX renders יְהוָה as τῷ θεῷ σου ‘to your God’ rather than Κυρίου, and inserts causal ὅτι ‘because’ before μῶμος ἐν αὐτῷ!). VERIFIED QUMRAN DSS: 4Q26a (4QLevᵉ, DJD XII, strictly extant at 21:21–24) resumes attestation here. Summarizes vv. 17–20 with an emphatic double prohibition using Qal נָגַשׁ (H5066, ‘approach / come near’) + Hiphil הִקְרִיב (‘present / offer’), pivoted around the stark parenthetical explanation מוּם בּוֹ (‘a defect is in him’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LEV-21-P3",
+      "is_poetry": false,
+      "analytical": "[The] bread [food] of his God—from [the] most-holy-things and from the holy-things—he may eat.",
+      "literary": "He may eat the bread of his God, both of the most holy things and of the holy things.",
+      "dynamic": "He may still eat the food of his God, both from the most holy offerings and from the holy offerings.",
+      "exegetical_note": "OSHB OVERRIDE: Token 2 אֱלֹהָיו (H430, ‘his God,’ tenth and final occurrence in ch. 21) prints ‘rulers; judges; divine ones; angels.’ VERIFIED QUMRAN DSS: 4Q26a (4QLevᵉ, extant 21:21–24) attests this verse. Crucial humane and theological safeguard: fronting לֶחֶם אֱלֹהָיו (‘the bread/food of his God’) with permissive Qal yiqtol יֹאכֵל (‘he may eat’), Yahweh guarantees that a priest with a physical defect retains full consecrated status and full priestly livelihood—sharing in both מִקָּדְשֵׁי הַקֳּדָשִׁים (‘the most holy offerings’ eaten only by male priests in the sanctuary courtyard, Lev 6–7) and מִן־הַקֳּדָשִׁים (‘the holy offerings’ shared with his household, Lev 22:10–13). This unequivocally demonstrates that physical disability is neither moral sin nor ritual impurity (cf. 22:3–4), solely an exclusion from visible sanctuary-wholeness symbolism at the altar and inner curtain (v. 23)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LEV-21-P3",
+      "is_poetry": false,
+      "analytical": "Only to the curtain [inner-veil] he shall not come, and to the altar he shall not approach, because a defect [is] in him, so-that he shall not profane my sanctuaries; for I [am] YHWH who sanctifies [makes-holy] them.’”",
+      "literary": "However, he shall not go near the curtain or approach the altar, because he has a defect, so that he does not profane my sanctuaries; for I am Yahweh who makes them holy.’”",
+      "dynamic": "However, he must not go near the inner curtain or approach the altar, because he has a defect; he must not profane my sacred precincts, for I am Yahweh who sets them apart as holy.’”",
+      "exegetical_note": "OSHB OVERRIDE: Token 1 אַךְ (H389, restrictive ‘only / however’) prints ‘surely.’ Eighth and final H3068 token and fourth of 4× אֲנִי יְהוָה refrains in ch. 21. VERIFIED QUMRAN DSS: 4Q26a (4QLevᵉ, extant 21:21–24) attests this verse. Draws the exact spatial boundary for a priest with a defect: excluded strictly from locked הַפָּרֹכֶת (‘the inner curtain / veil,’ H6532; Swete LXX τὸ καταπέτασμα) and locked הַמִּזְבֵּחַ (‘the altar,’ H4196), so as not to profane (locked חָלַל III) plural מִקְדָּשַׁי (‘my sanctuaries / sacred precincts,’ מִקְדָּשׁ H4720 plural with 1cs suffix—encompassing the Holy Place, Most Holy Place, and courtyard altar zone; SWETE LXX DIVERGENCE: Swete LXX shifts to singular third-person τὸ ἅγιον τοῦ θεοῦ αὐτοῦ ‘the sanctuary of his God’). Closes Yahweh’s second speech (opened in 21:17) with the participial covenant seal כִּי אֲנִי יְהוָה מְקַדְּשָׁם (‘for I am Yahweh who sanctifies them,’ 3mp suffix referring to the sacred precincts and/or the consecrated priests)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "LEV-21-P3",
+      "is_poetry": false,
+      "analytical": "So Moses spoke to Aaron and to his sons and to all [the] sons of Israel.",
+      "literary": "So Moses spoke to Aaron and to his sons and to all the people of Israel.",
+      "dynamic": "So Moses delivered all these instructions to Aaron, to his sons, and to all the Israelites.",
+      "exegetical_note": "VERIFIED TRIPLE QUMRAN DSS ATTESTATION: Three distinct Qumran scrolls—4Q24 (4QLevᵇ, DJD XII), 4Q26a (4QLevᵉ, DJD XII), and 1Q3 (1QpaleoLev-Num, DJD I)—are all verified extant at this closing verse! Significantly, although the laws of ch. 21 govern the priests and high priest directly (vv. 1, 17), Moses proclaims them not only to Aaron and his sons but also ‘to all the people of Israel’ (וְאֶל־כָּל־בְּנֵי יִשְׂרָאֵל), confirming that the entire covenant congregation shares responsibility for honoring and safeguarding the holiness of its priesthood (cf. v. 8). Swete LXX mirrors MT 1:1."
+    }
+  ]
+}

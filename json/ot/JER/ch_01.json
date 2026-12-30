@@ -1,0 +1,200 @@
+{
+  "book_code": "JER",
+  "book_name": "Jeremiah",
+  "chapter": 1,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JER-01-P1",
+      "title": "Superscription: The Prophetic Ministry of Jeremiah",
+      "start_verse": 1,
+      "end_verse": 3
+    },
+    {
+      "id": "JER-01-P2",
+      "title": "The Call and Sixfold Commission of Jeremiah",
+      "start_verse": 4,
+      "end_verse": 10
+    },
+    {
+      "id": "JER-01-P3",
+      "title": "Visions of the Almond Branch and the Boiling Pot",
+      "start_verse": 11,
+      "end_verse": 19
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JER-01-P1",
+      "is_poetry": false,
+      "analytical": "[The] words of Jeremiah son of Hilkiah, from the priests who [were] in Anathoth in [the] land of Benjamin,",
+      "literary": "The words of Jeremiah son of Hilkiah, one of the priests at Anathoth in the land of Benjamin,",
+      "dynamic": "These are the words of Jeremiah son of Hilkiah, one of the priests from Anathoth in the territory of Benjamin.",
+      "exegetical_note": "Prose superscription opening the entire book. The plural construct דִּבְרֵי (‘words / acts / matters of’, H1697) introduces the collection under the prophet’s name יִרְמְיָהוּ (‘Yahweh lifts up / casts / establishes’, H3414; compare Amos 1:1), whereas Swete LXX rewrites the heading as ΤΟ ῥῆμα τοῦ θεοῦ ὃ ἐγένετο ἐπὶ Ἰερεμίαν (‘The word of God which came upon Jeremiah’), assimilating v. 1 to the divine-word formula of v. 2. Anathoth (עֲנָתוֹת, H6068) was a Levitical priestly town in Benjamin roughly three miles northeast of Jerusalem (Josh 21:18), ancestral home of the deposed Abiathar priesthood (1 Kgs 2:26)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JER-01-P1",
+      "is_poetry": false,
+      "analytical": "to whom [the] word of YHWH came in [the] days of Josiah son of Amon, king of Judah, in [the] thirteenth year of his reigning.",
+      "literary": "to whom the word of Yahweh came during the days of Josiah son of Amon, king of Judah, in the thirteenth year of his reign.",
+      "dynamic": "The word of Yahweh came to him during the reign of Josiah son of Amon, king of Judah, in the thirteenth year of Josiah’s rule.",
+      "exegetical_note": "Dates the onset of Jeremiah’s ministry to Josiah’s thirteenth regnal year (ca. 627/626 BCE), five years prior to the discovery of the Book of the Law in the temple (622 BCE; 2 Kgs 22:3–8). Hebrew דְבַר־יְהוָה (‘word of Yahweh’, H1697 + H3068) introduces the covenant name for the first time in the book; Swete LXX renders λόγος τοῦ θεοῦ (‘word of God’). The infinitive construct לְמָלְכוֹ (‘of his reigning’, מָלַךְ H4427) marks standard Judean regnal chronology."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JER-01-P1",
+      "is_poetry": false,
+      "analytical": "And it came in [the] days of Jehoiakim son of Josiah, king of Judah, until [the] completion of [the] eleventh year of Zedekiah son of Josiah, king of Judah, until [the] going-into-exile of Jerusalem in the fifth month.",
+      "literary": "It came also in the days of Jehoiakim son of Josiah, king of Judah, until the end of the eleventh year of Zedekiah son of Josiah, king of Judah, until the exile of Jerusalem in the fifth month.",
+      "dynamic": "It continued through the reign of Jehoiakim son of Josiah, king of Judah, until the end of the eleventh year of Zedekiah son of Josiah, king of Judah, when the people of Jerusalem were carried into exile in the fifth month.",
+      "exegetical_note": "Spans forty years of prophetic activity from 627/626 BCE to the destruction and deportation of Jerusalem in the fifth month (Ab, July/August 586 BCE; 2 Kgs 25:8–11; Jer 52:12–15). The superscription names only the three major monarchs—Josiah, Jehoiakim (609–598 BCE), and Zedekiah (597–586 BCE)—passing over the brief three-month reigns of Jehoahaz and Jehoiachin. The infinitive construct גְּלוֹת (גָּלָה H1540, ‘uncover / go into exile’) frames the catastrophe toward which the book builds; note also the Masoretic setumah paragraph break closing the superscription after v. 3."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JER-01-P2",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to me, saying:",
+      "literary": "Now the word of Yahweh came to me, saying:",
+      "dynamic": "Then the word of Yahweh came to me:",
+      "exegetical_note": "Standard first-person prophetic reception formula (וַיְהִי דְבַר־יְהוָה אֵלַי לֵאמֹר) opening Jeremiah’s autobiographical call narrative. Whereas the Masoretic Text shifts decisively to first-person אֵלַי (‘to me’), Swete LXX maintains third-person πρὸς αὐτόν (‘to him’), matching the framing voice of vv. 1–3."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JER-01-P2",
+      "is_poetry": true,
+      "analytical": "“Before I formed you in the belly [womb], I knew you,\nand before you went-out from [the] womb, I set-you-apart;\na prophet to the nations I have appointed you.”",
+      "literary": "“Before I formed you in the belly, I knew you,\nand before you emerged from the womb, I set you apart as holy;\nas a prophet to the nations I designated you.”",
+      "dynamic": "“Before I shaped you in the womb, I chose you as my own,\nand before you were born, I set you apart for myself;\nI have designated you a prophet to the nations.”",
+      "exegetical_note": "Elevated poetic tricolon announcing prenatal election. Masoretic Ketiv אצורך vs. Qere אֶצָּרְךָ (followed here): both represent the Qal imperfect of יָצַר (‘form / fashion’, H3335, the potter’s verb of Gen 2:7 and Jer 18:1–6; Swete LXX πλάσαι), differing only in orthography (plene medial waw in Ketiv vs. standard defective a-theme vocalization in Qere). The Hebrew verb יָדַע (‘know’, H3045) conveys intimate covenantal election rather than mere cognitive foresight (cf. Amos 3:2; Gen 18:19). Parallel anatomical terms בֶּטֶן (‘belly / womb’, H990) and רֶחֶם (‘womb’, H7358) frame Hiphil הִקְדַּשְׁתִּיךָ (‘I consecrated / set you apart as holy’, קָדַשׁ H6942). The closing line fixes Jeremiah’s international scope as נָבִיא לַגּוֹיִם (‘a prophet to the nations’, H5030 + H1471)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JER-01-P2",
+      "is_poetry": false,
+      "analytical": "And I said, “Ah, Lord YHWH! Behold, I do not know [how] to speak, for a youth [am] I.”",
+      "literary": "Then I answered, “Ah, Lord Yahweh! Truly, I lack the skill to speak, for I am only a youth.”",
+      "dynamic": "I replied, “Ah, Sovereign Yahweh! Look, I cannot speak skillfully—I am just a youth.”",
+      "exegetical_note": "First of fourteen occurrences in Jeremiah of the compound sovereign title אֲדֹנָי יְהֹוִה (H136 + H3069), vocalized with the vowels of אֱלֹהִים to prevent reciting ʾădōnāy twice (Leningrad Codex preserves the holem over the he). Remarkable Septuagint rendering: Swete LXX translates the lament interjection אֲהָהּ (H162) together with אֲדֹנָי יְהֹוִה as Ὁ ὢν δέσποτα Κύριε (‘O Existing One, Master, Lord’), evidently associating אֲהָהּ with the divine self-revelation אֶהְיֶה of Exod 3:14. Jeremiah’s protest echoes Moses’ reluctance (Exod 4:10) and Solomon’s humility (1 Kgs 3:7): נַעַר (‘boy / youth’, H5288) signals social inexperience and junior standing rather than necessarily early childhood."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JER-01-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH said to me, “Do not say, ‘A youth [am] I,’ for to all to whom I send you, you will go, and all that I command you, you will speak.",
+      "literary": "But Yahweh said to me, “Do not say, ‘I am only a youth,’ for to everyone to whom I send you, you will go, and everything that I command you, you will speak.",
+      "dynamic": "But Yahweh told me, “Do not say, ‘I am only a youth,’ for you must go wherever I send you, and you must speak everything I command you.",
+      "exegetical_note": "Echoes the divine commissioning of Moses and the promised prophet like Moses in Deut 18:18 (‘all that I command him, he shall speak’). The preposition עַל (H5921) in עַל־כָּל־אֲשֶׁר אֶשְׁלָחֲךָ operates here as an equivalent of אֶל (‘to / toward’), a frequent idiomatic interchange in Jeremiah; Swete LXX makes the personal target explicit with πρὸς πάντας οὓς ἐὰν ἐξαποστείλω σε (‘to all to whom I may send you’). Masoretic petuchah paragraph break precedes v. 7."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JER-01-P2",
+      "is_poetry": false,
+      "analytical": "Do not fear from their faces, for with you [am] I to deliver you,” declaration of YHWH.",
+      "literary": "Do not dread their faces, for I am with you to rescue you,” declares Yahweh.",
+      "dynamic": "Do not be intimidated by them, for I am with you to deliver you,” declares Yahweh.",
+      "exegetical_note": "Classic salvation-assurance formula אַל־תִּירָא … כִּי־אִתְּךָ אֲנִי (‘do not fear … for I am with you’, יָרֵא H3372; cf. Gen 26:24; Josh 1:9; Isa 41:10), paired with Hiphil infinitive לְהַצִּלֶךָ (‘to deliver / snatch away’, נָצַל H5337) and echoed at the climax of the chapter in v. 19. The idiom מִפְּנֵיהֶם (‘from their faces / before them’, פָּנִים H6440) anticipates hostile human opposition even before Jeremiah speaks a single oracle. First occurrence in the book of the prophetic seal נְאֻם־יְהוָה (‘declaration of Yahweh’, H5002 + H3068), rendered λέγει Κύριος in Swete LXX."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JER-01-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH stretched-out his hand and touched upon my mouth, and YHWH said to me, “Behold, I have put my words in your mouth.",
+      "literary": "Then Yahweh extended his hand and touched my mouth, and Yahweh said to me, “See, I have placed my own words within your mouth.",
+      "dynamic": "Then Yahweh reached out and touched my mouth. “Look,” Yahweh told me, “I have put my message right inside your mouth.",
+      "exegetical_note": "Direct physical empowerment of the prophet: Hiphil wayyiqtol וַיַּגַּע (‘caused to touch / touched’, נָגַע H5060) with עַל־פִּי (‘upon my mouth’, פֶּה H6310) contrasts with Isa 6:6–7, where a seraph purifies Isaiah’s lips with an altar coal. The declaration נָתַתִּי דְבָרַי בְּפִיךָ (‘I have put my words in your mouth’) directly echoes the Mosaic prophetic commission of Deut 18:18, validating Jeremiah as the authentic covenant spokesman. Swete LXX adds πρὸς μέ (‘toward me’) after τὴν χεῖρα αὐτοῦ."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JER-01-P2",
+      "is_poetry": false,
+      "analytical": "See, I have appointed you this day over the nations and over the kingdoms, to pluck-up and to break-down, and to destroy and to overthrow, to build and to plant.”",
+      "literary": "See, this day I have set you over the nations and kingdoms, to uproot and pull down, to ruin and topple, to build and to plant.”",
+      "dynamic": "Look, today I put you in charge of nations and kingdoms—to root out and demolish, to destroy and overthrow, to build up and plant.”",
+      "exegetical_note": "Programmatic six-verb commission structuring the entire theology of Jeremiah (echoed in 18:7–9; 24:6; 31:28; 42:10; 45:4). Hiphil הִפְקַדְתִּיךָ (‘I have appointed / set you as overseer’, פָּקַד H6485) grants prophetic authority over international history through four verbs of dismantling—נָתַשׁ (‘pluck up / uproot’, H5428), נָתַץ (‘break down / tear down’, H5422), Hiphil אָבַד (‘destroy’, H6), and הָרַס (‘overthrow’, H2040)—counterbalanced by two verbs of renewal: בָּנָה (‘build’, H1129) and נָטַע (‘plant’, H5193). Notably, Swete LXX preserves only five infinitives (ἐκριζοῦν καὶ κατασκάπτειν καὶ ἀπολλύειν καὶ ἀνοικοδομεῖν καὶ καταφυτεύειν), lacking an equivalent for וְלַהֲרוֹס (‘and to overthrow’). A Masoretic paseq stands within the series, and a petuchah closes the call unit."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JER-01-P3",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to me, saying, “What [are] you seeing, Jeremiah?” And I said, “A rod of an almond-tree I [am] seeing.”",
+      "literary": "Then the word of Yahweh came to me, saying, “What do you see, Jeremiah?” And I said, “I see a branch of an almond tree.”",
+      "dynamic": "The word of Yahweh came to me again: “What do you see, Jeremiah?” I answered, “I see a branch of an almond tree.”",
+      "exegetical_note": "First of two inaugural visions structured as question-and-answer wordplay (compare Amos 7:8; 8:2). The construct מַקֵּל שָׁקֵד (‘rod / branch of an almond tree’, H4731 + H8247) sets up the pun of v. 12: the almond tree (šāqēd) was nicknamed the ‘wakeful tree’ because it blossoms first in Palestine during late winter. Swete LXX omits the vocative יִרְמְיָהוּ and closing אֲנִי רֹאֶה, rendering the object Βακτηρίαν καρυίνην (‘a nut-tree / walnut staff’), which obscures the Hebrew soundplay."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JER-01-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH said to me, “You have done-well to see, for watching [am] I over my word to perform it.”",
+      "literary": "And Yahweh said to me, “You have observed well, for I keep watch over my word to fulfill it.”",
+      "dynamic": "Then Yahweh said to me, “You have seen clearly, for I am keeping close watch over my word to bring it about.”",
+      "exegetical_note": "Climax of the paronomasia linking שָׁקֵד (šāqēd, ‘almond tree’, H8247) in v. 11 with the homonymous Qal active participle שֹׁקֵד (šōqēd, ‘watching / keeping wakeful watch’, שָׁקַד H8245) here—both written with the identical consonantal root שׁקד. Hiphil הֵיטַבְתָּ לִרְאוֹת (‘you have done well to see’, יָטַב H3190) commends Jeremiah’s perception. While the Masoretic Text has singular דְּבָרִי … לַעֲשֹׂתוֹ (‘my word … to perform it’), Swete LXX reads plural τοὺς λόγους μου τοῦ ποιῆσαι αὐτούς (‘my words, to perform them’). A Masoretic petuchah closes the first vision."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JER-01-P3",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to me a second-time, saying, “What [are] you seeing?” And I said, “A boiling [fanned] pot I [am] seeing, and its face [is] from [the] face of [the] north.”",
+      "literary": "Then the word of Yahweh came to me a second time, saying, “What do you see?” And I said, “I see a boiling pot, tilted away from the north.”",
+      "dynamic": "The word of Yahweh came to me a second time: “What do you see?” I answered, “I see a boiling cauldron tilting toward us from the north.”",
+      "exegetical_note": "Second inaugural vision, announcing the direction of coming judgment. The noun סִיר (H5518 II, ‘pot / cauldron’, distinct from homograph סִיר I ‘thorn’) is modified by Qal passive participle נָפוּחַ (‘blown upon / fanned’, נָפַח H5301)—depicting a wide cooking cauldron set over a fiercely fanned fire (Swete LXX Λέβητα ὑποκαιόμενον, ‘a cauldron kindled underneath’). The idiomatic spatial phrase וּפָנָיו מִפְּנֵי צָפוֹנָה (literally ‘and its face is away from the face of the north’, with directional suffix on צָפוֹן H6828) pictures the cauldron tilted southward so its scalding contents will spill across Judah. A Masoretic paseq stands after דְבַר־יְהוָה."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JER-01-P3",
+      "is_poetry": true,
+      "analytical": "And YHWH said to me,\n“From [the] north the disaster will be-loosed\nupon all [the] inhabitants of the land.",
+      "literary": "And Yahweh said to me,\n“From the north calamity will be unleashed\nupon all who inhabit the land.",
+      "dynamic": "Then Yahweh said to me,\n“Disaster will pour out from the north\nupon everyone living in the land.",
+      "exegetical_note": "Introduces the famous ‘foe from the north’ motif running through chapters 4–6 and later identified historically with Babylon (20:4; 25:9). Because the Syrian desert blocked direct eastward marches, Mesopotamian armies regularly invaded Judah along the northern highway. Masoretic Niphal תִּפָּתַח (‘will be opened / loosed’, פָּתַח H6605) portrays calamity breaking forth unhindered; Swete LXX renders ἐκκαυθήσεται (‘will blaze forth’), apparently reading תִּפַּח from נָפַח to echo the fanned cauldron of v. 13."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JER-01-P3",
+      "is_poetry": true,
+      "analytical": "For behold, I [am] calling to all [the] clans\nof [the] kingdoms of [the] north—declaration of YHWH—\nand they will come and set each-one his throne\n[at the] entrance of [the] gates of Jerusalem,\nand against all her walls round-about,\nand against all [the] cities of Judah.",
+      "literary": "For I am summoning all the clans\nof the kingdoms of the north—declares Yahweh—\nand they will come, and each will set his throne\nat the entrance of the gates of Jerusalem,\nagainst all her surrounding walls,\nand against all the cities of Judah.",
+      "dynamic": "Watch, for I am summoning all the clans\nof the northern kingdoms—declares Yahweh—\nand their kings will come and set up their thrones\nright at the entrance to Jerusalem’s gates,\nagainst all the walls surrounding her,\nand against all the towns of Judah.",
+      "exegetical_note": "Military-judicial scene of conquest. Setting a foreign monarch’s כִּסֵּא (‘throne’, H3678) at the פֶּתַח שַׁעֲרֵי יְרוּשָׁלִַם (‘entrance of the gates of Jerusalem’, the civic courtroom of Israelite cities; cf. 39:3) signifies both siege encirclement and judicial sentence executed through imperial vassals. Swete LXX omits מִשְׁפְּחוֹת (‘clans’) and adds τῆς γῆς (‘of the earth’) after βορρᾶ, reading πάσας τὰς βασιλείας ἀπὸ βορρᾶ τῆς γῆς (‘all the kingdoms from the north of the earth’). Two Masoretic paseq strokes punctuate the listing in the Leningrad Codex."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JER-01-P3",
+      "is_poetry": true,
+      "analytical": "And I will speak my judgments against them\nconcerning all their wickedness, in that they have forsaken me,\nand burned-incense to other gods,\nand bowed-down to [the] works of their hands.",
+      "literary": "I will pronounce my judgments against them\nfor all their wickedness in forsaking me,\nin burning incense to other gods,\nand bowing down to the works of their own hands.",
+      "dynamic": "I will pronounce my verdict against them\nfor all their wickedness in abandoning me,\nburning incense offerings to other gods,\nand worshiping idols their own hands have made.",
+      "exegetical_note": "Legal indictment explaining the northern invasion as covenant lawsuit (cf. Deut 28:49–52). The idiom וְדִבַּרְתִּי מִשְׁפָּטַי אוֹתָם (‘I will speak my judgments with/against them’, מִשְׁפָּט H4941) recurs in 4:12 and 39:5; the form אוֹתָם uses late/Jeremianic orthography of the preposition אֵת (‘with’, H854, tagged like the object marker H853 in WLC; Swete LXX πρὸς αὐτοὺς μετὰ κρίσεως). Note that עֲזָבוּנִי derives from עָזַב I (‘forsake / abandon’, H5800), and Piel וַיְקַטְּרוּ (קָטַר H6999) denotes burning cultic incense or smoke offerings."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JER-01-P3",
+      "is_poetry": true,
+      "analytical": "And you, gird your loins,\nand arise and speak to them\nall that I command you.\nDo not be-shattered before their faces,\nlest I shatter you before their faces.",
+      "literary": "But you, fasten your belt tight;\nrise and speak to them\neverything that I command you.\nDo not break before them,\nlest I break you in their sight.",
+      "dynamic": "Now brace yourself for action;\nstand up and tell them\neverything I command you.\nDo not be terrified of them,\nor I will terrify you right in front of them.",
+      "exegetical_note": "Stern prophetic charge balancing encouragement with stark accountability. The idiom תֶּאְזֹר מָתְנֶיךָ (‘gird your loins’, אָזַר H247 + מֹתֶן H4975) depicts tucking the long tunic into the belt for urgent travel or combat (cf. 2 Kgs 4:29; Job 38:3). The closing warning plays sharply on two stems of חָתַת (‘be shattered / dismayed / terrified’, H2865)—Niphal jussive תֵּחַת (‘do not be shattered’) answered by Hiphil imperfect אֲחִתְּךָ (‘lest I shatter you’). Swete LXX expands the end of v. 17 by inserting the reassurance refrain from v. 8 (ὅτι μετὰ σοῦ εἰμὶ τοῦ ἐξαιρεῖσθαί σε, λέγει Κύριος)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JER-01-P3",
+      "is_poetry": true,
+      "analytical": "And I, behold, I have made you this day\na city of fortification, and a pillar of iron,\nand walls of bronze against all the land—\nagainst [the] kings of Judah, against her officials,\nagainst her priests, and against [the] people of the land.",
+      "literary": "As for me, I have made you this day\na city fortified, a pillar of iron,\nand walls of bronze against the whole land—\nagainst the kings of Judah, its officials,\nits priests, and the people of the land.",
+      "dynamic": "As for me, today I turn you into\na fortress city, a pillar of iron,\nand walls of bronze opposing the whole land—\nagainst the kings of Judah, its officials,\nits priests, and the common people of the land.",
+      "exegetical_note": "Divine fortification matching the hostile reception ahead: Jeremiah is cast in three military-architectural metaphors—עִיר מִבְצָר (‘fortified city’, H5892 + H4013), עַמּוּד בַּרְזֶל (‘iron pillar’, H5982 + H1270), and חֹמוֹת נְחֹשֶׁת (‘bronze walls’, H2346 + H5178; echoed in 15:20). Swete LXX offers a shorter text, omitting עַמּוּד בַּרְזֶל (‘iron pillar’) and לְכֹהֲנֶיהָ (‘her priests’) and using singular τεῖχος χαλκοῦν (‘bronze wall’). The closing fourfold roster—kings, officials (שָׂרִים, H8269), priests, and עַם הָאָרֶץ (‘people of the land’, i.e., free landed citizenry)—encompasses every stratum of Judean society."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JER-01-P3",
+      "is_poetry": true,
+      "analytical": "And they will fight against you,\nbut they will not prevail over you,\nfor with you [am] I—declaration of YHWH—\nto deliver you.”",
+      "literary": "They will wage war against you,\nyet they will not overcome you,\nfor I am with you—declares Yahweh—\nto rescue you.”",
+      "dynamic": "They will fight against you,\nbut they can never overpower you,\nfor I am with you—declares Yahweh—\nto deliver you.”",
+      "exegetical_note": "Closes Jeremiah’s call narrative with an inclusio echoing v. 8 (‘for I am with you … to deliver you’, נָצַל H5337). The verb וְנִלְחֲמוּ is Niphal weqatal of לָחַם I (‘do battle / fight’, H3898), followed by יוּכְלוּ לָךְ (‘prevail over you’, יָכֹל H3201; note that pausal לָךְ represents the masculine singular suffix lāk matching surrounding אֵלֶיךָ, אִתְּךָ, and לְהַצִּילֶךָ). A Masoretic petuchah paragraph break concludes chapter 1."
+    }
+  ]
+}

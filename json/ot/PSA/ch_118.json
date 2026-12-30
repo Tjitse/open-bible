@@ -1,0 +1,290 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 118,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-118-P1",
+      "title": "Antiphonal Summons to Give Thanks for Yahweh’s Enduring Love",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "PSA-118-P2",
+      "title": "Deliverance From Distress and Hostile Nations",
+      "start_verse": 5,
+      "end_verse": 18
+    },
+    {
+      "id": "PSA-118-P3",
+      "title": "Entry Through the Gates of Righteousness and the Rejected Cornerstone",
+      "start_verse": 19,
+      "end_verse": 29
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-118-P1",
+      "is_poetry": true,
+      "analytical": "Give-thanks to YHWH, for [he is] good,\nfor to everlasting [is] his steadfast-love!",
+      "literary": "Give thanks to Yahweh, for he is good,\nfor his steadfast love abides forever!",
+      "dynamic": "Give thanks to Yahweh, because he is good—\nhis unfailing love lasts forever!",
+      "exegetical_note": "Masoretic paragraph start; MT 118:1 = EV 118:1 (Category C untitled festal thanksgiving liturgy closing the Egyptian Hallel [Ps 113–118], 1:1 MT=EV throughout; Swete 117:1–29 shifts chapter numbering by −1, with Swete 117:4 [= MT 118:4] genuinely blank in Codex Vaticanus!). Chapter 118 overview: 29 poetic verses (198 WLC tokens), 22 occurrences of H3068 יְהוָה (vv. 1, 4, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16 [2×], 20, 23, 24, 25 [2×], 26 [2×], 27, 29), and 6 occurrences of standalone H3050 יָהּ (vv. 5 [2×], 14, 17, 18, 19—all 6 rendered ‘Yah’ across all three tiers!). First of 22 occurrences of H3068 יְהוָה in ch. 118. Override automated OSHB glosses ‘throw; cast’ on Hiphil impv. הוֹדוּ (יָדָה H3034, ‘give thanks’) and ‘shame; reproach’ on חַסְדּוֹ (BDB חֶסֶד I ‘steadfast love,’ H2617). Reprises the classic temple thanksgiving refrain (1 Chr 16:34; Ps 106:1; 107:1; 136:1), forming an exact inclusio with v. 29. Swete 117:1 (Ἁλληλουιά. Ἐξομολογεῖσθε τῷ κυρίῳ, ὅτι ἀγαθός, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ.) prepends Ἁλληλουιά transferred from MT 117:2."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-118-P1",
+      "is_poetry": true,
+      "analytical": "Let Israel say, pray,\n“For to everlasting [is] his steadfast-love!”",
+      "literary": "Let Israel now declare,\n“His steadfast love abides forever!”",
+      "dynamic": "Let all Israel proclaim,\n“His unfailing love lasts forever!”",
+      "exegetical_note": "MT 118:2 = EV 118:2; Swete 117:2 (εἰπάτω δὴ οἶκος Ἰσραὴλ ὅτι ἀγαθός, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ·). Override OSHB ‘shame’ on חַסְדּוֹ (H2617). Launches a threefold liturgical summons mirroring the exact community triad of Ps 115:9–11 (Israel, house of Aaron, those who fear Yahweh). Qal jussive יֹאמַר־נָא (‘let [Israel] say now/pray,’ H559 + H4994) introduces recitative כִּי (marking direct quotation of the refrain from v. 1). Notice Swete 117:2 harmonizes to ‘house of Israel’ (matching v. 3) and supplies ὅτι ἀγαθός (‘that he is good’) from v. 1."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-118-P1",
+      "is_poetry": true,
+      "analytical": "Let [the] house of Aaron say, pray,\n“For to everlasting [is] his steadfast-love!”",
+      "literary": "Let the house of Aaron now declare,\n“His steadfast love abides forever!”",
+      "dynamic": "Let the household of Aaron proclaim,\n“His unfailing love lasts forever!”",
+      "exegetical_note": "MT 118:3 = EV 118:3; Swete 117:3 (εἰπάτω δὴ οἶκος Ἀαρὼν ὅτι ἀγαθός, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ.). Override OSHB ‘between’ on בֵית (‘house,’ H1004) and ‘shame’ on חַסְדּוֹ (H2617). Plural jussive יֹאמְרוּ־נָא agrees ad sensum with collective בֵית־אַהֲרֹן (‘house of Aaron,’ the Aaronic priests, H175). Swete 117:3 again supplies ὅτι ἀγαθός (‘that he is good’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-118-P1",
+      "is_poetry": true,
+      "analytical": "Let those-fearing YHWH say, pray,\n“For to everlasting [is] his steadfast-love!”",
+      "literary": "Let those who fear Yahweh now declare,\n“His steadfast love abides forever!”",
+      "dynamic": "Let everyone who reveres Yahweh proclaim,\n“His unfailing love lasts forever!”",
+      "exegetical_note": "MT 118:4 = EV 118:4; GENUINE CODEX VATICANUS (LXX-B) BLANK AT SWETE 117:4 (empty in Swete 1930, one of only 7 genuine LXX-B omissions across the entire Psalter—classic homoioteleuton caused by the identical refrain ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ ending vv. 2–4!). Second of 22 occurrences of H3068 יְהוָה in ch. 118; override OSHB ‘shame’ on חַסְדּוֹ (H2617). Completes the threefold community summons (יִרְאֵי יְהוָה, H3373, matching Ps 115:11, 13)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-118-P2",
+      "is_poetry": true,
+      "analytical": "Out of the tight-straits I called-upon Yah;\nYah answered me in the broad-place.",
+      "literary": "Out of tight distress I called to Yah;\nYah answered me and set me in a wide-open place.",
+      "dynamic": "From the crushing grip of distress I cried out to Yah;\nYah answered me and brought me into wide-open freedom.",
+      "exegetical_note": "MT 118:5 = EV 118:5; Swete 117:5 (ἐν θλίψει ἐπεκαλεσάμην τὸν κύριον, καὶ ἐπήκουσέν μοι εἰς πλατυσμόν.). DOUBLE H3050 VERSE (2× standalone יָהּ, tokens 4 and 7—the only verse in Psalms with two standalone occurrences of יָהּ (alongside Isa 38:11 in the Hebrew Bible); locked as ‘Yah’ twice across ALL three tiers, whereas Swete 117:5 collapses them to a single τὸν κύριον!). CRITICAL OSHB HOMOGRAPH OVERRIDE: Token 5 עָנָנִי (Qal qatal 3ms + 1cs suffix of BDB עָנָה I ‘answer, respond,’ H6030; confirmed by Swete ἐπήκουσέν μοι) prints absurd automated gloss ‘dwell’! Vivid spatial antithesis pits הַמֵּצַר (‘the narrow straits / tight confinement,’ H4712, echoing Ps 116:3) against בַמֶּרְחָב (‘in the broad, open space,’ H4800, pregnant Hebrew construction: ‘answered me [by bringing me] into a wide place,’ cf. Ps 18:20; 31:9)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-118-P2",
+      "is_poetry": true,
+      "analytical": "YHWH [is] for me—I will not fear;\nwhat can humankind do to me?",
+      "literary": "Yahweh is on my side; I will not be afraid.\nWhat can mere mortals do to me?",
+      "dynamic": "Yahweh stands on my side, so I have no fear;\nwhat can any mortal ever do to me?",
+      "exegetical_note": "MT 118:6 = EV 118:6; Swete 117:6 (Κύριος ἐμοὶ βοηθός, οὐ φοβηθήσομαι· τί ποιήσει μοι ἄνθρωπος;). Third of 22 occurrences of H3068 יְהוָה in ch. 118. Compact nominal confession יְהוָה לִי (‘Yahweh is for me / on my side,’ echoing Ps 56:10, 12) banishes fear (לֹא אִירָא, יָרֵא H3372) before frail אָדָם (‘humankind/mortal,’ H120). NT CITATION: Quoted directly from Swete 117:6 (which borrows βοηθός ‘helper’ from v. 7) in Heb 13:6 (Κύριος ἐμοὶ βοηθός, καὶ οὐ φοβηθήσομαι· τί ποιήσει μοι ἄνθρωπος;)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-118-P2",
+      "is_poetry": true,
+      "analytical": "YHWH [is] for me among those-helping-me,\nand I myself will look [in triumph] upon those-hating-me.",
+      "literary": "Yahweh is on my side as my helper,\nand I will stand triumphant over those who hate me.",
+      "dynamic": "Yahweh stands beside me as my helper,\nso I will watch in triumph over those who hate me.",
+      "exegetical_note": "MT 118:7 = EV 118:7; Swete 117:7 (Κύριος ἐμοὶ βοηθός, κἀγὼ ἐπόψομαι τοὺς ἐχθρούς μου.). Fourth of 22 occurrences of H3068 יְהוָה in ch. 118. Idiomatic בְּעֹזְרָי (literally ‘among my helpers,’ עָזַר H5826, either beth essentiae + plural of majesty ‘as my supreme helper’ or ‘at the head of those who help me’; cf. Ps 54:6; Swete βοηθός) guarantees vindication: אֶרְאֶה בְשֹׂנְאָי (‘I will look [in triumph] upon those who hate me,’ רָאָה בְּ H7200 + שָׂנֵא H8130, matching Ps 112:8)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-118-P2",
+      "is_poetry": true,
+      "analytical": "[It is] better to take-refuge in YHWH\nthan to trust in humankind.",
+      "literary": "It is better to take refuge in Yahweh\nthan to put trust in mortals.",
+      "dynamic": "It is far better to find shelter in Yahweh\nthan to rely on mortal people.",
+      "exegetical_note": "MT 118:8 = EV 118:8; Swete 117:8 (ἀγαθὸν πεποιθέναι ἐπὶ Κύριον ἢ πεποιθέναι ἐπ᾽ ἄνθρωπον·). Fifth of 22 occurrences of H3068 יְהוָה in ch. 118. Classic Hebrew comparative ‘better-than’ proverb (טוֹב ... מִן, H2896 + מִן, cf. Ps 84:11) contrasting locked glossary verb לַחֲסוֹת (חָסָה ‘take refuge/seek shelter,’ H2620) in Yahweh against מִבְּטֹחַ (בָּטַח ‘trust,’ H982) in fragile בָּאָדָם (‘humankind,’ H120)—note Swete levels both verbs to πεποιθέναι. (In traditional English Protestant 66-book verse counting, Psalm 118:8 is famously cited as the center verse of the Christian Bible.)"
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-118-P2",
+      "is_poetry": true,
+      "analytical": "[It is] better to take-refuge in YHWH\nthan to trust in nobles.",
+      "literary": "It is better to take refuge in Yahweh\nthan to put trust in princes.",
+      "dynamic": "It is far better to find shelter in Yahweh\nthan to rely on powerful nobles.",
+      "exegetical_note": "MT 118:9 = EV 118:9; Swete 117:9 (ἀγαθὸν ἐλπίζειν ἐπὶ Κύριον ἢ ἐλπίζειν ἐπ᾽ ἄρχοντας.). Sixth of 22 occurrences of H3068 יְהוָה in ch. 118. Intensifies v. 8 from ordinary mortals (אָדָם) to political elites (נְדִיבִים ‘nobles/princes,’ H5081, echoing Ps 113:8 and anticipating Ps 146:3 ‘Do not trust in princes’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-118-P2",
+      "is_poetry": true,
+      "analytical": "All nations surrounded me;\nin [the] name of YHWH surely I cut them down.",
+      "literary": "All the nations hemmed me in;\nin the name of Yahweh I surely cut them down.",
+      "dynamic": "All the nations closed in around me,\nbut in the name of Yahweh I cut them off completely.",
+      "exegetical_note": "MT 118:10 = EV 118:10; Swete 117:10 (πάντα τὰ ἔθνη ἐκύκλωσάν με, καὶ τῷ ὀνόματι Κυρίου ἠμυνάμην αὐτούς·). Seventh of 22 occurrences of H3068 יְהוָה in ch. 118. Opens a pounding threefold battle refrain (vv. 10–12) repeating בְּשֵׁם יְהוָה כִּי אֲמִילַם. LEXICAL CRUX: Hiphil yiqtol 1cs + 3mp suffix אֲמִילַם derives from BDB מוּל II (H4135, primary sense ‘circumcise,’ here Hiphil ‘cut down, cut off, fend off’; Swete renders aorist middle ἠμυνάμην αὐτούς ‘I warded them off / repelled them’), preceded by emphatic/asseverative כִּי (‘surely/indeed’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-118-P2",
+      "is_poetry": true,
+      "analytical": "They surrounded me, yes, they encompassed me;\nin [the] name of YHWH surely I cut them down.",
+      "literary": "They ringed me round, yes, surrounded me on every side;\nin the name of Yahweh I surely cut them down.",
+      "dynamic": "They closed in tight, surrounding me on every side,\nbut in the name of Yahweh I cut them off completely.",
+      "exegetical_note": "MT 118:11 = EV 118:11; Swete 117:11 (κυκλώσαντες ἐκύκλωσάν με, καὶ τῷ ὀνόματι Κυρίου ἠμυνάμην αὐτούς·). Eighth of 22 occurrences of H3068 יְהוָה in ch. 118. Doubles Qal qatal of סָבַב (H5437) across both geminate and strong forms (סַבּוּנִי גַם־סְבָבוּנִי, ‘they surrounded me, indeed they hemmed me in’) for relentless encirclement, broken again by the victory refrain בְּשֵׁם יְהוָה כִּי אֲמִילַם."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-118-P2",
+      "is_poetry": true,
+      "analytical": "They surrounded me like bees;\nthey were extinguished like a fire of thorns;\nin [the] name of YHWH surely I cut them down.",
+      "literary": "They swarmed around me like bees,\nyet died out fast as burning thorns;\nin the name of Yahweh I surely cut them down.",
+      "dynamic": "They swarmed around me like angry bees,\nyet burned out as quickly as dry thorns in a fire;\nin the name of Yahweh I cut them off completely.",
+      "exegetical_note": "MT 118:12 = EV 118:12; Swete 117:12 (ἐκύκλωσάν με ὡσεὶ μέλισσαι κηρίον, καὶ ἐξεκαύθησαν ὡσεὶ πῦρ ἐν ἀκάνθαις, καὶ τῷ ὀνόματι Κυρίου ἠμυνάμην αὐτούς.). Ninth of 22 occurrences of H3068 יְהוָה in ch. 118. Climactic tricolon combining two rapid-fire similes: relentless swarming enemies (כִדְבוֹרִים ‘like bees,’ H1682, cf. Deut 1:44; Swete expands with κηρίον ‘around a honeycomb’) whose fierce flare collapses instantly—Pual qatal דֹּעֲכוּ (דָּעַךְ H1846, ‘were extinguished/quenched’) כְּאֵשׁ קוֹצִים (‘like a fire of thorns,’ H784 + H6975, cf. Ps 58:10; Eccl 7:6). Notice Swete 117:12 reads ἐξεκαύθησαν (‘they blazed up’), perhaps reflecting Hebrew בָּעֲרוּ rather than MT’s striking ironic reversal דֹּעֲכוּ (‘they went out’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-118-P2",
+      "is_poetry": true,
+      "analytical": "Pushing you pushed me to fall,\nbut YHWH helped me.",
+      "literary": "Hard did you shove me, so that I was falling,\nbut Yahweh came to my help.",
+      "dynamic": "You shoved me fiercely to make me fall,\nbut Yahweh stepped in and helped me.",
+      "exegetical_note": "MT 118:13 = EV 118:13; Swete 117:13 (ὠσθεὶς ἀνετράπην τοῦ πεσεῖν, καὶ Κύριος ἀντελάβετό μου.). Tenth of 22 occurrences of H3068 יְהוָה in ch. 118. Emphatic Qal infinitive absolute + 2ms Qal qatal דַּחֹה דְחִיתַנִי (דָּחָה H1760, ‘pushing you pushed me’) dramatically apostrophizes the hostile foe in direct second-person address! Contrast Swete 117:13, which vocalizes/reads a passive first-person form: ὠσθεὶς ἀνετράπην τοῦ πεσεῖν (‘having been pushed, I was overturned so as to fall’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-118-P2",
+      "is_poetry": true,
+      "analytical": "My strength and [my] song [is] Yah,\nand he has become to me [for] salvation.",
+      "literary": "Yah is my strength and my anthem,\nand he has become my salvation.",
+      "dynamic": "Yah is my strength and my song,\nand he has become my salvation.",
+      "exegetical_note": "MT 118:14 = EV 118:14; Swete 117:14 (ἰσχύς μου καὶ ὕμνησίς μου ὁ κύριος, καὶ ἐγένετό μοι εἰς σωτηρίαν.). Third of 6 occurrences of standalone H3050 יָהּ in ch. 118 (locked ‘Yah’ across ALL three tiers). VERBATIM QUOTATION OF THE SONG OF THE SEA (Exod 15:2a, also echoed in Isa 12:2): עָזִּי וְזִמְרָת יָהּ וַיְהִי־לִי לִישׁוּעָה—synchronized word-for-word with locked Exod 15:2 across all three tiers! Anchors this Passover/Egyptian Hallel psalm directly in the Exodus triumph (with v. 28 later echoing Exod 15:2b!). As in Exod 15:2, זִמְרָת (‘song/melody,’ H2176) lacks a written 1cs suffix through double-duty sharing with עָזִּי (‘my strength,’ H5797) or ancient haplography before the initial yod of יָהּ (original zimrātî Yāh). Notably, Swete 117:14 translates זִמְרָת as ὕμνησίς μου (‘my hymn/song’), contrasting Swete Exod 15:2 (βοηθὸς καὶ σκεπαστής ‘helper and protector’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-118-P2",
+      "is_poetry": true,
+      "analytical": "[The] sound of ringing-joy and salvation [is] in [the] tents of [the] righteous:\n“[The] right-hand of YHWH does valor!",
+      "literary": "The sound of glad shouting and deliverance rings in the tents of the righteous:\n“The right hand of Yahweh works valiantly!",
+      "dynamic": "Shouts of celebration and victory fill the tents of the righteous:\n“The right hand of Yahweh performs mighty deeds!",
+      "exegetical_note": "MT 118:15 = EV 118:15; Swete 117:15 (φωνὴ ἀγαλλιάσεως καὶ σωτηρίας ἐν σκηναῖς δικαίων. δεξιὰ Κυρίου ἐποίησεν δύναμιν,). Eleventh of 22 occurrences of H3068 יְהוָה in ch. 118. Ringing festival cry קוֹל רִנָּה וִישׁוּעָה (‘sound of jubilant ringing cry and salvation,’ H6963 + H7440 + H3444) resounds בְּאָהֳלֵי צַדִּיקִים (‘in the tents of the righteous,’ H168 + H6662—fitting both military victory camps and pilgrim booths at Sukkot/Passover), breaking into the triumphal three-line chorus of vv. 15b–16 celebrating יְמִין יְהוָה (‘the right hand of Yahweh,’ H3225, echoing Exod 15:6!) performing חָיִל (‘valor, mighty strength,’ H2428). WLC marks a paseq divider after קוֹל."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-118-P2",
+      "is_poetry": true,
+      "analytical": "[The] right-hand of YHWH [is] exalted;\n[the] right-hand of YHWH does valor!”",
+      "literary": "The right hand of Yahweh is lifted high;\nthe right hand of Yahweh works valiantly!”",
+      "dynamic": "The right hand of Yahweh is raised in triumph;\nthe right hand of Yahweh performs mighty deeds!”",
+      "exegetical_note": "MT 118:16 = EV 118:16; Swete 117:16 (δεξιὰ Κυρίου ὕψωσέν με.). Twelfth and thirteenth of 22 occurrences of H3068 יְהוָה in ch. 118—both preserved explicitly across all three tiers, closing the triumphal chorus begun in v. 15b. Feminine Polel participle/adjective רוֹמֵמָה (BDB רָמֹם I / רוּם H7426, ‘exalted, lifted high’) agrees with feminine יְמִין יְהוָה. TEXTUAL NOTE ON SWETE LXX-B: Codex Vaticanus (Swete 117:16) reads δεξιὰ Κυρίου ὕψωσέν με (‘The right hand of the Lord exalted me’—reflecting vocalization/text רוֹמְמָנִי) and omits the repeated third line ‘the right hand of Yahweh does valor!’"
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-118-P2",
+      "is_poetry": true,
+      "analytical": "I will not die, rather I will live,\nand I will recount [the] deeds of Yah.",
+      "literary": "I will not die—no, I will live,\nand tell aloud the deeds of Yah.",
+      "dynamic": "I will not die—instead, I will live\nand tell the story of what Yah has done!",
+      "exegetical_note": "MT 118:17 = EV 118:17; Swete 117:17 (οὐκ ἀποθανοῦμαι ἀλλὰ ζήσομαι, καὶ ἐκδιηγήσομαι τὰ ἔργα Κυρίου.). Fourth of 6 occurrences of standalone H3050 יָהּ in ch. 118 (locked ‘Yah’ across ALL three tiers; Swete Κυρίου). Strong adversative כִּי (‘rather/but’) turns back the shadow of death (v. 13, 18) toward lifelong testimony: Piel yiqtol וַאֲסַפֵּר (סָפַר H5608, ‘recount, tell in detail’) מַעֲשֵׂי יָהּ (‘the deeds/works of Yah,’ H4639)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-118-P2",
+      "is_poetry": true,
+      "analytical": "Disciplining, Yah has disciplined me,\nbut to death he has not given me over.",
+      "literary": "Severely has Yah disciplined me,\nyet he has not handed me over to death.",
+      "dynamic": "Yah disciplined me severely,\nyet he did not hand me over to death.",
+      "exegetical_note": "MT 118:18 = EV 118:18; Swete 117:18 (παιδεύων ἐπαίδευσέν με Κύριος, καὶ τῷ θανάτῳ οὐ παρέδωκέν με.). Fifth of 6 occurrences of standalone H3050 יָהּ in ch. 118 (locked ‘Yah’ across ALL three tiers). Emphatic Piel infinitive absolute + Piel qatal יַסֹּר יִסְּרַנִּי (יָסַר H3256, ‘disciplining he disciplined me,’ i.e., ‘severely disciplined’) interprets acute peril through the lens of fatherly divine pedagogy rather than abandonment (וְלַמָּוֶת לֹא נְתָנָנִי ‘and to death he did not give me over,’ H4194 + H5414; echoed by Paul in 2 Cor 6:9 ὡς παιδευόμενοι καὶ μὴ θανατούμενοι)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PSA-118-P3",
+      "is_poetry": true,
+      "analytical": "Open for me [the] gates of righteousness;\nI will enter through them, I will give-thanks to Yah.",
+      "literary": "Throw open for me the gates of righteousness,\nso I may walk in and give thanks to Yah!",
+      "dynamic": "Open the gates of righteousness for me;\nI will walk through them and give thanks to Yah!",
+      "exegetical_note": "MT 118:19 = EV 118:19; Swete 117:19 (ἀνοίξατέ μοι πύλας δικαιοσύνης· εἰσελθὼν ἐν αὐταῖς ἐξομολογήσομαι τῷ κυρίῳ.). Sixth and final occurrence of standalone H3050 יָהּ in ch. 118 (locked ‘Yah’ across ALL three tiers). Override OSHB ‘throw; cast’ on Hiphil אוֹדֶה (יָדָה H3034, ‘give thanks’). Launches the climactic temple entrance liturgy (vv. 19–29, echoing Ps 24:7–10): arriving at the sanctuary threshold, the rescued king or pilgrim calls to the gatekeepers (2mp impv. פִּתְחוּ־לִי ‘open for me,’ H6605) to swing wide שַׁעֲרֵי־צֶדֶק (‘the gates of righteousness,’ H8179 + H6664—the temple gates entered by the righteous in v. 20)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PSA-118-P3",
+      "is_poetry": true,
+      "analytical": "This [is] the gate of YHWH;\n[the] righteous will enter through it.",
+      "literary": "This is the gate of Yahweh;\nthe righteous enter through it.",
+      "dynamic": "This is the very gate of Yahweh,\nand the righteous will pass through it.",
+      "exegetical_note": "MT 118:20 = EV 118:20; Swete 117:20 (αὕτη ἡ πύλη τοῦ κυρίου, δίκαιοι εἰσελεύσονται ἐν αὐτῇ.). Fourteenth of 22 occurrences of H3068 יְהוָה in ch. 118. Antiphonal priestly response from the temple gatekeepers (compare the entrance liturgies of Ps 15 and Ps 24:3–6), identifying הַשַּׁעַר לַיהוָה (‘the gate belonging to Yahweh’) and welcoming צַדִּיקִים (‘the righteous,’ H6662) inside."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PSA-118-P3",
+      "is_poetry": true,
+      "analytical": "I will give-thanks to you, for you have answered me,\nand you have become to me [for] salvation.",
+      "literary": "I give you thanks, for you have answered me,\nand you have become my salvation.",
+      "dynamic": "I thank you because you answered my cry,\nand you became my salvation.",
+      "exegetical_note": "MT 118:21 = EV 118:21; Swete 117:21 (ἐξομολογήσομαί σοι, ὅτι ἐπήκουσάς μου καὶ ἐγένου μοι εἰς σωτηρίαν.). TWO CRITICAL OSHB OVERRIDES: (1) Hiphil אוֹדְךָ (יָדָה H3034, ‘give thanks to you’) prints ‘throw; cast’; (2) Qal qatal עֲנִיתָנִי (BDB עָנָה I ‘answered me,’ H6030, echoing v. 5) prints absurd gloss ‘dwell’! Shifts the third-person Song-of-the-Sea confession of v. 14 into intimate second-person thanksgiving inside the sanctuary (וַתְּהִי־לִי לִישׁוּעָה ‘and you have become my salvation,’ H1961 + H3444)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "PSA-118-P3",
+      "is_poetry": true,
+      "analytical": "[A] stone [which] the builders rejected\nhas become [the] head of [the] corner.",
+      "literary": "A stone the builders spurned\nhas become the head of the corner.",
+      "dynamic": "The very stone the builders cast aside\nhas now become the chief cornerstone!",
+      "exegetical_note": "MT 118:22 = EV 118:22; Swete 117:22 (λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες, οὗτος ἐγενήθη εἰς κεφαλὴν γωνίας·). TWO CRITICAL OSHB OVERRIDES: (1) Qal qatal מָאֲסוּ (BDB מָאַס I ‘reject, refuse,’ H3988; Swete ἀπεδοκίμασαν) prints absurd homograph gloss ‘flow; run’ (BDB מָאַס II); (2) לְרֹאשׁ (רֹאשׁ ‘head, chief,’ H7218) prints proper name ‘Rôsh’! Anarthrous אֶבֶן (‘a stone,’ H68) discarded by הַבּוֹנִים (‘the builders,’ בָּנָה H1129) is exalted to רֹאשׁ פִּנָּה (‘head of the corner,’ H7218 + H6438—either the primary load-bearing foundation cornerstone or the crowning keystone uniting two walls at a corner), celebrating the astonishing reversal of Israel’s (and its king’s) humiliation among the nations. NT CITATIONS: One of the premier messianic cornerstone texts of the New Testament—quoted verbatim from Swete 117:22 by Jesus in Matt 21:42 (Λίθον ὃν ἀπεδοκίμασαν οἱ οἰκοδομοῦντες, οὗτος ἐγενήθη εἰς κεφαλὴν γωνίας), Mark 12:10, and Luke 20:17, by Peter in 1 Pet 2:7 (nominative Λίθος), and adapted by Peter before the Sanhedrin in Acts 4:11 (ὁ λίθος ὁ ἐξουθενηθεὶς ὑφʼ ὑμῶν, τῶν οἰκοδόμων, ὁ γενόμενος εἰς κεφαλὴν γωνίας)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "PSA-118-P3",
+      "is_poetry": true,
+      "analytical": "From YHWH this has come-to-be;\nit [is] marvelous in our eyes.",
+      "literary": "From Yahweh this has come about;\nit is wondrous in our sight.",
+      "dynamic": "This is Yahweh’s own doing,\nand it is astonishing in our eyes!",
+      "exegetical_note": "MT 118:23 = EV 118:23; Swete 117:23 (παρὰ Κυρίου ἐγένετο αὕτη, καὶ ἔστιν θαυμαστὴ ἐν ὀφθαλμοῖς ἡμῶν.). Fifteenth of 22 occurrences of H3068 יְהוָה in ch. 118. Override OSHB ‘spring’ on בְּעֵינֵינוּ (‘in our eyes,’ BDB עַיִן I H5869). Compound preposition מֵאֵת יְהוָה (‘from with Yahweh / Yahweh’s own doing,’ H854 + H3068) attributes the reversal of v. 22 solely to divine initiative. Feminine demonstrative זֹּאת, pronoun הִיא, and archaic Niphal feminine participle נִפְלָאת (פָּלָא H6381, ‘extraordinary, marvelous,’ retaining older -t termination) function collectively as neuter (‘this [entire work]’). NT CITATIONS: Quoted directly alongside v. 22 from Swete 117:23 in Matt 21:42 and Mark 12:11 (παρὰ Κυρίου ἐγένετο αὕτη, καὶ ἔστιν θαυμαστὴ ἐν ὀφθαλμοῖς ἡμῶν)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "PSA-118-P3",
+      "is_poetry": true,
+      "analytical": "This [is] the day YHWH has made;\nlet us exult and let us rejoice in it!",
+      "literary": "This is the day Yahweh has made;\nlet us exult and delight in it!",
+      "dynamic": "This is the very day Yahweh has brought about;\nlet us celebrate and be filled with joy in it!",
+      "exegetical_note": "MT 118:24 = EV 118:24; Swete 117:24 (αὕτη ἡμέρα ἣν ἐποίησεν Κύριος· ἀγαλλιασώμεθα καὶ εὐφρανθῶμεν ἐν αὐτῇ.). Sixteenth of 22 occurrences of H3068 יְהוָה in ch. 118. Asyndetic relative clause זֶה־הַיּוֹם עָשָׂה יְהוָה (‘This is the day [which] Yahweh has made/brought about,’ H2088 + H3117 + H6213) acclaims the day of decisive deliverance and festival celebration, followed by paired 1cp cohortatives נָגִילָה וְנִשְׂמְחָה (גִּיל H1523 ‘exult’ + שָׂמַח H8055 ‘rejoice/be glad’). Prepositional phrase בוֹ (‘in it / in him’) is grammatically masculine singular, referring primarily to masculine הַיּוֹם (‘the day,’ confirmed by Swete feminine ἐν αὐτῇ agreeing with ἡμέρα), though secondarily capable of referring to Yahweh."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "PSA-118-P3",
+      "is_poetry": true,
+      "analytical": "Ah, YHWH, save, pray!\nAh, YHWH, grant-success, pray!",
+      "literary": "Yahweh, save us, we pray!\nYahweh, grant us success, we pray!",
+      "dynamic": "Yahweh, please rescue us now!\nYahweh, please grant us success!",
+      "exegetical_note": "MT 118:25 = EV 118:25; Swete 117:25 (ὦ Κύριε, σῶσον δή, ὦ Κύριε, εὐόδωσον δή.). Seventeenth and eighteenth of 22 occurrences of H3068 יְהוָה in ch. 118—both preserved explicitly across all three tiers. SOURCE OF ‘HOSANNA’: Hebrew הוֹשִׁיעָה נָּא (Hiphil imperative with paragogic -â of יָשַׁע ‘save, deliver,’ H3467 + particle of entreaty נָּא H4994 = ‘Save, pray! / Rescue now!’) entered Second Temple Sukkot and Passover liturgy in Aramaized/Greek transliteration as ‘Hosanna’ (Ὡσαννά), the exact acclamation shouted by the Jerusalem crowds at Jesus’s triumphal entry in Matt 21:9 (Ὡσαννὰ τῷ Υἱῷ Δαυίδ... Ὡσαννὰ ἐν τοῖς ὑψίστοις), Mark 11:9–10, and John 12:13! Paired parallel petition הַצְלִיחָה נָּא (Hiphil impv. of צָלֵחַ II ‘grant success/prosperity,’ H6743) completes the festal litany."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "PSA-118-P3",
+      "is_poetry": true,
+      "analytical": "Blessed [is] the one-coming in [the] name of YHWH;\nwe have blessed you from [the] house of YHWH.",
+      "literary": "Blessed is the one who comes in the name of Yahweh;\nwe bless you from the house of Yahweh.",
+      "dynamic": "Blessed is the one who arrives in the name of Yahweh!\nFrom the temple of Yahweh we pronounce blessing upon you.",
+      "exegetical_note": "MT 118:26 = EV 118:26; Swete 117:26 (εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι Κυρίου· εὐλογήκαμεν ὑμᾶς ἐξ οἴκου Κυρίου.). Nineteenth and twentieth of 22 occurrences of H3068 יְהוָה in ch. 118—both preserved explicitly across all three tiers. Override OSHB ‘between’ on מִבֵּית (‘from the house of,’ H1004). Priestly welcome greeting the arriving king and pilgrims (singular הַבָּא ‘the one who comes,’ H935, paired with plural suffix בֵּרַכְנוּכֶם ‘we bless you [all],’ performative Piel qatal of בָּרַךְ H1288). Syntactically, בְּשֵׁם יְהוָה (‘in the name of Yahweh’) may qualify הַבָּא (‘the one who comes in the name of Yahweh,’ followed by Swete and all NT quotations) or modify passive participle בָּרוּךְ (‘Blessed in the name of Yahweh is the one who comes,’ mirroring colon 2). NT CITATIONS: Quoted verbatim from Swete 117:26 (Εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι Κυρίου) at the triumphal entry in Matt 21:9, Mark 11:9, Luke 19:38 (adding ὁ βασιλεύς), and John 12:13, and by Jesus himself in Matt 23:39 and Luke 13:35."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "PSA-118-P3",
+      "is_poetry": true,
+      "analytical": "God [is] YHWH, and he has caused-light-to-shine for us;\nbind [the] festal-offering with cords\nup to [the] horns of the altar!",
+      "literary": "Yahweh is God; he shines his light upon us.\nBind the festal offering with cords,\nright up to the horns of the altar!",
+      "dynamic": "Yahweh is God, and he has shone his light upon us.\nBring the festival sacrifice bound with cords\nall the way to the horns of the altar!",
+      "exegetical_note": "MT 118:27 = EV 118:27; Swete 117:27 (θεὸς Κύριος καὶ ἐπέφανεν ἡμῖν· συστήσασθε ἑορτὴν ἐν τοῖς πυκάζουσιν ἕως τῶν κεράτων τοῦ θυσιαστηρίου.). Twenty-first of 22 occurrences of H3068 יְהוָה in ch. 118. Colon 1 joins אֵל יְהוָה (‘Yahweh is God,’ H410 + H3068) with Hiphil wayyiqtol וַיָּאֶר לָנוּ (אוֹר H215, ‘and he has given light / made his face shine upon us,’ echoing the Aaronic blessing of Num 6:25 and Ps 67:2). FAMOUS LITURGICAL CRUX IN COLON 2: אִסְרוּ־חַג בַּעֲבֹתִים עַד־קַרְנוֹת הַמִּזְבֵּחַ admits two major ancient understandings: (1) the most direct lexical sense of אָסַר (‘bind,’ H631) + חַג (‘pilgrim festival’ or metonymically ‘festal sacrifice,’ H2282, cf. Exod 23:18; Mal 2:3) + עֲבֹתִים (‘twisted cords/ropes,’ H5688)—binding the sacrificial animal and leading it to the four corner projections (קַרְנוֹת הַמִּזְבֵּחַ, H7161 + H4196, Exod 27:2) of the bronze altar; or (2) taking אָסַר as ‘link/join together’ a festal dance/procession (חַג) waving ‘thick leafy boughs’ (reading עֲבֹתִים via adjective עָבוֹת ‘leafy,’ Lev 23:40)—the Sukkot ritual explicitly reflected in Swete 117:27 (συστήσασθε ἑορτὴν ἐν τοῖς πυκάζουσιν ‘arrange a festival with thick boughs up to the horns of the altar’). WLC marks a paseq divider after אֵל."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "PSA-118-P3",
+      "is_poetry": true,
+      "analytical": "My God [are] you, and I will give-thanks to you;\nmy God, I will exalt you!",
+      "literary": "You are my God, and I will give you thanks;\nmy God, I will lift you high!",
+      "dynamic": "You are my God, so I will offer you thanks;\nyou are my God, and I will exalt you!",
+      "exegetical_note": "MT 118:28 = EV 118:28; Swete 117:28 (θεός μου εἶ σύ, καὶ ἐξομολογήσομαί σοι· θεός μου εἶ σύ, καὶ ὑψώσω σε· ἐξομολογήσομαί σοι, ὅτι ἐπήκουσάς μου καὶ ἐγένου μοι εἰς σωτηρίαν.). Override automated OSHB glosses ‘throw; cast’ on Hiphil אוֹדֶךָּ (יָדָה H3034) and ‘rulers’ on אֱלֹהַי (H430). Intimate 5-token confession pairing אֵלִי (‘my God,’ H410) with אֱלֹהַי (‘my God,’ H430) and Polel yiqtol אֲרוֹמְמֶךָּ (רוּם H7311, ‘I will exalt you’)—deliberately echoing the second half of Exod 15:2 (זֶה אֵלִי... וַאֲרֹמְמֶנְהוּ) to complete the Song-of-the-Sea frame opened at v. 14! TEXTUAL NOTE ON SWETE LXX-B: Codex Vaticanus (Swete 117:28) doubles ‘you are my God’ and appends a full verbatim repetition of v. 21 (‘I will give thanks to you, for you heard me and became my salvation’) absent from MT."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "PSA-118-P3",
+      "is_poetry": true,
+      "analytical": "Give-thanks to YHWH, for [he is] good,\nfor to everlasting [is] his steadfast-love!",
+      "literary": "Give thanks to Yahweh, for he is good,\nfor his steadfast love abides forever!",
+      "dynamic": "Give thanks to Yahweh, because he is good—\nhis unfailing love lasts forever!",
+      "exegetical_note": "MT 118:29 = EV 118:29; Swete 117:29 (ἐξομολογεῖσθε τῷ κυρίῳ, ὅτι ἀγαθός, ὅτι εἰς τὸν αἰῶνα τὸ ἔλεος αὐτοῦ.). Twenty-second and final occurrence of H3068 יְהוָה in ch. 118. Override OSHB ‘throw; cast’ on הוֹדוּ (יָדָה H3034) and ‘shame; reproach’ on חַסְדּוֹ (BDB חֶסֶד I, H2617). Verbatim inclusio with v. 1, bringing both Psalm 118 and the entire six-psalm Egyptian Hallel (Ps 113–118) to a triumphant liturgical close."
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 25,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-25-P1",
+      "title": "Voluntary Contributions for the Sanctuary",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "EXO-25-P2",
+      "title": "The Ark of the Testimony and the Atonement Cover",
+      "start_verse": 10,
+      "end_verse": 22
+    },
+    {
+      "id": "EXO-25-P3",
+      "title": "The Table for the Bread of the Presence",
+      "start_verse": 23,
+      "end_verse": 30
+    },
+    {
+      "id": "EXO-25-P4",
+      "title": "The Golden Lampstand",
+      "start_verse": 31,
+      "end_verse": 40
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-25-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying,",
+      "literary": "Yahweh spoke to Moses and said:",
+      "dynamic": "Yahweh spoke to Moses and said,",
+      "exegetical_note": "WLC opens a major paragraph break inaugurating the Sanctuary Blueprint (Exod 25–31), the first of seven divine speeches framed by וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה לֵּאמֹר (echoing the seven days of Creation in Gen 1:1–2:3) and proceeding from the innermost holiness outward (Ark → Table → Lampstand → Tabernacle Structure → Courtyard). DIVINE-NAME AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 1× in ch. 25 (here at 25:1; zero occurrences of H430 אֱלֹהִים and zero Ketiv/Qere pairs in ch. 25). VERIFIED QUMRAN DSS BOUNDS FOR EXODUS 25: 4QpaleoGen-Exodˡ (4Q11) is strictly extant at 25:7–20; 4QpaleoExodᵐ (4Q22) is strictly extant at 25:12, 20–29, and 31–34; ZERO biblical Qumran scrolls survive at 25:1–6, 30, or 35–40 (4Q14 is lacunose across all of ch. 25). CRITICAL SWETE LXX ALIGNMENT ALERT: Codex Vaticanus (Swete LXX) omits MT 25:6 entirely, creating a −1 verse shift across 25:7–35 (Swete LXX 25:n = MT 25:n+1) until a Codex B doublet at LXX 25:35 resynchronizes 25:36–40 back to 1:1."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-25-P1",
+      "is_poetry": false,
+      "analytical": "“Speak to [the] sons of Israel, that they may take [bring] for me a contribution [lifted-portion / sacred-offering]; from every man [person] whose heart prompts him, you [pl.] shall receive my contribution.",
+      "literary": "“Tell the people of Israel to set aside a contribution for me; from every person whose heart moves him, you shall receive my contribution.",
+      "dynamic": "“Tell the Israelites to bring me a contribution. You are to receive my contribution from everyone whose heart moves them to give willingly.",
+      "exegetical_note": "First biblical occurrence of תְּרוּמָה (H8641, ‘contribution [lifted-portion / sacred-offering],’ from רוּם ‘lift/set aside’; 76× OT, 44× Torah, 17× EXO; Swete LXX ἀπαρχάς ‘firstfruits’). Crucially, Yahweh’s earthly residence is funded not by royal taxation or forced labor (unlike Pharaoh’s store-cities in 1:11), but exclusively by willing generosity: אֲשֶׁר יִדְּבֶנּוּ לִבּוֹ (lit. ‘whom his heart incites/prompts,’ Qal yiqtol of נָדַב H5068, fulfilled in the overflowing donations of 35:21; 36:5–7). Note MT’s shift from 3mp jussive וְיִקְחוּ (‘let them take/bring’) to 2mp תִּקְחוּ (‘you [pl.] shall receive,’ addressing Moses and those collecting the offerings; Swete LXX levels both verbs to 2mp λάβετε ... λήμψεσθε)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-25-P1",
+      "is_poetry": false,
+      "analytical": "And this [is] the contribution that you [pl.] shall receive from them: gold, and silver, and bronze,",
+      "literary": "And this is the contribution that you shall receive from them: gold, silver, and bronze,",
+      "dynamic": "This is the contribution you are to accept from them: gold, silver, and bronze;",
+      "exegetical_note": "Opens the inventory of sanctuary materials with a graded metallurgical hierarchy that mirrors the Tabernacle’s concentric holiness zones: זָהָב (‘gold,’ H2091) for the innermost Ark, Table, Lampstand, and inner fittings; כֶּסֶף (‘silver,’ H3701) for structural bases and transitional hooks; and נְחֹשֶׁת (‘bronze/copper alloy,’ H5178; Swete LXX χαλκόν) for the outer altar and courtyard—precious wealth Israel had received from the Egyptians upon leaving Egypt (12:35–36)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-25-P1",
+      "is_poetry": false,
+      "analytical": "and blue [violet-blue], and purple, and scarlet [kermes] yarn, and fine-linen, and goats’ [hair],",
+      "literary": "blue and purple and scarlet yarn, and fine linen, and goats’ hair,",
+      "dynamic": "blue, purple, and scarlet yarn, fine linen, and goat hair;",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) שֵׁשׁ (‘fine linen,’ H8336a, Egyptian loanword šs; Swete LXX βύσσον κεκλωσμένην ‘spun fine linen’) prints homograph gloss H8336b (‘alabaster’) and is mis-parsed as cardinal ‘six’! (2) תּוֹלַעַת (‘scarlet kermes dye/yarn,’ H8438, extracted from the scale insect Kermes vermilio and paired with שָׁנִי H8144 ‘scarlet’; Swete LXX κόκκινον διπλοῦν ‘double-dyed scarlet’) contrasts with literal ‘worms/maggots’ in 16:20. The three royal dyes—תְּכֵלֶת (H8504, violet-blue) and אַרְגָּמָן (H713, red-purple) derived from Mediterranean Murex marine snails, plus kermes scarlet—were paired with fine Egyptian linen for the inner tapestries, while metonymic עִזִּים (lit. ‘she-goats,’ Swete LXX τρίχας αἰγίας ‘goat hair’) provided dark weatherproof outer tent curtains (26:7)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-25-P1",
+      "is_poetry": false,
+      "analytical": "and skins of rams dyed-red, and tahash-skins [fine-leather], and acacia wood,",
+      "literary": "ram skins dyed red, fine leather, and acacia wood,",
+      "dynamic": "ram skins dyed red, fine leather, and acacia wood;",
+      "exegetical_note": "OSHB OVERRIDE: אֵילִם (‘rams,’ אַיִל H352) prints metaphorical homograph gloss ‘leader; chief.’ Explain the celebrated lexical crux עֹרֹת תְּחָשִׁים (תַּחַשׁ H8476, 14× OT: 13× in Exod–Num + Ezek 16:10): scholars identify three main options—(1) Egyptian loanword tḥs denoting specially tanned ‘fine leather’ (matching the luxury sandals of Ezek 16:10), (2) Arabic tuḥas denoting Red Sea dugong or dolphin hide, and (3) Swete LXX δέρματα ὑακίνθινα (‘hyacinth/blue-dyed skins,’ comparing Akkadian duḫšu colored/beaded leather); locked here as ‘tahash-skins [fine-leather]’ (OAV) and ‘fine leather’ (OLV/ODV). עֲצֵי שִׁטִּים (‘acacia wood,’ H6086 + H7848; Swete LXX ξύλα ἄσηπτα ‘incorruptible wood’) denotes the dense, decay-resistant desert acacia native to Sinai."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-25-P1",
+      "is_poetry": false,
+      "analytical": "oil for the light-bearer [luminary], spices for the oil of anointing and for the incense of fragrant-spices,",
+      "literary": "oil for the light, spices for the anointing oil and for the fragrant incense,",
+      "dynamic": "oil for the light, spices for the anointing oil and for the fragrant incense;",
+      "exegetical_note": "MAJOR SWETE LXX OMISSION AND 30-VERSE OFFSET: Codex Vaticanus (Swete LXX) omits MT 25:6 entirely, jumping directly from 25:5 (‘incorruptible wood’) to MT 25:7 (numbered Swete LXX 25:6, ‘sardius stones’). This shifts Swete LXX verse numbering by −1 relative to MT across 25:7–35 until a Codex B doublet at LXX 25:35 resynchronizes 25:36–40! Both 4Q11 and 4Q22 are lacunose at 25:6; MT is confirmed by SP and the parallel material lists in 35:8, 28. Glossary locks: מָאוֹר (H3974, ‘light-bearer [luminary]’ / ‘light,’ linking the Tabernacle lampstand directly to the Day 4 cosmic luminaries of Gen 1:14–16), שֶׁמֶן הַמִּשְׁחָה (‘anointing oil,’ recipe at 30:22–33), and קְטֹרֶת הַסַּמִּים (‘fragrant incense,’ H7004 + H5561, recipe at 30:34–38)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-25-P1",
+      "is_poetry": false,
+      "analytical": "onyx stones, and stones of setting [inlay], for the ephod and for the breastpiece [sacred-pouch].",
+      "literary": "onyx stones, and stones for setting, for the ephod and for the breastpiece.",
+      "dynamic": "and onyx stones along with other gemstones to be mounted on the ephod and the breastpiece.",
+      "exegetical_note": "Glossary locks: אֵפוֹד (H646, ‘ephod,’ the high priest’s woven ceremonial apron-vest, 28:6–14) and חֹשֶׁן (H2833, ‘breastpiece [sacred-pouch],’ carrying the twelve tribal gemstones and the Urim and Thummim, 28:15–30). Notably, אַבְנֵי־שֹׁהַם (‘onyx stones,’ H7718) recalls the precious שֹׁהַם stone of Eden’s Havilah (Gen 2:12), subtly weaving Edenic motifs into the sanctuary’s high-priestly vestments. Swete LXX (numbered 25:6 due to the omission of MT 25:6) renders שֹׁהַם as λίθους σαρδίου (‘sardius/carnelian stones’) and חֹשֶׁן as τὸν ποδήρη (‘the full-length robe’). 4QpaleoGen-Exodˡ (4Q11) begins its extant ch. 25 coverage at 25:7–20."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-25-P1",
+      "is_poetry": false,
+      "analytical": "And let them make for me a sanctuary, and I will dwell [settle] in their midst.",
+      "literary": "Let them make a sanctuary for me, so that I may dwell among them.",
+      "dynamic": "Have them build a sanctuary for me, so that I may dwell among them.",
+      "exegetical_note": "Theological heart of Exodus 25–40: Israel builds a מִקְדָּשׁ (‘sanctuary,’ H4720, sacred dwelling—its second biblical occurrence after the prophetic vision of 15:17), not to confine God inside a shrine, but וְשָׁכַנְתִּי בְּתוֹכָם (‘that I may dwell in their midst’—plural suffix ‘among them,’ not ‘in it,’ emphasizing covenant communion with his redeemed people!). Verb שָׁכַן (H7931, ‘dwell/settle/abide,’ echoing 24:16 and generating מִשְׁכָּן in v. 9) underlies later Jewish Shekhinah theology and John 1:14 (‘pitched his dwelling among us,’ ἐσκήνωσεν ἐν ἡμῖν). Swete LXX (numbered 25:7) shifts to 2ms ποιήσεις (‘you shall make’) and softens indwelling to καὶ ὀφθήσομαι ἐν ὑμῖν (‘and I will appear among you’). 4Q11 is extant here."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-25-P1",
+      "is_poetry": false,
+      "analytical": "According to all that I am showing you—the pattern [architectural-model] of the dwelling-place [tabernacle] and the pattern of all its furnishings—so you [pl.] shall make [it].",
+      "literary": "According to all that I show you—the pattern of the tabernacle and the pattern of all its furnishings—so you shall make it.",
+      "dynamic": "You must build the tabernacle and all its furnishings according to the exact pattern I am showing you.",
+      "exegetical_note": "Override OSHB gloss ‘forasmuch as’ on כֵּן (H3651, ‘so/thus’). Marks two foundational first biblical occurrences: (1) מִשְׁכָּן (H4908, ‘dwelling-place [tabernacle],’ 139× OT, 104× Torah, 58× EXO; directly derived from שָׁכַן in v. 8), designating both the entire portable sanctuary and specifically its inner woven dwelling chamber (26:1); (2) תַּבְנִית (H8403, ‘pattern [architectural-model],’ from בָּנָה ‘build,’ recurring in the inclusio at v. 40; Swete LXX 25:8 παράδειγμα ‘exemplar/model’), affirming that Israel’s worship structure reflects a divinely revealed heavenly reality (cf. 1 Chr 28:11–19; Heb 8:5). Swete LXX (numbered 25:8) adds ἐν τῷ ὄρει (‘on the mountain,’ harmonizing with v. 40) and changes plural תַּעֲשׂוּ to singular ποιήσεις. 4Q11 is extant here."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-25-P2",
+      "is_poetry": false,
+      "analytical": "And they shall make an ark [chest] of acacia wood: two cubits and a half [shall be] its length, and a cubit and a half its breadth, and a cubit and a half its height.",
+      "literary": "They shall make an ark of acacia wood. Two and a half cubits shall be its length, a cubit and a half its breadth, and a cubit and a half its height.",
+      "dynamic": "Have them construct an ark of acacia wood, two and a half cubits long, a cubit and a half wide, and a cubit and a half high.",
+      "exegetical_note": "WLC opens a paragraph break launching the Ark instructions. OSHB OVERRIDE (3×): אַמָּה (H520a, ‘cubit,’ ~45 cm / ~18 inches) prints homograph gloss H520b (‘foundation’). First sanctuary occurrence of אָרוֹן (H727, ‘ark [chest],’ 202× OT, 42× Torah, 26× EXO; its only earlier appearance is Joseph’s coffin in Gen 50:26—distinct from Noah’s and baby Moses’s תֵּבָה H8392!). Measuring roughly 1.13 × 0.68 × 0.68 m (~45 × 27 × 27 in), the Ark opens the blueprint at the very heart of holiness. Note MT’s plural verb וְעָשׂוּ (‘they shall make,’ retained by SP before switching to 2ms in v. 11; classical Jewish commentary observes that all Israel shares responsibility for the Ark holding the Torah), whereas Swete LXX (numbered 25:9) levels to 2ms ποιήσεις and expands אֲרוֹן to κιβωτὸν μαρτυρίου (‘ark of testimony,’ anticipating v. 22). 4Q11 is extant here."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-25-P2",
+      "is_poetry": false,
+      "analytical": "And you shall overlay it [with] pure gold; from within [inside] and from outside you shall overlay it, and you shall make upon it a molding [rim] of gold all around.",
+      "literary": "You shall overlay it with pure gold—you shall overlay it both inside and outside—and make a gold molding all around it.",
+      "dynamic": "Overlay it with pure gold, both inside and outside, and craft a decorative gold molding all around its rim.",
+      "exegetical_note": "THREE OSHB OVERRIDES: (1) צָפָה (H6823, ‘overlay/plate,’ 2×) prints ‘lay out the rug’; (2) מִבַּיִת (בַּיִת H1004a, ‘from within/inside’) prints homograph gloss H1004b (‘between’); (3) עָלָיו (עַל H5921) prints ‘forasmuch as.’ Lock זֵר (H2213, ‘molding [rim],’ 10× OT—exclusively in Exod 25, 30, 37; Swete LXX 25:10 κυμάτια στρεπτὰ χρυσᾶ ‘twisted golden wave-moldings’), an ornamental rim framing the top edge of the Ark and securing the atonement cover. Note that Swete LXX (numbered 25:10) reverses MT’s inside-out order (מִבַּיִת וּמִחוּץ) to ἔξωθεν καὶ ἔσωθεν (‘outside and inside’). 4Q11 is extant here."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-25-P2",
+      "is_poetry": false,
+      "analytical": "And you shall cast for it four rings of gold and put [them] on its four feet [lower-corners]: two rings on its one side, and two rings on its second side.",
+      "literary": "You shall cast four rings of gold for it and fasten them to its four feet—two rings on one side and two rings on the other.",
+      "dynamic": "Cast four gold rings for it and fasten them to its four feet, with two rings on one side and two rings on the opposite side.",
+      "exegetical_note": "Override OSHB gloss ‘forasmuch as’ on עַל (H5921, 3×). Technical metalwork vocabulary: יָצַק (H3332, ‘cast’ molten gold in molds, contrasting with hammered מִקְשָׁה in v. 18; Swete LXX 25:11 ἐλάσεις ‘beat out’), טַבָּעֹת (‘rings,’ H2885), פַּעֲמֹתָיו (פַּעַם H6471, ‘feet/lower base-corners’; Swete LXX κλίτη ‘sides/corners,’ mounting the rings low so the Ark rode elevated on the priests’ shoulders), and צֵלָע (H6763, architectural ‘side/flank,’ cognate with Gen 2:21–22). Both 4Q11 and 4Q22 are extant at 25:12."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-25-P2",
+      "is_poetry": false,
+      "analytical": "And you shall make poles of acacia wood and overlay them [with] gold.",
+      "literary": "You shall make poles of acacia wood and overlay them with gold.",
+      "dynamic": "Make carrying poles of acacia wood and overlay them with gold.",
+      "exegetical_note": "TWO OSHB OVERRIDES: (1) בַדֵּי (בַּד II, H905b, ‘carrying poles’; Swete LXX 25:12 ἀναφορεῖς) prints homograph gloss H905a (‘separation; alone,’ valid at 24:2 but false on all sanctuary pole occurrences in chs. 25–27); (2) וְצִפִּיתָ (H6823, ‘overlay’) prints ‘lay out the rug.’ 4Q11 is extant here (4Q22 is lacunose at 25:13–19)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-25-P2",
+      "is_poetry": false,
+      "analytical": "And you shall put [bring] the poles into the rings on [the] sides of the ark, to carry the ark with them.",
+      "literary": "You shall slide the poles into the rings along the sides of the ark, so that the ark may be carried by them.",
+      "dynamic": "Insert the poles through the rings on the sides of the ark so it can be carried by them.",
+      "exegetical_note": "Override OSHB homograph glosses on הַבַּדִּים (H905b, ‘poles,’ not ‘separation’) and עַל (H5921, ‘on,’ not ‘forasmuch as’). Hiphil weqatal וְהֵבֵאתָ (בּוֹא H935, lit. ‘cause to enter’) describes threading the poles through the rings so that Israel’s mobile sanctuary could travel with the camp while shielding Levitical bearers from touching the sacred Ark directly (Num 4:15; 2 Sam 6:6–7). Swete LXX (numbered 25:13) aligns closely (εἰσάξεις τοὺς ἀναφορεῖς εἰς τοὺς δακτυλίους). 4Q11 is extant here."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-25-P2",
+      "is_poetry": false,
+      "analytical": "In [the] rings of the ark the poles shall be; they shall not depart [be removed] from it.",
+      "literary": "The poles shall remain in the rings of the ark; they shall not be taken from it.",
+      "dynamic": "The poles are to remain in the rings of the ark at all times; they must never be removed from it.",
+      "exegetical_note": "Override OSHB homograph gloss ‘separation’ on הַבַּדִּים (H905b, ‘poles’). Unlike the poles of the bread table and bronze altar—inserted only when breaking camp (Num 4:6–14)—the Ark’s poles stayed permanently in its rings (לֹא יָסֻרוּ מִמֶּנּוּ, Qal yiqtol of סוּר H5493; Swete LXX 25:14 condenses with adjective ἀκίνητοι ‘immovable’), safeguarding the Ark from human touch and signifying Yahweh’s continual readiness to lead his people forward (cf. 1 Kgs 8:8). 4Q11 is extant here."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-25-P2",
+      "is_poetry": false,
+      "analytical": "And you shall put into the ark the testimony [covenant-stipulation] that I will give to you.",
+      "literary": "And you shall put into the ark the testimony that I shall give you.",
+      "dynamic": "Place inside the ark the covenant tablets that I will give you.",
+      "exegetical_note": "Glossary lock: עֵדוּת (H5715, ‘testimony [covenant-stipulation]’ / ‘testimony’ / ‘covenant tablets’; Swete LXX 25:15 plural τὰ μαρτύρια ‘the testimonies’). Refers to the two stone tablets inscribed with the Ten Commandments (24:12; 31:18; 32:15; 34:29), archived inside the Ark just as ancient Near Eastern suzerainty treaties were deposited at the foot of the sovereign deity’s throne as enduring legal witness between treaty partners (Deut 10:1–5; 31:26). 4Q11 is extant here."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-25-P2",
+      "is_poetry": false,
+      "analytical": "And you shall make an atonement-cover [propitiatory] of pure gold: two cubits and a half [shall be] its length, and a cubit and a half its breadth.",
+      "literary": "You shall make an atonement cover of pure gold. Two and a half cubits shall be its length, and a cubit and a half its breadth.",
+      "dynamic": "Make an atonement cover of pure gold, two and a half cubits long and a cubit and a half wide.",
+      "exegetical_note": "OSHB OVERRIDE (2×): אַמָּה (H520a, ‘cubit’) prints homograph gloss ‘foundation.’ First biblical occurrence of כַּפֹּרֶת (H3727, ‘atonement-cover [propitiatory]’ / ‘atonement cover’; 27× OT, 26× Torah, 18× EXO), a solid slab of pure gold matching the exact footprint of the Ark (~113 × 68 cm / ~45 × 27 in). Derived from Piel כָּפַר (H3722, ‘atone, purge, cover sin’), it served as the focal site of blood sprinkling on the Day of Atonement (Lev 16:14–15). Swete LXX (numbered 25:16) renders it ἱλαστήριον ἐπίθεμα (‘propitiatory cover’), providing the exact Greek term ἱλαστήριον cited in Rom 3:25 and Heb 9:5, while the traditional English phrase ‘mercy seat’ entered English via Luther’s Gnadenstuhl and Tyndale. 4Q11 is extant here."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-25-P2",
+      "is_poetry": false,
+      "analytical": "And you shall make two cherubim of gold; [of] hammered work you shall make them, at [from] the two ends of the atonement-cover.",
+      "literary": "And you shall make two cherubim of gold; you shall make them of hammered work, at the two ends of the atonement cover.",
+      "dynamic": "Craft two cherubim of hammered gold at the two ends of the atonement cover.",
+      "exegetical_note": "First biblical appearance of כְּרוּבִים (‘cherubim,’ H3742) since the angelic guardians stationed east of Eden to guard the way to the tree of life (Gen 3:24)—an unmistakable Edenic signal framing the Most Holy Place as restored Eden! In ancient Near Eastern royal iconography, cherubim (cognate with Akkadian kāribu, winged hybrid throne-bearers) were majestic, awe-inspiring guardians of sacred space, never chubby Renaissance infants. Lock מִקְשָׁה (H4749, ‘hammered work’; Swete LXX 25:17 χρυσοτορευτά ‘chased/wrought in gold’), signifying cold-forged repoussé gold beaten directly from the same ingot as the cover (v. 19). 4Q11 is extant here."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-25-P2",
+      "is_poetry": false,
+      "analytical": "And make one cherub at [the] end on this [side] and one cherub at [the] end on that [side]; out of [one piece with] the atonement-cover you [pl.] shall make the cherubim on its two ends.",
+      "literary": "Make one cherub at one end and the second at the other; make the cherubim of one piece with the atonement cover at its two ends.",
+      "dynamic": "Make one cherub at one end and the second cherub at the other end, forming the cherubim and the atonement cover out of a single piece of gold.",
+      "exegetical_note": "Override OSHB gloss ‘forasmuch as’ on עַל (H5921). Prepositional phrase מִן־הַכַּפֹּרֶת (lit. ‘out of the atonement cover’) mandates seamless hammered construction so the cherubim and cover constitute a single unbroken piece of pure gold. Note two subtle MT grammatical features: (1) verb number shifts from 2ms imperative וַעֲשֵׂה to 2mp תַּעֲשׂוּ (‘you [pl.] shall make’; Swete LXX 25:18 renders passive ποιηθήσονται followed by 2ms ποιήσεις); (2) masculine suffix קְצוֹתָיו (‘its ends’) refers ad sensum to feminine כַּפֹּרֶת (or to the combined Ark-cover unit). 4Q11 is extant here."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-25-P2",
+      "is_poetry": false,
+      "analytical": "And the cherubim shall be spreading-out wings upward, overshadowing [shielding] with their wings over the atonement-cover, with their faces each toward the other [lit. a man toward his brother]; toward the atonement-cover shall be [the] faces of the cherubim.",
+      "literary": "The cherubim shall spread their wings upward, overshadowing the atonement cover with them; they shall face each other, their faces turned toward the atonement cover.",
+      "dynamic": "The cherubim are to have their wings spread upward, overshadowing the atonement cover with them. They must face each other, looking down toward the atonement cover.",
+      "exegetical_note": "Override OSHB gloss ‘forasmuch as’ on עַל (H5921). Qal active participle סֹכְכִים (סָכַךְ H5526, ‘overshadowing/shielding/screening’; Swete LXX 25:19 συσκιάζοντες, echoed in Heb 9:5 κατασκιάζοντα) pairs with Hebrew reciprocal idiom אִישׁ אֶל־אָחִיו (lit. ‘a man toward his brother,’ meaning ‘facing one another’). The overarching wings form the visible footstool and royal throne-base of the invisible God (‘enthroned upon the cherubim,’ 1 Sam 4:4; Ps 80:2; 99:1), while their downward-turned faces focus in reverent awe upon the site of atonement below. Both 4Q11 (final extant ch. 25 verse) and 4Q22 (resuming at 25:20–29) are extant here."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-25-P2",
+      "is_poetry": false,
+      "analytical": "And you shall put the atonement-cover upon the ark on top [from above], and into the ark you shall put the testimony that I will give to you.",
+      "literary": "And you shall put the atonement cover on the top of the ark, and in the ark you shall put the testimony that I shall give you.",
+      "dynamic": "Set the atonement cover on top of the ark, and place inside the ark the covenant tablets that I will give you.",
+      "exegetical_note": "Override OSHB gloss ‘forasmuch as’ on עַל (H5921). Repeating the charge of v. 16 to place הָעֵדֻת (‘the testimony / covenant tablets,’ H5715) inside the Ark right alongside positioning הַכַּפֹּרֶת (‘the atonement cover’) directly on top (מִלְמָעְלָה) articulates a profound spatial theology: the place of atoning mercy rests directly above the covenant stipulations of Sinai, mediating between God’s blazing holiness and Israel’s covenant obligations. Swete LXX (numbered 25:20) aligns closely (ἐπιθήσεις τὸ ἱλαστήριον ἐπὶ τὴν κιβωτὸν ἄνωθεν ... τὰ μαρτύρια). 4Q22 is extant here."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-25-P2",
+      "is_poetry": false,
+      "analytical": "And I will meet [by appointment] with you there, and I will speak with you from above the atonement-cover, from between the two cherubim that [are] upon [the] ark of the testimony, all that I will command you for [the] sons of Israel.",
+      "literary": "There I will meet with you, and from above the atonement cover, from between the two cherubim on the ark of the testimony, I will speak with you about everything I will command you for the people of Israel.",
+      "dynamic": "There I will meet with you, and from above the atonement cover—between the two cherubim on the ark of the covenant tablets—I will speak with you concerning everything I will command you for the Israelites.",
+      "exegetical_note": "Override OSHB gloss ‘forasmuch as’ on עַל (H5921, 2×). Anchors two pivotal sanctuary locks: (1) Niphal weqatal וְנוֹעַדְתִּי (‘I will meet by appointment,’ יָעַד H3259), which generates the sacred title אֹהֶל מוֹעֵד (‘tent of meeting,’ first occurring at 27:21; contrast Swete LXX 25:21 γνωσθήσομαί σοι ‘I will make myself known to you,’ which obscures the מוֹעֵד link); (2) first biblical occurrence of the compound title אֲרֹן הָעֵדֻת (‘ark of the testimony’ / ‘ark of the covenant tablets,’ 13× OT, 10× EXO; Swete LXX τῆς κιβωτοῦ τοῦ μαρτυρίου). Unlike pagan temples enclosing a carved image of the god, the space above the atonement cover and between the cherubim stands empty—transforming the portable Tabernacle into a traveling Mount Sinai from which Yahweh’s living voice addresses Moses (fulfilled at Num 7:89). 4Q22 is extant here."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EXO-25-P3",
+      "is_poetry": false,
+      "analytical": "And you shall make a table of acacia wood: two cubits [shall be] its length, and a cubit its breadth, and a cubit and a half its height.",
+      "literary": "You shall make a table of acacia wood. Two cubits shall be its length, a cubit its breadth, and a cubit and a half its height.",
+      "dynamic": "Make a table of acacia wood, two cubits long, one cubit wide, and a cubit and a half high.",
+      "exegetical_note": "WLC opens a paragraph break introducing the second furnishing—the שֻׁלְחָן (‘table,’ H7979), destined for the north side of the Holy Place (26:35). OSHB OVERRIDE (3×): אַמָּה (H520a, ‘cubit’) prints homograph gloss ‘foundation.’ Its dimensions (~90 × 45 × 68 cm / ~36 × 18 × 27 in) share the Ark’s exact 1.5-cubit height. NOTABLE SWETE LXX DIVERGENCE: Swete LXX (numbered 25:22) omits acacia wood entirely and makes the table solid pure gold (τράπεζαν χρυσῆν χρυσίου καθαροῦ ‘a golden table of pure gold’), consequently dropping the gold-overlay clause of MT v. 24a; MT’s gold-overlaid acacia construction is confirmed by SP and the execution account (37:10–11). 4Q22 is extant here."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EXO-25-P3",
+      "is_poetry": false,
+      "analytical": "And you shall overlay it [with] pure gold, and you shall make for it a molding [rim] of gold all around.",
+      "literary": "You shall overlay it with pure gold and make a molding of gold around it.",
+      "dynamic": "Overlay it with pure gold and attach a gold molding all around its edge.",
+      "exegetical_note": "OSHB OVERRIDE: וְצִפִּיתָ (צָפָה H6823, ‘overlay’) prints ‘lay out the rug.’ Lock זֵר (H2213, ‘molding [rim],’ matching the Ark’s decorative border in v. 11). Because Swete LXX 25:22 already specified a solid-gold table, LXX 25:23 omits MT v. 24a (‘overlay it with pure gold’) and merges v. 24b (στρεπτὰ κυμάτια χρυσᾶ ‘twisted golden wave-moldings’) directly with v. 25a. 4Q22 is extant here."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EXO-25-P3",
+      "is_poetry": false,
+      "analytical": "And you shall make for it a rim [border-frame] of a handbreadth all around, and you shall make a molding [rim] of gold for its rim [border-frame] all around.",
+      "literary": "And you shall make a rim a handbreadth wide around it, and a molding of gold around the rim.",
+      "dynamic": "Make a rim a handbreadth wide all around it, and put a gold molding around that rim.",
+      "exegetical_note": "Architectural detail: מִסְגֶּרֶת (H4526, ‘rim/border-frame,’ from סָגַר ‘enclose’; Swete LXX στεφάνην ‘crown/rim’) measured one טֹפַח (‘handbreadth,’ H2948, ~7.5 cm / ~3 inches, one-sixth of a cubit; Swete LXX παλαιστοῦ), functioning either as an outer guard-rim keeping sacred loaves and dishes from slipping or as a structural apron bracing the legs beneath the tabletop (cf. v. 27). Swete LXX splits MT v. 25 across LXX 25:23b and 25:24. 4Q22 is extant here."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EXO-25-P3",
+      "is_poetry": false,
+      "analytical": "And you shall make for it four rings of gold, and put the rings on [the] four corners that [belong] to its four legs [feet].",
+      "literary": "You shall make four gold rings for it and fasten them to the four corners at its four legs.",
+      "dynamic": "Make four gold rings for the table and attach them to the four corners where its four legs are.",
+      "exegetical_note": "Override OSHB gloss ‘forasmuch as’ on עַל (H5921). Contrasts with the Ark’s low base-corners (פַּעֲמֹתָיו, v. 12) by specifying the table’s four distinct legs (רַגְלָיו, H7272) and upper leg-corners (הַפֵּאֹת, H6285). Swete LXX (numbered 25:25) appends ὑπὸ τὴν στεφάνην (‘under the rim’), relocating the positional phrase from MT v. 27a (לְעֻמַּת הַמִּסְגֶּרֶת) into v. 26! 4Q22 is extant here."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EXO-25-P3",
+      "is_poetry": false,
+      "analytical": "Close beside the rim [border-frame] the rings shall be, as holders [lit. houses] for poles to carry the table.",
+      "literary": "Close to the rim the rings shall be, as holders for the poles to carry the table.",
+      "dynamic": "The rings are to be set close to the rim to serve as holders for the poles used to carry the table.",
+      "exegetical_note": "TWO OSHB OVERRIDES: (1) לְבָתִּים (plural of בַּיִת H1004a, lit. ‘houses,’ idiomatically ‘holders/housings’ for carrying poles; Swete LXX 25:26 εἰς θήκας ‘as receptacles’; compare 26:29) prints homograph gloss H1004b (‘between’); (2) לְבַדִּים (בַּד II, H905b, ‘poles’) prints homograph gloss H905a (‘separation’). Swete LXX (numbered 25:26) omits לְעֻמַּת הַמִּסְגֶּרֶת (‘close beside the rim’) here because it already transferred that detail to the end of LXX 25:25. 4Q22 is extant here."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EXO-25-P3",
+      "is_poetry": false,
+      "analytical": "And you shall make the poles [of] acacia wood and overlay them [with] gold, and with them the table shall be carried.",
+      "literary": "You shall make the poles of acacia wood and overlay them with gold, and the table shall be carried with these.",
+      "dynamic": "Make the poles of acacia wood, overlay them with gold, and use them to carry the table.",
+      "exegetical_note": "TWO OSHB OVERRIDES: הַבַּדִּים (H905b, ‘poles,’ not ‘separation’) and וְצִפִּיתָ (H6823, ‘overlay,’ not ‘lay out the rug’). Observe the classic Hebrew grammatical idiom וְנִשָּׂא־בָם אֶת־הַשֻּׁלְחָן: Niphal passive 3ms נָשָׂא (H5375, ‘shall be carried’) retains the definite object marker אֶת before its grammatical subject/patient ‘the table’ (compare Gen 4:18; 17:5). Swete LXX (numbered 25:27) adds καθαρῷ (‘pure gold’) to the gold overlay on the poles. 4Q22 is extant here."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EXO-25-P3",
+      "is_poetry": false,
+      "analytical": "And you shall make its plates, and its ladles [incense-dishes], and its pitchers [flagons], and its bowls with which libations [drink-offerings] are poured; [of] pure gold you shall make them.",
+      "literary": "And you shall make its plates and its ladles, and its pitchers and its bowls with which to pour drink offerings; you shall make them of pure gold.",
+      "dynamic": "Make its plates and incense dishes, along with its pitchers and bowls for pouring drink offerings; craft all of them out of pure gold.",
+      "exegetical_note": "OSHB OVERRIDE: כַפֹּתָיו (כַּף H3709, lit. ‘palm/hollow of the hand,’ here shallow palm-shaped ‘ladles / incense dishes’ holding frankincense beside the bread rows, Lev 24:7; Swete LXX 25:28 θυίσκας ‘incense pans’) prints anatomical gloss ‘palm; sole of foot.’ Lists all four pure-gold table utensils: קְעָרֹת (‘plates/platters,’ H7086, for the twelve loaves), כַּפֹּת (‘ladles/incense dishes,’ H3709), קְשׂוֹת (‘pitchers/flagons,’ H7184), and מְנַקִּיֹּת (‘bowls,’ H4518), the latter two clarified by Hophal אֲשֶׁר יֻסַּךְ בָּהֵן (‘with which drink offerings are poured,’ נָסַךְ H5258; note feminine plural suffix בָּהֵן matching the four feminine nouns, shifting to generic masculine אֹתָם at verse end). 4Q22 is extant here (lacunose at 25:30)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "EXO-25-P3",
+      "is_poetry": false,
+      "analytical": "And you shall set upon the table bread of [the] face [Presence] before my face [before me] continually.",
+      "literary": "And you shall set the bread of the Presence on the table before me continually.",
+      "dynamic": "Keep the bread of the Presence set out on the table before me at all times.",
+      "exegetical_note": "Override OSHB gloss ‘forasmuch as’ on עַל (H5921). First biblical occurrence of לֶחֶם פָּנִים (‘bread of the Presence,’ lit. ‘bread of face,’ H3899 + H6440; Swete LXX 25:29 ἄρτους ἐνωπίους, traditionally ‘showbread’ via Luther and Tyndale), crafting an intentional Hebrew wordplay with immediately following לְפָנַי (‘before my face / before me’). Specified in Lev 24:5–9 as twelve fresh loaves representing the twelve tribes of Israel renewed every Sabbath, the table did not feed a needy deity (contrast ancient Near Eastern temple meals) but stood continually (תָּמִיד H8548) as an enduring sign of covenant fellowship and gratitude for Yahweh’s daily sustenance (cf. 24:11). Zero Qumran manuscripts are extant at 25:30."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "EXO-25-P4",
+      "is_poetry": false,
+      "analytical": "And you shall make a lampstand of pure gold; [of] hammered work the lampstand shall be made—its base and its shaft, its cups, its buds [calyxes], and its blossoms [petals] shall be out of [one piece with] it.",
+      "literary": "You shall make a lampstand of pure gold. The lampstand shall be made of hammered work: its base, its shaft, its cups, its buds, and its blossoms shall be of one piece with it.",
+      "dynamic": "Make a lampstand of pure gold. Hammer out the lampstand—its base, central shaft, decorative cups, buds, and blossoms—from a single piece of gold.",
+      "exegetical_note": "WLC opens a paragraph break introducing the third furnishing—the first biblical occurrence of מְנוֹרָה (H4501, ‘lampstand,’ 42× OT, 27× Torah, 20× EXO; Swete LXX 25:30 λυχνίαν—an olive-oil lampstand, never anachronistic ‘candlestick’), stationed on the south side of the Holy Place opposite the bread table (26:35). Unpack the living botanical design of this stylized golden almond tree evoking Eden’s Tree of Life: יָרֵךְ (H3409, lit. ‘thigh/pedestal’ → ‘base’), קָנֶה (H7070, ‘central shaft/stalk’), גְּבִיעַ (H1375, ‘cup/chalice’), כַּפְתֹּר (H3730, ‘bud/calyx’; Swete LXX σφαιρωτήρ ‘knop/bulb’), and פֶּרַח (H6525, ‘blossom/petal’; Swete LXX κρίνον ‘lily’). Note MT Niphal passive תֵּעָשֶׂה (‘shall be made’), whereas Swete LXX 25:30 and SP read active 2ms ποιήσεις / תעשה (‘you shall make’). 4Q22 resumes its extant text at 25:31–34."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "EXO-25-P4",
+      "is_poetry": false,
+      "analytical": "And six branches [shall be] going out from its sides: three branches of [the] lampstand from its one side, and three branches of [the] lampstand from its second side;",
+      "literary": "Six branches shall extend from its sides—three branches of the lampstand from one side and three branches of the lampstand from the other;",
+      "dynamic": "Six branches are to extend from its sides—three lampstand branches from one side and three lampstand branches from the other.",
+      "exegetical_note": "Six lateral קָנִים (‘branches,’ H7070, three from each side) emerging symmetrically from the central vertical shaft (קָנֶה, v. 31) produce seven total lamp mounts—resonating with the sevenfold completeness of Creation and Sabbath (Gen 2:2–3; Exod 24:16) and establishing the iconic seven-branched Menorah later echoed in Zechariah 4:2 and Revelation 1:12, 20. Swete LXX (numbered 25:31) aligns closely (ἓξ δὲ καλαμίσκοι ἐκπορευόμενοι ἐκ πλαγίων). 4Q22 is extant here."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "EXO-25-P4",
+      "is_poetry": false,
+      "analytical": "three cups shaped-like-almond-blossoms on the one branch, a bud [calyx] and a blossom [petal], and three cups shaped-like-almond-blossoms on the other [lit. one] branch, a bud [calyx] and a blossom [petal]—so for the six branches going out from the lampstand.",
+      "literary": "three cups shaped like almond blossoms, each with bud and blossom, on one branch, and three cups shaped like almond blossoms, each with bud and blossom, on the next branch—so for the six branches going out of the lampstand.",
+      "dynamic": "Each branch is to have three cups shaped like almond blossoms, each with a bud and a blossom—three on one branch and three on the next, and so on for all six branches extending from the lampstand.",
+      "exegetical_note": "Override OSHB gloss ‘forasmuch as’ on כֵּן (H3651, ‘so/thus’). Denominative Pual participle מְשֻׁקָּדִים (H8246, ‘shaped like almond blossoms,’ from שָׁקֵד ‘almond,’ H8247, punning with שָׁקַד ‘watch over / wake,’ Jer 1:11–12; Swete LXX 25:32 ἐκτετυπωμένοι καρυίσκους ‘embossed like nutlets/almonds’) depicts Israel’s earliest-blooming spring tree as a golden emblem of vigilant life and renewal (compare Aaron’s blossoming almond rod, Num 17:23). Note distributive Hebrew idiom בַּקָּנֶה הָאֶחָד ... בַּקָּנֶה הָאֶחָד (lit. ‘on the one branch ... on the one branch,’ meaning ‘on one branch ... on the next’); Swete LXX (numbered 25:32) condenses the paired clauses into one. 4Q22 is extant here."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "EXO-25-P4",
+      "is_poetry": false,
+      "analytical": "And on the lampstand [itself] [shall be] four cups shaped-like-almond-blossoms, [with] its buds [calyxes] and its blossoms [petals],",
+      "literary": "And on the lampstand itself there shall be four cups shaped like almond blossoms, with their buds and blossoms,",
+      "dynamic": "On the central shaft of the lampstand there must be four cups shaped like almond blossoms, with their buds and blossoms.",
+      "exegetical_note": "Here בַמְּנֹרָה (‘on the lampstand’) specifies the central vertical shaft itself, adorned with four almond-blossom cups (bringing the Menorah’s total to twenty-two cups: eighteen along the six lateral branches plus four on the central shaft). Feminine possessive suffixes on כַּפְתֹּרֶיהָ וּפְרָחֶיהָ (lit. ‘its buds and its blossoms’) refer back to feminine מְנוֹרָה. Swete LXX (numbered 25:33) aligns closely (adding ἐν τῷ ἑνὶ καλαμίσκῳ from the preceding formula), and Codex B also repeats 25:34a as a resynchronizing doublet at LXX 25:35. 4Q22 concludes its extant ch. 25 coverage here (25:35–40 have zero extant Qumran scrolls)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "EXO-25-P4",
+      "is_poetry": false,
+      "analytical": "and a bud [calyx] under [the] two branches out of [one piece with] it, and a bud [calyx] under [the] two branches out of it, and a bud [calyx] under [the] two branches out of it, for the six branches going out from the lampstand.",
+      "literary": "and a bud of one piece with it under the first pair of branches, a bud of one piece with it under the second pair of branches, and a bud of one piece with it under the third pair of branches—for the six branches going out of the lampstand.",
+      "dynamic": "There is to be a bud of one piece with the lampstand beneath the first pair of branches, a bud beneath the second pair, and a bud beneath the third pair—supporting all six branches extending from the lampstand.",
+      "exegetical_note": "MT’s solemn threefold repetition specifies one structural calyx-bud (כַּפְתֹּר H3730) directly beneath each of the three opposing pairs of branches emerging along the central stem. SWETE LXX CODEX B RESYNCHRONIZATION NOTE: The actual Greek counterpart to MT 25:35 stands at Swete LXX 25:34 (which abridges the three pairs into ὑπὸ τοὺς δύο ... ὑπὸ τοὺς τέσσαρες ‘under the two ... under the four’); Codex B then inserts a textual doublet at Swete LXX 25:35 repeating the opening clause of MT 25:34 (καὶ ἐν τῇ λυχνίᾳ τέσσαρες κρατῆρες ἐκτετυπωμένοι καρυίσκους), which accidentally restores 1:1 verse alignment between MT and Swete LXX for 25:36–40 after the 30-verse offset caused by omitting MT 25:6!"
+    },
+    {
+      "verse": 36,
+      "pericope_id": "EXO-25-P4",
+      "is_poetry": false,
+      "analytical": "Their buds [calyxes] and their branches shall be out of [one piece with] it; all of it [shall be] one hammered work of pure gold.",
+      "literary": "Its buds and branches shall be of one piece with it, all of it one hammered work of pure gold.",
+      "dynamic": "Both the buds and the branches must be formed out of the lampstand itself, the entire stand hammered from one solid piece of pure gold.",
+      "exegetical_note": "Swete LXX resynchronizes 1:1 with MT beginning here at 25:36 (οἱ σφαιρωτῆρες καὶ οἱ καλαμίσκοι ἐξ αὐτῆς ἔστωσαν· ὅλη τορευτὴ ἐξ ἑνὸς χρυσίου καθαροῦ). Note the rare feminine-form plural קְנֹתָם (‘their branches,’ from קָנֶה H7070, masculine קָנִים elsewhere in ch. 25) and the emphatic metallurgical mandate כֻּלָּהּ מִקְשָׁה אַחַת זָהָב טָהוֹר (‘all of it one hammered work of pure gold,’ H4749)—requiring seamless unity forged from a single golden ingot rather than soldered joints (fulfilled at 37:22)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "EXO-25-P4",
+      "is_poetry": false,
+      "analytical": "And you shall make its lamps seven; and one [the priest] shall set up [light] its lamps, so that it gives light over [the] space in front of it.",
+      "literary": "You shall make seven lamps for it, and mount them so that they cast light on the space before it.",
+      "dynamic": "Make seven oil lamps for it and set them up so that they shine light on the area in front of the lampstand.",
+      "exegetical_note": "Override OSHB gloss ‘forasmuch as’ on עַל (H5921). Observe MT’s abrupt grammatical shift from 2ms וְעָשִׂיתָ (‘you shall make’) to impersonal 3ms Hiphil verbs וְהֶעֱלָה (‘one [the priest] shall mount/set up [or light],’ עָלָה H5927, denoting the placement and lighting of the seven removable pinched-spout olive-oil lamps atop the stems; cf. Num 8:2–3; Swete LXX levels to 2ms ἐπιθήσεις ... καὶ φανοῦσιν) and וְהֵאִיר (‘and it/he shall give light,’ אוֹר H215, echoing the cosmic light-bearers לְהָאִיר of Gen 1:15, 17). Phrase עַל־עֵבֶר פָּנֶיהָ (lit. ‘upon the side opposite its face’) directs the warm golden illumination forward across the Holy Place toward the table of the bread of the Presence (26:35)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "EXO-25-P4",
+      "is_poetry": false,
+      "analytical": "And its wick-trimmers [tongs] and its trays [firepans] [shall be of] pure gold.",
+      "literary": "Its wick trimmers and its trays shall be of pure gold.",
+      "dynamic": "Its wick trimmers and trays must also be made of pure gold.",
+      "exegetical_note": "Concise 4-token verbless nominal clause (supplied verb ‘[shall be of]’ bracketed in OAV; Swete LXX supplies active verb ποιήσεις ‘you shall make’). Locks the two Menorah tending implements: dual מַלְקָחַיִם (H4457, ‘wick trimmers [tongs]’ used by priests to pinch and trim charred linen wicks; Swete LXX ἐπαρυστῆρα ‘oil-ladle/funnel’) and מַחְתֹּת (H4289, ‘trays [firepans/snuff-dishes]’ holding trimmed wick ash; Swete LXX ὑποθέματα ‘trays/stands’)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "EXO-25-P4",
+      "is_poetry": false,
+      "analytical": "[Of] a talent of pure gold one shall make it, with all these utensils.",
+      "literary": "It shall be made, with all these utensils, out of a talent of pure gold.",
+      "dynamic": "A full talent of pure gold is to be used to make the lampstand and all these accessories.",
+      "exegetical_note": "Noun כִּכָּר (H3603, ‘talent,’ lit. ‘round disk/weight,’ ~34 kg / ~75 pounds; Swete LXX τάλαντον) underscores the immense value and sheer physical heft of the hammered solid-gold lampstand together with its seven lamps, wick trimmers, and trays. Note impersonal 3ms active verb יַעֲשֶׂה אֹתָהּ (‘one shall make it,’ functionally passive ‘it shall be made’; SP reads Niphal passive תֵּעָשֶׂה, while Swete LXX condenses into a verbless clause) paired with preposition אֵת (H854, ‘with / together with’)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "EXO-25-P4",
+      "is_poetry": false,
+      "analytical": "And see, and make [them] according to their pattern which you are being shown on the mountain.”",
+      "literary": "Be sure to make them after the pattern being shown to you on the mountain.”",
+      "dynamic": "Be careful to make everything according to the pattern you are being shown here on the mountain.”",
+      "exegetical_note": "Closes Exodus 25 with a deliberate inclusio echoing v. 9 around תַּבְנִית (‘pattern,’ H8403; plural suffix -ām ‘their pattern’ gathering together the Ark, table, lampstand, and all sacred vessels). Paired 2ms imperatives וּרְאֵה וַעֲשֵׂה (‘And see, and make’ = ‘See to it that you make’) govern the Hophal passive participle מָרְאֶה (רָאָה H7200, ‘being shown,’ conveying ongoing visual revelation while Moses stands inside the Sinai cloud). Swete LXX renders תַּבְנִית here as τύπον (ὅρα ποιήσεις κατὰ τὸν τύπον τὸν δεδειγμένον σοι ἐν τῷ ὄρει)—the exact Greek sentence quoted in Heb 8:5 (cf. Acts 7:44) to ground the theology of the earthly sanctuary as a copy and shadow of heavenly realities. Yahweh’s continuous Sinai blueprint discourse proceeds directly into ch. 26 (closing quotation mark placed here for chapter-level typographical balance)."
+    }
+  ]
+}

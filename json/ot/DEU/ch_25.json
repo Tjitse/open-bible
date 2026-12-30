@@ -1,0 +1,218 @@
+{
+  "book_code": "DEU",
+  "book_name": "Deuteronomy",
+  "chapter": 25,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DEU-25-P1",
+      "title": "Limits on Judicial Flogging",
+      "start_verse": 1,
+      "end_verse": 3
+    },
+    {
+      "id": "DEU-25-P2",
+      "title": "Provision for the Working Ox",
+      "start_verse": 4,
+      "end_verse": 4
+    },
+    {
+      "id": "DEU-25-P3",
+      "title": "Levirate Marriage and the Sandal-Removal Rite",
+      "start_verse": 5,
+      "end_verse": 10
+    },
+    {
+      "id": "DEU-25-P4",
+      "title": "Modesty and Restraint During a Brawl",
+      "start_verse": 11,
+      "end_verse": 12
+    },
+    {
+      "id": "DEU-25-P5",
+      "title": "Honest Weights and Measures",
+      "start_verse": 13,
+      "end_verse": 16
+    },
+    {
+      "id": "DEU-25-P6",
+      "title": "Command to Blot Out the Remembrance of Amalek",
+      "start_verse": 17,
+      "end_verse": 19
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DEU-25-P1",
+      "is_poetry": false,
+      "analytical": "If there is a dispute between men and they draw-near to the judgment [court] and they judge them, then they shall declare-righteous the righteous [innocent] and declare-wicked [condemn] the wicked [guilty].",
+      "literary": "When a dispute arises between men and they appear before the court for judgment, let the judges vindicate the innocent and condemn the guilty;",
+      "dynamic": "When two people have a dispute and bring their case to court, the judges must hear the case, acquit the innocent, and condemn the guilty.",
+      "exegetical_note": "WLC paragraph start establishing forensic courtroom adjudication and bounded corporal punishment (vv. 1–3). KEY FORENSIC VERBS: Declarative Hiphil weqatal pair וְהִצְדִּיקוּ אֶת־הַצַּדִּיק (‘declare righteous / acquit the righteous/innocent,’ צָדַק H6663 + locked צַדִּיק H6662) and וְהִרְשִׁיעוּ אֶת־הָרָשָׁע (‘declare wicked / condemn the guilty,’ רָשַׁע H7561 + רָשָׁע H7563; cf. Exod 23:7; 1 Kgs 8:32; Prov 17:15). Swete LXX renders וְהִצְדִּיקוּ as δικαιώσωσιν—a foundational lexical bridge for the New Testament forensic sense of δικαιόω (‘declare righteous / justify,’ cf. Rom 8:33–34)! Locked מִשְׁפָּט (H4941, ‘judgment / court’). CHAPTER AUDIT, SWETE LXX OMISSION & VERIFIED QUMRAN DSS / PAPYRUS BOUNDS FOR DEUTERONOMY 25: 19 prose verses (0 poetic throughout), 260 WLC tokens, strictly 4× H3068 (יְהוָה: vv. 15, 16, 19 [2×]), 5× H430 (אֱלֹהִים ‘God’: vv. 15, 16, 18, 19 [2×]), 0 Ketiv/Qere pairs, 7 WLC paragraph starts (vv. 1, 4, 5, 11, 13, 14, 17), and 18/19 populated Swete LXX entries—Codex B omits 25:15b by homoioteleuton and omits ALL of 25:16 (unpopulated in the ingested Swete LXX dataset), while 25:17–19 resume exact 1:1 alignment (plus a localized clause shift at 25:2–3). Verified DJD bounds: 4QDeutᵍ (4Q34, c. 1–25 CE) strictly at 25:1–5 and 25:14–19; 4QDeutᶠ (4Q33) strictly at 25:3 and 25:5–9; 4QDeutᵏ² (4Q38a) strictly at 25:19; plus non-Qumran Egyptian Greek papyrus P.Ryl. 458 (Rahlfs 957, c. 150 BCE) strictly at LXX 25:1–3. All biblical Qumran scrolls are lacunose at 25:10–13. Extant at 25:1 in 4Q34 and P.Ryl. 458."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DEU-25-P1",
+      "is_poetry": false,
+      "analytical": "And it shall be, if [a] son of beating [deserving-to-be-beaten] [is] the wicked [guilty-one], then the judge shall cause-him-to-lie-down and have-him-beaten before him according-to [the] sufficiency of his wickedness, by number.",
+      "literary": "and if the condemned offender warrants a flogging, the judge shall have him lie down and be struck right before him, receiving a counted number of blows suited to his wrongdoing.",
+      "dynamic": "If the guilty person deserves a flogging, the judge will make him lie down and be beaten in the judge’s presence with a set number of lashes that fits the crime.",
+      "exegetical_note": "Hebrew idiom בִּן הַכּוֹת (rare construct בִּן from בֵּן H1121 + Hiphil infinitive of נָכָה H5221, lit. ‘son of smiting’ = ‘deserving of a beating’; Swete LXX ἄξιος πληγῶν) requires personal judicial supervision (לְפָנָיו ‘in his presence’) and strict proportionality (כְּדֵי רִשְׁעָתוֹ בְּמִסְפָּר ‘in proportion to his offense, by counted number’) to prevent arbitrary brutality. SWETE LXX CLAUSE-BOUNDARY SHIFT: Swete LXX 25:2 ends after καθιεῖς αὐτὸν ἐναντίον αὐτῶν (‘you shall seat him before them’), omitting כְּדֵי רִשְׁעָתוֹ and shifting בְּמִסְפָּר (καὶ ἀριθμῷ ‘and by number’) onto the opening of 25:3! Extant in 4QDeutᵍ (4Q34, 25:1–5) and P.Ryl. 458 (LXX 25:1–3)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DEU-25-P1",
+      "is_poetry": false,
+      "analytical": "Forty [lashes] he may beat him; he shall not add [more], lest he add to beat him beyond these [with] a heavy blow, and your [sg.] brother be degraded [lightly-esteemed] before your [sg.] eyes.",
+      "literary": "Forty blows may be given him, and no more; should the beating continue with severe blows beyond that limit, your brother would be humiliated before your eyes.",
+      "dynamic": "He may be given up to forty lashes, but no more; if he were beaten with many more blows than that, your fellow Israelite would be publicly humiliated before your eyes.",
+      "exegetical_note": "Establishes the famous Torah ceiling of forty lashes (אַרְבָּעִים, contrasting with harsher ancient Near Eastern codes prescribing 50 to 100 blows, e.g., Hammurabi §202; Middle Assyrian Laws A §§18–19), grounded in safeguarding the innate covenant dignity of even a convicted lawbreaker: וְנִקְלָה אָחִיךָ לְעֵינֶיךָ (Niphal קָלָה H7034, ‘be dishonored / degraded / humiliated in your sight’). HALAKHIC & NEW TESTAMENT LANDMARK: To guarantee that a counting error could never transgress the statutory limit of forty, classical Jewish jurisprudence (m. Makkot 3:10; Josephus, Ant. 4.238) fixed the maximum at thirty-nine lashes—directly cited by the Apostle Paul in 2 Cor 11:24 (‘Five times I received at the hands of the Jews the forty lashes minus one’). SWETE LXX SHIFT: Swete LXX opens 25:3 with καὶ ἀριθμῷ (shifted from MT 25:2) τεσσεράκοντα μαστιγώσουσιν αὐτόν. Overrides automated OSHB glosses ‘forasmuch as’ on עַל (#8), ‘chief’ on רַבָּה (#11, ‘heavy / severe’), and ‘spring’ on לְעֵינֶיךָ (#14). Extant in 4QDeutᶠ (4Q33, 25:3), 4QDeutᵍ (4Q34, 25:1–5), and P.Ryl. 458 (LXX 25:1–3)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DEU-25-P2",
+      "is_poetry": false,
+      "analytical": "You [sg.] shall not muzzle an ox in its treading-out [threshing].",
+      "literary": "You shall not muzzle an ox while it treads out grain.",
+      "dynamic": "Never muzzle an ox while it threshes the grain.",
+      "exegetical_note": "WLC paragraph start containing a remarkably terse four-token humanitarian proverb-statute (לֹא־תַחְסֹם שׁוֹר בְּדִישׁוֹ; חָסַם H2629 ‘muzzle / stop up,’ occurring only here and Ezek 39:11 in the OT; Qal infinitive בְּדִישׁוֹ from דּוּשׁ H1758 ‘tread out / thresh’). Forbids the petty cruelty of denying a working draft animal a mouthful of the very grain it threshes on the threshing floor—paralleling the Sabbath rest for livestock (5:14) and bird-nest mercy (22:6–7). VERBATIM NEW TESTAMENT CITATIONS: Swete LXX Οὐ φιμώσεις βοῦν ἀλοῶντα is quoted verbatim by Paul in both 1 Cor 9:9 and 1 Tim 5:18 (using a classic Jewish a fortiori / qal wa-homer argument from animals to human laborers) to establish that gospel workers deserve fair material support from the communities they serve. Extant in 4QDeutᵍ (4Q34, 25:1–5)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DEU-25-P3",
+      "is_poetry": false,
+      "analytical": "When brothers dwell together and one of them dies and a son there is not to him, [the] wife of the dead-man shall not become [wife] outside to a stranger [outsider] man; her husband’s-brother shall go-in upon her and take her for himself for a wife and perform-the-duty-of-a-brother-in-law to her.",
+      "literary": "When brothers share one dwelling and one of them dies leaving no son, the deceased man’s widow shall not marry an outsider beyond the family; rather, her brother-in-law shall go in to her, take her as his own wife, and carry out a brother-in-law’s duty toward her.",
+      "dynamic": "When brothers live together on the same estate and one of them dies without leaving a son, his widow must not marry someone outside the family. Her husband’s brother must go to her, marry her, and fulfill the duty of a brother-in-law to her.",
+      "exegetical_note": "WLC paragraph start codifying Israel’s ancient levirate marriage custom (vv. 5–10; from Latin levir = Hebrew יָבָם H2993 ‘husband’s brother,’ with cognate Piel verb וְיִבְּמָהּ H2992 ‘perform the brother-in-law’s duty to her’; narrative precedents in Gen 38:8 and Ruth 4:1–12). The opening condition כִּי־יֵשְׁבוּ אַחִים יַחְדָּו (‘when brothers dwell together’) refers to brothers sharing an undivided ancestral patrimony, protecting both the deceased brother’s lineage/landholding and the childless widow’s economic security (note the exception to the ban in Lev 18:16 on marrying a brother’s wife). SWETE LXX & GOSPEL CITATIONS: Whereas MT specifies וּבֵן אֵין־לוֹ (‘and he has no son’), Swete LXX renders σπέρμα δὲ μὴ ἦν αὐτῷ (‘and he has no offspring/child,’ harmonizing with Num 27:8 where a daughter preserves inheritance)—precisely the form cited by the Sadducees in Matt 22:24 (‘without having children’), Mark 12:19, and Luke 20:28! Overrides automated OSHB gloss ‘forasmuch as’ on עָלֶיהָ (#20). Extant in BOTH 4QDeutᶠ (4Q33, 25:5–9) and 4QDeutᵍ (4Q34, ending its first ch. 25 section at 25:5)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DEU-25-P3",
+      "is_poetry": false,
+      "analytical": "And it shall be, the firstborn whom she bears shall arise [succeed] upon [the] name of his dead brother, so that his name shall not be blotted-out from Israel.",
+      "literary": "The firstborn son she bears shall assume the name of the brother who died, so that his name shall not be blotted out from Israel.",
+      "dynamic": "Her firstborn son will inherit the deceased brother’s name, ensuring that his name is never wiped out from Israel.",
+      "exegetical_note": "Defines the genealogical and legal purpose of levirate union: the firstborn child (locked בְּכוֹר H1060; Swete LXX uses gender-neutral τὸ παιδίον ‘the child’) legally stands upon the deceased brother’s name and ancestral inheritance (יָקוּם עַל־שֵׁם אָחִיו הַמֵּת, cf. Ruth 4:5, 10) so his memory is preserved in Israel. CRITICAL GLOSS OVERRIDES: (1) Niphal yiqtol יִמָּחֶה (#11, מָחָה I H4229a, ‘be wiped out / blotted out,’ Swete LXX οὐκ ἐξαλειφθήσεται) strictly overrides the erroneous automated OSHB homograph gloss ‘full of marrow’ (H4229b); (2) Qal yiqtol יָקוּם (#5, קוּם H6965, ‘arise / succeed’) overrides ‘Leb Qamay’; also overrides ‘forasmuch as’ on עַל (#6) and ‘Ēl persisteth’ on מִיִּשְׂרָאֵל (#13). Extant in 4QDeutᶠ (4Q33, 25:5–9)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DEU-25-P3",
+      "is_poetry": false,
+      "analytical": "And if the man does not delight [wish] to take his sister-in-law, then his sister-in-law shall go-up to the gate to the elders and say, “My husband’s-brother has refused to raise-up for his brother a name in Israel; he is not willing to perform-the-brother-in-law’s-duty to me.”",
+      "literary": "Yet if the man does not desire to marry his brother’s widow, she shall go up to the gate before the elders and say, “My brother-in-law has refused to keep alive his brother’s name in Israel; he is unwilling to perform a brother-in-law’s duty toward me.”",
+      "dynamic": "However, if the man does not want to marry his brother’s widow, she must go to the town gate to the elders and declare, “My husband’s brother refuses to keep his brother’s name alive in Israel; he will not honor his obligation as my brother-in-law.”",
+      "exegetical_note": "Provides a formal legal opt-out before the town council at the city gate (הַשַּׁעְרָה אֶל־הַזְּקֵנִים; Swete LXX ἐπὶ τὴν πύλην ἐπὶ τὴν γερουσίαν), empowering the widow herself to initiate public proceedings and obtain release to remarry freely. Note plene Piel qatal מֵאֵין (מָאֵן H3985, ‘has refused’) paired with לֹא אָבָה יַבְּמִי (‘he has not consented to perform the levirate duty to me,’ Piel infinitive construct + 1cs suffix from יָבַם H2992; Swete LXX omits יַבְּמִי and repeats ὁ ἀδελφὸς τοῦ ἀνδρός μου). Overrides automated OSHB glosses ‘Leb Qamay’ on לְהָקִים (#16, Hiphil קוּם H6965 ‘raise up / perpetuate’) and ‘Ēl persisteth’ on בְּיִשְׂרָאֵל (#19). Extant in 4QDeutᶠ (4Q33, 25:5–9)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DEU-25-P3",
+      "is_poetry": false,
+      "analytical": "Then [the] elders of his city shall call to him and speak to him; and [if] he stands and says, “I do not delight [wish] to take her,”",
+      "literary": "The elders of his town shall call him forward and counsel him; if he stands firm and answers, “I do not desire to marry her,”",
+      "dynamic": "Then his town’s elders will call him in and reason with him. If he holds his ground and says, “I do not want to marry her,”",
+      "exegetical_note": "The elders counsel the reluctant brother-in-law privately before formalizing his refusal. Qal weqatal וְעָמַד (‘and he stands [firm] / persists’; Swete LXX στὰς) followed by stative Qal qatal לֹא חָפַצְתִּי (‘I do not desire/wish to take her,’ חָפֵץ H2654) confirms deliberate, uncoerced refusal on public record, seamlessly preparing for the apodosis ceremony in v. 9. Extant in 4QDeutᶠ (4Q33, 25:5–9)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DEU-25-P3",
+      "is_poetry": false,
+      "analytical": "then his sister-in-law shall draw-near to him before [the] eyes of the elders, and pull-off his sandal from upon his foot, and spit in his face, and respond [declare] and say, “Thus shall it be done to the man who does not build [the] house of his brother.”",
+      "literary": "then his brother’s widow shall step before him as the elders watch, draw the sandal off his foot, spit into his face, and proclaim, “Thus shall it be done to the man who fails to build up his brother’s household.”",
+      "dynamic": "his brother’s widow will step up to him in front of the elders, pull off his sandal, spit in his face, and declare, “This is what happens to the man who refuses to build up his brother’s family line.”",
+      "exegetical_note": "Enacts the public sandal-removal ceremony (later termed ḥaliṣah from Qal חָלַץ H2502 ‘pull/draw off,’ Swete LXX ὑπολύσει τὸ ὑπόδημα αὐτοῦ τὸ ἓν ‘pull off his one sandal’): in ancient Near Eastern legal symbolism (paralleling Nuzi adoption/transfer tablets and Ruth 4:7–8), surrendering one’s sandal signifies forfeiting legal claim over the brother’s land and household. Unlike the respectful transfer in Ruth 4:7–8, here refusal incurs stark social stigma—spitting in his face (וְיָרְקָה בְּפָנָיו; cf. Num 12:14; rabbinic halakhah in b. Yevamot 106b later interpreted בְּפָנָיו as ‘before his face’ onto the ground) and a formal declaration using locked בָּנָה (H1129, ‘build up his brother’s house’; note Swete LXX appends ἐν Ἰσραήλ at the close). CRITICAL GLOSS OVERRIDES: Qal weqatal וְעָנְתָה (#12, עָנָה I H6030a, solemn liturgical ‘respond / declare,’ Swete LXX ἀποκριθεῖσα) strictly overrides the erroneous automated OSHB gloss ‘dwell’ (H6030d); also overrides ‘spring’ on לְעֵינֵי (#4), ‘forasmuch as’ on מֵעַל (#8), and ‘between’ on בֵּית (#21). Extant in 4QDeutᶠ (4Q33, ending this ch. 25 section at 25:9)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DEU-25-P3",
+      "is_poetry": false,
+      "analytical": "And his name shall be called in Israel, “[The] house of [the] unshod-one of the sandal.”",
+      "literary": "From that day his name in Israel shall be, “The House of the Man Stripped of His Sandal.”",
+      "dynamic": "From then on his line will be called “The House of the Unsandaled Man” in Israel.",
+      "exegetical_note": "Seals the levirate refusal with a lasting communal nickname—an ironic poetic justice, since the man who refused to preserve his dead brother’s ‘name’ (vv. 6–7) now sees his own ‘name’ (שְׁמוֹ) stigmatized in Israel as בֵּית חֲלוּץ הַנָּעַל (Qal passive participle construct חֲלוּץ from חָלַץ H2502 + הַנָּעַל H5275, ‘house of the one unshod of the sandal’; Swete LXX Οἶκος τοῦ ὑπολυθέντος τὸ ὑπόδημα). Overrides automated OSHB glosses ‘Ēl persisteth’ on בְּיִשְׂרָאֵל (#3) and ‘between’ on בֵּית (#4). All biblical Qumran scrolls are lacunose at 25:10–13."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DEU-25-P4",
+      "is_poetry": false,
+      "analytical": "When men fight [brawl] together, a man and his brother, and [the] wife of the one draws-near to deliver her husband from [the] hand of the one striking him, and she stretches-out her hand and seizes his private-parts,",
+      "literary": "When two men are brawling, one with his brother, and the wife of one steps forward to rescue her husband from the grasp of his attacker, reaching out her hand to seize the man’s private parts,",
+      "dynamic": "If two men are fighting and the wife of one steps in to rescue her husband from his attacker by reaching out and grabbing the other man’s genitals,",
+      "exegetical_note": "WLC paragraph start addressing a specific assault endangering a man’s reproductive capacity—directly echoing the immediately preceding concern for preserving a brother’s offspring and lineage (vv. 5–10) and paralleling Middle Assyrian Laws A §8 (which penalized crushing a man’s testicle with severing a finger). CRITICAL GLOSS OVERRIDE & OT HAPAX: (1) Niphal yiqtol יִנָּצוּ (#2, נָצָה I H5327a, ‘struggle / fight / brawl,’ cf. Exod 2:13; 21:22; Swete LXX μάχωνται) strictly overrides the erroneous automated OSHB homograph gloss ‘fall in ruins; ruined heaps’ (H5327b); (2) Plural בִּמְבֻשָׁיו (#18, מָבֻשׁ H4016, OT hapax legomenon derived from בּוֹשׁ ‘shame,’ denoting ‘his private parts / genitals’; Swete LXX τῶν διδύμων αὐτοῦ ‘his testicles’). All biblical Qumran scrolls are lacunose at 25:10–13."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DEU-25-P4",
+      "is_poetry": false,
+      "analytical": "then you [sg.] shall cut-off her palm [hand]; your [sg.] eye shall not pity.",
+      "literary": "then you shall sever her hand; your eye shall feel no pity.",
+      "dynamic": "you must cut off her hand and show her no pity.",
+      "exegetical_note": "Imposes the sole explicit bodily-mutilation sentence in the Pentateuch outside the general lex talionis formula (19:21; Exod 21:24)—Qal weqatal וְקַצֹּתָה אֶת־כַּפָּהּ (קָצַץ H7112 ‘cut off’ + כַּף H3709 ‘palm / hand’; Swete LXX ἀποκόψεις τὴν χεῖρα, also appending ἐπ᾽ αὐτῇ ‘upon her’ at the end of the verse). Notably, classical rabbinic jurisprudence (b. Bava Qamma 28a; Sifre Deut. §293) harmonized this clause with Exod 21:24 and interpreted ‘cutting off her hand’ not literally, but as requiring full monetary damages (indemnity for injury and humiliation). Overrides automated OSHB gloss ‘spring’ on עֵינֶךָ (#6). All biblical Qumran scrolls are lacunose at 25:10–13."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DEU-25-P5",
+      "is_poetry": false,
+      "analytical": "There shall not be to you [sg.] in your [sg.] pouch a stone [weight] and a stone [weight], a large-one and a small-one.",
+      "literary": "You shall not carry two unequal stone weights in your pouch—one large and one small.",
+      "dynamic": "Do not keep two different stone weights in your pouch—a heavy one and a light one.",
+      "exegetical_note": "WLC paragraph start introducing commercial integrity laws (vv. 13–16, paralleling Lev 19:35–36; Prov 11:1; 20:10, 23; Amos 8:5; Mic 6:11). Idiomatic repetition אֶבֶן וָאָבֶן (lit. ‘a stone and a stone’; Swete LXX στάθμιον καὶ στάθμιον) refers to carrying standardized balance-scale weight stones in a merchant’s pouch (כִּיס H3599) and cheating customers by using a heavy stone when buying silver or produce and a light stone when selling. All biblical Qumran scrolls are lacunose at 25:10–13."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DEU-25-P5",
+      "is_poetry": false,
+      "analytical": "There shall not be to you [sg.] in your [sg.] house an ephah and an ephah, a large-one and a small-one.",
+      "literary": "Nor shall you keep two unequal ephah measures in your house—one large and one small.",
+      "dynamic": "Do not keep two different dry measures in your house—a large one and a small one.",
+      "exegetical_note": "WLC paragraph start pairing dry-volume vessels with the balance weights of v. 13: אֵיפָה וְאֵיפָה (‘an ephah and an ephah,’ אֵיפָה H374, standard Hebrew dry-capacity measure of roughly 22 liters; Swete LXX μέτρον καὶ μέτρον ‘a measure and a measure’). Overrides automated OSHB gloss ‘between’ on בְּבֵיתְךָ (#4, H1004a ‘in your house’). Extant in 4QDeutᵍ (4Q34, DJD XIV, resuming strictly at 25:14–19!)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DEU-25-P5",
+      "is_poetry": false,
+      "analytical": "A full and just stone [weight] there shall be to you [sg.], a full and just ephah there shall be to you [sg.], so that your [sg.] days may be prolonged upon the ground which YHWH your [sg.] God [is] giving to you [sg.].",
+      "literary": "You shall maintain a full and just stone weight, and a full and just ephah measure, so that your days may be prolonged upon the ground that Yahweh your God is giving you.",
+      "dynamic": "You must maintain accurate and honest weights and accurate and honest measures, so that you may live long in the land that Yahweh your God is giving you.",
+      "exegetical_note": "Commands positive commercial honesty—אֶבֶן שְׁלֵמָה וָצֶדֶק (‘a complete/whole and righteous/just weight,’ שָׁלֵם H8003 + צֶדֶק H6664) and matching אֵיפָה—linking everyday marketplace ethics to the Decalogue’s covenant longevity promise (5:16, לְמַעַן יַאֲרִיכוּ יָמֶיךָ עַל הָאֲדָמָה, locked אֲדָמָה H127). TRIPLE MORPHOLOGICAL MIS-TAG OVERRIDE: Tokens #5 (לָּךְ), #10 (לָּךְ), and #20 (לָךְ) are ALL tagged HR/Sp2fs in OSHB, whereas ALL THREE are standard masculine singular (2ms) pausal forms (‘to/for you [sg.]’). Note also masculine impersonal verb יִהְיֶה with feminine subjects אֶבֶן and אֵיפָה. CRITICAL SWETE LXX MINUS: Swete LXX (Codex B) omits the entire second clause (אֵיפָה שְׁלֵמָה וָצֶדֶק יִהְיֶה־לָּךְ) by homoioteleuton (יִהְיֶה־לָּךְ ... יִהְיֶה־לָּךְ), while appending ἐν κλήρῳ (‘as an inheritance’) at the close of v. 15! Overrides automated OSHB gloss ‘forasmuch as’ on עַל (#14). Contains 1× H3068 (יְהוָה, #17) and 1× H430 (אֱלֹהֶיךָ ‘your God,’ #18). Extant in 4QDeutᵍ (4Q34, 25:14–19)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DEU-25-P5",
+      "is_poetry": false,
+      "analytical": "For an abomination [detestable-thing] of YHWH your [sg.] God [is] everyone doing these-things, everyone doing injustice [dishonesty].",
+      "literary": "For every person who practices such deceit—everyone who commits injustice—is an abomination to Yahweh your God.",
+      "dynamic": "For anyone who acts dishonestly and cheats like this is detestable to Yahweh your God.",
+      "exegetical_note": "Seals the weights-and-measures law by classifying commercial fraud (כֹּל עֹשֵׂה עָוֶל, עָוֶל H5766 ‘injustice / dishonesty’) as תּוֹעֲבַת יְהוָה (locked תּוֹעֵבָה H8441, ‘abomination / detestable thing’—the exact theological condemnation reserved in Deuteronomy for idolatry, child sacrifice, and occultism, 12:31; 18:12; 22:5!). CRITICAL SWETE LXX OMISSION: In the ingested Swete LXX (Codex B) dataset, ALL of Deuteronomy 25:16 is omitted (left unpopulated with empty Greek text), immediately following Codex B’s homoioteleuton minus in 25:15b, while 25:17–19 resume exact 1:1 alignment with MT! Contains 1× H3068 (יְהוָה, #3) and 1× H430 (אֱלֹהֶיךָ ‘your God,’ #4). Extant in 4QDeutᵍ (4Q34, 25:14–19)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DEU-25-P6",
+      "is_poetry": false,
+      "analytical": "Remember that which Amalek did to you [sg.] on the way, at your [pl.] coming-out from Egypt,",
+      "literary": "Remember what Amalek did to you along the way when you journeyed out of Egypt—",
+      "dynamic": "Remember what the Amalekites did to you along the road when you left Egypt—",
+      "exegetical_note": "WLC paragraph start closing the legal stipulations of chs. 12–25 with a solemn historical charge concerning Amalek (vv. 17–19, recalling the unprovoked desert attack at Rephidim in Exod 17:8–16; read liturgically on Shabbat Zakhor immediately preceding Purim!). Imperatival Qal infinitive absolute זָכוֹר (זָכַר H2142, ‘Remember!’) forms an exact verbatim opening parallel to 24:9 (Miriam), framing the intervening social-justice legislation. SWETE LXX RE-ALIGNMENT: Swete LXX resumes exact 1:1 alignment with MT at 25:17 (Μνήσθητι ὅσα ἐποίησέν σοι Ἀμαλὴκ ἐν τῇ ὁδῷ ἐκπορευομένου σου ἐκ γῆς Αἰγύπτου, harmonizing MT’s plural בְּצֵאתְכֶם to singular ἐκπορευομένου σου and adding γῆς ‘land of’). Extant in 4QDeutᵍ (4Q34, 25:14–19)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DEU-25-P6",
+      "is_poetry": false,
+      "analytical": "how he met you [sg.] on the way and attacked-the-rear of you [sg.], all the feeble-ones [stragglers] behind you [sg.], when you [sg.] [were] faint and weary, and he did not fear God.",
+      "literary": "how he encountered you along the way and struck at your rear, all the feeble stragglers trailing behind you, while you were spent and weary; he stood in no fear of God.",
+      "dynamic": "how they came against you on the road when you were exhausted and weary, cutting down all the stragglers lagging at the rear—and they had no fear of God.",
+      "exegetical_note": "Details the predatory atrocity that made Amalek the archetype of ruthless hostility against the vulnerable: rare denominative Piel וַיְזַנֵּב (זָנַב H2179, from זָנָב ‘tail,’ occurring ONLY here and Josh 10:19, literally ‘smote your tail / cut off the stragglers’; Swete LXX ἔκοψέν σου τὴν οὐραγίαν ‘cut off your rearguard’) paired with rare Niphal participle הַנֶּחֱשָׁלִים (חָשַׁל H2826, ONLY here in Niphal, ‘the lagging / exhausted / feeble ones’ trailing behind; Swete LXX τοὺς κοπιῶντας). Note Qal קָרְךָ (קָרָה H7136, ‘met / encountered you’; Swete LXX ἀντέστη σοι ‘opposed you’). MORAL CLIMAX (וְלֹא יָרֵא אֱלֹהִים): Even outside Sinai, preying upon exhausted stragglers violates universal moral conscience—‘fear of God’ (אֱלֹהִים H430 ‘God,’ 1× here without יְהוָה, echoing Gen 20:11 and Exod 1:17!). Extant in 4QDeutᵍ (4Q34, 25:14–19)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DEU-25-P6",
+      "is_poetry": false,
+      "analytical": "Therefore it shall be, when YHWH your [sg.] God gives-rest to you [sg.] from all your [sg.] enemies from round-about in the land which YHWH your [sg.] God [is] giving to you [sg.] [as an] inheritance to possess it, you [sg.] shall blot-out [the] remembrance of Amalek from under the heavens; you [sg.] shall not forget.",
+      "literary": "Therefore, once Yahweh your God grants you rest from every surrounding enemy in the land that Yahweh your God is giving you to possess as an inheritance, you shall blot out the remembrance of Amalek from beneath the heavens. Do not forget.",
+      "dynamic": "So when Yahweh your God gives you rest from all the enemies surrounding you in the land that Yahweh your God is giving you to possess as an inheritance, you must wipe out the very memory of Amalek from under heaven. Never forget this.",
+      "exegetical_note": "Transfers Yahweh’s own Rephidim oath (Exod 17:14, כִּי־מָחֹה אֶמְחֶה אֶת־זֵכֶר עֲמָלֵק מִתַּחַת הַשָּׁמָיִם) into Israel’s future royal responsibility once settled securely in Canaan (בְּהָנִיחַ, Hiphil נוּחַ H5117 ‘give rest,’ echoing 12:10; later commissioned to King Saul in 1 Sam 15:2–3 and echoed in Esther against Haman the Agagite). CRITICAL GLOSS OVERRIDE: Qal yiqtol תִּמְחֶה (#17, מָחָה I H4229a, ‘blot out / wipe out,’ Swete LXX ἐξαλείψεις τὸ ὄνομα Ἀμαλὴκ) strictly overrides the erroneous automated OSHB homograph gloss ‘full of marrow’ (H4229b)! Forms a striking lexical inclusio with v. 17: opening ‘Remember!’ (זָכוֹר) balanced by closing ‘you shall not forget!’ (לֹא תִּשְׁכָּח, Swete LXX οὐ μὴ ἐπιλάθῃ). Contains 2× H3068 (יְהוָה, #3 and #11), 2× H430 (אֱלֹהֶיךָ ‘your God,’ #4 and #12), and locked אֶרֶץ (H776), נַחֲלָה (H5159), and שָׁמַיִם (H8064). Extant in BOTH 4QDeutᵍ (4Q34, 25:14–19) and 4QDeutᵏ² (4Q38a, DJD XIV, resuming strictly at 25:19 and continuing through 26:5!)."
+    }
+  ]
+}

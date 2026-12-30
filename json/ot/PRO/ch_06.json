@@ -1,0 +1,362 @@
+{
+  "book_code": "PRO",
+  "book_name": "Proverbs",
+  "chapter": 6,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PRO-06-P1",
+      "title": "Warning Against Rash Surety",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "PRO-06-P2",
+      "title": "The Lesson of the Ant and the Ruin of Sloth",
+      "start_verse": 6,
+      "end_verse": 11
+    },
+    {
+      "id": "PRO-06-P3",
+      "title": "The Portrait and Sudden Ruin of a Worthless Person",
+      "start_verse": 12,
+      "end_verse": 15
+    },
+    {
+      "id": "PRO-06-P4",
+      "title": "Seven Things That Yahweh Hates",
+      "start_verse": 16,
+      "end_verse": 19
+    },
+    {
+      "id": "PRO-06-P5",
+      "title": "Parental Instruction as a Lamp Against the Adulteress",
+      "start_verse": 20,
+      "end_verse": 26
+    },
+    {
+      "id": "PRO-06-P6",
+      "title": "The Unforgiving Fire and Fury of Adultery",
+      "start_verse": 27,
+      "end_verse": 35
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PRO-06-P1",
+      "is_poetry": true,
+      "analytical": "My son, if you have become-surety for your neighbor,\n[if] you have struck for a stranger your palms,",
+      "literary": "My son, if you have stood surety for your neighbor,\nif you have clapped your palms in pledge for an outsider,",
+      "dynamic": "My son, if you have guaranteed a loan for your neighbor\nor shaken hands on a pledge for a stranger,",
+      "exegetical_note": "Masoretic paragraph start (1st of 6 in ch. 6: vv. 1, 6, 12, 16, 20, 27). Chapter 6 overview: 35 poetic verses comprising four crisp practical warnings—rash surety (vv. 1–5), laziness (vv. 6–11), deceitful troublemaking (vv. 12–15), and a graded numerical list of seven abominations (vv. 16–19)—followed by a full-length paternal lecture against adultery (vv. 20–35). Contains 1 occurrence of יְהוָה (v. 16), 2 Masoretic Ketiv/Qere pairs (vv. 14, 16), and famous Swete LXX additions at v. 8 (the bee) and v. 11. No Dead Sea Scrolls fragments survive for ch. 6. Qal עָרַבְתָּ (עָרַב H6148, ‘stand pledge/surety for’) pairs with the ancient commercial gesture תָּקַעְתָּ ... כַּפֶּיךָ (‘clapped/struck your palms,’ H8628 + H3709; cf. 11:15; 17:18; 22:26). Preposition לְ before רֵעֶךָ (‘your neighbor,’ H7453) and זָר (‘stranger/outsider,’ H2114) may designate either two kinds of borrowers co-signed for (‘for your neighbor / for a stranger’) or the borrower in colon 1 and the outside creditor in colon 2 (‘to a stranger,’ echoed by Swete LXX ἐχθρῷ, ‘to an enemy’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PRO-06-P1",
+      "is_poetry": true,
+      "analytical": "[if] you have been snared by [the] utterances of your mouth,\n[if] you have been captured by [the] utterances of your mouth,",
+      "literary": "if you are trapped by the utterances of your mouth,\ncaptured tight by the utterances of your mouth,",
+      "dynamic": "if you have trapped yourself with the promises you spoke\nand been caught by your own words,",
+      "exegetical_note": "Two parallel Niphal qatal hunting verbs—נוֹקַשְׁתָּ (יָקֹשׁ H3369, ‘be snared/entrapped’) and נִלְכַּדְתָּ (לָכַד H3920, ‘be captured’)—repeat the identical phrase בְּאִמְרֵי־פִיךָ (‘by the utterances of your mouth,’ H561 + H6310) at the close of both cola for emphatic force: a rash verbal guarantee binds a person as tightly as a fowler’s snare."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PRO-06-P1",
+      "is_poetry": true,
+      "analytical": "do this now, my son, and deliver-yourself,\nfor you have come into [the] palm of your neighbor:\ngo, humble-yourself [trample-yourself] and importune your neighbor.",
+      "literary": "then act at once, my son, and rescue yourself,\nfor you have slipped into your neighbor’s grasp:\ngo, bow low, and urge your neighbor persistently.",
+      "dynamic": "then act at once, my son, to get yourself out of it,\nsince you have put yourself at your neighbor’s mercy:\ngo, swallow your pride, and plead relentlessly with your neighbor.",
+      "exegetical_note": "A brisk three-line tricolon (MT marks paseq after אֵפוֹא, revia mugrash on וְהִנָּצֵל, and atnach on רֵעֶךָ) piling up five urgent imperatives: עֲשֵׂה (‘do,’ H6213) with emphatic particle אֵפוֹא (‘then, at once,’ H645), Niphal הִנָּצֵל (‘deliver/free yourself,’ נָצַל H5337), לֵךְ (‘go,’ H3212), rare Hithpael הִתְרַפֵּס (רָפַס H7511, literally ‘let yourself be trampled,’ i.e., humble yourself completely without false dignity), and Qal וּרְהַב (רָהַב H7292, ‘press urgently, besiege, importune’). Note that closing רֵעֶיךָ displays a plural suffix form used idiomatically for the singular ‘your neighbor’ (matching singular רֵעֶךָ in colon 2 and Swete LXX singular τὸν φίλον σου)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PRO-06-P1",
+      "is_poetry": true,
+      "analytical": "Do not give sleep to your eyes,\nor slumber to your eyelids;",
+      "literary": "Allow your eyes no sleep,\nyour eyelids not a moment’s slumber;",
+      "dynamic": "Do not allow sleep to close your eyes,\nor let your eyelids droop with slumber;",
+      "exegetical_note": "Heightens the urgency of escaping financial entanglement through a classic poetic parallel (recurring verbatim in Ps 132:4): שֵׁנָה (‘sleep,’ H8142) for עֵינֶיךָ (‘your eyes,’ H5869) and תְּנוּמָה (‘slumber, drowsiness,’ H8572) for עַפְעַפֶּיךָ (‘your eyelids,’ H6079; contrast the sluggard’s craving for both words in v. 10)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PRO-06-P1",
+      "is_poetry": true,
+      "analytical": "deliver-yourself like a gazelle from [a hunter’s] hand,\nand like a bird from [the] hand of a fowler.",
+      "literary": "tear yourself free like a gazelle from the hunter’s grasp,\nlike a bird from the trapper’s grip.",
+      "dynamic": "break free like a gazelle escaping a hunter’s grasp,\nlike a bird slipping out of a trapper’s hand.",
+      "exegetical_note": "Closes the surety warning (followed by a Masoretic petuchah) with twin images of swift, decisive escape: צְבִי (‘gazelle,’ H6643) bolting מִיָּד (‘from a hand,’ where poetic ellipsis anticipates the parallel noun יָקוּשׁ ‘fowler/hunter,’ H3353, in colon 2; Swete LXX renders ἐκ βρόχων ‘from snares’) and צִפּוֹר (‘bird,’ H6833) flying free from the fowler’s grip."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PRO-06-P2",
+      "is_poetry": true,
+      "analytical": "Go to [the] ant, O sluggard;\nsee her ways and be-wise,",
+      "literary": "Go watch the ant, you sluggard;\nstudy her ways and grow wise.",
+      "dynamic": "Go take a look at the ant, you lazy person;\nwatch how she works and learn wisdom.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 6 in ch. 6), opening the celebrated portrait of the ant and the sluggard (vv. 6–11). First appearance in Proverbs of עָצֵל (‘sluggard, lazy person,’ H6102; Swete LXX ὀκνηρέ, occurring 14 times in Proverbs). Feminine noun נְמָלָה (‘ant,’ H5244, recurring only at 30:25 among the four small wise creatures) becomes a silent mentor from creation: imperative רְאֵה (‘look closely at, consider,’ H7200) followed by we-imperative וַחֲכָם (‘and become wise,’ חָכַם H2449)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PRO-06-P2",
+      "is_poetry": true,
+      "analytical": "which has no commander,\noverseer, or ruler,",
+      "literary": "Though she has neither captain,\ntaskmaster, nor ruler,",
+      "dynamic": "Though she has no chief over her,\nno overseer or ruler giving orders,",
+      "exegetical_note": "A triad of civic and labor officials highlights the ant’s self-motivated diligence: קָצִין (‘chief, commander,’ H7101), שֹׁטֵר (‘officer, taskmaster/overseer,’ H7860; cf. Exod 5:6), and מֹשֵׁל (‘ruler, governor,’ H4910). True wisdom works faithfully without external compulsion."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PRO-06-P2",
+      "is_poetry": true,
+      "analytical": "she prepares in the summer her bread,\nshe has gathered in the harvest her food.",
+      "literary": "she makes ready her bread in summer\nand gathers in her fare at harvest.",
+      "dynamic": "she stores up her provisions in summer\nand gathers her food at harvest time.",
+      "exegetical_note": "Alternating verbal forms—Hiphil yiqtol תָּכִין (כּוּן H3559, ‘prepares’) and gnomic Qal qatal אָגְרָה (אָגַר H103, ‘gathers in,’ a rare agricultural verb appearing elsewhere only at Prov 10:5 and Deut 28:39)—depict steady seasonal foresight across קַיִץ (‘summer,’ H7019) and קָצִיר (‘grain harvest,’ H7105). Immediately following this couplet, Swete LXX preserves its famous three-part Greek expansion praising the bee (numbered 6:8[1–3] in Swete): [1] ἢ πορεύθητι πρὸς τὴν μέλισσαν καὶ μάθε ὡς ἐργάτις ἐστιν, τήν τε ἐργασίαν ὡς σεμνὴν ποιεῖται· [2] ἧς τοὺς πόνους βασιλεῖς καὶ ἰδιῶται πρὸς ὑγείαν προσφέρονται, ποθεινὴ δέ ἐστιν πᾶσιν καὶ ἐπίδοξος· [3] καίπερ οὖσα τῇ ῥώμῃ ἀσθενής, τὴν σοφίαν τιμήσασα προήχθη (‘Or go to the bee and learn how diligent a worker she is, and how honorable a task she performs; whose labors kings and commoners use for health, and she is desired by all and renowned; though weak in bodily strength, by honoring wisdom she has been exalted’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PRO-06-P2",
+      "is_poetry": true,
+      "analytical": "Until when, O sluggard, will you lie-down?\nWhen will you arise from your sleep?",
+      "literary": "How long will you lie sprawled, you sluggard?\nWhen will you stir yourself from sleep?",
+      "dynamic": "How long are you going to lie in bed, you sluggard?\nWhen will you finally get up from your sleep?",
+      "exegetical_note": "Turns sharply from the industrious ant back to the sprawled עָצֵל (‘sluggard,’ H6102, accented with a Masoretic paseq) with stinging rhetorical questions: עַד־מָתַי (‘How long?’, H5704 + H4970) and מָתַי (‘When?’). Lying down (תִּשְׁכָּב, שָׁכַב H7901) contrasts sharply with rising (תָּקוּם, קוּם H6965) from שֵׁנָה (‘sleep,’ H8142)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PRO-06-P2",
+      "is_poetry": true,
+      "analytical": "A little sleep, a little slumber,\na little folding of [the] hands to lie-down—",
+      "literary": "A brief spell of sleep, a brief nap of slumber,\na brief clasping of the hands to lie down—",
+      "dynamic": "Just a little more sleep, a little more slumber,\njust a little folding of the hands to rest—",
+      "exegetical_note": "Mimics the sluggard’s drowsy self-talk (repeated almost verbatim at 24:33) through a rhythmic threefold repetition of מְעַט (‘a little,’ H4592, with paseq on the third), plural שֵׁנוֹת (‘spells of sleep,’ H8142), plural תְּנוּמוֹת (‘spells of slumber,’ H8572), and noun חִבֻּק (‘folding/clasping [of hands],’ H2264, from חָבַק ‘clasp’; occurring 2× in the OT, here and in the parallel refrain at 24:33). Laziness rarely announces itself as total refusal; it erodes life through endless ‘just a little more’ delays."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PRO-06-P2",
+      "is_poetry": true,
+      "analytical": "and like a roving-bandit will come your poverty,\nand your want like a man of a shield [armed-warrior].",
+      "literary": "and poverty will descend like a roving bandit,\nand hardship like a warrior with a shield.",
+      "dynamic": "and poverty will ambush you like a highway robber,\nand scarcity will strike you like an armed bandit.",
+      "exegetical_note": "Closes the sluggard pericope (followed by a Masoretic petuchah; echoed verbatim at 24:34) with sudden predatory similes: Piel participle מְהַלֵּךְ (‘one who strides/prowls about, vagabond, highwayman,’ הָלַךְ H1980; Swete LXX κακὸς ὁδοιπόρος, ‘an evil wayfarer’) depicts רֵאשֶׁךָ (‘your poverty,’ רֵישׁ H7389), while אִישׁ מָגֵן (‘a man of a shield, an armed warrior,’ H376 + H4043; LXX ἀγαθὸς δρομεύς, ‘a swift runner’) pictures irresistible מַחְסֹרְךָ (‘your want/scarcity,’ H4270). After this verse, Swete LXX appends a balancing encouragement (6:11[1]): ἐὰν δὲ ἄοκνος ᾖς, ἥξει ὥσπερ πηγὴ ὁ ἀμητός σου, ἡ δὲ ἔνδεια ὥσπερ κακὸς δρομεὺς ἀπαυτομολήσει (‘but if you are diligent, your harvest will come like a spring, and want will desert like a poor runner’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PRO-06-P3",
+      "is_poetry": true,
+      "analytical": "A person of worthlessness, a man of iniquity,\n[is] walking [with] crookedness of mouth,",
+      "literary": "A base scoundrel, a man of iniquity,\ngoes around with a crooked mouth,",
+      "dynamic": "A worthless schemer, a troublemaker,\ngoes around spreading crooked talk,",
+      "exegetical_note": "Masoretic paragraph start (3rd of 6 in ch. 6), sketching an anatomical portrait of a malicious instigator (vv. 12–15) from mouth to eyes, feet, fingers, and heart. אָדָם בְּלִיַּעַל (‘person of worthlessness/Belial,’ H120 + H1100, denoting moral baseness and social destructiveness; cf. 16:27; 19:28; Deut 13:14 [Eng. 13:13]) parallels אִישׁ אָוֶן (‘man of iniquity/trouble,’ H376 + H205). His signature trait is walking about (הוֹלֵךְ) with עִקְּשׁוּת פֶּה (‘crookedness/perversity of mouth,’ H6143 + H6310, echoing 4:24)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PRO-06-P3",
+      "is_poetry": true,
+      "analytical": "winking with his eyes,\nshuffling [signaling] with his feet,\npointing with his fingers;",
+      "literary": "pinching his eyes in a wink,\nshuffling signals with his feet,\ngesturing with his fingers;",
+      "dynamic": "winking slyly with his eyes,\nshuffling signals with his feet,\nand gesturing secretly with his fingers;",
+      "exegetical_note": "A tight three-line participial tricolon depicting clandestine body language used to mock or conspire: Qal participle קֹרֵץ (קָרַץ H7169, ‘pinching/winking the eyes,’ cf. 10:10; Ps 35:19), Qal participle מֹלֵל (מָלַל I H4448, ‘speaking/signaling’ or ‘shuffling/scraping’ with the feet; Swete LXX σημαίνει δὲ ποδί), and Hiphil participle מֹרֶה (יָרָה H3384, ‘pointing/directing’ with his fingers). Note orthographic detail: Codex Leningradensis retains the defective plural-suffix spellings בְּעֵינָו (‘with his eyes’) and בְּרַגְלָו (‘with his feet’) without a Masoretic Ketiv/Qere marginal note (matching plene בְּאֶצְבְּעֹתָיו in colon 3)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PRO-06-P3",
+      "is_poetry": true,
+      "analytical": "perversities [are] in his heart;\n[he is] plowing [devising] evil at every time;\ncontentions he sends-forth.",
+      "literary": "with twisted thoughts inside his heart,\nhe plows up evil at every turn;\nhe unleashes strife continually.",
+      "dynamic": "with a twisted heart,\nhe is always hatching evil plots;\nhe constantly stirs up conflict.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv writes מדנים (מְדָנִים, ‘strife/discord,’ H4090, exact form used in v. 19), whereas Qere reads מִדְיָנִים (‘contentions/discord,’ plural of מָדוֹן H4066, recurring in parallel Ketiv/Qere pairs across Proverbs (writing plene מדונים in Ketiv; 18:19 with prefixed waw) at 18:19; 21:19; 23:29; 25:24; 26:21; 27:15); the translation follows Qere. Structured as a crisp three-line tricolon (with Masoretic paseq after תַּהְפֻּכוֹת and atnach after עֵת), the verse traces outward gestures (v. 13) back to inward תַּהְפֻּכוֹת (‘perversities,’ H8419) in the heart, using the agricultural plotting verb חֹרֵשׁ (חָרַשׁ I H2790, ‘plowing/devising evil,’ echoing 3:29 and returning in v. 18) and Piel יְשַׁלֵּחַ (‘sends forth/unleashes,’ שָׁלַח H7971, returning in v. 19)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PRO-06-P3",
+      "is_poetry": true,
+      "analytical": "Therefore suddenly will come his calamity;\nin an instant he will be shattered, and [there will be] no healing.",
+      "literary": "Therefore ruin will overtake him without warning;\nin a single flash he will be smashed beyond cure.",
+      "dynamic": "Therefore disaster will overtake him without warning;\nin a single instant he will be crushed beyond recovery.",
+      "exegetical_note": "Closes the portrait of the troublemaker (followed by a Masoretic petuchah) with twin adverbs of abruptness—פִּתְאֹם (‘suddenly,’ H6597) and פֶּתַע (‘in an instant,’ H6621; cf. 29:1; Isa 30:13)—governing אֵידוֹ (‘his calamity/ruin,’ H343) and Niphal יִשָּׁבֵר (‘will be shattered like pottery,’ שָׁבַר H7665) leaving אֵין מַרְפֵּא (‘no healing/remedy,’ H4832; Swete LXX συντριβὴ ἀνίατος, ‘incurable shattering’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PRO-06-P4",
+      "is_poetry": true,
+      "analytical": "Six [things]—these YHWH hates,\nand seven [are] an abomination of his soul:",
+      "literary": "Six things Yahweh hates—\nseven are an abomination to his soul:",
+      "dynamic": "There are six things that Yahweh hates—\nin fact, seven that are deeply detestable to him:",
+      "exegetical_note": "Masoretic paragraph start (4th of 6 in ch. 6), sole occurrence of יְהוָה (H3068) in ch. 6, and Masoretic Ketiv/Qere: Ketiv writes plural תועבות (‘abominations,’ with an extra waw in Codex Leningradensis), whereas Qere reads singular construct תּוֹעֲבַת (‘an abomination of [his soul],’ H8441); the translation follows Qere. Employs the classic West Semitic graded numerical proverb pattern (‘x, yea x+1’; cf. 30:15, 18, 21, 29; Job 5:19; Amos 1:3–2:6), in which the final seventh item (v. 19b) forms the ethical climax. Strikingly, נַפְשׁוֹ (‘his soul/being,’ H5315) expresses Yahweh’s visceral moral revulsion against every breach of truth and communal peace. Swete LXX dramatically links this verse back to the scoundrel of vv. 12–15 (ὅτι χαίρει πᾶσιν οἷς μισεῖ ὁ θεός, ‘for he rejoices in all things that God hates’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PRO-06-P4",
+      "is_poetry": true,
+      "analytical": "haughty [lifted-up] eyes,\na tongue of falsehood,\nand hands shedding innocent blood;",
+      "literary": "eyes lifted in pride,\na tongue that speaks falsehood,\nhands that spill innocent blood;",
+      "dynamic": "arrogant eyes,\na deceitful tongue,\nhands stained with innocent blood,",
+      "exegetical_note": "Items 1–3 of the seven abominations, arranged as a stark anatomical tricolon descending from eyes to tongue to hands (mirroring the bodily inventory of vv. 12–14): עֵינַיִם רָמוֹת (‘haughty/lifted-up eyes,’ H5869 + רוּם H7311; cf. 21:4; Ps 18:28 [Eng. 18:27]), לְשׁוֹן שָׁקֶר (‘a lying/deceitful tongue,’ H3956 + H8267), and יָדַיִם שֹׁפְכוֹת דָּם־נָקִי (‘hands shedding innocent blood,’ echoing 1:16 and Deut 19:10)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PRO-06-P4",
+      "is_poetry": true,
+      "analytical": "a heart plowing [devising] thoughts of iniquity,\nfeet hastening to run to evil;",
+      "literary": "a heart that plows up wicked plans,\nfeet hurrying swiftly to evil;",
+      "dynamic": "a heart that hatches wicked schemes,\nfeet that hurry eagerly toward evil,",
+      "exegetical_note": "Items 4–5 move from inward plotting to outward momentum: לֵב חֹרֵשׁ מַחְשְׁבוֹת אָוֶן (‘a heart plowing/devising schemes of iniquity,’ echoing חֹרֵשׁ in v. 14 and 3:29) and רַגְלַיִם מְמַהֲרוֹת לָרוּץ לָרָעָה (‘feet hastening to run to evil,’ H7272 + Piel participle מָהַר H4116 + רוּץ H7323, closely echoing 1:16 and Isa 59:7)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PRO-06-P4",
+      "is_poetry": true,
+      "analytical": "a breather of lies—a witness of falsehood—\nand one-sending-forth strife between brothers.",
+      "literary": "a false witness who exhales lies,\nand one who unleashes strife among brothers.",
+      "dynamic": "a false witness who pours out lies,\nand a person who stirs up division among brothers.",
+      "exegetical_note": "Items 6–7 complete the numerical climax (followed by a Masoretic petuchah), shifting from body parts to two destructive human agents: עֵד שָׁקֶר (‘a false witness,’ H5707 + H8267; cf. Exod 20:16) who breathes out (יָפִיחַ, Hiphil of פּוּחַ H6315, ‘blow/puff/breathe out,’ recurring at 14:5, 25; 19:5, 9) כְּזָבִים (‘lies,’ H3577), culminating in item 7—the ultimate social poison—מְשַׁלֵּחַ מְדָנִים בֵּין אַחִים (‘one who unleashes strife/discord among brothers,’ echoing v. 14’s verb שָׁלַח and Ketiv מְדָנִים H4090)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PRO-06-P5",
+      "is_poetry": true,
+      "analytical": "Guard, my son, [the] commandment of your father,\nand do not forsake [the] instruction [Torah] of your mother;",
+      "literary": "Guard, my son, your father’s command,\nand do not cast aside your mother’s teaching;",
+      "dynamic": "My son, hold fast to your father’s command,\nand never turn away from your mother’s teaching;",
+      "exegetical_note": "Masoretic paragraph start (5th of 6 in ch. 6), opening a sustained paternal lecture warning against adultery (vv. 20–35). Deliberately echoes 1:8 by placing paternal מִצְוָה (‘commandment,’ H4687; Qal imperative נְצֹר ‘guard,’ נָצַר H5341) in full poetic balance with maternal תּוֹרָה (‘instruction, teaching,’ H8451; jussive אַל־תִּטֹּשׁ ‘do not forsake,’ נָטַשׁ H5203)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PRO-06-P5",
+      "is_poetry": true,
+      "analytical": "bind them upon your heart continually;\ntie them upon your neck.",
+      "literary": "fasten them upon your heart continually;\nloop them around your neck.",
+      "dynamic": "bind their words to your heart at all times;\nfasten them around your neck.",
+      "exegetical_note": "Alludes vividly to the Shema’s covenant imagery (Deut 6:6–8; cf. Prov 3:3; 7:3): imperative קָשְׁרֵם (קָשַׁר H7194, ‘bind them’) onto the heart תָמִיד (‘continually,’ H8548) and rare imperative עָנְדֵם (עָנַד H6029, ‘tie/fasten around,’ occurring elsewhere only at Job 31:36) upon the poetic plural גַּרְגְּרֹתֶךָ (‘your neck,’ H1621)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "PRO-06-P5",
+      "is_poetry": true,
+      "analytical": "When you walk-about, it will lead you;\nwhen you lie-down, it will keep-watch over you;\nand [when] you awake, it will converse-with you.",
+      "literary": "As you journey, it will lead the way;\nas you lie down, it will stand guard over you;\nand as you waken, it will converse with you.",
+      "dynamic": "Wherever you walk, their teaching will guide you;\nwhen you sleep, it will stand guard over you;\nand when you wake up, it will counsel you.",
+      "exegetical_note": "A lyrical three-line tricolon (MT marks paseq after בְּהִתְהַלֶּכְךָ and atnach after עָלֶיךָ) echoing the daily rhythm of Deut 6:7 (‘when you walk along the road, when you lie down, and when you rise’). All three feminine singular verbs—Hiphil תַּנְחֶה (נָחָה H5148, ‘lead/guide’), Qal תִּשְׁמֹר (שָׁמַר H8104, ‘watch over’), and Qal תְשִׂיחֶךָ (שִׂיחַ H7878, ‘converse/speak intimately with you’) with emphatic pronoun הִיא—personify parental תּוֹרָה/מִצְוָה (v. 20) as a devoted lifelong companion. Note morphological pointing: pausal אֹתָךְ (‘you’) is second-person masculine singular addressing בְּנִי (‘my son’), not feminine."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "PRO-06-P5",
+      "is_poetry": true,
+      "analytical": "For a lamp [is] commandment, and instruction [Torah] [is] light,\nand [the] way of life [are] reproofs of discipline,",
+      "literary": "For a command is a lamp and teaching is a light,\nand corrective discipline forms the path of life,",
+      "dynamic": "For a command is a guiding lamp and teaching is a shining light,\nand corrective discipline shows the way to life,",
+      "exegetical_note": "Illuminates the protective power of vv. 20–22 through radiant light imagery shared with Ps 119:105: מִצְוָה (‘commandment,’ H4687) is a נֵר (‘lamp,’ H5216) lighting each immediate step, תּוֹרָה (‘instruction/Torah,’ H8451) is אוֹר (‘light,’ H216) dispelling moral darkness, and תּוֹכְחוֹת מוּסָר (‘reproofs of discipline,’ H8433 + H4148) form the very דֶּרֶךְ חַיִּים (‘way of life,’ H1870 + H2416). Swete LXX links the nouns slightly differently (λύχνος ἐντολὴ νόμου, ‘the commandment of the law is a lamp’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "PRO-06-P5",
+      "is_poetry": true,
+      "analytical": "to keep you from a woman of evil,\nfrom [the] smoothness of tongue of a foreign [alien] woman.",
+      "literary": "to shield you from a wicked woman,\nfrom the flattering tongue of an unfaithful stranger.",
+      "dynamic": "to protect you from an immoral woman,\nand from the smooth-talking tongue of an unfaithful stranger.",
+      "exegetical_note": "Identifies the immediate peril against which parental instruction guards (לִשְׁמָרְךָ, echoing 2:16; 5:3): אֵשֶׁת רָע (‘a woman of evil / an immoral woman,’ H802 + H7451; Swete LXX γυναικὸς ὑπάνδρου, ‘a married woman,’ reading רֵעַ ‘a neighbor’s wife,’ as in v. 29!) and חֶלְקַת לָשׁוֹן נָכְרִיָּה (‘the smoothness/flattery of a foreign/unauthorized woman’s tongue,’ H2513 + H3956 + H5237)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "PRO-06-P5",
+      "is_poetry": true,
+      "analytical": "Do not covet her beauty in your heart,\nand let her not take [capture] you with her eyelids;",
+      "literary": "Do not crave her beauty in your heart,\nand let her not catch you with her eyelids;",
+      "dynamic": "Do not lust after her beauty in your heart,\nand never let her captivate you with her seductive glances;",
+      "exegetical_note": "Targets temptation at its root inside the heart before outward action occurs: אַל־תַּחְמֹד (‘do not covet/lust after,’ חָמַד H2530) echoes the Tenth Commandment (Exod 20:17; Deut 5:21) directly regarding a neighbor’s wife (cf. Matt 5:28). In colon 2, third-person feminine singular jussive תִּקָּחֲךָ (לָקַח H3947, ‘let her not take/capture you’) warns against being ensnared by her painted or fluttering עַפְעַפֶּיהָ (‘eyelids/glances,’ H6079; contrast the son’s own vigilant eyelids in v. 4)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "PRO-06-P5",
+      "is_poetry": true,
+      "analytical": "for on-account-of a prostitute woman [one is brought] to a loaf of bread,\nbut [the] wife of a man a precious life [soul] hunts.",
+      "literary": "for on account of a prostitute a man is reduced to a loaf of bread,\nwhile a married woman stalks a precious life.",
+      "dynamic": "for a prostitute can reduce a man to his last loaf of bread,\nbut an adulterous wife stalks a man’s very life.",
+      "exegetical_note": "A terse, much-discussed Hebrew couplet (followed by a Masoretic petuchah) contrasting commercial prostitution with adultery. Two classical readings govern colon 1 (בְעַד־אִשָּׁה זוֹנָה עַד־כִּכַּר לָחֶם): (1) ‘On account of a prostitute a man is reduced down to a single round loaf of bread’ (destitution, taking עַד as ‘all the way down to’), yet adultery with an אֵשֶׁת אִישׁ (‘married woman,’ literally ‘wife of a man’) goes even further and stalks (תָצוּד, צוּד H6679, ‘hunts as prey’) his נֶפֶשׁ יְקָרָה (‘precious life,’ H5315 + H3368); (2) alternatively, echoed by Swete LXX (τιμὴ γὰρ πόρνης ὅση καὶ ἑνὸς ἄρτου, ‘for the price of a prostitute is as much as one loaf of bread’), a prostitute costs only a cheap loaf of bread, whereas an adulteress costs a man his life."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "PRO-06-P6",
+      "is_poetry": true,
+      "analytical": "Can a man scoop-up fire in his bosom,\nand his garments not be burned?",
+      "literary": "Can anyone scoop live fire into the fold of his robe\nwithout setting his garments aflame?",
+      "dynamic": "Can anyone scoop hot fire into his lap\nwithout setting his clothes ablaze?",
+      "exegetical_note": "Masoretic paragraph start (6th of 6 in ch. 6), launching twin vivid rhetorical questions (vv. 27–28) proving the inescapable consequences of adultery (v. 29). Interrogative הֲ on Qal יַחְתֶּה (חָתָה H2846, ‘snatch/scoop up glowing fire or embers,’ cf. 25:22; Isa 30:14) into one’s חֵיק (‘bosom, fold of a garment,’ H2436—deliberately echoing the forbidden embrace of 5:20!) makes burning garments (Niphal תִשָּׂרַפְנָה, שָׂרַף H8313) an absolute certainty."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "PRO-06-P6",
+      "is_poetry": true,
+      "analytical": "Or can a man walk upon the glowing-coals,\nand his feet not be scorched?",
+      "literary": "Or can anyone step across glowing embers\nwithout his feet being scorched?",
+      "dynamic": "Or can anyone walk barefoot over burning coals\nwithout scorching his feet?",
+      "exegetical_note": "Conjunction אִם (‘or,’ introducing the second of paired rhetorical questions after הֲ in v. 27) pairs intensive Piel יְהַלֵּךְ (‘walk along,’ הָלַךְ H1980) over הַגֶּחָלִים (‘the live embers/hot coals,’ H1513) with rare Niphal תִכָּוֶינָה (כָּוָה H3554, ‘be scorched/blistered,’ occurring elsewhere only at Isa 43:2). Like fire on cloth or skin, adultery inevitably burns."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "PRO-06-P6",
+      "is_poetry": true,
+      "analytical": "So [is] the one-going-in to [the] wife of his neighbor:\nhe will not go-unpunished—anyone touching her.",
+      "literary": "Just so is the man who enters his neighbor’s wife:\nnone who touches her escapes penalty.",
+      "dynamic": "That is how it is with anyone who sleeps with his neighbor’s wife:\nno one who touches her will escape punishment.",
+      "exegetical_note": "Applies the fire imagery with emphatic כֵּן (‘thus/so,’ H3651). Both הַבָּא אֶל (‘the one going in to,’ בּוֹא H935) and הַנֹּגֵעַ בָּהּ (‘anyone touching her,’ נָגַע H5060; cf. Gen 20:6) are standard Hebrew idioms for sexual intimacy. Niphal יִנָּקֶה (נָקָה H5352, ‘be held guiltless, go unpunished’; Swete LXX οὐκ ἀθῳωθήσεται) guarantees moral and social retribution."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "PRO-06-P6",
+      "is_poetry": true,
+      "analytical": "They do not despise the thief if he steals\nto fill his soul [appetite] when he is hungry;",
+      "literary": "A thief is not despised for stealing\nto feed his hunger when he goes empty;",
+      "dynamic": "People do not hold a thief in total contempt if he steals\njust to satisfy his hunger when he is starving;",
+      "exegetical_note": "Introduces an a fortiori comparison (vv. 30–35) setting hungry theft against willful adultery. Impersonal plural לֹא־יָבוּזוּ (בּוּז H936, ‘people do not despise/scorn’; alternatively read as an unmarked rhetorical question, ‘Do people not despise a thief...?’) acknowledges basic human sympathy when a גַּנָּב (‘thief,’ H1590) acts out of physical starvation to fill his נֶפֶשׁ (‘appetite, stomach,’ H5315—preserving the concrete primary meaning of נֶפֶשׁ). Swete LXX renders οὐ θαυμαστὸν (‘it is not surprising’)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "PRO-06-P6",
+      "is_poetry": true,
+      "analytical": "yet [if] he is found [caught], he will repay sevenfold;\nall [the] wealth of his house he will give.",
+      "literary": "yet once caught, he pays back sevenfold—\nsurrendering the entire store of his household.",
+      "dynamic": "yet if he is caught, he must still pay back sevenfold,\neven if it costs him all the wealth of his household.",
+      "exegetical_note": "Even a desperate thief faces heavy financial restitution once caught (Niphal וְנִמְצָא, מָצָא H4672): Piel יְשַׁלֵּם (שָׁלַם H7999, ‘make restitution, repay’) שִׁבְעָתָיִם (‘sevenfold,’ H7659)—exceeding the Torah’s statutory two- to fivefold theft penalties (Exod 21:37–22:3 [Eng. 22:1–4]) as proverbial hyperbole for full, ruinous compensation exhausting כָּל־הוֹן בֵּיתוֹ (‘all the wealth of his house’). Crucial contrast: stolen property can at least be repaid with money; adultery (vv. 32–35) cannot."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "PRO-06-P6",
+      "is_poetry": true,
+      "analytical": "One-committing-adultery [with] a woman [is] lacking of heart [sense];\none-destroying his [own] soul [life]—he does it.",
+      "literary": "The man who commits adultery with a woman has no sense;\nwhoever acts so ruins his very life.",
+      "dynamic": "But a man who commits adultery with a woman has no sense at all;\nwhoever does such a thing destroys his own life.",
+      "exegetical_note": "Qal participle נֹאֵף (נָאַף H5003, ‘committing adultery,’ breaching the Seventh Commandment of Exod 20:14) exposes the adulterer as חֲסַר־לֵב (‘lacking heart/sense/judgment,’ H2638 + H3820—Proverbs’ blunt label for moral stupidity, recurring at 7:7; 9:4, 16; 10:13). Colon 2 drives the verdict home with Hiphil participle מַשְׁחִית (שָׁחַת H7843, ‘destroying, ruining’) and emphatic pronoun הוּא: by doing it (יַעֲשֶׂנָּה, feminine object referring to the act of adultery), he actively destroys his own נֶפֶשׁ (‘life, self,’ H5315)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "PRO-06-P6",
+      "is_poetry": true,
+      "analytical": "Wounds [Blows] and dishonor he will find,\nand his reproach will not be blotted-out;",
+      "literary": "Blows and shame will be his portion,\nand his disgrace will never be blotted out;",
+      "dynamic": "He will walk away with beatings and public disgrace,\nand his shame will never be erased;",
+      "exegetical_note": "Contrasts the thief’s monetary settlement (v. 31) with the adulterer’s lasting scars: נֶגַע (‘blow, wound, beating,’ H5061) and קָלוֹן (‘dishonor, public ignominy,’ H7036; Swete LXX ὀδύνας τε καὶ ἀτιμίας), leaving a permanent social stain—חֶרְפָּתוֹ (‘his reproach/taunt,’ H2781) that will never be erased (Niphal תִמָּחֶה, מָחָה H4229, ‘be blotted/wiped out’)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "PRO-06-P6",
+      "is_poetry": true,
+      "analytical": "for jealousy [is the] fury of a man,\nand he will not spare in [the] day of vengeance;",
+      "literary": "for jealousy inflames a husband’s wrath,\nand he gives no quarter on the day of vengeance;",
+      "dynamic": "for jealousy ignites a husband’s rage,\nand he will show no pity when the day of vengeance comes.",
+      "exegetical_note": "Nominal clause כִּי־קִנְאָה חֲמַת־גָּבֶר (literally ‘for jealousy [is] the burning wrath of a strong man/husband,’ H7068 + H2534 + H1397; Swete LXX μεστὸς γὰρ ζήλου θυμὸς ἀνδρὸς αὐτῆς, ‘for full of jealousy is her husband’s wrath’) explains the relentless wrath awaiting the offender. Qal יַחְמוֹל (חָמַל H2550, ‘spare, have pity’) is negated flatly on the יוֹם נָקָם (‘day of vengeance/retribution,’ H3117 + H5359)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "PRO-06-P6",
+      "is_poetry": true,
+      "analytical": "he will not lift [accept] [the] face of any ransom,\nand he will not consent though you multiply a bribe.",
+      "literary": "no ransom price will turn his face;\nhe will not relent, however richly you offer bribes.",
+      "dynamic": "He will not accept any ransom payment,\nand he will refuse to relent no matter how large a bribe you offer.",
+      "exegetical_note": "Closes ch. 6 (followed by a Masoretic petuchah) with a chilling return to the verb אָבָה (H14, ‘be willing, consent,’ echoing 1:10, 25, 30): the wronged husband will not regard (לֹא־יִשָּׂא פְנֵי, literally ‘will not lift the face of,’ Hebrew idiom for showing favorable acceptance) any כֹּפֶר (‘ransom, compensation payment,’ H3724; Swete LXX λύτρου) nor relent even if the trapped adulterer heaps up (תַרְבֶּה, Hiphil רָבָה H7235) a שֹׁחַד (‘bribe, appeasement gift,’ H7810). Unlike theft (v. 31), violated marriage cannot be bought off."
+    }
+  ]
+}

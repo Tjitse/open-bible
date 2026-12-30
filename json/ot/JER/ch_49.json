@@ -1,0 +1,392 @@
+{
+  "book_code": "JER",
+  "book_name": "Jeremiah",
+  "chapter": 49,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JER-49-P1",
+      "title": "Oracle Against Ammon: Milcom’s Exile and Future Restoration",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "JER-49-P2",
+      "title": "Oracle Against Edom: The Humbling of Esau and Bozrah",
+      "start_verse": 7,
+      "end_verse": 22
+    },
+    {
+      "id": "JER-49-P3",
+      "title": "Oracle Against Damascus: Panic in Syria and the Fires of Ben-Hadad",
+      "start_verse": 23,
+      "end_verse": 27
+    },
+    {
+      "id": "JER-49-P4",
+      "title": "Oracle Against Kedar and the Kingdoms of Hazor",
+      "start_verse": 28,
+      "end_verse": 33
+    },
+    {
+      "id": "JER-49-P5",
+      "title": "Oracle Against Elam: The Shattered Bow and Latter-Day Restoration",
+      "start_verse": 34,
+      "end_verse": 39
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JER-49-P1",
+      "is_poetry": true,
+      "analytical": "Concerning [the] sons of Ammon.\nThus says YHWH:\n“Are there no sons to Israel,\nor [is] there no heir to him?\nWhy has Milcom [or: their king] taken-possession-of Gad,\nand his people settled in its cities?",
+      "literary": "Concerning the Ammonites.\nThus says Yahweh:\n“Does Israel possess no sons?\nHas he no heir?\nWhy then has Milcom claimed Gad,\nand why have his people settled inside its towns?",
+      "dynamic": "Concerning the people of Ammon.\nThis is what Yahweh says:\n“Does Israel have no sons left?\nHas he no rightful heir?\nWhy then has Milcom seized the territory of Gad,\nand why have his followers moved into Gad’s towns?",
+      "exegetical_note": "Preceded by a Masoretic setumah closing ch. 48, opens five concise national oracles across ch. 49 whose order differs dramatically in Swete LXX! MT 49:1–5 maps to Swete LXX Jer.30:1–5 (with MT 49:6 absent from Swete LXX). Challenges Ammon’s opportunistic seizure of Transjordanian Gadite territory (cf. 2 Kgs 15:29; Amos 1:13) using a striking vocalization crux: WLC points מַלְכָּם as ‘their king’ (H4428 מֶלֶךְ + 3mp suffix), yet the consonants match Ammon’s national deity Milcom (מִלְכֹּם, cf. 1 Kgs 11:5, 33; Zeph 1:5)—strongly confirmed by v. 3’s ‘his priests and his officials’ (parallel to Moab’s Chemosh in 48:7) and by Swete LXX Jer.30:1 Μελχόλ (rendering Gad as τὴν Γαλαάδ ‘Gilead’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JER-49-P1",
+      "is_poetry": true,
+      "analytical": "Therefore, behold, days [are] coming—declaration of YHWH—\nwhen I will cause-to-be-heard against Rabbah of [the] sons of Ammon [the] battle-cry of war;\nand she will become a mound of desolation,\nand her daughters [villages] will be-kindled with the fire,\nand Israel will dispossess his dispossessors, says YHWH!",
+      "literary": "Therefore look, days are coming—declares Yahweh—\nwhen I will raise the war shout against Rabbah of the Ammonites;\nit will become a desolate ruin-mound,\nand its daughter towns will be consumed by fire,\nand Israel will displace those who displaced him, says Yahweh.",
+      "dynamic": "Therefore, the days are coming, declares Yahweh,\nwhen I will make the battle cry of war ring out against Rabbah of the Ammonites!\nIt will be reduced to a desolate mound of ruins,\nits surrounding villages will go up in flames,\nand Israel will take back the land from those who seized it, says Yahweh.",
+      "exegetical_note": "Echoes Amos 1:14 against רַבַּת בְּנֵי־עַמּוֹן (‘Rabbah of the Ammonites’, H7237, 15× OT, 2× in Jeremiah [here; v. 3], modern Amman) with תְּרוּעַת מִלְחָמָה (‘war shout / alarm of battle’, H8643 + H4421). Turns Rabbah into תֵּל שְׁמָמָה (‘a ruin-mound of desolation’, H8510 תֵּל, 5× OT, 2× in Jeremiah [30:18; here]) and burns its dependent villages (וּבְנֹתֶיהָ ‘her daughters’, H1323; Swete LXX Jer.30:2 reads βωμοὶ αὐτῆς ‘her altars’, confusing בָּמוֹת with בְּנוֹת!). Closes with poetic talion wordplay on יָרַשׁ (H3423): וְיָרַשׁ יִשְׂרָאֵל אֶת־יֹרְשָׁיו (‘Israel will dispossess his dispossessors’; Swete LXX reads παραλήμψεται Ἰσραὴλ τὴν ἀρχὴν αὐτοῦ ‘Israel will take back his rule’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JER-49-P1",
+      "is_poetry": true,
+      "analytical": "Wail, O Heshbon, for Ai is devastated!\nCry-out, O daughters of Rabbah!\nGird-on sackcloth, lament,\nand run-to-and-fro among the stone-enclosures;\nfor Milcom [or: their king] into the exile will go,\nhis priests and his officials together!",
+      "literary": "Weep loudly, Heshbon, for Ai lies ruined!\nRaise a cry, daughters of Rabbah!\nClothe yourselves in sackcloth, raise a lament,\nand rush back and forth among the stone enclosures,\nfor Milcom will be led away into exile,\nhis priests and officials right beside him.",
+      "dynamic": "Wail aloud, Heshbon, for Ai has been devastated!\nCry out in grief, you daughters of Rabbah!\nPut on sackcloth, mourn bitterly,\nand rush frantically back and forth among the stone enclosures,\nfor Milcom is being marched off into exile,\nalong with his priests and officials together!",
+      "exegetical_note": "Links Moabite border-town Heshbon (חֶשְׁבּוֹן II, H2809) with an otherwise unknown Transjordanian עַי (‘Ai’, H5857; Swete LXX Jer.30:3 reads ὅτι ὤλετο without a place name, and omits the enclosure clause). Pairs Hithpolel imperative וְהִתְשׁוֹטַטְנָה (שׁוּט I H7751 ‘rove/run to and fro’, 13× OT, 2× in Jeremiah [5:1; here]; note automated OSHB glosses conflate שׁוּט II ‘row’) with בַּגְּדֵרוֹת (BDB גְּדֵרָה I H1448 ‘stone wall/sheepfold enclosure’, 11× OT, sole occurrence in Jeremiah; some scholars vocalize as ‘gashes’ of mourning ritual, cf. 16:6; 41:5). Mirrors 48:7 verbatim for Chemosh by marching מַלְכָּם (Swete LXX Μελχόλ) into exile alongside his priests and officials."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JER-49-P1",
+      "is_poetry": true,
+      "analytical": "Why do you boast in the valleys—\nyour flowing [ebbing] valley, O faithless daughter—\nthe-one-trusting in her treasuries:\n‘Who will come against me?’",
+      "literary": "Why do you boast of your valleys,\nyour lush valley draining away, O faithless daughter—\nyou who trust in your treasuries, saying,\n‘Who will dare come against me?’",
+      "dynamic": "Why do you brag about your fertile valleys,\neven as your valley’s strength drains away, you rebellious daughter?\nYou put all your trust in your hoarded wealth and boast,\n‘Who could ever attack me?’",
+      "exegetical_note": "Indicts Ammon’s hubris with the striking terse clause זָב עִמְקֵךְ (‘your valley flows / ebbs away’, Qal participle of זוּב H2100 + עֵמֶק H6010): either praising the fertile water-courses of Wadi Ammon that gave false security or declaring that its proud strength is ‘ebbing/draining away’ (note Swete LXX Jer.30:4 reads ἐν τοῖς πεδίοις Ἐνακείμ ‘in the plains of the Anakim’!). Applies Jeremiah’s signature indictment הַבַּת הַשּׁוֹבֵבָה (‘faithless/backturning daughter’, H7728 שׁוֹבֵב, ONLY 3× OT: 31:22; here; Mic 2:4!) and quotes Ammon’s complacent boast מִי יָבוֹא אֵלָי (cf. 21:13; Obad 3)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JER-49-P1",
+      "is_poetry": true,
+      "analytical": "Behold, I [am] bringing upon you terror—\ndeclaration of Lord YHWH of hosts—\nfrom all those-around you;\nand you will be-driven-out, each-man before him,\nand there is no one gathering for the fugitive!",
+      "literary": "Look, I am bringing terror upon you—\ndeclares the Lord Yahweh of hosts—\nfrom every side around you;\nyou will be driven out, each headlong before him,\nwith no one to rally the fugitives.",
+      "dynamic": "Watch! I am bringing sheer terror upon you,\ndeclares Sovereign Yahweh of armies,\nfrom all the nations around you!\nEvery one of you will be driven out headlong,\nwith no one left to rally the scattered fugitives!",
+      "exegetical_note": "Features #12 of Jeremiah’s 14 occurrences of the solemn sovereign compound אֲדֹנָי יְהוִה (H136 + H3069), here expanded with צְבָאוֹת (H6635): נְאֻם־אֲדֹנָי יְהוִה צְבָאוֹת (‘declaration of Lord YHWH of hosts’ / ‘declares the Lord Yahweh of hosts’ / ‘declares Sovereign Yahweh of armies’; Swete LXX Jer.30:5 condenses to εἶπεν Κύριος and ends the Ammon oracle right here!). Picturing panicked rout, pairs Niphal וְנִדַּחְתֶּם (נָדַח H5080 ‘be driven/scattered’) with the vivid idiom אִישׁ לְפָנָיו (‘each straight ahead / headlong’) and collective singular participle לַנֹּדֵד (נָדַד I H5074 ‘the fleeing one / fugitive’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JER-49-P1",
+      "is_poetry": true,
+      "analytical": "Yet afterward I will turn-back [restore] the fortunes [captivity] of [the] sons of Ammon—\ndeclaration of YHWH.”",
+      "literary": "Yet afterward I will turn back the fortunes of the Ammonites—\ndeclares Yahweh.”",
+      "dynamic": "Yet afterward, I will restore the fortunes of the people of Ammon,\ndeclares Yahweh.”",
+      "exegetical_note": "Closed by a Masoretic setumah and COMPLETELY ABSENT from Swete LXX (Jer.30:5 ends the Ammon oracle without a restoration promise, mirroring LXX’s identical omission of the restoration promises for Egypt in 46:26 and Moab in 48:47!). Employs Jeremiah’s hallmark restoration formula אָשִׁיב אֶת־שְׁבוּת (H7725 Hiphil + H7622 ‘restore the fortunes / turn back the captivity’; cf. 48:47; 49:39)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JER-49-P2",
+      "is_poetry": true,
+      "analytical": "Concerning Edom.\nThus says YHWH of hosts:\n“Is there no longer wisdom in Teman?\nHas counsel perished from [the] discerning?\nHas their wisdom vanished [rotted]?",
+      "literary": "Concerning Edom.\nThus says Yahweh of hosts:\n“Has wisdom disappeared from Teman?\nHas counsel failed the discerning?\nHas their wisdom soured and vanished?",
+      "dynamic": "Concerning Edom.\nThis is what Yahweh of armies says:\n“Is there no wisdom left in Teman?\nHas sound counsel vanished from the perceptive?\nHas all their famed wisdom rotted away?",
+      "exegetical_note": "Preceded by a Masoretic setumah, launches the Edom oracle (MT 49:7–22 = Swete LXX Jer.29:8–23, shifted +1 verse in Swete ch. 29 right after the Philistines oracle!). Swete LXX Jer.29:8 condenses the rubric to Τῇ Ἰδουμαίᾳ. Τάδε λέγει Κύριος. Mocks the legendary sages of תֵּימָן (BDB תֵּימָן II H8487, 11× OT, 2× in Jeremiah [here; v. 20]—Edom’s premier wisdom center; cf. Job 2:11; Obad 8–9). Note two grammatical highlights: (1) מִבָּנִים is the Qal active participle of בִּין (H995 ‘from the discerning ones’; confirmed by Swete LXX ἐκ συνετῶν), NOT ‘from sons’; (2) Niphal נִסְרְחָה (סָרַח H5628, 7× OT, sole occurrence in Jeremiah—in Qal ‘sprawl/overhang’, in Niphal ‘be poured out / vanish / turn foul’; Swete LXX ὤχετο ‘has departed’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JER-49-P2",
+      "is_poetry": true,
+      "analytical": "Flee, turn-back, make-deep to dwell, O inhabitants of Dedan!\nFor [the] calamity of Esau I have brought upon him—\n[the] time I have reckoned-with him!",
+      "literary": "Flee! Turn back! Retreat deep into hiding, O dwellers of Dedan!\nFor I am bringing the calamity of Esau upon him,\nthe hour of his reckoning.",
+      "dynamic": "Flee! Turn back and hide deep in the desert, you people of Dedan!\nFor I am bringing disaster upon the descendants of Esau\nwhen the appointed hour arrives to punish them!",
+      "exegetical_note": "Warns Edom’s southeastern Arabian caravan neighbors at דְּדָן (‘Dedan’, H1719, 11× OT, 2× in Jeremiah [25:23; here], modern al-Ula in NW Arabia) with three staccato imperatives: Qal נֻסוּ (‘flee’), Hophal הָפְנוּ (‘be turned back / turn back’, H6437), and Hiphil הֶעְמִיקוּ לָשֶׁבֶת (‘go deep to dwell’, H6009 עָמַק, 9× OT, 2× in Jeremiah [here; v. 30]—urging retreat deep into remote desert caves/recesses; Swete LXX Jer.29:9 βαθύνατε εἰς κάθισιν). Pairs אֵיד עֵשָׂו (‘calamity of Esau’, H343 + H6215) with עֵת פְּקַדְתִּיו (‘the time I visit/reckon with him’, H6485)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JER-49-P2",
+      "is_poetry": true,
+      "analytical": "If grape-gatherers came to you,\nwould they not leave gleanings?\nIf thieves in the night,\nthey would destroy [only] their sufficiency!",
+      "literary": "If grape pickers came against you,\nwould they not spare a few gleanings?\nIf night thieves broke in,\nwould they not ruin only what suited their need?",
+      "dynamic": "If grape-harvesters raided your vineyards,\nwould they not leave at least a few gleanings behind?\nIf burglars broke in during the night,\nwould they not grab only what they could carry?",
+      "exegetical_note": "Opens the celebrated literary overlap between Jeremiah 49:9–10, 14–16 and Obadiah 1–6 (reversing Obad 5’s order: grape-gatherers first, then night thieves!). Unlike Obad 5 (which includes interrogative הֲלוֹא), MT here writes bare לֹא יַשְׁאִרוּ עוֹלֵלוֹת (‘would they not leave gleanings?’, H5955 עֹלֵלוֹת, 6× OT, sole occurrence in Jeremiah), functioning rhetorically without the interrogative particle to heighten the contrast with Yahweh’s total stripping of Esau in v. 10 (contrast Swete LXX Jer.29:10, which reads declaratively: ὅτι τρυγηταὶ ἦλθον οἳ οὐ καταλείψουσίν σοι κατάλιμμα ‘for harvesters have come who will leave you no remnant’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JER-49-P2",
+      "is_poetry": true,
+      "analytical": "For I—I have stripped Esau bare;\nI have uncovered his hiding-places,\nand to hide-himself he is not able!\nDevastated [is] his seed, and his brothers, and his neighbors,\nand he is no-more!",
+      "literary": "Yet I myself have stripped Esau bare;\nI have exposed his secret refuges,\nleaving him nowhere to slip from sight.\nHis offspring, his brothers, and his neighbors lie ruined,\nand he ceases to be.",
+      "dynamic": "Yet I myself have stripped Esau completely bare!\nI have exposed all his hidden refuges,\nleaving him nowhere to hide.\nHis children, his relatives, and his neighbors are wiped out,\nand he is gone forever.",
+      "exegetical_note": "Parallel to Obad 6 but spoken directly in the emphatic divine first person (כִּי־אֲנִי חָשַׂפְתִּי, H2834 חָשַׂף ‘strip bare’, 11× OT, 2× in Jeremiah [13:26; here]). Combines מִסְתָּרָיו (‘his hiding-places’, H4565, 10× OT, 3× in Jeremiah) with Niphal וְנֶחְבָּה (חָבָה H2247 ‘hide oneself’, 5× OT, sole occurrence in Jeremiah). Swete LXX Jer.29:11 alters the closing triad (זַרְעוֹ וְאֶחָיו וּשְׁכֵנָיו) into ὤλοντο διὰ χεῖρα ἀδελφοῦ αὐτοῦ γείτονός μου (‘they perished by the hand of his brother, my neighbor’), reading זְרוֹעַ (‘arm’) for זֶרַע (‘offspring’) and attaching וְאֵינֶנּוּ to v. 11!"
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JER-49-P2",
+      "is_poetry": true,
+      "analytical": "Leave your fatherless-ones—I will keep-[them]-alive;\nand your widows—upon me let them trust!”",
+      "literary": "Leave your orphans behind; I will preserve their lives,\nand your widows may rest their trust in me.”",
+      "dynamic": "Leave your fatherless children behind—I will keep them alive;\nand let your widows place their trust in me.”",
+      "exegetical_note": "Closed by a Masoretic setumah, inserts an astonishing, tender gleam of divine mercy right in the midst of Edom’s judgment! Employs emphatic lengthened imperative עָזְבָה (BDB עָזַב I H5800a ‘leave/entrust’, NOT automated OSHB’s עָזַב II ‘restore/repair’) alongside Piel אֲחַיֶּה (‘I will preserve alive’, H2421) and third-feminine plural jussive תִּבְטָחוּ (‘let them trust’, H982), echoing Yahweh’s Torah character as protector of orphan and widow (Deut 10:18; Ps 68:6). Note Swete LXX Jer.29:12 attaches v. 10’s final וְאֵינֶנּוּ to create a bleak denial—καὶ οὐκ ἔστιν ὑπολιπέσθαι ὀρφανόν σου ἵνα ζήσεται (‘and there is none to leave your orphan behind that he may live’)—before shifting back to comfort (καὶ ἐγὼ ζήσομαι, καὶ χῆραι ἐπ᾽ ἐμὲ πεποίθασιν)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JER-49-P2",
+      "is_poetry": true,
+      "analytical": "For thus says YHWH:\n“Behold, those whose judgment [sentence] was not to drink the cup—drinking they must drink!\nAnd [as for] you—[are] you the-one-who being-acquitted will be-acquitted?\nYou will not be-acquitted, for drinking you must drink!",
+      "literary": "For thus says Yahweh:\n“Look, if those who did not deserve to drink the cup must surely drink it,\nwill you of all people go completely unpunished?\nYou will not go unpunished; you must surely drink it!",
+      "dynamic": "For this is what Yahweh says:\n“Look, if even those who did not deserve to drink the cup of wrath must surely drink it,\ndo you think you will somehow get off scot-free?\nYou will certainly not go unpunished—you will surely drink it down!",
+      "exegetical_note": "Preceded by a Masoretic setumah (with an internal WLC paseq), invokes Jeremiah’s iconic Cup of Wrath motif (25:15–29; cf. Lam 4:21; Obad 16) via an a fortiori argument: if Judah (or less culpable nations) had to drink הַכּוֹס (BDB כּוֹס I H3563a ‘cup’, NOT automated OSHB’s homograph כּוֹס II ‘owl’), Edom cannot escape! Piles up three emphatic infinitive-absolute constructions: שָׁתוֹ יִשְׁתּוּ (‘must surely drink’), נָקֹה תִּנָּקֶה (‘go completely unpunished’, Niphal of נָקָה H5352), and שָׁתֹה תִּשְׁתֶּה (‘must surely drink’—omitted in Swete LXX Jer.29:13, which ends at οὐ μὴ ἀθῳωθῇς)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JER-49-P2",
+      "is_poetry": true,
+      "analytical": "For by myself I have sworn—declaration of YHWH—\nthat for a horror, for a reproach, for a wasteland, and for a curse Bozrah will become;\nand all her cities will become eternal ruins.”",
+      "literary": "By my own self I have sworn—declares Yahweh—\nthat Bozrah will turn into an astonishment, a reproach, a desert waste, and a curse,\nand all its towns will lie as endless ruins.”",
+      "dynamic": "For I have sworn by my own name, declares Yahweh,\nthat Bozrah will become a horrifying ruin—an object of scorn, desolation, and cursing—\nand all its surrounding towns will lie in ruins forever.”",
+      "exegetical_note": "Seals Edom’s doom with Yahweh’s highest oath formula כִּי בִי נִשְׁבַּעְתִּי (‘by myself I have sworn’, cf. Gen 22:16; Jer 22:5; Isa 45:23). Targets בָצְרָה (BDB בָּצְרָה II H1224, 8× OT, 3× in Jeremiah [48:24 Moabite Bozrah; here and v. 22 Edom’s highland capital, modern Buseirah]—Swete LXX Jer.29:14 misreads בָּצְרָה as ἐν μέσῳ αὐτῆς ‘in the midst of her’!) with a fourfold devastation stack including BDB חֹרֶב II (H2721b ‘waste/desolation’, distinct from חֹרֶב I ‘drought/heat’) and לְחָרְבוֹת עוֹלָם (‘perpetual ruins’, H2723)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JER-49-P2",
+      "is_poetry": true,
+      "analytical": "A report I have heard from YHWH,\nand an envoy among the nations has been sent:\n“Gather-yourselves and come against her,\nand rise-up for the battle!”",
+      "literary": "Word has reached me from Yahweh,\nand an emissary has been dispatched among the nations:\n“Muster yourselves and advance against her;\nprepare for war!”",
+      "dynamic": "I have received a message directly from Yahweh,\nand a herald has been dispatched among the nations:\n“Rally together and march against Edom!\nRise up for war!”",
+      "exegetical_note": "Directly parallels Obad 1b (reading first-person singular שָׁמַעְתִּי ‘I have heard’ where Obad 1 reads plural שָׁמַעְנוּ ‘we have heard’!). Pairs the cognate opening שְׁמוּעָה שָׁמַעְתִּי (‘a report I have heard’, H8052 + H8085) with BDB צִיר II (H6735b ‘envoy/messenger’, 12× OT, sole occurrence in Jeremiah, distinct from צִיר III ‘pang’ and צִיר IV ‘hinge’; Swete LXX Jer.29:15 pluralizes to ἀγγέλους ‘messengers’). Note Hithpael imperative הִתְקַבְּצוּ (tagged HVtp3cp in OSHB due to identical consonantal/vowel spelling with Qatal, functioning here as plural imperative parallel to וּבֹאוּ and וְקוּמוּ, confirmed by Swete LXX Συνάχθητε)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JER-49-P2",
+      "is_poetry": true,
+      "analytical": "“For behold, small I have made you among the nations,\ndespised among humankind!",
+      "literary": "“For look, I have made you small among the nations,\ndespised among humankind.",
+      "dynamic": "“Look, I am reducing you to insignificance among the nations,\nand making you despised among all people!",
+      "exegetical_note": "Parallels Obad 2 almost verbatim, shifting Obadiah’s אַתָּה מְאֹד (‘you are greatly [despised]’) to בָּאָדָם (‘among humankind’, H120; Swete LXX Jer.29:16 εὐκαταφρόνητον ἐν ἀνθρώποις, omitting כִּי־הִנֵּה). Uses prophetic perfect נְתַתִּיךָ (‘I have made/appointed you’, H5414) to pronounce Edom’s humiliation as already decreed."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JER-49-P2",
+      "is_poetry": true,
+      "analytical": "Your terror [the dread you inspire] has deceived you,\n[the] insolence of your heart—\nO dweller in [the] clefts of the crag [Sela],\nO grasper of [the] height of [a] hill!\nThough you make-high like the eagle your nest,\nfrom there I will bring you down—declaration of YHWH.”",
+      "literary": "The dread you cast over others has fooled you,\ntogether with the insolence of your heart—\nyou who nestle in the rocky clefts,\ngripping the crest of the hill.\nEven if you set your eyrie as high as an eagle’s,\nfrom there I will pull you down—declares Yahweh.”",
+      "dynamic": "The dread you inspire in others has fooled you,\nalong with the arrogance of your heart—\nyou who perch in the clefts of the rocky cliffs\nand cling to the mountain heights!\nEven if you build your nest as high as an eagle,\nfrom there I will pull you crashing down, declares Yahweh.”",
+      "exegetical_note": "Parallels Obad 3–4 closely while adding the striking opening hapax legomenon תִּפְלַצְתְּךָ (תִּפְלֶצֶת H8606, 1× OT! ‘the terror/shuddering dread you inspire’, derived from פלץ ‘shudder’; Swete LXX Jer.29:17 renders ἡ παιγνία σου ‘your playfulness/mockery’ and omits נְאֻם־יְהוָה). Retains archaic poetic hireq compaginis endings on both participles שֹׁכְנִי (‘O dweller’) and תֹּפְשִׂי (‘O grasper’) and employs rare בְּחַגְוֵי הַסֶּלַע (‘in the clefts/retreats of the crag [or Sela]’, H2288 חֲגָוִים, ONLY 3× OT: Song 2:14; Obad 3; here; BDB סֶלַע I H5553, alluding to Edom’s rock-fortress Sela/Petra)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JER-49-P2",
+      "is_poetry": true,
+      "analytical": "And Edom will become a horror;\neveryone passing by her will be-appalled\nand will hiss over all her wounds [blows]!",
+      "literary": "Edom will turn into a spectacle of horror;\nevery traveler passing by will shudder in dismay\nand whistle sharply over all its wounds.",
+      "dynamic": "Edom will become a horrifying spectacle;\neveryone who passes by will gasp in shock\nand whistle in horror at all the blows she has suffered.",
+      "exegetical_note": "Applies Jeremiah’s covenant-desolation formula (cf. 18:16; 19:8; 50:13; echoing Deut 29:22–28 and 1 Kgs 9:8) directly to Edom: שַׁמָּה (‘horror/waste’, H8047), יִשֹּׁם (שָׁמֵם H8074 ‘be appalled’), and וְיִשְׁרֹק (שָׁרַק H8319 ‘hiss/whistle’ in shocked derision, 12× OT, 3× in Jeremiah [19:8; here; 50:13]). Swete LXX Jer.29:18 condenses the closing line to πᾶς ὁ παραπορευόμενος ἐπ᾽ αὐτὴν συριεῖ, omitting יִשֹּׁם and עַל־כָּל־מַכּוֹתֶהָ."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JER-49-P2",
+      "is_poetry": true,
+      "analytical": "Like [the] overthrow of Sodom and Gomorrah and her neighbors, says YHWH,\nno man will dwell there,\nand no son of man [mortal] will sojourn in her!",
+      "literary": "As in the overthrow of Sodom and Gomorrah and their neighboring towns, says Yahweh,\nno one will dwell there,\nno mortal will settle in it.",
+      "dynamic": "Just as when Sodom, Gomorrah, and their neighboring towns were overthrown, says Yahweh,\nno one will ever live there again,\nand no human being will settle in that land.",
+      "exegetical_note": "Recurs nearly verbatim against Babylon in 50:40! Invokes the archetype of irreversible divine judgment—מַהְפֵּכַת סְדֹם וַעֲמֹרָה (H4114 מַהְפֵּכָה ‘overthrow’, ONLY 6× OT: Deut 29:22; Isa 1:7; 13:19; Amos 4:11; here; 50:40!)—and features #2 of Jeremiah’s 5 non-titular uses of בֶּן־אָדָם (‘son of man / mortal’, H1121 + H120; cf. 32:19; 49:33; 50:40; 51:43). Note יָגוּר is BDB גּוּר I (H1481a ‘sojourn/settle’), NOT automated OSHB’s homograph גּוּר III (‘dread’). Swete LXX Jer.29:19 expands אָמַר יְהוָה to εἶπεν Κύριος Παντοκράτωρ."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JER-49-P2",
+      "is_poetry": true,
+      "analytical": "“Behold, like a lion he goes-up from [the] pride [thicket] of the Jordan\nto a perennial pasture;\nfor in a moment I will make him run away from her,\nand whoever [is] chosen I will appoint over her!\nFor who [is] like me, and who will summon me?\nAnd who [is] this shepherd who can stand before me?”",
+      "literary": "“Look! Like a lion striding up from the Jordan’s dense thicket\ntoward an ever-green pasture,\nin an instant I will drive him off its land,\nand set over it the one I choose.\nFor who compares to me? Who dares summon me to answer?\nWhat shepherd can hold his ground before me?”",
+      "dynamic": "“Watch! Like a lion surging up from the wild thickets of the Jordan\ntoward a lush, well-watered pasture,\nin a flash I will drive Edom off its land\nand put whomever I choose in charge of it!\nFor who compares to me? Who dares summon me to account?\nWhat human shepherd can possibly stand up to me?”",
+      "exegetical_note": "Closed by a Masoretic setumah and recycled nearly verbatim against Babylon in 50:44! Re-evokes Jeremiah’s haunting metaphor מִגְּאוֹן הַיַּרְדֵּן (‘from the jungle/thicket of the Jordan’, 12:5; H1347 גָּאוֹן) stalking toward נְוֵה אֵיתָן (‘perennial pasture’, BDB נָוֶה I H5116a [34× OT, 11× in Jeremiah; 35× total H5116 incl. H5116b in Ps 68:13] + אֵיתָן I H386 [13× OT, 3× in Jeremiah: 5:15; here; 50:44]; Swete LXX Jer.29:20 transliterates εἰς τόπον Αἰθάμ!). Pairs adverbial Hiphil אַרְגִּיעָה (BDB רָגַע II H7280b ‘in an instant / suddenly’, confirmed by Swete LXX ταχύ, distinct from רָגַע I ‘disturb’ and רָגַע III ‘rest’) with Hiphil אֲרִיצֶנּוּ (‘I will chase him away’, from רוּץ H7323; compare Ketiv/Qere in 50:44) and Hiphil יֹעִידֶנִּי (יָעַד H3259 ‘summon to court / challenge’, echoing Job 9:19)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JER-49-P2",
+      "is_poetry": true,
+      "analytical": "Therefore hear [the] counsel of YHWH which he has counseled against Edom,\nand his plans which he has planned against [the] inhabitants of Teman:\nSurely they will drag them away, [the] little-ones of the flock!\nSurely he will make-appalled over them their pasture!",
+      "literary": "Therefore hear the counsel Yahweh has laid against Edom,\nthe designs he has shaped against the dwellers of Teman:\nSurely even the frailest lambs of the flock will be dragged off;\nsurely their own meadow will shudder over them.",
+      "dynamic": "Therefore, listen to the plan Yahweh has drawn up against Edom,\nand the designs he has charted against the people of Teman:\nEven the youngest lambs of the flock will certainly be dragged away,\nand their own pastureland will shudder in horror over their fate!",
+      "exegetical_note": "Preceded by a Masoretic setumah and paralleled against Babylon in 50:45! Uses dual cognate figura etymologica—עֲצַת־יְהוָה אֲשֶׁר יָעַץ (‘the counsel Yahweh has counseled’) and מַחְשְׁבוֹתָיו אֲשֶׁר חָשַׁב (‘his plans which he has planned’)—followed by twin oath-formula negations (אִם־לֹא ‘surely!’). Employs rare verb יִסְחָבוּם (סָחַב H5498 ‘drag away’, ONLY 5× OT, 4× in Jeremiah: 15:3; 22:19; here; 50:45; plus 2 Sam 17:13!); צְעִירֵי הַצֹּאן (‘the little ones of the flock’) may be object (‘they will drag away even the little ones’, cf. Swete LXX Jer.29:21 passive συνψηθῶσιν τὰ ἐλάχιστα τῶν προβάτων) or ironic subject (‘even the weakest lambs will drag Edom off’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JER-49-P2",
+      "is_poetry": true,
+      "analytical": "At [the] sound of their fall the earth quakes;\nan outcry—at [the] Sea of Reeds [Red Sea] its sound is heard!",
+      "literary": "Beneath the crash of their downfall the earth quakes;\ntheir ringing cry reaches all the way to the Sea of Reeds.",
+      "dynamic": "The earth shakes at the crash of their downfall,\nand the sound of their anguished cry carries all the way to the Red Sea!",
+      "exegetical_note": "Parallels 50:46 (where Babylon’s fall rings out ‘among the nations’ rather than at יַם־סוּף). Specifically names יַם־סוּף (‘the Sea of Reeds / Red Sea’, H3220 + BDB סוּף I H5488—here denoting Edom’s southern outlet at the Gulf of Aqaba, cf. 1 Kgs 9:26!). Remarkably, Swete LXX Jer.29:22 drops סוּף and flips the clause negative: καὶ κραυγὴ θαλάσσης οὐκ ἠκούσθη (‘and a cry of the sea was not heard’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JER-49-P2",
+      "is_poetry": true,
+      "analytical": "Behold, like the eagle he goes-up and swoops,\nand spreads-out his wings over Bozrah;\nand [the] heart of [the] mighty-men of Edom will become in that day\nlike [the] heart of a woman in-distress [labor]!",
+      "literary": "Look! Like an eagle he soars and swoops down,\nand spreads his wings over Bozrah;\nin that day the courage of Edom’s warriors will falter\nlike the heart of a woman in childbirth.",
+      "dynamic": "Watch! Like an eagle an enemy soars and swoops down,\nspreading his wings wide over Bozrah!\nOn that day, the courage of Edom’s bravest warriors will melt,\nlike the heart of a woman seized with labor pains!",
+      "exegetical_note": "Closed by a Masoretic setumah, reuses 48:40b–41b almost verbatim—shifting the eagle’s prey from Moab to Edom’s fortress capital בָּצְרָה (BDB בָּצְרָה II H1224; Swete LXX Jer.29:23 again renders it as a common noun, ἐπ᾽ ὀχυρώματα αὐτῆς ‘over her strongholds’, and reads ὄψεται ‘he will look’ for יִדְאֶה!). Features the rare verb וְיִדְאֶה (דָּאָה H1675 ‘swoop/dart swiftly’, ONLY 4× OT: Deut 28:49; Ps 18:11; 48:40; here!) and Hiphil participle מְצֵרָה (BDB צָרַר II H6887 ‘be in labor-pangs/distress’, cf. 48:41; Swete LXX ὠδινούσης)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JER-49-P3",
+      "is_poetry": true,
+      "analytical": "Concerning Damascus.\nHamath and Arpad are put-to-shame,\nfor an evil report they have heard;\nthey have melted-away—in the sea [there is] anxiety,\nit is not able to be-quiet!",
+      "literary": "Concerning Damascus.\nHamath and Arpad are confounded,\nfor they have heard bad news;\nthey melt in dread—like a churning sea\nthat finds no calm.",
+      "dynamic": "Concerning Damascus.\nHamath and Arpad are thrown into confusion,\nfor terrible news has reached them!\nTheir courage melts away in restless dread,\nchurning like a stormy sea that cannot grow calm.",
+      "exegetical_note": "Preceded by a Masoretic setumah, opens the Damascus oracle (MT 49:23–27 = Swete LXX Jer.30:12–16, placed AFTER Kedar/Hazor in Swete LXX!). Pairs northern Aramean cities חֲמָת (‘Hamath’ on the Orontes, H2574) and אַרְפָּד (‘Arpad’ near Aleppo, H774, 6× OT, sole occurrence in Jeremiah; cf. 2 Kgs 18:34; Isa 10:9). Contains a classic textual crux in בַּיָּם דְּאָגָה הַשְׁקֵט לֹא יוּכָל (‘in the sea [is] anxiety [H1674, 6× OT, sole occurrence in Jeremiah]; it cannot be quiet’): many Hebrew manuscripts and scholars read כַּיָּם (‘like the sea’, echoing Isa 57:20, reflected in OLV/ODV while OAV retains MT ‘in the sea’); Swete LXX Jer.30:12 reads ἐξέστησαν, ἐθυμώθησαν, ἀναπαύσασθαι οὐ μὴ δύνωνται (‘they were astounded, enraged; they will not be able to rest’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JER-49-P3",
+      "is_poetry": true,
+      "analytical": "Damascus has grown-feeble, she has turned to flee,\nand trembling has seized her;\nanguish and labor-pangs have gripped her like a woman-giving-birth!",
+      "literary": "Damascus grows limp and turns to flee,\nand panic has gripped her;\nanguish and birth pangs have seized her like a woman in childbirth.",
+      "dynamic": "Damascus loses all her strength and turns to run,\nfor sudden panic has taken hold of her;\nanguish and agonizing pangs grip her like a woman in childbirth!",
+      "exegetical_note": "Contains the rare hapax legomenon וְרֶטֶט (רֶטֶט H7374, 1× OT! ‘trembling/panic’, cognate with Aramaic רְטֵט; marked by a WLC paseq and rendered τρόμος in Swete LXX Jer.30:13). Notice the dramatic MT/LXX divergence: Swete LXX Jer.30:13 stops right after τρόμος ἐπελάβετο αὐτῆς (‘trembling seized her’), omitting MT’s entire closing clause צָרָה וַחֲבָלִים אֲחָזַתָּה כַּיּוֹלֵדָה (BDB צָרָה I H6869a ‘distress/anguish’ + חֵבֶל H2256b ‘birth-pangs’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JER-49-P3",
+      "is_poetry": true,
+      "analytical": "How [is it that] [the] city of renown is not forsaken [spared],\n[the] town of my joy?",
+      "literary": "How is it that the renowned city has not been spared,\nthe town of my delight?",
+      "dynamic": "Why was that famous city not spared from ruin,\nthat town that brought me such delight?",
+      "exegetical_note": "Contains a Masoretic Ketiv/Qere—Ketiv תהלה vs. Qere תְּהִלָּת (archaic feminine -at ending in עִיר תְּהִלָּת ‘city of praise/renown’, H8416; all primary tiers follow Qere)—and a well-known interpretive crux in אֵיךְ לֹא־עֻזְּבָה (BDB עָזַב I H5800a ‘leave/forsake/leave alone’): either Damascus’s shocked lament ‘How has the city of renown not been left alone [spared]?’ or reading לֹא as an emphatic exclamative / inverted rhetorical question (‘How completely the famous city has been abandoned!’). Swete LXX Jer.30:14 reflects the negative literally as πῶς οὐχὶ ἐνκατέλιπεν πόλιν ἐμήν; κώμην ἠγάπησαν (‘How has she not abandoned my city? They loved a village’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JER-49-P3",
+      "is_poetry": true,
+      "analytical": "Therefore her young-men will fall in her plazas,\nand all [the] men of the war will be-silenced in that day—\ndeclaration of YHWH of hosts!",
+      "literary": "Therefore her young men will collapse in her plazas,\nand all her fighting men will be struck silent on that day—\ndeclares Yahweh of hosts.",
+      "dynamic": "Therefore, her young men will fall dead in her city squares,\nand all her fighting men will be silenced on that day,\ndeclares Yahweh of armies!",
+      "exegetical_note": "Recurs verbatim against Babylon in 50:30! Employs Niphal יִדַּמּוּ from BDB דָּמַם I (H1826a ‘be silenced / perish’, NOT automated OSHB’s דָּמַם II ‘wail’; Swete LXX Jer.30:15 renders πεσοῦνται ‘will fall’, omitting בַּיּוֹם הַהוּא and צְבָאוֹת and reading second-person suffixes πλατείαις σου / πολεμισταί σου)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JER-49-P3",
+      "is_poetry": true,
+      "analytical": "And I will kindle a fire in [the] wall of Damascus,\nand it will devour [the] citadels of Ben-Hadad!",
+      "literary": "I will ignite a blaze against the wall of Damascus,\nand it will devour the citadels of Ben-Hadad.",
+      "dynamic": "I will set fire to the walls of Damascus,\nand it will burn down the fortified palaces of Ben-Hadad!",
+      "exegetical_note": "Closed by a Masoretic setumah, directly blends the Aramean fire-oracle of Amos 1:4 (‘the strongholds of Ben-Hadad’) with Amos 1:14 (‘I will kindle a fire in the wall’, H3341 יָצַת). בֶּן־הֲדָד (‘Ben-Hadad’, H1130 ‘son of [the storm-god] Hadad’, 25× OT, sole occurrence in Jeremiah) was the dynastic throne name of Aramean kings of Damascus (cf. 1 Kgs 15:18; 20:1; 2 Kgs 13:3). Swete LXX Jer.30:16 renders אַרְמְנוֹת (H759 ‘citadels/palaces’) as ἄμφοδα (‘city quarters/streets’) of υἱοῦ Ἁδέρ."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JER-49-P4",
+      "is_poetry": true,
+      "analytical": "Concerning Kedar and concerning [the] kingdoms of Hazor, which Nebuchadrezzar king of Babylon struck.\nThus says YHWH:\n“Rise-up, go-up against Kedar,\nand devastate [the] sons of [the] east!",
+      "literary": "Concerning Kedar and the kingdoms of Hazor, which Nebuchadnezzar king of Babylon defeated.\nThus says Yahweh:\n“Rise up, advance against Kedar,\nand lay waste the people of the east!",
+      "dynamic": "Concerning Kedar and the tribal kingdoms of Hazor, which King Nebuchadnezzar of Babylon defeated.\nThis is what Yahweh says:\n“Rise up and march against Kedar,\nand devastate the peoples of the east!",
+      "exegetical_note": "Preceded by a Masoretic setumah (with an internal WLC paseq), opens the Arabian desert oracle (MT 49:28–33 = Swete LXX Jer.30:6–11, positioned BEFORE Damascus in Swete LXX!). Contains a Masoretic Ketiv/Qere: Ketiv נבוכדראצור vs. Qere נְבוּכַדְרֶאצַּר (H5019, Jeremiah’s Babylonian-faithful -r- spelling of Akkadian Nabû-kudurri-uṣur; all primary tiers follow Qere; OAV reflects Nebuchadrezzar while OLV/ODV harmonize with Nebuchadnezzar across Jeremiah). Addresses nomadic Arab confederation קֵדָר (‘Kedar’, H6938, 12× OT, 3× in Jeremiah [2:10; here bis]) and oasis settlements חָצוֹר (‘Hazor’, H2674—desert enclosures of NW Arabia, NOT Galilean Hazor; Swete LXX Jer.30:6 renders common noun βασιλίσσῃ τῆς αὐλῆς ‘queen of the courtyard’!). Historical anchor: Nebuchadnezzar’s Arab campaign of 599/598 BCE recorded in the Babylonian Chronicle (BM 21946)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JER-49-P4",
+      "is_poetry": true,
+      "analytical": "Their tents and their flocks they will take;\ntheir tent-curtains and all their equipment and their camels they will carry-off for themselves;\nand they will shout against them, ‘Terror on-every-side!’",
+      "literary": "They will seize their tents and their flocks;\ntheir tent curtains, all their gear, and their camels they will carry off for themselves,\nand shout out against them, ‘Terror on every side!’",
+      "dynamic": "Invaders will seize their tents and their flocks;\nthey will haul away their tent curtains, all their belongings, and their camels as plunder,\nshouting over them, ‘Terror is on every side!’",
+      "exegetical_note": "Catalogs the movable wealth of desert pastoralists—tents (אָהֳלֵיהֶם), flocks (צֹאנָם), woven tent curtains (יְרִיעוֹתֵיהֶם, H3407, cf. Song 1:5 ‘curtains of Kedar’!), utensils/gear (כְּלֵיהֶם), and camels (גְמַלֵּיהֶם)—and punctuates the raid with Jeremiah’s chilling trademark war-cry מָגוֹר מִסָּבִיב (‘Terror on every side!’, H4032 מָגוֹר, 8× OT, 5× in Jeremiah [6:25; 20:3, 10; 46:5; here!]; Swete LXX Jer.30:7 renders ἀπώλειαν κυκλόθεν ‘destruction round about’)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JER-49-P4",
+      "is_poetry": true,
+      "analytical": "Flee, wander-far exceedingly, make-deep to dwell, O inhabitants of Hazor—\ndeclaration of YHWH!\nFor Nebuchadrezzar king of Babylon has counseled counsel against you,\nand has planned a plan against you!",
+      "literary": "Flee! Wander far away! Retreat deep into hiding, O dwellers of Hazor—\ndeclares Yahweh!\nFor Nebuchadnezzar king of Babylon has formed a plan against you,\nand devised a scheme against you.",
+      "dynamic": "Run! Flee far away and hide deep in the desert, you people of Hazor,\ndeclares Yahweh!\nFor King Nebuchadnezzar of Babylon has drawn up a battle plan against you\nand hatched a plot to strike you!",
+      "exegetical_note": "Contains a Masoretic Ketiv/Qere on the second prepositional phrase: Ketiv עליהם (‘against them’) vs. Qere עֲלֵיכֶם (‘against you [pl.]’, harmonizing with עֲלֵיכֶם earlier in the same line and Swete LXX Jer.30:8 ἐφ᾽ ὑμᾶς; all primary tiers follow Qere). Echoes v. 8’s urgent warning הֶעְמִיקוּ לָשֶׁבֶת (‘make deep to dwell’, H6009) and v. 20’s cognate verbs יָעַץ … עֵצָה וְחָשַׁב … מַחֲשָׁבָה (note Swete LXX Jer.30:8 omits נְאֻם־יְהוָה and the personal name Nebuchadnezzar, reading simply βασιλεὺς Βαβυλῶνος)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "JER-49-P4",
+      "is_poetry": true,
+      "analytical": "Rise-up, go-up against a nation at-ease, dwelling in security—\ndeclaration of YHWH—\nneither double-doors nor bar [belong] to it;\nalone they dwell!",
+      "literary": "Rise up, march against a tranquil nation living secure—\ndeclares Yahweh—\na people with neither double gates nor bars,\nliving apart by themselves.",
+      "dynamic": "Rise up and march against a carefree nation living in quiet security,\ndeclares Yahweh—\na people with no walled gates and no iron bars,\nsettled all by themselves in isolation!",
+      "exegetical_note": "Summons Babylon’s strike force against an unfortified desert people living שְׁלֵיו יוֹשֵׁב לָבֶטַח (‘at ease, dwelling in security’, H7961 שָׁלֵו, 8× OT, sole occurrence in Jeremiah; BDB בֶּטַח I H983) with neither double-leaved gates (דְלָתַיִם, dual of דֶּלֶת H1817) nor locking crossbar (בְרִיחַ H1280; cf. Ezek 38:11!)—dwelling בָּדָד (‘alone/isolated’, H910, 10× OT, 2× in Jeremiah [15:17; here]). Swete LXX Jer.30:9 shifts the imperatives to singular (ἀνάστηθι καὶ ἀνάβηθι), omits נְאֻם־יְהוָה, and expands the security list to three items (οὐκ εἰσὶν θύραι, οὐ βάλανοι, οὐ μοχλοί ‘neither doors, nor bolts, nor bars’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "JER-49-P4",
+      "is_poetry": true,
+      "analytical": "And their camels will become booty,\nand [the] multitude of their livestock plunder;\nand I will scatter them to every wind—those-clipped of edge [temples]—\nand from all its sides I will bring their calamity—declaration of YHWH!",
+      "literary": "Their camels will become plunder,\nand their vast herds of livestock will be taken as spoil;\nI will scatter to every wind those who clip the edges of their hair,\nand from every direction I will bring their calamity—declares Yahweh.",
+      "dynamic": "Their camels will be carried off as plunder,\nand their vast herds of livestock seized as war booty!\nI will scatter to every wind these desert tribes who trim the edges of their hair,\nand bring disaster down on them from every direction, declares Yahweh.",
+      "exegetical_note": "Identifies the desert tribes with Jeremiah’s recurring ethnographic phrase קְצוּצֵי פֵאָה (‘those clipped of edge/corner [of their hair/temples]’, H7112 קָצַץ, 14× OT, 3× in Jeremiah [9:25; 25:23; here], alluding to a traditional Arabian hairstyle distinct from Israel’s Torah prohibition in Lev 19:27; Swete LXX Jer.30:10 paraphrases κεκραμένους πρὸ προσώπου αὐτῶν ‘shorn before their face’). Pairs וַהֲמוֹן מִקְנֵיהֶם (‘the multitude/wealth of their livestock’, H1995 + H4735) with Piel וְזֵרִתִים (‘I will winnow/scatter them’, H2219 זָרָה) and BDB עֵבֶר I (H5676 ‘side/region’)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "JER-49-P4",
+      "is_poetry": true,
+      "analytical": "And Hazor will become a lair of jackals,\na desolation until eternity;\nno man will dwell there,\nand no son of man [mortal] will sojourn in her.”",
+      "literary": "Hazor will become a haunt of jackals,\na wasteland forever;\nno one will dwell there,\nno mortal will settle in it.”",
+      "dynamic": "Hazor will turn into a den of jackals,\na desolate wasteland forever;\nno one will ever live there again,\nand no human being will settle in it.”",
+      "exegetical_note": "Closed by a Masoretic setumah, seals the Kedar/Hazor oracle with Jeremiah’s haunting desolation motif מְעוֹן תַּנִּים (‘lair of jackals’, BDB מָעוֹן I H4583 + BDB תַּן H8577a ‘jackal’, distinct from תַּנִּין H8577b ‘sea-monster’; cf. 9:10; 10:22; 51:37; Swete LXX Jer.30:11 renders διατριβὴ στρουθῶν ‘haunt of ostriches’ and again renders Hazor as ἡ αὐλή ‘the courtyard’). Features #3 of Jeremiah’s 5 non-titular occurrences of בֶּן־אָדָם (‘son of man / mortal’, H1121 + H120; cf. 49:18; 50:40; 51:43)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "JER-49-P5",
+      "is_poetry": false,
+      "analytical": "That which came [as the] word of YHWH to Jeremiah the prophet concerning Elam, in [the] beginning of [the] reign of Zedekiah king of Judah, saying:",
+      "literary": "The word of Yahweh that came to Jeremiah the prophet concerning Elam, at the beginning of the reign of Zedekiah king of Judah, saying:",
+      "dynamic": "This is the message from Yahweh that came to Jeremiah the prophet concerning Elam at the beginning of the reign of King Zedekiah of Judah:",
+      "exegetical_note": "Preceded by a Masoretic setumah, this prose superscription dates the Elam oracle to 597/596 BCE (בְּרֵאשִׁית מַלְכוּת צִדְקִיָּה, Zedekiah’s accession year after Jehoiachin’s deportation). CRITICAL SWETE LXX MACRO-SHIFT: in Swete LXX, Elam stands FIRST among all the Oracles Against the Nations right after MT 25:13! Swete LXX Jer.25:14 opens with the collection heading Ἃ ἐπροφήτευσεν Ἰερεμίας ἐπὶ τὰ ἔθνη τὰ Αἰλάμ, puts MT 49:35–39 at Swete Jer.25:15–19, and places MT 49:34’s historical date formula AFTER the oracle at Swete Jer.26:1 (ἐν ἀρχῇ βασιλεύοντος Σεδεκίον βασιλέως ἐγένετο ὁ λόγος οὗτος περὶ Αἰλάμ)! Note עֵילָם (BDB עֵילָם I H5867a, ancient kingdom of SW Iran centered on Susa)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "JER-49-P5",
+      "is_poetry": true,
+      "analytical": "Thus says YHWH of hosts:\n“Behold, I [am] shattering [the] bow of Elam,\n[the] chief [first-part] of their might!",
+      "literary": "Thus says Yahweh of hosts:\n“Look, I am breaking the bow of Elam,\nthe mainstay of their might.",
+      "dynamic": "This is what Yahweh of armies says:\n“Watch! I am snapping the bow of Elam in two,\nthe very source of their military might!",
+      "exegetical_note": "Corresponds to Swete LXX Jer.25:15 (which omits צְבָאוֹת and shifts Qal participle הִנְנִי שֹׁבֵר ‘I am breaking’ to passive aorist Συνετρίβη τὸ τόξον Αἰλάμ ‘the bow of Elam has been shattered’). Strikes Elam’s signature military arm—archery (קֶשֶׁת עֵילָם, cf. Isa 22:6)—calling it רֵאשִׁית גְּבוּרָתָם (‘the chief/choicest part of their might’, H7225 + H1369), forming a crisp lexical bridge with בְּרֵאשִׁית (‘in the beginning’) in v. 34."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "JER-49-P5",
+      "is_poetry": true,
+      "analytical": "And I will bring against Elam four winds\nfrom [the] four ends of the heavens,\nand I will scatter them to all these winds;\nand there will not be the nation\nwhere [the] banished-ones of Elam will not come there!",
+      "literary": "I will bring upon Elam the four winds\nfrom the four horizons of heaven,\nand scatter them to all those winds;\nthere will not be a nation\nwhere the exiles of Elam do not go.",
+      "dynamic": "I will unleash four fierce winds against Elam\nfrom the four corners of the sky,\nand scatter its people to every single wind;\nnot a nation on earth will fail to receive\nthe scattered refugees of Elam!",
+      "exegetical_note": "Contains a famous Masoretic Ketiv/Qere on the final word: Ketiv עולם (‘forever / eternity’) vs. Qere עֵילָם (‘Elam’, H5867, confirmed by context and Swete LXX Jer.25:16 οἱ ἐξωσμένοι Αἰλάμ ‘the banished ones of Elam’; all primary tiers follow Qere). Picturing cosmic dispersion from all directions (אַרְבַּע רוּחוֹת מֵאַרְבַּע קְצוֹת הַשָּׁמַיִם, cf. Zech 2:10; Dan 8:8; Matt 24:31), employs Piel וְזֵרִתִים (זָרָה H2219 ‘scatter/winnow’) and Niphal participle construct נִדְּחֵי (‘the outcasts/banished ones of’, H5080)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "JER-49-P5",
+      "is_poetry": true,
+      "analytical": "And I will shatter [dismay] Elam before their enemies\nand before those-seeking their life [soul];\nand I will bring upon them evil [calamity]—[the] burning of my anger—declaration of YHWH;\nand I will send after them the sword\nuntil my finishing them!",
+      "literary": "I will shatter Elam’s nerve before their foes\nand before those who hunt their lives;\nI will unleash calamity upon them, the blaze of my anger—declares Yahweh—\nand dispatch the sword behind them\nuntil I have wiped them out.",
+      "dynamic": "I will terrify and shatter Elam before their enemies\nand before those determined to kill them!\nI will bring calamity down on them in my blazing anger, declares Yahweh,\nand I will send the sword hunting right behind them\nuntil I have completely wiped them out!",
+      "exegetical_note": "Marked by two WLC paseqs, heaps up Jeremiah’s classic judgment idioms: Hiphil וְהַחְתַּתִּי (חָתַת H2865 ‘shatter/dismay’), מְבַקְשֵׁי נַפְשָׁם (‘those seeking their life’, cf. 44:30; 46:26), חֲרוֹן אַפִּי (‘burning of my anger’, H2740 + BDB אַף I H639), and pursuing sword until כַּלּוֹתִי (Piel infinitive of כָּלָה I H3615 ‘bring to an end/consume’, cf. 9:15). Swete LXX Jer.25:17 trims several clauses (omitting רָעָה and נְאֻם־יְהוָה, merging ‘their enemies’ and ‘those seeking their life’, and adding personal pronoun τὴν μάχαιράν μου ‘my sword’)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "JER-49-P5",
+      "is_poetry": true,
+      "analytical": "And I will set my throne in Elam,\nand I will destroy from there king and officials—\ndeclaration of YHWH!",
+      "literary": "I will set my throne in Elam,\nand wipe out king and officials from that place—\ndeclares Yahweh.",
+      "dynamic": "I will plant my own throne right in Elam,\nand wipe out both king and officials from that land,\ndeclares Yahweh.",
+      "exegetical_note": "Assertively claims Yahweh’s universal kingship beyond Judah’s borders—וְשַׂמְתִּי כִסְאִי בְּעֵילָם (‘I will set my throne in Elam’, BDB שׂוּם I H7760 + כִּסֵּא H3678; compare Nebuchadnezzar setting his throne in Tahpanhes in 43:10!). Swete LXX Jer.25:18 matches θήσω τὸν θρόνον μου ἐν Αἰλάμ, softens Hiphil וְהַאֲבַדְתִּי (‘I will destroy’, H6 אָבַד) to ἐξαποστελῶ (‘I will send away/banish’), and omits נְאֻם־יְהוָה."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "JER-49-P5",
+      "is_poetry": true,
+      "analytical": "Yet it will happen in [the] latter days:\nI will turn-back [restore] the fortunes [captivity] of Elam—declaration of YHWH.”",
+      "literary": "Yet in days still ahead\nI will turn back the fortunes of Elam—declares Yahweh.”",
+      "dynamic": "Yet in the days to come,\nI will restore the fortunes of Elam, declares Yahweh.”",
+      "exegetical_note": "Closed by a Masoretic setumah (with an internal WLC paseq), contains TWO Masoretic Ketiv/Qere pairs: (1) Ketiv אשוב (‘I will turn back [Qal]’) vs. Qere אָשִׁיב (‘I will restore [Hiphil]’, H7725); (2) Ketiv שבית vs. Qere שְׁבוּת (‘fortunes/captivity’, H7622); all primary tiers follow Qere on both. Strikingly, unlike the restoration promises for Egypt (46:26), Moab (48:47), and Ammon (49:6)—all absent from Swete LXX—this closing promise for Elam IS preserved in Swete LXX Jer.25:19 (καὶ ἔσται ἐπ᾽ ἐσχάτου τῶν ἡμερῶν καὶ ἀποστρέψω τὴν αἰχμαλωσίαν Αἰλάμ, λέγει Κύριος), foreshadowing Elamites hearing the gospel at Pentecost in Acts 2:9!"
+    }
+  ]
+}

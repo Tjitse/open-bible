@@ -1,0 +1,314 @@
+{
+  "book_code": "1SA",
+  "book_name": "1 Samuel",
+  "chapter": 30,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1SA-30-P1",
+      "title": "Amalekites Raid and Burn Ziklag",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "1SA-30-P2",
+      "title": "David Inquires of Yahweh and Rescues the Captives",
+      "start_verse": 7,
+      "end_verse": 20
+    },
+    {
+      "id": "1SA-30-P3",
+      "title": "David’s Statute on Sharing the Plunder",
+      "start_verse": 21,
+      "end_verse": 25
+    },
+    {
+      "id": "1SA-30-P4",
+      "title": "David Sends Gifts to the Elders of Judah",
+      "start_verse": 26,
+      "end_verse": 31
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1SA-30-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, at [the] coming of David and his men [to] Ziklag on the third day, that [the] Amalekite[s] had made-a-raid against [the] Negeb and against Ziklag, and had struck Ziklag and burned it with fire,",
+      "literary": "When David and his men arrived at Ziklag on the third day, the Amalekites had already raided the Negeb and Ziklag. They had struck Ziklag and put it to the torch,",
+      "dynamic": "Three days later, when David and his men arrived back at Ziklag, they discovered that the Amalekites had raided the Negeb and Ziklag. They had attacked Ziklag and burned it to the ground,",
+      "exegetical_note": "WLC paragraph start (first of 8 in ch. 30: vv. 1, 7, 13, 22, 23, 25, 26, 29) opening the Ziklag crisis—occurring simultaneously with Saul’s final battle at Mount Gilboa roughly 60 miles to the north! CHAPTER 30 AUDIT & VERIFIED QUMRAN BOUNDS: 31 verses (all prose), 487 WLC tokens, strictly 4× H3068 (יְהוָה: vv. 6, 8, 23, 26 — YHWH in OAV, Yahweh in OLV/ODV), 2× H430 (אֱלֹהִים at vv. 6, 15), 1 Masoretic Ketiv/Qere pair (v. 6), and 31/31 Swete LXX (Codex Vaticanus [B]) aligned. STRICT DSS BOUNDS: Only 4QSamᵃ (4Q51, DJD XVII) survives in ch. 30, strictly at vv. 22–31 (NOT extant at vv. 1–21). LEXICAL & TEXTUAL NOTES: Three days’ march from Aphek (29:1, 11) matches the distance (~55–60 miles) south to Ziklag (צִקְלַג H6860). Collective singular gentilic וַעֲמָלֵקִי (‘and the Amalekite[s]’) governs plural qatal פָשְׁטוּ (‘had made a raid,’ פָּשַׁט H6584, retaliating for David’s raids in 27:8). Note Swete LXX (B) accidentally corrupts the first occurrence of Ziklag into Κεειλὰ (‘Keilah’) before reading Σεκελάκ twice in the same verse."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1SA-30-P1",
+      "is_poetry": false,
+      "analytical": "and had taken-captive the women who [were] in it, from small even-to great; they did not put-to-death anyone, but drove [them] off and went on their way.",
+      "literary": "and carried off the women who were in it, from the least to the greatest. They had put no one to death, but drove them away and went on their journey.",
+      "dynamic": "and had seized the women there, young and old alike. Yet they had not killed a single person; instead, they drove them off as captives and left.",
+      "exegetical_note": "Merism מִקָּטֹן וְעַד־גָּדוֹל (‘from small to great’ = ‘young and old alike’) clarifies that הַנָּשִׁים (‘the women’) stood alongside children and households (explicitly named in v. 3; Swete LXX [B] harmonizes with καὶ πάντα τὰ ἐν αὐτῇ ‘and all who were in it,’ and adds καὶ γυναῖκα ‘nor woman’ after ‘no man’). The startling parenthetical clause לֹא הֵמִיתוּ אִישׁ (‘they did not put anyone to death’) contrasts dramatically with David’s own earlier extermination raids against the Amalekites (27:8–9, 11) and sets up the providential rescue of every family member alive (vv. 18–19)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1SA-30-P1",
+      "is_poetry": false,
+      "analytical": "And David and his men came to the city, and behold, [it was] burned with fire, and their wives and their sons and their daughters had been taken-captive.",
+      "literary": "When David and his men reached the town, there it stood—burned with fire, and their wives, sons, and daughters carried into captivity.",
+      "dynamic": "When David and his men reached the town, they found it lying in charred ruins, and their wives, sons, and daughters all gone into captivity.",
+      "exegetical_note": "Presentative particle וְהִנֵּה (‘and behold!’) shifts the viewpoint directly through the eyes of David and his exhausted troops as they crest the approach to Ziklag, confronting the passive participle שְׂרוּפָה בָּאֵשׁ (‘burned with fire’) and Niphal נִשְׁבּוּ (‘had been carried off captive,’ שָׁבָה H7617). Note singular verb וַיָּבֹא agreeing with the first compound subject (‘David and his men’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1SA-30-P1",
+      "is_poetry": false,
+      "analytical": "Then David and the people who [were] with him lifted-up their voice and wept until there was not in them strength to weep.",
+      "literary": "Then David and the people with him lifted their voices and wept until no strength remained in them to weep.",
+      "dynamic": "David and the men with him broke down and wept aloud until they had no strength left to cry.",
+      "exegetical_note": "Strictly overrides TWO automated OSHB gloss traps: הָעָם (‘kinsman’ → the people/troops, H5971; rendered οἱ ἄνδρες ‘the men’ in Swete LXX [B]) and homograph כֹּחַ (‘chameleon’ → strength, כֹּחַ I H3581, just as in 28:20, 22!). The stark understatement עַד אֲשֶׁר אֵין־בָּהֶם כֹּחַ לִבְכּוֹת (‘until there was no strength left in them to weep’) captures the absolute nadir of David’s wilderness exile."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1SA-30-P1",
+      "is_poetry": false,
+      "analytical": "And [the] two wives of David had been taken-captive: Ahinoam the Jezreelitess, and Abigail [the] wife of Nabal the Carmelite.",
+      "literary": "Both of David’s wives were among the captives: Ahinoam the Jezreelitess, and Abigail, widow of Nabal the Carmelite.",
+      "dynamic": "David’s own two wives had been captured as well—Ahinoam from Jezreel and Abigail, the widow of Nabal from Carmel.",
+      "exegetical_note": "Recalls the two marriages formed during David’s wilderness refuge (25:42–43; 27:3): אֲחִינֹעַם הַיִּזְרְעֵלִית (‘Ahinoam the Jezreelitess,’ from Judean Jezreel in the southern hill country, Josh 15:56—corrupted to Ἰσραηλεῖτις ‘Israelitess’ in Swete LXX [B]) and אֲבִיגַיִל אֵשֶׁת נָבָל הַכַּרְמְלִי (‘Abigail wife/widow of Nabal the Carmelite,’ where Hebrew אֵשֶׁת ‘wife of’ idiomatically identifies her as Nabal’s former wife/widow after his death in 25:38). Overrides automated OSHB etymological glosses on Ahinoam (H293) and Abigail (H26)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1SA-30-P1",
+      "is_poetry": false,
+      "analytical": "And it was exceedingly distressing to David, for the people spoke of stoning him, because [the] soul of all the people was bitter, each man over his sons and over his daughters; but David strengthened-himself in YHWH his God.",
+      "literary": "David was deeply troubled, for the people talked of stoning him—for the soul of all the people was bitter, each man grieving for his sons and daughters. Yet David fortified himself in Yahweh his God.",
+      "dynamic": "David faced a desperate crisis, for his men were talking about stoning him; every one of them was consumed with bitterness over his sons and daughters. Still, David drew fresh courage from Yahweh his God.",
+      "exegetical_note": "THEOLOGICAL HINGE OF CHAPTERS 28–31! Contains H3068 #1 of 4 and H430 #1 of 2 in ch. 30 (בַּיהוָה אֱלֹהָיו: YHWH in OAV, Yahweh in OLV/ODV). MASORETIC KETIV/QERE (30:6 — sole K/Q pair in ch. 30): Ketiv writes defective singular בנו (‘his son’) while Qere reads plural בָּנָיו (‘his sons,’ H1121, matching plural בְּנֹתָיו ‘his daughters’ and Swete LXX [B] τοὺς υἱοὺς αὐτοῦ); primary tiers follow Qere. CRITICAL OSHB LEXICAL MIS-TAG: Qal 3fs verb מָרָה is wrongly linked to H4784 (מָרָה ‘be rebellious’) in WLC/OSHB, whereas here it is unmistakably מָרַר (H4843, ‘was bitter,’ rendered κατώδυνος ‘deeply grieved’ in Swete LXX [B]; cf. 1:10; 22:2; Ruth 1:13, 20)! Also overrides automated glosses on הָעָם (2×, ‘kinsman’ → the people) and עַל (2×, ‘forasmuch as’ → over/for). Hithpael וַיִּתְחַזֵּק (‘strengthened himself,’ חָזַק H2388; echoing Jonathan strengthening David’s hand in God at 23:16) provides the unforgettable spiritual foil to Saul’s collapse at Endor (28:6–7, 20): when facing identical distress (צַר־לִי 28:15 // וַתֵּצֶר לְדָוִד 30:6), Saul turns to a medium, whereas David turns directly to Yahweh his God."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1SA-30-P2",
+      "is_poetry": false,
+      "analytical": "And David said to Abiathar the priest, son of Ahimelech, “Bring-near, please, to me the ephod.” And Abiathar brought-near the ephod to David.",
+      "literary": "David turned to Abiathar the priest, son of Ahimelech, and said, “Bring the ephod near to me.” So Abiathar carried the ephod to David.",
+      "dynamic": "David asked the priest Abiathar, son of Ahimelech, “Please bring me the ephod.” Abiathar brought the ephod over to him.",
+      "exegetical_note": "WLC paragraph start (second of 8 in ch. 30). Locked glossary term אֵפוֹד (H646, ‘ephod’ in all three tiers, 2× here)—the sacred priestly vestment bearing the breastpiece with the Urim and Thummim (Exod 28:6–30), rescued by Abiathar when he fled Saul’s massacre of the priests at Nob (22:20; 23:6, 9). Hiphil imperative with paragogic-he הַגִּישָׁה־נָּא (‘bring near, please’) initiates lawful covenantal inquiry—the exact channel closed to Saul in 28:6. Note that Swete LXX (B) omits the execution clause וַיַּגֵּשׁ אֶבְיָתָר אֶת־הָאֵפֹד אֶל־דָּוִד (‘and Abiathar brought the ephod to David’). Overrides automated etymological glosses on Abiathar (H54) and Ahimelech (H288)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1SA-30-P2",
+      "is_poetry": false,
+      "analytical": "And David inquired of YHWH, saying, “Shall I pursue after this raiding-band? Shall I overtake it?” And he said to him, “Pursue, for overtaking you shall overtake, and rescuing you shall rescue.”",
+      "literary": "David inquired of Yahweh, “Shall I pursue this raiding band? Shall I overtake them?” He replied, “Pursue them; you will certainly catch them and without fail rescue all.”",
+      "dynamic": "David asked Yahweh, “Should I go after these raiders? Can I catch them?” He replied, “Go after them! You will certainly catch up to them and bring everyone back safely.”",
+      "exegetical_note": "Contains H3068 #2 of 4 in ch. 30 (בַּיהוָה: YHWH in OAV, Yahweh in OLV/ODV). Contrasts starkly with 28:6: whereas Saul ‘inquired of Yahweh, and Yahweh did not answer him,’ David receives an immediate, resounding oracle sealed by two emphatic infinitive-absolute constructions: הַשֵּׂג תַּשִּׂיג (‘overtaking you shall overtake,’ נָשַׂג H5381) and וְהַצֵּל תַּצִּיל (‘and rescuing you shall rescue,’ Hiphil נָצַל H5337—strictly overriding the automated OSHB gloss ‘strip; plunder’!). Noun הַגְּדוּד (H1416, ‘raiding band / marauding troop’) is transliterated directly as τοῦ γεδδοὺρ in Swete LXX (B) (and again in vv. 15, 23!)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1SA-30-P2",
+      "is_poetry": false,
+      "analytical": "So David went, he and [the] six hundred men who [were] with him, and they came to [the] wadi [stream-bed] of Besor; and the ones remaining-behind stood-still [stayed].",
+      "literary": "So David departed with the six hundred men accompanying him; when they reached Wadi Besor, those remaining behind stayed there.",
+      "dynamic": "So David set out with the six hundred men who were with him, and they reached Wadi Besor, where some of the men stayed behind.",
+      "exegetical_note": "Toponym נַחַל הַבְּשׂוֹר (‘the Wadi/Brook Besor,’ H5158 + H1308; Swete LXX [B] χειμάρρου Βοσόρ) identifies the broad seasonal torrent-valley (modern Nahal Besor / Wadi Ghazzeh) cutting across the northwestern Negeb south of Ziklag toward the Mediterranean coast. Niphal participle הַנּוֹתָרִים (‘those remaining behind,’ יָתַר H3498) anticipates the 200 exhausted men specified in v. 10. SWETE LXX (B) VARIANT: Reads οἱ τετρακόσιοι (‘the four hundred’) already here in v. 9 (anticipating the 400 who continue the pursuit in v. 10) instead of MT שֵׁשׁ־מֵאוֹת (‘six hundred,’ David’s standard band since 23:13; 27:2)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1SA-30-P2",
+      "is_poetry": false,
+      "analytical": "And David pursued, he and four hundred men; while two hundred men stayed-behind, who were too-exhausted to cross-over [the] wadi of Besor.",
+      "literary": "David kept up the chase with four hundred men, while two hundred remained behind, too spent to cross over Wadi Besor.",
+      "dynamic": "David pressed on in pursuit with four hundred men, while two hundred stayed behind because they were too exhausted to cross Wadi Besor.",
+      "exegetical_note": "Having just completed a grueling three-day forced march from Aphek to Ziklag (v. 1) followed by hours of bitter weeping (v. 4), one-third of David’s band collapses at the steep canyon crossing. Rare Piel verb פִּגְּרוּ (פָּגַר H6296, ‘were utterly exhausted / too faint,’ occurring only here and v. 21 in the entire Hebrew Bible; compare noun פֶּגֶר ‘corpse’) conveys bone-deep physical collapse. Swete LXX (B) renders the clause ‘and the rest pursued with four hundred men, while two hundred men remained behind who sat down on the far side of the torrent Besor.’"
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1SA-30-P2",
+      "is_poetry": false,
+      "analytical": "And they found an Egyptian man in the open-field and brought him to David; and they gave to him bread, and he ate, and they gave-him-to-drink water.",
+      "literary": "In the open field they came across an Egyptian and led him to David. They offered him bread to eat and poured him water to drink,",
+      "dynamic": "Out in the open country, David’s men came upon an Egyptian and brought him to David. They gave him bread to eat and water to drink,",
+      "exegetical_note": "Providential encounter in the wilderness: without a guide, tracking nomadic Amalekite raiders across the vast Negeb would have been nearly impossible. Notice David’s humane instinct—feeding the starving stranger (לֶחֶם ‘bread/food’ and Hiphil וַיַּשְׁקֻהוּ מָיִם ‘caused him to drink water’) before interrogating him (v. 13), standing in quiet contrast to the ruthless Amalekite master who left him to die. Swete LXX (B) expands slightly with καὶ ἄγουσιν αὐτὸν πρὸς Δαυεὶδ ἐν ἀγρῷ (‘and led him to David in the field’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1SA-30-P2",
+      "is_poetry": false,
+      "analytical": "And they gave to him a slice [piece] of a pressed-fig-cake and two clusters-of-raisins, and he ate, and his spirit returned to him; for he had not eaten bread and had not drunk water three days and three nights.",
+      "literary": "along with a slice of pressed fig cake and two raisin clusters. After eating, his spirit returned to him, for he had neither eaten bread nor drunk water for three days and three nights.",
+      "dynamic": "along with a piece of pressed fig cake and two bunches of raisins. Once he had eaten, his strength returned, because he had gone three days and three nights without food or water.",
+      "exegetical_note": "Strictly overrides TWO automated OSHB gloss traps: פֶלַח (פֶּלַח H6400a, ‘slice/piece’ of pressed fruit—NOT homograph ‘mill-stone,’ cf. Song 4:3; rendered κλάσμα παλάθης in Swete LXX [B]) and שָׁתָה (‘drink; is; drunk’ → ‘drunk’ as past participle of drink, H8354). Compact high-energy wilderness rations—דְּבֵלָה (‘cake of pressed figs,’ H1690) and צִמֻּקִים (‘clusters of raisins,’ H6778; recall Abigail’s identical provisions in 25:18)—rapidly revive him: וַתָּשָׁב רוּחוֹ אֵלָיו (literally ‘and his spirit/breath returned to him,’ רוּחַ H7307, identical to Samson’s revival in Judg 15:19). Note that Swete LXX (B) omits וּשְׁנֵי צִמֻּקִים (‘and two clusters of raisins’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1SA-30-P2",
+      "is_poetry": false,
+      "analytical": "And David said to him, “To whom [do] you [belong], and from where [are] you?” And he said, “An Egyptian youth [am] I, a servant to an Amalekite man; and my master abandoned me because I fell-sick today three [days ago].",
+      "literary": "David questioned him, “Whose man are you, and from what place do you come?” He replied, “I am a young Egyptian, a servant to an Amalekite. My master deserted me because I fell ill three days ago.",
+      "dynamic": "David asked him, “Who do you belong to, and where have you come from?” He replied, “I am an Egyptian youth, the slave of an Amalekite. My master abandoned me three days ago when I fell ill.",
+      "exegetical_note": "WLC paragraph start (third of 8 in ch. 30). CRITICAL OSHB GLOSS OVERRIDE: Qal wayyiqtol וַיַּעַזְבֵנִי is עָזַב I (H5800a, ‘abandoned/forsook me’; Swete LXX [B] κατέλιπέν με), strictly overriding the erroneous automated homograph gloss ‘restore; repair’ (עָזַב II, Neh 3:8)! Temporal idiom הַיּוֹם שְׁלֹשָׁה (literally ‘today [makes] three’ = ‘three days ago,’ rendered σήμερον τριταῖος in Swete LXX [B], cf. 9:20) pinpoints the exact timing of the Amalekite withdrawal from Ziklag right as David marched south (v. 1)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1SA-30-P2",
+      "is_poetry": false,
+      "analytical": "We made-a-raid [against the] Negeb of the Cherethites and against that which [belongs] to Judah and against [the] Negeb of Caleb, and Ziklag we burned with fire.”",
+      "literary": "We raided the Negeb of the Cherethites, the district belonging to Judah, and the Negeb of Caleb, and we set Ziklag on fire.”",
+      "dynamic": "We had raided the Negeb of the Cherethites, the territory of Judah, and the Negeb of Caleb, and we burned Ziklag to the ground.”",
+      "exegetical_note": "Continues and closes the Egyptian’s testimony from v. 13. Strictly overrides automated OSHB gloss ‘forasmuch as’ on both occurrences of עַל (H5921, ‘against / upon’). Maps three southern regions swept by the Amalekite raid: (1) נֶגֶב הַכְּרֵתִי (‘the Negeb of the Cherethites,’ H3774, an Aegean/Cretan coastal people allied with the Philistines in the southwestern Negeb, cf. Ezek 25:16; Zeph 2:5; Swete LXX [B] Χολθεί), (2) Judean southern districts, and (3) נֶגֶב כָּלֵב (‘the Negeb of Caleb,’ the Calebite clan territory around Hebron and Carmel, Josh 14:13–14; 1 Sam 25:3—corrupted to Γελβοῦε ‘Gilboa’ in Swete LXX [B]!)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1SA-30-P2",
+      "is_poetry": false,
+      "analytical": "And David said to him, “Will you bring-me-down to this raiding-band?” And he said, “Swear to me by God that you will neither put-me-to-death nor deliver-me-up into [the] hand of my master, and I will bring-you-down to this raiding-band.”",
+      "literary": "David asked him, “Will you take me down to this raiding band?” He answered, “Swear to me by God that you will neither put me to death nor surrender me into my master’s hand, and I will lead you down to this band.”",
+      "dynamic": "David asked him, “Will you guide me down to this raiding party?” The young man answered, “Swear to me by God that you will not kill me or hand me back over to my master, and I will lead you right to them.”",
+      "exegetical_note": "Contains H430 #2 of 2 in ch. 30 (בֵאלֹהִים ‘by God’—generic divine title natural on the lips of a non-Israelite Egyptian seeking a binding oath). Niphal imperative with paragogic-he הִשָּׁבְעָה (‘Swear!’) followed by double oath-negation אִם … וְאִם (‘surely you will neither… nor…’). Note the poignant Torah resonance behind the runaway slave’s plea: Deut 23:16–17 (Eng. 23:15–16) expressly forbade returning an escaped slave to his master! Hiphil תַּסְגִּרֵנִי (סָגַר H5462, ‘hand me over / extradite me’) echoes the same verb David feared from Keilah in 23:11–12. Swete LXX (B) again transliterates הַגְּדוּד as τὸ γεδδοὺρ (2×)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1SA-30-P2",
+      "is_poetry": false,
+      "analytical": "So he brought-him-down, and behold, [they were] spread-out over [the] face of all the land, eating and drinking and celebrating-a-feast because-of all the great plunder which they had taken from [the] land of [the] Philistines and from [the] land of Judah.",
+      "literary": "So he took him down, and there they lay scattered across the face of the land, eating, drinking, and making festival over the vast spoil seized from Philistine territory and from the land of Judah.",
+      "dynamic": "So he guided David down, and there they were, scattered all across the countryside, eating, drinking, and celebrating over the massive haul of plunder they had seized from Philistine and Judean territory.",
+      "exegetical_note": "Strictly overrides automated OSHB glosses on Qal passive participle נְטֻשִׁים (נָטַשׁ H5203, here military/spatial ‘spread out loosely / scattered unguarded’—NOT ‘forsaken’; cf. Judg 15:9; 2 Sam 5:18; Swete LXX [B] διακεχυμένοι ‘poured out/sprawled’), עַל (‘forasmuch as’ → over), and שֹׁתִים (‘drink; is; drunk’ → drinking, H8354). Three vivid active participles—אֹכְלִים וְשֹׁתִים וְחֹגְגִים (‘eating and drinking and dancing in festival revelry,’ חָגַג H2287)—depict an unguarded, intoxicated celebration over the combined Philistine and Judean spoil (explaining why David later has extra plunder to send to Judah in vv. 26–31!)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1SA-30-P2",
+      "is_poetry": false,
+      "analytical": "And David struck them from the twilight even-until the evening of the next-day; and not a man escaped from them, except four hundred young men who mounted upon the camels and fled.",
+      "literary": "David struck them from twilight until the following evening. Not one man got away, except four hundred young men who fled on camels.",
+      "dynamic": "David attacked them from twilight until the evening of the following day. Not a single one of them escaped except four hundred young warriors who jumped on camels and got away.",
+      "exegetical_note": "Temporal phrase מֵהַנֶּשֶׁף וְעַד־הָעֶרֶב לְמָחֳרָתָם (‘from the twilight until the evening of their next day’) portrays an intense twenty-four-hour or thirty-six-hour rout: Hebrew נֶשֶׁף (H5399) denotes either evening dusk (allowing a surprise night assault lasting through the next day until sunset) or predawn twilight (reflected in Swete LXX [B] ἀπὸ ἑωσφόρου ‘from dawn,’ cf. Job 7:4). Note the appositional phrase אַרְבַּע מֵאוֹת אִישׁ־נַעַר (‘four hundred young men/fighting retainers,’ matching the size of David’s own pursuing force and underscoring the immense scale of the Amalekite host!). Strictly overrides automated OSHB gloss ‘forasmuch as’ on עַל (H5921)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1SA-30-P2",
+      "is_poetry": false,
+      "analytical": "And David rescued all that Amalek had taken; and his two wives David rescued.",
+      "literary": "David retrieved everything Amalek had carried off; David rescued his own two wives as well.",
+      "dynamic": "David recovered everything the Amalekites had carried off, including his own two wives.",
+      "exegetical_note": "Strictly overrides the automated OSHB gloss ‘strip; plunder’ on BOTH Hiphil occurrences of נָצַל (וַיַּצֵּל … הִצִּיל, H5337, ‘rescued / recovered’), directly echoing Yahweh’s exact promise וְהַצֵּל תַּצִּיל (‘rescuing you shall rescue’) in v. 8! The emphatic fronted repetition וְאֶת־שְׁתֵּי נָשָׁיו הִצִּיל דָּוִד (‘and his two wives David rescued’) closes the personal anxiety introduced in v. 5. Note Swete LXX (B) omits the second explicit ‘David.’"
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1SA-30-P2",
+      "is_poetry": false,
+      "analytical": "And nothing was missing to them, from the small even-to the great, even-to sons and daughters, and from plunder even-to everything that they had taken for themselves; David brought-back the whole.",
+      "literary": "Nothing at all was lost to them—neither least nor greatest, neither sons nor daughters, nor any plunder or goods that had been taken. David brought it all back.",
+      "dynamic": "Nothing was missing—neither young nor old, neither sons nor daughters, nor any of the plunder or possessions that had been stolen from them. David brought back every bit of it.",
+      "exegetical_note": "CRITICAL OSHB HOMOGRAPH GLOSS OVERRIDE: Niphal qatal נֶעְדַּר is עָדַר I (H5737a, ‘be missing / lacking,’ identical to Isa 40:26; Zeph 3:5; rendered οὐ διεφώνησεν ‘none was lost/missing’ in Swete LXX [B])—strictly overriding the bizarre automated homograph gloss ‘hoe; shall not be hoed’ (עָדַר II, Isa 5:6; 7:25)! The sweeping inventory echoes the merism of v. 2 (‘from small to great’) and the grief of v. 3 (‘sons and daughters’), culminating in the emphatic fronted summary הַכֹּל הֵשִׁיב דָּוִד (‘everything David brought back’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1SA-30-P2",
+      "is_poetry": false,
+      "analytical": "And David took all the flock[s] and the herd[s]; they drove [them] before that livestock and said, “This [is] David’s plunder!”",
+      "literary": "David also captured every flock and herd; his followers herded them at the front of the livestock column, calling out, “This is David’s spoil!”",
+      "dynamic": "David also seized all the Amalekite flocks and herds. His men drove those animals ahead of their own recovered livestock and shouted, “This is David’s plunder!”",
+      "exegetical_note": "Syntactically vivid triumphal procession: in addition to recovering their own families and property (v. 19), David seizes the Amalekites’ vast captured flocks and herds (הַצֹּאן וְהַבָּקָר, cf. v. 16), and his victorious troops drive them ahead of הַמִּקְנֶה הַהוּא (‘that livestock,’ i.e., their own recovered animals, or driving that herd at the head of the column), acclaiming it as שְׁלַל דָּוִד (‘David’s plunder’—the royal-leader’s discretionary share from which he will generously gift Judah’s elders in vv. 26–31). Swete LXX (B) smooths the clause by rendering הַמִּקְנֶה הַהוּא twice as τῶν σκύλων (‘ahead of the spoil; and of that spoil it was said, “These are the spoils of David”’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1SA-30-P3",
+      "is_poetry": false,
+      "analytical": "Then David came to [the] two hundred men who had been too-exhausted to go after David, and whom they had caused-to-stay at [the] wadi of Besor; and they came-out to meet David and to meet the people who [were] with him. And David drew-near [to] the people and asked of them concerning peace [well-being].",
+      "literary": "Next David returned to the two hundred men who had been too faint to march behind him and had stayed behind at Wadi Besor. They stepped out to welcome David and the company with him; drawing near the men, David inquired after their well-being.",
+      "dynamic": "When David arrived back at Wadi Besor where the two hundred exhausted men had stayed behind, they came out to welcome David and the troops with him. David went up to the men and greeted them warmly.",
+      "exegetical_note": "Strictly overrides automated OSHB gloss ‘kinsman’ on BOTH occurrences of הָעָם (‘the people / troops,’ H5971). Repeats rare Piel פִּגְּרוּ (‘were too exhausted,’ H6296, from v. 10). Clause וַיִּגַּשׁ דָּוִד אֶת־הָעָם (‘and David drew near to the people,’ using אֶת־ as accusative of motion toward the 200) directly precedes the warm Hebrew greeting idiom וַיִּשְׁאַל לָהֶם לְשָׁלוֹם (literally ‘and he inquired of them for peace/well-being,’ שָׁלוֹם H7965, identical to 10:4; 17:22; Exod 18:7), which contrasts David’s magnanimous spirit with the mean-spirited protest that immediately erupts in v. 22. Note Swete LXX (B) reverses the subject of the greeting (ἠρώτησαν αὐτὸν ‘they greeted him’) and transmits Wadi Besor’s name as Βεανά."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1SA-30-P3",
+      "is_poetry": false,
+      "analytical": "Then every evil man and [man of] worthlessness from the men who had gone with David answered and said, “Because they did not go with me, we will not give to them from the plunder which we rescued, except [to] each man his wife and his children; so let them lead [them] away and go!”",
+      "literary": "Then every evil and worthless man among those who had marched with David spoke out: “Since they did not accompany us, we will give them none of the spoil we retrieved—except that each may take his wife and children, lead them away, and go.”",
+      "dynamic": "Then all the wicked and worthless troublemakers among the men who had marched with David spoke up and protested, “Since they did not go with us, we will not share any of the plunder we recovered with them. Just let each man take his wife and children and leave!”",
+      "exegetical_note": "WLC paragraph start (fourth of 8 in ch. 30) where 4QSamᵃ (4Q51, DJD XVII) RESUMES and continues strictly through the end of the chapter (30:22–31)! LOCKED GLOSSARY PHRASE: כָּל־אִישׁ־רָע וּבְלִיַּעַל (H7451 + H1100, ‘every evil and worthless man,’ sixth and final occurrence of בְּלִיַּעַל in 1 Samuel: 1:16; 2:12; 10:27; 25:17, 25; 30:22; rendered πᾶς ἀνὴρ λοιμὸς καὶ πονηρὸς in Swete LXX [B]). Strictly overrides automated OSHB glosses ‘dwell’ on וַיַּעַן (עָנָה I H6030, ‘answered/spoke up’) and ‘strip; plunder’ on הִצַּלְנוּ (נָצַל H5337, ‘we recovered/rescued’). Note the vivid Hebrew shift from distributive singular עִמִּי (‘with me’—each protester speaking selfishly for himself!) to plural נִתֵּן (‘we will give’); Swete LXX (B) harmonizes to plural μεθ᾽ ἡμῶν (‘with us’) and adds τῶν πολεμιστῶν (‘of the fighting men’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1SA-30-P3",
+      "is_poetry": false,
+      "analytical": "But David said, “You shall not do thus, my brothers, with that which YHWH has given to us, and he has guarded [kept] us and given the raiding-band that came against us into our hand.",
+      "literary": "David answered, “Do not treat this so, my brothers, seeing what Yahweh has bestowed on us! It was he who kept us safe and put the raiding band that attacked us into our hands.",
+      "dynamic": "David answered, “No, my brothers! You must not act like that with what Yahweh has given us. He is the one who protected us and handed over to us the raiding party that attacked us.",
+      "exegetical_note": "WLC paragraph start (fifth of 8 in ch. 30) containing H3068 #3 of 4 in ch. 30 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV); extant in 4QSamᵃ (4Q51, DJD XVII: 30:22–31). Strictly overrides automated OSHB gloss ‘forasmuch as’ on BOTH כֵן (H3651, ‘thus/so’) and עָלֵינוּ (H5921, ‘against us’). Note David’s deeply theological leadership: addressing even the selfish protesters warmly as אֶחָי (‘my brothers,’ omitted in Swete LXX [B]!), he shifts the entire argument from human merit (‘what we recovered,’ v. 22) to divine grace (‘what Yahweh has given us,’ נָתַן יְהוָה לָנוּ)—crediting Yahweh both for protecting them (וַיִּשְׁמֹר אֹתָנוּ, שָׁמַר H8104) and for delivering the raiders into their hand."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1SA-30-P3",
+      "is_poetry": false,
+      "analytical": "And who will listen to you in this matter? For as [the] share [portion] of the one going-down into the battle, so [shall be the] share [portion] of the one staying by the baggage [equipment]; together they shall share-alike.”",
+      "literary": "Who would heed you in this matter? The portion of the man marching down to fight shall match the portion of the man staying with the supplies; together they shall divide it equally.”",
+      "dynamic": "Who is going to agree with you in this matter? The share of the man who stays behind to guard the baggage will be the exact same as the share of the man who goes down into battle—all of them will share alike.”",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII: 30:22–31). CRITICAL OSHB HOMOGRAPH GLOSS OVERRIDES: Both occurrences of noun חֵלֶק (H2506a, ‘share / allotted portion’) and verb יַחֲלֹקוּ (חָלַק I H2505a, ‘divide / share equally’) are erroneously glossed in automated OSHB data with homograph חָלַק II (‘smoothness; seductiveness; be smooth; slippery’)! Strictly override all three (cf. Swete LXX [B] μερίδα … μερὶς … μεριοῦνται). Also overrides automated gloss ‘forasmuch as’ on עַל (H5921, ‘by/over the baggage,’ הַכֵּלִים H3627). Note David’s wise ruling resonates directly with the Torah principle established in Num 31:27 (and echoed in Josh 22:8). Swete LXX (B) inserts an explanatory clause after the question: ὅτι οὐχ ἧττον ὑμῶν εἰσιν (‘for they are not inferior to you’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1SA-30-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass from that day and upward [forward], that he set it for a statute and for a judgment [ordinance] for Israel until this day.",
+      "literary": "From that day onward, so it stood: David enacted this as a statute and a judgment for Israel right down to this day.",
+      "dynamic": "From that day forward, David established this as a standing rule and custom in Israel, and it remains in force to this day.",
+      "exegetical_note": "WLC paragraph start (sixth of 8 in ch. 30); extant in 4QSamᵃ (4Q51, DJD XVII: 30:22–31). Locked glossary legal pair לְחֹק וּלְמִשְׁפָּט (H2706 + H4941, ‘a statute and an ordinance/judgment,’ echoing Exod 15:25; Josh 24:25)—showing David already exercising kingly lawmaking authority for all Israel even while Saul is dying on Mount Gilboa! Verb וַיְשִׂמֶהָ (‘and he set/made it,’ with 3fs object suffix referring to the decree) is rendered passively in Swete LXX (B) as καὶ ἐγένετο εἰς πρόσταγμα καὶ δικαίωμα (‘and it became a statute and ordinance’). Temporal idiom מֵהַיּוֹם הַהוּא וָמָעְלָה (‘from that day upward/forward,’ cf. 16:13) paired with etiological formula עַד הַיּוֹם הַזֶּה (‘until this day’) marks the enduring military law of Israel."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1SA-30-P4",
+      "is_poetry": false,
+      "analytical": "And David came to Ziklag, and he sent from the plunder to [the] elders of Judah, to his friends, saying, “Behold, for you [is] a blessing [gift] from [the] plunder of [the] enemies of YHWH”—",
+      "literary": "Upon returning to Ziklag, David dispatched portions of the spoil to the elders of Judah—his allies—with the message, “Accept this blessing from the plunder taken from Yahweh’s enemies.”",
+      "dynamic": "When David returned to Ziklag, he sent portions of the plunder to his allies among the elders of Judah with this message: “Here is a gift for you—plunder seized from the enemies of Yahweh!”",
+      "exegetical_note": "WLC paragraph start (seventh of 8 in ch. 30) containing H3068 #4 of 4 in ch. 30 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV — the final occurrence of the Tetragrammaton in the entire book of 1 Samuel, since ch. 31 has 0× H3068!); extant in 4QSamᵃ (4Q51, DJD XVII: 30:22–31). Noun בְּרָכָה (H1293, literally ‘blessing’) carries its gracious diplomatic sense ‘gift / token of goodwill’ (exactly as in Abigail’s gift at 25:27 and Jacob’s gift in Gen 33:11; omitted in Swete LXX [B]). By styling the Amalekites אֹיְבֵי יְהוָה (‘the enemies of Yahweh,’ cf. Exod 17:16; Deut 25:17–19; 1 Sam 15:2–3), David explicitly succeeds where Saul failed and cements the loyalty of Judah’s elders on the eve of his anointing at Hebron (2 Sam 2:1–4). Note singular collective לְרֵעֵהוּ (‘to his friend[s],’ Swete plural τοῖς πλησίον αὐτοῦ)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1SA-30-P4",
+      "is_poetry": false,
+      "analytical": "to those who [were] in Bethel, and to those who [were] in Ramoth-negeb, and to those who [were] in Jattir,",
+      "literary": "Those gifts went to Bethel, to Ramoth of the Negeb, and to Jattir;",
+      "dynamic": "He sent gifts to the elders in Bethel, Ramoth-negeb, and Jattir,",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII: 30:22–31). Opens the geographic register of thirteen southern Judean and Negeb communities (vv. 27–31) that had sheltered David during his fugitive years (v. 31) and had suffered from Amalekite raids (v. 14). Here בֵּית־אֵל (‘Bethel’) is NOT the northern Ephraimite shrine but the southern Negeb town of Bethul/Bethuel in Simeon/Judah (Josh 19:4; 1 Chr 4:30; note Swete LXX [B] reads Βαιθσοὺρ ‘Beth-zur’). Ramoth-negeb (רָמוֹת־נֶגֶב H7418, ‘Heights of the Negeb,’ cf. Josh 19:8) and Jattir (יַתִּר H3492, Swete Γεθθὸρ, modern Khirbet Attir in the southern Judean hills, Josh 15:48) lay along Judah’s southern frontier."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1SA-30-P4",
+      "is_poetry": false,
+      "analytical": "and to those who [were] in Aroer, and to those who [were] in Siphmoth, and to those who [were] in Eshtemoa,",
+      "literary": "to Aroer, to Siphmoth, and to Eshtemoa;",
+      "dynamic": "as well as to those in Aroer, Siphmoth, and Eshtemoa,",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII: 30:22–31). Aroer (עֲרֹעֵר H6177, modern Arara southeast of Beersheba—distinct from Transjordanian Aroer on the Arnon), Siphmoth (שִׂפְמוֹת H8224, Swete Σαφεὶ), and Eshtemoa (אֶשְׁתְּמֹעַ H851, Swete Ἐσθεῖε, modern es-Samu south of Hebron, Josh 15:50; 21:14) anchor the Negeb and southern Judean hill country. Note Swete LXX (B) inserts an extra town Ἀμμαδεὶ between Aroer and Siphmoth."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1SA-30-P4",
+      "is_poetry": false,
+      "analytical": "and to those who [were] in Racal, and to those who [were] in [the] cities of the Jerahmeelites, and to those who [were] in [the] cities of the Kenites,",
+      "literary": "to Racal, to the towns of the Jerahmeelites, and to the towns of the Kenites;",
+      "dynamic": "to those in Racal, in the towns of the Jerahmeelites, and in the towns of the Kenites,",
+      "exegetical_note": "WLC paragraph start (eighth of 8 in ch. 30); extant in 4QSamᵃ (4Q51, DJD XVII: 30:22–31). Racal (רָכָל H7403, strictly overriding automated OSHB gloss ‘trader’) occurs only here in MT; Swete LXX (B) reads Καρμήλῳ (‘Carmel’—likely reflecting Hebrew כרמל via graphic confusion with רכל, while also inserting four additional towns Γὲθ, Κειμάθ, Σαφὲκ, Θειμὰθ!). The Jerahmeelites (הַיְּרַחְמְאֵלִי H3397, a southern Judean clan descended from Hezron, 1 Chr 2:9, 25; recall David’s feigned claim in 27:10; Swete LXX misreads Ἰσραὴλ ‘Israel’) and the Kenites (הַקֵּינִי H7017, longtime southern allies of Israel since Judg 1:16 and 1 Sam 15:6; Swete reads Κενεζεὶ ‘Kenizzites’) inhabited the eastern and southern Negeb."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "1SA-30-P4",
+      "is_poetry": false,
+      "analytical": "and to those who [were] in Hormah, and to those who [were] in Bor-ashan, and to those who [were] in Athach,",
+      "literary": "to Hormah, to Bor-ashan, and to Athach;",
+      "dynamic": "to those in Hormah, Bor-ashan, and Athach,",
+      "exegetical_note": "Extant in 4QSamᵃ (4Q51, DJD XVII: 30:22–31). Hormah (חָרְמָה H2767, strictly overriding automated OSHB gloss ‘asylum’; Swete LXX [B] Ἰερειμοὺθ) was a historic Negeb town (Num 21:3; Josh 15:30; Judg 1:17). TOPONYM VARIANT (בְּבוֹר־עָשָׁן): WLC surface reads בְּבוֹר־עָשָׁן (‘in Bor-ashan,’ literally ‘Cistern of Ashan’), while OSHB links it to lemma כּוֹר עָשָׁן (‘Cor-ashan,’ H3565, via common graphic interchange of ב/כ; compare Ashan in Josh 15:42; 19:7), and Swete LXX (B) reads Βηρσάβεε (‘Beersheba’). Athach (עֲתָךְ H6269, hapax toponym; Swete Νοὸ) may correspond to Ether in Josh 15:42."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "1SA-30-P4",
+      "is_poetry": false,
+      "analytical": "and to those who [were] in Hebron, and to all the places where David had walked-about there, he and his men.",
+      "literary": "and to Hebron—indeed, to every place where David and his men had wandered.",
+      "dynamic": "and to those in Hebron, as well as to all the other places where David and his men had roamed.",
+      "exegetical_note": "Closing verse of both ch. 30 and the 4QSamᵃ (4Q51, DJD XVII: 30:22–31) extant band in this chapter. The geographic catalog culminates deliberately at חֶבְרוֹן (‘Hebron,’ H2275; Swete Χεβρών)—the chief patriarchal city of Judah where the men of Judah will immediately anoint David king after Saul’s death (2 Sam 2:1–4)! Hithpael הִתְהַלֶּךְ (‘walked about / roamed continually,’ הָלַךְ H1980) sums up the entire wilderness-outlaw phase of David’s life (1 Sam 22–30) on a note of generosity and alliance, clearing the stage for the tragic finale of Saul’s reign in chapter 31."
+    }
+  ]
+}

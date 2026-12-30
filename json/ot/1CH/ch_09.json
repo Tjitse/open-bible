@@ -1,0 +1,425 @@
+{
+  "book_code": "1CH",
+  "book_name": "1 Chronicles",
+  "chapter": 9,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1CH-09-P1",
+      "title": "The Post-Exilic Residents of Jerusalem",
+      "start_verse": 1,
+      "end_verse": 16
+    },
+    {
+      "id": "1CH-09-P2",
+      "title": "The Gatekeepers, Levitical Duties, and Singers",
+      "start_verse": 17,
+      "end_verse": 34
+    },
+    {
+      "id": "1CH-09-P3",
+      "title": "The Lineage of King Saul",
+      "start_verse": 35,
+      "end_verse": 44
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1CH-09-P1",
+      "is_poetry": false,
+      "analytical": "So all Israel was enrolled-by-genealogy, and behold, they [are] written in [the] book of [the] kings of Israel. And Judah was carried-into-exile to Babylon because of their unfaithfulness.",
+      "literary": "So all Israel was enrolled by genealogy, and they are recorded in the Book of the Kings of Israel. Judah was carried into exile to Babylon because of their unfaithfulness.",
+      "dynamic": "All Israel was officially recorded in the genealogical registers, and these records are written in the Book of the Kings of Israel. Later, the people of Judah were taken into exile in Babylon because of their unfaithfulness.",
+      "exegetical_note": "WLC paragraph start (first of 7 in ch. 9: vv. 1, 2, 10, 12, 33, 35, 39). Chapter 9 comprises 44 prose verses (491 WLC tokens), 3 occurrences of the Tetragrammaton (H3068: vv. 19, 20, 23), 4 occurrences of Elohim (H430: vv. 11, 13, 26, 27, all referring to Israel’s God in ‘house of God’), 0 occurrences of H136 or H3069, 3 Masoretic Ketiv/Qere pairs (vv. 4, 33, 35), and 44 of 44 verses aligned in Swete’s Septuagint (1 Paralipomena, Codex Vaticanus [LXX-B], non-kaige Old Greek profile). Honors the Chronicler’s signature theological noun מַעַל (H4604, ‘unfaithfulness / treachery’; Swete ἀνομίαις), linking Judah’s Babylonian exile directly to Achar (2:7), the Transjordanian tribes (5:25), and Saul’s downfall (10:13). This translation follows the Masoretic disjunctive accent on יִשְׂרָאֵל, making וִיהוּדָה (‘and Judah’) the subject of הָגְלוּ (‘were carried into exile’, Hophal Qatal of גָּלָה H1540); by contrast, Swete LXX joins ‘and Judah’ to the preceding book title (βιβλίῳ τῶν βασιλέων Ἰσραὴλ καὶ Ἰούδα)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1CH-09-P1",
+      "is_poetry": false,
+      "analytical": "Now the first inhabitants who [were] in their possession, in their cities, [were] Israel, the priests, the Levites, and the temple-servants.",
+      "literary": "Now the first to dwell in their possessions in their cities were Israel, the priests, the Levites, and the temple servants.",
+      "dynamic": "The first people to resettle on their ancestral property in their towns were lay Israelites, priests, Levites, and temple servants.",
+      "exegetical_note": "WLC paragraph start. Opens the post-exilic Jerusalem resettlement roster closely parallel to Neh 11:3–24. Four social-liturgical classes are named: lay Israel (יִשְׂרָאֵל), the priests (הַכֹּהֲנִים, H3548), the Levites (הַלְוִיִּם, H3881), and the Nethinim or temple servants (הַנְּתִינִים, H5411, literally ‘the given ones’; Swete οἱ δεδομένοι—dedicated sanctuary laborers mentioned frequently in Ezra and Nehemiah)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1CH-09-P1",
+      "is_poetry": false,
+      "analytical": "And in Jerusalem dwelt [some] from [the] sons of Judah, and from [the] sons of Benjamin, and from [the] sons of Ephraim and Manasseh:",
+      "literary": "In Jerusalem dwelt descendants of Judah, of Benjamin, and of Ephraim and Manasseh:",
+      "dynamic": "Those who settled in Jerusalem came from the tribes of Judah, Benjamin, Ephraim, and Manasseh:",
+      "exegetical_note": "A hallmark of the Chronicler’s ‘all-Israel’ theology: whereas Neh 11:4 lists only Judah and Benjamin among Jerusalem’s post-exilic residents, Chronicles explicitly adds remnants of Ephraim and Manasseh, portraying restored Jerusalem as the spiritual home of both northern and southern tribes."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1CH-09-P1",
+      "is_poetry": false,
+      "analytical": "Uthai [the] son of Ammihud, [the] son of Omri, [the] son of Imri, [the] son of Bani, from [the] sons of Perez, [the] son of Judah.",
+      "literary": "Uthai the son of Ammihud, son of Omri, son of Imri, son of Bani, from the sons of Perez the son of Judah.",
+      "dynamic": "From Judah’s clan of Perez came Uthai, son of Ammihud, son of Omri, son of Imri, son of Bani.",
+      "exegetical_note": "Masoretic Ketiv/Qere word-division variant: Ketiv writes a single word בנימן (Benjamin!), whereas Qere divides it into two words בָּנִי מִן (‘Bani, of [the sons of Perez]’, H1137 + H4480); this translation follows the Qere reading, which fits the Judean Perezite lineage (compare Athaiah in Neh 11:4). Swete LXX reads Γωθεὶ and compresses the chain to υἱοὶ υἱῶν Φάρες without Bani."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1CH-09-P1",
+      "is_poetry": false,
+      "analytical": "And from the Shilonites: Asaiah the firstborn and his sons.",
+      "literary": "And of the Shilonites: Asaiah the firstborn and his sons.",
+      "dynamic": "From the Shilonite clan came Asaiah the firstborn along with his sons.",
+      "exegetical_note": "The gentilic הַשִּׁילוֹנִי (H7888, ‘the Shilonite’; compare Neh 11:5) refers to the descendants of Shelah, Judah’s third surviving son (Gen 38:5; Num 26:20; 1 Chr 2:3), not to the Ephraimite town of Shiloh. Swete LXX reads Ἀσαιὰ πρωτότοκος αὐτοῦ and omits ‘and his sons’."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1CH-09-P1",
+      "is_poetry": false,
+      "analytical": "And from [the] sons of Zerah: Jeuel and their brothers—six hundred and ninety.",
+      "literary": "Of the sons of Zerah: Jeuel and their kinsmen, 690.",
+      "dynamic": "From the clan of Zerah came Jeuel, and their Judean relatives numbered 690 in all.",
+      "exegetical_note": "Completes the three main Judean divisions (Perez, Shelah, and Zerah) with Jeuel (יְעוּאֵל, H3262; Swete Ἐπειὴλ). The total 690 (contrast 468 Perezites alone in Neh 11:6) appears to represent the combined tally of the Judean clans listed in vv. 4–6."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1CH-09-P1",
+      "is_poetry": false,
+      "analytical": "And from [the] sons of Benjamin: Sallu [the] son of Meshullam, [the] son of Hodaviah, [the] son of Hassenuah;",
+      "literary": "Of the Benjaminites: Sallu the son of Meshullam, son of Hodaviah, son of Hassenuah;",
+      "dynamic": "From the tribe of Benjamin came Sallu, son of Meshullam, son of Hodaviah, son of Hassenuah;",
+      "exegetical_note": "Opens the Jerusalem Benjaminite list (compare Neh 11:7–9, which traces Sallu son of Meshullam through a slightly different intervening pedigree). The name הַסְּנֻאָה (Hassenuah, H5574; Swete Ἁανά) retains the Hebrew definite article."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1CH-09-P1",
+      "is_poetry": false,
+      "analytical": "and Ibneiah [the] son of Jeroham; and Elah [the] son of Uzzi, [the] son of Michri; and Meshullam [the] son of Shephatiah, [the] son of Reuel, [the] son of Ibnijah;",
+      "literary": "Ibneiah the son of Jeroham; Elah the son of Uzzi, son of Michri; and Meshullam the son of Shephatiah, son of Reuel, son of Ibnijah;",
+      "dynamic": "Ibneiah, son of Jeroham; Elah, son of Uzzi, son of Michri; and Meshullam, son of Shephatiah, son of Reuel, son of Ibnijah.",
+      "exegetical_note": "Enumerates three additional Benjaminite heads in Jerusalem. Note the subtle vocalic distinction in MT between Ibneiah (יִבְנְיָה, H2997, ‘Yahweh builds’) at the start of the verse and Ibnijah (יִבְנִיָּה, H2998) at the close. Swete LXX renders both as Βαναὰμ / Βαναιά."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1CH-09-P1",
+      "is_poetry": false,
+      "analytical": "and their brothers by their generations—nine hundred and fifty and six. All these men [were] heads of fathers for [the] house of their fathers.",
+      "literary": "and their kinsmen according to their generations, 956. All these were heads of ancestral houses according to their fathers’ houses.",
+      "dynamic": "Their relatives, listed by their genealogies, totaled 956. All the men named above were heads of their ancestral families.",
+      "exegetical_note": "Gives the Benjaminite Jerusalem total as 956 (closely comparable to 928 in Neh 11:8). Renders רָאשֵׁי (H7218) as ‘heads’ and לְבֵית (H1004) as ‘of the house of’ in the concluding rubric ‘heads of fathers according to their fathers’ houses’."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1CH-09-P1",
+      "is_poetry": false,
+      "analytical": "And from the priests: Jedaiah, and Jehoiarib, and Jachin,",
+      "literary": "Of the priests: Jedaiah, Jehoiarib, Jachin,",
+      "dynamic": "From the priests came Jedaiah, Jehoiarib, Jachin,",
+      "exegetical_note": "WLC paragraph start. Opens the priestly roster with three leading priestly courses well known from 1 Chr 24:7, 17 and Neh 11:10 (where Jedaiah is listed as son of Joiarib, whereas Chronicles lists Jedaiah and Jehoiarib as distinct heads)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1CH-09-P1",
+      "is_poetry": false,
+      "analytical": "and Azariah [the] son of Hilkiah, [the] son of Meshullam, [the] son of Zadok, [the] son of Meraioth, [the] son of Ahitub, ruler [prince] of [the] house of God;",
+      "literary": "and Azariah the son of Hilkiah, son of Meshullam, son of Zadok, son of Meraioth, son of Ahitub, the ruler of the house of God;",
+      "dynamic": "and Azariah, son of Hilkiah, son of Meshullam, son of Zadok, son of Meraioth, son of Ahitub, the chief official of the house of God.",
+      "exegetical_note": "Contains Elohim (הָאֱלֹהִים, H430, first of 4 in ch. 9) in the temple phrase בֵּית הָאֱלֹהִים (‘the house of God’, H1004 + H430) and renders נָגִיד (H5057, ‘ruler / chief official’; Swete ἡγούμενος). This Zadokite pedigree parallels Seraiah in Neh 11:11 (compare 1 Chr 5:38–40 [EV 6:12–14], where Azariah is the father of Seraiah)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1CH-09-P1",
+      "is_poetry": false,
+      "analytical": "and Adaiah [the] son of Jeroham, [the] son of Pashhur, [the] son of Malchijah; and Maasai [the] son of Adiel, [the] son of Jahzerah, [the] son of Meshullam, [the] son of Meshillemith, [the] son of Immer;",
+      "literary": "and Adaiah the son of Jeroham, son of Pashhur, son of Malchijah; and Maasai the son of Adiel, son of Jahzerah, son of Meshullam, son of Meshillemith, son of Immer;",
+      "dynamic": "Also listed were Adaiah, son of Jeroham, son of Pashhur, son of Malchijah; and Maasai, son of Adiel, son of Jahzerah, son of Meshullam, son of Meshillemith, son of Immer.",
+      "exegetical_note": "WLC paragraph start. Names two additional priestly houses (Malchijah/Pashhur and Immer; compare Neh 11:12–13, where Maasai corresponds to Amashsai and Jahzerah to Ahzai). Swete LXX reads Ἰεδειοὺ for Jahzerah and Μασελμὼθ for Meshillemith."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1CH-09-P1",
+      "is_poetry": false,
+      "analytical": "and their brothers, heads of [the] house of their fathers—a thousand and seven hundred and sixty—mighty-men of ability [strength] for [the] work of [the] service of [the] house of God.",
+      "literary": "and their kinsmen, heads of their ancestral houses—1,760 capable men, fit for the work of serving the house of God.",
+      "dynamic": "Their relatives, who were heads of ancestral families, numbered 1,760 capable men well suited for the work of serving in the house of God.",
+      "exegetical_note": "Contains Elohim (H430, second of 4 in ch. 9) in בֵּית־הָאֱלֹהִים (‘the house of God’). Notably, the Chronicler applies the classic martial epithet גִּבּוֹרֵי חֵיל (H1368 + H2428, ‘mighty men of valor/ability’; Swete ἰσχυροὶ δυνάμει) to priests carrying out מְלֶאכֶת עֲבוֹדַת (‘the work of the service’, H4399 + H5656), elevating temple liturgy as sacred service demanding strength and discipline. Contrast the broken-down priestly subtotals (822 + 242 + 128 = 1,192) in Neh 11:12–14."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1CH-09-P1",
+      "is_poetry": false,
+      "analytical": "And from the Levites: Shemaiah [the] son of Hasshub, [the] son of Azrikam, [the] son of Hashabiah, from [the] sons of Merari;",
+      "literary": "Of the Levites: Shemaiah the son of Hasshub, son of Azrikam, son of Hashabiah, of the sons of Merari;",
+      "dynamic": "From the Levites came Shemaiah, son of Hasshub, son of Azrikam, son of Hashabiah, a descendant of Merari;",
+      "exegetical_note": "Begins the Levitical residents of Jerusalem (closely paralleling Neh 11:15–17). Shemaiah represents the Merarite branch of Levi (compare 1 Chr 6:1 [EV 6:16])."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1CH-09-P1",
+      "is_poetry": false,
+      "analytical": "and Bakbakkar, Heresh, and Galal, and Mattaniah [the] son of Mica, [the] son of Zichri, [the] son of Asaph;",
+      "literary": "and Bakbakkar, Heresh, Galal, and Mattaniah the son of Mica, son of Zichri, son of Asaph;",
+      "dynamic": "Bakbakkar, Heresh, Galal, and Mattaniah, son of Mica, son of Zichri, son of Asaph;",
+      "exegetical_note": "Lists three Levites (Bakbakkar, Heresh, and Galal) alongside Mattaniah of the Asaphite musical guild (compare Bakbukiah and Mattaniah son of Mica, son of Zabdi, son of Asaph in Neh 11:17). Swete LXX renders Galal as Γαλαὰδ."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1CH-09-P1",
+      "is_poetry": false,
+      "analytical": "and Obadiah [the] son of Shemaiah, [the] son of Galal, [the] son of Jeduthun; and Berechiah [the] son of Asa, [the] son of Elkanah, who dwelt in [the] villages of [the] Netophathites.",
+      "literary": "and Obadiah the son of Shemaiah, son of Galal, son of Jeduthun; and Berechiah the son of Asa, son of Elkanah, who dwelt in the villages of the Netophathites.",
+      "dynamic": "Obadiah, son of Shemaiah, son of Galal, son of Jeduthun; and Berechiah, son of Asa, son of Elkanah, who lived in the villages of the Netophathites.",
+      "exegetical_note": "Names Obadiah (compare Abda son of Shammua in Neh 11:17) of the Jeduthun musical guild and Berechiah living in בְּחַצְרֵי נְטוֹפָתִי (‘in the unwalled villages of the Netophathite’, H2691 + H5200; Swete ἐν ταῖς κώμαις Νωτεφατεί—settlements near Bethlehem, compare Neh 12:28)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1CH-09-P2",
+      "is_poetry": false,
+      "analytical": "And the gatekeepers: Shallum, and Akkub, and Talmon, and Ahiman, and their brother [kinsmen]; Shallum [was] the head,",
+      "literary": "The gatekeepers were Shallum, Akkub, Talmon, Ahiman, and their kinsmen; Shallum was the chief.",
+      "dynamic": "The gatekeepers were Shallum, Akkub, Talmon, Ahiman, and their relatives, with Shallum serving as the chief gatekeeper.",
+      "exegetical_note": "Introduces the detailed gatekeeper section (vv. 17–32), expanding far beyond Neh 11:19 (which mentions only Akkub, Talmon, and 172 kinsmen). MT writes וַאֲחִיהֶם in singular/defective form (‘their brother’, read collectively as ‘their kinsmen’; Swete plural ἀδελφοὶ αὐτῶν). Renders הָרֹאשׁ (H7218) as ‘the head / chief’."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1CH-09-P2",
+      "is_poetry": false,
+      "analytical": "and until now at [the] gate of the king toward [the] east; they [were] the gatekeepers for [the] camps of [the] sons of Levi.",
+      "literary": "Until now they have been stationed at the King’s Gate on the east side; these were the gatekeepers for the camps of the Levites.",
+      "dynamic": "To this day they have been stationed at the King’s Gate on the east side. They served as the gatekeepers for the camps of the Levites.",
+      "exegetical_note": "The phrase עַד־הֵנָּה (‘until now’, H5704 + H2008) bridges the pre-exilic and post-exilic temple periods, confirming institutional continuity at the eastern ‘King’s Gate’ (compare Ezek 46:1–2). Remarkably, the Chronicler calls the temple-precinct quarters מַחֲנוֹת בְּנֵי לֵוִי (‘the camps of the sons of Levi’, H4264), deliberately linking Second Temple liturgy back to the Mosaic wilderness tabernacle encampment (Num 1:50–53; 3:21–38)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1CH-09-P2",
+      "is_poetry": false,
+      "analytical": "And Shallum [the] son of Kore, [the] son of Ebiasaph, [the] son of Korah, and his brothers of [the] house of his father, the Korahites, [were] over [the] work of the service, keepers of the thresholds for the tent; and their fathers [had been] over [the] camp of YHWH, keepers of the entrance.",
+      "literary": "Shallum the son of Kore, son of Ebiasaph, son of Korah, and his kinsmen of his ancestral house, the Korahites, were in charge of the work of the service, keepers of the thresholds of the tent, just as their fathers had been in charge of the camp of Yahweh, keepers of the entrance.",
+      "dynamic": "Shallum—son of Kore, son of Ebiasaph, son of Korah—along with his relatives from the Korahite clan, was in charge of the service as guardians of the thresholds of the tent, just as their ancestors had been responsible for guarding the entrance to the camp of Yahweh.",
+      "exegetical_note": "Contains H3068 #1 of 3 in ch. 9 (יְהוָה, ‘YHWH’ in OAV, ‘Yahweh’ in OLV/ODV; note that Swete LXX omits Κυρίου after παρεμβολῆς). Renders שָׁמַר (H8104, ‘keepers / guardians’) and מַחֲנֶה (H4264, ‘camp’), with לְבֵית (H1004, ‘of the house’) and עַל (H5921, ‘over / in charge of’, 2×). The Korahite gatekeepers’ guardianship of the thresholds (הַסִּפִּים, H5592; compare Ps 84:11 [EV 84:10]) is traced directly back to the wilderness tabernacle (‘the tent’, הָאֹהֶל, H168)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1CH-09-P2",
+      "is_poetry": false,
+      "analytical": "And Phinehas [the] son of Eleazar was ruler [prince] over them in former-times; YHWH [was] with him.",
+      "literary": "And Phinehas the son of Eleazar was ruler over them in times past; Yahweh was with him.",
+      "dynamic": "In earlier times Phinehas son of Eleazar had served as their leader, and Yahweh was with him.",
+      "exegetical_note": "Contains H3068 #2 of 3 in ch. 9 (יְהוָה, ‘YHWH’ in OAV, ‘Yahweh’ in OLV/ODV). Renders נָגִיד (H5057, ‘ruler / leader’; Swete ἡγούμενος), with עֲלֵיהֶם (H5921, ‘over them’). Recalls the zealous priest Phinehas son of Eleazar (Num 25:7–13; Josh 22:13–32) as the historical model for Levitical guardianship. The terse verbless benediction יְהוָה עִמּוֹ (‘Yahweh was with him’, or optative ‘May Yahweh be with him’) is strikingly diverged in Swete LXX, which reads καὶ οὗτοι μετ᾽ αὐτοῦ (‘and these were with him’, misreading יְהוָה as a demonstrative pronoun)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1CH-09-P2",
+      "is_poetry": false,
+      "analytical": "Zechariah [the] son of Meshelemiah [was] gatekeeper of [the] entrance for [the] tent of meeting.",
+      "literary": "Zechariah the son of Meshelemiah was gatekeeper at the entrance of the tent of meeting.",
+      "dynamic": "Zechariah son of Meshelemiah served as gatekeeper at the entrance to the tent of meeting.",
+      "exegetical_note": "Preserves the Pentateuchal shrine title אֹהֶל מוֹעֵד (H168 + H4150, ‘tent of meeting’; Swete τῆς σκηνῆς τοῦ μαρτυρίου ‘tent of the testimony’). Zechariah son of Meshelemiah reappears in David’s gatekeeper assignments as a wise counselor stationed at the north gate (1 Chr 26:2, 14)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1CH-09-P2",
+      "is_poetry": false,
+      "analytical": "All of them, the ones chosen to be gatekeepers at the thresholds, [were] two hundred and twelve. These in their villages [were] their genealogical-enrollment; these David and Samuel the seer established in their office-of-trust.",
+      "literary": "All these who were chosen to be gatekeepers at the thresholds numbered 212. They were enrolled by genealogy in their villages. David and Samuel the seer established them in their office of trust.",
+      "dynamic": "Altogether, 212 men were chosen to serve as gatekeepers at the thresholds, registered by genealogy in their home villages. David and Samuel the seer had originally appointed them to this position of trust.",
+      "exegetical_note": "Renders הָרֹאֶה (H7200/H7203, ‘the seer’; Swete ὁ βλέπων, echoing 1 Sam 9:9) and the Chronicler’s enrollment noun הִתְיַחְשָׂם (H3187). The Piel Qatal יִסַּד (H3245, ‘founded / established’) attributes the enduring Levitical gatekeeper office jointly to David and Samuel the seer, grounding the post-exilic cultic order in prophetic and royal authority. The abstract noun בֶּאֱמוּנָתָם (from אֱמוּנָה, H530, ‘faithfulness / reliability / trusted office’; Swete τῇ πίστει αὐτῶν) denotes a permanent, trustworthy stewardship."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1CH-09-P2",
+      "is_poetry": false,
+      "analytical": "So they and their sons [were] over the gates of [the] house of YHWH, [namely] of [the] house of the tent, for guard-watches.",
+      "literary": "So they and their sons were in charge of the gates of the house of Yahweh, that is, the house of the tent, on guard watch.",
+      "dynamic": "So they and their descendants remained in charge of guarding the gates of the house of Yahweh, the house of the tent.",
+      "exegetical_note": "Contains H3068 #3 of 3 in ch. 9 (יְהוָה, ‘YHWH’ in OAV, ‘Yahweh’ in OLV/ODV; Swete Κυρίου). Here עַל (H5921) means ‘over / in charge of’ and לְבֵית (H1004, 2×) means ‘of the house’. The appositional pairing לְבֵית־יְהוָה לְבֵית־הָאֹהֶל (‘the house of Yahweh, the house of the tent’) intentionally unites Solomon’s/Second Temple permanence with David’s Ark-tent and Moses’ tabernacle. לְמִשְׁמָרוֹת (H4931) denotes rotating guard watches."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1CH-09-P2",
+      "is_poetry": false,
+      "analytical": "Toward four winds [sides] the gatekeepers would be—east, westward [seaward], northward, and southward.",
+      "literary": "The gatekeepers were stationed on the four sides—east, west, north, and south.",
+      "dynamic": "Gatekeepers were posted on all four sides of the temple—to the east, west, north, and south.",
+      "exegetical_note": "The phrase לְאַרְבַּע רוּחוֹת (H702 + H7307, literally ‘to four winds’; Swete κατὰ τοὺς τέσσαρας ἀνέμους) is the standard Hebrew idiom for the four cardinal directions. Note the directional he endings on יָמָּה (‘seaward’, i.e., west toward the Mediterranean), צָפוֹנָה (‘northward’), and וָנֶגְבָּה (‘Negev-ward’, i.e., southward), and the habitual yiqtol יִהְיוּ (‘were regularly stationed’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1CH-09-P2",
+      "is_poetry": false,
+      "analytical": "And their brothers in their villages [were] to come for the seven days, from time to time, with these;",
+      "literary": "And their kinsmen in their villages came in every seven days, in rotation, to serve alongside them;",
+      "dynamic": "Their relatives living in the surrounding villages came in on a weekly rotation, every seven days, to serve alongside them.",
+      "exegetical_note": "Describes the weekly rotation schedule (לְשִׁבְעַת הַיָּמִים מֵעֵת אֶל־עֵת, literally ‘for the seven days from time to time’; Swete κατὰ ἑπτὰ ἡμέρας ἀπὸ καιροῦ εἰς καιρὸν) by which rural Levites came to Jerusalem from their villages (בְּחַצְרֵיהֶם, H2691) to relieve one another on Sabbath-to-Sabbath shifts (compare 2 Kgs 11:5–9; 2 Chr 23:4–8)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1CH-09-P2",
+      "is_poetry": false,
+      "analytical": "for in [an] office-of-trust [were] they, [the] four mighty-men of the gatekeepers; they [were] the Levites, and they were over the chambers and over the treasuries of [the] house of God.",
+      "literary": "for the four chief gatekeepers, who were Levites, held an office of trust over the chambers and treasuries of the house of God.",
+      "dynamic": "These four chief gatekeepers, who were Levites, held a permanent position of trust in charge of the storerooms and treasuries of the house of God.",
+      "exegetical_note": "Contains Elohim (H430, third of 4 in ch. 9) in בֵּית הָאֱלֹהִים (‘the house of God’). Here עַל (H5921, 2×) means ‘over / in charge of’ and בֵּית (H1004) means ‘house’. The phrase אַרְבַּעַת גִּבֹּרֵי הַשֹּׁעֲרִים (literally ‘the four mighty-men of the gatekeepers’, H1368 + H7778) refers to the four permanent senior officers—corresponding to the four cardinal gates of v. 24—entrusted (בֶאֱמוּנָה, H530) with the temple chambers (הַלְּשָׁכוֹת, H3957; Swete παστοφορίων) and treasuries (הָאֹצְרוֹת, H214)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1CH-09-P2",
+      "is_poetry": false,
+      "analytical": "And around [the] house of God they would spend-the-night, for upon them [was] a guard-watch, and they [were] over the key, and [to open it] morning by morning.",
+      "literary": "And they lodged around the house of God, for the guard duty was upon them, and they had charge of opening it morning by morning.",
+      "dynamic": "They stayed overnight around the house of God because they were responsible for guarding it and for unlocking its doors every morning.",
+      "exegetical_note": "Contains Elohim (H430, fourth of 4 in ch. 9) in בֵּית־הָאֱלֹהִים (‘the house of God’). Here עַל (H5921, 2×) means ‘upon / in charge of’ and בֵּית (H1004) means ‘house’. Habitual yiqtol יָלִינוּ (H3885, ‘would lodge / spend the night’) describes their night watch (מִשְׁמֶרֶת, H4931). The terse closing phrase וְהֵם עַל־הַמַּפְתֵּחַ וְלַבֹּקֶר לַבֹּקֶר (‘and they were over the key, and morning by morning’; מַפְתֵּחַ H4669 from פָּתַח ‘open’) denotes unlocking the temple doors at dawn—made explicit in Swete LXX, which adds ἀνοίγειν τὰς θύρας τοῦ ἱεροῦ (‘to open the doors of the temple’)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1CH-09-P2",
+      "is_poetry": false,
+      "analytical": "And [some] of them [were] over [the] vessels of the service, for by count they would bring them in and by count they would bring them out.",
+      "literary": "Some of them were assigned the vessels of service, counting them both when they were brought in and when they were taken out.",
+      "dynamic": "Some of the Levites were responsible for the articles used in worship, counting them carefully both when they were brought in and when they were taken out.",
+      "exegetical_note": "Here עַל (H5921) means ‘over / in charge of’. Double Hiphil habitual yiqtols יְבִיאוּם (‘they would bring them in’, H935) and יוֹצִיאוּם (‘they would bring them out’, H3318) with repeated בְמִסְפָּר (‘by count / by number’, H4557) highlight rigorous inventory stewardship over the temple’s liturgical vessels (compare Ezra 1:7–11; 8:33–34). Swete LXX omits the second half (‘and by count they would bring them out’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1CH-09-P2",
+      "is_poetry": false,
+      "analytical": "And [some] of them [were] appointed over the furnishings and over all [the] vessels of the sanctuary, and over the fine-flour, and the wine, and the oil, and the frankincense, and the spices.",
+      "literary": "Others were appointed over the furnishings and over all the sacred vessels, as well as over the fine flour, the wine, the oil, the frankincense, and the spices.",
+      "dynamic": "Others were put in charge of the temple furnishings and all the sacred articles, along with the fine flour, wine, olive oil, frankincense, and spices.",
+      "exegetical_note": "Here עַל (H5921, 3×) means ‘over’, and קֹדֶשׁ (H6944) denotes ‘holiness / sanctuary / sacred’. The Pual passive participle מְמֻנִּים (from מָנָה, H4487, ‘appointed / assigned’) introduces five core sacrificial consumables prescribed in the Torah: fine flour (סֹלֶת, H5560), wine (יַיִן, H3196), oil (שֶׁמֶן, H8081), frankincense (לְבוֹנָה, H3828), and spices (בְּשָׂמִים, H1314; compare Exod 29–30; Lev 2)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "1CH-09-P2",
+      "is_poetry": false,
+      "analytical": "And [some] from [the] sons of the priests [were] compounders of the ointment for the spices.",
+      "literary": "Others, from the sons of the priests, compounded the ointment of spices.",
+      "dynamic": "Meanwhile, certain members of the priestly families were responsible for blending the fragrant spices.",
+      "exegetical_note": "Uses the cognate artisan pair רֹקְחֵי הַמִּרְקַחַת (Qal active participle of רָקַח, H7543, ‘mixers/perfumers’ + noun מִרְקַחַת, H4842, ‘compounded ointment/blend’; Swete μυρεψοὶ τοῦ μύρου), carefully distinguishing the exclusively priestly duty of compounding the sacred anointing oil and incense (Exod 30:22–38) from the Levitical custody of raw materials in v. 29."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "1CH-09-P2",
+      "is_poetry": false,
+      "analytical": "And Mattithiah from the Levites—he [was] the firstborn of Shallum the Korahite—[was] in [an] office-of-trust over [the] making of the flat-cakes.",
+      "literary": "And Mattithiah, one of the Levites, the firstborn of Shallum the Korahite, was entrusted with making the flat cakes.",
+      "dynamic": "Mattithiah, a Levite and the firstborn son of Shallum the Korahite, was entrusted with baking the griddle cakes for the offerings.",
+      "exegetical_note": "Here עַל (H5921) means ‘over’, alongside בֶּאֱמוּנָה (H530, ‘in trusted charge’). The hapax plural הַחֲבִתִּים (H2281, ‘flat griddle-baked cakes’, cognate with מַחֲבַת ‘griddle’ in Lev 2:5; 6:14 [EV 6:21]) refers to baked grain-offering cakes; Swete LXX makes the allusion to Lev 6:13–15 [EV 6:20–22] explicit by expanding with τοῦ μεγάλου ἱερέως (‘of the high priest’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "1CH-09-P2",
+      "is_poetry": false,
+      "analytical": "And [some] from [the] sons of the Kohathites, from their brothers, [were] over [the] bread of the row [arrangement], to prepare [it] Sabbath by Sabbath.",
+      "literary": "Some of their Kohathite kinsmen were in charge of the bread of the arrangement, preparing it every Sabbath.",
+      "dynamic": "Some of their Kohathite relatives were responsible for preparing the bread of the Presence arranged on the table every Sabbath.",
+      "exegetical_note": "Here עַל (H5921) means ‘over’, with שַׁבָּת (H7676, ‘Sabbath’). The distributive repetition שַׁבַּת שַׁבָּת (‘Sabbath by Sabbath’; Swete σάββατον κατὰ σάββατον) refers to the weekly renewal of the twelve loaves of לֶחֶם הַמַּעֲרָכֶת (H3899 + H4635, ‘the bread of the row/arrangement’, i.e., the bread of the Presence; Swete τῶν ἄρτων τῆς προθέσεως; compare Lev 24:5–9). Swete misreads the opening וּמִן־בְּנֵי as a personal name (Βααναίας)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "1CH-09-P2",
+      "is_poetry": false,
+      "analytical": "Now these [were] the singers, heads of fathers for the Levites, in the chambers, exempt [from other duties], for day and night [it was] upon them in the work.",
+      "literary": "Now these were the singers, heads of Levitical ancestral houses, who remained in the chambers exempt from other duties, for their work claimed them day and night.",
+      "dynamic": "The Levitical musicians, who were heads of ancestral families, lived in the temple chambers and were exempt from other duties because they were on call for their work day and night.",
+      "exegetical_note": "WLC paragraph start. Masoretic Ketiv/Qere: Ketiv reads פטירים (defective/yod spelling), whereas Qere reads פְּטוּרִים (Qal passive participle of פָּטַר, H6362, ‘set free / exempt’ from other Levitical labor); this translation follows the Qere reading. Here רָאשֵׁי (H7218) means ‘heads’ and עֲלֵיהֶם (H5921) means ‘upon them’. Living inside the temple chambers (בַּלְּשָׁכֹת, H3957), the Levitical singers (הַמְשֹׁרְרִים, Polel participle of שִׁיר, H7891; Swete ψαλτῳδοί) maintained continuous round-the-clock praise (compare 1 Chr 23:30; 25:1–8; Ps 134:1). Swete translates freely as διατεταγμέναι ἐφημερίαι (‘appointed daily courses’)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "1CH-09-P2",
+      "is_poetry": false,
+      "analytical": "These [were the] heads of the fathers for the Levites by their generations, heads; these dwelt in Jerusalem.",
+      "literary": "These were heads of Levitical ancestral houses by their generations, leading men; they dwelt in Jerusalem.",
+      "dynamic": "All these men were chief heads of Levitical ancestral families listed by their generations, and they lived in Jerusalem.",
+      "exegetical_note": "Closes the post-exilic Jerusalem and Levitical roster with a formal summary matching 1 Chr 8:28 almost verbatim, again repeating רָאשִׁים (H7218, ‘heads / chief men’) and emphasizing residence in Jerusalem."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "1CH-09-P3",
+      "is_poetry": false,
+      "analytical": "And in Gibeon dwelt [the] father of Gibeon, Jeiel; and [the] name of his wife [was] Maacah.",
+      "literary": "In Gibeon dwelt the father of Gibeon, Jeiel, and the name of his wife was Maacah.",
+      "dynamic": "Jeiel, the founder of Gibeon, lived in Gibeon, and his wife’s name was Maacah.",
+      "exegetical_note": "WLC paragraph start. Masoretic Ketiv/Qere: Ketiv reads יעואל (Jeuel), whereas Qere reads יְעִיאֵל (Jeiel, H3273; supported by Swete Εἰιήλ); this translation follows the Qere reading. Reintroduces the Gibeon/Saul genealogy of 1 Chr 8:29–38 as the deliberate bridge into the narrative of King Saul’s death in ch. 10—and here supplies the father’s personal name Jeiel, which is absent from 8:29. As in 8:29, MT uses plural יָשְׁבוּ (‘dwelt’) collectively, while Swete uses singular κατῴκησεν."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "1CH-09-P3",
+      "is_poetry": false,
+      "analytical": "And his firstborn son [was] Abdon, and Zur, and Kish, and Baal, and Ner, and Nadab,",
+      "literary": "His firstborn son was Abdon, then Zur, Kish, Baal, Ner, Nadab,",
+      "dynamic": "His firstborn son was Abdon, followed by Zur, Kish, Baal, Ner, Nadab,",
+      "exegetical_note": "Parallel to 1 Chr 8:30, but crucially preserves Ner (נֵר, H5369; Swete Νὴρ) between Baal and Nadab—explicitly grounding the lineage of Ner, father of Kish and grandfather of King Saul, introduced in v. 39."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "1CH-09-P3",
+      "is_poetry": false,
+      "analytical": "and Gedor, and Ahio, and Zechariah, and Mikloth.",
+      "literary": "Gedor, Ahio, Zechariah, and Mikloth.",
+      "dynamic": "as well as Gedor, Ahio, Zechariah, and Mikloth.",
+      "exegetical_note": "Parallel to 1 Chr 8:31, reading the full theophoric name Zechariah (זְכַרְיָה, H2148; Swete Ζαχαριὰ) for shortened Zecher (8:31) and explicitly including Mikloth (מִקְלוֹת, H4732) before introducing his son in v. 38."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "1CH-09-P3",
+      "is_poetry": false,
+      "analytical": "And Mikloth fathered Shimeam. And indeed they, opposite their brothers, dwelt in Jerusalem with their brothers.",
+      "literary": "And Mikloth fathered Shimeam. Now these also dwelt opposite their kinsmen in Jerusalem, with their kinsmen.",
+      "dynamic": "Mikloth became the father of Shimeam. Like the others, this family lived in Jerusalem alongside their relatives.",
+      "exegetical_note": "Parallel to 1 Chr 8:32, spelling Shimeah as Shimeam (שִׁמְאָם, H8043; Swete Σαμαά aligns with 8:32) and using the shorter pronoun הֵם (‘they’) with the emphatic particle וְאַף (H637, ‘and also / indeed’)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "1CH-09-P3",
+      "is_poetry": false,
+      "analytical": "And Ner fathered Kish, and Kish fathered Saul, and Saul fathered Jonathan, and Malchi-shua, and Abinadab, and Esh-baal.",
+      "literary": "Now Ner became the father of Kish, Kish became the father of Saul, and Saul became the father of Jonathan, Malchi-shua, Abinadab, and Esh-baal.",
+      "dynamic": "Ner was the father of Kish, Kish was the father of Saul, and Saul was the father of Jonathan, Malchi-shua, Abinadab, and Esh-baal.",
+      "exegetical_note": "WLC paragraph start; verbatim Hebrew parallel to 1 Chr 8:33. Again preserves the original theophoric name Esh-baal (אֶשְׁבָּעַל, H792; Swete Ἰεβάαλ; compare Ish-bosheth in 2 Sam 2:8) right before Saul and his three older sons fall together at Mount Gilboa in 1 Chr 10:1–6."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "1CH-09-P3",
+      "is_poetry": false,
+      "analytical": "And [the] son of Jonathan [was] Merib-baal; and Meri-baal fathered Micah.",
+      "literary": "The son of Jonathan was Merib-baal; and Merib-baal fathered Micah.",
+      "dynamic": "Jonathan’s son was Merib-baal, who became the father of Micah.",
+      "exegetical_note": "Parallel to 1 Chr 8:34. Notably, MT writes Merib-baal (מְרִיב בָּעַל, H4807) in the first clause and the shortened variant Meri-baal (מְרִי־בַעַל, H4810, without the final beth of Merib) in the second clause (Swete reads Μαρειβάαλ both times; compare Mephibosheth in 2 Sam 4:4; 9:6). OAV preserves the exact Hebrew variation while OLV and ODV harmonize smoothly."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "1CH-09-P3",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Micah: Pithon, and Melech, and Tahrea.",
+      "literary": "The sons of Micah were Pithon, Melech, and Tahrea.",
+      "dynamic": "Micah’s sons were Pithon, Melech, and Tahrea.",
+      "exegetical_note": "Parallel to 1 Chr 8:35, reading Tahrea (תַּחְרֵעַ, H8475, with chet; Swete Θαράχ) for Tarea (תַאְרֵעַ, with aleph) and omitting ‘and Ahaz’ at the end of this verse (though Ahaz immediately resumes the lineage at the start of v. 42)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "1CH-09-P3",
+      "is_poetry": false,
+      "analytical": "And Ahaz fathered Jarah, and Jarah fathered Alemeth, and Azmaveth, and Zimri; and Zimri fathered Moza.",
+      "literary": "Ahaz fathered Jarah, and Jarah fathered Alemeth, Azmaveth, and Zimri; and Zimri fathered Moza.",
+      "dynamic": "Ahaz was the father of Jarah, who fathered Alemeth, Azmaveth, and Zimri. Zimri was the father of Moza.",
+      "exegetical_note": "Parallel to 1 Chr 8:36, reading Jarah (יַעְרָה, H3294) in place of Jehoaddah (יְהוֹעַדָּה)—a variant reflecting resh/dalet graphic interchange and omission of the theophoric prefix (note Swete LXX retains Ἰαδά here as in 8:36)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "1CH-09-P3",
+      "is_poetry": false,
+      "analytical": "And Moza fathered Binea; and Rephaiah [was] his son, Eleasah his son, Azel his son.",
+      "literary": "Moza fathered Binea; Rephaiah was his son, Eleasah his son, Azel his son.",
+      "dynamic": "Moza was the father of Binea, followed by his son Rephaiah, his son Eleasah, and his son Azel.",
+      "exegetical_note": "Parallel to 1 Chr 8:37, reading the full theophoric name Rephaiah (רְפָיָה, H7509, ‘Yahweh has healed’; Swete Ῥαφαιὰ) for shortened Raphah (8:37). Swete LXX omits Eleasah here."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "1CH-09-P3",
+      "is_poetry": false,
+      "analytical": "And to Azel [were] six sons, and these [were] their names: Azrikam, Bocheru, and Ishmael, and Sheariah, and Obadiah, and Hanan. These [were the] sons of Azel.",
+      "literary": "Azel had six sons, and these were their names: Azrikam, Bocheru, Ishmael, Sheariah, Obadiah, and Hanan. These were the sons of Azel.",
+      "dynamic": "Azel had six sons, whose names were Azrikam, Bocheru, Ishmael, Sheariah, Obadiah, and Hanan.",
+      "exegetical_note": "Parallel to 1 Chr 8:38 (omitting כָּל ‘all’ before ‘these were the sons of Azel’). As in 8:38, MT vocalizes בֹּכְרוּ (H1074) as a personal name (Bocheru) to supply six sons, whereas Swete LXX translates πρωτότοκος αὐτοῦ (‘his firstborn’). This verse concludes the entire nine-chapter genealogical prologue of 1 Chronicles (ch. 1–9), transitioning directly from Saul’s lineage into the narrative of Saul’s final battle on Mount Gilboa in 1 Chr 10:1."
+    }
+  ]
+}

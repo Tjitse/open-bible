@@ -1,0 +1,161 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 41,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-41-P1",
+      "title": "Blessing Upon the One Who Considers the Weak",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "PSA-41-P2",
+      "title": "Sickness, Whispering Enemies, and the Betrayal of a Trusted Friend",
+      "start_verse": 5,
+      "end_verse": 10
+    },
+    {
+      "id": "PSA-41-P3",
+      "title": "Plea for Restoration and Confidence in Yahweh’s Upholding Favor",
+      "start_verse": 11,
+      "end_verse": 13
+    },
+    {
+      "id": "PSA-41-P4",
+      "title": "Closing Doxology of Book I",
+      "start_verse": 14,
+      "end_verse": 14
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-41-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster]. A psalm [melody] of David.",
+      "literary": "For the choirmaster. A psalm of David.",
+      "dynamic": "For the choir director. A psalm of David.",
+      "exegetical_note": "Masoretic paragraph start; MT 41:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 41:2–14 = EV 41:1–13; Swete 40:1–14 aligns 1:1 with MT). Psalm 41 closes Book I of the Hebrew Psalter (Psalms 1–41), containing 6 occurrences of יְהוָה (vv. 2, 3, 4, 5, 11, 14), 1 Masoretic Ketiv/Qere pair (v. 3), the betrayal line cited by Jesus in John 13:18 (v. 10), and the Book I closing doxology (v. 14). Swete 40:1 (Εἰς τὸ τέλος· ψαλμὸς τῷ Δαυείδ.) matches MT word for word."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-41-P1",
+      "is_poetry": true,
+      "analytical": "Blessed [is the one] giving-thought to [the] weak;\nin a day of evil [calamity] YHWH will deliver him.",
+      "literary": "Blessed is whoever cares wisely for the weak;\nin times of disaster Yahweh sets him free.",
+      "dynamic": "How fortunate is the person who cares thoughtfully for the weak;\nin the day of disaster Yahweh will rescue them.",
+      "exegetical_note": "MT 41:2 [EV 41:1]; Swete 40:2 (Μακάριος ὁ συνίων ἐπὶ πτωχὸν καὶ πὲνητα, ἐν ἡμέρᾳ πονηρᾷ ῥύσεται αὐτὸν ὁ κύριος.). 1st of 6× H3068 in ch. 41. Opens the final psalm of Book I with אַשְׁרֵי (‘Blessed / How fortunate,’ H835), forming an intentional canonical inclusio with the opening word of the entire Psalter (Ps 1:1; cf. Ps 2:12). Hiphil participle מַשְׂכִּיל (שָׂכַל, ‘have insight, deal considerately with,’ H7919) directs wise compassion toward דָּל (‘the weak, poor, helpless,’ H1800—encompassing both the impoverished and the gravely ill, as vv. 4–9 confirm; Swete expands to a pair: πτωχὸν καὶ πένητα ‘poor and needy’). Piel יְמַלְּטֵהוּ (מָלַט, ‘deliver, bring to safety,’ H4422) pledges Yahweh’s rescue בְּיוֹם רָעָה (‘in the day of calamity’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-41-P1",
+      "is_poetry": true,
+      "analytical": "YHWH guards him and keeps-him-alive,\nand he is called-blessed in the land;\nand do not give him over to [the] desire [soul] of his enemies!",
+      "literary": "Yahweh shields him and keeps him alive;\nthroughout the land he is hailed as blessed;\ndo not hand him over to the greed of his foes!",
+      "dynamic": "Yahweh protects them and preserves their life;\nthey are recognized as blessed across the land;\nnever hand them over to the vicious desires of their enemies!",
+      "exegetical_note": "MT 41:3 [EV 41:2]; Swete 40:3 (Κύριος φυλάξαι αὐτόν, καὶ μακαρίσαι αὐτὸν ἐν τῇ γῇ, καὶ μὴ παραδοῖ αὐτὸν εἰς χεῖρας ἐχθροῦ αὐτοῦ.). 2nd of 6× H3068 in ch. 41 (with Masoretic paseq in WLC). Contains the sole Masoretic Ketiv/Qere pair in Psalm 41: Ketiv יאשר (Pual yiqtol, ‘he will be called blessed’) vs. Qere וְאֻשַּׁר (Pual weqatal of אָשַׁר, ‘and he is called blessed,’ H833, deliberately echoing אַשְׁרֵי in v. 2; primary tiers follow Qere). Colon 3 shifts unexpectedly into direct 2ms petitionary address to Yahweh (וְאַל־תִּתְּנֵהוּ, ‘and do not give him over,’ anticipating 2ms הָפַכְתָּ in v. 4; Swete smooths to 3ms optative μὴ παραδοῖ and renders בְּנֶפֶשׁ ‘to the desire/appetite of’ as εἰς χεῖρας ‘into the hands of,’ also omitting וִיחַיֵּהוּ ‘and keeps him alive’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-41-P1",
+      "is_poetry": true,
+      "analytical": "YHWH sustains him upon [the] couch of illness;\nall his bed you have turned [restored] in his sickness.",
+      "literary": "Yahweh sustains him upon his bed of illness;\nin his sickness you completely restore his couch.",
+      "dynamic": "Yahweh supports them as they lie on their sickbed;\nyou transform their whole sickbed into a place of healing.",
+      "exegetical_note": "MT 41:4 [EV 41:3]; Swete 40:4 (Κύριος βοηθήσαι αὐτῷ ἐπὶ κλίνης ὀδύνης αὐτοῦ, ὅλην τὴν κοίτην αὐτοῦ ἔστρεψας ἐν τῇ ἀρρωστίᾳ αὐτοῦ.). 3rd of 6× H3068 in ch. 41. Rare construct עֶרֶשׂ דְּוָי (‘couch of illness/languishing,’ עֶרֶשׂ H6210 + דְּוַי H1741, occurring only here and Job 6:7) is upheld by Qal יִסְעָדֶנּוּ (סָעַד, ‘support, sustain,’ H5582, 12× OT). Colon 2’s vivid 2ms qatal הָפַכְתָּ (הָפַךְ, ‘turn over, transform,’ H2015) with כָּל־מִשְׁכָּבוֹ (‘all his bed/lying down,’ H4904) paints Yahweh as an attentive nurse smoothing and turning a sufferer’s sickbed—transforming his state of sickness (חֳלִי, H2483) into recovery."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-41-P2",
+      "is_poetry": true,
+      "analytical": "I—I said, “YHWH, be-gracious-to me!\nHeal my soul, for I have sinned against you.”",
+      "literary": "I for my part said, “Yahweh, show me grace;\nheal my soul, because I have sinned against you.”",
+      "dynamic": "As for me, I prayed, “Yahweh, have mercy on me!\nHeal my whole being, because I have sinned against you.”",
+      "exegetical_note": "MT 41:5 [EV 41:4]; Swete 40:5 (ἐγὼ εἶπα Κύριε, ἐλέησόν με· ἴασαι τὴν ψυχήν μου, ὅτι ἥμαρτόν σοι.). 4th of 6× H3068 in ch. 41. Pivots from general wisdom beatitude (vv. 2–4) to David’s personal crisis with emphatic אֲנִי־אָמַרְתִּי (‘As for me, I said’). Imperative חָנֵּנִי (BDB חָנַן I, ‘be gracious to me,’ H2603; repeated in v. 11) and emphatic cohortative-form imperative רְפָאָה (רָפָא, ‘heal,’ H7495) unite bodily and spiritual healing (נַפְשִׁי ‘my soul/life’) with candid confession (כִּי־חָטָאתִי לָךְ). Note on morphology: final לָךְ (‘against you’) carries the pausal 2ms suffix -āk addressing Yahweh (tagged Sp2fs in automated OSHB parsers, yet unambiguously 2ms in Hebrew grammar)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-41-P2",
+      "is_poetry": true,
+      "analytical": "My enemies speak evil concerning me:\n“When will he die, and his name perish?”",
+      "literary": "My foes speak spiteful words against me:\n“When will he die, and his very name vanish?”",
+      "dynamic": "My enemies talk spitefully about me:\n“How much longer until he dies and his name is forgotten?”",
+      "exegetical_note": "MT 41:6 [EV 41:5]; Swete 40:6 (οἱ ἐχθροί μου εἶπαν κακά μοι Πότε ἀποθανεῖται καὶ ἀπολεῖται τὸ ὄνομα αὐτοῦ;). Quotes the cold-blooded question of foes eagerly awaiting the sick psalmist’s death and the erasure of his memory and dynasty (וְאָבַד שְׁמוֹ, ‘and his name perish,’ אָבַד H6 + שֵׁם H8034, cf. Job 18:17; Ps 109:13)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-41-P2",
+      "is_poetry": true,
+      "analytical": "And if [one] comes to see [me], emptiness [falsehood] he speaks;\nhis heart gathers iniquity to itself;\nhe goes-out to the outside—he speaks [it].",
+      "literary": "And when one comes to visit, he speaks hollow words;\nhis heart gathers malice within itself;\nas soon as he steps outside, he talks it abroad.",
+      "dynamic": "Whenever one of them comes to visit me, they offer empty words,\nwhile their heart quietly collects malicious gossip;\nthe moment they step outside, they broadcast it everywhere.",
+      "exegetical_note": "MT 41:7 [EV 41:6]; Swete 40:7 (καὶ εἰ εἰσεπορεύετο τοῦ ἰδεῖν, μάτην ἐλάλει· ἡ καρδία αὐτοῦ συνήγαγεν ἀνομίαν ἑαυτῷ, ἐξεπορεύετο ἔξω καὶ ἐλάλει). Vivid three-stage portrait of a hypocritical sickbed visitor (with Masoretic paseq in WLC; cf. 2 Kgs 8:29 for ‘coming to see’ the sick): inside the room he utters שָׁוְא (‘emptiness, insincere falsehood,’ H7723), while his heart stockpiles אָוֶן (‘iniquity, malicious slander,’ H205; יִקְבָּץ H6908), and as soon as he steps לַחוּץ (‘outside,’ H2351) he repeats Piel יְדַבֵּר (‘he speaks/broadcasts it,’ echoing colon 1 in biting symmetry). Note that Swete 40:7–8 pulls v. 8’s opening יַחַד עָלַי (‘together against me’) onto the end of v. 7."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-41-P2",
+      "is_poetry": true,
+      "analytical": "Together against me they whisper-together, all those-hating me;\nagainst me they devise harm for me:",
+      "literary": "Together against me all my haters whisper;\nthey plot malicious harm against me:",
+      "dynamic": "All those who hate me huddle together whispering against me;\nthey scheme and imagine the worst for me:",
+      "exegetical_note": "MT 41:8 [EV 41:7]; Swete 40:8 (ἐπὶ τὸ αὐτὸ κατ᾽ ἐμοῦ. ἐψιθύριζον πάντες οἱ ἐχθροί μου κατ᾽ ἐμοῦ· ἐλογίζοντο κακά μοι·). With Masoretic paseq in WLC. Rare Hithpael יִתְלַחֲשׁוּ (לָחַשׁ, ‘whisper together in conspiracy,’ H3907, 3× OT; cf. 2 Sam 12:19 of David’s servants whispering over his dying child) parallels יַחְשְׁבוּ רָעָה לִי (‘they devise/imagine evil/harm for me,’ חָשַׁב H2803), introducing their malicious verdict in v. 9."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-41-P2",
+      "is_poetry": true,
+      "analytical": "“A thing of ruin [Belial] is poured-fast upon him;\nand now-that he has lain-down, he will not add [again] to rise!”",
+      "literary": "“A curse of ruin clings fast to him;\nnow that he has lain down, he will rise no more!”",
+      "dynamic": "“A fatal curse has latched onto him;\nnow that he is down in bed, he will never get up again!”",
+      "exegetical_note": "MT 41:9 [EV 41:8]; Swete 40:9 (λόγον παράνομον κατέθεντο κατ᾽ ἐμοῦ Μὴ ὁ κοιμώμενος οὐχὶ προσθήσει τοῦ ἀναστῆναι;). Quotes the whispered slander of v. 8. Construct דְּבַר־בְּלִיַּעַל (‘a thing of worthlessness/ruin/Belial,’ H1697 + H1100; cf. Ps 101:3; Deut 15:9) denotes a deadly blight or wicked curse, paired with Qal passive participle יָצוּק (יָצַק, ‘poured out, cast solidly like molten metal,’ H3332—hence ‘fastened/clinging fast to him,’ cf. Job 41:15–16). Swete 40:9 parses דְּבַר־בְּלִיַּעַל instead as ‘a lawless word they set against me’ and turns colon 2 into a rhetorical question. Colon 2’s taunt לֹא־יוֹסִיף לָקוּם (‘he will not rise again,’ קוּם H6965) is answered directly by David’s plea וַהֲקִימֵנִי (‘raise me up!’) in v. 11."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-41-P2",
+      "is_poetry": true,
+      "analytical": "Even [the] man of my peace, in whom I trusted,\n[the] one-eating my bread,\nhas made-great against me [his] heel!",
+      "literary": "Even my trusted confidant, on whom I relied,\nthe one who shared my bread,\nhas raised his heel high against me!",
+      "dynamic": "Even my trusted friend, the one closest to me,\nwho shared meals of bread with me,\nhas turned and struck me with his heel!",
+      "exegetical_note": "MT 41:10 [EV 41:9]; Swete 40:10 (καὶ γὰρ ὁ ἄνθρωπος τῆς εἰρήνης μου, ἐφ᾽ ὃν ἤλπισα, ὁ ἐσθίων ἄρτους μου, ἐμεγάλυνεν ἐπ᾽ ἐμὲ πτερνισμόν.). Climactic anguish of intimate betrayal (with Masoretic paseq in WLC and a minor L-vs-BHS accent note). Idiomatic אִישׁ שְׁלוֹמִי (‘man of my peace,’ H376 + H7965, i.e. covenantally trusted confidant, cf. Jer 20:10; 38:22) who shared sacred table fellowship (אוֹכֵל לַחְמִי, ‘eating my bread,’ cf. Ahithophel in 2 Sam 15–17) הִגְדִּיל עָלַי עָקֵב (‘made great / lifted high his heel against me,’ Hiphil גָּדַל H1431 + BDB עָקֵב I ‘heel,’ H6119—vivid gesture of kicking or tripping an ally from behind; Swete πτερνισμόν ‘a tripping-up / supplanting’). Jesus cites colon 2–3 at the Last Supper regarding Judas Iscariot in John 13:18 (ὁ τρώγων μετ᾽ ἐμοῦ τὸν ἄρτον ἐπῆρεν ἐπ᾽ ἐμὲ τὴν πτέρναν αὐτοῦ [Byzantine: μου]), rendering Hebrew directly rather than copying Swete verbatim."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-41-P3",
+      "is_poetry": true,
+      "analytical": "But you, YHWH, be-gracious-to me and raise-me-up,\nthat I may repay them!",
+      "literary": "Yet you, Yahweh, show me grace and lift me back up,\nso I may repay them!",
+      "dynamic": "Yet you, Yahweh, show me mercy and raise me back up,\nso that I may pay them back what they deserve!",
+      "exegetical_note": "MT 41:11 [EV 41:10]; Swete 40:11 (σὺ δέ, Κύριε, ἐλέησόν με καὶ ἀνάστησόν με, καὶ ἀνταποδώσω αὐτοῖς.). 5th of 6× H3068 in ch. 41. Emphatic adversative וְאַתָּה יְהוָה (‘But you, Yahweh’) repeats חָנֵּנִי (‘be gracious to me,’ v. 5) and directly reverses the foes’ boast in v. 9 (לֹא־יוֹסִיף לָקוּם) with Hiphil imperative וַהֲקִימֵנִי (‘and raise me up,’ קוּם H6965). Cohortative וַאֲשַׁלְּמָה לָהֶם (Piel שָׁלַם, ‘that I may repay/requite them,’ H7999) reflects the royal king’s judicial duty to execute justice against treasonous conspirators."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-41-P3",
+      "is_poetry": true,
+      "analytical": "By this I know that you have delighted in me:\nthat my enemy does not shout-in-triumph over me.",
+      "literary": "By this I know your favor rests on me:\nmy foe cannot raise a triumph-shout over me.",
+      "dynamic": "By this I know for certain that you favor me:\nmy enemy never gets to shout in triumph over me.",
+      "exegetical_note": "MT 41:12 [EV 41:11]; Swete 40:12 (ἐν τούτῳ ἔγνων ὅτι τεθέληκάς με, ὅτι οὐ μὴ ἐπιχαρῇ ὁ ἐχθρός μου ἐπ᾽ ἐμέ.). Moves from petition into confident assurance: בְּזֹאת יָדַעְתִּי (‘By this I know,’ with feminine demonstrative זֹאת pointing forward to colon 2) that Yahweh takes covenant delight in him (חָפַצְתָּ בִּי, חָפֵץ H2654, cf. Ps 18:20; 22:9), evidenced because Hiphil יָרִיעַ (רוּעַ, ‘raise a battle-shout of triumph,’ H7321, 44× OT) is denied to his foe."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-41-P3",
+      "is_poetry": true,
+      "analytical": "And as-for me, in my integrity you have upheld me,\nand you have set me before your face forever.",
+      "literary": "In my integrity you have grasped and sustained me,\nand stationed me before your face forever.",
+      "dynamic": "And as for me, you uphold me because of my integrity,\nand you keep me standing in your presence forever.",
+      "exegetical_note": "MT 41:13 [EV 41:12]; Swete 40:13 (ἐμοῦ δὲ διὰ τὴν ἀκακίαν ἀντελάβου, καὶ ἐβεβαίωσάς με ἐνώπιόν σου εἰς αἰῶνα.). Closes the body of Psalm 41 on an exalted note of restored covenant fellowship: despite his confessed sin (v. 5), David’s steadfast covenant loyalty (בְּתֻמִּי, תֹּם ‘integrity, wholeness of heart,’ H8537, cf. Ps 7:9; 25:21; 26:1) is grasped firmly by Yahweh (תָּמַכְתָּ בִּי, תָּמַךְ ‘uphold, grasp,’ H8551) and stationed securely (Hiphil wayyiqtol וַתַּצִּיבֵנִי, נָצַב H5324) לְפָנֶיךָ לְעוֹלָם (‘before your face forever’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-41-P4",
+      "is_poetry": true,
+      "analytical": "Blessed [be] YHWH, God of Israel,\nfrom the everlasting and to the everlasting!\nAmen and Amen!",
+      "literary": "Blessed be Yahweh, the God of Israel,\nfrom everlasting to everlasting!\nAmen and Amen!",
+      "dynamic": "May Yahweh, the God of Israel, be blessed\nfrom eternity past to eternity future!\nAmen and Amen!",
+      "exegetical_note": "MT 41:14 [EV 41:13]; Swete 40:14 (εὐλογητὸς Κύριος ὁ θεὸς Ἰσραὴλ ἀπὸ τοῦ αἰῶνος καὶ εἰς τὸν αἰῶνα· γένοιτο, γένοιτο.). 6th of 6× H3068 in ch. 41 (with 2 Masoretic paseqs in WLC). Serves as the formal editorial closing doxology of Book I of the Psalter (Psalms 1–41), initiating the fivefold book-closing refrain mirroring the five books of the Torah (cf. Book II at Ps 72:18–19; Book III at Ps 89:53; Book IV at Ps 106:48; and Book V’s climactic Halleluyah finale at Ps 150:1–6). Notice the lexical distinction from v. 2’s human beatitude אַשְׁרֵי (H835): liturgical passive participle בָּרוּךְ (בָּרַךְ, ‘Blessed [be],’ H1288) acclaims יְהוָה אֱלֹהֵי יִשְׂרָאֵל (‘Yahweh, God of Israel’) across articular temporal merism מֵהָעוֹלָם וְעַד הָעוֹלָם (‘from everlasting to everlasting,’ H5769), sealed by the doubled liturgical affirmation אָמֵן וְאָמֵן (‘Amen and Amen,’ אָמֵן H543, from אָמַן ‘be firm, true’; rendered γένοιτο, γένοιτο ‘so be it, so be it’ in Swete 40:14)."
+    }
+  ]
+}

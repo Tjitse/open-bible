@@ -1,0 +1,221 @@
+{
+  "book_code": "GEN",
+  "book_name": "Genesis",
+  "chapter": 8,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "GEN-08-P1",
+      "title": "God Remembers Noah: Receding Waters, Raven, and Dove",
+      "start_verse": 1,
+      "end_verse": 14
+    },
+    {
+      "id": "GEN-08-P2",
+      "title": "Leaving the Ark, Noah’s Burnt Offering, and Yahweh’s Promise",
+      "start_verse": 15,
+      "end_verse": 22
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "GEN-08-P1",
+      "is_poetry": false,
+      "analytical": "And God remembered Noah, and every wild-animal and all the livestock that [were] with him in the ark; and God caused a wind [breath] to pass over the earth, and the waters subsided.",
+      "literary": "Then God remembered Noah, along with every wild beast and all the livestock with him in the ark; and God caused a wind to pass over the earth, so that the waters abated.",
+      "dynamic": "Then God remembered Noah, together with all the wild animals and livestock aboard the ark. He sent a wind sweeping across the earth, and the floodwaters began to subside.",
+      "exegetical_note": "Opening a new Masoretic petuḥah paragraph, 8:1 forms the structural pivot (central axis) of the Flood narrative chiasm. In Hebrew usage, divine זָכַר (H2142, ‘remember’; Swete LXX ἐμνήσθη) never implies prior forgetfulness; it expresses covenantal fidelity turning into decisive saving intervention (cf. 19:29; 30:22; Exod 2:24). Collective feminine noun הַחַיָּה (H2416c, ‘wild animals’, overriding the automated OSHB homograph gloss H2416b ‘kinsfolk’) pairs with הַבְּהֵמָה (H929, ‘livestock’); Swete LXX harmonistically expands MT by adding καὶ πάντων τῶν πετεινῶν καὶ πάντων τῶν ἑρπετῶν (‘and all the birds and all the creeping things’). Hiphil wayyiqtol וַיַּעֲבֵר אֱלֹהִים רוּחַ (H5674 + H7307, ‘God caused a wind to pass over’; Swete LXX ἐπήγαγεν ... πνεῦμα) deliberately echoes רוּחַ אֱלֹהִים hovering over the primordial deep in 1:2—signaling re-creation—and foreshadows the wind parting the sea in Exod 14:21, answered by Qal וַיָּשֹׁכּוּ (שָׁכַךְ, H7918, ‘abated, subsided’). Across the Qumran biblical corpus, no biblical Genesis manuscripts survive for Genesis 8–9."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "GEN-08-P1",
+      "is_poetry": false,
+      "analytical": "And [the] springs of [the] deep and [the] floodgates [windows] of the heavens were stopped-up, and the rain from the heavens was restrained.",
+      "literary": "The springs of the deep and the floodgates of the heavens were closed, and the rain from the heavens was restrained.",
+      "dynamic": "The underground springs of the watery abyss and the floodgates of the sky were shut, and the rain stopped pouring from the sky.",
+      "exegetical_note": "Mirroring and reversing the cosmic un-creation of 7:11, Niphal wayyiqtol וַיִּסָּכְרוּ (סָכַר, H5534, ‘were stopped up, closed’) seals both מַעְיְנֹת תְּהוֹם (‘springs of the deep’, H4599 + H8415, echoing 1:2) and אֲרֻבֹּת הַשָּׁמָיִם (‘floodgates/sluices of the heavens’, H699 + H8064), while Niphal וַיִּכָּלֵא (כָּלָא, H3607, ‘was restrained, held back’) halts הַגֶּשֶׁם (‘the heavy rain’, H1653). Notably, Swete LXX (following Codex Alexandrinus) prints καὶ ἀπεκαλύφθησαν (‘and were uncovered’), an early Greek transcriptional slip for ἐπεκαλύφθησαν (‘were covered/closed’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "GEN-08-P1",
+      "is_poetry": false,
+      "analytical": "And the waters turned-back from upon the earth, going and returning [receding steadily]; and the waters decreased at [the] end of fifty and a hundred day[s].",
+      "literary": "The waters receded steadily from the earth; by the end of a hundred and fifty days the waters had diminished.",
+      "dynamic": "Little by little the waters withdrew from the earth, and after a hundred and fifty days they had dropped lower.",
+      "exegetical_note": "The paired Qal infinitives absolute הָלוֹךְ וָשׁוֹב (H1980 + H7725, literally ‘going and returning’) following wayyiqtol וַיָּשֻׁבוּ express continuous, gradual withdrawal (‘receding steadily’), answered by וַיַּחְסְרוּ (חָסֵר, H2637, ‘decreased, diminished’; Swete LXX ἠλαττονοῦτο). The timeframe מִקְצֵה חֲמִשִּׁים וּמְאַת יוֹם (‘at the end of a hundred and fifty days’, ordered units-before-hundreds in standard Hebrew) corresponds symmetrically to the 150-day prevailing period of 7:24."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "GEN-08-P1",
+      "is_poetry": false,
+      "analytical": "And the ark rested in the seventh month, on [the] seventeenth day of the month, upon [the] mountains of Ararat.",
+      "literary": "In the seventh month, on the seventeenth day of the month, the ark came to rest upon the mountains of Ararat.",
+      "dynamic": "On the seventeenth day of the seventh month, the ark came to rest on the mountains of Ararat.",
+      "exegetical_note": "Qal wayyiqtol וַתָּנַח (נוּחַ, H5117, ‘rested, settled down’; Swete LXX ἐκάθισεν) plays subtly on the name נֹחַ (‘Noah’, H5146), resonating with Lamech’s hope in 5:29 and anticipating both מָנוֹחַ (‘resting place’, 8:9) and נִיחוֹחַ (‘soothing’, 8:21). Chronologically, MT and SP date the landing to the seventh month, seventeenth day—exactly five 30-day schematic months (150 days, 7:24; 8:3) after the Flood’s onset on 2/17 (7:11)—whereas Swete LXX shifts both dates by ten days (7:11 = 2/27; 8:4 = ἑβδόμῃ καὶ εἰκάδι, ‘twenty-seventh’ of the seventh month). Plural construct הָרֵי אֲרָרָט (‘the mountains of Ararat’, H2022 + H780) designates the highland range of ancient Urartu in eastern Anatolia/Armenia rather than a single isolated summit."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "GEN-08-P1",
+      "is_poetry": false,
+      "analytical": "Now the waters were going and decreasing [steadily diminishing] until the tenth month; in the tenth [month], on [the] first of the month, [the] tops of the mountains were seen [became visible].",
+      "literary": "The waters kept diminishing steadily until the tenth month; in the tenth month, on the first day of the month, the summits of the mountains became visible.",
+      "dynamic": "The waters continued receding until the tenth month, and on the first day of the tenth month the mountain peaks came into view.",
+      "exegetical_note": "A vav-disjunctive background clause with Qal Qatal הָיוּ plus paired infinitives absolute הָלוֹךְ וְחָסוֹר (H1980 + H2637, ‘kept steadily diminishing’, paralleling 8:3) leads to Niphal Qatal נִרְאוּ (‘became visible, appeared’, H7200), echoing the emergence of dry land on Day Three (1:9 וְתֵרָאֶה). Construct noun רָאשֵׁי (רֹאשׁ, H7218) means ‘tops, summits’ (overriding the automated OSHB proper-noun gloss ‘Rôsh’). Whereas MT and SP place this milestone in the tenth month (בָּעֲשִׂירִי, 10/1), Swete LXX moves it one month later to the eleventh month (ἐν δὲ τῷ ἑνδεκάτῳ μηνί, τῇ πρώτῃ τοῦ μηνός)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "GEN-08-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass at [the] end of forty day[s] that Noah opened the window of the ark which he had made.",
+      "literary": "At the end of forty days, Noah opened the window of the ark that he had made.",
+      "dynamic": "After forty days, Noah opened the window he had built into the ark.",
+      "exegetical_note": "The forty-day interval (מִקֵּץ אַרְבָּעִים יוֹם) mirrors the forty days of rain in 7:4 and 7:12 as part of the Flood narrative’s symmetrical chronological arc. The noun חַלּוֹן (H2474, ‘window’; Swete LXX θυρίδα) is the standard Hebrew term for a latched window-opening, distinct from the architectural hapax צֹהַר (‘roof / light-opening’) in 6:16. Relative Qatal עָשָׂה carries pluperfect force (‘which he had made’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "GEN-08-P1",
+      "is_poetry": false,
+      "analytical": "And he sent-out the raven; and it went-out, going-out and returning [to and fro], until [the] drying-up of the waters from upon the earth.",
+      "literary": "He sent out the raven, and it went forth flying to and fro until the waters had dried up from the earth.",
+      "dynamic": "He released a raven, and it kept flying back and forth until the waters dried up from the earth.",
+      "exegetical_note": "Major textual variant: MT reads וַיֵּצֵא יָצוֹא וָשׁוֹב (‘and it went out, going out and returning’, i.e., flying back and forth using the ark as a perch until the waters dried up; Qal infinitives absolute H3318 + H7725), whereas Swete LXX (καὶ ἐξελθὼν οὐχ ὑπέστρεψεν, ‘and having gone out, it did not return’), SP, and Peshitta introduce a negative—reporting that the raven never returned—while Swete LXX also inserts a harmonizing purpose clause from 8:8 (τοῦ ἰδεῖν εἰ κεκόπακεν τὸ ὕδωρ, ‘to see if the water had abated’). Primary tiers follow MT. Definite הָעֹרֵב (‘the raven’, H6158) employs the Hebrew generic/class article for the species represented aboard the ark; infinitive construct יְבֹשֶׁת (יָבֵשׁ, H3001) anticipates the fully dried earth of 8:14."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "GEN-08-P1",
+      "is_poetry": false,
+      "analytical": "And he sent-out the dove from with him, to see whether the waters had abated [grown slight] from upon [the] face of the ground.",
+      "literary": "Then he sent out the dove from him to see whether the waters had subsided from the face of the ground.",
+      "dynamic": "Next he sent out a dove to see whether the water had receded from the surface of the ground.",
+      "exegetical_note": "Piel וַיְשַׁלַּח (H7971) dispatches grammatically feminine הַיּוֹנָה (‘the dove’, H3123; governing feminine pronouns in 8:9–12) מֵאִתּוֹ (‘from with him’; Swete LXX reads ὀπίσω αὐτοῦ, ‘after it [the raven]’). Interrogative הֲ prefixes Qal Qatal קַלּוּ (קָלַל, H7043, ‘be slight, abated, diminished’, recurring in 8:11 and forming an intriguing root link to Piel לְקַלֵּל ‘curse’ in 8:21). Notice MT distinguishes הָאֲדָמָה (‘the arable ground’, H127) here from הָאָרֶץ (‘the earth’, H776) in 8:7, whereas Swete LXX renders both with γῆ."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "GEN-08-P1",
+      "is_poetry": false,
+      "analytical": "And the dove did not find a resting-place for [the] sole of her foot, and she returned to him, to the ark, for waters [were] upon [the] face of all the earth; and he stretched-out his hand and took her and brought her to himself, into the ark.",
+      "literary": "Finding nowhere for the sole of her foot to rest, the dove flew back to him at the ark, because water still lay over the face of the whole earth. He stretched out his hand, took hold of her, and brought her back with him into the ark.",
+      "dynamic": "But the dove could find no dry place to perch, because water still covered the entire surface of the earth, so she flew back to him at the ark. Noah reached out his hand, caught her, and brought her back inside the ark with him.",
+      "exegetical_note": "The noun מָנוֹחַ (‘resting place’, H4494, from נוּחַ; Swete LXX ἀνάπαυσιν) executes a poignant paronomasia on נֹחַ (‘Noah’): finding no מָנוֹחַ on the submerged earth, the dove returns to Noah himself. Concrete idiom כַּף־רַגְלָהּ (‘the sole/hollow of her foot’, H3709 + H7272) contrasts with the tender three-verb sequence closing the verse, where Qal וַיִּשְׁלַח יָדוֹ (‘stretched out his hand’, H7971) plays deliberately against Piel וַיְשַׁלַּח (‘sent out’) in 8:7–8 and 8:10–12 (reprising the Qal/Piel שָׁלַח wordplay of 3:22–23)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "GEN-08-P1",
+      "is_poetry": false,
+      "analytical": "And he waited yet seven other days, and again he sent-out the dove from the ark.",
+      "literary": "He waited another seven days, and once more sent the dove out from the ark.",
+      "dynamic": "He waited another seven days and sent the dove out from the ark again.",
+      "exegetical_note": "Grammatical alert: וַיָּחֶל is tagged in automated OSHB data under H2342 (חוּל I, ‘whirl, dance, writhe’), which must be overridden—in context it is the by-form חוּל II / יָחַל (‘wait, tarry’, BDB H2342/H3176), confirmed directly by Niphal וַיִּיָּחֶל (‘waited’) in 8:12 and Swete LXX ἐπισχὼν (‘having waited’) in both verses. The phrase עוֹד שִׁבְעַת יָמִים אֲחֵרִים (‘another seven days’) implies a prior seven-day wait between the raven and the first dove release, structuring Noah’s reconnaissance into a seven-day Sabbath cadence. Hiphil וַיֹּסֶף (יָסַף, H3254) plus Piel infinitive construct שַׁלַּח forms the idiomatic adverbial construction ‘sent out again’."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "GEN-08-P1",
+      "is_poetry": false,
+      "analytical": "And the dove came to him at [the] time of evening, and behold, a freshly-plucked olive leaf [was] in her mouth [beak]; and Noah knew that the waters had abated from upon the earth.",
+      "literary": "Toward evening the dove returned to him—and behold, an olive leaf freshly torn off lay in her beak! Noah knew then that the waters had gone down from the earth.",
+      "dynamic": "Near evening she flew back carrying a freshly picked olive leaf in her beak! Then Noah knew the floodwaters had receded from the earth.",
+      "exegetical_note": "Demonstrative particle וְהִנֵּה (‘and behold’, H2009) draws the reader directly into Noah’s perspective as the dove returns לְעֵת עֶרֶב (‘at evening time’). The hapax legomenon adjective טָרָף (H2965, from טָרַף ‘tear, pluck’) specifies that the עֲלֵה־זַיִת (‘olive leaf’, H5929 + H2132) was freshly plucked from a living, sprouting tree rather than waterlogged debris (contrast Swete LXX φύλλον ἐλαίας κάρφος, ‘a dry twig/leaf of an olive tree’). Because olive trees flourish in lower valleys and foothills, the freshly plucked leaf confirms to Noah that the waters have subsided (קַלּוּ, H7043, answering his question in 8:8)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "GEN-08-P1",
+      "is_poetry": false,
+      "analytical": "And he waited yet seven other days, and he sent-out the dove; and she did not again return to him anymore.",
+      "literary": "He waited seven more days and sent out the dove; this time she came back to him no more.",
+      "dynamic": "He waited another seven days and sent the dove out once more, and this time she never came back to him.",
+      "exegetical_note": "Niphal wayyiqtol וַיִּיָּחֶל (יָחַל, H3176, ‘waited, tarried’) parallels וַיָּחֶל in 8:10 and completes the third seven-day interval. The idiom וְלֹא־יָסְפָה שׁוּב־אֵלָיו עוֹד (Qal Qatal 3fs of יָסַף, H3254, plus infinitive construct שׁוּב, H7725, and adverb עוֹד; mirrored literally in Swete LXX οὐ προσέθετο τοῦ ἐπιστρέψαι) signifies finality: having found a resting place on the restored earth, the dove never returned."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "GEN-08-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass in [the] six-hundred-and-first year, in the first [month], on [the] first of the month, [that] the waters dried-up from upon the earth; and Noah removed the covering of the ark and looked, and behold, [the] face of the ground had dried-up.",
+      "literary": "In the six hundred and first year, in the first month, on the first day of the month, the waters were dried up from the earth. Noah removed the covering of the ark and looked, and behold, the surface of the ground was dry.",
+      "dynamic": "By the first day of the first month of Noah’s six hundred and first year, the waters had dried from the earth. Noah lifted off the ark’s covering and looked out: the ground’s surface was dry.",
+      "exegetical_note": "The re-creation date—Noah’s 601st year (Swete LXX adds ἐν τῇ ζωῇ τοῦ Νῶε, ‘in the life of Noah’, harmonizing with 7:11), first month, first day—is New Year’s Day, the exact calendar date on which Moses later erects the Tabernacle in Exod 40:2, 17. Reinforcing that sanctuary link, מִכְסֵה הַתֵּבָה (‘the covering of the ark’, H4372) uses the identical noun מִכְסֶה designating the protective skin coverings of the Tabernacle (Exod 26:14; 36:19; 40:19). Qal Qatal חָרְבוּ (2× here) belongs to חָרַב I (‘be dry, drained of surface water’, BDB H2717a—overriding homograph H2717b ‘be waste, desolate’ in automated glosses), describing the draining of standing water prior to the earth becoming completely firm and dry (יָבְשָׁה) in 8:14."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "GEN-08-P1",
+      "is_poetry": false,
+      "analytical": "And in the second month, on [the] twenty-seventh day of the month, the earth was completely-dry.",
+      "literary": "In the second month, on the twenty-seventh day of the month, the earth was completely dry.",
+      "dynamic": "By the twenty-seventh day of the second month, the earth had completely dried out.",
+      "exegetical_note": "Qal Qatal יָבְשָׁה (יָבֵשׁ, H3001; Swete LXX ἐξηράνθη) marks the final stage of drying—solid, habitable earth contrasting with the surface drainage (חָרְבוּ) of 8:13. MT, SP, and Swete LXX all agree on 2/27 here: measured from MT/SP’s Flood onset on 2/17 (7:11), the deluge spans one lunar year (354 days) plus 11 days—an exact 365-day solar year—whereas Swete LXX’s 2/27 onset yields a single exact lunar year. Among Second Temple non-biblical Qumran commentaries (distinct from biblical Genesis scrolls, none of which survive for Gen 8–9), 4Q252 (4QCommentary on Genesis A, cols. I–II) harmonizes these exact dates into a schematic 364-day solar year."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "GEN-08-P2",
+      "is_poetry": false,
+      "analytical": "And God spoke to Noah, saying,",
+      "literary": "Then God spoke to Noah, saying,",
+      "dynamic": "Then God spoke to Noah:",
+      "exegetical_note": "WLC opens a new Masoretic petuḥah paragraph to mark the disembarkation command. Solemn Piel וַיְדַבֵּר (H1696, ‘spoke’) plus לֵאמֹר (‘saying’) introduces formal divine instruction, highlighting Noah’s patient obedience in waiting for God’s word even after the ground appeared dry in 8:13–14. Swete LXX expands אֱלֹהִים to Κύριος ὁ θεὸς (‘the Lord God’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "GEN-08-P2",
+      "is_poetry": false,
+      "analytical": "“Go-out from the ark, you and your wife and your sons and [the] wives of your sons with you.",
+      "literary": "“Come out of the ark—you and your wife, and your sons and your sons’ wives with you.",
+      "dynamic": "“Leave the ark—you and your wife, along with your sons and their wives.",
+      "exegetical_note": "Qal imperative 2ms צֵא (יָצָא, H3318) reverses the entry command בֹּא (‘Come in’, 7:1). Grammatical alert: automated OSHB morphology tags closing אִתָּךְ as HR/Sp2fs (‘with you [fem.]’), which must be overridden—God is addressing Noah in masculine singular throughout 8:16–17 (cf. צֵא, אַתָּה, אִשְׁתְּךָ, בָנֶיךָ), and אִתָּךְ (ʾittāk) is the standard Tiberian 2ms pausal form at the verse-end silluq accent (compare contextual אִתְּךָ in 8:17a). Notably, God’s command pairs husbands and wives together (‘you and your wife, your sons and your sons’ wives’), whereas the narrative entries/exits in 7:7 and 8:18 group men and women separately."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "GEN-08-P2",
+      "is_poetry": false,
+      "analytical": "Every living-creature [wild-animal] that [is] with you from all flesh—among the birds and among the livestock and among every creeping-thing that creeps upon the earth—bring-out with you, so that they may swarm [teem] in the earth and be-fruitful and multiply upon the earth.”",
+      "literary": "Bring out with you every living creature of all flesh that is with you—birds, livestock, and every creeping thing that moves upon the earth—that they may teem across the earth, and be fruitful and multiply upon the earth.”",
+      "dynamic": "Take every living creature with you—all the birds, livestock, and crawling creatures that move over the earth—so they can spread out across the earth, be fruitful, and multiply on it.”",
+      "exegetical_note": "Sole Masoretic Ketiv/Qere pair in Genesis 4–11: the consonantal Ketiv reads הוצא (hôṣēʾ, standard Hiphil imperative 2ms of יָצָא, H3318), while the Masoretic Qere reads הַיְצֵא (hayṣēʾ, an archaic Hiphil imperative preserving the original root-initial yod diphthong; cf. Ps 5:9; Isa 45:2). Both forms have identical lexical meaning (‘Bring out’; Swete LXX ἐξάγαγε), and primary tiers follow Qere per Charter §5.2. Two automated OSHB alerts require override here: הַחַיָּה (H2416c, ‘wild animals / living creatures’, not homograph ‘kinsfolk’) and pausal 2ms אִתָּךְ (mistagged Sp2fs, standing right after contextual 2ms אִתְּךָ earlier in the same verse). The closing Weqatal triad וְשָׁרְצוּ ... וּפָרוּ וְרָבוּ (‘teem … be fruitful and multiply’, H8317 + H6509 + H7235) renews the Day Five animal blessing of 1:20, 22 (Swete LXX omits וְשָׁרְצוּ and turns the remaining two verbs into 2mp imperatives addressed to Noah’s household)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "GEN-08-P2",
+      "is_poetry": false,
+      "analytical": "And Noah went-out, and his sons and his wife and [the] wives of his sons with him.",
+      "literary": "So Noah went out, and his sons and his wife and his sons’ wives with him.",
+      "dynamic": "So Noah left the ark, together with his sons, his wife, and his sons’ wives.",
+      "exegetical_note": "Qal wayyiqtol וַיֵּצֵא (H3318) executes the command of 8:16 immediately. Whereas MT lists Noah’s sons before his wife (matching the entry order of 7:7), Swete LXX harmonizes the sequence with 8:16 (Νῶε καὶ ἡ γυνὴ αὐτοῦ καὶ οἱ υἱοὶ αὐτοῦ, ‘Noah and his wife and his sons’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "GEN-08-P2",
+      "is_poetry": false,
+      "analytical": "Every wild-animal, every creeping-thing, and every bird—everything moving-about upon the earth—according to their families [clans] they went-out from the ark.",
+      "literary": "Every wild beast, every creeping thing, and every bird—everything that moves upon the earth—went out from the ark by their families.",
+      "dynamic": "Every wild animal, every crawling creature, and every bird—everything that moves over the earth—came out of the ark, family by family.",
+      "exegetical_note": "Fronting the comprehensive creature inventory (with הַחַיָּה H2416c ‘wild animals’, overriding automated gloss ‘kinsfolk’), MT strikingly describes the disembarking animals with the social term לְמִשְׁפְּחֹתֵיהֶם (‘by their families/clans’, H4940)—rather than the expected priestly taxonomy לְמִינֵיהֶם (‘according to their kinds’, H4327)—quietly anticipating the human clans of Genesis 10. Swete LXX normalizes the phrase to κατὰ γένος αὐτῶν (‘according to their kind’) and adds καὶ πάντα τὰ κτήνη (‘and all the livestock’) to harmonize with 8:17."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "GEN-08-P2",
+      "is_poetry": false,
+      "analytical": "And Noah built an altar to YHWH, and he took from every clean animal [livestock] and from every clean bird, and he offered-up [caused to ascend] burnt-offerings on the altar.",
+      "literary": "Then Noah built an altar to Yahweh, took from every clean animal and from every clean bird, and offered burnt offerings upon the altar.",
+      "dynamic": "Then Noah built an altar to Yahweh. Selecting from every kind of clean animal and clean bird, he offered burnt offerings on the altar.",
+      "exegetical_note": "This watershed verse introduces three canonical firsts: the first מִזְבֵּחַ (‘altar’, H4196), the first עֹלֹת (‘burnt offerings’, H5930, plural of עֹלָה), and the return of the covenant name יְהוָה (H3068, rendered YHWH in OAV and Yahweh in OLV/ODV; Swete LXX notably reads bare τῷ θεῷ, ‘to God’). Acting as priest for renewed humanity, Noah draws from the extra clean animals and birds preserved aboard the ark in 7:2–3 (טָהוֹר, H2889). Cognate Hiphil וַיַּעַל עֹלֹת (עָלָה H5927 + עֹלָה H5930, literally ‘caused ascending-offerings to ascend’; Swete LXX ἀνήνεγκεν ὁλοκάρπωσιν) highlights the whole burnt offering consumed completely on the altar so its smoke rises wholly to Yahweh (anticipating Gen 22 and Lev 1)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "GEN-08-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH smelled the soothing aroma, and YHWH said to his heart, “I will not again curse [bring-calamity-on] the ground anymore on account of humankind, for [though] [the] inclination of [the] heart of humankind [is] evil from his youth; and I will not again strike-down every living thing, as I have done.",
+      "literary": "And Yahweh smelled the soothing aroma, and Yahweh said in his heart, “Never again will I curse the ground on account of humankind, for the inclination of the human heart is evil from youth; nor will I ever again strike down every living thing, as I have done.",
+      "dynamic": "Yahweh breathed in the pleasing aroma, and Yahweh resolved in his heart, “I will never again curse the ground on humanity’s account, even though every human heart inclines toward evil from youth; never again will I strike down all living things, as I just did.",
+      "exegetical_note": "Bearing two occurrences of the Tetragrammaton יְהוָה (H3068; rendered YHWH in OAV and Yahweh in OLV/ODV), 8:21 marks the theological turning point of the Flood story. Hiphil וַיָּרַח ... אֶת־רֵיחַ הַנִּיחֹחַ (H7306 + H7381 + H5207, ‘smelled the soothing/pleasing aroma’; Swete LXX ὀσμὴν εὐωδίας) executes a final resonant pun linking נִיחוֹחַ (‘soothing, restful’, from נוּחַ) directly to נֹחַ (‘Noah’), while standing in dignified contrast to Mesopotamian flood myths where famished gods swarm like flies over the sacrifice. Yahweh’s inner resolve אֶל־לִבּוֹ (‘to/in his heart’) directly answers his grief אֶל־לִבּוֹ in 6:6. Remarkably, Piel לְקַלֵּל (H7043, ‘curse, bring further calamity upon’—distinct from אָרַר in 3:17, promising no additional flood devastation on הָאֲדָמָה; Swete LXX repeats its dalet/resh shift from 3:17 with διὰ τὰ ἔργα τῶν ἀνθρώπων, ‘because of human deeds’) is followed by a near-verbatim echo of the diagnosis in 6:5: כִּי יֵצֶר לֵב הָאָדָם רַע מִנְּעֻרָיו (H3336 ‘inclination, framing’ + H3820 ‘heart’ + H7451 ‘evil’ + H5271 ‘youth’). Because the Flood did not eradicate sin from the human heart, conjunction כִּי carries profound concessive-compassionate force (‘for / even though’): humanity’s persistent frailty now moves Yahweh to mercy rather than repeated annihilation. Closing כָּל־חַי (H2416a, ‘every living thing’) overrides the automated OSHB gloss ‘kinsfolk’."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "GEN-08-P2",
+      "is_poetry": true,
+      "analytical": "Yet all [the] days of the earth,\nseedtime and harvest, and cold and heat,\nand summer and winter, and day and night,\nshall not cease.”",
+      "literary": "Through all the days the earth endures,\nseedtime and harvest, cold and heat,\nsummer and winter, day and night\nshall not cease.”",
+      "dynamic": "As long as the earth endures,\nplanting and harvest, cold and heat,\nsummer and winter, day and night\nwill not cease.”",
+      "exegetical_note": "Yahweh’s inner promise rises into a rhythmic four-colon poem (continuing the quotation opened in 8:21) framed by עֹד כָּל־יְמֵי הָאָרֶץ (‘throughout all the days of the earth’) and sealed by Qal Yiqtol לֹא יִשְׁבֹּתוּ (‘shall not cease’, שָׁבַת H7673—its third and final occurrence in Genesis, deliberately echoing God’s seventh-day cessation in 2:2–3). Between the frame stand four balanced polar merisms guaranteeing unbroken agricultural, climatic, seasonal, and diurnal order: זֶרַע וְקָצִיר (‘seedtime and harvest’, H2233 + H7105), קֹר וָחֹם (‘cold and heat’, H7120 + H2527), קַיִץ וָחֹרֶף (‘summer and winter’, H7019 + H2779; Swete LXX renders חֹרֶף as ἔαρ, ‘spring’), and יוֹם וָלַיְלָה (‘day and night’, H3117 + H3915)."
+    }
+  ]
+}

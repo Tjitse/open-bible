@@ -1,0 +1,326 @@
+{
+  "book_code": "DEU",
+  "book_name": "Deuteronomy",
+  "chapter": 5,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "DEU-05-P1",
+      "title": "The Covenant Made at Horeb",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "DEU-05-P2",
+      "title": "The Ten Commandments",
+      "start_verse": 6,
+      "end_verse": 21
+    },
+    {
+      "id": "DEU-05-P3",
+      "title": "Israel’s Dread and Moses’s Mediation",
+      "start_verse": 22,
+      "end_verse": 33
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "DEU-05-P1",
+      "is_poetry": false,
+      "analytical": "And Moses called to all Israel and said to them: Hear, Israel, the statutes and the judgments [ordinances] which I [am] speaking in your [pl.] ears today, and you [pl.] shall learn them and keep [guard] to do them.",
+      "literary": "Moses called all Israel together and addressed them: Hear, Israel, the statutes and ordinances I proclaim in your hearing today; learn them and take care to obey them.",
+      "dynamic": "Moses summoned all Israel and addressed them: Listen, Israel, to the statutes and ordinances I am announcing in your hearing today. Learn them and be careful to obey them.",
+      "exegetical_note": "WLC opens a paragraph break launching Moses’s great Second Address (5:1–26:19) following the editorial superscription of 4:44–49. Consistent with 1:5–6, Moses’s extended framing monologue proceeds without unclosed chapter-spanning quotation marks, allowing Yahweh’s Horeb Decalogue (vv. 6–21) and the narrative dialogue (vv. 24–31) to stand cleanly inside double curly quotes. Pairs the signature call שְׁמַע יִשְׂרָאֵל (‘Hear, Israel,’ locked H8085; echoing 4:1 and anticipating 6:4; 9:1) with Qal weqatal וּלְמַדְתֶּם (‘learn them,’ לָמַד H3925) and וּשְׁמַרְתֶּם לַעֲשֹׂתָם (‘keep/be careful to do them,’ locked H8104 + H6213). CHAPTER AUDIT: Deuteronomy 5 comprises 33 prose verses (0 poetic), 472 WLC tokens, strictly 24× H3068 (יְהוָה), 19× H430 (אֱלֹהִים: 18× ‘God’ + 1× ‘gods’ in v. 7), 1× H410 (אֵל, v. 9), 1 Masoretic Ketiv/Qere pair (v. 10), 11 WLC paragraph starts (vv. 1, 6, 11, 12, 16, 17, 18, 19, 20, 21, 22), and 33/33 Swete LXX verse-number alignment (with the Commandments 6–8 permutation in vv. 17–19 and a harmonistic creation plus in v. 14). VERIFIED QUMRAN DSS & PHYLACTERY BOUNDS FOR DEUTERONOMY 5 (DJD VI, XIV): biblical scrolls 4QDeutⁿ (4Q41, extant 5:1–29, 31–33), 4QDeutʲ (4Q37, extant 5:1–11, 13–15, 21–33), 4QDeutᵒ (4Q42, extant 5:1–5, 8–9), and 4QDeutᵏ¹ (4Q38, extant 5:28–31); plus liturgical phylacteries 4QPhyl A (4Q128), B (4Q129), G (4Q134), H (4Q135), J (4Q137), M (4Q140), and O (4Q142), alongside the non-Qumran Egyptian Nash Papyrus (c. 150–100 BCE)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "DEU-05-P1",
+      "is_poetry": false,
+      "analytical": "YHWH our God cut [made] with us a covenant in Horeb.",
+      "literary": "Yahweh our God made a covenant with us at Horeb.",
+      "dynamic": "Yahweh our God made a covenant with us at Horeb.",
+      "exegetical_note": "Terse six-token thesis statement anchoring the entire Decalogue recap in the covenant bond cut (כָּרַת בְּרִית, locked H3772 + H1285) at Horeb (חֹרֵב H2722). First of 24× H3068 tokens in ch. 5 (יְהוָה, ‘YHWH’ / ‘Yahweh’); overrides automated gloss on אֱלֹהֵינוּ (H430). Notice Moses unites himself with the new Plains of Moab generation through first-person plural pronouns (‘our God,’ ‘with us’); Swete LXX shifts both pronouns to 2mp (‘your God,’ ‘with you’). Extant in 4QDeutⁿ (4Q41), 4QDeutʲ (4Q37), and 4QDeutᵒ (4Q42)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "DEU-05-P1",
+      "is_poetry": false,
+      "analytical": "Not with our fathers did YHWH cut [make] this covenant, but with us—we, these [ones] here today, all of us alive.",
+      "literary": "It was not with our fathers that Yahweh made this covenant, but with us—all of us alive here today.",
+      "dynamic": "Yahweh did not make this covenant merely with our ancestors, but with us—every one of us standing here alive today.",
+      "exegetical_note": "Rhetorical dialectical negation (‘Not with our fathers ... but with us,’ i.e., not merely with a vanished past generation, though the older generation stood at Horeb forty years earlier): Deuteronomy collapses temporal distance so that every succeeding generation stands directly before Yahweh at Horeb ‘today’ (הַיּוֹם) as a living covenant partner. Stacks four emphatic appositives—אִתָּנוּ אֲנַחְנוּ אֵלֶּה פֹה הַיּוֹם כֻּלָּנוּ חַיִּים (‘with us, we, these here today, all of us alive’). Overrides automated homograph gloss ‘kinsfolk’ on חַיִּים (H2416, ‘alive/living’). Contains H3068 (יְהוָה). Swete LXX again shifts 1cp pronouns to 2mp (‘your fathers ... with you’). Extant in 4QDeutⁿ (4Q41), 4QDeutʲ (4Q37), and 4QDeutᵒ (4Q42)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "DEU-05-P1",
+      "is_poetry": false,
+      "analytical": "Face to face YHWH spoke with you [pl.] at the mountain from [the] midst of the fire—",
+      "literary": "Yahweh spoke with you face to face at the mountain from within the fire,",
+      "dynamic": "Yahweh spoke with you face to face at the mountain from inside the fire,",
+      "exegetical_note": "Bold anthropomorphic idiom פָּנִים בְּפָנִים (‘face to face,’ פָּנִים H6440; Swete LXX πρόσωπον κατὰ πρόσωπον)—elsewhere used of Jacob at Peniel (Gen 32:31) and Moses’s unique intimacy with Yahweh (Exod 33:11; Deut 34:10)—signifies here unmediated, direct auditory confrontation with the entire assembly (without implying any visible form, explicitly denied in 4:12, 15). Contains H3068 (יְהוָה). Extant in 4QDeutⁿ (4Q41), 4QDeutʲ (4Q37), and 4QDeutᵒ (4Q42)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "DEU-05-P1",
+      "is_poetry": false,
+      "analytical": "I [was] standing between YHWH and between you [pl.] at that time, to declare to you [pl.] the word of YHWH—for you [pl.] feared from before [the] face of the fire and did not go-up on the mountain—saying:",
+      "literary": "while I stood between Yahweh and you at that time to relay Yahweh’s word to you—since you dreaded the fire and did not ascend the mountain—and he spoke:",
+      "dynamic": "while I stood between Yahweh and you at that time to pass on Yahweh’s message to you, because you were terrified of the fire and did not climb the mountain—as he declared:",
+      "exegetical_note": "Parenthetical explanation of Moses’s mediatorial office (elaborated in vv. 23–31): participial clause אָנֹכִי עֹמֵד בֵּין־יְהוָה וּבֵינֵיכֶם (‘I was standing between Yahweh and you’) sets Moses at the covenant boundary, while closing infinitive לֵאמֹר (‘saying’) resumes Yahweh’s speech from v. 4 directly into the Decalogue of v. 6 (Swete LXX reads singular masculine participle λέγων agreeing with Yahweh, and pluralizes דְּבַר to τὰ ῥήματα ‘the words’). בָּעֵת הַהִוא preserves the Pentateuchal Qere Perpetuum 3fs pronoun הִוא. Contains 2× H3068 (יְהוָה) and locked terms דָּבָר (H1697) and יָרֵא (H3372). Extant in 4QDeutⁿ (4Q41), 4QDeutʲ (4Q37), and 4QDeutᵒ (4Q42)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "DEU-05-P2",
+      "is_poetry": false,
+      "analytical": "“I [am] YHWH your God, who brought you out from [the] land of Egypt, from [the] house of slaves.",
+      "literary": "“I am Yahweh your God, who brought you out of the land of Egypt, out of the house of slavery.",
+      "dynamic": "“I am Yahweh your God, who rescued you from the land of Egypt, where you were slaves.",
+      "exegetical_note": "100% VERBATIM IDENTICAL to Exod 20:2 and harmonized word for word across all three tiers. WLC opens the first of ten Masoretic Decalogue parashah divisions (vv. 6, 11, 12, 16, 17, 18, 19, 20, 21, plus closure at v. 22) accompanied by the double Masoretic cantillation system (taam elyon for public chanting versus taam tahton for verse reading). Overrides automated glosses on אֱלֹהֶיךָ (H430) and מִבֵּית (בַּיִת H1004a ‘house of,’ not homograph H1004b ‘between’). Honors locked עֶבֶד (H5650, ‘slaves/slavery,’ Swete LXX οἴκου δουλίας). Contains H3068 (יְהוָה). Extant in 4QDeutⁿ (4Q41), 4QDeutʲ (4Q37), and phylacteries 4QPhyl A, B, G, O."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "DEU-05-P2",
+      "is_poetry": false,
+      "analytical": "There shall not be to you other gods before my face.",
+      "literary": "You shall have no other gods before me.",
+      "dynamic": "You must have no other gods before me.",
+      "exegetical_note": "100% harmonized with Exod 20:3 (differing in MT solely by maqqef placement: לֹא־יִהְיֶה לְךָ vs. Exod 20:3 לֹא יִהְיֶה־לְךָ). Sole occurrence in ch. 5 where אֱלֹהִים (H430) refers to foreign ‘gods’ (אֱלֹהִים אֲחֵרִים, paired with singular existential verb יִהְיֶה). Overrides automated gloss ‘forasmuch as’ on עַל (H5921). Idiom עַל־פָּנָיַ (lit. ‘upon/before my face’) forbids setting any rival deity in Yahweh’s presence or preference; note Swete LXX shifts from Exod 20:3 πλὴν ἐμοῦ (‘besides me’) to literal πρὸ προσώπου μου (‘before my face’) here. Extant in 4QDeutⁿ (4Q41) and 4QDeutʲ (4Q37)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "DEU-05-P2",
+      "is_poetry": false,
+      "analytical": "You shall not make for yourself a carved-image [idol], any likeness of what [is] in the heavens above, or what [is] on the earth beneath, or what [is] in the waters underneath the earth.",
+      "literary": "You shall not make for yourself a carved image, any likeness of anything that is in heaven above, or that is on the earth beneath, or that is in the water under the earth.",
+      "dynamic": "You must not make for yourself an idol or any likeness of anything in the heavens above, on the earth beneath, or in the waters under the earth.",
+      "exegetical_note": "DEUTERONOMIC DISTINCTION VS. EXOD 20:4: MT Deut 5:8 omits conjunction וְ before כָּל־תְּמוּנָה (reading asyndetic apposition פֶסֶל כָּל־תְּמוּנָה ‘a carved image, any likeness,’ echoing the aniconic phrasing of 4:16, 23, 25—reflected faithfully in OAV and OLV), whereas Exod 20:4 links the two nouns with וְ (וְכָל־תְּמוּנָה ‘or any likeness’). Notably, Swete LXX (εἴδωλον οὐδὲ παντὸς ὁμοίωμα), the Samaritan Pentateuch (SP), and 4QDeutⁿ (4Q41) restore the conjunction, harmonizing toward Exod 20:4. Extant in 4QDeutⁿ (4Q41), 4QDeutʲ (4Q37), and 4QDeutᵒ (4Q42)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "DEU-05-P2",
+      "is_poetry": false,
+      "analytical": "You shall not bow down to them and you shall not serve them, for I, YHWH your God, [am] a jealous God, visiting [the] iniquity of fathers upon sons, and upon [the] third and upon [the] fourth [generations] of those who hate me,",
+      "literary": "You shall not bow down to them or serve them; for I, Yahweh your God, am a jealous God, visiting the iniquity of the fathers upon the children to the third and the fourth generation of those who hate me,",
+      "dynamic": "You must not bow down to them or worship them, because I, Yahweh your God, am a jealous God. I bring the consequences of the fathers’ iniquity upon their children to the third and fourth generations of those who hate me,",
+      "exegetical_note": "Closely harmonized with Exod 20:5 while preserving MT Deut 5:9’s two micro-distinctions: plene spelling אָבוֹת (vs. Exod 20:5 אָבֹת) and prefixed conjunction וְ on וְעַל־שִׁלֵּשִׁים (‘and upon the third,’ reflected in OAV). Contains H3068 (יְהוָה), H430 (אֱלֹהֶיךָ), and the sole H410 (אֵל) token in ch. 5: אֵל קַנָּא (‘a jealous God,’ H410 + H7067, echoing 4:24 and anticipating 6:15). Overrides automated gloss ‘forasmuch as’ on all three occurrences of עַל (H5921). As in Exod 20:5, OSHB parses תָעָבְדֵם as Hophal (‘be led to serve them’), though many Hebraists recognize an archaic Qal vocalization (‘serve them,’ Swete LXX λατρεύσῃς). Extant in 4QDeutⁿ (4Q41), 4QDeutʲ (4Q37), and 4QDeutᵒ (4Q42)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "DEU-05-P2",
+      "is_poetry": false,
+      "analytical": "but showing steadfast-love to thousands [of generations] to those who love me and to those who keep my commandments.",
+      "literary": "but showing steadfast love to thousands of those who love me and keep my commandments.",
+      "dynamic": "but showing unfailing love to a thousand generations of those who love me and keep my commands.",
+      "exegetical_note": "MASORETIC KETIV/QERE PAIR (HIGHEST SEMANTIC IMPACT IN DEUT 1–11): Ketiv reads consonantal מצותו (3ms ‘his commandment[s]’—likely reflecting scribal assimilation to the recurring third-person Deuteronomic formula ‘those who keep his commandments’ in 7:9 and 8:2), whereas Masoretic Qere restores first-person singular plural מִצְוֺתָי (‘my commandments’), maintaining strict agreement with Yahweh’s 1cs speech (‘those who love me,’ לְאֹהֲבַי) and matching Exod 20:6 verbatim! Per Charter §5.2, primary tiers follow Qere (100% harmonized with Exod 20:6), strongly confirmed by Swete LXX (τὰ προστάγματά μου ‘my commands’), the Samaritan Pentateuch (SP מצותי), 4QDeutⁿ (4Q41), and 4QDeutʲ (4Q37). CRITICAL OSHB OVERRIDE: חֶסֶד (H2617a, locked ‘steadfast love / unfailing love’) prints automated homograph gloss H2617b (‘shame; reproach’)!"
+    },
+    {
+      "verse": 11,
+      "pericope_id": "DEU-05-P2",
+      "is_poetry": false,
+      "analytical": "You shall not lift up [take] the name of YHWH your God for emptiness [in vain], for YHWH will not hold guiltless the one who lifts up his name for emptiness [in vain].",
+      "literary": "You shall not take the name of Yahweh your God in vain, for Yahweh will not hold him guiltless who takes his name in vain.",
+      "dynamic": "You must not misuse the name of Yahweh your God, because Yahweh will not leave unpunished anyone who misuses his name.",
+      "exegetical_note": "100% VERBATIM IDENTICAL to Exod 20:7 and harmonized word for word across all three tiers. WLC opens a new Decalogue parashah break here. Contains 2× H3068 (יְהוָה) and H430 (אֱלֹהֶיךָ); unlike Swete LXX Exod 20:7, Swete LXX Deut 5:11 matches MT by not adding ὁ θεός σου after the second Κύριος. Idiom נָשָׂא אֶת־שֵׁם ... לַשָּׁוְא (נָשָׂא H5375 ‘lift up/bear’ + שָׁוְא H7723 ‘emptiness/falsehood/vanity’—the exact noun Deut 5:20 reuses for ‘empty/false witness’!) forbids invoking Yahweh’s covenant name in perjury, magic, or worthless speech. Extant in 4QDeutⁿ (4Q41) and 4QDeutʲ (4Q37)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "DEU-05-P2",
+      "is_poetry": false,
+      "analytical": "Observe [Keep] [InfAbs] the day of the Sabbath, to set it apart as holy, just as YHWH your God commanded you.",
+      "literary": "Observe the Sabbath day, to keep it holy, as Yahweh your God commanded you.",
+      "dynamic": "Observe the Sabbath day by keeping it holy, as Yahweh your God has commanded you.",
+      "exegetical_note": "TWO MAJOR DEUTERONOMIC DISTINCTIONS VS. EXOD 20:8: (1) Qal infinitive absolute שָׁמוֹר (locked שָׁמַר H8104, ‘Observe / Keep!’, Swete LXX Φύλαξαι) replaces Exod 20:8 זָכוֹר (‘Remember!’—while Deuteronomy relocates ‘remember’ to the Exodus-liberation motive in v. 15!); (2) adds the cross-referential clause כַּאֲשֶׁר צִוְּךָ יְהוָה אֱלֹהֶיךָ (‘as Yahweh your God commanded you,’ recurring in v. 16), consciously pointing back to the original Horeb promulgation. Honors locked שַׁבָּת (H7676) and Piel קָדַשׁ (H6942). Contains H3068 (יְהוָה) and H430. WLC opens a new Decalogue parashah break. Extant in 4QDeutⁿ (4Q41) and phylacteries 4QPhyl A, B, G, O (4QDeutʲ [4Q37] is lacunose at 5:12)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "DEU-05-P2",
+      "is_poetry": false,
+      "analytical": "Six days you shall labor and do all your work,",
+      "literary": "Six days you shall labor and do all your work,",
+      "dynamic": "You have six days to labor and do all your work,",
+      "exegetical_note": "100% VERBATIM IDENTICAL to Exod 20:9 and harmonized word for word across all three tiers. Six-token verse pairing locked verbs עָבַד (H5647, ‘labor/work’) and עָשָׂה (H6213, ‘do’) with מְלָאכָה (H4399, ‘work/occupation,’ the term used for God’s own six-day creative work in Gen 2:2–3). Extant in 4QDeutⁿ (4Q41) and 4QDeutʲ (4Q37)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "DEU-05-P2",
+      "is_poetry": false,
+      "analytical": "but the seventh day [is] a Sabbath to YHWH your God; you shall not do any work—you, or your son, or your daughter, or your male-servant, or your female-servant, or your ox, or your donkey, or any of your livestock, or your sojourner who [is] within your gates—so that your male-servant and your female-servant may rest just like you.",
+      "literary": "but the seventh day is a Sabbath to Yahweh your God. On it you shall not do any work—you, or your son, or your daughter, or your male servant, or your female servant, or your ox, or your donkey, or any of your livestock, or the sojourner who is within your gates—so that your male servant and your female servant may rest just as you do.",
+      "dynamic": "but the seventh day is a Sabbath to Yahweh your God. On that day you must not do any work—neither you, nor your son or daughter, nor your male or female servant, nor your ox, your donkey, or any of your livestock, nor any resident alien living within your gates—so that your male and female servants may rest just as you do.",
+      "exegetical_note": "TWO MAJOR DEUTERONOMIC EXPANSIONS VS. EXOD 20:10: (1) expands bare ‘your livestock’ to specify וְשׁוֹרְךָ וַחֲמֹרְךָ וְכָל־בְּהֶמְתֶּךָ (‘your ox, or your donkey, or any of your livestock’); (2) appends the landmark humanitarian purpose clause לְמַעַן יָנוּחַ עַבְדְּךָ וַאֲמָתְךָ כָּמוֹךָ (‘so that your male servant and your female servant may rest just like you,’ נוּחַ H5117), elevating the rest of household servants to complete parity with the master. Contains H3068 (יְהוָה), H430, locked שַׁבָּת (H7676), עֶבֶד (H5650), and גֵּר (H1616). MAJOR SWETE LXX HARMONISTIC PLUS: Codex B inserts the creation rationale of Exod 20:11 (ἐν γὰρ ἓξ ἡμέραις ἐποίησεν Κύριος τόν τε οὐρανὸν καὶ τὴν γῆν καὶ τὴν θάλασσαν καὶ πάντα τὰ ἐν αὐτοῖς ‘for in six days the Lord made heaven and earth and sea and all that is in them’) directly inside 5:14 before ἵνα ἀναπαύσηται while ALSO keeping the Exodus rationale in 5:15! Extant in 4QDeutⁿ (4Q41) and 4QDeutʲ (4Q37)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "DEU-05-P2",
+      "is_poetry": false,
+      "analytical": "And you shall remember that a slave you were in [the] land of Egypt, and YHWH your God brought you out from there with a strong hand and with an outstretched arm; therefore YHWH your God commanded you to keep [do] the day of the Sabbath.",
+      "literary": "You shall remember that you were a slave in the land of Egypt, and Yahweh your God brought you out from there with a mighty hand and an outstretched arm; therefore Yahweh your God commanded you to observe the Sabbath day.",
+      "dynamic": "Remember that you were once a slave in the land of Egypt, and Yahweh your God brought you out of there with a mighty hand and an outstretched arm. That is why Yahweh your God has commanded you to observe the Sabbath day.",
+      "exegetical_note": "TOTAL THEOLOGICAL REPLACEMENT VS. EXOD 20:11: Whereas Exod 20:11 grounds Sabbath observance in God’s six-day creation and seventh-day rest (Gen 2:2–3), Deut 5:15 shifts verb זָכַר (‘remember,’ moved from Exod 20:8!) into an explicit Exodus-liberation rationale—remembering Egyptian bondage (עֶבֶד H5650) and Yahweh’s deliverance בְּיָד חֲזָקָה וּבִזְרֹעַ נְטוּיָה (‘with a mighty hand and an outstretched arm,’ echoing 4:34) compels Israel to grant weekly freedom from toil to every servant and alien! CELEBRATED QUMRAN VARIANT (4QDeutⁿ [4Q41], extant 5:1–29, 31–33): 4Q41 harmonistically appends the entire six-day Creation clause of Exod 20:11 right after Deut 5:15 (parallel to Swete LXX’s insertion inside 5:14), uniting Yahweh’s roles as Creator and Redeemer. Contains 2× H3068 (יְהוָה) and 2× H430; overrides automated gloss ‘forasmuch as’ on both tokens of עַל־כֵּן (‘therefore’). Swete LXX expands לַעֲשׂוֹת (‘to do/observe’) to φυλάσσεσθαι ... καὶ ἁγιάζειν αὐτήν (‘to guard and keep it holy’). Also extant in 4QDeutʲ (4Q37)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "DEU-05-P2",
+      "is_poetry": false,
+      "analytical": "Honor your father and your mother, just as YHWH your God commanded you, so that your days may be prolonged and so that it may go-well for you upon the ground that YHWH your God [is] giving to you.",
+      "literary": "Honor your father and your mother, as Yahweh your God commanded you, that your days may be long, and that it may go well with you upon the land that Yahweh your God is giving you.",
+      "dynamic": "Honor your father and your mother, as Yahweh your God has commanded you, so that you may live a long life and things may go well for you in the land that Yahweh your God is giving you.",
+      "exegetical_note": "TWO DEUTERONOMIC ADDITIONS VS. EXOD 20:12: inserts כַּאֲשֶׁר צִוְּךָ יְהוָה אֱלֹהֶיךָ (‘as Yahweh your God commanded you,’ matching v. 12) and וּלְמַעַן יִיטַב לָךְ (‘and that it may go well with you,’ echoing 4:40)—the exact clause quoted via Swete LXX (ἵνα εὖ σοι γένηται, which reverses the order of the two purpose clauses) in Eph 6:2–3! DOUBLE MORPHOLOGICAL OVERRIDE (PAUSAL 2MS SUFFIXES MIS-TAGGED Sp2fs): Both token #15 לָךְ (‘with you’) and token #22 לָךְ (‘to you’) are standard Tiberian masculine singular pausal forms (2ms) matching אָבִיךָ, אִמֶּךָ, יָמֶיךָ, and אֱלֹהֶיךָ, NOT feminine singular! Also overrides automated glosses on עַל (H5921) and both occurrences of H430. Contains 2× H3068 (יְהוָה), Piel inf. abs./impv. כַּבֵּד (H3513), archaic paragogic nun יַאֲרִיכֻן, and locked אֲדָמָה (H127). WLC opens a new Decalogue parashah break. Extant in 4QDeutⁿ (4Q41) and phylacteries 4QPhyl B, G, O (4QDeutʲ [4Q37] is lacunose across 5:16–20)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "DEU-05-P2",
+      "is_poetry": false,
+      "analytical": "You shall not murder.",
+      "literary": "You shall not murder.",
+      "dynamic": "You must not murder.",
+      "exegetical_note": "100% VERBATIM IDENTICAL two-token prohibition to Exod 20:13 (לֹא תִּרְצָח). Hard-locked verb רָצַח (H7523) strictly denotes unlawful culpable homicide (‘murder,’ NEVER general ‘kill’; contrast its qualified use for an unintentional manslayer in 4:42). WLC opens a new Decalogue parashah break. THREE-WAY ANCIENT PERMUTATION TABLE FOR COMMANDMENTS 6–8 (DEUT 5:17–19 / EXOD 20:13–15): (1) MT (both Exod 20 and Deut 5), SP, 4QDeutⁿ (4Q41, extant across 5:17–19!), Matt 19:18, and Mark 10:19 read Murder → Adultery → Theft; (2) Swete LXX Deut 5:17–19 (Codex B), the non-Qumran Egyptian Nash Papyrus (c. 150–100 BCE), Philo, Luke 18:20, Rom 13:9, and Jas 2:11 read Adultery (v. 17 Οὐ μοιχεύσεις) → Murder (v. 18 Οὐ φονεύσεις) → Theft (v. 19 Οὐ κλέψεις); (3) Swete LXX Exod 20:13–15 (Codex B) reads Adultery → Theft → Murder."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "DEU-05-P2",
+      "is_poetry": false,
+      "analytical": "And you shall not commit adultery.",
+      "literary": "And you shall not commit adultery.",
+      "dynamic": "You must not commit adultery.",
+      "exegetical_note": "DEUTERONOMIC CONJUNCTION DISTINCTION: Whereas Exod 20:14–17 states Commandments 7–10 asyndetically without וְ, MT Deut 5:18–21 links them with prefixed conjunction וְ (וְלֹא תִּנְאָף ‘And you shall not commit adultery,’ reflected in OAV and OLV), weaving the social commandments into a unified chain of covenant obligations. WLC opens a new Decalogue parashah break. Under the permutation of Swete LXX (Codex B) across vv. 17–19 (see v. 17 note), LXX 5:18 reads Οὐ φονεύσεις (‘You shall not murder’). Extant in 4QDeutⁿ (4Q41), which supports MT’s Murder → Adultery → Theft order."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "DEU-05-P2",
+      "is_poetry": false,
+      "analytical": "And you shall not steal.",
+      "literary": "And you shall not steal.",
+      "dynamic": "You must not steal.",
+      "exegetical_note": "Two-token prohibition prefixing וְ (וְלֹא תִּגְנֹב, vs. asyndetic Exod 20:15 לֹא תִּגְנֹב) using objectless Qal גָּנַב (H1589, ‘steal’), encompassing both property theft and kidnapping/abduction (Deut 24:7; Exod 21:16). WLC opens a new Decalogue parashah break. Swete LXX 5:19 aligns in position here with Οὐ κλέψεις (‘You shall not steal’), following its swap of adultery and murder in vv. 17–18. Extant in 4QDeutⁿ (4Q41)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "DEU-05-P2",
+      "is_poetry": false,
+      "analytical": "And you shall not answer [testify] against your neighbor [as] an empty [false] witness.",
+      "literary": "And you shall not bear false witness against your neighbor.",
+      "dynamic": "You must not testify falsely against your neighbor.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Verb תַעֲנֶה (עָנָה I H6030a, forensic ‘answer/testify’ against someone) prints automated homograph gloss H6030d (‘dwell’)! TWO DEUTERONOMIC DISTINCTIONS VS. EXOD 20:16: (1) prefixes conjunction וְ; (2) replaces Exod 20:16 עֵד שָׁקֶר (‘false/deceitful witness,’ שֶׁקֶר H8267) with עֵד שָׁוְא (‘empty/worthless/insincere witness,’ שָׁוְא H7723—deliberately echoing the Third Commandment’s לַשָּׁוְא in v. 11 and widening the ban from outright perjury to every baseless or malicious accusation!). Swete LXX renders both Exodus and Deuteronomy identically with μαρτυρίαν ψευδῆ (‘false testimony’). WLC opens a new Decalogue parashah break. Extant in 4QDeutⁿ (4Q41)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "DEU-05-P2",
+      "is_poetry": false,
+      "analytical": "And you shall not covet [the] wife of your neighbor, and you shall not crave [desire] [the] house of your neighbor, his field, or his male-servant, or his female-servant, his ox, or his donkey, or anything that [belongs] to your neighbor.”",
+      "literary": "And you shall not covet your neighbor’s wife. And you shall not desire your neighbor’s house, his field, or his male servant, or his female servant, his ox, or his donkey, or anything that is your neighbor’s.”",
+      "dynamic": "You must not covet your neighbor’s wife. You must not crave your neighbor’s house, his field, his male or female servant, his ox or donkey, or anything else that belongs to your neighbor.”",
+      "exegetical_note": "FOUR MAJOR DEUTERONOMIC DISTINCTIONS VS. EXOD 20:17: (1) prefixes conjunction וְ; (2) fronts אֵשֶׁת רֵעֶךָ (‘your neighbor’s wife’) FIRST before בֵּית רֵעֶךָ (‘your neighbor’s house’—elevating a spouse distinctly above household property); (3) replaces the second חָמַד (‘covet,’ H2530) with Hithpael תִתְאַוֶּה (אָוָה H183, ‘crave/desire,’ clarifying inward longing); and (4) inserts שָׂדֵהוּ (‘his field,’ H7704), reflecting Israel’s imminent transition to settled agrarian life in Canaan! Overrides automated homograph gloss ‘between’ on בֵּית (בַּיִת H1004a, ‘house of’). Swete LXX flattens both verbs to ἐπιθυμήσεις and adds παντὸς κτήνους αὐτοῦ (‘any of his livestock’). SAMARITAN PENTATEUCH (SP) SECTARIAN ADDITION: Just as after Exod 20:17, SP appends a lengthy sectarian Tenth Commandment after Deut 5:21 commanding an altar on Mount Gerizim (composed from Deut 11:29–30 and 27:2–7)—absent from MT, Swete LXX, 4QDeutⁿ (4Q41), and 4QDeutʲ (4Q37, which resumes extant text here across 5:21–33). WLC opens the final Decalogue parashah break at v. 21."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "DEU-05-P3",
+      "is_poetry": false,
+      "analytical": "These words YHWH spoke to all your [pl.] assembly at the mountain from [the] midst of the fire, the cloud, and the thick-darkness, [with] a great voice, and he did not add [more]; and he wrote them upon two tablets of stones and gave them to me.",
+      "literary": "Yahweh spoke these words with a great voice to your entire assembly at the mountain, from within the fire, the cloud, and the thick darkness, and added nothing more. He inscribed them on two stone tablets and gave them to me.",
+      "dynamic": "Yahweh spoke these words with a mighty voice to your entire assembly at the mountain from inside the fire, the cloud, and the thick gloom, and he added nothing more. Then he inscribed them on two stone tablets and handed them to me.",
+      "exegetical_note": "WLC opens a paragraph break closing the Decalogue and transitioning to the people’s terrified request for mediation (vv. 22–33, expanding Exod 20:18–21). Honors locked terms קָהָל (H6951, ‘assembly’), עָנָן (H6051, ‘cloud’), and עֲרָפֶל (H6205, ‘thick darkness’; Swete LXX replaces ‘the cloud and the thick darkness’ with σκότος, γνόφος, θύελλα ‘darkness, gloom, whirlwind,’ matching 4:11). The solemn clause וְלֹא יָסָף (יָסַף H3254, ‘and he added no more,’ Swete LXX καὶ οὐ προσέθηκεν) sets the Ten Words apart as the sole words spoken directly by Yahweh to the entire congregation (interestingly, Targum Onqelos interprets יָסָף from סוּף, ‘and it did not cease’). Overrides ‘forasmuch as’ on עַל (H5921). Contains H3068 (יְהוָה). Extant in 4QDeutⁿ (4Q41), 4QDeutʲ (4Q37), and phylacteries 4QPhyl B, H."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "DEU-05-P3",
+      "is_poetry": false,
+      "analytical": "And it came to pass, as you [pl.] heard the voice from [the] midst of the darkness, while the mountain [was] burning with fire, that you [pl.] drew-near to me—all [the] heads of your [pl.] tribes and your [pl.] elders—",
+      "literary": "When you heard the voice coming from within the darkness, while the mountain burned with fire, all the heads of your tribes and your elders approached me.",
+      "dynamic": "As soon as you heard the voice coming out of the darkness while the mountain blazed with fire, all your tribal leaders and elders approached me",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Qal participle בֹּעֵר (בָּעַר I H1197a, ‘burning’ with fire, echoing 4:11) prints automated homograph gloss H1197b (‘be brutish; be stupid’)! Also overrides automated etymology gloss ‘Rôsh’ on רָאשֵׁי (רֹאשׁ H7218, ‘heads/leaders’). Verb וַתִּקְרְבוּן carries archaic paragogic nun (-ûn), and locked שֵׁבֶט (H7626) denotes ‘tribes.’ Notice Swete LXX substitutes ἐκ μέσου τοῦ πυρός (‘out of the midst of the fire’) for MT מִתּוֹךְ הַחֹשֶׁךְ (‘from the midst of the darkness,’ locked H2822). Extant in 4QDeutⁿ (4Q41) and 4QDeutʲ (4Q37)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "DEU-05-P3",
+      "is_poetry": false,
+      "analytical": "and you [pl.] said, “Look, YHWH our God has shown us his glory and his greatness, and his voice we have heard from [the] midst of the fire; this day we have seen that God speaks with humankind [a man] and he lives!",
+      "literary": "You said, “Look, Yahweh our God has revealed his glory and greatness to us, and we have heard his voice from within the fire. Today we have seen that God can speak with humankind and a person still live.",
+      "dynamic": "and said, “Look! Yahweh our God has shown us his glory and greatness, and we have heard his voice speaking out of the fire. Today we have seen that God can speak directly to human beings and they can still stay alive!",
+      "exegetical_note": "Opens the tribal leaders’ awestruck petition (vv. 24–27—notably imported harmonistically into Exod 20:19 by both 4QpaleoExodᵐ [4Q22] and SP!). Pairs locked כָּבוֹד (H3519, ‘glory’) with גָּדְלוֹ (‘his greatness,’ H1433; omitted by Swete LXX). Closing astonishment כִּי־יְדַבֵּר אֱלֹהִים אֶת־הָאָדָם וָחָי (‘that God speaks with humankind [locked אָדָם H120] and he lives’) reflects the ancient conviction that unmediated encounter with the Holy One ordinarily means death (cf. Exod 33:20; Judg 13:22). Contains H3068 (יְהוָה) and 2× H430 (אֱלֹהִים). Extant in 4QDeutⁿ (4Q41) and 4QDeutʲ (4Q37)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "DEU-05-P3",
+      "is_poetry": false,
+      "analytical": "Now therefore, why should we die? For this great fire will consume us; if we [are] adding [continuing] to hear the voice of YHWH our God anymore, then we shall die!",
+      "literary": "Why should we die now? This mighty fire will devour us! If we keep hearing the voice of Yahweh our God any longer, we will die.",
+      "dynamic": "But now, why should we risk dying? This huge fire will consume us! If we keep listening to the voice of Yahweh our God any longer, we will die.",
+      "exegetical_note": "Rhetorical question לָמָּה נָמוּת (‘why should we die?’; Swete LXX hortatory subjunctive μὴ ἀποθάνωμεν ‘let us not die!’) voices acute dread of divine holiness: תֹאכְלֵנוּ הָאֵשׁ הַגְּדֹלָה הַזֹּאת (‘this great fire will devour/consume us,’ אָכַל H398, directly echoing 4:24 אֵשׁ אֹכְלָה ‘consuming fire’!). Conditional participial construction אִם־יֹסְפִים אֲנַחְנוּ לִשְׁמֹעַ (‘if we continue to hear’) culminates in apodosis weqatal וָמָתְנוּ (‘then we will surely die’). Contains H3068 (יְהוָה) and H430. Extant in 4QDeutⁿ (4Q41) and 4QDeutʲ (4Q37)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "DEU-05-P3",
+      "is_poetry": false,
+      "analytical": "For who of all flesh [is there] who has heard [the] voice of [the] living God speaking from [the] midst of the fire, like us, and lived?",
+      "literary": "Who among all mortal flesh has ever heard the voice of the living God speaking from within fire, as we have, and stayed alive?",
+      "dynamic": "After all, what mortal creature has ever heard the voice of the living God speaking from inside the fire, as we have, and survived?",
+      "exegetical_note": "Juxtaposes mortal human frailty—כָל־בָּשָׂר (‘all flesh,’ locked בָּשָׂר H1320)—against the VERY FIRST CANONICAL OCCURRENCE of the magnificent divine title אֱלֹהִים חַיִּים (‘the living God,’ H430 + plural adjective חַיִּים H2416 agreeing with plural-form אֱלֹהִים, overriding automated homograph gloss ‘kinsfolk’; cf. Josh 3:10; 1 Sam 17:26; Jer 10:10; Swete LXX θεοῦ ζῶντος). Contrasts the living Creator who speaks out of fire with the deaf, mute idols of wood and stone in 4:28. Extant in 4QDeutⁿ (4Q41) and 4QDeutʲ (4Q37)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "DEU-05-P3",
+      "is_poetry": false,
+      "analytical": "Draw-near yourself and hear all that YHWH our God says, and you yourself shall speak to us all that YHWH our God speaks to you, and we will hear and we will do [it].”",
+      "literary": "Approach him yourself and listen to everything Yahweh our God says; then relay to us all that Yahweh our God tells you, and we will hear and obey.”",
+      "dynamic": "Go near yourself and listen to everything Yahweh our God says. Then tell us everything Yahweh our God tells you, and we will listen and obey.”",
+      "exegetical_note": "CRITICAL MORPHOLOGICAL OVERRIDE (DEFECTIVE 2MS PRONOUN MIS-TAGGED Pp2fs): Token #10 וְאַתְּ (automatedly tagged HC/Pp2fs in OSHB) is NOT feminine singular; it is a rare defective orthographic spelling of the masculine singular 2ms pronoun אַתָּה addressing Moses (matching masculine אַתָּה at token #2 and masculine 2ms verb תְּדַבֵּר at token #11—identical to Num 11:15 and Ezek 28:14; note SP writes full ואתה!). Closes Israel’s petition with the classic covenant assent formula וְשָׁמַעְנוּ וְעָשִׂינוּ (‘and we will hear and do [it],’ locked H8085 + H6213, echoing Exod 24:7). Contains 2× H3068 (יְהוָה) and 2× H430. Extant in 4QDeutⁿ (4Q41) and 4QDeutʲ (4Q37)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "DEU-05-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH heard the sound [voice] of your [pl.] words when you [pl.] spoke to me, and YHWH said to me, “I have heard the sound [voice] of [the] words of this people which they have spoken to you; they have done-well [spoken rightly] in all that they have spoken.",
+      "literary": "Yahweh heard your words as you spoke to me, and Yahweh told me, “I have heard what these people have said to you; they have spoken rightly in everything.",
+      "dynamic": "Yahweh heard what you said when you spoke to me, and Yahweh told me, “I have heard what these people said to you. Everything they have said is good and right.",
+      "exegetical_note": "Yahweh endorses Israel’s reverent plea for prophetic mediation (anticipated in Exod 20:19–21, where SP appends vv. 28–29 harmonistically; and laying the historical foundation for the promise of a prophet like Moses in Deut 18:15–18!). Overrides automated homograph gloss ‘kinsman’ on הָעָם (H5971, ‘this people’). Hiphil qatal הֵיטִיבוּ (יָטַב H3190, lit. ‘they have made good / done well in all that they spoke’; Swete LXX ὀρθῶς ‘rightly’) warmly commends their holy awe. Contains 2× H3068 (יְהוָה). Extant in 4QDeutⁿ (4Q41), 4QDeutʲ (4Q37), and 4QDeutᵏ¹ (4Q38, extant across 5:28–31)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "DEU-05-P3",
+      "is_poetry": false,
+      "analytical": "Who would give [oh that] this heart of theirs would be to them, to fear me and to keep all my commandments all the days, so that it might go-well for them and for their sons forever!",
+      "literary": "If only this heart stayed in them always—to fear me and keep all my commandments—so that things would go well for them and their children forever!",
+      "dynamic": "Oh, if only their hearts would always remain like this—revering me and keeping all my commands—so that things would go well for them and their descendants forever!",
+      "exegetical_note": "One of the most tender expressions of divine pathos in the Torah: optative idiom מִי־יִתֵּן (lit. ‘Who would give?!’, Swete LXX τίς δώσει) voices Yahweh’s heartfelt longing that the awe of Horeb might endure permanently in לְבָבָם זֶה (‘this heart of theirs,’ לֵבָב H3824)—anticipating the tragic instability of Israel’s heart (cf. 9:6–24) and pointing forward to Yahweh’s ultimate promise to circumcise their heart in 30:6! Honors locked יָרֵא (H3372), שָׁמַר (H8104), and מִצְוָה (H4687), linked to flourishing (יִיטַב לָהֶם ‘go well with them,’ echoing 4:40; 5:16) לְעֹלָם (‘forever,’ H5769). Extant in 4QDeutⁿ (4Q41, ending its pre-lacuna column here), 4QDeutʲ (4Q37), and 4QDeutᵏ¹ (4Q38)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "DEU-05-P3",
+      "is_poetry": false,
+      "analytical": "Go, say to them, ‘Return for yourselves to your [pl.] tents.’",
+      "literary": "Go and say to them, ‘Return to your tents.’",
+      "dynamic": "Go and tell them, ‘Return to your tents.’",
+      "exegetical_note": "Crisp six-token directive containing an embedded single-quoted command inside Yahweh’s speech to Moses (vv. 28–31). Two rapid Qal imperatives (לֵךְ אֱמֹר ‘Go, say’) dismiss the trembling congregation with ethical dative שׁוּבוּ לָכֶם לְאָהֳלֵיכֶם (‘Return for yourselves to your tents’; Swete LXX urbanizes ‘tents’ to τοὺς οἴκους ὑμῶν ‘your houses’). Extant in 4QDeutʲ (4Q37), 4QDeutᵏ¹ (4Q38), and phylacteries 4QPhyl A, B, H, J (4QDeutⁿ [4Q41] is lacunose strictly at 5:30)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "DEU-05-P3",
+      "is_poetry": false,
+      "analytical": "But you, stand here with me, and I will speak to you all the commandment and the statutes and the judgments [ordinances] which you shall teach them, and they shall do [them] in the land which I [am] giving to them to take-possession-of it.”",
+      "literary": "You, however, remain here with me, and I will speak to you the entire commandment, along with the statutes and ordinances you must teach them to practice in the land I am giving them to possess.”",
+      "dynamic": "But you stay here with me, and I will give you the entire body of commands, statutes, and ordinances that you must teach them to obey in the land I am giving them to possess.”",
+      "exegetical_note": "Contrasts the dismissed people (v. 30) with Moses’s intimate standing beside Yahweh (וְאַתָּה פֹּה עֲמֹד עִמָּדִי ‘But you, stand here with me’) to receive the full covenant corpus—collective singular כָּל־הַמִּצְוָה (‘the whole commandment,’ H4687; Swete LXX pluralizes to τὰς ἐντολάς) paired with וְהַחֻקִּים וְהַמִּשְׁפָּטִים (‘the statutes and the ordinances,’ repeated verbatim as the opening heading of 6:1!). Uses 1cs cohortative וַאֲדַבְּרָה (‘and I will speak’) and Piel תְּלַמְּדֵם (לָמַד H3925, ‘you shall teach them’). Closes Yahweh’s speech (vv. 28–31). Extant in 4QDeutⁿ (4Q41, resuming across 5:31–33), 4QDeutʲ (4Q37), and 4QDeutᵏ¹ (4Q38)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "DEU-05-P3",
+      "is_poetry": false,
+      "analytical": "So you [pl.] shall keep [be careful] to do just as YHWH your [pl.] God commanded you [pl.]; you [pl.] shall not turn-aside [to the] right or [to the] left.",
+      "literary": "Be careful, then, to act just as Yahweh your God commanded you; do not veer to the right or to the left.",
+      "dynamic": "So be careful to do everything Yahweh your God has commanded you; do not veer off to the right or to the left.",
+      "exegetical_note": "Moses resumes direct exhortation to the assembly on the Plains of Moab, closing chapter 5 with a signature Deuteronomic fidelity idiom: לֹא תָסֻרוּ יָמִין וּשְׂמֹאל (‘you shall not turn aside [to the] right or [to the] left,’ סוּר H5493 + יָמִין H3225 + שְׂמֹאל H8040; recurring at 17:11, 20; 28:14; Josh 1:7; 23:6). Contains H3068 (יְהוָה) and H430 (אֱלֹהֵיכֶם; Swete LXX shifts the opening clause to 2ms ‘commanded you [sg.]’). Extant in 4QDeutⁿ (4Q41) and 4QDeutʲ (4Q37)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "DEU-05-P3",
+      "is_poetry": false,
+      "analytical": "In all the way which YHWH your [pl.] God commanded you [pl.], you [pl.] shall walk, so that you [pl.] may live and it may be good for you [pl.], and you [pl.] may prolong days in the land which you [pl.] shall take-possession-of.",
+      "literary": "Follow every path Yahweh your God commanded you to walk, so you may live, prosper, and remain long in the land you are about to possess.",
+      "dynamic": "Follow the entire path that Yahweh your God has commanded you to walk, so that you may live, prosper, and enjoy long life in the land you are about to possess.",
+      "exegetical_note": "Closes the Horeb Decalogue chapter with the covenant ‘way’ metaphor (בְּכָל־הַדֶּרֶךְ ... תֵּלֵכוּ ‘in all the way ... you shall walk,’ דֶּרֶךְ H1870) and a threefold covenant promise—life (תִּחְיוּן), well-being (וְטוֹב לָכֶם, stative verb טוֹב H2895), and longevity in the Promised Land (וְהַאֲרַכְתֶּם יָמִים ... אֲשֶׁר תִּירָשׁוּן, locked יָרַשׁ H3423)—framing the verse with double archaic paragogic nun (תִּחְיוּן, תִּירָשׁוּן). Contains the 24th and final H3068 (יְהוָה) token in ch. 5 and H430. Notice Swete LXX renders תִּחְיוּן (‘that you may live’) as ὅπως καταπαύσῃ σε (‘so that he may give you rest’). Extant in 4QDeutⁿ (4Q41), 4QDeutʲ (4Q37), and phylacteries 4QPhyl A, B, H, M."
+    }
+  ]
+}

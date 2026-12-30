@@ -1,0 +1,188 @@
+{
+  "book_code": "2CH",
+  "book_name": "2 Chronicles",
+  "chapter": 2,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2CH-02-P1",
+      "title": "Solomon Conscripts Laborers for the Temple",
+      "start_verse": 1,
+      "end_verse": 1
+    },
+    {
+      "id": "2CH-02-P2",
+      "title": "Solomon’s Diplomatic Letter to Huram of Tyre",
+      "start_verse": 2,
+      "end_verse": 9
+    },
+    {
+      "id": "2CH-02-P3",
+      "title": "Huram’s Reply and Gift of the Master Craftsman",
+      "start_verse": 10,
+      "end_verse": 15
+    },
+    {
+      "id": "2CH-02-P4",
+      "title": "Census and Assignment of Resident Aliens",
+      "start_verse": 16,
+      "end_verse": 17
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2CH-02-P1",
+      "is_poetry": false,
+      "analytical": "And Solomon counted seventy thousand men [as] burden-bearers, and eighty thousand men [as] stonecutters in the hill-country, and overseers over them three thousand and six hundred.",
+      "literary": "Solomon numbered seventy thousand men as carriers and eighty thousand as stonecutters in the hill country, with three thousand six hundred overseers above them.",
+      "dynamic": "Solomon conscripted seventy thousand men as carriers, eighty thousand as stonecutters in the hill country, and three thousand six hundred foremen to supervise them.",
+      "exegetical_note": "Masoretic paragraph start (1st of 4 in ch. 2: vv. 1, 2, 10, 16). Chapter 2 overview: 17 prose verses (327 Hebrew words), 5 occurrences of the Tetragrammaton (יְהוָה, H3068, at vv. 3 [2×], 10, 11 [2×]: rendered YHWH in OAV and Yahweh in OLV/ODV), 5 occurrences of Elohim (אֱלֹהִים, H430), 0 occurrences of H3069, H3050, or H136, and 0 Masoretic Ketiv/Qere pairs. Verse-numbering shift throughout chapter 2: because MT 1:18 stands as 2:1 in Swete LXX (2 Paralipomena) and English versions, every verse of MT 2:1–17 corresponds to Swete LXX and EV 2:2–18. Here MT 2:1 corresponds to Swete LXX 2:2 (καὶ συνήγαγεν Σαλωμὼν ἑβδομήκοντα χιλιάδας ἀνδρῶν ‘and Solomon gathered seventy thousand men,’ omitting סַבָּל ‘burden-bearer’ H5449). The labor force totals 153,600 (70,000 + 80,000 + 3,600), forming a structural inclusio with vv. 16–17; Piel participle מְנַצְּחִים (נָצַח H5329, ‘overseers / foremen’) numbers 3,600 here (compare 1 Kgs 5:30 [EV 5:16], which counts 3,300 overseers alongside 550 chief officers in 1 Kgs 9:23 vs. 250 in 2 Chr 8:10—both totaling 3,850 supervisors)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2CH-02-P2",
+      "is_poetry": false,
+      "analytical": "And Solomon sent to Huram king of Tyre, saying, “As you dealt with David my father and sent to him cedars to build for himself a house to dwell in—",
+      "literary": "Solomon sent a message to Huram, king of Tyre: “As you acted toward my father David, sending him cedar timber to build a palace to live in, do the same for me.",
+      "dynamic": "Then Solomon sent this message to King Huram of Tyre: “Deal with me as you dealt with my father David when you sent him cedar timber to build his royal palace.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 4 in ch. 2). Verse-numbering shift: corresponds to Swete LXX 2:3 (EV 2:3; Καὶ ἀπέστειλεν Σαλωμὼν πρὸς Χειρὰμ βασιλέα Τύρου). Chronicles consistently spells the Phoenician king’s name חוּרָם (Huram, H2361), whereas 1 Kings 5 spells it חִירָם (Hiram; Swete Χειράμ). Hebrew opens with an elliptical comparative clause (כַּאֲשֶׁר עָשִׂיתָ ... ‘As you dealt with David my father ...’), leaving the implied apodosis (‘so deal with me,’ supplied gracefully in OLV/ODV while preserving the unfinished protasis in OAV) before introducing Solomon’s temple project in v. 3 (cf. 1 Chr 14:1)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2CH-02-P2",
+      "is_poetry": false,
+      "analytical": "behold, I [am] building a house for [the] name of YHWH my God, to consecrate [it] to him, to burn before him incense of fragrant-spices, and [the] continual row [of bread], and burnt-offerings for the morning and for the evening, for the Sabbaths and for the new-moons and for [the] appointed-festivals of YHWH our God; forever [is] this upon Israel.",
+      "literary": "I am now about to build a house for the name of Yahweh my God, dedicating it to him for the burning of fragrant incense before him, for the continual arrangement of the bread of the Presence, and for morning and evening burnt offerings, on Sabbaths, new moons, and the appointed festivals of Yahweh our God—a lasting statute for Israel.",
+      "dynamic": "I am now preparing to build a temple for the name of Yahweh my God and dedicate it to him—a place for burning fragrant incense before him, for setting out the continual bread of the Presence, and for offering burnt offerings every morning and evening, as well as on the Sabbaths, the new moon festivals, and the appointed feasts of Yahweh our God. This is a permanent obligation for Israel.",
+      "exegetical_note": "Divine Name: 2× H3068 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Verse-numbering shift: corresponds to Swete LXX 2:4 (EV 2:4), where Codex Vaticanus adds ὁ υἱὸς αὐτοῦ (‘I, his son’) after ἐγώ, omits סַמִּים (‘fragrant spices,’ H5561), and adds διὰ παντός (‘continually’) to the burnt offerings. Expanding markedly on 1 Kgs 5:17–19 [EV 5:3–5], the Chronicler presents Solomon explaining Israel’s daily and seasonal Torah liturgy to a foreign king: קְטֹרֶת־סַמִּים (‘fragrant incense,’ Exod 30:7–8, 34), מַעֲרֶכֶת תָּמִיד (‘continual row [of bread of the Presence],’ H4635 + H8548, Lev 24:5–9; Swete πρόθεσιν διὰ παντός), daily morning/evening burnt offerings (Exod 29:38–42), and the three calendrical tiers of Sabbaths, new moons (חֳדָשִׁים H2320), and appointed festivals (מוֹעֲדֵי H4150; Num 28–29)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2CH-02-P2",
+      "is_poetry": false,
+      "analytical": "And the house which I [am] building [is] great, for greater [is] our God than all the gods.",
+      "literary": "The house I am building will be great, because our God is greater than all the gods.",
+      "dynamic": "The temple I am going to build will be magnificent, because our God is greater than all other gods.",
+      "exegetical_note": "Verse-numbering shift: corresponds to Swete LXX 2:5 (EV 2:5; καὶ ὁ οἶκος ὃν ἐγὼ οἰκοδομῶ μέγας, ὅτι μέγας ὁ θεὸς ἡμῶν παρὰ πάντας τοὺς θεούς). Notice both singular and plural uses of אֱלֹהִים (H430) within a single clause: אֱלֹהֵינוּ (‘our God’) contrasted via comparative preposition מִן with מִכָּל־הָאֱלֹהִים (‘than all the gods’), echoing classic Israelite hymnic confession (Exod 18:11; Ps 95:3; 135:5)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2CH-02-P2",
+      "is_poetry": false,
+      "analytical": "Yet who can retain strength to build for him a house, seeing-that the heavens and [the] heavens of the heavens cannot contain him? And who [am] I that I should build for him a house, except to burn-incense before him?",
+      "literary": "Yet who has the strength to build him a house, when the heavens—even the highest heavens—cannot contain him? And who am I that I should build him a house, except to burn incense before him?",
+      "dynamic": "Yet who has the capacity to build a house for him, when even the heavens and the highest heavens cannot contain him? And who am I to build him a temple, except as a place to burn incense in his presence?",
+      "exegetical_note": "Verse-numbering shift: corresponds to Swete LXX 2:6 (EV 2:6), which softens MT’s spatial language לֹא יְכַלְכְּלֻהוּ (‘cannot contain him,’ Pilpel of כּוּל H3557) to οὐ φέρουσιν αὐτοῦ τὴν δόξαν (‘cannot bear his glory’). Idiom עָצַר כֹּחַ (‘retain strength / be able,’ H6113 + H3581 כֹּחַ I ‘strength,’ never homograph כֹּחַ II ‘chameleon’) is characteristic of Late Biblical Hebrew (cf. 2 Chr 13:20; 22:9; Dan 10:8, 16; 11:6). Solomon’s theological qualification anticipates his great dedication prayer in 2 Chr 6:18 (1 Kgs 8:27): the Temple does not confine the transcendent Creator, but provides a consecrated place לְהַקְטִיר לְפָנָיו (‘to burn incense / make smoke-offerings before him,’ H6999)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2CH-02-P2",
+      "is_poetry": false,
+      "analytical": "And now send to me a skilled man to work in the gold and in the silver and in the bronze and in the iron, and in the purple and crimson and blue, and knowing [how] to engrave engravings, with the skilled-men who [are] with me in Judah and in Jerusalem, whom David my father prepared.",
+      "literary": "Send me, therefore, a craftsman skilled to work in gold, silver, bronze, and iron, and in purple, crimson, and blue yarn, practiced also in engraving, to labor beside the skilled artisans here with me in Judah and Jerusalem whom my father David prepared.",
+      "dynamic": "Therefore, send me a master craftsman skilled in working with gold, silver, bronze, and iron, as well as purple, crimson, and blue fabrics, and experienced in engraving, to work alongside the skilled artisans here with me in Judah and Jerusalem whom my father David recruited.",
+      "exegetical_note": "Verse-numbering shift: corresponds to Swete LXX 2:7 (EV 2:7), which omits תְּכֵלֶת (‘blue / violet,’ H8504) from the textile triad. אִישׁ־חָכָם (‘skilled / wise man,’ H2450) invokes artisanal wisdom echoing Bezalel and Oholiab (Exod 31:3–6; 35:31–35). Late Biblical Hebrew textile vocabulary appears in אַרְגְּוָן (H710, Aramaic-influenced spelling of classical אַרְגָּמָן ‘purple,’ which returns in v. 13) and כַּרְמִיל (H3758, ‘crimson / carmine,’ replacing Pentateuchal תּוֹלַעַת שָׁנִי). Cognate phrase לְפַתֵּחַ פִּתּוּחִים (Piel of פָּתַח II H6605 + H6603, ‘to engrave engravings’) denotes relief carving and chased metalwork. David’s prior preparation of artisans (הֵכִין) refers back to 1 Chr 22:15."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2CH-02-P2",
+      "is_poetry": false,
+      "analytical": "And send to me timbers of cedars, cypresses, and algum-trees from the Lebanon, for I myself know that your servants know [how] to cut timbers of Lebanon; and behold, my servants [shall be] with your servants,",
+      "literary": "Send me cedar, cypress, and algum timber from Lebanon as well, for I know your servants are practiced in felling the timber of Lebanon. My own servants will join your servants",
+      "dynamic": "Also send me cedar, cypress, and algum timber from Lebanon, because I know how skilled your men are at felling Lebanese timber. My own servants will work alongside yours",
+      "exegetical_note": "Verse-numbering shift: corresponds to Swete LXX 2:8 (EV 2:8), which renders אַלְגּוּמִּים as πεύκινα (‘pine’) and reverses the closing pronouns to οἱ παῖδές σου μετὰ τῶν παίδων μου (‘your servants with my servants’). Timber triad: אֲרָזִים (‘cedars,’ H730), בְּרוֹשִׁים (‘cypresses / junipers,’ H1265), and אַלְגּוּמִּים (‘algum trees,’ H418, metathesized spelling of אַלְמֻגִּים ‘almug’ in 1 Kgs 10:11–12). While 2 Chr 9:10–11 notes later shipments of algum wood from Ophir, here prized algum/juniper timber is sourced through Phoenician depots in Lebanon (הַלְּבָנוֹן H3844). The verbless clause וְהִנֵּה עֲבָדַי עִם־עֲבָדֶיךָ flows directly into the purpose infinitive opening v. 8."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2CH-02-P2",
+      "is_poetry": false,
+      "analytical": "even to prepare for me timbers in abundance, for the house which I [am] building [shall be] great and wonderful.",
+      "literary": "in preparing timber for me in great supply, since the house I am building will be great and wondrous.",
+      "dynamic": "to prepare an abundant supply of timber for me, since the temple I am building will be vast and extraordinary.",
+      "exegetical_note": "Verse-numbering shift: corresponds to Swete LXX 2:9 (EV 2:9), which inserts πορεύσονται (‘they will go’) before ἑτοιμάσαι (‘to prepare’) to smooth the Hebrew infinitival continuation from v. 7, and renders גָּדוֹל וְהַפְלֵא as μέγας καὶ ἔνδοξος (‘great and glorious’). Rare syntactic pairing: adjective גָּדוֹל (‘great,’ H1419) coordinated with Hiphil infinitive absolute הַפְלֵא (פָּלָא H6381, literally ‘making extraordinary / wonderful,’ used adverbially or predicatively, cf. Isa 29:14; Joel 2:26)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2CH-02-P2",
+      "is_poetry": false,
+      "analytical": "And behold, to the woodcutters, to those-felling the trees, I have given beaten wheat for your servants—twenty thousand kors—and barley, twenty thousand kors, and wine, twenty thousand baths, and oil, twenty thousand baths.”",
+      "literary": "As for the woodcutters who fell the trees, I am supplying your servants with twenty thousand kors of beaten wheat, twenty thousand kors of barley, twenty thousand baths of wine, and twenty thousand baths of oil.”",
+      "dynamic": "As provisions for your woodcutters who fell the timber, I will supply twenty thousand kors of crushed wheat, twenty thousand kors of barley, twenty thousand baths of wine, and twenty thousand baths of oil.”",
+      "exegetical_note": "Verse-numbering shift: corresponds to Swete LXX 2:10 (EV 2:10), where Codex Vaticanus accidentally omits the final item (‘twenty thousand baths of oil’) by homoioteleuton on εἴκοσι χιλιάδας (‘twenty thousand’). Performative/epistolary Qatal נָתַתִּי (‘I have given / I hereby assign’). Crux on חִטִּים מַכּוֹת: מַכּוֹת (H4347, from נָכָה ‘strike/beat’) denotes ‘beaten / crushed / threshed wheat’ (compare parallel 1 Kgs 5:25 [EV 5:11] מַכֹּלֶת ‘food/provisions,’ a one-letter consonantal variation reflected in Swete’s conflated reading εἰς βρώματα ... σῖτον εἰς δόματα ‘for food ... wheat for gifts’). Measures: one כֹּר (‘kor,’ H3734) equaled roughly 220 liters (~6 bushels), and one בַּת (‘bath,’ H1324) equaled roughly 22 liters (~6 gallons)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2CH-02-P3",
+      "is_poetry": false,
+      "analytical": "Then Huram king of Tyre answered in writing and sent to Solomon: “Because-of [the] love of YHWH for his people, he has set you over them [as] king.”",
+      "literary": "Huram, king of Tyre, replied in writing and sent word to Solomon: “Because Yahweh loves his people, he has set you over them as king.”",
+      "dynamic": "King Huram of Tyre sent this written reply to Solomon: “Because Yahweh loves his people, he has placed you over them as king.”",
+      "exegetical_note": "Masoretic paragraph start (3rd of 4 in ch. 2). Divine Name: 1× H3068 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Verse-numbering shift: corresponds to Swete LXX 2:11 (EV 2:11; καὶ εἶπεν Χειρὰμ βασιλεὺς Τύρου ἐν γραφῇ). Prepositional phrase בִּכְתָב (‘in writing / in a letter,’ כָּתָב H3791, Late Biblical Hebrew administrative term) underscores official royal diplomacy. בְּאַהֲבַת יְהוָה אֶת־עַמּוֹ (‘because of Yahweh’s love for his people,’ verbal noun אַהֲבָה H160 governing direct-object marker אֶת) anticipates the Queen of Sheba’s nearly identical confession in 2 Chr 9:8 (1 Kgs 10:9)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2CH-02-P3",
+      "is_poetry": false,
+      "analytical": "And Huram said, “Blessed [be] YHWH, God of Israel, who made the heavens and the earth, who has given to David the king a wise son, knowing discretion and understanding, who will build a house for YHWH and a house for his kingdom.",
+      "literary": "Huram continued: “Blessed be Yahweh, God of Israel, maker of the heavens and the earth, who has given King David a wise son, gifted with discretion and understanding, who will build a house for Yahweh and a palace for his own kingdom.",
+      "dynamic": "He added: “May Yahweh, the God of Israel, who made the heavens and the earth, be blessed! He has given King David a wise son, endowed with insight and understanding, who will build a temple for Yahweh and a royal palace for his own kingdom.",
+      "exegetical_note": "Divine Name: 2× H3068 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Verse-numbering shift: corresponds to Swete LXX 2:12 (EV 2:12; omits הַמֶּלֶךְ ‘the king’ after David). In Chronicles, the Phoenician king extends 1 Kgs 5:21 [EV 5:7]’s blessing into a full universalist creation doxology—אֲשֶׁר עָשָׂה אֶת־הַשָּׁמַיִם וְאֶת־הָאָרֶץ (‘who made the heavens and the earth,’ cf. Ps 115:15; 121:2; 124:8; 134:3; 146:6). Pair שֵׂכֶל וּבִינָה (‘discretion/insight and understanding,’ H7922 + H998) echoes David’s prayer for Solomon in 1 Chr 22:12."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2CH-02-P3",
+      "is_poetry": false,
+      "analytical": "And now I have sent a skilled man, knowing understanding, Huram-abi [lit. Huram my master-father],",
+      "literary": "I now send a skilled craftsman, a man of understanding, Huram-abi,",
+      "dynamic": "Now I am sending you a master craftsman endowed with great understanding, named Huram-abi.",
+      "exegetical_note": "Verse-numbering shift: corresponds to Swete LXX 2:13 (EV 2:13; καὶ νῦν ἀπέσταλκά σοι ἄνδρα σοφὸν καὶ εἰδότα σύνεσιν τὸν Χειρὰμ τὸν πατέρα μου ‘Hiram my father’). Famous lexical crux on לְחוּרָם אָבִי: prefixed לְ acts as the Late Biblical Hebrew direct-object marker (cf. 1 Chr 18:10; 2 Chr 17:7), while אָבִי (H1, literally ‘my father’; cf. 4:16 חוּרָם אָבִיו ‘Huram his master-father’) functions either as an ancient Near Eastern honorific title for a senior royal master craftsman or counselor (cf. Gen 45:8 ‘a father to Pharaoh’; Judg 17:10; 2 Kgs 6:21) or as part of the proper designation Huram-abi (distinct from King Huram of Tyre himself; cf. 1 Kgs 7:13). Epistolary Qatal שָׁלַחְתִּי (‘I have sent / I am sending’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2CH-02-P3",
+      "is_poetry": false,
+      "analytical": "[the] son of a woman from [the] daughters of Dan, and his father [was] a Tyrian man; knowing [how] to work in the gold and in the silver, in the bronze, in the iron, in the stones and in the wood, in the purple, in the blue, and in the fine-linen, and in the crimson, and to engrave every engraving, and to devise every design which shall be given to him, with your skilled-men and [the] skilled-men of my lord David your father.",
+      "literary": "son of a woman from the daughters of Dan, whose father was a Tyrian. He knows how to work in gold, silver, bronze, iron, stone, and wood, as well as in purple, blue, fine linen, and crimson; he knows how to engrave every kind of carving and devise every design entrusted to him, alongside your own skilled artisans and those of my lord, your father David.",
+      "dynamic": "His mother is from the tribe of Dan and his father is a man of Tyre. He is an expert in working with gold, silver, bronze, iron, stone, and wood, as well as purple, blue, and crimson fabrics and fine linen. He can execute any kind of engraving and carry out any artistic design entrusted to him, working together with your own skilled artisans and those of my lord, your father David.",
+      "exegetical_note": "Verse-numbering shift: corresponds to Swete LXX 2:14 (EV 2:14), which inserts καὶ ὑφαίνειν (‘and to weave’) before the four textiles and renders passive יִנָּתֶן־לוֹ (‘may be given to him’) actively as ὅσα ἂν δῷς αὐτῷ (‘whatever you may give to him’). Huram-abi’s mother is here from ‘the daughters of Dan’ (compare 1 Kgs 7:14 ‘a widow of the tribe of Naphtali’—harmonized geographically because Dan relocated into Naphtali’s northern frontier, Judg 18, while also evoking Oholiab of Dan, Exod 31:6). The craftsmanship list expands Solomon’s request (v. 6) with stone, wood, and fine linen (בּוּץ H948, Late Biblical Hebrew byssus), and directly quotes Bezalel’s call in Exod 31:4 and 35:32 (לַחְשֹׁב כָּל־מַחֲשָׁבֶת ‘to devise every design’). Note אֲדֹנִי (‘my lord,’ H113, human royal honorific for King David)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2CH-02-P3",
+      "is_poetry": false,
+      "analytical": "Now therefore, the wheat and the barley, the oil and the wine, of which my lord has spoken, let him send to his servants.",
+      "literary": "So now, the wheat and barley, oil and wine of which my lord spoke—let him send them to his servants.",
+      "dynamic": "Now, therefore, let my lord send to his servants the wheat, barley, oil, and wine that he promised.",
+      "exegetical_note": "Verse-numbering shift: corresponds to Swete LXX 2:15 (EV 2:15; καὶ νῦν τὸν σῖτον καὶ τὴν κριθὴν καὶ τὸ ἔλαιον καὶ τὸν οἶνον, ἃ εἶπεν ὁ κύριός μου, ἀποστειλάτω τοῖς παισὶν αὐτοῦ). Fronted casus pendens lists all four commodities from v. 9 (reversing wine and oil to oil and wine), followed by deferential third-person diplomatic Qal jussive יִשְׁלַח (‘let him send,’ שָׁלַח H7971), with אֲדֹנִי (‘my lord,’ H113) addressing Solomon."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2CH-02-P3",
+      "is_poetry": false,
+      "analytical": "And we ourselves will cut trees from the Lebanon according-to all your need, and we will bring them to you [as] rafts upon [the] sea of Joppa, and you yourself shall bring them up [to] Jerusalem.”",
+      "literary": "And we will fell all the timber you require from Lebanon and bring it down to you as rafts over the sea to Joppa; from there you will carry it up to Jerusalem.”",
+      "dynamic": "We will cut all the timber you need from Lebanon and float it to you on rafts along the coast to Joppa, and from there you can transport it up to Jerusalem.”",
+      "exegetical_note": "Verse-numbering shift: corresponds to Swete LXX 2:16 (EV 2:16; καὶ ἡμεῖς κόψομεν ξύλα ἐκ τοῦ Λιβάνου κατὰ πᾶσαν τὴν χρείαν σου, καὶ ἄξομεν αὐτὰ σχεδίαις ἐπὶ θάλασσαν Ἰόππης). Contains two biblical hapax legomena: צֹרֶךְ (‘need,’ H6878, common in later Hebrew and Aramaic) and רַפְסֹדוֹת (‘rafts,’ H7513; Swete σχεδίαις, replacing דֹּבְרוֹת in 1 Kgs 5:23 [EV 5:9]). Unlike 1 Kings 5, Chronicles explicitly names the Mediterranean port of Joppa (יָפוֹ H3305, ~35 miles / 56 km northwest of Jerusalem; cf. Ezra 3:7), from which the logs were hauled inland up into the Judean hills (Hiphil תַּעֲלֶה ‘bring up,’ עָלָה H5927)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2CH-02-P4",
+      "is_poetry": false,
+      "analytical": "Then Solomon counted all the men, the resident-aliens who [were] in [the] land of Israel, after the census with which David his father had counted them; and there were found a hundred and fifty thousand and three thousand and six hundred.",
+      "literary": "Then Solomon numbered all the resident aliens living in the land of Israel, following the count his father David had taken, and they totaled one hundred fifty-three thousand six hundred.",
+      "dynamic": "Solomon then conducted a census of all the resident foreigners living in the land of Israel, following the earlier census his father David had taken, and the total came to one hundred and fifty-three thousand six hundred.",
+      "exegetical_note": "Masoretic paragraph start (4th of 4 in ch. 2). Verse-numbering shift: corresponds to Swete LXX 2:17 (EV 2:17), which renders הַגֵּירִים (plene spelling of גֵּר H1616, ‘sojourners / resident aliens’) as τοὺς προσηλύτους (‘the proselytes’), reflecting Second Temple usage. Hapax noun הַסְּפָר (‘the census / enumeration,’ H5610) refers back to David’s preparatory mobilization of resident aliens in 1 Chr 22:2 (not the sinful military census of 1 Chr 21). By identifying the entire 153,600-man workforce of v. 1 as resident aliens, the Chronicler safeguards the status of freeborn Israelites (cf. 2 Chr 8:7–9)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2CH-02-P4",
+      "is_poetry": false,
+      "analytical": "And he appointed from them seventy thousand [as] burden-bearers, and eighty thousand [as] stonecutters in the hill-country, and three thousand and six hundred [as] overseers to keep the people working.",
+      "literary": "From them he appointed seventy thousand as carriers, eighty thousand as stonecutters in the hill country, and three thousand six hundred as overseers to keep the workforce at its labor.",
+      "dynamic": "Of these, he assigned seventy thousand to carry loads, eighty thousand to quarry stone in the hill country, and three thousand six hundred to serve as foremen keeping the workforce on task.",
+      "exegetical_note": "Verse-numbering shift: MT 2:17 corresponds to Swete LXX (2 Paralipomena) 2:18 and English versions 2:18, where Codex Vaticanus reads καὶ ἐποίησεν ἐξ αὐτῶν ἑβδομήκοντα χιλιάδας νωτοφόρων, καὶ ὀγδοήκοντα χιλιάδας λατόμων, καὶ τρισχιλίους ἑξακοσίους ἐπὶ τὸν λαόν (‘and he appointed from them seventy thousand burden-bearers, and eighty thousand stonecutters, and three thousand six hundred over the people’). Completes the inclusio begun in v. 1 by clarifying that the 153,600 laborers were drawn from the registered resident aliens of v. 16. Hiphil infinitive construct לְהַעֲבִיד (עָבַד H5647) means ‘to cause to work / keep working’ (compressed in Swete to ἐπὶ τὸν λαόν ‘over the people’)."
+    }
+  ]
+}

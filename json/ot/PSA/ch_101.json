@@ -1,0 +1,95 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 101,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-101-P1",
+      "title": "The King’s Vow of Personal Integrity",
+      "start_verse": 1,
+      "end_verse": 4
+    },
+    {
+      "id": "PSA-101-P2",
+      "title": "Purging the Royal Court and City of Yahweh",
+      "start_verse": 5,
+      "end_verse": 8
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-101-P1",
+      "is_poetry": true,
+      "analytical": "Of David. A psalm [melody].\nSteadfast-love and justice let me sing;\nto you, YHWH, let me make-melody!",
+      "literary": "Of David. A psalm.\nOf steadfast love and justice I will sing;\nto you, Yahweh, I will make melody.",
+      "dynamic": "A psalm of David.\nI will sing of unfailing love and justice;\nto you, Yahweh, I will lift up music in praise.",
+      "exegetical_note": "Masoretic paragraph start; Category B inline-heading poetic verse (MT 101:1–8 = EV 101:1–8 1:1, with English versions detaching לְדָוִד מִזְמוֹר above v. 1; Swete 100:1–8 aligns 1:1 with MT while shifting אֲזַמֵּרָה [ψαλῶ] to the start of 100:2: Τῷ Δαυεὶδ ψαλμός. Ἔλεος καὶ κρίσιν ᾄσομαί σοι, Κύριε·). First of two Davidic psalms in Book IV (Ps 101 and Ps 103), functioning as a royal ‘mirror for princes’ or coronation oath. Contains 2 occurrences of יְהוָה (H3068: vv. 1, 8) framing the poem as an inclusio, plus 1 Masoretic Ketiv/Qere (v. 5). Paired cohortatives אָשִׁירָה (שִׁיר, H7891) and אֲזַמֵּרָה (זָמַר, H2167) dedicate the monarch’s reign to חֶסֶד־וּמִשְׁפָּט (BDB חֶסֶד I ‘steadfast love,’ H2617 + מִשְׁפָּט ‘justice,’ H4941)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-101-P1",
+      "is_poetry": true,
+      "analytical": "Let me give-heed to a way of blamelessness—\nwhen will you come to me?—\nI will walk-about in [the] integrity of my heart within my house.",
+      "literary": "I will ponder the path of blamelessness—\nwhen will you come near to me?—\nI will walk with integrity of heart within my own house.",
+      "dynamic": "I will give careful thought to living a blameless life—\nwhen will you come to meet me?—\nI will conduct myself with wholehearted integrity inside my own household.",
+      "exegetical_note": "MT 101:2 = EV 101:2; Swete 100:2 (ψαλῶ καὶ συνήσω ἐν ᾠδῇ ἀμώμῳ· πότε ἥξεις πρὸς μέ; διεπορευόμην ἐν ἀκακίᾳ καρδίας μου, ἐν μέσῳ τοῦ οἴκου μου.). WLC marks a Masoretic paseq after אַשְׂכִּילָה. Hiphil cohortative אַשְׂכִּילָה (שָׂכַל, ‘give heed, ponder, act wisely,’ H7919) governs בְּדֶרֶךְ תָּמִים (‘in the way of blamelessness,’ H1870 + H8549; note Swete reads ἐν ᾠδῇ ‘in a song,’ apparently misreading דֶּרֶךְ or harmonizing to v. 1), echoing root תמם in Hithpael אֶתְהַלֵּךְ בְּתָם־לְבָבִי (‘I will walk continually in the integrity of my heart,’ תֹּם H8537 + לֵבָב H3824) בְּקֶרֶב בֵּיתִי (‘within my house/palace,’ בַּיִת H1004—not OSHB ‘between’). The parenthetical cry מָתַי תָּבוֹא אֵלָי (‘When will you come to me?’) voices the king’s dependence on Yahweh’s validating presence (cf. Exod 20:24; 2 Sam 6:9)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-101-P1",
+      "is_poetry": true,
+      "analytical": "I will not set before my eyes a matter of worthlessness;\n[the] doing of swervings [deeds of apostasy] I hate;\nit will not cling to me.",
+      "literary": "I will not set before my eyes any vile thing;\nthe work of those who swerve aside I hate;\nit will never cling to me.",
+      "dynamic": "I will refuse to look favorably on anything base or wicked;\nI detest the actions of those who turn away from what is right;\nnone of it will stick to me.",
+      "exegetical_note": "MT 101:3 = EV 101:3; Swete 100:3 (οὐ προεθέμην πρὸ ὀφθαλμῶν μου πρᾶγμα παράνομον, ποιοῦντας παραβάσεις ἐμίσησα· οὐκ ἐκολλήθη μοι καρδία σκαμβή,). WLC marks a Masoretic paseq after אָשִׁית. דְּבַר־בְּלִיָּעַל pairs דָּבָר (‘matter, thing,’ H1697) with בְּלִיַּעַל (‘worthlessness, baseness, ruin,’ H1100; cf. Deut 15:9; Ps 41:9). Colon 2 pairs Qal infinitive construct עֲשֹׂה (עָשָׂה, ‘doing’) with rare absolute plural סֵטִים (only here in this form; root שׂוּט, ‘swerve, fall away,’ BDB H7750, occurs 2× with construct participle וְשָׂטֵי in Ps 40:5: ‘deeds that swerve from right’ or ‘those who swerve/turn aside’; Swete renders ποιοῦντας παραβάσεις, ‘those committing transgressions,’ and pulls לֵבָב עִקֵּשׁ from v. 4 into the end of 100:3). Qal יִדְבַּק (דָּבַק, ‘cling, cleave,’ H1692) recalls Deut 13:18."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-101-P1",
+      "is_poetry": true,
+      "analytical": "A heart perverse shall depart from me;\nevil I will not know.",
+      "literary": "A twisted heart will stay far from me;\nwith evil I will have no acquaintance.",
+      "dynamic": "A crooked heart will have no place near me;\nI will have nothing to do with evil.",
+      "exegetical_note": "MT 101:4 = EV 101:4; Swete 100:4 (ἐκκλίνοντος ἀπ᾽ ἐμοῦ τοῦ πονηροῦ οὐκ ἐγίνωσκον.). Pairs לֵבָב עִקֵּשׁ (‘a twisted/perverse heart,’ H3824 + BDB עִקֵּשׁ I H6141, cf. Prov 11:20; 17:20) + Qal יָסוּר (‘shall turn aside/depart,’ H5493) with terse emphatic רָע לֹא אֵדָע (‘evil I will not know,’ H7451 + H3045—‘know’ in the experiential/relational sense of entertaining or tolerating)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-101-P2",
+      "is_poetry": true,
+      "analytical": "Whoever slanders in secret his neighbor,\nhim I will silence [cut-off];\n[one] lofty of eyes and broad of heart,\nhim I cannot endure.",
+      "literary": "Whoever slanders his neighbor in secret,\nhim I will silence;\nthe one with haughty eyes and a swollen heart,\nhim I cannot abide.",
+      "dynamic": "Whoever whispers slander against a neighbor in secret,\nthat person I will silence;\nanyone with arrogant eyes and a proud, greedy heart,\nthat person I will never tolerate.",
+      "exegetical_note": "MT 101:5 = EV 101:5; Swete 100:5 (τὸν καταλαλοῦντα λάθρα τοῦ πλησίον αὐτοῦ, τοῦτον ἐξεδίωκον· ὑπερηφάνῳ ὀφθαλμῷ καὶ ἀπλήστῳ καρδίᾳ, τούτῳ οὐ συνήσθιον.). WLC marks a Masoretic paseq after בַסֵּתֶר. Masoretic Ketiv/Qere: Ketiv מלושני (Poel participle מְלוֹשְׁנִי with archaic compaginis -î ending) vs. Qere מְלָשְׁנִי (Piel/Poel participle of denominative לָשַׁן, ‘use the tongue, slander,’ from לָשׁוֹן ‘tongue,’ BDB H3960, occurring only here and Prov 30:10). Primary tiers follow the Masoretic Qere. Both halves employ casus pendens followed by emphatic resumptive pronoun אוֹתוֹ / אֹתוֹ (‘him’): Hiphil אַצְמִית (צָמַת, ‘silence, put an end to, cut off,’ H6789, recurring in v. 8) and Qal לֹא אוּכָל (יָכֹל, ‘be able to bear/endure,’ H3201; cf. Isa 1:13—note Swete οὐ συνήσθιον ‘I would not eat with’ vocalized אֹכַל from אָכַל!). רְחַב לֵבָב (‘broad/swollen of heart,’ H7342 + H3824) signifies boundless arrogance and greed (cf. Prov 21:4; 28:25)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-101-P2",
+      "is_poetry": true,
+      "analytical": "My eyes [are] upon [the] faithful-ones of [the] land to dwell with me;\n[one] walking in a way of blamelessness—he shall minister-to me.",
+      "literary": "My eyes rest upon the faithful of the land, that they may dwell with me;\nthe one who walks in a blameless way—he will serve in my court.",
+      "dynamic": "I look with favor on the trustworthy people of the land, inviting them to live beside me;\nthe one who walks along a blameless path will serve at my side.",
+      "exegetical_note": "MT 101:6 = EV 101:6; Swete 100:6 (οἱ ὀφθαλμοί μου ἐπὶ τοὺς πιστοὺς τῆς γῆς, τοῦ συνκαθῆσθαι αὐτοὺς μετ᾽ ἐμοῦ· πορευόμενος ἐν ὁδῷ ἀμώμῳ, οὗτός μοι ἐλειτούργει.). WLC marks a Masoretic paseq after עֵינַי. Pivots positively from royal exclusions to royal appointments: Niphal participle בְּנֶאֶמְנֵי־אֶרֶץ (אָמַן, ‘the faithful/trustworthy ones of the land,’ H539) are invited לָשֶׁבֶת עִמָּדִי (‘to sit/dwell with me,’ H3427 + H5978), while הֹלֵךְ בְּדֶרֶךְ תָּמִים (‘walking in a blameless way,’ echoing v. 2) earns courtly office via Piel יְשָׁרְתֵנִי (שָׁרַת, ‘minister to, attend upon,’ H8334)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-101-P2",
+      "is_poetry": true,
+      "analytical": "Shall not dwell within my house [one] practicing deceit;\n[one] speaking falsehoods shall not stand-firm before my eyes.",
+      "literary": "No one who practices deceit will dwell within my house;\nno teller of falsehoods will stand firm before my eyes.",
+      "dynamic": "No one who practices deceit will remain inside my palace;\nno one who tells lies will keep a place in my sight.",
+      "exegetical_note": "MT 101:7 = EV 101:7; Swete 100:7 (οὐ κατῴκει ἐν μέσῳ τῆς οἰκίας μου ποιῶν ὑπερηφανίαν· λαλῶν ἄδικα οὐ κατεύθυνεν ἐναντίον τῶν ὀφθαλμῶν μου.). WLC marks a Masoretic paseq after יֵשֵׁב. Chiastic exclusion paralleling v. 6: עֹשֵׂה רְמִיָּה (‘practitioner of deceit/treachery,’ H6213 + H7423; note Swete reads ὑπερηφανίαν ‘arrogance,’ perhaps confusing רְמִיָּה with root רום!) is barred from בְּקֶרֶב בֵּיתִי (‘within my house,’ echoing v. 2), and דֹּבֵר שְׁקָרִים (‘speaker of lies/falsehoods,’ H1696 + H8267) cannot stand established (Niphal יִכּוֹן, כּוּן H3559) לְנֶגֶד עֵינָי (‘before my eyes,’ echoing v. 3)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-101-P2",
+      "is_poetry": true,
+      "analytical": "Morning-by-morning I will silence [destroy] all [the] wicked-ones of [the] land,\nto cut-off from [the] city of YHWH all workers of iniquity.",
+      "literary": "Morning by morning I will silence all the wicked of the land,\ncutting off from the city of Yahweh every worker of iniquity.",
+      "dynamic": "Every single morning I will destroy all the wicked in the land,\nbanishing from Yahweh’s city everyone who practices evil.",
+      "exegetical_note": "MT 101:8 = EV 101:8; Swete 100:8 (εἰς τὰς πρωίας ἀπέκτεννον πάντας τοὺς ἁμαρτωλοὺς τῆς γῆς, τοῦ ἐξολεθρεῦσαι ἐκ πόλεως Κυρίου πάντας τοὺς ἐργαζομένους τὴν ἀδικίαν.). Second of 2 occurrences of יְהוָה (H3068), closing the psalm with the royal sanctuary title עִיר־יְהוָה (‘city of Yahweh’ = Jerusalem/Zion, cf. Ps 46:5; 48:2, 9; Isa 60:14). Distributive plural לַבְּקָרִים (‘morning by morning,’ בֹּקֶר H1242; cf. Ps 73:14) alludes to the ancient Near Eastern custom of administering royal justice at the city gate each dawn (2 Sam 15:2; Jer 21:12). Repeats Hiphil אַצְמִית (‘silence, put an end to,’ H6789, from v. 5) alongside purpose Hiphil infinitive לְהַכְרִית (כָּרַת, ‘cut off,’ H3772) of כָּל־פֹּעֲלֵי אָוֶן (‘all workers of iniquity,’ H6466 + H205)."
+    }
+  ]
+}

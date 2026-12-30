@@ -1,0 +1,326 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 13,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-13-P1",
+      "title": "The Twelve Tribal Leaders Sent to Explore Canaan",
+      "start_verse": 1,
+      "end_verse": 16
+    },
+    {
+      "id": "NUM-13-P2",
+      "title": "Moses’s Instructions and the Forty-Day Reconnaissance",
+      "start_verse": 17,
+      "end_verse": 25
+    },
+    {
+      "id": "NUM-13-P3",
+      "title": "The Report of the Scouts and Caleb’s Call to Faith",
+      "start_verse": 26,
+      "end_verse": 33
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-13-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "WLC opens a paragraph break launching the reconnaissance of Canaan from the wilderness of Paran (12:16). CHAPTER AUDIT: Numbers 13 contains 33 prose verses (0 poetic), 394 WLC tokens, strictly 2× H3068 (יְהוָה at vv. 1 and 3), 0× H430, 0× H136, 0 Masoretic Ketiv/Qere pairs, and 1 WLC paragraph start (v. 1). CRITICAL SWETE LXX +1 FULL-CHAPTER SHIFT ALERT: Because Swete LXX opens chapter 13 with MT 12:16 (καὶ μετὰ ταῦτα ἐξῆρεν ὁ λαὸς ἐξ Ἁσηρώθ, καὶ παρενέβαλον ἐν τῇ ἐρήμῳ Φαράν), every Swete LXX string aligned at verse v in the Numbers 13 source file actually translates MT 13:(v-1), and Swete LXX 13:34 (= MT 13:33) is truncated off the end of the file; thus Swete LXX 13:2 corresponds to MT 13:1 (Καὶ ἐλάλησεν Κύριος πρός Μωυσῆν λέγων). VERIFIED QUMRAN DSS BOUNDS FOR NUMBERS 13: 4QNumᵇ (4Q27, DJD XII, Herodian, pre-Samaritan) is strictly extant ONLY at 13:7, 10–13, and 15–24 (lacunose at 13:1–6, 8–9, 14, and 25–33); 4QLev-Numᵃ (4Q23, DJD XII, Proto-MT) is strictly extant ONLY at 13:21; the non-biblical reworked composition 4Q365 (4QRPᶜ) touches parts of 13:12–30; zero biblical Qumran scrolls survive at 13:1–6."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-13-P1",
+      "is_poetry": false,
+      "analytical": "“Send for yourself men, that they may spy-out [explore] the land of Canaan, which I [am] giving to [the] sons of Israel; one man, one man for [the] tribe of his fathers you [pl.] shall send, every [one] a leader [chieftain] among them.”",
+      "literary": "“Send out men to explore the land of Canaan, which I am giving to the people of Israel. From each tribe of their ancestors you shall send one man, every one a leader among them.”",
+      "dynamic": "“Send men to scout out the land of Canaan, which I am giving to the Israelites. Send one man from each ancestral tribe, and let every one of them be a leader.”",
+      "exegetical_note": "Ethical dative שְׁלַח־לְךָ (‘send for yourself,’ cf. Deut 1:22 where Israel first proposes the mission) commissions twelve tribal representatives using the thematic verb תּוּר (H8446, ‘spy out / explore / scout out,’ occurring 12× in chs. 13–14 and recalled at 15:39). Present participle אֲנִי נֹתֵן (‘I am giving’) affirms that the land is already Yahweh’s gift before a single scout departs. Distributive repetition אִישׁ אֶחָד אִישׁ אֶחָד (‘one man each’) pairs with locked מַטֶּה (H4294, ‘tribe’). TWO OSHB OVERRIDES: כְּנַעַן (H3667, ‘Canaan’) prints erroneous gloss ‘merchant; s,’ and נָשִׂיא (H5387, ‘leader / chieftain’) prints homograph ‘rising mist; vapour.’ Swete LXX 13:3 (= MT 13:2, shifted +1) reads τὴν γῆν τῶν Χαναναίων (‘the land of the Canaanites’) and expands with εἰς κατάσχεσιν (‘for a possession’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-13-P1",
+      "is_poetry": false,
+      "analytical": "And Moses sent them from [the] wilderness of Paran at [the] mouth [command] of YHWH; all of them [were] men, heads of [the] sons of Israel [were] they.",
+      "literary": "So Moses sent them from the wilderness of Paran at the command of Yahweh; all of them were men who were heads of the people of Israel.",
+      "dynamic": "So Moses sent them from the wilderness of Paran, just as Yahweh commanded. All of them were prominent leaders of the Israelites.",
+      "exegetical_note": "Second and final H3068 (יְהוָה) occurrence in Numbers 13. Idiomatic עַל־פִּי יְהוָה (literally ‘upon the mouth of YHWH’ = ‘at the command of Yahweh’; Swete LXX 13:4 [= MT 13:3] renders διὰ φωνῆς Κυρίου ‘by the voice of the Lord’) underscores Moses’s exact obedience. Notably, none of these twelve scouts duplicates the twelve tribal princes appointed for the Sinai census in Num 1:5–16, indicating a second rank of tribal heads (רָאשֵׁי בְנֵי־יִשְׂרָאֵל). THREE OSHB OVERRIDES: מִמִּדְבַּר (מִדְבָּר H4057a, ‘wilderness’) prints ‘mouth,’ עַל (H5921) prints ‘forasmuch as,’ and רָאשֵׁי (רֹאשׁ H7218, ‘heads / leaders’) prints ‘Rôsh.’"
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-13-P1",
+      "is_poetry": false,
+      "analytical": "And these [were] their names: for [the] tribe of Reuben, Shammua son of Zaccur;",
+      "literary": "And these were their names: from the tribe of Reuben, Shammua son of Zaccur;",
+      "dynamic": "These were their names: from the tribe of Reuben, Shammua son of Zaccur;",
+      "exegetical_note": "Launches the twelve-tribe scout roster (vv. 4–15), which departs from the census and camp order of Numbers 1–2 (placing Ephraim in v. 8 and Manasseh in v. 11 while excluding non-landholding Levi). Locked מַטֶּה (H4294, ‘tribe’). Proper names שַׁמּוּעַ (‘Shammua,’ H8051) son of זַכּוּר (‘Zaccur,’ H2139). Swete LXX 13:5 (= MT 13:4) renders Shammua as Σαμουήλ (‘Samuel’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-13-P1",
+      "is_poetry": false,
+      "analytical": "for [the] tribe of Simeon, Shaphat son of Hori;",
+      "literary": "from the tribe of Simeon, Shaphat son of Hori;",
+      "dynamic": "from the tribe of Simeon, Shaphat son of Hori;",
+      "exegetical_note": "Second scout in the roster: שָׁפָט (‘Shaphat,’ H8202, ‘he has judged’) son of חוֹרִי (‘Hori,’ H2753; OSHB OVERRIDE: prints ethnic gloss ‘cave-dweller; Seir the Horite’ rather than the personal proper name). Swete LXX 13:6 (= MT 13:5) reads Σαφὰτ υἱὸς Σουρεί."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-13-P1",
+      "is_poetry": false,
+      "analytical": "for [the] tribe of Judah, Caleb son of Jephunneh;",
+      "literary": "from the tribe of Judah, Caleb son of Jephunneh;",
+      "dynamic": "from the tribe of Judah, Caleb son of Jephunneh;",
+      "exegetical_note": "First canonical appearance of כָּלֵב בֶּן־יְפֻנֶּה (‘Caleb son of Jephunneh,’ H3612 + H3312; Swete LXX 13:7 [= MT 13:6] Χαλὲβ υἱὸς Ἰεφοννή), elsewhere identified as a Kenizzite incorporated into Judah (Num 32:12; Josh 14:6, 14) and celebrated alongside Joshua for his unwavering fidelity (13:30; 14:6–9, 24, 30, 38)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-13-P1",
+      "is_poetry": false,
+      "analytical": "for [the] tribe of Issachar, Igal son of Joseph;",
+      "literary": "from the tribe of Issachar, Igal son of Joseph;",
+      "dynamic": "from the tribe of Issachar, Igal son of Joseph;",
+      "exegetical_note": "Fourth scout in the roster: יִגְאָל (‘Igal,’ H3008, ‘he redeems,’ from locked root גָּאַל) son of יוֹסֵף (‘Joseph,’ H3130). Swete LXX 13:8 (= MT 13:7) reads Ἰλαὰλ υἱὸς Ἰωσήφ. VERIFIED QUMRAN DSS: 4QNumᵇ (4Q27, DJD XII) preserves its first Numbers 13 text at v. 7 before lacunae at vv. 8–9."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-13-P1",
+      "is_poetry": false,
+      "analytical": "for [the] tribe of Ephraim, Hoshea son of Nun;",
+      "literary": "from the tribe of Ephraim, Hoshea son of Nun;",
+      "dynamic": "from the tribe of Ephraim, Hoshea son of Nun;",
+      "exegetical_note": "Lists Moses’s assistant under his original birth name הוֹשֵׁעַ (‘Hoshea,’ H1954, ‘salvation / deliver!’; Swete LXX 13:9 [= MT 13:8] Αὑσὴ υἱὸς Ναυή), preparing directly for Moses’s formal renaming of him to יְהוֹשֻׁעַ (‘Joshua’) in v. 16. OSHB OVERRIDE: נוּן (H5126, ‘Nun’) prints archaic spelling ‘Non’ (also v. 16). Note the standard Hebrew construct vocalization בִּן־נוּן (with hireq before Nun). 4QNumᵇ (4Q27) is lacunose at vv. 8–9."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-13-P1",
+      "is_poetry": false,
+      "analytical": "for [the] tribe of Benjamin, Palti son of Raphu;",
+      "literary": "from the tribe of Benjamin, Palti son of Raphu;",
+      "dynamic": "from the tribe of Benjamin, Palti son of Raphu;",
+      "exegetical_note": "Sixth scout in the roster: פַּלְטִי (‘Palti,’ H6406, ‘my deliverance’) son of רָפוּא (‘Raphu,’ H7505, ‘healed’). Swete LXX 13:10 (= MT 13:9) reads Φαλτεὶ υἱὸς Ῥαφού. 4QNumᵇ (4Q27) is lacunose here."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-13-P1",
+      "is_poetry": false,
+      "analytical": "for [the] tribe of Zebulun, Gaddiel son of Sodi;",
+      "literary": "from the tribe of Zebulun, Gaddiel son of Sodi;",
+      "dynamic": "from the tribe of Zebulun, Gaddiel son of Sodi;",
+      "exegetical_note": "Seventh scout in the roster: גַּדִּיאֵל (‘Gaddiel,’ H1427, ‘God is my fortune’) son of סוֹדִי (‘Sodi,’ H5476). Swete LXX 13:11 (= MT 13:10) reads Γουδιὴλ υἱὸς Σουδεί. VERIFIED QUMRAN DSS: 4QNumᵇ (4Q27, DJD XII) resumes here across vv. 10–13."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-13-P1",
+      "is_poetry": false,
+      "analytical": "for [the] tribe of Joseph—for [the] tribe of Manasseh—Gaddi son of Susi;",
+      "literary": "from the tribe of Joseph (that is, from the tribe of Manasseh), Gaddi son of Susi;",
+      "dynamic": "from the tribe of Joseph, specifically the tribe of Manasseh, Gaddi son of Susi;",
+      "exegetical_note": "Double tribal designation לְמַטֵּה יוֹסֵף לְמַטֵּה מְנַשֶּׁה (Swete LXX 13:12 [= MT 13:11] τῆς φυλῆς Ἰωσὴφ τῶν υἱῶν Μανασσή) reflects Joseph’s double tribal allotment through Ephraim (v. 8) and Manasseh, keeping twelve landed tribes while Levi serves the sanctuary. Proper names גַּדִּי (‘Gaddi,’ H1426) son of סוּסִי (‘Susi,’ H5485). Within extant span of 4QNumᵇ (4Q27, vv. 10–13)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-13-P1",
+      "is_poetry": false,
+      "analytical": "for [the] tribe of Dan, Ammiel son of Gemalli;",
+      "literary": "from the tribe of Dan, Ammiel son of Gemalli;",
+      "dynamic": "from the tribe of Dan, Ammiel son of Gemalli;",
+      "exegetical_note": "Ninth scout in the roster: עַמִּיאֵל (‘Ammiel,’ H5988, ‘my kinsman is God’) son of גְּמַלִּי (‘Gemalli,’ H1582; Swete LXX 13:13 [= MT 13:12] Ἀμειὴλ υἱὸς Γαμαί). OSHB OVERRIDE: דָן (H1835, ‘Dan’) prints etymological gloss ‘judge.’ Within extant span of 4QNumᵇ (4Q27, vv. 10–13)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-13-P1",
+      "is_poetry": false,
+      "analytical": "for [the] tribe of Asher, Sethur son of Michael;",
+      "literary": "from the tribe of Asher, Sethur son of Michael;",
+      "dynamic": "from the tribe of Asher, Sethur son of Michael;",
+      "exegetical_note": "Tenth scout in the roster: סְתוּר (‘Sethur,’ H5639, ‘hidden/sheltered’) son of מִיכָאֵל (‘Michael,’ H4317, ‘Who is like God?’—the first canonical occurrence of the name Michael in the Bible; Swete LXX 13:14 [= MT 13:13] Σαθοὺρ υἱὸς Μειχαήλ). Within extant span of 4QNumᵇ (4Q27, vv. 10–13)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-13-P1",
+      "is_poetry": false,
+      "analytical": "for [the] tribe of Naphtali, Nahbi son of Vophsi;",
+      "literary": "from the tribe of Naphtali, Nahbi son of Vophsi;",
+      "dynamic": "from the tribe of Naphtali, Nahbi son of Vophsi;",
+      "exegetical_note": "Eleventh scout in the roster: נַחְבִּי (‘Nahbi,’ H5147) son of וָפְסִי (‘Vophsi,’ H2058; Swete LXX 13:15 [= MT 13:14] Ναβεὶ υἱὸς Ἰαβεί). 4QNumᵇ (4Q27) is lacunose at v. 14."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-13-P1",
+      "is_poetry": false,
+      "analytical": "for [the] tribe of Gad, Geuel son of Machi.",
+      "literary": "from the tribe of Gad, Geuel son of Machi.",
+      "dynamic": "from the tribe of Gad, Geuel son of Machi.",
+      "exegetical_note": "Twelfth and final scout in the roster: גְּאוּאֵל (‘Geuel,’ H1345, ‘majesty of God’) son of מָכִי (‘Machi,’ H4352; Swete LXX 13:16 [= MT 13:15] reads Γουδιὴλ υἱὸς Μακχί, assimilating the first name to Gaddiel in v. 10). OSHB OVERRIDE: גָד (H1410, ‘Gad’) prints Latinate gloss ‘fortunatus.’ VERIFIED QUMRAN DSS: 4QNumᵇ (4Q27, DJD XII) resumes here across vv. 15–24."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-13-P1",
+      "is_poetry": false,
+      "analytical": "These [are the] names of the men whom Moses sent to spy-out [explore] the land; and Moses called Hoshea son of Nun, Joshua.",
+      "literary": "These were the names of the men whom Moses sent to explore the land. And Moses gave Hoshea son of Nun the name Joshua.",
+      "dynamic": "Those were the names of the men Moses sent to scout out the land. And Moses renamed Hoshea son of Nun, calling him Joshua.",
+      "exegetical_note": "Seals the roster with the canonical explanation of Joshua’s renaming: Moses prefixes the theophoric element יְהוֹ- (Yahweh) to הוֹשֵׁעַ (‘Hoshea,’ H1954, ‘salvation’) to form יְהוֹשֻׁעַ (‘Joshua,’ H3091, ‘Yahweh is salvation / Yahweh saves’; earlier Pentateuchal references in Exod 17:9; 24:13; 33:11; Num 11:28 use the new name proleptically). Swete LXX 13:17 (= MT 13:16) reads καὶ ἐπωνόμασεν Μωυσῆς τὸν Αὑσὴ υἱὸν Ναυὴ Ἰησοῦν (rendering Joshua as Ἰησοῦς, the exact Greek name borne by Jesus in the New Testament). OSHB OVERRIDE: נוּן (H5126, ‘Nun’) prints ‘Non.’ Within extant span of 4QNumᵇ (4Q27, vv. 15–24)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-13-P2",
+      "is_poetry": false,
+      "analytical": "And Moses sent them to spy-out [explore] [the] land of Canaan, and he said to them, “Go-up this [way] into the Negeb, and you shall go-up [into] the hill-country,",
+      "literary": "Moses sent them to explore the land of Canaan and said to them, “Go up this way into the Negeb, and go up into the hill country,",
+      "dynamic": "When Moses sent them to scout out the land of Canaan, he told them, “Go up this way through the Negeb and head into the hill country.",
+      "exegetical_note": "Opens Moses’s four-verse reconnaissance briefing (vv. 17–20). Adverbial demonstrative זֶה (‘this way / here’) directs the scouts northward through הַנֶּגֶב (‘the Negeb,’ H5045, Canaan’s arid southern region) and up into הָהָר (‘the hill country,’ H2022, the central highland spine of Judah and Ephraim). OSHB OVERRIDE: כְּנָעַן (H3667, ‘Canaan’) prints ‘merchant; s.’ Swete LXX 13:18 (= MT 13:17) renders בַּנֶּגֶב as ταύτῃ τῇ ἐρήμῳ (‘by this wilderness’). Within extant span of 4QNumᵇ (4Q27, vv. 15–24)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-13-P2",
+      "is_poetry": false,
+      "analytical": "and you shall see the land, what it [is], and the people who dwell upon it, whether they [lit. it] [are] strong or weak, whether they [are] few or many;",
+      "literary": "and see what the land is like, and whether the people who dwell in it are strong or weak, whether they are few or many,",
+      "dynamic": "Observe what the land is like and find out whether the people living there are strong or weak, few or many.",
+      "exegetical_note": "Series of paired interrogative clauses (הֲ … הֲ / אִם) outlining military and demographic reconnaissance. Pentateuchal Qere Perpetuum הִוא (written הוא, pointed הִוא, 3fs ‘it’ referring to feminine הָאָרֶץ, occurring 5× in ch. 13: vv. 18, 19, 20, 27, 32). Collective masculine singular הָעָם takes singular participle הַיֹּשֵׁב and pronoun הוּא. THREE OSHB OVERRIDES: הָעָם (H5971a, ‘the people’) prints ‘kinsman,’ עָלֶיהָ (עַל H5921) prints ‘forasmuch as,’ and רָב (H7227a, ‘many / numerous’) prints ‘chief.’ Swete LXX 13:19 (= MT 13:18) uses comparative ἰσχυρότερος (‘stronger’). Within extant span of 4QNumᵇ (4Q27)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-13-P2",
+      "is_poetry": false,
+      "analytical": "and what the land [is] in which they [lit. it] dwell, whether it [is] good or bad, and what the cities [are] in which they dwell, whether in camps [unwalled settlements] or in strongholds [fortifications];",
+      "literary": "and what kind of land they live in—whether it is good or bad—and what their cities are like, whether open camps or fortified strongholds;",
+      "dynamic": "See what kind of land they live in—is it good or poor? And what are their towns like—are they unwalled camps or fortified cities?",
+      "exegetical_note": "Contrasts unfortified settlements (מַחֲנִים, locked מַחֲנֶה H4264, ‘camps / open encampments’) with walled fortresses (מִבְצָרִים, H4013, ‘strongholds / fortifications’). Pentateuchal Qere Perpetuum הִוא (3fs). Swete LXX 13:20 (= MT 13:19) reverses the civic pair to ἢ ἐν τειχήρεσιν ἢ ἐν ἀτειχίσταις (‘whether in walled or in unwalled [cities]’). Within extant span of 4QNumᵇ (4Q27)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-13-P2",
+      "is_poetry": false,
+      "analytical": "and what the land [is], whether it [is] fat [fertile] or lean [barren], whether there-is in it wood [trees] or not. And be-courageous [strengthen-yourselves], and take from [the] fruit of the land.” Now the days [were the] days of [the] first-ripe [firstfruits] of grapes.",
+      "literary": "and whether the land is rich or poor, and whether there are trees in it or not. Take courage, and bring back some of the fruit of the land.” Now the time was the season of the first ripe grapes.",
+      "dynamic": "Check whether the soil is fertile or barren, and whether there are trees in it or not. Be brave, and bring back some of the fruit of the land.” Now it was the season when the first grapes were ripening.",
+      "exegetical_note": "Concludes Moses’s instructions (vv. 17–20a) with agrarian assessment—שְׁמֵנָה (H8082, literally ‘fat’ = fertile/rich) vs. רָזָה (H7330, ‘lean’ = poor/barren) and collective עֵץ (‘trees / timber’)—and Hithpael charge וְהִתְחַזַּקְתֶּם (חָזַק H2388, ‘strengthen yourselves / be courageous’), followed by a vav-disjunctive narrator’s seasonal note (וְהַיָּמִים יְמֵי בִּכּוּרֵי עֲנָבִים, late July in Canaan; Swete LXX 13:21 [= MT 13:20] renders ἡμέραι ἔαρος, πρόδρομοι σταφυλῆς ‘days of spring, early grapes’). Pentateuchal Qere Perpetuum הִוא (3fs). Within extant span of 4QNumᵇ (4Q27)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-13-P2",
+      "is_poetry": false,
+      "analytical": "So they went-up and spied-out [explored] the land from [the] wilderness of Zin as-far-as Rehob, toward Lebo-hamath [the entrance of Hamath].",
+      "literary": "So they went up and explored the land from the wilderness of Zin to Rehob, near Lebo-hamath.",
+      "dynamic": "So they went up and scouted out the entire land, from the wilderness of Zin all the way to Rehob, near Lebo-hamath.",
+      "exegetical_note": "Summarizes the full south-to-north extent of the forty-day expedition across Canaan’s ideal boundaries: from מִדְבַּר־צִן (‘the wilderness of Zin’ in the southern Negeb; OSHB OVERRIDE: מִדְבָּר H4057a prints ‘mouth’) north to רְחֹב (‘Rehob,’ likely Beth-rehob in the northern Beqa Valley, Judg 18:28) and לְבֹא חֲמָת (‘Lebo-hamath,’ literally ‘the entrance of Hamath’ or the border town Lebweh on the upper Orontes, marking Israel’s ideal northern boundary in Num 34:8; Josh 13:5; 1 Kgs 8:65; Swete LXX 13:22 [= MT 13:21] reads ἕως Ῥαάβ, εἰσπορευομένων Ἑφαάθ). VERIFIED QUMRAN DSS: BOTH 4QLev-Numᵃ (4Q23, DJD XII, Proto-MT—its SOLE extant verse anywhere in Numbers 13–21!) and 4QNumᵇ (4Q27, DJD XII) preserve text at 13:21."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-13-P2",
+      "is_poetry": false,
+      "analytical": "And they went-up into the Negeb, and he came as-far-as Hebron; and there [were] Ahiman, Sheshai, and Talmai, [the] descendants [born-ones] of the Anak. Now Hebron [was] seven years built before Zoan of Egypt.",
+      "literary": "They went up into the Negeb and came to Hebron, where Ahiman, Sheshai, and Talmai, the descendants of Anak, lived. Now Hebron was built seven years before Zoan in Egypt.",
+      "dynamic": "They traveled up through the Negeb and arrived at Hebron, where Ahiman, Sheshai, and Talmai, the descendants of Anak, were living. (Hebron had been built seven years before Zoan in Egypt.)",
+      "exegetical_note": "GRAMMATICAL & TEXT-CRITICAL NOTE ON וַיָּבֹא: Following plural וַיַּעֲלוּ (‘they went up’), MT shifts unexpectedly to 3ms singular וַיָּבֹא (‘and he came,’ preserved transparently in OAV)—explained either as an idiomatic distributive singular (‘each one came’) or, in classical Jewish exegesis, as singling out Caleb, who later receives Hebron and drives out these exact three Anakite clans (אֲחִימַן שֵׁשַׁי וְתַלְמַי, Josh 14:12–15; 15:14; Judg 1:10, 20; compare Num 14:24 ‘the land into which he went’). Both Samaritan Pentateuch (ויבאו) and Swete LXX 13:23 (= MT 13:22, καὶ ἦλθον) smooth the verb to plural. The parenthetical historical synchronism dates Hebron seven years prior to צֹעַן (‘Zoan’ = Tanis in the eastern Nile Delta; Swete LXX Τάνιν; cf. Ps 78:12, 43). Within extant span of 4QNumᵇ (4Q27, vv. 15–24)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NUM-13-P2",
+      "is_poetry": false,
+      "analytical": "And they came as-far-as [the] Valley [Wadi] of Eshcol, and they cut-down from there a branch with [lit. and] one cluster of grapes, and they carried it on a pole between two [men]; and [they took] of the pomegranates and of the figs.",
+      "literary": "They came to the Valley of Eshcol and cut down from there a branch with a single cluster of grapes, and they carried it on a pole between two of them; they also brought some of the pomegranates and figs.",
+      "dynamic": "When they reached the Valley of Eshcol, they cut off a branch bearing a single cluster of grapes, and two of them carried it on a pole between them, along with some pomegranates and figs.",
+      "exegetical_note": "Proleptically names נַחַל אֶשְׁכֹּל (‘Valley/Wadi of Eshcol,’ literally ‘Valley of a Cluster,’ explained in v. 24; situated near Hebron). Carrying a single enormous grape cluster (אֶשְׁכּוֹל עֲנָבִים אֶחָד) suspended on a carrying bar (מוֹט, H4132) between two men (בִּשְׁנָיִם) protected the ripe fruit from crushing while vividly displaying Canaan’s fertility alongside pomegranates (רִמֹּנִים) and figs (תְּאֵנִים). Swete LXX 13:24 (= MT 13:23) translates Φάραγγος βότρυος (‘Valley of a Cluster’), inserts καὶ κατεσκέψαντο αὐτήν (‘and they explored it’), and Codex Vaticanus reads σικύων (‘cucumbers/gourds,’ an itacistic scribal slip for συκῶν ‘figs’). Within extant span of 4QNumᵇ (4Q27)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "NUM-13-P2",
+      "is_poetry": false,
+      "analytical": "That place one called [the] Valley of Eshcol, on account of the cluster which [the] sons of Israel cut-down from there.",
+      "literary": "That place was called the Valley of Eshcol, because of the cluster that the people of Israel cut down from there.",
+      "dynamic": "That place was named the Valley of Eshcol because of the cluster of grapes the Israelites cut down there.",
+      "exegetical_note": "Etiological wordplay linking the toponym אֶשְׁכּוֹל (‘Eshcol,’ H812) directly to the common noun אֶשְׁכּוֹל (‘cluster,’ H811; compare Gen 14:13, 24 where Abraham’s Amorite ally Eshcol also dwells near Mamre/Hebron). Impersonal active 3ms קָרָא (‘one called’ = ‘was called’; Swete LXX 13:25 [= MT 13:24] plural ἐπωνόμασαν ‘they named’). OSHB OVERRIDE: עַל (H5921, in עַל אֹדוֹת ‘on account of / because of’) prints ‘forasmuch as.’ Marks the final extant verse of 4QNumᵇ (4Q27) in Numbers 13 (lacunose across 13:25–33 and throughout Numbers 14)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "NUM-13-P2",
+      "is_poetry": false,
+      "analytical": "And they returned from spying-out [exploring] the land at [the] end of forty days.",
+      "literary": "At the end of forty days they returned from exploring the land.",
+      "dynamic": "After forty days, they returned from scouting out the land.",
+      "exegetical_note": "Establishes the forty-day duration of the reconnaissance (אַרְבָּעִים יוֹם), which becomes the exact measure-for-measure judicial basis for Israel’s forty-year wilderness sentence in 14:34 (‘a day for a year’). Swete LXX 13:26 (= MT 13:25) agrees closely (μετὰ τεσσεράκοντα ἡμέρας). Zero biblical Qumran scrolls survive in 13:25–33."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "NUM-13-P3",
+      "is_poetry": false,
+      "analytical": "And they went and came to Moses and to Aaron and to all [the] congregation of [the] sons of Israel, to [the] wilderness of Paran, to Kadesh; and they brought-back word to them and to all the congregation, and they showed them the fruit of the land.",
+      "literary": "They went and came to Moses and Aaron and to the whole congregation of the people of Israel in the wilderness of Paran, at Kadesh. They brought back word to them and to the whole congregation, and showed them the fruit of the land.",
+      "dynamic": "They came back to Moses, Aaron, and the entire Israelite community at Kadesh in the wilderness of Paran. There they reported back to them and to the whole community, and showed them the fruit of the land.",
+      "exegetical_note": "Pinpoints Israel’s encampment at קָדֵשָׁה (‘to Kadesh,’ Kadesh-barnea on the northern margin of the wilderness of Paran; cf. 20:1; 32:8; Deut 1:19). Idiomatic הֵשִׁיב דָּבָר (‘bring back word / report’) pairs with locked עֵדָה (H5712, ‘congregation / community,’ bis). TWO OSHB OVERRIDES: מִדְבַּר (H4057a, ‘wilderness’) prints ‘mouth,’ and קָדֵשָׁה (H6946, proper place name ‘Kadesh’) prints ‘sacred.’ Swete LXX 13:27 (= MT 13:26) renders εἰς τὴν ἔρημον Φαρὰν Καδής."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "NUM-13-P3",
+      "is_poetry": false,
+      "analytical": "And they recounted to him and said, “We came to the land to which you sent us, and indeed flowing [with] milk and honey it [is], and this [is] its fruit.",
+      "literary": "And they told him, “We came to the land to which you sent us; it truly flows with milk and honey, and this is its fruit.",
+      "dynamic": "They gave Moses this account: “We entered the land to which you sent us, and it truly flows with milk and honey! Here is its fruit.",
+      "exegetical_note": "Opens the scouts’ initial report by confirming Yahweh’s exact covenant description of Canaan—זָבַת חָלָב וּדְבַשׁ (‘flowing with milk and honey,’ echoing Exod 3:8, 17; 13:5; 33:3; Lev 20:24; Swete LXX 13:28 [= MT 13:27] γῆν ῥέουσαν γάλα καὶ μέλι)—reinforced by emphatic וְגַם (‘and indeed’) and Pentateuchal Qere Perpetuum הִוא (3fs). Singular לוֹ (‘to him’) and שְׁלַחְתָּנוּ (‘you [sg.] sent us’) address Moses directly before the assembled community."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "NUM-13-P3",
+      "is_poetry": false,
+      "analytical": "However [Only], fierce [strong] [are] the people who dwell in the land, and the cities [are] fortified, exceedingly large; and moreover, [the] descendants of the Anak we saw there.",
+      "literary": "Yet the people living in the land are strong, and their cities are fortified and immense; we also saw the descendants of Anak there.",
+      "dynamic": "However, the people living in the land are powerful, and their cities are fortified and enormous. Even worse, we saw the descendants of Anak there.",
+      "exegetical_note": "Pivotal adversative אֶפֶס כִּי (H657 + H3588, literally ‘only that’ = ‘however / nevertheless’; Swete LXX 13:29 [= MT 13:28] ἀλλ᾽ ἢ ὃτι) shifts the report from wonder to fear. Three mounting obstacles—strong inhabitants (עַז, H5794; LXX θρασύ ‘bold/fierce’), massive fortified cities (בְּצֻרוֹת גְּדֹלֹת מְאֹד, H1219 + H1419), and the dreaded Anakites (יְלִדֵי הָעֲנָק)—begin undermining Israel’s resolve. OSHB OVERRIDE: הָעָם (H5971a, ‘the people’) prints ‘kinsman.’"
+    },
+    {
+      "verse": 29,
+      "pericope_id": "NUM-13-P3",
+      "is_poetry": false,
+      "analytical": "Amalek [is] dwelling in [the] land of the Negeb, and the Hittite and the Jebusite and the Amorite [are] dwelling in the hill-country, and the Canaanite [is] dwelling by the sea and by [the] side [hand] of the Jordan.”",
+      "literary": "The Amalekites live in the land of the Negeb; the Hittites, Jebusites, and Amorites live in the hill country; and the Canaanites live by the sea and along the Jordan.”",
+      "dynamic": "The Amalekites live in the Negeb; the Hittites, Jebusites, and Amorites live in the hill country; and the Canaanites live along the coast of the sea and along the Jordan River.”",
+      "exegetical_note": "Catalogues the peoples holding every strategic corridor of Canaan: the southern Negeb (Amalek, Israel’s bitter foe from Exod 17:8–16), the central highlands (Hittites, Jebusites, and Amorites), and both the Mediterranean coast and the Jordan Valley (Canaanites, with concrete idiom עַל יַד הַיַּרְדֵּן literally ‘upon the hand/side of the Jordan’). OSHB OVERRIDE: both occurrences of עַל (H5921) print ‘forasmuch as.’ TEXT-CRITICAL NOTE: Swete LXX 13:30 (= MT 13:29) inserts the Hivites (καὶ ὁ Εὑαῖος) into the highland list and omits the closing phrase ‘and along the Jordan’ (וְעַל יַד הַיַּרְדֵּן)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "NUM-13-P3",
+      "is_poetry": false,
+      "analytical": "Then Caleb hushed [stilled] the people toward [before] Moses and said, “Going-up let us go-up and we will possess it, for being-able we are able for it!”",
+      "literary": "Then Caleb quieted the people before Moses and said, “Let us go up at once and take possession of it, for we are well able to overcome it.”",
+      "dynamic": "Then Caleb quieted the people before Moses and declared, “We must go up at once and take possession of the land, for we are certainly able to conquer it!”",
+      "exegetical_note": "Caleb interrupts the swelling uproar with Hiphil wayyiqtol וַיַּהַס (הָסָה H2013, ‘hushed / stilled’; Swete LXX 13:31 [= MT 13:30] κατεσιώπησεν), with אֶל־מֹשֶׁה (‘toward / before Moses’) signaling that the agitated crowd was already turning against Moses. Two emphatic infinitive-absolute constructions energize Caleb’s call to faith: עָלֹה נַעֲלֶה (‘going up let us go up’ = ‘let us go up at once’) and יָכוֹל נוּכַל לָהּ (‘being able we are able for it’ = ‘we are well able to overcome it,’ where feminine suffix לָהּ refers to the land; LXX opens his speech with Οὐχί, ἀλλὰ ‘No, rather’). OSHB OVERRIDE: הָעָם (H5971a, ‘the people’) prints ‘kinsman.’"
+    },
+    {
+      "verse": 31,
+      "pericope_id": "NUM-13-P3",
+      "is_poetry": false,
+      "analytical": "But the men who had gone-up with him said, “We are not able to go-up against the people, for strong [are] they [lit. it] more than we!”",
+      "literary": "Then the men who had gone up with him said, “We are not able to go up against these people, for they are stronger than we are.”",
+      "dynamic": "But the men who had gone up with him countered, “We cannot attack those people; they are far stronger than we are!”",
+      "exegetical_note": "CRITICAL MORPHOLOGICAL VERIFICATION ON מִמֶּנּוּ (token 14, H4480): Unlike the five mis-tagged 3ms instances of מִמֶּנּוּ later in Numbers 18 and 21, מִמֶּנּוּ here IS genuinely first-person common plural (Sp1cp, ‘than we / than us’), explicitly confirmed by Swete LXX 13:32 (= MT 13:31, ἰσχυρότερόν ἐστιν ἡμῶν μᾶλλον ‘is much stronger than us’). Because Hebrew מִמֶּנּוּ is homonymous with 3ms ‘than him,’ classical Jewish exegesis (b. Sotah 35a) famously noted the scouts’ inadvertent blasphemy—as if claiming the inhabitants were stronger even ‘than Him’ (God). The ten scouts flatly negate Caleb’s נוּכַל (‘we are able,’ v. 30) with לֹא נוּכַל (‘we are not able’). OSHB OVERRIDE: הָעָם (H5971a, ‘the people’) prints ‘kinsman.’"
+    },
+    {
+      "verse": 32,
+      "pericope_id": "NUM-13-P3",
+      "is_poetry": false,
+      "analytical": "And they brought-out a bad-report [slander] of the land which they had spied-out to [the] sons of Israel, saying, “The land through which we passed to spy it out—a land devouring its inhabitants it [is]; and all the people whom we saw in its midst [are] men of great-stature [measures].",
+      "literary": "So they brought the people of Israel a bad report about the land they had explored: “The land we traveled through to explore devours its inhabitants, and all the people we saw in it are men of imposing stature.",
+      "dynamic": "So they spread a discouraging, false report among the Israelites about the land they had scouted out: “The land we traveled through to explore devours its own inhabitants! And all the people we saw there are men of enormous size.",
+      "exegetical_note": "Escalates from fearful caution (vv. 27–29) into active defamation: locked noun דִּבָּה (H1681, ‘bad report / slander,’ recurring in 14:36–37; Swete LXX 13:33 [= MT 13:32] translates ἔκστασιν ‘dismay/terror’). Hyperbolic figure אֶרֶץ אֹכֶלֶת יוֹשְׁבֶיהָ (‘a land that devours its inhabitants,’ cf. Lev 26:38; Ezek 36:13) alleges a hostile, ruinous territory, contradicting their own specimen of Eshcol fruit (vv. 23, 27). Pentateuchal Qere Perpetuum הִוא (3fs). TWO OSHB OVERRIDES: הָעָם (H5971a, ‘the people’) prints ‘kinsman,’ and מִדּוֹת (אַנְשֵׁי מִדּוֹת ‘men of great stature / height,’ מִדָּה H4060a; LXX ἄνδρες ὑπερμήκεις) prints erroneous homograph gloss ‘tribute’ (H4060b)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "NUM-13-P3",
+      "is_poetry": false,
+      "analytical": "And there we saw the Nephilim—[the] sons of Anak [are] from the Nephilim—and we were in our eyes like grasshoppers, and so we were in their eyes.”",
+      "literary": "There too we saw the Nephilim—the descendants of Anak come from the Nephilim—and in our own eyes we looked like grasshoppers, and so we looked to them.”",
+      "dynamic": "We even saw the Nephilim there—the descendants of Anak belong to the Nephilim! We felt like grasshoppers in our own eyes, and that is how we looked to them.”",
+      "exegetical_note": "CANONICAL LOCK ON הַנְּפִילִים / הַנְּפִלִים (H5303, bis): Transliterated ‘Nephilim’ across all three tiers in direct harmonization with Gen 6:4—the ONLY other occurrence of this noun in the entire Old Testament. By invoking the legendary antediluvian Nephilim of Genesis 6 (with the parenthetical gloss בְּנֵי עֲנָק מִן־הַנְּפִלִים ‘the sons of Anak are from the Nephilim’), the ten scouts crown their demoralizing hyperbole with the vivid simile כַּחֲגָבִים (‘like grasshoppers,’ חָגָב H2284; cf. Isa 40:22). THREE OSHB OVERRIDES: עֵינֵינוּ and עֵינֵיהֶם (עַיִן H5869a, ‘eyes / sight’) both print ‘spring; partridge-spring,’ and כֵן (H3651, ‘so’) prints ‘forasmuch as.’ SWETE LXX OFFSET ALERT: Because Swete LXX shifts Numbers 13 forward by +1 verse across the entire chapter, Swete LXX 13:34 (= MT 13:33) was truncated off the end of the source data file; in Swete’s critical text (Codex Vaticanus), LXX renders הַנְּפִילִים as τοὺς γίγαντας (‘the giants,’ matching Gen 6:4) and omits the parenthetical Anakim gloss."
+    }
+  ]
+}

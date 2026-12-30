@@ -1,6 +1,6 @@
 # Wave C: Two-Stage Blind Back-Translation Audit — Luke 9–16 (`LUK 9–16`)
 
-- **Scope:** `json/nt\LUK\ch_09.json` – `ch_16.json` (350 verses, 700 `OLV`/`ODV` tier entries)
+- **Scope:** `json/nt/LUK/ch_09.json` – `ch_16.json` (350 verses, 700 `OLV`/`ODV` tier entries)
 - **Method:** Strict Two-Stage Blind Protocol
   1. **Stage 1 (Blind):** Extracted and read *only* `verse`, `literary` (`OLV`), and `dynamic` (`ODV`) across all 8 chapters without consulting `data/nt/LUK/`, `analytical` (`OAV`), `exegetical_note`, `CHARTER.md`, or `glossary_synoptics_acts.json`. Ran mechanical scans for doubled words, straight quotes, single brackets, curly-quote balance, markdown artifacts, contractions, archaisms, and internal lexical drift.
   2. **Stage 2 (Greek Verification & Surgical Fixes):** Verified all Stage 1 flags against raw SR-GNT Greek tokens, Byzantine diffs, `OAV`, `exegetical_note`, `CHARTER.md`, and `glossary_synoptics_acts.json`, plus ran a global length-ratio outlier scan (catching omitted clauses), glossary compliance audit, Rule 1 historical-present scan, and `exegetical_note` hygiene scan.

@@ -1,0 +1,353 @@
+{
+  "book_code": "JDG",
+  "book_name": "Judges",
+  "chapter": 1,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JDG-01-P1",
+      "title": "Judah’s Campaign and the Capture of Adoni-bezek",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "JDG-01-P2",
+      "title": "Jerusalem, Hebron, Caleb, and Achsah",
+      "start_verse": 8,
+      "end_verse": 21
+    },
+    {
+      "id": "JDG-01-P3",
+      "title": "The House of Joseph at Bethel and Incomplete Conquests",
+      "start_verse": 22,
+      "end_verse": 36
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JDG-01-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass after [the] death of Joshua that [the] sons of Israel inquired of YHWH, saying, “Who shall go-up for us against the Canaanite in the beginning [first], to fight against him?”",
+      "literary": "Now it came to pass after the death of Joshua that the sons of Israel inquired of Yahweh, saying, “Who shall go up for us first against the Canaanites, to wage war against them?”",
+      "dynamic": "After Joshua died, the Israelites asked Yahweh, “Which of us should go up first to fight against the Canaanites?”",
+      "exegetical_note": "WLC opens Book 7 (Judges) with the exact syntactic hinge used in Josh 1:1—וַיְהִי אַחֲרֵי מוֹת יְהוֹשֻׁעַ (‘And it came to pass after the death of Joshua’)—linking the era of the judges directly to Joshua’s passing (cf. Josh 24:29; revisited in Judg 2:6–9). CHAPTER AUDIT & VERIFIED QUMRAN BOUNDS FOR JUDGES 1: 36 strictly prose verses (0 line breaks), 529 WLC tokens, strictly 5× H3068 (יְהוָה: vv. 1, 2, 4, 19, 22), 0× H3069/H136, 1× H430 (אֱלֹהִים capitalized ‘God’ at v. 7), 1 Ketiv/Qere pair (v. 27), 10 WLC paragraph starts (vv. 1, 8, 16, 22, 27, 29, 30, 31, 33, 34), 1 OSHB Sp1cp mis-tag for 3ms מִמֶּנּוּ (v. 13), and 36/36 Swete LXX (B) alignment. Zero confirmed Qumran Judges fragments survive for Judges 1. Oracular inquiry idiom שָׁאַל בַּיהוָה (‘inquire by/of Yahweh,’ H7592 + בְּ, likely via Urim and Thummim, cf. Num 27:21; Judg 20:18) introduces the central leadership vacuum: no single successor replaces Joshua. Collective singular הַכְּנַעֲנִי (‘the Canaanite’) is rendered plural in OLV/ODV for natural English idiom, matching Swete LXX (B) τοὺς Χαναναίους (which renders בַּתְּחִלָּה as ἀφηγούμενος ‘leading the way’). Overrides automated OSHB glosses on יְהוֹשֻׁעַ (H3091, ‘is salvation; is opulence’) and Niphal infinitive לְהִלָּחֶם (לָחַם II, H3898, ‘fight / wage war,’ not homograph ‘use as food; eat’). Contains H3068 #1 of 5 in ch. 1."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JDG-01-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH said, “Judah shall go-up; behold, I have given the land into his hand.”",
+      "literary": "And Yahweh answered, “Judah shall go up; behold, I have delivered the land into his hand.”",
+      "dynamic": "Yahweh replied, “Judah is to go up. Look, I have already handed the land over to them.”",
+      "exegetical_note": "Fronted subject יְהוּדָה יַעֲלֶה (‘Judah shall go up’) grants tribal preeminence to Judah (echoing Jacob’s blessing in Gen 49:8–10 and anticipating David’s house, cf. Judg 20:18). Presentative particle הִנֵּה (‘behold’) introduces Qal qatal נָתַתִּי (‘I have given,’ H5414; Swete LXX [B] perfect δέδωκα), a performative or prophetic perfect declaring victory legally assured before battle begins (cf. Josh 1:3; 6:2; 8:1). Uses locked אֶרֶץ (H776, ‘land’). Contains H3068 #2 of 5 in ch. 1."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JDG-01-P1",
+      "is_poetry": false,
+      "analytical": "And Judah said to Simeon his brother, “Go-up with me into my lot [allotted-portion], and let us fight against the Canaanite, and I also will go with you [sg.] into your [sg.] lot [allotted-portion].” And Simeon went with him.",
+      "literary": "Then Judah said to his brother Simeon, “Come up with me into my allotted portion, and let us fight against the Canaanites; then I too will go with you into your allotted portion.” So Simeon went with him.",
+      "dynamic": "Judah then proposed to his brother tribe Simeon, “Come up with me into my allotted territory so we can fight the Canaanites together, and I will go with you into your territory in return.” So Simeon joined him.",
+      "exegetical_note": "Tribes are personified as eponymous brothers (Judah and Simeon, full sons of Leah, Gen 29:33–35), reflecting the geopolitical reality that Simeon’s inheritance lay enclaved inside Judah’s southern territory (Josh 19:1–9). Cohortative Niphal וְנִלָּחֲמָה (‘let us fight,’ H3898, overriding automated gloss ‘use as food; eat’; Swete LXX [B] παραταξώμεθα ‘let us draw up in battle array’) pairs with reciprocal weqatal וְהָלַכְתִּי גַם־אֲנִי (‘and I also will go’). Uses locked historical-glossary term גּוֹרָל (H1486, OAV ‘lot [allotted-portion],’ OLV ‘allotted portion,’ ODV ‘allotted territory’; Swete LXX [B] κλῆρος)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JDG-01-P1",
+      "is_poetry": false,
+      "analytical": "And Judah went-up, and YHWH gave the Canaanite and the Perizzite into their hand; and they struck them down in Bezek—ten thousand men.",
+      "literary": "So Judah marched up; Yahweh delivered the Canaanites and the Perizzites into their grasp, and at Bezek they struck down ten thousand men.",
+      "dynamic": "When Judah marched up, Yahweh handed the Canaanites and Perizzites over to them, and they struck down ten thousand warriors at Bezek.",
+      "exegetical_note": "Singular verb וַיַּעַל יְהוּדָה (‘Judah went up’) shifts smoothly to plural possessive בְּיָדָם (‘into their hand’) and plural verb וַיַּכּוּם (‘and they struck them down,’ Hiphil of נָכָה H5221), acknowledging the joint Judah-Simeon force. The stock paired gentilics הַכְּנַעֲנִי וְהַפְּרִזִּי (‘the Canaanite and the Perizzite,’ cf. Gen 13:7; 34:30) represent urbanized valley dwellers and unwalled rural populations respectively. Bezek (בֶּזֶק, H966, distinct from or related to 1 Sam 11:8 near Tirzah/Khirbet Ibziq) serves as the opening battleground. Swete LXX (B) renders בְּיָדָם plural (εἰς τὰς χεῖρας αὐτῶν) and places preposition εἰς before the ten thousand. Contains H3068 #3 of 5 in ch. 1."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JDG-01-P1",
+      "is_poetry": false,
+      "analytical": "And they found Adoni-bezek in Bezek, and they fought against him, and they struck down the Canaanite and the Perizzite.",
+      "literary": "At Bezek they met Adoni-bezek, engaged him in battle, and routed the Canaanites and the Perizzites.",
+      "dynamic": "There at Bezek they encountered Adoni-bezek, engaged him in battle, and routed the Canaanites and Perizzites.",
+      "exegetical_note": "Adoni-bezek (אֲדֹנִי בֶזֶק, H137) is a royal title-name meaning ‘Lord of Bezek’ (closely parallel in structure to Adoni-zedek, king of Jerusalem in Josh 10:1–3, though distinct in person and locale). Verb וַיִּמְצְאוּ (‘and they found / encountered,’ Qal wayyiqtol of מָצָא H4672; Swete LXX [B] κατέλαβον ‘overtook/seized’) resumes the narrative in closer focus on the victory summarized in v. 4. Overrides automated gloss ‘use as food; eat’ on Niphal וַיִּלָּחֲמוּ (H3898)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JDG-01-P1",
+      "is_poetry": false,
+      "analytical": "And Adoni-bezek fled, and they pursued after him, and seized him, and cut-off the thumbs of his hands and [the big toes] of his feet.",
+      "literary": "Adoni-bezek fled, but they pursued him, captured him, and cut off his thumbs and his big toes.",
+      "dynamic": "Adoni-bezek tried to escape, but they chased him down, captured him, and severed his thumbs and big toes.",
+      "exegetical_note": "Hebrew בְּהֹנוֹת יָדָיו וְרַגְלָיו uses the single noun בֹּהֶן (H931, ‘thumb’ when paired with hands, ‘big toe’ when paired with feet; Swete LXX [B] τὰ ἄκρα τῶν χειρῶν ... καὶ τῶν ποδῶν ‘the extremities of his hands and feet’). Intensive Piel וַיְקַצְּצוּ (קָצַץ H7112, ‘hacked/cut off’) depicts an ancient Near Eastern mutilation that permanently incapacitated a captive king from gripping a sword or running in combat while leaving him alive for humiliation—yet notably a pagan practice never commanded in Israel’s Torah, subtly foreshadowing the Canaanization of Israel that unfolds through Judges."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JDG-01-P1",
+      "is_poetry": false,
+      "analytical": "And Adoni-bezek said, “Seventy kings, [with] the thumbs of their hands and [the big toes] of their feet cut-off, were gleaning [scraps] beneath my table; just-as I did, so God has repaid to me.” And they brought him [to] Jerusalem, and he died there.",
+      "literary": "And Adoni-bezek said, “Seventy kings with their thumbs and big toes cut off used to gather scraps under my table. Just as I have done, so God has repaid me.” Then they brought him to Jerusalem, and there he died.",
+      "dynamic": "Adoni-bezek remarked, “Seventy kings with their thumbs and big toes cut off used to scavenge scraps beneath my table. God has paid me back in kind for what I did.” They brought him to Jerusalem, and he died there.",
+      "exegetical_note": "Periphrastic construction הָיוּ מְלַקְּטִים (Qal qatal of הָיָה + Piel participle of לָקַט H3950, ‘were continually picking up / gleaning’; Swete LXX [B] ἦσαν συλλέγοντες) depicts habitual degradation beneath a conqueror’s dining table. Adoni-bezek’s confession articulates classic measure-for-measure retribution (lex talionis): כַּאֲשֶׁר עָשִׂיתִי כֵּן שִׁלַּם־לִי אֱלֹהִים (Piel of שָׁלַם H7999, ‘repay / requite’; Swete LXX [B] ἀνταπέδωκέν μοι ὁ θεός). Overrides automated OSHB glosses on כֵּן (H3651, ‘so / thus,’ not ‘forasmuch as’) and אֱלֹהִים (H430, sole occurrence in ch. 1, properly rendered ‘God’ rather than ‘rulers; judges’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JDG-01-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Judah fought against Jerusalem, and captured it, and struck it by [the] mouth [edge] of [the] sword; and the city they sent-forth [set] with fire.",
+      "literary": "Then the sons of Judah fought against Jerusalem and captured it; they put it to the edge of the sword and set the city ablaze.",
+      "dynamic": "The men of Judah also attacked Jerusalem, captured it, put its inhabitants to the sword, and burned the city down.",
+      "exegetical_note": "Second WLC paragraph start of ch. 1. Hebrew idiom הִכָּה לְפִי־חָרֶב (‘struck to the mouth/edge of the sword,’ Swete LXX [B] ἐν στόματι ῥομφαίας) denotes lethal conquest, followed by Piel וְאֶת־הָעִיר שִׁלְּחוּ בָאֵשׁ (lit. ‘and the city they sent/cast into fire,’ cf. 20:48; 2 Kgs 8:12; Ps 74:7). Scholars note the tension with v. 21 (and Josh 15:63), where Benjaminites/Judeans did not dispossess the Jebusites in Jerusalem—suggesting either an initial raid/partial burning of the lower city without permanent occupation, or an early conquest later reversed until David seized the Jebusite stronghold (2 Sam 5:6–9). Overrides automated gloss ‘use as food; eat’ on וַיִּלָּחֲמוּ (H3898)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JDG-01-P2",
+      "is_poetry": false,
+      "analytical": "And afterward [the] sons of Judah went-down to fight against the Canaanite dwelling-in the hill-country and the Negeb and the lowland [Shephelah].",
+      "literary": "Afterward the sons of Judah marched down to fight against the Canaanites who inhabited the hill country, the Negeb, and the Shephelah.",
+      "dynamic": "After that, the fighters of Judah marched down to battle the Canaanites living across the hill country, the arid Negeb southland, and the western foothills.",
+      "exegetical_note": "Maps Judah’s three classic geographical zones from north/east to south/west (cf. Deut 1:7; Josh 9:1; 10:40): הָהָר (‘the hill country,’ Judean central ridge), הַנֶּגֶב (‘the Negeb,’ arid southern steppe), and הַשְּׁפֵלָה (‘the Shephelah / lowland,’ rolling foothills between the Judean ridge and the coastal plain; Swete LXX [B] τὴν ὀρεινὴν καὶ τὸν νότον καὶ τὴν πεδινήν). Overrides automated gloss ‘use as food; eat’ on Niphal infinitive לְהִלָּחֵם (H3898)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JDG-01-P2",
+      "is_poetry": false,
+      "analytical": "And Judah went against the Canaanite who-dwelt in Hebron—now [the] name of Hebron formerly [was] Kiriath-arba—and they struck down Sheshai and Ahiman and Talmai.",
+      "literary": "And Judah marched against the Canaanites who lived in Hebron (the name of Hebron formerly was Kiriath-arba), and they struck down Sheshai, Ahiman, and Talmai.",
+      "dynamic": "Judah advanced against the Canaanites occupying Hebron—whose former name was Kiriath-arba—and defeated Sheshai, Ahiman, and Talmai.",
+      "exegetical_note": "Parallels Josh 15:13–14 (and cf. v. 20 below, crediting Caleb specifically). Parenthetical antiquarian gloss וְשֵׁם־חֶבְרוֹן לְפָנִים קִרְיַת אַרְבַּע (‘and the name of Hebron formerly was Kiriath-arba,’ lit. ‘City of Four’ or ‘City of Arba,’ Josh 14:15; 15:13) precedes the defeat of the three Anakite clans—Sheshai, Ahiman, and Talmai (Num 13:22). SWETE LXX (B) VARIANT: Codex Vaticanus adds a clause (‘and Hebron came out to meet them’), conflates Kiriath-arba with Kiriath-sepher of v. 11 into the hybrid Καριαρβοξέφερ, and explicitly adds the gloss γεννήματα τοῦ Ἐνάκ (‘offspring of Anak,’ harmonizing with Josh 15:14)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JDG-01-P2",
+      "is_poetry": false,
+      "analytical": "And he went from there against [the] inhabitants of Debir; now [the] name of Debir formerly [was] Kiriath-sepher.",
+      "literary": "From there he marched against the inhabitants of Debir (the name of Debir formerly was Kiriath-sepher).",
+      "dynamic": "From there they advanced against the inhabitants of Debir, which was formerly called Kiriath-sepher.",
+      "exegetical_note": "Closely parallels Josh 15:15. MT’s singular וַיֵּלֶךְ (‘and he went,’ referring to tribe Judah or Caleb; Swete LXX [B] pluralizes to καὶ ἀνέβησαν ‘and they went up’) leads to Debir (דְּבִיר, H1688, southwestern Judean hill town often linked with Khirbet Rabud), formerly called קִרְיַת־סֵפֶר (Kiriath-sepher, lit. ‘City of the Scroll/Book’ or ‘Scribe-town’; note automated OSHB gloss wrongly gives ‘Kirjath-sannah,’ a variant name in Josh 15:49). Swete LXX (B) renders both transliteration and Greek gloss: Καριασσῶφαρ, πόλις γραμμάτων (‘Kariassophar, City of Letters’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JDG-01-P2",
+      "is_poetry": false,
+      "analytical": "And Caleb said, “He-who strikes Kiriath-sepher and captures it—I will give to him Achsah my daughter for a wife.”",
+      "literary": "And Caleb declared, “Whoever attacks Kiriath-sepher and captures it, to him I will give my daughter Achsah as wife.”",
+      "dynamic": "Caleb announced, “Whoever attacks and captures Kiriath-sepher will have my daughter Achsah as his wife.”",
+      "exegetical_note": "Verbatim parallel to Josh 15:16. Relative casus pendens אֲשֶׁר־יַכֶּה ... וּלְכָדָהּ (‘whoever strikes ... and captures it,’ imperfect + weqatal) introduces the apodosis with resumptive weqatal וְנָתַתִּי לוֹ (‘then I will give to him’). Swete LXX (B) translates Kiriath-sepher as τὴν πόλιν τῶν γραμμάτων (‘the City of Letters’) and transcribes Achsah (עַכְסָה, H5915, ‘anklet’) as Ἀζά (shifting to Ἀσχά in v. 15). Overrides automated OSHB gloss ‘Kirjath-sannah’ on H7158."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JDG-01-P2",
+      "is_poetry": false,
+      "analytical": "And Othniel son of Kenaz, [the] brother of Caleb—the younger than he—captured it; and he gave to him Achsah his daughter for a wife.",
+      "literary": "Othniel son of Kenaz, Caleb’s younger brother, captured it; so he gave him his daughter Achsah as wife.",
+      "dynamic": "Othniel son of Kenaz, Caleb’s younger brother, captured the city, so Caleb gave him his daughter Achsah in marriage.",
+      "exegetical_note": "Parallels Josh 15:17 while adding the distinguishing phrase הַקָּטֹן מִמֶּנּוּ (‘younger than he,’ repeated verbatim when Othniel rises as Israel’s first deliverer-judge in Judg 3:9). CRITICAL OSHB MORPHOLOGICAL OVERRIDE: Token #8 מִמֶּנּוּ (‘than he,’ comparative מִן + 3ms suffix) is erroneously tagged HR/Sp1cp (‘from us’) in OSHB, whereas the exact same phrase in 3:9 is properly tagged HR/Sp3ms! Grammatically אֲחִי כָלֵב can modify either Othniel (‘Othniel, Caleb’s younger brother,’ following MT accents and Hebrew word order) or Kenaz (‘Kenaz, Caleb’s younger brother,’ making Othniel Caleb’s nephew, as reflected in Swete LXX [B] genitive ἀδελφοῦ Χαλὲβ ὁ νεώτερος, though ὁ νεώτερος is nominative and attaches to Othniel). Both readings are well attested; primary tiers preserve MT’s straightforward apposition."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JDG-01-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass upon her coming [in] that she urged him to ask from her father the field; and she alighted [slid-down] from upon the donkey, and Caleb said to her, “What [is] to you [fem. sg.]?”",
+      "literary": "And it came to pass when she arrived that she urged him to ask her father for a field. Then she dismounted from her donkey, and Caleb said to her, “What troubles you?”",
+      "dynamic": "When she arrived, she urged Othniel to ask her father for a parcel of land. As she slid down off her donkey, Caleb asked her, “What is it you need?”",
+      "exegetical_note": "Parallels Josh 15:18 closely. Token #15 לָּךְ (‘to you,’ Sp2fs) is a GENUINE 2fs suffix addressed by Caleb to his daughter Achsah (contrasting sharply with the pausal 2ms Sp2fs mis-tags later in Judges, beginning at 4:9). Rare verb וַתִּצְנַח (צָנַח H6795, occurring only at Josh 15:18; Judg 1:14; and Judg 4:21 of Jael’s tent peg sinking into the ground) denotes sliding/alighting sharply from her mount as a respectful gesture to petition her father (Swete LXX [B] guesses ἐγόγγυζεν καὶ ἔκραξεν ‘she murmured and cried out,’ also reversing the subject of וַתְּסִיתֵהוּ to ‘Othniel urged her’ and anticipating Achsah’s v. 15 plea ‘Into a land of the south you have given me away’ already in v. 14). Overrides automated gloss ‘forasmuch as’ on מֵעַל (H5921)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JDG-01-P2",
+      "is_poetry": false,
+      "analytical": "And she said to him, “Give to me a blessing [parting-gift], for [the] land of the Negeb you [sg.] have given me; so give to me basins [springs] of water.” And Caleb gave to her the upper basins [springs] and the lower basins [springs].",
+      "literary": "She answered him, “Give me a parting blessing: since you have settled me in the land of the Negeb, give me springs of water as well.” So Caleb gave her the upper springs and the lower springs.",
+      "dynamic": "She replied, “Grant me a special gift: since you have placed me in the dry Negeb southland, give me springs of water too.” So Caleb granted her both the upper springs and the lower springs.",
+      "exegetical_note": "Parallels Josh 15:19. Emphatic imperative הָבָה־לִּי בְרָכָה (‘Give me a blessing,’ where בְּרָכָה H1293 carries the concrete sense of a generous parting gift/dowry, cf. Gen 33:11; 1 Sam 25:27) appeals to the practical necessity of water in the parched Negeb (אֶרֶץ הַנֶּגֶב). Double accusative נְתַתָּנִי (‘you have given/set me [in]’) is followed by plural construct גֻּלֹּת מָיִם (‘basins/springs of water,’ H1543; note feminine singular adjectives עִלִּית / תַּחְתִּית in MT vs plural forms in Josh 15:19). Swete LXX (B) translates גֻּלֹּת oddly as λύτρωσιν (‘redemption/ransom,’ apparently reading גְּאֻלַּת from גָּאַל) and adds κατὰ τὴν καρδίαν αὐτῆς (‘according to her heart’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JDG-01-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of [the] Kenite, [the] father-in-law of Moses, went-up from [the] City of Palms with [the] sons of Judah [to the] wilderness of Judah, which [is] in [the] Negeb of Arad; and he went and dwelt with the people.",
+      "literary": "Now the descendants of the Kenite, Moses’s father-in-law, went up from the City of Palms with the sons of Judah into the Judean wilderness stretching across the Negeb of Arad; and they went and settled among the people.",
+      "dynamic": "Meanwhile, the descendants of Moses’s Kenite father-in-law marched up from Jericho, the City of Palms, alongside the people of Judah into the Judean wilderness in the Negeb near Arad, and settled there among the people.",
+      "exegetical_note": "Third WLC paragraph start of ch. 1. Links back to Moses’s alliance with the Midianite-Kenite clan (Exod 18; Num 10:29–32) and sets up the later appearance of Heber the Kenite and Jael in 4:11, 17. City of Palms (עִיר הַתְּמָרִים) is the traditional epithet of Jericho (Deut 34:3; Judg 3:13). Hebrew חֹתֵן (H2859) denotes a wife’s male relative by marriage—‘father-in-law’ (Jethro/Reuel) or ‘brother-in-law’ (Hobab in 4:11; Num 10:29); Swete LXX (B) supplies the proper name Ἰοθόρ (‘Jethro’) and renders בְּנֶגֶב עֲרָד as ἐπὶ καταβάσεως Ἀράδ (‘at the descent of Arad’). MT shifts to collective singular verbs וַיֵּלֶךְ וַיֵּשֶׁב (‘and he went and dwelt,’ smoothed to plural κατῴκησαν in Swete LXX [B]). Note some scholars conjecture הָעֲמָלֵקִי (‘the Amalekite,’ cf. 1 Sam 15:6) behind MT הָעָם (‘the people’), which is rendered faithfully per MT and Swete B (τοῦ λαοῦ). Overrides automated OSHB glosses on מִדְבַּר (H4057, ‘wilderness,’ not ‘mouth’) and הָעָם (H5971, ‘the people,’ not ‘kinsman’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JDG-01-P2",
+      "is_poetry": false,
+      "analytical": "And Judah went with Simeon his brother, and they struck down the Canaanite dwelling-in Zephath, and devoted it to-destruction; and he called the name of the city Hormah.",
+      "literary": "Then Judah went with his brother Simeon, and they struck down the Canaanites who inhabited Zephath and devoted the city to destruction; therefore the city was named Hormah.",
+      "dynamic": "Then Judah marched with his brother tribe Simeon, defeated the Canaanites living in Zephath, and completely destroyed the town, renaming it Hormah.",
+      "exegetical_note": "Fulfils Judah’s reciprocal pledge from v. 3 inside Simeon’s southern allotment (cf. Josh 19:4; Num 21:1–3). Uses locked historical-glossary Hiphil וַיַּחֲרִימוּ (חָרַם H2763, OAV ‘devoted to-destruction,’ OLV ‘devoted to destruction,’ ODV ‘completely destroyed’), generating the explicit etiological wordplay with city name חָרְמָה (Hormah, H2767, ‘Destruction / Devoted Place’; overriding erroneous automated OSHB gloss ‘asylum’; Swete LXX [B] translates directly as Ἀνάθεμα). Impersonal singular וַיִּקְרָא (‘and one called / he called’) is idiomatic for passive naming in OLV."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JDG-01-P2",
+      "is_poetry": false,
+      "analytical": "And Judah captured Gaza and its territory, and Ashkelon and its territory, and Ekron and its territory.",
+      "literary": "Judah also captured Gaza with its territory, Ashkelon with its territory, and Ekron with its territory.",
+      "dynamic": "Judah also captured Gaza, Ashkelon, and Ekron, together with the territories surrounding each of them.",
+      "exegetical_note": "MAJOR SWETE LXX (B) TEXT-CRITICAL DIVERGENCE: MT states positively וַיִּלְכֹּד יְהוּדָה (‘and Judah captured’ three of the five Philistine pentapolis cities—Gaza, Ashkelon, Ekron, with their surrounding territories, גְּבוּלָהּ, H1366), whereas Swete LXX (B) negates the entire verse (καὶ οὐκ ἐκληρονόμησεν Ἰούδας ‘and Judah did NOT inherit/dispossess’) and adds a fourth city, Ashdod (Ἄζωτον), with its outskirts—harmonizing v. 18 with v. 19 (iron chariots in the plain) and 3:3 (five Philistine lords still remaining). Primary tiers translate MT faithfully while recording the striking opposite witness of Swete LXX (B)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JDG-01-P2",
+      "is_poetry": false,
+      "analytical": "And YHWH was with Judah, and he took-possession-of the hill-country; but [he was] not [able] to dispossess [the] inhabitants of the valley, because chariots of iron [belonged] to them.",
+      "literary": "And Yahweh was with Judah, so he took the hill country as his possession; yet he could not expel those who lived on the plain, for they possessed chariots of iron.",
+      "dynamic": "Yahweh was with Judah, so they took possession of the hill country, but they could not drive out the people living on the coastal plain because those inhabitants had iron-fitted chariots.",
+      "exegetical_note": "First ominous crack in Israel’s conquest momentum! MT opens with rare Leningrad pointing אֶתּ־יְהוּדָה (preposition אֵת H854 ‘with’ carrying dagesh forte) and pairs Qal/Hiphil וַיֹּרֶשׁ (‘took possession of / dispossessed,’ יָרַשׁ H3423) with the concise negative-modal idiom כִּי לֹא לְהוֹרִישׁ (adversative כִּי + לֹא + infinitive construct = ‘yet [it was] not [possible] to drive out,’ cf. Amos 6:10; Swete LXX [B] explicitly supplies the modal verb: ὅτι οὐκ ἠδυνάσθησαν ἐξολεθρεῦσαι ‘because they were not able to destroy’). Iron-rimmed or iron-fitted war chariots (רֶכֶב בַּרְזֶל, cf. Josh 17:16, 18; Judg 4:3, 13) dominated flat lowland terrain (הָעֵמֶק) while proving ineffective in Judah’s rugged hills. NOTABLE SWETE LXX (B) VARIANT: Codex Vaticanus misreads collective Hebrew רֶכֶב (‘chariotry’) as a proper name and renders the final clause ὅτι Ῥηχὰβ διεστείλατο αὐτοῖς (‘because Rechab gave them orders / forbade them’). Contains H3068 #4 of 5 in ch. 1."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JDG-01-P2",
+      "is_poetry": false,
+      "analytical": "And they gave to Caleb Hebron, just-as Moses had spoken; and he dispossessed from there the three sons of Anak.",
+      "literary": "And they gave Hebron to Caleb, just as Moses had promised, and he drove out from there the three sons of Anak.",
+      "dynamic": "As Moses had promised, they gave Hebron to Caleb, and he drove the three Anakite clans out of the city.",
+      "exegetical_note": "Recalls Moses’s solemn pledge to Caleb for his faithfulness as a scout (Num 14:24; Deut 1:36; Josh 14:9–14) and specifically assigns the expulsion of the three Anakite clans (named in v. 10: Sheshai, Ahiman, Talmai) to Caleb. Note Swete LXX (B) expands אֶת־שְׁלֹשָׁה בְּנֵי הָעֲנָק to τὰς τρεῖς πόλεις τῶν υἱῶν Ἐνάκ (‘the three cities of the sons of Anak’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JDG-01-P2",
+      "is_poetry": false,
+      "analytical": "But the Jebusite dwelling-in Jerusalem [the] sons of Benjamin did not dispossess; so the Jebusite has dwelt with [the] sons of Benjamin in Jerusalem until this day.",
+      "literary": "Yet the sons of Benjamin did not drive out the Jebusites who inhabited Jerusalem; so the Jebusites have lived alongside the sons of Benjamin in Jerusalem to this day.",
+      "dynamic": "The Benjaminites, however, failed to drive out the Jebusites living in Jerusalem, so the Jebusites have continued living there alongside the Benjaminites to this day.",
+      "exegetical_note": "Marks the first explicit tribal failure in the ‘did not dispossess’ (לֹא הוֹרִישׁ) refrain that governs the second half of ch. 1 (vv. 21, 27–33). Fronted direct object וְאֶת־הַיְבוּסִי throws stark emphasis onto the unconquered Jebusite enclave sitting on the border between Judah and Benjamin (Josh 15:8; 18:16, 28; contrast Josh 15:63, which attributes the failure to Judah and notes ‘could not drive out,’ whereas Judg 1:21 names Benjamin and states simply ‘did not drive out’). Formula עַד הַיּוֹם הַזֶּה (‘until this day’) reflects a pre-Davidic perspective prior to 2 Sam 5:6–9. Swete LXX (B) renders הוֹרִישׁוּ as ἐκληρονόμησαν (‘inherited’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JDG-01-P3",
+      "is_poetry": false,
+      "analytical": "And [the] house of Joseph—they also—went-up [to] Bethel, and YHWH [was] with them.",
+      "literary": "Then the house of Joseph also marched up against Bethel, and Yahweh was with them.",
+      "dynamic": "Meanwhile, the tribes of Joseph also marched up to attack Bethel, and Yahweh was with them.",
+      "exegetical_note": "Fourth WLC paragraph start of ch. 1, pivoting from southern Judah/Benjamin to the central Joseph tribes (Ephraim and Manasseh). Emphatic גַּם־הֵם (‘they also’) invites comparison with Judah’s campaign, and the nominal clause וַיהוָה עִמָּם (‘and Yahweh was with them’) echoes v. 19 (‘Yahweh was with Judah’)—making the subsequent slide into compromise in vv. 27–35 all the more striking. Swete LXX (B) renders בֵית־יוֹסֵף as οἱ υἱοὶ Ἰωσήφ (‘the sons of Joseph’). Overrides automated OSHB gloss ‘between’ on בֵית (H1004, ‘house’). Contains H3068 #5 of 5 in ch. 1."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JDG-01-P3",
+      "is_poetry": false,
+      "analytical": "And [the] house of Joseph sent-spies-to [scouted] Bethel; now [the] name of the city formerly [was] Luz.",
+      "literary": "The house of Joseph sent scouts to reconnoiter Bethel (now the name of the city formerly was Luz).",
+      "dynamic": "They sent spies to scout out Bethel, a town formerly known as Luz.",
+      "exegetical_note": "Hiphil wayyiqtol וַיָּתִירוּ (תּוּר H8446, ‘spy out / reconnoiter,’ causative ‘sent scouts to explore’; Swete LXX [B] doubles the verb: παρενέβαλον καὶ κατεσκέψαντο ‘encamped and spied out’). The antiquarian parenthetical recalls Jacob’s renaming of Luz to Bethel (‘House of God,’ Gen 28:19; 35:6; Josh 18:13). Overrides automated gloss ‘between’ on בֵית (H1004)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JDG-01-P3",
+      "is_poetry": false,
+      "analytical": "And the watchers [scouts] saw a man going-out from the city, and they said to him, “Show us, pray, the entrance of the city, and we will do with you [sg.] steadfast-love [kindness].”",
+      "literary": "The scouts caught sight of a man leaving the city and said to him, “Please show us the way into the city, and we will treat you with kindness.”",
+      "dynamic": "The scouts spotted a man leaving the city and said to him, “Show us how to get into the city, and we will show you kindness.”",
+      "exegetical_note": "Participle הַשֹּׁמְרִים (locked שָׁמַר H8104, ‘those keeping watch / lookouts / scouts’) deliberately evokes the Rahab reconnaissance of Jericho (Josh 2:12–14)—yet with a subtle moral descent: Rahab confessed faith in Yahweh and joined Israel, whereas this unnamed informer takes his mercy and simply rebuilds a new Canaanite Luz in Hittite country (v. 26)! Uses locked חֶסֶד (H2617, ‘steadfast love / covenant loyalty / kindness’; overriding erroneous automated OSHB homograph gloss ‘shame; reproach’ from חֶסֶד II; Swete LXX [B] ἔλεος, which also adds καὶ ἔλαβον αὐτόν ‘and they seized him’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JDG-01-P3",
+      "is_poetry": false,
+      "analytical": "And he showed them the entrance of the city, and they struck the city by [the] mouth [edge] of [the] sword; but the man and all his clan they let-go.",
+      "literary": "So he showed them the entrance to the city, and they put the city to the edge of the sword, but they let the man and his whole clan go free.",
+      "dynamic": "He showed them the way into the city, and they put its people to the sword, sparing only that man and his entire extended family.",
+      "exegetical_note": "Piel qatal שִׁלֵּחוּ (שָׁלַח H7971, ‘sent away / released safely’) contrasts sharply with Piel שִׁלְּחוּ בָאֵשׁ (‘set ablaze’) in v. 8. Uses מִשְׁפַּחְתּוֹ (‘his clan / extended family,’ H4940; Swete LXX [B] τὴν συγγενίαν αὐτοῦ). Notice that unlike Rahab’s household who dwelt ‘in the midst of Israel’ (Josh 6:25), this man departs completely out of Israel."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JDG-01-P3",
+      "is_poetry": false,
+      "analytical": "And the man went [to the] land of the Hittites, and built a city, and called its name Luz; that [is] its name until this day.",
+      "literary": "Then the man went into the land of the Hittites, built a city, and named it Luz—and that remains its name to this day.",
+      "dynamic": "The man traveled to the land of the Hittites, founded a new town, and named it Luz, which is still its name today.",
+      "exegetical_note": "Accusative of direction אֶרֶץ הַחִתִּים (‘to the land of the Hittites,’ i.e., northern Syria / Neo-Hittite territories, cf. Josh 1:4; 1 Kgs 10:29; Swete LXX [B] εἰς γῆν Χεττείν). Uses locked אֶרֶץ (H776) and בָּנָה (H1129, ‘build’). The preservation of the old Canaanite name Luz (‘Almond-tree’) underscores that Israel’s shortcut covenant merely transplanted Canaanite life elsewhere."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JDG-01-P3",
+      "is_poetry": false,
+      "analytical": "And Manasseh did not dispossess Beth-shean and its daughters [dependent-towns], nor Taanach and its daughters [dependent-towns], nor [the] inhabitants of Dor and its daughters [dependent-towns], nor [the] inhabitants of Ibleam and its daughters [dependent-towns], nor [the] inhabitants of Megiddo and its daughters [dependent-towns]; and the Canaanite was-determined to dwell in this land.",
+      "literary": "Manasseh did not drive out Beth-shean and its surrounding towns, nor Taanach and its towns, nor the inhabitants of Dor and its towns, nor the inhabitants of Ibleam and its towns, nor the inhabitants of Megiddo and its towns; for the Canaanites were determined to remain in that land.",
+      "dynamic": "Manasseh failed to drive out the Canaanites from Beth-shean, Taanach, Dor, Ibleam, and Megiddo, along with all their surrounding villages, because the Canaanites were resolved to hold on to that region.",
+      "exegetical_note": "Fifth WLC paragraph start of ch. 1, beginning the northern catalog of incomplete conquests (paralleling Josh 17:11–12). MASORETIC KETIV/QERE (1 of 1 in ch. 1): Token #14 before Dor reads Ketiv ישב (singular/collective yōšēb, ‘inhabitant of’) vs Qere יֹשְׁבֵי (plural construct yōšĕbê, ‘inhabitants of,’ matching יוֹשְׁבֵי before Ibleam and Megiddo). Primary tiers strictly follow Qere (‘inhabitants of Dor’); Swete LXX (B) reflects the exact same seam with a mixed singular-article/plural-participle τὸν κατοικοῦντας Δώρ! SWETE LXX (B) EXPANSIONS: Codex Vaticanus inserts the Hellenistic identification gloss ἥ ἐστιν Σκυθῶν πόλις (‘which is Scythopolis’) after Beth-shean, repeatedly doubles בְּנוֹתֶיהָ (lit. ‘her daughters,’ i.e. satellite villages) with τὰ περίοικα αὐτῆς (‘its surrounding settlements’), adds an extra site Βαλάκ, and renders Hiphil וַיּוֹאֶל (יָאַל H2974, ‘resolved / persisted / was determined’) as ἤρξατο (‘began’). These five fortress-cities commanded the strategic Jezreel Valley and coastal highway."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JDG-01-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when Israel grew-strong, that he put the Canaanite to forced-labor; but dispossessing he did not dispossess him.",
+      "literary": "And when Israel grew strong, they subjected the Canaanites to forced labor, yet they never utterly drove them out.",
+      "dynamic": "Even after Israel grew strong enough, they put the Canaanites to forced labor rather than completely driving them out.",
+      "exegetical_note": "Parallels Josh 17:13 closely. Hebrew מַס (H4522, ‘corvée / forced labor gang’; Swete LXX [B] εἰς φόρον ‘to tribute’) shows Israel trading obedience to Yahweh’s command (Deut 7:1–2; 20:16–18) for economic exploitation of surviving Canaanite enclaves. Emphatic Hiphil infinitive absolute + finite verb וְהוֹרֵישׁ לֹא הוֹרִישׁוֹ (‘dispossessing he did not dispossess him,’ note rare plene spelling הוֹרֵישׁ with tsere-yod in WLC; Swete LXX [B] ἐξαίρων οὐκ ἐξῆρεν αὐτόν) underscores total failure to finish the mandate."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JDG-01-P3",
+      "is_poetry": false,
+      "analytical": "And Ephraim did not dispossess the Canaanite who-dwelt in Gezer; so the Canaanite dwelt in his midst in Gezer.",
+      "literary": "Neither did Ephraim expel the Canaanites dwelling in Gezer; so the Canaanites remained among them in Gezer.",
+      "dynamic": "Ephraim likewise failed to drive out the Canaanites living in Gezer, so the Canaanites stayed right among them there.",
+      "exegetical_note": "Sixth WLC paragraph start of ch. 1 (paralleling Josh 16:10). Gezer (גֶּזֶר, H1507, overriding automated gloss ‘portion’) guarded the key ascent from the coastal plain into the central hill country and remained outside Israelite hands until Pharaoh captured it and gave it as a dowry to Solomon (1 Kgs 9:16). Note Swete LXX (B) appends καὶ ἐγένετο εἰς φόρον (‘and they became subject to tribute,’ harmonizing directly with Josh 16:10)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JDG-01-P3",
+      "is_poetry": false,
+      "analytical": "Zebulun did not dispossess [the] inhabitants of Kitron nor [the] inhabitants of Nahalol; so the Canaanite dwelt in his midst, and they became [subject] to forced-labor.",
+      "literary": "Nor did Zebulun expel those who dwelt in Kitron or in Nahalol; so the Canaanites stayed among them, though subjected to forced labor.",
+      "dynamic": "Zebulun failed to drive out the residents of Kitron and Nahalol, so the Canaanites remained among them, though forced into labor.",
+      "exegetical_note": "Seventh WLC paragraph start of ch. 1. Kitron (קִטְרוֹן, H7003; Swete LXX [B] Κεδρών, possibly Kattath in Josh 19:15) and Nahalol (נַהֲלֹל, H5096; Swete LXX [B] Δωμανά, cf. Nahalal in Josh 19:15; 21:35) lay on the northern rim of the Jezreel Valley. Plural verb וַיִּהְיוּ לָמַס (‘and they became forced labor’) follows collective singular הַכְּנַעֲנִי."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "JDG-01-P3",
+      "is_poetry": false,
+      "analytical": "Asher did not dispossess [the] inhabitants of Acco, nor [the] inhabitants of Sidon, nor Ahlab, nor Achzib, nor Helbah, nor Aphik, nor Rehob.",
+      "literary": "Asher did not drive out the inhabitants of Acco or the inhabitants of Sidon, nor of Ahlab, Achzib, Helbah, Aphik, or Rehob.",
+      "dynamic": "Asher failed to drive out the inhabitants of Acco or Sidon, nor the people of Ahlab, Achzib, Helbah, Aphik, and Rehob.",
+      "exegetical_note": "Eighth WLC paragraph start of ch. 1, cataloging seven Phoenician-Canaanite coastal and northern valley cities along Asher’s territory (cf. Josh 19:24–30). Acco (עַכּוֹ, H5910, modern Acre) and Sidon (צִידוֹן, H6721) were major Mediterranean harbors. SWETE LXX (B) VARIANT: Codex Vaticanus inserts καὶ ἐγένετο αὐτῷ εἰς φόρον (‘and it became tributary to him’) after Acco, inserts an extra town Dor (Δώρ), and garbles several Hebrew place-names (e.g., Δαλάφ, Ἀσχαζεί, Χεβδά, Ναεί, Ἐρεώ)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "JDG-01-P3",
+      "is_poetry": false,
+      "analytical": "So the Asherite dwelt in [the] midst of the Canaanite, [the] inhabitants of the land, for he did not dispossess him.",
+      "literary": "Thus the Asherites lived in the midst of the Canaanites, the inhabitants of the land, because they did not drive them out.",
+      "dynamic": "As a result, the Asherites lived as a minority among the Canaanite inhabitants of the land because they did not drive them out.",
+      "exegetical_note": "Crucial structural inversion marking the downward spiral of ch. 1! In vv. 29–30, ‘the Canaanite dwelt in the midst of’ Ephraim and Zebulun; here and in v. 33, the syntax flips: Israel’s tribe (הָאָשֵׁרִי, ‘the Asherite’) now dwells ‘in the midst of the Canaanites, the inhabitants of the land’—and Asher cannot even impose forced labor! Swete LXX (B) softens לֹא הוֹרִישׁוֹ (‘he did not dispossess him’) to οὐκ ἠδυνήθη ἐξᾶραι αὐτόν (‘was not able to remove him’)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "JDG-01-P3",
+      "is_poetry": false,
+      "analytical": "Naphtali did not dispossess [the] inhabitants of Beth-shemesh nor [the] inhabitants of Beth-anath; so he dwelt in [the] midst of the Canaanite, [the] inhabitants of the land; yet [the] inhabitants of Beth-shemesh and Beth-anath became to them [subject] to forced-labor.",
+      "literary": "Naphtali did not drive out the inhabitants of Beth-shemesh or the inhabitants of Beth-anath, so they lived in the midst of the Canaanites, the inhabitants of the land; nevertheless, the inhabitants of Beth-shemesh and Beth-anath became subject to them for forced labor.",
+      "dynamic": "Naphtali likewise failed to drive out the people of Beth-shemesh and Beth-anath, so they lived among the Canaanite inhabitants of the land, though they did subject the residents of those two towns to forced labor.",
+      "exegetical_note": "Ninth WLC paragraph start of ch. 1. Beth-shemesh (‘House of the Sun,’ a northern Galilean town distinct from Judean Beth-shemesh, Josh 19:38) and Beth-anath (‘House of [the goddess] Anath,’ cf. Shamgar ben Anath in 3:31) bear explicitly pagan theophoric names—highlighting the religious peril of Israel dwelling ‘in the midst of the Canaanites’ (continuing the ominous reversal of v. 32). Overrides automated OSHB gloss ‘sun-temple’ on H1053."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "JDG-01-P3",
+      "is_poetry": false,
+      "analytical": "And the Amorite pressed [the] sons of Dan into the hill-country, for he did not allow him to go-down to the valley.",
+      "literary": "The Amorites forced the sons of Dan back into the hill country, for they would not allow them to come down into the plain.",
+      "dynamic": "Worse still, the Amorites pushed the tribe of Dan back into the hill country and refused to let them come down into the valley.",
+      "exegetical_note": "Tenth and final WLC paragraph start of ch. 1, bringing the descending progression of ch. 1 to its nadir: from Judah’s victories, to coexistence, to Israel living among Canaanites, and finally to Dan actively driven out of its own inheritance by the Amorites (foreshadowing Dan’s desperate northern migration in ch. 18)! Verb וַיִּלְחֲצוּ (לָחַץ H3905, ‘squeezed / pressed / oppressed’; plural verb with collective singular הָאֱמֹרִי; Swete LXX [B] singular ἐξέθλιψεν) anticipates the oppression language of 2:18; 4:3; 6:9. Singular suffix נְתָנוֹ (‘did not let him,’ referring collectively to Dan) is smoothed to plural in OLV/ODV."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "JDG-01-P3",
+      "is_poetry": false,
+      "analytical": "And the Amorite was-determined to dwell in Mount Heres, in Aijalon, and in Shaalbim; yet [the] hand of [the] house of Joseph grew-heavy, and they became [subject] to forced-labor.",
+      "literary": "The Amorites were determined to remain in Mount Heres, in Aijalon, and in Shaalbim, yet the hand of the house of Joseph pressed heavily upon them, and they became subject to forced labor.",
+      "dynamic": "The Amorites were determined to hold on to Mount Heres, Aijalon, and Shaalbim, though eventually the tribes of Joseph gained the upper hand over them and subjected them to forced labor.",
+      "exegetical_note": "Mount Heres (הַר־חֶרֶס, ‘Mountain of the Sun,’ likely neighboring Beth-shemesh of Judah/Dan, Josh 19:41–42), Aijalon, and Shaalbim guarded the strategic western approaches to the central hill country. FAMOUS SWETE LXX (B) EXPANSION: Codex Vaticanus reads חֶרֶס as חֶרֶשׂ (‘potsherd’) and doubles Mount Heres with a folkloric gloss incorporating the animal meanings of nearby place-names (Aijalon/deer, Shaalbim/foxes): ἐν τῷ ὄρει τῷ ὀστρακώδει, ἐν ᾧ αἱ ἄρκοι καὶ ἐν ᾧ αἱ ἀλώπηκες (‘in the potsherd mountain, where the bears and where the foxes are’), also translating Aijalon as ἐν τῷ Μυρσινῶνι (‘in the myrtle-grove’). Idiom וַתִּכְבַּד יַד (‘the hand grew heavy,’ Qal of כָּבֵד H3513) denotes dominant military/political pressure (cf. 1 Sam 5:6). Overrides automated gloss ‘between’ on בֵית (H1004)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "JDG-01-P3",
+      "is_poetry": false,
+      "analytical": "And [the] border of the Amorite [ran] from [the] Ascent of Akrabbim, from the Crag [Sela], and upward.",
+      "literary": "The boundary of the Amorites stretched from the Ascent of Akrabbim, upward from Sela.",
+      "dynamic": "The Amorite boundary stretched from Scorpion Pass, running upward from Sela.",
+      "exegetical_note": "Closes ch. 1 with a terse geographic boundary note (only 6 WLC tokens). מַעֲלֵה עַקְרַבִּים (‘Ascent of Akrabbim,’ lit. ‘Scorpion Pass,’ H4610; cf. Num 34:4; Josh 15:3; Swete LXX [B] ἀναβάσεως Ἀκραβείν) marked the steep southern frontier rising from the Arabah toward the Negeb, near הַסֶּלַע (‘the Crag / Sela,’ H5553; Swete LXX [B] τῆς Πέτρας, ‘the Rock/Petra,’ cf. 2 Kgs 14:7). Many commentators note that ‘the Amorite’ (הָאֱמֹרִי) here may reflect an ancient orthographic overlap with ‘the Edomite’ (הָאֱדֹמִי, matching Edom’s southern border; cf. LXX-A’s doublet), though MT and Swete LXX (B) both read ‘the Amorite’ (τοῦ Ἀμορραίου), which all primary tiers faithfully preserve."
+    }
+  ]
+}

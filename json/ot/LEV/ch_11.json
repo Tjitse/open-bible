@@ -1,0 +1,482 @@
+{
+  "book_code": "LEV",
+  "book_name": "Leviticus",
+  "chapter": 11,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "LEV-11-P1",
+      "title": "Clean and Unclean Land Animals",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "LEV-11-P2",
+      "title": "Clean and Unclean Water Creatures",
+      "start_verse": 9,
+      "end_verse": 12
+    },
+    {
+      "id": "LEV-11-P3",
+      "title": "Unclean Flying Creatures",
+      "start_verse": 13,
+      "end_verse": 19
+    },
+    {
+      "id": "LEV-11-P4",
+      "title": "Winged Insects and Edible Locusts",
+      "start_verse": 20,
+      "end_verse": 23
+    },
+    {
+      "id": "LEV-11-P5",
+      "title": "Uncleanness from Animal Carcasses",
+      "start_verse": 24,
+      "end_verse": 28
+    },
+    {
+      "id": "LEV-11-P6",
+      "title": "Unclean Crawling Creatures and Contaminated Articles",
+      "start_verse": 29,
+      "end_verse": 38
+    },
+    {
+      "id": "LEV-11-P7",
+      "title": "Carcasses of Clean Livestock and Belly-Crawling Creatures",
+      "start_verse": 39,
+      "end_verse": 43
+    },
+    {
+      "id": "LEV-11-P8",
+      "title": "Be Holy, for I Am Holy; Summary of the Dietary Law",
+      "start_verse": 44,
+      "end_verse": 47
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LEV-11-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses and to Aaron, saying to them:",
+      "literary": "Yahweh spoke to Moses and Aaron and said to them:",
+      "dynamic": "Yahweh spoke to Moses and Aaron and said to them:",
+      "exegetical_note": "WLC opens a major paragraph break launching the Purity Code (chs. 11–15), directly operationalizing the priestly mandate of 10:10–11 to distinguish between clean and unclean. For the first time in Leviticus, Yahweh addresses both Moses and Aaron together (אֶל־מֹשֶׁה וְאֶל־אַהֲרֹן ... אֲלֵהֶם; Swete LXX omits final אֲלֵהֶם ‘to them’), highlighting Aaron’s joint teaching responsibility over Israel’s daily purity. DIVINE-NAME & CHAPTER AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 3× across Leviticus 11 (vv. 1, 44, 45); H430 (אֱלֹהִים, ‘God’) occurs 2× (vv. 44, 45); 1 Masoretic Ketiv/Qere pair occurs at 11:21 (לא/לוֹ); all 47 verses are prose; Swete LXX Codex Vaticanus omits MT 11:15 (raven) and splits MT 11:16 across LXX 11:15–16 before re-synchronizing at 11:17. VERIFIED QUMRAN & MASADA BOUNDS FOR LEVITICUS 11: Mas1b (MasLevᵇ, c. 10 BCE–10 CE) is strictly extant at 11:1–13, 15–21, 23–40; 1Q3 (1QpaleoLev-Num, DJD I) strictly at 11:10–11; 2Q5 (2QpaleoLev, DJD III) strictly at 11:22, 24–29; 11Q1 (11QpaleoLevᵃ) strictly at 11:27–32; ZERO DSS or Masada fragments survive at 11:14 or 11:41–47. First of 3× H3068 tokens; Mas1b is extant here."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LEV-11-P1",
+      "is_poetry": false,
+      "analytical": "“Speak [pl.] to [the] sons of Israel, saying, ‘This [is] the living-creature which you [pl.] may eat from all the beasts [land-animals] that [are] upon the earth:",
+      "literary": "“Speak to the people of Israel: ‘These are the living creatures that you may eat among all the land animals that are on the earth:",
+      "dynamic": "“Speak to the Israelites and tell them, ‘Among all the animals that live on the land, these are the ones you may eat:",
+      "exegetical_note": "TWO OSHB OVERRIDES: הַחַיָּה (חַי H2416, ‘living creature / wild animal’) prints homograph gloss ‘kinsfolk,’ and עַל (H5921, ‘on / upon’) prints ‘forasmuch as.’ Plural Piel imperative דַּבְּרוּ (‘speak [pl.]’) addresses both Moses and Aaron, while collective singular הַחַיָּה (‘the living creature’) paired with collective הַבְּהֵמָה (H929, here denoting all land quadrupeds—both domesticated livestock and wild game—rather than solely livestock as in 1:2; Swete LXX translates both with τὰ κτήνη) introduces the first of four ecological domains echoing Genesis 1. Qal yiqtol תֹּאכְלוּ carries permissive modal force (‘you may eat’). Mas1b is extant here."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LEV-11-P1",
+      "is_poetry": false,
+      "analytical": "Every [animal] parting a hoof and cleaving a cleft of hooves, bringing-up [chewing] cud among the beasts—it you may eat.",
+      "literary": "Whatever parts the hoof and has a cloven hoof, and chews the cud among the animals, you may eat.",
+      "dynamic": "You may eat any land animal that has completely split hooves and chews the cud.",
+      "exegetical_note": "Establishes the dual cumulative taxonomic standard for edible land quadrupeds using three feminine singular participles agreeing with collective בְּהֵמָה (resumed by 3fs object אֹתָהּ ‘it’): (1) Hiphil מַפְרֶסֶת פַּרְסָה (פָּרַס H6536 + פַּרְסָה H6541, ‘parting a hoof’) intensified by Qal cognate-accusative וְשֹׁסַעַת שֶׁסַע פְּרָסֹת (שָׁסַע H8156 + שֶׁסַע H8157, ‘and cleaving a cleft of hooves’—denoting a fully split, ground-contacting cloven hoof; Swete LXX adds δύο χηλῶν ‘of two hooves’); and (2) Hiphil construct מַעֲלַת גֵּרָה (עָלָה H5927 + גֵּרָה H1625, lit. ‘bringing up cud,’ i.e., ruminating). Both traits must coincide, covering cattle, sheep, goats, deer, gazelles, and antelopes (enumerated in Deut 14:4–5). Mas1b is extant here."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LEV-11-P1",
+      "is_poetry": false,
+      "analytical": "However, this you shall not eat from those bringing-up the cud or from those parting the hoof: the camel, because bringing-up cud it [is], yet a hoof it [is] not parting—unclean [ritually-impure] it [is] to you;",
+      "literary": "Yet among those that chew the cud or part the hoof, you shall not eat these: the camel, because it chews the cud but does not part the hoof, is unclean to you;",
+      "dynamic": "However, you must not eat any animal that only chews the cud or only has split hooves. The camel, though it chews the cud, does not have a divided hoof; it is ceremonially unclean for you.",
+      "exegetical_note": "Restrictive adverb אַךְ (H389, ‘however / yet’—overriding OSHB gloss ‘surely’) introduces four boundary-case quadrupeds that exhibit only one of the two criteria (vv. 4–7). The camel (הַגָּמָל H1581; Swete LXX τὸν κάμηλον) truly ruminates (מַעֲלֵה גֵרָה), yet its broad leathery footpad joins its two toes underneath rather than forming a true cloven hoof (פַּרְסָה אֵינֶנּוּ מַפְרִיס). First occurrence in ch. 11 of locked adjective טָמֵא (H2931, ‘unclean [ritually-impure]’ / ‘ceremonially unclean’; Swete LXX ἀκάθαρτον), designating ritual unsuitability for table and sanctuary rather than physical dirtiness or moral sin. Swete LXX expands the opening heading with καὶ ὀνυχιζόντων ὀνυχιστῆρας (‘and dividing hoof-clefts’). Mas1b is extant here."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LEV-11-P1",
+      "is_poetry": false,
+      "analytical": "and the rock-hyrax [rock-badger], because bringing-up cud it [is], yet a hoof it does not part—unclean it [is] to you;",
+      "literary": "and the rock hyrax, because it chews the cud but does not part the hoof, is unclean to you;",
+      "dynamic": "The rock hyrax, though it chews the cud, does not have a divided hoof; it is unclean for you.",
+      "exegetical_note": "Hebrew הַשָּׁפָן (H8227, cf. Deut 14:7; Ps 104:18; Prov 30:26) denotes the Syrian rock hyrax (Procavia capensis, a small cliff-dwelling herbivore—rendered ‘rock hyrax’ rather than archaic ‘coney,’ which misleads modern readers toward rabbits). ZOOLOGICAL PHENOMENOLOGY: Although the rock hyrax lacks a four-chambered ruminant stomach in modern Linnaean anatomy, observers in the ancient Near East noted its continuous sideways jaw-chewing motion while resting and classified it phenomenologically under מַעֲלֵה גֵרָה (‘chewing the cud’). SWETE LXX SWAP: Swete LXX renders שָׁפָן here as τὸν δασύποδα (‘the hare’) and renders אַרְנֶבֶת in v. 6 as τὸν χοιρογρύλλιον (‘the rock hyrax’), transposing the two Greek animal names. Mas1b is extant here."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LEV-11-P1",
+      "is_poetry": false,
+      "analytical": "and the hare, because bringing-up cud it [f.] [is], yet a hoof it [f.] has not parted—unclean [f.] it [f.] [is] to you;",
+      "literary": "and the hare, because it chews the cud but does not part the hoof, is unclean to you;",
+      "dynamic": "The hare, though it chews the cud, does not have a divided hoof; it is unclean for you.",
+      "exegetical_note": "Grammatically feminine noun הָאַרְנֶבֶת (H768, ‘the hare,’ Lepus capensis) governs feminine participle מַעֲלַת, feminine Qatal הִפְרִיסָה, feminine adjective טְמֵאָה, and two instances of the Pentateuchal Qere Perpetuum pronoun הִוא (tokens #6 and #11: written consonantal הוא, pointed הִוא for 3fs). ZOOLOGICAL PHENOMENOLOGY: Like the rock hyrax (v. 5), the hare is not a four-chambered ruminant in modern taxonomy, yet it exhibits continuous mouth-chewing movements and practices refection (cecotrophy—re-ingesting soft nutrient pellets), matching the ancient observational category ‘chews the cud.’ SWETE LXX SWAP: Swete LXX reads τὸν χοιρογρύλλιον (‘the hyrax’) here, having swapped hare and hyrax across vv. 5–6. Mas1b is extant here."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LEV-11-P1",
+      "is_poetry": false,
+      "analytical": "and the pig [swine], because parting a hoof it [is] and cleaving a cleft of a hoof, yet it does not chew cud—unclean it [is] to you.",
+      "literary": "and the pig, because it parts the hoof and has a cloven hoof, yet does not chew the cud, is unclean to you.",
+      "dynamic": "And the pig, though it has a completely split hoof, does not chew the cud; it is unclean for you.",
+      "exegetical_note": "Hebrew הַחֲזִיר (H2386, ‘pig / swine’; Swete LXX τὸν ὗν) represents the reverse boundary case: it possesses fully divided cloven hooves (מַפְרִיס פַּרְסָה ... וְשֹׁסַע שֶׁסַע פַּרְסָה) but does not chew the cud. Notably, MT uses the rare Niphal yiqtol יִגָּר (גָּרַר H1641, ‘chew / ruminate cud’—occurring ONLY here in the OT in this ruminative sense, forming a cognate wordplay with גֵּרָה ‘cud’; contrast usual מַעֲלֶה גֵרָה in vv. 3–6 and Deut 14:8; Swete LXX levels to οὐκ ἀνάγει μηρυκισμόν). Mas1b is extant here."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LEV-11-P1",
+      "is_poetry": false,
+      "analytical": "From their flesh you shall not eat, and their carcass you shall not touch; unclean they [are] to you.",
+      "literary": "You shall not eat any of their flesh, and you shall not touch their carcasses; they are unclean to you.",
+      "dynamic": "You must not eat their meat or touch their carcasses; they are unclean for you.",
+      "exegetical_note": "Closes Pericope 1 with a twofold prohibition covering both dietary consumption of flesh (מִבְּשָׂרָם, partitive מִן + בָּשָׂר H1320) and physical contact with a carcass (בְּנִבְלָתָם, נְבֵלָה H5038; Swete LXX τῶν θνησιμαίων αὐτῶν). Crucially, touching a living unclean work animal (such as a camel or donkey) confers no ritual impurity; only touching a dead carcass (נְבֵלָה) defiles (expanded further in vv. 24–28). Mas1b is extant here."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LEV-11-P2",
+      "is_poetry": false,
+      "analytical": "This you may eat from all that [is] in the waters: everything that has [to it] fin and scale in the waters—in the seas and in the streams—them you may eat.",
+      "literary": "These you may eat of all that are in the waters: everything in the waters that has fins and scales, whether in the seas or in the streams, you may eat.",
+      "dynamic": "Of all the creatures living in the water, you may eat anything that has fins and scales, whether from the seas or from the streams.",
+      "exegetical_note": "Launches Pericope 2 (vv. 9–12), addressing the aquatic realm with a crisp two-part anatomical criterion: collective singular סְנַפִּיר (H5579, ‘fin,’ occurring only here, vv. 10, 12, and Deut 14:9–10; Swete LXX plural πτερύγια) and קַשְׂקֶשֶׂת (H7193, ‘scale,’ also describing overlapping scale-armor in 1 Sam 17:5; Swete LXX plural λεπίδες). Encompasses both saltwater habitats (בַּיַּמִּים ‘in the seas,’ יָם H3220) and freshwater courses (וּבַנְּחָלִים ‘and in the streams / wadis,’ נַחַל H5158; Swete LXX χειμάρροις). Notice the collective singular subject כֹּל אֲשֶׁר־לוֹ resumed by plural object pronoun אֹתָם (‘them’). Mas1b is extant here."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LEV-11-P2",
+      "is_poetry": false,
+      "analytical": "But everything that does not have [there is not to it] fin and scale in the seas and in the streams, of all [the] swarming-things of the waters and of every living creature [soul] that [is] in the waters—a detestable-thing [abhorrence] they [are] to you.",
+      "literary": "But anything in the seas or in the streams that does not have fins and scales, of all the swarming creatures in the waters and of all the living creatures that are in the waters, is detestable to you.",
+      "dynamic": "But anything in the seas or streams that does not have fins and scales—whether among the swarming things or any other living creature in the water—is to be detestable to you.",
+      "exegetical_note": "OSHB OVERRIDE: הַחַיָּה (חַי H2416, ‘living’) prints erroneous homograph gloss ‘kinsfolk.’ LEXICAL DISTINCTION — שֶׁקֶץ (H8263) VS. טָמֵא (H2931) AND תּוֹעֵבָה (H8441): Introduces the dietary-taboo noun שֶׁקֶץ (‘detestable thing / abhorrence’—all 9 Torah occurrences stand exclusively in 7:21 and ch. 11 [8×]), applied specifically to forbidden aquatic, flying, and swarming creatures, whereas טָמֵא (‘unclean’) governs land quadrupeds and carcass contagion, and תּוֹעֵבָה (H8441, 0× in LEV 1–15) is reserved in Leviticus for moral and sexual abominations (chs. 18, 20)—though Swete LXX collapses both שֶׁקֶץ and תּוֹעֵבָה into βδέλυγμα (and omits לָכֶם ‘to you’ here). Both שֶׁרֶץ הַמַּיִם (‘swarming things of the waters,’ H8318) and נֶפֶשׁ הַחַיָּה (‘living creature,’ H5315 + H2416) directly echo Gen 1:20–21, excluding shellfish, crustaceans, eels, catfish, and marine mammals. VERIFIED QUMRAN WITNESS: 1Q3 (1QpaleoLev-Num, Paleo-Hebrew, DJD I) is strictly extant ONLY at 11:10–11 within LEV 1–15; Mas1b is also extant here."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LEV-11-P2",
+      "is_poetry": false,
+      "analytical": "And a detestable-thing they shall be to you; from their flesh you shall not eat, and their carcass you shall detest [regard-as-detestable].",
+      "literary": "They shall remain detestable to you; you shall not eat any of their flesh, and you shall detest their carcasses.",
+      "dynamic": "Because they are detestable to you, you must not eat their meat, and you must regard their carcasses as detestable.",
+      "exegetical_note": "Reinforces v. 10 by pairing fronted noun שֶׁקֶץ (H8263, ‘detestable thing’) with its cognate Piel verb תְּשַׁקֵּצוּ (שָׁקַץ H8262, ‘detest / regard as detestable,’ occurring 3× in ch. 11 (11:11, 13, 43; 4× in Leviticus including 20:25; 6× Torah, 7× OT); Swete LXX βδελύξεσθε). Unlike land-quadruped carcasses (vv. 8, 24–28), dead aquatic creatures do not receive a touch-until-evening contamination formula here, yet Israel is still commanded to regard their carcasses as detestable. Both 1Q3 (1QpaleoLev-Num, extant strictly at 11:10–11) and Mas1b are extant here."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LEV-11-P2",
+      "is_poetry": false,
+      "analytical": "Everything that does not have [there is not to it] fin and scale in the waters—a detestable-thing it [is] to you.",
+      "literary": "Everything in the waters that does not have fins and scales is detestable to you.",
+      "dynamic": "Anything living in the water that lacks fins and scales is detestable to you.",
+      "exegetical_note": "Concluding inclusio restating the aquatic exclusion criterion of v. 10 in stark, memorable legal form (third occurrence of שֶׁקֶץ H8263 in vv. 10–12; Swete LXX adds introductory καί and pluralizes ὅσα οὐκ ἔστιν αὐτοῖς). Mas1b is extant here."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LEV-11-P3",
+      "is_poetry": false,
+      "analytical": "And these you shall detest from the flying-creatures [birds]—they shall not be eaten, a detestable-thing they [are]: the eagle [griffon-vulture], and the bearded-vulture [lammergeier], and the black-vulture [osprey];",
+      "literary": "And these you shall detest among the birds; they shall not be eaten, for they are detestable: the eagle, the bearded vulture, the black vulture,",
+      "dynamic": "Among the birds, these are the ones you must regard as detestable and never eat: the eagle, the bearded vulture, the black vulture,",
+      "exegetical_note": "Opens Pericope 3 (vv. 13–19), enumerating twenty prohibited flying creatures (הָעוֹף H5775, lit. ‘flying creatures / winged ones,’ encompassing birds and the bat in v. 19; Swete LXX πετεινῶν). Rather than offering an anatomical test as for quadrupeds and fish, Leviticus lists excluded species—predominantly raptors, carrion eaters, nocturnal predators, and fish-eating waterbirds—so that non-listed clean birds (pigeons, doves, quail, etc.) remain permissible. Exact modern species identifications for several rare Hebrew bird names across vv. 13–19 remain uncertain (cf. Deut 14:11–18): הַנֶּשֶׁר (H5404, ‘eagle / griffon vulture,’ Gyps fulvus; LXX ἀετόν), הַפֶּרֶס (H6538, lit. ‘breaker [of bones],’ bearded vulture / lammergeier, Gypaetus barbatus; LXX γρύπα), and הָעָזְנִיָּה (H5822, black vulture / osprey; LXX ἁλιάετον ‘sea-eagle’). Second occurrence of verb שָׁקַץ (H8262) with noun שֶׁקֶץ (H8263). Mas1b is extant at 11:13 (lacunose at 11:14)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LEV-11-P3",
+      "is_poetry": false,
+      "analytical": "and the kite and the falcon according to its kind;",
+      "literary": "the red kite, the falcon according to its kind,",
+      "dynamic": "the red kite, every kind of falcon,",
+      "exegetical_note": "Names two swift diurnal raptors: הַדָּאָה (H1676, ‘red kite / kite,’ derived from דָּאָה ‘swoop / glide’; Swete LXX γύπα; parallel Deut 14:13 expands with graphic ד/ר doublet וְהָרָאָה וְאֶת־הָאַיָּה וְהַדַּיָּה) and הָאַיָּה (H344, ‘falcon / black kite’; Swete LXX ἴκτινα), qualified by locked taxonomic formula לְמִינָהּ (מִין H4327, ‘according to its kind,’ echoing Gen 1:11–25; Swete LXX καὶ τὰ ὅμοια αὐτῷ ‘and those like it’). ZERO Qumran or Masada manuscripts preserve Lev 11:14 (Mas1b has a lacuna here before resuming at 11:15)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LEV-11-P3",
+      "is_poetry": false,
+      "analytical": "every raven according to its kind;",
+      "literary": "every raven according to its kind,",
+      "dynamic": "every kind of raven,",
+      "exegetical_note": "MAJOR SWETE LXX CODEX VATICANUS MINUS & VERSE-NUMBERING SPLIT (11:15–16): MT reads אֵת כָּל־עֹרֵב לְמִינוֹ (עֹרֵב H6158, ‘raven,’ encompassing corvids such as crows and rooks), decisively confirmed by Mas1b (MasLevᵇ, extant at 11:15–21), Samaritan Pentateuch (SP), parallel Deut 14:14 (where LXX includes πάντα κόρακα), and later Greek witnesses (e.g., Codex Alexandrinus). However, Swete LXX (following Codex Vaticanus B) completely OMITS the raven clause of MT 11:15 (likely by parablepsis across repeated καὶ τὰ ὅμοια αὐτῷ) and consequently shifts the first three birds of MT 11:16 (ostrich, owl, gull: καὶ στρουθὸν καὶ γλαῦκα καὶ λάρον καὶ τὰ ὅμοια αὐτῷ) up into LXX 11:15, leaving only the hawk in LXX 11:16 before re-synchronizing 1:1 at 11:17."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LEV-11-P3",
+      "is_poetry": false,
+      "analytical": "and the ostrich [daughter-of-the-desert], and the nighthawk [short-eared-owl], and the sea-gull, and the hawk according to its kind;",
+      "literary": "the ostrich, the nighthawk, the seagull, the hawk according to its kind,",
+      "dynamic": "the ostrich, the nighthawk, the seagull, every kind of hawk,",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: הַנֵּץ (H5322) prints erroneous homograph H5322a gloss ‘flower’—must be overridden to H5322b ‘hawk’ (cf. Job 39:26; Deut 14:15; Swete LXX ἱέρακα at LXX 11:16)! Lists four distinct birds: (1) בַּת הַיַּעֲנָה (H1323 + H3284, lit. ‘daughter of the desert / wasteland,’ traditionally ‘ostrich,’ Struthio camelus, or desert eagle-owl; Swete LXX στρουθόν at LXX 11:15); (2) הַתַּחְמָס (H8464, occurring only here and Deut 14:15—older BDB/OSHB gloss ‘male ostrich’; Swete LXX γλαῦκα ‘owl’ at LXX 11:15—rendered ‘nighthawk,’ exact nocturnal bird uncertain); (3) הַשָּׁחַף (H7828, only here and Deut 14:15, coastal ‘seagull / tern’; Swete LXX λάρον at LXX 11:15); and (4) הַנֵּץ (‘hawk’) with לְמִינֵהוּ (‘according to its kind’). Because Swete Codex B omitted MT 11:15 (raven), this single MT verse is split across LXX 11:15 (first three birds) and LXX 11:16 (hawk alone). Mas1b is extant here."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LEV-11-P3",
+      "is_poetry": false,
+      "analytical": "and the little-owl, and the cormorant, and the great-owl [screech-owl];",
+      "literary": "the little owl, the cormorant, the great owl,",
+      "dynamic": "the little owl, the cormorant, the great owl,",
+      "exegetical_note": "OSHB OVERRIDE: הַיַּנְשׁוּף (H3244, ‘great owl / screech-owl’) prints ‘strident’ (an etymological guess; Swete LXX renders εἶβιν ‘ibis’). Swete LXX re-synchronizes 1:1 with MT here at 11:17. Names three predatory nocturnal or fishing birds whose exact identifications retain ancient lexical uncertainty: הַכּוֹס (H3563b, ‘little owl,’ cf. Ps 102:7, distinct from homograph H3563a ‘cup’; Swete LXX νυκτικόρακα ‘night-raven / owl’), הַשָּׁלָךְ (H7994, ‘cormorant / plunging fisher,’ derived from שָׁלַךְ ‘hurl oneself down’ into water; Swete LXX καταράκτην), and הַיַּנְשׁוּף (H3244, ‘great owl,’ cf. Isa 34:11). Mas1b is extant here."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LEV-11-P3",
+      "is_poetry": false,
+      "analytical": "and the barn-owl [water-hen], and the desert-owl [pelican], and the carrion-vulture [Egyptian-vulture];",
+      "literary": "the barn owl, the desert owl, the carrion vulture,",
+      "dynamic": "the barn owl, the desert owl, the carrion vulture,",
+      "exegetical_note": "Lists three further rare bird names with divergent ancient identifications: (1) הַתִּנְשֶׁמֶת (H8580, ‘barn owl / white owl’; Swete LXX πορφυρίωνα ‘purple swamphen’—remarkably, the exact same Hebrew word recurs in v. 30 for a puffing/hissing reptile, ‘chameleon,’ likely from נָשַׁם ‘breathe / hiss’); (2) הַקָּאָת (H6893, ‘desert owl’ or ‘pelican’; Swete LXX πελεκᾶνα; in Ps 102:7, Isa 34:11, and Zeph 2:14 it inhabits arid wilderness ruins); and (3) הָרָחָם (H7360, ‘carrion vulture / Egyptian vulture,’ Neophron percnopterus, cognate with Arabic raḫam; Swete LXX κύκνον ‘swan’). Mas1b is extant here."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LEV-11-P3",
+      "is_poetry": false,
+      "analytical": "and the stork, the heron according to its kind, and the hoopoe, and the bat.",
+      "literary": "the stork, the heron according to its kind, the hoopoe, and the bat.",
+      "dynamic": "the stork, every kind of heron, the hoopoe, and the bat.",
+      "exegetical_note": "Completes the twenty-item exclusion list of flying creatures: הַחֲסִידָה (H2624, ‘stork,’ Ciconia, traditionally linked to חֶסֶד for its devotion to its young; Swete LXX inserts an extra γλαῦκα before ἀρωδιόν ‘heron’), הָאֲנָפָה (H601, ‘heron’—OSHB prints generic ‘unclean bird’; Swete LXX χαραδριόν ‘plover’—with לְמִינָהּ ‘according to its kind’), הַדּוּכִיפַת (H1744, ‘hoopoe,’ Upupa epops, crested insectivorous bird; Swete LXX ἔποπα; older traditional ‘lapwing’), and הָעֲטַלֵּף (H5847, ‘bat’; Swete LXX νυκτερίδα). TAXONOMIC NOTE: Including the bat under הָעוֹף (v. 13) reflects Hebrew phenomenological classification—עוֹף means ‘flying / winged creatures’ by ecological realm and locomotion (encompassing birds, bats, and winged insects in vv. 20–23), not the modern zoological class Aves. Mas1b is extant here."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LEV-11-P4",
+      "is_poetry": false,
+      "analytical": "Every swarming-thing of the flying-creatures that goes on four—a detestable-thing it [is] to you.",
+      "literary": "All winged swarming creatures that walk on all fours are detestable to you.",
+      "dynamic": "All winged insects that walk on all fours are detestable to you.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (H5921, ‘on’) prints ‘forasmuch as.’ Launches Pericope 4 (vv. 20–23), governing winged insects (שֶׁרֶץ הָעוֹף, H8318 + H5775, lit. ‘swarming thing of flying creatures’; Swete LXX τὰ ἑρπετὰ τῶν πετεινῶν) as a general category of שֶׁקֶץ (‘detestable thing,’ H8263). The phenomenological phrase הַהֹלֵךְ עַל־אַרְבַּע (‘that goes on four’) describes insects moving close to the ground in quadruped-like gait—and specifically sets up the contrast in v. 21 for leaping orthopterans that walk on their four forward legs while keeping two enlarged saltatorial hind legs raised above them. Mas1b is extant here."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LEV-11-P4",
+      "is_poetry": false,
+      "analytical": "However, this you may eat from every swarming-thing of the flying-creatures that goes on four: that which has [to it] jointed-legs above its feet, to leap with them upon the earth.",
+      "literary": "Yet among all the winged swarming creatures that walk on all fours you may eat those that have jointed legs above their feet, with which to leap on the earth.",
+      "dynamic": "However, among winged insects that walk on all fours, you may eat those that have jointed legs above their feet for hopping on the ground.",
+      "exegetical_note": "WLC opens a paragraph break marking the permitted locust exception (אַךְ ‘however,’ H389). MAJOR MASORETIC KETIV/QERE (לא / לוֹ): One of fifteen celebrated לא/לוֹ Ketiv/Qere pairs in the Hebrew Bible (cf. Exod 21:8; Isa 9:2; Ps 100:3). Consonantal Ketiv reads אֲשֶׁר־לֹא (‘which does NOT have jointed legs’), which would flatly contradict both the restrictive exception (‘these you may eat’) and the immediately following purpose infinitive לְנַתֵּר בָּהֵן (‘to leap with them’). Following CHARTER.md §5.2, all three tiers adopt the Masoretic Qere אֲשֶׁר־לוֹ (‘which has [to it]’), decisively confirmed by Swete LXX (ἔχει σκέλη ἀνώτερον τῶν ποδῶν αὐτοῦ πηδᾷν ἐν αὐτοῖς ἐπὶ τῆς γῆς), Samaritan Pentateuch (לו), and Mas1b (MasLevᵇ, extant at 11:15–21, reading consonantal לו). THREE OSHB OVERRIDES: Piel infinitive construct לְנַתֵּר (נָתַר H5425) prints homograph H5425a gloss ‘be free; loose; unfasten’—must be overridden to H5425b ‘to leap / hop’ (Swete LXX πηδᾷν)—and both tokens of עַל (H5921) print ‘forasmuch as.’ Dual כְרָעַיִם (כָּרָע H3767, ‘jointed upper legs / bent shanks’) anatomically pinpoints the elevated jumping hind legs of locusts and grasshoppers."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LEV-11-P4",
+      "is_poetry": false,
+      "analytical": "These from among them you may eat: the migratory-locust according to its kind, and the bald-locust according to its kind, and the cricket according to its kind, and the grasshopper according to its kind.",
+      "literary": "Of these you may eat: the migratory locust according to its kind, the bald locust according to its kind, the cricket according to its kind, and the grasshopper according to its kind.",
+      "dynamic": "Of these you may eat every kind of migratory locust, bald locust, cricket, and grasshopper.",
+      "exegetical_note": "Specifies four clean orthopteran families (each qualified by locked מִין H4327, ‘according to its kind’—providing an abundant desert protein source, cf. John the Baptist in Matt 3:4 / Mark 1:6): (1) הָאַרְבֶּה (H697, ‘migratory locust,’ cf. Exod 10:4; Swete LXX βροῦχον); (2) הַסָּלְעָם (H5556, absolute OT hapax, traditionally ‘bald locust’; Swete LXX ἀττάκην); (3) הַחַרְגֹּל (H2728, absolute OT hapax, ‘cricket’—avoiding archaic ‘beetle’; Swete LXX ἀκρίδα); and (4) הֶחָגָב (H2284, ‘grasshopper / locust,’ cf. Num 13:33; Swete LXX ὀφιομάχην ‘serpent-fighter’). Exact sub-species distinctions among the four orthopterans remain uncertain. VERIFIED QUMRAN WITNESS: 2Q5 (2QpaleoLev, Paleo-Hebrew, DJD III) is extant here (strictly 11:22, 24–29); Mas1b has a lacuna at 11:22."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LEV-11-P4",
+      "is_poetry": false,
+      "analytical": "But every [other] swarming-thing of the flying-creatures which has [to it] four feet—a detestable-thing it [is] to you.",
+      "literary": "But all other winged swarming creatures that have four feet are detestable to you.",
+      "dynamic": "All other winged insects that walk on four feet are detestable to you.",
+      "exegetical_note": "Closing summary of Pericope 4 excluding all winged insects other than the leaping locust families of vv. 21–22 (sixth occurrence of שֶׁקֶץ H8263 in ch. 11; dual רַגְלָיִם ‘feet,’ רֶגֶל H7272, Swete LXX τέσσαρες πόδες). Mas1b resumes here (extant 11:23–40), while 2Q5 has a lacuna at 11:23."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "LEV-11-P5",
+      "is_poetry": false,
+      "analytical": "And by these you shall become unclean: everyone touching their carcass shall be unclean until the evening,",
+      "literary": "By these you shall become unclean: whoever touches their carcass shall be unclean until the evening,",
+      "dynamic": "The following animals will make you ceremonially unclean: anyone who touches their carcass will be unclean until evening,",
+      "exegetical_note": "Opens Pericope 5 (vv. 24–28), shifting from dietary exclusions to carcass-contact ritual contagion. Demonstrative וּלְאֵלֶּה (‘and by these’) points forward cataphorically to the two classes of unclean quadrupeds specified immediately in vv. 26–28 (hoofed non-ruminants/uncloven beasts and paw-walking carnivores), distinguishing them from flying insects (vv. 20–23) which do not convey carcass-touch defilement. Hithpael yiqtol תִּטַּמָּאוּ (טָמֵא H2930, ‘you shall become unclean’; Swete LXX μιανθήσεσθε) establishes the baseline duration of minor ritual impurity: עַד־הָעָרֶב (‘until the evening,’ i.e., sunset ending the current day). Both Mas1b (11:23–40) and 2Q5 (11:24–29) are extant here."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "LEV-11-P5",
+      "is_poetry": false,
+      "analytical": "and everyone carrying [any] of their carcass shall wash his garments and be unclean until the evening.",
+      "literary": "and whoever carries any part of their carcass shall wash his garments and be unclean until the evening.",
+      "dynamic": "and anyone who picks up any part of their carcass must wash his clothes and will remain unclean until evening.",
+      "exegetical_note": "OSHB OVERRIDE: Piel yiqtol יְכַבֵּס (כָּבַס H3526, ‘wash [clothes]’ by treading/scrubbing; Swete LXX πλυνεῖ) prints erroneous gloss ‘highway of fuller’s.’ Demonstrates graded contagion: passive touching (נָגַע, v. 24) imparts evening-length impurity without laundering, whereas actively lifting or carrying any part of a carcass (הַנֹּשֵׂא מִנִּבְלָתָם, נָשָׂא H5375 + partitive מִן) requires laundering one’s garments (בְּגָדָיו, בֶּגֶד H899) in addition to remaining unclean until evening. Both Mas1b and 2Q5 are extant here."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "LEV-11-P5",
+      "is_poetry": false,
+      "analytical": "As for every beast that [it, f.] [is] parting a hoof, yet a cleft it [f.] is not cleaving, and cud it [f.] is not bringing up—unclean they [are] to you; everyone touching them shall be unclean.",
+      "literary": "Every animal that parts the hoof yet does not have a cloven hoof, or does not chew the cud, is unclean to you; everyone who touches them shall be unclean.",
+      "dynamic": "Every animal that has a split hoof that is not completely divided, or that does not chew the cud, is unclean for you; anyone who touches their carcasses will be unclean.",
+      "exegetical_note": "Third Pentateuchal Qere Perpetuum הִוא (token #4, written consonantal הוא, pointed הִוא 3fs) in Leviticus 11, agreeing with feminine בְּהֵמָה. OSHB TAG ANOMALY: OSHB transposes the Strong’s/lemma tags of tokens #7 and #9, tagging noun וְשֶׁסַע (‘cleft’) under verb H8156 and participle שֹׁסַעַת (‘cleaving’) under noun H8157. Encompasses single-hoofed beasts (horses, donkeys, mules) as well as camels and pigs (since Hebrew conjunctive וְ between parallel negative clauses carries inclusive ‘or’ force). Notice MT’s concise כָּל־הַנֹּגֵעַ בָּהֶם יִטְמָא (‘everyone touching them shall be unclean’—implicitly referring to their carcasses from vv. 24–25, clarified in ODV), which Swete LXX explicitly expands to πᾶς ὁ ἁπτόμενος τῶν θνησιμαίων αὐτῶν ἀκάθαρτος ἔσται ἕως ἑσπέρας (‘whoever touches their carcasses shall be unclean until evening’); Swete LXX also omits the negative before ὀνυχίζει. Both Mas1b and 2Q5 are extant here."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "LEV-11-P5",
+      "is_poetry": false,
+      "analytical": "And everything walking on its paws among every wild-animal that walks on four—unclean they [are] to you; everyone touching their carcass shall be unclean until the evening,",
+      "literary": "And all that walk on their paws, among all the animals that walk on all fours, are unclean to you; whoever touches their carcass shall be unclean until the evening,",
+      "dynamic": "Of all the animals that walk on all fours, those that walk on their paws are unclean for you; anyone who touches their carcass will be unclean until evening,",
+      "exegetical_note": "THREE OSHB OVERRIDES: Both tokens of עַל (H5921, ‘on’) print ‘forasmuch as,’ and הַחַיָּה (חַי H2416, ‘wild animal / animal’) prints ‘kinsfolk.’ Dual כַּפָּיו (כַּף H3709, lit. ‘hollow of palm / sole / paw’; Swete LXX ἐπὶ χειρῶν ‘on hands’) denotes padded, clawed quadrupeds (dogs, cats, lions, leopards, wolves, foxes, bears) rather than hoofed ungulates. VERIFIED TRIPLE ANCIENT WITNESS: Starting here (11:27–32), 11Q1 (11QpaleoLevᵃ, Paleo-Hebrew) is extant alongside Mas1b (11:23–40) and 2Q5 (11:24–29)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "LEV-11-P5",
+      "is_poetry": false,
+      "analytical": "and the one carrying their carcass shall wash his garments and be unclean until the evening; unclean they [are] to you.",
+      "literary": "and the one who carries their carcass shall wash his garments and be unclean until the evening; they are unclean to you.",
+      "dynamic": "and anyone who carries their carcass must wash his clothes and will remain unclean until evening. They are unclean for you.",
+      "exegetical_note": "OSHB OVERRIDE: Piel yiqtol יְכַבֵּס (כָּבַס H3526, ‘wash [clothes]’) prints ‘highway of fuller’s.’ Mirrors v. 25 verbatim for paw-walking animals (adding emphatic closing clause טְמֵאִים הֵמָּה לָכֶם ‘they are unclean to you,’ using longer 3mp pronoun הֵמָּה). Mas1b, 2Q5, and 11Q1 are all extant here."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "LEV-11-P6",
+      "is_poetry": false,
+      "analytical": "And this [is] to you the unclean among the swarming-things that swarm upon the earth: the mole-rat [weasel], and the mouse, and the great-lizard [spiny-tailed-lizard] according to its kind,",
+      "literary": "And these are unclean to you among the swarming creatures that swarm on the earth: the mole rat, the mouse, the great lizard according to its kind,",
+      "dynamic": "Among the small creatures that scurry along the ground, these are unclean for you: the mole rat, the mouse, every kind of great lizard,",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 6 (vv. 29–38), enumerating eight small ground-swarming creatures (שֶׁרֶץ הַשֹּׁרֵץ עַל־הָאָרֶץ, cognate noun H8318 + verb H8317; OSHB OVERRIDE: עַל H5921 prints ‘forasmuch as’) that commonly enter dwellings and whose carcasses impart severe domestic contamination (vv. 31–38). Lists the first three (exact ancient species identifications remain partly uncertain): (1) הַחֹלֶד (H2467, OT hapax, cognate with Arabic ḫuld, Palestinian blind ‘mole rat,’ Spalax ehrenbergi; Swete LXX γαλῆ ‘weasel’); (2) הָעַכְבָּר (H5909, ‘mouse / rodent,’ cf. 1 Sam 6:4–5; Isa 66:17; Swete LXX μῦς); and (3) הַצָּב (H6632b, OT hapax in this sense, cognate with Arabic ḍabb, ‘great lizard / spiny-tailed lizard,’ Uromastyx aegyptia; Swete LXX κροκόδειλος χερσαῖος ‘land crocodile’) with לְמִינֵהוּ (‘according to its kind’). Mas1b, 2Q5 (final extant verse of 2Q5), and 11Q1 are all extant here."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "LEV-11-P6",
+      "is_poetry": false,
+      "analytical": "and the gecko, and the monitor-lizard, and the wall-lizard, and the skink, and the chameleon.",
+      "literary": "the gecko, the monitor lizard, the wall lizard, the skink, and the chameleon.",
+      "dynamic": "the gecko, the monitor lizard, the wall lizard, the skink, and the chameleon.",
+      "exegetical_note": "Completes the eight household-contaminating land swarmers with five rare reptile names—four absolute OT hapaxes plus one term shared with v. 18 (exact species assignments among these Palestinian lizards remain scholarly approximations): (1) הָאֲנָקָה (H604, OT hapax, from אָנַק ‘groan / cry,’ evocative of the vocalizing house ‘gecko’; Swete LXX μυγαλῆ ‘shrew-mouse’); (2) הַכֹּחַ (H3581b, OT hapax homograph—distinct from H3581a ‘strength’; desert ‘monitor lizard,’ Varanus; Swete LXX χαμηλέων ‘chameleon,’ which OSHB prints here); (3) הַלְּטָאָה (H3911, OT hapax, ‘wall lizard’; Swete LXX καλαβώτης); (4) הַחֹמֶט (H2546, OT hapax, ‘skink / sand lizard’; Swete LXX σαῦρα); and (5) הַתִּנְשָׁמֶת (H8580, pausal form of תִּנְשֶׁמֶת from v. 18, ‘chameleon,’ from נָשַׁם ‘puff / hiss’; Swete LXX ἀσπάλαξ ‘mole’). Mas1b and 11Q1 are extant here (2Q5 ended at 11:29)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "LEV-11-P6",
+      "is_poetry": false,
+      "analytical": "These [are] the unclean [ones] to you among all the swarming-things; everyone touching them in their death [when they are dead] shall be unclean until the evening.",
+      "literary": "These are unclean to you among all the swarming creatures; whoever touches them when they are dead shall be unclean until the evening.",
+      "dynamic": "Of all the swarming creatures, these are unclean for you. Anyone who touches them when they are dead will be unclean until evening.",
+      "exegetical_note": "Crucial temporal qualifier בְּמֹתָם (‘in their death / when they are dead,’ מָוֶת H4194; Swete LXX τεθνηκότων) restricts contact contamination strictly to dead carcasses of these eight creatures: a live gecko climbing a wall or a live mouse crossing a floor does not convey ritual defilement. Notice that among all land swarmers (בְּכָל־הַשָּׁרֶץ), only these eight transmit carcass impurity to persons and household objects (vv. 32–38), while other creeping creatures are barred solely from food (vv. 41–43). Mas1b and 11Q1 are extant here."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "LEV-11-P6",
+      "is_poetry": false,
+      "analytical": "And anything upon which [one] of them falls in their death shall be unclean—from any article of wood, or garment, or skin [leather], or sackcloth, any article with which work is done; into the water it shall be brought, and it shall be unclean until the evening, and [then] it shall be clean.",
+      "literary": "And anything on which one of them falls when it is dead shall be unclean, whether an article of wood, or a garment, or leather, or sackcloth—any article used for work. It shall be put into water and shall be unclean until the evening; then it shall be clean.",
+      "dynamic": "If any of them dies and falls on something, that object will become unclean—whether it is an article of wood, clothing, leather, or sackcloth, any tool or item used for work. It must be immersed in water and will remain unclean until evening; then it will be clean.",
+      "exegetical_note": "FOUR OSHB OVERRIDES: עָלָיו (H5921, ‘on / upon’) prints ‘forasmuch as,’ and all three occurrences of conjunction אוֹ (H176, ‘or’) print erroneous homograph gloss ‘desire.’ Prescribes decontamination for reusable household items crafted from wood (כְּלִי־עֵץ), woven fabric (בֶגֶד), tanned hide/leather (עוֹר H5785), or coarse goat-hair sackcloth (שָׂק H8242)—summarized as any functional utensil with which work is performed (כָּל־כְּלִי אֲשֶׁר־יֵעָשֶׂה מְלָאכָה בָּהֶם, Niphal of עָשָׂה + מְלָאכָה H4399). Hophal yiqtol בַּמַּיִם יוּבָא (בּוֹא H935, lit. ‘shall be brought into the water’; Swete LXX εἰς ὕδωρ βαφήσεται ‘shall be dipped into water’) mandates full water immersion followed by waiting until evening, after which the article is restored to clean status (וְטָהֵר, טָהֵר H2891). Mas1b and 11Q1 (final extant verse of 11Q1 in ch. 11) are extant here."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "LEV-11-P6",
+      "is_poetry": false,
+      "analytical": "And any vessel of earthenware into whose midst [inside] [one] of them falls—everything that [is] in its midst [inside] shall be unclean, and it you shall break.",
+      "literary": "If one of them falls into any earthenware vessel, everything inside it shall be unclean, and you shall break the vessel.",
+      "dynamic": "If one of them falls into a clay pot, everything inside it becomes unclean, and you must shatter the pot.",
+      "exegetical_note": "Contrasts porous, inexpensive unglazed clay pottery (כְּלִי־חֶרֶשׂ, חֶרֶשׂ H2789; Swete LXX σκεῦος ὀστράκινον) with the washable wood, cloth, and leather articles of v. 32. Because unglazed earthenware absorbs moisture and impurity internally (אֶל־תּוֹכוֹ ‘into its interior’), mere water immersion cannot purify it (cf. 6:21 [Eng 6:28]; 15:12): its contents become unclean and the pot itself must be shattered (Qal active 2mp תִשְׁבֹּרוּ, שָׁבַר H7665; Swete LXX passive συντριβήσεται ‘shall be shattered’). Mas1b is extant here."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "LEV-11-P6",
+      "is_poetry": false,
+      "analytical": "Any of the food that is eaten, upon which water comes, shall be unclean; and any drink that is drunk in any [such] vessel shall be unclean.",
+      "literary": "Any food that may be eaten, if water comes upon it, shall be unclean; and any drink that may be drunk in any such vessel shall be unclean.",
+      "dynamic": "Any edible food inside it that has water on it becomes unclean, and any liquid that could be drunk from any such container becomes unclean.",
+      "exegetical_note": "OSHB OVERRIDE: עָלָיו (H5921, ‘on / upon’) prints ‘forasmuch as.’ Qualifies the contaminated contents of v. 33 (and prepares for the seed-grain rule in vv. 37–38) by introducing the fundamental purity principle of moisture as a conductor of impurity: solid edible food (הָאֹכֶל אֲשֶׁר יֵאָכֵל, H400 + Niphal of אָכַל) becomes susceptible to defilement once water has come upon it (אֲשֶׁר יָבוֹא עָלָיו מַיִם), whereas any potable liquid (מַשְׁקֶה H4945, ‘drink,’ Niphal יִשָּׁתֶה) in any such contaminated container (בְּכָל־כְּלִי; Swete LXX ἐν παντὶ ἀγγίῳ) immediately becomes unclean. Mas1b is extant here."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "LEV-11-P6",
+      "is_poetry": false,
+      "analytical": "And anything upon which [part] of their carcass falls shall be unclean—an oven or a cooking-stove [dual] shall be broken-down; unclean they [are], and unclean they shall be to you.",
+      "literary": "Everything on which any part of their carcass falls shall be unclean; an oven or a cooking stove shall be broken down, for they are unclean and shall remain unclean to you.",
+      "dynamic": "Anything that part of their carcass falls on becomes unclean. A clay oven or cooking stove must be smashed; they are unclean and will remain unclean for you.",
+      "exegetical_note": "OSHB OVERRIDE: עָלָיו (H5921, ‘on / upon’) prints ‘forasmuch as.’ Extends the porous-clay destruction rule (v. 33) to stationary domestic earthenware baking installations: תַּנּוּר (H8574, cylindrical clay baking oven; Swete LXX κλίβανοι) and dual כִירַיִם (כִּיר H3600, absolute OT hapax, twin-ring clay hearth / cooking pot-stand; Swete LXX κυθρόποδες). Singular Hophal yiqtol יֻתָּץ (נָתַץ H5422, ‘shall be pulled/broken down’) governs both clay fixtures collectively, followed by emphatic plural predicate adjectives affirming that they cannot be salvaged by washing. Mas1b is extant here."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "LEV-11-P6",
+      "is_poetry": false,
+      "analytical": "However, a spring or a cistern, a gathering of water, shall be clean; yet [the one] touching their carcass shall be unclean.",
+      "literary": "However, a spring or a cistern holding a pool of water shall remain clean, but whoever touches their carcass shall be unclean.",
+      "dynamic": "However, a spring or a cistern that holds a supply of water remains clean, though anyone who touches the carcass inside it will be unclean.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Construct noun מִקְוֵה (H4723) prints erroneous homograph H4723a gloss ‘hope’—must be overridden to H4723b ‘gathering / collection / pool [of water]’ (from קָוָה II ‘gather together,’ echoing Gen 1:9–10 מִקְוֵה הַמַּיִם; Swete LXX συναγωγῆς ὕδατος, which later gave rise to the rabbinic ritual immersion pool, mikveh)! Restrictive אַךְ (‘however / nevertheless,’ H389) provides a vital survival exception in arid Israel: unlike standing liquid inside a portable pot (v. 34), a flowing spring (מַעְיָן H4599) or rock-cut cistern (בוֹר H953) holding a large gathered body of water cannot be defiled if a dead lizard or mouse falls in—only the person who touches the carcass while extracting it becomes unclean (וְנֹגֵעַ בְּנִבְלָתָם יִטְמָא). Mas1b is extant here."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "LEV-11-P6",
+      "is_poetry": false,
+      "analytical": "And if [part] of their carcass falls upon any sowing seed which is to be sown, clean it [is].",
+      "literary": "If any part of their carcass falls on any seed grain that is to be sown, it remains clean;",
+      "dynamic": "If a carcass falls on dry seed that is to be planted, the seed remains clean.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (H5921, ‘on / upon’) prints ‘forasmuch as.’ Showcases an emphatic triple Hebrew paronomasia on the root זרע: זֶרַע (H2233, ‘seed’) + rare noun זֵרוּעַ (H2221, ‘sowing / seed-grain,’ occurring only here and Isa 61:11) + Niphal yiqtol יִזָּרֵעַ (זָרַע H2232, ‘is to be sown’; mirrored in Swete LXX σπέρμα σπόριμον ὃ σπαρήσεται). Stored dry planting seed resists impurity even if a dead rodent or lizard falls onto the grain heap (protecting the agrarian food supply), setting up the direct moisture contrast in v. 38. Mas1b is extant here."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "LEV-11-P6",
+      "is_poetry": false,
+      "analytical": "But if water is put upon seed and [part] of their carcass falls upon it, unclean it [is] to you.",
+      "literary": "but if water has been put on the seed and any part of their carcass falls on it, it is unclean to you.",
+      "dynamic": "But if water has been poured on the seed and a carcass falls on it, the seed is unclean for you.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Both עַל and עָלָיו (H5921, ‘on / upon’) print ‘forasmuch as.’ Applies the moisture-conductivity principle (v. 34) to seed grain: once water has been poured or applied (Hophal yiqtol יֻתַּן־מַיִם, נָתַן H5414; Swete LXX ἐπιχυθῇ ὕδωρ)—whether soaking grain for food preparation or dampening it for germination—contact with a dead swarmer renders the moistened seed unclean. Mas1b is extant here."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "LEV-11-P7",
+      "is_poetry": false,
+      "analytical": "And if [one] dies from the beasts [animals] which [is] to you for food, the one touching its carcass shall be unclean until the evening.",
+      "literary": "And if any animal that you may eat dies, whoever touches its carcass shall be unclean until the evening.",
+      "dynamic": "If an animal that you are permitted to eat dies on its own, anyone who touches its carcass will be unclean until evening.",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 7 (vv. 39–43), addressing the carcass of an otherwise CLEAN edible quadruped (הַבְּהֵמָה אֲשֶׁר־הִיא לָכֶם לְאָכְלָה, using plene 3fs pronoun הִיא rather than Qere Perpetuum הִוא as in vv. 6, 26) that dies of natural causes or predation rather than proper blood-draining slaughter (cf. 17:15; 22:8; Deut 14:21). Even a clean species’ unslaughtered carcass transmits death-sphere impurity until evening upon contact. Mas1b is extant here."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "LEV-11-P7",
+      "is_poetry": false,
+      "analytical": "And the one eating from its carcass shall wash his garments and be unclean until the evening; and the one carrying its carcass shall wash his garments and be unclean until the evening.",
+      "literary": "Whoever eats any of its carcass shall wash his garments and be unclean until the evening, and whoever carries its carcass shall wash his garments and be unclean until the evening.",
+      "dynamic": "Anyone who eats any of its carcass must wash his clothes and will be unclean until evening, and anyone who carries its carcass must also wash his clothes and will be unclean until evening.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Both occurrences of Piel yiqtol יְכַבֵּס (כָּבַס H3526, ‘wash [clothes]’) print erroneous gloss ‘highway of fuller’s.’ Parallels vv. 25 and 28 while adding the case of eating (וְהָאֹכֵל מִנִּבְלָתָהּ—e.g., inadvertently or in dire hunger; 17:15 additionally prescribes bathing in water). SWETE LXX EXPANSION: Swete LXX appends καὶ λούσεται ὕδατι (‘and shall bathe in water’) to the second clause (carrying the carcass), harmonizing toward 17:15. Final extant verse of Mas1b (11:23–40); ZERO Qumran or Masada manuscripts survive for 11:41–47."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "LEV-11-P7",
+      "is_poetry": false,
+      "analytical": "And every swarming-thing that swarms upon the earth—a detestable-thing it [is]; it shall not be eaten.",
+      "literary": "Every swarming creature that swarms on the earth is detestable; it shall not be eaten.",
+      "dynamic": "Every creature that crawls or swarms on the ground is detestable; it must not be eaten.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (H5921, ‘on / upon’) prints ‘forasmuch as.’ Broadens the legislation beyond the eight household-defiling swarmers (vv. 29–30) into a comprehensive dietary prohibition banning ALL ground-swarming creatures (כָּל־הַשֶּׁרֶץ הַשֹּׁרֵץ עַל־הָאָרֶץ) as שֶׁקֶץ (‘detestable thing,’ H8263, seventh of 8× in ch. 11; Niphal yiqtol לֹא יֵאָכֵל ‘it shall not be eaten’). Swete LXX adds ἔσται ὑμῖν (‘shall be to you’) after βδέλυγμα τοῦτο. ZERO Qumran or Masada fragments survive for 11:41–47."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "LEV-11-P7",
+      "is_poetry": false,
+      "analytical": "Everything going upon [its] belly, and everything going upon four, up to everything multiplying feet among all the swarming-things that swarm upon the earth—you shall not eat them, for a detestable-thing they [are].",
+      "literary": "Whatever moves on its belly, and whatever walks on all fours, or whatever has many feet—all the swarming creatures that swarm on the earth—you shall not eat them, for they are detestable.",
+      "dynamic": "You must not eat any creature that moves along the ground, whether it slithers on its belly, walks on all fours, or has many feet; they are all detestable.",
+      "exegetical_note": "THREE OSHB OVERRIDES: All three tokens of עַל (H5921, ‘on / upon’) print ‘forasmuch as.’ MASORETIC SCRIBAL LANDMARK — TORAH LETTER MIDPOINT: In traditional Masoretic manuscripts, the vav of גָּחוֹן (H1512, ‘belly’—occurring ONLY twice in the entire Old Testament, here and Gen 3:14 of the cursed serpent!) is written as an enlarged vav (vav gedolah) marking the exact midpoint of the five books of the Torah by letter count (complementing the word-count midpoint דָּרֹשׁ | דָּרַשׁ at 10:16). Covers three exhaustive locomotion categories of ground swarmers: belly-movers (snakes, worms, slugs), four-footed creepers (lizards, rodents, amphibians), and many-footed invertebrates (עַד כָּל־מַרְבֵּה רַגְלַיִם, Hiphil construct of רָבָה H7235 ‘multiplying feet’—centipedes, millipedes, caterpillars, spiders; Swete LXX translates עַד כָּל as διὰ παντός ‘continually’). Eighth and final occurrence of שֶׁקֶץ (H8263) in ch. 11."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "LEV-11-P7",
+      "is_poetry": false,
+      "analytical": "Do not make your souls [yourselves] detestable by any swarming-thing that swarms, and you shall not defile yourselves by them so that you become defiled by them.",
+      "literary": "You shall not make yourselves detestable with any swarming creature that swarms, nor shall you defile yourselves with them, so that you become unclean through them.",
+      "dynamic": "Do not make yourselves detestable through any swarming creature. Do not defile yourselves with them or allow yourselves to become unclean by them.",
+      "exegetical_note": "Climactic transition linking external dietary taboos to Israel’s inward covenant identity: Piel jussive אַל־תְּשַׁקְּצוּ (שָׁקַץ H8262, third and final use in ch. 11 (fourth and final Leviticus use is 20:25), here factitive ‘do not make detestable’) takes אֶת־נַפְשֹׁתֵיכֶם (‘your souls / yourselves,’ plural of locked נֶפֶשׁ H5315) as direct object, reinforced by two reflexive/passive forms of טָמֵא (H2930)—Hithpael תִטַּמְּאוּ (‘defile yourselves’) and Niphal weqatal וְנִטְמֵתֶם (‘and become defiled,’ rare defective orthography omitting quiescent aleph, cf. 18:24). Swete LXX expands τοῖς ἕρπουσιν with ἐπὶ τῆς γῆς (‘on the earth’)."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "LEV-11-P8",
+      "is_poetry": false,
+      "analytical": "For I [am] YHWH your God; therefore you shall consecrate yourselves and be holy, for holy [am] I; and you shall not defile your souls [yourselves] with any swarming-thing that creeps upon the earth.",
+      "literary": "For I am Yahweh your God. Therefore consecrate yourselves and be holy, for I am holy. You shall not defile yourselves with any swarming creature that moves on the earth.",
+      "dynamic": "For I am Yahweh your God. Set yourselves apart and be holy, because I am holy. Do not defile yourselves through any swarming creature that crawls along the ground.",
+      "exegetical_note": "TWO OSHB OVERRIDES: אֱלֹהֵיכֶם (H430, ‘your God,’ first of 2× in ch. 11) prints ‘rulers; judges; angels,’ and עַל (H5921, ‘on / upon’) prints ‘forasmuch as.’ THEOLOGICAL CLIMAX OF LEVITICUS 11: Introduces for the very first time in Scripture the defining holiness refrain of Leviticus—וְהִתְקַדִּשְׁתֶּם וִהְיִיתֶם קְדֹשִׁים כִּי קָדוֹשׁ אָנִי (Hithpael weqatal of locked קָדַשׁ H6942 ‘consecrate yourselves’ + קָדוֹשׁ H6918 ‘holy’; echoed in 19:2; 20:7, 26 and cited in 1 Pet 1:16)—revealing that Israel’s dietary discipline is neither arbitrary taboo nor mere hygiene, but daily lived imitation of Yahweh’s transcendent holiness (imitatio Dei). Notice verb הָרֹמֵשׂ (רָמַשׂ H7430, ‘creeping / moving,’ echoing Gen 1:21, 26, 28, 30) and Piel jussive תְטַמְּאוּ (‘defile’). Swete LXX expands כִּי קָדוֹשׁ אָנִי to ὅτι ἅγιός εἰμι ἐγὼ Κύριος ὁ θεὸς ὑμῶν (‘for I am holy, the Lord your God’). Second of 3× H3068 tokens (יְהוָה)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "LEV-11-P8",
+      "is_poetry": false,
+      "analytical": "For I [am] YHWH, the one bringing you up from [the] land of Egypt to be to you for God; therefore you shall be holy, for holy [am] I.",
+      "literary": "For I am Yahweh who brought you up out of the land of Egypt to be your God; therefore you shall be holy, for I am holy.",
+      "dynamic": "For I am Yahweh, who brought you up out of the land of Egypt to be your God. Therefore, you must be holy, because I am holy.",
+      "exegetical_note": "OSHB OVERRIDE: לֵאלֹהִים (H430, ‘to be [your] God,’ second of 2× in ch. 11) prints ‘rulers; judges; angels.’ Anchors the holiness imperative directly in gracious Exodus redemption and covenant adoption: Yahweh uniquely describes himself with Hiphil participle הַמַּעֲלֶה (‘the one bringing you up,’ עָלָה H5927—the sole Leviticus occurrence of this Exodus verb, contrasting with הוֹצִיא ‘brought out’ in 19:36; 22:33; 25:38, 42, 55; 26:13, 45) so as ‘to be your God’ (לִהְיֹת לָכֶם לֵאלֹהִים, echoing Gen 17:7–8; Exod 6:7; 29:45). Holiness is thus Israel’s grateful covenant response to prior divine deliverance, not a means of earning it. Swete LXX again expands final אָנִי to ἐγὼ Κύριος. Third and final H3068 token (יְהוָה) in ch. 11."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "LEV-11-P8",
+      "is_poetry": false,
+      "analytical": "This [is the] instruction [law] of the beast, and the flying-creature, and every living creature [soul] that moves in the waters, and for every creature [soul] that swarms upon the earth,",
+      "literary": "This is the law concerning the land animals, the birds, every living creature that moves in the waters, and every creature that swarms on the earth,",
+      "dynamic": "These are the regulations concerning land animals, birds, every living creature that moves in the water, and every creature that swarms on the ground,",
+      "exegetical_note": "TWO OSHB OVERRIDES: הַחַיָּה (חַי H2416, ‘living’) prints ‘kinsfolk,’ and עַל (H5921, ‘on / upon’) prints ‘forasmuch as.’ Formal closing colophon (זֹאת תּוֹרַת, locked תּוֹרָה H8451, ‘instruction [law]’; Swete LXX οὗτος ὁ νόμος) summarizing all four ecological realms covered in ch. 11—land animals (הַבְּהֵמָה), flying creatures (הָעוֹף), aquatic living creatures (נֶפֶשׁ הַחַיָּה הָרֹמֶשֶׂת בַּמָּיִם), and ground swarmers (נֶפֶשׁ הַשֹּׁרֶצֶת עַל־הָאָרֶץ)—deliberately recapitulating the zoological vocabulary of Genesis 1:20–25."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "LEV-11-P8",
+      "is_poetry": false,
+      "analytical": "to separate [distinguish] between the unclean and the clean, and between the living-creature that may be eaten and the living-creature that shall not be eaten.’”",
+      "literary": "to make a distinction between the unclean and the clean, and between the living creature that may be eaten and the living creature that may not be eaten.’”",
+      "dynamic": "so that you can distinguish between the unclean and the clean, and between the living creatures that may be eaten and those that must not be eaten.’”",
+      "exegetical_note": "TWO OSHB OVERRIDES: Both occurrences of הַחַיָּה (חַי H2416, ‘living creature’) print erroneous homograph gloss ‘kinsfolk.’ Crowns the dietary code with the signature Priestly creation verb לְהַבְדִּיל (Hiphil infinitive construct of locked בָּדַל H914, ‘separate / distinguish’; Swete LXX διαστεῖλαι), directly uniting the priestly mandate of 10:10 with God’s primordial ordering work of separation in Gen 1:4–18: by discerning between unclean and clean at every meal, Israel participates daily in the Creator’s ordered holiness. Niphal participle הַנֶּאֱכֶלֶת (‘that may be eaten’) balances Niphal yiqtol אֲשֶׁר לֹא תֵאָכֵל (‘that shall not be eaten’; Swete LXX renders הַחַיָּה twice as τῶν ζωογονούντων ‘creatures that bring forth life’). Closes the nested divine quotation opened in 11:2."
+    }
+  ]
+}

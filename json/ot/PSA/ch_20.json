@@ -1,0 +1,113 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 20,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-20-P1",
+      "title": "Congregational Intercession for the King on the Eve of Battle",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "PSA-20-P2",
+      "title": "Assurance of Yahweh’s Victory for His Anointed Over Chariots and Horses",
+      "start_verse": 7,
+      "end_verse": 10
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-20-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster]. A psalm of David.",
+      "literary": "For the choirmaster. A psalm of David.",
+      "dynamic": "For the choir director. A psalm of David.",
+      "exegetical_note": "Masoretic paragraph start; standalone prose superscription (MT 20:1 [EV heading], shifting English versification by one throughout: MT 20:2–10 = EV 20:1–9; Swete 19:1–10). Royal pre-battle liturgy pairing directly with victory thanksgiving Psalm 21, containing 5 occurrences of יְהוָה (vv. 2, 6, 7, 8, 10) and 1 occurrence of סֶלָה (v. 4). Identical tripartite Davidic heading to Ps 19:1: לַמְנַצֵּחַ (BDB נָצַח I, ‘for the choirmaster/director,’ H5329; Swete Εἰς τὸ τέλος), מִזְמוֹר (‘a psalm,’ H4210), and לְדָוִד (‘of David’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-20-P1",
+      "is_poetry": true,
+      "analytical": "May YHWH answer you in [the] day of distress;\nmay [the] name of [the] God of Jacob set-you-on-high.",
+      "literary": "May Yahweh answer you in the day of distress;\nmay the name of the God of Jacob set you safely on high.",
+      "dynamic": "May Yahweh answer you in your day of trouble;\nmay the name of the God of Jacob lift you high out of reach.",
+      "exegetical_note": "EV 20:1; Swete 19:2. Launches the congregation’s liturgical intercession for the Davidic king departing for battle (vv. 2–6; 1st of 5× H3068 in ch. 20). Both yiqtols carry jussive/optative force (matched by Swete optatives Ἐπακούσαι … ὑπερασπίσαι): יַעַנְךָ (BDB עָנָה I, ‘answer you,’ H6030) in בְּיוֹם צָרָה (BDB צָרָה I, ‘day of distress/straits,’ H6869) and Piel יְשַׂגֶּבְךָ (שָׂגַב, ‘set on high out of reach, fortify,’ H7682, 20× OT, 7× Psalms, cognate with מִשְׂגָּב in Ps 18:3). Initiates the psalm’s unifying ‘Name’ theology (שֵׁם, BDB שֵׁם I, H8034; followed by a Masoretic paseq, recurring in vv. 6 and 8), invoking אֱלֹהֵי יַעֲקֹב (‘the God of Jacob’)—a covenantal title evoking Yahweh’s deliverance of Jacob in distress (Gen 35:3)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-20-P1",
+      "is_poetry": true,
+      "analytical": "May he send your help from [the] sanctuary,\nand from Zion may he sustain you.",
+      "literary": "May he send you help from the sanctuary,\nand sustain you out of Zion.",
+      "dynamic": "May he send you help from his sanctuary\nand strengthen you from Zion.",
+      "exegetical_note": "EV 20:2; Swete 19:3. Tight chiastic bicolon (verb–object–source // source–verb) grounding military aid not in human might but in Yahweh’s enthroned presence on Mount Zion. Anarthrous מִקֹּדֶשׁ (קֹדֶשׁ, ‘holiness / sanctuary,’ H6944; Swete ἐξ ἁγίου) parallels מִצִּיּוֹן (‘from Zion,’ H6726), pairing עֶזְרְךָ (BDB עֵזֶר I, ‘your help,’ H5828) with יִסְעָדֶךָּ (סָעַד, ‘support, sustain, uphold,’ H5582, 12× OT, 6× Psalms, echoing Ps 18:36)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-20-P1",
+      "is_poetry": true,
+      "analytical": "May he remember all your offerings,\nand your burnt-offering may he regard-as-fat.\nSelah",
+      "literary": "May he call to mind all your grain offerings,\nand deem your burnt offering rich with favor.\nSelah",
+      "dynamic": "May he remember all your grain offerings\nand accept your burnt offering with delight.\nSelah",
+      "exegetical_note": "EV 20:3; Swete 19:4. Reflects Israel’s pre-battle sanctuary ritual in which the king presented offerings before marching out (cf. 1 Sam 7:9; 13:9). Pairs מִנְחֹתֶךָ (‘your grain/tribute offerings,’ H4503; Swete πάσης θυσίας σου) with וְעוֹלָתְךָ (BDB עֹלָה I, ‘your whole burnt offering,’ H5930; Swete τὸ ὁλοκαύτωμά σου). Vivid Piel יְדַשְּׁנֶה (דָּשֵׁן, ‘make fat, regard as rich/fat, reduce to fat-ashes,’ H1878, 11× OT, 2× Psalms; carrying a rare cohortative/paragogic -eh ending; Swete πιανάτω ‘make fat’) prays that Yahweh will deem the sacrifice rich and consume it favorably. Closes with סֶלָה (‘Selah,’ H5542, 9th of 71 occurrences in Psalms, sole occurrence in Ps 17–20; Swete διάψαλμα), marking a liturgical pause during the offering ceremony."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-20-P1",
+      "is_poetry": true,
+      "analytical": "May he grant to you according-to your heart,\nand all your counsel [plan] may he fulfill.",
+      "literary": "May he grant the desire of your heart,\nand bring every counsel of yours to fulfillment.",
+      "dynamic": "May he grant what your heart desires\nand make every one of your plans succeed.",
+      "exegetical_note": "EV 20:4; Swete 19:5. Chiastic blessing petitioning alignment between the anointed king’s battle strategy and Yahweh’s sovereign favor: כִלְבָבֶךָ (‘according to your heart,’ H3824, encompassing mind, resolve, and desire) parallels כָּל־עֲצָתְךָ (‘all your counsel/plan/strategy,’ H6098; Swete πᾶσαν τὴν βουλήν σου) with Piel יְמַלֵּא (‘may he fill/fulfill,’ H4390, repeated immediately in v. 6c)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-20-P1",
+      "is_poetry": true,
+      "analytical": "Let us shout-for-joy in your salvation,\nand in [the] name of our God let us lift-banners;\nmay YHWH fulfill all your petitions.",
+      "literary": "Let us raise a shout of joy at your victory,\nand lift high our standards in the name of our God!\nMay Yahweh bring all your requests to pass.",
+      "dynamic": "Then we will shout with joy over your victory\nand raise our banners high in the name of our God!\nMay Yahweh answer every single request you make.",
+      "exegetical_note": "EV 20:5; Swete 19:6. Concludes the congregation’s intercession (2nd of 5× H3068 in ch. 20) with two 1cp cohortatives anticipating triumph: נְרַנְּנָה (רָנַן, ‘give a ringing shout of joy,’ H7442; followed by a Masoretic paseq) over בִּישׁוּעָתֶךָ (‘your salvation/victory,’ H3444) and denominative נִדְגֹּל (דָּגַל, ‘raise/carry battle banners/standards,’ H1713, occurring only 4× OT: here and Song 5:10; 6:4, 10—evoking tribal war-standards from Num 2). Notably, Swete 19:6 renders μεγαλυνθησόμεθα (‘we will be magnified’), reading metathesized consonants נִגְדַּל (from גָּדַל ‘be great’). Rare closing noun מִשְׁאֲלוֹתֶיךָ (מִשְׁאָלָה, ‘requests, petitions,’ H4862) occurs only twice in the entire Old Testament—here and Ps 37:4."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-20-P2",
+      "is_poetry": true,
+      "analytical": "Now I know that YHWH has saved his anointed-one;\nhe will answer him from [the] heavens of his holiness\nwith [the] mighty-deeds of [the] salvation of his right-hand.",
+      "literary": "Now I know that Yahweh rescues his anointed one;\nout of his sacred heavens he will answer him\nwith mighty deeds of salvation from his right hand.",
+      "dynamic": "Now I know for certain that Yahweh gives victory to his anointed king;\nhe answers him from his holy heavens\nwith the mighty, rescuing power of his right hand.",
+      "exegetical_note": "EV 20:6; Swete 19:7. Dramatic liturgical shift from communal 1cp (‘we,’ v. 6) to a solo 1cs voice (priest, prophet, or king) proclaiming assurance after receiving an oracle or sign of sacrifice acceptance (3rd of 5× H3068 in ch. 20; Masoretic paseq after הוֹשִׁיעַ). Emphatic עַתָּה יָדַעְתִּי (‘Now I know’) introduces prophetic-certainty Hiphil qatal הוֹשִׁיעַ (‘has saved / surely saves,’ H3467) over מְשִׁיחוֹ (‘his anointed one,’ H4899, 39× OT, 10× Psalms; Swete τὸν χριστὸν αὐτοῦ, linking directly back to Ps 18:51). Elevates the source of help from earthly Zion (v. 3) to מִשְּׁמֵי קָדְשׁוֹ (‘from his holy heavens,’ H8064 + H6944) armed with a triple construct chain בִּגְבֻרוֹת יֵשַׁע יְמִינוֹ (‘mighty deeds of salvation of his right hand,’ H1369 + H3468 + BDB יָמִין I H3225)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-20-P2",
+      "is_poetry": true,
+      "analytical": "These [boast] in chariots, and those in horses,\nbut we—in [the] name of YHWH our God we invoke [boast].",
+      "literary": "Some boast in chariots and some in horses,\nbut we invoke the name of Yahweh our God.",
+      "dynamic": "Some place their trust in chariots and some in warhorses,\nbut we boast in the name of Yahweh our God.",
+      "exegetical_note": "EV 20:7; Swete 19:8. Renowned confession of holy-war faith (4th of 5× H3068 in ch. 20; Masoretic paseq after וַאֲנַחְנוּ), resonating with the royal Torah prohibition against multiplying warhorses (Deut 17:16). Elliptical colon 1 omits the verb, carrying forward final Hiphil נַזְכִּיר (זָכַר, ‘cause to be remembered, invoke, boast in,’ H2142) across collective רֶכֶב (‘chariotry/chariots,’ H7393) and סוּסִים (BDB סוּס II, ‘horses,’ H5483). Swete 19:8 again renders μεγαλυνθησόμεθα (‘we will be magnified’), echoing v. 6."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-20-P2",
+      "is_poetry": true,
+      "analytical": "They—they have collapsed and fallen,\nbut we—we have risen and stood-upright [been restored].",
+      "literary": "They buckle and fall,\nwhile we rise, restored and upright.",
+      "dynamic": "They stumble to their knees and fall,\nbut we rise up and stand strong.",
+      "exegetical_note": "EV 20:8; Swete 19:9. Crisp antithetical battle-result bicolon contrasting emphatic pronouns הֵמָּה (‘They’) and וַאֲנַחְנוּ (‘but we’) through prophetic qatals depicting victory as already accomplished. Pairs כָּרְעוּ (‘bowed down, collapsed,’ H3766; Swete συνεποδίσθησαν ‘were fettered/tripped’) and וְנָפָלוּ (‘and fell,’ H5307) against קַּמְנוּ (‘we rose up,’ H6965) and Hithpolel wayyiqtol וַנִּתְעוֹדָד from BDB עוּד (‘return, repeat; Hithpolel: be restored, stand upright,’ H5749; Swete ἀνωρθώθημεν ‘we were set upright’—distinct from the denominative homograph עוּד ‘bear witness’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-20-P2",
+      "is_poetry": true,
+      "analytical": "O YHWH, save!\nMay the King answer us on [the] day of our calling!",
+      "literary": "Save, O Yahweh!\nMay the King answer us on the day we call!",
+      "dynamic": "Give victory, Yahweh!\nMay the King answer us whenever we call!",
+      "exegetical_note": "EV 20:9; Swete 19:10. Celebrated liturgical closing crux (5th of 5× H3068 in ch. 20) turning on the syntactic role of הַמֶּלֶךְ (‘the king,’ BDB מֶלֶךְ I, H4428). In Masoretic accentuation, the major divider (athnach) stands under Hiphil paragogic imperative הוֹשִׁיעָה (‘save!’ H3467—the exact liturgical cry behind Aramaic/Greek ‘Hosanna’ in Ps 118:25!), making הַמֶּלֶךְ the subject of 3ms יַעֲנֵנוּ (BDB עָנָה I, ‘may he answer us,’ H6030): ‘O Yahweh, save! May the King [Yahweh himself!] answer us on the day we call’ (primary tiers). Conversely, Swete 19:10 takes הַמֶּלֶךְ as the direct object of הוֹשִׁיעָה and turns the second verb into a 2ms imperative (Κύριε, σῶσον τὸν βασιλέα σου, καὶ ἐπάκουσον ἡμῶν ἐν ᾗ ἂν ἡμέρᾳ ἐπικαλεσώμεθά σε, ‘Lord, save your king, and hear us on whatever day we call upon you’)."
+    }
+  ]
+}

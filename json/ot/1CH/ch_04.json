@@ -1,0 +1,416 @@
+{
+  "book_code": "1CH",
+  "book_name": "1 Chronicles",
+  "chapter": 4,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1CH-04-P1",
+      "title": "Clans of Judah and the Prayer of Jabez",
+      "start_verse": 1,
+      "end_verse": 23
+    },
+    {
+      "id": "1CH-04-P2",
+      "title": "Descendants of Simeon",
+      "start_verse": 24,
+      "end_verse": 27
+    },
+    {
+      "id": "1CH-04-P3",
+      "title": "Towns and Expeditions of Simeon",
+      "start_verse": 28,
+      "end_verse": 43
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "[The] sons of Judah: Perez, Hezron, and Carmi, and Hur, and Shobal.",
+      "literary": "The sons of Judah were Perez, Hezron, Carmi, Hur, and Shobal.",
+      "dynamic": "The descendants of Judah included Perez, Hezron, Carmi, Hur, and Shobal.",
+      "exegetical_note": "Masoretic paragraph start (first of 7 in ch. 4: vv. 1, 3, 13, 15, 19, 24, 28). Chapter 4 overview: 43 strictly prose verses (0 poetic verses, 0 line breaks), 475 WLC tokens, 0× H3068, 0× H3069, 0× H136, 2× H430 (both in v. 10), 3 Masoretic Ketiv/Qere verses containing 3 pairs (vv. 7, 20, 41), and 43/43 verses aligned with the Greek Septuagint (Swete LXX, 1 Paralipomena, Codex Vaticanus [B]), with a major intra-verse Greek omission at v. 26. Rather than listing Judah’s immediate biological sons (already given in 2:3–4), v. 1 telescopes five successive generations of Judah’s primary clan line: Perez, his son Hezron, Carmi (corresponding to Chelubai/Caleb in 2:9, 18), Hur, and Shobal (cf. 2:19–20, 50). Swete LXX opens with Καὶ υἱοὶ Ἰούδα (‘And the sons of Judah’) and spells Hezron Ἁρσών."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And Reaiah son of Shobal fathered Jahath; and Jahath fathered Ahumai and Lahad. These [were the] clans of the Zorathites.",
+      "literary": "Reaiah son of Shobal fathered Jahath, and Jahath fathered Ahumai and Lahad. These were the clans of the Zorathites.",
+      "dynamic": "Reaiah son of Shobal was the father of Jahath, and Jahath was the father of Ahumai and Lahad. These were the clans of the Zorathites.",
+      "exegetical_note": "Resumes Shobal’s lineage from 2:52–53, where Reaiah (רְאָיָה, H7211, ‘Yahweh has seen’) appears under the variant form Haroeh (הָרֹאֶה). The Hiphil Qatal הוֹלִיד (‘fathered / begot,’ יָלַד H3205) is written plene on its first occurrence and defective (הֹלִיד) on its second. Gentilic singular collective הַצָּרְעָתִי (H6882, ‘the Zorathite[s]’) identifies the inhabitants of Zorah on the Judah–Dan border (cf. 2:53; Josh 15:33). Swete LXX renders the opening name Ῥαδὰ υἱὸς αὐτοῦ (‘Rhada his son’) and shifts the verb’s subject to Shobal (καὶ Σουβὰλ ἐγέννησεν τὸν Ἴεθ)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And these [were the sons of the] father of Etam: Jezreel, and Ishma, and Idbash; and [the] name of their sister [was] Hazzelelponi.",
+      "literary": "These were the sons of the father of Etam: Jezreel, Ishma, and Idbash; and the name of their sister was Hazzelelponi.",
+      "dynamic": "These were the descendants of the founder of Etam: Jezreel, Ishma, and Idbash. Their sister was named Hazzelelponi.",
+      "exegetical_note": "Masoretic paragraph start (#2 of 7). MT reads literally וְאֵלֶּה אֲבִי עֵיטָם (‘and these [of] the father of Etam’), an elliptical genealogical heading where ‘father of [a town]’ (אָב H1) denotes the clan founder or chief settler of Etam (עֵיטָם, H5862, a Judean town south of Bethlehem, 2 Chr 11:6; contrast Simeonite Etam in v. 32). Swete LXX reads καὶ οὗτοι υἱοὶ Αἰτάν (‘and these are the sons of Etan’), smoothing אֲבִי to בְּנֵי (‘sons of’). Hazzelelponi (הַצְלֶלְפּוֹנִי, H6753, retaining the prefixed definite article הַ) is one of several women highlighted in Judah’s genealogy (cf. 2:16, 26, 49; 4:5, 17–19); its etymology likely reflects ‘the shade turns toward me.’"
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And Penuel [was the] father of Gedor, and Ezer [the] father of Hushah. These [were the] sons of Hur, [the] firstborn of Ephrathah, [the] father of Bethlehem.",
+      "literary": "Penuel was the father of Gedor, and Ezer was the father of Hushah. These were the descendants of Hur, the firstborn of Ephrathah, the father of Bethlehem.",
+      "dynamic": "Penuel was the founder of Gedor, and Ezer was the founder of Hushah. These were the descendants of Hur, the firstborn son of Ephrathah and founder of Bethlehem.",
+      "exegetical_note": "Traces town-founding lineages (Gedor, Hushah, Bethlehem) back to Hur (חוּר, H2354), בְּכוֹר (‘firstborn,’ H1060) of Ephrathah (אֶפְרָתָה, H672, Caleb’s wife in 2:19, 50, whose name also became a regional designation for Bethlehem; cf. Ruth 4:11; Mic 5:1). As in 2:50–51, ‘father of’ (אֲבִי) links clan heads with Judahite hill-country towns; here Hur is styled ‘father of Bethlehem’ (בֵּית לָחֶם, H1035, whereas 2:51 applies the title to Hur’s son Salma). Swete LXX transcribes Bethlehem unusually as Βαιθλάδεν."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And to Ashhur [the] father of Tekoa there were two wives: Helah and Naarah.",
+      "literary": "Ashhur, the father of Tekoa, had two wives, Helah and Naarah.",
+      "dynamic": "Ashhur, the founder of Tekoa, had two wives named Helah and Naarah.",
+      "exegetical_note": "Returns to Ashhur (אַשְׁחוּר, H806), posthumous son of Hezron by Abijah (2:24) and founder (‘father’) of the Judean town of Tekoa (תְּקוֹעַ, H8620, south of Bethlehem). Hebrew possession syntax וּלְאַשְׁחוּר … הָיוּ שְׁתֵּי נָשִׁים (‘and to Ashhur … there were two wives’) introduces the dual maternal branches detailed in vv. 6–7. Swete LXX transmits Ashhur as Σαρὰ and the two wives as Ἁωδὰ and Θοαδά."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And Naarah bore to him Ahuzzam, and Hepher, and Temeni, and Haahashtari. These [were the] sons of Naarah.",
+      "literary": "Naarah bore him Ahuzzam, Hepher, Temeni, and Haahashtari. These were the sons of Naarah.",
+      "dynamic": "Naarah gave birth to Ahuzzam, Hepher, Temeni, and Haahashtari. These were the sons of Naarah.",
+      "exegetical_note": "Details the four sons of Ashhur’s wife Naarah (נַעֲרָה, H5292) via Qal wayyiqtol וַתֵּלֶד (‘and she bore,’ יָלַד H3205). The fourth name הָאֲחַשְׁתָּרִי (H326, ‘Haahashtari’) carries the Hebrew definite article הָ, suggesting a gentilic clan designation (possibly linked to Persian or southern Judahite clan nomenclature, or a compound name; compare תֵּימְנִי ‘Temeni,’ H8488). Swete LXX mistakenly attaches this brood to the first wife (Ἁωδά) and adds πάντες (‘all these’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Helah: Zereth, and Zohar, and Ethnan.",
+      "literary": "The sons of Helah were Zereth, Zohar, and Ethnan.",
+      "dynamic": "The sons of Helah were Zereth, Zohar, and Ethnan.",
+      "exegetical_note": "Contains Masoretic Ketiv/Qere pair #1 of 3 in ch. 4: the written Ketiv reads יצחר (‘Izhar,’ with initial yod and no conjunction), whereas the vocalized Qere reads וְצֹחַר (‘and Zohar,’ H6714, with prefixed conjunction vav). All three tiers follow the Masoretic Qere (‘Zohar’), which is also supported by Swete LXX (καὶ Σάαρ, ‘and Saar’; compare Zohar son of Simeon in Gen 46:10)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And Koz fathered Anub, and Zobebah, and [the] clans of Aharhel son of Harum.",
+      "literary": "Koz fathered Anub, Zobebah, and the clans of Aharhel son of Harum.",
+      "dynamic": "Koz was the father of Anub, Zobebah, and the clans of Aharhel son of Harum.",
+      "exegetical_note": "Introduces Koz (קוֹץ, H6976, ‘thorn’; distinct from the priestly family Hakkoz in 24:10) without an explicit patronymic linking him to v. 7—a terse archival seam typical of the Chronicler’s Judahite lists (though some older traditions read ‘and Coz’ as a fourth son of Helah in v. 7, or a separate Judean clan). Zobebah (הַצֹּבֵבָה, H6637) carries the definite article in MT. Swete LXX renders Aharhel son of Harum as ἀδελφοῦ Ῥηχὰβ υἱοῦ Ἱαρείμ (‘brother of Rechab son of Jareim’), splitting אֲחַרְחֵל into אָח (‘brother’) + רֵכָב."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "Now Jabez was more-honored than his brothers; and his mother called his name Jabez, saying, “Because I bore [him] in pain.”",
+      "literary": "Now Jabez stood in higher honor than his brothers; his mother had named him Jabez, saying, “Because I gave birth to him in pain.”",
+      "dynamic": "Jabez was more deeply respected than any of his brothers. His mother had named him Jabez because, as she said, “I gave birth to him in pain.”",
+      "exegetical_note": "Introduces the celebrated vignette of Jabez (יַעְבֵּץ, H3258; linked to the Judean scribal town of Jabez in 2:55). Niphal participle נִכְבָּד (כָּבַד H3513, ‘be weighty / honored’) with comparative מֵאֶחָיו denotes preeminent social and moral distinction (‘more honorable than his brothers’). His mother’s naming etiology plays on consonant metathesis between יַעְבֵּץ (root consonants ʿ-b-ṣ) and בְּעֹצֶב (‘in pain / sorrow,’ עֹצֶב II H6090; distinct from the homograph עֹצֶב I ‘idol’, and echoing Eve’s childbirth pain in Gen 3:16). Swete LXX transliterates the pun clumsily as Ἔτεκον ὡς γάβης (‘I bore as gabes’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And Jabez called to [the] God of Israel, saying, “If blessing you will bless me, and enlarge my border, and your hand be with me, and you act [to keep me] from harm so-as not to cause-me-pain!” And God brought-about that which he asked.",
+      "literary": "Jabez called out to the God of Israel, “If only you would truly bless me and widen my borders! May your hand remain with me, and act to shield me from harm, so that it causes me no pain.” And God brought to pass what he had asked.",
+      "dynamic": "Jabez prayed to the God of Israel, “If only you would richly bless me and expand my lands! Let your hand stay with me, and guard me from harm so that pain does not overtake me.” And God brought about what he asked.",
+      "exegetical_note": "Contains both occurrences of H430 (אֱלֹהִים, ‘God of Israel’ and ‘God’) in ch. 4 (0× H3068). Formatted as elevated prose conditional prayer rather than metered poetry. The opening אִם־בָּרֵךְ תְּבָרֲכֵנִי pairs an elliptical optative oath particle (אִם, ‘if only / oh that!’) with the Piel infinitive absolute + Yiqtol of בָּרַךְ (H1288, ‘blessing you will bless me’ = ‘bless me abundantly’). Four weqatal petitions ask for blessing, expanded territory (גְּבוּלִי, H1366), divine presence and power (‘your hand with me,’ יָד H3027), and deliverance from harm (וְעָשִׂיתָ מֵּרָעָה, lit. ‘and act [away] from evil/harm,’ רַע H7451) ‘so as not to cause me pain’ (לְבִלְתִּי עָצְבִּי, Qal infinitive construct of עָצַב I H6087 ‘pain, grieve’ + 1cs suffix—distinct from the homograph עָצַב II ‘shape, fashion’, and completing the paronomasia on יַעְבֵּץ from v. 9!). Swete LXX misreads מֵרָעָה as ‘knowledge’ (ποιήσῃς γνῶσιν τοῦ μὴ ταπεινῶσαί με, ‘make knowledge so as not to humble me’). The closing clause וַיָּבֵא אֱלֹהִים אֵת אֲשֶׁר־שָׁאָל (Hiphil of בּוֹא H935, ‘God brought about what he asked’) epitomizes the Chronicler’s theme that earnest prayer to Israel’s God receives immediate favor."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And Chelub, brother of Shuhah, fathered Mehir; he [was the] father of Eshton.",
+      "literary": "Chelub, the brother of Shuhah, fathered Mehir, who was the father of Eshton.",
+      "dynamic": "Chelub, the brother of Shuhah, was the father of Mehir, who was the father of Eshton.",
+      "exegetical_note": "Resumes fragmentary Judahite family notices with Chelub (כְּלוּב, H3620, distinct from Chelubai/Caleb in 2:9) brother of Shuhah (שׁוּחָה, H7746; possibly a variant of Hushah in v. 4). Swete LXX reads Χαλὲβ πατὴρ Ἀσχά (‘Caleb father of Achsah,’ harmonizing with the famous daughter of Caleb in 2:49; Josh 15:16–17)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And Eshton fathered Beth-rapha, and Paseah, and Tehinnah [the] father of Ir-nahash. These [were the] men of Recah.",
+      "literary": "Eshton fathered Beth-rapha, Paseah, and Tehinnah the father of Ir-nahash. These were the men of Recah.",
+      "dynamic": "Eshton was the father of Beth-rapha, Paseah, and Tehinnah, the founder of Ir-nahash. These were the men of Recah.",
+      "exegetical_note": "Combines personal and geographic clan names: Beth-rapha (בֵּית רָפָא, H1051, ‘house of Rapha’), Paseah (פָּסֵחַ, H6454), and Tehinnah founder (‘father’) of Ir-nahash (עִיר נָחָשׁ, H5904, ‘City of Nahash’ or ‘City of Copper/Serpent,’ rendered πόλεως Ναάς in Swete LXX). Recah (רֵכָה, H7397) is an otherwise unattested Judahite settlement; Swete LXX expands the end with ἀδελφοῦ Ἐσελὼν τοῦ Χενεζεί (‘brother of Eselon the Kenizzite’) and reads Ῥηχάβ (‘Rechab,’ cf. 2:55)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Kenaz: Othniel and Seraiah; and [the] sons of Othniel: Hathath.",
+      "literary": "The sons of Kenaz were Othniel and Seraiah, and the sons of Othniel were Hathath.",
+      "dynamic": "The sons of Kenaz were Othniel and Seraiah. Othniel’s descendants included Hathath.",
+      "exegetical_note": "Masoretic paragraph start (#3 of 7), introducing the Kenizzite line incorporated into Judah. Othniel (עָתְנִיאֵל, H6274, Swete Γοθονιήλ) is Israel’s first deliverer-judge and Caleb’s younger kinsman/son-in-law (Josh 15:17; Judg 1:13; 3:9). Plural construct וּבְנֵי עָתְנִיאֵל (‘and the sons of Othniel’) introduces only a single name in MT (חֲתַת, ‘Hathath,’ H2867; compare plural formula with one surviving name in 3:22; 4:15; some commentators also join Meonothai from v. 14 as a second son, though MT starts a fresh clause with וּמְעוֹנֹתַי)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And Meonothai fathered Ophrah; and Seraiah fathered Joab, [the] father of Ge-harashim, for craftsmen they were.",
+      "literary": "Meonothai fathered Ophrah; and Seraiah fathered Joab, the father of Ge-harashim, for they were craftsmen.",
+      "dynamic": "Meonothai was the father of Ophrah, and Seraiah was the father of Joab, the founder of Ge-harashim (that is, the Valley of Craftsmen), because they were skilled artisans.",
+      "exegetical_note": "Preserves an explicit Hebrew etymology: Joab (יוֹאָב, H3097; distinct from David’s general) was founder (‘father’) of גֵּיא חֲרָשִׁים (Ge-harashim, ‘Valley of Craftsmen,’ H1516 + H2798; cf. Neh 11:35 near Lod and Ono), ‘for they were craftsmen’ (כִּי חֲרָשִׁים הָיוּ, חָרָשׁ H2796, ‘artisans / metalworkers / carpenters’; Swete LXX ὅτι τέκτονες ἦσαν, while garbling the place name into Ἀγεαδδαείρ). Guilds of artisans frequently lived together in dedicated valleys or towns in Judah (cf. vv. 21, 23)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Caleb son of Jephunneh: Iru, Elah, and Naam; and [the] sons of Elah: and Kenaz.",
+      "literary": "The sons of Caleb son of Jephunneh were Iru, Elah, and Naam; and the sons of Elah were Kenaz.",
+      "dynamic": "The sons of Caleb son of Jephunneh were Iru, Elah, and Naam. The descendants of Elah included Kenaz.",
+      "exegetical_note": "Masoretic paragraph start (#4 of 7), giving the descendants of Caleb son of Jephunneh the Kenizzite (כָּלֵב בֶּן־יְפֻנֶּה, H3612 + H3312; Num 13:6; Josh 14:6, distinguished from Caleb son of Hezron in 2:18, 42). At the end of the verse MT reads וּבְנֵי אֵלָה וּקְנַז (literally ‘and the sons of Elah: and Kenaz’), retaining a prefixed conjunction vav on וּקְנַז (preserved transparently in OAV); this may indicate that a preceding son’s name fell out in transmission or represent an archaic resumptive conjunction. Swete LXX omits the conjunction (καὶ υἱοὶ Ἀδά· Κενέζ) and reads Iru as Ἤρ (‘Er’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Jehallelel: Ziph, and Ziphah, Tiria, and Asarel.",
+      "literary": "The sons of Jehallelel were Ziph, Ziphah, Tiria, and Asarel.",
+      "dynamic": "The sons of Jehallelel were Ziph, Ziphah, Tiria, and Asarel.",
+      "exegetical_note": "Lists the four sons of Jehallelel (יְהַלֶּלְאֵל, H3094, ‘he praises God’; compare the Merarite Levite of the same name in 2 Chr 29:12). Ziph (זִיף, H2128) and Ziphah (זִיפָה, H2129) correspond to the southern Judean clan and town of Ziph (cf. 2:42; Josh 15:24, 55). Swete LXX connects Jehallelel directly to the preceding line as ‘his son Geseel’ (καὶ υἱὸς αὐτοῦ Γεσεήλ)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And [the] son [sons] of Ezrah: Jether, and Mered, and Epher, and Jalon; and she conceived Miriam, and Shammai, and Ishbah [the] father of Eshtemoa.",
+      "literary": "The sons of Ezrah were Jether, Mered, Epher, and Jalon. She conceived and bore Miriam, Shammai, and Ishbah, the father of Eshtemoa.",
+      "dynamic": "The sons of Ezrah were Jether, Mered, Epher, and Jalon. Mered’s Egyptian wife gave birth to Miriam, Shammai, and Ishbah, the founder of Eshtemoa.",
+      "exegetical_note": "MT opens with singular construct וּבֶן־עֶזְרָה (‘and the son of Ezrah,’ followed by four names; Swete LXX pluralizes to καὶ υἱοὶ Ἐσρεί). The second half contains a celebrated genealogical crux: feminine 3fs Qal wayyiqtol וַתַּהַר (‘and she conceived [and bore],’ הָרָה H2029) lacks an immediately named mother because the identifying clause ‘these were the sons of Bithiah daughter of Pharaoh, whom Mered married’ stands at the close of v. 18! OAV and OLV mirror MT’s exact clause order faithfully, while ODV clarifies the reference to Mered’s Egyptian wife from v. 18b. Swete LXX sidesteps the feminine verb entirely by reading καὶ ἐγέννησεν Ἰέθερ (‘and Jether fathered…’). Eshtemoa (אֶשְׁתְּמֹעַ, H851) is a prominent Levitical town in the southern Judean hill country (6:42; Josh 21:14)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And his Judean wife bore Jered [the] father of Gedor, and Heber [the] father of Soco, and Jekuthiel [the] father of Zanoah. And these [were the] sons of Bithiah, daughter of Pharaoh, whom Mered took [as wife].",
+      "literary": "His Judean wife bore Jered the father of Gedor, Heber the father of Soco, and Jekuthiel the father of Zanoah. These were the sons of Bithiah daughter of Pharaoh, whom Mered married.",
+      "dynamic": "Mered’s Judahite wife gave birth to Jered the founder of Gedor, Heber the founder of Soco, and Jekuthiel the founder of Zanoah. As for Miriam, Shammai, and Ishbah, they were the children of Bithiah, the daughter of Pharaoh, whom Mered had married.",
+      "exegetical_note": "Contrasts Mered’s two wives: ‘his Judean/Judahite wife’ (אִשְׁתּוֹ הַיְהֻדִיָּה, H3057, treated by Swete LXX as a personal name αὕτη Ἁδειά, ‘this was Hadeia’) and Bithiah daughter of Pharaoh (בִּתְיָה בַת־פַּרְעֹה, H1332 + H6547; her Hebrew name means ‘daughter/worshiper of Yah,’ an extraordinary notice of an Egyptian princess assimilated into Judah’s genealogy!). Because ‘these were the sons of Bithiah’ closes v. 18 immediately after the Judahite wife’s three sons (founders of Gedor, Soco, and Zanoah in the Judean foothills), many scholars recognize that the summary originally identified the three children of the unnamed mother in v. 17b (Miriam, Shammai, and Ishbah). Verb לָקַח (‘took,’ H3947) is the standard Hebrew idiom for marrying a wife."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of [the] wife of Hodiah, sister of Naham, [were the] father of Keilah the Garmite, and Eshtemoa the Maacathite.",
+      "literary": "The sons of the wife of Hodiah, the sister of Naham, were the father of Keilah the Garmite and Eshtemoa the Maacathite.",
+      "dynamic": "The sons of Hodiah’s wife, who was the sister of Naham, were the founder of Keilah the Garmite and Eshtemoa the Maacathite.",
+      "exegetical_note": "Masoretic paragraph start (#5 of 7). Another compressed clan entry linking Hodiah’s wife (הוֹדִיָּה, H1940, ‘splendor of Yah’; possibly related to הַיְהֻדִיָּה in v. 18) and her brother Naham (נַחַם, H5163) to two southern Judean settlements: Keilah (קְעִילָה, H7084, in the Shephelah, Josh 15:44; 1 Sam 23:1) with its Garmite clan (הַגַּרְמִי, H1636), and Eshtemoa (אֶשְׁתְּמֹעַ, H851) with its Maacathite branch (הַמַּעֲכָתִי, H4602; cf. Maacah in 2:48). Swete LXX expands the verse with several doublets (Δαλειλά, Σεμεγών, Μαναήμ)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Shimon: Amnon, and Rinnah, Ben-hanan, and Tilon. And [the] sons of Ishi: Zoheth and Ben-zoheth.",
+      "literary": "The sons of Shimon were Amnon, Rinnah, Ben-hanan, and Tilon. The sons of Ishi were Zoheth and Ben-zoheth.",
+      "dynamic": "The sons of Shimon were Amnon, Rinnah, Ben-hanan, and Tilon. The sons of Ishi were Zoheth and Ben-zoheth.",
+      "exegetical_note": "Contains Masoretic Ketiv/Qere pair #2 of 3 in ch. 4: the written Ketiv reads ותולון (‘and Tolon,’ H8436), while the vocalized Qere reads וְתִילוֹן (‘and Tilon’). All three tiers follow the Masoretic Qere (‘Tilon’). Both Ben-hanan (בֶּן־חָנָן, H1135) and Ben-zoheth (בֶּן־זוֹחֵת, H1132) function here as compound personal names (compare Ben-hadad, Ben-ammi), though Swete LXX treats them as patronymic clauses (υἱὸς Φανά, υἱοὶ Ζωάβ). Ishi (יִשְׁעִי, H3469, ‘salutary/saving’) is distinct from the Jerahmeelite Ishi (2:31) and the Simeonite Ishi (4:42)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "[The] sons of Shelah son of Judah: Er [the] father of Lecah, and Laadah [the] father of Mareshah, and [the] clans of [the] house of [the] work of the fine-linen, belonging-to [the] house of Ashbea;",
+      "literary": "The sons of Shelah son of Judah were Er the father of Lecah, Laadah the father of Mareshah, and the clans of the guild of linen workers at Beth-ashbea;",
+      "dynamic": "The descendants of Shelah son of Judah were Er the founder of Lecah, Laadah the founder of Mareshah, and the clans of linen workers at Beth-ashbea,",
+      "exegetical_note": "Turns from the Perezite lines to Shelah (שֵׁלָה, H7956), Judah’s third surviving son by the Canaanite daughter of Shua (2:3; Gen 38:5). Here בֵּית (בַּיִת H1004, ‘house / guild / settlement’) is used twice rather than the homographic preposition בֵּין (‘between’). Phrase בֵּית־עֲבֹדַת הַבֻּץ (lit. ‘house of the work of fine linen,’ עֲבֹדָה H5656 + בּוּץ H948 ‘byssus / fine white linen,’ a late Hebrew/Phoenician luxury textile term attested in Chronicles, Esther, and Ezekiel) attests a hereditary Judean weaving guild located at Beth-ashbea (‘house of Ashbea,’ אֶשְׁבֵּעַ H791). Swete LXX transliterates עֲבֹדַת הַבֻּץ as ἐφρὰθ ἁβάκ."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "and Jokim, and [the] men of Cozeba, and Joash, and Saraph, who ruled over Moab, and Jashubi-lehem. Now the records [matters] [are] ancient.",
+      "literary": "and Jokim, the men of Cozeba, and Joash and Saraph, who ruled over Moab, and Jashubi-lehem. Now these records are ancient.",
+      "dynamic": "as well as Jokim, the men of Cozeba, and Joash and Saraph, who held dominion in Moab, and Jashubi-lehem. (These records are very old.)",
+      "exegetical_note": "Continues the Shelanite list (v. 21) with archival fragments explicitly labeled וְהַדְּבָרִים עַתִּיקִים (‘now the records/matters are ancient,’ דָּבָר H1697 + עַתִּיק H6267, acknowledging that the Chronicler is citing venerable pre-exilic sources). Cozeba (כֹזֵבָא, H3578) is probably Chezib/Achzib in the Judean Shephelah where Shelah was born (Gen 38:5; Josh 15:44). Verb בָּעֲלוּ לְמוֹאָב (בָּעַל H1166) means either ‘exercised lordship/ruled over Moab’ (so all three tiers) or ‘married into Moab’ (cf. Ruth 1:4; Swete LXX κατῴκησαν ἐν Μωάβ ‘dwelt in Moab’). Jashubi-lehem (יָשֻׁבִי לָחֶם, H3433) is punctuated as a proper name in MT, though Swete LXX reads a verbal clause (‘and turned them back,’ ἀπέστρεψεν αὐτούς, and transliterates וְהַדְּבָרִים עַתִּיקִים as ἁβεδηρεὶν ἀθουκιείν)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1CH-04-P1",
+      "is_poetry": false,
+      "analytical": "These [were] the potters and [the] inhabitants of Netaim and Gederah; with the king in his work they dwelt there.",
+      "literary": "These were the potters and the inhabitants of Netaim and Gederah; they lived there with the king to do his work.",
+      "dynamic": "These were the potters who lived at Netaim and Gederah; they stayed there in the service of the king.",
+      "exegetical_note": "Closes the Judahite genealogies (2:3–4:23) with a vivid historical glimpse of royal craft guilds: הַיּוֹצְרִים (Qal active participle of יָצַר H3335, ‘those who form/shape [clay]’ = ‘potters’; Swete LXX κεραμεῖς) serving ‘with the king in his work’ (עִם־הַמֶּלֶךְ בִּמְלַאכְתּוֹ, מֶלֶךְ H4428 + מְלָאכָה H4399)—strikingly illuminated by Iron Age II Judean royal storage jars stamped ‘belonging to the king’ (lmlk). MT vocalizes נְטָעִים (‘Netaim,’ H5196, lit. ‘plantations’) and גְּדֵרָה (‘Gederah,’ H1448, lit. ‘walled enclosure / sheepfold,’ a Shephelah town in Josh 15:36) as proper place names (so Swete LXX Ἀζαεὶμ καὶ Γαβαηρά)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1CH-04-P2",
+      "is_poetry": false,
+      "analytical": "[The] sons of Simeon: Nemuel, and Jamin, Jarib, Zerah, Shaul;",
+      "literary": "The sons of Simeon were Nemuel, Jamin, Jarib, Zerah, and Shaul;",
+      "dynamic": "The sons of Simeon were Nemuel, Jamin, Jarib, Zerah, and Shaul.",
+      "exegetical_note": "Masoretic paragraph start (#6 of 7), transitioning directly from Judah to Simeon, whose tribal enclave lay entirely within Judah’s southern territory (Josh 19:1–9). Simeon’s five listed sons closely match Num 26:12–13 (Nemuel [= Jemuel, Gen 46:10], Jamin, Jarib [= Jachin, Gen 46:10; Num 26:12], Zerah [= Zohar, Gen 46:10], and Shaul), omitting Ohad from Gen 46:10 (who apparently left no surviving clan by the wilderness census)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1CH-04-P2",
+      "is_poetry": false,
+      "analytical": "Shallum his son, Mibsam his son, Mishma his son.",
+      "literary": "Shallum was his son, Mibsam his son, and Mishma his son.",
+      "dynamic": "Shaul’s son was Shallum, whose son was Mibsam, whose son was Mishma.",
+      "exegetical_note": "Traces a linear father-to-son chain descending from Shaul (v. 24) through three generations—Shallum (שַׁלֻּם, H7967), Mibsam (מִבְשָׂם, H4017), and Mishma (מִשְׁמָע, H4927)—using the recurring genealogical formula ‘[Name] his son’ (בְּנוֹ). Notably, Mibsam and Mishma also appear as Ishmaelite tribal names in Gen 25:14 and 1 Chr 1:30, reflecting close southern Negev contact between Simeon and desert clans."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1CH-04-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Mishma: Hammuel his son, Zaccur his son, Shimei his son.",
+      "literary": "The sons of Mishma were Hammuel his son, Zaccur his son, and Shimei his son.",
+      "dynamic": "The descendants of Mishma were his son Hammuel, his grandson Zaccur, and his great-grandson Shimei.",
+      "exegetical_note": "Continues Mishma’s lineage through Hammuel (חַמּוּאֵל, H2536), Zaccur (זַכּוּר, H2139), and Shimei (שִׁמְעִי, H8096). Major Greek divergence: Swete LXX (Codex Vaticanus) suffers a severe intra-verse omission (likely by parablepsis over repeated בְּנוֹ / υἱὸς αὐτοῦ), dropping ‘the sons of Mishma: Hammuel his son, Zaccur his son’ and reading only Σεμεεὶ υἱὸς αὐτοῦ (‘Shimei his son’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1CH-04-P2",
+      "is_poetry": false,
+      "analytical": "And to Shimei [were] sixteen sons and six daughters; but to his brothers there were not many sons, and all their clan did not multiply as-much-as [the] sons of Judah.",
+      "literary": "Shimei had sixteen sons and six daughters; but his brothers did not have many children, nor did all their clan multiply like the descendants of Judah.",
+      "dynamic": "Shimei had sixteen sons and six daughters, though his brothers did not have many children, and their entire clan never grew as large as the tribe of Judah.",
+      "exegetical_note": "Explains why Simeon remained demographically overshadowed by and eventually absorbed into Judah (cf. Num 1:23 vs 26:14, where Simeon dropped from 59,300 to 22,200). Notice that Shimei is an exception with 16 sons and 6 daughters (Swete LXX reads τρεῖς, ‘three daughters,’ instead of MT שֵׁשׁ ‘six’). Idiom לֹא הִרְבּוּ עַד־בְּנֵי יְהוּדָה (Hiphil Qatal of רָבָה H7235 + preposition עַד ‘up to / comparable to’) means ‘did not increase up to the measure of the sons of Judah.’"
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1CH-04-P3",
+      "is_poetry": false,
+      "analytical": "And they dwelt in Beersheba, and Moladah, and Hazar-shual,",
+      "literary": "They lived in Beersheba, Moladah, Hazar-shual,",
+      "dynamic": "They settled in Beersheba, Moladah, Hazar-shual,",
+      "exegetical_note": "Masoretic paragraph start (#7 of 7), initiating the catalog of Simeonite towns in the Negev (vv. 28–33, closely parallel to Josh 19:2–8). Beersheba (בְּאֵר־שֶׁבַע, H884) anchored the southern boundary of Israel. Swete LXX inserts Σάμα (‘Shema’) between Beersheba and Moladah, matching the parallel list in Josh 19:2 (שֶׁבַע ‘Sheba’ / Josh 15:26 ‘Shema’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1CH-04-P3",
+      "is_poetry": false,
+      "analytical": "and in Bilhah, and in Ezem, and in Tolad,",
+      "literary": "in Bilhah, Ezem, and Tolad,",
+      "dynamic": "in Bilhah, Ezem, and Tolad,",
+      "exegetical_note": "Short 3-token town continuation (בִּלְהָה H1090, עֶצֶם H6107, תּוֹלָד H8434), each prefixed with conjunction וּ and locative preposition בְּ (‘and in’). Compared with Josh 19:3–4, Bilhah corresponds to Balah (Josh 19:3) / Baalah (Josh 15:29), and Tolad is the shortened form of Eltolad (Josh 15:30; 19:4). Swete LXX transcribes the three towns Ἀβελλά, Βοόσαλ, and Θουλάεμ."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "1CH-04-P3",
+      "is_poetry": false,
+      "analytical": "and in Bethuel, and in Hormah, and in Ziklag,",
+      "literary": "in Bethuel, Hormah, and Ziklag,",
+      "dynamic": "in Bethuel, Hormah, and Ziklag,",
+      "exegetical_note": "Second short 3-token town continuation (בְּתוּאֵל H1328, חָרְמָה H2767, צִיקְלָג H6860), paralleling Josh 19:4–5 (where Bethuel appears as Bethul, and Chesil in Josh 15:30). Hormah is a Negev fortress linked to the ban/devotion root חרם (Num 21:3; Judg 1:17). Ziklag (spelled plene צִיקְלָג here) was later granted to David by Achish of Gath and became permanently attached to Judah’s crown (1 Sam 27:6). Swete LXX renders the trio Βαθούν, Ἑρμά, and Ὠκλά."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "1CH-04-P3",
+      "is_poetry": false,
+      "analytical": "and in Beth-marcaboth, and in Hazar-susim, and in Beth-biri, and in Shaaraim. These [were] their cities until [the] reigning of David.",
+      "literary": "in Beth-marcaboth, Hazar-susim, Beth-biri, and Shaaraim. These were their cities until the reign of David.",
+      "dynamic": "and in Beth-marcaboth, Hazar-susim, Beth-biri, and Shaaraim. These were their towns until the time David became king.",
+      "exegetical_note": "Completes the first group of thirteen Simeonite Negev towns (compare Josh 19:5–6, where Hazar-susim appears as Hazar-susah, Beth-biri as Beth-lebaoth, and Shaaraim as Sharuhen; Beth-marcaboth means ‘House of Chariots’ and Hazar-susim ‘Enclosure of Horses’). The chronological notice עַד־מְלֹךְ דָּוִיד (‘until the reigning of David,’ Qal infinitive construct of מָלַךְ H4427) reflects how Simeon’s Negev cities—such as Ziklag—passed under direct Judean royal administration once David united the southern clans (cf. 1 Sam 27:6; 30:26–31). Swete LXX reads ἕως βασιλέως Δαυείδ (‘until King David’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "1CH-04-P3",
+      "is_poetry": false,
+      "analytical": "And their villages [were] Etam, and Ain, Rimmon, and Tochen, and Ashan—five cities—",
+      "literary": "Their villages were Etam, Ain, Rimmon, Tochen, and Ashan, five cities,",
+      "dynamic": "Their surrounding settlements were Etam, Ain, Rimmon, Tochen, and Ashan—five towns in all—",
+      "exegetical_note": "Lists five additional Simeonite settlements (וְחַצְרֵיהֶם, חָצֵר H2691 ‘unwalled villages / settlements,’ then summed as עָרִים חָמֵשׁ ‘five cities’). Parallel Josh 19:7 lists four towns—Ain, Rimmon, Ether, and Ashan—whereas MT here adds Etam (עֵיטָם, H5862, a southern Negev site distinct from Judean Etam in v. 3) and reads Tochen (תֹּכֶן, H8507) where Joshua reads Ether. Swete LXX drops Ain yet still keeps the total πόλεις πέντε (‘five cities’)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "1CH-04-P3",
+      "is_poetry": false,
+      "analytical": "and all their villages which [were] round-about these cities as-far-as Baal. This [was] their dwelling-place, and their genealogical-enrollment [belonged] to them.",
+      "literary": "along with all their villages that were around these cities as far as Baal. These were their settlements, and they kept their genealogical record.",
+      "dynamic": "together with all the villages surrounding these towns as far as Baal. These were the places where they lived, and they maintained their own genealogical records.",
+      "exegetical_note": "Baal (בָּעַל, H1168) here is a shortened geographic name corresponding to Baalath-beer (Ramah of the Negev) in Josh 19:8 (confirmed by Swete LXX ἕως Βάλατ ‘as far as Balath’). The Hithpael infinitive construct וְהִתְיַחְשָׂם (יָחַשׂ H3187, a signature Chronicles–Ezra–Nehemiah administrative verb meaning ‘enroll oneself / be registered by genealogy’; Swete ὁ καταλοχισμὸς αὐτῶν) highlights the preserved tribal registry behind vv. 34–43."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "1CH-04-P3",
+      "is_poetry": false,
+      "analytical": "And Meshobab, and Jamlech, and Joshah son of Amaziah,",
+      "literary": "Meshobab, Jamlech, Joshah son of Amaziah,",
+      "dynamic": "Their clan leaders included Meshobab, Jamlech, Joshah son of Amaziah,",
+      "exegetical_note": "Opens the roster of thirteen Simeonite clan leaders (vv. 34–37) summarized in v. 38 who led the southward expansion in Hezekiah’s reign (vv. 39–41). Amaziah (אֲמַצְיָה, H558, ‘Yahweh is mighty’) is a Yahwistic personal name."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "1CH-04-P3",
+      "is_poetry": false,
+      "analytical": "and Joel, and Jehu son of Joshibiah, son of Seraiah, son of Asiel,",
+      "literary": "Joel, Jehu son of Joshibiah, son of Seraiah, son of Asiel,",
+      "dynamic": "Joel, Jehu (son of Joshibiah, son of Seraiah, son of Asiel),",
+      "exegetical_note": "Continues the Simeonite roster with Joel (יוֹאֵל, H3100, ‘Yahweh is God’) and Jehu (יֵהוּא, H3058) traced back three generations through Joshibiah (יוֹשִׁבְיָה, H3143, ‘Yahweh causes to dwell’), Seraiah (שְׂרָיָה, H8304), and Asiel (עֲשִׂיאֵל, H6221). Swete LXX misreads וְיֵהוּא (‘and Jehu’) as καὶ οὗτος (‘and he,’ i.e., reading הוּא pronoun instead of proper name יֵהוּא), attaching the genealogy to Joel."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "1CH-04-P3",
+      "is_poetry": false,
+      "analytical": "and Elioenai, and Jaakobah, and Jeshohaiah, and Asaiah, and Adiel, and Jesimiel, and Benaiah,",
+      "literary": "Elioenai, Jaakobah, Jeshohaiah, Asaiah, Adiel, Jesimiel, Benaiah,",
+      "dynamic": "Elioenai, Jaakobah, Jeshohaiah, Asaiah, Adiel, Jesimiel, Benaiah,",
+      "exegetical_note": "Lists seven additional Simeonite chiefs bearing rich Israelite theophoric names: Elioenai (אֶלְיוֹעֵינַי, H454, ‘toward Yahweh are my eyes’), Jaakobah (יַעֲקֹבָה, H3291, a variant of Jacob), Jeshohaiah (יְשׁוֹחָיָה, H3439), Asaiah (עֲשָׂיָה, H6222, ‘Yahweh has made’), Adiel (עֲדִיאֵל, H5717, ‘God is ornament’), Jesimiel (יְשִׂימִאֵל, H3450, ‘God establishes’), and Benaiah (בְּנָיָה, H1141, ‘Yahweh has built up’). Swete LXX compresses the last three names into a patronymic chain (υἱοὶ Ἀωσὰλ υἱοῦ Σαφάλ)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "1CH-04-P3",
+      "is_poetry": false,
+      "analytical": "and Ziza son of Shiphi, son of Allon, son of Jedaiah, son of Shimri, son of Shemaiah—",
+      "literary": "and Ziza son of Shiphi, son of Allon, son of Jedaiah, son of Shimri, son of Shemaiah.",
+      "dynamic": "and Ziza (son of Shiphi, son of Allon, son of Jedaiah, son of Shimri, son of Shemaiah).",
+      "exegetical_note": "Completes the thirteen Simeonite leaders with Ziza (זִיזָא, H2124) traced back five generations through Shiphi (שִׁפְעִי, H8230), Allon (אַלּוֹן, H438, here a personal name rather than ‘oak’), Jedaiah (יְדָיָה, H3042), Shimri (שִׁמְרִי, H8113), and Shemaiah (שְׁמַעְיָה, H8098; rendered Συμεών in Swete LXX, which omits Ziza and Shiphi and continues the patronymic chain of v. 36)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "1CH-04-P3",
+      "is_poetry": false,
+      "analytical": "these who came by names [were] chieftains in their clans, and [the] house of their fathers broke-forth to abundance.",
+      "literary": "These mentioned by name were leaders in their clans, and their ancestral houses increased greatly.",
+      "dynamic": "These men listed by name were the leaders of their clans, and their extended families grew very large.",
+      "exegetical_note": "Idiom הַבָּאִים בְּשֵׁמוֹת (Qal participle of בּוֹא H935 + בְּשֵׁמוֹת, lit. ‘those entering/appearing by names,’ i.e., registered by name on the official roll; cf. v. 41) introduces the Simeonite leadership. Here נְשִׂיאִים (‘chieftains / leaders,’ נָשִׂיא I H5387) is distinct from the homograph נָשִׂיא II (‘rising mist; vapor’), and בֵית אֲבוֹתֵיהֶם (‘house of their fathers’ = ‘ancestral houses’) uses בַּיִת (H1004). Vivid verb פָּרְצוּ לָרוֹב (Qal Qatal of פָּרַץ H6555, ‘burst forth / spread abroad’ + רֹב H7230 ‘abundance’) recalls Jacob’s blessing of demographic expansion (Gen 28:14; Exod 1:12)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "1CH-04-P3",
+      "is_poetry": false,
+      "analytical": "And they went to [the] entrance of Gedor, as-far-as [the] east of the valley, to seek pasture for their flocks.",
+      "literary": "They journeyed to the entrance of Gedor, to the east side of the valley, to seek pasture for their flocks,",
+      "dynamic": "So they traveled to the outskirts of Gedor, on the east side of the valley, in search of pastureland for their flocks.",
+      "exegetical_note": "Records a pastoral migration sparked by population growth (v. 38). MT reads לִמְבוֹא גְדֹר (‘to the entrance/approaches of Gedor,’ מָבוֹא H3996 + גְּדֹר H1446). Notably, Swete LXX reads Γέραρα (‘Gerar,’ from confusion of dalet ד and resh ר: גדר ↔ גרר), which fits well geographically with the western Negev pastures near Simeon and Beersheba (cf. Gen 20:1; 26:1; 2 Chr 14:12–13), whereas MT Gedor points either to a southern Negev site or Khirbet Jedur north of Hebron. Primary tiers faithfully render MT ‘Gedor.’"
+    },
+    {
+      "verse": 40,
+      "pericope_id": "1CH-04-P3",
+      "is_poetry": false,
+      "analytical": "And they found fat and good pasture, and the land [was] wide of [two] hands, and quiet and at-ease; for from Ham [were] those dwelling there formerly.",
+      "literary": "and they found rich, fertile pasture, and the land was broad, quiet, and untroubled; for those who had formerly lived there were descendants of Ham.",
+      "dynamic": "They found lush, open pastureland in a wide, calm, and settled region where descendants of Ham had once lived.",
+      "exegetical_note": "Describes the idyllic grazing region with concrete Hebrew idioms: מִרְעֶה שָׁמֵן וָטוֹב (‘fat [i.e., fertile, rich] and good pasture,’ שָׁמֵן H8082 + טוֹב H2896), רַחֲבַת יָדַיִם (lit. ‘broad of two hands,’ i.e., wide-open and spacious on every side; compare Judg 18:10; Gen 34:21; Swete LXX πλατεῖα ἐναντίον αὐτῶν ‘wide before them’), and the alliterative pair שֹׁקֶטֶת וּשְׁלֵוָה (‘quiet and untroubled / at ease,’ שָׁקַט H8252 + שָׁלֵו H7961). The explanatory note כִּי מִן־חָם הַיֹּשְׁבִים שָׁם לְפָנִים identifies the pre-Israelite pastoralists as Hamitic/Canaanite-Egyptian peoples (cf. 1:8–16; Gen 10:6), explaining their vulnerability and framing the Simeonite conquest as a continuation of the allotment."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "1CH-04-P3",
+      "is_poetry": false,
+      "analytical": "And these who were written by names came in [the] days of Hezekiah king of Judah, and struck their tents and the Meunites who were found there, and devoted-them-to-destruction until this day, and dwelt in their place, for pasture for their flocks [was] there.",
+      "literary": "These men listed by name came during the reign of Hezekiah king of Judah. They attacked the inhabitants’ tents and the Meunites found there, devoted them to destruction so that none remain to this day, and settled in their place, since there was pasture there for their flocks.",
+      "dynamic": "During the reign of King Hezekiah of Judah, these men who were registered by name came and destroyed the tents of the inhabitants along with the Meunites living there. They completely wiped them out, so that none remain to this day, and they settled in their place because the land had good pasture for their flocks.",
+      "exegetical_note": "Contains Masoretic Ketiv/Qere pair #3 of 3 in ch. 4: the written Ketiv reads המעינים (‘the Meinites’), while the vocalized Qere reads הַמְּעוּנִים (‘the Meunites,’ H4586, a Transjordanian/Arabian pastoral people centered near Maon southeast of Petra; cf. 2 Chr 26:7 and Swete LXX τοὺς Μιναίους). All three tiers follow the Masoretic Qere (‘Meunites’). Also carries a Masoretic vertical pause stroke (paseq) in WLC after הַכְּתוּבִים. Anchors the raid historically in the reign of Hezekiah (יְחִזְקִיָּהוּ, H2396, c. 715–686 BCE, during Judah’s late eighth-century southward expansion). Verb וַיַּחֲרִימֻם (Hiphil wayyiqtol of חָרַם H2763, ‘devote to destruction / place under the ban’; Swete ἀνεθεμάτισαν) echoes Joshua’s conquest language, while ‘until this day’ (עַד־הַיּוֹם הַזֶּה) preserves the wording of the Chronicler’s pre-exilic source."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "1CH-04-P3",
+      "is_poetry": false,
+      "analytical": "And from them, from [the] sons of Simeon, five hundred men went to Mount Seir, with Pelatiah, and Neariah, and Rephaiah, and Uzziel, sons of Ishi, at their head.",
+      "literary": "And some of them, five hundred men of the sons of Simeon, went to Mount Seir, with Pelatiah, Neariah, Rephaiah, and Uzziel, the sons of Ishi, at their head.",
+      "dynamic": "Five hundred men from the tribe of Simeon also went to Mount Seir, led by Pelatiah, Neariah, Rephaiah, and Uzziel, the sons of Ishi.",
+      "exegetical_note": "Records a second Simeonite expedition southeastward into Edomite hill country (הַר שֵׂעִיר, Mount Seir, H2022 + H8165). Carries a Masoretic pause stroke (paseq) after שֵׂעִיר. Here בְּרֹאשָׁם (‘at their head,’ רֹאשׁ H7218; Swete LXX ἄρχοντες αὐτῶν ‘their commanders’) denotes leadership rather than a proper name. The four commanding brothers bear Yahwistic/theophoric names: Pelatiah (פְּלַטְיָה, H6410, ‘Yahweh has delivered’), Neariah (נְעַרְיָה, H5294), Rephaiah (רְפָיָה, H7509, ‘Yahweh has healed’), and Uzziel (עֻזִּיאֵל, H5816, ‘God is my strength’)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "1CH-04-P3",
+      "is_poetry": false,
+      "analytical": "And they struck [the] remnant of the escaped-ones belonging-to Amalek, and they dwelt there until this day.",
+      "literary": "They struck down the remnant of the Amalekites who had escaped, and they have lived there to this day.",
+      "dynamic": "They defeated the remaining Amalekite survivors who had escaped there, and they have lived in that region to this day.",
+      "exegetical_note": "Brings the longstanding covenant conflict with Amalek (Exod 17:14–16; Deut 25:17–19; 1 Sam 15; 30) to its final historical conclusion in the Hebrew Bible: the 500 Simeonites defeat שְׁאֵרִית הַפְּלֵטָה לַעֲמָלֵק (‘the remnant of the escaped band belonging to Amalek,’ שְׁאֵרִית H7611 + פְּלֵיטָה H6413 + עֲמָלֵק H6002; Swete LXX τοὺς καταλειφθέντας τοὺς καταλοίπους τοῦ Ἀμαλήκ, omitting וַיֵּשְׁבוּ שָׁם ‘and they dwelt there’). The concluding temporal phrase עַד הַיּוֹם הַזֶּה (‘until this day’) retains the archival perspective of the Chronicler’s source."
+    }
+  ]
+}

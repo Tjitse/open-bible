@@ -1,0 +1,98 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 122,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-122-P1",
+      "title": "Rejoicing in the Pilgrimage to Jerusalem and Praying for Her Peace",
+      "start_verse": 1,
+      "end_verse": 9
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-122-P1",
+      "is_poetry": true,
+      "analytical": "A song of the ascents. Of David.\nI rejoiced in those-saying to me,\n“[To the] house of YHWH let us go!”",
+      "literary": "A song of ascents, of David.\nMy heart grew glad when they said to me,\n“To the house of Yahweh let us go!”",
+      "dynamic": "A pilgrim song of ascent, of David.\nJoy filled me when they called out to me,\n“Come, let us journey to the house of Yahweh!”",
+      "exegetical_note": "Masoretic paragraph start; MT 122:1 = EV 122:1 (Category B inline heading + opening poetry; MT=EV 1:1 throughout, Swete 121:1–9 shifts by −1: ᾨδὴ τῶν ἀναβαθμῶν· τῷ Δαυείδ. Εὐφράνθην ἐπὶ τοῖς εἰρηκόσιν μοι Εἰς οἶκον Κυρίου πορευσόμεθα·). Chapter 122 overview: 9 poetic verses (62 WLC tokens), 3 occurrences of H3068 יְהוָה (vv. 1, 4, 9), 1 occurrence of H3050 יָהּ (v. 4 ‘Yah’), and 6 genuine 2fs suffixes addressing Lady Jerusalem (vv. 2, 6, 7 [2×], 8, 9). First of 4 Davidic Songs of Ascents (Ps 122, 124, 131, 133; plus Solomon at the center in Ps 127). Adverbial accusative of destination בֵּית יְהוָה (‘to the house of Yahweh,’ H1004—override automated OSHB gloss ‘between’!—+ H3068) fronts the pilgrims’ joyful summons with cohortative-force 1cp יֵלֵךְ/נֵלֵךְ (הָלַךְ H3212)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-122-P1",
+      "is_poetry": true,
+      "analytical": "Standing have been our feet\nwithin your gates, Jerusalem—",
+      "literary": "Our feet are standing at last\nwithin your gates, Jerusalem!",
+      "dynamic": "Now at last our feet are standing\ninside your very gates, Jerusalem!",
+      "exegetical_note": "MT 122:2 = EV 122:2; Swete 121:2 (ἑστῶτες ἦσαν οἱ πόδες ἡμῶν ἐν ταῖς αὐλαῖς Ἰερουσαλήμ.). Periphrastic construction עֹמְדוֹת הָיוּ (fem. pl. active participle עָמַד H5975 + qatal הָיָה H1961 agreeing with fem. dual רַגְלֵינוּ ‘our feet,’ H7272) conveys vivid arrival and lingering awe—whether recalled from pilgrimage or experienced at the threshold. Genuine 2fs suffix #1 of 6 in ch. 122 on בִּשְׁעָרַיִךְ (‘within your gates,’ H8179), apostrophizing Jerusalem as a beloved mother-city (contrast Swete ἐν ταῖς αὐλαῖς ‘in the courts’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-122-P1",
+      "is_poetry": true,
+      "analytical": "Jerusalem, the-one-built\nlike a city that is joined-together for-itself in-unity,",
+      "literary": "Jerusalem—built up\nlike a city tightly knit together as one,",
+      "dynamic": "Jerusalem, built firm and whole,\nlike a city closely joined together in unity,",
+      "exegetical_note": "MT 122:3 = EV 122:3; Swete 121:3 (Ἰερουσαλὴμ οἰκοδομουμένη ὡς πόλις ἧς ἡ μετοχὴ αὐτῆς ἐπὶ τὸ αὐτό.). Articular Qal passive participle הַבְּנוּיָה (בָּנָה ‘built,’ H1129) pairs with Pual qatal שֶׁחֻבְּרָה־לָּהּ יַחְדָּו (relative prefix שֶׁ + חָבַר ‘join, knit tightly together,’ H2266 + reflexive dative לָּהּ + יַחְדָּו ‘together in unity,’ H3162)—celebrating both the compact, fortified masonry of the hill-ridge city and the spiritual cohesion of Israel’s gathered tribes (reflected in Swete’s ἡ μετοχὴ αὐτῆς ἐπὶ τὸ αὐτό, ‘whose fellowship is united together’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-122-P1",
+      "is_poetry": true,
+      "analytical": "to-where [the] tribes go-up, [the] tribes of Yah—\na testimony [decree] for Israel—\nto give-thanks to [the] name of YHWH.",
+      "literary": "where the tribes ascend, the tribes of Yah—\nas decreed for Israel—\nto give thanks to the name of Yahweh.",
+      "dynamic": "where the tribes make their ascent, the tribes belonging to Yah—\njust as Israel was commanded—\nto offer thanksgiving to the name of Yahweh.",
+      "exegetical_note": "MT 122:4 = EV 122:4; Swete 121:4 (ἐκεῖ γὰρ ἀνέβησαν αἱ φυλαὶ Κυρίου, μαρτύριον τοῦ Ἰσραήλ, τοῦ ἐξομολογήσασθαι τῷ ὀνόματι Κυρίου·). Contains both standalone H3050 יָהּ (‘Yah,’ 1st of 2× H3050 in Ps 120–134, locked as ‘Yah’ across all three tiers; Swete collapses שְׁבָטִים שִׁבְטֵי־יָהּ into αἱ φυλαὶ Κυρίου) and the 2nd of 3 occurrences of H3068 יְהוָה in ch. 122. Verb עָלוּ (עָלָה ‘go up, ascend,’ H5927) echoes the collection title הַמַּעֲלוֹת (‘ascents’). Override automated OSHB glosses ‘rod; staff’ on שְׁבָטִים (‘tribes,’ H7626) and ‘throw; cast’ on Hiphil infinitive לְהֹדוֹת (יָדָה ‘give thanks,’ H3034). Parenthetical עֵדוּת לְיִשְׂרָאֵל (‘a decree/testimony for Israel,’ H5715) invokes the Torah’s thrice-yearly pilgrimage ordinance (Exod 23:17; Deut 16:16)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-122-P1",
+      "is_poetry": true,
+      "analytical": "For there were-set [sat] thrones for judgment,\nthrones of [the] house of David.",
+      "literary": "For there the thrones of judgment stand,\nthe royal thrones of David’s house.",
+      "dynamic": "For there the seats of justice are established,\nthe royal thrones of David’s dynasty.",
+      "exegetical_note": "MT 122:5 = EV 122:5; Swete 121:5 (ὅτι ἐκεῖ ἐκάθισαν θρόνοι εἰς κρίσιν, θρόνοι ἐπὶ οἶκον Δαυείδ,). WLC marks a Masoretic paseq after שָׁמָּה (‘there,’ H8033). Qal qatal יָשְׁבוּ (‘sat / were set,’ H3427) with inanimate subject כִסְאוֹת (‘thrones,’ H3678, repeated in staircase fashion) portrays Jerusalem as both Israel’s cultic center (v. 4) and its supreme judicial seat of the Davidic monarchy (לְמִשְׁפָּט H4941 + לְבֵית דָּוִיד H1004 [not ‘between’!] + H1732, here spelled plene דָּוִיד unlike defective דָוִד in v. 1)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-122-P1",
+      "is_poetry": true,
+      "analytical": "Ask [Pray] for [the] peace of Jerusalem;\nmay they be-at-ease [prosper], those-loving you!",
+      "literary": "Ask for the peace of Jerusalem;\nmay all who love you dwell secure!",
+      "dynamic": "Pray earnestly for Jerusalem’s peace;\nmay everyone who loves you thrive in safety!",
+      "exegetical_note": "MT 122:6 = EV 122:6; Swete 121:6 (καὶ εὐθηνία τοῖς ἀγαπῶσίν σε· ἐρωτήσατε δὴ τὰ εἰς εἰρήνην τῇ Ἰερουσαλήμ.). Launches a luminous Hebrew sound-play weaving the consonants of יְרוּשָׁלִָם (‘Jerusalem,’ H3389) across שְׁלוֹם (‘peace, wholeness,’ H7965, vv. 6, 7, 8), יִשְׁלָיוּ (‘be at ease, secure, prosper,’ שָׁלָה H7951, v. 6), and שַׁלְוָה (‘tranquil security,’ H7962, v. 7)! Idiom שַׁאֲלוּ שְׁלוֹם (‘ask after / greet / pray for the welfare of,’ H7592 + H7965) transforms the everyday greeting into solemn intercession. Genuine 2fs suffix #2 of 6 in ch. 122 on אֹהֲבָיִךְ (‘those who love you,’ H157). Notice Swete 121:6 inverts the two cola, attaching the security wish to v. 5."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-122-P1",
+      "is_poetry": true,
+      "analytical": "May peace be within your rampart,\nquiet-security within your citadels!",
+      "literary": "May peace abide within your ramparts,\nand tranquil security within your citadels!",
+      "dynamic": "May peace guard your outer walls,\nand calm security fill your citadels!",
+      "exegetical_note": "MT 122:7 = EV 122:7; Swete 121:7 (γενέσθω δὴ εἰρήνη σου ἐν τῇ δυνάμει σου, καὶ εὐθηνία ἐν τοῖς πυργοβάρεσίν σου,). Contains genuine 2fs suffixes #3 and #4 of 6 in ch. 122 addressing Jerusalem: בְּחֵילֵךְ (BDB חֵל, here plene חֵיל, ‘rampart, fortress,’ H2426, cf. Lam 2:8—distinct from homograph חַיִל ‘strength, army’ H2428, which Swete read as ἐν τῇ δυνάμει σου!) and בְּאַרְמְנוֹתָיִךְ (‘within your citadels/palaces,’ H759; Swete πυργοβάρεσιν ‘fortified towers’). Continues the שָׁלוֹם / שַׁלְוָה (‘peace / quiet security,’ H7965 + H7962) assonance from v. 6."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-122-P1",
+      "is_poetry": true,
+      "analytical": "For [the] sake of my brothers and my companions,\nlet me speak, please, “Peace [be] within you!”",
+      "literary": "For the sake of my brothers and my companions,\nlet me now speak, “Peace be within you!”",
+      "dynamic": "For the sake of my relatives and friends,\nI will declare, “May peace abide within you!”",
+      "exegetical_note": "MT 122:8 = EV 122:8; Swete 121:8 (ἕνεκα τῶν ἀδελφῶν μου καὶ τῶν πλησίον μου. ἐλάλουν δὲ εἰρήνην περὶ σοῦ·). Genuine 2fs suffix #5 of 6 in ch. 122 on בָּךְ (‘within you,’ addressing Lady Jerusalem). Cohortative אֲדַבְּרָה־נָּא (‘let me speak now/pray,’ Piel דָּבַר H1696 + particle נָא H4994) grounds the blessing of Jerusalem in love for fellow covenant kinsfolk (אַחַי וְרֵעָי ‘my brothers and my companions,’ H251 + H7453), completing the threefold occurrence of שָׁלוֹם across vv. 6–8."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-122-P1",
+      "is_poetry": true,
+      "analytical": "For [the] sake of [the] house of YHWH our God,\nI will seek good for you.",
+      "literary": "For the sake of the house of Yahweh our God,\nI will seek what is good for you.",
+      "dynamic": "Because of the house of Yahweh our God,\nI will earnestly seek your welfare.",
+      "exegetical_note": "MT 122:9 = EV 122:9; Swete 121:9 (ἕνεκα τοῦ οἴκου Κυρίου τοῦ θεοῦ ἡμῶν ἐξεζήτησά σοι.). Third and final occurrence of H3068 יְהוָה in ch. 122, forming a structural inclusio with בֵּית יְהוָה in v. 1 (override OSHB ‘between’ on בֵּית H1004 and ‘rulers; judges’ on אֱלֹהֵינוּ H430). Genuine 2fs suffix #6 of 6 in ch. 122 on final לָךְ (‘for you,’ addressing Jerusalem). Piel cohortative אֲבַקְשָׁה טוֹב (‘I will seek good/welfare,’ H1245 + H2896, cf. Neh 2:10; Esth 10:3) commits the pilgrim to active devotion to Zion; note Swete 121:9 omits the direct object טוֹב (‘good’)."
+    }
+  ]
+}

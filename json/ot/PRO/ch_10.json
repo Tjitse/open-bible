@@ -1,0 +1,323 @@
+{
+  "book_code": "PRO",
+  "book_name": "Proverbs",
+  "chapter": 10,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PRO-10-P1",
+      "title": "The Proverbs of Solomon: Diligence and Righteous Gain",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "PRO-10-P2",
+      "title": "Blessings on the Righteous and Guarded Lips",
+      "start_verse": 6,
+      "end_verse": 14
+    },
+    {
+      "id": "PRO-10-P3",
+      "title": "Wealth, Discipline, and the Power of Words",
+      "start_verse": 15,
+      "end_verse": 21
+    },
+    {
+      "id": "PRO-10-P4",
+      "title": "Yahweh’s Blessing and the Enduring Path",
+      "start_verse": 22,
+      "end_verse": 32
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PRO-10-P1",
+      "is_poetry": true,
+      "analytical": "[The] proverbs of Solomon:\nA wise son gladdens a father,\nbut a foolish son [is the] grief of his mother.",
+      "literary": "The proverbs of Solomon:\nA wise son brings gladness to a father,\nbut a foolish son is his mother’s grief.",
+      "dynamic": "The proverbs of Solomon:\nA wise son gives his father cause for joy,\nwhile a foolish son weighs heavy on his mother’s heart.",
+      "exegetical_note": "Masoretic paragraph start (1st of 2 in ch. 10: vv. 1, 2; a petuchah follows the opening superscription). Chapter 10 overview: 32 poetic verses launching Collection II, the Proverbs of Solomon (10:1–22:16, comprising 375 proverbs—the exact numerical value of שְׁלֹמֹה in Hebrew gematria), shifting from the extended discourses of chs. 1–9 to crisp antithetic couplets. Contains 4 occurrences of יְהוָה (vv. 3, 22, 27, 29), 0 occurrences of שְׁאוֹל, 0 Masoretic Ketiv/Qere pairs, and a Swete LXX expansion at v. 4[1]. No Dead Sea Scrolls fragments survive for ch. 10. מִשְׁלֵי שְׁלֹמֹה (‘The proverbs of Solomon,’ H4912 + H8010; absent in Swete LXX, which begins directly with Υἱὸς σοφὸς εὐφραίνει πατέρα) introduces the opening family couplet contrasting בֵּן חָכָם (‘a wise son,’ H1121 + H2450) with בֵּן כְּסִיל (‘a foolish son,’ H3684): Piel יְשַׂמַּח (‘gladdens,’ H8055) balances construct תּוּגַת (‘grief/sorrow of,’ H8424), naming both father (אָב) and mother (אִמּוֹ) in poetic complementarity."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PRO-10-P1",
+      "is_poetry": true,
+      "analytical": "Treasures of wickedness do not profit,\nbut righteousness delivers from death.",
+      "literary": "Treasures won by wickedness bring no gain,\nbut righteousness rescues from death.",
+      "dynamic": "Dishonest fortunes gain nothing lasting,\nbut living righteously saves a person from death.",
+      "exegetical_note": "Masoretic paragraph start (2nd of 2 in ch. 10). Hiphil יוֹעִילוּ (יָעַל H3276, ‘profit, avail’) negates the security of אוֹצְרוֹת רֶשַׁע (‘treasures of wickedness,’ H214 + H7562; Swete LXX οὐκ ὠφελήσουσιν θησαυροὶ ἀνόμους, ‘treasures will not benefit the lawless’), while צְדָקָה (‘righteousness,’ H6666) actively rescues (Hiphil תַּצִּיל, נָצַל H5337) from מָוֶת (‘death,’ H4194)—a programmatic colon repeated verbatim at 11:4."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PRO-10-P1",
+      "is_poetry": true,
+      "analytical": "YHWH will not let-hunger [the] soul [appetite] of a righteous-person,\nbut [the] craving of [the] wicked he thrusts-away.",
+      "literary": "Yahweh keeps the righteous from going hungry,\nbut he casts away the craving of the wicked.",
+      "dynamic": "Yahweh will not let righteous people starve,\nbut he pushes aside the greedy cravings of the wicked.",
+      "exegetical_note": "First of 4 occurrences of יְהוָה (H3068) in ch. 10 (vv. 3, 22, 27, 29). Hiphil יַרְעִיב (רָעֵב H7456, ‘cause/allow to hunger’) takes נֶפֶשׁ צַדִּיק (‘the appetite/living self of a righteous person,’ H5315 + H6662). In colon 2, הַוַּת (הַוָּה H1942, ‘desire, greedy craving,’ as in Mic 7:3; cf. Swete LXX ζωὴν δὲ ἀσεβῶν ἀνατρέψει, ‘he will overturn the life of the ungodly’) forms a sharp parallel with נֶפֶשׁ (‘appetite’), met by forceful Qal יֶהְדֹּף (הָדַף H1920, ‘thrusts away, repels’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PRO-10-P1",
+      "is_poetry": true,
+      "analytical": "Poor makes a palm of slackness [deceit],\nbut [the] hand of diligent-ones makes-rich.",
+      "literary": "A slack palm leads to poverty,\nbut a diligent hand produces wealth.",
+      "dynamic": "Lazy hands invite poverty,\nwhile steady, hardworking hands build real wealth.",
+      "exegetical_note": "A compact syntactic puzzle: רָאשׁ (Qal participle/noun of רוּשׁ H7326, ‘poor, needy’) opens the verse before Qal participle עֹשֶׂה (עָשָׂה H6213, ‘makes/works’) and feminine construct כַף־רְמִיָּה (‘palm of slackness/negligence,’ H3709 + H7423; BDB distinguishes homonyms רְמִיָּה I ‘deceit’ [from רָמָה II ‘beguile’] and רְמִיָּה II ‘laxness, slackness’ [under root רמה III, cf. 12:24, 27]). Taking כַף־רְמִיָּה as subject yields ‘a slack palm makes [one] poor’ (matching feminine subject יַד חָרוּצִים ‘hand of the diligent’ with Hiphil תַּעֲשִׁיר ‘makes rich,’ H6238); taking עֹשֶׂה as subject yields ‘poor is the one who works with a slack palm.’ Swete LXX paraphrases πενία ἄνδρα ταπεινοῖ (‘poverty humbles a man’) and appends an extra couplet (10:4[1]): υἱὸς πεπαιδευμένος σοφὸς ἔσται, τῷ δὲ ἄφρονι διακόνῳ χρήσεται (‘A disciplined son will be wise, and he will use the fool as a servant’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PRO-10-P1",
+      "is_poetry": true,
+      "analytical": "One-gathering in the summer [is] a prudent son;\none-sleeping-deeply in the harvest [is] a son bringing-shame.",
+      "literary": "The son who gathers in summer acts prudently,\nbut the son who sleeps heavily at harvest brings shame.",
+      "dynamic": "A son who brings in the summer crop acts wisely,\nbut one who naps away the harvest brings disgrace.",
+      "exegetical_note": "Contrasts two paired participles anchored to Israel’s agricultural calendar: Qal אֹגֵר (אָגַר H103, ‘gathering,’ recalling the ant in 6:8) during קַיִץ (‘summer’ fruit harvest, H7019) marks a בֵּן מַשְׂכִּיל (‘prudent, insightful son,’ Hiphil participle שָׂכַל H7919), whereas Niphal נִרְדָּם (רָדַם H7290, ‘sunk in heavy sleep’) during קָצִיר (‘grain harvest,’ H7105) reveals a בֵּן מֵבִישׁ (‘son who causes shame,’ Hiphil participle בּוּשׁ H954). Note the crisp sound-play between בַּקַּיִץ (baqqayiṣ) and בַּקָּצִיר (baqqāṣîr)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PRO-10-P2",
+      "is_poetry": true,
+      "analytical": "Blessings [are] for [the] head of a righteous-person,\nbut [the] mouth of [the] wicked conceals violence.",
+      "literary": "Blessings fall on the head of the righteous,\nbut the mouth of the wicked masks violence.",
+      "dynamic": "Rich blessings crown a righteous person’s head,\nbut wicked mouths mask violence underneath.",
+      "exegetical_note": "Plural בְּרָכוֹת (‘blessings,’ H1293) crown the head (רֹאשׁ H7218) of the צַדִּיק (cf. Gen 49:26; Swete LXX adds Κυρίου, ‘blessing of the Lord’). Colon 2—וּפִי רְשָׁעִים יְכַסֶּה חָמָס (repeated verbatim at v. 11)—admits two grammatical parsings because Hebrew omits an object marker: either פִּי (‘mouth’) is subject (‘the mouth of the wicked conceals violence,’ matching 10:18 and the speech focus of 10:11), or חָמָס (‘violence,’ H2555) is subject (‘violence covers/overwhelms the mouth of the wicked,’ echoed by Swete LXX στόμα δὲ ἀσεβῶν καλύψει πένθος ἄωρον, ‘untimely grief will cover the mouth of the ungodly’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PRO-10-P2",
+      "is_poetry": true,
+      "analytical": "[The] remembrance of a righteous-person [is] for blessing,\nbut [the] name of [the] wicked will rot.",
+      "literary": "The remembrance of the righteous stands as a blessing,\nbut the name of the wicked decays.",
+      "dynamic": "The righteous are remembered with blessing,\nbut the reputation of the wicked rots away.",
+      "exegetical_note": "Contrasts enduring legacy after death: זֵכֶר צַדִּיק לִבְרָכָה (‘the remembrance of a righteous person is for blessing,’ H2143 + H6662 + H1293—the source of the traditional Jewish memorial eulogy for the departed) stands against שֵׁם רְשָׁעִים יִרְקָב (‘the name of the wicked will rot/decay,’ Qal רָקַב H7537, picturing worm-eaten timber; Swete LXX renders σβέννυται, ‘is extinguished’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PRO-10-P2",
+      "is_poetry": true,
+      "analytical": "One-wise of heart takes commandments,\nbut a fool of lips will be thrust-down.",
+      "literary": "One wise in heart welcomes commands,\nbut a fool of loose lips plunges to downfall.",
+      "dynamic": "A wise heart welcomes sound commands,\nbut a reckless-talking fool brings on his own downfall.",
+      "exegetical_note": "Construct חֲכַם־לֵב (‘wise of heart/mind,’ H2450 + H3820) welcomes (יִקַּח, לָקַח H3947) מִצְוֺת (‘commandments,’ H4687), contrasted with the vivid idiom אֱוִיל שְׂפָתַיִם (‘a fool of lips,’ i.e., a prating, compulsive talker; H191 + H8193) who will be thrown down (Niphal יִלָּבֵט, rare verb לָבַט H3832, occurring only here, v. 10, and Hos 4:14; Swete LXX ὑποσκελισθήσεται, ‘will be tripped up’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PRO-10-P2",
+      "is_poetry": true,
+      "analytical": "One-walking in integrity walks [in] security,\nbut one-making-crooked his ways will be made-known.",
+      "literary": "The one walking in integrity steps in safety,\nbut whoever bends his paths will be exposed.",
+      "dynamic": "People of integrity travel safely,\nbut those who twist their course cannot stay hidden.",
+      "exegetical_note": "Pairs two forms of הָלַךְ/יָלַךְ (‘walk,’ H1980/H3212): walking בַּתֹּם (‘in integrity/wholeness,’ H8537) yields adverbial בֶּטַח (‘in security/confidence,’ H983), whereas Piel participle מְעַקֵּשׁ (עָקַשׁ H6140, ‘making crooked/twisting’) his paths will inevitably be exposed (Niphal יִוָּדֵעַ, יָדַע H3045, ‘will be known/found out’; Swete LXX γνωσθήσεται)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PRO-10-P2",
+      "is_poetry": true,
+      "analytical": "One-winking [the] eye gives pain,\nand a fool of lips will be thrust-down.",
+      "literary": "Whoever winks a sly eye breeds pain,\nand a fool of loose lips plunges to downfall.",
+      "dynamic": "A sly wink of the eye causes painful trouble,\nand a reckless-talking fool brings on his own downfall.",
+      "exegetical_note": "Qal participle קֹרֵץ (קָרַץ H7169, ‘pinching/winking’) עַיִן (‘the eye,’ H5869—the sly gesture of a troublemaker, echoing 6:13) produces עַצָּבֶת (‘pain, hurt, grief,’ H6094). In MT, colon 2 repeats v. 8b verbatim (וֶאֱוִיל שְׂפָתַיִם יִלָּבֵט), forming a synthetic parallel between deceitful gestures and reckless speech. Swete LXX preserves a contrasting antithetic colon 2: ὁ δὲ ἐλέγχων μετὰ παρρησίας εἰρηνοποιεῖ (‘but the one who reproves openly makes peace’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PRO-10-P2",
+      "is_poetry": true,
+      "analytical": "A fountain of life [is the] mouth of a righteous-person,\nbut [the] mouth of [the] wicked conceals violence.",
+      "literary": "A fountain of life flows from the righteous mouth,\nbut the mouth of the wicked masks violence.",
+      "dynamic": "The words of the righteous are a life-giving spring,\nbut wicked mouths mask violence underneath.",
+      "exegetical_note": "Introduces the celebrated Proverbs motif מְקוֹר חַיִּים (‘fountain/spring of life,’ H4726 + H2416, recurring at 13:14; 14:27; 16:22; cf. Ps 36:10 [Eng. 36:9]) applied to פִּי צַדִּיק (‘the mouth of a righteous person’; Swete LXX reads ἐν χειρὶ δικαίου, ‘in the hand of a righteous person’). Colon 2 repeats v. 6b verbatim (וּפִי רְשָׁעִים יְכַסֶּה חָמָס), framing vv. 6–11 as a cohesive unit; here both cola center on the mouth, strengthening the active parsing (‘conceals violence’), though ‘violence covers/overwhelms the mouth of the wicked’ remains grammatically viable (cf. Swete LXX στόμα δὲ ἀσεβοῦς καλύψει ἀπώλεια, ‘destruction will cover the mouth of the ungodly’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PRO-10-P2",
+      "is_poetry": true,
+      "analytical": "Hatred stirs-up contentions,\nbut over all transgressions love covers.",
+      "literary": "Hatred awakens bitter strife,\nbut love casts its cover over every transgression.",
+      "dynamic": "Hatred sparks fighting and resentment,\nbut love quietly covers over every offense.",
+      "exegetical_note": "Polel תְּעוֹרֵר (עוּר H5782, ‘awakens, stirs up’) casts שִׂנְאָה (‘hatred,’ H8135) as an agitator rousing מְדָנִים (‘strife, contentions,’ H4090), whereas אַהֲבָה (‘love,’ H160) covers over (Piel תְּכַסֶּה, כָּסָה H3680—echoing and reversing the verb in v. 11!) כָּל־פְּשָׁעִים (‘all transgressions/offenses,’ H6588), forgiving rather than broadcasting wrongs (cf. 17:9). Crucially, 1 Pet 4:8 (SR-GNT: ὅτι ἀγάπη καλύπτει πλῆθος ἁμαρτιῶν, ‘for love covers a multitude of sins’; echoed also in Jas 5:20: καὶ καλύψει πλῆθος ἁμαρτιῶν) aligns with the Hebrew MT rather than Swete LXX’s paraphrase πάντας δὲ τοὺς μὴ φιλονεικοῦντας καλύπτει φιλία (‘friendship covers all who are not contentious’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PRO-10-P2",
+      "is_poetry": true,
+      "analytical": "Upon [the] lips of a discerning-one wisdom is found,\nbut a rod [is] for [the] back of one-lacking of heart [sense].",
+      "literary": "Wisdom is found on discerning lips,\nbut a rod awaits the back of the senseless.",
+      "dynamic": "Insightful people speak with wisdom on their lips,\nwhile those lacking sense earn a rod on the back.",
+      "exegetical_note": "Niphal participle נָבוֹן (בִּין H995, ‘discerning, understanding’) contrasts with חֲסַר־לֵב (‘one lacking heart/sense,’ H2638 + H3820): where the discerning responds to verbal wisdom (תִּמָּצֵא, Niphal מָצָא H4672), the senseless requires physical correction—שֵׁבֶט (‘a rod,’ H7626) upon the גֵּו (‘back,’ H1460, as in 19:29; 26:3; Isa 50:6). Swete LXX omits colon 1 altogether, reading only ῥάβδῳ τύπτει ἄνδρα ἀκάρδιον (‘with a rod one strikes a senseless man’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PRO-10-P2",
+      "is_poetry": true,
+      "analytical": "Wise-ones store-up knowledge,\nbut [the] mouth of a fool [is] imminent ruin.",
+      "literary": "The wise lay knowledge in store,\nbut a fool’s mouth is ruin close at hand.",
+      "dynamic": "Wise people quietly treasure up knowledge,\nbut a fool’s loud mouth invites swift ruin.",
+      "exegetical_note": "Qal יִצְפְּנוּ (צָפַן H6845, ‘treasure up, keep in reserve,’ echoing 2:1, 7) portrays the חֲכָמִים (‘wise,’ H2450) holding דָעַת (‘knowledge,’ H1847) with restraint until the right moment, whereas פִי־אֱוִיל (‘the mouth of a fool,’ H6310 + H191) is מְחִתָּה קְרֹבָה (‘imminent ruin/shattering,’ H4288 + H7138; Swete LXX ἐγγίζει συντριβῇ, ‘draws near to crushing’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PRO-10-P3",
+      "is_poetry": true,
+      "analytical": "[The] wealth of a rich-person [is] his city of strength;\n[the] ruin of [the] poor [is] their poverty.",
+      "literary": "To the rich, wealth stands as a walled fortress;\npoverty is the undoing of the poor.",
+      "dynamic": "Wealth serves the rich as a fortified city,\nwhile poverty leaves the poor vulnerable to ruin.",
+      "exegetical_note": "A candid social observation (paired with 18:11, which adds the corrective ‘like a high wall in his imagination’): הוֹן (‘wealth,’ H1952) acts as a קִרְיַת עֻזּוֹ (‘city of his strength,’ i.e., walled fortress, H7151 + H5797), while רֵישָׁם (‘their poverty,’ H7389) is the מְחִתַּת (‘ruin, undoing,’ H4288, linking verbally to v. 14) of the דַּלִּים (‘poor, weak,’ H1800). Swete LXX moralizes the second colon into συντριβὴ δὲ ἀσεβῶν πενία (‘the ruin of the ungodly is poverty’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PRO-10-P3",
+      "is_poetry": true,
+      "analytical": "[The] wage of a righteous-person [leads] to life;\n[the] income of a wicked-person [leads] to sin.",
+      "literary": "What the righteous earn tends toward life,\nwhile the yield of the wicked ends in sin.",
+      "dynamic": "What the righteous earn promotes life,\nbut the gains of the wicked only fuel sin.",
+      "exegetical_note": "Balances the realistic observation of v. 15 with moral realism: what matters is not mere possession of wealth, but what one’s earnings serve. פְּעֻלַּת (‘work, earned wage,’ H6468) of the צַדִּיק issues לְחַיִּים (‘unto life,’ H2416), whereas תְּבוּאַת (‘yield, revenue, income,’ H8393) of the רָשָׁע fuels לְחַטָּאת (‘unto sin,’ H2403—including both further wrongdoing and its bitter penalty)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PRO-10-P3",
+      "is_poetry": true,
+      "analytical": "A path to life [is] one-keeping discipline,\nbut one-forsaking reproof leads-astray.",
+      "literary": "One who keeps discipline walks a path to life,\nbut one who abandons reproof leads others astray.",
+      "dynamic": "Anyone who embraces discipline walks the path to life,\nbut whoever ignores correction leads others astray.",
+      "exegetical_note": "Nominal clause אֹרַח לְחַיִּים שׁוֹמֵר מוּסָר literally calls the one who keeps (שׁוֹמֵר, H8104) discipline (מוּסָר H4148) ‘a path to life’ (i.e., either ‘on the path to life’ or a living signpost guiding others toward life), matching the causative Hiphil participle מַתְעֶה (תָּעָה H8582, ‘causes to wander, leads astray’) in colon 2: rejecting תּוֹכַחַת (‘reproof,’ H8433) harms not only oneself (as in Swete LXX πλανᾶται, ‘goes astray’) but also those who follow one’s example."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PRO-10-P3",
+      "is_poetry": true,
+      "analytical": "One-concealing hatred [has] lips of falsehood,\nand one-bringing-out slander—he [is] a fool.",
+      "literary": "One who masks hatred wears lying lips,\nand whoever broadcasts slander is a fool.",
+      "dynamic": "Anyone who hides hatred behind smooth talk is a liar,\nand whoever spreads slander proves himself a fool.",
+      "exegetical_note": "Exposes two opposite vices of speech: covert malice masked by smooth deception—Piel participle מְכַסֶּה שִׂנְאָה (‘concealing hatred,’ H3680 + H8135) with שִׂפְתֵי־שָׁקֶר (‘lips of falsehood,’ H8193 + H8267)—and overt malice broadcast through Hiphil participle מוֹצִא דִבָּה (‘bringing out defamation/slander,’ יָצָא H3318 + דִּבָּה H1681), branded emphatically with resumptive pronoun הוּא כְסִיל (‘he is a fool,’ H3684). Swete LXX curiously reads χείλη δίκαια (‘righteous lips conceal hatred’), likely reflecting a graphic confusion between שֶׁקֶר (‘falsehood’) and צֶדֶק (‘righteousness’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PRO-10-P3",
+      "is_poetry": true,
+      "analytical": "In [the] abundance of words transgression does not cease,\nbut one-restraining his lips [is] prudent.",
+      "literary": "In a flood of words, transgression never stops,\nbut one who holds back his lips shows prudence.",
+      "dynamic": "Too much talk inevitably leads to sin,\nbut a sensible person knows when to hold his tongue.",
+      "exegetical_note": "בְּרֹב דְּבָרִים (‘in an abundance of words,’ H7230 + H1697) makes פָּשַׁע (‘transgression,’ H6588) unavoidable—Qal יֶחְדַּל (חָדַל H2308, ‘cease, fail, be absent’). By contrast, Qal participle חֹשֵׂךְ (חָשַׂךְ H2820, ‘withholding, restraining’) over one’s lips marks the מַשְׂכִּיל (‘prudent, insightful one,’ Hiphil participle שָׂכַל H7919; cf. Eccl 5:2; Jas 3:2)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PRO-10-P3",
+      "is_poetry": true,
+      "analytical": "Choice silver [is the] tongue of a righteous-person;\n[the] heart of [the] wicked [is] as a little-thing.",
+      "literary": "Choice silver marks the tongue of the righteous;\nthe heart of the wicked weighs next to nothing.",
+      "dynamic": "The words of the righteous are like fine silver,\nbut the thoughts of the wicked are worth almost nothing.",
+      "exegetical_note": "Niphal participle נִבְחָר (בָּחַר H977, ‘chosen, choice, select’; Swete LXX ἄργυρος πεπυρωμένος, ‘fire-refined silver’) values the לְשׁוֹן צַדִּיק (‘tongue of a righteous person,’ H3956 + H6662) as precious bullion, while the entire inner counsel—לֵב (‘heart/mind,’ H3820)—of the wicked amounts to כִּמְעָט (‘like a little thing,’ i.e., next to nothing, H4592; Swete LXX ἐκλείψει, ‘will fail’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PRO-10-P3",
+      "is_poetry": true,
+      "analytical": "[The] lips of a righteous-person shepherd [feed] many,\nbut fools die for lack of heart [sense].",
+      "literary": "The lips of the righteous sustain many,\nbut fools perish for want of understanding.",
+      "dynamic": "The words of the righteous keep many well fed,\nbut fools die off because they lack good sense.",
+      "exegetical_note": "Pastoral verb יִרְעוּ (Qal רָעָה H7462, ‘shepherd, pasture, nourish/feed’) takes dual שִׂפְתֵי צַדִּיק (‘the lips of a righteous person’) as subject and רַבִּים (‘many,’ H7227) as object: wise speech feeds an entire community. Conversely, אֱוִילִים (‘fools,’ H191) cannot even keep themselves alive, perishing (יָמוּתוּ, מוּת H4191) בַּחֲסַר־לֵב (‘through lack of heart/sense,’ H2638 + H3820)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "PRO-10-P4",
+      "is_poetry": true,
+      "analytical": "[The] blessing of YHWH—it makes-rich,\nand he does not add painful-toil with it.",
+      "literary": "Yahweh’s blessing alone makes one rich,\nand he adds no painful toil alongside it.",
+      "dynamic": "It is Yahweh’s blessing that brings true wealth,\nand he attaches no painful sorrow to it.",
+      "exegetical_note": "Second of 4 occurrences of יְהוָה (H3068) in ch. 10. Resumptive feminine pronoun הִיא (‘it,’ H1931) stresses that בִּרְכַּת יְהוָה (‘the blessing of Yahweh,’ H1293 + H3068) alone truly enriches (Hiphil תַעֲשִׁיר, עָשַׁר H6238, echoing and theologizing v. 4!). Colon 2 (וְלֹא־יוֹסִף עֶצֶב עִמָּהּ) permits two illuminating parsings of masculine Hiphil יוֹסִף (יָסַף H3254, ‘add’): either Yahweh is subject (‘and he adds no sorrow/painful toil with it,’ echoing עֶצֶב/עִצָּבוֹן H6089 in Gen 3:16–17), or masculine עֶצֶב is subject (‘and painful toil adds nothing to it,’ echoing Ps 127:2). Swete LXX conflates v. 6a into the opening and expands colon 2: εὐλογία Κυρίου ἐπὶ κεφαλὴν δικαίου· αὕτη πλουτίζει, καὶ οὐ μὴ προστεθῇ αὐτῇ λύπη ἐν καρδίᾳ (‘The blessing of the Lord is upon the head of a righteous man; it enriches, and grief in heart will by no means be added to it’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "PRO-10-P4",
+      "is_poetry": true,
+      "analytical": "Like sport to a fool [is] doing wicked-scheming,\nand [so is] wisdom to a man of understanding.",
+      "literary": "Plotting depravity amuses a fool,\nas wisdom delights a person of understanding.",
+      "dynamic": "A fool treats wicked schemes as mere amusement,\nwhile a discerning person takes the same delight in wisdom.",
+      "exegetical_note": "Elliptical parallelism carries the opening predicate כִּשְׂחוֹק (‘like laughter/sport/amusement,’ H7814) across both cola: just as practicing זִמָּה (‘wicked scheme, depraved plotting,’ H2154) is effortless amusement to a כְּסִיל (‘fool,’ H3684), so exercising חָכְמָה (‘wisdom,’ H2451) is natural delight to an אִישׁ תְּבוּנָה (‘person of understanding,’ H376 + H8394). Swete LXX supplies a finite verb in colon 2: ἡ δὲ σοφία ἀνδρὶ τίκτει φρόνησιν (‘but wisdom brings forth prudence for a man’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "PRO-10-P4",
+      "is_poetry": true,
+      "analytical": "[The] dread of a wicked-person—it will come-upon him,\nbut [the] desire of righteous-ones he [God] will grant.",
+      "literary": "The dread of the wicked will surely overtake him,\nbut the longing of the righteous will be met.",
+      "dynamic": "The worst thing a wicked person dreads will catch up with him,\nbut the deep desires of the righteous will be fulfilled.",
+      "exegetical_note": "Emphatic resumptive pronoun הִיא (‘it,’ matching v. 22’s rhythm) highlights the poetic irony of מְגוֹרַת רָשָׁע (‘the dread/terror of a wicked person,’ H4034 + H7563) overtaking him (תְבוֹאֶנּוּ, בּוֹא H935). In colon 2, impersonal active Qal יִתֵּן (נָתַן H5414, ‘one grants’—with Yahweh implicitly understood as giver, or rendered passively in English) answers תַאֲוַת צַדִּיקִים (‘the desire of the righteous,’ H8378 + H6662; Swete LXX ἐπιθυμία δὲ δικαίου δεκτή, ‘the desire of a righteous man is acceptable’)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "PRO-10-P4",
+      "is_poetry": true,
+      "analytical": "At [the] passing of a whirlwind, then [there is] no wicked-person,\nbut a righteous-person [is] an everlasting foundation.",
+      "literary": "When the whirlwind sweeps past, the wicked vanishes,\nbut the righteous stands as an enduring foundation.",
+      "dynamic": "Once the storm blows through, the wicked are gone,\nbut the righteous stand firm like bedrock.",
+      "exegetical_note": "Temporal infinitive construct כַּעֲבוֹר סוּפָה (‘when the whirlwind/tempest passes,’ עָבַר H5674 + סוּפָה H5492, echoing 1:27) sweeps the wicked into nonexistence (וְאֵין רָשָׁע, H369), contrasting sharply with architectural stability: the righteous is a יְסוֹד עוֹלָם (‘foundation of perpetuity/everlasting foundation,’ H3247 + H5769—anticipating Jesus’ parable of the house built on rock in Matt 7:24–27)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "PRO-10-P4",
+      "is_poetry": true,
+      "analytical": "Like vinegar to the teeth and like smoke to the eyes,\nso [is] the sluggard to those-who-send him.",
+      "literary": "As sharp vinegar to teeth and smoke to eyes,\nso is a sluggard to those who send him out.",
+      "dynamic": "Like sour vinegar on the teeth and stinging smoke in the eyes,\nso a lazy worker frustrates anyone who sends him on an errand.",
+      "exegetical_note": "A vivid sensory simile pairing two sharp bodily irritants—חֹמֶץ (‘vinegar,’ H2558, followed by a Masoretic paseq after כַּחֹמֶץ; Swete LXX ὄμφαξ, ‘unripe sour grape’) against שִׁנַּיִם (‘teeth,’ H8127) and עָשָׁן (‘smoke,’ H6227) against עֵינָיִם (‘eyes,’ H5869)—to depict the exasperation caused by הֶעָצֵל (‘the sluggard,’ H6102) to שֹׁלְחָיו (‘those who send him,’ Qal participle שָׁלַח H7971, plural of mastery or employers). Swete LXX generalizes the sluggard into παρανομία (‘lawlessness’)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "PRO-10-P4",
+      "is_poetry": true,
+      "analytical": "[The] fear of YHWH adds days,\nbut [the] years of [the] wicked will be cut-short.",
+      "literary": "The fear of Yahweh lengthens one’s days,\nbut the years of the wicked grow short.",
+      "dynamic": "The fear of Yahweh adds length to life,\nbut the years of the wicked are cut short.",
+      "exegetical_note": "Third of 4 occurrences of יְהוָה (H3068) in ch. 10, renewing the book’s governing motto יִרְאַת יְהוָה (‘the fear of Yahweh,’ H3374 + H3068, echoing 1:7; 9:10–11). Hiphil תּוֹסִיף (יָסַף H3254, ‘adds/prolongs’) extends יָמִים (‘days,’ H3117), while Qal feminine plural תִּקְצֹרְנָה (קָצַר I H7114, ‘grow short, be cut short’) trims שְׁנוֹת רְשָׁעִים (‘the years of the wicked,’ H8141 + H7563)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "PRO-10-P4",
+      "is_poetry": true,
+      "analytical": "[The] expectation of righteous-ones [is] gladness,\nbut [the] hope of [the] wicked will perish.",
+      "literary": "The expectation of the righteous yields gladness,\nbut the hope of the wicked fades to nothing.",
+      "dynamic": "The hopes of the righteous lead to joy,\nbut the expectations of the wicked come to nothing.",
+      "exegetical_note": "Balances two Hebrew synonyms for forward-looking hope—תּוֹחֶלֶת (‘expectation, hopeful waiting,’ H8431) and תִּקְוַת (‘hope, anticipated outcome,’ H8615)—against opposite destinies: שִׂמְחָה (‘joy, gladness,’ H8057) for the צַדִּיקִים versus Qal תֹּאבֵד (אָבַד H6, ‘will perish/vanish’) for the רְשָׁעִים. Swete LXX renders תּוֹחֶלֶת verbally as ἐνχρονίζει (‘lingers/abides’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "PRO-10-P4",
+      "is_poetry": true,
+      "analytical": "A stronghold for integrity [is the] way of YHWH,\nbut ruin for workers of iniquity.",
+      "literary": "The way of Yahweh is a fortress for integrity,\nbut ruin for all who practice iniquity.",
+      "dynamic": "Yahweh’s way protects people of integrity like a stronghold,\nbut it brings downfall to evildoers.",
+      "exegetical_note": "Fourth and final occurrence of יְהוָה (H3068) in ch. 10. דֶּרֶךְ יְהוָה (‘the way of Yahweh,’ H1870 + H3068—encompassing both God’s moral order and his active governance; Swete LXX reads φόβος Κυρίου, ‘the fear of the Lord’) proves simultaneously a מָעוֹז (‘stronghold, place of refuge,’ H4581) for לַתֹּם (‘integrity,’ abstract for concrete ‘the one who walks in integrity,’ H8537) and מְחִתָּה (‘ruin, terror,’ H4288, echoing vv. 14–15) for פֹעֲלֵי אָוֶן (‘workers of iniquity,’ H6466 + H205)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "PRO-10-P4",
+      "is_poetry": true,
+      "analytical": "A righteous-person to eternity will never be shaken,\nbut wicked-ones will not dwell-in [the] land.",
+      "literary": "The righteous will never totter,\nbut the wicked will never abide in the land.",
+      "dynamic": "The righteous will never be uprooted,\nbut the wicked will not remain in the land.",
+      "exegetical_note": "Echoes the covenantal land promise of 2:21–22 (cf. Ps 37:9, 29): poetic negation בַּל (H1077) with Niphal יִמּוֹט (מוֹט H4131, ‘totter, be shaken, moved’) guarantees the righteous unshakable permanence לְעוֹלָם (‘forever,’ H5769), whereas the wicked will not abide (יִשְׁכְּנוּ, שָׁכַן H7931) in אָרֶץ (‘the land/earth,’ H776)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "PRO-10-P4",
+      "is_poetry": true,
+      "analytical": "[The] mouth of a righteous-person bears-fruit [of] wisdom,\nbut a tongue of perversities will be cut-off.",
+      "literary": "The mouth of the righteous bears wisdom’s fruit,\nbut a perverse tongue will be cut away.",
+      "dynamic": "The mouth of the righteous produces wisdom like good fruit,\nbut a twisted tongue will be silenced.",
+      "exegetical_note": "Botanical verb יָנוּב (Qal נוּב H5107, ‘bear fruit, flourish,’ as in Ps 92:15 [Eng. 92:14]; Swete LXX ἀποστάζει, ‘distills/drips’) portrays wise words growing organically from a righteous life, whereas a לְשׁוֹן תַּהְפֻּכוֹת (‘tongue of perversities/distortions,’ H3956 + H8419, echoing 2:12, 14; 6:14) faces Niphal תִּכָּרֵת (כָּרַת H3772, ‘will be cut off/excised’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "PRO-10-P4",
+      "is_poetry": true,
+      "analytical": "[The] lips of a righteous-person know favor [what-is-acceptable],\nbut [the] mouth of [the] wicked [knows] perversities.",
+      "literary": "Righteous lips recognize what brings favor,\nbut the wicked mouth knows only perversity.",
+      "dynamic": "The righteous know how to speak gracious words,\nbut the wicked utter only what is twisted.",
+      "exegetical_note": "Closes ch. 10 in tight lexical pairing with v. 31: archaic paragogic-nun Qal יֵדְעוּן (יָדַע H3045, ‘know, discern’) governs רָצוֹן (‘goodwill, favor, what is acceptable/fitting,’ H7522; Swete LXX ἀποστάζει χάριτας, ‘distills graces’), while elliptical colon 2 repeats תַּהְפֻּכוֹת (‘perversities,’ H8419) from v. 31—leaving the wicked mouth capable of nothing except distortion."
+    }
+  ]
+}

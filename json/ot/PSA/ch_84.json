@@ -1,0 +1,146 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 84,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-84-P1",
+      "title": "Deep Longing for the Dwelling Place of Yahweh",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "PSA-84-P2",
+      "title": "The Pilgrims’ Journey Through the Valley of Baca to Zion",
+      "start_verse": 6,
+      "end_verse": 9
+    },
+    {
+      "id": "PSA-84-P3",
+      "title": "Prayer for the Anointed and Joy in Yahweh’s Courts",
+      "start_verse": 10,
+      "end_verse": 13
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-84-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster], upon the Gittith. Of the sons of Korah. A psalm [melody].",
+      "literary": "For the choirmaster, according to the Gittith. Of the sons of Korah. A psalm.",
+      "dynamic": "For the choir director, according to the Gittith. Of the sons of Korah. A psalm.",
+      "exegetical_note": "Masoretic paragraph start; MT 84:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 84:2–13 = EV 84:1–12; Swete 83:1–13 aligns 1:1 with MT). Swete 83:1 reads Εἰς τὸ τέλος, ὑπὲρ τῶν ληνῶν· τοῖς υἱοῖς Κόρε ψαλμός. Launches the Yahwistic appendix of Book III (Ps 84–89) immediately after the close of the Elohistic Psalter at Ps 83: the Tetragrammaton יְהוָה (H3068) returns in full prominence with 7 occurrences across 6 verses (vv. 2, 3, 4, 9, 12 [2×], 13), including 3× יְהוָה צְבָאוֹת (vv. 2, 4, 13) and 1× יְהוָה אֱלֹהִים צְבָאוֹת (v. 9) (alongside 7× אֱלֹהִים, 1× אֵל, 2× סֶלָה in vv. 5, 9, and 3× אַשְׁרֵי beatitudes in vv. 5, 6, 13). On עַל־הַגִּתִּית (‘according to the Gittith,’ H1665; Swete ὑπὲρ τῶν ληνῶν ‘concerning the winepresses’), see Ps 8:1; 81:1. Attributed to the Korahite Levitical singers/gatekeepers (cf. v. 11; Ps 42–49; 85; 87–88)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-84-P1",
+      "is_poetry": true,
+      "analytical": "How beloved [are] your dwelling-places,\nYHWH of Hosts!",
+      "literary": "How cherished are your dwelling places,\nYahweh of Hosts!",
+      "dynamic": "How deeply treasured is your home,\nYahweh of Hosts!",
+      "exegetical_note": "MT 84:2 [EV 84:1]; Swete 83:2 (Ὡς ἀγαπητὰ τὰ σκηνώματά σου, Κύριε τῶν δυνάμεων.). First of 7 occurrences of יְהוָה (H3068) in Psalm 84, opening an inclusio with v. 13 on the title יְהוָה צְבָאוֹת (‘Yahweh of Hosts’). Adjective יְדִידוֹת (יָדִיד ‘beloved, dear, cherished,’ H3039; Swete ἀγαπητά) expresses warm covenant affection for מִשְׁכְּנוֹתֶיךָ (‘your dwelling-places / tabernacles,’ poetic plural of majesty from מִשְׁכָּן H4908, recalling the sanctuary precincts in Zion)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-84-P1",
+      "is_poetry": true,
+      "analytical": "My soul has longed, and even pined-away, for [the] courts of YHWH;\nmy heart and my flesh ring-out-with-joy to [the] living God.",
+      "literary": "My very soul pines, growing faint for Yahweh’s courts;\nmy heart and my flesh break forth in song to the living God.",
+      "dynamic": "My whole being aches and pines for the courtyards of Yahweh;\nmy heart and body sing aloud for joy to the living God.",
+      "exegetical_note": "MT 84:3 [EV 84:2]; Swete 83:3 (ἐπιποθεῖ καὶ ἐκλείπει ἡ ψυχή μου εἰς τὰς αὐλὰς τοῦ κυρίου· ἡ καρδία μου καὶ ἡ σάρξ μου ἠγαλλιάσαντο ἐπὶ θεὸν ζῶντα.). WLC marks a paseq after כָּלְתָה. Second of 7 occurrences of יְהוָה (H3068). Intensifies longing with Niphal נִכְסְפָה (כָּסַף ‘long intensely, pale with desire,’ H3700) + Qal כָּלְתָה (כָּלָה ‘pine away, grow faint,’ H3615) for חַצְרוֹת יְהוָה (חָצֵר I ‘temple courts,’ H2691—NOT homograph ‘village’!). Colon 2 unites the whole-person merism לִבִּי וּבְשָׂרִי (‘my heart and my flesh’) with Piel יְרַנְּנוּ (רָנַן ‘ring out, sing aloud for joy,’ H7442—NOT automated gloss ‘overcome’!) toward אֵל־חָי (‘living God,’ H410 + H2416—NOT automated gloss ‘kinsfolk’!; echoing Korahite Ps 42:3)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-84-P1",
+      "is_poetry": true,
+      "analytical": "Even a bird has found a house,\nand [the] swallow a nest for herself, where she has laid her young—\nat your altars, YHWH of Hosts,\nmy King and my God!",
+      "literary": "Even the small bird secures a lodging,\nand the swallow weaves herself a nest to shelter her young—\nright near your altars, Yahweh of Hosts,\nmy King and my God!",
+      "dynamic": "Even a tiny bird discovers a place to live,\nand the swallow builds a nest to raise her chicks—\nclose beside your altars, Yahweh of Hosts,\nmy King and my God!",
+      "exegetical_note": "MT 84:4 [EV 84:3]; Swete 83:4 (καὶ γὰρ στρουθίον εὗρεν ἑαυτῷ οἰκίαν, καὶ τρυγὼν νοσσιὰν ἑαυτῇ οὗ θήσει τὰ νοσσία αὐτῆς· τὰ θυσιαστήριά σου, Κύριε τῶν δυνάμεων, ὁ βασιλεύς μου καὶ ὁ θεός μου.). WLC marks two paseqs, after צִפּוֹר and after וּדְרוֹר. Third of 7 occurrences of יְהוָה (H3068). Pairs צִפּוֹר (‘small bird, sparrow,’ H6833; Swete στρουθίον) finding בַיִת (‘a house/home,’ H1004—never automated gloss ‘between’!) with דְּרוֹר (‘swallow,’ BDB דְּרוֹר II H1866; Swete τρυγών ‘turtledove’) placing אֶפְרֹחֶיהָ (‘her chicks/young,’ H667) in her nest. In colon 3, אֶת־מִזְבְּחוֹתֶיךָ permits either preposition אֵת II (‘beside/near your altars,’ locating the birds’ sanctuary home) or direct-object/exclamatory אֵת I (‘O your altars!’ echoing the longing of v. 3, as reflected in Swete’s vocative/accusative τὰ θυσιαστήριά σου)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-84-P1",
+      "is_poetry": true,
+      "analytical": "Blessed [how-happy] [are] those-dwelling in your house;\ncontinually they praise you.\nSelah",
+      "literary": "Blessed are all who make their home in your house;\nendlessly they sing forth your praise.\nSelah",
+      "dynamic": "How fortunate are those who live in your house;\nthey are forever lifting up praise to you.\nSelah",
+      "exegetical_note": "MT 84:5 [EV 84:4]; Swete 83:5 (μακάριοι πάντες οἱ κατοικοῦντες ἐν τῷ οἴκῳ σου, εἰς τοὺς αἰῶνας τῶν αἰώνων αἰνέσουσίν σε. διάψαλμα.). First of three אַשְׁרֵי (‘blessed, how happy,’ H835) beatitudes structuring the psalm (vv. 5, 6, 13). Pairs יוֹשְׁבֵי בֵיתֶךָ (‘those dwelling in your house,’ H1004) with adverb עוֹד (‘still, continually, evermore,’ H5750; Swete εἰς τοὺς αἰῶνας τῶν αἰώνων) and Piel יְהַלְלוּךָ (הָלַל ‘praise,’ H1984—NOT automated gloss ‘shine’!). First of two סֶלָה (H5542; Swete διάψαλμα) markers in Psalm 84 (alongside v. 9)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-84-P2",
+      "is_poetry": true,
+      "analytical": "Blessed [is] [the] human [whose] strength [is] to him in you—\nhighways [are] in their heart!",
+      "literary": "Blessed is the traveler whose strength resides in you—\nthe pilgrim roads run straight through their hearts!",
+      "dynamic": "How fortunate are those who find their strength in you,\nwhose hearts are set on the pilgrim highways!",
+      "exegetical_note": "MT 84:6 [EV 84:5]; Swete 83:6 (μακάριος ἀνὴρ οὗ ἐστιν ἡ ἀντίλημψις αὐτοῦ παρὰ σοῦ, Κύριε· ἀναβάσεις ἐν τῇ καρδίᾳ αὐτοῦ διέθετο,). Second אַשְׁרֵי beatitude. Pausal 2ms suffix בָךְ (‘in you,’ addressing God) is mis-tagged Sp2fs in OSHB—translate strictly masculine! Compressed nominal colon 2, מְסִלּוֹת בִּלְבָבָם (‘highways [are] in their heart,’ H4546 + H3824, shifting to plural suffix after collective אָדָם), evokes pilgrims who carry the roads to Zion within their longing hearts (note Swete reads ἀναβάσεις ‘ascents’ [linking to Songs of Ascents, Ps 120–134] and supplies verb διέθετο)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-84-P2",
+      "is_poetry": true,
+      "analytical": "Passing-through in [the] Valley of Baca, a spring they make it;\nalso [with] blessings [the] early-rain covers [it].",
+      "literary": "Crossing the Valley of Baca, they transform it into a spring;\nthe autumn rain drapes it in blessings.",
+      "dynamic": "Even as they travel through the arid Valley of Baca, they turn it into a place of springs;\nthe autumn rain also blankets it with blessings.",
+      "exegetical_note": "MT 84:7 [EV 84:6]; Swete 83:7 (ἐν τῇ κοιλάδι τοῦ κλαυθμῶνος, εἰς τόπον ὃν ἔθετο. καὶ γὰρ εὐλογίας δώσει ὁ νομοθετῶν·). WLC marks a paseq after עֹבְרֵי. Richly layered pilgrimage crux: עֵמֶק הַבָּכָא (‘Valley of Baca,’ BDB בָּכָא H1056 ‘balsam-tree,’ a dry-land shrub exuding tear-like resin, playing directly on בָּכָה ‘weep,’ whence Swete κοιλάδι τοῦ κλαυθμῶνος ‘Valley of Weeping’) is transformed into מַעְיָן (‘a spring,’ H4599). In colon 2, Hiphil יַעְטֶה is BDB עָטָה I (‘wrap, clothe, cover,’ H5844—NOT homograph ‘grasp’!), with subject מוֹרֶה (‘early/autumn rain,’ H4175; cf. Joel 2:23; contrast Swete ὁ νομοθετῶν ‘the lawgiver,’ reading homograph מוֹרֶה ‘teacher’ from יָרָה) and object בְּרָכוֹת (‘blessings,’ H1293—creating an auditory pun on בְּרֵכוֹת ‘pools’!)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-84-P2",
+      "is_poetry": true,
+      "analytical": "They go from strength to strength;\n[each] appears before [to] God in Zion.",
+      "literary": "Onward they climb from vigor to vigor,\nuntil every traveler appears before God in Zion.",
+      "dynamic": "They grow stronger with every step along the journey,\nuntil each pilgrim stands before God in Zion.",
+      "exegetical_note": "MT 84:8 [EV 84:7]; Swete 83:8 (πορεύσονται ἐκ δυνάμεως εἰς δύναμιν, ὀφθήσεται ὁ θεὸς τῶν θεῶν ἐν Σιών.). Idiom מֵחַיִל אֶל־חָיִל (‘from strength to strength,’ H2428; Swete ἐκ δυνάμεως εἰς δύναμιν—possibly also ‘from outer rampart to inner rampart’) pictures pilgrims gaining vigor rather than tiring as Zion nears. In colon 2, Niphal 3ms יֵרָאֶה אֶל־אֱלֹהִים reflects the distributive pilgrimage formula ‘each one appears before God’ (cf. Exod 23:17; 34:23; Deut 16:16); notice Swete vocalizes אֶל as אֵל (‘God’), reading ὀφθήσεται ὁ θεὸς τῶν θεῶν ἐν Σιών (‘the God of gods shall be seen in Zion’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-84-P2",
+      "is_poetry": true,
+      "analytical": "YHWH, God of Hosts, hear my prayer;\ngive-ear, God of Jacob!\nSelah",
+      "literary": "Yahweh, God of Hosts, hear my prayer;\nbend your ear, God of Jacob!\nSelah",
+      "dynamic": "Yahweh, God of Hosts, hear my prayer;\nlisten closely, God of Jacob!\nSelah",
+      "exegetical_note": "MT 84:9 [EV 84:8]; Swete 83:9 (Κύριε ὁ θεὸς τῶν δυνάμεων, εἰσάκουσον τῆς προσευχῆς μου, ἐνώτισαι, ὁ θεὸς Ἰακώβ. διάψαλμα.). Fourth of 7 occurrences of יְהוָה (H3068) in Psalm 84, pairing the appositional title יְהוָה אֱלֹהִים צְבָאוֹת (cf. Ps 80:5, 20) with אֱלֹהֵי יַעֲקֹב and twin paragogic imperatives שִׁמְעָה (‘hear!’) and הַאֲזִינָה (‘give ear!’). Second and final סֶלָה (H5542; Swete διάψαλμα) in Psalm 84."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-84-P3",
+      "is_poetry": true,
+      "analytical": "Our shield, behold, God,\nand look-upon [the] face of your anointed-one!",
+      "literary": "Turn your gaze on our shield, God,\nand regard with favor the face of your anointed!",
+      "dynamic": "Look upon our shield, God,\nand gaze with favor upon your anointed king!",
+      "exegetical_note": "MT 84:10 [EV 84:9]; Swete 83:10 (ὑπερασπιστὰ ἡμῶν ἴδε ὁ θεός, καὶ ἐπίβλεψον ἐπὶ τὸ πρόσωπον τοῦ χριστοῦ σου.). Royal intercession at the heart of the pilgrimage song: fronted מָגִנֵּנוּ (‘our shield,’ H4043) serves most naturally as the direct object of רְאֵה (‘behold/look upon’), standing in strict synonymous parallelism with מְשִׁיחֶךָ (‘your anointed one [the Davidic king],’ H4899; cf. Ps 89:19, where ‘our shield’ designates the king!). Note also the alternative vocative reading (‘O God our shield, look,’ matching v. 12 and Swete ὑπερασπιστὰ ἡμῶν ἴδε ὁ θεός)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-84-P3",
+      "is_poetry": true,
+      "analytical": "For good [better] [is] a day in your courts than a thousand;\nI have chosen to stand-at-the-threshold in [the] house of my God\nrather than to dwell in [the] tents of wickedness.",
+      "literary": "For a single day within your courts surpasses a thousand elsewhere;\nI would rather stand at the threshold of my God’s house\nthan make my home inside the tents of wickedness.",
+      "dynamic": "For one single day in your courtyards outweighs a thousand anywhere else;\nI would far rather stand guard at the doorway of my God’s house\nthan live in comfort among the tents of the wicked.",
+      "exegetical_note": "MT 84:11 [EV 84:10]; Swete 83:11 (ὅτι κρείσσων ἡμέρα μία ἐν ταῖς αὐλαῖς σου ὑπὲρ χιλιάδας· ἐξελεξάμην παραριπτεῖσθαι ἐν τῷ οἴκῳ τοῦ θεοῦ μᾶλλον ἢ οἰκεῖν ἐπὶ σκηνώμασιν ἁμαρτωλῶν.). Features two rare verbal forms: Hithpoel infinitive construct הִסְתּוֹפֵף (denominative biblical hapax סָפַף from סַף ‘threshold,’ H5605—‘stand at / guard the threshold,’ directly evoking the Korahite Levites’ hereditary ministry as sanctuary gatekeepers in 1 Chr 9:19; 26:1–19; Swete renders humbling παραριπτεῖσθαι ‘be cast down/lie humbly’) contrasted with Qal infinitive מִדּוּר (דּוּר ‘dwell,’ H1752—its sole occurrence with this Aramaizing sense in Hebrew OT) inside אָהֳלֵי־רֶשַׁע (‘tents of wickedness,’ H7562)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-84-P3",
+      "is_poetry": true,
+      "analytical": "For a sun and a shield [is] YHWH God;\nfavor [grace] and glory YHWH gives;\nhe does not withhold good from those-walking in blamelessness.",
+      "literary": "For Yahweh God stands as both sun and shield;\nYahweh grants grace and honor;\nhe refuses no good gift to those who walk in integrity.",
+      "dynamic": "For Yahweh God shines as our sun and protects us as a shield;\nYahweh pours out favor and honor,\nand he holds back nothing good from those who live blamelessly.",
+      "exegetical_note": "MT 84:12 [EV 84:11]; Swete 83:12 (ὅτι ἔλεον καὶ ἀλήθειαν ἀγαπᾷ Κύριος ὁ θεός, χάριν καὶ δόξαν δώσει· Κύριος οὐχ ὑστερήσει τὰ ἀγαθὰ τοὺς πορευομένους ἐν ἀκακίᾳ.). WLC marks a paseq after שֶׁמֶשׁ. Contains two occurrences of יְהוָה (H3068—occurrences #5 and #6 of 7 in Psalm 84!). Uniquely in the entire Hebrew Bible, MT directly calls Yahweh שֶׁמֶשׁ וּמָגֵן (‘sun and shield,’ H8121 + H4043, combining radiant life-giving splendor with impenetrable protection; notably, Swete 83:12 replaces the bold solar metaphor with ἔλεον καὶ ἀλήθειαν ἀγαπᾷ ‘loves mercy and truth’ to avoid pagan solar-deity associations!). Pairs חֵן וְכָבוֹד (‘favor/grace and glory/honor,’ H2580 + H3519) with generous provision for those walking בְּתָמִים (‘in blamelessness/integrity,’ H8549)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-84-P3",
+      "is_poetry": true,
+      "analytical": "YHWH of Hosts,\nblessed [how-happy] [is] [the] human trusting in you!",
+      "literary": "Yahweh of Hosts,\nhow blessed is every soul who relies on you!",
+      "dynamic": "Yahweh of Hosts,\nhow truly fortunate is the person who trusts in you!",
+      "exegetical_note": "MT 84:13 [EV 84:12]; Swete 83:13 (Κύριε τῶν δυνάμεων, μακάριος ἄνθρωπος ὁ ἐλπίζων ἐπὶ σέ.). Seventh and final occurrence of יְהוָה (H3068) in Psalm 84, closing the psalm’s inclusio on יְהוָה צְבָאוֹת (cf. v. 2) and crowning the triad of אַשְׁרֵי beatitudes (vv. 5, 6, 13). Pausal 2ms suffix בָּךְ (‘in you,’ addressing Yahweh) is mis-tagged Sp2fs in OSHB—translate strictly masculine!"
+    }
+  ]
+}

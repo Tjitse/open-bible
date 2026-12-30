@@ -1,0 +1,227 @@
+{
+  "book_code": "LAM",
+  "book_name": "Lamentations",
+  "chapter": 5,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "LAM-05-P1",
+      "title": "Plea to Remember: Dispossession, Servitude, and Famine",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "LAM-05-P2",
+      "title": "Violation, Fallen Joy, and Desolation on Mount Zion",
+      "start_verse": 11,
+      "end_verse": 18
+    },
+    {
+      "id": "LAM-05-P3",
+      "title": "Yahweh’s Eternal Throne and Final Cry for Restoration",
+      "start_verse": 19,
+      "end_verse": 22
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LAM-05-P1",
+      "is_poetry": true,
+      "analytical": "Remember, YHWH, what has happened to us;\ngaze and look-upon our reproach!",
+      "literary": "Remember, Yahweh, what has befallen us;\nlook down and see our disgrace!",
+      "dynamic": "Remember, Yahweh, everything that has happened to us;\nlook closely and see our humiliation!",
+      "exegetical_note": "Opening couplet of Lamentations 5, a 22-verse communal lament prayer that preserves the alphabetic count of the 22 Hebrew letters without employing an acrostic pattern—and shifts from the limping qinah (3+2) meter of chapters 1–4 into balanced 3+3 parallel couplets. Masoretic Ketiv/Qere pair: the Ketiv writes the short Hiphil imperative הביט (‘look’), while the Qere reads the lengthened imperative with paragogic he, הַבִּיטָה (‘gaze / look!’, H5027, matching 1:11 and 2:20); the translation follows the Qere. Three imperatives—זְכֹר (‘remember’), הַבִּיטָה (‘gaze’), and וּרְאֵה (‘and see’)—summon יְהוָה (H3068; 3 occurrences in chapter 5: vv. 1, 19, 21) to witness the community’s חֶרְפָּתֵנוּ (‘our reproach/disgrace’, H2781)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LAM-05-P1",
+      "is_poetry": true,
+      "analytical": "Our inheritance has been turned-over to strangers,\nour houses to foreigners.",
+      "literary": "Our inheritance has been handed to strangers,\nour houses to foreigners.",
+      "dynamic": "Our ancestral land has been handed over to strangers,\nand our homes belong to foreigners.",
+      "exegetical_note": "First item in the community’s catalog of post-586 BCE devastation (vv. 2–18). Covenant land tenure—נַחֲלָתֵנוּ (‘our inheritance / ancestral allotment’, H5159)—and family houses (בָּתֵּינוּ, בַּיִת H1004) have been overturned (Niphal נֶהֶפְכָה, הָפַךְ H2015) into the hands of זָרִים (‘strangers / outsiders’, H2114) and נָכְרִים (‘foreigners’, H5237), reversing the Deuteronomic promise of settled inheritance (Deut 6:10–11; compare Ps 79:1)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LAM-05-P1",
+      "is_poetry": true,
+      "analytical": "Orphans we have become, and without father;\nour mothers [are] like widows.",
+      "literary": "We have become orphans, and without a father;\nour mothers are like widows.",
+      "dynamic": "We have been left like fatherless orphans,\nand our mothers are treated like widows.",
+      "exegetical_note": "Masoretic Ketiv/Qere pair: the Ketiv reads asyndetic אין (‘without’, mirrored by Septuagint οὐχ ὑπάρχει πατήρ), whereas the Qere adds the conjunction וְאֵין (‘and without’, H369); the translation follows the Qere. The simile כְּאַלְמָנוֹת (‘like widows’, H490) poignantly captures the limbo of wives whose husbands were slain or deported to Babylon without confirmation of death—echoing the opening image of Jerusalem sitting like a widow in 1:1."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LAM-05-P1",
+      "is_poetry": true,
+      "analytical": "Our water for silver we drink;\nour wood at a price comes [to us].",
+      "literary": "We must pay silver to drink our own water;\nour own firewood comes only at a price.",
+      "dynamic": "We have to buy our own drinking water with silver,\nand even our own firewood costs us money.",
+      "exegetical_note": "Possessive suffixes on מֵימֵינוּ (‘our water’, H4325) and עֵצֵינוּ (‘our wood’, H6086) sharpen the indignity of foreign occupation: Judeans must pay tribute or cash (בְּכֶסֶף ‘for silver’, בִּמְחִיר ‘at a price’) for basic resources drawn from their own wells and hills. Textually, the Septuagint exhibits a curious corruption here, reading ἐξ ἡμερῶν ἡμῶν (‘from our days’, confusing מֵימֵינוּ with מִיָּמֵינוּ) and omitting ‘for silver we drink’."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LAM-05-P1",
+      "is_poetry": true,
+      "analytical": "Upon our neck we are pursued;\nwe grow-weary, and no rest is given to us.",
+      "literary": "Our pursuers are hard upon our necks;\nwe are worn out, and no rest is given us.",
+      "dynamic": "Our oppressors press right down on our necks;\nwe are utterly exhausted, yet given no rest.",
+      "exegetical_note": "Masoretic Ketiv/Qere pair: the Ketiv writes asyndetic לא (‘not’, reflected by Septuagint οὐκ ἀνεπαύθημεν), while the Qere adds the conjunction וְלֹא (‘and not’); the translation follows the Qere. The terse opening phrase עַל צַוָּארֵנוּ נִרְדָּפְנוּ (‘upon our neck we are pursued’, H6677 + Niphal of רָדַף H7291) pictures slave-drivers or pursuers breathing directly down the necks of exhausted captives (compare the yoke imagery of 1:14 and Deut 28:48). Impersonal Hophal הוּנַח לָנוּ (נוּחַ H5117, ‘rest has been granted to us’, negated) carries a minor Masoretic accentuation note in Codex Leningradensis relative to some printed editions."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LAM-05-P1",
+      "is_poetry": true,
+      "analytical": "[To] Egypt we gave [the] hand,\n[to] Assyria, to be-sated [with] bread.",
+      "literary": "To Egypt we held out our hand,\nand to Assyria, to get our fill of bread.",
+      "dynamic": "We had to submit to Egypt\nand beg Assyria just to get enough bread to eat.",
+      "exegetical_note": "The idiom נָתַן יָד (‘give the hand’, H5414 + H3027; compare 2 Kgs 10:15; Jer 50:15; Ezek 17:18) denotes political submission, treaty vassalage, or desperate begging for survival (לִשְׂבֹּעַ לָחֶם, ‘to have enough bread’, H7646 + H3899). Naming Egypt and Assyria (מִצְרַיִם … אַשּׁוּר) uses the classic prophetic pair for the twin imperial superpowers flanking Judah (compare Jer 2:18, 36; Hos 7:11; 12:2 [EV 12:1]), with ‘Assyria’ serving as an archaizing poetic designation for Mesopotamian domination (compare Ezra 6:22). The Septuagint misreads נָתַנּוּ as third-person singular (‘Egypt gave a hand’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LAM-05-P1",
+      "is_poetry": true,
+      "analytical": "Our fathers sinned, and they-are-no-more;\nand we—their iniquities we bear.",
+      "literary": "Our ancestors sinned and are no more,\nand we are the ones who bear their iniquities.",
+      "dynamic": "Our ancestors sinned and are now gone,\nwhile we are left carrying the weight of their guilt.",
+      "exegetical_note": "Contains a double Masoretic Ketiv/Qere pair—both involving the addition of the conjunction vav: first, Ketiv אינם versus Qere וְאֵינָם (‘and they are no more’, H369); second, Ketiv אנחנו versus Qere וַאֲנַחְנוּ (‘and we’, H587). The Septuagint reflects the asyndetic Ketiv in both clauses (οὐχ ὑπάρχουσιν, ἡμεῖς), while the translation follows the Qere. The survivors’ poignant lament over bearing ancestral guilt (עֲוֺנֹתֵיהֶם סָבָלְנוּ, H5771 + H5445 ‘carry a heavy load’) echoes the exilic proverb debated in Jer 31:29 and Ezek 18:2, though the community candidly acknowledges its own sin as well in v. 16 (‘for we have sinned’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LAM-05-P1",
+      "is_poetry": true,
+      "analytical": "Slaves have ruled over us;\nthere is no deliverer from their hand.",
+      "literary": "Slaves now rule over us;\nthere is no one to tear us from their grasp.",
+      "dynamic": "Foreign slaves now rule over us,\nand no one can rescue us from their grip.",
+      "exegetical_note": "Laments the humiliating reversal of civic status (compare Prov 30:22; Eccl 10:7): עֲבָדִים (‘slaves / subordinate vassal officials’, H5650—probably Babylonian imperial functionaries or subjugated neighbors appointed over Judah) exercise dominion (מָשְׁלוּ, H4910). Participle פֹּרֵק (פָּרַק H6561, ‘tear away / snatch free’; Septuagint λυτρούμενος ‘redeeming’) echoes Ps 7:3 [EV 7:2] and 136:24, underscoring utter helplessness without Yahweh’s intervention."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LAM-05-P1",
+      "is_poetry": true,
+      "analytical": "At [the price of] our life we bring-in our bread,\nfrom before [the] sword of the wilderness.",
+      "literary": "At the peril of our lives we gather our bread,\nbecause of the sword in the wilderness.",
+      "dynamic": "We risk our lives just to bring in our daily food,\nbecause armed raiders prowl the desert.",
+      "exegetical_note": "Preposition בְּ in בְּנַפְשֵׁנוּ (H5315, ‘at the cost/risk of our lives’, beth pretii; compare 2 Sam 23:17; 1 Kgs 2:23) depicts surviving Judeans venturing out into unguarded fields to harvest grain (נָבִיא לַחְמֵנוּ) under constant threat from חֶרֶב הַמִּדְבָּר (‘the sword of the wilderness’, H2719 + H4057—nomadic desert bandits preying on undefended post-586 BCE villages)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LAM-05-P1",
+      "is_poetry": true,
+      "analytical": "Our skin like an oven has grown-hot,\nfrom before [the] scorching-blasts of famine.",
+      "literary": "Our skin burns hot as an oven\nfrom the scorching fevers of famine.",
+      "dynamic": "Our skin burns as hot as an oven\nfrom the searing heat of starvation.",
+      "exegetical_note": "Collective singular עוֹרֵנוּ (‘our skin’, H5785) takes a plural Niphal verb נִכְמָרוּ (כָּמַר H3648, ‘grow hot / burn / shrivel’; Septuagint double-renders ἐπελιώθη, συνεσπάσθησαν ‘turned livid and shrank’), comparing famine-parched skin to a clay baking oven (כְּתַנּוּר, H8574). The rare poetic plural זַלְעֲפוֹת (זַלְעָפָה H2152, ‘raging heat / scorching blast’; compare Ps 11:6; 119:53) vividly describes the feverish blasts of starvation."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LAM-05-P2",
+      "is_poetry": true,
+      "analytical": "Women in Zion they violated,\nvirgins in [the] cities of Judah.",
+      "literary": "They ravished women in Zion,\nand young women in the towns of Judah.",
+      "dynamic": "Soldiers raped the women in Zion\nand violated the young women across the towns of Judah.",
+      "exegetical_note": "Begins a stark four-verse survey of wartime atrocities against every social group—women (v. 11), princes and elders (v. 12), young men and boys (v. 13), and the silenced elders and musicians (v. 14). Piel עִנּוּ derives from עָנָה II (H6031b) in its specific legal sense of sexual violation and assault (compare Gen 34:2; Deut 22:24, 29; 2 Sam 13:12, 14), sparing neither married women (נָשִׁים) in Zion nor unmarried young women (בְּתֻלֹת, H1330) throughout Judah’s towns."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LAM-05-P2",
+      "is_poetry": true,
+      "analytical": "Princes by their hand were hung-up;\n[the] faces of elders were not honored.",
+      "literary": "Princes were hung up by their hands;\nno respect was shown to the elders.",
+      "dynamic": "Leaders were strung up by their hands,\nand elders were treated with utter contempt.",
+      "exegetical_note": "Niphal נִתְלוּ (תָּלָה H8518, ‘were hung up / impaled’) with בְּיָדָם (‘by their hand[s]’) is syntactically open to two grim senses: princes tortured or publicly displayed by being suspended by their own hands, or executed by the hands of their Babylonian conquerors (compare 2 Kgs 25:18–21). Parallel Niphal לֹא נֶהְדָּרוּ (הָדַר H1921, ‘were not honored’) echoes Lev 19:32 (‘you must honor the face of an old man’) and Lam 4:16, exposing the total collapse of reverent social order."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LAM-05-P2",
+      "is_poetry": true,
+      "analytical": "Young-men [the] hand-mill carried,\nand boys beneath the wood stumbled.",
+      "literary": "Young men were forced to turn the millstone,\nand boys staggered under loads of wood.",
+      "dynamic": "Young men were put to grinding at the mill,\nand young boys collapsed under heavy bundles of firewood.",
+      "exegetical_note": "The biblical hapax legomenon טְחוֹן (H2911, ‘hand-mill / millstone’, from טָחַן ‘grind’) names heavy daily grain-grinding—traditionally the menial task of female servants or humiliated war captives like Samson (Judg 16:21; compare Isa 47:2). The Septuagint misunderstood the rare noun and rendered κλαυθμὸν (‘weeping’). Parallel בָּעֵץ כָּשָׁלוּ (‘stumbled under the wood’, H6086 + H3782) evokes both forced timber-hauling for occupiers and the humiliating servitude of wood-cutters (Josh 9:21, 27)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LAM-05-P2",
+      "is_poetry": true,
+      "analytical": "Elders from [the] gate have ceased,\nyoung-men from their music.",
+      "literary": "The elders have left the city gate;\nthe young men have ceased their music.",
+      "dynamic": "The elders no longer gather at the city gate,\nand the young men have laid down their instruments.",
+      "exegetical_note": "Double verb ellipsis with שָׁבָתוּ (שָׁבַת H7673, ‘cease / desist’, repeated immediately at the head of v. 15) silences two pillars of community life: judicial wisdom of elders (זְקֵנִים) in the שַׁעַר (‘city gate’, H8179, Israel’s civic courtroom and council square) and joyful celebration of young men (בַּחוּרִים) with stringed music (נְגִינָתָם, H5058; compare 3:14)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LAM-05-P2",
+      "is_poetry": true,
+      "analytical": "Ceased has [the] joy of our heart;\nturned to mourning has our dance.",
+      "literary": "Joy has ceased in our hearts;\nour dancing has turned into mourning.",
+      "dynamic": "All joy has vanished from our hearts;\nour festive dancing has turned into grief.",
+      "exegetical_note": "Picks up שָׁבַת (‘has ceased’, H7673) from v. 14 and Niphal נֶהְפַּךְ (‘has been turned’, H2015) from v. 2 to lament the inversion of Israel’s festival life: מְשׂוֹשׂ לִבֵּנוּ (‘the exultation of our heart’, H4885) is extinguished, and מְחֹלֵנוּ (‘our dancing’, H4234) becomes אֵבֶל (‘mourning’, H60)—the exact opposite of the restoration promised in Jer 31:13 and Ps 30:12 [EV 30:11]."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LAM-05-P2",
+      "is_poetry": true,
+      "analytical": "Fallen has [the] crown of our head;\nwoe now to us, for we have sinned!",
+      "literary": "The crown has fallen from our head;\nwoe to us, for we have sinned!",
+      "dynamic": "The crown of honor has fallen from our head!\nWoe to us, because we have sinned!",
+      "exegetical_note": "The fallen עֲטֶרֶת רֹאשֵׁנוּ (‘crown/wreath of our head’, H5850 + H7218; compare Jer 13:18; Job 19:9) symbolizes both the Davidic monarchy and Zion’s festive dignity. Crucially, the communal confession אוֹי־נָא לָנוּ כִּי חָטָאנוּ (‘woe now to us, for we have sinned!’, H188 + H4994 + H2398) balances v. 7: the survivors do not blame their ancestors alone, but take full moral responsibility for their own sin."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LAM-05-P2",
+      "is_poetry": true,
+      "analytical": "Because-of this has become faint our heart;\nbecause-of these have grown-dark our eyes—",
+      "literary": "Because of this our hearts have grown faint;\nbecause of these things our eyes have grown dim—",
+      "dynamic": "Because of all this our hearts feel sick and faint;\nbecause of these tragedies our eyes have grown dim with tears—",
+      "exegetical_note": "Links vv. 1–16 backward and v. 18 forward through parallel causal demonstratives עַל־זֶה (‘because of this’) and עַל־אֵלֶּה (‘because of these’). The adjective דָוֶה (‘faint / heartsick / unwell’, H1739) directly echoes Zion’s closing sigh in 1:22 (וְלִבִּי דַוָּי), while darkened eyes (חָשְׁכוּ עֵינֵינוּ, H2821 + H5869) express grief-worn exhaustion (compare Ps 69:24 [EV 69:23])."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LAM-05-P2",
+      "is_poetry": true,
+      "analytical": "because-of Mount Zion which lies-desolate:\nfoxes prowl in it.",
+      "literary": "because of Mount Zion, which lies desolate,\nwith foxes prowling over it.",
+      "dynamic": "because Mount Zion lies completely deserted,\nwith wild foxes roaming across its ruins.",
+      "exegetical_note": "Completes the causal chain of v. 17 with a third עַל (‘because of’), focusing the entire chapter’s grief onto הַר־צִיּוֹן שֶׁשָּׁמֵם (‘Mount Zion, which lies desolate’, using poetic relative prefix שֶׁ־ + Qal שָׁמֵם H8074). Intensive Piel הִלְּכוּ־בוֹ (‘walk back and forth / prowl over it’, H1980) with שׁוּעָלִים (‘foxes / jackals’, H7776; Septuagint ἀλώπεκες ‘foxes’) paints the haunting picture of wild scavengers claiming the sacred temple mount (compare Mic 3:12; Jer 26:18). A Masoretic open paragraph break (petuchah) follows v. 18, marking the great liturgical turn of vv. 19–22."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LAM-05-P3",
+      "is_poetry": true,
+      "analytical": "You, YHWH, forever remain-enthroned;\nyour throne [is] to generation and generation.",
+      "literary": "Yet you, Yahweh, sit enthroned forever;\nyour throne endures from generation to generation.",
+      "dynamic": "Yet you, Yahweh, reign forever;\nyour royal throne stands firm through every generation.",
+      "exegetical_note": "Following the Masoretic paragraph break after v. 18, emphatic pronoun אַתָּה (‘You!’, H859) pivots sharply from ruined Mount Zion to the indestructible kingship of יְהוָה (H3068). Verb תֵּשֵׁב (יָשַׁב H3427, ‘sit / dwell / remain enthroned’) paired with כִּסְאֲךָ לְדֹר וָדוֹר (‘your throne from generation to generation’, H3678 + H1755) closely echoes Ps 102:13 [EV 102:12]: even when the earthly temple lies in ashes, Yahweh’s sovereign throne abides unshaken."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LAM-05-P3",
+      "is_poetry": true,
+      "analytical": "Why forever do you forget-us?\n[Why] do you forsake-us for length of days?",
+      "literary": "Why do you forget us without end?\nWhy forsake us through the length of days?",
+      "dynamic": "Why do you keep forgetting us without end?\nWhy have you abandoned us for so long?",
+      "exegetical_note": "Presses the tension between Yahweh’s eternal throne (v. 19) and his seeming absence through the classic lament question לָמָּה (‘Why?’, H4100; compare Ps 13:2 [EV 13:1]; 44:25 [EV 44:24]; 74:1). Verb תַּעַזְבֵנוּ derives from עָזַב I (H5800a, ‘forsake / abandon’, matching Septuagint καταλείψεις, not its rare homograph ‘repair’). Prepositional phrases לָנֶצַח (‘forever / perpetually’, H5331; Septuagint εἰς νῖκος) and לְאֹרֶךְ יָמִים (‘for length of days / so long’, H753 + H3117) measure human agony against God’s eternity."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LAM-05-P3",
+      "is_poetry": true,
+      "analytical": "Turn-us-back, YHWH, to yourself, and let-us-return;\nrenew our days as [in] days-of-old—",
+      "literary": "Restore us to yourself, Yahweh, that we may return;\nrenew our days as in days of old—",
+      "dynamic": "Bring us back to yourself, Yahweh, so that we may return;\nrenew our days as they were long ago—",
+      "exegetical_note": "Beloved liturgical climax of Lamentations. A Masoretic paseq stands immediately after יְהוָה (H3068), marking a reverent pause in the plea. Masoretic Ketiv/Qere pair: the Ketiv writes the simple imperfect ונשוב (‘and we will return’), whereas the Qere reads the lengthened cohortative וְנָשׁוּבָה (‘and let us return / that we may return’, Qal cohortative of שׁוּב H7725); the translation follows the Qere. Pairing causative Hiphil הֲשִׁיבֵנוּ (‘turn us back / restore us’) with Qal וְנָשׁוּבָה (‘and let us return’) echoes Jer 31:18, confessing that authentic repentance and covenant renewal require Yahweh’s prior restoring grace. Piel חַדֵּשׁ (‘renew / make new’, H2318) asks for life restored כְּקֶדֶם (‘as in days of old’, H6924a, matching Septuagint καθὼς ἔμπροσθεν)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LAM-05-P3",
+      "is_poetry": true,
+      "analytical": "unless rejecting you have rejected-us,\n[and] you have been-angry against us exceedingly.",
+      "literary": "unless you have wholly rejected us\nand remain angry with us beyond measure.",
+      "dynamic": "unless you have completely rejected us\nand remain furiously angry with us beyond measure.",
+      "exegetical_note": "The haunting, open-ended closing crux of Lamentations. The compound conjunction כִּי אִם (H3588 + H518) before the emphatic infinitive absolute plus Qal perfect מָאֹס מְאַסְתָּנוּ (מָאַס I H3988a, ‘utterly reject / spurn’, not its homograph ‘flow’) permits three well-attested Hebrew grammatical analyses: (1) conditional-exceptive ‘unless you have utterly rejected us’ (followed here, leaving the prayer suspended in raw, honest tension), (2) causal-adversative ‘for indeed / rather, you have utterly rejected us’ (reflected in Septuagint ὅτι ἀπωθούμενος ἀπώσω ἡμᾶς), or (3) concessive ‘even though you have utterly rejected us [and been exceedingly angry with us]’ (turning v. 22 into a bold ground for the plea of v. 21). Paired with קָצַפְתָּ עָלֵינוּ עַד־מְאֹד (‘you have been exceedingly angry against us’, H7107 + H3966), the scroll ends on unresolved longing rather than easy closure. In traditional Jewish synagogue liturgy—recorded in Masoretic marginal notes for the four books that end on a harsh note (Isaiah, Malachi, Lamentations, and Ecclesiastes)—the reader repeats v. 21 aloud after v. 22 so the public reading concludes on the prayer of restoration."
+    }
+  ]
+}

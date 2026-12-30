@@ -1,0 +1,410 @@
+{
+  "book_code": "GEN",
+  "book_name": "Genesis",
+  "chapter": 30,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "GEN-30-P1",
+      "title": "The Matriarchs’ Rivalry, Mandrakes, and the Births of Dan through Joseph",
+      "start_verse": 1,
+      "end_verse": 24
+    },
+    {
+      "id": "GEN-30-P2",
+      "title": "Jacob’s Wage Pact with Laban and the Multiplying Flocks",
+      "start_verse": 25,
+      "end_verse": 43
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And Rachel saw that she had not borne [children] to Jacob, and Rachel became jealous of her sister; and she said to Jacob, “Give to me sons [children], and if not, dying [am] I!”",
+      "literary": "When Rachel saw that she had borne Jacob no children, Rachel envied her sister and said to Jacob, “Give me children, or else I die!”",
+      "dynamic": "When Rachel realized she was not bearing any children for Jacob, she grew deeply jealous of her sister. She pleaded with Jacob, “Give me children, or I will die!”",
+      "exegetical_note": "WLC opens a Masoretic paragraph break continuing the matriarchal rivalry from 29:31–35. Piel wayyiqtol וַתְּקַנֵּא (‘became jealous of / envied,’ קָנָא, H7065; Swete LXX ἐζήλωσεν) captures Rachel’s consuming distress as the beloved yet barren wife. Imperative with paragogic he הָבָה (‘Give!,’ יָהַב, H3051) governs plural בָנִים (בֵּן, H1121, literally ‘sons,’ idiomatically ‘children,’ as in Swete LXX τέκνα). The feminine singular active participle מֵתָה אָנֹכִי (‘dying am I,’ מוּת, H4191; Swete LXX future τελευτήσω ἐγώ) expresses imminent certainty or hyperbole (‘I am as good as dead!’), carrying poignant irony in light of Rachel’s eventual death in childbirth at 35:18–19. Witness note: zero standard biblical Qumran or Judean Desert Genesis scrolls survive anywhere in Genesis 30 (only the non-biblical harmonizing composition 4Q364 / 4QReworked Pentateuch B preserves fragmentary text overlapping 30:8–14 and 30:26–36)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And [the] anger [lit. nostril] of Jacob burned against Rachel, and he said, “[Am] I in [the] place of God, who has withheld from you [the] fruit of [the] womb?”",
+      "literary": "Then Jacob’s anger burned against Rachel, and he said, “Am I in the place of God, who has withheld from you the fruit of the womb?”",
+      "dynamic": "Jacob flared up in anger at Rachel and retorted, “Am I in God’s place? He is the one who has kept you from having children!”",
+      "exegetical_note": "Override automated OSHB part-of-speech mis-tag (‘Part-Affirm’ / HTa) on אַף (H639): here it is the masculine noun ‘nose / nostril / anger’ in the classic somatic anger idiom וַיִּחַר־אַף יַעֲקֹב (‘and Jacob’s anger burned,’ חָרָה, H2734; Swete LXX ἐθυμώθη). Jacob’s rhetorical question הֲתַחַת אֱלֹהִים אָנֹכִי (‘Am I in place of God?,’ תַּחַת, H8478 + H430 #1 of 9 in ch. 30; echoed by Joseph in 50:19) affirms divine sovereignty over fertility—מָנַע (‘withheld,’ H4513) פְּרִי־בָטֶן (‘fruit of the womb,’ H6529 + H990; Swete LXX καρπὸν κοιλίας)—though unlike Isaac in 25:21 Jacob vents frustration rather than interceding for his wife. Note that מִמֵּךְ (HR/Sp2fs) is a genuine 2fs suffix addressing Rachel."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And she said, “Behold my maidservant Bilhah; go in to her, that she may bear upon my knees, and I also may be built-up [obtain children] from her.”",
+      "literary": "She said, “Here is my maidservant Bilhah. Go in to her, that she may bear upon my knees, and through her I too may be built up with children.”",
+      "dynamic": "Rachel replied, “Here is my servant Bilhah. Sleep with her so she can give birth on my knees; that way I too can build a family through her.”",
+      "exegetical_note": "Override automated OSHB gloss ‘forasmuch as’ on preposition עַל (H5921, ‘upon’). Rachel introduces Bilhah (given as her personal wedding attendant in 29:29) using אֲמָתִי (‘my maidservant,’ אָמָה, H519; contrast the narrator’s synonymous שִׁפְחָתָהּ, H8198, in v. 4; Swete LXX renders both παιδίσκη). The phrase וְתֵלֵד עַל־בִּרְכַּי (‘that she may bear upon my knees,’ Qal jussive יָלַד, H3205 + dual בֶּרֶךְ, H1290) reflects an ancient Near Eastern legal adoption gesture whereby a child received onto the mistress’s lap was legitimized as her own heir (cf. 50:23; Job 3:12). Niphal Yiqtol וְאִבָּנֶה (‘and I may be built up,’ locked glossary verb בָּנָה, H1129; Swete LXX paraphrases ἵνα τεκνοποιήσωμαι, ‘that I may get children’) echoes Sarai’s identical plea in 16:2, punning audibly on בֵּן (‘son’) and בַּיִת (‘house/family’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "So she gave to him Bilhah her female-servant as a wife, and Jacob went in to her.",
+      "literary": "So she gave him her maidservant Bilhah as a wife, and Jacob went in to her.",
+      "dynamic": "So she gave her servant Bilhah to Jacob as a secondary wife, and he slept with her.",
+      "exegetical_note": "Mirrors Sarai’s surrogacy act in 16:3–4 almost verbatim: וַתִּתֶּן־לוֹ אֶת־בִּלְהָה שִׁפְחָתָהּ לְאִשָּׁה (‘she gave him Bilhah her maidservant as a wife,’ נָתַן, H5414 + שִׁפְחָה, H8198 + אִשָּׁה, H802, granting Bilhah the recognized legal status of a secondary wife/concubine, cf. 35:22), followed by the standard Hebrew euphemism for marital union וַיָּבֹא אֵלֶיהָ (‘and he went in to her,’ בּוֹא, H935; Swete LXX εἰσῆλθεν πρὸς αὐτήν)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And Bilhah conceived and bore to Jacob a son.",
+      "literary": "And Bilhah conceived and bore Jacob a son.",
+      "dynamic": "Bilhah became pregnant and gave birth to a son for Jacob.",
+      "exegetical_note": "Terse five-token birth notice pairing Qal wayyiqtols וַתַּהַר (‘conceived,’ הָרָה, H2029) and וַתֵּלֶד (‘bore,’ יָלַד, H3205). Swete LXX harmonistically adds the appositive title ἡ παιδίσκη Ῥαχήλ (‘Rachel’s maidservant’), echoing v. 7."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And Rachel said, “God has judged [vindicated] me, and has also heard my voice and given to me a son.” Therefore she called his name Dan.",
+      "literary": "Then Rachel said, “God has vindicated me; he has indeed heard my voice and given me a son.” Therefore she named him Dan.",
+      "dynamic": "Rachel declared, “God has vindicated me! He has listened to my plea and given me a son.” So she named him Dan.",
+      "exegetical_note": "Override automated OSHB glosses ‘forasmuch as’ on both tokens of עַל־כֵּן (H5921 + H3651, ‘therefore’) and ignore the etymological gloss ‘judge’ on proper name דָּן (H1835). Launches the fifth tribal etymology of Israel: Rachel links דָּן (‘Dan’) directly to Qal Qatal דָּנַנִּי אֱלֹהִים (‘God has judged/vindicated me,’ דִּין, H1777 + H430 #2 of 9 in ch. 30; Swete LXX Ἔκρινέν μοι ὁ θεός), treating the birth as a favorable judicial verdict in her bitter dispute with Leah (cf. Jacob’s later blessing on Dan in 49:16: דָּן יָדִין עַמּוֹ, ‘Dan shall judge his people’). Notice that Rachel names Bilhah’s son as her own legal child, crediting God with hearing her voice (שָׁמַע בְּקֹלִי, H8085 + H6963)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And Bilhah, female-servant of Rachel, conceived again and bore a second son to Jacob.",
+      "literary": "Rachel’s maidservant Bilhah conceived again and bore Jacob a second son.",
+      "dynamic": "Rachel’s servant Bilhah became pregnant again and gave birth to a second son for Jacob.",
+      "exegetical_note": "Adverb עוֹד (‘again / yet again,’ H5750) joins two rapid wayyiqtols (וַתַּהַר … וַתֵּלֶד) with Bilhah explicitly identified as שִׁפְחַת רָחֵל (‘maidservant of Rachel,’ H8198) to underscore Rachel’s legal maternity over Bilhah’s second child (בֵּן שֵׁנִי, H1121 + H8145)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And Rachel said, “[With] wrestlings of God [mighty wrestlings] I have wrestled with my sister, [and] I have also prevailed.” And she called his name Naphtali.",
+      "literary": "Then Rachel said, “With mighty wrestlings I have wrestled with my sister, and I have prevailed.” So she named him Naphtali.",
+      "dynamic": "Rachel exclaimed, “I have been locked in a fierce struggle with my sister, and I have won!” So she named him Naphtali.",
+      "exegetical_note": "Sixth tribal etymology: Rachel names נַפְתָּלִי (‘Naphtali,’ H5321) from a striking cognate construction pairing OT hapax plural construct נַפְתּוּלֵי (‘wrestlings/contests,’ נַפְתּוּל, H5319) with Niphal Qatal 1cs נִפְתַּלְתִּי (‘I have wrestled/twisted,’ פָּתַל, H6617). The genitive אֱלֹהִים (H430 #3 of 9 in ch. 30) functions either as a Hebrew superlative (‘mighty / tremendous wrestlings,’ cf. 23:6; Ps 36:7) or as ‘God-sized / fateful struggles’; Swete LXX recasts God as active ally: Συνεβάλετό μοι ὁ θεός, καὶ συνανεστράφην τῇ ἀδελφῇ μου (‘God has helped me, and I have contended with my sister’). Closing גַּם־יָכֹלְתִּי (‘and I have also prevailed,’ יָכֹל, H3201) anticipates Jacob’s own wrestling triumph at Peniel (32:29, וַתּוּכָל). Witness note: zero standard biblical Qumran Genesis scrolls survive here, though the non-biblical harmonizing scroll 4Q364 (4QReworked Pentateuch B, DJD XIII) preserves fragmentary lines overlapping 30:8–14."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And Leah saw that she had stood [ceased] from bearing; and she took Zilpah her female-servant and gave her to Jacob as a wife.",
+      "literary": "When Leah saw that she had ceased bearing, she took her maidservant Zilpah and gave her to Jacob as a wife.",
+      "dynamic": "When Leah realized she had stopped bearing children, she took Zilpah, her servant, and gave her to Jacob as a secondary wife.",
+      "exegetical_note": "Echoing 29:35, idiom עָמְדָה מִלֶּדֶת (literally ‘she stood from bearing,’ עָמַד, H5975 + מִן + Qal inf. const. יָלַד, H3205; Swete LXX ἔστη τοῦ τίκτειν) signifies a temporary pause in Leah’s childbearing. Escalating the sisterly competition, Leah mirrors Rachel’s strategy (vv. 3–4) by taking her own bridal attendant זִלְפָּה (‘Zilpah,’ H2153, cf. 29:24) and giving her to Jacob לְאִשָּׁה (‘as a wife / secondary wife,’ H802)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And Zilpah, female-servant of Leah, bore to Jacob a son.",
+      "literary": "And Leah’s maidservant Zilpah bore Jacob a son.",
+      "dynamic": "Leah’s servant Zilpah gave birth to a son for Jacob.",
+      "exegetical_note": "MT compresses the narrative sharply to six tokens, jumping straight from the gift of Zilpah in v. 9 to וַתֵּלֶד (‘and she bore,’ H3205), leaving Jacob’s union and Zilpah’s conception implicit; Swete LXX supplies both harmonistically (εἰσῆλθεν δὲ πρὸς αὐτὴν Ἰακώβ· καὶ συνέλαβεν, ‘and Jacob went in to her, and she conceived’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And Leah said, “Fortune has come!” And she called his name Gad.",
+      "literary": "Then Leah said, “Good fortune has come!” So she named him Gad.",
+      "dynamic": "Leah exclaimed, “Good fortune has arrived!” So she named him Gad.",
+      "exegetical_note": "Seventh tribal etymology featuring a landmark Masoretic Ketiv/Qere pair (the sole Ketiv/Qere in ch. 30). Written consonantal Ketiv reads one word בגד (vocalized bĕgād, ‘In/with good fortune!’—directly mirrored by Swete LXX Ἐν τύχῃ and syntactically parallel to בְּאָשְׁרִי in v. 13), whereas read Masoretic Qere divides it into two words בָּא גָד (bāʾ gād, ‘Fortune has come!,’ combining בּוֹא, H935—tagged Qal active participle in OSHB, though identical in form to Qal Qatal 3ms—with common noun גָּד, H1409 ‘fortune, good fortune’). Per Charter §5.2, all three tiers follow Masoretic Qere while noting Ketiv בגד. Although גָּד later denotes a Canaanite/Aramean deity of fortune in Isa 65:11, here Leah uses the ordinary noun for fortunate blessing; ignore automated OSHB Latinized gloss ‘fortunatus’ on proper name גָּד (H1410). Non-biblical 4Q364 overlaps 30:8–14; zero standard biblical Qumran scrolls survive here."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And Zilpah, female-servant of Leah, bore a second son to Jacob.",
+      "literary": "And Leah’s maidservant Zilpah bore Jacob a second son.",
+      "dynamic": "Leah’s servant Zilpah gave birth to a second son for Jacob.",
+      "exegetical_note": "Matches the brisk compression of v. 10 (seven tokens in WLC), while Swete LXX again expands harmonistically with καὶ συνέλαβεν ἔτι (‘and she conceived again’), paralleling Bilhah’s second birth in v. 7."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And Leah said, “In my happiness [Happy am I]! For daughters [women] have called [will call] me happy!” And she called his name Asher.",
+      "literary": "Then Leah said, “How happy I am! For the women will call me happy.” So she named him Asher.",
+      "dynamic": "Leah rejoiced, “How happy I am! Women will surely call me happy.” So she named him Asher.",
+      "exegetical_note": "Override automated OSHB homograph gloss H833a (‘go straight; go on; advance’) on Piel Qatal 3cp אִשְּׁרוּנִי: in Piel, אָשַׁר (H833b) means ‘call happy / pronounce blessed’ (Swete LXX μακαρίζουσίν με; cf. Prov 31:28; Song 6:9; Mal 3:12, and Mary’s echo in Luke 1:48), forming the eighth tribal etymology for אָשֵׁר (‘Asher,’ H836; ignore OSHB gloss ‘happy one; Felix’). Opening exclamation בְּאָשְׁרִי (‘In my happiness!’ / ‘Happy am I!,’ אֹשֶׁר, H837, hapax noun) uses beth essentiae or exclamatory בְּ (parallel to Ketiv בגד in v. 11). The Qatal אִשְּׁרוּנִי expresses confident certainty (‘will surely call me happy’), with anarthrous בָּנוֹת (literally ‘daughters,’ בַּת, H1323; Swete LXX πᾶσαι αἱ γυναῖκες, ‘all the women’) denoting the women of the community."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And Reuben went in [the] days of [the] harvest of wheat and found mandrakes in the field, and brought them to Leah his mother. And Rachel said to Leah, “Give, please, to me from [the] mandrakes of your son.”",
+      "literary": "Now during the days of the wheat harvest, Reuben went out and found mandrakes in the field and brought them to his mother Leah. Then Rachel said to Leah, “Please give me some of your son’s mandrakes.”",
+      "dynamic": "During the wheat harvest, Reuben went out into the fields, found some mandrakes, and brought them home to his mother Leah. “Please share some of your son’s mandrakes with me,” Rachel asked Leah.",
+      "exegetical_note": "The setting בִּימֵי קְצִיר־חִטִּים (‘in the days of wheat harvest,’ H3117 + H7105 + H2406, late spring / May–June) explains both why young Reuben—by now a small boy old enough to roam the fields—could gather ripe berries and why Jacob was working late in the fields (v. 16). Plural דוּדָאִים (דּוּדַי, H1736, ‘mandrakes’; ignore OSHB’s conflated homograph gloss ‘vessels; baskets’ from דּוּד; Swete LXX μῆλα μανδραγόρου, ‘mandrake apples’) denotes the fragrant, yellowish fruit of Mandragora officinarum (also in Song 7:14), famed across the ancient Near East as an aphrodisiac and fertility aid and linked by popular wordplay to דּוֹדִים (‘love / lovemaking’). Notice partitive מִן on מִדּוּדָאֵי (‘some of the mandrakes’) and polite exhortative particle נָא (H4994); suffix בְּנֵךְ (Sp2fs) is genuine 2fs addressing Leah."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And she said to her, “[Is it] a small thing, your taking my husband, that [you would] take also [the] mandrakes of my son?” And Rachel said, “Therefore he shall lie with you tonight in exchange for [the] mandrakes of your son.”",
+      "literary": "But she said to her, “Is it a small matter that you have taken away my husband? Would you take my son’s mandrakes as well?” Rachel replied, “Then let him lie with you tonight in exchange for your son’s mandrakes.”",
+      "dynamic": "Leah shot back, “Is it not enough that you have taken my husband? Now you want to take my son’s mandrakes too?” Rachel answered, “Very well, then—he can sleep with you tonight as payment for your son’s mandrakes.”",
+      "exegetical_note": "Override automated OSHB gloss ‘forasmuch as’ on adverbial לָכֵן (H3651, ‘therefore / very well then’). All three Sp2fs suffixes in this verse (קַחְתֵּךְ, עִמָּךְ, בְנֵךְ) are genuine 2fs feminine singulars as the sisters bargain openly over Jacob. Leah’s indignant question הַמְעַט קַחְתֵּךְ אֶת־אִישִׁי (‘Is your taking my husband too small a thing?,’ interrogative הֲ + מְעַט, H4592 + Qal inf. const. לָקַח, H3947, followed by coordinated וְלָקַחַת) exposes the raw ache beneath her fertility: Rachel monopolizes Jacob’s nights. Preposition תַּחַת (H8478, ‘instead of / in exchange for’) marks the barter. Text-critical note: Swete LXX renders לָכֵן as Οὐχ οὕτως (‘Not so,’ vocalizing consonantal לכן as two words לֹא כֵן) before continuing with the jussive bargain (κοιμηθήτω μετὰ σοῦ)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And Jacob came from the field in the evening, and Leah went out to meet him and said, “To me you must come in, for hiring I have hired you with [the] mandrakes of my son.” So he lay with her on that night.",
+      "literary": "When Jacob came in from the field in the evening, Leah went out to meet him and said, “You must come in to me, for I have surely hired you with my son’s mandrakes.” So he lay with her that night.",
+      "dynamic": "That evening, when Jacob came back from the fields, Leah went out to meet him. “You are coming with me tonight,” she told him. “I have hired you fair and square with my son’s mandrakes.” So he slept with her that night.",
+      "exegetical_note": "Leah fronts the prepositional phrase אֵלַי תָּבוֹא (‘To me you shall/must come in!,’ H413 + H935; Swete LXX adds σήμερον, ‘today’) and reinforces her claim with an emphatic infinitive absolute construction: שָׂכֹר שְׂכַרְתִּיךָ (‘hiring I have hired you,’ שָׂכַר, H7936; Swete LXX μεμίσθωμαι γάρ σε), foreshadowing the wordplay of Issachar’s name in v. 18 (שָׂכָר, ‘wages/hire’). Note the archaic Pentateuchal demonstrative בַּלַּיְלָה הוּא (‘on that night,’ omitting the definite article before הוּא, H1931; cf. 19:33, 35; 32:23). Jacob complies silently, highlighting how thoroughly the matriarchs direct household affairs in this scene."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And God listened to Leah, and she conceived and bore to Jacob a fifth son.",
+      "literary": "And God listened to Leah, and she conceived and bore Jacob a fifth son.",
+      "dynamic": "God listened to Leah, and she became pregnant and gave birth to a fifth son for Jacob.",
+      "exegetical_note": "Heavy theological irony governs this quiet verse: Rachel secured the reputed fertility mandrakes, yet אֱלֹהִים (‘God,’ H430 #4 of 9 in ch. 30) listened to Leah (וַיִּשְׁמַע אֱלֹהִים אֶל־לֵאָה, שָׁמַע, H8085; Swete LXX ἐπήκουσεν αὐτῆς ὁ θεός) and reopened her womb—proving that children come from God’s sovereign grace, not folk magic. Ordinal חֲמִישִׁי (‘fifth,’ H2549) counts Leah’s own biological sons (after Reuben, Simeon, Levi, and Judah, excluding Zilpah’s two)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And Leah said, “God has given my wages [reward] because I gave my female-servant to my husband.” And she called his name Issachar.",
+      "literary": "Then Leah said, “God has given me my wages because I gave my maidservant to my husband.” So she named him Issachar.",
+      "dynamic": "Leah declared, “God has paid my wages for giving my servant to my husband.” That is why she named him Issachar.",
+      "exegetical_note": "Ninth tribal etymology: יִשָּׂשכָר (‘Issachar,’ H3485) weaves together a rich double wordplay on שָׂכָר (‘hire / wages / reward,’ H7939)—echoing both Leah’s hiring (שָׂכַר) of Jacob with mandrakes in v. 16 and her explicit explanation here that אֱלֹהִים (H430 #5 of 9 in ch. 30) granted שְׂכָרִי (‘my wages/reward’) because (אֲשֶׁר, H834, causal) she gave Zilpah to Jacob. Orthographically, WLC writes two shin/sin consonants in יִשָּׂשכָר while pointing only the first (traditional Masoretic Qere Perpetuum Yiśśākār, popularly linked to יֵשׁ שָׂכָר ‘there is reward’ or אִישׁ שָׂכָר ‘man of hire’). Swete LXX appends an explicit Greek translation gloss after the name: ὅ ἐστιν Μισθός (‘which means Wages’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And Leah conceived again and bore a sixth son to Jacob.",
+      "literary": "Leah conceived yet again and bore Jacob a sixth son.",
+      "dynamic": "Leah became pregnant once more and gave birth to a sixth son for Jacob.",
+      "exegetical_note": "Repeats the swift conception-and-birth pattern (וַתַּהַר עוֹד לֵאָה וַתֵּלֶד) with ordinal שִׁשִּׁי (‘sixth,’ H8345), completing Leah’s six biological sons—half of the twelve patriarchs of Israel."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And Leah said, “God has endowed me—even me—[with] a good endowment; this time my husband will honor [or: dwell-with] me, for I have borne to him six sons.” And she called his name Zebulun.",
+      "literary": "Then Leah said, “God has endowed me with a good gift. This time my husband will honor me, because I have borne him six sons.” So she named him Zebulun.",
+      "dynamic": "Leah declared, “God has presented me with a wonderful gift! Now at last my husband will honor me, since I have borne six sons for him.” That is why she named him Zebulun.",
+      "exegetical_note": "Tenth tribal etymology featuring an exquisite dual Hebrew wordplay on זְבֻלוּן (‘Zebulun,’ H2074). First, Leah pairs two OT hapax cognates from root זבד: Qal Qatal זְבָדַנִי (‘has endowed me,’ H2064, reinforced by emphatic doubled object pronoun אֹתִי ‘me’) + cognate noun זֵבֶד טוֹב (‘a good endowment/gift,’ H2065 + locked glossary טוֹב, H2896; Swete LXX Δεδώρηται ὁ θεός μοι δῶρον καλόν), invoking אֱלֹהִים (H430 #6 of 9 in ch. 30). Second, she shifts to a second OT hapax verb with closer phonetic consonance to Zebulun: הַפַּעַם יִזְבְּלֵנִי אִישִׁי (‘this time my husband will honor/exalt me,’ זָבַל, H2082, cognate with Akkadian zabālu ‘carry/exalt/honor’ and Ugaritic zbl ‘prince/exalted one’; Swete LXX renders αἱρετιεῖ με, ‘will choose/prefer me’). Traditional translations also noted an older rabbinic/Vulgate association with Hebrew זְבוּל (‘exalted dwelling,’ hence ‘dwell with me’), preserved transparently in OAV while OLV and ODV lock ‘honor me.’"
+    },
+    {
+      "verse": 21,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And afterward she bore a daughter, and she called her name Dinah.",
+      "literary": "Afterward she bore a daughter and named her Dinah.",
+      "dynamic": "Later Leah gave birth to a daughter and named her Dinah.",
+      "exegetical_note": "Adverb וְאַחַר (‘and afterward,’ H310) introduces Jacob’s only named daughter, דִּינָה (‘Dinah,’ H1783, feminine counterpart to דָּן ‘Dan’ in v. 6, meaning ‘vindicated / judgment’). No speech or birth-etymology accompanies her naming here, quietly planting her introduction for the tragic Shechem narrative of Genesis 34. Text-critical note: Swete LXX adds a closing clause absent from MT—καὶ ἔστη τοῦ τίκτειν (‘and she ceased bearing,’ echoing v. 9)—framing the end of Leah’s childbearing."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And God remembered Rachel, and God listened to her and opened her womb.",
+      "literary": "Then God remembered Rachel; God listened to her and opened her womb.",
+      "dynamic": "Then God remembered Rachel; he listened to her and opened her womb so she could conceive.",
+      "exegetical_note": "A solemn triple-verb crescendo breaks years of barrenness—וַיִּזְכֹּר אֱלֹהִים אֶת־רָחֵל (‘and God remembered Rachel,’ זָכַר, H2142), וַיִּשְׁמַע אֵלֶיהָ אֱלֹהִים (‘and God listened to her,’ שָׁמַע, H8085), and וַיִּפְתַּח אֶת־רַחְמָהּ (‘and opened her womb,’ פָּתַח, H6605 + רֶחֶם, H7358, matching 29:31; Swete LXX ἀνέῳξεν αὐτῆς τὴν μήτραν). In biblical idiom, God’s ‘remembering’ (cf. Noah in 8:1, Abraham in 19:29, Israel in Exod 2:24, Hannah in 1 Sam 1:19) never implies prior forgetfulness; it marks the decisive moment when divine fidelity intervenes to deliver. Note the emphatic double repetition of אֱלֹהִים (H430 #7 and #8 of 9 in ch. 30)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And she conceived and bore a son, and she said, “God has gathered-away [removed] my reproach.”",
+      "literary": "She conceived and bore a son and said, “God has taken away my reproach.”",
+      "dynamic": "She became pregnant and gave birth to a son. “God has taken away my disgrace!” she exclaimed.",
+      "exegetical_note": "Opens the eleventh tribal etymology—a masterful double wordplay across vv. 23–24 linking past healing with future petition. Here Rachel uses Qal Qatal אָסַף (‘has gathered in / taken away / removed,’ H622; Swete LXX Ἀφεῖλεν) with אֱלֹהִים (H430 #9 of 9 in ch. 30, the last occurrence of Elohim in this chapter) and חֶרְפָּתִי (‘my reproach / disgrace / taunt,’ H2781, the deep social stigma of barrenness in ancient Israel; cf. 1 Sam 1:6; Luke 1:25), setting up the sonic echo with יוֹסֵף in v. 24. Note Swete LXX harmonistically inserts τῷ Ἰακώβ (‘to Jacob’) and Ῥαχήλ (‘Rachel’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "GEN-30-P1",
+      "is_poetry": false,
+      "analytical": "And she called his name Joseph, saying, “May YHWH add to me another son!”",
+      "literary": "And she named him Joseph, saying, “May Yahweh add to me another son!”",
+      "dynamic": "“May Yahweh add another son for me!” she prayed, naming him Joseph.",
+      "exegetical_note": "Completes the double etymology of יוֹסֵף (‘Joseph,’ H3130; ignore automated OSHB etymological gloss ‘he adds; increases’) by pivoting from אָסַף (‘take away,’ v. 23) to Hiphil jussive/yiqtol יֹסֵף (‘May he add!,’ יָסַף, H3254; Swete LXX Προσθέτω). Strikingly, יְהוָה (H3068 #1 of 3 in ch. 30: vv. 24, 27, 30; locked as ‘YHWH’ in OAV and ‘Yahweh’ in OLV/ODV per Charter §5.1, never all-caps ‘LORD’) enters Genesis 30 here for the first time as Rachel turns from bare אֱלֹהִים to the covenant God (remarkably, Swete LXX substitutes ὁ θεός here rather than Κύριος). Rachel’s ardent prayer for בֵּן אַחֵר (‘another son,’ H1121 + H312) carries aching dramatic foreshadowing: Yahweh will indeed grant her another son—Benjamin—at the exact cost of her life in 35:17–18."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "GEN-30-P2",
+      "is_poetry": false,
+      "analytical": "And it came to pass, when Rachel had borne Joseph, that Jacob said to Laban, “Send me away, that I may go to my place and to my land.",
+      "literary": "After Rachel had borne Joseph, Jacob said to Laban, “Send me away, that I may go to my own place and to my land.",
+      "dynamic": "Soon after Rachel gave birth to Joseph, Jacob said to Laban, “Release me so I can return to my own home and land.",
+      "exegetical_note": "Narrative transition וַיְהִי כַּאֲשֶׁר (‘And it came to pass when…’) opens the second major pericope (30:25–43), shifting from household fertility to economic independence. Joseph’s birth marks the end of Jacob’s fourteen years of marital service for Leah and Rachel (confirmed by Jacob’s twenty-year accounting in 31:41: fourteen years for the two daughters, plus six years for the flocks). Piel imperative שַׁלְּחֵנִי (‘Send me away / release me,’ שָׁלַח, H7971; Swete LXX Ἀπόστειλόν με) followed by cohortative וְאֵלְכָה (‘that I may go,’ יָלַךְ, H3212) respectfully asks formal discharge to return to מְקוֹמִי וּלְאַרְצִי (‘my place and my land,’ H4725 + locked glossary אֶרֶץ, H776)—Canaan, the land promised at Bethel (28:13–15)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "GEN-30-P2",
+      "is_poetry": false,
+      "analytical": "Give my wives and my children, for whom I have served you, that I may go; for you yourself know my service [with] which I have served you.”",
+      "literary": "Give me my wives and my children, for whom I have served you, and let me go; for you yourself know the service I have rendered you.”",
+      "dynamic": "Let me take my wives and my children—whom I have earned by serving you—and go. You know very well how hard I have served you.”",
+      "exegetical_note": "Jacob’s speech concludes from v. 25 with paragogic imperative תְּנָה (‘Give!,’ נָתַן, H5414; Swete LXX ἀπόδος μοι, ‘hand over to me’), reflecting patriarchal household authority under which Laban still asserted custody over his daughters and grandchildren (cf. 31:43). Feminine plural suffix בָּהֵן (‘for them,’ H2004) refers primarily to the wives for whom Jacob contracted fourteen years of labor (29:18, 27), while emphatic אַתָּה יָדַעְתָּ (‘you yourself know,’ H859 + H3045) invokes cognate noun and verb עֲבֹדָתִי אֲשֶׁר עֲבַדְתִּיךָ (‘my service with which I have served you,’ H5656 + locked glossary עָבַד, H5647). Witness note: zero standard biblical Qumran Genesis scrolls survive here, though non-biblical 4Q364 (4QReworked Pentateuch B, DJD XIII) resumes fragmentary overlap across 30:26–36."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "GEN-30-P2",
+      "is_poetry": false,
+      "analytical": "And Laban said to him, “If, please, I have found favor [grace] in your eyes—I have learned by divination that YHWH has blessed me on your account.”",
+      "literary": "But Laban said to him, “If I have found favor in your sight—I have learned by divination that Yahweh has blessed me on your account.”",
+      "dynamic": "But Laban replied, “If you look favorably on me, please stay. I have learned through divination that Yahweh has blessed me because of you.”",
+      "exegetical_note": "Override automated OSHB homograph gloss H5869b (‘spring; partridge-spring’) on dual construct בְּעֵינֶיךָ (H5869a, ‘in your eyes’). Laban’s polite protasis אִם־נָא מָצָאתִי חֵן בְּעֵינֶיךָ (‘If, please, I have found favor in your eyes,’ locked glossary חֵן, H2580) uses classic Hebrew aposiopesis, leaving the request (‘stay!’) implied (preserved structurally in OAV/OLV and unpacked naturally in ODV). Piel Qatal נִחַשְׁתִּי (‘I have practiced divination / learned by omens,’ נָחַשׁ, H5172; Swete LXX οἰωνισάμην ἄν, ‘I would have read omens’) illuminates Laban’s pagan Aramean worldview (matching his household gods in 31:19), even as he explicitly credits יְהוָה (H3068 #2 of 3 in ch. 30; locked ‘YHWH’ in OAV, ‘Yahweh’ in OLV/ODV; Swete LXX again flattens to ὁ θεός) with blessing him (locked glossary בָּרַךְ, H1288) בִּגְלָלֶךָ (‘on your account,’ H1558; Swete LXX τῇ σῇ εἰσόδῳ, ‘at your coming in’)—fulfilling the Abrahamic charter of 12:3 and 28:14."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "GEN-30-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “Name [Designate] your wages upon me, and I will give [it].”",
+      "literary": "And he added, “Name your wages for me, and I will pay them.”",
+      "dynamic": "He went on, “Name your wages, and I will pay them.”",
+      "exegetical_note": "Override automated OSHB gloss ‘forasmuch as’ on עָלַי (H5921, ‘upon me,’ i.e., ‘fix it as my obligation’). Repeating וַיֹּאמַר (‘and he said,’ H559; omitted by Swete LXX, which merges v. 28 directly into v. 27) signals Laban’s eagerness to open a commercial negotiation. Imperative with paragogic he נָקְבָה (‘prick off / designate / specify clearly,’ נָקַב, H5344; Swete LXX διάστειλον) paired with cohortative וְאֶתֵּנָה (‘and I will give/pay,’ H5414) echoes Laban’s earlier wage offer in 29:15 (שְׂכָרְךָ, H7939)—setting up a battle of wits between two shrewd bargainers."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "GEN-30-P2",
+      "is_poetry": false,
+      "analytical": "And he said to him, “You yourself know how I have served you, and how your livestock has fared with me.",
+      "literary": "Jacob said to him, “You yourself know how I have served you and how your livestock has fared under my care.",
+      "dynamic": "Jacob answered him, “You know how faithfully I have served you and how well your livestock has done in my care.",
+      "exegetical_note": "Jacob responds by repeating his appeal אַתָּה יָדַעְתָּ (‘You yourself know,’ H859 + H3045; cf. v. 26) across two parallel object clauses introduced by אֵת אֲשֶׁר (‘that which / how’): first his own labor (עֲבַדְתִּיךָ, locked glossary עָבַד, H5647), and second how Laban’s מִקְנְךָ (‘your livestock,’ H4735, encompassing herds and flocks; Swete LXX κτήνη σου) had fared אִתִּי (‘with me,’ H854). Note Swete LXX explicitly supplies the subject Ἰακώβ (‘Jacob’)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "GEN-30-P2",
+      "is_poetry": false,
+      "analytical": "For little [was] what you had before me, and it has burst-forth into abundance, and YHWH has blessed you at my foot [wherever I turned]. And now, when shall I also act [provide] for my own house?”",
+      "literary": "For what you had before my coming was little, and it has expanded into abundance, and Yahweh has blessed you wherever I turned. Now, when shall I provide for my own household as well?”",
+      "dynamic": "You had very little before I arrived, and now it has grown into vast abundance—Yahweh has blessed you at every step I took. Now when will I finally provide for my own household?”",
+      "exegetical_note": "Override automated OSHB homograph gloss H1004b (‘between’) on לְבֵיתִי (H1004a, ‘for my house/household’). Jacob contrasts Laban’s modest holdings לְפָנַי (‘before me / before my arrival,’ H6440; Swete LXX ἐναντίον μου) with their explosive growth: Qal wayyiqtol וַיִּפְרֹץ לָרֹב (‘burst forth / expanded into abundance,’ פָּרַץ, H6555 + רֹב, H7230, echoing Yahweh’s Bethel promise וּפָרַצְתָּ in 28:14 and anticipating 30:43). Jacob matches Laban’s confession in v. 27 with יְהוָה (H3068 #3 of 3 in ch. 30; locked ‘YHWH’ in OAV, ‘Yahweh’ in OLV/ODV; Swete LXX Κύριος) + locked glossary בָּרַךְ (H1288) + vivid spatial idiom לְרַגְלִי (literally ‘at my foot,’ רֶגֶל, H7272; Swete LXX ἐπὶ τῷ ποδί μου—meaning ‘wherever I went / at every step I took’). Emphatic גַם־אָנֹכִי (‘I too’) underscores Jacob’s right after fourteen unpaid years to build an independent household."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "GEN-30-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “What shall I give to you?” And Jacob said, “You shall not give to me anything! If you will do for me this thing, I will return, I will pasture your flock, I will keep [guard it]:",
+      "literary": "Laban asked, “What shall I give you?” Jacob answered, “You need give me nothing at all. If you will do this one thing for me, I will again pasture and keep your flock:",
+      "dynamic": "“What should I pay you?” Laban asked. “You do not need to pay me anything,” Jacob replied. “Just agree to this one arrangement, and I will go back to tending and watching over your flock:",
+      "exegetical_note": "Two critical automated OSHB overrides occur in this verse: (1) pausal לָךְ (token 4, mis-tagged HR/Sp2fs in OSHB!) is standard Tiberian pausal 2ms (-āk), with Laban addressing Jacob—translate masculine singular ‘you’; (2) Qal Yiqtol 1cs אֶרְעֶה (token 17, from רָעָה I, H7462a, ‘pasture / tend / shepherd’; Swete LXX ποιμανῶ) must override OSHB’s corrupted gloss ‘binding-house of the shepherds.’ Jacob’s emphatic negation לֹא־תִתֶּן־לִי מְאוּמָה (‘You shall not give me anything at all,’ H3972) disarms Laban’s greed before introducing his counterproposal with cohortative auxiliary אָשׁוּבָה (‘I will again,’ שׁוּב, H7725) governing asyndetic אֶרְעֶה … אֶשְׁמֹר (‘pasture … keep/guard,’ locked glossary verb שָׁמַר, H8104)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "GEN-30-P2",
+      "is_poetry": false,
+      "analytical": "I will pass through all your flock today, removing from there every speckled and spotted head-of-flock, and every dark [black] head-of-flock among the lambs, and [every] spotted and speckled [one] among the goats; and [such] shall become my wages.",
+      "literary": "let me pass through all your flock today, removing from it every speckled and spotted animal, every dark lamb among the sheep, and every spotted and speckled one among the goats—and such shall be my wages.",
+      "dynamic": "let me go through your entire flock today and separate out every speckled or spotted animal—every dark-colored sheep and every spotted or speckled goat. Any born with those markings from now on will be my wages.",
+      "exegetical_note": "Jacob’s proposal continues from v. 31 using Qal Yiqtol אֶעֱבֹר (‘I will / let me pass through,’ עָבַר, H5674) paired with Hiphil infinitive absolute הָסֵר (‘removing,’ סוּר, H5493; Swete LXX recasts as an imperative to Laban: παρελθάτω τὰ πρόβατά σου … καὶ διαχώρισον, ‘let your flocks pass … and separate out’). Locks the chapter’s livestock color vocabulary across chs. 30–31: נָקֹד (‘speckled,’ H5348), Qal passive participle טָלוּא (‘spotted / patched,’ H2921), and חוּם (‘dark brown / black,’ H2345). In ancient Near Eastern pastoralism, Syrian sheep (כְּשָׂבִים, H3775, metathesized form of כֶּבֶשׂ ‘lambs/sheep’) were overwhelmingly solid white, while goats (עִזִּים, H5795) were overwhelmingly solid black or dark brown; by agreeing to remove every abnormally marked animal upfront (v. 35) and claim only future anomalies born from solid-colored stock as שְׂכָרִי (‘my wages,’ H7939), Jacob makes the deal look irresistibly favorable to Laban. Noun שֶׂה (H7716) denotes an individual member of a small-livestock flock (either sheep or goat)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "GEN-30-P2",
+      "is_poetry": false,
+      "analytical": "And my righteousness shall answer [testify] for me in [the] day of tomorrow [in time to come], when you come concerning my wages before your face: every [one] that is not speckled and spotted among the goats, and dark [black] among the lambs, stolen [is] it with me.”",
+      "literary": "So my righteousness will testify for me in time to come, when you come to inspect my wages set before you: every animal that is not speckled or spotted among the goats, or dark among the lambs, shall be counted as stolen if found with me.”",
+      "dynamic": "In the future, my honesty will speak for itself whenever you come to check on my wages: any goat in my possession that is not speckled or spotted, or any lamb that is not dark-colored, will be considered stolen.”",
+      "exegetical_note": "Override two automated OSHB glosses: (1) Qal weqatal 3fs וְעָנְתָה (from עָנָה I, H6030a, ‘answer / testify’; Swete LXX ἐπακούσεταί μοι—NOT homograph H6030d ‘dwell’); and (2) preposition עַל (H5921, ‘concerning / to inspect,’ not ‘forasmuch as’). The forensic idiom וְעָנְתָה־בִּי צִדְקָתִי (‘my righteousness will testify for me’) uses locked Pentateuch glossary noun צְדָקָה (H6666, ‘righteousness,’ locked as ‘righteousness’ in OAV/OLV and contextually rendered ‘honesty’ in ODV per glossary guidance), paired with temporal idiom בְּיוֹם מָחָר (‘in the day of tomorrow’ = ‘in time to come,’ H3117 + H4279; cf. Exod 13:14). Form תָבוֹא (H935) is morphologically ambiguous between 2ms (‘when you come concerning my wages before you’) and 3fs (‘when it [my honesty] comes concerning my wages before you’; Swete LXX simplifies to ὅτι ἐστὶν ὁ μισθός μου ἐνώπιόν σου, ‘because my wages are before you’). Jacob’s self-policing guarantee—Qal passive participle גָּנוּב (‘stolen,’ גָּנַב, H1589)—makes ownership visually self-verifying."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "GEN-30-P2",
+      "is_poetry": false,
+      "analytical": "And Laban said, “Behold! Would that it be according to your word!”",
+      "literary": "Laban said, “Good! Let it be according to your word.”",
+      "dynamic": "Laban agreed, “Very well! Let it be just as you have said.”",
+      "exegetical_note": "Laban jumps at what appears to be a one-sided bargain using the emphatic double optative particle הֵן לוּ (‘Behold! Would that…,’ H2005 + H3863; Swete LXX simplifies to jussive Ἔστω κατὰ τὸ ῥῆμά σου, ‘Let it be according to your word’) followed by jussive יְהִי (הָיָה, H1961) כִדְבָרֶךָ (‘according to your word,’ H1697)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "GEN-30-P2",
+      "is_poetry": false,
+      "analytical": "And on that day he removed the striped and the spotted he-goats, and all the speckled and the spotted female-goats—every [one] that had white on it—and every dark [black] [one] among the lambs, and he put [them] into [the] hand of his sons.",
+      "literary": "Yet that very day Laban removed the male goats that were striped and spotted, and all the female goats that were speckled and spotted—every one that had white on it—and every dark lamb among the sheep, and placed them in the charge of his sons.",
+      "dynamic": "That very day, however, Laban himself separated out all the striped and spotted male goats, all the speckled and spotted female goats—every one with any white on it—and all the dark-colored lambs, and handed them over to his sons.",
+      "exegetical_note": "Instead of letting Jacob sort the flock (v. 32), Laban acts preemptively בַּיּוֹם הַהוּא (‘on that very day’) with Hiphil wayyiqtol וַיָּסַר (‘he removed,’ סוּר, H5493; Swete LXX διέστειλεν), stripping out every trace of anomalous coloring before Jacob can start: הַתְּיָשִׁים (‘the male goats / he-goats,’ תַּיִשׁ, H8495) that are עֲקֻדִּים (‘striped / streaked,’ H6124, entering the color triad here) and טְלֻאִים (‘spotted,’ H2921), all הָעִזִּים (‘the female goats,’ H5795) that are נְקֻדּוֹת (‘speckled,’ H5348) and טְלֻאֹת (‘spotted’)—explicitly including כֹּל אֲשֶׁר־לָבָן בּוֹ (‘every one with white on it,’ adjective לָבָן, H3836, a sly Hebrew pun on Laban’s own name!)—and every חוּם (‘dark/black,’ H2345) sheep, handing them בְּיַד־בָּנָיו (‘into the hand/charge of his sons,’ H3027 + H1121) to strip Jacob of any breeding stock."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "GEN-30-P2",
+      "is_poetry": false,
+      "analytical": "And he set a journey [distance] of three days between himself and Jacob, while Jacob [was] pasturing [the] flock of Laban that remained.",
+      "literary": "And he put a distance of three days’ journey between himself and Jacob, while Jacob pastured the rest of Laban’s flock.",
+      "dynamic": "Laban put a three-day journey between himself and Jacob, while Jacob stayed behind tending the rest of Laban’s flock.",
+      "exegetical_note": "Override automated OSHB corrupted gloss ‘binding-house of the shepherds’ on Qal active participle רֹעֶה (from רָעָה I, H7462a, ‘pasturing / tending’; Swete LXX ἐποίμαινεν). Laban isolates the marked herd by דֶּרֶךְ שְׁלֹשֶׁת יָמִים (‘a journey of three days,’ H1870 + H7969 + H3117, roughly 45–60 miles) to prevent crossbreeding; note Swete LXX reads ἀνὰ μέσον αὐτῶν (‘between them,’ i.e., Laban’s sons and their herds) vs. MT בֵּינוֹ (‘between himself’). The vav-disjunctive circumstantial clause וְיַעֲקֹב רֹעֶה frames Jacob left solely with the solid-colored remainder (הַנּוֹתָרֹת, Niphal ptc. יָתַר, H3498). Major text-critical note: immediately after 30:36, the Samaritan Pentateuch (SP) inserts a lengthy harmonizing expansion reporting the dream of the angel of God concerning the speckled and striped rams—transposed forward from Jacob’s retrospective speech in 31:11–13 (an expansion partially echoed in the non-biblical harmonizing scroll 4Q364 / 4QReworked Pentateuch B, DJD XIII, whose extant overlap ends here). Neither MT (WLC) nor Swete LXX contains this expansion, and zero standard biblical Qumran Genesis scrolls survive in ch. 30."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "GEN-30-P2",
+      "is_poetry": false,
+      "analytical": "Then Jacob took for himself fresh rods of poplar and almond and plane-tree, and he peeled in them white peeled-stripes, a laying-bare of the white which [was] on the rods.",
+      "literary": "Then Jacob took fresh rods of poplar, almond, and plane trees, and peeled white stripes in them, exposing the white wood of the rods.",
+      "dynamic": "Jacob then cut fresh branches from poplar, almond, and plane trees and peeled strips of bark off them, exposing the white wood beneath.",
+      "exegetical_note": "Override automated OSHB gloss ‘forasmuch as’ on preposition עַל (H5921, ‘on / in’). Jacob gathers collective מַקַּל (‘rods / branches,’ מַקֵּל, H4731) of green/fresh (לַח, H3892) wood from three tree species packed with playful Hebrew sonic resonances: לִבְנֶה (‘white poplar / storax,’ H3839; Swete LXX στυρακίνην—punning audibly on לָבָן ‘white / Laban’!), לוּז (‘almond tree,’ H3869; Swete LXX καρυίνην ‘nut tree’—echoing Luz, Bethel’s older name in 28:19!), and עֶרְמוֹן (‘plane tree,’ H6196; Swete LXX πλατάνου). Piel wayyiqtol וַיְפַצֵּל (‘peeled,’ H6478) + cognate plural פְּצָלוֹת (‘peeled stripes,’ H6479) + לְבָנוֹת (‘white,’ H3836) + OT hapax מַחְשֹׂף (‘a laying bare / stripping,’ H4286) of הַלָּבָן (‘the white [wood],’ H3836) piles up ‘white’ (lābān) wordplay—visually mirroring Jacob stripping away ‘Laban’s’ wealth!"
+    },
+    {
+      "verse": 38,
+      "pericope_id": "GEN-30-P2",
+      "is_poetry": false,
+      "analytical": "And he set the rods which he had peeled in the runnels, in the watering-troughs of water where the flocks came to drink, directly in front of the flocks; and they grew-hot [bred] when they came to drink.",
+      "literary": "He set the rods that he had peeled in the watering troughs—the channels where the flocks came to drink—directly in front of the flocks; and they bred when they came to drink.",
+      "dynamic": "He placed the peeled branches in the watering troughs right in front of the flocks where they came to drink, for that was when the animals mated.",
+      "exegetical_note": "Override automated OSHB homograph gloss H7298b (‘lock; flowing’) on בָּרֳהָטִים: from רַהַט I (H7298a, ‘watering-trough / runnel / water channel,’ cf. Exod 2:16; Swete LXX ἐν ταῖς ληνοῖς), standing in clarifying apposition with בְּשִׁקֲתוֹת הַמָּיִם (‘in the watering-troughs of water,’ שֹׁקֶת, H8268, cf. 24:20). Hiphil wayyiqtol וַיַּצֵּג (‘he set / placed,’ יָצַג, H3322) positions the peeled rods לְנֹכַח הַצֹּאן (‘directly opposite/in front of the flocks,’ H5227). Note the unusual morphological hybrid in Qal wayyiqtol 3fp וַיֵּחַמְנָה (‘and they came into heat / bred,’ יָחַם, H3179), which pairs masculine prefix יֵ- with feminine plural ending -נָה (cf. 1 Sam 6:12; Dan 8:22)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "GEN-30-P2",
+      "is_poetry": false,
+      "analytical": "And the flocks grew-hot [mated] toward [in front of] the rods, and the flocks bore striped, speckled, and spotted [young].",
+      "literary": "So the flocks bred in front of the rods, and the flocks brought forth young that were striped, speckled, and spotted.",
+      "dynamic": "They mated in front of the peeled branches, and their young were born striped, speckled, and spotted.",
+      "exegetical_note": "Collective noun הַצֹּאן (‘the flocks,’ H6629) takes a 3mp verb in וַיֶּחֱמוּ (‘mated / grew hot,’ יָחַם, H3179) and shifts to 3fp in וַתֵּלַדְןָ (‘bore,’ יָלַד, H3205) for the ewes and does giving birth to עֲקֻדִּים נְקֻדִּים וּטְלֻאִים (‘striped, speckled, and spotted [young],’ H6124 + H5348 + H2921). Swete LXX condenses the first clause into the purpose clause of v. 38 (ἐνκισσήσωσιν … εἰς τὰς ῥάβδους) and opens v. 39 directly with καὶ ἔτικτον (‘and they brought forth’). Narratively and theologically, while Jacob here deploys ancient folk sympathetic-breeding lore (assuming visual impression during mating shaped fetal coloration), Jacob’s later testimony in 31:9–12 explicitly clarifies that God sovereignly produced the outcome—and from a biological perspective, solid-colored animals from a mixed herd naturally carried recessive alleles for striped, speckled, and spotted coats."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "GEN-30-P2",
+      "is_poetry": false,
+      "analytical": "And the lambs Jacob separated, and he set [the] faces of the flock toward [the] striped and every dark [black] [one] in [the] flock of Laban; and he put for himself droves by himself, and did not put them with [the] flock of Laban.",
+      "literary": "And Jacob separated the lambs and turned the faces of the flock toward the striped and all the dark animals in Laban’s flock; he kept his own droves apart by themselves and did not put them with Laban’s flock.",
+      "dynamic": "Jacob separated out these young sheep and turned the rest of the flock to face the striped and dark-colored animals among Laban’s flock. He kept his own herds completely separate and did not mix them with Laban’s.",
+      "exegetical_note": "Override automated OSHB gloss ‘forasmuch as’ on preposition עַל (H5921, ‘with / alongside’). Fronted object וְהַכְּשָׂבִים הִפְרִיד יַעֲקֹב (‘and the lambs Jacob separated,’ Hiphil Qatal פָּרַד, H6504) describes Jacob segregating the newly born dark/marked sheep (his lawful wages) while orienting the breeding ewes’ sightlines (וַיִּתֵּן פְּנֵי הַצֹּאן, H5414 + H6440) toward the striped and dark animals (Swete LXX specifies κριὸν διάλευκον, ‘a white-streaked ram’) to reinforce visual impression without violating the contract by mixing his own separate droves (עֲדָרִים לְבַדּוֹ, H5739 + H905; verb שִׁית, H7896 bis) back into Laban’s herd."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "GEN-30-P2",
+      "is_poetry": false,
+      "analytical": "And it would come to pass, in every breeding [heat] of the stronger flocks, that Jacob would set the rods before [the] eyes of the flocks in the runnels [watering-troughs], so they would breed among the rods;",
+      "literary": "Whenever the stronger animals of the flock were breeding, Jacob would place the rods in the watering troughs before the eyes of the flock, so that they might breed among the rods;",
+      "dynamic": "Whenever the stronger animals were ready to mate, Jacob placed the peeled branches in the watering troughs right in front of them so they would mate near the branches.",
+      "exegetical_note": "Override three automated OSHB homograph/lexical glosses: (1) Pual passive participle fp הַמְקֻשָּׁרוֹת (from קָשַׁר, H7194, literally ‘compactly knit / sturdy / vigorous / stronger,’ contrasting with feeble stock in v. 42—NOT OSHB’s ‘bind; league together; conspire’); (2) לְעֵינֵי (H5869a, ‘before the eyes of,’ NOT H5869b ‘spring; partridge-spring’); and (3) בָּרֳהָטִים (H7298a, ‘in the watering-troughs/runnels,’ NOT H7298b ‘lock; flowing’). Frequentative weqatal pair וְהָיָה … וְשָׂם (‘and it would happen whenever … that Jacob would set,’ H1961 + H7760) depicts Jacob’s repeated selective-breeding routine across six seasons. On Piel infinitive construct לְיַחְמֵנָּה (‘for their breeding,’ יָחַם, H3179), note that OSHB tags the suffix -ēnnâ as Sp3fs, though syntactically it serves as a feminine plural/collective suffix referring to the flocks (הַצֹּאן). Swete LXX renders הַמְקֻשָּׁרוֹת as ἐν γαστρὶ λαμβάνοντα (‘conceiving in the womb’)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "GEN-30-P2",
+      "is_poetry": false,
+      "analytical": "but when the flocks were feeble [weak], he would not set [them]; so the feeble [ones] became Laban’s, and the stronger [ones] Jacob’s.",
+      "literary": "but for the feebler animals he would not place them there. Thus the feebler ones belonged to Laban, and the stronger ones to Jacob.",
+      "dynamic": "When the animals were weak, however, he left the branches out. So Laban ended up with the weaker animals, and Jacob got the stronger ones.",
+      "exegetical_note": "Override three automated OSHB homograph/lexical glosses: both Hiphil infinitive construct וּבְהַעֲטִיף (‘and when [the flocks] were feeble/weak’) and Qal passive participle mp הָעֲטֻפִים (‘the feeble/weaker ones’) belong to עָטַף III (H5848c, ‘be feeble, faint, weak,’ cf. Ps 61:3; Lam 2:19—NOT homograph H5848a ‘envelop oneself’), while Qal passive participle mp וְהַקְּשֻׁרִים (‘and the sturdy/stronger ones,’ קָשַׁר, H7194; matching Pual הַמְקֻשָּׁרוֹת in v. 41) means ‘compact/vigorous’—NOT ‘conspire.’ Habitual negative Yiqtol לֹא יָשִׂים (‘he would not set [the rods]’) followed by weqatal וְהָיָה records the cumulative result across Jacob’s six years of herding: selective breeding yielded robust herds for Jacob and frailer stock for Laban. Text-critical note: Swete LXX diverges strikingly here, rendering וּבְהַעֲטִיף as ἡνίκα γὰρ ἔτεκον (‘whenever they gave birth’) and contrasting τὰ ἄσημα (‘the unmarked’) for Laban against τὰ δὲ ἐπίσημα (‘and the marked’) for Jacob."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "GEN-30-P2",
+      "is_poetry": false,
+      "analytical": "And the man burst-forth [increased] exceedingly, exceedingly; and there came to be to him many flocks, and female-servants and male-servants, and camels and donkeys.",
+      "literary": "Thus the man burst forth into immense prosperity, and he came to own large flocks, female and male servants, camels, and donkeys.",
+      "dynamic": "In this way Jacob became extraordinarily wealthy, acquiring huge flocks along with female and male servants, camels, and donkeys.",
+      "exegetical_note": "Override automated OSHB homograph gloss H7227b (‘chief’) on feminine plural adjective רַבּוֹת (from רַב I, H7227a, ‘many / large,’ modifying collective צֹאן; Swete LXX πολλὰ). Closes Genesis 30 on a triumphant echo of the Bethel promise (28:14, וּפָרַצְתָּ) and v. 30: Qal wayyiqtol וַיִּפְרֹץ (‘burst forth / spread abroad / prospered,’ פָּרַץ, H6555; Swete LXX ἐπλούτησεν, ‘grew rich’) intensified by superlative reduplication מְאֹד מְאֹד (‘exceedingly, exceedingly,’ H3966, echoing 17:2, 6, 20). The five-item patriarchal wealth inventory—large flocks (צֹאן רַבּוֹת), female servants (שְׁפָחוֹת, H8198), male servants (עֲבָדִים, H5650), camels (גְּמַלִּים, H1581), and donkeys (חֲמֹרִים, H2543)—mirrors Abraham’s and Isaac’s divinely blessed prosperity (12:16; 24:35; 26:13–14) and immediately triggers Laban’s sons’ envy in 31:1. Note Swete LXX expands the list with καὶ βόες (‘and oxen’) and reverses the servants to παῖδες καὶ παιδίσκαι (‘male and female servants’)."
+    }
+  ]
+}

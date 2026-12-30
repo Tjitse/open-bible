@@ -1,0 +1,449 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 29,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-29-P1",
+      "title": "Preparation, Washing, and Vesting of the Priests",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "EXO-29-P2",
+      "title": "The Sin-Offering Bull and the Burnt-Offering Ram",
+      "start_verse": 10,
+      "end_verse": 18
+    },
+    {
+      "id": "EXO-29-P3",
+      "title": "The Ram of Ordination and the Seven-Day Consecration",
+      "start_verse": 19,
+      "end_verse": 37
+    },
+    {
+      "id": "EXO-29-P4",
+      "title": "The Daily Offerings and Yahweh’s Indwelling Presence",
+      "start_verse": 38,
+      "end_verse": 46
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-29-P1",
+      "is_poetry": false,
+      "analytical": "And this [is] the matter [rite] that you shall do to them to consecrate [set-apart] them to serve-as-priests to me: take one young-bull, a son of [the] herd, and two unblemished [complete] rams,",
+      "literary": "Now this is what you shall do to them to consecrate them to serve me as priests: take one young bull from the herd and two unblemished rams,",
+      "dynamic": "This is what you must do to consecrate them to serve me as priests: select one young bull from the herd and two rams without defect,",
+      "exegetical_note": "WLC opens a paragraph break launching Exodus 29, advancing Yahweh’s continuous Sinai blueprint from priestly vestments (ch. 28) to priestly ordination and perpetual daily worship. DIVINE-NAME AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs exactly 13× in ch. 29 (vv. 11, 18 bis, 23, 24, 25 bis, 26, 28, 41, 42, 46 bis), H430 (אֱלֹהִים, ‘God’) occurs 3× (vv. 45, 46 bis), with 0 Ketiv/Qere pairs and 1:1 Swete LXX alignment across all 46 verses. VERIFIED QUMRAN DSS BOUNDS FOR EXODUS 29: Only portions of 4QpaleoExodᵐ (4Q22, spanning 6:25–37:16) fall within the range of ch. 29; 4QExod-Levᶠ (4Q17, extant only in chs. 38–40), 4QpaleoGen-Exodˡ (4Q11), 4QExodᵏ (4Q21), 2QExodᵇ (2Q3), and 4QExodᶜ (4Q14) have zero extant text in ch. 29. CRITICAL OSHB OVERRIDE: Plural וְאֵילִם (‘and rams,’ אַיִל H352a; 16× in ch. 29; Swete LXX κριούς) erroneously prints homograph gloss H352b (‘leader; chief’). Notice rare full Qal imperative לְקַח (לָקַח H3947, retaining initial lamed rather than standard קַח; its sole occurrence in the Torah). Locked Pentateuch terms: Piel קָדַשׁ (H6942, ‘consecrate / set apart as holy’), Piel כָּהַן (H3547, ‘serve as priests’), sacrificial תָּמִים (H8549, ‘unblemished / without defect,’ plural qualifying both the bull and the rams; Swete LXX ἀμώμους), and zoological idiom בֶּן־בָּקָר (lit. ‘son of the herd’ = young bull)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-29-P1",
+      "is_poetry": false,
+      "analytical": "and unleavened-bread, and unleavened cakes mixed with the oil, and unleavened wafers anointed [smeared] with the oil; [of] fine-flour of wheat you shall make them.",
+      "literary": "along with unleavened bread, unleavened cakes mixed with oil, and unleavened wafers brushed with oil; you shall make them of fine wheat flour.",
+      "dynamic": "together with unleavened bread, unleavened cakes mixed with olive oil, and unleavened wafers brushed with olive oil. Make all of them from fine wheat flour.",
+      "exegetical_note": "OSHB OVERRIDE: Qal passive participle בְּלוּלֹת (בָּלַל H1101, ‘mixed / mingled’; Swete LXX πεφυραμένους) prints erroneous gloss ‘to give provender.’ Prescribes three distinct varieties of locked מַצָּה (H4682, ‘unleavened bread’): plain unleavened loaves (לֶחֶם מַצּוֹת), thicker ring-shaped or perforated cakes (חַלֹּת מַצֹּת, חַלָּה H2471) kneaded with oil, and thin flatbread wafers (רְקִיקֵי מַצּוֹת, רָקִיק H7550) brushed with oil—using Qal passive participle מְשֻׁחִים (מָשַׁח H4886, ‘smeared / anointed,’ the very verb used for priestly anointing in v. 7!). All three are baked from choice inner wheat semolina (סֹלֶת חִטִּים, H5560 + H2406). Swete LXX collapses the first two items into one (ἄρτους ἀζύμους πεφυραμένους ἐν ἐλαίῳ, matching its two-item list at v. 23)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-29-P1",
+      "is_poetry": false,
+      "analytical": "And you shall put them into [upon] one basket, and you shall bring them near in the basket, along with the young-bull and the two rams.",
+      "literary": "You shall put them in one basket and bring them in the basket, together with the bull and the two rams.",
+      "dynamic": "Place these breads in one basket and present them in the basket, along with the young bull and the two rams.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Preposition עַל (H5921, ‘upon / into,’ reflecting a flat woven bread platter-basket סַל H5536; Swete LXX ἐπὶ κανοῦν ἕν) prints ‘forasmuch as,’ and הָאֵילִם (אַיִל H352a, ‘the rams’) prints ‘leader; chief.’ Cultic Hiphil weqatal וְהִקְרַבְתָּ (קָרַב H7126, ‘cause to draw near / bring near / present,’ verbal root of קָרְבָּן ‘offering’ in Lev 1:2) governs the basket of bread together with the bull and both rams."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-29-P1",
+      "is_poetry": false,
+      "analytical": "And Aaron and his sons you shall bring-near to [the] entrance of [the] tent of meeting, and you shall wash them with the water.",
+      "literary": "Then you shall bring Aaron and his sons to the entrance of the tent of meeting and wash them with water.",
+      "dynamic": "Bring Aaron and his sons to the entrance of the tent of meeting and wash them with water.",
+      "exegetical_note": "Fronted direct objects וְאֶת־אַהֲרֹן וְאֶת־בָּנָיו pivot from the sacrificial offerings to the priestly candidates themselves, brought near (Hiphil תַּקְרִיב, קָרַב H7126—the same cultic verb used for offerings in v. 3!) to פֶּתַח אֹהֶל מוֹעֵד (‘the entrance of the tent of meeting,’ locked H168 + H4150; Swete LXX τὰς θύρας τῆς σκηνῆς τοῦ μαρτυρίου ‘the doors of the tent of testimony’). Full-body ceremonial bathing (וְרָחַצְתָּ, רָחַץ H7364; Swete LXX λούσεις; enacted in Lev 8:6) inaugurates the priests into sacred status, distinct from routine hand-and-foot washing at the bronze basin (Exod 30:18–21)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-29-P1",
+      "is_poetry": false,
+      "analytical": "And you shall take the garments, and you shall clothe Aaron [with] the tunic, and [the] robe of the ephod, and the ephod, and the breastpiece [sacred-pouch], and you shall gird [fasten] [it] on him with [the] skillfully-woven-waistband of the ephod.",
+      "literary": "You shall take the garments and clothe Aaron with the tunic, the robe of the ephod, the ephod, and the breastpiece, and fasten the ephod on him with its skillfully woven waistband.",
+      "dynamic": "Then take the sacred garments and dress Aaron in the tunic, the robe worn under the ephod, the ephod itself, and the breastpiece, fastening the ephod around him with its skillfully woven waistband.",
+      "exegetical_note": "Details Aaron’s high-priestly investiture from innermost layer outward using locked ch. 28 terminology: כֻּתֹּנֶת (H3801, checkered linen ‘tunic’), מְעִיל הָאֵפֹד (H4598 + H646, blue ‘robe of the ephod’ worn beneath the ephod), אֵפוֹד (H646, sleeveless ‘ephod’), חֹשֶׁן (H2833, ‘breastpiece’—embroidered cloth pouch holding the Urim and Thummim, not rigid armor), and חֵשֶׁב הָאֵפֹד (H2805, ‘skillfully woven waistband of the ephod’). Rare denominative verb וְאָפַדְתָּ (אָפַד H640, occurring only here and Lev 8:7 in the entire OT) means ‘gird / bind the ephod firmly upon him.’ Swete LXX adds τὸν ἀδελφόν σου (‘your brother’) after Aaron, merges tunic and robe into τὸν χιτῶνα τὸν ποδήρη (‘the full-length tunic’), and omits the closing waistband clause."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-29-P1",
+      "is_poetry": false,
+      "analytical": "And you shall put the turban upon his head, and you shall set [the] crown [consecrated-diadem] of holiness upon the turban.",
+      "literary": "And you shall set the turban on his head and place the holy crown upon the turban.",
+      "dynamic": "Place the turban on his head and fasten the sacred crown onto the turban.",
+      "exegetical_note": "THREE OSHB OVERRIDES: Both tokens of עַל (H5921, ‘upon / on’) print ‘forasmuch as,’ and רֹאשׁוֹ (רֹאשׁ H7218, ‘his head’) prints ‘Rôsh.’ Aaron’s high-priestly מִצְנֶפֶת (H4701, ‘turban,’ kept distinct from his sons’ caps מִגְבָּעֹת in v. 9) is topped with נֵזֶר הַקֹּדֶשׁ (נֵזֶר H5145 ‘consecration / crown / royal diadem’ + locked קֹדֶשׁ H6944 ‘holiness’; cf. 39:30; Lev 8:9), designating the pure-gold frontlet engraved ‘Holy to Yahweh’ (28:36–38), which Swete LXX explicitly identifies as τὸ πέταλον τὸ ἁγίασμα (‘the consecrated plate’). Note contextual הַמִּצְנֶפֶת alongside pausal הַמִּצְנָפֶת."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-29-P1",
+      "is_poetry": false,
+      "analytical": "And you shall take the oil of anointing, and you shall pour [it] upon his head, and you shall anoint him.",
+      "literary": "Then you shall take the anointing oil and pour it on his head and anoint him.",
+      "dynamic": "Then take the anointing oil, pour it over his head, and anoint him.",
+      "exegetical_note": "TWO OSHB OVERRIDES: עַל (H5921, ‘upon / on’) prints ‘forasmuch as,’ and רֹאשׁוֹ (H7218, ‘his head’) prints ‘Rôsh.’ Observe the cognate pairing of construct noun שֶׁמֶן הַמִּשְׁחָה (‘the anointing oil,’ H8081 + H4888, whose four-spice recipe appears in 30:22–33) with Qal weqatal וּמָשַׁחְתָּ (מָשַׁח H4886, ‘anoint,’ root of מָשִׁיחַ ‘anointed one / Messiah’; Swete LXX χρίσεις). Pouring oil directly onto the head (יָצַק H3332; celebrated in Ps 133:2) belongs exclusively to the high priest Aaron, whereas his sons share in the blood-and-oil sprinkling of v. 21 (cf. Lev 8:12, 30)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-29-P1",
+      "is_poetry": false,
+      "analytical": "And his sons you shall bring-near, and you shall clothe them [with] tunics.",
+      "literary": "You shall also bring his sons forward and clothe them with tunics,",
+      "dynamic": "Next, bring his sons forward and dress them in their woven tunics.",
+      "exegetical_note": "Concise 5-token verse turning from Aaron to his four sons (Nadab, Abihu, Eleazar, and Ithamar, 28:1). Fronted object וְאֶת־בָּנָיו pairs Hiphil yiqtol תַּקְרִיב (קָרַב H7126, ‘bring near / forward’) with Hiphil weqatal plus 3mp suffix וְהִלְבַּשְׁתָּם (לָבַשׁ H3847, ‘clothe them’) and plural כֻּתֳּנֹת (כְּתֹנֶת H3801, ‘tunics’; Swete LXX χιτῶνας). The linen undergarments prescribed in 28:42 are assumed already worn beneath the outer garments."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-29-P1",
+      "is_poetry": false,
+      "analytical": "And you shall gird them [with] a sash—Aaron and his sons—and you shall bind caps on them; and [the] priesthood shall belong to them for a statute [ordinance] of perpetuity [forever]. Thus you shall fill [the] hand [ordain] of Aaron and [the] hand of his sons.",
+      "literary": "and gird them with sashes—Aaron and his sons—and tie caps on them; and the priesthood shall be theirs by a perpetual statute. Thus you shall ordain Aaron and his sons.",
+      "dynamic": "Wrap sashes around Aaron and his sons, and fasten caps on their heads. The priesthood will belong to them by a lasting statute. In this way you will ordain Aaron and his sons.",
+      "exegetical_note": "FOUR KEY PRIESTLY LOCKS: (1) Singular collective אַבְנֵט (H73, locked ‘sash’; Swete LXX plural ταῖς ζώναις) is explicitly extended by the appositive אַהֲרֹן וּבָנָיו (‘Aaron and his sons’—omitted in Swete LXX!) because Aaron’s sash had not yet been listed in v. 5; (2) מִגְבָּעֹת (H4021, ‘caps / headbands’; override automated OSHB gloss ‘turban’ to keep distinct from Aaron’s high-priestly מִצְנֶפֶת in v. 6; cf. 28:40; 39:28); (3) כְּהֻנָּה (H3550, ‘priesthood,’ where Swete LXX adds μοι ‘to me’) paired with locked formula לְחֻקַּת עוֹלָם (H2708 + H5769, ‘perpetual / lasting statute,’ cf. 27:21; 28:43); and (4) the technical ordination idiom וּמִלֵּאתָ יַד־אַהֲרֹן וְיַד־בָּנָיו (lit. ‘fill the hand of Aaron and the hand of his sons,’ Piel מָלֵא H4390 + יָד H3027; Swete LXX τελειώσεις ... τὰς χεῖρας ‘perfect/consecrate the hands’), an ancient Near Eastern legal expression for installing an official into office by placing its instruments or portions into his hands (enacted physically in v. 24 and summarizing vv. 10–35)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-29-P2",
+      "is_poetry": false,
+      "analytical": "And you shall bring-near the young-bull before [the face of] [the] tent of meeting, and Aaron and his sons shall lay [press] their hands upon [the] head of the young-bull.",
+      "literary": "Then you shall bring the bull before the tent of meeting, and Aaron and his sons shall lay their hands on the head of the bull.",
+      "dynamic": "Bring the bull to the front of the tent of meeting, and have Aaron and his sons lay their hands on its head.",
+      "exegetical_note": "TWO OSHB OVERRIDES: עַל (H5921, ‘upon / on’) prints ‘forasmuch as,’ and רֹאשׁ (H7218, ‘head’) prints ‘Rôsh.’ First of three sacrificial hand-laying rites in ch. 29 (vv. 10, 15, 19): singular Qal weqatal וְסָמַךְ (סָמַךְ H5564, ‘lean / press firmly upon,’ agreeing with first-named subject Aaron before compound אַהֲרֹן וּבָנָיו; contrast plural וְסָמְכוּ in v. 15) governs dual יְדֵיהֶם (‘their hands’), designating Aaron and his sons as the offerers for whom the purification bull makes atonement. Swete LXX harmonizes with v. 11 by rendering לִפְנֵי as ἐπὶ τὰς θύρας (‘to the doors’) and appending ἔναντι Κυρίου παρὰ τὰς θύρας τῆς σκηνῆς τοῦ μαρτυρίου (‘before the Lord beside the doors of the tent of testimony’) at the end."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-29-P2",
+      "is_poetry": false,
+      "analytical": "And you shall slaughter the young-bull before [the face of] YHWH, [at the] entrance of [the] tent of meeting.",
+      "literary": "And you shall slaughter the bull before Yahweh at the entrance of the tent of meeting,",
+      "dynamic": "Slaughter the bull in the presence of Yahweh at the entrance of the tent of meeting.",
+      "exegetical_note": "First of 13 occurrences of the Tetragrammaton יְהוָה (H3068, locked ‘YHWH’ in OAV and ‘Yahweh’ in OLV/ODV; Swete LXX Κυρίου) in ch. 29. Cultic slaughter verb וְשָׁחַטְתָּ (שָׁחַט H7819; Swete LXX σφάξεις) specifies ritual throat-slitting to drain the blood cleanly; Moses himself officiates as the inaugurating mediator until Aaron and his sons are ordained. Adverbial accusative of place פֶּתַח אֹהֶל מוֹעֵד (‘[at the] entrance of the tent of meeting,’ locked H168 + H4150) locates the sacrifice inside the courtyard beside the bronze altar."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-29-P2",
+      "is_poetry": false,
+      "analytical": "And you shall take from [the] blood of the young-bull and put [it] upon [the] horns of the altar with your finger; and all the [remaining] blood you shall pour out at [the] base of the altar.",
+      "literary": "and take some of the blood of the bull and put it on the horns of the altar with your finger, and pour out all the rest of the blood at the base of the altar.",
+      "dynamic": "Take some of the bull’s blood and smear it with your finger on the horns of the altar, then pour out all the remaining blood at the base of the altar.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (H5921, ‘upon / on’) prints ‘forasmuch as.’ Daubing blood with the finger (בְּאֶצְבָּעֶךָ, אֶצְבַּע H676) onto the four projecting horns of the bronze altar (קַרְנֹת הַמִּזְבֵּחַ, 27:2) is the signature purification gesture of the חַטָּאת offering (v. 14; Lev 4:25; 8:15), cleansing the altar to receive holy worship (vv. 36–37). Notice plene 2ms weqatal וְנָתַתָּה (with final paragogic -â, also v. 20) and MT כָּל־הַדָּם (‘all the blood’ = all the remaining blood, clarified by Swete LXX τὸ δὲ λοιπὸν πᾶν αἷμα), poured out (שָׁפַךְ H8210) at the altar’s יְסוֹד (‘base / foundation,’ H3247)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-29-P2",
+      "is_poetry": false,
+      "analytical": "And you shall take all the fat that covers the entrails, and the appendage [long-lobe] upon the liver, and the two kidneys and the fat that [is] upon them, and you shall turn [them] into smoke [burn them as an offering] upon the altar.",
+      "literary": "And you shall take all the fat that covers the entrails, and the long lobe of the liver, and the two kidneys with the fat that is on them, and offer them up in smoke on the altar.",
+      "dynamic": "Then take all the fat that covers the internal organs, the lobe of the liver, and both kidneys with the fat on them, and burn them on the altar.",
+      "exegetical_note": "THREE CRITICAL OSHB OVERRIDES: Both עַל and עֲלֵיהֶן (H5921, ‘upon / on’) print ‘forasmuch as,’ and Hiphil weqatal וְהִקְטַרְתָּ (קָטַר H6999, ‘turn into fragrant sacrificial smoke / burn as an altar offering’) prints ‘incense.’ Hebrew rigorously distinguishes sacred altar burning (הִקְטִיר, here and vv. 18, 25; Swete LXX ἐπιθήσεις ‘place upon’) from ordinary disposal burning outside the camp (שָׂרַף, vv. 14, 34). Technical sacrificial anatomy: חֵלֶב (H2459, visceral suet belonging solely to Yahweh, Lev 3:16–17), קֶרֶב (H7130, entrails/internal organs), and הַיֹּתֶרֶת עַל־הַכָּבֵד (יֹתֶרֶת H3508 + כָּבֵד H3516; Swete LXX τὸν λοβὸν τοῦ ἥπατος, the caudate lobe or fatty appendage attached to the liver). Notice directional -â on הַמִּזְבֵּחָה (‘onto/upon the altar’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-29-P2",
+      "is_poetry": false,
+      "analytical": "But [the] flesh of the young-bull, and its hide, and its dung, you shall burn with fire outside the camp; a sin-offering [purification-offering] it [is].",
+      "literary": "But the flesh of the bull, its hide, and its dung you shall burn with fire outside the camp; it is a sin offering.",
+      "dynamic": "But burn the bull’s flesh, its hide, and its dung outside the camp; it is a purification offering.",
+      "exegetical_note": "CANONICAL LANDMARK — FIRST OCCURRENCE OF חַטָּאת (H2403) AS A SACRIFICE IN SCRIPTURE: Locked Pentateuch term חַטָּאת unites moral ‘sin’ with the Priestly ‘sin offering / purification offering’ (OAV ‘sin-offering [purification-offering],’ OLV ‘sin offering,’ ODV ‘purification offering’; Swete LXX ἁμαρτίας γάρ ἐστιν ‘for it is of sin’), purging both priests and sanctuary from inadvertent sin and ritual impurity (Lev 4:3–12; 8:14–17; 16:27). In sharp contrast to the altar smoke of v. 13 (הִקְטִיר), the remainder of the bull—flesh (בָּשָׂר H1320), hide (עוֹר H5785), and intestinal waste/dung (פֶּרֶשׁ H6569)—is consumed by ordinary burning (שָׂרַף H8313; Swete LXX κατακαύσεις) מִחוּץ לַמַּחֲנֶה (‘outside the camp,’ locked מַחֲנֶה H4264; Swete LXX ἔξω τῆς παρεμβολῆς, echoed directly in Heb 13:11–12!), since priests may not eat a sin offering offered on their own behalf (Lev 6:30 [MT 6:23]). Masculine pronoun הוּא (‘it’) refers to the bull rather than feminine predicate חַטָּאת."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-29-P2",
+      "is_poetry": false,
+      "analytical": "And the one [first] ram you shall take, and Aaron and his sons shall lay [press] their hands upon [the] head of the ram.",
+      "literary": "Then you shall take one of the rams, and Aaron and his sons shall lay their hands on the head of the ram.",
+      "dynamic": "Next, take one of the rams, and have Aaron and his sons lay their hands on its head.",
+      "exegetical_note": "FOUR OSHB OVERRIDES: Both הָאַיִל and pausal הָאָיִל (אַיִל H352a, ‘the ram’; Swete LXX τὸν κριόν) print ‘leader; chief,’ עַל (H5921, ‘upon / on’) prints ‘forasmuch as,’ and רֹאשׁ (H7218, ‘head’) prints ‘Rôsh.’ Introduces the first of the two unblemished rams (v. 1) as the whole burnt offering (v. 18). Notice plural weqatal וְסָמְכוּ (סָמַךְ H5564, 3cp) before compound subject אַהֲרֹן וּבָנָיו, contrasting with singular וְסָמַךְ in vv. 10 and 19."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-29-P2",
+      "is_poetry": false,
+      "analytical": "And you shall slaughter the ram, and you shall take its blood and toss [dash] [it] against [upon] the altar all around.",
+      "literary": "And you shall slaughter the ram and take its blood and dash it against the sides of the altar all around.",
+      "dynamic": "Slaughter the ram, collect its blood, and splash it against all sides of the altar.",
+      "exegetical_note": "TWO OSHB OVERRIDES: הָאָיִל (H352a, ‘the ram’) prints ‘leader; chief,’ and עַל (H5921, ‘against / upon’) prints ‘forasmuch as.’ Distinct from finger-daubing on the altar horns (v. 12) and sprinkling (נָזָה, v. 21), Qal weqatal וְזָרַקְתָּ (זָרַק H2236, ‘toss / dash / splash abundantly’ from a bronze sprinkling basin מִזְרָק, 27:3; Swete LXX προσχεεῖς ‘pour against’) prescribes flinging the burnt-offering blood forcefully against all sides of the altar (סָבִיב H5439; cf. Lev 1:5, 11)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-29-P2",
+      "is_poetry": false,
+      "analytical": "And the ram you shall cut-up into its pieces, and you shall wash its entrails and its lower-legs, and you shall put [them] with [upon] its pieces and with [upon] its head.",
+      "literary": "Then you shall cut the ram into pieces, wash its entrails and its legs, and put them with its pieces and its head,",
+      "dynamic": "Cut the ram into pieces, wash its internal organs and lower legs, and arrange them together with the other pieces and the head.",
+      "exegetical_note": "FOUR OSHB OVERRIDES: הָאַיִל (H352a, ‘the ram’) prints ‘leader; chief,’ both tokens of עַל (H5921, ‘with / upon’) print ‘forasmuch as,’ and רֹאשׁוֹ (H7218, ‘its head’) prints ‘Rôsh.’ Cognate Piel yiqtol plus noun תְּנַתֵּחַ לִנְתָחָיו (נָתַח H5408 + נֵתַח H5409, ‘divide into its joints/pieces’; Swete LXX διχοτομήσεις κατὰ μέλη) matches the burnt-offering preparation of Lev 1:6–9: the internal organs (קֶרֶב H7130) and lower shanks/legs (dual כְּרָעָיו, כָּרָע H3767—distinct from the upper thigh שׁוֹק in v. 22) are rinsed clean (Swete LXX explicitly adds ὕδατι ‘with water’) and laid alongside (עַל = together with; Swete LXX σύν) the other cuts and the head prior to whole burning."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-29-P2",
+      "is_poetry": false,
+      "analytical": "And you shall turn into smoke [burn as an offering] all of the ram upon the altar; a burnt-offering [ascending-offering] it [is] to YHWH, a soothing aroma [pleasing-scent], a food-offering [gift-offering] to YHWH it [is].",
+      "literary": "and offer the whole ram up in smoke on the altar. It is a burnt offering to Yahweh; it is a pleasing aroma, a food offering to Yahweh.",
+      "dynamic": "Then burn the entire ram on the altar. It is a burnt offering to Yahweh, a pleasing aroma, a food offering presented to Yahweh.",
+      "exegetical_note": "CANONICAL LANDMARK — FIRST OCCURRENCE OF אִשֶּׁה (H801) IN SCRIPTURE: Locked Charter rendering ‘food offering’ (OAV ‘food-offering [gift-offering],’ OLV/ODV ‘food offering’; 65× OT, 63× Torah, 4× EXO). While older etymology (reflected in BDB H801 and the traditional rendering ‘an offering made by fire’) linked אִשֶּׁה to אֵשׁ (‘fire,’ H784), Pentateuchal usage clearly includes unburned items—such as the twelve loaves of the bread of the Presence eaten wholly by the priests (Lev 24:7–9) and poured wine drink offerings (Num 15:10)—matching West Semitic/Ugaritic ʾitt (‘gift / food offering’) and paralleling לֶחֶם אֱלֹהִים (‘food of God,’ Lev 3:11; Num 28:2). Swete LXX translates אִשֶּׁה here as θυμίαμα (‘aroma/incense offering,’ switching to κάρπωμα in vv. 25, 41). Unites two further locked sacrificial phrases with 2× H3068 (לַיהוָה ... לַיהוָה): עֹלָה (H5930, whole ‘burnt offering / ascending offering’) and רֵיחַ נִיחוֹחַ (H7381 + H5207, ‘soothing / pleasing aroma’; Swete LXX ὀσμὴν εὐωδίας, echoed in Eph 5:2; Phil 4:18—its first occurrence since Noah’s altar in Gen 8:21). TWO OSHB OVERRIDES: וְהִקְטַרְתָּ (קָטַר H6999, ‘turn into smoke / burn on the altar’) prints ‘incense,’ and הָאַיִל (H352a, ‘the ram’) prints ‘leader; chief.’"
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-29-P3",
+      "is_poetry": false,
+      "analytical": "And you shall take the second ram, and Aaron and his sons shall lay [press] their hands upon [the] head of the ram.",
+      "literary": "Then you shall take the second ram, and Aaron and his sons shall lay their hands on the head of the ram.",
+      "dynamic": "Then take the second ram, and have Aaron and his sons lay their hands on its head.",
+      "exegetical_note": "FOUR OSHB OVERRIDES: Both הָאַיִל and pausal הָאָיִל (H352a, ‘the ram’) print ‘leader; chief,’ עַל (H5921, ‘upon / on’) prints ‘forasmuch as,’ and רֹאשׁ (H7218, ‘head’) prints ‘Rôsh.’ Launches Pericope 3 (vv. 19–37) with the distinctive second ram—explicitly titled אֵיל מִלֻּאִים (‘ram of ordination / installation’) in v. 22—whose blood, fat, and shared meal directly consecrate Aaron and his sons (enacted in Lev 8:22–32). As in v. 10, singular verb וְסָמַךְ (3ms) governs the compound subject אַהֲרֹן וּבָנָיו (Swete LXX keeps singular ἐπιθήσει)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-29-P3",
+      "is_poetry": false,
+      "analytical": "And you shall slaughter the ram, and you shall take from its blood and put [it] upon [the] lobe of [the] right ear of Aaron and upon [the] lobe of [the] right ear of his sons, and upon [the] thumb of their right hand, and upon [the] great-toe of their right foot, and you shall toss [dash] the blood against [upon] the altar all around.",
+      "literary": "And you shall slaughter the ram and take some of its blood and put it on the lobe of Aaron’s right ear and on the lobes of the right ears of his sons, and on the thumbs of their right hands and on the big toes of their right feet, and dash the rest of the blood against the sides of the altar all around.",
+      "dynamic": "Slaughter the ram, take some of its blood, and apply it to the lobes of the right ears of Aaron and his sons, to the thumbs of their right hands, and to the big toes of their right feet. Then splash the rest of the blood against all sides of the altar.",
+      "exegetical_note": "SIX OSHB OVERRIDES: הָאַיִל (H352a, ‘the ram’) prints ‘leader; chief,’ and all five occurrences of עַל (H5921, ‘upon / against’) print ‘forasmuch as.’ Vivid threefold extremity consecration rite (recurring only at the ordination execution in Lev 8:23–24 and the reintegration of a person cleansed from skin disease in Lev 14:14, 17, 25, 28): blood is touched to the תְּנוּךְ (H8571, ‘tip / lobe’) of the right ear (consecrated to hear God’s word), the בֹּהֶן (H931, ‘thumb’) of the right hand (consecrated to handle sacred things), and the בֹּהֶן (‘big toe’) of the right foot (consecrated to walk on holy ground)—signifying total bodily dedication from head to toe. Notice concise Hebrew syntax placing הַיְמָנִית (‘right,’ fem. sg. agreeing with אֹזֶן ‘ear’) once after the paired ear phrases yet applying to both Aaron and his sons (confirmed by Lev 8:23–24). MAJOR SWETE LXX REARRANGEMENT: Swete LXX separates Aaron and his sons into two complete ear-hand-foot triads AND transposes the closing altar blood-dashing clause (וְזָרַקְתָּ אֶת־הַדָּם עַל־הַמִּזְבֵּחַ סָבִיב) to the end of v. 21."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-29-P3",
+      "is_poetry": false,
+      "analytical": "And you shall take from the blood that [is] upon the altar and from [the] oil of anointing, and you shall sprinkle [it] upon Aaron and upon his garments, and upon his sons and upon [the] garments of his sons with him; so he shall be holy [consecrated]—he and his garments, and his sons and [the] garments of his sons with him.",
+      "literary": "Then you shall take some of the blood that is on the altar and some of the anointing oil, and sprinkle it on Aaron and on his garments, and on his sons and on his sons’ garments with him. So he and his garments shall be consecrated, and his sons and his sons’ garments with him.",
+      "dynamic": "Take some of the blood from the altar and some of the anointing oil and sprinkle it on Aaron and his garments, as well as on his sons and their garments. In this way Aaron and his garments, along with his sons and their garments, will be consecrated.",
+      "exegetical_note": "SIX CRITICAL OSHB OVERRIDES: (1) Hiphil weqatal וְהִזֵּיתָ (נָזָה H5137, ‘sprinkle’; Swete LXX ῥανεῖς) prints Qal gloss ‘spring; leap,’ missing the standard Priestly sprinkling verb (Lev 4:6; 8:30; 16:14–15); (2) all five tokens of עַל (H5921, ‘upon / on’) print ‘forasmuch as.’ Uniting altar blood (purification/life) with sacred anointing oil (consecration) and sprinkling both across persons and vestments sets Aaron, his sons, and their clothing decisively apart as holy (Qal stative weqatal וְקָדַשׁ, קָדַשׁ H6942). Swete LXX appends the altar blood-dashing clause relocated from MT v. 20 onto the end of v. 21 (τὸ δὲ αἷμα τοῦ κριοῦ προσχεεῖς πρὸς τὸ θυσιαστήριον κύκλῳ) and renders Aaron’s plural בְּגָדָיו as singular τὴν στολὴν αὐτοῦ (‘his vestment’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-29-P3",
+      "is_poetry": false,
+      "analytical": "And you shall take from the ram the fat, and the fat-tail, and the fat that covers the entrails, and [the] appendage [long-lobe] of the liver, and the two kidneys and the fat that [is] upon them, and [the] right thigh—for a ram of installation [ordination] it [is]—",
+      "literary": "You shall also take the fat from the ram, the fat tail, the fat that covers the entrails, the long lobe of the liver, the two kidneys with the fat that is on them, and the right thigh—for it is a ram of ordination—",
+      "dynamic": "Take from this ram the fat, the fat tail, the fat covering the internal organs, the lobe of the liver, both kidneys with the fat on them, and the right thigh, because this is the ram of ordination.",
+      "exegetical_note": "THREE OSHB OVERRIDES: Both הָאַיִל and אֵיל (H352a, ‘ram’) print ‘leader; chief,’ and עֲלֵהֶן (עַל H5921, ‘upon them’) prints ‘forasmuch as.’ Beyond the bull’s visceral fat of v. 13, the ordination ram adds two special portions: (1) הָאַלְיָה (אַלְיָה H451, ‘the fat tail’ of Near Eastern broad-tailed sheep, counted among Yahweh’s choicest fat in Lev 3:9—omitted by Swete LXX, which condenses הַחֵלֶב וְהָאַלְיָה into τὸ στέαρ αὐτοῦ); and (2) שׁוֹק הַיָּמִין (שׁוֹק H7785 + יָמִין H3225, ‘the right thigh’—rendered τὸν βραχίονα τὸν δεξιόν ‘the right shoulder/foreleg’ in Swete LXX). Crucially, whereas the right thigh normally goes to the officiating priest in peace offerings (v. 28; Lev 7:32), here—because this is אֵיל מִלֻּאִים (‘a ram of installation / ordination,’ מִלֻּאִים H4394, cognate with ‘fill the hand’ in v. 9; Swete LXX τελείωσις)—the right thigh is offered wholly to Yahweh on the altar (v. 25)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EXO-29-P3",
+      "is_poetry": false,
+      "analytical": "and one round-loaf of bread, and one cake of oiled bread, and one wafer out of [the] basket of the unleavened-bread that [is] before [the face of] YHWH.",
+      "literary": "and one loaf of bread, one cake of bread made with oil, and one wafer out of the basket of unleavened bread that is before Yahweh.",
+      "dynamic": "Also take one loaf of bread, one cake of bread made with olive oil, and one wafer from the basket of unleavened bread placed before Yahweh.",
+      "exegetical_note": "Selects one representative piece from each of the three unleavened bread types prepared in v. 2—כִּכַּר לֶחֶם (‘round loaf of bread,’ כִּכָּר H3603), חַלַּת לֶחֶם שֶׁמֶן (‘cake of oiled bread,’ חַלָּה H2471), and רָקִיק (‘thin wafer,’ H7550)—from סַל הַמַּצּוֹת (‘the basket of unleavened bread,’ locked H4682) standing לִפְנֵי יְהוָה (‘before YHWH / Yahweh,’ H3068). Consistent with its reduction in v. 2, Swete LXX omits the plain loaf (כִּכַּר לֶחֶם אַחַת) and names only two items (ἄρτον ἕνα ἐξ ἐλαίου καὶ λάγανον ἕν)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EXO-29-P3",
+      "is_poetry": false,
+      "analytical": "And you shall put the whole [all of it] upon [the] palms of Aaron and upon [the] palms of his sons, and you shall wave [elevate] them [as] a wave-offering [elevation-offering] before [the face of] YHWH.",
+      "literary": "You shall place all of these on the palms of Aaron and on the palms of his sons, and wave them as a wave offering before Yahweh.",
+      "dynamic": "Place all of these in the hands of Aaron and his sons, and present them as a special offering before Yahweh.",
+      "exegetical_note": "CANONICAL LANDMARK — FIRST OCCURRENCE OF תְּנוּפָה (H8573) IN SCRIPTURE: Locked Pentateuch noun תְּנוּפָה (30× OT, 28× Torah, 6× EXO) pairs with its cognate Hiphil verb וְהֵנַפְתָּ (נוּף H5130; override OSHB gloss ‘besprinkle’—here ‘wave / elevate / present ritually’; Swete LXX ἀφοριεῖς ... ἀφόρισμα ‘set apart as a dedicated portion’). Placing the fat, right thigh, and three breads onto כַּפֵּי אַהֲרֹן וְעַל כַּפֵּי בָנָיו (‘the palms of Aaron and the palms of his sons,’ dual כַּף H3709) literally enacts the ordination idiom מִלֵּא יָד (‘fill the hand,’ v. 9): Moses fills the new priests’ open hands with their first offerings and guides them in presenting them לִפְנֵי יְהוָה (H3068). Also override OSHB gloss ‘forasmuch as’ on both tokens of עַל (H5921)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EXO-29-P3",
+      "is_poetry": false,
+      "analytical": "And you shall take them from their hand, and you shall turn [them] into smoke [burn them as an offering] upon the altar on top of the burnt-offering [ascending-offering], for a soothing aroma [pleasing-scent] before [the face of] YHWH; a food-offering [gift-offering] it [is] to YHWH.",
+      "literary": "Then you shall take them from their hands and offer them up in smoke on the altar on top of the burnt offering, as a pleasing aroma before Yahweh; it is a food offering to Yahweh.",
+      "dynamic": "Then take them back from their hands and burn them on the altar on top of the burnt offering as a pleasing aroma before Yahweh; it is a food offering to Yahweh.",
+      "exegetical_note": "TWO OSHB OVERRIDES: וְהִקְטַרְתָּ (קָטַר H6999, ‘turn into smoke / burn on the altar’) prints ‘incense,’ and עַל (H5921, ‘on top of / upon’) prints ‘forasmuch as.’ Combines three locked sacrificial terms with 2× H3068 (לִפְנֵי יְהוָה ... לַיהוָה): עֹלָה (H5930, ‘burnt offering,’ referring to the first ram already burning from v. 18), רֵיחַ נִיחוֹחַ (H7381 + H5207, ‘soothing / pleasing aroma’), and אִשֶּׁה (H801, Charter lock ‘food offering’; here rendered κάρπωμα in Swete LXX, contrast θυμίαμα in v. 18). Swete LXX reads ἐπὶ τὸ θυσιαστήριον τῆς ὁλοκαυτώσεως (‘upon the altar of burnt offering’), interpreting עַל־הָעֹלָה as modifying the altar rather than placement atop the burnt offering. Collective singular מִיָּדָם (‘from their hand[s]’) corresponds to dual palms in v. 24."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EXO-29-P3",
+      "is_poetry": false,
+      "analytical": "And you shall take the breast from [the] ram of the installation [ordination] that [is] for Aaron, and you shall wave [elevate] it [as] a wave-offering [elevation-offering] before [the face of] YHWH; and it shall be to you for a portion.",
+      "literary": "And you shall take the breast of the ram of Aaron’s ordination and wave it as a wave offering before Yahweh, and it shall be your portion.",
+      "dynamic": "Take the breast of Aaron’s ordination ram and present it as a special offering before Yahweh; this will be your portion.",
+      "exegetical_note": "TWO OSHB OVERRIDES: מֵאֵיל (אַיִל H352a, ‘from the ram’) prints ‘leader; chief,’ and וְהֵנַפְתָּ (נוּף H5130, ‘wave / elevate / present’) prints ‘besprinkle.’ Because Moses serves as the sole officiating mediator during this inaugural ordination, the choice חָזֶה (‘breast,’ H2373; Swete LXX τὸ στηθύνιον) of Aaron’s ordination ram (אֵיל הַמִּלֻּאִים, H4394) is presented as a locked תְּנוּפָה (H8573, ‘wave / special offering’) before יְהוָה (H3068) and assigned to Moses (לְךָ, 2ms) as his officiating מָנָה (‘portion / share,’ H4490; fulfilled in Lev 8:29; thereafter granted permanently to Aaron and his sons per vv. 27–28)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EXO-29-P3",
+      "is_poetry": false,
+      "analytical": "And you shall consecrate [set-apart] [the] breast of the wave-offering [elevation-offering] and [the] thigh of the contribution [lifted-portion]—that which was waved [elevated] and that which was lifted-up [contributed]—from [the] ram of the installation [ordination], from that which [is] for Aaron and from that which [is] for his sons.",
+      "literary": "And you shall consecrate the breast of the wave offering and the thigh of the contribution that has been waved and lifted up from the ram of ordination, from what belongs to Aaron and to his sons.",
+      "dynamic": "Consecrate both the breast of the special offering and the thigh of the sacred offering—the portions presented and set apart from the ram of ordination for Aaron and his sons.",
+      "exegetical_note": "TWO OSHB OVERRIDES: מֵאֵיל (H352a, ‘from the ram’) prints ‘leader; chief,’ and Hophal qatal הוּנַף (נוּף H5130, ‘was waved / elevated’) prints ‘besprinkle.’ Establishes the permanent twofold priestly entitlement through crisp Hebrew paronomasia pairing two locked Pentateuch nouns with their cognate Hophal passive verbs: חֲזֵה הַתְּנוּפָה ... אֲשֶׁר הוּנַף (‘the breast of the wave offering [H8573] ... that was waved [H5130]’) and שׁוֹק הַתְּרוּמָה ... וַאֲשֶׁר הוּרָם (‘the thigh of the contribution [H8641] ... that was lifted up / set apart [רוּם H7311]’; Swete LXX preserves the verbal pairing with ἀφόρισμα / ἀφώρισται and ἀφαίρεμα / ἀφῄρηται, while rendering שׁוֹק ‘thigh’ as βραχίονα ‘shoulder/foreleg’). Avoids archaic ‘heave offering’ per Pentateuch glossary lock."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EXO-29-P3",
+      "is_poetry": false,
+      "analytical": "And it shall belong to Aaron and to his sons as a statute [due] of perpetuity [forever] from [the] sons of Israel, for a contribution [lifted-portion] it [is]; and a contribution [lifted-portion] it shall be from [the] sons of Israel, from [the] sacrifices of their peace-offerings [well-being-sacrifices], their contribution to YHWH.",
+      "literary": "It shall belong to Aaron and his sons as a perpetual due from the people of Israel, for it is a contribution; and it shall be a contribution from the people of Israel out of the sacrifices of their peace offerings, their contribution to Yahweh.",
+      "dynamic": "These portions will belong to Aaron and his sons as a lasting due from the Israelites, because they are a sacred offering—a sacred offering given by the Israelites from their fellowship sacrifices as their contribution to Yahweh.",
+      "exegetical_note": "Extends the precedent of the ordination ram (vv. 26–27) into Israel’s ongoing cultic economy: from every זֶבַח שְׁלָמִים (‘sacrifice of peace offerings,’ locked זֶבַח H2077 + שֶׁלֶם H8002, OLV ‘peace offerings,’ ODV ‘fellowship sacrifices’; Swete LXX θυμάτων τῶν σωτηρίων ‘sacrifices of well-being/salvation’), the breast and right thigh belong to Aaron and his sons לְחָק־עוֹלָם (‘as a perpetual due/statute,’ חֹק H2706 + עוֹלָם H5769; cf. Lev 7:31–34). Emphatic threefold repetition of locked תְּרוּמָה (H8641, ‘contribution / sacred offering’) stresses that the portion is offered first לַיהוָה (‘to YHWH / Yahweh,’ H3068) and then conferred by Yahweh upon his priests. Masculine singular verbs and pronoun (וְהָיָה ... הוּא ... יִהְיֶה) treat the paired breast-and-thigh entitlement as one unified gift."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EXO-29-P3",
+      "is_poetry": false,
+      "analytical": "And the garments of holiness [sacred garments] that [belong] to Aaron shall belong to his sons after him, to be anointed in them and to fill their hand [be ordained] in them.",
+      "literary": "The holy garments of Aaron shall belong to his sons after him, to be anointed in them and to be ordained in them.",
+      "dynamic": "Aaron’s sacred garments must be passed down to his descendants after him, so that they may be anointed and ordained in them.",
+      "exegetical_note": "Institutes hereditary succession for the high priesthood: בִּגְדֵי הַקֹּדֶשׁ (‘the sacred/holy garments,’ H899 + H6944; Swete LXX singular ἡ στολὴ τοῦ ἁγίου) pass to Aaron’s succeeding line (first enacted on Mount Hor when Moses vests Eleazar in Aaron’s robes, Num 20:26–28). Two purpose clauses define the transfer of office: (1) לְמָשְׁחָה (מִשְׁחָה H4888 or Qal infinitive of מָשַׁח with fem. ending, ‘for anointing / to be anointed’; Swete LXX passive χρισθῆναι); and (2) וּלְמַלֵּא־בָם אֶת־יָדָם (lit. ‘and to fill in them their hand,’ Piel inf. const. מָלֵא H4390 + יָד H3027, the locked ordination idiom of v. 9; Swete LXX τελειῶσαι τὰς χεῖρας αὐτῶν)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "EXO-29-P3",
+      "is_poetry": false,
+      "analytical": "Seven days shall the priest [who succeeds] in his place from [among] his sons wear them, when [who] he enters into [the] tent of meeting to minister in the Holy-Place [sanctuary].",
+      "literary": "The son who succeeds him as priest, who enters the tent of meeting to minister in the Holy Place, shall wear them for seven days.",
+      "dynamic": "The son who succeeds him as priest and enters the tent of meeting to minister in the Holy Place must wear them for seven days.",
+      "exegetical_note": "First of 5 occurrences of locked noun כֹּהֵן (H3548, ‘priest’; Swete LXX ὁ ἱερεύς) in chs. 28–40 (and its sole nominal occurrence in ch. 29, alongside verbal כָּהַן in vv. 1, 44). Fronted temporal accusative שִׁבְעַת יָמִים (‘for seven days’) mirrors the seven-day ordination cycle of vv. 35–37 and echoes the seven-day creation week of Genesis 1–2. Relative clause אֲשֶׁר יָבֹא (‘who enters / when he enters,’ בּוֹא H935) ties the successor’s seven-day investiture directly to entering אֹהֶל מוֹעֵד (locked ‘tent of meeting’) לְשָׁרֵת בַּקֹּדֶשׁ (‘to minister in the Holy Place / sanctuary,’ Piel inf. const. שָׁרַת H8334 + הַקֹּדֶשׁ H6944; Swete LXX λειτουργεῖν ἐν τοῖς ἁγίοις)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "EXO-29-P3",
+      "is_poetry": false,
+      "analytical": "And the ram of the installation [ordination] you shall take, and you shall boil its flesh in a holy place.",
+      "literary": "You shall take the ram of ordination and boil its flesh in a holy place,",
+      "dynamic": "Take the ram of ordination and boil its meat in a sacred place.",
+      "exegetical_note": "OSHB OVERRIDE: אֵיל (H352a, ‘ram’) prints ‘leader; chief.’ Resumes the disposal of the second ram from v. 26 (following the permanent succession and entitlement legislation of vv. 27–30): its remaining meat (בְּשָׂרוֹ, בָּשָׂר H1320, after the fat and right thigh were burned on the altar in v. 25 and the breast was allotted to Moses in v. 26) is prepared by boiling (וּבִשַּׁלְתָּ, Piel weqatal of בָּשַׁל H1310; Swete LXX ἑψήσεις—contrasting with Passover roasting in 12:9!) בְּמָקֹם קָדֹשׁ (‘in a holy/sacred place,’ localized at the tent entrance in v. 32 and Lev 8:31)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "EXO-29-P3",
+      "is_poetry": false,
+      "analytical": "And Aaron and his sons shall eat [the] flesh of the ram and the bread that [is] in the basket, [at the] entrance of [the] tent of meeting.",
+      "literary": "and Aaron and his sons shall eat the flesh of the ram and the bread that is in the basket at the entrance of the tent of meeting.",
+      "dynamic": "Aaron and his sons must eat the meat of the ram and the bread that is in the basket at the entrance of the tent of meeting.",
+      "exegetical_note": "OSHB OVERRIDE: הָאַיִל (H352a, ‘the ram’) prints ‘leader; chief.’ Singular Qal weqatal וְאָכַל (אָכַל H398, ‘shall eat’; Swete LXX plural ἔδονται) agrees with first-named subject Aaron before compound אַהֲרֹן וּבָנָיו. Joined with the remaining unleavened loaves from the basket (vv. 2–3, 23), this boiled ordination meat forms a sacred installation meal eaten פֶּתַח אֹהֶל מוֹעֵד (‘at the entrance of the tent of meeting,’ locked H168 + H4150), paralleling the elders’ covenant banquet on Mount Sinai (24:11)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "EXO-29-P3",
+      "is_poetry": false,
+      "analytical": "And they shall eat those [things] by which atonement-was-made, to fill their hand [ordain them], to consecrate [set-apart] them; but an outsider [layperson] shall not eat [of them], for holy [sacredness] they [are].",
+      "literary": "They shall eat those things with which atonement was made at their ordination and consecration, but no outsider shall eat them, because they are holy.",
+      "dynamic": "They are to eat these offerings by which atonement was made for their ordination and consecration, but no outsider may eat them, because they are holy.",
+      "exegetical_note": "Articulates the theological purpose of the ordination meal using four locked Priestly terms: (1) impersonal Pual qatal כֻּפַּר בָּהֶם (כָּפַר H3722, ‘atonement was made with/by them’—first occurrence of cultic כָּפַר in Exodus, distinct from Qal pitching in Gen 6:14 and appeasing Esau in Gen 32:21; Swete LXX paraphrases ἐν οἷς ἡγιάσθησαν ‘by which they were sanctified’); (2) לְמַלֵּא אֶת־יָדָם (‘to fill their hand / ordain them,’ v. 9); (3) לְקַדֵּשׁ אֹתָם (קָדַשׁ H6942, ‘to consecrate them’); and (4) זָר (זוּר H2114, ‘outsider / layperson’—anyone outside Aaron’s consecrated priestly family, not strictly an ethnic foreigner despite Swete LXX ἀλλογενής; cf. Lev 22:10; Num 1:51; 18:7). Nominal clause כִּי־קֹדֶשׁ הֵם (lit. ‘for holiness they are’ = ‘because they are holy,’ H6944) marks the meal’s restricted sanctity."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "EXO-29-P3",
+      "is_poetry": false,
+      "analytical": "And if any-remains from [the] flesh of the installation [ordination] or from the bread until the morning, then you shall burn what-remains with fire; it shall not be eaten, for holy [sacredness] it [is].",
+      "literary": "And if any of the flesh of the ordination offering or of the bread remains until the morning, then you shall burn the remainder with fire; it shall not be eaten, because it is holy.",
+      "dynamic": "If any of the meat from the ordination ram or any of the bread is left over until morning, you must burn what remains in the fire; it must not be eaten, because it is holy.",
+      "exegetical_note": "Parallels the Passover leftover law (12:10) and the thanksgiving peace-offering rule (Lev 7:15; executed in Lev 8:32): Niphal yiqtol יִוָּתֵר and Niphal participle הַנּוֹתָר (יָתַר H3498, ‘remain / what remains’) mandate destroying any overnight leftovers with non-altar disposal fire (שָׂרַף H8313, distinct from altar הִקְטִיר in vv. 13, 18, 25) so sacred food never spoils or becomes profaned (כִּי־קֹדֶשׁ הוּא, H6944). Conjunctive וּמִן־הַלֶּחֶם functions disjunctively (‘or of the bread,’ cf. 12:5); Swete LXX expands to ‘of the sacrifice of ordination’ (τῆς θυσίας τῆς τελειώσεως)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "EXO-29-P3",
+      "is_poetry": false,
+      "analytical": "And you shall do to Aaron and to his sons thus, according to all that I have commanded you; seven days you shall fill their hand [ordain them].",
+      "literary": "So you shall do for Aaron and his sons, fulfilling all that I have commanded you; for seven days you shall carry out their ordination.",
+      "dynamic": "Do all of this for Aaron and his sons, exactly as I have commanded you. Their ordination must last seven days.",
+      "exegetical_note": "Concluding rubric sealing the priestly ordination liturgy (כָּכָה H3602 ‘thus / in this manner’ + Piel qatal צִוִּיתִי H6680 ‘I have commanded’). Notice archaic plene 2ms object suffix אֹתָכָה (with final -â, a rare orthographic variant of אֹתְךָ occurring only here in Exodus!). Fronted שִׁבְעַת יָמִים (‘for seven days’) echoes the seven-day period of v. 30 and anticipates the seven-day vigil inside the courtyard enacted in Lev 8:33–36, governed again by the locked ordination idiom תְּמַלֵּא יָדָם (‘fill their hand / ordain them’; Swete LXX τελειώσεις αὐτῶν τὰς χεῖρας)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "EXO-29-P3",
+      "is_poetry": false,
+      "analytical": "And a young-bull of a sin-offering [purification-offering] you shall offer [make] each day for [the] atonements; and you shall purify [decontaminate] the altar when you make-atonement upon [for] it, and you shall anoint it to consecrate [set-apart] it.",
+      "literary": "Each day you shall offer a bull as a sin offering for atonement; and you shall purify the altar when you make atonement for it, and you shall anoint it to consecrate it.",
+      "dynamic": "Every day offer a bull as a purification offering for atonement. Purify the altar by making atonement for it, and anoint it with oil to consecrate it.",
+      "exegetical_note": "FOUR CRITICAL OSHB OVERRIDES: (1) Piel weqatal וְחִטֵּאתָ (חָטָא H2398) prints Qal gloss ‘miss; go wrong; sin,’ overlooking its classic Hebrew Piel privative sense: ‘purify / decontaminate / purge from sin and impurity’ (cognate with locked חַטָּאת ‘sin/purification offering,’ H2403; Swete LXX καθαριεῖς ‘you shall purify’); (2) all three tokens of עַל (H5921, ‘for / upon’) print ‘forasmuch as.’ Abstract plural הַכִּפֻּרִים (כִּפֻּר H3725, ‘atonements’—its first occurrence in Scripture, later naming יוֹם הַכִּפֻּרִים ‘Day of Atonement’ in Lev 23:27!) pairs directly with Piel infinitive construct בְּכַפֶּרְךָ (כָּפַר H3722, ‘when you make atonement / by your making atonement’; Swete LXX ἐν τῷ ἁγιάζειν σε ‘in your sanctifying’). Both daily purification blood and anointing oil (מָשַׁח H4886, cf. 30:26–28; 40:10; Lev 8:11) consecrate (קָדַשׁ H6942) the newly constructed bronze altar alongside the priests."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "EXO-29-P3",
+      "is_poetry": false,
+      "analytical": "Seven days you shall make-atonement upon [for] the altar and consecrate [set-apart] it; and the altar shall become [be] holiness of holinesses [most holy]; whatever [anyone who] touches the altar shall become-holy.",
+      "literary": "Seven days you shall make atonement for the altar and consecrate it, and the altar shall be most holy; whatever touches the altar shall become holy.",
+      "dynamic": "For seven days make atonement for the altar and consecrate it. Then the altar will be most holy, and whatever touches it will become holy.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (H5921, ‘for / upon’) prints ‘forasmuch as.’ Sevenfold altar purification (תְּכַפֵּר, Piel yiqtol כָּפַר H3722; Swete LXX καθαριεῖς ‘purify’) elevates the courtyard bronze altar to superlative sanctity: קֹדֶשׁ קָדָשִׁים (lit. ‘holiness of holinesses’ = ‘most holy,’ locked H6944; Swete LXX ἅγιον τοῦ ἁγίου). Closing principle כָּל־הַנֹּגֵעַ בַּמִּזְבֵּחַ יִקְדָּשׁ (‘whatever [or: whoever] touches the altar shall become holy,’ Qal active participle נָגַע H5060 + Qal stative yiqtol יִקְדָּשׁ H6942; Swete LXX masculine πᾶς ὁ ἁπτόμενος ... ἁγιασθήσεται) expresses the altar’s contagious holiness—both dedicating sacrificial gifts laid upon it (cited by Jesus in Matt 23:19) and warning unauthorized laypersons against lethal encroachment (cf. Exod 30:29; Lev 6:18, 27; Hag 2:12)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "EXO-29-P4",
+      "is_poetry": false,
+      "analytical": "And this [is] what you shall offer [do] upon the altar: two lambs, sons of a year [a year old], each day continually.",
+      "literary": "Here is what you shall offer on the altar: two year-old lambs, every day continually.",
+      "dynamic": "This is what you must offer regularly on the altar every day: two one-year-old lambs.",
+      "exegetical_note": "WLC opens a major paragraph break inaugurating Pericope 4 (vv. 38–46), moving directly from the altar’s seven-day consecration to its perpetual daily liturgy—the תָּמִיד (‘continual / regular’ offering, H8548; elaborated in Num 28:3–8 and Dan 8:11–13)—before culminating in Yahweh’s promise to dwell in Israel’s midst (vv. 43–46). OSHB OVERRIDE: עַל (H5921, ‘upon / on’) prints ‘forasmuch as.’ Note cultic use of עָשָׂה (H6213, ‘do / make’ = ‘offer / prepare’ a sacrifice, vv. 36, 38, 39, 41) and idiom בְּנֵי־שָׁנָה (lit. ‘sons of a year’ = within their first year, cf. 12:5). Swete LXX expands MT by adding ἀμώμους (‘unblemished’), repeating ἐπὶ τὸ θυσιαστήριον (‘on the altar’), and appending κάρπωμα ἐνδελεχισμοῦ (‘a continual offering’)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "EXO-29-P4",
+      "is_poetry": false,
+      "analytical": "The one lamb you shall offer [do] in the morning, and the second lamb you shall offer [do] between the two evenings.",
+      "literary": "One lamb you shall offer in the morning, and the other lamb you shall offer at twilight.",
+      "dynamic": "Offer the first lamb in the morning and the second lamb at twilight.",
+      "exegetical_note": "Frames every day of Israel’s liturgical calendar between dawn and dusk: בַבֹּקֶר (‘in the morning’) and the dual temporal idiom בֵּין הָעַרְבָּיִם (lit. ‘between the two evenings,’ H996 + H6153, rendered ‘between the two evenings’ in OAV and ‘at twilight’ in OLV/ODV matching Exod 12:6; 16:12; 30:8). Swete LXX translates בֵּין הָעַרְבָּיִם as τὸ δειλινόν (‘in the late afternoon / toward evening,’ the same phrase used at Gen 3:8), reflecting Second Temple practice of offering the afternoon daily sacrifice around the ninth hour (~3:00 p.m., cf. Acts 3:1)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "EXO-29-P4",
+      "is_poetry": false,
+      "analytical": "And a tenth-part [of an ephah] of fine-flour mixed with a fourth of a hin of beaten oil, and a drink-offering [libation] of a fourth of a hin of wine, [shall be] for the first [one] lamb.",
+      "literary": "And with the first lamb there shall be a tenth of an ephah of fine flour mixed with a quarter of a hin of beaten oil, and a quarter of a hin of wine for a drink offering.",
+      "dynamic": "With the first lamb, offer a tenth of an ephah of fine flour mixed with a quarter of a hin of pressed olive oil, along with a quarter of a hin of wine as a drink offering.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Qal passive participle בָּלוּל (בָּלַל H1101, ‘mixed / mingled’) prints ‘to give provender,’ and locked noun נֵסֶךְ (H5262a, ‘drink offering / libation’; Swete LXX σπονδήν) carries homograph gloss ‘molten images’—its first appearance since Jacob’s Bethel libation in Gen 35:14! Standard dry and liquid sanctuary measures: עִשָּׂרֹן (H6241, ‘tenth-part’ = one-tenth of an ephah, ~2.2 liters / ~2 quarts, equivalent to an omer in 16:36) of fine flour (סֹלֶת H5560) mixed with a quarter הִין (H1969, Egyptian loanword hnn, ~0.9–1 liter / ~1 quart) of שֶׁמֶן כָּתִית (‘beaten olive oil,’ matching the premium first-run lampstand oil of 27:20), plus a quarter hin of wine (pausal יָיִן H3196). Together meat, bread-flour, oil, and wine comprise a complete daily covenant meal."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "EXO-29-P4",
+      "is_poetry": false,
+      "analytical": "And the second lamb you shall offer [do] between the two evenings; like [the] grain-offering of the morning and like its drink-offering [libation] you shall offer [do] for it, for a soothing aroma [pleasing-scent], a food-offering [gift-offering] to YHWH.",
+      "literary": "The second lamb you shall offer at twilight, and shall offer with it the same grain offering and its drink offering as in the morning, for a pleasing aroma, a food offering to Yahweh.",
+      "dynamic": "Offer the second lamb at twilight, along with the same grain offering and drink offering as in the morning, as a pleasing aroma, a food offering to Yahweh.",
+      "exegetical_note": "Unites four locked Pentateuch sacrificial terms with H3068 (לַיהוָה): מִנְחָה (H4503, ‘grain offering’—its first specialized Priestly occurrence as ‘grain offering’ in the Bible, after general ‘offering/gift’ in Genesis, naming the flour-and-oil accompaniment of v. 40!), נֶסֶךְ (H5262a, ‘drink offering / libation’), רֵיחַ נִיחֹחַ (H7381 + H5207, ‘soothing / pleasing aroma’), and אִשֶּׁה (H801, Charter lock ‘food offering’; Swete LXX κάρπωμα). GRAMMATICAL NOTE: Both feminine singular suffixes in וּכְנִסְכָּהּ (‘and like its [fem.] drink offering’) and תַּעֲשֶׂה־לָּהּ (‘you shall offer for it [fem.]’) agree either with feminine מִנְחָה (‘grain offering’) or with implied feminine עֹלָה (‘burnt offering,’ explicit in v. 42), whereas Swete LXX levels the first to masculine αὐτοῦ (referring to the lamb) and omits לָּהּ."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "EXO-29-P4",
+      "is_poetry": false,
+      "analytical": "[It shall be] a burnt-offering [ascending-offering] of continuity [continual burnt offering] for your [pl.] generations [at the] entrance of [the] tent of meeting before [the face of] YHWH, where I will meet with you [pl.] there, to speak to you [sg.] there.",
+      "literary": "It shall be a continual burnt offering throughout your generations at the entrance of the tent of meeting before Yahweh, where I will meet with you, to speak with you there.",
+      "dynamic": "This must be a regular burnt offering through all your generations at the entrance of the tent of meeting before Yahweh. There I will meet with you and speak to you.",
+      "exegetical_note": "THEOLOGICAL PIVOT & EXPLICIT ETYMOLOGY OF אֹהֶל מוֹעֵד: Summarizes the daily lambs as עֹלַת תָּמִיד (‘continual/regular burnt offering,’ locked H5930 + H8548) לְדֹרֹתֵיכֶם (‘throughout your [pl.] generations’) לִפְנֵי יְהוָה (H3068), and explicitly unveils the verbal root behind אֹהֶל מוֹעֵד (‘tent of meeting,’ locked H168 + H4150) through Niphal yiqtol אִוָּעֵד (יָעַד H3259, ‘I will meet by appointment’; cf. 25:22; 30:6, 36). Observe MT’s deliberate shift in number: plural לָכֶם (‘meet with you [pl., Israel]’) narrows immediately to singular אֵלֶיךָ (‘to speak to you [sg., Moses] there’), distinguishing corporate encounter from Moses’s unique prophetic mediation. SWETE LXX TEXTUAL VARIANT: Swete LXX smooths plural לָכֶם to singular σοι and translates אִוָּעֵד (יָעַד ‘meet’) as γνωσθήσομαί σοι (‘I will make myself known to you’), graphically reading אִוָּדַע (יָדַע ‘know’) by metathesis of dalet and ayin."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "EXO-29-P4",
+      "is_poetry": false,
+      "analytical": "And I will meet there with [the] sons of Israel, and it [the tent/place] shall be consecrated [made-holy] by my glory.",
+      "literary": "There I will meet with the people of Israel, and it shall be consecrated by my glory.",
+      "dynamic": "There I will meet with the Israelites, and the place will be made holy by my glory.",
+      "exegetical_note": "Continues the יָעַד wordplay (Niphal weqatal 1cs וְנֹעַדְתִּי, ‘I will meet by appointment’; Swete LXX τάξομαι ‘appoint myself’) and introduces the theological climax of the Tabernacle blueprint: neither anointing oil nor blood alone renders the sanctuary holy—ultimately וְנִקְדַּשׁ בִּכְבֹדִי (‘it shall be consecrated by my glory,’ Niphal weqatal 3ms of קָדַשׁ H6942 + locked כָּבוֹד H3519 ‘glory,’ anticipating Yahweh’s radiant glory filling the completed Tabernacle in 40:34–35 and Lev 9:23). TEXT-CRITICAL VARIANT: MT 3ms וְנִקְדַּשׁ (‘and it [the tent / meeting place] shall be consecrated’) contrasts with Samaritan Pentateuch (ונקדשתי) and Swete LXX (καὶ ἁγιασθήσομαι ἐν δόξῃ μου, ‘and I will be sanctified in my glory’—1cs, harmonizing with the 1cs verbs of vv. 43a, 44, and 45)."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "EXO-29-P4",
+      "is_poetry": false,
+      "analytical": "And I will consecrate [set-apart] [the] tent of meeting and the altar; and Aaron and his sons I will consecrate [set-apart] to serve-as-priests to me.",
+      "literary": "I will consecrate the tent of meeting and the altar, and Aaron and his sons I will consecrate to serve me as priests.",
+      "dynamic": "So I will consecrate the tent of meeting and the altar, and I will consecrate Aaron and his sons to serve me as priests.",
+      "exegetical_note": "Forms a deliberate chiasm and thematic inclusio with v. 1 (לְקַדֵּשׁ אֹתָם לְכַהֵן לִי): whereas v. 1 commanded Moses to consecrate Aaron and his sons, here Yahweh acts emphatically in the first person with doubled Piel קָדַשׁ (וְקִדַּשְׁתִּי ... אֲקַדֵּשׁ, H6942) in chiastic order (Verb–Objects / Objects–Verb: ‘I will consecrate the tent of meeting and the altar, and Aaron and his sons I will consecrate’), underscoring that human ceremony only prepares what God himself sanctifies. Locked terms: אֹהֶל מוֹעֵד (H168 + H4150, ‘tent of meeting’), מִזְבֵּחַ (H4196, ‘altar’), and כָּהַן (H3547, ‘serve as priests’)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "EXO-29-P4",
+      "is_poetry": false,
+      "analytical": "And I will dwell [abide] in [the] midst of [the] sons of Israel, and I will be to them for God.",
+      "literary": "And I will dwell in the midst of the people of Israel and will be their God.",
+      "dynamic": "Then I will dwell among the Israelites and be their God.",
+      "exegetical_note": "THEOLOGICAL SUMMIT OF EXODUS 25–29: Directly echoes Yahweh’s foundational Tabernacle mandate at 25:8 (וְשָׁכַנְתִּי בְּתוֹכָם) and unites it with the core covenant formula (וְהָיִיתִי לָהֶם לֵאלֹהִים, echoing Gen 17:7–8; Exod 6:7; Lev 26:12; Rev 21:3). Locked verb שָׁכַן (H7931, ‘dwell / abide / settle,’ verbal root of מִשְׁכָּן ‘tabernacle’ and later rabbinic Shekinah; echoed in John 1:14 ἐσκήνωσεν). OSHB OVERRIDE: לֵאלֹהִים (אֱלֹהִים H430, ‘God’) prints automated gloss ‘rulers; judges; divine ones; angels.’ NOTABLE SWETE LXX ANTI-ANTHROPOMORPHISM: Softening direct spatial divine indwelling, Swete LXX paraphrases MT וְשָׁכַנְתִּי (‘and I will dwell’) as καὶ ἐπικληθήσομαι (‘and I will be invoked / called upon,’ repeated in v. 46)."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "EXO-29-P4",
+      "is_poetry": false,
+      "analytical": "And they shall know that I [am] YHWH their God, who brought them out from [the] land of Egypt so that I might dwell in their midst; I [am] YHWH their God.",
+      "literary": "And they shall know that I am Yahweh their God, who brought them out of the land of Egypt that I might dwell among them; I am Yahweh their God.",
+      "dynamic": "They will know that I am Yahweh their God, who brought them out of the land of Egypt so that I might dwell among them. I am Yahweh their God.",
+      "exegetical_note": "CLIMACTIC TELEOLOGY OF THE EXODUS: Closes the five-chapter sanctuary-and-priesthood blueprint (chs. 25–29) with the Exodus recognition formula (וְיָדְעוּ כִּי אֲנִי יְהוָה, echoing 6:7; 7:5; 10:2; 14:4; 16:12) framed by a solemn double covenant self-identification (אֲנִי יְהוָה אֱלֹהֵיהֶם, 2× H3068 ‘YHWH / Yahweh’ + 2× H430 ‘God’—override OSHB gloss ‘rulers; judges; divine ones; angels’ on both). Purpose infinitive construct לְשָׁכְנִי בְתוֹכָם (שָׁכַן H7931 + 1cs suffix, ‘that I might dwell in their midst’) proclaims that deliverance from Egyptian bondage (הוֹצֵאתִי אֹתָם מֵאֶרֶץ מִצְרַיִם, cf. 20:2) was never merely political release, but the redemptive pathway to Yahweh’s enduring presence among his people (realized in 40:34–38). Continuing its anti-anthropomorphism from v. 45, Swete LXX replaces לְשָׁכְנִי (‘for my dwelling’) with ἐπικληθῆναι αὐτοῖς (‘to be invoked by them’) and abbreviates the closing refrain into καὶ θεὸς εἶναι αὐτῶν (‘and to be their God’)."
+    }
+  ]
+}

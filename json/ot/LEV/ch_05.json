@@ -1,0 +1,275 @@
+{
+  "book_code": "LEV",
+  "book_name": "Leviticus",
+  "chapter": 5,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "LEV-05-P1",
+      "title": "Specific Offenses Requiring Confession",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "LEV-05-P2",
+      "title": "Graduated Sin Offerings: Flock, Birds, and Fine Flour",
+      "start_verse": 6,
+      "end_verse": 13
+    },
+    {
+      "id": "LEV-05-P3",
+      "title": "The Guilt Offering for Sacrilege Against Sacred Things",
+      "start_verse": 14,
+      "end_verse": 16
+    },
+    {
+      "id": "LEV-05-P4",
+      "title": "The Guilt Offering for Unrecognized Violations",
+      "start_verse": 17,
+      "end_verse": 19
+    },
+    {
+      "id": "LEV-05-P5",
+      "title": "The Guilt Offering for Defrauding a Neighbor",
+      "start_verse": 20,
+      "end_verse": 26
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LEV-05-P1",
+      "is_poetry": false,
+      "analytical": "And when a person [living-being] sins, in that she hears [the] voice of a public-adjuration [oath-curse], and he [is] a witness—either he saw or he knew—if he does not declare [it], then he shall bear his iniquity.",
+      "literary": "If anyone sins by hearing a public adjuration to testify, and though he is a witness—whether he saw or knew of the matter—he does not speak up, then he shall bear his iniquity.",
+      "dynamic": "If someone is called under a public oath to testify as a witness to something he saw or knew about, and he fails to speak up, he sins and must bear the consequences of his guilt.",
+      "exegetical_note": "WLC opens a paragraph break extending the purification-offering legislation of ch. 4 (continuing Yahweh’s direct speech from 4:1–2 without a new speech-intro formula) into four specific borderline cases (vv. 1–4) requiring confession and a graduated offering (vv. 5–13). CHAPTER-LEVEL AUDITS FOR LEVITICUS 5: (1) MT numbering contains 26 verses, where MT 5:20–26 corresponds to 6:1–7 in English, Vulgate, and Swete LXX numbering; Swete LXX aligns 1:1 across 5:1–19 and places MT 5:20–26 at LXX 6:1–7. (2) DIVINE-NAME AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 12× across Leviticus 5 (vv. 6, 7, 12, 14, 15 bis, 17, 19, 20, 21, 25, 26); H430 (אֱלֹהִים) occurs 0×; Ketiv/Qere pairs occur 0×; Pentateuchal Qere Perpetuum הִוא occurs 1× (v. 12); all 26 verses are prose. (3) VERIFIED DSS BOUNDS: 4QLevᶜ (4Q25, DJD XII) is strictly extant ONLY at 5:12–13 within Leviticus 5; ZERO other Qumran, Masada, or En-Gedi manuscripts preserve any part of Leviticus 5. TWO OSHB OVERRIDES: Both tokens of אוֹ (H176, ‘or’) print erroneous homograph gloss ‘desire.’ Construct phrase קוֹל אָלָה (קוֹל H6963 + אָלָה H423, ‘voice of a curse-oath / public adjuration’; Swete LXX φωνὴν ὁρκισμοῦ) denotes a solemn communal call invoking a curse upon anyone withholding testimony (cf. Judg 17:2; Prov 29:24). Grammatical gender shifts cleanly from feminine נֶפֶשׁ (‘person / living being,’ governing 3fs תֶחֱטָא and וְשָׁמְעָה) to generic masculine וְהוּא עֵד ... יַגִּיד וְנָשָׂא עֲוֺנוֹ (‘he is a witness ... bears his iniquity’; note plene negation לוֹא H3808). Swete LXX renders וְנָשָׂא עֲוֺנוֹ as λήμψεται τὴν ἁμαρτίαν (‘shall take/bear the sin’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LEV-05-P1",
+      "is_poetry": false,
+      "analytical": "Or a person [living-being] who touches any unclean thing—either [the] carcass of an unclean wild-animal, or [the] carcass of an unclean domesticated-beast [livestock], or [the] carcass of an unclean swarming-creature—and it is hidden from him, yet he [is] unclean and incurs-guilt;",
+      "literary": "Or if anyone touches any unclean thing—whether the carcass of an unclean wild animal, or the carcass of unclean livestock, or the carcass of an unclean swarming creature—and it is hidden from him, he has become unclean and has incurred guilt.",
+      "dynamic": "Or suppose someone touches anything ceremonially unclean—whether the carcass of an unclean wild animal, unclean livestock, or an unclean swarming creature. Even if he is unaware of it at the time, he has become unclean and is guilty.",
+      "exegetical_note": "SIX OSHB OVERRIDES & CRITICAL MORPHOLOGICAL MIS-TAG: (1) All four tokens of אוֹ (H176, ‘or’) print erroneous ‘desire’; (2) חַיָּה (H2416c, ‘wild animal’) prints ‘kinsfolk’; and (3) מִמֶּנּוּ (#21, H4480) is mis-tagged HR/Sp1cp (‘from us’) in OSHB when context requires 3ms (‘from him,’ matching vv. 3–4 and the 3ms pronoun וְהוּא immediately following). Catalogs carcass-contact impurity across three clean/unclean zoological categories fleshed out in ch. 11: נִבְלַת (נְבֵלָה H5038, ‘carcass’) of חַיָּה (‘wild animal’), בְּהֵמָה (‘domesticated beast / livestock,’ H929), and שֶׁרֶץ (‘swarming creature,’ H8318). Niphal weqatal וְנֶעְלַם מִמֶּנּוּ (עָלַם H5956, ‘be concealed / hidden from him’) indicates forgotten or unnoticed contamination that later causes inadvertent infringement on sacred space or food, rendering the person guilty (וְאָשֵׁם, אָשַׁם H816 ‘incur guilt / realize culpability’). MAJOR SWETE LXX VARIANT: Swete LXX translates the carcass list expansively (adding θηριαλώτου ‘torn by wild beasts’ and βδελυγμάτων ‘detestable things’) while completely omitting the final five MT words (וְנֶעְלַם מִמֶּנּוּ וְהוּא טָמֵא וְאָשֵׁם)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LEV-05-P1",
+      "is_poetry": false,
+      "analytical": "or if he touches [the] uncleanness of a human, with respect to any of his uncleanness by which one becomes-unclean, and it is hidden from him, and then he knows [comes to know], then he incurs-guilt;",
+      "literary": "Or if he touches human uncleanness—whatever sort of uncleanness it may be by which one becomes unclean—and it is hidden from him, when he comes to know it, he has incurred guilt.",
+      "dynamic": "Or suppose he touches human ceremonial impurity—any kind of impurity that makes a person unclean—and it escapes his notice. When he later realizes what happened, he is guilty.",
+      "exegetical_note": "OSHB OVERRIDE & CRITICAL MORPHOLOGICAL MIS-TAG: אוֹ (H176, ‘or’) prints ‘desire,’ and מִמֶּנּוּ (#12, H4480) is mis-tagged HR/Sp1cp (‘from us’) in OSHB when it is strictly 3ms (‘from him,’ confirmed by Swete LXX καὶ ἔλαθεν αὐτόν ‘and it escaped his notice’). Human ritual impurity (טֻמְאַת אָדָם, טֻמְאָה H2932 + אָדָם H120) encompasses bodily discharges, childbirth, infectious skin disease, and corpse contact detailed in chs. 12–15 and Num 19; normally remediated by washing and waiting until evening, it requires a sin offering here when forgotten (וְנֶעְלַם מִמֶּנּוּ) until subsequent realization (וְהוּא יָדַע; Swete LXX μετὰ τοῦτο δὲ γνῷ ‘and afterward knows’) exposes prolonged unpurified status or contact with sacred things. Note 3fs suffix in בָּהּ agreeing with feminine טֻמְאָה."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LEV-05-P1",
+      "is_poetry": false,
+      "analytical": "or if a person [living-being] swears to speak-rashly with [the] lips to do-harm or to do-good—in regard to anything that the human speaks-rashly with an oath—and it is hidden from him, and then he knows [comes to know], then he incurs-guilt in one of these [matters].",
+      "literary": "Or if anyone swears an oath, speaking rashly with the lips to do harm or to do good—whatever a person may rashly utter with an oath—and it is hidden from him, when he comes to know it, he has incurred guilt in any of these.",
+      "dynamic": "Or suppose someone makes a rash oath with his lips—whether promising to do something harmful or something good, whatever reckless vow a person might blurt out under oath—and forgets about it. When he later realizes what he swore, he is guilty in any of these matters.",
+      "exegetical_note": "TWO OSHB OVERRIDES & CRITICAL MORPHOLOGICAL MIS-TAG: Both tokens of אוֹ (H176, ‘or’) print ‘desire,’ and מִמֶּנּוּ (#16, H4480) is mis-tagged HR/Sp1cp (‘from us’) when it is strictly 3ms (‘from him’). Pairs Niphal תִשָּׁבַע (שָׁבַע H7650, ‘swear an oath’) and locked noun שְׁבוּעָה (H7621, ‘oath’) with rare Piel verb בָּטָא (H981, occurring only 4× OT: here 2×, Ps 106:33, Prov 12:18), meaning ‘utter rashly / blurt out thoughtlessly’ with the lips (dual שְׂפָתַיִם H8193). The polar pair לְהָרַע אוֹ לְהֵיטִיב (Hiphil רָעַע H7489 + Hiphil יָטַב H3190, ‘to do harm or to do good’) functions as a comprehensive merism covering every conceivable rash oath (cf. Num 24:13; Isa 41:23). Closing phrase לְאַחַת מֵאֵלֶּה (‘in one of these’) gathers all four cases of vv. 1–4 together. NOTABLE SWETE LXX VARIANT: Swete LXX reads ἡ ψυχὴ ἡ ἄνομος (‘the lawless soul’) instead of MT כִּי תִשָּׁבַע (‘if [a person] swears’) and adds πρὸ ὀφθαλμῶν (‘before [his] eyes’) after ‘escaped his notice.’"
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LEV-05-P1",
+      "is_poetry": false,
+      "analytical": "And it shall be, when he incurs-guilt in one of these [matters], that he shall confess that in which he has sinned.",
+      "literary": "When anyone incurs guilt in any one of these matters, he shall confess the sin he has committed,",
+      "dynamic": "Whenever someone realizes he is guilty in any of these ways, he must confess the sin he has committed.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: (1) Hithpael weqatal וְהִתְוַדָּה (יָדָה H3034b, ‘confess’) prints erroneous homograph H3034a gloss ‘throw; cast; shoot’; and (2) עָלֶיהָ (עַל H5921, ‘concerning it / in which’) prints ‘forasmuch as.’ Marks the FIRST explicit canonical command for verbal confession of sin (הִתְוַדָּה, later recurring in Lev 16:21; 26:40; Num 5:7; Swete LXX ἐξαγορεύσει τὴν ἁμαρτίαν ‘he shall declare the sin’) prior to presenting an atoning sacrifice—demonstrating that Israel’s ritual system demanded honest inward acknowledgment rather than mechanical appeasement. Note Swete LXX compresses MT’s resumptive protasis וְהָיָה כִי־יֶאְשַׁם לְאַחַת מֵאֵלֶּה into the end of v. 4 and opens v. 5 directly with confession."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LEV-05-P2",
+      "is_poetry": false,
+      "analytical": "And he shall bring his guilt-penalty [compensation] to YHWH for his sin that he has sinned—a female from the flock, a ewe-lamb or a female-goat of [the] goats—for a sin-offering [purification-offering]; and the priest shall make-atonement for him from his sin.",
+      "literary": "and he shall bring his penalty for guilt to Yahweh for the sin he has committed: a female from the flock, a ewe lamb or a female goat, as a sin offering; and the priest shall make atonement for him for his sin.",
+      "dynamic": "Then he must bring the penalty for his sin to Yahweh—a female lamb or a female goat from the flock as a sin offering—and the priest will make atonement on his behalf for his sin.",
+      "exegetical_note": "CRITICAL LEXICAL DISTINCTION (אֲשָׁמוֹ ... לְחַטָּאת) & THREE OSHB OVERRIDES: Although אֲשָׁמוֹ derives from locked אָשָׁם (H817), here it does NOT designate the separate ‘guilt/reparation offering’ (which is invariably a ram in vv. 15–25), because the animal prescribed is a female lamb or goat explicitly designated לְחַטָּאת (‘for a sin/purification offering,’ locked H2403)! Rather, אֲשָׁמוֹ denotes ‘his guilt-penalty / reparation-compensation’ owed to Yahweh—confirmed directly by Swete LXX περὶ ὧν ἐπλημμέλησεν (‘for the things in which he offended’). Overrides: Both עַל and עָלָיו (H5921, ‘for / on behalf of’) print ‘forasmuch as,’ and אוֹ (H176, ‘or’) prints ‘desire.’ Features the absolute OT hapax metathesized noun כִּשְׂבָּה (H3776, ‘ewe-lamb,’ paired with שְׂעִירַת עִזִּים ‘female goat,’ matching the commoner’s sin offering of 4:28, 32). MAJOR SWETE LXX EXPANSION: Swete LXX appends ἧς ἥμαρτεν, καὶ ἀφεθήσεται αὐτῷ ἡ ἁμαρτία (‘which he sinned, and the sin shall be forgiven him’) at the close of v. 6, harmonizing with vv. 10 and 13. First of 12× H3068 tokens (לַיהוָה)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LEV-05-P2",
+      "is_poetry": false,
+      "analytical": "And if his hand does not reach [the] sufficiency of a lamb [or kid], then he shall bring his guilt-penalty [compensation] for what he has sinned: two turtledoves or two young-pigeons [sons of a dove] to YHWH—one for a sin-offering and one for a burnt-offering.",
+      "literary": "But if he cannot afford a sheep or a goat, then he shall bring to Yahweh as his penalty for guilt, for the sin he has committed, two turtledoves or two young pigeons, one for a sin offering and one for a burnt offering.",
+      "dynamic": "If he cannot afford a sheep or a goat, he must bring to Yahweh as the penalty for his sin two turtledoves or two young pigeons—one as a sin offering and the other as a burnt offering.",
+      "exegetical_note": "OSHB OVERRIDE: אוֹ (H176, ‘or’) prints ‘desire.’ Introduces the compassionate graduated economic provision (vv. 7–13) ensuring that poverty never bars an Israelite from forgiveness (echoed in 12:8; 14:21–22; and fulfilled by Mary and Joseph in Luke 2:24). Concrete idiom לֹא תַגִּיע יָדוֹ דֵּי שֶׂה (Hiphil נָגַע H5060 + יָד H3027 + דַּי H1767 ‘sufficiency’ + שֶׂה H7716 ‘single sheep or goat’; Swete LXX μὴ ἰσχύσῃ ἡ χεὶρ αὐτοῦ τὸ ἱκανὸν εἰς τὸ πρόβατον) literally reads ‘his hand does not reach the sufficiency of a sheep/goat.’ As in v. 6, אֲשָׁמוֹ means ‘his guilt-penalty’ (Swete LXX περὶ τῆς ἁμαρτίας αὐτοῦ ‘for his sin’). Two birds are prescribed—one חַטָּאת and one עֹלָה (locked ‘burnt offering,’ H5930)—because a single small bird yields no sacrificial suet to burn on the altar alongside its blood rite, so the second bird ascends wholly on the fire. Notice grammatical gender agreement: feminine שְׁתֵּי (‘two’) with תֹרִים (‘turtledoves,’ H8449) vs. masculine שְׁנֵי with בְנֵי־יוֹנָה (‘young pigeons,’ H1121 + H3123). Second of 12× H3068 tokens (לַיהוָה)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LEV-05-P2",
+      "is_poetry": false,
+      "analytical": "And he shall bring them to the priest, and he shall bring-near the one that [is] for the sin-offering first; and he shall wring-off [nip-off] its head from [the] front of its neck, and he shall not separate [sever] [it].",
+      "literary": "He shall bring them to the priest, who shall offer first the one for the sin offering. He shall wring its head at the front of its neck, but shall not sever it completely.",
+      "dynamic": "He is to bring them to the priest, who will first present the bird for the sin offering. The priest must wring its neck at the base of the head without severing it completely.",
+      "exegetical_note": "OSHB OVERRIDE: רֹאשׁוֹ (H7218, ‘its head’) prints ‘Rôsh.’ Second and final OT occurrence of the specialized avian slaughter verb מָלַק (וּמָלַק, H4454, ‘wring / pinch off’ with the thumbnail; cf. 1:15; Swete LXX ἀποκνίσει). Crucially, whereas the burnt-offering bird’s head in 1:15 was completely detached and burned on the altar, here negative Hiphil וְלֹא יַבְדִּיל (locked בָּדַל H914, ‘separate / sever’; Swete LXX καὶ οὐ διελεῖ) commands pinching the neck at מִמּוּל עָרְפּוֹ (‘opposite the back of its neck,’ i.e., the nape/front of the neck; Swete LXX ἀπὸ τοῦ σφονδύλου ‘at the vertebra’) without severing the head from the body, keeping the purification-offering bird intact (presumed eaten by the priest under 6:19). Notice the shift of grammatical subject from the offerer (וְהֵבִיא ‘he shall bring’) to the officiating priest (וְהִקְרִיב ... וּמָלַק), made explicit twice in Swete LXX (ὁ ἱερεύς)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LEV-05-P2",
+      "is_poetry": false,
+      "analytical": "And he shall sprinkle from [the] blood of the sin-offering upon [the] wall [side] of the altar, and the remainder of the blood shall be drained out at [to] [the] base of the altar; a sin-offering it [is].",
+      "literary": "Then he shall sprinkle some of the blood of the sin offering on the side of the altar, while the rest of the blood shall be drained out at the base of the altar; it is a sin offering.",
+      "dynamic": "He will sprinkle some of the blood of the sin offering against the side of the altar, and the rest of the blood must be drained out at the base of the altar. It is a sin offering.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Hiphil weqatal וְהִזָּה (נָזָה H5137, ‘sprinkle’) prints ‘spring; leap,’ and עַל (H5921, ‘on / upon’) prints ‘forasmuch as.’ Pairs two exact blood-manipulation verbs: Hiphil נָזָה (‘sprinkle’ drops of blood against the קִיר ‘wall / side’ H7023 of the bronze altar—the avian substitute for daubing the altar horns in 4:25, 30, 34) and Niphal יִמָּצֵה (מָצָה H4680, ‘be drained / squeezed out,’ only 1:15 and here in Leviticus; Swete LXX active καταστραγγιεῖ) at יְסוֹד הַמִּזְבֵּחַ (‘the base of the altar,’ H3247). Closing classification חַטָּאת הוּא uses masculine pronoun הוּא ad sensum for the bird offering (contrast feminine הִיא / הִוא in vv. 11–12; Swete LXX ἁμαρτίας γάρ ἐστιν)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LEV-05-P2",
+      "is_poetry": false,
+      "analytical": "And the second he shall prepare [make] [as] a burnt-offering according to the ordinance; and the priest shall make-atonement for him from his sin that he has sinned, and it shall be forgiven him.",
+      "literary": "And the second he shall offer as a burnt offering according to the prescribed manner. Thus the priest shall make atonement for him for the sin he has committed, and he shall be forgiven.",
+      "dynamic": "Then the priest will prepare the second bird as a burnt offering according to the prescribed procedure. In this way the priest will make atonement for him for the sin he committed, and he will be forgiven.",
+      "exegetical_note": "OSHB OVERRIDE: עָלָיו (H5921, ‘for him’) prints ‘forasmuch as.’ Prepositional phrase כַּמִּשְׁפָּט (locked מִשְׁפָּט H4941, ‘according to the ordinance / prescribed regulation’; Swete LXX ὡς καθήκει ‘as is proper’) refers directly back to the avian burnt-offering procedure codified in 1:14–17. Features the FIRST of 5× Niphal divine-passive occurrences of locked סָלַח (וְנִסְלַח לוֹ, H5545, ‘forgive / pardon’; 5:10, 13, 16, 18, 26; Swete LXX ἀφεθήσεται αὐτῷ)—a verb whose active subject or passive agent across all 47× OT occurrences is exclusively God himself, never a human priest."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LEV-05-P2",
+      "is_poetry": false,
+      "analytical": "And if his hand does not attain [reach] to two turtledoves or to two young-pigeons, then he shall bring [as] his offering for what he has sinned a tenth of the ephah of fine-flour for a sin-offering; he shall not put oil upon it, and he shall not place frankincense upon it, for a sin-offering it [is].",
+      "literary": "But if he cannot afford two turtledoves or two young pigeons, then he shall bring as his offering for the sin he has committed a tenth of an ephah of fine flour for a sin offering. He shall put no oil on it and place no frankincense on it, for it is a sin offering.",
+      "dynamic": "However, if he cannot even afford two turtledoves or two young pigeons, he must bring a tenth of an ephah of fine flour as his offering for the sin he committed. He must not pour olive oil on it or put frankincense on it, because it is a sin offering.",
+      "exegetical_note": "WLC opens a paragraph break introducing the third and most merciful economic tier—the SOLE bloodless חַטָּאת in the entire Torah (demonstrating that sacrificial atonement rests on Yahweh’s gracious covenant ordinance rather than mechanical necessity; contrast Heb 9:22 ‘almost everything’). THREE OSHB OVERRIDES: אוֹ (H176, ‘or’) prints ‘desire,’ and both tokens of עָלֶיהָ (H5921, ‘upon / on it’) print ‘forasmuch as.’ Hiphil תַשִּׂיג יָדוֹ (נָשַׂג H5381, ‘his hand attains/reaches’; Swete LXX εὑρίσκῃ ‘finds’) varies the parallel idiom of v. 7. A tenth of an ephah (עֲשִׂירִת הָאֵפָה, H6224 + H374, roughly 2.2 liters or 2 dry quarts) of fine wheat flour (סֹלֶת H5560) is explicitly stripped of both festive oil (שֶׁמֶן H8081) and fragrant frankincense (לְבֹנָה H3828), marking its solemn penitential character in deliberate contrast to the joyful grain offering of 2:1–2 (cf. Num 5:15). Note plene feminine pronoun הִיא (#30, one of only 5 plene הִיא in LEV 1–15, immediately followed by Qere Perpetuum הִוא in v. 12)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LEV-05-P2",
+      "is_poetry": false,
+      "analytical": "And he shall bring it to the priest, and the priest shall scoop-up from it his full handful—its memorial-portion [token-offering]—and turn [it] into smoke upon the altar upon [the] food-offerings of YHWH; a sin-offering it [is].",
+      "literary": "He shall bring it to the priest, and the priest shall take a handful of it as its memorial portion and offer it up in smoke on the altar, on top of the food offerings to Yahweh; it is a sin offering.",
+      "dynamic": "He is to bring it to the priest, who will take a handful of it as its memorial portion and burn it on the altar on top of the food offerings presented to Yahweh. It is a sin offering.",
+      "exegetical_note": "THREE OSHB OVERRIDES & CHARTER LOCKS: (1) וְהִקְטִיר (קָטַר H6999, ‘turn into sacrificial smoke’) prints ‘incense’; (2) עַל (H5921, ‘upon / on top of’) prints ‘forasmuch as’; and (3) אִשֵּׁי (locked אִשֶּׁה H801, ‘food offerings’) prints ‘an offering made by fire.’ Cognate Qal weqatal וְקָמַץ ... מְלוֹא קֻמְצוֹ (קָמַץ H7061 + קֹמֶץ H7062, ‘scoop up his full handful,’ cf. 2:2) removes locked אַזְכָּרָתָה (אַזְכָּרָה H234, ‘its memorial portion,’ written without final mappiq in MT; Swete LXX τὸ μνημόσυνον αὐτῆς) to burn on the altar (directional הַמִּזְבֵּחָה) atop the existing food offerings (Swete LXX reads ἐπὶ τὸ θυσιαστήριον τῶν ὁλοκαυτωμάτων Κυρίῳ ‘on the altar of burnt offerings to the Lord’). Features the SOLE Pentateuchal Qere Perpetuum הִוא (#17, consonantal הוא pointed הִוא, 3fs) in Leviticus 5. VERIFIED DSS WITNESS: 4QLevᶜ (4Q25, DJD XII) is strictly extant here at 5:12–13—the ONLY two verses of Leviticus 5 preserved in any Qumran manuscript. Third of 12× H3068 tokens (יְהוָה)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LEV-05-P2",
+      "is_poetry": false,
+      "analytical": "And the priest shall make-atonement for him for his sin that he has sinned in any one of these [matters], and it shall be forgiven him; and it [the remainder] shall belong to the priest, like the grain-offering.",
+      "literary": "Thus the priest shall make atonement for him for the sin he has committed in any one of these matters, and he shall be forgiven. And the rest shall belong to the priest, just like the grain offering.",
+      "dynamic": "In this way the priest will make atonement for him for any of these sins he has committed, and he will be forgiven. The remainder of the flour belongs to the priest, just like a grain offering.",
+      "exegetical_note": "TWO OSHB OVERRIDES: Both עָלָיו and עַל (H5921, ‘for / on behalf of’) print ‘forasmuch as.’ Concludes the graduated purification-offering legislation (5:1–13) with the second Niphal divine-passive absolution וְנִסְלַח לוֹ (סָלַח H5545) in ch. 5. Final clause וְהָיְתָה לַכֹּהֵן כַּמִּנְחָה uses 3fs verb וְהָיְתָה referring ad sensum to the unburned remainder of the feminine fine-flour offering (סֹלֶת / חַטָּאת), which Swete LXX supplies explicitly as τὸ δὲ καταλειφθὲν ἔσται τῷ ἱερεῖ, ὡς ἡ θυσία τῆς σεμιδάλεως (‘and what is left over shall be for the priest, like the offering of fine flour’; cf. 2:3; 6:9). Final verse of Leviticus 5 preserved in 4QLevᶜ (4Q25, strictly extant 5:12–13)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LEV-05-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke further to Moses:",
+      "exegetical_note": "WLC opens a paragraph break launching the legislation for the fifth and final major sacrifice of Leviticus 1–5: the אָשָׁם (‘guilt offering / reparation offering,’ 5:14–26 [Eng 5:14–6:7]). Standard 5-token divine speech-intro formula (Piel wayyiqtol וַיְדַבֵּר + יְהוָה + אֶל־מֹשֶׁה + infinitive construct לֵּאמֹר; Swete LXX Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων). Fourth of 12× H3068 tokens (יְהוָה)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LEV-05-P3",
+      "is_poetry": false,
+      "analytical": "“When a person [living-being] commits a breach-of-faith [sacrilege] and sins inadvertently against [any of the] holy-things of YHWH, then he shall bring his guilt-offering [reparation-offering] to YHWH: an unblemished ram from the flock, by your valuation in silver shekels, by the shekel of the sanctuary, for a guilt-offering [reparation-offering].",
+      "literary": "“If anyone commits a breach of faith and sins inadvertently in any of the holy things of Yahweh, he shall bring to Yahweh as his penalty an unblemished ram from the flock, valued in silver shekels according to the sanctuary shekel, as a guilt offering.",
+      "dynamic": "“If anyone commits a breach of faith and unintentionally violates any of the sacred things belonging to Yahweh, he must bring to Yahweh as his penalty a ram without defect from the flock, valued in silver according to the sanctuary shekel, as a reparation offering.",
+      "exegetical_note": "OSHB OVERRIDE & CORE אָשָׁם LEGISLATION: Noun אַיִל (H352a, ‘ram’) prints erroneous homograph H352b gloss ‘leader; chief.’ Introduces the signature sin triggering an אָשָׁם: cognate accusative תִמְעֹל מַעַל (מָעַל H4603 + מַעַל H4604, ‘commit an act of unfaithfulness / breach of faith / sacrilege’), denoting encroachment upon Yahweh’s sacred property (מִקָּדְשֵׁי יְהוָה, e.g., tithes, firstfruits, devoted gifts, or priestly portions)—here committed inadvertently (בִּשְׁגָגָה H7684; Swete LXX unexpectedly translates תִמְעֹל מַעַל as λάθῃ αὐτὸν λήθῃ ‘unwittingly forgets’). Unlike the graded sin offering, the אָשָׁם (locked ‘guilt offering’ OLV / ‘reparation offering’ ODV; Swete LXX πλημμέλεια) always requires an unblemished ram (אַיִל תָּמִים) appraised בְּעֶרְכְּךָ (‘by your [Moses’s/the priest’s] valuation,’ עֵרֶךְ H6187) in plural silver shekels (כֶּסֶף־שְׁקָלִים, minimum two shekels) weighed on the official sanctuary standard (שֶׁקֶל־הַקֹּדֶשׁ, ~11.4 grams; Exod 30:13). Fifth and sixth of 12× H3068 tokens (יְהוָה bis)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LEV-05-P3",
+      "is_poetry": false,
+      "analytical": "And what he has sinned [withheld] from the holy-thing he shall restore [make-restitution-for], and its fifth he shall add to it, and he shall give it to the priest; and the priest shall make-atonement for him with [the] ram of the guilt-offering, and it shall be forgiven him.",
+      "literary": "He shall also make restitution for what he has fallen short in the holy thing, and shall add a fifth to it and give it to the priest. And the priest shall make atonement for him with the ram of the guilt offering, and he shall be forgiven.",
+      "dynamic": "He must also make full restitution for whatever sacred property he withheld, add a fifth to its value, and give it to the priest. Then the priest will make atonement for him with the ram of the reparation offering, and he will be forgiven.",
+      "exegetical_note": "THREE OSHB OVERRIDES: Both occurrences of עָלָיו (H5921, ‘to it / for him’) print ‘forasmuch as,’ and בְּאֵיל (אַיִל H352a, ‘with the ram’) prints ‘leader; chief.’ Establishes the distinctive hallmark of the אָשָׁם ritual: material compensation precedes and accompanies sacrificial blood! Piel יְשַׁלֵּם (שָׁלַם H7999, ‘make whole / pay full restitution’) restores the defrauded sacred item in full, while Hiphil jussive יוֹסֵף (יָסַף H3254, ‘add’) appends a 20% surcharge (חֲמִישִׁתוֹ, H2549 ‘its fifth’; Swete LXX τὸ ἐπίπεμπτον) paid to the priest as custodian of Yahweh’s sanctuary dues (cf. 22:14; 27:13–31). Third Niphal absolution וְנִסְלַח לוֹ (סָלַח H5545) in ch. 5."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LEV-05-P4",
+      "is_poetry": false,
+      "analytical": "And if a person [living-being] sins and does one of all [the] commandments of YHWH that are not to be done, and he does not know [it], yet he incurs-guilt and shall bear his iniquity.",
+      "literary": "If anyone sins by committing any deed prohibited by the commandments of Yahweh, though he does not know it, he has incurred guilt and shall bear his iniquity.",
+      "dynamic": "If anyone sins by doing something forbidden by Yahweh’s commands, even without knowing it, he is still guilty and must bear the consequences of his wrongdoing.",
+      "exegetical_note": "WLC opens a paragraph break introducing the suspected or unrecognized inadvertent transgression (vv. 17–19, continuing Yahweh’s speech from v. 14). Crucially distinguishes this case from 4:27–28: in ch. 4, the worshiper later learns (הוֹדַע אֵלָיו) the exact violation and brings a חַטָּאת; here, וְלֹא־יָדַע (‘and he does not know [for certain]’) describes a conscience burdened by suspected yet unidentified violation (possibly including unwitting sacrilege), requiring the costlier אָשָׁם ram without the 20% material restitution (since no quantifiable property loss is known). Niphal 3fp תֵעָשֶׂינָה (עָשָׂה H6213, ‘ought not to be done’) agrees with feminine plural מִצְוֺת (‘commandments,’ H4687; Swete LXX ὧν οὐ δεῖ ποιεῖν). Seventh of 12× H3068 tokens (יְהוָה)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LEV-05-P4",
+      "is_poetry": false,
+      "analytical": "And he shall bring an unblemished ram from the flock, by your valuation, for a guilt-offering to the priest; and the priest shall make-atonement for him for his inadvertent-error that he committed-inadvertently while he did not know, and it shall be forgiven him.",
+      "literary": "He shall bring to the priest an unblemished ram from the flock, according to your valuation, as a guilt offering; and the priest shall make atonement for him for the error he committed inadvertently without knowing it, and he shall be forgiven.",
+      "dynamic": "He must bring to the priest a ram without defect from the flock, appraised at the proper value, as a reparation offering. The priest will make atonement for him for the unintentional wrong he committed without realizing it, and he will be forgiven.",
+      "exegetical_note": "THREE OSHB OVERRIDES: אַיִל (H352a, ‘ram’) prints ‘leader; chief,’ and both עָלָיו and עַל (H5921, ‘for / concerning’) print ‘forasmuch as.’ Cognate clause עַל שִׁגְגָתוֹ אֲשֶׁר־שָׁגָג (שְׁגָגָה H7684 + Qal שָׁגַג H7683, ‘his inadvertent error which he erred inadvertently’; Swete LXX περὶ τῆς ἀγνοίας αὐτοῦ ἧς ἠγνόησεν ‘for his ignorance in which he acted ignorantly’) paired with circumstantial וְהוּא לֹא־יָדַע (‘while he did not know’) underscores that ignorance does not dissolve objective covenant culpability, yet Yahweh graciously provides atonement and pardon (fourth Niphal וְנִסְלַח לוֹ in ch. 5). Note Swete LXX harmonistically inserts ἀργυρίου (‘of silver’) after τιμῆς (‘valuation,’ echoing v. 15)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LEV-05-P4",
+      "is_poetry": false,
+      "analytical": "A guilt-offering [reparation-offering] it [is]; incurring-guilt he has surely incurred-guilt before [to] YHWH.”",
+      "literary": "It is a guilt offering; he has surely incurred guilt before Yahweh.”",
+      "dynamic": "It is a reparation offering, for he has certainly been guilty before Yahweh.”",
+      "exegetical_note": "Compact 5-token closing verdict weaving a vivid triple wordplay on root אשׁם: noun אָשָׁם (H817, ‘guilt/reparation offering’) + emphatic Qal infinitive absolute אָשֹׁם + Qal qatal אָשַׁם (H816, ‘incurring guilt, he has surely incurred guilt’) לַיהוָה (‘against / before YHWH’). Notably, Swete LXX omits the opening nominal clause אָשָׁם הוּא and renders simply ἐπλημμέλησεν γὰρ πλημμέλησιν ἔναντι Κυρίου (‘for he committed a trespass before the Lord’). Eighth of 12× H3068 tokens (לַיהוָה). Closes Yahweh’s speech opened at 5:14–15."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LEV-05-P5",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke again to Moses:",
+      "exegetical_note": "MAJOR CHAPTER-BOUNDARY SHIFT (MT 5:20–26 = ENGLISH / VULGATE / SWETE LXX 6:1–7): WLC opens a paragraph break here while keeping the neighbor-fraud אָשָׁם pericope (5:20–26) unified with the preceding אָשָׁם laws inside Leviticus 5. By contrast, Swete LXX, the Latin Vulgate, and traditional English versions begin ch. 6 at this verse (LXX/Eng 6:1–7), consequently shifting all 23 verses of MT Leviticus 6 (6:1–23) to English/LXX 6:8–30. Because the Open Bible follows exact MT/WLC chapter and verse numbering, vv. 20–26 appear here; the corresponding Swete LXX text stands at LXX 6:1 (Καὶ ἐλάλησεν κύριος πρὸς Μωυσῆν λέγων—not an omission in LXX!). Standard 5-token divine speech-intro formula. Ninth of 12× H3068 tokens (יְהוָה)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LEV-05-P5",
+      "is_poetry": false,
+      "analytical": "“When a person [living-being] sins and commits a breach-of-faith [sacrilege] against YHWH, and deals-falsely with his neighbor [associate] regarding a deposit, or regarding a pledge of [the] hand [security], or regarding robbery, or he has extorted his neighbor,",
+      "literary": "“If anyone sins and commits a breach of faith against Yahweh by deceiving his neighbor over a deposit or a pledge of security, or by robbery, or by extorting his neighbor,",
+      "dynamic": "“If anyone sins and commits a breach of faith against Yahweh by lying to a neighbor about something entrusted to his care, or about a security deposit, or by stealing from him or exploiting him,",
+      "exegetical_note": "English/LXX 6:2. THREE OSHB OVERRIDES: All three tokens of אוֹ (H176, ‘or’) print ‘desire.’ Profound theological principle: defrauding a fellow Israelite (עָמִית H5997, ‘neighbor / fellow citizen / associate,’ occurring 11× in Leviticus and only 1× elsewhere at Zech 13:7) under a false oath (v. 22) is explicitly classified as מָעֲלָה מַעַל בַּיהוָה (‘committing sacrilege / a breach of faith against Yahweh,’ H4603 + H4604)—equating horizontal betrayal of a neighbor with encroachment upon Yahweh’s own holy things (v. 15)! Four concrete commercial crimes are enumerated: Piel וְכִחֵשׁ (כָּחַשׁ H3584, ‘deceive / lie / deny’) regarding a פִּקָּדוֹן (‘deposit / item left for safekeeping,’ H6487; Exod 22:6–12), a תְּשׂוּמֶת יָד (OT hapax H8667 + יָד H3027, lit. ‘placing of the hand’ = pledge, security, or business trust; Swete LXX 6:2 renders περὶ κοινωνίας ‘concerning a partnership’), גָּזֵל (‘robbery / violent seizure,’ H1498), or עָשַׁק (‘extort / oppress / exploit,’ H6231). SWETE LXX 6:2 VARIANT: Swete LXX expands MT’s בַּיהוָה into παριδὼν παρίδῃ τὰς ἐντολὰς Κυρίου (‘disregarding, disregards the commandments of the Lord’). Tenth of 12× H3068 tokens (בַּיהוָה)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LEV-05-P5",
+      "is_poetry": false,
+      "analytical": "or he has found a lost-thing and dealt-falsely regarding it, and has sworn falsely—concerning any one of all [the things] that the human may do to sin in them—",
+      "literary": "or has found something lost and lied about it, swearing falsely—in any of the deeds through which people commit sin—",
+      "dynamic": "or if he finds lost property and lies about it, swearing a false oath—in any of these wrongs that people commit—",
+      "exegetical_note": "English/LXX 6:3. THREE OSHB OVERRIDES: אוֹ (H176, ‘or’) prints ‘desire,’ and both occurrences of עַל (H5921, ‘in / concerning’) print ‘forasmuch as.’ Adds a fifth property offense—keeping found lost property (אֲבֵדָה H9, violating Exod 23:4; Deut 22:1–3) and denying it (וְכִחֶשׁ בָּהּ)—before naming the decisive element that brings all five deliberate wrongs within the sacrificial אָשָׁם orbit: וְנִשְׁבַּע עַל־שָׁקֶר (‘and swears falsely,’ Niphal שָׁבַע H7650 + שֶׁקֶר H8267 ‘falsehood’; Swete LXX 6:3 καὶ ὀμόσῃ ἀδίκως ‘and swears unjustly’). By invoking Yahweh’s holy name in a judicial self-curse to conceal theft (Exod 22:7–10), the offender profanes Yahweh’s name; voluntary repentance and restitution (vv. 23–24) convert what would otherwise remain an unatoned defiant crime (Num 15:30) into a forgivable breach of faith (Num 5:6–7). Feminine plural pronoun בָהֵנָּה (‘in them,’ H2007) summarizes the listed offenses."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LEV-05-P5",
+      "is_poetry": false,
+      "analytical": "then it shall be, when he has sinned and incurred-guilt, that he shall return the robbed-property that he robbed, or the extorted-thing that he extorted, or the deposit that was deposited with him, or the lost-thing that he found,",
+      "literary": "when he has sinned and incurred guilt, he shall return what he seized by robbery, or what he gained by extortion, or the deposit entrusted to his care, or the lost property that he found,",
+      "dynamic": "when he sins and realizes his guilt, he must return whatever he stole or gained by extortion, or the property entrusted to him, or the lost item he found,",
+      "exegetical_note": "English/LXX 6:4. THREE OSHB OVERRIDES: All three tokens of אוֹ (H176, ‘or’) print ‘desire.’ Hiphil weqatal וְהֵשִׁיב (שׁוּב H7725, ‘cause to return / restore’; Swete LXX 6:4 ἀποδῷ) governs a rhythmic legal chain of three cognate noun-plus-verb pairs: הַגְּזֵלָה אֲשֶׁר גָּזָל (גְּזֵלָה H1500 + גָּזַל H1497, ‘the robbed thing that he robbed’), הָעֹשֶׁק אֲשֶׁר עָשָׁק (עֹשֶׁק H6233 + עָשַׁק H6231, ‘the extorted thing that he extorted’), and הַפִּקָּדוֹן אֲשֶׁר הָפְקַד אִתּוֹ (פִּקָּדוֹן H6487 + Hophal פָּקַד H6485, ‘the deposit that was entrusted with him’), followed by הָאֲבֵדָה אֲשֶׁר מָצָא (‘the lost property that he found’). Notice that תְּשׂוּמֶת יָד (‘pledge/security,’ v. 21) is encompassed by the general summary opening v. 24."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "LEV-05-P5",
+      "is_poetry": false,
+      "analytical": "or anything about which he swore falsely: he shall repay it in its principal [in full], and its fifth he shall add to it; to the one to whom it [belongs] he shall give it on [the] day of his guilt-offering [guilt].",
+      "literary": "or anything about which he has sworn falsely. He shall repay it in full, add a fifth to it, and give it to its rightful owner on the day of his guilt offering.",
+      "dynamic": "or anything else about which he swore a false oath. He must pay it back in full, add a fifth to its value, and give it to its rightful owner on the day he brings his reparation offering.",
+      "exegetical_note": "English/LXX 6:5. FOUR OSHB OVERRIDES: אוֹ (H176, ‘or’) prints ‘desire’; both tokens of עָלָיו (H5921, ‘about it / to it’) print ‘forasmuch as’; and בְּרֹאשׁוֹ (רֹאשׁ H7218, ‘in its head / capital / full principal’) prints ‘Rôsh.’ Financial idiom וְשִׁלַּם אֹתוֹ בְּרֹאשׁוֹ (Piel שָׁלַם H7999 + בְּרֹאשׁוֹ, lit. ‘repay it by its head/principal’; matched precisely by Swete LXX 6:5 ἀποτίσει αὐτὸ τὸ κεφάλαιον ‘repay the capital/principal’) requires 100% restitution plus a 20% penalty (וַחֲמִשִׁתָיו, plural-form fifth H2549, contrast sg. חֲמִישִׁתוֹ in v. 16; Swete LXX τὸ πέμπτον)—lighter than the double-to-fivefold penalties for caught thieves in Exod 21:37–22:8 precisely because voluntary confession triggers mercy (cf. Num 5:7–8; Luke 19:8). Crucially, restitution to the wronged owner (לַאֲשֶׁר הוּא לוֹ) must be delivered בְּיוֹם אַשְׁמָתוֹ (‘on the day of his guilt / guilt-reparation,’ אַשְׁמָה H819; contrast Swete LXX 6:5 ᾗ ἡμέρᾳ ἐλεγχθῇ ‘on the day he is convicted’), establishing the ethical priority of repairing human harm before approaching the altar (cf. Matt 5:23–24)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "LEV-05-P5",
+      "is_poetry": false,
+      "analytical": "And his guilt-offering [reparation-offering] he shall bring to YHWH: an unblemished ram from the flock, by your valuation, for a guilt-offering, to the priest.",
+      "literary": "And he shall bring to the priest as his penalty to Yahweh an unblemished ram from the flock, according to your valuation, as a guilt offering.",
+      "dynamic": "Then he must bring to the priest his penalty for Yahweh: a ram without defect from the flock, appraised at the proper value, as a reparation offering.",
+      "exegetical_note": "English/LXX 6:6. OSHB OVERRIDE: אַיִל (H352a, ‘ram’) prints ‘leader; chief.’ Once full restitution plus twenty percent is paid to the defrauded neighbor (v. 24), the offender must still settle the vertical sacrilege committed by his false oath in Yahweh’s name, bringing the identical standardized אָשָׁם ram prescribed in vv. 15 and 18 (Swete LXX 6:6 καὶ τῆς πλημμελίας αὐτοῦ οἴσει τῷ κυρίῳ κριὸν ἀπὸ τῶν προβάτων ἄμωμον τιμῆς εἰς ὃ ἐπλημμέλησεν αὐτῷ, reading the closing phrase as ‘for that in which he trespassed’ and omitting אֶל־הַכֹּהֵן ‘to the priest’). Eleventh of 12× H3068 tokens (לַיהוָה)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "LEV-05-P5",
+      "is_poetry": false,
+      "analytical": "And the priest shall make-atonement for him before [the face of] YHWH, and it shall be forgiven him for any one of all [the things] that he may do so as to incur-guilt by it.”",
+      "literary": "And the priest shall make atonement for him before Yahweh, and he shall be forgiven for any of the deeds through which a person becomes guilty.”",
+      "dynamic": "The priest will make atonement for him before Yahweh, and he will be forgiven for any of these wrongs that made him guilty.”",
+      "exegetical_note": "English/LXX 6:7. TWO OSHB OVERRIDES: Both עָלָיו and עַל (H5921, ‘for’) print ‘forasmuch as.’ Seals the entire lay sacrificial manual of Leviticus 1–5 (Eng 1:1–6:7) with the fifth and final Niphal divine-passive absolution וְנִסְלַח לוֹ (סָלַח H5545) in ch. 5 (matching Swete LXX 6:7 καὶ ἐξιλάσεται περὶ αὐτοῦ ὁ ἱερεὺς ἔναντι Κυρίου, καὶ ἀφεθήσεται αὐτῷ περὶ ἑνὸς ἀπὸ πάντων ὧν ἐποίησεν καὶ ἐπλημμέλησεν αὐτῷ). Feminine noun לְאַשְׁמָה (אַשְׁמָה H819, ‘to incur guilt / guiltiness’) paired with feminine resumptive בָהּ (‘by it,’ referring back to אַחַת ‘any one’) closes the chapter by balancing horizontal human justice with vertical divine forgiveness. Twelfth and final H3068 token in ch. 5 (לִפְנֵי יְהוָה). Closes Yahweh’s speech opened at 5:20–21."
+    }
+  ]
+}

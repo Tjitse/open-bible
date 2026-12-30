@@ -1,0 +1,495 @@
+{
+  "project": "VerseStead Open Bible — Complete Old & New Testaments",
+  "publisher": "Scroll and Hearth LLC",
+  "version": "2.0.0",
+  "license": "CC0-1.0 (translation, notes, exports) / CC-BY-4.0 (upstream data attribution; see NOTICE.md) / MIT (code)",
+  "homepage": "https://open.versestead.com",
+  "testaments": [
+    "OT",
+    "NT"
+  ],
+  "books_count": 66,
+  "ot_books_count": 39,
+  "nt_books_count": 27,
+  "chapters_count": 1189,
+  "ot_chapters_count": 929,
+  "nt_chapters_count": 260,
+  "verses_count": 31175,
+  "ot_verses_count": 23213,
+  "nt_verses_count": 7962,
+  "tiers": [
+    "OAV",
+    "OLV",
+    "ODV"
+  ],
+  "usfm_files": 198,
+  "markdown_files": 66,
+  "glossaries_count": 11,
+  "audit_reports_count": 701,
+  "audit_errors": 0,
+  "audit_warnings": 0,
+  "books": [
+    {
+      "book_code": "GEN",
+      "book_name": "Genesis",
+      "testament": "OT",
+      "chapters": 50,
+      "verses": 1533
+    },
+    {
+      "book_code": "EXO",
+      "book_name": "Exodus",
+      "testament": "OT",
+      "chapters": 40,
+      "verses": 1213
+    },
+    {
+      "book_code": "LEV",
+      "book_name": "Leviticus",
+      "testament": "OT",
+      "chapters": 27,
+      "verses": 859
+    },
+    {
+      "book_code": "NUM",
+      "book_name": "Numbers",
+      "testament": "OT",
+      "chapters": 36,
+      "verses": 1289
+    },
+    {
+      "book_code": "DEU",
+      "book_name": "Deuteronomy",
+      "testament": "OT",
+      "chapters": 34,
+      "verses": 959
+    },
+    {
+      "book_code": "JOS",
+      "book_name": "Joshua",
+      "testament": "OT",
+      "chapters": 24,
+      "verses": 658
+    },
+    {
+      "book_code": "JDG",
+      "book_name": "Judges",
+      "testament": "OT",
+      "chapters": 21,
+      "verses": 618
+    },
+    {
+      "book_code": "RUT",
+      "book_name": "Ruth",
+      "testament": "OT",
+      "chapters": 4,
+      "verses": 85
+    },
+    {
+      "book_code": "1SA",
+      "book_name": "1 Samuel",
+      "testament": "OT",
+      "chapters": 31,
+      "verses": 811
+    },
+    {
+      "book_code": "2SA",
+      "book_name": "2 Samuel",
+      "testament": "OT",
+      "chapters": 24,
+      "verses": 695
+    },
+    {
+      "book_code": "1KI",
+      "book_name": "1 Kings",
+      "testament": "OT",
+      "chapters": 22,
+      "verses": 817
+    },
+    {
+      "book_code": "2KI",
+      "book_name": "2 Kings",
+      "testament": "OT",
+      "chapters": 25,
+      "verses": 719
+    },
+    {
+      "book_code": "1CH",
+      "book_name": "1 Chronicles",
+      "testament": "OT",
+      "chapters": 29,
+      "verses": 943
+    },
+    {
+      "book_code": "2CH",
+      "book_name": "2 Chronicles",
+      "testament": "OT",
+      "chapters": 36,
+      "verses": 822
+    },
+    {
+      "book_code": "EZR",
+      "book_name": "Ezra",
+      "testament": "OT",
+      "chapters": 10,
+      "verses": 280
+    },
+    {
+      "book_code": "NEH",
+      "book_name": "Nehemiah",
+      "testament": "OT",
+      "chapters": 13,
+      "verses": 405
+    },
+    {
+      "book_code": "EST",
+      "book_name": "Esther",
+      "testament": "OT",
+      "chapters": 10,
+      "verses": 167
+    },
+    {
+      "book_code": "JOB",
+      "book_name": "Job",
+      "testament": "OT",
+      "chapters": 42,
+      "verses": 1070
+    },
+    {
+      "book_code": "PSA",
+      "book_name": "Psalms",
+      "testament": "OT",
+      "chapters": 150,
+      "verses": 2527
+    },
+    {
+      "book_code": "PRO",
+      "book_name": "Proverbs",
+      "testament": "OT",
+      "chapters": 31,
+      "verses": 915
+    },
+    {
+      "book_code": "ECC",
+      "book_name": "Ecclesiastes",
+      "testament": "OT",
+      "chapters": 12,
+      "verses": 222
+    },
+    {
+      "book_code": "SNG",
+      "book_name": "Song of Songs",
+      "testament": "OT",
+      "chapters": 8,
+      "verses": 117
+    },
+    {
+      "book_code": "ISA",
+      "book_name": "Isaiah",
+      "testament": "OT",
+      "chapters": 66,
+      "verses": 1291
+    },
+    {
+      "book_code": "JER",
+      "book_name": "Jeremiah",
+      "testament": "OT",
+      "chapters": 52,
+      "verses": 1364
+    },
+    {
+      "book_code": "LAM",
+      "book_name": "Lamentations",
+      "testament": "OT",
+      "chapters": 5,
+      "verses": 154
+    },
+    {
+      "book_code": "EZK",
+      "book_name": "Ezekiel",
+      "testament": "OT",
+      "chapters": 48,
+      "verses": 1273
+    },
+    {
+      "book_code": "DAN",
+      "book_name": "Daniel",
+      "testament": "OT",
+      "chapters": 12,
+      "verses": 357
+    },
+    {
+      "book_code": "HOS",
+      "book_name": "Hosea",
+      "testament": "OT",
+      "chapters": 14,
+      "verses": 197
+    },
+    {
+      "book_code": "JOL",
+      "book_name": "Joel",
+      "testament": "OT",
+      "chapters": 4,
+      "verses": 73
+    },
+    {
+      "book_code": "AMO",
+      "book_name": "Amos",
+      "testament": "OT",
+      "chapters": 9,
+      "verses": 146
+    },
+    {
+      "book_code": "OBA",
+      "book_name": "Obadiah",
+      "testament": "OT",
+      "chapters": 1,
+      "verses": 21
+    },
+    {
+      "book_code": "JON",
+      "book_name": "Jonah",
+      "testament": "OT",
+      "chapters": 4,
+      "verses": 48
+    },
+    {
+      "book_code": "MIC",
+      "book_name": "Micah",
+      "testament": "OT",
+      "chapters": 7,
+      "verses": 105
+    },
+    {
+      "book_code": "NAM",
+      "book_name": "Nahum",
+      "testament": "OT",
+      "chapters": 3,
+      "verses": 47
+    },
+    {
+      "book_code": "HAB",
+      "book_name": "Habakkuk",
+      "testament": "OT",
+      "chapters": 3,
+      "verses": 56
+    },
+    {
+      "book_code": "ZEP",
+      "book_name": "Zephaniah",
+      "testament": "OT",
+      "chapters": 3,
+      "verses": 53
+    },
+    {
+      "book_code": "HAG",
+      "book_name": "Haggai",
+      "testament": "OT",
+      "chapters": 2,
+      "verses": 38
+    },
+    {
+      "book_code": "ZEC",
+      "book_name": "Zechariah",
+      "testament": "OT",
+      "chapters": 14,
+      "verses": 211
+    },
+    {
+      "book_code": "MAL",
+      "book_name": "Malachi",
+      "testament": "OT",
+      "chapters": 3,
+      "verses": 55
+    },
+    {
+      "book_code": "MAT",
+      "book_name": "Matthew",
+      "testament": "NT",
+      "chapters": 28,
+      "verses": 1071
+    },
+    {
+      "book_code": "MRK",
+      "book_name": "Mark",
+      "testament": "NT",
+      "chapters": 16,
+      "verses": 678
+    },
+    {
+      "book_code": "LUK",
+      "book_name": "Luke",
+      "testament": "NT",
+      "chapters": 24,
+      "verses": 1151
+    },
+    {
+      "book_code": "JHN",
+      "book_name": "John",
+      "testament": "NT",
+      "chapters": 21,
+      "verses": 879
+    },
+    {
+      "book_code": "ACT",
+      "book_name": "Acts",
+      "testament": "NT",
+      "chapters": 28,
+      "verses": 1007
+    },
+    {
+      "book_code": "ROM",
+      "book_name": "Romans",
+      "testament": "NT",
+      "chapters": 16,
+      "verses": 436
+    },
+    {
+      "book_code": "1CO",
+      "book_name": "1 Corinthians",
+      "testament": "NT",
+      "chapters": 16,
+      "verses": 437
+    },
+    {
+      "book_code": "2CO",
+      "book_name": "2 Corinthians",
+      "testament": "NT",
+      "chapters": 13,
+      "verses": 257
+    },
+    {
+      "book_code": "GAL",
+      "book_name": "Galatians",
+      "testament": "NT",
+      "chapters": 6,
+      "verses": 149
+    },
+    {
+      "book_code": "EPH",
+      "book_name": "Ephesians",
+      "testament": "NT",
+      "chapters": 6,
+      "verses": 155
+    },
+    {
+      "book_code": "PHP",
+      "book_name": "Philippians",
+      "testament": "NT",
+      "chapters": 4,
+      "verses": 104
+    },
+    {
+      "book_code": "COL",
+      "book_name": "Colossians",
+      "testament": "NT",
+      "chapters": 4,
+      "verses": 95
+    },
+    {
+      "book_code": "1TH",
+      "book_name": "1 Thessalonians",
+      "testament": "NT",
+      "chapters": 5,
+      "verses": 89
+    },
+    {
+      "book_code": "2TH",
+      "book_name": "2 Thessalonians",
+      "testament": "NT",
+      "chapters": 3,
+      "verses": 47
+    },
+    {
+      "book_code": "1TI",
+      "book_name": "1 Timothy",
+      "testament": "NT",
+      "chapters": 6,
+      "verses": 113
+    },
+    {
+      "book_code": "2TI",
+      "book_name": "2 Timothy",
+      "testament": "NT",
+      "chapters": 4,
+      "verses": 83
+    },
+    {
+      "book_code": "TIT",
+      "book_name": "Titus",
+      "testament": "NT",
+      "chapters": 3,
+      "verses": 46
+    },
+    {
+      "book_code": "PHM",
+      "book_name": "Philemon",
+      "testament": "NT",
+      "chapters": 1,
+      "verses": 25
+    },
+    {
+      "book_code": "HEB",
+      "book_name": "Hebrews",
+      "testament": "NT",
+      "chapters": 13,
+      "verses": 303
+    },
+    {
+      "book_code": "JAS",
+      "book_name": "James",
+      "testament": "NT",
+      "chapters": 5,
+      "verses": 108
+    },
+    {
+      "book_code": "1PE",
+      "book_name": "1 Peter",
+      "testament": "NT",
+      "chapters": 5,
+      "verses": 105
+    },
+    {
+      "book_code": "2PE",
+      "book_name": "2 Peter",
+      "testament": "NT",
+      "chapters": 3,
+      "verses": 61
+    },
+    {
+      "book_code": "1JN",
+      "book_name": "1 John",
+      "testament": "NT",
+      "chapters": 5,
+      "verses": 105
+    },
+    {
+      "book_code": "2JN",
+      "book_name": "2 John",
+      "testament": "NT",
+      "chapters": 1,
+      "verses": 13
+    },
+    {
+      "book_code": "3JN",
+      "book_name": "3 John",
+      "testament": "NT",
+      "chapters": 1,
+      "verses": 15
+    },
+    {
+      "book_code": "JUD",
+      "book_name": "Jude",
+      "testament": "NT",
+      "chapters": 1,
+      "verses": 25
+    },
+    {
+      "book_code": "REV",
+      "book_name": "Revelation",
+      "testament": "NT",
+      "chapters": 22,
+      "verses": 405
+    }
+  ]
+}

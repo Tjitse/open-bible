@@ -1,0 +1,527 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 31,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-31-P1",
+      "title": "Vengeance on Midian",
+      "start_verse": 1,
+      "end_verse": 12
+    },
+    {
+      "id": "NUM-31-P2",
+      "title": "Moses’s Rebuke and Captive Ruling",
+      "start_verse": 13,
+      "end_verse": 20
+    },
+    {
+      "id": "NUM-31-P3",
+      "title": "Eleazar’s Ordinance for Purifying Plunder",
+      "start_verse": 21,
+      "end_verse": 24
+    },
+    {
+      "id": "NUM-31-P4",
+      "title": "Division of the Plunder and Tribute to Yahweh",
+      "start_verse": 25,
+      "end_verse": 47
+    },
+    {
+      "id": "NUM-31-P5",
+      "title": "Zero Casualties and the Officers’ Gold Offering",
+      "start_verse": 48,
+      "end_verse": 54
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-31-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "WLC opens the first Masoretic paragraph break of Numbers 31 (v. 1), executing the mandate against Midian announced in Num 25:16–18 after the Baal-Peor apostasy. CHAPTER AUDIT: Numbers 31 contains 54 prose verses (0 poetic), 677 WLC tokens, strictly 23× H3068 (יְהוָה at vv. 1, 3, 7, 16 [2×], 21, 25, 28, 29, 30, 31, 37, 38, 39, 40, 41 [2×], 47 [2×], 50 [2×], 52, 54), 0× H3069/H3050/H136/H430/H410, 0 Masoretic Ketiv/Qere pairs, 4 WLC paragraph starts (vv. 1, 13, 21, 25), 0× חֵרֶם (H2764) or חָרַם (H2763), all 6× OT occurrences of מֶכֶס (H4371), both OT occurrences of מָסַר (H4560), 1 genuine 1cp Sp1cp מִמֶּנּוּ (‘of us’ at v. 49), and 100% 1:1 Swete LXX verse alignment (54/54). VERIFIED JUDAEAN DESERT / QUMRAN DSS BOUNDS FOR NUMBERS 31: 4QNumᵇ (4Q27, DJD XII, ed. N. Jastram, c. 30–1 BCE, pre-Samaritan) is strictly extant ONLY at 31:2–6, 21–25, 30–36, 38, 43–44, and 46–54; it is lacunose at 31:1, 7–20, 26–29, 37, 39–42, and 45, and 4QLev-Numᵃ (4Q23) together with all other Judaean Desert manuscripts (4Q121, 1Q3, 2Q6–2Q9, 5/6Hev1a, XHev/Se2, Mur1) is completely lacunose throughout ch. 31. Five-token Hebrew speech formula (Piel wayyiqtol וַיְדַבֵּר, H1696; Swete LXX Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων) opens the chapter as the first of 23× H3068 tokens."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-31-P1",
+      "is_poetry": false,
+      "analytical": "“Avenge [the] vengeance of [the] sons of Israel from the Midianites; afterward you shall be gathered to your people [kin].”",
+      "literary": "“Take vengeance for the people of Israel against the Midianites; afterward you shall be gathered to your people.”",
+      "dynamic": "“Execute vengeance for the Israelites against the Midianites; after that, you will be gathered to your kin.”",
+      "exegetical_note": "COGNATE VENGEANCE FORMULA & DEATH IDIOM: Qal imperative נְקֹם (נָקַם H5358) paired with construct noun נִקְמַת (נְקָמָה H5360, occurring in the Torah exclusively here and v. 3; Swete LXX Ἐκδίκει τὴν ἐκδίκησιν) frames this campaign not as Canaanite חֵרֶם conquest (0× in ch. 31) but as judicial covenant retribution for Midian’s Baal-Peor subversion (25:1–18; 31:16). Niphal yiqtol תֵּאָסֵף (אָסַף H622) with plural עַמֶּיךָ (עַם H5971, ‘your people / kin,’ overriding narrow OSHB gloss ‘kinsman’; cf. Gen 25:8; Num 20:24; 27:13; Swete LXX singular πρὸς τὸν λαόν σου) is the classic Pentateuchal death idiom, marking this war as Moses’s final military commission before his departure. VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) begins its first ch. 31 extant stretch here (strictly 31:2–6)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-31-P1",
+      "is_poetry": false,
+      "analytical": "So Moses spoke to the people, saying, “Arm [equip] from among you men for the army [war], that they may go against Midian to execute [lit. give] [the] vengeance of YHWH on Midian.",
+      "literary": "So Moses spoke to the people: “Equip men from your ranks for battle, to march against Midian and deliver Yahweh’s vengeance on Midian.",
+      "dynamic": "So Moses told the people, “Equip men from your ranks for battle to march against Midian and inflict Yahweh’s vengeance on them.",
+      "exegetical_note": "THREE OSHB OVERRIDES: (1) Niphal imperative הֵחָלְצוּ (חָלַץ II H2502b, ‘arm / equip for battle’; Swete LXX Ἐξοπλίσατε) prints homograph H2502a (‘draw off; withdraw’); (2) הָעָם (עַם H5971, ‘the people’) prints ‘kinsman’; (3) עַל (H5921, ‘against’) prints ‘forasmuch as.’ THEOLOGICAL SHIFT: Whereas v. 2 spoke of ‘the vengeance of the Israelites,’ Moses reframes the mission in v. 3 as לָתֵת נִקְמַת־יְהוָה בְּמִדְיָן (‘to execute the vengeance of YHWH/Yahweh on Midian,’ second of 23× H3068 tokens; נְקָמָה H5360, second of only 2× in Torah), stressing that Israel acts strictly as Yahweh’s covenant agent. Swete LXX expands παρατάξασθαι with ἔναντι Κυρίου (‘before the Lord’). VERIFIED DSS: 4QNumᵇ (4Q27) is extant across 31:2–6."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-31-P1",
+      "is_poetry": false,
+      "analytical": "A thousand for the tribe, a thousand for the tribe, for all [the] tribes of Israel, you shall send to the army [war].”",
+      "literary": "You shall send a thousand from each tribe, from all the tribes of Israel, to the war.”",
+      "dynamic": "Send a thousand men from every single tribe of Israel into battle.”",
+      "exegetical_note": "OSHB OVERRIDE: Both occurrences of locked מַטֶּה (H4294, ‘tribe’; Swete LXX φυλή) print ‘staff; rod.’ Distributive repetition אֶלֶף לַמַּטֶּה אֶלֶף לַמַּטֶּה (‘a thousand from each tribe, a thousand from each tribe’; preserved verbatim in Swete LXX χίλιοι ἐκ φυλῆς, χίλιοι ἐκ φυλῆς) guarantees pan-tribal representation—equal contingents from all twelve secular tribes totaling 12,000 fighters (v. 5), a remarkably modest expeditionary force compared with the 601,730 census muster of 26:51. VERIFIED DSS: 4QNumᵇ (4Q27) is extant across 31:2–6."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-31-P1",
+      "is_poetry": false,
+      "analytical": "So there were supplied [selected] from [the] thousands [clans] of Israel a thousand for each tribe: twelve thousand, armed for war.",
+      "literary": "So a thousand from each tribe were selected out of the thousands of Israel—twelve thousand armed for war.",
+      "dynamic": "So twelve thousand armed men were selected from the clans of Israel, a thousand from each tribe, ready for battle.",
+      "exegetical_note": "RARE VERB (1/2 OT) & OSHB OVERRIDES: Niphal wayyiqtol וַיִּמָּסְרוּ comes from מָסַר (H4560, ‘deliver over / supply / select’), a verb occurring ONLY TWICE in the entire Old Testament—here and at 31:16 (Qal infinitive לִמְסָר־מַעַל ‘to induce treachery’)! Swete LXX translates καὶ ἐξηρίθμησαν (‘and they counted out / mustered’). Override OSHB ‘staff’ on לַמַּטֶּה (H4294, ‘tribe’) and homograph ‘draw off’ on Qal passive participle construct חֲלוּצֵי (חָלַץ II H2502b, ‘armed / equipped for [war]’; Swete LXX ἐνωπλισμένοι εἰς παράταξιν). Plural אַלְפֵי (‘thousands,’ H505) here functions both numerically and as a military-clan unit (cf. Num 1:16; 10:4). VERIFIED DSS: 4QNumᵇ (4Q27) is extant across 31:2–6."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-31-P1",
+      "is_poetry": false,
+      "analytical": "And Moses sent them—a thousand for each tribe—to the army [war], them and Phinehas son of Eleazar the priest to the army [war], with [the] vessels of the sanctuary [holiness] and [the] trumpets of the alarm-blast in his hand.",
+      "literary": "And Moses sent them to the war, a thousand from each tribe, together with Phinehas son of Eleazar the priest, with the sacred vessels and the trumpets for the alarm in his hand.",
+      "dynamic": "Moses sent them into battle, a thousand men from each tribe, along with Phinehas son of Eleazar the priest, who carried the sacred sanctuary articles and the signal trumpets.",
+      "exegetical_note": "THREE CRITICAL OSHB OVERRIDES: (1) Proper name פִּינְחָס (H6372, ‘Phinehas,’ hero of the Baal-Peor crisis in 25:7–13) prints outdated 1906 BDB gloss ‘Pe-nehasi; the negro’; (2) חֲצֹצְרוֹת (חֲצֹצְרָה H2689, ‘trumpets,’ the silver war and assembly trumpets mandated in Num 10:2–10) prints ‘clarion’; (3) לַמַּטֶּה (H4294, ‘tribe’) prints ‘staff.’ Locked noun קֹדֶשׁ (H6944) in כְלֵי הַקֹּדֶשׁ (‘vessels/articles of the sanctuary,’ Swete LXX τὰ σκεύη τὰ ἅγια) is linked with חֲצֹצְרוֹת הַתְּרוּעָה (‘trumpets of the alarm blast,’ H8643; cf. Num 10:9), investing the campaign with cultic sacrality under priestly oversight (notice Joshua is not named here; Phinehas leads the sacred commission). SWETE LXX VARIANTS: Swete LXX repeats χιλίους ἐκ φυλῆς twice, inserts υἱοῦ Ἀαρών (‘son of Aaron’) after Eleazar, and changes singular בְּיָדוֹ (‘in his hand’) to plural ἐν ταῖς χερσὶν αὐτῶν (‘in their hands’). VERIFIED DSS BOUNDARY: 4QNumᵇ (4Q27) terminates its first ch. 31 extant stretch at v. 6 (lacunose across 31:7–20)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-31-P1",
+      "is_poetry": false,
+      "analytical": "And they waged-war against Midian, just as YHWH had commanded Moses, and they killed every male.",
+      "literary": "They waged war against Midian, as Yahweh had commanded Moses, and killed every male.",
+      "dynamic": "They fought against Midian just as Yahweh had commanded Moses, and they killed every male.",
+      "exegetical_note": "Third of 23× H3068 tokens (יְהוָה). OSHB OVERRIDE: עַל (H5921, ‘against’) prints ‘forasmuch as.’ Denominative Qal wayyiqtol וַיִּצְבְּאוּ (צָבָא H6633, ‘waged war / campaigned’; Swete LXX παρετάξαντο) matches the military terminology of vv. 3–6. Remarkably, the entire Midian campaign is narrated with austere brevity across vv. 7–11 without once invoking the Canaanite חֵרֶם (‘devotion to destruction’) vocabulary (0× H2764/H2763 in ch. 31); instead, the focus rapidly shifts to ritual purity (vv. 19–24) and meticulous plunder accounting (vv. 25–54). Qumran scrolls are lacunose across 31:7–20."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-31-P1",
+      "is_poetry": false,
+      "analytical": "And [the] kings of Midian they killed in-addition-to their slain: Evi, and Rekem, and Zur, and Hur, and Reba—[the] five kings of Midian; and Balaam son of Beor they killed with the sword.",
+      "literary": "They killed the kings of Midian in addition to the rest of their slain: Evi, Rekem, Zur, Hur, and Reba, the five kings of Midian; and they also killed Balaam son of Beor with the sword.",
+      "dynamic": "Along with the rest of those killed in battle, they killed the five kings of Midian—Evi, Rekem, Zur, Hur, and Reba. They also put Balaam son of Beor to death with the sword.",
+      "exegetical_note": "FIVE CRITICAL OSHB OVERRIDES: (1) Construct adjective חַלְלֵיהֶם belongs to חָלָל I (H2491a, ‘their slain / pierced ones’; Swete LXX τοῖς τραυματίαις αὐτῶν), NOT homograph H2491b (‘profaned,’ printed by OSHB); (2) עַל (H5921, ‘in addition to / alongside’) prints ‘forasmuch as’; (3) אֱוִי (H189, proper name ‘Evi’) prints ‘desire’; (4) צוּר (H6698, proper name ‘Zur,’ father of Cozbi in 25:15) prints ‘Rock’; (5) בְּעוֹר (H1160, proper name ‘Beor’) prints ‘a burning.’ These five Midianite kings appear as vassals/princes of Sihon in Josh 13:21, illustrating the fluid coalition of Midianite desert clans with Moab and the Amorites. SWETE LXX VARIANTS: Swete LXX reverses Zur ahead of Rekem (Εὐεὶν καὶ τὸν Σοὺρ καὶ τὸν Ῥόκομ) and appends σὺν τοῖς τραυματίαις αὐτῶν (‘with their slain’) after Balaam’s death. Balaam’s demise בֶּחָרֶב (‘with the sword,’ H2719) brings poetic closure to the angel’s drawn sword in 22:23, 31 and Balaam’s own boast in 22:29 (cf. Josh 13:22). Qumran scrolls are lacunose across 31:7–20."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-31-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel took-captive [the] women of Midian and their little-ones [children], and all their livestock [beasts], and all their herds [cattle], and all their wealth they plundered.",
+      "literary": "And the people of Israel took captive the women of Midian and their little ones, and they took as plunder all their cattle, all their flocks, and all their goods.",
+      "dynamic": "The Israelites captured the Midianite women and children, and they seized all their livestock, herds, and wealth as plunder.",
+      "exegetical_note": "Distinguishes living human captives (Qal wayyiqtol וַיִּשְׁבּוּ, שָׁבָה H7617, taking נְשֵׁי מִדְיָן ‘the women of Midian’ and טַפָּם ‘their little ones / children,’ H2945) from material plunder (Qal qatal בָּזָזוּ, בָּזַז H962, fronted by three direct objects: בְּהֶמְתָּם ‘their beasts/livestock,’ מִקְנֵהֶם ‘their herds/flocks,’ and חֵילָם ‘their wealth/goods,’ H2428—here meaning property/riches rather than military strength, though Swete LXX translates literally τὴν δύναμιν αὐτῶν). Capturing the Midianite women alive triggers Moses’s vehement rebuke in vv. 14–18."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-31-P1",
+      "is_poetry": false,
+      "analytical": "And all their cities in their settlements [dwelling-places] and all their encampments they burned with fire.",
+      "literary": "All their cities in the places where they lived, and all their encampments, they burned with fire,",
+      "dynamic": "They burned down all the towns where the Midianites lived, along with all their walled encampments.",
+      "exegetical_note": "Fronted dual direct objects emphasize total destruction of Midianite infrastructure (Qal qatal שָׂרְפוּ בָּאֵשׁ, שָׂרַף H8313 + אֵשׁ H784): both settled towns (עָרֵיהֶם בְּמוֹשְׁבֹתָם, עִיר H5892 + מוֹשָׁב H4186 ‘habitations / settlements’; Swete LXX τὰς ἐν ταῖς οἰκίαις αὐτῶν) and pastoral/nomadic walled camps (טִירֹתָם, טִירָה H2918 ‘encampments / circular compounds,’ used of Ishmaelite desert settlements in Gen 25:16; Swete LXX τὰς ἐπαύλεις αὐτῶν)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-31-P1",
+      "is_poetry": false,
+      "analytical": "And they took all the spoil and all the booty, both of humankind [person] and of beast [livestock].",
+      "literary": "and they took all the spoil and all the booty, both of people and of livestock.",
+      "dynamic": "Then they gathered up all the spoil and all the plunder, both people and animals.",
+      "exegetical_note": "Introduces the chapter’s technical distinction in war-plunder terminology (never once using חֵרֶם ‘devoted to destruction’): שָׁלָל (H7998, ‘spoil,’ inanimate goods and valuables; Swete LXX προνομήν) versus מַלְקוֹחַ (H4455, ‘booty / living capture,’ from לָקַח ‘take,’ immediately defined by בָּאָדָם וּבַבְּהֵמָה ‘both of people and of livestock’; Swete LXX τὰ σκῦλα … ἀπὸ ἀνθρώπου ἕως κτήνους)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-31-P1",
+      "is_poetry": false,
+      "analytical": "And they brought to Moses and to Eleazar the priest and to [the] congregation of [the] sons of Israel the captives and the booty and the spoil, to the camp at [the] plains of Moab which [are] by [the] Jordan [at] Jericho.",
+      "literary": "Then they brought the captives, the booty, and the spoil to Moses, and to Eleazar the priest, and to the congregation of the people of Israel, at the camp on the plains of Moab by the Jordan at Jericho.",
+      "dynamic": "They brought the captives, the plunder, and the spoil to Moses, Eleazar the priest, and the Israelite community at the camp on the plains of Moab beside the Jordan across from Jericho.",
+      "exegetical_note": "OSHB OVERRIDE: עַל (H5921, ‘by / beside [the Jordan]’) prints ‘forasmuch as.’ Combines all three plunder categories—הַשְּׁבִי (‘the captives,’ H7628), הַמַּלְקוֹחַ (‘the living booty,’ H4455), and הַשָּׁלָל (‘the inanimate spoil,’ H7998)—and anchors the narrative at Israel’s final Transjordan staging ground: הַמַּחֲנֶה (‘the camp,’ locked H4264) on עַרְבֹת מוֹאָב אֲשֶׁר עַל־יַרְדֵּן יְרֵחוֹ (‘the plains of Moab by the Jordan at Jericho,’ recurring at 22:1; 26:3, 63; 33:48; 35:1; 36:13). Locked noun עֲדַת (עֵדָה H5712, ‘congregation / community’) is replaced in Swete LXX by πάντας (‘all the sons of Israel’). Qumran scrolls are lacunose across 31:7–20."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-31-P2",
+      "is_poetry": false,
+      "analytical": "And Moses and Eleazar the priest and all [the] chieftains [leaders] of the congregation went-out to meet them to outside the camp.",
+      "literary": "Moses and Eleazar the priest and all the leaders of the congregation went out to meet them outside the camp.",
+      "dynamic": "Moses, Eleazar the priest, and all the leaders of the community went outside the camp to meet them.",
+      "exegetical_note": "WLC paragraph start (second of 4 in ch. 31). OSHB OVERRIDE: Locked construct noun נְשִׂיאֵי (נָשִׂיא H5387a, ‘chieftains / leaders’; Swete LXX οἱ ἄρχοντες) prints erroneous homograph ‘rising mist; vapour.’ By going out אֶל־מִחוּץ לַמַּחֲנֶה (‘outside the camp,’ locked מַחֲנֶה H4264) to intercept the returning soldiers, Moses and Eleazar prevent corpse-defiled warriors and war captives from entering and polluting the holy camp prior to seven-day purification (vv. 19–24; cf. Num 5:2–3; 19:11–19). Swete LXX matches singular verb ἐξῆλθεν against plural Hebrew וַיֵּצְאוּ. Qumran scrolls are lacunose across 31:7–20."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-31-P2",
+      "is_poetry": false,
+      "analytical": "And Moses was angry with [the] appointed-officers of the army, [the] commanders of the thousands and [the] commanders of the hundreds, who were coming from [the] service of the war.",
+      "literary": "And Moses was angry with the officers of the army, the commanders of thousands and the commanders of hundreds, who had come from service in the war.",
+      "dynamic": "But Moses grew furious with the military officers—the commanders of thousands and commanders of hundreds—who were returning from the battle.",
+      "exegetical_note": "OSHB OVERRIDE: Preposition עַל (H5921, ‘with / against’) prints ‘forasmuch as.’ Qal wayyiqtol וַיִּקְצֹף (קָצַף H7107, ‘was angry / furious’; Swete LXX ὠργίσθη) expresses solemn judicial indignation (as at Lev 10:16). Qal passive participle construct פְּקוּדֵי (פָּקַד H6485, ‘those appointed / officers,’ recurring in v. 48; Swete LXX τοῖς ἐπισκόποις ‘overseers’) is defined by the two military ranks שָׂרֵי הָאֲלָפִים וְשָׂרֵי הַמֵּאוֹת (‘commanders of thousands and commanders of hundreds,’ cf. Exod 18:21, 25; Deut 1:15). Qumran scrolls are lacunose across 31:7–20."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-31-P2",
+      "is_poetry": false,
+      "analytical": "And Moses said to them, “Have you let every female live?",
+      "literary": "Moses said to them, “Have you let all the females live?",
+      "dynamic": "Moses demanded of them, “Why have you let all the females live?",
+      "exegetical_note": "Six-token Hebrew verse opening Moses’s rebuke (vv. 15–20). Interrogative prefix הֲ attached to Piel qatal חִיִּיתֶם (חָיָה H2421, ‘you have kept alive / let live’) poses a sharp rhetorical question (‘Have you really spared every female?’; Swete LXX makes the force explicit with Ἵνα τί ἐζωγρήσατε πᾶν θῆλυ; ‘Why have you taken every female alive?’). Singular collective כָּל־נְקֵבָה (‘every female,’ H5347) contrasts immediately with the differentiation between adult women and young unmarried girls in vv. 17–18."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-31-P2",
+      "is_poetry": false,
+      "analytical": "Behold, these [women] became to [the] sons of Israel, by [the] word [counsel] of Balaam, [a cause] to induce-treachery [unfaithfulness] against YHWH in [the] matter of Peor, so that the plague came in [the] congregation of YHWH.",
+      "literary": "These very women, following Balaam’s counsel, led the people of Israel to commit treachery against Yahweh in the affair of Peor, and so the plague broke out in Yahweh’s congregation.",
+      "dynamic": "These are the very women who, following Balaam’s advice, drew the Israelites into unfaithfulness against Yahweh in the affair of Peor, bringing the plague on Yahweh’s community.",
+      "exegetical_note": "CONTAINS 2× H3068 TOKENS (fourth and fifth of 23× in ch. 31: בַּיהוָה and בַּעֲדַת יְהוָה, both preserved strictly across all tiers). RARE LEXICAL CRUX (2/2 OT): Qal infinitive construct לִמְסָר (מָסַר H4560, occurring ONLY here and at 31:5 across the entire Old Testament!) paired with מַעַל (H4604, ‘treachery / breach of covenant faith,’ cf. Lev 5:15; Num 5:6) means ‘to induce / deliver over to unfaithfulness’ (Swete LXX τοῦ ἀποστῆσαι καὶ ὑπεριδεῖν τὸ ῥῆμα Κυρίου ‘to cause to apostatize and despise the word of the Lord’). Also override OSHB ‘forasmuch as’ on עַל (H5921). This verse provides the canonical link explaining how Balaam—unable to curse Israel directly (chs. 22–24)—devised the Baal-Peor seduction of ch. 25 (later echoed in Rev 2:14). Locked עֵדָה (H5712) and דָּבָר (H1697). Qumran scrolls are lacunose across 31:7–20."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-31-P2",
+      "is_poetry": false,
+      "analytical": "Now therefore, kill every male among the little-ones [children], and every woman knowing a man by lying-with a male, kill.",
+      "literary": "So now kill every male among the little ones, and kill every woman who has known a man in bed.",
+      "dynamic": "So now kill every male among the children, and put to death every woman who has slept with a man.",
+      "exegetical_note": "Framing Qal imperatives הִרְגוּ … הֲרֹגוּ (הָרַג H2026, ‘kill’) bracket the two targeted groups: every male child (כָל־זָכָר בַּטָּף, eliminating future Midianite military retaliation) and every sexually experienced woman (כָל־אִשָּׁה יֹדַעַת אִישׁ לְמִשְׁכַּב זָכָר, lit. ‘knowing a man for the lying-down of a male,’ יָדַע H3045 + מִשְׁכָּב H4904; Swete LXX condenses to πᾶσαν γυναῖκα ἥτις ἔγνωκεν κοίτην ἄρσενος), targeting the adult women who could have participated in the Baal-Peor cultic rites (v. 16). All three tiers preserve the stark ancient military severity of the Hebrew text faithfully without euphemistic distortion."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-31-P2",
+      "is_poetry": false,
+      "analytical": "But all the little-ones [young-girls] among the women who have not known [the] lying-with of a male, keep-alive for yourselves.",
+      "literary": "But spare for yourselves all the young girls who have not known a man in bed.",
+      "dynamic": "Only the young girls who have never slept with a man may you spare for yourselves.",
+      "exegetical_note": "Hiphil imperative הַחֲיוּ (חָיָה H2421, ‘keep alive / spare,’ alternating morphologically with Piel חִיִּיתֶם in v. 15) spares unmarried virgin girls (הַטַּף בַּנָּשִׁים, lit. ‘the young ones among the women,’ H2945 + H802), who could not have taken part in the Peor cultic seduction (cf. Deut 21:10–14 governing captive women). Swete LXX substitutes αὐτάς (‘them’) for MT datival לָכֶם (‘for yourselves’). Note that these 32,000 spared persons (v. 35) are subject to the same seven-day corpse-impurity purification as the soldiers (v. 19)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-31-P2",
+      "is_poetry": false,
+      "analytical": "And you, encamp outside the camp seven days; everyone killing a person [soul] and everyone touching one-slain, you shall purify-yourselves on the third day and on the seventh day, you and your captives.",
+      "literary": "And you, encamp outside the camp for seven days. Whoever has killed any person and whoever has touched any slain body, purify yourselves and your captives on the third day and on the seventh day.",
+      "dynamic": "All of you must stay outside the camp for seven days. Every one of you who has killed someone or touched a dead body must undergo purification—both you and your captives—on the third day and on the seventh day.",
+      "exegetical_note": "THREE CRITICAL OSHB OVERRIDES: (1) Hithpael yiqtol תִּתְחַטְּאוּ (חָטָא H2398; Swete LXX ἁγνισθήσεται) is PRIVATIVE Hithpael—meaning ‘purify yourselves / de-contaminate from corpse impurity,’ NEVER Qal ‘miss; sin’ (printed by OSHB)! (2) בֶּחָלָל derives from חָלָל I (H2491a, ‘one slain / dead body’; Swete LXX τοῦ τετρωμένου), NOT homograph H2491b (‘profaned,’ printed by OSHB)! (3) Qal imperative חֲנוּ (חָנָה H2583, ‘encamp’) prints ‘decline.’ Directly applies the red-heifer corpse-impurity code of Num 19:11–19 to warfare: even killing in a divinely commanded war incurs severe seven-day ritual defilement requiring quarantine outside the camp (locked מַחֲנֶה H4264) and purification on Day 3 and Day 7. Locked נֶפֶשׁ (H5315, ‘person / life’). Qumran scrolls are lacunose across 31:7–20."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-31-P2",
+      "is_poetry": false,
+      "analytical": "And every garment, and every article of leather [skin], and everything made of goats [goats’ hair], and every article of wood, you shall purify.”",
+      "literary": "You shall also purify every garment, every article of leather, everything made of goats’ hair, and every article of wood.”",
+      "dynamic": "You must also purify every garment, every leather item, everything woven from goat hair, and every wooden object.”",
+      "exegetical_note": "CRITICAL PRIVATIVE VERB OVERRIDE: Hithpael yiqtol תִּתְחַטָּאוּ (חָטָא H2398, in pausal form) again functions privatively—here taking four fronted direct objects (syntactically active-transitive like Piel, reflected by Swete LXX active ἀφαγνιεῖτε ‘you shall purify’ and matching organic items listed in Lev 11:32)—NEVER Qal ‘sin’! Phrase מַעֲשֵׂה עִזִּים (‘work/product of goats,’ H4639 + H5795; Swete LXX ἐργασίαν ἐξ αἰγίας) denotes cloth or tent-curtains woven from goat hair (cf. Exod 26:7; 35:26). Closes Moses’s speech (vv. 15–20), setting up Eleazar’s complementary metallurgy ordinance in vv. 21–24. Qumran scrolls are lacunose through v. 20."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-31-P3",
+      "is_poetry": false,
+      "analytical": "Then Eleazar the priest said to [the] men of the army who had gone to the battle, “This [is the] statute of the law [instruction] which YHWH has commanded Moses:",
+      "literary": "Then Eleazar the priest said to the men of the army who had gone to battle, “This is the statute of the law that Yahweh has commanded Moses:",
+      "dynamic": "Then Eleazar the priest addressed the soldiers who had gone into battle: “This is the statute of the law that Yahweh gave to Moses:",
+      "exegetical_note": "WLC paragraph start (third of 4 in ch. 31) and sixth of 23× H3068 tokens (יְהוָה). Eleazar—who had personally overseen the red-heifer rite in ch. 19—quotes the exact solemn legislative heading זֹאת חֻקַּת הַתּוֹרָה אֲשֶׁר־צִוָּה יְהוָה (‘this is the statute of the law that YHWH/Yahweh commanded,’ locked חֻקָּה H2708 + תּוֹרָה H8451; verbatim echo of Num 19:2!) to extend corpse-impurity purification to metal war booty. Whereas MT writes הַבָּאִים לַמִּלְחָמָה (‘who had gone to the battle,’ H935 + H4421), Swete LXX harmonizes to v. 14 with τοὺς ἐρχομένους ἐκ τῆς παρατάξεως τοῦ πολέμου (‘returning from the battle array’). VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) resumes its second ch. 31 extant stretch here (strictly 31:21–25)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-31-P3",
+      "is_poetry": false,
+      "analytical": "only the gold and the silver, the bronze, the iron, the tin, and the lead—",
+      "literary": "only the gold, the silver, the bronze, the iron, the tin, and the lead—",
+      "dynamic": "As for the gold, the silver, the bronze, the iron, the tin, and the lead—",
+      "exegetical_note": "Enumerates all six metals known in the Late Bronze and Iron Age Near East (compare Ezek 22:18, 20; 27:12): זָהָב (gold, H2091), כֶּסֶף (silver, H3701), נְחֹשֶׁת (copper/bronze, H5178), בַּרְזֶל (iron, H1270), בְּדִיל (tin, H913—override narrow OSHB gloss ‘alloy’), and עֹפָרֶת (lead, H5777). SWETE LXX ORDER VARIANT: Swete LXX reverses the final two metals, reading καὶ μολίβου καὶ κασσιτέρου (‘lead and tin’). Opening restrictive particle אַךְ (H389, ‘only / however’; Swete LXX πλήν) introduces the casus pendens list resolved by the fire-purification rule in v. 23. VERIFIED DSS: 4QNumᵇ (4Q27) is extant across 31:21–25."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NUM-31-P3",
+      "is_poetry": false,
+      "analytical": "every thing [matter] that can go-through [come-into] fire, you shall cause-to-pass through fire, and it shall be clean; nevertheless with water of cleansing [lit. impurity] it shall be purified; and everything that cannot go-through fire, you shall cause-to-pass through the water.",
+      "literary": "everything that can endure fire you shall pass through the fire, and it shall be clean; still, it must also be purified with the water of cleansing. Everything that cannot endure fire you shall pass through the water.",
+      "dynamic": "anything that can withstand fire must be passed through fire, and then it will be clean; however, it must also be purified with the water of cleansing. Anything that cannot withstand fire must be passed through water.",
+      "exegetical_note": "CRITICAL LEXICAL LOCKS & PRIVATIVE VERB OVERRIDE: (1) בְּמֵי נִדָּה (מַיִם H4325 + locked נִדָּה H5079, ‘water of cleansing / water for removing impurity’; Swete LXX τῷ ὕδατι τοῦ ἁγνισμοῦ) links directly back to the red-heifer ash mixture of Num 19:9, 13, 20–21 (its sole occurrence outside ch. 19!): fire removes physical residue from durable metals, yet ritual corpse-defilement still requires the sacred water of cleansing; (2) Hithpael yiqtol יִתְחַטָּא (חָטָא H2398; Swete LXX ἁγνισθήσεται) is PRIVATIVE (‘be purified / de-contaminated’), NEVER OSHB Qal ‘miss; sin’! Locked דָּבָר (H1697, ‘thing / item’). Notice Swete LXX turns both Hiphil transitives תַּעֲבִירוּ (‘you shall pass through,’ עָבַר H5674) into intransitive futures διελεύσεται (‘shall pass through’). VERIFIED DSS: 4QNumᵇ (4Q27) is extant across 31:21–25."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "NUM-31-P3",
+      "is_poetry": false,
+      "analytical": "And you shall wash your garments on the seventh day and be clean, and afterward you shall come into the camp.”",
+      "literary": "You must wash your clothes on the seventh day and be clean, and afterward you may enter the camp.”",
+      "dynamic": "Wash your clothes on the seventh day, and you will be ceremonially clean; after that, you may return to the camp.”",
+      "exegetical_note": "OSHB OVERRIDE: Piel weqatal וְכִבַּסְתֶּם (כָּבַס H3526, ‘wash / launder [garments]’; Swete LXX πλυνεῖσθε) prints etymological gloss ‘tread.’ Completes the seven-day quarantine sequence (matching Num 19:19) before re-entry into the holy camp (locked מַחֲנֶה H4264), closing Eleazar’s speech (vv. 21–24). VERIFIED DSS: 4QNumᵇ (4Q27) is extant across 31:21–25."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "And YHWH said to Moses, saying:",
+      "literary": "Then Yahweh said to Moses:",
+      "dynamic": "Then Yahweh said to Moses:",
+      "exegetical_note": "WLC paragraph start (fourth and final in ch. 31) and seventh of 23× H3068 tokens (יְהוָה), opening Yahweh’s plunder-division statute (vv. 25–30). Uses Qal וַיֹּאמֶר (‘said,’ אָמַר H559) paired with לֵּאמֹר rather than the more common Piel וַיְדַבֵּר (as at v. 1; Swete LXX levels both to Καὶ ἐλάλησεν Κύριος πρὸς Μωυσῆν λέγων). Five-token speech intro calibrated cleanly to five words in OLV and ODV. VERIFIED DSS BOUNDARY: 4QNumᵇ (4Q27) ends its second ch. 31 extant stretch at v. 25 (lacunose across 31:26–29)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "“Lift-up [the] head [take the count] of [the] booty of the captives, both of humankind [person] and of beast [livestock], you and Eleazar the priest and [the] heads of [the] fathers [ancestral-houses] of the congregation,",
+      "literary": "“Take the count of the booty that was captured, both of people and of livestock, you and Eleazar the priest and the heads of the ancestral houses of the congregation,",
+      "dynamic": "“You, Eleazar the priest, and the heads of the ancestral families of the community are to take an inventory of the plunder that was captured, both people and livestock.",
+      "exegetical_note": "OSHB OVERRIDE: Both occurrences of רֹאשׁ (H7218) print proper name ‘Rôsh’: first in the technical census idiom שָׂא אֵת רֹאשׁ (‘lift up the head = take the count/inventory,’ echoing Num 1:2; 26:2; Swete LXX Λάβε τὸ κεφάλαιον), and second in וְרָאשֵׁי אֲבוֹת הָעֵדָה (‘and the heads of the ancestral houses of the congregation,’ locked עֵדָה H5712). Construct chain מַלְקוֹחַ הַשְּׁבִי (‘the booty of the capture/captives,’ H4455 + H7628) specifically covers the living plunder—human captives and livestock—which is inventoried publicly under civil and priestly oversight. Qumran scrolls are lacunose across 31:26–29."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "and divide-in-half the booty between those-handling [wielding] the battle who went-out to the army [war] and all the congregation.",
+      "literary": "and divide the booty into two halves between the warriors who went out to battle and all the congregation.",
+      "dynamic": "Divide the plunder equally in two—half for the soldiers who went out to battle and half for the rest of the community.",
+      "exegetical_note": "Qal weqatal וְחָצִיתָ (חָצָה H2673, ‘halve / divide into two equal parts’; shifted to 2mp διελεῖτε in Swete LXX) establishes an equitable 50/50 split between the 12,000 combatants—idiomatically termed תֹּפְשֵׂי הַמִּלְחָמָה (‘those who handle/wield warfare,’ תָּפַשׂ H8610 + מִלְחָמָה H4421; Swete LXX τῶν πολεμιστῶν)—and כָּל־הָעֵדָה (‘all the congregation,’ locked H5712), anticipating David’s permanent military statute in 1 Sam 30:24–25. Notice how the 12,000 soldiers receive a far larger per-capita share than the remaining ~590,000 fighting-age males at home, while contributing a smaller fractional tribute to Yahweh (1/500 vs. 1/50, vv. 28–30)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "And you shall lift-up [levy] a tribute for YHWH from [the] men of the war who went-out to the army: one living-being [soul] out of the five hundred, from the humankind [persons] and from the cattle and from the donkeys and from the flocks.",
+      "literary": "And levy for Yahweh a tribute from the men of war who went out to battle: one out of every five hundred, of the people and of the cattle and of the donkeys and of the flocks.",
+      "dynamic": "From the soldiers who went out to battle, set apart a tribute for Yahweh: one out of every five hundred—whether people, cattle, donkeys, or sheep and goats.",
+      "exegetical_note": "EXCLUSIVE CH. 31 VOCABULARY (מֶכֶס 1/6 OT) & H3068 (#8/23): Noun מֶכֶס (H4371, ‘tribute / assessed levy,’ cognate with Akkadian miksu ‘tax/share’; Swete LXX τέλος; override narrow OSHB gloss ‘computation’) occurs EXCLUSIVELY SIX TIMES in the entire Old Testament—all inside Numbers 31 (vv. 28, 37, 38, 39, 40, 41)! Paired with Hiphil weqatal וַהֲרֵמֹתָ (רוּם H7311, ‘lift up / levy as a sacred contribution,’ cognate with תְּרוּמָה in v. 29). Singular collective אֶחָד נֶפֶשׁ (‘one living being,’ locked נֶפֶשׁ H5315) spans both human captives and animals at a 0.2% (1/500) rate—exactly 1/10 of the congregation’s 2% (1/50) rate in v. 30, mirroring the Levitical tithe-of-the-tithe principle (Num 18:26). SWETE LXX VARIANT: Swete LXX omits donkeys and lists five items (humans, beasts, cattle, sheep, and goats). Qumran scrolls are lacunose across 31:26–29."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "From their half you [pl.] shall take [it], and you [sg.] shall give [it] to Eleazar the priest [as] a contribution of YHWH.",
+      "literary": "Take it from their half and give it to Eleazar the priest as a contribution to Yahweh.",
+      "dynamic": "Take this share from the soldiers’ half and give it to Eleazar the priest as a sacred contribution to Yahweh.",
+      "exegetical_note": "Ninth of 23× H3068 tokens (יְהוָה). Locked cultic term תְּרוּמַת יְהוָה (תְּרוּמָה H8641, ‘contribution / lifted portion of YHWH/Yahweh’; Swete LXX τὰς ἀπαρχὰς Κυρίου ‘firstfruits of the Lord’) classifies the warriors’ 1/500 tribute as an Aaronic priestly due (matching Num 18:8–19). Hebrew shifts mid-verse from 2mp תִּקָּחוּ (‘you [pl.] shall take,’ addressing the commission of v. 26) to 2ms וְנָתַתָּה (‘and you [sg.] shall give,’ addressing Moses directly)—a subtle number shift preserved verbatim in Swete LXX (λήμψεσθε, καὶ δώσεις). Qumran scrolls are lacunose through v. 29."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "And from [the] half of [the] sons of Israel you shall take one drawn [grasped] out of the fifty, from the humankind [persons], from the cattle, from the donkeys, and from the flocks—from all the livestock—and you shall give them to the Levites, [the] keepers of [the] charge of [the] dwelling-place [tabernacle] of YHWH.”",
+      "literary": "And from the Israelites’ half you shall take one drawn out of every fifty, of the people, of the cattle, of the donkeys, and of the flocks, of all the livestock, and give them to the Levites who keep guard over the tabernacle of Yahweh.”",
+      "dynamic": "From the Israelites’ half, take one out of every fifty—of the people, cattle, donkeys, sheep and goats, and all the livestock—and give them to the Levites who are responsible for the care of Yahweh’s tabernacle.”",
+      "exegetical_note": "Tenth of 23× H3068 tokens (יְהוָה), closing Yahweh’s plunder-division directive (vv. 26–30). Qal passive participle אָחֻז (אָחַז H270, ‘grasped / drawn / selected,’ recurring substantivally in v. 47) specifies a 2% (1/50) levy from the stay-at-home congregation, allocated to locked לַלְוִיִּם (‘the Levites,’ H3881) described by the standard Numbers guarding formula שֹׁמְרֵי מִשְׁמֶרֶת מִשְׁכַּן יְהוָה (‘keepers of the charge of the tabernacle of YHWH/Yahweh,’ locked שָׁמַר H8104 + מִשְׁמֶרֶת H4931 + מִשְׁכָּן H4908; cf. Num 1:53; 3:7–8). Swete LXX places sheep ahead of donkeys. VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) resumes its third ch. 31 extant stretch here (strictly 31:30–36)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "And Moses and Eleazar the priest did just as YHWH had commanded Moses.",
+      "literary": "And Moses and Eleazar the priest did as Yahweh had commanded Moses.",
+      "dynamic": "Moses and Eleazar the priest carried out everything just as Yahweh had commanded Moses.",
+      "exegetical_note": "Eleventh of 23× H3068 tokens (יְהוָה). Standard Pentateuchal compliance formula (echoing vv. 7, 41, 47) employs masculine singular wayyiqtol וַיַּעַשׂ (עָשָׂה H6213) preceding compound subject ‘Moses and Eleazar the priest’ (preserved literally by Swete LXX singular ἐποίησεν). VERIFIED DSS: 4QNumᵇ (4Q27) is extant across 31:30–36."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "Now the booty—[the] remainder of the plunder which [the] people of the army had plundered—was six hundred thousand and seventy thousand and five thousand sheep [and goats],",
+      "literary": "Now the booty remaining from the plunder that the men of the army had taken was six hundred seventy-five thousand from the flocks,",
+      "dynamic": "The plunder remaining from what the soldiers had captured totaled six hundred seventy-five thousand sheep and goats,",
+      "exegetical_note": "OSHB OVERRIDE: Construct noun עַם (H5971) in עַם הַצָּבָא (‘the people/men of the army,’ Swete LXX οἱ ἄνδρες οἱ πολεμισταί) prints narrow gloss ‘kinsman.’ Appositional phrase יֶתֶר הַבָּז (‘the remainder of the plunder,’ H3499 + H957) clarifies that these figures represent the surviving livestock and captives brought back to the plains of Moab after campaign consumption and the executions of v. 17. PLUNDER MATH VERIFICATION (vv. 32–47): Total צֹאן (‘small livestock / sheep and goats,’ H6629) = 675,000, splitting into two exact halves of 337,500 (vv. 36, 43), yielding 675 for Eleazar (1/500, v. 37) and 6,750 for the Levites (1/50, v. 47). VERIFIED DSS: 4QNumᵇ (4Q27) is extant across 31:30–36."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "and [of] cattle: two and seventy thousand;",
+      "literary": "and of cattle, seventy-two thousand;",
+      "dynamic": "as well as seventy-two thousand cattle,",
+      "exegetical_note": "Four-token Hebrew inventory line (וּבָקָר שְׁנַיִם וְשִׁבְעִים אָלֶף; Swete LXX καὶ βόες, δύο καὶ ἑβδομήκοντα χιλιάδες), with numbers spelled out in full English words across all tiers. PLUNDER MATH: Total cattle (בָּקָר H1241) = 72,000, dividing cleanly into two equal halves of 36,000 (vv. 38, 44), yielding a 1/500 priestly tribute of 72 (v. 38) and a 1/50 Levitical share of 720 (v. 47). VERIFIED DSS: 4QNumᵇ (4Q27) is extant across 31:30–36."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "and [of] donkeys: one and sixty thousand;",
+      "literary": "and of donkeys, sixty-one thousand;",
+      "dynamic": "along with sixty-one thousand donkeys,",
+      "exegetical_note": "Four-token Hebrew inventory line (וַחֲמֹרִים אֶחָד וְשִׁשִּׁים אָלֶף; Swete LXX ὄνοι, μία καὶ ἑξήκοντα χιλιάδες), with numbers spelled out in full English words across all tiers. PLUNDER MATH: Total donkeys (חֲמֹרִים H2543) = 61,000, dividing into two exact halves of 30,500 (vv. 39, 45), yielding a 1/500 priestly tribute of 61 (v. 39) and a 1/50 Levitical share of 610 (v. 47). VERIFIED DSS: 4QNumᵇ (4Q27) is extant across 31:30–36."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "and [of] human persons [souls], from the women who had not known [the] lying-with of a male, all [the] persons [souls]: two and thirty thousand.",
+      "literary": "and of human beings—women who had not known a man in bed—thirty-two thousand persons in total.",
+      "dynamic": "and thirty-two thousand people in all—young women who had never slept with a man.",
+      "exegetical_note": "Repeats locked נֶפֶשׁ (H5315, ‘person / living being’) twice—first in the collective phrase וְנֶפֶשׁ אָדָם (‘and human persons,’ H5315 + H120) and again in the summary כָּל־נֶפֶשׁ (‘all persons’; Swete LXX πᾶσαι ψυχαί). PLUNDER MATH: Total spared virgin girls = 32,000, dividing cleanly into two equal halves of 16,000 (vv. 40, 46), yielding a 1/500 priestly tribute of 32 (v. 40) and a 1/50 Levitical share of 320 (v. 47). VERIFIED DSS: 4QNumᵇ (4Q27) is extant across 31:30–36."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "And the half—[the] share [portion] of those going-out in the army—was in [the] number of the flocks: three hundred thousand and thirty thousand and seven thousand and five hundred;",
+      "literary": "Now the half, the portion of those who had gone out to war, was in number three hundred thirty-seven thousand five hundred from the flocks,",
+      "dynamic": "The half allotted as the share for the soldiers who went out to battle came to three hundred thirty-seven thousand five hundred sheep and goats,",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: Construct noun חֵלֶק (חֵלֶק I H2506a, ‘share / portion’; Swete LXX ἡ μερίς) prints erroneous homograph H2506b (‘smoothness; seductiveness’)! Exact MT arithmetic: half of 675,000 (v. 32) = 337,500. SWETE LXX NUMERAL SLIP: Swete LXX (Codex Vaticanus B) inadvertently writes πεντακισχίλιοι (‘five thousand’) instead of ἑπτακισχίλιοι (‘seven thousand’), yielding 335,500—a transparent Greek scribal slip confirmed by Swete LXX’s own exact 1/500 tribute of 675 in v. 37 and exact matching half of 337,500 in v. 43! VERIFIED DSS BOUNDARY: 4QNumᵇ (4Q27) ends its third ch. 31 extant stretch at v. 36 (lacunose at v. 37)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "and the tribute for YHWH from the flocks was six hundred seventy-five.",
+      "literary": "and Yahweh’s tribute of the flocks was six hundred seventy-five.",
+      "dynamic": "and Yahweh’s tribute from the sheep and goats was six hundred seventy-five.",
+      "exegetical_note": "Twelfth of 23× H3068 tokens (יְהוָה) and second of 6× OT occurrences of exclusive ch. 31 noun מֶכֶס (H4371, ‘tribute / levy’; Swete LXX τὸ τέλος Κυρίῳ; override OSHB ‘computation’). Exact arithmetic check: 337,500 ÷ 500 = 675 (agreeing with SP and Swete LXX ἑξακόσιοι ἑβδομήκοντα πέντε). Qumran scrolls are lacunose at 31:37."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "And the cattle [were] six and thirty thousand, and their tribute for YHWH [was] two and seventy.",
+      "literary": "The cattle were thirty-six thousand, of which Yahweh’s tribute was seventy-two.",
+      "dynamic": "There were thirty-six thousand cattle, and the tribute to Yahweh from them was seventy-two.",
+      "exegetical_note": "Thirteenth of 23× H3068 tokens (יְהוָה) and third of 6× OT occurrences of מֶכֶס (H4371, here suffixed וּמִכְסָם ‘and their tribute’; override OSHB ‘computation’). Exact arithmetic check: half of 72,000 = 36,000; 36,000 ÷ 500 = 72 (exact match with SP and Swete LXX). VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) preserves an isolated extant fragment at 31:38 (lacunose at 31:37 and 31:39–42)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "And [the] donkeys [were] thirty thousand and five hundred, and their tribute for YHWH [was] one and sixty.",
+      "literary": "The donkeys were thirty thousand five hundred, of which Yahweh’s tribute was sixty-one.",
+      "dynamic": "There were thirty thousand five hundred donkeys, and the tribute to Yahweh from them was sixty-one.",
+      "exegetical_note": "Fourteenth of 23× H3068 tokens (יְהוָה) and fourth of 6× OT occurrences of מֶכֶס (H4371, ‘tribute’; override OSHB ‘computation’). Exact arithmetic check: half of 61,000 = 30,500; 30,500 ÷ 500 = 61 (exact match with SP and Swete LXX, where φ᾽ represents 500). Qumran scrolls are lacunose across 31:39–42."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "And [the] human persons [souls] [were] sixteen thousand, and their tribute for YHWH [was] two and thirty persons [souls].",
+      "literary": "The human beings were sixteen thousand, of whom Yahweh’s tribute was thirty-two persons.",
+      "dynamic": "There were sixteen thousand human beings, and the tribute to Yahweh from them was thirty-two persons.",
+      "exegetical_note": "Fifteenth of 23× H3068 tokens (יְהוָה) and fifth of 6× OT occurrences of מֶכֶס (H4371, ‘tribute’; override OSHB ‘computation’). Exact arithmetic check: half of 32,000 = 16,000; 16,000 ÷ 500 = 32 (locked נֶפֶשׁ H5315 repeated at both ends of the verse; exact match with SP and Swete LXX). These 32 persons (alongside the 320 assigned to the Levites in v. 47) served as sanctuary attendants/servants (compare the temple servants of Josh 9:27; Ezra 8:20), never as human sacrifices—expressly forbidden across the Torah (Lev 18:21; 20:2–5; Deut 12:31). Qumran scrolls are lacunose across 31:39–42."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "And Moses gave [the] tribute of [the] contribution of YHWH to Eleazar the priest, just as YHWH had commanded Moses.",
+      "literary": "And Moses gave the tribute, Yahweh’s contribution, to Eleazar the priest, as Yahweh had commanded Moses.",
+      "dynamic": "Moses handed over the tribute—Yahweh’s sacred contribution—to Eleazar the priest, just as Yahweh had commanded Moses.",
+      "exegetical_note": "CONTAINS 2× H3068 TOKENS (sixteenth and seventeenth of 23× in ch. 31, both preserved strictly across all tiers) and the SIXTH AND FINAL OT OCCURRENCE of מֶכֶס (H4371, ‘tribute’; override OSHB ‘computation’). Pairs מֶכֶס with locked תְּרוּמָה (H8641, ‘contribution / lifted portion’) in the solemn construct phrase מֶכֶס תְּרוּמַת יְהוָה (‘the tribute of the contribution of YHWH/Yahweh’; Swete LXX expands slightly into two appositional phrases τὸ τέλος Κυρίῳ τὸ ἀφαίρεμα τοῦ θεοῦ ‘the tribute to the Lord, the offering of God’). Qumran scrolls are lacunose across 31:39–42."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "And from [the] half of [the] sons of Israel, which Moses had divided [separated] from the men who went-to-war—",
+      "literary": "As for the Israelites’ half, which Moses had separated from that of the men who had gone to war—",
+      "dynamic": "As for the half belonging to the Israelites, which Moses had set apart from the share of the fighting men—",
+      "exegetical_note": "Syntactically functions as a hanging topic (casus pendens) opening the inventory of the community’s half (vv. 42–46) before its main verb resumes at v. 47 (וַיִּקַּח מֹשֶׁה מִמַּחֲצִת בְּנֵי־יִשְׂרָאֵל). Qal qatal חָצָה (H2673, ‘divided in half / separated’) echoes the command of v. 27, while הָאֲנָשִׁים הַצֹּבְאִים (Qal participle of צָבָא H6633) identifies the 12,000 campaigners. Qumran scrolls are lacunose across 31:39–42."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "now [the] half of the congregation was, from the flocks, three hundred thousand and thirty thousand, seven thousand and five hundred;",
+      "literary": "the congregation’s half from the flocks was three hundred thirty-seven thousand five hundred;",
+      "dynamic": "the community’s half amounted to three hundred thirty-seven thousand five hundred sheep and goats,",
+      "exegetical_note": "Locked noun הָעֵדָה (H5712, ‘congregation / community’). Exact arithmetic check: 337,500 sheep and goats—matching the warriors’ half (v. 36) and confirming that Swete LXX’s 335,500 in v. 36 was an accidental slip, since Swete LXX here reads exact 337,500 (τριακόσιαι χιλιάδες καὶ τριάκοντα χιλιάδες καὶ ἑπτακισχίλια καὶ πεντακόσια). Notice MT omits the conjunction before שִׁבְעַת אֲלָפִים (unlike v. 36). VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) resumes its fourth ch. 31 extant stretch across 31:43–44."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "and [of] cattle: six and thirty thousand;",
+      "literary": "and of cattle, thirty-six thousand;",
+      "dynamic": "as well as thirty-six thousand cattle,",
+      "exegetical_note": "Four-token Hebrew inventory line (וּבָקָר שִׁשָּׁה וּשְׁלֹשִׁים אָלֶף; Swete LXX καὶ βόες ἓξ καὶ τριάκοντα χιλιάδες), with numbers spelled out in full English words across all tiers. Exact half of 72,000 cattle (v. 33), matching v. 38. VERIFIED DSS BOUNDARY: 4QNumᵇ (4Q27) ends its fourth ch. 31 extant stretch at v. 44 (lacunose at v. 45)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "and [of] donkeys: thirty thousand and five hundred;",
+      "literary": "and of donkeys, thirty thousand five hundred;",
+      "dynamic": "along with thirty thousand five hundred donkeys,",
+      "exegetical_note": "Five-token Hebrew inventory line (וַחֲמֹרִים שְׁלֹשִׁים אֶלֶף וַחֲמֵשׁ מֵאוֹת; Swete LXX ὄνοι τριάκοντα χιλιάδες καὶ πεντακόσιοι), with numbers spelled out in full English words across all tiers. Exact half of 61,000 donkeys (v. 34), matching v. 39. Qumran scrolls are lacunose at 31:45."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "and [of] human persons [souls]: sixteen thousand.",
+      "literary": "and of human beings, sixteen thousand.",
+      "dynamic": "and sixteen thousand human beings.",
+      "exegetical_note": "Five-token Hebrew inventory line (וְנֶפֶשׁ אָדָם שִׁשָּׁה עָשָׂר אָלֶף; Swete LXX καὶ ψυχαὶ ἀνθρώπων ἓξ καὶ δέκα χιλιάδες), calibrated cleanly at five or more words across all tiers with numbers spelled out in full words. Exact half of 32,000 virgin captives (v. 35), matching v. 40. VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) resumes its final ch. 31 extant stretch here (strictly 31:46–54)."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "NUM-31-P4",
+      "is_poetry": false,
+      "analytical": "And Moses took from [the] half of [the] sons of Israel the drawn-portion, one out of the fifty, from the humankind [persons] and from the livestock [beasts], and he gave them to the Levites, [the] keepers of [the] charge of [the] dwelling-place [tabernacle] of YHWH, just as YHWH had commanded Moses.",
+      "literary": "And from the Israelites’ half Moses took one drawn out of every fifty, both of people and of livestock, and gave them to the Levites who kept guard over the tabernacle of Yahweh, as Yahweh had commanded Moses.",
+      "dynamic": "From the Israelites’ half, Moses took one out of every fifty of both the people and the livestock and gave them to the Levites who were responsible for the care of Yahweh’s tabernacle, just as Yahweh had commanded Moses.",
+      "exegetical_note": "CONTAINS 2× H3068 TOKENS (eighteenth and nineteenth of 23× in ch. 31, both preserved strictly across all tiers). Resumes the casus pendens opened in v. 42 and records Moses’s faithful fulfillment of v. 30 using articular substantival participle הָאָחֻז (‘the drawn portion,’ אָחַז H270) plus locked לַלְוִיִּם (‘the Levites,’ H3881), שֹׁמְרֵי (‘keepers,’ H8104), and מִשְׁכַּן יְהוָה (‘tabernacle of YHWH/Yahweh,’ H4908). Although MT summarizes without itemizing each Levitical figure, the 1/50 levy equals exactly 6,750 sheep/goats, 720 cattle, 610 donkeys, and 320 persons—precisely ten times the Aaronic priestly tribute (vv. 37–40). VERIFIED DSS: 4QNumᵇ (4Q27) is extant across 31:46–54."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "NUM-31-P5",
+      "is_poetry": false,
+      "analytical": "Then the appointed-officers who [were] over [the] thousands of the army—[the] commanders of the thousands and [the] commanders of the hundreds—drew-near to Moses,",
+      "literary": "Then the officers over the army’s divisions, the commanders of thousands and the commanders of hundreds, approached Moses",
+      "dynamic": "Then the officers over the units of the army—the commanders of thousands and commanders of hundreds—approached Moses",
+      "exegetical_note": "Opens Pericope 5 (vv. 48–54) with Qal wayyiqtol וַיִּקְרְבוּ (קָרַב H7126, ‘drew near / approached,’ anticipating the cultic offering verb וַנַּקְרֵב in v. 50!). The very same officers (הַפְּקֻדִים, פָּקַד H6485) whom Moses rebuked in v. 14 now return voluntarily in reverent gratitude to present a massive gold atonement offering. Swete LXX adds πάντες (‘all’). VERIFIED DSS: 4QNumᵇ (4Q27) is extant across 31:46–54."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "NUM-31-P5",
+      "is_poetry": false,
+      "analytical": "and they said to Moses, “Your servants have lifted-up [the] head [taken the count] of [the] men of the war who [are] under our hand [command], and not a man of us is missing.",
+      "literary": "and said to Moses, “Your servants have counted the men of war who are under our command, and not a single man of us is missing.",
+      "dynamic": "and reported to Moses, “Your servants have taken a headcount of the soldiers under our command, and not a single one of us is missing!",
+      "exegetical_note": "CRITICAL MORPHOLOGICAL LOCK (GENUINE 1cp Sp1cp מִמֶּנּוּ): Token 14 מִמֶּנּוּ (מִן H4480 + Sp1cp) is a GENUINE first-person plural (‘of us / from us’—matching the officers’ 1cp possessive בְּיָדֵנוּ ‘under our hand/command’ just three words earlier!), NOT 3ms (‘from him’) or 3mp (‘of them’)! Notably, Swete LXX alters this to third-person plural ἀπ᾽ αὐτῶν (‘of them,’ καὶ οὐ διαπεφώνηκεν ἀπ᾽ αὐτῶν οὐδὲ εἷς), distancing the officers from the troops, whereas MT vividly includes the officers within the miraculously unharmed 12,000-man host. OSHB OVERRIDE: רֹאשׁ (H7218) in the census idiom נָשְׂאוּ אֶת־רֹאשׁ (‘lifted up the head = counted’) prints ‘Rôsh.’ Niphal qatal נִפְקַד (פָּקַד H6485) carries its classic idiom ‘be missing / lacking’ (cf. 1 Sam 20:18, 25; 25:7). VERIFIED DSS: 4QNumᵇ (4Q27) is extant across 31:46–54."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "NUM-31-P5",
+      "is_poetry": false,
+      "analytical": "So we have brought-near [the] offering of YHWH, each man what he found of an article of gold—armlet and bracelet, signet-ring, earring, and necklace-bead—to make-atonement for our lives [souls] before YHWH.”",
+      "literary": "So we have brought Yahweh’s offering—the gold articles each man found: armlets, bracelets, signet rings, earrings, and beads—to make atonement for ourselves before Yahweh.”",
+      "dynamic": "Therefore we have brought an offering to Yahweh—the gold articles each of us found, including armlets, bracelets, signet rings, earrings, and necklaces—to make atonement for our lives before Yahweh.”",
+      "exegetical_note": "CONTAINS 2× H3068 TOKENS (twentieth and twenty-first of 23× in ch. 31, both preserved strictly across all tiers). COGNATE OFFERING & ATONEMENT THEOLOGY: Hiphil wayyiqtol וַנַּקְרֵב (קָרַב H7126) takes cognate accusative קָרְבַּן יְהוָה (locked קָרְבָּן H7133, ‘offering of YHWH/Yahweh’; Swete LXX τὸ δῶρον Κυρίῳ) with the explicit purpose לְכַפֵּר עַל־נַפְשֹׁתֵינוּ (‘to make atonement for our lives,’ locked כָּפַר H3722 + נֶפֶשׁ H5315; override OSHB ‘forasmuch as’ on עַל H5921). Because the officers conducted a military headcount (v. 49) and experienced miraculous preservation in battle, they voluntarily fulfill the census-ransom principle of Exod 30:11–16 (echoing כִּפֶּר עַל־נַפְשֹׁתֵיכֶם and זִכָּרוֹן in Exod 30:16 and v. 54!). FIVE GOLD ORNAMENTS: אֶצְעָדָה (H685, ‘armlet / ankle-chain,’ cf. 2 Sam 1:10), צָמִיד (H6781a, ‘bracelet,’ cf. Gen 24:22), טַבַּעַת (H2885, ‘signet ring’), עָגִיל (H5694, ‘earring,’ only here and Ezek 16:12), and כוּמָז (H3558, ‘gold bead / necklace,’ only here and Exod 35:22). VERIFIED DSS: 4QNumᵇ (4Q27) is extant across 31:46–54."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "NUM-31-P5",
+      "is_poetry": false,
+      "analytical": "And Moses and Eleazar the priest took [received] the gold from them, every crafted article.",
+      "literary": "And Moses and Eleazar the priest received the gold from them, all crafted articles.",
+      "dynamic": "Moses and Eleazar the priest accepted the gold from them, all finely crafted jewelry.",
+      "exegetical_note": "Singular wayyiqtol וַיִּקַּח (לָקַח H3947) again precedes compound subject ‘Moses and Eleazar the priest’ (matched by Swete LXX singular ἔλαβεν). Construct phrase כֹּל כְּלִי מַעֲשֶׂה (‘every article of workmanship / crafted article,’ H3627 + H4639; Swete LXX πᾶν σκεῦος εἰργασμένον) summarizes the worked gold jewelry itemized in v. 50 (contrast unrefined bullion). VERIFIED DSS: 4QNumᵇ (4Q27) is extant across 31:46–54."
+    },
+    {
+      "verse": 52,
+      "pericope_id": "NUM-31-P5",
+      "is_poetry": false,
+      "analytical": "And all [the] gold of the contribution which they lifted-up [offered] to YHWH was sixteen thousand seven hundred and fifty shekels, from [the] commanders of the thousands and from [the] commanders of the hundreds.",
+      "literary": "And all the gold of the contribution that they offered to Yahweh from the commanders of thousands and the commanders of hundreds was sixteen thousand seven hundred fifty shekels.",
+      "dynamic": "All the gold from the commanders of thousands and commanders of hundreds that they presented as a sacred offering to Yahweh weighed sixteen thousand seven hundred fifty shekels.",
+      "exegetical_note": "Twenty-second of 23× H3068 tokens (יְהוָה). Cognate pairing הַתְּרוּמָה אֲשֶׁר הֵרִימוּ (locked תְּרוּמָה H8641 + Hiphil of רוּם H7311, ‘the contribution which they lifted up/offered’; Swete LXX τὸ ἀφαίρεμα ὃ ἀφεῖλον) totals 16,750 shekels (שָׁקֶל H8255)—approximately 190 kilograms (about 420 pounds), matching the Midianites’ legendary fondness for gold ornaments noted in Judg 8:24–26! Note OSHB tags token 18 וּמֵאֵת as H853 (object marker) instead of preposition H854 (matching token 15 מֵאֵת ‘from’). VERIFIED DSS: 4QNumᵇ (4Q27) is extant across 31:46–54."
+    },
+    {
+      "verse": 53,
+      "pericope_id": "NUM-31-P5",
+      "is_poetry": false,
+      "analytical": "[The] men of the army had plundered, each man for himself.",
+      "literary": "Each of the men of the army had taken plunder for himself.",
+      "dynamic": "Each of the fighting men had taken plunder for himself.",
+      "exegetical_note": "Five-token parenthetical background clause (vav-less fronted subject אַנְשֵׁי הַצָּבָא + Qal qatal בָּזְזוּ, בָּזַז H962; Swete LXX supplies καί) explaining why v. 52 credits the 16,750 shekels solely to the officers: while the living booty (captives and livestock) was pooled and halved (vv. 26–47), inanimate personal spoil (jewelry and valuables, שָׁלָל) was retained individually by the soldiers who took it (אִישׁ לוֹ ‘each man for himself’), making the officers’ donation wholly voluntary. VERIFIED DSS: 4QNumᵇ (4Q27) is extant across 31:46–54."
+    },
+    {
+      "verse": 54,
+      "pericope_id": "NUM-31-P5",
+      "is_poetry": false,
+      "analytical": "And Moses and Eleazar the priest took the gold from [the] commanders of the thousands and of the hundreds, and they brought it into [the] tent of meeting [as] a memorial for [the] sons of Israel before YHWH.",
+      "literary": "And Moses and Eleazar the priest received the gold from the commanders of thousands and of hundreds, and brought it into the tent of meeting as a memorial for the people of Israel before Yahweh.",
+      "dynamic": "So Moses and Eleazar the priest received the gold from the commanders of thousands and commanders of hundreds and brought it into the tent of meeting as a lasting memorial for the Israelites before Yahweh.",
+      "exegetical_note": "Twenty-third and final H3068 token (יְהוָה) in Numbers 31. Resumes the action of v. 51 after the parenthetical explanation of v. 53, shifting smoothly from singular וַיִּקַּח (‘received’) to plural וַיָּבִאוּ (‘brought,’ whereas Swete LXX keeps singular εἰσήνεγκεν and switches אֹתוֹ to plural αὐτά). Depositing the gold into locked אֹהֶל מוֹעֵד (‘the tent of meeting,’ H168 + H4150; Swete LXX τὴν σκηνὴν τοῦ μαρτυρίου) as a זִכָּרוֹן (‘memorial / reminder,’ H2146; Swete LXX μνημόσυνον) echoes the census-atonement money of Exod 30:16, commemorating Yahweh’s covenant faithfulness and deliverance on the threshold of the Jordan. VERIFIED DSS BOUNDARY: 4QNumᵇ (4Q27) completes its final ch. 31 extant stretch at v. 54."
+    }
+  ]
+}

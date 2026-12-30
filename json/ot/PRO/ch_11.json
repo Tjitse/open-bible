@@ -1,0 +1,314 @@
+{
+  "book_code": "PRO",
+  "book_name": "Proverbs",
+  "chapter": 11,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PRO-11-P1",
+      "title": "Honest Scales, Integrity, and Deliverance",
+      "start_verse": 1,
+      "end_verse": 8
+    },
+    {
+      "id": "PRO-11-P2",
+      "title": "Civic Blessing, Discretion, and Wise Counsel",
+      "start_verse": 9,
+      "end_verse": 15
+    },
+    {
+      "id": "PRO-11-P3",
+      "title": "Honor, Kindness, and Yahweh’s Delight",
+      "start_verse": 16,
+      "end_verse": 22
+    },
+    {
+      "id": "PRO-11-P4",
+      "title": "Generosity, Flourishing, and Certain Recompense",
+      "start_verse": 23,
+      "end_verse": 31
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PRO-11-P1",
+      "is_poetry": true,
+      "analytical": "Scales of deceit [are] an abomination of YHWH,\nbut a complete stone [weight] [is] his delight.",
+      "literary": "Deceitful balances are an abomination to Yahweh,\nbut an unchipped stone weight is his delight.",
+      "dynamic": "Yahweh detests rigged scales,\nbut honest weights bring him delight.",
+      "exegetical_note": "Masoretic paragraph start (sole paragraph start in ch. 11) and 1st of 2 occurrences of יְהוָה (H3068) in ch. 11 (vv. 1, 20). Chapter 11 overview: 31 poetic verses exploring commercial ethics, civic flourishing, generosity, and moral recompense; contains 2 occurrences of יְהוָה (vv. 1, 20), 0 occurrences of שְׁאוֹל, 1 Masoretic Ketiv/Qere pair (v. 3), and 1 genuine Swete LXX omission (v. 4; plus telescoped vv. 10–11 and expanded v. 16). No Dead Sea Scrolls fragments survive for ch. 11. Echoing Lev 19:35–36 and Deut 25:13–16 (and recurring at Prov 16:11; 20:10, 23), מֹאזְנֵי מִרְמָה (‘scales of deceit,’ H3976 + H4820) are תּוֹעֲבַת יְהוָה (‘an abomination to Yahweh,’ H8441), while אֶבֶן שְׁלֵמָה (‘a complete/whole stone,’ H68 + H8003—referring to an unchipped standardized merchant’s stone weight) wins רְצוֹנוֹ (‘his favor/delight,’ H7522, linking directly to 10:32!)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PRO-11-P1",
+      "is_poetry": true,
+      "analytical": "Insolence comes, and dishonor comes,\nbut with modest-ones [is] wisdom.",
+      "literary": "Where insolence enters, disgrace follows close,\nbut wisdom abides with the modest.",
+      "dynamic": "Where arrogance arrives, disgrace follows right behind,\nbut wisdom lives with the humble.",
+      "exegetical_note": "Sharp Hebrew rhyme links זָדוֹן (zādôn, ‘insolence, presumptuous pride,’ H2087) with קָלוֹן (qālôn, ‘ignominy, dishonor,’ H7036), underscored by swift syntactic succession (בָּא ... וַיָּבֹא, ‘comes ... and comes,’ H935). Colon 2 features the rare adjective צְנוּעִים (‘modest, humble, unassuming,’ from צָנַע H6800, whose only other biblical occurrence is Mic 6:8, ‘walk humbly with your God’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PRO-11-P1",
+      "is_poetry": true,
+      "analytical": "[The] integrity of [the] upright guides them,\nbut [the] crookedness of treacherous-ones destroys them.",
+      "literary": "The upright are guided by their integrity,\nbut the treacherous are ruined by their crookedness.",
+      "dynamic": "Integrity guides upright people safely along,\nbut the duplicity of treacherous people ruins them.",
+      "exegetical_note": "Masoretic Ketiv/Qere (sole K/Q in ch. 11): Ketiv reads ושדם (‘and he/it destroys them,’ וְשָׁדַּם, a waw/yod graphic interchange), whereas Qere reads יְשָׁדֵּם (‘destroys them,’ Qal yiqtol 3ms + 3mp suffix of שָׁדַד H7703, parallel to Hiphil yiqtol תַּנְחֵם ‘guides them,’ נָחָה H5148); all three primary tiers follow Qere. תֻּמַּת יְשָׁרִים (‘the integrity of the upright,’ H8538 + H3477) contrasts with סֶלֶף בּוֹגְדִים (‘the crookedness/perversity of the treacherous,’ H5558 + H898). Swete LXX diverges sharply here: ἀποθανὼν δίκαιος ἔλιπεν μετάμελον, πρόχειρος δὲ γίνεται καὶ ἐπίχαρτος ἀσεβῶν ἀπώλεια (‘When a righteous man dies he leaves regret, but the destruction of the ungodly is ready and gloated over’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PRO-11-P1",
+      "is_poetry": true,
+      "analytical": "Wealth does not profit in [the] day of wrath,\nbut righteousness delivers from death.",
+      "literary": "Wealth brings no advantage on the day of wrath,\nbut righteousness rescues from death.",
+      "dynamic": "Riches cannot help when wrath breaks out,\nbut living righteously saves from death.",
+      "exegetical_note": "Swete LXX (Codex Vaticanus) omits this entire verse (one of 9 genuine empty slots in Swete Proverbs). Colon 1 closely echoes Ezek 7:19 and Zeph 1:18 (הוֹן ‘wealth,’ H1952, cannot avail, יוֹעִיל H3276, בְּיוֹם עֶבְרָה ‘in the day of wrath/outpouring fury,’ H3117 + H5678), while colon 2 repeats 10:2b verbatim (וּצְדָקָה תַּצִּיל מִמָּוֶת, ‘righteousness delivers from death’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PRO-11-P1",
+      "is_poetry": true,
+      "analytical": "[The] righteousness of a blameless-person makes-straight his way,\nbut by his wickedness a wicked-person falls.",
+      "literary": "Righteousness smooths the path of the blameless,\nbut wickedness topples the wicked.",
+      "dynamic": "Righteousness keeps the road straight for the blameless,\nbut the wicked collapse under their own wickedness.",
+      "exegetical_note": "Piel תְּיַשֵּׁר (יָשַׁר H3474, ‘makes straight/smooth,’ echoing 3:6) applies to the path of the תָּמִים (‘blameless, whole,’ H8549), while colon 2 employs poignant cognate wordplay: בְּרִשְׁעָתוֹ יִפֹּל רָשָׁע (‘by his own wickedness a wicked person falls,’ H7564 + H5307 + H7563)—sin supplies its own trap."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PRO-11-P1",
+      "is_poetry": true,
+      "analytical": "[The] righteousness of upright-ones delivers them,\nbut in [the] craving of treacherous-ones they are captured.",
+      "literary": "The upright find rescue through righteousness,\nbut their own craving traps the treacherous.",
+      "dynamic": "Righteousness rescues the upright from danger,\nbut treacherous people are caught by their own greed.",
+      "exegetical_note": "Directly pairs with vv. 3 and 5: Hiphil תַּצִּילֵם (נָצַל H5337, ‘delivers them’) protects יְשָׁרִים (‘the upright,’ H3477), while בֹּגְדִים (‘the treacherous,’ H898) are snared (Niphal יִלָּכֵדוּ, לָכַד H3920) by הַוַּת (‘craving/desire,’ H1942, as in 10:3; also carrying the secondary sense ‘ruin/destruction,’ as rendered by Swete LXX τῇ δὲ ἀπωλείᾳ αὐτῶν ἁλίσκονται παράνομοι, ‘the lawless are caught in their own destruction’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PRO-11-P1",
+      "is_poetry": true,
+      "analytical": "At [the] death of a wicked human hope perishes,\nand [the] expectation of iniquities [or: vigor] has perished.",
+      "literary": "At a wicked person’s death, his hope dies too,\nand whatever he counted on in wealth vanishes.",
+      "dynamic": "When a wicked person dies, every hope dies with him,\nand all confidence in his own strength vanishes.",
+      "exegetical_note": "Pairs twin words for hope—תִּקְוָה (H8615) and תוֹחֶלֶת (H8431, echoing 10:28)—with doubled forms of אָבַד (H6, yiqtol תֹּאבַד + gnomic qatal אָבָדָה). The plural noun אוֹנִים admits two respected lexical derivations: either from אָוֶן (H205, ‘iniquity, wicked schemes,’ as tagged in WLC/OSHB—‘the expectation of the wicked/iniquitous’) or from אוֹן (H202, ‘strength, vigor, wealth,’ matching its plene holem spelling—‘expectation placed in strength/wealth’). Strikingly, Swete LXX turns colon 1 into a positive affirmation of righteous endurance beyond death: τελευτήσαντος ἀνδρὸς δικαίου οὐκ ὄλλυται ἐλπίς (‘when a righteous man dies, hope does not perish’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PRO-11-P1",
+      "is_poetry": true,
+      "analytical": "A righteous-person from distress is delivered,\nand a wicked-person comes in his place.",
+      "literary": "A righteous person is pulled free from distress,\nand a wicked person lands in his place.",
+      "dynamic": "The righteous person is rescued from trouble,\nand the wicked ends up right in his place.",
+      "exegetical_note": "Niphal participle נֶחֱלָץ (חָלַץ H2502, ‘is drawn out, pulled free, delivered’) rescues the צַדִּיק from צָרָה (‘distress, straits, trouble,’ H6869), while gnomic wayyiqtol וַיָּבֹא (בּוֹא H935) dramatically steps the רָשָׁע straight תַּחְתָּיו (‘in his stead/place,’ H8478)—an ironic reversal vividly illustrated by Mordecai and Haman in Esth 7:10 (and Daniel and his accusers in Dan 6:25 [Eng. 6:24])."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PRO-11-P2",
+      "is_poetry": true,
+      "analytical": "With [his] mouth a godless-person destroys his neighbor,\nbut by knowledge righteous-ones are delivered.",
+      "literary": "A godless mouth tears down a neighbor,\nbut knowledge pulls the righteous clear.",
+      "dynamic": "A godless person ruins his neighbor with destructive words,\nbut the righteous escape through knowledge.",
+      "exegetical_note": "חָנֵף (‘godless, profane, polluted,’ H2611—in Wisdom poetry denoting moral estrangement from God rather than mere theatrical hypocrisy) uses his פֶּה (‘mouth,’ H6310) to ruin (Hiphil יַשְׁחִת, שָׁחַת H7843) his רֵעֵהוּ (‘neighbor/companion,’ H7453), while דַעַת (‘knowledge, discernment,’ H1847) delivers (Niphal יֵחָלֵצוּ, חָלַץ H2502, linking directly to v. 8!) the righteous."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PRO-11-P2",
+      "is_poetry": true,
+      "analytical": "In [the] well-being of righteous-ones a city exults,\nand at [the] perishing of [the] wicked [there is] a ringing-cry.",
+      "literary": "A city rejoices in the thriving of the righteous,\nand rings with cheer when the wicked fall.",
+      "dynamic": "When righteous people thrive, the whole city celebrates,\nand when the wicked fall, the people cheer.",
+      "exegetical_note": "Launches a civic-flourishing pair (vv. 10–11): בְּטוּב (‘in the prosperity/goodness of,’ H2898) the righteous causes the קִרְיָה (‘city,’ H7151) to exult (תַּעֲלֹץ, עָלַץ H5970), while the perishing (infinitive construct בַּאֲבֹד, אָבַד H6) of the wicked elicits רִנָּה (‘a ringing shout of joy,’ H7440). Notice that Swete LXX omits both v. 10b and v. 11a, telescoping v. 10a directly into v. 11b: ἐν ἀγαθοῖς δικαίων κατώρθωσεν πόλις, στόμασιν δὲ ἀσεβῶν κατεσκάφη (‘By the good things of the righteous a city prospers, but by the mouths of the ungodly it is razed’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PRO-11-P2",
+      "is_poetry": true,
+      "analytical": "By [the] blessing of upright-ones a city is exalted,\nbut by [the] mouth of [the] wicked it is torn-down.",
+      "literary": "Upright blessing raises a city tall,\nbut the mouth of the wicked tears it down.",
+      "dynamic": "When upright citizens bless a city, it flourishes,\nbut the destructive talk of the wicked wrecks it.",
+      "exegetical_note": "Parallel to v. 10 using poetic synonym קָרֶת (‘city,’ H7176, as in 8:3; 9:3, 14): the בִרְכַּת יְשָׁרִים (‘blessing of the upright,’ H1293 + H3477—both the good they pronounce and the divine blessing resting upon them) raises the city high (Qal תָּרוּם, רוּם H7311), while פִי רְשָׁעִים (‘the mouth of the wicked,’ H6310 + H7563) demolishes it (Niphal תֵּהָרֵס, הָרַס H2040). Swete LXX retains only colon 2 (στόμασιν δὲ ἀσεβῶν κατεσκάφη), joining it to v. 10a."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PRO-11-P2",
+      "is_poetry": true,
+      "analytical": "One-despising his neighbor [is] lacking of heart [sense],\nbut a man of understandings keeps-silent.",
+      "literary": "One who sneers at his neighbor lacks a wise heart,\nbut a discerning person keeps silent.",
+      "dynamic": "Anyone who talks down his neighbor shows a lack of sense,\nbut a person of understanding knows when to stay quiet.",
+      "exegetical_note": "Qal participle בָּז (בּוּז H936, ‘despises, belittles’; Swete LXX μυκτηρίζει, ‘sneers at’) directed at רֵעֵהוּ (‘his neighbor,’ H7453) exposes one as חֲסַר־לֵב (‘lacking heart/sense,’ H2638 + H3820), whereas an אִישׁ תְּבוּנוֹת (‘person of deep understanding,’ intensive plural H8394) exercises verbal restraint—Hiphil יַחֲרִישׁ (חָרַשׁ II H2790, ‘keeps silent’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PRO-11-P2",
+      "is_poetry": true,
+      "analytical": "One-going-about [as a] talebearer uncovers a secret,\nbut one-trustworthy of spirit conceals a matter.",
+      "literary": "A roaming gossip uncovers private counsel,\nbut a trustworthy spirit guards a matter well.",
+      "dynamic": "A gossip cannot resist betraying secrets,\nbut a trustworthy friend keeps a confidence.",
+      "exegetical_note": "הוֹלֵךְ רָכִיל (‘going about as a talebearer/slanderer,’ H1980 + H7400—borrowing the exact legal idiom of Lev 19:16; cf. Prov 20:19) exposes (Piel participle מְגַלֶּה, גָּלָה H1540) a סוֹד (‘confidential counsel, secret,’ H5475), whereas the נֶאֱמַן־רוּחַ (‘steadfast/trustworthy in spirit,’ Niphal participle אָמַן H539 + H7307) shields (מְכַסֶּה, H3680) a דָבָר (‘matter/word,’ H1697)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PRO-11-P2",
+      "is_poetry": true,
+      "analytical": "Where [there is] no wise-steering, a people falls,\nbut deliverance [is] in an abundance of counselor[s].",
+      "literary": "Without steady steering, a nation goes under,\nbut many wise advisors bring deliverance.",
+      "dynamic": "Without wise direction, a nation collapses,\nbut many sound advisors bring security.",
+      "exegetical_note": "תַּחְבֻּלוֹת (‘wise steering, guidance, strategic direction,’ H8458, from the nautical image of pulling ropes/piloting a ship; Swete LXX κυβέρνησις, ‘helmsmanship’) is indispensable to keep an עָם (‘people/nation,’ H5971) from falling (יִפָּל, נָפַל H5307). Collective singular יוֹעֵץ (‘counselor[s],’ Qal participle יָעַץ H3289) yields תְשׁוּעָה (‘deliverance, victory, safety,’ H8668; cf. 15:22; 24:6)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PRO-11-P2",
+      "is_poetry": true,
+      "analytical": "Sorely he will be shattered when he has gone-surety-for a stranger,\nbut one-hating those-who-strike [hands] [is] secure.",
+      "literary": "Guaranteeing a stranger’s debt brings certain grief,\nbut refusing the pledge-clasp keeps one safe.",
+      "dynamic": "Anyone who guarantees a stranger’s debt will surely come to ruin,\nbut whoever refuses to shake hands on a pledge stays safe.",
+      "exegetical_note": "Reinforces the warning against rash financial surety in 6:1–5 (cf. 17:18; 20:16). Colon 1 opens with sharp paronomasia—רַע־יֵרוֹעַ (‘sorely he will be shattered/come to grief,’ cognate infinitive/intensifier paired with Niphal yiqtol of רָעַע I H7489a, ‘suffer harm/hurt’ [BDB assigns Niph. here; some compare רָעַע II H7489b ‘be broken/shattered’])—for anyone who guarantees a זָר (‘stranger, outsider,’ H2114; עָרַב H6148). In colon 2, תֹקְעִים (Qal participle תָּקַע H8628, ‘striking [the palm],’ the ancient Near Eastern gesture sealing a surety agreement) is avoided by the prudent person, who remains בּוֹטֵחַ (‘secure, confident,’ H982)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PRO-11-P3",
+      "is_poetry": true,
+      "analytical": "A woman of grace lays-hold-of honor,\nand ruthless-men lay-hold-of riches.",
+      "literary": "A woman of grace holds fast to honor,\nwhile ruthless men hold fast to wealth.",
+      "dynamic": "A gracious woman earns lasting honor,\nwhile ruthless men only amass wealth.",
+      "exegetical_note": "Both cola share the verb תָּמַךְ (H8551, ‘grasp, lay hold of, retain’), setting up an ironic contrast between the true honor (כָּבוֹד H3519) held fast by an אֵשֶׁת־חֵן (‘woman of grace/favor,’ H802 + H2580) and the mere material wealth (עֹשֶׁר H6239) clutched by עָרִיצִים (‘ruthless, violent men,’ H6184; though some take עָרִיצִים positively as ‘vigorous/industrious men,’ matching Swete LXX οἱ δὲ ἀνδρεῖοι). Swete LXX expands the couplet into four lines by inserting two extra inner cola: γυνὴ εὐχάριστος ἐγείρει ἀνδρὶ δόξαν, θρόνος δὲ ἀτιμίας γυνὴ μισοῦσα δίκαια. πλούτου ὀκνηροὶ ἐνδεεῖς γίνονται, οἱ δὲ ἀνδρεῖοι ἐρείδονται πλούτῳ (‘A gracious wife raises glory for her husband, but a throne of dishonor is a wife who hates right; the slothful come to lack wealth, while the vigorous are supported by wealth’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PRO-11-P3",
+      "is_poetry": true,
+      "analytical": "One-benefiting his own soul [is] a man of steadfast-love,\nbut one-troubling his own flesh [is] a cruel-person.",
+      "literary": "A kind person does good to his own life,\nbut a cruel one afflicts his own flesh.",
+      "dynamic": "A kindhearted person does himself good,\nbut a cruel person only hurts himself.",
+      "exegetical_note": "Contrasts the self-reflexive outcomes of kindness and cruelty: אִישׁ חָסֶד (‘a man of steadfast love/kindness,’ H376 + H2617a חֶסֶד—note this is covenantal kindness, not homograph H2617b ‘reproach’) rewards (גֹּמֵל, גָּמַל H1580) his own נַפְשׁוֹ (‘self/life,’ H5315), whereas the אַכְזָרִי (‘cruel, merciless person,’ H394) troubles/afflicts (עֹכֵר, עָכַר H5916) his own שְׁאֵרוֹ (‘flesh,’ H7607—both his own body and his close kin)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PRO-11-P3",
+      "is_poetry": true,
+      "analytical": "A wicked-person earns wages of falsehood,\nbut one-sowing righteousness [earns] a reward of truth.",
+      "literary": "Lying wages come to the wicked,\nbut sowing righteousness yields a true reward.",
+      "dynamic": "The wicked works for deceptive, hollow pay,\nbut whoever sows righteousness receives a sure reward.",
+      "exegetical_note": "Contrasts פְעֻלַּת־שָׁקֶר (‘wages of deception/falsehood,’ H6468 + H8267—gains that disappoint and vanish) with the agricultural image of זֹרֵעַ צְדָקָה (‘sowing righteousness,’ H2232 + H6666; cf. Hos 10:12; Gal 6:7–8), which yields a שֶׂכֶר אֱמֶת (‘reward of truth/reliability,’ H7938 + H571)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PRO-11-P3",
+      "is_poetry": true,
+      "analytical": "Steadfast [or: Truly] righteousness [leads] to life,\nbut one-pursuing evil [goes] to his death.",
+      "literary": "True righteousness opens toward life,\nbut pressing after evil ends in death.",
+      "dynamic": "Genuine righteousness leads straight to life,\nbut chasing after evil leads straight to death.",
+      "exegetical_note": "Opening כֵּן (H3651/H3651b, ‘so, truly,’ or adjective ‘steadfast, genuine,’ cf. Gen 42:11) links tightly to the agricultural harvest of v. 18: true צְדָקָה leads לְחַיִּים (‘to life,’ H2416), whereas Piel participle מְרַדֵּף (רָדַף H7291, ‘eagerly pursuing’) רָעָה (‘evil,’ H7451) races לְמוֹתוֹ (‘to his own death,’ H4194). Swete LXX renders υἱὸς δίκαιος γεννᾶται εἰς ζωήν (‘a righteous son is born to life’), reflecting a classic bet/kaf reading of בֵּן (‘son’) in place of MT כֵּן."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PRO-11-P3",
+      "is_poetry": true,
+      "analytical": "[An] abomination of YHWH [are] those-crooked of heart,\nbut his delight [are] those-blameless of way.",
+      "literary": "Crooked hearts are an abomination to Yahweh,\nbut those who walk a blameless path delight him.",
+      "dynamic": "Yahweh detests people with twisted hearts,\nbut those who walk blamelessly bring him delight.",
+      "exegetical_note": "Second and final occurrence of יְהוָה (H3068) in ch. 11, echoing the exact תּוֹעֲבַת יְהוָה / רְצוֹנוֹ (‘abomination of Yahweh’ / ‘his delight,’ H8441 / H7522) antithesis that opened the chapter at v. 1 (and recurs at 12:22). Plural constructs עִקְּשֵׁי־לֵב (‘crooked/perverted of heart,’ H6141 + H3820) and תְּמִימֵי דָרֶךְ (‘blameless/whole of way,’ H8549 + H1870) contrast inner distortion with holistic moral integrity."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PRO-11-P3",
+      "is_poetry": true,
+      "analytical": "Hand to hand! An evil-person will not go-unpunished,\nbut [the] offspring of righteous-ones will be delivered.",
+      "literary": "Strike hands on it: the wicked will not be cleared,\nbut the line of the righteous will escape.",
+      "dynamic": "Count on it: the wicked will not escape punishment,\nbut the children of the righteous will go free.",
+      "exegetical_note": "Opens with the striking gesture idiom יָד לְיָד (‘hand to hand,’ H3027, recurring at 16:5)—evoking the solemn hand-clasp sealing a binding guarantee (‘Be assured!’; Swete LXX interprets it negatively as χειρὶ χεῖρας ἐμβαλὼν ἀδίκως, ‘joining hands unjustly’). Niphal יִנָּקֶה (נָקָה H5352, ‘be held guiltless/go unpunished,’ echoing Exod 34:7) guarantees accountability for the רָּע, whereas prophetic/gnomic Niphal qatal נִמְלָט (מָלַט H4422, ‘escapes, is delivered’) secures זֶרַע צַדִּיקִים (‘the offspring of the righteous,’ H2233 + H6662)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "PRO-11-P3",
+      "is_poetry": true,
+      "analytical": "A ring of gold in [the] snout of a pig—\na beautiful woman yet turned-aside from discretion [taste].",
+      "literary": "A gold ring dangling from a pig’s snout—\nsuch is a lovely woman stripped of judgment.",
+      "dynamic": "Like a gold ring in the snout of a pig\nis a beautiful woman with no common sense.",
+      "exegetical_note": "One of the most memorable satirical comparisons in Proverbs, juxtaposing precious adornment—נֶזֶם זָהָב (‘a nose-ring of gold,’ H5141 + H2091, as given to Rebekah in Gen 24:47)—with the ceremonially unclean חֲזִיר (‘pig/swine,’ H2386, Lev 11:7). Feminine construct participle סָרַת טָעַם (סוּר H5493 + טַעַם H2940, literally ‘turned aside from taste/judgment/discretion’; Swete LXX γυναικὶ κακόφρονι, ‘an ill-minded woman’) exposes outward beauty stripped of moral sense as grotesquely incongruous."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "PRO-11-P4",
+      "is_poetry": true,
+      "analytical": "[The] desire of righteous-ones [is] surely good;\n[the] hope of [the] wicked [is] wrath.",
+      "literary": "Righteous longing leads solely to good;\nwicked anticipation ripens into wrath.",
+      "dynamic": "What the righteous desire brings only good,\nbut what the wicked hope for ends in wrath.",
+      "exegetical_note": "Restrictive particle אַךְ (‘only, surely,’ H389) underscores that תַּאֲוַת צַדִּיקִים (‘the desire of the righteous,’ H8378 + H6662) tends solely toward טוֹב (‘good,’ H2896), whereas תִּקְוַת רְשָׁעִים (‘the expectation of the wicked,’ H8615 + H7563) culminates in עֶבְרָה (‘wrath, fury,’ H5678—both the anger they provoke and divine judgment; Swete LXX renders ἀπολεῖται, ‘will perish,’ echoing 10:28)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "PRO-11-P4",
+      "is_poetry": true,
+      "analytical": "There-is one-scattering and being-added-to still,\nand one-withholding more-than rightness—only to want.",
+      "literary": "One scatters freely and grows richer still;\nanother withholds beyond fairness and slips into want.",
+      "dynamic": "One person gives generously and ends up richer than before;\nanother holds back more than is right and slips into poverty.",
+      "exegetical_note": "Launches a three-verse triad on generosity versus hoarding (vv. 24–26). Existential יֵשׁ (‘there is,’ H3426) introduces a paradox: Piel participle מְפַזֵּר (פָּזַר H6340, ‘scattering freely,’ like seed—cf. Ps 112:9; 2 Cor 9:6–9; Swete LXX σπείροντες, ‘sowing’) finds himself increased (Niphal participle נוֹסָף עוֹד, יָסַף H3254), whereas Qal participle חוֹשֵׂךְ (חָשַׂךְ H2820, ‘holding back’) מִיֹּשֶׁר (‘more than what is right/fair,’ H3476) ends up אַךְ־לְמַחְסוֹר (‘only in poverty/want,’ H389 + H4270)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "PRO-11-P4",
+      "is_poetry": true,
+      "analytical": "A soul of blessing will be made-fat [enriched],\nand one-watering—he also will be watered.",
+      "literary": "A blessing-filled soul will be richly supplied;\nwhoever waters others will be watered in turn.",
+      "dynamic": "A generous person will prosper abundantly,\nand whoever refreshes others will be refreshed in return.",
+      "exegetical_note": "Idiomatic נֶפֶשׁ־בְּרָכָה (‘a soul/person of blessing,’ H5315 + H1293, i.e., one who brings blessing through openhanded generosity) will be richly supplied (Pual תְדֻשָּׁן, דָּשֵׁן H1878, literally ‘made fat/abundant,’ recurring at 13:4; 28:25). In colon 2, Hiphil participle מַרְוֶה (רָוָה H7301, ‘watering, drenching, refreshing’) pairs with emphatic גַּם־הוּא יוֹרֶא (‘he also will be watered’—Hophal form יוֹרֶא from יָרָה H3384 ‘water/rain,’ or an orthographic variant of יֻרְוֶה from רָוָה H7301 preserving the water metaphor; cf. Swete LXX’s divergent colon 2 ἀνὴρ δὲ θυμώδης οὐκ εὐσχήμων, ‘a wrathful man is unseemly’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "PRO-11-P4",
+      "is_poetry": true,
+      "analytical": "One-withholding grain—a people will curse him,\nbut blessing [is] for [the] head of one-selling [grain].",
+      "literary": "People curse whoever withholds grain,\nbut blessing settles on the head of the seller.",
+      "dynamic": "People curse a merchant who hoards grain to drive up prices,\nbut blessings rest on the one who sells it fairly.",
+      "exegetical_note": "Targets famine profiteering: Qal participle מֹנֵעַ (מָנַע H4513, ‘withholding’) בָּר (‘threshed grain,’ H1250) earns the collective curse (Qal יִקְּבֻהוּ, נָקַב II H5344, ‘curse, execrate’) of the לְאוֹם (‘people, community,’ H3816), whereas Hiphil participle מַשְׁבִּיר (שָׁבַר II H7666, ‘selling grain,’ as Joseph did during famine in Gen 42:6) receives בְרָכָה לְרֹאשׁ (‘blessing upon the head,’ echoing 10:6)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "PRO-11-P4",
+      "is_poetry": true,
+      "analytical": "One-diligently-seeking good seeks favor,\nbut one-searching-out evil—it will come-upon him.",
+      "literary": "He who rises early for good seeks goodwill,\nbut whoever hunts for harm finds it coming upon him.",
+      "dynamic": "Whoever eagerly seeks good wins favor,\nbut anyone who goes looking for trouble will have it come right back on him.",
+      "exegetical_note": "Qal participle שֹׁחֵר (שָׁחַר H7836, ‘seeking early/diligently,’ echoing 1:28; 7:15; 8:17) טוֹב (‘good,’ H2896) pursues (Piel יְבַקֵּשׁ, H1245) רָצוֹן (‘favor, goodwill,’ H7522—from both God and neighbors), whereas דֹרֵשׁ רָעָה (‘seeking out evil/harm,’ H1875 + H7451) discovers that evil rebounds upon him (תְבוֹאֶנּוּ, echoing 10:24)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "PRO-11-P4",
+      "is_poetry": true,
+      "analytical": "One-trusting in his riches—he will fall,\nbut like the green-leaf righteous-ones will flourish.",
+      "literary": "He who trusts his wealth will surely fall,\nbut the righteous bud like fresh green foliage.",
+      "dynamic": "Anyone who puts his trust in wealth will wither and fall,\nbut righteous people will thrive like fresh green leaves.",
+      "exegetical_note": "Botanical imagery shapes both cola: the one trusting (בּוֹטֵחַ, H982) in עָשְׁרוֹ (‘his riches,’ H6239) will drop like a withered autumn leaf (emphatic הוּא יִפֹּל, H5307), whereas the צַדִּיקִים (‘righteous,’ H6662) will sprout and thrive (יִפְרָחוּ, פָּרַח H6524) כֶעָלֶה (‘like the green foliage/leaf,’ H5929; cf. Ps 1:3; Jer 17:8)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "PRO-11-P4",
+      "is_poetry": true,
+      "analytical": "One-troubling his house will inherit wind,\nand a servant [will] a fool [be] to [the] wise of heart.",
+      "literary": "One who wrecks his own house inherits empty wind,\nand a fool becomes servant to the wise-hearted.",
+      "dynamic": "Anyone who wrecks his own household ends up inheriting nothing but wind,\nand a fool ends up serving the wise.",
+      "exegetical_note": "Qal participle עוֹכֵר (עָכַר H5916, ‘troubling, bringing disaster upon’—the exact verb linked to Achan in Josh 7:25 and echoed in Prov 11:17; 15:27) directed against בֵּיתוֹ (‘his own household,’ H1004) leaves him to inherit (יִנְחַל, נָחַל H5157) empty רוּחַ (‘wind,’ H7307), while the אֱוִיל (‘fool,’ H191) forfeits independence and becomes an עֶבֶד (‘servant,’ H5650) to the חֲכַם־לֵב (‘wise of heart,’ H2450 + H3820)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "PRO-11-P4",
+      "is_poetry": true,
+      "analytical": "[The] fruit of a righteous-person [is] a tree of life,\nand one-winning souls [lives] [is] wise.",
+      "literary": "What the righteous yield is a tree of life,\nand whoever wins human lives is wise.",
+      "dynamic": "The deeds of a righteous person become a tree of life,\nand someone who wins people over to life is wise.",
+      "exegetical_note": "Links righteous fruitfulness (פְּרִי־צַדִּיק, H6529 + H6662) to the Edenic עֵץ חַיִּים (‘tree of life,’ H6086 + H2416, echoing 3:18 and anticipating 13:12; 15:4). In colon 2, וְלֹקֵחַ נְפָשׂוֹת חָכָם (‘and whoever wins/captures lives is wise,’ לָקַח H3947 + נֶפֶשׁ H5315 + חָכָם H2450) denotes attracting and winning people to wisdom and life—note that the Leningrad Codex unexpectedly points נְפָשׂוֹת with a sin dot instead of shin (נְפָשׁוֹת), retained in WLC/BHS/BHQ. Because לָקַח נֶפֶשׁ elsewhere means ‘take a life,’ Swete LXX diverges sharply by reading חָמָס (‘violence’) or ‘lawless’ in place of חָכָם: ἀφαιροῦνται δὲ ἄωροι ψυχαὶ παρανόμων (‘the lives of the lawless are snatched away untimely’)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "PRO-11-P4",
+      "is_poetry": true,
+      "analytical": "Look! A righteous-person on the earth is repaid—\nhow-much-more a wicked-person and a sinner!",
+      "literary": "If righteous folk meet repayment on this earth,\nhow far more so the wicked and the sinner!",
+      "dynamic": "If even the righteous face consequences here on earth,\nhow much more certain is judgment for the wicked and the sinner!",
+      "exegetical_note": "Closes ch. 11 with a classic a fortiori (qal wahomer) argument introduced by assertive/conditional הֵן (‘look, if,’ H2005) and אַף כִּי (‘how much more!,’ H637 + H3588): Pual יְשֻׁלָּם (שָׁלַם H7999, ‘is repaid/requited’) affirms that if even the צַדִּיק receives moral reckoning בָּאָרֶץ (‘on the earth,’ H776), then certainly the רָשָׁע וְחוֹטֵא (‘wicked and sinner,’ H7563 + H2398) will not escape. Notably, Swete LXX translates this proverb freely as εἰ ὁ μὲν δίκαιος μόλις σώζεται, ὁ ἀσεβὴς καὶ ἁμαρτωλὸς ποῦ φανεῖται; (‘If the righteous one is scarcely saved, where will the ungodly and sinner appear?’)—which 1 Pet 4:18 quotes almost verbatim (SR-GNT: Καὶ εἰ ὁ δίκαιος μόλις σῴζεται, ὁ ἀσεβὴς καὶ ἁμαρτωλὸς ποῦ φανεῖται;)."
+    }
+  ]
+}

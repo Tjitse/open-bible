@@ -1,0 +1,335 @@
+{
+  "book_code": "1KI",
+  "book_name": "1 Kings",
+  "chapter": 13,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1KI-13-P1",
+      "title": "The Man of God Prophesies Against the Altar at Bethel",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "1KI-13-P2",
+      "title": "The Old Prophet of Bethel, Disobedience, and the Lion",
+      "start_verse": 11,
+      "end_verse": 32
+    },
+    {
+      "id": "1KI-13-P3",
+      "title": "Jeroboam Persists in High-Place Worship",
+      "start_verse": 33,
+      "end_verse": 34
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1KI-13-P1",
+      "is_poetry": false,
+      "analytical": "And behold, a man of God came from Judah by [the] word of YHWH to Bethel, while Jeroboam [was] standing by [upon] the altar to burn-incense.",
+      "literary": "Suddenly a man of God arrived from Judah at Bethel by the word of Yahweh, just as Jeroboam stood beside the altar to burn incense.",
+      "dynamic": "Just then a man of God arrived in Bethel from Judah by the word of Yahweh, as Jeroboam was standing beside the altar to burn incense.",
+      "exegetical_note": "Paragraph start (vv. 1, 11, 21, 33 in ch. 13). Chapter 13 comprises 34 prose verses containing 18 occurrences of the Tetragrammaton (H3068: vv. 1, 2 [2×], 3, 5, 6 [2×], 9, 17, 18, 20, 21 [3×], 26 [3×], 32), 17 of אֱלֹהִים (H430, all referring to Israel’s God), no Masoretic Ketiv/Qere pairs, and no extant Qumran Dead Sea Scrolls fragments. In Swete LXX (3 Kingdoms, Codex Vaticanus [B]), v. 27 is absent. Three pausal second-person masculine singular suffixes (v. 8; v. 16 [2×]) bear attention in the notes below. CONTAINS H3068 #1 of 18 (YHWH / Yahweh) and H430 #1 of 17 (אִישׁ אֱלֹהִים, ‘a man of God,’ anarthrous on initial entry). Thematic leitmotif בִּדְבַר יְהוָה (‘by the word of Yahweh,’ locked דָּבָר H1697) recurs 7× across the chapter (vv. 1, 2, 5, 9, 17, 18, 32), establishing the absolute sovereignty of God’s word over both kings and prophets. Honors locked מִזְבֵּחַ (H4196)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1KI-13-P1",
+      "is_poetry": false,
+      "analytical": "And he cried against the altar by [the] word of YHWH and said, “Altar, altar! Thus says YHWH: Behold, a son is born [shall be born] to [the] house of David—Josiah [is] his name—and he will sacrifice upon you the priests of the high-places who burn-incense upon you, and bones of humankind they will burn upon you!”",
+      "literary": "He cried out against the altar by the word of Yahweh: “Altar, altar! Yahweh declares: A son shall be born to the house of David, named Josiah; upon you he shall slaughter the priests of the high places who burn incense here, and human bones shall be burned upon you.”",
+      "dynamic": "By the word of Yahweh, he cried out against the altar: “Altar, altar! This is what Yahweh says: A son will be born to the house of David, and his name will be Josiah. On you he will slaughter the priests of the high places who burn incense here, and human bones will be burned on you.”",
+      "exegetical_note": "Contains H3068 #2 and #3 of 18 (2× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). LEXICAL NOTES: (1) יֹאשִׁיָּהוּ (H2977) is the proper name Josiah (etymologically ‘Yahweh supports / heals’); (2) לְבֵית (בַּיִת H1004) means ‘to the house’ (not ‘between’). Dramatic apostrophe directly addresses the stone altar (‘Altar, altar!’) while ignoring Jeroboam himself. Niphal participle נוֹלָד (יָלַד H3205, literally ‘is being born’) functions as a prophetic present declaring future certainty roughly three centuries prior to Josiah’s exact fulfillment in 2 Kgs 23:15–20. Biting cultic irony uses Qal weqatal וְזָבַח (זָבַח H2076, ‘will slaughter/sacrifice’) for executing the illicit priests on their own altar, followed by impersonal plural יִשְׂרְפוּ (‘they will burn / shall be burned’; Swete LXX reads singular καύσει ‘he will burn’) with locked אָדָם (H120, ‘humankind / human’) — bone-burning permanently defiled a sanctuary (Num 19:16). Honors locked דָּבָר, מִזְבֵּחַ, כֹּהֵן, and בָּמָה."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1KI-13-P1",
+      "is_poetry": false,
+      "analytical": "And he gave on that day a portent [sign], saying, “This [is] the portent which YHWH has spoken: Behold, the altar is torn-apart, and the fat-ashes which [are] upon it shall be poured-out!”",
+      "literary": "That very day he delivered a portent, declaring, “This is the portent Yahweh has spoken: See, the altar is split apart, and the fat-soaked ashes upon it shall spill out.”",
+      "dynamic": "That same day he announced a miraculous sign: “This is the sign that Yahweh has declared: Look, the altar will split apart, and the ashes on it will spill out.”",
+      "exegetical_note": "Contains H3068 #4 of 18 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Copulative Qatal וְנָתַן (‘and he gave’) functions in narrative past sequence (compare GKC §112pp; Swete LXX translates mechanically as future δώσει). Noun מוֹפֵת (H4159, ‘portent / miraculous sign,’ Swete τέρας, shifting the second occurrence to ῥῆμα ‘word’) guarantees the distant Josiah prophecy through an immediate physical marvel. Niphal נִקְרָע (קָרַע H7167, ‘is torn/split apart’) + וְנִשְׁפַּךְ (שָׁפַךְ H8210, ‘shall be poured out’) picture the masonry splitting and הַדֶּשֶׁן (H1880, ‘fat-soaked sacrificial ashes,’ Swete ἡ πιότης ‘the fatness’) spilling onto the ground. Honors locked מִזְבֵּחַ (H4196)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1KI-13-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass when the king heard [the] word of the man of God which he had cried against the altar in Bethel, that Jeroboam stretched-out his hand from upon the altar, saying, “Seize him!” And his hand which he had stretched-out against him withered [dried-up], and he was not able to bring it back to himself.",
+      "literary": "When the king heard the word of the man of God that he had cried out against the altar at Bethel, Jeroboam stretched forth his hand from the altar, saying, “Seize him!” Immediately the hand he had stretched out against him withered rigid, so that he could not draw it back to himself.",
+      "dynamic": "When King Jeroboam heard the message the man of God had shouted against the altar at Bethel, he pointed his hand out from the altar and ordered, “Arrest him!” Instantly the hand he stretched out against the prophet withered stiff, and he could not pull it back.",
+      "exegetical_note": "Contains H430 #2 of 17 (הָאֱלֹהִים, ‘God’). Qal wayyiqtol וַתִּיבַשׁ (יָבֵשׁ H3001, ‘dried up / withered / grew rigid’; Swete LXX ἐξηράνθη) depicts instantaneous paralysis freezing the royal arm in mid-gesture as a sign of Yahweh’s immediate judgment against an assault on his messenger (compare Zech 11:17). Imperative תִּפְשֻׂהוּ (תָּפַשׂ H8610, ‘seize/grasp him’) and Hiphil inf. const. לַהֲשִׁיבָהּ (‘to bring it back,’ שׁוּב H7725) frame the reversal of royal power. Honors locked מֶלֶךְ, שָׁמַע, דָּבָר, and מִזְבֵּחַ."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1KI-13-P1",
+      "is_poetry": false,
+      "analytical": "And the altar was torn-apart, and the fat-ashes were poured-out from the altar, according-to the portent which the man of God had given by [the] word of YHWH.",
+      "literary": "The altar too was split apart, and the ashes poured out from the altar, according to the portent that the man of God had given by the word of Yahweh.",
+      "dynamic": "At the same moment, the altar split apart and its ashes spilled out, exactly according to the sign the man of God had given by the word of Yahweh.",
+      "exegetical_note": "Contains H3068 #5 of 18 (YHWH / Yahweh) and H430 #3 of 17 (God). Immediate exact fulfillment of the portent announced in v. 3, repeating נִקְרָע (‘torn apart’), וַיִּשָּׁפֵךְ הַדֶּשֶׁן (‘and the fat-ashes poured out’), מוֹפֵת (‘portent/sign’), and the chapter’s keynote refrain בִּדְבַר יְהוָה (‘by the word of Yahweh’). Honors locked מִזְבֵּחַ (H4196, 2×) and דָּבָר (H1697)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1KI-13-P1",
+      "is_poetry": false,
+      "analytical": "Then the king answered and said to the man of God, “Entreat, please, [the] face of YHWH your God and pray on-behalf-of me, that my hand may return to me.” So the man of God entreated [the] face of YHWH, and [the] hand of the king returned to him and became as at the first.",
+      "literary": "Then the king answered the man of God, “Please entreat the favor of Yahweh your God, and pray for me, that my hand may be restored to me.” So the man of God entreated the favor of Yahweh, and the king’s hand was restored and became as it was before.",
+      "dynamic": "Then the king pleaded with the man of God, “Please entreat the favor of Yahweh your God and pray for me, so that my hand may be restored!” So the man of God interceded with Yahweh, and the king’s hand was restored, becoming completely normal again.",
+      "exegetical_note": "Contains H3068 #6 and #7 of 18 (2× יְהוָה: YHWH / Yahweh) and H430 #4, #5, and #6 of 17 (3× אֱלֹהִים: ‘God’). LEXICAL NOTES: (1) וַיַּעַן derives from עָנָה I (H6030, ‘answered / responded,’ not ‘dwell’); (2) Piel imperative חַל and wayyiqtol וַיְחַל derive from חָלָה II (H2470, ‘entreat the favor of / implore,’ literally ‘soften the face of’; Swete LXX δεήθητι / ἐδεήθη; distinct from homograph חָלָה I ‘be weak / sick’); (3) בַּעֲדִי derives from בְּעַד (H1157, ‘on behalf of / for me’). Tellingly, Jeroboam says ‘Yahweh your God’ rather than ‘my God.’ Note Swete LXX omits the Hithpael clause וְהִתְפַּלֵּל בַּעֲדִי (‘and pray for me’). Honors locked מֶלֶךְ (H4428, 2×)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1KI-13-P1",
+      "is_poetry": false,
+      "analytical": "And the king spoke to the man of God, “Come with me homeward and sustain [refresh] yourself, and let me give to you a gift.”",
+      "literary": "Then the king spoke to the man of God, “Come home with me and take refreshment, and let me give you a gift.”",
+      "dynamic": "Then the king invited the man of God, “Come home with me for a meal to refresh yourself, and I will give you a generous gift.”",
+      "exegetical_note": "Contains H430 #7 of 17 (הָאֱלֹהִים, ‘God’). Directional noun הַבַּיְתָה (בַּיִת H1004 + directional he) means ‘to the house / homeward’ (not ‘between’). Two lengthened imperatives בֹּאָה (‘come!’) and וּסְעָדָה (סָעַד H5582, ‘sustain/refresh yourself [with food],’ compare Gen 18:5; Judg 19:5; Swete LXX ἀρίστησον ‘dine’) plus cohortative וְאֶתְּנָה (‘let me give’) and מַתָּת (H4991, ‘gift / reward’) represent an attempt to win over or neutralize the uncompromising prophet through royal patronage. Honors locked מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1KI-13-P1",
+      "is_poetry": false,
+      "analytical": "But the man of God said to the king, “Even if you give to me half of your house, I will not go-in with you, and I will not eat bread and I will not drink water in this place;",
+      "literary": "But the man of God replied to the king, “Even were you to give me half of your house, I would not accompany you; neither will I eat bread nor drink water in this place;",
+      "dynamic": "But the man of God answered the king, “Even if you offered me half your palace, I would not go with you, nor would I eat bread or drink water in this place,",
+      "exegetical_note": "Contains H430 #8 of 17 (הָאֱלֹהִים, ‘God’). GRAMMATICAL NOTE: Preposition עִמָּךְ (‘with you,’ addressed directly to King Jeroboam) is a pausal second-person masculine singular form (2ms, matching 2ms תִּתֶּן and 2ms בֵיתֶךָ, not feminine singular despite its pausal vocalization). Noun בֵיתֶךָ (בַּיִת H1004) means ‘your house / palace.’ Refusing table fellowship in Bethel (‘this place,’ הַמָּקוֹם הַזֶּה) dramatizes total covenantal severance from Jeroboam’s defiled sanctuary (compare Balaam’s hyperbolic phrase in Num 22:18). Honors locked מֶלֶךְ (H4428). Direct speech continues into v. 9."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1KI-13-P1",
+      "is_poetry": false,
+      "analytical": "for thus he commanded me by [the] word of YHWH, saying, ‘You shall not eat bread, and you shall not drink water, and you shall not return by the way which you went.’”",
+      "literary": "for so was I charged by the word of Yahweh, saying, ‘You shall eat no bread and drink no water, nor shall you return by the road by which you came.’”",
+      "dynamic": "because this is what I was commanded by the word of Yahweh: ‘You must not eat bread or drink water there, and you must not go back by the same road you came.’”",
+      "exegetical_note": "Contains H3068 #8 of 18 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Adverb כֵן (H3651) carries its standard sense ‘so / thus.’ Impersonal/unexpressed subject on Piel Qatal צִוָּה אֹתִי בִּדְבַר יְהוָה (‘he commanded me / it was commanded me by the word of Yahweh’; Swete LXX makes Κύριος the explicit subject: ἐνετείλατό μοι ἐν λόγῳ Κύριος) introduces the crystal-clear threefold divine mandate: no bread, no water, and no return by the outbound road (preventing lingering or entanglement in Bethel). Honors locked דָּבָר (H1697)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1KI-13-P1",
+      "is_poetry": false,
+      "analytical": "So he went by another way, and he did not return by the way by which he had come to Bethel.",
+      "literary": "So he departed by another road and did not return by the road on which he had come to Bethel.",
+      "dynamic": "So he left by a different road and did not return along the route he had taken to Bethel.",
+      "exegetical_note": "Common-gender noun דֶּרֶךְ (‘way / road,’ H1870) takes masculine adjective אַחֵר (‘another’) in the first clause and feminine resumptive suffix בָהּ (‘by it’) in the second. Closes the opening scene with the man of God in full, uncompromised obedience — setting up the devastating reversal of vv. 11–24."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "Now one old prophet [was] dwelling in Bethel; and his son came and recounted to him all the deed which the man of God had done that day in Bethel—the words which he had spoken to the king—and they recounted them to their father.",
+      "literary": "Now an aged prophet lived in Bethel. One of his sons came and told him every deed the man of God had done that day in Bethel; the words he had spoken to the king, they also recounted to their father.",
+      "dynamic": "Now an elderly prophet was living in Bethel. One of his sons came and reported everything the man of God had done in Bethel that day, and his sons also repeated to their father the words he had spoken to the king.",
+      "exegetical_note": "WLC paragraph start (second of 4 in ch. 13). Contains H430 #9 of 17 (הָאֱלֹהִים, ‘God’). NOTABLE NUMBER SHIFT IN MT: MT opens with singular וַיָּבוֹא בְנוֹ וַיְסַפֶּר־לוֹ (‘and his son came and recounted to him’) and closes with plural וַיְסַפְּרוּם לַאֲבִיהֶם (‘and they recounted them to their father,’ anticipating plural בָּנָיו in vv. 12–13 — portraying one son reporting first and his brothers joining in to recount the oracle). Swete LXX harmonizes the opening to plural οἱ υἱοὶ αὐτοῦ (‘his sons’) and curiously translates the closing clause as καὶ ἐπέστρεψαν τὸ πρόσωπον τοῦ πατρὸς αὐτῶν (‘and they turned the face of their father’). Honors locked עָשָׂה (H6213), דָּבָר (H1697), and מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "And their father spoke to them, “Which way did he go?” Now his sons had seen the way which the man of God who came from Judah had gone.",
+      "literary": "Their father asked them, “Which road did he take?” Now his sons had seen the road by which the man of God who came from Judah had gone.",
+      "dynamic": "Their father asked, “Which way did he head?” His sons had noted the road taken by the man of God who had come from Judah.",
+      "exegetical_note": "Contains H430 #10 of 17 (הָאֱלֹהִים, ‘God’). VOCALIZATION CRUX (QAL VS. HIPHIL): Masoretic WLC vocalizes וַיִּרְאוּ as Qal wayyiqtol of רָאָה (H7200, ‘and his sons saw / had seen the way’), whereas Swete LXX (καὶ δεικνύουσιν αὐτῷ, ‘and they showed him’) and several ancient versions vocalize the identical consonants as Hiphil וַיַּרְאוּ (‘and his sons showed [him] the way’). Primary tiers faithfully follow MT WLC’s Qal pointing while noting the Hiphil alternative. Interrogative אֵי־זֶה (‘which?’) introduces the old prophet’s fateful pursuit."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "And he said to his sons, “Saddle for me the donkey.” So they saddled for him the donkey, and he rode upon it.",
+      "literary": "He said to his sons, “Saddle the donkey for me.” So they saddled the donkey for him, and he rode upon it.",
+      "dynamic": "So he told his sons, “Get the donkey saddled for me.” They saddled it for him, and he climbed on",
+      "exegetical_note": "Verb חָבַשׁ (H2280, ‘bind / girth / saddle’) denotes strapping a riding blanket or pack-saddle onto the donkey (חֲמוֹר H2543, ‘donkey’). Note that MT omits direct-object marker אֶת before הַחֲמוֹר here (compare v. 27 where אֶת־הַחֲמוֹר appears)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "And he went after the man of God, and he found him sitting under the terebinth; and he said to him, “Are you the man of God who came from Judah?” And he said, “I [am].”",
+      "literary": "He went after the man of God and found him seated beneath the terebinth. He asked him, “Are you the man of God who came from Judah?” And he replied, “I am.”",
+      "dynamic": "and rode after the man of God. He found him sitting under a terebinth tree and asked him, “Are you the man of God who came from Judah?” He replied, “I am.”",
+      "exegetical_note": "Contains H430 #11 and #12 of 17 (2× הָאֱלֹהִים, ‘God’). Articular הָאֵלָה (אֵלָה H424, ‘the terebinth,’ Swete LXX ὑπὸ δρῦν ‘under an oak’) denotes a prominent landmark tree along the southern road out of Bethel. Narratively, finding the prophet paused and resting under the tree foreshadows his vulnerability to delay and deception. Interrogative particle הֲ prefixed to אַתָּה elicits the crisp one-word reply אָנִי (‘I [am]’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "Then he said to him, “Go with me homeward and eat bread.”",
+      "literary": "Then he said to him, “Come with me to my house and eat bread.”",
+      "dynamic": "Then the old prophet said to him, “Come home with me and share a meal.”",
+      "exegetical_note": "Directional noun הַבָּיְתָה (בַּיִת H1004 + directional he) means ‘to the house / homeward’ (Swete LXX omits this phrase, reading Δεῦρο μετ᾽ ἐμοῦ καὶ φάγε ἄρτον). Notice how the old prophet’s invitation mirrors Jeroboam’s earlier test in v. 7 almost word for word, now couched in prophetic hospitality rather than royal bribery."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “I am not able to return with you or to go-in with you, and I will not eat bread and I will not drink water with you in this place;",
+      "literary": "He replied, “I may neither return with you nor enter with you; I will eat no bread and drink no water with you in this place;",
+      "dynamic": "He answered, “I cannot turn back and go home with you, nor can I eat bread or drink water with you in this place,",
+      "exegetical_note": "GRAMMATICAL NOTE: Both occurrences of pausal אִתָּךְ (‘with you’) are second-person masculine singular forms addressed to the old male prophet of Bethel (not feminine singular despite their pausal vocalization), standing directly alongside non-pausal masculine אִתְּךָ (‘with you’) later in the same verse. Note Swete LXX omits the second infinitival phrase וְלָבוֹא אִתָּךְ (‘or to go in with you’). Direct speech continues into v. 17."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "for a word [came] to me by [the] word of YHWH: ‘You shall not eat bread and you shall not drink water there; you shall not return to go by the way by which you went.’”",
+      "literary": "for a word came to me by the word of Yahweh: ‘You shall eat no bread and drink no water there, nor turn back to travel the road by which you came.’”",
+      "dynamic": "for a message came to me by the word of Yahweh: ‘You must not eat bread or drink water there, and you must not return by the road you came.’”",
+      "exegetical_note": "Contains H3068 #9 of 18 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Nominal clause כִּי־דָבָר אֵלַי בִּדְבַר יְהוָה (literally ‘for a word [was] to me by the word of YHWH,’ honoring locked דָּבָר H1697 twice) emphasizes the unmistakable clarity of his divine commission (some grammarians conjecture Pual vocalization דֻּבַּר ‘it was spoken,’ while Swete LXX harmonizes back to the wording of v. 9: οὕτως ἐντέταλταί μοι). The prophet’s own mouth proves he knew every syllable of the command just moments before yielding."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "And he said to him, “I also [am] a prophet like you, and an angel [messenger] spoke to me by [the] word of YHWH, saying, ‘Bring him back with you to your house that he may eat bread and drink water.’” He lied to him.",
+      "literary": "He said to him, “I too am a prophet like you, and an angel spoke to me by the word of Yahweh, saying, ‘Bring him back with you to your house, that he may eat bread and drink water.’” He lied to him.",
+      "dynamic": "The old prophet replied, “I too am a prophet just like you, and an angel spoke to me by the word of Yahweh, saying, ‘Bring him back with you to your house so he can eat bread and drink water.’” He was lying to him.",
+      "exegetical_note": "Contains H3068 #10 of 18 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Noun בֵּיתֶךָ (בַּיִת H1004) means ‘your house’ (not ‘between’). Asyndetic Piel Qatal כִּחֵשׁ לוֹ (כָּחַשׁ H3584, ‘He lied to him,’ bare without conjunction וְ; Swete LXX softens the jolt slightly by adding καί) lands like a thunderbolt at the close of the verse. Notice the crucial theological test: the Judean prophet had received a direct word from Yahweh, yet accepted a secondhand claim via an ‘angel/messenger’ (מַלְאָךְ H4397) that directly contradicted God’s prior revelation (compare Deut 13:1–5). Honors locked דָּבָר (H1697)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "So he returned with him, and he ate bread in his house and drank water.",
+      "literary": "So he turned back with him, ate bread in his house, and drank water.",
+      "dynamic": "So the Judean prophet went back with him, ate bread inside his house, and drank water.",
+      "exegetical_note": "Stark seven-token narration systematically reverses every element of the prohibition in vv. 9 and 17: returned (וַיָּשָׁב), ate bread (וַיֹּאכַל לֶחֶם), and drank water (וַיֵּשְׁתְּ מָיִם). Noun בְּבֵיתוֹ (בַּיִת H1004) means ‘in his house’ (not ‘between’). Swete LXX reads active transitive ἐπέστρεψεν αὐτόν (‘and he brought him back,’ making the old prophet the subject of the first verb)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass [while] they [were] sitting at the table, that [the] word of YHWH came to the prophet who had brought him back;",
+      "literary": "And while they were seated at the table, the word of Yahweh came to the prophet who had brought him back.",
+      "dynamic": "While they were still seated at the table, the word of Yahweh came to the prophet who had persuaded him to turn back,",
+      "exegetical_note": "Contains H3068 #11 of 18 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Sharpest irony of the entire narrative: the genuine word of Yahweh (דְּבַר־יְהוָה, locked דָּבָר H1697) breaks into the meal through the very mouth of the deceiver (‘the prophet who had brought him back,’ Hiphil Qatal הֱשִׁיבוֹ from שׁוּב H7725) — proving that Yahweh’s word cannot be manipulated even by an unfaithful prophet. Note Swete LXX omits אֶל־הַשֻּׁלְחָן (‘at the table,’ שֻׁלְחָן H7979)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "and he cried to the man of God who had come from Judah, saying, “Thus says YHWH: Because you have rebelled-against [the] mouth of YHWH and have not kept the commandment which YHWH your God commanded you,",
+      "literary": "He cried out to the man of God from Judah, “Yahweh declares: Because you have rebelled against the mouth of Yahweh and have not kept the commandment Yahweh your God charged you with,",
+      "dynamic": "and he cried out to the man of God who had come from Judah: “This is what Yahweh says: Because you have defied the word of Yahweh and failed to keep the command that Yahweh your God gave you,",
+      "exegetical_note": "WLC paragraph start (third of 4 in ch. 13). Contains H3068 #12, #13, and #14 of 18 (3× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV) and H430 #13 and #14 of 17 (2× אֱלֹהִים: ‘God’). Compound conjunction יַעַן כִּי (‘because / inasmuch as’) introduces classic covenant-rebellion indictment language: מָרִיתָ פִּי יְהוָה (מָרָה H4784 + פֶּה H6310, ‘rebelled against the mouth/word of Yahweh,’ compare Num 20:24; Deut 1:26; 1 Sam 12:14–15; Swete LXX παρεπίκρανας τὸ ῥῆμα Κυρίου). Honors locked lemmas שָׁמַר (H8104, ‘kept’) and מִצְוָה (H4687, ‘commandment’). Direct oracle continues into v. 22."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "but you returned and ate bread and drank water in the place of which he spoke to you, ‘Do not eat bread and do not drink water,’ your corpse shall not come to [the] tomb of your fathers.”",
+      "literary": "but turned back and ate bread and drank water in the place of which he spoke to you, ‘Eat no bread and drink no water,’ your corpse shall not enter the tomb of your fathers.”",
+      "dynamic": "but instead turned back to eat bread and drink water in the very place where he told you, ‘Eat no bread and drink no water,’ your dead body will not be laid in the tomb of your ancestors.”",
+      "exegetical_note": "GRAMMATICAL NOTE: Form וְאַל־תֵּשְׁתְּ (from שָׁתָה H8354) is second-person masculine singular jussive, parallel to אַל־תֹּאכַל (‘do not eat ... and do not drink’); it should not be parsed as third-person masculine singular. Noun נְבֵלָה (H5038, ‘corpse / dead body,’ Swete LXX τὸ σῶμά σου) recurs 7× across vv. 22–30 as a grim refrain. Exclusion from the ancestral burial place (קֶבֶר אֲבֹתֶיךָ, H6913) carried severe covenantal disgrace in ancient Israel and functions as a sobering warning of judgment upon disobedient Israel as a whole."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass after his eating bread and after his drinking, that he saddled for him the donkey—for the prophet whom he had brought back.",
+      "literary": "After he had eaten bread and drunk, he saddled the donkey for him—for the prophet whom he had brought back.",
+      "dynamic": "After the man of God had finished eating and drinking, the old prophet saddled the donkey for the prophet he had brought back.",
+      "exegetical_note": "Clarifying apposition לוֹ ... לַנָּבִיא אֲשֶׁר הֱשִׁיבוֹ (‘for him — for the prophet whom he had brought back’) resolves ambiguity over who saddled the donkey for whom, while notably conferring the title הַנָּבִיא (‘the prophet’) on the Judean man of God for the first time. Noun הַחֲמוֹר (H2543) means ‘the donkey.’ Swete LXX streamlines the ending to καὶ ἐπέστρεψεν καὶ ἀπῆλθεν (‘and he turned back and departed’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "And he went, and a lion found [met] him on the road and put him to death; and his corpse was flung on the road, while the donkey [was] standing beside it, and the lion [was] standing beside the corpse.",
+      "literary": "When he departed, a lion encountered him along the road and slew him; and his corpse lay cast upon the road, with the donkey standing beside it and the lion standing beside the corpse.",
+      "dynamic": "As he set out on his way, a lion met him on the road and killed him. His corpse lay sprawled on the road, with the donkey standing beside it and the lion standing right next to the body.",
+      "exegetical_note": "Uncanny supernatural tableau: Hiphil וַיְמִיתֵהוּ (מוּת H4191, ‘put him to death’) and Hophal participle מֻשְׁלֶכֶת (שָׁלַךְ H7993, ‘flung / cast down’) are juxtaposed with two calm participial clauses using preposition אֵצֶל (H681, ‘beside’). Neither fleeing prey (the donkey) nor ravenous predator (the lion) acts by natural instinct — proving beyond doubt that the lion executed an unmistakable sentence from Yahweh."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "And behold, men [were] passing-by, and they saw the corpse flung on the road and the lion standing beside the corpse; and they came and spoke [of it] in the city where the old prophet [was] dwelling.",
+      "literary": "Presently, men passing by saw the corpse cast upon the road and the lion standing beside the corpse; they came into the city where the aged prophet lived and reported what they had seen.",
+      "dynamic": "Soon travelers passing along the road saw the corpse lying there with the lion standing beside it, and they went and reported the news in the town where the old prophet lived.",
+      "exegetical_note": "Vivid eyewitness confirmation through וְהִנֵּה (‘And behold!’) + active participle עֹבְרִים (‘passing by,’ עָבַר H5674). Preposition אֵצֶל (H681) means ‘beside.’ Note Swete LXX shifts from σῶμα (‘body,’ v. 24) to θνησιμαῖον (‘carcass / corpse’) in this verse."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "And when the prophet who had brought him back from the road heard, he said, “It [is] the man of God who rebelled-against [the] mouth of YHWH! Therefore YHWH gave him to the lion, and it broke [tore] him and put him to death, according-to [the] word of YHWH which he spoke to him.”",
+      "literary": "When the prophet who had brought him back from the road heard it, he said, “It is the man of God who rebelled against the mouth of Yahweh! Therefore Yahweh delivered him to the lion, which tore him and slew him, according to the word of Yahweh that he had spoken to him.”",
+      "dynamic": "When the prophet who had lured him off his road heard about it, he said, “That is the man of God who defied the word of Yahweh! So Yahweh handed him over to the lion, which mauled him and killed him, just as Yahweh had warned him.”",
+      "exegetical_note": "Contains H3068 #15, #16, and #17 of 18 (3× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV) and H430 #15 of 17 (הָאֱלֹהִים, ‘God’). Echoes the exact idiom of v. 21: מָרָה אֶת־פִּי יְהוָה (‘rebelled against the mouth of Yahweh’). Verb וַיִּשְׁבְּרֵהוּ (שָׁבַר H7665, ‘broke / mauled / crushed,’ compare v. 28) vividly describes a lion’s lethal strike. Honors locked שָׁמַע (H8085) and דָּבָר (H1697). MAJOR SWETE LXX OMISSION: Swete 3 Kgs 13:26 ends immediately after παρεπίκρανε τὸ ῥῆμα Κυρίου (‘rebelled against the word of the Lord’), omitting the entire second half of v. 26 as well as all of v. 27."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "And he spoke to his sons, saying, “Saddle for me the donkey.” And they saddled [it].",
+      "literary": "Then he spoke to his sons, saying, “Saddle the donkey for me.” And they saddled it.",
+      "dynamic": "He asked his sons, “Get the donkey saddled for me,” and they did so.",
+      "exegetical_note": "Verbal echo of v. 13 (now adding direct-object marker אֶת before הַחֲמוֹר, H2543 ‘the donkey’). SWETE LXX ABSENCE: This is the sole verse in ch. 13 with no corresponding Greek text in Swete 3 Kingdoms (Codex Vaticanus [B]), which jumps directly from 13:26a to 13:28."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "And he went and found his corpse flung on the road, and [the] donkey and the lion standing beside the corpse; the lion had not eaten the corpse, and it had not broken [torn] the donkey.",
+      "literary": "He went out and found his corpse cast upon the road, with the donkey and the lion standing beside the corpse; the lion had neither devoured the corpse nor mauled the donkey.",
+      "dynamic": "He went out and found the dead body sprawled on the road, with both the donkey and the lion standing beside it—yet the lion had not eaten the body or harmed the donkey.",
+      "exegetical_note": "Noun חֲמוֹר (H2543, 2×) means ‘donkey’ and preposition אֵצֶל (H681) means ‘beside.’ Note that וַחֲמוֹר (‘and [the] donkey’) lacks the definite article in MT (unlike v. 24 and the end of v. 28; Swete LXX supplies articular ὁ ὄνος), though context clearly identifies the specific donkey of vv. 23–24. Two stark negated Qatals (לֹא־אָכַל ... וְלֹא שָׁבַר) seal the supernatural proof that compelled the old prophet to believe the Bethel oracle completely (vv. 31–32)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "And the prophet lifted-up [the] corpse of the man of God and laid him upon the donkey and brought him back; and he came to [the] city of the old prophet to mourn and to bury him.",
+      "literary": "The prophet lifted up the corpse of the man of God, laid it upon the donkey, and brought it back; and he came to the city of the aged prophet to mourn over him and to bury him.",
+      "dynamic": "The prophet picked up the body of the man of God, loaded it onto the donkey, and brought it back to his own town to mourn and bury him.",
+      "exegetical_note": "Contains H430 #16 of 17 (הָאֱלֹהִים, ‘God’). Subtle grammatical shift moves from feminine נִבְלַת (‘corpse of’) to masculine pronominal suffixes on וַיַּנִּחֵהוּ (‘laid him,’ Hiphil of נוּחַ/יָנַח H3240), וַיְשִׁיבֵהוּ (‘brought him back’), and וּלְקָבְרוֹ (‘to bury him’) — personalizing the dead messenger in grief. Phrase אֶל־עִיר הַנָּבִיא הַזָּקֵן (‘to the city of the old prophet,’ i.e., his own city of Bethel) reflects repetitive Hebrew narrative style; Swete LXX trims to εἰς τὴν πόλιν and shifts ὁ προφήτης to open v. 30."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "And he laid his corpse in his [own] tomb, and they mourned over him: “Alas, my brother!”",
+      "literary": "He laid the corpse in his own tomb, and they lamented over him: “Alas, my brother!”",
+      "dynamic": "He placed the body in his own tomb, and they wept over him, crying, “Oh, my brother!”",
+      "exegetical_note": "Interjection הוֹי אָחִי (‘Alas, my brother!’ H1945 + H251; Swete LXX Οὐαὶ ἀδελφέ) is the classic Israelite funeral lament formula (compare Jer 22:18; 34:5), here laden with poignant remorse from the man whose lie caused his fellow prophet’s death. Laying the Judean prophet in his own rock-cut tomb (קֶבֶר H6913) fulfills v. 22’s sentence (‘not to the tomb of your fathers’) while simultaneously preparing for 2 Kgs 23:17–18."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass after his burying him, that he said to his sons, saying, “At my death, then you shall bury me in the tomb in which the man of God [is] buried; beside his bones lay my bones,",
+      "literary": "After he had buried him, he spoke to his sons, saying, “When I die, bury me in the tomb where the man of God is buried; lay my bones beside his bones,",
+      "dynamic": "After the burial, he told his sons, “When I die, bury me inside this same tomb where the man of God rests. Place my bones right next to his,",
+      "exegetical_note": "Contains H430 #17 of 17 (הָאֱלֹהִים, ‘God’). Preposition אֵצֶל (H681) means ‘beside.’ Weqatal וּקְבַרְתֶּם (‘then you shall bury’) after temporal בְּמוֹתִי (‘at my death’) conveys solemn testamentary imperative, reinforced by fronted אֵצֶל עַצְמֹתָיו (‘beside his bones’). SWETE LXX ADDITION: Swete 3 Kgs 13:31 explicitly adds a purpose clause at the end — ἵνα σωθῶσι τὰ ὀστᾶ μοῦ μετὰ τῶν ὀστῶν αὐτοῦ (‘so that my bones may be saved with his bones’) — anticipating Josiah’s exact sparing of the shared tomb in 2 Kgs 23:17–18. Speech continues into v. 32."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "1KI-13-P2",
+      "is_poetry": false,
+      "analytical": "for surely it will come-to-pass, the word which he cried by [the] word of YHWH against the altar which [is] in Bethel, and against all [the] houses of the high-places which [are] in [the] cities of Samaria.”",
+      "literary": "for the word he proclaimed by the word of Yahweh against the altar in Bethel, and against every shrine of the high places in the cities of Samaria, will surely be fulfilled.”",
+      "dynamic": "because the message he proclaimed by the word of Yahweh against the altar at Bethel and against all the high-place shrines in the towns of Samaria will surely come true.”",
+      "exegetical_note": "Contains H3068 #18 of 18 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Infinitive absolute intensification הָיֹה יִהְיֶה (‘coming-to-pass it shall come to pass,’ i.e., ‘shall surely come to pass’; Swete LXX γινόμενον ἔσται) seals the narrative’s central lesson: Yahweh’s spoken word stands irrevocably. Honors locked lemmas דָּבָר (H1697, 2×), מִזְבֵּחַ (H4196), and בָּמָה (H1116), and overrides ‘between’ on בָּתֵּי (‘houses/shrines’). HISTORICAL NOMENCLATURE NOTE: Since King Omri does not found the city of Samaria (שֹׁמְרוֹן H8111) until several decades later (1 Kgs 16:24), ‘the cities of Samaria’ reflects the narrator’s later geopolitical terminology for the entire northern kingdom/province (echoing 2 Kgs 23:19)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "1KI-13-P3",
+      "is_poetry": false,
+      "analytical": "After this thing Jeroboam did not turn from his evil way, but he turned-again and made from [the] ends [all-ranks] of the people priests of high-places; whoever desired, he would fill his hand [ordain him], and he would become [one of the] priests of high-places.",
+      "literary": "After this event Jeroboam did not turn from his evil way, but once again appointed priests of the high places from every rank of the people; whoever wished, he consecrated to serve as a priest of the high places.",
+      "dynamic": "Even after this event, Jeroboam did not turn back from his evil ways. Instead, he once again appointed priests for the high places from every segment of the population; anyone who wanted to become a priest of the high places, he consecrated for the office.",
+      "exegetical_note": "WLC paragraph start (fourth of 4 in ch. 13). Masterful wordplay on שׁוּב (H7725): Jeroboam לֹא־שָׁב (‘did not turn/repent’) from his evil way (locked רַע H7451), yet וַיָּשָׁב וַיַּעַשׂ (‘turned again and made,’ verbal hendiadys meaning ‘resumed appointing’). Repeats מִקְצוֹת הָעָם (‘from all ranks of the people,’ compare 12:31; הָעָם means ‘the people’). Technical priestly ordination idiom יְמַלֵּא אֶת־יָדוֹ (Piel Yiqtol of מָלֵא H4390, literally ‘he would fill his hand,’ compare Exod 28:41; 29:9; Lev 8:33; Judg 17:5) denotes consecrating someone to priestly office. Note irregular number agreement in singular וִיהִי followed by plural predicate כֹּהֲנֵי בָמוֹת (‘and he would become [one of the] priests of high places’; Swete LXX smooths to singular ἱερεὺς εἰς τὰ ὑψηλά). Honors locked דָּבָר, עָשָׂה, כֹּהֵן (2×), and בָּמָה (2×)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "1KI-13-P3",
+      "is_poetry": false,
+      "analytical": "And it became, in this thing, [the] sin of [the] house of Jeroboam, even to blot-out and to destroy [it] from upon [the] face of the ground.",
+      "literary": "And this matter became the sin of the house of Jeroboam, to blot it out and destroy it from upon the face of the ground.",
+      "dynamic": "This matter became the sin of the house of Jeroboam, leading to its utter eradication and destruction from the face of the earth.",
+      "exegetical_note": "Honors locked lemmas דָּבָר (H1697), חַטָּאת (H2403, ‘sin’), and אֲדָמָה (H127, ‘ground / earth’), with בֵּית (בַּיִת H1004) denoting ‘house / dynasty.’ Syntactically, בַּדָּבָר הַזֶּה uses prepositional בְּ idiomatically as subject or cause (‘in/by this matter it became’; Swete LXX renders without preposition τὸ ῥῆμα τοῦτο, matching 12:30). Paired Hiphil infinitives וּלְהַכְחִיד (כָּחַד H3582, ‘to efface / blot out / cut off’) and וּלְהַשְׁמִיד (שָׁמַד H8045, ‘to annihilate / destroy’) pronounce total dynastic extinction, fulfilled ruthlessly under Baasha in 1 Kgs 15:29."
+    }
+  ]
+}

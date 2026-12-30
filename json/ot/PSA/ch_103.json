@@ -1,0 +1,233 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 103,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-103-P1",
+      "title": "Summoning the Soul to Bless Yahweh for His Personal Benefits",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "PSA-103-P2",
+      "title": "Yahweh’s Sinai Compassion and Fatherly Forgiveness",
+      "start_verse": 6,
+      "end_verse": 14
+    },
+    {
+      "id": "PSA-103-P3",
+      "title": "Human Transience and Yahweh’s Everlasting Steadfast Love",
+      "start_verse": 15,
+      "end_verse": 18
+    },
+    {
+      "id": "PSA-103-P4",
+      "title": "Cosmic Benediction from Yahweh’s Heavenly Throne",
+      "start_verse": 19,
+      "end_verse": 22
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-103-P1",
+      "is_poetry": true,
+      "analytical": "Of David.\nBless, my soul, YHWH,\nand all my inward-parts, [the] name of his holiness!",
+      "literary": "Of David.\nBless Yahweh, my soul,\nand all that is deep within me, bless his holy name!",
+      "dynamic": "A psalm of David.\nBless Yahweh, my soul,\nand let every fiber of my being bless his holy name!",
+      "exegetical_note": "Masoretic paragraph start; Category B inline-heading poetic verse (MT 103:1–22 = EV 103:1–22 1:1, with English versions placing לְדָוִד above v. 1; Swete 102:1–22 aligns 1:1 with MT: Τῷ Δαυείδ. Εὐλόγει ἡ ψυχή μου τὸν κύριον, καὶ πάντα τὰ ἐντός μου τὸ ὄνομα τὸ ἅγιον αὐτοῦ.). WLC marks a Masoretic paseq after לְדָוִד. Second Davidic psalm in Book IV (paired with Ps 104 by the identical inclusio בָּרֲכִי נַפְשִׁי אֶת־יְהוָה, Ps 103:1, 22; 104:1, 35) and containing 11 occurrences of יְהוָה (H3068: vv. 1, 2, 6, 8, 13, 17, 19, 20, 21, 22 [2×]). Feminine singular Piel imperative בָּרֲכִי (בָּרַךְ ‘bless,’ H1288) addresses feminine נַפְשִׁי (‘my soul/living self,’ H5315), paralleled by plural קְרָבַי (‘my inward parts,’ H7130, the sole plural occurrence of קֶרֶב in the OT)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-103-P1",
+      "is_poetry": true,
+      "analytical": "Bless, my soul, YHWH,\nand do not forget all his dealings [benefits]—",
+      "literary": "Bless Yahweh, my soul,\nand never let slip from mind all his gracious deeds—",
+      "dynamic": "Bless Yahweh, my soul,\nand do not forget a single one of his generous acts:",
+      "exegetical_note": "MT 103:2 = EV 103:2; Swete 102:2 (εὐλόγει ἡ ψυχή μου τὸν κύριον, καὶ μὴ ἐπιλανθάνου πάσας τὰς αἰνέσεις αὐτοῦ·). Second of 11 occurrences of יְהוָה (H3068). Repeats the feminine self-exhortation of v. 1 followed by 2fs jussive וְאַל־תִּשְׁכְּחִי (שָׁכַח ‘forget,’ H7911) governing כָּל־גְּמוּלָיו (‘all his dealings/benefits/gracious acts,’ H1576; cognate with verb גָּמַל in v. 10, contrasting what God gives generously with what our sins merit!)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-103-P1",
+      "is_poetry": true,
+      "analytical": "the-one forgiving all your iniquity,\nthe-one healing all your diseases,",
+      "literary": "the one who pardons all your iniquity,\nwho heals every one of your ailments,",
+      "dynamic": "He pardons all your guilt\nand brings healing to all your diseases.",
+      "exegetical_note": "MT 103:3 = EV 103:3; Swete 102:3 (τὸν εὐιλατεύοντα πάσαις ταῖς ἀνομίαις σου, τὸν ἰώμενον πάσας τὰς νόσους σου·). Opens a sweeping hymn of five articular participles (vv. 3–5) celebrating Yahweh’s benefits to the soul. First two of 6 genuine 2fs pronominal suffixes in vv. 3–5 addressing feminine נַפְשִׁי (‘my soul’), featuring poetic Aramaizing -ēkî / -āykî forms: עֲוֺנֵכִי (‘your iniquity,’ H5771) and תַּחֲלֻאָיְכִי (‘your diseases/ailments,’ H8463, cf. Deut 29:21). Qal active participle הַסֹּלֵחַ (סָלַח ‘pardon, forgive,’ H5545—a verb exclusively predicated of God in the OT!) pairs with הָרֹפֵא (רָפָא ‘heal,’ H7495, echoing Exod 15:26)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-103-P1",
+      "is_poetry": true,
+      "analytical": "the-one redeeming from [the] Pit your life,\nthe-one crowning you [with] steadfast-love and compassions,",
+      "literary": "who redeems your life from the Pit,\nwho crowns you with steadfast love and tender compassion,",
+      "dynamic": "He rescues your life from the Pit\nand wreaths your head with unfailing love and compassion.",
+      "exegetical_note": "MT 103:4 = EV 103:4; Swete 102:4 (τὸν λυτρούμενον ἐκ φθορᾶς τὴν ζωήν σου, τὸν στεφανοῦντά σε ἐν ἐλέει καὶ οἰκτειρμοῖς,). Third and fourth of 6 genuine 2fs Aramaizing suffixes addressing feminine נַפְשִׁי: חַיָּיְכִי (‘your life,’ H2416—never OSHB ‘kinsfolk’) and הַמְעַטְּרֵכִי (Piel participle of עָטַר ‘crown, encircle,’ H5849). Kinsman-redeemer participle הַגּוֹאֵל (גָּאַל ‘redeem,’ H1350) delivers from מִשַּׁחַת (‘from the Pit’ of death/underworld, H7845; Swete φθορᾶς). Covenant pair חֶסֶד (BDB חֶסֶד I ‘steadfast love,’ H2617—never homograph ‘shame/reproach’) and רַחֲמִים (‘compassion, tender mercies,’ intensive plural of רֶחֶם ‘womb,’ H7356) anchors the psalm’s central theme."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-103-P1",
+      "is_poetry": true,
+      "analytical": "the-one satisfying with the good your prime [ornament],\nrenews-itself like the eagle your youth.",
+      "literary": "who fills your prime with good things,\nso that your youth renews itself like the eagle’s.",
+      "dynamic": "He fills your whole life with what is good,\nso that your youthful vigor is restored like an eagle’s.",
+      "exegetical_note": "MT 103:5 = EV 103:5; Swete 102:5 (τὸν ἐμπιμπλῶντα ἐν ἀγαθοῖς τὴν ἐπιθυμίαν σου· ἀνακαινισθήσεται ὡς ἀετοῦ ἡ νεότης σου.). Fifth and sixth genuine 2fs suffixes addressing feminine נַפְשִׁי: עֶדְיֵךְ and Aramaizing נְעוּרָיְכִי (‘your youth,’ H5271). Lexical crux on עֶדְיֵךְ: BDB עֲדִי (H5716) means ‘ornament/adornment,’ used metaphorically for one’s ‘prime, vigor, or whole life’ (others link it to ‘mouth/appetite’ as in Ps 32:9 or Aramaic/Akkadian ‘lifetime/duration’; Swete renders τὴν ἐπιθυμίαν σου ‘your desire’). Colon 2 employs Hithpael תִּתְחַדֵּשׁ (חָדַשׁ ‘renew itself,’ H2318) with כַּנֶּשֶׁר (‘like the eagle / griffon vulture,’ H5404; cf. Isa 40:31), depicting periodic molting and restored strength."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-103-P2",
+      "is_poetry": true,
+      "analytical": "Doing righteous-deeds [is] YHWH,\nand acts-of-justice for all oppressed-ones.",
+      "literary": "Yahweh performs deeds of righteousness,\nand acts of justice for all who are oppressed.",
+      "dynamic": "Yahweh carries out righteous acts,\nbringing justice for everyone who is oppressed.",
+      "exegetical_note": "MT 103:6 = EV 103:6; Swete 102:6 (ποιῶν ἐλεημοσύνας ὁ κύριος, καὶ κρίμα πᾶσι τοῖς ἀδικουμένοις.). Third of 11 occurrences of יְהוָה (H3068), pivoting from personal thanksgiving (vv. 1–5) to Israel’s covenant history (vv. 6–14). Plural צְדָקוֹת (‘righteous deeds/saving vindications,’ H6666) and מִשְׁפָּטִים (‘acts of justice/judgments,’ H4941) portray God’s active rescue of כָל־עֲשׁוּקִים (Qal passive participle of עָשַׁק ‘oppressed, wronged,’ H6231; cf. Ps 146:7)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-103-P2",
+      "is_poetry": true,
+      "analytical": "He made-known his ways to Moses,\nto [the] sons of Israel his deeds.",
+      "literary": "He made his ways known to Moses,\nhis mighty acts to the people of Israel.",
+      "dynamic": "He revealed his ways to Moses,\nand showed his mighty deeds to the people of Israel.",
+      "exegetical_note": "MT 103:7 = EV 103:7; Swete 102:7 (ἐγνώρισεν τὰς ὁδοὺς αὐτοῦ τῷ Μωυσῇ, τοῖς υἱοῖς Ἰσραὴλ τὰ θελήματα αὐτοῦ.). Directly invokes Moses’ Sinai intercession in Exod 33:13 (‘make known to me your ways,’ הוֹדִעֵנִי נָא אֶת־דְּרָכֶךָ) answered by the divine self-revelation of Exod 34:6 quoted immediately in v. 8! Chiastic bicolon with Hiphil יוֹדִיעַ (‘made known,’ H3045) framing דְּרָכָיו (‘his ways,’ H1870) and עֲלִילוֹתָיו (‘his deeds/exploits,’ H5949, here wholly positive unlike Ps 99:8)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-103-P2",
+      "is_poetry": true,
+      "analytical": "Compassionate and gracious [is] YHWH,\nlong of nostrils [slow to anger] and abounding in steadfast-love.",
+      "literary": "Compassionate and gracious is Yahweh,\nlong in patience and rich in steadfast love.",
+      "dynamic": "Yahweh is tenderhearted and gracious,\npatient in restraint and overflowing with unfailing love.",
+      "exegetical_note": "MT 103:8 = EV 103:8; Swete 102:8 (οἰκτείρμων καὶ ἐλεήμων ὁ κύριος, μακρόθυμος καὶ πολυέλεος.). Fourth of 11 occurrences of יְהוָה (H3068). Quotes the foundational Sinai character credo of Exod 34:6 (cf. Num 14:18; Ps 86:15; 145:8; Joel 2:13; Jonah 4:2): רַחוּם (‘compassionate,’ H7349), חַנּוּן (‘gracious,’ H2587), idiomatic אֶרֶךְ אַפַּיִם (‘long of nostrils’ = slow to anger, H750 + H639), and רַב־חָסֶד (‘abounding in steadfast love,’ רַב H7227 ‘abundant’—not OSHB ‘chief’—and BDB חֶסֶד I H2617—never ‘shame/reproach’!)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-103-P2",
+      "is_poetry": true,
+      "analytical": "Not forever will he contend [accuse],\nand not for-all-time will he keep [anger].",
+      "literary": "He will not press charges forever,\nnor will he harbor his anger endlessly.",
+      "dynamic": "He will not stay locked in accusation forever,\nnor hold onto his anger without end.",
+      "exegetical_note": "MT 103:9 = EV 103:9; Swete 102:9 (οὐκ εἰς τέλος ὀργισθήσεται, οὐδὲ εἰς τὸν αἰῶνα μηνιεῖ·). Concise 6-token covenant assurance echoing Isa 57:16 and Jer 3:5, 12: Qal יָרִיב (רִיב ‘contend legally, press a lawsuit/accusation,’ H7378) paired with elliptical Qal יִטּוֹר (נָטַר ‘keep, guard, nurse [anger/resentment],’ BDB H5201; cf. Lev 19:18; Nah 1:2)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-103-P2",
+      "is_poetry": true,
+      "analytical": "Not according-to our sins has he done to us,\nand not according-to our iniquities has he dealt-out upon us.",
+      "literary": "He has not answered us in kind for our sins,\nnor repaid us according to our iniquities.",
+      "dynamic": "He has not treated us as our sins deserve,\nnor paid us back in full for all our wrongdoing.",
+      "exegetical_note": "MT 103:10 = EV 103:10; Swete 102:10 (οὐ κατὰ τὰς ἁμαρτίας ἡμῶν ἐποίησεν ἡμῖν, οὐδὲ κατὰ τὰς ἀνομίας ἡμῶν ἀνταπέδωκεν ἡμῖν.). Parallel negative clauses unpack v. 9 by shifting into inclusive first-person plural (‘our sins / our iniquities,’ חֵטְא H2399 + עָוֺן H5771). Qal גָּמַל (‘deal out fully, requite,’ H1580) directly echoes its cognate noun גְּמוּלָיו (‘his gracious benefits,’ H1576) in v. 2—underscoring that God rewards with grace rather than strict retribution."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-103-P2",
+      "is_poetry": true,
+      "analytical": "For according-to [the] height of [the] heavens above the earth,\nhas prevailed [towered] his steadfast-love over those-fearing him.",
+      "literary": "For high as the heavens rise above the earth,\nso mighty is his steadfast love over those who revere him.",
+      "dynamic": "For as vast as the height of the sky above the earth,\nso towering is his unfailing love toward those who revere him.",
+      "exegetical_note": "MT 103:11 = EV 103:11; Swete 102:11 (ὅτι κατὰ τὸ ὕψος τοῦ οὐρανοῦ ἀπὸ τῆς γῆς ἐκραταίωσεν Κύριος τὸ ἔλεος αὐτοῦ ἐπὶ τοὺς φοβουμένους αὐτόν·). First of three grand comparative similes (vv. 11–13: vertical cosmos, horizontal horizon, paternal tenderness). Infinitive construct כִגְבֹהַּ (גָּבַהּ ‘be high,’ H1361) measures vertical immensity, answered by vigorous Qal גָּבַר (‘be mighty, tower, prevail,’ H1396—the same verb describing the floodwaters prevailing high over the mountains in Gen 7:18–20!) of חַסְדּוֹ (‘his steadfast love,’ H2617) over יְרֵאָיו (‘those who fear/revere him,’ H3373, recurring in vv. 13 and 17)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-103-P2",
+      "is_poetry": true,
+      "analytical": "According-to [the] distance of sunrise [east] from sunset [west],\nhe has put-far from us our transgressions.",
+      "literary": "Far as sunrise stands from sunset,\nso far has he removed our transgressions from us.",
+      "dynamic": "As distant as the eastern horizon lies from the west,\nthat far has he cast our rebellious deeds away from us.",
+      "exegetical_note": "MT 103:12 = EV 103:12; Swete 102:12 (καθ᾽ ὅσον ἀπέχουσιν ἀνατολαὶ ἀπὸ δυσμῶν, ἐμάκρυνεν ἀφ᾽ ἡμῶν τὰς ἀνομίας ἡμῶν.). Second cosmic simile shifting to infinite horizontal separation: Qal infinitive construct כִּרְחֹק + Hiphil Qatal הִרְחִיק (both from רָחַק ‘be distant / put far away,’ H7368) span מִזְרָח (‘place of sunrise, east,’ H4217) to מַעֲרָב (‘place of sunset, west,’ H4628), banishing פְּשָׁעֵינוּ (‘our transgressions/rebellions,’ H6588—completing the classic Exod 34:7 triad with חֵטְא and עָוֺן of v. 10!)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-103-P2",
+      "is_poetry": true,
+      "analytical": "Like [the] showing-compassion of a father upon children [sons],\nhas shown-compassion YHWH upon those-fearing him.",
+      "literary": "As a father bears compassion for his children,\nso Yahweh bears compassion for those who revere him.",
+      "dynamic": "Just as a loving father feels deep compassion for his children,\nYahweh pours out tender compassion on those who revere him.",
+      "exegetical_note": "MT 103:13 = EV 103:13; Swete 102:13 (καὶ καθὼς οἰκτείρει πατὴρ υἱούς, οἰκτείρησεν Κύριος τοὺς φοβουμένους αὐτόν,). Fifth of 11 occurrences of יְהוָה (H3068). Third comparative simile moves from cosmic expanses to intimate family warmth: Piel infinitive construct כְּרַחֵם + Piel Qatal רִחַם (רָחַם ‘have tender, womb-like compassion,’ H7355, linking back to רַחֲמִים in v. 4 and רַחוּם in v. 8; cf. Isa 49:15; Jer 31:20; Mal 3:17)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-103-P2",
+      "is_poetry": true,
+      "analytical": "For he himself knows our forming [frame],\nmindful [remembering] that dust [are] we.",
+      "literary": "For he himself knows how we were formed;\nhe keeps in mind that we are dust.",
+      "dynamic": "For he knows the fragile clay from which we were shaped;\nhe never forgets that we are only dust.",
+      "exegetical_note": "MT 103:14 = EV 103:14; Swete 102:14 (ὅτι αὐτὸς ἔγνω τὸ πλάσμα ἡμῶν· μνήσθητι ὅτι χοῦς ἐσμεν.). Grounds Yahweh’s fatherly gentleness directly in the creation narrative of Gen 2:7 and 3:19: יִצְרֵנוּ (‘our forming, frame, clay-vessel shape,’ H3336, from potter verb יָצַר H3335; Swete πλάσμα) + עָפָר (‘dust,’ H6083). Qal passive participle זָכוּר (זָכַר H2142) carries stative-active force (‘mindful, remembering’; contrast Swete imperative μνήσθητι ‘Remember!’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-103-P3",
+      "is_poetry": true,
+      "analytical": "Mortal-man—like the grass [are] his days;\nlike a blossom of the field, thus he blossoms.",
+      "literary": "As for mortals, their days are like grass;\nlike wildflowers of the field, so they bloom.",
+      "dynamic": "Human life lasts no longer than wild grass;\nlike a meadow flower, a person briefly blooms—",
+      "exegetical_note": "MT 103:15 = EV 103:15; Swete 102:15 (ἄνθρωπος, ὡσεὶ χόρτος αἱ ἡμέραι αὐτοῦ· ὡσεὶ ἄνθος τοῦ ἀγροῦ, οὕτως ἐξανθήσει.). Opens the mortality meditation (vv. 15–18) with poetic אֱנוֹשׁ (‘frail mortal humanity,’ H582; cf. Ps 8:5; 90:3) as casus pendens, comparing human days to חָצִיר (‘green grass,’ H2682) and pairing cognate noun כְּצִיץ (‘like a blossom/flower,’ H6731) with Hiphil יָצִיץ (צוּץ ‘blossom, bloom,’ H6692; closely echoed in Isa 40:6–8; Job 14:2; 1 Pet 1:24)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-103-P3",
+      "is_poetry": true,
+      "analytical": "For a wind passes-over it, and it-is-no-more,\nand does not recognize it anymore its place.",
+      "literary": "For a scorching wind sweeps over it, and it is gone,\nand its own place recognizes it no longer.",
+      "dynamic": "then a hot desert wind sweeps across it, and it vanishes,\nand the very spot where it grew no longer remembers it.",
+      "exegetical_note": "MT 103:16 = EV 103:16; Swete 102:16 (ὅτι πνεῦμα διῆλθεν ἐν αὐτῷ καὶ οὐχ ὑπάρξει, καὶ οὐκ ἐπιγνώσεται ἔτι τὸν τόπον αὐτοῦ.). Vivid Palestinian ecological scene: the searing east wind (רוּחַ, H7307; cf. Isa 40:7; Jonah 4:8) passes over (עָבְרָה־בּוֹ) the short-lived meadow bloom, leaving nothing (וְאֵינֶנּוּ, H369). Hiphil יַכִּירֶנּוּ is BDB נָכַר I (‘recognize, acknowledge,’ H5234—NOT denominative homograph ‘treat as foreign’ printed in OSHB!), with מְקוֹמוֹ (‘its place,’ H4725) as grammatical subject echoing Job 7:10 (contrast Swete making the human subject: ‘nor shall he know his place anymore’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-103-P3",
+      "is_poetry": true,
+      "analytical": "Yet [the] steadfast-love of YHWH [is] from everlasting and to everlasting upon those-fearing him,\nand his righteousness to [the] sons of sons,",
+      "literary": "Yet from everlasting to everlasting, Yahweh’s steadfast love rests on those who revere him,\nand his righteousness abides with their children’s children—",
+      "dynamic": "Yet Yahweh’s unfailing love spans from eternity past to eternity future for those who revere him,\nand his righteousness extends to their children’s children—",
+      "exegetical_note": "MT 103:17 = EV 103:17; Swete 102:17 (τὸ δὲ ἔλεος τοῦ κυρίου ἀπὸ τοῦ αἰῶνος καὶ ἕως τοῦ αἰῶνος ἐπὶ τοὺς φοβουμένους αὐτόν· καὶ ἡ δικαιοσύνη αὐτοῦ ἐπὶ υἱοὺς υἱῶν·). WLC marks a Masoretic paseq after יְהוָה. Sixth of 11 occurrences of יְהוָה (H3068). Sets human ephemerality (vv. 15–16) in sharp relief against חֶסֶד יְהוָה (‘steadfast love of Yahweh,’ H2617) spanning מֵעוֹלָם וְעַד־עוֹלָם (‘from everlasting to everlasting,’ H5769; cf. Ps 90:2), echoed in Luke 1:50 and paired with צִדְקָתוֹ (‘his covenant righteousness,’ H6666) לִבְנֵי בָנִים (‘to children’s children,’ H1121)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-103-P3",
+      "is_poetry": true,
+      "analytical": "to those-keeping his covenant,\nand to those-remembering his precepts to do them.",
+      "literary": "to those who keep his covenant,\nand remember his precepts to carry them out.",
+      "dynamic": "to everyone who stays faithful to his covenant,\nand keeps his commands in mind in order to live by them.",
+      "exegetical_note": "MT 103:18 = EV 103:18; Swete 102:18 (τοῖς φυλάσσουσιν τὴν διαθήκην αὐτοῦ, καὶ μεμνημένοις τῶν ἐντολῶν αὐτοῦ τοῦ ποιῆσαι αὐτάς.). Concise 5-token covenantal definition of ‘those who fear him’ (vv. 11, 13, 17): Qal construct participles שֹׁמְרֵי בְרִיתוֹ (‘keepers of his covenant,’ H8104 + H1285) and זֹכְרֵי פִקֻּדָיו (‘those who remember his precepts,’ H2142 + H6490—a signature Torah term recurring 21× in Ps 119!) aimed at active obedience (לַעֲשׂוֹתָם, ‘to do them,’ H6213; cf. Num 15:40)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PSA-103-P4",
+      "is_poetry": true,
+      "analytical": "YHWH in the heavens has established his throne,\nand his kingdom over the all rules.",
+      "literary": "Yahweh has fixed his throne in the heavens,\nand his sovereign kingdom rules over all.",
+      "dynamic": "Yahweh has set his royal throne firm in the heavens,\nand his kingdom holds sway over everything that exists.",
+      "exegetical_note": "MT 103:19 = EV 103:19; Swete 102:19 (Κύριος ἐν τῷ οὐρανῷ ἡτοίμασεν τὸν θρόνον αὐτοῦ, καὶ ἡ βασιλεία αὐτοῦ πάντων δεσπόζει.). Seventh of 11 occurrences of יְהוָה (H3068), lifting the horizon to universal sovereignty as the prelude to the closing cosmic doxology (vv. 20–22). Hiphil הֵכִין (כּוּן ‘establish, set firm,’ H3559) with כִּסְאוֹ (‘his throne,’ H3678) parallels feminine מַלְכוּתוֹ (‘his kingship/kingdom,’ H4438) + Qal מָשָׁלָה (מָשַׁל ‘rule, hold dominion,’ H4910) בַּכֹּל (‘over the entirety of all things,’ H3605)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PSA-103-P4",
+      "is_poetry": true,
+      "analytical": "Bless YHWH, his angels [messengers],\nmighty-ones of strength, doers of his word,\nlistening to [the] voice of his word!",
+      "literary": "Bless Yahweh, his angels,\nmighty warriors of strength who perform his word,\nlistening to the sound of his word!",
+      "dynamic": "Bless Yahweh, you angels of his,\nmighty champions of strength who carry out his word,\nattuned and ready to obey the moment he speaks!",
+      "exegetical_note": "MT 103:20 = EV 103:20; Swete 102:20 (εὐλογεῖτε τὸν κύριον, πάντες οἱ ἄγγελοι αὐτοῦ, δυνατοὶ ἰσχύι, ποιοῦντες τὸν λόγον αὐτοῦ, τοῦ ἀκοῦσαι τῆς φωνῆς τῶν λόγων αὐτοῦ.). Eighth of 11 occurrences of יְהוָה (H3068), launching a threefold universal summons בָּרֲכוּ יְהוָה (‘Bless Yahweh!’ vv. 20, 21, 22). Addresses מַלְאָכָיו (‘his messengers/angels,’ H4397) as גִּבֹּרֵי כֹחַ (‘mighty ones of strength,’ H1368 + BDB כֹּחַ II ‘strength’ (OSHB H3581b)—never homograph כֹּחַ I ‘chameleon’!), characterized by instant obedience: עֹשֵׂי דְבָרוֹ (‘doers of his word’) לִשְׁמֹעַ בְּקוֹל דְּבָרוֹ (‘in heeding the voice of his word,’ H8085 + H6963 + H1697)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PSA-103-P4",
+      "is_poetry": true,
+      "analytical": "Bless YHWH, all his hosts,\nhis ministers, doers of his will [good-pleasure]!",
+      "literary": "Bless Yahweh, all his heavenly hosts,\nhis attendants who carry out his will!",
+      "dynamic": "Bless Yahweh, all his vast heavenly armies,\nhis servants who fulfill his every desire!",
+      "exegetical_note": "MT 103:21 = EV 103:21; Swete 102:21 (εὐλογεῖτε τὸν κύριον, πᾶσαι αἱ δυνάμεις αὐτοῦ, λειτουργοὶ αὐτοῦ ποιοῦντες τὰ θελήματα αὐτοῦ.). Ninth of 11 occurrences of יְהוָה (H3068). Broadens the heavenly choir from angels to כָּל־צְבָאָיו (‘all his hosts/armies,’ H6635; cf. Ps 148:2) and Piel participle מְשָׁרְתָיו (‘his ministers/attendants,’ H8334, linking directly forward into Ps 104:4!), defined as עֹשֵׂי רְצוֹנוֹ (‘doers of his good pleasure/will,’ H7522)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "PSA-103-P4",
+      "is_poetry": true,
+      "analytical": "Bless YHWH, all his works,\nin all places of his dominion!\nBless, my soul, YHWH!",
+      "literary": "Bless Yahweh, all his works,\nin every corner of his dominion!\nBless Yahweh, my soul!",
+      "dynamic": "Bless Yahweh, everything he has made,\nin every realm under his sovereign rule!\nBless Yahweh, my soul!",
+      "exegetical_note": "MT 103:22 = EV 103:22; Swete 102:22 (εὐλογεῖτε τὸν κύριον, πάντα τὰ ἔργα αὐτοῦ ἐν παντὶ τόπῳ τῆς δυναστείας αὐτοῦ· εὐλόγει, ἡ ψυχή μου, τὸν κύριον.). WLC marks a Masoretic paseq after יְהוָה. Tenth and eleventh occurrences of יְהוָה (H3068) in Psalm 103. Expands the benediction to the farthest compass of creation—כָּל־מַעֲשָׂיו (‘all his works,’ H4639) across כָל־מְקֹמוֹת מֶמְשַׁלְתּוֹ (‘all places of his dominion,’ H4725 + H4475)—before circling intimately home to the opening 2fs inclusio בָּרֲכִי נַפְשִׁי אֶת־יְהוָה (‘Bless Yahweh, O my soul!’), which immediately opens Psalm 104:1."
+    }
+  ]
+}

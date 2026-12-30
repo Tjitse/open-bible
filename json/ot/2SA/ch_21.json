@@ -1,0 +1,221 @@
+{
+  "book_code": "2SA",
+  "book_name": "2 Samuel",
+  "chapter": 21,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2SA-21-P1",
+      "title": "The Famine, the Gibeonites, and Rizpah’s Vigil",
+      "start_verse": 1,
+      "end_verse": 14
+    },
+    {
+      "id": "2SA-21-P2",
+      "title": "Battles Against the Philistine Giants",
+      "start_verse": 15,
+      "end_verse": 22
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2SA-21-P1",
+      "is_poetry": false,
+      "analytical": "And there was a famine in [the] days of David three years, year after year; and David sought [the] face of YHWH. And YHWH said, “[It is] upon Saul and upon [the] house of bloodguilt [bloods], because he put-to-death the Gibeonites.”",
+      "literary": "There came a famine in the days of David for three years, year after year; and David sought the face of Yahweh. Yahweh answered, “It rests upon Saul and upon the house of bloodguilt, because he put the Gibeonites to death.”",
+      "dynamic": "During David’s reign, a famine struck for three consecutive years, so David sought Yahweh’s presence. Yahweh replied, “Bloodguilt rests on Saul and his house, because he put the Gibeonites to death.”",
+      "exegetical_note": "WLC paragraph start (first of 7 in ch. 21: vv. 1, 2, 7, 15, 18, 19, 20), launching the symmetrical four-chapter appendix of 2 Samuel (ch. 21–24). Chapter overview and verified DSS bounds: 22 prose verses, 420 WLC tokens, 7× H3068 (vv. 1 [2×], 3, 6 [2×], 7, 9), 1× H430 (אֱלֹהִים, v. 14), 7 verses / 10 Masoretic Ketiv/Qere pairs (vv. 4, 6, 9 [3×], 12 [2×], 16, 20, 21), and 22/22 Swete LXX (Codex Vaticanus [B], kaige βγ recension) aligned. Extant Qumran bounds: Only 1QSam (1Q7, DJD I, extant in 21:16–19, though some cite 21:16–18) and 4QSamᵃ (4Q51, DJD XVII, extant in 21:1, 3–6, 8–9, 12, 15–17) preserve Qumran text in ch. 21; no other Qumran Samuel manuscripts are extant here. Divine Name: Both occurrences of H3068 (יְהוָה) are rendered ‘YHWH’ (OAV) and ‘Yahweh’ (OLV/ODV). Syntax note (אֶל־שָׁאוּל וְאֶל־בֵּית הַדָּמִים): Literally ‘upon Saul and upon the house of bloods’ (preposition אֶל standing for עַל ‘upon’; plural הַדָּמִים denoting bloodguilt, H1818). Swete LXX (B) reads Ἐπὶ Σαοὺλ καὶ ἐπὶ τὸν οἶκον αὐτοῦ ἀδικία διὰ τὸ αὐτὸν θανάτῳ αἱμάτων, reflecting a Hebrew Vorlage dividing וְאֶל־בֵּיתוֹ דָּמִים (‘and upon his house there is bloodguilt’). Overrides automated OSHB glosses ‘asked’ (שָׁאוּל), ‘between’ (בֵּית), and ‘forasmuch as’ (עַל)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2SA-21-P1",
+      "is_poetry": false,
+      "analytical": "So the king called to the Gibeonites and spoke to them—now the Gibeonites [were] not from [the] sons of Israel, but rather from [the] remnant of the Amorites, and [the] sons of Israel had sworn to them, yet Saul had sought to strike them down in his zeal for [the] sons of Israel and Judah—",
+      "literary": "So the king summoned the Gibeonites and spoke to them. Now the Gibeonites were not among the Israelites, but of the remnant of the Amorites; although the Israelites had sworn an oath to them, Saul had sought to strike them down in his zeal for the people of Israel and Judah.",
+      "dynamic": "So the king summoned the Gibeonites to speak with them. (Now the Gibeonites were not Israelites, but survivors of the Amorites; even though the Israelites had bound themselves to them by a solemn oath, Saul had tried to wipe them out in his zeal for Israel and Judah.)",
+      "exegetical_note": "WLC paragraph start (second of 7 in ch. 21). Classic Hebrew narrative parenthesis interrupts וַיֹּאמֶר אֲלֵיהֶם (‘and spoke to them’), whose direct speech resumes in v. 3. The background recalls the binding covenant oath sworn in Yahweh’s name in Josh 9:15–20 (where the Gibeonites are specifically called Hivites, subsumed here under the broad pre-Israelite designation הָאֱמֹרִי ‘the Amorites’). Breaking a sacred treaty oath incurred covenant drought and famine (compare Deut 28:23–24). Swete LXX (B) renders מִיֶּתֶר (‘from the remnant,’ H3499) as ἐκ τοῦ αἵματος (‘from the blood’); overrides OSHB gloss ‘asked’ on שָׁאוּל."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2SA-21-P1",
+      "is_poetry": false,
+      "analytical": "and David said to the Gibeonites, “What shall I do for you, and with what shall I make-atonement [appease], that you may bless [the] inheritance [heritage] of YHWH?”",
+      "literary": "David asked the Gibeonites, “What shall I do for you, and by what means shall I make atonement, that you may bless the inheritance of Yahweh?”",
+      "dynamic": "David asked the Gibeonites, “What can I do for you? How can I make atonement so that you will bless the inheritance of Yahweh?”",
+      "exegetical_note": "Third occurrence of H3068 (יְהוָה) in ch. 21, locked as ‘YHWH’ (OAV) and ‘Yahweh’ (OLV/ODV). Concentrates three locked glossary lemmas in one clause: Piel אֲכַפֵּר (כָּפַר H3722, ‘make atonement / appease’; Swete LXX ἐξιλάσωμαι), Piel imperative with purpose-conjunction וּבָרְכוּ (בָּרַךְ H1288, ‘so that you may bless’), and נַחֲלַת יְהוָה (נַחֲלָה H5159, ‘inheritance of Yahweh’—designating Israel as Yahweh’s covenant people and land, echoing 20:19). 4QSamᵃ (4Q51) is extant at v. 3."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2SA-21-P1",
+      "is_poetry": false,
+      "analytical": "And the Gibeonites said to him, “There is not for us silver or gold with Saul or with his house, and there is not for us a man to put-to-death in Israel.” And he said, “Whatever you [are] saying, I will do for you.”",
+      "literary": "The Gibeonites answered him, “Silver and gold are not our affair with Saul or his house, nor is it ours to put any man to death in Israel.” And he said, “Whatever you say, I will do for you.”",
+      "dynamic": "The Gibeonites answered him, “We have no claim for silver or gold from Saul or his family, nor do we have the right to put anyone in Israel to death.” “Whatever you ask,” David said, “I will do for you.”",
+      "exegetical_note": "MASORETIC KETIV/QERE (pair #1 of 10 in ch. 21): On the first prepositional phrase, consonantal Ketiv reads לי (‘for me,’ collective singular spokesman), while Masoretic Qere reads plural לָנוּ (‘for us,’ harmonizing with the second לָנוּ in the same verse and confirmed by Swete LXX [B] ἡμῖν). Primary tiers follow Qere. LEGAL BACKGROUND: Under Torah bloodguilt law (Num 35:31–33), no monetary ransom (silver or gold) could ever atone for spilled innocent blood polluting the land; at the same time, as resident non-Israelite subordinates (Josh 9:27), the Gibeonites decline unilateral vengeance, placing the judicial act squarely upon the king. Overrides OSHB glosses ‘asked’ (שָׁאוּל) and ‘between’ (בֵּיתוֹ). 4QSamᵃ (4Q51) is extant at v. 4."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2SA-21-P1",
+      "is_poetry": false,
+      "analytical": "And they said to the king, “The man who consumed [finished-off] us and who schemed against us [that] we should be exterminated from taking-our-stand in all [the] territory of Israel—",
+      "literary": "They said to the king, “As for the man who consumed us and plotted against us so that we would be destroyed, left with no place anywhere in the territory of Israel,",
+      "dynamic": "They told the king, “As for the man who wiped us out and plotted to destroy us so that we would have no place left anywhere in the territory of Israel,",
+      "exegetical_note": "Opens a forceful casus pendens (‘The man who…’) whose main petition follows immediately in v. 6. CRITICAL OSHB GLOSS OVERRIDE: Piel דִּמָּה (דָּמָה H1819) here means ‘schemed / devised / plotted’ (compare Num 33:56; Esth 4:13), strictly overriding the automated gloss ‘be like; resemble’! Niphal Qatal נִשְׁמַדְנוּ (‘that we should be exterminated,’ שָׁמַד H8045) expresses the intended outcome of Saul’s plot asyndetically (Swete LXX [B] converts the verb into a cohortative ἀφανίσωμεν αὐτόν, ‘let us blot him out,’ referring to Saul). Hithpael infinitive מֵהִתְיַצֵּב (יָצַב H3320) denotes ‘from taking a stand / retaining any foothold.’ 4QSamᵃ (4Q51) is extant at v. 5."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2SA-21-P1",
+      "is_poetry": false,
+      "analytical": "let there be given to us seven men from his sons, and we will impale [publicly-expose] them to YHWH at Gibeah of Saul, [the] chosen-one of YHWH.” And the king said, “I will give [them].”",
+      "literary": "let seven of his sons be handed over to us, and we will impale them before Yahweh at Gibeah of Saul, the chosen one of Yahweh.” And the king said, “I will give them.”",
+      "dynamic": "hand seven of his male descendants over to us, and we will execute and publicly impale them before Yahweh at Gibeah of Saul, the chosen one of Yahweh.” The king answered, “I will hand them over.”",
+      "exegetical_note": "Fourth and fifth occurrences of H3068 (יְהוָה) in ch. 21, both strictly locked as ‘YHWH’ (OAV) and ‘Yahweh’ (OLV/ODV). MASORETIC KETIV/QERE (pair #2 of 10 in ch. 21): Consonantal Ketiv reads ינתן (Niphal jussive יִנָּתֵן, ‘let there be given’), while Masoretic Qere points Qal-passive/Hophal jussive יֻתַּן (‘let there be given’; Swete LXX active δότω ‘let him give’); both carry identical passive force, and primary tiers follow Qere. LEXICAL NOTE (וְהוֹקַעֲנוּם): Hiphil of יָקַע (H3363, ‘impale / dislocate / publicly expose in ritual execution’), matching the exact verb of Num 25:4 and rendered by Swete LXX (B) ἐξηλιάσωμεν (‘expose to the sun’). Note the poignant irony of בְּגִבְעַת שָׁאוּל בְּחִיר יְהוָה (‘at Gibeah of Saul, the chosen one of Yahweh’; Swete reads ἐν Γαβαὼν Σαοὺλ ‘at Gibeon of Saul’ and pluralizes ἐκλεκτοὺς Κυρίου ‘chosen ones of the Lord’). 4QSamᵃ (4Q51) is extant at v. 6."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2SA-21-P1",
+      "is_poetry": false,
+      "analytical": "Yet the king spared Mephibosheth son of Jonathan, son of Saul, because-of [the] oath of YHWH that [was] between them—between David and Jonathan son of Saul.",
+      "literary": "But the king spared Mephibosheth son of Jonathan, son of Saul, because of the oath of Yahweh that was between them, between David and Jonathan son of Saul.",
+      "dynamic": "The king spared Mephibosheth, the son of Jonathan and grandson of Saul, because of the solemn oath before Yahweh that bound David and Saul’s son Jonathan together.",
+      "exegetical_note": "WLC paragraph start (third of 7 in ch. 21). Sixth occurrence of H3068 (יְהוָה) in ch. 21, locked as ‘YHWH’ (OAV) and ‘Yahweh’ (OLV/ODV). Locked lemma שְׁבוּעָה (H7621, שְׁבֻעַת יְהוָה ‘oath of Yahweh’) directly invokes the covenant oath sworn between David and Jonathan in 1 Sam 20:14–17, 42 (honored earlier in 2 Sam 9:1–7). Note that WLC here hyphenates מְפִי־בֹשֶׁת into two tokens (H4648 + H1322 בֹּשֶׁת ‘shame,’ the traditional scribal substitution for the Baal-theophoric original Merib-baal in 1 Chr 8:34), whereas v. 8 writes single-token מְפִבֹשֶׁת. Overrides OSHB glosses ‘forasmuch as’ (עַל), ‘hath given’ (יְהוֹנָתָן), and ‘asked’ (שָׁאוּל)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2SA-21-P1",
+      "is_poetry": false,
+      "analytical": "So the king took the two sons of Rizpah daughter of Aiah whom she had borne to Saul—Armoni and Mephibosheth—and the five sons of Michal daughter of Saul whom she had borne to Adriel son of Barzillai the Meholathite;",
+      "literary": "Instead, the king took the two sons of Rizpah daughter of Aiah, whom she bore to Saul—Armoni and Mephibosheth—and the five sons of Michal daughter of Saul, whom she bore to Adriel son of Barzillai the Meholathite.",
+      "dynamic": "Instead, the king took Armoni and Mephibosheth, the two sons whom Rizpah daughter of Aiah had borne to Saul, along with the five sons whom Saul’s daughter Michal had borne to Adriel son of Barzillai the Meholathite.",
+      "exegetical_note": "FAMOUS GENEALOGICAL & TEXTUAL CRUX (מִיכַל ‘Michal’ vs ‘Merab’): MT explicitly reads ‘Michal daughter of Saul, whom she bore to Adriel’ (supported by Swete LXX [B] Μιχόλ), and all three primary tiers translate MT faithfully without emendation. However, 1 Sam 18:19 states that Saul’s eldest daughter Merab (מֵרַב)—not Michal—was given in marriage to Adriel the Meholathite, and 2 Sam 6:23 reports that Michal remained childless until her death. Consequently, two medieval Hebrew manuscripts, the Syriac Peshitta, and several Greek manuscripts (including Lucianic/Antiochian witnesses) read ‘Merab,’ while Targum Jonathan harmonizes by explaining that Michal raised Merab’s five sons. Note also that Saul’s son Mephibosheth by Rizpah (compare 2 Sam 3:7) is distinct from Jonathan’s son Mephibosheth spared in v. 7, and Barzillai the Meholathite (of Abel-meholah) is distinct from Barzillai the Gileadite (2 Sam 17:27; 19:32). Overrides OSHB glosses ‘falcon’ (אַיָּה), ‘palatinus’ (אַרְמֹנִי), ‘man of iron’ (בַּרְזִלַּי), and ‘asked’ (שָׁאוּל). 4QSamᵃ (4Q51) is extant at v. 8."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2SA-21-P1",
+      "is_poetry": false,
+      "analytical": "and he gave them into [the] hand of the Gibeonites, and they impaled [publicly-exposed] them on the mountain before YHWH; and the seven of them fell together. Now they were put-to-death in [the] first days of harvest, at [the] beginning of [the] harvest of barley.",
+      "literary": "He handed them over to the Gibeonites, and they impaled them on the mountain before Yahweh, and all seven of them fell together. They were put to death in the first days of harvest, at the beginning of the barley harvest.",
+      "dynamic": "David handed them over to the Gibeonites, who impaled them on the hill before Yahweh, and all seven perished together. They were put to death during the opening days of harvest, right at the start of the barley harvest.",
+      "exegetical_note": "Seventh and final occurrence of H3068 (יְהוָה) in ch. 21, strictly locked as ‘YHWH’ (OAV) and ‘Yahweh’ (OLV/ODV). TRIPLE MASORETIC KETIV/QERE (pairs #3, #4, and #5 of 10 in ch. 21—all three followed in Qere across primary tiers): (1) Ketiv שבעתים (archaic dual/sevenfold form שִׁבְעָתַיִם) vs Qere שְׁבַעְתָּם (‘all seven of them,’ numeral + 3mp suffix; Swete LXX οἱ ἑπτὰ αὐτοί); (2) Ketiv והם (shorter 3mp pronoun וְהֵם) vs Qere וְהֵמָּה (fuller 3mp pronoun, matching v. 2); (3) Ketiv תחלת (bare construct noun תְּחִלַּת without preposition) vs Qere בִּתְחִלַּת (‘at the beginning of,’ supplying preposition בְּ; Swete ἐν ἀρχῇ). SEASONAL MARKER: The beginning of the barley harvest fell in mid-April (Nisan), marking the onset of the rainless Palestinian dry season and setting the stage for Rizpah’s extraordinary months-long vigil in v. 10. 4QSamᵃ (4Q51) is extant at v. 9."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2SA-21-P1",
+      "is_poetry": false,
+      "analytical": "Then Rizpah daughter of Aiah took the sackcloth and spread it out for herself upon the rock, from [the] beginning of harvest until water poured-out upon them from the heavens; and she did not permit [give] [the] birds of the heavens to rest upon them by-day, nor [the] wild-animals of the field by-night.",
+      "literary": "Then Rizpah daughter of Aiah took sackcloth and spread it for herself upon the rock, from the beginning of harvest until rain poured down on them from the heavens; she did not let the birds of the sky rest on them by day, nor the wild beasts of the field by night.",
+      "dynamic": "Then Rizpah daughter of Aiah took sackcloth and spread it out for herself on the rock. From the start of the harvest until the rains finally poured down on the bodies from the sky, she kept vigil, allowing neither the birds of the air to land on them by day nor the wild animals of the field to come near them by night.",
+      "exegetical_note": "CRITICAL OSHB GLOSS OVERRIDE: Locked lemma חַיַּת (H2416c, ‘wild beast / wild animal’; Swete LXX τὰ θηρία) is erroneously glossed ‘kinsfolk’ by automated OSHB tagging—strictly overridden! Also overrides ‘falcon’ (אַיָּה) and ‘forasmuch as’ (עֲלֵיהֶם, 2×) and follows locked lemma שָׁמַיִם (H8064, ‘heavens / sky,’ 2×). HISTORICAL & RITUAL SIGNIFICANCE: Extending from the April barley harvest until Niphal נִתַּךְ־מַיִם (‘water poured forth,’ נָתַךְ H5413) with the October autumn rains, Rizpah’s six-month vigil both testified to the breaking of the three-year drought and silently protested leaving Israelite corpses unburied in violation of Deut 21:22–23. Her fierce maternal devotion moves David to provide honorable burial in vv. 11–14."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2SA-21-P1",
+      "is_poetry": false,
+      "analytical": "And it was told to David what Rizpah daughter of Aiah, [the] concubine of Saul, had done.",
+      "literary": "Word reached David of what Rizpah daughter of Aiah, Saul’s concubine, had done.",
+      "dynamic": "When David was told what Rizpah daughter of Aiah, Saul’s concubine, had done,",
+      "exegetical_note": "Hophal wayyiqtol וַיֻּגַּד (נָגַד H5046, ‘it was reported’) forms the dramatic turning point between Rizpah’s vigil and David’s royal burial of Saul’s house. ANCIENT WITNESS ANOMALY: Swete LXX (B) unexpectedly appends an intrusive clause—καὶ ἐξελύθησαν, καὶ κατέλαβεν αὐτοὺς Δὰν υἱὸς Ἰωὰ ἐκ τῶν ἀπογόνων τῶν γιγάντων (‘and they grew faint, and Dan son of Joa from the descendants of the giants overtook them’)—an obvious scribal displacement anticipating the Philistine giant narratives of vv. 15–16! Overrides OSHB glosses ‘falcon’ (אַיָּה) and ‘asked’ (שָׁאוּל)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2SA-21-P1",
+      "is_poetry": false,
+      "analytical": "Then David went and took [the] bones of Saul and [the] bones of Jonathan his son from [the] citizens [lords] of Jabesh-gilead, who had stolen them from [the] public-square of Beth-shan, where [the] Philistines had hung them there on [the] day of [the] Philistines’ striking-down Saul on Gilboa.",
+      "literary": "So David went and took the bones of Saul and the bones of his son Jonathan from the citizens of Jabesh-gilead, who had stolen them from the public square of Beth-shan, where the Philistines had hung them on the day the Philistines struck down Saul on Gilboa.",
+      "dynamic": "he went and retrieved the bones of Saul and his son Jonathan from the citizens of Jabesh-gilead, who had secretly taken them from the public square of Beth-shan, where the Philistines had hung their bodies on the day they defeated Saul at Gilboa.",
+      "exegetical_note": "DOUBLE MASORETIC KETIV/QERE (pairs #6 and #7 of 10 in ch. 21—both followed in Qere across primary tiers): (1) Ketiv תלום (standard root תָּלָה H8518, ‘they hung them’) vs Qere תְּלָאוּם (aleph byform תָּלָא, identical sense ‘they hung them’); (2) Classic word-division K/Q: Ketiv reads שם הפלשתים (‘there the Philistines,’ attaching the letter ה as the definite article on הַפְּלִשְׁתִּים), while Masoretic Qere re-divides the consonants as שָׁמָּה פְּלִשְׁתִּים (‘there [with directional he] Philistines,’ anarthrous). Recalls the daring night rescue by the men of Jabesh-gilead in 1 Sam 31:10–13 (praised by David in 2 Sam 2:4–7). Overrides OSHB glosses ‘place of quiet’ (בֵּית־שַׁן, truncated in Swete LXX [B] to Βαίθ), ‘asked’ (שָׁאוּל, 2×), and ‘hath given’ (יְהוֹנָתָן). 4QSamᵃ (4Q51) is extant at v. 12."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2SA-21-P1",
+      "is_poetry": false,
+      "analytical": "And he brought-up from there [the] bones of Saul and [the] bones of Jonathan his son, and they gathered [the] bones of those-who-had-been-impaled [publicly-exposed].",
+      "literary": "He brought up from there the bones of Saul and the bones of his son Jonathan, and they gathered the bones of the men who had been impaled.",
+      "dynamic": "David brought the bones of Saul and his son Jonathan up from there, and the men also gathered the bones of the seven who had been impaled.",
+      "exegetical_note": "Hiphil וַיַּעַל (עָלָה H5927, ‘brought up’) reflects the topographic ascent from Jabesh-gilead across the Jordan Rift Valley up into the Benjaminite highlands. Hophal participle הַמּוּקָעִים (יָקַע H3363, ‘those who had been impaled / publicly exposed’; Swete LXX τῶν ἐξηλιασμένων) echoes vv. 6 and 9, bringing the exposed sons of Rizpah and Michal into full funerary honor alongside Saul and Jonathan. Overrides OSHB glosses ‘asked’ (שָׁאוּל) and ‘hath given’ (יְהוֹנָתָן)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2SA-21-P1",
+      "is_poetry": false,
+      "analytical": "And they buried [the] bones of Saul and Jonathan his son in [the] land of Benjamin, in Zela, in [the] tomb of Kish his father; and they did all that the king commanded. And God let-himself-be-entreated for the land after this.",
+      "literary": "They buried the bones of Saul and his son Jonathan in the land of Benjamin at Zela, in the tomb of his father Kish; and they carried out everything the king had commanded. After that, God heeded the entreaty for the land.",
+      "dynamic": "They buried the bones of Saul and his son Jonathan in the tomb of Saul’s father Kish at Zela in the territory of Benjamin, carrying out everything the king had ordered. After that, God answered prayer on behalf of the land.",
+      "exegetical_note": "SOLE OCCURRENCE OF H430 (אֱלֹהִים, locked ‘God’) ACROSS CHAPTERS 20–21. MT mentions Saul and Jonathan explicitly here (implying the seven impaled men whose bones were gathered in v. 13; Swete LXX [B] makes them explicit by adding καὶ τῶν ἡλιασθέντων ‘and of those exposed to the sun’). Toponym בְּצֵלָע (‘in Zela,’ H6762, a Benjaminite town listed in Josh 18:28) is misread literally by Swete LXX (B) as ἐν τῇ πλευρᾷ (‘in the side/rib’). Follows locked ‘tomb’ for קֶבֶר (H6913, avoiding confusion with Sheol) and overrides OSHB gloss ‘forasmuch as’ on כֵן (H3651). Tolerative Niphal וַיֵּעָתֵר אֱלֹהִים לָאָרֶץ (עָתַר H6279, ‘let himself be entreated / responded to prayer for the land’; Swete ἐπήκουσεν ὁ θεὸς τῇ γῇ) forms a deliberate structural frame with the closing verse of the entire book (2 Sam 24:25, וַיֵּעָתֵר יְהוָה לָאָרֶץ)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2SA-21-P2",
+      "is_poetry": false,
+      "analytical": "Now again there was war for the Philistines with Israel; and David went-down, and his servants with him, and they fought against [the] Philistines, and David grew-weary.",
+      "literary": "Once again there was war between the Philistines and Israel. David went down with his servants and fought against the Philistines, and David grew weary.",
+      "dynamic": "Once again war broke out between the Philistines and Israel. David marched down with his men to fight the Philistines, and David became exhausted in the battle.",
+      "exegetical_note": "WLC paragraph start (fourth of 7 in ch. 21), opening the fourfold roster of battles against Philistine giant warriors (vv. 15–22; battles 2–4 are closely paralleled in 1 Chr 20:4–8, which omits this opening episode). CRITICAL DOUBLE OSHB HOMOGRAPH OVERRIDE: (1) Niphal וַיִּלָּחֲמוּ belongs to לָחַם I (H3898a, ‘fought’; Swete LXX ἐπολέμησαν), strictly overriding automated gloss ‘use as food; eat’ (לָחַם II); (2) Wayyiqtol וַיָּעַף belongs to עוּף II / יָעַף (‘grew weary / faint,’ H5888), strictly overriding automated gloss ‘fly; hover’ (עוּף I, H5774)! Swete LXX (B) softens or misreads the final verb as καὶ ἐπορεύθη Δαυείδ (‘and David went’). 4QSamᵃ (4Q51) is extant across 21:15–17."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2SA-21-P2",
+      "is_poetry": false,
+      "analytical": "And Ishbi-benob, who [was] among [the] descendants [born-ones] of Raphah—and [the] weight of his spear [was] three hundred [shekels] weight of bronze, and he [was] girded [with] a new [sword]—intended [said] to strike-down David.",
+      "literary": "And Ishbi-benob, one of the descendants of Raphah, whose bronze spear weighed three hundred shekels and who was girded with a new sword, resolved to strike down David.",
+      "dynamic": "Then Ishbi-benob, one of the descendants of the giant Raphah—a warrior with a bronze spearhead weighing three hundred shekels and a brand-new sword strapped to his side—planned to kill David.",
+      "exegetical_note": "MASORETIC KETIV/QERE (pair #8 of 10 in ch. 21): Consonantal Ketiv writes וישבו (which could be vocalized וַיֵּשְׁבוּ בְּנֹב ‘and they halted/dwelt at Nob’ or read as a variant name Ishbo-benob), while Masoretic Qere reads the proper name וְיִשְׁבִּי (‘and Ishbi[-benob],’ H3430; Swete LXX [B] reads Ἰεσβὶ, omitting בְּנֹב). Primary tiers follow Qere. LEXICAL CRUCES: (1) בִּילִידֵי הָרָפָה (‘among the descendants of Raphah,’ H3211 + articular H7497; Swete ἐν τοῖς ἐκγόνοις τοῦ Ῥαφά) links these four Philistine champions to the ancient giant stock of the Rephaim (compare Deut 2:11, 20; 3:11). (2) Hapax legomenon קֵינוֹ (קַיִן H7013, ‘his spear / spearhead’; Swete τοῦ δόρατος αὐτοῦ) weighed 300 shekels of bronze (roughly 7.5 pounds, half the weight of Goliath’s iron spearhead in 1 Sam 17:7). (3) Elliptical feminine adjective חֲדָשָׁה (‘new,’ H2319) implies a feminine weapon such as חֶרֶב (‘sword’); Swete LXX renders κορύνην (‘a club/mace’). (4) Idiomatic וַיֹּאמֶר לְהַכּוֹת (‘intended to strike down’; Swete διενοεῖτο). Both 1QSam (1Q7, 21:16–19) and 4QSamᵃ (4Q51, 21:15–17) are extant here."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2SA-21-P2",
+      "is_poetry": false,
+      "analytical": "But Abishai son of Zeruiah helped him, and he struck the Philistine and put him to death. Then [the] men of David swore to him, saying, “You shall not go-out again with us to the battle, lest you extinguish [the] lamp of Israel!”",
+      "literary": "But Abishai son of Zeruiah came to his aid, struck the Philistine, and killed him. Then David’s men swore an oath to him, saying, “You shall no longer go out with us to battle, lest you extinguish the lamp of Israel.”",
+      "dynamic": "But Abishai son of Zeruiah rushed to his aid, struck the Philistine down, and killed him. After that, David’s men swore to him, “You must never go out to battle with us again, or you might snuff out the lamp of Israel!”",
+      "exegetical_note": "THEOLOGICAL MOTIF (נֵר יִשְׂרָאֵל ‘the lamp of Israel’): Piel תְכַבֶּה (כָּבָה H3518, ‘extinguish / quench’) with נֵר יִשְׂרָאֵל (Swete LXX τὸν λύχνον Ἰσραήλ) crystallizes the royal theology of the Davidic Covenant (2 Sam 7): David’s life and dynasty represent the enduring flame of Yahweh’s favor over Israel—a metaphor picked up repeatedly in Kings (1 Kgs 11:36; 15:4; 2 Kgs 8:19) and Ps 132:17, and reversed in David’s own confession that Yahweh is his lamp (2 Sam 22:29). Grammatical note: Niphal נִשְׁבְּעוּ אַנְשֵׁי־דָוִד לוֹ (‘David’s men swore to him’; Swete LXX ὤμοσαν) makes the men themselves the oath-takers rather than putting David under oath. Overrides OSHB gloss ‘my father is Jesse’ on אֲבִישַׁי. Both 1QSam (1Q7, 21:16–19) and 4QSamᵃ (4Q51, ending its ch. 21 extant span at v. 17) are extant here."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2SA-21-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass after this that again there was the battle in Gob with [the] Philistines; then Sibbecai the Hushathite struck-down Saph, who [was] among [the] descendants [born-ones] of Raphah.",
+      "literary": "After this, war arose again with the Philistines at Gob; then Sibbecai the Hushathite struck down Saph, who was one of the descendants of Raphah.",
+      "dynamic": "Later, another battle broke out with the Philistines at Gob. During that fight, Sibbecai the Hushathite struck down Saph, another of the descendants of Raphah.",
+      "exegetical_note": "WLC paragraph start (fifth of 7 in ch. 21); closely paralleled in 1 Chr 20:4. TEXTUAL COMPARISONS: (1) Toponym בְּגוֹב (‘at Gob,’ H1359) corresponds to בְּגֶזֶר (‘at Gezer’) in 1 Chr 20:4 and ἐν Γέθ (‘at Gath’) in Swete LXX (B); (2) Warrior סִבְּכַי הַחֻשָׁתִי (‘Sibbecai the Hushathite,’ confirmed in 1 Chr 11:29; 20:4; 27:11) appears under the graphically similar spelling מְבֻנַּי (‘Mebunnai’) in 2 Sam 23:27; (3) Giant name סַף (‘Saph,’ H5593; Swete Σέφ) is spelled סִפַּי (‘Sippai’) in 1 Chr 20:4. Overrides OSHB gloss ‘forasmuch as’ on כֵן (H3651). 1QSam (1Q7) is extant in 21:16–19 (some cite 21:16–18)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2SA-21-P2",
+      "is_poetry": false,
+      "analytical": "And again there was the battle in Gob with [the] Philistines; and Elhanan son of Jaare-oregim the Bethlehemite struck-down Goliath the Gittite, and [the] shaft [wood] of his spear [was] like a beam of weavers.",
+      "literary": "And again there was war with the Philistines at Gob; and Elhanan son of Jaare-oregim, the Bethlehemite, struck down Goliath the Gittite, the shaft of whose spear was like a weaver’s beam.",
+      "dynamic": "In another battle with the Philistines at Gob, Elhanan son of Jaare-oregim from Bethlehem struck down Goliath of Gath, whose spear had a shaft as thick as a weaver’s beam.",
+      "exegetical_note": "WLC paragraph start (sixth of 7 in ch. 21). FAMOUS TEXT-CRITICAL CRUX (ELHANAN AND GOLIATH vs 1 CHR 20:5): MT unambiguously states that Elhanan son of Jaare-oregim the Bethlehemite struck down Goliath the Gittite (אֵת גָּלְיָת הַגִּתִּי), and all three primary tiers translate MT faithfully WITHOUT inserting the harmonizing gloss ‘the brother of’ into the biblical text. Compare parallel 1 Chr 20:5, which reads וַיַּךְ אֶלְחָנָן בֶּן־יָעִיר אֶת־לַחְמִי אֲחִי גָּלְיָת הַגִּתִּי (‘Elhanan son of Jair struck down Lahmi the brother of Goliath the Gittite’). Two interlocking textual phenomena illuminate the divergence: (1) The element אֹרְגִים (‘weavers’) inside the patronymic יַעְרֵי אֹרְגִים in MT 2 Sam 21:19 is widely recognized as vertical dittography from the closing phrase of the same verse, כִּמְנוֹר אֹרְגִים (‘like a weaver’s beam,’ matching 1 Sam 17:7), whereas 1 Chr 20:5 preserves the shorter patronymic יָעִיר (‘Jair’); (2) Conversely, the consonants בֵּית הַלַּחְמִי אֵת (‘the Bethlehemite’ + accusative marker) in 2 Sam 21:19 closely mirror אֶת־לַחְמִי אֲחִי (‘Lahmi the brother of’) in 1 Chr 20:5—indicating either that 1 Chr 20:5 harmonized the text with David’s slaying of Goliath in 1 Sam 17 (or preserved an original ‘brother of Goliath’ that suffered early graphic corruption in Samuel), or that Samuel preserves an ancient tradition crediting Elhanan with killing a Gittite champion named Goliath. ANCIENT WITNESSES: Swete LXX (B) reads ἐν Ῥὸμ (‘at Rom’) for Gob, Ἀριωργεὶμ for Jaare-oregim, and corrupts Goliath the Gittite into τὸν Γοδολίαν τὸν Χετταῖον (‘Godolias the Hittite’). 1QSam (1Q7) reaches 21:16–19 (some cite 21:16–18). Overrides OSHB etymological glosses on אֶלְחָנָן and גָּלְיָת."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2SA-21-P2",
+      "is_poetry": false,
+      "analytical": "And again there was war in Gath; and there was a man of great-stature, and [the] fingers of his hands and [the] toes [fingers] of his feet [were] six and six, twenty and four [in] number; and he also was born to Raphah.",
+      "literary": "And again there was war at Gath, where there was a man of great stature who had six fingers on each hand and six toes on each foot—twenty-four in all; and he also was descended from Raphah.",
+      "dynamic": "In yet another battle at Gath, there was a towering giant with six fingers on each hand and six toes on each foot—twenty-four in total. He too was a descendant of Raphah.",
+      "exegetical_note": "WLC paragraph start (seventh and final of ch. 21); closely paralleled in 1 Chr 20:6. MASORETIC KETIV/QERE (pair #9 of 10 in ch. 21): Consonantal Ketiv reads מדין (plural מִדִּין ‘measures / great stature,’ corresponding to singular אִישׁ מִדָּה ‘a man of great stature’ in 1 Chr 20:6), while Masoretic Qere vocalizes מָדוֹן (H4067, ‘great stature / tallness’ from מָדַד ‘measure,’ homophonous with H4066 ‘strife’; Swete LXX [B] transliterates ἀνὴρ Μαδών). Primary tiers follow Qere in its stature sense. Note Hebrew אֶצְבְּעֹת (H676) serves for both fingers and toes (‘fingers of his hands and fingers of his feet’), and Swete LXX (B) preserves the kaige marker καί γε rendering וְגַם (‘and also’). Overrides OSHB gloss ‘wine-press’ on בְּגַת (Gath)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2SA-21-P2",
+      "is_poetry": false,
+      "analytical": "And he taunted [reproached] Israel, and Jonathan son of Shimea, brother of David, struck him down.",
+      "literary": "When he taunted Israel, Jonathan son of Shimea, David’s brother, struck him down.",
+      "dynamic": "When he taunted Israel, Jonathan, the son of David’s brother Shimea, struck him down.",
+      "exegetical_note": "MASORETIC KETIV/QERE (pair #10 of 10 in ch. 21): Consonantal Ketiv reads שמעי (‘Shimei,’ H8096; reflected in Swete LXX [B] Σεμεεί), while Masoretic Qere reads שִׁמְעָה (‘Shimea,’ H8092; compare שַׁמָּה ‘Shammah’ in 1 Sam 16:9; 17:13, שִׁמְעָה in 2 Sam 13:3, and שִׁמְעָא in 1 Chr 2:13; 20:7). Primary tiers follow Qere. Piel וַיְחָרֵף (חָרַף H2778, ‘taunted / defied’; Swete ὠνείδισεν) deliberately echoes Goliath’s repeated taunting of Israel’s ranks in 1 Sam 17:10, 25–26, 36, 45. Overrides OSHB gloss ‘hath given’ on יְהוֹנָתָן (David’s nephew Jonathan, distinct from Saul’s son)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2SA-21-P2",
+      "is_poetry": false,
+      "analytical": "These four were born to Raphah in Gath, and they fell by [the] hand of David and by [the] hand of his servants.",
+      "literary": "These four were descended from Raphah in Gath, and they fell by the hand of David and by the hand of his servants.",
+      "dynamic": "All four of these warriors were descendants of Raphah in Gath, and they fell at the hands of David and his men.",
+      "exegetical_note": "GRAMMATICAL NOTE: Direct object marker אֶת stands before the grammatical subject (אֶת־אַרְבַּעַת אֵלֶּה ‘these four’) of the Pual passive verb יֻלְּדוּ (‘were born,’ יָלַד H3205)—a well-attested Classical Hebrew passive construction (compare Gen 4:18; 27:42; parallel 1 Chr 20:8 omits אֶת, reading אֵל נוּלְּדוּ). Swete LXX (B) preserves a conflated doublet rendering of לְהָרָפָה: ἀπόγονοι τῶν γιγάντων ἐν Γὲθ τῷ Ῥαφὰ οἶκος (‘descendants of the giants in Gath, to Raphah’s house’). Locked lemma עֶבֶד (H5650, ‘servants’) closes the fourfold Rephaim roster (vv. 15–22), overriding OSHB gloss ‘wine-press’ on בְּגַת."
+    }
+  ]
+}

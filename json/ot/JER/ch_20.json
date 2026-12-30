@@ -1,0 +1,191 @@
+{
+  "book_code": "JER",
+  "book_name": "Jeremiah",
+  "chapter": 20,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JER-20-P1",
+      "title": "Pashhur Strikes Jeremiah and Receives the Name Magor-Missabib",
+      "start_verse": 1,
+      "end_verse": 6
+    },
+    {
+      "id": "JER-20-P2",
+      "title": "Fire in the Bones: Jeremiah’s Final Confession and Praise",
+      "start_verse": 7,
+      "end_verse": 13
+    },
+    {
+      "id": "JER-20-P3",
+      "title": "Jeremiah Curses the Day of His Birth",
+      "start_verse": 14,
+      "end_verse": 18
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JER-20-P1",
+      "is_poetry": false,
+      "analytical": "Now Pashhur son of Immer, the priest—and he [was] chief overseer in [the] house of YHWH—heard Jeremiah prophesying these words.",
+      "literary": "Pashhur son of Immer, the priest appointed as chief guardian of Yahweh’s house, heard Jeremiah proclaiming these words.",
+      "dynamic": "Now Pashhur son of Immer, the priest who served as chief security officer in the temple of Yahweh, heard Jeremiah declaring this message.",
+      "exegetical_note": "Follows directly from Jeremiah’s temple-court proclamation in 19:14–15 (no break in MT before 20:1, though marked as a new chapter opening). Identifies Jeremiah’s persecutor as פַּשְׁחוּר בֶּן־אִמֵּר (‘Pashhur son of Immer’, H6583 + H564—a priestly clan prominent in 1 Chr 24:14; Ezra 2:37, distinct from Pashhur son of Malchiah in 21:1; 38:1), holding the double official title פָקִיד נָגִיד (‘appointed overseer / chief officer’, H6496 + H5057; Swete LXX καθεσταμένος ἡγούμενος) in charge of temple order and discipline (cf. 29:26)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JER-20-P1",
+      "is_poetry": false,
+      "analytical": "And Pashhur struck Jeremiah the prophet and put him in the stocks which [were] in [the] Upper Gate of Benjamin, which [was] in [the] house of YHWH.",
+      "literary": "So Pashhur struck Jeremiah the prophet and locked him in the wooden stocks at the Upper Gate of Benjamin, inside Yahweh’s house.",
+      "dynamic": "So Pashhur had Jeremiah the prophet flogged and locked in the stocks at the Upper Gate of Benjamin in the temple of Yahweh.",
+      "exegetical_note": "Marks the first physical persecution of Jeremiah recorded in the book: Hiphil וַיַּכֶּה (‘struck / beat / flogged’, נָכָה H5221—official judicial flogging, cf. Deut 25:2–3) followed by overnight confinement in הַמַּהְפֶּכֶת (‘the stocks’, H4115, derived from הָפַךְ ‘turn/twist’, indicating a wooden frame that held feet, hands, and neck in a painfully bent posture; cf. 29:26; 2 Chr 16:10; Swete LXX renders εἰς τὸν καταράκτην ‘into the pit-dungeon/trap-door’). The Upper Gate of Benjamin stood on the northern side of the temple precinct facing Benjaminite territory (Swete LXX puzzlingly translates ἐν πύλῃ οἴκου ἀποτεταγμένου τοῦ ὑπερῴου)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JER-20-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass on [the] next-day, that Pashhur brought-out Jeremiah from the stocks; and Jeremiah said to him, “Not Pashhur has YHWH called your name, but rather Magor-Missabib [Terror from Every-Side]!",
+      "literary": "On the following day, once Pashhur brought Jeremiah out of the stocks, Jeremiah told him, “Not Pashhur does Yahweh name you, but Terror on Every Side.",
+      "dynamic": "The next morning, when Pashhur let Jeremiah out of the stocks, Jeremiah told him, “Yahweh no longer calls your name Pashhur, but Terror on Every Side!",
+      "exegetical_note": "Undaunted by beating and humiliation, Jeremiah immediately delivers a prophetic renaming oracle before a Masoretic petuchah: replacing Pashhur’s name with Jeremiah’s haunting watchword מָגוֹר מִסָּבִיב (‘Magor-Missabib / Terror on Every Side’, H4036 = H4032 + H5439, echoing 6:25 and inverted against Jeremiah himself in v. 10!). Remarkably, Swete LXX translates the new name as Μέτοικον (‘Exile / Emigrant’, deriving מָגוֹר from גּוּר I ‘sojourn’ rather than גּוּר III ‘dread’, thus turning the renaming into a direct omen of Babylonian deportation)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JER-20-P1",
+      "is_poetry": false,
+      "analytical": "For thus says YHWH: Behold me giving [making] you for a terror to yourself and to all who love you; and they will fall by [the] sword of their enemies while your eyes [are] seeing. And all Judah I will give into [the] hand of [the] king of Babylon, and he will exile them to Babylon and strike them with the sword.",
+      "literary": "For thus says Yahweh: Look—I am turning you into dread for yourself and for everyone who loves you; before your watching eyes they will collapse under enemy swords. All Judah I will surrender to the king of Babylon, who will haul them into Babylonian exile and cut them down with the sword.",
+      "dynamic": "For this is what Yahweh says: Watch! I am about to make you a source of terror to yourself and to all your friends. Right before your own eyes, enemy swords will cut them down. I will hand all Judah over to the king of Babylon, and he will deport them to Babylon and slaughter them with the sword.",
+      "exegetical_note": "Preceded by a Masoretic petuchah (with WLC note c on accents), unpacks the new name: Pashhur himself will become a living מָגוֹר (‘terror’, H4032; Swete LXX εἰς μετοικίαν ‘for deportation’). Crucially, this verse marks the very first explicit naming of מֶלֶךְ־בָּבֶל (‘the king of Babylon’, H4428 + H894) and Babylonian exile (וְהִגְלָם בָּבֶלָה, Hiphil גָּלָה H1540) in the book of Jeremiah, finally unmasking the mysterious ‘foe from the north’ announced since 1:14 and 4:6!"
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JER-20-P1",
+      "is_poetry": false,
+      "analytical": "And I will give all [the] wealth of this city, and all its gains-of-toil, and all its precious-things, and all [the] treasuries of [the] kings of Judah I will give into [the] hand of their enemies; and they will plunder them and seize them and bring them to Babylon.",
+      "literary": "All this city’s amassed wealth—all the yield of its labor, every costly treasure, and all the royal vaults of Judah’s kings—I will deliver over to their foes, to be looted, seized, and hauled straight to Babylon.",
+      "dynamic": "I will also hand over this city’s entire fortune—all the fruit of its labor, all its precious treasures, and all the royal treasuries of the kings of Judah—into the hands of their enemies, who will loot them, seize them, and haul them away to Babylon.",
+      "exegetical_note": "Piles up four comprehensive wealth nouns—חֹסֶן (‘stored wealth’, H2633), יְגִיעָהּ (‘gains of toil’, H3018), יְקָרָהּ (‘precious things / valuables’, H3366; omitted in Swete LXX), and אוֹצְרוֹת מַלְכֵי יְהוּדָה (‘treasuries of the kings of Judah’, H214)—swept away in a rapid triple weqatal sequence: וּבְזָזוּם וּלְקָחוּם וֶהֱבִיאוּם בָּבֶלָה (‘plunder … seize … bring to Babylon’, foreshadowing 2 Kgs 24:13; 25:13–17)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JER-20-P1",
+      "is_poetry": false,
+      "analytical": "And you, Pashhur, and all [the] inhabitants of your house will go into the captivity; and [to] Babylon you will come, and there you will die, and there you will be-buried—you and all who love you, to whom you have prophesied in falsehood.”",
+      "literary": "As for you, Pashhur, along with every soul inside your household, you will march off as captives. To Babylon you will come—there to die, and there to be buried—you and everyone who loves you, to whom you spoke false prophecies.”",
+      "dynamic": "And as for you, Pashhur, you and everyone living in your household will march off into captivity! You will go to Babylon, and there you will die and be buried—you and all your friends to whom you have prophesied lies.”",
+      "exegetical_note": "Seals Pashhur’s personal doom before a Masoretic setumah: not only temple security officer (v. 1) but also a false prophet reassuring his allies בַּשָּׁקֶר (‘with falsehood/lies’, H8267), he will suffer the covenant dread of dying and being buried on foreign soil (compare Amos 7:17 against Amaziah). Notice the emphatic doubled adverb וְשָׁם תָּמוּת וְשָׁם תִּקָּבֵר (‘and there you will die, and there you will be buried’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JER-20-P2",
+      "is_poetry": true,
+      "analytical": "You enticed [deceived] me, YHWH, and I was enticed;\nyou overpowered me and prevailed!\nI have become for laughter all the day;\neveryone [the whole of it] mocks me!",
+      "literary": "You swayed me, Yahweh, and I stood swayed;\nyou gripped me hard and overcame me.\nAll day long I have become a spectacle of laughter;\nevery last one derides me.",
+      "dynamic": "You enticed me, Yahweh, and I let myself be won over;\nyou were simply too strong for me, and you prevailed!\nFrom morning to night I am treated like a joke;\neveryone sneers at me.",
+      "exegetical_note": "Preceded by a Masoretic setumah, erupts into the rawest and most daring of Jeremiah’s Confessions (vv. 7–18), placed immediately after his public humiliation in the stocks. Opens with a famous philological crux: Piel + Niphal פִּתִּיתַנִי ... וָאֶפָּת (from פָּתָה H6601b ‘entice / persuade / deceive / seduce’, distinct from H6601a ‘be spacious’; Swete LXX unambiguously renders Ἠπάτησάς με, Κύριε, καὶ ἠπατήθην ‘You deceived me, Lord, and I was deceived’) paired with חֲזַקְתַּנִי וַתּוּכָל (‘you overpowered me and prevailed’, חָזַק H2388 + יָכֹל H3201). Together these two verbs span both prophetic persuasion (1 Kgs 22:20–22) and overwhelming compulsion/seduction (Exod 22:15 [EV 22:16]; Deut 22:25), laying bare the prophet’s anguished sense of being irresistibly overmastered by Yahweh’s call into relentless public ridicule (לִשְׂחוֹק, H7814; לֹעֵג, H3932)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JER-20-P2",
+      "is_poetry": true,
+      "analytical": "For whenever I speak, I cry-out;\n“Violence and devastation!” I proclaim!\nFor [the] word of YHWH has become to me\nfor reproach and for derision all the day!",
+      "literary": "Each time I speak, out bursts my cry—\n“Violence! Ruin!” I must shout aloud.\nYahweh’s own word has earned me\nreproach and scorn the whole day through.",
+      "dynamic": "Whenever I open my mouth to speak, I must cry out,\nshouting, “Violence and destruction!”\nSo the word of Yahweh has brought me nothing\nbut insult and ridicule all day long.",
+      "exegetical_note": "Explains the mockery of v. 7: every time (מִדֵּי, Prep מִן + דַּי H1767; Swete LXX misreads πικρῷ λόγῳ μου γελάσομαι) Jeremiah speaks, his commission compels him to shout חָמָס וָשֹׁד (‘Violence and devastation!’, H2555 + H7701; cf. 6:7; Hab 1:3), turning דְבַר־יְהוָה (‘the word of Yahweh’) into daily חֶרְפָּה וּלְקֶלֶס (‘reproach and derision’, H2781 + H7047)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JER-20-P2",
+      "is_poetry": true,
+      "analytical": "And I said, “I will not mention him,\nand I will not speak anymore in his name!”\nYet it became in my heart like a burning fire shut-up in my bones,\nand I grew-weary holding-[it]-in, and I could not!",
+      "literary": "If I decide, “I will mention him no more,\nnor speak another syllable in his name,”\nit burns inside my heart like flame sealed deep inside my bones—\nI wear myself out holding it back, and I cannot!",
+      "dynamic": "Yet whenever I say, “I will never mention him again\nor speak another word in his name,”\nhis word burns inside my heart like a blazing fire trapped in my bones;\nI grow exhausted trying to hold it in, and I simply cannot!",
+      "exegetical_note": "One of the supreme poetic portraits of prophetic compulsion in Scripture. Note Qal active participle בֹּעֶרֶת from בָּעַר I (‘burn/consume’, H1197a, distinct from homograph בָּעַר II ‘be brutish’) paired with masculine passive participle עָצֻר (‘shut up / pent up’, עָצַר H6113, agreeing with masculine ‘his word’ from v. 8 or אֵשׁ construed masculine) deep inside his bones (בְּעַצְמֹתָי, H6106). Niphal וְנִלְאֵיתִי (‘I grow weary’, לָאָה H3811) + Pilpel infinitive construct כַּלְכֵל (‘holding in / containing’, כּוּל H3557) ends with וְלֹא אוּכָל (‘and I cannot’, יָכֹל H3201)—ironically reversing וַתּוּכָל (‘you prevailed’) in v. 7!"
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JER-20-P2",
+      "is_poetry": true,
+      "analytical": "For I have heard [the] whispering of many—“Terror from every-side!\nDenounce, and let us denounce him!”\nAll [the] men of my peace, watching [for] my stumbling, [say]:\n“Perhaps he will be enticed, and we will prevail over him,\nand we will take our vengeance from him!”",
+      "literary": "For I catch the murmur of the crowd: “Terror on every side!\nReport him—come, let us inform on him!”\nEven my closest companions wait eagerly for me to trip:\n“Maybe he can be swayed; then we will overcome him\nand exact our payback from him!”",
+      "dynamic": "For I hear crowds whispering all around me: “Terror on every side!\nReport him! Let us denounce him!”\nEven my closest friends are watching for me to stumble:\n“Maybe he can be enticed; then we will overpower him\nand take our revenge on him!”",
+      "exegetical_note": "Opens with a verbatim echo of Ps 31:14 [EV 31:13] (כִּי שָׁמַעְתִּי דִּבַּת רַבִּים מָגוֹר מִסָּבִיב, ‘whispering/defamation of many—terror on every side!’, H1681 + H4032 + H5439), as enemies cruelly throw Jeremiah’s own renaming slogan from v. 3 back in his face! Even אֱנוֹשׁ שְׁלוֹמִי (‘my close friends / men of my peace’, cf. Ps 41:10 [EV 41:9]) watch for his צַלְעִי (‘limping/stumbling’, H6761; cf. Ps 35:15; 38:18 [EV 38:17]). Remarkably, their plot repeats the exact two verbs Jeremiah just hurled at Yahweh in v. 7—Pual יְפֻתֶּה (‘he will be enticed/tricked’, פָּתָה H6601b) and cohortative וְנוּכְלָה לוֹ (‘and we will prevail over him’, יָכֹל H3201)—exposing the agonizing tension between human conspiracy and divine compulsion."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JER-20-P2",
+      "is_poetry": true,
+      "analytical": "Yet YHWH [is] with me like a dread mighty-warrior!\nTherefore my pursuers will stumble and will not prevail;\nthey will be greatly ashamed, for they have not succeeded—\nan everlasting dishonor [that] will not be-forgotten!",
+      "literary": "Yet Yahweh is with me as a dread champion;\nso my pursuers will trip and never overcome me.\nUtter disgrace awaits them, for their scheme fails—\nan enduring shame that time will not erase.",
+      "dynamic": "Yet Yahweh stands beside me like a fearsome warrior!\nTherefore my persecutors will stumble and fail to overpower me;\nthey will be utterly disgraced because they will not succeed—\ntheir everlasting shame will never be forgotten!",
+      "exegetical_note": "Sudden surge of fierce confidence rooted in Yahweh’s inaugural call promise ‘I am with you’ (1:8, 19; 15:20), here expressed with idiomatic אוֹתִי (‘with me’) and כְּגִבּוֹר עָרִיץ (‘like an awesome/dread mighty warrior’, H1368 + H6184; Swete LXX μαχητὴς ἰσχύων). Reverses v. 10’s threat directly: they will stumble (יִכָּשְׁלוּ, H3782) and וְלֹא יֻכָלוּ (‘will not prevail’, H3201), because they have not acted wisely/succeeded (Hiphil הִשְׂכִּילוּ from שָׂכַל I H7919a, distinct from homograph שָׂכַל II ‘lay crosswise’; Swete LXX οὐκ ἐνόησαν ‘did not understand’), incurring כְּלִמַּת עוֹלָם (‘everlasting dishonor’, H3639)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JER-20-P2",
+      "is_poetry": true,
+      "analytical": "O YHWH of hosts, testing [the] righteous,\nseeing kidneys and heart,\nlet me see your vengeance from them,\nfor to you I have uncovered my legal-cause!",
+      "literary": "Yahweh of hosts, you who assay the righteous\nand gaze into the inmost depths and heart—\nshow me the vengeance you unleash on them,\nfor before you I have laid open my dispute!",
+      "dynamic": "O Yahweh of armies, you who test the righteous\nand see every hidden motive and heart,\nlet me witness your vengeance on them,\nfor I have laid my whole case open before you!",
+      "exegetical_note": "Closely parallels Jeremiah’s first Confession in 11:20 before a Masoretic setumah (cf. 17:10; Rev 2:23), invoking יְהוָה צְבָאוֹת (צְבָאוֹת omitted in Swete LXX) as the searcher who tests the righteous (בֹּחֵן צַדִּיק, H974 + H6662; Swete LXX δοκιμάζων δίκαια ‘testing righteous things’) and sees כְלָיוֹת וָלֵב (‘kidneys and heart’, H3629 + H3820). Piel גִּלִּיתִי אֶת־רִיבִי (‘I have uncovered/laid bare my legal cause’, גָּלָה H1540 + רִיב H7379) hands the verdict completely over to God’s court."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JER-20-P2",
+      "is_poetry": true,
+      "analytical": "Sing to YHWH, praise YHWH!\nFor he has delivered [the] life of [the] needy\nfrom [the] hand of evildoers!",
+      "literary": "Raise a song to Yahweh; lift praise to Yahweh!\nFor he has snatched the needy one’s life\nout from the clutches of evildoers.",
+      "dynamic": "Sing to Yahweh! Give praise to Yahweh!\nFor he has rescued the life of the needy\nfrom the grip of evildoers!",
+      "exegetical_note": "Bounded by Masoretic setumah before and after and containing two occurrences of H3068 (יְהוָה; Swete LXX replaces the second with pronoun αὐτῷ), this brief liturgical burst mirrors the sudden vow of praise inside individual lament psalms (e.g., Ps 22:23–25 [EV 22:22–24]; 69:31–34 [EV 69:30–33]) right before the crushing plunge into darkness in vv. 14–18. Note Piel imperative הַלְלוּ from הָלַל II (‘praise’, H1984b, distinct from homograph הָלַל I ‘shine’), Hiphil הִצִּיל (‘snatched/delivered’, נָצַל H5337), and Hiphil participle מְרֵעִים (‘evildoers’, רָעַע H7489a, distinct from homograph רָעַע II ‘break’)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JER-20-P3",
+      "is_poetry": true,
+      "analytical": "Cursed [be] the day on which I was born!\n[The] day on which my mother bore me—\nlet it not be blessed!",
+      "literary": "A curse upon the day I entered life!\nThat day my mother brought me forth—\nmay no blessing ever rest on it!",
+      "dynamic": "Let the day I was born stand cursed!\nMay the day my mother brought me into the world\nnever be blessed!",
+      "exegetical_note": "Preceded by a Masoretic setumah, plunges abruptly from doxology (v. 13) into the bleakest personal lament of the prophetic canon (vv. 14–18; closely paralleling Job 3:1–12 and expanding 15:10). Notice the sharp structural contrast between Qal passive יֻלַּדְתִּי (‘I was born’) and active יְלָדַתְנִי (‘my mother bore me’, both יָלַד H3205), sealed with jussive אַל־יְהִי בָרוּךְ (‘let it not be blessed’, H1288)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JER-20-P3",
+      "is_poetry": true,
+      "analytical": "Cursed [be] the man who brought-good-news to my father, saying,\n“There has been born to you a male son!”—\nmaking-glad, he made him exceedingly glad!",
+      "literary": "A curse upon the man who ran good news to my father,\nannouncing, “A son has come to you!”—\nflooding him with joy upon joy!",
+      "dynamic": "May a curse strike the messenger who cheered my father with the news,\n“A son has been born to you!”—\nmaking him burst with delight!",
+      "exegetical_note": "Aims the bitter curse not directly at God or parents, but at the unnamed herald who announced the infant’s birth using Piel בִּשַּׂר (‘brought glad tidings’, בָּשַׂר H1319—rendered in Swete LXX by ὁ εὐαγγελισάμενος, the Greek verb of proclaiming good news!). Intensive Piel infinitive absolute + finite verb שַׂמֵּחַ שִׂמֳּחָהוּ (‘making glad, he made him glad’, שָׂמַח H8055) poignantly contrasts the father’s bright birth-day joy with the prophet’s lifelong anguish."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JER-20-P3",
+      "is_poetry": true,
+      "analytical": "And let that man be like the cities which YHWH overthrew and did not relent;\nand let him hear an outcry in the morning\nand a war-alarm at [the] time of noon,",
+      "literary": "May that man fare like the towns Yahweh overturned, unrelenting;\nmay frantic cries greet him at morning\nand battle-shouts break out at high noon,",
+      "dynamic": "May that man end up like the cities Yahweh overthrew without relenting;\nmay he hear cries of terror at daybreak\nand battle shouts at midday,",
+      "exegetical_note": "Invokes the archetypal catastrophe of Sodom and Gomorrah (Gen 19:25; Deut 29:22 [EV 29:23]; cf. Jer 49:18; 50:40): cities that Yahweh הָפַךְ (‘overthrew’, H2015) וְלֹא נִחָם (‘and did not relent’, Niphal נָחַם H5162; Swete LXX adds ἐν θυμῷ ‘in wrath’). Pairs morning panic (זְעָקָה, H2201) with midday assault (תְּרוּעָה ‘battle-shout/war-alarm’, H8643, at צָהֳרָיִם ‘noon’, צֹהַר I H6672a, distinct from homograph צֹהַר II ‘roof’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JER-20-P3",
+      "is_poetry": true,
+      "analytical": "because he did not put-me-to-death from [the] womb,\nso-that my mother would have become to me my grave,\nand her womb pregnant forever!",
+      "literary": "because he failed to strike me dead inside the womb;\nthen my mother would have turned into my tomb,\nand her womb left pregnant for all time.",
+      "dynamic": "because he did not put me to death right in the womb!\nMy mother would have become my own tomb,\nkeeping me trapped in her womb forever.",
+      "exegetical_note": "Unforgettably stark inversion of life’s origin into a tomb: Polel מוֹתְתַנִי (‘put me to death’, מוּת H4191) has an ambiguous 3ms subject—grammatically the birth-messenger of vv. 15–16 (or the birth-day of v. 14, and at a deeper level leaving God himself daringly unnamed!). Notice מֵרָחֶם (‘from/in the womb’, H7358; Swete LXX ἐν μήτρᾳ) and וְרַחְמָהֿ (marked with rafe in WLC, yet functioning as 3fs ‘her womb’) הֲרַת עוֹלָם (‘pregnant forever’, H2030 + H5769)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JER-20-P3",
+      "is_poetry": true,
+      "analytical": "Why, this, from [the] womb did I come-out\nto see toil and sorrow,\nso-that my days come-to-an-end in shame?",
+      "literary": "Why ever did I issue from the womb,\nonly to witness hardship and sorrow,\nand let my days run out in disgrace?",
+      "dynamic": "Why did I ever come out of the womb\nonly to witness trouble and grief,\nand watch my days waste away in shame?",
+      "exegetical_note": "Closes the entire cycle of Jeremiah’s Confessions (ch. 11–20) before a Masoretic petuchah with an unanswered question hanging in stark silence (echoing Job 3:11 and Ps 88’s unresolved darkness). Enclitic demonstrative זֶּה intensifies the cry לָמָּה זֶּה (‘Why ever / Why on earth?’), pairing עָמָל (‘toil/trouble’, H5999) and יָגוֹן (‘sorrow/grief’, H3015) with Qal wayyiqtol וַיִּכְלוּ בְּבֹשֶׁת יָמָי (‘and my days come to an end in shame’, כָּלָה H3615 + בֹּשֶׁת H1322)."
+    }
+  ]
+}

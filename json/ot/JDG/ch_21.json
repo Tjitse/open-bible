@@ -1,0 +1,254 @@
+{
+  "book_code": "JDG",
+  "book_name": "Judges",
+  "chapter": 21,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JDG-21-P1",
+      "title": "Israel’s Lament, Oath, and the Raid on Jabesh-gilead",
+      "start_verse": 1,
+      "end_verse": 12
+    },
+    {
+      "id": "JDG-21-P2",
+      "title": "Peace with Benjamin and the Abduction at Shiloh’s Festival",
+      "start_verse": 13,
+      "end_verse": 24
+    },
+    {
+      "id": "JDG-21-P3",
+      "title": "Closing Refrain: No King in Israel",
+      "start_verse": 25,
+      "end_verse": 25
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JDG-21-P1",
+      "is_poetry": false,
+      "analytical": "Now [the] men of Israel had sworn at Mizpah, saying, “Not a man from us shall give his daughter to Benjamin for a wife.”",
+      "literary": "Earlier, the men of Israel had taken an oath at Mizpah: “No one among us shall give his daughter in marriage to Benjamin.”",
+      "dynamic": "Now the Israelites had sworn an oath at Mizpah: “Not one of us will ever give his daughter in marriage to a Benjaminite.”",
+      "exegetical_note": "First WLC paragraph start of ch. 21 (vv. 1, 5, 13, 19, 23), opening with a subject-first vav-disjunctive pluperfect flashback (וְאִישׁ יִשְׂרָאֵל נִשְׁבַּע, ‘Now the men of Israel had sworn’) recalling a rash oath made at the Mizpah assembly of 20:1–11. CHAPTER 21 AUDIT & VERIFIED QUMRAN BOUNDS: 25 prose verses (0 poetic verses), 375 WLC tokens, strictly 7× H3068 (יְהוָה: vv. 3, 5 [2×], 7, 8, 15, 19; 0× H3069, 0× H136), 2× H430 (אֱלֹהִים: vv. 2, 3), 2 Ketiv/Qere verses (vv. 20, 22), 5 WLC paragraph starts, and 25/25 Swete LXX (Codex Vaticanus [B]) 1:1 aligned. Confirmed Qumran Judges attestation in ch. 21 is strictly limited to 4QJudgᵇ (4Q50, DJD XIV) on vv. 12–25 ONLY (zero extant Qumran fragments for vv. 1–11). Note that unlike 20:45, מִמֶּנּוּ here is genuinely 1cp (‘from us,’ Swete LXX [B] ἐξ ἡμῶν). Overrides automated gloss ‘outlook-point’ on בַּמִּצְפָּה (H4709)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JDG-21-P1",
+      "is_poetry": false,
+      "analytical": "And the people came to Bethel, and they sat there until the evening before God; and they lifted-up their voice and wept a great weeping.",
+      "literary": "And the people came to Bethel and sat there until evening before God, and they lifted up their voices and wept bitterly.",
+      "dynamic": "The people came to Bethel and sat there before God until evening, raising their voices and weeping bitterly.",
+      "exegetical_note": "Contains H430 #1 of 2 in ch. 21 (הָאֱלֹהִים ‘God,’ overriding automated gloss ‘rulers; judges’; also overrides ‘kinsman’ on הָעָם H5971). The cognate accusative וַיִּבְכּוּ בְּכִי גָדוֹל (‘wept a great weeping,’ Swete LXX [B] ἔκλαυσαν κλαυθμὸν μέγαν) creates a poignant canonical bookend with Israel’s weeping at Bochim/Bethel at the opening of Judges (2:4–5)—except now the tears flow over self-inflicted civil slaughter!"
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JDG-21-P1",
+      "is_poetry": false,
+      "analytical": "And they said, “Why, O YHWH, God of Israel, has this come-to-pass in Israel, that one tribe should be missing today from Israel?”",
+      "literary": "And they said, “Why, O Yahweh, God of Israel, has this happened in Israel, that one tribe should be missing from Israel today?”",
+      "dynamic": "They cried out, “Why, Yahweh, God of Israel, has this tragedy happened in Israel, leaving one tribe missing from Israel today?”",
+      "exegetical_note": "Contains H3068 #1 of 7 (יְהוָה) and H430 #2 of 2 (אֱלֹהֵי יִשְׂרָאֵל ‘God of Israel’) in ch. 21. Devastating moral irony: after slaughtering Benjamin’s noncombatants themselves (20:48) and binding themselves by a rash intermarriage oath (21:1), the Israelites lift a pious lament asking Yahweh WHY ‘one tribe’ (locked שֵׁבֶט H7626) is ‘missing at roll-call’ (Niphal infinitive construct לְהִפָּקֵד of פָּקַד H6485; Swete LXX [B] τοῦ ἐπισκεπῆναι) from Israel!"
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JDG-21-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass on the next-day that the people rose-early and built there an altar, and offered-up burnt-offerings and peace-offerings.",
+      "literary": "The next day the people rose early, built an altar there, and offered burnt offerings and peace offerings.",
+      "dynamic": "Early the next morning the people built an altar there and offered burnt offerings and fellowship offerings.",
+      "exegetical_note": "Clusters four locked glossary terms in ten tokens: בָּנָה (H1129, ‘built’), מִזְבֵּחַ (H4196, ‘altar’), עֹלָה (H5930, ‘burnt offerings’), and שֶׁלֶם (H8002, ‘peace offerings / fellowship offerings’; Swete LXX [B] ὁλοκαυτώσεις καὶ τελείας, echoing 20:26). Yet unlike 20:27–28, notice that Israel never once inquires of Yahweh’s counsel during their entire ch. 21 rescue scheme! Overrides automated gloss ‘kinsman’ on הָעָם (H5971)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JDG-21-P1",
+      "is_poetry": false,
+      "analytical": "Then [the] sons of Israel said, “Who [is there] who did not come-up in the assembly from all [the] tribes of Israel to YHWH?” For the great oath had been [made] concerning whoever did not come-up to YHWH at Mizpah, saying, “Dying, he shall be put-to-death!”",
+      "literary": "Then the sons of Israel asked, “Who among all the tribes of Israel did not come up in the assembly to Yahweh?” For they had sworn a solemn oath concerning anyone who did not come up to Yahweh at Mizpah, saying, “He shall surely be put to death.”",
+      "dynamic": "Then the Israelites asked, “Which of all the tribes of Israel failed to come up to the assembly before Yahweh?” For they had taken a solemn oath regarding anyone who failed to appear before Yahweh at Mizpah: “That person must surely be put to death.”",
+      "exegetical_note": "Second WLC paragraph start of ch. 21, containing H3068 #2–3 of 7 (יְהוָה, 2×), preserved identically across all three tiers. Rather than repenting of one rash oath (v. 1), Israel reaches for a SECOND rash oath—הַשְּׁבוּעָה הַגְּדוֹלָה (‘the great/solemn oath,’ locked שְׁבוּעָה H7621)—carrying the emphatic Mosaic capital-penalty formula מוֹת יוּמָת (Qal infinitive absolute + Hophal imperfect of מוּת H4191: OAV ‘Dying, he shall be put-to-death!,’ OLV ‘He shall surely be put to death,’ ODV ‘That person must surely be put to death’; Swete LXX [B] Θανάτῳ θανατωθήσεται). Uses locked קָהָל (H6951, ‘assembly’) and שֵׁבֶט (H7626, ‘tribes’), overriding automated gloss ‘outlook-point’ on הַמִּצְפָּה (H4709)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JDG-21-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel had-compassion [felt-remorse] toward Benjamin their [lit. his] brother, and they said, “Today one tribe has been hewn-off [cut-down] from Israel!",
+      "literary": "And the sons of Israel felt remorse for Benjamin their brother, and said, “One tribe has been cut off from Israel today!",
+      "dynamic": "The Israelites grieved with remorse over their brother Benjamin and said, “Today a whole tribe has been cut off from Israel!",
+      "exegetical_note": "Niphal וַיִּנָּחֲמוּ (נָחַם H5162, ‘felt remorse / were moved to pity,’ recurring at v. 15; Swete LXX [B] παρεκλήθησαν) expresses belated sorrow over their brother (collective 3ms suffix אָחִיו, ‘his brother’). Vivid logging verb נִגְדַּע (Niphal of גָּדַע H1438, ‘hewn off / cut down like a branch’; Swete LXX [B] Ἐξεκόπη) puns subtly on locked שֵׁבֶט (H7626, both ‘branch/rod’ and ‘tribe’!)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JDG-21-P1",
+      "is_poetry": false,
+      "analytical": "What shall we do for them—for those who remain—for wives, seeing-that we ourselves have sworn by YHWH not to give to them from our daughters for wives?”",
+      "literary": "What shall we do for wives for those who are left, since we have sworn by Yahweh not to give them any of our daughters as wives?”",
+      "dynamic": "How can we provide wives for the survivors, since we swore by Yahweh not to give them any of our own daughters in marriage?”",
+      "exegetical_note": "Contains H3068 #4 of 7 in ch. 21 (בַיהוָה, ‘by Yahweh,’ invoking the Tetragrammaton as guarantor of their rash vow—echoing the tragic rigidity of Jephthah’s vow in 11:35!). Notice the appositional clarification לָהֶם לַנּוֹתָרִים (‘for them—for the survivors,’ Niphal participle of יָתַר H3498; Swete LXX [B] doubles τοῖς περισσοῖς τοῖς ὑπολειφθεῖσιν). Uses locked עָשָׂה (H6213)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JDG-21-P1",
+      "is_poetry": false,
+      "analytical": "And they said, “What one [is there] from [the] tribes of Israel who did not come-up to YHWH at Mizpah?” And behold, no man had come to the camp from Jabesh-gilead, to the assembly.",
+      "literary": "So they asked, “Is there any one of the tribes of Israel that did not come up to Yahweh at Mizpah?” And behold, no one had come to the camp from Jabesh-gilead, to the assembly.",
+      "dynamic": "So they asked, “Was there any group among the tribes of Israel that did not come up to Yahweh at Mizpah?” And sure enough, no one from Jabesh-gilead had come to the camp for the assembly.",
+      "exegetical_note": "Contains H3068 #5 of 7 in ch. 21, alongside three locked glossary terms: שֵׁבֶט (H7626, ‘tribes’), מַחֲנֶה (H4264, ‘camp’), and קָהָל (H6951, ‘assembly’). CANONICAL FORESHADOWING: יָבֵישׁ גִּלְעָד (Jabesh-gilead, H3003 + H1568, a Transjordanian town in eastern Manasseh) enters Scripture right here—establishing the deep kinship bond between Jabesh-gilead and Benjamin that will later motivate Benjaminite King Saul of Gibeah to rush to rescue Jabesh-gilead from Nahash the Ammonite (1 Sam 11:1–11), and inspire the grateful men of Jabesh-gilead to risk their lives retrieving Saul’s body from Beth-shean (1 Sam 31:11–13)!"
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JDG-21-P1",
+      "is_poetry": false,
+      "analytical": "For the people were mustered, and behold, there [was] not a man there from [the] inhabitants of Jabesh-gilead.",
+      "literary": "For when the people were mustered, behold, not a single inhabitant of Jabesh-gilead was there.",
+      "dynamic": "When they took a roll call of the people, not a single person from Jabesh-gilead was present.",
+      "exegetical_note": "Hithpael וַיִּתְפָּקֵד הָעָם (‘and the people were mustered / roll-called,’ פָּקַד H6485, overriding automated gloss ‘kinsman’ on הָעָם H5971) confirms the absence of any delegate from Jabesh-gilead (Swete LXX [B] omits presentative וְהִנֵּה ‘and behold’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JDG-21-P1",
+      "is_poetry": false,
+      "analytical": "So the congregation sent there twelve thousand men from [the] sons of valor [strength], and they commanded them, saying, “Go and strike [the] inhabitants of Jabesh-gilead with [the] edge [lit. mouth] of [the] sword, along-with the women and the little-ones.",
+      "literary": "So the congregation sent twelve thousand of their bravest warriors there and commanded them, saying, “Go and strike the inhabitants of Jabesh-gilead with the edge of the sword, including the women and the little ones.",
+      "dynamic": "So the community dispatched twelve thousand of their strongest warriors with these orders: “Go and put the inhabitants of Jabesh-gilead to the sword, including the women and children.",
+      "exegetical_note": "To solve one slaughter (Benjamin), Israel orders a SECOND slaughter against a fellow Israelite town—sending 12,000 ‘sons of valor’ (מִבְּנֵי הֶחָיִל, locked חַיִל H2428) by decree of locked הָעֵדָה (H5712, ‘the congregation’). SWETE LXX (B) MINUS: Codex Vaticanus omits MT’s final phrase וְהַנָּשִׁים וְהַטָּף (‘along with the women and the little ones,’ טַף H2945), ending v. 10 at ἐν στόματι ῥομφαίας (‘with the edge of the sword’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JDG-21-P1",
+      "is_poetry": false,
+      "analytical": "And this [is] the thing [matter] that you [pl.] shall do: every male, and every woman knowing [the] bed [lying] of a male, you [pl.] shall devote-to-destruction.”",
+      "literary": "And this is what you shall do: every male and every woman who has lain with a male you shall devote to destruction.”",
+      "dynamic": "This is what you must do: completely destroy every male and every woman who is not a virgin.”",
+      "exegetical_note": "Uses locked historical-glossary verb חָרַם (H2763, Hiphil תַּחֲרִימוּ: OAV ‘you shall devote-to-destruction,’ OLV ‘you shall devote to destruction,’ ODV ‘completely destroy’; Swete LXX [B] ἀναθεματιεῖτε), alongside locked דָּבָר (H1697) and עָשָׂה (H6213). Chillingly, Israel adapts the exact Midianite war decree of Num 31:17–18 (כָּל־זָכָר וְכָל־אִשָּׁה יֹדַעַת מִשְׁכַּב־זָכָר, ‘every male and every woman who has known lying with a male’) and aims the sacred ban inward against an Israelite town! SWETE LXX (B) PLUS: Codex Vaticanus makes the implicit exception explicit by adding τὰς δὲ παρθένους περιποιήσεσθε. καὶ ἐποίησαν οὕτως (‘but the virgins you shall preserve alive; and they did so’) at the end of v. 11. Primary tiers translate MT cleanly and note the expansion in Swete LXX (B)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JDG-21-P1",
+      "is_poetry": false,
+      "analytical": "And they found among [the] inhabitants of Jabesh-gilead four hundred virgin young-women who had not known a man by lying [with] a male; and they brought them to the camp [at] Shiloh, which [is] in [the] land of Canaan.",
+      "literary": "And they found among the inhabitants of Jabesh-gilead four hundred young virgins who had never lain with a man, and they brought them to the camp at Shiloh, which is in the land of Canaan.",
+      "dynamic": "Among the people of Jabesh-gilead they found four hundred young virgin women who had never slept with a man, and they brought them to the camp at Shiloh in the land of Canaan.",
+      "exegetical_note": "QUMRAN DSS WITNESS (VERIFIED EXTANT BOUNDS START): 4QJudgᵇ (4Q50, DJD XIV) resumes extant attestation across Judg 21:12–25, serving as our closest ancient Hebrew witness to the closing epilogue! The explicit geographical qualifier שִׁלֹה אֲשֶׁר בְּאֶרֶץ כְּנָעַן (‘Shiloh, which is in the land of Canaan,’ locked אֶרֶץ H776; overriding automated OSHB gloss ‘merchant’ on proper name כְּנָעַן H3667; compare Josh 21:2; 22:9) highlights the Jordan River crossing from Transjordanian Gilead back to Israel’s Cisjordanian sanctuary camp (locked מַחֲנֶה H4264). Note MT again uses masculine plural pronominal suffix אוֹתָם (‘them’) for the young women (compare 19:24; Swete LXX [B] feminine αὐτάς)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JDG-21-P2",
+      "is_poetry": false,
+      "analytical": "Then the whole congregation sent and spoke to [the] sons of Benjamin who [were] at [the] Rock [Crag] of Rimmon, and they proclaimed peace to them.",
+      "literary": "Then the whole congregation sent word and spoke to the sons of Benjamin who were at the Rock of Rimmon, and proclaimed peace to them.",
+      "dynamic": "Then the whole community sent messengers to speak to the Benjaminites at the Rock of Rimmon and offered them terms of peace.",
+      "exegetical_note": "Third WLC paragraph start of ch. 21 (within extant bounds of 4QJudgᵇ [4Q50, DJD XIV], 21:12–25). Uses locked עֵדָה (H5712, ‘congregation / community’) and locked שָׁלוֹם (H7965, ‘peace’). The idiom וַיִּקְרְאוּ לָהֶם שָׁלוֹם (‘proclaimed peace / offered terms of peace to them,’ Swete LXX [B] ἐκάλεσαν αὐτοὺς εἰς εἰρήνην) echoes Deuteronomy’s siege-peace formula (Deut 20:10), now sadly needed to reconcile surviving brothers hiding on the Rock of Rimmon (20:47)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JDG-21-P2",
+      "is_poetry": false,
+      "analytical": "So Benjamin returned at that time, and they gave to them the women whom they had kept-alive from [the] women of Jabesh-gilead; yet they had not found [enough] for them thus [so].",
+      "literary": "So Benjamin returned at that time, and they gave them the women whom they had spared from the women of Jabesh-gilead; yet even so there were not enough for them.",
+      "dynamic": "So the Benjaminites returned at that time, and the Israelites gave them the women they had spared from Jabesh-gilead—but there were still not enough wives for all of them.",
+      "exegetical_note": "Within extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25). Four hundred women from Jabesh-gilead leave two hundred of the six hundred Benjaminite survivors still without wives: וְלֹא־מָצְאוּ לָהֶם כֵּן (literally ‘yet they did not find [enough] for them thus,’ overriding automated OSHB gloss ‘forasmuch as’ on כֵּן H3651; compare Num 11:22; Josh 17:16 for idiomatic מָצָא = ‘suffice / be enough’). NOTABLE SWETE LXX (B) DIVERGENCE: Codex Vaticanus curiously renders the closing clause as καὶ ἤρεσεν αὐτοῖς οὕτως (‘and it pleased them thus,’ apparently mistaking or reading a different verb for MT’s וְלֹא־מָצְאוּ!). Piel חִיּוּ (חָיָה H2421) means ‘kept alive / spared.’"
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JDG-21-P2",
+      "is_poetry": false,
+      "analytical": "And the people felt-remorse [had-compassion] for Benjamin, because YHWH had made a breach in [the] tribes of Israel.",
+      "literary": "And the people felt remorse for Benjamin, because Yahweh had made a breach among the tribes of Israel.",
+      "dynamic": "The people felt deep sorrow for Benjamin because Yahweh had made a gap in the tribes of Israel.",
+      "exegetical_note": "Contains H3068 #6 of 7 in ch. 21 (יְהוָה), within extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25). Again (compare v. 3), the people attribute the פֶּרֶץ (‘breach / gap / breaking forth,’ H6556; Swete LXX [B] διακοπήν; compare 2 Sam 6:8) among the twelve tribes (locked שֵׁבֶט H7626 + עָשָׂה H6213) to Yahweh, even while acting on their own initiative without inquiring of him. Overrides automated gloss ‘kinsman’ on הָעָם (H5971)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JDG-21-P2",
+      "is_poetry": false,
+      "analytical": "Then [the] elders of the congregation said, “What shall we do for those who remain for wives, since women [lit. woman] have been wiped-out from Benjamin?”",
+      "literary": "Then the elders of the congregation said, “What shall we do for wives for those who remain, since the women of Benjamin have been wiped out?”",
+      "dynamic": "So the elders of the community asked, “What can we do to get wives for the remaining men, since all the women of Benjamin have been wiped out?”",
+      "exegetical_note": "Within extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25). זִקְנֵי הָעֵדָה (‘the elders of the congregation,’ locked עֵדָה H5712) reprise the dilemma of v. 7 for the remaining 200 men, using stark collective singular Niphal נִשְׁמְדָה ... אִשָּׁה (‘woman has been exterminated/wiped out from Benjamin,’ שָׁמַד H8045; Swete LXX [B] ἠφανίσθη ... γυνή). Uses locked עָשָׂה (H6213)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JDG-21-P2",
+      "is_poetry": false,
+      "analytical": "And they said, “[There must be] an inheritance [possession] of [the] escaped-remnant for Benjamin, so-that a tribe may not be blotted-out from Israel.",
+      "literary": "And they said, “The escaped remnant of Benjamin must have an inheritance, so that no tribe may be blotted out from Israel.",
+      "dynamic": "They declared, “The surviving remnant of Benjamin must have heirs to keep their ancestral land, so that a tribe is not wiped out from Israel.",
+      "exegetical_note": "Within extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25). יְרֻשַּׁת פְּלֵיטָה לְבִנְיָמִן (‘an inheritance/possession for the escaped remnant of Benjamin,’ יְרֻשָּׁה H3425 + פְּלֵיטָה H6413; Swete LXX [B] Κληρονομία διασωζομένων) emphasizes the covenantal necessity of preserving all twelve tribal allotments. CRITICAL OSHB HOMOGRAPH OVERRIDE: Niphal יִמָּחֶה derives from מָחָה I (H4229a, ‘wipe out / blot out,’ compare Deut 25:6; Swete LXX [B] ἐξαλειφθήσεται), NOT homograph מָחָה II (‘full of marrow,’ which automated OSHB glosses wrongly assign!). Uses locked שֵׁבֶט (H7626)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JDG-21-P2",
+      "is_poetry": false,
+      "analytical": "Yet we ourselves are not able to give to them wives from our daughters, for [the] sons of Israel swore, saying, ‘Cursed [be] the one giving a wife to Benjamin!’”",
+      "literary": "Yet we cannot give them wives from our own daughters, for the sons of Israel have sworn, ‘Cursed be the one who gives a wife to Benjamin!’”",
+      "dynamic": "Yet we cannot give them any of our own daughters in marriage, because the Israelites swore an oath: ‘Cursed is anyone who gives a wife to Benjamin!’”",
+      "exegetical_note": "Within extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25). Quotes the exact legal wording of the Mizpah curse using locked אָרוּר (H779, ‘Cursed be...’; Swete LXX [B] Ἐπικατάρατος, echoing the covenantal curse formulas of Deut 27:15–26)—and note the narrow legalistic loophole the elders are about to exploit: the oath forbids GIVING (נֹתֵן) a daughter, which they absurdly distinguish from letting the Benjaminites SEIZE them!"
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JDG-21-P2",
+      "is_poetry": false,
+      "analytical": "So they said, “Behold, [the] pilgrim-festival [feast] of YHWH [is] at Shiloh from days to days [year by year], which [is] on the north of Bethel, toward [the] rising of the sun [east] of the highway that goes-up from Bethel to Shechem, and on the south of Lebonah.”",
+      "literary": "So they said, “Behold, there is an annual festival of Yahweh at Shiloh, north of Bethel, toward the sunrise from the main road ascending from Bethel to Shechem, and south of Lebonah.”",
+      "dynamic": "Then they said, “Look, the annual festival of Yahweh is held at Shiloh, which is north of Bethel, east of the main road going up from Bethel to Shechem, and south of Lebonah.”",
+      "exegetical_note": "Fourth WLC paragraph start of ch. 21, containing H3068 #7 of 7 (final Tetragrammaton occurrence of the Book of Judges!), within extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25). Uses locked חַג (H2282: OAV ‘pilgrim-festival [feast],’ OLV/ODV ‘festival’; Swete LXX [B] ἑορτὴ Κυρίου) + temporal idiom מִיָּמִים יָמִימָה (‘from days to days,’ i.e., ‘annually / year by year,’ compare 11:40; Exod 13:10; 1 Sam 1:3)—almost certainly the autumn vintage festival of Ingathering/Booths (Deut 16:13–15), given the surrounding vineyards in v. 20! The extraordinarily detailed highway directions pinpointing Shiloh (modern Khirbet Seilun, between Bethel, Shechem, and Lebonah [modern Lubban ash-Sharqiyya]) suggest a narrator writing for a later audience after Shiloh’s destruction (compare Jer 7:12; Ps 78:60)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JDG-21-P2",
+      "is_poetry": false,
+      "analytical": "And they commanded [the] sons of Benjamin, saying, “Go and lie-in-ambush in the vineyards,",
+      "literary": "And they instructed the sons of Benjamin, saying, “Go and lie in wait in the vineyards,",
+      "dynamic": "So they instructed the Benjaminites: “Go and hide in ambush in the vineyards",
+      "exegetical_note": "KETIV/QERE #19 (Judg 21:20): Consonantal Ketiv reads singular ויצו (wayṣaw, ‘and he commanded’), whereas Masoretic Qere reads plural וַיְצַוּוּ (wayṣawwû, ‘and they commanded,’ referring to the elders of the congregation and supported by Swete LXX [B] καὶ ἐνετείλαντο). Primary tiers strictly follow Qere. Within extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25). Bitter verbal irony: the very verb of warfare ambush (אָרַב H693, ‘lie in ambush,’ used against Gibeah throughout 20:29–38!) is now directed against Israel’s own young women celebrating a sacred festival of Yahweh!"
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JDG-21-P2",
+      "is_poetry": false,
+      "analytical": "and watch, and behold: when [the] daughters of Shiloh come-out to dance in the dances, then you [pl.] shall come-out from the vineyards and seize [snatch] for yourselves, each man his wife, from [the] daughters of Shiloh, and go [to the] land of Benjamin.",
+      "literary": "and keep watch. When the daughters of Shiloh come out to join in the dances, then come out of the vineyards and each of you seize a wife for himself from the daughters of Shiloh, and return to the land of Benjamin.",
+      "dynamic": "and watch closely. When the young women of Shiloh come out to perform the festival dances, rush out of the vineyards, each of you grab a wife for himself from the young women of Shiloh, and head back to the land of Benjamin.",
+      "exegetical_note": "Within extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25). Joyous liturgical dancing (לָחוּל בַּמְּחֹלוֹת, Qal infinitive construct of חוּל H2342 + מְחוֹלָה H4246; Swete LXX [B] χορεύειν ἐν τοῖς χοροῖς, compare Exod 15:20; Judg 11:34) is subverted into mass abduction by the rare predatory verb וַחֲטַפְתֶּם (חָטַף H2414, ‘snatch / seize suddenly,’ used in Ps 10:9 of a lurking lion snatching the helpless; Swete LXX [B] ἁρπάσατε)! Uses locked אֶרֶץ (H776, ‘land of Benjamin’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JDG-21-P2",
+      "is_poetry": false,
+      "analytical": "And it shall come-to-pass, when their fathers or their brothers come to contend [lodge-a-complaint] with us, that we will say to them, ‘Be-gracious to us [regarding] them, for we did not take for each man his wife in the battle, nor did you [pl.] yourselves give [them] to them—[otherwise] at this time you [pl.] would be guilty!’”",
+      "literary": "And if their fathers or brothers come to contend with us, we will say to them, ‘Be gracious to us regarding them, for we did not take a wife for every man in the battle. Besides, you did not give them away yourselves—otherwise you would now be guilty.’”",
+      "dynamic": "And if their fathers or brothers come to lodge a complaint with us, we will tell them, ‘Please be generous and let us have them, because we did not obtain enough wives for all the men in the battle at Jabesh-gilead; and since you did not give your daughters to them yourselves, you are not guilty of breaking the oath.’”",
+      "exegetical_note": "KETIV/QERE #20 (Judg 21:22 — FINAL K/Q PAIR OF JUDGES!): Consonantal Ketiv reads לרוב (lārôb/lĕrôb, orthographic waw/yod variant), while Masoretic Qere reads לָרִיב (lārîb, Qal infinitive construct of רִיב H7378, ‘to contend / bring a legal dispute,’ supported by Swete LXX [B] κρίνεσθαι and overriding automated OSHB gloss ‘displaying contention against him’). Primary tiers strictly follow Qere. Within extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25). CRITICAL OSHB HOMOGRAPH OVERRIDE: Qal imperative חָנּוּנוּ derives from חָנַן I (H2603a, ‘be gracious to us / grant us graciously’; Swete LXX [B] Ἔλεος ποιήσατε ἡμῖν αὐτάς), NOT homograph חָנַן II (‘be loathsome,’ which automated OSHB glosses wrongly supply!). Also overrides ‘desire’ on אוֹ (H176, ‘or’) and archaic ‘thou’ on אַתֶּם (H859). SYNTAX & MORAL CASUISTRY: The elders’ closing defense (כִּי לֹא אַתֶּם נְתַתֶּם לָהֶם כָּעֵת תֶּאְשָׁמוּ) rests on hollow legalistic casuistry—arguing that because the fathers did not actively GIVE their daughters away (they were abducted instead!), they avoid incurring guilt (אָשַׁם H816) under the curse of v. 18 (note Swete LXX [B] misreads כָּעֵת ‘at this time / now’ as ὡς κλῆρος ‘as a lot’)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JDG-21-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Benjamin did so, and they took [lifted] wives according-to their number from the dancing-women whom they carried-off [abducted]; and they went and returned to their inheritance, and they rebuilt the cities and dwelt in them.",
+      "literary": "So the sons of Benjamin did this; they took wives according to their number from the dancers whom they abducted. Then they went and returned to their inheritance, rebuilt the towns, and settled in them.",
+      "dynamic": "So the Benjaminites did just that. They took as many wives as they needed from the young women dancing there, carrying them off. Then they returned to their ancestral territory, rebuilt their towns, and settled in them.",
+      "exegetical_note": "Fifth and final WLC paragraph start of ch. 21 (within extant bounds of 4QJudgᵇ [4Q50, DJD XIV], 21:12–25). The narrator exposes the moral ugliness of the scheme in a single blunt legal verb: אֲשֶׁר גָּזָלוּ (‘whom they tore away / robbed / abducted,’ גָּזַל H1497, standard Torah verb for violent robbery in Lev 6:2[5:21]; Deut 28:29; Swete LXX [B] ὧν ἥρπασαν)! Note also the distinctive idiom וַיִּשְׂאוּ נָשִׁים (‘lifted/took wives,’ compare Ruth 1:4; 2 Chr 11:21; Ezra 10:44) for לְמִסְפָּרָם (‘according to their number,’ i.e., 200 wives for the remaining 200 men). Uses locked עָשָׂה (H6213, overriding ‘forasmuch as’ on כֵּן H3651), נַחֲלָה (H5159, ‘inheritance’), and בָּנָה (H1129, ‘rebuilt’), with masculine plural suffix בָּהֶם referring to feminine הֶעָרִים (‘in them,’ Swete LXX [B] ἐν αὐταῖς)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JDG-21-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel went-away [dispersed] from there at that time, each man to his tribe and to his clan; and they went-out from there, each man to his inheritance.",
+      "literary": "Then the sons of Israel dispersed from there at that time, each man returning to his tribe and clan; and from there they set out, each to his own inheritance.",
+      "dynamic": "At that time the Israelites also left and dispersed, each man returning to his own tribe and clan, and each heading back to his ancestral property.",
+      "exegetical_note": "Within extant bounds of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25). Hithpael וַיִּתְהַלְּכוּ (‘dispersed / went their ways,’ הָלַךְ H1980) dissolves the pan-tribal coalition that had gathered ‘as one man’ (20:1, 8, 11), returning every Israelite to his own tribe (locked שֵׁבֶט H7626), clan (מִשְׁפָּחָה H4940), and inheritance (locked נַחֲלָה H5159)—leaving Benjamin physically preserved yet Israel spiritually fractured."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JDG-21-P3",
+      "is_poetry": false,
+      "analytical": "In those days there [was] no king in Israel; each man would do [what was] right in his own eyes.",
+      "literary": "In those days there was no king in Israel; each person would do what was right in his own eyes.",
+      "dynamic": "In those days Israel had no king; each person did what looked right in their own eyes.",
+      "exegetical_note": "THE FINAL VERSE OF THE BOOK OF JUDGES—repeating the full editorial refrain of 17:6 verbatim across all three tiers (joining half-forms at 18:1 and 19:1; Swete LXX [B] ἐν δὲ ταῖς ἡμέραις ἐκείναις οὐκ ἦν βασιλεὺς ἐν Ἰσραήλ· ἀνὴρ τὸ εὐθὲς ἐνώπιον αὐτοῦ ἐποίει). QUMRAN DSS WITNESS: Extant in fragmentary form at the close of 4QJudgᵇ (4Q50, DJD XIV, 21:12–25), attesting this exact concluding verdict in the late Second Temple Hebrew tradition. Uses locked מֶלֶךְ (H4428, ‘king’) and עָשָׂה (H6213, habitual Qal Yiqtol יַעֲשֶׂה, ‘would do’), overriding automated OSHB gloss ‘spring’ on עַיִן (H5869, ‘eyes’). Measuring Israel’s downward spiral from Joshua’s death through Micah’s shrine, Gibeah’s atrocity, civil war, and the Shiloh abductions against Moses’ warning in Deut 12:8, this stark final sentence closes Judges on an aching theological question—pointing directly forward to Bethlehem in Ruth and to the rise of Israel’s monarchy in 1–2 Samuel."
+    }
+  ]
+}

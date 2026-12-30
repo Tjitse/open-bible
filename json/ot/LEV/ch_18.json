@@ -1,0 +1,305 @@
+{
+  "book_code": "LEV",
+  "book_name": "Leviticus",
+  "chapter": 18,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "LEV-18-P1",
+      "title": "Rejection of Egyptian and Canaanite Practices",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "LEV-18-P2",
+      "title": "Prohibited Kinship and Marital Unions",
+      "start_verse": 6,
+      "end_verse": 18
+    },
+    {
+      "id": "LEV-18-P3",
+      "title": "Further Sexual Prohibitions and Molech Child Sacrifice",
+      "start_verse": 19,
+      "end_verse": 23
+    },
+    {
+      "id": "LEV-18-P4",
+      "title": "Warning Against Defiling the Land",
+      "start_verse": 24,
+      "end_verse": 30
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LEV-18-P1",
+      "is_poetry": false,
+      "analytical": "And YHWH spoke to Moses, saying:",
+      "literary": "Then Yahweh spoke to Moses:",
+      "dynamic": "Then Yahweh spoke to Moses:",
+      "exegetical_note": "WLC opens a major paragraph break introducing Leviticus 18, the first chapter of the apodictic moral legislation within the Holiness Code (chs. 17–26), moving from sacred slaughter and blood theology (ch. 17) to kinship integrity, sexual ethics, and covenant separation from pagan practices (later paired with casuistic judicial penalties in ch. 20). DIVINE-NAME & CHAPTER AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 7× across Leviticus 18 (vv. 1, 2, 4, 5, 6, 21, 30), including 6× in the signature Holiness Code self-predication refrain אֲנִי יְהוָה (‘I am Yahweh’ / ‘I am Yahweh your God’); H430 (אֱלֹהִים, ‘God’) occurs 4× (vv. 2, 4, 21, 30); Ketiv/Qere pairs occur 0×; Pentateuchal Qere Perpetuum הִוא occurs 10× (vv. 7, 8, 11, 12, 13, 14, 15, 16, 17, 22); all 30 verses are prose; and Swete LXX aligns 1:1 across all 30 verses. VERIFIED QUMRAN DSS BOUNDS FOR LEVITICUS 18: Only 4Q23 (4QLev-Numᵃ, DJD XII, strictly extant at 18:16–18, 20–21) and 11Q1 (11QpaleoLevᵃ, strictly extant at 18:27–30) preserve verified fragments of Leviticus 18; ZERO extant Qumran or Masada manuscripts survive at 18:1–15, 19, or 22–26. Note Swete LXX renders Piel wayyiqtol וַיְדַבֵּר with εἶπεν (‘said’) rather than its usual ἐλάλησεν (‘spoke’). First of 7× H3068 tokens."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LEV-18-P1",
+      "is_poetry": false,
+      "analytical": "“Speak to [the] sons of Israel, and you shall say to them, ‘I [am] YHWH your God.",
+      "literary": "“Speak to the people of Israel and say to them, ‘I am Yahweh your God.",
+      "dynamic": "“Speak to the Israelites and tell them, ‘I am Yahweh your God.",
+      "exegetical_note": "OSHB OVERRIDE: Token 9 אֱלֹהֵיכֶם (H430, ‘your God,’ first of 4× in ch. 18) prints erroneous gloss ‘rulers; judges; divine ones; angels.’ Opens the nested speech to Israel with the solemn covenantal self-predication אֲנִי יְהוָה אֱלֹהֵיכֶם (‘I am Yahweh your God,’ first of 6× אֲנִי יְהוָה refrains in ch. 18 and second of 7× H3068 tokens; Swete LXX Ἐγὼ Κύριος ὁ θεὸς ὑμῶν), echoing the Decalogue prologue (Exod 20:2) and anchoring every ethical demand of the chapter in Yahweh’s personal covenant relationship with Israel."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LEV-18-P1",
+      "is_poetry": false,
+      "analytical": "According-to [the] practice [doing] of [the] land of Egypt, in which you dwelt, you shall not do; and according-to [the] practice [doing] of [the] land of Canaan, into which I [am] bringing you there, you shall not do; and in their statutes [customs] you shall not walk.",
+      "literary": "You shall not follow the practices of the land of Egypt, where you lived, nor follow the practices of the land of Canaan, to which I am bringing you; you shall not walk in their customs.",
+      "dynamic": "You must not live according to the practices of the land of Egypt, where you used to live, nor follow the practices of the land of Canaan, where I am bringing you. You must not follow their customs.",
+      "exegetical_note": "OSHB OVERRIDE: Token 11 כְּנַעַן (H3667, proper geographic name ‘Canaan’) prints erroneous homograph gloss ‘merchant; s.’ Frames Israel’s holiness geographically between the bondage they left (אֶרֶץ־מִצְרַיִם, where royal sibling marriage was attested in pharaonic courts) and the promised land ahead (אֶרֶץ־כְּנַעַן, where Hiphil participle מֵבִיא ‘am bringing’ emphasizes Yahweh’s present, active guidance). Note the deliberate irony in וּבְחֻקֹּתֵיהֶם לֹא תֵלֵכוּ (locked חֻקָּה H2708, ‘statutes / enactments / customs’): pagan practices masquerade as fixed cultural ordinances, standing in sharp antithesis to Yahweh’s own חֻקֹּתַי (‘my statutes’) in v. 4. SWETE LXX DIVERGENCE: Swete LXX renders the first לֹא תַעֲשׂוּ as passive οὐ ποιηθήσεται (‘it shall not be done’) while keeping active οὐ ποιήσετε (‘you shall not do’) in the second clause."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LEV-18-P1",
+      "is_poetry": false,
+      "analytical": "My judgments [ordinances] you shall do, and my statutes you shall keep, to walk in them; I [am] YHWH your God.",
+      "literary": "You shall carry out my judgments and keep my statutes, walking in them. I am Yahweh your God.",
+      "dynamic": "Instead, you must obey my rulings and carefully follow my statutes. I am Yahweh your God.",
+      "exegetical_note": "OSHB OVERRIDE: Token 11 אֱלֹהֵיכֶם (H430, ‘your God,’ second of 4× in ch. 18) prints ‘rulers; judges; divine ones; angels.’ Fronts both direct objects for emphatic contrast against v. 3: locked מִשְׁפָּטַי (מִשְׁפָּט H4941, ‘judgments / ordinances / rulings’; Swete LXX τὰ κρίματά μου) and locked חֻקֹּתַי (חֻקָּה H2708, ‘statutes / decrees’; Swete LXX τὰ προστάγματά μου), paired with Qal infinitive construct לָלֶכֶת בָּהֶם (‘to walk in them,’ directly reversing וּבְחֻקֹּתֵיהֶם לֹא תֵלֵכוּ in v. 3). Third of 7× H3068 tokens and second of 6× אֲנִי יְהוָה refrains in ch. 18."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LEV-18-P1",
+      "is_poetry": false,
+      "analytical": "And you shall keep my statutes and my judgments, which the human [person] shall do them and live by them; I [am] YHWH.",
+      "literary": "You shall therefore keep my statutes and my judgments; if a person does them, he shall live by them. I am Yahweh.",
+      "dynamic": "So keep my statutes and my rulings, for the person who obeys them will find life through them. I am Yahweh.",
+      "exegetical_note": "CANONICAL LANDMARK — COVENANT LIFE FORMULA: Chiasmically inverts the noun order of v. 4 (חֻקֹּתַי ... מִשְׁפָּטַי) and crowns the prologue with the foundational Torah promise אֲשֶׁר יַעֲשֶׂה אֹתָם הָאָדָם וָחַי בָּהֶם (‘which a person shall do and live by them,’ locked אָדָם H120 ‘human / person’ + Qal weqatal וָחַי from חָיַי H2425 ‘live’). This clause becomes a major canonical refrain across both Testaments: quoted verbatim three times in Ezekiel’s covenant lawsuit (Ezek 20:11, 13, 21), recalled in Nehemiah’s Levitical confession (Neh 9:29), and cited by Paul via the Septuagint in Rom 10:5 and Gal 3:12. Within Leviticus 18, ‘living by them’ signifies covenant flourishing and secure habitation in the promised land (contrasting directly with the land vomiting out transgressors in vv. 25–29). SWETE LXX EXPANSION: Swete LXX twice inserts πάντα (‘all’), adds καὶ ποιήσετε αὐτά (‘and you shall do them’), and expands the final short refrain אֲנִי יְהוָה to ἐγὼ Κύριος ὁ θεὸς ὑμῶν (‘I am the Lord your God’). Fourth of 7× H3068 tokens and third of 6× אֲנִי יְהוָה refrains."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LEV-18-P2",
+      "is_poetry": false,
+      "analytical": "None [man by man] to any flesh of his flesh [close-relative] shall you [pl.] approach to uncover nakedness; I [am] YHWH.",
+      "literary": "None of you shall approach any close blood relative to uncover nakedness. I am Yahweh.",
+      "dynamic": "None of you may approach any close relative to have sexual relations. I am Yahweh.",
+      "exegetical_note": "WLC opens the first of twelve consecutive paragraph breaks (vv. 6–17), setting apart the overarching kinship rule (v. 6) and each individual incest prohibition (vv. 7–17). Distributive doubling אִישׁ אִישׁ (‘man by man / anyone,’ H376) governs 3ms suffix בְּשָׂרוֹ yet shifts to corporate 2mp verb לֹא תִקְרְבוּ (‘you [pl.] shall not approach,’ קָרַב H7126; Swete LXX levels to 3ms οὐ προσελεύσεται). Compound construct שְׁאֵר בְּשָׂרוֹ (‘flesh of his flesh,’ שְׁאֵר H7607 + בָּשָׂר H1320; Swete LXX οἰκεῖα σαρκὸς αὐτοῦ) denotes any near blood kinswoman (extended by affinity to close in-laws in vv. 8, 14–17). KEY CHAPTER IDIOM — גָּלָה עֶרְוָה: Piel infinitive לְגַלּוֹת (גָּלָה H1540, ‘uncover’) + עֶרְוָה (H6172, ‘nakedness’; 24× גָּלָה and 32× עֶרְוָה in chs. 18 and 20; Swete LXX ἀποκαλύψαι ἀσχημοσύνην ‘uncover indecency’) is the standard biblical legal euphemism for sexual intercourse and for violating a kinsman’s marital honor. OAV and OLV strictly preserve ‘uncover [the] nakedness of’ throughout ch. 18, while ODV unpacks the idiom clearly as ‘have sexual relations with’ (or ‘dishonor ... by having sexual relations with’ where the male kinsman’s honor is named). Fifth of 7× H3068 tokens and fourth of 6× אֲנִי יְהוָה refrains."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LEV-18-P2",
+      "is_poetry": false,
+      "analytical": "[The] nakedness of your father and [the] nakedness of your mother you shall not uncover; your mother [is] she—you shall not uncover her nakedness.",
+      "literary": "You shall not uncover the nakedness of your father and the nakedness of your mother; she is your mother—you shall not uncover her nakedness.",
+      "dynamic": "You must not dishonor your father by having sexual relations with your mother. She is your mother; you must not have sexual relations with her.",
+      "exegetical_note": "WLC opens a paragraph break launching the specific 2ms kinship prohibitions (vv. 7–18, addressed directly to each Israelite male). Syntax of עֶרְוַת אָבִיךָ וְעֶרְוַת אִמְּךָ (‘the nakedness of your father and the nakedness of your mother’): the prefixed conjunction וְ is widely understood epexegetically (‘your father’s nakedness—that is, your mother’s nakedness,’ confirmed by the explanatory motive clause אִמְּךָ הִוא ‘she is your mother’ and by the identical logic of v. 8 equating a father’s wife with the father’s own nakedness), though some interpreters also see a secondary ban on sexual violation of a father (cf. Gen 9:22; Swete LXX renders literally πατρός σου καὶ ... μητρός σου). PENTATEUCHAL QERE PERPETUUM: Token 8 הִוא (first of 10× in ch. 18) is written consonantal הוא and pointed הִוא for 3fs ‘she.’"
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LEV-18-P2",
+      "is_poetry": false,
+      "analytical": "[The] nakedness of [the] wife of your father you shall not uncover; [the] nakedness of your father [is] she [it].",
+      "literary": "You shall not uncover the nakedness of your father’s wife; it is your father’s nakedness.",
+      "dynamic": "You must not have sexual relations with your father’s wife; that would dishonor your father.",
+      "exegetical_note": "WLC opens a paragraph break. Prohibits sexual union with a stepmother or any other wife/concubine of one’s father (אֵשֶׁת־אָבִיךָ, distinct from one’s biological mother in v. 7), even after the father’s death or divorce, because her intimate union remains legally bound to the father’s honor (עֶרְוַת אָבִיךָ הִוא, ‘it is your father’s nakedness,’ with feminine Pentateuchal Qere Perpetuum הִוא at token 8 agreeing with feminine noun עֶרְוָה). This transgression appears in Reuben’s violation of Bilhah (Gen 35:22; 49:4), Absalom’s political usurpation of David’s concubines (2 Sam 16:22), the capital penalty of Lev 20:11, and Paul’s shock at the Corinthian case (1 Cor 5:1). Swete LXX mirrors MT 1:1."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LEV-18-P2",
+      "is_poetry": false,
+      "analytical": "[The] nakedness of your sister, [the] daughter of your father or [the] daughter of your mother, born-of [the] house or born outside—you shall not uncover their nakedness.",
+      "literary": "You shall not uncover the nakedness of your sister, the daughter of your father or the daughter of your mother, whether born at home or elsewhere—you shall not uncover their nakedness.",
+      "dynamic": "You must not have sexual relations with your sister, whether she is your father’s daughter or your mother’s daughter, whether born in the same household or elsewhere.",
+      "exegetical_note": "THREE OSHB OVERRIDES: Both occurrences of conjunction אוֹ (H176, ‘or,’ tokens 5 and 10) print erroneous homograph gloss ‘desire,’ and token 9 בַּיִת (H1004, ‘house / home’) prints ‘between.’ WLC opens a paragraph break. Prohibits union with any full sister or half-sister—paternal (בַת־אָבִיךָ) or maternal (בַת־אִמֶּךָ)—whether born within the father’s household (מוֹלֶדֶת בַּיִת, מוֹלֶדֶת H4138 ‘birth / kindred’) or outside it through another marriage or union (מוֹלֶדֶת חוּץ; Swete LXX ἐνδογενοῦς γεγεννημένης ἢ ἔξω). Note that MT uses the 3fp suffix עֶרְוָתָן (‘their nakedness,’ encompassing all named sister categories; Swete LXX smooths to singular αὐτῆς). Under Sinai covenant law, this explicitly supersedes the pre-Sinaitic patriarchal precedent of Abraham and Sarah (Gen 20:12)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LEV-18-P2",
+      "is_poetry": false,
+      "analytical": "[The] nakedness of [the] daughter of your son or [the] daughter of your daughter—you shall not uncover their nakedness, for your nakedness [are] they.",
+      "literary": "You shall not uncover the nakedness of your son’s daughter or of your daughter’s daughter, for their nakedness is your own nakedness.",
+      "dynamic": "You must not have sexual relations with your son’s daughter or your daughter’s daughter, for they are your own flesh and blood.",
+      "exegetical_note": "OSHB OVERRIDE: Token 4 אוֹ (H176, ‘or’) prints erroneous homograph gloss ‘desire.’ WLC opens a paragraph break. Prohibits union with either a paternal granddaughter (בַּת־בִּנְךָ) or a maternal granddaughter (בַת־בִּתְּךָ), using 3fp resumptive suffix עֶרְוָתָן (‘their nakedness’) and 3fp pronoun הֵנָּה (H2007, ‘they’) in the motive clause כִּי עֶרְוָתְךָ הֵנָּה (‘for they are your own nakedness,’ i.e., direct lineal extensions of one’s own body). Although a man’s own biological daughter is not listed in a separate verse, prohibiting a granddaughter here—and prohibiting both a woman and her daughter in v. 17—presupposes and seals the prohibition of one’s own daughter a fortiori. Swete LXX mirrors MT 1:1."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LEV-18-P2",
+      "is_poetry": false,
+      "analytical": "[The] nakedness of [the] daughter of [the] wife of your father, begotten-of your father—your sister [is] she; you shall not uncover her nakedness.",
+      "literary": "You shall not uncover the nakedness of your father’s wife’s daughter, born to your father; she is your sister—you shall not uncover her nakedness.",
+      "dynamic": "You must not have sexual relations with the daughter of your father’s wife, born to your father; she is your sister, so you must not have sexual relations with her.",
+      "exegetical_note": "WLC opens a paragraph break. Closes a potential legal loophole left by v. 9: even if a father’s other wife is not the addressee’s mother, any daughter she bears to the father (מוֹלֶדֶת אָבִיךָ, ‘begotten of your father’; Swete LXX condenses to ὁμοπατρία ἀδελφή ‘sister by the same father’) is still the man’s paternal half-sister (אֲחוֹתְךָ הִוא, with Pentateuchal Qere Perpetuum הִוא at token 8). Compare Tamar’s desperate plea to her half-brother Amnon in 2 Sam 13:13 (though she speaks in terror to stall him, Lev 18:9, 11 and 20:17 strictly forbid such union)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LEV-18-P2",
+      "is_poetry": false,
+      "analytical": "[The] nakedness of [the] sister of your father you shall not uncover; [the] near-flesh [close-relative] of your father [is] she.",
+      "literary": "You shall not uncover the nakedness of your father’s sister; she is your father’s close relative.",
+      "dynamic": "You must not have sexual relations with your father’s sister; she is your father’s close blood relative.",
+      "exegetical_note": "WLC opens a paragraph break. Prohibits sexual union with a paternal aunt (אֲחוֹת־אָבִיךָ), grounded in consanguinity via שְׁאֵר אָבִיךָ (שְׁאֵר H7607, ‘near flesh / close blood relative,’ echoing v. 6; Swete LXX οἰκεία γὰρ πατρός σού ἐστιν) and Pentateuchal Qere Perpetuum הִוא (token 8). Remarkably, Moses’s own father Amram had married his paternal aunt Jochebed in Egypt before Sinai (Exod 6:20; Num 26:59)—demonstrating how Israel’s new holiness legislation consciously broke with earlier customs."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LEV-18-P2",
+      "is_poetry": false,
+      "analytical": "[The] nakedness of [the] sister of your mother you shall not uncover, for [the] near-flesh [close-relative] of your mother [is] she.",
+      "literary": "You shall not uncover the nakedness of your mother’s sister, for she is your mother’s close relative.",
+      "dynamic": "You must not have sexual relations with your mother’s sister, for she is your mother’s close blood relative.",
+      "exegetical_note": "WLC opens a paragraph break. Establishes exact maternal symmetry with v. 12 by forbidding sexual union with a maternal aunt (אֲחוֹת־אִמְּךָ), adding explicit causal conjunction כִּי (‘for’) before שְׁאֵר אִמְּךָ הִוא (‘she is your mother’s close relative,’ with Pentateuchal Qere Perpetuum הִוא at token 9). Compare the corresponding penalty of bearing iniquity in Lev 20:19. Swete LXX aligns 1:1."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LEV-18-P2",
+      "is_poetry": false,
+      "analytical": "[The] nakedness of [the] brother of your father you shall not uncover; to his wife you shall not approach—your aunt [is] she.",
+      "literary": "You shall not uncover the nakedness of your father’s brother; you shall not approach his wife—she is your aunt.",
+      "dynamic": "You must not dishonor your father’s brother by approaching his wife for sexual relations; she is your aunt.",
+      "exegetical_note": "WLC opens a paragraph break. Provides an explicit internal gloss on how the idiom ‘uncover [a male kinsman’s] nakedness’ operates in this chapter: ‘You shall not uncover the nakedness of your father’s brother’ is immediately explained by ‘you shall not approach his wife’ (אֶל־אִשְׁתּוֹ לֹא תִקְרָב, echoing the verb קָרַב in v. 6). Noun דֹּדָתְךָ (דּוֹדָה H1733, ‘aunt’—specifically paternal uncle’s wife here and in 20:20, or paternal aunt in Exod 6:20; Swete LXX generalizes to συγγενής ‘kinswoman’) stands with Pentateuchal Qere Perpetuum הִוא (token 11)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LEV-18-P2",
+      "is_poetry": false,
+      "analytical": "[The] nakedness of your daughter-in-law you shall not uncover; [the] wife of your son [is] she—you shall not uncover her nakedness.",
+      "literary": "You shall not uncover the nakedness of your daughter-in-law; she is your son’s wife—you shall not uncover her nakedness.",
+      "dynamic": "You must not have sexual relations with your daughter-in-law; she is your son’s wife, so you must not have sexual relations with her.",
+      "exegetical_note": "WLC opens a paragraph break. Prohibits sexual union with a daughter-in-law (כַּלָּתְךָ, כַּלָּה H3618; Swete LXX νύμφης σου), reinforced by the kinship identification אֵשֶׁת בִּנְךָ הִוא (‘she is your son’s wife,’ with Pentateuchal Qere Perpetuum הִוא at token 7). In Lev 20:12 this violation carries the capital penalty and is branded תֶּבֶל (‘perversion’); compare the pre-Sinaitic narrative of Judah and Tamar in Gen 38. Swete LXX inserts causal γάρ (‘for’)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LEV-18-P2",
+      "is_poetry": false,
+      "analytical": "[The] nakedness of [the] wife of your brother you shall not uncover; [the] nakedness of your brother [is] she [it].",
+      "literary": "You shall not uncover the nakedness of your brother’s wife; it is your brother’s nakedness.",
+      "dynamic": "You must not have sexual relations with your brother’s wife; that would dishonor your brother.",
+      "exegetical_note": "WLC opens a paragraph break. Prohibits sexual union with a sister-in-law (אֵשֶׁת־אָחִיךָ), identifying her marital bond as the brother’s own honor (עֶרְוַת אָחִיךָ הִוא, with Pentateuchal Qere Perpetuum הִוא at token 8; cf. Lev 20:21 where the sanction is childlessness). Within Pentateuchal law, the sole statutory exception is levirate marriage when a brother dies leaving no son to preserve his name and inheritance (Deut 25:5–10); John the Baptist later invoked this exact prohibition against Herod Antipas for taking his living brother Philip’s wife (Mark 6:18). DSS WITNESS: Verified Qumran scroll 4Q23 (4QLev-Numᵃ, DJD XII, strictly extant at 18:16–18, 20–21) begins its Leviticus 18 attestation here."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LEV-18-P2",
+      "is_poetry": false,
+      "analytical": "[The] nakedness of a woman and her daughter you shall not uncover; [the] daughter of her son and [the] daughter of her daughter you shall not take to uncover her nakedness; near-relatives [blood-kin] [are] they—depravity [wickedness] [is] it.",
+      "literary": "You shall not uncover the nakedness of a woman and of her daughter, and you shall not take her son’s daughter or her daughter’s daughter to uncover her nakedness; they are close relatives—it is depravity.",
+      "dynamic": "You must not have sexual relations with both a woman and her daughter, nor marry her son’s daughter or her daughter’s daughter to have sexual relations with them; they are closely related to her, and such a thing is depravity.",
+      "exegetical_note": "WLC opens the final individual paragraph break in the kinship series (vv. 6–17). Prohibits simultaneous or sequential sexual union with a woman and her lineal female descendants—her daughter, her son’s daughter, or her daughter’s daughter (note singular distributive suffix עֶרְוָתָהּ ‘her nakedness,’ which Swete LXX pluralizes to αὐτῶν ‘their’). Features the OT hapax collective feminine noun שַׁאֲרָה (H7608, ‘close blood relatives,’ cognate with שְׁאֵר in vv. 6, 12, 13; Swete LXX οἰκεῖαι γάρ σού εἰσιν) and the first Leviticus occurrence of locked moral noun זִמָּה (H2154, ‘depravity / wicked scheme’; Swete LXX ἀσέβημα ‘impiety’; cf. 19:29; 20:14 where both parties are burned with fire). Pentateuchal Qere Perpetuum הִוא stands at token 19. DSS WITNESS: 4Q23 (4QLev-Numᵃ) is extant here."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LEV-18-P2",
+      "is_poetry": false,
+      "analytical": "And a woman in-addition-to her sister you shall not take as-a-rival, to uncover her nakedness beside her during her lifetime.",
+      "literary": "And you shall not take a woman in addition to her sister as a rival wife, to uncover her nakedness beside her while she is still alive.",
+      "dynamic": "You must not marry your wife’s sister as a rival wife and have sexual relations with her while your wife is still alive.",
+      "exegetical_note": "THREE OSHB OVERRIDES: Token 6 לִצְרֹר (צָרַר H6887, Qal infinitive construct) prints erroneous homograph gloss ‘confine; bind; besiege’ instead of ‘be a rival [wife]’ (cognate with צָרָה ‘rival wife’ in 1 Sam 1:6; Swete LXX ἀντίζηλον ‘rival’); token 9 עָלֶיהָ (עַל H5921, ‘beside her / in addition to her’) prints ‘forasmuch as’; and token 10 בְּחַיֶּיהָ (חַי H2416, ‘during her lifetime / while she lives’) prints ‘kinsfolk.’ Prohibits sororal polygamy—the exact household tragedy experienced by Jacob with Leah and Rachel (Gen 29:15–30:24)—while the explicit qualifier בְּחַיֶּיהָ (‘while she is still alive’) leaves a widower free to marry his deceased wife’s sister. DSS WITNESS: 4Q23 (4QLev-Numᵃ) is extant here."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LEV-18-P3",
+      "is_poetry": false,
+      "analytical": "And to a woman in [the] menstrual-impurity [separation] of her uncleanness you shall not approach to uncover her nakedness.",
+      "literary": "And you shall not approach a woman to uncover her nakedness during her menstrual impurity.",
+      "dynamic": "You must not approach a woman to have sexual relations with her during her menstrual impurity.",
+      "exegetical_note": "Transitions from forbidden kinship unions (vv. 6–18) to five broader sexual and cultic boundaries (vv. 19–23). Locked noun נִדָּה (H5079, ‘menstrual impurity / separation’) stands in construct with טֻמְאָתָהּ (טֻמְאָה H2932, ‘her uncleanness’; Swete LXX ἐν χωρισμῷ ἀκαθαρσίας αὐτῆς ‘in the separation of her uncleanness’), maintaining exact continuity with the seven-day ritual purity law of Lev 15:19–24. Whereas inadvertent contact during menstruation in 15:24 incurs seven-day ritual uncleanness, intentional intercourse prohibited here incurs the severe excision penalty (karet) in 20:18. (4Q23 is lacunose at v. 19.)"
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LEV-18-P3",
+      "is_poetry": false,
+      "analytical": "And to [the] wife of your fellow-citizen [neighbor] you shall not give your lying [emission] for seed, to become-unclean by her.",
+      "literary": "And you shall not lie with your neighbor’s wife, and so defile yourself with her.",
+      "dynamic": "You must not have sexual relations with your neighbor’s wife and defile yourself with her.",
+      "exegetical_note": "Prohibits adultery, echoing the Seventh Commandment (Exod 20:14) and paired with the double capital penalty in Lev 20:10. Employs locked Leviticus social noun עָמִית (H5997, ‘fellow citizen / neighbor / associate’—11 of its 12 OT occurrences stand in Leviticus; Swete LXX τοῦ πλησίον σου) alongside explicit legal idiom לֹא־תִתֵּן שְׁכָבְתְּךָ לְזָרַע (lit. ‘you shall not give your lying for seed,’ שְׁכֹבֶת H7903 + זֶרַע H2233; Swete LXX οὐ δώσεις κοίτην σπέρματός σου) and Qal infinitive לְטָמְאָה־בָהּ (‘to become unclean / defile yourself through her,’ marking adultery as moral defilement that pollutes the land itself, vv. 24–25). DSS WITNESS: 4Q23 (4QLev-Numᵃ) resumes attestation at 18:20–21."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LEV-18-P3",
+      "is_poetry": false,
+      "analytical": "And from your seed [offspring] you shall not give to cause-to-pass-over to Molech, and you shall not profane [the] name of your God; I [am] YHWH.",
+      "literary": "And you shall not give any of your offspring to pass over to Molech, and so profane the name of your God. I am Yahweh.",
+      "dynamic": "You must not hand over any of your children to be sacrificed to Molech, for you must not profane the name of your God. I am Yahweh.",
+      "exegetical_note": "OSHB OVERRIDE: Token 10 אֱלֹהֶיךָ (H430, ‘your God,’ third of 4× in ch. 18) prints ‘rulers; judges; divine ones; angels.’ CANONICAL LANDMARK — MOLECH & FIRST OCCURRENCE OF חָלַל III IN LEVITICUS: Placed right in the center of vv. 19–23 because both adultery and child sacrifice destroy Israel’s ‘seed’ (זֶרַע H2233, linking v. 20 לְזָרַע and v. 21 מִזַּרְעֲךָ). Hiphil infinitive לְהַעֲבִיר (עָבַר H5674, ‘cause to pass over [through fire]’) is elliptical for the child-sacrifice formula ‘pass through fire’ (Deut 18:10; 2 Kgs 23:10; Jer 32:35; cf. Lev 20:2–5). Locked proper name לַמֹּלֶךְ (H4432, ‘Molech,’ first of 5× in Leviticus and 9× in the OT) combines the consonants of מֶלֶךְ (‘king,’ cognate with Canaanite/Ammonite underworld deity Malik/Milcom) with the dysphemistic vowels of בֹּשֶׁת (‘shame’); modern scholarship also debates links to Punic epigraphic mlk (‘molk,’ a technical term for a votive child sacrifice). SWETE LXX DIVERGENCE: Swete LXX reads the unpointed consonants as מֶלֶךְ (‘ruler’) and translates λατρεύειν ἄρχοντι (‘to serve a ruler’), and renders אֶת־שֵׁם אֱלֹהֶיךָ as τὸ ὄνομα τὸ ἅγιον (‘the holy name’). First of 16× occurrences in Lev 18–22 of locked verb חָלַל III (H2490, ‘profane / desecrate,’ direct antonym of קָדַשׁ). Sixth of 7× H3068 tokens and fifth of 6× אֲנִי יְהוָה refrains. DSS WITNESS: 4Q23 (4QLev-Numᵃ) is extant here (last extant verse of 4Q23 in ch. 18)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LEV-18-P3",
+      "is_poetry": false,
+      "analytical": "And with a male you shall not lie [the] lyings of a woman; an abomination [detestable-thing] [is] it.",
+      "literary": "You shall not lie with a male as with a woman; it is an abomination.",
+      "dynamic": "You must not lie with a man as one lies with a woman; it is a detestable thing.",
+      "exegetical_note": "CANONICAL LEXICAL LANDMARK — FIRST OCCURRENCE OF תּוֹעֵבָה IN LEVITICUS: Preposition אֶת (H854, ‘with’) + זָכָר (H2145, ‘a male’) + cognate adverbial accusative מִשְׁכְּבֵי אִשָּׁה (lit. ‘lyings of a woman,’ plural of abstraction of מִשְׁכָּב H4904 denoting sexual intercourse as with a woman; Swete LXX μετὰ ἄρσενος οὐ κοιμηθήσῃ κοίτην γυναικός) directly parallels Lev 20:13. First of 6× occurrences in Leviticus (18:22, 26, 27, 29, 30; 20:13) of locked noun תּוֹעֵבָה (H8441, ‘abomination [detestable-thing]’ in OAV, ‘abomination’ in OLV, ‘detestable thing’ in ODV; Swete LXX βδέλυγμα), which throughout vv. 26–30 is then expanded to brand the entire catalog of violations in ch. 18. Tenth and final Pentateuchal Qere Perpetuum הִוא in ch. 18 stands at token 8 (agreeing with feminine תּוֹעֵבָה). (Zero Qumran scrolls are extant at vv. 22–26.)"
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LEV-18-P3",
+      "is_poetry": false,
+      "analytical": "And with any beast [animal] you shall not give your lying [emission] to become-unclean by it; and a woman shall not stand before a beast to mate-with-it—a perversion [unnatural-confusion] [is] it.",
+      "literary": "And you shall not lie with any animal and so defile yourself with it, nor shall any woman stand before an animal to mate with it; it is a perversion.",
+      "dynamic": "You must not have sexual relations with any animal and defile yourself with it. A woman must not present herself to an animal to mate with it; that is a perversion.",
+      "exegetical_note": "Prohibits bestiality for both men (repeating the שְׁכָבְתְּךָ idiom of v. 20) and women (וְאִשָּׁה לֹא־תַעֲמֹד לִפְנֵי בְהֵמָה לְרִבְעָהּ, Qal infinitive construct of רָבַע H7250 ‘mate / copulate’ with 3fs suffix; cf. capital penalty in Exod 22:19 [MT 22:18] and Lev 20:15–16). First of ONLY two occurrences in the entire Old Testament (here and 20:12) of locked rare noun תֶּבֶל (H8397, ‘perversion [unnatural-confusion],’ traditionally linked to בָּלַל ‘mix / confuse’ as a violation of the created boundaries of Genesis 1; Swete LXX μυσερόν ‘loathsome’). Note Swete LXX expands the first clause with εἰς σπερματισμόν (‘for emission of seed,’ harmonizing with v. 20) and inserts πᾶν (‘every’) before the second τετράπουν (‘quadruped’)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "LEV-18-P4",
+      "is_poetry": false,
+      "analytical": "Do not defile yourselves by all these [things], for by all these [things] the nations were defiled, which I [am] sending-away [driving-out] from before your face.",
+      "literary": "Do not defile yourselves by any of these things, for by all these the nations that I am driving out before you have become defiled;",
+      "dynamic": "Do not defile yourselves with any of these practices, because that is how the nations I am driving out ahead of you became defiled.",
+      "exegetical_note": "Launches the solemn concluding homily (vv. 24–30), shifting back from 2ms individual commands (vv. 7–23) to corporate 2mp address matching the prologue (vv. 2–5). Hithpael jussive אַל־תִּטַּמְּאוּ (טָמֵא H2930, ‘do not defile yourselves’) directly mirrors Niphal qatal נִטְמְאוּ (‘became defiled’) applied to הַגּוֹיִם (locked גּוֹי H1471, ‘the nations’), showing that these moral boundaries bind Canaanite and Israelite alike—not as ritual taboos unique to Israel, but as creational ethics under Yahweh’s universal justice (cf. Gen 15:16). Piel participle מְשַׁלֵּחַ (שָׁלַח H7971, ‘sending away / driving out’) parallels מֵבִיא (‘bringing in’) in v. 3. Swete LXX aligns 1:1."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "LEV-18-P4",
+      "is_poetry": false,
+      "analytical": "And the land became-unclean, and I visited [punished] its iniquity upon it, and the land vomited-out its inhabitants.",
+      "literary": "and the land became defiled, so that I punished its iniquity upon it, and the land vomited out its inhabitants.",
+      "dynamic": "Even the land itself became defiled, so I punished it for its sin, and the land vomited out its inhabitants.",
+      "exegetical_note": "OSHB OVERRIDE: Token 5 עָלֶיהָ (עַל H5921, ‘upon it’) prints erroneous gloss ‘forasmuch as.’ Unforgettable Priestly personification: moral corruption contaminates not only the perpetrators (v. 24) but the physical land itself (וַתִּטְמָא הָאָרֶץ), prompting Yahweh to ‘visit’ (וָאֶפְקֹד, פָּקַד H6485 ‘attend to / call to account / punish’) its iniquity (עֲוֺנָהּ, עָוֺן H5771) until the nauseated land physically expels its inhabitants via Hiphil wayyiqtol וַתָּקִא (קוֹא H6958, ‘vomited out’—preserved concretely across all three tiers). SWETE LXX SOFTENING: Swete LXX blunts the visceral Hebrew verb ‘vomited out’ to προσώχθισεν (‘was disgusted with / loathed’) and shifts ‘punished its iniquity upon it’ to ἀνταπέδωκα αὐτοῖς ἀδικίαν δι᾽ αὐτήν (‘repaid them injustice because of it’)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "LEV-18-P4",
+      "is_poetry": false,
+      "analytical": "Therefore you yourselves shall keep my statutes and my judgments, and you shall not do any of all these abominations—the native-born and the sojourner [resident-alien] who sojourns in your midst—",
+      "literary": "But you shall keep my statutes and my judgments and shall not do any of these abominations—neither the native-born nor the resident alien who lives among you—",
+      "dynamic": "But you must keep my statutes and my rulings and must not commit any of these detestable practices—neither the native-born nor the resident alien living among you—",
+      "exegetical_note": "OSHB OVERRIDE: Token 14 הַגָּר (Qal active participle of גּוּר H1481a, ‘who sojourns / resides as a resident alien’) prints erroneous homograph gloss ‘dread; be afraid’ (H1481c). Independent 2mp pronoun אַתֶּם (‘you yourselves’) creates sharp ethical contrast with the Canaanite inhabitants of v. 25, resuming the exact covenant pair חֻקֹּתַי וְאֶת־מִשְׁפָּטַי from v. 5. Locked plural הַתּוֹעֵבֹת (תּוֹעֵבָה H8441, ‘abominations / detestable practices’) explicitly subsumes all the prohibitions of vv. 6–23. Crucially, because these sins defile the shared land itself, the law binds both הָאֶזְרָח (‘the native-born,’ H249) and locked הַגֵּר הַגָּר בְּתוֹכְכֶם (‘the resident alien who sojourns among you,’ H1616; Swete LXX ὁ προσγενόμενος προσήλυτος). Swete LXX again adds πάντα (‘all’) twice."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "LEV-18-P4",
+      "is_poetry": false,
+      "analytical": "for all these abominations [the] men of the land who [were] before you did, and the land became-unclean;",
+      "literary": "for the people of the land who were before you did all these abominations, so that the land became defiled;",
+      "dynamic": "because the people who lived in the land before you committed all these detestable practices, and the land became defiled.",
+      "exegetical_note": "Parenthetically reinforces the historical warning of v. 25, fronting the entire direct object אֶת־כָּל־הַתּוֹעֵבֹת הָאֵל (‘all these abominations,’ featuring the archaic Pentateuchal demonstrative plural הָאֵל H411, which occurs only 8× in the Torah and once in 1 Chr 20:8). DSS WITNESS: Verified Paleo-Hebrew Qumran scroll 11Q1 (11QpaleoLevᵃ, late 2nd–1st c. BCE, strictly extant at 18:27–30) begins its attestation of Leviticus 18 here, corroborating MT. Swete LXX aligns 1:1."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "LEV-18-P4",
+      "is_poetry": false,
+      "analytical": "so-that the land shall not vomit you out in your defiling it, just-as it vomited-out the nation that [was] before you.",
+      "literary": "so that the land may not vomit you out when you defile it, as it vomited out the nation that was before you.",
+      "dynamic": "Otherwise, if you defile the land, it will vomit you out just as it vomited out the nation that was there before you.",
+      "exegetical_note": "Delivers the urgent warning without partiality: Yahweh’s covenant election grants Israel zero immunity from the moral law of the land! Pairs two verbal stems of קוֹא (H6958, ‘vomit out’) in a single sentence—Hiphil yiqtol לֹא־תָקִיא (‘may not vomit out’) and Qal qatal קָאָה (‘it vomited out’)—around Piel infinitive construct בְּטַמַּאֲכֶם (‘when you defile [it]’). Notice MT’s collective singular הַגּוֹי (‘the nation,’ H1471), whereas Swete LXX harmonizes to plural τοῖς ἔθνεσιν (‘the nations,’ matching v. 24) and again softens both occurrences of קוֹא to προσοχθίζω (‘be disgusted with’). DSS WITNESS: 11Q1 (11QpaleoLevᵃ) is extant here."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "LEV-18-P4",
+      "is_poetry": false,
+      "analytical": "For everyone who does any of all these abominations—even the souls [persons] who do [them] shall be cut-off from [the] midst of their people.",
+      "literary": "For whoever commits any of these abominations, the persons who do them shall be cut off from among their people.",
+      "dynamic": "Indeed, anyone who commits any of these detestable practices must be cut off from their people.",
+      "exegetical_note": "OSHB OVERRIDE: Token 12 עַמָּם (עַם H5971, singular with 3mp suffix, ‘their people’) prints gloss ‘kinsman.’ Complements the corporate threat of exile (v. 28) with the individual covenantal excision sanction (karet): Niphal weqatal וְנִכְרְתוּ (locked כָּרַת H3772, ‘shall be cut off’; Swete LXX ἐξολεθρευθήσονται ‘shall be utterly destroyed’) applied to הַנְּפָשׁוֹת הָעֹשֹׂת (‘the souls / persons who do [them],’ locked נֶפֶשׁ H5315; compare the detailed judicial penalties later enumerated in ch. 20). DSS WITNESS: 11Q1 (11QpaleoLevᵃ) is extant here."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "LEV-18-P4",
+      "is_poetry": false,
+      "analytical": "Therefore you shall keep my charge, so-as not to do any of [the] abominable statutes [customs] that were done before you, and you shall not defile yourselves by them; I [am] YHWH your God.’”",
+      "literary": "So keep my charge not to practice any of these abominable customs that were practiced before you, and never defile yourselves by them. I am Yahweh your God.’”",
+      "dynamic": "So keep my requirements and do not practice any of the detestable customs that were practiced before you, and do not defile yourselves with them. I am Yahweh your God.’”",
+      "exegetical_note": "OSHB OVERRIDE: Token 16 אֱלֹהֵיכֶם (H430, ‘your God,’ fourth and final occurrence in ch. 18) prints ‘rulers; judges; divine ones; angels.’ Forms a tight literary inclusio with vv. 2–5: cognate pairing וּשְׁמַרְתֶּם אֶת־מִשְׁמַרְתִּי (שָׁמַר H8104 + מִשְׁמֶרֶת H4931, ‘keep my charge / obligation’), ironical construct מֵחֻקּוֹת הַתּוֹעֵבֹת (‘of the abominable customs,’ lit. ‘statutes of the abominations,’ echoing בְחֻקֹּתֵיהֶם in v. 3), Niphal qatal נַעֲשׂוּ (‘were done’), and Hithpael yiqtol וְלֹא תִטַּמְּאוּ (‘and you shall not defile yourselves’). Seals the chapter with the seventh and final H3068 token and sixth אֲנִי יְהוָה refrain (Swete LXX inserts causal ὅτι ‘because’ before ἐγὼ Κύριος ὁ θεὸς ὑμῶν), closing the nested divine quotation opened in 18:2. DSS WITNESS: 11Q1 (11QpaleoLevᵃ) is extant here."
+    }
+  ]
+}

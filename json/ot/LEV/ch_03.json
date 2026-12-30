@@ -1,0 +1,182 @@
+{
+  "book_code": "LEV",
+  "book_name": "Leviticus",
+  "chapter": 3,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "LEV-03-P1",
+      "title": "Peace Offerings from the Herd",
+      "start_verse": 1,
+      "end_verse": 5
+    },
+    {
+      "id": "LEV-03-P2",
+      "title": "Peace Offerings of a Lamb from the Flock",
+      "start_verse": 6,
+      "end_verse": 11
+    },
+    {
+      "id": "LEV-03-P3",
+      "title": "Peace Offerings of a Goat and the Perpetual Statute on Fat and Blood",
+      "start_verse": 12,
+      "end_verse": 17
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LEV-03-P1",
+      "is_poetry": false,
+      "analytical": "And if a sacrifice of peace-offerings [well-being-sacrifices] [is] his offering, if from the herd he [is] bringing-near—whether male or female—unblemished [complete] he shall bring it near before [the face of] YHWH.",
+      "literary": "If his offering is a sacrifice of peace offerings, if he offers an animal from the herd, whether male or female, he shall offer it unblemished before Yahweh.",
+      "dynamic": "If someone brings a fellowship offering from the herd, whether male or female, it must be without defect when presented before Yahweh.",
+      "exegetical_note": "WLC opens a paragraph break launching Leviticus 3, continuing Yahweh’s continuous speech from the tent of meeting (1:1–2) with the third voluntary sacrifice: locked זֶבַח שְׁלָמִים (זֶבַח H2077 ‘sacrifice’ + plural שְׁלָמִים from שֶׁלֶם H8002, cognate with שָׁלוֹם ‘wholeness, well-being, peace’; Swete LXX θυσίαν σωτηρίου ‘sacrifice of well-being/salvation’). Unlike the wholly consumed burnt offering (ch. 1), the peace/fellowship sacrifice culminates in a shared covenant meal before God (detailed in 7:11–34 across thanksgiving, vow, and freewill subtypes) and therefore accepts either male (זָכָר H2145) or female (נְקֵבָה H5347) cattle, provided it is locked תָּמִים (H8549, ‘unblemished / without defect’; Swete LXX ἄμωμον). DIVINE-NAME AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs strictly 10× across ch. 3 (vv. 1, 3, 5, 6, 7, 9, 11, 12, 14, 16), with 0× H430 (אֱלֹהִים), 0 Ketiv/Qere pairs, 0 poetic verses, and 1:1 Swete LXX alignment across all 17 verses. VERIFIED QUMRAN DSS BOUNDS FOR LEVITICUS 3: 4QLevᵇ (4Q24, DJD XII) preserves 3:1 and 3:8–14; 4QLevᵉ (4Q26a, DJD XII) preserves 3:2–8; 4QLevᶜ (4Q25, DJD XII) preserves 3:16–17 (extending into 4:1–6); 3:15 has no extant Qumran/Masada witness. Note Swete LXX inserts τῷ κυρίῳ (‘to the Lord’) after τὸ δῶρον αὐτοῦ (locked קָרְבָּן H7133, ‘offering’) and adds possessive αὐτοῦ (‘his herd’) to ἐκ τῶν βοῶν."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LEV-03-P1",
+      "is_poetry": false,
+      "analytical": "And he shall lay [press] his hand upon [the] head of his offering and slaughter it [at the] entrance of [the] tent of meeting; and [the] sons of Aaron the priests shall dash [toss] the blood against [upon] the altar all around.",
+      "literary": "He shall lay his hand on the head of his offering and slaughter it at the entrance of the tent of meeting; and Aaron’s sons the priests shall dash the blood against the sides of the altar all around.",
+      "dynamic": "He is to lay his hand on the animal’s head and slaughter it at the entrance of the tent of meeting. Then Aaron’s sons, the priests, will splash the blood against all sides of the altar.",
+      "exegetical_note": "THREE OSHB OVERRIDES: Both tokens of עַל (H5921, ‘upon / against’) print ‘forasmuch as,’ and רֹאשׁ (H7218, ‘head’) prints ‘Rôsh.’ VERIFIED QUMRAN DSS: 4QLevᵉ (4Q26a, DJD XII) is extant across 3:2–8. Mirrors the burnt-offering opening ritual (1:4–5): the offerer firmly presses one hand (Qal weqatal וְסָמַךְ יָדוֹ, singular ‘his hand’ identifying ownership and dedication—Swete LXX pluralizes to τὰς χεῖρας ‘the hands’ here and in vv. 8, 13) onto the animal’s head and personally slaughters it (שָׁחַט H7819, throat-cut) at the entrance of the locked tent of meeting (פֶּתַח אֹהֶל מוֹעֵד, H6607 + H168 + H4150). Aaron’s sons the priests (כֹּהֵן H3548) then perform the blood manipulation using precise kinetic verb זָרַק (H2236, ‘dash / toss / splash abundantly’ from a basin against all sides of the altar, סָבִיב H5439; distinct from finger-sprinkling נָזָה and horn-daubing נָתַן in ch. 4). Swete LXX expands by adding ἐναντίον Κυρίου (‘before the Lord’) after σφάξει αὐτό and specifying τῶν ὁλοκαυτωμάτων (‘of the burnt offerings’) after τὸ θυσιαστήριον."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LEV-03-P1",
+      "is_poetry": false,
+      "analytical": "And he shall bring-near from [the] sacrifice of the peace-offerings a food-offering [gift-offering] to YHWH: the fat that covers the entrails, and all the fat that [is] upon the entrails,",
+      "literary": "And from the sacrifice of the peace offerings he shall present as a food offering to Yahweh the fat that covers the entrails and all the fat that is on the entrails,",
+      "dynamic": "From the fellowship offering he is to present as a food offering to Yahweh the fat that covers the internal organs and all the fat connected to them,",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: Locked Charter term אִשֶּׁה (H801, ‘food-offering [gift-offering]’ in OAV, ‘food offering’ in OLV/ODV; Swete LXX κάρπωμα) prints the older etymological gloss ‘an offering made by fire’ (derived from אֵשׁ ‘fire,’ though Torah usage covers unburned bread in 24:7–9 and poured wine in Num 15:10, matching Ugaritic ʾitt ‘gift/food offering’ and paralleling לֶחֶם אִשֶּׁה in vv. 11, 16); עַל (H5921, ‘upon / on’) prints ‘forasmuch as.’ VERIFIED QUMRAN DSS: 4QLevᵉ (4Q26a, 3:2–8). Distinguishes the two visceral fat layers designated exclusively for Yahweh (v. 16): הַחֵלֶב הַמְכַסֶּה אֶת־הַקֶּרֶב (the greater omentum or caul covering the stomach and intestines; Piel participle of כָּסָה H3680 + קֶרֶב H7130) and כָּל־הַחֵלֶב אֲשֶׁר עַל־הַקֶּרֶב (all the mesenteric fat adhering around the internal organs). Notice Swete LXX shifts singular Hiphil weqatal וְהִקְרִיב (‘he shall bring near’) to plural προσάξουσιν (‘they shall bring near’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LEV-03-P1",
+      "is_poetry": false,
+      "analytical": "and the two kidneys and the fat that [is] upon them, which [is] by [upon] the loins, and the appendage [long-lobe] upon the liver—along with the kidneys he shall remove it.",
+      "literary": "and the two kidneys with the fat that is on them at the loins, and the long lobe of the liver that he shall remove along with the kidneys.",
+      "dynamic": "together with both kidneys, the fat on them near the loins, and the lobe of the liver, which he will remove along with the kidneys.",
+      "exegetical_note": "FOUR OSHB OVERRIDES: All four occurrences of עַל (H5921, including עֲלֵהֶן ‘upon them’ and idiomatic ‘along with’ in עַל־הַכְּלָיוֹת) print ‘forasmuch as’; additionally, הַכְּסָלִים (כֶּסֶל H3689, ‘loins / flanks’; Swete LXX τῶν μηρίων) lists unrelated homograph senses ‘stupidity; confidence.’ VERIFIED QUMRAN DSS: 4QLevᵉ (4Q26a, 3:2–8). Completes the exact fourfold inventory of visceral fat portions reserved for the altar (matching Exod 29:13 and recurring in 3:10, 15; 4:9): the two kidneys (שְׁתֵּי הַכְּלָיֹת, כִּלְיָה H3629), the perirenal fat around them by the loins, and הַיֹּתֶרֶת עַל־הַכָּבֵד (יֹתֶרֶת H3508 + כָּבֵד H3516; Swete LXX τὸν λοβὸν τὸν ἐπὶ τοῦ ἥπατος, the caudate lobe or fatty appendage on the liver). Feminine 3fs object suffix on Hiphil yiqtol יְסִירֶנָּה (סוּר H5493, ‘he shall remove it’) agrees grammatically with feminine הַיֹּתֶרֶת, while preposition עַל before הַכְּלָיוֹת carries the accompaniment sense ‘together with’ (confirmed by Swete LXX σὺν τοῖς νεφροῖς)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LEV-03-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Aaron shall turn it into smoke [burn it as an offering] upon the altar, upon the burnt-offering that [is] upon the wood that [is] upon the fire, [as] a food-offering of a soothing aroma [pleasing-scent] to YHWH.",
+      "literary": "Then Aaron’s sons shall offer it up in smoke on the altar, on top of the burnt offering that is on the wood on the fire, as a food offering with a pleasing aroma to Yahweh.",
+      "dynamic": "Then Aaron’s sons will burn it on the altar on top of the burnt offering that is resting on the burning wood; it is a food offering with a pleasing aroma to Yahweh.",
+      "exegetical_note": "FIVE OSHB OVERRIDES: Hiphil weqatal וְהִקְטִירוּ (קָטַר H6999, ‘turn into fragrant sacrificial smoke / burn on the altar’) prints ‘incense’ (crucially distinct from disposal burning שָׂרַף outside the camp in 4:12, 21); all three tokens of עַל (H5921, ‘upon / on top of’) print ‘forasmuch as’; and locked אִשֵּׁה (H801, ‘food offering’) prints ‘an offering made by fire.’ VERIFIED QUMRAN DSS: 4QLevᵉ (4Q26a, 3:2–8). Singular pronoun אֹתוֹ (‘it’) gathers the entire bundle of fatty portions from vv. 3–4 (Swete LXX pluralizes to αὐτά) and places them upon directional הַמִּזְבֵּחָה (‘onto the altar’) directly atop הָעֹלָה (locked H5930, ‘the burnt offering’—the continual daily burnt offering already burning on the altar hearth, Exod 29:38–42; Lev 6:5 [Eng 6:12]). Closes with locked sacrificial refrain רֵיחַ נִיחֹחַ לַיהוָה (H7381 + H5207 + H3068, OAV ‘soothing aroma,’ OLV/ODV ‘pleasing aroma’; Swete LXX ὀσμὴ εὐωδίας Κυρίῳ). Note Swete LXX expands בְנֵי־אַהֲרֹן by adding οἱ ἱερεῖς (‘the priests’), pluralizes הָעֹלָה to τὰ ὁλοκαυτώματα, and adds ἐπὶ τοῦ θυσιαστηρίου at the end of the fire clause."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LEV-03-P2",
+      "is_poetry": false,
+      "analytical": "And if from the flock [is] his offering for a sacrifice of peace-offerings to YHWH, male or female, unblemished [complete] he shall bring it near.",
+      "literary": "If his offering for a sacrifice of peace offerings to Yahweh is from the flock, whether male or female, he shall offer it unblemished.",
+      "dynamic": "If his fellowship offering to Yahweh comes from the flock, he must present either a male or a female animal without defect.",
+      "exegetical_note": "OSHB OVERRIDE: Conjunction אוֹ (H176, ‘or’; Swete LXX ἤ) erroneously prints ‘desire.’ WLC opens a paragraph break initiating Pericope 2 (vv. 6–11), shifting from large cattle (הַבָּקָר, v. 1) to small livestock (הַצֹּאן, H6629, ‘the flock,’ encompassing both sheep [vv. 7–11] and goats [vv. 12–16]; Swete LXX narrows to τῶν προβάτων ‘the sheep’). VERIFIED QUMRAN DSS: 4QLevᵉ (4Q26a, 3:2–8). Retains the exact gender openness (male or female) and integrity standard (locked תָּמִים H8549, ‘unblemished / without defect’) established for herd peace offerings in v. 1."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LEV-03-P2",
+      "is_poetry": false,
+      "analytical": "If a lamb he [is] bringing-near [as] his offering, then he shall bring it near before [the face of] YHWH.",
+      "literary": "If he offers a lamb as his offering, he shall bring it before Yahweh,",
+      "dynamic": "If he brings a lamb as his offering, he is to present it before Yahweh,",
+      "exegetical_note": "VERIFIED QUMRAN DSS: 4QLevᵉ (4Q26a, 3:2–8). Subdivides flock offerings (v. 6) into sheep (vv. 7–11) and goats (vv. 12–16) because the broad-tailed sheep alone possesses the fatty tail required in v. 9. Notice the metathetic Hebrew noun כֶּשֶׂב (H3775, ‘lamb / young sheep’; Swete LXX ἄρνα), an alternative spelling of standard כֶּבֶשׂ (H3532, both forms alternating even within ch. 4 at 4:32 and 4:35). Double use of Hiphil קָרַב (H7126, participle מַקְרִיב + weqatal וְהִקְרִיב) echoes cognate locked קָרְבָּן (H7133, ‘offering’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LEV-03-P2",
+      "is_poetry": false,
+      "analytical": "And he shall lay [press] his hand upon [the] head of his offering and slaughter it before [the] tent of meeting; and [the] sons of Aaron shall dash [toss] its blood against [upon] the altar all around.",
+      "literary": "and lay his hand on the head of his offering and slaughter it before the tent of meeting; and Aaron’s sons shall dash its blood against the sides of the altar all around.",
+      "dynamic": "lay his hand on its head, and slaughter it in front of the tent of meeting. Then Aaron’s sons will splash its blood against all sides of the altar.",
+      "exegetical_note": "THREE OSHB OVERRIDES: Both occurrences of עַל (H5921, ‘upon / against’) print ‘forasmuch as,’ and רֹאשׁ (H7218, ‘head’) prints ‘Rôsh.’ VERIFIED QUMRAN DSS: Both 4QLevᵉ (4Q26a, 3:2–8) and 4QLevᵇ (4Q24, 3:8–14) overlap strictly here at 3:8. Mirrors v. 2 with three minor MT stylistic variations: לִפְנֵי אֹהֶל מוֹעֵד (‘before the tent of meeting’ rather than פֶּתַח ‘at the entrance’), בְּנֵי אַהֲרֹן without appositive הַכֹּהֲנִים, and suffixed דָּמוֹ (‘its blood’ rather than הַדָּם). Swete LXX harmonizes all three back toward v. 2 (παρὰ τὰς θύρας, οἱ υἱοὶ Ἀαρὼν οἱ ἱερεῖς, τὸ αἷμα) and again pluralizes singular יָדוֹ to τὰς χεῖρας."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LEV-03-P2",
+      "is_poetry": false,
+      "analytical": "And he shall bring-near from [the] sacrifice of the peace-offerings a food-offering to YHWH: its fat—the entire fat-tail, close to the backbone he shall remove it—and the fat that covers the entrails, and all the fat that [is] upon the entrails,",
+      "literary": "From the sacrifice of the peace offerings he shall present as a food offering to Yahweh its fat, the entire fat tail removed close to the backbone, the fat that covers the entrails and all the fat that is on the entrails,",
+      "dynamic": "From the fellowship offering he is to present as a food offering to Yahweh its fat—the entire fat tail cut off close to the backbone—along with the fat covering the internal organs and all the fat connected to them,",
+      "exegetical_note": "TWO OSHB OVERRIDES: Locked אִשֶּׁה (H801, ‘food offering’) prints ‘an offering made by fire,’ and עַל (H5921, ‘upon’) prints ‘forasmuch as.’ VERIFIED QUMRAN DSS: 4QLevᵇ (4Q24, DJD XII, extant 3:8–14). Distinctive anatomical feature explaining why sheep receive a separate rubric from cattle and goats: הָאַלְיָה תְמִימָה לְעֻמַּת הֶעָצֶה יְסִירֶנָּה. Hebrew אַלְיָה (H451, ‘fat tail’; occurring 5× OT: Exod 29:22; Lev 3:9; 7:3; 8:25; 9:19) denotes the massive adipose tail of the Levantine broad-tailed sheep (Ovis laticaudata), weighing several kilograms and prized as the richest fatty delicacy; feminine תְמִימָה (H8549) here means ‘whole / entire,’ detached right next to (לְעֻמַּת, H5980) the OT hapax הֶעָצֶה (עָצֶה H6096, ‘backbone / spine / sacrum’). NOTABLE SWETE LXX DIVERGENCES: Swete LXX translates לַיהוָה as τῷ θεῷ (‘to God’), renders הָאַלְיָה תְמִימָה לְעֻמַּת הֶעָצֶה as τὴν ὀσφὺν ἄμωμον σὺν ταῖς ψόαις (‘the unblemished loin with the flank muscles’), and condenses the closing double visceral-fat phrase to καὶ τὸ στέαρ τῆς κοιλίας."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LEV-03-P2",
+      "is_poetry": false,
+      "analytical": "and the two kidneys and the fat that [is] upon them, which [is] by [upon] the loins, and the appendage [long-lobe] upon the liver—along with the kidneys he shall remove it.",
+      "literary": "and the two kidneys with the fat that is on them at the loins, and the long lobe of the liver that he shall remove along with the kidneys.",
+      "dynamic": "both kidneys with the fat on them near the loins, and the lobe of the liver, which he will remove along with the kidneys.",
+      "exegetical_note": "FOUR OSHB OVERRIDES: All four tokens of עַל (H5921, including עֲלֵהֶן ‘upon them’ and accompaniment עַל־הַכְּלָיֹת ‘along with the kidneys’) print ‘forasmuch as.’ VERIFIED QUMRAN DSS: 4QLevᵇ (4Q24, 3:8–14). Repeats v. 4 verbatim (with defective plural spelling הַכְּלָיֹת in both positions rather than plene הַכְּלָיוֹת at the end of v. 4). Swete LXX links vv. 10–11 into a single periodic sentence via aorist participle περιελών (‘having removed’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LEV-03-P2",
+      "is_poetry": false,
+      "analytical": "And the priest shall turn it into smoke upon the altar [as] food [bread] of a food-offering to YHWH.",
+      "literary": "And the priest shall offer it up in smoke on the altar as food, a food offering to Yahweh.",
+      "dynamic": "The priest will burn it on the altar as a food offering presented to Yahweh.",
+      "exegetical_note": "TWO CRITICAL OSHB OVERRIDES: Hiphil weqatal וְהִקְטִירוֹ (קָטַר H6999, ‘turn it into smoke / burn it on the altar’) prints ‘incense,’ and locked אִשֶּׁה (H801, ‘food offering’) prints ‘an offering made by fire.’ VERIFIED QUMRAN DSS: 4QLevᵇ (4Q24, 3:8–14). Concise 6-token verse introducing the striking Priestly collocation לֶחֶם אִשֶּׁה לַיהוָה (לֶחֶם H3899 ‘bread / food’ in construct with אִשֶּׁה H801 ‘food offering,’ recurring in v. 16 and paralleling לֶחֶם אֱלֹהִים ‘food of God’ in 21:6, 8, 17, 21; Num 28:2). While the phrase retains ancient Near Eastern royal-banquet idiom—confirming the Charter lock ‘food offering’ for אִשֶּׁה—Israel’s theology decisively strips it of pagan notions of a hungry deity (Ps 50:12–13). Tellingly, Swete LXX avoids anthropomorphic לֶחֶם entirely, substituting standard ὀσμὴ εὐωδίας, κάρπωμα Κυρίῳ (‘a pleasing aroma, an offering to the Lord’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LEV-03-P3",
+      "is_poetry": false,
+      "analytical": "And if a goat [is] his offering, then he shall bring it near before [the face of] YHWH.",
+      "literary": "If his offering is a goat, he shall bring it before Yahweh,",
+      "dynamic": "If his offering is a goat, he is to present it before Yahweh,",
+      "exegetical_note": "WLC opens a paragraph break launching Pericope 3 (vv. 12–17), the third and final subsection of the peace offering (goat, vv. 12–16) crowned by the perpetual prohibition on fat and blood (v. 17). VERIFIED QUMRAN DSS: 4QLevᵇ (4Q24, 3:8–14). Concise 6-token verse parallel to v. 7: feminine singular noun עֵז (H5795, ‘goat / she-goat’) here denotes a goat of either sex under v. 6 (Swete LXX renders partitively ἀπὸ τῶν αἰγῶν ‘from the goats’ and omits the object suffix on προσάξει)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LEV-03-P3",
+      "is_poetry": false,
+      "analytical": "And he shall lay [press] his hand upon its head and slaughter it before [the] tent of meeting; and [the] sons of Aaron shall dash [toss] its blood against [upon] the altar all around.",
+      "literary": "and lay his hand on its head and slaughter it before the tent of meeting; and Aaron’s sons shall dash its blood against the sides of the altar all around.",
+      "dynamic": "lay his hand on its head, and slaughter it in front of the tent of meeting. Then Aaron’s sons will splash its blood against all sides of the altar.",
+      "exegetical_note": "THREE OSHB OVERRIDES: Both occurrences of עַל (H5921, ‘upon / against’) print ‘forasmuch as,’ and רֹאשׁוֹ (H7218, ‘its head’) prints ‘Rôsh.’ VERIFIED QUMRAN DSS: 4QLevᵇ (4Q24, 3:8–14). Parallels vv. 2 and 8, abbreviating רֹאשׁ קָרְבָּנוֹ to suffixed רֹאשׁוֹ (‘its head’). Swete LXX again expands extensively toward v. 2: pluralizing יָדוֹ to τὰς χεῖρας (‘the hands’), shifting singular וְשָׁחַט to plural σφάξουσιν (‘they shall slaughter’), inserting ἔναντι Κυρίου (‘before the Lord’) and παρὰ τὰς θύρας (‘beside the doors’), and appending οἱ ἱερεῖς (‘the priests’) to οἱ υἱοὶ Ἀαρών."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LEV-03-P3",
+      "is_poetry": false,
+      "analytical": "And he shall bring-near from it [as] his offering, a food-offering to YHWH: the fat that covers the entrails, and all the fat that [is] upon the entrails,",
+      "literary": "Then from it he shall present as his offering, as a food offering to Yahweh, the fat that covers the entrails and all the fat that is on the entrails,",
+      "dynamic": "Then from the goat he is to present as his food offering to Yahweh the fat that covers the internal organs and all the fat connected to them,",
+      "exegetical_note": "CRITICAL OSHB MORPHOLOGY MIS-TAG & TWO GLOSS OVERRIDES: Token 2 מִמֶּנּוּ (מִן H4480) is mis-tagged HR/Sp1cp (‘from us’) in OSHB, whereas contextual syntax unambiguously requires 3ms (‘from it,’ referring to the goat—confirmed by Swete LXX ἐπ᾽ αὐτοῦ; one of 16 identical מִמֶּנּוּ 3ms mis-tags in Lev 1–15). Additionally, locked אִשֶּׁה (H801, ‘food offering’) prints ‘an offering made by fire,’ and עַל (H5921, ‘upon’) prints ‘forasmuch as.’ VERIFIED QUMRAN DSS: 4QLevᵇ (4Q24, 3:8–14) ends its extant ch. 3 coverage here at 3:14. Because goats lack the broad fatty tail of Levantine sheep (v. 9), the goat’s altar portions match those of cattle (vv. 3–4). Note Swete LXX omits קָרְבָּנוֹ (‘his offering’) and renders וְהִקְרִיב as ἀνοίσει (‘he shall offer up’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LEV-03-P3",
+      "is_poetry": false,
+      "analytical": "and the two kidneys and the fat that [is] upon them, which [is] by [upon] the loins, and the appendage [long-lobe] upon the liver—along with the kidneys he shall remove it.",
+      "literary": "and the two kidneys with the fat that is on them at the loins, and the long lobe of the liver that he shall remove along with the kidneys.",
+      "dynamic": "both kidneys with the fat on them near the loins, and the lobe of the liver, which he will remove along with the kidneys.",
+      "exegetical_note": "FOUR OSHB OVERRIDES: All four occurrences of עַל (H5921, including עֲלֵהֶן ‘upon them’ and accompaniment עַל־הַכְּלָיֹת ‘along with the kidneys’) print ‘forasmuch as.’ Exact lexical repetition of v. 10 (and v. 4), ensuring complete symmetry across all three peace-offering species. Note Swete LXX inserts πᾶν (‘all’) before τὸ στέαρ τὸ ἐπ᾽ αὐτῶν. Zero Qumran or Masada biblical fragments survive for 3:15."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LEV-03-P3",
+      "is_poetry": false,
+      "analytical": "And the priest shall turn them into smoke upon the altar [as] food [bread] of a food-offering for a soothing aroma; all fat [belongs] to YHWH.",
+      "literary": "And the priest shall offer them up in smoke on the altar as food, a food offering for a pleasing aroma. All fat belongs to Yahweh.",
+      "dynamic": "The priest will burn them on the altar as a food offering with a pleasing aroma. All the fat belongs to Yahweh.",
+      "exegetical_note": "TENTH AND FINAL H3068 TOKEN IN CH. 3 (לַיהוָה, ‘to YHWH / Yahweh’). TWO CRITICAL OSHB OVERRIDES: Hiphil weqatal וְהִקְטִירָם (קָטַר H6999, ‘turn them into smoke’—switching to plural 3mp suffix -ām referring to all the fatty portions, contrast singular וְהִקְטִירוֹ in v. 11) prints ‘incense,’ and locked אִשֶּׁה (H801, ‘food offering’) prints ‘an offering made by fire.’ VERIFIED QUMRAN DSS: 4QLevᶜ (4Q25, DJD XII, extant 3:16–4:6) begins right here at 3:16. Combines לֶחֶם אִשֶּׁה (v. 11) with locked לְרֵיחַ נִיחֹחַ (‘for a soothing/pleasing aroma,’ H7381 + H5207) and crowns the entire peace-offering legislation with the pithy three-word theological principle כָּל־חֵלֶב לַיהוָה (‘All fat belongs to Yahweh’)—which directly grounds the perpetual dietary prohibition in v. 17. As in v. 11, Swete LXX omits לֶחֶם (‘food’) before κάρπωμα and inserts an extra τῷ κυρίῳ after ὀσμὴ εὐωδίας."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LEV-03-P3",
+      "is_poetry": false,
+      "analytical": "[It is] a statute of perpetuity [forever] throughout your [pl.] generations in all your [pl.] dwelling-places: any fat and any blood you [pl.] shall not eat.",
+      "literary": "It shall be a perpetual statute throughout your generations, in all your dwelling places, that you eat neither fat nor blood.",
+      "dynamic": "This is a lasting regulation for all generations to come, wherever you live: you must never eat any fat or any blood.",
+      "exegetical_note": "VERIFIED QUMRAN DSS: 4QLevᶜ (4Q25, DJD XII, extant 3:16–4:6). Shifts dramatically from third-person casuistic singular to direct second-person plural address (לְדֹרֹתֵיכֶם, מוֹשְׁבֹתֵיכֶם, תֹאכֵלוּ), binding all Israel permanently across every generation and settlement (מוֹשָׁב H4186; Swete LXX ἐν πάσῃ κατοικίᾳ ὑμῶν) with locked חֻקַּת עוֹלָם (חֻקָּה H2708 + עוֹלָם H5769, ‘perpetual statute / lasting regulation’; Swete LXX νόμιμον εἰς τὸν αἰῶνα). Pairs two absolute sacrificial taboos: visceral suet (חֵלֶב H2459, clarified in 7:23–25 as the sacrificial fat of ox, sheep, and goat—not ordinary marbled meat—because all altar fat belongs to Yahweh, v. 16) and all blood (דָּם H1818, prohibited universally since the Noahic covenant in Gen 9:4 and grounded in blood’s life-bearing atoning role in Lev 7:26–27; 17:10–14)."
+    }
+  ]
+}

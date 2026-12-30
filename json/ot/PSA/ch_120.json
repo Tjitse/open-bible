@@ -1,0 +1,80 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 120,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-120-P1",
+      "title": "A Cry for Deliverance From Deceitful Tongues and Hostile Neighbors",
+      "start_verse": 1,
+      "end_verse": 7
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-120-P1",
+      "is_poetry": true,
+      "analytical": "A song of the ascents.\nTo YHWH, in [the] distress [belonging] to me,\nI called, and he answered me.",
+      "literary": "A song of ascents.\nTo Yahweh in my distress\nI cried out, and he answered me.",
+      "dynamic": "A pilgrim song of ascent.\nWhen trouble pressed in upon me, I called out to Yahweh,\nand he answered me.",
+      "exegetical_note": "Masoretic paragraph start; MT 120:1 = EV 120:1 (Category B inline heading + opening poetry; MT aligns 1:1 with EV across all 15 Songs of Ascents [Ps 120–134], while English versions detach the opening superscription above v. 1 and Swete LXX shifts chapter numbering by −1 throughout: Swete 119:1–7). Chapter 120 overview: 7 poetic verses (51 WLC tokens), 2 occurrences of H3068 יְהוָה (vv. 1, 2). Opens the 15-psalm pilgrim collection titled שִׁיר הַמַּעֲלוֹת (‘A song of ascents,’ שִׁיר H7892 + BDB מַעֲלָה II ‘step, stair, ascent,’ H4609; Swete 119:1 ᾨδὴ τῶν ἀναβαθμῶν. Πρὸς Κύριον ἐν τῷ θλίβεσθαί με ἐκέκραξα, καὶ εἰσήκουσέν μου.)—linked traditionally to Israel’s festival pilgrimage ascents to Jerusalem (cf. Exod 34:24; Ps 122:4), the post-exilic ascent from Babylon (Ezra 7:9), or the fifteen temple steps of Mishnah Middot 2:5. Archaic poetic paragogic -â on בַּצָּרָתָה לִּי (‘in my distress,’ צָרָה H6869, cf. Jonah 2:3 [EV 2:2]—override automated OSHB gloss ‘dearth; destitution’). Override automated OSHB gloss ‘dwell’ on wayyiqtol וַיַּעֲנֵנִי (BDB עָנָה I ‘answer, respond,’ H6030, not homograph עוּן)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-120-P1",
+      "is_poetry": true,
+      "analytical": "YHWH, deliver my soul\nfrom a lip of falsehood,\nfrom a tongue of deceit.",
+      "literary": "Yahweh, rescue my life\nfrom lying lips,\nfrom a treacherous tongue.",
+      "dynamic": "Yahweh, rescue me\nfrom those who speak lies,\nfrom every treacherous tongue.",
+      "exegetical_note": "MT 120:2 = EV 120:2; Swete 119:2 (Κύριε, ῥῦσαι τὴν ψυχήν μου ἀπὸ χειλέων ἀδίκων καὶ ἀπὸ γλώσσης δολίας.). Second of 2 occurrences of H3068 יְהוָה in ch. 120. Paragogic Hiphil imperative הַצִּילָה (נָצַל ‘deliver, rescue,’ H5337—override automated OSHB gloss ‘strip; plunder’) pleads for protection of נַפְשִׁי (‘my soul/life,’ H5315) from synonymous slander pairs: collective singular שְׂפַת־שֶׁקֶר (‘lip of falsehood,’ H8193 + H8267; Swete pl. χειλέων ἀδίκων) and לָשׁוֹן רְמִיָּה (‘tongue of deceit/treachery,’ H3956 + H7423, echoed immediately in v. 3)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-120-P1",
+      "is_poetry": true,
+      "analytical": "What will he give to you, and what will he add to you,\ntongue of deceit?",
+      "literary": "What will he give to you, and what more will he deal to you,\ntreacherous tongue?",
+      "dynamic": "What repayment will he give you, and what harsher penalty will he add,\nyou treacherous tongue?",
+      "exegetical_note": "MT 120:3 = EV 120:3; Swete 119:3 (τί δοθείη σοι καὶ τί προστεθείη σοι πρὸς γλῶσσαν δολίαν;). Grammar note: OSHB tags לָךְ as Sp2fs, yet it is a classic pausal second-person masculine singular form paired directly with non-pausal 2ms לְךָ in the same line (both addressing the slanderer / ‘treacherous tongue’; feminine לָשׁוֹן can also take masculine concord when personifying the speaker). The rhetorical double question מַה־יִּתֵּן ... וּמַה־יֹּסִיף (‘what will he give ... and what will he add,’ נָתַן H5414 + Hiphil יָסַף H3254) echoes the standard Hebrew self-imprecatory retribution formula (cf. 1 Sam 3:17; 1 Kgs 2:23), with God understood as the unspoken divine subject (whereas Swete renders passive optatives τί δοθείη ... τί προστεθείη)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-120-P1",
+      "is_poetry": true,
+      "analytical": "Arrows of a mighty-warrior, sharpened,\nwith glowing-coals of broom-trees!",
+      "literary": "A warrior’s keen-honed arrows,\nwith glowing embers of desert broom!",
+      "dynamic": "A warrior’s razor-sharp arrows,\nalong with white-hot coals of broom wood!",
+      "exegetical_note": "MT 120:4 = EV 120:4; Swete 119:4 (τὰ βέλη τοῦ δυνατοῦ ἠκονημένα σὺν τοῖς ἄνθραξιν τοῖς ἐρημικοῖς.). Terse verbless answer to v. 3, depicting either the piercing, searing destructiveness of slander or Yahweh’s fitting talionic retribution upon the deceitful tongue. Pairs חִצֵּי גִבּוֹר שְׁנוּנִים (‘sharpened arrows of a warrior,’ H2671 + H1368 + Qal passive participle שָׁנַן H8150) with גַּחֲלֵי רְתָמִים (‘coals of broom-trees,’ H1513 + H7574, the desert white broom Retama raetam whose dense roots produce exceptionally hot, long-burning charcoal; Swete generalizes to ἄνθραξιν τοῖς ἐρημικοῖς, ‘desert coals’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-120-P1",
+      "is_poetry": true,
+      "analytical": "Woe to me, for I have sojourned [in] Meshech;\nI have dwelt among [the] tents of Kedar!",
+      "literary": "Alas for me, that I sojourn in Meshech,\nthat I make my dwelling beside the tents of Kedar!",
+      "dynamic": "What misery is mine, forced to live as a foreigner in Meshech,\nmaking my home among the encampments of Kedar!",
+      "exegetical_note": "MT 120:5 = EV 120:5; Swete 119:5 (οἴμοι ὅτι ἡ παροικία μου ἐμακρύνθη, κατεσκήνωσα μετὰ τῶν σκηνωμάτων Κηδάρ.). Unique OT form אוֹיָה (‘woe!,’ H190). Override automated OSHB gloss ‘dread’ on Qal qatal גַרְתִּי: here unambiguously BDB גּוּר I (‘sojourn, reside as an alien,’ H1481, parallel to שָׁכַנְתִּי H7931), not homograph גּוּר III (‘dread’). Proper names מֶשֶׁךְ (‘Meshech,’ H4902, remote northern Anatolian/Black Sea people, Gen 10:2; Ezek 27:13) and קֵדָר (‘Kedar,’ H6938, nomadic Arabian desert tribes to the southeast, Gen 25:13; Isa 21:16–17) stand geographically far apart, functioning poetically as a merism for alien exile among hostile, bellicose neighbors. Notably, Swete 119:5 (ἡ παροικία μου ἐμακρύνθη, ‘my sojourning has been prolonged’) read the consonants of מֶשֶׁךְ from the verb מָשַׁךְ (‘draw out, prolong’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-120-P1",
+      "is_poetry": true,
+      "analytical": "Too-long has my soul dwelt for-itself\nwith [one] hating peace.",
+      "literary": "Far too long has my soul had its dwelling\nwith those who despise peace.",
+      "dynamic": "For far too long I have lived\nalongside people who hate peace.",
+      "exegetical_note": "MT 120:6 = EV 120:6; Swete 119:6 (πολλὰ παρῴκησεν ἡ ψυχή μου μετὰ τῶν μισούντων τὴν εἰρήνην.). Adverbial feminine construct רַבַּת (‘abundantly, too long,’ H7227—override OSHB ‘chief’; signature idiom of the Songs of Ascents recurring in Ps 123:4; 129:1–2; cf. Ps 65:10 [EV 65:9]). Reflexive ethical dative לָּהּ intensifies שָׁכְנָה (‘has dwelt for itself,’ H7931) with נַפְשִׁי (‘my soul,’ H5315). Collective singular participle שׂוֹנֵא שָׁלוֹם (‘hater of peace,’ H8130 + H7965; Swete pl. τῶν μισούντων τὴν εἰρήνην) introduces the key thematic noun שָׁלוֹם (‘peace, wholeness’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-120-P1",
+      "is_poetry": true,
+      "analytical": "I [am] peace, and when I speak,\nthey [are] for war.",
+      "literary": "I am all for peace, yet when I speak,\nthey are all for war.",
+      "dynamic": "My whole desire is peace, yet the moment I speak,\nthey are ready for war.",
+      "exegetical_note": "MT 120:7 = EV 120:7; Swete 119:7 (ἤμην εἰρηνικός· ὅταν ἐλάλουν αὐτοῖς, ἐπολέμουν με δωρεάν.). Bold, compressed Hebrew nominal clause אֲנִי־שָׁלוֹם (literally ‘I [am] peace,’ H589 + H7965, idiomatic for ‘I am wholly a person of peace,’ cf. Ps 109:4 ‘I am prayer’) stands in stark antithesis to הֵמָּה לַמִּלְחָמָה (‘they are for war,’ H1992 + H4421). Swete 119:7 expands slightly with indirect object αὐτοῖς (‘to them’) and adverb δωρεάν (‘without cause’). Closes the opening Song of Ascents still in the tension of distant exile, motivating the pilgrim’s upward journey toward Zion in Ps 121–122."
+    }
+  ]
+}

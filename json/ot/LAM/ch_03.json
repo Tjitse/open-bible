@@ -1,0 +1,629 @@
+{
+  "book_code": "LAM",
+  "book_name": "Lamentations",
+  "chapter": 3,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "LAM-03-P1",
+      "title": "The Afflicted Man Beneath the Rod of Wrath",
+      "start_verse": 1,
+      "end_verse": 18
+    },
+    {
+      "id": "LAM-03-P2",
+      "title": "Steadfast Love, Quiet Waiting, and the Sovereign Lord",
+      "start_verse": 19,
+      "end_verse": 39
+    },
+    {
+      "id": "LAM-03-P3",
+      "title": "Communal Confession, Exile, and Unceasing Tears",
+      "start_verse": 40,
+      "end_verse": 51
+    },
+    {
+      "id": "LAM-03-P4",
+      "title": "Cry from the Deep Pit and Prayer for Vindication",
+      "start_verse": 52,
+      "end_verse": 66
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "LAM-03-P1",
+      "is_poetry": true,
+      "analytical": "I [am] the man [who] has seen affliction\nby [the] rod of his fury.",
+      "literary": "I am the man who has known affliction\nbeneath the rod of his wrath.",
+      "dynamic": "I am the man who has experienced bitter suffering\nunder the rod of his fury.",
+      "exegetical_note": "Aleph stanza (1 of 3) opening the central triple-acrostic poem of Lamentations, in which each of the 22 Hebrew letters governs three consecutive qinah (3+2) verses (66 verses in total), following the transposed Pe–Ayin order at vv. 46–51. The speaker introduces himself as הַגֶּבֶר (geber, H1397, ‘the strong/able-bodied man’), a more forceful term than generic אִישׁ that highlights heroic vigor brought low. Notice that the divine subject of ‘his fury’ (עֶבְרָתוֹ, H5678) remains unnamed throughout vv. 1–17 until יְהוָה is finally spoken in v. 18. The Septuagint prefixes the Hebrew letter heading Ἄλεφ and appends ἐπ᾽ ἐμέ (‘upon me’) at the end of the verse, carrying it syntactically into v. 2."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "LAM-03-P1",
+      "is_poetry": true,
+      "analytical": "Me he has driven and made-walk\n[into] darkness and not light.",
+      "literary": "Me he has driven and marched along\ninto darkness and not into light.",
+      "dynamic": "He has driven me forward and forced me to walk\nin utter darkness rather than light.",
+      "exegetical_note": "Aleph stanza (2 of 3). Fronted object pronoun אוֹתִי (‘me’) satisfies the Aleph acrostic while placing heavy emphasis on the speaker’s personal ordeal. Qal נָהַג (‘drive / herd’, H5090) and Hiphil wayyiqtol וַיֹּלַךְ (יָלַךְ H3212, ‘caused to walk’) invert the shepherd imagery of Ps 23:2–3 and the exodus pillar of light: instead of leading toward brightness, the unseen shepherd drives the sufferer into חֹשֶׁךְ וְלֹא־אוֹר (‘darkness and not light’, H2822 + H216; compare Amos 5:18, 20)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "LAM-03-P1",
+      "is_poetry": true,
+      "analytical": "Surely against me he turns-again, he turns\nhis hand all the day.",
+      "literary": "Against me alone he turns his hand\nagain and again all day long.",
+      "dynamic": "Only against me he strikes again and again\nwith his heavy hand all day long.",
+      "exegetical_note": "Aleph stanza (3 of 3). Restrictive particle אַךְ (‘surely / only’, H389) sharpens the sense of being singled out. The paired Qal imperfects יָשֻׁב יַהֲפֹךְ (שׁוּב H7725 used adverbially for repeated action + הָפַךְ H2015 ‘turn’) express relentless, recurring blows of the divine hand throughout the entire day (כָּל־הַיּוֹם)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "LAM-03-P1",
+      "is_poetry": true,
+      "analytical": "He has worn-out my flesh and my skin;\nhe has shattered my bones.",
+      "literary": "He has wasted away my flesh and my skin;\nhe has shattered my bones.",
+      "dynamic": "He has made my flesh and skin waste away;\nhe has crushed my very bones.",
+      "exegetical_note": "Bet stanza (1 of 3). Piel בִּלָּה (בָּלָה H1086, ‘wear out / make old like a tattered garment’; Septuagint ἐπαλαίωσεν ‘made old’) depicts premature physical decay of flesh (בָּשָׂר H1320) and skin (עוֹר H5785), paired with intensive Piel שִׁבַּר (שָׁבַר H7665, ‘shatter / break to pieces’) against the bones (עַצְמוֹתָי, compare Isa 38:13; Ps 51:10 [EV 51:8])."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "LAM-03-P1",
+      "is_poetry": true,
+      "analytical": "He has built against me and surrounded [me]\n[with] venom and hardship.",
+      "literary": "He has raised siegeworks against me and ringed me round\nwith bitter poison and hardship.",
+      "dynamic": "He has built siege walls around me\nand hemmed me in with bitterness and exhaustion.",
+      "exegetical_note": "Bet stanza (2 of 3). Verbs בָּנָה עָלַי (‘built [siegeworks] against me’, H1129) and Hiphil וַיַּקַּף (נָקַף H5362, ‘encompassed / surrounded’) merge the personal sufferer’s plight with the siege of Jerusalem. Crucial lexical distinction: רֹאשׁ here is H7219 (‘poisonous plant / bitter gall / venom’, recurring paired with wormwood in v. 19), NOT its homograph רֹאשׁ (‘head’, H7218). The Septuagint misread the homograph as κεφαλήν μου (‘my head’) and took תְּלָאָה (‘hardship / weariness’, H8513) as a verb (ἐμόχθησεν); Codex Vaticanus also places the Bet letter heading Βή here rather than at v. 4."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "LAM-03-P1",
+      "is_poetry": true,
+      "analytical": "In dark-places he has made-me-dwell,\nlike [the] dead of long-ago.",
+      "literary": "In dark places he has set me to dwell,\nlike those long dead.",
+      "dynamic": "He has forced me to sit in shadowy darkness,\nlike people dead long ago.",
+      "exegetical_note": "Bet stanza (3 of 3). Echoes Ps 143:3 word for word. Plural מַחֲשַׁכִּים (‘dark places / shadowy depths’, H4285) denotes the subterranean gloom of the grave, while Hiphil הוֹשִׁיבַנִי (יָשַׁב H3427) casts the living sufferer among מֵתֵי עוֹלָם (‘the dead of antiquity / those dead forever’, H4191 + H5769)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "LAM-03-P1",
+      "is_poetry": true,
+      "analytical": "He has walled-up around me so I cannot go-out;\nhe has made-heavy my bronze-chain.",
+      "literary": "He has walled me in so I cannot escape;\nhe has weighed me down with bronze chains.",
+      "dynamic": "He has bricked me in with no way out;\nhe has weighed me down with bronze shackles.",
+      "exegetical_note": "Gimel stanza (1 of 3). Qal גָּדַר (‘wall up / enclose with stone’, H1443, repeated in v. 9; compare Job 19:8) pairs with Hiphil הִכְבִּיד (כָּבַד H3513, ‘made heavy’). Singular collective נְחָשְׁתִּי (‘my bronze’, H5178) by metonymy denotes bronze fetters or shackles (compare Judg 16:21; 2 Kgs 25:7, where Zedekiah is bound in bronze chains)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "LAM-03-P1",
+      "is_poetry": true,
+      "analytical": "Even when I cry-out and call-for-help,\nhe shuts-out my prayer.",
+      "literary": "Even when I cry out and plead for help,\nhe shuts out my prayer.",
+      "dynamic": "Even when I shout and beg for help,\nhe blocks out my prayer.",
+      "exegetical_note": "Gimel stanza (2 of 3). Pairs Qal אֶזְעַק (זָעַק H2199, ‘cry out’) with intensive Piel אֲשַׁוֵּעַ (שָׁוַע H7768, ‘cry for help’). The verb שָׂתַם (a late/variant spelling of סָתַם H5640, ‘stop up / block’; Septuagint ἀπέφραξεν ‘fenced off’) depicts prayer slamming against an impenetrable stone barrier, anticipating the cloud-wall of v. 44. Codex Vaticanus places the Gimel heading Γίμελ at this verse."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "LAM-03-P1",
+      "is_poetry": true,
+      "analytical": "He has walled-up my ways with hewn-stone;\nmy paths he has made-crooked.",
+      "literary": "He has blocked my roads with hewn stone;\nhe has twisted my paths.",
+      "dynamic": "He has barricaded my roads with dressed stone blocks\nand turned my pathways into a twisted maze.",
+      "exegetical_note": "Gimel stanza (3 of 3). Repeats גָּדַר (‘walled up’, v. 7) with בְּגָזִית (‘with dressed/hewn stone’, H1496), indicating massive fitted masonry impossible to climb over or pull apart. Piel עִוָּה (עָוָה H5753, ‘twist / make crooked’) turns open travel routes (נְתִיבֹתַי, H5410) into impassable dead ends. Codex Vaticanus prints Δάλεθ early at v. 9."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "LAM-03-P1",
+      "is_poetry": true,
+      "analytical": "A bear lying-in-wait [is] he to me,\na lion in hiding-places.",
+      "literary": "Like a bear lying in ambush is he to me,\nlike a lion in hidden lairs.",
+      "dynamic": "To me he is like a bear crouching in ambush,\nlike a lion stalking from hiding.",
+      "exegetical_note": "Dalet stanza (1 of 3). Masoretic Ketiv/Qere pair: the Ketiv writes אריה (ʾaryēh, ‘lion’), while the Qere reads the shorter poetic form אֲרִי (ʾărî, ‘lion’, H738); both denote the same animal, and the translation follows the Qere. The shocking predator metaphor—God as ambushing bear (דֹּב אֹרֵב, H1677 + H693) and lurking lion—directly parallels Hos 13:7–8."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "LAM-03-P1",
+      "is_poetry": true,
+      "analytical": "My ways he has turned-aside and torn-me-to-pieces;\nhe has made me desolate.",
+      "literary": "He forced me off my path and tore me apart;\nhe has left me desolate.",
+      "dynamic": "He dragged me off the road and mauled me to pieces,\nleaving me completely shattered.",
+      "exegetical_note": "Dalet stanza (2 of 3). Rare Polel סוֹרֵר (from סוּר H5493, ‘turn aside / force off course’) continues the predator imagery of v. 10, followed by the biblical hapax legomenon Piel וַיְפַשְּׁחֵנִי (פָּשַׁח H6582, ‘tear limb from limb / maul’, confirmed by Aramaic/Syriac cognates). Final שֹׁמֵם (‘desolate / stunned’, H8076) links the man’s ruin with Zion’s desolate gates (1:4) and children (1:16)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "LAM-03-P1",
+      "is_poetry": true,
+      "analytical": "He has bent his bow and set-me-up\nas the target for the arrow.",
+      "literary": "He has strung his bow and planted me\nas a mark for his arrow.",
+      "dynamic": "He drew back his bow and stood me up\nas the target for his arrows.",
+      "exegetical_note": "Dalet stanza (3 of 3). Shifts from wild beast to divine archer, echoing 2:4 (דָּרַךְ קַשְׁתוֹ, ‘he trod/bent his bow’, H1869 + H7198) and Job 16:12–13. The noun מַטָּרָא (H4307, ‘target / mark’) displays an Aramaizing final aleph rather than Hebrew he (compare 1 Sam 20:20). Codex Leningradensis marks a subtle pointing anomaly on קַשְׁתוֹ (‘his bow’) that differs slightly from some printed editions; Codex Vaticanus shifts the He heading Ἥ onto this verse."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "LAM-03-P1",
+      "is_poetry": true,
+      "analytical": "He has brought into my kidneys\n[the] sons of his quiver.",
+      "literary": "He drove into my vital parts\nthe arrows of his quiver.",
+      "dynamic": "He pierced my inmost being\nwith shafts from his quiver.",
+      "exegetical_note": "He stanza (1 of 3). Compact four-token verse employing vivid Hebrew idiom: בְּנֵי אַשְׁפָּתוֹ (literally ‘sons of his quiver’, H1121 + H827) poetically designates arrows, matching Septuagint ἰοὺς φαρέτρας αὐτοῦ (‘arrows of his quiver’). In ancient Israelite anatomy, כִּלְיוֹת (‘kidneys’, H3629) served as the deep seat of inward life and emotion (compare Job 16:13)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "LAM-03-P1",
+      "is_poetry": true,
+      "analytical": "I have become a laughingstock to all my people,\ntheir mocking-song all the day.",
+      "literary": "I have become a laughingstock to all my people,\nthe refrain of their mocking song all day long.",
+      "dynamic": "I have become a joke to all my own people,\nthe target of their taunting songs all day long.",
+      "exegetical_note": "He stanza (2 of 3). Echoes Jeremiah’s confession in Jer 20:7 almost verbatim. Codex Leningradensis preserves a rare conjunctive dagesh in the initial sin of שְּׂחֹק (‘laughter / derision’, H7814). Although several Hebrew manuscripts read plural עַמִּים (‘peoples’, avoiding the sting of mockery from fellow Judeans), Codex Leningradensis and the Septuagint (παντὶ λαῷ μου) agree on singular עַמִּי (‘my people’, H5971). The noun נְגִינָתָם (‘their song / stringed music’, H5058) anticipates the cognate hapax מַנְגִּינָתָם in v. 63."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "LAM-03-P1",
+      "is_poetry": true,
+      "analytical": "He has sated-me with bitter-things;\nhe has drenched-me [with] wormwood.",
+      "literary": "He has filled me with bitter herbs;\nhe has drenched me with wormwood.",
+      "dynamic": "He has stuffed me with bitter suffering\nand made me drink my fill of wormwood.",
+      "exegetical_note": "He stanza (3 of 3). Concise four-token bicolon pairing two causative Hiphil verbs of food and drink: הִשְׂבִּיעַנִי (שָׂבַע H7646, ‘filled / sated me’) with מְרוֹרִים (‘bitter herbs / bitter things’, H4844, the same word used for Passover bitter herbs in Exod 12:8) and הִרְוַנִי (רָוָה H7301, ‘drenched / made me drink my fill’) with לַעֲנָה (‘wormwood’, H3939, an intensely bitter desert plant paired with poison in Jer 9:14 [EV 9:15]; 23:15). Codex Vaticanus places the Vav heading Οὐαύ here."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "LAM-03-P1",
+      "is_poetry": true,
+      "analytical": "And he has crushed with gravel my teeth;\nhe has pressed-me-down into the ashes.",
+      "literary": "He has broken my teeth on gravel;\nhe has ground me down into the ashes.",
+      "dynamic": "He has shattered my teeth on gritty gravel\nand trampled me face down into the ashes.",
+      "exegetical_note": "Vav stanza (1 of 3). Rare Hiphil וַיַּגְרֵס (גָּרַס H1638, ‘crush / grind’) with בֶּחָצָץ (‘with gravel’, H2687; compare Prov 20:17) portrays bread mixed with grit shattering the sufferer’s teeth. The second clause features the biblical hapax legomenon Hiphil הִכְפִּישַׁנִי (כָּפַשׁ H3728, ‘press down / cower / trample’) into אֵפֶר (‘ashes’, H665); the Septuagint paraphrases ἐψώμισέν με σποδόν (‘he fed me ashes’), harmonizing the parallel with the eating imagery of vv. 15–16a."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "LAM-03-P1",
+      "is_poetry": true,
+      "analytical": "And my soul has been cut-off from peace;\nI have forgotten well-being.",
+      "literary": "My soul has been banished from peace;\nI have forgotten all well-being.",
+      "dynamic": "My life has been stripped of all peace;\nI have even forgotten what goodness feels like.",
+      "exegetical_note": "Vav stanza (2 of 3). The wayyiqtol form וַתִּזְנַח (זָנַח H2186, ‘reject / spurn / be cut off’) is morphologically ambiguous: parsed as third-person feminine singular agreeing with נַפְשִׁי (‘my soul’), it yields an intransitive/stative sense (‘my soul was cast off from peace’), whereas parsed as second-person masculine singular it shifts abruptly into direct address (‘you have cast off my soul from peace’). The Septuagint resolves it as third-person masculine singular (ἀπώσατο, ‘he cast my soul away from peace’). Both שָׁלוֹם (‘peace / wholeness’, H7965) and טוֹבָה (‘good / welfare / prosperity’, H2896) capture the completeness of life lost."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "LAM-03-P1",
+      "is_poetry": true,
+      "analytical": "And I said, “My endurance has perished,\nand my expectation from YHWH.”",
+      "literary": "So I said, “Gone is my endurance,\nand my hope from Yahweh.”",
+      "dynamic": "So I told myself, “My strength has completely vanished,\nalong with everything I hoped for from Yahweh.”",
+      "exegetical_note": "Vav stanza (3 of 3), reaching the absolute nadir of the poem and pronouncing the covenant name יְהוָה (H3068) for the first time in chapter 3 (12 occurrences in chapter 3: vv. 18, 22, 24, 25, 26, 40, 50, 55, 59, 61, 64, 66). The noun נִצְחִי (נֶצַח H5331, ‘endurance / lasting strength / splendor’; Septuagint νῖκός μου ‘my victory’) stands parallel to תּוֹחַלְתִּי (תּוֹחֶלֶת H8431, ‘hope / expectation’, cognate with the verb אוֹחִיל ‘I will wait in hope’ in vv. 21 and 24)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "LAM-03-P2",
+      "is_poetry": true,
+      "analytical": "Remember my affliction and my wandering,\n[the] wormwood and [the] venom!",
+      "literary": "Remember my affliction and my homelessness,\nthe wormwood and the poison!",
+      "dynamic": "Remember my misery and my restless wandering,\nthe bitter wormwood and the poison!",
+      "exegetical_note": "Zayin stanza (1 of 3), launching the emotional and theological pivot of the entire book. Masoretic pointing vocalizes זְכָר־ as a Qal masculine singular imperative (‘Remember!’, addressing God directly), though the Septuagint reads a first-person past verb (Ἐμνήσθην, ‘I remembered’) and several scholars note that the unvocalized consonants could also be read as an infinitive construct (‘The thought of my affliction…’). The pairing עָנְיִי וּמְרוּדִי (‘my affliction and my restless wandering’, H6040 + H4788) echoes 1:7, while לַעֲנָה וָרֹאשׁ (‘wormwood and venom/gall’, H3939 + H7219) reprises vv. 5 and 15."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "LAM-03-P2",
+      "is_poetry": true,
+      "analytical": "Remembering it remembers, and sinks-down\nwithin me, my soul.",
+      "literary": "My soul keeps remembering them\nand sinks low within me.",
+      "dynamic": "My mind replays those horrors again and again,\nand my spirit sinks down inside me.",
+      "exegetical_note": "Zayin stanza (2 of 3). Masoretic Ketiv/Qere pair: the Ketiv writes ותשיח (either Hiphil of שׁוּחַ or Qal of שִׂיחַ ‘muse / brood’, echoed by Septuagint καταδολεσχήσει), whereas the Qere reads Qal וְתָשׁוֹחַ from שׁוּחַ (H7743, ‘sink down / bow low’, compare Ps 42:6–7 [EV 42:5–6]); the translation follows the Qere. The emphatic infinitive absolute plus imperfect זָכוֹר תִּזְכּוֹר agrees in third-person feminine singular with subject נַפְשִׁי (‘my soul’), though classical Jewish tradition also noted that the identical second-person masculine form (‘you surely remember’) was sometimes associated with a reverential scribal adjustment regarding ‘my soul’ versus ‘your soul’."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "LAM-03-P2",
+      "is_poetry": true,
+      "analytical": "This I bring-back to my heart;\ntherefore I will wait-in-hope.",
+      "literary": "Yet this I bring back to my heart,\nand therefore I wait in hope:",
+      "dynamic": "Yet I deliberately set my heart back on this truth,\nand because of it I still wait in hope:",
+      "exegetical_note": "Zayin stanza (3 of 3), the dramatic hinge of chapter 3. Feminine demonstrative זֹאת (‘this’, H2063) points forward to the confession of Yahweh’s covenant character in vv. 22–24. The idiom הֵשִׁיב אֶל־לֵב (literally ‘bring back to the heart’, H7725 + H3820; compare Deut 4:39; 30:1; Isa 46:8) expresses willful, disciplined remembrance that refuses despair and rekindles אוֹחִיל (Hiphil of יָחַל H3176, ‘wait in expectant hope’, directly reversing the perished hope of v. 18)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "LAM-03-P2",
+      "is_poetry": true,
+      "analytical": "[By the] steadfast-loves of YHWH, surely we have not come-to-an-end,\nfor his compassions have not ceased.",
+      "literary": "By Yahweh’s loyal mercies we are not spent,\nfor his compassions know no end.",
+      "dynamic": "Because of Yahweh’s loyal acts of love we have not been wiped out,\nfor his tender mercies never run dry.",
+      "exegetical_note": "Chet stanza (1 of 3), the theological summit of Lamentations. Notably, חַסְדֵי יְהוָה uses the plural construct of חֶסֶד (‘acts of steadfast love / covenant mercies’, H2617 II, paired with plural רַחֲמָיו ‘his womb-like compassions’, H7356). Text-critical note on תָמְנוּ: the Masoretic Text vocalizes first-person plural Qal תָמְנוּ (tāmnû, from תָּמַם H8552, ‘we are not finished / consumed’), testifying that a remnant survives solely through Yahweh’s loyalty; by contrast, the Syriac Peshitta and Targum reflect third-person plural תַּמּוּ (tammû, ‘they [his mercies] never cease’), yielding a tight synonymous parallel with לֹא־כָלוּ רַחֲמָיו (‘his compassions do not cease’). Textual witness note: the entire Chet triplet (vv. 22–24) is absent from Codex Vaticanus of the Septuagint, probably due to an early copyist’s eye-skip in the Greek textual stream, though it is firmly attested in the Masoretic Text, Syriac Peshitta, Targum, Vulgate, and Hexaplaric Greek witnesses."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "LAM-03-P2",
+      "is_poetry": true,
+      "analytical": "[They are] new for the mornings;\ngreat [is] your faithfulness.",
+      "literary": "Morning by morning they are new;\nabundant is your faithfulness.",
+      "dynamic": "They arrive fresh morning after morning;\nyour faithfulness is boundless.",
+      "exegetical_note": "Chet stanza (2 of 3). Ultra-concise four-token verse celebrating daily covenant renewal. Plural masculine adjective חֲדָשִׁים (‘new’, H2319) looks back to both the steadfast loves and compassions of v. 22, renewed distributively לַבְּקָרִים (‘every morning / morning by morning’, H1242). Suddenly the speaker shifts from third-person reflection about Yahweh to intimate second-person praise: רַבָּה אֱמוּנָתֶךָ (‘great/abundant is your faithfulness’, H7227 + H530). As noted at v. 22, vv. 22–24 are absent from Codex Vaticanus of the Septuagint."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "LAM-03-P2",
+      "is_poetry": true,
+      "analytical": "“My portion [is] YHWH,” my soul has said;\n“therefore I will wait-in-hope for him.”",
+      "literary": "“My portion is Yahweh,” my soul declares;\n“therefore I wait in hope for him.”",
+      "dynamic": "“Yahweh himself is my true inheritance,” I tell myself;\n“therefore I will place my hope in him.”",
+      "exegetical_note": "Chet stanza (3 of 3). Confesses חֶלְקִי יְהוָה (‘Yahweh is my portion/share’, חֵלֶק H2506a, invoking the Levitical inheritance theology of Num 18:20; Ps 16:5; 73:26; 142:6 [EV 142:5]—when land, city, and temple are lost, Yahweh himself remains the believer’s unassailable allotment). The refrain עַל־כֵּן אוֹחִיל לוֹ (‘therefore I will wait in hope for him’) completes the arc begun in v. 21. Together with vv. 22–23, this verse is absent from Codex Vaticanus of the Septuagint."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "LAM-03-P2",
+      "is_poetry": true,
+      "analytical": "Good [is] YHWH to those-waiting-for him,\nto [the] soul [that] seeks him.",
+      "literary": "Good is Yahweh to the ones who wait for him,\nto every soul that seeks him.",
+      "dynamic": "Yahweh is deeply good to all who wait for him,\nto every person who earnestly seeks him.",
+      "exegetical_note": "Tet stanza (1 of 3), initiating three consecutive verses that begin with the wisdom keynote טוֹב (‘good’, H2896; compare vv. 25, 26, 27). Codex Leningradensis writes the plural participle defectively as לְקוָֹו (‘to those waiting for him’, קָוָה H6960; agreeing with Septuagint plural τοῖς ὑπομένουσιν αὐτόν, whereas some printed Masoretic editions mark a singular/plural variant here). Codex Vaticanus resumes after its omission of vv. 22–24 by placing the Chet heading Ἥθ at v. 25 and appending ἀγαθόν from v. 26."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "LAM-03-P2",
+      "is_poetry": true,
+      "analytical": "Good [it is] that one wait and [be] in-silence\nfor [the] salvation of YHWH.",
+      "literary": "It is good to wait in quiet stillness\nfor the salvation of Yahweh.",
+      "dynamic": "It is good to wait in patient silence\nfor Yahweh to bring deliverance.",
+      "exegetical_note": "Tet stanza (2 of 3). The terse syntax טוֹב וְיָחִיל וְדוּמָם links טוֹב (‘good’) with the rare adjective/verbal form יָחִיל (‘waiting’, H3175, cognate with יָחַל in vv. 21, 24) and adverb דוּמָם (‘in silence / quietly’, H1748; compare Isa 47:5; Hab 2:19), commending patient, uncomplaining trust while awaiting תְּשׁוּעַת יְהוָה (‘the deliverance/salvation of Yahweh’, H8668)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "LAM-03-P2",
+      "is_poetry": true,
+      "analytical": "Good [it is] for the man that he bear\na yoke in his youth.",
+      "literary": "It is good for a man to shoulder\na yoke while he is young.",
+      "dynamic": "It is good for a man to learn to bear\nhardship’s yoke while still young.",
+      "exegetical_note": "Tet stanza (3 of 3). Echoes the signature noun הַגֶּבֶר (‘the man’, H1397) from v. 1. Whereas 1:14 depicted Zion’s sins bound as an oppressive yoke (עֹל H5923) on her neck, here wisdom reflection reframes the yoke carried in youth (בִּנְעוּרָיו, H5271) as formative discipline under God’s hand."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "LAM-03-P2",
+      "is_poetry": true,
+      "analytical": "Let-him-sit alone and keep-silent,\nfor he has laid [it] upon him.",
+      "literary": "Let him sit alone in silence,\nbecause he has laid it upon him.",
+      "dynamic": "Let him sit alone without protest,\nsince God himself has placed this burden upon him.",
+      "exegetical_note": "Yod stanza (1 of 3), introducing three modal/jussive portraits of humble submission (vv. 28–30). Both יֵשֵׁב (‘let him sit’) and וְיִדֹּם (from דָּמַם I H1826, ‘be silent / still’, matching Septuagint σιωπήσεται, not its homograph ‘wail’) echo the silent elders of 2:10 and solitary Zion of 1:1 (בָּדָד, H910). The verb נָטַל (H5190, ‘lay / impose a weight’) implies God as the sovereign subject who placed the yoke upon the sufferer (whereas the Septuagint reads reflexively ‘he took it upon himself’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "LAM-03-P2",
+      "is_poetry": true,
+      "analytical": "Let-him-put in the dust his mouth;\nperhaps there-is hope.",
+      "literary": "Let him press his mouth into the dust—\nperhaps there may yet be hope.",
+      "dynamic": "Let him bow with his face pressed into the dust;\nperhaps there is still hope.",
+      "exegetical_note": "Yod stanza (2 of 3). Putting the mouth into the dust (בֶּעָפָר פִּיהוּ, H6083 + H6310) is the classic ancient Near Eastern gesture of utter prostration and humble silence before a sovereign. Tentative אוּלַי יֵשׁ תִּקְוָה (‘perhaps there is hope’, H194 + H3426 + H8615) captures fragile, unsentimental faith—neither presumptuous nor despairing. Textual witness note: this verse is absent from Codex Vaticanus of the Septuagint (the fourth and final genuine Vaticanus omission in Lamentations, alongside vv. 22–24), while vv. 28 and 30 remain intact."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "LAM-03-P2",
+      "is_poetry": true,
+      "analytical": "Let-him-give to the-one-striking-him [his] cheek;\nlet-him-be-filled with reproach.",
+      "literary": "Let him offer his cheek to the one who strikes him;\nlet him accept his fill of reproach.",
+      "dynamic": "Let him turn his cheek to whoever strikes him\nand endure his full measure of insult.",
+      "exegetical_note": "Yod stanza (3 of 3). Offering the cheek (לֶחִי H3895) to the striker (מַכֵּהוּ, Hiphil participle of נָכָה H5221) and enduring reproach (חֶרְפָּה H2781) directly parallels the Servant’s non-retaliatory endurance in Isa 50:6 (compare Matt 5:39). Codex Vaticanus places the Yod heading Ἰώδ at this verse following the omission of v. 29."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "LAM-03-P2",
+      "is_poetry": true,
+      "analytical": "For he will not reject forever,\nthe Lord.",
+      "literary": "For he will not reject forever,\nthe Lord;",
+      "dynamic": "For the Lord does not abandon his people\nforever.",
+      "exegetical_note": "Kaf stanza (1 of 3), grounding the patient hope of vv. 25–30 in three causal כִּי (‘for’) declarations about the character of God (vv. 31–33). First occurrence of standalone אֲדֹנָי (‘Lord’, H136) in chapter 3 (4 occurrences in chapter 3: vv. 31, 36, 37, 58). Verb יִזְנַח (‘reject / spurn’, H2186) directly answers the sufferer’s complaint in v. 17 and echoes Ps 77:8 [EV 77:7]."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "LAM-03-P2",
+      "is_poetry": true,
+      "analytical": "For though he has caused-grief, yet he will show-compassion\naccording-to [the] abundance of his steadfast-loves.",
+      "literary": "though he brings grief, he will show compassion\nout of his abundant loyal mercies.",
+      "dynamic": "Even when he brings sorrow, he will show tender mercy\nout of his boundless acts of loyal love.",
+      "exegetical_note": "Kaf stanza (2 of 3). Masoretic Ketiv/Qere pair: the Ketiv reads singular חסדו (‘his steadfast love’, reflected in Septuagint singular τοῦ ἐλέους αὐτοῦ), whereas the Qere reads plural חֲסָדָיו (‘his acts of steadfast love / steadfast mercies’, H2617 II, matching plural חַסְדֵי in v. 22); the translation follows the Qere. Concessive כִּי אִם (‘for although / even if’) contrasts Hiphil הוֹגָה (‘he has caused grief’, יָגָה H3013, echoing 1:5, 12) with Piel weqatal וְרִחַם (‘yet he will show compassion’, רָחַם H7355)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "LAM-03-P2",
+      "is_poetry": true,
+      "analytical": "For he does not afflict from his heart\nnor grieve [the] sons of humankind.",
+      "literary": "For he does not afflict from his heart\nnor bring sorrow to the children of humankind.",
+      "dynamic": "For he takes no pleasure in causing pain\nor bringing grief to human beings.",
+      "exegetical_note": "Kaf stanza (3 of 3), one of the most profound theological statements in the Old Testament. The idiom לֹא עִנָּה מִלִּבּוֹ (literally ‘he does not afflict from his heart’, Piel of עָנָה II H6031b + לֵב H3820) declares that judgment is never God’s glad inclination or core delight; the Septuagint misread the verb as עָנָה I (‘answer’, rendering οὐκ ἀπεκρίθη). The following apocopated Piel wayyiqtol וַיַּגֶּה (יָגָה H3013, ‘and grieve’) carries the negative force of לֹא forward onto בְנֵי־אִישׁ (‘children of humankind / mortals’, H1121 + H376; note Codex Leningradensis omits the dagesh lene in initial bet of בְנֵי)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "LAM-03-P2",
+      "is_poetry": true,
+      "analytical": "To crush beneath his feet\nall [the] prisoners of [the] earth,",
+      "literary": "To crush beneath one’s feet\nall the prisoners of the earth,",
+      "dynamic": "To trample underfoot\nall the captives of the earth,",
+      "exegetical_note": "Lamed stanza (1 of 3), opening a tightly woven three-verse periodic sentence (vv. 34–36) governed by three Lamed-prefixed infinitives (לְדַכֵּא ‘to crush’, לְהַטּוֹת ‘to turn aside’, לְעַוֵּת ‘to subvert’) that all culminate in the final clause of v. 36 (אֲדֹנָי לֹא רָאָה). Piel infinitive לְדַכֵּא (דָּכָא H1792, ‘crush / pulverize’) protests cruel abuse of אֲסִירֵי אָרֶץ (‘prisoners of the earth/land’, H615 + H776)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "LAM-03-P2",
+      "is_poetry": true,
+      "analytical": "to turn-aside [the] justice of a man\nbefore [the] face of [the] Most-High,",
+      "literary": "to turn aside a man’s justice\nin the presence of the Most High,",
+      "dynamic": "to deny a person rightful justice\nin the very sight of the Most High,",
+      "exegetical_note": "Lamed stanza (2 of 3). Hiphil infinitive לְהַטּוֹת (נָטָה H5186) with מִשְׁפָּט (H4941) is the technical Torah idiom for perverting justice in court (Exod 23:6; Deut 16:19; 24:17). The exalted divine title עֶלְיוֹן (‘Most High’, H5945; Septuagint Ὑψίστου) occurs only here and in v. 38 within Lamentations, emphasizing God’s transcendent moral jurisdiction."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "LAM-03-P2",
+      "is_poetry": true,
+      "analytical": "to subvert a human-being in his lawsuit—\nthe Lord has not looked-upon [it with favor].",
+      "literary": "to subvert a person in his legal cause—\nthe Lord does not regard it with favor.",
+      "dynamic": "to cheat someone in a court of law—\nthe Lord surely does not condone such wrongs.",
+      "exegetical_note": "Lamed stanza (3 of 3), resolving the three infinitives of vv. 34–36a. Piel לְעַוֵּת (עָוַת H5791, ‘bend / subvert’, echoed by noun עַוָּתָתִי in v. 59) targets אָדָם בְּרִיבוֹ (‘a human being in his dispute/lawsuit’, H120 + H7379). The closing clause אֲדֹנָי לֹא רָאָה (literally ‘the Lord has not seen’, with standalone אֲדֹנָי H136) carries two classic Hebrew grammatical readings: (1) ‘the Lord does not look with approval upon [such injustice]’ (taking רָאָה in the sense of ‘regard favorably / countenance’, followed here), or (2) an unmarked rhetorical question, ‘Does the Lord not see?’ (meaning he sees and will judge). The Septuagint renders Κύριος οὐκ εἶπεν (‘the Lord did not say/command’), perhaps reading אָמַר under the influence of v. 37."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "LAM-03-P2",
+      "is_poetry": true,
+      "analytical": "Who [is] this [who] spoke and it came-to-pass,\n[when] the Lord has not commanded [it]?",
+      "literary": "Who has spoken and brought it to pass,\nunless the Lord has commanded it?",
+      "dynamic": "Whose command can make anything happen\nunless the Lord himself decrees it?",
+      "exegetical_note": "Mem stanza (1 of 3), shifting from human injustice to the absolute sovereignty of divine decree. The opening formula מִי זֶה אָמַר וַתֶּהִי echoes the creation refrain of Ps 33:9 (‘for he spoke, and it came to be’). The second half, אֲדֹנָי לֹא צִוָּה (standalone אֲדֹנָי H136 + Piel צָוָה H6680 ‘command’), functions as a circumstantial negative clause (‘when the Lord has not commanded it’)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "LAM-03-P2",
+      "is_poetry": true,
+      "analytical": "From [the] mouth of [the] Most-High do not go-forth\nthe calamities and the good?",
+      "literary": "Is it not from the mouth of the Most High\nthat both calamity and good proceed?",
+      "dynamic": "Do not both disaster and blessing\ncome forth from the command of the Most High?",
+      "exegetical_note": "Mem stanza (2 of 3). Unmarked rhetorical question (confirmed by the Septuagint question punctuation) employing the title עֶלְיוֹן (‘Most High’, H5945, echoing v. 35). Notice the grammatical pairing of feminine plural הָרָעוֹת (‘calamities / adversities / evil things’, H7451) with masculine singular וְהַטּוֹב (‘and the good / well-being’, H2896): rather than attributing moral sin to God, Hebrew idiom here uses the merism of calamity and prosperity to affirm God’s sole governance of history (compare Job 2:10; Isa 45:7; Amos 3:6)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "LAM-03-P2",
+      "is_poetry": true,
+      "analytical": "Why should a living human-being complain,\na man on-account-of his sins?",
+      "literary": "Why should a living mortal complain,\na man over the penalty for his sins?",
+      "dynamic": "Why should anyone who is still alive complain\nwhen punished for his own sins?",
+      "exegetical_note": "Mem stanza (3 of 3). Masoretic Ketiv/Qere pair: the Ketiv reads singular חטאו (‘his sin’, mirrored by Septuagint τῆς ἁμαρτίας αὐτοῦ), whereas the Qere reads plural חֲטָאָיו (‘his sins’, H2399, carrying the semantic range of both sin and its deserved penalty); the translation follows the Qere. Rare Hithpolel יִתְאוֹנֵן (אָנַן H596, ‘complain / murmur’, elsewhere only in Num 11:1) pairs אָדָם חָי (‘a living human being’, H120 + H2416a) with גֶּבֶר (‘a man’, H1397), reminding survivors that breath itself is sheer mercy."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "LAM-03-P3",
+      "is_poetry": true,
+      "analytical": "Let-us-search our ways and let-us-examine [them],\nand let-us-return to YHWH!",
+      "literary": "Let us search our ways and probe them deeply,\nand turn back to Yahweh!",
+      "dynamic": "Let us carefully inspect and test our ways,\nand turn back to Yahweh!",
+      "exegetical_note": "Nun stanza (1 of 3), pivoting sharply from individual meditation to first-person plural communal repentance (‘we/our’ across vv. 40–47). Three cohortative verbs drive the summons: נַחְפְּשָׂה (חָפַשׂ H2664, ‘search thoroughly’), וְנַחְקֹרָה (חָקַר H2713, ‘probe / examine’), and וְנָשׁוּבָה עַד־יְהוָה (‘and let us return all the way to Yahweh’, שׁוּב H7725 + עַד H5704 + יְהוָה H3068; compare Joel 2:12). The Septuagint turns the first two verbs into third-person passives (‘our way has been searched and tested’)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "LAM-03-P3",
+      "is_poetry": true,
+      "analytical": "Let-us-lift-up our heart upon [our] palms\nto God in the heavens!",
+      "literary": "Let us lift up our hearts along with our hands\nto God in the heavens!",
+      "dynamic": "Let us lift up both our hearts and our hands\nto God who dwells in heaven!",
+      "exegetical_note": "Nun stanza (2 of 3). Preposition אֶל in אֶל־כַּפָּיִם functions as poetic equivalent to עַל (‘upon / together with [our] palms’, matching Septuagint ἐπὶ χειρῶν), insisting that outward uplifted hands in prayer must carry an inward lifted heart (לְבָבֵנוּ, H3824). Notably, אֵל (‘God’, H410; Septuagint Ὑψηλὸν ‘the High One’) makes its sole appearance in Lamentations here, paired with בַּשָּׁמָיִם (‘in the heavens’, H8064)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "LAM-03-P3",
+      "is_poetry": true,
+      "analytical": "We have transgressed and rebelled;\nyou—you have not forgiven!",
+      "literary": "We ourselves have transgressed and rebelled,\nyet you—you have not pardoned.",
+      "dynamic": "We have sinned and rebelled against you,\nyet you have not pardoned us.",
+      "exegetical_note": "Nun stanza (3 of 3), placing two emphatic independent pronouns in stark antithesis: rare short form נַחְנוּ (‘we’, H5168) paired with פָשַׁעְנוּ וּמָרִינוּ (‘we have transgressed and rebelled’, H6586 + H4784), directly opposite אַתָּה לֹא סָלָחְתָּ (‘you have not forgiven’, סָלַח H5545). Unlike sanitized penitential prayers, the community confesses its own guilt without hiding the lingering agony of unanswered pardon."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "LAM-03-P3",
+      "is_poetry": true,
+      "analytical": "You have wrapped-yourself in anger and pursued-us;\nyou have slain, you have not spared.",
+      "literary": "You have cloaked yourself in anger and pursued us;\nyou have slaughtered without sparing.",
+      "dynamic": "You wrapped yourself in fierce anger and hunted us down;\nyou killed without showing any pity.",
+      "exegetical_note": "Samekh stanza (1 of 3). Qal סַכֹּתָה (from סָכַךְ H5526, ‘screen / cover / wrap’, repeated immediately in v. 44) portrays Yahweh shrouding himself in wrath (בָאַף, H639) as an impenetrable barrier while pursuing his people (וַתִּרְדְּפֵנוּ). The closing staccato accusation הָרַגְתָּ לֹא חָמָלְתָּ (‘you slew, you did not spare’) verbatim echoes 2:21."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "LAM-03-P3",
+      "is_poetry": true,
+      "analytical": "You have wrapped-yourself in a cloud for-yourself,\nfrom passing-through of prayer.",
+      "literary": "You have cloaked yourself in a cloud\nso that no prayer can pass through.",
+      "dynamic": "You have wrapped yourself in a thick cloud\nthat no prayer can pierce.",
+      "exegetical_note": "Samekh stanza (2 of 3). Repeats סַכּוֹתָה (spelled plene with vav here) with בֶעָנָן (‘in a cloud’, H6051), tragically inverting the gracious wilderness cloud of divine presence (Exod 13:21; 40:34–38) into a wall blocking prayer (מֵעֲבוֹר תְּפִלָּה, echoing v. 8). Pronoun לָךְ is the Masoretic pausal vocalization of masculine singular לְךָ (‘for yourself’, mirrored by Septuagint σεαυτῷ)."
+    },
+    {
+      "verse": 45,
+      "pericope_id": "LAM-03-P3",
+      "is_poetry": true,
+      "analytical": "Scrapings and refuse you make-us\nin [the] midst of the peoples.",
+      "literary": "You have made us scrapings and refuse\namong the peoples.",
+      "dynamic": "You have reduced us to filth and garbage\namong the surrounding nations.",
+      "exegetical_note": "Samekh stanza (3 of 3). Pairs two stark nouns of utter degradation—the biblical hapax legomenon סְחִי (‘scum / offscouring / scrapings’, H5501) and מָאוֹס (‘refuse / rejected filth’, H3973, from מָאַס ‘reject’)—describing Judah’s humiliation among the nations (הָעַמִּים, H5971; compare 1 Cor 4:13). Codex Vaticanus splits this verse by placing the Ayin heading Ἄιν right before ‘you have made us’."
+    },
+    {
+      "verse": 46,
+      "pericope_id": "LAM-03-P3",
+      "is_poetry": true,
+      "analytical": "They have opened-wide against us their mouth,\nall our enemies.",
+      "literary": "All our enemies have opened wide\ntheir mouths against us.",
+      "dynamic": "All our enemies have stretched their mouths wide\nto mock and devour us.",
+      "exegetical_note": "Pe stanza (1 of 3)—standing BEFORE the Ayin triplet (vv. 49–51) in the transposed Pe–Ayin alphabetic sequence that governs chapters 2, 3, and 4 of the Masoretic Text (in contrast to Masoretic chapter 1, though Qumran 4QLam shows Pe–Ayin in chapter 1 as well). Directly echoes 2:16 (פָּצוּ עָלַיִךְ פִּיהֶם כָּל־אוֹיְבַיִךְ), shifting from second-person address to Zion into communal first-person plural (‘against us’)."
+    },
+    {
+      "verse": 47,
+      "pericope_id": "LAM-03-P3",
+      "is_poetry": true,
+      "analytical": "Dread and pit have become ours,\ndevastation and shattering.",
+      "literary": "Panic and the pit have come upon us,\ndevastation and shattering.",
+      "dynamic": "Terror and deadly traps have become our lot,\nalong with ruin and utter devastation.",
+      "exegetical_note": "Pe stanza (2 of 3). Employs vivid Hebrew paronomasia in פַּחַד וָפַחַת (paḥad wāpaḥat, ‘panic/dread and pit’, H6343 + H6354; compare Isa 24:17; Jer 48:43) followed by a second alliterative pair הַשֵּׁאת וְהַשָּׁבֶר (haššēʾt wĕhaššāber, ‘devastation and shattering’, with rare noun שֵׁאת H7612 ‘crash / ruin’ and שֶׁבֶר H7667 ‘fracture / ruin’). The Septuagint renders φόβος καὶ θυμὸς (‘fear and wrath’) and ἔπαρσις (‘uplifting’), deriving שֵׁאת from נָשָׂא (‘lift up’)."
+    },
+    {
+      "verse": 48,
+      "pericope_id": "LAM-03-P3",
+      "is_poetry": true,
+      "analytical": "Streams of water my eye runs-down\nover [the] shattering of Daughter my-people.",
+      "literary": "Streams of water pour down from my eye\nover the destruction of the daughter of my people.",
+      "dynamic": "Rivers of tears stream from my eyes\nbecause my dear people have been shattered.",
+      "exegetical_note": "Pe stanza (3 of 3). Transitions smoothly back from plural ‘us’ (vv. 40–47) to the poet’s own grieving first-person singular (‘my eye’, עֵינִי H5869). The construct phrase פַּלְגֵי־מַיִם (‘channels/streams of water’, H6388 + H4325; compare Ps 119:136) flows as an accusative of abundant weeping with תֵּרַד (‘runs down’), mourning שֶׁבֶר בַּת־עַמִּי (‘the shattering/fracture of Daughter my people’, picking up הַשָּׁבֶר from v. 47 and echoing 2:11 and Jer 8:11, 21)."
+    },
+    {
+      "verse": 49,
+      "pericope_id": "LAM-03-P3",
+      "is_poetry": true,
+      "analytical": "My eye pours-forth and will not cease,\nwithout any respites,",
+      "literary": "My eye streams without ceasing,\nwith no respite at all,",
+      "dynamic": "My eyes flow nonstop\nwith no pause or relief,",
+      "exegetical_note": "Ayin stanza (1 of 3), completing the transposed Pe–Ayin pair (vv. 46–51; Codex Vaticanus prints the heading Φή here, preserving the standard alphabet label sequence despite the transposed Hebrew text). Niphal נִגְּרָה (נָגַר H5064, ‘is poured out / flows’; Septuagint κατεπόθη ‘was swallowed up’) pairs with תִדְמֶה (דָּמָה H1820, ‘cease / be stilled’) and the biblical hapax plural הֲפֻגוֹת (‘intermissions / respites’, H2014, cognate with פּוּגָה in 2:18)."
+    },
+    {
+      "verse": 50,
+      "pericope_id": "LAM-03-P3",
+      "is_poetry": true,
+      "analytical": "until he looks-down and sees,\nYHWH, from [the] heavens.",
+      "literary": "until Yahweh looks down\nand sees from heaven.",
+      "dynamic": "until Yahweh gazes down from heaven\nand sees our suffering.",
+      "exegetical_note": "Ayin stanza (2 of 3). Pairs Hiphil יַשְׁקִיף (שָׁקַף H8259, ‘lean forward to look down’, compare Ps 14:2; 102:20 [EV 102:19]; Deut 26:15) with Qal וְיֵרֶא (‘and sees’, H7200), appealing to יְהוָה (H3068) enthroned in the heavens (מִשָּׁמָיִם, H8064) to break the cloud-barrier lamented in v. 44."
+    },
+    {
+      "verse": 51,
+      "pericope_id": "LAM-03-P3",
+      "is_poetry": true,
+      "analytical": "My eye brings-grief to my soul\nbecause-of all [the] daughters of my city.",
+      "literary": "My eye brings anguish to my soul\nbecause of all the daughters of my city.",
+      "dynamic": "What my eyes witness pierces my very soul\nas I grieve for all the women of my city.",
+      "exegetical_note": "Ayin stanza (3 of 3). Poel עוֹלְלָה derives from עָלַל I (H5953, ‘deal severely / inflict grief’, echoing 1:12, 22; 2:20; whereas the Septuagint renders ἐπιφυλλιεῖ ‘will glean’ from homograph עָלַל II ‘glean grapes’). The phrase בְּנוֹת עִירִי (‘daughters of my city’) refers primarily to Jerusalem’s suffering women and young girls (compare 1:4, 18; 2:10, 21), though in Hebrew idiom ‘daughters’ of a capital city can also embrace its dependent outlying towns."
+    },
+    {
+      "verse": 52,
+      "pericope_id": "LAM-03-P4",
+      "is_poetry": true,
+      "analytical": "Hunting they have hunted-me like the bird,\nmy enemies without-cause.",
+      "literary": "They hunted me relentlessly like a bird,\nthose who are my enemies without cause.",
+      "dynamic": "Without any reason, my enemies\nhunted me down like a helpless bird.",
+      "exegetical_note": "Tsade stanza (1 of 3), inaugurating the concluding personal lament and vindication prayer (vv. 52–66). Emphatic infinitive absolute plus Qal perfect צוֹד צָדוּנִי derives from צוּד I (H6679a, ‘hunt / stalk game’, matching Septuagint Θηρεύοντες ἐθήρευσάν με, not its homograph ‘provision oneself’). The adverb חִנָּם (‘without cause / gratuitously’, H2600) echoes the righteous sufferer’s protest in Ps 35:19; 69:5 [EV 69:4]."
+    },
+    {
+      "verse": 53,
+      "pericope_id": "LAM-03-P4",
+      "is_poetry": true,
+      "analytical": "They cut-off in the pit my life,\nand they cast a stone upon me.",
+      "literary": "They flung my life into a pit\nand cast a stone over me;",
+      "dynamic": "They tried to end my life inside a deep pit\nand rolled a stone down upon me.",
+      "exegetical_note": "Tsade stanza (2 of 3). Qal צָמְתוּ (צָמַת H6789, ‘cut off / silence / put an end to’; Septuagint ἐθανάτωσαν ‘put to death’) combines with בַבּוֹר (‘in the pit/cistern’, H953, evoking Jeremiah’s mud cistern in Jer 38:6 and the metaphor of Sheol in Ps 88:5–7 [EV 88:4–6]). In the second clause, Piel וַיַּדּוּ־אֶבֶן בִּי (יָדָה H3034, ‘cast/throw’, with collective singular אֶבֶן ‘stone’) can mean either hurling stones down at the captive or rolling a sealing stone over the mouth of the pit (as reflected in Septuagint ἐπέθηκαν λίθον ἐπ᾽ ἐμοί, ‘placed a stone over me’)."
+    },
+    {
+      "verse": 54,
+      "pericope_id": "LAM-03-P4",
+      "is_poetry": true,
+      "analytical": "Waters flowed-over upon my head;\nI said, “I am cut-off!”",
+      "literary": "waters closed over my head;\nI said, “I am cut off!”",
+      "dynamic": "Floodwaters surged right over my head,\nand I cried, “I am finished!”",
+      "exegetical_note": "Tsade stanza (3 of 3). Qal צָפוּ (צוּף H6687, ‘overflow / surge over’) uses the classic chaos-waters imagery of individual lament psalms (Ps 69:2–3 [EV 69:1–2]; Jonah 2:6 [EV 2:5]). The desperate cry נִגְזָרְתִּי (Niphal of גָּזַר H1504, ‘I am severed / cut off from life’) echoes Ps 88:6 [EV 88:5], Isa 53:8, and Ezek 37:11."
+    },
+    {
+      "verse": 55,
+      "pericope_id": "LAM-03-P4",
+      "is_poetry": true,
+      "analytical": "I called-upon your name, YHWH,\nfrom [the] pit of lowest-depths.",
+      "literary": "I called upon your name, Yahweh,\nfrom the depths of the lowest pit.",
+      "dynamic": "I cried out to your name, Yahweh,\nfrom the bottom of the deepest pit.",
+      "exegetical_note": "Qof stanza (1 of 3), turning directly to יְהוָה (H3068) in fervent appeal from the brink of death. The construct expression מִבּוֹר תַּחְתִּיּוֹת (literally ‘from a pit of lowest parts’, H953 + feminine plural adjective H8482; compare Ps 88:7 [EV 88:6]) pictures the abyss nearest the realm of the dead."
+    },
+    {
+      "verse": 56,
+      "pericope_id": "LAM-03-P4",
+      "is_poetry": true,
+      "analytical": "My voice you heard: “Do not hide your ear\nfrom my relief, from my cry-for-help!”",
+      "literary": "You heard my voice: “Do not close your ear\nto my gasping sigh, to my cry for help!”",
+      "dynamic": "You heard my plea when I begged, “Do not shut your ear\nto my gasp for relief, to my cry for rescue!”",
+      "exegetical_note": "Qof stanza (2 of 3). Opens with Qal perfect קוֹלִי שָׁמָעְתָּ (‘you heard my voice’, H6963 + H8085), recalling past deliverance as ground for present hope (or functioning as a precative appeal, ‘hear my voice’). The rare noun רְוָחָה (H7309, ‘breathing space / respite / relief’, elsewhere only in Exod 8:11 [EV 8:15]) stands in tight asyndetic apposition with שַׁוְעָתִי (‘my cry for help’, H7775), capturing both the cry and the relief sought; the Septuagint merges both nouns across vv. 56–57 into δέησίν (‘entreaty’) and βοήθειάν (‘help’)."
+    },
+    {
+      "verse": 57,
+      "pericope_id": "LAM-03-P4",
+      "is_poetry": true,
+      "analytical": "You drew-near on [the] day I called-to-you;\nyou said, “Do not fear!”",
+      "literary": "You drew near on the day I called to you;\nyou said, “Do not be afraid!”",
+      "dynamic": "You came close to me the very day I cried out to you;\nyou told me, “Do not be afraid!”",
+      "exegetical_note": "Qof stanza (3 of 3). Recalls the classic priestly salvation oracle spoken in response to lament: אַל־תִּירָא (‘Do not fear!’, H408 + jussive of יָרֵא H3372; compare Gen 15:1; Isa 41:10, 13; Jer 1:8). Note the vivid poetic imperfect אֶקְרָאֶךָּ (‘I called/call to you’) embedded after the Qatal קָרַבְתָּ (‘you drew near’, H7126), bringing past assurance alive in present distress."
+    },
+    {
+      "verse": 58,
+      "pericope_id": "LAM-03-P4",
+      "is_poetry": true,
+      "analytical": "You have pleaded, Lord, [the] causes of my soul;\nyou have redeemed my life.",
+      "literary": "You have championed, Lord, the cause of my soul;\nyou have redeemed my life.",
+      "dynamic": "Lord, you have taken up my defense\nand redeemed my very life.",
+      "exegetical_note": "Resh stanza (1 of 3), combining courtroom advocacy and kinship redemption. The cognate verb-object pair רַבְתָּ … רִיבֵי נַפְשִׁי (רִיב H7378 + H7379, ‘plead/contend the legal causes of my soul/life’) casts standalone אֲדֹנָי (‘Lord’, H136—its fourth and final occurrence in chapter 3 and in Lamentations) as defense advocate, while גָּאַלְתָּ חַיָּי (גָּאַל I H1350, ‘redeem / act as kinsman-redeemer’, + חַיִּים H2416e ‘life’) hails him as the covenant kinsman who buys back a threatened life from the pit."
+    },
+    {
+      "verse": 59,
+      "pericope_id": "LAM-03-P4",
+      "is_poetry": true,
+      "analytical": "You have seen, YHWH, the-wrong-done-to-me;\njudge my case!",
+      "literary": "You have seen, Yahweh, the wrong done to me;\njudge my cause!",
+      "dynamic": "Yahweh, you have seen the injustice done against me;\nnow uphold my cause in judgment!",
+      "exegetical_note": "Resh stanza (2 of 3). Directly invokes יְהוָה (H3068) with the biblical hapax legomenon עַוָּתָתִי (‘my subversion / the wrong inflicted on me’, H5792, echoing Piel לְעַוֵּת in v. 36). The closing lengthened imperative שָׁפְטָה (שָׁפַט H8199 + paragogic he) plus cognate object מִשְׁפָּטִי (‘my justice/case’, H4941) implores Yahweh to render a vindicating verdict (whereas the Septuagint reads a past indicative ἔκρινας, ‘you judged’)."
+    },
+    {
+      "verse": 60,
+      "pericope_id": "LAM-03-P4",
+      "is_poetry": true,
+      "analytical": "You have seen all their vengeance,\nall their plots against me.",
+      "literary": "You have seen all their malice,\nall their plots against me.",
+      "dynamic": "You have watched all their vengeful hatred\nand every scheme they have hatched against me.",
+      "exegetical_note": "Resh stanza (3 of 3). Repeats רָאִיתָה (‘you have seen’, v. 59) to bring every hostile scheme before God’s tribunal: כָּל־נִקְמָתָם (‘all their vengeance/spite’, H5360) and כָּל־מַחְשְׁבֹתָם לִי (‘all their plans/plots against me’, H4284, echoing Jeremiah’s lament in Jer 11:19; 18:18 and repeated in v. 61 with עָלָי)."
+    },
+    {
+      "verse": 61,
+      "pericope_id": "LAM-03-P4",
+      "is_poetry": true,
+      "analytical": "You have heard their reproach, YHWH,\nall their plots against me,",
+      "literary": "You have heard their taunts, Yahweh,\nall their schemes against me,",
+      "dynamic": "You have heard their insults, Yahweh,\nand every plot they devise against me—",
+      "exegetical_note": "Shin stanza (1 of 3). Moves from divine sight (vv. 59–60) to divine hearing (שָׁמַעְתָּ, H8085), appealing to יְהוָה (H3068; omitted in Codex Vaticanus) regarding enemy חֶרְפָּתָם (‘their reproach/insult’, H2781, echoing v. 30 and 5:1) and hostile plots (מַחְשְׁבֹתָם עָלָי)."
+    },
+    {
+      "verse": 62,
+      "pericope_id": "LAM-03-P4",
+      "is_poetry": true,
+      "analytical": "[the] lips of those-rising-against-me and their muttering\nagainst me all the day.",
+      "literary": "the whispering lips and mutterings of my assailants\nagainst me all day long.",
+      "dynamic": "the hostile words and constant scheming of those who attack me\nall through the day.",
+      "exegetical_note": "Shin stanza (2 of 3), syntactically extending the direct objects of ‘you have heard’ from v. 61. Participle קָמַי (קוּם H6965, ‘those who rise up against me / my assailants’) pairs שִׂפְתֵי (‘lips / speech’, H8193) with הֶגְיוֹנָם (הִגָּיוֹן H1902, ‘murmuring / muttering / plotting’, compare Ps 19:15 [EV 19:14]) persisting כָּל־הַיּוֹם (‘all day long’, echoing vv. 3 and 14)."
+    },
+    {
+      "verse": 63,
+      "pericope_id": "LAM-03-P4",
+      "is_poetry": true,
+      "analytical": "Their sitting-down and their rising-up—gaze!\nI [am] their mocking-song.",
+      "literary": "Look at their sitting down and their rising up;\nI am the refrain of their mocking song.",
+      "dynamic": "Watch them whether they sit down or stand up;\nI am the subject of all their jeering songs.",
+      "exegetical_note": "Shin stanza (3 of 3). The merism שִׁבְתָּם וְקִימָתָם (‘their sitting down and their rising up’, H3427 + hapax noun קִימָה H7012; compare Ps 139:2) encompasses every moment of the enemies’ daily activity, placed before God by the emphatic imperative הַבִּיטָה (‘look / gaze!’, H5027). The closing biblical hapax legomenon מַנְגִּינָתָם (‘their mocking/satirical song’, H4485) forms an inclusion with נְגִינָתָם in v. 14; the Septuagint reads ἐπ᾽ ὀφθαλμοὺς αὐτῶν (‘upon their eyes’), misunderstanding the rare consonants."
+    },
+    {
+      "verse": 64,
+      "pericope_id": "LAM-03-P4",
+      "is_poetry": true,
+      "analytical": "You will repay to them a recompense, YHWH,\naccording-to [the] work of their hands.",
+      "literary": "Repay them what they deserve, Yahweh,\naccording to the deeds of their hands.",
+      "dynamic": "Pay them back in full, Yahweh,\nfor everything their hands have done.",
+      "exegetical_note": "Tav stanza (1 of 3), closing the triple acrostic with three second-person imperfects (vv. 64–66) that function simultaneously as precative prayers (‘Repay… give… pursue!’) and confident declarations of divine justice (‘You will repay…’). The juridical formula הֵשִׁיב גְּמוּל … כְּמַעֲשֵׂה יְדֵיהֶם (‘return recompense according to the work of their hands’, H7725 + H1576 + H4639; compare Ps 28:4; Jer 51:56) calls on יְהוָה (H3068) for measured, proportional retribution rather than private vengeance."
+    },
+    {
+      "verse": 65,
+      "pericope_id": "LAM-03-P4",
+      "is_poetry": true,
+      "analytical": "You will give to them a covering-of heart,\nyour curse upon them.",
+      "literary": "Give them a veil of stubbornness over their hearts;\nmay your curse rest upon them.",
+      "dynamic": "Strike them with hardened, unfeeling hearts;\nlet your curse fall upon them.",
+      "exegetical_note": "Tav stanza (2 of 3), featuring two biblical hapax legomena in rapid succession: מְגִנַּת־לֵב (מְגִנָּה H4044, literally ‘covering/shielding of heart’, from גָּנַן ‘cover / shield’, mirrored by Septuagint ὑπερασπισμόν ‘shielding’—signifying obdurate blindness or crushing anguish of heart) and תַּאֲלָתְךָ (תַּאֲלָה H8381, ‘your curse / oath-sanction’, from אָלָה, though the Septuagint renders μόχθον ‘toil/trouble’, reading from לָאָה)."
+    },
+    {
+      "verse": 66,
+      "pericope_id": "LAM-03-P4",
+      "is_poetry": true,
+      "analytical": "You will pursue in anger and annihilate-them\nfrom beneath [the] heavens of YHWH.",
+      "literary": "Pursue them in anger and wipe them out\nfrom beneath the heavens of Yahweh.",
+      "dynamic": "Hunt them down in your wrath and erase them\nfrom under the heavens of Yahweh.",
+      "exegetical_note": "Tav stanza (3 of 3), bringing the central chapter of Lamentations to a fierce liturgical conclusion. Pursue in anger (תִּרְדֹּף בְּאַף) intentionally inverts the community’s own agony in v. 43 (‘you wrapped yourself in anger and pursued us’), while Hiphil תַּשְׁמִידֵם (שָׁמַד H8045, ‘annihilate / wipe out’) invokes the covenant-ban idiom of Deut 7:24; 9:14. The striking concluding phrase מִתַּחַת שְׁמֵי יְהוָה (‘from beneath the heavens of Yahweh’, H8064 + H3068, shifting into third-person royal title after second-person verbs; the Septuagint turns Κύριε into a vocative ‘O Lord’) affirms that all of earth lies under the cosmic jurisdiction of Yahweh."
+    }
+  ]
+}

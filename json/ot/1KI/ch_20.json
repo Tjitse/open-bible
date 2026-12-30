@@ -1,0 +1,416 @@
+{
+  "book_code": "1KI",
+  "book_name": "1 Kings",
+  "chapter": 20,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1KI-20-P1",
+      "title": "Ben-hadad’s Siege of Samaria and First Defeat",
+      "start_verse": 1,
+      "end_verse": 22
+    },
+    {
+      "id": "1KI-20-P2",
+      "title": "The Battle of Aphek and Ahab’s Treaty with Ben-hadad",
+      "start_verse": 23,
+      "end_verse": 34
+    },
+    {
+      "id": "1KI-20-P3",
+      "title": "A Prophet’s Disguised Rebuke of Ahab",
+      "start_verse": 35,
+      "end_verse": 43
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "Now Ben-hadad king of Aram gathered all his army, and thirty-two kings [were] with him, along-with horse[s] and chariotry; and he went-up and besieged Samaria and fought against her.",
+      "literary": "Now Ben-hadad king of Aram mustered his entire army, and thirty-two kings were with him, with horses and chariots; and he went up, laid siege to Samaria, and fought against it.",
+      "dynamic": "Meanwhile, King Ben-hadad of Aram assembled his entire army, joined by thirty-two allied kings with their horses and chariots. He marched up, laid siege to Samaria, and attacked it.",
+      "exegetical_note": "WLC paragraph start (first of 5 in ch. 20: vv. 1, 23, 26, 31, 35). Chapter 20 overview: 43 prose verses (all prose with 0 poetic lines), 746 WLC tokens, 9× H3068 (vv. 13 [2×], 14, 28 [3×], 35, 36, 42), 6× H430 (v. 10 pagan plural gods; v. 23 [2×] Aramean plural/territorial gods; v. 28 [3×] man of God + territorial god taunt), and 1 Masoretic Ketiv/Qere pair (v. 41). No Qumran Dead Sea Scrolls fragments are extant for 1 Kings 20. Major Swete LXX (3 Kingdoms, Codex Vaticanus [B]) structural swap: Swete transposes MT chapters 20 and 21 completely, placing Naboth’s vineyard first as 3 Kingdoms 20 and the entire Ben-hadad cycle (all 43 verses) second as 3 Kingdoms 21:1–43 (reading υἱὸς Ἁδέρ ‘son of Hader’ for בֶּן־הֲדַד throughout). Honors locked lemmas מֶלֶךְ (H4428, ‘king,’ twice) and חַיִל (H2428, ‘army/force’). Overrides two automated homograph gloss traps: Qal wayyiqtol וַיָּצַר (צוּר H6696, ‘besieged,’ not ‘fashion; delineate’) and Niphal וַיִּלָּחֶם (לָחַם H3898, ‘fought,’ not ‘use as food; eat’). Collective singulars סוּס וָרָכֶב (‘horse and chariotry’) denote cavalry and chariot corps; feminine suffix בָּהּ agrees with feminine city-name Samaria."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "And he sent messengers to Ahab king of Israel into-the-city,",
+      "literary": "And he sent messengers into the city to Ahab king of Israel,",
+      "dynamic": "He sent messengers into the city to King Ahab of Israel,",
+      "exegetical_note": "Directional he locale הָעִירָה (‘into the city,’ עִיר H5892) marks the dispatch of royal envoys (מַלְאָכִים H4397, ‘messengers’) across the siege lines into Samaria. Honors locked lemma מֶלֶךְ (H4428, ‘king’). Corresponds to Swete LXX 3 Kingdoms 21:2, which places the opening speech formula (‘and said to him, Thus says son of Hader’) at the close of v. 2 rather than v. 3."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "and he said to him, “Thus says Ben-hadad: ‘Your silver and your gold—mine it [is]; and your wives and your sons, the best [ones]—mine they [are].’”",
+      "literary": "and said to him, “Thus says Ben-hadad: ‘Your silver and your gold are mine; your finest wives and children also are mine.’”",
+      "dynamic": "with this message: “This is what Ben-hadad says: ‘Your silver and your gold belong to me, and the best of your wives and children belong to me.’”",
+      "exegetical_note": "Casus pendens with resumptive pronouns (לִי־הוּא ‘mine it is,’ לִי־הֵם ‘mine they are’) delivers an imperious suzerain vassal-claim over Israel’s royal treasury and harem/heirs. Attributive plural adjective הַטּוֹבִים (locked טוֹב H2896, ‘the best / fairest / finest’) modifies the paired nouns וְנָשֶׁיךָ וּבָנֶיךָ (‘your wives and your sons/children’); Swete LXX 3 Kingdoms 21:3 omits הַטּוֹבִים entirely (reading simply ‘your wives and your children are mine’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "And [the] king of Israel answered and said, “According-to your word, my lord the king: yours [am] I and all that [belongs] to me.”",
+      "literary": "And the king of Israel answered and said, “As you say, my lord the king: I am yours, and all that I have.”",
+      "dynamic": "The king of Israel replied, “Just as you say, my lord the king. I am yours, along with everything I own.”",
+      "exegetical_note": "Strictly overrides corrupted automated gloss ‘dwell’ on Qal wayyiqtol וַיַּעַן (עָנָה H6030 I, ‘answered’). Ahab’s abject vassal formula—כִּדְבָרְךָ אֲדֹנִי הַמֶּלֶךְ (‘according to your word, my lord the king,’ honoring locked דָּבָר H1697 and מֶלֶךְ H4428, with deferential human title אֲדֹנִי H113)—acknowledges nominal Aramean suzerainty in hope of buying off the siege without opening Samaria’s gates. Matches Swete LXX 3 Kingdoms 21:4."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "And the messengers returned and said, “Thus says Ben-hadad, saying, ‘Indeed I sent to you, saying, Your silver and your gold and your wives and your sons you shall give to me;",
+      "literary": "Then the messengers came back and said, “Thus says Ben-hadad: ‘Indeed I sent to you saying that you must deliver to me your silver and your gold, your wives and your children.",
+      "dynamic": "The messengers came back again and said, “This is what Ben-hadad says: ‘I already sent word demanding that you hand over your silver, your gold, your wives, and your children.",
+      "exegetical_note": "Opening of Ben-hadad’s escalated ultimatum (vv. 5–6). Emphatic כִּי (concessive ‘Indeed / Though,’ answering the contrasting כִּי אִם ‘nevertheless / yet’ at the head of v. 6) recasts Ahab’s polite vassal submission into an excuse to demand full physical plunder of Samaria. Notice Swete LXX 3 Kingdoms 21:5 omits ‘and your sons’ here (retaining silver, gold, and wives)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "nevertheless, about this-time tomorrow I will send my servants to you, and they shall search your house and [the] houses of your servants; and it shall be [that] every desirable-thing of your eyes they shall put in their hand and take-away.’”",
+      "literary": "Nevertheless, about this time tomorrow I will send my servants to you, and they shall search your palace and the houses of your officials, and whatever is precious in your eyes they shall lay their hands on and carry off.’”",
+      "dynamic": "Now, about this time tomorrow, I am going to send my officials to you. They will search your palace and the homes of your officers, and they will seize and carry off everything you treasure.’”",
+      "exegetical_note": "Concludes Ben-hadad’s second demand (begun in v. 5). Overrides automated gloss traps ‘between’ on בֵּיתְךָ and בָּתֵּי (בַּיִת H1004, ‘palace / houses’) and ‘spring; partridge-spring’ on עֵינֶיךָ (עַיִן H5869, ‘your eyes’). Honors locked lemma עֶבֶד (H5650, ‘servants / royal officials,’ twice). Phrase כָּל־מַחְמַד עֵינֶיךָ (מַחְמָד H4261, ‘every desirable/precious thing of your eyes’) signals unrestricted looting; Swete LXX 3 Kingdoms 21:6 reads ‘the desirable things of their eyes’ (ὀφθαλμῶν αὐτῶν), putting the choice entirely at the Aramean soldiers’ whim."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "Then [the] king of Israel called to all [the] elders of the land and said, “Know, please, and see that evil this-man [is] seeking; for he sent to me for my wives and for my sons and for my silver and for my gold, and I did not withhold from him.”",
+      "literary": "Then the king of Israel summoned all the elders of the land and said, “Consider now, and see how this man is seeking harm; for he sent to me for my wives and my children, my silver and my gold, and I did not refuse him.”",
+      "dynamic": "Then the king of Israel called together all the elders of the land and said, “Look and see how this man is bent on ruining us! When he sent demands for my wives, my children, my silver, and my gold, I did not refuse him.”",
+      "exegetical_note": "Grammatical note: מִמֶּנּוּ (‘from him’) is syntactically 3rd masculine singular (sometimes mis-tagged as 1st common plural in digital morphology; matching Swete LXX 3 Kingdoms 21:7 ἀπ᾽ αὐτοῦ). Notice how Ahab selectively summarizes vv. 3–6 to rally the civic council (זִקְנֵי הָאָרֶץ, honoring locked אֶרֶץ H776 and רָעָה H7451, ‘evil / trouble’), referring contemptuously to Ben-hadad with bare demonstrative זֶה (‘this fellow’). Swete LXX 3 Kingdoms 21:7 adds ‘and for my daughters’ and treats the silver and gold as a separate concession clause."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "And all the elders and all the people said to him, “Do not listen, and do not consent.”",
+      "literary": "Then all the elders and all the people answered him, “Do not heed him, and do not consent.”",
+      "dynamic": "All the elders and all the people urged him, “Do not listen to him, and do not agree to his terms.”",
+      "exegetical_note": "Unanimous popular refusal overrides automated gloss ‘kinsman’ on הָעָם (עַם H5971, ‘the people’). Pairs jussive אַל־תִּשְׁמַע (locked שָׁמַע H8085, ‘listen / heed’) with categorical negation וְלוֹא תֹאבֶה (אָבָה H14, ‘be willing / consent,’ spelled plene לוֹא). Matches Swete LXX 3 Kingdoms 21:8 (Μὴ ἀκούσῃς καὶ μὴ θελήσῃς)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "So he said to [the] messengers of Ben-hadad, “Say to my lord the king, ‘All that you sent to your servant at the first I will do, but this thing I am not able to do.’” And the messengers departed and brought-back word to him.",
+      "literary": "So he said to the messengers of Ben-hadad, “Tell my lord the king, ‘All that you demanded of your servant at first I will do, but this thing I cannot do.’” And the messengers departed and brought him back word.",
+      "dynamic": "So Ahab told Ben-hadad’s messengers, “Tell my lord the king, ‘I will agree to everything you demanded of your servant the first time, but I cannot comply with this latest demand.’” The messengers left and delivered his reply.",
+      "exegetical_note": "Ahab maintains diplomatic deference (אֲדֹנִי הַמֶּלֶךְ ‘my lord the king,’ עַבְדְּךָ ‘your servant,’ locked עֶבֶד H5650) while rejecting the second ultimatum (וְהַדָּבָר הַזֶּה, locked דָּבָר H1697, ‘this thing/matter’; locked עָשָׂה H6213, ‘do,’ twice). Idiom וַיְשִׁבֻהוּ דָּבָר (Hiphil שׁוּב H7725 + דָּבָר, ‘brought him back word’) marks formal diplomatic reporting. Matches Swete LXX 3 Kingdoms 21:9."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "And Ben-hadad sent to him and said, “Thus may [the] gods do to me, and thus may they add, if [the] dust of Samaria suffices for handfuls for all the people who [are] at my feet!”",
+      "literary": "Then Ben-hadad sent word to him and said, “May the gods do so to me, and more besides, if the dust of Samaria suffices for handfuls for all the people at my feet!”",
+      "dynamic": "Then Ben-hadad sent back this message to him: “May the gods strike me down and worse if there is enough dust left of Samaria to give a handful to every soldier following me!”",
+      "exegetical_note": "Contains H430 #1 of 6 (אֱלֹהִים), governed by plural verbs יַעֲשׂוּן (with paragogic nun) and יוֹסִפוּ—reflecting Ben-hadad’s polytheistic Aramean self-imprecation formula (‘May the gods do so to me and more also,’ compare Jezebel’s identical plural oath in 19:2; contrast Swete LXX 3 Kingdoms 21:10 singular ὁ θεός). Overrides three automated gloss traps: (1) Qal יִשְׂפֹּק (סָפַק/שָׂפַק H5606 II, ‘suffice / be enough,’ not ‘slap; clap’); (2) הָעָם (‘the people / troops,’ not ‘kinsman’); and (3) בְּרַגְלָי (רֶגֶל H7272, ‘at my feet,’ Hebrew idiom for troops marching in one’s train, not ‘three times’). Celebrated textual curiosity in Swete LXX 3 Kingdoms 21:10: Codex Vaticanus renders לִשְׁעָלִים (שֹׁעַל H8168, ‘for handfuls’) as ταῖς ἀλώπεξιν (‘for the foxes’), vocalizing the consonantal text as שׁוּעָלִים (‘foxes’)! Honors locked עָפָר (H6083, ‘dust’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "And [the] king of Israel answered and said, “Speak: ‘Let not [one] girding-on [armor] boast-himself like [one] unfastening [it].’”",
+      "literary": "And the king of Israel replied, “Tell him: ‘Let no one who buckles on his armor boast as one who unfastens it.’”",
+      "dynamic": "The king of Israel sent back this reply: “Tell him, ‘The soldier putting on his armor should not boast like the one taking it off.’”",
+      "exegetical_note": "Formatted strictly as prose (a terse, memorable battlefield proverb within narrative speech, 0 line breaks). Overrides two automated gloss traps: Qal וַיַּעַן (עָנָה H6030 I, ‘answered,’ not ‘dwell’) and Hithpael jussive אַל־יִתְהַלֵּל (הָלַל H1984 II, ‘boast oneself / brag,’ not ‘shine’). Crisp participial contrast between Qal חֹגֵר (חָגַר H2296, ‘one strapping/girding on [battle gear]’) and Piel מְפַתֵּחַ (פָּתַח H6605, ‘one loosening/unfastening [weapons after victory]’) punctures Ben-hadad’s premature triumphalism. Strikingly divergent Swete LXX 3 Kingdoms 21:11 adds ἱκανούσθω (‘Let it suffice!’) and renders μὴ καυχάσθω ὁ κυρτὸς ὡς ὁ ὀρθός (‘Let not the hunchbacked boast like the upright’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when he heard this word—now he [was] drinking, he and the kings, in the booths—that he said to his servants, “Set [in-position]!” And they set [in-position] against the city.",
+      "literary": "When Ben-hadad heard this message—as he was drinking with the kings in the booths—he said to his men, “Take your positions!” And they took their positions against the city.",
+      "dynamic": "When Ben-hadad heard this reply—while he and the allied kings were drinking in their field pavilions—he barked an order to his officers: “Get into attack position!” So they moved into position against the city.",
+      "exegetical_note": "Circumstantial clause וְהוּא שֹׁתֶה הוּא וְהַמְּלָכִים בַּסֻּכּוֹת (‘while he was drinking, he and the kings, in the booths/pavilions,’ סֻכָּה H5521, temporary leafy field-shelters erected for a siege camp; Swete LXX 3 Kingdoms 21:12 renders ἐν σκηναῖς ‘in tents,’ then transliterates the same word as a place name ἐν Σοκχώθ in 21:16!) exposes Ben-hadad’s arrogant complacency. Abrupt military command שִׂימוּ ... וַיָּשִׂימוּ (שִׂים H7760, literally ‘Set! And they set [siege positions/engines] against the city’; Swete supplies explicit object χάρακα ‘Build a siege-palisade! And they set a palisade against the city’). Honors locked שָׁמַע (H8085), דָּבָר (H1697), מֶלֶךְ (H4428), and עֶבֶד (H5650)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "And behold, a certain prophet approached Ahab king of Israel and said, “Thus says YHWH: ‘Have you seen all this great multitude? Behold, I [am] giving it into your hand today, and you shall know that I [am] YHWH.’”",
+      "literary": "And suddenly a prophet approached Ahab king of Israel and said, “Thus says Yahweh: ‘Have you seen all this vast throng? See—I am giving it into your hand today, and you shall know that I am Yahweh.’”",
+      "dynamic": "Just then a prophet came up to King Ahab of Israel and declared, “This is what Yahweh says: ‘Do you see this vast army? Watch—I am going to hand it over to you today, and then you will know that I am Yahweh.’”",
+      "exegetical_note": "Contains H3068 #1 and #2 of 9 (2× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV—both strictly preserved across all three tiers). An unnamed prophet (נָבִיא אֶחָד ‘one/a certain prophet’) delivers an unsolicited oracle of unilateral grace—not because Ahab deserves victory, but via the Exodus recognition formula וְיָדַעְתָּ כִּי־אֲנִי יְהוָה (‘and you shall know that I am Yahweh,’ compare Exod 7:5; 14:4; 1 Kgs 18:37; repeated in v. 28). Noun הָמוֹן (H1995, ‘tumultuous crowd / vast army’) stresses Samaria’s overwhelming odds. Matches Swete LXX 3 Kingdoms 21:13."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "And Ahab said, “By whom?” And he said, “Thus says YHWH: ‘By [the] young-attendants of [the] commanders of the provinces.’” And he said, “Who shall begin [bind] the battle?” And he said, “You.”",
+      "literary": "And Ahab said, “By whom?” He answered, “Thus says Yahweh: ‘By the young attendants of the provincial commanders.’” Then he asked, “Who shall begin the battle?” And he said, “You.”",
+      "dynamic": "Ahab asked, “Through whom will this happen?” He replied, “This is what Yahweh says: ‘Through the young aides of the district commanders.’” Then Ahab asked, “Who will launch the attack?” “You will,” the prophet answered.",
+      "exegetical_note": "Contains H3068 #3 of 9 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Rapid fourfold staccato dialogue highlights divine sovereignty over human strength: victory comes not through seasoned veterans but through נַעֲרֵי שָׂרֵי הַמְּדִינוֹת (‘the young attendants / junior squires of the commanders of the provinces,’ נַעַר H5288 + locked שַׂר H8269 + מְדִינָה H4082). Vivid military idiom מִי־יֶאְסֹר הַמִּלְחָמָה (אָסַר H631, literally ‘who shall bind/hitch/engage the battle?’; Swete LXX 3 Kingdoms 21:14 Τίς συνάψει τὸν πόλεμον) means ‘who shall open the engagement?’—answered with emphatic pronoun אָתָּה (‘You!’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "Then he mustered [the] young-attendants of [the] commanders of the provinces, and they were two-hundred thirty-two; and after them he mustered all the people, all [the] sons of Israel—seven thousand.",
+      "literary": "So he mustered the young attendants of the provincial commanders, and there were two hundred and thirty-two; and after them he mustered all the people, all the Israelites, seven thousand in all.",
+      "dynamic": "So Ahab mustered the young aides of the district commanders, numbering 232, and after them he assembled the rest of the Israelite troops, 7,000 men in all.",
+      "exegetical_note": "Verb פָּקַד (H6485, ‘mustered / counted for military review,’ twice) reveals Samaria’s tiny force: 232 junior retainers backed by 7,000 Israelite soldiers (a striking resonance with the 7,000 faithful remnant of 19:18!). Overrides automated gloss ‘kinsman’ on הָעָם (‘the people’) and honors locked שַׂר (H8269). Major numerical divergence in Swete LXX 3 Kingdoms 21:15: Codex Vaticanus reads 230 (διακόσια καὶ τριάκοντα) and only 60 fighting men (ἑξήκοντα, ‘every son of strength, sixty’) instead of MT’s 7,000."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "And they went-out at midday, while Ben-hadad [was] drinking himself drunk in the booths—he and the kings, thirty-two kings, helping him.",
+      "literary": "They sallied forth at noon, while Ben-hadad was drinking himself drunk in the booths, he and the thirty-two kings who were allied with him.",
+      "dynamic": "They marched out at noon, while Ben-hadad and the thirty-two allied kings helping him were getting drunk in their pavilions.",
+      "exegetical_note": "Bold midday sortie (בַּצָּהֳרָיִם, dual צֹהַר H6672, when Mediterranean heat normally halted combat) catches the Aramean command in drunken stupor—expressed by the exact participial idiom שֹׁתֶה שִׁכּוֹר (‘drinking [to the point of being] drunk,’ שָׁתָה H8354 + שִׁכּוֹר H7910) used of doomed King Elah in 16:9! Singular participle עֹזֵר (‘helping/assisting,’ עָזַר H5826) agrees ad sensum with collective singular מֶלֶךְ after the numeral ‘thirty-two.’ Note Swete LXX 3 Kingdoms 21:16 transliterates בַּסֻּכּוֹת as a proper place name ἐν Σοκχώθ (‘in Succoth’), whereas MT denotes military field booths (matching v. 12)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "And [the] young-attendants of [the] commanders of the provinces went-out first; and Ben-hadad sent [scouts], and they told him, saying, “Men have come-out from Samaria.”",
+      "literary": "The young attendants of the provincial commanders marched out first. And Ben-hadad sent out scouts, who reported to him, “Men have come out of Samaria.”",
+      "dynamic": "The young aides of the district commanders led the way out. Ben-hadad sent scouts to check, and they reported back to him, “Men are marching out from Samaria.”",
+      "exegetical_note": "Absolute וַיִּשְׁלַח בֶּן־הֲדַד (‘and Ben-hadad sent [out lookouts/messengers]’) has an implied object supplied transparently in OAV/OLV/ODV; Swete LXX 3 Kingdoms 21:17 omits Ben-hadad as subject of ‘sent’ and reads ‘they send and report to the king of Syria.’ Honors locked שַׂר (H8269, ‘commanders’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "And he said, “If for peace they have come-out, seize them alive; and if for war they have come-out, alive seize them!”",
+      "literary": "And he said, “If they have come out for peace, take them alive; and if they have come out for war, take them alive!”",
+      "dynamic": "He ordered, “Whether they are coming out to make peace or coming out to fight, capture them alive!”",
+      "exegetical_note": "Strictly overrides corrupted automated gloss ‘kinsfolk’ on adjective חַיִּים (locked חַי H2416, ‘alive,’ twice). Ben-hadad’s drunken arrogance displays a crisp Hebrew chiasmus: תִּפְשׂוּם חַיִּים (‘seize them alive’) mirrored by חַיִּים תִּפְשׂוּם (‘alive seize them’!), presuming his troops can effortlessly take the small vanguard prisoner—an order that tactically hamstrings the Aramean defenders in v. 20. Honors locked שָׁלוֹם (H7965, ‘peace’). Compare Swete LXX 3 Kingdoms 21:18 (which preserves the exact chiastic inversion συλλαβεῖν αὐτοὺς ζῶντας ... ζῶντας συλλαβεῖν αὐτούς)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "So these came-out from the city—[the] young-attendants of [the] commanders of the provinces, and the army that [was] behind them.",
+      "literary": "So these marched out of the city—the young attendants of the provincial commanders, with the army following behind them.",
+      "dynamic": "So the young aides of the district commanders marched out of the city, with the Israelite army close behind them.",
+      "exegetical_note": "Resumes the advance after Ben-hadad’s fatal order in v. 18, uniting the 232 vanguard attendants with הַחַיִל (locked חַיִל H2428, ‘the army / main force’ of 7,000, v. 15). Note Swete LXX 3 Kingdoms 21:19 misconstrues the opening demonstrative וְאֵלֶּה as negative command (‘and let them not go out...’), whereas MT cleanly narrates their sortie."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "And they struck-down each-man his opponent [lit., his man], and Aram fled, and Israel pursued them; and Ben-hadad king of Aram escaped on a horse with horsemen.",
+      "literary": "Each man struck down his opponent, and the Arameans fled while Israel pursued them; but Ben-hadad king of Aram escaped on horseback with cavalry.",
+      "dynamic": "Each Israelite struck down the man facing him, and the Arameans fled in panic with Israel in hot pursuit. King Ben-hadad of Aram escaped on horseback alongside his cavalry.",
+      "exegetical_note": "Terse idiomatic battle description וַיַּכּוּ אִישׁ אִישׁוֹ (literally ‘and they struck, a man his man’ = each soldier cut down the opponent confronting him; Swete LXX 3 Kingdoms 21:20 adds ‘and each struck his opponent a second time’). Final phrase עַל־סוּס וּפָרָשִׁים (‘upon a horse and [with] horsemen/cavalry,’ פָּרָשׁ H6571) captures Ben-hadad’s humiliating flight stripped of his royal chariot (compare Swete ἐφ᾽ ἵππου ἱππέως ‘on a cavalry horse’). Honors locked מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "And [the] king of Israel went-out and struck the horse[s] and the chariotry, and he struck Aram [with] a great slaughter.",
+      "literary": "And the king of Israel went out and struck down the horses and chariots, and inflicted a heavy slaughter upon Aram.",
+      "dynamic": "Then the king of Israel marched out, struck down the horses and chariots, and inflicted a crushing defeat on the Arameans.",
+      "exegetical_note": "Both Hiphil forms of נָכָה (H5221, wayyiqtol וַיַּךְ and weqatal וְהִכָּה) anchor the decisive rout; cognate accusative וְהִכָּה בַאֲרָם מַכָּה גְדוֹלָה (‘struck Aram with a great blow/slaughter,’ מַכָּה H4347) underscores the total collapse of the siege. Primary tiers follow MT וַיַּךְ (‘struck / struck down’); Swete LXX 3 Kingdoms 21:21 reads ἔλαβεν (‘captured/took all the horses and chariots,’ perhaps reflecting וַיִּקַּח)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1KI-20-P1",
+      "is_poetry": false,
+      "analytical": "Then the prophet approached [the] king of Israel and said to him, “Go, strengthen-yourself, and know and see what you shall do; for at [the] return of the year [the] king of Aram [is] coming-up against you.”",
+      "literary": "Then the prophet drew near to the king of Israel and said to him, “Go, strengthen your forces, and weigh well what you must do; for at the turn of the year the king of Aram will march up against you.”",
+      "dynamic": "Afterward, the prophet came back to the king of Israel and warned him, “Go and build up your strength, and plan carefully what to do, because next spring the king of Aram will attack you again.”",
+      "exegetical_note": "Articular הַנָּבִיא (‘the prophet’) refers back to the unnamed messenger of v. 13. Four rapid imperatives—לֵךְ הִתְחַזַּק וְדַע וּרְאֵה (‘Go, strengthen yourself [Hithpael חָזַק H2388], know and see’)—warn Ahab not to mistake one reprieve for permanent security. Temporal phrase לִתְשׁוּבַת הַשָּׁנָה (‘at the return/turn of the year,’ תְּשׁוּבָה H8666, repeated in v. 26) is the standard ancient Israelite designation for spring, when winter rains ceased and royal military campaigns resumed (compare 2 Sam 11:1). Matches Swete LXX 3 Kingdoms 21:22."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1KI-20-P2",
+      "is_poetry": false,
+      "analytical": "Now [the] servants of [the] king of Aram said to him, “Gods [or: A god] of mountains [are] their gods; therefore they were-stronger than we. Yet indeed let us fight with them in the plain—surely we will be-stronger than they!",
+      "literary": "Meanwhile, the servants of the king of Aram said to him, “Their gods are gods of the hills; that is why they were stronger than we. Instead, let us fight them on the plain, and surely we shall be stronger than they.",
+      "dynamic": "Meanwhile, the officers of the king of Aram advised him, “Their gods are gods of the hills; that is why they overpowered us. If we fight them down on the plains instead, we will surely overpower them.",
+      "exegetical_note": "WLC paragraph start (second of 5 in ch. 20). Contains H430 #2 and #3 of 6 (אֱלֹהֵי הָרִים אֱלֹהֵיהֶם): grammatically plural אֱלֹהִים reflects Aramean polytheism’s localized territorial view of deities (‘gods of the hills are their gods,’ contrasting the Samaritan highlands with lowland chariot plains; Swete LXX 3 Kingdoms 21:23 renders singular Θεὸς ὀρέων θεὸς Ἰσραήλ ‘a god of mountains is the god of Israel,’ and v. 28 quotes the taunt back with singular pronoun הוּא targeting Yahweh specifically). Strictly overrides automated gloss ‘use as food; eat’ on Niphal cohortative/imperfect נִלָּחֵם (לָחַם H3898, ‘let us fight’). Elliptical oath-assertion אִם־לֹא נֶחֱזַק מֵהֶם (literally ‘if we are not stronger than they [may curse fall]’ = ‘surely we will overpower them!’; repeated in v. 25). Noun הַמִּישׁוֹר (H4334, ‘the level plain / plateau’) favors Aramean chariot warfare. Honors locked עֶבֶד (H5650) and מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1KI-20-P2",
+      "is_poetry": false,
+      "analytical": "And this thing do: remove the kings, each-man from his post, and place governors in their stead;",
+      "literary": "And do this thing: remove the kings, each from his post, and put governors in their places.",
+      "dynamic": "Here is what you should do: remove those allied kings from their commands and put military governors in their places.",
+      "exegetical_note": "Continues the Aramean advisors’ strategic reorganization (vv. 23–25). Replaces the unruly coalition of thirty-two vassal monarchs (v. 1, who had drunk themselves senseless in v. 16) with centrally accountable royal officers—honoring locked lemmas דָּבָר (H1697), עָשָׂה (H6213), מֶלֶךְ (H4428), and פֶּחָה (H6346, plural פַּחוֹת ‘governors,’ a loanword from Akkadian bēl pīḫāti ‘district official’; Swete LXX 3 Kingdoms 21:24 renders σατράπας ‘satraps’). Notice the same thirty-two-unit structure reappears in 22:31 as Ben-hadad’s thirty-two chariot commanders!"
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1KI-20-P2",
+      "is_poetry": false,
+      "analytical": "and you, number for yourself an army like the army that fell from you, and horse for horse and chariotry for chariotry; and let us fight them in the plain—surely we will be-stronger than they!” And he listened to their voice and did so.",
+      "literary": "And muster for yourself an army like the army that you have lost, horse for horse and chariot for chariot; then let us fight them on the plain, and surely we shall be stronger than they!” And he listened to their advice and did so.",
+      "dynamic": "Then raise an army equal to the one you lost, matching horse for horse and chariot for chariot. We will fight them on the plains, and we are certain to overpower them!” Ben-hadad took their advice and did just as they suggested.",
+      "exegetical_note": "Critical morphological note: מֵאוֹתָךְ (‘from you,’ literally ‘that fell from with you’) is unambiguously a pausal 2nd masculine singular suffix addressed to King Ben-hadad (sometimes mis-tagged as 2nd feminine singular in digital morphology; confirmed by adjacent 2ms pronoun וְאַתָּה, verb תִמְנֶה, and suffix לְךָ). Strictly overrides automated gloss ‘use as food; eat’ on Niphal cohortative וְנִלָּחֲמָה (לָחַם H3898, ‘let us fight’). Honors locked lemmas חַיִל (H2428, ‘army,’ twice), שָׁמַע (H8085, ‘listened’), and עָשָׂה (H6213, ‘did’). Closes the Aramean officers’ speech (begun in v. 23). Compare Swete LXX 3 Kingdoms 21:25."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1KI-20-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass at [the] return of the year that Ben-hadad mustered Aram and went-up to-Aphek for the battle with Israel.",
+      "literary": "At the turn of the year, Ben-hadad mustered the Arameans and went up to Aphek to fight against Israel.",
+      "dynamic": "The next spring, Ben-hadad mustered the Aramean army and marched to Aphek to do battle with Israel.",
+      "exegetical_note": "WLC paragraph start (third of 5 in ch. 20). Fulfilling the prophet’s forecast of v. 22 (לִתְשׁוּבַת הַשָּׁנָה ‘at the return of the year’ = spring), Ben-hadad leads his reorganized army to Aphek (directional he locale אֲפֵקָה, H663; Swete LXX 3 Kingdoms 21:26 Ἀφέκα)—most widely identified with Ein Gev / Fiq on the Golan plateau east of the Sea of Galilee, a strategic gateway along the Damascus–Samaria highway situated on open tableland (הַמִּישׁוֹר, v. 23)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1KI-20-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel were-mustered and were-provisioned, and they went to meet them; and [the] sons of Israel encamped opposite them like two little-flocks of goats, while Aram filled the land.",
+      "literary": "And the people of Israel were mustered and provisioned, and they marched out to meet them. The Israelites encamped facing them like two little flocks of goats, while the Arameans filled the countryside.",
+      "dynamic": "The Israelites were also mustered and supplied with provisions, and they marched out to meet them. They set up camp facing the enemy, looking like two tiny flocks of goats, while the Arameans covered the entire countryside.",
+      "exegetical_note": "Two rare passive verbal stems open the verse: Hothpaal הָתְפָּקְדוּ (פָּקַד H6485, ‘were mustered,’ compare Num 1:47; Judg 20:15) and Polpal וְכָלְכְּלוּ (כּוּל H3557, ‘were provisioned/supplied,’ overriding automated gloss ‘comprehend; contain’). Vivid hapax legomenon חֲשִׂפֵי (construct plural of חָשִׂיף H2835, from חָשַׂף ‘strip bare / separate,’ hence ‘small separated flocks’ of goats; Swete LXX 3 Kingdoms 21:27 ὡσεὶ δύο ποίμνια αἰγῶν ‘like two flocks of goats’) dramatizes Israel’s stark numerical inferiority against the Aramean host filling הָאָרֶץ (locked אֶרֶץ H776, ‘the land/countryside’)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1KI-20-P2",
+      "is_poetry": false,
+      "analytical": "Then [the] man of God approached and spoke to [the] king of Israel, and said, “Thus says YHWH: ‘Because Aram has said, A god of mountains [is] YHWH, and not a god of valleys [is] he—therefore I will give all this great multitude into your hand, and you [pl.] shall know that I [am] YHWH.’”",
+      "literary": "Then a man of God approached and spoke to the king of Israel, saying, “Thus says Yahweh: ‘Because the Arameans have said, Yahweh is a god of the hills and not a god of the valleys, therefore I will deliver all this vast throng into your hand, and you shall know that I am Yahweh.’”",
+      "dynamic": "Then a man of God approached the king of Israel and declared, “This is what Yahweh says: ‘Because the Arameans claim that Yahweh is a god of the hills and not a god of the valleys, I will hand this entire vast army over to you, and you will all know that I am Yahweh.’”",
+      "exegetical_note": "Contains H3068 #4, #5, and #6 of 9 (3× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV—all three strictly preserved across every tier) and H430 #4, #5, and #6 of 6 (אִישׁ הָאֱלֹהִים ‘the man of God’ [capitalized] + two construct occurrences אֱלֹהֵי הָרִים and אֱלֹהֵי עֲמָקִים rendered lowercase ‘god of the hills / god of the valleys’ to reflect the Arameans’ diminutive territorial concept of deity!). Notice the explicit singular pronoun הוּא (‘he’) refuting any regional limitation on Yahweh’s cosmic sovereignty, and the subtle shift from singular ‘your hand’ (בְּיָדֶךָ, Ahab) to plural ‘you [all] shall know’ (וִידַעְתֶּם, Israel collectively—contrast singular וְיָדַעְתָּ in v. 13 and Swete LXX 3 Kingdoms 21:28 singular γνώσῃ). Notice also the paired wayyiqtol וַיֹּאמֶר ... וַיֹּאמֶר (‘spoke to the king of Israel and said’; Swete smooths to a single εἶπεν)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1KI-20-P2",
+      "is_poetry": false,
+      "analytical": "And these encamped opposite those [for] seven days; and it came-to-pass on the seventh day that the battle drew-near, and [the] sons of Israel struck-down Aram—a hundred thousand foot-soldiers in one day.",
+      "literary": "They encamped facing one another for seven days. On the seventh day the battle was joined, and the Israelites struck down a hundred thousand Aramean foot soldiers in a single day.",
+      "dynamic": "For seven days the two armies remained encamped facing each other. On the seventh day the battle broke out, and the Israelites struck down 100,000 Aramean infantrymen in a single day.",
+      "exegetical_note": "Symmetrical Hebrew phrasing אֵלֶּה נֹכַח אֵלֶּה (‘these opposite those’) mirrors the seven-day standoff before battle (compare Josh 6:15; 1 Sam 17:16). Qal וַתִּקְרַב הַמִּלְחָמָה (קָרַב H7126, ‘the battle drew near / closed in’) marks the outbreak of combat. Collective singular רַגְלִי (H7273, ‘foot-soldiers / infantry’) denotes the Aramean infantry casualties; the large round figure מֵאָה־אֶלֶף (‘a hundred thousand,’ echoed in Swete LXX 3 Kingdoms 21:29 ἑκατὸν χιλιάδας πεζῶν) reflects ancient Near Eastern hyperbolic battle-annals or military-unit reckoning (אֶלֶף ‘contingent/thousand’)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "1KI-20-P2",
+      "is_poetry": false,
+      "analytical": "And the survivors fled to-Aphek, into the city, and the wall fell upon twenty-seven thousand men—the survivors. Now Ben-hadad fled and came into the city, [into] a chamber within a chamber.",
+      "literary": "The rest fled into the city of Aphek, and the wall collapsed upon twenty-seven thousand of the surviving men. Ben-hadad also fled and entered the city, withdrawing into an innermost chamber.",
+      "dynamic": "The remaining soldiers fled into the city of Aphek, where the city wall collapsed on 27,000 of the survivors. Ben-hadad also fled into the city and went hiding from room to room until he reached an inner chamber.",
+      "exegetical_note": "Collapse of הַחוֹמָה (‘the city wall,’ H2346—whether by seismic shock, structural failure under the crushed throng, or Israelite assault) seals the routing of the remaining troops (הַנּוֹתָרִים, Niphal participle of יָתַר H3498, ‘those left over’). Idiomatic phrase חֶדֶר בְּחָדֶר (literally ‘chamber within a chamber’ = innermost secluded room, חֶדֶר H2315) vividly portrays Ben-hadad’s terror and is echoed verbatim in Micaiah’s judgment against Zedekiah in 22:25! Corresponds to Swete LXX 3 Kingdoms 21:30 (εἰς τὸν οἶκον τοῦ κοιτῶνος εἰς τὸ ταμεῖον ‘into the inner bedroom, into the secret chamber’)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "1KI-20-P2",
+      "is_poetry": false,
+      "analytical": "And his servants said to him, “Behold, please, we have heard that [the] kings of [the] house of Israel—that kings of steadfast-love [mercy / covenant-loyalty] [are] they. Let us put, please, sackcloth upon our loins and ropes upon our heads, and let us go-out to [the] king of Israel; perhaps he will spare your life.”",
+      "literary": "And his servants said to him, “Listen—we have heard that the kings of the house of Israel are merciful kings. Let us bind sackcloth around our waists and lay ropes upon our heads, and go out to the king of Israel; perhaps he will spare your life.”",
+      "dynamic": "His officers said to him, “Look, we have heard that the kings of Israel are merciful kings. Let us tie sackcloth around our waists and ropes around our heads, and go out to the king of Israel. Perhaps he will spare your life.”",
+      "exegetical_note": "WLC paragraph start (fourth of 5 in ch. 20). Major locked lexical crux: מַלְכֵי חֶסֶד (locked חֶסֶד H2617, strictly overriding corrupted automated homograph gloss ‘shame; reproach’!), literally ‘kings of steadfast-love / covenant-loyalty / mercy’ (Swete LXX 3 Kingdoms 21:31 βασιλεῖς ἐλέους ‘kings of mercy’). Note that Swete 3 Kingdoms 21:31 reverses both speaker and pronoun here, reading ‘And he [Ben-hadad] said to his servants ... perhaps he will spare our lives’ (τὰς ψυχὰς ἡμῶν) instead of MT’s ‘his servants said to him ... your life.’ In international diplomacy, חֶסֶד denotes both merciful clemency and readiness to honor reciprocal treaty-bonds—precisely the vanity Ahab falls for in vv. 32–34! Overrides three additional automated gloss traps: בֵּית (‘house,’ not ‘between’), וַחֲבָלִים (חֶבֶל H2256 I, ‘ropes / cords,’ not ‘pain; pang’), and בְּרֹאשֵׁנוּ (רֹאשׁ H7218, ‘upon our heads,’ not ‘Rôsh’). Sackcloth around the waist and ropes around the head/neck were recognized ancient Near Eastern gestures of unconditional capitulation and captive surrender. Honors locked עֶבֶד (H5650), מֶלֶךְ (H4428), שָׁמַע (H8085), and נֶפֶשׁ (H5315, ‘life’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "1KI-20-P2",
+      "is_poetry": false,
+      "analytical": "So they girded sackcloth upon their loins and ropes upon their heads, and came to [the] king of Israel and said, “Your servant Ben-hadad says, ‘Please let my life live [be spared].’” And he said, “Is he still alive? My brother [is] he.”",
+      "literary": "So they tied sackcloth around their waists and put ropes around their heads, came to the king of Israel, and said, “Your servant Ben-hadad says, ‘Please let me live.’” And he answered, “Is he still alive? He is my brother.”",
+      "dynamic": "So they wrapped sackcloth around their waists, put ropes around their heads, and came before the king of Israel. They said, “Your servant Ben-hadad pleads, ‘Please spare my life.’” Ahab replied, “Is he still alive? He is my brother!”",
+      "exegetical_note": "Dramatic role reversal: the arrogant suzerain of v. 3 now calls himself עַבְדְּךָ (‘your servant,’ locked עֶבֶד H5650) pleading תְּחִי־נָא נַפְשִׁי (‘please let my life live,’ locked נֶפֶשׁ H5315). Ahab’s impulsive reply אָחִי הוּא (‘He is my brother!’) employs the technical diplomatic treaty-term ‘brother’ (Akkadian aḫu, denoting parity between equal allied kings—compare 1 Kgs 9:13), foolishly elevating a vanquished foe whom Yahweh had placed under the ban (v. 42) back to royal equality! Overrides automated glosses ‘pain; pang’ (חֲבָלִים), ‘Rôsh’ (בְּרָאשֵׁיהֶם), and ‘kinsfolk’ (חַי ‘alive’). Corresponds to Swete LXX 3 Kingdoms 21:32."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "1KI-20-P2",
+      "is_poetry": false,
+      "analytical": "Now the men were-watching-for-an-omen, and they hastened and caught-it-up from him and said, “Your brother Ben-hadad!” And he said, “Go, bring him.” Then Ben-hadad came-out to him, and he caused-him-to-ascend onto the chariot.",
+      "literary": "Now the men were watching for a good omen, and they swiftly seized on his word and said, “Yes, your brother Ben-hadad!” Then he said, “Go and bring him.” So Ben-hadad came out to him, and Ahab brought him up into his chariot.",
+      "dynamic": "The men took this as a favorable sign and immediately seized on his word, replying, “Yes, your brother Ben-hadad!” “Go and bring him here,” Ahab said. When Ben-hadad came out to him, Ahab invited him up into his chariot.",
+      "exegetical_note": "Celebrated lexical crux in the opening clause: וְהָאֲנָשִׁים יְנַחֲשׁוּ וַיְמַהֲרוּ וַיַּחְלְטוּ הֲמִמֶּנּוּ. Piel imperfect יְנַחֲשׁוּ (נָחַשׁ H5172, ‘were watching for an omen / divining a favorable sign’; Swete LXX 3 Kingdoms 21:33 οἰωνίσαντο) depicts the envoys hanging on Ahab’s every word; hapax Hiphil וַיַּחְלְטוּ (חָלַט H2480, ‘snatched up / made decisive / confirmed’) is followed by MT הֲמִמֶּנּוּ (literally ‘whether from him,’ widely understood with slight word-division as וַיַּחְלְטוּהָ מִמֶּנּוּ ‘they snatched it [the word] from him,’ matching Swete ἀνέλεξαν τὸν λόγον ἀπὸ τοῦ στόματος αὐτοῦ ‘they picked up the word from his mouth’). Bringing Ben-hadad up onto the royal chariot (הַמֶּרְכָּבָה H4818) publicly seals his reinstatement as an honored peer."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "1KI-20-P2",
+      "is_poetry": false,
+      "analytical": "And he said to him, “The cities that my father took from your father I will restore, and market-streets [bazaars] you may establish for yourself in Damascus, just-as my father established in Samaria.” [And Ahab said,] “And I, on [the] basis-of the covenant, will send-you-away.” So he cut a covenant with him and sent-him-away.",
+      "literary": "And Ben-hadad said to him, “The cities that my father took from your father I will restore, and you may establish trading quarters for yourself in Damascus, just as my father did in Samaria.” And Ahab said, “On these terms I will let you go with a treaty.” So he made a treaty with him and let him go.",
+      "dynamic": "Ben-hadad promised him, “I will return the cities that my father took from your father, and you may set up trade bazaars in Damascus, just as my father did in Samaria.” Ahab replied, “On the basis of a treaty, I will release you.” So Ahab made a treaty with him and let him go.",
+      "exegetical_note": "Uncited speaker transition: Ben-hadad offers territorial restitution (referring to Galilean towns seized by Ben-hadad I in 15:20 or during Omri’s reign) and commercial concessions—חוּצוֹת (plural of חוּץ H2351, literally ‘streets / outside quarters,’ denoting extraterritorial merchant bazaars in Damascus matching Aramean trade quarters in Samaria; Swete LXX 3 Kingdoms 21:34 ἐξόδους ‘outlets/streets’). At וַאֲנִי בַּבְּרִית אֲשַׁלְּחֶךָּ (‘And I, on the basis of a covenant/treaty, will let you go’), the speaker shifts directly to Ahab without an intervening ‘and he said’ (supplied in brackets in OAV and clarified cleanly in OLV/ODV). Honors locked covenant pair כָּרַת (H3772, ‘cut / made’) + בְּרִית (H1285, ‘covenant / treaty,’ twice)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "1KI-20-P3",
+      "is_poetry": false,
+      "analytical": "And a certain man from [the] sons of the prophets said to his companion by [the] word of YHWH, “Strike me, please!” But the man refused to strike him.",
+      "literary": "Now a certain man of the sons of the prophets said to his companion by the word of Yahweh, “Strike me, please.” But the man refused to strike him.",
+      "dynamic": "Meanwhile, one of the members of the prophetic guild said to a companion at the command of Yahweh, “Strike me!” But the man refused to hit him.",
+      "exegetical_note": "WLC paragraph start (fifth and final in ch. 20). Contains H3068 #7 of 9 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). First occurrence in Kings of בְּנֵי הַנְּבִיאִים (‘the sons of the prophets,’ i.e., disciples belonging to a prophetic guild/brotherhood, prominent throughout the Elisha cycle in 2 Kgs 2–9). Prepositional phrase בִּדְבַר יְהוָה (locked דָּבָר H1697, ‘by the word/command of Yahweh’) establishes that this seemingly bizarre request carries full divine authority—framing the stark lesson about disobedience that immediately convicts Ahab (vv. 36, 42). Matches Swete LXX 3 Kingdoms 21:35."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "1KI-20-P3",
+      "is_poetry": false,
+      "analytical": "Then he said to him, “Because you have not listened to [the] voice of YHWH, behold, [as soon as] you depart from with me, the lion shall strike you down.” And he departed from beside him, and the lion found him and struck him down.",
+      "literary": "Then he said to him, “Because you have not obeyed the voice of Yahweh, the moment you depart from me a lion shall strike you down.” And when he left him, a lion came upon him and killed him.",
+      "dynamic": "So the prophet told him, “Because you have not obeyed the voice of Yahweh, the moment you leave me a lion will kill you.” And as soon as the man walked away from him, a lion came upon him and struck him dead.",
+      "exegetical_note": "Contains H3068 #8 of 9 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Deliberately echoes the lion judgment on the disobedient man of God from Judah in 1 Kgs 13:24–26: both episodes underscore the lethal gravity of disregarding an explicit prophetic word, here serving as a grim narrative prelude to Ahab’s own capital breach of Yahweh’s ban (v. 42). Note the Hebrew idiom of the definite article הָאַרְיֵה (‘the lion’—i.e., the specific lion appointed for this judgment, rendered ‘the lion’ in OAV and natural English ‘a lion’ in OLV/ODV; compare Swete LXX 3 Kingdoms 21:36 anarthrous λέων). Honors locked שָׁמַע (H8085, ‘listened / obeyed’)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "1KI-20-P3",
+      "is_poetry": false,
+      "analytical": "Then he found another man and said, “Strike me, please!” And the man struck him, striking and wounding [him].",
+      "literary": "Then he found another man and said, “Strike me, please.” And the man struck him, leaving him bruised and wounded.",
+      "dynamic": "Then the prophet found another man and said, “Strike me!” So the man hit him hard and left him wounded.",
+      "exegetical_note": "Paired infinitives absolute הַכֵּה וּפָצֹעַ (Hiphil נָכָה H5221 + Qal פָּצַע H6481, ‘striking and bruising/wounding’; Swete LXX 3 Kingdoms 21:37 πατάξας καὶ συνέτριψεν ‘striking and crushing’) intensify the finite verb וַיַּכֵּהוּ, providing the authentic battle-wound the prophet needs to impersonate a wounded Israelite foot soldier before King Ahab."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "1KI-20-P3",
+      "is_poetry": false,
+      "analytical": "And the prophet went and stood-waiting for the king upon the road, and he disguised-himself with the bandage over his eyes.",
+      "literary": "Then the prophet went and waited for the king by the roadside, disguising himself with a bandage over his eyes.",
+      "dynamic": "Then the prophet went and waited for the king along the road, disguising himself with a bandage pulled down over his eyes.",
+      "exegetical_note": "Overrides two automated gloss traps: Hithpael וַיִּתְחַפֵּשׂ (חָפַשׂ H2664, ‘disguised himself,’ not ‘search’; same verb used of Ahab disguising himself for battle in 22:30!) and עֵינָיו (‘his eyes,’ not ‘spring; partridge-spring’). Rare noun אֲפֵר (H666, occurring only here and v. 41; Swete LXX 3 Kingdoms 21:38 τελαμῶνι ‘bandage/strap,’ cognate with Akkadian apāru ‘headband/turban’) denotes a head-cloth or battle bandage pulled down over the brow/eyes—possibly concealing a recognizable prophetic mark on the forehead. Honors locked מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "1KI-20-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, [as] the king [was] passing-by, that he cried-out to the king and said, “Your servant went-out into [the] midst of the battle, and behold, a man turned-aside and brought a man to me and said, ‘Guard this man; if by-any-means he is-missing, then your life shall be in-place-of his life, or a talent of silver you shall weigh-out.’",
+      "literary": "And as the king passed by, he cried out to him and said, “Your servant went out into the thick of the battle, and suddenly a soldier turned aside and brought a prisoner to me, saying, ‘Guard this man. If by any means he is missing, your life shall stand for his life, or else you shall pay a talent of silver.’",
+      "dynamic": "As the king passed by, the prophet cried out to him, “Your servant went into the thick of the battle, and a soldier turned aside and handed a prisoner over to me. He ordered me, ‘Guard this man! If he turns up missing for any reason, it will be your life for his life, or you must pay a talent of silver.’",
+      "exegetical_note": "Opens a juridical self-condemnation parable in the classic tradition of Nathan (2 Sam 12:1–7) and the wise woman of Tekoa (2 Sam 14:4–11), continuing into v. 40. Niphal infinitive absolute + imperfect אִם־הִפָּקֵד יִפָּקֵד (פָּקַד H6485, literally ‘if being missed he is missed’ = ‘if he goes missing at all’) sets the binding military penalty: נַפְשְׁךָ תַּחַת נַפְשׁוֹ (‘your life in place of his life,’ locked נֶפֶשׁ H5315, twice—anticipating Yahweh’s exact wording in v. 42!) or the astronomical fine of a talent of silver (כִּכַּר־כֶּסֶף H3603, ~34 kg / 75 lbs—far beyond a common soldier’s means, making the death sentence inevitable). Honors locked מֶלֶךְ (H4428), עֶבֶד (H5650), and שָׁמַר (H8104, ‘guard’). Corresponds to Swete LXX 3 Kingdoms 21:39."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "1KI-20-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass [that] your servant [was] busy here and there, and he was-not [there]!” And [the] king of Israel said to him, “Thus [is] your judgment; you yourself have decided [it].”",
+      "literary": "And while your servant was busy here and there, he was gone.” And the king of Israel said to him, “So shall your sentence be; you yourself have pronounced it.”",
+      "dynamic": "While your servant was busy here and there, the prisoner vanished.” The king of Israel answered him, “That is your sentence—you have pronounced it on yourself.”",
+      "exegetical_note": "Concludes the disguised prophet’s petition (begun in v. 39) and springs the juridical trap. Idiomatic עֹשֵׂה הֵנָּה וָהֵנָּה (locked עָשָׂה H6213 + הֵנָּה H2008, ‘occupied/busy here and there’) followed by stark verbless וְהוּא אֵינֶנּוּ (‘and he was not [there]’) prompts Ahab’s instant, unforgiving verdict: כֵּן מִשְׁפָּטֶךָ אַתָּה חָרָצְתָּ (locked מִשְׁפָּט H4941, ‘judgment / sentence’ + Qal חָרַץ H2782, ‘decided / fixed / decreed’). Note Swete LXX 3 Kingdoms 21:40 diverges widely in the second half (rendering Ahab’s reply as ‘Behold, you have even killed the ambushers with me’), whereas MT preserves the razor-sharp self-verdict. Honors locked עֶבֶד (H5650) and מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "1KI-20-P3",
+      "is_poetry": false,
+      "analytical": "Then he hurried and removed the bandage from upon his eyes; and [the] king of Israel recognized him, that from [among] the prophets [was] he.",
+      "literary": "At once he tore the bandage from his eyes, and the king of Israel recognized him as one of the prophets.",
+      "dynamic": "Immediately the man pulled the bandage off his eyes, and the king of Israel recognized him as one of the prophets.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv writes standard preposition מעל (‘from upon’), whereas Qere vocalizes poetic/archaic plural-construct form מֵעֲלֵי (‘from upon [his eyes],’ H5921); primary tiers follow Qere (identical in English sense). Strictly overrides automated gloss traps ‘spring; partridge-spring’ on עֵינָיו (‘his eyes’) and ‘act as foreign; disguise’ on Hiphil וַיַּכֵּר (נָכַר H5234 II, ‘recognized / identified,’ the opposite of Hithpael ‘disguise oneself’!). Honors locked מֶלֶךְ (H4428). Matches Swete LXX 3 Kingdoms 21:41 (ἀφεῖλεν τὸν τελαμῶνα ἀπὸ τῶν ὀφθαλμῶν αὐτοῦ)."
+    },
+    {
+      "verse": 42,
+      "pericope_id": "1KI-20-P3",
+      "is_poetry": false,
+      "analytical": "And he said to him, “Thus says YHWH: ‘Because you have let-go the man of my devoted-ban [destruction] from [your] hand, therefore your life shall be in-place-of his life, and your people in-place-of his people.’”",
+      "literary": "And he said to him, “Thus says Yahweh: ‘Because you have let slip from your hand the man I devoted to destruction, your life shall stand for his life, and your people for his people.’”",
+      "dynamic": "Then the prophet declared to him, “This is what Yahweh says: ‘Because you let slip from your grasp the man I had marked for complete destruction, it will be your life for his life, and your people for his people.’”",
+      "exegetical_note": "Contains H3068 #9 of 9 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Climactic theological crux anchored in locked lemma חֵרֶם (H2764, אִישׁ־חֶרְמִי ‘the man of my devoted-ban / man whom I had devoted to destruction’; Swete LXX 3 Kingdoms 21:42 ἄνδρα ὀλέθριον ‘a man doomed to destruction’). Because Yahweh alone had granted victory over Samaria’s blasphemous besieger (vv. 13, 28), Ben-hadad belonged irrevocably to Yahweh under the sacred-war ban (Lev 27:28–29; compare Saul’s fatal sparing of Agag in 1 Sam 15:9–23). Ahab’s own verdict (vv. 39–40) now turns directly on himself: נַפְשְׁךָ תַּחַת נַפְשׁוֹ (‘your life in place of his life,’ locked נֶפֶשׁ H5315, fulfilled at Ramoth-gilead in 22:34–37) and וְעַמְּךָ תַּחַת עַמּוֹ (‘your people in place of his people,’ overriding automated gloss ‘kinsman’ on עַם H5971, fulfilled in Aram’s later devastations of Israel under Hazael in 2 Kgs 8:12; 10:32; 13:7)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "1KI-20-P3",
+      "is_poetry": false,
+      "analytical": "And [the] king of Israel went to his house, sullen and vexed, and came to-Samaria.",
+      "literary": "And the king of Israel went home sullen and resentful, and came to Samaria.",
+      "dynamic": "Then the king of Israel returned to his palace in Samaria, sullen and bitter.",
+      "exegetical_note": "Paired adjectives סַר וְזָעֵף (סַר H5620 ‘stubborn / sullen / resentful’ + זָעֵף H2198 ‘vexed / indignant / angry’; Swete LXX 3 Kingdoms 21:43 συνκεχυμένος καὶ ἐκλελυμένος ‘confounded and unstrung’) form an intentional verbatim literary bridge into MT 21:4, where Ahab again returns home סַר וְזָעֵף after Naboth refuses his vineyard—portraying a petulant monarch who broods under rebuke rather than repenting. Directional he locale שֹׁמְרוֹנָה (‘to Samaria’) concludes the chapter. Overrides automated gloss ‘between’ on בֵּיתוֹ (בַּיִת H1004, ‘his house/palace’) and honors locked מֶלֶךְ (H4428)."
+    }
+  ]
+}

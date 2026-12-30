@@ -1,0 +1,227 @@
+{
+  "book_code": "EXO",
+  "book_name": "Exodus",
+  "chapter": 1,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EXO-01-P1",
+      "title": "Israel Multiplies in Egypt",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "EXO-01-P2",
+      "title": "Oppression Under a New King",
+      "start_verse": 8,
+      "end_verse": 14
+    },
+    {
+      "id": "EXO-01-P3",
+      "title": "The Midwives Defy Pharaoh’s Infanticide Decree",
+      "start_verse": 15,
+      "end_verse": 22
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EXO-01-P1",
+      "is_poetry": false,
+      "analytical": "And these [are the] names of [the] sons of Israel who came [the ones coming] to Egypt with Jacob; each man and his household came:",
+      "literary": "Now these are the names of the sons of Israel who came to Egypt with Jacob, each man with his household:",
+      "dynamic": "These are the names of the sons of Israel who went to Egypt with Jacob, each with his own household:",
+      "exegetical_note": "WLC opens Exodus with a paragraph break and the connective opening וְאֵלֶּה שְׁמוֹת (‘And these are the names,’ whence the Hebrew book title Shemot, ‘Names,’ contrasting with the Greek Septuagint title Exodos, ‘Departure’), echoing Gen 46:8 directly to resume the Genesis story. DIVINE-NAME AUDIT: H3068 (יְהוָה, ‘YHWH’ / ‘Yahweh’) occurs 0× in Exodus 1–2 (re-entering at 3:2 in the burning bush), while H430 (אֱלֹהִים, ‘God’) occurs 3× in ch. 1 (vv. 17, 20, 21). VERIFIED QUMRAN DSS BOUNDS FOR EXODUS 1: 4QGen-Exodᵃ (4Q1) is strictly extant at 1:3, 5–17, 22; 4QpaleoGen-Exodˡ (4Q11) at 1:1–6; 4QExodᵇ (4Q13) at 1:1, 3, 5–6, 16–21 (4Q14 and 4Q22 are lacunose throughout ch. 1). OSHB OVERRIDE: וּבֵיתוֹ (‘and his household,’ H1004 בַּיִת) prints the automated gloss error ‘between.’ Directional he on מִצְרָיְמָה expresses motion ‘to Egypt.’ Swete LXX omits the opening conjunction, adds τῷ πατρὶ αὐτῶν (‘their father’) after Jacob, and condenses אִישׁ וּבֵיתוֹ into ἕκαστος πανοικὶ αὐτῶν (‘each with his whole household’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EXO-01-P1",
+      "is_poetry": false,
+      "analytical": "Reuben, Simeon, Levi, and Judah;",
+      "literary": "Reuben, Simeon, Levi, and Judah;",
+      "dynamic": "Reuben, Simeon, Levi, and Judah;",
+      "exegetical_note": "The first four sons of Jacob born to Leah, listed in exact birth order (Gen 29:32–35; cf. Gen 46:8–12). Swete LXX drops the Hebrew conjunction וְ before Judah (Ῥουβήν, Συμεών, Λευεί, Ἰούδας). 4QpaleoGen-Exodˡ (4Q11) is extant at vv. 1–6 (4Q1 and 4Q13 are lacunose at v. 2)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EXO-01-P1",
+      "is_poetry": false,
+      "analytical": "Issachar, Zebulun, and Benjamin;",
+      "literary": "Issachar, Zebulun, and Benjamin;",
+      "dynamic": "Issachar, Zebulun, and Benjamin;",
+      "exegetical_note": "Completes Leah’s six sons (Issachar and Zebulun) and adds Rachel’s younger son Benjamin—grouping the sons of the two primary wives before the handmaids’ sons in v. 4, while Joseph is accounted for separately in v. 5 as already in Egypt. Note the Masoretic orthographic Qere Perpetuum in יִשָּׂשכָר (written with two sins, pronounced Yiśśākār). All three verified ch. 1 Qumran witnesses (4Q1, 4Q11, 4Q13) are extant at v. 3."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EXO-01-P1",
+      "is_poetry": false,
+      "analytical": "Dan and Naphtali, Gad and Asher.",
+      "literary": "Dan and Naphtali, Gad and Asher.",
+      "dynamic": "Dan and Naphtali, Gad and Asher.",
+      "exegetical_note": "The four sons of the maidservants paired by mother: Dan and Naphtali (born to Rachel’s maidservant Bilhah) followed by Gad and Asher (born to Leah’s maidservant Zilpah; Gen 30:1–13; 35:25–26). 4QpaleoGen-Exodˡ (4Q11) is extant here (4Q1 and 4Q13 are lacunose at v. 4)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EXO-01-P1",
+      "is_poetry": false,
+      "analytical": "And every living-being [person] going forth from [the] thigh of Jacob was seventy persons [souls]; now Joseph was [already] in Egypt.",
+      "literary": "All the descendants of Jacob numbered seventy persons; Joseph was already in Egypt.",
+      "dynamic": "In all, Jacob’s direct descendants numbered seventy people, and Joseph was already in Egypt.",
+      "exegetical_note": "Concrete Hebrew idiom יֹצְאֵי יֶרֶךְ־יַעֲקֹב (‘those going forth from the thigh/loins of Jacob,’ echoing Gen 46:26) denotes direct biological offspring, with collective singular נֶפֶשׁ (H5315, ‘living being / person,’ not a disembodied soul). Vav-disjunctive וְיוֹסֵף הָיָה supplies pluperfect background (‘now Joseph was already in Egypt’). MAJOR TEXT-CRITICAL VARIANT: MT and SP read שִׁבְעִים נָפֶשׁ (‘seventy persons,’ matching MT Gen 46:27: 66 travelers + Jacob + Joseph + Ephraim + Manasseh = 70), whereas Qumran 4QExodᵇ (4Q13, DJD XII) explicitly reads חמש ושבעים נפש (‘seventy-five persons’), supplying the Hebrew Vorlage behind Swete LXX πέντε καὶ ἑβδομήκοντα (which also moves Ἰωσὴφ δὲ ἦν ἐν Αἰγύπτῳ to verse-initial position and aligns with LXX Gen 46:20, 27 counting five additional descendants of Ephraim and Manasseh via 1 Chr 7:14–20) and Stephen’s speech in Acts 7:14 (ψυχαῖς ἑβδομήκοντα πέντε). 4Q1 and 4Q11 are also extant in v. 5."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EXO-01-P1",
+      "is_poetry": false,
+      "analytical": "And Joseph died, and all his brothers, and all that generation.",
+      "literary": "Then Joseph died, and all his brothers, and all that generation.",
+      "dynamic": "In time, Joseph, all his brothers, and that entire generation died.",
+      "exegetical_note": "Directly resumes Gen 50:26 and closes the entire patriarchal era in a single crisp clause (singular wayyiqtol וַיָּמָת governing the compound subject). All three verified ch. 1 Qumran scrolls (4Q1, 4Q11, 4Q13) are extant at v. 6 (4Q11 breaks off after v. 6 until 2:10)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EXO-01-P1",
+      "is_poetry": false,
+      "analytical": "But [the] sons of Israel were fruitful and swarmed [teemed] and multiplied and grew exceedingly mighty [lit. with muchness, muchness], and the land was filled with them.",
+      "literary": "But the people of Israel were fruitful and teemed; they multiplied and grew vastly strong, so that the land was filled with them.",
+      "dynamic": "Yet the Israelites were extraordinarily fertile; they swarmed, multiplied, and grew so numerous and powerful that the land was filled with them.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: וַיַּעַצְמוּ (H6105a, Qal wayyiqtol of עָצַם ‘grow mighty/strong’) prints homograph gloss H6105b (‘shut the eyes’). Contrastive vav-disjunctive וּבְנֵי יִשְׂרָאֵל פָּרוּ pivots sharply from the deaths of v. 6 to irrepressible vitality, stacking five verbs echoing the creation, flood, and Abrahamic blessings: פָּרָה (‘be fruitful’), שָׁרַץ (‘swarm/teem,’ echoing Gen 1:20; 9:7), רָבָה (‘multiply’), עָצַם (‘grow mighty’), and מָלֵא (‘fill the earth/land,’ echoing Gen 1:28; 9:1; 47:27), crowned by the doubled superlative בִּמְאֹד מְאֹד (‘exceedingly, exceedingly,’ echoing Gen 17:2, 6, 20). Swete LXX renders וַיִּשְׁרְצוּ vividly as χυδαῖοι ἐγένοντο (‘became a pouring throng’). 4QGen-Exodᵃ (4Q1) is extant at vv. 7–17."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EXO-01-P2",
+      "is_poetry": false,
+      "analytical": "And a new king arose over Egypt, who did not know Joseph.",
+      "literary": "Then a new king rose to rule over Egypt, who did not know Joseph.",
+      "dynamic": "Then a new king came to power in Egypt, one who knew nothing of Joseph.",
+      "exegetical_note": "WLC opens a new paragraph break marking the ominous turning point of the book. Override OSHB gloss traps on וַיָּקָם (H6965 קוּם ‘arose,’ falsely glossed ‘Leb Qamay’) and עַל (H5921 ‘over,’ falsely glossed ‘forasmuch as’). מֶלֶךְ־חָדָשׁ (‘a new king,’ rendered βασιλεὺς ἕτερος ‘a different king’ in Swete LXX and quoted in Acts 7:18) suggests a new dynasty or political regime, while לֹא־יָדַע (‘did not know’) conveys both historical ignorance and willful refusal to recognize Joseph’s saving legacy to Egypt (Gen 41–47)—an indifference dramatically reversed at 2:25 when God ‘knew’ (וַיֵּדַע אֱלֹהִים). 4QGen-Exodᵃ (4Q1) is extant here."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EXO-01-P2",
+      "is_poetry": false,
+      "analytical": "And he said to his people, “Behold, [the] people of [the] sons of Israel [are] more numerous and mightier than we.",
+      "literary": "He said to his people, “Look, the people of Israel are more numerous and mightier than we are.",
+      "dynamic": "He said to his people, “Look how numerous and powerful the Israelites have become—they outnumber and outmatch us.",
+      "exegetical_note": "Override OSHB gloss traps on עַם (H5971 bis, ‘people,’ not ‘kinsman’) and רַב (H7227, ‘numerous/many,’ not ‘chief’). With rich irony, this hostile Pharaoh is the first speaker in Scripture to call Israel an עַם (‘people/nation,’ עַם בְּנֵי יִשְׂרָאֵל), unwittingly certifying the fulfillment of God’s promise to make Jacob a great nation in Egypt (Gen 46:3). Comparative רַב וְעָצוּם מִמֶּנּוּ literally reads ‘more numerous and mightier than us’ (i.e., ‘too many and too mighty for us,’ voicing royal alarm rather than strict census arithmetic; cf. Swete LXX μέγα πλῆθος, καὶ ἰσχύει ὑπὲρ ἡμᾶς). 4QGen-Exodᵃ (4Q1) is extant here."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EXO-01-P2",
+      "is_poetry": false,
+      "analytical": "Come, let us deal shrewdly with it [this people], lest it multiply, and it come to pass when war breaks out [happens] that it also is joined to those hating us, and fights against us, and goes up from the land.”",
+      "literary": "Come, let us deal shrewdly with them, or else they will multiply further, and if war breaks out, they too will join our enemies, fight against us, and escape from the land.”",
+      "dynamic": "Come, we must outsmart them before they multiply any further; otherwise, if war breaks out, they might side with our enemies, fight against us, and escape from the country.”",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: וְנִלְחַם (H3898b, Niphal weqatal of לָחַם ‘fight/wage war’) prints homograph gloss H3898a (‘use as food; eat’); also override H5921 עַל (‘to/with,’ not ‘forasmuch as’). Pharaoh’s exhortation הָבָה נִתְחַכְּמָה לוֹ (‘Come, let us deal shrewdly with it,’ Hithpael cohortative of חָכַם) echoes the Tower of Babel builders’ defiant הָבָה (Gen 11:3–4, 7) and darkly parodies Joseph’s God-given wisdom (Gen 41:33, 39). Note the rare form תִקְרֶאנָה (from קָרָא II = קָרָה, ‘happen/break out,’ H7122): its 3fp morphology with singular feminine מִלְחָמָה (‘war’) reflects either collective hostilities or an archaic singular -nâ termination (cf. Judg 5:26). Ironically, Pharaoh’s dread that Israel will ‘go up from the land’ (וְעָלָה מִן־הָאָרֶץ, Swete LXX ἐξελεύσονται ἐκ τῆς γῆς) unwittingly predicts the Exodus itself. 4QGen-Exodᵃ (4Q1) is extant here."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EXO-01-P2",
+      "is_poetry": false,
+      "analytical": "So they set over it [the people] commanders of forced-labor [taskmasters] in order to afflict it with their burdens; and it built store-cities [supply-cities] for Pharaoh: Pithom and Raamses.",
+      "literary": "Therefore they set taskmasters over them to afflict them with heavy burdens, and Israel built store-cities for Pharaoh: Pithom and Raamses.",
+      "dynamic": "So the Egyptians appointed brutal taskmasters over the Israelites to crush them with forced labor, and they built the supply cities of Pithom and Raamses for Pharaoh.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE: עַנֹּתוֹ (H6031b, Piel infinitive construct of עָנָה ‘afflict/oppress,’ fulfilling Gen 15:13) prints homograph gloss H6031a (‘be occupied; busied with’); override H5921 (‘over’). שָׂרֵי מִסִּים denotes royal commanders of corvée labor gangs (מַס, H4522), crushing Israel with סְבָלֹת (‘heavy burdens,’ H5450—a leitmotif recurring at 2:11; 5:4–5; 6:6–7). Authentic New Kingdom Egyptian loanwords anchor the narrative: פַּרְעֹה (Pharaoh, H6547, Eg. pr-ꜥꜣ ‘Great House,’ first occurrence in Exodus), פִּתֹם (Pithom, H6619, Eg. Pr-ʾItm ‘House of Atum’ in the Wadi Tumilat), and רַעַמְסֵס (Raamses, H7486, Eg. Pr-Rꜥ-ms-sw ‘House of Ramesses,’ the 19th-Dynasty eastern Delta capital Pi-Ramesses at Qantir). עָרֵי מִסְכְּנוֹת (H4543, cognate with Akkadian maškattu ‘depot’) means ‘store-cities / supply-cities.’ Swete LXX renders πόλεις ὀχυράς (‘fortified cities’) and adds a third city: καὶ Ὤν, ἥ ἐστιν Ἡλίου πόλις (‘and On, which is Heliopolis’). 4QGen-Exodᵃ (4Q1) is extant here."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EXO-01-P2",
+      "is_poetry": false,
+      "analytical": "Yet the more [as] they afflicted it, so it multiplied and so it spread abroad [burst forth]; and they felt sickening dread because of [from before] [the] sons of Israel.",
+      "literary": "But the more they afflicted them, the more they multiplied and the more widely they spread, so that the Egyptians came to dread the people of Israel.",
+      "dynamic": "Yet the harsher the oppression grew, the more the Israelites multiplied and spread out, until the Egyptians were gripped with dread because of them.",
+      "exegetical_note": "Override OSHB gloss traps on יְעַנּוּ (H6031b, Piel ‘afflicted,’ not H6031a ‘be occupied’) and כֵּן (H3651 bis, ‘so/the more,’ not ‘forasmuch as’). Three iterative yiqtols (יְעַנּוּ ... יִרְבֶּה ... יִפְרֹץ) depict escalating defiance of Pharaoh’s policy as Israel bursts outward (פָּרַץ, H6555, echoing the patriarchal promise of Gen 28:14; 30:30, 43). Qal וַיָּקֻצוּ (H6973, קוּץ) expresses visceral revulsion mingled with terror—‘sickening dread’ or ‘loathing’ (Swete LXX ἐβδελύσσοντο οἱ Αἰγύπτιοι, making ‘the Egyptians’ explicit as subject). 4QGen-Exodᵃ (4Q1) is extant here."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EXO-01-P2",
+      "is_poetry": false,
+      "analytical": "So Egypt [the Egyptians] made [the] sons of Israel serve with ruthlessness [harshness].",
+      "literary": "So the Egyptians ruthlessly forced the people of Israel into servitude.",
+      "dynamic": "So the Egyptians drove the Israelites into ruthless slavery.",
+      "exegetical_note": "First appearance in Exodus of the book’s defining thematic verb עָבַד (H5647, Hiphil וַיַּעֲבִדוּ ‘made to serve / enslaved’): the entire narrative pivots on liberating Israel from serving (עָבַד) Pharaoh to serving and worshiping (עָבַד) Yahweh (3:12; 4:23; 7:16). Rare noun פֶּרֶךְ (H6531, ‘ruthlessness/crushing harshness,’ Swete LXX βίᾳ ‘by force’) appears only 6× in the OT (Exod 1:13–14; Lev 25:43, 46, 53; Ezek 34:4), where Leviticus later forbids Israelites from ever ruling fellow Israelites בְּפָרֶךְ. 4QGen-Exodᵃ (4Q1) is extant here."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EXO-01-P2",
+      "is_poetry": false,
+      "analytical": "And they made their lives bitter with hard service—in mortar and in bricks, and in every [kind of] service in the field—[in] all their service which they exacted of [worked with] them with ruthlessness.",
+      "literary": "They made their lives bitter with hard labor, in mortar and brick and in all kinds of work in the field; in all the labor they forced upon them, they worked them ruthlessly.",
+      "dynamic": "They made their lives miserable with grueling labor—making mortar and bricks and doing every kind of exhausting work in the fields—driving them ruthlessly in every task they imposed on them.",
+      "exegetical_note": "CRITICAL OSHB OVERRIDES: חַיֵּיהֶם (H2416e, ‘their lives’) prints ‘kinsfolk,’ and בְּחֹמֶר (H2563a, ‘in mortar/clay’ for mudbrick production) prints homograph gloss H2563c (‘heap’). Piel וַיְמָרְרוּ (‘made bitter,’ H4843) foreshadows the Passover bitter herbs (מְרֹרִים, 12:8) eaten in remembrance of bondage. Hebrew hammers the root עָבַד four times in v. 14 alone (עֲבֹדָה 3× + עָבְדוּ), enclosing vv. 13–14 in a בְּפָרֶךְ (‘with ruthlessness’) inclusio; the idiom עָבַד בְּ means ‘exact slave labor from’ (cf. Lev 25:39, 46; Jer 22:13). עֲבֹדָה קָשָׁה (‘hard labor’) introduces adjective קָשֶׁה (H7186), cognate with Pharaoh’s obstinate hardness (קָשָׁה, 7:3; 13:15). 4QGen-Exodᵃ (4Q1) is extant here."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EXO-01-P3",
+      "is_poetry": false,
+      "analytical": "Then [the] king of Egypt spoke to the Hebrew midwives, of whom [the] name of the one [was] Shiphrah and [the] name of the second [was] Puah,",
+      "literary": "Then the king of Egypt spoke to the Hebrew midwives, one of whom was named Shiphrah and the other Puah.",
+      "dynamic": "Then the king of Egypt gave orders to the Hebrew midwives—one named Shiphrah and the other Puah.",
+      "exegetical_note": "Memorable literary irony: the mighty king of Egypt remains nameless throughout Exodus, whereas two courageous midwives are immortalized by their West Semitic names—שִׁפְרָה (Shiphrah, ‘beauty/fairness’) and פּוּעָה (Puah, ‘splendor/fragrance,’ cognate with Ugaritic pġt ‘young woman’). Phrase לַמְיַלְּדֹת הָעִבְרִיֹּת (Piel fem. pl. participle of יָלַד ‘help give birth’ + gentilic adjective) naturally reads ‘the Hebrew midwives’ (aligning with their Semitic names), though Swete LXX ταῖς μαίαις τῶν Ἐβραίων (‘the midwives of the Hebrews’) allows interpreting them as midwives serving the Hebrews. 4QGen-Exodᵃ (4Q1) is extant here."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EXO-01-P3",
+      "is_poetry": false,
+      "analytical": "and he said, “When you assist-in-childbirth the Hebrew women and look upon the two birthing-stones [birthstool], if it [is] a son, then you shall put him to death; but if it [is] a daughter, then she shall live.”",
+      "literary": "He said, “When you attend the Hebrew women in childbirth and look to the birthing stones, if the child is a son, put him to death; if a daughter, let her live.”",
+      "dynamic": "He told them, “When you help the Hebrew women give birth, watch closely as they deliver on the birthing stool. If the baby is a boy, kill him; if it is a girl, let her live.”",
+      "exegetical_note": "Override OSHB H5921 (‘upon,’ not ‘forasmuch as’). Dual noun הָאָבְנָיִם (H70, lit. ‘the two stones,’ occurring elsewhere only in Jer 18:3 for a potter’s twin wheels) designates the ancient Egyptian birthstool (Eg. msḫnt)—a pair of mudbricks or stones upon which women crouched in labor; Swete LXX paraphrases non-literally καὶ ὦσιν πρὸς τῷ τίκτειν (‘and they are about to give birth’). Rare 3fs Qal weqatal וָחָיָה (H2425, ‘then she shall live,’ lacking the usual feminine -t suffix) is rendered in Swete LXX as 2pl imperative περιποιεῖσθε αὐτό (‘preserve it’). Both 4QGen-Exodᵃ (4Q1) and 4QExodᵇ (4Q13) are extant at vv. 16–17."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EXO-01-P3",
+      "is_poetry": false,
+      "analytical": "But the midwives feared God, and they did not do as [the] king of Egypt had spoken to them; rather, they kept the male-children [boys] alive.",
+      "literary": "But the midwives feared God and did not do as the king of Egypt commanded them; instead, they let the male children live.",
+      "dynamic": "But the midwives feared God and refused to obey the king of Egypt’s order; instead, they kept the baby boys alive.",
+      "exegetical_note": "First appearance of אֱלֹהִים (H430, articular הָאֱלֹהִים, ‘God’; override OSHB ‘rulers/judges’) in Exodus, while יְהוָה (H3068) remains absent until 3:2. The midwives’ fear of God (יָרֵא, H3372—moral awe and reverent allegiance overriding royal coercion) inaugurates Scripture’s earliest narrated act of faithful civil disobedience. Piel וַתְּחַיֶּיןָ (H2421, ‘kept alive / let live,’ Swete LXX ἐζωογόνουν) directly defies Pharaoh’s kill-order (וַהֲמִתֶּן, v. 16) on behalf of הַיְלָדִים (‘the boys,’ LXX τὰ ἄρσενα). Both 4Q1 and 4Q13 are extant here (4Q1 breaks off after v. 17 until v. 22)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EXO-01-P3",
+      "is_poetry": false,
+      "analytical": "So [the] king of Egypt called for the midwives and said to them, “Why have you done this thing, and kept the male-children [boys] alive?”",
+      "literary": "So the king of Egypt summoned the midwives and said to them, “Why have you done this thing and let the male children live?”",
+      "dynamic": "So the king of Egypt summoned the midwives and demanded, “Why have you done this? Why have you let the baby boys live?”",
+      "exegetical_note": "Piel wayyiqtol וַתְּחַיֶּיןָ (‘and kept alive,’ H2421) is morphologically identical in 3fp (v. 17) and 2fp (v. 18), forging a tight verbal echo between the narrator’s commendation and Pharaoh’s cross-examination. הַדָּבָר הַזֶּה (‘this thing/matter,’ H1697, Swete LXX τὸ πρᾶγμα τοῦτο). 4QExodᵇ (4Q13) is extant at vv. 18–21 (4Q1 and 4Q11 are lacunose at vv. 18–21)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EXO-01-P3",
+      "is_poetry": false,
+      "analytical": "And the midwives said to Pharaoh, “Because the Hebrew women [are] not like the Egyptian women; for they [are] vigorous [lively]: before the midwife comes to them, they have given birth.”",
+      "literary": "The midwives answered Pharaoh, “The Hebrew women are not like the Egyptian women; they are vigorous and give birth before the midwife reaches them.”",
+      "dynamic": "The midwives replied to Pharaoh, “Hebrew women are not like Egyptian women. They are so strong and vigorous that they give birth before the midwife even arrives.”",
+      "exegetical_note": "Adjective חָיוֹת (H2422, ‘vigorous/lively,’ from root חָיָה ‘live’) is an OT hapax legomenon, also evoking חַיָּה (‘wild creature’)—a shrewd double-entendre exploiting Egyptian stereotypes of Hebrew laborers to outmaneuver Pharaoh. Swete LXX sidesteps the rare adjective with τίκτουσιν γὰρ πρὶν ἢ εἰσελθεῖν (‘for they give birth before [the midwives] enter’). Opening כִּי functions either as recitative kî introducing direct speech or as a causal answer to Pharaoh’s ‘Why?’ (v. 18). 4QExodᵇ (4Q13) is extant here."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EXO-01-P3",
+      "is_poetry": false,
+      "analytical": "So God dealt well with the midwives; and the people multiplied and grew exceedingly mighty.",
+      "literary": "So God showed favor to the midwives, and the people multiplied and grew very strong.",
+      "dynamic": "So God was kind to the midwives, and the Israelite people kept multiplying and growing ever stronger.",
+      "exegetical_note": "Override OSHB gloss traps on אֱלֹהִים (H430, ‘God’), הָעָם (H5971, ‘the people,’ not ‘kinsman’), and וַיַּעַצְמוּ (H6105a, ‘grew mighty/strong,’ not homograph H6105b ‘shut the eyes’). Hiphil וַיֵּיטֶב (H3190, ‘dealt well with,’ Swete LXX εὖ δὲ ἐποίει) records God’s first narrated action in Exodus, reinforcing the creation-blessing surge of v. 7 (רָבָה + עָצַם). 4QExodᵇ (4Q13) is extant here."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EXO-01-P3",
+      "is_poetry": false,
+      "analytical": "And it came to pass, because the midwives feared God, that he made for them houses [families/households].",
+      "literary": "And because the midwives feared God, he gave them families of their own.",
+      "dynamic": "Because the midwives feared God, he blessed them with families of their own.",
+      "exegetical_note": "Override OSHB gloss traps on הָאֱלֹהִים (H430, ‘God’) and בָּתִּים (H1004, ‘houses/households,’ not ‘between’). Idiom עָשָׂה בַּיִת לְ (‘make a house for,’ cf. 2 Sam 7:11; 1 Kgs 2:24) signifies granting lasting families and descendants—fitting recompense for women who safeguarded Israel’s households. Note the masculine plural suffix on לָהֶם referring to the feminine midwives (standard Hebrew gender neutralization, recurring in 2:17). Swete LXX shifts the verb to 3pl reflexive, ἐποίησαν ἑαυταῖς οἰκίας (‘they made houses for themselves’), missing MT’s divine subject וַיַּעַשׂ (‘he [God] made’). 4QExodᵇ (4Q13) is extant here (breaking off at v. 22 until 2:2)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EXO-01-P3",
+      "is_poetry": false,
+      "analytical": "Then Pharaoh commanded all his people, saying, “Every son who is born you shall cast into the Nile, but every daughter you shall keep alive.”",
+      "literary": "Then Pharaoh commanded all his people, “Every newborn son you shall throw into the Nile, but every daughter you shall let live.”",
+      "dynamic": "Then Pharaoh issued a decree to all his people: “Every newborn boy must be thrown into the Nile, but every girl may be spared.”",
+      "exegetical_note": "Override OSHB H5971 (‘his people,’ not ‘kinsman’). Introduces the Egyptian loanword יְאֹר (H2975, Eg. ʾitrw ‘river/canal,’ consistently designating the Nile in Exodus; here with directional he הַיְאֹרָה ‘into the Nile’), initiating the book’s water-judgment motif that rebounds in the bloodied Nile (7:17–21) and the Sea crossing (14:27–28). MT omits ‘to the Hebrews’ after כָּל־הַבֵּן הַיִּלּוֹד (‘every son who is born’), leaving the target obvious from context (and underscoring Pharaoh’s sweeping madness), whereas both Swete LXX (ὃ ἐὰν τεχθῇ τοῖς Ἐβραίοις) and SP (הילוד לעברים) explicitly supply ‘to the Hebrews.’ Note paragogic nun on תְּחַיּוּן (‘you shall keep alive’). 4QGen-Exodᵃ (4Q1) resumes at v. 22 (4Q11 and 4Q13 are lacunose here)."
+    }
+  ]
+}

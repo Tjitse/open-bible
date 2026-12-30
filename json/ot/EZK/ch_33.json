@@ -1,0 +1,338 @@
+{
+  "book_code": "EZK",
+  "book_name": "Ezekiel",
+  "chapter": 33,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EZK-33-P1",
+      "title": "The Watchman’s Commission Renewed",
+      "start_verse": 1,
+      "end_verse": 9
+    },
+    {
+      "id": "EZK-33-P2",
+      "title": "Why Will You Die? The Way of the Lord Is Just",
+      "start_verse": 10,
+      "end_verse": 20
+    },
+    {
+      "id": "EZK-33-P3",
+      "title": "News of Jerusalem’s Fall and Ezekiel’s Mouth Opened",
+      "start_verse": 21,
+      "end_verse": 22
+    },
+    {
+      "id": "EZK-33-P4",
+      "title": "Judgment on the Survivors Who Claim the Land",
+      "start_verse": 23,
+      "end_verse": 29
+    },
+    {
+      "id": "EZK-33-P5",
+      "title": "Hearers Who Treat the Prophet as a Love-Song Singer",
+      "start_verse": 30,
+      "end_verse": 33
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EZK-33-P1",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to me, saying:",
+      "literary": "And the word of Yahweh came to me, saying:",
+      "dynamic": "The word of Yahweh came to me:",
+      "exegetical_note": "Standard prophetic word-event formula וַיְהִי דְבַר־יְהוָה אֵלַי לֵאמֹר (H1697 + H3068; Swete LXX Καὶ ἐγένετο λόγος Κυρίου πρὸς μὲ λέγων), opening the great structural pivot of the book of Ezekiel: after the oracles against foreign nations (chs. 25–32), ch. 33 reprises the watchman mandate (ch. 3) and the call to personal repentance (ch. 18) on the very threshold of Jerusalem’s confirmed fall (vv. 21–22)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EZK-33-P1",
+      "is_poetry": false,
+      "analytical": "“Son of man, speak to [the] sons of your people and say to them, ‘[As for] a land, when I bring a sword upon it, and [the] people of the land take one man from their whole-number [extremities] and appoint [give] him for themselves as a watchman,",
+      "literary": "“Son of man, speak to your people and tell them, ‘When I bring a sword against a land, and the people of that land choose one man from among them all and station him as their watchman,",
+      "dynamic": "“Mortal, speak to your fellow Israelites and tell them, ‘Suppose I bring a sword against a land, and the people of that land choose one person from their ranks and post him as their lookout.",
+      "exegetical_note": "Reintroduces the signature vocative בֶּן־אָדָם (‘son of man / mortal’, H1121 + H120) and frames a civic-military parable (vv. 2–6) using casus pendens אֶרֶץ כִּי־אָבִיא עָלֶיהָ חָרֶב (‘a land—when I bring a sword upon it’, H776 + H2719). The idiom מִקְצֵיהֶם (from קָצֶה H7097, literally ‘from their extremities/whole compass’, compare Gen 47:2; 1 Kgs 12:31; Swete LXX simply ἐξ αὐτῶν ‘from them’) means ‘from their entire population’. The sentinel is צֹפֶה (Qal active participle of BDB צָפָה I H6822, ‘watchman / lookout’, 35× OT / 5× EZK: 3:17; 33:2, 6 [bis], 7; Swete LXX σκοπόν)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EZK-33-P1",
+      "is_poetry": false,
+      "analytical": "and he sees the sword coming upon the land, and he blows the horn [shofar] and warns the people,",
+      "literary": "and when he sees the sword advancing against the land, he sounds the ram’s horn and warns the people—",
+      "dynamic": "When he sees the sword approaching the land, he blows the alarm horn to warn the people.",
+      "exegetical_note": "Combines vigilance (רָאָה H7200) with urgent acoustic alarm: וְתָקַע בַּשּׁוֹפָר (‘and he blasts on the ram’s horn/shofar’, תָּקַע H8628 + שׁוֹפָר H7782; Swete LXX σαλπίσῃ τῇ σάλπιγγι; compare Amos 3:6; Jer 4:5; 6:1) and Hiphil וְהִזְהִיר (‘and he warns’, BDB זָהַר II H2094b, ‘instruct, warn’, 21× OT / 15× EZK—distinct from BDB זָהַר I H2094a ‘shine’, 1× OT in Dan 12:3). The root זָהַר II rings out eight times across vv. 3–9."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EZK-33-P1",
+      "is_poetry": false,
+      "analytical": "and the one hearing hears [the] sound of the horn and does not take-warning, and a sword comes and takes him away—his blood upon his [own] head will be.",
+      "literary": "then if anyone hears the sound of the horn yet fails to heed the warning, and the sword arrives and cuts him down, his blood will rest on his own head.",
+      "dynamic": "If someone hears the blast of the horn but ignores the warning, and the sword comes and takes his life, he alone will be responsible for his own death.",
+      "exegetical_note": "Intensifies the hearer’s culpability with cognate verb-plus-participle וְשָׁמַע הַשֹּׁמֵעַ (‘and the hearer hears’, שָׁמַע H8085; Swete LXX ἀκούσῃ ἀκούσας) paired with Niphal tolerative וְלֹא נִזְהָר (‘and does not let himself be warned’, BDB זָהַר II H2094b). The forensic verdict דָּמוֹ בְרֹאשׁוֹ יִהְיֶה (‘his blood will be on his own head’, דָּם H1818 + BDB רֹאשׁ I H7218a; compare Josh 2:19; 2 Sam 1:16; 1 Kgs 2:33; Acts 18:6) clears the watchman of bloodguilt."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EZK-33-P1",
+      "is_poetry": false,
+      "analytical": "[The] sound of the horn he heard, and he did not take-warning; his blood upon him will be. Yet he [who] takes-warning—his life [soul] he has delivered.",
+      "literary": "He heard the sound of the horn and did not take warning, so his blood will rest on him; whereas anyone who heeds the warning delivers his own life.",
+      "dynamic": "Because he heard the sound of the horn and refused to heed the warning, his death is his own doing; whoever heeds the warning, however, saves his own life.",
+      "exegetical_note": "Contrasts the two possible responses in tight chiastic balance: the negligent hearer bears his own bloodguilt (דָּמוֹ בּוֹ יִהְיֶה ‘his blood will be on him’), whereas the responsive hearer (וְהוּא נִזְהָר, Niphal participle of BDB זָהַר II H2094b; Swete LXX καὶ οὗτος ὅτι ἐφυλάξατο) preserves his life (נַפְשׁוֹ מִלֵּט, נֶפֶשׁ H5315 + Piel מָלַט H4422 ‘deliver/rescue’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EZK-33-P1",
+      "is_poetry": false,
+      "analytical": "But [as for] the watchman, if he sees the sword coming and does not blow the horn, and the people are not warned, and a sword comes and takes from them a life [person]—that-one in his iniquity is taken, yet his blood from [the] hand of the watchman I will require.’",
+      "literary": "But if the watchman sees the sword advancing and fails to sound the horn, so that the people go unwarned, and the sword arrives and carries off one of them, that person is carried off for his own iniquity, yet I will demand his blood from the watchman’s hand.’",
+      "dynamic": "On the other hand, if the lookout sees the sword approaching and fails to blow the horn so that the people receive no warning, and the sword comes and takes someone’s life, that person is taken away because of his own guilt, yet I will call the lookout to account for his blood.’",
+      "exegetical_note": "Shifts culpability to the delinquent sentinel without excusing the victim’s own guilt: the slain person (נָפֶשׁ H5315, ‘life/person’) is swept away בַּעֲוֺנוֹ (‘in/for his iniquity’, עָוֺן H5771; Niphal נִלְקָח echoing Qal וַתִּקַּח ‘took’), yet Yahweh demands his blood מִיַּד־הַצֹּפֶה (‘from the hand of the watchman’, דָּרַשׁ H1875, paralleling Gen 9:5; Swete LXX ἐκ χειρὸς τοῦ σκοποῦ ἐκζητήσω). A Masoretic setumah separates the civic parable (vv. 2–6) from its direct application to Ezekiel (vv. 7–9)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EZK-33-P1",
+      "is_poetry": false,
+      "analytical": "And you, son of man, a watchman I have appointed [given] you for [the] house of Israel; and you will hear from my mouth a word, and you will warn them from me.",
+      "literary": "Now as for you, son of man, I have stationed you as a watchman over the house of Israel; whenever you hear a word from my mouth, warn them on my behalf.",
+      "dynamic": "Now as for you, mortal, I have appointed you as a lookout for the people of Israel. Whenever you hear a message from me, pass my warning on to them.",
+      "exegetical_note": "Repeats the inaugural commissioning of 3:17 word for word in MT (וְאַתָּה בֶן־אָדָם צֹפֶה נְתַתִּיךָ לְבֵית יִשְׂרָאֵל וְשָׁמַעְתָּ מִפִּי דָּבָר וְהִזְהַרְתָּ אֹתָם מִמֶּנִּי), renewing Ezekiel’s pastoral charge for the post-fall era of restoration. Notably, Swete LXX omits the final clause וְהִזְהַרְתָּ אֹתָם מִמֶּנִּי (‘and you will warn them from me’), ending v. 7 at καὶ ἀκούσῃ ἐκ στόματός μου λόγον."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EZK-33-P1",
+      "is_poetry": false,
+      "analytical": "In my saying to the wicked, ‘Wicked [one], dying you will die,’ and you do not speak to warn [the] wicked from his way, he, [the] wicked, in his iniquity will die, yet his blood from your hand I will require.",
+      "literary": "When I tell the wicked, ‘Wicked one, you will surely die,’ and you speak no word to warn the wicked away from his course, that wicked person will die for his iniquity, yet I will demand his blood from your hand.",
+      "dynamic": "When I say to a wicked person, ‘Wicked one, you are certain to die,’ and you fail to speak out to warn him to turn from his course, that wicked person will die for his own guilt, yet I will call you to account for his blood.",
+      "exegetical_note": "Parallels 3:18 closely, adding the stark direct vocative רָשָׁע (‘Wicked one!’, H7563; omitted in Swete LXX, which reads Θανάτῳ θανατωθήσῃ) before the solemn infinitive absolute מוֹת תָּמוּת (‘dying you will die’, מוּת H4191). Uses Piel אֲבַקֵּשׁ (‘I will seek/require’, בָּקַשׁ H1245; matching 3:18 and alternating with דָּרַשׁ in v. 6; echoed in Paul’s farewell declaration in Acts 20:26, καθαρός εἰμι ἀπὸ τοῦ αἵματος πάντων)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EZK-33-P1",
+      "is_poetry": false,
+      "analytical": "Yet you, if you warn [the] wicked from his way to turn-back from it, and he does not turn-back from his way, he in his iniquity will die, and you your life [soul] have delivered.",
+      "literary": "Yet if you do warn the wicked person to turn back from his way, and he refuses to turn back from his way, he will die for his iniquity—but you will have rescued your own life.",
+      "dynamic": "If, however, you warn the wicked person to turn from his ways, and he refuses to turn back, he will die for his own guilt, while you will have saved your own life.",
+      "exegetical_note": "Parallels 3:19 (using the key verb שׁוּב ‘turn back / repent’, H7725, twice and Hiphil הִצַּלְתָּ ‘you have delivered’, נָצַל H5337, with נַפְשְׁךָ ‘your life/self’, H5315; Swete LXX τὴν ψυχὴν σαυτοῦ ἐξῄρησαι). Notably, unlike 3:20–21, ch. 33 omits the righteous-turning-wicked sentinel case here because vv. 10–20 immediately expand both moral trajectories in full. A Masoretic setumah closes the watchman renewal."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EZK-33-P2",
+      "is_poetry": false,
+      "analytical": "And you, son of man, say to [the] house of Israel, ‘Thus you have said, saying, “Surely our transgressions and our sins [are] upon us, and in them we are wasting-away; so how can we live?”’",
+      "literary": "Now as for you, son of man, say to the house of Israel, ‘This is what you have been saying: “Our transgressions and our sins weigh upon us, and we are wasting away under them; how then are we to live?”’",
+      "dynamic": "Now, mortal, say to the people of Israel, ‘This is what you have been lamenting: “Our rebellions and our sins crush us down, and we are wasting away under their weight; how can we possibly survive?”’",
+      "exegetical_note": "Quotes the exiles’ paralyzing despair (marked by emphatic כִּי ‘surely/indeed’ introducing direct speech). The vivid Niphal participle נְמַקִּים (from מָקַק H4743, ‘rot, fester, waste/pine away’, 10× OT / 3× EZK: 4:17; 24:23; 33:10; Swete LXX τηκόμεθα ‘we melt away’) directly echoes the covenant curse of Lev 26:39 (יִמַּקּוּ בַּעֲוֺנָם). Having abandoned self-justifying pride, the exiles now swing to fatalistic hopelessness—provoking the gospel-like answer of v. 11."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EZK-33-P2",
+      "is_poetry": false,
+      "analytical": "Say to them, ‘As I live—declaration of Lord YHWH—surely I do not delight in [the] death of the wicked, but rather in [the] turning-back of [the] wicked from his way so-that he lives! Turn-back, turn-back from your evil ways! For why would you die, O house of Israel?’",
+      "literary": "Say to them, ‘As I live, declares the Lord Yahweh, I find no delight when the wicked dies, only when the wicked turns back from his path and lives! Return, return from your evil paths! Why would you die, house of Israel?’",
+      "dynamic": "Tell them, ‘As surely as I live, declares Sovereign Yahweh, I get no joy from seeing a wicked person die. Instead, I want him to turn away from his course and live! Turn around, turn around from your evil paths! Why choose to die, people of Israel?’",
+      "exegetical_note": "One of the supreme disclosures of God’s mercy in Scripture, sealed with the solemn divine oath חַי־אָנִי ׀ נְאֻם ׀ אֲדֹנָי יְהוִה (compound H136 + H3069, punctuated in Leningrad Codex by two rare paseq strokes flanking נְאֻם). Standard oath negation אִם־אֶחְפֹּץ (‘surely I do not delight’, BDB חָפֵץ H2654a, 74× OT / 4× EZK: 18:23 [bis], 32; 33:11) contrasts with כִּי אִם (‘but rather’), climaxing in the urgent doubled imperative שׁוּבוּ שׁוּבוּ (‘Turn back, turn back!’, שׁוּב H7725; Swete LXX ἀποστροφῇ ἀποστρέψατε). Deeply echoed in 1 Tim 2:4 (ὃς πάντας ἀνθρώπους θέλει σωθῆναι) and 2 Pet 3:9 (μὴ βουλόμενός τινας ἀπολέσθαι, ἀλλὰ πάντας εἰς μετάνοιαν χωρῆσαι). Followed by a Masoretic petuchah."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EZK-33-P2",
+      "is_poetry": false,
+      "analytical": "And you, son of man, say to [the] sons of your people, ‘[The] righteousness of the righteous will not deliver him in [the] day of his transgression; and [as for the] wickedness of the wicked, he will not stumble by it in [the] day of his turning-back from his wickedness; and a righteous [person] will not be-able to live by it in [the] day of his sinning.",
+      "literary": "And you, son of man, tell your people, ‘The righteousness of a righteous person will not rescue him on the day he rebels, nor will the wickedness of a wicked person cause his downfall on the day he turns back from his wickedness; likewise a righteous person cannot live by his former righteousness on the day he sins.",
+      "dynamic": "And you, mortal, say to your fellow Israelites, ‘A righteous person’s past goodness will not save him on the day he rebels, and a wicked person’s past evil will not bring him down on the day he turns away from it; nor can a righteous person rely on his earlier righteousness to live on the day he sins.",
+      "exegetical_note": "Sets forth the symmetrical principle of present moral standing (distinguishing feminine רִשְׁעָה H7564 [15× OT / 5× EZK] and masculine רֶשַׁע H7562 [30× OT / 4× EZK] within one sentence). Note the feminine resumptive pronoun בָּהּ (‘by it’) in the third clause, referring back to prior צִדְקַת הַצַּדִּיק (‘righteousness of the righteous’) from clause one—clarified in OLV/ODV; Swete LXX trims the closing temporal phrase בְּיוֹם חֲטֹאתוֹ (‘on the day of his sinning’), reading simply καὶ δίκαιος οὐ μὴ δύνηται σωθῆναι."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EZK-33-P2",
+      "is_poetry": false,
+      "analytical": "In my saying to the righteous, “Living he will live,” and he trusts upon his righteousness and does injustice, all his righteous-deeds will not be-remembered, and in his injustice which he has done—in it he will die.",
+      "literary": "If I say to a righteous person, “He will surely live,” yet he presumes upon his own righteousness and commits injustice, not a single righteous deed of his will be remembered; instead, he will die for the injustice he committed.",
+      "dynamic": "If I promise a righteous person, “He will certainly live,” yet he grows complacent in his own righteousness and commits injustice, none of his righteous deeds will be remembered; he will die for the injustice he has done.",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv reads singular צדקתו (‘his righteousness’), whereas Masoretic Qere (followed here and confirmed by the plural feminine Niphal verb תִזָּכַרְנָה and Swete LXX πᾶσαι αἱ δικαιοσύναι αὐτοῦ) reads plural צִדְקֹתָיו (‘his righteous deeds’, צְדָקָה H6666; identical K/Q pattern to 18:24). Exposes the spiritual peril of treating past faithfulness as an automatic credit balance (בָּטַח עַל־צִדְקָתוֹ, BDB בָּטַח I H982 ‘trust/presume upon’; note Swete LXX omits MT חָיֹה יִחְיֶה)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EZK-33-P2",
+      "is_poetry": false,
+      "analytical": "And in my saying to the wicked, “Dying you will die,” and he turns-back from his sin and does justice and righteousness—",
+      "literary": "Conversely, if I say to a wicked person, “You will surely die,” yet he turns back from his sin and practices justice and righteousness—",
+      "dynamic": "On the other hand, if I warn a wicked person, “You are certain to die,” yet he turns away from his sin and begins to practice justice and righteousness—",
+      "exegetical_note": "Opens the positive counterpart to v. 13 (completing the apodosis in v. 15), pairing the verdict מוֹת תָּמוּת (‘dying you will die’, H4191) with genuine repentance (שָׁב H7725) demonstrated by concrete covenant obedience: מִשְׁפָּט וּצְדָקָה (‘justice and righteousness’, H4941 + H6666; Swete LXX κρίμα καὶ δικαιοσύνην)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EZK-33-P2",
+      "is_poetry": false,
+      "analytical": "[if] a pledge [the] wicked restores, plunder he repays, in [the] statutes of life he walks so-as not to do injustice—living he will live; he will not die!",
+      "literary": "if that wicked person restores a debtor’s pledge, makes restitution for what he plundered, and walks in the statutes that give life without committing injustice—he will surely live; he will not die!",
+      "dynamic": "if he returns what a debtor gave as security, pays back whatever he stole, and follows the decrees that lead to life without doing wrong—he will certainly live; he will not die!",
+      "exegetical_note": "Defines repentance in tangible economic and ethical repair (summarizing 18:5–9; compare Luke 19:8): restoring חֲבֹל (‘pledge/collateral’, H2258a, 3× OT—all in Ezekiel: 18:12, 16; 33:15, plus fem. H2258b in 18:7; Exod 22:25–26), repaying גְּזֵלָה (‘plunder/robbery’, H1500, 6× OT / 4× EZK; Piel יְשַׁלֵּם ‘make full restitution’, שָׁלֵם H7999; Lev 5:23 [EV 6:4]), and walking in חֻקּוֹת הַחַיִּים (‘the statutes of life’, H2708 + H2416e; Swete LXX ἐν προστάγμασιν ζωῆς, echoing Lev 18:5)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EZK-33-P2",
+      "is_poetry": false,
+      "analytical": "All his sins which he has sinned will not be-remembered against him; justice and righteousness he has done—living he will live!",
+      "literary": "Not one of the sins he committed will be held against him; he has practiced justice and righteousness—he will surely live!",
+      "dynamic": "None of the sins he committed will ever be held against him; because he has practiced justice and righteousness, he will certainly live!",
+      "exegetical_note": "Masoretic Ketiv/Qere: Ketiv reads singular חטאתו (‘his sin’), whereas Masoretic Qere (followed here and confirmed by plural feminine Niphal verb תִזָּכַרְנָה and Swete LXX πᾶσαι αἱ ἁμαρτίαι αὐτοῦ) reads plural חַטֹּאתָיו (‘his sins’, חַטָּאת H2403b; matching 18:21). Note Swete LXX renders closing חָיוֹ יִחְיֶה (‘living he will live’) as ἐν αὐταῖς ζήσεται (‘by them [justice and righteousness] he will live’)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EZK-33-P2",
+      "is_poetry": false,
+      "analytical": "Yet [the] sons of your people say, “The way of [the] Lord is not measured-straight [fair].” But they—their [own] way is not measured-straight [fair]!",
+      "literary": "Yet your people say, “The way of the Lord is not even.” Yet it is their own way that is uneven!",
+      "dynamic": "Yet your fellow Israelites protest, “The Lord’s way is unfair!” When in truth it is their own way that is unfair!",
+      "exegetical_note": "Fourth of strictly 5 standalone occurrences of אֲדֹנָי (H136 without H3069) in Ezekiel (18:25, 29; 21:14; 33:17, 20), rendered ‘Lord’ across all tiers. Reprises the exact disputation of 18:25, 29 using Niphal תָּכַן (‘be weighed/measured even, fair, just’, H8505, 18× OT / 9× EZK—6× in ch. 18 and 3× in 33:17 [bis], 20; Swete LXX οὐκ εὐθεῖα ‘is not straight’)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EZK-33-P2",
+      "is_poetry": false,
+      "analytical": "When a righteous [person] turns-back from his righteousness and does injustice, then he will die by them;",
+      "literary": "When a righteous person turns away from his righteousness and commits injustice, he will die for it;",
+      "dynamic": "When a righteous person abandons righteousness and commits injustice, he will die for it;",
+      "exegetical_note": "Crisply recapitulates 18:26 and v. 13. The plural pronominal suffix בָּהֶם (‘by/for them’) treats עָוֶל (‘injustice’, H5766a) collectively as the wicked acts committed—explicitly pluralized in Swete LXX ποιήσῃ ἀνομίας, καὶ ἀποθανεῖται ἐν αὐταῖς."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EZK-33-P2",
+      "is_poetry": false,
+      "analytical": "and when a wicked [person] turns-back from his wickedness and does justice and righteousness, on-account-of them he himself will live.",
+      "literary": "and when a wicked person turns back from his wickedness and practices justice and righteousness, because of those deeds he will live.",
+      "dynamic": "and when a wicked person turns away from his wickedness and practices justice and righteousness, he will live because of it.",
+      "exegetical_note": "Balances v. 18 with emphatic subject pronoun הוּא יִחְיֶה (‘he himself will live’, H1931 + H2421; Swete LXX ἐν αὐτοῖς αὐτὸς ζήσεται), where עֲלֵיהֶם (‘on account of them’) refers back to the paired deeds מִשְׁפָּט וּצְדָקָה (‘justice and righteousness’)."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EZK-33-P2",
+      "is_poetry": false,
+      "analytical": "Yet you say, “The way of [the] Lord is not measured-straight [fair].” Each-man according-to his ways I will judge you, O house of Israel.’”",
+      "literary": "Yet you still say, “The way of the Lord is not even.” I will judge each of you according to his own ways, house of Israel.’”",
+      "dynamic": "Yet you still complain, “The Lord’s way is unfair!” I will judge every single one of you according to your own conduct, people of Israel.’”",
+      "exegetical_note": "Fifth and final standalone occurrence of אֲדֹנָי (H136 without H3069) in Ezekiel (18:25, 29; 21:14; 33:17, 20), rendered ‘Lord’ across all tiers. Closes the courtroom vindication with the distributive standard of 18:30 (אִישׁ כִּדְרָכָיו אֶשְׁפּוֹט אֶתְכֶם; Swete LXX ἕκαστον ἐν ταῖς ὁδοῖς αὐτοῦ κρινῶ ὑμᾶς). Textual note in WLC (n=p): Leningrad Codex places its verse-closing petuchah directly after יִשְׂרָאֵל (with a slight punctuation divergence from BHS), concluding the pre-news theological preparation before the arrival of the messenger in v. 21."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EZK-33-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass in [the] twelfth year, in the tenth [month], on [the] fifth of the month of our exile, the fugitive [escaped-one] came to me from Jerusalem, saying, “The city has been-struck!”",
+      "literary": "In the twelfth year of our exile, in the tenth month, on the fifth day of the month, a fugitive from Jerusalem arrived and told me, “The city has fallen!”",
+      "dynamic": "In the twelfth year of our exile, on the fifth day of the tenth month, a survivor who had escaped from Jerusalem came to me and announced, “The city has fallen!”",
+      "exegetical_note": "The dramatic chronological fulcrum of the entire book (marking the fulfillment of 24:25–27): MT dates the arrival of הַפָּלִיט (‘the fugitive/survivor’, H6412a, 19× OT / 7× EZK [24× OT across H6412a/b]; Swete LXX ὁ ἀνασωθείς) to the twelfth year of Jehoiachin’s exile, tenth month, fifth day (January 585 BCE—roughly five to six months after Jerusalem’s breach in the fourth month of the eleventh year, July 586 BCE, 2 Kgs 25:2–8; Jer 39:2; note Swete LXX reads ἐν τῷ δωδεκάτῳ μηνί ‘in the twelfth month’). The stark two-word report הֻכְּתָה הָעִיר (Hophal of נָכָה H5221 + BDB עִיר II H5892b, literally ‘the city has been struck down’; Swete LXX Ἑάλω ἡ πόλις ‘the city has been captured’) shatters every remaining illusion among the exiles."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EZK-33-P3",
+      "is_poetry": false,
+      "analytical": "Now [the] hand of YHWH had been upon [to] me in the evening before [the] coming of the fugitive, and he opened my mouth until [his] coming to me in the morning; and my mouth was opened, and I was no longer mute.",
+      "literary": "Now the hand of Yahweh had come upon me the evening before the fugitive arrived, and he opened my mouth by the time the man reached me in the morning; so my mouth was opened, and I was mute no longer.",
+      "dynamic": "Now Yahweh’s hand had already come upon me the evening before the survivor arrived, and he had opened my mouth before the man reached me in the morning. So my speech returned, and I was no longer silenced.",
+      "exegetical_note": "Directly fulfills the sign-act promise of 3:26–27 and 24:27: Yahweh’s ecstatic hand (יַד־יְהוָה, H3027 + H3068) came upon Ezekiel the evening prior and released his speech (Qal וַיִּפְתַּח followed by Niphal וַיִּפָּתַח, BDB פָּתַח I H6605a; Niphal נֶאֱלַמְתִּי from אָלַם H481, ‘be mute’, 9× OT / 3× EZK: 3:26; 24:27; 33:22; Swete LXX οὐ συνεσχέθη ἔτι). Preposition עַד (‘until/by the time of’) indicates that Ezekiel’s speech was already restored before the messenger arrived at dawn, proving his prophetic vindication. Followed by a Masoretic petuchah."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EZK-33-P4",
+      "is_poetry": false,
+      "analytical": "And [the] word of YHWH came to me, saying:",
+      "literary": "Then the word of Yahweh came to me, saying:",
+      "dynamic": "Then the word of Yahweh came to me:",
+      "exegetical_note": "Opens the first oracle delivered after Ezekiel’s muteness ends (H1697 + H3068, here pointed with full holem יְהֹוָה in WLC; Swete LXX καὶ ἐγενήθη λόγος Κυρίου πρὸς μὲ λέγων), confronting the arrogant claims of those left behind in the devastated Judean homeland (vv. 23–29)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EZK-33-P4",
+      "is_poetry": false,
+      "analytical": "“Son of man, [the] inhabitants of these ruins upon [the] soil [land] of Israel [are] speaking, saying, ‘One was Abraham, yet he possessed the land; and we [are] many—to us the land has been-given for a possession.’",
+      "literary": "“Son of man, the people living among these ruins on the soil of Israel keep saying, ‘Abraham was only one man, yet he took possession of the land; we are many, so surely the land has been granted to us as our possession.’",
+      "dynamic": "“Mortal, the people still living among the ruins in the land of Israel are boasting, ‘Abraham was only a single man, yet he took possession of this land. There are many of us, so this land has certainly been given to us to own.’",
+      "exegetical_note": "The only explicit mention of אַבְרָהָם (‘Abraham’, H85) in the entire book of Ezekiel. Those surviving in Judah’s ruins (הֶחֳרָבוֹת, H2723; compare 2 Kgs 25:12; Jer 40–43) twist the patriarchal promise into numerical entitlement (‘one’ אֶחָד vs. ‘many’ רַבִּים, BDB רַב I H7227a), claiming the land לְמוֹרָשָׁה (‘as a possession’, H4181, 9× OT / 7× EZK—echoing 11:15 and anticipating 36:2–5; Swete LXX εἰς κατάσχεσιν). They ignore that Abraham’s covenant inheritance was inseparable from faith and righteousness (Gen 15:6; 18:19; compare Matt 3:9; John 8:39). Followed by a Masoretic setumah."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EZK-33-P4",
+      "is_poetry": false,
+      "analytical": "Therefore say to them, ‘Thus says Lord YHWH: Upon the blood you eat, and your eyes you lift-up to your detestable-idols [dung-idols], and blood you shed—and the land will you possess?",
+      "literary": "Therefore tell them, ‘Thus says the Lord Yahweh: You eat flesh with its blood, lift your eyes to your detestable idols, and shed blood—should you then possess the land?",
+      "dynamic": "Therefore tell them, ‘This is what Sovereign Yahweh says: You eat meat before draining its blood, look in worship to your detestable idols, and shed innocent blood—and yet you expect to possess the land?",
+      "exegetical_note": "Compound divine title אֲדֹנָי יְהֹוִה (H136 + H3069), with two paseq strokes in Leningrad Codex (אָמַר ׀ אֲדֹנָי and הַדָּם ׀ תֹּאכֵלוּ). Exposes three grave Torah violations that forfeit any claim to Abraham’s land: eating עַל־הַדָּם (‘with/upon the blood’, forbidden in Lev 19:26; Gen 9:4; 1 Sam 14:32–34), lifting eyes to גִּלּוּלֵיכֶם (‘your detestable/dung-idols’, H1544, 48× OT / 39× EZK), and shedding blood. Major text-critical divergence in Swete LXX: Codex Vaticanus prints only διὰ τοῦτο εἰπὸν αὐτοῖς (‘therefore say to them’) and omits the entire remainder of v. 25 plus all of v. 26 (likely an early eye-skip to the matching speech intro at v. 27)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EZK-33-P4",
+      "is_poetry": false,
+      "analytical": "You have stood upon your sword, you have done abomination, and each-man [the] wife of his neighbor you have defiled—and the land will you possess?’",
+      "literary": "You take your stand upon your sword, engage in abominations, and each man among you defiles his neighbor’s wife—should you then possess the land?’",
+      "dynamic": "You put your trust in your swords, commit vile practices, and sleep with one another’s wives—and yet you expect to possess the land?’",
+      "exegetical_note": "Continues the rhetorical indictment (closing with a Masoretic setumah): relying on raw violence (עֲמַדְתֶּם עַל־חַרְבְּכֶם ‘you have taken your stand upon your sword’), committing תּוֹעֵבָה (‘abomination’, H8441), and adultery (טִמֵּאתֶם, BDB טָמֵא I H2930a + BDB רֵעַ II H7453). Notably, Leningrad Codex preserves the rare 2nd-person feminine plural form עֲשִׂיתֶן (‘you have done’, amid surrounding masculine plural verbs)—either inclusively implicating both men and women or reflecting a late/dialectal overlap in 2nd-plural verb endings. Textual witness: verse 26 is completely absent from Swete LXX (Codex Vaticanus), leaving an empty slot following the truncation in v. 25."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EZK-33-P4",
+      "is_poetry": false,
+      "analytical": "Thus you will say to them, ‘Thus says Lord YHWH: As I live, surely those who [are] in the ruins by the sword will fall, and whoever [is] upon [the] face of the open-field to the wild-beast I have given him to devour him, and those who [are] in the strongholds and in the caves by the pestilence will die!",
+      "literary": "Speak to them thus: ‘Thus says the Lord Yahweh: As I live, surely those dwelling in the ruins will fall by the sword, whoever roams the open field I have handed over to wild beasts to devour, and those hiding in strongholds and caves will die by plague!",
+      "dynamic": "Tell them this: ‘This is what Sovereign Yahweh says: As surely as I live, those hiding in the ruins will fall by the sword, those out in the open country I have handed over to wild animals to devour, and those holed up in strongholds and caves will die of plague!",
+      "exegetical_note": "Swete LXX resumes here (Τάδε λέγει κύριος Κύριος Ζῶ ἐγώ). Sealed under compound אֲדֹנָי יְהוִה (H136 + H3069) and emphatic oath formula חַי־אָנִי אִם־לֹא (‘As I live, surely...’), the verdict unleashes Ezekiel’s classic triad of covenant curses (sword, wild beasts, pestilence; cf. 5:17; 14:21; Lev 26:22–25) across every refuge: ruins (חֳרָבוֹת H2723), open fields (שָׂדֶה H7704), rocky strongholds (בַּמְּצָדוֹת, BDB מְצוּדָה II H4686b, ‘fastness/stronghold’, 19× OT / 1× EZK—distinct from BDB מְצוּדָה I H4686a ‘hunting net’, 4× OT / 3× EZK; Swete LXX ταῖς τετειχισμέναις), and caves (מְעָרוֹת H4631)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EZK-33-P4",
+      "is_poetry": false,
+      "analytical": "And I will make [give] the land a desolation and a devastation, and [the] pride of its strength will cease; and [the] mountains of Israel will be-desolated from there-being-no passerby.",
+      "literary": "I will turn the land into a desolation and a wasteland, and the proud boast of its strength will cease; the mountains of Israel will lie so desolate that no one passes through.",
+      "dynamic": "I will turn the land into a desolate wasteland, and the proud strength it boasted of will come to an end. The mountains of Israel will lie so empty that not a single traveler passes through.",
+      "exegetical_note": "Pairs Ezekiel’s signature alliterative devastation nouns שְׁמָמָה וּמְשַׁמָּה (‘a desolation and a devastation’, H8077 + H4923, the latter occurring 7× OT / 5× EZK: 5:15; 6:14; 33:28, 29; 35:3; Swete LXX simplifies to ἔρημον). The phrase גְּאוֹן עֻזָּהּ (‘the pride of its strength’, H1347 + H5797; Swete LXX ἡ ὕβρις τῆς ἰσχύος αὐτῆς) directly echoes Lev 26:19 and Ezek 24:21; 30:6, 18. The desolation of הָרֵי יִשְׂרָאֵל (‘the mountains of Israel’) sets up the great reversal promised in ch. 36."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EZK-33-P4",
+      "is_poetry": false,
+      "analytical": "And they will know that I [am] YHWH when I make [give] the land a desolation and a devastation because-of all their abominations which they have done.’",
+      "literary": "Then they will know that I am Yahweh when I turn the land into a desolation and a wasteland on account of all the abominations they have committed.’",
+      "dynamic": "Then they will know that I am Yahweh when I reduce the land to a desolate wasteland because of all the vile practices they have committed.’",
+      "exegetical_note": "Seals the oracle with Ezekiel’s signature recognition formula וְיָדְעוּ כִּי־אֲנִי יְהוָה (H3045 + H3068; Swete LXX καὶ γνώσονται ὅτι ἐγώ εἰμι Κύριος), repeating שְׁמָמָה וּמְשַׁמָּה (H8077 + H4923) from v. 28 and attributing the catastrophe squarely to their תּוֹעֲבֹתָם (‘abominations’, H8441). Followed by a Masoretic setumah."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "EZK-33-P5",
+      "is_poetry": false,
+      "analytical": "And you, son of man, [the] sons of your people [are] talking-together about you beside the walls and in [the] doorways of the houses, and one speaks with another, each-man with his brother, saying, ‘Come now and hear what the word [is] that goes-forth from with YHWH!’",
+      "literary": "As for you, son of man, your people are talking about you beside the walls and in the doorways of their houses, saying one to another, each to his brother, ‘Come along and hear what word is coming forth from Yahweh!’",
+      "dynamic": "As for you, mortal, your fellow Israelites are chattering about you along the walls and in the doorways of their homes. They say to one another, ‘Come on, let us go hear what message is coming from Yahweh!’",
+      "exegetical_note": "Captures the sudden irony of Ezekiel’s post-586 celebrity among the Babylonian exiles: now that Jerusalem has fallen just as he foretold, people gossip eagerly about him (Niphal reciprocal participle הַנִּדְבָּרִים ‘talking with one another’, דָּבַר H1696; compare Mal 3:16) beside walls (קִיר H7023) and doorways (פֶּתַח H6607). Contains the biblical hapax numeral חַד (‘one’, H2297, strictly 1× OT—an Aramaicized form of אֶחָד standing alongside standard אַחַד in וְדִבֶּר־חַד אֶת־אַחַד ‘and one speaks with another’; omitted in Swete LXX, which condenses to ἄνθρωπος τῷ ἀδελφῷ αὐτοῦ)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "EZK-33-P5",
+      "is_poetry": false,
+      "analytical": "And they come to you like [the] coming of a people, and they sit before you [as] my people, and they hear your words, yet them they will not do; for sensual-love [eager-flattery] with their mouth they [are] doing, [while] after their unjust-gain their heart [is] going!",
+      "literary": "They flock to you as crowds gather, sit before you as my people, and listen to your words, yet they refuse to put them into practice; with their mouths they express ardent devotion, while their hearts chase after unjust gain!",
+      "dynamic": "They crowd in to see you and sit right in front of you as my people. They listen to every word you speak, yet they refuse to act on it. Their mouths overflow with warm admiration, while their hearts are set on selfish profit!",
+      "exegetical_note": "Unmasks aesthetic religious spectatorship: the exiles assemble dutifully (כִּמְבוֹא־עָם ‘like the coming in of a crowd’, מָבוֹא H3996; sitting as עַמִּי ‘my people’—omitted in Swete LXX) and listen without obeying (compare Jas 1:22; Matt 7:26). Features the rare noun עֲגָבִים (‘sensual love / ardent professions’, H5690, occurring strictly 2× in the entire OT, exclusively in vv. 31–32; Swete LXX renders ψεῦδος ‘falsehood’, possibly reflecting a different Vorlage or interpretive gloss), contrasted sharply with בִּצְעָם (‘their unjust gain / greedy profit’, בֶּצַע H1215, 23× OT / 3× EZK; Swete LXX τῶν μιασμάτων ‘their pollutions’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "EZK-33-P5",
+      "is_poetry": false,
+      "analytical": "And behold-you to them [are] like a song [singer] of sensual-love, beautiful of voice and skilled-at playing-an-instrument; so they hear your words, yet doers of them they [are] not!",
+      "literary": "Look—to them you are merely a singer of love songs, gifted with a lovely voice and skillful on an instrument; they listen to your words, yet they never put them into practice!",
+      "dynamic": "In their eyes, you are merely an entertainer singing love songs—someone with a beautiful voice who plays an instrument skillfully. They enjoy listening to your words, yet they refuse to live by them!",
+      "exegetical_note": "Delivers one of the sharpest satires of religious entertainment in Scripture: הִנְּךָ (BDB הֵן II H2005 + 2ms suffix) compares the prophet to שִׁיר עֲגָבִים (‘a song [by metonymy, singer] of love songs’, שִׁיר H7892 + H5690, 2× OT), qualified by masculine constructs יְפֵה קוֹל (‘lovely of voice’, H3303 + H6963) and מֵטִב נַגֵּן (‘doing well at playing a stringed instrument’, Hiphil participle of BDB טוֹב I H2895 + Piel infinitive of נָגַן H5059, 15× OT / 1× EZK; compare 1 Sam 16:17). Swete LXX renders ὡς φωνὴ ψαλτηρίου ἡδυφώνου εὐαρμόστου (‘like the sound of a sweet-voiced, well-tuned harp’)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "EZK-33-P5",
+      "is_poetry": false,
+      "analytical": "Yet when it comes—behold, it [is] coming!—then they will know that a prophet has been in their midst.”",
+      "literary": "Yet when all this comes to pass—and look, it is surely coming!—then they will know that a prophet has been in their midst.”",
+      "dynamic": "Yet when all of this comes true—and make no mistake, it is already on the way!—then they will know that a prophet has truly been among them.”",
+      "exegetical_note": "Closes chapter 33 with an abrupt feminine singular suffix referring to the approaching fulfillment (וּבְבֹאָהּ הִנֵּה בָאָה ‘and when it comes—look, it is coming!’, בּוֹא H935; Swete LXX inserts ἐροῦσιν ‘they will say: Behold, it has come’), culminating in a pointed variation on the recognition formula: וְיָדְעוּ כִּי נָבִיא הָיָה בְתוֹכָם (‘then they will know that a prophet [נָבִיא H5030] has been in their midst’, directly echoing 2:5). Followed by a Masoretic setumah."
+    }
+  ]
+}

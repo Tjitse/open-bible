@@ -1,0 +1,224 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 51,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-51-P1",
+      "title": "Plea for Mercy and Full Confession of Sin",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "PSA-51-P2",
+      "title": "Prayer for Cleansing, Renewal, and a Steadfast Spirit",
+      "start_verse": 8,
+      "end_verse": 14
+    },
+    {
+      "id": "PSA-51-P3",
+      "title": "Vow of Praise and the Sacrifice of a Broken Spirit",
+      "start_verse": 15,
+      "end_verse": 19
+    },
+    {
+      "id": "PSA-51-P4",
+      "title": "Intercession for Zion and Restored Offerings",
+      "start_verse": 20,
+      "end_verse": 21
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-51-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster]. A psalm [melody] of David,",
+      "literary": "For the choirmaster. A psalm of David,",
+      "dynamic": "For the choir director. A psalm of David,",
+      "exegetical_note": "Masoretic paragraph start; MT 51:1 [EV heading, part 1] (first of two standalone prose superscription verses—MT 51:1–2—shifting English verse numbers by −2 throughout the psalm: MT 51:3–21 = EV 51:1–19; Swete 50:1–21 aligns 1:1 with MT). Opens the Book II Davidic collection (Psalms 51–72) within the Elohistic Psalter (0 occurrences of יְהוָה, 6 of אֱלֹהִים, and 1 of אֲדֹנָי in v. 17), containing 1 Masoretic Ketiv/Qere pair (v. 4) and Paul’s verbatim LXX citation in Rom 3:4 (v. 6). Swete 50:1 (Εἰς τὸ τέλος· ψαλμὸς τῷ Δαυείδ,) matches MT verbatim."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-51-P1",
+      "is_poetry": false,
+      "analytical": "at [the] coming to him of Nathan the prophet, after he had gone-in to Bathsheba.",
+      "literary": "when Nathan the prophet came to him after he had gone in to Bathsheba.",
+      "dynamic": "composed when the prophet Nathan confronted him after David had gone in to Bathsheba.",
+      "exegetical_note": "MT 51:2 [EV heading, part 2]; Swete 50:2 (ἐν τῷ ἐλθεῖν πρὸς αὐτὸν Ναθὰν τὸν προφήτην, ἡνίκα εἰσῆλθεν πρὸς Βηρσάβεε.). Second standalone prose superscription verse, anchoring the penitential prayer to Nathan’s confrontation of David over Bathsheba and Uriah (2 Sam 11–12). Note the poignant Hebrew wordplay on verb בּוֹא (‘come / go in,’ H935): Nathan ‘came’ (בְּבוֹא) to David after David ‘had gone in’ (בָּא, standard Hebrew idiom for sexual relations) to בַּת־שָׁבַע (‘Bathsheba,’ H1339)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-51-P1",
+      "is_poetry": true,
+      "analytical": "Be-gracious-to me, God, according-to your steadfast-love;\naccording-to [the] abundance of your compassions, blot-out my transgressions.",
+      "literary": "Show me grace, God, in keeping with your steadfast love;\nout of your abundant compassion, erase my transgressions.",
+      "dynamic": "Be gracious to me, God, by your unfailing love;\nbecause of your deep compassion, wipe away my rebellion.",
+      "exegetical_note": "MT 51:3 [EV 51:1]; Swete 50:3 (Ἐλέησόν με, ὁ θεός, κατὰ τὸ μέγα ἔλεός σου, καὶ κατὰ τὸ πλῆθος τῶν οἰκτιρμῶν σου ἐξάλειψον τὸ ἀνόμημά μου·). Appeals directly to God’s Exodus 34:6–7 covenant character—pairing Qal imperative חָנֵּנִי (BDB חָנַן I, ‘be gracious to me,’ H2603), חַסְדֶּךָ (‘your steadfast love,’ H2617), and intensive plural רַחֲמֶיךָ (‘your compassions, tender mercies,’ H7356). Imperative מְחֵה (BDB מָחָה I, ‘wipe out, blot out,’ H4229, like wiping ink from a scroll, cf. Exod 32:32; Isa 43:25) begins the classic Exodus 34:7 triad of sin terms across vv. 3–4: פֶּשַׁע (‘transgression/rebellion,’ H6588), עָוֺן (‘iniquity/guilt,’ H5771), and חַטָּאת (‘sin,’ H2403)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-51-P1",
+      "is_poetry": true,
+      "analytical": "Multiply [thoroughly] wash me from my iniquity,\nand from my sin purify [cleanse] me.",
+      "literary": "Wash me through and through from my iniquity,\nand purify me from my sin.",
+      "dynamic": "Scrub me completely clean of my guilt,\nand leave me spotless, free from my sin.",
+      "exegetical_note": "MT 51:4 [EV 51:2]; Swete 50:4 (ἐπὶ πλεῖον πλῦνόν με ἀπὸ τῆς ἀνομίας μου, καὶ ἀπὸ τῆς ἁμαρτίας μου καθάρισόν με.). Contains the sole Masoretic Ketiv/Qere pair in Psalm 51: Ketiv הרבה (Hiphil infinitive absolute הַרְבֵּה used adverbially, ‘abundantly/thoroughly’) vs. Qere הֶרֶב (apocopated Hiphil imperative 2ms of רָבָה, ‘multiply [doing]’ = ‘thoroughly,’ H7235, coordinated with the following imperative; primary tiers follow Qere, and both yield the identical adverbial force). Piel כַּבְּסֵנִי (כָּבַס, ‘tread/scrub/launder garments,’ H3526) depicts vigorous fuller’s scrubbing, paired with priestly Piel טַהֲרֵנִי (טָהֵר, ‘declare/make clean,’ H2891)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-51-P1",
+      "is_poetry": true,
+      "analytical": "For my transgressions I myself know,\nand my sin [is] before me continually.",
+      "literary": "For I myself am keenly aware of my transgressions,\nand my sin stands constantly in my sight.",
+      "dynamic": "For I fully recognize my rebellion,\nand my sin stays constantly in front of me.",
+      "exegetical_note": "MT 51:5 [EV 51:3]; Swete 50:5 (ὅτι τὴν ἀνομίαν μου ἐγὼ γινώσκω, καὶ ἡ ἁμαρτία μου ἐνώπιόν μού ἐστιν διὰ παντός.). Emphatic independent pronoun אֲנִי (‘I myself,’ H589) signals unreserved personal ownership of guilt (contrast Nathan’s confrontation in 2 Sam 12:13): פְשָׁעַי (‘my transgressions,’ plural; Swete singular τὴν ἀνομίαν μου) and חַטָּאתִי (‘my sin’) confront David נֶגְדִּי תָמִיד (‘before me continually,’ echoing Ps 50:8’s phrase in penitential inversion)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-51-P1",
+      "is_poetry": true,
+      "analytical": "Against you, you alone, I have sinned,\nand the evil in your eyes I have done,\nso-that you may be-just in your speaking,\n[and] be-clear [blameless] in your judging.",
+      "literary": "It is against you, and you alone, that I have sinned;\nwhat is evil before your eyes I have carried out.\nThus you prove wholly just when you pronounce sentence,\nand spotless whenever you pass judgment.",
+      "dynamic": "You alone are the one I have sinned against,\nand I did what is wicked right before your eyes;\nso the verdict you speak is entirely just,\nand your judgment stands beyond reproach.",
+      "exegetical_note": "MT 51:6 [EV 51:4]; Swete 50:6 (σοὶ μόνῳ ἥμαρτον, καὶ τὸ πονηρὸν ἐνώπιον σοῦ ἐποίησα· ὅπως ἄν δικαιωθῇς ἐν τοῖς λόγοις σου, καὶ νικήσῃς ἐν τῷ κρίνεσθαί σε.). WLC marks a paseq after לְבַדְּךָ. Emphatic לְךָ לְבַדְּךָ חָטָאתִי (‘Against you, you alone, I have sinned,’ echoing David’s confession חָטָאתִי לַיהוָה in 2 Sam 12:13) does not deny grievous harm to Uriah and Bathsheba, but confesses that every human transgression is ultimately treason against the Holy God (and הָרַע בְּעֵינֶיךָ directly echoes 2 Sam 12:9). Purpose/result clause לְמַעַן pairs Qal תִּצְדַּק (‘be just/right,’ צָדַק H6663) with Qal תִּזְכֶּה (‘be clear, pure, blameless,’ זָכָה H2135, which in Aramaic also means ‘prevail/win a lawsuit’—hence Swete νικήσῃς). Note two key MT-vs-LXX shifts: WLC points בְּדָבְרֶךָ as singular Qal infinitive construct (‘in your speaking’) vs. Swete plural noun ἐν τοῖς λόγοις σου (‘in your words’), and MT active infinitive בְשָׁפְטֶךָ (‘when you judge’) vs. Swete passive/middle ἐν τῷ κρίνεσθαί σε (‘when you are judged / enter judgment’). Paul quotes Swete 50:6 directly in Rom 3:4 (SR: Ὅπως ἂν δικαιωθῇς ἐν τοῖς λόγοις σου, καὶ νικήσεις ἐν τῷ κρίνεσθαί σε; note Swete aorist subjunctive νικήσῃς vs. SR future indicative νικήσεις)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-51-P1",
+      "is_poetry": true,
+      "analytical": "Behold, in iniquity I was brought-forth [born],\nand in sin my mother conceived me.",
+      "literary": "Look—in iniquity I was formed in birth,\nand my mother conceived me amid sin.",
+      "dynamic": "Indeed, I was born already entangled in guilt,\nconceived by my mother within sin.",
+      "exegetical_note": "MT 51:7 [EV 51:5]; Swete 50:7 (ἰδοὺ γὰρ ἐν ἀνομίαις συνελήμφθην, καὶ ἐν ἁμαρτίαις ἐκίσσησέν με ἡ μήτηρ μου.). Traces David’s transgression back to the root of human brokenness rather than offering an excuse: Polal חוֹלָלְתִּי (חוּל, ‘be brought forth in labor/birth,’ H2342, cf. Job 15:7; Prov 8:24–25) pairs with Piel יֶחֱמַתְנִי (יָחַם, ‘conceive,’ H3179). Far from stigmatizing marital conception itself, the poetic parallelism confesses that David’s moral corruption runs deeper than isolated deeds—all the way to the very beginning of his existence (cf. Ps 58:4)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-51-P2",
+      "is_poetry": true,
+      "analytical": "Behold, truth [faithfulness] you desire [delight] in the inward-parts,\nand in [the] hidden-place wisdom you make me know.",
+      "literary": "See how you desire faithfulness in the hidden depths,\nand in the secret chamber of my being you teach me wisdom.",
+      "dynamic": "Yet you desire honesty deep within the inner self,\nand in the secret places of my heart you teach me wisdom.",
+      "exegetical_note": "MT 51:8 [EV 51:6]; Swete 50:8 (ἰδοὺ γὰρ ἀλήθειαν ἠγάπησας, τὰ ἄδηλα καὶ τὰ κρύφια τῆς σοφίας σου ἐδήλωσάς μοι.). Balances v. 7 with a second הֵן (‘Behold,’ H2005): God delights in אֱמֶת (‘truth, inward faithfulness/integrity,’ H571) inside בַטֻּחוֹת (‘the inward, covered parts,’ טֻחָה H2910, occurring only here and Job 38:36) and סָתֻם (‘the hidden recess,’ Qal passive participle of סָתַם, H5640). Note Swete 50:8 links בַטֻּחוֹת וּבְסָתֻם together as direct objects of colon 2 (‘the hidden and secret things of your wisdom you showed me’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-51-P2",
+      "is_poetry": true,
+      "analytical": "Un-sin [purify] me with hyssop, and I shall be-clean;\nwash me, and more-than snow I shall become-white.",
+      "literary": "Purify me with hyssop, that I may be made clean;\nwash me thoroughly, till I outshine the snow.",
+      "dynamic": "Sprinkle me clean of sin with hyssop, and I will be pure;\nwash me thoroughly, brighter and purer than fresh snow.",
+      "exegetical_note": "MT 51:9 [EV 51:7]; Swete 50:9 (ῥαντιεῖς με ὑσσώπῳ καὶ καθαρισθήσομαι, πλυνεῖς με καὶ ὑπὲρ χιόνα λευκανθήσομαι.). Privative Piel תְּחַטְּאֵנִי (חָטָא, ‘de-sin, purify from sin-defilement,’ H2398) paired with בְאֵזוֹב (‘with hyssop,’ אֵזוֹב H231; Swete ῥαντιεῖς ‘you will sprinkle’) evokes the Torah purification rites for severe ritual defilement (Lev 14:4–7, 49–52; Num 19:18–19) and Passover blood-application (Exod 12:22)—now asking God himself to act as purifying priest! Colon 2 repeats fuller’s verb כָּבַס (v. 4) and culminates in Hiphil אַלְבִּין (לָבַן, ‘grow white,’ H3835; cf. Isa 1:18)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-51-P2",
+      "is_poetry": true,
+      "analytical": "Cause me to hear exultation and gladness;\nlet [the] bones you have crushed rejoice.",
+      "literary": "Fill my ears with sounds of exultation and delight;\nlet the bones you crushed dance again.",
+      "dynamic": "Let me hear the sound of joy and celebration again;\nlet the very bones you crushed dance with delight.",
+      "exegetical_note": "MT 51:10 [EV 51:8]; Swete 50:10 (ἀκουτιεῖς με ἀγαλλίασιν καὶ εὐφροσύνην· ἀγαλλιάσονται ὀστᾶ τεταπεινωμένα.). Hiphil תַּשְׁמִיעֵנִי (‘cause me to hear,’ שָׁמַע H8085) longs for the spoken word of divine pardon that restores שָׂשׂוֹן וְשִׂמְחָה (‘exultation and gladness,’ H8342 + H8057). Vivid somatic imagery of עֲצָמוֹת דִּכִּיתָ (‘bones you have crushed,’ Piel דָּכָה H1794; cf. Ps 32:3–4; 38:4) foreshadows the Niphal participle וְנִדְכֶּה (‘crushed/humbled heart’) in v. 19."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-51-P2",
+      "is_poetry": true,
+      "analytical": "Hide your face from my sins,\nand all my iniquities blot-out.",
+      "literary": "Turn away your gaze from my sins,\nand erase every one of my iniquities.",
+      "dynamic": "Look away from my sins,\nand wipe out every trace of my guilt.",
+      "exegetical_note": "MT 51:11 [EV 51:9]; Swete 50:11 (ἀπόστρεψον τὸ πρόσωπόν σου ἀπὸ τῶν ἁμαρτιῶν μου, καὶ πάσας τὰς ἀνομίας μου ἐξάλειψον.). Striking reversal of standard lament imagery: whereas psalmists normally beg God not to hide his face from them, David begs God to hide his face (Hiphil הַסְתֵּר, סָתַר H5641) specifically מֵחֲטָאָי (‘from my sins’)—and repeats v. 3’s scribal verb מְחֵה (‘blot out’) over כָּל־עֲוֺנֹתַי (‘all my iniquities’)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-51-P2",
+      "is_poetry": true,
+      "analytical": "A clean heart create for me, God,\nand a steadfast spirit renew in my inward-part.",
+      "literary": "God, create for me a pure heart,\nand renew a resolute spirit inside me.",
+      "dynamic": "God, create a fresh, pure heart for me,\nand renew a loyal, steady spirit deep inside me.",
+      "exegetical_note": "MT 51:12 [EV 51:10]; Swete 50:12 (καρδίαν καθαρὰν κτίσον ἐν ἐμοί, ὁ θεός, καὶ πνεῦμα εὐθὲς ἐνκαίνισον ἐν τοῖς ἐγκάτοις μου.). Theological summit of Psalm 51: Qal imperative בְּרָא (BDB בָּרָא I, ‘create,’ H1254—used exclusively of sovereign divine creation in the OT, beginning at Gen 1:1; Swete κτίσον) confesses that moral renewal requires nothing less than a new act of creation (anticipating Jer 31:33; Ezek 36:26). Note MT’s preposition לִי (‘for me,’ vs. Swete ἐν ἐμοί ‘in me’). Colon 2 pairs Niphal participle נָכוֹן (כּוּן, ‘firm, steadfast, rightly fixed,’ H3559; Swete εὐθές ‘upright’) with Piel חַדֵּשׁ (חָדַשׁ, ‘renew,’ H2318) בְּקִרְבִּי (‘in my inward part,’ H7130)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-51-P2",
+      "is_poetry": true,
+      "analytical": "Do not cast me away from before your face,\nand [the] Spirit of your holiness do not take from me.",
+      "literary": "Do not banish me from your presence,\nand do not withdraw your Holy Spirit from me.",
+      "dynamic": "Do not drive me away from your presence,\nand never take your Holy Spirit away from me.",
+      "exegetical_note": "MT 51:13 [EV 51:11]; Swete 50:13 (μὴ ἀπορρίψῃς με ἀπὸ τοῦ προσώπου σου, καὶ τὸ πνεῦμα τὸ ἅγιόν σου μὴ ἀντανέλῃς ἀπ᾽ ἐμοῦ.). Pleads against the fate of King Saul, from whom the Spirit of Yahweh departed (1 Sam 16:14). Construct רוּחַ קָדְשְׁךָ (‘the Spirit of your holiness / your Holy Spirit,’ H7307 + H6944) occurs only three times in the entire Old Testament (here and Isa 63:10, 11), anchoring the three consecutive רוּחַ (‘spirit/Spirit’) verses in vv. 12–14."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-51-P2",
+      "is_poetry": true,
+      "analytical": "Restore to me [the] exultation of your salvation,\nand [with] a willing [noble] spirit sustain me.",
+      "literary": "Give back to me the gladness of your deliverance,\nand sustain me with a willing, generous spirit.",
+      "dynamic": "Bring back to me the joy of your rescue,\nand steady me with a willing, eager spirit.",
+      "exegetical_note": "MT 51:14 [EV 51:12]; Swete 50:14 (ἀπόδος μοι τὴν ἀγαλλίασιν τοῦ σωτηρίου σου, καὶ πνεύματι ἡγεμονικῷ στήρισόν με.). Emphatic Hiphil imperative הָשִׁיבָה (שׁוּב, ‘bring back, restore,’ H7725) asks for שְׂשׂוֹן יִשְׁעֶךָ (‘the exultation of your salvation,’ H8342 + H3468). Adjective נְדִיבָה (נָדִיב, ‘willing, generous, noble, princely,’ H5081; Swete ἡγεμονικῷ ‘guiding/princely’) qualifies רוּחַ (‘spirit’); verb תִסְמְכֵנִי (סָמַךְ, ‘sustain, uphold,’ H5564) may be parsed either as 2ms addressing God (‘sustain me with a willing spirit,’ the OSHB tag and Swete στήρισόν με) or as 3fs jussive with feminine רוּחַ as subject (‘let a willing spirit sustain me’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-51-P3",
+      "is_poetry": true,
+      "analytical": "I will teach transgressors your ways,\nand sinners unto you shall return.",
+      "literary": "Then I will teach rebels your ways,\nand sinners shall turn back to you.",
+      "dynamic": "Then I will teach rebellious people your ways,\nand sinners will turn back to you.",
+      "exegetical_note": "MT 51:15 [EV 51:13]; Swete 50:15 (διδάξω ἀνόμους τὰς ὁδούς σου, καὶ ἀσεβεῖς ἐπὶ σὲ ἐπιστρέψουσιν.). Piel cohortative אֲלַמְּדָה (‘Let me / Then I will teach,’ לָמַד H3925) vows that pardoned experience will become pastoral testimony to פֹשְׁעִים (‘transgressors/rebels,’ פָּשַׁע H6586) and חַטָּאִים (‘sinners,’ H2400), drawing them back (יָשׁוּבוּ, שׁוּב H7725—the classic Hebrew verb of repentance) to God."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-51-P3",
+      "is_poetry": true,
+      "analytical": "Deliver me from bloodguilt [bloods], God, God of my salvation;\nmy tongue will ring-out-in-joy [of] your righteousness.",
+      "literary": "Rescue me from bloodguilt, God, the God who saves me,\nand my tongue will ring with praise for your righteousness.",
+      "dynamic": "Free me from the guilt of bloodshed, God—the God who rescues me—\nand my tongue will sing out loud about your righteousness.",
+      "exegetical_note": "MT 51:16 [EV 51:14]; Swete 50:16 (ῥῦσαί με ἐξ αἱμάτων, ὁ θεὸς ὁ θεὸς τῆς σωτηρίας μου· ἀγαλλιάσεται ἡ γλῶσσά μου τὴν δικαιοσύνην σου,). WLC marks a paseq after מִדָּמִים. Plural מִדָּמִים (‘from bloods,’ דָּם H1818) regularly denotes bloodguilt for violent death (cf. Exod 22:1; 2 Sam 16:7–8—poignantly echoing Uriah’s murder in 2 Sam 11–12; alternatively ‘from bloody death’). Piel תְּרַנֵּן (BDB רָנַן, ‘give a ringing cry of joy, sing aloud,’ H7442) acclaims צִדְקָתֶךָ (‘your saving righteousness,’ H6666). Note that Swete 50:16–17 pulls v. 17’s vocative אֲדֹנָי (κύριε) onto the close of v. 16."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-51-P3",
+      "is_poetry": true,
+      "analytical": "Lord, my lips open,\nand my mouth shall declare your praise!",
+      "literary": "Unseal my lips, Lord,\nthat my mouth may voice your praise!",
+      "dynamic": "Lord, set my lips free to speak,\nand my mouth will tell of your praise!",
+      "exegetical_note": "MT 51:17 [EV 51:15]; Swete 50:17 (κύριε. τὰ χείλη μου ἀνοίξεις, καὶ τὸ στόμα μου ἀναγγελεῖ τὴν αἴνεσίν σου.). Sole occurrence of reverential divine title אֲדֹנָי (H136, locked ‘Lord’ across all tiers) in Psalm 51. Yiqtol תִּפְתָּח (פָּתַח, ‘open,’ H6605) carries precative force (‘O Lord, open my lips!’)—confessing that even worthy praise (תְּהִלָּתֶךָ, H8416) is a gift unlocked by divine pardon. This verse became the traditional opening invocation of the Jewish Amidah prayer and Christian daily liturgy."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-51-P3",
+      "is_poetry": true,
+      "analytical": "For you do not delight-in sacrifice, or I would give [it];\nburnt-offering you are not pleased-with.",
+      "literary": "For you take no delight in sacrifice, or else I would bring it;\nin burnt offerings you find no pleasure.",
+      "dynamic": "For you do not desire an animal sacrifice, or I would gladly bring one;\nyou are not won over by burnt offerings.",
+      "exegetical_note": "MT 51:18 [EV 51:16]; Swete 50:18 (ὅτι εἰ ἠθέλησας θυσίαν, ἔδωκα ἄν· ὁλοκαυτώματα οὐκ εὐδοκήσεις.). WLC marks a paseq after כִּי. In the Torah, deliberate adultery and murder carried no prescribed animal sacrifice (Num 15:30–31), and—echoing Psalm 50 (and 1 Sam 15:22; Ps 40:7; Hos 6:6)—external ritual without inward contrition cannot appease God. Cohortative וְאֶתֵּנָה (נָתַן, H5414) carries compressed contrary-to-fact force (‘or else I would give it,’ captured cleanly by Swete ἔδωκα ἄν)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "PSA-51-P3",
+      "is_poetry": true,
+      "analytical": "[The] sacrifices of God [are] a broken spirit;\na broken and crushed heart, God, you will not despise.",
+      "literary": "The sacrifices God accepts are a shattered spirit;\na broken and humbled heart, God, you will never spurn.",
+      "dynamic": "The sacrifice God truly values is a broken spirit;\nGod, you will never turn away a crushed and humble heart.",
+      "exegetical_note": "MT 51:19 [EV 51:17]; Swete 50:19 (θυσία τῷ θεῷ πνεῦμα συντετριμμένον, καρδίαν συντετριμμένην καὶ τεταπεινωμένην ὁ θεὸς οὐκ ἐξουθενώσει.). Plural construct זִבְחֵי אֱלֹהִים (‘the sacrifices of God’—equaling all altar offerings combined!) is equated with a singular רוּחַ נִשְׁבָּרָה (‘a broken/shattered spirit,’ Niphal שָׁבַר H7665) and לֵב־נִשְׁבָּר וְנִדְכֶּה (‘a broken and crushed/contrite heart,’ Niphal דָּכָה H1794, echoing v. 10’s עֲצָמוֹת דִּכִּיתָ; cf. Ps 34:19; Isa 57:15; 66:2). Litotes לֹא תִבְזֶה (בָּזָה, ‘you will not despise,’ H959) assures warm divine welcome for genuine repentance."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "PSA-51-P4",
+      "is_poetry": true,
+      "analytical": "Do-good in your favor [unto] Zion;\nbuild [the] walls of Jerusalem!",
+      "literary": "In your good pleasure, show favor to Zion;\nraise up the walls of Jerusalem!",
+      "dynamic": "In your gracious favor, bring blessing to Zion;\nrebuild Jerusalem’s walls!",
+      "exegetical_note": "MT 51:20 [EV 51:18]; Swete 50:20 (ἀγάθυνον, Κύριε, ἐν τῇ εὐδοκίᾳ σου τὴν Σιών, καὶ οἰκοδομηθήτω τὰ τείχη Ἰερουσαλήμ.). Expands personal repentance into royal-communal intercession for the covenant city (note Swete inserts Κύριε and turns תִּבְנֶה into passive imperative οἰκοδομηθήτω). Yiqtol תִּבְנֶה (בָּנָה, ‘build / rebuild,’ H1129) fits either David’s unfinished fortification of newly captured Jerusalem (2 Sam 5:9; 1 Kgs 3:1; 11:27) or liturgical adaptation by exilic/post-exilic worshippers praying after the city’s destruction in 586 BCE."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "PSA-51-P4",
+      "is_poetry": true,
+      "analytical": "Then you will delight-in sacrifices of righteousness, burnt-offering and whole-offering;\nthen they will offer-up upon your altar young-bulls.",
+      "literary": "Then you shall delight in righteous sacrifices, in burnt offering and whole offering;\nthen young bulls shall be offered upon your altar.",
+      "dynamic": "Then you will delight in right and proper sacrifices—burnt offerings and whole offerings;\nthen young bulls will be offered upon your altar.",
+      "exegetical_note": "MT 51:21 [EV 51:19]; Swete 50:21 (τότε εὐδοκήσεις θυσίαν δικαιοσύνης, ἀναφορὰν καὶ ὁλοκαυτώματα· τότε ἀνοίσουσιν ἐπὶ τὸ θυσιαστήριόν σου μόσχους.). Directly harmonizes with v. 18 (לֹא־תַחְפֹּץ → אָז תַּחְפֹּץ ‘then you will delight in’): when worship springs from a purified, broken heart (v. 19), ritual sacrifice is restored as זִבְחֵי־צֶדֶק (‘sacrifices of righteousness / right sacrifices,’ cf. Deut 33:19; Ps 4:6). Noun כָלִיל (‘whole offering, holocaust,’ H3632, cf. Deut 33:10; 1 Sam 7:9) reinforces עוֹלָה (‘burnt offering’), culminating in Hiphil יַעֲלוּ (‘they will cause to ascend / offer up,’ עָלָה H5927) פָרִים (‘young bulls,’ H6499) upon God’s altar."
+    }
+  ]
+}

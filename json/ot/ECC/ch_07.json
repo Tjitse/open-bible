@@ -1,0 +1,290 @@
+{
+  "book_code": "ECC",
+  "book_name": "Ecclesiastes",
+  "chapter": 7,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "ECC-07-P1",
+      "title": "Proverbs of Mourning, Wisdom, and Patience",
+      "start_verse": 1,
+      "end_verse": 12
+    },
+    {
+      "id": "ECC-07-P2",
+      "title": "God’s Sovereign Work and the Limits of Righteousness",
+      "start_verse": 13,
+      "end_verse": 22
+    },
+    {
+      "id": "ECC-07-P3",
+      "title": "The Elusive Quest for Wisdom and Humanity’s Schemes",
+      "start_verse": 23,
+      "end_verse": 29
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "ECC-07-P1",
+      "is_poetry": true,
+      "analytical": "Better [good] [is] [a] name than good oil,\nand [the] day of death than [the] day of one’s being-born.",
+      "literary": "Better a good name than choice oil,\nand the day of death than the day of birth.",
+      "dynamic": "A good reputation is worth more than costly perfume,\nand the day of death surpasses the day of birth.",
+      "exegetical_note": "Masoretic chapter start (sole paragraph break in ch. 7; 29 verses—12 poetic verses in 7:1–12 followed by 17 prose verses in 7:13–29—330 WLC tokens, 1 Masoretic Ketiv/Qere pair at v. 22, 5 occurrences of אֱלֹהִים H430 [4 articular, 1 anarthrous at v. 18], 2 occurrences of הֶבֶל H1892 [vv. 6, 15], zero occurrences of the Tetragrammaton). Critical Swete LXX shift: because Swete Ecc.7:1 absorbs MT 6:11b–12, every verse of MT chapter 7 (7:1–29) corresponds to Swete Ecc.7:2–30 (here MT 7:1 = Swete Ecc.7:2: Ἀγαθὸν ὄνομα ὑπὲρ ἔλαιον ἀγαθόν, καὶ ἡμέρα τοῦ θανάτου ὑπὲρ ἡμέραν γεννήσεως). Among the Dead Sea Scrolls, early Hasmonean 4Q109 (4QQohᵃ, ~175–150 BCE, DJD XVI) preserves portions of 7:1–6 (continuing from 6:12), 7:7–10, and 7:19–20; no Qumran witness survives for 7:11–18 or 7:21–29. Opens the 12-verse ‘Better-Than’ (Ṭôb) Proverbial Poem (7:1–12) with dazzling Hebrew paronomasia—טוֹב שֵׁם מִשֶּׁמֶן טוֹב (ṭôb šēm miššemen ṭôb, ‘name’ H8034 vs. ‘oil/ointment’ H8081)—paired with a startling second line contrasting the day of death with Niphal infinitive הִוָּלְדוֹ (‘his being born,’ יָלַד H3205): only at death is a reputation sealed and mortal toil finished."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "ECC-07-P1",
+      "is_poetry": true,
+      "analytical": "Better [good] to go to [a] house of mourning\nthan to go to [a] house of feasting [drinking],\nbecause that [is] [the] end of every human,\nand the living will-lay [give] [it] to his heart.",
+      "literary": "Better to enter a house of mourning\nthan to go to a banquet hall;\nfor that is the end of every mortal,\nand the living will set it upon his heart.",
+      "dynamic": "It is better to visit a house in mourning\nthan to attend a house of feasting,\nfor death is the destiny waiting for every person,\nand the living should take that truth to heart.",
+      "exegetical_note": "MT 7:2 = Swete LXX Ecc.7:3 (ἀγαθὸν πορευθῆναι εἰς οἶκον πένθους ἢ ὅτι πορευθῆναι εἰς οἶκον πότου, καθότι τοῦτο τέλος παντὸς ἀνθρώπου, καὶ ὁ ζῶν δώσει ἀγαθὸν εἰς καρδίαν αὐτοῦ—Swete explicitly supplies ἀγαθόν as object of δώσει). Extant in 4Q109 (6:12–7:6). Contrasts בֵּית־אֵבֶל (‘house of mourning,’ בַּיִת H1004 + אֵבֶל H60) with בֵּית מִשְׁתֶּה (‘house of drinking/feasting,’ מִשְׁתֶּה H4960). Late Hebrew סוֹף (‘end,’ H5490; cf. 3:11; 12:13) grounds the proverb in sober awareness of mortality: הַחַי (‘the living,’ חַי H2416) gains moral clarity when facing the end."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "ECC-07-P1",
+      "is_poetry": true,
+      "analytical": "Better [good] [is] sorrow [vexation] than laughter,\nfor by sadness [badness] of face [the] heart becomes-good.",
+      "literary": "Better is grief than laughter,\nfor through a sober face the heart grows well.",
+      "dynamic": "Sorrow is better than laughter,\nfor a solemn face can do the heart real good.",
+      "exegetical_note": "MT 7:3 = Swete LXX Ecc.7:4 (ἀγαθὸν θυμὸς ὑπὲρ γέλωτα, ὅτι ἐν κακίᾳ προσώπου ἀγαθυνθήσεται, dropping the closing subject ‘heart’). Extant in 4Q109 (6:12–7:6). Here כַּעַס (H3708; contrast ‘anger’ in v. 9) signifies sober grief or gravity, set over against שְׂחֹק (‘laughter,’ H7814; cf. 2:2; 7:6). Line 2 hinges on an ironic Hebrew paradox: בְרֹעַ פָּנִים (‘by badness/sadness of face,’ רֹעַ H7455, cf. Neh 2:2) produces יִיטַב לֵב (‘a heart becomes good/improved/glad,’ יָטַב H3190)—serious reflection matures the inner self."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "ECC-07-P1",
+      "is_poetry": true,
+      "analytical": "[The] heart of [the] wise [is] in [the] house of mourning,\nbut [the] heart of fools [is] in [the] house of mirth [joy].",
+      "literary": "The heart of the wise stays in the house of mourning,\nthe heart of fools in the house of revelry.",
+      "dynamic": "The minds of the wise dwell on the house of mourning,\nwhile the minds of fools linger in the house of merriment.",
+      "exegetical_note": "MT 7:4 = Swete LXX Ecc.7:5 (καρδία σοφῶν ἐν οἴκῳ πένθους, καὶ καρδία ἀφρόνων ἐν οἴκῳ εὐφροσύνης). Extant in 4Q109 (6:12–7:6). Tight 4-beat|4-beat antithetic bicolon echoing v. 2’s בֵּית אֵבֶל (‘house of mourning’) and contrasting חֲכָמִים (‘wise,’ H2450) with כְּסִילִים (‘fools,’ H3684). Whereas Qoheleth commends God-given שִׂמְחָה (‘joy,’ H8057) in 5:19 and 8:15, here בֵּית שִׂמְחָה depicts mindless, escapist carousing that refuses to face mortality."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "ECC-07-P1",
+      "is_poetry": true,
+      "analytical": "Better [good] to hear [the] rebuke of [a] wise-person\nthan [for] [a] person [to be] hearing [the] song of fools.",
+      "literary": "Better to hear the rebuke of the wise\nthan to be the one hearing a fool’s song.",
+      "dynamic": "It is far better to listen to the rebuke of someone wise\nthan to sit listening to the hollow songs of fools.",
+      "exegetical_note": "MT 7:5 = Swete LXX Ecc.7:6 (ἀγαθὸν τὸ ἀκοῦσαι ἐπιτίμησιν σοφοῦ ὑπὲρ ἄνδρα ἀκούοντα ᾆσμα ἀφρόνων). Extant in 4Q109 (6:12–7:6). Echoes traditional wisdom’s high esteem for constructive correction (גַּעֲרָה ‘rebuke,’ H1606; cf. Prov 13:1; 17:10), juxtaposing Qal infinitive לִשְׁמֹעַ (‘to hear,’ שָׁמַע H8085) with Qal participle שֹׁמֵעַ (‘hearing’) in condensed comparative syntax (‘better to hear ... than a man hearing the song of fools,’ שִׁיר H7892)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "ECC-07-P1",
+      "is_poetry": true,
+      "analytical": "For like [the] sound of the thorns under the pot,\nso [is] [the] laughter of the fool;\nand also this [is] vapor.",
+      "literary": "Like the snap of burning thorns under a kettle,\nso goes the laughter of a fool;\nthis too is vapor.",
+      "dynamic": "For a fool’s laughter is like thorns crackling under a cooking pot—\nloud for a moment and gone in a flash;\nthis, too, is fleeting vapor.",
+      "exegetical_note": "MT 7:6 = Swete LXX Ecc.7:7 (ὡς φωνὴ ἀκανθῶν ὑπὸ τὸν λέβητα, οὕτως γέλως τῶν ἀφρόνων· καί γε τοῦτο ματαιότης). Final verse in the 6:12–7:6 extant range of 4Q109 (4QQohᵃ, DJD XVI). Features one of the sharpest acoustic puns in Biblical Hebrew: plural הַסִּירִים (homograph סִיר II, H5518b, ‘thorns/brambles’—dry brushwood that flares up noisily and dies to ash before heating the cauldron) directly under singular הַסִּיר (homograph סִיר I, H5518a, ‘cooking pot/kettle’). Even the Hebrew sibilants (sîrîm ... sîr ... śĕḥōq ... kĕsîl) mimic crackling brushwood. Contains the 1st of 2 occurrences of הֶבֶל (‘vapor,’ H1892) in ch. 7 (alongside v. 15)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "ECC-07-P1",
+      "is_poetry": true,
+      "analytical": "Surely extortion [oppression] makes-foolish [a] wise-person,\nand [a] bribe [gift] destroys the heart.",
+      "literary": "Surely extortion makes a fool of the wise,\nand a bribe destroys the heart.",
+      "dynamic": "Extortion can turn even a wise person senseless,\nand taking a bribe clouds the mind.",
+      "exegetical_note": "MT 7:7 = Swete LXX Ecc.7:8 (ὅτι ἡ συκοφαντία περιφέρει σοφὸν καὶ ἀπόλλυσι τὴν καρδίαν εὐγενείας αὐτοῦ). First verse in the 7:7–10 extant range of 4Q109 (DJD XVI). Polel yiqtol יְהוֹלֵל derives from הָלַל II (H1984b; BDB groups Poel ‘make foolish,’ Qal ‘be boastful,’ and Poal ‘be mad’ alongside Piel ‘praise’ under הָלַל II, cognate with הוֹלֵלוֹת ‘madness’ in 1:17; 7:25; Swete περιφέρει ‘bewilders’—distinct from הָלַל I ‘shine’). In line 2, masculine Piel yiqtol וִיאַבֵּד (אָבַד H6, ‘destroys/corrupts’) precedes its feminine subject מַתָּנָה (‘gift/bribe,’ H4979; standard Hebrew agreement when the verb precedes the subject; cf. Exod 23:8; Deut 16:19). Swete LXX misread מַתָּנָה as a genitive modifying לֵב (‘the heart of his nobility’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "ECC-07-P1",
+      "is_poetry": true,
+      "analytical": "Better [good] [is] [the] end of [a] matter than its beginning;\nbetter [good] [is] [one] long of spirit than [one] lofty of spirit.",
+      "literary": "Better a matter’s close than its opening;\nbetter a patient spirit than a lofty one.",
+      "dynamic": "How something finishes matters more than how it starts,\nand a steady spirit outweighs an arrogant one.",
+      "exegetical_note": "MT 7:8 = Swete LXX Ecc.7:9 (ἀγαθὴ ἐσχάτη λόγων ὑπὲρ ἀρχὴν αὐτοῦ, ἀγαθὸν μακρόθυμος ὑπὲρ ὑψηλὸν πνεύματι). Extant in 4Q109 (7:7–10). Balanced double טוֹב (‘better-than’) bicolon contrasting אַחֲרִית (‘end/outcome,’ H319) with רֵאשִׁית (‘beginning,’ H7225; echoing v. 1’s death-over-birth paradox), and אֶרֶךְ־רוּחַ (‘long of spirit,’ i.e., patient, H750 + H7307, paralleling Prov 14:29 אֶרֶךְ אַפַּיִם) with גְּבַהּ־רוּחַ (‘high/lofty of spirit,’ i.e., arrogant/impatient, H1362 + H7307; cf. Prov 16:18)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "ECC-07-P1",
+      "is_poetry": true,
+      "analytical": "Do not be-hasty in your spirit to become-angry,\nfor anger in [the] bosom of fools rests [lodges].",
+      "literary": "Do not rush in spirit toward anger,\nfor anger makes its home in the bosom of fools.",
+      "dynamic": "Do not let your spirit flare up quickly in anger,\nfor anger settles right inside the chest of fools.",
+      "exegetical_note": "MT 7:9 = Swete LXX Ecc.7:10 (μὴ σπεύσῃς ἐν πνεύματί σου τοῦ θυμοῦσθαι, ὅτι θυμὸς ἐν κόλπῳ ἀφρόνων ἀναπαύσεται). Extant in 4Q109 (7:7–10). Reuses Piel jussive אַל־תְּבַהֵל from 5:1 (‘do not be hasty,’ בָּהַל H926), linking back to v. 8’s ‘spirit’ (רוּחַ H7307). Here כַּעַס (H3708, paired with cognate Qal infinitive לִכְעוֹס H3707) shifts from the reflective sorrow of v. 3 to hot irritation/anger that makes its home (יָנוּחַ, נוּחַ H5117, ‘rests/lodges’) in the bosom (בְּחֵיק, חֵיק H2436, ‘bosom/lap’) of fools."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "ECC-07-P1",
+      "is_poetry": true,
+      "analytical": "Do not say, “Why was-it that the former days were better than these?”\nFor not from wisdom have you asked concerning this.",
+      "literary": "Do not say, “How is it that bygone days outshone these?”\nFor it is not out of wisdom that you pose such a question.",
+      "dynamic": "Do not ask, “Why were the old days so much better than today?”\nFor that is not a wise question to ask.",
+      "exegetical_note": "MT 7:10 = Swete LXX Ecc.7:11 (μὴ εἴπῃς Τί ἐγένετο ὅτι αἱ ἡμέραι αἱ πρότεραι ἦσαν ἀγαθαὶ ὑπὲρ ταύτας; ὅτι οὐκ ἐν σοφίᾳ ἐπηρώτησας περὶ τούτου). Final verse in the 7:7–10 extant range of 4Q109 (4QQohᵃ, DJD XVI). Punctures nostalgic mythmaking about a golden age: מֶה הָיָה שֶׁ־ (‘how did it happen that / why was it that’) introduces a lament that ignores 1:9–11 (nothing is new under the sun) and lacks true חָכְמָה (‘wisdom,’ H2451). Line break aligns cleanly with the Masoretic atnah after מֵאֵלֶּה."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "ECC-07-P1",
+      "is_poetry": true,
+      "analytical": "Good [is] wisdom with an inheritance,\nand [an] advantage [surplus] to those-seeing the sun.",
+      "literary": "Good is wisdom paired with an inheritance,\nan advantage for those who see the sun.",
+      "dynamic": "Wisdom is a fine thing alongside an inheritance,\nand a real advantage for everyone living under the sun.",
+      "exegetical_note": "MT 7:11 = Swete LXX Ecc.7:12 (ἀγαθὴ σοφία μετὰ κληρονομίας καὶ περισσεία τοῖς θεωροῦσιν τὸν ἥλιον). No Qumran witness survives for 7:11–18. Preposition עִם (H5973) in טוֹבָה חָכְמָה עִם־נַחֲלָה can denote either accompaniment (‘good together with an inheritance,’ matching Swete μετὰ κληρονομίας) or comparison (‘as good as an inheritance,’ cf. 2:16). Line 2 pairs יֹתֵר (‘advantage/surplus,’ H3148) with the poetic phrase לְרֹאֵי הַשָּׁמֶשׁ (‘to those who see the sun,’ i.e., the living; cf. 6:5; 11:7)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "ECC-07-P1",
+      "is_poetry": true,
+      "analytical": "For in [the] shelter [shadow] of wisdom [is] as in [the] shelter [shadow] of silver,\nbut [the] gain [surplus] of knowledge [is]: wisdom keeps-alive its possessor.",
+      "literary": "For shelter under wisdom is like shelter under silver,\nyet knowledge holds this edge: wisdom keeps its owner alive.",
+      "dynamic": "For wisdom offers shelter just as money offers shelter,\nbut the advantage of knowledge is that wisdom preserves the life of the one who has it.",
+      "exegetical_note": "MT 7:12 = Swete LXX Ecc.7:13 (ὅτι ἐν σκιᾷ αὐτῆς ἡ σοφία ὡς σκιὰ ἀργυρίου, καὶ περισσεία γνώσεως τῆς σοφίας ζωοποιήσει τὸν παρ᾽ αὐτῆς). Closes the 12-verse ‘Better-Than’ (Ṭôb) Proverbial Poem (7:1–12). Line 1 employs the Hebrew idiom of repeated בְּ for equivalence (בְּצֵל הַחָכְמָה בְּצֵל הַכָּסֶף, literally ‘in the shade of wisdom, in the shade of money’—comparing both to protective shade, צֵל H6738; contrast fleeting ‘shadow’ in 6:12!). Line 2 delivers the decisive edge using locked Leitwort יִתְרוֹן (‘gain/surplus,’ H3504) and Piel yiqtol תְּחַיֶּה (חָיָה H2421, ‘keeps alive/preserves the life of’) governing plural-of-ownership בְעָלֶיהָ (‘its possessor,’ H1167)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "ECC-07-P2",
+      "is_poetry": false,
+      "analytical": "Consider [see] the work of God: for who is-able to make-straight that which he has-made-crooked?",
+      "literary": "Look upon the work of God: who has power to straighten what he has made crooked?",
+      "dynamic": "Look closely at what God does: who can straighten out what he has bent crooked?",
+      "exegetical_note": "MT 7:13 = Swete LXX Ecc.7:14 (ἴδε τὰ ποιήματα τοῦ θεοῦ· ὅτι τίς δυνήσεται κοσμῆσαι ὃν ἂν ὁ θεὸς διαστρέψῃ αὐτόν;). Transitions from the proverbial poem (7:1–12) back to philosophical theological prose (7:13–29) and introduces the 1st of 5 occurrences of אֱלֹהִים (H430) in ch. 7 (articular הָאֱלֹהִים). Directly sharpens the maxim of 1:15: whereas 1:15 used a passive participle (‘what is crooked cannot become straight’), here God himself is the active subject of Piel qatal עִוְּתוֹ (‘what he has made crooked,’ עָוַת H5791) over against Piel infinitive לְתַקֵּן (‘make straight,’ תָּקַן H8626)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "ECC-07-P2",
+      "is_poetry": false,
+      "analytical": "In [a] day of prosperity [good] be in good [joyful], and in [a] day of adversity [evil] consider [see]: also this alongside that God has made, for [the] purpose that humankind should not find-out anything after him.",
+      "literary": "On a day of prosperity, rejoice; on a day of adversity, reflect: God has set this beside that, so no human being can find out what follows after him.",
+      "dynamic": "When times are good, enjoy the good; when times of adversity come, stop and reflect: God has crafted both good days and hard days side by side, so that no human being can predict what lies ahead.",
+      "exegetical_note": "MT 7:14 = Swete LXX Ecc.7:15 (ἐν ἡμέρᾳ ἀγαθωσύνης ζῆθι ἐν ἀγαθῷ, καὶ ἴδε ἐν ἡμέρᾳ κακίας. ἴδε καί γε σὺν τούτῳ συμφώνως τοῦτο ἐποίησεν ὁ θεὸς περὶ λαλιᾶς, ἵνα μὴ εὕρῃ ὁ ἄνθρωπος ὀπίσω αὐτοῦ οὐδέν). Echoes Job 2:10’s acceptance of both good (טוֹבָה H2896) and calamity (רָעָה H7451) from God’s sovereign hand. Preposition לְעֻמַּת (עֻמָּה H5980, ‘side by side with / corresponding to’; cf. 5:15) portrays prosperity and adversity as deliberately paired by articular הָאֱלֹהִים (‘God,’ H430). Purpose clause עַל־דִּבְרַת שֶׁלֹּא (דִּבְרָה H1700; cf. 3:18; 8:2) culminates in יִמְצָא ... אַחֲרָיו מְאוּמָה (‘cannot find out anything after him,’ i.e., what the future holds after him, or alternatively ‘cannot find any fault behind God’)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "ECC-07-P2",
+      "is_poetry": false,
+      "analytical": "All [of it] I have-seen in [the] days of my vapor: there-is [a] righteous-person perishing in his righteousness, and there-is [a] wicked-person prolonging [his life] in his wickedness.",
+      "literary": "I have seen everything in my vaporous days: there is a righteous person who perishes in his righteousness, and there is a wicked person who prolongs his life in his wickedness.",
+      "dynamic": "In the fleeting vapor of my days I have seen it all: a righteous person perishing in spite of their righteousness, and a wicked person living a long life in spite of their wickedness.",
+      "exegetical_note": "MT 7:15 = Swete LXX Ecc.7:16 (Τὰ πάντα εἶδον ἐν ἡμέραις ματαιότητός μου· ἔστιν δίκαιος ἀπολλύμενος ἐν δικαίῳ αὐτοῦ, καὶ ἔστιν ἀσεβὴς μένων ἐν κακίᾳ αὐτοῦ). Contains the 2nd of 2 occurrences of הֶבֶל (‘vapor,’ H1892) in ch. 7 (בִּימֵי הֶבְלִי, ‘in the days of my vapor/fleeting life’; cf. 6:12; 9:9). Confronts rigid mechanical retribution theology head-on: preposition בְּ in בְּצִדְקוֹ (‘in/despite his righteousness,’ צֶדֶק H6664) and בְּרָעָתוֹ (‘in/despite his wickedness,’ רָעָה H7451) conveys both accompaniment and bitter concession. Hiphil participle מַאֲרִיךְ (אָרַךְ H748, ‘prolonging [days],’ elliptical as in 8:12; explicit in 8:13) sharpens the scandal."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "ECC-07-P2",
+      "is_poetry": false,
+      "analytical": "Do not be righteous exceedingly, and do not make-yourself-wise overmuch; why should you ruin-yourself [be-desolated]?",
+      "literary": "Do not be righteous to excess, nor play the sage overmuch; why undo yourself?",
+      "dynamic": "Do not be excessively righteous, and do not act overly wise; why bring ruin upon yourself?",
+      "exegetical_note": "MT 7:16 = Swete LXX Ecc.7:17 (μὴ γίνου δίκαιος πολὺ μηδὲ σοφίζου περισσά, μή ποτε ἐκπλαγῇς). Famous exegetical crux that must be read strictly in tandem with vv. 15, 17, and 18. Qoheleth does not counsel moral mediocrity, but exposes the lethal peril of self-righteous presumption and pretentious wisdom—captured precisely by Hithpael jussive אַל־תִּתְחַכַּם (חָכַם H2449, reflexive/estimative ‘play the sage / show yourself overly wise’) paired with צַדִּיק הַרְבֵּה (‘overly righteous,’ H6662 + H7235)—imagining that meticulous piety or cleverness can control God or guarantee protection from v. 15’s anomalies. Closing Hithpolel yiqtol תִּשּׁוֹמֵם (assimilated from תִּתְשׁוֹמֵם, שָׁמֵם H8074; Swete ἐκπλαγῇς ‘be astounded/dismayed’) means ‘bring desolation/ruin upon yourself.’"
+    },
+    {
+      "verse": 17,
+      "pericope_id": "ECC-07-P2",
+      "is_poetry": false,
+      "analytical": "Do not act-wickedly exceedingly, and do not be [a] fool; why should you die in not your time?",
+      "literary": "Do not be wicked to excess, and do not become a fool; why die when it is not your time?",
+      "dynamic": "Do not be excessively wicked either, and do not play the fool; why die before your time?",
+      "exegetical_note": "MT 7:17 = Swete LXX Ecc.7:18 (μὴ ἀσεβήσῃς πολὺ καὶ μὴ γίνου σκληρός, ἵνα μὴ ἀποθάνῃς ἐν οὐ καιρῷ σου—notice Swete reads σκληρός ‘stubborn/hard’ for MT סָכָל ‘fool,’ H5530). Balances v. 16 against the opposite cynical extreme: acknowledging that human sinfulness is universal (v. 20) is no license for reckless wickedness (אַל־תִּרְשַׁע הַרְבֵּה, רָשַׁע H7561, mirroring v. 16’s adverb הַרְבֵּה), which invites premature ruin (בְּלֹא עִתֶּךָ, literally ‘in not your time,’ cf. Job 22:16; Prov 10:27)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "ECC-07-P2",
+      "is_poetry": false,
+      "analytical": "Good [it is] that you take-hold of this, and also from that do not let-go your hand; for [one] fearing God will-come-forth [through/with] all of them.",
+      "literary": "Well it is to grip the one without letting go of the other; the one who fears God will come out clear of them all.",
+      "dynamic": "It is best to hold firmly to one warning without letting go of the other, for the person who reveres God will avoid both extremes.",
+      "exegetical_note": "MT 7:18 = Swete LXX Ecc.7:19 (ἀγαθὸν τὸ ἀντέχεσθαί σε ἐν τούτῳ, καί γε ἀπὸ τούτου μὴ μιάνῃς τὴν χεῖρά σου, ὅτι φοβουμένοις τὸν θεὸν ἐξελεύσεται τὰ πάντα—where μὴ μιάνῃς ‘do not defile’ reflects a graphical misreading of MT אַל־תַּנַּח ‘do not let go/drop,’ Hiphil jussive of נוּחַ/יָנַח H3240). Holds both warnings of vv. 16 and 17 in disciplined tension (‘this ... and that’). Sole anarthrous occurrence of אֱלֹהִים (‘God,’ H430) in ch. 7, in construct יְרֵא אֱלֹהִים (‘one who fears God,’ יָרֵא H3373). Idiomatic יֵצֵא אֶת־כֻּלָּם (יָצָא H3318 + כֹּל H3605) means either ‘comes safely out from / avoids both extremes’ or (akin to later Hebrew יָצָא יְדֵי חוֹבָתוֹ) ‘succeeds in / fulfills them all.’"
+    },
+    {
+      "verse": 19,
+      "pericope_id": "ECC-07-P2",
+      "is_poetry": false,
+      "analytical": "Wisdom gives-strength to the wise-person more than ten rulers who are in the city.",
+      "literary": "Wisdom gives the wise greater strength than ten rulers seated in a city.",
+      "dynamic": "Wisdom gives a wise person more strength than ten powerful rulers inside a city.",
+      "exegetical_note": "MT 7:19 = Swete LXX Ecc.7:20 (Ἡ σοφία βοηθήσει τῷ σοφῷ ὑπὲρ δέκα ἐξουσιάζοντας τοὺς ὄντας ἐν τῇ πόλει—Swete renders ‘will help,’ likely reading תַּעֲזֹר for MT תָּעֹז). First of the final two verses extant in Qumran manuscript 4Q109 (4QQohᵃ, preserving 7:19–20, DJD XVI). Qal yiqtol תָּעֹז (עָזַז H5810, ‘makes strong/gives strength to’) contrasts articular הַחָכְמָה (‘wisdom,’ H2451) with ten שַׁלִּיטִים (Aramaizing adjective/noun שַׁלִּיט H7989, ‘rulers/officials/governors,’ cf. 8:8; 10:5): even amid life’s uncertainties, wisdom remains genuinely potent."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "ECC-07-P2",
+      "is_poetry": false,
+      "analytical": "Surely [for] [a] human there-is-not righteous on the earth who does good and does not sin.",
+      "literary": "No righteous person exists on earth who does good without sinning.",
+      "dynamic": "Indeed, no one on earth is so righteous that they always do good and never sin.",
+      "exegetical_note": "MT 7:20 = Swete LXX Ecc.7:21 (ὅτι ἄνθρωπος οὐκ ἔστιν δίκαιος ἐν τῇ γῇ, ὃς ποιήσει ἀγαθὸν καὶ οὐχ ἁμαρτήσεται). Final verse extant in Qumran manuscript 4Q109 (4QQohᵃ, 7:19–20, DJD XVI); no Qumran witness survives for 7:21–12:14. Fronts אָדָם (‘human,’ H120) before negative existential אֵין for solemn emphasis, echoing Solomon’s temple dedication prayer in 1 Kgs 8:46 (כִּי אֵין אָדָם אֲשֶׁר לֹא־יֶחֱטָא; cf. Ps 14:3; 143:2; Rom 3:10–12) and explaining why v. 16’s claim to flawless righteousness is illusory."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "ECC-07-P2",
+      "is_poetry": false,
+      "analytical": "Also to all the words that they speak do not give your heart, so that you may not hear your servant cursing you;",
+      "literary": "Do not lend your heart to every word people speak, or you may hear your own servant cursing you;",
+      "dynamic": "Do not take to heart everything people say about you, or you might overhear your own servant cursing you;",
+      "exegetical_note": "MT 7:21 = Swete LXX Ecc.7:22 (καί γε εἰς πάντας λόγους οὓς λαλήσουσιν ἀσεβεῖς μὴ θῇς καρδίαν σου, ὅπως μὴ ἀκούσῃς τοῦ δούλου σου καταρωμένου σε—notice Swete supplies ἀσεβεῖς ‘ungodly people’ as explicit subject of impersonal Hebrew Piel yiqtol יְדַבֵּרוּ ‘which they speak’). Practical corollary to v. 20’s universal human imperfection: wise forbearance refuses to eavesdrop on every stray remark (אַל־תִּתֵּן לִבֶּךָ, ‘do not set your heart on’) lest one hear Piel participle מְקַלְלֶךָ (‘cursing/reviling you,’ קָלַל H7043)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "ECC-07-P2",
+      "is_poetry": false,
+      "analytical": "for also many times your heart knows that also you yourself have-cursed others.",
+      "literary": "for in your own heart you know how often you too have cursed others.",
+      "dynamic": "for in your own heart you know very well that many times you have cursed others yourself.",
+      "exegetical_note": "MT 7:22 = Swete LXX Ecc.7:23 (ὅτι πλειστάκις πονηρεύσεταί σε καὶ καθόδους πολλὰς κακώσει καρδία σου, ὅτι ὡς καί γε σὺ κατηράσω ἑτέρους—Swete paraphrases/double-renders יָדַע as if from רָעַע ‘will harm/afflict’). Masoretic Ketiv/Qere #1 of 1 in ch. 7: Ketiv writes short/dialectal 2ms pronoun את (אַתְּ, cf. Num 11:15; Deut 5:27), whereas Masoretic Qere reads standard masculine singular אַתָּה (‘you,’ H859); primary text follows Qere. Fronts פְּעָמִים רַבּוֹת (‘many times,’ פַּעַם H6471) for wry psychological candor, illustrating v. 20 in everyday speech."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "ECC-07-P3",
+      "is_poetry": false,
+      "analytical": "All this I have-tested by wisdom; I said, “I will-become-wise!”—but it [she] [was] far from me.",
+      "literary": "All of this I put to the proof with wisdom. I said, “I will become wise”—yet it kept its distance from me.",
+      "dynamic": "All of this I put to the test with wisdom. I told myself, “I am determined to be wise”—yet true wisdom stayed far out of my reach.",
+      "exegetical_note": "MT 7:23 = Swete LXX Ecc.7:24 + 7:25a: Swete Ecc.7:24 ends at Πάντα ταῦτα ἐπείρασα ἐν σοφίᾳ. εἶπα Σοφισθήσομαι· and shifts the closing clause וְהִיא רְחוֹקָה מִמֶּנִּי (‘but it/she was far from me,’ רָחוֹק H7350) to open Swete Ecc.7:25 (καὶ αὕτη ἐμακρύνθη ἀπ᾽ ἐμοῦ). Piel qatal נִסִּיתִי (נָסָה H5254, ‘tested/proved’; cf. 2:1) pairs with Qal cohortative אֶחְכָּמָה (חָכַם H2449, ‘let me become wise / I am determined to be wise’). Feminine pronoun הִיא refers back to feminine חָכְמָה (‘wisdom,’ H2451): ultimate comprehension eludes even the wisest seeker (cf. Job 28:12–23)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "ECC-07-P3",
+      "is_poetry": false,
+      "analytical": "Far-off [is] what has-been, and deep, exceedingly deep—who can-find it?",
+      "literary": "What has been lies far away, deep beyond depth—who can uncover it?",
+      "dynamic": "Whatever exists lies far beyond us, deep, unfathomably deep—who can ever figure it out?",
+      "exegetical_note": "MT 7:24 = Swete LXX Ecc.7:25b (μακρὰν ὑπὲρ ὃ ἦν, καὶ βαθὺ βάθος, τίς εὑρήσει αὐτό;, preceded in Swete 7:25a by MT 7:23b). Picks up רָחוֹק (‘far off,’ H7350) from v. 23 and intensifies it with the emphatic reduplication וְעָמֹק עָמֹק (‘deep, very deep,’ עָמֹק H6013, separated by a paseq in WLC). Relative מַה־שֶּׁהָיָה (‘what has been / whatever exists,’ echoing 1:9; 3:15; 6:10) names the totality of reality under God’s governance, capped by the rhetorical question מִי יִמְצָאֶנּוּ (‘who can find/fathom it?’—initiating an 8-fold recurrence of verb מָצָא ‘find’ across vv. 24–29: 1× v. 24, 1× v. 26, 2× v. 27, 3× v. 28, 1× v. 29!)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "ECC-07-P3",
+      "is_poetry": false,
+      "analytical": "I turned-around—I and my heart—to know and to explore and to seek wisdom and [the] reckoning [sum], and to know wickedness [as] folly and foolishness [as] madness.",
+      "literary": "I set myself—my very heart—to know, to search, and to track down wisdom and the reckoning of things, and to recognize wickedness as folly and foolishness as madness.",
+      "dynamic": "So I turned my mind to investigating, exploring, and searching out wisdom and the scheme of things, and to understanding the folly of wickedness and the madness of foolishness.",
+      "exegetical_note": "MT 7:25 = Swete LXX Ecc.7:26 (ἐκύκλωσα ἐγώ, καὶ ἡ καρδία μου τοῦ γνῶναι καὶ τοῦ κατασκέψασθαι καὶ ζητῆσαι σοφίαν καὶ ψῆφον, καὶ τοῦ γνῶναι ἀσεβοῦς ἀφροσύνην καὶ ὀχληρίαν καὶ περιφοράν). Unusual coordination סַבּוֹתִי אֲנִי וְלִבִּי (‘I turned around—I and my heart,’ סָבַב H5437; cf. 2:20) combines three verbs of inquiry (דַּעַת ‘know,’ תּוּר ‘explore,’ בַּקֵּשׁ ‘seek’). Introduces Late Hebrew חֶשְׁבּוֹן (H2808, ‘reckoning, sum, rationale, explanation’—occurring only 3 times in the Old Testament, exclusively in Ecclesiastes: 7:25, 27; 9:10; Swete ψῆφον here, λογισμόν in v. 27). The closing four nouns (רֶשַׁע כֶּסֶל וְהַסִּכְלוּת הוֹלֵלוֹת, H7562 + H3689 + H5531 + H1947) can be read as two appositional pairs (‘wickedness is folly, and foolishness is madness’) or a fourfold list of moral irrationality."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "ECC-07-P3",
+      "is_poetry": false,
+      "analytical": "And finding [am] I more-bitter than death the woman who—she [is] snares, and dragnets [is] her heart, fetters [are] her hands; [one] good before God will-escape from her, but [a] sinner will-be-captured by her.",
+      "literary": "And I find her more bitter than death—the woman who is snares, her heart dragnets, her hands fetters. The one who is good before God escapes her, yet the sinner is seized by her.",
+      "dynamic": "And I discovered something more bitter than death: the woman who is a trap, whose heart is a snare and a dragnet, and whose hands are chains. The one who pleases God escapes her grip, while the sinner is caught by her.",
+      "exegetical_note": "MT 7:26 = Swete LXX Ecc.7:27 (καὶ εὑρίσκω ἐγὼ αὐτήν, καὶ ἐρῶ πικρότερον ὑπὲρ θάνατον· σὺν τὴν γυναῖκα ἥτις ἐστὶν θήρευμα, καὶ σαγῆναι καρδία αὐτῆς, δεσμὸς εἰς χεῖρας αὐτῆς· ἀγαθὸς πρὸ προσώπου τοῦ θεοῦ ἐξαιρεθήσεται ἀπ᾽ αὐτῆς, καὶ ἁμαρτάνων συλλημφθήσεται ἐν αὐτῇ—again displaying Swete’s Aquilanic σὺν + accusative for אֶת־הָאִשָּׁה). Syntactically, the defining relative clause אֲשֶׁר־הִיא (‘the woman who is...’) specifies a predatory seductress or personified Lady Folly (strongly echoing Prov 5:3–5; 7:21–27; 9:13–18), NOT women in general. Three vivid capture metaphors pile up: מְצוֹדִים (H4685, ‘hunter’s snares/traps,’ Swete θήρευμα—distinct from siege-works), חֲרָמִים (homograph חֵרֶם II, H2764b, ‘fishing dragnets,’ Swete σαγῆναι—completely distinct from homograph חֵרֶם I ‘devoted thing/ban’!), and אֲסוּרִים (אֵסוּר H612, ‘fetters/chains’). Reprises the contrast of 2:26 between טוֹב לִפְנֵי הָאֱלֹהִים (‘pleasing before God,’ articular H430) and חוֹטֵא (‘sinner,’ H2398)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "ECC-07-P3",
+      "is_poetry": false,
+      "analytical": "“See, this I have-found,” says Qoheleth [the-Assembler], “[adding] one to one to find [the] reckoning [sum],",
+      "literary": "“Look—this I have found,” says Qoheleth, “setting one thing beside another to reach the reckoning,",
+      "dynamic": "“Look, here is what I have found,” says the Teacher, “by weighing one thing against another to discover the sum of things—",
+      "exegetical_note": "MT 7:27 = Swete LXX Ecc.7:28 (ἴδε τοῦτο εὗρον, εἶπεν ὁ ἐκκλησιαστής, μία τῇ μιᾷ, τοῦ εὑρεῖν λογισμόν). Famous grammatical feature: MT vocalizes a feminine singular verb אָמְרָה (אָמַר H559, ‘she said’) before קֹהֶלֶת (H6953, its sole appearance in chs. 2–11), whereas 1:2 and 12:8 use masculine אָמַר and 12:8 explicitly attaches the definite article הַקּוֹהֶלֶת (‘the Assembler’). Nearly all philologists—corroborated by Swete LXX masculine articular ὁ ἐκκλησιαστής—recognize an early scribal word-division shift from אמר הקהלת (‘says the Qoheleth’) to אמרה קהלת (‘says Qoheleth’), preserved in MT because קֹהֶלֶת itself has a grammatically feminine participial ending. Idiomatic אַחַת לְאַחַת (‘one [thing] to one,’ feminine abstract) depicts methodical accounting to reach חֶשְׁבּוֹן (‘the sum/rationale,’ H2808, echoing v. 25)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "ECC-07-P3",
+      "is_poetry": false,
+      "analytical": "which still my soul has-sought yet I have not found: one human [man] out of [a] thousand I have-found, but [a] woman among all these I have not found.",
+      "literary": "what my soul kept seeking yet did not find: one man out of a thousand I found, yet among all these I found no woman.",
+      "dynamic": "something my soul has searched for again and again without finding: I found one upright man in a thousand, yet not a single woman among all those.",
+      "exegetical_note": "MT 7:28 = Swete LXX Ecc.7:29 (ὃν ἐπεζήτησεν ἡ ψυχή μου, καὶ οὐχ εὗρον· καὶ ἄνθρωπον ἕνα ἀπὸ χιλίων εὗρον, καὶ γυναῖκα ἐν πᾶσι τούτοις οὐχ εὗρον). Continues the direct speech of v. 27 with triple repetition of מָצָאתִי (‘I found,’ מָצָא H4672). The notoriously provocative ratio—אָדָם אֶחָד מֵאֶלֶף (‘one man/human out of a thousand’) versus וְאִשָּׁה בְכָל־אֵלֶּה לֹא מָצָאתִי (‘but a woman among all these I have not found’)—has yielded three primary readings among interpreters: (1) a grim Solomonic royal-harem allusion (cf. 1 Kgs 11:3’s thousand wives and concubines); (2) an ironic citation of conventional ancient Near Eastern skepticism that Qoheleth immediately corrects in v. 29 by indicting humanity as a whole; or (3) a hyperbolic wisdom idiom (‘hardly one in a thousand—virtually none,’ cf. Job 9:3; 33:23) extending v. 20’s verdict on universal human frailty."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "ECC-07-P3",
+      "is_poetry": false,
+      "analytical": "Only, see this I have-found: that God made humankind upright [straight], but they have-sought many schemes [devices].”",
+      "literary": "Only this I found: God made humankind upright, yet they went searching for many contrivances.”",
+      "dynamic": "Only this one truth have I discovered: God made human beings upright, yet they have gone chasing after countless crooked schemes.”",
+      "exegetical_note": "MT 7:29 = Swete LXX Ecc.7:30a (πλὴν ἴδε τοῦτο εὗρον ὃ ἐποίησεν ὁ θεὸς σὺν τὸν ἄνθρωπον εὐθῆ· καὶ αὐτοὶ ἐζήτησαν λογισμοὺς πολλούς—the final 30th verse of Swete ch. 7, dropped from naive 29-verse alignments due to the 6:12 = Ecc.7:1 shift, and also appending MT 8:1a at its close!). Again displays Swete’s Aquilanic σὺν τὸν ἄνθρωπον for אֶת־הָאָדָם. Concludes the entire inquiry of 7:23–29 with a sweeping theological diagnosis: articular הָאֱלֹהִים (‘God,’ H430, 5th of 5 occurrences in ch. 7) created collective הָאָדָם (‘humankind,’ embracing both men and women, resumed by plural וְהֵמָּה ‘but they’) יָשָׁר (‘straight/upright,’ H3477; cf. Gen 1:26–31). Devastating wordplay links חִשְּׁבֹנוֹת רַבִּים (‘many schemes/contrivances,’ plural of חִשָּׁבוֹן H2810, occurring elsewhere only in 2 Chr 26:15 of war engines) directly back to the singular חֶשְׁבּוֹן (‘sum/rationale,’ H2808) Qoheleth sought in vv. 25 and 27."
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "book_code": "JER",
+  "book_name": "Jeremiah",
+  "chapter": 44,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "JER-44-P1",
+      "title": "Yahweh Indicts the Judeans in Egypt for Repeating Judah’s Idolatry",
+      "start_verse": 1,
+      "end_verse": 14
+    },
+    {
+      "id": "JER-44-P2",
+      "title": "The People Defiantly Vow to Worship the Queen of Heaven",
+      "start_verse": 15,
+      "end_verse": 19
+    },
+    {
+      "id": "JER-44-P3",
+      "title": "Jeremiah Answers: Idolatry Caused Judah’s Ruin",
+      "start_verse": 20,
+      "end_verse": 23
+    },
+    {
+      "id": "JER-44-P4",
+      "title": "Yahweh’s Oath of Judgment and the Sign of Pharaoh Hophra",
+      "start_verse": 24,
+      "end_verse": 30
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "JER-44-P1",
+      "is_poetry": false,
+      "analytical": "The word which came to Jeremiah concerning all the Judeans who-were-dwelling in [the] land of Egypt—those dwelling in Migdol, and in Tahpanhes, and in Noph, and in [the] land of Pathros—saying:",
+      "literary": "The word delivered to Jeremiah regarding all the Judeans residing in Egypt—those making their homes in Migdol, Tahpanhes, Memphis, and the land of Pathros:",
+      "dynamic": "This is the message that came to Jeremiah for all the Judeans living across Egypt—in Migdol, Tahpanhes, Memphis, and the southern region of Pathros:",
+      "exegetical_note": "Preceded and followed by Masoretic setumah breaks, introduces Jeremiah’s final recorded public oracle, now addressing an already dispersed Egyptian diaspora (MT ch. 44 = Swete LXX Jer.51:1–30). Maps four Judean communities running north to south: מִגְדֹּל (‘Migdol’, H4024b, 6× OT [Exod 14:2; Num 33:7; here; 46:14; Ezek 29:10; 30:6], northeastern frontier watchtower), תַּחְפַּנְחֵס (‘Tahpanhes’, H8471, eastern Delta), נֹף (‘Noph’ = Memphis, H5297, 7× OT, 4× in Jeremiah [2:16; here; 46:14, 19], Lower Egypt’s ancient capital—omitted by Swete LXX Jer.51:1!), and אֶרֶץ פַּתְרוֹס (‘the land of Pathros’, H6624, 5× OT, 2× in Jeremiah [here and v. 15], Egyptian pꜣ-tꜣ-rsy ‘the Southland’, Upper Egypt; Swete LXX Παθούρης)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "JER-44-P1",
+      "is_poetry": false,
+      "analytical": "“Thus says YHWH of hosts, God of Israel: You yourselves have seen all the disaster which I brought upon Jerusalem and upon all [the] cities of Judah; and behold them, a ruin this day, and there-is-not in them an inhabitant,",
+      "literary": "“Thus says Yahweh of hosts, the God of Israel: You yourselves witnessed every disaster I brought upon Jerusalem and every town of Judah. Today they stand in ruins, emptied of every inhabitant,",
+      "dynamic": "“This is what Yahweh of armies, the God of Israel, says: You saw with your own eyes all the disaster I brought on Jerusalem and every town in Judah. Today they lie in ruins, completely deserted,",
+      "exegetical_note": "Preceded by a Masoretic setumah, appeals to the refugees’ own eyewitness memory (emphatic אַתֶּם רְאִיתֶם ‘you yourselves saw’) of Jerusalem and Judah lying as a חָרְבָּה (‘ruin/wasteland’, H2723) without a single inhabitant (וְאֵין בָּהֶם יוֹשֵׁב). Swete LXX (Jer.51:2) omits צְבָאוֹת, כָּל before עָרֵי, and הַיּוֹם הַזֶּה."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "JER-44-P1",
+      "is_poetry": false,
+      "analytical": "because-of their wickedness which they did to provoke me, by going to burn-incense [and] to serve other gods whom they had not known—[neither] they, [nor] you, nor your fathers.",
+      "literary": "because of the evil deeds they committed to provoke me—turning aside to burn incense and serve other gods unknown to them, to you, and to your ancestors.",
+      "dynamic": "all because of the wickedness they committed to provoke me—going off to burn incense and worship other gods that neither they, nor you, nor your ancestors had ever known.",
+      "exegetical_note": "Identifies covenant infidelity as the root cause of Judah’s destruction using Piel infinitive לְקַטֵּר (‘to burn incense / make sacrifices smoke’, קָטַר H6999, 116× OT, 21× in Jeremiah—dominating ch. 44 with 10 occurrences [vv. 3, 5, 8, 15, 17, 18, 19, 21, 23, 25], plus the cognate hapax noun קִטֵּר H7002 in v. 21!) paired with לְהַכְעִסֵנִי (‘to provoke me’, Hiphil כָּעַס H3707). The emphatic closing triad הֵמָּה אַתֶּם וַאֲבֹתֵיכֶם (‘they, you, and your ancestors’, echoing Deut 13:7; 28:64) implicates every generation; Swete LXX (Jer.51:3) omits לַעֲבֹד and condenses the closing triad to οἷς οὐκ ἔγνωτε (‘whom you did not know’)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "JER-44-P1",
+      "is_poetry": false,
+      "analytical": "And I sent to you all my servants the prophets, rising-early and sending, saying, ‘Do not, please, do this matter of the abomination which I hate!’",
+      "literary": "Unceasingly I sent all my servants the prophets to you, pleading, ‘I beg you, never practice this abomination that I loathe!’",
+      "dynamic": "Time after time I kept sending all my servants the prophets to warn you: ‘Please stop doing this detestable practice that I hate!’",
+      "exegetical_note": "Employs Jeremiah’s signature paired infinitives absolute הַשְׁכֵּים וְשָׁלֹחַ (‘rising early and sending’ = persistently/urgently sending, cf. 7:25; 25:4; 26:5; 29:19; 35:15; Swete LXX Jer.51:4 translates literally ὄρθρου, καὶ ἀπέστειλα ‘at dawn, and I sent’, omitting כָּל) along with the tender plea particle נָא (אַל־נָא תַעֲשׂוּ) and construct phrase דְּבַר־הַתֹּעֵבָה הַזֹּאת (‘this matter of abomination’, תּוֹעֵבָה H8441)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "JER-44-P1",
+      "is_poetry": false,
+      "analytical": "Yet they did not listen and did not incline their ear to turn-back from their wickedness, so-as not to burn-incense to other gods.",
+      "literary": "Yet they would not listen or turn an ear toward me, choosing not to abandon their wickedness or cease burning incense to other gods.",
+      "dynamic": "Yet they refused to listen or pay any attention; they would not turn away from their wickedness and stop burning incense to other gods.",
+      "exegetical_note": "Repeats Jeremiah’s classic indictment of stubborn refusal (וְלֹא שָׁמְעוּ וְלֹא־הִטּוּ אֶת־אָזְנָם, cf. 7:24, 26; 11:8; 17:23; 25:4; 35:15). Swete LXX (Jer.51:5) matches MT closely."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "JER-44-P1",
+      "is_poetry": false,
+      "analytical": "So my fury and my anger were poured-out, and it burned in [the] cities of Judah and in [the] streets of Jerusalem; and they became a ruin, a desolation, as this day.",
+      "literary": "So my fury and anger poured forth and burned across the towns of Judah and the streets of Jerusalem, turning them into ruin and wasteland, just as they stand today.",
+      "dynamic": "So my fierce anger and fury poured out like fire, blazing through the towns of Judah and the streets of Jerusalem until they became the desolate wasteland they are today.",
+      "exegetical_note": "Closed by a Masoretic setumah. Combines נָתַךְ (H5413 ‘be poured out’, cf. 7:20; 42:18) with BDB homonym בָּעַר I (H1197a ‘burn/consume’, distinct from בָּעַר II H1197b ‘be brutish’) and places the judgment right where the idolatry occurred (בְּעָרֵי יְהוּדָה וּבְחֻצוֹת יְרוּשָׁלִָם, echoing 7:17 and anticipated again in vv. 9, 17, 21). Swete LXX (Jer.51:6) reads ἐν πύλαις Ἰούδα (‘in the gates of Judah’, reading שַׁעֲרֵי for עָרֵי) and ἔξωθεν Ἰερουσαλήμ (‘outside Jerusalem’ for בְחֻצוֹת)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "JER-44-P1",
+      "is_poetry": false,
+      "analytical": "And now, thus says YHWH, God of hosts, God of Israel: Why [are] you [pl.] doing a great evil against your own lives [souls], to cut-off for yourselves man and woman, child and nursing-infant, from [the] midst of Judah, so-as not to leave for yourselves a remnant,",
+      "literary": "And now, thus says Yahweh God of hosts, the God of Israel: Why inflict such terrible harm on your own lives—severing man and woman, child and nursing infant out of Judah, until no remnant of you is left—",
+      "dynamic": "Now, this is what Yahweh God of armies, the God of Israel, says: Why are you inflicting such terrible destruction on yourselves—cutting off man and woman, child and nursing infant from the midst of Judah, until not a single remnant of you survives?",
+      "exegetical_note": "Preceded by a Masoretic setumah, invokes the full four-word covenant title יְהוָה אֱלֹהֵי צְבָאוֹת אֱלֹהֵי יִשְׂרָאֵל (condensed in Swete LXX Jer.51:7 to Κύριος Παντοκράτωρ ‘Lord Almighty’). Reframes idolatry as collective suicide (רָעָה גְדוֹלָה אֶל־נַפְשֹׁתֵכֶם ‘great harm against your own lives’, cf. 7:19; 42:20), sweeping through the complete demographic merism אִישׁ־וְאִשָּׁה עוֹלֵל וְיוֹנֵק (‘man and woman, child and nursing infant’, עוֹלֵל H5768, 20× OT, 3× in Jeremiah) to extinguish every שְׁאֵרִית (‘remnant’, H7611)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "JER-44-P1",
+      "is_poetry": false,
+      "analytical": "by provoking me with [the] works of your hands, burning-incense to other gods in [the] land of Egypt—where you [are] entering to sojourn there—in-order-to cut-off for yourselves and in-order-to your becoming a curse and a reproach among all [the] nations of the earth?",
+      "literary": "angering me with what your hands have fashioned, burning incense to other gods in Egypt where you have settled as residents—only to bring about your own erasure, turning into a curse and a reproach across all nations of the earth?",
+      "dynamic": "Why do you keep provoking me with your own handiwork, burning incense to other gods here in Egypt, where you came to settle—only to bring total ruin on yourselves and become a curse and a disgrace among all the nations of the earth?",
+      "exegetical_note": "Expands v. 7’s rhetorical question with four consecutive infinitival clauses (לְהַכְעִסֵנִי ... לְקַטֵּר ... לְמַעַן הַכְרִית ... וּלְמַעַן הֱיוֹתְכֶם), turning the ironic purpose marker לְמַעַן (‘so that / with the result that’) against them: by fleeing to Egypt (לָגוּר, BDB גּוּר I H1481a) and continuing their idolatrous handiwork (מַעֲשֵׂי יְדֵיכֶם), they ensure their own erasure into קְלָלָה (‘curse’, H7045) and חֶרְפָּה (‘reproach’, H2781). Swete LXX (Jer.51:8) matches MT closely."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "JER-44-P1",
+      "is_poetry": false,
+      "analytical": "Have you forgotten [the] wicked-deeds of your fathers, and [the] wicked-deeds of [the] kings of Judah, and [the] wicked-deeds of his [their] wives, and your own wicked-deeds, and [the] wicked-deeds of your wives, which they did in [the] land of Judah and in [the] streets of Jerusalem?",
+      "literary": "Have you forgotten the wicked deeds of your ancestors, the wicked deeds of the kings of Judah, the wicked deeds of their wives, your own wicked deeds, and the wicked deeds of your wives, that they carried out in the land of Judah and the streets of Jerusalem?",
+      "dynamic": "Have you already forgotten the wickedness of your ancestors, the wickedness of Judah’s kings and their wives, and your own wickedness and that of your wives, which they practiced throughout Judah and in the streets of Jerusalem?",
+      "exegetical_note": "Punctuated by a WLC paseq, piles up five occurrences of feminine plural רָעוֹת (‘wicked deeds/evils’, H7451c). Notably, MT reads singular suffix נָשָׁיו (‘his [each king’s / Judah’s] wives’) right after plural מַלְכֵי יְהוּדָה (recalling royal consorts leading kings into idolatry, cf. 1 Kgs 11:4–8), whereas Swete LXX (Jer.51:9) reads τῶν ἀρχόντων ὑμῶν (‘of your officials’, reflecting שָׂרֵיכֶם/שָׂרָיו, parallel to vv. 17, 21) and omits וְאֵת רָעֹתֵכֶם (‘and your own wicked deeds’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "JER-44-P1",
+      "is_poetry": false,
+      "analytical": "They have not been-crushed [humbled] until this day, and they have not feared, and they have not walked in my instruction [Torah] and in my statutes which I set before your face and before [the] face of your fathers.",
+      "literary": "Even to this day they have not become contrite, nor shown reverence, nor walked by the instruction and statutes I laid before you and your ancestors.",
+      "dynamic": "To this very day they have never felt remorse or shown reverence, nor have they lived by my law and statutes that I placed before you and your ancestors.",
+      "exegetical_note": "Closed by a Masoretic setumah. Features Pual Qatal לֹא דֻכְּאוּ (‘they have not been crushed/contrite/humbled’, דָּכָא H1792, 18× OT, sole occurrence in Jeremiah—a vivid spiritual metaphor for broken repentance, cf. Isa 57:15 נִדְכָּאִים; cognate דָּכָה H1794 in Ps 51:19) paired with וְלֹא יָרְאוּ (‘nor have they feared/revered’, H3372) and Torah obedience (בְתוֹרָתִי וּבְחֻקֹּתַי). Swete LXX (Jer.51:10) reads καὶ οὐκ ἐπαύσαντο (‘and they have not ceased’), omits וְלֹא יָרְאוּ, בְתוֹרָתִי, and לִפְנֵיכֶם, and shifts to 3mp πατέρων αὐτῶν."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "JER-44-P1",
+      "is_poetry": false,
+      "analytical": "Therefore, thus says YHWH of hosts, God of Israel: Behold me setting my face against you for disaster, and to cut-off all Judah.",
+      "literary": "Therefore, thus says Yahweh of hosts, the God of Israel: I am now setting my face firmly against you to bring calamity and erase all Judah.",
+      "dynamic": "Therefore, this is what Yahweh of armies, the God of Israel, says: Watch! I am setting my face firmly against you to bring disaster and to wipe out all of Judah here.",
+      "exegetical_note": "Preceded by a Masoretic setumah, launches the judicial sentence with an incisive mirror-irony: because the refugees ‘set their faces’ to enter Egypt (v. 12; 42:15, 17), Yahweh now ‘sets his face’ against them (הִנְנִי שָׂם פָּנַי בָּכֶם לְרָעָה, covenant-judgment idiom echoing Lev 17:10; 20:3, 5–6; Jer 21:10). Swete LXX (Jer.51:11) omits צְבָאוֹת אֱלֹהֵי יִשְׂרָאֵל and runs directly from τὸ πρόσωπόν μου into v. 12, omitting בָּכֶם לְרָעָה וּלְהַכְרִית אֶת־כָּל־יְהוּדָה."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "JER-44-P1",
+      "is_poetry": false,
+      "analytical": "And I will take [the] remnant of Judah who have set their faces to enter [the] land of Egypt to sojourn there, and they will all come-to-an-end in [the] land of Egypt; they will fall by the sword, by the famine they will come-to-an-end—from [the] least even to [the] greatest, by the sword and by the famine they will die—and they will become an oath-curse, a horror, an execration, and a reproach.",
+      "literary": "I will seize this remnant of Judah who set their faces to enter Egypt and reside there; all of them will come to ruin in the land of Egypt. By the sword they will fall, and by famine they will meet their end—from the smallest to the greatest, sword and famine will claim them, leaving them an oath-curse, a horror, an execration, and a reproach.",
+      "dynamic": "I will sweep away this remnant of Judah who insisted on going to live in Egypt; every last one of them will meet their end in Egypt. They will fall by the sword and waste away from famine—from the humblest to the most prominent, they will die by sword and famine, becoming a dreaded oath, an object of horror, a curse, and a disgrace.",
+      "exegetical_note": "Hammers the certainty of total destruction with an emphatic verbal chain using תָּמַם (H8552 ‘come to an end / be consumed’, twice: וְתַמּוּ כֹל ... יִתַּמּוּ), נָפַל (‘fall’), and מוּת (‘die’), concluding with the same fourfold curse catalog as 42:18 (אָלָה, שַׁמָּה I, קְלָלָה, חֶרְפָּה). Swete LXX (Jer.51:12) abbreviates heavily, rendering לָקַחְתִּי as τοῦ ἀπολέσαι (‘to destroy’), condensing the repeated sword/famine clauses, and listing only three curse terms (ὀνειδισμόν, ἀπώλειαν, κατάραν)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "JER-44-P1",
+      "is_poetry": false,
+      "analytical": "And I will visit [punish] upon those dwelling in [the] land of Egypt just-as I visited [punished] upon Jerusalem—with the sword, with the famine, and with the pestilence.",
+      "literary": "I will call the dwellers in Egypt to account just as I called Jerusalem to account—by sword, famine, and pestilence.",
+      "dynamic": "I will punish the people living in Egypt in the exact same way I punished Jerusalem—with sword, famine, and plague.",
+      "exegetical_note": "Doubles the covenant-reckoning verb פָּקַד עַל (H6485a ‘visit judgment upon / punish’, 303× OT, 49× in Jeremiah; Swete LXX Jer.51:13 ἐπισκέψομαι / ἐπεσκεψάμην, omitting וּבַדָּבֶר) to bind Egypt’s fate directly to Jerusalem’s fall."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "JER-44-P1",
+      "is_poetry": false,
+      "analytical": "And there will not be a fugitive or a survivor for [the] remnant of Judah who-enter to sojourn there in [the] land of Egypt, [so as] to return [to the] land of Judah, to-which they [are] lifting-up their soul to return to dwell there—for they will not return, except fugitives.”",
+      "literary": "Not one fugitive or survivor from Judah’s remnant who traveled to Egypt to reside there will make it back to Judah—the land to which they lift their souls in longing to dwell once more. None will return except a few fugitives.”",
+      "dynamic": "None of the remnant of Judah who went to live in Egypt will escape or survive to return to the land of Judah, no matter how deeply they long to go back and live there. None of them will ever return—except a tiny handful of fugitives.”",
+      "exegetical_note": "Punctuated by a WLC paseq and closed by a Masoretic setumah. Uses the poignant Hebrew idiom מְנַשְּׂאִים אֶת־נַפְשָׁם (Piel participle of נָשָׂא H5375 + נֶפֶשׁ H5315, ‘lifting up their soul’ = yearning deeply, cf. 22:27; Deut 24:15; Ps 25:1; Swete LXX Jer.51:14 ἐλπίζουσιν ταῖς ψυχαῖς αὐτῶν ‘hoping in their souls’). The closing qualifier כִּי אִם־פְּלֵטִים (‘except fugitives’, פָּלִיט H6412, Swete LXX ἀλλ᾽ ἢ οἱ ἀνασεσωμένοι) anticipates v. 28’s tiny countable handful (מְתֵי מִסְפָּר) who escape back to Judah as living witnesses to Yahweh’s vindicated word."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "JER-44-P2",
+      "is_poetry": false,
+      "analytical": "Then all the men who-knew that their wives [were] burning-incense to other gods, and all the women who-were-standing [by]—a great assembly—and all the people who-were-dwelling in [the] land of Egypt, in Pathros, answered Jeremiah, saying:",
+      "literary": "Then every man who knew his wife burned incense to other gods, together with the crowd of women standing there—a great assembly—and all the people settled in Pathros in the land of Egypt, answered Jeremiah in chorus:",
+      "dynamic": "Then all the men who knew their wives were burning incense to other gods, together with all the women standing there—a massive crowd—and all the Judeans living in Pathros in Egypt, answered Jeremiah:",
+      "exegetical_note": "Preceded by a Masoretic setumah, sets the dramatic confrontation in Upper Egypt (בְּפַתְרוֹס ‘in Pathros’, H6624). Notice the biting liturgical irony of קָהָל גָּדוֹל (‘a great assembly’, H6951 + H1419—standard terminology for Israel’s solemn covenant convocation, e.g. 1 Kgs 8:65; Ps 22:26; Swete LXX Jer.51:15 συναγωγὴ μεγάλη), now mobilized to defend pagan worship! Swete LXX omits לֵאלֹהִים אֲחֵרִים and הָעֹמְדוֹת."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "JER-44-P2",
+      "is_poetry": false,
+      "analytical": "“The word which you have spoken to us in [the] name of YHWH—we [are] not listening to you!",
+      "literary": "“Whatever word you have brought us in Yahweh’s name—we refuse to heed you!",
+      "dynamic": "“We refuse to listen to the message you have delivered to us in Yahweh’s name!",
+      "exegetical_note": "Delivers the bluntest rejection of prophetic authority in the entire book, fronting the casus pendens הַדָּבָר אֲשֶׁר־דִּבַּרְתָּ אֵלֵינוּ בְּשֵׁם יְהוָה before the resolute participial refusal אֵינֶנּוּ שֹׁמְעִים אֵלֶיךָ (‘we are not listening to you’; Swete LXX Jer.51:16 οὐκ ἀκούσομέν σου)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "JER-44-P2",
+      "is_poetry": false,
+      "analytical": "Rather, doing we will surely do every word which has gone-out from our mouth—to burn-incense to [the] Queen of the Heavens and to pour-out to her drink-offerings, just-as we did, we and our fathers, our kings and our officials, in [the] cities of Judah and in [the] streets of Jerusalem; and we were satisfied [with] bread, and we were well-off, and disaster we did not see!",
+      "literary": "Rather, we will faithfully perform everything our mouths have promised: burning incense to the Queen of Heaven and pouring out drink offerings to her, exactly as we, our ancestors, our kings, and our officials did in Judah’s towns and Jerusalem’s streets. In those days we ate our fill of bread, fared well, and saw no ruin.",
+      "dynamic": "Instead, we are going to keep every promise we have made! We will burn incense to the Queen of Heaven and pour out drink offerings to her, just as we, our ancestors, our kings, and our officials always did in the towns of Judah and the streets of Jerusalem. Back then we had plenty to eat, we thrived, and we suffered no misfortune at all.",
+      "exegetical_note": "Punctuated by a WLC paseq, marks the first of four occurrences in ch. 44 (vv. 17, 18, 19, 25; 5× total in OT, all in Jeremiah including 7:18) of מְלֶכֶת הַשָּׁמַיִם (‘the Queen of Heaven’, H4446 + H8064—identifying an astral fertility goddess such as Mesopotamian Ishtar or West Semitic Astarte/Anat). The unusual vocalization mĕleket (contrast expected construct malkat ‘queen’) is commonly explained either as conflation with mĕleʾket (‘workmanship/service’, cf. Jer 7:18 LXX τῇ στρατιᾷ τοῦ οὐρανοῦ ‘the host of heaven’) or as a deliberate scribal alteration echoing the dysphemistic pattern of bōšet (‘shame’, though bōšet’s own ō–e vowels would yield mōleket); unlike 7:18 (τῇ στρατιᾷ τοῦ οὐρανοῦ), Swete LXX here faithfully renders τῇ βασιλίσσῃ τοῦ οὐρανοῦ (‘to the Queen of Heaven’) across all four verses (Jer.51:17, 18, 19, 25). Emphatic עָשֹׂה נַעֲשֶׂה (‘we will surely perform’) + אֲשֶׁר־יָצָא מִפִּינוּ (formal vow idiom, cf. Num 30:3) turns history upside down, arguing from pragmatic prosperity (וַנִּשְׂבַּע־לֶחֶם וַנִּהְיֶה טוֹבִים) that Josiah’s reform brought catastrophe!"
+    },
+    {
+      "verse": 18,
+      "pericope_id": "JER-44-P2",
+      "is_poetry": false,
+      "analytical": "Yet from [the time] when we ceased to burn-incense to [the] Queen of the Heavens and to pour-out to her drink-offerings, we have lacked everything, and by the sword and by the famine we have come-to-an-end.",
+      "literary": "Ever since we ceased burning incense to the Queen of Heaven and pouring out drink offerings to her, we have been left destitute, perishing by sword and famine.",
+      "dynamic": "Ever since we stopped burning incense to the Queen of Heaven and pouring out drink offerings to her, we have gone without everything and have been wiped out by sword and famine.",
+      "exegetical_note": "Draws their fatal theological misdiagnosis from Josiah’s suppression of astral cults (2 Kgs 23:4–15): using compound temporal וּמִן־אָז (‘and from that time / ever since’, H227b) and חָסַרְנוּ כֹל (‘we have lacked everything’, חָסֵר H2637, 21× OT, sole occurrence in Jeremiah), they blame the fall of Jerusalem on abandoning the goddess rather than on abandoning Yahweh. Swete LXX (Jer.51:18) omits וְהַסֵּךְ־לָהּ נְסָכִים (‘and pouring out drink offerings to her’, BDB נָסַךְ I H5258a ‘pour out libations’, distinct from נָסַךְ III H5258b ‘install [a king]’)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "JER-44-P2",
+      "is_poetry": false,
+      "analytical": "And when we [were] burning-incense to [the] Queen of the Heavens and pouring-out to her drink-offerings, [was it] apart-from our husbands [that] we made for her sacrificial-cakes to portray her, and poured-out to her drink-offerings?”",
+      "literary": "And when we burned incense to the Queen of Heaven and poured out drink offerings to her, did we shape sacred cakes in her likeness and pour out drink offerings to her apart from our husbands?”",
+      "dynamic": "And when we women burned incense to the Queen of Heaven and poured out drink offerings to her, do you think we baked ritual cakes stamped with her image and poured out drink offerings to her without our husbands knowing and approving?”",
+      "exegetical_note": "Closed by a Masoretic petuchah, shifts abruptly into the voice of the Judean women (marked by הֲמִבַּלְעֲדֵי אֲנָשֵׁינוּ ‘was it apart from/without our husbands?’, בִּלְעֲדֵי H1107, 17× OT, sole occurrence in Jeremiah—appealing shrewdly to Torah vow law in Num 30:7–16, under which a husband’s knowledge and silence legally validate his wife’s vow!). Contains two rare cultic terms: כַּוָּנִים (‘sacrificial/ritual cakes’, כַּוָּן H3561, only 2× OT—here and 7:18; Akkadian loanword kamānu, transliterated χαυῶνας in Swete LXX Jer.51:19) and Hiphil infinitive construct לְהַעֲצִבָה (‘to shape/portray her [in her likeness]’, BDB עָצַב II H6087b ‘shape/fashion’, only 2× OT—Job 10:8 and here—distinct from עָצַב I H6087a ‘grieve/pain’, 15× OT; omitted by Swete LXX Jer.51:19). Note also that WLC has zero Ketiv/Qere variants in ch. 44."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "JER-44-P3",
+      "is_poetry": false,
+      "analytical": "Then Jeremiah spoke to all the people—concerning the mighty-men and concerning the women and concerning all the people who-were-answering him a word—saying:",
+      "literary": "Then Jeremiah replied to the entire crowd—men and women alike, everyone who had voiced that response to him:",
+      "dynamic": "Then Jeremiah answered the entire crowd—all the men, the women, and everyone else who had spoken back to him:",
+      "exegetical_note": "Preceded by a Masoretic petuchah, shows Jeremiah confronting both men and women together (עַל־הַגְּבָרִים וְעַל־הַנָּשִׁים, using Jeremiah’s characteristic interchange of עַל for אֶל, and BDB גֶּבֶר I H1397 ‘strong man/husband’ alongside BDB עָנָה I H6030b ‘answer’). Swete LXX (Jer.51:20) matches MT closely, translating הַגְּבָרִים as τοῖς δυνατοῖς (‘the strong men’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "JER-44-P3",
+      "is_poetry": false,
+      "analytical": "“Was it not the incense-offering which you burned in [the] cities of Judah and in [the] streets of Jerusalem—you and your fathers, your kings and your officials, and [the] people of the land—[was it not] those-things [that] YHWH remembered, and it came-up upon his heart?",
+      "literary": "“All the incense smoke you sent up in Judah’s towns and Jerusalem’s streets—you, your ancestors, your kings, your officials, and the people of the land—did Yahweh not remember it all, and did it not rise up into his mind?",
+      "dynamic": "“What about all the incense you burned in the towns of Judah and the streets of Jerusalem—you, your ancestors, your kings, your officials, and the ordinary citizens of the land? Do you not realize that Yahweh remembered every bit of it and took it to heart?",
+      "exegetical_note": "Inverts the crowd’s revisionist history word for word by opening with the OT hapax noun הַקִּטֵּר (‘the incense-smoke / burnt offering’, קִטֵּר H7002, 1× OT) paired with its cognate verb קִטַּרְתֶּם (H6999), adding עַם הָאָרֶץ (‘the people of the land’, civic freeholders) to their list from v. 17. Notice plural resumptive object אֹתָם (‘them’) followed by feminine singular וַתַּעֲלֶה עַל־לִבּוֹ (‘and it came up upon his heart/mind’, echoing 7:31; 19:5; 32:35). Swete LXX (Jer.51:21) reads first-person plural ἐθυμιάσαμεν (‘we burned incense’)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "JER-44-P3",
+      "is_poetry": false,
+      "analytical": "And YHWH was no longer able to bear [it], because-of [the] evil of your deeds, because-of the abominations which you had done; so your land became a ruin and a horror and a curse, without an inhabitant, as this day.",
+      "literary": "Yahweh could no longer endure your wicked conduct and the abominations you practiced; that is why your land turned into a ruin, a horror, and a curse, left empty of inhabitants right up to this day.",
+      "dynamic": "Yahweh simply could not endure your wicked behavior and the detestable things you were doing any longer! That is why your land has become a desolate ruin, an object of horror, and a curse, completely uninhabited as it stands today.",
+      "exegetical_note": "States the true historical verdict with striking anthropomorphic restraint: וְלֹא־יוּכַל יְהוָה עוֹד לָשֵׂאת (‘and Yahweh could no longer bear [it]’, נָשָׂא H5375, cf. Isa 1:13–14) on account of רֹעַ מַעַלְלֵיכֶם (‘the evil of your deeds’, רֹעַ H7455, 19× OT, 11× in Jeremiah) and הַתּוֹעֵבֹת (‘the abominations’). Swete LXX (Jer.51:22) renders לְחָרְבָּה וּלְשַׁמָּה וְלִקְלָלָה as εἰς ἐρήμωσιν καὶ εἰς ἄβατον καὶ εἰς ἀράν, omitting מֵאֵין יוֹשֵׁב."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "JER-44-P3",
+      "is_poetry": false,
+      "analytical": "Because you burned-incense and because you sinned against YHWH, and did not listen to [the] voice of YHWH, and in his instruction [Torah] and in his statutes and in his testimonies you did not walk—therefore this disaster has befallen you, as this day.”",
+      "literary": "Precisely because you burned incense and sinned against Yahweh—neither heeding the voice of Yahweh nor walking in his instruction, his statutes, and his testimonies—this calamity has fallen upon you, just as it stands today.”",
+      "dynamic": "It is because you burned incense to idols, sinned against Yahweh, refused to obey the voice of Yahweh, and failed to live by his law, his decrees, and his covenant stipulations—that is the exact reason this disaster has struck you, just as you see today.”",
+      "exegetical_note": "Closed by a Masoretic setumah. Summarizes the entire prophetic theology of the book around the Deuteronomic triad תּוֹרָה (‘instruction/Torah’, H8451), חֻקּוֹת (‘statutes’, H2708), and עֵדְוֺת (‘testimonies/stipulations’, H5715) and employs the archaic 3fs Qatal form קָרָאת (‘has befallen/encountered’, BDB קָרָא II H7122, 37× OT, 3× in Jeremiah, distinct from קָרָא I H7121 ‘call’). Swete LXX (Jer.51:23) transposes statutes before Torah and omits כַּיּוֹם הַזֶּה."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "JER-44-P4",
+      "is_poetry": false,
+      "analytical": "Then Jeremiah said to all the people and to all the women: “Hear [the] word of YHWH, all Judah who [are] in [the] land of Egypt!",
+      "literary": "Then Jeremiah spoke to all the people and to all the women: “Listen to Yahweh’s word, all of you from Judah who are in the land of Egypt!",
+      "dynamic": "Then Jeremiah addressed the entire crowd and all the women: “Listen to the word of Yahweh, all you Judeans living in the land of Egypt!",
+      "exegetical_note": "Bounded by Masoretic setumah breaks before and after, opens Jeremiah’s climactic final oracle of doom in Egypt, explicitly singling out both כָּל־הָעָם (‘all the people’) and כָּל־הַנָּשִׁים (‘all the women’) who had just defended their vows in v. 19. Swete LXX (Jer.51:24) omits כָּל before both nouns and omits כָּל־יְהוּדָה אֲשֶׁר בְּאֶרֶץ מִצְרָיִם."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "JER-44-P4",
+      "is_poetry": false,
+      "analytical": "Thus says YHWH of hosts, God of Israel, saying: You [m.pl.] and your wives—and you have spoken with your mouths and with your hands you have fulfilled [it], saying, ‘Doing we will surely do our vows which we have vowed, to burn-incense to [the] Queen of the Heavens and to pour-out to her drink-offerings.’ Confirming, confirm [f.pl.] your vows, and doing, do [f.pl.] your vows!",
+      "literary": "Thus says Yahweh of hosts, the God of Israel: You and your wives have proclaimed with your mouths and accomplished with your hands, ‘We will assuredly keep the vows we swore—to burn incense to the Queen of Heaven and pour out drink offerings to her.’ Go ahead, then—ratify your vows and perform them!",
+      "dynamic": "This is what Yahweh of armies, the God of Israel, says: You and your wives have said with your mouths and proved with your hands, ‘We will definitely keep the vows we made to burn incense to the Queen of Heaven and pour out drink offerings to her.’ Go right ahead, then—stand by your vows and carry them out!",
+      "exegetical_note": "Preceded by a Masoretic setumah, punctuated by a WLC paseq, and closed by a Masoretic petuchah. Exhibits dramatic grammatical gender interplay: opening with 2mp אַתֶּם וּנְשֵׁיכֶם (‘you and your wives’) followed by a feminine plural verb (וַתְּדַבֵּרְנָה) paired with masculine plural suffixes (בְּפִיכֶם וּבִידֵיכֶם מִלֵּאתֶם), then closing with two bitingly ironic feminine plural infinitive-absolute + imperfect commands (הָקֵים תָּקִימְנָה ... וְעָשֹׂה תַעֲשֶׂינָה ‘go right ahead—confirm your vows, perform your vows!’, echoing Amos 4:4’s sarcastic invitation to keep sinning!). Swete LXX (Jer.51:25) omits צְבָאוֹת and simplifies the audience strictly to women (Ὑμεῖς γυναῖκες ... ἐνμείνασαι ἐνεμείνατε)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "JER-44-P4",
+      "is_poetry": false,
+      "analytical": "Therefore, hear [the] word of YHWH, all Judah who-are-dwelling in [the] land of Egypt: Behold, I have sworn by my great name—says YHWH—if my name will ever again be-called in [the] mouth of any man of Judah, saying, ‘[As] Lord YHWH lives!’ in all [the] land of Egypt!",
+      "literary": "Therefore listen to the word of Yahweh, all Judah dwelling across Egypt: I have sworn by my own great name—says Yahweh—that no mouth of any Judean anywhere in the land of Egypt will ever again pronounce my name, saying, ‘As the Lord Yahweh lives.’",
+      "dynamic": "Therefore, listen to the word of Yahweh, all you Judeans living in the land of Egypt: I have sworn by my own great name—says Yahweh—that no Judean anywhere in the land of Egypt will ever again invoke my name and say, ‘As Sovereign Yahweh lives!’",
+      "exegetical_note": "Preceded by a Masoretic petuchah and punctuated by two WLC paseq marks. Contains the ninth of Jeremiah’s fourteen occurrences of the compound sovereign title אֲדֹנָי יְהוִה (H136 + H3069, vocalized with the vowels of אֱלֹהִים to prevent reciting ʾădōnāy twice: ‘Lord YHWH’ / ‘Lord Yahweh’ / ‘Sovereign Yahweh’; Swete LXX Jer.51:26 condenses to Ζῇ Κύριος), alongside two H3068 tokens (3 Tetragrammaton tokens total). Answering the people’s stubborn vows with his own inviolable oath (הִנְנִי נִשְׁבַּעְתִּי בִּשְׁמִי הַגָּדוֹל, with Hebrew oath-particle אִם conveying an emphatic negative: ‘never again will my name be called!’), Yahweh cuts off this syncretistic Egyptian community from even invoking his covenant name."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "JER-44-P4",
+      "is_poetry": false,
+      "analytical": "Behold me watching over them for disaster and not for good; and every man of Judah who [is] in [the] land of Egypt will come-to-an-end by the sword and by the famine, until their complete-end.",
+      "literary": "Watch closely: I stand guard over them for calamity, not for good; every Judean residing in Egypt will be swept away by sword and famine until their end is complete.",
+      "dynamic": "Watch! I am keeping vigilant eye on them for disaster, not for good. Every Judean in the land of Egypt will perish by sword and famine until they are completely wiped out.",
+      "exegetical_note": "Delivers a chilling dark inversion of Jeremiah’s inaugural almond-branch vision (1:11–12) and Book of Consolation promise (31:28): the identical verb שָׁקַד (‘keep watch / be vigilant’, H8245, 12× OT, 5× in Jeremiah [1:12; 5:6; 31:28 bis; here]; Swete LXX Jer.51:27 ἐγρήγορα ‘I am awake/watching’) now turns over the Egyptian diaspora strictly לְרָעָה וְלֹא לְטוֹבָה (‘for disaster and not for good’) until their total end (עַד־כְּלוֹתָם, BDB כָּלָה I H3615)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "JER-44-P4",
+      "is_poetry": false,
+      "analytical": "And [only] fugitives of [the] sword will return from [the] land of Egypt [to the] land of Judah, men of [small] number; and all [the] remnant of Judah who-entered [the] land of Egypt to sojourn there will know whose word will stand—from me or from them!",
+      "literary": "Only a countable few who escape the sword will return from Egypt to Judah. Then all Judah’s remnant who traveled to Egypt to reside there will learn whose word endures—mine or theirs.",
+      "dynamic": "Only a tiny handful of survivors escaping the sword will make it back from Egypt to the land of Judah. Then the entire remnant of Judah who came to live in Egypt will know for sure whose word proves true—mine or theirs!",
+      "exegetical_note": "Clarifies the exception of v. 14 with the classical idiom מְתֵי מִסְפָּר (‘men of [countable] number’ = a tiny handful, מַת H4962, 22× OT, sole occurrence in Jeremiah, cf. Gen 34:30; Deut 4:27; Ps 105:12) and archaic paragogic-nun imperfect יְשֻׁבוּן (‘will return’). Brings the whole theological dispute of ch. 44 to a razor’s edge: דְּבַר־מִי יָקוּם מִמֶּנִּי וּמֵהֶם (‘whose word will stand—from me or from them?’; Swete LXX Jer.51:28 stops at λόγος τίνος ἐνμενεῖ ‘whose word will endure’, omitting מִמֶּנִּי וּמֵהֶם)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "JER-44-P4",
+      "is_poetry": false,
+      "analytical": "And this [will be] to you the sign—declaration of YHWH—that I [am] visiting [punishing] upon you in this place, in-order-that you may know that standing my words will surely stand against you for disaster.”",
+      "literary": "And here is your sign—declares Yahweh—that I am bringing judgment upon you in this very place, so you may know for certain that my warnings against you will indeed stand for calamity.”",
+      "dynamic": "And here is the sign I am giving you—declares Yahweh—that I will indeed punish you right here in this place, proving that my warnings of disaster against you will certainly come true.”",
+      "exegetical_note": "Closed by a Masoretic setumah. Introduces a verifiable historical אוֹת (‘sign’, H226, cf. Isa 7:14; 37:30) backed by emphatic Qal infinitive absolute + imperfect קוֹם יָקוּמוּ (‘standing, they will surely stand’—directly answering v. 28’s question ‘whose word will stand?’). Swete LXX (Jer.51:29) drastically shortens the verse to καὶ τοῦτο ὑμῖν τὸ σημεῖον ὅτι ἐπισκέψομαι ἐγὼ ἐφ᾽ ὑμᾶς εἰς πονηρά (‘and this is the sign to you that I will visit upon you for evil’), omitting נְאֻם־יְהוָה, בַּמָּקוֹם הַזֶּה, and the entire purpose clause לְמַעַן תֵּדְעוּ כִּי קוֹם יָקוּמוּ דְבָרַי עֲלֵיכֶם."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "JER-44-P4",
+      "is_poetry": false,
+      "analytical": "“Thus says YHWH: Behold me giving Pharaoh Hophra king of Egypt into [the] hand of his enemies and into [the] hand of those-seeking his life [soul], just-as I gave Zedekiah king of Judah into [the] hand of Nebuchadrezzar king of Babylon, his enemy and the one-seeking his life [soul].”",
+      "literary": "“Thus says Yahweh: I am delivering Pharaoh Hophra, king of Egypt, into the grip of his foes and of those hunting his life—just as I delivered Zedekiah, king of Judah, into the grip of Nebuchadnezzar, king of Babylon, the foe who hunted his life.”",
+      "dynamic": "“This is what Yahweh says: Watch! I am about to hand Pharaoh Hophra, king of Egypt, over to his enemies and to those who want to kill him, just as I handed King Zedekiah of Judah over to his enemy King Nebuchadnezzar of Babylon, who sought his life.”",
+      "exegetical_note": "Preceded and followed by Masoretic setumah breaks and punctuated by a WLC paseq, closes Jeremiah’s recorded ministry in Egypt with a concrete historical sign naming the OT hapax monarch פַּרְעֹה חָפְרַע (‘Pharaoh Hophra’, H6548, 1× OT; Egyptian Wahibre, Greek Apries, Swete LXX Jer.51:30 Οὑαφρή—26th Dynasty Saite ruler, 589–570 BCE). Unlike Zedekiah (handed over to Nebuchadrezzar, spelled with r in MT), Hophra’s downfall is phrased with plural אֹיְבָיו וּבְיַד מְבַקְשֵׁי נַפְשׁוֹ (‘his enemies and those seeking his life’, Swete LXX singular ἐχθροῦ αὐτοῦ)—uncannily fulfilled when a military revolt led by his own general Amasis (Ahmose II) deposed Hophra around 570 BCE and led to his death. Note that in Swete LXX, Jer.51 does not end here: Jer.51:31–35 continues directly with MT 45:1–5 (the oracle to Baruch)."
+    }
+  ]
+}

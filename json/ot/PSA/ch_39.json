@@ -1,0 +1,149 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 39,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-39-P1",
+      "title": "Broken Silence and Meditation on Human Transience",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "PSA-39-P2",
+      "title": "My Hope Is in You: A Plea for Mercy Before Departing",
+      "start_verse": 8,
+      "end_verse": 14
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-39-P1",
+      "is_poetry": false,
+      "analytical": "For the director [choirmaster], for Jeduthun. A psalm [melody] of David.",
+      "literary": "For the choirmaster, for Jeduthun. A psalm of David.",
+      "dynamic": "For the choir director, for Jeduthun. A psalm of David.",
+      "exegetical_note": "Masoretic paragraph start; MT 39:1 [EV heading] (standalone prose superscription shifting English verse numbers by −1 throughout the psalm: MT 39:2–14 = EV 39:1–13; Swete 38:1–14 aligns 1:1 with MT). Psalm 39 contains 2 occurrences of יְהוָה (vv. 5, 13), 1 occurrence of אֲדֹנָי (v. 8), 2 occurrences of סֶלָה (vv. 6, 12), and 1 Masoretic Ketiv/Qere pair right inside this heading: Ketiv לידיתון (‘Jedithun’) vs. Qere לִידוּתוּן (‘Jeduthun,’ H3038; primary tiers follow Qere)—one of David’s three chief Levitical music guilds alongside Asaph and Heman (1 Chr 16:41; 25:1–3; cf. Ps 62:1 [no K/Q] and Ps 77:1 [Ketiv ידיתון / Qere יְדוּתוּן]). Swete 38:1 (Εἰς τὸ τέλος, τῷ Ἰδιθούν· ᾠδὴ τῷ Δαυείδ.) transliterates Ἰδιθούν closer to the Ketiv vowels and renders מִזְמוֹר as ᾠδή (‘song’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-39-P1",
+      "is_poetry": true,
+      "analytical": "I said, “I will guard my ways\nfrom sinning with my tongue;\nI will guard [keep] for my mouth a muzzle\nwhile [the] wicked-one [is] before me.”",
+      "literary": "I vowed, “I will watch over my ways,\nthat I may not sin with my tongue;\nI will fasten a muzzle across my mouth\nso long as the wicked stand before me.”",
+      "dynamic": "I resolved, “I will watch my step carefully\nso that I never sin with my tongue;\nI will put a muzzle over my mouth\nas long as the wicked are standing right in front of me.”",
+      "exegetical_note": "MT 39:2 [EV 39:1]; Swete 38:2 (Εἶπα Φυλάξω τὰς ὁδούς μου τοῦ μὴ ἁμαρτάνειν ἐν γλώσσῃ μου· ἐθέμην τῷ στόματί μου φυλακὴν ἐν τῷ συστῆναι τὸν ἁμαρτωλὸν ἐναντίον μου.). Opens with a twice-repeated 1cs cohortative of resolve, אֶשְׁמְרָה (שָׁמַר, ‘I will guard/keep,’ H8104), governing the biblical hapax legomenon מַחְסוֹם (‘muzzle,’ H4269, from חָסַם ‘muzzle an ox,’ Deut 25:4). Afraid that raw complaint in the presence of the wicked (בְּעֹד רָשָׁע לְנֶגְדִּי) might dishonor God or give scoffers ammunition, the sufferer vows strict verbal restraint."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-39-P1",
+      "is_poetry": true,
+      "analytical": "I became-mute [in] silence;\nI kept-quiet [even] from good,\nand my pain was stirred-up.",
+      "literary": "I grew mute in utter silence;\nI kept still even from good,\nyet my pain was stirred up.",
+      "dynamic": "I stayed completely silent and still;\nI held back even from speaking good words,\nyet my inner anguish only grew sharper.",
+      "exegetical_note": "MT 39:3 [EV 39:2]; Swete 38:3 (ἐκωφώθην καὶ ἐταπεινώθην καὶ ἐσίγησα ἐξ ἀγαθῶν, καὶ τὸ ἄλγημά μου ἀνεκαινίσθη.). Niphal נֶאֱלַמְתִּי (אָלַם, ‘be mute, tongue-tied,’ H481; repeated in v. 10) is intensified by cognate-sense adverbial noun דוּמִיָּה (‘silence, stillness,’ H1747, 4× OT: Ps 22:3; 39:3; 62:2; 65:2). Compressed phrase הֶחֱשֵׁיתִי מִטּוֹב (Hiphil חָשָׁה ‘keep quiet,’ H2814 + מִן + טוֹב H2896) conveys either refraining ‘even from good words’ (primary tiers) or holding silent ‘to no avail / without relief.’ Niphal נֶעְכָּר (עָכַר, ‘was stirred up, troubled,’ H5916; Swete ἀνεκαινίσθη ‘was renewed’) shows suppressed grief boiling beneath the surface."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-39-P1",
+      "is_poetry": true,
+      "analytical": "My heart grew-hot within my inward-part;\nin my musing a fire burned;\nI spoke with my tongue:",
+      "literary": "Deep inside, my heart turned hot;\nas I brooded, a fire caught and blazed;\nat last I spoke out with my tongue:",
+      "dynamic": "My heart burned hotter and hotter inside me;\nthe longer I brooded, the fiercer the fire blazed,\nuntil at last my tongue broke loose:",
+      "exegetical_note": "MT 39:4 [EV 39:3]; Swete 38:4 (ἐθερμάνθη ἡ καρδία μου ἐντός μου, καὶ ἐν τῇ μελέτῃ μου ἐκκαυθήσεται πῦρ· ἐλάλησα ἐν γλώσσῃ μου). Tricolon (with Masoretic paseq in WLC) dramatizing the collapse of the sufferer’s silent vow (cf. Jer 20:9). Qal חַם (חָמַם, ‘grew hot,’ H2552) ignites into תִבְעַר־אֵשׁ (‘a fire burned,’ בָּעַר H1197) בַּהֲגִיגִי—using rare noun הָגִיג (‘musing, murmured meditation, groaning,’ H1901, occurring only here and Ps 5:2). Closing דִּבַּרְתִּי בִּלְשׁוֹנִי (‘I spoke with my tongue’) echoes v. 2 and introduces the prayer of vv. 5–14."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-39-P1",
+      "is_poetry": true,
+      "analytical": "“Make-known to me, YHWH, my end,\nand [the] measure of my days—what it [is];\nlet me know how fleeting I [am]!",
+      "literary": "“Reveal to me, Yahweh, my appointed end,\nand the exact measure of my days;\nlet me realize how fleeting my life is!",
+      "dynamic": "“Show me, Yahweh, how soon my life will end,\nand how brief the span of my days really is;\nhelp me grasp how fleeting I truly am!",
+      "exegetical_note": "MT 39:5 [EV 39:4]; Swete 38:5 (Γνώρισόν μοι, Κύριε, τὸ πέρας μου, καὶ τὸν ἀριθμὸν τῶν ἡμερῶν μου τίς ἐστιν, ἵνα γνῶ τί ὑστερῶ ἐγώ.). 1st of 2× H3068 in ch. 39 (with Masoretic paseq in WLC). Framed by root יָדַע (‘know,’ H3045: Hiphil imperative הוֹדִיעֵנִי ‘make known to me’ and Qal cohortative אֵדְעָה ‘that I may know’), the prayer asks not for a calendar death date but for sober existential perspective on קִצִּי (‘my end,’ H7093) and מִדַּת יָמַי (‘the measure of my days,’ H4060). Rare adjective חָדֵל (‘ceasing, transient, fleeting,’ H2310, 3× OT; cf. Isa 53:3; Ezek 3:27) captures mortal impermanence."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-39-P1",
+      "is_poetry": true,
+      "analytical": "See [Look], [as] handbreadths you have made my days,\nand my lifetime [is] as nothing before you;\nsurely all vapor [is] every human standing-firm.\nSelah",
+      "literary": "Look, you have made my days a mere few handbreadths,\nand all my days’ duration counts as nothing in your sight;\nsurely every human at his strongest is sheer vapor.\nSelah",
+      "dynamic": "Look—you have measured my days in mere handbreadths,\nand my entire lifespan counts as nothing before you;\neven at their strongest, every human being is only a fleeting breath.\nSelah",
+      "exegetical_note": "MT 39:6 [EV 39:5]; Swete 38:6 (ἰδοὺ παλαιὰς ἔθου τὰς ἡμέρας μου, καὶ ἡ ὑπόστασίς μου ὡσεὶ οὐδὲν ἐνώπιόν σου· πλὴν τὰ σύμπαντα ματαιότης, πᾶς ἄνθρωπος ζῶν. διάψαλμα.). With Masoretic paseq in WLC and 1st of 2× סֶלָה (H5542) in ch. 39. Plural טְפָחוֹת (טֵפַח, ‘handbreadths’—one of the smallest Hebrew units of length, roughly four fingers wide, H2947, 4× OT) measures a human lifetime (חֶלְדִּי, חֶלֶד ‘transient life-span, duration,’ H2465, 5× OT). Notably, Swete 38:6 renders טְפָחוֹת as παλαιάς (‘old’), likely a Greek inner-textual corruption of παλαιστάς (‘handbreadths’). Colon 3 introduces הֶבֶל (‘vapor, mere breath, transience,’ H1892—the programmatic Leitwort of Ecclesiastes, recurring in vv. 7 and 12) applied to כָּל־אָדָם נִצָּב (‘every human standing firm / at his prime,’ Niphal נָצַב H5324; Swete paraphrases ζῶν ‘living’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-39-P1",
+      "is_poetry": true,
+      "analytical": "Surely as a phantom [shadow] a man walks-about;\nsurely [for] vapor they are-in-turmoil;\nhe heaps-up [wealth] and does not know who [is] gathering them.",
+      "literary": "Surely a man moves through life like a phantom;\nsurely all their commotion is sheer vapor;\nhe heaps up wealth, not knowing who will gather it.",
+      "dynamic": "Every person moves through life like a passing shadow;\nall their frantic bustling amounts to a puff of vapor;\nthey pile up riches without ever knowing who will end up taking them.",
+      "exegetical_note": "MT 39:7 [EV 39:6]; Swete 38:7 (μέντοι γε ἐν εἰκόνι διαπορεύεται ἄνθρωπος, πλὴν μάτην ταράσσονται· θησαυρίζει, καὶ οὐ γινώσκει τίνι συνάξει αὐτά.). With Masoretic paseq in WLC. Twice-repeated emphatic particle אַךְ (‘surely, only,’ H389, continuing from v. 6 and returning in v. 12) underscores human transience. בְּצֶלֶם (beth essentiae + צֶלֶם, H6754, here ‘empty image, phantom, shadow,’ cf. Ps 73:20; Swete ἐν εἰκόνι) pairs with Hithpael יִתְהַלֶּךְ (‘walks about’). Second occurrence of הֶבֶל (‘vapor, futility,’ H1892) modifies Qal yiqtol יֶהֱמָיוּן (הָמָה, ‘roar, bustle, be in noisy turmoil,’ H1993, with archaic paragogic nun). Colon 3 (יִצְבֹּר, צָבַר ‘heap up,’ H6651; plural suffix on participle אֹסְפָם ‘gathering them’ referring to unspoken hoarded goods) directly anticipates Qoheleth’s lament in Eccl 2:18–21."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-39-P2",
+      "is_poetry": true,
+      "analytical": "And now, what do I wait-for, Lord?\nMy hope—toward you it [is]!",
+      "literary": "And now, Lord, what do I wait for?\nMy hope rests wholly in you!",
+      "dynamic": "So now, Lord, what is left for me to wait for?\nMy only hope rests in you!",
+      "exegetical_note": "MT 39:8 [EV 39:7]; Swete 38:8 (καὶ νῦν τίς ἡ ὑπομονή μου; οὐχὶ ὁ κύριος; καὶ ἡ ὑπόστασίς μου παρὰ σοῦ ἐστιν.). Pivotal turn (וְעַתָּה, ‘And now’) at the exact center of the psalm, invoking אֲדֹנָי (‘Lord,’ H136, sole occurrence in ch. 39). Pairs Piel qatal קִּוִּיתִי (קָוָה, ‘wait eagerly, expect,’ H6960) with rare feminine noun תּוֹחַלְתִּי (תּוֹחֶלֶת, ‘hope, expectation,’ H8431, 6× OT, from יָחַל) placed emphatically before לְךָ הִיא (‘toward you it is’): amid mortal vapor, God alone remains solid ground."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-39-P2",
+      "is_poetry": true,
+      "analytical": "From all my transgressions deliver me;\n[the] reproach of a fool do not make me.",
+      "literary": "Rescue me from all my acts of rebellion;\ndo not turn me into the fool’s reproach.",
+      "dynamic": "Rescue me from all my rebellions;\ndo not turn me into an object of mockery for the fool.",
+      "exegetical_note": "MT 39:9 [EV 39:8]; Swete 38:9 (ἀπὸ πασῶν τῶν ἀνομιῶν μου ῥῦσαί με, ὄνειδος ἄφρονι ἔδωκάς με.). Hiphil imperative הַצִּילֵנִי (נָצַל, ‘deliver, rescue,’ H5337) seeks release from both the guilt and punitive consequences of פְּשָׁעַי (‘my transgressions/rebellions,’ H6588). Colon 2 pleads against becoming חֶרְפַּת נָבָל (‘the reproach/taunt of a fool,’ H2781 + H5036—the morally obtuse scoffer of Ps 14:1; 74:18, 22; notice Swete 38:9 turns the negative jussive אַל־תְּשִׂימֵנִי into a past statement: ἔδωκάς με ‘you have given me’)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-39-P2",
+      "is_poetry": true,
+      "analytical": "I have become-mute, I do not open my mouth,\nbecause you—you have done [it].",
+      "literary": "I stay silent and keep my mouth shut,\nfor you yourself have brought this about.",
+      "dynamic": "I stay silent and refuse to open my mouth,\nbecause you yourself are the one who brought this about.",
+      "exegetical_note": "MT 39:10 [EV 39:9]; Swete 38:10 (ἐκωφώθην καὶ οὐκ ἤνοιξα τὸ στόμα μου, ὅτι σὺ εἶ ὁ ποιήσας με.). Deliberately echoes נֶאֱלַמְתִּי (‘I have become mute,’ H481) from v. 3, yet now with transformed motive: no longer merely guarding against the wicked, the sufferer bows in reverent silence before God’s sovereign hand (כִּי אַתָּה עָשִׂיתָ, ‘because you yourself have done it,’ H6213; Swete adds object pronoun με, ‘who made me’)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-39-P2",
+      "is_poetry": true,
+      "analytical": "Turn-away from upon me your stroke;\nfrom [the] blow of your hand I have come-to-an-end.",
+      "literary": "Remove your stroke from upon me;\nunder the strike of your hand I waste away.",
+      "dynamic": "Lift your heavy blow off me;\nI am completely spent under the strike of your hand.",
+      "exegetical_note": "MT 39:11 [EV 39:10]; Swete 38:11 (ἀπόστησον ἀπ᾽ ἐμοῦ τὰς μάστιγάς σου· ἀπὸ τῆς ἰσχύος τῆς χειρός σου ἐγὼ ἐξέλιπον.). Hiphil imperative הָסֵר (סוּר, ‘turn aside, remove,’ H5493) begs relief from נִגְעֶךָ (‘your stroke/plague,’ נֶגַע H5061, cf. Ps 38:12; Job 9:34) and features the OT hapax legomenon מִתִּגְרַת (תִּגְרָה, ‘blow, hostility, strife,’ H8409, from גָּרָה ‘stir up strife’; Swete paraphrases τῆς ἰσχύος ‘the strength’ of your hand), leaving the sufferer כָלִיתִי (‘consumed, spent, at an end,’ כָּלָה H3615)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-39-P2",
+      "is_poetry": true,
+      "analytical": "With rebukes for iniquity you have disciplined a man,\nand you melted like the moth his treasured-things;\nsurely vapor [is] every human.\nSelah",
+      "literary": "Through rebukes for guilt you chasten mortals,\nmelting away like a moth what they hold dear;\nsurely every human is sheer vapor.\nSelah",
+      "dynamic": "When you discipline someone with rebukes for their sin,\nyou eat away what they treasure like a moth;\nsurely every human being is only a puff of vapor.\nSelah",
+      "exegetical_note": "MT 39:12 [EV 39:11]; Swete 38:12 (ἐν ἐλεγμοῖς ὑπὲρ ἀνομίας ἐπαίδευσας ἄνθρωπον, καὶ ἐξέτηξας ὡς ἀράχνην τὴν ψυχὴν αὐτοῦ· πλὴν μάτην ταράσσεται πᾶς ἄνθρωπος. διάψαλμα.). With Masoretic paseq in WLC and 2nd of 2× סֶלָה (H5542) in ch. 39. Generalizes personal discipline (תּוֹכָחוֹת H8433 + Piel יִסַּרְתָּ H3256, cf. Ps 38:2, 15) into universal human fragility. Hiphil wayyiqtol וַתֶּמֶס (מָסָה, ‘melt, dissolve, consume,’ H4529, 4× OT) compares divine chastening to עָשׁ (‘the moth,’ H6211, silently devouring prized garments—cf. Job 4:19; 13:28; Isa 50:9; Swete 38:12 instead reads ὡς ἀράχνην τὴν ψυχὴν αὐτοῦ, ‘like a spider’s web his soul’) destroying חֲמוּדוֹ (passive participle of חָמַד, ‘what he treasures / delights in,’ H2530). Colon 3 reprises the refrain of v. 6: אַךְ הֶבֶל כָּל־אָדָם (‘surely every human is vapor’)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-39-P2",
+      "is_poetry": true,
+      "analytical": "Hear my prayer, YHWH, and to my cry-for-help give-ear;\nat my tears do not be-silent!\nFor a resident-alien I [am] with you,\na sojourner like all my fathers.",
+      "literary": "Listen to my prayer, Yahweh, incline your ear to my cry;\ndo not remain deaf to my weeping!\nFor I am a resident alien beside you,\na passing tenant, like all my ancestors.",
+      "dynamic": "Hear my prayer, Yahweh, and listen to my cry for help;\ndo not remain silent when you see my tears!\nFor I am only a temporary guest living with you,\na passing traveler, just like all my ancestors.",
+      "exegetical_note": "MT 39:13 [EV 39:12]; Swete 38:13 (εἰσάκουσον τῆς προσευχῆς μου καὶ τῆς δεήσεώς μου, ἐνώτισαι τῶν δακρύων μου. μὴ παρασιωπήσῃς· ὅτι πάροικος ἐγώ εἰμι ἐν τῇ γῇ καὶ παρεπίδημος, καθὼς πάντες οἱ πατέρες μου.). 2nd of 2× H3068 in ch. 39 (with 2 Masoretic paseqs in WLC). Threefold plea (שִׁמְעָה ‘hear,’ הַאֲזִינָה ‘give ear,’ אַל־תֶּחֱרַשׁ ‘do not be silent/deaf,’ BDB חָרֵשׁ II, H2790) appeals to covenant hospitality through the classic Torah pair גֵּר (‘resident alien,’ H1616) and תּוֹשָׁב (‘sojourner, temporary tenant,’ H8453; echoing Lev 25:23 and David’s prayer in 1 Chr 29:15; Swete omits Κύριε and substitutes ἐν τῇ γῇ ‘in the earth’ for עִמָּךְ). Note on morphology: final עִמָּךְ (‘with you’) displays the pausal masculine singular suffix -āk addressing Yahweh (tagged Sp2fs in automated OSHB parsers, yet unambiguously 2ms in Hebrew grammar)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-39-P2",
+      "is_poetry": true,
+      "analytical": "Turn-your-gaze-away from me that I may brighten-up,\nbefore I depart and I-am-no-more.”",
+      "literary": "Turn your gaze from me so I may brighten again,\nbefore I pass on and cease to be.”",
+      "dynamic": "Turn your stern gaze away so I may smile again,\nbefore I depart and am gone forever.”",
+      "exegetical_note": "MT 39:14 [EV 39:13]; Swete 38:14 (ἄνες μοι ἵνα ἀναψύξω πρὸ τοῦ με ἀπελθεῖν καὶ οὐκέτι μὴ ὑπάρξω.). Closes the quoted prayer (begun at v. 5) on a stark, Job-like minor key (closely paralleling Job 7:19; 10:20–21; 14:6—one of the Psalter’s most unvarnished laments alongside Ps 88). Hiphil imperative הָשַׁע (שָׁעָה, ‘cause your gaze to turn away,’ H8159; Swete ἄνες μοι ‘let up on me’) asks for respite so that וְאַבְלִיגָה (Hiphil cohortative of rare verb בָּלַג, ‘gleam, smile, brighten up, cheer up,’ H1082, 4× OT: here, Job 9:27; 10:20; Amos 5:9) may be granted בְּטֶרֶם אֵלֵךְ וְאֵינֶנִּי (‘before I depart and am no more,’ echoing Job 7:8, 21)."
+    }
+  ]
+}

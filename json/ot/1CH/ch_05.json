@@ -1,0 +1,404 @@
+{
+  "book_code": "1CH",
+  "book_name": "1 Chronicles",
+  "chapter": 5,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1CH-05-P1",
+      "title": "Descendants of Reuben",
+      "start_verse": 1,
+      "end_verse": 10
+    },
+    {
+      "id": "1CH-05-P2",
+      "title": "Descendants of Gad",
+      "start_verse": 11,
+      "end_verse": 17
+    },
+    {
+      "id": "1CH-05-P3",
+      "title": "Transjordanian Tribes in War and Exile",
+      "start_verse": 18,
+      "end_verse": 26
+    },
+    {
+      "id": "1CH-05-P4",
+      "title": "The High-Priestly Line of Levi",
+      "start_verse": 27,
+      "end_verse": 41
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1CH-05-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Reuben, [the] firstborn of Israel—for he [was] the firstborn, yet when he defiled [the] couches of his father, his birthright was given to [the] sons of Joseph son of Israel, so not to be enrolled-by-genealogy according-to the birthright;",
+      "literary": "Now the sons of Reuben, the firstborn of Israel—for he was the firstborn, yet because he defiled his father’s couch, his birthright was given to the sons of Joseph son of Israel, so that he is not enrolled in the genealogy according to the birthright;",
+      "dynamic": "These are the descendants of Reuben, the oldest son of Israel. Although Reuben was the firstborn, he defiled his father’s bed, so his birthright was transferred to the sons of Joseph, son of Israel. Therefore Reuben is not listed first in the genealogical record according to birthright.",
+      "exegetical_note": "Masoretic paragraph start (first of 9 in ch. 5: vv. 1, 3, 11, 14, 18, 23, 27, 29, 30). Chapter 5 overview: 41 strictly prose verses (0 poetic verses, 0 line breaks), 451 WLC tokens, 1× H3068 (v. 41 only), 0× H3069, 0× H136, 6× H430 (vv. 20, 22, 25 [3×, including plural ‘gods’], 26), 0 Masoretic Ketiv/Qere pairs, and full alignment with the Greek Septuagint (Swete LXX, 1 Paralipomena, Codex Vaticanus [B]), noting a 15-verse chapter-boundary shift at vv. 27–41, which appear as 6:1–15 in English translations and Swete LXX. Explains why Judah (chs. 2–4) preceded Jacob’s biological firstborn Reuben (בְּכוֹר H1060): in Piel infinitive construct וּבְחַלְּלוֹ (חָלַל H2490 ‘defile / profane,’ referring to Reuben’s transgression with Bilhah in Gen 35:22; 49:3–4), Reuben forfeited his birthright (בְּכֹרָה H1062, the double inheritance share transferred to Joseph’s two sons Ephraim and Manasseh in Gen 48:5). Swete LXX euphemistically paraphrases וּבְחַלְּלוֹ as ἐν τῷ ἀναβῆναι (‘when he went up [upon his father’s bed],’ echoing Gen 49:4) and renders בְּכֹרָה as εὐλογίαν (‘blessing’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1CH-05-P1",
+      "is_poetry": false,
+      "analytical": "for Judah prevailed among his brothers, and [one] for ruler [prince] [came] from him, yet the birthright [belonged] to Joseph—",
+      "literary": "though Judah prevailed over his brothers and from him came a ruler, yet the birthright belonged to Joseph—",
+      "dynamic": "Even though Judah became the strongest among his brothers and the royal leader came from his line, the birthright itself belonged to Joseph.",
+      "exegetical_note": "Completes the theological parenthesis of v. 1 by distinguishing royal preeminence from the double-portion birthright (בְּכֹרָה, H1062): Judah grew mighty (גָּבַר, H1396) among his brothers and supplied Israel’s royal leader (נָגִיד H5057, ‘ruler / prince,’ pointing to David; cf. Gen 49:8–10; 1 Chr 11:2), while Joseph retained the firstborn’s double tribal allotment. Crucially, the suffixed preposition מִמֶּנּוּ is third-person masculine singular (‘from him,’ i.e., from Judah, corroborated by Swete LXX ἐξ αὐτοῦ), rather than the homographic first-person plural form (‘from us’). As in v. 1, Swete renders הַבְּכֹרָה as ἡ εὐλογία (‘the blessing’)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1CH-05-P1",
+      "is_poetry": false,
+      "analytical": "[the] sons of Reuben, [the] firstborn of Israel: Hanoch, and Pallu, Hezron, and Carmi.",
+      "literary": "the sons of Reuben, the firstborn of Israel, were Hanoch, Pallu, Hezron, and Carmi.",
+      "dynamic": "The sons of Reuben, Israel’s firstborn, were Hanoch, Pallu, Hezron, and Carmi.",
+      "exegetical_note": "Masoretic paragraph start (#2 of 9), resuming the opening heading of v. 1 after the two-verse birthright explanation. Reuben’s four sons match Gen 46:9, Exod 6:14, and Num 26:5–6 exactly (חֲנוֹךְ Hanoch, פַּלּוּא Pallu, חֶצְרוֹן Hezron, and כַּרְמִי Carmi—the last two sharing names with prominent Judahite clans in 4:1)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1CH-05-P1",
+      "is_poetry": false,
+      "analytical": "[The] sons of Joel: Shemaiah his son, Gog his son, Shimei his son,",
+      "literary": "The descendants of Joel were Shemaiah his son, Gog his son, Shimei his son,",
+      "dynamic": "The descendants of Joel were his son Shemaiah, his grandson Gog, and his great-grandson Shimei,",
+      "exegetical_note": "Introduces the Reubenite line of Joel (יוֹאֵל, H3100, ‘Yahweh is God’), whose precise link to one of Reuben’s four sons in v. 3 is omitted in the Chronicler’s compressed archival source. Note the personal name Gog (גּוֹג, H1463, here an ordinary Reubenite ancestor unrelated to Ezekiel’s prophetic Gog of Magog) and Shimei (שִׁמְעִי, H8096). Swete LXX diverges by inserting Βαναιά (‘Benaiah’) after Shemaiah."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1CH-05-P1",
+      "is_poetry": false,
+      "analytical": "Micah his son, Reaiah his son, Baal his son,",
+      "literary": "Micah his son, Reaiah his son, Baal his son,",
+      "dynamic": "followed by Micah, who fathered Reaiah, who fathered Baal,",
+      "exegetical_note": "Continues Joel’s linear Reubenite descent across three further generations: Micah (מִיכָה, H4318, ‘who is like Yahweh?’), Reaiah (רְאָיָה, H7211, ‘Yahweh has seen’), and Baal (בַּעַל, H1168, ‘lord / master’—a pre-exilic personal name also attested in Saul’s line, 8:30; 9:36, before Baal became exclusively avoided due to Canaanite idolatry). Swete LXX reads Ἰωήλ (‘Joel’) for MT Baal."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1CH-05-P1",
+      "is_poetry": false,
+      "analytical": "Beerah his son, whom Tilgath-pilneser king of Assyria carried-into-exile; he [was] chieftain of the Reubenites.",
+      "literary": "and Beerah his son, whom Tilgath-pilneser king of Assyria carried into exile; he was chieftain of the Reubenites.",
+      "dynamic": "and Beerah, who was the tribal chief of the Reubenites when King Tiglath-pileser of Assyria carried him off into exile.",
+      "exegetical_note": "Brings Joel’s Reubenite line down to the Assyrian deportation of Transjordan in 733–732 BCE (cf. 2 Kgs 15:29). Chronicles consistently spells the Neo-Assyrian emperor Tiglath-pileser III (Akkadian Tukultī-apil-Ešarra) with metathesis and medial nun as תִּלְּגַת פִּלְנְאֶסֶר (‘Tilgath-pilneser,’ H8407, preserved in OAV/OLV while modernized to ‘Tiglath-pileser’ in ODV; Swete LXX Θαλγαβανάσαρ). Here נָשִׂיא (‘chieftain / tribal chief,’ H5387; Swete ἄρχων) is distinct from the homograph נָשִׂיא II (‘rising mist; vapor’). Verb הֶגְלָה (Hiphil Qatal of גָּלָה H1540) denotes forced deportation into exile."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1CH-05-P1",
+      "is_poetry": false,
+      "analytical": "And his brothers by his clans, in [the] genealogical-enrollment according-to their generations: the head, Jeiel, and Zechariah,",
+      "literary": "And his kinsmen by their clans, when the genealogy of their generations was recorded: the chief, Jeiel, and Zechariah,",
+      "dynamic": "His kinsmen, listed by clans in their genealogical records, were Jeiel the chief, Zechariah,",
+      "exegetical_note": "Notes Beerah’s collateral Reubenite clan heads registered בְּהִתְיַחֵשׂ לְתֹלְדוֹתָם (‘in the genealogical enrollment according to their generations,’ Hithpael infinitive of יָחַשׂ H3187 + תּוֹלְדָה H8435). Here הָרֹאשׁ (‘the head / chief,’ רֹאשׁ H7218; Swete LXX ὁ ἄρχων) denotes rank rather than a proper name. Swete LXX renders Jeiel (יְעִיאֵל, H3273) as Ἰωήλ (‘Joel’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1CH-05-P1",
+      "is_poetry": false,
+      "analytical": "and Bela son of Azaz, son of Shema, son of Joel—he dwelt in Aroer and as-far-as Nebo and Baal-meon.",
+      "literary": "and Bela son of Azaz, son of Shema, son of Joel, who lived in Aroer, as far as Nebo and Baal-meon.",
+      "dynamic": "and Bela (son of Azaz, son of Shema, son of Joel). Bela’s clan settled in Aroer and spread as far as Nebo and Baal-meon.",
+      "exegetical_note": "Traces a parallel branch from Joel through Shema (שֶׁמַע, H8087, possibly identical with Shemaiah in v. 4) and Azaz to Bela (בֶּלַע, H1106), mapping Reuben’s traditional Transjordanian tableland from Aroer (עֲרֹעֵר, H6177) on the northern rim of the Arnon gorge northward to Mount Nebo (נְבוֹ, H5015) and Baal-meon (בַּעַל מְעוֹן, H1186; cf. Num 32:34–38; Josh 13:15–17). Present active participle הוּא יוֹשֵׁב (‘he was dwelling’) marks sustained territorial settlement."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1CH-05-P1",
+      "is_poetry": false,
+      "analytical": "And toward the east he dwelt as-far-as [the] entrance of [the] wilderness from the River Euphrates, for their livestock had multiplied in [the] land of Gilead.",
+      "literary": "To the east he also settled as far as the edge of the wilderness that extends from the Euphrates River, because their livestock had multiplied in the land of Gilead.",
+      "dynamic": "To the east they also spread out to the edge of the desert bordering the Euphrates River, because their herds and flocks had multiplied greatly in the land of Gilead.",
+      "exegetical_note": "Describes the eastward pastoral expansion of Reuben’s clans across the Syrian steppe toward the Euphrates (הַנָּהָר פְּרָת, H5104 + H6578). WLC carries a Masoretic exegetical word-division note on לְ/ב֣וֹא (divided prefix לְ + Qal infinitive construct of בּוֹא H935, vs. undivided לְב֣וֹא, ‘to the entering/entrance of,’ idiomatically ‘up to the border/edge of’), followed by directional-he מִדְבָּרָה (‘toward the wilderness,’ מִדְבָּר H4057—distinct from the homograph מִדְבָּר II ‘mouth’). Double preposition לְמִן (H4480) indicates geographic orientation (‘bordering from / stretching from’ the Euphrates)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1CH-05-P1",
+      "is_poetry": false,
+      "analytical": "And in [the] days of Saul they made war with the Hagrites, and they fell by their hand; and they dwelt in their tents over all [the] face of [the] east of Gilead.",
+      "literary": "In the days of Saul they waged war against the Hagrites, who fell by their hand; and they lived in their tents throughout all the region east of Gilead.",
+      "dynamic": "During the reign of Saul, they went to war against the Hagrites and defeated them, taking over their encampments throughout the entire region east of Gilead.",
+      "exegetical_note": "Records an otherwise unattested victory by Reubenite pastoralists during King Saul’s reign against the nomadic Hagrites (הַהַגְרִאִים, H1905, an Arabian desert tribe also mentioned in v. 19; 27:31; Ps 83:7; interestingly, Swete LXX translates the gentilic etymologically as τοὺς παροίκους, ‘the resident aliens,’ reading it from Hebrew גֵּר). In the geographic idiom עַל־כָּל־פְּנֵי מִזְרָח לַגִּלְעָד (lit. ‘upon the entire face of the east belonging to Gilead’), עַל (H5921) has its spatial sense ‘across / throughout.’"
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1CH-05-P2",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Gad opposite them dwelt in [the] land of Bashan as-far-as Salecah:",
+      "literary": "Now the descendants of Gad lived beside them in the land of Bashan as far as Salecah:",
+      "dynamic": "The descendants of Gad lived beside them in the land of Bashan as far east as Salecah.",
+      "exegetical_note": "Masoretic paragraph start (#3 of 9), introducing the second Transjordanian tribe, Gad (גָּד, H1410). Preposition לְנֶגְדָּם (נֶגֶד H5048, ‘opposite / facing / adjacent to them’) situates Gad bordering Reuben in Gilead and extending northeast across Bashan (הַבָּשָׁן, H1316) to the frontier fortress Salecah (סַלְכָה, H5548, modern Salkhad in the Jebel Druze; cf. Deut 3:10; Josh 12:5; Swete LXX Ἐλχά)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1CH-05-P2",
+      "is_poetry": false,
+      "analytical": "Joel the head, and Shapham the second, and Janai, and Shaphat in Bashan.",
+      "literary": "Joel the chief, Shapham the second, Janai, and Shaphat in Bashan.",
+      "dynamic": "Joel was the chief leader, Shapham was second in command, and Janai and Shaphat were also leaders in Bashan.",
+      "exegetical_note": "Lists four prominent Gadite officials in Bashan. Here הָרֹאשׁ (‘the head / chief,’ רֹאשׁ H7218; Swete LXX πρωτότοκος ‘firstborn’) denotes rank rather than a proper name, paired with administrative title הַמִּשְׁנֶה (‘the second in rank / deputy,’ H4932; Swete ὁ δεύτερος). Swete LXX curiously reads Shaphat (שָׁפָט, H8202) as a title, ὁ γραμματεύς (‘the scribe,’ perhaps reading סֹפֵר or שֹׁטֵר)."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1CH-05-P2",
+      "is_poetry": false,
+      "analytical": "And their brothers according-to [the] house of their fathers: Michael, and Meshullam, and Sheba, and Jorai, and Jacan, and Zia, and Eber—seven.",
+      "literary": "Their kinsmen according to their ancestral houses were Michael, Meshullam, Sheba, Jorai, Jacan, Zia, and Eber—seven in all.",
+      "dynamic": "Their kinsmen, listed by ancestral families, were Michael, Meshullam, Sheba, Jorai, Jacan, Zia, and Eber—seven in total.",
+      "exegetical_note": "Here לְבֵית (‘according to the house of,’ בַּיִת H1004) in the standard kinship formula לְבֵית אֲבוֹתֵיהֶם (‘according to their ancestral houses’). Note that MT enumerates seven exact names and sums them with שִׁבְעָה (‘seven,’ H7651), whereas Swete LXX miscounts ὀκτώ (‘eight’) while garbling Jacan and Zia into Χιμὰ Ζοῦε and Eber into Ὠβήδ."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1CH-05-P2",
+      "is_poetry": false,
+      "analytical": "These [were the] sons of Abihail son of Huri, son of Jaroah, son of Gilead, son of Michael, son of Jeshishai, son of Jahdo, son of Buz;",
+      "literary": "These were the descendants of Abihail son of Huri, son of Jaroah, son of Gilead, son of Michael, son of Jeshishai, son of Jahdo, son of Buz;",
+      "dynamic": "These men were descendants of Abihail, whose lineage went back through Huri, Jaroah, Gilead, Michael, Jeshishai, Jahdo, and Buz.",
+      "exegetical_note": "Masoretic paragraph start (#4 of 9), carrying a Masoretic pause stroke (paseq) after בֶּן־בּוּז. Connects the seven clan leaders of v. 13 upward through an eight-generation Gadite pedigree from Abihail (אֲבִיחַיִל, H32, ‘my father is might’) to Buz (בּוּז, H938). Note the presence of Gilead (גִּלְעָד, H1568) as a personal/eponymous ancestor inside the Gadite line (distinct from Manasseh’s grandson Gilead in Num 26:29). Swete LXX transmits Buz as Ζαβουχάμ."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1CH-05-P2",
+      "is_poetry": false,
+      "analytical": "Ahi son of Abdiel, son of Guni, [was] head of [the] house of their fathers.",
+      "literary": "Ahi son of Abdiel, son of Guni, was head of their ancestral house.",
+      "dynamic": "Ahi son of Abdiel and grandson of Guni was the head of their ancestral family.",
+      "exegetical_note": "Identifies the senior head of this Gadite house: Ahi (אֲחִי, H277, probably a shortened form of Ahijah) son of Abdiel (עַבְדִּיאֵל, H5661, ‘servant of God’) son of Guni (גּוּנִי, H1476). Here רֹאשׁ (‘head,’ H7218) denotes leadership and לְבֵית (‘of the house of,’ H1004) denotes ancestral lineage. Swete LXX overlooks the name אֲחִי entirely and joins Abdiel onto the chain of v. 14 (υἱοῦ Ἀβδεὴλ υἱοῦ Γουνεί)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1CH-05-P2",
+      "is_poetry": false,
+      "analytical": "And they dwelt in Gilead, in Bashan and in its daughter-towns, and in all [the] pasturelands [open-lands] of Sharon upon their farthest-limits.",
+      "literary": "They lived in Gilead, in Bashan and its surrounding towns, and in all the pasturelands of Sharon to their very borders.",
+      "dynamic": "The Gadites settled throughout Gilead, Bashan and its surrounding towns, and all the pasturelands of Sharon as far as they extended.",
+      "exegetical_note": "First occurrence in 1 Chronicles of the key territorial term מִגְרָשׁ (‘pasturelands / open grazing lands,’ H4054; occurring 43× across chs. 5–6, avoiding archaic ‘suburbs’; Swete LXX τὰ περίχωρα ‘surrounding lands’). Feminine plural וּבִבְנֹתֶיהָ (lit. ‘and in its daughters,’ בַּת H1323) is the standard Hebrew geographical idiom for dependent satellite towns (Swete ταῖς κώμαις αὐτῶν ‘their villages’). Crucially, Sharon (שָׁרוֹן, H8289) here is NOT the western Mediterranean coastal plain, but the fertile Transjordanian tableland of Sharon (corroborated by the ninth-century BCE Mesha Stele, line 13). Preposition עַל־תּוֹצְאוֹתָם (H5921 + תּוֹצָאָה H8444 ‘outgoing / extremity’) means ‘to their farthest boundaries.’"
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1CH-05-P2",
+      "is_poetry": false,
+      "analytical": "All of them were enrolled-by-genealogy in [the] days of Jotham king of Judah and in [the] days of Jeroboam king of Israel.",
+      "literary": "All of these were enrolled by genealogy in the days of Jotham king of Judah and in the days of Jeroboam king of Israel.",
+      "dynamic": "All of these were officially registered in the genealogical records during the reigns of King Jotham of Judah and King Jeroboam of Israel.",
+      "exegetical_note": "Dates the Transjordanian census archive (הִתְיַחְשׂוּ, Hithpael Qatal of יָחַשׂ H3187) to the eighth century BCE under Jotham of Judah (יוֹתָם, H3147, regent/king c. 750–732 BCE; 2 Kgs 15:32–38) and Jeroboam II of Israel (יָרָבְעָם, H3379, c. 793–753 BCE; 2 Kgs 14:23–29), who briefly restored Israelite sovereignty over Transjordan just prior to the Assyrian crisis. Whether this reflects two successive enrollments or overlapping regencies, it underscores the Chronicler’s appeal to dated royal records."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1CH-05-P3",
+      "is_poetry": false,
+      "analytical": "[The] sons of Reuben, and [the] Gadites, and [the] half tribe of Manasseh—of [the] sons of valor, men bearing shield and sword and drawing bow and trained [for] battle—[were] forty-four thousand seven hundred and sixty going-forth [to] war.",
+      "literary": "The Reubenites, the Gadites, and the half-tribe of Manasseh had valiant men who carried shield and sword, drew the bow, and were trained for battle—forty-four thousand seven hundred and sixty men ready for military service.",
+      "dynamic": "The tribes of Reuben, Gad, and the eastern half-tribe of Manasseh had 44,760 valiant warriors ready for battle—men skilled in warfare who carried shields and swords and drew the bow.",
+      "exegetical_note": "Masoretic paragraph start (#5 of 9), introducing a joint military account of all two-and-a-half Transjordanian tribes (vv. 18–22). Key military terms include שֵׁבֶט (‘tribe,’ H7626), חַיִל (‘valor / strength,’ H2428 in idiom בְּנֵי־חַיִל ‘men of valor’; Swete υἱῶν δυνάμεως), and צָבָא (‘army / war,’ H6635 in military idiom יֹצְאֵי צָבָא ‘those going out to war / fit for active military service’). Concrete participle דֹרְכֵי קֶשֶׁת (lit. ‘treaders of the bow,’ דָּרַךְ H1869) depicts bracing a heavy composite bow with the foot in order to string or bend it. The total 44,760 closely resembles the combined Transjordanian vanguard of 40,000 in Josh 4:13."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1CH-05-P3",
+      "is_poetry": false,
+      "analytical": "And they made war with the Hagrites, and Jetur, and Naphish, and Nodab.",
+      "literary": "They waged war against the Hagrites, Jetur, Naphish, and Nodab.",
+      "dynamic": "They went to war against the Hagrites and their allies from Jetur, Naphish, and Nodab.",
+      "exegetical_note": "Names the four desert confederates fought by the Transjordanian coalition: the Hagrites (הַהַגְרִיאִים, H1905, cf. v. 10), Jetur (יְטוּר, H3195, later Ituraea northeast of Galilee), Naphish (נָפִישׁ, H5305), and Nodab (נוֹדָב, H5114). Both Jetur and Naphish appear as sons of Ishmael in Gen 25:15 and 1 Chr 1:31. Unlike v. 10, Swete LXX here transcribes the Hagrites properly as τῶν Ἁγαρηνῶν."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1CH-05-P3",
+      "is_poetry": false,
+      "analytical": "And they were helped against them, and the Hagrites and all who [were] with them were given into their hand; for to God they cried-out in the battle, and he was entreated by them because they trusted in him.",
+      "literary": "They received help against them, and the Hagrites along with all their allies were given over into their hands, for they cried out to God in the midst of battle, and he answered their plea because they placed their trust in him.",
+      "dynamic": "They received divine help against their enemies, and the Hagrites along with all their allies were handed over to them. They had cried out to God during the battle, and he answered their prayer because they put their trust in him.",
+      "exegetical_note": "Contains H430 #1 of 6 in ch. 5 (לֵאלֹהִים, ‘to God’; 0× H3068). Encapsulates the Chronicler’s core theology of holy war (cf. 2 Chr 13:14–18; 14:10–11; 20:15): passive verbs וַיֵּעָזְרוּ (‘they were helped,’ Niphal of עָזַר H5826, with עֲלֵיהֶם H5921 ‘against them’) and וַיִּנָּתְנוּ בְיָדָם (‘were given into their hand,’ Niphal of נָתַן) function as divine passives explained by two causal כִּי clauses—they cried out (זָעֲקוּ, H2199) to God and trusted (בָטְחוּ, H982) in him. Notice the late-Hebrew relative prefix שֶׁ in שֶׁעִמָּהֶם (‘who were with them,’ Swete misreads as τὰ σκηνώματα αὐτῶν ‘their tents’) and the striking Niphal infinitive absolute וְנַעְתּוֹר (עָתַר H6279, ‘he allowed himself to be entreated / answered their plea’; Swete ἐπήκουσεν αὐτοῖς) continuing the finite verb sequence."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1CH-05-P3",
+      "is_poetry": false,
+      "analytical": "And they took-captive their livestock: their camels, fifty thousand, and sheep, two hundred and fifty thousand, and donkeys, two thousand, and human beings [living-beings of humankind], a hundred thousand.",
+      "literary": "They captured their livestock: fifty thousand camels, two hundred and fifty thousand sheep, two thousand donkeys, and one hundred thousand people.",
+      "dynamic": "They captured the enemy’s livestock—50,000 camels, 250,000 sheep, and 2,000 donkeys—as well as 100,000 captives.",
+      "exegetical_note": "Catalogs the immense desert plunder seized under verb וַיִּשְׁבּוּ (‘they took captive,’ שָׁבָה H7617). Uses the anthropological pair נֶפֶשׁ אָדָם (נֶפֶשׁ H5315 + אָדָם H120, lit. ‘living beings of humankind’ = ‘human persons / captives’; cf. Num 31:35, 40; Swete ψυχὰς ἀνδρῶν). Note a major numerical variant in Swete LXX: Codex Vaticanus reads only πεντακισχιλίας (‘5,000 camels’) instead of MT חֲמִשִּׁים אֶלֶף (‘50,000 camels’), while agreeing with MT on 250,000 sheep, 2,000 donkeys, and 100,000 captives."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1CH-05-P3",
+      "is_poetry": false,
+      "analytical": "For many slain fell, because from God [was] the battle; and they dwelt in their place until the exile.",
+      "literary": "For many fell slain, because the battle was of God. They settled in their territory until the exile.",
+      "dynamic": "Many of the enemy fell slain in the fighting, because the battle belonged to God. So the Israelites settled in their territory and remained there until the exile.",
+      "exegetical_note": "Contains H430 #2 of 6 in ch. 5 (מֵהָאֱלֹהִים, ‘from God’). Here חֲלָלִים (‘slain / pierced casualties,’ חָלָל I H2491; Swete LXX τραυματίαι ‘wounded/slain’) is distinct from the homograph חָלָל II (‘profaned’). The stark theological maxim כִּי מֵהָאֱלֹהִים הַמִּלְחָמָה (‘for the battle was from God,’ echoing 1 Sam 17:47 and 2 Chr 20:15) stands in somber tension with the closing horizon עַד־הַגֹּלָה (‘until the exile,’ גּוֹלָה H1473), foreshadowing the tragic reversal of vv. 25–26."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1CH-05-P3",
+      "is_poetry": false,
+      "analytical": "And [the] sons of [the] half tribe of Manasseh dwelt in the land; from Bashan as-far-as Baal-hermon and Senir and Mount Hermon they multiplied.",
+      "literary": "Now the members of the half-tribe of Manasseh lived in the land; they were very numerous from Bashan as far as Baal-hermon, Senir, and Mount Hermon.",
+      "dynamic": "The people of the eastern half-tribe of Manasseh also lived in that region, and they grew very numerous from Bashan all the way to Baal-hermon, Senir, and Mount Hermon.",
+      "exegetical_note": "Masoretic paragraph start (#6 of 9), completing the Transjordanian triad with eastern Manasseh (שֵׁבֶט H7626, ‘tribe’). Maps their northern frontier across Bashan up to the anti-Lebanon massif—Baal-hermon (בַּעַל חֶרְמוֹן, H1179; Judg 3:3), Senir (שְׂנִיר, H8149, the Amorite name for Hermon in Deut 3:9), and Mount Hermon (הַר־חֶרְמוֹן, H2768). Swete LXX adds καὶ ἐν τῷ Λιβάνῳ (‘and in Lebanon’) before ‘they multiplied.’"
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1CH-05-P3",
+      "is_poetry": false,
+      "analytical": "And these [were the] heads of [the] house of their fathers: even Epher, and Ishi, and Eliel, and Azriel, and Jeremiah, and Hodaviah, and Jahdiel—men, mighty-warriors of valor, men of renown [names], heads of [the] house of their fathers.",
+      "literary": "These were the heads of their ancestral houses: Epher, Ishi, Eliel, Azriel, Jeremiah, Hodaviah, and Jahdiel—mighty warriors of valor, men of renown, heads of their ancestral houses.",
+      "dynamic": "These were the leaders of their ancestral families: Epher, Ishi, Eliel, Azriel, Jeremiah, Hodaviah, and Jahdiel. They were courageous warriors, famous men, and heads of their clans.",
+      "exegetical_note": "Note the initial conjunction vav on וְעֵפֶר (‘even Epher,’ omitted in Swete LXX Ὄφερ; retained transparently in OAV). Pairs the warrior epithets גִּבּוֹרֵי חַיִל (גִּבּוֹר H1368 + חַיִל H2428, ‘mighty warriors of valor’) paired with אַנְשֵׁי שֵׁמוֹת (lit. ‘men of names’ = ‘men of renown / famous leaders,’ cf. Gen 6:4; Num 16:2; Swete ἄνδρες ὀνομαστοί)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1CH-05-P3",
+      "is_poetry": false,
+      "analytical": "Yet they committed-unfaithfulness against [the] God of their fathers, and played-the-harlot after [the] gods of [the] peoples of the land whom God had destroyed from before them.",
+      "literary": "But they acted in unfaithfulness against the God of their fathers and prostituted themselves to the gods of the peoples of the land, whom God had destroyed before them.",
+      "dynamic": "Yet they acted unfaithfully toward the God of their ancestors and prostituted themselves by worshiping the gods of the native peoples whom God had destroyed before them.",
+      "exegetical_note": "Contains H430 #3–5 of 6 in ch. 5: singular ‘God of their fathers,’ plural ‘gods of the peoples of the land’ (אֱלֹהֵי עַמֵּי־הָאָרֶץ, Swete θεῶν λαῶν τῆς γῆς), and singular ‘God’ who drove them out. Crucially introduces the signature Chronicler verb of covenant treason, וַיִּמְעֲלוּ (Qal wayyiqtol of מָעַל H4603, ‘act unfaithfully / commit treachery,’ recurring at 2:7; 9:1; 10:13; Swete ἠθέτησαν), paired with covenant-infidelity metaphor וַיִּזְנוּ אַחֲרֵי (זָנָה H2181, ‘prostitute oneself / play the harlot after’ foreign deities; cf. Exod 34:15; Judg 2:17). The sharp contrast between v. 20 (trusting God -> victory) and v. 25 (unfaithfulness -> exile) articulates the Chronicler’s principle of immediate moral accountability."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1CH-05-P3",
+      "is_poetry": false,
+      "analytical": "So [the] God of Israel stirred-up [the] spirit of Pul king of Assyria and [the] spirit of Tilgath-pilneser king of Assyria, and he carried-them-into-exile—the Reubenites, and the Gadites, and [the] half tribe of Manasseh—and brought them to Halah, and Habor, and Hara, and [the] river Gozan, until this day.",
+      "literary": "So the God of Israel stirred up the spirit of Pul king of Assyria and the spirit of Tilgath-pilneser king of Assyria, and he carried them into exile—the Reubenites, the Gadites, and the half-tribe of Manasseh—and brought them to Halah, Habor, Hara, and the river Gozan, to this day.",
+      "dynamic": "Therefore the God of Israel stirred up the spirit of Pul king of Assyria—that is, King Tiglath-pileser of Assyria—and he deported the Reubenites, the Gadites, and the eastern half-tribe of Manasseh. He carried them away to Halah, Habor, Hara, and the river Gozan, where they remain to this day.",
+      "exegetical_note": "Contains H430 #6 of 6 in ch. 5 (אֱלֹהֵי יִשְׂרָאֵל, ‘the God of Israel’; 0× H3068) and a Masoretic pause stroke (paseq) after לַחְלַח. Theology of sovereign providence: God himself ‘stirred up the spirit’ (וַיָּעַר … אֶת־רוּחַ, Hiphil of עוּר H5782 + רוּחַ H7307; compare 2 Chr 36:22; Ezra 1:1 of Cyrus!) of Assyria’s ruler. Historically, Pul (פּוּל, H6322, Akkadian Pūlu, cf. 2 Kgs 15:19) was the Babylonian throne name of Tiglath-pileser III (here spelled defective תִּלְּגַת פִּלְנֶסֶר, H8407); tellingly, the following deportation verbs וַיַּגְלֵם (‘and he exiled them’) and וַיְבִיאֵם (‘and he brought them’) are 3ms SINGULAR, confirming that the vav before ‘the spirit of Tilgath-pilneser’ can be read epexegetically (‘even / that is,’ reflected in ODV while OAV/OLV preserve Hebrew literal parallelism). Deportation sites Halah, Habor, and the river Gozan echo 2 Kgs 17:6; 18:11, with MT adding Hara (הָרָא, H2024; omitted by Swete LXX, which reads Χαὰχ καὶ Χαβὼρ καὶ ἐπὶ ποταμὸν Χωζάρ)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1CH-05-P4",
+      "is_poetry": false,
+      "analytical": "[The] sons of Levi: Gershon, Kohath, and Merari.",
+      "literary": "The sons of Levi were Gershon, Kohath, and Merari.",
+      "dynamic": "The sons of Levi were Gershon, Kohath, and Merari.",
+      "exegetical_note": "Masoretic paragraph start (#7 of 9), opening the great Levitical and priestly centerpiece of the genealogies (MT 5:27–6:66). Versification note: in English Bible translations and the Greek Septuagint (Swete LXX, Codex Vaticanus), MT 5:27–41 corresponds to 6:1–15 (a 15-verse chapter-boundary shift continuing through ch. 6, where MT 6:1–66 corresponds to 6:16–81). All Greek comparisons for 5:27–41 therefore cite the true aligned Swete LXX verses 6:1–15: here Swete 6:1 reads Υἱοὶ Λευεί· Γεδσών, Καὰθ καὶ Μαραρεί. Note that v. 27 spells Levi’s eldest son Gershon (גֵּרְשׁוֹן, H1648, matching Gen 46:11; Exod 6:16), whereas 6:1 uses the alternate spelling Gershom (גֵּרְשֹׁם, H1647)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1CH-05-P4",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Kohath: Amram, Izhar, and Hebron, and Uzziel.",
+      "literary": "The sons of Kohath were Amram, Izhar, Hebron, and Uzziel.",
+      "dynamic": "The sons of Kohath were Amram, Izhar, Hebron, and Uzziel.",
+      "exegetical_note": "Corresponds to 6:2 in English versions and Swete LXX (καὶ υἱοὶ Καάθ· Ἀμβρὰμ καὶ Ἰσσάαρ, Χεβρὼν καὶ Ὀζειήλ). Lists the four Kohathite ancestral clans matching Exod 6:18, Num 3:19, and 1 Chr 6:3 (MT), preparing immediately for the high-priestly branch through Amram and Aaron."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1CH-05-P4",
+      "is_poetry": false,
+      "analytical": "And [the] children [sons] of Amram: Aaron, and Moses, and Miriam. And [the] sons of Aaron: Nadab, and Abihu, Eleazar, and Ithamar.",
+      "literary": "The children of Amram were Aaron, Moses, and Miriam. The sons of Aaron were Nadab, Abihu, Eleazar, and Ithamar.",
+      "dynamic": "The children of Amram were Aaron, Moses, and Miriam. The sons of Aaron were Nadab, Abihu, Eleazar, and Ithamar.",
+      "exegetical_note": "Masoretic paragraph start (#8 of 9); corresponds to 6:3 in English versions and Swete LXX (καὶ υἱοὶ Ἀμβράν· Ἀαρὼν καὶ Μωυσῆς καὶ Μαριάμ…). Hebrew plural בְּנֵי (‘sons / children,’ H1121) includes Miriam (מִרְיָם, H4813) alongside Aaron and Moses (cf. Num 26:59). Aaron’s four sons match Exod 6:23 and Num 3:2; after Nadab and Abihu perished for offering unauthorized fire (Lev 10:1–2; 1 Chr 24:2), the high priesthood descended through Eleazar."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "1CH-05-P4",
+      "is_poetry": false,
+      "analytical": "Eleazar became [the] father of Phinehas; Phinehas became [the] father of Abishua;",
+      "literary": "Eleazar became the father of Phinehas; Phinehas became the father of Abishua,",
+      "dynamic": "Eleazar was the father of Phinehas, Phinehas was the father of Abishua,",
+      "exegetical_note": "Masoretic paragraph start (#9 of 9); corresponds to 6:4 in English versions and Swete LXX (Ἐλεαζὰρ ἐγέννησεν τὸν Φεινεές, Φεινεὲς ἐγέννησεν τὸν Ἀβεισού). Launches the unbroken 22-generation Zadokite high-priestly lineage from Eleazar to the Babylonian exile (vv. 30–41; parallel in part to 6:35–38 and Ezra 7:1–5). Phinehas (פִּינְחָס, H6372, an Egyptian loan-name meaning ‘the Nubian / dark-skinned one’) received the covenant of perpetual priesthood in Num 25:11–13."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "1CH-05-P4",
+      "is_poetry": false,
+      "analytical": "and Abishua fathered Bukki, and Bukki fathered Uzzi;",
+      "literary": "Abishua fathered Bukki, and Bukki fathered Uzzi,",
+      "dynamic": "Abishua was the father of Bukki, Bukki was the father of Uzzi,",
+      "exegetical_note": "Corresponds to 6:5 in English versions and Swete LXX (Ἀβεισοὺ ἐγέννησεν τὸν Βωέ, καὶ Βωὲ ἐγέννησεν τὸν Ὀζεί). Continues the linear Hiphil הוֹלִיד (‘fathered,’ יָלַד H3205) chain through Bukki (בֻּקִּי, H1231) and Uzzi (עֻזִּי, H5813; repeated in 6:36 and Ezra 7:4)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "1CH-05-P4",
+      "is_poetry": false,
+      "analytical": "and Uzzi fathered Zerahiah, and Zerahiah fathered Meraioth;",
+      "literary": "Uzzi fathered Zerahiah, and Zerahiah fathered Meraioth,",
+      "dynamic": "Uzzi was the father of Zerahiah, Zerahiah was the father of Meraioth,",
+      "exegetical_note": "Corresponds to 6:6 in English versions and Swete LXX (Ὀζεὶ ἐγέννησε τὸν Ζαραιά, Ζαραιὰ ἐγέννησεν τὸν Μαρειήλ, spelling Meraioth as Mariel). Traces the pre-monarchic Eleazarite priestly line through Zerahiah (זְרַחְיָה, H2228, ‘Yahweh has risen/shined’) and Meraioth (מְרָיוֹת, H4812; cf. 6:36–37; Ezra 7:3–4)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "1CH-05-P4",
+      "is_poetry": false,
+      "analytical": "Meraioth fathered Amariah, and Amariah fathered Ahitub;",
+      "literary": "Meraioth fathered Amariah, and Amariah fathered Ahitub,",
+      "dynamic": "Meraioth was the father of Amariah, Amariah was the father of Ahitub,",
+      "exegetical_note": "Corresponds to 6:7 in English versions and Swete LXX (καὶ Μαρειὴλ ἐγέννησεν τὸν Ἀμαρειά, καὶ Ἀμαρειὰ ἐγέννησεν τὸν Ἀχειτώβ). Introduces Amariah (אֲמַרְיָה, H568, ‘Yahweh has promised’) and Ahitub (אֲחִיטוּב, H285, ‘my brother is goodness’), grandfather of Zadok (distinct from the Elide Ahitub of Ithamar’s house in 1 Sam 14:3; 22:9)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "1CH-05-P4",
+      "is_poetry": false,
+      "analytical": "and Ahitub fathered Zadok, and Zadok fathered Ahimaaz;",
+      "literary": "Ahitub fathered Zadok, and Zadok fathered Ahimaaz,",
+      "dynamic": "Ahitub was the father of Zadok, Zadok was the father of Ahimaaz,",
+      "exegetical_note": "Corresponds to 6:8 in English versions and Swete LXX (καὶ Ἀχειτὼβ ἐγέννησεν τὸν Σαδώκ, καὶ Σαδὼκ ἐγέννησεν τὸν Ἀχειμάας). Reaches David and Solomon’s celebrated priest Zadok (צָדוֹק, H6659, ‘righteous’; cf. 2 Sam 8:17; 1 Kgs 2:35) and his fleet-footed son Ahimaaz (אֲחִימָעַץ, H290; 2 Sam 15:27; 18:19–29)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "1CH-05-P4",
+      "is_poetry": false,
+      "analytical": "and Ahimaaz fathered Azariah, and Azariah fathered Johanan;",
+      "literary": "Ahimaaz fathered Azariah, and Azariah fathered Johanan,",
+      "dynamic": "Ahimaaz was the father of Azariah, Azariah was the father of Johanan,",
+      "exegetical_note": "Corresponds to 6:9 in English versions and Swete LXX (καὶ Ἀχειμάας ἐγέννησεν τὸν Ἀζαριά, καὶ Ἀζαρίας ἐγέννησεν τὸν Ἰωανάς). Introduces the first post-Zadok Azariah (עֲזַרְיָה, H5838, ‘Yahweh has helped’; compare 1 Kgs 4:2, where Azariah son of Zadok [grandson] serves as Solomon’s priest) and his son Johanan (יוֹחָנָן, H3110)."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "1CH-05-P4",
+      "is_poetry": false,
+      "analytical": "and Johanan fathered Azariah—he [was the one] who served-as-priest in the house which Solomon built in Jerusalem;",
+      "literary": "and Johanan fathered Azariah (it was he who served as priest in the house that Solomon built in Jerusalem);",
+      "dynamic": "and Johanan was the father of Azariah, who served as priest in the temple that Solomon built in Jerusalem.",
+      "exegetical_note": "Corresponds to 6:10 in English versions and Swete LXX (καὶ Ἰωανὰς ἐγέννησεν τὸν Ἀζαρίαν· οὗτος ἱεράτευσεν ἐν τῷ οἴκῳ ᾧ ᾠκοδόμησεν Σαλωμὼν ἐν Ἰερουσαλήμ). Here בַּבַּיִת (בַּיִת H1004) denotes ‘the house [temple].’ Denominative Piel verb כִּהֵן (כָּהַן H3547, ‘act/serve as priest’) highlights the inauguration of the Solomonic Temple priesthood—note that because the same name Azariah appears in both v. 35 (Zadok’s grandson, Solomon’s contemporary in 1 Kgs 4:2) and v. 36 (son of Johanan), scholars observe either that the explanatory note originally attached to the earlier Azariah of v. 35 or that this later Azariah is remembered for courageous temple service under Uzziah (2 Chr 26:17–20)."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "1CH-05-P4",
+      "is_poetry": false,
+      "analytical": "and Azariah fathered Amariah, and Amariah fathered Ahitub;",
+      "literary": "and Azariah fathered Amariah, and Amariah fathered Ahitub,",
+      "dynamic": "Azariah was the father of Amariah, Amariah was the father of Ahitub,",
+      "exegetical_note": "Corresponds to 6:11 in English versions and Swete LXX (καὶ ἐγέννησεν Ἀζαριὰ τὸν Ἀμαριά, καὶ Ἀμαριὰ ἐγέννησεν τὸν Ἀχειτώβ). Shifts momentarily from Qatal הוֹלִיד to Hiphil wayyiqtol וַיּוֹלֶד (‘and he fathered’) after the narrative notice of v. 36. Amariah and Ahitub repeat ancestral priestly names from v. 33 (papponymy was standard in ancient Near Eastern priestly families; compare Amariah the chief priest under Jehoshaphat in 2 Chr 19:11)."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "1CH-05-P4",
+      "is_poetry": false,
+      "analytical": "and Ahitub fathered Zadok, and Zadok fathered Shallum;",
+      "literary": "Ahitub fathered Zadok, and Zadok fathered Shallum,",
+      "dynamic": "Ahitub was the father of Zadok, Zadok was the father of Shallum,",
+      "exegetical_note": "Corresponds to 6:12 in English versions and Swete LXX (καὶ Ἀχειτὼβ ἐγέννησεν τὸν Σαδώκ, καὶ Σαδὼκ ἐγέννησεν τὸν Σαλώμ). Lists the second Zadok (צָדוֹק, H6659) and Shallum (שַׁלּוּם, H7967; called Meshullam in 9:11 and Neh 11:11, and matching Ezra 7:2)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "1CH-05-P4",
+      "is_poetry": false,
+      "analytical": "and Shallum fathered Hilkiah, and Hilkiah fathered Azariah;",
+      "literary": "Shallum fathered Hilkiah, and Hilkiah fathered Azariah,",
+      "dynamic": "Shallum was the father of Hilkiah, Hilkiah was the father of Azariah,",
+      "exegetical_note": "Corresponds to 6:13 in English versions and Swete LXX (καὶ Σαλὼμ ἐγέννησεν τὸν Χελκείαν, καὶ Χελκείας ἐγέννησεν τὸν Ἀζαριά). Names Hilkiah (חִלְקִיָּה, H2518, ‘my portion is Yahweh’), the renowned high priest who discovered the Book of the Law in the Temple during Josiah’s reform in 622 BCE (2 Kgs 22:8; 2 Chr 34:14), and his son Azariah (cf. 9:11; Ezra 7:1)."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "1CH-05-P4",
+      "is_poetry": false,
+      "analytical": "and Azariah fathered Seraiah, and Seraiah fathered Jehozadak;",
+      "literary": "Azariah fathered Seraiah, and Seraiah fathered Jehozadak.",
+      "dynamic": "Azariah was the father of Seraiah, and Seraiah was the father of Jehozadak.",
+      "exegetical_note": "Corresponds to 6:14 in English versions and Swete LXX (καὶ Ἀζαρίας ἐγέννησεν τὸν Σαραιά, καὶ Σαραίας ἐγέννησεν τὸν Ἰωσαδάκ). Names Seraiah (שְׂרָיָה, H8304), the last chief priest of Solomon’s Temple, executed by Nebuchadnezzar at Riblah in 586 BCE (2 Kgs 25:18–21), and his son Jehozadak (יְהוֹצָדָק, H3087, ‘Yahweh is righteous’), father of the post-exilic high priest Jeshua/Joshua (Hag 1:1; Ezra 3:2)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "1CH-05-P4",
+      "is_poetry": false,
+      "analytical": "and Jehozadak went [into exile] when YHWH carried-into-exile Judah and Jerusalem by [the] hand of Nebuchadnezzar.",
+      "literary": "Jehozadak also went into captivity when Yahweh carried Judah and Jerusalem into exile by the hand of Nebuchadnezzar.",
+      "dynamic": "Jehozadak went into exile when Yahweh sent the people of Judah and Jerusalem into captivity through Nebuchadnezzar.",
+      "exegetical_note": "Contains the sole occurrence of H3068 (יְהוָה) in ch. 5 (token #4; 0× H3069). Corresponds to 6:15 in English versions and Swete LXX (καὶ Ἰωσαδὰκ ἐπορεύθη ἐν τῇ μετοικίᾳ μετὰ Ἰούδα καὶ Ἰερουσαλὴμ ἐν χειρὶ Ναβουχοδονοσόρ, notably omitting the divine name Κυρίου and rendering the infinitive clause as a noun ‘in the deportation with Judah and Jerusalem’). MT’s theological formulation בְּהַגְלוֹת יְהוָה … בְּיַד נְבֻכַדְנֶאצַּר (Hiphil infinitive construct of גָּלָה H1540 + בְּיַד ‘by the hand of,’ H3027) insists that even the catastrophe of 586 BCE was Yahweh’s own sovereign judicial act using Babylon as his instrument—while preserving the unbroken Zadokite high-priestly line through Jehozadak into restoration."
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "book_code": "2KI",
+  "book_name": "2 Kings",
+  "chapter": 4,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "2KI-04-P1",
+      "title": "Elisha and the Widow’s Oil",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "2KI-04-P2",
+      "title": "The Shunammite Woman and Her Son",
+      "start_verse": 8,
+      "end_verse": 37
+    },
+    {
+      "id": "2KI-04-P3",
+      "title": "Elisha Purifies the Poisoned Stew",
+      "start_verse": 38,
+      "end_verse": 41
+    },
+    {
+      "id": "2KI-04-P4",
+      "title": "Elisha Feeds a Hundred Men",
+      "start_verse": 42,
+      "end_verse": 44
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "2KI-04-P1",
+      "is_poetry": false,
+      "analytical": "Now a certain woman from [the] wives of [the] sons of the prophets cried-out to Elisha, saying, “Your servant my husband has died, and you know that your servant was fearing YHWH; yet the creditor has come to take my two children to himself for slaves.”",
+      "literary": "One of the wives of the sons of the prophets cried out to Elisha, “My husband, your servant, is dead—and you know how your servant feared Yahweh. Now the creditor has come to take my two children as his slaves.”",
+      "dynamic": "One day the widow of a member of the company of prophets cried out to Elisha, “My husband, your servant, has died, and you know how deeply he revered Yahweh. Now a creditor has come to take my two sons as his slaves!”",
+      "exegetical_note": "WLC paragraph start (first of 4 in ch. 4: vv. 1, 8, 38, 42). Chapter 4 overview: 44 prose verses (all prose with 0 poetic lines), 671 WLC tokens, 6× H3068 (vv. 1, 27, 30, 33, 43, 44), 11× H430 (all Israel’s God in ‘man of God’ across vv. 7, 9, 16, 21, 22, 25 [2×], 27 [2×], 40, 42), 0× H136, 7 Masoretic Ketiv/Qere verses containing 9 K/Q pairs (vv. 2, 3, 5, 7 [double], 16, 23 [double], 34), 13 genuine 2fs suffix tokens (vv. 2 [2×], 3 [2×], 4 [2×], 7 [2×], 13 [2×], 26 [2×], 36) vs 1 pausal 2ms suffix form (v. 24) addressing a male servant, and 44/44 Swete LXX (4 Kingdoms, Codex Vaticanus [B], kaige recension) aligned. No Qumran Dead Sea Scrolls fragments are extant for 2 Kings 4. Contains H3068 #1 of 6 (יְהוָה). Honors locked עֶבֶד (H5650, both respectful ‘servant’ and legal ‘slaves’) and יָרֵא (H3372, ‘fear / revere’). Under Israelite debt law (Exod 21:2–7; Lev 25:39–41; compare Neh 5:5), an unpaid creditor (הַנֹּשֶׁה, H5383, Swete ὁ δανειστὴς) could claim a debtor’s children into temporary debt-servitude until the debt was discharged or the year of release arrived."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "2KI-04-P1",
+      "is_poetry": false,
+      "analytical": "And Elisha said to her, “What shall I do for you? Tell me what there is to you in the house.” And she said, “There is nothing to your maidservant at-all in the house except a flask of oil.”",
+      "literary": "“What can I do for you?” Elisha asked. “Tell me what you have in the house.” She answered, “Your maidservant has nothing left in the house except a flask of oil.”",
+      "dynamic": "Elisha asked her, “How can I help you? Tell me what you have in your house.” She answered, “Your servant has nothing left in the house except a small flask of olive oil.”",
+      "exegetical_note": "Masoretic Ketiv/Qere pair: Ketiv לכי (preserving the archaic northern Israelite 2fs pronominal suffix -kî, recurring in vv. 3 and 7) vs Qere לָךְ (‘to you,’ genuine feminine singular 2fs, as is the preceding לָּךְ); all three primary tiers follow Qere. Strictly overrides automated gloss ‘between’ on בַּבָּיִת (2×, בַּיִת H1004, ‘in the house’). Rare hapax noun אָסוּךְ (H610, from סוּךְ ‘anoint’) denotes a small pouring flask of anointing or cooking oil (Swete LXX renders ὃ ἀλείψομαι ἔλαιον ‘oil with which I may anoint myself,’ omitting הַגִּידִי לִי ‘tell me’ and בַּבַּיִת in the woman’s reply)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "2KI-04-P1",
+      "is_poetry": false,
+      "analytical": "And he said, “Go, borrow for yourself vessels from the outside, from all your neighbors—empty vessels; do not get-too-few.",
+      "literary": "He said, “Go out and borrow vessels from all your neighbors—empty vessels, and do not collect too few.",
+      "dynamic": "Then Elisha said, “Go around and borrow empty jars from all your neighbors—do not ask for just a few.",
+      "exegetical_note": "Masoretic Ketiv/Qere pair: Ketiv שכנכי (archaic northern 2fs suffix -kî) vs Qere שְׁכֵנָיִךְ (‘your neighbors,’ H7934); all three primary tiers follow Qere. Both 2fs suffixes (לָךְ and שְׁכֵנָיִךְ) and all feminine verbs (לְכִי, שַׁאֲלִי, תַּמְעִיטִי) are genuine 2fs addressing the widow. Hiphil jussive אַל־תַּמְעִיטִי (מָעַט H4591, ‘do not make small/few,’ Swete μὴ ὀλιγώσῃς) challenges her to measure her preparation by faith in Yahweh’s abundance."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "2KI-04-P1",
+      "is_poetry": false,
+      "analytical": "And you shall go-in and shut the door behind you and behind your sons, and you shall pour into all these vessels, and the full-[one] you shall set-aside.”",
+      "literary": "Then go inside, shut the door behind you and your sons, and pour into every vessel, setting each one aside as it fills.”",
+      "dynamic": "Then go inside, shut the door behind you and your sons, and pour oil into every one of those jars, setting each aside as it fills up.”",
+      "exegetical_note": "Both 2fs suffix forms (בַּעֲדֵךְ ‘behind you’ and בָּנַיִךְ ‘your sons’) and all four verbs (וּבָאת, וְסָגַרְתְּ, וְיָצַקְתְּ, תַּסִּיעִי) are genuine 2fs addressing the widow. Shutting the door (compare Elisha’s closed door in v. 33) protects the intimate miracle from spectacle. Hiphil תַּסִּיעִי (נָסַע H5265, literally ‘cause to move/remove,’ Swete ἀρεῖς ‘you shall lift away’) directs her to clear each full vessel as her sons bring empty ones."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "2KI-04-P1",
+      "is_poetry": false,
+      "analytical": "So she went from him and shut the door behind her and behind her sons; they [were] bringing-near to her, and she [was] pouring.",
+      "literary": "She left him and shut the door behind herself and her sons. As they kept bringing the vessels to her, she kept pouring.",
+      "dynamic": "So she left him and shut the door behind herself and her sons. They kept bringing jars to her, and she kept pouring.",
+      "exegetical_note": "Masoretic Ketiv/Qere pair: Ketiv מיצקת (mêṣeqet, Hiphil feminine singular participle of יָצַק H3332 with retained yod) vs Qere מוֹצָקֶת (môṣāqet, Hiphil/Qal feminine participle ‘pouring’); all three primary tiers follow Qere (meaning identical: continuous pouring). Paired circumstantial participles הֵם מַגִּשִׁים ... וְהִיא מוֹצָקֶת (‘they were bringing near... and she was pouring’) vividly convey rhythmic, continuous activity; Swete LXX adds ἕως ἐπλήσθησαν τὰ σκεύη (‘until the vessels were filled’), absorbing the opening temporal clause of v. 6."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "2KI-04-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass, when the vessels were-full, that she said to her son, “Bring-near to me yet [another] vessel.” And he said to her, “There is no more vessel.” And the oil stood-still [stopped].",
+      "literary": "When all the vessels stood full, she said to her son, “Bring me yet another vessel.” “There is not one left,” he replied. Then the oil ceased to flow.",
+      "dynamic": "When all the jars were full, she said to one of her sons, “Bring me another jar.” “There are no more jars left,” he replied. Then the oil stopped flowing.",
+      "exegetical_note": "Concrete verb וַיַּעֲמֹד הַשָּׁמֶן (‘and the oil stood still,’ עָמַד H5975, Swete ἔστη) marks the exact cessation of the miracle only when the last borrowed container is filled — recalling Elijah’s unfailing oil jar at Zarephath (1 Kgs 17:14–16). Notice MT uses singular אֶל־בְּנָהּ (‘to her son’) and singular verb וַיֹּאמֶר, whereas Swete LXX levels both to plural πρὸς τοὺς υἱοὺς αὐτῆς (‘to her sons’)."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "2KI-04-P1",
+      "is_poetry": false,
+      "analytical": "And she came and told the man of God, and he said, “Go, sell the oil and pay your debt; and you and your sons shall live on the remainder.”",
+      "literary": "When she went and told the man of God, he answered, “Go, sell the oil and settle your debt; you and your sons will live on what remains.”",
+      "dynamic": "She went and told the man of God what had happened, and he said, “Go and sell the oil and pay off your debt. You and your sons can live on what is left over.”",
+      "exegetical_note": "Contains H430 #1 of 11 (אִישׁ הָאֱלֹהִים ‘man of God’) and a double Masoretic Ketiv/Qere pair: (1) Ketiv נשיכי (archaic northern 2fs -kî) vs Qere נִשְׁיֵךְ (‘your debt,’ נְשִׁי H5386, hapax noun, Swete τοὺς τόκους σου ‘your interest/usury’); (2) Ketiv בניכי (lacking conjunction waw and using archaic -kî) vs Qere וּבָנַיִךְ (‘and your sons’). All three primary tiers follow Qere on both pairs. Both 2fs suffix forms (נִשְׁיֵךְ, וּבָנַיִךְ) and the feminine singular verb תִחְיִי (agreeing with the nearest subject וְאַתְּ ‘you and your sons’) are genuine 2fs addressing the widow."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And the day came-to-pass that Elisha crossed-over to Shunem, and there [was] a great [prominent] woman, and she prevailed-strongly upon him to eat bread. And it came-to-pass, as-often-as he passed-by, he would turn-aside there to eat bread.",
+      "literary": "One day Elisha passed through Shunem, where a prominent woman lived, and she pressed him to stay for a meal. So whenever he came that way, he turned aside there to eat.",
+      "dynamic": "One day Elisha traveled to Shunem, where a wealthy, influential woman lived, and she insisted that he stay for a meal. After that, whenever he passed through town, he stopped at her home to eat.",
+      "exegetical_note": "WLC paragraph start (second of 4 in ch. 4). Introduces the recurring narrative formula וַיְהִי הַיּוֹם (‘and the day came / one day,’ vv. 8, 11, 18). Shunem (שׁוּנֵם, H7766, Swete Σουμάν; modern Sulam) lay in the Jezreel Valley near Mount Moreh along the road between Samaria/Jezreel and Mount Carmel. אִשָּׁה גְדוֹלָה (‘a great woman,’ Swete γυνὴ μεγάλη) denotes social stature, wealth, and independence (compare wealthy Nabal and Barzillai called אִישׁ גָּדוֹל in 1 Sam 25:2; 2 Sam 19:33). Hiphil וַתַּחֲזֶק־בּוֹ (‘she laid firm hold upon him / prevailed urgently on him’) highlights generous, persistent hospitality; frequentative imperfect יָסֻר describes Elisha’s regular visits."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And she said to her husband, “Behold, please, I know that a holy man of God [is] he, passing-by upon us continually.",
+      "literary": "She said to her husband, “Listen—I have come to know that this man who passes our way continually is a holy man of God.",
+      "dynamic": "She said to her husband, “Look, I am certain that this man who keeps stopping by our home is a holy man of God.",
+      "exegetical_note": "Contains H430 #2 of 11 in the unique biblical designation אִישׁ אֱלֹהִים קָדוֹשׁ (‘a holy man of God,’ קָדוֹשׁ H6918 — nowhere else in the Old Testament is קָדוֹשׁ joined to ‘man of God’). Notice the Shunammite woman’s spiritual discernment (יָדַעְתִּי ‘I know/perceive,’ Swete ἔγνων) and initiative in managing her household’s hospitality (תָּמִיד ‘continually,’ H8548)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "Let us make, please, a small walled upper-chamber, and let us place for him there a bed and a table and a seat [chair] and a lampstand; and it shall be, when he comes to us, he may turn-aside there.”",
+      "literary": "Let us build a small walled chamber on the roof and furnish it for him with a bed, a table, a chair, and a lampstand, so that whenever he comes to us, he may lodge there.”",
+      "dynamic": "Let us build a small walled room on the roof and furnish it for him with a bed, a table, a chair, and a lampstand. Then whenever he visits us, he can stay there.”",
+      "exegetical_note": "Cohortative נַעֲשֶׂה־נָּא (locked עָשָׂה H6213) proposes constructing an עֲלִיַּת־קִיר קְטַנָּה (‘a small walled upper-chamber,’ H5944 + קִיר H7023 ‘masonry wall,’ i.e., a permanent brick/stone guest room on the flat roof rather than a temporary thatched shelter; Swete renders ὑπερῷον, τόπον μικρόν ‘an upper room, a small place’). Honors locked מְנוֹרָה (H4501, ‘lampstand,’ Swete λυχνίαν) and כִּסֵּא (H3678, here domestic ‘chair / seat,’ Swete δίφρον, rather than royal throne). The four simple furnishings reflect austere yet honorable hospitality."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And the day came-to-pass that he came there, and he turned-aside into the upper-chamber and lay-down there.",
+      "literary": "One day he came there, turned into the upper chamber, and lay down to rest.",
+      "dynamic": "One day Elisha arrived, went up to his room, and lay down to rest.",
+      "exegetical_note": "Terse narrative transition repeating the opening formula וַיְהִי הַיּוֹם (‘and the day came / one day’) and confirming that the roof-chamber (הָעֲלִיָּה, H5944) was ready for Elisha’s lodging (וַיִּשְׁכַּב־שָׁמָּה, Swete ἐκοιμήθη ἐκεῖ)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And he said to Gehazi his attendant, “Call this Shunammite.” So he called her, and she stood before him.",
+      "literary": "And he said to Gehazi his servant, “Call this Shunammite woman.” When he had called her, she stood before him.",
+      "dynamic": "He told his servant Gehazi, “Call the Shunammite woman.” So Gehazi summoned her, and she came and stood before Elisha.",
+      "exegetical_note": "First appearance of Elisha’s attendant Gehazi (גֵּחֲזִי, H1522, spelled plene גֵּיחֲזִי in vv. 14, 25, 27, 29, 36; Swete Γιεζεί), styled נַעֲרוֹ (‘his young man / attendant,’ H5288). Standing לְפָנָיו (‘before him’) denotes formal respect — though v. 13 reveals Elisha first speaks to her through Gehazi as intermediary, underscoring prophetic decorum."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And he said to him, “Say, please, to her, ‘Behold, you have taken-anxious-care for us [with] all this anxious-care; what [is there] to do for you? Is there [a matter] to speak for you to the king or to [the] commander of the army?’” And she said, “In [the] midst of my people I [am] dwelling.”",
+      "literary": "So Elisha said to Gehazi, “Tell her, ‘You have taken such anxious care for us. What can be done for you? Shall a word be spoken on your behalf to the king or to the commander of the army?’” She replied, “Among my own people I dwell.”",
+      "dynamic": "Elisha said to Gehazi, “Tell her, ‘You have gone to all this trouble to care for us. What can we do for you? Can we speak on your behalf to the king or to the commander of the army?’” She replied, “I live among my own people.”",
+      "exegetical_note": "Both 2fs suffix forms (לָךְ 2×) and feminine forms חָרַדְתְּ and יֹשָׁבֶת are genuine 2fs addressing/uttered by the Shunammite woman. Cognate accusative חָרַדְתְּ אֵלֵינוּ אֶת־כָּל־הַחֲרָדָה הַזֹּאת (חָרַד H2729 + חֲרָדָה H2731, literally ‘you have trembled with all this trembling/anxious solicitude for us’) expresses deeply attentive care. Honors locked מֶלֶךְ (H4428), שַׂר (H8269), and צָבָא (H6635, שַׂר הַצָּבָא ‘commander of the army’), and overrides automated glosses ‘desire’ on אוֹ (H176, ‘or’) and ‘kinsman’ on עַמִּי (עַם H5971, ‘my people’). Notice Swete LXX uses kaige ἐγώ εἰμι for אָנֹכִי (‘I’). Her quiet reply בְּתוֹךְ עַמִּי אָנֹכִי יֹשָׁבֶת (‘in the midst of my own people I dwell’) expresses dignified self-sufficiency and clan security — foreshadowing the ironic reversal in 8:1–6 when famine forces her abroad and she does need royal intervention."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “And what [is there] to do for her?” And Gehazi said, “Truly, she has no son, and her husband [is] old.”",
+      "literary": "“What then is to be done for her?” he asked. Gehazi answered, “Indeed, she has no son, and her husband is old.”",
+      "dynamic": "So Elisha asked, “Then what can be done for her?” Gehazi answered, “She has no son, and her husband is old.”",
+      "exegetical_note": "Asseverative/adversative particle אֲבָל (H61, ‘truly / indeed / however,’ Swete Καὶ μάλα) pinpoints the one deep vulnerability beneath the woman’s material comfort: without an heir and with an aging husband (וְאִישָׁהּ זָקֵן, echoing Sarah’s words in Gen 18:12), her household’s lineage and future security as a widow are precarious."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “Call her.” So he called her, and she stood in the doorway.",
+      "literary": "He said, “Call her.” And when he had called her, she stood in the doorway.",
+      "dynamic": "Elisha said, “Call her back.” So Gehazi called her, and she stood in the doorway.",
+      "exegetical_note": "Standing בַּפָּתַח (‘in the doorway / entrance,’ פֶּתַח H6607, Swete παρὰ τὴν θύραν) echoes Sarah listening at the tent doorway in Gen 18:10 as the promise of a son is announced — an intentional patriarchal type-scene framing vv. 15–17. Swete LXX omits Elisha’s command ‘And he said, “Call her.”’"
+    },
+    {
+      "verse": 16,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “At this appointed-time, at [the] reviving season, you [shall be] embracing a son.” And she said, “No, my lord, O man of God, do not lie [deceive] to your maidservant!”",
+      "literary": "He declared, “At this appointed season next year, you shall hold a son in your arms.” “No, my lord, man of God!” she cried. “Do not deceive your maidservant!”",
+      "dynamic": "Elisha said to her, “About this time next year, you will hold a son in your arms.” “No, my lord!” she protested. “Man of God, please do not mislead your servant!”",
+      "exegetical_note": "Contains H430 #3 of 11 (אִישׁ הָאֱלֹהִים ‘man of God’; Swete omits this title here). Masoretic Ketiv/Qere pair: Ketiv אתי (archaic northern 2fs independent pronoun ʾattî, recurring in v. 23 and 8:1) vs Qere אַתְּ (‘you’ [fem. sg.], H859); all three primary tiers follow Qere. Honors locked מוֹעֵד (H4150, ‘appointed time / season’) and overrides automated gloss ‘kinsfolk’ on חַיָּה (H2416, ‘living / reviving’). Idiom כָּעֵת חַיָּה (‘at the living/reviving time,’ i.e., when the seasonal cycle returns next spring — roughly nine to twelve months hence, Swete ὡς ἡ ὥρα ζῶσα) is lifted directly from Yahweh’s promise of Isaac in Gen 18:10, 14. Piel participle חֹבֶקֶת (‘embracing / clasping in your arms,’ חָבַק H2263) adds maternal tenderness, while her plea אַל־תְּכַזֵּב בְּשִׁפְחָתֶךָ (‘do not lie to / disappoint your maidservant,’ כָּזַב H3576) reveals how painful dashed hopes would be."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And the woman conceived and bore a son at that appointed-time, at [the] reviving season, which Elisha had spoken to her.",
+      "literary": "Yet the woman conceived and gave birth to a son at that very appointed season, when the year came round, just as Elisha had spoken to her.",
+      "dynamic": "Sure enough, the woman became pregnant, and the next year at that very time she gave birth to a son, just as Elisha had told her.",
+      "exegetical_note": "Fulfillment mirrors the promise word-for-word (לַמּוֹעֵד הַזֶּה כָּעֵת חַיָּה ‘at this appointed time, at the reviving season,’ honoring locked מוֹעֵד H4150 and overriding automated gloss ‘kinsfolk’ on חַיָּה H2416), paralleling Sarah’s fulfillment in Gen 21:2."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And the child grew-up; and the day came-to-pass that he went-out to his father, to the reapers.",
+      "literary": "Now when the child had grown, he went out one day to his father among the reapers.",
+      "dynamic": "The child grew older, and one day he went out to join his father with the harvesters.",
+      "exegetical_note": "Strictly overrides corrupted automated gloss ‘be short; shorten’ on הַקֹּצְרִים (קָצַר H7114b, Qal participle ‘the reapers / harvesters,’ Swete τοὺς θερίζοντας — not homograph H7114a ‘be short’). Grain harvest in the Jezreel Valley takes place under intense late-spring heat (April–June), explaining the sudden affliction in v. 19."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And he said to his father, “My head! My head!” And he said to the attendant, “Carry him to his mother.”",
+      "literary": "And he cried to his father, “My head! My head!” His father said to his servant, “Carry him to his mother.”",
+      "dynamic": "Suddenly he cried out to his father, “My head! My head!” The father told a servant, “Carry him home to his mother.”",
+      "exegetical_note": "Overrides automated gloss ‘Rôsh’ on רֹאשִׁי רֹאשִׁי (‘My head! My head!’, H7218, Swete Τὴν κεφαλήν μου, τὴν κεφαλήν μου). The boy’s sudden acute cranial pain during harvest fieldwork points medically to severe sunstroke/heatstroke or cerebral crisis."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "So he lifted him and brought him to his mother, and he sat upon her knees until the noon, and he died.",
+      "literary": "When the servant had carried him and brought him to his mother, the child sat on her lap until noon, and then he died.",
+      "dynamic": "The servant picked him up and carried him to his mother. The boy sat on her lap until noon, and then he died.",
+      "exegetical_note": "Understated, heartbreaking Hebrew parataxis: וַיֵּשֶׁב עַל־בִּרְכֶּיהָ עַד־הַצָּהֳרַיִם וַיָּמֹת (‘and he sat upon her knees until noon, and he died’; Swete omits the first two verbs and renders ἐκοιμήθη ‘he lay/slept on her knees’). Note dual הַצָּהֳרַיִם (‘midday/noon,’ H6672)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And she went-up and laid him down upon [the] bed of the man of God, and shut [the door] behind him, and went-out.",
+      "literary": "She carried him upstairs, laid him upon the bed of the man of God, shut the door behind him, and went out.",
+      "dynamic": "She carried him upstairs and laid him on the bed of the man of God, closed the door behind him, and went out.",
+      "exegetical_note": "Contains H430 #4 of 11 (אִישׁ הָאֱלֹהִים ‘man of God’). Without wailing or preparing burial, the mother climbs directly to the prophet’s roof-chamber (v. 10) and lays her dead son upon Elisha’s own bed (מִטַּת אִישׁ הָאֱלֹהִים), closing the door (וַתִּסְגֹּר בַּעֲדוֹ) in resolute, silent determination to seek the prophet who had promised him."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And she called to her husband and said, “Send, please, to me one of the young-men and one of the female-donkeys, that I may run to the man of God and return.”",
+      "literary": "She called to her husband and said, “Please send me one of the servants and one of the donkeys, so that I may hurry to the man of God and come back.”",
+      "dynamic": "She sent word to her husband, “Please send me one of the servants and a donkey so that I can hurry to the man of God and come right back.”",
+      "exegetical_note": "Contains H430 #5 of 11 (אִישׁ הָאֱלֹהִים ‘man of God’). Cohortatives וְאָרוּצָה ... וְאָשׁוּבָה (‘that I may run... and return,’ רָץ H7323 + שׁוּב H7725) signal urgency — Mount Carmel lay some fifteen to twenty miles northwest across the Jezreel Valley from Shunem — while intentionally withholding news of the boy’s death from her husband."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And he said, “Why [are] you going to him today? [It is] neither new-moon nor Sabbath.” And she said, “Peace [It is well].”",
+      "literary": "He said, “Why are you going to him today? It is neither new moon nor Sabbath.” And she answered, “All is well.”",
+      "dynamic": "He asked, “Why go to him today? It is neither the New Moon festival nor the Sabbath.” “Everything is fine,” she replied.",
+      "exegetical_note": "Double Masoretic Ketiv/Qere pair: (1) Ketiv אתי (archaic northern 2fs pronoun ʾattî) vs Qere אַתְּ (‘you’ [fem. sg.], H859); (2) Ketiv הלכתי (archaic 2fs spelling) vs Qere הֹלֶכֶת (Qal feminine singular participle ‘going,’ H1980); all three primary tiers follow Qere on both pairs. Historically valuable glimpse of northern Israelite piety: faithful Israelites gathered around prophets on חֹדֶשׁ (‘New Moon,’ H2320) and שַׁבָּת (locked ‘Sabbath,’ H7676). Her single-word answer שָׁלוֹם (locked H7965, ‘Peace / It is well,’ Swete Εἰρήνη) deflects inquiry without false detail, echoing Abraham’s guarded words on the way to Moriah (Gen 22:5, 8)."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "Then she saddled the female-donkey and said to her attendant, “Drive and go-on! Do not restrain for me [the pace] in riding, unless I say to you.”",
+      "literary": "Then she saddled the donkey and commanded her young servant, “Drive on without slowing down; do not ease the pace for my sake unless I tell you.”",
+      "dynamic": "So she saddled the donkey and told her servant, “Drive the animal forward as fast as you can! Do not slow down for my sake unless I tell you to.”",
+      "exegetical_note": "Grammatical note: final לָךְ (‘to you’) is a pausal masculine singular form (2ms) spoken by the Shunammite woman to her male servant (נַעֲרָהּ), not feminine singular (confirmed by all three preceding 2ms verbs נְהַג ‘drive,’ לֵךְ ‘go,’ and אַל־תַּעֲצָר ‘do not restrain’). Idiom אַל־תַּעֲצָר־לִי לִרְכֹּב (‘do not hold back for me in riding,’ עָצַר H6113 + רָכַב H7392) instructs the servant running behind the donkey to keep full speed regardless of her comfort. Notice Swete LXX joins the end of v. 24 onto the start of v. 25, reading Δεῦρο καὶ πορεύσῃ (‘Come and you shall go’) as continuation of her speech."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "So she went and came to the man of God, to Mount Carmel. And it came-to-pass, when the man of God saw her from opposite, that he said to Gehazi his attendant, “Behold, yonder Shunammite!",
+      "literary": "So she set out and came to the man of God at Mount Carmel. When the man of God saw her from a distance, he said to Gehazi his servant, “Look, there is the Shunammite woman!",
+      "dynamic": "So she traveled to Mount Carmel to meet the man of God. When the man of God saw her approaching in the distance, he said to his servant Gehazi, “Look! There is the Shunammite woman!",
+      "exegetical_note": "Contains H430 #6–7 of 11 (2× אִישׁ הָאֱלֹהִים ‘man of God’; Swete replaces the second with Ἐλεισαῖε). Rare demonstrative הַלָּז (H1975, ‘yonder / that one over there,’ Swete ἐκείνη) captures Elisha’s sudden recognition as she rides rapidly up the slopes of Mount Carmel (הַר הַכַּרְמֶל) — immediately sensing an urgent crisis."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "Now run, please, to meet her and say to her, ‘[Is it] peace [well-being] to you? [Is it] peace [well-being] to your husband? [Is it] peace [well-being] to the child?’” And she said, “Peace [It is well].”",
+      "literary": "Run at once to meet her and ask her, ‘Is it well with you? Is it well with your husband? Is it well with the child?’” And she answered, “It is well.”",
+      "dynamic": "Run out to meet her right now and ask her, ‘Are you well? Is your husband well? Is the child well?’” “Everything is well,” she answered him.",
+      "exegetical_note": "Both 2fs suffix forms (לָךְ ‘to you’ and לְאִישֵׁךְ ‘to your husband’) are genuine 2fs addressing the Shunammite woman. Fourfold repetition of locked שָׁלוֹם (H7965, ‘peace / well-being,’ Swete εἰρήνη 4×) heightens the dramatic suspense: she brushes past Gehazi with the same guarded ‘Peace’ used with her husband (v. 23), refusing to unburden her grief to anyone except the prophet himself."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And when she came to the man of God at the mountain, she took-hold of his feet; and Gehazi drew-near to push her away. But the man of God said, “Leave her alone, for her soul [life] [is] bitter within her, and YHWH has hidden [it] from me and has not told me.”",
+      "literary": "When she reached the mountain and came to the man of God, she grasped his feet. Gehazi stepped forward to push her away, yet the man of God intervened: “Leave her be, for her soul is bitter within her, and Yahweh has concealed it from me and has not told me.”",
+      "dynamic": "When she reached the man of God on the mountain, she fell down and grasped his feet. Gehazi came over to push her away, but the man of God said, “Leave her alone! She is in deep anguish, and Yahweh has hidden the reason from me and has not revealed it to me.”",
+      "exegetical_note": "Contains H3068 #2 of 6 (יְהוָה) and H430 #8–9 of 11 (2× אִישׁ הָאֱלֹהִים ‘man of God’; Swete replaces both with Ἐλεισαῖε and adds καὶ σοῦ ‘and from you’ after ‘hidden from me’). Honors locked נֶפֶשׁ (H5315, נַפְשָׁהּ מָרָה־לָהּ ‘her soul is bitter to her,’ Swete κατώδυνος; compare 1 Sam 1:10 of Hannah). Remarkably candid theological confession: prophetic knowledge is never autonomous omniscience, for even Elisha knows only what Yahweh chooses to reveal (הֶעְלִים ‘has concealed,’ עָלַם H5956)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "Then she said, “Did I ask a son from my lord? Did I not say, ‘Do not deceive me’?”",
+      "literary": "Then she said, “Did I ask my lord for a son? Did I not say, ‘Do not deceive me’?”",
+      "dynamic": "Then she said, “Did I ever ask my lord for a son? Did I not plead with you, ‘Do not raise false hopes in me’?”",
+      "exegetical_note": "Strictly overrides corrupted automated gloss ‘be quiet; at ease’ on Hiphil תַשְׁלֶה (שָׁלָה H7952b, ‘deceive / mislead / raise false hopes,’ Swete πλανήσεις — not homograph H7952a ‘be at ease’). Without ever explicitly pronouncing the word ‘dead,’ her two piercing rhetorical questions instantly reveal the tragedy by echoing her own anxious plea in v. 16."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And he said to Gehazi, “Gird-up your loins and take my staff in your hand and go. If you meet a man, do not bless [greet] him; and if a man blesses [greets] you, do not answer him. And you shall place my staff upon [the] face of the boy.”",
+      "literary": "He said to Gehazi, “Tie up your garment around your waist, take my staff in your hand, and go. If you meet anyone, do not greet him; and if anyone greets you, do not reply. And lay my staff upon the face of the child.”",
+      "dynamic": "Elisha immediately told Gehazi, “Tuck your cloak into your belt, take my staff in your hand, and run! If you meet anyone along the way, do not stop to greet them; if anyone greets you, do not answer. Lay my staff across the boy’s face.”",
+      "exegetical_note": "Two grammatical/lexical notes: (1) both תְבָרְכֶנּוּ (‘bless/greet him,’ locked בָּרַךְ H1288) and תַעֲנֶנּוּ (‘answer him,’ עָנָה H6030) carry the energic 3ms object suffix -ennû (‘him,’ confirmed by Swete αὐτόν / αὐτῷ), not 1cp (‘us’); (2) תַעֲנֶנּוּ derives from עָנָה ‘answer,’ not the homograph ‘dwell.’ חֲגֹר מָתְנֶיךָ (‘gird up your loins,’ compare 1 Kgs 18:46) means tucking the long outer robe into the belt for swift running; forbidding Near Eastern roadside greetings (compare Luke 10:4) stresses extreme haste. מִשְׁעֶנֶת (H4938, Swete βακτηρίαν) is the prophet’s walking staff."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And [the] mother of the boy said, “[As] YHWH lives and [as] your life [soul] lives, I will surely not leave you!” So he arose and went after her.",
+      "literary": "Then the boy’s mother declared, “As Yahweh lives, and as your soul lives, I will not forsake you.” So he rose and followed her.",
+      "dynamic": "But the boy’s mother declared, “As surely as Yahweh lives and as you live, I will not leave you!” So Elisha got up and went with her.",
+      "exegetical_note": "Contains H3068 #3 of 6 (יְהוָה). The Shunammite woman invokes the exact solemn oath Elisha himself swore three times to Elijah in 2:2, 4, 6 (חַי־יְהוָה וְחֵי־נַפְשְׁךָ אִם־אֶעֶזְבֶךָּ), refusing to settle for Gehazi or a staff without Elisha’s own presence. Strictly overrides three corrupted automated glosses: ‘kinsfolk’ on חַי (H2416, 2×), ‘restore; repair’ on אֶעֶזְבֶךָּ (H5800a, ‘leave / abandon’), and ‘Leb Qamay’ on וַיָּקָם (קוּם H6965, ‘arose’). Honors locked נֶפֶשׁ (H5315)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "Now Gehazi had gone-on before them and placed the staff upon [the] face of the boy, yet there was no sound [voice] and there was no response [attentiveness]; so he returned to meet him and told him, saying, “The boy has not awakened.”",
+      "literary": "Gehazi went on ahead and laid the staff on the face of the child, but there was no sound or sign of life. Therefore he returned to meet him and told him, “The child has not awakened.”",
+      "dynamic": "Meanwhile, Gehazi had gone on ahead and laid the staff across the boy’s face, but there was no sound and no response. So he went back to meet Elisha and reported, “The boy has not woken up.”",
+      "exegetical_note": "Striking phrase וְאֵין קוֹל וְאֵין קָשֶׁב (‘and there was no voice/sound and no attentiveness/response,’ Swete καὶ οὐκ ἦν φωνὴ καὶ οὐκ ἦν ἀκρόασις) repeats verbatim the eerie silence of Baal on Mount Carmel (1 Kgs 18:29), demonstrating that no prophetic object possesses mechanical magic apart from Yahweh’s living power in answer to prayer (v. 33). Hiphil הֵקִיץ (קוּץ H6974, ‘awakened’) uses the gentle Hebrew metaphor of death as sleep (compare Jer 51:39; Dan 12:2)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And Elisha came into the house, and behold, the boy [was] dead, laid upon his bed.",
+      "literary": "When Elisha entered the house, there lay the boy, dead upon his bed.",
+      "dynamic": "When Elisha arrived at the house, there was the boy lying dead on his bed.",
+      "exegetical_note": "Overrides automated gloss ‘between’ on הַבָּיְתָה (בַּיִת H1004 with directional he, ‘into the house’). Hophal passive participle מֻשְׁכָּב (‘laid out / placed to lie,’ שָׁכַב H7901) confirms the mother’s act in v. 21 and starkly states הַנַּעַר מֵת (‘the boy was dead,’ Swete τεθνηκώς)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "So he went-in and shut the door behind the two of them, and prayed to YHWH.",
+      "literary": "So he went in, shut the door behind the two of them, and prayed to Yahweh.",
+      "dynamic": "He went into the room, closed the door behind the two of them, and prayed to Yahweh.",
+      "exegetical_note": "Contains H3068 #4 of 6 (יְהוָה). Closing the door behind בְּעַד שְׁנֵיהֶם (‘the two of them,’ recalling the closed door of vv. 4–5 and 21) creates a private sanctuary for intercession: Hithpael וַיִּתְפַּלֵּל אֶל־יְהוָה (‘and he prayed to Yahweh,’ פָּלַל H6419, Swete προσηύξατο πρὸς Κύριον) explicitly anchors the boy’s restoration in Yahweh’s sovereign power, paralleling Elijah’s prayer at Zarephath (1 Kgs 17:20–21)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "Then he went-up and lay upon the child, and put his mouth upon his mouth, and his eyes upon his eyes, and his palms upon his palms; and he bent-low over him, and [the] flesh of the child grew-warm.",
+      "literary": "Then he went up and lay upon the child, placing his mouth upon his mouth, his eyes upon his eyes, and his palms upon his palms; and as he bent low over him, the flesh of the child grew warm.",
+      "dynamic": "Then he climbed onto the bed and lay down over the boy, placing his mouth on the boy’s mouth, his eyes on his eyes, and his hands on his hands. As he stretched himself over him, the boy’s body grew warm.",
+      "exegetical_note": "Masoretic Ketiv/Qere pair: Ketiv כפו (‘his palm/hand,’ singular) vs Qere כַּפָּיו (‘his palms/hands,’ dual, H3709, matching the preceding plural וְכַפָּיו and Swete τὰς χεῖρας αὐτοῦ); all three primary tiers follow Qere. Overrides automated gloss ‘spring; partridge-spring’ on עֵינָיו (2×, H5869, ‘eyes’) and honors locked בָּשָׂר (H1320, ‘flesh’). Rare verb וַיִּגְהַר (גָּהַר H1457, ‘crouched / bent low / stretched himself,’ used elsewhere only of Elijah praying on Carmel in 1 Kgs 18:42) parallels Elijah stretching himself over the widow’s son in 1 Kgs 17:21, imparting life point-to-point as warmth returns to the child’s body (וַיָּחָם, חָמַם H2552)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "Then he turned and walked in the house once this-way and once that-way, and went-up and bent-low over him; and the boy sneezed up-to seven times, and the boy opened his eyes.",
+      "literary": "Then he turned and paced once to and fro across the house, and went up again and bent low over him; and the boy sneezed seven times, and the boy opened his eyes.",
+      "dynamic": "Elisha got up and paced back and forth across the room, then climbed back onto the bed and stretched himself over the boy again. The boy sneezed seven times and opened his eyes.",
+      "exegetical_note": "Overrides automated glosses ‘between’ on בַּבַּיִת (H1004, ‘in the house’) and ‘spring; partridge-spring’ on עֵינָיו (H5869, ‘his eyes’). Idiom אַחַת הֵנָּה וְאַחַת הֵנָּה (‘once this way and once that way,’ Swete ἔνθεν καὶ ἔνθεν) depicts intense, agitated pacing between stages of prayer. Hapax Poel verb וַיְזוֹרֵר (זָרַר H2237, ‘sneezed’) vividly captures the explosive return of breath seven times (the number of fullness); remarkably, Swete LXX omits the sneezing clause altogether and attaches ἕως ἑπτάκις (‘up to seven times’) to Elisha bending over the child."
+    },
+    {
+      "verse": 36,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And he called to Gehazi and said, “Call to this Shunammite.” So he called her, and she came to him; and he said, “Take-up your son.”",
+      "literary": "Then he summoned Gehazi and said, “Call this Shunammite woman.” So he called her. And when she came in to him, he said, “Take up your son.”",
+      "dynamic": "Then Elisha called Gehazi and said, “Summon the Shunammite woman.” He called her, and when she came in, Elisha said, “Pick up your son.”",
+      "exegetical_note": "Both feminine imperative שְׂאִי (‘lift/take up,’ נָשָׂא H5375) and 2fs suffix בְנֵךְ (‘your son’) are genuine 2fs addressing the mother. Elisha’s spare two-word command שְׂאִי בְנֵךְ (‘Take up your son,’ Swete Λάβε τὸν υἱόν σου) echoes Elijah’s presentation at Zarephath (1 Kgs 17:23, ‘See, your son lives’) and brings the Shunammite narrative to its quiet emotional climax."
+    },
+    {
+      "verse": 37,
+      "pericope_id": "2KI-04-P2",
+      "is_poetry": false,
+      "analytical": "And she came and fell upon his feet and bowed-down to the ground, and she lifted-up her son and went-out.",
+      "literary": "She came in, fell at his feet, bowing to the ground; then she picked up her son and went out.",
+      "dynamic": "She came in, fell at his feet, and bowed down to the ground. Then she picked up her son and went out.",
+      "exegetical_note": "Honors locked אֶרֶץ (H776, directional אָרְצָה ‘to the ground’). Falling at Elisha’s feet in silent awe mirrors her desperate grasp of his feet on Mount Carmel (v. 27), now transformed from bitter anguish into wordless gratitude. Notice the five rapid wayyiqtol verbs without a single spoken word, underscoring the solemnity of the resurrection."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "2KI-04-P3",
+      "is_poetry": false,
+      "analytical": "And Elisha returned to Gilgal, and the famine [was] in the land; and [the] sons of the prophets [were] sitting before him, and he said to his attendant, “Set-on the large pot and boil stew for [the] sons of the prophets.”",
+      "literary": "And Elisha returned to Gilgal when there was a famine in the land. As the sons of the prophets were sitting before him, he said to his servant, “Set on the large pot, and boil stew for the sons of the prophets.”",
+      "dynamic": "Later Elisha returned to Gilgal during a famine in the land. While the company of prophets was sitting before him, he told his servant, “Put the large pot on the fire and cook some stew for the prophets.”",
+      "exegetical_note": "WLC paragraph start (third of 4 in ch. 4). הַגִּלְגָּלָה (‘to Gilgal,’ directional he) brings Elisha back to his prophetic community from 2:1 amid הָרָעָב בָּאָרֶץ (‘the famine in the land,’ locked אֶרֶץ H776 — likely the seven-year famine later named in 8:1). Strictly overrides corrupted automated gloss ‘thorn; hook’ on הַסִּיר (סִיר H5518a, feminine here with הַגְּדוֹלָה, ‘the large cooking pot / cauldron,’ Swete τὸν λέβητα — not homograph H5518b ‘thorn’; recurs in vv. 39–41). נָזִיד (H5138, ‘boiled stew / pottage,’ Swete ἕψεμα) is the same term used for Jacob’s lentil stew (Gen 25:29)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "2KI-04-P3",
+      "is_poetry": false,
+      "analytical": "And one went-out to the field to gather herbs, and he found a wild vine and gathered from it wild gourds, [the] fullness of his garment; and he came and sliced [them] into [the] pot of stew, for they did not know [what they were].",
+      "literary": "One of them went out into the field to gather herbs, and found a wild vine and gathered from it his lap full of wild gourds, and came and cut them up into the pot of stew, not knowing what they were.",
+      "dynamic": "One of them went out into the field to gather wild herbs and found a wild vine. He picked as many wild gourds from it as his cloak could hold, came back, and sliced them into the pot of stew, though no one knew what they were.",
+      "exegetical_note": "Grammatical note: מִמֶּנּוּ (‘from it,’ referring to the wild vine גֶּפֶן שָׂדֶה, Swete ἀπ᾽ αὐτῆς) is 3ms, not 1cp (‘from us’). Overrides automated gloss ‘thorn; hook’ on סִיר (H5518a, ‘pot’). Rare botanical terms: אֹרֹת (H219, ‘edible wild herbs/greens,’ which Swete LXX transliterates ἀριώθ) and פַּקֻּעֹת שָׂדֶה (H6498, ‘wild gourds,’ generally identified with the intensely bitter, purgative desert colocynth, Citrullus colocynthis, or squirting cucumber, Ecballium elaterium, whose fruit resembles edible melons). Carrying them מְלֹא בִגְדוֹ (‘his garment’s fullness’) reflects gathering produce in the folded front skirt of a tunic."
+    },
+    {
+      "verse": 40,
+      "pericope_id": "2KI-04-P3",
+      "is_poetry": false,
+      "analytical": "And they poured-out for the men to eat; and it came-to-pass, as they [were] eating from the stew, that they cried-out and said, “Death [is] in the pot, O man of God!” And they were not able to eat.",
+      "literary": "They ladled it out for the men to eat; and as they were eating from the stew, they cried aloud, “Death is in the pot, man of God!” And they could not eat.",
+      "dynamic": "They ladled out the stew for the men to eat, but as soon as they tasted it, they cried out, “Man of God, there is death in the pot!” And they could not eat it.",
+      "exegetical_note": "Contains H430 #10 of 11 (אִישׁ הָאֱלֹהִים ‘man of God’) and overrides automated gloss ‘thorn; hook’ on בַּסִּיר (H5518a, ‘in the pot’). Their sudden cry מָוֶת בַּסִּיר (‘Death is in the pot!’, Swete Θάνατος ἐν τῷ λέβητι) captures the violent bitterness and toxic shock of the wild gourds; compare the reversal of ‘death’ in Jericho’s waters (2:21)."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "2KI-04-P3",
+      "is_poetry": false,
+      "analytical": "And he said, “Then take flour.” And he threw [it] into the pot and said, “Pour-out for the people that they may eat.” And there was no harmful [evil] thing in the pot.",
+      "literary": "He said, “Then bring flour.” And he threw it into the pot and said, “Pour out for the people, that they may eat.” And there was no harm in the pot.",
+      "dynamic": "Elisha said, “Get some flour.” He threw it into the pot and said, “Serve it to the men so they can eat.” And there was nothing harmful left in the pot.",
+      "exegetical_note": "Strictly overrides automated glosses ‘thorn; hook’ on הַסִּיר / בַּסִּיר (2×, H5518a, ‘pot’) and ‘kinsman’ on לָעָם (עַם H5971, ‘for the people / company,’ Swete τῷ λαῷ). Honors locked דָּבָר (H1697) and רָע (H7451) in the closing summary וְלֹא הָיָה דָּבָר רָע בַּסִּיר (‘and there was nothing harmful/evil in the pot,’ Swete ῥῆμα πονηρὸν). Just as salt in 2:20–21 served as an ordinary prophetic sign rather than a natural antidote, casting flour (קֶמַח H7058) into the cauldron marks Yahweh’s miraculous neutralization of the poison. Swete LXX supplies ‘Elisha to Gehazi his servant’ before ‘Pour out.’"
+    },
+    {
+      "verse": 42,
+      "pericope_id": "2KI-04-P4",
+      "is_poetry": false,
+      "analytical": "Now a man came from Baal-shalishah and brought to the man of God bread of [the] firstfruits—twenty loaves of barley and fresh-ears-of-grain in his sack. And he said, “Give [it] to the people that they may eat.”",
+      "literary": "Now a man came from Baal-shalishah, bringing the man of God bread of the firstfruits, twenty loaves of barley and fresh ears of grain in his sack. And Elisha said, “Give to the people, that they may eat.”",
+      "dynamic": "A man came from Baal-shalishah bringing the man of God bread made from the firstfruits of the harvest—twenty barley loaves and some fresh heads of grain in his bag. Elisha said, “Give it to the people so they can eat.”",
+      "exegetical_note": "WLC paragraph start (fourth of 4 in ch. 4). Contains H430 #11 of 11 (אִישׁ הָאֱלֹהִים ‘man of God’). Baal-shalishah (בַּעַל שָׁלִשָׁה, H1190, Swete Βαιθσαρεῖσα) lay in the Ephraimite hill country near Gilgal; during northern apostasy, faithful Israelites brought לֶחֶם בִּכּוּרִים (‘bread of the firstfruits,’ prescribed for priests in Num 18:12–13; Deut 18:4) to Yahweh’s true prophet. כַּרְמֶל (H3759, ‘freshly plucked ears of new grain,’ compare Lev 2:14; 23:14) sits inside hapax noun בְּצִקְלֹנוֹ (צִקְלוֹן H6861, ‘his sack/pouch,’ overriding automated gloss ‘garment’; Swete LXX renders both words together as παλάθας ‘fig cakes’). Overrides automated gloss ‘kinsman’ on לָעָם (H5971, ‘to the people’)."
+    },
+    {
+      "verse": 43,
+      "pericope_id": "2KI-04-P4",
+      "is_poetry": false,
+      "analytical": "And his attendant said, “How shall I set this before a hundred men?” And he said, “Give [it] to the people that they may eat, for thus says YHWH: ‘Eating and leaving-over [they shall eat and have some left].’”",
+      "literary": "“How can I place this before a hundred men?” his attendant asked. Elisha replied, “Give it to the people to eat; for thus Yahweh says: ‘They shall eat and leave some over.’”",
+      "dynamic": "“How can I feed a hundred men with only this?” his servant asked. Elisha replied, “Give it to the people so they can eat, for Yahweh says: ‘They will eat and have food left over.’”",
+      "exegetical_note": "Contains H3068 #5 of 6 (יְהוָה) and overrides automated gloss ‘kinsman’ on לָעָם (H5971, ‘to the people’). Note מְשָׁרְתוֹ (‘his personal minister/attendant,’ Piel participle of שָׁרַת H8334, Swete ὁ λειτουργὸς αὐτοῦ — distinct from נַעֲרוֹ in vv. 12, 38). Two paired infinitives absolute אָכֹל וְהוֹתֵר (‘eating and leaving over,’ אָכַל H398 + Hiphil יָתַר H3498, Swete Φάγονται καὶ καταλείψουσιν) pronounce an emphatic prophetic promise of superabundant provision, prefiguring Jesus’s feeding of the five thousand with barley loaves (John 6:9–13)."
+    },
+    {
+      "verse": 44,
+      "pericope_id": "2KI-04-P4",
+      "is_poetry": false,
+      "analytical": "So he set [it] before them, and they ate and left-over, according-to [the] word of YHWH.",
+      "literary": "So he set it before them; they ate and left some over, true to the word of Yahweh.",
+      "dynamic": "So he set the food before them, and they ate and had some left over, just as Yahweh had spoken.",
+      "exegetical_note": "Contains H3068 #6 of 6 (כִּדְבַר יְהוָה ‘according to the word of YHWH / Yahweh,’ honoring locked דָּבָר H1697). Concise fulfillment notice closing the fourth chapter’s quartet of life-giving miracles (oil, resurrection, purified stew, multiplied bread) by emphasizing the unfailing efficacy of Yahweh’s prophetic word. Swete LXX omits the opening verb וַיִּתֵּן לִפְנֵיהֶם (‘and he set it before them’)."
+    }
+  ]
+}

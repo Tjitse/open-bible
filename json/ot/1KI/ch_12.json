@@ -1,0 +1,326 @@
+{
+  "book_code": "1KI",
+  "book_name": "1 Kings",
+  "chapter": 12,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "1KI-12-P1",
+      "title": "Rehoboam Rejects the Elders’ Counsel at Shechem",
+      "start_verse": 1,
+      "end_verse": 15
+    },
+    {
+      "id": "1KI-12-P2",
+      "title": "Israel Secedes and Shemaiah Forbids Civil War",
+      "start_verse": 16,
+      "end_verse": 24
+    },
+    {
+      "id": "1KI-12-P3",
+      "title": "Jeroboam’s Golden Calves at Bethel and Dan",
+      "start_verse": 25,
+      "end_verse": 33
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "1KI-12-P1",
+      "is_poetry": false,
+      "analytical": "And Rehoboam went [to] Shechem, for [to] Shechem all Israel had come to make him king.",
+      "literary": "Rehoboam went to Shechem, for all Israel had come to Shechem to make him king.",
+      "dynamic": "Rehoboam traveled to Shechem, because all Israel had gathered there to crown him king.",
+      "exegetical_note": "Paragraph start (vv. 1, 18, 20, 22, 25 in ch. 12). Chapter 12 comprises 33 verses (32 prose plus the poetic secession cry at 12:16), containing 6 occurrences of the Tetragrammaton (H3068: vv. 15 [2×], 24 [3×], 27), 3 of אֱלֹהִים (H430: 2× Israel’s God in v. 22; 1× foreign ‘gods’ in v. 28), and 5 Masoretic Ketiv/Qere pairs (vv. 3, 7, 12, 21, 33). In Swete LXX (3 Kingdoms, Codex Vaticanus [B]), vv. 2 and 17 are absent at their MT slots, and v. 24 appends the alternate Second Account of Jeroboam (3 Kgs 12:24a–z). Qumran papyrus 6QpapKgs (6Q4, DJD III) is extant strictly across 12:28–31. GRAMMAR & HISTORICAL SETTING: Unmarked directional accusative שְׁכֶם (‘to Shechem,’ repeated emphatically before Qatal בָּא) highlights the historic northern covenant shrine in Ephraim (Josh 24:1; Judg 9), signaling that Rehoboam needed formal northern tribal ratification in addition to his hereditary Judean throne. Honors locked lemma מָלַךְ (H4427, Hiphil inf. const. לְהַמְלִיךְ ‘to make king’). Swete LXX inserts βασιλεύς (‘King Rehoboam’) and plural ἤρχοντο (‘were coming’)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "1KI-12-P1",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass when Jeroboam son of Nebat heard—now he [was] still in Egypt, where he had fled from [the] face of the king Solomon—that Jeroboam remained [dwelt] in Egypt.",
+      "literary": "And when Jeroboam son of Nebat heard of it—for he was still in Egypt, where he had fled from King Solomon—Jeroboam remained in Egypt.",
+      "dynamic": "When Jeroboam son of Nebat heard the news, he was still living in Egypt, where he had fled to escape King Solomon, and he stayed there in Egypt.",
+      "exegetical_note": "CLASSIC TEXTUAL CRUX: MT WLC reads וַיֵּשֶׁב יָרָבְעָם בְּמִצְרָיִם (Qal wayyiqtol of יָשַׁב H3427, ‘and Jeroboam remained/dwelt in Egypt’), leaving the temporal clause כִּשְׁמֹעַ (‘when he heard’) parenthetically resumed before the summons in v. 3. By contrast, the parallel in 2 Chr 10:2 vocalizes the same consonants (with preposition מִן for בְּ) as וַיָּשָׁב יָרָבְעָם מִמִּצְרַיִם (שׁוּב H7725, ‘and Jeroboam returned from Egypt’). Primary tiers faithfully translate MT WLC (יָשַׁב). SWETE LXX REORDERING: This verse has no corresponding Greek text at the MT 12:2 slot because Swete (3 Kingdoms, Codex Vaticanus [B]) relocated Jeroboam’s hearing of Solomon’s death and return to Zeredah (Σαρειρά) into 11:43 (and repeats it in the Second Account at 12:24d–f). Honors locked lemma מֶלֶךְ (H4428) and שָׁמַע (H8085)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "1KI-12-P1",
+      "is_poetry": false,
+      "analytical": "And they sent and called to him; and Jeroboam and all [the] assembly of Israel came, and they spoke to Rehoboam, saying,",
+      "literary": "Then they sent and summoned him, and Jeroboam and all the assembly of Israel came and spoke to Rehoboam, saying,",
+      "dynamic": "Then the people sent word and summoned him, and Jeroboam came along with the whole assembly of Israel. They addressed Rehoboam:",
+      "exegetical_note": "KETIV/QERE #1 of 5 in ch. 12: Ketiv ויבאו (3mp, ‘and they came’) vs. Qere וַיָּבֹא (3ms, ‘and he came’); primary tiers follow Masoretic Qere (standard Hebrew grammar frequently places a singular verb before a compound subject, agreeing with its first named member, Jeroboam). Honors locked lemma קָהָל (H6951, ‘assembly’). MAJOR SWETE LXX VARIANT: Swete 3 Kgs 12:3 omits both the summons and Jeroboam’s presence completely, reading simply καὶ ἐλάλησεν ὁ λαὸς πρὸς τὸν βασιλέα Ῥοβοὰμ λέγοντες (‘and the people spoke to King Rehoboam, saying’) — keeping Jeroboam out of the Shechem negotiations until v. 20 (which harmonizes smoothly with the report in MT v. 20 that Israel heard Jeroboam had returned)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "1KI-12-P1",
+      "is_poetry": false,
+      "analytical": "“Your father made our yoke harsh; so you, now, lighten [something] from [the] harsh labor of your father and from his heavy yoke which he laid upon us, and we will serve you.”",
+      "literary": "“Your father made our yoke harsh. Ease now your father’s harsh labor and the heavy yoke he laid upon us, and we will serve you.”",
+      "dynamic": "“Your father laid a harsh yoke on us. Now lighten the grueling labor your father imposed and the heavy yoke he placed on our shoulders, and we will serve you.”",
+      "exegetical_note": "Sharp rhetorical antithesis pairs Hiphil Qatal הִקְשָׁה (קָשָׁה H7185, ‘made harsh/severe’) with Hiphil imperative הָקֵל (קָלַל H7043, ‘make light / lighten’) governing partitive מִן (‘[some] of’). Crucially, עֲבֹדָה קָשָׁה (‘harsh labor,’ עֲבֹדָה H5656 + קָשֶׁה H7186) directly echoes Israel’s Egyptian bondage in Exod 1:14, framing Solomon’s corvée levy (1 Kgs 5:27–32 [EV 5:13–18]; 9:15–23) as a tragic return to Pharaonic oppression. Deliberate wordplay contrasts oppressive עֲבֹדָה (‘forced labor’) with willing covenantal וְנַעַבְדֶךָּ (locked עָבַד H5647, ‘and we will serve you,’ apodosis Yiqtol expressing reciprocal loyalty). Swete LXX renders הִקְשָׁה as ἐβάρυνεν (‘made heavy’) and עֹל as κλοιός (‘wooden collar/yoke’)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "1KI-12-P1",
+      "is_poetry": false,
+      "analytical": "And he said to them, “Go for yet three days, and return to me.” So the people went.",
+      "literary": "He told them, “Leave for three more days, and then return to me.” So the people went away.",
+      "dynamic": "Rehoboam replied, “Go away for three days, and then come back to me.” So the people left.",
+      "exegetical_note": "Collective noun הָעָם (עַם H5971, ‘the people’) takes the plural verb וַיֵּלְכוּ. Adverb עֹד (‘still / yet,’ H5750) before שְׁלֹשָׁה יָמִים (‘three days’) indicates an interval of three additional days before the decisive royal answer (compare Swete LXX ἕως ἡμερῶν τριῶν, ‘until three days’)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "1KI-12-P1",
+      "is_poetry": false,
+      "analytical": "Then the king Rehoboam took-counsel with the elders who had been standing before [the] face of Solomon his father while he was alive, saying, “How [are] you counseling to return a word to this people?”",
+      "literary": "Then King Rehoboam took counsel with the elders who had stood in the presence of his father Solomon while he was alive, saying, “How do you advise me to answer this people?”",
+      "dynamic": "Then King Rehoboam consulted the elders who had served his father Solomon during his lifetime. He asked them, “What advice do you give me for answering these people?”",
+      "exegetical_note": "Adjective חַי (H2416) means ‘alive / living’ (not ‘kinsfolk’), and הָעָם (עַם H5971) means ‘the people.’ Niphal וַיִּוָּעַץ and participle נוֹעָצִים (יָעַץ H3289) denote formal deliberation in the royal council. Court idiom הָיוּ עֹמְדִים אֶת־פְּנֵי (‘had been standing before the face of’) marks senior state counselors in personal attendance upon Solomon (compare 1 Kgs 10:8). Idiom לְהָשִׁיב אֶת־הָעָם־הַזֶּה דָּבָר (Hiphil inf. const. of שׁוּב + double accusative with locked דָּבָר H1697, literally ‘to return this people a word’) means ‘to give an official reply.’ Honors locked מֶלֶךְ (H4428). Note Swete LXX translates וַיִּוָּעַץ as παρήγγειλεν (‘summoned/instructed’) rather than συνεβουλεύσατο."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "1KI-12-P1",
+      "is_poetry": false,
+      "analytical": "And they spoke to him, saying, “If today you will be a servant to this people, and serve them, and answer them, and speak to them good words, then they will be servants to you all the days.”",
+      "literary": "They spoke to him, saying, “If today you will be a servant to this people and serve them, answering them and speaking good words to them, then they will be servants to you for all days.”",
+      "dynamic": "They told him, “If you become a servant to these people today—if you serve them, answer them graciously, and speak kind words to them—then they will remain your loyal servants always.”",
+      "exegetical_note": "KETIV/QERE #2 of 5 in ch. 12: Ketiv וידבר (3ms, ‘and he spoke,’ perhaps envisioning a single spokesman) vs. Qere וַיְדַבְּרוּ (3mp, ‘and they spoke,’ matching Swete LXX καὶ ἐλάλησαν); primary tiers follow Masoretic Qere. Verb וַעֲנִיתָם is Qal weqatal of עָנָה I (H6030, ‘and answer them [favorably],’ not ‘dwell’); Swete LXX omits this clause. Proverbial servant-king wisdom pivots on locked עֶבֶד (H5650, ‘servant’) and עָבַד (H5647, ‘serve’): humble responsiveness for a single day (הַיּוֹם) secures enduring allegiance for all days (כָּל־הַיָּמִים). Honors locked דָּבָר (H1697) and טוֹב (H2896, ‘good’)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "1KI-12-P1",
+      "is_poetry": false,
+      "analytical": "But he forsook [the] counsel of the elders which they had counseled him, and he took-counsel with the young-men [boys] who had grown-up with him, who [were] the ones standing before his face.",
+      "literary": "Yet he abandoned the counsel the elders offered him and consulted the young men who had grown up with him and attended his court.",
+      "dynamic": "Yet Rehoboam rejected the advice the elders gave him and consulted the young men who had grown up with him and now served in his court.",
+      "exegetical_note": "LEXICAL NOTE: Verb וַיַּעֲזֹב derives from עָזַב I (H5800, ‘forsook / abandoned / rejected’; Swete LXX ἐγκατέλιπεν), not homograph עָזַב II (‘restore / repair’). Noun הַיְלָדִים (יֶלֶד H3206, literally ‘the boys / youths’; Swete τὰ παιδάρια) carries biting narrator irony: since Rehoboam was forty-one years old at his accession (1 Kgs 14:21), calling his palace peers ‘boys / young men’ exposes their political immaturity beside Solomon’s seasoned elders. Syntactically, אֲשֶׁר הָעֹמְדִים combines relative אֲשֶׁר with an articular participle (‘who were the ones standing before him’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "1KI-12-P1",
+      "is_poetry": false,
+      "analytical": "And he said to them, “What [are] you counseling that we may return a word to this people who spoke to me, saying, ‘Lighten [something] from the yoke which your father laid upon us’?”",
+      "literary": "He said to them, “What do you advise that we answer this people who have spoken to me, saying, ‘Lighten the yoke that your father laid upon us’?”",
+      "dynamic": "He asked them, “What answer do you advise us to give these people who said to me, ‘Lighten the yoke your father put on us’?”",
+      "exegetical_note": "Subtle psychological contrast with v. 6: to the elders Rehoboam asked אֵיךְ (‘How?’) with impersonal infinitive לְהָשִׁיב (‘to answer’), whereas to his court peers he asks מָה (‘What?’) with inclusive first-person plural וְנָשִׁיב (‘that we may return a word,’ Swete LXX shifts back to singular ἀποκριθῶ) — aligning himself intimately with his own generation. Notice also that in summarizing the people’s plea, he drops both ‘your father’s harsh labor’ and the adjective ‘heavy.’ Preserves consistent rendering of דָּבָר (H1697, ‘word’); הָעָם denotes ‘the people.’"
+    },
+    {
+      "verse": 10,
+      "pericope_id": "1KI-12-P1",
+      "is_poetry": false,
+      "analytical": "And the young-men [boys] who had grown-up with him spoke to him, saying, “Thus you shall say to this people who spoke to you, saying, ‘Your father made our yoke heavy, but you, lighten [it] from upon us’—thus you shall speak to them: ‘My little-[finger] is thicker than [the] loins of my father.",
+      "literary": "The young men who had grown up with him replied, “This is what you shall say to this people who spoke to you, ‘Your father made our yoke heavy; now ease it for us’—answer them with this: ‘My little finger is thicker than my father’s loins.",
+      "dynamic": "The young men who had grown up with him replied, “This is what you must tell these people who said to you, ‘Your father made our yoke heavy, so make it lighter for us.’ Tell them this: ‘My little finger is thicker than my father’s waist!",
+      "exegetical_note": "FAMOUS IDIOM & ANATOMICAL CRUX: קָטָנִּי עָבָה מִמָּתְנֵי אָבִי combines hapax-root noun קֹטֶן (H6995, literally ‘my little thing,’ traditionally understood as ‘my little finger,’ Swete LXX ἡ μικρότης μου ‘my smallness’) with stative Qal עָבָה (H5666, ‘is thick’) and dual מָתְנַיִם (H4975, ‘loins / waist,’ Swete ὀσφύος). Alongside the conventional ‘little finger’ idiom, many Hebraists recognize a coarse, swaggering anatomical double entendre contrasting the speaker’s ‘little member’ with his father’s loins — underscoring the juvenile arrogance of Rehoboam’s peers. Note also that they substitute Hiphil הִכְבִּיד (כָּבַד H3513, ‘made heavy’) for the people’s original הִקְשָׁה (‘made harsh,’ v. 4). The nested direct quotation continues directly into v. 11."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "1KI-12-P1",
+      "is_poetry": false,
+      "analytical": "And now, my father loaded upon you a heavy yoke, and I will add upon your yoke; my father disciplined you with whips, and I will discipline you with scorpions!’”",
+      "literary": "And now: my father laid a heavy yoke upon you, yet I will add to it; my father lashed you with whips, yet I will lash you with scorpions!’”",
+      "dynamic": "My father loaded you down with a heavy yoke, and I will make your yoke even heavier. My father beat you with whips, and I will flog you with scorpions!’”",
+      "exegetical_note": "Continuation and climax of the young courtiers’ prescribed taunt (begun in v. 10). Antithetical pronouns אָבִי (‘my father’) vs. וַאֲנִי (‘and I,’ twice) escalate both burden and brutality: Hiphil הֶעְמִיס (עָמַס H6006, ‘loaded upon’) vs. Hiphil אוֹסִיף (יָסַף H3254, ‘will add to’), and Piel יִסַּר / אֲיַסֵּר (יָסַר H3256, ‘disciplined / chastised / scourged’; Swete LXX ἐπαίδευσεν / παιδεύσω). Plural בָּעַקְרַבִּים (עַקְרָב H6137, ‘scorpions’; Swete σκορπίοις) denotes cruel leather scourges knotted or studded with sharp iron barbs or thorns whose lacerations stung like scorpion strikes."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "1KI-12-P1",
+      "is_poetry": false,
+      "analytical": "So Jeroboam and all the people came to Rehoboam on the third day, just as the king had spoken, saying, “Return to me on the third day.”",
+      "literary": "On the third day Jeroboam and all the people came to Rehoboam, just as the king had instructed: “Return to me on the third day.”",
+      "dynamic": "Three days later, Jeroboam and all the people returned to Rehoboam, just as the king had ordered when he said, “Come back to me on the third day.”",
+      "exegetical_note": "KETIV/QERE #3 of 5 in ch. 12: Ketiv ויבו (defective orthography omitting quiescent א) vs. Qere וַיָּבוֹא (plene spelling, Qal wayyiqtol 3ms ‘and he came,’ preceding compound subject Jeroboam and all the people); primary tiers follow Masoretic Qere. SWETE LXX DIFFERENCE: Consistent with v. 3, Swete 3 Kgs 12:12 omits Jeroboam and reads καὶ παρεγένοντο πᾶς Ἰσραήλ (‘and all Israel came’). Preserves consistent rendering of מֶלֶךְ (H4428, ‘king’); הָעָם denotes ‘the people.’"
+    },
+    {
+      "verse": 13,
+      "pericope_id": "1KI-12-P1",
+      "is_poetry": false,
+      "analytical": "And the king answered the people harshly, and he forsook [the] counsel of the elders which they had counseled him,",
+      "literary": "The king gave the people a harsh reply; abandoning the counsel the elders had offered him,",
+      "dynamic": "The king answered the people harshly. Ignoring the advice the elders had given him,",
+      "exegetical_note": "LEXICAL NOTES: (1) וַיַּעַן derives from עָנָה I (H6030, ‘answered,’ not ‘dwell’); (2) וַיַּעֲזֹב derives from עָזַב I (H5800, ‘forsook / abandoned,’ not homograph עָזַב II ‘restore / repair’). Feminine singular adjective קָשָׁה (H7186, ‘hard / harsh’; Swete neuter plural σκληρά) functions adverbially (‘harshly’), directly echoing the people’s complaint against Solomon’s ‘harsh labor’ (v. 4). Honors locked מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "1KI-12-P1",
+      "is_poetry": false,
+      "analytical": "and he spoke to them according-to [the] counsel of the young-men [boys], saying, “My father made your yoke heavy, and I will add upon your yoke; my father disciplined you with whips, and I will discipline you with scorpions!”",
+      "literary": "he spoke to them after the counsel of the young men: “My father made your yoke heavy, yet I will add to it; my father lashed you with whips, yet I will lash you with scorpions!”",
+      "dynamic": "he followed the advice of the young men and told them, “My father made your yoke heavy, and I will make it even heavier; my father beat you with whips, and I will flog you with scorpions!”",
+      "exegetical_note": "In delivering the young courtiers’ script, Rehoboam omits the crude ‘little finger / loins’ proverb (v. 10) — or the narrator condenses it — and replaces הֶעְמִיס (‘loaded,’ v. 11) with הִכְבִּיד (‘made heavy,’ H3513), while repeating verbatim the threat of whips (שׁוֹטִים) escalated to barbed ‘scorpions’ (עַקְרַבִּים). Note defective spelling אֹסִיף here vs. plene אוֹסִיף in v. 11."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "1KI-12-P1",
+      "is_poetry": false,
+      "analytical": "So the king did not listen to the people, for [there] was a turn-of-affairs from with YHWH, in-order to establish his word which YHWH had spoken by [the] hand of Ahijah the Shilonite to Jeroboam son of Nebat.",
+      "literary": "So the king would not heed the people, for this turn of events was brought about by Yahweh, to uphold the word Yahweh had spoken through Ahijah the Shilonite to Jeroboam son of Nebat.",
+      "dynamic": "So the king refused to listen to the people, because this turn of events came from Yahweh in order to fulfill the word that Yahweh had spoken through Ahijah the Shilonite to Jeroboam son of Nebat.",
+      "exegetical_note": "Contains H3068 #1 and #2 of 6 (2× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). LEXICAL NOTES: (1) הָקִים is Hiphil infinitive construct of קוּם (H6965, ‘establish / confirm / fulfill’); (2) אֲחִיָּה (H281) is the proper name Ahijah (etymologically ‘brother of Yah’). Hapax noun סִבָּה (H5438, from סָבַב ‘turn’; compare 2 Chr 10:15 נְסִבָּה; Swete LXX μεταστροφὴ παρὰ Κυρίου) crystallizes the Deuteronomistic theology of dual agency: Rehoboam’s culpable folly simultaneously executes Yahweh’s sovereign decree announced by Ahijah in 1 Kgs 11:29–39. Honors locked מֶלֶךְ (H4428), שָׁמַע (H8085), and דָּבָר (H1697)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "1KI-12-P2",
+      "is_poetry": true,
+      "analytical": "And all Israel saw that the king did not listen to them, and the people returned a word to the king, saying,\n“What portion [is] for us in David?\nAnd [there is] no inheritance in [the] son of Jesse!\nTo your tents, O Israel!\nNow see [to] your house, David!”\nAnd Israel went to its tents.",
+      "literary": "When all Israel saw that the king would not heed them, the people gave the king their answer:\n“What share do we hold in David?\nNo inheritance in Jesse’s son!\nHome to your tents, Israel!\nNow see to your own house, David!”\nSo Israel withdrew to their tents.",
+      "dynamic": "When all Israel saw that the king refused to listen to them, they sent back this reply:\n“What part is ours in David?\nWe claim no inheritance in the son of Jesse!\nGo back to your tents, Israel!\nNow take care of your own house, David!”\nSo the Israelites headed back to their tents.",
+      "exegetical_note": "POETIC SECESSION CRY (prose intro + 4 poetic cola + closing prose frame): Directly echoes Sheba’s rebellion cry in 2 Sam 20:1, sharpening the opening negation into a scornful rhetorical question (מַה־לָּנוּ חֵלֶק בְּדָוִד), shifting ‘every man to his tents’ into direct second-person address (לְאֹהָלֶיךָ יִשְׂרָאֵל), and adding a biting fourth colon (עַתָּה רְאֵה בֵיתְךָ דָּוִד, ‘Now see to your own house, David!’ — dismissing the Davidic dynasty back to Judah). LEXICAL NOTES: (1) חֵלֶק derives from חֵלֶק I (H2506a, ‘portion / share,’ not homograph חֵלֶק II ‘smoothness’); (2) בֵיתְךָ means ‘your house / dynasty’ (בַּיִת H1004, not ‘between’). Honors locked lemmas נַחֲלָה (H5159, ‘inheritance’), מֶלֶךְ (H4428), שָׁמַע (H8085), and דָּבָר (H1697). SWETE LXX READING: Swete renders רְאֵה (‘see/look to,’ רָאָה) as βόσκε (‘pasture / shepherd,’ reading consonantal רעה ‘tend/shepherd’ — a striking irony targeting David’s shepherd origins!)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "1KI-12-P2",
+      "is_poetry": false,
+      "analytical": "But [as for the] sons of Israel who were dwelling in [the] cities of Judah, Rehoboam reigned over them.",
+      "literary": "But over the people of Israel who lived in the cities of Judah, Rehoboam reigned.",
+      "dynamic": "Rehoboam, however, still ruled over the Israelites who lived in the towns of Judah.",
+      "exegetical_note": "Casus pendens syntax fronts וּבְנֵי יִשְׂרָאֵל הַיֹּשְׁבִים בְּעָרֵי יְהוּדָה (‘and the sons of Israel dwelling in the cities of Judah’) and resumes with wayyiqtol וַיִּמְלֹךְ עֲלֵיהֶם (‘and he reigned over them,’ locked מָלַךְ H4427). SWETE LXX ABSENCE: This verse is absent at the MT 12:17 slot in Swete 3 Kingdoms (Codex Vaticanus [B]), which conveys Judah’s and Benjamin’s loyalty instead in 12:20 and in the Second Account at 12:24u."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "1KI-12-P2",
+      "is_poetry": false,
+      "analytical": "Then the king Rehoboam sent Adoram, who [was] over the forced-labor, and all Israel stoned him [with] stone, and he died. And the king Rehoboam exerted-himself [made-haste] to go-up into the chariot to flee [to] Jerusalem.",
+      "literary": "Then King Rehoboam sent Adoram, who was over the forced labor, and all Israel stoned him to death with stones. And King Rehoboam hastily mounted his chariot to flee to Jerusalem.",
+      "dynamic": "King Rehoboam then sent out Adoram, the official in charge of forced labor, but all Israel stoned him to death. At that, King Rehoboam hurried into his chariot and fled to Jerusalem.",
+      "exegetical_note": "WLC paragraph start (second of 5 in ch. 12). אֲדֹרָם (Adoram, H151; Swete LXX Ἀράμ) is the shortened form of Adoniram, Solomon’s veteran chief of the corvée levy (אֲשֶׁר עַל־הַמַּס, H4522; compare 1 Kgs 4:6; 5:28 [EV 5:14]; 2 Chr 10:18 ‘Hadoram’). Dispatching the symbol of Solomon’s forced labor to quell an anti-corvée revolt sealed the schism in blood. Collective singular אֶבֶן (‘stone’) denotes pelting with stones (וַיִּרְגְּמוּ ... בּוֹ אֶבֶן). Hithpael הִתְאַמֵּץ (אָמַץ H553, ‘exerted himself / summoned his strength’; Swete ἔφθασεν ‘barely managed in time’) vividly conveys Rehoboam’s desperate scramble into his chariot (מֶרְכָּבָה H4818). Honors locked מֶלֶךְ (H4428)."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "1KI-12-P2",
+      "is_poetry": false,
+      "analytical": "So Israel rebelled against [the] house of David until this day.",
+      "literary": "Thus Israel broke away in rebellion against the house of David, and so it remains to this day.",
+      "dynamic": "So Israel has stayed in rebellion against David’s dynasty right up to today.",
+      "exegetical_note": "Verb וַיִּפְשְׁעוּ (פָּשַׁע H6586, ‘rebelled / broke political allegiance’; Swete LXX ἠθέτησεν) is standard ancient Near Eastern treaty terminology for breaking away from an overlord (compare 2 Kgs 1:1; 3:5). Noun בְּבֵית (בַּיִת H1004) means ‘against the house / dynasty’ (not ‘between’). The etiological marker עַד הַיּוֹם הַזֶּה (‘until this day’) preserves the voice of a pre-exilic narrator writing while the divided kingdoms still stood."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "1KI-12-P2",
+      "is_poetry": false,
+      "analytical": "And it came-to-pass when all Israel heard that Jeroboam had returned, that they sent and called him to the congregation, and they made him king over all Israel. None was after [the] house of David except [the] tribe of Judah alone.",
+      "literary": "And when all Israel heard that Jeroboam had returned, they sent and called him to the congregation and made him king over all Israel. None stood behind the house of David except the tribe of Judah alone.",
+      "dynamic": "When all Israel heard that Jeroboam had returned, they sent for him, summoned him to the assembly, and crowned him king over all Israel. Only the tribe of Judah stayed loyal to the house of David.",
+      "exegetical_note": "WLC paragraph start (third of 5 in ch. 12). Honors locked lemmas שָׁמַע (H8085), עֵדָה (H5712, ‘congregation / assembly’), מָלַךְ (H4427, Hiphil ‘made king’), and שֵׁבֶט (H7626, ‘tribe’). Construct phrase בֵית־דָּוִד means ‘the house of David’ (בַּיִת H1004, not ‘between’). Preposition זוּלָתִי (‘except / apart from,’ H2108) preserves archaic final hireq. Historically, noting ‘the tribe of Judah alone’ echoes Ahijah’s oracle of ‘one tribe’ (1 Kgs 11:32, 36), reflecting how small Benjamin was absorbed into Jerusalem’s sphere (explicitly named in v. 21). SWETE LXX VARIANT: Swete 12:20 exhibits an evident scribal slip reading ἀνέκαμψεν Ῥοβοάμ (‘Rehoboam returned’ for Jeroboam) and harmonizes the closing clause with v. 21 by adding καὶ Βενιαμείν (‘except the tribe of Judah and Benjamin, alone’)."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "1KI-12-P2",
+      "is_poetry": false,
+      "analytical": "And Rehoboam came [to] Jerusalem, and he assembled all [the] house of Judah and [the] tribe of Benjamin, a hundred and eighty thousand chosen [men], makers of war, to fight with [the] house of Israel, to restore the kingship to Rehoboam son of Solomon.",
+      "literary": "When Rehoboam came to Jerusalem, he assembled all the house of Judah and the tribe of Benjamin, one hundred and eighty thousand chosen warriors, to fight against the house of Israel, to restore the kingdom to Rehoboam son of Solomon.",
+      "dynamic": "When Rehoboam reached Jerusalem, he mustered the entire house of Judah and the tribe of Benjamin—one hundred and eighty thousand elite fighting men—to wage war against the house of Israel and win back the kingdom for Rehoboam son of Solomon.",
+      "exegetical_note": "KETIV/QERE #4 of 5 in ch. 12: Ketiv ויבאו (3mp, ‘and they came’) vs. Qere וַיָּבֹא (3ms, ‘and he came,’ matching Swete LXX εἰσῆλθεν); primary tiers follow Masoretic Qere. LEXICAL NOTES: (1) לְהִלָּחֵם is Niphal of לָחַם I (H3898, ‘to fight / wage war,’ not homograph לָחַם II ‘eat’); (2) בֵּית (twice) means ‘house’ (H1004); (3) בִּנְיָמִן (H1144) is the proper name Benjamin (etymologically ‘son of the right hand’). Collective singular בָּחוּר עֹשֵׂה מִלְחָמָה (literally ‘chosen one making war’) denotes elite fighting men. Honors locked שֵׁבֶט (H7626) and עָשָׂה (H6213). SWETE LXX NUMERAL VARIANT: Swete 3 Kgs 12:21 reads ἑκατὸν καὶ εἴκοσι χιλιάδες (‘120,000’) rather than MT’s ‘180,000.’"
+    },
+    {
+      "verse": 22,
+      "pericope_id": "1KI-12-P2",
+      "is_poetry": false,
+      "analytical": "But [the] word of God came to Shemaiah, [the] man of God, saying,",
+      "literary": "Then the word of God came to Shemaiah the man of God, saying,",
+      "dynamic": "Just then, God’s word came to Shemaiah, the man of God:",
+      "exegetical_note": "WLC paragraph start (fourth of 5 in ch. 12). Contains H430 #1 and #2 of 3 (2× הָאֱלֹהִים, both denoting Israel’s God, hence capitalized). Notably, MT reads דְּבַר הָאֱלֹהִים (‘the word of God,’ unique in Kings alongside 1 Chr 17:3) where Swete LXX harmonizes to λόγος Κυρίου (‘word of the Lord’). Proper name שְׁמַעְיָה (Shemaiah, H8098, ‘Yahweh has heard’) introduces the prophetic designation אִישׁ־הָאֱלֹהִים (‘the man of God’), which will anchor the entire Bethel drama in ch. 13. Honors locked דָּבָר (H1697)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "1KI-12-P2",
+      "is_poetry": false,
+      "analytical": "“Speak to Rehoboam son of Solomon, king of Judah, and to all [the] house of Judah and Benjamin, and [the] rest of the people, saying,",
+      "literary": "“Speak to Rehoboam son of Solomon, king of Judah, and to all the house of Judah and Benjamin, and to the remnant of the people:",
+      "dynamic": "“Tell Rehoboam son of Solomon, king of Judah, along with all the household of Judah and Benjamin, and the rest of the people:",
+      "exegetical_note": "Marks the first occurrence of the reduced royal title מֶלֶךְ יְהוּדָה (‘king of Judah,’ locked מֶלֶךְ H4428), formally recognizing the political division of Solomon’s empire. Here בֵּית means ‘house,’ בִּנְיָמִין is the proper name Benjamin, and הָעָם denotes ‘the people.’ Phrase וְיֶתֶר הָעָם (‘and the rest of the people,’ יֶתֶר H3499) encompasses Simeonites and northern refugees or residents dwelling within Judah’s towns (compare v. 17; 2 Chr 11:16). Direct divine speech continues into v. 24."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "1KI-12-P2",
+      "is_poetry": false,
+      "analytical": "‘Thus says YHWH: You shall not go-up and you shall not fight with your brothers, [the] sons of Israel. Return, each-man to his house, for from with me this thing has come-to-pass.’” So they listened-to [the] word of YHWH, and they returned to go [back], according-to [the] word of YHWH.",
+      "literary": "‘Yahweh declares: You shall not march out nor fight against your brothers, the sons of Israel. Let each man return to his home, for this has come about from me.’” So they heeded the word of Yahweh and turned back on their way, just as Yahweh had spoken.",
+      "dynamic": "‘This is what Yahweh says: Do not march out to fight against your own brothers, the Israelites. Let every man return home, for this turn of events has come from me.’” So they obeyed the word of Yahweh and turned back home, just as Yahweh had commanded.",
+      "exegetical_note": "Contains H3068 #3, #4, and #5 of 6 (3× יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Verb תִלָּחֲמוּן is Niphal of לָחַם I (H3898, with emphatic paragogic nun, ‘you shall not fight,’ not homograph לָחַם II ‘eat’), and לְבֵיתוֹ (בַּיִת H1004) means ‘to his house / home.’ Niphal נִהְיָה (הָיָה H1961) + מֵאִתִּי (‘from with me’) underscores Yahweh’s direct sovereignty over the kingdom’s division. Honors locked שָׁמַע (H8085) and דָּבָר (H1697, 3×). MAJOR SWETE LXX SUPPLEMENT (3 Kgs 12:24a–z): Immediately following the close of v. 24, Swete Codex Vaticanus appends the extensive Second Account of Jeroboam (traditional versification 3 Kgs 12:24a–z), an alternate narrative retelling Solomon’s death, Rehoboam’s accession (aged 16, reigning 12 years), Jeroboam’s background as son of a prostitute named Sareisa and marriage in Egypt to Pharaoh Shishak’s sister-in-law Ano, the fatal illness of his child Abijah and Ahijah’s judgment oracle (paralleling MT 14:1–20, which is absent in 3 Kgs 14), Shemaiah of Enlam tearing a new cloak into twelve pieces (reassigning Ahijah’s sign-act from MT 11:29–31), the Shechem assembly, the northern secession cry, and Shemaiah’s prohibition of civil war."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "1KI-12-P3",
+      "is_poetry": false,
+      "analytical": "Then Jeroboam built [fortified] Shechem in [the] hill-country of Ephraim, and he dwelt in it; and he went-out from there and built [fortified] Penuel.",
+      "literary": "Then Jeroboam built Shechem in the hill country of Ephraim and lived there. And he went out from there and built Penuel.",
+      "dynamic": "Then Jeroboam fortified Shechem in the hill country of Ephraim and established his residence there. Later he moved out from there and fortified Penuel.",
+      "exegetical_note": "WLC paragraph start (fifth of 5 in ch. 12). Honors locked lemma בָּנָה (H1129, 2×, ‘built’ — here in the royal architectural sense of fortifying an existing strategic city as an administrative capital). Proper name פְּנוּאֵל (Penuel, H6439, etymologically ‘face of God’) designates the historic Transjordanian site on the Jabbok River (Gen 32:31–32; Judg 8:8–17) securing Jeroboam’s eastern approaches and perhaps providing an eastern capital during Shishak’s later invasion (1 Kgs 14:25)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "1KI-12-P3",
+      "is_poetry": false,
+      "analytical": "And Jeroboam said in his heart, “Now the kingdom will return to [the] house of David.",
+      "literary": "And Jeroboam said in his heart, “Now the kingdom will turn back to the house of David.",
+      "dynamic": "Jeroboam thought to himself, “As things stand, the kingdom is going to slip back to the house of David.",
+      "exegetical_note": "Hebrew idiom וַיֹּאמֶר ... בְּלִבּוֹ (‘said in his heart,’ i.e., ‘thought to himself’) exposes Jeroboam’s political anxiety and tragic failure to trust Yahweh’s explicit dynastic covenant offered through Ahijah in 1 Kgs 11:38. Honors locked lemma מַמְלָכָה (H4467, ‘kingdom’) (בַּיִת H1004, ‘house / dynasty’). Internal monologue continues into v. 27."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "1KI-12-P3",
+      "is_poetry": false,
+      "analytical": "If this people goes-up to make sacrifices in [the] house of YHWH in Jerusalem, then [the] heart of this people will return to their lord, to Rehoboam king of Judah; and they will kill me and return to Rehoboam king of Judah.”",
+      "literary": "If this people go up to offer sacrifices in the house of Yahweh at Jerusalem, then the heart of this people will turn again to their lord, to Rehoboam king of Judah, and they will kill me and return to Rehoboam king of Judah.”",
+      "dynamic": "If these people keep going up to offer sacrifices at the temple of Yahweh in Jerusalem, their loyalty will turn back to their former master, King Rehoboam of Judah. They will kill me and return to King Rehoboam of Judah.”",
+      "exegetical_note": "Contains H3068 #6 of 6 (יְהוָה: YHWH in OAV, Yahweh in OLV/ODV). Honors locked lemmas עָשָׂה (H6213, ‘make/offer’), זֶבַח (H2077, ‘sacrifices’), and מֶלֶךְ (H4428, 2×). Here הָעָם (2×) means ‘the people’ and בְּבֵית (בַּיִת H1004) means ‘in the house / temple.’ Plural-of-majesty noun אֲדֹנֵיהֶם (אָדוֹן H113, ‘their lord/master’) refers to Rehoboam, though Swete LXX exhibits an interpretive doublet rendering πρὸς Κύριον καὶ κύριον αὐτῶν (‘to the Lord and to their lord’) while omitting the final clause וְשָׁבוּ אֶל־רְחַבְעָם מֶלֶךְ־יְהוּדָה."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "1KI-12-P3",
+      "is_poetry": false,
+      "analytical": "So the king took-counsel and made two calves of gold; and he said to them, “Too-much [is it] for you from going-up [to] Jerusalem! Behold your gods, O Israel, who brought you up from [the] land of Egypt!”",
+      "literary": "So the king sought counsel and fashioned two calves of gold; then he announced to them, “It is too much for you to keep going up to Jerusalem. Here are your gods, Israel, who brought you up from the land of Egypt!”",
+      "dynamic": "After taking counsel, the king made two golden calves and announced to the people, “Going up to Jerusalem is too much trouble for you. Look, Israel—here are your gods, who brought you up out of the land of Egypt!”",
+      "exegetical_note": "Contains foreign H430 #3 of 3 (אֱלֹהֶיךָ, lowercase ‘gods’ across all three tiers). EXACT EXOD 32:4 ECHO: הִנֵּה אֱלֹהֶיךָ יִשְׂרָאֵל אֲשֶׁר הֶעֱלוּךָ מֵאֶרֶץ מִצְרָיִם reproduces Aaron’s golden-calf acclamation (Exod 32:4) verbatim — shifting only אֵלֶּה (‘These’) to הִנֵּה (‘Behold’) and preserving the plural verb הֶעֱלוּךָ (‘who brought you up’). Historical interpreters debate whether Jeroboam intended the golden young bulls as visible pedestals for the invisible Yahweh (analogous to the Jerusalem cherubim throne and ancient Near Eastern storm-god imagery) rather than rival pagan deities; yet the biblical narrator condemns them uncompromisingly as a direct violation of the second commandment and the archetype of Israel’s apostasy. Idiom רַב־לָכֶם מֵעֲלוֹת means ‘it is too much for you to go up / long enough’ (compare Deut 1:6; 2:3). Honors locked מֶלֶךְ (H4428), עָשָׂה (H6213), and אֶרֶץ (H776). SWETE LXX & VERIFIED DSS: Swete renders masculine עֶגְלֵי זָהָב as feminine δύο δαμάλις χρυσᾶς (‘two golden heifers’). Verified Qumran scroll 6QpapKgs (6Q4, DJD III) is extant strictly across 12:28–31."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "1KI-12-P3",
+      "is_poetry": false,
+      "analytical": "And he set the one in Bethel, and the [other] one he put in Dan.",
+      "literary": "And he set one in Bethel, and the other he put in Dan.",
+      "dynamic": "He placed one calf at Bethel and set the other one at Dan.",
+      "exegetical_note": "Strategically brackets the northern kingdom with two venerable patriarchal and tribal sanctuaries: Bethel (Gen 28:19; 35:7) on the southern border barely twelve miles north of Jerusalem to intercept southern-bound pilgrims, and Dan (Judg 18:30–31) at the northern frontier. Proper name דָּן (Dan, H1835) refers to the northern tribal city (not the common verb ‘judge’). Note stylistic verb variation between וַיָּשֶׂם (שׂוּם H7760, ‘set/placed’) and Qatal נָתַן (H5414, ‘put/gave,’ fronted object for chiastic balance). Falls within verified extant bounds of Qumran papyrus 6QpapKgs (6Q4, DJD III, 12:28–31)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "1KI-12-P3",
+      "is_poetry": false,
+      "analytical": "And this thing became a sin; and the people went before the one, as-far-as Dan.",
+      "literary": "Now this matter became a sin, for the people traveled before the one, even as far as Dan.",
+      "dynamic": "This whole scheme became a grievous sin, for the people traveled to worship before the one calf, even as far away as Dan.",
+      "exegetical_note": "Honors locked lemmas דָּבָר (H1697, ‘thing/matter’) and חַטָּאת (H2403, ‘sin’ — inaugurating the ominous refrain ‘the sins of Jeroboam’ echoing throughout 1–2 Kings). Here הָעָם means ‘the people’ and דָּן is the proper place name Dan. CONCISE HEBREW SYNTAX: וַיֵּלְכוּ הָעָם לִפְנֵי הָאֶחָד עַד־דָּן (literally ‘and the people went before the one as far as Dan’; matched by Swete LXX πρὸ προσώπου τῆς μιᾶς ἕως Δάν) briskly conveys that worshippers thronged before the golden calves, traveling even to the far northern shrine at Dan (some critics suspect early haplography of a companion phrase mentioning Bethel, though MT and Swete agree on the shorter text). Falls within verified extant bounds of Qumran papyrus 6QpapKgs (6Q4, DJD III, 12:28–31)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "1KI-12-P3",
+      "is_poetry": false,
+      "analytical": "And he made [a] house of high-places, and he made priests from [the] ends [all-ranks] of the people who were not from [the] sons of Levi.",
+      "literary": "He also built shrines at the high places and appointed priests from every rank of the people who were not from the sons of Levi.",
+      "dynamic": "He also put up shrines at the high places and appointed priests from all walks of life—men who were not Levites.",
+      "exegetical_note": "Honors locked lemmas עָשָׂה (H6213, 2×), בָּמָה (H1116, ‘high places’), and כֹּהֵן (H3548, ‘priests’). Construct בֵּית בָּמוֹת (literally ‘house of high places’) functions collectively for cultic buildings erected at high places (Swete plural οἴκους ἐφ᾽ ὑψηλῶν), and הָעָם means ‘the people.’ IMPORTANT IDIOM: מִקְצוֹת הָעָם (literally ‘from the ends/extremities of the people,’ compare Gen 19:4; 47:2; Ezek 33:2; Swete μέρος τι ἐκ τοῦ λαοῦ) means ‘from every quarter / all classes of the people,’ NOT exclusively ‘the lowest dregs’ — highlighting Jeroboam’s break with Torah’s exclusively Levitical priesthood (Num 3:5–10; 18:1–7). Marks the closing verse of verified Qumran papyrus 6QpapKgs (6Q4, DJD III, strictly 12:28–31)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "1KI-12-P3",
+      "is_poetry": false,
+      "analytical": "And Jeroboam made a pilgrim-festival in the eighth month, on [the] fifteenth day of the month, like the pilgrim-festival which [was] in Judah, and he went-up upon the altar. Thus he did in Bethel, to sacrifice to the calves which he had made; and he stationed in Bethel the priests of the high-places which he had made.",
+      "literary": "And Jeroboam appointed a festival in the eighth month, on the fifteenth day of the month, like the festival held in Judah, and he ascended to the altar. So he did at Bethel, sacrificing to the calves that he had fashioned; and he stationed at Bethel the priests of the high places whom he had appointed.",
+      "dynamic": "Jeroboam also instituted a festival on the fifteenth day of the eighth month, modeled after the autumn festival in Judah, and he ascended the altar himself. He did this at Bethel to offer sacrifices to the calves he had made, and there in Bethel he stationed the priests of the high places he had established.",
+      "exegetical_note": "Honors locked lemmas עָשָׂה (H6213, 4× — hammered repeatedly to stress human invention!), חַג (H2282, 2×, ‘pilgrim-festival / festival’), מִזְבֵּחַ (H4196, ‘altar’), כֹּהֵן (H3548), and בָּמָה (H1116). Adverb כֵּן (H3651) means ‘thus / so.’ CALENDAR POLEMIC: Placing the great autumn pilgrimage on the fifteenth day of the eighth month intentionally parallels Judah’s Feast of Booths (Sukkot) on the fifteenth day of the seventh month (Lev 23:34; 1 Kgs 8:2), perhaps aligning with a later northern harvest while severing liturgical communion with Jerusalem. MORPHOLOGICAL NOTE ON וַיַּעַל: Although some morphological analyses parse וַיַּעַל as Hiphil (‘offered up’), the identical consonantal and vocalized form is Qal wayyiqtol 3ms of עָלָה (‘he went up / ascended’ the altar steps), which has no direct object and is supported by Swete LXX ἀνέβη ἐπὶ τὸ θυσιαστήριον (‘went up onto the altar’) and by 12:33–13:1."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "1KI-12-P3",
+      "is_poetry": false,
+      "analytical": "And he went-up upon the altar which he had made in Bethel on [the] fifteenth day in the eighth month, in the month which he had devised from his [own] heart; and he made a pilgrim-festival for [the] sons of Israel, and he went-up upon the altar to burn-incense.",
+      "literary": "He ascended to the altar that he had made at Bethel on the fifteenth day of the eighth month—the month that he had devised in his own heart; and he instituted a festival for the sons of Israel and went up to the altar to burn incense.",
+      "dynamic": "On the fifteenth day of the eighth month—a month he had invented entirely on his own—he ascended the altar he had built at Bethel. He held a festival for the Israelites and went up to the altar to burn incense.",
+      "exegetical_note": "KETIV/QERE #5 of 5 in ch. 12: Ketiv מלבד (‘apart from / alone,’ an unmistakable graphic slip of ד for ו) vs. Qere מִלִּבּוֹ (‘from his own heart,’ supported by Swete LXX ἀπὸ καρδίας αὐτοῦ); primary tiers follow Masoretic Qere. Rare verb בָּדָא (H908, ‘devised / fabricated,’ only here and Neh 6:8) underscores the self-invented character of Jeroboam’s cult. As in v. 32, both occurrences of וַיַּעַל עַל־הַמִּזְבֵּחַ can be parsed as Hiphil graphically, but function naturally as Qal (‘went up to/upon the altar,’ Swete ἀνέβη, especially before inf. const. לְהַקְטִיר ‘to burn incense / offer aromatic smoke,’ קָטַר H6999). Honors locked עָשָׂה (H6213), חַג (H2282), and מִזְבֵּחַ (H4196). Transitions directly into the dramatic confrontation of 13:1."
+    }
+  ]
+}

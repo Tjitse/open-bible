@@ -1,0 +1,350 @@
+{
+  "book_code": "EZK",
+  "book_name": "Ezekiel",
+  "chapter": 48,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "EZK-48-P1",
+      "title": "Allotments of the Seven Northern Tribes",
+      "start_verse": 1,
+      "end_verse": 7
+    },
+    {
+      "id": "EZK-48-P2",
+      "title": "The Central Sacred District, the City, and the Prince’s Portion",
+      "start_verse": 8,
+      "end_verse": 22
+    },
+    {
+      "id": "EZK-48-P3",
+      "title": "Allotments of the Five Southern Tribes",
+      "start_verse": 23,
+      "end_verse": 29
+    },
+    {
+      "id": "EZK-48-P4",
+      "title": "The Twelve Tribal Gates and the Eternal Name: Yahweh Is There",
+      "start_verse": 30,
+      "end_verse": 35
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "EZK-48-P1",
+      "is_poetry": false,
+      "analytical": "“And these [are the] names of the tribes: from [the] northern end, alongside [the] way of Hethlon to Lebo-hamath [entrance of Hamath], [to] Hazar-enan—[the] border of Damascus northward, alongside Hamath—and they will belong to him [from the] east side [to] the sea: Dan, one [portion].",
+      "literary": "“These are the names of the tribes: Beginning at the northern extremity, beside the way of Hethlon to Lebo-hamath, as far as Hazar-enan—which is on the northern border of Damascus alongside Hamath—running from the east side to the west: Dan, one portion.",
+      "dynamic": "“Here are the names of the tribes and their allotted strips of land: Beginning at the far north, along the road of Hethlon to Lebo-hamath and on to Hazar-enan on the northern border of Damascus beside Hamath, stretching from the eastern border to the Mediterranean Sea: one portion for Dan.",
+      "exegetical_note": "Begins Ezekiel’s closing chapter (Masoretic paragraph start, with a WLC paseq between חֶתְלֹן and לְבוֹא) by laying out the twelve parallel east-to-west tribal strips from north to south—replacing ancient geography with ideal sacred symmetry. Anchors the northernmost frontier along the line of 47:15–17 using חֲצַר עֵינָן (Hazar-enan, H2704, matching Num 34:9; spelled Hazar-enon in 47:17) and assigning the northernmost strip to Dan (one of the maidservant tribes, historically settled in the far north, Judg 18)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "EZK-48-P1",
+      "is_poetry": false,
+      "analytical": "And adjoining [the] border of Dan, from [the] east side unto [the] west side: Asher, one [portion].",
+      "literary": "Adjoining the territory of Dan, from the east side to the west side: Asher, one portion.",
+      "dynamic": "Next to the border of Dan, running from east to west: one portion for Asher.",
+      "exegetical_note": "Assigns the second northern strip to Asher (also a maidservant tribe; WLC paseq after וְעַל, repeated rhythmically across vv. 2–7 and vv. 24–27 to mark each tribal boundary rubric)."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "EZK-48-P1",
+      "is_poetry": false,
+      "analytical": "And adjoining [the] border of Asher, from [the] east side even unto [the] west side: Naphtali, one [portion].",
+      "literary": "Adjoining the territory of Asher, from the east side to the west side: Naphtali, one portion.",
+      "dynamic": "Next to the border of Asher, running from east to west: one portion for Naphtali.",
+      "exegetical_note": "Assigns the third northern strip to Naphtali, grouping three of the four handmaid tribes (Dan, Asher, Naphtali) along the outer northern frontier (with Gad anchoring the far south in v. 27)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "EZK-48-P1",
+      "is_poetry": false,
+      "analytical": "And adjoining [the] border of Naphtali, from [the] east side unto [the] west side: Manasseh, one [portion].",
+      "literary": "Adjoining the territory of Naphtali, from the east side to the west side: Manasseh, one portion.",
+      "dynamic": "Next to the border of Naphtali, running from east to west: one portion for Manasseh.",
+      "exegetical_note": "Begins Joseph’s double allotment promised in 47:13 by assigning the fourth strip to Manasseh—entirely west of the Jordan (contrast the historical half-tribe of Manasseh in Transjordan)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "EZK-48-P1",
+      "is_poetry": false,
+      "analytical": "And adjoining [the] border of Manasseh, from [the] east side unto [the] west side: Ephraim, one [portion].",
+      "literary": "Adjoining the territory of Manasseh, from the east side to the west side: Ephraim, one portion.",
+      "dynamic": "Next to the border of Manasseh, running from east to west: one portion for Ephraim.",
+      "exegetical_note": "Completes Joseph’s double portion with Ephraim immediately south of Manasseh, mirroring their historic Cisjordan adjacency."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "EZK-48-P1",
+      "is_poetry": false,
+      "analytical": "And adjoining [the] border of Ephraim, from [the] east side even unto [the] west side: Reuben, one [portion].",
+      "literary": "Adjoining the territory of Ephraim, from the east side to the west side: Reuben, one portion.",
+      "dynamic": "Next to the border of Ephraim, running from east to west: one portion for Reuben.",
+      "exegetical_note": "Relocates Jacob’s firstborn Reuben from its historical Transjordan territory (Num 32) into the heart of Cisjordan just north of Judah—honoring Reuben’s primogeniture near the sanctuary."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "EZK-48-P1",
+      "is_poetry": false,
+      "analytical": "And adjoining [the] border of Reuben, from [the] east side unto [the] west side: Judah, one [portion].",
+      "literary": "Adjoining the territory of Reuben, from the east side to the west side: Judah, one portion.",
+      "dynamic": "Next to the border of Reuben, running from east to west: one portion for Judah.",
+      "exegetical_note": "Places Judah seventh—immediately north of the central sacred district (reversing Judah and Benjamin’s historical positions relative to Jerusalem, since Benjamin now lies immediately south in v. 23!), giving the two loyal Davidic-era tribes pride of place hugging the sanctuary."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "EZK-48-P2",
+      "is_poetry": false,
+      "analytical": "And adjoining [the] border of Judah, from [the] east side unto [the] west side, will be the contribution which you will lift-up [set-apart]: twenty-five thousand [cubits] in width, and in length like one of the tribal-portions from [the] east side unto [the] west side; and the sanctuary will be in its midst.",
+      "literary": "Adjoining the territory of Judah, from the east side to the west side, will be the contribution that you set apart: twenty-five thousand cubits wide, and as long as one of the tribal portions from the east side to the west side, with the sanctuary in its midst.",
+      "dynamic": "Next to the border of Judah, stretching from east to west, will lie the special district you must set apart. It will measure twenty-five thousand cubits from north to south and extend as far from east to west as one of the tribal portions, with the sanctuary right in its center.",
+      "exegetical_note": "Introduces the central 25,000-cubit-wide band lying between Judah (north) and Benjamin (south), spanning the full width of the land from Jordan to Mediterranean and housing the sacred square (vv. 9–20) flanked by the prince’s estate (vv. 21–22), with הַמִּקְדָּשׁ (‘the sanctuary’) placed literally בְּתוֹכוֹ (‘in its midst’)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "EZK-48-P2",
+      "is_poetry": false,
+      "analytical": "The contribution which you will lift-up [set-apart] to YHWH [will be] a length of twenty-five thousand [cubits] and a width of ten thousand.",
+      "literary": "The contribution that you set apart to Yahweh will be twenty-five thousand cubits long and ten thousand cubits wide.",
+      "dynamic": "The sacred portion you set apart for Yahweh will measure twenty-five thousand cubits long and ten thousand cubits wide.",
+      "exegetical_note": "Contains ch. 48’s first occurrence of יְהוָה (H3068, #1 of 4 in ch. 48). Matches MT 45:1, 3 in specifying the 25,000 × 10,000 cubit priestly portion (whereas Swete LXX reads εὖρος εἴκοσι καὶ πέντε χιλιάδες ‘twenty-five thousand wide’, anticipating the full 25,000 × 25,000 square of v. 20)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "EZK-48-P2",
+      "is_poetry": false,
+      "analytical": "And to these will belong the sacred contribution—to the priests: northward twenty-five thousand [cubits], and westward width ten thousand, and eastward width ten thousand, and southward length twenty-five thousand; and [the] sanctuary of YHWH will be in its midst.",
+      "literary": "To the priests will belong this sacred contribution: twenty-five thousand cubits on the north, ten thousand wide on the west, ten thousand wide on the east, and twenty-five thousand long on the south; and the sanctuary of Yahweh will be in its midst.",
+      "dynamic": "This holy portion will belong to the priests, measuring twenty-five thousand cubits along the north, ten thousand along the west, ten thousand along the east, and twenty-five thousand along the south, with the sanctuary of Yahweh right in its center.",
+      "exegetical_note": "Contains ch. 48’s second occurrence of יְהוָה (H3068, in מִקְדַּשׁ־יְהוָה ‘the sanctuary of YHWH’; Swete LXX reads τὸ ὄρος τῶν ἁγίων ‘the mountain of the sanctuary’ and omits the east dimension by homoioteleuton). Clarifies explicitly that the 25,000-cubit dimension runs east-west (north and south borders) and the 10,000-cubit width runs north-south (west and east borders)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "EZK-48-P2",
+      "is_poetry": false,
+      "analytical": "[It will belong] to the consecrated priests of [the] sons of Zadok, who kept my charge, who did not go-astray when [the] sons of Israel went-astray, just-as the Levites went-astray.",
+      "literary": "It will belong to the consecrated priests, the descendants of Zadok, who kept my charge and did not go astray when the people of Israel went astray, as the Levites did.",
+      "dynamic": "It is reserved for the consecrated priests descended from Zadok, who faithfully kept my charge and did not wander away when the Israelites strayed, as the other Levites did.",
+      "exegetical_note": "Closes the Zadokite confirmation (Masoretic setumah ס break), echoing 44:10–15 closely and explicitly using Yahweh’s first-person voice (מִשְׁמַרְתִּי ‘my charge’). Notice the collective singular Pual participle הַמְקֻדָּשׁ (‘the consecrated [body]’) modifying plural לַכֹּהֲנִים (harmonized to plural τοῖς ἡγιασμένοις in Swete LXX)."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "EZK-48-P2",
+      "is_poetry": false,
+      "analytical": "And it will be for them a special-contribution from [the] contribution of the land, a holy of holies [most-holy portion], beside [the] border of the Levites.",
+      "literary": "It will be for them a special portion from the sacred contribution of the land, a most holy area, adjoining the territory of the Levites.",
+      "dynamic": "So this special allotment set apart from the sacred district will belong to them as a most holy area, right next to the territory of the Levites.",
+      "exegetical_note": "Opens a new Masoretic paragraph featuring the OT hapax legomenon תְּרוּמִיָּה (‘special/secondary contribution’, H8642, 1× OT / 1× EZK—a heightened feminine derivative of תְּרוּמָה H8641; Swete LXX ἡ ἀπαρχὴ δεδομένη), emphasizing that the Zadokite strip is a ‘holy of holies’ within the larger holy contribution."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "EZK-48-P2",
+      "is_poetry": false,
+      "analytical": "And [for] the Levites, alongside [the] border of the priests: twenty-five thousand [cubits] in length and width ten thousand; [the] whole length [is] twenty-five thousand and [the] width ten thousand.",
+      "literary": "Alongside the territory of the priests, the Levites will have a portion twenty-five thousand cubits long and ten thousand cubits wide; its entire length will be twenty-five thousand and its width ten thousand.",
+      "dynamic": "Running alongside the territory of the priests, the Levites will receive a strip twenty-five thousand cubits long and ten thousand cubits wide—a full twenty-five thousand cubits in length and ten thousand in width.",
+      "exegetical_note": "Allots the Levites an identical 25,000 × 10,000 strip adjoining the priests (compare 45:5). Note that in the closing summary clause MT repeats עֲשֶׂרֶת אֲלָפִים (‘ten thousand’—restating the Levites’ width), whereas Swete LXX reads εὖρος εἴκοσι χιλιάδες (‘twenty thousand wide’—summing both priests’ and Levites’ strips together!)."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "EZK-48-P2",
+      "is_poetry": false,
+      "analytical": "And they will not sell any of it, nor exchange [it], nor transfer [the] best [firstfruits] of the land, for [it is] holy to YHWH.",
+      "literary": "They must not sell or exchange any of it, nor alienate this finest portion of the land, for it is holy to Yahweh.",
+      "dynamic": "They must never sell or trade any part of it, nor transfer ownership of this choicest portion of the land to anyone else, because it is holy to Yahweh.",
+      "exegetical_note": "Contains ch. 48’s third occurrence of יְהוָה (H3068) and ch. 48’s first Masoretic Ketiv/Qere pair: Ketiv יעבור (Qal Yiqtol 3ms, ‘pass over / be transferred’) vs. Qere יַעֲבִיר (Hiphil Yiqtol 3ms, ‘cause to pass over / transfer’, matching transitive Hiphil יָמֵר ‘exchange’, מוּר H4171, 15× OT / 1× EZK); primary tiers follow Qere. Adapts the inalienability statute of Lev 27:10, 28, 33 to protect רֵאשִׁית הָאָרֶץ (‘the firstfruits/choicest part of the land’, H7225)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "EZK-48-P2",
+      "is_poetry": false,
+      "analytical": "And the five thousand [cubits] that remain in width, fronting the twenty-five thousand, common [non-sacred] [is] it for the city, for dwelling and for open-land [common-space]; and the city will be in its midst.",
+      "literary": "The remaining five thousand cubits in width, fronting the twenty-five thousand, will be common land for the city, for dwellings and open space; and the city will stand in its center.",
+      "dynamic": "The remaining strip five thousand cubits wide along the twenty-five-thousand-cubit length will be common land for the city, providing space for homes and open grounds, with the city situated right in its center.",
+      "exegetical_note": "Contains ch. 48’s second Masoretic Ketiv/Qere pair: Ketiv בתוכה (3fs suffix, ‘in her/its midst’) vs. Qere בְּתוֹכוֹ (3ms suffix, ‘in its midst’, referring to masc. הַנּוֹתָר / חֹל); primary tiers follow Qere. Explicitly designates this civic strip חֹל (‘common / non-sacred’, H2455, 7× OT / 4× EZK; contrast קֹדֶשׁ in v. 14 and 42:20; 44:23), keeping everyday urban life cleanly separated from the temple precinct while still nested inside the central 25,000 × 25,000 square."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "EZK-48-P2",
+      "is_poetry": false,
+      "analytical": "And these [are] its measurements: [the] north side four thousand five hundred [cubits], and [the] south side four thousand five hundred, and on [the] east side four thousand five hundred, and [the] west side four thousand five hundred.",
+      "literary": "These will be its dimensions: on the north side four thousand five hundred cubits, on the south side four thousand five hundred, on the east side four thousand five hundred, and on the west side four thousand five hundred.",
+      "dynamic": "Here are the measurements of the city: four thousand five hundred cubits on the north side, four thousand five hundred on the south side, four thousand five hundred on the east side, and four thousand five hundred on the west side.",
+      "exegetical_note": "Contains ch. 48’s third Masoretic Ketiv/Qere—Ezekiel’s ONLY instance of ketiv welo qere (‘written but not read’): on the south side, Ketiv writes the numeral חמש twice in dittography (חֲמֵשׁ [חמש] מֵאוֹת), while Qere omits the second חמש completely (matching Swete LXX πεντακόσιοι καὶ τέσσαρες χιλιάδες); primary tiers follow Qere. Lays out the restored city as a perfect 4,500 × 4,500 cubit square (~2.36 km per side)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "EZK-48-P2",
+      "is_poetry": false,
+      "analytical": "And there will be open-land [common-space] for the city: northward two hundred fifty [cubits], and southward two hundred fifty, and eastward two hundred fifty, and westward two hundred fifty.",
+      "literary": "The city will have open space around it: two hundred fifty cubits on the north, two hundred fifty on the south, two hundred fifty on the east, and two hundred fifty on the west.",
+      "dynamic": "The city will be bordered by open land extending two hundred fifty cubits on the north, two hundred fifty on the south, two hundred fifty on the east, and two hundred fifty on the west.",
+      "exegetical_note": "Adds a 250-cubit band of מִגְרָשׁ (‘open space / pastureland’, H4054) on all four sides of the 4,500 × 4,500 cubit city, yielding an exact 5,000 × 5,000 cubit civic square (4,500 + 250 + 250 = 5,000) that fits flush across the 5,000-cubit strip of v. 15!"
+    },
+    {
+      "verse": 18,
+      "pericope_id": "EZK-48-P2",
+      "is_poetry": false,
+      "analytical": "And what remains in the length alongside the sacred contribution [will be] ten thousand [cubits] eastward and ten thousand westward; and it will be alongside the sacred contribution, and its produce will be for food [bread] for the workers of the city.",
+      "literary": "The remainder of the length alongside the sacred contribution will be ten thousand cubits to the east and ten thousand to the west; it will run parallel to the sacred contribution, and its produce will supply food for the workers of the city.",
+      "dynamic": "The remaining land along the length beside the sacred district—ten thousand cubits to the east and ten thousand cubits to the west—will run parallel to the sacred district, and its crops will provide food for the people who work in the city.",
+      "exegetical_note": "Contains ch. 48’s fourth Masoretic Ketiv/Qere pair (with a WLC paseq after the first לְעֻמַּת, before תְּרוּמַת): Ketiv תבואתה (3fs suffix, ‘her produce’, agreeing with feminine ‘city’) vs. Qere תְבוּאָתוֹ (3ms suffix, ‘its produce’, agreeing with masculine הַנּוֹתָר ‘the remaining land’; תְּבוּאָה H8393, 42× OT / 1× EZK); primary tiers follow Qere. Mathematically accounts for the full 25,000-cubit length: 10,000 (east farmland) + 5,000 (city + open space) + 10,000 (west farmland) = 25,000."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "EZK-48-P2",
+      "is_poetry": false,
+      "analytical": "And the worker[s] of the city will work [serve] it from all [the] tribes of Israel.",
+      "literary": "And the workers of the city, drawn from all the tribes of Israel, will cultivate it.",
+      "dynamic": "Workers drawn from all the tribes of Israel will farm that land and serve the city.",
+      "exegetical_note": "Employs a striking collective singular participle הָעֹבֵד (‘the worker’) with plural verb יַעַבְדוּהוּ (‘they will work/serve it’, עָבַד H5647—capable of both ‘cultivate the farmland’ and ‘staff the city’; compare Swete LXX οἱ δὲ ἐργαζόμενοι τὴν πόλιν ἐργῶνται αὐτήν), making the restored capital a truly pan-Israelite enterprise shared by every tribe."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "EZK-48-P2",
+      "is_poetry": false,
+      "analytical": "The whole contribution [will be] twenty-five thousand by twenty-five thousand [cubits]; foursquare you will lift-up [set-apart] the sacred contribution together-with [the] possession of the city.",
+      "literary": "The entire contribution will be twenty-five thousand by twenty-five thousand cubits; as a foursquare tract you will set apart the sacred contribution together with the property of the city.",
+      "dynamic": "The entire district will form a grand square twenty-five thousand cubits on each side; you are to set apart this square tract combining the sacred district and the city property.",
+      "exegetical_note": "Sums the three horizontal strips—priests (10,000) + Levites (10,000) + city and farmlands (5,000)—into a single symmetrical 25,000 × 25,000 cubit square using רְבִיעִית (‘foursquare / four-sided’, H7243; Swete LXX τετράγωνον) and preposition אֶל in the inclusive sense ‘together with’."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "EZK-48-P2",
+      "is_poetry": false,
+      "analytical": "And what remains [will belong] to the prince, on this side and on that side of the sacred contribution and of [the] possession of the city, fronting the twenty-five thousand of [the] contribution unto [the] eastern border, and westward fronting the twenty-five thousand unto [the] western border—alongside [the tribal] portions, [belonging] to the prince; and the sacred contribution and [the] sanctuary of the house will be in its midst.",
+      "literary": "What remains on both sides of the sacred contribution and the property of the city will belong to the prince: extending eastward from the twenty-five thousand cubits of the contribution to the eastern border, and westward from the twenty-five thousand cubits to the western border, parallel to the tribal portions, it will belong to the prince; and the sacred contribution and the sanctuary of the temple will be in its midst.",
+      "dynamic": "The land remaining on both sides of the sacred district and the city property will belong to the prince. Extending eastward from the twenty-five-thousand-cubit square to the eastern border and westward to the Mediterranean border, parallel to the tribal strips, it will be the prince’s domain, with the sacred district and the temple sanctuary right in the middle.",
+      "exegetical_note": "Contains ch. 48’s fifth and final Masoretic Ketiv/Qere pair (along with three WLC paseqs): Ketiv בתוכה (3fs suffix, ‘in her/its midst’) vs. Qere בְּתוֹכוֹ (3ms suffix, ‘in its midst’, matching v. 8 and v. 15; contrast Swete LXX feminine ἐν μέσῳ αὐτῆς); primary tiers follow Qere. Parallels 45:7–8 in placing the prince’s holdings symmetrically east and west of the central square."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "EZK-48-P2",
+      "is_poetry": false,
+      "analytical": "And apart-from [the] possession of the Levites and apart-from [the] possession of the city, which [lie] in [the] midst of what belongs to the prince, [everything] between [the] border of Judah and between [the] border of Benjamin will belong to the prince.",
+      "literary": "Thus, apart from the property of the Levites and the property of the city—which lie in the midst of what belongs to the prince—the land between the border of Judah and the border of Benjamin will belong to the prince.",
+      "dynamic": "So, apart from the property of the Levites and the property of the city lying in the middle of the prince’s strip, everything between the borders of Judah and Benjamin will belong to the prince.",
+      "exegetical_note": "Summarizes the central band (with a WLC paseq after the first בֵּין, before גְּבוּל יְהוּדָה), using partitive/exclusive מִן (וּמֵאֲחֻזַּת … וּמֵאֲחֻזַּת ‘apart from the property of …’) to confirm that the Levitical and civic areas (along with the priestly sanctuary strip) remain strictly inviolable inside the prince’s east-west corridor."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "EZK-48-P3",
+      "is_poetry": false,
+      "analytical": "And [as for the] rest of the tribes: from [the] east side unto [the] west side: Benjamin, one [portion].",
+      "literary": "As for the rest of the tribes: from the east side to the west side: Benjamin, one portion.",
+      "dynamic": "Now for the remaining tribes south of the sacred district, stretching from east to west: one portion for Benjamin.",
+      "exegetical_note": "Resumes the tribal inventory south of the central sacred band with Benjamin—mirroring Judah on the north (v. 7) so the two historic core tribes of the southern kingdom flank the sanctuary."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "EZK-48-P3",
+      "is_poetry": false,
+      "analytical": "And adjoining [the] border of Benjamin, from [the] east side unto [the] west side: Simeon, one [portion].",
+      "literary": "Adjoining the territory of Benjamin, from the east side to the west side: Simeon, one portion.",
+      "dynamic": "Next to the border of Benjamin, running from east to west: one portion for Simeon.",
+      "exegetical_note": "Restores Simeon (historically absorbed within Judah, Josh 19:1–9) to an independent, full-width tribal strip immediately south of Benjamin (with WLC paseq after וְעַל)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "EZK-48-P3",
+      "is_poetry": false,
+      "analytical": "And adjoining [the] border of Simeon, from [the] east side unto [the] west side: Issachar, one [portion].",
+      "literary": "Adjoining the territory of Simeon, from the east side to the west side: Issachar, one portion.",
+      "dynamic": "Next to the border of Simeon, running from east to west: one portion for Issachar.",
+      "exegetical_note": "Places Leah’s fifth son Issachar (historically in the Jezreel Valley to the north) in the southern band beside Simeon and Zebulun, uniting Leah’s southern triad (Simeon, Issachar, Zebulun—echoed in the south gates of v. 33!)."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "EZK-48-P3",
+      "is_poetry": false,
+      "analytical": "And adjoining [the] border of Issachar, from [the] east side unto [the] west side: Zebulun, one [portion].",
+      "literary": "Adjoining the territory of Issachar, from the east side to the west side: Zebulun, one portion.",
+      "dynamic": "Next to the border of Issachar, running from east to west: one portion for Zebulun.",
+      "exegetical_note": "Places Leah’s sixth son Zebulun right alongside his full brother Issachar (compare Deut 33:18–19; WLC paseq after וְעַל)."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "EZK-48-P3",
+      "is_poetry": false,
+      "analytical": "And adjoining [the] border of Zebulun, from [the] east side unto [the] west side: Gad, one [portion].",
+      "literary": "Adjoining the territory of Zebulun, from the east side to the west side: Gad, one portion.",
+      "dynamic": "Next to the border of Zebulun, running from east to west: one portion for Gad.",
+      "exegetical_note": "Brings Gad out of Transjordan into Cisjordan as the twelfth and southernmost tribal strip—anchoring the southern frontier as Dan anchors the far north (v. 1; WLC paseq after וְעַל)."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "EZK-48-P3",
+      "is_poetry": false,
+      "analytical": "And adjoining [the] border of Gad, at [the] south side southward, the boundary will run from Tamar [to the] waters of Meribath-kadesh, [along the] wadi unto the Great Sea.",
+      "literary": "And adjoining the territory of Gad on the south side, southward, the boundary will run from Tamar to the waters of Meribath-kadesh, and along the wadi to the Great Sea.",
+      "dynamic": "Along the southern edge of Gad’s territory, the border will run from Tamar to the waters of Meribath-kadesh and along the Wadi of Egypt out to the Mediterranean Sea.",
+      "exegetical_note": "Echoes the southern national border of 47:19 almost verbatim (here using singular construct מֵי מְרִיבַת קָדֵשׁ ‘waters of Meribath-kadesh’ vs. plural מְרִיבוֹת in 47:19; note Swete LXX misreads נַחֲלָה ‘to the wadi’ as κληρονομίας ‘of inheritance’)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "EZK-48-P3",
+      "is_poetry": false,
+      "analytical": "This [is] the land which you will cause-to-fall [allot] as an inheritance to [the] tribes of Israel, and these [are] their divisions—declaration of Lord YHWH.”",
+      "literary": "This is the land that you will allot as an inheritance to the tribes of Israel, and these are their portions, declares the Lord Yahweh.”",
+      "dynamic": "This is the land you are to divide by lot as an inheritance among the tribes of Israel, and these are their allotted portions, declares Sovereign Yahweh.”",
+      "exegetical_note": "Seals the tribal land-allotment oracle (Masoretic petuchah פ break) with ch. 48’s sole compound נְאֻם אֲדֹנָי יְהוִה (H136 + H3069—the 217th and final compound אֲדֹנָי יְהוִה in the entire book of Ezekiel!). Pairs Hiphil תַּפִּילוּ (‘allot by lot’, with partitive מִנַּחֲלָה ‘as/from an inheritance’) with מַחְלְקוֹתָם (‘their divisions/portions’, מַחֲלֹקֶת H4256, 42× OT / 1× EZK)."
+    },
+    {
+      "verse": 30,
+      "pericope_id": "EZK-48-P4",
+      "is_poetry": false,
+      "analytical": "And these [are the] exits [outer-edges] of the city: on [the] north side, four thousand five hundred [cubits] by measure.",
+      "literary": "These will be the exits of the city: on the north side, which measures four thousand five hundred cubits,",
+      "dynamic": "Now here are the exits of the city: on the north side, measuring four thousand five hundred cubits,",
+      "exegetical_note": "Begins the grand finale of Ezekiel (Masoretic paragraph start, vv. 30–35), detailing the city’s תּוֹצְאֹת (‘exits / outer edges’, תּוֹצָאָה H8444, 23× OT / 1× EZK; Swete LXX διεκβολαί) and twelve tribal gates—the direct Old Testament blueprint for the New Jerusalem’s twelve gates in Rev 21:12–13!"
+    },
+    {
+      "verse": 31,
+      "pericope_id": "EZK-48-P4",
+      "is_poetry": false,
+      "analytical": "And [the] gates of the city [will be named] after [the] names of [the] tribes of Israel: three gates northward—[the] gate of Reuben, one; [the] gate of Judah, one; [the] gate of Levi, one.",
+      "literary": "and the gates of the city will be named after the tribes of Israel, three gates to the north: the gate of Reuben, one; the gate of Judah, one; and the gate of Levi, one.",
+      "dynamic": "the gates of the city will be named after the tribes of Israel. On the north side there will be three gates: the gate of Reuben, the gate of Judah, and the gate of Levi.",
+      "exegetical_note": "Names the three northern gates for Leah’s sons Reuben, Judah, and Levi—reinstating Levi among the twelve sons of Jacob (while consolidating Ephraim and Manasseh into a single gate of Joseph in v. 32!). Directly echoed in Rev 21:12–13 (SR-GNT ἔχουσα πυλῶνας δώδεκα ... καὶ ὀνόματα ἐπιγεγραμμένα, ἅ ἐστιν τῶν δώδεκα φυλῶν υἱῶν Ἰσραήλ. Ἀπὸ ἀνατολῆς πυλῶνες τρεῖς, καὶ ἀπὸ βορρᾶ πυλῶνες τρεῖς, καὶ ἀπὸ δυσμῶν πυλῶνες τρεῖς, καὶ ἀπὸ νότου πυλῶνες τρεῖς ‘having twelve gates ... and names inscribed, which are those of the twelve tribes of the sons of Israel: on the east three gates, on the north three gates, on the west three gates, and on the south three gates’)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "EZK-48-P4",
+      "is_poetry": false,
+      "analytical": "And on [the] east side, four thousand five hundred [cubits], and three gates: and [the] gate of Joseph, one; [the] gate of Benjamin, one; [the] gate of Dan, one.",
+      "literary": "On the east side, which measures four thousand five hundred cubits, three gates: the gate of Joseph, one; the gate of Benjamin, one; and the gate of Dan, one.",
+      "dynamic": "On the east side, measuring four thousand five hundred cubits, there will be three gates: the gate of Joseph, the gate of Benjamin, and the gate of Dan.",
+      "exegetical_note": "Groups Rachel’s two sons (Joseph and Benjamin) with her maidservant Bilhah’s firstborn (Dan) along the prestigious east wall facing the rising sun and the temple axis (compare Rev 21:13)."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "EZK-48-P4",
+      "is_poetry": false,
+      "analytical": "And [the] south side, four thousand five hundred [cubits] by measure, and three gates: [the] gate of Simeon, one; [the] gate of Issachar, one; [the] gate of Zebulun, one.",
+      "literary": "On the south side, which measures four thousand five hundred cubits, three gates: the gate of Simeon, one; the gate of Issachar, one; and the gate of Zebulun, one.",
+      "dynamic": "On the south side, measuring four thousand five hundred cubits, there will be three gates: the gate of Simeon, the gate of Issachar, and the gate of Zebulun.",
+      "exegetical_note": "Groups Leah’s remaining three sons (Simeon, Issachar, Zebulun) along the south wall—matching their exact southern territorial sequence in vv. 24–26 (compare Rev 21:13)."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "EZK-48-P4",
+      "is_poetry": false,
+      "analytical": "[The] west side, four thousand five hundred [cubits], their gates three: [the] gate of Gad, one; [the] gate of Asher, one; [the] gate of Naphtali, one.",
+      "literary": "And on the west side, which measures four thousand five hundred cubits, three gates: the gate of Gad, one; the gate of Asher, one; and the gate of Naphtali, one.",
+      "dynamic": "On the west side, measuring four thousand five hundred cubits, there will be three gates: the gate of Gad, the gate of Asher, and the gate of Naphtali.",
+      "exegetical_note": "Completes the symmetrical twelve-gate perimeter (4 × 3 = 12) along the west wall with Zilpah’s two sons (Gad and Asher) and Bilhah’s younger son (Naphtali), ensuring open access to the city from every compass point and for every tribe of restored Israel (compare Rev 21:12–13)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "EZK-48-P4",
+      "is_poetry": false,
+      "analytical": "All-around [the perimeter is] eighteen thousand [cubits]; and [the] name of the city from [that] day [onward will be]: “YHWH [is] There.”",
+      "literary": "All around, its circuit will measure eighteen thousand cubits; and from that day onward, the city will bear this name: “Yahweh Is There.”",
+      "dynamic": "All the way around, the city’s outer edge will measure eighteen thousand cubits. From that day forward, it will carry one name: “Yahweh Is There.”",
+      "exegetical_note": "Grand finale of the entire Book of Ezekiel! Totals the four 4,500-cubit walls at 18,000 cubits (~9.45 km) and crowns the unnamed city (never called ‘Jerusalem’ anywhere in chs. 40–48!) with its climactic eternal covenant name: יְהוָה שָׁמָּה (transliterated Yahweh Shammah—containing ch. 48’s fourth and final occurrence of יְהוָה H3068, the 217th and final H3068 in Ezekiel, set off by a dramatic WLC paseq separating יְהוָה from שָׁמָּה!). Remarkably, Swete LXX reads καὶ τὸ ὄνομα τῆς πόλεως, ἀφ᾽ ἧς ἂν ἡμέρας γένηται, ἔσται τὸ ὄνομα αὐτῆς (‘and the name of the city, from the day it comes into being, will be its name’), misreading consonantal יהוה שמה as verb יִהְיֶה (‘it will be’) plus שְׁמָהּ (‘its name’) and thereby missing the crowning theological climax! Across all 48 chapters, Ezekiel’s arc—from Yahweh’s glory departing a defiled temple (chs. 8–11), through exile and resurrection (ch. 37), to Yahweh’s glory returning forever (43:1–5)—culminates in two luminous Hebrew words: Yahweh Shammah (‘Yahweh Is There’, fulfilled in the dwelling of God with humanity in Rev 21:3)."
+    }
+  ]
+}

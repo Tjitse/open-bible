@@ -1,0 +1,398 @@
+{
+  "book_code": "NUM",
+  "book_name": "Numbers",
+  "chapter": 22,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "NUM-22-P1",
+      "title": "Balak Summons Balaam",
+      "start_verse": 1,
+      "end_verse": 20
+    },
+    {
+      "id": "NUM-22-P2",
+      "title": "Balaam’s Donkey and the Angel of Yahweh",
+      "start_verse": 21,
+      "end_verse": 35
+    },
+    {
+      "id": "NUM-22-P3",
+      "title": "Balak Welcomes Balaam to Moab",
+      "start_verse": 36,
+      "end_verse": 41
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "NUM-22-P1",
+      "is_poetry": false,
+      "analytical": "And [the] sons of Israel set-out and encamped in [the] plains [steppes] of Moab, on [the] side-beyond [across] of Jordan [opposite] Jericho.",
+      "literary": "The people of Israel then moved on and encamped on the plains of Moab, across the Jordan from Jericho.",
+      "dynamic": "Then the Israelites marched on and set up camp on the plains of Moab, across the Jordan River from Jericho.",
+      "exegetical_note": "WLC opens the first Masoretic paragraph break of Numbers 22 (v. 1), forming a concise one-verse geographic hinge from the victories over Sihon and Og (ch. 21) to Israel’s staging ground for the rest of Numbers (chs. 22–36) and all of Deuteronomy. CHAPTER AUDIT: Numbers 22 comprises 41 prose verses (0 poetic), 652 WLC tokens, strictly 16× H3068 (יְהוָה at vv. 8, 13, 18, 19, 22, 23, 24, 25, 26, 27, 28, 31 [2×], 32, 34, 35), 7× H430 (אֱלֹהִים at vv. 9, 10, 12, 18, 20, 22, 38), 0 Ketiv/Qere pairs, 1 Pentateuchal Qere Perpetuum הַהִוא (v. 4), 2× שָׂטָן (H7854 at vv. 22, 32—the ONLY two occurrences in the entire Torah), 2 pausal 2ms Sp2fs mis-tags (vv. 9, 37) alongside 1 GENUINE feminine Sp2fs (v. 29#13), and 100% 1:1 Swete LXX alignment (41/41). VERIFIED QUMRAN DSS BOUNDS FOR NUMBERS 22: 4QNumᵇ (4Q27, DJD XII) is strictly extant ONLY at 22:5–21, 31–34, 37–38, and 41; 4QLev-Numᵃ (4Q23, DJD XII) is strictly extant ONLY at 22:5–6 and 22:22–24; all other verses (vv. 1–4, 25–30, 35–36, 39–40) lack verified extant biblical Qumran witnesses. Plural construct עַרְבוֹת מוֹאָב (‘the plains/steppes of Moab,’ עֲרָבָה H6160; modern Shittim plain east of the lower Jordan) was misread by Swete LXX as ἐπὶ δυσμῶν Μωάβ (‘to the west of Moab,’ confusing עֲרָבָה ‘steppe’ with עֶרֶב ‘evening/west’). Construct expression מֵעֵבֶר לְיַרְדֵּן יְרֵחוֹ (‘across the Jordan from Jericho,’ H5676 + H3383 + H3405) marks the eastern bank from a cis-Jordanian geographic perspective (cf. Num 26:3, 63; 33:48)."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "NUM-22-P1",
+      "is_poetry": false,
+      "analytical": "And Balak son of Zippor saw all that Israel had done to the Amorite.",
+      "literary": "Balak son of Zippor had seen everything Israel did to the Amorites.",
+      "dynamic": "Now Balak son of Zippor saw everything Israel had done to the Amorites.",
+      "exegetical_note": "WLC opens the second and final Masoretic paragraph break of Numbers 22 (v. 2), launching the Balaam narrative cycle (chs. 22–24). TWO OSHB OVERRIDES: (1) Proper name בָּלָק (Balak, H1111, recurring 40× across chs. 22–24) prints etymological gloss ‘devastator’; (2) Proper name צִפּוֹר (Zippor, H6834, recurring 5× in chs. 22–23) prints ‘bird; sparrow.’ Notice Balak is introduced simply by patronymic here before his royal office (‘king of Moab at that time’) is specified parenthetically in v. 4."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "NUM-22-P1",
+      "is_poetry": false,
+      "analytical": "And Moab dreaded [feared] from [the] face of the people exceedingly, for numerous [was] it; and Moab felt-sickening-dread from [the] face of [the] sons of Israel.",
+      "literary": "Moab stood in terror of the people because of their great numbers; indeed, Moab felt a sickening dread at the sight of the Israelites.",
+      "dynamic": "Moab was terrified of the people because there were so many of them; indeed, the Moabites were gripped with dread at the sight of the Israelites.",
+      "exegetical_note": "CRITICAL SPLIT-HOMOGRAPH DISTINCTION & TWO OSHB OVERRIDES: (1) Qal wayyiqtol וַיָּגָר (H1481) is genuinely homograph גּוּר III (‘dread / be afraid / stand in awe’; Swete LXX ἐφοβήθη), in stark contrast to the six occurrences of גּוּר I (‘sojourn / reside as a resident alien’) earlier in Numbers 15 and 19; (2) הָעָם (‘the people,’ H5971) prints ‘kinsman’; (3) רַב (‘numerous / many,’ H7227) prints ‘chief.’ Paired with rare Qal wayyiqtol וַיָּקָץ (קוּץ H6973, ‘felt sickening dread / loathing,’ echoing Pharaoh’s panic at Israel’s numbers in Exod 1:12; Swete LXX προσώχθισεν), the twin verbs paint Moab’s sheer terror—ironically unnecessary since Yahweh had explicitly forbidden Israel from harming Moab (Deut 2:9)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "NUM-22-P1",
+      "is_poetry": false,
+      "analytical": "And Moab said to [the] elders of Midian, “Now the assembly will lick-up all our surroundings, as the ox licks-up [the] greenery of the field.” Now Balak son of Zippor [was] king to Moab at that time.",
+      "literary": "Moab warned the elders of Midian, “Now this multitude will lick bare everything around us, like an ox licking up the greenery of the field.” At that time Balak son of Zippor ruled as king of Moab.",
+      "dynamic": "Moab said to the elders of Midian, “This huge assembly is going to devour everything around us, just as an ox grazes a field clean of its green grass!” At that time Balak son of Zippor was king of Moab.",
+      "exegetical_note": "TWO OSHB OVERRIDES: בָּלָק (‘Balak,’ H1111) prints ‘devastator,’ and צִפּוֹר (‘Zippor,’ H6834) prints ‘bird; sparrow.’ MORPHOLOGY: Token 23 הַהִוא is the sole Pentateuchal Qere Perpetuum in ch. 22 (written ההוא, pointed הַהִוא, feminine singular demonstrative agreeing with feminine עֵת ‘time,’ H6256). Moab turns to its nomadic desert allies, זִקְנֵי מִדְיָן (‘the elders of Midian,’ H2205 + H4080; Swete LXX τῇ γερουσίᾳ Μαδιάμ, foreshadowing the Moabite–Midianite alliance at Baal-peor in ch. 25 and the war in ch. 31). Vivid pastoral simile pairs Piel yiqtol יְלַחֲכוּ with Qal infinitive construct כִּלְחֹךְ (לָחַךְ H3897, ‘lick up / graze bare’; Swete LXX ἐκλίξει) describing Israel’s locked הַקָּהָל (‘assembly / horde,’ H6951) sweeping across the plains like an ox (הַשּׁוֹר H7794; Swete LXX ὁ μόσχος) stripping יֶרֶק הַשָּׂדֶה (‘the greenery/grass of the field,’ H3418 + H7704). Notice the disjunctive circumstantial clause introducing Balak’s reign."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "NUM-22-P1",
+      "is_poetry": false,
+      "analytical": "And he sent messengers to Balaam son of Beor, to Pethor which [is] upon the River, [in the] land of [the] sons of his people, to summon him, saying, “Behold, a people has come-out from Egypt; behold, it has covered [the] eye [surface] of the land, and it [is] dwelling opposite me.",
+      "literary": "So he dispatched messengers to summon Balaam son of Beor at Pethor, beside the River in the land of his people: “Look, a people has come out of Egypt; they cover the face of the land and have settled right across from me.",
+      "dynamic": "He sent messengers to summon Balaam son of Beor at Pethor, near the Euphrates River in his native land, with this message: “Look, a people has come out of Egypt! They cover the face of the land and have settled right across from me.",
+      "exegetical_note": "FOUR OSHB OVERRIDES: (1) בְּעוֹר (‘Beor,’ H1160) prints ‘a burning; torch’; (2) עַל (‘by / near,’ H5921) prints ‘forasmuch as’; (3) עֵין (‘eye / surface / face [of the land],’ עַיִן I H5869a; Swete LXX τὴν ὄψιν τῆς γῆς, echoing Exod 10:5, 15 of the locust swarm!) prints ‘spring; partridge-spring’; (4) עַם (2× H5971, ‘people’) prints ‘kinsman.’ EXTRA-BIBLICAL CORROBORATION: Balaam son of Beor (בִּלְעָם בֶּן־בְּעוֹר, H1109 + H1160) is independently attested in the c. 840–760 BCE Aramaic/Canaanite plaster inscription excavated at Tell Deir Alla in the Jordan Valley, which introduces a vision of ‘Balaam son of Beor, a seer of the gods’ (בלעם בר בער אש חזה אלהן). Toponym פְּתוֹרָה (directive-he on Pethor, H6604; Akkadian Pitru, situated near the confluence of the Sajur and הַנָּהָר ‘the River,’ i.e., the Euphrates; cf. Deut 23:4[5] ‘Pethor of Aram-naharaim’). ANCIENT VARIANT: For MT אֶרֶץ בְּנֵי־עַמּוֹ (‘land of the people of his kin/people’; confirmed by Swete LXX γῆς υἱῶν λαοῦ αὐτοῦ), Samaritan Pentateuch, Syriac, and Vulgate read בְּנֵי עַמּוֹן (‘the Ammonites’). VERIFIED DSS: Both 4QNumᵇ (4Q27, extant 22:5–21) and 4QLev-Numᵃ (4Q23, extant 22:5–6) begin their Numbers 22 text here."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "NUM-22-P1",
+      "is_poetry": false,
+      "analytical": "And now, come, I pray, curse for me this people, for mighty [is] it [more] than I; perhaps I shall be able [that] we may strike against it and I may drive it out from the land; for I know [that] whom you bless [is] blessed, and whom you curse is cursed.”",
+      "literary": "Come now and curse this people for me, for they are stronger than I am. Perhaps then I can strike them down and drive them out of the land—because I know that anyone you bless is blessed, and anyone you curse is cursed.”",
+      "dynamic": "Come now and put a curse on these people for me, because they are too powerful for me. Perhaps then I will be able to defeat them and drive them out of the land. For I know that whoever you bless is blessed, and whoever you curse is cursed.”",
+      "exegetical_note": "OSHB OVERRIDE: הָעָם (‘the people,’ H5971) prints ‘kinsman.’ Balak appeals with urgent cohortative imperatives לְכָה־נָּא אָרָה־לִּי (‘come now, curse for me,’ locked אָרַר H779). Notice the abrupt, vivid grammatical shift in MT אוּכַל נַכֶּה־בּוֹ וַאֲגָרְשֶׁנּוּ (1cs ‘I shall be able’ → 1cp ‘we may strike against it’ [linking Moab and Midian, v. 4!] → 1cs ‘and I may drive it out,’ גָּרַשׁ H1644; Swete LXX smooths to 1pl ἐὰν δυνώμεθα πατάξαι ‘if we may be able to strike’ and also reads 1pl ἢ ἡμεῖς ‘than we’ for MT מִמֶּנִּי ‘than I’). DRAMATIC THEOLOGICAL IRONY: Balak’s flattering tribute to Balaam’s magical potency—אֲשֶׁר־תְּבָרֵךְ מְבֹרָךְ וַאֲשֶׁר תָּאֹר יוּאָר (locked בָּרַךְ H1288 + אָרַר H779, culminating in rare Hophal יוּאָר ‘is cursed’)—unwittingly echoes Yahweh’s foundational covenant pledge to Abraham (Gen 12:3; 27:29), the very words Balaam will turn back on Balak in 24:9! Closes Balak’s message opened at v. 5. VERIFIED DSS: Both 4QNumᵇ (4Q27) and 4QLev-Numᵃ (4Q23, final verse of 22:5–6) are extant here."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "NUM-22-P1",
+      "is_poetry": false,
+      "analytical": "And [the] elders of Moab and [the] elders of Midian went, with [fees for] divinations in their hand; and they came to Balaam and spoke to him [the] words of Balak.",
+      "literary": "The elders of Moab and Midian set out, carrying payment for divination in their hands. Reaching Balaam, they delivered Balak’s words to him.",
+      "dynamic": "So the elders of Moab and Midian set out, carrying payment for divination in their hands. When they arrived at Balaam’s home, they delivered Balak’s message to him.",
+      "exegetical_note": "OSHB OVERRIDE: בָלָק (‘Balak,’ H1111) prints ‘devastator.’ Plural noun קְסָמִים (קֶסֶם H7081, ‘divinations’; Swete LXX τὰ μαντεῖα) in the circumstantial phrase וּקְסָמִים בְּיָדָם (‘with divination-fees in their hand’) idiomatically signifies the payment/retainer fee offered to a Mesopotamian diviner (paralleling Deut 23:4[5] ‘they hired Balaam’; Neh 13:2; Jude 11 ‘Balaam’s error for the sake of gain’), though some interpreters see divining implements. VERIFIED DSS: 4QNumᵇ (4Q27) is extant here (4Q23 is lacunose across vv. 7–21)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "NUM-22-P1",
+      "is_poetry": false,
+      "analytical": "And he said to them, “Spend-the-night here tonight, and I will bring-back word to you [pl.] according-to what YHWH shall speak to me.” So [the] princes of Moab stayed with Balaam.",
+      "literary": "Balaam replied, “Stay the night here, and I will report back to you whatever Yahweh speaks to me.” So the officials of Moab remained with Balaam.",
+      "dynamic": "Balaam told them, “Spend the night here, and I will report back to you whatever Yahweh tells me.” So the Moabite officials stayed with Balaam.",
+      "exegetical_note": "CRITICAL SPLIT-HOMOGRAPH OVERRIDE: Qal imperative 2mp לִינוּ (H3885) prints erroneous homograph gloss ‘murmur; cause to murmur’ (לוּן II, 8× in chs. 14, 16, 17)—here it is strictly לוּן I (‘spend the night / lodge’; Swete LXX Καταλύσατε)! Strikingly, although Balaam is a non-Israelite Mesopotamian seer from the Euphrates, he immediately invokes Israel’s covenant name יְהוָה (first of 16× H3068 tokens in ch. 22; Swete LXX Κύριος), awaiting nocturnal dream/oracle consultation (cf. v. 20). Notice the narrator now shifts from ‘elders’ (v. 7) to שָׂרֵי־מוֹאָב (‘princes / high officials of Moab,’ שַׂר H8269). Idiom וַהֲשִׁבֹתִי אֶתְכֶם דָּבָר (Hiphil weqatal of שׁוּב H7725 + locked דָּבָר H1697, ‘bring back word / report back’). VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 8."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "NUM-22-P1",
+      "is_poetry": false,
+      "analytical": "And God came to Balaam and said, “Who [are] these men with you?”",
+      "literary": "Then God came to Balaam and asked, “Who are these men with you?”",
+      "dynamic": "That night God came to Balaam and asked, “Who are these men staying with you?”",
+      "exegetical_note": "MORPHOLOGICAL PAUSAL MIS-TAG: Token 9 עִמָּךְ (‘with you,’ עִם H5973) is tagged Prep + Suff-Pron-2fs in OSHB, but is strictly a pausal masculine singular 2ms form (God addressing Balaam; confirmed by Swete LXX παρὰ σοί and identical pausal mis-tag at v. 37). First of 7× H430 (אֱלֹהִים) tokens in ch. 22: observe the deliberate literary alternation throughout ch. 22 between אֱלֹהִים (vv. 9, 10, 12, 20, 22, 38) during God’s nighttime visitations to the pagan seer and יְהוָה on Balaam’s lips (vv. 8, 13, 18, 19) and in the Angel of Yahweh episode (vv. 22–35). As in Gen 3:9, 11 and 4:9, God’s opening question invites candid disclosure rather than betraying ignorance. VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 9."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "NUM-22-P1",
+      "is_poetry": false,
+      "analytical": "And Balaam said to God, “Balak son of Zippor, king of Moab, has sent to me:",
+      "literary": "Balaam answered God, “Balak son of Zippor, king of Moab, sent word to me:",
+      "dynamic": "Balaam answered God, “Balak son of Zippor, the king of Moab, sent them to me with this message:",
+      "exegetical_note": "TWO OSHB OVERRIDES: בָּלָק (‘Balak,’ H1111) prints ‘devastator,’ and צִפֹּר (‘Zippor,’ H6834, defective spelling here vs. plene צִפּוֹר in vv. 2, 4, 16) prints ‘bird; sparrow.’ Second of 7× H430 tokens (here articular הָאֱלֹהִים ‘the [true] God’). Notice MT’s terse direct transition without לֵאמֹר (‘saying’) after שָׁלַח אֵלָי (‘has sent to me’), whereas Swete LXX supplies both object αὐτούς (‘them’) and λέγων (‘saying’). Opens Balaam’s speech completed in v. 11. VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 10."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "NUM-22-P1",
+      "is_poetry": false,
+      "analytical": "‘Behold, the people coming-out from Egypt—and it has covered [the] eye [surface] of the land! Now come, curse it for me; perhaps I shall be able to fight against it and drive it out.’”",
+      "literary": "‘The people who came out of Egypt now cover the face of the land. Come at once and curse them for me; perhaps I can fight them and drive them away.’”",
+      "dynamic": "‘Look, a people has come out of Egypt and covers the face of the land! Now come and put a curse on them for me; perhaps then I will be able to fight them and drive them away.’”",
+      "exegetical_note": "THREE OSHB OVERRIDES: (1) הָעָם (‘the people,’ H5971) prints ‘kinsman’; (2) עֵין (‘eye / surface / face,’ עַיִן I H5869a) prints ‘spring; partridge-spring’; (3) Niphal infinitive construct לְהִלָּחֶם (‘to fight,’ לָחַם I H3898a) prints homograph ‘use as food; eat.’ SUBTLE CHARACTERIZATION IN BALAAM’S PARAPHRASE: Comparing Balaam’s report against Balak’s actual words (vv. 5–6), Balaam trims Balak’s panic (‘too mighty for me’) and flattery (‘whom you bless is blessed’), and replaces Balak’s stark covenant-curse verb אָרָה (אָרַר H779) with the synonym קָבָה (קָבַב H6895, ‘curse / execrate,’ recurring at v. 17 and throughout chs. 23–24; Swete LXX harmonizes v. 11 closer to vv. 5–6, restoring ‘and they are settled opposite me’ and ‘from the land’). Closes both Balak’s embedded message and Balaam’s reply opened at v. 10. VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 11."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "NUM-22-P1",
+      "is_poetry": false,
+      "analytical": "And God said to Balaam, “You shall not go with them; you shall not curse the people, for blessed [is] it.”",
+      "literary": "God warned Balaam, “Do not go with them! You shall not curse the people, for they are blessed.”",
+      "dynamic": "But God told Balaam, “Do not go with them! You must not curse these people, because they are blessed.”",
+      "exegetical_note": "OSHB OVERRIDE: הָעָם (‘the people,’ H5971) prints ‘kinsman.’ God’s response is crystal clear, categorical, and threefold: (1) absolute prohibition of travel (לֹא תֵלֵךְ עִמָּהֶם), (2) absolute prohibition of cursing (לֹא תָאֹר אֶת־הָעָם, locked אָרַר H779), and (3) the unalterable theological ground—כִּי בָרוּךְ הוּא (‘for blessed is it,’ Qal passive participle of locked בָּרַךְ H1288; Swete LXX ἔστιν γὰρ εὐλογημένος), invoking Israel’s irrevocable Abrahamic blessing (Gen 12:2–3). Third of 7× H430 tokens in ch. 22. VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 12."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "NUM-22-P1",
+      "is_poetry": false,
+      "analytical": "And Balaam arose in the morning and said to [the] princes of Balak, “Go to your [pl.] land, for YHWH has refused to allow [give] me to go with you [pl.].”",
+      "literary": "In the morning Balaam arose and told Balak’s officials, “Return to your own country; Yahweh has refused to permit me to go with you.”",
+      "dynamic": "The next morning Balaam got up and told Balak’s officials, “Return to your own country, for Yahweh has refused to let me go with you.”",
+      "exegetical_note": "TWO OSHB OVERRIDES: (1) Qal wayyiqtol וַיָּקָם (קוּם H6965, ‘arose / got up’) prints erroneous proper-name gloss ‘Leb Qamay’; (2) בָלָק (‘Balak,’ H1111) prints ‘devastator.’ TELLING OMISSION: Balaam faithfully transmits only the first third of God’s decree (refusal to travel: מֵאֵן יְהוָה לְתִתִּי לַהֲלֹךְ עִמָּכֶם, מָאֵן H3985 + נָתַן H5414; second of 16× H3068 tokens in ch. 22), conspicuously withholding the decisive verdict that Israel is blessed and cannot be cursed (v. 12)—leaving room for Balak to treat his dismissal as a bargaining ploy! Swete LXX renders ‘to your lord’ (πρὸς τὸν κύριον ὑμῶν, reading אֲדֹנֵיכֶם for MT אַרְצְכֶם ‘to your land’) and renders יְהוָה as ὁ θεός (‘God’). VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 13."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "NUM-22-P1",
+      "is_poetry": false,
+      "analytical": "And [the] princes of Moab arose and came to Balak and said, “Balaam refused to go with us.”",
+      "literary": "So Moab’s officials set out, returned to Balak, and reported, “Balaam refused to come with us.”",
+      "dynamic": "So the Moabite officials returned to Balak and reported, “Balaam refused to come with us.”",
+      "exegetical_note": "TWO OSHB OVERRIDES: וַיָּקוּמוּ (קוּם H6965, ‘arose / set out’) prints ‘Leb Qamay,’ and בָּלָק (‘Balak,’ H1111) prints ‘devastator.’ In a comic game of diplomatic telephone, the Moabite officials strip away even Balaam’s mention of Yahweh (v. 13), reducing the entire message to מֵאֵן בִּלְעָם הֲלֹךְ עִמָּנוּ (‘Balaam refused to go/come with us’; Swete LXX Οὐ θέλει Βαλαάμ ‘Balaam is unwilling’), which Balak predictably reads as holding out for a larger fee (vv. 15–17). VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 14."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "NUM-22-P1",
+      "is_poetry": false,
+      "analytical": "And Balak added yet [again] to send princes more-numerous and more-honorable than these.",
+      "literary": "Then Balak dispatched another delegation of officials, larger in number and higher in rank than the first.",
+      "dynamic": "Then Balak sent a second delegation of officials, even more numerous and more distinguished than the first.",
+      "exegetical_note": "TWO OSHB OVERRIDES: בָּלָק (‘Balak,’ H1111) prints ‘devastator,’ and plural adjective רַבִּים (רַב H7227, ‘more numerous’) prints ‘chief.’ Idiomatic auxiliary verb וַיֹּסֶף עוֹד … שְׁלֹחַ (Hiphil of יָסַף H3254 + עוֹד H5750, ‘sent once again’) paired with Niphal participle נִכְבָּדִים (כָּבַד H3513, ‘weighty / honorable / distinguished’; Swete LXX ἐντιμοτέρους) escalates both prestige and promised honor (anticipating v. 17 כַבֵּד אֲכַבֶּדְךָ from the same root כָּבַד!). VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 15."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "NUM-22-P1",
+      "is_poetry": false,
+      "analytical": "And they came to Balaam and said to him, “Thus says Balak son of Zippor: ‘Do not, I pray, hold-yourself-back from going to me,",
+      "literary": "They arrived at Balaam’s home and said, “Thus says Balak son of Zippor: ‘Please do not hold back from coming to me,",
+      "dynamic": "They came to Balaam and told him, “This is what Balak son of Zippor says: ‘Please do not let anything stop you from coming to me,",
+      "exegetical_note": "TWO OSHB OVERRIDES: בָּלָק (‘Balak,’ H1111) prints ‘devastator,’ and צִפּוֹר (‘Zippor,’ H6834) prints ‘bird; sparrow.’ Royal messenger formula כֹּה אָמַר בָּלָק בֶּן־צִפּוֹר (‘Thus says Balak son of Zippor’; Swete LXX Τάδε λέγει) introduces Niphal jussive אַל־נָא תִמָּנַע (מָנַע H4513, reflexive/passive ‘do not hold yourself back / let nothing hinder you’; Swete LXX μὴ ὀκνήσῃς ‘do not hesitate’). Opens the second delegation’s speech completed in v. 17. VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 16."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "NUM-22-P1",
+      "is_poetry": false,
+      "analytical": "for honoring I will honor you exceedingly, and all that you say to me I will do; so come, I pray, curse for me this people.’”",
+      "literary": "for I will reward you with great honor, and anything you ask of me I will do. Come now, curse this people for me.’”",
+      "dynamic": "for I will reward you with the highest honor and do anything you ask of me. Please come and put a curse on these people for me.’”",
+      "exegetical_note": "OSHB OVERRIDE: הָעָם (‘the people,’ H5971) prints ‘kinsman.’ Emphatic Piel infinitive absolute + yiqtol כִּי־כַבֵּד אֲכַבֶּדְךָ מְאֹד (‘for honoring I will honor you exceedingly,’ כָּבַד H3513—playing directly on נִכְבָּדִים in v. 15; Swete LXX ἐντίμως γὰρ τιμήσω σε) extends a blank-check royal reward (‘whatever you say to me I will do’) in exchange for cursing Israel (קָבָה־לִּי, קָבַב H6895, matching v. 11). Closes both Balak’s embedded plea and the envoys’ speech opened at v. 16. VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 17."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "NUM-22-P1",
+      "is_poetry": false,
+      "analytical": "And Balaam answered and said to [the] servants of Balak, “Even-if Balak should give to me [the] fullness of his house [of] silver and gold, I am not able to transgress [pass-beyond] [the] mouth [command] of YHWH my God, to do a small [thing] or a great [thing].",
+      "literary": "Balaam replied to Balak’s servants, “Even if Balak offered me his house filled with silver and gold, I could not overstep the command of Yahweh my God to do anything small or great.",
+      "dynamic": "Balaam replied to Balak’s servants, “Even if Balak gave me his entire palace filled with silver and gold, I could not go beyond the command of Yahweh my God in any matter, small or great.",
+      "exegetical_note": "FIVE OSHB OVERRIDES: (1) Qal wayyiqtol וַיַּעַן (עָנָה I H6030a, ‘answered’) prints erroneous homograph ‘dwell’; (2) בָלָק (2× H1111) prints ‘devastator’; (3) בֵיתוֹ (‘his house,’ בַּיִת H1004) prints ‘between’; (4) אוֹ (‘or,’ H176) prints ‘desire.’ REMARKABLE CONFESSION & IRONY: Balaam’s outwardly pious refusal (later echoed at 24:13) calls Israel’s God יְהוָה אֱלֹהָי (‘Yahweh my God,’ third of 16× H3068 tokens and fourth of 7× H430 tokens in ch. 22; Swete LXX Κυρίου τοῦ θεοῦ, omitting ‘my’ and adding ἐν τῇ διανοίᾳ μου ‘in my mind’ at verse end) and employs the comprehensive merism קְטַנָּה אוֹ גְדוֹלָה (‘a small thing or a great thing,’ H6996 + H1419). Yet his very mention of ‘a house full of silver and gold’ betrays where his imagination lingers—exposed immediately in v. 19! Opens Balaam’s reply completed in v. 19. VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 18."
+    },
+    {
+      "verse": 19,
+      "pericope_id": "NUM-22-P1",
+      "is_poetry": false,
+      "analytical": "And now, please remain here also you [pl.] tonight, that I may know what more YHWH will add to speak with me.”",
+      "literary": "Still, please remain here tonight as well, so that I may learn what else Yahweh has to tell me.”",
+      "dynamic": "Still, please stay here tonight as well, and I will find out what else Yahweh has to say to me.”",
+      "exegetical_note": "Instead of dismissing the second embassy immediately on the strength of God’s clear verdict in v. 12 (‘You shall not go … they are blessed’), Balaam invites these wealthier envoys to lodge overnight (שְׁבוּ נָא בָזֶה גַּם־אַתֶּם הַלָּיְלָה) to see מַה־יֹּסֵף יְהוָה דַּבֵּר עִמִּי (‘what more Yahweh will say to me,’ Hiphil of יָסַף H3254 + Piel inf. const. דַּבֵּר H1696; fourth of 16× H3068 tokens in ch. 22), hoping God might relent—a moral vacillation that explains God’s burning anger in v. 22 (cf. 2 Pet 2:15; Jude 11). Closes Balaam’s speech opened at v. 18. VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 19."
+    },
+    {
+      "verse": 20,
+      "pericope_id": "NUM-22-P1",
+      "is_poetry": false,
+      "analytical": "And God came to Balaam at night and said to him, “If to summon you the men have come, rise, go with them; yet only the word that I speak to you—that you shall do.”",
+      "literary": "That night God came to Balaam and told him, “Since these men have come to summon you, get up and go with them; yet you must do only the word I speak to you.”",
+      "dynamic": "That night God came to Balaam and said to him, “Since these men have come to summon you, get up and go with them. However, you must do only what I tell you.”",
+      "exegetical_note": "OSHB OVERRIDE: Qal imperative קוּם (‘rise / get up,’ H6965) prints ‘Leb Qamay.’ Fifth of 7× H430 (אֱלֹהִים) tokens in ch. 22 (note Swete LXX omits adverbial לַיְלָה ‘at night’). God grants Balaam conditional permission—אִם־לִקְרֹא לְךָ בָּאוּ הָאֲנָשִׁים (‘if the men have come to summon you,’ which some classical commentators read as requiring Balaam to wait for them to call him in the morning, whereas he eagerly saddles up on his own in v. 21!)—hedged by the stern restriction וְאַךְ אֶת־הַדָּבָר אֲשֶׁר־אֲדַבֵּר אֵלֶיךָ אֹתוֹ תַעֲשֶׂה (locked דָּבָר H1697 with resumptive אֹתוֹ for solemn emphasis, ‘only the word that I speak to you—that you shall do’). VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 20."
+    },
+    {
+      "verse": 21,
+      "pericope_id": "NUM-22-P2",
+      "is_poetry": false,
+      "analytical": "And Balaam arose in the morning and saddled his female-donkey and went with [the] princes of Moab.",
+      "literary": "The next morning Balaam got up, saddled his donkey, and set out with the officials of Moab.",
+      "dynamic": "So the next morning Balaam got up, saddled his donkey, and set off with the Moabite officials.",
+      "exegetical_note": "OSHB OVERRIDE: וַיָּקָם (‘arose / got up,’ קוּם H6965) prints ‘Leb Qamay.’ Launches Pericope 2 (vv. 21–35), the celebrated narrative of Balaam’s donkey and the Angel of Yahweh. Feminine noun אָתוֹן (H860, ‘female donkey / she-ass’; Swete LXX τὴν ὄνον) denotes a prized riding mount suitable for persons of rank (cf. Gen 12:16; Judg 5:10; 2 Kgs 4:22–24); Balaam’s haste in saddling (וַיַּחֲבֹשׁ, חָבַשׁ H2280) his own mount early in the morning signals eager determination to reach Balak. VERIFIED DSS: 4QNumᵇ (4Q27) reaches the final verse of its 22:5–21 extant range here (lacunose across vv. 22–30)."
+    },
+    {
+      "verse": 22,
+      "pericope_id": "NUM-22-P2",
+      "is_poetry": false,
+      "analytical": "But [the] anger of God burned because he [was] going, and [the] angel of YHWH took-his-stand in the road as an adversary against him; now he [was] riding upon his female-donkey, and two of his young-servants [were] with him.",
+      "literary": "Yet God’s anger flared because Balaam went, and the angel of Yahweh stationed himself in the road as an adversary against him. Balaam was riding his donkey, with two of his servants accompanying him.",
+      "dynamic": "But God’s anger burned because Balaam was going, so the angel of Yahweh stood in the road to block his way as an adversary. Balaam was riding along on his donkey, accompanied by two of his servants.",
+      "exegetical_note": "CRITICAL LEXICAL LOCK (שָׂטָן #1 OF 2 IN THE TORAH!) & OSHB OVERRIDE: (1) Token 11 לְשָׂטָן (anarthrous common noun שָׂטָן H7854, ‘as an adversary / opponent’—occurring ONLY TWICE in the entire Pentateuch, here and v. 32!) describes the Angel of Yahweh himself obstructing Balaam’s path—NEVER a proper name ‘Satan’! Swete LXX translates via verb ἐνδιαβαλεῖν αὐτόν (‘to oppose/accuse him,’ from the Greek root yielding διάβολος). (2) OSHB OVERRIDE: עַל (‘on / upon,’ H5921) prints ‘forasmuch as.’ DIVINE ANGER TENSION (v. 20 vs. v. 22): Although God permitted Balaam to accompany the envoys conditionally (v. 20), God’s anger burns (וַיִּחַר־אַף אֱלֹהִים, sixth of 7× H430 tokens) כִּי־הוֹלֵךְ הוּא (‘because he was going,’ active participle highlighting Balaam’s eager, covetous readiness to earn Balak’s fee—confirmed by the angel’s indictment ‘your way is reckless before me’ in v. 32; cf. 2 Pet 2:15; Jude 11). Introduces מַלְאַךְ יְהוָה (‘the angel of Yahweh,’ fifth of 16× H3068 tokens in ch. 22; notably Swete LXX consistently renders ὁ ἄγγελος τοῦ θεοῦ ‘the angel of God’ across vv. 22–27, 32, 35, shifting to Κυρίου only at vv. 31, 34!). VERIFIED DSS: 4QLev-Numᵃ (4Q23, DJD XII) resumes its extant text here (22:22–24; 4Q27 is lacunose across vv. 22–30)."
+    },
+    {
+      "verse": 23,
+      "pericope_id": "NUM-22-P2",
+      "is_poetry": false,
+      "analytical": "And the female-donkey saw [the] angel of YHWH stationed in the road, with his sword drawn in his hand; and the female-donkey turned-aside from the road and went into the field, and Balaam struck the female-donkey to turn her back [to] the road.",
+      "literary": "When the donkey saw the angel of Yahweh stationed in the road with a drawn sword in his hand, she swerved off the road into a field. Balaam struck her to force her back onto the road.",
+      "dynamic": "When the donkey saw the angel of Yahweh standing in the road with a drawn sword in his hand, she veered off the road into a field. So Balaam beat the donkey to force her back onto the road.",
+      "exegetical_note": "Devastating dramatic irony launches the threefold encounter (vv. 23, 25, 27): the renowned Mesopotamian seer who boasts of open-eyed visions (24:3–4) is utterly blind, while his dumb beast immediately perceives מַלְאַךְ יְהוָה נִצָּב בַּדֶּרֶךְ וְחַרְבּוֹ שְׁלוּפָה בְּיָדוֹ (‘the angel of Yahweh stationed in the road with his sword drawn in his hand,’ Niphal participle נִצָּב H5324 + Qal passive participle שְׁלוּפָה H8025, echoing Josh 5:13; 1 Chr 21:16). Wordplay links the donkey’s Qal וַתֵּט (‘turned aside,’ נָטָה H5186) with Balaam’s Hiphil לְהַטֹּתָהּ (‘to turn her back’). Swete LXX adds τῇ ῥάβδῳ (‘with his staff,’ anticipating v. 27). Sixth of 16× H3068 tokens in ch. 22. VERIFIED DSS: 4QLev-Numᵃ (4Q23) is extant at v. 23."
+    },
+    {
+      "verse": 24,
+      "pericope_id": "NUM-22-P2",
+      "is_poetry": false,
+      "analytical": "Then [the] angel of YHWH stood in a narrow-lane [hollow-way] of the vineyards, a wall on this [side] and a wall on that [side].",
+      "literary": "Next, the angel of Yahweh stood along a narrow lane hedged by vineyards, with a wall on each side.",
+      "dynamic": "Then the angel of Yahweh stood on a narrow path between two vineyards, with stone walls on both sides.",
+      "exegetical_note": "OT HAPAX: Construct noun מִשְׁעוֹל (H4934, occurring only here in the Old Testament; from שָׁעַל ‘hollow of the hand’ = ‘narrow hollow lane / confined track’; Swete LXX ἐν ταῖς αὔλαξιν ‘in the furrows/lanes’) tightens the physical space of the second encounter, hemmed in by dry-stone vineyard walls (גָּדֵר מִזֶּה וְגָדֵר מִזֶּה, H1447, ‘a wall on this side and a wall on that side’). Seventh of 16× H3068 tokens in ch. 22. VERIFIED DSS: 4QLev-Numᵃ (4Q23, DJD XII) reaches its final extant verse in Numbers 22 here (22:22–24; vv. 25–30 lack extant Qumran biblical witnesses)."
+    },
+    {
+      "verse": 25,
+      "pericope_id": "NUM-22-P2",
+      "is_poetry": false,
+      "analytical": "And the female-donkey saw [the] angel of YHWH, and she pressed-herself against the wall and pressed [the] foot of Balaam against the wall; and he added [proceeded] to strike her [again].",
+      "literary": "Seeing the angel of Yahweh, the donkey crowded against the wall and crushed Balaam’s foot against it; once more he struck her.",
+      "dynamic": "When the donkey saw the angel of Yahweh, she pressed herself close to the wall, crushing Balaam’s foot against it. So he beat her again.",
+      "exegetical_note": "Compact stem wordplay pairs reflexive Niphal וַתִּלָּחֵץ (‘she pressed herself’) with transitive Qal וַתִּלְחַץ (‘and she squeezed/crushed,’ both from לָחַץ H3905; Swete LXX προσέθλιψεν … ἀπέθλιψεν) against הַקִּיר (‘the wall,’ H7023), crushing Balaam’s רֶגֶל (‘foot,’ H7272—ironically echoed three verses later when the donkey asks why he has struck her שָׁלֹשׁ רְגָלִים, literally ‘three feet / three times’!). Idiomatic וַיֹּסֶף לְהַכֹּתָהּ (‘and he struck her again,’ יָסַף H3254 + נָכָה H5221; Swete LXX μαστίξαι ‘to whip’). Eighth of 16× H3068 tokens in ch. 22."
+    },
+    {
+      "verse": 26,
+      "pericope_id": "NUM-22-P2",
+      "is_poetry": false,
+      "analytical": "And [the] angel of YHWH added [went-further] to pass-on and stood in a narrow place, where there was no way to turn-aside right or left.",
+      "literary": "The angel of Yahweh moved further ahead and stood in a tight passage where there was no room to veer right or left.",
+      "dynamic": "Then the angel of Yahweh moved further ahead and stood in a narrow spot where there was no room to turn to the right or to the left.",
+      "exegetical_note": "CRITICAL SPLIT-HOMOGRAPH OVERRIDE: Adjective צָר (H6862) prints erroneous homograph gloss ‘pebble; flint’ (H6862d)—here it is strictly צַר II (‘narrow / tight’; Swete LXX ἐν τόπῳ στενῷ, contrasting with צַר III ‘adversaries’ in 24:8!). Merism יָמִין וּשְׂמֹאול (‘right or left,’ H3225 + plene orthography H8040, matching 20:17) leaves zero room for evasion, preparing the third and climactic confrontation. Ninth of 16× H3068 tokens in ch. 22."
+    },
+    {
+      "verse": 27,
+      "pericope_id": "NUM-22-P2",
+      "is_poetry": false,
+      "analytical": "And the female-donkey saw [the] angel of YHWH and crouched-down beneath Balaam; and [the] anger of Balaam burned, and he struck the female-donkey with the staff.",
+      "literary": "At the sight of the angel of Yahweh, the donkey sank down beneath Balaam. Balaam’s anger flared, and he beat the donkey with his staff.",
+      "dynamic": "When the donkey saw the angel of Yahweh, she simply lay down beneath Balaam. Balaam flew into a rage and beat her with his staff.",
+      "exegetical_note": "Unable to detour right or left (v. 26), the donkey performs the only life-saving move left: Qal wayyiqtol וַתִּרְבַּץ (‘she lay/crouched down,’ רָבַץ H7257; Swete LXX συνεκάθισεν). Deliberate narrative mirroring sets וַיִּחַר־אַף בִּלְעָם (‘Balaam’s anger burned’) directly alongside וַיִּחַר־אַף אֱלֹהִים (‘God’s anger burned,’ v. 22): the blind seer rages against the very creature saving his life, beating her with his walking stick (בַּמַּקֵּל, מַקֵּל H4731; Swete LXX τῇ ῥάβδῳ). Tenth of 16× H3068 tokens in ch. 22."
+    },
+    {
+      "verse": 28,
+      "pericope_id": "NUM-22-P2",
+      "is_poetry": false,
+      "analytical": "Then YHWH opened [the] mouth of the female-donkey, and she said to Balaam, “What have I done to you, that you have struck me these three times?”",
+      "literary": "Then Yahweh opened the donkey’s mouth, and she asked Balaam, “What did I ever do to you to make you strike me these three times?”",
+      "dynamic": "Then Yahweh opened the donkey’s mouth, and she asked Balaam, “What have I done to you to make you beat me these three times?”",
+      "exegetical_note": "In a singular pentateuchal miracle (aside from the Eden serpent of Gen 3:1–5, the only speaking animal in the Bible—later cited in 2 Pet 2:16 ‘a speechless donkey spoke with human voice and restrained the prophet’s madness’), Yahweh personally opens the donkey’s mouth (וַיִּפְתַּח יְהוָה אֶת־פִּי הָאָתוֹן, פָּתַח H6605 + פֶּה H6310; eleventh of 16× H3068 tokens in ch. 22; Swete LXX renders ὁ θεός ‘God’). Notice the thematic foreshadowing: the God who controls a donkey’s mouth will likewise control Balaam’s prophetic mouth (v. 38; 23:5, 12, 16)! Idiomatic שָׁלֹשׁ רְגָלִים (‘three times,’ lit. ‘three feet/beats,’ H7272, echoing Exod 23:14 and punning subtly on Balaam’s crushed ‘foot’ in v. 25)."
+    },
+    {
+      "verse": 29,
+      "pericope_id": "NUM-22-P2",
+      "is_poetry": false,
+      "analytical": "And Balaam said to the female-donkey, “Because you have made-a-fool of me! If-only there were a sword in my hand, surely now I would have killed you!”",
+      "literary": "Balaam raged back at her, “Because you have made a fool of me! If only I held a sword in my hand, I would kill you on the spot!”",
+      "dynamic": "Balaam shouted back at the donkey, “You have made a complete fool of me! If I had a sword in my hand, I would kill you right now!”",
+      "exegetical_note": "CRITICAL OSHB OVERRIDE & GENUINE FEMININE SINGULAR Sp2fs: (1) Hithpael qatal 2fs הִתְעַלַּלְתְּ (עָלַל H5953, ‘you have made a fool of / mocked / toyed with’; Swete LXX ἐμπέπαιχάς μοι; cf. Exod 10:2; 1 Sam 6:6) prints misleading gloss ‘act; play the child’—strictly overridden here as ‘made a fool of me’; (2) MORPHOLOGICAL CONFIRMATION: Unlike the thirteen pausal 2ms tokens mis-tagged Sp2fs across Numbers 13–24, token 13 הֲרַגְתִּיךְ (‘I would have killed you,’ הָרַג H2026 + Sp2fs) is GENUINELY feminine singular 2fs, matching 2fs הִתְעַלַּלְתְּ as Balaam furiously addresses his female donkey! Comic height of the narrative: so blinded by rage is Balaam that he does not even blink at a talking donkey, and he wishes for a sword (חֶרֶב H2719) right in front of an angel holding a drawn sword (vv. 23, 31)!"
+    },
+    {
+      "verse": 30,
+      "pericope_id": "NUM-22-P2",
+      "is_poetry": false,
+      "analytical": "And the female-donkey said to Balaam, “Am I not your female-donkey, upon whom you have ridden since you existed until this day? Being-accustomed have I been accustomed to do to you thus?” And he said, “No.”",
+      "literary": "The donkey answered Balaam, “Am I not your own donkey, the one you have ridden throughout your life until today? Have I ever been in the habit of treating you like this?” He answered, “No.”",
+      "dynamic": "The donkey answered Balaam, “Am I not your own donkey, the one you have ridden all your life up to this very day? Have I ever been in the habit of treating you like this?” “No,” he admitted.",
+      "exegetical_note": "OSHB OVERRIDE: עָלַי (‘upon me / on which,’ עַל H5921) prints ‘forasmuch as.’ The donkey dismantles Balaam’s fury with calm, razor-sharp logic: rhetorical הֲלוֹא (‘Am I not …?’), lifespan idiom מֵעוֹדְךָ עַד־הַיּוֹם הַזֶּה (lit. ‘since your continuance/existence until this day,’ עוֹד H5750, cf. Gen 48:15; Swete LXX ἀπὸ νεότητός σου ‘from your youth’), and emphatic Hiphil infinitive absolute + qatal הַהַסְכֵּן הִסְכַּנְתִּי (סָכַן H5532, ‘have I ever been accustomed / in the habit of’; Swete LXX μὴ ὑπεροράσει ὑπεριδοῦσα ‘disregarding have I disregarded?’). Balaam is reduced to a deflated one-word concession: לֹא (‘No’)."
+    },
+    {
+      "verse": 31,
+      "pericope_id": "NUM-22-P2",
+      "is_poetry": false,
+      "analytical": "Then YHWH uncovered [opened] [the] eyes of Balaam, and he saw [the] angel of YHWH stationed in the road, with his sword drawn in his hand; and he bowed-down and prostrated-himself upon his face.",
+      "literary": "Then Yahweh uncovered Balaam’s eyes, so that he saw the angel of Yahweh stationed in the road with a drawn sword in his hand. Balaam bowed low and fell facedown.",
+      "dynamic": "Then Yahweh opened Balaam’s eyes, and he saw the angel of Yahweh standing in the road with a drawn sword in his hand. Immediately Balaam bowed low and fell facedown on the ground.",
+      "exegetical_note": "OSHB OVERRIDE: עֵינֵי (‘eyes of,’ עַיִן I H5869a) prints ‘spring; partridge-spring.’ Piel wayyiqtol וַיְגַל יְהוָה אֶת־עֵינֵי בִלְעָם (גָּלָה H1540, ‘uncovered / opened the eyes of Balaam’; Swete LXX ἀπεκάλυψεν … ὁ θεός) deliberately anticipates Balaam’s celebrated prophetic self-designation גְלוּי עֵינָיִם (‘whose eyes are uncovered,’ 24:4, 16)—reminding him that true sight belongs to Yahweh alone (cf. 2 Kgs 6:17). Balaam finally sees verbatim what his donkey saw eight verses earlier (v. 23) and collapses in reverent terror (וַיִּקֹּד וַיִּשְׁתַּחוּ לְאַפָּיו, קָדַד H6915 + שָׁחָה H7812 + אַף H639, lit. ‘to his nostrils/face’). Twelfth and thirteenth of 16× H3068 tokens in ch. 22. VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) resumes its extant text here (22:31–34)."
+    },
+    {
+      "verse": 32,
+      "pericope_id": "NUM-22-P2",
+      "is_poetry": false,
+      "analytical": "And [the] angel of YHWH said to him, “For what [reason] have you struck your female-donkey these three times? Behold, I myself came-out as an adversary, because reckless [perverse] [is] the way before me.",
+      "literary": "The angel of Yahweh demanded, “Why have you beaten your donkey these three times? Know that I stepped forth as an adversary, for your course is reckless before me.",
+      "dynamic": "The angel of Yahweh asked him, “Why have you beaten your donkey these three times? Look, I have come out to stand as an adversary against you, because your path is reckless before me.",
+      "exegetical_note": "CRITICAL LEXICAL LOCK (שָׂטָן #2 OF 2 IN THE TORAH!), RARE VERB יָרַט, & OSHB OVERRIDE: (1) Token 16 לְשָׂטָן (anarthrous common noun שָׂטָן H7854, ‘as an adversary’; Swete LXX εἰς διαβολήν σου) marks the second and final appearance of שָׂטָן in the Pentateuch (matching v. 22; NEVER capitalize ‘Satan’!); (2) OSHB OVERRIDE: עַל (‘for / upon,’ in עַל־מָה ‘why?,’ H5921) prints ‘forasmuch as’; (3) RARE VERB יָרַט (H3399, occurring ONLY TWICE in the Old Testament—here and Job 16:11; cognate with Arabic waraṭa ‘plunge headlong into peril’): כִּי־יָרַט הַדֶּרֶךְ לְנֶגְדִּי (‘because the way is headlong / reckless / perverse before me’; Swete LXX paraphrases ὅτι οὐκ ἀστεία ἡ ὁδός σου ἐναντίον μου ‘because your way is not pleasing before me’). Fourteenth of 16× H3068 tokens in ch. 22. Opens the angel’s speech completed in v. 33. VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 32."
+    },
+    {
+      "verse": 33,
+      "pericope_id": "NUM-22-P2",
+      "is_poetry": false,
+      "analytical": "And the female-donkey saw me and turned-aside before me these three times; unless she had turned-aside from before me, surely now even you I would have killed, while her I would have kept-alive.”",
+      "literary": "Three times your donkey saw me and turned away from me. Had she not swerved aside, I would surely have slain you by now and spared her life.”",
+      "dynamic": "Your donkey saw me and turned away from me all three times. If she had not turned aside, I would certainly have killed you by now and spared her life!”",
+      "exegetical_note": "RARE CONDITIONAL SYNTAX (אוּלַי = ‘unless / if not’): Normally אוּלַי (H194) means ‘perhaps’ (vv. 6, 11), yet here before Qal qatal נָטְתָה (‘she turned aside’) it functions idiomatically as the counterfactual negative conjunction לוּלֵי (‘if she had not / unless she had’—explicitly regularized to לולי in the Samaritan Pentateuch and rendered εἰ μὴ ἐξέκλινεν ‘if she had not turned aside’ in Swete LXX!). Sharp chiasm juxtaposes fronted emphatic גַּם־אֹתְכָה הָרַגְתִּי (‘even you [full spelling אֹתְכָה] I would have killed,’ echoing Balaam’s own threat הֲרַגְתִּיךְ in v. 29!) against וְאוֹתָהּ הֶחֱיֵיתִי (‘while her I would have kept alive,’ Hiphil of חָיָה H2421). Closes the angel’s rebuke opened at v. 32. VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 33."
+    },
+    {
+      "verse": 34,
+      "pericope_id": "NUM-22-P2",
+      "is_poetry": false,
+      "analytical": "Then Balaam said to [the] angel of YHWH, “I have sinned, for I did not know that you [were] stationed to meet me in the road. And now, if [it is] evil [displeasing] in your eyes, let me turn-back for myself.”",
+      "literary": "Balaam confessed to the angel of Yahweh, “I have sinned, for I did not realize you stood in the road opposing me. If my journey displeases you, I will turn back now.”",
+      "dynamic": "Then Balaam said to the angel of Yahweh, “I have sinned, for I did not realize that you were standing in the road to block me. Now, if my journey displeases you, I will go back home.”",
+      "exegetical_note": "OSHB OVERRIDE: בְּעֵינֶיךָ (‘in your eyes / sight,’ עַיִן I H5869a) prints ‘spring; partridge-spring.’ Balaam utters the confession חָטָאתִי (‘I have sinned,’ חָטָא H2398), yet immediately excuses himself on grounds of ignorance (לֹא יָדַעְתִּי ‘I did not know’) and offers only a conditional retreat (אִם־רַע בְּעֵינֶיךָ אָשׁוּבָה לִּי, Qal qatal רָעַע H7489 + 1cs cohortative of שׁוּב H7725 with ethical dative לִּי; Swete LXX εἰ μή σοι ἀρέσκει ‘if it does not please you’). Fifteenth of 16× H3068 tokens in ch. 22. VERIFIED DSS: 4QNumᵇ (4Q27) reaches the final verse of its 22:31–34 extant range here (lacunose at vv. 35–36)."
+    },
+    {
+      "verse": 35,
+      "pericope_id": "NUM-22-P2",
+      "is_poetry": false,
+      "analytical": "And [the] angel of YHWH said to Balaam, “Go with the men; yet only the word that I speak to you—that you shall speak.” So Balaam went with [the] princes of Balak.",
+      "literary": "The angel of Yahweh told Balaam, “Go along with the men, yet speak only the word I give you.” So Balaam continued onward with Balak’s officials.",
+      "dynamic": "The angel of Yahweh told Balaam, “Go with these men, but you must speak only the message that I give you.” So Balaam went on with Balak’s officials.",
+      "exegetical_note": "OSHB OVERRIDE: בָלָק (‘Balak,’ H1111) prints ‘devastator.’ Rare restrictive particle וְאֶפֶס (אֶפֶס H657, literally ‘ceasing / nothing besides’ = ‘yet only’; Swete LXX πλὴν) sharpens God’s earlier command in v. 20: whereas v. 20 said אֹתוֹ תַעֲשֶׂה (‘that you shall do’), here the angel focuses specifically on Balaam’s tongue—אֹתוֹ תְדַבֵּר (‘that you shall speak,’ Piel of דָּבַר H1696; Swete LXX τοῦτο φυλάξῃ λαλῆσαι ‘take care to speak this’). Sixteenth and final H3068 token in ch. 22. (4Q27 is lacunose at vv. 35–36.)"
+    },
+    {
+      "verse": 36,
+      "pericope_id": "NUM-22-P3",
+      "is_poetry": false,
+      "analytical": "And Balak heard that Balaam had come, and he went-out to meet him to [the] city of Moab [Ir-moab], which [is] upon [the] border of Arnon, which [is] at [the] edge of the border.",
+      "literary": "When Balak learned that Balaam had arrived, he went out to greet him at the city of Moab along the Arnon, at the very edge of his border.",
+      "dynamic": "When Balak heard that Balaam was arriving, he went out to greet him at a Moabite border town on the Arnon River, at the farthest edge of his territory.",
+      "exegetical_note": "TWO OSHB OVERRIDES: בָּלָק (‘Balak,’ H1111) prints ‘devastator,’ and עַל (‘on / upon,’ H5921) prints ‘forasmuch as.’ Launches Pericope 3 (vv. 36–41), as Balak personally travels to his northernmost frontier to welcome the celebrated seer at עִיר מוֹאָב (‘the city of Moab / Ir-moab,’ H5892 + H4124; Swete LXX εἰς πόλιν Μωάβ, likely identical to or adjacent to Ar of Moab [עָר מוֹאָב, 21:15, 28] along the Arnon gorge, בִּקְצֵה הַגְּבוּל ‘at the extreme edge of the border,’ H7097 + H1366). (4Q27 is lacunose at v. 36.)"
+    },
+    {
+      "verse": 37,
+      "pericope_id": "NUM-22-P3",
+      "is_poetry": false,
+      "analytical": "And Balak said to Balaam, “Did I not sending send to you to summon you? Why did you not come to me? Indeed am I truly not able to honor you?”",
+      "literary": "Balak asked Balaam, “Did I not send urgently to summon you? Why did you not come to me? Am I truly unable to honor you?”",
+      "dynamic": "Balak said to Balaam, “Did I not send urgently to summon you? Why did you not come to me right away? Did you think I am not able to reward you richly?”",
+      "exegetical_note": "MORPHOLOGICAL PAUSAL MIS-TAG & OSHB OVERRIDE: (1) Token 10 לָךְ (‘[to summon] you,’ Balak addressing Balaam) is tagged Prep + Suff-Pron-2fs in OSHB, but is strictly a pausal masculine singular 2ms form (identical pausal mis-tag to v. 9; confirmed by adjacent 2ms אֵלֶיךָ and כַּבְּדֶךָ); (2) בָּלָק (‘Balak,’ H1111) prints ‘devastator.’ Royal impatience rings through three rapid rhetorical questions reinforced by infinitive absolute intensification הֲלֹא שָׁלֹחַ שָׁלַחְתִּי (‘Did I not sending send?,’ שָׁלַח H7971) and incredulous adverb הַאֻמְנָם (‘truly / indeed?,’ אֻמְנָם H552; Swete LXX ὄντως) paired with Piel infinitive כַּבְּדֶךָ (‘to honor/reward you,’ כָּבַד H3513, echoing v. 17). VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) resumes its extant text at 22:37–38."
+    },
+    {
+      "verse": 38,
+      "pericope_id": "NUM-22-P3",
+      "is_poetry": false,
+      "analytical": "And Balaam said to Balak, “Behold, I have come to you now; being-able, am I able to speak anything? The word that God puts in my mouth—that I must speak.”",
+      "literary": "Balaam replied, “See, I have come to you now—yet do I have any power to speak on my own? Whatever word God places in my mouth, that alone I must speak.”",
+      "dynamic": "Balaam replied to Balak, “Well, I have come to you now, but do I have any power of my own to say whatever I please? I can speak only the message that God puts in my mouth.”",
+      "exegetical_note": "OSHB OVERRIDE: בָּלָק (‘Balak,’ H1111) prints ‘devastator.’ Chastened by the angel’s drawn sword (vv. 31–35), Balaam warns Balak openly using emphatic infinitive absolute הֲיָכוֹל אוּכַל דַּבֵּר מְאוּמָה (‘being able, am I able to speak anything?,’ יָכֹל H3201 + מְאוּמָה H3972) followed by fronted casus pendens הַדָּבָר אֲשֶׁר יָשִׂים אֱלֹהִים בְּפִי אֹתוֹ אֲדַבֵּר (‘the word that God puts in my mouth—that I must speak,’ locked דָּבָר H1697 + seventh and final H430 אֱלֹהִים token in ch. 22; Swete LXX βάλῃ … εἰς τὸ στόμα μου). This programmatic thesis governs every single oracle across Numbers 23–24 (cf. 23:5, 12, 16, 26; 24:13). VERIFIED DSS: 4QNumᵇ (4Q27) is extant at v. 38 (lacunose at vv. 39–40)."
+    },
+    {
+      "verse": 39,
+      "pericope_id": "NUM-22-P3",
+      "is_poetry": false,
+      "analytical": "And Balaam went with Balak, and they came [to] Kiriath-huzoth.",
+      "literary": "So Balaam accompanied Balak, and they arrived at Kiriath-huzoth.",
+      "dynamic": "Then Balaam went along with Balak, and they arrived at Kiriath-huzoth.",
+      "exegetical_note": "OSHB OVERRIDE: בָּלָק (‘Balak,’ H1111) prints ‘devastator.’ OT HAPAX TOPONYM: קִרְיַת חֻצוֹת (Kiriath-huzoth, H7155, literally ‘City of Streets / Bazaars / Outer Quarters’; Swete LXX translates literally as Πόλεις ἐπαύλεων ‘Cities of villages/enclosures’), an unidentified Moabite town where Balak hosts the preparatory banquet (v. 40) before ascending to the cultic high place of Baal (v. 41). (4Q27 is lacunose at vv. 39–40.)"
+    },
+    {
+      "verse": 40,
+      "pericope_id": "NUM-22-P3",
+      "is_poetry": false,
+      "analytical": "And Balak sacrificed cattle and flock [sheep and goats] and sent [portions] to Balaam and to the princes who [were] with him.",
+      "literary": "There Balak sacrificed cattle and sheep, sending portions to Balaam and the officials accompanying him.",
+      "dynamic": "There Balak sacrificed cattle and sheep, and he sent portions of the feast to Balaam and to the officials who were with him.",
+      "exegetical_note": "OSHB OVERRIDE: בָּלָק (‘Balak,’ H1111) prints ‘devastator.’ Balak offers a lavish sacrificial meal (וַיִּזְבַּח, זָבַח H2076) of בָּקָר וָצֹאן (‘cattle/oxen and sheep/goats,’ H1241 + H6629; Swete LXX reverses order to πρόβατα καὶ μόσχους). Elliptical Piel וַיְשַׁלַּח לְבִלְעָם (‘and sent [portions / invitations] to Balaam and to the princes with him,’ שָׁלַח H7971) denotes either sending festive meat portions to honor the guest (cf. Neh 8:10; Esth 9:19) or sending word inviting Balaam and the dignitaries to the sacrificial banquet."
+    },
+    {
+      "verse": 41,
+      "pericope_id": "NUM-22-P3",
+      "is_poetry": false,
+      "analytical": "And it came-to-be in the morning that Balak took Balaam and brought him up [to] Bamoth-baal; and from there he saw [the] edge [outermost-part] of the people.",
+      "literary": "The next morning Balak brought Balaam up to Bamoth-baal, where he could look out over the outer edge of the people.",
+      "dynamic": "The next morning Balak took Balaam up to Bamoth-baal, and from that height Balaam could see the nearest edge of the Israelite camp.",
+      "exegetical_note": "TWO OSHB OVERRIDES: בָּלָק (‘Balak,’ H1111) prints ‘devastator,’ and הָעָם (‘the people,’ H5971) prints ‘kinsman.’ Toponym בָּמוֹת בָּעַל (‘Bamoth-baal,’ lit. ‘High Places of Baal,’ H1120, cf. 21:19; Josh 13:17; Swete LXX ἐπὶ τὴν στήλην τοῦ Βάαλ ‘to the pillar/stele of Baal’) sets the dramatic stage for Balaam’s first oracle in ch. 23 on an elevated pagan ridge overlooking the Plains of Moab. Crucially, from this vantage point Balaam sees only קְצֵה הָעָם (‘the edge / outermost part of the people,’ H7097; Swete LXX μέρος τι τοῦ λαοῦ ‘a portion of the people’, shifting וַיַּרְא to causative ἔδειξεν ‘he showed him’!)—a detail Balak later exploits when repositioning Balaam in 23:13. VERIFIED DSS: 4QNumᵇ (4Q27, DJD XII) is extant at v. 41, concluding its verified Numbers 22 coverage."
+    }
+  ]
+}

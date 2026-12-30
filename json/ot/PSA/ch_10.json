@@ -1,0 +1,185 @@
+{
+  "book_code": "PSA",
+  "book_name": "Psalms",
+  "chapter": 10,
+  "translator_model": "Gemini Neon (XHigh)",
+  "auditor_model": "Gemini Helium (High) — 5-Pass Committee (2A Fidelity, 2B Literary/Clean-Room, 3 Blind Back-Trans)",
+  "pericopes": [
+    {
+      "id": "PSA-10-P1",
+      "title": "Lament Over the Arrogant Wicked Who Prey on the Helpless",
+      "start_verse": 1,
+      "end_verse": 11
+    },
+    {
+      "id": "PSA-10-P2",
+      "title": "Appeal to Yahweh the Eternal King to Defend the Oppressed",
+      "start_verse": 12,
+      "end_verse": 18
+    }
+  ],
+  "verses": [
+    {
+      "verse": 1,
+      "pericope_id": "PSA-10-P1",
+      "is_poetry": true,
+      "analytical": "Why, YHWH, do you stand afar-off,\n[why] do you hide [yourself] at times in distress?",
+      "literary": "Why, Yahweh, do you linger afar?\nWhy do you conceal yourself in seasons of distress?",
+      "dynamic": "Why do you stand so distant, Yahweh?\nWhy stay hidden when distress strikes?",
+      "exegetical_note": "Masoretic paragraph start; untitled psalm (MT 10:1–18 = EV 10:1–18 1:1; Swete LXX joins MT Psalms 9 and 10 into a single psalm, aligning MT 10:1–18 = Swete 9:22–39). Psalm 10 contains 5 occurrences of יְהוָה (vv. 1, 3, 12, 16, 17) and 3 Ketiv/Qere verses totaling 4 pairs (v. 5, double K/Q in v. 10, v. 12). Opening לָמָה (‘Why?’) begins the lamedh stanza, picking up the broken alphabetic acrostic immediately after kaph in 9:19 (skipping mem–tsade across vv. 2–11 before completing qoph, resh, shin, and taw in vv. 12, 14, 15, 17), while closing לְעִתּוֹת בַּצָּרָה (‘in times of distress,’ BDB צָרָה I, H6869) repeats 9:10 verbatim. Hiphil תַּעְלִים (BDB עָלַם I, H5956, ‘conceal, hide [eyes/self]’) is rendered ὑπερορᾷς (‘overlook’) in Swete 9:22."
+    },
+    {
+      "verse": 2,
+      "pericope_id": "PSA-10-P1",
+      "is_poetry": true,
+      "analytical": "In [the] pride of [the] wicked, [the] afflicted is hotly-pursued;\nlet them be caught in [the] schemes which they have devised.",
+      "literary": "Through pride the wicked hunts the afflicted down;\nlet them be trapped in the plots they have hatched.",
+      "dynamic": "In their arrogance the wicked relentlessly hunt down the poor;\nlet them be trapped by the very schemes they have plotted.",
+      "exegetical_note": "Swete 9:23. Verb יִדְלַק (דָּלַק, H1814, 9× OT, 2× Psalms) spans ‘burn’ and ‘hotly pursue’ (cf. Gen 31:36; 1 Sam 17:53; Lam 4:19)—construed either transitively with רָשָׁע as subject (‘the wicked hotly pursues the afflicted’) or passively/intransitively (‘the afflicted burns/is hotly pursued’; Swete ἐνπυρίζεται ὁ πτωχός, ‘the poor man is set on fire’). Niphal יִתָּפְשׂוּ (followed by a Masoretic paseq in WLC) with archaic relative זוּ (H2098, echoing 9:16) functions either as an imprecatory wish that the wicked recoil into their own מְזִמּוֹת (‘schemes,’ H4209) or as a lament that the poor are trapped by them; primary tiers adopt the precative sense matching 9:16–17."
+    },
+    {
+      "verse": 3,
+      "pericope_id": "PSA-10-P1",
+      "is_poetry": true,
+      "analytical": "For [the] wicked boasts over [the] craving of his soul,\nand [the] greedy-one blesses [curses]—he spurns YHWH.",
+      "literary": "For the wicked boasts over his soul’s craving;\nthe grasping one curses, spurning Yahweh.",
+      "dynamic": "The wicked boast of their selfish cravings,\nand the greedy curse and show contempt for Yahweh.",
+      "exegetical_note": "Swete 9:24 (with final נִאֵץ יְהוָה shifted to start Swete 9:25: παρώξυνεν τὸν Κύριον). Piel qatal הִלֵּל derives from BDB הָלַל II (‘boast, vaunt,’ H1984; distinct from הָלַל I ‘shine’), boasting over תַּאֲוַת נַפְשׁוֹ (‘the craving of his soul,’ starkly reversed by תַּאֲוַת עֲנָוִים in v. 17). Colon 2 poses a noted crux around וּבֹצֵעַ בֵּרֵךְ ׀ נִאֵץ יְהוָה (with WLC paseq between בֵּרֵךְ and נִאֵץ): taking בֹצֵעַ (‘one greedy for unjust gain,’ בָּצַע H1214) as parallel subject to רָשָׁע, Piel בֵּרֵךְ (‘bless,’ H1288) acts as the classic Hebrew antiphrastic euphemism for ‘curse’ (cf. 1 Kgs 21:10; Job 1:5) alongside Piel נִאֵץ (‘spurn, revile,’ H5006), both governing יְהוָה. An alternate construal takes בֹצֵעַ as object (‘he blesses the greedy and spurns Yahweh,’ cf. Swete καὶ ὁ ἀδικῶν ἐνευλογεῖται)."
+    },
+    {
+      "verse": 4,
+      "pericope_id": "PSA-10-P1",
+      "is_poetry": true,
+      "analytical": "[The] wicked, according-to [the] height of his nose [face], does not seek;\n“There is no God”—[that is] all his schemes [thoughts].",
+      "literary": "With lofty brow, the wicked does not inquire;\nevery scheme he forms declares, “There is no God.”",
+      "dynamic": "In their haughty pride, the wicked never seek God;\nall their schemes assume, “There is no God.”",
+      "exegetical_note": "Swete 9:25. Idiom כְּגֹבַהּ אַפּוֹ (‘according to the height of his nose/face,’ H1363 + BDB אַף I, H639; Swete κατὰ τὸ πλῆθος τῆς ὀργῆς αὐτοῦ, ‘according to the fullness of his wrath’) depicts haughty disdain. Poetic negator בַּל (H1077) with יִדְרֹשׁ (דָּרַשׁ, H1875) means either ‘the wicked does not seek [God]’ or, supplying God as implied subject (paralleling v. 13 לֹא תִּדְרֹשׁ), ‘[he thinks:] God will not call to account.’ Colon 2 reduces all his מְזִמּוֹת (‘thoughts, plots’) to practical atheism: אֵין אֱלֹהִים (‘There is no God,’ BDB אַיִן II, H369; echoed in Ps 14:1)."
+    },
+    {
+      "verse": 5,
+      "pericope_id": "PSA-10-P1",
+      "is_poetry": true,
+      "analytical": "His ways stay-firm at every time;\non-high [are] your judgments from before him;\nall his adversaries—he puffs at them.",
+      "literary": "At every hour his ways hold firm;\nyour rulings tower high beyond his gaze;\nat every adversary he only snorts.",
+      "dynamic": "Their paths hold steady in every season;\nyour rulings sit far above their line of sight;\nthey blow contempt at everyone who opposes them.",
+      "exegetical_note": "Swete 9:26. Masoretic Ketiv/Qere (#5 of 68 in Psalms): Ketiv דרכו (singular ‘his way’) vs. Qere דְרָכָיו (plural ‘his ways,’ matching plural verb יָחִילוּ; followed by a Masoretic paseq in WLC); primary tiers follow the Qere. Verb יָחִילוּ derives from BDB חוּל II (‘be firm, strong, endure/prosper,’ H2342; distinct from חוּל I ‘writhe, whirl’; contrast Swete βεβηλοῦνται, ‘are profaned,’ reading root חלל). Colon 2 depicts Yahweh’s מִשְׁפָּטֶיךָ (‘your judgments’) set on high (מָרוֹם, H4791) out of the wicked’s line of vision (מִנֶּגְדּוֹ). In colon 3, Hiphil יָפִיחַ (פּוּחַ, H6315, 14× OT, 2× Psalms, ‘blow, puff, snort in contempt’; Swete κατακυριεύσει) dismisses צוֹרְרָיו (BDB צָרַר II, ‘adversaries,’ H6887)."
+    },
+    {
+      "verse": 6,
+      "pericope_id": "PSA-10-P1",
+      "is_poetry": true,
+      "analytical": "He has said in his heart, “I will not be shaken;\nfrom generation to generation [I am one] who [is] not in adversity.”",
+      "literary": "Within his heart he thinks, “I will never be shaken;\nthrough all generations, ruin will not find me.”",
+      "dynamic": "They say to themselves, “Nothing will ever shake us;\ngeneration after generation, disaster will never touch us.”",
+      "exegetical_note": "Swete 9:27. Records the first of two complacent interior monologues (אָמַר בְּלִבּוֹ, paired with v. 11). Niphal בַּל־אֶמּוֹט (מוֹט, H4131, ‘I will not be shaken/moved’; Swete Οὐ μὴ σαλευθῶ) expresses smug presumption that is overturned by the righteous’s true security in 15:5 and 16:8. Idiom לְדֹר וָדֹר (BDB דּוֹר I, H1755) followed by elliptical אֲשֶׁר לֹא־בְרָע (‘[I am one] who is not in evil/calamity,’ BDB רַע II, H7451) claims permanent immunity from disaster."
+    },
+    {
+      "verse": 7,
+      "pericope_id": "PSA-10-P1",
+      "is_poetry": true,
+      "analytical": "[Of] cursing his mouth is full, and deceits and oppression;\nbeneath his tongue [are] trouble and iniquity.",
+      "literary": "Curses, deceit, and oppression fill his mouth;\nbeneath his tongue wait trouble and iniquity.",
+      "dynamic": "Their mouths are full of curses, lies, and threats;\ntrouble and evil hide right under their tongues.",
+      "exegetical_note": "Swete 9:28. Stacks five nouns of verbal malice: אָלָה (‘curse, oath,’ H423), plural מִרְמוֹת (BDB מִרְמָה I, ‘deceits,’ H4820), rare תֹּךְ (‘oppression, fraud,’ H8496, 3× OT—all 3 in Psalms: 10:7; 55:12; 72:14), עָמָל (BDB עָמָל I, ‘trouble, mischief,’ H5999), and אָוֶן (‘iniquity,’ H205). Like venom tucked beneath a serpent’s tongue (cf. Ps 140:4), malice lies ready for release. Swete 9:28 renders οὗ ἀρᾶς τὸ στόμα αὐτοῦ γέμει καὶ πικρίας καὶ δόλου (adding πικρίας, ‘bitterness,’ perhaps reading מְרֹרוֹת alongside מִרְמוֹת); Paul quotes this Greek wording in Rom 3:14 (Ὧν τὸ στόμα ἀρᾶς καὶ πικρίας γέμει), whence it entered the composite catena appended to Swete 13:3 (MT Ps 14:3)."
+    },
+    {
+      "verse": 8,
+      "pericope_id": "PSA-10-P1",
+      "is_poetry": true,
+      "analytical": "He sits in [the] ambush of villages;\nin the hiding-places he murders [the] innocent;\nhis eyes for [the] helpless watch-in-secret.",
+      "literary": "He crouches in ambush by the villages;\nfrom hidden places he strikes the innocent dead;\nhis eyes keep secret watch for the helpless.",
+      "dynamic": "They lie in ambush around the villages;\nfrom secret hiding places they murder the innocent,\ntheir eyes always watching for the helpless.",
+      "exegetical_note": "Swete 9:29. Shifts from violent speech to predatory ambush. Rare noun מַאֲרָב (‘ambush, lurking-place,’ H3993, 5× OT, sole Psalms occurrence; preceded by a Masoretic paseq after יֵשֵׁב in WLC) pairs with חֲצֵרִים from BDB חָצֵר II (‘unwalled villages, settlements,’ H2691; distinct from חָצֵר I ‘court’; Swete μετὰ πλουσίων, ‘with the rich,’ reads עֲשִׁירִים). מִסְתָּרִים (‘hiding-places,’ H4565, 10× OT, 4× Psalms) recurs in v. 9. Rare substantive חֵלְכָה (‘hapless, helpless one,’ H2489; Swete τὸν πένητα) appears only twice in the OT, both in Psalm 10 (vv. 8, 14; compare Ketiv חלכאים in v. 10), watched by eyes that lurk in secret (יִצְפֹּנוּ, צָפַן H6845; BDB עַיִן I, H5869)."
+    },
+    {
+      "verse": 9,
+      "pericope_id": "PSA-10-P1",
+      "is_poetry": true,
+      "analytical": "He lies-in-ambush in the hiding-place like a lion in his thicket;\nhe lies-in-ambush to seize [the] afflicted;\nhe seizes [the] afflicted when he draws him into his net.",
+      "literary": "He hides in wait like a lion within its thicket;\nhe lies ready to snatch the afflicted;\nhe snatches the afflicted, hauling him into his net.",
+      "dynamic": "They crouch in hiding like a lion in its den;\nthey lie in wait to pounce on the poor,\nsnatching the poor and dragging them off in their net.",
+      "exegetical_note": "Swete 9:30 (which attaches final בְרִשְׁתּוֹ, ἐν τῇ παγίδι αὐτοῦ, to the clause beginning Swete 9:31). Combines lion-hunt and fowler imagery with a Masoretic paseq after בַּמִּסְתָּר. Rare noun סֹךְ (‘thicket, covert, lair,’ H5520, 4× OT, 3× Psalms) carries an archaic -h 3ms suffix (בְסֻכֹּה). Verb חָטַף (‘snatch, seize,’ H2414) occurs only 3 times in the entire OT—once in Judg 21:21 and twice here (לַחֲטוֹף and יַחְטֹף)—vividly depicting the swift capture of the עָנִי (‘afflicted/poor,’ H6041)."
+    },
+    {
+      "verse": 10,
+      "pericope_id": "PSA-10-P1",
+      "is_poetry": true,
+      "analytical": "He crouches, he bows-low,\nand by his mighty-ones [claws] falls [the] band of [the] crushed.",
+      "literary": "He crouches and sinks low,\nand by his fierce strength the throng of the crushed collapses.",
+      "dynamic": "The predator crouches and hunches low,\nand the helpless fall crushed beneath his brutal strength.",
+      "exegetical_note": "Swete 9:31. Celebrated textual crux containing a double Masoretic Ketiv/Qere (#6 and #7 of 68 in Psalms) within five Masoretic Ketiv tokens (six Qere words): (1) Ketiv ודכה (‘and he is crushed / crouches,’ conjunction + qatal) vs. Qere יִדְכֶּה (Qal yiqtol of דָּכָה, H1794, 4× non-ketiv in WLC [Ps 38:9; 44:20; 51:10, 19] plus this K/Q = 5× OT, all in Psalms—‘he crouches / is crushed’), paired with יָשֹׁחַ (שָׁחַח, H7817, ‘bows low’); (2) word-split Ketiv חלכאים (single word, plural of חֵלְכָה ‘the helpless ones,’ H2489, echoing vv. 8, 14) vs. Qere חֵיל כָּאִים (two words: construct חֵיל of חַיִל, H2428, ‘host, band, force’ [BDB h.bg.ab; distinct from BDB חֵל/חֵיל ‘rampart, fortress,’ H2426, though Strong’s conflates ‘army’ under H2426] + כָּאִים, adj. כָּאֶה H3512b ‘cowed, disheartened, crushed,’ sole adjective occurrence in BDB/WLC; verbal root כָּאָה H3512a occurs 3× non-ketiv in WLC [Ezek 13:22; Ps 109:16; Dan 11:30], giving 4× OT, 2× Psalms incl. this Qere). Primary tiers follow both Qere readings, construing colon 1 of the lion-like predator crouching low (cf. v. 9) so that the helpless band falls בַּעֲצוּמָיו (‘by his strong ones / mighty claws or strength,’ עָצוּם H6099); an alternate reading takes colon 1 of the victim crushed and bowed down (cf. Swete 9:31 ταπεινώσει αὐτόν· κύψει καὶ πεσεῖται ἐν τῷ αὐτὸν κατακυριεῦσαι τῶν πενήτων)."
+    },
+    {
+      "verse": 11,
+      "pericope_id": "PSA-10-P1",
+      "is_poetry": true,
+      "analytical": "He has said in his heart, “God has forgotten;\nhe has hidden his face; he never sees.”",
+      "literary": "Within his heart he tells himself, “God has forgotten—\nhis face is veiled; never will he see.”",
+      "dynamic": "They tell themselves, “God has forgotten all about us;\nhis face is turned away—he will never notice.”",
+      "exegetical_note": "Swete 9:32. Second arrogant interior monologue (אָמַר בְּלִבּוֹ, matching v. 6), invoking divine title אֵל (BDB אֵל II, H410). Three terse clauses escalate from neglect (שָׁכַח, ‘has forgotten’) to deliberate withdrawal (הִסְתִּיר פָּנָיו, ‘has hidden his face’) to categorical blindness (בַּל־רָאָה לָנֶצַח, gnomic qatal ‘he never sees / will never see’; Swete τοῦ μὴ βλέπειν εἰς τέλος)—every claim of which the psalmist directly refutes in vv. 12–14."
+    },
+    {
+      "verse": 12,
+      "pericope_id": "PSA-10-P2",
+      "is_poetry": true,
+      "analytical": "Arise, YHWH! God, lift-up your hand!\nDo not forget [the] humble.",
+      "literary": "Arise, Yahweh! God, raise high your hand!\nNever forget the humble.",
+      "dynamic": "Rise up, Yahweh! O God, lift your hand in power!\nNever forget the humble.",
+      "exegetical_note": "Swete 9:33. Qoph stanza (קוּמָה, vv. 12–13), resuming the final four letters of the Psalms 9–10 alphabetic acrostic (ק, ר, ש, ת) and echoing the battle summons of 9:20. Imperative נְשָׂא (נָשָׂא, H5375, unusually retaining its initial nun; Swete passive ὑψωθήτω ἡ χείρ σου) calls on Yahweh to raise his hand in decisive judgment. Masoretic Ketiv/Qere (#8 of 68 in Psalms): Ketiv עניים (‘afflicted, poor,’ עָנִי H6041) vs. Qere עֲנָוִים (‘humble, lowly,’ עָנָו H6035; Swete τῶν πενήτων); primary tiers follow the Qere. Prohibitive אַל־תִּשְׁכַּח directly answers the wicked’s taunt שָׁכַח אֵל in v. 11."
+    },
+    {
+      "verse": 13,
+      "pericope_id": "PSA-10-P2",
+      "is_poetry": true,
+      "analytical": "For what [reason] has [the] wicked spurned God?\nHe has said in his heart, “You will not call-to-account.”",
+      "literary": "Why has the wicked spurned God,\nmurmuring within, “You will never seek a reckoning”?",
+      "dynamic": "Why do the wicked treat God with such contempt,\nsaying in their hearts, “You will never hold us accountable”?",
+      "exegetical_note": "Swete 9:34. Poses an indignant interrogative עַל־מֶה (‘On what account / Why?’, followed by a double paseq division in WLC) echoing נִאֵץ (‘spurn, revile’) from v. 3. Strikingly, the psalmist shifts the wicked’s inner monologue into direct second-person speech to God—לֹא תִּדְרֹשׁ (‘You will not inquire / call to account,’ דָּרַשׁ H1875, answering v. 4; Swete smooths to third person Οὐ ζητήσει)—turning the sinner’s defiance into a plea for Yahweh to vindicate his honor."
+    },
+    {
+      "verse": 14,
+      "pericope_id": "PSA-10-P2",
+      "is_poetry": true,
+      "analytical": "You have seen! Indeed, you look-upon trouble and grief, to take [it] into your hand;\nto you [the] helpless entrusts [himself];\n[to the] fatherless you have been a helper.",
+      "literary": "Yet you truly see—you watch trouble and grief, ready to take them in hand.\nTo you the helpless entrusts his life;\nthe fatherless find their helper in you.",
+      "dynamic": "Yet you truly see it; you observe all trouble and sorrow, and you take matters into your own hands.\nThe helpless entrust themselves to you;\nyou have always been the defender of the fatherless.",
+      "exegetical_note": "Swete 9:35. Resh stanza (רָאִתָה, defective spelling for רָאִיתָ), directly shattering the boast of v. 11, בַּל־רָאָה (‘he never sees’). Emphatic double אַתָּה (‘you yourself,’ marked with three paseq dividers across the verse in WLC) affirms that Yahweh gazes upon (Hiphil תַּבִּיט, נָבַט H5027) עָמָל וָכַעַס (‘trouble and grief,’ BDB עָמָל I, H5999 + H3708) לָתֵת בְּיָדֶךָ (‘to put it in your hand,’ i.e., take it in hand for just redress; Swete τοῦ παραδοῦναι αὐτοὺς εἰς χεῖράς σου). In colon 2, יַעֲזֹב (BDB עָזַב I, H5800) means ‘leave/entrust oneself’ to God, featuring the second OT occurrence of חֵלֶכָה (‘helpless one,’ H2489, cf. v. 8), paired with יָתוֹם (‘fatherless, orphan,’ H3490) and participle עוֹזֵר (BDB עָזַר I, H5826)."
+    },
+    {
+      "verse": 15,
+      "pericope_id": "PSA-10-P2",
+      "is_poetry": true,
+      "analytical": "Break [the] arm of [the] wicked;\nand [the] evil-one—seek-out his wickedness [until] you find none.",
+      "literary": "Shatter the wicked’s arm;\nsearch out the evildoer’s wickedness until not a trace remains.",
+      "dynamic": "Break the power of the wicked and the evildoer;\nsearch out all their wickedness until none of it remains.",
+      "exegetical_note": "Swete 9:36. Shin stanza (שְׁבֹר, vv. 15–16). Concrete idiom שְׁבֹר זְרוֹעַ (‘break the arm,’ H7665 + H2220) calls for dismantling the oppressor’s violent power (cf. Job 38:15; Ps 37:17). Masoretic athnach stands on רָשָׁע, fronting וָרָע (‘and as for the evil one,’ BDB רַע I, H7451) into colon 2, whereas Swete 9:36 joins καὶ πονηροῦ to colon 1. Colon 2 directly turns תִּדְרוֹשׁ (‘seek out, call to account’) back against the taunt of v. 13, לֹא תִּדְרֹשׁ: inquire until not a trace of wickedness remains to be found (בַּל־תִּמְצָא; Swete passive ζητηθήσεται… καὶ οὐ μὴ εὑρεθῇ)."
+    },
+    {
+      "verse": 16,
+      "pericope_id": "PSA-10-P2",
+      "is_poetry": true,
+      "analytical": "YHWH [is] king forever and ever;\nnations have perished from his land.",
+      "literary": "Yahweh is king forever and ever;\nfrom his land the nations have perished.",
+      "dynamic": "Yahweh reigns as king through endless ages;\nthe godless nations are wiped out from his land.",
+      "exegetical_note": "Swete 9:37. Climactic royal acclamation anchoring the entire twin composition of Psalms 9–10: verbless confession יְהוָה מֶלֶךְ עוֹלָם וָעֶד (‘Yahweh is king forever and ever,’ BDB מֶלֶךְ I, H4428 + H5769 + BDB עַד I, H5703; Swete future βασιλεύσει Κύριος, echoing Exod 15:18). Qal qatal אָבְדוּ (‘have perished,’ H6; Swete second-person future ἀπολεῖσθε, ἔθνη) announces the certain expulsion of hostile nations from אַרְצוֹ (‘his land,’ H776)."
+    },
+    {
+      "verse": 17,
+      "pericope_id": "PSA-10-P2",
+      "is_poetry": true,
+      "analytical": "[The] desire of [the] humble you have heard, YHWH;\nyou will strengthen their heart; you will make-attentive your ear,",
+      "literary": "You have heard the humble’s desire, Yahweh;\nyou steady their heart and bend your ear close,",
+      "dynamic": "Yahweh, you have heard the longing of the humble;\nyou strengthen their hearts and listen closely to their cry,",
+      "exegetical_note": "Swete 9:38. Taw stanza (תַּאֲוַת, vv. 17–18), bringing the Psalms 9–10 acrostic to its alphabetical completion. Opening תַּאֲוַת עֲנָוִים (‘the desire of the humble,’ H8378 + H6035) directly reverses the wicked’s selfish תַּאֲוַת נַפְשׁוֹ in v. 3. Hiphil תָּכִין (BDB כּוּן I, H3559, ‘establish, make firm, strengthen’; Swete reads nominal τὴν ἑτοιμασίαν τῆς καρδίας αὐτῶν, ‘the readiness of their heart’) pairs with Hiphil תַּקְשִׁיב אָזְנֶךָ (‘cause your ear to pay close attention,’ קָשַׁב H7181)."
+    },
+    {
+      "verse": 18,
+      "pericope_id": "PSA-10-P2",
+      "is_poetry": true,
+      "analytical": "to do-justice [for] fatherless and crushed,\n[so that] mortal-man from the earth may not continue again to strike-terror.",
+      "literary": "so fatherless and crushed receive justice,\nand earthborn mortals terrorize no longer.",
+      "dynamic": "to uphold justice for the fatherless and crushed,\nso earthly mortals can never terrorize them again.",
+      "exegetical_note": "Swete 9:39. Seals the unified Psalms 9–10 diptych by gathering its signature motifs: יָתוֹם (‘fatherless,’ echoing v. 14), rare דָּךְ (‘crushed, oppressed,’ H1790, echoing 9:10), and frail אֱנוֹשׁ (‘mortal,’ H582, echoing 9:20–21). Qal infinitive לַעֲרֹץ (עָרַץ, H6206, 15× OT, 2× Psalms) denotes causing dread or terrorizing (Swete μεγαλαυχεῖν, ‘boast arrogantly’). Closing phrase אֱנוֹשׁ מִן־הָאָרֶץ (‘mortal from the earth’) highlights creaturely earthbound frailty (cf. Gen 2:7; 3:19), though מִן־הָאָרֶץ can also link adverbially to the verb (‘strike terror from the land’)."
+    }
+  ]
+}
